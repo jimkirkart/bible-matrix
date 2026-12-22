@@ -1,0 +1,679 @@
+[
+{
+"id": "Bel.1.1a",
+"ref": "Bel.1.1",
+"end": "Bel.1.1",
+"heb": "ὁ βασιλεὺς Ἀστυάγης προσετέθη πρὸς τοὺς πατέρας αὐτοῦ, καὶ παρέλαβεν Κῦρος ὁ Πέρσης τὴν βασιλείαν αὐτοῦ.",
+"gloss": "King Astyages was added to his fathers, and Cyrus the Persian received his kingdom",
+"claim": "The narrator states that King Astyages died and Cyrus the Persian took over his kingdom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative (story opening)",
+"criterion": "καί-chain introducing historical setting"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"links": [
+{
+"ref": "Gen.25.8",
+"type": "formula",
+"note": "gathered/added to his people/fathers (ויאסף אל עמיו / προσετέθη πρὸς τὸν λαὸν αὐτοῦ)",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "1Macc.2.69",
+"type": "formula",
+"note": "προσετέθη πρὸς τοὺς πατέρας αὐτοῦ",
+"to": [
+"1Macc.2.69a"
+]
+}
+],
+"divergence": "Theodotion's Bel and the Dragon differs from the Old Greek printed by Swete alongside it, which opens with a superscription attributing the story to the prophecy of Habakkuk and calls Daniel a priest (unverified detail).",
+"metaCandidate": "Nabonidus Chronicle and Herodotus 1.127-130 (Cyrus's succession to Astyages the Mede)",
+"keyTerms": [
+{
+"lemma": "προστίθημι",
+"gloss": "add (to the fathers)"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Bel.1.1a -> Gen.25.8: προσετέθη πρὸς τὸν λαὸν αὐτοῦ"
+]
+},
+{
+"id": "Bel.1.2a",
+"ref": "Bel.1.2",
+"end": "Bel.1.2",
+"heb": "καὶ ἦν Δανιὴλ συνβιωτὴς τοῦ βασιλέως καὶ ἔνδοξος ὑπέρ πάντας τοὺς φίλους αὐτοῦ.",
+"gloss": "and Daniel was a companion of the king and honoured above all his friends",
+"claim": "The narrator states that Daniel was the king's companion, honoured above all his friends.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Daniel",
+"ref": "Bel.1.2",
+"note": "honoured above all the king's friends"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "descriptive ἦν clause"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"priority": {
+"kind": "ranking",
+"heb": "ἔνδοξος ὑπέρ πάντας τοὺς φίλους αὐτοῦ",
+"note": "Daniel ranked in honour above all the king's friends"
+},
+"keyTerms": [
+{
+"lemma": "συμβιωτής",
+"gloss": "companion"
+},
+{
+"lemma": "ἔνδοξος",
+"gloss": "honoured"
+}
+]
+},
+{
+"id": "Bel.1.3a",
+"ref": "Bel.1.3",
+"end": "Bel.1.4",
+"heb": "καὶ ἣν εἴδωλον τοῖς Βαβυλωνίοις ᾦ ὄνομα Βήλ…Διὰ τί οὐ προσκυνεῖς τῷ Βήλ;",
+"gloss": "and there was an idol of the Babylonians whose name was Bel … Why do you not worship Bel?",
+"claim": "The narrator states that the Babylonians had an idol named Bel on which twelve artabas of fine flour, forty sheep and six measures of wine were spent daily, that the king revered it and worshipped it daily while Daniel worshipped his God, and that the king asked Daniel why he did not worship Bel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "descriptive clauses with quoted question"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"metaCandidate": "Herodotus 1.181-183 and Babylonian temple records (cult of Bel/Marduk at Esagila, daily food offerings)",
+"flag": {
+"reason": "OCR faults ἣν (for ἦν) and ᾦ (for ᾧ) in 1.3."
+},
+"keyTerms": [
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+},
+{
+"lemma": "σέβομαι",
+"gloss": "revere"
+}
+]
+},
+{
+"id": "Bel.1.5a",
+"ref": "Bel.1.5",
+"end": "Bel.1.7",
+"heb": "Ὅτι οὐ σέβομαι εἴδωλα χειροποίητα, ἀλλὰ τὸν ζῶντα θεόν, τὸν κτίσαντα τὸν οὐρανὸν καὶ τὴν γῆν καὶ ἔχοντα πάσης σαρκὸς κυρίαν.…οὗτος γὰρ ἔσωθέν ἐστι πηλός, ἔξωθεν δὲ χαλκός, καὶ οὐ βέβρωκεν οὐδέποτε.",
+"gloss": "Because I do not revere handmade idols but the living God who created heaven and earth and has lordship over all flesh … for this is clay inside and bronze outside and has never eaten",
+"claim": "Daniel tells the king he does not revere handmade idols but the living God who created heaven and earth and rules all flesh; when the king asks whether Bel, who eats and drinks daily, is not a living god, Daniel laughs and says Bel is clay inside and bronze outside and has never eaten.",
+"speaker": {
+"type": "human",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "Bel",
+"ref": "Bel.1.7",
+"note": "a handmade idol of clay and bronze that has never eaten"
+}
+],
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating quoted speech between king and Daniel"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"links": [
+{
+"ref": "Ps.115.4",
+"type": "callback",
+"note": "idols the work of human hands (מעשה ידי אדם / ἔργα χειρῶν ἀνθρώπων)",
+"to": [
+"Ps.115.4a"
+]
+}
+],
+"flag": {
+"reason": "OCR spacing εἶπ εν in 1.5."
+},
+"keyTerms": [
+{
+"lemma": "χειροποίητος",
+"gloss": "handmade"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Bel.1.5a -> Ps.115.4: ἔργα χειρῶν ἀνθρώπων"
+]
+},
+{
+"id": "Bel.1.8a",
+"ref": "Bel.1.8",
+"end": "Bel.1.9",
+"heb": "Ἐὰν μὴ εἵπητέ μοι τίς ὁ κατέσθων τὴν δαπάνην ταύτην, ἀποθανεῖσθε·…ἀποθανεῖται Δανιὴλ, ὅτι ἐβλασφήμησεν εἰς τὸν Βήλ.",
+"gloss": "If you do not tell me who is eating up this provision, you will die … Daniel will die, because he blasphemed against Bel",
+"claim": "The angry king tells Bel's priests they will die unless they show who consumes the provisions, but if they show that Bel eats them Daniel will die for blaspheming Bel; Daniel agrees.",
+"speaker": {
+"type": "human",
+"name": "the king (Cyrus)",
+"mediator": null
+},
+"addressee": "the priests of Bel and Daniel",
+"evaluations": [
+{
+"evaluator": "the king",
+"of": "Daniel",
+"ref": "Bel.1.9",
+"note": "would have blasphemed Bel if Bel is shown to eat"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "conditional ultimatum in quoted speech"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"flag": {
+"reason": "OCR fault ἐὸν (for ἐὰν) in 1.9."
+},
+"keyTerms": [
+{
+"lemma": "δαπάνη",
+"gloss": "provision"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+}
+]
+},
+{
+"id": "Bel.1.10a",
+"ref": "Bel.1.10",
+"end": "Bel.1.12",
+"heb": "καὶ ἤσαν ἱερεῖς τοῦ Βὴλ ἑβδομήκοντα ἐκτὸς γυναικῶν καὶ τέκνων·…ἀπόκλεισον τὴν θύραν καὶ σφράγισον τῷ δακτυλίῳ σου.",
+"gloss": "and the priests of Bel were seventy, besides wives and children … shut the door and seal it with your ring",
+"claim": "The narrator states that Bel had seventy priests besides wives and children; the priests propose that the king set out the food and wine, shut and seal the door with his ring, and that they die if in the morning Bel has not eaten it all, or else Daniel who lies against them.",
+"speaker": {
+"type": "human",
+"name": "the priests of Bel",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "the priests of Bel",
+"of": "Daniel",
+"ref": "Bel.1.12",
+"note": "one who lies against them"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "quoted proposal"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"keyTerms": [
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+},
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "Bel.1.13a",
+"ref": "Bel.1.13",
+"end": "Bel.1.13",
+"heb": "αὐτοὶ δὲ κατεφρόνουν, ὅτι πεποιήκεισαν ὑπὸ τὴν τράπεζαν κεκρυμμένην εἴσοδον",
+"gloss": "but they were unconcerned, because they had made a hidden entrance under the table",
+"claim": "The narrator states that the priests were unconcerned because they had made a hidden entrance under the table through which they regularly came in and consumed the food.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the priests of Bel",
+"ref": "Bel.1.13",
+"note": "deceivers who secretly ate the offerings"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative (aside)",
+"criterion": "pluperfect background explanation"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"keyTerms": [
+{
+"lemma": "καταφρονέω",
+"gloss": "disregard"
+},
+{
+"lemma": "εἴσοδος",
+"gloss": "entrance"
+}
+]
+},
+{
+"id": "Bel.1.14a",
+"ref": "Bel.1.14",
+"end": "Bel.1.15",
+"heb": "ἐπέταξεν Δανιὴλ τοῖς παιδαρίοις αὐτοῦ καὶ ἤνεγκαν τέφραν, καὶ κατέσησαν ὅλον τὸν ναὸν ἐνώπιον τοῦ βασιλέως μόνου·",
+"gloss": "Daniel ordered his servants and they brought ash and sifted it over the whole temple before the king alone",
+"claim": "The narrator states that the king set out the food, Daniel had ash sifted over the whole temple floor before the king alone, the door was sealed with the king's ring, and that in the night the priests with their wives and children came as usual and ate and drank everything.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"flag": {
+"reason": "OCR θὑραν in 1.14; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "τέφρα",
+"gloss": "ash"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+}
+]
+},
+{
+"id": "Bel.1.16a",
+"ref": "Bel.1.16",
+"end": "Bel.1.18",
+"heb": "Μέγας εἶ, Βήλ, καὶ οὐκ ἔστιν παρὰ σοὶ δόλος οὐδὲ εἰς.",
+"gloss": "Great are you, Bel, and there is not with you any deceit, not one",
+"claim": "The narrator states that the king rose early with Daniel, confirmed the seals were intact, and on seeing the table cried out that Bel is great and there is no deceit with him.",
+"speaker": {
+"type": "human",
+"name": "the king (Cyrus)",
+"mediator": null
+},
+"addressee": "Bel",
+"evaluations": [
+{
+"evaluator": "the king",
+"of": "Bel",
+"ref": "Bel.1.18",
+"note": "great, without deceit (the narrative shows this mistaken)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "quoted exclamation"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"keyTerms": [
+{
+"lemma": "μέγας",
+"gloss": "great"
+},
+{
+"lemma": "δόλος",
+"gloss": "deceit"
+}
+]
+},
+{
+"id": "Bel.1.19a",
+"ref": "Bel.1.19",
+"end": "Bel.1.22",
+"heb": "Ὁρῶ τὰ ἴχνη ἀνδρῶν καὶ γυναικῶν καὶ παιδίων.…καὶ ἔδωκεν τὸν Βήλ ἔκδοτον τῷ Δανιὴλ· καὶ κατέστρεψεν αὐτὸν καὶ τὸ ἱερὸν αὐτοῦ.",
+"gloss": "I see the footprints of men and women and children … and he gave Bel over to Daniel, and he overthrew it and its temple",
+"claim": "The narrator states that Daniel laughed, held the king back and showed him the footprints on the floor; the king saw prints of men, women and children, seized the priests and their families, who showed the secret doors, killed them, and handed Bel to Daniel, who destroyed it and its temple.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "καί-chain with quoted exchange"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"metaCandidate": "Babylonian records of Esagila under Persian rule (no destruction by Cyrus recorded; Herodotus 1.183 and Arrian on Xerxes)",
+"flag": {
+"reason": "OCR spacing εἶπ εν and δι ὅν in 1.19-1.21."
+},
+"keyTerms": [
+{
+"lemma": "ἴχνος",
+"gloss": "footprint"
+},
+{
+"lemma": "καταστρέφω",
+"gloss": "overthrow"
+}
+]
+},
+{
+"id": "Bel.1.23a",
+"ref": "Bel.1.23",
+"end": "Bel.1.26",
+"heb": "Κυρίῳ τῷ θεῷ μου προσκυνήσω, ὅτι· οὗτός ἐστιν θεὸς ζῶν·",
+"gloss": "The Lord my God I will worship, because he is a living God",
+"claim": "The narrator states that the Babylonians revered a great dragon; the king tells Daniel he cannot deny it is a living god and bids him worship it, and Daniel replies that he will worship the Lord his God, who is a living God, and asks leave to kill the dragon without sword or staff, which the king grants.",
+"speaker": {
+"type": "human",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "alternating quoted speech"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"flag": {
+"reason": "OCR punctuation ὅτι· and οὺ (for σὺ) in 1.25-1.26."
+},
+"keyTerms": [
+{
+"lemma": "δράκων",
+"gloss": "dragon, serpent"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "Bel.1.27a",
+"ref": "Bel.1.27",
+"end": "Bel.1.27",
+"heb": "ἐποίησεν μάζας, καὶ ἔδωκεν εἰς τὸ στόμα τοῦ δράκοντος· καὶ φαγὼν διερράγη ὁ δράκων. καὶ εἶπεν Ἵδετε τὰ σεβάσματα ὑμῶν.",
+"gloss": "he made cakes and put them into the dragon's mouth; and having eaten, the dragon burst open. And he said: See your objects of worship",
+"claim": "The narrator states that Daniel boiled pitch, fat and hair into cakes and fed them to the dragon, which burst, and Daniel said: See what you worship.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "καί-chain with closing quoted taunt"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"flag": {
+"reason": "στῆρ in 1.27 is unusual (στέαρ, fat); likely OCR or orthographic variant."
+},
+"keyTerms": [
+{
+"lemma": "μάζα",
+"gloss": "cake"
+},
+{
+"lemma": "σέβασμα",
+"gloss": "object of worship"
+}
+]
+},
+{
+"id": "Bel.1.28a",
+"ref": "Bel.1.28",
+"end": "Bel.1.30",
+"heb": "Ἰουδαῖος γέγονεν ὁ βασιλεύς· τὸν Βὴλ κατέσπασεν καὶ τὸν δράκοντα ἀπέκτεινεν, καὶ τοὺς ἱερεῖς κατέσφαξεν.",
+"gloss": "The king has become a Jew: he has pulled down Bel and killed the dragon and slaughtered the priests",
+"claim": "The Babylonians, indignant, say the king has become a Jew, having pulled down Bel, killed the dragon and slaughtered the priests; they demand Daniel under threat to kill the king and his house, and the king, pressed hard, hands Daniel over.",
+"speaker": {
+"type": "collective",
+"name": "the Babylonians",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "the Babylonians",
+"of": "the king",
+"ref": "Bel.1.28",
+"note": "has become a Jew"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "quoted collective accusation and threat"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"flag": {
+"reason": "OCR fault ΙΙαράδος (Παράδος) in 1.29."
+},
+"keyTerms": [
+{
+"lemma": "Ἰουδαῖος",
+"gloss": "Jew"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+}
+]
+},
+{
+"id": "Bel.1.31a",
+"ref": "Bel.1.31",
+"end": "Bel.1.32",
+"heb": "τότε δὲ οὐκ ἐδόθη αὐτοῖς, ἵνα καταφάγωσιν τὸν Δανιὴλ.",
+"gloss": "but at that time it was not given to them, so that they would devour Daniel",
+"claim": "The narrator states that Daniel was thrown into the lions' pit for six days, where seven lions were daily given two bodies and two sheep, but these were withheld so that the lions would devour Daniel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "past-tense narration with ἵνα clause"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καταφάγωσιν τὸν Δανιὴλ",
+"gloss": "so that they might devour Daniel",
+"class": "purpose",
+"who": "Daniel's captors (those withholding the lions' food)"
+}
+],
+"links": [
+{
+"ref": "Dan.6.17",
+"type": "callback",
+"note": "the pit of lions (גבא די אריותא / λάκκος τῶν λεόντων)",
+"to": [
+"Dan.6.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "λάκκος",
+"gloss": "pit"
+},
+{
+"lemma": "λέων",
+"gloss": "lion"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Bel.1.31a -> Dan.6.17: λάκκος τῶν λεόντων"
+]
+},
+{
+"id": "Bel.1.33a",
+"ref": "Bel.1.33",
+"end": "Bel.1.36",
+"heb": "καὶ ἦν Ἁμβακοὺμ ὁ προφήτης ἐν τῇ Ἰουδαίᾳ…Ἀπένεγκε τὸ ἄριστον ὁ ἔχεις εἰς Βαβυλῶνα τῷ Δανιὴλ εἰς τὸν λάκκον τῶν λεόντων.…Κύριε, Βαβυλῶνα οὐχ ἑώρακα, καὶ τὸν λάκκον οὐ γινώσκω.",
+"gloss": "And Habakkuk the prophet was in Judea … Take the meal you have to Babylon, to Daniel in the lions' pit … Lord, I have not seen Babylon and I do not know the pit",
+"claim": "The narrator states that Habakkuk the prophet in Judea had cooked a meal for the reapers; the angel of the Lord told him to take it to Daniel in the lions' pit in Babylon, Habakkuk replied that he had never seen Babylon nor knew the pit, and the angel lifted him by the hair of his head and set him above the pit in Babylon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Habakkuk",
+"ref": "Bel.1.33",
+"note": "the prophet"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "καί-chain with quoted command and reply"
+},
+"setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon). Habakkuk is in Judea.",
+"links": [
+{
+"ref": "Hab.1.1",
+"type": "callback",
+"note": "Habakkuk the prophet (חבקוק הנביא / Αμβακουμ ὁ προφήτης)",
+"to": [
+"Hab.1.1a"
+]
+}
+],
+"flag": {
+"reason": "The text breaks off mid-verse at Bel.1.36 (ἐν τῷ ῥοίζῳ τοῦ ...); the file lacks the rest of 1.36 and verses 1.37-42 (end of the story)."
+},
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "messenger, angel"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἄριστον",
+"gloss": "meal"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Bel.1.33a -> Hab.1.1: Αμβακουμ ὁ προφήτης"
+]
+}
+]

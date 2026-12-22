@@ -1,0 +1,28 @@
+{
+ "book": "Hab",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions",
+   "problem": "Unlike every other book of the Twelve audited here, the Habakkuk written lane omits the redaction-of-the-Twelve position and the contested later addition of chapter 3 that scholarship[1] records.",
+   "evidence": "Record scholarship[1] vs timeline.written.",
+   "proposed_fix": "Add 'redaction of the Twelve' (-540..-250, tier 6) and, if dated by its holders, the chapter-3 addition; adjust written.to and read accordingly."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Origen's list of the twenty-two books as quoted by Eusebius (EH 6.25) omits the Twelve, although the count requires them; this is commonly regarded as an accidental omission (auditor's knowledge, not re-fetched). It is a known feature of a major witness for the Twelve and is not recorded.",
+   "evidence": "Shared witness list (Baba Bathra, Josephus, Melito, Qumran, Seder Olam, Jerome).",
+   "proposed_fix": "Add Origen (EH 6.25) as a tier-4 witness with the omission stated and the explanation labelled as scholarly inference."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[2Esd 1:39-40].states",
+   "problem": "The quotation begins at 'Hosea', omitting that the list of leaders opens with 'Abraham, Isaac, and Jacob' (1:39).",
+   "evidence": "Local 2Esd.json 1.39: 'Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas'.",
+   "proposed_fix": "Write: \"Lists as leaders 'Abraham, Isaac and Jacob' and then 'Hosea and Amos and Micah ... and Malachi, who is also called the messenger of the Lord'.\""
+  }
+ ],
+ "verdict": "sound with corrections"
+}

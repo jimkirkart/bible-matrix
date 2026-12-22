@@ -1,0 +1,170 @@
+{
+ "unit": "Ps-07",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Ps.78.30a",
+   "finding": "Ps.78.31 (ENG): 'lustieth' for JPS 'lustiest'; probably a slip in the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.70a",
+   "finding": "Ps.78.72 (ENG): 'and lead them' for JPS 'and led them'; may come from the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the JPS 1917 print could not be checked here, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.10a",
+   "finding": "Ps.89.11 (ENG): 'Thou didst scattered' for 'Thou didst scatter'; may come from the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); it is referred to the matrix thread."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.77.17a",
+   "ref": "Exod.15.13",
+   "note": "Exod 15.13 נָחִיתָ בְחַסְדְּךָ עַם־זוּ; Ps 77.21 נָחִיתָ כַצֹּאן עַמֶּךָ (shared verb form נָחִיתָ and noun עַם)",
+   "reason": "The note cited עַמֶּךָ as if it stood in Exodus, which has עַם־זוּ; the note now quotes the forms as they stand in each verse."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.77.17a",
+   "ref": "Exod.14.22",
+   "reason": "Exod 14.22 בְּתוֹךְ הַיָּם … וְהַמַּיִם and Ps 77.20 בַּיָּם דַּרְכֶּךָ … בְּמַיִם רַבִּים share only the common nouns 'sea' and 'water', and the quoted בְּתוֹךְ הַיָּם is not in the psalm; the link rested on theme."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.78.59a",
+   "ref": "1Sam.4.11",
+   "reason": "1Sam 4.11 (the ark taken, Hophni and Phinehas died) shares no wording with Ps 78.59-64, and the link implicitly identifies the unidentified עֻזּוֹ with the ark, which the entry's ambiguity field leaves open."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.78.70a",
+   "ref": "1Sam.16.11",
+   "reason": "1Sam 16.11 רֹעֶה בַּצֹּאן and Ps 78.70 מִמִּכְלְאֹת צֹאן share only the common noun צֹאן; the distinctive wording is carried by the retained 2Sam 7.8 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.89.6a",
+   "ref": "Ps.82.1",
+   "reason": "Ps 82.1 בַּעֲדַת־אֵל and Ps 89.6-8 בִּקְהַל קְדֹשִׁים / בְּסוֹד־קְדֹשִׁים share no wording, and the link targeted the superscription entry; it rested on the theme of a divine assembly."
+  },
+  {
+   "op": "set",
+   "id": "Ps.78.65a",
+   "field": "claim",
+   "value": "The psalmist states that the Lord awoke like one sleeping, like a warrior shouting from wine (מִתְרוֹנֵן מִיָּיִן), struck his foes backward and gave them everlasting reproach.",
+   "reason": "The claim said 'overcome by wine', but the text and the entry's gloss have 'shouting from wine'."
+  },
+  {
+   "op": "set",
+   "id": "Ps.78.38a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וַיִּזְכֹּר כִּי־בָשָׂר הֵמָּה רוּחַ הוֹלֵךְ וְלֹא יָשׁוּב",
+     "gloss": "he remembered that they were flesh, a wind that goes and does not return",
+     "class": "content",
+     "who": "God (what he remembered, as stated by the psalmist)"
+    }
+   ],
+   "reason": "The כִּי after וַיִּזְכֹּר introduces what God remembered, a content clause, not a cause; the class is corrected."
+  },
+  {
+   "op": "set",
+   "id": "Ps.85.2a",
+   "field": "flag",
+   "value": {
+    "reason": "Ketiv/qere reading reported from memory; the unpointed ketiv שבות stands in the printed text, but the qere form has not been checked against an edition."
+   },
+   "reason": "The divergence records a ketiv/qere reading as unverified but the flag was null, unlike the same kind of divergence elsewhere in the unit (Ps.77.12a, Ps.77.17a, Ps.79.10a)."
+  },
+  {
+   "op": "set",
+   "id": "Ps.89.14a",
+   "field": "flag",
+   "value": {
+    "reason": "Ketiv/qere reading reported from memory; the unpointed ketiv תרים stands in the printed text, but the qere form has not been checked against an edition."
+   },
+   "reason": "The divergence records a ketiv/qere reading as unverified but the flag was null, unlike the same kind of divergence elsewhere in the unit (Ps.77.12a, Ps.77.17a, Ps.79.10a)."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.17a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.32a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.56a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.82.5a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry. In בְנֵי עֶלְיוֹן (82.6) the title names a relation, not a comparison."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.83.14a",
+   "finding": "Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking, unlike Ps.78.17a etc.",
+   "reason": "The inconsistency is only apparent: in 83.19 the text explicitly sets YHWH over others (לְבַדֶּךָ עֶלְיוֹן עַל־כָּל־הָאָרֶץ, 'you alone are Most High over all the earth'), which the ranking rule admits, whereas the bare title elsewhere does not."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.25a",
+   "finding": "Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking, unlike Ps.78.17a etc.",
+   "reason": "In 89.28 עֶלְיוֹן is not a divine title but a superlative applied to David over named others (עֶלְיוֹן לְמַלְכֵי־אָרֶץ, 'highest of the kings of the earth'), which the ranking rule admits."
+  },
+  {
+   "op": "set",
+   "id": "Ps.87.4a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "psalmist (sons of Korah per superscription)",
+    "mediator": null
+   },
+   "reason": "Only 87.4 is first-person speech that may be God's ('those who know me'); 87.5-7 are third-person or unattributed, with YHWH named in the third person in 87.6. The entry is typed as the psalmist's, consistent with Ps.87.1b, and the possible divine voice in 87.4 is recorded under ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Ps.87.4a",
+   "field": "ambiguity",
+   "value": "The speaker of 87.4 is not marked: the first-person 'those who know me' (לְיֹדְעָי) suggests God, while 87.5-7 are third-person or unattributed; 'Rahab' is not identified; who says 87.7 is left open.",
+   "reason": "Brought into line with the change of speaker typing."
+  },
+  {
+   "op": "set",
+   "id": "Ps.87.4a",
+   "field": "claim",
+   "value": "A first-person voice in 87.4, which may be God's, names Rahab, Babylon, Philistia, Tyre and Cush among 'those who know me' and says of each 'this one was born there'; the psalmist states that it is said of Zion that each was born in her, the Most High establishes her, YHWH records in the register of peoples 'this one was born there', and singers and dancers say all their springs are in her.",
+   "reason": "The claim presented the whole span as God's speech; it now limits the possible divine voice to 87.4."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.78.44a",
+   "ref": "Ps.105.36",
+   "note": "Ps 105.36 וַיַּךְ כָּל־בְּכוֹר בְּאַרְצָם רֵאשִׁית לְכָל־אוֹנָם; Ps 78.51 וַיַּךְ כָּל־בְּכוֹר בְּמִצְרָיִם רֵאשִׁית אוֹנִים (shared root אוֹן in different forms)",
+   "reason": "The note cited a bare אוֹן, a form found in neither verse; it now quotes the forms that stand in both verses, whose shared wording וַיַּךְ כָּל־בְּכוֹר … רֵאשִׁית supports the repetition link."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.89.4a",
+   "ref": "2Sam.7.13",
+   "note": "2Sam 7.13 הוּא יִבְנֶה־בַּיִת לִשְׁמִי וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם; Ps 89.5 עַד־עוֹלָם אָכִין זַרְעֶךָ וּבָנִיתִי … כִּסְאֲךָ (shared roots כון and בנה, with כִּסֵּא and עַד־עוֹלָם)",
+   "reason": "The note cited the root כּוּן without the forms; it now quotes וְכֹנַנְתִּי and אָכִין as they stand and names the shared root, together with the other shared wording."
+  }
+ ],
+ "unitemised": []
+}

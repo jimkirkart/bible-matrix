@@ -1,0 +1,4706 @@
+[
+{
+"id": "Deut.12.29a",
+"ref": "Deut.12.29",
+"end": "Deut.12.31",
+"heb": "כִּי כָּל־תּוֹעֲבַת יְהוָה אֲשֶׁר שָׂנֵא עָשׂוּ לֵאלֹהֵיהֶם כִּי גַם אֶת־בְּנֵיהֶם וְאֶת־בְּנֹתֵיהֶם יִשְׂרְפוּ בָאֵשׁ לֵאלֹהֵיהֶם",
+"gloss": "For every abomination of YHWH which he hates they have done for their gods, for even their sons and their daughters they burn in fire for their gods",
+"claim": "Moses warns that after YHWH cuts off the nations, Israel must not inquire how they served their gods in order to imitate them, stating that the nations did for their gods every abomination YHWH hates, even burning their sons and daughters.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.18.10",
+"type": "callback",
+"note": "מַעֲבִיר בְּנוֹ־וּבִתּוֹ בָּאֵשׁ",
+"to": [
+"Deut.18.9a"
+]
+},
+{
+"ref": "Deut.19.1",
+"type": "repetition",
+"note": "כִּי־יַכְרִית יְהוָה אֱלֹהֶיךָ אֶת־הַגּוֹיִם",
+"to": [
+"Deut.19.1a"
+]
+}
+],
+"metaCandidate": "Child sacrifice evidence: Phoenician/Punic tophet sites (Carthage), Punic mlk inscriptions; Mesha's son (2 Kgs 3:27)",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "silent",
+"note": "The Mesha Stele records no child sacrifice; the sacrifice of Mesha's son is reported only in 2 Kgs 3:27, so the stele is context for Moabite religion (Kemosh, herem) but does not attest the practice.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+},
+{
+"key": "punic_tophet",
+"relation": "corroborates",
+"note": "Tophet precincts (e.g. Carthage, Motya) with infant cremation urns and mlk dedicatory stelae are taken by many scholars as evidence of a Phoenician-Punic practice of offering children by fire, corroborating that such a practice existed in the Levantine cultural sphere; others argue the infants died naturally, and the debate continues.",
+"basis": "inference",
+"uncertain": true,
+"name": "Phoenician-Punic tophet and mlk inscriptions",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "שָׂרַף",
+"gloss": "burn"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Deut.13.1a",
+"ref": "Deut.13.1",
+"end": "Deut.13.1",
+"heb": "אֵת כָּל־הַדָּבָר אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם אֹתוֹ תִשְׁמְרוּ לַעֲשׂוֹת לֹא־תֹסֵף עָלָיו וְלֹא תִגְרַע מִמֶּנּוּ",
+"gloss": "Every word which I am commanding you, it you shall keep to do; you shall not add to it and you shall not take away from it",
+"claim": "Moses commands Israel to keep to do every word he commands, neither adding to it nor subtracting from it.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address; object fronted and resumed, lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.4.2",
+"type": "repetition",
+"note": "לֹא תֹסִפוּ עַל־הַדָּבָר ... וְלֹא תִגְרְעוּ מִמֶּנּוּ",
+"to": [
+"Deut.4.2a"
+]
+}
+],
+"metaCandidate": "Integrity formulas in ANE texts: Laws of Hammurabi epilogue curses; Esarhaddon Succession Treaty clauses against altering the tablet",
+"flag": {
+"reason": "Versification: Hebrew 13.1 corresponds to 12.32 in common English numbering; chapter 13 numbering differs by one"
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "The LH epilogue (xlix 18-li 91) curses whoever alters or erases the inscribed judgments, corroborating the existence of textual-integrity formulas; the parallel is of form.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 contains clauses forbidding the vassal to alter, erase, discard or destroy the treaty tablet (around §35, lines 397-409), corroborating the formula of preserving a covenant text unaltered in the seventh century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָסַף",
+"gloss": "add"
+},
+{
+"lemma": "גָּרַע",
+"gloss": "subtract"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Deut.13.2a",
+"ref": "Deut.13.2",
+"end": "Deut.13.3",
+"heb": "כִּי־יָקוּם בְּקִרְבְּךָ נָבִיא אוֹ חֹלֵם חֲלוֹם וְנָתַן אֵלֶיךָ אוֹת אוֹ מוֹפֵת וּבָא הָאוֹת וְהַמּוֹפֵת … נֵלְכָה אַחֲרֵי אֱלֹהִים אֲחֵרִים",
+"gloss": "If there arises among you a prophet or a dreamer of a dream and he gives you a sign or wonder, and the sign or the wonder comes … 'Let us go after other gods'",
+"claim": "Moses sets the case of a prophet or dreamer whose announced sign or wonder actually comes to pass but who says 'let us go after other gods which you have not known and serve them'.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "חֲלוֹם",
+"gloss": "dream"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "Deut.13.4a",
+"ref": "Deut.13.4",
+"end": "Deut.13.4",
+"heb": "לֹא תִשְׁמַע אֶל־דִּבְרֵי הַנָּבִיא הַהוּא … כִּי מְנַסֶּה יְהוָה אֱלֹהֵיכֶם אֶתְכֶם לָדַעַת הֲיִשְׁכֶם אֹהֲבִים אֶת־יְהוָה אֱלֹהֵיכֶם בְּכָל־לְבַבְכֶם",
+"gloss": "You shall not listen to the words of that prophet … for YHWH your God is testing you to know whether you love YHWH your God with all your heart",
+"claim": "Moses commands Israel not to listen to such a prophet or dreamer and states that YHWH is testing Israel to know whether they love him with all heart and soul.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי מְנַסֶּה יְהוָה אֱלֹהֵיכֶם אֶתְכֶם לָדַעַת",
+"gloss": "for YHWH your God is testing you to know",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.8.2",
+"type": "repetition",
+"note": "לְנַסֹּתְךָ לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ",
+"to": [
+"Deut.8.2a"
+]
+},
+{
+"ref": "Deut.6.5",
+"type": "formula",
+"note": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ",
+"to": [
+"Deut.6.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נִסָּה",
+"gloss": "test"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Deut.13.5a",
+"ref": "Deut.13.5",
+"end": "Deut.13.5",
+"heb": "אַחֲרֵי יְהוָה אֱלֹהֵיכֶם תֵּלֵכוּ וְאֹתוֹ תִירָאוּ וְאֶת־מִצְוֺתָיו תִּשְׁמֹרוּ וּבְקֹלוֹ תִשְׁמָעוּ וְאֹתוֹ תַעֲבֹדוּ וּבוֹ תִדְבָּקוּן",
+"gloss": "After YHWH your God you shall walk, and him you shall fear, and his commandments you shall keep, and to his voice you shall listen, and him you shall serve, and to him you shall cling",
+"claim": "Moses commands Israel to walk after YHWH, fear him, keep his commandments, heed his voice, serve him and cling to him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "series of six clauses with fronted object or prepositional phrase plus 2mp imperfect"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Deut.13.6a",
+"ref": "Deut.13.6",
+"end": "Deut.13.6",
+"heb": "וְהַנָּבִיא הַהוּא … יוּמָת כִּי דִבֶּר־סָרָה עַל־יְהוָה אֱלֹהֵיכֶם הַמּוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרַיִם",
+"gloss": "And that prophet … shall be put to death, for he spoke defection against YHWH your God who brought you out of the land of Egypt",
+"claim": "Moses rules that the prophet or dreamer shall be put to death because he spoke defection (sarah) against YHWH who brought Israel out of Egypt and redeemed them from the house of slaves, to push Israel from the way YHWH commanded; Israel shall burn out the evil from its midst.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.17.7",
+"type": "formula",
+"note": "וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ",
+"to": [
+"Deut.17.6a"
+]
+},
+{
+"ref": "Deut.19.16",
+"type": "repetition",
+"note": "סָרָה",
+"to": [
+"Deut.19.16a"
+]
+},
+{
+"ref": "Deut.5.6",
+"type": "formula",
+"note": "מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים",
+"to": [
+"Deut.5.6a"
+]
+}
+],
+"flag": {
+"reason": "Contains the law's evaluation of a speaker (the prophet 'spoke sarah'); recorded as Moses' ruling since the prophet is hypothetical and has no speech entry of his own"
+},
+"keyTerms": [
+{
+"lemma": "סָרָה",
+"gloss": "defection"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "בִּעֵר",
+"gloss": "purge"
+},
+{
+"lemma": "רָע",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Deut.13.7a",
+"ref": "Deut.13.7",
+"end": "Deut.13.10",
+"heb": "כִּי יְסִיתְךָ אָחִיךָ בֶן־אִמֶּךָ … בַּסֵּתֶר לֵאמֹר נֵלְכָה וְנַעַבְדָה אֱלֹהִים אֲחֵרִים … כִּי הָרֹג תַּהַרְגֶנּוּ",
+"gloss": "If your brother, son of your mother … entices you in secret saying 'Let us go and serve other gods' … for you shall surely kill him",
+"claim": "Moses rules that if a brother, son, daughter, wife or intimate friend secretly entices one to serve other gods, near or far, one must not consent, listen, pity or conceal him, but kill him, one's own hand first and then the hand of all the people.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "יָדְךָ תִּהְיֶה־בּוֹ בָרִאשׁוֹנָה לַהֲמִיתוֹ וְיַד כָּל־הָעָם בָּאַחֲרֹנָה",
+"note": "the text orders the executioners: the enticed person's hand first, the people's last",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.17.7",
+"type": "formula",
+"note": "תִּהְיֶה־בּוֹ בָרִאשֹׁנָה לַהֲמִיתוֹ וְיַד כָּל־הָעָם בָּאַחֲרֹנָה",
+"to": [
+"Deut.17.6a"
+]
+}
+],
+"divergence": "LXX reads 'you shall surely report him' for MT הָרֹג תַּהַרְגֶנּוּ (unverified)",
+"metaCandidate": "Esarhaddon Succession Treaty (SAA 2.6) clauses obliging report and seizure of instigators, including relatives",
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 §10 (lines 108-122) obliges the vassal to report any improper word against Ashurbanipal heard from brothers, sons, daughters, prophets, ecstatics or diviners, and §12 to seize and kill instigators, closely corroborating the treaty form of mandatory denunciation of seditious relatives; scholars (e.g. Levinson, Otto) regard it as a model for Deut 13, though the direction and extent of dependence are debated.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הֵסִית",
+"gloss": "entice"
+},
+{
+"lemma": "אָח",
+"gloss": "brother"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "friend"
+},
+{
+"lemma": "חוּס",
+"gloss": "pity"
+}
+]
+},
+{
+"id": "Deut.13.11a",
+"ref": "Deut.13.11",
+"end": "Deut.13.12",
+"heb": "וּסְקַלְתּוֹ בָאֲבָנִים וָמֵת כִּי בִקֵּשׁ לְהַדִּיחֲךָ מֵעַל יְהוָה אֱלֹהֶיךָ … וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּן",
+"gloss": "And you shall stone him with stones and he shall die, for he sought to push you away from YHWH your God … and all Israel shall hear and fear",
+"claim": "Moses rules that the enticer is to be stoned because he sought to draw Israel away from YHWH who brought them out of Egypt, and states that all Israel will hear, fear and not again do such evil.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּן וְלֹא־יוֹסִפוּ",
+"gloss": "and all Israel shall hear and fear and not again do",
+"class": "result",
+"who": "Israel (the community)"
+}
+],
+"links": [
+{
+"ref": "Deut.17.13",
+"type": "formula",
+"note": "וְכָל־הָעָם יִשְׁמְעוּ וְיִרָאוּ",
+"to": [
+"Deut.17.12a"
+]
+},
+{
+"ref": "Deut.19.20",
+"type": "formula",
+"note": "יִשְׁמְעוּ וְיִרָאוּ וְלֹא־יֹסִפוּ",
+"to": [
+"Deut.19.20a"
+]
+},
+{
+"ref": "Deut.21.21",
+"type": "formula",
+"note": "וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּ",
+"to": [
+"Deut.21.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+},
+{
+"lemma": "הִדִּיחַ",
+"gloss": "draw away"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.13.13a",
+"ref": "Deut.13.13",
+"end": "Deut.13.17",
+"heb": "יָצְאוּ אֲנָשִׁים בְּנֵי־בְלִיַּעַל … וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר … הַחֲרֵם אֹתָהּ … וְהָיְתָה תֵּל עוֹלָם לֹא תִבָּנֶה עוֹד",
+"gloss": "Worthless men have gone out … and behold, the thing is true, established … devote it … and it shall be a perpetual mound; it shall not be built again",
+"claim": "Moses rules that if men of beliyya'al lead a city to serve other gods and careful inquiry establishes the report as true, Israel is to strike the inhabitants, devote the city and its cattle, burn the city and all its spoil as a whole offering to YHWH, and it shall remain a perpetual tel never rebuilt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.17.4",
+"type": "repetition",
+"note": "וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת",
+"to": [
+"Deut.17.2a"
+]
+},
+{
+"ref": "Josh.8.28",
+"type": "formula",
+"note": "תֵּל־עוֹלָם",
+"to": [
+"Josh.8.27a"
+]
+}
+],
+"divergence": "Ketiv ההוא / qere הַהִיא in 13.16 (Masoretic note)",
+"metaCandidate": "Tell formation and destruction layers; Esarhaddon Succession Treaty provisions against rebellious cities",
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "silent",
+"note": "SAA 2 6 requires vassals to seize and kill instigators of revolt and to fight rebels, which is context for Deut 13:13-19, but it contains no clear provision for devoting an entire seditious town and leaving it a perpetual ruin; context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "תֵּל",
+"gloss": "mound"
+}
+]
+},
+{
+"id": "Deut.13.18a",
+"ref": "Deut.13.18",
+"end": "Deut.13.19",
+"heb": "וְלֹא־יִדְבַּק בְּיָדְךָ מְאוּמָה מִן־הַחֵרֶם לְמַעַן יָשׁוּב יְהוָה מֵחֲרוֹן אַפּוֹ וְנָתַן־לְךָ רַחֲמִים",
+"gloss": "And nothing of the devoted thing shall cling to your hand, so that YHWH may turn from the burning of his anger and give you mercy",
+"claim": "Moses states that nothing of the devoted spoil is to be kept, so that YHWH may turn from his burning anger, show mercy, have compassion and multiply Israel as he swore to the fathers, when Israel heeds his voice to do what is right in his eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_purposes",
+"god_nature",
+"law"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יָשׁוּב יְהוָה מֵחֲרוֹן אַפּוֹ",
+"gloss": "so that YHWH may turn from the heat of his anger",
+"class": "purpose",
+"who": "Israel's act, aiming at YHWH's response"
+}
+],
+"links": [
+{
+"ref": "Gen.22.17",
+"type": "back_reference",
+"note": "כַּאֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ with וְהִרְבֶּךָ; cf. Gen.22.16-17 נִשְׁבַּעְתִּי ... הַרְבָּה אַרְבֶּה",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Josh.7.1",
+"type": "callback",
+"note": "מִן־הַחֵרֶם",
+"to": [
+"Josh.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵרֶם",
+"gloss": "devoted thing"
+},
+{
+"lemma": "חָרוֹן",
+"gloss": "burning anger"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.13.18a -> Gen.22.17: וְהִרְבֶּךָ"
+]
+},
+{
+"id": "Deut.14.1a",
+"ref": "Deut.14.1",
+"end": "Deut.14.2",
+"heb": "בָּנִים אַתֶּם לַיהוָה אֱלֹהֵיכֶם … כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ וּבְךָ בָּחַר יְהוָה לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"gloss": "Sons you are to YHWH your God … for a holy people you are to YHWH your God, and you YHWH chose to be for him a treasured people out of all the peoples",
+"claim": "Moses declares that Israel are sons to YHWH and forbids gashing and shaving the forehead for the dead, because Israel is a holy people whom YHWH chose out of all peoples on the ground as his treasured people.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"humanity",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "לְעַם סְגֻלָּה מִכֹּל הָעַמִּים אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה",
+"note": "Israel is chosen as treasured people out of all peoples",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.7.6",
+"type": "repetition",
+"note": "כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ בְּךָ בָּחַר ... לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"to": [
+"Deut.7.6a"
+]
+},
+{
+"ref": "Exod.19.5",
+"type": "formula",
+"note": "סְגֻלָּה מִכָּל־הָעַמִּים",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Lev.21.5",
+"type": "repetition",
+"note": "קָרְחָה",
+"to": [
+"Lev.21.5a"
+]
+}
+],
+"metaCandidate": "ANE mourning rites of self-laceration (Ugaritic Baal cycle, El's mourning, KTU 1.5 VI)",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "KTU 1.5 VI 17-22 and 1.6 I 2-5 describe El and Anat gashing cheeks and chin and lacerating the body in mourning for Baal, directly corroborating self-laceration as a mourning rite in the Late Bronze Canaanite milieu; this attests the practice prohibited.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "גָּדַד",
+"gloss": "gash"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "סְגֻלָּה",
+"gloss": "treasured possession"
+}
+]
+},
+{
+"id": "Deut.14.3a",
+"ref": "Deut.14.3",
+"end": "Deut.14.8",
+"heb": "לֹא תֹאכַל כָּל־תּוֹעֵבָה זֹאת הַבְּהֵמָה אֲשֶׁר תֹּאכֵלוּ … וְאֶת־הַחֲזִיר … טָמֵא הוּא לָכֶם",
+"gloss": "You shall not eat any abomination. This is the beast which you may eat … and the pig … it is unclean for you",
+"claim": "Moses forbids eating any abomination and lists permitted land animals (ox, sheep, goat, and seven wild animals) and the criterion of split hoof plus chewing cud; camel, hare and rock-badger (chew cud, no split hoof) and the pig (split hoof, no cud) are unclean, their flesh not eaten nor carcasses touched.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "list (dietary)",
+"criterion": "enumeration of named creatures with 'zot/zeh ... tokhlu' frame"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.11.3",
+"type": "repetition",
+"note": "מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע ... מַעֲלַת גֵּרָה",
+"to": [
+"Lev.11.1a"
+]
+},
+{
+"ref": "Lev.11.7",
+"type": "repetition",
+"note": "וְאֶת־הַחֲזִיר כִּי־מַפְרִיס פַּרְסָה",
+"to": [
+"Lev.11.1a"
+]
+}
+],
+"metaCandidate": "Zooarchaeology of pig consumption in the Iron Age Levant; identification of the listed wild ungulates",
+"flag": {
+"reason": "Several animal names in 14.5 (יַחְמוּר, אַקּוֹ, דִּישֹׁן, תְּאוֹ, זָמֶר) are rare and of uncertain identification; the hare and shafan are classed as cud-chewers"
+},
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "animal"
+},
+{
+"lemma": "פַּרְסָה",
+"gloss": "hoof"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+}
+]
+},
+{
+"id": "Deut.14.9a",
+"ref": "Deut.14.9",
+"end": "Deut.14.10",
+"heb": "אֶת־זֶה תֹּאכְלוּ מִכֹּל אֲשֶׁר בַּמָּיִם כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת תֹּאכֵלוּ",
+"gloss": "This you may eat of all that is in the waters: all that has fin and scale you may eat",
+"claim": "Moses permits water creatures with fins and scales and declares those without them unclean.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "list (dietary)",
+"criterion": "enumeration of named creatures with 'zot/zeh ... tokhlu' frame"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.11.9",
+"type": "repetition",
+"note": "כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת",
+"to": [
+"Lev.11.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סְנַפִּיר",
+"gloss": "fin"
+},
+{
+"lemma": "קַשְׂקֶשֶׂת",
+"gloss": "scale"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+}
+]
+},
+{
+"id": "Deut.14.11a",
+"ref": "Deut.14.11",
+"end": "Deut.14.20",
+"heb": "כָּל־צִפּוֹר טְהֹרָה תֹּאכֵלוּ וְזֶה אֲשֶׁר לֹא־תֹאכְלוּ מֵהֶם הַנֶּשֶׁר … וְכֹל שֶׁרֶץ הָעוֹף טָמֵא הוּא לָכֶם",
+"gloss": "Every clean bird you may eat, and this is what you shall not eat of them: the nesher … and every swarming flying thing is unclean for you",
+"claim": "Moses permits clean birds, lists about twenty forbidden birds by name (nesher, peres, 'ozniyyah, ra'ah, ayyah, dayyah, raven, ostrich, owls, stork, heron, hoopoe, bat and others) and declares winged swarming things unclean.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "list (dietary)",
+"criterion": "enumeration of named creatures with 'zot/zeh ... tokhlu' frame"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.11.13",
+"type": "repetition",
+"note": "הַנֶּשֶׁר וְאֶת־הַפֶּרֶס וְאֵת הָעָזְנִיָּה",
+"to": [
+"Lev.11.13a"
+]
+}
+],
+"divergence": "MT 14.13 has הָרָאָה ... הָאַיָּה ... הַדַּיָּה where Lev.11.14 has הַדָּאָה and הָאַיָּה; SP and LXX differ in this list (unverified)",
+"flag": {
+"reason": "Bird identifications are uncertain; the bat (עֲטַלֵּף) is included among flying creatures"
+},
+"keyTerms": [
+{
+"lemma": "צִפּוֹר",
+"gloss": "bird"
+},
+{
+"lemma": "טָהוֹר",
+"gloss": "clean"
+},
+{
+"lemma": "נֶשֶׁר",
+"gloss": "vulture"
+},
+{
+"lemma": "שֶׁרֶץ",
+"gloss": "swarming thing"
+}
+]
+},
+{
+"id": "Deut.14.21a",
+"ref": "Deut.14.21",
+"end": "Deut.14.21",
+"heb": "לֹא תֹאכְלוּ כָל־נְבֵלָה לַגֵּר אֲשֶׁר־בִּשְׁעָרֶיךָ תִּתְּנֶנָּה … כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ",
+"gloss": "You shall not eat any carcass; to the sojourner who is in your gates you may give it … for a holy people you are to YHWH your God",
+"claim": "Moses forbids Israel to eat any animal that died of itself, permitting it to be given to the resident sojourner or sold to a foreigner, because Israel is a holy people to YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.14.2",
+"type": "repetition",
+"note": "כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ",
+"to": [
+"Deut.14.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נְבֵלָה",
+"gloss": "carcass"
+},
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "נָכְרִי",
+"gloss": "foreigner"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+}
+]
+},
+{
+"id": "Deut.14.21b",
+"ref": "Deut.14.21",
+"end": "Deut.14.21",
+"heb": "לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"gloss": "You shall not boil a kid in the milk of its mother",
+"claim": "Moses forbids boiling a kid in its mother's milk.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.23.19",
+"type": "repetition",
+"note": "לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Exod.23.18a"
+]
+},
+{
+"ref": "Exod.34.26",
+"type": "repetition",
+"note": "לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Exod.34.25a"
+]
+}
+],
+"metaCandidate": "Ugaritic text KTU 1.23 line 14 (reading disputed) on cooking a kid in milk",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "silent",
+"note": "KTU 1.23 line 14 was once restored as 'cook a kid in milk', suggesting a Canaanite rite behind the prohibition, but collation (Ratner and Zuckerman 1986) showed the key word gd to be unsupported, so the text no longer provides a reliable parallel; scholarly views remain divided on the rationale of the law.",
+"basis": "direct",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּדִי",
+"gloss": "kid"
+},
+{
+"lemma": "בִּשֵּׁל",
+"gloss": "boil"
+},
+{
+"lemma": "חָלָב",
+"gloss": "milk"
+},
+{
+"lemma": "אֵם",
+"gloss": "mother"
+}
+]
+},
+{
+"id": "Deut.14.22a",
+"ref": "Deut.14.22",
+"end": "Deut.14.23",
+"heb": "עַשֵּׂר תְּעַשֵּׂר … וְאָכַלְתָּ לִפְנֵי יְהוָה אֱלֹהֶיךָ … לְמַעַן תִּלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהֶיךָ כָּל־הַיָּמִים",
+"gloss": "You shall surely tithe … and you shall eat before YHWH your God … so that you may learn to fear YHWH your God all the days",
+"claim": "Moses commands a yearly tithe of all seed produce, eaten with firstlings before YHWH at the chosen place, so that Israel may learn to fear YHWH always.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהֶיךָ",
+"gloss": "so that you may learn to fear YHWH your God",
+"class": "purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Deut.17.19",
+"type": "formula",
+"note": "לְמַעַן יִלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהָיו",
+"to": [
+"Deut.17.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "תְּבוּאָה",
+"gloss": "produce"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.14.24a",
+"ref": "Deut.14.24",
+"end": "Deut.14.27",
+"heb": "וְנָתַתָּה בַּכָּסֶף וְצַרְתָּ הַכֶּסֶף בְּיָדְךָ … וְאָכַלְתָּ שָּׁם לִפְנֵי יְהוָה אֱלֹהֶיךָ וְשָׂמַחְתָּ אַתָּה וּבֵיתֶךָ",
+"gloss": "Then you shall turn it into silver and bind up the silver in your hand … and you shall eat there before YHWH your God and rejoice, you and your household",
+"claim": "Moses rules that if the chosen place is too far to carry the tithe, it may be exchanged for silver, which is spent at the chosen place on whatever one desires (cattle, wine, strong drink) to eat and rejoice before YHWH; the Levite is not to be forsaken, having no portion.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "שָׂמַח",
+"gloss": "rejoice"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "household"
+}
+]
+},
+{
+"id": "Deut.14.28a",
+"ref": "Deut.14.28",
+"end": "Deut.14.29",
+"heb": "מִקְצֵה שָׁלֹשׁ שָׁנִים תּוֹצִיא אֶת־כָּל־מַעְשַׂר תְּבוּאָתְךָ … לְמַעַן יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ בְּכָל־מַעֲשֵׂה יָדְךָ",
+"gloss": "At the end of three years you shall bring out all the tithe of your produce … so that YHWH your God may bless you in all the work of your hand",
+"claim": "Moses commands that every third year the tithe be laid up in the towns for the Levite, sojourner, orphan and widow to eat and be satisfied, so that YHWH may bless Israel in all its work.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ",
+"gloss": "so that YHWH your God may bless you",
+"class": "purpose",
+"who": "Israel's act; YHWH as agent of the effect"
+}
+],
+"links": [
+{
+"ref": "Deut.26.12",
+"type": "repetition",
+"note": "לַלֵּוִי לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה ... וְשָׂבֵעוּ",
+"to": [
+"Deut.26.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+},
+{
+"lemma": "אַלְמָנָה",
+"gloss": "widow"
+}
+]
+},
+{
+"id": "Deut.15.1a",
+"ref": "Deut.15.1",
+"end": "Deut.15.3",
+"heb": "מִקֵּץ שֶׁבַע־שָׁנִים תַּעֲשֶׂה שְׁמִטָּה … לֹא־יִגֹּשׂ אֶת־רֵעֵהוּ וְאֶת־אָחִיו כִּי־קָרָא שְׁמִטָּה לַיהוָה",
+"gloss": "At the end of seven years you shall make a release … he shall not press his neighbour and his brother, for a release to YHWH has been proclaimed",
+"claim": "Moses commands a release every seven years in which each creditor releases his loan to his neighbour and brother, because a release to YHWH has been proclaimed; a foreigner may be pressed.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.23.11",
+"type": "callback",
+"note": "וְהַשְּׁבִיעִת תִּשְׁמְטֶנָּה (root שמט)",
+"to": [
+"Exod.23.10a"
+]
+},
+{
+"ref": "Deut.31.10",
+"type": "repetition",
+"note": "מִקֵּץ שֶׁבַע שָׁנִים ... שְׁנַת הַשְּׁמִטָּה",
+"to": [
+"Deut.31.10a"
+]
+}
+],
+"metaCandidate": "Old Babylonian mīšarum/andurārum debt-release edicts (Edict of Ammi-saduqa)",
+"meta": [
+{
+"key": "ammisaduqa_edict",
+"relation": "corroborates",
+"note": "The Edict of Ammi-saduqa (§1-§8 in Kraus's numbering) cancels arrears and consumer debts of 'Akkadians and Amorites' while excluding commercial loans, corroborating a royal release of debts restricted to members of the community; the edict was issued at the king's discretion rather than every seven years.",
+"basis": "direct",
+"uncertain": false,
+"name": "Edict of Ammi-saduqa and Old Babylonian misharum edicts",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁמִטָּה",
+"gloss": "release"
+},
+{
+"lemma": "נָשָׁה",
+"gloss": "lend"
+},
+{
+"lemma": "נָגַשׂ",
+"gloss": "exact"
+}
+]
+},
+{
+"id": "Deut.15.4a",
+"ref": "Deut.15.4",
+"end": "Deut.15.6",
+"heb": "אֶפֶס כִּי לֹא יִהְיֶה־בְּךָ אֶבְיוֹן כִּי־בָרֵךְ יְבָרֶכְךָ יְהוָה … רַק אִם־שָׁמוֹעַ תִּשְׁמַע … וְהַעֲבַטְתָּ גּוֹיִם רַבִּים וְאַתָּה לֹא תַעֲבֹט",
+"gloss": "Only there shall be no needy among you, for YHWH will surely bless you … only if you surely listen … and you will lend to many nations and you will not borrow",
+"claim": "Moses states that there will be no needy person in Israel because YHWH will bless them in the land, provided they heed his voice to keep all the commandment; YHWH has blessed them as he spoke, so that they will lend to and rule over many nations and not be ruled.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.28.12",
+"type": "repetition",
+"note": "וְהִלְוִיתָ גּוֹיִם רַבִּים וְאַתָּה לֹא תִלְוֶה",
+"to": [
+"Deut.28.12a"
+]
+},
+{
+"ref": "Deut.15.11",
+"type": "callback",
+"note": "אֶבְיוֹן: 15.11 states the needy will not cease from the land",
+"to": [
+"Deut.15.11a"
+]
+}
+],
+"flag": {
+"reason": "15.4 ('there shall be no needy among you') and 15.11 ('the needy will not cease from the land') stand side by side; the relation (promise conditional on 15.5 vs. observation) is not made explicit"
+},
+"keyTerms": [
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "עָבַט",
+"gloss": "lend"
+}
+]
+},
+{
+"id": "Deut.15.7a",
+"ref": "Deut.15.7",
+"end": "Deut.15.10",
+"heb": "לֹא תְאַמֵּץ אֶת־לְבָבְךָ וְלֹא תִקְפֹּץ אֶת־יָדְךָ … כִּי בִּגְלַל הַדָּבָר הַזֶּה יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ",
+"gloss": "You shall not harden your heart and you shall not shut your hand … for on account of this thing YHWH your God will bless you",
+"claim": "Moses commands Israel to open its hand and lend to a needy brother sufficient for his lack, warning against a base thought as the release year nears, lest the needy cry to YHWH and it be sin; YHWH will bless Israel on account of the giving.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בִּגְלַל הַדָּבָר הַזֶּה יְבָרֶכְךָ יְהוָה",
+"gloss": "for on account of this thing YHWH will bless you",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.24.15",
+"type": "formula",
+"note": "וְלֹא־יִקְרָא עָלֶיךָ אֶל־יְהוָה וְהָיָה בְךָ חֵטְא",
+"to": [
+"Deut.24.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "base"
+}
+]
+},
+{
+"id": "Deut.15.11a",
+"ref": "Deut.15.11",
+"end": "Deut.15.11",
+"heb": "כִּי לֹא־יֶחְדַּל אֶבְיוֹן מִקֶּרֶב הָאָרֶץ עַל־כֵּן אָנֹכִי מְצַוְּךָ לֵאמֹר פָּתֹחַ תִּפְתַּח אֶת־יָדְךָ",
+"gloss": "For the needy will not cease from the midst of the land; therefore I command you saying: You shall surely open your hand",
+"claim": "Moses states that the needy will not cease from the land and that he therefore commands Israel to open its hand to the afflicted and needy brother.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"reality",
+"law",
+"humanity"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן אָנֹכִי מְצַוְּךָ",
+"gloss": "therefore I command you",
+"class": "causal",
+"who": "Moses"
+}
+],
+"keyTerms": [
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "עָנִי",
+"gloss": "afflicted"
+},
+{
+"lemma": "פָּתַח",
+"gloss": "open"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "Deut.15.12a",
+"ref": "Deut.15.12",
+"end": "Deut.15.15",
+"heb": "כִּי־יִמָּכֵר לְךָ אָחִיךָ הָעִבְרִי אוֹ הָעִבְרִיָּה וַעֲבָדְךָ שֵׁשׁ שָׁנִים … וְזָכַרְתָּ כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם",
+"gloss": "If your brother, a Hebrew man or Hebrew woman, is sold to you and serves you six years … and you shall remember that you were a slave in the land of Egypt",
+"claim": "Moses rules that a Hebrew man or woman sold to Israel serves six years and goes free in the seventh, not empty-handed but generously furnished from flock, threshing floor and winepress, because Israel was a slave in Egypt whom YHWH redeemed; therefore he commands this.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן אָנֹכִי מְצַוְּךָ אֶת־הַדָּבָר הַזֶּה",
+"gloss": "therefore I command you this thing",
+"class": "causal",
+"who": "Moses"
+}
+],
+"links": [
+{
+"ref": "Exod.21.2",
+"type": "repetition",
+"note": "שֵׁשׁ שָׁנִים ... וּבַשְּׁבִעִת יֵצֵא לַחָפְשִׁי",
+"to": [
+"Exod.21.2a"
+]
+},
+{
+"ref": "Deut.5.15",
+"type": "formula",
+"note": "וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם",
+"to": [
+"Deut.5.12a"
+]
+},
+{
+"ref": "Deut.24.18",
+"type": "formula",
+"note": "וְזָכַרְתָּ כִּי עֶבֶד הָיִיתָ",
+"to": [
+"Deut.24.17a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 117 (debt-servant released in the fourth year); Nuzi habiru service contracts",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §117 releases a wife, son or daughter given in debt service after three years, corroborating a legal term limit on debt servitude; the term (three versus six years) and the absence of provisioning on release differ.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi contracts record hapiru individuals entering service voluntarily in exchange for maintenance, corroborating a contractual servitude of persons designated hapiru; whether the term relates to 'ibri ('Hebrew') is debated, and the Nuzi terms are often indefinite rather than six years.",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+},
+{
+"lemma": "חָפְשִׁי",
+"gloss": "free"
+},
+{
+"lemma": "הֶעֱנִיק",
+"gloss": "furnish"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "Deut.15.16a",
+"ref": "Deut.15.16",
+"end": "Deut.15.18",
+"heb": "כִּי אֲהֵבְךָ וְאֶת־בֵּיתֶךָ … וְהָיָה לְךָ עֶבֶד עוֹלָם … כִּי מִשְׁנֶה שְׂכַר שָׂכִיר עֲבָדְךָ שֵׁשׁ שָׁנִים",
+"gloss": "For he loves you and your house … and he shall be your servant forever … for double the hire of a hired man he served you six years",
+"claim": "Moses rules that a servant who says he will not leave because he loves his master's house is to have his ear pierced to the door with an awl and be a servant forever (likewise a maidservant); release should not seem hard, since the six years' service equalled double a hired man's wage, and YHWH will bless.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "מִשְׁנֶה שְׂכַר שָׂכִיר",
+"note": "the text values the servant's six years of service at double (or the equivalent of) a hired labourer's wage",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.21.5",
+"type": "repetition",
+"note": "אָהַבְתִּי אֶת־אֲדֹנִי ... לֹא אֵצֵא",
+"to": [
+"Exod.21.5a"
+]
+},
+{
+"ref": "Exod.21.6",
+"type": "repetition",
+"note": "וְרָצַע ... אֶת־אָזְנוֹ בַּמַּרְצֵעַ וַעֲבָדוֹ לְעֹלָם",
+"to": [
+"Exod.21.5a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 282 (slave's ear cut for denying his master); ANE slave-marking",
+"flag": {
+"reason": "מִשְׁנֶה may mean 'double' or 'equivalent' of a hired man's wage"
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH §282 prescribes cutting off the ear of a slave who denies his master, showing the ear as a locus of servile sanction, but it is a punishment for repudiation rather than a voluntary mark of perpetual service; context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶבֶד עוֹלָם",
+"gloss": "permanent slave"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "מַרְצֵעַ",
+"gloss": "awl"
+},
+{
+"lemma": "שָׂכִיר",
+"gloss": "hired worker"
+}
+]
+},
+{
+"id": "Deut.15.19a",
+"ref": "Deut.15.19",
+"end": "Deut.15.23",
+"heb": "כָּל־הַבְּכוֹר אֲשֶׁר יִוָּלֵד בִּבְקָרְךָ וּבְצֹאנְךָ הַזָּכָר תַּקְדִּישׁ לַיהוָה אֱלֹהֶיךָ … וְכִי־יִהְיֶה בוֹ מוּם … לֹא תִזְבָּחֶנּוּ",
+"gloss": "Every firstborn male born in your herd and flock you shall consecrate to YHWH your God … and if there is a blemish in it … you shall not sacrifice it",
+"claim": "Moses commands that firstborn males of herd and flock be consecrated, not worked or shorn, and eaten yearly before YHWH at the chosen place; a blemished firstling is not sacrificed but eaten in the towns like gazelle and deer, its blood poured out.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.13.12",
+"type": "callback",
+"note": "הַזְּכָרִים לַיהוָה (firstborn males)",
+"to": [
+"Exod.13.11a"
+]
+},
+{
+"ref": "Deut.12.16",
+"type": "repetition",
+"note": "עַל־הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם",
+"to": [
+"Deut.12.15a"
+]
+},
+{
+"ref": "Deut.12.15",
+"type": "repetition",
+"note": "הַטָּמֵא וְהַטָּהוֹר ... כַּצְּבִי וְכָאַיָּל",
+"to": [
+"Deut.12.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstling"
+},
+{
+"lemma": "הִקְדִּישׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "מוּם",
+"gloss": "blemish"
+}
+]
+},
+{
+"id": "Deut.16.1a",
+"ref": "Deut.16.1",
+"end": "Deut.16.2",
+"heb": "שָׁמוֹר אֶת־חֹדֶשׁ הָאָבִיב וְעָשִׂיתָ פֶּסַח לַיהוָה אֱלֹהֶיךָ כִּי בְּחֹדֶשׁ הָאָבִיב הוֹצִיאֲךָ יְהוָה אֱלֹהֶיךָ מִמִּצְרַיִם לָיְלָה",
+"gloss": "Keep the month of Abib and make Passover to YHWH your God, for in the month of Abib YHWH your God brought you out of Egypt by night",
+"claim": "Moses commands Passover in the month of Abib, because in that month YHWH brought Israel out of Egypt by night, sacrificed from flock and herd at the chosen place.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.34.18",
+"type": "repetition",
+"note": "כִּי בְּחֹדֶשׁ הָאָבִיב יָצָאתָ מִמִּצְרָיִם",
+"to": [
+"Exod.34.18a"
+]
+},
+{
+"ref": "Exod.12.31",
+"type": "callback",
+"note": "the night departure (לַיְלָה)",
+"to": [
+"Exod.12.31a"
+]
+}
+],
+"metaCandidate": "Egyptian New Kingdom records of Asiatic labourers and Semitic presence in the Delta (Papyrus Leiden 348; Avaris)",
+"flag": {
+"reason": "16.2 specifies צֹאן וּבָקָר (flock and herd) for the Passover, whereas Exod.12.5 specifies lamb or kid; noted, not resolved"
+},
+"meta": [
+{
+"key": "tell_el_daba_avaris",
+"relation": "silent",
+"note": "Tell el-Dab'a (Avaris) attests a large West Semitic population in the eastern Delta in the Middle Bronze Age and the Hyksos period, ending with the Hyksos expulsion c. 1530 BCE; this is context for a Semitic presence in Egypt but attests neither an Israelite exodus nor Passover.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tell el-Dab'a (Avaris), Hyksos capital",
+"tier": 2
+},
+{
+"key": "egyptian_papyri_other",
+"relation": "silent",
+"note": "Papyrus Leiden I 348 (reign of Ramesses II) orders grain rations for the 'Apiru who drag stones for the great pylon of a building of Ramesses, attesting foreign labourers on royal construction in the Delta; it is context only and does not refer to Israel or an exodus.",
+"basis": "direct",
+"uncertain": false,
+"name": "Other Egyptian papyri (dream book, Ipuwer, Leiden I 348, Westcar, d'Orbiney, Ebers, Wilbour)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "month"
+},
+{
+"lemma": "אָבִיב",
+"gloss": "Abib"
+},
+{
+"lemma": "פֶּסַח",
+"gloss": "Passover"
+},
+{
+"lemma": "לַיְלָה",
+"gloss": "night"
+}
+]
+},
+{
+"id": "Deut.16.3a",
+"ref": "Deut.16.3",
+"end": "Deut.16.4",
+"heb": "לֹא־תֹאכַל עָלָיו חָמֵץ … מַצּוֹת לֶחֶם עֹנִי כִּי בְחִפָּזוֹן יָצָאתָ מֵאֶרֶץ מִצְרַיִם לְמַעַן תִּזְכֹּר אֶת־יוֹם צֵאתְךָ",
+"gloss": "You shall not eat leaven with it … unleavened bread, bread of affliction, for in haste you went out of the land of Egypt, so that you may remember the day of your going out",
+"claim": "Moses commands unleavened bread, 'bread of affliction', for seven days because Israel left Egypt in haste, so that Israel remembers the day of leaving Egypt all its life; no leaven is to be seen in the territory and no Passover flesh left till morning.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּזְכֹּר אֶת־יוֹם צֵאתְךָ מֵאֶרֶץ מִצְרַיִם",
+"gloss": "so that you may remember the day of your going out from the land of Egypt",
+"class": "purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Exod.12.11",
+"type": "repetition",
+"note": "בְּחִפָּזוֹן",
+"to": [
+"Exod.12.11a"
+]
+},
+{
+"ref": "Exod.34.25",
+"type": "repetition",
+"note": "וְלֹא־יָלִין לַבֹּקֶר",
+"to": [
+"Exod.34.25a"
+]
+},
+{
+"ref": "Exod.13.7",
+"type": "repetition",
+"note": "וְלֹא־יֵרָאֶה לְךָ ... שְׂאֹר בְּכָל־גְּבֻלֶךָ",
+"to": [
+"Exod.13.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "חִפָּזוֹן",
+"gloss": "haste"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "Deut.16.5a",
+"ref": "Deut.16.5",
+"end": "Deut.16.8",
+"heb": "לֹא תוּכַל לִזְבֹּחַ אֶת־הַפָּסַח בְּאַחַד שְׁעָרֶיךָ … וּבִשַּׁלְתָּ וְאָכַלְתָּ בַּמָּקוֹם אֲשֶׁר יִבְחַר",
+"gloss": "You may not sacrifice the Passover in one of your gates … and you shall cook and eat in the place which he will choose",
+"claim": "Moses rules that the Passover is sacrificed only at the chosen place, in the evening at sunset, 'the appointed time of your going out from Egypt', cooked and eaten there, after which Israel returns to its tents; six days of unleavened bread end with a solemn assembly on the seventh, without work.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.12.9",
+"type": "callback",
+"note": "root בשל: Exod.12.9 forbids eating the Passover מְבֻשָּׁל בַּמָּיִם",
+"to": [
+"Exod.12.8a"
+]
+},
+{
+"ref": "Exod.13.6",
+"type": "repetition",
+"note": "שִׁבְעַת יָמִים תֹּאכַל מַצֹּת וּבַיּוֹם הַשְּׁבִיעִי",
+"to": [
+"Exod.13.5a"
+]
+}
+],
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"flag": {
+"reason": "וּבִשַּׁלְתָּ: whether 'boil' or general 'cook' is meant cannot be settled from this verse; the relation to Exod.12.9 is noted only"
+},
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+},
+{
+"lemma": "עֶרֶב",
+"gloss": "evening"
+}
+]
+},
+{
+"id": "Deut.16.9a",
+"ref": "Deut.16.9",
+"end": "Deut.16.12",
+"heb": "שִׁבְעָה שָׁבֻעֹת תִּסְפָּר־לָךְ … וְעָשִׂיתָ חַג שָׁבֻעוֹת לַיהוָה אֱלֹהֶיךָ … וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ בְּמִצְרָיִם",
+"gloss": "Seven weeks you shall count for yourself … and you shall make the feast of Weeks to YHWH your God … and you shall remember that you were a slave in Egypt",
+"claim": "Moses commands counting seven weeks from the first sickle in the standing grain and keeping the feast of Weeks with a freewill offering according to YHWH's blessing, rejoicing at the chosen place with household, Levite, sojourner, orphan and widow, remembering slavery in Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.23.15",
+"type": "repetition",
+"note": "וּסְפַרְתֶּם ... שֶׁבַע שַׁבָּתוֹת",
+"to": [
+"Lev.23.15a"
+]
+},
+{
+"ref": "Exod.34.22",
+"type": "repetition",
+"note": "וְחַג שָׁבֻעֹת תַּעֲשֶׂה לְךָ",
+"to": [
+"Exod.34.22a"
+]
+},
+{
+"ref": "Deut.15.15",
+"type": "formula",
+"note": "וְזָכַרְתָּ כִּי ... עֶבֶד הָיִיתָ",
+"to": [
+"Deut.15.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁבוּעַ",
+"gloss": "week"
+},
+{
+"lemma": "חֶרְמֵשׁ",
+"gloss": "sickle"
+},
+{
+"lemma": "נְדָבָה",
+"gloss": "freewill offering"
+},
+{
+"lemma": "שָׂמַח",
+"gloss": "rejoice"
+}
+]
+},
+{
+"id": "Deut.16.13a",
+"ref": "Deut.16.13",
+"end": "Deut.16.15",
+"heb": "חַג הַסֻּכֹּת תַּעֲשֶׂה לְךָ שִׁבְעַת יָמִים … כִּי יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ … וְהָיִיתָ אַךְ שָׂמֵחַ",
+"gloss": "The feast of Booths you shall make for yourself seven days … for YHWH your God will bless you … and you shall be altogether joyful",
+"claim": "Moses commands the seven-day feast of Booths at the ingathering from threshing floor and winepress, with rejoicing of all household members and dependants at the chosen place, because YHWH will bless all produce and work.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.23.34",
+"type": "repetition",
+"note": "חַג הַסֻּכּוֹת שִׁבְעַת יָמִים",
+"to": [
+"Lev.23.33a"
+]
+}
+],
+"flag": {
+"reason": "כִּי יְבָרֶכְךָ may be causal ('for he will bless') or temporal/conditional ('when he blesses')"
+},
+"keyTerms": [
+{
+"lemma": "סֻכָּה",
+"gloss": "booth"
+},
+{
+"lemma": "חַג",
+"gloss": "festival"
+},
+{
+"lemma": "שָׂמֵחַ",
+"gloss": "joyful"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Deut.16.16a",
+"ref": "Deut.16.16",
+"end": "Deut.16.17",
+"heb": "שָׁלוֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָל־זְכוּרְךָ אֶת־פְּנֵי יְהוָה אֱלֹהֶיךָ … וְלֹא יֵרָאֶה אֶת־פְּנֵי יְהוָה רֵיקָם",
+"gloss": "Three times in the year all your males shall appear (be seen) before the face of YHWH your God … and none shall appear before the face of YHWH empty",
+"claim": "Moses commands all males to appear before YHWH three times a year at the chosen place, at Unleavened Bread, Weeks and Booths, none empty-handed, each according to the gift of his hand and YHWH's blessing.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.23.17",
+"type": "repetition",
+"note": "שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָּל־זְכוּרְךָ",
+"to": [
+"Exod.23.14a"
+]
+},
+{
+"ref": "Exod.34.23",
+"type": "repetition",
+"note": "שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָּל־זְכוּרְךָ",
+"to": [
+"Exod.34.22a"
+]
+},
+{
+"ref": "Exod.23.15",
+"type": "repetition",
+"note": "וְלֹא־יֵרָאוּ פָנַי רֵיקָם",
+"to": [
+"Exod.23.14a"
+]
+}
+],
+"flag": {
+"reason": "Niphal vocalization יֵרָאֶה with direct object אֶת־פְּנֵי is syntactically awkward; a qal reading 'shall see the face of' fits the consonants"
+},
+"keyTerms": [
+{
+"lemma": "פַּעַם",
+"gloss": "time"
+},
+{
+"lemma": "רָאָה",
+"gloss": "appear"
+},
+{
+"lemma": "רֵיקָם",
+"gloss": "empty-handed"
+},
+{
+"lemma": "מַתָּנָה",
+"gloss": "gift"
+}
+]
+},
+{
+"id": "Deut.16.18a",
+"ref": "Deut.16.18",
+"end": "Deut.16.19",
+"heb": "שֹׁפְטִים וְשֹׁטְרִים תִּתֶּן־לְךָ … וְלֹא־תִקַּח שֹׁחַד כִּי הַשֹּׁחַד יְעַוֵּר עֵינֵי חֲכָמִים וִיסַלֵּף דִּבְרֵי צַדִּיקִם",
+"gloss": "Judges and officers you shall appoint for yourself … you shall not take a bribe, for the bribe blinds the eyes of the wise and twists the words of the righteous",
+"claim": "Moses commands appointment of judges and officers in all towns to judge with righteous judgment, forbidding perverting judgment, partiality and bribes, stating that a bribe blinds the eyes of the wise and subverts the words of the righteous.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.23.8",
+"type": "repetition",
+"note": "כִּי הַשֹּׁחַד יְעַוֵּר פִּקְחִים וִיסַלֵּף דִּבְרֵי צַדִּיקִים",
+"to": [
+"Exod.23.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "שֹׁטֵר",
+"gloss": "officer"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Deut.16.20a",
+"ref": "Deut.16.20",
+"end": "Deut.16.20",
+"heb": "צֶדֶק צֶדֶק תִּרְדֹּף לְמַעַן תִּחְיֶה וְיָרַשְׁתָּ אֶת־הָאָרֶץ",
+"gloss": "Righteousness, righteousness you shall pursue, so that you may live and possess the land",
+"claim": "Moses commands Israel to pursue righteousness, so that they may live and possess the land YHWH gives.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּחְיֶה וְיָרַשְׁתָּ אֶת־הָאָרֶץ",
+"gloss": "so that you may live and possess the land",
+"class": "purpose",
+"who": "Israel"
+}
+],
+"keyTerms": [
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Deut.16.21a",
+"ref": "Deut.16.21",
+"end": "Deut.16.22",
+"heb": "לֹא־תִטַּע לְךָ אֲשֵׁרָה כָּל־עֵץ אֵצֶל מִזְבַּח יְהוָה … וְלֹא־תָקִים לְךָ מַצֵּבָה אֲשֶׁר שָׂנֵא יְהוָה אֱלֹהֶיךָ",
+"gloss": "You shall not plant for yourself an Asherah, any tree, beside the altar of YHWH … and you shall not raise for yourself a pillar, which YHWH your God hates",
+"claim": "Moses forbids planting an Asherah or any tree beside YHWH's altar and raising a standing pillar, stating that YHWH hates the pillar.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.12.31",
+"type": "formula",
+"note": "אֲשֶׁר שָׂנֵא (YHWH hates)",
+"to": [
+"Deut.12.29a"
+]
+}
+],
+"metaCandidate": "Kuntillet Ajrud and Khirbet el-Qom inscriptions ('YHWH ... and his asherah'); standing stones at the Arad sanctuary",
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "corroborates",
+"note": "The Kuntillet 'Ajrud inscriptions ('YHWH of Samaria/Teman and his asherah') and Khirbet el-Qom inscription 3 corroborate that an asherah was associated with the cult of YHWH in Iron II, the very practice this law prohibits; scholars are divided whether asherah there is the goddess or a wooden cult symbol.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+},
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad Yahwistic sanctuary contained standing stones beside its altar and incense altars, directly corroborating the use of massebot in a Judahite Yahwistic cult place, the practice prohibited here; the number of stones and the date of the shrine's dismantling are debated.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "pillar"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+}
+]
+},
+{
+"id": "Deut.17.1a",
+"ref": "Deut.17.1",
+"end": "Deut.17.1",
+"heb": "לֹא־תִזְבַּח לַיהוָה אֱלֹהֶיךָ שׁוֹר וָשֶׂה אֲשֶׁר יִהְיֶה בוֹ מוּם … כִּי תוֹעֲבַת יְהוָה אֱלֹהֶיךָ הוּא",
+"gloss": "You shall not sacrifice to YHWH your God an ox or sheep in which there is a blemish … for it is an abomination of YHWH your God",
+"claim": "Moses forbids sacrificing a blemished ox or sheep, stating that it is an abomination to YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Lev.22.20",
+"type": "repetition",
+"note": "כֹּל אֲשֶׁר־בּוֹ מוּם לֹא תַקְרִיבוּ",
+"to": [
+"Lev.22.17a"
+]
+},
+{
+"ref": "Deut.15.21",
+"type": "repetition",
+"note": "מוּם ... לֹא תִזְבָּחֶנּוּ",
+"to": [
+"Deut.15.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "מוּם",
+"gloss": "blemish"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+]
+},
+{
+"id": "Deut.17.2a",
+"ref": "Deut.17.2",
+"end": "Deut.17.5",
+"heb": "אֲשֶׁר יַעֲשֶׂה אֶת־הָרַע בְּעֵינֵי יְהוָה־אֱלֹהֶיךָ לַעֲבֹר בְּרִיתוֹ וַיֵּלֶךְ וַיַּעֲבֹד אֱלֹהִים אֲחֵרִים … אוֹ לַיָּרֵחַ … אֲשֶׁר לֹא־צִוִּיתִי",
+"gloss": "Who does what is evil in the eyes of YHWH your God, transgressing his covenant, and goes and serves other gods … or the moon … which I did not command",
+"claim": "Moses rules that a man or woman found to have transgressed YHWH's covenant by serving other gods or the sun, moon or host of heaven, 'which I did not command', is, after careful inquiry confirms it, to be brought to the gates and stoned.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.13.15",
+"type": "repetition",
+"note": "וְהִנֵּה אֱמֶת נָכוֹן הַדָּבָר נֶעֶשְׂתָה הַתּוֹעֵבָה הַזֹּאת",
+"to": [
+"Deut.13.13a"
+]
+},
+{
+"ref": "Deut.4.19",
+"type": "repetition",
+"note": "הַשֶּׁמֶשׁ וְאֶת־הַיָּרֵחַ ... כֹּל צְבָא הַשָּׁמַיִם",
+"to": [
+"Deut.4.19a"
+]
+}
+],
+"metaCandidate": "Solar and lunar iconography on Iron Age Judahite seals; Assyrian astral cult",
+"flag": {
+"reason": "The 'I' of 'which I did not command' (לֹא־צִוִּיתִי) is ambiguous: Moses is speaking, but the phrase reads as YHWH's first-person voice; treated as a first-person divine-type statement within Moses' speech"
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian royal inscriptions invoke Shamash, Sin and Ishtar (Venus) and the stars, attesting a developed astral cult in the empire that dominated Judah in the eighth-seventh centuries; whether Assyria imposed astral worship on vassals is disputed (Cogan, McKay), and the witness does not attest Judahite practice directly.",
+"basis": "direct",
+"uncertain": true,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עָבַר",
+"gloss": "transgress"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "צָבָא",
+"gloss": "host"
+},
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Deut.17.6a",
+"ref": "Deut.17.6",
+"end": "Deut.17.7",
+"heb": "עַל־פִּי שְׁנַיִם עֵדִים אוֹ שְׁלֹשָׁה עֵדִים יוּמַת הַמֵּת לֹא יוּמַת עַל־פִּי עֵד אֶחָד",
+"gloss": "On the mouth of two witnesses or three witnesses the one to die shall be put to death; he shall not be put to death on the mouth of one witness",
+"claim": "Moses rules that a death sentence requires two or three witnesses, never one, and that the witnesses' hands are first in the execution, then all the people's, to burn out the evil.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "יַד הָעֵדִים תִּהְיֶה־בּוֹ בָרִאשֹׁנָה לַהֲמִיתוֹ וְיַד כָּל־הָעָם בָּאַחֲרֹנָה",
+"note": "order of execution: witnesses first, people last",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.19.15",
+"type": "repetition",
+"note": "עַל־פִּי שְׁנֵי עֵדִים אוֹ עַל־פִּי שְׁלֹשָׁה־עֵדִים",
+"to": [
+"Deut.19.15a"
+]
+},
+{
+"ref": "Num.35.30",
+"type": "repetition",
+"note": "וְעֵד אֶחָד לֹא־יַעֲנֶה בְנֶפֶשׁ לָמוּת",
+"to": [
+"Num.35.30a"
+]
+},
+{
+"ref": "Deut.13.10",
+"type": "formula",
+"note": "בָרִאשׁוֹנָה ... בָּאַחֲרֹנָה",
+"to": [
+"Deut.13.7a"
+]
+}
+],
+"metaCandidate": "ANE witness requirements (Laws of Hammurabi 9-11)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH relies on witnesses in property and capital cases (e.g. §9-11 on lost property and purchase before witnesses; §1-3 on unproven capital accusations), but sets no minimum of two or three witnesses for a death sentence and no role for witnesses in execution; context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "מוּת",
+"gloss": "put to death"
+},
+{
+"lemma": "בִּעֵר",
+"gloss": "purge"
+}
+]
+},
+{
+"id": "Deut.17.8a",
+"ref": "Deut.17.8",
+"end": "Deut.17.11",
+"heb": "כִּי יִפָּלֵא מִמְּךָ דָבָר לַמִּשְׁפָּט … וּבָאתָ אֶל־הַכֹּהֲנִים הַלְוִיִּם וְאֶל־הַשֹּׁפֵט … עַל־פִּי הַתּוֹרָה אֲשֶׁר יוֹרוּךָ … לֹא תָסוּר … יָמִין וּשְׂמֹאל",
+"gloss": "If a matter is too wondrous for you for judgment … you shall come to the Levitical priests and to the judge … according to the instruction which they teach you … you shall not turn aside right or left",
+"claim": "Moses rules that cases too hard for the local courts (blood, plea, assault) go to the Levitical priests and the judge of that time at the chosen place, and Israel must do according to the instruction (torah) and judgment they declare, turning neither right nor left.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.5.32",
+"type": "formula",
+"note": "לֹא תָסֻרוּ יָמִין וּשְׂמֹאל",
+"to": [
+"Deut.5.32a"
+]
+},
+{
+"ref": "Deut.17.20",
+"type": "formula",
+"note": "סוּר מִן־הַמִּצְוָה יָמִין וּשְׂמֹאול",
+"to": [
+"Deut.17.20a",
+"Deut.17.20b",
+"Deut.17.20c"
+]
+}
+],
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "נִפְלָא",
+"gloss": "too hard"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Deut.17.12a",
+"ref": "Deut.17.12",
+"end": "Deut.17.13",
+"heb": "וְהָאִישׁ אֲשֶׁר־יַעֲשֶׂה בְזָדוֹן לְבִלְתִּי שְׁמֹעַ אֶל־הַכֹּהֵן … וּמֵת הָאִישׁ הַהוּא",
+"gloss": "And the man who acts in presumption so as not to listen to the priest … that man shall die",
+"claim": "Moses rules that the man who presumptuously refuses to heed the priest serving YHWH there or the judge shall die, so the evil is burned out of Israel, and all the people will hear, fear and not act presumptuously again.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "יַעֲשֶׂה בְזָדוֹן לְבִלְתִּי שְׁמֹעַ",
+"gloss": "acts presumptuously in not listening",
+"class": "result",
+"who": "the presumptuous man"
+}
+],
+"links": [
+{
+"ref": "Deut.13.12",
+"type": "formula",
+"note": "יִשְׁמְעוּ וְיִרָאוּ",
+"to": [
+"Deut.13.11a"
+]
+},
+{
+"ref": "Deut.18.22",
+"type": "callback",
+"note": "בְּזָדוֹן (presumption)",
+"to": [
+"Deut.18.21a"
+]
+}
+],
+"flag": {
+"reason": "Here לְבִלְתִּי + infinitive specifies the content or outcome of the presumptuous act ('by not listening') rather than an intended aim; classed as result"
+},
+"keyTerms": [
+{
+"lemma": "זָדוֹן",
+"gloss": "presumption"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "בִּעֵר",
+"gloss": "purge"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.17.14a",
+"ref": "Deut.17.14",
+"end": "Deut.17.15",
+"heb": "וְאָמַרְתָּ אָשִׂימָה עָלַי מֶלֶךְ כְּכָל־הַגּוֹיִם … שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ אֲשֶׁר יִבְחַר יְהוָה אֱלֹהֶיךָ בּוֹ",
+"gloss": "And you say 'Let me set a king over me like all the nations' … you may surely set over you a king whom YHWH your God will choose",
+"claim": "Moses rules that when Israel in the land says it wants a king like all the surrounding nations, it may set over itself a king whom YHWH chooses, from among its brothers, not a foreigner.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "1Sam.8.5",
+"type": "repetition",
+"note": "שִׂימָה־לָּנוּ מֶלֶךְ ... כְּכָל־הַגּוֹיִם",
+"to": [
+"1Sam.8.4a"
+]
+},
+{
+"ref": "1Sam.8.20",
+"type": "repetition",
+"note": "כְּכָל־הַגּוֹיִם",
+"to": [
+"1Sam.8.19a"
+]
+}
+],
+"metaCandidate": "Comparative ANE kingship ideology and royal law",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "אָח",
+"gloss": "brother"
+},
+{
+"lemma": "נָכְרִי",
+"gloss": "foreigner"
+}
+]
+},
+{
+"id": "Deut.17.16a",
+"ref": "Deut.17.16",
+"end": "Deut.17.16",
+"heb": "רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים וְלֹא־יָשִׁיב אֶת־הָעָם מִצְרַיְמָה לְמַעַן הַרְבּוֹת סוּס וַיהוָה אָמַר לָכֶם לֹא תֹסִפוּן לָשׁוּב בַּדֶּרֶךְ הַזֶּה עוֹד",
+"gloss": "Only he shall not multiply horses for himself and shall not return the people to Egypt in order to multiply horses, and YHWH said to you: You shall not again return by this way",
+"claim": "Moses rules that the king shall not multiply horses nor send the people back to Egypt in order to multiply horses, citing that YHWH said to Israel they shall never again return that way.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הַרְבּוֹת סוּס",
+"gloss": "in order to multiply horses",
+"class": "purpose",
+"who": "the king (forbidden purpose)"
+}
+],
+"links": [
+{
+"ref": "Deut.28.68",
+"type": "repetition",
+"note": "בַּדֶּרֶךְ אֲשֶׁר אָמַרְתִּי לְךָ לֹא־תֹסִיף עוֹד לִרְאֹתָהּ",
+"to": [
+"Deut.28.68a"
+]
+},
+{
+"ref": "Exod.14.13",
+"type": "back_reference",
+"note": "לֹא תֹסִפוּ ... עוֹד (nearest earlier 'never again' wording concerning Egypt)",
+"to": [
+"Exod.14.13a"
+]
+}
+],
+"metaCandidate": "Egyptian horse trade with Levantine states; 1 Kgs 10:28-29 horses from Egypt and Kue",
+"flag": {
+"reason": "The quoted YHWH saying is not found verbatim earlier in the Torah; the back-reference to Exod.14.13 is approximate"
+},
+"keyTerms": [
+{
+"lemma": "סוּס",
+"gloss": "horse"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.17.16a -> Exod.14.13: לֹא תֹסִפוּ"
+]
+},
+{
+"id": "Deut.17.17a",
+"ref": "Deut.17.17",
+"end": "Deut.17.17",
+"heb": "וְלֹא יַרְבֶּה־לּוֹ נָשִׁים וְלֹא יָסוּר לְבָבוֹ וְכֶסֶף וְזָהָב לֹא יַרְבֶּה־לּוֹ מְאֹד",
+"gloss": "And he shall not multiply wives for himself, and his heart shall not turn aside, and silver and gold he shall not multiply for himself greatly",
+"claim": "Moses rules that the king shall not multiply wives, lest his heart turn aside, nor greatly multiply silver and gold.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "1Kgs.11.3",
+"type": "callback",
+"note": "נָשִׁים ... וַיַּטּוּ נָשָׁיו אֶת־לִבּוֹ",
+"to": [
+"1Kgs.11.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָשִׁים",
+"gloss": "wives"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Deut.17.18a",
+"ref": "Deut.17.18",
+"end": "Deut.17.19",
+"heb": "וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת עַל־סֵפֶר … וְקָרָא בוֹ כָּל־יְמֵי חַיָּיו לְמַעַן יִלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהָיו",
+"gloss": "And he shall write for himself a copy of this instruction on a scroll … and he shall read in it all the days of his life, so that he may learn to fear YHWH his God",
+"claim": "Moses rules that the enthroned king is to write for himself a copy of 'this torah' on a scroll from before the Levitical priests and read it all his life, so that he learns to fear YHWH and keep all the words of this torah and these statutes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהָיו",
+"gloss": "so that he may learn to fear YHWH his God",
+"class": "purpose",
+"who": "the king"
+}
+],
+"links": [
+{
+"ref": "Deut.14.23",
+"type": "formula",
+"note": "לְמַעַן תִּלְמַד לְיִרְאָה אֶת־יְהוָה",
+"to": [
+"Deut.14.22a"
+]
+},
+{
+"ref": "Deut.31.9",
+"type": "callback",
+"note": "וַיִּכְתֹּב מֹשֶׁה אֶת־הַתּוֹרָה הַזֹּאת ... אֶל־הַכֹּהֲנִים",
+"to": [
+"Deut.31.9a"
+]
+},
+{
+"ref": "Josh.8.32",
+"type": "repetition",
+"note": "מִשְׁנֵה תּוֹרַת מֹשֶׁה",
+"to": [
+"Josh.8.30a"
+]
+}
+],
+"divergence": "LXX renders מִשְׁנֵה הַתּוֹרָה הַזֹּאת as 'this second law (deuteronomion)' (unverified)",
+"flag": {
+"reason": "מִשְׁנֵה may mean 'copy' or 'second/repetition'"
+},
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "scroll"
+},
+{
+"lemma": "קָרָא",
+"gloss": "read"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.17.20a",
+"ref": "Deut.17.20",
+"end": "Deut.17.20",
+"heb": "לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו",
+"gloss": "so that his heart not be raised above his brothers",
+"claim": "Moses states that the king's reading of the torah is so that his heart not be lifted above his brothers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי רוּם־לְבָבוֹ מֵאֶחָיו",
+"gloss": "so that his heart not be raised above his brothers",
+"class": "negative_purpose",
+"who": "the king"
+}
+],
+"priority": {
+"heb": "רוּם־לְבָבוֹ מֵאֶחָיו",
+"note": "the text forbids the king to set himself above his brothers",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "רוּם",
+"gloss": "be lifted up"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "אָח",
+"gloss": "brother"
+}
+]
+},
+{
+"id": "Deut.17.20b",
+"ref": "Deut.17.20",
+"end": "Deut.17.20",
+"heb": "וּלְבִלְתִּי סוּר מִן־הַמִּצְוָה יָמִין וּשְׂמֹאול",
+"gloss": "and so as not to turn aside from the commandment right or left",
+"claim": "Moses states that the reading is also so that the king not turn from the commandment to right or left.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "וּלְבִלְתִּי סוּר מִן־הַמִּצְוָה",
+"gloss": "and so as not to turn from the commandment",
+"class": "negative_purpose",
+"who": "the king"
+}
+],
+"links": [
+{
+"ref": "Deut.17.11",
+"type": "formula",
+"note": "לֹא תָסוּר ... יָמִין וּשְׂמֹאל",
+"to": [
+"Deut.17.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סוּר",
+"gloss": "turn aside"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "Deut.17.20c",
+"ref": "Deut.17.20",
+"end": "Deut.17.20",
+"heb": "לְמַעַן יַאֲרִיךְ יָמִים עַל־מַמְלַכְתּוֹ הוּא וּבָנָיו בְּקֶרֶב יִשְׂרָאֵל",
+"gloss": "so that he may prolong days over his kingdom, he and his sons, in the midst of Israel",
+"claim": "Moses states that the king's adherence is so that he and his sons may have long days over his kingdom in Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יַאֲרִיךְ יָמִים עַל־מַמְלַכְתּוֹ",
+"gloss": "so that he may lengthen days over his kingdom",
+"class": "purpose",
+"who": "the king"
+}
+],
+"keyTerms": [
+{
+"lemma": "אָרַךְ",
+"gloss": "prolong"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Deut.18.1a",
+"ref": "Deut.18.1",
+"end": "Deut.18.2",
+"heb": "לֹא־יִהְיֶה לַכֹּהֲנִים הַלְוִיִּם כָּל־שֵׁבֶט לֵוִי חֵלֶק וְנַחֲלָה … יְהוָה הוּא נַחֲלָתוֹ כַּאֲשֶׁר דִּבֶּר־לוֹ",
+"gloss": "There shall be to the Levitical priests, the whole tribe of Levi, no portion and inheritance … YHWH, he is his inheritance, as he spoke to him",
+"claim": "Moses states that the Levitical priests, the whole tribe of Levi, have no portion or inheritance with Israel but eat YHWH's fire-offerings, YHWH himself being their inheritance as he told them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Num.18.20",
+"type": "back_reference",
+"note": "אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ",
+"to": [
+"Num.18.19a"
+]
+},
+{
+"ref": "Deut.10.9",
+"type": "repetition",
+"note": "יְהוָה הוּא נַחֲלָתוֹ כַּאֲשֶׁר דִּבֶּר",
+"to": [
+"Deut.10.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "אִשֶּׁה",
+"gloss": "fire offering"
+}
+]
+},
+{
+"id": "Deut.18.3a",
+"ref": "Deut.18.3",
+"end": "Deut.18.5",
+"heb": "וְזֶה יִהְיֶה מִשְׁפַּט הַכֹּהֲנִים … הַזְּרֹעַ וְהַלְּחָיַיִם וְהַקֵּבָה … כִּי בוֹ בָּחַר יְהוָה אֱלֹהֶיךָ מִכָּל־שְׁבָטֶיךָ",
+"gloss": "And this shall be the due of the priests … the shoulder and the two cheeks and the stomach … for him YHWH your God chose from all your tribes",
+"claim": "Moses specifies the priests' due from sacrificers (shoulder, cheeks, stomach) and the first of grain, wine, oil and fleece, because YHWH chose Levi from all tribes to stand and minister in YHWH's name, he and his sons, always.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בוֹ בָּחַר יְהוָה ... לַעֲמֹד לְשָׁרֵת",
+"gloss": "for YHWH chose him to stand to minister",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Priestly prebends in ANE temple economies; Phoenician sacrificial tariffs (Marseilles tariff)",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "due"
+},
+{
+"lemma": "זְרוֹעַ",
+"gloss": "shoulder"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "first"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+}
+]
+},
+{
+"id": "Deut.18.6a",
+"ref": "Deut.18.6",
+"end": "Deut.18.8",
+"heb": "וְכִי־יָבֹא הַלֵּוִי מֵאַחַד שְׁעָרֶיךָ … וְשֵׁרֵת בְּשֵׁם יְהוָה אֱלֹהָיו … חֵלֶק כְּחֵלֶק יֹאכֵלוּ לְבַד מִמְכָּרָיו עַל־הָאָבוֹת",
+"gloss": "And if the Levite comes from one of your gates … and ministers in the name of YHWH his God … portion like portion they shall eat, besides his sales according to the fathers",
+"claim": "Moses rules that a Levite who comes from any town to the chosen place may minister there like his fellow Levites and receive an equal share, apart from what he has from sales of patrimony.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"flag": {
+"reason": "לְבַד מִמְכָּרָיו עַל־הָאָבוֹת is obscure (proceeds of sale of family property? another arrangement?)"
+},
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "שֵׁרֵת",
+"gloss": "minister"
+},
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+}
+]
+},
+{
+"id": "Deut.18.9a",
+"ref": "Deut.18.9",
+"end": "Deut.18.12",
+"heb": "לֹא־תִלְמַד לַעֲשׂוֹת כְּתוֹעֲבֹת הַגּוֹיִם הָהֵם … וּבִגְלַל הַתּוֹעֵבֹת הָאֵלֶּה יְהוָה אֱלֹהֶיךָ מוֹרִישׁ אוֹתָם מִפָּנֶיךָ",
+"gloss": "You shall not learn to do according to the abominations of those nations … and on account of these abominations YHWH your God is dispossessing them from before you",
+"claim": "Moses forbids passing son or daughter through fire, divination, soothsaying, augury, sorcery, charming, consulting ghost or familiar spirit and inquiring of the dead, stating that all who do these are an abomination to YHWH and that because of these abominations YHWH dispossesses the nations before Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וּבִגְלַל הַתּוֹעֵבֹת הָאֵלֶּה יְהוָה אֱלֹהֶיךָ מוֹרִישׁ אוֹתָם",
+"gloss": "on account of these abominations YHWH dispossesses them",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.18.21",
+"type": "callback",
+"note": "לְהַעֲבִיר (passing children)",
+"to": [
+"Lev.18.21a"
+]
+},
+{
+"ref": "Lev.19.31",
+"type": "repetition",
+"note": "אֹבֹת ... יִדְּעֹנִים",
+"to": [
+"Lev.19.30a"
+]
+},
+{
+"ref": "Deut.9.4",
+"type": "repetition",
+"note": "וּבְרִשְׁעַת הַגּוֹיִם הָאֵלֶּה יְהוָה מוֹרִישָׁם מִפָּנֶיךָ",
+"to": [
+"Deut.9.4a"
+]
+}
+],
+"metaCandidate": "Mesopotamian divination and necromancy literature (omen series, ghost-raising rituals); Mari prophetic letters",
+"flag": {
+"reason": "Exact distinctions among the divinatory terms (קֹסֵם, מְעוֹנֵן, מְנַחֵשׁ, מְכַשֵּׁף, חֹבֵר חָבֶר, אוֹב, יִדְּעֹנִי) are uncertain"
+},
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters attest extispicy by baru-diviners, dream reports and prophetic utterances by apilum and muhhum, directly corroborating the currency of divination and intermediary practices in the Amorite milieu; prophecy of the Mari type is closer to what Deut 18:15-22 permits, and necromancy is not prominent in the Mari archive.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "קֶסֶם",
+"gloss": "divination"
+},
+{
+"lemma": "כִּשֵּׁף",
+"gloss": "practice sorcery"
+},
+{
+"lemma": "אוֹב",
+"gloss": "ghost"
+}
+]
+},
+{
+"id": "Deut.18.13a",
+"ref": "Deut.18.13",
+"end": "Deut.18.14",
+"heb": "תָּמִים תִּהְיֶה עִם יְהוָה אֱלֹהֶיךָ … וְאַתָּה לֹא כֵן נָתַן לְךָ יְהוָה אֱלֹהֶיךָ",
+"gloss": "Whole you shall be with YHWH your God … and as for you, not so has YHWH your God given to you",
+"claim": "Moses commands Israel to be whole with YHWH and states that, whereas the nations listen to soothsayers and diviners, YHWH has not granted Israel to do so.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Gen.17.1",
+"type": "formula",
+"note": "וֶהְיֵה תָמִים",
+"to": [
+"Gen.17.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תָּמִים",
+"gloss": "whole"
+},
+{
+"lemma": "קֹסֵם",
+"gloss": "diviner"
+},
+{
+"lemma": "עֹנֵן",
+"gloss": "soothsayer"
+}
+]
+},
+{
+"id": "Deut.18.15a",
+"ref": "Deut.18.15",
+"end": "Deut.18.15",
+"heb": "נָבִיא מִקִּרְבְּךָ מֵאַחֶיךָ כָּמֹנִי יָקִים לְךָ יְהוָה אֱלֹהֶיךָ אֵלָיו תִּשְׁמָעוּן",
+"gloss": "A prophet from your midst, from your brothers, like me, YHWH your God will raise up for you; to him you shall listen",
+"claim": "Moses states that YHWH will raise up for Israel a prophet from among their brothers like Moses himself, to whom they must listen; Moses thereby describes himself as a prophet.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_purposes",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "promise/prophetic announcement",
+"criterion": "verbless and imperfect clauses announcing a future act of YHWH, followed by a command"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.18.18",
+"type": "repetition",
+"note": "נָבִיא אָקִים לָהֶם מִקֶּרֶב אֲחֵיהֶם כָּמוֹךָ",
+"to": [
+"Deut.18.18a"
+]
+},
+{
+"ref": "Deut.34.10",
+"type": "callback",
+"note": "וְלֹא־קָם נָבִיא עוֹד בְּיִשְׂרָאֵל כְּמֹשֶׁה",
+"to": [
+"Deut.34.10a"
+]
+}
+],
+"flag": {
+"reason": "Whether נָבִיא denotes one figure or a succession of prophets is not determined by the syntax"
+},
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "קוּם",
+"gloss": "raise up"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Deut.18.16a",
+"ref": "Deut.18.16",
+"end": "Deut.18.16",
+"heb": "לֹא אֹסֵף לִשְׁמֹעַ אֶת־קוֹל יְהוָה אֱלֹהָי וְאֶת־הָאֵשׁ הַגְּדֹלָה הַזֹּאת לֹא־אֶרְאֶה עוֹד וְלֹא אָמוּת",
+"gloss": "Let me not again hear the voice of YHWH my God, and this great fire let me not see any more, that I may not die",
+"claim": "Moses recalls that at Horeb on the day of assembly Israel asked YHWH that they not again hear his voice or see the great fire lest they die; the promised prophet accords with that request.",
+"speaker": {
+"type": "human",
+"name": "Israel at Horeb (quoted by Moses)",
+"mediator": null
+},
+"addressee": "YHWH (recalled before Israel)",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Israel at Horeb (quoted by Moses)",
+"ref": "Deut.18.17",
+"note": "YHWH says of this speech: הֵיטִיבוּ אֲשֶׁר דִּבֵּרוּ ('they have done well in what they spoke')"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "recalled speech",
+"criterion": "Moses quotes Israel's earlier words introduced by לֵאמֹר"
+},
+"setting": "Horeb, day of the assembly (recalled)",
+"links": [
+{
+"ref": "Deut.5.25",
+"type": "back_reference",
+"note": "תֹאכְלֵנוּ הָאֵשׁ הַגְּדֹלָה הַזֹּאת ... לִשְׁמֹעַ אֶת־קוֹל יְהוָה ... וָמָתְנוּ",
+"to": [
+"Deut.5.23a"
+]
+},
+{
+"ref": "Exod.20.19",
+"type": "back_reference",
+"note": "וְאַל־יְדַבֵּר עִמָּנוּ אֱלֹהִים פֶּן־נָמוּת",
+"to": [
+"Exod.20.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Deut.18.17a",
+"ref": "Deut.18.17",
+"end": "Deut.18.17",
+"heb": "וַיֹּאמֶר יְהוָה אֵלָי הֵיטִיבוּ אֲשֶׁר דִּבֵּרוּ",
+"gloss": "And YHWH said to me: They have done well in what they have spoken",
+"claim": "Moses reports that YHWH told him the people had spoken well in their request at Horeb; YHWH thereby evaluates the people's speech.",
+"speaker": {
+"type": "god",
+"name": "YHWH (quoted by Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "quoted divine speech",
+"criterion": "wayyiqtol 'wayyomer YHWH elay' introducing first-person speech of YHWH quoted by Moses"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Deut.5.28",
+"type": "repetition",
+"note": "הֵיטִיבוּ כָּל־אֲשֶׁר דִּבֵּרוּ",
+"to": [
+"Deut.5.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָטַב",
+"gloss": "do well"
+},
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Deut.18.18a",
+"ref": "Deut.18.18",
+"end": "Deut.18.19",
+"heb": "נָבִיא אָקִים לָהֶם … כָּמוֹךָ וְנָתַתִּי דְבָרַי בְּפִיו וְדִבֶּר אֲלֵיהֶם אֵת כָּל־אֲשֶׁר אֲצַוֶּנּוּ … אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ",
+"gloss": "A prophet I will raise up for them … like you, and I will put my words in his mouth, and he shall speak to them all that I command him … I myself will require it of him",
+"claim": "YHWH declares (quoted by Moses) that he will raise a prophet like Moses from among their brothers and put his words in his mouth so that he speaks all YHWH commands, and that YHWH himself will require it of anyone who does not listen to the words spoken in his name.",
+"speaker": {
+"type": "god",
+"name": "YHWH (quoted by Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "quoted divine speech",
+"criterion": "wayyiqtol 'wayyomer YHWH elay' introducing first-person speech of YHWH quoted by Moses"
+},
+"setting": "Horeb (recalled)",
+"purposes": [
+{
+"marker": "other",
+"heb": "אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ",
+"gloss": "I myself will require it from him",
+"class": "causal",
+"who": "YHWH (stated ground of future action)"
+}
+],
+"links": [
+{
+"ref": "Jer.1.9",
+"type": "repetition",
+"note": "נָתַתִּי דְבָרַי בְּפִיךָ",
+"to": [
+"Jer.1.9a"
+]
+},
+{
+"ref": "Deut.18.15",
+"type": "repetition",
+"note": "נָבִיא ... כָּמֹנִי יָקִים",
+"to": [
+"Deut.18.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+}
+]
+},
+{
+"id": "Deut.18.20a",
+"ref": "Deut.18.20",
+"end": "Deut.18.20",
+"heb": "אַךְ הַנָּבִיא אֲשֶׁר יָזִיד לְדַבֵּר דָּבָר בִּשְׁמִי אֵת אֲשֶׁר לֹא־צִוִּיתִיו לְדַבֵּר … וּמֵת הַנָּבִיא הַהוּא",
+"gloss": "But the prophet who presumes to speak a word in my name which I did not command him to speak … that prophet shall die",
+"claim": "YHWH declares (quoted by Moses) that a prophet who presumes to speak in YHWH's name what he did not command, or speaks in the name of other gods, shall die.",
+"speaker": {
+"type": "god",
+"name": "YHWH (quoted by Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"law",
+"the_text"
+],
+"form": {
+"label": "quoted divine speech",
+"criterion": "wayyiqtol 'wayyomer YHWH elay' introducing first-person speech of YHWH quoted by Moses"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Deut.13.6",
+"type": "callback",
+"note": "הַנָּבִיא הַהוּא ... יוּמָת",
+"to": [
+"Deut.13.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זִיד",
+"gloss": "presume"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Deut.18.21a",
+"ref": "Deut.18.21",
+"end": "Deut.18.22",
+"heb": "אֵיכָה נֵדַע אֶת־הַדָּבָר אֲשֶׁר לֹא־דִבְּרוֹ יְהוָה … וְלֹא־יִהְיֶה הַדָּבָר וְלֹא יָבוֹא הוּא הַדָּבָר אֲשֶׁר לֹא־דִבְּרוֹ יְהוָה בְּזָדוֹן דִּבְּרוֹ הַנָּבִיא",
+"gloss": "How shall we know the word which YHWH has not spoken? … and the word does not happen and does not come, that is the word which YHWH did not speak; in presumption the prophet spoke it",
+"claim": "The text states that if Israel asks how to know a word YHWH has not spoken, a word spoken by a prophet in YHWH's name that does not happen or come about is one YHWH did not speak; the prophet spoke it presumptuously and is not to be feared.",
+"speaker": {
+"type": "prophet",
+"name": "Moses (possibly continuing YHWH's quoted speech)",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"the_text",
+"law",
+"god_nature"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.18.20",
+"type": "repetition",
+"note": "יָזִיד / בְּזָדוֹן ... הַנָּבִיא",
+"to": [
+"Deut.18.20a"
+]
+},
+{
+"ref": "Jer.28.9",
+"type": "formula",
+"note": "בְּבֹא דְּבַר הַנָּבִיא יִוָּדַע הַנָּבִיא",
+"to": [
+"Jer.28.5a"
+]
+}
+],
+"flag": {
+"reason": "Speaker uncertain: YHWH's quoted speech (18.17-20) may continue into 18.21-22, which addresses Israel in 2ms; the entry contains the text's evaluation of a speaker (בְּזָדוֹן דִּבְּרוֹ הַנָּבִיא)"
+},
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "זָדוֹן",
+"gloss": "presumption"
+},
+{
+"lemma": "גּוּר",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.19.1a",
+"ref": "Deut.19.1",
+"end": "Deut.19.3",
+"heb": "שָׁלוֹשׁ עָרִים תַּבְדִּיל לָךְ … תָּכִין לְךָ הַדֶּרֶךְ וְשִׁלַּשְׁתָּ אֶת־גְּבוּל אַרְצְךָ … וְהָיָה לָנוּס שָׁמָּה כָּל־רֹצֵחַ",
+"gloss": "Three cities you shall separate for yourself … you shall prepare the road and divide into three the territory of your land … and it shall be for every manslayer to flee there",
+"claim": "Moses commands that, after YHWH cuts off the nations, Israel set apart three cities in the land, prepare the road and divide the territory in three, so that any manslayer may flee there.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Num.35.11",
+"type": "repetition",
+"note": "עָרִים ... וְנָס שָׁמָּה רֹצֵחַ",
+"to": [
+"Num.35.9a"
+]
+},
+{
+"ref": "Deut.4.41",
+"type": "callback",
+"note": "יַבְדִּיל ... שָׁלֹשׁ עָרִים (cities east of the Jordan)",
+"to": [
+"Deut.4.41a"
+]
+}
+],
+"metaCandidate": "ANE asylum practices; Laws of Hammurabi 206-207 (unintentional killing)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §206-207 distinguish unintentional killing in a brawl and mitigate the penalty upon oath, corroborating the distinction underlying asylum for the inadvertent slayer; LH knows no cities of refuge.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עִיר",
+"gloss": "city"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "road"
+},
+{
+"lemma": "רֹצֵחַ",
+"gloss": "slayer"
+}
+]
+},
+{
+"id": "Deut.19.4a",
+"ref": "Deut.19.4",
+"end": "Deut.19.7",
+"heb": "וְזֶה דְּבַר הָרֹצֵחַ … אֲשֶׁר יַכֶּה אֶת־רֵעֵהוּ בִּבְלִי־דַעַת … וְנָשַׁל הַבַּרְזֶל מִן־הָעֵץ … פֶּן־יִרְדֹּף גֹּאֵל הַדָּם",
+"gloss": "And this is the case of the manslayer … who strikes his neighbour without knowing … and the iron slips from the wood … lest the avenger of blood pursue",
+"claim": "Moses explains that a manslayer who kills unintentionally and without prior hatred (e.g. an axe-head flying off while cutting wood) may flee to one of the cities and live, lest the avenger of blood, hot of heart, overtake him on a long road and kill one not deserving death; therefore Moses commands the three cities.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יִרְדֹּף גֹּאֵל הַדָּם",
+"gloss": "lest the avenger of blood pursue",
+"class": "negative_purpose",
+"who": "Moses / Israel"
+}
+],
+"links": [
+{
+"ref": "Deut.4.42",
+"type": "repetition",
+"note": "בִּבְלִי־דַעַת וְהוּא לֹא־שֹׂנֵא לוֹ מִתְּמֹל שִׁלְשֹׁם",
+"to": [
+"Deut.4.41a"
+]
+},
+{
+"ref": "Num.35.12",
+"type": "formula",
+"note": "גֹּאֵל",
+"to": [
+"Num.35.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רֹצֵחַ",
+"gloss": "slayer"
+},
+{
+"lemma": "בִּבְלִי דַעַת",
+"gloss": "unintentionally"
+},
+{
+"lemma": "בַּרְזֶל",
+"gloss": "axe-head"
+},
+{
+"lemma": "גֹּאֵל הַדָּם",
+"gloss": "blood-redeemer"
+}
+]
+},
+{
+"id": "Deut.19.8a",
+"ref": "Deut.19.8",
+"end": "Deut.19.10",
+"heb": "וְאִם־יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ כַּאֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ … וְיָסַפְתָּ לְךָ עוֹד שָׁלֹשׁ עָרִים … וְלֹא יִשָּׁפֵךְ דָּם נָקִי",
+"gloss": "And if YHWH your God enlarges your border as he swore to your fathers … then you shall add for yourself three more cities … and innocent blood shall not be shed",
+"claim": "Moses rules that if YHWH enlarges the border as sworn to the fathers and gives all the promised land, provided Israel keeps the commandment to love YHWH and walk in his ways, three more cities are to be added, so that innocent blood is not shed and bloodguilt not come on Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא יִשָּׁפֵךְ דָּם נָקִי",
+"gloss": "and innocent blood shall not be shed",
+"class": "negative_purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Deut.12.20",
+"type": "repetition",
+"note": "יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ",
+"to": [
+"Deut.12.20a"
+]
+},
+{
+"ref": "Exod.34.24",
+"type": "back_reference",
+"note": "וְהִרְחַבְתִּי אֶת־גְּבֻלֶךָ",
+"to": [
+"Exod.34.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "דָּם נָקִי",
+"gloss": "innocent blood"
+}
+]
+},
+{
+"id": "Deut.19.11a",
+"ref": "Deut.19.11",
+"end": "Deut.19.13",
+"heb": "וְכִי־יִהְיֶה אִישׁ שֹׂנֵא לְרֵעֵהוּ וְאָרַב לוֹ … וְנָתְנוּ אֹתוֹ בְּיַד גֹּאֵל הַדָּם וָמֵת לֹא־תָחוֹס עֵינְךָ עָלָיו",
+"gloss": "And if a man hates his neighbour and lies in wait for him … and they give him into the hand of the blood-avenger and he dies; your eye shall not pity him",
+"claim": "Moses rules that a man who kills his neighbour out of hatred and ambush and flees to a refuge city is to be fetched by his city's elders and handed to the avenger of blood to die, without pity, to burn out innocent blood from Israel, 'and it will be good for you'.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Num.35.20",
+"type": "callback",
+"note": "בְּשִׂנְאָה (killing out of hatred)",
+"to": [
+"Num.35.16a"
+]
+},
+{
+"ref": "Deut.19.21",
+"type": "formula",
+"note": "וְלֹא תָחוֹס עֵינֶךָ",
+"to": [
+"Deut.19.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "אָרַב",
+"gloss": "ambush"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "גֹּאֵל הַדָּם",
+"gloss": "blood-redeemer"
+}
+]
+},
+{
+"id": "Deut.19.14a",
+"ref": "Deut.19.14",
+"end": "Deut.19.14",
+"heb": "לֹא תַסִּיג גְּבוּל רֵעֲךָ אֲשֶׁר גָּבְלוּ רִאשֹׁנִים בְּנַחֲלָתְךָ",
+"gloss": "You shall not move back your neighbour's boundary which the former ones set in your inheritance",
+"claim": "Moses forbids moving a neighbour's boundary set by former generations in the inheritance in the land YHWH gives.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.27.17",
+"type": "repetition",
+"note": "אָרוּר מַסִּיג גְּבוּל רֵעֵהוּ",
+"to": [
+"Deut.27.16a"
+]
+},
+{
+"ref": "Prov.22.28",
+"type": "repetition",
+"note": "אַל־תַּסֵּג גְּבוּל עוֹלָם אֲשֶׁר עָשׂוּ אֲבוֹתֶיךָ",
+"to": [
+"Prov.22.28a"
+]
+}
+],
+"metaCandidate": "Babylonian kudurru boundary stones with curses; Instruction of Amenemope ch. 6",
+"flag": {
+"reason": "רִאשֹׁנִים ('former ones') have set boundaries in a land not yet entered; the temporal perspective is noted"
+},
+"meta": [
+{
+"key": "kudurru",
+"relation": "corroborates",
+"note": "Kassite and later Babylonian kudurrus record land grants and invoke divine curses on anyone who removes the stone or alters the boundary, directly corroborating the sanctity of boundary markers in Mesopotamia; that concerns the practice, not the Israelite rule.",
+"basis": "direct",
+"uncertain": false,
+"name": "Babylonian kudurru boundary stones",
+"tier": 2
+},
+{
+"key": "egyptian_instructions",
+"relation": "corroborates",
+"note": "The Instruction of Amenemope ch. 6 (vii 12-15) commands 'do not remove the boundary stone on the boundaries of the arable land', directly corroborating the prohibition of moving a neighbour's boundary as a known ethical norm.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian wisdom instructions (Amenemope, Merikare, Ptahhotep, Eloquent Peasant)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הִסִּיג",
+"gloss": "move"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "boundary"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "neighbor"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Deut.19.15a",
+"ref": "Deut.19.15",
+"end": "Deut.19.15",
+"heb": "לֹא־יָקוּם עֵד אֶחָד בְּאִישׁ לְכָל־עָוֺן … עַל־פִּי שְׁנֵי עֵדִים אוֹ עַל־פִּי שְׁלֹשָׁה־עֵדִים יָקוּם דָּבָר",
+"gloss": "One witness shall not rise against a man for any iniquity … on the mouth of two witnesses or on the mouth of three witnesses a matter shall stand",
+"claim": "Moses rules that no single witness suffices for any iniquity or sin; a matter is established by two or three witnesses.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.17.6",
+"type": "repetition",
+"note": "עַל־פִּי שְׁנַיִם עֵדִים אוֹ שְׁלֹשָׁה עֵדִים",
+"to": [
+"Deut.17.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "עָוֺן",
+"gloss": "iniquity"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Deut.19.16a",
+"ref": "Deut.19.16",
+"end": "Deut.19.19",
+"heb": "כִּי־יָקוּם עֵד־חָמָס בְּאִישׁ … וְהִנֵּה עֵד־שֶׁקֶר הָעֵד שֶׁקֶר עָנָה בְאָחִיו וַעֲשִׂיתֶם לוֹ כַּאֲשֶׁר זָמַם לַעֲשׂוֹת לְאָחִיו",
+"gloss": "If a violent witness rises against a man … and behold, the witness is a false witness, he has answered falsely against his brother, then you shall do to him as he plotted to do to his brother",
+"claim": "Moses rules that when a malicious witness accuses a man, both parties stand before YHWH, the priests and judges; if inquiry shows he testified falsely, he receives what he plotted to do to his brother, burning out the evil.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.20.16",
+"type": "repetition",
+"note": "לֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר",
+"to": [
+"Exod.20.16a"
+]
+},
+{
+"ref": "Exod.23.1",
+"type": "repetition",
+"note": "עֵד חָמָס",
+"to": [
+"Exod.23.1a"
+]
+},
+{
+"ref": "Deut.13.6",
+"type": "repetition",
+"note": "סָרָה",
+"to": [
+"Deut.13.6a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 1-4 (false accuser bears the penalty of the charge); Lipit-Ishtar 17",
+"flag": {
+"reason": "Contains the law's evaluation of a hypothetical speaker: עֵד־שֶׁקֶר הָעֵד שֶׁקֶר עָנָה בְאָחִיו"
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §1 and §3 condemn to death one who brings an unproven capital charge or false testimony in a capital case, and §4 imposes the penalty of the case in property matters, directly corroborating the principle that the false witness suffers the penalty of the charge.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_lipit_ishtar",
+"relation": "corroborates",
+"note": "LL §17 provides that a man who accuses another without basis shall bear the penalty of the matter he alleged, corroborating the same principle of retaliatory penalty for false accusation.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Lipit-Ishtar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵד חָמָס",
+"gloss": "malicious witness"
+},
+{
+"lemma": "שֶׁקֶר",
+"gloss": "falsehood"
+},
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "זָמַם",
+"gloss": "plan"
+}
+]
+},
+{
+"id": "Deut.19.20a",
+"ref": "Deut.19.20",
+"end": "Deut.19.21",
+"heb": "וְהַנִּשְׁאָרִים יִשְׁמְעוּ וְיִרָאוּ … נֶפֶשׁ בְּנֶפֶשׁ עַיִן בְּעַיִן שֵׁן בְּשֵׁן יָד בְּיָד רֶגֶל בְּרָגֶל",
+"gloss": "And those who remain shall hear and fear … life for life, eye for eye, tooth for tooth, hand for hand, foot for foot",
+"claim": "Moses states that the rest will hear, fear and not again do such evil, and commands no pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְהַנִּשְׁאָרִים יִשְׁמְעוּ וְיִרָאוּ וְלֹא־יֹסִפוּ",
+"gloss": "and the remaining ones will hear and fear and not again do",
+"class": "result",
+"who": "the community"
+}
+],
+"links": [
+{
+"ref": "Exod.21.23",
+"type": "repetition",
+"note": "נֶפֶשׁ תַּחַת נָפֶשׁ עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן",
+"to": [
+"Exod.21.23a"
+]
+},
+{
+"ref": "Lev.24.20",
+"type": "repetition",
+"note": "עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן",
+"to": [
+"Lev.24.17a"
+]
+},
+{
+"ref": "Deut.13.12",
+"type": "formula",
+"note": "יִשְׁמְעוּ וְיִרָאוּ",
+"to": [
+"Deut.13.11a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 196-201 (talion)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §196-197 and §200 prescribe eye for eye, bone for bone and tooth for tooth between equals, corroborating the talion formula; LH §198-199 and §201 substitute payment for lower-status victims, a distinction absent from Deut 19:21.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+},
+{
+"lemma": "שֵׁן",
+"gloss": "tooth"
+},
+{
+"lemma": "חוּס",
+"gloss": "pity"
+}
+]
+},
+{
+"id": "Deut.20.1a",
+"ref": "Deut.20.1",
+"end": "Deut.20.1",
+"heb": "כִּי־תֵצֵא לַמִּלְחָמָה עַל־אֹיְבֶיךָ וְרָאִיתָ סוּס וָרֶכֶב עַם רַב מִמְּךָ לֹא תִירָא מֵהֶם כִּי־יְהוָה אֱלֹהֶיךָ עִמָּךְ",
+"gloss": "When you go out to war against your enemies and see horse and chariot, a people more numerous than you, you shall not fear them, for YHWH your God is with you",
+"claim": "Moses tells Israel not to fear an enemy with horses, chariots and greater numbers, because YHWH who brought them up from Egypt is with them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "עַם רַב מִמְּךָ",
+"note": "the enemy is described as more numerous than Israel; the text sets YHWH's presence against this",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.7.17",
+"type": "repetition",
+"note": "רַבִּים הַגּוֹיִם הָאֵלֶּה מִמֶּנִּי",
+"to": [
+"Deut.7.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "סוּס",
+"gloss": "horse"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Deut.20.2a",
+"ref": "Deut.20.2",
+"end": "Deut.20.4",
+"heb": "שְׁמַע יִשְׂרָאֵל אַתֶּם קְרֵבִים הַיּוֹם לַמִּלְחָמָה … כִּי יְהוָה אֱלֹהֵיכֶם הַהֹלֵךְ עִמָּכֶם לְהִלָּחֵם לָכֶם עִם־אֹיְבֵיכֶם לְהוֹשִׁיעַ אֶתְכֶם",
+"gloss": "Hear, Israel, you are drawing near today to battle … for YHWH your God is the one going with you to fight for you with your enemies, to save you",
+"claim": "In speech Moses prescribes for the priest before battle, the priest tells Israel not to be faint-hearted or afraid, because YHWH goes with them to fight for them against their enemies and save them.",
+"speaker": {
+"type": "human",
+"name": "the priest (speech prescribed by Moses)",
+"mediator": null
+},
+"addressee": "the army of Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prescribed speech",
+"criterion": "weqatal of speaking verb introducing direct speech assigned to an official"
+},
+"setting": "prescribed for the approach to battle",
+"links": [
+{
+"ref": "Deut.6.4",
+"type": "formula",
+"note": "שְׁמַע יִשְׂרָאֵל",
+"to": [
+"Deut.6.4a"
+]
+},
+{
+"ref": "Deut.1.30",
+"type": "repetition",
+"note": "יְהוָה ... הַהֹלֵךְ לִפְנֵיכֶם הוּא יִלָּחֵם לָכֶם",
+"to": [
+"Deut.1.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "רַךְ",
+"gloss": "faint"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Deut.20.5a",
+"ref": "Deut.20.5",
+"end": "Deut.20.9",
+"heb": "מִי־הָאִישׁ אֲשֶׁר בָּנָה בַיִת־חָדָשׁ וְלֹא חֲנָכוֹ יֵלֵךְ וְיָשֹׁב לְבֵיתוֹ פֶּן־יָמוּת בַּמִּלְחָמָה וְאִישׁ אַחֵר יַחְנְכֶנּוּ",
+"gloss": "Who is the man who has built a new house and not dedicated it? Let him go and return to his house, lest he die in the battle and another man dedicate it",
+"claim": "In speech Moses prescribes for the officers, men who have built an undedicated house, planted an unused vineyard or betrothed an untaken wife are sent home lest they die and another enjoy it, and the fearful are sent home lest they melt their brothers' hearts; then commanders are appointed.",
+"speaker": {
+"type": "human",
+"name": "the officers (speech prescribed by Moses)",
+"mediator": null
+},
+"addressee": "the army of Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "prescribed speech",
+"criterion": "weqatal of speaking verb introducing direct speech assigned to an official"
+},
+"setting": "prescribed for the mustering before battle",
+"links": [
+{
+"ref": "Deut.24.5",
+"type": "callback",
+"note": "newly married man exempt from the army (לֹא יֵצֵא בַּצָּבָא)",
+"to": [
+"Deut.24.5a"
+]
+},
+{
+"ref": "Deut.28.30",
+"type": "repetition",
+"note": "אִשָּׁה תְאָרֵשׂ ... בַּיִת תִּבְנֶה ... כֶּרֶם תִּטַּע",
+"to": [
+"Deut.28.30a"
+]
+}
+],
+"metaCandidate": "Ugaritic Kirta epic (KTU 1.14 II-IV) on the muster, including the newly married",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "complicates",
+"note": "In the Kirta epic's muster (KTU 1.14 II 47-50; IV 26-28) even the newly wed bridegroom goes out, leaving his wife to another, and the sick and blind are mobilised; this total levy is the reverse of the exemptions of Deut 20:5-8, although it is usually read as hyperbole and shares the motif of the bride left to another.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "חָנַךְ",
+"gloss": "dedicate"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "אֵרַשׂ",
+"gloss": "betroth"
+}
+]
+},
+{
+"id": "Deut.20.10a",
+"ref": "Deut.20.10",
+"end": "Deut.20.15",
+"heb": "וְקָרָאתָ אֵלֶיהָ לְשָׁלוֹם … וְהָיָה כָּל־הָעָם הַנִּמְצָא־בָהּ יִהְיוּ לְךָ לָמַס וַעֲבָדוּךָ … כֵּן תַּעֲשֶׂה לְכָל־הֶעָרִים הָרְחֹקֹת",
+"gloss": "Then you shall call to it for peace … and all the people found in it shall be for you forced labour and serve you … thus you shall do to all the cities that are far from you",
+"claim": "Moses rules that a besieged distant city is first offered peace; if it opens, its people become forced labour; if it resists, after YHWH gives it into Israel's hand, its males are struck and women, children, cattle and spoil taken; this applies to cities far away, not to cities of these nations.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"metaCandidate": "Assyrian royal inscriptions on terms for surrendering versus resisting cities; Amarna letters on corvée (mas)",
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "EA 365 (Biridiya of Megiddo) reports supplying corvée workers (massu) for fields at Shunem, corroborating forced labour (mas) as an institution in Late Bronze Canaan.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+},
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian annals repeatedly distinguish cities that submit (spared, laid under tribute and labour) from those that resist (stormed, men killed, women, children and livestock carried off), corroborating the practice of differentiated terms for surrendering and resisting cities.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "מַס",
+"gloss": "forced labor"
+},
+{
+"lemma": "צוּר",
+"gloss": "besiege"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+}
+]
+},
+{
+"id": "Deut.20.16a",
+"ref": "Deut.20.16",
+"end": "Deut.20.18",
+"heb": "לֹא תְחַיֶּה כָּל־נְשָׁמָה כִּי־הַחֲרֵם תַּחֲרִימֵם … לְמַעַן אֲשֶׁר לֹא־יְלַמְּדוּ אֶתְכֶם לַעֲשׂוֹת כְּכֹל תּוֹעֲבֹתָם",
+"gloss": "You shall not let any breath live, for you shall utterly devote them … so that they may not teach you to do according to all their abominations",
+"claim": "Moses commands that in the cities of the peoples YHWH gives as inheritance no breath be left alive: the Hittite, Amorite, Canaanite, Perizzite, Hivite and Jebusite are to be devoted as YHWH commanded, so that they do not teach Israel their abominations done for their gods and Israel sin against YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֲשֶׁר לֹא־יְלַמְּדוּ אֶתְכֶם לַעֲשׂוֹת כְּכֹל תּוֹעֲבֹתָם",
+"gloss": "so that they will not teach you to do according to all their abominations",
+"class": "negative_purpose",
+"who": "Israel (stated rationale of the command)"
+}
+],
+"links": [
+{
+"ref": "Deut.7.1",
+"type": "back_reference",
+"note": "הַחִתִּי ... וְהָאֱמֹרִי וְהַכְּנַעֲנִי וְהַפְּרִזִּי וְהַחִוִּי וְהַיְבוּסִי",
+"to": [
+"Deut.7.1a"
+]
+},
+{
+"ref": "Deut.7.2",
+"type": "back_reference",
+"note": "הַחֲרֵם תַּחֲרִים אֹתָם (כַּאֲשֶׁר צִוְּךָ)",
+"to": [
+"Deut.7.1a"
+]
+},
+{
+"ref": "Deut.18.9",
+"type": "repetition",
+"note": "לֹא־תִלְמַד לַעֲשׂוֹת כְּתוֹעֲבֹת הַגּוֹיִם",
+"to": [
+"Deut.18.9a"
+]
+}
+],
+"divergence": "LXX and SP add the Girgashite to the list in 20.17 (unverified)",
+"metaCandidate": "Mesha Stele (herem of Nebo); Late Bronze/Iron Age destruction layers in Canaan; Egyptian and Hittite records of Amorites and Hittites",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "Mesha Stele lines 14-17 record the killing of Nebo's entire population of men, women and children as devoted (hrm) to Ashtar-Kemosh, directly corroborating herem as total destruction of a population in the ninth-century Levant; it concerns the practice, not the peoples listed.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "נְשָׁמָה",
+"gloss": "breath"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.20.16a -> Deut.7.2: כַּאֲשֶׁר צִוְּךָ"
+]
+},
+{
+"id": "Deut.20.19a",
+"ref": "Deut.20.19",
+"end": "Deut.20.20",
+"heb": "לֹא־תַשְׁחִית אֶת־עֵצָהּ … כִּי מִמֶּנּוּ תֹאכֵל וְאֹתוֹ לֹא תִכְרֹת כִּי הָאָדָם עֵץ הַשָּׂדֶה לָבֹא מִפָּנֶיךָ בַּמָּצוֹר",
+"gloss": "You shall not destroy its trees … for from it you will eat and it you shall not cut down; for is the tree of the field a man, to come before you in the siege?",
+"claim": "Moses forbids cutting down fruit trees during a long siege, since Israel eats from them and the tree is not a human enemy to be besieged; trees known not to be food trees may be cut for siege works.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"metaCandidate": "Assyrian reliefs and annals of orchard destruction in sieges (Shalmaneser III, Sennacherib); Thutmose III's Megiddo campaign record",
+"flag": {
+"reason": "כִּי הָאָדָם עֵץ הַשָּׂדֶה is read as an unmarked rhetorical question; as vocalized it could also be a statement ('for man is the tree of the field')"
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Shalmaneser III's annals (841 BCE) record cutting down the orchards of Damascus, and Sargon II's Letter to Ashur describes felling Urartian orchards, corroborating the siege practice of destroying fruit trees which Deut 20:19-20 restricts; this attests the practice, not the restriction.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+},
+{
+"key": "egyptian_topographical_lists",
+"relation": "corroborates",
+"note": "The Annals of Thutmose III in the Karnak Hall of Annals (accompanying his topographical list) report that Megiddo was enclosed with a wall of timber from its fruit trees, corroborating the use of orchard trees for siege works in the fifteenth century BCE; the topographical list itself does not mention this.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian topographical lists (Thutmose III, Ramesses II, Shoshenq I)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵץ",
+"gloss": "tree"
+},
+{
+"lemma": "שִׁחֵת",
+"gloss": "destroy"
+},
+{
+"lemma": "מָצוֹר",
+"gloss": "siege"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut down"
+}
+]
+},
+{
+"id": "Deut.21.1a",
+"ref": "Deut.21.1",
+"end": "Deut.21.4",
+"heb": "כִּי־יִמָּצֵא חָלָל … לֹא נוֹדַע מִי הִכָּהוּ … וְלָקְחוּ זִקְנֵי הָעִיר הַהִוא עֶגְלַת בָּקָר … וְעָרְפוּ־שָׁם אֶת־הָעֶגְלָה בַּנָּחַל",
+"gloss": "If a slain one is found … it is not known who struck him … and the elders of that city shall take a heifer of the herd … and they shall break the heifer's neck there in the wadi",
+"claim": "Moses rules that when a slain person is found in the field with the killer unknown, elders and judges measure to the nearest city, whose elders take an unworked, unyoked heifer down to a perennial, untilled wadi and break its neck there.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"metaCandidate": "Laws of Hammurabi 23-24 (town liability for unsolved robbery/homicide); Hittite Laws IV; Ugaritic treaties on community liability for slain merchants",
+"flag": {
+"reason": "נַחַל אֵיתָן may mean 'ever-flowing wadi' or 'rough/rocky valley'"
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §23-24 make the city and its governor in whose territory a robbery or killing occurred, the culprit being unknown, compensate the victim or pay one mina of silver to his kin, corroborating communal liability for an unsolved killing; the rite of the heifer has no counterpart.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "HL §6 provides that when a person is found dead on another's property, the owner pays, and if the body is in open country the distance to the nearest village is measured and that village is liable, closely corroborating the measuring procedure for an unsolved homicide.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+},
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Ugarit legal texts and Hittite edicts (e.g. RS 17.146, RS 17.230) require the community where a foreign merchant was killed by unknown persons to pay compensation, corroborating communal liability for unsolved homicide in the Late Bronze Levant.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָלָל",
+"gloss": "slain"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "עֶגְלָה",
+"gloss": "heifer"
+},
+{
+"lemma": "עָרַף",
+"gloss": "break the neck"
+}
+]
+},
+{
+"id": "Deut.21.5a",
+"ref": "Deut.21.5",
+"end": "Deut.21.5",
+"heb": "וְנִגְּשׁוּ הַכֹּהֲנִים בְּנֵי לֵוִי כִּי בָם בָּחַר יְהוָה אֱלֹהֶיךָ לְשָׁרְתוֹ וּלְבָרֵךְ בְּשֵׁם יְהוָה וְעַל־פִּיהֶם יִהְיֶה כָּל־רִיב וְכָל־נָגַע",
+"gloss": "And the priests the sons of Levi shall draw near, for them YHWH your God chose to minister to him and to bless in the name of YHWH, and by their mouth shall be every dispute and every stroke",
+"claim": "Moses states that the priests, sons of Levi, approach because YHWH chose them to minister to him and bless in his name, and every dispute and assault is decided by their word.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בָם בָּחַר יְהוָה אֱלֹהֶיךָ לְשָׁרְתוֹ וּלְבָרֵךְ",
+"gloss": "for YHWH your God chose them to minister to him and to bless",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.10.8",
+"type": "repetition",
+"note": "לְשָׁרְתוֹ וּלְבָרֵךְ בִּשְׁמוֹ",
+"to": [
+"Deut.10.8a"
+]
+},
+{
+"ref": "Deut.18.5",
+"type": "repetition",
+"note": "כִּי בוֹ בָּחַר יְהוָה ... לְשָׁרֵת",
+"to": [
+"Deut.18.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "רִיב",
+"gloss": "dispute"
+}
+]
+}
+]

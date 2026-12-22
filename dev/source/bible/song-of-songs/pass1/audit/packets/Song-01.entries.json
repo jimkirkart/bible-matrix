@@ -1,0 +1,2010 @@
+[
+{
+"id": "Song.1.1a",
+"ref": "Song.1.1",
+"end": "Song.1.1",
+"heb": "שִׁיר הַשִּׁירִים אֲשֶׁר לִשְׁלֹמֹה",
+"gloss": "The song of songs, which is Solomon's",
+"claim": "The superscription names the work the song of songs and connects it with Solomon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "nominal title line preceding the poems"
+},
+"setting": "Title of the book",
+"priority": {
+"kind": "ranking",
+"heb": "שִׁיר הַשִּׁירִים",
+"note": "Superlative construct: this song is presented as the supreme song among songs"
+},
+"links": [
+{
+"ref": "1Kgs.5.12",
+"type": "callback",
+"note": "שִׁיר attributed to Solomon (וַיְהִי שִׁירוֹ)",
+"to": [
+"1Kgs.5.12a"
+]
+}
+],
+"ambiguity": "אֲשֶׁר לִשְׁלֹמֹה may mean by, for, concerning or belonging to Solomon.",
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+},
+{
+"lemma": "שְׁלֹמֹה",
+"gloss": "Solomon"
+}
+]
+},
+{
+"id": "Song.1.2a",
+"ref": "Song.1.2",
+"end": "Song.1.4",
+"heb": "יִשָּׁקֵנִי מִנְּשִׁיקוֹת פִּיהוּ כִּי־טוֹבִים דֹּדֶיךָ מִיָּיִן … הֱבִיאַנִי הַמֶּלֶךְ חֲדָרָיו נָגִילָה וְנִשְׂמְחָה בָּךְ",
+"gloss": "Let him kiss me with the kisses of his mouth, for your love is better than wine … the king has brought me into his chambers; let us rejoice and be glad in you",
+"claim": "The woman longs for the man's kisses, states that his love is better than wine and his name like poured oil, that the maidens love him, and that the king has brought her into his chambers.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man (alternating third and second person)",
+"evaluations": [
+{
+"evaluator": "the woman",
+"of": "the man",
+"ref": "Song.1.3",
+"note": "His name is like poured oil; maidens love him; rightly (מֵישָׁרִים) they love him"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי־טוֹבִים דֹּדֶיךָ מִיָּיִן",
+"note": "His love is rated better than wine (repeated in 1.4 נַזְכִּירָה דֹדֶיךָ מִיַּיִן, 'we will praise your love more than wine')"
+},
+"links": [
+{
+"ref": "Song.4.10",
+"type": "repetition",
+"note": "טוֹב ... דֹּדִים מִיַּיִן",
+"to": [
+"Song.4.8a"
+]
+}
+],
+"divergence": "1.2 LXX reportedly reads 'your breasts' (μαστοί), i.e. דַּדֶּיךָ for דֹּדֶיךָ; unverified.",
+"ambiguity": "Shifts between him/you and I/we leave the voice of 1.4b (we) open.",
+"keyTerms": [
+{
+"lemma": "דּוֹד",
+"gloss": "love, lovemaking"
+},
+{
+"lemma": "נְשִׁיקָה",
+"gloss": "kiss"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Song.1.2a -> Song.4.10: טוֹב"
+]
+},
+{
+"id": "Song.1.5a",
+"ref": "Song.1.5",
+"end": "Song.1.6",
+"heb": "שְׁחוֹרָה אֲנִי וְנָאוָה בְּנוֹת יְרוּשָׁלִָם כְּאָהֳלֵי קֵדָר כִּירִיעוֹת שְׁלֹמֹה … בְּנֵי אִמִּי נִחֲרוּ־בִי שָׂמֻנִי נֹטֵרָה אֶת־הַכְּרָמִים כַּרְמִי שֶׁלִּי לֹא נָטָרְתִּי",
+"gloss": "Black am I and lovely, daughters of Jerusalem, like the tents of Kedar, like the curtains of Solomon … my mother's sons were angry with me; they set me keeper of the vineyards; my own vineyard I have not kept",
+"claim": "The woman tells the daughters of Jerusalem that she is black and lovely, darkened by the sun, and that her brothers in anger made her keeper of the vineyards so that she did not keep her own vineyard.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"evaluations": [
+{
+"evaluator": "the woman",
+"of": "herself",
+"ref": "Song.1.5",
+"note": "Black and lovely"
+},
+{
+"evaluator": "the woman",
+"of": "her mother's sons",
+"ref": "Song.1.6",
+"note": "They were angry with her"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"metaCandidate": "Qedar (Qedarite Arabs) in Assyrian and later records",
+"keyTerms": [
+{
+"lemma": "שָׁחֹר",
+"gloss": "black"
+},
+{
+"lemma": "נָאוֶה",
+"gloss": "lovely"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+}
+]
+},
+{
+"id": "Song.1.7a",
+"ref": "Song.1.7",
+"end": "Song.1.8",
+"heb": "הַגִּידָה לִּי שֶׁאָהֲבָה נַפְשִׁי אֵיכָה תִרְעֶה … אִם־לֹא תֵדְעִי לָךְ הַיָּפָה בַּנָּשִׁים צְאִי־לָךְ בְּעִקְבֵי הַצֹּאן",
+"gloss": "Tell me, you whom my soul loves, where do you pasture? … If you do not know, most beautiful among women, go out in the tracks of the flock",
+"claim": "The woman asks the one she loves where he pastures at noon so she need not wander among his companions' flocks; the reply tells her, the most beautiful among women, to follow the tracks of the flock and pasture her kids by the shepherds' tents.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man; then reply to the woman",
+"evaluations": [
+{
+"evaluator": "the respondent (the man or a group)",
+"of": "the woman",
+"ref": "Song.1.8",
+"note": "הַיָּפָה בַּנָּשִׁים, most beautiful among women"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"priority": {
+"kind": "ranking",
+"heb": "הַיָּפָה בַּנָּשִׁים",
+"note": "Superlative: she is the most beautiful among women"
+},
+"ambiguity": "The speaker of 1.8 (the man or the daughters) is not marked. כְּעֹטְיָה ('one veiled' or 'one wandering') is uncertain.",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "pasture, shepherd"
+},
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Song.1.9a",
+"ref": "Song.1.9",
+"end": "Song.1.11",
+"heb": "לְסֻסָתִי בְּרִכְבֵי פַרְעֹה דִּמִּיתִיךְ רַעְיָתִי … תּוֹרֵי זָהָב נַעֲשֶׂה־לָּךְ עִם נְקֻדּוֹת הַכָּסֶף",
+"gloss": "To a mare among Pharaoh's chariots I liken you, my companion … circlets of gold we will make for you with points of silver",
+"claim": "The man likens his companion to a mare among Pharaoh's chariots, praises her cheeks and neck with ornaments, and promises ornaments of gold and silver.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.1.10",
+"note": "Her cheeks are lovely (נָאווּ)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"metaCandidate": "Egyptian chariotry (New Kingdom chariot corps)",
+"ambiguity": "The 'we' of 1.11 is not identified.",
+"keyTerms": [
+{
+"lemma": "סוּסָה",
+"gloss": "mare"
+},
+{
+"lemma": "רַעְיָה",
+"gloss": "companion"
+},
+{
+"lemma": "פַּרְעֹה",
+"gloss": "Pharaoh"
+}
+]
+},
+{
+"id": "Song.1.12a",
+"ref": "Song.1.12",
+"end": "Song.1.14",
+"heb": "עַד־שֶׁהַמֶּלֶךְ בִּמְסִבּוֹ נִרְדִּי נָתַן רֵיחוֹ צְרוֹר הַמֹּר דּוֹדִי לִי … אֶשְׁכֹּל הַכֹּפֶר דּוֹדִי לִי בְּכַרְמֵי עֵין גֶּדִי",
+"gloss": "While the king was at his couch my nard gave its scent; a bundle of myrrh is my beloved to me … a cluster of henna is my beloved to me in the vineyards of En-gedi",
+"claim": "The woman says that while the king reclined her nard gave its fragrance, and that her beloved is to her a bundle of myrrh between her breasts and a cluster of henna from the vineyards of En-gedi.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem or reader",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"metaCandidate": "En-gedi excavations (perfume/balsam production)",
+"keyTerms": [
+{
+"lemma": "נֵרְדְּ",
+"gloss": "nard"
+},
+{
+"lemma": "מֹר",
+"gloss": "myrrh"
+},
+{
+"lemma": "כֹּפֶר",
+"gloss": "henna"
+}
+]
+},
+{
+"id": "Song.1.15a",
+"ref": "Song.1.15",
+"end": "Song.1.17",
+"heb": "הִנָּךְ יָפָה רַעְיָתִי הִנָּךְ יָפָה עֵינַיִךְ יוֹנִים הִנְּךָ יָפֶה דוֹדִי אַף נָעִים … קֹרוֹת בָּתֵּינוּ אֲרָזִים",
+"gloss": "Behold, you are beautiful, my companion; behold, you are beautiful; your eyes are doves. Behold, you are beautiful, my beloved, yes, pleasant … the beams of our houses are cedars",
+"claim": "The man and the woman each declare the other beautiful; she adds that their couch is green and the beams of their house cedar and the rafters cypress.",
+"speaker": {
+"type": "human",
+"name": "the man and the woman",
+"mediator": null
+},
+"addressee": "each other",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.1.15",
+"note": "Beautiful, eyes doves"
+},
+{
+"evaluator": "the woman",
+"of": "the man",
+"ref": "Song.1.16",
+"note": "Beautiful and pleasant"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love dialogue",
+"criterion": "alternating הִנָּךְ יָפָה / הִנְּךָ יָפֶה with masculine and feminine forms"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.4.1",
+"type": "repetition",
+"note": "הִנָּךְ יָפָה רַעְיָתִי הִנָּךְ יָפָה עֵינַיִךְ יוֹנִים",
+"to": [
+"Song.4.1a"
+]
+}
+],
+"divergence": "1.17 ketiv רחיטנו, qere רָהִיטֵנוּ; unverified.",
+"keyTerms": [
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "יוֹנָה",
+"gloss": "dove"
+},
+{
+"lemma": "אֶרֶז",
+"gloss": "cedar"
+}
+]
+},
+{
+"id": "Song.2.1a",
+"ref": "Song.2.1",
+"end": "Song.2.3",
+"heb": "אֲנִי חֲבַצֶּלֶת הַשָּׁרוֹן שׁוֹשַׁנַּת הָעֲמָקִים כְּשׁוֹשַׁנָּה בֵּין הַחוֹחִים כֵּן רַעְיָתִי בֵּין הַבָּנוֹת כְּתַפּוּחַ בַּעֲצֵי הַיַּעַר כֵּן דּוֹדִי בֵּין הַבָּנִים",
+"gloss": "I am a crocus of the Sharon, a lily of the valleys. Like a lily among thorns, so is my companion among the daughters. Like an apple tree among the trees of the forest, so is my beloved among the sons",
+"claim": "The woman calls herself a flower of the Sharon; the man says she is like a lily among thorns among the daughters; she says he is like an apple tree among forest trees among the sons, and that she delights in his shade and his fruit is sweet.",
+"speaker": {
+"type": "human",
+"name": "the woman and the man",
+"mediator": null
+},
+"addressee": "each other",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.2.2",
+"note": "Like a lily among thorns among the daughters"
+},
+{
+"evaluator": "the woman",
+"of": "the man",
+"ref": "Song.2.3",
+"note": "Like an apple tree among forest trees among the sons"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love dialogue",
+"criterion": "self-description then כְּ... כֵּן similes exchanged"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"ambiguity": "Speakers are not marked in the text; assignment by gender of pronouns and forms.",
+"keyTerms": [
+{
+"lemma": "חֲבַצֶּלֶת",
+"gloss": "crocus, meadow flower"
+},
+{
+"lemma": "שׁוֹשַׁנָּה",
+"gloss": "lily"
+},
+{
+"lemma": "תַּפּוּחַ",
+"gloss": "apple tree"
+}
+]
+},
+{
+"id": "Song.2.4a",
+"ref": "Song.2.4",
+"end": "Song.2.7",
+"heb": "הֱבִיאַנִי אֶל־בֵּית הַיָּיִן וְדִגְלוֹ עָלַי אַהֲבָה … כִּי־חוֹלַת אַהֲבָה אָנִי … הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִַם … אִם־תָּעִירוּ וְאִם־תְּעוֹרְרוּ אֶת־הָאַהֲבָה עַד שֶׁתֶּחְפָּץ",
+"gloss": "He brought me to the house of wine, and his banner over me was love … for I am sick with love … I adjure you, daughters of Jerusalem … that you not stir up nor awaken love until it pleases",
+"claim": "The woman says he brought her to the house of wine, asks to be sustained because she is lovesick, describes his embrace, and adjures the daughters of Jerusalem by the gazelles and does of the field not to awaken love until it desires.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "love poem with adjuration refrain",
+"criterion": "refrain הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִַם"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.8.3",
+"type": "repetition",
+"note": "שְׂמֹאלוֹ תַּחַת (לְ)רֹאשִׁי וִימִינוֹ תְּחַבְּקֵנִי",
+"to": [
+"Song.8.1a"
+]
+},
+{
+"ref": "Song.3.5",
+"type": "repetition",
+"note": "adjuration refrain verbatim",
+"to": [
+"Song.3.1a"
+]
+},
+{
+"ref": "Song.8.4",
+"type": "repetition",
+"note": "adjuration refrain",
+"to": [
+"Song.8.1a"
+]
+}
+],
+"ambiguity": "דִּגְלוֹ ('his banner' or 'his look/intent') is uncertain; the adjuration by צְבָאוֹת / אַיְלוֹת הַשָּׂדֶה uses animal names.",
+"keyTerms": [
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "adjure (hiphil)"
+},
+{
+"lemma": "עוּר",
+"gloss": "awaken"
+}
+]
+},
+{
+"id": "Song.2.8a",
+"ref": "Song.2.8",
+"end": "Song.2.9",
+"heb": "קוֹל דּוֹדִי הִנֵּה־זֶה בָּא מְדַלֵּג עַל־הֶהָרִים … דּוֹמֶה דוֹדִי לִצְבִי … הִנֵּה־זֶה עוֹמֵד אַחַר כָּתְלֵנוּ",
+"gloss": "The voice of my beloved! Behold, he comes, leaping over the mountains … my beloved is like a gazelle … behold, he stands behind our wall",
+"claim": "The woman announces her beloved coming, leaping over mountains like a gazelle, and standing behind the wall looking through the windows.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "reader / the daughters",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"keyTerms": [
+{
+"lemma": "צְבִי",
+"gloss": "gazelle"
+},
+{
+"lemma": "דָּלַג",
+"gloss": "leap"
+},
+{
+"lemma": "כֹּתֶל",
+"gloss": "wall"
+}
+]
+},
+{
+"id": "Song.2.10a",
+"ref": "Song.2.10",
+"end": "Song.2.13",
+"heb": "קוּמִי לָךְ רַעְיָתִי יָפָתִי וּלְכִי־לָךְ כִּי־הִנֵּה הסתו עָבָר הַגֶּשֶׁם חָלַף הָלַךְ לוֹ הַנִּצָּנִים נִרְאוּ בָאָרֶץ",
+"gloss": "Arise, my companion, my beautiful one, and come away, for behold the winter is past, the rain is over and gone; the blossoms appear in the land",
+"claim": "The woman reports that her beloved called her to rise and come away because winter and rain are past, blossoms, singing and the turtledove are heard, and the fig and vines are budding.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman (quoted by her)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "quoted love song",
+"criterion": "framing עָנָה דוֹדִי וְאָמַר לִי with inclusio קוּמִי ... וּלְכִי־לָךְ"
+},
+"setting": "Springtime",
+"divergence": "2.11 ketiv הסתו, qere הַסְּתָיו; 2.13 ketiv לכי, qere לָךְ; unverified.",
+"ambiguity": "The man's words are quoted by the woman (2.10).",
+"keyTerms": [
+{
+"lemma": "סְתָו",
+"gloss": "winter"
+},
+{
+"lemma": "נִצָּן",
+"gloss": "blossom"
+},
+{
+"lemma": "תּוֹר",
+"gloss": "turtledove"
+}
+]
+},
+{
+"id": "Song.2.14a",
+"ref": "Song.2.14",
+"end": "Song.2.15",
+"heb": "יוֹנָתִי בְּחַגְוֵי הַסֶּלַע … הַשְׁמִיעִינִי אֶת־קוֹלֵךְ כִּי־קוֹלֵךְ עָרֵב וּמַרְאֵיךְ נָאוֶה … אֶחֱזוּ־לָנוּ שׁוּעָלִים שׁוּעָלִים קְטַנִּים מְחַבְּלִים כְּרָמִים",
+"gloss": "My dove in the clefts of the rock … let me hear your voice, for your voice is sweet and your appearance lovely. Catch us foxes, little foxes, that ruin vineyards",
+"claim": "The man asks his dove hidden in the rock to let him see and hear her, for her voice is sweet and her appearance lovely; a voice asks that the little foxes ruining the blossoming vineyards be caught.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman; then an unnamed group",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.2.14",
+"note": "Her voice is sweet and her appearance lovely"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"ambiguity": "The speaker and addressees of 2.15 are not identified.",
+"keyTerms": [
+{
+"lemma": "יוֹנָה",
+"gloss": "dove"
+},
+{
+"lemma": "עָרֵב",
+"gloss": "sweet"
+},
+{
+"lemma": "שׁוּעָל",
+"gloss": "fox"
+}
+]
+},
+{
+"id": "Song.2.16a",
+"ref": "Song.2.16",
+"end": "Song.2.17",
+"heb": "דּוֹדִי לִי וַאֲנִי לוֹ הָרֹעֶה בַּשּׁוֹשַׁנִּים עַד שֶׁיָּפוּחַ הַיּוֹם וְנָסוּ הַצְּלָלִים סֹב דְּמֵה־לְךָ דוֹדִי לִצְבִי",
+"gloss": "My beloved is mine and I am his, who pastures among the lilies. Until the day breathes and the shadows flee, turn, my beloved, be like a gazelle",
+"claim": "The woman declares that her beloved is hers and she is his, and bids him, until the day breathes and shadows flee, to be like a gazelle on the mountains of Bether.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.6.3",
+"type": "repetition",
+"note": "inverted formula אֲנִי לְדוֹדִי וְדוֹדִי לִי הָרֹעֶה בַּשּׁוֹשַׁנִּים",
+"to": [
+"Song.6.1a"
+]
+},
+{
+"ref": "Song.8.14",
+"type": "repetition",
+"note": "דְּמֵה־לְךָ ... לִצְבִי אוֹ לְעֹפֶר הָאַיָּלִים עַל הָרֵי",
+"to": [
+"Song.8.13a"
+]
+}
+],
+"ambiguity": "הָרֵי בָתֶר may be a place name or 'cleft mountains'; 'until the day breathes' may mean evening or dawn.",
+"keyTerms": [
+{
+"lemma": "דּוֹד",
+"gloss": "beloved"
+},
+{
+"lemma": "צְבִי",
+"gloss": "gazelle"
+},
+{
+"lemma": "צֵל",
+"gloss": "shadow"
+}
+]
+},
+{
+"id": "Song.3.1a",
+"ref": "Song.3.1",
+"end": "Song.3.5",
+"heb": "עַל־מִשְׁכָּבִי בַּלֵּילוֹת בִּקַּשְׁתִּי אֵת שֶׁאָהֲבָה נַפְשִׁי בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו … מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר … אֲחַזְתִּיו וְלֹא אַרְפֶּנּוּ",
+"gloss": "On my bed in the nights I sought the one my soul loves; I sought him and did not find him … the watchmen who go round the city found me … I held him and would not let him go",
+"claim": "The woman recounts seeking the one she loves at night through the city, asking the watchmen, finding him and bringing him to her mother's house, and again adjures the daughters of Jerusalem not to awaken love until it desires.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative love poem with refrain",
+"criterion": "first-person qatal narration, repeated בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו, closing adjuration"
+},
+"setting": "The city at night; her mother's house",
+"links": [
+{
+"ref": "Song.5.7",
+"type": "repetition",
+"note": "מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר",
+"to": [
+"Song.5.7a"
+]
+},
+{
+"ref": "Song.2.7",
+"type": "repetition",
+"note": "adjuration refrain verbatim",
+"to": [
+"Song.2.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "מָצָא",
+"gloss": "find"
+},
+{
+"lemma": "שֹׁמֵר",
+"gloss": "watchman"
+}
+]
+},
+{
+"id": "Song.3.6a",
+"ref": "Song.3.6",
+"end": "Song.3.8",
+"heb": "מִי זֹאת עֹלָה מִן־הַמִּדְבָּר כְּתִימֲרוֹת עָשָׁן … הִנֵּה מִטָּתוֹ שֶׁלִּשְׁלֹמֹה שִׁשִּׁים גִּבֹּרִים סָבִיב לָהּ מִגִּבֹּרֵי יִשְׂרָאֵל",
+"gloss": "Who is this coming up from the wilderness like columns of smoke … behold, the couch of Solomon; sixty warriors around it, of the warriors of Israel",
+"claim": "A voice asks who comes up from the wilderness perfumed with myrrh and frankincense and announces Solomon's couch, surrounded by sixty armed warriors of Israel against the terror of the nights.",
+"speaker": {
+"type": "human",
+"name": null,
+"mediator": null
+},
+"addressee": "onlookers / the daughters of Zion",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "procession poem",
+"criterion": "rhetorical question מִי זֹאת followed by הִנֵּה description"
+},
+"setting": "Approach from the wilderness",
+"links": [
+{
+"ref": "Song.8.5",
+"type": "repetition",
+"note": "מִי זֹאת עֹלָה מִן־הַמִּדְבָּר",
+"to": [
+"Song.8.5a"
+]
+},
+{
+"ref": "Song.6.10",
+"type": "formula",
+"note": "מִי־זֹאת question",
+"to": [
+"Song.6.8a"
+]
+}
+],
+"metaCandidate": "Frankincense and myrrh trade (South Arabian incense routes)",
+"ambiguity": "The speaker is unmarked; זֹאת (feminine) may refer to the woman or to the litter.",
+"keyTerms": [
+{
+"lemma": "מִטָּה",
+"gloss": "couch, litter"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "warrior"
+},
+{
+"lemma": "לְבוֹנָה",
+"gloss": "frankincense"
+}
+]
+},
+{
+"id": "Song.3.9a",
+"ref": "Song.3.9",
+"end": "Song.3.11",
+"heb": "אַפִּרְיוֹן עָשָׂה לוֹ הַמֶּלֶךְ שְׁלֹמֹה מֵעֲצֵי הַלְּבָנוֹן … צְאֶינָה וּרְאֶינָה בְּנוֹת צִיּוֹן בַּמֶּלֶךְ שְׁלֹמֹה בָּעֲטָרָה שֶׁעִטְּרָה־לּוֹ אִמּוֹ בְּיוֹם חֲתֻנָּתוֹ",
+"gloss": "King Solomon made himself a palanquin of the wood of Lebanon … go out and look, daughters of Zion, at King Solomon in the crown with which his mother crowned him on the day of his wedding",
+"claim": "The voice describes the palanquin King Solomon made of Lebanon wood, silver, gold and purple, and calls the daughters of Zion to see Solomon wearing the crown his mother gave him on his wedding day.",
+"speaker": {
+"type": "human",
+"name": null,
+"mediator": null
+},
+"addressee": "the daughters of Zion",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "procession poem",
+"criterion": "description followed by imperative summons צְאֶינָה וּרְאֶינָה"
+},
+"setting": "Solomon's wedding day; Lebanon timber",
+"metaCandidate": "Lebanon cedar timber trade (Phoenician and Assyrian records)",
+"flag": {
+"reason": "3.10 תּוֹכוֹ רָצוּף אַהֲבָה מִבְּנוֹת יְרוּשָׁלִָם: 'its interior inlaid with love from the daughters of Jerusalem' is syntactically uncertain (אַהֲבָה possibly a material term)."
+},
+"keyTerms": [
+{
+"lemma": "אַפִּרְיוֹן",
+"gloss": "palanquin"
+},
+{
+"lemma": "עֲטָרָה",
+"gloss": "crown"
+},
+{
+"lemma": "חֲתֻנָּה",
+"gloss": "wedding"
+}
+]
+},
+{
+"id": "Song.4.1a",
+"ref": "Song.4.1",
+"end": "Song.4.5",
+"heb": "הִנָּךְ יָפָה רַעְיָתִי הִנָּךְ יָפָה עֵינַיִךְ יוֹנִים … כְּמִגְדַּל דָּוִיד צַוָּארֵךְ בָּנוּי לְתַלְפִּיּוֹת … שְׁנֵי שָׁדַיִךְ כִּשְׁנֵי עֳפָרִים",
+"gloss": "Behold, you are beautiful, my companion, behold, you are beautiful; your eyes are doves … like the tower of David is your neck, built in courses … your two breasts are like two fawns",
+"claim": "The man praises the woman's eyes, hair, teeth, lips, mouth, temples, neck and breasts with similes drawn from flocks, Gilead, the tower of David and fawns.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.4.1",
+"note": "Beautiful (יָפָה) in every described feature"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "descriptive love poem (praise of the body)",
+"criterion": "sequence of body parts each paired with a simile"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.6.5",
+"type": "repetition",
+"note": "שַׂעְרֵךְ כְּעֵדֶר הָעִזִּים שֶׁגָּלְשׁוּ",
+"to": [
+"Song.6.4a"
+]
+},
+{
+"ref": "Song.7.4",
+"type": "repetition",
+"note": "שְׁנֵי שָׁדַיִךְ כִּשְׁנֵי עֳפָרִים תְּאוֹמֵי צְבִיָּה",
+"to": [
+"Song.7.2a"
+]
+},
+{
+"ref": "Song.1.15",
+"type": "repetition",
+"note": "הִנָּךְ יָפָה רַעְיָתִי",
+"to": [
+"Song.1.15a"
+]
+}
+],
+"flag": {
+"reason": "4.4 תַלְפִּיּוֹת is a hapax of uncertain meaning."
+},
+"keyTerms": [
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "מִגְדָּל",
+"gloss": "tower"
+},
+{
+"lemma": "צַוָּאר",
+"gloss": "neck"
+}
+]
+},
+{
+"id": "Song.4.6a",
+"ref": "Song.4.6",
+"end": "Song.4.7",
+"heb": "עַד שֶׁיָּפוּחַ הַיּוֹם וְנָסוּ הַצְּלָלִים אֵלֶךְ לִי אֶל־הַר הַמּוֹר … כֻּלָּךְ יָפָה רַעְיָתִי וּמוּם אֵין בָּךְ",
+"gloss": "Until the day breathes and the shadows flee, I will go to the mountain of myrrh … you are all beautiful, my companion, and there is no blemish in you",
+"claim": "The man says he will go to the mountain of myrrh and hill of frankincense until the day breathes, and declares the woman wholly beautiful without blemish.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.4.7",
+"note": "Wholly beautiful, no blemish"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.2.17",
+"type": "repetition",
+"note": "עַד שֶׁיָּפוּחַ הַיּוֹם וְנָסוּ הַצְּלָלִים",
+"to": [
+"Song.2.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּם",
+"gloss": "blemish"
+},
+{
+"lemma": "מֹר",
+"gloss": "myrrh"
+},
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+}
+]
+},
+{
+"id": "Song.4.8a",
+"ref": "Song.4.8",
+"end": "Song.4.11",
+"heb": "אִתִּי מִלְּבָנוֹן כַּלָּה … לִבַּבְתִּנִי אֲחֹתִי כַלָּה … מַה־טֹּבוּ דֹדַיִךְ מִיַּיִן וְרֵיחַ שְׁמָנַיִךְ מִכָּל־בְּשָׂמִים",
+"gloss": "With me from Lebanon, bride … you have ravished my heart, my sister, bride … how much better is your love than wine, and the scent of your oils than all spices",
+"claim": "The man calls his bride to come with him from Lebanon, Amana, Senir and Hermon, says she has captured his heart, and states that her love is better than wine and her fragrance than all spices, with honey and milk under her tongue.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman ('sister, bride')",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.4.10",
+"note": "Her love better than wine, her scent than all spices"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Lebanon, Amana, Senir, Hermon (as setting of the call)",
+"priority": {
+"kind": "ranking",
+"heb": "מַה־טֹּבוּ דֹדַיִךְ מִיַּיִן וְרֵיחַ שְׁמָנַיִךְ מִכָּל־בְּשָׂמִים",
+"note": "Her love is rated above wine and her fragrance above all spices"
+},
+"links": [
+{
+"ref": "Song.1.2",
+"type": "repetition",
+"note": "טוֹבִים דֹּדֶיךָ מִיָּיִן, now said of her",
+"to": [
+"Song.1.2a"
+]
+},
+{
+"ref": "Song.1.3",
+"type": "repetition",
+"note": "רֵיחַ שְׁמָנֶיךָ",
+"to": [
+"Song.1.2a"
+]
+}
+],
+"divergence": "4.9 ketiv באחד, qere בְּאַחַת; unverified.",
+"metaCandidate": "Mountains Amana, Senir and Hermon (Anti-Lebanon toponyms in Assyrian records)",
+"keyTerms": [
+{
+"lemma": "כַּלָּה",
+"gloss": "bride"
+},
+{
+"lemma": "לִבֵּב",
+"gloss": "captivate the heart"
+},
+{
+"lemma": "דּוֹד",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Song.4.12a",
+"ref": "Song.4.12",
+"end": "Song.4.15",
+"heb": "גַּן נָעוּל אֲחֹתִי כַלָּה גַּל נָעוּל מַעְיָן חָתוּם … מַעְיַן גַּנִּים בְּאֵר מַיִם חַיִּים וְנֹזְלִים מִן־לְבָנוֹן",
+"gloss": "A locked garden is my sister, bride, a locked spring, a sealed fountain … a fountain of gardens, a well of living water, and streams from Lebanon",
+"claim": "The man calls his bride a locked garden and sealed spring and describes her as an orchard of pomegranates and spices (nard, saffron, cane, cinnamon, myrrh, aloes) and a well of living water flowing from Lebanon.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"divergence": "4.12 גַּל נָעוּל ('locked pool/heap'); some manuscripts and versions reportedly read גַּן ('garden'); unverified.",
+"metaCandidate": "Long-distance spice trade (cinnamon, saffron, nard)",
+"keyTerms": [
+{
+"lemma": "גַּן",
+"gloss": "garden"
+},
+{
+"lemma": "נָעוּל",
+"gloss": "locked"
+},
+{
+"lemma": "פַּרְדֵּס",
+"gloss": "orchard"
+}
+]
+},
+{
+"id": "Song.4.16a",
+"ref": "Song.4.16",
+"end": "Song.5.1",
+"heb": "עוּרִי צָפוֹן וּבוֹאִי תֵימָן הָפִיחִי גַנִּי … יָבֹא דוֹדִי לְגַנּוֹ … בָּאתִי לְגַנִּי אֲחֹתִי כַלָּה … אִכְלוּ רֵעִים שְׁתוּ וְשִׁכְרוּ דּוֹדִים",
+"gloss": "Awake, north wind, and come, south; blow on my garden … let my beloved come to his garden … I have come to my garden, my sister, bride … eat, friends, drink and be drunk with love",
+"claim": "The woman calls the winds to blow on her garden and invites her beloved to come and eat its fruit; the man answers that he has come to his garden and gathered, eaten and drunk; a voice bids friends eat and drink deeply of love.",
+"speaker": {
+"type": "human",
+"name": "the woman and the man",
+"mediator": null
+},
+"addressee": "each other; companions",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love dialogue",
+"criterion": "imperative invitation answered by first-person qatal בָּאתִי"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.4.12",
+"type": "repetition",
+"note": "גַּן ... אֲחֹתִי כַלָּה",
+"to": [
+"Song.4.12a"
+]
+}
+],
+"ambiguity": "The speaker of 5.1b (אִכְלוּ רֵעִים) is not identified; דּוֹדִים may be 'lovers' (vocative) or 'love' (object).",
+"keyTerms": [
+{
+"lemma": "גַּן",
+"gloss": "garden"
+},
+{
+"lemma": "פְּרִי",
+"gloss": "fruit"
+},
+{
+"lemma": "שָׁכַר",
+"gloss": "be drunk"
+}
+]
+},
+{
+"id": "Song.5.2a",
+"ref": "Song.5.2",
+"end": "Song.5.6",
+"heb": "אֲנִי יְשֵׁנָה וְלִבִּי עֵר קוֹל דּוֹדִי דוֹפֵק פִּתְחִי־לִי … פָּתַחְתִּי אֲנִי לְדוֹדִי וְדוֹדִי חָמַק עָבָר … בִּקַּשְׁתִּיהוּ וְלֹא מְצָאתִיהוּ",
+"gloss": "I was asleep but my heart was awake; the voice of my beloved knocking: Open to me … I opened to my beloved, but my beloved had turned away, gone … I sought him and did not find him",
+"claim": "The woman recounts that while she slept her beloved knocked asking to be let in; she hesitated, then rose and opened, but he had gone; she sought and called him without finding or answer.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative love poem",
+"criterion": "first-person qatal narration with quoted speech"
+},
+"setting": "Her house at night",
+"links": [
+{
+"ref": "Song.3.1",
+"type": "repetition",
+"note": "בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו (here בִּקַּשְׁתִּיהוּ וְלֹא מְצָאתִיהוּ)",
+"to": [
+"Song.3.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּפַק",
+"gloss": "knock"
+},
+{
+"lemma": "פָּתַח",
+"gloss": "open"
+},
+{
+"lemma": "חָמַק",
+"gloss": "turn away"
+}
+]
+},
+{
+"id": "Song.5.7a",
+"ref": "Song.5.7",
+"end": "Song.5.8",
+"heb": "מְצָאֻנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר הִכּוּנִי פְצָעוּנִי … הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִָם אִם־תִּמְצְאוּ אֶת־דּוֹדִי מַה־תַּגִּידוּ לוֹ שֶׁחוֹלַת אַהֲבָה אָנִי",
+"gloss": "The watchmen who go round the city found me; they struck me, they wounded me … I adjure you, daughters of Jerusalem, if you find my beloved, what will you tell him? That I am sick with love",
+"claim": "The woman says the city watchmen found her, struck and wounded her and took her mantle; she adjures the daughters of Jerusalem to tell her beloved, if they find him, that she is lovesick.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"evaluations": [
+{
+"evaluator": "the woman",
+"of": "the watchmen",
+"ref": "Song.5.7",
+"note": "They struck and wounded her and took her mantle"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative love poem with adjuration",
+"criterion": "qatal narration then הִשְׁבַּעְתִּי refrain variant"
+},
+"setting": "The city at night",
+"links": [
+{
+"ref": "Song.3.3",
+"type": "repetition",
+"note": "מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר",
+"to": [
+"Song.3.1a"
+]
+},
+{
+"ref": "Song.2.5",
+"type": "repetition",
+"note": "חוֹלַת אַהֲבָה אָנִי",
+"to": [
+"Song.2.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֹׁמֵר",
+"gloss": "watchman"
+},
+{
+"lemma": "פָּצַע",
+"gloss": "wound"
+},
+{
+"lemma": "חוֹלַת אַהֲבָה",
+"gloss": "lovesick"
+}
+]
+},
+{
+"id": "Song.5.9a",
+"ref": "Song.5.9",
+"end": "Song.5.9",
+"heb": "מַה־דּוֹדֵךְ מִדּוֹד הַיָּפָה בַּנָּשִׁים מַה־דּוֹדֵךְ מִדּוֹד שֶׁכָּכָה הִשְׁבַּעְתָּנוּ",
+"gloss": "What is your beloved more than (another) beloved, most beautiful among women? What is your beloved more than a beloved, that you so adjure us?",
+"claim": "The daughters of Jerusalem ask the woman, whom they call the most beautiful among women, how her beloved surpasses any other beloved, that she adjures them so.",
+"speaker": {
+"type": "collective",
+"name": "the daughters of Jerusalem",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the daughters of Jerusalem",
+"of": "the woman",
+"ref": "Song.5.9",
+"note": "הַיָּפָה בַּנָּשִׁים, most beautiful among women"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue question",
+"criterion": "repeated rhetorical question מַה־... מִן"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"priority": {
+"kind": "ranking",
+"heb": "מַה־דּוֹדֵךְ מִדּוֹד",
+"note": "Comparative question: how her beloved exceeds another beloved; she is also called by the superlative הַיָּפָה בַּנָּשִׁים"
+},
+"keyTerms": [
+{
+"lemma": "דּוֹד",
+"gloss": "beloved"
+},
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+}
+]
+},
+{
+"id": "Song.5.10a",
+"ref": "Song.5.10",
+"end": "Song.5.16",
+"heb": "דּוֹדִי צַח וְאָדוֹם דָּגוּל מֵרְבָבָה רֹאשׁוֹ כֶּתֶם פָּז … חִכּוֹ מַמְתַקִּים וְכֻלּוֹ מַחֲּמַדִּים זֶה דוֹדִי וְזֶה רֵעִי בְּנוֹת יְרוּשָׁלִָם",
+"gloss": "My beloved is radiant and ruddy, distinguished above ten thousand; his head is finest gold … his palate is sweetness and he is altogether desirable; this is my beloved and this is my friend, daughters of Jerusalem",
+"claim": "The woman answers by describing her beloved, distinguished among ten thousand, from head of gold to legs like alabaster pillars, and declares him wholly desirable.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the daughters of Jerusalem",
+"evaluations": [
+{
+"evaluator": "the woman",
+"of": "the man",
+"ref": "Song.5.10",
+"note": "Distinguished above ten thousand; altogether desirable (5.16)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "descriptive love poem (praise of the body)",
+"criterion": "sequence of body parts each paired with a simile"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"priority": {
+"kind": "ranking",
+"heb": "דָּגוּל מֵרְבָבָה",
+"note": "He is rated as distinguished above ten thousand"
+},
+"keyTerms": [
+{
+"lemma": "דָּגוּל",
+"gloss": "distinguished, bannered"
+},
+{
+"lemma": "פָּז",
+"gloss": "fine gold"
+},
+{
+"lemma": "מַחְמָד",
+"gloss": "desirable thing"
+}
+]
+},
+{
+"id": "Song.6.1a",
+"ref": "Song.6.1",
+"end": "Song.6.3",
+"heb": "אָנָה הָלַךְ דּוֹדֵךְ הַיָּפָה בַּנָּשִׁים … דּוֹדִי יָרַד לְגַנּוֹ לַעֲרוּגוֹת הַבֹּשֶׂם … אֲנִי לְדוֹדִי וְדוֹדִי לִי הָרֹעֶה בַּשׁוֹשַׁנִּים",
+"gloss": "Where has your beloved gone, most beautiful among women? … My beloved has gone down to his garden, to the beds of spice … I am my beloved's and my beloved is mine, who pastures among the lilies",
+"claim": "The daughters ask where her beloved has gone so they may seek him with her; the woman answers that he has gone down to his garden to pasture and gather lilies, and declares mutual belonging.",
+"speaker": {
+"type": "human",
+"name": "the daughters of Jerusalem and the woman",
+"mediator": null
+},
+"addressee": "each other",
+"evaluations": [
+{
+"evaluator": "the daughters of Jerusalem",
+"of": "the woman",
+"ref": "Song.6.1",
+"note": "הַיָּפָה בַּנָּשִׁים"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love dialogue",
+"criterion": "question answered with refrain formula"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"priority": {
+"kind": "ranking",
+"heb": "הַיָּפָה בַּנָּשִׁים",
+"note": "Superlative: most beautiful among women"
+},
+"links": [
+{
+"ref": "Song.2.16",
+"type": "repetition",
+"note": "דּוֹדִי לִי וַאֲנִי לוֹ הָרֹעֶה בַּשּׁוֹשַׁנִּים (inverted)",
+"to": [
+"Song.2.16a"
+]
+},
+{
+"ref": "Song.7.11",
+"type": "formula",
+"note": "אֲנִי לְדוֹדִי",
+"to": [
+"Song.7.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גַּן",
+"gloss": "garden"
+},
+{
+"lemma": "רָעָה",
+"gloss": "pasture"
+},
+{
+"lemma": "שׁוֹשַׁנָּה",
+"gloss": "lily"
+}
+]
+},
+{
+"id": "Song.6.4a",
+"ref": "Song.6.4",
+"end": "Song.6.7",
+"heb": "יָפָה אַתְּ רַעְיָתִי כְּתִרְצָה נָאוָה כִּירוּשָׁלִָם אֲיֻמָּה כַּנִּדְגָּלוֹת הָסֵבִּי עֵינַיִךְ מִנֶּגְדִּי שֶׁהֵם הִרְהִיבֻנִי",
+"gloss": "You are beautiful, my companion, as Tirzah, lovely as Jerusalem, awe-inspiring as bannered (hosts). Turn your eyes from me, for they overwhelm me",
+"claim": "The man declares her beautiful as Tirzah and lovely as Jerusalem, awesome as bannered hosts, asks her to turn her eyes away because they overwhelm him, and repeats praise of her hair, teeth and temples.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.6.4",
+"note": "Beautiful as Tirzah, lovely as Jerusalem"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "descriptive love poem (praise of the body)",
+"criterion": "sequence of body parts each paired with a simile"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.4.1",
+"type": "repetition",
+"note": "שַׂעְרֵךְ כְּעֵדֶר הָעִזִּים ... שִׁנַּיִךְ כְּעֵדֶר ... כְּפֶלַח הָרִמּוֹן רַקָּתֵךְ",
+"to": [
+"Song.4.1a"
+]
+}
+],
+"metaCandidate": "Tirzah (Tell el-Far'ah North), northern royal city",
+"ambiguity": "נִדְגָּלוֹת ('bannered ones': hosts, or stars) is uncertain.",
+"keyTerms": [
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "אָיֹם",
+"gloss": "awesome"
+},
+{
+"lemma": "רָהַב",
+"gloss": "overwhelm"
+}
+]
+},
+{
+"id": "Song.6.8a",
+"ref": "Song.6.8",
+"end": "Song.6.10",
+"heb": "שִׁשִּׁים הֵמָּה מְּלָכוֹת וּשְׁמֹנִים פִּילַגְשִׁים … אַחַת הִיא יוֹנָתִי תַמָּתִי … רָאוּהָ בָנוֹת וַיְאַשְּׁרוּהָ … מִי־זֹאת הַנִּשְׁקָפָה כְּמוֹ־שָׁחַר יָפָה כַלְּבָנָה בָּרָה כַּחַמָּה",
+"gloss": "Sixty are the queens and eighty the concubines … one is she, my dove, my perfect one … daughters saw her and called her blessed … Who is this who looks down like the dawn, beautiful as the moon, clear as the sun?",
+"claim": "The man states that among sixty queens, eighty concubines and countless maidens his dove is the one, the choice of her mother; daughters, queens and concubines praised her, asking who she is that looks forth like dawn, fair as the moon and clear as the sun.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "reader / the woman",
+"evaluations": [
+{
+"evaluator": "queens, concubines and daughters",
+"of": "the woman",
+"ref": "Song.6.9",
+"note": "They saw her, called her blessed and praised her"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "A royal court with queens and concubines (as foil)",
+"priority": {
+"kind": "ranking",
+"heb": "אַחַת הִיא יוֹנָתִי תַמָּתִי",
+"note": "She is singled out as the unique one over sixty queens, eighty concubines and countless maidens"
+},
+"links": [
+{
+"ref": "Song.3.6",
+"type": "formula",
+"note": "מִי זֹאת question",
+"to": [
+"Song.3.6a"
+]
+},
+{
+"ref": "Song.6.4",
+"type": "repetition",
+"note": "אֲיֻמָּה כַּנִּדְגָּלוֹת",
+"to": [
+"Song.6.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אַחַת",
+"gloss": "one, unique"
+},
+{
+"lemma": "תַּמָּה",
+"gloss": "perfect one"
+},
+{
+"lemma": "אִשֵּׁר",
+"gloss": "call blessed"
+}
+]
+},
+{
+"id": "Song.6.11a",
+"ref": "Song.6.11",
+"end": "Song.6.12",
+"heb": "אֶל־גִּנַּת אֱגוֹז יָרַדְתִּי לִרְאוֹת … לֹא יָדַעְתִּי נַפְשִׁי שָׂמַתְנִי מַרְכְּבוֹת עַמִּי־נָדִיב",
+"gloss": "To the nut garden I went down to see … I did not know; my soul set me (on) the chariots of my noble people",
+"claim": "A speaker says they went down to the nut garden to see whether the vine had budded and the pomegranates bloomed, and that before they knew it their desire set them among the chariots of a noble people.",
+"speaker": {
+"type": "human",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.7.13",
+"type": "repetition",
+"note": "פָּרְחָה הַגֶּפֶן ... הֵנֵצוּ הָרִמּוֹנִים",
+"to": [
+"Song.7.11a"
+]
+}
+],
+"ambiguity": "Speaker (man or woman) unmarked.",
+"flag": {
+"reason": "6.12 is syntactically obscure; עַמִּי־נָדִיב may be a name (Amminadib) or 'my noble people'."
+},
+"keyTerms": [
+{
+"lemma": "אֱגוֹז",
+"gloss": "nut"
+},
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "מַרְכָּבָה",
+"gloss": "chariot"
+}
+]
+},
+{
+"id": "Song.7.1a",
+"ref": "Song.7.1",
+"end": "Song.7.1",
+"heb": "שׁוּבִי שׁוּבִי הַשּׁוּלַמִּית שׁוּבִי שׁוּבִי וְנֶחֱזֶה־בָּךְ מַה־תֶּחֱזוּ בַּשּׁוּלַמִּית כִּמְחֹלַת הַמַּחֲנָיִם",
+"gloss": "Return, return, O Shulammite, return, return, that we may look on you. What will you see in the Shulammite? As (at) the dance of the two camps",
+"claim": "A group calls the Shulammite to turn so they may gaze on her; a reply asks why they would gaze on her as at the dance of Mahanaim.",
+"speaker": {
+"type": "collective",
+"name": "unidentified group",
+"mediator": null
+},
+"addressee": "the Shulammite",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "imperative call answered by question"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"ambiguity": "Speakers of both halves are unmarked; הַשּׁוּלַמִּית may be a gentilic or a title; מַחֲנָיִם may be the place Mahanaim or 'two camps'.",
+"flag": {
+"reason": "Meaning of הַשּׁוּלַמִּית and מְחֹלַת הַמַּחֲנָיִם uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שׁוּלַמִּית",
+"gloss": "Shulammite"
+},
+{
+"lemma": "מְחֹלָה",
+"gloss": "dance"
+},
+{
+"lemma": "חָזָה",
+"gloss": "look upon"
+}
+]
+},
+{
+"id": "Song.7.2a",
+"ref": "Song.7.2",
+"end": "Song.7.6",
+"heb": "מַה־יָּפוּ פְעָמַיִךְ בַּנְּעָלִים בַּת־נָדִיב … עֵינַיִךְ בְּרֵכוֹת בְּחֶשְׁבּוֹן עַל־שַׁעַר בַּת־רַבִּים … מֶלֶךְ אָסוּר בָּרְהָטִים",
+"gloss": "How beautiful are your feet in sandals, noble daughter … your eyes pools in Heshbon by the gate of Bath-rabbim … a king is held captive in the tresses",
+"claim": "The man describes the woman from feet to head, comparing her thighs to jewels, her eyes to the pools of Heshbon, her nose to the tower of Lebanon facing Damascus, and her head to Carmel, saying a king is held captive in her tresses.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.7.2",
+"note": "Her feet beautiful; called בַּת־נָדִיב, noble daughter"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "descriptive love poem (praise of the body)",
+"criterion": "sequence of body parts each paired with a simile"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.4.5",
+"type": "repetition",
+"note": "שְׁנֵי שָׁדַיִךְ כִּשְׁנֵי עֳפָרִים",
+"to": [
+"Song.4.1a"
+]
+}
+],
+"metaCandidate": "Heshbon (Tell Hesban) reservoirs; Bath-rabbim gate",
+"keyTerms": [
+{
+"lemma": "פַּעַם",
+"gloss": "foot, step"
+},
+{
+"lemma": "בְּרֵכָה",
+"gloss": "pool"
+},
+{
+"lemma": "רַהַט",
+"gloss": "tress"
+}
+]
+},
+{
+"id": "Song.7.7a",
+"ref": "Song.7.7",
+"end": "Song.7.10",
+"heb": "מַה־יָּפִית וּמַה־נָּעַמְתְּ אַהֲבָה בַּתַּעֲנוּגִים זֹאת קוֹמָתֵךְ דָּמְתָה לְתָמָר … אָמַרְתִּי אֶעֱלֶה בְתָמָר … וְחִכֵּךְ כְּיֵין הַטּוֹב",
+"gloss": "How beautiful you are and how pleasant, love, in delights! This your stature is like a palm tree … I said, I will climb the palm … and your palate like the good wine",
+"claim": "The man exclaims at her beauty and delight, likens her stature to a palm and her breasts to clusters, resolves to climb the palm, and likens her mouth to good wine; the woman takes up the line, saying the wine goes to her beloved.",
+"speaker": {
+"type": "human",
+"name": "the man",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "the man",
+"of": "the woman",
+"ref": "Song.7.7",
+"note": "How beautiful and pleasant"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"divergence": "7.10 שִׂפְתֵי יְשֵׁנִים ('lips of sleepers'); LXX and other versions reportedly reflect 'my lips and teeth' (שְׂפָתַי וְשִׁנָּי). Unverified.",
+"ambiguity": "7.10b (לְדוֹדִי) appears to shift to the woman's voice.",
+"keyTerms": [
+{
+"lemma": "תָּמָר",
+"gloss": "palm tree"
+},
+{
+"lemma": "תַּעֲנוּג",
+"gloss": "delight"
+},
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+}
+]
+},
+{
+"id": "Song.7.11a",
+"ref": "Song.7.11",
+"end": "Song.7.14",
+"heb": "אֲנִי לְדוֹדִי וְעָלַי תְּשׁוּקָתוֹ … לְכָה דוֹדִי נֵצֵא הַשָּׂדֶה … שָׁם אֶתֵּן אֶת־דֹּדַי לָךְ … חֲדָשִׁים גַּם־יְשָׁנִים דּוֹדִי צָפַנְתִּי לָךְ",
+"gloss": "I am my beloved's and his desire is for me. Come, my beloved, let us go out to the field … there I will give my love to you … new and old, my beloved, I have stored up for you",
+"claim": "The woman declares she belongs to her beloved and his desire is toward her, invites him to the fields and vineyards to see whether they bloom, and promises there to give him her love and the choice fruits she has stored.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Fields, villages and vineyards in spring",
+"links": [
+{
+"ref": "Song.6.3",
+"type": "formula",
+"note": "אֲנִי לְדוֹדִי",
+"to": [
+"Song.6.1a"
+]
+},
+{
+"ref": "Song.6.11",
+"type": "repetition",
+"note": "פָּרְחָה הַגֶּפֶן ... הֵנֵצוּ הָרִמּוֹנִים",
+"to": [
+"Song.6.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תְּשׁוּקָה",
+"gloss": "desire"
+},
+{
+"lemma": "דּוּדָאִים",
+"gloss": "mandrakes"
+},
+{
+"lemma": "צָפַן",
+"gloss": "store up"
+}
+]
+},
+{
+"id": "Song.8.1a",
+"ref": "Song.8.1",
+"end": "Song.8.4",
+"heb": "מִי יִתֶּנְךָ כְּאָח לִי … אֲבִיאֲךָ אֶל־בֵּית אִמִּי … שְׂמֹאלוֹ תַּחַת רֹאשִׁי וִימִינוֹ תְּחַבְּקֵנִי הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִָם מַה־תָּעִירוּ",
+"gloss": "O that you were like a brother to me … I would bring you to my mother's house … his left hand under my head and his right embraces me. I adjure you, daughters of Jerusalem, why would you stir up",
+"claim": "The woman wishes he were like a brother so she could kiss him in public unscorned and bring him to her mother's house, describes his embrace, and again adjures the daughters of Jerusalem not to awaken love until it desires.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man; the daughters of Jerusalem",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poem with adjuration refrain",
+"criterion": "wish formula מִי יִתֵּן, refrain הִשְׁבַּעְתִּי"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.2.6",
+"type": "repetition",
+"note": "שְׂמֹאלוֹ תַּחַת רֹאשִׁי וִימִינוֹ תְּחַבְּקֵנִי",
+"to": [
+"Song.2.4a"
+]
+},
+{
+"ref": "Song.2.7",
+"type": "repetition",
+"note": "adjuration refrain, here with מַה",
+"to": [
+"Song.2.4a"
+]
+}
+],
+"ambiguity": "תְּלַמְּדֵנִי (8.2) may mean 'you will teach me' or 'she will teach me'.",
+"keyTerms": [
+{
+"lemma": "אָח",
+"gloss": "brother"
+},
+{
+"lemma": "בּוּז",
+"gloss": "despise"
+},
+{
+"lemma": "עוּר",
+"gloss": "awaken"
+}
+]
+},
+{
+"id": "Song.8.5a",
+"ref": "Song.8.5",
+"end": "Song.8.5",
+"heb": "מִי זֹאת עֹלָה מִן־הַמִּדְבָּר מִתְרַפֶּקֶת עַל־דּוֹדָהּ תַּחַת הַתַּפּוּחַ עוֹרַרְתִּיךָ שָׁמָּה חִבְּלַתְךָ אִמֶּךָ",
+"gloss": "Who is this coming up from the wilderness, leaning on her beloved? Under the apple tree I awakened you; there your mother was in labour with you",
+"claim": "A voice asks who comes up from the wilderness leaning on her beloved; the woman says she awakened him under the apple tree where his mother bore him.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.3.6",
+"type": "repetition",
+"note": "מִי זֹאת עֹלָה מִן־הַמִּדְבָּר",
+"to": [
+"Song.3.6a"
+]
+}
+],
+"ambiguity": "The first question is unassigned; the second-person forms are masculine in MT.",
+"keyTerms": [
+{
+"lemma": "רָפַק",
+"gloss": "lean"
+},
+{
+"lemma": "תַּפּוּחַ",
+"gloss": "apple tree"
+},
+{
+"lemma": "חִבֵּל",
+"gloss": "be in labour"
+}
+]
+},
+{
+"id": "Song.8.6a",
+"ref": "Song.8.6",
+"end": "Song.8.7",
+"heb": "שִׂימֵנִי כַחוֹתָם עַל־לִבֶּךָ … כִּי־עַזָּה כַמָּוֶת אַהֲבָה קָשָׁה כִשְׁאוֹל קִנְאָה רְשָׁפֶיהָ רִשְׁפֵּי אֵשׁ שַׁלְהֶבֶתְ יָה מַיִם רַבִּים לֹא יוּכְלוּ לְכַבּוֹת אֶת־הָאַהֲבָה",
+"gloss": "Set me as a seal upon your heart … for love is strong as death, jealousy hard as Sheol; its flashes are flashes of fire, a flame of Yah (or: a mighty flame). Many waters cannot quench love",
+"claim": "The woman asks to be set as a seal on his heart and arm and declares that love is strong as death and jealousy fierce as Sheol, its flames a flame of Yah; many waters cannot quench it, and one who offered all his wealth for love would be utterly scorned.",
+"speaker": {
+"type": "human",
+"name": "the woman",
+"mediator": null
+},
+"addressee": "the man",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "love poem, aphoristic climax",
+"criterion": "כִּי-clause with equative comparisons and parallel cola"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"ambiguity": "שַׁלְהֶבֶתְ יָה may contain the divine name Yah or be a superlative 'mighty flame'; the text as given here writes two words.",
+"flag": {
+"reason": "Whether יָה is a divine name (sole possible occurrence in the book) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+},
+{
+"lemma": "חוֹתָם",
+"gloss": "seal"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy, ardour"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+}
+]
+},
+{
+"id": "Song.8.8a",
+"ref": "Song.8.8",
+"end": "Song.8.10",
+"heb": "אָחוֹת לָנוּ קְטַנָּה וְשָׁדַיִם אֵין לָהּ … אִם־חוֹמָה הִיא נִבְנֶה עָלֶיהָ טִירַת כָּסֶף … אֲנִי חוֹמָה וְשָׁדַי כַּמִּגְדָּלוֹת אָז הָיִיתִי בְעֵינָיו כְּמוֹצְאֵת שָׁלוֹם",
+"gloss": "We have a little sister and she has no breasts … if she is a wall we will build on her a battlement of silver … I am a wall and my breasts are like towers; then I was in his eyes as one who finds peace",
+"claim": "A group says they have a little sister not yet grown and plans to adorn or enclose her depending on whether she is a wall or a door; the woman answers that she is a wall with breasts like towers and that she found peace in his eyes.",
+"speaker": {
+"type": "collective",
+"name": "'we' (the sister's family)",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "conditional proposals by 'we' answered in first person singular"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"ambiguity": "The 'we' is unnamed (brothers per 1.6 is not stated here); כְּמוֹצְאֵת שָׁלוֹם may be 'finding' or 'bringing out' peace.",
+"keyTerms": [
+{
+"lemma": "חוֹמָה",
+"gloss": "wall"
+},
+{
+"lemma": "דֶּלֶת",
+"gloss": "door"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Song.8.11a",
+"ref": "Song.8.11",
+"end": "Song.8.12",
+"heb": "כֶּרֶם הָיָה לִשְׁלֹמֹה בְּבַעַל הָמוֹן נָתַן אֶת־הַכֶּרֶם לַנֹּטְרִים … כָּרְמִי שֶׁלִּי לְפָנָי הָאֶלֶף לְךָ שְׁלֹמֹה",
+"gloss": "Solomon had a vineyard at Baal-hamon; he gave the vineyard to keepers … my vineyard, my own, is before me; the thousand are yours, Solomon",
+"claim": "A speaker states that Solomon had a vineyard at Baal-hamon let to keepers each bringing a thousand of silver for its fruit, and contrasts it with 'my vineyard, my own', granting Solomon his thousand and the keepers two hundred.",
+"speaker": {
+"type": "human",
+"name": null,
+"mediator": null
+},
+"addressee": "Solomon (rhetorical)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "love poetry",
+"criterion": "parallel cola, imagery, first/second-person address"
+},
+"setting": "Baal-hamon (location unknown)",
+"links": [
+{
+"ref": "Song.1.6",
+"type": "repetition",
+"note": "כַּרְמִי שֶׁלִּי",
+"to": [
+"Song.1.5a"
+]
+}
+],
+"metaCandidate": "Baal-hamon toponym (unidentified)",
+"ambiguity": "Speaker (man or woman) unmarked; בַּעַל הָמוֹן may be a place name or 'owner of abundance'.",
+"keyTerms": [
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "נֹטֵר",
+"gloss": "keeper"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+}
+]
+},
+{
+"id": "Song.8.13a",
+"ref": "Song.8.13",
+"end": "Song.8.14",
+"heb": "הַיוֹשֶׁבֶת בַּגַּנִּים חֲבֵרִים מַקְשִׁיבִים לְקוֹלֵךְ הַשְׁמִיעִינִי בְּרַח דּוֹדִי וּדְמֵה־לְךָ לִצְבִי",
+"gloss": "You who dwell in the gardens, companions are listening for your voice; let me hear it. Flee, my beloved, and be like a gazelle",
+"claim": "The man asks the woman dwelling in the gardens to let him hear her voice; she bids her beloved flee like a gazelle on the mountains of spices.",
+"speaker": {
+"type": "human",
+"name": "the man and the woman",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "love dialogue (closing)",
+"criterion": "feminine address answered by masculine imperative"
+},
+"setting": "Unspecified pastoral and urban scenes; the daughters of Jerusalem are addressed as audience",
+"links": [
+{
+"ref": "Song.2.14",
+"type": "repetition",
+"note": "הַשְׁמִיעִינִי ... קוֹלֵךְ",
+"to": [
+"Song.2.14a"
+]
+},
+{
+"ref": "Song.2.17",
+"type": "repetition",
+"note": "דְּמֵה־לְךָ ... לִצְבִי אוֹ לְעֹפֶר הָאַיָּלִים עַל הָרֵי",
+"to": [
+"Song.2.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+},
+{
+"lemma": "צְבִי",
+"gloss": "gazelle"
+}
+]
+}
+]

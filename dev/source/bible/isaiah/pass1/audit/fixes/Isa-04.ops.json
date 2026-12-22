@@ -1,0 +1,285 @@
+{
+ "unit": "Isa-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Isa.43.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "'לְפָנַי לֹא־נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה' (43:10) states sequence (before and after), not a comparative or superlative, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.10a",
+   "field": "form",
+   "value": {
+    "label": "trial speech",
+    "criterion": "Israel declared YHWH's witnesses ('אַתֶּם עֵדַי', 43:10, 12) to his self-predication 'אֲנִי הוּא' and his claim that none besides him saves or delivers"
+   },
+   "reason": "The criterion (summons to assemble, challenge to declare former things) was reused from another entry and does not describe 43:10-13, which has neither a summons nor a challenge."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.14a",
+   "field": "gloss",
+   "value": "Thus said YHWH your redeemer, the Holy One of Israel: for your sake I sent to Babylon, and I will bring down bars (or: fugitives), all of them, and Chaldeans in the ships their shout … I am YHWH your Holy One, creator of Israel, your king",
+   "reason": "'וְהוֹרַדְתִּי' is a weqatal following the perfect 'שִׁלַּחְתִּי' and is normally future ('I will bring down'); the gloss rendered it as accomplished."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.14a",
+   "field": "claim",
+   "value": "YHWH, Israel's redeemer and king, declares that for Israel's sake he has sent to Babylon and will bring down 'בָרִיחִים' (bars or fugitives), all of them, and the Chaldeans in the ships of their shouting.",
+   "reason": "The claim rendered the weqatal 'וְהוֹרַדְתִּי' as accomplished and resolved the uncertain 'בָרִיחִים' as Babylon's bars; it now gives the future and keeps the flagged word open."
+  },
+  {
+   "op": "rmlink",
+   "id": "Isa.43.16a",
+   "ref": "Exod.14.23",
+   "reason": "The link rests only on the common nouns for horse and chariot ('רֶכֶב־וָסוּס' in Isa 43:17; 'סוּס', 'רִכְבּוֹ' in Exod 14:23), which is a shared theme rather than a verbal echo."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.22a",
+   "field": "ambiguity",
+   "value": "'כִּי־יָגַעְתָּ בִּי' (43:22) after the negated 'וְלֹא־אֹתִי קָרָאתָ' may continue the negation ('nor have you wearied yourself for me') or give a ground ('for you have wearied of me').",
+   "reason": "The gloss adopts one reading of a clause that can also continue the preceding negation, and the alternative was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.25a",
+   "field": "form",
+   "value": {
+    "label": "trial speech",
+    "criterion": "self-predication 'אָנֹכִי אָנֹכִי הוּא' followed by a summons to judgement ('הַזְכִּירֵנִי נִשָּׁפְטָה יָחַד') and a call to recount ('סַפֵּר אַתָּה')"
+   },
+   "reason": "The criterion (summons to assemble, call for witnesses, challenge to declare former things) was reused from another entry and does not describe 43:25-26."
+  },
+  {
+   "op": "set",
+   "id": "Isa.44.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן' (44:6) is a sequence of first and last, not a comparative or superlative; sequence words are excluded from rankings by the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.44.21a",
+   "field": "gloss",
+   "value": "Remember these things, Jacob, and Israel, for you are my servant; I formed you, a servant to me you are, Israel; you will not be forgotten by me (or: you shall not forget me). I have blotted out like a cloud your transgressions and like mist your sins; return to me, for I have redeemed you",
+   "reason": "'לֹא תִנָּשֵׁנִי' (44:21) can be read either as YHWH's assurance or as a charge to Israel; the gloss gave only the first reading."
+  },
+  {
+   "op": "set",
+   "id": "Isa.44.21a",
+   "field": "claim",
+   "value": "YHWH tells Jacob-Israel to remember these things, for he is YHWH's servant whom he formed, adds 'לֹא תִנָּשֵׁנִי' (either that he will not be forgotten by YHWH or that he must not forget YHWH), declares that he has blotted out their transgressions, and calls them to return because he has redeemed them.",
+   "reason": "The claim stated one reading of the crux 'לֹא תִנָּשֵׁנִי' as settled; the display English reads the opposite direction ('thou shouldest not forget Me')."
+  },
+  {
+   "op": "set",
+   "id": "Isa.44.21a",
+   "field": "ambiguity",
+   "value": "'לֹא תִנָּשֵׁנִי' (44:21): the niphal with a first-person suffix may mean 'you will not be forgotten by me' or 'you shall not forget me', which reverses who forgets whom.",
+   "reason": "A meaning-changing ambiguity in the range was not disclosed."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.44.26a",
+   "finding": "metaCandidate cites 'Ezra 1 decree tradition', which is biblical text rather than external evidence",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  },
+  {
+   "op": "set",
+   "id": "Isa.45.9a",
+   "field": "claim",
+   "value": "The text pronounces woe on one who contends with his former, comparing him to clay asking its former what he is making, and to one who asks a father what he begets and a woman what she labours to bring forth.",
+   "reason": "45:10 has 'לְאָב' and 'וּלְאִשָּׁה' ('to a father', 'to a woman'); the former claim spoke of a child questioning 'father and mother'."
+  },
+  {
+   "op": "set",
+   "id": "Isa.45.14a",
+   "field": "addressee",
+   "value": "the one addressed (second person feminine; not named)",
+   "reason": "45:14 addresses its hearer only by second-person feminine forms ('עָלַיִךְ', 'אֵלַיִךְ', 'בָּךְ') and does not name Zion."
+  },
+  {
+   "op": "set",
+   "id": "Isa.45.14a",
+   "field": "claim",
+   "value": "YHWH declares that the toil of Egypt, the merchandise of Cush and the Sabeans will pass over to the one addressed (second person feminine, not named) and be hers, that they will follow her in chains, bow down and pray to her, saying that God is only in her and there is no other god.",
+   "reason": "The claim named Zion, whom 45:14 does not name; the addressee is marked only by feminine suffixes."
+  },
+  {
+   "op": "set",
+   "id": "Isa.46.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְאֶפֶס כָּמוֹנִי' (46:9) states incomparability, not a comparative or superlative, so it is not a ranking; the parallel 'מִי־כָמוֹנִי' (44.6a) carries no priority either."
+  },
+  {
+   "op": "set",
+   "id": "Isa.46.8a",
+   "field": "flag",
+   "value": null,
+   "reason": "The ketiv 'עצתו' stands in the text of 46:11 and the qere 'עֲצָתִי' is confirmed by the OSHB WLC, so the divergence is verified and needs no flag."
+  },
+  {
+   "op": "set",
+   "id": "Isa.47.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "Babylon's boast 'אֲנִי וְאַפְסִי עוֹד' (47:8, 10) is a claim of exclusivity, not a comparative or superlative; YHWH's parallel 'וְאֵין עוֹד' formulas carry no priority, so the unit is now consistent."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.47.8a",
+   "finding": "Isa.47.11 (ENG) reads 'Yet shall evil came upon thee'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "set",
+   "id": "Isa.48.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אֲנִי רִאשׁוֹן אַף אֲנִי אַחֲרוֹן' (48:12) is a sequence of first and last, not a comparative or superlative; sequence words are excluded from rankings by the governing rule."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.50.4a",
+   "finding": "Isa.50.6 (ENG) reads 'my checks' for 'my cheeks'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "set",
+   "id": "Isa.48.20a",
+   "field": "claim",
+   "value": "The voice commands the people to go out from Babylon and flee the Chaldeans, and to proclaim with joy to the end of the earth that YHWH has redeemed his servant Jacob; they did not thirst when he led them through the wastes, for he made water flow from a rock for them and split the rock so that waters gushed.",
+   "reason": "'וְלֹא צָמְאוּ' (48:21) is plural ('they did not thirst'); the former claim made Jacob the singular subject and turned the sequence into a single cause."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.48.20a",
+   "ref": "Exod.17.6",
+   "note": "water from a rock: 'מַיִם מִצּוּר' and 'וַיִּבְקַע־צוּר' (Isa 48:21) / 'וְהִכִּיתָ בַצּוּר וְיָצְאוּ מִמֶּנּוּ מַיִם' (Exod 17:6)",
+   "reason": "The note named the shared words without quoting either verse; it now quotes the forms as each verse prints them."
+  },
+  {
+   "op": "set",
+   "id": "Isa.49.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'גַּם־אֵלֶּה תִשְׁכַּחְנָה וְאָנֹכִי לֹא אֶשְׁכָּחֵךְ' (49:15) is a contrast (they may forget, I will not) with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.49.17a",
+   "field": "form",
+   "value": {
+    "label": "oracle with oath formula",
+    "criterion": "second-person feminine address with the divine oath 'חַי־אָנִי נְאֻם־יְהוָה' (49:18)"
+   },
+   "reason": "The criterion cited an opening 'כֹּה אָמַר יְהוָה', which does not occur in 49:17-19."
+  },
+  {
+   "op": "set",
+   "id": "Isa.49.20a",
+   "field": "form",
+   "value": {
+    "label": "divine address to Zion",
+    "criterion": "second-person feminine address quoting the children's words ('צַר־לִי הַמָּקוֹם') and Zion's words in her heart ('מִי יָלַד־לִי אֶת־אֵלֶּה')"
+   },
+   "reason": "The criterion cited an opening 'כֹּה אָמַר יְהוָה', which does not occur in 49:20-21."
+  },
+  {
+   "op": "set",
+   "id": "Isa.49.22a",
+   "field": "form",
+   "value": {
+    "label": "oracle with messenger formula",
+    "criterion": "opens with 'כֹּה־אָמַר אֲדֹנָי יְהוִה' followed by divine first-person speech"
+   },
+   "reason": "The criterion quoted the formula as 'כֹּה אָמַר יְהוָה', but 49:22 reads 'כֹּה־אָמַר אֲדֹנָי יְהוִה'."
+  },
+  {
+   "op": "set",
+   "id": "Isa.49.22a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The vocalisation of 'קוָֹי' (49:23) is an irregularity within the Masoretic text itself, not a divergence between witnesses."
+  },
+  {
+   "op": "set",
+   "id": "Isa.51.1a",
+   "field": "claim",
+   "value": "YHWH tells those who pursue righteousness to look to the rock they were hewn from, to Abraham their father and Sarah who bore them, for he was one when YHWH called him and blessed and multiplied him; for YHWH has comforted Zion and all her ruins and has made her wilderness like Eden and her desert like the garden of YHWH.",
+   "reason": "'וַיָּשֶׂם' (51:3) is a wayyiqtol continuing 'נִחַם' and is rendered as accomplished ('has made'); the former claim gave it as future."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.51.1a",
+   "ref": "Gen.22.17",
+   "note": "shared roots: 'וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ' (Isa 51:2) / 'בָרֵךְ אֲבָרֶכְךָ וְהַרְבָּה אַרְבֶּה' (Gen 22:17), blessing and multiplying Abraham",
+   "reason": "The note quoted only the Genesis forms; the Isaiah forms differ, so both are now quoted and the link is marked as resting on shared roots."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.51.1a",
+   "ref": "Gen.2.8",
+   "note": "'כְּעֵדֶן' and 'כְּגַן־יְהוָה' (Isa 51:3) / 'גַּן־בְעֵדֶן' (Gen 2:8)",
+   "reason": "The note 'גַּן … בְּעֵדֶן' did not reproduce either verse; Gen 2:8 reads 'גַּן־בְעֵדֶן' and Isa 51:3 has separate forms, which are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Isa.51.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "The contrast between perishing heavens and earth and YHWH's lasting salvation (51:6) is a contrast of permanence with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.51.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "The contrast between revilers eaten like a garment and YHWH's lasting righteousness (51:8) is a contrast of permanence with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.52.3a",
+   "field": "flag",
+   "value": null,
+   "reason": "The ketiv 'מי־לי' and 'משלו' stand in the text of 52:5 and the qere 'מַה־לִּי' and 'מֹשְׁלָיו' are confirmed by the OSHB WLC, so the divergence is verified and needs no flag."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.52.3a",
+   "ref": "Gen.47.4",
+   "note": "'לָגוּר' in both (Isa 52:4 'מִצְרַיִם יָרַד־עַמִּי בָרִאשֹׁנָה לָגוּר שָׁם'; Gen 47:4 'לָגוּר בָּאָרֶץ בָּאנוּ'), said of sojourning in Egypt",
+   "reason": "The note quoted the shared word without showing where it stands; both contexts are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.52.11a",
+   "ref": "Exod.12.11",
+   "note": "'בְחִפָּזוֹן' (Isa 52:12, negated) / 'בְּחִפָּזוֹן' (Exod 12:11)",
+   "reason": "The note quoted the Exodus form only; the Isaiah form differs in its dagesh and stands under negation, so both are quoted."
+  },
+  {
+   "op": "set",
+   "id": "Isa.52.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְגָבַהּ מְאֹד' (52:13) uses the intensifier 'מְאֹד', which is not a superlative, and 'מִשְׁחַת מֵאִישׁ' (52:14) may be privative ('unlike a man', as the display English has it) as well as comparative; neither sets one thing above another as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.53.7a",
+   "field": "flag",
+   "value": {
+    "reason": "Isa.53.8 (דּוֹרוֹ, לָמוֹ) and the subject of וַיִּתֵּן in Isa.53.9 are syntactically uncertain; the 1QIsaa reading reported for בְּמֹתָיו is unverified against an edition."
+   },
+   "reason": "The divergence reports a Qumran reading that was not checked against an edition, and the flag did not say so."
+  }
+ ],
+ "unitemised": []
+}

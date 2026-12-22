@@ -1,0 +1,260 @@
+{
+ "unit": "Gen-06",
+ "ops": [
+  {
+   "op": "retype",
+   "id": "Gen.43.26a",
+   "ref": "Gen.37.7",
+   "type": "callback",
+   "reason": "The brothers' bowing in 43:26 is not marked by the text as the fulfilment of the dream of 37:7; the passages share the verb השׁתחוה, so the link is a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.43.26a",
+   "ref": "Gen.37.7",
+   "note": "shared root: וַתִּשְׁתַּחֲוֶיןָ לַאֲלֻמָּתִי (37:7) / וַיִּשְׁתַּחֲווּ־לוֹ אָרְצָה (43:26)",
+   "reason": "The note quoted the unpointed lexical form השתחוה, which stands in neither verse; it now quotes the actual forms of both."
+  },
+  {
+   "op": "set",
+   "id": "Gen.44.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "כִּי כָמוֹךָ כְּפַרְעֹה states an equality ('you are like Pharaoh'); it sets neither over the other, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gen.45.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "לֹא־אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱלֹהִים is a plain 'not X but Y' correction of who sent Joseph; it contains no comparative wording, and the note's hierarchy of causes was the analyst's construction."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.45.4a",
+   "ref": "Gen.41.30",
+   "note": "שֶׁבַע שְׁנֵי רָעָב (41:30) / שְׁנָתַיִם הָרָעָב … וְעוֹד חָמֵשׁ שָׁנִים (45:6)",
+   "reason": "The note claimed the wording 'two years … five more', which does not stand in 41:30; it now quotes what each verse actually says of the years of famine."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.45.16a",
+   "ref": "Gen.47.6",
+   "note": "טוּב אֶרֶץ מִצְרַיִם (45:18) / בְּמֵיטַב הָאָרֶץ (47:6)",
+   "reason": "The note quoted בְּמֵיטַב הָאָרֶץ as if shared; 45:16-20 has טוּב אֶרֶץ מִצְרַיִם. The note now quotes the form in each passage."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.45.16a",
+   "ref": "Gen.47.6",
+   "type": "callback",
+   "reason": "Gen 47:6 does not mark Pharaoh's settling of Jacob's family as the fulfilment of the promise in 45:18; the link is a callback."
+  },
+  {
+   "op": "set",
+   "id": "Gen.45.25a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation named no one evaluated, and its note records Jacob's disbelief and the wagons' confirmation, which is narration, not a verdict; the text gives no evaluation here."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.46.1a",
+   "ref": "Gen.26.23",
+   "reason": "Gen 26:23 contains no divine appearance (that is 26:24), and the only wording it shares with 46:1 is the place-name Beersheba; the link rested on theme."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.46.1a",
+   "ref": "Gen.31.42",
+   "reason": "Gen 31:42 reads אֱלֹהֵי אָבִי אֱלֹהֵי אַבְרָהָם וּפַחַד יִצְחָק, a different formula from לֵאלֹהֵי אָבִיו יִצְחָק (46:1); the note's 'אֱלֹהֵי אָבִי ... יִצְחָק' joined words that do not stand together in 31:42."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.46.2a",
+   "ref": "Gen.50.24",
+   "type": "repetition",
+   "reason": "Joseph's וְהֶעֱלָה אֶתְכֶם (50:24) restates the promise of 46:4; it is not a fulfilment, which the text narrates nowhere in Genesis."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.46.2a",
+   "ref": "Gen.50.24",
+   "note": "shared root: וְאָנֹכִי אַעַלְךָ גַם־עָלֹה (46:4) / וְהֶעֱלָה אֶתְכֶם (50:24)",
+   "reason": "The note now quotes the forms of both passages, which share the root עלה."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.46.5a",
+   "ref": "Gen.45.19",
+   "note": "shared root: עֲגָלוֹת … וּנְשָׂאתֶם אֶת־אֲבִיכֶם (45:19) / וַיִּשְׂאוּ … אֶת־יַעֲקֹב אֲבִיהֶם … בָּעֲגָלוֹת (46:5)",
+   "reason": "The note quoted לָשֵׂאת אֹתוֹ as standing in 45:19; those words stand in 45:27 and 46:5. The note now quotes the forms 45:19 and 46:5 actually share."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.46.5a",
+   "ref": "Gen.45.19",
+   "type": "back_reference",
+   "reason": "Gen 46:5 refers back to the wagons that had been sent (בָּעֲגָלוֹת אֲשֶׁר־שָׁלַח פַּרְעֹה); the text does not mark a fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "Gen.48.5a",
+   "field": "form",
+   "value": {
+    "label": "legal declaration",
+    "criterion": "verbless declarative li-hem ... yihyu-li with comparison"
+   },
+   "reason": "The label 'adoption formula' imported a legal category the text does not name; the text declares only that the two sons shall be Jacob's (לִי־הֵם … יִהְיוּ־לִי)."
+  },
+  {
+   "op": "set",
+   "id": "Gen.48.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "כִּרְאוּבֵן וְשִׁמְעוֹן states an equality, and the order of the names is a sequence; neither is a ranking under the governing rules."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.48.8a",
+   "ref": "Gen.27.1",
+   "note": "shared root: כִּי־זָקֵן יִצְחָק וַתִּכְהֶיןָ עֵינָיו מֵרְאֹת (27:1) / וְעֵינֵי יִשְׂרָאֵל כָּבְדוּ מִזֹּקֶן לֹא יוּכַל לִרְאוֹת (48:10)",
+   "reason": "The note conceded that the wording differs and described only a theme; the two verses share the roots זקן, עין and ראה in the same statement of the aged father's failing sight, and the note now quotes the actual forms."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.48.21a",
+   "ref": "Josh.24.32",
+   "type": "callback",
+   "reason": "The fulfilment typing resolved the double sense of שְׁכֶם ('shoulder/portion' or Shechem) that the entry's own flag leaves open; Josh 24:32 does not mark the burial as fulfilling Gen 48:22, so the link is a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.48.21a",
+   "ref": "Josh.24.32",
+   "note": "שְׁכֶם (Gen 48:22, 'shoulder/portion' or the place-name) / בִשְׁכֶם … לִבְנֵי־יוֹסֵף לְנַחֲלָה (Josh 24:32)",
+   "reason": "The note now quotes the shared word in both passages and keeps its double sense open, as the flag does."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.49.3a",
+   "ref": "Deut.33.6",
+   "reason": "Deut 33:6 (יְחִי רְאוּבֵן וְאַל־יָמֹת) shares only the name Reuben with Gen 49:3-4; the text draws no connection between the two sayings."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.49.8a",
+   "finding": "Gen.49.8a: meta marks the Tel Dan stele as 'corroborates' with uncertain:false although basis is inference and the note admits the prediction is not addressed; priority treats bowing as an explicit ranking.",
+   "reason": "The meta part of the finding is correct: the item's basis is 'inference' and its note admits that the poem's predictions are not addressed, yet it is marked uncertain false with relation 'corroborates'. The meta field lies outside the fields these operations may set, so the matrix thread must set uncertain to true and weaken the relation. The priority part is corrected by the accompanying set operation."
+  },
+  {
+   "op": "set",
+   "id": "Gen.49.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "יִשְׁתַּחֲוּוּ לְךָ בְּנֵי אָבִיךָ reports an act of homage and contains no comparative or superlative wording; the note's 'ranked over his brothers' built a hierarchy the text does not state in ranking terms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.49.8a",
+   "ref": "Gen.37.7",
+   "reason": "Gen 37:7 (וַתִּשְׁתַּחֲוֶיןָ, sheaves bowing to Joseph's sheaf) and Gen 49:8 (יִשְׁתַּחֲוּוּ לְךָ, Judah's brothers) share only the common verb השׁתחוה, and the text draws no connection between Joseph's dream and Judah's blessing; the note also quoted the lexical form, which stands in neither verse."
+  },
+  {
+   "op": "set",
+   "id": "Gen.49.11a",
+   "field": "claim",
+   "value": "Jacob describes Judah's future abundance: tethering donkeys to choice vines, washing garments in wine, eyes dark from wine (or darker than wine) and teeth white from milk (or whiter than milk).",
+   "reason": "חַכְלִילִי עֵינַיִם מִיָּיִן וּלְבֶן־שִׁנַּיִם מֵחָלָב may be causal ('from wine') or comparative ('than wine'); the gloss reads 'from wine' and the flag leaves the matter open, so the claim no longer adopts the comparative reading alone."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.49.29a",
+   "finding": "Gen.49.29 (verse): ENG reads 'And be charged them' (typo for 'he charged').",
+   "reason": "The displayed English of Gen 49:29 still reads 'And be charged them'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'And he charged them'."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.49.19a",
+   "ref": "Gen.30.11",
+   "note": "וַתִּקְרָא אֶת־שְׁמוֹ גָּד (30:11) / גָּד גְּדוּד יְגוּדֶנּוּ (49:19)",
+   "reason": "The note gave only 'name Gad' without quoting; it now quotes the name in both passages, each of which plays on it."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.49.19a",
+   "ref": "Deut.33.20",
+   "reason": "Deut 33:20 (וּלְגָד אָמַר בָּרוּךְ מַרְחִיב גָּד) shares only the tribal name with Gen 49:19; the text draws no connection between the two sayings."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.49.20a",
+   "ref": "Deut.33.24",
+   "note": "shared root: מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ (Gen 49:20) / וּלְאָשֵׁר … וְטֹבֵל בַּשֶּׁמֶן רַגְלוֹ (Deut 33:24)",
+   "reason": "The note gave only an English paraphrase; the two sayings share the name Asher and the root שׁמן, and the note now quotes the actual forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.49.21a",
+   "ref": "Deut.33.23",
+   "reason": "Deut 33:23 (נַפְתָּלִי שְׂבַע רָצוֹן) shares only the tribal name with Gen 49:21; the text draws no connection between the two sayings."
+  },
+  {
+   "op": "set",
+   "id": "Gen.50.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה contrasts two intentions without comparative wording; the note's 'sets God's intention over the brothers'' built a hierarchy the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Gen.50.22a",
+   "field": "claim",
+   "value": "The narrator states that Joseph and his father's house stayed in Egypt, Joseph lived 110 years, saw Ephraim's descendants of the third generation (בְּנֵי שִׁלֵּשִׁים), and the children of Machir son of Manasseh were born on his knees.",
+   "reason": "בְּנֵי שִׁלֵּשִׁים means 'sons of the third generation'; the claim's 'great-grandchildren' fixed a count of generations that the text leaves unstated."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.50.22a",
+   "ref": "Gen.30.3",
+   "note": "עַל־בִּרְכַּי (30:3) / עַל־בִּרְכֵּי יוֹסֵף (50:23)",
+   "reason": "The note called the phrase 'acknowledgment/adoption', a legal interpretation the text does not give; it now quotes the shared wording only."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.50.22a",
+   "ref": "Num.26.29",
+   "note": "בְּנֵי מְנַשֶּׁה לְמָכִיר (Num 26:29) / בְּנֵי מָכִיר בֶּן־מְנַשֶּׁה (Gen 50:23)",
+   "reason": "The note gave only an English paraphrase; it now quotes the names as they stand in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.46.23a",
+   "ref": "Num.26.42",
+   "note": "וּבְנֵי־דָן חֻשִׁים (Gen 46:23) / אֵלֶּה בְנֵי־דָן … לְשׁוּחָם (Num 26:42); Dan's one son bears different names in the two lists",
+   "reason": "The note quoted the plene spelling חוּשִׁים, which stands in neither verse (Gen 46:23 reads חֻשִׁים); it now quotes the actual forms and states that the names differ rather than equating them."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.47.23a",
+   "ref": "Gen.50.20",
+   "note": "shared root: הֶחֱיִתָנוּ (47:25) / לְהַחֲיֹת עַם־רָב (50:20)",
+   "reason": "The note named the root חיה in unpointed lexical form; it now quotes the actual forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.49.22a",
+   "ref": "Gen.41.52",
+   "note": "shared root: כִּי־הִפְרַנִי אֱלֹהִים (41:52) / בֵּן פֹּרָת יוֹסֵף (49:22); the sense of פֹּרָת is uncertain (see flag)",
+   "reason": "The note named the root פרה in lexical form; it now quotes the actual forms in both verses and notes that the derivation of פֹּרָת is itself uncertain."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.49.22a",
+   "ref": "Gen.50.15",
+   "note": "shared root: וַיִּשְׂטְמֻהוּ בַּעֲלֵי חִצִּים (49:23) / לוּ יִשְׂטְמֵנוּ יוֹסֵף (50:15)",
+   "reason": "The note named the root שׂטם in lexical form; it now quotes the actual forms in both passages."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,5625 @@
+[
+{
+"id": "Gen.26.1a",
+"ref": "Gen.26.1",
+"end": "Gen.26.1",
+"heb": "וַיְהִי רָעָב בָּאָרֶץ מִלְּבַד הָרָעָב הָרִאשׁוֹן אֲשֶׁר הָיָה בִּימֵי אַבְרָהָם וַיֵּלֶךְ יִצְחָק אֶל־אֲבִימֶּלֶךְ מֶלֶךְ־פְּלִשְׁתִּים גְּרָרָה",
+"gloss": "And there was a famine in the land, besides the first famine which was in the days of Abraham; and Isaac went to Abimelech king of the Philistines, to Gerar",
+"claim": "The narrator states that a famine occurred in the land, distinct from the earlier famine in Abraham's days, and that Isaac went to Abimelech, king of the Philistines, at Gerar.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyehi + wayyiqtol opening a new episode"
+},
+"setting": "Gerar",
+"links": [
+{
+"ref": "Gen.12.10",
+"type": "back_reference",
+"note": "'הָרָעָב הָרִאשׁוֹן אֲשֶׁר הָיָה בִּימֵי אַבְרָהָם' refers to 'וַיְהִי רָעָב בָּאָרֶץ' in Abraham's days",
+"to": [
+"Gen.12.10a"
+]
+},
+{
+"ref": "Gen.20.2",
+"type": "callback",
+"note": "Abimelech of Gerar named again",
+"to": [
+"Gen.20.1a"
+]
+}
+],
+"metaCandidate": "Philistines and Gerar: archaeology of Philistine settlement (Iron Age I) and of Tel Haror/Tel Gerar; Egyptian records of the Sea Peoples",
+"meta": [
+{
+"key": "philistines_caphtor",
+"relation": "complicates",
+"note": "Philistines are attested in Canaan from the early 12th century BCE and Gerar is not among the Philistine cities of later sources, so 'Abimelech king of the Philistines' is widely regarded as anachronistic for a patriarchal setting. Some propose an earlier Aegean presence, a minority view.",
+"basis": "inference",
+"uncertain": true,
+"name": "Philistines, Caphtor and the Sea Peoples (incl. Medinet Habu reliefs)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רָעָב",
+"gloss": "famine"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+}
+]
+},
+{
+"id": "Gen.26.2a",
+"ref": "Gen.26.2",
+"end": "Gen.26.4",
+"heb": "אַל־תֵּרֵד מִצְרָיְמָה … גּוּר בָּאָרֶץ הַזֹּאת וְאֶהְיֶה עִמְּךָ וַאֲבָרְכֶךָּ כִּי־לְךָ וּלְזַרְעֲךָ אֶתֵּן אֶת־כָּל־הָאֲרָצֹת הָאֵל וַהֲקִמֹתִי אֶת־הַשְּׁבֻעָה … וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ",
+"gloss": "Do not go down to Egypt … Sojourn in this land, and I will be with you and bless you, for to you and your seed I will give all these lands, and I will establish the oath … and all the nations of the earth shall bless themselves by your seed",
+"claim": "YHWH appears to Isaac, forbids him to go down to Egypt, tells him to sojourn in the land, and promises to be with him, bless him, give all these lands to him and his seed, establish the oath sworn to Abraham, multiply his seed as the stars, and that all nations of the earth will bless themselves by his seed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Isaac",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "divine promise speech",
+"criterion": "theophany formula (wayyera elaw YHWH) introducing imperatives and weqatal first-person promises"
+},
+"setting": "Gerar",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־לְךָ וּלְזַרְעֲךָ אֶתֵּן אֶת־כָּל־הָאֲרָצֹת הָאֵל",
+"gloss": "for to you and to your seed I will give all these lands",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.22.16",
+"type": "back_reference",
+"note": "'הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם' refers to the oath 'בִּי נִשְׁבַּעְתִּי'",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.22.17",
+"type": "repetition",
+"note": "'וְהִרְבֵּיתִי אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם'",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.22.18",
+"type": "repetition",
+"note": "'וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ'",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "formula",
+"note": "blessing of the nations through the patriarch",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"flag": {
+"reason": "'וְהִתְבָּרֲכוּ' (hitpael) may be reflexive ('bless themselves') or passive ('be blessed'); 'הָאֵל' is the short form of 'הָאֵלֶּה'."
+},
+"keyTerms": [
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "שְׁבוּעָה",
+"gloss": "oath"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+}
+]
+},
+{
+"id": "Gen.26.5a",
+"ref": "Gen.26.5",
+"end": "Gen.26.5",
+"heb": "עֵקֶב אֲשֶׁר־שָׁמַע אַבְרָהָם בְּקֹלִי וַיִּשְׁמֹר מִשְׁמַרְתִּי מִצְוֺתַי חֻקּוֹתַי וְתוֹרֹתָי",
+"gloss": "Because Abraham listened to my voice and kept my charge, my commandments, my statutes and my torot",
+"claim": "YHWH declares that he acts for Isaac because Abraham obeyed his voice and kept his charge, commandments, statutes and torot.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Isaac",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine promise speech (motive clause)",
+"criterion": "causal conjunction 'eqev asher closing the promise speech"
+},
+"setting": "Gerar",
+"purposes": [
+{
+"marker": "other",
+"heb": "עֵקֶב אֲשֶׁר־שָׁמַע אַבְרָהָם בְּקֹלִי",
+"gloss": "because Abraham listened to my voice",
+"class": "causal",
+"who": "YHWH (grounding his promise in Abraham's obedience)"
+}
+],
+"links": [
+{
+"ref": "Gen.22.18",
+"type": "repetition",
+"note": "'עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי'",
+"to": [
+"Gen.22.15a"
+]
+}
+],
+"flag": {
+"reason": "The text names Abraham's keeping of 'מִצְוֺתַי חֻקּוֹתַי וְתוֹרֹתָי' without specifying content; the terms are recorded as stated."
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+}
+]
+},
+{
+"id": "Gen.26.6a",
+"ref": "Gen.26.6",
+"end": "Gen.26.11",
+"heb": "וַיֹּאמֶר אֲחֹתִי הִוא כִּי יָרֵא לֵאמֹר אִשְׁתִּי … אַךְ הִנֵּה אִשְׁתְּךָ הִוא וְאֵיךְ אָמַרְתָּ אֲחֹתִי הִוא … כִּמְעַט שָׁכַב אַחַד הָעָם אֶת־אִשְׁתֶּךָ וְהֵבֵאתָ עָלֵינוּ אָשָׁם … הַנֹּגֵעַ בָּאִישׁ הַזֶּה וּבְאִשְׁתּוֹ מוֹת יוּמָת",
+"gloss": "And he said, She is my sister, for he feared to say, My wife … Surely, behold, she is your wife; how did you say, She is my sister? … one of the people almost lay with your wife and you would have brought guilt upon us … Whoever touches this man or his wife shall surely be put to death",
+"claim": "The narrator states that in Gerar Isaac said Rebekah was his sister out of fear of being killed for her beauty; Abimelech, seeing Isaac 'jesting' (metsaheq) with her, rebukes him, says Isaac would have brought guilt ('asham) on the people, and decrees death for anyone touching Isaac or his wife.",
+"speaker": {
+"type": "human",
+"name": "Abimelech",
+"mediator": null
+},
+"addressee": "Isaac; the people of Gerar",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Abimelech",
+"ref": "Gen.26.9",
+"note": "Abimelech's question 'וְאֵיךְ אָמַרְתָּ אֲחֹתִי הִוא' and the narrator's 'כִּי יָרֵא' (26.7) mark Isaac's statement as untrue to the fact that she was his wife."
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain with embedded dialogue and an apodictic decree (participle + mot yumat)"
+},
+"setting": "Gerar",
+"links": [
+{
+"ref": "Gen.12.13",
+"type": "repetition",
+"note": "'אִמְרִי־נָא אֲחֹתִי אָתְּ'; the sister claim",
+"to": [
+"Gen.12.11a",
+"Gen.12.13a"
+]
+},
+{
+"ref": "Gen.20.2",
+"type": "repetition",
+"note": "'אֲחֹתִי הִוא' said by Abraham to Abimelech of Gerar",
+"to": [
+"Gen.20.1a"
+]
+},
+{
+"ref": "Gen.20.9",
+"type": "formula",
+"note": "'מַה־זֹּאת עָשִׂיתָ לָּנוּ' rebuke formula with guilt brought on the people",
+"to": [
+"Gen.20.8a"
+]
+},
+{
+"ref": "Gen.21.6",
+"type": "callback",
+"note": "root tsahaq in 'מְצַחֵק', echo of Isaac's name",
+"to": [
+"Gen.21.6a"
+]
+}
+],
+"metaCandidate": "Laws of adultery as capital offence in ancient Near Eastern codes (Laws of Hammurabi 129; Middle Assyrian Laws A 13-16); Hittite and Mesopotamian protection decrees",
+"flag": {
+"reason": "'מְצַחֵק אֵת' (26.8) is a wordplay on Isaac's name whose precise sense (laughing with/caressing) is uncertain."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §129 makes intercourse with a married woman capital, corroborating the danger that would attach to touching another man's wife. The royal protective decree for a foreigner has no counterpart.",
+"basis": "inference",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §197-198 allow a husband who catches his wife with another man to kill both, corroborating capital exposure for adultery. They do not address a ruler's prohibition protecting a foreign couple.",
+"basis": "inference",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §13-15 corroborate the capital liability of a man who lies with another's wife. The concept of collective guilt ('asham) brought on a people is not addressed.",
+"basis": "inference",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָחוֹת",
+"gloss": "sister"
+},
+{
+"lemma": "צָחַק",
+"gloss": "jest, fondle"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אָשָׁם",
+"gloss": "guilt"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.26.6a -> Gen.21.6: מְצַחֵק"
+]
+},
+{
+"id": "Gen.26.12a",
+"ref": "Gen.26.12",
+"end": "Gen.26.14",
+"heb": "וַיִּזְרַע יִצְחָק בָּאָרֶץ הַהִוא וַיִּמְצָא בַּשָּׁנָה הַהִוא מֵאָה שְׁעָרִים וַיְבָרֲכֵהוּ יְהוָה … וַיְקַנְאוּ אֹתוֹ פְּלִשְׁתִּים",
+"gloss": "And Isaac sowed in that land and found in that year a hundred measures, and YHWH blessed him … and the Philistines envied him",
+"claim": "The narrator states that Isaac sowed and reaped a hundredfold in that year, that YHWH blessed him, that he grew very great in flocks, herds and servants, and that the Philistines envied him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gerar",
+"links": [
+{
+"ref": "Gen.26.3",
+"type": "fulfillment",
+"note": "'וַאֲבָרְכֶךָּ' fulfilled in 'וַיְבָרֲכֵהוּ יְהוָה'",
+"to": [
+"Gen.26.2a"
+]
+}
+],
+"divergence": "LXX reads ἑκατοστεύουσαν κριθήν (hundredfold barley), implying שְׂעֹרִים for שְׁעָרִים (unverified).",
+"metaCandidate": "Agricultural yields in the southern Levant (hundredfold yield ratios) in ancient agronomic records",
+"flag": {
+"reason": "'שְׁעָרִים' (measures) is a rare sense; LXX reads 'barley' (se'orim) here (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "זָרַע",
+"gloss": "sow"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "קִנֵּא",
+"gloss": "envy"
+},
+{
+"lemma": "גָּדַל",
+"gloss": "become great"
+}
+]
+},
+{
+"id": "Gen.26.15a",
+"ref": "Gen.26.15",
+"end": "Gen.26.17",
+"heb": "וְכָל־הַבְּאֵרֹת אֲשֶׁר חָפְרוּ עַבְדֵי אָבִיו … סִתְּמוּם פְּלִשְׁתִּים … לֵךְ מֵעִמָּנוּ כִּי־עָצַמְתָּ־מִמֶּנּוּ מְאֹד",
+"gloss": "And all the wells which his father's servants had dug … the Philistines stopped them … Go from us, for you have become much mightier than we",
+"claim": "The narrator states that the Philistines had stopped up and filled with earth all the wells Abraham's servants dug; Abimelech tells Isaac to leave because he has become much mightier than they, and Isaac encamps in the wadi of Gerar.",
+"speaker": {
+"type": "human",
+"name": "Abimelech",
+"mediator": null
+},
+"addressee": "Isaac",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "circumstantial noun-first clause followed by direct speech and wayyiqtol"
+},
+"setting": "Gerar; wadi of Gerar",
+"priority": {
+"heb": "כִּי־עָצַמְתָּ־מִמֶּנּוּ מְאֹד",
+"note": "Abimelech ranks Isaac as much mightier than the Philistines (comparative min).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.21.30",
+"type": "back_reference",
+"note": "wells dug in Abraham's days 'כִּי חָפַרְתִּי אֶת־הַבְּאֵר הַזֹּאת'",
+"to": [
+"Gen.21.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+},
+{
+"lemma": "סָתַם",
+"gloss": "stop up"
+},
+{
+"lemma": "עָצַם",
+"gloss": "be mighty"
+}
+]
+},
+{
+"id": "Gen.26.18a",
+"ref": "Gen.26.18",
+"end": "Gen.26.22",
+"heb": "וַיִּקְרָא לָהֶן שֵׁמוֹת כַּשֵּׁמֹת אֲשֶׁר־קָרָא לָהֶן אָבִיו … וַיִּקְרָא שֵׁם־הַבְּאֵר עֵשֶׂק … שִׂטְנָה … רְחֹבוֹת וַיֹּאמֶר כִּי־עַתָּה הִרְחִיב יְהוָה לָנוּ וּפָרִינוּ בָאָרֶץ",
+"gloss": "And he called them names like the names his father had called them … and he called the well Esek … Sitnah … Rehoboth, and said, For now YHWH has made room for us and we shall be fruitful in the land",
+"claim": "The narrator states that Isaac re-dug his father's wells and gave them the same names, that his servants found living water, that the herders of Gerar quarrelled over two wells (named Esek and Sitnah), and that over the third there was no strife; Isaac named it Rehoboth, saying YHWH has now made room for them and they will be fruitful in the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with etiological naming",
+"criterion": "wayyiqtol chain with naming formulas (wayyiqra shem) and explanatory ki-clauses"
+},
+"setting": "wadi of Gerar; Rehoboth",
+"links": [
+{
+"ref": "Gen.1.28",
+"type": "callback",
+"note": "'וּפָרִינוּ' (be fruitful) root prh",
+"to": [
+"Gen.1.28a"
+]
+}
+],
+"metaCandidate": "Wells and water rights disputes in the Negev; site identifications of Rehoboth (e.g. Ruheibeh)",
+"keyTerms": [
+{
+"lemma": "חָפַר",
+"gloss": "dig"
+},
+{
+"lemma": "רִיב",
+"gloss": "quarrel"
+},
+{
+"lemma": "עֵשֶׂק",
+"gloss": "contention"
+},
+{
+"lemma": "רְחֹבוֹת",
+"gloss": "room"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.26.18a -> Gen.1.28: וּפָרִינוּ"
+]
+},
+{
+"id": "Gen.26.23a",
+"ref": "Gen.26.23",
+"end": "Gen.26.25",
+"heb": "אָנֹכִי אֱלֹהֵי אַבְרָהָם אָבִיךָ אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי וּבֵרַכְתִּיךָ וְהִרְבֵּיתִי אֶת־זַרְעֲךָ בַּעֲבוּר אַבְרָהָם עַבְדִּי",
+"gloss": "I am the God of Abraham your father; do not fear, for I am with you, and I will bless you and multiply your seed for the sake of Abraham my servant",
+"claim": "At Beer-sheba YHWH appears by night, identifies himself as the God of Abraham, tells Isaac not to fear because he is with him, and promises to bless him and multiply his seed for the sake of Abraham his servant; Isaac builds an altar, calls on the name of YHWH, and his servants dig a well.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Isaac",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine self-identification and promise",
+"criterion": "theophany formula followed by first-person verbless self-identification ('anokhi elohei avraham') and promises"
+},
+"setting": "Beer-sheba, by night",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר אַבְרָהָם עַבְדִּי",
+"gloss": "for the sake of Abraham my servant",
+"class": "causal",
+"who": "YHWH (on account of Abraham)"
+}
+],
+"links": [
+{
+"ref": "Gen.15.1",
+"type": "formula",
+"note": "'אַל־תִּירָא' to a patriarch",
+"to": [
+"Gen.15.1a"
+]
+},
+{
+"ref": "Gen.12.8",
+"type": "formula",
+"note": "'וַיִּבֶן שָׁם מִזְבֵּחַ ... וַיִּקְרָא בְּשֵׁם יְהוָה'",
+"to": [
+"Gen.12.8a"
+]
+},
+{
+"ref": "Gen.26.3",
+"type": "repetition",
+"note": "'אִתְּךָ ... וּבֵרַכְתִּיךָ ... וְהִרְבֵּיתִי' repeats promises of 26.3-4",
+"to": [
+"Gen.26.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.26.23a -> Gen.26.3: אִתְּךָ",
+"link_words_not_in_target: Gen.26.23a -> Gen.26.3: וּבֵרַכְתִּיךָ"
+]
+},
+{
+"id": "Gen.26.26a",
+"ref": "Gen.26.26",
+"end": "Gen.26.31",
+"heb": "רָאוֹ רָאִינוּ כִּי־הָיָה יְהוָה עִמָּךְ … תְּהִי נָא אָלָה בֵּינוֹתֵינוּ … וְנִכְרְתָה בְרִית עִמָּךְ … אַתָּה עַתָּה בְּרוּךְ יְהוָה",
+"gloss": "We have surely seen that YHWH was with you … let there be an oath between us … and let us cut a covenant with you … you are now the blessed of YHWH",
+"claim": "Abimelech, Ahuzzath and Phicol come to Isaac; to Isaac's complaint that they hated and sent him away, they reply that they have seen YHWH was with him, propose a sworn covenant that he do them no harm as they did him only good, and call him the blessed of YHWH; they feast, swear to one another and part in peace.",
+"speaker": {
+"type": "human",
+"name": "Abimelech and his companions",
+"mediator": null
+},
+"addressee": "Isaac",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "covenant narrative",
+"criterion": "dialogue followed by treaty proposal (alah, karat berit) and conditional oath ('im ...) and wayyiqtol ratification"
+},
+"setting": "Beer-sheba",
+"links": [
+{
+"ref": "Gen.21.22",
+"type": "repetition",
+"note": "Abimelech and Phicol 'שַׂר־צְבָאוֹ': 'אֱלֹהִים עִמְּךָ' and treaty with Abraham",
+"to": [
+"Gen.21.22a"
+]
+},
+{
+"ref": "Gen.26.3",
+"type": "fulfillment",
+"note": "'וְאֶהְיֶה עִמְּךָ' confirmed by outsiders 'כִּי־הָיָה יְהוָה עִמָּךְ'",
+"to": [
+"Gen.26.2a"
+]
+}
+],
+"metaCandidate": "Parity treaties and oath formulas in Hittite and Syrian treaty texts",
+"flag": {
+"reason": "Abimelech's claim 'עָשִׂינוּ עִמְּךָ רַק־טוֹב' stands against 26.15-16 (wells stopped, expulsion) and Isaac's charge 'שְׂנֵאתֶם אֹתִי'; the text does not resolve this."
+},
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite and Syrian treaties record sworn non-aggression and mutual-loyalty agreements, corroborating the form of a sworn covenant between a ruler and another party; that is the extent of it. The covenant meal is better paralleled in Mari practice than in the Hittite texts.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "מִשְׁתֶּה",
+"gloss": "feast"
+}
+]
+},
+{
+"id": "Gen.26.32a",
+"ref": "Gen.26.32",
+"end": "Gen.26.33",
+"heb": "וַיֹּאמְרוּ לוֹ מָצָאנוּ מָיִם וַיִּקְרָא אֹתָהּ שִׁבְעָה עַל־כֵּן שֵׁם־הָעִיר בְּאֵר שֶׁבַע עַד הַיּוֹם הַזֶּה",
+"gloss": "And they said to him, We have found water; and he called it Shibah; therefore the name of the city is Beer-sheba to this day",
+"claim": "The narrator states that on the day of the oath Isaac's servants reported finding water, that Isaac named the well Shibah, and that therefore the city is called Beer-sheba to this day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "etiology",
+"criterion": "naming formula with 'al ken ... 'ad hayyom hazzeh"
+},
+"setting": "Beer-sheba",
+"links": [
+{
+"ref": "Gen.21.31",
+"type": "repetition",
+"note": "earlier naming 'עַל־כֵּן קָרָא לַמָּקוֹם הַהוּא בְּאֵר שָׁבַע'",
+"to": [
+"Gen.21.31a"
+]
+}
+],
+"metaCandidate": "Beer-sheba (Tel Beer-sheba / Bir es-Seba) archaeology",
+"flag": {
+"reason": "Second etiology of Beer-sheba alongside Gen.21.31; 'שִׁבְעָה' (Shibah) relates to both 'oath' and 'seven'."
+},
+"meta": [
+{
+"key": "tel_beersheba",
+"relation": "complicates",
+"note": "Tel Beersheba has no settlement before Iron I, which complicates the naming of the city in a patriarchal setting if Tel Beersheba is the referent. The aetiology concerns a well, and the narrator's 'to this day' points to the writer's own time.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+},
+{
+"lemma": "שִׁבְעָה",
+"gloss": "Shibah, oath"
+}
+]
+},
+{
+"id": "Gen.26.34a",
+"ref": "Gen.26.34",
+"end": "Gen.26.35",
+"heb": "וַיִּקַּח אִשָּׁה אֶת־יְהוּדִית בַּת־בְּאֵרִי הַחִתִּי וְאֶת־בָּשְׂמַת בַּת־אֵילֹן הַחִתִּי וַתִּהְיֶיןָ מֹרַת רוּחַ לְיִצְחָק וּלְרִבְקָה",
+"gloss": "And he took as wife Judith daughter of Beeri the Hittite and Basemath daughter of Elon the Hittite, and they were bitterness of spirit to Isaac and Rebekah",
+"claim": "The narrator states that Esau at forty married Judith daughter of Beeri the Hittite and Basemath daughter of Elon the Hittite, and that they were a bitterness of spirit to Isaac and Rebekah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyehi + age notice + wayyiqtol"
+},
+"setting": "Canaan",
+"links": [
+{
+"ref": "Gen.36.2",
+"type": "callback",
+"note": "Esau's wives listed again with different names ('עָדָה בַּת־אֵילוֹן הַחִתִּי', 'בָּשְׂמַת בַּת־יִשְׁמָעֵאל')",
+"to": [
+"Gen.36.1a"
+]
+},
+{
+"ref": "Gen.27.46",
+"type": "callback",
+"note": "'בְּנוֹת חֵת' as the cause of Rebekah's distress",
+"to": [
+"Gen.27.46a"
+]
+}
+],
+"metaCandidate": "Hittites (benei Het) in Canaan: relation to Anatolian Hittite empire and Neo-Hittite states",
+"flag": {
+"reason": "Names of Esau's wives here differ from Gen.28.9 and Gen.36.2-3 (Basemath daughter of Elon here; Adah daughter of Elon and Basemath daughter of Ishmael in 36)."
+},
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "חִתִּי",
+"gloss": "Hittite"
+},
+{
+"lemma": "מֹרָה",
+"gloss": "bitterness"
+}
+]
+},
+{
+"id": "Gen.27.1a",
+"ref": "Gen.27.1",
+"end": "Gen.27.4",
+"heb": "הִנֵּה־נָא זָקַנְתִּי לֹא יָדַעְתִּי יוֹם מוֹתִי … וַעֲשֵׂה־לִי מַטְעַמִּים כַּאֲשֶׁר אָהַבְתִּי וְהָבִיאָה לִּי וְאֹכֵלָה בַּעֲבוּר תְּבָרֶכְךָ נַפְשִׁי בְּטֶרֶם אָמוּת",
+"gloss": "Behold now, I am old; I do not know the day of my death … and make me tasty food as I love and bring it to me and I will eat, so that my soul may bless you before I die",
+"claim": "The narrator states that Isaac was old and his eyes dim; Isaac tells Esau his elder son that he does not know the day of his death and instructs him to hunt game and prepare tasty food so that Isaac may eat and his soul bless him before he dies.",
+"speaker": {
+"type": "human",
+"name": "Isaac",
+"mediator": null
+},
+"addressee": "Esau",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyehi ki + wayyiqtol introducing direct speech with imperatives and cohortatives"
+},
+"setting": "Isaac's household, Canaan (Beer-sheba implied)",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר תְּבָרֶכְךָ נַפְשִׁי בְּטֶרֶם אָמוּת",
+"gloss": "so that my soul may bless you before I die",
+"class": "purpose",
+"who": "Isaac"
+}
+],
+"flag": {
+"reason": "Ketiv צידה / qere צַיִד in 27.3."
+},
+"keyTerms": [
+{
+"lemma": "זָקֵן",
+"gloss": "old"
+},
+{
+"lemma": "כָּהָה",
+"gloss": "be dim"
+},
+{
+"lemma": "מַטְעַמִּים",
+"gloss": "savoury food"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.27.5a",
+"ref": "Gen.27.5",
+"end": "Gen.27.10",
+"heb": "וַאֲבָרֶכְכָה לִפְנֵי יְהוָה לִפְנֵי מוֹתִי וְעַתָּה בְנִי שְׁמַע בְּקֹלִי … וְהֵבֵאתָ לְאָבִיךָ וְאָכָל בַּעֲבֻר אֲשֶׁר יְבָרֶכְךָ לִפְנֵי מוֹתוֹ",
+"gloss": "And I will bless you before YHWH before my death; and now, my son, listen to my voice … and you shall bring it to your father and he will eat, so that he may bless you before his death",
+"claim": "The narrator states that Rebekah overheard Isaac; Rebekah reports Isaac's words to Jacob (adding 'before YHWH'), commands him to fetch two kids so that she may make tasty food, and to bring it to Isaac so that he will bless Jacob before his death.",
+"speaker": {
+"type": "human",
+"name": "Rebekah",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "participial circumstantial clause + direct speech containing quoted speech and imperatives"
+},
+"setting": "Isaac's household",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבֻר אֲשֶׁר יְבָרֶכְךָ לִפְנֵי מוֹתוֹ",
+"gloss": "so that he may bless you before his death",
+"class": "purpose",
+"who": "Rebekah"
+}
+],
+"links": [
+{
+"ref": "Gen.27.4",
+"type": "quotation",
+"note": "Rebekah's report 'הָבִיאָה לִּי צַיִד וַעֲשֵׂה־לִי מַטְעַמִּים וְאֹכֵלָה' quotes Isaac with the addition 'לִפְנֵי יְהוָה'",
+"to": [
+"Gen.27.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "גְּדִי",
+"gloss": "kid"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.27.5a -> Gen.27.4: לִפְנֵי יְהוָה"
+]
+},
+{
+"id": "Gen.27.11a",
+"ref": "Gen.27.11",
+"end": "Gen.27.13",
+"heb": "הֵן עֵשָׂו אָחִי אִישׁ שָׂעִר וְאָנֹכִי אִישׁ חָלָק אוּלַי יְמֻשֵּׁנִי אָבִי וְהָיִיתִי בְעֵינָיו כִּמְתַעְתֵּעַ … עָלַי קִלְלָתְךָ בְּנִי",
+"gloss": "Behold, Esau my brother is a hairy man and I a smooth man; perhaps my father will feel me and I shall be in his eyes as a mocker … Upon me be your curse, my son",
+"claim": "Jacob objects that Esau is hairy and he smooth, and fears that his father will feel him and regard him as a deceiver, bringing a curse rather than a blessing; Rebekah answers that the curse be upon her and repeats her command.",
+"speaker": {
+"type": "human",
+"name": "Jacob and Rebekah",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech (wayyomer / wattomer)"
+},
+"setting": "Isaac's household",
+"flag": {
+"reason": "'מְתַעְתֵּעַ' (mocker/deceiver) is rare (elsewhere 2 Chr 36.16)."
+},
+"keyTerms": [
+{
+"lemma": "שָׂעִיר",
+"gloss": "hairy"
+},
+{
+"lemma": "חָלָק",
+"gloss": "smooth"
+},
+{
+"lemma": "תָּעַע",
+"gloss": "mock, deceive"
+},
+{
+"lemma": "קְלָלָה",
+"gloss": "curse"
+}
+]
+},
+{
+"id": "Gen.27.14a",
+"ref": "Gen.27.14",
+"end": "Gen.27.17",
+"heb": "וַתִּקַּח רִבְקָה אֶת־בִּגְדֵי עֵשָׂו בְּנָהּ הַגָּדֹל הַחֲמֻדֹת … וַתַּלְבֵּשׁ אֶת־יַעֲקֹב בְּנָהּ הַקָּטָן וְאֵת עֹרֹת גְּדָיֵי הָעִזִּים הִלְבִּישָׁה עַל־יָדָיו",
+"gloss": "And Rebekah took the choice garments of Esau her elder son … and clothed Jacob her younger son, and the skins of the kids of the goats she put upon his hands",
+"claim": "The narrator states that Jacob brought the kids, Rebekah prepared the food as Isaac loved, dressed Jacob in Esau's choice garments, covered his hands and neck with goat skins, and gave him the food and bread.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Isaac's household",
+"keyTerms": [
+{
+"lemma": "בֶּגֶד",
+"gloss": "garment"
+},
+{
+"lemma": "לָבַשׁ",
+"gloss": "clothe"
+},
+{
+"lemma": "עוֹר",
+"gloss": "skin"
+}
+]
+},
+{
+"id": "Gen.27.18a",
+"ref": "Gen.27.18",
+"end": "Gen.27.20",
+"heb": "אָנֹכִי עֵשָׂו בְּכֹרֶךָ עָשִׂיתִי כַּאֲשֶׁר דִּבַּרְתָּ אֵלָי … וְאָכְלָה מִצֵּידִי בַּעֲבוּר תְּבָרֲכַנִּי נַפְשֶׁךָ … כִּי הִקְרָה יְהוָה אֱלֹהֶיךָ לְפָנָי",
+"gloss": "I am Esau your firstborn; I have done as you spoke to me … and eat of my game so that your soul may bless me … Because YHWH your God made it happen before me",
+"claim": "Jacob tells Isaac that he is Esau his firstborn, that he has done as told, and asks him to eat so that his soul may bless him; asked how he found game so quickly, Jacob says YHWH Isaac's God made it happen for him.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Isaac",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Jacob",
+"ref": "Gen.27.35",
+"note": "Isaac says 'בָּא אָחִיךָ בְּמִרְמָה' (your brother came with deceit); Esau in 27.36 says 'וַיַּעְקְבֵנִי זֶה פַעֲמַיִם'."
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech exchange"
+},
+"setting": "Isaac's tent",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר תְּבָרֲכַנִּי נַפְשֶׁךָ",
+"gloss": "so that your soul may bless me",
+"class": "purpose",
+"who": "Jacob (speaking as Esau)"
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "צַיִד",
+"gloss": "game"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.27.21a",
+"ref": "Gen.27.21",
+"end": "Gen.27.25",
+"heb": "הַקֹּל קוֹל יַעֲקֹב וְהַיָּדַיִם יְדֵי עֵשָׂו וְלֹא הִכִּירוֹ … אַתָּה זֶה בְּנִי עֵשָׂו וַיֹּאמֶר אָנִי … וְאֹכְלָה מִצֵּיד בְּנִי לְמַעַן תְּבָרֶכְךָ נַפְשִׁי",
+"gloss": "The voice is the voice of Jacob, and the hands are the hands of Esau; and he did not recognize him … Are you indeed my son Esau? And he said, I am … that I may eat of my son's game, in order that my soul may bless you",
+"claim": "Isaac feels Jacob and says the voice is Jacob's but the hands Esau's; the narrator states he did not recognize him because the hands were hairy and he blessed him; Jacob again affirms he is Esau, and Isaac asks to eat so that his soul may bless him, and eats and drinks.",
+"speaker": {
+"type": "human",
+"name": "Isaac",
+"mediator": null
+},
+"addressee": "Jacob",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Isaac",
+"ref": "Gen.27.35",
+"note": "Isaac later names Jacob's answer 'אָנִי' as deceit: 'בָּא אָחִיךָ בְּמִרְמָה'."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech within a wayyiqtol chain"
+},
+"setting": "Isaac's tent",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תְּבָרֶכְךָ נַפְשִׁי",
+"gloss": "in order that my soul may bless you",
+"class": "purpose",
+"who": "Isaac"
+}
+],
+"flag": {
+"reason": "'וַיְבָרְכֵהוּ' in 27.23 precedes the blessing of 27.27; whether it anticipates it (summary) or is a separate act is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "מוּשׁ",
+"gloss": "feel"
+},
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "נָכַר",
+"gloss": "recognize"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "Gen.27.26a",
+"ref": "Gen.27.26",
+"end": "Gen.27.29",
+"heb": "רְאֵה רֵיחַ בְּנִי כְּרֵיחַ שָׂדֶה אֲשֶׁר בֵּרֲכוֹ יְהוָה וְיִתֶּן־לְךָ הָאֱלֹהִים מִטַּל הַשָּׁמַיִם וּמִשְׁמַנֵּי הָאָרֶץ … יַעַבְדוּךָ עַמִּים … הֱוֵה גְבִיר לְאַחֶיךָ … אֹרְרֶיךָ אָרוּר וּמְבָרֲכֶיךָ בָּרוּךְ",
+"gloss": "See, the smell of my son is like the smell of a field which YHWH has blessed; and may God give you of the dew of the heavens and of the fat of the earth … may peoples serve you … be lord over your brothers … those who curse you be cursed and those who bless you be blessed",
+"claim": "Isaac kisses Jacob, smells his garments and blesses him: may God give him dew of heaven, fatness of earth, abundance of grain and wine; may peoples serve him and nations bow to him; may he be lord over his brothers and his mother's sons bow to him; cursed be those who curse him and blessed those who bless him.",
+"speaker": {
+"type": "human",
+"name": "Isaac",
+"mediator": null
+},
+"addressee": "Jacob (thought to be Esau)",
+"subject": [
+"humanity",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "blessing",
+"criterion": "poetic parallelism with jussives and the curse/blessing formula (arur / barukh)"
+},
+"setting": "Isaac's tent",
+"priority": {
+"heb": "הֱוֵה גְבִיר לְאַחֶיךָ וְיִשְׁתַּחֲוּוּ לְךָ בְּנֵי אִמֶּךָ",
+"note": "The blessing ranks the blessed son as lord (gevir) over his brothers.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.12.3",
+"type": "formula",
+"note": "'וַאֲבָרְכָה מְבָרְכֶיךָ וּמְקַלֶּלְךָ אָאֹר' blessing/curse formula",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Num.24.9",
+"type": "repetition",
+"note": "'מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר' (inverted order)",
+"to": [
+"Num.24.8a"
+]
+},
+{
+"ref": "Gen.25.23",
+"type": "callback",
+"note": "'יַעַבְדוּךָ' and lordship over brother echo 'וְרַב יַעֲבֹד צָעִיר'",
+"to": [
+"Gen.25.22a"
+]
+},
+{
+"ref": "Gen.27.39",
+"type": "repetition",
+"note": "'מִשְׁמַנֵּי הָאָרֶץ ... וּמִטַּל הַשָּׁמַיִם' reused in Esau's blessing",
+"to": [
+"Gen.27.37a"
+]
+}
+],
+"flag": {
+"reason": "Ketiv וישתחו / qere וְיִשְׁתַּחֲווּ in 27.29."
+},
+"keyTerms": [
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "רֵיחַ",
+"gloss": "smell"
+},
+{
+"lemma": "טַל",
+"gloss": "dew"
+},
+{
+"lemma": "דָּגָן",
+"gloss": "grain"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.27.26a -> Gen.25.23: יַעַבְדוּךָ"
+]
+},
+{
+"id": "Gen.27.30a",
+"ref": "Gen.27.30",
+"end": "Gen.27.33",
+"heb": "יָקֻם אָבִי וְיֹאכַל מִצֵּיד בְּנוֹ בַּעֲבוּר תְּבָרֲכַנִּי נַפְשֶׁךָ … וַיֶּחֱרַד יִצְחָק חֲרָדָה גְּדֹלָה עַד־מְאֹד … וָאֲבָרֲכֵהוּ גַּם־בָּרוּךְ יִהְיֶה",
+"gloss": "Let my father arise and eat of his son's game, so that your soul may bless me … and Isaac trembled a very great trembling … and I blessed him; indeed, blessed he shall be",
+"claim": "As Jacob leaves, Esau arrives with his food and asks his father to eat so that his soul may bless him; Isaac trembles greatly, asks who it was that brought game and was blessed, and declares that the one blessed shall remain blessed.",
+"speaker": {
+"type": "human",
+"name": "Esau and Isaac",
+"mediator": null
+},
+"addressee": "Isaac; Esau",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyehi ka'asher + wayyiqtol and direct speech"
+},
+"setting": "Isaac's tent",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר תְּבָרֲכַנִּי נַפְשֶׁךָ",
+"gloss": "so that your soul may bless me",
+"class": "purpose",
+"who": "Esau"
+}
+],
+"priority": {
+"heb": "חֲרָדָה גְּדֹלָה עַד־מְאֹד",
+"note": "Narrator's intensive superlative of Isaac's trembling.",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "חָרַד",
+"gloss": "tremble"
+},
+{
+"lemma": "צַיִד",
+"gloss": "game"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.27.34a",
+"ref": "Gen.27.34",
+"end": "Gen.27.36",
+"heb": "וַיִּצְעַק צְעָקָה גְּדֹלָה וּמָרָה עַד־מְאֹד … בָּא אָחִיךָ בְּמִרְמָה וַיִּקַּח בִּרְכָתֶךָ … הֲכִי קָרָא שְׁמוֹ יַעֲקֹב וַיַּעְקְבֵנִי זֶה פַעֲמַיִם אֶת־בְּכֹרָתִי לָקָח וְהִנֵּה עַתָּה לָקַח בִּרְכָתִי",
+"gloss": "And he cried a great and very bitter cry … Your brother came with deceit and took your blessing … Is he not rightly named Jacob? For he has supplanted me these two times: he took my birthright, and behold now he has taken my blessing",
+"claim": "Esau cries out bitterly and asks to be blessed too; Isaac states that Esau's brother came with deceit and took his blessing; Esau says Jacob is rightly named, having supplanted him twice, taking his birthright and now his blessing, and asks whether a blessing has been reserved for him.",
+"speaker": {
+"type": "human",
+"name": "Isaac and Esau",
+"mediator": null
+},
+"addressee": "Esau; Isaac",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech with wordplay on the name (ya'aqov / wayya'qeveni; bekhorati / birkhati)"
+},
+"setting": "Isaac's tent",
+"links": [
+{
+"ref": "Gen.25.26",
+"type": "back_reference",
+"note": "name 'יַעֲקֹב' from 'בַּעֲקֵב' reinterpreted as 'וַיַּעְקְבֵנִי'",
+"to": [
+"Gen.25.24a"
+]
+},
+{
+"ref": "Gen.25.33",
+"type": "back_reference",
+"note": "'אֶת־בְּכֹרָתִי לָקָח' refers to the sale of the birthright",
+"to": [
+"Gen.25.29a"
+]
+},
+{
+"ref": "Gen.29.25",
+"type": "callback",
+"note": "root rmh: Isaac's 'בְּמִרְמָה' and Jacob's 'רִמִּיתָנִי'",
+"to": [
+"Gen.29.21a"
+]
+},
+{
+"ref": "Gen.34.13",
+"type": "callback",
+"note": "'בְּמִרְמָה' of Jacob's sons",
+"to": [
+"Gen.34.13a"
+]
+}
+],
+"flag": {
+"reason": "Esau's account 'לָקָח' (he took) of the birthright differs from the narrator's 'וַיִּמְכֹּר' (he sold, 25.33)."
+},
+"keyTerms": [
+{
+"lemma": "צְעָקָה",
+"gloss": "cry"
+},
+{
+"lemma": "מִרְמָה",
+"gloss": "deceit"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "עָקַב",
+"gloss": "supplant"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.27.34a -> Gen.25.26: וַיַּעְקְבֵנִי",
+"link_words_not_in_target: Gen.27.34a -> Gen.25.33: אֶת־בְּכֹרָתִי לָקָח",
+"link_words_not_in_target: Gen.27.34a -> Gen.29.25: בְּמִרְמָה"
+]
+},
+{
+"id": "Gen.27.37a",
+"ref": "Gen.27.37",
+"end": "Gen.27.40",
+"heb": "הֵן גְּבִיר שַׂמְתִּיו לָךְ … הִנֵּה מִשְׁמַנֵּי הָאָרֶץ יִהְיֶה מוֹשָׁבֶךָ וּמִטַּל הַשָּׁמַיִם מֵעָל וְעַל־חַרְבְּךָ תִחְיֶה וְאֶת־אָחִיךָ תַּעֲבֹד וְהָיָה כַּאֲשֶׁר תָּרִיד וּפָרַקְתָּ עֻלּוֹ מֵעַל צַוָּארֶךָ",
+"gloss": "Behold, I have made him lord over you … Behold, from (or: away from) the fat of the earth shall be your dwelling, and from the dew of the heavens above; and by your sword you shall live, and your brother you shall serve; and it shall be, when you roam free, you shall break his yoke from upon your neck",
+"claim": "Isaac tells Esau that he has made Jacob lord over him with all his brothers as servants and sustained him with grain and wine; at Esau's weeping plea, Isaac declares that Esau's dwelling will be (away) from the fatness of the earth and the dew of heaven, that he will live by his sword and serve his brother, and that when he breaks loose he will throw off his brother's yoke.",
+"speaker": {
+"type": "human",
+"name": "Isaac",
+"mediator": null
+},
+"addressee": "Esau",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "blessing/oracle",
+"criterion": "poetic parallelism with yiqtol predictions following direct speech"
+},
+"setting": "Isaac's tent",
+"priority": {
+"heb": "הֵן גְּבִיר שַׂמְתִּיו לָךְ וְאֶת־כָּל־אֶחָיו נָתַתִּי לוֹ לַעֲבָדִים",
+"note": "Isaac states that Jacob has been made lord over Esau and his brothers made his servants.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.27.28",
+"type": "repetition",
+"note": "'מִטַּל הַשָּׁמַיִם ... מִשְׁמַנֵּי הָאָרֶץ' in reversed order",
+"to": [
+"Gen.27.26a"
+]
+},
+{
+"ref": "Gen.25.23",
+"type": "callback",
+"note": "'וְאֶת־אָחִיךָ תַּעֲבֹד' / 'וְרַב יַעֲבֹד צָעִיר'",
+"to": [
+"Gen.25.22a"
+]
+},
+{
+"ref": "2Kgs.8.20",
+"type": "callback",
+"note": "Edom's revolt 'פָּשַׁע אֱדוֹם מִתַּחַת יַד־יְהוּדָה' (shared theme of breaking subjection; no verbal overlap beyond Edom)",
+"to": [
+"2Kgs.8.20a"
+]
+}
+],
+"metaCandidate": "Edom's subjection to and revolt from Judah; Assyrian records of Edom (Udumu) as tributary",
+"flag": {
+"reason": "The preposition min in 'מִשְׁמַנֵּי' / 'מִטַּל' may be partitive ('of') or privative ('away from'); 'תָּרִיד' (root rwd) is rare and its sense uncertain. The 2Kgs link is thematic and weak."
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "silent",
+"note": "Assyrian inscriptions from Adad-nirari III onward list Edom (Udumu) as a tributary kingdom with kings such as Qaush-malaka and Qaush-gabri, attesting Edom as a polity in the 8th-7th centuries BCE. They neither attest nor conflict with Edom's subjection to Israel or its later independence.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּבִיר",
+"gloss": "lord"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "עֹל",
+"gloss": "yoke"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.27.37a -> Gen.25.23: וְאֶת־אָחִיךָ תַּעֲבֹד"
+]
+},
+{
+"id": "Gen.27.41a",
+"ref": "Gen.27.41",
+"end": "Gen.27.45",
+"heb": "וַיִּשְׂטֹם עֵשָׂו אֶת־יַעֲקֹב … יִקְרְבוּ יְמֵי אֵבֶל אָבִי וְאַהַרְגָה אֶת־יַעֲקֹב אָחִי … בְּרַח־לְךָ אֶל־לָבָן אָחִי חָרָנָה וְיָשַׁבְתָּ עִמּוֹ יָמִים אֲחָדִים … לָמָה אֶשְׁכַּל גַּם־שְׁנֵיכֶם יוֹם אֶחָד",
+"gloss": "And Esau bore a grudge against Jacob … the days of mourning for my father are near, and I will kill Jacob my brother … flee to Laban my brother, to Harran, and stay with him a few days … why should I be bereaved of both of you in one day",
+"claim": "The narrator states that Esau hated Jacob over the blessing and said in his heart he would kill Jacob after their father's mourning; this was told to Rebekah, who tells Jacob that Esau is consoling himself with the thought of killing him and commands him to flee to Laban at Harran for a few days until Esau's anger turns, lest she lose both sons in one day.",
+"speaker": {
+"type": "human",
+"name": "Rebekah",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain, interior speech ('amar belibbo), and direct speech with imperatives"
+},
+"setting": "Isaac's household",
+"links": [
+{
+"ref": "Gen.29.20",
+"type": "callback",
+"note": "'יָמִים אֲחָדִים' (a few days) recurs of Jacob's seven years",
+"to": [
+"Gen.29.15a"
+]
+},
+{
+"ref": "Gen.35.1",
+"type": "back_reference",
+"note": "'בְּבָרְחֲךָ מִפְּנֵי עֵשָׂו אָחִיךָ' refers to this flight",
+"to": [
+"Gen.35.1a"
+]
+}
+],
+"flag": {
+"reason": "Rebekah's 'לָמָה אֶשְׁכַּל גַּם־שְׁנֵיכֶם' (lest/why should I be bereaved of both) expresses negative purpose without a listed marker; 'both' is not further explained."
+},
+"keyTerms": [
+{
+"lemma": "שָׂטַם",
+"gloss": "hate"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+},
+{
+"lemma": "אֵבֶל",
+"gloss": "mourning"
+},
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+}
+]
+},
+{
+"id": "Gen.27.46a",
+"ref": "Gen.27.46",
+"end": "Gen.28.5",
+"heb": "קַצְתִּי בְחַיַּי מִפְּנֵי בְּנוֹת חֵת … לֹא־תִקַּח אִשָּׁה מִבְּנוֹת כְּנָעַן … וְאֵל שַׁדַּי יְבָרֵךְ אֹתְךָ וְיַפְרְךָ וְיַרְבֶּךָ … וְיִתֶּן־לְךָ אֶת־בִּרְכַּת אַבְרָהָם … לְרִשְׁתְּךָ אֶת־אֶרֶץ מְגֻרֶיךָ אֲשֶׁר־נָתַן אֱלֹהִים לְאַבְרָהָם",
+"gloss": "I loathe my life because of the daughters of Heth … You shall not take a wife from the daughters of Canaan … and may El Shaddai bless you and make you fruitful and multiply you … and give you the blessing of Abraham … that you may possess the land of your sojournings which God gave to Abraham",
+"claim": "Rebekah tells Isaac she loathes her life because of the Hittite women and that if Jacob takes such a wife her life is worthless; Isaac blesses Jacob, commands him not to take a Canaanite wife but to go to Paddan-aram and take a daughter of Laban, and prays that El Shaddai bless him, make him an assembly of peoples, and give him the blessing of Abraham to possess the land God gave Abraham; Isaac sends him away.",
+"speaker": {
+"type": "human",
+"name": "Isaac",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "blessing and charge",
+"criterion": "apodictic prohibition (lo tiqqah) followed by imperatives and jussive blessing"
+},
+"setting": "Isaac's household; destination Paddan-aram",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְרִשְׁתְּךָ אֶת־אֶרֶץ מְגֻרֶיךָ",
+"gloss": "that you may possess the land of your sojournings",
+"class": "purpose",
+"who": "Isaac (for God's blessing)"
+}
+],
+"links": [
+{
+"ref": "Gen.24.3",
+"type": "repetition",
+"note": "prohibition 'לֹא־תִקַּח אִשָּׁה ... מִבְּנוֹת הַכְּנַעֲנִי'",
+"to": [
+"Gen.24.2a"
+]
+},
+{
+"ref": "Gen.17.1",
+"type": "formula",
+"note": "divine title 'אֵל שַׁדַּי'",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.17.8",
+"type": "repetition",
+"note": "'אֶרֶץ מְגֻרֶיךָ' with gift of land",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Gen.35.11",
+"type": "formula",
+"note": "'אֵל שַׁדַּי ... פְּרֵה וּרְבֵה ... קְהַל גּוֹיִם'",
+"to": [
+"Gen.35.11a"
+]
+},
+{
+"ref": "Gen.26.35",
+"type": "back_reference",
+"note": "the Hittite wives as the source of distress",
+"to": [
+"Gen.26.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוּץ",
+"gloss": "loathe"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "אֵל שַׁדַּי",
+"gloss": "El Shaddai"
+}
+]
+},
+{
+"id": "Gen.28.6a",
+"ref": "Gen.28.6",
+"end": "Gen.28.9",
+"heb": "וַיַּרְא עֵשָׂו כִּי רָעוֹת בְּנוֹת כְּנָעַן בְּעֵינֵי יִצְחָק אָבִיו וַיֵּלֶךְ עֵשָׂו אֶל־יִשְׁמָעֵאל וַיִּקַּח אֶת־מָחֲלַת בַּת־יִשְׁמָעֵאל",
+"gloss": "And Esau saw that the daughters of Canaan were evil in the eyes of Isaac his father, and Esau went to Ishmael and took Mahalath daughter of Ishmael",
+"claim": "The narrator states that Esau saw Isaac had blessed Jacob and charged him not to marry a Canaanite, that Jacob obeyed his parents, and that Esau, seeing Canaanite women displeased Isaac, took Mahalath daughter of Ishmael, sister of Nebaioth, in addition to his wives.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with ki-object clauses of perception"
+},
+"setting": "Canaan; Ishmael's territory",
+"links": [
+{
+"ref": "Gen.28.1",
+"type": "quotation",
+"note": "'לֹא־תִקַּח אִשָּׁה מִבְּנוֹת כְּנָעַן' quoted",
+"to": [
+"Gen.27.46a"
+]
+},
+{
+"ref": "Gen.36.3",
+"type": "callback",
+"note": "'בָּשְׂמַת בַּת־יִשְׁמָעֵאל אֲחוֹת נְבָיוֹת' gives a different name for Ishmael's daughter",
+"to": [
+"Gen.36.1a"
+]
+},
+{
+"ref": "Gen.25.13",
+"type": "back_reference",
+"note": "Nebaioth firstborn of Ishmael",
+"to": [
+"Gen.25.12a"
+]
+}
+],
+"flag": {
+"reason": "Ishmael's daughter is Mahalath here but Basemath in 36.3; Ishmael's death is reported at 25.17, so 'went to Ishmael' may denote his clan."
+},
+"keyTerms": [
+{
+"lemma": "רַע",
+"gloss": "displeasing"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Gen.28.10a",
+"ref": "Gen.28.10",
+"end": "Gen.28.12",
+"heb": "וַיַּחֲלֹם וְהִנֵּה סֻלָּם מֻצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמָיְמָה וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ",
+"gloss": "And he dreamed, and behold, a stairway set up on the earth and its top reaching to the heavens, and behold, messengers of God ascending and descending on it",
+"claim": "The narrator states that Jacob left Beer-sheba for Harran, lodged at 'the place' at sunset with a stone at his head, and dreamed of a sullam set on the earth reaching to the heavens with messengers of God ascending and descending on it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "dream report",
+"criterion": "wayyiqtol chain with wehinneh clauses introducing dream content"
+},
+"setting": "'the place' (later Bethel), en route to Harran",
+"metaCandidate": "Mesopotamian temple-towers and stairways linking earth and heaven (e.g. Nergal and Ereshkigal stairway)",
+"flag": {
+"reason": "'סֻלָּם' is a hapax legomenon (ladder/stairway/ramp)."
+},
+"keyTerms": [
+{
+"lemma": "חָלַם",
+"gloss": "dream"
+},
+{
+"lemma": "סֻלָּם",
+"gloss": "ladder, stairway"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Gen.28.13a",
+"ref": "Gen.28.13",
+"end": "Gen.28.14",
+"heb": "אֲנִי יְהוָה אֱלֹהֵי אַבְרָהָם אָבִיךָ וֵאלֹהֵי יִצְחָק הָאָרֶץ אֲשֶׁר אַתָּה שֹׁכֵב עָלֶיהָ לְךָ אֶתְּנֶנָּה וּלְזַרְעֶךָ … וְנִבְרֲכוּ בְךָ כָּל־מִשְׁפְּחֹת הָאֲדָמָה וּבְזַרְעֶךָ",
+"gloss": "I am YHWH, the God of Abraham your father and the God of Isaac; the land on which you are lying, to you I will give it and to your seed … and in you all the families of the ground shall be blessed, and in your seed",
+"claim": "YHWH, standing over/beside Jacob, identifies himself as YHWH, God of Abraham and Isaac, and promises to give Jacob and his seed the land on which he lies, that his seed will be like the dust of the earth spreading west, east, north and south, and that all families of the ground will be blessed in him and his seed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine self-identification and promise",
+"criterion": "first-person self-identification formula 'ani YHWH' followed by promise yiqtol/weqatal"
+},
+"setting": "'the place' (Bethel), in a dream",
+"links": [
+{
+"ref": "Gen.15.7",
+"type": "formula",
+"note": "'אֲנִי יְהוָה' self-identification to a patriarch",
+"to": [
+"Gen.15.7a"
+]
+},
+{
+"ref": "Gen.13.15",
+"type": "repetition",
+"note": "'כִּי אֶת־כָּל־הָאָרֶץ ... לְךָ אֶתְּנֶנָּה וּלְזַרְעֲךָ'",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Gen.13.16",
+"type": "repetition",
+"note": "'וְשַׂמְתִּי אֶת־זַרְעֲךָ כַּעֲפַר הָאָרֶץ'",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Gen.13.14",
+"type": "repetition",
+"note": "'צָפֹנָה וָנֶגְבָּה וָקֵדְמָה וָיָמָּה'",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "repetition",
+"note": "'וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה'",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"flag": {
+"reason": "'נִצָּב עָלָיו' may mean standing over it (the stairway) or beside him (Jacob)."
+},
+"keyTerms": [
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.28.15a",
+"ref": "Gen.28.15",
+"end": "Gen.28.15",
+"heb": "וְהִנֵּה אָנֹכִי עִמָּךְ וּשְׁמַרְתִּיךָ בְּכֹל אֲשֶׁר־תֵּלֵךְ וַהֲשִׁבֹתִיךָ אֶל־הָאֲדָמָה הַזֹּאת כִּי לֹא אֶעֱזָבְךָ עַד אֲשֶׁר אִם־עָשִׂיתִי אֵת אֲשֶׁר־דִּבַּרְתִּי לָךְ",
+"gloss": "And behold, I am with you and will keep you wherever you go and will bring you back to this ground, for I will not leave you until I have done what I have spoken to you",
+"claim": "YHWH declares that he is with Jacob, will keep him wherever he goes and bring him back to this land, giving as the reason that he will not leave him until he has done what he has spoken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine promise speech",
+"criterion": "first-person promise with causal ki-clause and 'ad asher 'im terminus"
+},
+"setting": "'the place' (Bethel), in a dream",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא אֶעֱזָבְךָ עַד אֲשֶׁר אִם־עָשִׂיתִי אֵת אֲשֶׁר־דִּבַּרְתִּי לָךְ",
+"gloss": "for I will not leave you until I have done what I have spoken to you",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.28.20",
+"type": "quotation",
+"note": "Jacob's vow 'וּשְׁמָרַנִי בַּדֶּרֶךְ הַזֶּה' takes up 'וּשְׁמַרְתִּיךָ'",
+"to": [
+"Gen.28.20a"
+]
+},
+{
+"ref": "Gen.35.3",
+"type": "fulfillment",
+"note": "'וַיְהִי עִמָּדִי בַּדֶּרֶךְ אֲשֶׁר הָלָכְתִּי'",
+"to": [
+"Gen.35.2a"
+]
+},
+{
+"ref": "Gen.31.3",
+"type": "repetition",
+"note": "'וְאֶהְיֶה עִמָּךְ' with the command to return",
+"to": [
+"Gen.31.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "bring back"
+},
+{
+"lemma": "עָזַב",
+"gloss": "leave"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.28.15a -> Gen.28.20: וּשְׁמַרְתִּיךָ"
+]
+},
+{
+"id": "Gen.28.16a",
+"ref": "Gen.28.16",
+"end": "Gen.28.17",
+"heb": "אָכֵן יֵשׁ יְהוָה בַּמָּקוֹם הַזֶּה וְאָנֹכִי לֹא יָדָעְתִּי … מַה־נּוֹרָא הַמָּקוֹם הַזֶּה אֵין זֶה כִּי אִם־בֵּית אֱלֹהִים וְזֶה שַׁעַר הַשָּׁמָיִם",
+"gloss": "Surely YHWH is in this place, and I did not know … How fearsome is this place! This is none other than the house of God, and this is the gate of the heavens",
+"claim": "Jacob, awaking and afraid, declares that YHWH is in this place though he did not know it, that the place is fearsome, and that it is the house of God and the gate of the heavens.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "himself / unspecified",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "direct speech (exclamation)",
+"criterion": "exclamatory speech (mah nora; 'ein zeh ki 'im)"
+},
+"setting": "'the place' (Bethel)",
+"priority": {
+"heb": "מַה־נּוֹרָא הַמָּקוֹם הַזֶּה",
+"note": "Exclamatory superlative of the place's fearsomeness.",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "נוֹרָא",
+"gloss": "fearsome"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Gen.28.18a",
+"ref": "Gen.28.18",
+"end": "Gen.28.19",
+"heb": "וַיִּקַּח אֶת־הָאֶבֶן … וַיָּשֶׂם אֹתָהּ מַצֵּבָה וַיִּצֹק שֶׁמֶן עַל־רֹאשָׁהּ וַיִּקְרָא אֶת־שֵׁם־הַמָּקוֹם הַהוּא בֵּית־אֵל וְאוּלָם לוּז שֵׁם־הָעִיר לָרִאשֹׁנָה",
+"gloss": "And he took the stone … and set it up as a standing stone and poured oil on its top; and he called the name of that place Bethel, but Luz was the name of the city at first",
+"claim": "The narrator states that Jacob set up the stone he had slept on as a standing stone, poured oil on it, and named the place Bethel, the city formerly being named Luz.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with etiological naming",
+"criterion": "wayyiqtol chain with naming formula and antiquarian note ('ulam ... larishonah)"
+},
+"setting": "Bethel (formerly Luz)",
+"links": [
+{
+"ref": "Gen.31.13",
+"type": "back_reference",
+"note": "'אֲשֶׁר מָשַׁחְתָּ שָּׁם מַצֵּבָה'",
+"to": [
+"Gen.31.10a"
+]
+},
+{
+"ref": "Gen.35.14",
+"type": "repetition",
+"note": "'וַיַּצֵּב ... מַצֵּבָה ... וַיִּצֹק עָלֶיהָ שָׁמֶן'",
+"to": [
+"Gen.35.13a"
+]
+},
+{
+"ref": "Gen.35.6",
+"type": "repetition",
+"note": "'לוּזָה ... הִוא בֵּית־אֵל'",
+"to": [
+"Gen.35.5a"
+]
+}
+],
+"metaCandidate": "Bethel (Beitin) excavation; standing stones (masseboth) in Levantine cult sites",
+"keyTerms": [
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "יָצַק",
+"gloss": "pour"
+},
+{
+"lemma": "בֵּית־אֵל",
+"gloss": "Bethel"
+}
+]
+},
+{
+"id": "Gen.28.20a",
+"ref": "Gen.28.20",
+"end": "Gen.28.22",
+"heb": "וַיִּדַּר יַעֲקֹב נֶדֶר לֵאמֹר אִם־יִהְיֶה אֱלֹהִים עִמָּדִי וּשְׁמָרַנִי … וְהָיָה יְהוָה לִי לֵאלֹהִים וְהָאֶבֶן הַזֹּאת … יִהְיֶה בֵּית אֱלֹהִים וְכֹל אֲשֶׁר תִּתֶּן־לִי עַשֵּׂר אֲעַשְּׂרֶנּוּ לָךְ",
+"gloss": "And Jacob vowed a vow saying: If God will be with me and keep me … then YHWH shall be my God, and this stone … shall be a house of God, and all that you give me I will surely tithe to you",
+"claim": "Jacob vows that if God is with him, keeps him on the way, gives him bread and clothing and he returns in peace to his father's house, then YHWH will be his God, the stone will be a house of God, and he will give a tenth of all God gives him.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"law",
+"god_nature"
+],
+"form": {
+"label": "vow",
+"criterion": "vow formula (wayyiddar neder) with conditional protasis ('im) and weqatal/yiqtol apodosis"
+},
+"setting": "Bethel",
+"links": [
+{
+"ref": "Gen.28.15",
+"type": "quotation",
+"note": "'עִמָּדִי וּשְׁמָרַנִי' takes up 'עִמָּךְ וּשְׁמַרְתִּיךָ'",
+"to": [
+"Gen.28.15a"
+]
+},
+{
+"ref": "Gen.31.13",
+"type": "back_reference",
+"note": "'אֲשֶׁר נָדַרְתָּ לִּי שָׁם נֶדֶר'",
+"to": [
+"Gen.31.10a"
+]
+},
+{
+"ref": "Gen.14.20",
+"type": "formula",
+"note": "tithe 'מַעֲשֵׂר מִכֹּל'",
+"to": [
+"Gen.14.17a"
+]
+}
+],
+"metaCandidate": "Vows and tithes in ancient Near Eastern cult (Ugaritic tithe texts, Mesopotamian esretu)",
+"flag": {
+"reason": "Boundary between protasis and apodosis is uncertain: 'וְהָיָה יְהוָה לִי לֵאלֹהִים' (28.21b) may belong to the condition or begin the apodosis."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Kirta's vow to Athirat (KTU 1.14 IV 36-43), promising silver and gold if he obtains Hurriya, corroborates the form of a conditional vow to a deity. The tithe (ma'saru) is attested at Ugarit as a royal levy rather than a votive gift.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָדַר",
+"gloss": "vow"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "עָשַׂר",
+"gloss": "give a tenth"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.28.20a -> Gen.28.15: עִמָּדִי וּשְׁמָרַנִי"
+]
+},
+{
+"id": "Gen.29.1a",
+"ref": "Gen.29.1",
+"end": "Gen.29.8",
+"heb": "וְהִנֵּה בְאֵר בַּשָּׂדֶה … כִּי מִן־הַבְּאֵר הַהִוא יַשְׁקוּ הָעֲדָרִים וְהָאֶבֶן גְּדֹלָה עַל־פִּי הַבְּאֵר … מֵחָרָן אֲנָחְנוּ … לֹא נוּכַל עַד אֲשֶׁר יֵאָסְפוּ כָּל־הָעֲדָרִים",
+"gloss": "And behold, a well in the field … for from that well they watered the flocks, and the stone was great upon the mouth of the well … We are from Harran … We cannot until all the flocks are gathered",
+"claim": "The narrator states that Jacob came to the land of the people of the east, found a well with flocks beside it whose great stone was rolled away only when all flocks had gathered; the shepherds tell Jacob they are from Harran, that they know Laban son of Nahor and that he is well, and that they cannot water until all flocks are gathered.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain, descriptive frequentative weqatal clauses (custom), and question-answer dialogue"
+},
+"setting": "well in the field near Harran, land of benei qedem",
+"links": [
+{
+"ref": "Gen.24.11",
+"type": "callback",
+"note": "meeting at a well outside Nahor's city",
+"to": [
+"Gen.24.10a"
+]
+},
+{
+"ref": "Gen.28.10",
+"type": "back_reference",
+"note": "destination 'חָרָנָה'",
+"to": [
+"Gen.28.10a"
+]
+}
+],
+"metaCandidate": "Pastoral well-use customs in Upper Mesopotamia (Mari texts on pastoralists)",
+"flag": {
+"reason": "Laban is called 'בֶּן־נָחוֹר' (29.5), whereas 28.5 calls him son of Bethuel; 'son' here may mean grandson."
+},
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters attest Harran and pastoral groups' use of wells and pasture in Upper Mesopotamia, corroborating the toponym and the pastoral setting. Laban and the watering custom described are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+},
+{
+"lemma": "עֵדֶר",
+"gloss": "flock"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+},
+{
+"lemma": "שָׁקָה",
+"gloss": "water"
+}
+]
+},
+{
+"id": "Gen.29.9a",
+"ref": "Gen.29.9",
+"end": "Gen.29.14",
+"heb": "וַיָּגֶל אֶת־הָאֶבֶן מֵעַל פִּי הַבְּאֵר … וַיַּגֵּד יַעֲקֹב לְרָחֵל כִּי אֲחִי אָבִיהָ הוּא … אַךְ עַצְמִי וּבְשָׂרִי אָתָּה וַיֵּשֶׁב עִמּוֹ חֹדֶשׁ יָמִים",
+"gloss": "And he rolled the stone from upon the mouth of the well … and Jacob told Rachel that he was her father's kinsman … Surely you are my bone and my flesh; and he stayed with him a month of days",
+"claim": "The narrator states that Rachel, a shepherdess, came with Laban's flock; Jacob rolled the stone from the well, watered Laban's flock, kissed Rachel and wept, told her he was her father's kinsman and Rebekah's son; Laban ran to meet him, brought him home, and said Jacob was his bone and flesh; Jacob stayed a month.",
+"speaker": {
+"type": "human",
+"name": "Laban",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain culminating in Laban's speech"
+},
+"setting": "well near Harran; Laban's house",
+"links": [
+{
+"ref": "Gen.2.23",
+"type": "callback",
+"note": "'עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי'",
+"to": [
+"Gen.2.23a"
+]
+},
+{
+"ref": "2Sam.5.1",
+"type": "formula",
+"note": "'הִנְנוּ עַצְמְךָ וּבְשָׂרְךָ' kinship formula",
+"to": [
+"2Sam.5.1a"
+]
+},
+{
+"ref": "Gen.24.29",
+"type": "callback",
+"note": "Laban runs (wayyarots) to meet the visitor at the well",
+"to": [
+"Gen.24.28a"
+]
+}
+],
+"flag": {
+"reason": "'אֲחִי אָבִיהָ' (her father's brother) used of a nephew; 'ah' here denotes kinsman."
+},
+"keyTerms": [
+{
+"lemma": "גָּלַל",
+"gloss": "roll"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+},
+{
+"lemma": "אָח",
+"gloss": "kinsman"
+}
+]
+},
+{
+"id": "Gen.29.15a",
+"ref": "Gen.29.15",
+"end": "Gen.29.20",
+"heb": "הֲכִי־אָחִי אַתָּה וַעֲבַדְתַּנִי חִנָּם … וְעֵינֵי לֵאָה רַכּוֹת וְרָחֵל הָיְתָה יְפַת־תֹּאַר וִיפַת מַרְאֶה … אֶעֱבָדְךָ שֶׁבַע שָׁנִים בְּרָחֵל … טוֹב תִּתִּי אֹתָהּ לָךְ מִתִּתִּי אֹתָהּ לְאִישׁ אַחֵר … וַיִּהְיוּ בְעֵינָיו כְּיָמִים אֲחָדִים בְּאַהֲבָתוֹ אֹתָהּ",
+"gloss": "Because you are my kinsman, should you serve me for nothing? … and Leah's eyes were soft, and Rachel was beautiful of form and beautiful of appearance … I will serve you seven years for Rachel … It is better that I give her to you than that I give her to another man … and they were in his eyes as a few days in his love for her",
+"claim": "Laban asks Jacob to name his wage; the narrator describes Laban's two daughters, Leah with soft eyes and Rachel beautiful; Jacob, loving Rachel, offers seven years' service for her; Laban says it is better to give her to him than to another man; Jacob served seven years, which seemed to him a few days because of his love.",
+"speaker": {
+"type": "human",
+"name": "Laban and Jacob",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with dialogue (contract)",
+"criterion": "direct speech negotiation within a wayyiqtol chain"
+},
+"setting": "Laban's house, Harran",
+"priority": {
+"heb": "טוֹב תִּתִּי אֹתָהּ לָךְ מִתִּתִּי אֹתָהּ לְאִישׁ אַחֵר",
+"note": "Laban ranks giving Rachel to Jacob (kin) above giving her to another man (tov ... min).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.27.44",
+"type": "repetition",
+"note": "'יָמִים אֲחָדִים'",
+"to": [
+"Gen.27.41a"
+]
+}
+],
+"metaCandidate": "Service-for-wife (errebu / service marriage) and kin marriage preferences in Nuzi and Old Babylonian contracts",
+"flag": {
+"reason": "'רַכּוֹת' (soft/tender/weak) of Leah's eyes: sense uncertain."
+},
+"meta": [
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Gordon compared Jacob's position to Nuzi adoption contracts (e.g. Gadd 51, Wullu and Nashwi) in which a man joins a household and receives a daughter in marriage, corroborating arrangements combining household service and marriage. The parallel has been challenged (Van Seters; Thompson) and service in lieu of bride-price is not specific to Nuzi.",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מַשְׂכֹּרֶת",
+"gloss": "wages"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Gen.29.21a",
+"ref": "Gen.29.21",
+"end": "Gen.29.25",
+"heb": "וַיְהִי בָעֶרֶב וַיִּקַּח אֶת־לֵאָה בִתּוֹ וַיָּבֵא אֹתָהּ אֵלָיו … וַיְהִי בַבֹּקֶר וְהִנֵּה־הִוא לֵאָה … מַה־זֹּאת עָשִׂיתָ לִּי הֲלֹא בְרָחֵל עָבַדְתִּי עִמָּךְ וְלָמָּה רִמִּיתָנִי",
+"gloss": "And it was evening and he took Leah his daughter and brought her to him … and it was morning, and behold, it was Leah … What is this you have done to me? Was it not for Rachel that I served with you? Why have you deceived me?",
+"claim": "The narrator states that Laban held a feast, brought Leah instead of Rachel to Jacob at evening, gave her Zilpah as maidservant, and in the morning Jacob discovered it was Leah; Jacob accuses Laban of deceiving him.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Laban",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyehi ba'erev / wayyehi babboqer frame with wayyiqtol and accusatory speech"
+},
+"setting": "Laban's house, Harran",
+"links": [
+{
+"ref": "Gen.27.35",
+"type": "callback",
+"note": "root rmh: 'בְּמִרְמָה' (Jacob's deceit) and 'רִמִּיתָנִי' (Laban's deceit of Jacob)",
+"to": [
+"Gen.27.34a"
+]
+},
+{
+"ref": "Gen.26.10",
+"type": "formula",
+"note": "'מַה־זֹּאת עָשִׂיתָ' rebuke formula",
+"to": [
+"Gen.26.6a"
+]
+}
+],
+"metaCandidate": "Gift of a slave-girl to a daughter at marriage in Old Babylonian and Nuzi marriage contracts",
+"meta": [
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi marriage contracts record a father giving a slave woman to his daughter on marriage, corroborating the gift of a maidservant to a bride. The substitution of a bride is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁתֶּה",
+"gloss": "feast"
+},
+{
+"lemma": "שִׁפְחָה",
+"gloss": "maidservant"
+},
+{
+"lemma": "רָמָה",
+"gloss": "deceive"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.29.21a -> Gen.27.35: רִמִּיתָנִי"
+]
+},
+{
+"id": "Gen.29.26a",
+"ref": "Gen.29.26",
+"end": "Gen.29.30",
+"heb": "לֹא־יֵעָשֶׂה כֵן בִּמְקוֹמֵנוּ לָתֵת הַצְּעִירָה לִפְנֵי הַבְּכִירָה מַלֵּא שְׁבֻעַ זֹאת … וַיֶּאֱהַב גַּם־אֶת־רָחֵל מִלֵּאָה",
+"gloss": "It is not done so in our place, to give the younger before the firstborn; complete the week of this one … and he loved Rachel also more than Leah",
+"claim": "Laban states that in their place the younger is not given before the firstborn, and tells Jacob to complete Leah's week and receive Rachel for another seven years' service; the narrator states that Jacob did so, received Rachel with Bilhah as her maid, loved Rachel more than Leah, and served another seven years.",
+"speaker": {
+"type": "human",
+"name": "Laban",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech (custom statement)",
+"criterion": "Laban's speech stating local custom (lo ye'aseh ken bimqomenu) followed by wayyiqtol fulfillment"
+},
+"setting": "Laban's house, Harran",
+"priority": {
+"heb": "לָתֵת הַצְּעִירָה לִפְנֵי הַבְּכִירָה … וַיֶּאֱהַב גַּם־אֶת־רָחֵל מִלֵּאָה",
+"note": "Laban's custom ranks the firstborn daughter before the younger in marriage; the narrator states Jacob loved Rachel more than Leah (comparative min).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.34.7",
+"type": "formula",
+"note": "'וְכֵן לֹא יֵעָשֶׂה' / 'לֹא־יֵעָשֶׂה כֵן' formula of custom",
+"to": [
+"Gen.34.6a"
+]
+},
+{
+"ref": "Gen.25.23",
+"type": "callback",
+"note": "younger/elder vocabulary (tsa'ir / tse'irah)",
+"to": [
+"Gen.25.22a"
+]
+}
+],
+"metaCandidate": "Order of daughters' marriage and bigamy with sisters in ancient Near Eastern law (Laws of Hammurabi; later Lev.18.18)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH contains no provision on the order in which sisters may be married or on marrying two sisters. It neither attests nor conflicts with Laban's local custom.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכִירָה",
+"gloss": "firstborn (f.)"
+},
+{
+"lemma": "צְעִירָה",
+"gloss": "younger"
+},
+{
+"lemma": "שָׁבוּעַ",
+"gloss": "week"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Gen.29.31a",
+"ref": "Gen.29.31",
+"end": "Gen.29.35",
+"heb": "וַיַּרְא יְהוָה כִּי־שְׂנוּאָה לֵאָה וַיִּפְתַּח אֶת־רַחְמָהּ וְרָחֵל עֲקָרָה … כִּי־רָאָה יְהוָה בְּעָנְיִי … כִּי־שָׁמַע יְהוָה כִּי־שְׂנוּאָה אָנֹכִי … הַפַּעַם אוֹדֶה אֶת־יְהוָה עַל־כֵּן קָרְאָה שְׁמוֹ יְהוּדָה",
+"gloss": "And YHWH saw that Leah was hated, and he opened her womb, and Rachel was barren … For YHWH has seen my affliction … For YHWH has heard that I am hated … This time I will praise YHWH; therefore she called his name Judah",
+"claim": "The narrator states that YHWH saw Leah was unloved and opened her womb while Rachel was barren; Leah bore Reuben, Simeon, Levi and Judah, naming each with a statement: YHWH saw her affliction, YHWH heard she was hated, her husband will now be joined to her, and this time she will praise YHWH; then she ceased bearing.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "birth and naming sequence",
+"criterion": "repeated wattahar wattoled ben wattiqra shemo formula with etymological ki-clauses"
+},
+"setting": "Laban's house, Harran",
+"links": [
+{
+"ref": "Gen.16.11",
+"type": "formula",
+"note": "'כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ' naming formula with YHWH hearing affliction",
+"to": [
+"Gen.16.10a"
+]
+},
+{
+"ref": "Gen.35.23",
+"type": "back_reference",
+"note": "sons of Leah listed",
+"to": [
+"Gen.35.22a"
+]
+}
+],
+"flag": {
+"reason": "Leah's naming statements are her own claims about YHWH's action; the narrator's own claim is limited to 29.31. 'שְׂנוּאָה' (hated) is comparative relative to 29.30."
+},
+"keyTerms": [
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate, love less"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "עֲקָרָה",
+"gloss": "barren"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+}
+]
+},
+{
+"id": "Gen.30.1a",
+"ref": "Gen.30.1",
+"end": "Gen.30.2",
+"heb": "הָבָה־לִּי בָנִים וְאִם־אַיִן מֵתָה אָנֹכִי … הֲתַחַת אֱלֹהִים אָנֹכִי אֲשֶׁר־מָנַע מִמֵּךְ פְּרִי־בָטֶן",
+"gloss": "Give me sons, and if not, I am dead … Am I in the place of God, who has withheld from you the fruit of the womb?",
+"claim": "The narrator states that Rachel envied her sister; Rachel demands sons from Jacob, and Jacob, angry, answers that he is not in God's place, since it is God who has withheld fruit of the womb from her.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Rachel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech exchange with rhetorical question"
+},
+"setting": "Laban's house, Harran",
+"links": [
+{
+"ref": "Gen.50.19",
+"type": "repetition",
+"note": "'הֲתַחַת אֱלֹהִים אָנִי'",
+"to": [
+"Gen.50.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קִנֵּא",
+"gloss": "envy"
+},
+{
+"lemma": "חָרָה",
+"gloss": "be angry"
+},
+{
+"lemma": "מָנַע",
+"gloss": "withhold"
+},
+{
+"lemma": "פְּרִי",
+"gloss": "fruit"
+}
+]
+},
+{
+"id": "Gen.30.3a",
+"ref": "Gen.30.3",
+"end": "Gen.30.8",
+"heb": "הִנֵּה אֲמָתִי בִלְהָה בֹּא אֵלֶיהָ וְתֵלֵד עַל־בִּרְכַּי וְאִבָּנֶה גַם־אָנֹכִי מִמֶּנָּה … דָּנַנִּי אֱלֹהִים וְגַם שָׁמַע בְּקֹלִי … נַפְתּוּלֵי אֱלֹהִים נִפְתַּלְתִּי עִם־אֲחֹתִי גַּם־יָכֹלְתִּי",
+"gloss": "Behold my maid Bilhah; go in to her, that she may bear upon my knees and I too may be built up from her … God has judged me and also heard my voice … With wrestlings of God I have wrestled with my sister, and I have prevailed",
+"claim": "Rachel gives Bilhah to Jacob so that she may bear upon Rachel's knees and Rachel be built up through her; Bilhah bears Dan and Naphtali, Rachel naming them with the statements that God judged her and heard her voice, and that she has wrestled mightily with her sister and prevailed.",
+"speaker": {
+"type": "human",
+"name": "Rachel",
+"mediator": null
+},
+"addressee": "Jacob; unspecified",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "birth and naming sequence",
+"criterion": "direct speech proposal followed by wattahar wattoled and naming formulas"
+},
+"setting": "Laban's house, Harran",
+"links": [
+{
+"ref": "Gen.16.2",
+"type": "repetition",
+"note": "'אוּלַי אִבָּנֶה מִמֶּנָּה' (Sarai and Hagar)",
+"to": [
+"Gen.16.1a"
+]
+},
+{
+"ref": "Gen.50.23",
+"type": "formula",
+"note": "'יֻלְּדוּ עַל־בִּרְכֵּי יוֹסֵף'",
+"to": [
+"Gen.50.22a"
+]
+}
+],
+"metaCandidate": "Surrogate childbearing by a slave-wife: Laws of Hammurabi 144-147; Nuzi marriage contracts; Old Assyrian marriage contracts",
+"flag": {
+"reason": "'נַפְתּוּלֵי אֱלֹהִים' may be a superlative ('mighty wrestlings') or 'wrestlings of/for God'."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §144-146 corroborate the practice of a wife giving her husband a slave woman to bear children on her behalf. The 'bearing upon the knees' gesture is not mentioned.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "HSS 5 67 from Nuzi requires a childless wife to provide a slave woman for her husband, with the children counted as hers, corroborating the practice. The knee gesture, linked by some to adoption rites, is not attested there.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָמָה",
+"gloss": "maidservant"
+},
+{
+"lemma": "בֶּרֶךְ",
+"gloss": "knee"
+},
+{
+"lemma": "בָּנָה",
+"gloss": "build up"
+},
+{
+"lemma": "דִּין",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Gen.30.9a",
+"ref": "Gen.30.9",
+"end": "Gen.30.13",
+"heb": "וַתִּקַּח אֶת־זִלְפָּה שִׁפְחָתָהּ וַתִּתֵּן אֹתָהּ לְיַעֲקֹב לְאִשָּׁה … וַתֹּאמֶר לֵאָה בגד וַתִּקְרָא אֶת־שְׁמוֹ גָּד … בְּאָשְׁרִי כִּי אִשְּׁרוּנִי בָּנוֹת וַתִּקְרָא אֶת־שְׁמוֹ אָשֵׁר",
+"gloss": "And she took Zilpah her maid and gave her to Jacob as wife … and Leah said, With fortune (or: fortune has come), and she called his name Gad … In my happiness, for daughters will call me happy; and she called his name Asher",
+"claim": "The narrator states that Leah, having ceased bearing, gave Zilpah to Jacob; Zilpah bore Gad and Asher, whom Leah named with the statements of good fortune and of being called happy.",
+"speaker": {
+"type": "human",
+"name": "Leah",
+"mediator": null
+},
+"addressee": "unspecified",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "birth and naming sequence",
+"criterion": "wattoled ben + wattomer + naming formula"
+},
+"setting": "Laban's house, Harran",
+"flag": {
+"reason": "Ketiv בגד ('with fortune') / qere בָּא גָד ('fortune has come') in 30.11."
+},
+"keyTerms": [
+{
+"lemma": "שִׁפְחָה",
+"gloss": "maidservant"
+},
+{
+"lemma": "גָּד",
+"gloss": "fortune"
+},
+{
+"lemma": "אָשַׁר",
+"gloss": "call happy"
+}
+]
+},
+{
+"id": "Gen.30.14a",
+"ref": "Gen.30.14",
+"end": "Gen.30.16",
+"heb": "וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה … הַמְעַט קַחְתֵּךְ אֶת־אִישִׁי … לָכֵן יִשְׁכַּב עִמָּךְ הַלַּיְלָה תַּחַת דּוּדָאֵי בְנֵךְ … כִּי שָׂכֹר שְׂכַרְתִּיךָ בְּדוּדָאֵי בְּנִי",
+"gloss": "And he found mandrakes in the field … Is it a small thing that you have taken my husband? … Therefore he shall lie with you tonight in exchange for your son's mandrakes … For I have surely hired you with my son's mandrakes",
+"claim": "The narrator states that Reuben found mandrakes at wheat harvest and brought them to Leah; Rachel asked for them, Leah protested that Rachel had taken her husband, and Rachel traded a night with Jacob for the mandrakes; Leah told Jacob she had hired him, and he lay with her.",
+"speaker": {
+"type": "human",
+"name": "Rachel and Leah",
+"mediator": null
+},
+"addressee": "each other; Jacob",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain with direct speech exchange"
+},
+"setting": "Laban's house and field, Harran, wheat harvest",
+"metaCandidate": "Mandrake (Mandragora officinarum) as fertility plant in ancient Near Eastern texts and botany",
+"flag": {
+"reason": "'דּוּדָאִים' identified as mandrakes by tradition; the identification is not stated in the text."
+},
+"keyTerms": [
+{
+"lemma": "דּוּדָאִים",
+"gloss": "mandrakes"
+},
+{
+"lemma": "שָׁכַב",
+"gloss": "lie with"
+},
+{
+"lemma": "קָצִיר",
+"gloss": "harvest"
+}
+]
+},
+{
+"id": "Gen.30.17a",
+"ref": "Gen.30.17",
+"end": "Gen.30.21",
+"heb": "וַיִּשְׁמַע אֱלֹהִים אֶל־לֵאָה … נָתַן אֱלֹהִים שְׂכָרִי אֲשֶׁר־נָתַתִּי שִׁפְחָתִי לְאִישִׁי … זְבָדַנִי אֱלֹהִים אֹתִי זֵבֶד טוֹב הַפַּעַם יִזְבְּלֵנִי אִישִׁי … וַתִּקְרָא אֶת־שְׁמָהּ דִּינָה",
+"gloss": "And God listened to Leah … God has given my wage because I gave my maid to my husband … God has endowed me with a good endowment; this time my husband will honor (or: dwell with) me … and she called her name Dinah",
+"claim": "The narrator states that God listened to Leah and she bore Issachar, Zebulun and then a daughter, Dinah; Leah names Issachar saying God gave her wage because she gave her maid to her husband, and Zebulun saying God endowed her and her husband will now honor her for having borne six sons.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "birth and naming sequence",
+"criterion": "wayyishma' elohim + wattahar wattoled + naming formulas"
+},
+"setting": "Laban's house, Harran",
+"purposes": [
+{
+"marker": "other",
+"heb": "אֲשֶׁר־נָתַתִּי שִׁפְחָתִי לְאִישִׁי",
+"gloss": "because I gave my maid to my husband",
+"class": "causal",
+"who": "Leah (her account of God's reason)"
+}
+],
+"flag": {
+"reason": "'יִזְבְּלֵנִי' (root zbl) is rare; sense 'honor' or 'dwell with' uncertain. Leah's causal attribution is her own claim."
+},
+"keyTerms": [
+{
+"lemma": "שָׂכָר",
+"gloss": "wages"
+},
+{
+"lemma": "זָבַל",
+"gloss": "honour"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+}
+]
+},
+{
+"id": "Gen.30.22a",
+"ref": "Gen.30.22",
+"end": "Gen.30.24",
+"heb": "וַיִּזְכֹּר אֱלֹהִים אֶת־רָחֵל וַיִּשְׁמַע אֵלֶיהָ אֱלֹהִים וַיִּפְתַּח אֶת־רַחְמָהּ … אָסַף אֱלֹהִים אֶת־חֶרְפָּתִי וַתִּקְרָא אֶת־שְׁמוֹ יוֹסֵף לֵאמֹר יֹסֵף יְהוָה לִי בֵּן אַחֵר",
+"gloss": "And God remembered Rachel, and God listened to her and opened her womb … God has gathered away my reproach; and she called his name Joseph, saying, May YHWH add to me another son",
+"claim": "The narrator states that God remembered Rachel, listened to her and opened her womb; she bore a son and said God had taken away her reproach, naming him Joseph with the wish that YHWH add another son.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "birth and naming",
+"criterion": "wayyizkor elohim + wayyiqtol + double naming explanation"
+},
+"setting": "Laban's house, Harran",
+"links": [
+{
+"ref": "Gen.8.1",
+"type": "formula",
+"note": "'וַיִּזְכֹּר אֱלֹהִים אֶת־' formula",
+"to": [
+"Gen.8.1a"
+]
+},
+{
+"ref": "Gen.29.31",
+"type": "callback",
+"note": "'וַיִּפְתַּח אֶת־רַחְמָהּ' said of Leah",
+"to": [
+"Gen.29.31a"
+]
+},
+{
+"ref": "Gen.35.17",
+"type": "fulfillment",
+"note": "'כִּי־גַם־זֶה לָךְ בֵּן' answers the wish for another son",
+"to": [
+"Gen.35.16a"
+]
+}
+],
+"flag": {
+"reason": "Two explanations of the name Joseph ('asaf, take away; yosef, add)."
+},
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "יָסַף",
+"gloss": "add"
+}
+]
+},
+{
+"id": "Gen.30.25a",
+"ref": "Gen.30.25",
+"end": "Gen.30.30",
+"heb": "שַׁלְּחֵנִי וְאֵלְכָה אֶל־מְקוֹמִי … נִחַשְׁתִּי וַיְבָרֲכֵנִי יְהוָה בִּגְלָלֶךָ … כִּי מְעַט אֲשֶׁר־הָיָה לְךָ לְפָנַי וַיִּפְרֹץ לָרֹב וַיְבָרֶךְ יְהוָה אֹתְךָ לְרַגְלִי",
+"gloss": "Send me away that I may go to my place … I have learned by divination that YHWH has blessed me because of you … For little was what you had before me, and it has broken out into abundance, and YHWH has blessed you at my foot",
+"claim": "After Joseph's birth Jacob asks Laban to release him with his wives and children; Laban says he has learned by divination that YHWH blessed him because of Jacob and asks him to name his wage; Jacob replies that Laban's little has increased greatly and YHWH blessed Laban wherever Jacob went, and asks when he will provide for his own house.",
+"speaker": {
+"type": "human",
+"name": "Laban and Jacob",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue (negotiation)",
+"criterion": "direct speech exchange"
+},
+"setting": "Laban's house, Harran",
+"purposes": [
+{
+"marker": "other",
+"heb": "וַיְבָרֲכֵנִי יְהוָה בִּגְלָלֶךָ",
+"gloss": "and YHWH has blessed me on account of you",
+"class": "causal",
+"who": "YHWH (as reported by Laban)"
+}
+],
+"links": [
+{
+"ref": "Gen.39.5",
+"type": "formula",
+"note": "'וַיְבָרֶךְ יְהוָה אֶת־בֵּית הַמִּצְרִי בִּגְלַל יוֹסֵף'",
+"to": [
+"Gen.39.5a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "callback",
+"note": "blessing of others through the patriarch",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"metaCandidate": "Divination practices (nahash) in Mesopotamian omen literature",
+"flag": {
+"reason": "'אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ' (30.27) has no apodosis (aposiopesis); 'נִחַשְׁתִּי' may mean 'I divined' or 'I have grown rich' (cf. Akkadian nahasu)."
+},
+"keyTerms": [
+{
+"lemma": "נָחַשׁ",
+"gloss": "divine"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "שִׁלַּח",
+"gloss": "release"
+},
+{
+"lemma": "שָׂכָר",
+"gloss": "wages"
+}
+]
+},
+{
+"id": "Gen.30.31a",
+"ref": "Gen.30.31",
+"end": "Gen.30.34",
+"heb": "לֹא־תִתֶּן־לִי מְאוּמָה … הָסֵר מִשָּׁם כָּל־שֶׂה נָקֹד וְטָלוּא … וְהָיָה שְׂכָרִי וְעָנְתָה־בִּי צִדְקָתִי בְּיוֹם מָחָר … גָּנוּב הוּא אִתִּי … הֵן לוּ יְהִי כִדְבָרֶךָ",
+"gloss": "You shall not give me anything … remove from there every speckled and spotted lamb … and it shall be my wage; and my righteousness shall answer for me on a future day … it shall be counted stolen with me … Agreed, let it be as you say",
+"claim": "Jacob proposes that he take no wage but continue tending Laban's flock, and that every speckled, spotted and dark animal be his wage; he says his righteousness will testify for him later, any animal not so marked being counted stolen; Laban agrees.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Laban",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue (contract)",
+"criterion": "direct speech proposal and acceptance (hen lu yehi kidvarekha)"
+},
+"setting": "Laban's pastures, Harran",
+"metaCandidate": "Herding contracts and shepherd's wages in Old Babylonian practice (Laws of Hammurabi 261-267; Old Babylonian herding contracts)",
+"flag": {
+"reason": "The proposal's details (who removes the marked animals; 30.32 'הָסֵר' infinitive/imperative) are syntactically unclear."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §261-267 regulate herding contracts, including the herder's wages, liability for losses and penalties for falsifying brand-marks (§265), corroborating contractual herding with accountability for missing animals. Wages paid in animals of a particular colour are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂכָר",
+"gloss": "wages"
+},
+{
+"lemma": "נָקֹד",
+"gloss": "speckled"
+},
+{
+"lemma": "טָלוּא",
+"gloss": "spotted"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "honesty"
+}
+]
+},
+{
+"id": "Gen.30.35a",
+"ref": "Gen.30.35",
+"end": "Gen.30.43",
+"heb": "וַיָּסַר בַּיּוֹם הַהוּא אֶת־הַתְּיָשִׁים הָעֲקֻדִּים … וַיִּקַּח־לוֹ יַעֲקֹב מַקַּל לִבְנֶה לַח וְלוּז וְעֶרְמוֹן … וַיֶּחֱמוּ הַצֹּאן אֶל־הַמַּקְלוֹת וַתֵּלַדְןָ הַצֹּאן עֲקֻדִּים נְקֻדִּים וּטְלֻאִים … וַיִּפְרֹץ הָאִישׁ מְאֹד מְאֹד",
+"gloss": "And he removed that day the streaked he-goats … and Jacob took for himself rods of fresh poplar and almond and plane … and the flocks were in heat before the rods and bore streaked, speckled and spotted … and the man broke out very greatly",
+"claim": "The narrator states that Laban removed the marked animals and gave them to his sons three days' journey away; Jacob peeled white stripes on rods of poplar, almond and plane and set them in the watering troughs before the flocks in heat, which then bore streaked, speckled and spotted young; he did this only for the strong animals so that the feeble were Laban's and the strong Jacob's, and Jacob became exceedingly rich in flocks, servants, camels and donkeys.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with frequentative weqatal (wehayah bekhol yahem) describing repeated practice"
+},
+"setting": "Laban's pastures, Harran",
+"priority": {
+"heb": "וַיִּפְרֹץ הָאִישׁ מְאֹד מְאֹד",
+"note": "Narrator's intensive 'very very' of Jacob's increase.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.31.10",
+"type": "callback",
+"note": "'עֲקֻדִּים נְקֻדִּים' recur in Jacob's dream account",
+"to": [
+"Gen.31.10a"
+]
+},
+{
+"ref": "Gen.30.30",
+"type": "repetition",
+"note": "'וַיִּפְרֹץ' (broke out) of Laban's and now Jacob's increase",
+"to": [
+"Gen.30.25a"
+]
+}
+],
+"metaCandidate": "Ancient animal breeding practice and the belief in maternal impression; Old Babylonian herding records",
+"flag": {
+"reason": "Rare words: 'לִבְנֶה' (poplar/storax), 'עֶרְמוֹן' (plane), 'הַמְקֻשָּׁרוֹת'/'הָעֲטֻפִים' (strong/feeble), 'רְהָטִים' (troughs). 30.40 syntax of 'וַיִּתֵּן פְּנֵי הַצֹּאן אֶל־עָקֹד' is obscure. The narrator attributes the result to the rods without stating God's agency, while Jacob in 31.9-12 attributes it to God."
+},
+"keyTerms": [
+{
+"lemma": "מַקֵּל",
+"gloss": "rod"
+},
+{
+"lemma": "לִבְנֶה",
+"gloss": "poplar"
+},
+{
+"lemma": "יָחַם",
+"gloss": "be in heat"
+},
+{
+"lemma": "עָקֹד",
+"gloss": "streaked"
+}
+]
+},
+{
+"id": "Gen.31.1a",
+"ref": "Gen.31.1",
+"end": "Gen.31.3",
+"heb": "לָקַח יַעֲקֹב אֵת כָּל־אֲשֶׁר לְאָבִינוּ … וְהִנֵּה אֵינֶנּוּ עִמּוֹ כִּתְמוֹל שִׁלְשׁוֹם וַיֹּאמֶר יְהוָה אֶל־יַעֲקֹב שׁוּב אֶל־אֶרֶץ אֲבוֹתֶיךָ וּלְמוֹלַדְתֶּךָ וְאֶהְיֶה עִמָּךְ",
+"gloss": "Jacob has taken all that was our father's … and behold, he was not with him as yesterday and the day before; and YHWH said to Jacob: Return to the land of your fathers and to your kindred, and I will be with you",
+"claim": "The narrator states that Jacob heard Laban's sons saying Jacob had taken all their father's wealth, and saw Laban's attitude had changed; YHWH tells Jacob to return to the land of his fathers and kindred and promises to be with him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine command and promise",
+"criterion": "direct divine speech with imperative and weyiqtol promise"
+},
+"setting": "Harran",
+"links": [
+{
+"ref": "Gen.28.15",
+"type": "fulfillment",
+"note": "'וַהֲשִׁבֹתִיךָ אֶל־הָאֲדָמָה הַזֹּאת' and 'אָנֹכִי עִמָּךְ' taken up in the command to return",
+"to": [
+"Gen.28.15a"
+]
+},
+{
+"ref": "Gen.32.10",
+"type": "quotation",
+"note": "Jacob quotes 'שׁוּב לְאַרְצְךָ וּלְמוֹלַדְתְּךָ'",
+"to": [
+"Gen.32.10a"
+]
+},
+{
+"ref": "Gen.12.1",
+"type": "callback",
+"note": "'מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ' (reverse direction)",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "wealth"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face, attitude"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+}
+]
+},
+{
+"id": "Gen.31.4a",
+"ref": "Gen.31.4",
+"end": "Gen.31.9",
+"heb": "רֹאֶה אָנֹכִי אֶת־פְּנֵי אֲבִיכֶן … וֵאלֹהֵי אָבִי הָיָה עִמָּדִי … וַאֲבִיכֶן הֵתֶל בִּי וְהֶחֱלִף אֶת־מַשְׂכֻּרְתִּי עֲשֶׂרֶת מֹנִים וְלֹא־נְתָנוֹ אֱלֹהִים לְהָרַע עִמָּדִי … וַיַּצֵּל אֱלֹהִים אֶת־מִקְנֵה אֲבִיכֶם וַיִּתֶּן־לִי",
+"gloss": "I see your father's face … but the God of my father has been with me … and your father cheated me and changed my wage ten times, but God did not allow him to do me harm … and God has taken away your father's livestock and given it to me",
+"claim": "Jacob tells Rachel and Leah that Laban's attitude has changed but his father's God has been with him, that he served Laban with all his strength, that Laban cheated him and changed his wages ten times but God did not let him harm Jacob, and that whenever Laban set the wage as speckled or streaked the flock bore accordingly, God thus transferring Laban's livestock to Jacob.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Rachel and Leah",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech (self-justification)",
+"criterion": "extended direct speech with first-person qatal report"
+},
+"setting": "field of Jacob's flock, Harran",
+"links": [
+{
+"ref": "Gen.31.41",
+"type": "repetition",
+"note": "'וַתַּחֲלֵף אֶת־מַשְׂכֻּרְתִּי עֲשֶׂרֶת מֹנִים'",
+"to": [
+"Gen.31.36a"
+]
+},
+{
+"ref": "Gen.30.39",
+"type": "callback",
+"note": "'נְקֻדִּים ... עֲקֻדִּים' of the flock's offspring",
+"to": [
+"Gen.30.35a"
+]
+}
+],
+"flag": {
+"reason": "Jacob's account (repeated wage changes; God's transfer) is not narrated in 30.35-43, which reports one agreement and the rods; the text does not reconcile them."
+},
+"keyTerms": [
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "הָתַל",
+"gloss": "cheat"
+},
+{
+"lemma": "חָלַף",
+"gloss": "change"
+},
+{
+"lemma": "מַשְׂכֹּרֶת",
+"gloss": "wages"
+}
+]
+},
+{
+"id": "Gen.31.10a",
+"ref": "Gen.31.10",
+"end": "Gen.31.13",
+"heb": "וַיֹּאמֶר אֵלַי מַלְאַךְ הָאֱלֹהִים בַּחֲלוֹם … כִּי רָאִיתִי אֵת כָּל־אֲשֶׁר לָבָן עֹשֶׂה לָּךְ אָנֹכִי הָאֵל בֵּית־אֵל אֲשֶׁר מָשַׁחְתָּ שָּׁם מַצֵּבָה אֲשֶׁר נָדַרְתָּ לִּי שָׁם נֶדֶר עַתָּה קוּם צֵא מִן־הָאָרֶץ הַזֹּאת",
+"gloss": "And the messenger of God said to me in the dream … for I have seen all that Laban is doing to you; I am the God of Bethel, where you anointed a standing stone, where you vowed a vow to me; now arise, go out from this land",
+"claim": "Jacob reports that in a dream at breeding time he saw the mating rams streaked, speckled and mottled, and that the messenger of God told him to observe this, because he had seen all Laban was doing to him, identifying himself as the God of Bethel where Jacob anointed the pillar and vowed, and commanding him to leave the land and return to his birthplace.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of God (as reported by Jacob)",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "dream report with divine self-identification",
+"criterion": "embedded direct speech within Jacob's speech; first-person verbless self-identification 'anokhi ha'el'"
+},
+"setting": "Harran, in a dream",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי רָאִיתִי אֵת כָּל־אֲשֶׁר לָבָן עֹשֶׂה לָּךְ",
+"gloss": "for I have seen all that Laban is doing to you",
+"class": "causal",
+"who": "the speaker (messenger of God / God of Bethel)"
+}
+],
+"links": [
+{
+"ref": "Gen.28.18",
+"type": "back_reference",
+"note": "'אֲשֶׁר מָשַׁחְתָּ שָּׁם מַצֵּבָה' refers to the pouring of oil on the stone",
+"to": [
+"Gen.28.18a"
+]
+},
+{
+"ref": "Gen.28.20",
+"type": "back_reference",
+"note": "'אֲשֶׁר נָדַרְתָּ לִּי שָׁם נֶדֶר' refers to Jacob's vow",
+"to": [
+"Gen.28.20a"
+]
+},
+{
+"ref": "Exod.3.7",
+"type": "formula",
+"note": "'רָאֹה רָאִיתִי' God seeing oppression",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"divergence": "LXX reads 'the God who appeared to you in the place of God' (implying הָאֵל הַנִּרְאֶה אֵלֶיךָ בְּבֵית־אֵל) (unverified).",
+"flag": {
+"reason": "The speaker is introduced as 'מַלְאַךְ הָאֱלֹהִים' yet speaks in the first person as 'הָאֵל בֵּית־אֵל'; the definite article on 'הָאֵל' in construct with a place name is anomalous. The whole is Jacob's report."
+},
+"keyTerms": [
+{
+"lemma": "חֲלוֹם",
+"gloss": "dream"
+},
+{
+"lemma": "עַתּוּד",
+"gloss": "he-goat"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "נָדַר",
+"gloss": "vow"
+}
+]
+},
+{
+"id": "Gen.31.14a",
+"ref": "Gen.31.14",
+"end": "Gen.31.16",
+"heb": "הַעוֹד לָנוּ חֵלֶק וְנַחֲלָה בְּבֵית אָבִינוּ הֲלוֹא נָכְרִיּוֹת נֶחְשַׁבְנוּ לוֹ כִּי מְכָרָנוּ וַיֹּאכַל גַּם־אָכוֹל אֶת־כַּסְפֵּנוּ … וְעַתָּה כֹּל אֲשֶׁר אָמַר אֱלֹהִים אֵלֶיךָ עֲשֵׂה",
+"gloss": "Is there still a portion and inheritance for us in our father's house? Are we not counted foreigners to him? For he sold us and has quite consumed our silver … and now, all that God has said to you, do",
+"claim": "Rachel and Leah answer that they have no portion or inheritance left in their father's house, that he regards them as foreigners, having sold them and consumed their money, that the wealth God took from their father belongs to them and their children, and tell Jacob to do all God has said.",
+"speaker": {
+"type": "human",
+"name": "Rachel and Leah",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "joint direct speech (wattomarnah) with rhetorical questions"
+},
+"setting": "field, Harran",
+"metaCandidate": "Bride-price (terhatum) and the bride's share of it in Old Babylonian and Nuzi law; daughters' inheritance rights",
+"flag": {
+"reason": "'וַיֹּאכַל ... אֶת־כַּסְפֵּנוּ' (consumed our silver) presupposes a custom of the bride-price or service-value belonging to the bride; not explained in the text."
+},
+"meta": [
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Burrows (1937) and others argued from Nuzi marriage contracts that part of the bride-price was expected to revert to the bride, which would explain the complaint that Laban 'consumed our money'. The interpretation is debated and the practice is not exclusive to Nuzi.",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "נָכְרִי",
+"gloss": "foreigner"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+}
+]
+},
+{
+"id": "Gen.31.17a",
+"ref": "Gen.31.17",
+"end": "Gen.31.21",
+"heb": "וַתִּגְנֹב רָחֵל אֶת־הַתְּרָפִים אֲשֶׁר לְאָבִיהָ וַיִּגְנֹב יַעֲקֹב אֶת־לֵב לָבָן הָאֲרַמִּי עַל־בְּלִי הִגִּיד לוֹ כִּי בֹרֵחַ הוּא … וַיַּעֲבֹר אֶת־הַנָּהָר וַיָּשֶׂם אֶת־פָּנָיו הַר הַגִּלְעָד",
+"gloss": "And Rachel stole the teraphim that were her father's, and Jacob stole the heart of Laban the Aramean by not telling him that he was fleeing … and he crossed the River and set his face toward the hill country of Gilead",
+"claim": "The narrator states that Jacob set his family on camels and drove off all the livestock and property acquired in Paddan-aram to go to Isaac in Canaan; while Laban was shearing, Rachel stole her father's teraphim and Jacob deceived Laban by fleeing without telling him, crossed the River and headed for Gilead.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with circumstantial clause (welavan halakh)"
+},
+"setting": "Harran to the River and Gilead",
+"links": [
+{
+"ref": "Gen.31.30",
+"type": "back_reference",
+"note": "Laban: 'לָמָּה גָנַבְתָּ אֶת־אֱלֹהָי'",
+"to": [
+"Gen.31.25a"
+]
+},
+{
+"ref": "Gen.31.26",
+"type": "repetition",
+"note": "'וַתִּגְנֹב אֶת־לְבָבִי'",
+"to": [
+"Gen.31.25a"
+]
+}
+],
+"metaCandidate": "Teraphim/household gods and their link to inheritance or family headship (Nuzi texts; Emar texts); crossing of the Euphrates; Gilead geography",
+"flag": {
+"reason": "Narrator's evaluation of both Rachel ('וַתִּגְנֹב') and Jacob ('וַיִּגְנֹב ... אֶת־לֵב לָבָן') as acts of stealing."
+},
+"meta": [
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi documents (e.g. Gadd 51) link household gods (ilanu) with the estate and the principal heir, corroborating the significance of household gods in family property. The older view that possessing them conferred inheritance rights (Draffkorn; Gordon) has been largely rejected (Greenberg 1962).",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+},
+{
+"key": "emar_texts",
+"relation": "corroborates",
+"note": "Emar wills assign the household gods and the care of the dead to the principal heir, and may designate a daughter as 'male and female' to do so, corroborating the association of household gods with succession. How this bears on Rachel's theft is inferred.",
+"basis": "inference",
+"uncertain": true,
+"name": "Emar tablets (Tell Meskene)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "תְּרָפִים",
+"gloss": "household gods"
+},
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+}
+]
+},
+{
+"id": "Gen.31.22a",
+"ref": "Gen.31.22",
+"end": "Gen.31.24",
+"heb": "וַיָּבֹא אֱלֹהִים אֶל־לָבָן הָאֲרַמִּי בַּחֲלֹם הַלָּיְלָה וַיֹּאמֶר לוֹ הִשָּׁמֶר לְךָ פֶּן־תְּדַבֵּר עִם־יַעֲקֹב מִטּוֹב עַד־רָע",
+"gloss": "And God came to Laban the Aramean in a dream of the night and said to him: Guard yourself lest you speak with Jacob from good to bad",
+"claim": "The narrator states that Laban learned on the third day that Jacob had fled, pursued him seven days' journey and overtook him in Gilead, and that God came to Laban in a night dream warning him not to speak to Jacob either good or bad.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Laban",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative with divine dream speech",
+"criterion": "wayyiqtol chain + divine speech with negative purpose clause (pen)"
+},
+"setting": "hill country of Gilead",
+"purposes": [
+{
+"marker": "other",
+"heb": "הִשָּׁמֶר לְךָ פֶּן־תְּדַבֵּר עִם־יַעֲקֹב מִטּוֹב עַד־רָע",
+"gloss": "guard yourself lest you speak with Jacob from good to bad",
+"class": "negative_purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.20.3",
+"type": "formula",
+"note": "'וַיָּבֹא אֱלֹהִים אֶל־אֲבִימֶלֶךְ בַּחֲלוֹם הַלָּיְלָה'",
+"to": [
+"Gen.20.3a"
+]
+},
+{
+"ref": "Gen.31.29",
+"type": "quotation",
+"note": "Laban quotes the warning",
+"to": [
+"Gen.31.25a"
+]
+}
+],
+"flag": {
+"reason": "'מִטּוֹב עַד־רָע' (from good to bad) is idiomatic; whether it forbids all speech or only threatening speech is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+},
+{
+"lemma": "חֲלוֹם",
+"gloss": "dream"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "take heed"
+}
+]
+},
+{
+"id": "Gen.31.25a",
+"ref": "Gen.31.25",
+"end": "Gen.31.30",
+"heb": "וַתִּגְנֹב אֶת־לְבָבִי וַתְּנַהֵג אֶת־בְּנֹתַי כִּשְׁבֻיוֹת חָרֶב … עַתָּה הִסְכַּלְתָּ עֲשׂוֹ יֶשׁ־לְאֵל יָדִי לַעֲשׂוֹת עִמָּכֶם רָע וֵאלֹהֵי אֲבִיכֶם אֶמֶשׁ אָמַר אֵלַי … לָמָּה גָנַבְתָּ אֶת־אֱלֹהָי",
+"gloss": "And you have stolen my heart and driven away my daughters like captives of the sword … now you have acted foolishly; it is in the power of my hand to do you harm, but the God of your father spoke to me last night … why have you stolen my gods?",
+"claim": "Laban accuses Jacob of deceiving him and carrying off his daughters like war captives without allowing a festive farewell, says Jacob acted foolishly, claims he has power to harm them but the God of their father warned him last night, and asks why Jacob stole his gods.",
+"speaker": {
+"type": "human",
+"name": "Laban",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "direct speech (accusation)",
+"criterion": "extended accusatory direct speech with rhetorical questions"
+},
+"setting": "hill country of Gilead",
+"links": [
+{
+"ref": "Gen.31.24",
+"type": "quotation",
+"note": "'הִשָּׁמֶר לְךָ מִדַּבֵּר עִם־יַעֲקֹב מִטּוֹב עַד־רָע' quoted with slight change (מִדַּבֵּר for פֶּן־תְּדַבֵּר)",
+"to": [
+"Gen.31.22a"
+]
+},
+{
+"ref": "Gen.31.19",
+"type": "back_reference",
+"note": "theft of the teraphim",
+"to": [
+"Gen.31.17a"
+]
+}
+],
+"metaCandidate": "Farewell customs with music (tof, kinnor); household gods",
+"flag": {
+"reason": "Laban's claim that he would have sent Jacob off with joy and music is his own unverified statement. 'יֶשׁ־לְאֵל יָדִי' idiom ('it is in the power of my hand'): 'el' here is not the divine name."
+},
+"keyTerms": [
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "שָׁבָה",
+"gloss": "take captive"
+},
+{
+"lemma": "סָכַל",
+"gloss": "act foolishly"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.31.25a -> Gen.31.24: מִדַּבֵּר"
+]
+},
+{
+"id": "Gen.31.31a",
+"ref": "Gen.31.31",
+"end": "Gen.31.35",
+"heb": "כִּי יָרֵאתִי כִּי אָמַרְתִּי פֶּן־תִּגְזֹל אֶת־בְּנוֹתֶיךָ מֵעִמִּי עִם אֲשֶׁר תִּמְצָא אֶת־אֱלֹהֶיךָ לֹא יִחְיֶה … וְלֹא־יָדַע יַעֲקֹב כִּי רָחֵל גְּנָבָתַם … כִּי־דֶרֶךְ נָשִׁים לִי",
+"gloss": "Because I was afraid, for I said, lest you snatch your daughters from me; with whomever you find your gods, he shall not live … and Jacob did not know that Rachel had stolen them … for the way of women is upon me",
+"claim": "Jacob answers that he fled out of fear Laban would take his daughters, and declares that whoever has Laban's gods shall not live; the narrator notes that Jacob did not know Rachel had stolen them; Laban searched the tents, Rachel sat on the teraphim in the camel saddle and told her father she could not rise because the way of women was upon her, and he did not find them.",
+"speaker": {
+"type": "human",
+"name": "Jacob; Rachel",
+"mediator": null
+},
+"addressee": "Laban",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Jacob; Rachel",
+"ref": "Gen.31.34",
+"note": "The narrator states that Rachel had put the teraphim in the camel saddle and sat on them, so her words conceal the theft; whether her stated condition was true is not stated."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "direct speech + narrator's parenthetical knowledge clause + wayyiqtol search sequence"
+},
+"setting": "Jacob's camp in Gilead",
+"links": [
+{
+"ref": "Gen.44.9",
+"type": "formula",
+"note": "'אֲשֶׁר יִמָּצֵא אִתּוֹ ... וָמֵת' oath formula over a stolen object",
+"to": [
+"Gen.44.7a"
+]
+}
+],
+"flag": {
+"reason": "Jacob's oath 'לֹא יִחְיֶה' unknowingly endangers Rachel; the text does not narrate a consequence explicitly."
+},
+"keyTerms": [
+{
+"lemma": "גָּזַל",
+"gloss": "seize"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "חָפַשׂ",
+"gloss": "search"
+},
+{
+"lemma": "תְּרָפִים",
+"gloss": "household gods"
+}
+]
+},
+{
+"id": "Gen.31.36a",
+"ref": "Gen.31.36",
+"end": "Gen.31.42",
+"heb": "מַה־פִּשְׁעִי מַה חַטָּאתִי … זֶה עֶשְׂרִים שָׁנָה אָנֹכִי עִמָּךְ … טְרֵפָה לֹא־הֵבֵאתִי אֵלֶיךָ אָנֹכִי אֲחַטֶּנָּה … עֲבַדְתִּיךָ אַרְבַּע־עֶשְׂרֵה שָׁנָה בִּשְׁתֵּי בְנֹתֶיךָ וְשֵׁשׁ שָׁנִים בְּצֹאנֶךָ … לוּלֵי אֱלֹהֵי אָבִי אֱלֹהֵי אַבְרָהָם וּפַחַד יִצְחָק הָיָה לִי … רָאָה אֱלֹהִים וַיּוֹכַח אָמֶשׁ",
+"gloss": "What is my transgression, what my sin? … These twenty years I have been with you … the torn I did not bring to you; I bore its loss … I served you fourteen years for your two daughters and six years for your flock … Had not the God of my father, the God of Abraham and the Fear of Isaac, been for me … God saw and rebuked last night",
+"claim": "Jacob, angry, protests his innocence: for twenty years Laban's ewes and goats did not miscarry, he ate none of his rams, bore the loss of animals torn by beasts and stolen, endured heat and frost; he served fourteen years for the daughters and six for the flock while Laban changed his wages ten times; had not the God of his fathers, the Fear of Isaac, been with him, Laban would have sent him away empty, but God saw his affliction and rebuked Laban last night.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Laban",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "direct speech (legal defence)",
+"criterion": "extended direct speech with legal vocabulary (pesha', hatta't, yokhihu) and enumerated claims"
+},
+"setting": "Jacob's camp in Gilead",
+"links": [
+{
+"ref": "Gen.31.7",
+"type": "repetition",
+"note": "'וַתַּחֲלֵף אֶת־מַשְׂכֻּרְתִּי עֲשֶׂרֶת מֹנִים'",
+"to": [
+"Gen.31.4a"
+]
+},
+{
+"ref": "Gen.31.53",
+"type": "repetition",
+"note": "'פַּחַד ... יִצְחָק' divine title",
+"to": [
+"Gen.31.49a"
+]
+},
+{
+"ref": "Gen.29.32",
+"type": "callback",
+"note": "'עָנְיִי' and God seeing",
+"to": [
+"Gen.29.31a"
+]
+},
+{
+"ref": "Exod.22.12",
+"type": "callback",
+"note": "'טְרֵפָה' shepherd liability for torn animals",
+"to": [
+"Exod.22.9a"
+]
+}
+],
+"metaCandidate": "Shepherd liability for losses to predators and theft: Laws of Hammurabi 263-267; Exod.22.9-12 comparison; Old Babylonian herding contracts",
+"flag": {
+"reason": "'פַּחַד יִצְחָק' is a unique divine title (Fear of Isaac / possibly 'Kinsman of Isaac'); 'אֲחַטֶּנָּה' (I bore the loss) is a rare piel sense."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §266-267 provide that a herdsman clears himself by oath before the god when an animal is killed by a lion or 'touch of a god', but pays for losses through negligence, corroborating the norm. Jacob's claim to have borne losses from wild beasts indicates he exceeded what such law required.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "טְרֵפָה",
+"gloss": "torn animal"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Gen.31.43a",
+"ref": "Gen.31.43",
+"end": "Gen.31.48",
+"heb": "הַבָּנוֹת בְּנֹתַי וְהַבָּנִים בָּנַי וְהַצֹּאן צֹאנִי … לְכָה נִכְרְתָה בְרִית אֲנִי וָאָתָּה וְהָיָה לְעֵד בֵּינִי וּבֵינֶךָ … וַיִּקְרָא־לוֹ לָבָן יְגַר שָׂהֲדוּתָא וְיַעֲקֹב קָרָא לוֹ גַּלְעֵד … הַגַּל הַזֶּה עֵד בֵּינִי וּבֵינְךָ הַיּוֹם",
+"gloss": "The daughters are my daughters and the sons my sons and the flock my flock … come, let us cut a covenant, I and you, and let it be a witness between me and you … and Laban called it Yegar-sahadutha and Jacob called it Galeed … This heap is a witness between me and you today",
+"claim": "Laban claims the daughters, children and flocks as his but proposes a covenant with Jacob to serve as witness between them; Jacob sets up a standing stone, his kinsmen heap stones and eat on the heap; Laban names it in Aramaic Yegar-sahadutha and Jacob names it in Hebrew Galeed, Laban declaring the heap a witness between them.",
+"speaker": {
+"type": "human",
+"name": "Laban",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"law",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "covenant narrative",
+"criterion": "covenant formula (nikretah berit) with witness ('ed) declaration and naming formula"
+},
+"setting": "hill country of Gilead",
+"links": [
+{
+"ref": "Gen.21.30",
+"type": "formula",
+"note": "object as witness 'לְעֵדָה' to an agreement",
+"to": [
+"Gen.21.27a"
+]
+},
+{
+"ref": "Josh.24.27",
+"type": "formula",
+"note": "'הִנֵּה הָאֶבֶן הַזֹּאת תִּהְיֶה־בָּנוּ לְעֵדָה' stone as witness",
+"to": [
+"Josh.24.27a"
+]
+},
+{
+"ref": "Gen.28.18",
+"type": "repetition",
+"note": "Jacob raises a 'מַצֵּבָה'",
+"to": [
+"Gen.28.18a"
+]
+}
+],
+"metaCandidate": "Aramaic phrase 'יְגַר שָׂהֲדוּתָא' (heap of witness): Old Aramaic inscriptions (e.g. Sefire treaties) for Aramaic language and treaty witness formulas; boundary stones (kudurru)",
+"flag": {
+"reason": "'יְגַר שָׂהֲדוּתָא' is Aramaic within the Hebrew text; the subject of 'וְהָיָה לְעֵד' (31.44, masculine) is unclear (the covenant is feminine-neutral 'berit')."
+},
+"meta": [
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "The Sefire stelae are inscribed stone monuments recording a treaty with divine witnesses, corroborating the use of an erected stone as the record and witness of a compact. Sefire is an inscribed text, whereas Genesis has an uninscribed heap and pillar.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+},
+{
+"key": "kudurru",
+"relation": "corroborates",
+"note": "Babylonian kudurrus are stones marking land grants with divine symbols and curses on those who move the boundary, corroborating stones as boundary markers under divine sanction. They record grants of land rather than bilateral agreements.",
+"basis": "direct",
+"uncertain": false,
+"name": "Babylonian kudurru boundary stones",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "pillar"
+},
+{
+"lemma": "גַּל",
+"gloss": "heap"
+}
+]
+},
+{
+"id": "Gen.31.49a",
+"ref": "Gen.31.49",
+"end": "Gen.31.53",
+"heb": "וְהַמִּצְפָּה אֲשֶׁר אָמַר יִצֶף יְהוָה בֵּינִי וּבֵינֶךָ כִּי נִסָּתֵר אִישׁ מֵרֵעֵהוּ … רְאֵה אֱלֹהִים עֵד בֵּינִי וּבֵינֶךָ … אֱלֹהֵי אַבְרָהָם וֵאלֹהֵי נָחוֹר יִשְׁפְּטוּ בֵינֵינוּ אֱלֹהֵי אֲבִיהֶם וַיִּשָּׁבַע יַעֲקֹב בְּפַחַד אָבִיו יִצְחָק",
+"gloss": "And Mizpah, for he said: May YHWH watch between me and you when we are hidden one from another … see, God is witness between me and you … the God of Abraham and the God of Nahor judge between us, the God of their father; and Jacob swore by the Fear of his father Isaac",
+"claim": "Laban names the place Mizpah, invoking YHWH to watch between them when apart; he binds Jacob not to afflict his daughters or take other wives, with God as witness; he declares the heap and pillar a boundary neither will cross for harm, invoking the God of Abraham and the God of Nahor to judge between them; Jacob swears by the Fear of Isaac.",
+"speaker": {
+"type": "human",
+"name": "Laban",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"law",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "covenant stipulations and oath",
+"criterion": "conditional oath clauses ('im ... 'im) with divine witnesses and judge; boundary stipulation"
+},
+"setting": "Mizpah, Gilead",
+"links": [
+{
+"ref": "Gen.31.42",
+"type": "repetition",
+"note": "'פַּחַד יִצְחָק'",
+"to": [
+"Gen.31.36a"
+]
+},
+{
+"ref": "Gen.16.5",
+"type": "formula",
+"note": "'יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶיךָ'",
+"to": [
+"Gen.16.4a"
+]
+}
+],
+"divergence": "Samaritan Pentateuch reportedly reads singular 'יִשְׁפֹּט'; LXX lacks 'אֱלֹהֵי אֲבִיהֶם' (unverified).",
+"metaCandidate": "Boundary treaties invoking the gods of both parties (Hittite treaties, Sefire inscriptions); Mizpah of Gilead location",
+"flag": {
+"reason": "Plural verb 'יִשְׁפְּטוּ' with two divine subjects; 'אֱלֹהֵי אֲבִיהֶם' appears appositional and its scope is unclear; 31.49 'וְהַמִּצְפָּה' lacks an explicit verb of naming."
+},
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties invoke deities of both parties as witnesses and include boundary and non-aggression clauses, corroborating the form of a compact witnessed by each party's gods; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 7-14 lists the gods of both parties as witnesses to the treaty, corroborating the invocation of each side's deities. The treaty is between rulers of states rather than kin.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "צָפָה",
+"gloss": "watch"
+},
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "גַּל",
+"gloss": "heap"
+}
+]
+},
+{
+"id": "Gen.31.54a",
+"ref": "Gen.31.54",
+"end": "Gen.32.1",
+"heb": "וַיִּזְבַּח יַעֲקֹב זֶבַח בָּהָר … וַיְנַשֵּׁק לְבָנָיו וְלִבְנוֹתָיו וַיְבָרֶךְ אֶתְהֶם וַיֵּלֶךְ וַיָּשָׁב לָבָן לִמְקֹמוֹ",
+"gloss": "And Jacob sacrificed a sacrifice on the mountain … and he kissed his sons and his daughters and blessed them, and Laban went and returned to his place",
+"claim": "The narrator states that Jacob offered a sacrifice on the mountain and ate bread with his kinsmen; in the morning Laban kissed his grandchildren and daughters, blessed them, and returned home.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "hill country of Gilead",
+"links": [
+{
+"ref": "Gen.31.28",
+"type": "fulfillment",
+"note": "'לְנַשֵּׁק לְבָנַי וְלִבְנֹתָי' now done",
+"to": [
+"Gen.31.25a"
+]
+}
+],
+"metaCandidate": "Covenant meals in ancient Near Eastern treaty practice",
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.32.2a",
+"ref": "Gen.32.2",
+"end": "Gen.32.3",
+"heb": "וַיִּפְגְּעוּ־בוֹ מַלְאֲכֵי אֱלֹהִים וַיֹּאמֶר יַעֲקֹב כַּאֲשֶׁר רָאָם מַחֲנֵה אֱלֹהִים זֶה וַיִּקְרָא שֵׁם־הַמָּקוֹם הַהוּא מַחֲנָיִם",
+"gloss": "And messengers of God met him, and Jacob said when he saw them: This is the camp of God; and he called the name of that place Mahanaim",
+"claim": "The narrator states that messengers of God met Jacob on his way, that Jacob said this is God's camp, and that he named the place Mahanaim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "etiology",
+"criterion": "wayyiqtol + direct speech + naming formula"
+},
+"setting": "Mahanaim (Transjordan)",
+"links": [
+{
+"ref": "Gen.28.12",
+"type": "callback",
+"note": "'מַלְאֲכֵי אֱלֹהִים' at Bethel",
+"to": [
+"Gen.28.10a"
+]
+},
+{
+"ref": "Gen.32.8",
+"type": "callback",
+"note": "'לִשְׁנֵי מַחֲנוֹת' wordplay on Mahanaim",
+"to": [
+"Gen.32.8a"
+]
+}
+],
+"metaCandidate": "Mahanaim location (Tell edh-Dhahab el-Gharbi proposals)",
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "פָּגַע",
+"gloss": "meet"
+}
+]
+},
+{
+"id": "Gen.32.4a",
+"ref": "Gen.32.4",
+"end": "Gen.32.7",
+"heb": "כֹּה תֹאמְרוּן לַאדֹנִי לְעֵשָׂו כֹּה אָמַר עַבְדְּךָ יַעֲקֹב עִם־לָבָן גַּרְתִּי וָאֵחַר עַד־עָתָּה … וָאֶשְׁלְחָה לְהַגִּיד לַאדֹנִי לִמְצֹא־חֵן בְּעֵינֶיךָ … וְגַם הֹלֵךְ לִקְרָאתְךָ וְאַרְבַּע־מֵאוֹת אִישׁ עִמּוֹ",
+"gloss": "Thus you shall say to my lord Esau: Thus says your servant Jacob: With Laban I have sojourned and delayed until now … and I have sent to tell my lord, to find favor in your eyes … and he is also coming to meet you, and four hundred men with him",
+"claim": "Jacob sends messengers to Esau in Seir, Edom, instructing them to say that his servant Jacob has sojourned with Laban until now, has oxen, donkeys, flocks and servants, and has sent to find favor in his lord's eyes; the messengers return saying Esau is coming to meet him with four hundred men.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Esau (through messengers)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "messenger speech",
+"criterion": "messenger formula (koh tomerun ... koh amar)"
+},
+"setting": "Transjordan; Seir, field of Edom",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִמְצֹא־חֵן בְּעֵינֶיךָ",
+"gloss": "to find favor in your eyes",
+"class": "purpose",
+"who": "Jacob"
+}
+],
+"links": [
+{
+"ref": "Gen.27.29",
+"type": "callback",
+"note": "Jacob calls Esau 'אֲדֹנִי' and himself 'עַבְדְּךָ', inverting 'הֱוֵה גְבִיר לְאַחֶיךָ'",
+"to": [
+"Gen.27.26a"
+]
+},
+{
+"ref": "Gen.33.8",
+"type": "repetition",
+"note": "'לִמְצֹא־חֵן בְּעֵינֵי אֲדֹנִי'",
+"to": [
+"Gen.33.8a"
+]
+}
+],
+"metaCandidate": "Messenger formula 'thus says X' in ancient Near Eastern letters (Mari, Amarna); Seir/Edom geography",
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters routinely use the formula 'say to my lord: thus says your servant' (ana beliya qibima umma ... waradkama), corroborating the messenger formula and deferential self-designation of Jacob's message; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "חֵן",
+"gloss": "favour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.32.4a -> Gen.27.29: אֲדֹנִי",
+"link_words_not_in_target: Gen.32.4a -> Gen.27.29: עַבְדְּךָ"
+]
+},
+{
+"id": "Gen.32.8a",
+"ref": "Gen.32.8",
+"end": "Gen.32.9",
+"heb": "וַיִּירָא יַעֲקֹב מְאֹד וַיֵּצֶר לוֹ וַיַּחַץ אֶת־הָעָם … לִשְׁנֵי מַחֲנוֹת … אִם־יָבוֹא עֵשָׂו אֶל־הַמַּחֲנֶה הָאַחַת וְהִכָּהוּ וְהָיָה הַמַּחֲנֶה הַנִּשְׁאָר לִפְלֵיטָה",
+"gloss": "And Jacob was very afraid and distressed, and he divided the people … into two camps … If Esau comes to one camp and strikes it, the remaining camp will be for escape",
+"claim": "The narrator states that Jacob was greatly afraid and divided his people and animals into two camps, reasoning that if Esau attacked one, the other could escape.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "himself",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with interior reasoning",
+"criterion": "wayyiqtol + conditional speech ('im ... wehayah)"
+},
+"setting": "Transjordan",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְהָיָה הַמַּחֲנֶה הַנִּשְׁאָר לִפְלֵיטָה",
+"gloss": "and the remaining camp will be for escape",
+"class": "purpose",
+"who": "Jacob"
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "צָרַר",
+"gloss": "be distressed"
+},
+{
+"lemma": "חָצָה",
+"gloss": "divide"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Gen.32.10a",
+"ref": "Gen.32.10",
+"end": "Gen.32.13",
+"heb": "אֱלֹהֵי אָבִי אַבְרָהָם וֵאלֹהֵי אָבִי יִצְחָק יְהוָה הָאֹמֵר אֵלַי שׁוּב לְאַרְצְךָ … קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת … הַצִּילֵנִי נָא מִיַּד אָחִי … וְאַתָּה אָמַרְתָּ הֵיטֵב אֵיטִיב עִמָּךְ וְשַׂמְתִּי אֶת־זַרְעֲךָ כְּחוֹל הַיָּם",
+"gloss": "God of my father Abraham and God of my father Isaac, YHWH who said to me: Return to your land … I am too small for all the steadfast loves and all the faithfulness … Deliver me, please, from the hand of my brother … and you said: I will surely do you good and make your seed like the sand of the sea",
+"claim": "Jacob prays to YHWH, the God of Abraham and Isaac, who told him to return home with the promise of good; he confesses he is unworthy of all the hesed and faithfulness shown him, having crossed the Jordan with only a staff and now become two camps; he asks deliverance from Esau, fearing he will kill mothers with children, and cites YHWH's promise to do him good and make his seed like the sand of the sea.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prayer",
+"criterion": "vocative address to God, confession, petition (hatsileni na) and appeal to divine promise"
+},
+"setting": "Transjordan, by the Jordan",
+"priority": {
+"heb": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת",
+"note": "Jacob ranks himself as too small for (less than) all the divine kindnesses and faithfulness (comparative min).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.31.3",
+"type": "quotation",
+"note": "'שׁוּב ... לְאַרְצְךָ וּלְמוֹלַדְתְּךָ' quoted",
+"to": [
+"Gen.31.1a"
+]
+},
+{
+"ref": "Gen.22.17",
+"type": "repetition",
+"note": "'כַּחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם'",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.16.10",
+"type": "formula",
+"note": "'וְלֹא יִסָּפֵר מֵרֹב'",
+"to": [
+"Gen.16.10a"
+]
+},
+{
+"ref": "Gen.28.15",
+"type": "back_reference",
+"note": "God's promise to Jacob at Bethel",
+"to": [
+"Gen.28.15a"
+]
+}
+],
+"flag": {
+"reason": "Jacob's quotation 'הֵיטֵב אֵיטִיב עִמָּךְ' and 'כְּחוֹל הַיָּם' to him personally do not match any earlier recorded words to Jacob verbatim (28.14 has 'כַּעֲפַר הָאָרֶץ'); 'אֵם עַל־בָּנִים' idiom."
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "faithfulness"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+},
+{
+"lemma": "קָטֹן",
+"gloss": "be unworthy"
+}
+]
+},
+{
+"id": "Gen.32.14a",
+"ref": "Gen.32.14",
+"end": "Gen.32.22",
+"heb": "מִנְחָה לְעֵשָׂו אָחִיו עִזִּים מָאתַיִם וּתְיָשִׁים עֶשְׂרִים … כִּי־אָמַר אֲכַפְּרָה פָנָיו בַּמִּנְחָה הַהֹלֶכֶת לְפָנָי וְאַחֲרֵי־כֵן אֶרְאֶה פָנָיו אוּלַי יִשָּׂא פָנָי",
+"gloss": "A gift for Esau his brother: two hundred she-goats and twenty he-goats … for he said: I will cover his face with the gift going before me, and afterward I will see his face; perhaps he will lift up my face",
+"claim": "The narrator lists Jacob's gift for Esau (200 she-goats, 20 he-goats, 200 ewes, 20 rams, 30 milch camels with colts, 40 cows, 10 bulls, 20 she-donkeys, 10 donkeys) sent in separate droves with a fixed message to Esau that his servant Jacob is behind, because Jacob intended to appease Esau with the gift before seeing his face.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with list and instructions",
+"criterion": "inventory list (numbered livestock) within wayyiqtol chain and repeated direct-speech instructions"
+},
+"setting": "Transjordan, night camp",
+"purposes": [
+{
+"marker": "other",
+"heb": "אֲכַפְּרָה פָנָיו בַּמִּנְחָה … אוּלַי יִשָּׂא פָנָי",
+"gloss": "I will cover (appease) his face with the gift … perhaps he will lift up my face",
+"class": "purpose",
+"who": "Jacob"
+}
+],
+"links": [
+{
+"ref": "Gen.33.10",
+"type": "repetition",
+"note": "'וְלָקַחְתָּ מִנְחָתִי ... רָאִיתִי פָנֶיךָ' with the panim wordplay",
+"to": [
+"Gen.33.8a"
+]
+},
+{
+"ref": "Gen.32.31",
+"type": "callback",
+"note": "'פָּנִים' wordplay (Peniel)",
+"to": [
+"Gen.32.31a"
+]
+}
+],
+"metaCandidate": "Livestock gift lists and herd compositions in ancient Near Eastern tribute records",
+"flag": {
+"reason": "Repeated 'פָּנָיו / פָנָי / לְפָנָי' wordplay; 'אֲכַפְּרָה פָנָיו' (cover/appease his face) is an idiom with kipper."
+},
+"keyTerms": [
+{
+"lemma": "מִנְחָה",
+"gloss": "gift"
+},
+{
+"lemma": "כִּפֶּר",
+"gloss": "appease"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+}
+]
+},
+{
+"id": "Gen.32.23a",
+"ref": "Gen.32.23",
+"end": "Gen.32.25",
+"heb": "וַיַּעֲבֹר אֵת מַעֲבַר יַבֹּק … וַיִּוָּתֵר יַעֲקֹב לְבַדּוֹ וַיֵּאָבֵק אִישׁ עִמּוֹ עַד עֲלוֹת הַשָּׁחַר",
+"gloss": "And he crossed the ford of the Jabbok … and Jacob was left alone, and a man wrestled with him until the rising of the dawn",
+"claim": "The narrator states that Jacob rose at night, took his two wives, two maids and eleven children across the ford of the Jabbok with all his possessions, and that, left alone, a man wrestled with him until dawn.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "ford of the Jabbok, by night",
+"links": [
+{
+"ref": "Gen.32.29",
+"type": "callback",
+"note": "'וַיֵּאָבֵק' and 'יַבֹּק' sound-play with 'יַעֲקֹב'",
+"to": [
+"Gen.32.26a"
+]
+}
+],
+"metaCandidate": "Jabbok (Wadi Zarqa) geography",
+"flag": {
+"reason": "'אַחַד עָשָׂר יְלָדָיו' (eleven children) omits Dinah; 'וַיֵּאָבֵק' (root 'bq) is rare."
+},
+"keyTerms": [
+{
+"lemma": "מַעֲבָר",
+"gloss": "ford"
+},
+{
+"lemma": "אָבַק",
+"gloss": "wrestle"
+},
+{
+"lemma": "לְבַד",
+"gloss": "alone"
+},
+{
+"lemma": "שַׁחַר",
+"gloss": "dawn"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.32.23a -> Gen.32.29: וַיֵּאָבֵק",
+"link_words_not_in_target: Gen.32.23a -> Gen.32.29: יַבֹּק"
+]
+},
+{
+"id": "Gen.32.26a",
+"ref": "Gen.32.26",
+"end": "Gen.32.30",
+"heb": "לֹא אֲשַׁלֵּחֲךָ כִּי אִם־בֵּרַכְתָּנִי … לֹא יַעֲקֹב יֵאָמֵר עוֹד שִׁמְךָ כִּי אִם־יִשְׂרָאֵל כִּי־שָׂרִיתָ עִם־אֱלֹהִים וְעִם־אֲנָשִׁים וַתּוּכָל … לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי וַיְבָרֶךְ אֹתוֹ שָׁם",
+"gloss": "I will not let you go unless you have blessed me … Not Jacob shall your name be said any more, but Israel, for you have striven with God and with men and have prevailed … Why is it that you ask my name? And he blessed him there",
+"claim": "The narrator states that the man, unable to prevail, struck Jacob's hip socket, which was dislocated; the man asks to be released at dawn, Jacob refuses without a blessing; the man asks his name and declares that he will no longer be called Jacob but Israel, because he has striven with God and with men and prevailed; asked his own name, he declines and blesses Jacob.",
+"speaker": {
+"type": "other_being",
+"name": "the man (ish)",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with naming oracle",
+"criterion": "wayyiqtol chain with dialogue and renaming formula (lo ... ye'amer 'od shimkha ki 'im) with causal ki-clause"
+},
+"setting": "ford of the Jabbok, at dawn",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שָׂרִיתָ עִם־אֱלֹהִים וְעִם־אֲנָשִׁים וַתּוּכָל",
+"gloss": "for you have striven with God and with men and have prevailed",
+"class": "causal",
+"who": "the man (giving the reason for the new name)"
+}
+],
+"links": [
+{
+"ref": "Gen.35.10",
+"type": "repetition",
+"note": "'לֹא־יִקָּרֵא שִׁמְךָ עוֹד יַעֲקֹב כִּי אִם־יִשְׂרָאֵל'",
+"to": [
+"Gen.35.9a"
+]
+},
+{
+"ref": "Gen.17.5",
+"type": "formula",
+"note": "renaming formula 'וְלֹא־יִקָּרֵא עוֹד ... שִׁמְךָ'",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Judg.13.18",
+"type": "repetition",
+"note": "'לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי'",
+"to": [
+"Judg.13.15a"
+]
+},
+{
+"ref": "Hos.12.4",
+"type": "callback",
+"note": "'וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים'",
+"to": [
+"Hos.12.3a"
+]
+}
+],
+"flag": {
+"reason": "The identity of 'אִישׁ' is not stated by the narrator; Jacob in 32.31 says he saw God. Subjects of 'וַיַּרְא' / 'וַיִּגַּע' in 32.26 are ambiguous. 'שָׂרִיתָ' (root srh) is rare."
+},
+"keyTerms": [
+{
+"lemma": "יָרֵךְ",
+"gloss": "hip"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "יִשְׂרָאֵל",
+"gloss": "Israel"
+},
+{
+"lemma": "שָׂרָה",
+"gloss": "strive"
+}
+]
+},
+{
+"id": "Gen.32.31a",
+"ref": "Gen.32.31",
+"end": "Gen.32.32",
+"heb": "וַיִּקְרָא יַעֲקֹב שֵׁם הַמָּקוֹם פְּנִיאֵל כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי … וְהוּא צֹלֵעַ עַל־יְרֵכוֹ",
+"gloss": "And Jacob called the name of the place Peniel: For I have seen God face to face and my life has been delivered … and he was limping on his thigh",
+"claim": "Jacob names the place Peniel, stating that he has seen God face to face and his life was spared; the narrator states that the sun rose on him as he passed Penuel, limping on his thigh.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "unspecified",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "etiology",
+"criterion": "naming formula with explanatory ki-clause in direct speech"
+},
+"setting": "Peniel/Penuel, Transjordan",
+"links": [
+{
+"ref": "Exod.33.20",
+"type": "callback",
+"note": "'כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי' (seeing God's face and living)",
+"to": [
+"Exod.33.20a"
+]
+},
+{
+"ref": "Exod.33.11",
+"type": "formula",
+"note": "'פָּנִים אֶל־פָּנִים'",
+"to": [
+"Exod.33.11a"
+]
+},
+{
+"ref": "Judg.6.22",
+"type": "formula",
+"note": "'רָאִיתִי מַלְאַךְ יְהוָה פָּנִים אֶל־פָּנִים'",
+"to": [
+"Judg.6.20a"
+]
+}
+],
+"metaCandidate": "Penuel site (Tell edh-Dhahab esh-Sherqiyeh proposals)",
+"flag": {
+"reason": "Name spelled 'פְּנִיאֵל' in 32.31 and 'פְּנוּאֵל' in 32.32."
+},
+"keyTerms": [
+{
+"lemma": "פְּנִיאֵל",
+"gloss": "Peniel"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "נָצַל",
+"gloss": "be delivered"
+},
+{
+"lemma": "צָלַע",
+"gloss": "limp"
+}
+]
+},
+{
+"id": "Gen.32.33a",
+"ref": "Gen.32.33",
+"end": "Gen.32.33",
+"heb": "עַל־כֵּן לֹא־יֹאכְלוּ בְנֵי־יִשְׂרָאֵל אֶת־גִּיד הַנָּשֶׁה אֲשֶׁר עַל־כַּף הַיָּרֵךְ עַד הַיּוֹם הַזֶּה כִּי נָגַע בְּכַף־יֶרֶךְ יַעֲקֹב בְּגִיד הַנָּשֶׁה",
+"gloss": "Therefore the sons of Israel do not eat the sinew of the nasheh which is on the hip socket to this day, because he touched the hip socket of Jacob at the sinew of the nasheh",
+"claim": "The narrator states that to this day the sons of Israel do not eat the sinew of the nasheh on the hip socket, because the man touched Jacob's hip socket at that sinew.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "etiology of a food custom",
+"criterion": "'al ken + yiqtol of customary practice + 'ad hayyom hazzeh + causal ki-clause"
+},
+"setting": "narrator's present ('to this day')",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי נָגַע בְּכַף־יֶרֶךְ יַעֲקֹב בְּגִיד הַנָּשֶׁה",
+"gloss": "because he touched Jacob's hip socket at the sinew of the nasheh",
+"class": "causal",
+"who": "the sons of Israel (custom grounded in the event)"
+}
+],
+"links": [
+{
+"ref": "Gen.32.26",
+"type": "back_reference",
+"note": "'וַיִּגַּע בְּכַף־יְרֵכוֹ' repeated",
+"to": [
+"Gen.32.26a"
+]
+}
+],
+"metaCandidate": "Zooarchaeological evidence for butchery practices (sciatic nerve removal) in Iron Age Israel",
+"flag": {
+"reason": "'גִּיד הַנָּשֶׁה' (sinew of the nasheh) is a unique term; the custom is stated as practice, not as a commanded law; subject of 'נָגַע' is unexpressed."
+},
+"keyTerms": [
+{
+"lemma": "גִּיד",
+"gloss": "sinew"
+},
+{
+"lemma": "נָשֶׁה",
+"gloss": "thigh-sinew"
+},
+{
+"lemma": "יָרֵךְ",
+"gloss": "hip"
+}
+]
+},
+{
+"id": "Gen.33.1a",
+"ref": "Gen.33.1",
+"end": "Gen.33.7",
+"heb": "וַיָּשֶׂם אֶת־הַשְּׁפָחוֹת וְאֶת־יַלְדֵיהֶן רִאשֹׁנָה … וְאֶת־רָחֵל וְאֶת־יוֹסֵף אַחֲרֹנִים … וַיִּשְׁתַּחוּ אַרְצָה שֶׁבַע פְּעָמִים … וַיָּרָץ עֵשָׂו לִקְרָאתוֹ וַיְחַבְּקֵהוּ … וַׄיִּׄשָּׁׄקֵׄהׄוּׄ וַיִּבְכּוּ … הַיְלָדִים אֲשֶׁר־חָנַן אֱלֹהִים אֶת־עַבְדֶּךָ",
+"gloss": "And he set the maids and their children first … and Rachel and Joseph last … and he bowed to the ground seven times … and Esau ran to meet him and embraced him … and kissed him, and they wept … The children whom God has graciously given your servant",
+"claim": "The narrator states that Jacob, seeing Esau with four hundred men, arranged the maids and their children first, Leah and hers after, Rachel and Joseph last, went ahead and bowed seven times; Esau ran, embraced and kissed him and they wept; asked about the women and children, Jacob says they are the children God has graciously given his servant, and each group approaches and bows.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain with ordered arrangement and brief dialogue"
+},
+"setting": "Transjordan, meeting with Esau",
+"priority": {
+"heb": "אֶת־הַשְּׁפָחוֹת וְאֶת־יַלְדֵיהֶן רִאשֹׁנָה וְאֶת־לֵאָה וִילָדֶיהָ אַחֲרֹנִים וְאֶת־רָחֵל וְאֶת־יוֹסֵף אַחֲרֹנִים",
+"note": "Jacob's arrangement places the maids first and Rachel and Joseph last (rishonah / aharonim).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.27.29",
+"type": "callback",
+"note": "bowing 'וְיִשְׁתַּחֲוּוּ לְךָ בְּנֵי אִמֶּךָ' inverted: Jacob bows to Esau",
+"to": [
+"Gen.27.26a"
+]
+},
+{
+"ref": "Gen.29.13",
+"type": "formula",
+"note": "'וַיָּרָץ לִקְרָאתוֹ וַיְחַבֶּק־לוֹ וַיְנַשֶּׁק־לוֹ'",
+"to": [
+"Gen.29.9a"
+]
+}
+],
+"metaCandidate": "Seven-fold prostration formula in Amarna letters ('seven times and seven times I fall')",
+"flag": {
+"reason": "Masoretic puncta extraordinaria (dots) over 'וַיִּשָּׁקֵהוּ' in 33.4 mark the word as doubtful in the tradition; the singular 'אַחֲרֹנִים' repeated for both Leah and Rachel."
+},
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "Amarna letters from Canaanite rulers use the formula 'at the feet of my lord seven times and seven times I fall' (e.g. EA 147, 254, 280), corroborating sevenfold prostration as a formal gesture of submission. Its use between brothers is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁפְחָה",
+"gloss": "maidservant"
+},
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+}
+]
+},
+{
+"id": "Gen.33.8a",
+"ref": "Gen.33.8",
+"end": "Gen.33.11",
+"heb": "לִמְצֹא־חֵן בְּעֵינֵי אֲדֹנִי … יֶשׁ־לִי רָב אָחִי … כִּי עַל־כֵּן רָאִיתִי פָנֶיךָ כִּרְאֹת פְּנֵי אֱלֹהִים וַתִּרְצֵנִי קַח־נָא אֶת־בִּרְכָתִי … כִּי־חַנַּנִי אֱלֹהִים וְכִי יֶשׁ־לִי־כֹל",
+"gloss": "To find favor in the eyes of my lord … I have much, my brother … for therefore I have seen your face as one sees the face of God, and you received me favorably; take, please, my blessing … for God has been gracious to me and I have everything",
+"claim": "Esau asks the meaning of the camp he met; Jacob says it is to find favor in his lord's eyes; Esau says he has plenty; Jacob insists, saying that seeing Esau's face is like seeing the face of God since he was received favorably, and urges him to take his 'blessing' because God has been gracious and he has everything; Esau takes it.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Esau",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech exchange with polite formulas ('im na matsati hen)"
+},
+"setting": "Transjordan, meeting with Esau",
+"links": [
+{
+"ref": "Gen.32.31",
+"type": "callback",
+"note": "'פָּנִים' and seeing God's face (Peniel)",
+"to": [
+"Gen.32.31a"
+]
+},
+{
+"ref": "Gen.27.36",
+"type": "callback",
+"note": "'קַח־נָא אֶת־בִּרְכָתִי' answers 'לָקַח בִּרְכָתִי'",
+"to": [
+"Gen.27.34a"
+]
+},
+{
+"ref": "Gen.32.6",
+"type": "repetition",
+"note": "'לִמְצֹא־חֵן בְּעֵינֵי'",
+"to": [
+"Gen.32.4a"
+]
+}
+],
+"flag": {
+"reason": "Esau 'יֶשׁ־לִי רָב' vs Jacob 'יֶשׁ־לִי־כֹל': possible contrast intended; 'כִּי עַל־כֵּן' syntax."
+},
+"keyTerms": [
+{
+"lemma": "חֵן",
+"gloss": "favour"
+},
+{
+"lemma": "רָצָה",
+"gloss": "accept"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "gift, blessing"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+}
+]
+},
+{
+"id": "Gen.33.12a",
+"ref": "Gen.33.12",
+"end": "Gen.33.17",
+"heb": "וַאֲנִי אֶתְנָהֲלָה לְאִטִּי … עַד אֲשֶׁר־אָבֹא אֶל־אֲדֹנִי שֵׂעִירָה … וַיָּשָׁב בַּיּוֹם הַהוּא עֵשָׂו לְדַרְכּוֹ שֵׂעִירָה וְיַעֲקֹב נָסַע סֻכֹּתָה … עַל־כֵּן קָרָא שֵׁם־הַמָּקוֹם סֻכּוֹת",
+"gloss": "And I will lead on slowly … until I come to my lord at Seir … and Esau returned that day on his way to Seir, and Jacob journeyed to Succoth … therefore he called the name of the place Succoth",
+"claim": "Esau proposes to travel with Jacob; Jacob declines, citing tender children and nursing flocks, saying he will follow slowly until he comes to Esau in Seir, and refuses an escort; the narrator states Esau returned to Seir while Jacob went to Succoth, built a house and booths for his livestock, hence the name Succoth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with etiology",
+"criterion": "dialogue + wayyiqtol + 'al ken naming formula"
+},
+"setting": "Transjordan; Seir; Succoth",
+"metaCandidate": "Succoth location (Tell Deir 'Alla proposals) and Deir 'Alla texts",
+"flag": {
+"reason": "Jacob states he will come to Seir, but the narrator reports he went to Succoth; the text does not report him going to Seir."
+},
+"meta": [
+{
+"key": "deir_alla_inscription",
+"relation": "silent",
+"note": "Tell Deir 'Alla has been identified by some (Franken) with Succoth, but others prefer nearby sites; the plaster inscription itself concerns Balaam son of Beor and does not mention Succoth or Jacob. It is relevant only as context for the location.",
+"basis": "inference",
+"uncertain": true,
+"name": "Deir 'Alla plaster inscription (Balaam text)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָהַל",
+"gloss": "lead"
+},
+{
+"lemma": "יֶלֶד",
+"gloss": "child"
+},
+{
+"lemma": "עָלָה",
+"gloss": "nursing (flock)"
+}
+]
+},
+{
+"id": "Gen.33.18a",
+"ref": "Gen.33.18",
+"end": "Gen.33.20",
+"heb": "וַיָּבֹא יַעֲקֹב שָׁלֵם עִיר שְׁכֶם … וַיִּקֶן אֶת־חֶלְקַת הַשָּׂדֶה … בְּמֵאָה קְשִׂיטָה וַיַּצֶּב־שָׁם מִזְבֵּחַ וַיִּקְרָא־לוֹ אֵל אֱלֹהֵי יִשְׂרָאֵל",
+"gloss": "And Jacob came safely (or: to Shalem) the city of Shechem … and he bought the plot of the field … for a hundred qesitah, and he set up there an altar and called it El, God of Israel",
+"claim": "The narrator states that Jacob arrived (safely/at Shalem) at the city of Shechem in Canaan on coming from Paddan-aram, camped before the city, bought the field plot where he pitched his tent from the sons of Hamor, father of Shechem, for a hundred qesitah, and set up an altar he called El-Elohe-Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with purchase notice and naming of altar"
+},
+"setting": "Shechem, Canaan",
+"links": [
+{
+"ref": "Josh.24.32",
+"type": "back_reference",
+"note": "'בְּחֶלְקַת הַשָּׂדֶה אֲשֶׁר קָנָה יַעֲקֹב מֵאֵת בְּנֵי־חֲמוֹר אֲבִי־שְׁכֶם בְּמֵאָה קְשִׂיטָה'",
+"to": [
+"Josh.24.32a"
+]
+},
+{
+"ref": "Gen.12.6",
+"type": "callback",
+"note": "Abram at 'מְקוֹם שְׁכֶם' building an altar",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Gen.23.16",
+"type": "formula",
+"note": "patriarchal land purchase with price",
+"to": [
+"Gen.23.10a"
+]
+}
+],
+"divergence": "LXX and some readings take 'שָׁלֵם' as a place name Salem (unverified).",
+"metaCandidate": "Shechem (Tell Balata) archaeology; 'qesitah' as a unit of value; land purchase contracts",
+"flag": {
+"reason": "'שָׁלֵם' may be adjectival (safe/whole) or a toponym; 'קְשִׂיטָה' is a rare monetary unit of unknown value; 'וַיַּצֶּב ... מִזְבֵּחַ' uses a verb normally used of pillars."
+},
+"meta": [
+{
+"key": "tell_balata_shechem",
+"relation": "corroborates",
+"note": "Tell Balata shows Shechem as a fortified city in the Middle and Late Bronze Ages, corroborating the existence of the city before which Jacob camped. The purchase and the altar are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tell Balata (Shechem)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁלֵם",
+"gloss": "safe"
+},
+{
+"lemma": "חֶלְקָה",
+"gloss": "plot"
+},
+{
+"lemma": "קְשִׂיטָה",
+"gloss": "qesitah (coin)"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Gen.34.1a",
+"ref": "Gen.34.1",
+"end": "Gen.34.5",
+"heb": "וַתֵּצֵא דִינָה בַּת־לֵאָה … וַיַּרְא אֹתָהּ שְׁכֶם בֶּן־חֲמוֹר הַחִוִּי נְשִׂיא הָאָרֶץ וַיִּקַּח אֹתָהּ וַיִּשְׁכַּב אֹתָהּ וַיְעַנֶּהָ … וְיַעֲקֹב שָׁמַע כִּי טִמֵּא אֶת־דִּינָה בִתּוֹ",
+"gloss": "And Dinah daughter of Leah went out … and Shechem son of Hamor the Hivite, prince of the land, saw her and took her and lay with her and humbled her … and Jacob heard that he had defiled Dinah his daughter",
+"claim": "The narrator states that Dinah, Leah's daughter, went out to see the daughters of the land; Shechem son of Hamor the Hivite, prince of the land, took her, lay with her and humbled her; his soul clung to her, he loved her and spoke to her heart, and asked his father to get her for him as wife; Jacob heard that Shechem had defiled his daughter and kept silent until his sons came from the field.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "2Sam.13.14",
+"type": "formula",
+"note": "'וַיְעַנֶּהָ וַיִּשְׁכַּב אֹתָהּ' (Amnon and Tamar)",
+"to": [
+"2Sam.13.14a"
+]
+},
+{
+"ref": "Deut.22.29",
+"type": "formula",
+"note": "'תַּחַת אֲשֶׁר עִנָּהּ' with marriage obligation",
+"to": [
+"Deut.22.28a"
+]
+}
+],
+"metaCandidate": "Laws on rape/seduction of an unbetrothed woman: Middle Assyrian Laws A 55-56; Hittite Laws 197; Exod.22.15-16 comparison; Hivites as a population group",
+"flag": {
+"reason": "Narrator's evaluative verbs 'וַיְעַנֶּהָ' (humbled/violated) and 'טִמֵּא' (defiled); 'אֹתָהּ' with shakhav (direct object marker vs 'with her') noted by tradition."
+},
+"meta": [
+{
+"key": "hittite_laws",
+"relation": "silent",
+"note": "Hittite Laws §197 distinguishes rape in the mountains (the man dies) from intercourse in a house (the woman is presumed complicit), showing that such cases were legally actionable. It does not address a subsequent marriage proposal and neither attests nor conflicts with the narrative.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §55-56 deal with violation of an unbetrothed virgin, allowing the father to give her in marriage to the offender with a triple bride-price, corroborating marriage as a remedy following sexual violation. The family's violent response in Genesis 34 has no legal counterpart.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁכַב",
+"gloss": "lie with"
+},
+{
+"lemma": "עָנָה",
+"gloss": "humiliate"
+},
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Gen.34.6a",
+"ref": "Gen.34.6",
+"end": "Gen.34.7",
+"heb": "וַיִּתְעַצְּבוּ הָאֲנָשִׁים וַיִּחַר לָהֶם מְאֹד כִּי־נְבָלָה עָשָׂה בְיִשְׂרָאֵל לִשְׁכַּב אֶת־בַּת־יַעֲקֹב וְכֵן לֹא יֵעָשֶׂה",
+"gloss": "And the men were grieved and very angry, for he had done a disgraceful thing in Israel by lying with Jacob's daughter, and such is not done",
+"claim": "The narrator states that Hamor went out to speak with Jacob, that Jacob's sons came in from the field, were grieved and very angry, because Shechem had done a disgraceful act (nevalah) in Israel by lying with Jacob's daughter, a thing that is not done.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with evaluative clause",
+"criterion": "wayyiqtol + causal ki-clause containing evaluative formula (nevalah ... beyisra'el; wekhen lo ye'aseh)"
+},
+"setting": "Shechem, Jacob's camp",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־נְבָלָה עָשָׂה בְיִשְׂרָאֵל",
+"gloss": "because he had done a disgraceful thing in Israel",
+"class": "causal",
+"who": "the sons of Jacob (cause of their anger)"
+}
+],
+"links": [
+{
+"ref": "Deut.22.21",
+"type": "formula",
+"note": "'כִּי־עָשְׂתָה נְבָלָה בְּיִשְׂרָאֵל'",
+"to": [
+"Deut.22.20a"
+]
+},
+{
+"ref": "2Sam.13.12",
+"type": "formula",
+"note": "'כִּי לֹא־יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל אַל־תַּעֲשֵׂה אֶת־הַנְּבָלָה הַזֹּאת'",
+"to": [
+"2Sam.13.11a"
+]
+},
+{
+"ref": "Gen.29.26",
+"type": "formula",
+"note": "'לֹא־יֵעָשֶׂה כֵן'",
+"to": [
+"Gen.29.26a"
+]
+},
+{
+"ref": "Gen.20.9",
+"type": "formula",
+"note": "'מַעֲשִׂים אֲשֶׁר לֹא־יֵעָשׂוּ'",
+"to": [
+"Gen.20.8a"
+]
+}
+],
+"flag": {
+"reason": "It is uncertain whether the ki-clause is the narrator's evaluation or the sons' perspective; 'בְיִשְׂרָאֵל' uses Israel as a people-name within the patriarchal story."
+},
+"keyTerms": [
+{
+"lemma": "נְבָלָה",
+"gloss": "outrage"
+},
+{
+"lemma": "עָצַב",
+"gloss": "be grieved"
+},
+{
+"lemma": "חָרָה",
+"gloss": "be angry"
+},
+{
+"lemma": "שָׁכַב",
+"gloss": "lie with"
+}
+]
+},
+{
+"id": "Gen.34.8a",
+"ref": "Gen.34.8",
+"end": "Gen.34.12",
+"heb": "שְׁכֶם בְּנִי חָשְׁקָה נַפְשׁוֹ בְּבִתְּכֶם … וְהִתְחַתְּנוּ אֹתָנוּ … וְאִתָּנוּ תֵּשֵׁבוּ וְהָאָרֶץ תִּהְיֶה לִפְנֵיכֶם … הַרְבּוּ עָלַי מְאֹד מֹהַר וּמַתָּן וְאֶתְּנָה",
+"gloss": "Shechem my son, his soul longs for your daughter … and intermarry with us … and you shall dwell with us and the land shall be before you … multiply upon me greatly bride-price and gift and I will give",
+"claim": "Hamor tells Jacob's family that his son longs for Dinah, asks that she be given as wife, and proposes intermarriage, residence, trade and holdings in the land; Shechem offers to give whatever bride-price and gift they name.",
+"speaker": {
+"type": "human",
+"name": "Hamor and Shechem",
+"mediator": null
+},
+"addressee": "Jacob and his sons",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue (marriage proposal)",
+"criterion": "direct speech proposals with imperatives"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "Exod.22.16",
+"type": "formula",
+"note": "'כֶּסֶף יִשְׁקֹל כְּמֹהַר הַבְּתוּלֹת'",
+"to": [
+"Exod.22.15a"
+]
+}
+],
+"metaCandidate": "Bride-price (mohar) and marriage gift: Laws of Hammurabi 159-161; Middle Assyrian Laws A 30-31, 55; Exod.22.15-16",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §159-161 refer to the bride-price (terhatum) and betrothal gift (biblum), corroborating the institution of bride-price and gifts. Shechem's open offer of 'whatever you name' is not a legal provision.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §30-31 regulate betrothal gifts and A §55 sets a triple bride-price for a violator, corroborating the use of bride-price and enhanced payment in such cases.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָשַׁק",
+"gloss": "long for"
+},
+{
+"lemma": "חָתַן",
+"gloss": "intermarry"
+},
+{
+"lemma": "סָחַר",
+"gloss": "trade"
+},
+{
+"lemma": "מֹהַר",
+"gloss": "bride-price"
+}
+]
+},
+{
+"id": "Gen.34.13a",
+"ref": "Gen.34.13",
+"end": "Gen.34.17",
+"heb": "וַיַּעֲנוּ בְנֵי־יַעֲקֹב אֶת־שְׁכֶם וְאֶת־חֲמוֹר אָבִיו בְּמִרְמָה … לֹא נוּכַל לַעֲשׂוֹת הַדָּבָר הַזֶּה לָתֵת אֶת־אֲחֹתֵנוּ לְאִישׁ אֲשֶׁר־לוֹ עָרְלָה כִּי־חֶרְפָּה הִוא לָנוּ … אִם תִּהְיוּ כָמֹנוּ לְהִמֹּל לָכֶם כָּל־זָכָר",
+"gloss": "And the sons of Jacob answered Shechem and Hamor his father with deceit … We cannot do this thing, to give our sister to a man who has a foreskin, for that is a reproach to us … if you will become like us, that every male of you be circumcised",
+"claim": "The narrator states that Jacob's sons answered with deceit because Shechem had defiled their sister; they say they cannot give their sister to an uncircumcised man, as that is a reproach to them, but if every male is circumcised they will intermarry and become one people, otherwise they will take their daughter and go.",
+"speaker": {
+"type": "human",
+"name": "the sons of Jacob",
+"mediator": null
+},
+"addressee": "Shechem and Hamor",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "the sons of Jacob",
+"ref": "Gen.34.13",
+"note": "The narrator states that they answered 'בְּמִרְמָה' (with deceit)."
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue (conditional offer)",
+"criterion": "narrator's evaluative introduction (bemirmah) + conditional speech ('im ... we'im lo)"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "Gen.27.35",
+"type": "callback",
+"note": "'בְּמִרְמָה' (Jacob's deceit of Isaac)",
+"to": [
+"Gen.27.34a"
+]
+},
+{
+"ref": "Gen.17.10",
+"type": "formula",
+"note": "'הִמּוֹל לָכֶם כָּל־זָכָר'",
+"to": [
+"Gen.17.9a"
+]
+}
+],
+"metaCandidate": "Circumcision practice among West Semitic peoples and Egyptians (Egyptian reliefs; Herodotus 2.104)",
+"meta": [
+{
+"key": "greek_historians_egypt",
+"relation": "silent",
+"note": "Herodotus 2.104 reports that the 'Syrians of Palestine' and Phoenicians had adopted circumcision, though Phoenicians trading with Greeks abandoned it; this is late and general and does not show whether Shechem's population was uncircumcised. It neither attests nor conflicts with the narrative.",
+"basis": "inference",
+"uncertain": true,
+"name": "Greek historians on Egypt (Herodotus Book 2; Diodorus Siculus Book 1)",
+"tier": 3
+}
+],
+"keyTerms": [
+{
+"lemma": "מִרְמָה",
+"gloss": "deceit"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "defile"
+},
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "disgrace"
+}
+]
+},
+{
+"id": "Gen.34.18a",
+"ref": "Gen.34.18",
+"end": "Gen.34.24",
+"heb": "וְלֹא־אֵחַר הַנַּעַר לַעֲשׂוֹת הַדָּבָר כִּי חָפֵץ בְּבַת־יַעֲקֹב וְהוּא נִכְבָּד מִכֹּל בֵּית אָבִיו … מִקְנֵהֶם וְקִנְיָנָם וְכָל־בְּהֶמְתָּם הֲלוֹא לָנוּ הֵם … וַיִּמֹּלוּ כָּל־זָכָר",
+"gloss": "And the young man did not delay to do the thing, for he delighted in Jacob's daughter, and he was more honored than all his father's house … their livestock and their property and all their animals, will they not be ours? … and every male was circumcised",
+"claim": "The narrator states that the terms pleased Hamor and Shechem, Shechem being most honored in his father's house; at the city gate they tell their townsmen that these men are peaceable, the land is wide enough, they may intermarry, and that the newcomers' livestock and property will become theirs if every male is circumcised; all who went out of the gate consented and every male was circumcised.",
+"speaker": {
+"type": "human",
+"name": "Hamor and Shechem",
+"mediator": null
+},
+"addressee": "the men of their city",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with public speech",
+"criterion": "wayyiqtol chain with speech at the city gate"
+},
+"setting": "gate of Shechem",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָשֶׁבֶת אִתָּנוּ לִהְיוֹת לְעַם אֶחָד",
+"gloss": "to dwell with us, to become one people",
+"class": "purpose",
+"who": "Hamor and Shechem (stated aim)"
+}
+],
+"priority": {
+"heb": "וְהוּא נִכְבָּד מִכֹּל בֵּית אָבִיו",
+"note": "The narrator ranks Shechem as the most honored of his father's house (comparative min).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.34.10",
+"type": "repetition",
+"note": "'וּסְחָרוּהָ' / 'וְיִסְחֲרוּ אֹתָהּ' and 'הָאָרֶץ ... לִפְנֵיכֶם'",
+"to": [
+"Gen.34.8a"
+]
+},
+{
+"ref": "Gen.34.16",
+"type": "repetition",
+"note": "'וְהָיִינוּ לְעַם אֶחָד'",
+"to": [
+"Gen.34.13a"
+]
+}
+],
+"metaCandidate": "City gate as civic assembly place (gate complexes in Middle/Late Bronze and Iron Age cities)",
+"flag": {
+"reason": "Hamor's argument to his townsmen (34.23, livestock becoming theirs) was not part of his offer to Jacob's family; the text records both without comment."
+},
+"keyTerms": [
+{
+"lemma": "חָפֵץ",
+"gloss": "desire"
+},
+{
+"lemma": "נִכְבָּד",
+"gloss": "honoured"
+},
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+},
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+}
+]
+},
+{
+"id": "Gen.34.25a",
+"ref": "Gen.34.25",
+"end": "Gen.34.29",
+"heb": "וַיִּקְחוּ שְׁנֵי־בְנֵי־יַעֲקֹב שִׁמְעוֹן וְלֵוִי אֲחֵי דִינָה אִישׁ חַרְבּוֹ וַיָּבֹאוּ עַל־הָעִיר בֶּטַח וַיַּהַרְגוּ כָּל־זָכָר … בְּנֵי יַעֲקֹב בָּאוּ עַל־הַחֲלָלִים וַיָּבֹזּוּ הָעִיר אֲשֶׁר טִמְּאוּ אֲחוֹתָם",
+"gloss": "And two of the sons of Jacob, Simeon and Levi, Dinah's brothers, took each his sword and came upon the city unawares and killed every male … the sons of Jacob came upon the slain and plundered the city because they had defiled their sister",
+"claim": "The narrator states that on the third day, while the men were in pain, Simeon and Levi killed every male of the city including Hamor and Shechem and took Dinah; Jacob's sons plundered the city, flocks, herds, donkeys, wealth, little ones and wives, because their sister had been defiled.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "city of Shechem",
+"links": [
+{
+"ref": "Gen.49.5",
+"type": "back_reference",
+"note": "'שִׁמְעוֹן וְלֵוִי אַחִים כְּלֵי חָמָס' (Jacob's later word on their violence)",
+"to": [
+"Gen.49.5a"
+]
+}
+],
+"metaCandidate": "Shechem destruction layers (Tell Balata); ancient warfare practices of plunder and captives",
+"flag": {
+"reason": "'בֶּטַח' may qualify the city (secure, unsuspecting) or the attackers (confidently); 'אֲשֶׁר טִמְּאוּ' (plural, 'they had defiled') extends responsibility to the city."
+},
+"meta": [
+{
+"key": "tell_balata_shechem",
+"relation": "silent",
+"note": "Tell Balata shows several destruction horizons (notably in the 16th century BCE and later), but none is linked by evidence to the episode described. Attempts at correlation are speculative.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tell Balata (Shechem)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+},
+{
+"lemma": "בָּזַז",
+"gloss": "plunder"
+},
+{
+"lemma": "כְּאֵב",
+"gloss": "pain"
+}
+]
+},
+{
+"id": "Gen.34.30a",
+"ref": "Gen.34.30",
+"end": "Gen.34.31",
+"heb": "עֲכַרְתֶּם אֹתִי לְהַבְאִישֵׁנִי בְּיֹשֵׁב הָאָרֶץ … וַאֲנִי מְתֵי מִסְפָּר וְנֶאֶסְפוּ עָלַי וְהִכּוּנִי וְנִשְׁמַדְתִּי אֲנִי וּבֵיתִי וַיֹּאמְרוּ הַכְזוֹנָה יַעֲשֶׂה אֶת־אֲחוֹתֵנוּ",
+"gloss": "You have troubled me, making me stink among the inhabitants of the land … and I am few in number, and they will gather against me and strike me, and I will be destroyed, I and my house; and they said: Should he treat our sister like a prostitute?",
+"claim": "Jacob tells Simeon and Levi that they have brought trouble on him and made him odious to the Canaanites and Perizzites, so that, being few, he and his house will be destroyed; they reply: should their sister be treated as a prostitute?",
+"speaker": {
+"type": "human",
+"name": "Jacob; Simeon and Levi",
+"mediator": null
+},
+"addressee": "Simeon and Levi; Jacob",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech exchange closing the episode (petucha follows)"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "Exod.5.21",
+"type": "formula",
+"note": "'הִבְאַשְׁתֶּם אֶת־רֵיחֵנוּ' (made odious)",
+"to": [
+"Exod.5.19a"
+]
+},
+{
+"ref": "Gen.49.6",
+"type": "back_reference",
+"note": "Jacob's later evaluation of Simeon and Levi's anger",
+"to": [
+"Gen.49.5a"
+]
+}
+],
+"flag": {
+"reason": "The episode ends with the sons' rhetorical question and no narrator verdict; the evaluation in 49.5-7 lies outside the chunk."
+},
+"keyTerms": [
+{
+"lemma": "עָכַר",
+"gloss": "trouble"
+},
+{
+"lemma": "בָּאַשׁ",
+"gloss": "make odious"
+},
+{
+"lemma": "זוֹנָה",
+"gloss": "prostitute"
+},
+{
+"lemma": "מְתֵי מִסְפָּר",
+"gloss": "few men"
+}
+]
+},
+{
+"id": "Gen.35.1a",
+"ref": "Gen.35.1",
+"end": "Gen.35.1",
+"heb": "קוּם עֲלֵה בֵית־אֵל וְשֶׁב־שָׁם וַעֲשֵׂה־שָׁם מִזְבֵּחַ לָאֵל הַנִּרְאֶה אֵלֶיךָ בְּבָרְחֲךָ מִפְּנֵי עֵשָׂו אָחִיךָ",
+"gloss": "Arise, go up to Bethel and dwell there, and make there an altar to the God who appeared to you when you fled from Esau your brother",
+"claim": "God commands Jacob to go up to Bethel, dwell there, and build an altar to the God who appeared to him when he fled from Esau.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine command",
+"criterion": "direct divine speech with imperatives"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "Gen.28.13",
+"type": "back_reference",
+"note": "'הַנִּרְאֶה אֵלֶיךָ' refers to the Bethel theophany",
+"to": [
+"Gen.28.13a"
+]
+},
+{
+"ref": "Gen.27.43",
+"type": "back_reference",
+"note": "'בְּרַח־לְךָ' / 'בְּבָרְחֲךָ מִפְּנֵי עֵשָׂו'",
+"to": [
+"Gen.27.41a"
+]
+}
+],
+"flag": {
+"reason": "God speaks of 'the God who appeared to you' in the third person."
+},
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+},
+{
+"lemma": "רָאָה",
+"gloss": "appear"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.35.1a -> Gen.28.13: הַנִּרְאֶה אֵלֶיךָ"
+]
+},
+{
+"id": "Gen.35.2a",
+"ref": "Gen.35.2",
+"end": "Gen.35.4",
+"heb": "הָסִרוּ אֶת־אֱלֹהֵי הַנֵּכָר אֲשֶׁר בְּתֹכְכֶם וְהִטַּהֲרוּ וְהַחֲלִיפוּ שִׂמְלֹתֵיכֶם … לָאֵל הָעֹנֶה אֹתִי בְּיוֹם צָרָתִי וַיְהִי עִמָּדִי בַּדֶּרֶךְ אֲשֶׁר הָלָכְתִּי … וַיִּטְמֹן אֹתָם יַעֲקֹב תַּחַת הָאֵלָה אֲשֶׁר עִם־שְׁכֶם",
+"gloss": "Put away the foreign gods that are among you, and purify yourselves and change your garments … to the God who answers me in the day of my distress and was with me on the way that I went … and Jacob hid them under the terebinth which is by Shechem",
+"claim": "Jacob commands his household to remove foreign gods, purify themselves and change garments, and go up to Bethel to build an altar to the God who answered him in distress and was with him on his journey; they give him the foreign gods and earrings, and he buries them under the terebinth near Shechem.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "his household and all with him",
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with ritual instruction",
+"criterion": "imperatives of ritual preparation (hasiru, hittaharu, hahalifu) followed by wayyiqtol compliance"
+},
+"setting": "Shechem",
+"links": [
+{
+"ref": "Josh.24.23",
+"type": "formula",
+"note": "'הָסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר אֲשֶׁר בְּקִרְבְּכֶם'",
+"to": [
+"Josh.24.21a"
+]
+},
+{
+"ref": "Gen.28.20",
+"type": "fulfillment",
+"note": "'אִם־יִהְיֶה אֱלֹהִים עִמָּדִי ... בַּדֶּרֶךְ הַזֶּה' answered by 'וַיְהִי עִמָּדִי בַּדֶּרֶךְ'",
+"to": [
+"Gen.28.20a"
+]
+},
+{
+"ref": "Gen.12.6",
+"type": "callback",
+"note": "the terebinth/oak at Shechem",
+"to": [
+"Gen.12.6a"
+]
+}
+],
+"metaCandidate": "Household and foreign divine images; amulets and earrings with cultic function in Levantine archaeology",
+"keyTerms": [
+{
+"lemma": "נֵכָר",
+"gloss": "foreign"
+},
+{
+"lemma": "טָהֵר",
+"gloss": "purify"
+},
+{
+"lemma": "שִׂמְלָה",
+"gloss": "garment"
+},
+{
+"lemma": "עָנָה",
+"gloss": "answer"
+}
+]
+},
+{
+"id": "Gen.35.5a",
+"ref": "Gen.35.5",
+"end": "Gen.35.7",
+"heb": "וַיְהִי חִתַּת אֱלֹהִים עַל־הֶעָרִים אֲשֶׁר סְבִיבֹתֵיהֶם וְלֹא רָדְפוּ … וַיִּקְרָא לַמָּקוֹם אֵל בֵּית־אֵל כִּי שָׁם נִגְלוּ אֵלָיו הָאֱלֹהִים בְּבָרְחוֹ מִפְּנֵי אָחִיו",
+"gloss": "And a terror of God was upon the cities around them, and they did not pursue … and he called the place El-Bethel, for there God revealed himself to him when he fled from his brother",
+"claim": "The narrator states that as they journeyed a terror of God fell on the surrounding cities so that they did not pursue Jacob's sons; Jacob came to Luz, which is Bethel, built an altar and named the place El-Bethel because God had been revealed to him there when he fled from his brother.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with etiology",
+"criterion": "wayyiqtol chain with naming formula and explanatory ki-clause"
+},
+"setting": "route from Shechem to Luz/Bethel",
+"links": [
+{
+"ref": "Gen.28.19",
+"type": "repetition",
+"note": "'לוּז ... בֵּית־אֵל'",
+"to": [
+"Gen.28.18a"
+]
+},
+{
+"ref": "Gen.35.1",
+"type": "fulfillment",
+"note": "altar built as commanded",
+"to": [
+"Gen.35.1a"
+]
+}
+],
+"flag": {
+"reason": "Plural verb 'נִגְלוּ' with 'הָאֱלֹהִים' as subject; 'חִתַּת אֱלֹהִים' may be 'terror from God' or a superlative 'great terror'."
+},
+"keyTerms": [
+{
+"lemma": "חִתָּה",
+"gloss": "terror"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Gen.35.8a",
+"ref": "Gen.35.8",
+"end": "Gen.35.8",
+"heb": "וַתָּמָת דְּבֹרָה מֵינֶקֶת רִבְקָה וַתִּקָּבֵר מִתַּחַת לְבֵית־אֵל תַּחַת הָאַלּוֹן וַיִּקְרָא שְׁמוֹ אַלּוֹן בָּכוּת",
+"gloss": "And Deborah, Rebekah's nurse, died and was buried below Bethel under the oak, and he called its name Allon-bacuth",
+"claim": "The narrator states that Deborah, Rebekah's nurse, died and was buried below Bethel under the oak, which was named Allon-bacuth (oak of weeping).",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "etiology",
+"criterion": "wayyiqtol death and burial notice with naming formula"
+},
+"setting": "below Bethel",
+"links": [
+{
+"ref": "Gen.24.59",
+"type": "back_reference",
+"note": "'מֵנִקְתָּהּ' Rebekah's nurse sent with her",
+"to": [
+"Gen.24.59a"
+]
+}
+],
+"flag": {
+"reason": "The nurse is unnamed in 24.59; her presence with Jacob is not explained."
+},
+"keyTerms": [
+{
+"lemma": "מֵינֶקֶת",
+"gloss": "nurse"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "אַלּוֹן",
+"gloss": "oak"
+},
+{
+"lemma": "בָּכוּת",
+"gloss": "weeping"
+}
+]
+},
+{
+"id": "Gen.35.9a",
+"ref": "Gen.35.9",
+"end": "Gen.35.10",
+"heb": "וַיֵּרָא אֱלֹהִים אֶל־יַעֲקֹב עוֹד … וַיְבָרֶךְ אֹתוֹ … שִׁמְךָ יַעֲקֹב לֹא־יִקָּרֵא שִׁמְךָ עוֹד יַעֲקֹב כִּי אִם־יִשְׂרָאֵל יִהְיֶה שְׁמֶךָ וַיִּקְרָא אֶת־שְׁמוֹ יִשְׂרָאֵל",
+"gloss": "And God appeared to Jacob again … and blessed him … Your name is Jacob; your name shall no longer be called Jacob, but Israel shall be your name; and he called his name Israel",
+"claim": "The narrator states that God appeared again to Jacob on his coming from Paddan-aram and blessed him; God declares that his name shall no longer be Jacob but Israel, and names him Israel.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "divine renaming",
+"criterion": "theophany formula + renaming formula (lo yiqqare' shimkha 'od ... ki 'im)"
+},
+"setting": "Bethel",
+"links": [
+{
+"ref": "Gen.32.29",
+"type": "repetition",
+"note": "'לֹא יַעֲקֹב יֵאָמֵר עוֹד שִׁמְךָ כִּי אִם־יִשְׂרָאֵל'",
+"to": [
+"Gen.32.26a"
+]
+},
+{
+"ref": "Gen.17.5",
+"type": "formula",
+"note": "'וְלֹא־יִקָּרֵא עוֹד אֶת־שִׁמְךָ אַבְרָם'",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"flag": {
+"reason": "Second account of the renaming without reference to 32.29; 'עוֹד' (again) points back to an earlier appearance (28.13 or 32.25-31)."
+},
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "יִשְׂרָאֵל",
+"gloss": "Israel"
+}
+]
+},
+{
+"id": "Gen.35.11a",
+"ref": "Gen.35.11",
+"end": "Gen.35.12",
+"heb": "אֲנִי אֵל שַׁדַּי פְּרֵה וּרְבֵה גּוֹי וּקְהַל גּוֹיִם יִהְיֶה מִמֶּךָּ וּמְלָכִים מֵחֲלָצֶיךָ יֵצֵאוּ וְאֶת־הָאָרֶץ אֲשֶׁר נָתַתִּי לְאַבְרָהָם וּלְיִצְחָק לְךָ אֶתְּנֶנָּה",
+"gloss": "I am El Shaddai; be fruitful and multiply; a nation and an assembly of nations shall be from you, and kings shall come out from your loins; and the land which I gave to Abraham and to Isaac, to you I will give it",
+"claim": "God identifies himself as El Shaddai, commands Jacob to be fruitful and multiply, promises that a nation and assembly of nations and kings will come from him, and that he will give him and his seed after him the land he gave to Abraham and Isaac.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Jacob",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine self-identification and promise",
+"criterion": "first-person self-identification formula 'ani El Shaddai' with imperatives and promises"
+},
+"setting": "Bethel",
+"links": [
+{
+"ref": "Gen.17.1",
+"type": "formula",
+"note": "'אֲנִי־אֵל שַׁדַּי'",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.1.28",
+"type": "repetition",
+"note": "'פְּרוּ וּרְבוּ'",
+"to": [
+"Gen.1.28a"
+]
+},
+{
+"ref": "Gen.17.6",
+"type": "repetition",
+"note": "'וּמְלָכִים מִמְּךָ יֵצֵאוּ'",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Gen.28.3",
+"type": "repetition",
+"note": "'אֵל שַׁדַּי ... וְיַפְרְךָ וְיַרְבֶּךָ וְהָיִיתָ לִקְהַל עַמִּים'",
+"to": [
+"Gen.27.46a"
+]
+},
+{
+"ref": "Gen.36.31",
+"type": "callback",
+"note": "kings of Israel referred to in 'לִפְנֵי מְלָךְ־מֶלֶךְ לִבְנֵי יִשְׂרָאֵל'",
+"to": [
+"Gen.36.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "חָלָץ",
+"gloss": "loins"
+}
+]
+}
+]

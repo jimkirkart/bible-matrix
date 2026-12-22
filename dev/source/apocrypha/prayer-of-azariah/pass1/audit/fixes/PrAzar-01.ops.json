@@ -1,0 +1,104 @@
+{
+ "unit": "PrAzar-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "PrAzar.3.32a",
+   "field": "claim",
+   "value": "Azariah states that God handed the people over to lawless enemies, most hateful apostates, and to a king unjust and most wicked beyond all the earth; and that now it is not theirs to open their mouth, for shame and reproach have come upon God's servants and those who revere him.",
+   "reason": "3.33 says 'οὐκ ἔστιν ἡμῖν ἀνοῖξαι τὸ στόμα ἡμῶν' and, as a separate clause, that shame and reproach have come on the servants; the claim had made the shame the cause of the silence."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.34a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Azariah",
+     "of": "Abraham, Isaac and Israel",
+     "ref": "PrAzar.3.35",
+     "note": "'τὸν ἠγαπημένον ὑπὸ σοῦ … τὸν δοῦλόν σου … τὸν ἅγιόν σου': beloved by God, God's servant, God's holy one"
+    }
+   ],
+   "reason": "3.35 characterises Abraham as beloved by God, Isaac as God's servant and Israel as God's holy one; these characterisations were not entered in evaluations."
+  },
+  {
+   "op": "rmlink",
+   "id": "PrAzar.3.49a",
+   "ref": "Dan.3.25",
+   "reason": "PrAzar 3:49-50 ('ὁ δὲ ἄγγελος Κυρίου συνκατέβη … εἰς τὴν κάμινον') shares no wording with Dan 3:25 ('גֻּבְרִין אַרְבְּעָה … דָּמֵה לְבַר־אֱלָהִין'); the link rested on the theme of a fourth figure in the fire only."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.51a",
+   "field": "claim",
+   "value": "The narrator introduces the three singing, glorifying and blessing God in the furnace as with one mouth (3.51); in their song they bless the Lord God of the fathers as praised and highly exalted for ever, bless his holy and glorious name, and bless him in the temple of his holy glory.",
+   "reason": "3.51 is the narrator's introduction and 3.52-53 the three's song; the claim had attributed everything to the narrator's report while the entry types the speaker as the three, and it now separates the two voices."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.51a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR fault θ??ὸς (for θεὸς) in 3.52; reading unaffected. 3.51 is the narrator's introduction; the speaker typing (the three) applies to the song of 3.52-53."
+   },
+   "reason": "The entry's range includes a narrator's verse while the speaker is typed as the three; the flag now discloses this. The OCR note is kept."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.51a",
+   "field": "priority",
+   "value": null,
+   "reason": "The ὑπερ-compounds (ὑπερυψούμενος, ὑπεραινετόν, ὑπερυμνητός, ὑπερένδοξος) intensify praise and compare nothing; intensifiers are not rankings."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.57a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὑπερυψοῦτε' ('exalt exceedingly') is an intensifier and compares nothing; the identical refrain is not recorded as a ranking in PrAzar.3.64a, 3.74a, 3.82a and 3.88a, and the governing rule excludes intensifiers."
+  },
+  {
+   "op": "renote",
+   "id": "PrAzar.3.57a",
+   "ref": "Ps.148.2",
+   "note": "summons to the angels, the heavens and the hosts to praise: 'εὐλογεῖτε, ἄγγελοι Κυρίου' ~ 'הַלְלוּהוּ כָל־מַלְאָכָיו הַלְלוּהוּ כָּל־צבאו'; sun and moon follow in Ps 148:3.",
+   "reason": "The note quoted 'שמש וירח', which stands in Ps 148:3, not in 148:2; the note now quotes 148:2 as printed."
+  },
+  {
+   "op": "set",
+   "id": "PrAzar.3.64a",
+   "field": "divergence",
+   "value": "The file passes from 3.70 to 3.73 and has no lines 3.71-72. Frost and snow are present (3.70); the litany lines that the file lacks are reported in other editions as those calling on dews and snowstorms and on ice and cold (unverified). The orders of this litany in Theodotion and the Old Greek differ (unverified).",
+   "reason": "The note listed 'frosts and snows' among the missing lines although 'πάχνη καὶ χιόνες' stands at 3.70; it now names the lines reported missing."
+  },
+  {
+   "op": "retype",
+   "id": "PrAzar.3.89a",
+   "ref": "Ps.136.2",
+   "type": "formula",
+   "reason": "'τὸν θεὸν τῶν θεῶν' (~ 'לֵאלֹהֵי הָאֱלֹהִים') is a two-word divine formula, not a quotation of the verse."
+  },
+  {
+   "op": "nochange",
+   "id": "PrAzar.3.42a",
+   "finding": "PrAzar.3.43/3.44 ENG: 'let all them that do thy servants hurt be ashamed' (Greek 3.44a) appears under 3.43.",
+   "reason": "The English follows the KJV's verse division of the Song of the Three, which places the clause in its v. 20; this is not a typing slip, so settext does not apply, and the entries render the Greek. The placement is referred to the display layer."
+  },
+  {
+   "op": "settext",
+   "book": "PrAzar",
+   "key": "3.35",
+   "english": "And cause not thy mercy to depart from us, for thy beloved Abraham’s sake, for thy servant Isaac’s sake, and for thy holy Israel’s sake; [KJV Song of the Three v. 12] [wording corrected; the digital source text reads \"Issac\"]",
+   "reason": "Digital typo 'Issac'; the printed KJV and the Greek (Ἰσαάκ) read Isaac."
+  },
+  {
+   "op": "settext",
+   "book": "PrAzar",
+   "key": "3.88",
+   "english": "O Ananias, Azarias, and Misael, bless ye the Lord: praise and exalt him above all for ever: for he hath delivered us from hell, and saved us from the hand of death, and delivered us out of the midst of the furnace and burning flame: even out of the midst of the fire hath he delivered us. [KJV Song of the Three v. 66] [wording corrected; the digital source text reads \"far he hath delivered\"]",
+   "reason": "Digital slip 'far'; the printed KJV reads 'for he hath delivered us from hell', rendering the Greek ὅτι ἐξείλατο ἡμᾶς."
+  }
+ ],
+ "unitemised": []
+}

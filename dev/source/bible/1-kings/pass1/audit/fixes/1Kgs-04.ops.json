@@ -1,0 +1,136 @@
+{
+ "unit": "1Kgs-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Kgs.16.34a",
+   "field": "claim",
+   "value": "The narrator states that in Ahab's days Hiel of Bethel built Jericho, laying its foundation with Abiram his firstborn and setting up its gates with Segub his youngest, according to YHWH's word spoken through Joshua son of Nun.",
+   "reason": "16:34 says only that Hiel founded the city 'בַּאֲבִירָם בְּכֹרוֹ' and set up its gates 'ובשגיב צְעִירוֹ'; it does not state that the sons died or how. The former wording 'at the cost of' asserted more than the verse states."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.17.15a",
+   "field": "claim",
+   "value": "The narrator states that the widow did according to Elijah's word, that she, Elijah and her household ate for days, and that the jar of flour was not finished and the jug of oil did not fail, according to YHWH's word through Elijah.",
+   "reason": "17:15 has the bare plural 'יָמִים' ('days'), not 'many days'; the claim now follows the Hebrew, as the gloss already does."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.18.1a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": null
+   },
+   "reason": "In 18:1 YHWH speaks to Elijah directly ('וּדְבַר־יְהוָה הָיָה אֶל־אֵלִיָּהוּ'); Elijah is the addressee and relays nothing within the entry, so no mediator is recorded."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.18.7a",
+   "field": "claim",
+   "value": "Obadiah tells Elijah that Ahab has sent to seek him in every nation and kingdom and made each kingdom and nation swear that he had not been found; he fears that the spirit of YHWH will carry Elijah away and Ahab will kill him, and states that he has feared YHWH from his youth and hid a hundred of YHWH's prophets.",
+   "reason": "In 18:10 the oath is one Ahab imposed on the kingdoms and nations ('וְהִשְׁבִּיעַ אֶת־הַמַּמְלָכָה וְאֶת־הַגּוֹי כִּי לֹא יִמְצָאֶכָּה'); Ahab's search itself is not said to be under oath. The claim now places the oath where the text places it."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.19.4a",
+   "ref": "Exod.34.28",
+   "note": "'אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה' (1Kgs 19:8; Exod 34:28)",
+   "reason": "Neither verse identifies Horeb with Sinai; 1Kgs 19:8 names 'הַר הָאֱלֹהִים חֹרֵב' and Exod 34:28 names no mountain. The note now quotes only the wording the two verses share."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.19.11a",
+   "ref": "Exod.33.22",
+   "note": "'עֹבֵר' (1Kgs 19:11) / 'בַּעֲבֹר' and 'עָבְרִי' (Exod 33:22); shared root עבר, used of YHWH passing by a man sheltered on the mountain",
+   "reason": "The passages share only the root עבר, in different forms, and Exod 33:22 speaks of a cleft of the rock ('בְּנִקְרַת הַצּוּר'), not a cave. The note now quotes the actual forms, says shared root, and drops the cave."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.19.15a",
+   "ref": "2Kgs.9.6",
+   "note": "'תִּמְשַׁח לְמֶלֶךְ עַל־יִשְׂרָאֵל' (1Kgs 19:16) / 'מְשַׁחְתִּיךָ לְמֶלֶךְ אֶל־עַם יְהוָה אֶל־יִשְׂרָאֵל' (2Kgs 9:6); shared root משׁח with 'לְמֶלֶךְ'",
+   "reason": "2Kgs 9:6 reads 'אֶל־יִשְׂרָאֵל', not 'עַל־יִשְׂרָאֵל' as the note quoted. The note now quotes each verse as it stands."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.20.15a",
+   "ref": "1Kgs.20.13",
+   "reason": "The battle report of 20:15-21 shares no wording with the promise of 20:13 ('הִנְנִי נֹתְנוֹ בְיָדְךָ') and contains no fulfilment notice. A fulfilment link resting on theme alone is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.20.29a",
+   "ref": "1Kgs.20.28",
+   "reason": "The battle report of 20:29-30 shares no wording with the promise of 20:28 ('וְנָתַתִּי אֶת־כָּל־הֶהָמוֹן הַגָּדוֹל הַזֶּה בְּיָדֶךָ') and contains no fulfilment notice. A fulfilment link resting on theme alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.20.22a",
+   "field": "claim",
+   "value": "The prophet warns Ahab that the king of Aram will come up at the turn of the year; Ben-hadad's servants explain Israel's victory by saying that Israel's god (or gods) is of the mountains, advise replacing the kings with governors and fighting on the plain, and he agrees.",
+   "reason": "'אֱלֹהֵי הָרִים אֱלֹהֵיהֶם' in the mouth of the Aramean servants may be singular or plural; the claim no longer settles the number silently."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.20.22a",
+   "field": "ambiguity",
+   "value": "'אֱלֹהֵי הָרִים אֱלֹהֵיהֶם' (20:23) may be read 'their god is a god of mountains' or 'their gods are gods of mountains'; the plural form in Aramean speech admits both, and the verbs give no decision.",
+   "reason": "The former entry rendered the phrase only as a single god of the mountains without disclosing that the plural form admits a plural reading in the speakers' mouth."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.21.8a",
+   "ref": "Exod.22.27",
+   "reason": "1Kgs 21 shares with Exod 22:27 only the common word 'אֱלֹהִים'; the verbs differ ('בֵּרַכְתָּ' / 'תְקַלֵּל') and the text draws no connection to the law. A link resting on theme alone is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.21.8a",
+   "ref": "Deut.17.6",
+   "reason": "1Kgs 21:10 and Deut 17:6 share only the numeral 'שְׁנַיִם' and the text draws no connection to the law of witnesses. A link resting on theme alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.21.8a",
+   "field": "divergence",
+   "value": "Ketiv 'הספרים' in 21:8, qere 'סְפָרִים' (without the article), as recorded in the OSHB WLC; and the unusual 'אֲשֶׁר הַיֹּשְׁבִים' in 21:11.",
+   "reason": "The former note gave the qere as 'בַּסְּפָרִים / הַסְּפָרִים'; 'בַּסְּפָרִים' is the plain reading of 21:9 and 21:11, and the OSHB WLC records the qere of 21:8 as 'סְפָרִים'."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.21.23a",
+   "ref": "2Kgs.9.36",
+   "note": "'הַכְּלָבִים יֹאכְלוּ אֶת־אִיזֶבֶל בְּחֵל יִזְרְעֶאל' (1Kgs 21:23) / 'דְּבַר־יְהוָה הוּא אֲשֶׁר דִּבֶּר בְּיַד־עַבְדּוֹ אֵלִיָּהוּ' and 'בְּחֵלֶק יִזְרְעֶאל יֹאכְלוּ הַכְּלָבִים' (2Kgs 9:36)",
+   "reason": "2Kgs 9:36 reads 'דְּבַר־יְהוָה הוּא', not 'כִּדְבַר־יְהוָה' as the note quoted. The note now quotes each verse as it stands."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.21.27a",
+   "ref": "2Kgs.9.25",
+   "reason": "2Kgs 9:25 shares no wording with 21:29 ('אָבִיא הָרָעָה עַל־בֵּיתוֹ'), and the fulfilment notice of 2Kgs 9:26 refers to the oracle on Naboth's blood, not to the postponement of 21:29. A fulfilment link resting on theme alone is removed."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.22.5a",
+   "finding": "1Kgs.22.6 (ENG): 'LORD will deliver it' renders אֲדֹנָי",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change. The entry's gloss and claim are not affected."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.18.17a",
+   "finding": "ENG transcription slips: 18:18 'be answered', 18:29 'their was', 20:36 'heartened', 21:19 'possessions', 21:27 'softy', 22:24 'check', 20:34 punctuation",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.18.17a",
+   "ref": "Josh.7.25",
+   "note": "'עֹכֵר' (1Kgs 18:17) and 'עָכַרְתִּי' (1Kgs 18:18) / 'עֲכַרְתָּנוּ' and 'יַעְכֳּרְךָ' (Josh 7:25); shared root עכר, used of troubling Israel",
+   "reason": "The former note named the root without quoting any form from either passage. Under the link rule a shared-root link must quote the actual forms in both passages and say so."
+  }
+ ],
+ "unitemised": []
+}

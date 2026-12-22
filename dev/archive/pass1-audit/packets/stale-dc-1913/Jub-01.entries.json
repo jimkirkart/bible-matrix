@@ -1,0 +1,4413 @@
+[
+{
+"id": "Jub.1.1a",
+"ref": "Jub.1.1",
+"end": "Jub.1.1",
+"heb": "in the first year of the exodus of the children of Israel out of Egypt, in the third month, on the sixteenth day of the month, that God spake to Moses … I will give thee two tables of stone of the law and of the commandment, which I have written, that thou mayst teach them",
+"claim": "The narrator states that on the sixteenth day of the third month of the first year of the exodus God told Moses to come up the mount, where He would give him two tables of stone of the law and commandment which He had written, so that Moses might teach them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book; within the narrative, Moses",
+"subject": [
+"the_text",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative frame (book opening)",
+"criterion": "dated narrative introduction with embedded divine speech"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the book's own statement of the occasion of its revelation",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thou mayst teach them",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.24.12",
+"type": "back_reference",
+"note": "God's call to come up the mount to receive the tables of stone, the law and the commandment which He has written (cf. לֻחֹת הָאֶבֶן וְהַתּוֹרָה וְהַמִּצְוָה אֲשֶׁר כָּתַבְתִּי לְהוֹרֹתָם)",
+"to": [
+"Exod.24.12a"
+]
+},
+{
+"ref": "Exod.19.1",
+"type": "back_reference",
+"note": "third month of the exodus at Sinai",
+"to": [
+"Exod.19.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "tables of stone",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "commandment",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.2a",
+"ref": "Jub.1.2",
+"end": "Jub.1.3",
+"heb": "the glory of the Lord abode on Mount Sinai, and a cloud overshadowed it six days … on the seventh day out of the midst of the cloud … like a flaming fire on the top of the mount",
+"claim": "The narrator states that the glory of the Lord abode on Sinai and a cloud covered it six days, and that on the seventh day He called Moses from the cloud, the glory appearing like flaming fire on the mountaintop.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); Moses ascends",
+"links": [
+{
+"ref": "Exod.24.15-17",
+"type": "back_reference",
+"note": "cloud covering the mount six days, call on the seventh day from the midst of the cloud, glory like devouring fire on the top of the mount",
+"to": [
+"Exod.24.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "glory",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cloud",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.4a",
+"ref": "Jub.1.4",
+"end": "Jub.1.4",
+"heb": "Moses was on the Mount forty days and forty nights, and God taught him the earlier and the later history of the division of all the days of the law and of the testimony",
+"claim": "The narrator states that Moses was on the mount forty days and nights and God taught him the earlier and later history of the division of all the days of the law and the testimony.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative statement"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); forty days on the mount; the book's statement of its own content",
+"links": [
+{
+"ref": "Exod.24.18",
+"type": "back_reference",
+"note": "forty days and forty nights on the mount",
+"to": [
+"Exod.24.18a"
+]
+}
+],
+"flag": {
+"reason": "'division of the days' as a self-designation of the book depends on Charles's rendering of the Ge'ez title-phrase"
+},
+"keyTerms": [
+{
+"lemma": "division of the days",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.5a",
+"ref": "Jub.1.5",
+"end": "Jub.1.6",
+"heb": "write them in a book in order that their generations may see how I have not forsaken them … they will recognise that I am more righteous than they in all their judgments",
+"claim": "God tells Moses to heed every word He speaks and write them in a book so that later generations may see that He has not forsaken them despite their breaking the covenant made that day, and will recognise that He is more righteous than they and has truly been with them.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel's generations",
+"ref": "Jub.1.5",
+"note": "their evil in transgressing the covenant"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine speech (commission to write)",
+"criterion": "direct speech of God in first person with imperative 'write'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); God's charge to Moses to write; the stated purpose concerns the future generations of Israel",
+"purposes": [
+{
+"marker": "other",
+"heb": "in order that their generations may see how I have not forsaken them",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "I am more righteous than they",
+"note": "God's righteousness is ranked above that of Israel in all their judgments and actions"
+},
+"keyTerms": [
+{
+"lemma": "book",
+"gloss": "English (translation)"
+},
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteous",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.7a",
+"ref": "Jub.1.7",
+"end": "Jub.1.8",
+"heb": "for I know their rebellion and their stiff neck … Unto your seed will I give a land flowing with milk and honey … this witness shall be heard for a witness against them",
+"claim": "God tells Moses to write these words because He knows Israel's rebellion; once brought into the land sworn to Abraham, Isaac and Jacob they will eat, be satisfied, turn to gods that cannot save, forget His commandments and follow the Gentiles, and this witness will testify against them.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel",
+"ref": "Jub.1.7",
+"note": "rebellious and stiff-necked"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic prediction in divine speech",
+"criterion": "first-person divine speech predicting future conduct"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"purposes": [
+{
+"marker": "other",
+"heb": "for I know their rebellion and their stiff neck",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.31.20-21",
+"type": "callback",
+"note": "eat and be satisfied, turn to other gods; the written witness testifying against them (וְעָנְתָה הַשִּׁירָה הַזֹּאת לְפָנָיו לְעֵד)",
+"to": [
+"Deut.31.19a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "callback",
+"note": "land flowing with milk and honey",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Deut.31.27",
+"type": "callback",
+"note": "rebellion and stiff neck (מֶרְיְךָ וְאֶת־עָרְפְּךָ הַקָּשֶׁה)",
+"to": [
+"Deut.31.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "witness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "stiff neck",
+"gloss": "English (translation)"
+},
+{
+"lemma": "strange gods",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.9a",
+"ref": "Jub.1.9",
+"end": "Jub.1.10",
+"heb": "because they have forsaken My ordinances … My sanctuary, which I have hallowed for Myself in the midst of the land, that I should set my name upon it … sacrifice their children to demons",
+"claim": "God declares that many will perish and be taken captive because they have forsaken His ordinances, festivals, sabbaths and sanctuary hallowed for His name, and that they will make high places, groves and graven images and sacrifice their children to demons.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "prophetic prediction in divine speech",
+"criterion": "first-person divine speech, future tense"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"purposes": [
+{
+"marker": "other",
+"heb": "because they have forsaken My ordinances",
+"gloss": "",
+"class": "causal",
+"who": "God (reason for captivity)"
+},
+{
+"marker": "other",
+"heb": "that I should set my name upon it",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.12.5",
+"type": "callback",
+"note": "the place chosen to set His name there (לָשׂוּם אֶת־שְׁמוֹ שָׁם)",
+"to": [
+"Deut.12.4a"
+]
+},
+{
+"ref": "Deut.32.17",
+"type": "callback",
+"note": "sacrifice to demons (שֵׁדִים)",
+"to": [
+"Deut.32.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sanctuary",
+"gloss": "English (translation)"
+},
+{
+"lemma": "name",
+"gloss": "English (translation)"
+},
+{
+"lemma": "demons",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.11a",
+"ref": "Jub.1.11",
+"end": "Jub.1.13",
+"heb": "I will send witnesses unto them … they will not hear, and will slay the witnesses … I will hide My face from them … will go astray as to new moons, and sabbaths, and festivals, and jubilees",
+"claim": "God declares that He will send witnesses whom Israel will not heed but will kill, persecuting those who seek the law; He will hide His face, give them into Gentile captivity and scatter them, and they will forget His law and go astray regarding new moons, sabbaths, festivals and jubilees.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "prophetic prediction in divine speech",
+"criterion": "first-person divine speech"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"purposes": [
+{
+"marker": "other",
+"heb": "that I may witness against them",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.31.17",
+"type": "callback",
+"note": "I will hide my face from them (וְהִסְתַּרְתִּי פָנַי מֵהֶם)",
+"to": [
+"Deut.31.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "witness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "hide face",
+"gloss": "English (translation)"
+},
+{
+"lemma": "jubilee",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.14a",
+"ref": "Jub.1.14",
+"end": "Jub.1.15",
+"heb": "they will turn to Me from amongst the Gentiles with all their heart and with all their soul … I will remove them the plant of uprightness … they shall be the head and not the tail",
+"claim": "God declares that afterwards Israel will turn to Him wholeheartedly from among the Gentiles, He will gather them and be found by them, disclose peace with righteousness, make them the plant of uprightness, a blessing and the head and not the tail.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic promise in divine speech",
+"criterion": "first-person divine speech, future tense"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"links": [
+{
+"ref": "Deut.4.29",
+"type": "callback",
+"note": "seek Him with all heart and all soul and find (וּמָצָאתָ כִּי תִדְרְשֶׁנּוּ בְּכָל־לְבָבְךָ וּבְכָל־נַפְשֶׁךָ)",
+"to": [
+"Deut.4.29a"
+]
+},
+{
+"ref": "Deut.28.13",
+"type": "callback",
+"note": "the head and not the tail (לְרֹאשׁ וְלֹא לְזָנָב)",
+"to": [
+"Deut.28.12a"
+]
+}
+],
+"flag": {
+"reason": "text of Jub 1.15 'I will remove them the plant of uprightness' is defective as printed (a verb such as 'transplant' appears lost); reading uncertain"
+},
+"keyTerms": [
+{
+"lemma": "turn",
+"gloss": "English (translation)"
+},
+{
+"lemma": "plant of uprightness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seek",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.16a",
+"ref": "Jub.1.16",
+"end": "Jub.1.17",
+"heb": "I will build My sanctuary in their midst, and I will dwell with them, and I will be their God and they shall be My people … for I am the Lord their God",
+"claim": "God declares that He will build His sanctuary among them and dwell with them, be their God and they His people in truth and righteousness, and will not forsake them, for He is the Lord their God.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic promise with self-identification",
+"criterion": "first-person divine speech ending in 'I am the Lord their God'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"purposes": [
+{
+"marker": "other",
+"heb": "for I am the Lord their God",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Lev.26.11-12",
+"type": "callback",
+"note": "sanctuary/dwelling in their midst; I will be your God and you my people",
+"to": [
+"Lev.26.9a"
+]
+},
+{
+"ref": "Deut.31.6",
+"type": "callback",
+"note": "will not fail nor forsake (לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ)",
+"to": [
+"Deut.31.3a"
+]
+},
+{
+"ref": "Exod.29.45-46",
+"type": "formula",
+"note": "dwell among them ... I am YHWH their God",
+"to": [
+"Exod.29.43a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sanctuary",
+"gloss": "English (translation)"
+},
+{
+"lemma": "dwell",
+"gloss": "English (translation)"
+},
+{
+"lemma": "people",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.18a",
+"ref": "Jub.1.18",
+"end": "Jub.1.20",
+"heb": "O Lord my God, do not forsake Thy people and Thy inheritance … let not the spirit of Beliar rule over them … create in them a clean heart and a holy spirit",
+"claim": "Moses prays that God not forsake His people and inheritance or give them to the Gentiles, that He create in them an upright spirit, a clean heart and a holy spirit, and not let the spirit of Beliar rule and accuse them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "intercessory prayer",
+"criterion": "vocative 'O Lord my God' with imperatives and jussives"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); Moses prostrate on the mount",
+"purposes": [
+{
+"marker": "other",
+"heb": "lest they should rule over them and cause them to sin against Thee",
+"gloss": "",
+"class": "negative_purpose",
+"who": "Moses"
+},
+{
+"marker": "other",
+"heb": "so that they may perish from before Thy face",
+"gloss": "",
+"class": "result",
+"who": "spirit of Beliar"
+}
+],
+"links": [
+{
+"ref": "Deut.9.26-29",
+"type": "callback",
+"note": "Moses' plea: your people and your inheritance whom you brought out with great power",
+"to": [
+"Deut.9.25a"
+]
+},
+{
+"ref": "Ps.51.12",
+"type": "callback",
+"note": "create in me a clean heart (לֵב טָהוֹר בְּרָא־לִי)",
+"to": [
+"Ps.51.12a"
+]
+}
+],
+"flag": {
+"reason": "'spirit of Beliar' and 'holy spirit' rest on Charles's rendering; original terms unverified"
+},
+"keyTerms": [
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Beliar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "clean heart",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.21a",
+"ref": "Jub.1.21",
+"end": "Jub.1.22",
+"heb": "I know their contrariness … till they confess their own sin and the sin of their fathers … I will circumcise the foreskin of their heart … I will create in them a holy spirit",
+"claim": "The Lord answers Moses that He knows Israel's contrariness and they will not obey until they confess their own and their fathers' sin; then they will turn to Him and He will circumcise their heart and their seed's heart, create a holy spirit in them and cleanse them so they never turn away.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel",
+"ref": "Jub.1.21",
+"note": "contrary and stiff-necked"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "divine response oracle",
+"criterion": "first-person divine speech answering a prayer"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that they shall not turn away from Me",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.30.6",
+"type": "callback",
+"note": "circumcise your heart and the heart of your seed (וּמָל ... אֶת־לְבָבְךָ וְאֶת־לְבַב זַרְעֶךָ)",
+"to": [
+"Deut.30.6a"
+]
+},
+{
+"ref": "Lev.26.40",
+"type": "callback",
+"note": "confess their iniquity and the iniquity of their fathers",
+"to": [
+"Lev.26.40a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "circumcise",
+"gloss": "English (translation)"
+},
+{
+"lemma": "foreskin of heart",
+"gloss": "English (translation)"
+},
+{
+"lemma": "confess",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.23a",
+"ref": "Jub.1.23",
+"end": "Jub.1.24",
+"heb": "I will be their Father and they shall be My children … they all shall be called children of the living God … I am their Father in uprightness and righteousness, and that I love them",
+"claim": "God declares that Israel will cleave to Him and His commandments, He will be their Father and they His children, called children of the living God, and every angel and spirit will know that He is their Father and loves them.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic promise with divine self-description",
+"criterion": "first-person divine speech"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"links": [
+{
+"ref": "Hos.2.1",
+"type": "callback",
+"note": "called children of the living God (בְּנֵי אֵל־חָי)",
+"to": [
+"Hos.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Father",
+"gloss": "English (translation)"
+},
+{
+"lemma": "children of the living God",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.25a",
+"ref": "Jub.1.25",
+"end": "Jub.1.25",
+"heb": "do thou write down for thyself all these words which I declare unto thee on this mountain, the first and the last … in the weeks and the jubilees unto eternity, until I descend and dwell with them",
+"claim": "God commands Moses to write down all the words declared on the mountain, the first and the last, which will occur in all the divisions of days in the law and testimony, weeks and jubilees, until God descends and dwells with them for ever.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "divine command to write",
+"criterion": "direct speech of God in first person with imperative"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); ",
+"links": [
+{
+"ref": "Jub.1.7",
+"type": "repetition",
+"note": "'write ... all these words which I declare unto thee'",
+"to": [
+"Jub.1.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "write",
+"gloss": "English (translation)"
+},
+{
+"lemma": "jubilees",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.26a",
+"ref": "Jub.1.26",
+"end": "Jub.1.27",
+"heb": "Write for Moses from the beginning of creation till My sanctuary has been built among them … all shall know that I am the God of Israel and the Father of all the children of Jacob, and King on Mount Zion",
+"claim": "God tells the angel of the presence to write for Moses from creation until His sanctuary is built among them for ever, and declares that the Lord will appear to all and all will know that He is the God of Israel, Father of Jacob's children and King on Mount Zion, and Zion and Jerusalem will be holy.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": null
+},
+"addressee": "the angel of the presence",
+"subject": [
+"the_text",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine commission and self-identification",
+"criterion": "direct speech of God in first person to an angel, with 'I am the God of Israel'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); God commissions the angel who narrates the rest of the book",
+"ambiguity": "1.27 shifts from third person ('the Lord will appear') to first person ('I am the God of Israel'); whether this is the angel's written text or God's speech is not marked",
+"keyTerms": [
+{
+"lemma": "angel of the presence",
+"gloss": "English (translation)"
+},
+{
+"lemma": "King",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Zion",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.1.28a",
+"ref": "Jub.1.28",
+"end": "Jub.1.28",
+"heb": "the angel of the presence who went before the camp of Israel took the tables of the divisions of the years -from the time of the creation- … until the sanctuary of the Lord shall be made in Jerusalem on Mount Zion",
+"claim": "The narrator states that the angel of the presence who went before Israel's camp took the tables of the divisions of the years, of law and testimony, by weeks and jubilees, from creation to the new creation when the sanctuary of the Lord is made in Jerusalem on Zion and the luminaries renewed for the elect of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative statement with long accumulative clause"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); transition to the angel's dictation",
+"links": [
+{
+"ref": "Exod.14.19",
+"type": "callback",
+"note": "the angel of God who went before the camp of Israel",
+"to": [
+"Exod.14.19a"
+]
+}
+],
+"flag": {
+"reason": "syntax of the long verse is confused in the translation (range from creation and 'from the day of the new creation ... until'); reading of its termini uncertain"
+},
+"keyTerms": [
+{
+"lemma": "tables",
+"gloss": "English (translation)"
+},
+{
+"lemma": "new creation",
+"gloss": "English (translation)"
+},
+{
+"lemma": "elect",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.1a",
+"ref": "Jub.2.1",
+"end": "Jub.2.1",
+"heb": "the angel of the presence spake to Moses according to the word of the Lord, saying: Write the complete history of the creation, how in six days the Lord God finished all His works",
+"claim": "The narrator states that the angel of the presence, by the word of the Lord, told Moses to write the complete history of creation: in six days the Lord God finished His works, kept sabbath on the seventh, hallowed it and made it a sign for all His works.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book; within the narrative, Moses",
+"subject": [
+"the_text",
+"reality",
+"law"
+],
+"form": {
+"label": "narrative frame and command to write",
+"criterion": "narrative introduction of angelic speech with imperative 'Write'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.2.2-3",
+"type": "back_reference",
+"note": "finished His works in six days, rested and hallowed the seventh day",
+"to": [
+"Gen.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "creation",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sabbath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.2a",
+"ref": "Jub.2.2",
+"end": "Jub.2.3",
+"heb": "on the first day He created the heavens which are above and the earth and the waters and all the spirits which serve before him -the angels of the presence … we saw His works, and praised Him … for seven great works did He create on the first day",
+"claim": "The angel states that on the first day God created the heavens, earth, waters and all the serving spirits (angels of the presence, of sanctification, and of fire, winds, clouds, seasons and weather), the abysses, darkness, evening, night, light, dawn and day; the angels saw and praised Him; seven great works were made that day.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "creation account (list)",
+"criterion": "angel's narration in first-person plural framework, narrative chain with enumeration"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.1.1-5",
+"type": "back_reference",
+"note": "first day: heaven, earth, waters, light and darkness, evening",
+"to": [
+"Gen.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "angels of the presence",
+"gloss": "English (translation)"
+},
+{
+"lemma": "spirits",
+"gloss": "English (translation)"
+},
+{
+"lemma": "works",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.4a",
+"ref": "Jub.2.4",
+"end": "Jub.2.4",
+"heb": "on the second day He created the firmament in the midst of the waters … this was the only work (God) created on the second day",
+"claim": "The angel states that on the second day God created the firmament dividing the waters above and below, the only work of that day.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality"
+],
+"form": {
+"label": "creation account",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.1.6-8",
+"type": "back_reference",
+"note": "firmament in the midst of the waters",
+"to": [
+"Gen.1.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "firmament",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.5a",
+"ref": "Jub.2.5",
+"end": "Jub.2.7",
+"heb": "on the third day He commanded the waters to pass from off the face of the whole earth into one place, and the dry land to appear … and the garden of Eden",
+"claim": "The angel states that on the third day God gathered the waters and made dry land appear, then created seas, rivers, lakes, dew, seed, plants, trees and the garden of Eden.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality"
+],
+"form": {
+"label": "creation account",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.1.9-12",
+"type": "back_reference",
+"note": "waters gathered to one place, dry land appears, vegetation",
+"to": [
+"Gen.1.9a"
+]
+},
+{
+"ref": "Gen.2.8",
+"type": "back_reference",
+"note": "garden in Eden",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "dry land",
+"gloss": "English (translation)"
+},
+{
+"lemma": "garden of Eden",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.8a",
+"ref": "Jub.2.8",
+"end": "Jub.2.10",
+"heb": "These four great works God created on the third day … God appointed the sun to be a great sign on the earth for days and for sabbaths and for months and for feasts and for years",
+"claim": "The angel states that the third day held four works, and on the fourth day God made the sun, moon and stars, and appointed the sun as the great sign for days, sabbaths, months, feasts, years, sabbaths of years, jubilees and seasons, and for the prospering of growth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality",
+"law"
+],
+"form": {
+"label": "creation account",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"purposes": [
+{
+"marker": "other",
+"heb": "that all things may prosper which shoot and grow on the earth",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.1.14-18",
+"type": "back_reference",
+"note": "lights for signs, seasons, days and years",
+"to": [
+"Gen.1.14a"
+]
+}
+],
+"divergence": "Gen 1.14 makes the lights together signs for seasons; here the sun alone is appointed the calendrical sign",
+"keyTerms": [
+{
+"lemma": "sun",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+},
+{
+"lemma": "jubilees",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.11a",
+"ref": "Jub.2.11",
+"end": "Jub.2.12",
+"heb": "on the fifth day He created great sea monsters in the depths of the waters, for these were the first things of flesh that were created by his hands",
+"claim": "The angel states that the fourth day held three kinds, and on the fifth day God created sea monsters (the first flesh made by His hands), fish and birds, while the sun rose to prosper everything on earth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality"
+],
+"form": {
+"label": "creation account",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.1.20-23",
+"type": "back_reference",
+"note": "great sea monsters (הַתַּנִּינִם הַגְּדֹלִים), fish and birds on the fifth day",
+"to": [
+"Gen.1.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sea monsters",
+"gloss": "English (translation)"
+},
+{
+"lemma": "flesh",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.13a",
+"ref": "Jub.2.13",
+"end": "Jub.2.16",
+"heb": "on the sixth day He created all the animals … He created man, a man and a woman created He them, and gave him dominion … there were altogether two and twenty kinds",
+"claim": "The angel states that on the sixth day God created land animals and then man, male and female, giving him dominion over all; there were twenty-two kinds of works in all, and God finished His work on the sixth day.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "creation account",
+"criterion": "angel's narration in first-person plural framework, narrative chain with numerical summary"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"links": [
+{
+"ref": "Gen.1.24-28",
+"type": "back_reference",
+"note": "male and female He created them; dominion",
+"to": [
+"Gen.1.24a"
+]
+},
+{
+"ref": "Gen.2.1-2",
+"type": "back_reference",
+"note": "finished His work",
+"to": [
+"Gen.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "man",
+"gloss": "English (translation)"
+},
+{
+"lemma": "dominion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "two and twenty kinds",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.17a",
+"ref": "Jub.2.17",
+"end": "Jub.2.18",
+"heb": "He gave us a great sign, the Sabbath day, that we should work six days, but keep Sabbath on the seventh day … He hath bidden us to keep the Sabbath with Him in heaven and on earth",
+"claim": "The angel states that God gave the angels the Sabbath as a great sign, to work six days and rest on the seventh, and bade the two great classes of angels (of the presence and of sanctification) keep Sabbath with Him in heaven and on earth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative of institution",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"purposes": [
+{
+"marker": "other",
+"heb": "that we should work six days, but keep Sabbath on the seventh day from all work",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "Sabbath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "angels of sanctification",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.19a",
+"ref": "Jub.2.19",
+"end": "Jub.2.20",
+"heb": "Behold, I will separate unto Myself a people from among all the peoples, and these shall keep the Sabbath day … I have chosen the seed of Jacob … have written him down as My first-born son",
+"claim": "The angel reports God telling the angels that He will separate a people for Himself to keep the Sabbath and sanctify and bless them as He sanctified the Sabbath; He has chosen the seed of Jacob, written him down as His first-born son, and will teach them the Sabbath.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence"
+},
+"addressee": "the angels",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "seed of Jacob",
+"ref": "Jub.2.20",
+"note": "chosen and sanctified as His first-born son"
+}
+],
+"subject": [
+"god_purposes",
+"law",
+"humanity"
+],
+"form": {
+"label": "divine speech reported by angel",
+"criterion": "first-person divine speech quoted within angel's narration"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they may keep Sabbath thereon from all work",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.4.22",
+"type": "callback",
+"note": "my son, my first-born, Israel (בְּנִי בְכֹרִי יִשְׂרָאֵל)",
+"to": [
+"Exod.4.22a"
+]
+},
+{
+"ref": "Lev.20.26",
+"type": "callback",
+"note": "separated you from the peoples to be mine",
+"to": [
+"Lev.20.25a"
+]
+},
+{
+"ref": "Exod.31.13",
+"type": "callback",
+"note": "sabbath as sign that I sanctify you",
+"to": [
+"Exod.31.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "separate",
+"gloss": "English (translation)"
+},
+{
+"lemma": "chosen",
+"gloss": "English (translation)"
+},
+{
+"lemma": "first-born",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.21a",
+"ref": "Jub.2.21",
+"end": "Jub.2.22",
+"heb": "they should keep Sabbath with us on the seventh day, to eat and to drink, and to bless Him … a peculiar people above all peoples",
+"claim": "The angel states that God created in the Sabbath a sign by which Israel should keep Sabbath with the angels, eating, drinking and blessing the Creator who has sanctified a peculiar people above all peoples; and He caused His commands to ascend as a sweet savour (the verse is broken off).",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "narrative statement",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they should keep Sabbath together with us",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "a peculiar people above all peoples",
+"note": "Israel is set above all peoples as God's own people"
+},
+"links": [
+{
+"ref": "Deut.14.2",
+"type": "callback",
+"note": "a treasured people above all the peoples (לְעַם סְגֻלָּה מִכֹּל הָעַמִּים)",
+"to": [
+"Deut.14.1a"
+]
+}
+],
+"divergence": "Jub 2.22 is marked as defective (lacuna) in the text file",
+"keyTerms": [
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+},
+{
+"lemma": "peculiar people",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.23a",
+"ref": "Jub.2.23",
+"end": "Jub.2.24",
+"heb": "There (were) two and twenty heads of mankind from Adam to Jacob, and two and twenty kinds of work were made until the seventh day … this one serves with that one for sanctification and blessing",
+"claim": "The angel states that there were twenty-two heads of mankind from Adam to Jacob as there were twenty-two kinds of work before the seventh day; both are blessed and holy, and Jacob and his seed were granted always to be the blessed and holy ones of the first testimony and law, as God sanctified the Sabbath.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "numerical correspondence statement",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"flag": {
+"reason": "correspondence of 22 heads and 22 works and 'this one serves with that one' are obscure in the translation; referents uncertain"
+},
+"keyTerms": [
+{
+"lemma": "two and twenty",
+"gloss": "English (translation)"
+},
+{
+"lemma": "holy",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.25a",
+"ref": "Jub.2.25",
+"end": "Jub.2.27",
+"heb": "God made the seventh day holy … whoever does any work thereon shall die … as it is holier than all other days … whoever does thereon any work shall surely die eternally",
+"claim": "The angel states that because God made the seventh day holy He commanded death for whoever works on it or defiles it, and tells Moses to command Israel to keep it holy, since it is holier than all days, that they not be rooted out of the land.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law with penalty",
+"criterion": "command 'do thou command' with death-penalty formulas"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"purposes": [
+{
+"marker": "other",
+"heb": "therefore He commanded on its behalf",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "that they may keep it holy",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "that the children of Israel may observe this day throughout their generations, and not be rooted out of the land",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "it is holier than all other days",
+"note": "the Sabbath is ranked above all other days in holiness"
+},
+"links": [
+{
+"ref": "Exod.31.14-15",
+"type": "callback",
+"note": "whoever does work on it shall surely die (מוֹת יוּמָת); whoever profanes it",
+"to": [
+"Exod.31.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "holy",
+"gloss": "English (translation)"
+},
+{
+"lemma": "defile",
+"gloss": "English (translation)"
+},
+{
+"lemma": "die",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.28a",
+"ref": "Jub.2.28",
+"end": "Jub.2.28",
+"heb": "every one who observes it and keeps Sabbath thereon from all his work, will be holy and blessed throughout all days like unto us",
+"claim": "The angel states that whoever keeps the Sabbath from all work will be holy and blessed always, like the angels.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "promise attached to law",
+"criterion": "conditional statement"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"keyTerms": [
+{
+"lemma": "holy",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blessed",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.29a",
+"ref": "Jub.2.29",
+"end": "Jub.2.30",
+"heb": "it is not lawful to do any work thereon which is unseemly, to do thereon their own pleasure … to draw water, or bring in or take out thereon through their gates any burden … more holy and blessed than any jubilee day of the jubilees",
+"claim": "The angel tells Moses to declare the Sabbath law: no unseemly work, no doing of one's own pleasure, no preparing food or drink, drawing water or carrying burdens through gates or house to house; the day is holier than any jubilee day, and the angels kept it in heaven before it was made known to any flesh.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law (list of prohibitions)",
+"criterion": "imperative 'Declare and say' followed by list of prohibitions"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"priority": {
+"kind": "ranking",
+"heb": "that day is more holy and blessed than any jubilee day of the jubilees",
+"note": "the Sabbath is ranked above jubilee days"
+},
+"links": [
+{
+"ref": "Isa.58.13",
+"type": "callback",
+"note": "doing your own pleasure on my holy day",
+"to": [
+"Isa.58.13a"
+]
+},
+{
+"ref": "Jer.17.21-22",
+"type": "callback",
+"note": "carrying a burden through the gates / out of houses on the sabbath",
+"to": [
+"Jer.17.19a"
+]
+},
+{
+"ref": "Exod.16.23",
+"type": "callback",
+"note": "preparing food on the sixth day",
+"to": [
+"Exod.16.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Sabbath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "burden",
+"gloss": "English (translation)"
+},
+{
+"lemma": "pleasure",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.31a",
+"ref": "Jub.2.31",
+"end": "Jub.2.32",
+"heb": "he did not sanctify all peoples and nations to keep Sabbath thereon, but Israel alone … this day which He had created for blessing and holiness and glory above all days",
+"claim": "The angel states that the Creator blessed the Sabbath but permitted only Israel among the nations to keep it on earth, and blessed it for blessing, holiness and glory above all days.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Israel",
+"ref": "Jub.2.31",
+"note": "alone of the nations sanctified to keep Sabbath"
+}
+],
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "declarative statement",
+"criterion": "angel's narration in first-person plural framework, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"priority": {
+"kind": "ranking",
+"heb": "for blessing and holiness and glory above all days",
+"note": "the Sabbath is set above all days"
+},
+"keyTerms": [
+{
+"lemma": "Israel alone",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Creator",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.2.33a",
+"ref": "Jub.2.33",
+"end": "Jub.2.33",
+"heb": "This law and testimony was given to the children of Israel as a law for ever unto their generations",
+"claim": "The angel states that this law and testimony was given to Israel as an everlasting law.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "concluding formula",
+"criterion": "summary formula 'This law and testimony'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets",
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.1a",
+"ref": "Jub.3.1",
+"end": "Jub.3.3",
+"heb": "on the six days of the second week we brought, according to the word of God, unto Adam all the beasts … Adam named them all … he was alone and found no helpmeet for him",
+"claim": "The angel states that during the second week the angels, by God's word, brought all creatures to Adam over five days, kind by kind; Adam named them, saw them male and female, but was alone and found no helper.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration ('we brought'), narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"links": [
+{
+"ref": "Gen.2.19-20",
+"type": "back_reference",
+"note": "animals brought to the man, he named them, no helper found (עֵזֶר כְּנֶגְדּוֹ)",
+"to": [
+"Gen.2.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "helpmeet",
+"gloss": "English (translation)"
+},
+{
+"lemma": "name",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.4a",
+"ref": "Jub.3.4",
+"end": "Jub.3.7",
+"heb": "It is not good that the man should be alone: let us make a helpmeet for him … This is now bone of my bones and flesh of my flesh … they shall be one flesh",
+"claim": "The angel reports that the Lord said to the angels it was not good for man to be alone; He made the woman from Adam's rib and brought her to him on the sixth day, Adam called her his wife, and therefore man and wife are one flesh.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with embedded divine and human speech",
+"criterion": "angel's narration ('we brought'), narrative chain quoting God and Adam"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"links": [
+{
+"ref": "Gen.2.18",
+"type": "quotation",
+"note": "not good that the man should be alone (לֹא־טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ)",
+"to": [
+"Gen.2.18a"
+]
+},
+{
+"ref": "Gen.2.21-24",
+"type": "quotation",
+"note": "deep sleep, rib, bone of my bones and flesh of my flesh, leave father and mother, one flesh",
+"to": [
+"Gen.2.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "rib",
+"gloss": "English (translation)"
+},
+{
+"lemma": "one flesh",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wife",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.8a",
+"ref": "Jub.3.8",
+"end": "Jub.3.11",
+"heb": "for this reason the commandment was given to keep in their defilement, for a male seven days, and for a female twice seven days … the commandment is written on the heavenly tablets in regard to her that gives birth",
+"claim": "The angel states that Adam was created in the first week and his wife shown him in the second; Adam was brought into Eden after forty days and his wife after eighty; for this reason the heavenly tablets prescribe that a mother is unclean seven days plus thirty-three for a son, and two weeks plus sixty-six for a daughter, touching nothing hallowed.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "aetiology of law",
+"criterion": "'for this reason' linking narrative to statute; quoted casuistic law"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "for this reason the commandment was given",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "for this reason the commandment is written on the heavenly tablets",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Lev.12.2-5",
+"type": "quotation",
+"note": "seven days / two weeks unclean, thirty-three / sixty-six days in the blood of purifying, touch no hallowed thing nor enter the sanctuary",
+"to": [
+"Lev.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "uncleanness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "purifying",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.12a",
+"ref": "Jub.3.12",
+"end": "Jub.3.14",
+"heb": "we brought her into the garden of Eden, for it is holier than all the earth besides … This is the law and testimony which was written down for Israel, in order that they should observe (it) all the days",
+"claim": "The angel states that the woman was brought into Eden after eighty days because Eden is holier than all the earth and its trees holy; therefore the statute of the days of purification was ordained, and this law was written down for Israel to observe always.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text",
+"reality"
+],
+"form": {
+"label": "aetiology of law",
+"criterion": "angel's narration ('we brought'), narrative chain with 'Therefore' and concluding formula"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "for it is holier than all the earth besides",
+"gloss": "",
+"class": "causal",
+"who": "angels"
+},
+{
+"marker": "other",
+"heb": "in order that they should observe (it) all the days",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "it is holier than all the earth besides",
+"note": "Eden is ranked above all the rest of the earth in holiness"
+},
+"keyTerms": [
+{
+"lemma": "holier",
+"gloss": "English (translation)"
+},
+{
+"lemma": "statute",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.15a",
+"ref": "Jub.3.15",
+"end": "Jub.3.16",
+"heb": "Adam and his wife were in the garden of Eden for seven years tilling and keeping it, and we gave him work and we instructed him",
+"claim": "The angel states that Adam and his wife were in Eden seven years tilling and guarding it, instructed by the angels, naked and unashamed, guarding the garden and storing its fruit.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration ('we brought'), narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"links": [
+{
+"ref": "Gen.2.15",
+"type": "back_reference",
+"note": "to till it and keep it (לְעָבְדָהּ וּלְשָׁמְרָהּ)",
+"to": [
+"Gen.2.15a"
+]
+},
+{
+"ref": "Gen.2.25",
+"type": "back_reference",
+"note": "naked and not ashamed",
+"to": [
+"Gen.2.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "till",
+"gloss": "English (translation)"
+},
+{
+"lemma": "keep",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.17a",
+"ref": "Jub.3.17",
+"end": "Jub.3.19",
+"heb": "on the seventeenth day (of the month), the serpent came and approached the woman … Ye shall not surely die: for God doth know that on the day ye shall eat thereof, your eyes will be opened",
+"claim": "The angel reports that after seven years, on the seventeenth of the second month, the serpent asked the woman whether God had forbidden every tree; she told of the forbidden tree in the midst, and the serpent claimed they would not die but have their eyes opened and be as gods knowing good and evil.",
+"speaker": {
+"type": "other_being",
+"name": "the serpent",
+"mediator": "angel of the presence"
+},
+"addressee": "the woman",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative dialogue",
+"criterion": "direct speech exchange within narrative"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee; second month, seventeenth day, end of seventh year",
+"links": [
+{
+"ref": "Gen.3.1-5",
+"type": "quotation",
+"note": "dialogue of serpent and woman; 'ye shall not surely die' (לֹא־מוֹת תְּמֻתוּן)",
+"to": [
+"Gen.3.1a",
+"Gen.3.1b"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "serpent",
+"gloss": "English (translation)"
+},
+{
+"lemma": "good and evil",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.20a",
+"ref": "Jub.3.20",
+"end": "Jub.3.22",
+"heb": "she took thereof and eat … when she had first covered her shame with figleaves, she gave thereof to Adam … made an apron for himself, and covered his shame",
+"claim": "The angel states that the woman ate, first covered her shame with fig leaves, then gave to Adam, who ate, saw he was naked and made himself an apron.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration ('we brought'), narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"links": [
+{
+"ref": "Gen.3.6-7",
+"type": "back_reference",
+"note": "saw the tree good for food, took and ate, eyes opened, sewed fig leaves",
+"to": [
+"Gen.3.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "shame",
+"gloss": "English (translation)"
+},
+{
+"lemma": "figleaves",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.23a",
+"ref": "Jub.3.23",
+"end": "Jub.3.25",
+"heb": "God cursed the serpent, and was wroth with it for ever … He was wroth with the woman, because she harkened to the voice of the serpent … cursed be the ground for thy sake",
+"claim": "The angel reports that God cursed the serpent, was angry with the woman for heeding it and sentenced her to sorrow in childbirth and rule by her husband, and told Adam that because he heeded his wife the ground was cursed and he would toil until he returned to the earth.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence"
+},
+"addressee": "the serpent, the woman, Adam",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the woman",
+"ref": "Jub.3.24",
+"note": "wroth with her for hearkening to the serpent"
+},
+{
+"evaluator": "God",
+"of": "Adam",
+"ref": "Jub.3.25",
+"note": "condemned for hearkening to his wife"
+},
+{
+"evaluator": "God",
+"of": "the serpent",
+"ref": "Jub.3.23",
+"note": "cursed, wroth with it for ever"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment speech",
+"criterion": "divine sentences with 'Because ...' grounds"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "because she harkened to the voice of the serpent",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "Because thou hast harkened unto the voice of thy wife",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.3.14-19",
+"type": "quotation",
+"note": "multiply thy sorrow; cursed is the ground for thy sake; dust/earth thou art",
+"to": [
+"Gen.3.14a"
+]
+}
+],
+"divergence": "Jub 3.23 is marked defective (lacuna) in the text file",
+"keyTerms": [
+{
+"lemma": "cursed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sorrow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "earth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.26a",
+"ref": "Jub.3.26",
+"end": "Jub.3.29",
+"heb": "He made for them coats of skin … he offered as a sweet savour an offering, frankincense, galbanum, and stacte … was closed the mouth of all beasts … so that they could no longer speak",
+"claim": "The angel states that God clothed them in skins and sent them out; that day Adam offered incense; the mouths of all animals were closed so they could no longer speak, having before spoken one language; and all flesh was sent from Eden and scattered by kinds.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration ('we brought'), narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that they could no longer speak",
+"gloss": "",
+"class": "result",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.3.21",
+"type": "back_reference",
+"note": "garments of skin",
+"to": [
+"Gen.3.21a"
+]
+},
+{
+"ref": "Exod.30.34",
+"type": "callback",
+"note": "stacte, galbanum and frankincense as incense spices",
+"to": [
+"Exod.30.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "coats of skin",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sweet savour",
+"gloss": "English (translation)"
+},
+{
+"lemma": "one tongue",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.30a",
+"ref": "Jub.3.30",
+"end": "Jub.3.31",
+"heb": "to Adam alone did He give (the wherewithal) to cover his shame … it is prescribed on the heavenly tablets … that they should cover their shame, and should not uncover themselves as the Gentiles uncover themselves",
+"claim": "The angel states that among all creatures only Adam was given covering, and on this account the heavenly tablets prescribe that all who know the law cover their nakedness and not uncover themselves as the Gentiles do.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "the Gentiles",
+"ref": "Jub.3.31",
+"note": "they uncover themselves"
+}
+],
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "aetiology of law",
+"criterion": "'On this account, it is prescribed'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "On this account",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "shame",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.3.32a",
+"ref": "Jub.3.32",
+"end": "Jub.3.35",
+"heb": "Adam and his wife went forth from the Garden of Eden, and they dwelt in the land of Elda … Adam called the name of his wife Eve",
+"claim": "The angel states that on the new moon of the fourth month Adam and his wife left Eden and lived in the land of Elda, their land of creation; Adam named her Eve; they had no son until the first jubilee; and he tilled the land as instructed.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration ('we brought'), narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Adam in the first jubilee",
+"links": [
+{
+"ref": "Gen.3.20",
+"type": "back_reference",
+"note": "the man called his wife's name Eve",
+"to": [
+"Gen.3.20a"
+]
+}
+],
+"flag": {
+"reason": "place-name 'Elda' is a transliteration from the Ge'ez; identification unverified"
+},
+"keyTerms": [
+{
+"lemma": "Elda",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Eve",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.1a",
+"ref": "Jub.4.1",
+"end": "Jub.4.4",
+"heb": "Cain slew Abel because (God) accepted the sacrifice of Abel, and did not accept the offering of Cain … his blood cried from the ground to heaven … he cursed him upon the earth",
+"claim": "The angel states that Eve bore Cain, Abel and a daughter Âwân; in the third jubilee Cain killed Abel because God accepted Abel's sacrifice and not Cain's offering; Abel's blood cried to heaven, and the Lord reproved Cain, made him a fugitive and cursed him.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Abel",
+"ref": "Jub.4.2",
+"note": "his sacrifice accepted"
+},
+{
+"evaluator": "God",
+"of": "Cain",
+"ref": "Jub.4.2",
+"note": "his offering not accepted; reproved and cursed"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "because (God) accepted the sacrifice of Abel",
+"gloss": "",
+"class": "causal",
+"who": "Cain"
+},
+{
+"marker": "other",
+"heb": "because he had slain him",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.4.1-12",
+"type": "back_reference",
+"note": "Cain and Abel, accepted offering, killing in the field, voice of blood crying from the ground, fugitive, cursed",
+"to": [
+"Gen.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sacrifice",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blood",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fugitive",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.5a",
+"ref": "Jub.4.5",
+"end": "Jub.4.6",
+"heb": "it is written on the heavenly tables, 'Cursed is he who smites his neighbour treacherously, and let all who have seen and heard say, So be it … we announce when we come before the Lord our God all the sin",
+"claim": "The angel states that on this account the heavenly tablets curse whoever strikes his neighbour treacherously, with all witnesses to say 'So be it' and the silent witness cursed alike; and for this reason the angels report before the Lord every sin committed in heaven and earth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text",
+"reality"
+],
+"form": {
+"label": "aetiology of law; curse formula",
+"criterion": "'on this account it is written' + curse formula"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "on this account",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "for this reason we announce",
+"gloss": "",
+"class": "causal",
+"who": "angels"
+}
+],
+"links": [
+{
+"ref": "Deut.27.24",
+"type": "quotation",
+"note": "cursed is he who smites his neighbour in secret (אָרוּר מַכֵּה רֵעֵהוּ בַּסָּתֶר), and all the people say Amen",
+"to": [
+"Deut.27.24a"
+]
+},
+{
+"ref": "Lev.5.1",
+"type": "callback",
+"note": "a witness who has seen or known and does not tell bears guilt",
+"to": [
+"Lev.5.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tables",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cursed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "So be it",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.7a",
+"ref": "Jub.4.7",
+"end": "Jub.4.8",
+"heb": "he called his name Seth; for he said 'GOD has raised up a second seed unto us on the earth instead of Abel; for Cain slew him",
+"claim": "The angel states that Adam and Eve mourned Abel four weeks of years, then had Seth, so named because God raised a second seed instead of Abel, and later a daughter Azûrâ.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "genealogical narrative with name-explanation",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.4.25",
+"type": "quotation",
+"note": "God has appointed me another seed instead of Abel, for Cain slew him",
+"to": [
+"Gen.4.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Seth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seed",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.9a",
+"ref": "Jub.4.9",
+"end": "Jub.4.12",
+"heb": "Cain took Âwân his sister to be his wife … Cain built a city, and called its name after the name of his son Enoch … He began to call on the name of the Lord on the earth",
+"claim": "The angel states that Cain married his sister Âwân and fathered Enoch; houses were first built and Cain built a city named Enoch; Adam had nine more sons; Seth married his sister Azûrâ and fathered Enos, who began to call on the Lord's name.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.4.17",
+"type": "back_reference",
+"note": "Cain built a city and called it after his son Enoch",
+"to": [
+"Gen.4.17a"
+]
+},
+{
+"ref": "Gen.4.26",
+"type": "back_reference",
+"note": "then began calling on the name of YHWH",
+"to": [
+"Gen.4.26a"
+]
+}
+],
+"ambiguity": "'He' in 4.12 refers either to Enos or to Seth; the nearest antecedent is Enos",
+"keyTerms": [
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "call on the name",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.13a",
+"ref": "Jub.4.13",
+"end": "Jub.4.14",
+"heb": "Enos took Nôâm his sister to be his wife … he called his name Kenan … Kenan took Mûalêlêth his sister … he called his name Mahalalel",
+"claim": "The angel states that Enos married his sister Nôâm and fathered Kenan, and Kenan married his sister Mûalêlêth and fathered Mahalalel, with jubilee dates.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.5.9-15",
+"type": "back_reference",
+"note": "Enosh, Kenan, Mahalalel",
+"to": [
+"Gen.5.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Kenan",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Mahalalel",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.15a",
+"ref": "Jub.4.15",
+"end": "Jub.4.16",
+"heb": "he called his name Jared, for in his days the angels of the Lord descended on the earth, those who are named the Watchers, that they should instruct the children of men, and that they should do judgment and uprightness on the earth",
+"claim": "The angel states that Mahalalel named his son Jared because in his days the angels of the Lord called Watchers descended to instruct mankind and do judgment and uprightness on earth; Jared married Baraka and fathered Enoch.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"reality",
+"humanity"
+],
+"form": {
+"label": "genealogy with name-explanation",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they should instruct the children of men, and that they should do judgment and uprightness on the earth",
+"gloss": "",
+"class": "purpose",
+"who": "the angels of the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.5.15-18",
+"type": "back_reference",
+"note": "Jared (יֶרֶד) and Enoch",
+"to": [
+"Gen.5.6a"
+]
+},
+{
+"ref": "1En.6.6",
+"type": "callback",
+"note": "Watchers descended in the days of Jared",
+"to": [
+"1En.6.3a"
+]
+}
+],
+"flag": {
+"reason": "the name-explanation assumes the Hebrew root yrd 'descend' behind 'Jared'; not visible in the English text"
+},
+"keyTerms": [
+{
+"lemma": "Watchers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "descended",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.17a",
+"ref": "Jub.4.17",
+"end": "Jub.4.19",
+"heb": "he was the first among men that are born on earth who learnt writing and knowledge and wisdom and who wrote down the signs of heaven … in a book … he was the first to write a testimony … wrote his testimony, and placed the testimony on earth",
+"claim": "The angel states that Enoch was the first human to learn writing, knowledge and wisdom; he wrote the signs of heaven in a book so men might know the seasons, wrote the first testimony of the weeks of jubilees as the angels made them known, saw in a dream vision what was and will be until the day of judgment, and left his testimony on earth for all generations.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Enoch",
+"ref": "Jub.4.17",
+"note": "first among men to learn writing, knowledge and wisdom"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative about a writer and his book",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "that men might know the seasons of the years",
+"gloss": "",
+"class": "purpose",
+"who": "Enoch"
+}
+],
+"links": [
+{
+"ref": "1En.72.1",
+"type": "callback",
+"note": "Enoch's book of the courses of the luminaries of heaven (correspondence not verified at this stage)",
+"to": [
+"1En.72.1a"
+]
+},
+{
+"ref": "1En.83.1",
+"type": "callback",
+"note": "Enoch's visions seen in sleep (correspondence not verified at this stage)",
+"to": [
+"1En.83.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "writing",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+},
+{
+"lemma": "signs of heaven",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.20a",
+"ref": "Jub.4.20",
+"end": "Jub.4.22",
+"heb": "he was moreover with the angels of God these six jubilees of years … and he wrote down everything … he testified to the Watchers, who had sinned with the daughters of men",
+"claim": "The angel states that Enoch married Edna and fathered Methuselah, was with God's angels six jubilees who showed him all of earth and heaven which he wrote down, and testified against the Watchers who had sinned and defiled themselves with the daughters of men.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "the Watchers",
+"ref": "Jub.4.22",
+"note": "they sinned with the daughters of men and were defiled"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.5.21-22",
+"type": "back_reference",
+"note": "Enoch fathered Methuselah and walked with God (את־האלהים)",
+"to": [
+"Gen.5.21a"
+]
+},
+{
+"ref": "1En.12.4",
+"type": "callback",
+"note": "Enoch sent to declare to the Watchers who defiled themselves with women",
+"to": [
+"1En.12.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Watchers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testified",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.23a",
+"ref": "Jub.4.23",
+"end": "Jub.4.24",
+"heb": "he was taken from amongst the children of men, and we conducted him into the Garden of Eden … there he writes down the condemnation and judgment of the world … there he was set as a sign and that he should testify against all the children of men",
+"claim": "The angel states that Enoch was taken from mankind and conducted by the angels into Eden, where he writes the condemnation of the world and the wickedness of men; on his account the flood waters did not come upon the land of Eden, and he is set as a sign to testify against mankind until the day of condemnation.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "that he should testify against all the children of men",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.5.24",
+"type": "back_reference",
+"note": "God took him (לָקַח)",
+"to": [
+"Gen.5.21a"
+]
+}
+],
+"flag": {
+"reason": "4.24 as printed says God brought the flood 'upon all the land of Eden' on account of Enoch; the sense (flood withheld from Eden?) depends on translation and is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "taken",
+"gloss": "English (translation)"
+},
+{
+"lemma": "condemnation",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.25a",
+"ref": "Jub.4.25",
+"end": "Jub.4.26",
+"heb": "he burnt the incense of the sanctuary … For the Lord has four places on the earth, the Garden of Eden, and the Mount of the East, and this mountain on which thou art this day, Mount Sinai, and Mount Zion",
+"claim": "The angel states that Enoch burnt sanctuary incense acceptable to the Lord on the mountain, and tells Moses that the Lord has four places on earth, Eden, the Mount of the East, Sinai where Moses stands, and Zion, which will be sanctified in the new creation and through which the earth will be cleansed.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "declarative statement with address",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks directly addressing Moses ('on which thou art this day')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "through it will the earth be sanctified from all (its) guilt",
+"gloss": "",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"ambiguity": "'the Mount' where Enoch burns incense is not named",
+"keyTerms": [
+{
+"lemma": "four places",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Mount Zion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "new creation",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.27a",
+"ref": "Jub.4.27",
+"end": "Jub.4.28",
+"heb": "he called his name Noah, saying, 'This one will comfort me for my trouble and all my work, and for the ground which the Lord hath cursed",
+"claim": "The angel states that Methuselah married Edna and fathered Lamech, and Lamech married Betenos and fathered Noah, saying he would comfort him for his toil and the ground the Lord had cursed.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy with name-explanation",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.5.29",
+"type": "quotation",
+"note": "this one will comfort us (יְנַחֲמֵנוּ) for our work and the ground which YHWH has cursed",
+"to": [
+"Gen.5.28a"
+]
+},
+{
+"ref": "Jub.3.25",
+"type": "callback",
+"note": "cursed be the ground",
+"to": [
+"Jub.3.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Noah",
+"gloss": "English (translation)"
+},
+{
+"lemma": "comfort",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.29a",
+"ref": "Jub.4.29",
+"end": "Jub.4.30",
+"heb": "Adam died … he was the first to be buried in the earth … one thousand years are as one day in the testimony of the heavens and therefore was it written concerning the tree of knowledge: 'On the day that ye eat thereof ye shall die",
+"claim": "The angel states that Adam died at the end of the nineteenth jubilee, the first buried in the earth, seventy years short of a thousand; since a thousand years are one day in the heavens' testimony, the written word 'on the day you eat you shall die' was fulfilled, for he died within that day.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with interpretation of a written word",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks with 'therefore was it written'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "For this reason he did not complete the years of this day",
+"gloss": "",
+"class": "causal",
+"who": "God (fulfilment of the word)"
+}
+],
+"links": [
+{
+"ref": "Gen.2.17",
+"type": "quotation",
+"note": "in the day you eat of it you shall surely die (בְּיוֹם אֲכָלְךָ מִמֶּנּוּ מוֹת תָּמוּת)",
+"to": [
+"Gen.2.16a"
+]
+},
+{
+"ref": "Ps.90.4",
+"type": "callback",
+"note": "a thousand years as a day (אֶלֶף שָׁנִים ... כְּיוֹם)",
+"to": [
+"Ps.90.3a"
+]
+},
+{
+"ref": "Gen.5.5",
+"type": "back_reference",
+"note": "Adam lived 930 years",
+"to": [
+"Gen.5.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "thousand years",
+"gloss": "English (translation)"
+},
+{
+"lemma": "one day",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tree of knowledge",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.31a",
+"ref": "Jub.4.31",
+"end": "Jub.4.32",
+"heb": "his house fell upon him … for with a stone he had killed Abel, and by a stone was he killed in righteous judgment … With the instrument with which a man kills his neighbour with the same shall he be killed",
+"claim": "The angel states that Cain died the same year, killed by the stones of his falling house as he had killed Abel with a stone, in righteous judgment; for this reason the heavenly tablets ordain that a man be killed with the instrument with which he killed his neighbour.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Cain",
+"ref": "Jub.4.31",
+"note": "killed in righteous judgment"
+}
+],
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative with aetiology of law",
+"criterion": "'For this reason it was ordained on the heavenly tablets'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"purposes": [
+{
+"marker": "other",
+"heb": "For this reason it was ordained",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Lev.24.19-20",
+"type": "callback",
+"note": "as he has done, so shall it be done to him",
+"to": [
+"Lev.24.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "righteous judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "instrument",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.4.33a",
+"ref": "Jub.4.33",
+"end": "Jub.4.33",
+"heb": "Noah took to himself a wife, and her name was `Emzârâ … she bare him Shem … Ham … Japheth",
+"claim": "The angel states that in the twenty-fifth jubilee Noah married Emzârâ, who bore Shem, Ham and Japheth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "angel's narration, genealogical narrative dated by jubilees and weeks"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: from Cain and Abel to Noah's sons",
+"links": [
+{
+"ref": "Gen.5.32",
+"type": "back_reference",
+"note": "Noah fathered Shem, Ham and Japheth",
+"to": [
+"Gen.5.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Shem",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Ham",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Japheth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.1a",
+"ref": "Jub.5.1",
+"end": "Jub.5.2",
+"heb": "the angels of God saw them … that they were beautiful to look upon; and they took themselves wives of all whom they chose, and they bare unto them sons and they were giants … all flesh corrupted its way",
+"claim": "The angel states that as mankind multiplied, the angels of God saw that the daughters of men were beautiful and took wives, who bore giants; lawlessness increased and all flesh, men and animals alike, corrupted its way and began to devour each other, every human thought being evil continually.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "all flesh",
+"ref": "Jub.5.2",
+"note": "corrupted its way; lawlessness; thoughts evil continually"
+}
+],
+"subject": [
+"history_geography",
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "Gen.6.1-5",
+"type": "back_reference",
+"note": "sons of God saw the daughters of men were fair, took wives of all they chose; every imagination of the thoughts evil continually",
+"to": [
+"Gen.6.1a"
+]
+},
+{
+"ref": "1En.7.2",
+"type": "callback",
+"note": "the women bore great giants",
+"to": [
+"1En.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "angels of God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "giants",
+"gloss": "English (translation)"
+},
+{
+"lemma": "lawlessness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.3a",
+"ref": "Jub.5.3",
+"end": "Jub.5.5",
+"heb": "God looked upon the earth, and behold it was corrupt … He said that He would destroy man and all flesh … But Noah found grace before the eyes of the Lord",
+"claim": "The angel states that God saw the earth corrupt and said He would destroy man and all flesh He had created, but Noah found grace before the Lord.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Noah",
+"ref": "Jub.5.5",
+"note": "found grace before the Lord"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "Gen.6.12",
+"type": "back_reference",
+"note": "God saw the earth and behold it was corrupt",
+"to": [
+"Gen.6.11a"
+]
+},
+{
+"ref": "Gen.6.8",
+"type": "back_reference",
+"note": "Noah found grace in the eyes of YHWH (מָצָא חֵן)",
+"to": [
+"Gen.6.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "corrupt",
+"gloss": "English (translation)"
+},
+{
+"lemma": "grace",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.6a",
+"ref": "Jub.5.6",
+"end": "Jub.5.7",
+"heb": "against the angels whom He had sent upon the earth, He was exceedingly wroth … He bade us to bind them in the depths of the earth … against their sons went forth a command … that they should be smitten with the sword",
+"claim": "The angel states that God was very angry with the angels He had sent to earth, ordered them uprooted from their dominion and had the angels of the presence bind them in the depths of the earth, where they remain, and commanded that their sons be killed by the sword.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the Watchers",
+"ref": "Jub.5.6",
+"note": "object of His exceeding wrath"
+}
+],
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "1En.10.4",
+"type": "callback",
+"note": "binding of the fallen angels beneath the earth",
+"to": [
+"1En.10.4a"
+]
+},
+{
+"ref": "Jub.4.15",
+"type": "back_reference",
+"note": "the angels whom He had sent upon the earth",
+"to": [
+"Jub.4.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "bind",
+"gloss": "English (translation)"
+},
+{
+"lemma": "depths of the earth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.8a",
+"ref": "Jub.5.8",
+"end": "Jub.5.8",
+"heb": "My spirit shall not always abide on man; for they also are flesh and their days shall be one hundred and twenty years",
+"claim": "The angel reports God saying that His spirit will not always remain on man, for they are flesh, and their days shall be one hundred and twenty years.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence"
+},
+"addressee": "none stated",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "divine pronouncement",
+"criterion": "quoted first-person divine speech"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "for they also are flesh",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.6.3",
+"type": "quotation",
+"note": "my spirit shall not abide in man for ever, for he is flesh; his days a hundred and twenty years",
+"to": [
+"Gen.6.3a"
+]
+}
+],
+"ambiguity": "the sentence stands between the judgment of the Watchers' sons and their mutual slaughter; whether it concerns mankind generally or the giants is not stated",
+"keyTerms": [
+{
+"lemma": "spirit",
+"gloss": "English (translation)"
+},
+{
+"lemma": "flesh",
+"gloss": "English (translation)"
+},
+{
+"lemma": "hundred and twenty years",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.9a",
+"ref": "Jub.5.9",
+"end": "Jub.5.11",
+"heb": "He sent His sword into their midst that each should slay his neighbour … their fathers were witnesses … they were bound in the depths of the earth for ever, until the day of the great condemnation",
+"claim": "The angel states that God sent His sword among the giants so that they killed each other until all were destroyed, while their fathers watched; the fathers were then bound in the depths of the earth until the day of great condemnation; God destroyed all, judging each by their wickedness.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "that each should slay his neighbour",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "1En.10.9",
+"type": "callback",
+"note": "the giants sent against one another to destroy each other in battle",
+"to": [
+"1En.10.9a"
+]
+},
+{
+"ref": "1En.10.12",
+"type": "callback",
+"note": "bound until the day of their judgment",
+"to": [
+"1En.10.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sword",
+"gloss": "English (translation)"
+},
+{
+"lemma": "great condemnation",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.12a",
+"ref": "Jub.5.12",
+"end": "Jub.5.12",
+"heb": "he made for all his works a new and righteous nature, so that they should not sin in their whole nature for ever, but should be all righteous each in his kind alway",
+"claim": "The angel states that God made for all His works a new and righteous nature so that they would not sin but be righteous each in its kind always.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality",
+"humanity"
+],
+"form": {
+"label": "declarative statement",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that they should not sin in their whole nature for ever",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"flag": {
+"reason": "'nature' is the translator's word for a Ge'ez term of uncertain range; claim depends on rendering"
+},
+"keyTerms": [
+{
+"lemma": "new and righteous nature",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.13a",
+"ref": "Jub.5.13",
+"end": "Jub.5.16",
+"heb": "the judgment of all is ordained and written on the heavenly tablets in righteousness … the great according to his greatness, and the small according to his smallness … He is not one who will regard the person (of any), nor is He one who will receive gifts … for He is a righteous judge",
+"claim": "The angel states that the judgment of all who depart from their ordained path is written on the heavenly tablets; nothing in heaven, earth, Sheol or darkness escapes judgment; God will judge great and small each by his way, without partiality or bribes, for He is a righteous judge.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "God",
+"ref": "Jub.5.16",
+"note": "a righteous judge, impartial and incorruptible"
+}
+],
+"subject": [
+"god_nature",
+"the_text",
+"reality"
+],
+"form": {
+"label": "declarative statement on divine judgment",
+"criterion": "angel's narration, narrative chain in generalising present/future"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "for He is a righteous judge",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.10.17",
+"type": "callback",
+"note": "who does not lift up faces nor take a bribe (לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד)",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteous judge",
+"gloss": "English (translation)"
+},
+{
+"lemma": "gifts",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.17a",
+"ref": "Jub.5.17",
+"end": "Jub.5.18",
+"heb": "of the children of Israel it has been written and ordained: If they turn to him in righteousness He will forgive all their transgressions … He will show mercy to all who turn from all their guilt once each year",
+"claim": "The angel states that it is written and ordained concerning Israel that if they turn to God in righteousness He will forgive all their transgressions, and that He will show mercy to all who turn from their guilt once each year.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"god_nature",
+"law"
+],
+"form": {
+"label": "declarative statement citing written ordinance",
+"criterion": "'it has been written and ordained' + conditional"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "Lev.16.34",
+"type": "callback",
+"note": "atonement for all their sins once in the year (אַחַת בַּשָּׁנָה)",
+"to": [
+"Lev.16.32a",
+"Lev.16.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "written and ordained",
+"gloss": "English (translation)"
+},
+{
+"lemma": "once each year",
+"gloss": "English (translation)"
+},
+{
+"lemma": "mercy",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.19a",
+"ref": "Jub.5.19",
+"end": "Jub.5.19",
+"heb": "no man's person was accepted save that of Noah alone; for his person was accepted in behalf of his sons … for his heart was righteous in all his ways",
+"claim": "The angel states that of all those who corrupted their ways before the flood, only Noah's person was accepted, and on his account his sons were saved from the flood, because his heart was righteous and he did not depart from what was ordained for him.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Noah",
+"ref": "Jub.5.19",
+"note": "heart righteous in all his ways; did not depart from what was ordained"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "declarative statement",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "for his heart was righteous in all his ways",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.6.9",
+"type": "callback",
+"note": "Noah a righteous man (אִישׁ צַדִּיק)",
+"to": [
+"Gen.6.9a"
+]
+},
+{
+"ref": "Gen.7.1",
+"type": "callback",
+"note": "you I have seen righteous before me in this generation",
+"to": [
+"Gen.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "accepted",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteous",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.20a",
+"ref": "Jub.5.20",
+"end": "Jub.5.22",
+"heb": "the Lord said that he would destroy everything … He commanded Noah to make him an ark, that he might save himself from the waters of the flood … Noah made the ark in all respects as He commanded him",
+"claim": "The angel states that the Lord said He would destroy all on earth and commanded Noah to build an ark to save himself, and Noah built it exactly as commanded, in the twenty-seventh jubilee.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Noah",
+"ref": "Jub.5.22",
+"note": "did all as commanded"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "that he might save himself from the waters of the flood",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.6.13-22",
+"type": "back_reference",
+"note": "command to make an ark; Noah did all that God commanded him",
+"to": [
+"Gen.6.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ark",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.23a",
+"ref": "Jub.5.23",
+"end": "Jub.5.27",
+"heb": "all that we brought to him, into the ark, and the Lord closed it from without … the Lord opened seven flood-gates of heaven … Fifteen cubits did the waters rise above all the high mountains",
+"claim": "The angel states that Noah entered the ark with all the angels brought him, the Lord shut it on the seventeenth; the Lord opened seven floodgates of heaven and seven mouths of the deep, it rained forty days and nights, the water rose fifteen cubits above the mountains and prevailed five months, one hundred and fifty days.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with dates and measures",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "Gen.7.11-24",
+"type": "back_reference",
+"note": "windows of heaven, fountains of the great deep, forty days and nights, fifteen cubits, 150 days; YHWH shut him in",
+"to": [
+"Gen.7.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "flood-gates",
+"gloss": "English (translation)"
+},
+{
+"lemma": "great deep",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.5.28a",
+"ref": "Jub.5.28",
+"end": "Jub.5.32",
+"heb": "the ark went and rested on the top of Lubar, one of the mountains of Ararat … on the seventeenth day in the second month the earth was dry … he opened the ark",
+"claim": "The angel states that the ark rested on Lubar, one of the mountains of Ararat; the deeps were closed on the new moon of the fourth month, the abysses opened on the seventh, the mountaintops were seen on the tenth, the earth on the first; the earth was dry on the seventeenth of the second month and Noah opened the ark on the twenty-seventh and released the animals.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with dates",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the generation of the flood",
+"links": [
+{
+"ref": "Gen.8.4-19",
+"type": "back_reference",
+"note": "ark rested on the mountains of Ararat; tops of mountains seen; earth dry in the second month on the twenty-seventh day",
+"to": [
+"Gen.8.4a"
+]
+}
+],
+"metaCandidate": "Urartu in Assyrian royal inscriptions (land of Ararat)",
+"keyTerms": [
+{
+"lemma": "Lubar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Ararat",
+"gloss": "English (translation)"
+},
+{
+"lemma": "new moon",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.1a",
+"ref": "Jub.6.1",
+"end": "Jub.6.3",
+"heb": "built an altar on that mountain … made atonement for the earth, and took a kid and made atonement by its blood for all the guilt of the earth … caused a goodly savour to arise, acceptable before the Lord",
+"claim": "The angel states that on the new moon of the third month Noah left the ark, built an altar, made atonement for all the guilt of the earth with a kid's blood, and offered fat, an ox, a goat, a sheep, kids, salt, doves, meal-offering, wine and frankincense as an acceptable savour.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah after the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "for everything that had been on it had been destroyed",
+"gloss": "",
+"class": "causal",
+"who": "Noah"
+}
+],
+"links": [
+{
+"ref": "Gen.8.20",
+"type": "back_reference",
+"note": "Noah built an altar and offered burnt offerings",
+"to": [
+"Gen.8.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "atonement",
+"gloss": "English (translation)"
+},
+{
+"lemma": "altar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "savour",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.4a",
+"ref": "Jub.6.4",
+"end": "Jub.6.4",
+"heb": "the Lord smelt the goodly savour, and He made a covenant with him that there should not be any more a flood to destroy the earth",
+"claim": "The angel states that the Lord smelled the savour and made a covenant with Noah that there would be no more flood and that seedtime, harvest and the seasons would never cease.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah after the flood",
+"links": [
+{
+"ref": "Gen.8.21-22",
+"type": "back_reference",
+"note": "smelled the pleasing odour; seedtime and harvest, cold and heat, summer and winter, day and night shall not cease",
+"to": [
+"Gen.8.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seed-time",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.5a",
+"ref": "Jub.6.5",
+"end": "Jub.6.9",
+"heb": "increase ye and multiply upon the earth … But flesh, with the life thereof, with the blood, ye shall not eat … Whoso sheddeth man's blood by man shall his blood be shed, for in the image of God made He man",
+"claim": "God tells Noah and his sons to increase and multiply, places the fear of them on all creatures, gives them all things for food but forbids eating flesh with its blood, requires human blood of beast and man, and declares that whoever sheds man's blood shall have his blood shed, for man is made in God's image.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence"
+},
+"addressee": "Noah and his sons",
+"subject": [
+"law",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "divine speech (blessing and apodictic law)",
+"criterion": "quoted first-person divine speech with imperatives and prohibitions"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah after the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "for the life of all flesh is in the blood",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "lest your blood of your lives be required",
+"gloss": "",
+"class": "negative_purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "for in the image of God made He man",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.9.1-7",
+"type": "quotation",
+"note": "be fruitful and multiply; fear and dread; flesh with its life, its blood, you shall not eat; whoso sheds man's blood ... in the image of God",
+"to": [
+"Gen.9.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "blood",
+"gloss": "English (translation)"
+},
+{
+"lemma": "image of God",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.10a",
+"ref": "Jub.6.10",
+"end": "Jub.6.14",
+"heb": "Noah and his sons swore that they would not eat any blood … On this account He spake to thee that thou shouldst make a covenant with the children of Israel in this month upon the mountain … this testimony is written concerning you",
+"claim": "The angel states that Noah and his sons swore not to eat blood and made a covenant in this month; on this account the Lord told Moses to make a covenant with Israel in this month on the mountain with blood sprinkled; the testimony is written that Israel never eat blood, on pain of being rooted out, and the law has no limit of days.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "aetiology of law with commands",
+"criterion": "'On this account' + imperative 'do thou command'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"purposes": [
+{
+"marker": "other",
+"heb": "On this account He spake to thee",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "so that you should not eat on any day any blood",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "so that their names and their seed may be before the Lord our God continually",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "so that they may continue supplicating on your behalf with blood before the altar",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.24.8",
+"type": "callback",
+"note": "Moses sprinkled the blood upon the people: the blood of the covenant",
+"to": [
+"Exod.24.7a"
+]
+},
+{
+"ref": "Lev.17.10-14",
+"type": "callback",
+"note": "prohibition of eating any blood, cut off",
+"to": [
+"Lev.17.10a"
+]
+}
+],
+"ambiguity": "'your behalf' in 6.14 (supplicating on your behalf) has no clear referent in the translation",
+"keyTerms": [
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blood",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.15a",
+"ref": "Jub.6.15",
+"end": "Jub.6.16",
+"heb": "He set His bow in the cloud for a sign of the eternal covenant that there should not again be a flood",
+"claim": "The angel states that God gave Noah and his sons a sign, His bow in the cloud, for the eternal covenant that there would be no more flood.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah after the flood",
+"links": [
+{
+"ref": "Gen.9.12-17",
+"type": "back_reference",
+"note": "my bow in the cloud, sign of the eternal covenant (בְּרִית עוֹלָם)",
+"to": [
+"Gen.9.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "bow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+},
+{
+"lemma": "eternal covenant",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.17a",
+"ref": "Jub.6.17",
+"end": "Jub.6.19",
+"heb": "it is ordained and written on the heavenly tablets, that they should celebrate the feast of weeks in this month once a year, to renew the covenant every year … his sons did away with (it) until the days of Abraham",
+"claim": "The angel states that for this reason the heavenly tablets ordain the feast of weeks in this month yearly to renew the covenant; it was kept in heaven from creation to Noah, by Noah and his sons until his death, then abandoned by his sons, who ate blood, until Abraham; Abraham, Isaac and Jacob kept it, Israel forgot it, and it was renewed on this mountain.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Noah's sons",
+"ref": "Jub.6.18",
+"note": "abolished the feast and ate blood"
+},
+{
+"evaluator": "angel of the presence",
+"of": "Abraham, Isaac and Jacob",
+"ref": "Jub.6.19",
+"note": "observed the feast"
+}
+],
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "aetiology of festival with history of observance",
+"criterion": "'For this reason it is ordained and written'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"purposes": [
+{
+"marker": "other",
+"heb": "For this reason",
+"gloss": "",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "to renew the covenant every year",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.16.10",
+"type": "callback",
+"note": "feast of weeks (חַג שָׁבֻעוֹת)",
+"to": [
+"Deut.16.9a"
+]
+}
+],
+"divergence": "the bracketed date '[1309-1659 A.M.]' in 6.18 is the translator's insertion, not the text",
+"keyTerms": [
+{
+"lemma": "feast of weeks",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.20a",
+"ref": "Jub.6.20",
+"end": "Jub.6.22",
+"heb": "For it is the feast of weeks and the feast of first fruits: this feast is twofold … For I have written in the book of the first law, in that which I have written for thee",
+"claim": "The angel tells Moses to command Israel to keep this festival one day a year in this month, for it is the feast of weeks and of first fruits, twofold in nature; the speaker says he has written in the book of the first law that Moses should celebrate it in its season and has explained its sacrifices.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "command with reference to a book",
+"criterion": "imperative 'do thou command' + 'I have written'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"purposes": [
+{
+"marker": "other",
+"heb": "that the children of Israel should remember and should celebrate it",
+"gloss": "",
+"class": "purpose",
+"who": "the speaker"
+}
+],
+"links": [
+{
+"ref": "Exod.34.22",
+"type": "callback",
+"note": "feast of weeks, of the first fruits of wheat harvest",
+"to": [
+"Exod.34.22a"
+]
+},
+{
+"ref": "Exod.23.16",
+"type": "callback",
+"note": "feast of harvest, first fruits",
+"to": [
+"Exod.23.14a"
+]
+}
+],
+"ambiguity": "the 'I' who wrote 'the book of the first law' is not identified: the angel speaking or God through the angel",
+"flag": {
+"reason": "'book of the first law' probably designates an earlier written law (cf. Exodus-Leviticus), but the referent is not stated"
+},
+"keyTerms": [
+{
+"lemma": "book of the first law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "first fruits",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.23a",
+"ref": "Jub.6.23",
+"end": "Jub.6.28",
+"heb": "on the new moon of the first month, and on the new moon of the fourth month … are the days of remembrance … Noah ordained them for himself as feasts for the generations for ever",
+"claim": "The angel states that the new moons of the first, fourth, seventh and tenth months are days of remembrance dividing the year, written as testimony; Noah ordained them as memorial feasts because on them he was bidden to build the ark, the deep was closed, the abysses opened, and the mountaintops were seen.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "aetiology of feasts",
+"criterion": "'on this account he ordained them' with list of events"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"purposes": [
+{
+"marker": "other",
+"heb": "on this account he ordained them for himself as feasts for a memorial",
+"gloss": "",
+"class": "causal",
+"who": "Noah"
+}
+],
+"links": [
+{
+"ref": "Jub.5.29-30",
+"type": "repetition",
+"note": "new moons of the fourth, seventh and tenth months in the flood account",
+"to": [
+"Jub.5.28a"
+]
+},
+{
+"ref": "Gen.8.5",
+"type": "callback",
+"note": "tenth month first day, tops of mountains seen",
+"to": [
+"Gen.8.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "days of remembrance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "new moon",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.29a",
+"ref": "Jub.6.29",
+"end": "Jub.6.31",
+"heb": "they placed them on the heavenly tablets, each had thirteen weeks … all the days of the commandment will be two and fifty weeks of days … there is no neglecting (this commandment)",
+"claim": "The angel states that these four days were placed on the heavenly tablets, each quarter thirteen weeks, so that the year is fifty-two weeks, as engraved on the tablets, and the commandment may not be neglected in any year.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text",
+"reality"
+],
+"form": {
+"label": "calendrical statute",
+"criterion": "angel's narration, narrative chain with numerical prescription"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"ambiguity": "'they' who placed them on the tablets is not identified",
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fifty-two weeks",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.32a",
+"ref": "Jub.6.32",
+"end": "Jub.6.34",
+"heb": "command thou the children of Israel that they observe the years according to this reckoning- three hundred and sixty-four days … if they do neglect … they will disturb all their seasons",
+"claim": "The angel tells Moses to command Israel to reckon the year as three hundred and sixty-four days so that feasts fall correctly, and declares that if they neglect it they will disturb all seasons, the years will be dislodged, and they will forget the new moons, seasons and sabbaths.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "command with conditional warning",
+"criterion": "imperative + 'if ... then'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"divergence": "6.33 repeats a clause in square brackets, marked in the file as a doublet",
+"metaCandidate": "Qumran calendrical texts (364-day year, e.g. 4Q319-4Q330)",
+"keyTerms": [
+{
+"lemma": "three hundred and sixty-four days",
+"gloss": "English (translation)"
+},
+{
+"lemma": "reckoning",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.6.35a",
+"ref": "Jub.6.35",
+"end": "Jub.6.38",
+"heb": "it is not of my own devising; for the book (lies) written before me … those who will assuredly make observations of the moon … ten days too soon … For this reason I command and testify to thee that thou mayst testify to them",
+"claim": "The angel states that he does not speak of his own devising, for the book lies written before him and the division of days is ordained on the heavenly tablets lest Israel follow Gentile feasts; some will observe the moon, which comes ten days too soon each year, and confuse holy and unclean days; after Moses' death Israel will not keep the 364-day year and will eat blood, so he testifies to Moses that Moses may testify to them.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "the Gentiles",
+"ref": "Jub.6.35",
+"note": "their feasts follow error and ignorance"
+},
+{
+"evaluator": "angel of the presence",
+"of": "Israel after Moses",
+"ref": "Jub.6.38",
+"note": "will disturb the year and eat blood"
+}
+],
+"subject": [
+"the_text",
+"law",
+"reality"
+],
+"form": {
+"label": "prophetic warning",
+"criterion": "first-person testimony with 'For I know' and predictions"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; the angel applies the Noah narrative to Israel's law",
+"purposes": [
+{
+"marker": "other",
+"heb": "lest they forget the feasts of the covenant",
+"gloss": "",
+"class": "negative_purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "that thou mayst testify to them",
+"gloss": "",
+"class": "purpose",
+"who": "the angel"
+},
+{
+"marker": "other",
+"heb": "for after thy death thy children will disturb (them)",
+"gloss": "",
+"class": "causal",
+"who": "the angel"
+}
+],
+"metaCandidate": "lunar (354-day) versus 364-day calendar disputes in Second Temple sources (Qumran texts)",
+"ambiguity": "the 'I' who knows and declares may be the angel or God speaking through him",
+"keyTerms": [
+{
+"lemma": "book",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "moon",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.1a",
+"ref": "Jub.7.1",
+"end": "Jub.7.6",
+"heb": "Noah planted vines on the mountain on which the ark had rested, named Lubar … he made a burnt sacrifice unto the Lord … that he might make atonement thereby for himself and his sons",
+"claim": "The angel states that Noah planted vines on Lubar, kept the wine until the new moon of the first month of the fifth year, celebrated the feast with sacrifices of an ox, a ram, seven sheep and a kid to atone for himself and his sons, and rejoiced and drank with his children.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "that he might make atonement thereby for himself and his sons",
+"gloss": "",
+"class": "purpose",
+"who": "Noah"
+}
+],
+"links": [
+{
+"ref": "Gen.9.20",
+"type": "back_reference",
+"note": "Noah planted a vineyard",
+"to": [
+"Gen.9.20a"
+]
+},
+{
+"ref": "Lev.19.23-25",
+"type": "callback",
+"note": "fruit of the fourth and fifth year",
+"to": [
+"Lev.19.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "vines",
+"gloss": "English (translation)"
+},
+{
+"lemma": "atonement",
+"gloss": "English (translation)"
+},
+{
+"lemma": "burnt sacrifice",
+"gloss": "English (translation)"
+}
+]
+}
+]

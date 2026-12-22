@@ -1,0 +1,150 @@
+{
+ "unit": "Ps-11",
+ "ops": [
+  {
+   "op": "retarget",
+   "id": "Ps.134.1b",
+   "ref": "Ps.135.1",
+   "new": "Ps.135.2",
+   "note": "שֶׁעֹמְדִים בְּבֵית יְהוָה; Ps 134.1 has הָעֹמְדִים בְּבֵית־יְהוָה",
+   "reason": "The quoted words שֶׁעֹמְדִים בְּבֵית יְהוָה stand in Ps 135.2, not in the cited Ps 135.1; the link is moved to the verse that holds them, which lies in the same target entry."
+  },
+  {
+   "op": "retarget",
+   "id": "Ps.135.8a",
+   "ref": "Ps.136.17",
+   "new": "Ps.136.22",
+   "note": "נַחֲלָה לְיִשְׂרָאֵל (Ps 135.12 עַמּוֹ, Ps 136.22 עַבְדּוֹ), closing the parallel sequence of slain kings, Sihon, Og and the land given as inheritance (Ps 136.17-22)",
+   "reason": "The quoted words נַחֲלָה לְיִשְׂרָאֵל stand in Ps 136.22, not in the cited Ps 136.17; the link is moved to the verse that holds them, within the same target entry."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.135.15a",
+   "ref": "Ps.115.4",
+   "note": "near-verbatim idol list: עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם (Ps 135.15 עֲצַבֵּי הַגּוֹיִם); the list continues to Ps 115.8",
+   "reason": "The note quoted כְּמוֹהֶם יִהְיוּ עֹשֵׂיהֶם as standing in Ps 115.4; those words stand in Ps 115.8. The note now quotes only the wording of the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "Ps.138.4a",
+   "field": "claim",
+   "value": "The psalmist states that all the kings of the earth will thank YHWH, for they have heard the words of his mouth, and will sing of his ways because his glory is great, and that though YHWH is high he sees the lowly and knows the haughty from afar.",
+   "reason": "כִּי שָׁמְעוּ is a perfect ('for they have heard'); the claim had softened it to 'when they hear'."
+  },
+  {
+   "op": "set",
+   "id": "Ps.139.1b",
+   "field": "divergence",
+   "value": "v.6: ketiv פלאיה with qere פְּלִיאָה \"wonderful\" (OSHB WLC).",
+   "reason": "The qere was given as פְּלִאָה; the OSHB WLC qere of Ps 139.6 reads פְּלִיאָה."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.139.1b",
+   "finding": "The ketiv/qere at 139.6 is unflagged.",
+   "reason": "The ketiv/qere at 139.6 has now been checked against the OSHB WLC text and the corrected qere recorded, so no unverified flag is needed."
+  },
+  {
+   "op": "set",
+   "id": "Ps.139.13a",
+   "field": "ambiguity",
+   "value": "נִפְלֵיתִי (139.14) is parsed by MORPH under פלה ('be distinct, set apart'), giving 'I am awesomely set apart'; it is commonly rendered as if from פלא ('I am wonderfully made'), the root of the following נִפְלָאִים.",
+   "reason": "The gloss and claim render נִפְלֵיתִי as from פלא, whereas MORPH assigns it to פלה; the root question was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Ps.139.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "תַּכְלִית שִׂנְאָה ('utmost hatred') is an intensifier of degree with no comparison stated; intensifiers are not recorded as rankings."
+  },
+  {
+   "op": "set",
+   "id": "Ps.139.19a",
+   "field": "claim",
+   "value": "The psalmist wishes that God would slay the wicked, orders men of bloodshed to depart from him, describes them as those who speak of God with evil intent (נָשֻׂא לַשָּׁוְא עָרֶיךָ, rendering uncertain: 'your enemies lift up in vain'), and declares that he hates those who hate YHWH with utmost hatred and counts them his enemies.",
+   "reason": "The claim said 'taking his name in vain', but 'name' does not stand in נָשֻׂא לַשָּׁוְא עָרֶיךָ; the clause is reported as it stands, with its difficulty marked."
+  },
+  {
+   "op": "set",
+   "id": "Ps.139.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "psalmist",
+     "of": "men of blood / the wicked",
+     "ref": "Ps.139.20",
+     "note": "they speak of God for schemes (לִמְזִמָּה); called עָרֶיךָ (your enemies) who lift up in vain; haters of YHWH (139.21)"
+    }
+   ],
+   "reason": "The evaluation said 'take his name in vain', which the verse does not say, and cited 139.19 for wording that stands in 139.20."
+  },
+  {
+   "op": "set",
+   "id": "Ps.142.6a",
+   "field": "claim",
+   "value": "The psalmist states that he has cried to YHWH and called him his refuge and portion in the land of the living, asks to be heard because he is brought very low and to be rescued from persecutors stronger than he, and asks to be brought out of prison to thank YHWH's name, saying the righteous will surround him for YHWH will deal bountifully with him.",
+   "reason": "תִגְמֹל is imperfect (MORPH Vqi2ms, 'you will deal'); the claim had rendered it as a past act ('has dealt bountifully')."
+  },
+  {
+   "op": "retype",
+   "id": "Ps.143.1b",
+   "ref": "Rom.3.20",
+   "type": "callback",
+   "reason": "The Greek wording is adapted (πᾶσα σάρξ against LXX πᾶς ζῶν) and carries no citation formula; it is an allusion with real shared wording, not a quotation."
+  },
+  {
+   "op": "retype",
+   "id": "Ps.143.1b",
+   "ref": "Gal.2.16",
+   "type": "callback",
+   "reason": "The Greek wording is adapted (πᾶσα σάρξ against LXX πᾶς ζῶν) and carries no citation formula; it is an allusion with real shared wording, not a quotation."
+  },
+  {
+   "op": "set",
+   "id": "Ps.144.12a",
+   "field": "claim",
+   "value": "The psalmist describes a people whose sons are like plants grown up in their youth and daughters like carved corner pillars, whose barns are full and flocks multiply, with no breach, no going out and no outcry in their squares, and declares blessed the people for whom it is so and whose God is YHWH.",
+   "reason": "The claim had glossed אֵין־פֶּרֶץ וְאֵין יוֹצֵאת as 'no breach in the walls, no exile', specifying senses the verse does not state."
+  },
+  {
+   "op": "retype",
+   "id": "Ps.146.5a",
+   "ref": "Acts.4.24",
+   "type": "formula",
+   "reason": "The Greek creation formula is shared equally with Exod 20.11 and carries no citation marker; it is a formula, not a quotation of this psalm."
+  },
+  {
+   "op": "set",
+   "id": "Ps.147.1a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי־טוֹב זַמְּרָה אֱלֹהֵינוּ כִּי־נָעִים",
+     "gloss": "for it is good to sing praise to our God, for it is pleasant",
+     "class": "causal",
+     "who": "the psalmist, grounding the call to praise"
+    }
+   ],
+   "reason": "The כִּי clauses ground the call to praise and were not recorded, unlike the parallel כִּי clauses in Ps.135.1a, Ps.147.12a and Ps.148.5a."
+  },
+  {
+   "op": "set",
+   "id": "Ps.147.10a",
+   "field": "claim",
+   "value": "The psalmist states that YHWH does not delight in the strength of the horse nor take pleasure in the legs of a man, but takes pleasure in those who fear him and hope for his kindness.",
+   "reason": "שׁוֹקֵי הָאִישׁ means 'the legs of a man'; the claim had interpreted it as 'swiftness of men'."
+  },
+  {
+   "op": "set",
+   "id": "Ps.147.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX division of Ps 147 (a new psalm at v.12) is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is recorded without the flag that marks it as unverified."
+  }
+ ],
+ "unitemised": []
+}

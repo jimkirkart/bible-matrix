@@ -1,0 +1,82 @@
+{
+ "unit": "Bel-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Bel.1.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The divergence note's account of the Old Greek superscription (attribution to the prophecy of Habakkuk; Daniel called a priest) is unverified detail."
+   },
+   "reason": "The divergence note is marked as unverified, but the entry carried no flag as an unverified textual statement requires."
+  },
+  {
+   "op": "set",
+   "id": "Bel.1.1a",
+   "field": "setting",
+   "value": "The reign of Cyrus the Persian, who received Astyages' kingdom (1.1); the story concerns the idol Bel of the Babylonians (1.3). This verse names no place.",
+   "reason": "1.1 names only the succession from Astyages to Cyrus; the place appears only in 1.3 ('τοῖς Βαβυλωνίοις'), so the setting now says where each element comes from."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.5a",
+   "finding": "The setting 'Babylon under Cyrus' is repeated in every entry though the text never states it as a place in v.1.",
+   "reason": "For the entries after 1.1 the setting is supported by 1.1 (Cyrus) and 1.3 ('τοῖς Βαβυλωνίοις'), which the audit itself calls defensible; only Bel.1.1a, which covers v.1 alone, is corrected."
+  },
+  {
+   "op": "set",
+   "id": "Bel.1.10a",
+   "field": "claim",
+   "value": "Bel had seventy priests besides wives and children (the narrator's statement, 1.10); the priests then propose that the king set out the food and mix the wine, shut the door and seal it with his ring, and that if in the morning he finds Bel has not eaten everything they will die, or else Daniel, who lies against them.",
+   "reason": "1.10 is narration and 1.11-12 the priests' speech; the claim opened with 'The narrator states' while the entry types the speaker as the priests, and it now separates the two voices."
+  },
+  {
+   "op": "set",
+   "id": "Bel.1.10a",
+   "field": "flag",
+   "value": {
+    "reason": "1.10 is the narrator's statement; the speaker typing (the priests of Bel) applies to the proposal of 1.11-12."
+   },
+   "reason": "The entry's range includes a narrator's verse while the speaker is typed as the priests; the flag now discloses this."
+  },
+  {
+   "op": "set",
+   "id": "Bel.1.13a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "1.13 reports only that the priests were unconcerned ('κατεφρόνουν') because they had made a hidden entrance; the narrator pronounces no verdict, and 'deceivers' was the analyst's inference."
+  },
+  {
+   "op": "rmlink",
+   "id": "Bel.1.5a",
+   "ref": "Ps.115.4",
+   "reason": "Bel 1:5 'εἴδωλα χειροποίητα' shares no wording with Ps 115:4 ('מַעֲשֵׂה יְדֵי אָדָם'); the corrected note itself records 'not shared wording', and the Greek of that psalm verse ('ἔργα χειρῶν ἀνθρώπων') could not be checked in any source here. A theme-only link is removed."
+  },
+  {
+   "op": "settext",
+   "book": "Bel",
+   "key": "1.18",
+   "english": "And as soon as he had opened the door, the king looked upon the table, and cried with a loud voice, Great art thou, O Bel, and with thee is no deceit at all. [wording corrected; the digital source text reads \"dour\"]",
+   "reason": "Digital slip 'dour'; the printed KJV reads 'opened the door' (Greek τῷ ἀνοῖξαι τὰς θύρας)."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.23a",
+   "finding": "Bel.1.24 ENG adds 'Wilt thou also say that this is of brass? lo, he liveth…', absent from Swete's Theodotion.",
+   "reason": "The English is the KJV's own wording, translated from a different base text; it is not a typing slip, so settext does not apply, and no entry builds on it. The difference is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.33a",
+   "finding": "Bel.1.36 ORIG breaks off mid-phrase at 'ἐν τῷ ῥοίζῳ τοῦ'.",
+   "reason": "This belongs to the source gap of Bel 37-42, already reported, and the entry flags it correctly; no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.10a",
+   "finding": "Bel.1.3-29 OCR slips in ORIG (ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν, οἰ, ψευδόμένος, θὑραν, ὤρθρίσεν, δι ὅν, οὺ, ΙΙαράδος, ἴδεν).",
+   "reason": "These are defects of the digital source text, mostly flagged in the entries, and no entry builds on a misread word; excerpts must reproduce the file as printed."
+  }
+ ],
+ "unitemised": []
+}

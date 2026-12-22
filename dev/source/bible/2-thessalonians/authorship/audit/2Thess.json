@@ -1,0 +1,21 @@
+{
+ "book": "2Thess",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "witnesses[0]",
+   "problem": "Only Polycarp's parallel to 2 Thess 3:15 is recorded; Polycarp, To the Philippians 11.3 ('he boasts of you in all the churches', cf. 2 Thess 1:4) is the parallel usually cited, and Irenaeus, Against Heresies 3.7.2 (flagged) names the letter.",
+   "evidence": "witnesses[0]; unresolved[1].",
+   "proposed_fix": "Add both, marking the Polycarp parallel as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[1]",
+   "problem": "Pseudonymous lower bound null while the same analyst uses Paul's death (AD 68) as a firm bound in the Pastorals; see the Eph finding.",
+   "evidence": "1Tim.json timeline.",
+   "proposed_fix": "Apply one rule across the Pauline records."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

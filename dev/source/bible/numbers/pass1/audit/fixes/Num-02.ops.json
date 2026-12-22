@@ -1,0 +1,258 @@
+{
+ "unit": "Num-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Num.16.20a",
+   "finding": "Num.16.20a: heb has וַאֲכַלֶּה (hataf patah) where ORIG 16.21 has וַאַכַלֶּה; excerpt not verbatim (vocalisation only).",
+   "reason": "The finding is correct: the WLC (Leningrad) reads וַאַכַלֶּה with patah in 16:21, while the excerpt has hataf patah. The heb field is not settable by these operations, so the matrix thread must restore the source vocalisation."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.16.20a",
+   "ref": "Gen.18.23",
+   "reason": "Num 16:22 (הָאִישׁ אֶחָד יֶחֱטָא וְעַל כָּל־הָעֵדָה תִּקְצֹף) and Gen 18:23 (הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע) share no wording; the link rests on theme alone and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.16.20a",
+   "field": "flag",
+   "value": {
+    "reason": "Mixed speech: YHWH's command (16:21) and Moses and Aaron's plea (16:22)."
+   },
+   "reason": "The clause about the Gen 18:23 link is dropped because that link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.12.3a",
+   "field": "priority",
+   "value": {
+    "heb": "ענו מְאֹד מִכֹּל הָאָדָם",
+    "note": "The text sets Moses above all humankind in this quality (comparative מִן with כֹּל).",
+    "kind": "ranking"
+   },
+   "reason": "The heb was vocalised עָנָו, while the source has the unpointed ketiv ענו; it now stands verbatim."
+  },
+  {
+   "op": "set",
+   "id": "Num.12.3a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Moses",
+     "ref": "Num.12.3",
+     "note": "The narrator states that the man Moses was ענו מְאֹד מִכֹּל הָאָדָם אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה."
+    }
+   ],
+   "reason": "The narrator's verdict on Moses is explicit in 12:3 and was recorded only as a priority."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.4a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "lebilti",
+     "heb": "אֵין כֹּל בִּלְתִּי אֶל־הַמָּן עֵינֵינוּ",
+     "gloss": "there is nothing at all except the manna before our eyes",
+     "class": "exceptive",
+     "who": "the people (describing their condition)"
+    }
+   ],
+   "reason": "בִּלְתִּי here means 'except'; the schema has an exceptive class, which replaces 'result'."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.4a",
+   "field": "flag",
+   "value": {
+    "reason": "הָאסַפְסֻף is a hapax."
+   },
+   "reason": "The flag's claim that the schema forced the class 'result' is withdrawn, since the exceptive class exists and is now used."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.21a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Moses",
+    "mediator": null
+   },
+   "reason": "The excerpt opens with Moses' objection (11:21-22), typed prophet as in Num.11.11a and Num.14.13a; YHWH's reply in 11:23 is recorded in the flag."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.21a",
+   "field": "addressee",
+   "value": "YHWH",
+   "reason": "Moses addresses YHWH in 11:21-22; the addressee follows the speaker now recorded."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.21a",
+   "field": "flag",
+   "value": {
+    "reason": "Mixed speech: Moses' objection (11:21-22) and YHWH's reply to Moses (11:23); the speaker field records the opening speaker."
+   },
+   "reason": "The entry holds two speakers and the single speaker field cannot record both; the flag records the second."
+  },
+  {
+   "op": "set",
+   "id": "Num.17.9a",
+   "field": "claim",
+   "value": "YHWH tells Moses that they are to rise from the congregation (plural הֵרֹמּוּ) so he can consume it; they fall on their faces; Moses tells Aaron to take the censer with altar fire and incense and hurry to make atonement, for wrath has gone out from YHWH and the plague has begun; Aaron runs into the assembly, offers incense, atones for the people and stands between the dead and the living, and the plague is checked.",
+   "reason": "Num 17:9 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה; only the plural imperative of 17:10 includes others, so the claim no longer says YHWH spoke to Moses and Aaron."
+  },
+  {
+   "op": "renote",
+   "id": "Num.17.9a",
+   "ref": "Num.16.21",
+   "note": "הִבָּדְלוּ … וַאַכַלֶּה אֹתָם כְּרָגַע (16:21) / הֵרֹמּוּ … וַאֲכַלֶּה אֹתָם כְּרָגַע (17:10)",
+   "reason": "The note quoted the form of 17:10 as if it stood in 16:21, which reads וַאַכַלֶּה; it now gives the forms of both verses."
+  },
+  {
+   "op": "set",
+   "id": "Num.18.8a",
+   "field": "priority",
+   "value": {
+    "heb": "קֹדֶשׁ קָדָשִׁים",
+    "note": "Superlative grade of holiness ('holy of holies') assigned to these offerings.",
+    "kind": "ranking"
+   },
+   "reason": "Num 18:9 has the superlative construct קֹדֶשׁ קָדָשִׁים, recorded elsewhere in the matrix (Lev.24.5a, Exod.30.22a) and missing here."
+  },
+  {
+   "op": "renote",
+   "id": "Num.11.33a",
+   "ref": "Ps.78.30",
+   "note": "shared root: הַבָּשָׂר עוֹדֶנּוּ בֵּין שִׁנֵּיהֶם … וְאַף יְהוָה חָרָה בָעָם (Num 11:33) / עוֹד אָכְלָם בְּפִיהֶם (Ps 78:30), with וְאַף אֱלֹהִים עָלָה בָהֶם following in Ps 78:31",
+   "reason": "The note called the wording near-verbatim and quoted the anger clause, which stands in Ps 78:31; it now quotes the forms of each verse."
+  },
+  {
+   "op": "renote",
+   "id": "Num.11.33a",
+   "ref": "Num.33.16",
+   "note": "קִבְרוֹת הַתַּאֲוָה (Num 11:34) / וַיַּחֲנוּ בְּקִבְרֹת הַתַּאֲוָה (Num 33:16); חֲצֵרֹת follows in 33:17",
+   "reason": "Hazeroth does not stand in Num 33:16; the note now quotes the shared place name in the cited verse and places Hazeroth in 33:17."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.12.4a",
+   "ref": "Exod.33.11",
+   "reason": "Exod 33:11 (פָּנִים אֶל־פָּנִים) and Num 12:8 (פֶּה אֶל־פֶּה) share no wording; the link is thematic and is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.12.4a",
+   "ref": "Deut.34.10",
+   "reason": "Deut 34:10 (פָּנִים אֶל־פָּנִים, כְּמֹשֶׁה) shares no wording with Num 12:4-8 beyond the common noun נָבִיא; the link is thematic and is removed for the same reason as the Exod 33:11 link."
+  },
+  {
+   "op": "renote",
+   "id": "Num.10.5a",
+   "ref": "Num.2.3",
+   "note": "וְנָסְעוּ הַמַּחֲנוֹת הַחֹנִים קֵדְמָה (10:5) / וְהַחֹנִים קֵדְמָה מִזְרָחָה (2:3)",
+   "reason": "The note described the order of camps without quoting; both verses share the phrase הַחֹנִים קֵדְמָה, which is now quoted."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.16.1a",
+   "ref": "Exod.19.6",
+   "reason": "Num 16:3 (כָל־הָעֵדָה כֻּלָּם קְדֹשִׁים) and Exod 19:6 (גּוֹי קָדוֹשׁ) share only the common root קדשׁ; the link is thematic and is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Num.9.9a",
+   "ref": "2Chr.30.2",
+   "note": "בַּחֹדֶשׁ הַשֵּׁנִי … יַעֲשׂוּ אֹתוֹ (Num 9:11) / לַעֲשׂוֹת הַפֶּסַח בַּחֹדֶשׁ הַשֵּׁנִי (2 Chr 30:2)",
+   "reason": "The note gave a theme only; both verses share the phrase בַּחֹדֶשׁ הַשֵּׁנִי with the verb עשׂה of keeping the Passover, which is now quoted."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.10.29a",
+   "ref": "Gen.12.7",
+   "reason": "Num 10:29 (אֹתוֹ אֶתֵּן לָכֶם) and Gen 12:7 (לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת) share only the common verb אֶתֵּן; the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.10.29a",
+   "field": "flag",
+   "value": {
+    "reason": "חֹתֵן מֹשֶׁה may apply grammatically to Hobab or to Reuel; the kinship designation is ambiguous."
+   },
+   "reason": "The clause about the Gen 12:7 link is dropped because that link is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.15.37a",
+   "ref": "Num.13.2",
+   "reason": "Num 15:39 (וְלֹא־תָתֻרוּ אַחֲרֵי לְבַבְכֶם) and Num 13:2 (וְיָתֻרוּ אֶת־אֶרֶץ כְּנַעַן) share only the root תור in different senses; the text marks no reference to the scouts, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.15.37a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the removed link to Num 13:2."
+  },
+  {
+   "op": "set",
+   "id": "Num.14.24a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Caleb",
+     "ref": "Num.14.24",
+     "note": "YHWH calls him עַבְדִּי כָלֵב, says רוּחַ אַחֶרֶת עִמּוֹ and that וַיְמַלֵּא אַחֲרָי."
+    }
+   ],
+   "reason": "YHWH's verdict on Caleb is explicit in 14:24; it was recorded only in Num.13.30a and Num.14.5a."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.26a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Joshua",
+     "ref": "Num.11.29",
+     "note": "Moses asks Joshua הַמְקַנֵּא אַתָּה לִי, a rebuke of his request to restrain Eldad and Medad."
+    }
+   ],
+   "reason": "Moses' rebuke of Joshua in 11:29 is recognised in the flag but was missing from the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Num.11.26a",
+   "field": "flag",
+   "value": {
+    "reason": "בַּכְּתֻבִים refers to a written register of the seventy."
+   },
+   "reason": "The flag's second clause duplicated the evaluation now recorded."
+  },
+  {
+   "op": "renote",
+   "id": "Num.14.31a",
+   "ref": "Num.14.3",
+   "note": "נָשֵׁינוּ וְטַפֵּנוּ יִהְיוּ לָבַז (14:3) / וְטַפְּכֶם אֲשֶׁר אֲמַרְתֶּם לָבַז יִהְיֶה (14:31)",
+   "reason": "The note called the wording verbatim, but 14:31 has וְטַפְּכֶם … לָבַז יִהְיֶה; both forms are now given."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.16.4a",
+   "finding": "Num.16.6 (verse): ENG reads 'censors' for censers; possibly a slip in the source edition.",
+   "reason": "The displayed English of Num 16:6 reads 'censors' for 'censers'; whether the source edition has the slip is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.16.28a",
+   "finding": "Num.16.29 (verse): ENG 'LORD hath not sent Me' capitalises Moses' own 'me' as a divine pronoun; possibly a slip in the source edition.",
+   "reason": "The displayed English of Num 16:29 capitalises 'Me' in Moses' own words; whether the source edition has this is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display to 'me'."
+  }
+ ],
+ "unitemised": []
+}

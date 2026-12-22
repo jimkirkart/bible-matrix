@@ -1,0 +1,5235 @@
+[
+{
+"id": "Gen.7.6a",
+"ref": "Gen.7.6",
+"end": "Gen.7.9",
+"heb": "וְנֹחַ בֶּן־שֵׁשׁ מֵאוֹת שָׁנָה וְהַמַּבּוּל הָיָה מַיִם עַל־הָאָרֶץ … שְׁנַיִם שְׁנַיִם בָּאוּ אֶל־נֹחַ אֶל־הַתֵּבָה זָכָר וּנְקֵבָה כַּאֲשֶׁר צִוָּה אֱלֹהִים אֶת־נֹחַ",
+"gloss": "And Noach was a son of six hundred years, and the flood was water upon the earth … Two two they came to Noach into the ark, male and female, as God commanded Noach",
+"claim": "The narrator states that Noach was 600 years old when the flood came, that he, his sons, wife and sons' wives entered the ark because of the flood waters, and that clean and unclean animals, birds and creeping things came to him two by two, male and female, as God had commanded.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "circumstantial verbless clause then wayyiqtol chain with כַּאֲשֶׁר צִוָּה formula"
+},
+"setting": "the flood",
+"links": [
+{
+"ref": "Gen.6.19",
+"type": "fulfillment",
+"note": "שְׁנַיִם … זָכָר וּנְקֵבָה",
+"to": [
+"Gen.6.18a"
+]
+},
+{
+"ref": "Gen.6.18",
+"type": "fulfillment",
+"note": "אַתָּה וּבָנֶיךָ וְאִשְׁתְּךָ וּנְשֵׁי־בָנֶיךָ",
+"to": [
+"Gen.6.18a"
+]
+}
+],
+"divergence": "Some witnesses (SP and others) read YHWH for Elohim in 7:9 (unverified).",
+"flag": {
+"reason": "'Two two' of clean animals here stands beside 'seven seven' in 7:2 without comment."
+},
+"keyTerms": [
+{
+"lemma": "מַבּוּל",
+"gloss": "flood"
+},
+{
+"lemma": "תֵּבָה",
+"gloss": "ark"
+},
+{
+"lemma": "שְׁנַיִם",
+"gloss": "two"
+}
+]
+},
+{
+"id": "Gen.7.10a",
+"ref": "Gen.7.10",
+"end": "Gen.7.12",
+"heb": "בִּשְׁנַת שֵׁשׁ־מֵאוֹת שָׁנָה לְחַיֵּי־נֹחַ בַּחֹדֶשׁ הַשֵּׁנִי בְּשִׁבְעָה־עָשָׂר יוֹם לַחֹדֶשׁ בַּיּוֹם הַזֶּה נִבְקְעוּ כָּל־מַעְיְנֹת תְּהוֹם רַבָּה וַאֲרֻבֹּת הַשָּׁמַיִם נִפְתָּחוּ … וַיְהִי הַגֶּשֶׁם עַל־הָאָרֶץ אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה",
+"gloss": "In the six hundredth year of the life of Noach, in the second month, on the seventeenth day of the month, on this day all the fountains of the great deep were broken open and the windows of the heavens were opened. And the rain was upon the earth forty days and forty nights",
+"claim": "The narrator states that after seven days the flood waters came, dating it to the 600th year of Noach's life, second month, seventeenth day, when all the springs of the great deep burst and the windows of heaven opened, and rain fell forty days and forty nights.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated report with בַּיּוֹם הַזֶּה and niphal qatal verbs"
+},
+"setting": "the flood",
+"links": [
+{
+"ref": "Gen.7.4",
+"type": "fulfillment",
+"note": "לְיָמִים עוֹד שִׁבְעָה … אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה",
+"to": [
+"Gen.7.2a"
+]
+},
+{
+"ref": "Gen.1.2",
+"type": "callback",
+"note": "תְהוֹם",
+"to": [
+"Gen.1.2a"
+]
+},
+{
+"ref": "Gen.8.2",
+"type": "repetition",
+"note": "מַעְיְנֹת תְּהוֹם וַאֲרֻבֹּת הַשָּׁמַיִם",
+"to": [
+"Gen.8.1a"
+]
+}
+],
+"metaCandidate": "Mesopotamian flood traditions (Atrahasis, Gilgamesh XI: seven days of storm)",
+"flag": {
+"reason": "The calendar (which month is 'first') is not specified."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "complicates",
+"note": "Gilgamesh XI.128-131 has the storm rage for six days and seven nights, with no dated calendar, springs of the deep or forty-day rainfall. It shares the flood-by-storm motif and the seven-day unit, but its chronology differs from the dated year and forty days of Genesis.",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+},
+{
+"key": "atrahasis",
+"relation": "complicates",
+"note": "Atrahasis III.iv.24-25 (like the Sumerian Ziusudra story) gives the flood seven days and seven nights, differing from the forty days and dated year of Genesis 7. The witness shares the storm motif; the chronology diverges.",
+"basis": "direct",
+"uncertain": false,
+"name": "Atrahasis Epic and related flood texts (Ziusudra; Ark Tablet)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מַבּוּל",
+"gloss": "flood"
+},
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "month"
+},
+{
+"lemma": "תְּהוֹם",
+"gloss": "deep"
+},
+{
+"lemma": "אֲרֻבָּה",
+"gloss": "window (of heaven)"
+}
+]
+},
+{
+"id": "Gen.7.13a",
+"ref": "Gen.7.13",
+"end": "Gen.7.16",
+"heb": "בְּעֶצֶם הַיּוֹם הַזֶּה בָּא נֹחַ וְשֵׁם־וְחָם וָיֶפֶת בְּנֵי־נֹחַ וְאֵשֶׁת נֹחַ וּשְׁלֹשֶׁת נְשֵׁי־בָנָיו אִתָּם אֶל־הַתֵּבָה … כַּאֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים וַיִּסְגֹּר יְהוָה בַּעֲדוֹ",
+"gloss": "On that very day Noach and Shem and Cham and Yafet, sons of Noach, and the wife of Noach and the three wives of his sons with them came into the ark … as God commanded him; and YHWH shut him in",
+"claim": "The narrator states that on that same day Noach, his three named sons, his wife and his sons' three wives entered the ark with every kind of animal and bird, two by two of all flesh with the breath of life, as God commanded, and YHWH shut him in.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "בְּעֶצֶם הַיּוֹם הַזֶּה + qatal, list, wayyiqtol"
+},
+"setting": "the flood",
+"links": [
+{
+"ref": "Gen.6.19",
+"type": "fulfillment",
+"note": "מִכָּל־בָּשָׂר … זָכָר וּנְקֵבָה",
+"to": [
+"Gen.6.18a"
+]
+},
+{
+"ref": "Gen.6.20",
+"type": "fulfillment",
+"note": "לְמִינֵהוּ … לְמִינָהּ",
+"to": [
+"Gen.6.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תֵּבָה",
+"gloss": "ark"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Gen.7.17a",
+"ref": "Gen.7.17",
+"end": "Gen.7.20",
+"heb": "וְהַמַּיִם גָּבְרוּ מְאֹד מְאֹד עַל־הָאָרֶץ וַיְכֻסּוּ כָּל־הֶהָרִים הַגְּבֹהִים אֲשֶׁר־תַּחַת כָּל־הַשָּׁמָיִם … חֲמֵשׁ עֶשְׂרֵה אַמָּה מִלְמַעְלָה גָּבְרוּ הַמָּיִם וַיְכֻסּוּ הֶהָרִים",
+"gloss": "And the waters prevailed very very much upon the earth and all the high mountains which are under all the heavens were covered. Fifteen cubits upward the waters prevailed and the mountains were covered",
+"claim": "The narrator states that the flood lasted forty days, the waters increased and lifted the ark, and prevailed so greatly that all the high mountains under the whole heaven were covered, the waters rising fifteen cubits above them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with intensifying repetition (מְאֹד מְאֹד)"
+},
+"setting": "the flood",
+"metaCandidate": "Geological and archaeological evidence for regional or universal flooding; Gilgamesh XI",
+"flag": {
+"reason": "Whether 'fifteen cubits upward' is measured above the mountain tops or is the water depth is not explicit."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.107-135 describes a deluge overwhelming the land, the boat afloat and all humanity turned to clay, with the land 'flat as a roof', corroborating the motif of an all-covering flood. Its duration (seven days) and the absence of the fifteen-cubit measure differ from Genesis.",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּבַר",
+"gloss": "prevail"
+},
+{
+"lemma": "כָּסָה",
+"gloss": "cover"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Gen.7.21a",
+"ref": "Gen.7.21",
+"end": "Gen.7.24",
+"heb": "וַיִּגְוַע כָּל־בָּשָׂר … כֹּל אֲשֶׁר נִשְׁמַת־רוּחַ חַיִּים בְּאַפָּיו מִכֹּל אֲשֶׁר בֶּחָרָבָה מֵתוּ … וַיִשָּׁאֶר אַךְ־נֹחַ וַאֲשֶׁר אִתּוֹ בַּתֵּבָה … וַיִּגְבְּרוּ הַמַּיִם עַל־הָאָרֶץ חֲמִשִּׁים וּמְאַת יוֹם",
+"gloss": "And all flesh perished … everything that had the breath of the spirit of life in its nostrils, of all that was on the dry land, died … and only Noach remained and those with him in the ark. And the waters prevailed upon the earth a hundred and fifty days",
+"claim": "The narrator states that all flesh moving on the earth perished, birds, cattle, beasts, swarming things and all humans, that everything with the breath of life on dry land died, that he (God) wiped out every existing thing, that only Noach and those with him in the ark remained, and that the waters prevailed 150 days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with summary lists"
+},
+"setting": "the flood",
+"links": [
+{
+"ref": "Gen.6.7",
+"type": "fulfillment",
+"note": "מֵאָדָם עַד־בְּהֵמָה עַד־רֶמֶשׂ וְעַד־עוֹף הַשָּׁמַיִם",
+"to": [
+"Gen.6.7a"
+]
+},
+{
+"ref": "Gen.7.4",
+"type": "fulfillment",
+"note": "וּמָחִיתִי אֶת־כָּל־הַיְקוּם",
+"to": [
+"Gen.7.2a"
+]
+},
+{
+"ref": "Gen.2.7",
+"type": "repetition",
+"note": "נִשְׁמַת … חַיִּים … בְּאַפָּיו",
+"to": [
+"Gen.2.7a"
+]
+},
+{
+"ref": "Gen.6.17",
+"type": "fulfillment",
+"note": "כָּל־בָּשָׂר … יִגְוָע",
+"to": [
+"Gen.6.17a"
+]
+}
+],
+"divergence": "SP reads a passive (niphal) for active וַיִּמַח in 7:23 (unverified).",
+"flag": {
+"reason": "The subject of וַיִּמַח is unexpressed (God implied); textual divergence."
+},
+"keyTerms": [
+{
+"lemma": "גָּוַע",
+"gloss": "perish"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "נְשָׁמָה",
+"gloss": "breath"
+}
+]
+},
+{
+"id": "Gen.8.1a",
+"ref": "Gen.8.1",
+"end": "Gen.8.3",
+"heb": "וַיִּזְכֹּר אֱלֹהִים אֶת־נֹחַ … וַיַּעֲבֵר אֱלֹהִים רוּחַ עַל־הָאָרֶץ וַיָּשֹׁכּוּ הַמָּיִם … וַיִּסָּכְרוּ מַעְיְנֹת תְּהוֹם וַאֲרֻבֹּת הַשָּׁמָיִם וַיִּכָּלֵא הַגֶּשֶׁם מִן־הַשָּׁמָיִם",
+"gloss": "And God remembered Noach … and God made a wind pass over the earth and the waters subsided. And the fountains of the deep and the windows of the heavens were closed and the rain from the heavens was restrained",
+"claim": "The narrator states that God remembered Noach and all the animals with him in the ark, made a wind pass over the earth so the waters subsided, closed the springs of the deep and the windows of heaven, held back the rain, and that the waters receded steadily and diminished after 150 days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "the flood",
+"links": [
+{
+"ref": "Gen.7.11",
+"type": "repetition",
+"note": "מַעְיְנֹת תְּהוֹם וַאֲרֻבֹּת הַשָּׁמַיִם",
+"to": [
+"Gen.7.10a"
+]
+},
+{
+"ref": "Gen.9.15",
+"type": "repetition",
+"note": "זָכַר (God remembers) / וְזָכַרְתִּי",
+"to": [
+"Gen.9.12a"
+]
+},
+{
+"ref": "Gen.7.24",
+"type": "repetition",
+"note": "חֲמִשִּׁים וּמְאַת יוֹם",
+"to": [
+"Gen.7.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "שָׁכַךְ",
+"gloss": "subside"
+}
+]
+},
+{
+"id": "Gen.8.4a",
+"ref": "Gen.8.4",
+"end": "Gen.8.5",
+"heb": "וַתָּנַח הַתֵּבָה בַּחֹדֶשׁ הַשְּׁבִיעִי בְּשִׁבְעָה־עָשָׂר יוֹם לַחֹדֶשׁ עַל הָרֵי אֲרָרָט … נִרְאוּ רָאשֵׁי הֶהָרִים",
+"gloss": "And the ark rested in the seventh month on the seventeenth day of the month upon the mountains of Ararat … the tops of the mountains were seen",
+"claim": "The narrator states that the ark came to rest on the seventeenth day of the seventh month on the mountains of Ararat, and that the waters kept decreasing until on the first day of the tenth month the mountain tops became visible.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated wayyiqtol report"
+},
+"setting": "the flood; mountains of Ararat",
+"metaCandidate": "Urartu in Assyrian royal inscriptions; Gilgamesh XI (boat lodging on Mount Nimush)",
+"flag": {
+"reason": "'Mountains of Ararat' names a region, not a single peak."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.141-146 has the boat ground on Mount Nimush (formerly read Nisir) and stay held there seven days, corroborating the motif of the vessel coming to rest on a mountain. The location differs: Nimush lies in the Zagros, not Urartu.",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+},
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Assyrian royal inscriptions from Shalmaneser I (Uruatri) and especially Shalmaneser III onward name Urartu, the kingdom corresponding to Hebrew Ararat, corroborating the toponym as a highland region north of Assyria. They do not bear on any landing, and 'mountains of Ararat' denotes a region, not a single peak.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "אֲרָרָט",
+"gloss": "Ararat"
+}
+]
+},
+{
+"id": "Gen.8.6a",
+"ref": "Gen.8.6",
+"end": "Gen.8.12",
+"heb": "וַיְשַׁלַּח אֶת־הָעֹרֵב וַיֵּצֵא יָצוֹא וָשׁוֹב … וַיְשַׁלַּח אֶת־הַיּוֹנָה מֵאִתּוֹ לִרְאוֹת … וְהִנֵּה עֲלֵה־זַיִת טָרָף בְּפִיהָ וַיֵּדַע נֹחַ כִּי־קַלּוּ … אֲחֵרִים וַיְשַׁלַּח אֶת־הַיּוֹנָה וְלֹא־יָסְפָה שׁוּב־אֵלָיו עוֹד",
+"gloss": "And he sent out the raven and it went out going and returning … And he sent the dove from him to see whether the waters had abated … and behold a plucked olive leaf in its mouth, and Noach knew … and it did not again return to him any more",
+"claim": "The narrator states that after forty days Noach opened the ark's window, sent out a raven that went back and forth until the waters dried, then sent a dove which found no resting place and returned; after seven more days the dove returned with a fresh olive leaf so Noach knew the waters had abated; after another seven days the dove did not return.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with repeated sending sequence and time intervals"
+},
+"setting": "the flood; in the ark",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִרְאוֹת הֲקַלּוּ הַמַּיִם",
+"gloss": "to see whether the waters had abated",
+"class": "purpose",
+"who": "Noach"
+}
+],
+"divergence": "LXX in 8:7 adds 'to see whether the water had abated' and states that the raven did not return (unverified).",
+"metaCandidate": "Gilgamesh XI 145-154 (dove, swallow and raven released from the boat)",
+"flag": {
+"reason": "יָצוֹא וָשׁוֹב of the raven is ambiguous (back and forth / went out and did not return); חַלּוֹן here versus צֹהַר in 6:16; textual divergence."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.146-156 has Utnapishtim release a dove and a swallow, which return, and then a raven, which does not, corroborating the motif of birds sent out to test whether the waters had receded. The order, species and outcome differ from Genesis (raven first, then the dove three times).",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֹרֵב",
+"gloss": "raven"
+},
+{
+"lemma": "יוֹנָה",
+"gloss": "dove"
+},
+{
+"lemma": "חַלּוֹן",
+"gloss": "window"
+},
+{
+"lemma": "זַיִת",
+"gloss": "olive"
+}
+]
+},
+{
+"id": "Gen.8.13a",
+"ref": "Gen.8.13",
+"end": "Gen.8.14",
+"heb": "וַיְהִי בְּאַחַת וְשֵׁשׁ־מֵאוֹת שָׁנָה בָּרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ חָרְבוּ הַמַּיִם מֵעַל הָאָרֶץ … וּבַחֹדֶשׁ הַשֵּׁנִי בְּשִׁבְעָה וְעֶשְׂרִים יוֹם לַחֹדֶשׁ יָבְשָׁה הָאָרֶץ",
+"gloss": "And it was in the six hundred and first year, in the first, on the first of the month, the waters were dried from upon the earth … And in the second month on the twenty-seventh day of the month the earth was dry",
+"claim": "The narrator states that in Noach's 601st year, on the first day of the first month, the waters had dried from the earth and Noach removed the ark's covering and saw the ground was dry, and that on the twenty-seventh day of the second month the earth was dry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated report"
+},
+"setting": "the flood; in the ark",
+"links": [
+{
+"ref": "Gen.7.11",
+"type": "callback",
+"note": "date formula בַּחֹדֶשׁ הַשֵּׁנִי … לַחֹדֶשׁ",
+"to": [
+"Gen.7.10a"
+]
+}
+],
+"flag": {
+"reason": "Two verbs, חָרְבוּ and יָבְשָׁה, distinguish two stages of drying whose difference is not explained."
+},
+"keyTerms": [
+{
+"lemma": "חָרֵב",
+"gloss": "dry up"
+},
+{
+"lemma": "יָבֵשׁ",
+"gloss": "be dry"
+},
+{
+"lemma": "מִכְסֶה",
+"gloss": "covering"
+}
+]
+},
+{
+"id": "Gen.8.15a",
+"ref": "Gen.8.15",
+"end": "Gen.8.17",
+"heb": "וַיְדַבֵּר אֱלֹהִים אֶל־נֹחַ לֵאמֹר … צֵא מִן־הַתֵּבָה אַתָּה וְאִשְׁתְּךָ וּבָנֶיךָ וּנְשֵׁי־בָנֶיךָ אִתָּךְ … הוצא אִתָּךְ וְשָׁרְצוּ בָאָרֶץ וּפָרוּ וְרָבוּ עַל־הָאָרֶץ",
+"gloss": "And God spoke to Noach saying: Go out from the ark, you and your wife and your sons and the wives of your sons with you … bring out with you, and let them swarm in the earth and be fruitful and multiply upon the earth",
+"claim": "God tells Noach to leave the ark with his family and to bring out every living creature so that they may swarm, be fruitful and multiply on the earth.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "direct speech",
+"criterion": "וַיְדַבֵּר … לֵאמֹר followed by imperatives and weqatal"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.1.22",
+"type": "repetition",
+"note": "פְּרוּ וּרְבוּ",
+"to": [
+"Gen.1.20a"
+]
+},
+{
+"ref": "Gen.1.28",
+"type": "repetition",
+"note": "פְּרוּ וּרְבוּ",
+"to": [
+"Gen.1.28a"
+]
+}
+],
+"flag": {
+"reason": "הוצא is written (ketiv) as hiphil imperative הוֹצֵא and read (qere) הַיְצֵא."
+},
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+}
+]
+},
+{
+"id": "Gen.8.18a",
+"ref": "Gen.8.18",
+"end": "Gen.8.19",
+"heb": "וַיֵּצֵא־נֹחַ וּבָנָיו וְאִשְׁתּוֹ וּנְשֵׁי־בָנָיו אִתּוֹ … כָּל־הַחַיָּה כָּל־הָרֶמֶשׂ וְכָל־הָעוֹף כֹּל רוֹמֵשׂ עַל־הָאָרֶץ לְמִשְׁפְּחֹתֵיהֶם יָצְאוּ מִן־הַתֵּבָה",
+"gloss": "And Noach went out and his sons and his wife and the wives of his sons with him; every living thing, every creeping thing and every bird, everything creeping on the earth, by their families went out from the ark",
+"claim": "The narrator states that Noach, his family and all the animals by their families went out of the ark.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain; compliance with 8:16-17"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.8.16",
+"type": "fulfillment",
+"note": "צֵא … אַתָּה וְאִשְׁתְּךָ וּבָנֶיךָ וּנְשֵׁי־בָנֶיךָ / וַיֵּצֵא־נֹחַ",
+"to": [
+"Gen.8.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "family"
+}
+]
+},
+{
+"id": "Gen.8.20a",
+"ref": "Gen.8.20",
+"end": "Gen.8.20",
+"heb": "וַיִּבֶן נֹחַ מִזְבֵּחַ לַיהוָה וַיִּקַּח מִכֹּל הַבְּהֵמָה הַטְּהוֹרָה וּמִכֹּל הָעוֹף הַטָּהֹר וַיַּעַל עֹלֹת בַּמִּזְבֵּחַ",
+"gloss": "And Noach built an altar to YHWH and took from every clean animal and from every clean bird and offered burnt offerings on the altar",
+"claim": "The narrator states that Noach built an altar to YHWH and offered burnt offerings ('olot) of every clean animal and clean bird.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain describing a ritual act"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.7.2",
+"type": "callback",
+"note": "מִכֹּל הַבְּהֵמָה הַטְּהוֹרָה",
+"to": [
+"Gen.7.2a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern sacrifice after the flood (Gilgamesh XI 155-161; Atrahasis III v)",
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.155-161 has Utnapishtim make an offering on the mountain after leaving the boat, corroborating the motif of a post-flood sacrifice. The rite differs: it is an incense and libation offering with seven-and-seven vessels, not burnt offerings of clean animals.",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+},
+{
+"key": "atrahasis",
+"relation": "corroborates",
+"note": "Atrahasis III.v.30-35 has the hero offer a sacrifice after the flood, corroborating the post-flood sacrifice motif. The kind of offering is not specified as burnt offerings of clean animals.",
+"basis": "direct",
+"uncertain": false,
+"name": "Atrahasis Epic and related flood texts (Ziusudra; Ark Tablet)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "טָהוֹר",
+"gloss": "clean"
+}
+]
+},
+{
+"id": "Gen.8.21a",
+"ref": "Gen.8.21",
+"end": "Gen.8.22",
+"heb": "וַיָּרַח יְהוָה אֶת־רֵיחַ הַנִּיחֹחַ וַיֹּאמֶר יְהוָה אֶל־לִבּוֹ לֹא־אֹסִף לְקַלֵּל עוֹד אֶת־הָאֲדָמָה בַּעֲבוּר הָאָדָם כִּי יֵצֶר לֵב הָאָדָם רַע מִנְּעֻרָיו … עֹד כָּל־יְמֵי הָאָרֶץ … וָלַיְלָה לֹא יִשְׁבֹּתוּ",
+"gloss": "And YHWH smelled the soothing smell, and YHWH said to his heart: I will not again curse the ground any more on account of man, for the inclination of the heart of man is evil from his youth … while all the days of the earth … shall not cease",
+"claim": "The narrator states that YHWH smelled the soothing aroma; YHWH says in his heart that he will never again curse the ground because of adam, since the inclination of the human heart is evil from youth, nor again strike all living things as he has done, and that while the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night will not cease.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "himself (אֶל־לִבּוֹ)",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "direct speech (interior)",
+"criterion": "וַיֹּאמֶר … אֶל־לִבּוֹ + negated first-person yiqtol, כִּי clause, poetic list of pairs"
+},
+"setting": "after the flood",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "לֹא־אֹסִף לְקַלֵּל עוֹד אֶת־הָאֲדָמָה בַּעֲבוּר הָאָדָם",
+"gloss": "I will not again curse the ground on account of man",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.3.17",
+"type": "callback",
+"note": "אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ / לְקַלֵּל … אֶת־הָאֲדָמָה בַּעֲבוּר הָאָדָם",
+"to": [
+"Gen.3.17a"
+]
+},
+{
+"ref": "Gen.6.5",
+"type": "repetition",
+"note": "יֵצֶר … לִבּוֹ רַע",
+"to": [
+"Gen.6.5a"
+]
+},
+{
+"ref": "Lev.1.9",
+"type": "formula",
+"note": "רֵיחַ נִיחוֹחַ",
+"to": [
+"Lev.1.3a"
+]
+}
+],
+"metaCandidate": "Gilgamesh XI 161 (the gods smell the sweet savour and gather like flies)",
+"flag": {
+"reason": "בַּעֲבוּר here is causal ('on account of man'), not purpose; the following כִּי clause may be causal ('for') or concessive ('though'); it is not certain whether 8:22 continues the interior speech."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.160-161 has the gods smell the sweet savour and gather like flies over the offering, and XI.180-195 has Ea rebuke Enlil for the indiscriminate flood, corroborating the motifs of the deity smelling the aroma and reconsidering universal destruction. The promise that the seasons will not cease has no counterpart.",
+"basis": "direct",
+"uncertain": false,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רֵיחַ",
+"gloss": "aroma"
+},
+{
+"lemma": "נִיחֹחַ",
+"gloss": "soothing"
+},
+{
+"lemma": "קָלַל",
+"gloss": "curse"
+},
+{
+"lemma": "יֵצֶר",
+"gloss": "inclination"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.8.21a -> Gen.3.17: לְקַלֵּל"
+]
+},
+{
+"id": "Gen.9.1a",
+"ref": "Gen.9.1",
+"end": "Gen.9.3",
+"heb": "וַיְבָרֶךְ אֱלֹהִים אֶת־נֹחַ וְאֶת־בָּנָיו וַיֹּאמֶר לָהֶם פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ … כָּל־רֶמֶשׂ אֲשֶׁר הוּא־חַי לָכֶם יִהְיֶה לְאָכְלָה כְּיֶרֶק עֵשֶׂב נָתַתִּי לָכֶם אֶת־כֹּל",
+"gloss": "And God blessed Noach and his sons and said to them: Be fruitful and multiply and fill the earth … Every moving thing which lives shall be to you for food; like the green plant I have given to you everything",
+"claim": "The narrator states that God blessed Noach and his sons, commanding them to be fruitful, multiply and fill the earth; God declares that fear and dread of them will be on every animal, that animals are given into their hand, and that every living moving thing is given them for food as he gave the green plants.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach and his sons",
+"subject": [
+"humanity",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "blessing and grant",
+"criterion": "וַיְבָרֶךְ + imperatives; first-person qatal of grant (נָתַתִּי)"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.1.28",
+"type": "repetition",
+"note": "פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ",
+"to": [
+"Gen.1.28a"
+]
+},
+{
+"ref": "Gen.1.29",
+"type": "back_reference",
+"note": "כְּיֶרֶק עֵשֶׂב נָתַתִּי לָכֶם",
+"to": [
+"Gen.1.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "מוֹרָא",
+"gloss": "fear"
+},
+{
+"lemma": "חַת",
+"gloss": "dread"
+},
+{
+"lemma": "אָכְלָה",
+"gloss": "food"
+}
+]
+},
+{
+"id": "Gen.9.4a",
+"ref": "Gen.9.4",
+"end": "Gen.9.4",
+"heb": "אַךְ־בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ",
+"gloss": "Only flesh with its life, its blood, you shall not eat",
+"claim": "God forbids Noach and his sons to eat flesh with its life, that is, its blood.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach and his sons",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "אַךְ + לֹא + yiqtol"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Deut.12.23",
+"type": "repetition",
+"note": "הַדָּם הוּא הַנָּפֶשׁ וְלֹא־תֹאכַל הַנֶּפֶשׁ עִם־הַבָּשָׂר",
+"to": [
+"Deut.12.23a"
+]
+},
+{
+"ref": "Lev.17.14",
+"type": "repetition",
+"note": "נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ",
+"to": [
+"Lev.17.13a"
+]
+}
+],
+"flag": {
+"reason": "The apposition בְּנַפְשׁוֹ דָמוֹ is compressed; whether the prohibition concerns blood itself or flesh from a living animal is not settled by the syntax."
+},
+"keyTerms": [
+{
+"lemma": "בָּשָׂר",
+"gloss": "flesh"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "Gen.9.5a",
+"ref": "Gen.9.5",
+"end": "Gen.9.6",
+"heb": "וְאַךְ אֶת־דִּמְכֶם לְנַפְשֹׁתֵיכֶם אֶדְרֹשׁ … שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת־הָאָדָם",
+"gloss": "And surely your blood, for your lives, I will require … Whoever sheds the blood of man, by man his blood shall be shed, for in the image of God he made man",
+"claim": "God declares that he will require the life-blood of humans from every animal and from every human, from each man's brother, and that whoever sheds human blood shall have his blood shed by a human, because God made adam in the image of God.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach and his sons",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "law (participial capital formula in chiastic verse)",
+"criterion": "first-person yiqtol אֶדְרֹשׁ; participle-subject law שֹׁפֵךְ … יִשָּׁפֵךְ with causal כִּי"
+},
+"setting": "after the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת־הָאָדָם",
+"gloss": "for in the image of God he made man",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.1.27",
+"type": "back_reference",
+"note": "בְּצֶלֶם אֱלֹהִים … אֶת־הָאָדָם",
+"to": [
+"Gen.1.27a"
+]
+},
+{
+"ref": "Gen.4.10",
+"type": "callback",
+"note": "דְּמֵי אָחִיךָ / מִיַּד אִישׁ אָחִיו",
+"to": [
+"Gen.4.10a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 196-210 and Middle Assyrian Laws (homicide and bodily injury); ancient Near Eastern blood-vengeance practice",
+"flag": {
+"reason": "בָּאָדָם may mean 'by man' (agent) or 'for man' (price); God refers to himself in the third person (אֱלֹהִים) within his own speech."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §229-230 (the builder whose house kills its owner is put to death, his son for the owner's son) and §153 corroborate capital retribution for causing death in some cases. LH has no general homicide statute, and LH §250 exempts the owner of an ox that gores a man on the street, unlike the accountability of animals in Genesis 9:5.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §10 and B §2 hand a killer over to the 'owner of the life' (the avenger), who may kill him, corroborating blood vengeance for homicide. The same provisions allow composition by payment, an option Genesis 9:6 does not envisage.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "שָׁפַךְ",
+"gloss": "shed"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "require"
+},
+{
+"lemma": "צֶלֶם",
+"gloss": "image"
+}
+]
+},
+{
+"id": "Gen.9.7a",
+"ref": "Gen.9.7",
+"end": "Gen.9.7",
+"heb": "וְאַתֶּם פְּרוּ וּרְבוּ שִׁרְצוּ בָאָרֶץ וּרְבוּ־בָהּ",
+"gloss": "And you, be fruitful and multiply, swarm in the earth and multiply in it",
+"claim": "God commands Noach and his sons to be fruitful, multiply and swarm on the earth.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach and his sons",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "command",
+"criterion": "imperative series closing the speech begun in 9:1"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.9.1",
+"type": "repetition",
+"note": "פְּרוּ וּרְבוּ (inclusio)",
+"to": [
+"Gen.9.1a"
+]
+},
+{
+"ref": "Gen.1.28",
+"type": "repetition",
+"note": "פְּרוּ וּרְבוּ",
+"to": [
+"Gen.1.28a"
+]
+}
+],
+"flag": {
+"reason": "The repetition of רְבוּ in the same line is unusual; 1:28 has וּרְדוּ in a parallel position."
+},
+"keyTerms": [
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+},
+{
+"lemma": "שָׁרַץ",
+"gloss": "swarm"
+}
+]
+},
+{
+"id": "Gen.9.8a",
+"ref": "Gen.9.8",
+"end": "Gen.9.11",
+"heb": "וַאֲנִי הִנְנִי מֵקִים אֶת־בְּרִיתִי אִתְּכֶם וְאֶת־זַרְעֲכֶם אַחֲרֵיכֶם … וַהֲקִמֹתִי אֶת־בְּרִיתִי אִתְּכֶם וְלֹא־יִכָּרֵת כָּל־בָּשָׂר עוֹד מִמֵּי הַמַּבּוּל וְלֹא־יִהְיֶה עוֹד מַבּוּל לְשַׁחֵת הָאָרֶץ",
+"gloss": "And I, behold I am establishing my covenant with you and with your seed after you … And I will establish my covenant with you, and all flesh shall not again be cut off by the waters of the flood, and there shall not again be a flood to destroy the earth",
+"claim": "God declares to Noach and his sons that he is establishing his covenant with them, their descendants and every living creature that came out of the ark, and that never again will all flesh be cut off by flood waters nor a flood destroy the earth.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach and his sons",
+"subject": [
+"god_purposes",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "covenant formula",
+"criterion": "emphatic first-person וַאֲנִי הִנְנִי מֵקִים אֶת־בְּרִיתִי; negated yiqtol promises"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.6.18",
+"type": "fulfillment",
+"note": "וַהֲקִמֹתִי אֶת־בְּרִיתִי אִתָּךְ",
+"to": [
+"Gen.6.18a"
+]
+},
+{
+"ref": "Isa.54.9",
+"type": "back_reference",
+"note": "מֵי נֹחַ … מֵעֲבֹר מֵי־נֹחַ עוֹד עַל־הָאָרֶץ",
+"to": [
+"Isa.54.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "קוּם",
+"gloss": "establish"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "מַבּוּל",
+"gloss": "flood"
+}
+]
+},
+{
+"id": "Gen.9.12a",
+"ref": "Gen.9.12",
+"end": "Gen.9.17",
+"heb": "וַיֹּאמֶר אֱלֹהִים זֹאת אוֹת־הַבְּרִית אֲשֶׁר־אֲנִי נֹתֵן … אֶת־קַשְׁתִּי נָתַתִּי בֶּעָנָן וְהָיְתָה לְאוֹת … וְהָיְתָה הַקֶּשֶׁת בֶּעָנָן וּרְאִיתִיהָ לִזְכֹּר בְּרִית עוֹלָם",
+"gloss": "And God said: This is the sign of the covenant which I am giving … My bow I have set in the cloud and it shall be for a sign of covenant … And the bow shall be in the cloud and I will see it to remember an everlasting covenant",
+"claim": "God declares that the sign of the covenant between him and all living creatures for everlasting generations is his bow set in the cloud; when he brings clouds and the bow appears he will remember his covenant, and the waters will never again become a flood to destroy all flesh; he will see the bow to remember the everlasting covenant.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Noach (and his sons)",
+"subject": [
+"god_purposes",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "covenant formula",
+"criterion": "זֹאת אוֹת־הַבְּרִית declaration repeated (9:12, 9:17); first-person weqatal"
+},
+"setting": "after the flood",
+"purposes": [
+{
+"marker": "other",
+"heb": "וּרְאִיתִיהָ לִזְכֹּר בְּרִית עוֹלָם",
+"gloss": "and I will see it to remember an everlasting covenant",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.17.11",
+"type": "formula",
+"note": "לְאוֹת בְּרִית",
+"to": [
+"Gen.17.9a"
+]
+},
+{
+"ref": "Gen.8.1",
+"type": "callback",
+"note": "וַיִּזְכֹּר אֱלֹהִים / וְזָכַרְתִּי",
+"to": [
+"Gen.8.1a"
+]
+},
+{
+"ref": "Gen.6.17",
+"type": "repetition",
+"note": "לְשַׁחֵת כָּל־בָּשָׂר",
+"to": [
+"Gen.6.17a"
+]
+}
+],
+"metaCandidate": "Enuma Elish VI (Marduk's bow set in the heavens); Gilgamesh XI 163-165 (the goddess's lapis necklace as remembrance)",
+"flag": {
+"reason": "In 9:16 God speaks of himself in the third person (בֵּין אֱלֹהִים); קֶשֶׁת is the ordinary word for a weapon bow."
+},
+"meta": [
+{
+"key": "gilgamesh_xi",
+"relation": "corroborates",
+"note": "Gilgamesh XI.164-167 has the mother goddess lift her lapis-lazuli 'flies' (a necklace) and swear by it to remember the days of the flood, which many compare to the bow as a memorial sign. The comparison is inferential and the identification of the necklace with a rainbow is disputed.",
+"basis": "inference",
+"uncertain": true,
+"name": "Epic of Gilgamesh, Tablet XI (Flood Tablet)",
+"tier": 2
+},
+{
+"key": "enuma_elish",
+"relation": "corroborates",
+"note": "Enuma Elish VI.82-91 has the gods place Marduk's bow in the sky as a constellation (the Bow-star) after his victory, corroborating the motif of a deity's war-bow set in the heavens. Whether Genesis 9 draws on this image (the bow as weapon laid aside) is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Enuma Elish (Babylonian Epic of Creation)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "קֶשֶׁת",
+"gloss": "bow"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.9.12a -> Gen.8.1: וְזָכַרְתִּי"
+]
+},
+{
+"id": "Gen.9.18a",
+"ref": "Gen.9.18",
+"end": "Gen.9.19",
+"heb": "וַיִּהְיוּ בְנֵי־נֹחַ הַיֹּצְאִים מִן־הַתֵּבָה שֵׁם וְחָם וָיָפֶת וְחָם הוּא אֲבִי כְנָעַן … שְׁלֹשָׁה אֵלֶּה בְּנֵי־נֹחַ וּמֵאֵלֶּה נָפְצָה כָל־הָאָרֶץ",
+"gloss": "And the sons of Noach who went out from the ark were Shem and Cham and Yafet, and Cham is the father of Kena'an. These three are the sons of Noach, and from these the whole earth was dispersed",
+"claim": "The narrator states that Noach's sons who left the ark were Shem, Cham and Yafet, that Cham was the father of Kena'an, and that from these three the whole earth was populated.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogical note",
+"criterion": "verbless identification clauses with summary qatal"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.10.32",
+"type": "repetition",
+"note": "וּמֵאֵלֶּה נִפְרְדוּ הַגּוֹיִם בָּאָרֶץ",
+"to": [
+"Gen.10.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "נָפַץ",
+"gloss": "spread out"
+}
+]
+},
+{
+"id": "Gen.9.20a",
+"ref": "Gen.9.20",
+"end": "Gen.9.23",
+"heb": "וַיָּחֶל נֹחַ אִישׁ הָאֲדָמָה וַיִּטַּע כָּרֶם … וַיַּרְא חָם אֲבִי כְנַעַן אֵת עֶרְוַת אָבִיו … אֲחֹרַנִּית וְעֶרְוַת אֲבִיהֶם לֹא רָאוּ",
+"gloss": "And Noach, a man of the ground, began and planted a vineyard … And Cham the father of Kena'an saw the nakedness of his father … and the nakedness of their father they did not see",
+"claim": "The narrator states that Noach, a man of the soil, planted a vineyard, drank wine, became drunk and lay uncovered in his tent; Cham, father of Kena'an, saw his father's nakedness and told his two brothers outside, and Shem and Yafet walked backward with a garment and covered their father without seeing his nakedness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Lev.18.7",
+"type": "repetition",
+"note": "עֶרְוַת אָבִיךָ",
+"to": [
+"Lev.18.7a"
+]
+}
+],
+"metaCandidate": "Archaeology of early viticulture and wine-making (Caucasus, Zagros)",
+"flag": {
+"reason": "The syntax of וַיָּחֶל נֹחַ אִישׁ הָאֲדָמָה ('began … man of the soil' or 'the man of the soil was first to') is uncertain; אָהֳלֹה is written with a third-feminine suffix form."
+},
+"keyTerms": [
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+},
+{
+"lemma": "שָׁכַר",
+"gloss": "be drunk"
+},
+{
+"lemma": "עֶרְוָה",
+"gloss": "nakedness"
+}
+]
+},
+{
+"id": "Gen.9.24a",
+"ref": "Gen.9.24",
+"end": "Gen.9.27",
+"heb": "וַיִּיקֶץ נֹחַ מִיֵּינוֹ וַיֵּדַע אֵת אֲשֶׁר־עָשָׂה־לוֹ בְּנוֹ הַקָּטָן … וַיֹּאמֶר אָרוּר כְּנָעַן עֶבֶד עֲבָדִים יִהְיֶה לְאֶחָיו … וַיֹּאמֶר בָּרוּךְ יְהֹוָה אֱלֹהֵי שֵׁם וִיהִי כְנַעַן עֶבֶד לָמוֹ … יַפְתְּ אֱלֹהִים לְיֶפֶת וְיִשְׁכֹּן",
+"gloss": "And Noach awoke from his wine and knew what his small son had done to him; and he said: Cursed be Kena'an; a servant of servants he shall be to his brothers. And he said: Blessed be YHWH the God of Shem, and let Kena'an be servant to them. May God enlarge Yafet and may he dwell in the tents of Shem",
+"claim": "Noach, knowing what his youngest son had done, curses Kena'an to be the lowest servant to his brothers, blesses YHWH the God of Shem with Kena'an as Shem's servant, and wishes that God enlarge Yafet and that he dwell in the tents of Shem.",
+"speaker": {
+"type": "human",
+"name": "Noach",
+"mediator": null
+},
+"addressee": "unspecified (pronounced over his sons' lines)",
+"subject": [
+"humanity",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "blessing and curse",
+"criterion": "אָרוּר / בָּרוּךְ formulae with jussives in poetic lines"
+},
+"setting": "after the flood",
+"priority": {
+"heb": "עֶבֶד עֲבָדִים",
+"note": "A superlative construct ('servant of servants') ranking Kena'an lowest among his brothers.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.3.14",
+"type": "formula",
+"note": "אָרוּר",
+"to": [
+"Gen.3.14a"
+]
+},
+{
+"ref": "Gen.9.18",
+"type": "back_reference",
+"note": "חָם הוּא אֲבִי כְנָעַן",
+"to": [
+"Gen.9.18a"
+]
+}
+],
+"flag": {
+"reason": "'His small son' does not match the order Shem, Cham, Yafet in 9:18; the curse falls on Kena'an, not Cham, without explanation; the subject of וְיִשְׁכֹּן (God or Yafet) is ambiguous; יַפְתְּ / יֶפֶת is a sound-play."
+},
+"keyTerms": [
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.9.28a",
+"ref": "Gen.9.28",
+"end": "Gen.9.29",
+"heb": "וַיְחִי־נֹחַ אַחַר הַמַּבּוּל שְׁלֹשׁ מֵאוֹת שָׁנָה וַחֲמִשִּׁים שָׁנָה … וַיִּהְיוּ כָּל־יְמֵי־נֹחַ תְּשַׁע מֵאוֹת שָׁנָה וַחֲמִשִּׁים שָׁנָה וַיָּמֹת",
+"gloss": "And Noach lived after the flood three hundred years and fifty years. And all the days of Noach were nine hundred years and fifty years, and he died",
+"claim": "The narrator states that Noach lived 350 years after the flood and died at 950.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "closing formula of the Adam genealogy (וַיִּהְיוּ כָּל־יְמֵי … וַיָּמֹת)"
+},
+"setting": "after the flood",
+"links": [
+{
+"ref": "Gen.5.32",
+"type": "formula",
+"note": "completes the genealogical pattern of ch. 5 for Noach",
+"to": [
+"Gen.5.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Gen.10.1a",
+"ref": "Gen.10.1",
+"end": "Gen.10.1",
+"heb": "וְאֵלֶּה תּוֹלְדֹת בְּנֵי־נֹחַ שֵׁם חָם וָיָפֶת וַיִּוָּלְדוּ לָהֶם בָּנִים אַחַר הַמַּבּוּל",
+"gloss": "And these are the generations of the sons of Noach, Shem, Cham and Yafet; and sons were born to them after the flood",
+"claim": "The narrator introduces the toledot of Noach's sons Shem, Cham and Yafet, to whom sons were born after the flood.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "toledot formula",
+"criterion": "וְאֵלֶּה תּוֹלְדֹת heading"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "Gen.2.4",
+"type": "formula",
+"note": "אֵלֶּה תוֹלְדוֹת",
+"to": [
+"Gen.2.4a"
+]
+},
+{
+"ref": "Gen.10.32",
+"type": "repetition",
+"note": "לְתוֹלְדֹתָם … אַחַר הַמַּבּוּל (inclusio)",
+"to": [
+"Gen.10.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Gen.10.2a",
+"ref": "Gen.10.2",
+"end": "Gen.10.5",
+"heb": "בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן וְתֻבָל וּמֶשֶׁךְ וְתִירָס … מֵאֵלֶּה נִפְרְדוּ אִיֵּי הַגּוֹיִם בְּאַרְצֹתָם אִישׁ לִלְשֹׁנוֹ לְמִשְׁפְּחֹתָם בְּגוֹיֵהֶם",
+"gloss": "The sons of Yafet: Gomer and Magog and Madai and Yavan and Tuval and Meshekh and Tiras … From these the coastlands of the nations were separated in their lands, each according to his language, according to their families, in their nations",
+"claim": "The narrator lists the sons of Yafet (Gomer, Magog, Madai, Yavan, Tuval, Meshekh, Tiras), of Gomer (Ashkenaz, Rifat, Togarmah) and of Yavan (Elishah, Tarshish, Kittim, Dodanim), and states that from these the coastland nations divided by land, language, family and nation.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list",
+"criterion": "segmented בְּנֵי X lists with summary formula"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "1Chr.1.5",
+"type": "repetition",
+"note": "the same list בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג …",
+"to": [
+"1Chr.1.5a"
+]
+},
+{
+"ref": "Gen.10.20",
+"type": "formula",
+"note": "לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם בְּגוֹיֵהֶם",
+"to": [
+"Gen.10.15a"
+]
+},
+{
+"ref": "Gen.10.31",
+"type": "formula",
+"note": "same summary formula",
+"to": [
+"Gen.10.31a"
+]
+}
+],
+"divergence": "1 Chr 1:7, SP and LXX read Rodanim for Dodanim (ד/ר) (unverified).",
+"metaCandidate": "Gimirrai (Cimmerians), Mada (Medes), Yawan (Ionians), Tabal and Mushku in Assyrian annals; Kition in Cyprus; Tarshish",
+"flag": {
+"reason": "Textual divergence Dodanim/Rodanim; 10:5 opens with 'from these' without naming the summary's subject (Yafet), and its formula differs slightly from 10:20 and 10:31; 'each according to his language' stands before the one-language account of 11:1, which the text does not reconcile."
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian inscriptions name Gimirraya (Cimmerians, cf. Gomer), Ashkuzaya (Scythians, cf. Ashkenaz), Madaya (Medes), Tabal (Tubal), Mushku (Meshech), Til-garimmu (Togarmah) and Yamnaya (Ionians, cf. Yavan), corroborating these as real peoples and places. Most first appear in the 9th-7th centuries BCE, which bears on the date of the list (an inference); Tiras, Riphath and Dodanim are not attested there.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "אִי",
+"gloss": "island, coast"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "Gen.10.6a",
+"ref": "Gen.10.6",
+"end": "Gen.10.7",
+"heb": "וּבְנֵי חָם כּוּשׁ וּמִצְרַיִם וּפוּט וּכְנָעַן … וּבְנֵי כוּשׁ סְבָא וַחֲוִילָה וְסַבְתָּה וְרַעְמָה וְסַבְתְּכָא וּבְנֵי רַעְמָה שְׁבָא וּדְדָן",
+"gloss": "And the sons of Cham: Kush and Mitsrayim and Put and Kena'an. And the sons of Kush: Seva and Chavilah and Savtah and Ra'mah and Savtekha; and the sons of Ra'mah: Sheva and Dedan",
+"claim": "The narrator lists the sons of Cham (Kush, Mitsrayim, Put, Kena'an), of Kush (Seva, Chavilah, Savtah, Ra'mah, Savtekha) and of Ra'mah (Sheva, Dedan).",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list",
+"criterion": "segmented בְּנֵי X lists"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "1Chr.1.8",
+"type": "repetition",
+"note": "the same list בְּנֵי חָם כּוּשׁ וּמִצְרַיִם",
+"to": [
+"1Chr.1.8a"
+]
+}
+],
+"metaCandidate": "Egypt; Kush (Nubia) in Egyptian records; Put (Libya / Punt); Saba and Dedan in South and North Arabian inscriptions",
+"flag": {
+"reason": "Chavilah and Sheva also appear among the sons of Yoqtan (10:28-29); the text does not comment."
+},
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "כּוּשׁ",
+"gloss": "Kush"
+},
+{
+"lemma": "מִצְרַיִם",
+"gloss": "Egypt"
+}
+]
+},
+{
+"id": "Gen.10.8a",
+"ref": "Gen.10.8",
+"end": "Gen.10.12",
+"heb": "הוּא הֵחֵל לִהְיוֹת גִּבֹּר בָּאָרֶץ … הוּא־הָיָה גִבֹּר־צַיִד לִפְנֵי יְהוָה עַל־כֵּן יֵאָמַר כְּנִמְרֹד גִּבּוֹר צַיִד לִפְנֵי יְהוָה … וַתְּהִי רֵאשִׁית מַמְלַכְתּוֹ בָּבֶל וְאֶרֶךְ וְאַכַּד וְכַלְנֵה בְּאֶרֶץ שִׁנְעָר … הִוא הָעִיר הַגְּדֹלָה",
+"gloss": "He began to be a mighty one in the earth. He was a mighty hunter before YHWH; therefore it is said: Like Nimrod a mighty hunter before YHWH. And the beginning of his kingdom was Bavel and Erekh and Akkad and Kalneh in the land of Shin'ar … that is the great city",
+"claim": "The narrator states that Kush fathered Nimrod, who was the first to be a mighty man on earth and a mighty hunter before YHWH (whence a proverb), that his kingdom began with Bavel, Erekh, Akkad and Kalneh in Shin'ar, and that from that land he (or Ashur) went out and built Nineveh, Rechovot-Ir, Kalach and Resen, the great city.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy with narrative expansion",
+"criterion": "יָלַד notice expanded by הוּא clauses and the formula עַל־כֵּן יֵאָמַר citing a saying"
+},
+"setting": "after the flood; table of nations; Shin'ar and Ashur",
+"priority": {
+"heb": "הוּא הֵחֵל לִהְיוֹת גִּבֹּר בָּאָרֶץ … הִוא הָעִיר הַגְּדֹלָה",
+"note": "Nimrod is marked as the first mighty one on earth; one city (Resen, or the complex) is called 'the great city'.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.11.9",
+"type": "callback",
+"note": "בָּבֶל",
+"to": [
+"Gen.11.8a"
+]
+},
+{
+"ref": "Gen.11.2",
+"type": "repetition",
+"note": "בְּאֶרֶץ שִׁנְעָר",
+"to": [
+"Gen.11.2a"
+]
+},
+{
+"ref": "Mic.5.5",
+"type": "callback",
+"note": "אֶרֶץ נִמְרֹד paired with אֶרֶץ אַשּׁוּר",
+"to": [
+"Mic.5.3a"
+]
+}
+],
+"metaCandidate": "Babylon, Uruk, Akkad, Nineveh and Kalhu (Nimrud) in cuneiform and excavation records; identification of Nimrod (Ninurta; Sargon of Akkad; Tukulti-Ninurta I)",
+"flag": {
+"reason": "In 10:11 אַשּׁוּר may be the subject ('Ashur went out') or a direction ('he went out to Assyria'); וְכַלְנֵה may be repointed 'all of them'; the referent of הִוא הָעִיר הַגְּדֹלָה is unclear; the saying quoted is attributed to unnamed speakers."
+},
+"meta": [
+{
+"key": "sargon_birth_legend",
+"relation": "silent",
+"note": "The Sargon birth legend attests the tradition of Sargon as founder-king of Akkad, one of the cities listed in Genesis 10:10, but does not mention Nimrod or his building of Nineveh. Identifications of Nimrod with Sargon of Akkad, Tukulti-Ninurta I or the god Ninurta are proposals without consensus.",
+"basis": "inference",
+"uncertain": true,
+"name": "Sargon of Akkad Birth Legend",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גִּבּוֹר",
+"gloss": "mighty man"
+},
+{
+"lemma": "צַיִד",
+"gloss": "hunting"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Gen.10.13a",
+"ref": "Gen.10.13",
+"end": "Gen.10.14",
+"heb": "וְאֶת־פַּתְרֻסִים וְאֶת־כַּסְלֻחִים אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים וְאֶת־כַּפְתֹּרִים",
+"gloss": "and Patrusim and Kasluchim, from where the Philistines went out, and Kaftorim",
+"claim": "The narrator lists the descendants of Mitsrayim (Ludim, Anamim, Lehavim, Naftuchim, Patrusim, Kasluchim, Kaftorim) and states that the Philistines came from the Kasluchim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list",
+"criterion": "יָלַד + list of gentilic plurals with relative clause"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "Amos.9.7",
+"type": "callback",
+"note": "פְּלִשְׁתִּיִּים מִכַּפְתּוֹר: same names, with the Philistines from Kaftor",
+"to": [
+"Amos.9.7a"
+]
+},
+{
+"ref": "Deut.2.23",
+"type": "callback",
+"note": "כַּפְתֹּרִים הַיֹּצְאִים מִכַּפְתֹּר",
+"to": [
+"Deut.2.20a"
+]
+}
+],
+"metaCandidate": "Pathros (Upper Egypt, p3-t3-rsy) and Keftiu (Crete) in Egyptian texts; Philistine material culture of Aegean type",
+"flag": {
+"reason": "The relative clause 'from where the Philistines went out' stands after Kasluchim, whereas Amos 9:7 links the Philistines with Kaftor; the placement is uncertain."
+},
+"meta": [
+{
+"key": "philistines_caphtor",
+"relation": "corroborates",
+"note": "Aegean-style Philistine material culture of the early 12th century, the Medinet Habu Peleset reliefs and Ashkelon ancient DNA showing a southern European-related component corroborate an Aegean-linked origin for the Philistines, consistent with Caphtor (Keftiu/Kaptara, Crete). The witness does not support derivation from Egypt (Mizraim), and Genesis 10:14 names the Kasluhim rather than Caphtor (cf. Amos 9:7), a clause many consider displaced.",
+"basis": "direct",
+"uncertain": true,
+"name": "Philistines, Caphtor and the Sea Peoples (incl. Medinet Habu reliefs)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פְּלִשְׁתִּים",
+"gloss": "Philistines"
+},
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+}
+]
+},
+{
+"id": "Gen.10.15a",
+"ref": "Gen.10.15",
+"end": "Gen.10.20",
+"heb": "וּכְנַעַן יָלַד אֶת־צִידֹן בְּכֹרוֹ וְאֶת־חֵת … וַיְהִי גְּבוּל הַכְּנַעֲנִי מִצִּידֹן בֹּאֲכָה גְרָרָה עַד־עַזָּה בֹּאֲכָה סְדֹמָה וַעֲמֹרָה וְאַדְמָה וּצְבֹיִם עַד־לָשַׁע … אֵלֶּה בְנֵי־חָם לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם בְּגוֹיֵהֶם",
+"gloss": "And Kena'an fathered Tsidon his firstborn and Chet … And the border of the Kena'anite was from Tsidon, as you go toward Gerar, as far as Azzah, as you go toward Sedom and Amorah and Admah and Tsevoyim, as far as Lasha. These are the sons of Cham by their families, by their languages, in their lands, in their nations",
+"claim": "The narrator lists Kena'an's descendants (Tsidon his firstborn, Chet, the Yevusite, Amorite, Girgashite, Chivvite, Arqite, Sinite, Arvadite, Tsemarite, Chamatite), states that the Kena'anite families spread and defines their border from Tsidon toward Gerar and Azzah and toward Sedom, Amorah, Admah and Tsevoyim as far as Lasha, and closes the sons of Cham.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list with boundary description",
+"criterion": "יָלַד + gentilic list, boundary formula with בֹּאֲכָה and עַד, summary formula"
+},
+"setting": "after the flood; table of nations; Kena'an",
+"priority": {
+"heb": "צִידֹן בְּכֹרוֹ",
+"note": "Tsidon is designated Kena'an's firstborn.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.10.5",
+"type": "formula",
+"note": "summary לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם בְּגוֹיֵהֶם",
+"to": [
+"Gen.10.2a"
+]
+},
+{
+"ref": "Gen.9.18",
+"type": "callback",
+"note": "Kena'an son of Cham",
+"to": [
+"Gen.9.18a"
+]
+}
+],
+"metaCandidate": "Sidon, Arwad, Hamath, Hittites and Amurru in Amarna, Egyptian, Ugaritic and Assyrian records; Gaza and Gerar",
+"flag": {
+"reason": "Lasha is unidentified; Chet appears as a person among peoples."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Ugaritic texts attest Sidon and Arwad, and use kn'ny ('Canaanite') for a person from Canaan, a region Ugarit treated as foreign (KTU 4.96), corroborating several names of the list. The Ugaritic distinction between Ugarit and Canaan suggests narrower boundaries than the biblical genealogy implies.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+},
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "The Amarna letters attest Kinahhi/Kinahni (Canaan), Sidon (EA 144-149), Arwad, Irqata (Arqite; EA 75, 100), Sumur (Zemarite) and Gaza (Azzati; EA 289), corroborating these toponyms in the 14th century. Sodom, Gomorrah, Admah, Zeboiim and Lasha are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+},
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Assyrian inscriptions name Sidon, Arwad, Irqanata (Arqa), Siannu (Sinite), Simirra (Zemarite) and Hamath (e.g. Shalmaneser III's Kurkh Monolith; Tiglath-pileser III), corroborating these place names in the 9th-8th centuries. They do not bear on the genealogical relationships.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "כְּנַעֲנִי",
+"gloss": "Canaanite"
+}
+]
+},
+{
+"id": "Gen.10.21a",
+"ref": "Gen.10.21",
+"end": "Gen.10.21",
+"heb": "וּלְשֵׁם יֻלַּד גַּם־הוּא אֲבִי כָּל־בְּנֵי־עֵבֶר אֲחִי יֶפֶת הַגָּדוֹל",
+"gloss": "And to Shem also it was born, he the father of all the sons of Ever, the brother of Yafet the elder",
+"claim": "The narrator states that Shem, father of all the sons of Ever and brother of Yafet, also had children.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogical note",
+"criterion": "passive יֻלַּד + appositional titles"
+},
+"setting": "after the flood; table of nations",
+"priority": {
+"heb": "אֲחִי יֶפֶת הַגָּדוֹל",
+"note": "One of the brothers is called 'the elder' (הַגָּדוֹל); the text ranks by age, but it is ambiguous whether Shem or Yafet is meant.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.10.24",
+"type": "repetition",
+"note": "עֵבֶר",
+"to": [
+"Gen.10.22a"
+]
+}
+],
+"flag": {
+"reason": "הַגָּדוֹל may modify Yafet or Shem."
+},
+"keyTerms": [
+{
+"lemma": "עֵבֶר",
+"gloss": "Ever"
+},
+{
+"lemma": "אָח",
+"gloss": "brother"
+}
+]
+},
+{
+"id": "Gen.10.22a",
+"ref": "Gen.10.22",
+"end": "Gen.10.24",
+"heb": "בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר וְאַרְפַּכְשַׁד וְלוּד וַאֲרָם … וּבְנֵי אֲרָם עוּץ וְחוּל וְגֶתֶר וָמַשׁ … וְאַרְפַּכְשַׁד יָלַד אֶת־שָׁלַח וְשֶׁלַח יָלַד אֶת־עֵבֶר",
+"gloss": "The sons of Shem: Elam and Ashur and Arpakhshad and Lud and Aram. And the sons of Aram: Uts and Chul and Geter and Mash. And Arpakhshad fathered Shelach, and Shelach fathered Ever",
+"claim": "The narrator lists Shem's sons (Elam, Ashur, Arpakhshad, Lud, Aram), Aram's sons (Uts, Chul, Geter, Mash), and the line Arpakhshad, Shelach, Ever.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list",
+"criterion": "segmented בְּנֵי X lists and יָלַד chain"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "1Chr.1.17",
+"type": "repetition",
+"note": "the same list בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר",
+"to": [
+"1Chr.1.17a"
+]
+},
+{
+"ref": "Gen.11.12",
+"type": "repetition",
+"note": "Arpakhshad fathered Shelach",
+"to": [
+"Gen.11.12a"
+]
+}
+],
+"divergence": "LXX inserts Kainan between Arpakhshad and Shelach (unverified); 1 Chr 1:17 has Meshekh for Mash.",
+"metaCandidate": "Elam, Assyria, Lydia (Luddu) and Aram in cuneiform records",
+"flag": {
+"reason": "Textual divergence (Kainan in LXX; Mash/Meshekh)."
+},
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "אֲרָם",
+"gloss": "Aram"
+}
+]
+},
+{
+"id": "Gen.10.25a",
+"ref": "Gen.10.25",
+"end": "Gen.10.25",
+"heb": "וּלְעֵבֶר יֻלַּד שְׁנֵי בָנִים שֵׁם הָאֶחָד פֶּלֶג כִּי בְיָמָיו נִפְלְגָה הָאָרֶץ וְשֵׁם אָחִיו יָקְטָן",
+"gloss": "And to Ever were born two sons; the name of the one was Peleg, for in his days the earth was divided; and the name of his brother was Yoqtan",
+"claim": "The narrator states that Ever had two sons, Peleg, so named because in his days the earth was divided, and Yoqtan.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy with naming explanation",
+"criterion": "יֻלַּד + naming formula with כִּי explanation"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "1Chr.1.19",
+"type": "repetition",
+"note": "same verse",
+"to": [
+"1Chr.1.17a"
+]
+},
+{
+"ref": "Gen.11.16",
+"type": "repetition",
+"note": "Peleg son of Ever",
+"to": [
+"Gen.11.12a"
+]
+}
+],
+"flag": {
+"reason": "נִפְלְגָה הָאָרֶץ may refer to a division of peoples (cf. 11:8-9), of land, or of the earth; the naming rests on the sound-play פֶּלֶג / נִפְלְגָה."
+},
+"keyTerms": [
+{
+"lemma": "פָּלַג",
+"gloss": "divide"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Gen.10.26a",
+"ref": "Gen.10.26",
+"end": "Gen.10.30",
+"heb": "כָּל־אֵלֶּה בְּנֵי יָקְטָן … וַיְהִי מוֹשָׁבָם מִמֵּשָׁא בֹּאֲכָה סְפָרָה הַר הַקֶּדֶם",
+"gloss": "all these are the sons of Yoqtan. And their dwelling was from Mesha as you go toward Sefar, the mountain of the east",
+"claim": "The narrator lists the thirteen sons of Yoqtan (Almodad, Shelef, Chatsarmavet, Yerach, Hadoram, Uzal, Diqlah, Oval, Avima'el, Sheva, Ofir, Chavilah, Yovav) and states that they dwelt from Mesha toward Sefar, the eastern hill country.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list with territorial note",
+"criterion": "יָלַד + list; כָּל־אֵלֶּה summary; boundary formula with בֹּאֲכָה"
+},
+"setting": "after the flood; table of nations; east",
+"links": [
+{
+"ref": "1Chr.1.20",
+"type": "repetition",
+"note": "the same list",
+"to": [
+"1Chr.1.17a"
+]
+}
+],
+"metaCandidate": "Hadramaut and Saba in South Arabian inscriptions; Ofir gold (Tell Qasile ostracon)",
+"flag": {
+"reason": "Mesha and Sefar are not identifiable from the text; Sheva and Chavilah also occur under Kush (10:7); 1 Chr 1:22 reads Eval for Oval."
+},
+"keyTerms": [
+{
+"lemma": "מוֹשָׁב",
+"gloss": "dwelling"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Gen.10.31a",
+"ref": "Gen.10.31",
+"end": "Gen.10.32",
+"heb": "אֵלֶּה בְנֵי־שֵׁם לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם לְגוֹיֵהֶם … אֵלֶּה מִשְׁפְּחֹת בְּנֵי־נֹחַ לְתוֹלְדֹתָם בְּגוֹיֵהֶם וּמֵאֵלֶּה נִפְרְדוּ הַגּוֹיִם בָּאָרֶץ אַחַר הַמַּבּוּל",
+"gloss": "These are the sons of Shem by their families, by their languages, in their lands, by their nations. These are the families of the sons of Noach by their generations, in their nations, and from these the nations were divided in the earth after the flood",
+"claim": "The narrator closes the list of Shem's sons and summarises that these are the families of Noach's sons by their generations and nations, from whom the nations divided over the earth after the flood.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "summary formula",
+"criterion": "אֵלֶּה + summary terms; inclusio with 10:1"
+},
+"setting": "after the flood; table of nations",
+"links": [
+{
+"ref": "Gen.10.1",
+"type": "repetition",
+"note": "תּוֹלְדֹת … אַחַר הַמַּבּוּל",
+"to": [
+"Gen.10.1a"
+]
+},
+{
+"ref": "Gen.9.19",
+"type": "repetition",
+"note": "וּמֵאֵלֶּה נָפְצָה כָל־הָאָרֶץ",
+"to": [
+"Gen.9.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "family"
+},
+{
+"lemma": "לָשׁוֹן",
+"gloss": "language"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+}
+]
+},
+{
+"id": "Gen.11.1a",
+"ref": "Gen.11.1",
+"end": "Gen.11.1",
+"heb": "וַיְהִי כָל־הָאָרֶץ שָׂפָה אֶחָת וּדְבָרִים אֲחָדִים",
+"gloss": "And all the earth was one lip and same words",
+"claim": "The narrator states that the whole earth had one language and the same words.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol of הָיָה opening a new episode"
+},
+"setting": "after the flood; the land of Shin'ar",
+"flag": {
+"reason": "This stands after 10:5, 10:20 and 10:31, which speak of peoples by their languages; the text does not mark the chronological relation between the two accounts; דְּבָרִים אֲחָדִים is unusual (same words / few words)."
+},
+"keyTerms": [
+{
+"lemma": "שָׂפָה",
+"gloss": "language"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Gen.11.2a",
+"ref": "Gen.11.2",
+"end": "Gen.11.4",
+"heb": "וַיְהִי בְּנָסְעָם מִקֶּדֶם וַיִּמְצְאוּ בִקְעָה בְּאֶרֶץ שִׁנְעָר … וַיֹּאמְרוּ הָבָה נִבְנֶה־לָּנוּ עִיר וּמִגְדָּל וְרֹאשׁוֹ בַשָּׁמַיִם וְנַעֲשֶׂה־לָּנוּ שֵׁם פֶּן־נָפוּץ עַל־פְּנֵי כָל־הָאָרֶץ",
+"gloss": "And it happened in their journeying from the east, and they found a plain in the land of Shin'ar … And they said: Come, let us build for ourselves a city and a tower with its head in the heavens, and let us make for ourselves a name, lest we be scattered upon the face of all the earth",
+"claim": "People journeying from the east settle in a plain in Shin'ar, make baked bricks for stone and bitumen for mortar, and say to one another that they should build a city and a tower with its top in the heavens and make a name for themselves, lest they be scattered over all the earth.",
+"speaker": {
+"type": "human",
+"name": "the people of the one language (unnamed collective)",
+"mediator": null
+},
+"addressee": "one another (אִישׁ אֶל־רֵעֵהוּ)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain with cohortative speeches introduced by הָבָה"
+},
+"setting": "after the flood; the land of Shin'ar",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־נָפוּץ עַל־פְּנֵי כָל־הָאָרֶץ",
+"gloss": "lest we be scattered upon the face of all the earth",
+"class": "negative_purpose",
+"who": "the builders"
+}
+],
+"links": [
+{
+"ref": "Gen.11.8",
+"type": "fulfillment",
+"note": "וַיָּפֶץ … עַל־פְּנֵי כָל־הָאָרֶץ answers פֶּן־נָפוּץ",
+"to": [
+"Gen.11.8a"
+]
+},
+{
+"ref": "Gen.11.7",
+"type": "repetition",
+"note": "הָבָה + cohortative",
+"to": [
+"Gen.11.6a"
+]
+},
+{
+"ref": "Gen.10.10",
+"type": "repetition",
+"note": "בְּאֶרֶץ שִׁנְעָר",
+"to": [
+"Gen.10.8a"
+]
+}
+],
+"metaCandidate": "Mesopotamian baked-brick and bitumen construction; ziggurats (Etemenanki in Babylon)",
+"flag": {
+"reason": "מִקֶּדֶם may mean 'from the east' or 'eastward'; the speakers are not identified beyond 'they'."
+},
+"keyTerms": [
+{
+"lemma": "לְבֵנָה",
+"gloss": "brick"
+},
+{
+"lemma": "עִיר",
+"gloss": "city"
+},
+{
+"lemma": "מִגְדָּל",
+"gloss": "tower"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.11.2a -> Gen.11.8: פֶּן־נָפוּץ"
+]
+},
+{
+"id": "Gen.11.5a",
+"ref": "Gen.11.5",
+"end": "Gen.11.5",
+"heb": "וַיֵּרֶד יְהוָה לִרְאֹת אֶת־הָעִיר וְאֶת־הַמִּגְדָּל אֲשֶׁר בָּנוּ בְּנֵי הָאָדָם",
+"gloss": "And YHWH went down to see the city and the tower which the sons of man had built",
+"claim": "The narrator states that YHWH came down to see the city and tower that the humans had built.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol with lamed-infinitive purpose"
+},
+"setting": "after the flood; the land of Shin'ar",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִרְאֹת אֶת־הָעִיר וְאֶת־הַמִּגְדָּל",
+"gloss": "to see the city and the tower",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרַד",
+"gloss": "go down"
+},
+{
+"lemma": "מִגְדָּל",
+"gloss": "tower"
+},
+{
+"lemma": "עִיר",
+"gloss": "city"
+}
+]
+},
+{
+"id": "Gen.11.6a",
+"ref": "Gen.11.6",
+"end": "Gen.11.7",
+"heb": "וַיֹּאמֶר יְהוָה הֵן עַם אֶחָד וְשָׂפָה אַחַת לְכֻלָּם וְזֶה הַחִלָּם לַעֲשׂוֹת וְעַתָּה לֹא־יִבָּצֵר מֵהֶם כֹּל אֲשֶׁר יָזְמוּ לַעֲשׂוֹת … הָבָה נֵרְדָה וְנָבְלָה שָׁם שְׂפָתָם אֲשֶׁר לֹא יִשְׁמְעוּ אִישׁ שְׂפַת רֵעֵהוּ",
+"gloss": "And YHWH said: Behold, one people and one lip for all of them, and this is what they have begun to do; and now nothing which they plan to do will be withheld from them. Come, let us go down and confuse there their lip, so that they will not hear each one the lip of his fellow",
+"claim": "YHWH declares that since they are one people with one language and this is only the beginning of what they will do, nothing they plan will be impossible for them, and proposes, in the first person plural, to go down and confuse their language so that they will not understand one another.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "unspecified (first person plural cohortative; no addressee named)",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "הֵן + verbless clauses, וְעַתָּה + yiqtol, cohortative הָבָה נֵרְדָה with אֲשֶׁר result/purpose clause"
+},
+"setting": "after the flood; the land of Shin'ar",
+"purposes": [
+{
+"marker": "other",
+"heb": "אֲשֶׁר לֹא יִשְׁמְעוּ אִישׁ שְׂפַת רֵעֵהוּ",
+"gloss": "so that they will not hear each one the lip of his fellow",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.11.3",
+"type": "repetition",
+"note": "הָבָה + cohortative (הָבָה נִלְבְּנָה / הָבָה נֵרְדָה)",
+"to": [
+"Gen.11.2a"
+]
+},
+{
+"ref": "Gen.1.26",
+"type": "formula",
+"note": "first person plural divine cohortative (נַעֲשֶׂה)",
+"to": [
+"Gen.1.26a"
+]
+},
+{
+"ref": "Gen.3.22",
+"type": "formula",
+"note": "הֵן … וְעַתָּה in a divine deliberation",
+"to": [
+"Gen.3.22a"
+]
+}
+],
+"flag": {
+"reason": "The plural 'let us go down' has no stated addressee; אֲשֶׁר may express purpose or result; YHWH has already 'gone down' in 11:5."
+},
+"keyTerms": [
+{
+"lemma": "עַם",
+"gloss": "people"
+},
+{
+"lemma": "שָׂפָה",
+"gloss": "language"
+},
+{
+"lemma": "בָּלַל",
+"gloss": "confuse"
+},
+{
+"lemma": "בָּצַר",
+"gloss": "be impossible"
+}
+]
+},
+{
+"id": "Gen.11.8a",
+"ref": "Gen.11.8",
+"end": "Gen.11.9",
+"heb": "וַיָּפֶץ יְהוָה אֹתָם מִשָּׁם עַל־פְּנֵי כָל־הָאָרֶץ וַיַּחְדְּלוּ לִבְנֹת הָעִיר … עַל־כֵּן קָרָא שְׁמָהּ בָּבֶל כִּי־שָׁם בָּלַל יְהוָה שְׂפַת",
+"gloss": "And YHWH scattered them from there upon the face of all the earth and they ceased to build the city. Therefore its name was called Bavel, for there YHWH confused the lip of all the earth",
+"claim": "The narrator states that YHWH scattered them over all the earth and they stopped building the city, and that it was therefore named Bavel because there YHWH confused (balal) the language of all the earth and scattered them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with aetiology",
+"criterion": "wayyiqtol chain followed by עַל־כֵּן naming formula with כִּי"
+},
+"setting": "after the flood; the land of Shin'ar; Bavel",
+"links": [
+{
+"ref": "Gen.11.4",
+"type": "fulfillment",
+"note": "פֶּן־נָפוּץ / וַיָּפֶץ … הֱפִיצָם",
+"to": [
+"Gen.11.2a"
+]
+},
+{
+"ref": "Gen.11.7",
+"type": "fulfillment",
+"note": "וְנָבְלָה … שְׂפָתָם / בָּלַל יְהוָה שְׂפַת",
+"to": [
+"Gen.11.6a"
+]
+},
+{
+"ref": "Gen.10.10",
+"type": "callback",
+"note": "בָּבֶל",
+"to": [
+"Gen.10.8a"
+]
+}
+],
+"metaCandidate": "Akkadian Bāb-ili ('gate of god'), the name of Babylon in cuneiform sources",
+"flag": {
+"reason": "The naming rests on the sound-play בָּבֶל / בָּלַל; the subject of קָרָא is impersonal."
+},
+"keyTerms": [
+{
+"lemma": "פּוּץ",
+"gloss": "scatter"
+},
+{
+"lemma": "בָּבֶל",
+"gloss": "Bavel"
+},
+{
+"lemma": "בָּלַל",
+"gloss": "confuse"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.11.8a -> Gen.11.4: וַיָּפֶץ",
+"link_words_not_in_target: Gen.11.8a -> Gen.11.4: הֱפִיצָם"
+]
+},
+{
+"id": "Gen.11.10a",
+"ref": "Gen.11.10",
+"end": "Gen.11.11",
+"heb": "אֵלֶּה תּוֹלְדֹת שֵׁם שֵׁם בֶּן־מְאַת שָׁנָה וַיּוֹלֶד אֶת־אַרְפַּכְשָׁד שְׁנָתַיִם אַחַר הַמַּבּוּל",
+"gloss": "These are the generations of Shem: Shem was a son of a hundred years and fathered Arpakhshad two years after the flood",
+"claim": "The narrator, under the toledot of Shem, states that Shem was 100 years old when he fathered Arpakhshad two years after the flood, and lived 500 years more, fathering sons and daughters.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "toledot formula and genealogy",
+"criterion": "אֵלֶּה תּוֹלְדֹת heading with genealogical formula"
+},
+"setting": "after the flood; genealogy from Shem",
+"links": [
+{
+"ref": "Gen.2.4",
+"type": "formula",
+"note": "אֵלֶּה תּוֹלְדֹת",
+"to": [
+"Gen.2.4a"
+]
+}
+],
+"divergence": "SP and LXX add total years and 'and he died' to each entry in 11:10-26 (unverified).",
+"flag": {
+"reason": "If Shem was born when Noach was 500 (5:32) and the flood came in Noach's 600th year (7:6), Shem would be 102 two years after the flood, not 100; the text does not reconcile this; recorded as written."
+},
+"keyTerms": [
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+},
+{
+"lemma": "יָלַד",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Gen.11.12a",
+"ref": "Gen.11.12",
+"end": "Gen.11.26",
+"heb": "וְאַרְפַּכְשַׁד חַי חָמֵשׁ וּשְׁלֹשִׁים שָׁנָה וַיּוֹלֶד אֶת־שָׁלַח … וַיְחִי־תֶרַח שִׁבְעִים שָׁנָה וַיּוֹלֶד אֶת־אַבְרָם אֶת־נָחוֹר וְאֶת־הָרָן",
+"gloss": "And Arpakhshad lived five and thirty years and fathered Shelach … And Terach lived seventy years and fathered Avram, Nachor and Haran",
+"claim": "The narrator lists, in a fixed formula without lifespan totals or death notices, Arpakhshad (35; +403), Shelach (30; +403), Ever (34; +430), Peleg (30; +209), Re'u (32; +207), Serug (30; +200) and Nachor (29; +119), each fathering the next, and Terach who at 70 fathered Avram, Nachor and Haran.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "fixed formula: וַיְחִי X n שָׁנָה וַיּוֹלֶד … וַיְחִי … אַחֲרֵי הוֹלִידוֹ … וַיּוֹלֶד בָּנִים וּבָנוֹת"
+},
+"setting": "after the flood; genealogy from Shem",
+"links": [
+{
+"ref": "Gen.10.24",
+"type": "repetition",
+"note": "Arpakhshad, Shelach, Ever",
+"to": [
+"Gen.10.22a"
+]
+},
+{
+"ref": "Gen.10.25",
+"type": "repetition",
+"note": "Peleg",
+"to": [
+"Gen.10.25a"
+]
+},
+{
+"ref": "1Chr.1.24",
+"type": "repetition",
+"note": "שֵׁם אַרְפַּכְשַׁד שָׁלַח list",
+"to": [
+"1Chr.1.24a"
+]
+}
+],
+"divergence": "LXX inserts Kainan (130 years) between Arpakhshad and Shelach and has larger figures; SP has different figures and adds totals (unverified).",
+"metaCandidate": "Place names Sarugi (Serug), Nahur (Nachor) and Til-Turahi (Terach) in the Harran region in Assyrian and Mari texts",
+"flag": {
+"reason": "Chronological figures differ between MT, SP and LXX; 11:12 and 11:14 use וְ + noun + חַי rather than וַיְחִי."
+},
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters attest the town Nahur in the upper Habur-Balikh region, and later Neo-Assyrian sources attest Sarugi (Serug) and Til-Turahi (Terah) near Harran; this corroborates that several names in the line correspond to Upper Mesopotamian toponyms. The genealogical ages have no external attestation.",
+"basis": "inference",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "יָלַד",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Gen.11.27a",
+"ref": "Gen.11.27",
+"end": "Gen.11.28",
+"heb": "וְאֵלֶּה תּוֹלְדֹת תֶּרַח תֶּרַח הוֹלִיד אֶת־אַבְרָם אֶת־נָחוֹר וְאֶת־הָרָן וְהָרָן הוֹלִיד אֶת־לוֹט … וַיָּמָת הָרָן עַל־פְּנֵי תֶּרַח אָבִיו בְּאֶרֶץ מוֹלַדְתּוֹ בְּאוּר כַּשְׂדִּים",
+"gloss": "And these are the generations of Terach: Terach fathered Avram, Nachor and Haran, and Haran fathered Lot. And Haran died in the presence of Terach his father in the land of his birth, in Ur of the Kasdim",
+"claim": "The narrator, under the toledot of Terach, states that Terach fathered Avram, Nachor and Haran, that Haran fathered Lot, and that Haran died during his father Terach's lifetime in his native land, Ur of the Kasdim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "toledot formula and narrative",
+"criterion": "וְאֵלֶּה תּוֹלְדֹת heading, qatal genealogy, wayyiqtol death notice"
+},
+"setting": "Ur of the Kasdim",
+"links": [
+{
+"ref": "Gen.2.4",
+"type": "formula",
+"note": "אֵלֶּה תּוֹלְדֹת",
+"to": [
+"Gen.2.4a"
+]
+},
+{
+"ref": "Gen.15.7",
+"type": "callback",
+"note": "מֵאוּר כַּשְׂדִּים",
+"to": [
+"Gen.15.7a"
+]
+}
+],
+"divergence": "LXX reads 'in the land (χώρα) of the Chaldeans' for 'in Ur of the Kasdim' (unverified).",
+"metaCandidate": "Ur (Tell el-Muqayyar) excavations; the Kaldu (Chaldeans) in Assyrian records from the 9th century BCE",
+"flag": {
+"reason": "עַל־פְּנֵי תֶּרַח may mean 'in the presence of' or 'during the lifetime of'; textual divergence."
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "complicates",
+"note": "Assyrian inscriptions first mention the Kaldu (Chaldeans, Hebrew Kasdim) in southern Babylonia in the 9th century BCE (Ashurnasirpal II, Shalmaneser III), corroborating the people's existence near Ur. The designation 'Ur of the Chaldeans' is therefore widely regarded as anachronistic for a second-millennium setting; some scholars alternatively locate Ur in the north.",
+"basis": "inference",
+"uncertain": true,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "מוֹלֶדֶת",
+"gloss": "birthplace"
+}
+]
+},
+{
+"id": "Gen.11.29a",
+"ref": "Gen.11.29",
+"end": "Gen.11.30",
+"heb": "וַיִּקַּח אַבְרָם וְנָחוֹר לָהֶם נָשִׁים שֵׁם אֵשֶׁת־אַבְרָם שָׂרָי וְשֵׁם אֵשֶׁת־נָחוֹר מִלְכָּה … וַתְּהִי שָׂרַי עֲקָרָה אֵין לָהּ וָלָד",
+"gloss": "And Avram and Nachor took for themselves wives; the name of the wife of Avram was Sarai and the name of the wife of Nachor Milkah … And Sarai was barren; she had no child",
+"claim": "The narrator states that Avram married Sarai and Nachor married Milkah, daughter of Haran (father of Milkah and Yiskah), and that Sarai was barren and had no child.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol with naming clauses and disjunctive circumstantial clause"
+},
+"setting": "Ur of the Kasdim",
+"flag": {
+"reason": "Yiskah is named without further role; Sarai's parentage is not given here."
+},
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "עֲקָרָה",
+"gloss": "barren"
+},
+{
+"lemma": "וָלָד",
+"gloss": "child"
+}
+]
+},
+{
+"id": "Gen.11.31a",
+"ref": "Gen.11.31",
+"end": "Gen.11.32",
+"heb": "וַיִּקַּח תֶּרַח אֶת־אַבְרָם בְּנוֹ … וַיֵּצְאוּ אִתָּם מֵאוּר כַּשְׂדִּים לָלֶכֶת אַרְצָה כְּנַעַן וַיָּבֹאוּ עַד־חָרָן וַיֵּשְׁבוּ שָׁם … וַיִּהְיוּ יְמֵי־תֶרַח חָמֵשׁ שָׁנִים וּמָאתַיִם שָׁנָה וַיָּמָת תֶּרַח בְּחָרָן",
+"gloss": "And Terach took Avram his son … and they went out with them from Ur of the Kasdim to go to the land of Kena'an, and they came as far as Charan and dwelt there. And the days of Terach were five years and two hundred years, and Terach died in Charan",
+"claim": "The narrator states that Terach took Avram, his grandson Lot and his daughter-in-law Sarai and set out from Ur of the Kasdim to go to the land of Kena'an, but they came to Charan and settled there, and that Terach died in Charan at 205 years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative / itinerary",
+"criterion": "wayyiqtol chain with departure, destination (לָלֶכֶת), arrival and settlement"
+},
+"setting": "Ur of the Kasdim to Charan",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָלֶכֶת אַרְצָה כְּנַעַן",
+"gloss": "to go to the land of Kena'an",
+"class": "purpose",
+"who": "Terach and his household"
+}
+],
+"links": [
+{
+"ref": "Gen.12.5",
+"type": "repetition",
+"note": "לָלֶכֶת אַרְצָה כְּנַעַן",
+"to": [
+"Gen.12.4a"
+]
+},
+{
+"ref": "Gen.15.7",
+"type": "callback",
+"note": "מֵאוּר כַּשְׂדִּים",
+"to": [
+"Gen.15.7a"
+]
+}
+],
+"divergence": "SP gives Terach 145 years; LXX and SP read 'he brought them out' for וַיֵּצְאוּ אִתָּם (unverified).",
+"metaCandidate": "Harran (Assyrian and Mari texts; the moon-god temple)",
+"flag": {
+"reason": "וַיֵּצְאוּ אִתָּם ('they went out with them') has unclear subject and object; textual divergence in the lifespan."
+},
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters attest Harran (Harranum) as a city with a temple of the moon-god Sin, where a treaty with Yaminite leaders was concluded, corroborating the city's existence and importance in the Old Babylonian period. The moon-god cult at both Ur and Harran is often noted as a link (an inference); Terah's migration is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "כְּנַעַן",
+"gloss": "Canaan"
+},
+{
+"lemma": "יָשַׁב",
+"gloss": "settle"
+}
+]
+},
+{
+"id": "Gen.12.1a",
+"ref": "Gen.12.1",
+"end": "Gen.12.3",
+"heb": "לֶךְ־לְךָ מֵאַרְצְךָ … וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל וַאֲבָרֶכְךָ … וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
+"gloss": "Go for yourself from your land … and I will make you into a great nation and I will bless you … and in you all the clans of the ground will be blessed",
+"claim": "YHWH commands Abram to leave his land, kindred and father's house for a land YHWH will show him, and promises to make him a great nation, bless him, make his name great, bless those who bless him, curse the one who curses him, and that all clans of the ground will be blessed in him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine command and promise",
+"criterion": "imperative followed by first-person cohortative/weqatal promises in direct speech"
+},
+"setting": "Haran (implied by 12.4); no location named in the speech",
+"links": [
+{
+"ref": "Gen.28.14",
+"type": "repetition",
+"note": "וְנִבְרְכוּ בְךָ … כָּל־מִשְׁפְּחֹת הָאֲדָמָה",
+"to": [
+"Gen.28.13a"
+]
+},
+{
+"ref": "Gen.18.18",
+"type": "repetition",
+"note": "לְגוֹי גָּדוֹל … וְנִבְרְכוּ בוֹ כֹּל גּוֹיֵי הָאָרֶץ",
+"to": [
+"Gen.18.17a"
+]
+},
+{
+"ref": "Gen.22.2",
+"type": "repetition",
+"note": "וְלֶךְ־לְךָ",
+"to": [
+"Gen.22.1a"
+]
+}
+],
+"flag": {
+"reason": "Niphal וְנִבְרְכוּ may be passive ('will be blessed') or reflexive/reciprocal ('will bless themselves'); rendered passive."
+},
+"keyTerms": [
+{
+"lemma": "לֵךְ",
+"gloss": "go"
+},
+{
+"lemma": "מוֹלֶדֶת",
+"gloss": "kindred"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Gen.12.4a",
+"ref": "Gen.12.4",
+"end": "Gen.12.5",
+"heb": "וַיֵּלֶךְ אַבְרָם כַּאֲשֶׁר דִּבֶּר אֵלָיו יְהוָה … בֶּן־חָמֵשׁ שָׁנִים וְשִׁבְעִים שָׁנָה בְּצֵאתוֹ מֵחָרָן",
+"gloss": "And Abram went as YHWH had spoken to him … a son of five years and seventy years when he went out from Haran",
+"claim": "The narrator states that Abram went as YHWH had spoken, with Lot, aged seventy-five when leaving Haran, taking Sarai, Lot, their acquired property and the persons they had made in Haran, and that they came to the land of Canaan.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain with compliance formula כַּאֲשֶׁר דִּבֶּר"
+},
+"setting": "Haran to Canaan",
+"links": [
+{
+"ref": "Gen.12.1",
+"type": "fulfillment",
+"note": "כַּאֲשֶׁר דִּבֶּר אֵלָיו יְהוָה refers back to the command לֶךְ־לְךָ",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"metaCandidate": "Harran in upper Mesopotamia (cuneiform attestations of the city; Mari texts)",
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters attest Harran and the movements of pastoral groups such as the Binu Yamina and Binu Sim'al across Upper Mesopotamia, corroborating the place and the general pattern of mobile pastoralism. Abram's migration is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הָלַךְ",
+"gloss": "go"
+},
+{
+"lemma": "רְכוּשׁ",
+"gloss": "property"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+}
+]
+},
+{
+"id": "Gen.12.6a",
+"ref": "Gen.12.6",
+"end": "Gen.12.7",
+"heb": "וְהַכְּנַעֲנִי אָז בָּאָרֶץ וַיֵּרָא יְהוָה אֶל־אַבְרָם וַיֹּאמֶר לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת",
+"gloss": "And the Canaanite was then in the land. And YHWH appeared to Abram and said: To your seed I will give this land",
+"claim": "The narrator states that Abram passed through the land to the place of Shechem, to the oak of Moreh, that the Canaanite was then in the land, that YHWH appeared to Abram and promised this land to his seed, and that Abram built an altar there to YHWH who had appeared to him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "narrative with embedded divine promise",
+"criterion": "wayyiqtol narrative chain; short direct speech of YHWH"
+},
+"setting": "Shechem, oak of Moreh",
+"links": [
+{
+"ref": "Gen.24.7",
+"type": "quotation",
+"note": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת quoted by Abraham",
+"to": [
+"Gen.24.5a"
+]
+},
+{
+"ref": "Gen.15.18",
+"type": "repetition",
+"note": "לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת",
+"to": [
+"Gen.15.17a"
+]
+},
+{
+"ref": "Gen.13.7",
+"type": "formula",
+"note": "וְהַכְּנַעֲנִי … אָז … בָּאָרֶץ",
+"to": [
+"Gen.13.5a"
+]
+}
+],
+"metaCandidate": "Shechem (Tell Balata excavations; Execration Texts and Amarna letters mention Shechem)",
+"flag": {
+"reason": "The remark וְהַכְּנַעֲנִי אָז בָּאָרֶץ ('then') implies a narrator's vantage distinct from the events; recorded as stated without inference."
+},
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "The Amarna letters attest Shechem (Shakmu) as the seat of Lab'ayu (EA 252-254) and 'the land of Shechem' (EA 289), corroborating Shechem as an important Canaanite centre in the 14th century. They say nothing of Abram, the oak of Moreh or an altar.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+},
+{
+"key": "execration_texts",
+"relation": "corroborates",
+"note": "The Brussels Execration figurines (Posener E 6) name Skmimi, generally read as Shechem, and the Sebek-khu stele records an Egyptian campaign to Sekmem, corroborating the town's existence in the Middle Bronze Age. The witness does not address the sanctuary tradition.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian Execration Texts",
+"tier": 2
+},
+{
+"key": "tell_balata_shechem",
+"relation": "corroborates",
+"note": "Excavations at Tell Balata show Middle Bronze fortifications and a fortress-temple, with continued Late Bronze occupation, corroborating Shechem as a fortified Canaanite city with a sacred precinct in the second millennium. No archaeological trace of the oak of Moreh or of a patriarchal altar has been identified.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tell Balata (Shechem)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "רָאָה",
+"gloss": "appear"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Gen.12.8a",
+"ref": "Gen.12.8",
+"end": "Gen.12.9",
+"heb": "וַיֵּט אָהֳלֹה בֵּית־אֵל מִיָּם וְהָעַי מִקֶּדֶם וַיִּבֶן־שָׁם מִזְבֵּחַ לַיהוָה וַיִּקְרָא בְּשֵׁם יְהוָה",
+"gloss": "And he pitched his tent, Bethel on the west and Ai on the east, and built there an altar to YHWH and called on the name of YHWH",
+"claim": "The narrator states that Abram moved to the hill country east of Bethel, pitched his tent between Bethel (west) and Ai (east), built an altar to YHWH, called on YHWH's name, and journeyed on toward the Negev.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyiqtol narrative chain of movement verbs (ויעתק, ויט, ויסע) with place names"
+},
+"setting": "between Bethel and Ai; then toward the Negev",
+"links": [
+{
+"ref": "Gen.13.3",
+"type": "repetition",
+"note": "בֵּין בֵּית־אֵל וּבֵין הָעָי; the altar place revisited",
+"to": [
+"Gen.13.1a"
+]
+},
+{
+"ref": "Gen.4.26",
+"type": "formula",
+"note": "קְרֹא בְּשֵׁם יְהוָה",
+"to": [
+"Gen.4.26a"
+]
+}
+],
+"metaCandidate": "Bethel (Beitin) and Ai (et-Tell / Khirbet el-Maqatir) excavations",
+"keyTerms": [
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "קָרָא",
+"gloss": "call"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Gen.12.10a",
+"ref": "Gen.12.10",
+"end": "Gen.12.10",
+"heb": "וַיְהִי רָעָב בָּאָרֶץ וַיֵּרֶד אַבְרָם מִצְרַיְמָה לָגוּר שָׁם כִּי־כָבֵד הָרָעָב בָּאָרֶץ",
+"gloss": "And there was a famine in the land, and Abram went down to Egypt to sojourn there, for the famine was heavy in the land",
+"claim": "The narrator states that a famine in the land caused Abram to go down to Egypt to sojourn, because the famine was severe.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain with causal כִּי clause"
+},
+"setting": "Canaan to Egypt",
+"metaCandidate": "Asiatic groups entering Egypt in times of famine (Beni Hasan tomb painting of Khnumhotep II; Papyrus Anastasi VI on Edomite pastoralists)",
+"meta": [
+{
+"key": "beni_hasan",
+"relation": "corroborates",
+"note": "The Beni Hasan tomb painting of Khnumhotep II (BH 3, c. 1890 BCE) depicts 37 Aamu led by Abisha entering Egypt with donkeys and goods, corroborating that Asiatic groups travelled to Egypt in the Middle Bronze Age. The group comes to trade (galena/mesdemet), not because of famine.",
+"basis": "direct",
+"uncertain": false,
+"name": "Beni Hasan tomb painting of Khnumhotep II (Aamu procession)",
+"tier": 2
+},
+{
+"key": "papyrus_anastasi_vi",
+"relation": "corroborates",
+"note": "Papyrus Anastasi VI (BM EA 10245, lines 51-61) reports that Shasu tribes of Edom were admitted past the fortress of Tjeku to the pools of Pithom 'to keep themselves alive and to keep their cattle alive', corroborating the practice of pastoralists entering Egypt in times of need. It dates to the late 13th century (Merneptah) and does not mention Abram.",
+"basis": "direct",
+"uncertain": false,
+"name": "Papyrus Anastasi VI and Ramesside model letters (Shasu of Edom)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רָעָב",
+"gloss": "famine"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "יָרַד",
+"gloss": "go down"
+}
+]
+},
+{
+"id": "Gen.12.11a",
+"ref": "Gen.12.11",
+"end": "Gen.12.13",
+"heb": "הִנֵּה־נָא יָדַעְתִּי כִּי אִשָּׁה יְפַת־מַרְאֶה אָתְּ … אִמְרִי־נָא אֲחֹתִי אָתְּ לְמַעַן יִיטַב־לִי בַעֲבוּרֵךְ",
+"gloss": "Look, please, I know that you are a woman beautiful of appearance … Say, please, you are my sister, so that it may go well for me on account of you",
+"claim": "Abram tells Sarai that she is beautiful, that the Egyptians will kill him and let her live if they know she is his wife, and asks her to say she is his sister so that it may go well with him and his life be preserved.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "Sarai",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Abram",
+"ref": "Gen.12.18",
+"note": "Pharaoh (a character) reproaches Abram for saying 'she is my sister' (לָמָה אָמַרְתָּ אֲחֹתִי הִוא); neither narrator nor God evaluates the speech here"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech (instruction)",
+"criterion": "wayyomer + imperative אִמְרִי־נָא with lemaan clause"
+},
+"setting": "approaching Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִיטַב־לִי בַעֲבוּרֵךְ וְחָיְתָה נַפְשִׁי בִּגְלָלֵךְ",
+"gloss": "so that it may be well for me on account of you and my life live because of you",
+"class": "purpose",
+"who": "Abram"
+}
+],
+"links": [
+{
+"ref": "Gen.20.13",
+"type": "repetition",
+"note": "אִמְרִי־לִי אָחִי הוּא",
+"to": [
+"Gen.20.11a"
+]
+},
+{
+"ref": "Gen.26.7",
+"type": "repetition",
+"note": "אֲחֹתִי הִוא … יְפַת מַרְאֶה",
+"to": [
+"Gen.26.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "אָחוֹת",
+"gloss": "sister"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "Gen.12.13a",
+"ref": "Gen.12.13",
+"end": "Gen.12.13",
+"heb": "יִיטַב־לִי בַעֲבוּרֵךְ",
+"gloss": "it may be well for me on account of you",
+"claim": "Abram's speech grounds the hoped-for benefit in Sarai: good will come to him on her account (baavur), and his life will be preserved because of her (biglal).",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "Sarai",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "prepositional phrase בַּעֲבוּר + suffix inside the lemaan clause"
+},
+"setting": "approaching Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַעֲבוּרֵךְ",
+"gloss": "on account of you / for your sake",
+"class": "causal",
+"who": "Abram (the expected benefit comes through Sarai)"
+}
+],
+"keyTerms": [
+{
+"lemma": "טוֹב",
+"gloss": "be good"
+},
+{
+"lemma": "עֲבוּר",
+"gloss": "on account of"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Gen.12.14a",
+"ref": "Gen.12.14",
+"end": "Gen.12.16",
+"heb": "וַתֻּקַּח הָאִשָּׁה בֵּית פַּרְעֹה וּלְאַבְרָם הֵיטִיב בַּעֲבוּרָהּ",
+"gloss": "and the woman was taken to the house of Pharaoh, and to Abram he did good on account of her",
+"claim": "The narrator states that the Egyptians saw the woman was very beautiful, Pharaoh's officials praised her to Pharaoh, she was taken into Pharaoh's house, and Abram was treated well on her account, acquiring flocks, cattle, donkeys, male and female slaves, she-donkeys and camels.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Egypt, Pharaoh's court",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "וּלְאַבְרָם הֵיטִיב בַּעֲבוּרָהּ",
+"gloss": "and to Abram he did good on account of her",
+"class": "causal",
+"who": "Pharaoh (implied subject of הֵיטִיב)"
+}
+],
+"metaCandidate": "Camels among livestock in Egypt/Levant in the early second millennium (camel domestication evidence, e.g. Timna copper-mine camel bones)",
+"flag": {
+"reason": "Subject of הֵיטִיב is unexpressed; Pharaoh is inferred from context."
+},
+"meta": [
+{
+"key": "timna",
+"relation": "complicates",
+"note": "Radiocarbon-dated camel bones from the Timna smelting sites (Sapir-Hen and Ben-Yosef 2013) indicate that domesticated camels appear in the southern Levant in the late 10th century BCE, which complicates camels among Abram's possessions in an early second-millennium setting. Scholars debate whether earlier sporadic use (and domestication in Arabia) mitigates the difficulty.",
+"basis": "inference",
+"uncertain": true,
+"name": "Timna Valley copper mines and Hathor shrine",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָפֶה",
+"gloss": "beautiful"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "פַּרְעֹה",
+"gloss": "Pharaoh"
+}
+]
+},
+{
+"id": "Gen.12.17a",
+"ref": "Gen.12.17",
+"end": "Gen.12.17",
+"heb": "וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה נְגָעִים גְּדֹלִים וְאֶת־בֵּיתוֹ עַל־דְּבַר שָׂרַי אֵשֶׁת אַבְרָם",
+"gloss": "And YHWH struck Pharaoh with great strokes, and his house, on account of Sarai the wife of Abram",
+"claim": "The narrator states that YHWH afflicted Pharaoh and his household with great plagues because of Sarai, Abram's wife.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain with causal עַל־דְּבַר"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־דְּבַר שָׂרַי",
+"gloss": "on account of Sarai",
+"class": "causal",
+"who": "YHWH (as stated by the narrator)"
+}
+],
+"links": [
+{
+"ref": "Gen.20.18",
+"type": "formula",
+"note": "עַל־דְּבַר שָׂרָה אֵשֶׁת אַבְרָהָם",
+"to": [
+"Gen.20.17a"
+]
+},
+{
+"ref": "Exod.11.1",
+"type": "callback",
+"note": "נֶגַע … פַּרְעֹה (rare root נגע with Pharaoh)",
+"to": [
+"Exod.11.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָגַע",
+"gloss": "strike"
+},
+{
+"lemma": "נֶגַע",
+"gloss": "plague"
+},
+{
+"lemma": "פַּרְעֹה",
+"gloss": "Pharaoh"
+}
+]
+},
+{
+"id": "Gen.12.18a",
+"ref": "Gen.12.18",
+"end": "Gen.12.20",
+"heb": "מַה־זֹּאת עָשִׂיתָ לִּי לָמָּה לֹא־הִגַּדְתָּ לִּי כִּי אִשְׁתְּךָ הִוא לָמָה אָמַרְתָּ אֲחֹתִי הִוא",
+"gloss": "What is this you have done to me? Why did you not tell me that she is your wife? Why did you say, She is my sister",
+"claim": "Pharaoh reproaches Abram for not telling him that Sarai was his wife and for saying she was his sister, so that Pharaoh took her as wife; he returns her and has men send Abram away with his wife and all he had.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech (accusation) and narrative",
+"criterion": "rhetorical questions מַה / לָמָּה followed by wayyiqtol"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.20.9",
+"type": "repetition",
+"note": "מֶה־עָשִׂיתָ לָּנוּ",
+"to": [
+"Gen.20.8a"
+]
+},
+{
+"ref": "Gen.26.10",
+"type": "repetition",
+"note": "מַה־זֹּאת עָשִׂיתָ לָּנוּ",
+"to": [
+"Gen.26.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָחוֹת",
+"gloss": "sister"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "נָגַד",
+"gloss": "tell"
+}
+]
+},
+{
+"id": "Gen.13.1a",
+"ref": "Gen.13.1",
+"end": "Gen.13.4",
+"heb": "וְאַבְרָם כָּבֵד מְאֹד בַּמִּקְנֶה בַּכֶּסֶף וּבַזָּהָב … אֶל־מְקוֹם הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹׁנָה",
+"gloss": "And Abram was very heavy in livestock, in silver and in gold … to the place of the altar which he had made there at first",
+"claim": "The narrator states that Abram went up from Egypt to the Negev with his wife, possessions and Lot, that he was very rich in livestock, silver and gold, and that he returned by stages to the place between Bethel and Ai where he had first built an altar, and called there on YHWH's name.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyiqtol narrative chain of movement with stative description"
+},
+"setting": "Egypt to Negev to Bethel/Ai",
+"links": [
+{
+"ref": "Gen.12.8",
+"type": "back_reference",
+"note": "אֲשֶׁר־הָיָה שָׁם אָהֳלֹה בַּתְּחִלָּה בֵּין בֵּית־אֵל וּבֵין הָעָי; הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹׁנָה",
+"to": [
+"Gen.12.8a"
+]
+}
+],
+"flag": {
+"reason": "אהלה is written with final he (ketiv) for the 3ms suffix; read as 'his tent'."
+},
+"keyTerms": [
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.13.1a -> Gen.12.8: הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹ"
+]
+},
+{
+"id": "Gen.13.5a",
+"ref": "Gen.13.5",
+"end": "Gen.13.7",
+"heb": "וְלֹא־נָשָׂא אֹתָם הָאָרֶץ לָשֶׁבֶת יַחְדָּו כִּי־הָיָה רְכוּשָׁם רָב … וְהַכְּנַעֲנִי וְהַפְּרִזִּי אָז יֹשֵׁב בָּאָרֶץ",
+"gloss": "And the land did not bear them to dwell together, for their property was much … and the Canaanite and the Perizzite were then dwelling in the land",
+"claim": "The narrator states that Lot too had flocks, herds and tents, that the land could not support both because their property was great, that there was strife between their herdsmen, and that the Canaanite and Perizzite were then living in the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain with causal כִּי and circumstantial clause"
+},
+"setting": "between Bethel and Ai",
+"links": [
+{
+"ref": "Gen.12.6",
+"type": "formula",
+"note": "וְהַכְּנַעֲנִי … אָז … בָּאָרֶץ",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Gen.36.7",
+"type": "repetition",
+"note": "כִּי־הָיָה רְכוּשָׁם רָב מִשֶּׁבֶת יַחְדָּו",
+"to": [
+"Gen.36.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רְכוּשׁ",
+"gloss": "property"
+},
+{
+"lemma": "רִיב",
+"gloss": "strife"
+},
+{
+"lemma": "רֹעֶה",
+"gloss": "herdsman"
+}
+]
+},
+{
+"id": "Gen.13.8a",
+"ref": "Gen.13.8",
+"end": "Gen.13.9",
+"heb": "אַל־נָא תְהִי מְרִיבָה בֵּינִי וּבֵינֶיךָ … כִּי־אֲנָשִׁים אַחִים אֲנָחְנוּ הֲלֹא כָל־הָאָרֶץ לְפָנֶיךָ",
+"gloss": "Let there not, please, be strife between me and you … for we are men, brothers. Is not all the land before you",
+"claim": "Abram asks Lot that there be no strife between them because they are kinsmen, and offers him the choice of left or right in the land.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "Lot",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech (proposal)",
+"criterion": "jussive with אַל־נָא and causal כִּי; conditional alternatives אִם … וְאִם"
+},
+"setting": "between Bethel and Ai",
+"keyTerms": [
+{
+"lemma": "מְרִיבָה",
+"gloss": "strife"
+},
+{
+"lemma": "אָח",
+"gloss": "kinsman"
+},
+{
+"lemma": "פָּרַד",
+"gloss": "separate"
+}
+]
+},
+{
+"id": "Gen.13.10a",
+"ref": "Gen.13.10",
+"end": "Gen.13.12",
+"heb": "כִּי כֻלָּהּ מַשְׁקֶה לִפְנֵי שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה כְּגַן־יְהוָה כְּאֶרֶץ מִצְרַיִם",
+"gloss": "for all of it was well-watered, before YHWH destroyed Sodom and Gomorrah, like the garden of YHWH, like the land of Egypt",
+"claim": "The narrator states that the whole Jordan plain was well-watered, before YHWH destroyed Sodom and Gomorrah, like the garden of YHWH and like the land of Egypt as far as Zoar; Lot chose it and moved east, Abram stayed in Canaan, and Lot tented as far as Sodom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with narrator's comparison",
+"criterion": "wayyiqtol narrative chain with explanatory כִּי clause and comparative כְּ phrases"
+},
+"setting": "Jordan plain; Canaan",
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "the anticipatory שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה points to the destruction narrated there (cf. Gen.19.29 בְּשַׁחֵת אֱלֹהִים)",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "Isa.51.3",
+"type": "repetition",
+"note": "כְּגַן־יְהוָה",
+"to": [
+"Isa.51.1a"
+]
+}
+],
+"metaCandidate": "Settlement and water resources of the southern Jordan valley / Dead Sea plain (Bab edh-Dhra, Numeira, Tall el-Hammam)",
+"meta": [
+{
+"key": "bab_edh_dhra",
+"relation": "silent",
+"note": "Bab edh-Dhra and Numeira attest Early Bronze Age towns on the south-east Dead Sea plain, showing that the area supported settlement, but they do not bear directly on the description of a well-watered Jordan plain. Identification of these or of Tall el-Hammam with the cities of the plain is disputed, and their dates do not align with a Middle Bronze patriarchal setting.",
+"basis": "direct",
+"uncertain": true,
+"name": "Bab edh-Dhra, Numeira and Tall el-Hammam (Dead Sea plain sites)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כִּכָּר",
+"gloss": "plain"
+},
+{
+"lemma": "מַשְׁקֶה",
+"gloss": "well-watered"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "destroy"
+},
+{
+"lemma": "גַּן",
+"gloss": "garden"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.13.10a -> Gen.19.24: בְּשַׁחֵת אֱלֹהִים"
+]
+},
+{
+"id": "Gen.13.13a",
+"ref": "Gen.13.13",
+"end": "Gen.13.13",
+"heb": "וְאַנְשֵׁי סְדֹם רָעִים וְחַטָּאִים לַיהוָה מְאֹד",
+"gloss": "And the men of Sodom were evil and sinners against YHWH exceedingly",
+"claim": "The narrator evaluates the men of Sodom as evil and very great sinners against YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrator's evaluative statement",
+"criterion": "verbless clause with predicate adjectives and מְאֹד"
+},
+"setting": "Sodom",
+"keyTerms": [
+{
+"lemma": "רַע",
+"gloss": "evil"
+},
+{
+"lemma": "חַטָּא",
+"gloss": "sinner"
+}
+]
+},
+{
+"id": "Gen.13.14a",
+"ref": "Gen.13.14",
+"end": "Gen.13.17",
+"heb": "כִּי אֶת־כָּל־הָאָרֶץ אֲשֶׁר־אַתָּה רֹאֶה לְךָ אֶתְּנֶנָּה וּלְזַרְעֲךָ עַד־עוֹלָם וְשַׂמְתִּי אֶת־זַרְעֲךָ כַּעֲפַר הָאָרֶץ",
+"gloss": "for all the land which you are seeing, to you I will give it and to your seed until eternity; and I will make your seed like the dust of the earth",
+"claim": "YHWH tells Abram, after Lot's separation, to look in all four directions, promises to give him and his seed all the land he sees forever, to make his seed as uncountable as the dust of the earth, and commands him to walk the land's length and breadth because YHWH will give it to him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine promise",
+"criterion": "imperatives followed by first-person yiqtol/weqatal promises with motive כִּי"
+},
+"setting": "between Bethel and Ai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לְךָ אֶתְּנֶנָּה",
+"gloss": "for to you I will give it",
+"class": "causal",
+"who": "YHWH (motive for the command to walk the land)"
+}
+],
+"links": [
+{
+"ref": "Gen.28.14",
+"type": "repetition",
+"note": "כַּעֲפַר הָאָרֶץ … יָמָּה וָקֵדְמָה וְצָפֹנָה וָנֶגְבָּה",
+"to": [
+"Gen.28.13a"
+]
+},
+{
+"ref": "Gen.12.7",
+"type": "repetition",
+"note": "לְזַרְעֲךָ … הָאָרֶץ",
+"to": [
+"Gen.12.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "נָתַן",
+"gloss": "give"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "עוֹלָם",
+"gloss": "forever"
+}
+]
+},
+{
+"id": "Gen.13.18a",
+"ref": "Gen.13.18",
+"end": "Gen.13.18",
+"heb": "וַיֵּשֶׁב בְּאֵלֹנֵי מַמְרֵא אֲשֶׁר בְּחֶבְרוֹן וַיִּבֶן־שָׁם מִזְבֵּחַ לַיהוָה",
+"gloss": "and he dwelt by the oaks of Mamre which are in Hebron and built there an altar to YHWH",
+"claim": "The narrator states that Abram moved his tent, settled by the oaks of Mamre in Hebron, and built an altar to YHWH there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyiqtol narrative chain of movement and settlement"
+},
+"setting": "Mamre at Hebron",
+"metaCandidate": "Hebron (Tel Rumeida excavations)",
+"keyTerms": [
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "אֵלוֹן",
+"gloss": "oak"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Gen.14.1a",
+"ref": "Gen.14.1",
+"end": "Gen.14.4",
+"heb": "בִּימֵי אַמְרָפֶל מֶלֶךְ־שִׁנְעָר … עָשׂוּ מִלְחָמָה אֶת־בֶּרַע מֶלֶךְ סְדֹם … שְׁתֵּים עֶשְׂרֵה שָׁנָה עָבְדוּ אֶת־כְּדָרְלָעֹמֶר",
+"gloss": "In the days of Amraphel king of Shinar … they made war with Bera king of Sodom … twelve years they served Chedorlaomer",
+"claim": "The narrator states that four kings (Amraphel of Shinar, Arioch of Ellasar, Chedorlaomer of Elam, Tidal king of Goiim) made war on five kings (of Sodom, Gomorrah, Admah, Zeboiim and Bela, which is Zoar), who had gathered in the valley of Siddim (which is the Salt Sea), had served Chedorlaomer twelve years and rebelled in the thirteenth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative / war report",
+"criterion": "וַיְהִי בִּימֵי dating formula, royal name list, numbered years, explanatory glosses הוּא / הִיא"
+},
+"setting": "valley of Siddim (Salt Sea)",
+"metaCandidate": "Royal names and polities (Shinar, Ellasar, Elam, Goiim): Elamite onomastics (Kutir-/Kudur- names), Mari and Old Babylonian royal lists, Hittite Tudhaliya",
+"flag": {
+"reason": "גּוֹיִם may be a proper toponym or 'nations'; צביים is written defectively (ketiv) here and in 14.8."
+},
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari texts attest the name Arriwuk (cf. Arioch) and the intervention of the Elamite sukkalmah in Mesopotamian and Syrian affairs in Zimri-Lim's time, and Elamite royal names in Kutir-/Kudur- are known; this corroborates the plausibility of the name-types and of Elamite reach westwards. None of the four kings is attested, and the old identification of Amraphel with Hammurabi is generally abandoned.",
+"basis": "inference",
+"uncertain": true,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "מָרַד",
+"gloss": "rebel"
+}
+]
+},
+{
+"id": "Gen.14.5a",
+"ref": "Gen.14.5",
+"end": "Gen.14.7",
+"heb": "וַיַּכּוּ אֶת־רְפָאִים בְּעַשְׁתְּרֹת קַרְנַיִם וְאֶת־הַזּוּזִים בְּהָם וְאֵת הָאֵימִים בְּשָׁוֵה קִרְיָתָיִם",
+"gloss": "and they struck the Rephaim in Ashteroth-karnaim and the Zuzim in Ham and the Emim in Shaveh-kiriathaim",
+"claim": "The narrator states that in the fourteenth year Chedorlaomer and his allies struck the Rephaim, Zuzim, Emim and Horites as far as El-paran, then turned to En-mishpat (which is Kadesh) and struck all the territory of the Amalekite and the Amorite dwelling in Hazazon-tamar.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary / campaign report",
+"criterion": "wayyiqtol narrative chain of conquest verbs with toponyms and identifying glosses"
+},
+"setting": "Transjordan, Seir, Kadesh, Hazazon-tamar",
+"links": [
+{
+"ref": "Deut.2.10",
+"type": "callback",
+"note": "הָאֵמִים … רְפָאִים (rare ethnic names explained again)",
+"to": [
+"Deut.2.10a"
+]
+},
+{
+"ref": "2Chr.20.2",
+"type": "callback",
+"note": "חַצְצוֹן תָּמָר הִיא עֵין גֶּדִי",
+"to": [
+"2Chr.20.1a"
+]
+}
+],
+"metaCandidate": "Ashteroth-karnaim and Transjordanian route (Tell Ashtarah; 'King's Highway'); Kadesh (Ein el-Qudeirat)",
+"meta": [
+{
+"key": "kadesh_barnea",
+"relation": "complicates",
+"note": "Excavations at Tell el-Qudeirat ('Ein el-Qudeirat) found Iron Age fortresses (10th-6th centuries) but no Bronze Age occupation, so if the identification with Kadesh is correct the absence of earlier remains complicates the claim. Whether the identification holds, and whether a spring-side campsite would leave traces, is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kadesh-barnea ('Ein el-Qudeirat / Tell el-Qudeirat)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "רְפָאִים",
+"gloss": "Rephaim"
+}
+]
+},
+{
+"id": "Gen.14.8a",
+"ref": "Gen.14.8",
+"end": "Gen.14.12",
+"heb": "וְעֵמֶק הַשִׂדִּים בֶּאֱרֹת בֶּאֱרֹת חֵמָר … וַיִּקְחוּ אֶת־לוֹט וְאֶת־רְכֻשׁוֹ בֶּן־אֲחִי אַבְרָם",
+"gloss": "and the valley of Siddim was pits, pits of bitumen … and they took Lot and his property, the son of Abram's brother",
+"claim": "The narrator states that the five kings joined battle with the four in the valley of Siddim, which was full of bitumen pits; the kings of Sodom and Gomorrah fled and fell there while the rest fled to the hill country; the victors took all the goods and food of Sodom and Gomorrah, and took Lot, who was living in Sodom, with his property.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "war report",
+"criterion": "wayyiqtol narrative chain with circumstantial clauses"
+},
+"setting": "valley of Siddim; Sodom",
+"metaCandidate": "Bitumen of the Dead Sea basin (classical reports such as Diodorus Siculus; analyses of Dead Sea asphalt in Egyptian mummification)",
+"meta": [
+{
+"key": "greek_historians_egypt",
+"relation": "silent",
+"note": "Herodotus Book 2 and Diodorus Book 1 concern Egypt and do not address the Valley of Siddim. Diodorus elsewhere (2.48.6-9; 19.98-99) describes masses of bitumen rising from the Dead Sea, which bears indirectly on the 'bitumen pits' but lies outside this witness as defined.",
+"basis": "inference",
+"uncertain": false,
+"name": "Greek historians on Egypt (Herodotus Book 2; Diodorus Siculus Book 1)",
+"tier": 3
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵמֶק",
+"gloss": "valley"
+},
+{
+"lemma": "חֵמָר",
+"gloss": "bitumen"
+},
+{
+"lemma": "נוּס",
+"gloss": "flee"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+}
+]
+},
+{
+"id": "Gen.14.13a",
+"ref": "Gen.14.13",
+"end": "Gen.14.16",
+"heb": "וַיַּגֵּד לְאַבְרָם הָעִבְרִי … וַיָּרֶק אֶת־חֲנִיכָיו יְלִידֵי בֵיתוֹ שְׁמֹנָה עָשָׂר וּשְׁלֹשׁ מֵאוֹת וַיִּרְדֹּף עַד־דָּן",
+"gloss": "and he told Abram the Hebrew … and he emptied out his trained men, born of his house, eighteen and three hundred, and pursued as far as Dan",
+"claim": "The narrator states that a fugitive told Abram the Hebrew, who lived by the oaks of Mamre the Amorite (allied with Eshcol and Aner), that his kinsman was captured; Abram led out 318 trained men born in his house, pursued to Dan, attacked by night, pursued to Hobah north of Damascus, and recovered all the goods, Lot and his goods, the women and the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "war report",
+"criterion": "wayyiqtol narrative chain with numbers and toponyms"
+},
+"setting": "Mamre; Dan; Hobah north of Damascus",
+"links": [
+{
+"ref": "Gen.14.24",
+"type": "repetition",
+"note": "עָנֵר אֶשְׁכֹּל וּמַמְרֵא",
+"to": [
+"Gen.14.21a"
+]
+}
+],
+"divergence": "SP is reported to read וַיָּדֶק for וַיָּרֶק (unverified).",
+"metaCandidate": "Term ḥnk for retainers (Taanach letter; Egyptian Execration Texts); Dan (Tel Dan, earlier Laish); Damascus region",
+"flag": {
+"reason": "חֲנִיכָיו occurs only here in the Hebrew Bible; וַיָּרֶק ('emptied out' / 'drew out') is unusual for mustering men; עִבְרִי applied by the narrator."
+},
+"meta": [
+{
+"key": "execration_texts",
+"relation": "silent",
+"note": "The Execration Texts name Levantine places and possibly the region of Damascus (Apum/Upi), to which some scholars connect Hobah, but they attest neither Dan nor the events narrated. The name Dan is, on the biblical account itself, later than Laish (Judges 18:29), an internal difficulty not addressed by this witness.",
+"basis": "inference",
+"uncertain": true,
+"name": "Egyptian Execration Texts",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּלִיט",
+"gloss": "fugitive"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+},
+{
+"lemma": "חָנִיךְ",
+"gloss": "trained man"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+}
+]
+},
+{
+"id": "Gen.14.17a",
+"ref": "Gen.14.17",
+"end": "Gen.14.20",
+"heb": "וּמַלְכִּי־צֶדֶק מֶלֶךְ שָׁלֵם … כֹהֵן לְאֵל עֶלְיוֹן … בָּרוּךְ אַבְרָם לְאֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ וּבָרוּךְ אֵל עֶלְיוֹן אֲשֶׁר־מִגֵּן צָרֶיךָ בְּיָדֶךָ",
+"gloss": "And Melchizedek king of Shalem … priest of El Elyon … Blessed be Abram to El Elyon, owner of heavens and earth, and blessed be El Elyon who delivered your foes into your hand",
+"claim": "The narrator states that the king of Sodom went out to meet Abram in the valley of Shaveh (the King's Valley) and that Melchizedek, king of Shalem and priest of El Elyon, brought bread and wine and blessed Abram; Melchizedek declares Abram blessed by El Elyon, owner/maker of heaven and earth, and blesses El Elyon for delivering Abram's enemies into his hand; and he gave him a tenth of everything.",
+"speaker": {
+"type": "human",
+"name": "Melchizedek",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "blessing",
+"criterion": "בָּרוּךְ formula with divine epithet and relative clause; introduced by wayyiqtol"
+},
+"setting": "valley of Shaveh (King's Valley)",
+"links": [
+{
+"ref": "Ps.110.4",
+"type": "callback",
+"note": "rare name מַלְכִּי־צֶדֶק",
+"to": [
+"Ps.110.4a"
+]
+},
+{
+"ref": "Gen.14.22",
+"type": "repetition",
+"note": "אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ",
+"to": [
+"Gen.14.21a"
+]
+},
+{
+"ref": "Gen.15.1",
+"type": "callback",
+"note": "מִגֵּן / מָגֵן (root מגן)",
+"to": [
+"Gen.15.1a"
+]
+}
+],
+"metaCandidate": "Epithets 'l 'lyn (Sefire treaty) and 'l qn 'rṣ (Karatepe, Leptis Magna, Jerusalem ostracon); identification of Shalem; tithe practices",
+"flag": {
+"reason": "The subject of וַיִּתֶּן־לוֹ מַעֲשֵׂר מִכֹּל is unexpressed: either Abram gave Melchizedek the tenth or the reverse; קֹנֵה may mean 'owner' or 'creator'."
+},
+"meta": [
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 11 lists among the divine witnesses ''l w'lyn' ('El and Elyon'), corroborating Elyon as a divine name or epithet in 8th-century Aramaic usage. At Sefire El and Elyon appear as a pair, whereas Genesis has the combined title El Elyon; Melchizedek and Shalem are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "אֵל עֶלְיוֹן",
+"gloss": "God Most High"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tenth"
+}
+]
+},
+{
+"id": "Gen.14.21a",
+"ref": "Gen.14.21",
+"end": "Gen.14.24",
+"heb": "הֲרִימֹתִי יָדִי אֶל־יְהוָה אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ אִם־מִחוּט וְעַד שְׂרוֹךְ־נַעַל … וְלֹא תֹאמַר אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם",
+"gloss": "I have raised my hand to YHWH El Elyon, owner of heavens and earth: if from a thread to a sandal-strap … and you shall not say, I made Abram rich",
+"claim": "The king of Sodom offers Abram the goods in exchange for the persons; Abram replies that he has sworn to YHWH El Elyon, owner of heaven and earth, to take nothing of the king's, so that the king may not say he made Abram rich, except what the young men ate and the share of Aner, Eshcol and Mamre.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "king of Sodom",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech (oath)",
+"criterion": "raised-hand oath formula הֲרִימֹתִי יָדִי with elliptical אִם oath clause"
+},
+"setting": "valley of Shaveh",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא תֹאמַר אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם",
+"gloss": "and you shall not say, I made Abram rich",
+"class": "negative_purpose",
+"who": "Abram"
+}
+],
+"links": [
+{
+"ref": "Gen.14.19",
+"type": "repetition",
+"note": "אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ",
+"to": [
+"Gen.14.17a"
+]
+},
+{
+"ref": "Deut.32.40",
+"type": "formula",
+"note": "raised-hand oath אֶשָּׂא אֶל־שָׁמַיִם יָדִי",
+"to": [
+"Deut.32.40a"
+]
+}
+],
+"divergence": "LXX and SP are reported to lack or differ on יְהוָה before אֵל עֶלְיוֹן in 14.22 (unverified).",
+"flag": {
+"reason": "Oath clause אִם … וְאִם is elliptical (implied self-curse); textual divergence on the divine name."
+},
+"keyTerms": [
+{
+"lemma": "רוּם",
+"gloss": "raise (hand)"
+},
+{
+"lemma": "קָנָה",
+"gloss": "create, own"
+},
+{
+"lemma": "עָשַׁר",
+"gloss": "make rich"
+},
+{
+"lemma": "רְכוּשׁ",
+"gloss": "goods"
+}
+]
+},
+{
+"id": "Gen.15.1a",
+"ref": "Gen.15.1",
+"end": "Gen.15.1",
+"heb": "הָיָה דְבַר־יְהוָה אֶל־אַבְרָם בַּמַּחֲזֶה לֵאמֹר אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ שְׂכָרְךָ הַרְבֵּה מְאֹד",
+"gloss": "the word of YHWH came to Abram in the vision, saying: Do not fear, Abram; I am a shield to you; your reward is very great",
+"claim": "The narrator states that the word of YHWH came to Abram in a vision; YHWH tells Abram not to fear, declares 'I am a shield to you', and says his reward will be very great.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic word / oracle of assurance",
+"criterion": "word-event formula הָיָה דְבַר־יְהוָה אֶל … בַּמַּחֲזֶה; אַל־תִּירָא plus first-person verbless self-description"
+},
+"setting": "after the war of the kings; vision",
+"links": [
+{
+"ref": "Gen.14.20",
+"type": "callback",
+"note": "מָגֵן / מִגֵּן (root מגן)",
+"to": [
+"Gen.14.17a"
+]
+},
+{
+"ref": "Gen.26.24",
+"type": "formula",
+"note": "אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי",
+"to": [
+"Gen.26.23a"
+]
+}
+],
+"flag": {
+"reason": "שְׂכָרְךָ הַרְבֵּה מְאֹד may be read 'your reward will be very great' or 'I am … your very great reward'."
+},
+"keyTerms": [
+{
+"lemma": "מַחֲזֶה",
+"gloss": "vision"
+},
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+},
+{
+"lemma": "שָׂכָר",
+"gloss": "reward"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Gen.15.2a",
+"ref": "Gen.15.2",
+"end": "Gen.15.3",
+"heb": "מַה־תִּתֶּן־לִי וְאָנֹכִי הוֹלֵךְ עֲרִירִי וּבֶן־מֶשֶׁק בֵּיתִי הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר … וְהִנֵּה בֶן־בֵּיתִי יוֹרֵשׁ אֹתִי",
+"gloss": "What will you give me, while I go childless, and the son of the meshek of my house, he is Damascus Eliezer … and look, a son of my house is inheriting me",
+"claim": "Abram tells Adonai YHWH that he remains childless, that YHWH has given him no seed, and that a member of his household, Eliezer of Damascus, will be his heir.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "Adonai YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech (complaint)",
+"criterion": "wayyomer with rhetorical question and circumstantial clauses"
+},
+"setting": "vision",
+"metaCandidate": "Adoption of a household servant as heir (Nuzi adoption tablets; Old Babylonian adoption contracts)",
+"flag": {
+"reason": "בֶּן־מֶשֶׁק occurs only here and the phrase הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר is syntactically obscure."
+},
+"meta": [
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi adoption contracts (as cited by Speiser and Gordon) show childless persons adopting a non-kin heir who yields precedence if a natural son is later born, corroborating the practice of adopting an outsider as heir. Van Seters and Thompson showed the practice is not peculiar to Nuzi or to the mid-second millennium, so it does not date the narrative, and whether Eliezer was an adopted heir is inferred.",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֲרִירִי",
+"gloss": "childless"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "inherit"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+}
+]
+},
+{
+"id": "Gen.15.4a",
+"ref": "Gen.15.4",
+"end": "Gen.15.5",
+"heb": "לֹא יִירָשְׁךָ זֶה כִּי־אִם אֲשֶׁר יֵצֵא מִמֵּעֶיךָ … הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ",
+"gloss": "This one shall not inherit you, but one who will come out from your inner parts … Look, please, heavenward and count the stars … So shall your seed be",
+"claim": "YHWH tells Abram that Eliezer will not be his heir but one from his own body, brings him outside and tells him that his seed will be as the stars he cannot count.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine promise",
+"criterion": "וְהִנֵּה דְבַר־יְהוָה formula, imperatives and comparative כֹּה"
+},
+"setting": "outside; night sky",
+"links": [
+{
+"ref": "Gen.22.17",
+"type": "repetition",
+"note": "כְּכוֹכְבֵי הַשָּׁמַיִם",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.26.4",
+"type": "repetition",
+"note": "כְּכוֹכְבֵי הַשָּׁמַיִם",
+"to": [
+"Gen.26.2a"
+]
+},
+{
+"ref": "Deut.10.22",
+"type": "fulfillment",
+"note": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב",
+"to": [
+"Deut.10.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרַשׁ",
+"gloss": "inherit"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "כּוֹכָב",
+"gloss": "star"
+},
+{
+"lemma": "סָפַר",
+"gloss": "count"
+}
+]
+},
+{
+"id": "Gen.15.6a",
+"ref": "Gen.15.6",
+"end": "Gen.15.6",
+"heb": "וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
+"gloss": "And he trusted in YHWH, and he reckoned it to him as righteousness",
+"claim": "The narrator states that Abram believed/trusted YHWH and that it was reckoned to him as righteousness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrator's evaluative statement",
+"criterion": "weqatal (not wayyiqtol) followed by wayyiqtol; no direct speech"
+},
+"setting": "vision",
+"links": [
+{
+"ref": "Ps.106.31",
+"type": "repetition",
+"note": "וַתֵּחָשֶׁב לוֹ לִצְדָקָה",
+"to": [
+"Ps.106.28a"
+]
+}
+],
+"flag": {
+"reason": "The subject of וַיַּחְשְׁבֶהָ is not named: YHWH reckoning it to Abram is the nearest reading, but Abram reckoning it to YHWH is grammatically possible; the weqatal וְהֶאֱמִן is unusual in narrative."
+},
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+},
+{
+"lemma": "חָשַׁב",
+"gloss": "reckon"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Gen.15.7a",
+"ref": "Gen.15.7",
+"end": "Gen.15.8",
+"heb": "אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים לָתֶת לְךָ אֶת־הָאָרֶץ הַזֹּאת לְרִשְׁתָּהּ",
+"gloss": "I am YHWH who brought you out from Ur of the Chaldeans to give you this land to possess it",
+"claim": "YHWH identifies himself as YHWH who brought Abram out of Ur of the Chaldeans in order to give him this land to possess; Abram asks how he will know that he will possess it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine self-identification",
+"criterion": "first-person verbless אֲנִי יְהוָה + relative clause with qatal; purpose infinitive"
+},
+"setting": "vision",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָתֶת לְךָ אֶת־הָאָרֶץ הַזֹּאת לְרִשְׁתָּהּ",
+"gloss": "to give you this land to possess it",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "אָנֹכִי יְהוָה … אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Gen.11.31",
+"type": "back_reference",
+"note": "מֵאוּר כַּשְׂדִּים",
+"to": [
+"Gen.11.31a"
+]
+},
+{
+"ref": "Neh.9.7",
+"type": "back_reference",
+"note": "וְהוֹצֵאתוֹ מֵאוּר כַּשְׂדִּים",
+"to": [
+"Neh.9.7a"
+]
+}
+],
+"metaCandidate": "Ur (Tell el-Muqayyar); the ethnonym Chaldeans (Kaldu) in first-millennium Assyrian records",
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "complicates",
+"note": "Assyrian inscriptions first attest the Kaldu (Chaldeans) in the 9th century BCE, so the phrase 'Ur of the Chaldeans' is widely regarded as anachronistic for a second-millennium setting. The witness corroborates only the existence of Chaldeans in southern Babylonia in the first millennium.",
+"basis": "inference",
+"uncertain": true,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+},
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+}
+]
+},
+{
+"id": "Gen.15.9a",
+"ref": "Gen.15.9",
+"end": "Gen.15.11",
+"heb": "קְחָה לִי עֶגְלָה מְשֻׁלֶּשֶׁת … וַיְבַתֵּר אֹתָם בַּתָּוֶךְ וַיִּתֵּן אִישׁ־בִּתְרוֹ לִקְרַאת רֵעֵהוּ",
+"gloss": "Take for me a three-year-old heifer … and he cut them in the middle and set each half facing its fellow",
+"claim": "YHWH tells Abram to take a three-year-old heifer, she-goat and ram, a turtledove and a young bird; Abram cuts the animals in two and lays the halves opposite each other, not cutting the birds, and drives away birds of prey that come down on the carcasses.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "ritual prescription and performance",
+"criterion": "imperative list of animals followed by wayyiqtol execution"
+},
+"setting": "vision; place unnamed",
+"links": [
+{
+"ref": "Jer.34.18",
+"type": "callback",
+"note": "rare noun בֶּתֶר and the cut calf: הָעֵגֶל אֲשֶׁר כָּרְתוּ לִשְׁנַיִם וַיַּעַבְרוּ בֵּין בְּתָרָיו",
+"to": [
+"Jer.34.17a"
+]
+}
+],
+"metaCandidate": "Covenant rite of cutting animals (Mari 'killing a donkey' ḥayaram qaṭālum; Sefire and Ashur-nirari V treaty curses)",
+"meta": [
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 39-40 ('as this calf is cut in two, so may Mati'el be cut in two') corroborates a treaty rite of cutting an animal as a self-curse, comparable to Jeremiah 34:18. Whether Genesis 15 is a self-imprecation rite of the same kind is an interpretation.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+},
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters (e.g. ARM 2.37) describe concluding an alliance by 'killing a donkey foal' (hayaram qatalum), corroborating animal slaughter as part of treaty-making in the Old Babylonian period. Cutting the animals in halves and the specific species of Genesis 15 are not attested there.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶגְלָה",
+"gloss": "heifer"
+},
+{
+"lemma": "בָּתַר",
+"gloss": "cut in two"
+},
+{
+"lemma": "תֹּר",
+"gloss": "turtledove"
+}
+]
+},
+{
+"id": "Gen.15.12a",
+"ref": "Gen.15.12",
+"end": "Gen.15.16",
+"heb": "יָדֹעַ תֵּדַע כִּי־גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם … אַרְבַּע מֵאוֹת שָׁנָה … כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה",
+"gloss": "Knowing you shall know that your seed will be a sojourner in a land not theirs … four hundred years … for the iniquity of the Amorite is not complete until now",
+"claim": "At sunset a deep sleep and great dark dread fall on Abram; YHWH tells him that his seed will sojourn in a land not theirs and be enslaved and afflicted 400 years, that YHWH will judge the nation they serve and they will come out with great property, that Abram will go to his fathers in peace and be buried in good old age, and that the fourth generation will return here because the Amorite's iniquity is not yet complete.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracle / prediction",
+"criterion": "infinitive absolute יָדֹעַ תֵּדַע + future yiqtol predictions; first-person participle דָּן אָנֹכִי; motive כִּי"
+},
+"setting": "vision at sunset",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה",
+"gloss": "for the iniquity of the Amorite is not complete until now",
+"class": "causal",
+"who": "YHWH (reason for the timing of the return)"
+}
+],
+"links": [
+{
+"ref": "Exod.12.40",
+"type": "callback",
+"note": "sojourn of Israel; אַרְבַּע מֵאוֹת שָׁנָה (Exod has 430)",
+"to": [
+"Exod.12.40a"
+]
+},
+{
+"ref": "Gen.25.8",
+"type": "repetition",
+"note": "בְּשֵׂיבָה טוֹבָה",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "Gen.2.21",
+"type": "repetition",
+"note": "תַּרְדֵּמָה … נָפַל / וַיַּפֵּל",
+"to": [
+"Gen.2.21a"
+]
+}
+],
+"metaCandidate": "Semitic residence and labour in Egypt; Hyksos period and expulsion (Avaris / Tell el-Dab'a)",
+"meta": [
+{
+"key": "tell_el_daba_avaris",
+"relation": "corroborates",
+"note": "Tell el-Dab'a shows a large Levantine population settled in the eastern Delta for several centuries (c. 1800-1550 BCE), corroborating long residence of Asiatics in Egypt. It does not attest enslavement: the Hyksos phase shows Asiatics as rulers, and any link to the Israelite sojourn is inferential and disputed.",
+"basis": "inference",
+"uncertain": true,
+"name": "Tell el-Dab'a (Avaris), Hyksos capital",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.15.12a -> Gen.2.21: נָפַל"
+]
+},
+{
+"id": "Gen.15.17a",
+"ref": "Gen.15.17",
+"end": "Gen.15.21",
+"heb": "בַּיּוֹם הַהוּא כָּרַת יְהוָה אֶת־אַבְרָם בְּרִית לֵאמֹר לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת מִנְּהַר מִצְרַיִם עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת",
+"gloss": "On that day YHWH cut with Abram a covenant, saying: To your seed I have given this land, from the river of Egypt to the great river, the river Euphrates",
+"claim": "The narrator states that after dark a smoking oven and a flaming torch passed between the pieces, and that on that day YHWH made a covenant with Abram, declaring that he has given his seed the land from the river of Egypt to the Euphrates, the land of the Kenite, Kenizzite, Kadmonite, Hittite, Perizzite, Rephaim, Amorite, Canaanite, Girgashite and Jebusite.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "covenant formula with boundary list",
+"criterion": "כָּרַת … בְּרִית לֵאמֹר + qatal grant formula and list of peoples"
+},
+"setting": "vision; after sunset",
+"links": [
+{
+"ref": "Gen.12.7",
+"type": "repetition",
+"note": "לְזַרְעֲךָ … אֶת־הָאָרֶץ הַזֹּאת",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Deut.1.7",
+"type": "repetition",
+"note": "עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת",
+"to": [
+"Deut.1.6a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "list of peoples of the land",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"metaCandidate": "Boundaries 'river of Egypt' (Wadi el-Arish or eastern Nile branch) and Euphrates; peoples named (Hittites, Amorites, Jebusites) in Near Eastern records",
+"flag": {
+"reason": "The qatal נָתַתִּי may be performative ('I hereby give') or past; rendered 'I have given'."
+},
+"keyTerms": [
+{
+"lemma": "כָּרַת",
+"gloss": "cut (covenant)"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "לַפִּיד",
+"gloss": "torch"
+},
+{
+"lemma": "נָהָר",
+"gloss": "river"
+}
+]
+},
+{
+"id": "Gen.16.1a",
+"ref": "Gen.16.1",
+"end": "Gen.16.3",
+"heb": "הִנֵּה־נָא עֲצָרַנִי יְהוָה מִלֶּדֶת בֹּא־נָא אֶל־שִׁפְחָתִי אוּלַי אִבָּנֶה מִמֶּנָּה",
+"gloss": "Look, please, YHWH has restrained me from bearing; go in, please, to my maidservant; perhaps I will be built from her",
+"claim": "The narrator states that Sarai had borne Abram no child and had an Egyptian maidservant Hagar; Sarai says YHWH has kept her from bearing and proposes that Abram go in to Hagar so she may obtain children through her; Abram heeds her, and after ten years in Canaan Sarai gives Hagar to Abram as wife.",
+"speaker": {
+"type": "human",
+"name": "Sarai",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol narrative chain with embedded speech"
+},
+"setting": "Canaan, ten years after arrival",
+"links": [
+{
+"ref": "Gen.30.3",
+"type": "repetition",
+"note": "בֹּא אֵלֶיהָ … וְאִבָּנֶה גַם־אָנֹכִי מִמֶּנָּה",
+"to": [
+"Gen.30.3a"
+]
+}
+],
+"metaCandidate": "Provision of a slave-wife by a barren wife (Laws of Hammurabi 144-147; Old Assyrian and Nuzi marriage contracts)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §144-146 provide that a naditu wife who has not borne children may give her husband a slave woman to bear children, corroborating the practice of a wife providing a slave woman as surrogate. LH applies it to a specific class of wife (the naditu), whose status differs from Sarai's.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "The Nuzi marriage contract HSS 5 67 stipulates that if the wife Kelim-ninu bears no children she shall provide a slave woman for her husband, corroborating the practice; Old Assyrian marriage contracts contain similar clauses. The practice is not unique to one period.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁפְחָה",
+"gloss": "maidservant"
+},
+{
+"lemma": "עָצַר",
+"gloss": "restrain"
+},
+{
+"lemma": "בָּנָה",
+"gloss": "build, obtain children"
+}
+]
+},
+{
+"id": "Gen.16.4a",
+"ref": "Gen.16.4",
+"end": "Gen.16.6",
+"heb": "וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ … חֲמָסִי עָלֶיךָ … יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶיׄךָ",
+"gloss": "and her mistress was slight in her eyes … My wrong be upon you … May YHWH judge between me and you",
+"claim": "The narrator states that Hagar conceived and her mistress became slight in her eyes; Sarai tells Abram the wrong done to her is on him and invokes YHWH to judge between them; Abram leaves Hagar in Sarai's hand; Sarai afflicts her and Hagar flees.",
+"speaker": {
+"type": "human",
+"name": "Sarai",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol narrative chain with direct speech exchange"
+},
+"setting": "Abram's household in Canaan",
+"metaCandidate": "Slave-wife who claims equality with her mistress (Laws of Hammurabi 146; Ur-Nammu 25)",
+"flag": {
+"reason": "The final letter of וּבֵינֶיׄךָ carries an extraordinary dot (puncta extraordinaria) in the Masoretic text."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §146 addresses a slave woman who, having borne children, claims equality with her mistress, allowing the mistress to mark her and reckon her among slaves but not sell her, corroborating the legal scenario of rivalry and the mistress's disciplinary authority. LH does not address flight.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_ur_nammu",
+"relation": "corroborates",
+"note": "LU §25 (Roth's numbering) prescribes that a slave woman who curses one acting with her mistress's authority have her mouth scoured with salt, corroborating legal recognition of a slave woman's insolence toward her mistress. The penalty and setting differ from Genesis 16.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Ur-Namma (Ur-Nammu)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קָלַל",
+"gloss": "be slight"
+},
+{
+"lemma": "חָמָס",
+"gloss": "wrong"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "גְּבֶרֶת",
+"gloss": "mistress"
+}
+]
+},
+{
+"id": "Gen.16.7a",
+"ref": "Gen.16.7",
+"end": "Gen.16.9",
+"heb": "וַיִּמְצָאָהּ מַלְאַךְ יְהוָה עַל־עֵין הַמַּיִם … שׁוּבִי אֶל־גְּבִרְתֵּךְ וְהִתְעַנִּי תַּחַת יָדֶיהָ",
+"gloss": "And the messenger of YHWH found her by the spring of water … Return to your mistress and submit yourself under her hands",
+"claim": "The narrator states that the messenger of YHWH found Hagar at a spring in the wilderness on the way to Shur, asked where she came from and was going; she says she is fleeing her mistress; the messenger tells her to return and submit to her.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Hagar",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol + question-answer exchange and imperatives"
+},
+"setting": "spring in the wilderness on the way to Shur",
+"metaCandidate": "Route of Shur toward Egypt (Egyptian eastern frontier fortifications)",
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "עַיִן",
+"gloss": "spring"
+},
+{
+"lemma": "עָנָה",
+"gloss": "submit, afflict"
+},
+{
+"lemma": "גְּבֶרֶת",
+"gloss": "mistress"
+}
+]
+},
+{
+"id": "Gen.16.10a",
+"ref": "Gen.16.10",
+"end": "Gen.16.12",
+"heb": "הַרְבָּה אַרְבֶּה אֶת־זַרְעֵךְ … וְקָרָאת שְׁמוֹ יִשְׁמָעֵאל כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ וְהוּא יִהְיֶה פֶּרֶא אָדָם",
+"gloss": "Multiplying I will multiply your seed … and you shall call his name Ishmael, for YHWH has heard your affliction; and he will be a wild-donkey of a man",
+"claim": "The messenger of YHWH tells Hagar that he will greatly multiply her seed beyond counting, that she is pregnant and will bear a son to be named Ishmael because YHWH has heard her affliction, and that he will be a wild-donkey of a man, his hand against all and all against him, dwelling over against all his brothers.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Hagar",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "birth announcement and oracle",
+"criterion": "announcement formula הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן וְקָרָאת שְׁמוֹ + motive כִּי; first-person אַרְבֶּה"
+},
+"setting": "spring on the way to Shur",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ",
+"gloss": "for YHWH has heard your affliction",
+"class": "causal",
+"who": "YHWH (reason for the name)"
+}
+],
+"links": [
+{
+"ref": "Judg.13.5",
+"type": "formula",
+"note": "הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן",
+"to": [
+"Judg.13.3a"
+]
+},
+{
+"ref": "Isa.7.14",
+"type": "formula",
+"note": "הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת שְׁמוֹ",
+"to": [
+"Isa.7.14a"
+]
+},
+{
+"ref": "Gen.25.18",
+"type": "repetition",
+"note": "עַל־פְּנֵי כָל־אֶחָיו",
+"to": [
+"Gen.25.17a"
+]
+},
+{
+"ref": "Gen.17.20",
+"type": "callback",
+"note": "וּלְיִשְׁמָעֵאל שְׁמַעְתִּיךָ … וְהִרְבֵּיתִי",
+"to": [
+"Gen.17.19a"
+]
+}
+],
+"flag": {
+"reason": "The messenger speaks in the divine first person (אַרְבֶּה) yet refers to YHWH in the third person; the identity of the speaker is ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+},
+{
+"lemma": "פֶּרֶא",
+"gloss": "wild ass"
+}
+]
+},
+{
+"id": "Gen.16.13a",
+"ref": "Gen.16.13",
+"end": "Gen.16.14",
+"heb": "וַתִּקְרָא שֵׁם־יְהוָה הַדֹּבֵר אֵלֶיהָ אַתָּה אֵל רֳאִי … עַל־כֵּן קָרָא לַבְּאֵר בְּאֵר לַחַי רֹאִי",
+"gloss": "And she called the name of YHWH who spoke to her: You are El Roi … therefore one called the well Beer-lahai-roi",
+"claim": "The narrator states that Hagar named YHWH who spoke to her 'You are El Roi (God of seeing)', explaining that she had seen after the one who sees her, and that therefore the well, between Kadesh and Bered, is called Beer-lahai-roi.",
+"speaker": {
+"type": "human",
+"name": "Hagar",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "naming etiology",
+"criterion": "naming formula וַתִּקְרָא שֵׁם + עַל־כֵּן etiology"
+},
+"setting": "well between Kadesh and Bered",
+"links": [
+{
+"ref": "Gen.24.62",
+"type": "repetition",
+"note": "בְּאֵר לַחַי רֹאִי",
+"to": [
+"Gen.24.62a"
+]
+},
+{
+"ref": "Gen.25.11",
+"type": "repetition",
+"note": "בְּאֵר לַחַי רֹאִי",
+"to": [
+"Gen.25.7a"
+]
+}
+],
+"flag": {
+"reason": "הֲגַם הֲלֹם רָאִיתִי אַחֲרֵי רֹאִי is syntactically obscure; the vocalization of רֳאִי / רֹאִי admits 'seeing' or 'who sees me'."
+},
+"keyTerms": [
+{
+"lemma": "רֳאִי",
+"gloss": "seeing"
+},
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+}
+]
+},
+{
+"id": "Gen.16.15a",
+"ref": "Gen.16.15",
+"end": "Gen.16.16",
+"heb": "וַתֵּלֶד הָגָר לְאַבְרָם בֵּן וַיִּקְרָא אַבְרָם שֶׁם־בְּנוֹ … יִשְׁמָעֵאל",
+"gloss": "And Hagar bore to Abram a son, and Abram called the name of his son … Ishmael",
+"claim": "The narrator states that Hagar bore Abram a son, whom Abram named Ishmael, and that Abram was eighty-six years old at the time.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with chronological notice",
+"criterion": "wayyiqtol narrative chain with age formula בֶּן־… שָׁנָה"
+},
+"setting": "Canaan",
+"links": [
+{
+"ref": "Gen.16.11",
+"type": "fulfillment",
+"note": "וְקָרָאת שְׁמוֹ יִשְׁמָעֵאל carried out (by Abram)",
+"to": [
+"Gen.16.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָלַד",
+"gloss": "bear"
+},
+{
+"lemma": "יִשְׁמָעֵאל",
+"gloss": "Ishmael"
+}
+]
+},
+{
+"id": "Gen.17.1a",
+"ref": "Gen.17.1",
+"end": "Gen.17.2",
+"heb": "אֲנִי־אֵל שַׁדַּי הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים וְאֶתְּנָה בְרִיתִי בֵּינִי וּבֵינֶךָ",
+"gloss": "I am El Shaddai; walk before me and be whole; and I will give my covenant between me and you",
+"claim": "The narrator states that when Abram was ninety-nine YHWH appeared to him; YHWH identifies himself as El Shaddai, commands Abram to walk before him and be blameless, and promises to set his covenant between them and multiply him exceedingly.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine self-identification and command",
+"criterion": "first-person verbless אֲנִי־אֵל שַׁדַּי + imperatives + cohortative"
+},
+"setting": "Canaan; Abram aged 99",
+"links": [
+{
+"ref": "Gen.35.11",
+"type": "formula",
+"note": "אֲנִי אֵל שַׁדַּי",
+"to": [
+"Gen.35.11a"
+]
+},
+{
+"ref": "Exod.6.3",
+"type": "back_reference",
+"note": "וָאֵרָא אֶל־אַבְרָהָם … בְּאֵל שַׁדָּי",
+"to": [
+"Exod.6.2a"
+]
+},
+{
+"ref": "Gen.24.40",
+"type": "callback",
+"note": "הִתְהַלַּכְתִּי לְפָנָיו",
+"to": [
+"Gen.24.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵל שַׁדַּי",
+"gloss": "El Shaddai"
+},
+{
+"lemma": "תָּמִים",
+"gloss": "blameless"
+},
+{
+"lemma": "הָלַךְ",
+"gloss": "walk"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Gen.17.3a",
+"ref": "Gen.17.3",
+"end": "Gen.17.8",
+"heb": "וְלֹא־יִקָּרֵא עוֹד אֶת־שִׁמְךָ אַבְרָם וְהָיָה שִׁמְךָ אַבְרָהָם כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ … לִהְיוֹת לְךָ לֵאלֹהִים וּלְזַרְעֲךָ אַחֲרֶיךָ",
+"gloss": "And your name shall no longer be called Abram, and your name shall be Abraham, for father of a multitude of nations I have made you … to be to you God and to your seed after you",
+"claim": "Elohim tells Abram that his covenant is with him, that he will be father of a multitude of nations, renames him Abraham because he has made him father of many nations, promises fruitfulness, nations and kings from him, an everlasting covenant to be God to him and his seed, and the whole land of Canaan as an everlasting possession, and that he will be their God.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "covenant promise",
+"criterion": "first-person weqatal promises, renaming formula with motive כִּי, covenant formula לִהְיוֹת לְךָ לֵאלֹהִים"
+},
+"setting": "Canaan",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ",
+"gloss": "for father of a multitude of nations I have made you",
+"class": "causal",
+"who": "Elohim (reason for the new name)"
+}
+],
+"links": [
+{
+"ref": "Exod.6.4",
+"type": "back_reference",
+"note": "הֲקִמֹתִי אֶת־בְּרִיתִי … אֶת־אֶרֶץ כְּנָעַן אֵת אֶרֶץ מְגֻרֵיהֶם",
+"to": [
+"Exod.6.4a"
+]
+},
+{
+"ref": "Lev.26.12",
+"type": "formula",
+"note": "וְהָיִיתִי לָכֶם לֵאלֹהִים",
+"to": [
+"Lev.26.9a"
+]
+},
+{
+"ref": "Neh.9.7",
+"type": "back_reference",
+"note": "וְשַׂמְתָּ שְּׁמוֹ אַבְרָהָם",
+"to": [
+"Neh.9.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "הָמוֹן",
+"gloss": "multitude"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+}
+]

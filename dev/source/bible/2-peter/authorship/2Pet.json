@@ -1,0 +1,711 @@
+{
+ "book": "2Pet",
+ "name": "2 Peter",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "2 Peter 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+1%3A1&version=NASB",
+   "states": "'Simon Peter, a bond-servant and apostle of Jesus Christ, To those who have received a faith of the same kind as ours'.",
+   "bearing": "Claims authorship by Simon Peter; addressees named generally, with no place."
+  },
+  {
+   "ref": "2 Peter 1:13-15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+1%3A13-15&version=NASB",
+   "states": "'I know that the laying aside of my earthly dwelling is imminent, as also our Lord Jesus Christ has made clear to me' ... 'after my departure you will be able to call these things to mind'.",
+   "bearing": "Presents itself as written shortly before Peter's death; the form of a farewell testament."
+  },
+  {
+   "ref": "2 Peter 1:16-18",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+1%3A16-18&version=NASB",
+   "states": "'We were eyewitnesses of His majesty' ... the voice 'This is My beloved Son' heard 'when we were with Him on the holy mountain'.",
+   "bearing": "Claims eyewitness presence at the transfiguration (cf. Matt 17:1-5)."
+  },
+  {
+   "ref": "2 Peter 3:1",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A1&version=NASB",
+   "states": "'This is now, beloved, the second letter I am writing to you'.",
+   "bearing": "Self-reference to a prior letter."
+  },
+  {
+   "ref": "2 Peter 3:3-4",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A3-4&version=NASB",
+   "states": "Mockers will say, 'Where is the promise of His coming? For ever since the fathers fell asleep, all continues just as it was'.",
+   "bearing": "The death of 'the fathers' is presupposed by the mockers' question; whether 'fathers' means Israel's patriarchs or the first Christian generation is debated, and bears on date."
+  },
+  {
+   "ref": "2 Peter 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'Our beloved brother Paul ... wrote to you, as also in all his letters ... which the untaught and unstable distort, as they do also the rest of the Scriptures.'",
+   "bearing": "Refers to a body of Paul's letters ('all his letters') and places them alongside 'the rest of the Scriptures'; bearing on date and on the corpus."
+  },
+  {
+   "ref": "2 Peter 2:1-3:3",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+2%3A1-3%3A3&version=NASB",
+   "states": "Extended material on false teachers closely parallel in content and order to Jude 4-18.",
+   "bearing": "Literary relationship with Jude; direction of dependence debated."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Matthew 17:1-5",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+17%3A1-5&version=NASB",
+   "states": "Jesus takes Peter, James and John up a high mountain; the voice: 'This is My beloved Son'.",
+   "bearing": "Corresponds to 2 Pet 1:16-18."
+  },
+  {
+   "ref": "John 21:18-19",
+   "link": "https://www.biblegateway.com/passage/?search=John+21%3A18-19&version=NASB",
+   "states": "Jesus signifies by what death Peter would glorify God.",
+   "bearing": "Cf. 2 Pet 1:14 ('as our Lord Jesus Christ has made clear to me')."
+  },
+  {
+   "ref": "Jude 4-18",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+4-18&version=NASB",
+   "states": "Parallels to 2 Pet 2:1-3:3.",
+   "bearing": "Close literary relationship."
+  },
+  {
+   "ref": "1 Peter 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A1&version=NASB",
+   "states": "An earlier letter of Peter.",
+   "bearing": "Commonly taken as the 'first letter' presupposed by 2 Pet 3:1 (inference)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Origen, quoted in Eusebius EH 6.25",
+   "tier": 4,
+   "date": "first half of 3rd century",
+   "states": "Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'.",
+   "direct_or_inference": "Direct",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "The second epistle of Peter is not received as canonical (endiathēkos), yet, appearing useful to many, it has been used with the other Scriptures.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.25",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "2 Peter among the disputed writings (antilegomena) recognized by many.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment",
+   "tier": 4,
+   "date": "commonly dated c. AD 170; debated",
+   "states": "2 Peter is not mentioned in the surviving text.",
+   "direct_or_inference": "Direct (silence)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 72 (Bodmer VIII)",
+   "tier": 2,
+   "date": "3rd-4th century (palaeographic)",
+   "states": "Contains 2 Peter 1:1-3:18 complete, the earliest known complete copy.",
+   "direct_or_inference": "Direct (manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 1",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Peter wrote two catholic epistles, the second of which is considered by many not to be his because of its difference in style from the first. Jerome places Peter's crucifixion at Rome in the fourteenth year of Nero.",
+   "direct_or_inference": "Direct (report of opinions)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Pseudepigraphal 'testament of Peter', written after Peter's death; dependent on Jude",
+   "holders": "R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983); majority critical view (survey in the linked article)",
+   "basis": "Testament genre (1:12-15) as a transparent convention; dependence on Jude; reference to a collection of Paul's letters as Scripture (3:15-16); the 'fathers' having died (3:4); weak early attestation (EH 3.3; Origen).",
+   "tier": 6,
+   "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+   "verified": "fetched; Themelios review (by David Wenham) of Bauckham, Word Biblical Commentary: Jude, 2 Peter, replacing the unopenable Logos product page"
+  },
+  {
+   "position": "Written by Peter (perhaps with a different secretary from 1 Peter) before his death",
+   "holders": "Conservative scholarship, e.g. T. R. Schreiner (secretary explanation, first proposed by Jerome) and S. J. Kistemaker (one author of both letters, 'very much in the minority'); dates for this view: c. 60 (Bigg), 63 (Giese, Wohlenberg), mid-60s (Green, Moo, Mounce) (survey in the linked article, opened)",
+   "basis": "Self-claim (1:1, 1:16-18, 3:1); differences of style from 1 Peter explained by an amanuensis; 'fathers' read as the patriarchs.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "The text claims Simon Peter as author and eyewitness (1:1, 1:16-18); Origen (EH 6.25) calls it doubtful; Eusebius (EH 3.3, 3.25) lists it as disputed; Jerome reports that most denied it on grounds of style. Recorded without harmonization.",
+  "Direction of literary dependence between 2 Peter and Jude is disputed in modern critical scholarship.",
+  "2 Pet 3:15-16 refers to 'all his letters' of Paul; whether such a collection can have existed in Peter's lifetime is disputed."
+ ],
+ "author": {
+  "summary": "'Simon Peter, a bond-servant and apostle' (1:1). Doubted in antiquity (Origen; EH 3.3, 3.25; Jerome on style). Majority critical view: pseudepigraphal testament.",
+  "detail": "The letter claims Simon Peter as author, an eyewitness of the transfiguration (1:16-18), writing near his death (1:13-15) a second letter (3:1). Origen treats it as doubtful (EH 6.25); Eusebius says it was not received as canonical though widely used, and lists it among the disputed writings (EH 3.3; 3.25); Jerome reports most denied it to Peter on grounds of style. R. J. Bauckham and the majority of critical scholarship regard it as a testament in Peter's name written after his death; conservative scholarship maintains Petrine authorship. Finding: named author Simon Peter; actual authorship contested, with the ancient doubt recorded by early Christian writers and in early versions and Jewish tradition."
+ },
+ "composition_date": {
+  "summary": "Not established. Petrine position: before Peter's death (tradition: under Nero). Pseudepigraphal position: after it, late first century or later (Bauckham c. 80-90).",
+  "detail": "Internal markers are relative: shortly before the author's death (1:14), after a first letter (3:1), when a body of Paul's letters is known (3:15-16), and when 'the fathers' have fallen asleep (3:4). Bauckham dates it c. AD 80-90 (per the commonly reported summary of his commentary; to be verified in Pass 2); other critical scholars date it into the second century. P72 gives a manuscript terminus (3rd-4th century). No ancient source examined (scripture, material evidence, first-century writers, early Christian writers, early versions and Jewish tradition) states a year."
+ },
+ "original_audience": {
+  "summary": "'Those who have received a faith of the same kind as ours' (1:1), the same readers as a former letter (3:1) and addressees of Paul (3:15). Location not stated.",
+  "detail": "The address is general (1:1). If 3:1 refers to 1 Peter, the readers are those of 1 Pet 1:1 (Asia Minor); this is an inference. The readers have also received a letter or letters of Paul (3:15). They face false teachers (2:1) and scoffers denying the Lord's coming (3:3-4).",
+  "basis": "direct: 2 Pet 1:1, 3:1, 3:15; inference: identity with 1 Peter's addressees"
+ },
+ "purpose_then": {
+  "summary": "'To stir you up by way of reminder' (1:13; 3:1) so that after the author's departure the readers remember the apostolic and prophetic word and resist false teachers.",
+  "detail": "The letter states its purpose repeatedly: to remind (1:12-15), to stir up sincere minds 'that you should remember the words spoken beforehand by the holy prophets and the commandment of the Lord and Savior spoken by your apostles' (3:1-2), and to guard the readers so they are not 'carried away by the error of unprincipled men' (3:17), against those denying the promise of the Lord's coming (3:3-10)."
+ },
+ "function_in_corpus": {
+  "summary": "It presents itself as completing 1 Peter (3:1), ties the 'prophetic word' to the apostolic witness (1:19-21), and is the only canonical text that sets Paul's letters beside 'the rest of the Scriptures' (3:16).",
+  "detail": "No other canonical book cites 2 Peter. Its own statements position it: a second letter after a first (3:1); a reminder of 'the words spoken beforehand by the holy prophets' and 'the commandment ... spoken by your apostles' (3:2); a claim that 'no prophecy of Scripture is a matter of one's own interpretation' (1:20-21); and the placing of Paul's letters with 'the rest of the Scriptures' (3:16). Its position among the books is attested as disputed (EH 3.25)."
+ },
+ "certainty": [
+  {
+   "claim": "The letter claims Simon Peter as author",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Simon Peter is the actual author",
+   "tiers": "scripture; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship",
+   "direct_or_inference": "Self-claim vs ancient doubt and critical inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Doubted in the third and fourth centuries",
+   "tiers": "early Christian writers to c. AD 300; early versions and Jewish tradition",
+   "direct_or_inference": "Direct (Origen; Eusebius; Jerome)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Literary relation to Jude",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (parallels); direction by inference",
+   "confidence": "High (relation); Contested (direction)"
+  },
+  {
+   "claim": "Date",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Earliest external use of 2 Peter (proposed allusions in the Apocalypse of Peter and others) not verified in this pass.",
+  "Bauckham's exact date range to be confirmed from the commentary itself (only a catalogue page and a review were located).",
+  "Meaning of 'the fathers' (3:4).",
+  "Direction of dependence between 2 Peter and Jude.",
+  "Name holders of the second-century dating of 2 Peter from works opened, or remove timeline.written.positions[2]."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": 68,
+   "basis": "The letter recalls the transfiguration (1:16-18) and names as its own setting Peter's last days (1:14). Envelope of the two; the setting's lower bound is not stated.",
+   "positions": [
+    {
+     "label": "transfiguration recalled (2 Pet 1:16-18), during Jesus' ministry; years as reckoned in modern scholarship for the ministry (c. AD 26-33; see the Matthew and Mark records); years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 26,
+     "to": 33,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "writing occasion named by the letter: Peter's death imminent (1:14); upper bound Peter's death, Jerome, De vir. ill. 1 (AD 67/68); lower bound not stated",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; early versions and Jewish tradition (Jerome)"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 250,
+   "basis": "Not established. Lower bound open. Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: AD 67/68); Bauckham c. 80-90 (reported, to be verified); later critical positions extend into the second century and are bounded above here by Origen's attestation (first half of the third century).",
+   "positions": [
+    {
+     "label": "Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68)",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship"
+    },
+    {
+     "label": "pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified)",
+     "from": 80,
+     "to": 90,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250",
+     "from": 100,
+     "to": 250,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": 250,
+   "basis": "Not established; received by the addressees after dispatch (analyst's reckoning). Same positions as composition.",
+   "positions": [
+    {
+     "label": "first audience on receipt, following the composition position: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship"
+    },
+    {
+     "label": "first audience on receipt, following the composition position: pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 80,
+     "to": 90,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "first audience on receipt, following the composition position: later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250 (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 100,
+     "to": 250,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "attested": {
+   "year": 250,
+   "witness": "Origen (EH 6.25, first half of the third century) names the second epistle as doubtful; P72 (third-fourth century) contains it"
+  }
+ },
+ "books_json": {
+  "author": "'Simon Peter' (1:1); doubted anciently (Origen; EH 3.3; Jerome); majority critical view: pseudepigraphal",
+  "certainty": "Self-claim High; Petrine authorship Contested; date Unknown",
+  "basis": "2 Pet 1:1, 1:14 (death near), 1:16-18 (transfiguration), 3:1 (second letter), 3:15-16 (Paul's letters set beside 'the rest of the Scriptures'); parallels Jude. Origen: 'doubtful' (EH 6.25); EH 3.3, 3.25: disputed; Jerome: denied by most on style. P72 (3rd-4th c.). Bauckham: testament genre.",
+  "audience": "'Those who have received a faith of the same kind as ours' (1:1); readers of a former letter (3:1) and of Paul (3:15); place not stated.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3 (c. AD 311-325). Source type: early Christian writers to c. AD 300. The second epistle of Peter is not received as canonical (endiathēkos), yet, appearing useful to many, it has been used with the other Scriptures. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 2 Peter among the disputed writings (antilegomena) recognized by many. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. 2 Peter is not mentioned in the surviving text. Evidence: Direct (silence).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VIII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains 2 Peter 1:1-3:18 complete, the earliest known complete copy. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 1 (AD 392-393). Source type: early versions and Jewish tradition. Peter wrote two catholic epistles, the second of which is considered by many not to be his because of its difference in style from the first. Jerome places Peter's crucifixion at Rome in the fourteenth year of Nero. Evidence: Direct (report of opinions).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Pseudepigraphal 'testament of Peter', written after Peter's death; dependent on Jude Held by: R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983); majority critical view (survey in the linked article). Basis: Testament genre (1:12-15) as a transparent convention; dependence on Jude; reference to a collection of Paul's letters as Scripture (3:15-16); the 'fathers' having died (3:4); weak early attestation …",
+    "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+    "verified": "fetched; Themelios review (by David Wenham) of Bauckham, Word Biblical Commentary: Jude, 2 Peter, replacing the unopenable Logos product page"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Written by Peter (perhaps with a different secretary from 1 Peter) before his death Held by: Conservative scholarship, e.g. T. R. Schreiner (secretary explanation, first proposed by Jerome) and S. J. Kistemaker (one author of both letters, …. Basis: Self-claim (1:1, 1:16-18, 3:1); differences of style from 1 Peter explained by an amanuensis; 'fathers' read as the patriarchs.",
+    "link": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "The letter claims Simon Peter as author: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Simon Peter is the actual author: confidence Contested; Self-claim vs ancient doubt and critical inference; supported by scripture; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Doubted in the third and fourth centuries: confidence High; Direct (Origen; Eusebius; Jerome); supported by early Christian writers to c. AD 300; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Literary relation to Jude: confidence High (relation); Contested (direction); Direct (parallels); direction by inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The letter recalls the transfiguration (1:16-18) and names as its own setting Peter's last days (1:14). Envelope of the two; the setting's lower bound is not stated. Positions: transfiguration recalled (2 Pet 1:16-18), during Jesus' ministry; years as reckoned in modern scholarship for the ministry (c. AD 26-33; see the Matthew and Mark records); years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 26–33; scripture; modern critical scholarship); writing occasion named by the letter: Peter's death imminent (1:14); upper bound Peter's death, Jerome, De vir. ill. 1 (AD 67/68); lower bound not stated (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open. Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: AD 67/68); Bauckham c. 80-90 (reported, to be verified); later critical positions extend into the second century and are bounded above here by Origen's attestation (first half of the third century). Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified) (AD 80–90; modern critical scholarship); later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250 (AD 100–250; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; received by the addressees after dispatch (analyst's reckoning). Same positions as composition. Positions: first audience on receipt, following the composition position: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (analyst's reckoning: receipt follows writing; no interval stated) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); first audience on receipt, following the composition position: pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified) (analyst's reckoning: receipt follows writing; no interval stated) (AD 80–90; modern critical scholarship); first audience on receipt, following the composition position: later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250 (analyst's reckoning: receipt follows writing; no interval stated) (AD 100–250; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 2 Pet 1:1, 3:1, 3:15; inference: identity with 1 Peter's addressees",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: by AD 68 (earlier limit not established). Written: by AD 250 (earlier limit not established). First received: by AD 250 (earlier limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Eusebius, Ecclesiastical History, Book VI (New Advent)",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book III (NPNF2 vol. 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, tr. B. M. Metzger (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Papyrus 72 (Wikipedia summary of the manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, De viris illustribus (New Advent)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "search"
+  },
+  {
+   "title": "R. J. Bauckham, Jude, 2 Peter (Word Biblical Commentary 50)",
+   "link": "https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter",
+   "verified": "search"
+  },
+  {
+   "title": "Review of Bauckham, Jude, 2 Peter (Themelios)",
+   "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+   "verified": "search"
+  },
+  {
+   "title": "Second Epistle of Peter (Wikipedia survey)",
+   "link": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification",
+   "field": "witnesses[5]",
+   "change": "verified search -> fetched; states aligned with the fetched text",
+   "reason": "De vir. ill. 1 opened 2026-12-11."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "timeline.written.positions[2]",
+   "change": "label marks the holders as not established; position kept and added to the read lane",
+   "reason": "Removing it would narrow the envelope without evidence; the missing holder is entered as an open item instead."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major); brief rule 3b",
+   "field": "timeline.written.positions[2].to",
+   "change": "None -> 250",
+   "reason": "Closed by the earliest direct attestation recorded (Origen names the letter as doubtful)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline.written.positions[0]",
+   "change": "Peter's death now sourced to Jerome, De vir. ill. 1",
+   "reason": "Unsourced bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major); brief rule 3c",
+   "field": "timeline.read.positions",
+   "change": "read lane rebuilt from the composition positions (was: [('Petrine position', None, 68), ('pseudepigraphal position', 80, None)])",
+   "reason": "\"read\" is when the first audience received the book; attestation dates are not reception dates and are removed from the read lane (rule 3c); read cannot begin before written (rule 3d)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "timeline.then",
+   "change": "two positions added: the recalled transfiguration (26..33, as in the Gospel records) and the writing occasion (None..68)",
+   "reason": "Similar evidence should yield comparable lanes across records."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "function_in_corpus.summary",
+   "change": "reworded to the text of 3:16",
+   "reason": "The previous wording was firmer than the text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "prose (summaries, details, basis, conflicts, labels)",
+   "change": "3 bare tier-number phrases replaced by tier names",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "9 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.then.from/to",
+   "change": "None..None -> None..68",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..None -> None..250",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..None -> None..250",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "1 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Second Epistle of Peter'). Most critical scholars treat it as pseudepigraphical (R. E. Brown: pseudonymity 'more certain than that of any other NT work'); the secretary explanation goes back to Jerome and is defended by T. R. Schreiner; S. J. Kistemaker argues for one author of both letters ('very much in the minority'). Dates proposed range from c. 60 (Bigg) and the mid-60s (Green, Moo and others) to 130 (Brown) and 140-160 (J. Frey); Duff favours 80-90. Holders named from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Second Epistle of Peter'). Most critical scholars treat it as pseudepigraphical (R. E. Brown: pseudonymity 'more certain than that of any other NT work'); the secretary explanation goes back to Jerome and is defended by T. R. Schreiner; S. J. Kistemaker argues for one author of both letters ('very much in the minority'). Dates proposed range from c. 60 (Bigg) and the mid-60s (Green, Moo and others) to 130 (Brown) and 140-160 (J. Frey); Duff favours 80-90. Holders named from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].link",
+   "change": "\"https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter\" -> \"https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter\"",
+   "reason": "The review reports that Bauckham \"agrees with the majority of critical commentators that 2 Peter is a pseudonymous work\" written after Peter's death in the testament genre, and that the author \"used the carefully constructed letter of Jude\", which confirms the entry's position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; Themelios review (by David Wenham) of Bauckham, Word Biblical Commentary: Jude, 2 Peter, replacing the unopenable Logos product page\"",
+   "reason": "The review reports that Bauckham \"agrees with the majority of critical commentators that 2 Peter is a pseudonymous work\" written after Peter's death in the testament genre, and that the author \"used the carefully constructed letter of Jude\", which confirms the entry's position."
+  }
+ ],
+ "display": {
+  "author": "'Simon Peter, a bond-servant and apostle' (1:1). Doubted in antiquity (Origen; EH 3.3, 3.25; Jerome on style). Majority critical view: pseudepigraphal testament.",
+  "audience": "'Those who have received a faith of the same kind as ours' (1:1), the same readers as a former letter (3:1) and addressees of Paul (3:15). Location not stated.",
+  "purpose": "'To stir you up by way of reminder' (1:13; 3:1) so that after the author's departure the readers remember the apostolic and prophetic word and resist false teachers.",
+  "function": "It presents itself as completing 1 Peter (3:1), ties the 'prophetic word' to the apostolic witness (1:19-21), and is the only canonical text that sets Paul's letters beside 'the rest of the Scriptures' (3:16).",
+  "dates": "Events: by AD 68 (earlier limit not established). Written: by AD 250 (earlier limit not established). First received: by AD 250 (earlier limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3 (c. AD 311-325). Source type: early Christian writers to c. AD 300. The second epistle of Peter is not received as canonical (endiathēkos), yet, appearing useful to many, it has been used with the other Scriptures. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 2 Peter among the disputed writings (antilegomena) recognized by many. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. 2 Peter is not mentioned in the surviving text. Evidence: Direct (silence).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VIII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains 2 Peter 1:1-3:18 complete, the earliest known complete copy. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 1 (AD 392-393). Source type: early versions and Jewish tradition. Peter wrote two catholic epistles, the second of which is considered by many not to be his because of its difference in style from the first. Jerome places Peter's crucifixion at Rome in the fourteenth year of Nero. Evidence: Direct (report of opinions).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Pseudepigraphal 'testament of Peter', written after Peter's death; dependent on Jude Held by: R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983); majority critical view (survey in the linked article). Basis: Testament genre (1:12-15) as a transparent convention; dependence on Jude; reference to a collection of Paul's letters as Scripture (3:15-16); the 'fathers' having died (3:4); weak early attestation …",
+    "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+    "verified": "fetched; Themelios review (by David Wenham) of Bauckham, Word Biblical Commentary: Jude, 2 Peter, replacing the unopenable Logos product page"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Written by Peter (perhaps with a different secretary from 1 Peter) before his death Held by: Conservative scholarship, e.g. T. R. Schreiner (secretary explanation, first proposed by Jerome) and S. J. Kistemaker (one author of both letters, …. Basis: Self-claim (1:1, 1:16-18, 3:1); differences of style from 1 Peter explained by an amanuensis; 'fathers' read as the patriarchs.",
+    "link": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "The letter claims Simon Peter as author: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Simon Peter is the actual author: confidence Contested; Self-claim vs ancient doubt and critical inference; supported by scripture; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Doubted in the third and fourth centuries: confidence High; Direct (Origen; Eusebius; Jerome); supported by early Christian writers to c. AD 300; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Literary relation to Jude: confidence High (relation); Contested (direction); Direct (parallels); direction by inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The letter recalls the transfiguration (1:16-18) and names as its own setting Peter's last days (1:14). Envelope of the two; the setting's lower bound is not stated. Positions: transfiguration recalled (2 Pet 1:16-18), during Jesus' ministry; years as reckoned in modern scholarship for the ministry (c. AD 26-33; see the Matthew and Mark records); years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 26–33; scripture; modern critical scholarship); writing occasion named by the letter: Peter's death imminent (1:14); upper bound Peter's death, Jerome, De vir. ill. 1 (AD 67/68); lower bound not stated (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open. Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: AD 67/68); Bauckham c. 80-90 (reported, to be verified); later critical positions extend into the second century and are bounded above here by Origen's attestation (first half of the third century). Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified) (AD 80–90; modern critical scholarship); later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250 (AD 100–250; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; received by the addressees after dispatch (analyst's reckoning). Same positions as composition. Positions: first audience on receipt, following the composition position: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (analyst's reckoning: receipt follows writing; no interval stated) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); first audience on receipt, following the composition position: pseudepigraphal testament (R. J. Bauckham, WBC 50, as reported; range to be verified) (analyst's reckoning: receipt follows writing; no interval stated) (AD 80–90; modern critical scholarship); first audience on receipt, following the composition position: later critical positions (second century); named holders not established in this pass (to be verified). Upper bound: earliest attestation recorded, Origen (EH 6.25), first half of the third century, taken at 250 (analyst's reckoning: receipt follows writing; no interval stated) (AD 100–250; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 2 Pet 1:1, 3:1, 3:15; inference: identity with 1 Peter's addressees",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "book": "1Chr",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.then.to",
+   "problem": "The then-lane envelope is -1010 to -970, but its own positions include the 'post-exilic resettlement list (1 Chr 9:2-34), after Cyrus' decree' from -538, and the basis says the lists 'extend into the post-exilic period' (1 Chr 3:17-24; 9:1-34). The envelope therefore excludes a recorded position.",
+   "evidence": "Record: timeline.then.positions[2] (from -538); local text /mnt/project-files/matrix/v2/data/text/1Chr.json 9.1-2.",
+   "proposed_fix": "Set then.to to -538 (the latest bound recorded). Add to basis: 'lists continue beyond 538 for an undetermined number of generations (1 Chr 3:17-24)'."
+  },
+  {
+   "severity": "major",
+   "field": "scholarship[2].link",
+   "problem": "The dates attributed to Williamson's NCBC commentary (c. 350 BC) and Japhet's OTL commentary (late fourth century) are linked to the HUJI record of Japhet's 1968 Vetus Testamentum article, a different work that does not contain these datings. The link therefore does not support the claim it is attached to. To the auditor's knowledge the positions themselves are correctly stated.",
+   "evidence": "https://cris.huji.ac.il/en/publications/the-supposed-common-authorship-of-chronicles-and-ezra-nehemia-inv/ (record title: the 1968 article). (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Set link to null and verified to 'none: positions from the analyst's prior knowledge, unverified'. Alternatively locate pages for the two commentaries."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Major list witnesses are missing. Origen (EH 6.25: Chronicles, first and second in one, under its Hebrew title) and Melito (EH 4.26: 'two books of Chronicles') both bear on the one-book versus two-book question that the record discusses. Jerome (Prologus Galeatus, and his preface to Chronicles) is also missing, and Eupolemus is listed only under unresolved.",
+   "evidence": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html; https://bible-researcher.com/melito.html (both project-verified)",
+   "proposed_fix": "Add Origen and Melito (tier 4) and Jerome (tier 5) as witnesses, with links, and cite them in conflicts on the division of the book."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "1 Chr 16:8-36 parallels Pss 105:1-15, 96 and 106:1, 47-48, as the Psalms record notes. The parallel is not recorded here, although it bears on the composition and sources of Chronicles.",
+   "evidence": "Record Ps.json canonical_testimony[3].",
+   "proposed_fix": "Add the parallel, with the direction of dependence marked as unresolved."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

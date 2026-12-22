@@ -1,0 +1,86 @@
+[
+ {
+  "id": "2Macc|witnesses|4",
+  "outcome": "corrected",
+  "link": "https://ccel.org/ccel/schaff/anf02.vi.iv.v.xiv.html",
+  "verified": "fetched; CCEL, Ante-Nicene Fathers vol. 2, Stromata Book V chapter XIV",
+  "correction": {
+   "field": "states",
+   "new": "Refers to Aristobulus as one 'who is mentioned by the composer of the epitome of the books of the Maccabees' (Stromata 5.14, ANF translation), which is direct early testimony to the book's self-description as an epitome (cf. 2 Macc 1:10; 2:23-28).",
+   "reason": "The ANF translation of Stromata 5.14 reads 'who is mentioned by the composer of the epitome of the books of the Maccabees'; the reference is confirmed and the 'Not verified' wording should be removed (direct_or_inference may now read 'Direct')."
+  },
+  "note": "The CCEL chapter page for Stromata 5.14 contains the reference to Aristobulus as mentioned by the composer of the epitome of the books of the Maccabees."
+ },
+ {
+  "id": "4Macc|witnesses|3",
+  "outcome": "corrected",
+  "link": "https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html",
+  "verified": "fetched; English rendering of Oration 15 (PG 35.912A-933A) on a personal Orthodox blog, translator not named",
+  "correction": {
+   "field": "states",
+   "new": "In Oration 15 (In Praise of the Maccabees) Gregory directs 'the studious and diligent' to 'the book' for the martyrs' story; the editor identifies it as 4 Maccabees, formerly titled On the Supremacy of Reason and ascribed to Josephus.",
+   "reason": "The page's rendering of Oration 15 reads 'The studious and diligent will find the answers to these questions in the book', with a footnote identifying the book as the work 'formerly known under the title On the Supremacy of Reason and ascribed to Josephus'."
+  },
+  "note": "The page gives an English rendering of Oration 15 in which Gregory refers his hearers to 'the book' on the Maccabees, identified in a footnote as 4 Maccabees; the identification rests on the editor's footnote, and the translation's source is unstated."
+ },
+ {
+  "id": "PrAzar|witnesses|6",
+  "outcome": "corrected",
+  "link": "https://epub.ub.uni-muenchen.de/58706/1/Bledsoe_Relationship.pdf",
+  "verified": "fetched; reference article: A. M. Davis Bledsoe, 'The Relationship of the Different Editions of Daniel: A History of Scholarship', Currents in Biblical Research 13.2 (2015) 175-190 (repository PDF)",
+  "correction": {
+   "field": "states",
+   "new": "The only pre-Hexaplaric manuscript of Old Greek Daniel; it contains Old Greek Daniel chapters 1-12 'with the additions', and so preserves the furnace additions in chapter 3 (Davis Bledsoe 2015, who dates it to around the late second century AD).",
+   "reason": "The article states that P967 'contains material from the OG edition of Daniel chs. 1-12 with the additions', calls it 'the first—and only—pre-Hexaplaric manuscript of OG Daniel', and dates it 'around the late second century ce'; it does not name Dan 3:24-90 separately, and Wikipedia (fetched in round 4) gives the 3rd century, so the date field may read 'late 2nd to 3rd century AD (dating varies)'."
+  },
+  "note": "A peer-reviewed survey article confirms that Papyrus 967 contains Old Greek Daniel 1-12 with the additions; it does not cite Dan 3:24-90 by verse."
+ },
+ {
+  "id": "Judg|witnesses|7",
+  "outcome": "verified",
+  "link": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf",
+  "verified": "fetched; NETS Judges (tr. Philip E. Satterthwaite), translator's introduction, IOSCS site",
+  "correction": null,
+  "note": "Satterthwaite's NETS introduction states that Rahlfs printed two text traditions 'so diverse that they amounted to separate recensions', designated A (based on Codex Alexandrinus) and B (based on Codex Vaticanus), and judges that they 'probably derive from a single archetype', which supports the entry and its note that their relation is debated."
+ },
+ {
+  "id": "Eccl|witnesses|10",
+  "outcome": "verified",
+  "link": "https://apcz.umk.pl/BPTh/article/download/36095/31074/89018",
+  "verified": "fetched; reference article giving a translation of Targum Qoheleth 1:1: A. Kuśmirek, 'Prorok Salomon i jego proroctwa w Targumie Koheleta', Biblica et Patristica Thoruniensia 14.4 (2021) 383-399",
+  "correction": null,
+  "note": "The article translates Targum Qoheleth 1:1 (from MS Paris 110, ed. Clarke) as 'the words of prophecy which Qoheleth, [that is] Solomon, son of David the king, who was in Jerusalem, prophesied', confirming that the Targum names Qoheleth as Solomon son of David; the date of the Targum is not addressed and remains 'not secured'."
+ },
+ {
+  "id": "1Macc|witnesses|8",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35",
+  "verified": "fetched; BKV (Fribourg) English translation of Hippolytus, Commentarii in Danielem (CPG 1873), section II.32",
+  "correction": {
+   "field": "states",
+   "new": "Draws on the Maccabean narrative: commenting on Daniel, Hippolytus writes, 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks' (Commentary on Daniel, section II.32 in the BKV English text). The book of Maccabees is not named in this passage.",
+   "reason": "The page's text of section II.32 contains the sentence 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks'; the use of the Maccabean narrative is confirmed, and direct_or_inference may read 'Inference (narrative used, book not named)'."
+  },
+  "note": "The BKV English text of Hippolytus's Commentary on Daniel, section II.32, recounts Matthias and Judas Maccabaeus delivering the Jews from the Greeks; the date c. AD 204 was not checked on this page."
+ },
+ {
+  "id": "Jdt|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://www.encyclopedia.com/philosophy-and-religion/bible/bible-apocrypha/judith",
+  "verified": "fetched; reference article: Y. M. Grintz, 'Judith, Book of', Encyclopaedia Judaica, as reproduced on Encyclopedia.com",
+  "correction": {
+   "field": "holders",
+   "new": "Y. M. Grintz, Encyclopaedia Judaica, 'Judith, Book of' (ties the story's historical core to Artaxerxes III's campaign of c. 352 BC, in which a Cappadocian prince Holofernes took part, citing Diodorus); a fully Persian origin is reported there only as a suggestion of unnamed scholars.",
+   "reason": "The article ties the story's historical core to events under Artaxerxes III in 352 BCE, when a Cappadocian prince named Holofernes fought the Egyptians, citing Diodorus; it lists Bagoas only among the book's Persian names without linking him to Artaxerxes III, and says it 'has been suggested' that the whole book is a Persian production. The position should therefore describe Holofernes as a Cappadocian prince serving in Ochus' campaign rather than an officer, and should not claim the Bagoas link on this source."
+  },
+  "note": "The Encyclopaedia Judaica article supports the Holofernes-Artaxerxes III link but not the Bagoas link; the Diodorus reference was reported from the page as 'xvii, 6, 1' by the fetch summary and does not match the entry's 31.19.2-3, so the passage numbers remain to be checked."
+ },
+ {
+  "id": "Song|scholarship|4",
+  "outcome": "verified",
+  "link": "https://www.biblicaltraining.org/library/song-of-songs",
+  "verified": "fetched; reference article (BiblicalTraining Encyclopedia, 'Song of Songs', unsigned) confirming the position but naming no holder",
+  "correction": null,
+  "note": "The article states that 'Many critical scholars date the Song much later, in the Persian period or in the Hellenistic period' and that 'Their main argument is linguistic', citing the relative še- throughout, Persian pardēs and possibly Greek ʾappiryôn; it names no scholar, so the holders remain 'not secured' as the entry already says (a First Things essay by P. J. Leithart, also opened, cites only C. Rabin for an early date)."
+ }
+]

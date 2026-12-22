@@ -1,0 +1,94 @@
+[
+ {
+  "id": "Bel|witnesses|8",
+  "outcome": "not_found",
+  "link": null,
+  "verified": "none: no page with Hippolytus' own comment on Bel could be found or opened",
+  "correction": null,
+  "note": "Tried over three rounds: the BKV On Daniel divisions index, divisions 4 and 35 (ANF fragments on Dan 7 and 11), New Advent fathers/0502.htm (ANF Exegetical Fragments, read in full: no Bel, dragon, lions-den or Habakkuk passage), and the archive.org 1888 Dublin edition of the Georgiades text (partofcommentary00hipp), whose translated Book IV has no Bel material and whose editor states only in the Introduction, p. 7, that Book II of the reconstructed commentary covered the story of Bel and the Dragon; that editorial statement is not a primary witness, so the entry remains unverified."
+ },
+ {
+  "id": "Wis|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://earlyjewishwritings.com/wisdom.html",
+  "verified": "fetched; reference page quoting deSilva, Introducing the Apocrypha, pp. 132-133",
+  "correction": {
+   "field": "position",
+   "new": "Range of scholarly dating from c. 220 BC to c. AD 100 (deSilva), with deSilva favouring the early period of Roman rule in Egypt (early Principate); pseudonymous Solomonic attribution.",
+   "reason": "The quoted deSilva passage reads that Wisdom \"has been placed anywhere between 220 B.C.E. and 100 C.E.\" and judges \"a date within the early period of Roman domination of Egypt\" most likely; the upper bound is AD 100, not AD 50."
+  },
+  "note": "Early Jewish Writings quotes deSilva (pp. 132-133): the lower limit is set by use of the Greek Isaiah, Job and Proverbs (available by c. 200 BC), the upper by use in the New Testament, and the early Roman period is preferred; Harrington (Invitation to the Apocrypha, pp. 55-56) is also quoted for the second century BC to first century AD, first century BC most likely."
+ },
+ {
+  "id": "Judg|scholarship|0",
+  "outcome": "corrected",
+  "link": "https://sacred-texts.com/bib/cmt/kad/jdg000.htm",
+  "verified": "fetched; Keil & Delitzsch introduction to Judges (sacred-texts.com); no page for Archer was found",
+  "correction": {
+   "field": "basis",
+   "new": "Keil: Judg 1:21 (the Jebusites held Jerusalem \"unto this day\", so the book was written before David took the city, under Saul or in David's first seven years at Hebron); the refrain \"no king in Israel\" (17:6; 21:25) presupposes the monarchy; Keil adds that more than this cannot be decided. The reading of 18:30 with 18:31 as the Philistine capture of the ark is not found in Keil's introduction, which says only that 18:30 does not refer to the time of the captivity; Archer's use of it is unverified. INFERENCE.",
+   "reason": "The page dates the book before David's capture of Jerusalem from 1:21 and from the remark that Israel was already \"rejoicing in the benefits connected with the kingdom\", and does not connect 18:30 to the ark."
+  },
+  "note": "Keil & Delitzsch confirm the early-monarchy dating (under Saul or David at Hebron) and its basis in 1:21 and the kingship refrain; a search for Archer, A Survey of Old Testament Introduction, returned no page for his treatment of Judges, so his holding remains unverified."
+ },
+ {
+  "id": "2Macc|witnesses|6",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/works/cpl-45-1/versions/exhortation-to-martyrdom-addressed-to-fortunatus/divisions/31",
+  "verified": "fetched; BKV English text of Cyprian, Ad Fortunatum (Exhortation to Martyrdom) ch. 11",
+  "correction": {
+   "field": "states",
+   "new": "Cyprian, Ad Fortunatum (Exhortation to Martyrdom) 11, retells the martyrdom of the seven brothers and their mother under Antiochus (2 Macc 7) as an exemplum (Direct). Hippolytus' use of the martyr narrative is not verified: the passage of his On Daniel opened (BKV division 35, section 32, on Dan 11) names Mattathias and Judas Maccabaeus and cites 1 Macc 2 only.",
+   "reason": "Ch. 11 reads \"Seven brethren were thus associating in martyrdom\" and \"After this the mother also dies with her children\", with footnotes to 2 Macc 7; the Hippolytus section cites 1 Maccabees, not 2 Macc 6-7."
+  },
+  "note": "Cyprian's use of 2 Macc 7 is confirmed at Ad Fortunatum 11; no passage of Hippolytus using 2 Macc 6-7 was found, so that half of the entry stays unverified."
+ },
+ {
+  "id": "1Sam|witnesses|7",
+  "outcome": "corrected",
+  "link": "https://ebible.org/eng-Brenton/1SA17.htm",
+  "verified": "fetched; Brenton Septuagint translation, 1 Kingdoms (\"Kings I\") 17, ebible.org",
+  "correction": {
+   "field": "states",
+   "new": "Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings (Brenton: \"Kings I\"). The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Vaticanus lacks 1 Sam 17:12-31 (the second introduction of David), 17:41, 17:50 and 17:55-58; Brenton's printed translation supplies 17:12-31 from Codex Alexandrinus with a note that they are absent from Vaticanus, and omits 41, 50 and 55-58 with notes. The statement about 13:1 was not checked on this page.",
+   "reason": "The page prints 17:12 (\"And David son of an Ephrathite said...\") with a footnote that verses 12-31 come from the Alexandrine codex and are not in the Vatican codex, and gives only notes for 41, 50 and 55-58; so Brenton itself is not blank at 17:12, though the Vaticanus text is."
+  },
+  "note": "Brenton's 1 Kingdoms 17 confirms the Kingdoms titling and the shorter Vaticanus text of the Goliath story, but shows 17:12-31 supplied from Alexandrinus rather than absent, so the claim about the project copy of Brenton should be restated in terms of the Vatican codex."
+ },
+ {
+  "id": "Eccl|scholarship|6",
+  "outcome": "corrected",
+  "link": "https://www.thegospelcoalition.org/themelios/article/qoheleth-in-the-canon-current-trends-in-the-interpretation-of-ecclesiastes/",
+  "verified": "fetched; reference article: Craig Bartholomew, \"Qoheleth in the Canon? Current Trends in the Interpretation of Ecclesiastes\", Themelios 24.3 (c. 1999), a survey of scholarship",
+  "correction": {
+   "field": "holders",
+   "new": "Reported as the majority view by Craig Bartholomew, Themelios 24.3 (c. 1999); N. Lohfink (as reported there) places the book slightly later, c. 190-180 BC, just before the Maccabean revolt.",
+   "reason": "The article states that \"most regard Ecclesiastes as written by an unknown Jew around the late third century bc\" and that \"Lohfink thinks that Ecclesiastes may have been written between 190 and 180 bc\"."
+  },
+  "note": "Bartholomew's survey attributes a late third-century BC date to the majority of scholars and reports Lohfink's date of 190-180 BC; it also notes Harrison's reading of the book against Ptolemaic economic policy, without a stated date."
+ },
+ {
+  "id": "Job|scholarship|0",
+  "outcome": "corrected",
+  "link": "https://students.cs.calvin.edu/~hplantin/reflow2/hastings/cache/0498.html",
+  "verified": "fetched; reference article: Hastings, Dictionary of the Bible, art. \"Job\", section 9 \"Date\", p. 477 (online reproduction on a calvin.edu student page; article author not named on the page)",
+  "correction": {
+   "field": "holders",
+   "new": "As surveyed in Hastings, Dictionary of the Bible, art. \"Job\" §9: Mosaic authorship (oldest rabbinic opinion, judged of \"no critical value\"); age of Solomon (Luther, Franz Delitzsch, Cox, Stanley); age of Isaiah (Nöldeke, Hitzig, Reuss); between Isaiah and Jeremiah (Ewald, Riehm, apparently Bleek); Exile (Dillmann, König, Davison, Driver); after 519 BC (Cheyne); c. 500 (G. Hoffmann); 500-450 (Duhm); c. 400 (Budde, E. Kautzsch, Peake); 4th-3rd century (school of Kuenen); Ptolemaic (O. Holtzmann); Maccabean (Siegfried). The article judges c. 600-400 BC to \"command most approval\". No modern conservative holder of early (patriarchal) composition is named on this page.",
+   "reason": "The Date section names each holder as listed; it is a dated survey (early twentieth century)."
+  },
+  "note": "The Hastings article supplies named holders for the Solomonic, Isaianic, exilic and Persian-to-Maccabean datings and records the majority range c. 600-400 BC; also seen was John Mark Hicks' 2011 post (johnmarkhicks.com) proposing 700-400 BCE, which names no other holders."
+ },
+ {
+  "id": "Prov|scholarship|4",
+  "outcome": "corrected",
+  "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/proverbs-book",
+  "verified": "fetched; reference article: W. G. Heidt, \"Proverbs, Book of\", New Catholic Encyclopedia (via encyclopedia.com)",
+  "correction": {
+   "field": "holders",
+   "new": "W. G. Heidt, New Catholic Encyclopedia, art. \"Proverbs, Book of\": chs. 1-9 \"generally considered to be postexilic\", and the book given its final form in post-exilic times, before the end of the Persian period, with no Hellenistic influence demonstrable. Michael V. Fox, Proverbs 1-9 (Anchor Bible, 2000), calls chs. 1-9 \"probably the latest component of Proverbs\" without naming a period in the excerpt opened.",
+   "reason": "The NCE article dates Collection I to the post-exilic period and the completed book to before the end of the Persian period; the Fox excerpt at bibleinterp.arizona.edu gives only relative dating."
+  },
+  "note": "Heidt's New Catholic Encyclopedia article supplies a named holder for a post-exilic date of chs. 1-9 and completion of the book within the Persian period; Fox's Anchor Bible excerpt (https://bibleinterp.arizona.edu/articles/proverbs) supports only that chs. 1-9 are the latest part."
+ }
+]

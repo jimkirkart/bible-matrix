@@ -1,0 +1,3618 @@
+{
+ "batch": "v26",
+ "complete": true,
+ "booksDone": [
+  "2Macc",
+  "1Esd",
+  "PrMan",
+  "Ps151",
+  "3Macc"
+ ],
+ "passages": {
+  "2Macc.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.7a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.1.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "aristobulus_fragments",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Fragments of a Jewish philosopher named Aristobulus, preserved by Clement of Alexandria and Eusebius, are addressed to a King Ptolemy, whom the Christian writers identify as Ptolemy VI Philometor. This independently attests an Alexandrian Jewish teacher of that name in contact with the Ptolemaic court. The letter's date (year 188 SE, 124 BCE, if the date belongs to this letter and not to the preceding one) falls some twenty years after Philometor's death in 145 BCE, and the description of Aristobulus as of 'the anointed priestly family' and 'teacher of the king' is not attested outside this text.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (31.9), a contemporary, reports that Antiochus IV, short of money, tried to plunder a rich sanctuary of Artemis in Elymais, was repulsed by the local people, withdrew and died at Tabae in Persis, seized by madness. Diodorus (28.3; 29.15) and Strabo (16.1.18) report that Antiochus III was killed in 187 BCE while plundering a temple of Bel in Elymais. The letter's account of Antiochus killed with his men inside the temple of Nanaia agrees with Polybius on an attempted temple robbery in Elymais but differs on the outcome, and it differs from the narrative of 2 Macc 9 itself. Scholars have proposed that the letter conflates the deaths of Antiochus III and Antiochus IV, or reflects an early rumour of Antiochus IV's death; the identification of the goddess as Nanaia (worshipped in Elam and identified by Greeks with Artemis) is compatible with Polybius' 'Artemis'.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.1.17a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Antiquities 12.323-325) states that Judas instituted an annual eight-day festival for the restoration of the temple service from the twenty-fifth of Kislev, which the Jews of his day still kept and called 'Lights'. This corroborates the observance of the purification festival on 25 Kislev to which the letter summons the Egyptian Jews. The attribution of the temple and altar to Nehemiah has no external support.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.1.19a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.1.23a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.26a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.30a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.1.33a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_persia",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Herodotus (6.119) describes a well at Ardericca near Susa, on land where Darius settled deported Eretrians, from which asphalt, salt and an oil were drawn for the king, and Strabo (16.1.15) describes naphtha springs in Babylonia. These attest petroleum sources worked under Persian royal control, the material background of the 'thick liquid' and the name 'Nephthar' (Greek naphtha, from Akkadian napṭu). The text's gloss of the word as 'purification' has no linguistic support, and no source mentions a Persian sanctuary at a Jerusalem cistern.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.2.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.2.4a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.2.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.2.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.2.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.2.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.2.19a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.2.24a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.2.28a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.2.32a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.3.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Antiquities 12.138-144) quotes a decree of Antiochus III granting the Jews, after his conquest of Coele-Syria c. 200 BCE, a subsidy of sacrificial animals, wine, oil, incense, wheat and salt for the temple, together with tax exemptions for the council, priests and temple personnel. This corroborates a Seleucid royal practice of meeting the costs of the Jerusalem sacrifices, which the text ascribes to Seleucus IV. Josephus (Antiquities 12.225) also names Onias son of Simon as high priest in this period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.3.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "heliodorus_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Heliodorus Stele (178 BCE) preserves a letter of Seleucus IV to Heliodorus, his chief minister, announcing the appointment of Olympiodoros to oversee the sanctuaries of Coele-Syria and Phoenicia, and citing the need for their revenues and honours to be properly administered. It independently attests Heliodorus as the minister of Seleucus IV and a royal measure, within a few years of the episode narrated, to bring the sanctuaries of the province, including Jerusalem, under closer royal supervision.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hefzibah_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Hefzibah inscription names Ptolemy son of Thraseas as 'strategos and high priest' of Coele-Syria and Phoenicia under Antiochus III, attesting the Seleucid governorship of that province which the text gives to Apollonius. Apollonius himself is not named in the inscription, and the manuscripts of 2 Macc 3.5 differ on his patronymic.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Appian (Syriaca 45) names Heliodorus as a courtier of Seleucus IV who later conspired against the king and killed him (175 BCE), confirming his high position at court.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.3.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.186-236) relates the career of Hyrcanus, son of Joseph and grandson of Tobias, a wealthy partisan of the Ptolemies who built a fortress in Transjordan and took his own life early in the reign of Antiochus IV. This independently corroborates a rich Hyrcanus of the Tobiad family whose money could have been deposited in the temple. The sums given (400 talents of silver and 200 of gold) are not attested elsewhere.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tobiad_araq_el_emir",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The palace of Qasr el-'Abd at 'Araq el-Emir, attributed by Josephus to Hyrcanus, and the 'Tobiah' inscriptions beside the caves there, together with the Zenon papyri naming Toubias as a magnate in the Ammanitis, attest the wealth and Transjordanian base of the Tobiad family.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.3.14a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.3.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.3.23a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.3.27a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.3.31a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.3.35a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.3.37a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.3.40a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.4.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.4.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.237-241) also states that Jesus, called Jason, brother of Onias, received the high priesthood from Antiochus IV and that a gymnasium was built in Jerusalem, but he places Jason's appointment after Onias' death, makes Menelaus a brother of Jason and Onias, and attributes the request for a gymnasium to Menelaus and the Tobiads. He gives no sums paid for the office. The two accounts agree on a Hellenizing high priest named Jason and a gymnasium, and differ on its founder and on Menelaus' family.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "babylonian_seleucid_king_list",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Babylonian King List of the Hellenistic period records the accession of Antiochus IV after the death of Seleucus IV in 175 BCE, the succession presupposed here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "antiochus_iv_coinage",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Coins of Antiochus IV bear the legend 'of King Antiochus, God Manifest (Theos Epiphanes)', attesting the epithet 'Epiphanes' by which the text names him.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Josephus (Antiquities 12.138-146) quotes the decree of Antiochus III permitting the Jews to live by their ancestral laws, with exemptions for the council, priests and temple personnel, and an ordinance on the purity of the temple and city. This corroborates the royal privileges (philanthropa) that the text says Jason set aside.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "eupolemus_fragments",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Fragments of a Jewish historian Eupolemus, whose chronology runs to the fifth year of Demetrius I (158/157 BCE), attest a learned Judean of that name in the mid-second century BCE. His identification with Eupolemus son of John, named here and in 1 Macc 8.17 as envoy to Rome, is widely accepted but not certain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.4.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.4.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_egypt",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Herodotus (2.44) describes the great temple of Heracles at Tyre, the Greek name for the Tyrian god Melqart, which he visited.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "alexander_historians",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Arrian (Anabasis 2.24) reports that Alexander, after taking Tyre in 332 BCE, sacrificed to Heracles and held athletic games in his precinct. Together with Herodotus this corroborates a cult of Heracles at Tyre with games attached to it. No source independently attests the quinquennial games of 2 Macc 4.18 or the Jerusalem delegation.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius' account of the Sixth Syrian War (Books 28-29) records the celebration of Ptolemy VI Philometor's coming of age (anakleteria) and the hostility of his ministers toward Antiochus IV, which led to war in 170-169 BCE. This corroborates the Ptolemaic occasion and the Seleucid concern for security described here; the exact year of the anakleteria is disputed, and Antiochus' visit to Jerusalem is not reported outside 2 Maccabees.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.238-240) calls Menelaus a brother of Jason and Onias whose original name was Onias, whereas 2 Maccabees makes him a brother of Simon the temple overseer of the tribe of Benjamin (3.4). Josephus agrees that Menelaus supplanted Jason, who withdrew; he does not mention a bid of 300 talents or Jason's flight to the Ammanitis.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.27a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.4.30a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "strabo_geography",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Strabo (16.2.6) describes the grove of Daphne near Antioch, with its temple of Apollo and Artemis and a right of asylum. This corroborates the asylum in which the text places Onias.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish War 1.33; 7.423-432) states that Onias the high priest fled to Ptolemy Philometor and founded the temple at Leontopolis, while in Antiquities (12.387; 13.62-73) he ascribes the flight and the temple to Onias' son. The account of Onias III's murder at Daphne has no confirmation outside 2 Maccabees, and the conflicting reports in Josephus are part of the scholarly discussion of Onias III's fate.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.35a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Diodorus (30.7.2) reports that Antiochus IV executed Andronicus for murdering the young son of Seleucus IV, after first stripping him of his purple, and that he did so although he had himself been party to the deed. The name of the executed courtier and the manner of execution match 2 Maccabees, but the victim differs. Some scholars hold that 2 Maccabees has transferred the episode to Onias; others accept that Andronicus was executed for one murder while the Jewish account links it to another.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.4.39a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.4.43a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.4.48a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.5.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (Books 28-29) records Antiochus IV's invasions of Egypt in 170/169 BCE and again in 168 BCE, the second ended by the Roman legate Popilius Laenas at Eleusis near Alexandria (29.27). This corroborates two Egyptian expeditions. 2 Maccabees places the sack of Jerusalem after the 'second', whereas 1 Macc 1.20 places it after the first (169 BCE); scholars differ on whether the 'second' counts the two phases of 169 as one campaign.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "astronomical_diaries",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Babylonian astronomical diary for 168 BCE reports that Antiochus marched victoriously through the cities of Egypt, independently attesting the second Egyptian campaign.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish War 1.31-32) describes a conflict in which Onias expelled the sons of Tobias from Jerusalem, who then fled to Antiochus and induced him to invade; Antiquities 12.239-241 describes the rivalry of Jason and Menelaus. Neither account reports Jason's attack on the city on a false report of the king's death. The accounts agree on civil strife between Jerusalem factions preceding Antiochus' intervention, and differ on its leaders.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "aretas_elusa_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Nabataean inscription from Elusa names 'Aretas king of the Nabataeans', commonly identified with Aretas I, the earliest attested Nabataean ruler; it corroborates a Nabataean ruler of that name in the second century BCE, the 'tyrant of the Arabs' before whom Jason was accused. The dating of the inscription is disputed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.225-227) quotes a letter of Areus king of Sparta to the high priest Onias claiming kinship between Spartans and Jews. This attests the tradition of kinship on which Jason is said to have relied, though Josephus' letter is closely related to 1 Macc 12.20-23 and its authenticity is disputed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.246-251) describes two interventions: in 169 BCE Antiochus took the city without a battle, his partisans opening the gates, and killed many of the opposing party; two years later he took it by treachery and plundered the temple. He gives no casualty figures. The sequence and the figures of 80,000 dead and 40,000 sold in 2 Maccabees are not attested elsewhere and are generally regarded as inflated.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_against_apion",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Against Apion 2.83-84) cites Polybius, Strabo, Nicolaus of Damascus, Timagenes, Castor and Apollodorus as saying that Antiochus IV, being in want of money, broke his treaty with the Jews and plundered the temple of its gold and silver. Pagan historians thus independently attest the plunder of the Jerusalem temple.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (30.26.9) states that Antiochus IV had financed his lavish festival at Daphne in 166 BCE largely from the spoils of Egypt and from robbing most of the sanctuaries; Diodorus (34/35.1.3-4) reports that Antiochus entered the innermost sanctuary of the Jerusalem temple. This corroborates the king's entry into the temple and his plundering of temples.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.17a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.5.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mount_gerizim_excavations",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations on Mount Gerizim revealed a Samaritan sacred precinct enlarged in the early second century BCE, with coins of Antiochus IV among its finds. This corroborates the existence of the sanctuary at Gerizim at which the text says Antiochus placed an overseer. Neither the sum of 1800 talents nor the officials named are attested outside the Maccabean books.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.5.24a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.5.27a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.6.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.257-264) quotes a petition of the Samaritans asking Antiochus IV that their temple on Gerizim, hitherto nameless, be named for Zeus Hellenios, and the king's favourable reply. This corroborates a renaming of the Gerizim sanctuary under Antiochus IV but differs from 2 Maccabees on the epithet (Hellenios, not Xenios) and on the initiative (the inhabitants' request rather than royal compulsion). The authenticity of the documents in Josephus is debated, though many scholars accept them.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Polybius (26.1) and Livy (41.20) record Antiochus IV's special devotion to Zeus Olympios, including his resumption of the building of the Olympieion at Athens. This corroborates the king's favour for the cult of Zeus Olympios to which the text says the Jerusalem temple was dedicated.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "antiochus_iv_coinage",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The tetradrachms of Antiochus IV replace the Apollo of earlier Seleucid coinage with an enthroned Zeus holding Nike, consistent with the king's promotion of Zeus.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.6.3a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.6.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "rosetta_stone",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Rosetta decree (196 BCE) records that the birthday and accession day of Ptolemy V were celebrated every month in the temples of Egypt. This corroborates the Hellenistic royal practice of monthly birthday celebrations, which the text attributes to the Seleucid administration in Judea; no Seleucid document attests the practice at Jerusalem.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.6.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.253-256; 12.272-275) reports that under Antiochus IV circumcision was forbidden, that women who circumcised their sons were put to death with the children hung from their necks, and that Jews who had fled to caves were attacked on the sabbath and did not resist. Josephus here largely follows 1 Maccabees (1.60-61; 2.31-38), so his account is not fully independent of the Maccabean tradition.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.13a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.17a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.6.21a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.6.23a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.24a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.29a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.6.31a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.3a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.6a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.7a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.10a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.13a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.15a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.18a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.20a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.22a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.24a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.27a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.30a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.34a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.7.39a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.7.42a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.8.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (21.42-43) and Livy (38.38) give the terms of the Peace of Apamea (188 BCE): an indemnity of 12,000 talents payable to Rome in twelve annual instalments. Livy (42.6) reports that Antiochus IV paid the last arrears in 173 BCE. By the time of Nicanor's campaign (c. 165 BCE) no tribute to Rome remained due, so the motive of raising 2000 talents for the Romans is chronologically difficult; some scholars take it as a reminiscence of the earlier indemnity.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hefzibah_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Hefzibah inscription attests the Seleucid office of 'strategos' of Coele-Syria and Phoenicia, the office the text gives to Ptolemy.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.8.12a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.8.19a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Sennacherib's annals for his campaign of 701 BCE record that he shut Hezekiah up in Jerusalem 'like a bird in a cage' and received heavy tribute, and report no disaster to his army. Herodotus (2.141) preserves an Egyptian tradition of mice destroying Sennacherib's army at Pelusium. The Assyrian record is silent on the loss of 185,000 men to which Judas appeals. The battle against Galatians in Babylonia, with Jewish troops beside Macedonians, is not attested in any other source, though Seleucid wars with the Galatians in the third century BCE are well known.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.8.21a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.24a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.27a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.30a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.8.34a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.9.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (31.9) reports that Antiochus IV attempted to plunder a sanctuary of Artemis in Elymais, was thwarted by the inhabitants, and withdrew to Tabae in Persis. This corroborates a failed temple robbery at the end of his eastern campaign, but places it in Elymais, not at Persepolis, and does not mention Ecbatana or a march against Judea. Scholars note that 1 Macc 6.1 names Elymais and that the reference to Persepolis may be a confusion.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.9.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.9.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (31.9) says that Antiochus IV died at Tabae 'having fallen into madness', which some attributed to divine signs of his sacrilege at the sanctuary; Appian (Syriaca 66) speaks of a wasting disease. Neither mentions a fall from a chariot or the decay described here, which closely resembles conventional ancient accounts of the deaths of persecutors.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.9.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.9.13a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.9.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.9.19a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.9.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_seleucid_king_list",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Babylonian documents and the Hellenistic King List show Seleucid kings associating a son with them as co-king, as Antiochus III did with his eldest son Antiochus from c. 210 BCE before his eastern expedition. This corroborates the practice of naming a successor that the letter ascribes to Antiochus IV's father. The letter's authenticity is disputed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.9.26a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.9.28a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (31.9) records that Antiochus IV died at Tabae in Persis on his eastern campaign, corroborating his death in a foreign land far from Antioch.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "babylonian_seleucid_king_list",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Babylonian King List records that the death of Antiochus IV was reported in Babylon in Kislev of year 148 SE (November/December 164 BCE).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.319-321) dates the profanation to 25 Kislev of year 145 SE and the rededication to the same day three years later, in agreement with 1 Macc 1.54 and 4.52, whereas 2 Maccabees states that sacrifice was resumed after two years. Scholars variously explain the difference by counting the period from the first pagan sacrifice or by an error in the transmission.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Antiquities 12.323-325) states that the rededication took place on the same day on which the temple had been profaned, that the Jews celebrated for eight days, and that the festival was kept annually in his own time under the name 'Lights'. This corroborates the date, the eight-day observance and its institution as an annual feast.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "megillat_taanit",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Megillat Ta'anit lists the eight days of dedication from 25 Kislev as days of rejoicing on which fasting is forbidden, attesting the annual observance.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.10.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (27.13) praises Ptolemy, the Ptolemaic governor of Cyprus, for withholding the island's revenues during Ptolemy VI's minority; this governor is generally identified with Ptolemy Macron, who according to 2 Maccabees later went over to Antiochus IV. Appian (Syriaca 46) names Lysias as the guardian of the young Antiochus V. The identification of Polybius' Ptolemy with Macron is probable but not certain.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_maresha",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations at Marisa show it as the chief town of Idumea in the third and second centuries BCE, with Idumean inhabitants in the southern Judean Shephelah. This corroborates an Idumean presence in strongholds bordering Judea.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.16a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.10.20a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.10.24a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.10.27a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.10.29a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.10.32a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_gezer_hellenistic",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Gezer (Gazara) remained a Seleucid stronghold until Simon the Hasmonean took it in 142 BCE, and its Hellenistic remains belong largely to the period after that conquest. A capture of Gazara by Judas is not otherwise attested, and many scholars identify the fortress of this episode with Jazer in Transjordan, which 1 Macc 5.8 says Judas took.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.10.37a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (30.25) describes Antiochus IV's review at Daphne in 166 BCE, in which the whole royal army, including its elite and mercenaries, numbered roughly 50,000 foot and some 9,500 horse with a few dozen elephants. The Peace of Apamea (Polybius 21.42) forbade the Seleucids to keep war elephants, and in 162 BCE a Roman envoy had the king's elephants hamstrung (Polybius 31.2). A force of 80,000 men with eighty elephants sent against Judea is therefore difficult; the elephants, however, show that the treaty restriction was not observed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "beth_zur_excavations",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations at Khirbet et-Tubeiqa revealed a fortress rebuilt in several Hellenistic phases, with coins of Antiochus IV, on the border between Judea and Idumea. This corroborates Beth-zur as a stronghold in this period. Its distance from Jerusalem (some 28 km) is compatible with 'five schoinoi' only on a short value of the schoinos, a measure whose length varied.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.8a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.16a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.19a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "heliodorus_stele",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "In the Heliodorus Stele Seleucus IV addresses his chief minister as 'his brother' with the greeting 'chairein', the same court form by which King Antiochus here addresses Lysias. The structure of the letter matches Seleucid royal correspondence, which supports the view, held by many scholars, that the documents of 2 Macc 11 derive from genuine chancery texts.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Josephus (Antiquities 12.379-382) reports that Antiochus V and Lysias made peace with the Jews, permitting them to live by their ancestral laws, corroborating the royal restoration of the Jews' customs, though his account follows 1 Macc 6.57-61.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.27a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.11.31a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_seleucid_king_list",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Babylonian King List places the report of Antiochus IV's death in Kislev 148 SE (November/December 164 BCE). A royal letter dated 15 Xanthicus 148 SE (spring 164 BCE on the Macedonian reckoning) would therefore precede his death. If the 'King Antiochus' of 11.27-33 is Antiochus V, as the narrative implies, the date is difficult; many scholars therefore attribute this letter to Antiochus IV, issued while he was in the east.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.34a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius (Book 31) records a Roman embassy under Gaius Sulpicius Gallus and Manius Sergius sent to the eastern kingdoms in 164 BCE. The envoys named in the letter, Quintus Memmius and Titus Manius, are not otherwise attested; some scholars identify 'Titus Manius' with Manius Sergius, while others doubt the authenticity of the Roman letter.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.11.37a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.3a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "yavneh_yam_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Greek inscription from Yavneh-Yam records a petition of the Sidonians at the harbour of Jamnia to Antiochus V in 163 BCE, attesting the harbour of Jamnia and its gentile community in these very years. The figure of 240 stadia (about 44 km) is less than the direct distance between Yavneh-Yam and Jerusalem (about 55 km).",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.12.10a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tobiad_araq_el_emir",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Zenon papyri name Toubias as commander of a military settlement in the Ammanitis in the mid-third century BCE, and the Tobiad remains at 'Araq el-Emir attest the family's base in Transjordan. This corroborates a Jewish population associated with the Tobiads east of the Jordan, which many scholars identify with the 'Tubiani' here; the identification and the location of Charax are uncertain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.12.20a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.24a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.26a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.29a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Polybius (5.70) names Scythopolis among the cities that surrendered to Antiochus III in 218 BCE, attesting the Greek city of that name at Beth-shean in the period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.12.32a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_maresha",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations at Marisa show it as a fortified Hellenistic town and the principal centre of Idumea in the second century BCE, corroborating Gorgias' refuge there.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.12.36a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.38a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.39a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.12.41a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.12.43a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.13.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Polybius' description of the Seleucid army reviewed at Daphne in 166 BCE (30.25), with roughly 50,000 foot and 9,500 horse in all, and his report that the Romans had the king's elephants hamstrung in 162 BCE (31.2), make a field force of 110,000 foot, 5,300 horse, 22 elephants and 300 scythed chariots very difficult. The figures are generally regarded as exaggerated; the presence of elephants and scythed chariots in the Seleucid army is, however, attested by Polybius.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.13.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.383-385; 20.235) states that Lysias advised Antiochus V to put Menelaus to death as the cause of the Jews' troubles, and that Menelaus was taken to Beroea and executed there. Since Josephus does not appear to have used 2 Maccabees, his report is generally treated as independent corroboration.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.13.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ash_execution_sources",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Ctesias, in Photius' epitome, reports Persian executions by casting the condemned into ashes, and Valerius Maximus (9.2 ext. 6) describes an enclosure filled with ashes from which Darius Ochus' victims were made to fall. This corroborates the form of execution described at Beroea as a known Persian custom; its use under the Seleucids is attested only here.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.13.9a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.13.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.13.15a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.13.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "beth_zur_excavations",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Hellenistic fortress at Khirbet et-Tubeiqa, rebuilt in several phases in the second century BCE, corroborates Beth-zur as a contested stronghold in these campaigns.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.13.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.379-382, 386) reports that Lysias, learning that Philip was advancing on Antioch to seize power, advised Antiochus V to make peace with the Jews, and that the king then returned and defeated Philip. This corroborates the revolt of Philip as the occasion of the peace, though Josephus here follows 1 Macc 6.55-63.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.14.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (31.11-15), who helped him, narrates Demetrius' escape from Rome in 162 BCE, and Appian (Syriaca 47) reports that on his arrival in Syria Antiochus V and Lysias were put to death. Josephus (Antiquities 12.389) also names Tripolis as his landing place. This corroborates Demetrius' return and the deaths of Antiochus V and Lysias.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.14.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.385-387; 20.235) names Alcimus (Jakeimos) as high priest appointed after Menelaus' death and states that he held office for three years. This corroborates Alcimus as a former high priest seeking the support of Demetrius I.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.14.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.402) reports that Demetrius sent Nicanor, one of his most loyal friends who had fled with him from Rome, against Judas, corroborating Nicanor's commission; he does not call him master of the elephants or governor of Judea.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.14.15a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.23a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.26a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.31a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.34a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.14.37a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.14.41a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.15.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.15.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.6a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.15.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.14a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.17a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.20a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.22a": {
+   "historical": false,
+   "records": []
+  },
+  "2Macc.15.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.408-411) reports Nicanor's defeat and death in battle with Judas near Adasa, corroborating the outcome; he does not give the figure of 35,000 dead, and his account follows 1 Macc 7.39-50.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.15.30a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.15.34a": {
+   "historical": true,
+   "records": []
+  },
+  "2Macc.15.36a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Antiquities 12.412) states that the Jews celebrate the day of Nicanor's defeat every year on the thirteenth of Adar, corroborating the annual commemoration.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "megillat_taanit",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Megillat Ta'anit lists 13 Adar as 'the day of Nicanor', on which fasting is forbidden. The reference to 'Mordecai's day' on 14 Adar is among the earliest attestations of the observance of Purim.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Macc.15.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 12.420-13.217) reports that after Judas' death in 160 BCE Bacchides garrisoned Judea and that the Seleucid citadel (Akra) in Jerusalem was held until Simon expelled its garrison in 141 BCE. The statement that the city remained in Hebrew hands from Nicanor's defeat onward therefore holds only of the city and temple in a limited sense, not of the whole of Jerusalem.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.3a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.7a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.10a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.14a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.17a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.21a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.1.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Fall of Nineveh Chronicle (ABC 3, BM 21901) records a large Egyptian army marching to support the Assyrians at Harran in 609 BCE, and the Chronicle of the early years of Nebuchadnezzar II (ABC 5, BM 21946) records the Egyptian army at Carchemish in 605 BCE. This corroborates an Egyptian campaign toward the Euphrates in Josiah's last year. The text, like 2 Chr 35.20, joins Carchemish to the campaign of 609 BCE, whereas the decisive battle there was fought in 605 BCE.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "greek_historians_egypt",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Herodotus (2.159) records that Necho II defeated 'the Syrians' at Magdolos and afterwards took Kadytis, independently attesting Necho's campaign into Syria-Palestine; Magdolos is often identified with Megiddo, though this is disputed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.26a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_egypt",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Herodotus (2.159) reports that Necho defeated the Syrians in a land battle at Magdolos, which many scholars identify with Megiddo, the site of Josiah's engagement with Pharaoh in this text. No Egyptian or Babylonian source names Josiah.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.28a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.30a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.31a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.32a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.35a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.1.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Babylonian chronicle ABC 5 records Nebuchadnezzar's campaigns in the west from 604 BCE, the tribute of the kings of Hatti, the clash with Egypt in 601 BCE and the capture of 'the city of Judah' on 2 Adar 597 BCE, with the appointment of a new king. It does not record a deportation of Jehoiakim, and 2 Kgs 24.6 has him die in Jerusalem; the statement that Nebuchadnezzar bound him and took him to Babylon (shared with 2 Chr 36.6) is not confirmed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.41a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jehoiachin_ration_tablets",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Babylonian ration tablets, one dated 592 BCE, list rations for Jehoiachin, 'king of the land of Yahudu', and five sons of the king of Judah. If the king was eight years old at his accession in 597 BCE, as this text and 2 Chr 36.9 state, five sons by 592 BCE would be very difficult; the age of eighteen in 2 Kgs 24.8 fits the tablets better.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.43a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Babylonian chronicle ABC 5 (BM 21946) records that in his seventh year Nebuchadnezzar besieged 'the city of Judah', took it on 2 Adar (March 597 BCE), seized its king, appointed a king of his own choice and took heavy tribute to Babylon. This corroborates the removal of the young king and the installation of Zedekiah.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "jehoiachin_ration_tablets",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Administrative tablets from Babylon list rations for 'Ya'u-kinu, king of the land of Yahudu', attesting the deported king's presence in Babylon.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.46a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "lachish_letters",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Lachish Letter 3 reports that the commander Coniah son of Elnathan went down to Egypt, evidence of Judahite approaches to Egypt on the eve of the Babylonian siege, consistent with Zedekiah's breach of his oath to Nebuchadnezzar. The ostracon does not name the king or describe the revolt.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.48a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.1.50a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_babylonian_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A widespread burnt destruction layer at the end of the Iron Age in the City of David, the Jewish Quarter, the Givati Parking Lot and on Mount Zion corroborates the burning of Jerusalem by the Babylonians. The Babylonian chronicle series breaks off after 594 BCE, so no chronicle entry for the destruction survives.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.1.54a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Nabonidus Chronicle (ABC 7, BM 35382) records that in 539 BCE Cyrus' troops entered Babylon without a battle, ending Neo-Babylonian rule, corroborating the end of Babylonian rule with the reign of the Persians.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cyrus_cylinder",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Cyrus Cylinder records that Cyrus, after taking Babylon, returned the gods of various cities to their sanctuaries and gathered their former inhabitants and returned them to their dwellings. This corroborates a royal policy of restoring cults and repatriating peoples. No copy of a decree concerning Jerusalem survives outside the biblical tradition, and the Cylinder names no Judeans.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cyrus_cylinder",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "In the Cyrus Cylinder Cyrus presents himself as the chosen of the god of the conquered city, Marduk, who gave him kingship, and styles himself 'king of the world'. A royal proclamation attributing kingship to the local god of the people addressed matches this Persian practice; the attribution to the Lord of Israel is found only in the biblical tradition.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cyrus_cylinder",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Cyrus Cylinder's statement that Cyrus returned displaced peoples to their homes and restored their sanctuaries corroborates the policy expressed in the decree permitting a return to build the temple in Jerusalem.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.7a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.2.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "persepolis_fortification_archive",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The name Mithradata (Mithridates) is common among officials in the Persepolis Fortification and Treasury tablets, and the archives attest treasurers among the royal officials. This corroborates the Persian name and office of Cyrus' treasurer, without naming this individual.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.12a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.2.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Aramaic papyri from Elephantine include petitions and letters exchanged between local communities and Persian officials, including the governors of Judah and Samaria, attesting the kind of official correspondence the text reproduces.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tattannu_tablet",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Persian-period documents call the province 'Beyond the River' (Akkadian Ebir-nari, Aramaic 'abar nahara'), as in the Babylonian tablet naming Tattannu, governor of Ebir-nari (502 BCE). The name 'Coele-Syria and Phoenicia' used in the Greek text is the administrative designation of the Ptolemaic and Seleucid periods and is anachronistic for a Persian letter, reflecting the translator's time.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.17a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.2.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "persepolis_fortification_archive",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Persepolis Fortification and Treasury archives show that Achaemenid administration kept sealed and filed written records, corroborating the practice of searching royal records presupposed by the king's reply.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.2.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "achaemenid_royal_inscriptions",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Persian royal inscriptions and Babylonian dated documents fix the order of kings as Cyrus, Cambyses, Darius I (522-486 BCE), Xerxes and Artaxerxes I (465-424 BCE). The text places a letter of Artaxerxes stopping the work before the second year of Darius, so that an Artaxerxes precedes Darius I; this order cannot be reconciled with the known succession, and scholars attribute it to the compiler's arrangement of sources.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.3.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "achaemenid_royal_inscriptions",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Darius I's Behistun inscription lists 23 lands subject to him, and Herodotus (3.89-97) describes twenty tribute districts (satrapies). The figure of 127 satrapies from India to Ethiopia, shared with Esth 1.1 (where the unit is the province, medinah), does not correspond to the number of Achaemenid satrapies, though the extent from India to Kush is attested in Persian royal inscriptions.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "greek_historians_persia",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Herodotus (9.110) describes the annual royal banquet at which the Persian king entertained his court and granted requests, corroborating the custom of great royal feasts for nobles and officials.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.3.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_persia",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Xenophon reports Persian royal gifts of purple robes, gold torques and necklaces, gold-bridled horses and other marks of honour (Anabasis 1.2.27; Cyropaedia 8.2.8), and describes the honorific rank of the king's 'kinsmen' (Cyropaedia 1.4.27). This corroborates the rewards and the title promised to the winner.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.3.8a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.3.10a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.3.13a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.3.17a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.3.20a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.13a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.22a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.28a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.4.33a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.36a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.39a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.41a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.42a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.4.43a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cyrus_cylinder",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Cyrus Cylinder and the Nabonidus Chronicle state that Cyrus entered Babylon without battle and present him as preserving the city; neither records a vow to destroy Babylon. The statement that Cyrus vowed to destroy Babylon is not supported by the Babylonian sources.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.4.47a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "arshama_letters",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "An Aramaic letter of the satrap Arshama (TAD A6.9) orders the officials on the route to supply rations to his steward and his party, an Achaemenid travel authorisation addressed to officials along the way, corroborating the kind of royal letters of escort described here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "persepolis_fortification_archive",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Persepolis Fortification tablets record travel rations issued to parties bearing sealed royal or satrapal authorisations, corroborating the system of authorised journeys.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "achaemenid_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Darius I's foundation charter from Susa (DSf) records that cedar timber was brought from a mountain called Lebanon for his palace, corroborating Persian royal use of Lebanese cedar.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.4.49a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gadatas_letter",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Greek inscription from Magnesia purporting to copy Darius I's letter to Gadatas rebukes the official for exacting tribute from the sacred gardeners of Apollo, implying royal exemption of temple personnel from levies. Its authenticity is disputed, some regarding it as a later forgery.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.4.51a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "persepolis_fortification_archive",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Persepolis Fortification tablets record the issue of grain, wine and animals from royal stores for offerings to several gods, Iranian and Elamite, corroborating royal provision for cults.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "udjahorresnet_statue",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The inscription of Udjahorresnet records that Cambyses restored the temple of Neith at Sais with its revenues and festivals and that Darius I sent him to restore the House of Life, attesting Persian royal support for a subject people's sanctuary and its staff.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.4.57a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.4.58a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.4.61a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.4a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.7a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.9a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.24a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.26a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.29a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.36a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.41a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "persian_yehud_settlement_archaeology",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Archaeological estimates of the population of the Persian province of Yehud range from roughly 15,000 to 30,000 for the fifth and fourth centuries BCE, with sparse occupation in the sixth century. A single return of over 42,000 persons plus servants is therefore difficult to reconcile with the settlement evidence; some scholars take the list as a composite of several waves of return.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.5.43a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.46a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.49a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.50a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.53a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "eshmunazar_sarcophagus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The sarcophagus inscription of Eshmunazar II of Sidon states that the Persian king ('the Lord of Kings') gave Dor and Joppa to the Sidonians, corroborating Sidonian control of the port of Joppa under Persian rule, the port to which the Sidonians and Tyrians brought the cedar.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.5.54a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.57a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.60a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.63a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Assyrian royal inscriptions record the deportation of conquered peoples into the former kingdom of Israel: Sargon II states that he settled people of other lands in Samaria. This corroborates the resettlement policy to which the adversaries appeal. No Assyrian text specifically records a settlement in Samaria under Esarhaddon, generally identified with 'Asbakaphath' (Ezra 4.2 Esarhaddon).",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.5.67a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.5.69a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.6.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.6.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tattannu_tablet",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "A Babylonian document of 502 BCE names Tattannu, governor of Ebir-nari, under Darius I, corroborating the official called Tattenai in Ezra 5.3. 1 Esdras calls him Sisinnes and his province 'Syria and Phoenicia'; the name differs from the cuneiform and Aramaic form, and the provincial name is a Hellenistic designation.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Elephantine papyri include reports and petitions sent to Persian authorities and their replies, with formulas of greeting and address, corroborating the form of an official report to the king about a local temple.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.10a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.6.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_babylonian_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The burnt destruction layer of 587/586 BCE across Iron Age Jerusalem corroborates the destruction of the city by Nebuchadnezzar to which the elders refer; the Temple Mount itself has not been excavated.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cyrus_cylinder",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Cyrus Cylinder records Cyrus' restoration of sanctuaries and return of their gods, the policy within which a decree to rebuild the Jerusalem temple and return its vessels would fall; no copy of such a decree survives outside the biblical tradition.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.20a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.6.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_persia",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Herodotus (1.98) describes the fortified palace of Ecbatana, and Xenophon (Cyropaedia 8.6.22) says that the Persian kings spent the summer there, corroborating Ecbatana in Media as an Achaemenid royal residence where records could be kept.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.25a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.6.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "persepolis_fortification_archive",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Persepolis Fortification tablets record grain, wine and livestock issued from royal stores for offerings to various gods, corroborating royal funding of sacrifices.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.6.31a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "achaemenid_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Darius I's Behistun inscription records that he impaled rebel leaders and ends with curses upon anyone who destroys the inscription, corroborating the penalties and imprecations attached to a royal decree.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.7.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.7.5a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.7.6a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.7.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The so-called Passover papyrus from Elephantine (419 BCE) refers to the fourteenth of Nisan and the seven days of unleavened bread with requirements of purity, attesting the observance of Passover on these dates among Jews of the Persian empire.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.7.14a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.3a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Elephantine petition of 407 BCE names Johanan as high priest in Jerusalem. Since Ezra 10.6 links Ezra with Johanan son of Eliashib (1 Esd 9.1 reads 'Jonas son of Naseibus'), the 'seventh year of Artaxerxes' may refer to Artaxerxes I (458 BCE) or Artaxerxes II (398 BCE); the papyri bear on this disputed question without settling it.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "demotic_chronicle_darius_law",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Demotic Chronicle reports that Darius I had the law of Egypt collected and written down by royal order, the closest external parallel to a Persian king authorising a subject people's ancestral law, as Artaxerxes does for Ezra.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "udjahorresnet_statue",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Udjahorresnet records that Darius I sent him from Elam to Egypt to restore the House of Life, an instance of a Persian king commissioning a native official to restore religious institutions in his homeland.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_persia",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Herodotus (3.84) attests a council of seven leading Persians with special access to the king, corroborating the king's 'seven counsellors'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.16a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.19a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "xanthos_trilingual",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Letoon trilingual stele (337 BCE) records the foundation of a cult with a priest exempted from taxes, ratified by the Persian satrap, corroborating Persian-period exemptions of cult personnel from levies.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "gadatas_letter",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The letter of Darius to Gadatas, preserved in a later inscription of disputed authenticity, rebukes an official for taxing Apollo's sacred gardeners, implying their exemption.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "demotic_chronicle_darius_law",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Demotic Chronicle's report that Darius I had Egyptian law codified under royal authority parallels the royal commission to apply the law of Ezra's God through appointed judges.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.25a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.28a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.41a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.49a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.54a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.60a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.61a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.65a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Fifth-century marriage documents from Elephantine record marriages between Jews and non-Jews, such as that of Mibtahiah to the Egyptian Eshor, attesting the practice of intermarriage within Jewish communities of the Persian empire.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Esd.8.68a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.71a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.75a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.79a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.83a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.8.88a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.8.92a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.3a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.5a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Esd.9.10a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.14a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.18a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.21a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.37a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.38a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.42a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.48a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.49a": {
+   "historical": true,
+   "records": []
+  },
+  "1Esd.9.53a": {
+   "historical": true,
+   "records": []
+  },
+  "PrMan.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "PrMan.1.5a": {
+   "historical": false,
+   "records": []
+  },
+  "PrMan.1.8a": {
+   "historical": false,
+   "records": []
+  },
+  "PrMan.1.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "silent",
+     "claimKind": "historical",
+     "note": "The suppliant's 'iron fetter' alludes to the captivity of Manasseh in 2 Chr 33.11, the setting of this prayer. Esarhaddon's prism inscriptions list 'Manasseh king of Judah' among twenty-two western kings who supplied building materials for his palace at Nineveh, and Ashurbanipal's annals list him among the kings who sent troops for the Egyptian campaign of 667 BCE; both present him as a submissive vassal and record no deportation of him to Babylon. This silence is discussed in scholarship, some proposing a summons connected with the Babylonian revolt of 652-648 BCE, others regarding the captivity as the Chronicler's construction.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "PrMan.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "PrMan.1.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Ps151.1.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Ps151.1.6b": {
+   "historical": true,
+   "records": []
+  },
+  "Ps151.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Ps151.1.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Ps151.1.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Ps151.1.7a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.1.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (5.79-86) narrates the campaign of 217 BCE in which Ptolemy IV Philopator marched from Pelusium with his whole army, accompanied by his sister Arsinoe, and met Antiochus III, who had occupied much of Coele-Syria, near Raphia. This corroborates the setting, the king's sister-consort's presence and the place.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "raphia_decree",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Raphia decree of the Egyptian priests (217 BCE) celebrates Ptolemy IV's victory over Antiochus near Raphia, independently attesting the battle.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.2a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (5.81) reports that before the battle Theodotus the Aetolian entered the Ptolemaic camp by night with two companions, made for the king's tent, and killed his physician Andreas, the king not being in the tent where he usually slept. This corroborates the attempted assassination and the death of another man in the king's place; Polybius does not mention Dositheus or a deliberate substitution.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "dositheus_papyri",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Ptolemaic papyri (CPJ I 127) name Dositheus son of Drimylus as royal secretary of memoranda accompanying Ptolemy III on a journey and as eponymous priest of Alexander and the deified Ptolemies in 222 BCE. This attests a highly placed courtier of that name and patronymic at the start of Philopator's reign; that he was of Jewish birth is stated only here, and his tenure of a priesthood of the dynastic cult is consistent with the text's statement that he abandoned the ancestral laws.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (5.83-86) states that Ptolemy and Arsinoe rode along the line exhorting the troops before the battle, that Antiochus' wing at first routed the Ptolemaic left, and that the Ptolemaic phalanx then won the day with many of the enemy killed and taken prisoner. This corroborates Arsinoe's exhortation, the initial Seleucid success and the outcome; the loosened hair, tears and promise of two minas of gold are not in Polybius.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "raphia_decree",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Raphia decree records that after the victory Ptolemy IV went through the cities of his province, restored sacred images and was generous to the sanctuaries, corroborating his visits and gifts to neighbouring temples. Polybius (5.86-87) also reports his stay of some three months in Coele-Syria receiving the homage of the cities.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "raphia_decree",
+     "relation": "silent",
+     "claimKind": "historical",
+     "note": "Neither the Raphia decree, which lists Ptolemy IV's benefactions to the temples of Syria and Phoenicia, nor Polybius' narrative of his stay in Coele-Syria mentions a visit to Jerusalem or an attempt to enter its temple. Scholars who discuss the historicity of the episode note this silence; many regard the story as modelled on the Heliodorus narrative of 2 Macc 3.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philo_legatio",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Philo (Embassy to Gaius 306-307) states that none may enter the inner sanctuary but the high priest, once a year on the fast day, and that any other, even a priest, who enters is liable to death. This corroborates the rule cited to the king.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.1.16a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.1.22a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.1.25a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.2.2a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.4a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.9a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.13a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.17a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.21a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.2.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_historians",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Polybius (5.34; 14.11-12) describes Ptolemy IV as given over to drinking and amours, neglecting affairs of state and governed by favourites such as Sosibius and Agathocles. This corroborates the portrait of a dissolute king surrounded by a corrupt court.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.2.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "bgu_1211_dionysiac_edict",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "A royal decree preserved on papyrus (BGU VI 1211), generally attributed to Ptolemy IV, orders those who perform Dionysiac initiations in the countryside to come to Alexandria and register, depositing their sacred text under seal. This corroborates Philopator's state concern with the Dionysiac mysteries and his use of registration; it does not compel anyone to be initiated or concern the Jews.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "roman_egypt_laographia",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "In the documentary papyri, laographia denotes chiefly the census-based poll tax of Roman Egypt introduced under Augustus, to which Jews were liable and from which Alexandrian citizens were exempt. The text's linking of registration (laographia) with servile status and its alternative of Alexandrian citizenship correspond closely to conditions after 24 BCE; on this ground some scholars (notably V. Tcherikover) date the book to the early Roman period, while others point to Ptolemaic use of the term for census lists.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.2.31a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.1a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.3a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.8a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.11a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.3.12a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_documentary_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek letters from Ptolemaic Egypt open with the formula 'X to Y, greeting' followed by a wish for the addressee's health and a statement that the writer too is well, the epistolary form of the royal letter here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.3.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "raphia_decree",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Raphia decree records Ptolemy IV's victorious campaign in Asia and his generosity to the sanctuaries of Coele-Syria and Phoenicia, corroborating the letter's claims about the campaign and the endowment of temples; it does not mention Jerusalem.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.3.17a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.3.20a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "claudius_letter_alexandrians",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Claudius' letter to the Alexandrians (41 CE) treats the Jews as a community distinct from the Alexandrian citizen body, living 'in a city not their own' and barred from intruding into the games of the gymnasium. This corroborates the distinction between Jewish status and Alexandrian citizenship that the letter presupposes; the evidence is Roman, and the civic standing of Jews under the Ptolemies is disputed (Josephus, Against Apion 2.35-47, claims civic rights for them from Alexander's time).",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.3.24a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.27a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.3.30a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.4.1a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.4.4a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.4.9a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.4.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "strabo_geography",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Strabo (17.1.16) describes Schedia as the river station on the canal from the Nile to Alexandria where boats paid toll, and (17.1.10) mentions the hippodrome outside the city near the Canopic gate. This corroborates the places named for the confinement of the Jews.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.4.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_census_registers",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Third-century BCE registers from Ptolemaic Egypt list taxpayers by name and household and by fiscal category, including 'Jews', attesting the practice of registering the population by name for the state.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.4.16a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.4.17a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.5.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_against_apion",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Against Apion 2.53-55) tells a closely similar story under Ptolemy VIII Physcon (c. 145 BCE): the king exposed the Jews of Alexandria, bound, to elephants made drunk, but the elephants turned on his friends, and the Jews kept the day as a festival. The account differs in king and date, and scholars debate whether 3 Maccabees has transferred to Philopator a tradition attached to Physcon, or both derive from a common legend.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hellenistic_historians",
+     "relation": "complicates",
+     "claimKind": "material",
+     "note": "Polybius (5.79, 5.84) gives Ptolemy IV seventy-three African elephants at Raphia, against Antiochus' one hundred and two. A herd of five hundred elephants at Alexandria is far beyond any figure attested for the Ptolemaic army.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.5.10a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.5.13a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.5.14a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.18a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.23a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.28a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.5.31a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.36a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.42a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.45a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.5.48a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.1a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.2a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.6.4a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.6.9a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.6.16a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.6.22a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.27a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.30a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.33a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.6.36a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_against_apion",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Against Apion 2.55) states that the Alexandrian Jews kept as a festival the day of their deliverance from the elephants, corroborating a commemorative festival of this kind among Egyptian Jews, though he ascribes the occasion to the reign of Ptolemy VIII.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.6.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_documentary_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Ptolemaic documents date by the Egyptian civil months, including Pachon and Epeiph, corroborating the calendar used. On the Egyptian calendar of thirty-day months, 25 Pachon to 4 Epeiph inclusive is forty days, as the text states.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.6.40a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_documentary_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The opening 'King Ptolemy to the generals ... greeting; we too are in good health, with our children' follows the greeting and health formula of Ptolemaic letters.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.7.3a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.6a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.7.8a": {
+   "historical": false,
+   "records": []
+  },
+  "3Macc.7.10a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.12a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.14a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.16a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.17a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.19a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_proseuche_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek inscriptions from Ptolemaic Egypt record the dedication of Jewish prayer houses (proseuchai) on behalf of the reigning king, the earliest from Schedia under Ptolemy III and Berenice (246-221 BCE). This corroborates the founding and inscribed dedication of a proseuche by an Egyptian Jewish community; no inscription commemorating the events of 3 Maccabees is known.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "3Macc.7.21a": {
+   "historical": true,
+   "records": []
+  },
+  "3Macc.7.23a": {
+   "historical": false,
+   "records": []
+  }
+ },
+ "newSources": [
+  {
+   "key": "achaemenid_royal_inscriptions",
+   "name": "Achaemenid royal inscriptions (Behistun DB; Susa DSf; Persepolis XPh)",
+   "date": "c. 520-338 BCE",
+   "what": "Trilingual royal inscriptions of the Persian kings. Darius I's Behistun inscription lists 23 lands, recounts his accession and the impaling of rebels, and curses whoever damages it; his Susa foundation charter (DSf) records cedar timber brought from Lebanon; with Babylonian dated documents they fix the order Cyrus, Cambyses, Darius I, Xerxes, Artaxerxes I.",
+   "urls": []
+  },
+  {
+   "key": "alexander_historians",
+   "name": "Historians of Alexander (Arrian, Anabasis 2.24)",
+   "date": "Arrian 2nd century CE, from earlier sources",
+   "what": "Arrian reports that after taking Tyre in 332 BCE Alexander sacrificed to Heracles and held a procession and athletic games in the god's precinct.",
+   "urls": []
+  },
+  {
+   "key": "antiochus_iv_coinage",
+   "name": "Coinage of Antiochus IV Epiphanes",
+   "date": "175-164 BCE",
+   "what": "Silver and bronze coins of Antiochus IV, some bearing the legend 'of King Antiochus, God Manifest (Theos Epiphanes)', and later ones 'Bringer of Victory', with Zeus enthroned holding Nike on the reverse.",
+   "urls": []
+  },
+  {
+   "key": "aretas_elusa_inscription",
+   "name": "Nabataean inscription from Elusa (Halutza) naming Aretas, king of the Nabataeans",
+   "date": "probably 2nd century BCE (dating disputed)",
+   "what": "Nabataean Aramaic inscription from Elusa in the Negev naming 'Aretas king of the Nabataeans', commonly taken as the earliest epigraphic attestation of a Nabataean king and identified with Aretas I.",
+   "urls": []
+  },
+  {
+   "key": "aristobulus_fragments",
+   "name": "Fragments of Aristobulus, Jewish philosopher of Alexandria",
+   "date": "2nd century BCE",
+   "what": "Fragments of a Jewish philosophical work preserved by Clement of Alexandria and Eusebius (Praeparatio Evangelica 7.14; 8.10; 13.12), addressed to a King Ptolemy, identified by the Christian writers as Ptolemy VI Philometor.",
+   "urls": []
+  },
+  {
+   "key": "arshama_letters",
+   "name": "Aramaic letters of Arshama, satrap of Egypt (Bodleian Library)",
+   "date": "late 5th century BCE",
+   "what": "Aramaic letters on leather of the Persian satrap Arshama and his officials, including a travel authorisation (TAD A6.9) ordering officials on the route to supply rations to his steward and party.",
+   "urls": []
+  },
+  {
+   "key": "ash_execution_sources",
+   "name": "Ctesias and Valerius Maximus on Persian execution by ashes",
+   "date": "Ctesias c. 390 BCE (in Photius' epitome); Valerius Maximus c. 30 CE",
+   "what": "Ctesias' Persica as epitomised by Photius reports Persian executions by casting the condemned into ashes, and Valerius Maximus (9.2 ext. 6) describes an enclosure filled with ashes and a beam from which Darius Ochus' victims fell to their death.",
+   "urls": []
+  },
+  {
+   "key": "astronomical_diaries",
+   "name": "Babylonian Astronomical Diaries (Sachs-Hunger)",
+   "date": "652-61 BCE",
+   "what": "Cuneiform nightly records of celestial observations from Babylon with monthly notes of prices, river levels and political events; for 168 BCE they report Antiochus IV's march through Egypt, and for 164 BCE notices bearing on the king.",
+   "urls": []
+  },
+  {
+   "key": "babylonian_chronicles",
+   "name": "Babylonian Chronicles (Grayson ABC 3, 5, 7)",
+   "date": "tablets of the Neo-Babylonian and Persian periods recording events c. 616-539 BCE",
+   "what": "Year-by-year Akkadian chronicles from Babylon, chiefly in the British Museum: the Fall of Nineveh Chronicle (ABC 3, BM 21901) on the Egyptian army at Harran in 609 BCE; the Chronicle of the early years of Nebuchadnezzar II (ABC 5, BM 21946) on Carchemish (605), the western campaigns and the capture of Jerusalem on 2 Adar 597 BCE; and the Nabonidus Chronicle (ABC 7, BM 35382) on Cyrus' entry into Babylon in 539 BCE.",
+   "urls": []
+  },
+  {
+   "key": "babylonian_seleucid_king_list",
+   "name": "Babylonian King List of the Hellenistic period (BM 35603) and Seleucid-era Babylonian dating formulae",
+   "date": "Seleucid period, after 171 BCE; dated documents throughout the Seleucid era",
+   "what": "Cuneiform list from Babylon giving the reigns of the Macedonian and Seleucid kings by Seleucid era. It records the accession of Antiochus IV after Seleucus IV, the death of Antiochus IV reported in Kislev of year 148 SE (November/December 164 BCE), and the co-regencies by which reigning kings associated a son with themselves; Babylonian documents are likewise dated by such joint reigns.",
+   "urls": []
+  },
+  {
+   "key": "beth_zur_excavations",
+   "name": "Beth-zur (Khirbet et-Tubeiqa) excavations",
+   "date": "excavated 1931 and 1957; Hellenistic fortress phases 2nd century BCE",
+   "what": "Excavations by O. R. Sellers and W. F. Albright at the hilltop site north of Hebron on the border of Judea and Idumea, revealing a fortress rebuilt in several Hellenistic phases with coins of Antiochus IV and later Seleucid kings.",
+   "urls": []
+  },
+  {
+   "key": "bgu_1211_dionysiac_edict",
+   "name": "Edict of Ptolemy IV on Dionysiac initiators (BGU VI 1211)",
+   "date": "late 3rd century BCE",
+   "what": "Papyrus copy of a royal decree ordering those who perform initiations for Dionysus in the countryside to come to Alexandria within a fixed time and register, declaring from whom they received the rites and depositing their sacred text under seal.",
+   "urls": []
+  },
+  {
+   "key": "claudius_letter_alexandrians",
+   "name": "Letter of Claudius to the Alexandrians (P. Lond. VI 1912)",
+   "date": "41 CE",
+   "what": "Papyrus copy of Claudius' edict to the Alexandrians, which orders them to let the Jews keep their customs and the Jews not to intrude into the gymnasiarchic and kosmetic games, enjoying their own goods 'in a city not their own'.",
+   "urls": []
+  },
+  {
+   "key": "cyrus_cylinder",
+   "name": "Cyrus Cylinder (British Museum 90920)",
+   "date": "539-538 BCE",
+   "what": "Babylonian building inscription of Cyrus II found at Babylon. It states that Marduk chose Cyrus, who entered Babylon without battle, and records that Cyrus returned the gods of various cities to their sanctuaries and gathered their former inhabitants and returned them to their dwellings.",
+   "urls": []
+  },
+  {
+   "key": "demotic_chronicle_darius_law",
+   "name": "Demotic Chronicle, verso (Papyrus Bibliothèque nationale 215): Darius I's collection of Egyptian law",
+   "date": "3rd century BCE text reporting events of c. 519-503 BCE",
+   "what": "A Demotic text stating that Darius I ordered his satrap of Egypt to assemble wise men to write down the law of Egypt as it was until the forty-fourth year of Amasis, copied in Aramaic and Demotic.",
+   "urls": []
+  },
+  {
+   "key": "dositheus_papyri",
+   "name": "Papyri naming Dositheus son of Drimylus (CPJ I 127)",
+   "date": "c. 240-222 BCE",
+   "what": "Ptolemaic papyri naming Dositheus son of Drimylus as a royal hypomnematographos (secretary of memoranda) accompanying Ptolemy III, and as eponymous priest of Alexander and the Theoi Adelphoi in 222 BCE.",
+   "urls": []
+  },
+  {
+   "key": "egyptian_proseuche_inscriptions",
+   "name": "Dedicatory inscriptions of Jewish prayer houses (proseuchai) in Ptolemaic Egypt",
+   "date": "3rd-1st century BCE",
+   "what": "Greek inscriptions (Horbury and Noy, Jewish Inscriptions of Graeco-Roman Egypt) recording Jewish dedications of proseuchai on behalf of the reigning Ptolemy, the earliest from Schedia under Ptolemy III and Berenice (246-221 BCE).",
+   "urls": []
+  },
+  {
+   "key": "eshmunazar_sarcophagus",
+   "name": "Sarcophagus inscription of Eshmunazar II, king of Sidon (Louvre AO 4806)",
+   "date": "early 5th century BCE",
+   "what": "Phoenician inscription stating that 'the Lord of Kings', the Persian king, gave the Sidonians Dor and Joppa, the lands of grain in the plain of Sharon.",
+   "urls": []
+  },
+  {
+   "key": "eupolemus_fragments",
+   "name": "Fragments of Eupolemus, Jewish historian",
+   "date": "c. 158/157 BCE",
+   "what": "Fragments of a Greek history of the Jewish kings preserved by Alexander Polyhistor through Clement and Eusebius (Praeparatio Evangelica 9.26-34), whose chronology is reckoned to the fifth year of Demetrius I.",
+   "urls": []
+  },
+  {
+   "key": "gadatas_letter",
+   "name": "Letter of Darius to Gadatas (Magnesia on the Maeander)",
+   "date": "inscription of the Roman period purporting to copy a letter of Darius I",
+   "what": "Greek inscription from Magnesia purporting to give Darius I's rebuke of his official Gadatas for exacting tribute from the sacred gardeners of Apollo, contrary to the king's ancestral regard for the god; its authenticity is disputed.",
+   "urls": []
+  },
+  {
+   "key": "greek_historians_persia",
+   "name": "Greek historians of Persia (Herodotus; Xenophon)",
+   "date": "Herodotus c. 430 BCE; Xenophon early 4th century BCE",
+   "what": "Herodotus lists twenty tribute districts (3.89-97), describes royal banquets (9.110), the council of seven Persians (3.84), Ecbatana (1.98) and the oil well of Ardericca near Susa worked for the king (6.119); Xenophon describes royal gifts of robes, torques and horses, the title 'kinsmen' of the king and Ecbatana as royal residence (Cyropaedia 1.4.27; 8.2.8; 8.6.22; Anabasis 1.2.27).",
+   "urls": []
+  },
+  {
+   "key": "hefzibah_inscription",
+   "name": "Hefzibah inscription (dossier of Ptolemy son of Thraseas)",
+   "date": "c. 202-195 BCE",
+   "what": "Greek stele from near Scythopolis (Beth-shean) preserving letters of Antiochus III and memoranda of Ptolemy son of Thraseas, 'strategos and high priest' of Coele-Syria and Phoenicia, on his villages.",
+   "urls": []
+  },
+  {
+   "key": "heliodorus_stele",
+   "name": "Heliodorus Stele (dossier of Seleucus IV's correspondence)",
+   "date": "178 BCE",
+   "what": "Greek inscribed stele, probably from Maresha, now in the Israel Museum (ed. H. M. Cotton and M. Wörrle, ZPE 159, 2007). It preserves a letter of Seleucus IV to his chief minister Heliodorus, addressed 'to his brother', with covering letters, appointing Olympiodoros to oversee the sanctuaries of Coele-Syria and Phoenicia.",
+   "urls": []
+  },
+  {
+   "key": "hellenistic_historians",
+   "name": "Greek and Roman historians of the Hellenistic kingdoms (Polybius; Diodorus Books 28-34/35; Livy Books 38-45; Appian, Syriaca)",
+   "date": "Polybius c. 150-120 BCE; Diodorus c. 60-30 BCE; Livy c. 27 BCE-17 CE; Appian c. 150 CE",
+   "what": "Narrative histories of the Seleucid and Ptolemaic kingdoms. Polybius, a contemporary of Antiochus IV and a friend of Demetrius I, describes the battle of Raphia (5.79-86), Ptolemy IV's court (5.34), the Peace of Apamea (21.42-45), Antiochus IV's character, Daphne procession and temple-robbing (26.1; 30.25-26), the Roman ultimatum at Eleusis (29.27), Antiochus' death at Tabae (31.9) and Demetrius' escape from Rome (31.11-15); the later writers survive partly in fragments and epitomes.",
+   "urls": []
+  },
+  {
+   "key": "jehoiachin_ration_tablets",
+   "name": "Jehoiachin ration tablets (Babylon)",
+   "date": "c. 595-570 BCE (one dated 592 BCE)",
+   "what": "Administrative oil-ration lists from Babylon, now in the Vorderasiatisches Museum, Berlin (e.g. VAT 16378), listing 'Ya'u-kinu, king of the land of Yahudu' and five sons of the king of Judah among captives receiving rations.",
+   "urls": []
+  },
+  {
+   "key": "jerusalem_babylonian_destruction",
+   "name": "Babylonian destruction layer in Jerusalem",
+   "date": "587/586 BCE",
+   "what": "A widespread burnt destruction at the end of the Iron Age in the City of David (Stratum 10, 'Burnt Room', 'House of the Bullae'), the Jewish Quarter, the Givati Parking Lot and Mount Zion.",
+   "urls": []
+  },
+  {
+   "key": "josephus_against_apion",
+   "name": "Flavius Josephus, Against Apion",
+   "date": "c. 95-100 CE",
+   "what": "Apologetic work in two books. In 2.83-84 Josephus lists pagan historians (Polybius, Strabo, Nicolaus of Damascus, Timagenes, Castor, Apollodorus) who said that Antiochus IV plundered the Jerusalem temple for want of money; in 2.35-47 he defends the civic standing of the Alexandrian Jews; in 2.53-55 he tells of Ptolemy VIII Physcon exposing the Jews of Alexandria to drunken elephants and of the festival they kept for their deliverance.",
+   "urls": []
+  },
+  {
+   "key": "josephus_war",
+   "name": "Flavius Josephus, The Jewish War",
+   "date": "c. 75-79 CE",
+   "what": "Josephus' history of the war of 66-70 CE, with a prefatory survey of Jewish history from Antiochus IV (1.31-36), including an account of the strife between Onias and the Tobiads and of Onias' flight to Ptolemy Philometor and the founding of the temple at Leontopolis (1.33; 7.423-432).",
+   "urls": []
+  },
+  {
+   "key": "lachish_letters",
+   "name": "Lachish ostraca (Lachish Letters)",
+   "date": "c. 589-586 BCE",
+   "what": "Hebrew ostraca from the gate of Tel Lachish (Level II), among them Letter 3 reporting that the commander Coniah son of Elnathan went down to Egypt, attesting Judahite contacts with Egypt on the eve of the Babylonian siege.",
+   "urls": []
+  },
+  {
+   "key": "megillat_taanit",
+   "name": "Megillat Ta'anit (Scroll of Fasts)",
+   "date": "1st century CE (Aramaic list; later Hebrew scholion)",
+   "what": "Aramaic list of days on which fasting was forbidden because of joyful events, including 'the day of Nicanor' on 13 Adar and the eight days of dedication from 25 Kislev.",
+   "urls": []
+  },
+  {
+   "key": "mount_gerizim_excavations",
+   "name": "Mount Gerizim sacred precinct excavations (Y. Magen)",
+   "date": "5th century BCE - c. 110 BCE",
+   "what": "Excavations on the summit of Mount Gerizim revealing a Samaritan sacred precinct of the Persian period, enlarged in the early second century BCE, with thousands of coins including issues of Antiochus IV, and destroyed by John Hyrcanus in the late second century BCE.",
+   "urls": []
+  },
+  {
+   "key": "persepolis_fortification_archive",
+   "name": "Persepolis Fortification Archive",
+   "date": "c. 509-493 BCE",
+   "what": "Thousands of Elamite and Aramaic administrative tablets from Persepolis recording rations, travel provisions issued on sealed authorisations, offerings supplied from royal stores to several gods, and the names and titles of officials, including treasurers, under Darius I.",
+   "urls": []
+  },
+  {
+   "key": "persian_yehud_settlement_archaeology",
+   "name": "Archaeological surveys and excavations of Persian-period Yehud",
+   "date": "c. 539-332 BCE",
+   "what": "Surveys and excavations (summarised by O. Lipschits, C. Carter, I. Finkelstein and others) showing a small, sparsely settled province, with estimates of total population of roughly 15,000-30,000.",
+   "urls": []
+  },
+  {
+   "key": "philo_legatio",
+   "name": "Philo of Alexandria, Embassy to Gaius (Legatio ad Gaium)",
+   "date": "c. 41 CE",
+   "what": "Philo's account of the Alexandrian Jewish embassy to Gaius, including (306-307) the rule that only the high priest enters the inner sanctuary, once a year, on pain of death for any other.",
+   "urls": []
+  },
+  {
+   "key": "ptolemaic_census_registers",
+   "name": "Ptolemaic household and tax registers (Clarysse and Thompson, Counting the People)",
+   "date": "3rd century BCE",
+   "what": "Demotic and Greek registers listing taxpayers by name, household and ethnic or fiscal category (including 'Hellenes' and 'Jews') for the salt tax and other levies in Ptolemaic Egypt.",
+   "urls": []
+  },
+  {
+   "key": "ptolemaic_documentary_papyri",
+   "name": "Ptolemaic documentary papyri (letters and dated documents)",
+   "date": "3rd-1st century BCE",
+   "what": "Greek letters and documents from Ptolemaic Egypt, such as those of the Zenon archive, which open with the formula 'X to Y, greeting' with a health wish ('if you are well, it would be good; I too am well') and date by regnal year and the Egyptian months (Pachon, Payni, Epeiph).",
+   "urls": []
+  },
+  {
+   "key": "raphia_decree",
+   "name": "Raphia decree of the Egyptian priests (Memphis synod)",
+   "date": "217 BCE",
+   "what": "Trilingual priestly decree, preserved on stelae from Pithom (Tell el-Maskhuta) and Memphis, honouring Ptolemy IV for his victory over Antiochus III at Raphia, and recording that he then went through the cities of Syria and Phoenicia, restored sacred images and was generous to their sanctuaries.",
+   "urls": []
+  },
+  {
+   "key": "roman_egypt_laographia",
+   "name": "Laographia (poll-tax registration) in the papyri of Egypt",
+   "date": "term used in Roman Egypt from c. 24 BCE; earlier Ptolemaic usage limited",
+   "what": "Documentary papyri in which laographia denotes the census-based poll tax of Roman Egypt, from which Greek citizens of Alexandria were exempt and to which Egyptians and Jews were liable; the term's Ptolemaic usage is sparse and disputed.",
+   "urls": []
+  },
+  {
+   "key": "rosetta_stone",
+   "name": "Rosetta Stone (Memphis decree of Ptolemy V; British Museum EA 24)",
+   "date": "196 BCE",
+   "what": "Trilingual priestly decree honouring Ptolemy V. It records the monthly celebration of the king's birthday and accession day and establishes festivals in his honour throughout the temples of Egypt.",
+   "urls": []
+  },
+  {
+   "key": "strabo_geography",
+   "name": "Strabo, Geography",
+   "date": "c. 7 BCE-23 CE",
+   "what": "Greek geographical work describing the grove of Daphne near Antioch with its sanctuary and asylum (16.2.6), Alexandria with its hippodrome and the river station of Schedia (17.1.10, 17.1.16), and the naphtha springs of Babylonia (16.1.15).",
+   "urls": []
+  },
+  {
+   "key": "tattannu_tablet",
+   "name": "Babylonian tablet naming Tattannu, governor of Ebir-nari",
+   "date": "502 BCE (20th year of Darius I)",
+   "what": "A Babylonian legal document naming a servant of 'Ta-at-tan-ni, governor (pāḫat) of Ebir-nāri' (Beyond the River), attesting an official of that name and title, and the Persian designation of the province, under Darius I.",
+   "urls": []
+  },
+  {
+   "key": "tel_gezer_hellenistic",
+   "name": "Tel Gezer Hellenistic remains and boundary inscriptions",
+   "date": "2nd century BCE",
+   "what": "Hellenistic fortifications and houses at Tel Gezer, with bilingual boundary stones, from the period after Simon the Hasmonean took Gazara in 142 BCE; before that it was a Seleucid stronghold.",
+   "urls": []
+  },
+  {
+   "key": "tel_maresha",
+   "name": "Tel Maresha (Marisa) excavations",
+   "date": "Persian to Hasmonean periods; destroyed c. 112-108 BCE",
+   "what": "Excavations of the Hellenistic city of Marisa in the southern Judean Shephelah, with Idumean, Sidonian and other inhabitants, painted tombs of a Sidonian colony and ostraca in Aramaic and Greek, showing Marisa as the chief town of Idumea in the third and second centuries BCE.",
+   "urls": []
+  },
+  {
+   "key": "tobiad_araq_el_emir",
+   "name": "'Araq el-Emir (Qasr el-'Abd) and the Tobiads of the Zenon papyri",
+   "date": "Zenon papyri c. 259 BCE; Qasr el-'Abd early 2nd century BCE",
+   "what": "The Zenon papyri of the mid-third century BCE name Toubias as a magnate commanding a military settlement in the Ammanitis; at 'Araq el-Emir in Transjordan the name 'Tobiah' is cut beside cave entrances and the palace of Qasr el-'Abd stands, which Josephus (Antiquities 12.230-233) attributes to Hyrcanus the Tobiad.",
+   "urls": []
+  },
+  {
+   "key": "udjahorresnet_statue",
+   "name": "Naophorous statue of Udjahorresnet (Vatican, Museo Gregoriano Egizio 22690)",
+   "date": "c. 519-518 BCE",
+   "what": "Egyptian autobiographical inscription of an official of Cambyses and Darius I, recording that Cambyses restored the temple of Neith at Sais with its revenues and festivals and that Darius sent him to Egypt to restore the House of Life.",
+   "urls": []
+  },
+  {
+   "key": "xanthos_trilingual",
+   "name": "Letoon trilingual stele of Xanthos",
+   "date": "337 BCE",
+   "what": "Lycian, Greek and Aramaic decree from the Letoon establishing a cult with an endowment and a priest exempted from taxes, ratified by the Persian satrap Pixodarus.",
+   "urls": []
+  },
+  {
+   "key": "yavneh_yam_inscription",
+   "name": "Yavneh-Yam (harbour of Jamnia) Seleucid inscription",
+   "date": "163 BCE",
+   "what": "Greek inscription found at Yavneh-Yam (ed. B. Isaac, IEJ 41, 1991) recording a petition of the Sidonians at the harbour of Jamnia to Antiochus V Eupator and the king's reply, attesting the harbour community and Seleucid administration there in the 160s BCE.",
+   "urls": []
+  }
+ ]
+}

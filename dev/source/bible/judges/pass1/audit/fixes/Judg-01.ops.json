@@ -1,0 +1,117 @@
+{
+ "unit": "Judg-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Judg.1.1a",
+   "field": "claim",
+   "value": "YHWH, answering the Israelites' inquiry after Joshua's death as to who should go up first against the Canaanite, declares that Judah shall go up and that He has given the land into Judah's hand.",
+   "reason": "The entry is typed as YHWH's speech (1:2); the claim now presents YHWH's answer, with the narrated inquiry of 1:1 as its frame."
+  },
+  {
+   "op": "set",
+   "id": "Judg.1.34a",
+   "field": "claim",
+   "value": "The narrator states that the Amorites pressed the Danites into the hill country, not letting them come down to the valley; the Amorites persisted in dwelling in Har-heres, Aijalon and Shaalbim, but the hand of the house of Joseph was heavy and they became forced labour; and he gives the Amorite border from the ascent of Akrabbim.",
+   "reason": "Judg 1:35 joins the clauses with wayyiqtol (וַתִּכְבַּד ... וַיִּהְיוּ) and has no temporal \"until\"."
+  },
+  {
+   "op": "set",
+   "id": "Judg.2.1a",
+   "field": "ambiguity",
+   "value": "The text does not identify the messenger further; the {P} break stands within 2.1 between the arrival and the speech. אַעֲלֶה is a prefix form standing in a past sequence with וָאָבִיא and וָאֹמַר; it is read as past reference, but the form itself is unusual.",
+   "reason": "The prefix form אַעֲלֶה rendered as past \"I brought\" is unusual and is now noted."
+  },
+  {
+   "op": "renote",
+   "id": "Judg.2.1a",
+   "ref": "Gen.17.7",
+   "note": "לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם (Judg 2:1) / אֶת־בְּרִיתִי ... לִבְרִית עוֹלָם (Gen 17:7): shared בְּרִיתִי with עוֹלָם",
+   "reason": "The previous note quoted לְעוֹלָם as if in Gen 17:7, which has לִבְרִית עוֹלָם; both forms are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Judg.2.3a",
+   "field": "claim",
+   "value": "Speaking for YHWH, the messenger states in YHWH's words \"and I also said\" that He will not drive the nations out before Israel, that they will be \"for sides\" to Israel, and that their gods will be a snare to them.",
+   "reason": "וְגַם אָמַרְתִּי is a past-tense \"I also said\" and the verse gives no causal \"because of Israel's disobedience\"; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "Judg.2.3a",
+   "field": "ambiguity",
+   "value": "וְגַם אָמַרְתִּי may recall an earlier conditional warning (cf. Num 33:55; Josh 23:13) or pronounce the sentence now; the text does not decide.",
+   "reason": "The two readings of the perfect אָמַרְתִּי are recorded, in line with the entry's own links to Num 33:55 and Josh 23:13."
+  },
+  {
+   "op": "set",
+   "id": "Judg.2.18a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וְהִשְׁחִיתוּ מֵאֲבוֹתָם",
+    "note": "comparative min: each generation acted more corruptly than their fathers"
+   },
+   "reason": "The comparative וְהִשְׁחִיתוּ מֵאֲבוֹתָם ranks the later generation below their fathers and is recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Judg.4.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Deborah",
+     "of": "Barak",
+     "ref": "Judg.4.9",
+     "note": "אֶפֶס כִּי לֹא תִהְיֶה תִּפְאַרְתְּךָ עַל־הַדֶּרֶךְ: the glory of the way will not be his; the text states this after Barak's condition without giving a reason"
+    }
+   ],
+   "reason": "אֶפֶס כִּי introduces a restriction and the text ties it to no stated reason, so the note no longer attributes it to Barak's condition."
+  },
+  {
+   "op": "set",
+   "id": "Judg.5.12a",
+   "field": "claim",
+   "value": "The singers summon Deborah to awake and utter a song and Barak to arise and lead away his captives, and state that a remnant came down to the nobles and YHWH's people came down for me among the warriors.",
+   "reason": "Judg 5:13 reads יְרַד־לִי (\"for me\"), not \"for him\"."
+  },
+  {
+   "op": "set",
+   "id": "Judg.5.14a",
+   "field": "claim",
+   "value": "The singers declare that men of Ephraim, Benjamin, Machir, Zebulun and Issachar came down, Issachar's princes with Deborah and Barak into the valley, Zebulun's contingent bearing the scribe's staff; they then note great resolves of heart (חִקְקֵי־לֵב) among the clans of Reuben.",
+   "reason": "Judg 5:15 reads חִקְקֵי־לֵב (\"resolves of heart\"); \"searchings of heart\" renders חִקְרֵי־לֵב of 5:16."
+  },
+  {
+   "op": "set",
+   "id": "Judg.5.14a",
+   "field": "ambiguity",
+   "value": "שֵׁבֶט סֹפֵר: whether the scribe's staff marks muster-officers or writing is not stated. 5:15 reads חִקְקֵי־לֵב and 5:16 חִקְרֵי־לֵב for the clans of Reuben; the text does not explain the difference.",
+   "reason": "The difference between 5:15 and 5:16 is now noted in the entry."
+  },
+  {
+   "op": "set",
+   "id": "Judg.6.14a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "אַלְפִּי הַדַּל בִּמְנַשֶּׁה וְאָנֹכִי הַצָּעִיר בְּבֵית אָבִי",
+    "note": "superlatives formed by the article with a בְּ-phrase: the weakest clan in Manasseh, the least in his father's house; הַצָּעִיר may instead denote birth order (youngest)"
+   },
+   "reason": "Gideon uses superlative constructions to rank his clan and himself, which is recorded as a ranking with the birth-order reading of הַצָּעִיר noted."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.1.30a",
+   "finding": "EX9: Judg 1:30 ENG stray colon \"nor the: inhabitants\".",
+   "reason": "The current English line reads \"nor the inhabitants of Nahalol\" with no colon; the slip is no longer present."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.3.24a",
+   "finding": "EX10: Judg 3:24 ENG stray comma \"and they, said\".",
+   "reason": "The current English line reads \"and they said\" with no comma; the slip is no longer present."
+  }
+ ],
+ "unitemised": []
+}

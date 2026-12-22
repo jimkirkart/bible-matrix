@@ -1,0 +1,4527 @@
+[
+{
+"id": "Acts.21.37a",
+"ref": "Acts.21.37",
+"end": "Acts.21.40",
+"heb": "οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος … Ἐγὼ ἄνθρωπος μέν εἰμι Ἰουδαῖος, Ταρσεὺς τῆς Κιλικίας, οὐκ ἀσήμου πόλεως πολίτης",
+"gloss": "Are you not then the Egyptian … I am a Jewish man, a Tarsian of Cilicia, a citizen of no insignificant city",
+"claim": "The tribune, surprised that Paul speaks Greek, asks whether he is the Egyptian who earlier stirred up and led four thousand sicarii into the desert; Paul declares he is a Jew of Tarsus in Cilicia, citizen of no insignificant city, and asks to speak; permitted, he motioned to the people and addressed them in the Hebrew dialect.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the tribune",
+"evaluations": [
+{
+"evaluator": "the tribune",
+"of": "Paul",
+"ref": "Acts.21.38",
+"note": "suspected of being the Egyptian insurrectionist"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+},
+"setting": "Jerusalem, steps of the barracks.",
+"metaCandidate": "The Egyptian prophet and the sicarii (Josephus, War 2.254-263; Ant. 20.169-172); Tarsus",
+"ambiguity": "'Hebrew dialect' is not specified further (Hebrew or Aramaic).",
+"keyTerms": [
+{
+"lemma": "Αἰγύπτιος",
+"gloss": "Egyptian"
+},
+{
+"lemma": "σικάριος",
+"gloss": "assassin"
+},
+{
+"lemma": "πολίτης",
+"gloss": "citizen"
+},
+{
+"lemma": "Ἑβραΐς",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "Acts.22.1a",
+"ref": "Acts.22.1",
+"end": "Acts.22.2",
+"heb": "ἀκούσατέ μου τῆς πρὸς ὑμᾶς νυνὶ ἀπολογίας … μᾶλλον παρέσχον ἡσυχίαν",
+"gloss": "hear my defence to you now … they gave more quiet",
+"claim": "Paul asks the brothers and fathers to hear his defence; the narrator states that hearing him address them in the Hebrew dialect they became even quieter.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Jerusalem crowd (brothers and fathers)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+},
+"setting": "Jerusalem, barracks steps.",
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον παρέσχον ἡσυχίαν",
+"note": "comparative: greater quiet on hearing the Hebrew dialect than before"
+},
+"keyTerms": [
+{
+"lemma": "ἀπολογία",
+"gloss": "defence"
+},
+{
+"lemma": "ἡσυχία",
+"gloss": "quiet"
+}
+]
+},
+{
+"id": "Acts.22.3a",
+"ref": "Acts.22.3",
+"end": "Acts.22.5",
+"heb": "Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ παρὰ τοὺς πόδας Γαμαλιήλ … ἄξων καὶ τοὺς ἐκεῖσε ὄντας δεδεμένους εἰς Ἰερουσαλὴμ ἵνα τιμωρηθῶσιν",
+"gloss": "I am a Jewish man, born in Tarsus of Cilicia, but brought up in this city at the feet of Gamaliel … to bring also those who were there bound to Jerusalem so that they might be punished",
+"claim": "Paul declares that he is a Jew born in Tarsus, raised in Jerusalem at Gamaliel's feet, trained strictly in the ancestral law, zealous for God as they are; that he persecuted this Way to death, binding men and women, as the high priest and council can testify, from whom he received letters to Damascus to bring prisoners to Jerusalem for punishment.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Jerusalem crowd",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "himself",
+"ref": "Acts.22.3",
+"note": "ζηλωτὴς ὑπάρχων τοῦ θεοῦ"
+},
+{
+"evaluator": "Paul",
+"of": "the crowd",
+"ref": "Acts.22.3",
+"note": "zealous for God καθὼς πάντες ὑμεῖς ἐστε σήμερον"
+}
+],
+"subject": [
+"humanity",
+"law",
+"history_geography"
+],
+"form": {
+"label": "defence speech",
+"criterion": "first-person autobiographical narrative within an ἀπολογία"
+},
+"setting": "Jerusalem, barracks steps.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τιμωρηθῶσιν",
+"gloss": "so that they might be punished",
+"class": "purpose",
+"who": "Paul (formerly)"
+}
+],
+"links": [
+{
+"ref": "Acts.5.34",
+"type": "callback",
+"note": "the name Γαμαλιήλ",
+"to": [
+"Acts.5.33a"
+]
+},
+{
+"ref": "Acts.9.2",
+"type": "back_reference",
+"note": "letters (ἐπιστολάς) to Damascus to bring prisoners δεδεμένους to Jerusalem",
+"to": [
+"Acts.9.1a"
+]
+}
+],
+"metaCandidate": "Gamaliel the Elder (rabbinic tradition; Josephus on his son Simeon)",
+"keyTerms": [
+{
+"lemma": "ζηλωτής",
+"gloss": "zealot"
+},
+{
+"lemma": "ἀκρίβεια",
+"gloss": "strictness"
+},
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+}
+]
+},
+{
+"id": "Acts.22.6a",
+"ref": "Acts.22.6",
+"end": "Acts.22.8",
+"heb": "Σαοὺλ Σαούλ, τί με διώκεις; … Ἐγώ εἰμι Ἰησοῦς ὁ Ναζωραῖος ὃν σὺ διώκεις",
+"gloss": "Saul, Saul, why do you persecute me? … I am Jesus the Nazarene whom you persecute",
+"claim": "Paul recounts that near Damascus at midday a great light from heaven shone around him, he fell and heard a voice asking why Saul persecuted him; asked who he was, the voice declared 'I am Jesus the Nazarene whom you persecute'.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": "Paul (recounting)"
+},
+"addressee": "Saul (Paul)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "vision report",
+"criterion": "heavenly light and voice reported in first person"
+},
+"setting": "Road to Damascus, midday; recounted in Jerusalem.",
+"links": [
+{
+"ref": "Acts.9.4",
+"type": "repetition",
+"note": "'Σαοὺλ Σαούλ, τί με διώκεις;' verbatim",
+"to": [
+"Acts.9.3a"
+]
+},
+{
+"ref": "Acts.9.5",
+"type": "repetition",
+"note": "'Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις'; here with ὁ Ναζωραῖος",
+"to": [
+"Acts.9.3a"
+]
+},
+{
+"ref": "Acts.26.14",
+"type": "repetition",
+"note": "same question in the later retelling",
+"to": [
+"Acts.26.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "φωνή",
+"gloss": "voice"
+},
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+},
+{
+"lemma": "Ναζωραῖος",
+"gloss": "Nazarene"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.22.6a -> Acts.9.5: ὁ Ναζωραῖος"
+]
+},
+{
+"id": "Acts.22.9a",
+"ref": "Acts.22.9",
+"end": "Acts.22.11",
+"heb": "οἱ δὲ σὺν ἐμοὶ ὄντες τὸ μὲν φῶς ⸀ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν τοῦ λαλοῦντός μοι … κἀκεῖ σοι λαληθήσεται περὶ πάντων ὧν τέτακταί σοι ποιῆσαι",
+"gloss": "those with me saw the light but did not hear the voice of the one speaking to me … and there you will be told about all that has been appointed for you to do",
+"claim": "Paul recounts that his companions saw the light but did not hear the voice of the one speaking; asked what to do, the Lord told him to go into Damascus where he would be told all that was appointed for him; blinded by the glory of the light, he was led by hand into Damascus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Jerusalem crowd",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "defence speech",
+"criterion": "first-person narrative within an ἀπολογία"
+},
+"setting": "Road to Damascus; recounted in Jerusalem.",
+"links": [
+{
+"ref": "Acts.9.7",
+"type": "repetition",
+"note": "the companions: 9.7 'ἀκούοντες μὲν τῆς φωνῆς, μηδένα δὲ θεωροῦντες' vs 22.9 'τὸ μὲν φῶς ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν'",
+"to": [
+"Acts.9.7a"
+]
+},
+{
+"ref": "Acts.9.6",
+"type": "repetition",
+"note": "'λαληθήσεταί σοι ὅ τι σε δεῖ ποιεῖν'",
+"to": [
+"Acts.9.3a"
+]
+}
+],
+"divergence": "22.9 the Byzantine tradition adds 'καὶ ἔμφοβοι ἐγένοντο' (unverified).",
+"ambiguity": "Whether ἀκούω with the accusative here (did not 'understand' the voice) and with the genitive in Acts.9.7 differ in sense is not settled by the text.",
+"keyTerms": [
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "τάσσω",
+"gloss": "appoint"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "Acts.22.12a",
+"ref": "Acts.22.12",
+"end": "Acts.22.16",
+"heb": "Ὁ θεὸς τῶν πατέρων ἡμῶν προεχειρίσατό σε γνῶναι τὸ θέλημα αὐτοῦ καὶ ἰδεῖν τὸν δίκαιον καὶ ἀκοῦσαι φωνὴν ἐκ τοῦ στόματος αὐτοῦ, ὅτι ἔσῃ μάρτυς αὐτῷ πρὸς πάντας ἀνθρώπους … βάπτισαι καὶ ἀπόλουσαι τὰς ἁμαρτίας σου",
+"gloss": "The God of our fathers has appointed you to know his will and to see the Righteous One and to hear a voice from his mouth, for you will be a witness for him to all people … be baptized and wash away your sins",
+"claim": "Paul recounts that Ananias, devout according to the law and well attested by all the Jews there, came and restored his sight, and told him that the God of their fathers appointed him to know his will, see the Righteous One and hear his voice, because he would be his witness to all people, and told him to be baptized and wash away his sins calling on his name.",
+"speaker": {
+"type": "human",
+"name": "Ananias",
+"mediator": "Paul (recounting)"
+},
+"addressee": "Saul (Paul)",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Ananias",
+"ref": "Acts.22.12",
+"note": "ἀνὴρ εὐλαβὴς κατὰ τὸν νόμον, well attested by all the Jews"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "defence speech",
+"criterion": "reported speech of Ananias within Paul's first-person narrative"
+},
+"setting": "Damascus; recounted in Jerusalem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἔσῃ μάρτυς αὐτῷ",
+"gloss": "for you will be a witness for him",
+"class": "causal",
+"who": "God of the fathers"
+}
+],
+"links": [
+{
+"ref": "Acts.9.17",
+"type": "repetition",
+"note": "'Σαοὺλ ἀδελφέ' and ἀναβλέπω",
+"to": [
+"Acts.9.17a"
+]
+},
+{
+"ref": "Acts.5.30",
+"type": "formula",
+"note": "'ὁ θεὸς τῶν πατέρων ἡμῶν'",
+"to": [
+"Acts.5.30a"
+]
+},
+{
+"ref": "Acts.7.52",
+"type": "callback",
+"note": "'τοῦ δικαίου' as title (also Acts.3.14)",
+"to": [
+"Acts.7.51a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "προχειρίζομαι",
+"gloss": "appoint"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous one"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ἀπολούω",
+"gloss": "wash away"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.22.12a -> Acts.9.17: ἀναβλέπω"
+]
+},
+{
+"id": "Acts.22.17a",
+"ref": "Acts.22.17",
+"end": "Acts.22.18",
+"heb": "γενέσθαι με ἐν ἐκστάσει … Σπεῦσον καὶ ἔξελθε ἐν τάχει ἐξ Ἰερουσαλήμ, διότι οὐ παραδέξονταί ⸀σου μαρτυρίαν περὶ ἐμοῦ",
+"gloss": "that I came to be in a trance … Hurry and go out quickly from Jerusalem, because they will not accept your testimony about me",
+"claim": "Paul recounts that after returning to Jerusalem, while praying in the temple, he fell into a trance and saw the Lord telling him to leave Jerusalem quickly because they would not accept his testimony about him.",
+"speaker": {
+"type": "christ",
+"name": "the Lord (αὐτόν; Jesus, cf. 22.8)",
+"mediator": "Paul (recounting)"
+},
+"addressee": "Paul",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "vision report",
+"criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+},
+"setting": "Jerusalem temple, in prayer; recounted to the Jerusalem crowd.",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι οὐ παραδέξονταί ⸀σου μαρτυρίαν περὶ ἐμοῦ",
+"gloss": "because they will not accept your testimony about me",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"ambiguity": "αὐτόν is identified only by context with the Lord of 22.8-10.",
+"keyTerms": [
+{
+"lemma": "ἔκστασις",
+"gloss": "trance"
+},
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "παραδέχομαι",
+"gloss": "accept"
+}
+]
+},
+{
+"id": "Acts.22.19a",
+"ref": "Acts.22.19",
+"end": "Acts.22.21",
+"heb": "ἐγὼ ἤμην φυλακίζων καὶ δέρων κατὰ τὰς συναγωγὰς τοὺς πιστεύοντας ἐπὶ σέ … Πορεύου, ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε",
+"gloss": "I was imprisoning and beating in the synagogues those who believe on you … Go, because I will send you far away to the Gentiles",
+"claim": "Paul recounts that he answered the Lord that they know he imprisoned and beat believers in the synagogues and stood approving and guarding the garments when Stephen's blood was shed; the Lord replied 'Go, for I will send you far away to the Gentiles'.",
+"speaker": {
+"type": "christ",
+"name": "the Lord",
+"mediator": "Paul (recounting)"
+},
+"addressee": "Paul",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Stephen",
+"ref": "Acts.22.20",
+"note": "τοῦ μάρτυρός σου: your witness"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "vision report",
+"criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+},
+"setting": "Jerusalem temple; recounted to the Jerusalem crowd.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε",
+"gloss": "because I will send you far to the Gentiles",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Acts.7.58",
+"type": "back_reference",
+"note": "garments laid at the feet of Saul at Stephen's stoning",
+"to": [
+"Acts.7.57a"
+]
+},
+{
+"ref": "Acts.8.1",
+"type": "repetition",
+"note": "'συνευδοκῶν' of Saul at Stephen's death",
+"to": [
+"Acts.8.1a"
+]
+}
+],
+"divergence": "22.20 the Byzantine tradition adds 'τῇ ἀναιρέσει αὐτοῦ' after συνευδοκῶν (unverified).",
+"keyTerms": [
+{
+"lemma": "ἐξαποστέλλω",
+"gloss": "send out"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation, Gentile"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "συνευδοκέω",
+"gloss": "approve"
+}
+]
+},
+{
+"id": "Acts.22.22a",
+"ref": "Acts.22.22",
+"end": "Acts.22.24",
+"heb": "Αἶρε ἀπὸ τῆς γῆς τὸν τοιοῦτον, οὐ γὰρ καθῆκεν αὐτὸν ζῆν … μάστιξιν ἀνετάζεσθαι αὐτὸν ἵνα ἐπιγνῷ δι’ ἣν αἰτίαν οὕτως ἐπεφώνουν αὐτῷ",
+"gloss": "Away from the earth with such a man, for it is not fitting for him to live … to be examined by scourging so that he might learn for what reason they were shouting so against him",
+"claim": "The narrator states that the crowd listened until this word and then shouted that such a man should be taken from the earth as unfit to live, throwing garments and dust; the tribune ordered Paul brought into the barracks and examined by scourging to learn why they shouted so.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of Acts",
+"evaluations": [
+{
+"evaluator": "the crowd",
+"of": "Paul",
+"ref": "Acts.22.22",
+"note": "οὐ γὰρ καθῆκεν αὐτὸν ζῆν: not fit to live"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+},
+"setting": "Jerusalem, barracks.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιγνῷ δι’ ἣν αἰτίαν οὕτως ἐπεφώνουν αὐτῷ",
+"gloss": "so that he might learn for what cause they shouted",
+"class": "purpose",
+"who": "the tribune"
+}
+],
+"metaCandidate": "Roman interrogation under scourging of non-citizens",
+"keyTerms": [
+{
+"lemma": "καθήκω",
+"gloss": "be fitting"
+},
+{
+"lemma": "μάστιξ",
+"gloss": "scourge"
+},
+{
+"lemma": "ἀνετάζω",
+"gloss": "examine"
+}
+]
+},
+{
+"id": "Acts.22.25a",
+"ref": "Acts.22.25",
+"end": "Acts.22.29",
+"heb": "Εἰ ἄνθρωπον Ῥωμαῖον καὶ ἀκατάκριτον ἔξεστιν ὑμῖν μαστίζειν; … Ἐγὼ πολλοῦ κεφαλαίου τὴν πολιτείαν ταύτην ἐκτησάμην. ὁ δὲ Παῦλος ἔφη· Ἐγὼ δὲ καὶ γεγέννημαι",
+"gloss": "Is it lawful for you to scourge a man who is a Roman and uncondemned? … I acquired this citizenship for a large sum. But Paul said: But I was even born so",
+"claim": "Paul asks the centurion whether it is lawful to scourge an uncondemned Roman; told, the tribune asks and Paul affirms he is Roman; the tribune says he bought his citizenship for a large sum, Paul says he was born a citizen; the examiners withdrew and the tribune was afraid, having bound a Roman.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the centurion and the tribune",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+},
+"setting": "Jerusalem, barracks.",
+"metaCandidate": "Purchase of Roman citizenship under Claudius (Cassius Dio 60.17.5-6); Lex Porcia and Lex Julia on citizens",
+"keyTerms": [
+{
+"lemma": "Ῥωμαῖος",
+"gloss": "Roman"
+},
+{
+"lemma": "πολιτεία",
+"gloss": "citizenship"
+},
+{
+"lemma": "ἀκατάκριτος",
+"gloss": "uncondemned"
+}
+]
+},
+{
+"id": "Acts.22.30a",
+"ref": "Acts.22.30",
+"end": "Acts.22.30",
+"heb": "βουλόμενος γνῶναι τὸ ἀσφαλὲς τὸ τί κατηγορεῖται ⸀ὑπὸ τῶν Ἰουδαίων … ἐκέλευσεν ⸀συνελθεῖν τοὺς ἀρχιερεῖς καὶ ⸀πᾶν τὸ ⸀συνέδριον",
+"gloss": "wishing to know for certain why he was accused by the Jews … he ordered the chief priests and all the council to assemble",
+"claim": "The narrator states that the next day the tribune, wishing to know the certain cause of the Jews' accusation, released Paul, ordered the chief priests and the whole Sanhedrin to assemble, and set Paul before them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of Acts",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+},
+"setting": "Jerusalem.",
+"metaCandidate": "Roman tribune convening the Sanhedrin (Roman–Jewish jurisdiction in Judea)",
+"keyTerms": [
+{
+"lemma": "συνέδριον",
+"gloss": "council"
+},
+{
+"lemma": "ἀρχιερεύς",
+"gloss": "chief priest"
+}
+]
+},
+{
+"id": "Acts.23.1a",
+"ref": "Acts.23.1",
+"end": "Acts.23.2",
+"heb": "ἐγὼ πάσῃ συνειδήσει ἀγαθῇ πεπολίτευμαι τῷ θεῷ ἄχρι ταύτης τῆς ἡμέρας … ὁ δὲ ἀρχιερεὺς Ἁνανίας ἐπέταξεν τοῖς παρεστῶσιν αὐτῷ τύπτειν αὐτοῦ τὸ στόμα",
+"gloss": "I with all good conscience have conducted myself as a citizen toward God until this day … and the high priest Ananias commanded those standing by him to strike his mouth",
+"claim": "Paul declares to the Sanhedrin that he has lived before God with an entirely good conscience to this day; the narrator states that the high priest Ananias ordered him struck on the mouth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Sanhedrin ('men, brothers')",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.23.1",
+"note": "Paul evaluates his own conduct before God as done with all good conscience"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"metaCandidate": "Josephus, Antiquities 20.103, 20.205-213 (Ananias son of Nedebaeus as high priest)",
+"keyTerms": [
+{
+"lemma": "συνείδησις",
+"gloss": "conscience"
+},
+{
+"lemma": "πολιτεύομαι",
+"gloss": "live as a citizen, conduct oneself"
+},
+{
+"lemma": "ἀρχιερεύς",
+"gloss": "high priest"
+}
+]
+},
+{
+"id": "Acts.23.3a",
+"ref": "Acts.23.3",
+"end": "Acts.23.3",
+"heb": "Τύπτειν σε μέλλει ὁ θεός, τοῖχε κεκονιαμένε· καὶ σὺ κάθῃ κρίνων με κατὰ τὸν νόμον, καὶ παρανομῶν κελεύεις με τύπτεσθαι",
+"gloss": "God is about to strike you, whitewashed wall! And do you sit judging me according to the law, and acting against the law you order me to be struck?",
+"claim": "Paul tells the high priest that God will strike him, calls him a whitewashed wall, and charges that he judges by the law while ordering a blow contrary to the law.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the high priest Ananias",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Ananias the high priest",
+"ref": "Acts.23.3",
+"note": "called 'whitewashed wall' and accused of judging by the law while transgressing it"
+}
+],
+"subject": [
+"law",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"ambiguity": "Whether Τύπτειν σε μέλλει ὁ θεός is a curse or a prediction the text leaves open.",
+"keyTerms": [
+{
+"lemma": "τοῖχος",
+"gloss": "wall"
+},
+{
+"lemma": "κονιάω",
+"gloss": "whitewash"
+},
+{
+"lemma": "παρανομέω",
+"gloss": "act contrary to the law"
+}
+]
+},
+{
+"id": "Acts.23.4a",
+"ref": "Acts.23.4",
+"end": "Acts.23.5",
+"heb": "Τὸν ἀρχιερέα τοῦ θεοῦ λοιδορεῖς … Οὐκ ᾔδειν, ἀδελφοί, ὅτι ἐστὶν ἀρχιερεύς· γέγραπται γὰρ … Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς",
+"gloss": "Do you revile the high priest of God? … I did not know, brothers, that he is high priest; for it is written … 'A ruler of your people you shall not speak evil of'",
+"claim": "The bystanders rebuke Paul for reviling God's high priest; Paul says he did not know he was the high priest and cites a written command not to speak evil of a ruler of the people.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the bystanders in the Sanhedrin",
+"evaluations": [
+{
+"evaluator": "bystanders",
+"of": "Paul",
+"ref": "Acts.23.4",
+"note": "treated as having reviled the high priest of God"
+}
+],
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "dialogue with scriptural citation",
+"criterion": "rebuke in direct speech answered by a reply containing the formula γέγραπται γάρ"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"links": [
+{
+"ref": "Exod.22.27",
+"type": "quotation",
+"note": "γέγραπται … Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς; Hebrew וְנָשִׂיא בְעַמְּךָ לֹא תָאֹר (singular, 'curse'); Greek OT ἄρχοντας τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς (plural): wording agrees with the Greek OT except the singular, which matches the Hebrew; unverified",
+"to": [
+"Exod.22.27a"
+]
+}
+],
+"flag": {
+"reason": "Agreement of the quotation with Hebrew or Greek Old Testament is stated from memory and is unverified; the sense of Οὐκ ᾔδειν (genuine ignorance or irony) is not fixed by the syntax."
+},
+"keyTerms": [
+{
+"lemma": "λοιδορέω",
+"gloss": "revile"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.23.4a -> Exod.22.27: γέγραπται",
+"link_words_not_in_target: Acts.23.4a -> Exod.22.27: Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς",
+"link_words_not_in_target: Acts.23.4a -> Exod.22.27: ἄρχοντας τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς"
+]
+},
+{
+"id": "Acts.23.6a",
+"ref": "Acts.23.6",
+"end": "Acts.23.6",
+"heb": "ἐγὼ Φαρισαῖός εἰμι, υἱὸς … περὶ ἐλπίδος καὶ ἀναστάσεως νεκρῶν",
+"gloss": "I am a Pharisee, a son of Pharisees; concerning hope and resurrection of the dead I am being judged",
+"claim": "Knowing the council was part Sadducee and part Pharisee, Paul cries out that he is a Pharisee, son of Pharisees, and is on trial concerning hope and the resurrection of the dead.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Sanhedrin",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.23.6",
+"note": "self-identification as a Pharisee, son of Pharisees"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"links": [
+{
+"ref": "Acts.24.21",
+"type": "repetition",
+"note": "περὶ ἀναστάσεως νεκρῶν ἐγὼ κρίνομαι repeated by Paul before Felix",
+"to": [
+"Acts.24.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Φαρισαῖος",
+"gloss": "Pharisee"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Acts.23.7a",
+"ref": "Acts.23.7",
+"end": "Acts.23.8",
+"heb": "Σαδδουκαῖοι … λέγουσιν μὴ εἶναι ἀνάστασιν … ἄγγελον μήτε πνεῦμα, Φαρισαῖοι δὲ ὁμολογοῦσιν τὰ ἀμφότερα",
+"gloss": "Sadducees say there is no resurrection, nor angel nor spirit, but Pharisees confess both",
+"claim": "The narrator states that a dispute arose and the assembly split, and explains that Sadducees deny resurrection, angel and spirit while Pharisees affirm them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with explanatory aside",
+"criterion": "γάρ-clause giving the narrator's explanation of party beliefs"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"metaCandidate": "Josephus, War 2.164-166 and Antiquities 18.16 (Sadducee denial of afterlife)",
+"ambiguity": "τὰ ἀμφότερα ('both') with three items listed: whether resurrection and angel/spirit are counted as two categories is left open.",
+"keyTerms": [
+{
+"lemma": "Σαδδουκαῖος",
+"gloss": "Sadducee"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess, affirm"
+}
+]
+},
+{
+"id": "Acts.23.9a",
+"ref": "Acts.23.9",
+"end": "Acts.23.10",
+"heb": "Οὐδὲν κακὸν εὑρίσκομεν ἐν τῷ ἀνθρώπῳ τούτῳ· εἰ δὲ πνεῦμα ἐλάλησεν αὐτῷ ἢ",
+"gloss": "We find nothing evil in this man; and if a spirit spoke to him, or an angel—",
+"claim": "Scribes of the Pharisees' party declare they find nothing evil in Paul and allow that a spirit or angel may have spoken to him; the narrator states the tribune, fearing Paul would be torn apart, had soldiers take him into the barracks.",
+"speaker": {
+"type": "collective",
+"name": "scribes of the Pharisees' party",
+"mediator": null
+},
+"addressee": "the Sanhedrin",
+"evaluations": [
+{
+"evaluator": "scribes of the Pharisees' party",
+"of": "Paul",
+"ref": "Acts.23.9",
+"note": "nothing evil found in him"
+}
+],
+"subject": [
+"humanity",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Jerusalem, before the Sanhedrin convened by the Roman tribune, the day after Paul's arrest in the temple",
+"divergence": "Some later manuscripts complete the broken sentence with μὴ θεομαχῶμεν ('let us not fight against God'); unverified.",
+"ambiguity": "The sentence breaks off (aposiopesis); its intended conclusion is left open.",
+"flag": {
+"reason": "Divergence noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "κακός",
+"gloss": "evil"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "χιλίαρχος",
+"gloss": "tribune"
+}
+]
+},
+{
+"id": "Acts.23.11a",
+"ref": "Acts.23.11",
+"end": "Acts.23.11",
+"heb": "ἐπιστὰς αὐτῷ ὁ κύριος εἶπεν … ὡς γὰρ διεμαρτύρω τὰ περὶ ἐμοῦ εἰς Ἰερουσαλὴμ οὕτω σε δεῖ καὶ εἰς Ῥώμην μαρτυρῆσαι",
+"gloss": "the Lord, standing by him, said: '… for as you testified the things about me in Jerusalem, so you must also testify in Rome'",
+"claim": "The narrator states that the Lord stood by Paul at night and told him to take courage, because as he had testified about him in Jerusalem he must also testify in Rome.",
+"speaker": {
+"type": "christ",
+"name": "the Lord",
+"mediator": null
+},
+"addressee": "Paul",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "night appearance with oracle",
+"criterion": "narrated appearance (ἐπιστάς) followed by direct speech of ὁ κύριος with imperative and δεῖ"
+},
+"setting": "Jerusalem, the barracks, the following night",
+"links": [
+{
+"ref": "Acts.19.21",
+"type": "callback",
+"note": "δεῖ με καὶ Ῥώμην ἰδεῖν / σε δεῖ καὶ εἰς Ῥώμην",
+"to": [
+"Acts.19.21a"
+]
+},
+{
+"ref": "Acts.27.24",
+"type": "repetition",
+"note": "δεῖ with Paul's appearance before Caesar",
+"to": [
+"Acts.27.23a"
+]
+}
+],
+"ambiguity": "ὁ κύριος is not named further here; τὰ περὶ ἐμοῦ identifies the speaker as the one Paul testified about.",
+"keyTerms": [
+{
+"lemma": "θαρσέω",
+"gloss": "take courage"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+}
+]
+},
+{
+"id": "Acts.23.12a",
+"ref": "Acts.23.12",
+"end": "Acts.23.15",
+"heb": "ἀνεθεμάτισαν ἑαυτοὺς λέγοντες μήτε φαγεῖν μήτε πιεῖν ἕως οὗ ἀποκτείνωσιν τὸν Παῦλον … ἡμεῖς δὲ πρὸ τοῦ ἐγγίσαι αὐτὸν ἕτοιμοί ἐσμεν τοῦ ἀνελεῖν αὐτόν",
+"gloss": "they bound themselves under a curse, saying they would neither eat nor drink until they had killed Paul … and we, before he comes near, are ready to do away with him",
+"claim": "The narrator states that more than forty Jews swore an oath under curse to kill Paul and asked the chief priests and elders to have the council request that the tribune bring him down, so that they could kill him on the way.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader; within the scene the chief priests and elders",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Jerusalem, the day after the council",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως … ὑμᾶς ὡς μέλλοντας διαγινώσκειν ἀκριβέστερον τὰ περὶ αὐτοῦ",
+"gloss": "so that he may bring him down to you, as if you intended to determine more accurately the things about him",
+"class": "purpose",
+"who": "the conspirators (through the council)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἀκριβέστερον",
+"note": "comparative: a pretended 'more accurate' investigation than the one already held"
+},
+"keyTerms": [
+{
+"lemma": "ἀναθεματίζω",
+"gloss": "bind under a curse"
+},
+{
+"lemma": "συνωμοσία",
+"gloss": "conspiracy"
+},
+{
+"lemma": "ἀναιρέω",
+"gloss": "do away with, kill"
+}
+]
+},
+{
+"id": "Acts.23.16a",
+"ref": "Acts.23.16",
+"end": "Acts.23.19",
+"heb": "Ἀκούσας δὲ ὁ υἱὸς τῆς ἀδελφῆς Παύλου … ἀπήγγειλεν τῷ Παύλῳ",
+"gloss": "the son of Paul's sister, having heard of the ambush … reported it to Paul",
+"claim": "The narrator states that Paul's nephew heard of the ambush and told Paul, who had a centurion take him to the tribune; the tribune took him aside to hear him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "the centurion",
+"of": "Paul",
+"ref": "Acts.23.18",
+"note": "described as ὁ δέσμιος Παῦλος, 'the prisoner Paul'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Jerusalem, the barracks",
+"keyTerms": [
+{
+"lemma": "ἀδελφή",
+"gloss": "sister"
+},
+{
+"lemma": "ἐνέδρα",
+"gloss": "ambush"
+},
+{
+"lemma": "δέσμιος",
+"gloss": "prisoner"
+}
+]
+},
+{
+"id": "Acts.23.20a",
+"ref": "Acts.23.20",
+"end": "Acts.23.22",
+"heb": "Οἱ Ἰουδαῖοι συνέθεντο τοῦ ἐρωτῆσαί σε ὅπως αὔριον … σὺ οὖν μὴ πεισθῇς αὐτοῖς",
+"gloss": "The Jews have agreed to ask you that tomorrow you bring Paul down to the council … so do not be persuaded by them",
+"claim": "Paul's nephew tells the tribune of the request and the ambush by more than forty sworn men; the tribune dismisses him with orders to tell no one.",
+"speaker": {
+"type": "human",
+"name": "the son of Paul's sister",
+"mediator": null
+},
+"addressee": "the tribune",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Jerusalem, privately with the tribune",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ἐρωτῆσαί σε ὅπως αὔριον",
+"gloss": "to ask you that tomorrow [you bring Paul down]",
+"class": "content",
+"who": "the Jews who agreed on the request"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἀκριβέστερον",
+"note": "comparative: a pretended more accurate inquiry"
+},
+"links": [
+{
+"ref": "Acts.23.12",
+"type": "repetition",
+"note": "ἀνεθεμάτισαν ἑαυτοὺς μήτε φαγεῖν μήτε πιεῖν ἕως οὗ",
+"to": [
+"Acts.23.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "συντίθημι",
+"gloss": "agree"
+},
+{
+"lemma": "ἐνεδρεύω",
+"gloss": "lie in ambush"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise, consent"
+}
+]
+},
+{
+"id": "Acts.23.23a",
+"ref": "Acts.23.23",
+"end": "Acts.23.24",
+"heb": "Ἑτοιμάσατε στρατιώτας διακοσίους ὅπως πορευθῶσιν ἕως Καισαρείας, καὶ ἱππεῖς ἑβδομήκοντα καὶ δεξιολάβους διακοσίους … ἵνα ἐπιβιβάσαντες τὸν Παῦλον διασώσωσι πρὸς Φήλικα τὸν ἡγεμόνα",
+"gloss": "Prepare two hundred soldiers to go as far as Caesarea, and seventy horsemen and two hundred spearmen … so that, mounting Paul, they may bring him safely to Felix the governor",
+"claim": "The tribune orders two centurions to prepare two hundred soldiers, seventy horsemen and two hundred spearmen from the third hour of the night, and mounts for Paul, to bring him safely to Felix.",
+"speaker": {
+"type": "human",
+"name": "the tribune (Claudius Lysias)",
+"mediator": null
+},
+"addressee": "two centurions",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Jerusalem, the barracks, night",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως πορευθῶσιν ἕως Καισαρείας",
+"gloss": "so that they may go as far as Caesarea",
+"class": "purpose",
+"who": "the tribune"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιβιβάσαντες τὸν Παῦλον διασώσωσι πρὸς Φήλικα",
+"gloss": "so that, having mounted Paul, they may bring him safely to Felix",
+"class": "purpose",
+"who": "the tribune"
+}
+],
+"metaCandidate": "Roman auxiliary military organisation in Judaea; Antonius Felix as procurator (Josephus, Tacitus Histories 5.9, Annals 12.54)",
+"flag": {
+"reason": "δεξιολάβος is a rare term; the rendering 'spearmen' is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "στρατιώτης",
+"gloss": "soldier"
+},
+{
+"lemma": "δεξιολάβος",
+"gloss": "spearman (rare)"
+},
+{
+"lemma": "διασῴζω",
+"gloss": "bring safely through"
+}
+]
+},
+{
+"id": "Acts.23.25a",
+"ref": "Acts.23.25",
+"end": "Acts.23.26",
+"heb": "γράψας ἐπιστολὴν … τὸν τύπον τοῦτον· Κλαύδιος Λυσίας τῷ κρατίστῳ ἡγεμόνι Φήλικι χαίρειν",
+"gloss": "having written a letter having this form: 'Claudius Lysias to the most excellent governor Felix, greetings'",
+"claim": "The narrator states that the tribune wrote a letter of the given form, which opens with the greeting of Claudius Lysias to the most excellent governor Felix.",
+"speaker": {
+"type": "human",
+"name": "Claudius Lysias",
+"mediator": null
+},
+"addressee": "Felix the governor",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-χαίρειν prescript, introduced as a written letter"
+},
+"setting": "Jerusalem, dispatch of Paul to Caesarea",
+"priority": {
+"kind": "ranking",
+"heb": "τῷ κρατίστῳ",
+"note": "superlative honorific title for the governor; ranks no thing over another beyond the title"
+},
+"metaCandidate": "Roman official correspondence (elogium accompanying a prisoner)",
+"ambiguity": "ἔχουσαν τὸν τύπον τοῦτον may mean the exact text or the gist of the letter.",
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "τύπος",
+"gloss": "form, pattern"
+},
+{
+"lemma": "κράτιστος",
+"gloss": "most excellent"
+}
+]
+},
+{
+"id": "Acts.23.27a",
+"ref": "Acts.23.27",
+"end": "Acts.23.29",
+"heb": "ἐξειλάμην, μαθὼν ὅτι Ῥωμαῖός ἐστιν … ὃν εὗρον ἐγκαλούμενον περὶ ζητημάτων τοῦ νόμου αὐτῶν, μηδὲν … ἄξιον θανάτου ἢ δεσμῶν",
+"gloss": "I rescued him, having learned that he is a Roman … whom I found accused concerning questions of their law, but having no charge worthy of death or bonds",
+"claim": "Lysias writes that he rescued the man, having learned he was a Roman, brought him before the council, and found him accused about questions of their law but with no charge deserving death or chains.",
+"speaker": {
+"type": "human",
+"name": "Claudius Lysias",
+"mediator": null
+},
+"addressee": "Felix",
+"evaluations": [
+{
+"evaluator": "Claudius Lysias",
+"of": "Paul",
+"ref": "Acts.23.29",
+"note": "no charge worthy of death or bonds"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "letter body",
+"criterion": "first-person report of the sender within the quoted letter"
+},
+"setting": "letter to Felix",
+"links": [
+{
+"ref": "Acts.26.31",
+"type": "repetition",
+"note": "θανάτου ἢ δεσμῶν ἄξιον",
+"to": [
+"Acts.26.30a"
+]
+},
+{
+"ref": "Acts.25.25",
+"type": "repetition",
+"note": "μηδὲν ἄξιον θανάτου",
+"to": [
+"Acts.25.23a"
+]
+}
+],
+"ambiguity": "Lysias's order of events (rescue 'having learned he is a Roman') differs from the earlier narrative sequence (Acts 21-22); the text does not comment.",
+"keyTerms": [
+{
+"lemma": "Ῥωμαῖος",
+"gloss": "Roman (citizen)"
+},
+{
+"lemma": "ζήτημα",
+"gloss": "question, dispute"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+}
+]
+},
+{
+"id": "Acts.23.30a",
+"ref": "Acts.23.30",
+"end": "Acts.23.30",
+"heb": "μηνυθείσης δέ μοι ἐπιβουλῆς εἰς τὸν … ἔπεμψα πρὸς σέ, παραγγείλας καὶ τοῖς κατηγόροις",
+"gloss": "and when a plot against the man was disclosed to me, I sent him to you, ordering also the accusers to speak against him before you",
+"claim": "Lysias writes that on learning of a plot he sent Paul to Felix and ordered the accusers to state their case before him.",
+"speaker": {
+"type": "human",
+"name": "Claudius Lysias",
+"mediator": null
+},
+"addressee": "Felix",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "letter body",
+"criterion": "first-person report within the quoted letter"
+},
+"setting": "letter to Felix",
+"divergence": "Some manuscripts add ἔρρωσο ('farewell') at the close; unverified.",
+"flag": {
+"reason": "Divergence noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιβουλή",
+"gloss": "plot"
+},
+{
+"lemma": "κατήγορος",
+"gloss": "accuser"
+}
+]
+},
+{
+"id": "Acts.23.31a",
+"ref": "Acts.23.31",
+"end": "Acts.23.33",
+"heb": "ἀναλαβόντες τὸν Παῦλον ἤγαγον … εἰς τὴν Ἀντιπατρίδα … εἰσελθόντες εἰς τὴν Καισάρειαν καὶ ἀναδόντες τὴν ἐπιστολὴν τῷ ἡγεμόνι",
+"gloss": "taking Paul they brought him by night to Antipatris … having entered Caesarea and delivered the letter to the governor",
+"claim": "The narrator states that the soldiers brought Paul by night to Antipatris, the infantry returned the next day, and the horsemen delivered Paul and the letter to the governor in Caesarea.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Road from Jerusalem to Antipatris and Caesarea",
+"metaCandidate": "Antipatris (Josephus, Antiquities 16.143; site at Aphek/Ras el-Ain) and the Roman road to Caesarea",
+"keyTerms": [
+{
+"lemma": "Ἀντιπατρίς",
+"gloss": "Antipatris"
+},
+{
+"lemma": "Καισάρεια",
+"gloss": "Caesarea"
+}
+]
+},
+{
+"id": "Acts.23.34a",
+"ref": "Acts.23.34",
+"end": "Acts.23.35",
+"heb": "πυθόμενος ὅτι ἀπὸ Κιλικίας, Διακούσομαί σου, ἔφη, ὅταν καὶ οἱ κατήγοροί σου παραγένωνται",
+"gloss": "learning that he was from Cilicia: 'I will hear you fully,' he said, 'when your accusers also arrive'",
+"claim": "The narrator states that Felix read the letter, asked Paul's province, learned it was Cilicia, said he would hear him when the accusers came, and had him kept in Herod's praetorium.",
+"speaker": {
+"type": "human",
+"name": "Felix",
+"mediator": null
+},
+"addressee": "Paul",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court",
+"metaCandidate": "Herod's palace (praetorium) at Caesarea Maritima (excavated promontory palace); status of Cilicia as a province c. AD 57",
+"keyTerms": [
+{
+"lemma": "ἐπαρχεία",
+"gloss": "province"
+},
+{
+"lemma": "Κιλικία",
+"gloss": "Cilicia"
+},
+{
+"lemma": "πραιτώριον",
+"gloss": "praetorium"
+}
+]
+},
+{
+"id": "Acts.24.1a",
+"ref": "Acts.24.1",
+"end": "Acts.24.1",
+"heb": "κατέβη ὁ ἀρχιερεὺς Ἁνανίας μετὰ … καὶ ῥήτορος Τερτύλλου τινός, οἵτινες ἐνεφάνισαν τῷ ἡγεμόνι κατὰ τοῦ Παύλου",
+"gloss": "the high priest Ananias came down with some elders and an orator, one Tertullus, who laid information before the governor against Paul",
+"claim": "The narrator states that after five days the high priest Ananias came down with elders and the orator Tertullus and brought charges against Paul before the governor.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court, five days later",
+"metaCandidate": "Roman provincial cognitio procedure with advocates (rhetores)",
+"keyTerms": [
+{
+"lemma": "ῥήτωρ",
+"gloss": "orator, advocate"
+},
+{
+"lemma": "ἐμφανίζω",
+"gloss": "lay information"
+}
+]
+},
+{
+"id": "Acts.24.2a",
+"ref": "Acts.24.2",
+"end": "Acts.24.4",
+"heb": "Πολλῆς εἰρήνης τυγχάνοντες διὰ σοῦ … ἵνα δὲ μὴ ἐπὶ πλεῖόν σε ἐγκόπτω, παρακαλῶ ἀκοῦσαί σε ἡμῶν συντόμως τῇ σῇ ἐπιεικείᾳ",
+"gloss": "Obtaining much peace through you … But so that I may not detain you further, I urge you to hear us briefly in your forbearance",
+"claim": "Tertullus opens by crediting Felix with much peace and reforms for the nation, which they accept with all thanks, and asks him to hear them briefly.",
+"speaker": {
+"type": "human",
+"name": "Tertullus",
+"mediator": null
+},
+"addressee": "Felix",
+"evaluations": [
+{
+"evaluator": "Tertullus",
+"of": "Felix",
+"ref": "Acts.24.2",
+"note": "credited with much peace and reforms through his foresight; addressed as κράτιστε"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "forensic speech, exordium",
+"criterion": "praise of the judge (captatio benevolentiae) at the start of an accusation speech"
+},
+"setting": "Caesarea, the governor's court",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δὲ μὴ ἐπὶ πλεῖόν σε ἐγκόπτω",
+"gloss": "so that I may not detain you further",
+"class": "negative_purpose",
+"who": "Tertullus"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ πλεῖόν … κράτιστε",
+"note": "comparative 'further' and superlative honorific 'most excellent'"
+},
+"metaCandidate": "Josephus, Antiquities 20.160-172 and War 2.253-270 (Felix's suppression of brigands and unrest)",
+"keyTerms": [
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "πρόνοια",
+"gloss": "foresight, provision"
+},
+{
+"lemma": "ἐπιείκεια",
+"gloss": "forbearance"
+}
+]
+},
+{
+"id": "Acts.24.5a",
+"ref": "Acts.24.5",
+"end": "Acts.24.9",
+"heb": "εὑρόντες γὰρ τὸν ἄνδρα τοῦτον λοιμὸν … πρωτοστάτην τε τῆς τῶν Ναζωραίων αἱρέσεως, ὃς καὶ τὸ ἱερὸν ἐπείρασεν βεβηλῶσαι",
+"gloss": "for having found this man a plague … and a ringleader of the sect of the Nazoraeans, who also tried to profane the temple",
+"claim": "Tertullus charges that Paul is a plague, stirs up dissensions among Jews throughout the world, leads the sect of the Nazoraeans and tried to profane the temple; the Jews join in affirming it.",
+"speaker": {
+"type": "human",
+"name": "Tertullus",
+"mediator": null
+},
+"addressee": "Felix",
+"evaluations": [
+{
+"evaluator": "Tertullus",
+"of": "Paul",
+"ref": "Acts.24.5",
+"note": "a plague, a mover of dissensions, ringleader of the sect of the Nazoraeans, attempted temple profanation"
+},
+{
+"evaluator": "the Jews present",
+"of": "Paul",
+"ref": "Acts.24.9",
+"note": "affirmed Tertullus's charges"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"law"
+],
+"form": {
+"label": "forensic speech, narratio and charge",
+"criterion": "accusatory statement before the judge with γάρ introducing the case"
+},
+"setting": "Caesarea, the governor's court",
+"links": [
+{
+"ref": "Acts.28.22",
+"type": "repetition",
+"note": "τῆς αἱρέσεως ταύτης",
+"to": [
+"Acts.28.21a"
+]
+},
+{
+"ref": "Acts.24.14",
+"type": "back_reference",
+"note": "ἣν λέγουσιν αἵρεσιν",
+"to": [
+"Acts.24.14a"
+]
+}
+],
+"divergence": "Verse 24.7 is absent from this edition; other manuscripts read additional words at 24.6b-8a (wish to judge by our law; Lysias took him away with force). The antecedent of παρ’ οὗ in 24.8 differs accordingly (Paul in this text, Lysias in the longer text). Unverified.",
+"ambiguity": "παρ’ οὗ (24.8) in this text most naturally refers to Paul.",
+"flag": {
+"reason": "Divergence (24.7) noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "λοιμός",
+"gloss": "plague, pest"
+},
+{
+"lemma": "αἵρεσις",
+"gloss": "sect, party"
+},
+{
+"lemma": "βεβηλόω",
+"gloss": "profane"
+}
+]
+},
+{
+"id": "Acts.24.10a",
+"ref": "Acts.24.10",
+"end": "Acts.24.13",
+"heb": "ὅτι οὐ πλείους εἰσίν μοι ἡμέραι … ἀφ’ ἧς ἀνέβην προσκυνήσων … καὶ οὔτε ἐν τῷ ἱερῷ εὗρόν με πρός τινα διαλεγόμενον",
+"gloss": "that there are not more than twelve days to me since I went up to worship in Jerusalem; and neither in the temple did they find me disputing with anyone",
+"claim": "Paul, beginning his defence before Felix who has long judged the nation, states that he went up to Jerusalem to worship no more than twelve days before, was not found disputing or stirring up a crowd anywhere, and that the accusers cannot prove their charges.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Felix",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Felix",
+"ref": "Acts.24.10",
+"note": "a judge to this nation for many years"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ πλείους … δώδεκα",
+"note": "comparative limit: not more than twelve days"
+},
+"keyTerms": [
+{
+"lemma": "ἀπολογέομαι",
+"gloss": "make a defence"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+},
+{
+"lemma": "παρίστημι",
+"gloss": "prove, present"
+}
+]
+},
+{
+"id": "Acts.24.14a",
+"ref": "Acts.24.14",
+"end": "Acts.24.16",
+"heb": "κατὰ τὴν ὁδὸν ἣν λέγουσιν αἵρεσιν οὕτως λατρεύω τῷ πατρῴῳ θεῷ, πιστεύων πᾶσι τοῖς κατὰ τὸν νόμον … τοῖς προφήταις γεγραμμένοις",
+"gloss": "according to the Way, which they call a sect, so I serve the God of the fathers, believing all things according to the law and written in the prophets",
+"claim": "Paul confesses that according to the Way he serves the ancestral God, believing everything in the law and written in the prophets, holding the same hope as his accusers of a resurrection of righteous and unrighteous, and keeping a blameless conscience.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Felix",
+"subject": [
+"the_text",
+"reality",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court",
+"links": [
+{
+"ref": "Acts.24.5",
+"type": "back_reference",
+"note": "αἵρεσις",
+"to": [
+"Acts.24.5a"
+]
+},
+{
+"ref": "Acts.23.1",
+"type": "repetition",
+"note": "συνείδησις with πρὸς/τῷ θεῷ",
+"to": [
+"Acts.23.1a"
+]
+}
+],
+"ambiguity": "Whether ἡμεῖς/αὐτοὶ οὗτοι (24.15) includes all accusers or the Pharisee party only is left open.",
+"keyTerms": [
+{
+"lemma": "ὁδός",
+"gloss": "way"
+},
+{
+"lemma": "λατρεύω",
+"gloss": "serve, worship"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "συνείδησις",
+"gloss": "conscience"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.24.14a -> Acts.24.5: αἵρεσις",
+"link_words_in_neither: Acts.24.14a -> Acts.23.1: συνείδησις"
+]
+},
+{
+"id": "Acts.24.17a",
+"ref": "Acts.24.17",
+"end": "Acts.24.21",
+"heb": "δι’ ἐτῶν δὲ πλειόνων … καὶ προσφοράς, ἐν … εὗρόν με ἡγνισμένον ἐν τῷ ἱερῷ, οὐ μετὰ ὄχλου οὐδὲ μετὰ θορύβου",
+"gloss": "after several years I came to bring alms to my nation and offerings, in which they found me purified in the temple, not with a crowd nor with uproar",
+"claim": "Paul states he came after several years to bring alms and offerings, was found purified in the temple without crowd or uproar, that the Jews from Asia should be present to accuse, and that the only charge from the council could be his cry about the resurrection.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Felix",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court",
+"priority": {
+"kind": "ranking",
+"heb": "δι’ ἐτῶν δὲ πλειόνων",
+"note": "comparative of time only ('more years'); ranks nothing"
+},
+"links": [
+{
+"ref": "Acts.23.6",
+"type": "back_reference",
+"note": "περὶ ἀναστάσεως νεκρῶν ἐγὼ κρίνομαι; Paul cites his own cry before the council",
+"to": [
+"Acts.23.6a"
+]
+}
+],
+"metaCandidate": "Roman legal principle that accusers must appear in person (cf. Digest 48.1)",
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "προσφορά",
+"gloss": "offering"
+},
+{
+"lemma": "ἁγνίζω",
+"gloss": "purify"
+}
+]
+},
+{
+"id": "Acts.24.22a",
+"ref": "Acts.24.22",
+"end": "Acts.24.23",
+"heb": "ἀκριβέστερον εἰδὼς τὰ περὶ τῆς ὁδοῦ … Ὅταν Λυσίας ὁ χιλίαρχος καταβῇ διαγνώσομαι τὰ καθ’ ὑμᾶς",
+"gloss": "knowing more accurately the things about the Way … 'When Lysias the tribune comes down, I will decide your case'",
+"claim": "The narrator states that Felix, knowing more accurately about the Way, adjourned the case until Lysias came, and ordered Paul kept with some liberty and access for his own people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court",
+"priority": {
+"kind": "ranking",
+"heb": "ἀκριβέστερον",
+"note": "comparative: Felix knew 'more accurately' about the Way (than the charges presented or than supposed)"
+},
+"metaCandidate": "Roman custodia (degrees of custody)",
+"ambiguity": "The standard of comparison in ἀκριβέστερον is not stated.",
+"keyTerms": [
+{
+"lemma": "ἀναβάλλω",
+"gloss": "adjourn"
+},
+{
+"lemma": "ὁδός",
+"gloss": "way"
+},
+{
+"lemma": "ἄνεσις",
+"gloss": "relief, liberty"
+}
+]
+},
+{
+"id": "Acts.24.24a",
+"ref": "Acts.24.24",
+"end": "Acts.24.26",
+"heb": "διαλεγομένου δὲ αὐτοῦ περὶ δικαιοσύνης καὶ ἐγκρατείας καὶ τοῦ κρίματος τοῦ … ἔμφοβος γενόμενος ὁ Φῆλιξ … ἐλπίζων ὅτι χρήματα δοθήσεται αὐτῷ",
+"gloss": "as he discussed righteousness and self-control and the coming judgment, Felix became afraid … hoping that money would be given him",
+"claim": "The narrator states that Felix with his Jewish wife Drusilla heard Paul about faith in Christ Jesus; when Paul spoke of righteousness, self-control and the coming judgment Felix became afraid and dismissed him, and he often sent for him hoping for money.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Felix",
+"ref": "Acts.24.26",
+"note": "hoping money would be given him by Paul"
+}
+],
+"subject": [
+"history_geography",
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court, some days later",
+"priority": {
+"kind": "ranking",
+"heb": "πυκνότερον",
+"note": "comparative of frequency only ('more often'); ranks nothing"
+},
+"metaCandidate": "Josephus, Antiquities 20.141-144 (Drusilla, daughter of Agrippa I, wife of Felix)",
+"keyTerms": [
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "ἐγκράτεια",
+"gloss": "self-control"
+},
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+},
+{
+"lemma": "χρῆμα",
+"gloss": "money"
+}
+]
+},
+{
+"id": "Acts.24.27a",
+"ref": "Acts.24.27",
+"end": "Acts.24.27",
+"heb": "Διετίας δὲ πληρωθείσης ἔλαβεν διάδοχον ὁ Φῆλιξ Πόρκιον Φῆστον· θέλων τε … καταθέσθαι τοῖς Ἰουδαίοις ὁ Φῆλιξ κατέλιπε τὸν Παῦλον δεδεμένον",
+"gloss": "when two years were completed Felix received a successor, Porcius Festus; and wishing to grant a favour to the Jews Felix left Paul bound",
+"claim": "The narrator states that after two years Porcius Festus succeeded Felix, and Felix, wishing to do the Jews a favour, left Paul in bonds.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Felix",
+"ref": "Acts.24.27",
+"note": "left Paul bound to gain favour with the Jews"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court",
+"metaCandidate": "Josephus, Antiquities 20.182 and War 2.271 (Porcius Festus succeeds Felix); dating of the succession",
+"ambiguity": "Whether the two years are Paul's custody or Felix's tenure is left open.",
+"keyTerms": [
+{
+"lemma": "διετία",
+"gloss": "two-year period"
+},
+{
+"lemma": "διάδοχος",
+"gloss": "successor"
+},
+{
+"lemma": "χάρις",
+"gloss": "favour"
+}
+]
+},
+{
+"id": "Acts.25.1a",
+"ref": "Acts.25.1",
+"end": "Acts.25.3",
+"heb": "αἰτούμενοι χάριν κατ’ αὐτοῦ ὅπως μεταπέμψηται αὐτὸν εἰς Ἰερουσαλήμ, ἐνέδραν ποιοῦντες ἀνελεῖν αὐτὸν κατὰ τὴν ὁδόν",
+"gloss": "asking a favour against him, that he would summon him to Jerusalem, making an ambush to kill him on the way",
+"claim": "The narrator states that three days after entering the province Festus went up to Jerusalem, where the chief priests and leading Jews asked him to send for Paul to Jerusalem, planning an ambush to kill him on the road.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the chief priests and leading Jews",
+"ref": "Acts.25.3",
+"note": "making an ambush to kill Paul"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Jerusalem, three days after Festus's arrival in the province",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως μεταπέμψηται αὐτὸν εἰς Ἰερουσαλήμ",
+"gloss": "that he would summon him to Jerusalem",
+"class": "content",
+"who": "the chief priests and leading Jews (the request)"
+}
+],
+"links": [
+{
+"ref": "Acts.23.16",
+"type": "repetition",
+"note": "ἐνέδρα / ἀνελεῖν αὐτόν",
+"to": [
+"Acts.23.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπαρχεία",
+"gloss": "province"
+},
+{
+"lemma": "ἐνέδρα",
+"gloss": "ambush"
+},
+{
+"lemma": "ἀναιρέω",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "Acts.25.4a",
+"ref": "Acts.25.4",
+"end": "Acts.25.5",
+"heb": "Οἱ οὖν … συγκαταβάντες εἴ τί ἐστιν ἐν τῷ ἀνδρὶ … κατηγορείτωσαν αὐτοῦ",
+"gloss": "So let those among you who are able come down with me and, if there is anything amiss in the man, accuse him",
+"claim": "Festus answers that Paul is kept in Caesarea and that the influential among them should go down with him and accuse Paul there if there is anything wrong.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "the chief priests and leading Jews",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Jerusalem",
+"keyTerms": [
+{
+"lemma": "κατηγορέω",
+"gloss": "accuse"
+},
+{
+"lemma": "ἄτοπος",
+"gloss": "out of place, improper"
+}
+]
+},
+{
+"id": "Acts.25.6a",
+"ref": "Acts.25.6",
+"end": "Acts.25.8",
+"heb": "πολλὰ καὶ βαρέα αἰτιώματα … ἃ οὐκ ἴσχυον ἀποδεῖξαι … Οὔτε εἰς τὸν νόμον τῶν Ἰουδαίων οὔτε εἰς τὸ ἱερὸν οὔτε εἰς Καίσαρά τι ἥμαρτον",
+"gloss": "many and heavy charges which they were not able to prove … 'Neither against the law of the Jews nor against the temple nor against Caesar have I sinned in anything'",
+"claim": "The narrator states that at Festus's tribunal the Jews from Jerusalem brought many serious charges they could not prove; Paul defends himself that he has sinned neither against the Jewish law, the temple, nor Caesar.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the accusers",
+"ref": "Acts.25.7",
+"note": "unable to prove their charges"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court, Festus's tribunal (βῆμα)",
+"keyTerms": [
+{
+"lemma": "αἰτίωμα",
+"gloss": "charge"
+},
+{
+"lemma": "ἀποδείκνυμι",
+"gloss": "prove"
+},
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin, do wrong"
+}
+]
+},
+{
+"id": "Acts.25.9a",
+"ref": "Acts.25.9",
+"end": "Acts.25.11",
+"heb": "Ἐπὶ τοῦ βήματος Καίσαρος ἑστώς … οὗ με δεῖ κρίνεσθαι … οὐ παραιτοῦμαι τὸ ἀποθανεῖν … Καίσαρα ἐπικαλοῦμαι",
+"gloss": "I am standing at Caesar's tribunal, where I ought to be judged … I do not refuse to die … I appeal to Caesar",
+"claim": "Festus, wishing to favour the Jews, proposes a trial in Jerusalem; Paul replies that he stands at Caesar's tribunal, has wronged no Jew, as Festus well knows, would not refuse death if guilty, may not be handed over to them, and appeals to Caesar.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Festus",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Festus",
+"ref": "Acts.25.9",
+"note": "wishing to grant the Jews a favour"
+},
+{
+"evaluator": "Paul",
+"of": "Festus",
+"ref": "Acts.25.10",
+"note": "knows 'very well' (κάλλιον) that Paul has wronged no Jew"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "dialogue in forensic setting",
+"criterion": "question of the governor answered by Paul's first-person declaration ending in a formal appeal"
+},
+"setting": "Caesarea, the governor's court",
+"priority": {
+"kind": "ranking",
+"heb": "κάλλιον ἐπιγινώσκεις",
+"note": "comparative 'better/very well': Festus's knowledge of Paul's innocence"
+},
+"links": [
+{
+"ref": "Acts.24.27",
+"type": "repetition",
+"note": "χάριν καταθέσθαι (Felix) / χάριν καταθέσθαι (Festus)",
+"to": [
+"Acts.24.27a"
+]
+}
+],
+"metaCandidate": "Roman citizen's right of appeal to the emperor (provocatio/appellatio ad Caesarem); Nero as emperor",
+"keyTerms": [
+{
+"lemma": "βῆμα",
+"gloss": "tribunal"
+},
+{
+"lemma": "ἐπικαλέω",
+"gloss": "appeal to"
+},
+{
+"lemma": "ἀδικέω",
+"gloss": "do wrong"
+}
+]
+},
+{
+"id": "Acts.25.12a",
+"ref": "Acts.25.12",
+"end": "Acts.25.12",
+"heb": "Καίσαρα ἐπικέκλησαι, ἐπὶ Καίσαρα πορεύσῃ",
+"gloss": "You have appealed to Caesar; to Caesar you shall go",
+"claim": "Festus, after conferring with his council, rules that since Paul has appealed to Caesar he will go to Caesar.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "Paul",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Caesarea, the governor's court",
+"metaCandidate": "Roman provincial governor's consilium; procedure of appeal",
+"keyTerms": [
+{
+"lemma": "ἐπικαλέω",
+"gloss": "appeal to"
+},
+{
+"lemma": "συμβούλιον",
+"gloss": "council"
+}
+]
+},
+{
+"id": "Acts.25.13a",
+"ref": "Acts.25.13",
+"end": "Acts.25.16",
+"heb": "οὐκ ἔστιν ἔθος Ῥωμαίοις χαρίζεσθαί τινα … πρὶν ἢ ὁ κατηγορούμενος κατὰ πρόσωπον ἔχοι τοὺς κατηγόρους τόπον τε ἀπολογίας λάβοι",
+"gloss": "it is not a custom for Romans to hand over any man before the accused has the accusers face to face and receives opportunity for defence",
+"claim": "The narrator states that King Agrippa and Bernice came to greet Festus; Festus tells the king of the prisoner left by Felix, of the Jewish leaders' request for his condemnation, and of his reply that Roman custom forbids handing anyone over before he meets his accusers and makes a defence.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Caesarea, the governor's court, visit of Agrippa and Bernice",
+"metaCandidate": "Josephus on Agrippa II and Bernice (Antiquities 20; War 2.344); Roman legal principle of confrontation with accusers (Digest 48.17.1; Appian)",
+"keyTerms": [
+{
+"lemma": "ἔθος",
+"gloss": "custom"
+},
+{
+"lemma": "ἀπολογία",
+"gloss": "defence"
+},
+{
+"lemma": "καταδίκη",
+"gloss": "condemnation"
+}
+]
+},
+{
+"id": "Acts.25.17a",
+"ref": "Acts.25.17",
+"end": "Acts.25.21",
+"heb": "ζητήματα δέ τινα περὶ τῆς ἰδίας δεισιδαιμονίας εἶχον πρὸς αὐτὸν καὶ περί τινος Ἰησοῦ τεθνηκότος, ὃν ἔφασκεν ὁ Παῦλος ζῆν",
+"gloss": "but they had certain questions against him about their own religion and about a certain Jesus who had died, whom Paul asserted to be alive",
+"claim": "Festus tells Agrippa that he held the hearing without delay, that the accusers brought no charge of the evils he expected but disputes about their religion and about a dead Jesus whom Paul claimed was alive, and that, at a loss, he offered a Jerusalem trial, upon which Paul appealed and is kept for the emperor.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"evaluations": [
+{
+"evaluator": "Festus",
+"of": "the accusers",
+"ref": "Acts.25.18",
+"note": "brought no charge of the evil things he supposed"
+}
+],
+"subject": [
+"history_geography",
+"reality",
+"law"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Caesarea, the governor's court",
+"ambiguity": "δεισιδαιμονία may be neutral ('religion') or pejorative ('superstition'); the text leaves its tone open.",
+"keyTerms": [
+{
+"lemma": "δεισιδαιμονία",
+"gloss": "religion, superstition"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "Σεβαστός",
+"gloss": "Augustus, the emperor"
+}
+]
+},
+{
+"id": "Acts.25.22a",
+"ref": "Acts.25.22",
+"end": "Acts.25.22",
+"heb": "Ἐβουλόμην καὶ αὐτὸς τοῦ ἀνθρώπου ἀκοῦσαι",
+"gloss": "I also would wish to hear the man myself",
+"claim": "Agrippa tells Festus he would like to hear Paul himself, and Festus promises he will hear him tomorrow.",
+"speaker": {
+"type": "human",
+"name": "King Agrippa",
+"mediator": null
+},
+"addressee": "Festus",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Caesarea, the governor's court",
+"keyTerms": [
+{
+"lemma": "βούλομαι",
+"gloss": "wish"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "Acts.25.23a",
+"ref": "Acts.25.23",
+"end": "Acts.25.25",
+"heb": "μετὰ πολλῆς φαντασίας … ἐγὼ δὲ … μηδὲν ἄξιον … πεπραχέναι",
+"gloss": "with great pomp … but I found that he had done nothing worthy of death",
+"claim": "The narrator states that Agrippa and Bernice entered the audience hall with great pomp, with tribunes and leading men; Festus presents Paul as the man the Jews cried should not live, but says he found he had done nothing deserving death and decided to send him to the emperor.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "King Agrippa and those present",
+"evaluations": [
+{
+"evaluator": "Festus",
+"of": "Paul",
+"ref": "Acts.25.25",
+"note": "had done nothing worthy of death"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court, the audience hall, next day",
+"links": [
+{
+"ref": "Acts.23.29",
+"type": "repetition",
+"note": "μηδὲν ἄξιον θανάτου",
+"to": [
+"Acts.23.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "φαντασία",
+"gloss": "pomp, display"
+},
+{
+"lemma": "ἀκροατήριον",
+"gloss": "audience hall"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+}
+]
+},
+{
+"id": "Acts.25.26a",
+"ref": "Acts.25.26",
+"end": "Acts.25.27",
+"heb": "περὶ οὗ ἀσφαλές τι γράψαι τῷ κυρίῳ οὐκ ἔχω … ὅπως τῆς ἀνακρίσεως γενομένης σχῶ τί",
+"gloss": "concerning whom I have nothing certain to write to my lord … so that, the examination having taken place, I may have something to write",
+"claim": "Festus says he has nothing definite to write to his lord about Paul and has brought him before them, especially Agrippa, so that after examination he may have something to write, since sending a prisoner without stating the charges seems unreasonable.",
+"speaker": {
+"type": "human",
+"name": "Festus",
+"mediator": null
+},
+"addressee": "King Agrippa and those present",
+"subject": [
+"the_text",
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Caesarea, the governor's court, the audience hall",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως τῆς ἀνακρίσεως γενομένης σχῶ τί",
+"gloss": "so that after the examination I may have something [to write]",
+"class": "purpose",
+"who": "Festus"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα ἐπὶ σοῦ, βασιλεῦ Ἀγρίππα",
+"note": "superlative: 'especially before you', Agrippa singled out among the hearers"
+},
+"metaCandidate": "Use of κύριος as title of the emperor (Nero) in documents",
+"ambiguity": "τῷ κυρίῳ ('the lord') refers to the emperor by context.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἀνάκρισις",
+"gloss": "examination"
+},
+{
+"lemma": "αἰτία",
+"gloss": "charge"
+}
+]
+},
+{
+"id": "Acts.26.1a",
+"ref": "Acts.26.1",
+"end": "Acts.26.3",
+"heb": "ἥγημαι ἐμαυτὸν μακάριον ἐπὶ σοῦ μέλλων … μάλιστα γνώστην ὄντα σε πάντων τῶν κατὰ Ἰουδαίους",
+"gloss": "I consider myself fortunate, being about to make my defence before you today … especially as you are an expert in all the customs and questions among the Jews",
+"claim": "Given leave by Agrippa, Paul begins his defence, calling himself fortunate to answer before Agrippa, who is especially expert in Jewish customs and questions, and asks to be heard patiently.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Agrippa",
+"ref": "Acts.26.3",
+"note": "especially knowledgeable in all Jewish customs and questions"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα γνώστην",
+"note": "superlative adverb: Agrippa 'especially' expert, the ground for Paul's gladness"
+},
+"keyTerms": [
+{
+"lemma": "ἀπολογέομαι",
+"gloss": "make a defence"
+},
+{
+"lemma": "μακάριος",
+"gloss": "fortunate, blessed"
+},
+{
+"lemma": "γνώστης",
+"gloss": "expert"
+}
+]
+},
+{
+"id": "Acts.26.4a",
+"ref": "Acts.26.4",
+"end": "Acts.26.5",
+"heb": "ὅτι κατὰ τὴν ἀκριβεστάτην αἵρεσιν τῆς ἡμετέρας θρησκείας ἔζησα Φαρισαῖος",
+"gloss": "that according to the strictest sect of our religion I lived as a Pharisee",
+"claim": "Paul states that all Jews know his manner of life from youth among his nation and in Jerusalem, and could testify that he lived as a Pharisee according to the strictest party of their religion.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.26.5",
+"note": "lived as a Pharisee in the strictest sect"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"priority": {
+"kind": "ranking",
+"heb": "κατὰ τὴν ἀκριβεστάτην αἵρεσιν",
+"note": "superlative: the Pharisees ranked as the strictest party of 'our religion'"
+},
+"links": [
+{
+"ref": "Acts.23.6",
+"type": "repetition",
+"note": "Φαρισαῖος of Paul himself",
+"to": [
+"Acts.23.6a"
+]
+}
+],
+"metaCandidate": "Josephus, War 1.110 and 2.162, Life 191 (Pharisees as most exact, ἀκριβεία, interpreters of the law)",
+"keyTerms": [
+{
+"lemma": "βίωσις",
+"gloss": "manner of life"
+},
+{
+"lemma": "ἀκριβής",
+"gloss": "strict, exact"
+},
+{
+"lemma": "θρησκεία",
+"gloss": "religion, worship"
+}
+]
+},
+{
+"id": "Acts.26.6a",
+"ref": "Acts.26.6",
+"end": "Acts.26.8",
+"heb": "ἐπ’ ἐλπίδι τῆς … ἐπαγγελίας γενομένης ὑπὸ τοῦ θεοῦ ἕστηκα κρινόμενος … τί ἄπιστον κρίνεται παρ’ ὑμῖν εἰ ὁ θεὸς νεκροὺς ἐγείρει",
+"gloss": "for hope of the promise made by God to our fathers I stand being judged … why is it judged unbelievable among you if God raises the dead?",
+"claim": "Paul declares he is on trial for the hope of God's promise to the fathers, which the twelve tribes hope to attain by worshipping night and day, and asks why it is judged incredible that God raises the dead.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa and those present",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"ambiguity": "παρ’ ὑμῖν (plural) addresses the hearers without specifying which.",
+"keyTerms": [
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "δωδεκάφυλον",
+"gloss": "the twelve tribes"
+},
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+}
+]
+},
+{
+"id": "Acts.26.9a",
+"ref": "Acts.26.9",
+"end": "Acts.26.11",
+"heb": "Ἐγὼ μὲν οὖν ἔδοξα ἐμαυτῷ πρὸς τὸ ὄνομα Ἰησοῦ τοῦ Ναζωραίου δεῖν πολλὰ ἐναντία πρᾶξαι … ἠνάγκαζον βλασφημεῖν",
+"gloss": "I myself thought I ought to do many things against the name of Jesus the Nazoraean … I tried to compel them to blaspheme",
+"claim": "Paul recounts that he thought it necessary to oppose the name of Jesus, imprisoned many saints in Jerusalem by authority of the chief priests, cast his vote when they were killed, punished them in all synagogues trying to force them to blaspheme, and pursued them to foreign cities in fury.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.26.11",
+"note": "his former self described as raging beyond measure (περισσῶς ἐμμαινόμενος) against the saints"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"links": [
+{
+"ref": "Acts.8.3",
+"type": "callback",
+"note": "Paul's imprisoning of believers",
+"to": [
+"Acts.8.1a"
+]
+},
+{
+"ref": "Acts.22.4",
+"type": "repetition",
+"note": "persecution account with binding and delivering into prisons",
+"to": [
+"Acts.22.3a"
+]
+}
+],
+"ambiguity": "ἠνάγκαζον may be conative ('tried to compel') or actual; κατήνεγκα ψῆφον may be literal voting or figurative assent.",
+"flag": {
+"reason": "Imperfect ἠνάγκαζον: conative versus completed sense uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "ἅγιος",
+"gloss": "holy one, saint"
+},
+{
+"lemma": "ψῆφος",
+"gloss": "vote, pebble"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+}
+]
+},
+{
+"id": "Acts.26.12a",
+"ref": "Acts.26.12",
+"end": "Acts.26.15",
+"heb": "Σαοὺλ Σαούλ, τί με διώκεις; σκληρόν σοι πρὸς κέντρα λακτίζειν … Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις",
+"gloss": "Saul, Saul, why do you persecute me? It is hard for you to kick against goads … I am Jesus whom you persecute",
+"claim": "Paul recounts that on the road to Damascus at midday he saw a light from heaven brighter than the sun around him and his companions, all fell, and a voice in the Hebrew dialect asked why he persecuted him; asked who he was, the Lord said 'I am Jesus whom you persecute'.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": "Paul"
+},
+"addressee": "Saul (Paul); reported to King Agrippa",
+"subject": [
+"god_nature",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "vision report within defence speech",
+"criterion": "first-person account of seeing (εἶδον) and hearing (ἤκουσα) with embedded dialogue and ἐγώ εἰμι self-identification"
+},
+"setting": "Road to Damascus, midday; reported in Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπὲρ τὴν λαμπρότητα τοῦ ἡλίου",
+"note": "the light from heaven surpasses the brightness of the sun"
+},
+"links": [
+{
+"ref": "Acts.9.4",
+"type": "repetition",
+"note": "Σαοὺλ Σαούλ, τί με διώκεις",
+"to": [
+"Acts.9.3a"
+]
+},
+{
+"ref": "Acts.9.5",
+"type": "repetition",
+"note": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις",
+"to": [
+"Acts.9.3a"
+]
+},
+{
+"ref": "Acts.22.7",
+"type": "repetition",
+"note": "Σαοὺλ Σαούλ, τί με διώκεις",
+"to": [
+"Acts.22.6a"
+]
+},
+{
+"ref": "Acts.22.8",
+"type": "repetition",
+"note": "Ἐγώ εἰμι Ἰησοῦς … ὃν σὺ διώκεις",
+"to": [
+"Acts.22.6a"
+]
+}
+],
+"ambiguity": "τῇ Ἑβραΐδι διαλέκτῳ may denote Hebrew or Aramaic; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+},
+{
+"lemma": "κέντρον",
+"gloss": "goad"
+},
+{
+"lemma": "Ἑβραΐς",
+"gloss": "Hebrew (language)"
+}
+]
+},
+{
+"id": "Acts.26.16a",
+"ref": "Acts.26.16",
+"end": "Acts.26.18",
+"heb": "εἰς τοῦτο γὰρ ὤφθην σοι, προχειρίσασθαί σε ὑπηρέτην καὶ μάρτυρα … ἀνοῖξαι ὀφθαλμοὺς αὐτῶν, τοῦ … ἐπιστρέψαι ἀπὸ σκότους εἰς φῶς καὶ τῆς ἐξουσίας τοῦ Σατανᾶ ἐπὶ τὸν θεόν",
+"gloss": "for to this end I appeared to you, to appoint you servant and witness … to open their eyes, to turn from darkness to light and from the authority of Satan to God",
+"claim": "Paul reports that Jesus told him to rise, saying he had appeared to appoint him servant and witness of what he had seen and would see, rescuing him from the people and the nations to whom he sends him, to open their eyes, turn them from darkness to light and from Satan's authority to God, so they receive forgiveness of sins and a share among those sanctified by faith in him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": "Paul"
+},
+"addressee": "Saul (Paul)",
+"subject": [
+"god_purposes",
+"reality",
+"humanity"
+],
+"form": {
+"label": "commissioning speech within vision report",
+"criterion": "imperatives (ἀνάστηθι, στῆθι) followed by εἰς τοῦτο γάρ purpose statement and articular infinitives"
+},
+"setting": "Road to Damascus; reported before Agrippa",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τοῦτο γὰρ ὤφθην σοι, προχειρίσασθαί σε ὑπηρέτην καὶ μάρτυρα",
+"gloss": "for this I appeared to you: to appoint you servant and witness",
+"class": "purpose",
+"who": "Jesus"
+},
+{
+"marker": "other",
+"heb": "ἀνοῖξαι ὀφθαλμοὺς αὐτῶν",
+"gloss": "to open their eyes",
+"class": "purpose",
+"who": "Jesus (through Paul)"
+},
+{
+"marker": "other",
+"heb": "τοῦ λαβεῖν αὐτοὺς ἄφεσιν ἁμαρτιῶν καὶ κλῆρον ἐν τοῖς ἡγιασμένοις",
+"gloss": "that they may receive forgiveness of sins and a share among the sanctified",
+"class": "purpose",
+"who": "Jesus (through Paul)"
+}
+],
+"links": [
+{
+"ref": "Ezek.2.1",
+"type": "callback",
+"note": "στῆθι ἐπὶ τοὺς πόδας σου; Hebrew עֲמֹד עַל־רַגְלֶיךָ, Greek OT στῆθι ἐπὶ τοὺς πόδας σου: wording agrees with the Greek OT; unverified",
+"to": [
+"Ezek.2.1a"
+]
+},
+{
+"ref": "Jer.1.8",
+"type": "callback",
+"note": "ἐξαιρεῖσθαί σε (Greek OT) / ἐξαιρούμενός σε; Hebrew לְהַצִּלֶךָ: agrees with the Greek OT wording; unverified",
+"to": [
+"Jer.1.4a"
+]
+},
+{
+"ref": "Isa.42.7",
+"type": "callback",
+"note": "ἀνοῖξαι ὀφθαλμοὺς τυφλῶν (Greek OT) / ἀνοῖξαι ὀφθαλμοὺς αὐτῶν; Hebrew לִפְקֹחַ עֵינַיִם עִוְרוֹת: agrees with both in sense, closer to Greek OT wording; unverified",
+"to": [
+"Isa.42.5a"
+]
+},
+{
+"ref": "Acts.26.23",
+"type": "repetition",
+"note": "φῶς with τῷ λαῷ καὶ τοῖς ἔθνεσιν",
+"to": [
+"Acts.26.22a"
+]
+}
+],
+"ambiguity": "The referent of αὐτῶν/αὐτούς (people, nations, or both) is left open.",
+"flag": {
+"reason": "The Old Testament verbal parallels are not marked as quotations by the text and their Greek/Hebrew agreement is stated from memory; unverified. ὧν τε ὀφθήσομαί σοι and the textual variant εἶδές με/εἶδες are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ὑπηρέτης",
+"gloss": "servant, assistant"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "κλῆρος",
+"gloss": "lot, share"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.26.16a -> Jer.1.8: ἐξαιρεῖσθαί σε",
+"link_words_not_in_target: Acts.26.16a -> Ezek.2.1: στῆθι ἐπὶ τοὺς πόδας σου",
+"link_words_not_in_target: Acts.26.16a -> Ezek.2.1: στῆθι ἐπὶ τοὺς πόδας σου",
+"link_words_not_in_target: Acts.26.16a -> Jer.1.8: ἐξαιρούμενός σε",
+"link_words_not_in_target: Acts.26.16a -> Isa.42.7: ἀνοῖξαι ὀφθαλμοὺς τυφλῶν",
+"link_words_not_in_target: Acts.26.16a -> Isa.42.7: ἀνοῖξαι ὀφθαλμοὺς αὐτῶν"
+]
+},
+{
+"id": "Acts.26.19a",
+"ref": "Acts.26.19",
+"end": "Acts.26.21",
+"heb": "οὐκ ἐγενόμην ἀπειθὴς τῇ οὐρανίῳ ὀπτασίᾳ … μετανοεῖν καὶ ἐπιστρέφειν ἐπὶ τὸν θεόν, ἄξια τῆς μετανοίας ἔργα πράσσοντας",
+"gloss": "I was not disobedient to the heavenly vision … [I proclaimed] that they should repent and turn to God, doing works worthy of repentance",
+"claim": "Paul states he did not disobey the heavenly vision but proclaimed in Damascus, Jerusalem, all Judea and to the nations that they repent, turn to God and do works worthy of repentance, and that for this the Jews seized him in the temple and tried to kill him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.26.19",
+"note": "not disobedient to the heavenly vision"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτόν",
+"note": "sequence: Damascus 'first', then Jerusalem, Judea, the nations; order rather than importance"
+},
+"keyTerms": [
+{
+"lemma": "ὀπτασία",
+"gloss": "vision"
+},
+{
+"lemma": "ἀπειθής",
+"gloss": "disobedient"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "ἐπιστρέφω",
+"gloss": "turn"
+}
+]
+},
+{
+"id": "Acts.26.22a",
+"ref": "Acts.26.22",
+"end": "Acts.26.23",
+"heb": "οὐδὲν ἐκτὸς λέγων ὧν τε οἱ προφῆται ἐλάλησαν μελλόντων γίνεσθαι καὶ Μωϋσῆς, εἰ παθητὸς ὁ χριστός, εἰ πρῶτος ἐξ ἀναστάσεως νεκρῶν φῶς μέλλει καταγγέλλειν",
+"gloss": "saying nothing beyond what the prophets and Moses said would come to pass: that the Christ would suffer, that first from the resurrection of the dead he would proclaim light",
+"claim": "Paul declares that with help from God he stands to this day testifying to small and great, saying nothing but what the prophets and Moses said would happen: that the Christ must suffer and, as first from the resurrection of the dead, proclaim light to the people and to the nations.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa and those present",
+"subject": [
+"the_text",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "forensic defence speech",
+"criterion": "first-person apologia (ἀπολογοῦμαι/ἀπολογεῖσθαι) before a judge, rebutting charges"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτος ἐξ ἀναστάσεως νεκρῶν",
+"note": "the Christ is 'first' from the resurrection of the dead"
+},
+"links": [
+{
+"ref": "Luke.24.46",
+"type": "callback",
+"note": "παθεῖν τὸν χριστὸν καὶ ἀναστῆναι ἐκ νεκρῶν / παθητὸς ὁ χριστός … ἐξ ἀναστάσεως νεκρῶν",
+"to": [
+"Luke.24.45a"
+]
+},
+{
+"ref": "Acts.17.3",
+"type": "callback",
+"note": "τὸν χριστὸν ἔδει παθεῖν καὶ ἀναστῆναι ἐκ νεκρῶν",
+"to": [
+"Acts.17.1a"
+]
+},
+{
+"ref": "Isa.49.6",
+"type": "callback",
+"note": "φῶς ἐθνῶν (Greek OT) / φῶς … τοῖς ἔθνεσιν; Hebrew לְאוֹר גּוֹיִם: shared in both; unverified",
+"to": [
+"Isa.49.4a"
+]
+}
+],
+"ambiguity": "The two εἰ-clauses ('whether/that') give the content of the prophets' words; no specific passages are named.",
+"flag": {
+"reason": "Isaiah link rests on shared wording φῶς … ἔθνη only; unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "παθητός",
+"gloss": "subject to suffering"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed, Christ"
+},
+{
+"lemma": "καταγγέλλω",
+"gloss": "proclaim"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.26.22a -> Luke.24.46: παθητὸς ὁ χριστός",
+"link_words_not_in_target: Acts.26.22a -> Isa.49.6: φῶς ἐθνῶν",
+"link_words_not_in_target: Acts.26.22a -> Isa.49.6: φῶς",
+"link_words_not_in_target: Acts.26.22a -> Isa.49.6: τοῖς ἔθνεσιν"
+]
+},
+{
+"id": "Acts.26.24a",
+"ref": "Acts.26.24",
+"end": "Acts.26.26",
+"heb": "Μαίνῃ, Παῦλε· τὰ πολλά σε γράμματα εἰς μανίαν περιτρέπει … Οὐ μαίνομαι … ἀλλὰ ἀληθείας καὶ σωφροσύνης ῥήματα ἀποφθέγγομαι",
+"gloss": "You are mad, Paul; your much learning is turning you to madness … I am not mad, but I speak words of truth and sobriety",
+"claim": "Festus loudly says Paul is mad from much learning; Paul replies he is not mad but speaks true and sober words, and that the king knows these matters, for this was not done in a corner.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Festus, then King Agrippa",
+"evaluations": [
+{
+"evaluator": "Festus",
+"of": "Paul",
+"ref": "Acts.26.24",
+"note": "mad, driven to madness by much learning (γράμματα)"
+},
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.26.25",
+"note": "speaks words of truth and sobriety"
+},
+{
+"evaluator": "Paul",
+"of": "Agrippa",
+"ref": "Acts.26.26",
+"note": "knows about these matters"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue interrupting defence",
+"criterion": "genitive absolute marking interruption, followed by exchange of direct speech"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"ambiguity": "τὰ πολλὰ γράμματα may mean learning in general or writings/scriptures.",
+"keyTerms": [
+{
+"lemma": "μαίνομαι",
+"gloss": "be mad"
+},
+{
+"lemma": "γράμμα",
+"gloss": "letter, writing, learning"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "σωφροσύνη",
+"gloss": "sobriety"
+}
+]
+},
+{
+"id": "Acts.26.27a",
+"ref": "Acts.26.27",
+"end": "Acts.26.29",
+"heb": "πιστεύεις, βασιλεῦ Ἀγρίππα, τοῖς προφήταις; οἶδα ὅτι πιστεύεις … Ἐν ὀλίγῳ με πείθεις Χριστιανὸν … γενέσθαι τοιούτους ὁποῖος καὶ ἐγώ εἰμι παρεκτὸς τῶν δεσμῶν τούτων",
+"gloss": "Do you believe the prophets, King Agrippa? I know that you believe … In a short time you are persuading me to make [me] a Christian … to become such as I also am, except for these bonds",
+"claim": "Paul asks Agrippa whether he believes the prophets and says he knows he does; Agrippa answers that Paul would quickly persuade him to be a Christian; Paul says he would pray to God that all his hearers become as he is, except for his chains.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "King Agrippa and all who hear",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Agrippa",
+"ref": "Acts.26.27",
+"note": "believes the prophets"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech between Paul and Agrippa"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"ambiguity": "Agrippa's Ἐν ὀλίγῳ με πείθεις Χριστιανὸν ποιῆσαι may be ironic or sincere and the construction ('in a little', 'in short time') is left open.",
+"flag": {
+"reason": "Syntax of Ἐν ὀλίγῳ με πείθεις Χριστιανὸν ποιῆσαι is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "Χριστιανός",
+"gloss": "Christian"
+},
+{
+"lemma": "εὔχομαι",
+"gloss": "pray, wish"
+}
+]
+},
+{
+"id": "Acts.26.30a",
+"ref": "Acts.26.30",
+"end": "Acts.26.32",
+"heb": "Οὐδὲν θανάτου … τι πράσσει ὁ ἄνθρωπος οὗτος … Ἀπολελύσθαι ἐδύνατο ὁ ἄνθρωπος οὗτος εἰ μὴ ἐπεκέκλητο Καίσαρα",
+"gloss": "This man is doing nothing worthy of death or bonds … This man could have been released if he had not appealed to Caesar",
+"claim": "The narrator states that the king, governor, Bernice and companions withdrew and said among themselves that Paul did nothing deserving death or chains, and Agrippa told Festus he could have been released had he not appealed to Caesar.",
+"speaker": {
+"type": "collective",
+"name": "Agrippa, Festus, Bernice and those seated with them",
+"mediator": null
+},
+"addressee": "one another; Festus",
+"evaluations": [
+{
+"evaluator": "Agrippa, Festus, Bernice and companions",
+"of": "Paul",
+"ref": "Acts.26.31",
+"note": "does nothing worthy of death or bonds"
+},
+{
+"evaluator": "Agrippa",
+"of": "Paul",
+"ref": "Acts.26.32",
+"note": "could have been released"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Caesarea, the governor's court, the audience hall before Agrippa, Bernice, Festus, tribunes and leading men",
+"links": [
+{
+"ref": "Acts.23.29",
+"type": "repetition",
+"note": "θανάτου ἢ δεσμῶν",
+"to": [
+"Acts.23.27a"
+]
+},
+{
+"ref": "Acts.25.11",
+"type": "back_reference",
+"note": "Καίσαρα ἐπικαλοῦμαι / ἐπεκέκλητο Καίσαρα",
+"to": [
+"Acts.25.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+},
+{
+"lemma": "ἀπολύω",
+"gloss": "release"
+},
+{
+"lemma": "ἐπικαλέω",
+"gloss": "appeal to"
+}
+]
+},
+{
+"id": "Acts.27.1a",
+"ref": "Acts.27.1",
+"end": "Acts.27.2",
+"heb": "παρεδίδουν τόν τε Παῦλον καί τινας ἑτέρους δεσμώτας ἑκατοντάρχῃ ὀνόματι Ἰουλίῳ σπείρης Σεβαστῆς",
+"gloss": "they handed over Paul and some other prisoners to a centurion named Julius of the Augustan cohort",
+"claim": "The narrator, speaking as 'we', states that when the sailing to Italy was decided Paul and other prisoners were handed to Julius, centurion of the Augustan cohort, and they embarked on a ship of Adramyttium, with Aristarchus a Macedonian of Thessalonica.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Caesarea, embarkation for Italy",
+"metaCandidate": "Cohors Augusta attested in Syria/Batanaea (inscriptions); Adramyttium as port in Mysia",
+"ambiguity": "The identity of the 'we' narrator is not stated in the text.",
+"keyTerms": [
+{
+"lemma": "ἑκατοντάρχης",
+"gloss": "centurion"
+},
+{
+"lemma": "σπεῖρα",
+"gloss": "cohort"
+},
+{
+"lemma": "Σεβαστός",
+"gloss": "Augustan"
+}
+]
+},
+{
+"id": "Acts.27.3a",
+"ref": "Acts.27.3",
+"end": "Acts.27.3",
+"heb": "φιλανθρώπως τε ὁ Ἰούλιος τῷ Παύλῳ χρησάμενος ἐπέτρεψεν πρὸς τοὺς φίλους … ἐπιμελείας τυχεῖν",
+"gloss": "and Julius, treating Paul humanely, allowed him to go to his friends and receive care",
+"claim": "The narrator states that next day they landed at Sidon, where Julius treated Paul kindly and let him go to his friends to be cared for.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Julius",
+"ref": "Acts.27.3",
+"note": "treated Paul humanely"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Sidon",
+"keyTerms": [
+{
+"lemma": "φιλανθρώπως",
+"gloss": "humanely, kindly"
+},
+{
+"lemma": "ἐπιμέλεια",
+"gloss": "care"
+}
+]
+},
+{
+"id": "Acts.27.4a",
+"ref": "Acts.27.4",
+"end": "Acts.27.6",
+"heb": "ὑπεπλεύσαμεν τὴν Κύπρον διὰ τὸ τοὺς ἀνέμους εἶναι ἐναντίους … κατήλθομεν εἰς Μύρα τῆς Λυκίας … πλοῖον Ἀλεξανδρῖνον πλέον εἰς τὴν Ἰταλίαν",
+"gloss": "we sailed under the lee of Cyprus because the winds were contrary … we came down to Myra of Lycia … an Alexandrian ship sailing to Italy",
+"claim": "The narrator states that because of contrary winds they sailed under the lee of Cyprus, crossed the sea off Cilicia and Pamphylia to Myra in Lycia, where the centurion transferred them to an Alexandrian ship bound for Italy.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Sidon to Myra",
+"metaCandidate": "Alexandrian grain ships on the Egypt-Rome route; Myra (Andriake harbour granary)",
+"keyTerms": [
+{
+"lemma": "ὑποπλέω",
+"gloss": "sail under the lee"
+},
+{
+"lemma": "ἄνεμος",
+"gloss": "wind"
+},
+{
+"lemma": "Ἀλεξανδρῖνος",
+"gloss": "Alexandrian"
+}
+]
+},
+{
+"id": "Acts.27.7a",
+"ref": "Acts.27.7",
+"end": "Acts.27.8",
+"heb": "μὴ προσεῶντος ἡμᾶς τοῦ ἀνέμου, ὑπεπλεύσαμεν τὴν Κρήτην κατὰ Σαλμώνην … εἰς τόπον τινὰ καλούμενον Καλοὺς Λιμένας",
+"gloss": "the wind not permitting us, we sailed under the lee of Crete off Salmone … to a place called Fair Havens",
+"claim": "The narrator states that after many slow days they came with difficulty off Cnidus, and as the wind hindered them sailed under Crete off Salmone, reaching with difficulty Fair Havens near the city of Lasea.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Myra to Crete",
+"metaCandidate": "Cnidus, Cape Salmone, Fair Havens (Kaloi Limenes) and Lasea on southern Crete (site identifications)",
+"keyTerms": [
+{
+"lemma": "βραδυπλοέω",
+"gloss": "sail slowly"
+},
+{
+"lemma": "μόλις",
+"gloss": "with difficulty"
+},
+{
+"lemma": "λιμήν",
+"gloss": "harbour"
+}
+]
+},
+{
+"id": "Acts.27.9a",
+"ref": "Acts.27.9",
+"end": "Acts.27.11",
+"heb": "Ἄνδρες, θεωρῶ ὅτι μετὰ ὕβρεως καὶ πολλῆς ζημίας … μέλλειν ἔσεσθαι τὸν πλοῦν … ὁ δὲ ἑκατοντάρχης τῷ κυβερνήτῃ καὶ τῷ ναυκλήρῳ",
+"gloss": "Men, I perceive that the voyage will be with injury and much loss … but the centurion [was persuaded] by the pilot and the shipowner rather than by what Paul said",
+"claim": "The narrator states that since sailing was now dangerous because the Fast had passed, Paul warned that the voyage would bring injury and loss of cargo, ship and lives, but the centurion trusted the pilot and the owner more than Paul.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "those aboard",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Fair Havens, Crete, after the Fast",
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον ἐπείθετο ἢ",
+"note": "the centurion gave more credence to the pilot and owner than to Paul's words"
+},
+"links": [
+{
+"ref": "Acts.27.21",
+"type": "back_reference",
+"note": "ὕβρις and ζημία repeated by Paul after the storm",
+"to": [
+"Acts.27.21a"
+]
+}
+],
+"metaCandidate": "Ancient sailing season (mare clausum, Vegetius 4.39); 'the Fast' as the Day of Atonement and its date in the year",
+"ambiguity": "ἡ νηστεία is not further identified in the text.",
+"keyTerms": [
+{
+"lemma": "νηστεία",
+"gloss": "fast"
+},
+{
+"lemma": "ὕβρις",
+"gloss": "injury, damage"
+},
+{
+"lemma": "ζημία",
+"gloss": "loss"
+},
+{
+"lemma": "κυβερνήτης",
+"gloss": "pilot"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.27.9a -> Acts.27.21: ὕβρις"
+]
+},
+{
+"id": "Acts.27.12a",
+"ref": "Acts.27.12",
+"end": "Acts.27.13",
+"heb": "οἱ πλείονες ἔθεντο βουλὴν ἀναχθῆναι … εἴ πως δύναιντο καταντήσαντες εἰς Φοίνικα παραχειμάσαι",
+"gloss": "the majority formed a plan to put out from there, if somehow they could reach Phoenix and winter there",
+"claim": "The narrator states that since the harbour was unsuitable for wintering, the majority decided to sail to Phoenix, a Cretan harbour, and when a gentle south wind blew they set out along Crete.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Fair Havens, Crete",
+"priority": {
+"kind": "ranking",
+"heb": "οἱ πλείονες",
+"note": "comparative: the majority decided against the minority (including Paul's warning)"
+},
+"metaCandidate": "Location of Phoenix on Crete (Loutro / Phineka) and its orientation κατὰ λίβα καὶ κατὰ χῶρον",
+"flag": {
+"reason": "βλέποντα κατὰ λίβα καὶ κατὰ χῶρον (facing southwest and northwest, or 'down' those winds) is uncertain in sense."
+},
+"keyTerms": [
+{
+"lemma": "παραχειμάζω",
+"gloss": "winter"
+},
+{
+"lemma": "βουλή",
+"gloss": "plan, counsel"
+},
+{
+"lemma": "νότος",
+"gloss": "south wind"
+}
+]
+},
+{
+"id": "Acts.27.14a",
+"ref": "Acts.27.14",
+"end": "Acts.27.17",
+"heb": "ἔβαλεν κατ’ αὐτῆς ἄνεμος τυφωνικὸς ὁ καλούμενος … φοβούμενοί τε μὴ εἰς τὴν Σύρτιν ἐκπέσωσιν",
+"gloss": "there struck down from it a typhoon-like wind called Euraquilo … and fearing lest they run aground on the Syrtis",
+"claim": "The narrator states that a violent wind called Euraquilo rushed down from Crete, the ship was caught and driven; under the lee of Cauda they secured the boat, undergirded the ship, and fearing the Syrtis lowered the gear and were driven along.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "South of Crete, off Cauda",
+"metaCandidate": "Cauda (Gavdos); the Syrtis shoals off Libya; ancient ship undergirding (hypozomata)",
+"ambiguity": "κατ’ αὐτῆς may refer to Crete ('down from it') or the ship; τὸ σκεῦος (lowered 'gear') is not specified.",
+"flag": {
+"reason": "Meaning of χαλάσαντες τὸ σκεῦος (sail, anchor or gear) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "τυφωνικός",
+"gloss": "typhoon-like"
+},
+{
+"lemma": "Εὐρακύλων",
+"gloss": "Euraquilo (north-east wind)"
+},
+{
+"lemma": "Σύρτις",
+"gloss": "Syrtis (shoals)"
+}
+]
+},
+{
+"id": "Acts.27.18a",
+"ref": "Acts.27.18",
+"end": "Acts.27.20",
+"heb": "λοιπὸν περιῃρεῖτο … τοῦ σῴζεσθαι ἡμᾶς",
+"gloss": "thereafter all hope of our being saved was being taken away",
+"claim": "The narrator states that, violently storm-tossed, they jettisoned cargo the next day and the ship's tackle on the third, and with neither sun nor stars for many days all hope of rescue was being abandoned.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "At sea",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ πλείονας ἡμέρας",
+"note": "comparative of duration only; ranks nothing"
+},
+"keyTerms": [
+{
+"lemma": "ἐκβολή",
+"gloss": "jettison"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Acts.27.21a",
+"ref": "Acts.27.21",
+"end": "Acts.27.22",
+"heb": "Ἔδει μέν, ὦ ἄνδρες, πειθαρχήσαντάς μοι μὴ ἀνάγεσθαι ἀπὸ τῆς Κρήτης … ἀποβολὴ γὰρ ψυχῆς οὐδεμία ἔσται ἐξ ὑμῶν πλὴν τοῦ πλοίου",
+"gloss": "You ought, men, to have obeyed me and not set sail from Crete … for there will be no loss of life among you, only of the ship",
+"claim": "Paul, standing among them after long fasting, says they should have heeded him and not sailed from Crete, and urges them to take heart, for no life will be lost, only the ship.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "those aboard",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "At sea, during the storm",
+"links": [
+{
+"ref": "Acts.27.10",
+"type": "back_reference",
+"note": "ὕβρις … ζημία, Paul's earlier warning",
+"to": [
+"Acts.27.9a"
+]
+}
+],
+"ambiguity": "27.10 had forecast loss of lives; 27.22 says none will be lost; the text grounds the change in the vision that follows.",
+"keyTerms": [
+{
+"lemma": "πειθαρχέω",
+"gloss": "obey"
+},
+{
+"lemma": "εὐθυμέω",
+"gloss": "take heart"
+},
+{
+"lemma": "ἀποβολή",
+"gloss": "loss"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.27.21a -> Acts.27.10: ὕβρις"
+]
+},
+{
+"id": "Acts.27.23a",
+"ref": "Acts.27.23",
+"end": "Acts.27.26",
+"heb": "παρέστη γάρ μοι ταύτῃ τῇ … τοῦ θεοῦ, οὗ … ᾧ καὶ λατρεύω … Μὴ φοβοῦ, Παῦλε· Καίσαρί σε δεῖ παραστῆναι, καὶ ἰδοὺ κεχάρισταί σοι ὁ θεὸς πάντας τοὺς πλέοντας μετὰ σοῦ",
+"gloss": "for there stood by me this night [an angel] of the God whose I am and whom I serve, saying: 'Do not fear, Paul; you must stand before Caesar, and behold, God has granted you all who sail with you'",
+"claim": "Paul reports that an angel of the God to whom he belongs and whom he serves stood by him that night and said he must stand before Caesar and that God has granted him all who sail with him; Paul says he believes God that it will be as told him, and that they must run aground on an island.",
+"speaker": {
+"type": "other_being",
+"name": "an angel of God",
+"mediator": "Paul"
+},
+"addressee": "Paul; reported to those aboard",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "reported night vision with oracle",
+"criterion": "γάρ-clause narrating an appearance (παρέστη) with quoted speech, followed by declaration of trust (πιστεύω) and prediction (δεῖ)"
+},
+"setting": "At sea, during the storm",
+"links": [
+{
+"ref": "Acts.23.11",
+"type": "repetition",
+"note": "appearance by night with δεῖ and Rome/Caesar destination",
+"to": [
+"Acts.23.11a"
+]
+},
+{
+"ref": "Acts.25.11",
+"type": "back_reference",
+"note": "Καίσαρα ἐπικαλοῦμαι / Καίσαρί σε δεῖ παραστῆναι",
+"to": [
+"Acts.25.9a"
+]
+}
+],
+"ambiguity": "Whether God 'granted' the others in answer to Paul's prayer is not stated.",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel, messenger"
+},
+{
+"lemma": "λατρεύω",
+"gloss": "serve, worship"
+},
+{
+"lemma": "χαρίζομαι",
+"gloss": "grant, give freely"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+}
+]
+},
+{
+"id": "Acts.27.27a",
+"ref": "Acts.27.27",
+"end": "Acts.27.29",
+"heb": "Ὡς δὲ τεσσαρεσκαιδεκάτη νὺξ ἐγένετο διαφερομένων ἡμῶν ἐν τῷ Ἀδρίᾳ … βολίσαντες εὗρον ὀργυιὰς εἴκοσι … εὗρον ὀργυιὰς δεκαπέντε",
+"gloss": "when the fourteenth night came, as we were driven across the Adria … sounding, they found twenty fathoms … they found fifteen fathoms",
+"claim": "The narrator states that on the fourteenth night, drifting in the Adria, the sailors suspected land, took soundings of twenty and then fifteen fathoms, and fearing rocks dropped four anchors from the stern and prayed for day.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "The Adria, fourteenth night",
+"metaCandidate": "Ancient extent of 'the Adria' (central Mediterranean); bathymetry near St Paul's Bay, Malta",
+"keyTerms": [
+{
+"lemma": "Ἀδρίας",
+"gloss": "Adriatic sea"
+},
+{
+"lemma": "βολίζω",
+"gloss": "take soundings"
+},
+{
+"lemma": "ὀργυιά",
+"gloss": "fathom"
+}
+]
+},
+{
+"id": "Acts.27.30a",
+"ref": "Acts.27.30",
+"end": "Acts.27.32",
+"heb": "Ἐὰν μὴ οὗτοι μείνωσιν ἐν τῷ πλοίῳ, ὑμεῖς σωθῆναι οὐ δύνασθε",
+"gloss": "Unless these remain in the ship, you cannot be saved",
+"claim": "When the sailors tried to escape in the boat on the pretext of laying anchors from the bow, Paul told the centurion and soldiers that unless they stayed they could not be saved; the soldiers cut the boat's ropes.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the centurion and the soldiers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sailors",
+"ref": "Acts.27.30",
+"note": "seeking to flee under a pretext (προφάσει)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "At anchor in the night",
+"keyTerms": [
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "σκάφη",
+"gloss": "boat"
+}
+]
+},
+{
+"id": "Acts.27.33a",
+"ref": "Acts.27.33",
+"end": "Acts.27.34",
+"heb": "τοῦτο γὰρ πρὸς τῆς ὑμετέρας σωτηρίας ὑπάρχει· οὐδενὸς γὰρ ὑμῶν θρὶξ … τῆς κεφαλῆς",
+"gloss": "for this is for your safety; for not a hair from the head of any of you will perish",
+"claim": "Before dawn Paul urges all to eat after fourteen days without food, saying it is for their preservation, since not a hair of anyone's head will perish.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "all aboard",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "At anchor before dawn",
+"links": [
+{
+"ref": "Luke.21.18",
+"type": "callback",
+"note": "θρὶξ ἐκ τῆς κεφαλῆς ὑμῶν οὐ μὴ ἀπόληται / θρὶξ ἀπὸ τῆς κεφαλῆς ἀπολεῖται",
+"to": [
+"Luke.21.16a"
+]
+},
+{
+"ref": "1Sam.14.45",
+"type": "callback",
+"note": "proverbial 'not a hair of his head shall fall'; Hebrew אִם־יִפֹּל מִשַּׂעֲרַת רֹאשׁוֹ: shared idiom only; unverified",
+"to": [
+"1Sam.14.45a"
+]
+}
+],
+"flag": {
+"reason": "1 Samuel parallel is idiom-level and stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "τροφή",
+"gloss": "food"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "safety, salvation"
+},
+{
+"lemma": "θρίξ",
+"gloss": "hair"
+}
+]
+},
+{
+"id": "Acts.27.35a",
+"ref": "Acts.27.35",
+"end": "Acts.27.38",
+"heb": "λαβὼν ἄρτον εὐχαρίστησεν τῷ θεῷ ἐνώπιον πάντων καὶ κλάσας ἤρξατο ἐσθίειν … ἤμεθα δὲ … διακόσιαι ἑβδομήκοντα ἕξ",
+"gloss": "taking bread he gave thanks to God before all and breaking it began to eat … and we were in all two hundred seventy-six souls in the ship",
+"claim": "The narrator states that Paul took bread, gave thanks to God before all, broke it and ate; all took heart and ate; there were two hundred seventy-six persons aboard; when satisfied they lightened the ship by throwing the wheat into the sea.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "At anchor before dawn",
+"links": [
+{
+"ref": "Luke.22.19",
+"type": "callback",
+"note": "λαβὼν ἄρτον εὐχαριστήσας ἔκλασεν / λαβὼν ἄρτον εὐχαρίστησεν … κλάσας",
+"to": [
+"Luke.22.19a"
+]
+},
+{
+"ref": "Luke.24.30",
+"type": "callback",
+"note": "λαβὼν τὸν ἄρτον … κλάσας",
+"to": [
+"Luke.24.28a"
+]
+}
+],
+"divergence": "The number 276 has a variant (some witnesses read about 76 or 275); unverified.",
+"metaCandidate": "Capacity of Alexandrian grain ships (Josephus, Life 15: ship of about 600)",
+"flag": {
+"reason": "Divergence noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+},
+{
+"lemma": "κλάω",
+"gloss": "break"
+},
+{
+"lemma": "σῖτος",
+"gloss": "wheat"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.27.35a -> Luke.22.19: κλάσας"
+]
+},
+{
+"id": "Acts.27.39a",
+"ref": "Acts.27.39",
+"end": "Acts.27.41",
+"heb": "κόλπον δέ τινα κατενόουν ἔχοντα αἰγιαλὸν … περιπεσόντες δὲ εἰς τόπον διθάλασσον … τὴν ναῦν",
+"gloss": "they noticed a bay having a beach … falling into a place between two seas they ran the ship aground",
+"claim": "The narrator states that at day they did not recognise the land but saw a bay with a beach, cast off anchors, loosed rudders, raised the foresail and made for the beach, but struck a place between two seas; the bow stuck fast and the stern broke up under the force.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Coast of an unknown land at daybreak",
+"metaCandidate": "St Paul's Bay, Malta, and the islet channel; Roman-era anchors found off Malta",
+"flag": {
+"reason": "τόπος διθάλασσος (reef, sandbar or channel) and ἀρτέμων are rare terms; sense uncertain."
+},
+"keyTerms": [
+{
+"lemma": "αἰγιαλός",
+"gloss": "beach"
+},
+{
+"lemma": "διθάλασσος",
+"gloss": "between two seas"
+},
+{
+"lemma": "ἀρτέμων",
+"gloss": "foresail"
+}
+]
+},
+{
+"id": "Acts.27.42a",
+"ref": "Acts.27.42",
+"end": "Acts.27.44",
+"heb": "τῶν δὲ στρατιωτῶν βουλὴ ἐγένετο ἵνα τοὺς δεσμώτας ἀποκτείνωσιν, μή τις ἐκκολυμβήσας διαφύγῃ … καὶ οὕτως ἐγένετο πάντας διασωθῆναι ἐπὶ τὴν γῆν",
+"gloss": "the soldiers' plan was to kill the prisoners, lest anyone swim away and escape … and so it came about that all were brought safely to land",
+"claim": "The narrator states that the soldiers planned to kill the prisoners to prevent escape, but the centurion, wishing to save Paul, stopped them and ordered swimmers to jump first and the rest to follow on planks and pieces of the ship, and so all came safely to land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the centurion",
+"ref": "Acts.27.43",
+"note": "wishing to save Paul"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "The wreck site",
+"purposes": [
+{
+"marker": "hina",
+"heb": "βουλὴ ἐγένετο ἵνα τοὺς δεσμώτας ἀποκτείνωσιν",
+"gloss": "the plan was that they kill the prisoners",
+"class": "content",
+"who": "the soldiers"
+},
+{
+"marker": "other",
+"heb": "μή τις ἐκκολυμβήσας διαφύγῃ",
+"gloss": "lest anyone swim off and escape",
+"class": "negative_purpose",
+"who": "the soldiers"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πρώτους",
+"note": "sequence: swimmers 'first' to land; order, not importance"
+},
+"links": [
+{
+"ref": "Acts.27.24",
+"type": "fulfillment",
+"note": "κεχάρισταί σοι ὁ θεὸς πάντας τοὺς πλέοντας / πάντας διασωθῆναι",
+"to": [
+"Acts.27.23a"
+]
+},
+{
+"ref": "Acts.27.22",
+"type": "fulfillment",
+"note": "ἀποβολὴ ψυχῆς οὐδεμία",
+"to": [
+"Acts.27.21a"
+]
+}
+],
+"metaCandidate": "Roman military liability for escaped prisoners (cf. Code of Justinian 9.4.4)",
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "plan"
+},
+{
+"lemma": "δεσμώτης",
+"gloss": "prisoner"
+},
+{
+"lemma": "διασῴζω",
+"gloss": "bring safely through"
+}
+]
+},
+{
+"id": "Acts.28.1a",
+"ref": "Acts.28.1",
+"end": "Acts.28.2",
+"heb": "ἡ νῆσος καλεῖται … βάρβαροι παρεῖχον οὐ τὴν τυχοῦσαν φιλανθρωπίαν ἡμῖν",
+"gloss": "the island is called Melite … and the barbarians showed us no ordinary kindness",
+"claim": "The narrator states that once safe they learned the island was called Melite, and the local people showed them uncommon kindness, kindling a fire and receiving them all because of rain and cold.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the islanders",
+"ref": "Acts.28.2",
+"note": "showed no ordinary kindness"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Malta (Melite), after the shipwreck",
+"divergence": "Some manuscripts read Μελιτήνη or a form linked with another island; unverified.",
+"metaCandidate": "Malta in the Roman period (Punic-speaking population); identification of Melite",
+"flag": {
+"reason": "Divergence noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "νῆσος",
+"gloss": "island"
+},
+{
+"lemma": "βάρβαρος",
+"gloss": "non-Greek speaker"
+},
+{
+"lemma": "φιλανθρωπία",
+"gloss": "kindness"
+}
+]
+},
+{
+"id": "Acts.28.3a",
+"ref": "Acts.28.3",
+"end": "Acts.28.6",
+"heb": "Πάντως φονεύς ἐστιν ὁ ἄνθρωπος οὗτος ὃν διασωθέντα ἐκ τῆς θαλάσσης ἡ δίκη ζῆν οὐκ εἴασεν … ἔλεγον",
+"gloss": "Surely this man is a murderer, whom, though saved from the sea, Justice has not allowed to live … they said he was a god",
+"claim": "The narrator states that a viper fastened on Paul's hand; the islanders said he must be a murderer whom Justice would not let live, but when he shook it off unharmed and nothing happened, they changed their minds and said he was a god.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "the islanders",
+"of": "Paul",
+"ref": "Acts.28.4",
+"note": "surely a murderer pursued by Justice"
+},
+{
+"evaluator": "the islanders",
+"of": "Paul",
+"ref": "Acts.28.6",
+"note": "said to be a god"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Malta, at the fire",
+"ambiguity": "ἡ δίκη may be a personified goddess (Dike) or abstract justice; the narrator does not endorse either evaluation of Paul.",
+"keyTerms": [
+{
+"lemma": "ἔχιδνα",
+"gloss": "viper"
+},
+{
+"lemma": "δίκη",
+"gloss": "justice, Justice"
+},
+{
+"lemma": "φονεύς",
+"gloss": "murderer"
+},
+{
+"lemma": "θεός",
+"gloss": "god"
+}
+]
+},
+{
+"id": "Acts.28.7a",
+"ref": "Acts.28.7",
+"end": "Acts.28.10",
+"heb": "ὁ Παῦλος εἰσελθὼν καὶ προσευξάμενος ἐπιθεὶς τὰς χεῖρας αὐτῷ ἰάσατο αὐτόν",
+"gloss": "Paul, going in and praying, laid his hands on him and healed him",
+"claim": "The narrator states that Publius, the first man of the island, hosted them three days; Paul prayed for his father, sick with fever and dysentery, laid hands on him and healed him; others with illnesses came and were cured, and they honoured them and supplied their needs.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Malta, estate of Publius",
+"priority": {
+"kind": "ranking",
+"heb": "τῷ πρώτῳ τῆς νήσου",
+"note": "title 'the first [man] of the island' for Publius"
+},
+"metaCandidate": "Inscriptions from Malta using πρῶτος Μελιταίων as an official title (IG XIV 601, CIL X 7495)",
+"keyTerms": [
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+},
+{
+"lemma": "θεραπεύω",
+"gloss": "cure"
+},
+{
+"lemma": "πυρετός",
+"gloss": "fever"
+},
+{
+"lemma": "δυσεντέριον",
+"gloss": "dysentery"
+}
+]
+},
+{
+"id": "Acts.28.11a",
+"ref": "Acts.28.11",
+"end": "Acts.28.14",
+"heb": "ἐν πλοίῳ παρακεχειμακότι ἐν τῇ νήσῳ Ἀλεξανδρίνῳ, παρασήμῳ Διοσκούροις … καὶ οὕτως εἰς τὴν Ῥώμην ἤλθαμεν",
+"gloss": "in an Alexandrian ship that had wintered at the island, with the Dioscuri as figurehead … and so we came to Rome",
+"claim": "The narrator states that after three months they sailed in an Alexandrian ship with the Dioscuri emblem, put in at Syracuse three days, reached Rhegium, then Puteoli the next day, found brothers there and stayed seven days, and so came to Rome.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Malta to Puteoli",
+"metaCandidate": "Syracuse, Rhegium, Puteoli as grain-ship ports; Dioscuri as patrons of sailors (iconography)",
+"keyTerms": [
+{
+"lemma": "Διόσκουροι",
+"gloss": "Dioscuri"
+},
+{
+"lemma": "παράσημος",
+"gloss": "emblem, figurehead"
+},
+{
+"lemma": "Ῥώμη",
+"gloss": "Rome"
+}
+]
+},
+{
+"id": "Acts.28.15a",
+"ref": "Acts.28.15",
+"end": "Acts.28.16",
+"heb": "οἱ ἀδελφοὶ … εἰς ἀπάντησιν ἡμῖν ἄχρι Ἀππίου Φόρου καὶ Τριῶν Ταβερνῶν, οὓς ἰδὼν ὁ Παῦλος εὐχαριστήσας τῷ θεῷ ἔλαβε θάρσος",
+"gloss": "the brothers came to meet us as far as the Forum of Appius and Three Taverns; seeing them, Paul thanked God and took courage",
+"claim": "The narrator states that brothers from Rome came to meet them at Forum of Appius and Three Taverns, and Paul thanked God and took courage; in Rome Paul was allowed to live by himself with a soldier guarding him.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person plural 'we')",
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person plural travel narrative",
+"criterion": "narrative in the first person plural (ἡμεῖς) with itinerary verbs of sailing and arrival"
+},
+"setting": "Via Appia approaching Rome; Rome",
+"metaCandidate": "Forum Appii and Tres Tabernae on the Via Appia (itineraries, Horace Satires 1.5); Roman custodia militaris",
+"keyTerms": [
+{
+"lemma": "ἀπάντησις",
+"gloss": "meeting"
+},
+{
+"lemma": "θάρσος",
+"gloss": "courage"
+},
+{
+"lemma": "φυλάσσω",
+"gloss": "guard"
+}
+]
+},
+{
+"id": "Acts.28.17a",
+"ref": "Acts.28.17",
+"end": "Acts.28.20",
+"heb": "οὐδὲν ἐναντίον ποιήσας τῷ λαῷ ἢ τοῖς ἔθεσι τοῖς πατρῴοις δέσμιος ἐξ Ἱεροσολύμων παρεδόθην … ἕνεκεν γὰρ τῆς ἐλπίδος τοῦ Ἰσραὴλ τὴν ἅλυσιν ταύτην περίκειμαι",
+"gloss": "having done nothing against the people or the ancestral customs, I was handed over as a prisoner from Jerusalem … for because of the hope of Israel I wear this chain",
+"claim": "Paul tells the leading Jews of Rome that, though he did nothing against the people or the ancestral customs, he was handed over to the Romans, who wanted to release him for lack of a capital charge; he was forced to appeal to Caesar, not to accuse his nation, and he wears this chain for the hope of Israel.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the leading Jews in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Acts.28.17",
+"note": "did nothing against the people or the ancestral customs"
+},
+{
+"evaluator": "Paul",
+"of": "the Romans",
+"ref": "Acts.28.18",
+"note": "wished to release him"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Rome, three days after arrival",
+"links": [
+{
+"ref": "Acts.26.6",
+"type": "repetition",
+"note": "ἐλπίς of the promise to the fathers / of Israel",
+"to": [
+"Acts.26.6a"
+]
+},
+{
+"ref": "Acts.25.11",
+"type": "back_reference",
+"note": "ἐπικαλέσασθαι Καίσαρα",
+"to": [
+"Acts.25.9a"
+]
+}
+],
+"metaCandidate": "Jewish community of Rome in the 50s-60s (catacomb inscriptions; Suetonius, Claudius 25.4)",
+"keyTerms": [
+{
+"lemma": "ἔθος",
+"gloss": "custom"
+},
+{
+"lemma": "ἅλυσις",
+"gloss": "chain"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.28.17a -> Acts.26.6: ἐλπίς"
+]
+},
+{
+"id": "Acts.28.21a",
+"ref": "Acts.28.21",
+"end": "Acts.28.22",
+"heb": "Ἡμεῖς οὔτε γράμματα περὶ σοῦ ἐδεξάμεθα ἀπὸ τῆς Ἰουδαίας … περὶ μὲν γὰρ τῆς αἱρέσεως ταύτης γνωστὸν … ὅτι πανταχοῦ ἀντιλέγεται",
+"gloss": "We have neither received letters about you from Judea … for concerning this sect it is known to us that everywhere it is spoken against",
+"claim": "The Roman Jewish leaders say they have received no letters about Paul from Judea nor any report of evil from the brothers, but wish to hear his views, since this sect is everywhere spoken against.",
+"speaker": {
+"type": "collective",
+"name": "the leading Jews in Rome",
+"mediator": null
+},
+"addressee": "Paul",
+"evaluations": [
+{
+"evaluator": "the leading Jews in Rome",
+"of": "the sect",
+"ref": "Acts.28.22",
+"note": "everywhere spoken against"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Rome, Paul's lodging",
+"links": [
+{
+"ref": "Acts.24.5",
+"type": "repetition",
+"note": "αἵρεσις of the Nazoraeans",
+"to": [
+"Acts.24.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γράμμα",
+"gloss": "letter, writing"
+},
+{
+"lemma": "αἵρεσις",
+"gloss": "sect"
+},
+{
+"lemma": "ἀντιλέγω",
+"gloss": "speak against"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.28.21a -> Acts.24.5: αἵρεσις"
+]
+},
+{
+"id": "Acts.28.23a",
+"ref": "Acts.28.23",
+"end": "Acts.28.24",
+"heb": "διαμαρτυρόμενος τὴν βασιλείαν τοῦ θεοῦ πείθων τε … περὶ τοῦ Ἰησοῦ ἀπό τε τοῦ νόμου Μωϋσέως καὶ τῶν προφητῶν ἀπὸ πρωῒ ἕως ἑσπέρας",
+"gloss": "solemnly testifying to the kingdom of God and persuading them concerning Jesus from both the law of Moses and the prophets, from morning until evening",
+"claim": "The narrator states that many came to Paul's lodging, where he expounded, testifying to the kingdom of God and persuading them about Jesus from the law of Moses and the prophets all day; some were persuaded and some disbelieved.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past-tense narrative chain with participles and aorist main verbs"
+},
+"setting": "Rome, Paul's lodging, an appointed day",
+"links": [
+{
+"ref": "Acts.26.22",
+"type": "repetition",
+"note": "οἱ προφῆται … καὶ Μωϋσῆς / τοῦ νόμου Μωϋσέως καὶ τῶν προφητῶν",
+"to": [
+"Acts.26.22a"
+]
+},
+{
+"ref": "Acts.24.14",
+"type": "repetition",
+"note": "τὸν νόμον … τοῖς προφήταις",
+"to": [
+"Acts.24.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "διαμαρτύρομαι",
+"gloss": "testify solemnly"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Acts.28.25a",
+"ref": "Acts.28.25",
+"end": "Acts.28.27",
+"heb": "Καλῶς τὸ πνεῦμα τὸ ἅγιον ἐλάλησεν διὰ Ἠσαΐου τοῦ προφήτου πρὸς τοὺς πατέρας … Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε … καὶ ἰάσομαι αὐτούς",
+"gloss": "Rightly the Holy Spirit spoke through Isaiah the prophet to your fathers, saying: '… With hearing you will hear and not understand … and I will heal them'",
+"claim": "As they left in disagreement Paul says that the Holy Spirit spoke rightly through Isaiah to their fathers, telling him to go to this people and say they will hear but not understand and see but not perceive, for the people's heart has grown dull, lest they see, hear, understand, turn, and he heal them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Jews in Rome who disagreed",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Holy Spirit",
+"ref": "Acts.28.25",
+"note": "spoke rightly (Καλῶς)"
+},
+{
+"evaluator": "the quoted oracle",
+"of": "this people",
+"ref": "Acts.28.27",
+"note": "their heart has grown dull, ears heavy, eyes closed"
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prophetic quotation within narrative",
+"criterion": "Paul's ῥῆμα ἕν introducing a citation with speaking-through formula (ἐλάλησεν διὰ … λέγων)"
+},
+"setting": "Rome, Paul's lodging, at the dispersal",
+"purposes": [
+{
+"marker": "other",
+"heb": "μήποτε ἴδωσιν τοῖς ὀφθαλμοῖς … καὶ ἐπιστρέψωσιν, καὶ ἰάσομαι αὐτούς",
+"gloss": "lest they see with their eyes … and turn, and I heal them",
+"class": "negative_purpose",
+"who": "the people (closing their eyes), within the quoted oracle"
+}
+],
+"links": [
+{
+"ref": "Isa.6.9",
+"type": "quotation",
+"note": "Πορεύθητι … Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε, καὶ βλέποντες βλέψετε καὶ οὐ μὴ ἴδητε: agrees with the Greek OT (future indicatives); Hebrew has imperatives שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ; unverified",
+"to": [
+"Isa.6.8a"
+]
+},
+{
+"ref": "Isa.6.10",
+"type": "quotation",
+"note": "ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου … καὶ ἰάσομαι αὐτούς: agrees with the Greek OT (passive/indicative); Hebrew has imperatives הַשְׁמֵן לֵב־הָעָם and וְרָפָא לוֹ; unverified",
+"to": [
+"Isa.6.8a"
+]
+},
+{
+"ref": "Matt.13.14",
+"type": "repetition",
+"note": "same citation Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε",
+"to": [
+"Matt.13.13a"
+]
+}
+],
+"ambiguity": "In the citation the subject of μήποτε (the people's own closing, or the purpose of God's sending) is left open by the Greek wording.",
+"flag": {
+"reason": "Agreement of the citation with the Greek OT versus the Hebrew is stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "συνίημι",
+"gloss": "understand"
+},
+{
+"lemma": "παχύνω",
+"gloss": "make dull, fatten"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.28.25a -> Isa.6.9: Πορεύθητι",
+"link_words_not_in_target: Acts.28.25a -> Isa.6.9: Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε",
+"link_words_not_in_target: Acts.28.25a -> Isa.6.9: καὶ βλέποντες βλέψετε καὶ οὐ μὴ ἴδητε",
+"link_words_not_in_target: Acts.28.25a -> Isa.6.10: ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου",
+"link_words_not_in_target: Acts.28.25a -> Isa.6.10: καὶ ἰάσομαι αὐτούς"
+]
+},
+{
+"id": "Acts.28.28a",
+"ref": "Acts.28.28",
+"end": "Acts.28.28",
+"heb": "γνωστὸν οὖν … ὅτι τοῖς ἔθνεσιν ἀπεστάλη … τὸ σωτήριον τοῦ θεοῦ· αὐτοὶ καὶ",
+"gloss": "Let it be known to you, then, that this salvation of God has been sent to the nations; they also will listen",
+"claim": "Paul declares that God's salvation has been sent to the nations, and that they will listen.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the Jews in Rome who disagreed",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by a verb of saying (εἶπεν/ἔφη/φησίν) within the narrative"
+},
+"setting": "Rome, Paul's lodging, at the dispersal",
+"links": [
+{
+"ref": "Luke.3.6",
+"type": "callback",
+"note": "τὸ σωτήριον τοῦ θεοῦ",
+"to": [
+"Luke.3.3a"
+]
+},
+{
+"ref": "Luke.2.30",
+"type": "callback",
+"note": "τὸ σωτήριόν σου",
+"to": [
+"Luke.2.29a"
+]
+}
+],
+"divergence": "Verse 28.29 is absent from this edition; other manuscripts add that the Jews departed with much debate among themselves. Unverified.",
+"flag": {
+"reason": "Divergence (28.29) noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "σωτήριον",
+"gloss": "salvation"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation, gentile"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Acts.28.30a",
+"ref": "Acts.28.30",
+"end": "Acts.28.31",
+"heb": "κηρύσσων τὴν βασιλείαν τοῦ θεοῦ καὶ διδάσκων τὰ περὶ τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ πάσης παρρησίας ἀκωλύτως",
+"gloss": "proclaiming the kingdom of God and teaching the things about the Lord Jesus Christ with all boldness, unhindered",
+"claim": "The narrator states that Paul stayed two whole years in his own rented lodging, welcoming all who came, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "closing imperfect/aorist summary with participles of continuous activity"
+},
+"setting": "Rome, two years",
+"links": [
+{
+"ref": "Acts.1.3",
+"type": "callback",
+"note": "τὰ περὶ τῆς βασιλείας τοῦ θεοῦ / τὴν βασιλείαν τοῦ θεοῦ",
+"to": [
+"Acts.1.3a"
+]
+},
+{
+"ref": "Acts.28.23",
+"type": "repetition",
+"note": "τὴν βασιλείαν τοῦ θεοῦ … περὶ τοῦ Ἰησοῦ",
+"to": [
+"Acts.28.23a"
+]
+}
+],
+"metaCandidate": "Roman custody arrangements; chronology of Paul in Rome c. AD 60-62",
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "παρρησία",
+"gloss": "boldness"
+},
+{
+"lemma": "ἀκωλύτως",
+"gloss": "unhindered"
+},
+{
+"lemma": "μίσθωμα",
+"gloss": "rented lodging"
+}
+]
+}
+]

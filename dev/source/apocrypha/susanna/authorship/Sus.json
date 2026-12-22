@@ -1,0 +1,809 @@
+{
+ "book": "Sus",
+ "name": "Susanna (Greek Daniel 13 in the Latin numbering)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Sus 1-4",
+   "link": "https://www.biblegateway.com/passage/?search=Susanna+1%3A1&version=NRSVUE",
+   "states": "'There dwelt a man in Babylon, called Joakim', husband of Susanna daughter of Hilkiah; the Jews resorted to his house.",
+   "bearing": "Setting: the Jewish community in Babylon; no date or writer named."
+  },
+  {
+   "ref": "Sus 5",
+   "link": "https://www.biblegateway.com/passage/?search=Susanna+1%3A5&version=NRSVUE",
+   "states": "Two elders appointed judges that year, 'such as the Lord spoke of, that wickedness came from Babylon from ancient judges, who seemed to govern the people' (project English text; citation of an unidentified saying).",
+   "bearing": "The text cites a divine saying not found in this form in the canon (inference; see unresolved)."
+  },
+  {
+   "ref": "Sus 45",
+   "link": "https://www.biblegateway.com/passage/?search=Susanna+1%3A45&version=NRSVUE",
+   "states": "'The Lord raised up the holy spirit of a young youth, whose name was Daniel.'",
+   "bearing": "Places the story in Daniel's youth (Theodotion); introduces Daniel as if for the first time."
+  },
+  {
+   "ref": "Sus 54-59",
+   "link": "https://www.biblegateway.com/passage/?search=Susanna+1%3A54&version=NRSVUE",
+   "states": "The first elder names 'a mastic tree' (schinos) and Daniel answers that the angel will cut him in two; the second names 'a holm tree' (prinos) and is to be sawn in two (Greek wordplay schinos/schizein and prinos/prizein; Africanus gives the forms schisthenai and prisein).",
+   "bearing": "Greek wordplay on tree names; the basis of Africanus' argument for a Greek original."
+  },
+  {
+   "ref": "Sus 64",
+   "link": "https://www.biblegateway.com/passage/?search=Susanna+1%3A64&version=NRSVUE",
+   "states": "'From that day forth was Daniel had in great reputation in the sight of the people' (project English text).",
+   "bearing": "Narrative function: introduction of Daniel's standing (Theodotion)."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No canonical book cites Susanna or refers to its events.",
+   "bearing": "No canonical testimony."
+  },
+  {
+   "ref": "Dan 1:6, 17-20",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+1%3A6&version=NASB",
+   "states": "Daniel, of Judah, among the young men given wisdom.",
+   "bearing": "Canonical background for the 'young youth' Daniel; it does not mention Susanna."
+  },
+  {
+   "ref": "Jer 29:21-23",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+29%3A21&version=NASB",
+   "states": "Ahab son of Kolaiah and Zedekiah son of Maaseiah, prophets in Babylon who committed adultery with their neighbours' wives, will be roasted in the fire by the king of Babylon.",
+   "bearing": "Origen, Letter to Africanus 7-8 (fetched), reports that a learned Hebrew gave him the names of the elders as they occur in Jeremiah ('The Lord make you like Zedekias and Achiab, whom the king of Babylon roasted in the fire') and that another Hebrew's traditions said these elders deceived the wives of their countrymen in captivity. A rabbinic locus (b. Sanhedrin 93a) is reported by the auditor and not verified. The link remains an inference to be argued in Pass 2."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Antiquities 10.186-281 (Daniel narrative)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's lexundria host (j_aj/<book>.<section>) should be used to verify.",
+   "direct_or_inference": "Argument from silence; Inference until verified",
+   "link": "https://lexundria.com/j_aj/10.186-10.218/wst",
+   "verified": "fetched; Whiston translation on lexundria, Ant. 10.186-218 and 10.219-281 (https://lexundria.com/j_aj/10.219-11.0/wst)"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 4.26.3",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus introduces 'those words, to be found in Daniel the prophet' and quotes: 'O you seed of Canaan, and not of Judah, beauty has deceived you, and lust perverted your heart' (= Sus 56) and 'You that are waxen old in wicked days, now your sins which you have committed aforetime have come to light; for you have pronounced false judgments, and have been accustomed to condemn the innocent, and to let the guilty go free, albeit the Lord says, The innocent and the righteous shall you not slay' (= Sus 52-53). Irenaeus does not name Susanna; the identification is by comparison with the project text (Sus 1.52-1.53, 1.56).",
+   "direct_or_inference": "Direct as to quotation and attribution to 'Daniel the prophet'; the identification of the passage as Susanna is by verbal comparison",
+   "link": "https://www.newadvent.org/fathers/0103426.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Julius Africanus, Letter to Origen",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "Africanus argues that Susanna is 'plainly a more modern forgery': the puns prinos/prisein and schinos/schisthenai work only in Greek ('in Hebrew they are quite distinct'), whereas all Old Testament books were translated from Hebrew; captives could not pass a death sentence or own such a house and garden; Daniel elsewhere prophesies by visions and dreams, not by inspiration; and the section, with the two others at the end, is not in the Daniel 'received among the Jews'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0413.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 2, 6, 9, 11-12",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "Susanna 'is found in every Church of Christ in that Greek copy which the Greeks use' (2). On the puns Origen is 'still in doubt' whether Hebrew had equivalents, since his Jewish informants did not know the Greek tree names (6); Greek translators sometimes found Greek words matching Hebrew etymologies (12). He suggests the Jews 'hid from the knowledge of the people' passages scandalous to elders and judges, so that Susanna may have been removed (9).",
+   "direct_or_inference": "Direct (his explanation of removal is his own speculation)",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface to Daniel",
+   "tier": 5,
+   "date": "c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)",
+   "states": "The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. He reports a Jewish teacher's mockery of Susanna's Greek tree-puns and answers with Latin puns; much of Daniel is in Chaldee (Aramaic).",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Hippolytus, Commentary on Daniel, book 1 (on Susanna)",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "The ANF preface fragment of Hippolytus On Daniel mentions Susanna once, saying Daniel 'appeared as the vindicator of Susanna'; an extended commentary on Susanna is not shown on this page and remains to be verified (e.g. in a full edition of book 1).",
+   "direct_or_inference": "Not established",
+   "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.i.html",
+   "verified": "fetched; ANF V, Hippolytus, On Daniel, Preface, at CCEL",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Papyrus 967 (Old Greek Daniel)",
+   "tier": 2,
+   "date": "late 2nd or early 3rd century AD by common dating (not verified)",
+   "states": "Reported by the auditor to contain Susanna, placed after Bel. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://papyri.info/dclp/61933",
+   "verified": "fetched; papyri.info (DCLP/APIS) catalogue record for P. Beatty 7 = Rahlfs 967",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Qumran Daniel manuscripts (DJD 16)",
+   "tier": 2,
+   "date": "2nd century BC to 1st century AD (not verified)",
+   "states": "The Cave 4 copies 4QDan a-e (4Q112-116) are listed with contents drawn only from MT Daniel 1-11; none of the listed ranges includes Susanna, but the list does not state the absence.",
+   "direct_or_inference": "Not established (negative evidence if verified)",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+   "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Tertullian, De Corona 4",
+   "tier": 4,
+   "date": "c. AD 211",
+   "states": "Reported by the auditor to refer to Susanna. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.newadvent.org/fathers/0304.htm",
+   "verified": "fetched; ANF translation (New Advent) of Tertullian, De Corona",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 7-8",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "A learned Hebrew gave Origen 'the names of these elders' as they occur in Jeremiah: 'The Lord make you like Zedekias and Achiab, whom the king of Babylon roasted in the fire' (7); a second Hebrew's traditions said the elders 'deceived the wives of their countrymen' among the captives (8).",
+   "direct_or_inference": "Direct as to Origen's report of Jewish traditions",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Sanhedrin 93a",
+   "tier": 5,
+   "date": "compiled c. AD 500",
+   "states": "Tells of Ahab son of Kolaiah and Zedekiah son of Maaseiah (Jer 29:21-23), who 'committed adultery with their neighbours' wives', approached Nebuchadnezzar's daughter claiming divine instruction, and were burned in the furnace (Jer 29:22 'roasted'). The passage does not mention Susanna or the elders of the Susanna story; the identification of those elders with Ahab and Zedekiah, reported by the auditor, is not made here and remains an inference (the parallel being two lecherous false elders in Babylon who are executed).",
+   "direct_or_inference": "Direct as to the Ahab and Zedekiah narrative; Inference (connection with Susanna)",
+   "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Susanna is an addition to Daniel extant in two Greek forms (Old Greek, placed after Dan 12; Theodotion, placed before Dan 1); composition probably 2nd-1st c. BC; original language (Greek or Semitic) debated, the puns being either original or a translator's adaptation.",
+   "holders": "C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "basis": "The tree puns; Hebraisms; differences between the Old Greek and Theodotion; position in manuscripts.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "conflicts": [
+  "Africanus (c. 240) argues for Greek composition from the puns; Origen replies that he is in doubt and that translators could create equivalent wordplay; Jerome reports a Jewish teacher's mockery of the puns and answers with Latin puns. Recorded without resolution.",
+  "Absent from the Hebrew-Aramaic Daniel (Africanus, Origen, Jerome); present in the Greek. Origen attributes the absence to suppression by elders; Africanus to later composition. Both recorded.",
+  "Placement differs: before Dan 1 in Theodotion, after Dan 12 in the Old Greek (prior knowledge, to be verified).",
+  "Africanus objects that captives could not try capital cases (historical plausibility); the text presents the community as doing so (Sus 41, 62). Recorded."
+ ],
+ "author": {
+  "summary": "Not named in the text or in any witness consulted.",
+  "detail": "The story is narrated anonymously in the third person. Irenaeus is reported to cite its words as Daniel's (unverified), and Origen treats it as part of Daniel; Africanus calls it 'a more modern forgery'; Jerome appends it under the obelus. No witness names a writer. Scholarship regards the author as unknown (prior knowledge)."
+ },
+ "composition_date": {
+  "summary": "Not stated. Scholarship: 2nd-1st c. BC. Latest: Irenaeus (c. 180, verified), then Africanus and Origen (c. 240).",
+  "detail": "No date is given. The setting is Daniel's youth in Babylon. Scholarship dates composition to the second or first century BC (prior knowledge, unverified). The earliest attributed use found is Irenaeus (c. 180), who quotes Sus 56 and 52-53 as the words of 'Daniel the prophet' (verified in this pass); the Africanus-Origen correspondence (c. 240) is the earliest discussion of the book's status."
+ },
+ "original_audience": {
+  "summary": "Not named; actual first readers not established.",
+  "detail": "The story names no addressee. Internally its audience is the assembly of the Jews in Babylon (Sus 28, 41, 48, 60). Scholarship infers Jewish communities concerned with the integrity of elders and judicial procedure (inference).",
+  "basis": "inference; internal assembly at Sus 41, 48"
+ },
+ "purpose_then": {
+  "summary": "Not stated; the narrative shows God hearing the innocent who trust him (Sus 35, 42-44, 60) and the exposure of false witnesses (Sus 61-62, citing the law).",
+  "detail": "Susanna's prayer (42-43) and the assembly's praise of God, 'who saveth them that trust in him' (60, project English text) state the story's theology; the elders are punished 'according to the law of Moses' as false witnesses (62; Deut 19:18-19). Sus 64 records the result for Daniel's reputation."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites Susanna. Placement within Greek Daniel is attested by manuscripts and reception.",
+  "detail": "No canonical text cites the story. Its connection with Jer 29:21-23 (adulterous prophets in Babylon) is a proposed inference, not a citation. Its place as an introduction (Theodotion) or appendix (Old Greek) to Daniel is a matter of manuscript arrangement attested by Origen and Jerome."
+ },
+ "certainty": [
+  {
+   "claim": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.",
+   "tiers": "early Christian writers to c. AD 300, early versions and Jewish tradition",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Author identity.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "Composed in Greek.",
+   "tiers": "early Christian writers to c. AD 300, modern critical scholarship",
+   "direct_or_inference": "Contested (Africanus vs Origen)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Composed 2nd-1st c. BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify placement of Susanna in the Old Greek (Papyrus 967, Codex Chisianus) and Theodotion.",
+  "Identify the source of the saying cited in Sus 5 ('wickedness came forth from Babylon').",
+  "Argue or reject the proposed link with Jer 29:21-23 before recording it as a cross-reference.",
+  "Verify Josephus' silence and that no Qumran manuscript contains Susanna.",
+  "Verify the auditor-reported witnesses: Hippolytus' Commentary on Daniel book 1, Papyrus 967 (date; placement of Susanna after Bel), the Qumran Daniel manuscripts (absence of Susanna) and Tertullian, De Corona 4."
+ ],
+ "timeline": {
+  "then": {
+   "from": -605,
+   "to": -539,
+   "basis": "Setting named by the text: Babylon in Daniel's youth (Sus 1, 45). No year is given; envelope from Daniel's deportation (Dan 1:1, third year of Jehoiakim) to the end of the Babylonian kingdom on the conventional chronology.",
+   "positions": [
+    {
+     "label": "Daniel's youth in Babylon (Sus 45; Dan 1:1-6)",
+     "from": -605,
+     "to": -539,
+     "tiers": "scripture (years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 180,
+   "basis": "Not stated. Envelope of scholarly dating and the earliest attestation (Irenaeus); because the attestation position has no lower bound, the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "scholarship: 2nd-1st c. BC (Moore; deSilva; prior knowledge, unverified)",
+     "from": -200,
+     "to": -1,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest attestation, Irenaeus, Against Heresies 4.26.3, c. AD 180 (quotes Sus 56, 52-53 as 'Daniel the prophet'; no lower bound)",
+     "from": null,
+     "to": 180,
+     "tiers": "early Christian writers to c. AD 300"
+    }
+   ]
+  },
+  "read": {
+   "from": -200,
+   "to": -1,
+   "basis": "No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Irenaeus and Origen is attestation, not reception, and is recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date)",
+     "from": -200,
+     "to": -1,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 180,
+   "witness": "Irenaeus, Against Heresies 4.26.3"
+  }
+ },
+ "books_json": {
+  "author": "Not named; anonymous narrative attached to Greek Daniel",
+  "certainty": "Author unknown; Greek vs Semitic original contested (Africanus vs Origen)",
+  "basis": "Sus 45 (young Daniel), 54-59 (prinos/schinos puns); Africanus to Origen (Greek puns, 'modern forgery'); Origen's reply (in every church's Greek copy; removal by elders); Jerome's preface (obelus); absent from Hebrew Daniel.",
+  "audience": "Not named; internal audience the Jewish assembly in Babylon (Sus 41, 48); actual first readers not established",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.186-10.218/wst",
+    "verified": "fetched; Whiston translation on lexundria, Ant. 10.186-218 and 10.219-281 (https://lexundria.com/j_aj/10.219-11.0/wst)"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.26.3 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus introduces 'those words, to be found in Daniel the prophet' and quotes: 'O you seed of Canaan, and not of Judah, beauty has deceived you, and lust perverted your heart' (= Sus 56) and 'You that are waxen old in wicked days, now your sins which you … Evidence: Direct as to quotation and attribution to 'Daniel the prophet'; the identification of the passage as Susanna is by verbal comparison.",
+    "link": "https://www.newadvent.org/fathers/0103426.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Julius Africanus, Letter to Origen (c. AD 240). Source type: early Christian writers to c. AD 300. Africanus argues that Susanna is 'plainly a more modern forgery': the puns prinos/prisein and schinos/schisthenai work only in Greek ('in Hebrew they are quite distinct'), whereas all Old Testament books were translated from Hebrew; captives could not pass a … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0413.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2, 6, 9, 11-12 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna 'is found in every Church of Christ in that Greek copy which the Greeks use' (2). On the puns Origen is 'still in doubt' whether Hebrew had equivalents, since his Jewish informants did not know the Greek tree names (6); Greek translators sometimes … Evidence: Direct (his explanation of removal is his own speculation).",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel, book 1 (on Susanna) (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. The ANF preface fragment of Hippolytus On Daniel mentions Susanna once, saying Daniel 'appeared as the vindicator of Susanna'; an extended commentary on Susanna is not shown on this page and remains to be verified (e.g. in a full edition of book 1). Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.i.html",
+    "verified": "fetched; ANF V, Hippolytus, On Daniel, Preface, at CCEL"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. Reported by the auditor to contain Susanna, placed after Bel. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://papyri.info/dclp/61933",
+    "verified": "fetched; papyri.info (DCLP/APIS) catalogue record for P. Beatty 7 = Rahlfs 967"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Qumran Daniel manuscripts (DJD 16) (2nd century BC to 1st century AD (not verified)). Source type: material evidence. The Cave 4 copies 4QDan a-e (4Q112-116) are listed with contents drawn only from MT Daniel 1-11; none of the listed ranges includes Susanna, but the list does not state the absence. Evidence: Not established (negative evidence if verified).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Tertullian, De Corona 4 (c. AD 211). Source type: early Christian writers to c. AD 300. Reported by the auditor to refer to Susanna. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/0304.htm",
+    "verified": "fetched; ANF translation (New Advent) of Tertullian, De Corona"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 7-8 (c. AD 240). Source type: early Christian writers to c. AD 300. A learned Hebrew gave Origen 'the names of these elders' as they occur in Jeremiah: 'The Lord make you like Zedekias and Achiab, whom the king of Babylon roasted in the fire' (7); a second Hebrew's traditions said the elders 'deceived the wives of their … Evidence: Direct as to Origen's report of Jewish traditions.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 93a (compiled c. AD 500). Source type: early versions and Jewish tradition. Tells of Ahab son of Kolaiah and Zedekiah son of Maaseiah (Jer 29:21-23), who 'committed adultery with their neighbours' wives', approached Nebuchadnezzar's daughter claiming divine instruction, and were burned in the furnace (Jer 29:22 'roasted'). The … Evidence: Direct as to the Ahab and Zedekiah narrative; Inference (connection with Susanna).",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Susanna is an addition to Daniel extant in two Greek forms (Old Greek, placed after Dan 12; Theodotion, placed before Dan 1); composition probably 2nd-1st c. BC; original language (Greek or Semitic) … Held by: C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha. Basis: The tree puns; Hebraisms; differences between the Old Greek and Theodotion; position in manuscripts.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.: confidence High; Direct; supported by early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Greek.: confidence Contested; Contested (Africanus vs Origen); supported by early Christian writers to c. AD 300, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Composed 2nd-1st c. BC.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: Babylon in Daniel's youth (Sus 1, 45). No year is given; envelope from Daniel's deportation (Dan 1:1, third year of Jehoiakim) to the end of the Babylonian kingdom on the conventional chronology. Positions: Daniel's youth in Babylon (Sus 45; Dan 1:1-6) (605–539 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of scholarly dating and the earliest attestation (Irenaeus); because the attestation position has no lower bound, the lane's lower bound is open. Positions: scholarship: 2nd-1st c. BC (Moore; deSilva; prior knowledge, unverified) (200–1 BC; modern critical scholarship); upper bound: earliest attestation, Irenaeus, Against Heresies 4.26.3, c. AD 180 (quotes Sus 56, 52-53 as 'Daniel the prophet'; no lower bound) (by AD 180 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Irenaeus and Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal assembly at Sus 41, 48",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 605–539 BC. Written: by AD 180 (earlier limit not established). First received: 200–1 BC."
+ },
+ "sources": [
+  {
+   "title": "Irenaeus, Against Heresies 4.26.3",
+   "link": "https://www.newadvent.org/fathers/0103426.htm",
+   "verified": "search"
+  },
+  {
+   "title": "Julius Africanus, Letter to Origen",
+   "link": "https://www.newadvent.org/fathers/0413.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, Letter to Africanus 2, 6, 9, 11-12",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to Daniel",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Hippolytus, Papyrus 967, the Qumran Daniel manuscripts (negative) and Tertullian De Corona 4 as unverified entries; merged the open items.",
+   "reason": "Witnesses bearing on the latest-date bound and on placement were missing; their content rests on the auditor's memory."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor); analyst verification in this pass",
+   "field": "witnesses[1]; timeline.written.positions[1]; composition_date",
+   "change": "Irenaeus AH 4.26.3 opened (newadvent): quotes Sus 56 and 52-53 as 'Daniel the prophet'; entry made Direct and fetched; the AD 180 upper bound now rests on a verified witness; unresolved item removed.",
+   "reason": "The lane's upper bound rested on an unverified source."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[2].bearing; witnesses",
+   "change": "Sourced the 'later Jewish tradition' to Origen, Letter to Africanus 7-8 (fetched) and added b. Sanhedrin 93a as unverified.",
+   "reason": "The tradition was unsourced."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3c, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lower bound set to null; attestation (Irenaeus, Origen) removed from the read lane and recorded under timeline.attested; holders named.",
+   "reason": "Attestation is not reception; a one-sided figure may not serve as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (7 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[12].link",
+   "change": "link attached: https://www.halakhah.com/sanhedrin/sanhedrin_93.html; verified 'none' -> 'fetched'",
+   "reason": "Opened (Soncino, Sanhedrin 93, halakhah.com). 93a tells of Ahab son of Kolaiah and Zedekiah son of Maaseiah (Jer 29:21-23): their approach to Nebuchadnezzar's daughter, their test in the furnace with Joshua the high priest, and their burning ('roasted', Jer 29:22). The page does not mention Susanna or the elders of Susanna; the identification reported by the auditor is not made in this passage. Statement corrected; the link is attached because the corrected statement is what the page supports."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4\"",
+   "reason": "The list confirms the Cave 4 Daniel copies, none of whose listed contents include Susanna; the absence is consistent with the entry but not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page\"",
+   "reason": "The list confirms the Cave 4 Daniel copies, none of whose listed contents include Susanna; the absence is consistent with the entry but not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].states",
+   "change": "\"Reported (by the analyst in Pass 1 and by the auditor) to lack Susanna. Not verified in this pass.\" -> \"The Cave 4 copies 4QDan a-e (4Q112-116) are listed with contents drawn only from MT Daniel 1-11; none of the listed ranges includes Susanna, but the list does not state the absence.\"",
+   "reason": "The list gives contents for 4QDan a-e in MT chapters 1-11 only and does not discuss Susanna."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.i.html\"",
+   "reason": "The ANF preface of Hippolytus On Daniel refers to Daniel as 'the vindicator of Susanna', showing he read Susanna as part of Daniel, but the page does not show commentary at length."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; ANF V, Hippolytus, On Daniel, Preface, at CCEL\"",
+   "reason": "The ANF preface of Hippolytus On Daniel refers to Daniel as 'the vindicator of Susanna', showing he read Susanna as part of Daniel, but the page does not show commentary at length."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].states",
+   "change": "\"Reported (by the analyst in Pass 1 and by the auditor) to comment on Susanna at length. Not verified in this pass; no link established.\" -> \"The ANF preface fragment of Hippolytus On Daniel mentions Susanna once, saying Daniel 'appeared as the vindicator of Susanna'; an extended commentary on Susanna is not shown on this page and remains to be verified (e.g. in a full edition of book 1).\"",
+   "reason": "The page has only this one-line reference to Susanna and no commentary on the story."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/0304.htm\"",
+   "reason": "De Corona 4 says that Susanna 'was subjected to unveiling on her trial', in a discussion of whether her case supports the veiling of women."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"fetched; ANF translation (New Advent) of Tertullian, De Corona\"",
+   "reason": "De Corona 4 says that Susanna 'was subjected to unveiling on her trial', in a discussion of whether her case supports the veiling of women."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].link",
+   "change": "null -> \"https://lexundria.com/j_aj/10.186-10.218/wst\"",
+   "reason": "Josephus retells Daniel 1-4 (10.186-218), then Belshazzar's feast, the lions' den and the ram-and-goat vision (10.232-277) with comment to 10.281; the furnace account has no prayer or song, and neither Susanna nor Bel and the Dragon appears."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].verified",
+   "change": "\"none: not opened in Pass 1\" -> \"fetched; Whiston translation on lexundria, Ant. 10.186-218 and 10.219-281 (https://lexundria.com/j_aj/10.219-11.0/wst)\"",
+   "reason": "Josephus retells Daniel 1-4 (10.186-218), then Belshazzar's feast, the lions' den and the ram-and-goat vision (10.232-277) with comment to 10.281; the furnace account has no prayer or song, and neither Susanna nor Bel and the Dragon appears."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://papyri.info/dclp/61933\"",
+   "reason": "The papyri.info record for Papyrus 967 lists its contents as Ezekiel 11-17, 19-39, Daniel, Bel and the dragon, Susanna, Esther with colophon, confirming that Susanna stands after Bel; its dating (DCLP 175-250; APIS 200-250, early 3rd century) agrees with the entry's late 2nd or early 3rd century."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; papyri.info (DCLP/APIS) catalogue record for P. Beatty 7 = Rahlfs 967\"",
+   "reason": "The papyri.info record for Papyrus 967 lists its contents as Ezekiel 11-17, 19-39, Daniel, Bel and the dragon, Susanna, Esther with colophon, confirming that Susanna stands after Bel; its dating (DCLP 175-250; APIS 200-250, early 3rd century) agrees with the entry's late 2nd or early 3rd century."
+  }
+ ],
+ "display": {
+  "author": "Not named in the text or in any witness consulted.",
+  "audience": "Not named; actual first readers not established.",
+  "purpose": "Not stated; the narrative shows God hearing the innocent who trust him (Sus 35, 42-44, 60) and the exposure of false witnesses (Sus 61-62, citing the law).",
+  "function": "The canon gives no explicit indication; no canonical book cites Susanna. Placement within Greek Daniel is attested by manuscripts and reception.",
+  "dates": "Events: 605–539 BC. Written: by AD 180 (earlier limit not established). First received: 200–1 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.186-10.218/wst",
+    "verified": "fetched; Whiston translation on lexundria, Ant. 10.186-218 and 10.219-281 (https://lexundria.com/j_aj/10.219-11.0/wst)"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.26.3 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus introduces 'those words, to be found in Daniel the prophet' and quotes: 'O you seed of Canaan, and not of Judah, beauty has deceived you, and lust perverted your heart' (= Sus 56) and 'You that are waxen old in wicked days, now your sins which you … Evidence: Direct as to quotation and attribution to 'Daniel the prophet'; the identification of the passage as Susanna is by verbal comparison.",
+    "link": "https://www.newadvent.org/fathers/0103426.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Julius Africanus, Letter to Origen (c. AD 240). Source type: early Christian writers to c. AD 300. Africanus argues that Susanna is 'plainly a more modern forgery': the puns prinos/prisein and schinos/schisthenai work only in Greek ('in Hebrew they are quite distinct'), whereas all Old Testament books were translated from Hebrew; captives could not pass a … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0413.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2, 6, 9, 11-12 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna 'is found in every Church of Christ in that Greek copy which the Greeks use' (2). On the puns Origen is 'still in doubt' whether Hebrew had equivalents, since his Jewish informants did not know the Greek tree names (6); Greek translators sometimes … Evidence: Direct (his explanation of removal is his own speculation).",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel, book 1 (on Susanna) (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. The ANF preface fragment of Hippolytus On Daniel mentions Susanna once, saying Daniel 'appeared as the vindicator of Susanna'; an extended commentary on Susanna is not shown on this page and remains to be verified (e.g. in a full edition of book 1). Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.i.html",
+    "verified": "fetched; ANF V, Hippolytus, On Daniel, Preface, at CCEL"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. Reported by the auditor to contain Susanna, placed after Bel. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://papyri.info/dclp/61933",
+    "verified": "fetched; papyri.info (DCLP/APIS) catalogue record for P. Beatty 7 = Rahlfs 967"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Qumran Daniel manuscripts (DJD 16) (2nd century BC to 1st century AD (not verified)). Source type: material evidence. The Cave 4 copies 4QDan a-e (4Q112-116) are listed with contents drawn only from MT Daniel 1-11; none of the listed ranges includes Susanna, but the list does not state the absence. Evidence: Not established (negative evidence if verified).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Tertullian, De Corona 4 (c. AD 211). Source type: early Christian writers to c. AD 300. Reported by the auditor to refer to Susanna. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/0304.htm",
+    "verified": "fetched; ANF translation (New Advent) of Tertullian, De Corona"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 7-8 (c. AD 240). Source type: early Christian writers to c. AD 300. A learned Hebrew gave Origen 'the names of these elders' as they occur in Jeremiah: 'The Lord make you like Zedekias and Achiab, whom the king of Babylon roasted in the fire' (7); a second Hebrew's traditions said the elders 'deceived the wives of their … Evidence: Direct as to Origen's report of Jewish traditions.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 93a (compiled c. AD 500). Source type: early versions and Jewish tradition. Tells of Ahab son of Kolaiah and Zedekiah son of Maaseiah (Jer 29:21-23), who 'committed adultery with their neighbours' wives', approached Nebuchadnezzar's daughter claiming divine instruction, and were burned in the furnace (Jer 29:22 'roasted'). The … Evidence: Direct as to the Ahab and Zedekiah narrative; Inference (connection with Susanna).",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Susanna is an addition to Daniel extant in two Greek forms (Old Greek, placed after Dan 12; Theodotion, placed before Dan 1); composition probably 2nd-1st c. BC; original language (Greek or Semitic) … Held by: C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha. Basis: The tree puns; Hebraisms; differences between the Old Greek and Theodotion; position in manuscripts.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.: confidence High; Direct; supported by early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Greek.: confidence Contested; Contested (Africanus vs Origen); supported by early Christian writers to c. AD 300, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Composed 2nd-1st c. BC.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: Babylon in Daniel's youth (Sus 1, 45). No year is given; envelope from Daniel's deportation (Dan 1:1, third year of Jehoiakim) to the end of the Babylonian kingdom on the conventional chronology. Positions: Daniel's youth in Babylon (Sus 45; Dan 1:1-6) (605–539 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of scholarly dating and the earliest attestation (Irenaeus); because the attestation position has no lower bound, the lane's lower bound is open. Positions: scholarship: 2nd-1st c. BC (Moore; deSilva; prior knowledge, unverified) (200–1 BC; modern critical scholarship); upper bound: earliest attestation, Irenaeus, Against Heresies 4.26.3, c. AD 180 (quotes Sus 56, 52-53 as 'Daniel the prophet'; no lower bound) (by AD 180 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Irenaeus and Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal assembly at Sus 41, 48",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

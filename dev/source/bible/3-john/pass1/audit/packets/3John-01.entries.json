@@ -1,0 +1,346 @@
+[
+{
+"id": "3John.1.1a",
+"ref": "3John.1.1",
+"end": "3John.1.1",
+"heb": "Ὁ πρεσβύτερος Γαΐῳ τῷ ἀγαπητῷ, ὃν ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ",
+"gloss": "The elder to Gaius the beloved, whom I love in truth.",
+"claim": "The writer, who calls himself 'the elder', addresses Gaius and states that he loves him in truth.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"evaluations": [
+{
+"evaluator": "the elder",
+"of": "Gaius",
+"ref": "3John.1.1",
+"note": "called 'beloved', loved 'in truth'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee prescript without verb"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"keyTerms": [
+{
+"lemma": "πρεσβύτερος",
+"gloss": "elder"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "3John.1.2a",
+"ref": "3John.1.2",
+"end": "3John.1.4",
+"heb": "εὔχομαί σε εὐοδοῦσθαι καὶ ὑγιαίνειν … ἐχάρην γὰρ λίαν ἐρχομένων ἀδελφῶν καὶ μαρτυρούντων σου τῇ ἀληθείᾳ … μειζοτέραν τούτων οὐκ ἔχω ⸀χαράν, ἵνα ἀκούω τὰ ἐμὰ τέκνα ἐν ⸀τῇ ἀληθείᾳ περιπατοῦντα",
+"gloss": "I pray that you prosper and be in health … for I rejoiced greatly when brothers came and testified to your truth … greater joy than these I do not have, that I hear my children walking in the truth.",
+"claim": "The elder prays for Gaius' prosperity and health as his soul prospers, reports that travelling brothers testified to Gaius' walking in truth, and states that he has no greater joy than hearing that his children walk in the truth.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"evaluations": [
+{
+"evaluator": "travelling brothers",
+"of": "Gaius",
+"ref": "3John.1.3",
+"note": "testify that he walks in truth"
+},
+{
+"evaluator": "the elder",
+"of": "Gaius",
+"ref": "3John.1.3",
+"note": "'you walk in truth'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter body",
+"criterion": "health wish and thanksgiving-like joy statement typical of letter openings"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀκούω τὰ ἐμὰ τέκνα",
+"gloss": "that I hear my children",
+"class": "epexegetical",
+"who": "the elder: content of the joy defined by τούτων"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μειζοτέραν τούτων οὐκ ἔχω ⸀χαράν",
+"note": "no joy is greater for the elder than hearing that his children walk in the truth"
+},
+"divergence": "3John.1.4: χαράν (joy) is read by SBLGNT; some manuscripts read χάριν (grace). Some manuscripts lack τῇ before ἀληθείᾳ.",
+"flag": {
+"reason": "Textual variant χαράν/χάριν recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "εὐοδόω",
+"gloss": "prosper"
+},
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "χαρά",
+"gloss": "joy"
+}
+]
+},
+{
+"id": "3John.1.5a",
+"ref": "3John.1.5",
+"end": "3John.1.8",
+"heb": "πιστὸν ποιεῖς ὃ ἐὰν ἐργάσῃ εἰς τοὺς ἀδελφοὺς καὶ ⸀τοῦτο ξένους … ὑπὲρ γὰρ τοῦ ὀνόματος ἐξῆλθον μηδὲν λαμβάνοντες ἀπὸ τῶν ⸀ἐθνικῶν … ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ",
+"gloss": "You do a faithful thing in whatever you work for the brothers, and that strangers … for on behalf of the Name they went out taking nothing from the gentiles … that we may become co-workers with the truth.",
+"claim": "The elder commends Gaius' faithful service to travelling brothers who are strangers, who testified to his love before the church; he urges sending them on worthily of God, because they went out for the Name taking nothing from gentiles, and states that 'we' ought to support such people so as to become co-workers with the truth.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"evaluations": [
+{
+"evaluator": "the elder",
+"of": "Gaius",
+"ref": "3John.1.5",
+"note": "'you do a faithful thing'"
+},
+{
+"evaluator": "travelling brothers",
+"of": "Gaius",
+"ref": "3John.1.6",
+"note": "testified to his love before the church"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter body",
+"criterion": "second-person address with first-person writer's statements"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ",
+"gloss": "so that we become co-workers with the truth",
+"class": "purpose",
+"who": "the elder and his circle ('we')"
+}
+],
+"keyTerms": [
+{
+"lemma": "ξένος",
+"gloss": "stranger"
+},
+{
+"lemma": "προπέμπω",
+"gloss": "send forward"
+},
+{
+"lemma": "συνεργός",
+"gloss": "co-worker"
+}
+]
+},
+{
+"id": "3John.1.9a",
+"ref": "3John.1.9",
+"end": "3John.1.10",
+"heb": "Ἔγραψά ⸀τι τῇ ἐκκλησίᾳ· ἀλλ’ ὁ φιλοπρωτεύων αὐτῶν Διοτρέφης οὐκ ἐπιδέχεται ἡμᾶς … ἐὰν ἔλθω, ὑπομνήσω αὐτοῦ τὰ ἔργα",
+"gloss": "I wrote something to the church; but Diotrephes, who loves to be first among them, does not receive us … if I come, I will bring to mind his works.",
+"claim": "The elder states that he wrote to the church, that Diotrephes, who loves to be first, does not receive him, slanders him with evil words, refuses the brothers, hinders those who wish to receive them and expels them from the church; he says he will bring these works to mind if he comes.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"evaluations": [
+{
+"evaluator": "the elder",
+"of": "Diotrephes",
+"ref": "3John.1.9",
+"note": "'loves to be first', does not receive us, talks nonsense with evil words, expels from the church"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter body",
+"criterion": "second-person address with first-person writer's statements"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"divergence": "3John.1.9: some manuscripts lack τι or read ἔγραψα ἄν ('I would have written').",
+"flag": {
+"reason": "Variant reading recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "φιλοπρωτεύω",
+"gloss": "love to be first"
+},
+{
+"lemma": "ἐπιδέχομαι",
+"gloss": "receive"
+},
+{
+"lemma": "ἐκβάλλω",
+"gloss": "cast out"
+}
+]
+},
+{
+"id": "3John.1.11a",
+"ref": "3John.1.11",
+"end": "3John.1.11",
+"heb": "μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν. ὁ ἀγαθοποιῶν ἐκ τοῦ θεοῦ ἐστιν· ὁ κακοποιῶν οὐχ ἑώρακεν τὸν θεόν",
+"gloss": "Do not imitate the evil but the good. The one who does good is from God; the one who does evil has not seen God.",
+"claim": "The elder exhorts Gaius to imitate good rather than evil and asserts that the doer of good is from God while the doer of evil has not seen God.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative followed by antithetic gnomic statements"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"keyTerms": [
+{
+"lemma": "μιμέομαι",
+"gloss": "imitate"
+},
+{
+"lemma": "ἀγαθοποιέω",
+"gloss": "do good"
+}
+]
+},
+{
+"id": "3John.1.12a",
+"ref": "3John.1.12",
+"end": "3John.1.12",
+"heb": "Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας· καὶ ἡμεῖς δὲ μαρτυροῦμεν, καὶ ⸀οἶδας ὅτι ἡ μαρτυρία ἡμῶν ἀληθής ἐστιν",
+"gloss": "To Demetrius testimony has been given by all and by the truth itself; and we also testify, and you know that our testimony is true.",
+"claim": "The elder states that Demetrius is attested by all and by the truth itself, adds his own testimony, and asserts that Gaius knows this testimony is true.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"evaluations": [
+{
+"evaluator": "all and the truth itself",
+"of": "Demetrius",
+"ref": "3John.1.12",
+"note": "attested favourably"
+},
+{
+"evaluator": "the elder",
+"of": "Demetrius",
+"ref": "3John.1.12",
+"note": "'we also testify'"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "commendation",
+"criterion": "letter of recommendation formula with passive testimony verb"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"keyTerms": [
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "ἀληθής",
+"gloss": "true"
+}
+]
+},
+{
+"id": "3John.1.13a",
+"ref": "3John.1.13",
+"end": "3John.1.15",
+"heb": "οὐ θέλω διὰ μέλανος καὶ καλάμου σοι ⸀γράφειν· ἐλπίζω δὲ εὐθέως ⸂σε ἰδεῖν⸃, καὶ στόμα πρὸς στόμα λαλήσομεν. Εἰρήνη σοι.",
+"gloss": "I do not wish to write to you with ink and pen; but I hope to see you soon, and we will speak mouth to mouth. Peace to you.",
+"claim": "The elder says he had much to write but prefers not to use ink and pen, hopes to see Gaius soon and speak face to face, wishes him peace and exchanges greetings from and to the friends by name.",
+"speaker": {
+"type": "apostle",
+"name": "the elder (ὁ πρεσβύτερος)",
+"mediator": null
+},
+"addressee": "Gaius",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter closing",
+"criterion": "travel wish, peace wish and greetings"
+},
+"setting": "Letter of 'the elder' to Gaius; first hearers Gaius and those around him, in a dispute with Diotrephes over receiving travelling brothers.",
+"links": [
+{
+"ref": "2John.1.12",
+"type": "repetition",
+"note": "near-identical closing: πολλὰ ἔχων ὑμῖν γράφειν … διὰ χάρτου καὶ μέλανος … στόμα πρὸς στόμα λαλῆσαι",
+"to": [
+"2John.1.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μέλαν",
+"gloss": "ink"
+},
+{
+"lemma": "κάλαμος",
+"gloss": "pen"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+}
+]
+}
+]

@@ -1,0 +1,535 @@
+{
+ "unit": "John-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "John.1.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐκ εἰμὶ ἄξιος ἵνα λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος is a statement of unworthiness with no comparative or superlative wording; it is recorded in evaluations, not as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "John.3.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι sets increase beside decrease without comparative or superlative wording, and the text does not rank the bridegroom over his friend; the ranking and its note are therefore removed."
+  },
+  {
+   "op": "set",
+   "id": "John.5.31a",
+   "field": "claim",
+   "value": "Jesus declares that if he testifies about himself his testimony is not true; another testifies about him whose testimony he knows is true; they sent to John who testified to the truth; he does not receive testimony from a human but says this so that they may be saved; John was a burning and shining lamp in whose light they chose to rejoice for a while.",
+   "reason": "The text reads Ἐὰν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ, ἡ μαρτυρία μου οὐκ ἔστιν ἀληθής; the word 'alone' is not in the text and has been removed, and the mood follows the Greek."
+  },
+  {
+   "op": "set",
+   "id": "John.5.10a",
+   "field": "claim",
+   "value": "The Jews tell the healed man that it is the sabbath and not lawful for him to carry his mat; he answers that the one who healed him told him to; asked who, he did not know, for Jesus had withdrawn, a crowd being in the place.",
+   "reason": "The text says ὁ γὰρ Ἰησοῦς ἐξένευσεν ὄχλου ὄντος ἐν τῷ τόπῳ: Jesus withdrew while a crowd was in the place; it does not say he withdrew into the crowd."
+  },
+  {
+   "op": "set",
+   "id": "John.2.13a",
+   "field": "claim",
+   "value": "The narrator states that near Passover Jesus went up to Jerusalem, found sellers of cattle, sheep and doves and money-changers in the temple, made a whip of cords and drove all out of the temple, both the sheep and the oxen,, overturned the tables, and told the dove-sellers not to make his Father's house a house of trade.",
+   "reason": "The text reads ποιήσας φραγέλλιον ἐκ σχοινίων πάντας ἐξέβαλεν ἐκ τοῦ ἱεροῦ τά τε πρόβατα καὶ τοὺς βόας; the claim now follows that wording rather than stating that the sellers were driven out."
+  },
+  {
+   "op": "set",
+   "id": "John.2.13a",
+   "field": "ambiguity",
+   "value": "πάντας ἐξέβαλεν ἐκ τοῦ ἱεροῦ τά τε πρόβατα καὶ τοὺς βόας (2:15): πάντας may include the sellers and money-changers together with the animals, or may refer to the sheep and oxen only, which the following τά τε … καὶ phrase would then specify.",
+   "reason": "The scope of πάντας in 2:15 is open in the Greek and was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "John.6.10a",
+   "ref": "Mark.6.44",
+   "note": "John 6:10 οἱ ἄνδρες τὸν ἀριθμὸν ὡς πεντακισχίλιοι; Mark 6:44 πεντακισχίλιοι ἄνδρες",
+   "reason": "The previous note quoted δώδεκα κοφίνων κλάσματα as Mark 6:43, but Mark 6:43 reads κλάσματα δώδεκα κοφίνων πληρώματα and lies outside the cited verse; the note now quotes only the wording of Mark 6:44."
+  },
+  {
+   "op": "set",
+   "id": "John.6.5a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα φάγωσιν οὗτοι",
+     "gloss": "in order that these may eat",
+     "class": "purpose",
+     "who": "Jesus (question)"
+    },
+    {
+     "marker": "other",
+     "heb": "τοῦτο δὲ ἔλεγεν πειράζων αὐτόν",
+     "gloss": "this he said testing him",
+     "class": "purpose",
+     "who": "Jesus"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἵνα ⸀ἕκαστος βραχύ ⸀τι λάβῃ",
+     "gloss": "so that each might take a little",
+     "class": "result",
+     "who": "Philip (hypothetical)"
+    }
+   ],
+   "reason": "ἵνα ἕκαστος βραχύ τι λάβῃ follows οὐκ ἀρκοῦσιν αὐτοῖς and states what the sum would not suffice to achieve; it is a result clause of sufficiency, not a purpose of the speaker."
+  },
+  {
+   "op": "retarget",
+   "id": "John.3.25a",
+   "ref": "John.1.26",
+   "new": "John.1.28",
+   "note": "John 3:26 ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου recalls John 1:28 ταῦτα ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου, ὅπου ἦν ὁ Ἰωάννης βαπτίζων",
+   "reason": "John 1:26 shares none of the quoted wording; the phrase πέραν τοῦ Ἰορδάνου stands at 1:28, within the same target entry."
+  },
+  {
+   "op": "renote",
+   "id": "John.1.22a",
+   "ref": "Isa.40.3",
+   "note": "John 1:23 Ἐγὼ φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Εὐθύνατε τὴν ὁδὸν κυρίου, καθὼς εἶπεν Ἠσαΐας ὁ προφήτης cites Isa 40:3 קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה. Εὐθύνατε corresponds in sense more nearly to the parallel line יַשְּׁרוּ בָּעֲרָבָה than to פַּנּוּ. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament forms (Ἑτοιμάσατε, εὐθείας ποιεῖτε) that stand in neither passage as held in the matrix and were not verified; the note now quotes only John 1:23 and the Hebrew of Isa 40:3, and John marks the citation himself (καθὼς εἶπεν Ἠσαΐας)."
+  },
+  {
+   "op": "renote",
+   "id": "John.3.13a",
+   "ref": "Num.21.9",
+   "note": "John 3:14 καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν ἐν τῇ ἐρήμῳ recalls Num 21:9 וַיַּעַשׂ מֹשֶׁה נְחַשׁ נְחֹשֶׁת וַיְשִׂמֵהוּ עַל־הַנֵּס. The text draws the comparison itself (καθὼς … οὕτως); the verb ὕψωσεν does not render וַיְשִׂמֵהוּ. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament phrase ἐπὶ σημείου and the lemma ὑψόω, neither of which stands in the passages as held; the link rests on the comparison the text itself draws and is kept with a re-quoted note."
+  },
+  {
+   "op": "renote",
+   "id": "John.4.5a",
+   "ref": "Gen.48.22",
+   "note": "John 4:5 τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ τῷ Ἰωσὴφ τῷ υἱῷ αὐτοῦ recalls Gen 48:22 וַאֲנִי נָתַתִּי לְךָ שְׁכֶם אַחַד, Jacob's gift to Joseph. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament δίδωμί σοι Σικιμα, which stands in neither passage as held and was not verified; the note now quotes John 4:5 and the Hebrew of Gen 48:22, which both name Jacob's gift to Joseph."
+  },
+  {
+   "op": "set",
+   "id": "John.1.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "John",
+     "ref": "John.1.6",
+     "note": "sent from God; came to testify"
+    },
+    {
+     "evaluator": "narrator",
+     "of": "John",
+     "ref": "John.1.8",
+     "note": "he was not the light"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "the world / his own",
+     "ref": "John.1.10",
+     "note": "did not know him; did not receive him"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "John",
+     "of": "the one coming after him",
+     "ref": "John.1.15",
+     "note": "ranks him ahead of himself"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "John",
+     "ref": "John.1.20",
+     "note": "he confessed and did not deny"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.24a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "John",
+     "of": "himself",
+     "ref": "John.1.27",
+     "note": "not worthy to untie his sandal strap"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.29a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "John",
+     "of": "Jesus",
+     "ref": "John.1.29",
+     "note": "the lamb of God who takes away the sin of the world"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.32a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "John",
+     "of": "Jesus",
+     "ref": "John.1.34",
+     "note": "the chosen one (or Son) of God"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.40a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Andrew",
+     "of": "Jesus",
+     "ref": "John.1.41",
+     "note": "the Messiah"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.43a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Nathanael",
+     "of": "Nazareth",
+     "ref": "John.1.46",
+     "note": "questions whether anything good can be from Nazareth"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.1.47a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "Nathanael",
+     "ref": "John.1.47",
+     "note": "truly an Israelite in whom is no deceit"
+    },
+    {
+     "evaluator": "Nathanael",
+     "of": "Jesus",
+     "ref": "John.1.49",
+     "note": "the son of God, king of Israel"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.2.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the steward",
+     "of": "the bridegroom",
+     "ref": "John.2.10",
+     "note": "has kept the good wine until now"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.2.23a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "the many who believed",
+     "ref": "John.2.24",
+     "note": "Jesus did not entrust himself to them"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.3.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Nicodemus",
+     "of": "Jesus",
+     "ref": "John.3.2",
+     "note": "a teacher come from God; God is with him"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.3.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "Nicodemus",
+     "ref": "John.3.10",
+     "note": "the teacher of Israel who does not know these things"
+    },
+    {
+     "evaluator": "Jesus",
+     "of": "\"you\" (plural)",
+     "ref": "John.3.11",
+     "note": "do not receive our testimony"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.3.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "speaker",
+     "of": "humans",
+     "ref": "John.3.19",
+     "note": "loved darkness rather than light; their works were evil"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.3.27a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "John",
+     "of": "himself",
+     "ref": "John.3.28",
+     "note": "not the Christ; sent before him; the bridegroom's friend"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.4.16a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "the Samaritan woman",
+     "ref": "John.4.17",
+     "note": "you said well; this you have said truly"
+    },
+    {
+     "evaluator": "the Samaritan woman",
+     "of": "Jesus",
+     "ref": "John.4.19",
+     "note": "a prophet"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.4.20a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "the Samaritans (\"you\")",
+     "ref": "John.4.22",
+     "note": "worship what you do not know"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.4.39a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the Samaritans",
+     "of": "Jesus",
+     "ref": "John.4.42",
+     "note": "truly the saviour of the world"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.4.46a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "the official and those with him (\"you\" plural)",
+     "ref": "John.4.48",
+     "note": "will not believe unless they see signs and wonders"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the Jews (as reported by the narrator)",
+     "of": "Jesus",
+     "ref": "John.5.18",
+     "note": "breaking the sabbath; making himself equal to God"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.30a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "himself",
+     "ref": "John.5.30",
+     "note": "my judgment is just"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.31a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "John",
+     "ref": "John.5.35",
+     "note": "the burning and shining lamp; testified to the truth"
+    },
+    {
+     "evaluator": "Jesus",
+     "of": "his hearers",
+     "ref": "John.5.35",
+     "note": "wished to rejoice in John's light for an hour"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.36a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "his hearers",
+     "ref": "John.5.38",
+     "note": "do not have God's word abiding in them; do not believe the one he sent"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.39a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "his hearers",
+     "ref": "John.5.40",
+     "note": "unwilling to come to him"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.41a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "his hearers",
+     "ref": "John.5.42",
+     "note": "do not have the love of God in themselves; seek glory from one another"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.5.45a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "his hearers",
+     "ref": "John.5.46",
+     "note": "do not believe Moses' writings"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  },
+  {
+   "op": "set",
+   "id": "John.6.14a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the people",
+     "of": "Jesus",
+     "ref": "John.6.14",
+     "note": "truly the prophet coming into the world"
+    }
+   ],
+   "reason": "The evaluation references carried the book name twice (e.g. 'John.John.6.26'), which is not a valid reference; the book prefix is given once. The evaluations are otherwise unchanged."
+  }
+ ],
+ "unitemised": []
+}

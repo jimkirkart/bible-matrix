@@ -1,0 +1,209 @@
+{
+ "unit": "1Chr-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Chr.9.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "אַרְבַּעַת גִּבֹּרֵי הַשֹּׁעֲרִים names an office (the four chief gatekeepers) and sets them over no one by comparative wording; an office title is not a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Chr.10.13a",
+   "ref": "1Sam.15.28",
+   "reason": "1Chr 10:14 has הַמְּלוּכָה and 1Sam 15:28 מַמְלְכוּת; the passages share only the common root of kingship and no wording or connection drawn by the text itself, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.11.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "בָּרִאשׁוֹנָה marks who strikes first (sequence) and הָלוֹךְ וְגָדוֹל describes continuing growth; neither sets one party over another by comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.11.4a",
+   "field": "claim",
+   "value": "The narrator states that Jerusalem was Jebus, inhabited by Jebusites who told David he would not enter; David took the stronghold of Zion, promised that whoever first struck a Jebusite would be head and commander, Joab went up first and became head, David dwelt in the stronghold called the City of David and built around from the Millo, Joab restored the rest of the city, and David went on growing greater, and YHWH of hosts was with him.",
+   "reason": "1Chr 11:9 joins וַיהוָה צְבָאוֹת עִמּוֹ to the preceding clause with a plain conjunction; the claim rendered it as a cause, which the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.11.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֹאשׁ השלושים is an office title and וְאַחֲרָיו a sequence marker; the passage contains no comparative wording setting one warrior over another."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.11.20a",
+   "ref": "2Sam.23.18",
+   "note": "Parallels 2Sam 23:18-19 ('וַאֲבִישַׁי אֲחִי יוֹאָב בֶּן־צְרוּיָה הוּא רֹאשׁ השלשי'); at 23:19 Samuel asks whether he was not the most honoured of the three, where Chronicles reads 'מִן־הַשְּׁלוֹשָׁה בַשְּׁנַיִם נִכְבָּד' (11:21).",
+   "reason": "The former note quoted 'הֲמִן־הַשְּׁלֹשָׁה', which stands in neither passage (2Sam 23:19 reads מִן־הַשְּׁלֹשָׁה הֲכִי נִכְבָּד), and quoted 23:19 wording under a link to 23:18; the note now quotes 23:18 verbatim and describes 23:19."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְעַל־הַשְּׁלֹשִׁים states Ishmaiah's position over the thirty; it is a position, not a comparison."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.9a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "אֶחָד לְמֵאָה הַקָּטָן וְהַגָּדוֹל לְאָלֶף",
+    "note": "The narrator sets the least of the Gadite heads against the greatest: the least for a hundred, the greatest for a thousand."
+   },
+   "reason": "The ordinal list הָרֹאשׁ … הַשֵּׁנִי … is a sequence, not a ranking; only the superlative pair הַקָּטָן … וְהַגָּדוֹל in 12:15 sets one over another, so the ranking now rests on that wording alone."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.9a",
+   "field": "claim",
+   "value": "The narrator states that Gadite warriors separated to David at the wilderness stronghold, describing them as lion-faced and gazelle-swift, lists eleven of them by ordinal number, says the least was equal to a hundred and the greatest to a thousand, and that they crossed the flooding Jordan in the first month and put to flight the inhabitants of the valleys east and west.",
+   "reason": "The ordinals הָרֹאשׁ … הַשֵּׁנִי … number the list; the text does not call the order a rank."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.17a",
+   "field": "claim",
+   "value": "David tells men of Benjamin and Judah that if they come in peace his heart will be one with them, but if to betray him, though there is no violence in his hands, may the God of the fathers see and rebuke; the narrator states that a spirit clothed Amasai, head of השלושים (ketiv \"the thirty\"; qere \"the officers\"), who declared allegiance and peace to David because his God helps him; David received them as officers.",
+   "reason": "1Chr 12:19 has the ketiv השלושים with the qere הַשָּׁלִישִׁים; the claim silently followed the ketiv, and the reading is now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.17a",
+   "field": "flag",
+   "value": {
+    "reason": "Ketiv/qere at 12:19 (השלושים/השלישים) affects whether Amasai is head of 'the thirty' or of 'the officers'."
+   },
+   "reason": "The same ketiv/qere at 11:11 carries a flag in 1Chr.11.10a; the identical uncertainty at 12:19 is flagged in the same way."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.12.17a",
+   "finding": "whole entry typed human although the speech is introduced by רוּחַ לָבְשָׁה",
+   "reason": "The text says only that 'a spirit' (רוּחַ, without article or divine name) clothed Amasai and gives the words as Amasai's; it does not present them as divine speech, so typing them god would add what the text does not say. The entry's ambiguity field already records the point."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.12.30a",
+   "field": "priority",
+   "value": null,
+   "reason": "מַרְבִּיתָם ('the greater part of them') states a quantity of Benjaminites loyal to Saul's house; it sets nothing over anything else."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.14.3a",
+   "ref": "1Chr.3.5",
+   "note": "Parallel list of the sons born in Jerusalem (1Chr 3:5-8), with differing name forms: 'שִׁמְעָא' at 3:5 for 'שַׁמּוּעַ' at 14:4; 3:6-8 also have Elishama, Eliphelet and Eliada where 14:5-7 have Elishua, Elpelet and Beeliada.",
+   "reason": "The former note called it the 'same list', but 1Chr 3:5-8 and 14:4-7 differ in four names; the note now states the differences."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.14.8a",
+   "finding": "whole entry typed speaker god/YHWH although it also carries David's question and his Baal-perazim saying",
+   "reason": "The entry centres on the oracular answer of YHWH (1Chr 14:10), and the parallel entry 2Sam.5.17a and the following inquiry 1Chr.14.13a are typed god; the claim already attributes the question and the Baal-perazim saying to David. Typing is kept consistent with the neighbouring entries of the same exchange."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.14.8a",
+   "ref": "2Sam.5.17",
+   "note": "Parallels 2Sam 5:17-21 ('וַיִּשְׁמְעוּ פְלִשְׁתִּים כִּי־מָשְׁחוּ אֶת־דָּוִד לְמֶלֶךְ'); at 5:21 Samuel has David and his men carry the idols off, where Chronicles has them burned ('וַיִּשָּׂרְפוּ בָּאֵשׁ', 14:12).",
+   "reason": "The quoted 'וַיִּשָּׂאֵם' stands in 2Sam 5:21, not in the cited 5:17; the note now quotes 5:17 verbatim and describes 5:21."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.16.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "אָסָף הָרֹאשׁ וּמִשְׁנֵהוּ זְכַרְיָה gives positions in a roster and בָּרֹאשׁ is temporal ('at first'); no comparative wording sets one over another."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.9.41",
+   "finding": "ENG has \"Taharea,and Ahaz\"",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.15.19",
+   "finding": "ENG \"Ethan,were\" (missing space)",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.19.2",
+   "finding": "ENG \"'l will\" (lowercase L for I)",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.17.10a",
+   "ref": "2Sam.7.11",
+   "note": "Parallels 2Sam 7:11-16 ('כִּי־בַיִת יַעֲשֶׂה־לְּךָ יְהוָה', where Chronicles has 'וּבַיִת יִבְנֶה־לְּךָ יְהוָה'); at 7:14 Samuel adds that YHWH will chasten him when he does wrong, absent here, and at 7:16 Samuel has 'your house and your kingdom' where Chronicles has 'בְּבֵיתִי וּבְמַלְכוּתִי' (17:14).",
+   "reason": "The former note quoted 'אֲשֶׁר אִם בְּהַעֲוֺתוֹ וְהֹכַחְתִּיו', but 2Sam 7:14 reads אֲשֶׁר בְּהַעֲוֺתוֹ without אִם, and both Samuel quotations stood in 7:14 and 7:16 rather than the cited 7:11; the note now quotes 7:11 verbatim and describes the later verses."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.17.15a",
+   "ref": "2Sam.7.17",
+   "note": "Parallels 2Sam 7:17 ('כְּכֹל הַדְּבָרִים הָאֵלֶּה וּכְכֹל הַחִזָּיוֹן הַזֶּה כֵּן דִּבֶּר נָתָן'); Samuel has 'הַחִזָּיוֹן' where Chronicles has 'הֶחָזוֹן'.",
+   "reason": "The note called the verses verbatim, but 2Sam 7:17 reads הַחִזָּיוֹן and Chronicles הֶחָזוֹן."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.17.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Nathan",
+     "ref": "1Chr.17.15",
+     "note": "Spoke to David according to all these words and all this vision."
+    }
+   ],
+   "reason": "The text says only that Nathan spoke according to all these words and all this vision; 'completely and faithfully' was an added judgement."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.17.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "וַתִּקְטַן זֹאת בְּעֵינֶיךָ ('this was small in your eyes') and כְּתוֹר הָאָדָם הַמַּעֲלָה carry no comparative wording; the former note supplied a comparison with the promise that the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.18.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ states the position of David's sons at the king's side; it is an office description with no comparison."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.19.10a",
+   "ref": "2Sam.10.9",
+   "note": "Parallels 2Sam 10:9-12 ('וַיַּרְא יוֹאָב כִּי־הָיְתָה אֵלָיו פְּנֵי הַמִּלְחָמָה'); at 10:12 Samuel has the exhortation with the verb before its object ('YHWH will do what is good in his eyes'), where Chronicles has 'וַיהוָה הַטּוֹב בְּעֵינָיו יַעֲשֶׂה'.",
+   "reason": "The quoted exhortation stands in 2Sam 10:12, not in the cited 10:9; the note now quotes 10:9 and describes 10:12."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.16.23a",
+   "ref": "Ps.96.1",
+   "note": "= Ps 96:1-6 (from 'שִׁירוּ לַיהוָה כָּל־הָאָרֶץ'); at 96:6 the psalm has 'strength and beauty in his sanctuary', where Chronicles has 'עֹז וְחֶדְוָה בִּמְקֹמוֹ' (16:27).",
+   "reason": "The quoted 'עֹז וְתִפְאֶרֶת בְּמִקְדָּשׁוֹ' stands verbatim in Ps 96:6, not the cited 96:1; the note now quotes only 96:1 and describes 96:6."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.17.3a",
+   "ref": "2Sam.7.4",
+   "note": "Parallels 2Sam 7:4-7 ('וַיְהִי בַּלַּיְלָה הַהוּא'); at 7:5 Samuel asks whether David will build YHWH a house, where Chronicles states 'לֹא אַתָּה תִּבְנֶה'; at 7:7 Samuel has 'tribes' where Chronicles has 'judges' (17:6).",
+   "reason": "The quoted 'שִׁבְטֵי' and the Samuel question stand in 2Sam 7:7 and 7:5, not the cited 7:4; the note now quotes 7:4 and describes the later verses."
+  }
+ ],
+ "unitemised": []
+}

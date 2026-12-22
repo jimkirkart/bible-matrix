@@ -1,0 +1,717 @@
+{
+ "book": "Gen",
+ "name": "Genesis",
+ "corpus": "torah",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "note": "The Torah was studied as one work; the full argument, tables and conflicts are in the Torah sections of the authorship document (https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd). This record carries the summary and the timeline.",
+ "internal_testimony": [
+  {
+   "ref": "Exod 17:14",
+   "link": "https://www.biblegateway.com/passage/?search=Exod+17%3A14&version=NASB",
+   "states": "Write this in a book as a memorial",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Exod 24:4",
+   "link": "https://www.biblegateway.com/passage/?search=Exod+24%3A4&version=NASB",
+   "states": "Moses wrote down all the words of the LORD",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Num 33:2",
+   "link": "https://www.biblegateway.com/passage/?search=Num+33%3A2&version=NASB",
+   "states": "Moses recorded their starting places",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Deut 31:9",
+   "link": "https://www.biblegateway.com/passage/?search=Deut+31%3A9&version=NASB",
+   "states": "Moses wrote this law",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Deut 31:22",
+   "link": "https://www.biblegateway.com/passage/?search=Deut+31%3A22&version=NASB",
+   "states": "Moses wrote this song",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Deut 31:24",
+   "link": "https://www.biblegateway.com/passage/?search=Deut+31%3A24&version=NASB",
+   "states": "writing the words of this law in a book until they were complete",
+   "bearing": "what the Torah says Moses wrote"
+  },
+  {
+   "ref": "Deut 34:5-12",
+   "link": "https://www.biblegateway.com/passage/?search=Deut+34%3A5-12&version=NASB",
+   "states": "narrates Moses' death and compares later prophets with him",
+   "bearing": "notes written from a standpoint after Moses (cited for post-Mosaic notes or later composition)"
+  },
+  {
+   "ref": "Gen 12:6",
+   "link": "https://www.biblegateway.com/passage/?search=Gen+12%3A6&version=NASB",
+   "states": "the Canaanite was then in the land",
+   "bearing": "notes written from a standpoint after Moses (cited for post-Mosaic notes or later composition)"
+  },
+  {
+   "ref": "Gen 36:31",
+   "link": "https://www.biblegateway.com/passage/?search=Gen+36%3A31&version=NASB",
+   "states": "kings ... before any king reigned over the sons of Israel",
+   "bearing": "notes written from a standpoint after Moses (cited for post-Mosaic notes or later composition)"
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Josh 8:31",
+   "link": "https://www.biblegateway.com/passage/?search=Josh+8%3A31&version=NASB",
+   "states": "the book of the law of Moses",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "Neh 8:1",
+   "link": "https://www.biblegateway.com/passage/?search=Neh+8%3A1&version=NASB",
+   "states": "the book of the law of Moses, which the LORD had commanded to Israel",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "Mark 12:26",
+   "link": "https://www.biblegateway.com/passage/?search=Mark+12%3A26&version=NASB",
+   "states": "the book of Moses, in the passage about the burning bush (Exod 3:6)",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "John 5:46-47",
+   "link": "https://www.biblegateway.com/passage/?search=John+5%3A46-47&version=NASB",
+   "states": "Moses wrote of me; his writings",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "Luke 24:27,44",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+24%3A27,44&version=NASB",
+   "states": "the law of Moses and the prophets and the psalms",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "Gal 4:21-22",
+   "link": "https://www.biblegateway.com/passage/?search=Gal+4%3A21-22&version=NASB",
+   "states": "the law ... it is written that Abraham had two sons (Genesis material called 'the law')",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  },
+  {
+   "ref": "John 7:22",
+   "link": "https://www.biblegateway.com/passage/?search=John+7%3A22&version=NASB",
+   "states": "circumcision given by Moses, 'not that it is from Moses, but from the fathers'",
+   "bearing": "attribution of the Torah to Moses elsewhere in the canon"
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "4QMMT (Miqsat Ma'ase ha-Torah), Qumran",
+   "tier": 2,
+   "date": "c. 150 BC",
+   "states": "Appeals to what is written 'in the book of Moses' alongside the books of the prophets and David.",
+   "direct_or_inference": "Direct for the title; inference for the extent of the book",
+   "link": "https://ccat.sas.upenn.edu/rak/courses/225/texts/4QMMT.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Ben Sira 24:23",
+   "tier": 1,
+   "date": "c. 180 BC",
+   "states": "Identifies wisdom with 'the law that Moses commanded us'.",
+   "direct_or_inference": "Direct for the law; silent on Genesis narrative",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+24%3A23&version=NRSVUE",
+   "verified": "scripture pattern"
+  },
+  {
+   "witness": "Philo, Life of Moses 2.45-47",
+   "tier": 3,
+   "date": "c. AD 30-40",
+   "states": "Calls the sacred books 'these writings of Moses' and divides them into a historical part (creation and genealogies) and a part of commands and prohibitions.",
+   "direct_or_inference": "Direct",
+   "link": "https://cts.perseids.org/read/greekLit/tlg0018/tlg022/1st1K-eng1/2.41-2.60",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 95",
+   "states": "'Five belong to Moses, which contain his laws and the traditions of the origin of mankind till his death.'",
+   "direct_or_inference": "Direct",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 4.326",
+   "tier": 3,
+   "date": "c. AD 93",
+   "states": "Moses wrote of his own death beforehand in the holy books.",
+   "direct_or_inference": "Direct",
+   "link": "https://lexundria.com/j_aj/4.326/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b-15a",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500 (14b-15a)",
+   "states": "Baraita (14b): 'Moses wrote his own book and the portion of Balaam and Job. Joshua wrote the book which bears his name and [the last] eight verses of the Pentateuch.' The Gemara (15a) attaches the latter to R. Judah (or R. Nehemiah) and records R. Simeon's dissent: Moses wrote them 'with tears' at God's dictation.",
+   "direct_or_inference": "Direct; the dispute is recorded within the tradition",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170, quoted c. AD 325",
+   "states": "Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also', then Ecclesiastes, the Song of Songs and Job; of the prophets, Isaiah and Jeremiah; the twelve prophets in one book; Daniel, Ezekiel, Esdras.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "c. AD 230-250, quoted c. AD 325",
+   "states": "Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, that is, \"The kingdom of David\"'; it continues with Chronicles, Esdras, Psalms, Proverbs, Ecclesiastes, the Song of Songs, 'Isaiah, Jessia; Jeremiah, with Lamentations and the epistle in one, Jeremia; Daniel, Daniel; Ezekiel, Jezekiel; Job, Job; Esther, Esther', and places 'the Maccabees' outside these. No book of the Twelve Prophets is named.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 8.61",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Solomon began to build the temple 'five hundred and ninety-two years after the Exodus out of Egypt' (Whiston's translation, as fetched); the same section counts 1,020 years from Abraham's coming into Canaan and 1,440 years from the deluge.",
+   "direct_or_inference": "Direct",
+   "link": "https://lexundria.com/j_aj/8.61/wst",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Mosaic authorship of the whole, with minor later notes (e.g. Deut 34)",
+   "holders": "Traditional Jewish and Christian view; conservative scholarship",
+   "basis": "Scripture (Moses writes material); first-century writers and Jewish tradition (Philo, Josephus, Baba Bathra)",
+   "tier": 6,
+   "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+   "verified": "project document"
+  },
+  {
+   "position": "Composite work reaching final form in the Persian period from earlier sources (documentary, supplementary or fragmentary models)",
+   "holders": "Mainstream critical scholarship (Wellhausen and successors)",
+   "basis": "Inference from literary features (doublets, divine names, post-Mosaic notes); no ancient attestation",
+   "tier": 6,
+   "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+   "verified": "project document"
+  }
+ ],
+ "conflicts": [
+  "First-century writers, early Christian writers and Jewish tradition attribute the five books to Moses; modern critical scholarship assigns the final form to the Persian period. Recorded, not harmonized.",
+  "Deut 34:5-12: Joshua (R. Judah) vs Moses by dictation (R. Simeon) vs Moses by prophecy (Josephus).",
+  "1 Kgs 6:1 counts 480 years from the exodus to Solomon's fourth year; Josephus, Antiquities 8.61, counts 592. Any absolute date for the Mosaic period depends on which is followed. Recorded, not harmonized."
+ ],
+ "author": {
+  "summary": "Moses (attributed); the book names no author for the whole",
+  "detail": "See the project document, Torah sections."
+ },
+ "composition_date": {
+  "summary": "Contested: wilderness period (first-century writers, early Christian writers and Jewish tradition) vs Persian-period final form (modern critical scholarship)",
+  "detail": "Envelope of the recorded positions: composition by Moses during the wilderness period (first-century writers, early Christian writers and Jewish tradition; with Deut 34:5-12 by Joshua in one Talmudic opinion), and the critical position of a final form in the Persian period (modern critical scholarship). Firm latest bound: the Greek translation of the Pentateuch in the 3rd century BC and Qumran Torah manuscripts."
+ },
+ "original_audience": {
+  "summary": "Not stated in the book; as part of the Torah addressed to all Israel (Deut 31:9-13).",
+  "detail": "Not stated by the book. As part of the Torah, the written law is addressed to all Israel (Deut 31:9-13); 'to this day' notes (Gen 32:32, 35:20) presuppose hearers in the land.",
+  "basis": "inference (Deut 31:9-13; Gen 32:32 (MT 32:33), 35:20)"
+ },
+ "purpose_then": {
+  "summary": "The book states no purpose for itself. As part of the Torah, the law's stated purpose applies: 'that they may hear and learn to fear the LORD' (Deut 31:12-13).",
+  "detail": "The book states no purpose for itself. As part of the Torah, the law's stated purpose applies: 'that they may hear and learn to fear the LORD' (Deut 31:12-13)."
+ },
+ "function_in_corpus": {
+  "summary": "'The law of Moses' to which later books appeal as standard (Josh 1:7-8; 2 Kgs 22-23; Neh 8; Mal 4:4 (MT 3:22); Luke 24:44)",
+  "detail": "Recorded from canonical usage only."
+ },
+ "certainty": [
+  {
+   "claim": "The Torah states that Moses wrote specific material",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Later books call the Torah 'the book of the law of Moses'",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Ancient Jewish readers held that Moses wrote the five books",
+   "tiers": "first-century writers, early versions and Jewish tradition",
+   "direct_or_inference": "Direct",
+   "confidence": "High (as a record of belief)"
+  },
+  {
+   "claim": "Final form centuries after Moses",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Absolute date of the exodus (15th vs 13th century BC)",
+  "Extent of post-Mosaic notes"
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": -1550,
+   "basis": "The primeval history (Gen 1-11) carries genealogical intervals but no external anchor, and the MT, SP and LXX totals differ by more than a millennium: not dated. The patriarchal narratives, reckoned back from 1 Kgs 6:1 and Exod 12:40 (MT), run c. 2166-1806 BC; scholarship places the patriarchal setting in the Middle Bronze Age or regards it as not datable. The lane is open at its start because the primeval history is undated.",
+   "positions": [
+    {
+     "label": "Text's internal chronology via 1 Kgs 6:1 and Exod 12:40 (MT), patriarchs",
+     "from": -2166,
+     "to": -1806,
+     "tiers": "scripture, by analyst's reckoning"
+    },
+    {
+     "label": "Middle Bronze Age setting",
+     "from": -2000,
+     "to": -1550,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Primeval history",
+     "from": null,
+     "to": null,
+     "tiers": "not dated"
+    }
+   ]
+  },
+  "written": {
+   "from": -1446,
+   "to": -400,
+   "basis": "Envelope of the recorded positions. Latest bound: Qumran Torah manuscripts (dates to be cited) and the Greek translation of the Pentateuch, dated to the 3rd century BC by the Letter of Aristeas tradition and by scholarship (source to be added).",
+   "positions": [
+    {
+     "label": "Moses in the wilderness (attribution: Philo, Josephus, Baba Bathra; years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead)",
+     "from": -1446,
+     "to": -1406,
+     "tiers": "first-century writers; early versions and Jewish tradition (attribution); scripture, by analyst's reckoning (years)"
+    },
+    {
+     "label": "Moses, on a 13th-century exodus (years: modern critical scholarship's dating of the exodus)",
+     "from": -1290,
+     "to": -1210,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Final form in the Persian period (critical position; holders not yet named in this record)",
+     "from": -539,
+     "to": -400,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -1446,
+   "to": -400,
+   "basis": "Mirrors the composition positions (first reception by the audience the text names).",
+   "positions": [
+    {
+     "label": "Israel at Sinai and Moab (Deut 31:9-13); years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead",
+     "from": -1446,
+     "to": -1406,
+     "tiers": "scripture, by analyst's reckoning"
+    },
+    {
+     "label": "Israel at Sinai and Moab, 13th-century reckoning",
+     "from": -1290,
+     "to": -1210,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "First readers of the Persian-period final form; on this position Ezra's public reading (Neh 8:1-8) may be the first reception of the complete Torah",
+     "from": -539,
+     "to": -400,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Moses, according to later scripture and ancient tradition; the book itself names no author",
+  "certainty": "Ancient attribution well attested; the date of the final form is disputed",
+  "basis": "Later scripture calls the five books 'the law of Moses' (Josh 8:31; Neh 8:1; Mark 12:26). Philo and Josephus name Moses as writer of all five; Baba Bathra 14b assigns Deut 34:5-12 to Joshua, with a dissent in 15a; modern critical scholarship dates the final form centuries later.",
+  "audience": "Not stated in the book; as part of the Torah addressed to all Israel (Deut 31:9-13).",
+  "status": "Studied (Pass 1, checked): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "4QMMT (Miqsat Ma'ase ha-Torah), Qumran (c. 150 BC). Source type: material evidence. Appeals to what is written 'in the book of Moses' alongside the books of the prophets and David. Evidence: Direct for the title; inference for the extent of the book.",
+    "link": "https://ccat.sas.upenn.edu/rak/courses/225/texts/4QMMT.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Ben Sira 24:23 (c. 180 BC). Source type: scripture. Identifies wisdom with 'the law that Moses commanded us'. Evidence: Direct for the law; silent on Genesis narrative.",
+    "link": "https://www.biblegateway.com/passage/?search=Sirach+24%3A23&version=NRSVUE",
+    "verified": "scripture pattern"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Philo, Life of Moses 2.45-47 (c. AD 30-40). Source type: first-century writers. Calls the sacred books 'these writings of Moses' and divides them into a historical part (creation and genealogies) and a part of commands and prohibitions. Evidence: Direct.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg0018/tlg022/1st1K-eng1/2.41-2.60",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 95). Source type: first-century writers. 'Five belong to Moses, which contain his laws and the traditions of the origin of mankind till his death.' Evidence: Direct.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 4.326 (c. AD 93). Source type: first-century writers. Moses wrote of his own death beforehand in the holy books. Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/4.326/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (baraita, compiled c. AD 500 (14b-15a)). Source type: early versions and Jewish tradition. Baraita (14b): 'Moses wrote his own book and the portion of Balaam and Job. Joshua wrote the book which bears his name and [the last] eight verses of the Pentateuch.' The Gemara (15a) attaches the latter to R. Judah (or R. Nehemiah) and records R. Simeon's … Evidence: Direct; the dispute is recorded within the tradition.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.61 (c. AD 93-94). Source type: first-century writers. Solomon began to build the temple 'five hundred and ninety-two years after the Exodus out of Egypt' (Whiston's translation, as fetched); the same section counts 1,020 years from Abraham's coming into Canaan and 1,440 years from the deluge. Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/8.61/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Mosaic authorship of the whole, with minor later notes (e.g. Deut 34) Held by: Traditional Jewish and Christian view; conservative scholarship. Basis: Scripture (Moses writes material); first-century writers and Jewish tradition (Philo, Josephus, Baba Bathra)",
+    "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+    "verified": "project document"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Composite work reaching final form in the Persian period from earlier sources (documentary, supplementary or fragmentary models) Held by: Mainstream critical scholarship (Wellhausen and successors). Basis: Inference from literary features (doublets, divine names, post-Mosaic notes); no ancient attestation",
+    "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+    "verified": "project document"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The Torah states that Moses wrote specific material: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Later books call the Torah 'the book of the law of Moses': confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Ancient Jewish readers held that Moses wrote the five books: confidence High (as a record of belief); Direct; supported by first-century writers, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Final form centuries after Moses: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: The primeval history (Gen 1-11) carries genealogical intervals but no external anchor, and the MT, SP and LXX totals differ by more than a millennium: not dated. The patriarchal narratives, reckoned back from 1 Kgs 6:1 and Exod 12:40 (MT), run c. 2166-1806 BC; scholarship places the patriarchal setting in the Middle Bronze Age or regards it as not datable. The lane is open at its start because the primeval history is undated. Positions: Text's internal chronology via 1 Kgs 6:1 and Exod 12:40 (MT), patriarchs (2166–1806 BC; scripture, by analyst's reckoning); Middle Bronze Age setting (2000–1550 BC; modern critical scholarship); Primeval history (not established; not dated)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the recorded positions. Latest bound: Qumran Torah manuscripts (dates to be cited) and the Greek translation of the Pentateuch, dated to the 3rd century BC by the Letter of Aristeas tradition and by scholarship (source to be added). Positions: Moses in the wilderness (attribution: Philo, Josephus, Baba Bathra; years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead) (1446–1406 BC; first-century writers; early versions and Jewish tradition (attribution); scripture, by analyst's reckoning (years)); Moses, on a 13th-century exodus (years: modern critical scholarship's dating of the exodus) (1290–1210 BC; modern critical scholarship); Final form in the Persian period (critical position; holders not yet named in this record) (539–400 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: Mirrors the composition positions (first reception by the audience the text names). Positions: Israel at Sinai and Moab (Deut 31:9-13); years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead (1446–1406 BC; scripture, by analyst's reckoning); Israel at Sinai and Moab, 13th-century reckoning (1290–1210 BC; modern critical scholarship); First readers of the Persian-period final form; on this position Ezra's public reading (Neh 8:1-8) may be the first reception of the complete Torah (539–400 BC; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference (Deut 31:9-13; Gen 32:32 (MT 32:33), 35:20)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: by 1550 BC (earlier limit not established). Written: 1446–400 BC. First received: 1446–400 BC."
+ },
+ "sources": [
+  {
+   "title": "4QMMT (Miqsat Ma'ase ha-Torah), Qumran",
+   "link": "https://ccat.sas.upenn.edu/rak/courses/225/texts/4QMMT.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Ben Sira 24:23",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+24%3A23&version=NRSVUE",
+   "verified": "scripture pattern"
+  },
+  {
+   "title": "Philo, Life of Moses 2.45-47",
+   "link": "https://cts.perseids.org/read/greekLit/tlg0018/tlg022/1st1K-eng1/2.41-2.60",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 4.326",
+   "link": "https://lexundria.com/j_aj/4.326/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b-15a",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor (minor)",
+   "field": "internal_testimony",
+   "change": "Bearing of Deut 34:5-12, Gen 12:6, 36:31 corrected.",
+   "reason": "These verses do not say Moses wrote anything."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor (minor)",
+   "field": "witnesses (Baba Bathra)",
+   "change": "Baraita statement on Deut 34 added; 15a dissent attributed.",
+   "reason": "The baraita states it without qualification; the dispute is in the Gemara."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor (minor/major)",
+   "field": "witnesses",
+   "change": "Melito (EH 4.26), Origen (EH 6.25) and Josephus Ant. 8.61 added, as fetched by the Former Prophets analyst.",
+   "reason": "Missing early Christian lists; Josephus conflicts with 1 Kgs 6:1."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor (major)",
+   "field": "original_audience; purpose_then",
+   "change": "Book-specific text replaces wording copied from Genesis.",
+   "reason": "The fields described Genesis, not this book."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor (major)",
+   "field": "timeline",
+   "change": "Mosaic years labelled as the analyst's reckoning, not attributed to ancient witnesses; read lane mirrors composition; lower bounds set per book; envelopes recomputed.",
+   "reason": "Philo, Josephus and Baba Bathra give no years; corpus-wide dating rule."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "jim, 2026-12-11",
+   "field": "books_json",
+   "change": "Rewritten in plain prose without tier numbers.",
+   "reason": "jim: tiers to be explained in annotations, not in the main text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Page opened (4QMMT translation, R. A. Kraft course page). Composite line {95}: 'to you we have wr[itten] that you must understand the book of Moses [... pro]phets and of David [...]'; line {107}: 'that are written in the b[ook of Mo]ses'. Supports the record; the words are partly restored in the manuscript (brackets)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Page opened (4QMMT translation, R. A. Kraft course page). Composite line {95}: 'to you we have wr[itten] that you must understand the book of Moses [... pro]phets and of David [...]'; line {107}: 'that are written in the b[ook of Mo]ses'. Supports the record; the words are partly restored in the manuscript (brackets)."
+  }
+ ],
+ "display": {
+  "author": "Moses (attributed); the book names no author for the whole",
+  "audience": "Not stated in the book; as part of the Torah addressed to all Israel (Deut 31:9-13).",
+  "purpose": "The book states no purpose for itself. As part of the Torah, the law's stated purpose applies: 'that they may hear and learn to fear the LORD' (Deut 31:12-13).",
+  "function": "'The law of Moses' to which later books appeal as standard (Josh 1:7-8; 2 Kgs 22-23; Neh 8; Mal 4:4 (MT 3:22); Luke 24:44)",
+  "dates": "Events: by 1550 BC (earlier limit not established). Written: 1446–400 BC. First received: 1446–400 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "4QMMT (Miqsat Ma'ase ha-Torah), Qumran (c. 150 BC). Source type: material evidence. Appeals to what is written 'in the book of Moses' alongside the books of the prophets and David. Evidence: Direct for the title; inference for the extent of the book.",
+    "link": "https://ccat.sas.upenn.edu/rak/courses/225/texts/4QMMT.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Ben Sira 24:23 (c. 180 BC). Source type: scripture. Identifies wisdom with 'the law that Moses commanded us'. Evidence: Direct for the law; silent on Genesis narrative.",
+    "link": "https://www.biblegateway.com/passage/?search=Sirach+24%3A23&version=NRSVUE",
+    "verified": "scripture pattern"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Philo, Life of Moses 2.45-47 (c. AD 30-40). Source type: first-century writers. Calls the sacred books 'these writings of Moses' and divides them into a historical part (creation and genealogies) and a part of commands and prohibitions. Evidence: Direct.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg0018/tlg022/1st1K-eng1/2.41-2.60",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 95). Source type: first-century writers. 'Five belong to Moses, which contain his laws and the traditions of the origin of mankind till his death.' Evidence: Direct.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 4.326 (c. AD 93). Source type: first-century writers. Moses wrote of his own death beforehand in the holy books. Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/4.326/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (baraita, compiled c. AD 500 (14b-15a)). Source type: early versions and Jewish tradition. Baraita (14b): 'Moses wrote his own book and the portion of Balaam and Job. Joshua wrote the book which bears his name and [the last] eight verses of the Pentateuch.' The Gemara (15a) attaches the latter to R. Judah (or R. Nehemiah) and records R. Simeon's … Evidence: Direct; the dispute is recorded within the tradition.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.61 (c. AD 93-94). Source type: first-century writers. Solomon began to build the temple 'five hundred and ninety-two years after the Exodus out of Egypt' (Whiston's translation, as fetched); the same section counts 1,020 years from Abraham's coming into Canaan and 1,440 years from the deluge. Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/8.61/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Mosaic authorship of the whole, with minor later notes (e.g. Deut 34) Held by: Traditional Jewish and Christian view; conservative scholarship. Basis: Scripture (Moses writes material); first-century writers and Jewish tradition (Philo, Josephus, Baba Bathra)",
+    "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+    "verified": "project document"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Composite work reaching final form in the Persian period from earlier sources (documentary, supplementary or fragmentary models) Held by: Mainstream critical scholarship (Wellhausen and successors). Basis: Inference from literary features (doublets, divine names, post-Mosaic notes); no ancient attestation",
+    "link": "https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd",
+    "verified": "project document"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The Torah states that Moses wrote specific material: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Later books call the Torah 'the book of the law of Moses': confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Ancient Jewish readers held that Moses wrote the five books: confidence High (as a record of belief); Direct; supported by first-century writers, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Final form centuries after Moses: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: The primeval history (Gen 1-11) carries genealogical intervals but no external anchor, and the MT, SP and LXX totals differ by more than a millennium: not dated. The patriarchal narratives, reckoned back from 1 Kgs 6:1 and Exod 12:40 (MT), run c. 2166-1806 BC; scholarship places the patriarchal setting in the Middle Bronze Age or regards it as not datable. The lane is open at its start because the primeval history is undated. Positions: Text's internal chronology via 1 Kgs 6:1 and Exod 12:40 (MT), patriarchs (2166–1806 BC; scripture, by analyst's reckoning); Middle Bronze Age setting (2000–1550 BC; modern critical scholarship); Primeval history (not established; not dated)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the recorded positions. Latest bound: Qumran Torah manuscripts (dates to be cited) and the Greek translation of the Pentateuch, dated to the 3rd century BC by the Letter of Aristeas tradition and by scholarship (source to be added). Positions: Moses in the wilderness (attribution: Philo, Josephus, Baba Bathra; years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead) (1446–1406 BC; first-century writers; early versions and Jewish tradition (attribution); scripture, by analyst's reckoning (years)); Moses, on a 13th-century exodus (years: modern critical scholarship's dating of the exodus) (1290–1210 BC; modern critical scholarship); Final form in the Persian period (critical position; holders not yet named in this record) (539–400 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: Mirrors the composition positions (first reception by the audience the text names). Positions: Israel at Sinai and Moab (Deut 31:9-13); years reckoned by the analyst from 1 Kgs 6:1 (480 years) with Solomon's fourth year c. 966 BC; Josephus, Antiquities 8.61, gives 592 years instead (1446–1406 BC; scripture, by analyst's reckoning); Israel at Sinai and Moab, 13th-century reckoning (1290–1210 BC; modern critical scholarship); First readers of the Persian-period final form; on this position Ezra's public reading (Neh 8:1-8) may be the first reception of the complete Torah (539–400 BC; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference (Deut 31:9-13; Gen 32:32 (MT 32:33), 35:20)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

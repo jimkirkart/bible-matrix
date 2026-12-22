@@ -1,0 +1,150 @@
+{
+ "unit": "Lam-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Lam.1.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX preface to Lam 1.1 naming Jeremiah is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is marked 'Unverified' in its text but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Lam.1.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "poet",
+     "of": "the city's friends and lovers",
+     "ref": "Lam.1.2",
+     "note": "all her friends dealt treacherously with her (בָּגְדוּ בָהּ) and became her enemies"
+    }
+   ],
+   "reason": "1.2 states that her friends dealt treacherously with her, an explicit verdict, but evaluations was empty."
+  },
+  {
+   "op": "set",
+   "id": "Lam.1.14a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Zion",
+     "of": "Zion herself",
+     "ref": "Lam.1.14",
+     "note": "speaks of 'the yoke of my transgressions' (עֹל פְּשָׁעַי)"
+    }
+   ],
+   "reason": "Zion's self-reference to the yoke of her transgressions is an explicit self-evaluation and was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Lam.1.20a",
+   "field": "claim",
+   "value": "Zion asks YHWH to see her distress, confessing that she has greatly rebelled, reports that her enemies heard of her trouble and rejoiced that YHWH did it, says that YHWH has brought (or: asks that he bring) the day he proclaimed so that they become like her, and asks that their evil come before him and that he deal with them as he dealt with her for all her transgressions.",
+   "reason": "The claim rendered הֵבֵאתָ יוֹם־קָרָאתָ only as a request, though the qatal reads 'you have brought' and the ambiguity field leaves statement and wish open."
+  },
+  {
+   "op": "set",
+   "id": "Lam.2.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "כְּלִילַת יֹפִי and מָשׂוֹשׂ לְכָל־הָאָרֶץ are epithets with no comparative or superlative form; the note added 'ranking it above every other place', which the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Lam.2.18a",
+   "field": "claim",
+   "value": "The poet reports that their heart cried out to the Lord; the wall of daughter Zion is then urged to let tears run down like a torrent day and night without rest, to rise and cry out in the night, pour out her heart like water before the Lord, and lift her hands to him for the lives of her children fainting from hunger.",
+   "reason": "The claim omitted צָעַק לִבָּם אֶל־אֲדֹנָי ('their heart cried out to the Lord') and assigned the imperatives of 2.18b-19 to the poet, although their speaker is not marked."
+  },
+  {
+   "op": "set",
+   "id": "Lam.2.18a",
+   "field": "ambiguity",
+   "value": "The subject 'their heart' in v.18a is not specified. The imperatives of 2.18b-19 may be the cry of 'their heart' or the poet's own address to the wall of daughter Zion.",
+   "reason": "The speaker of the imperatives was not disclosed as open."
+  },
+  {
+   "op": "set",
+   "id": "Lam.3.14a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading עַמִּים ('peoples') for עַמִּי attributed to Hebrew manuscripts and versions is stated from recall and has not been checked against an edition."
+   },
+   "reason": "The divergence is marked 'Unverified' in its text but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Lam.3.19a",
+   "field": "flag",
+   "value": {
+    "reason": "The tiqqun sopherim tradition for 3.20 ('your soul') is stated from recall and has not been checked against a Masoretic list."
+   },
+   "reason": "The divergence is marked 'Unverified' in its text but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Lam.3.22a",
+   "field": "claim",
+   "value": "The man declares that by the steadfast loves of YHWH we are not consumed (MT תָמְנוּ, first plural), for his compassions have not come to an end; they are new every morning; he addresses YHWH as great in faithfulness, and says that YHWH is his portion, therefore he will hope in him.",
+   "reason": "The claim followed the versional reading ('his steadfast loves have not come to an end') rather than the MT first-plural תָמְנוּ ('we are not consumed'), which the gloss and OSHB WLC have."
+  },
+  {
+   "op": "set",
+   "id": "Lam.4.13a",
+   "field": "claim",
+   "value": "The poet states that the disaster came because of the sins of Zion's prophets and the iniquities of her priests who shed righteous blood in her midst; they wander blind and defiled, are shunned as unclean among the nations, YHWH himself scattered them and no longer regards them, and they did not respect priests nor show favour to elders.",
+   "reason": "The claim omitted 4.16b, פְּנֵי כֹהֲנִים לֹא נָשָׂאוּ זקנים לֹא חָנָנוּ."
+  },
+  {
+   "op": "set",
+   "id": "Lam.4.21a",
+   "field": "claim",
+   "value": "The poet tells daughter Edom in the land of Uz to rejoice and be glad, for the cup will pass to her also and she will be drunk and exposed, and declares that daughter Zion's iniquity is complete and he will not exile her again, while he will punish daughter Edom's iniquity and uncover her sins.",
+   "reason": "The word 'ironically' is an interpretation the text does not mark."
+  },
+  {
+   "op": "set",
+   "id": "Lam.4.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "poet",
+     "of": "daughter Edom",
+     "ref": "Lam.4.22",
+     "note": "her iniquity and sins will be punished and uncovered"
+    },
+    {
+     "evaluator": "poet",
+     "of": "daughter Zion",
+     "ref": "Lam.4.22",
+     "note": "תַּם־עֲוֺנֵךְ (your iniquity is complete)"
+    }
+   ],
+   "reason": "4.22 speaks of daughter Zion's iniquity (עֲוֺנֵךְ בַּת־צִיּוֹן), which was omitted from evaluations."
+  },
+  {
+   "op": "renote",
+   "id": "Lam.5.21a",
+   "ref": "Jer.31.18",
+   "note": "הֲשִׁבֵנִי וְאָשׁוּבָה (Jer 31.18) and הֲשִׁיבֵנוּ ... ונשוב (Lam 5.21 ketiv; qere וְנָשׁוּבָה): shared root שׁוב in the same pairing of 'bring back' and 'return'",
+   "reason": "The note quoted the qere וְנָשׁוּבָה, which is not the consonantal text of Lam 5.21 (ketiv ונשוב); the note now quotes the ketiv and names the qere."
+  },
+  {
+   "op": "set",
+   "id": "Lam.5.21a",
+   "field": "divergence",
+   "value": "Lam 5:21 ketiv ונשוב, qere וְנָשׁוּבָה (OSHB WLC).",
+   "reason": "The ketiv/qere has been checked against OSHB WLC."
+  },
+  {
+   "op": "nochange",
+   "id": "Lam.3.30",
+   "finding": "The English 'him that smiteth him let him be filled' lacks a comma.",
+   "reason": "The wording stands as in the JPS source text (matrix/src/jps.tsv, LAM 3:30); settext is confined to deuterocanonical typing slips, so the punctuation is referred to the display layer."
+  }
+ ],
+ "unitemised": []
+}

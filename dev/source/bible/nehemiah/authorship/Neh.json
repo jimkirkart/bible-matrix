@@ -1,0 +1,845 @@
+{
+ "book": "Neh",
+ "name": "Nehemiah",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Neh 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+1%3A1&version=NASB",
+   "states": "\"The words of Nehemiah the son of Hacaliah. Now it happened in the month Chislev, in the twentieth year...\"",
+   "bearing": "A heading attributing (at least the following account) to Nehemiah; it does not say whether the heading covers the whole book."
+  },
+  {
+   "ref": "Neh 1:1-7:5",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+2%3A1&version=NASB",
+   "states": "First-person narrative ('I was in Susa the capitol'; 2:1 'in the month Nisan, in the twentieth year of King Artaxerxes').",
+   "bearing": "The text presents Nehemiah's own account (commonly called the Nehemiah Memoir)."
+  },
+  {
+   "ref": "Neh 5:14",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+5%3A14&version=NASB",
+   "states": "\"from the day that I was appointed to be their governor in the land of Judah, from the twentieth year to the thirty-second year of King Artaxerxes, for twelve years\"",
+   "bearing": "Retrospective first-person statement written at least in or after the 32nd year."
+  },
+  {
+   "ref": "Neh 5:19; 13:14, 22, 31",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+13%3A31&version=NASB",
+   "states": "\"Remember me, O my God, for good\" (and variants).",
+   "bearing": "A recurring address to God in the first-person sections; it identifies God, not a human audience, as the one addressed in these prayers."
+  },
+  {
+   "ref": "Neh 8:1-10:39",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+8%3A1-9&version=NASB",
+   "states": "Third-person account of Ezra's reading of the law and the covenant pledge.",
+   "bearing": "Not in Nehemiah's first person; a different source or narrator (inference)."
+  },
+  {
+   "ref": "Neh 12:10-11",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+12%3A10-11&version=NASB",
+   "states": "High-priestly line: Jeshua, Joiakim, Eliashib, Joiada, Jonathan, Jaddua.",
+   "bearing": "The latest high priest named in the book is Jaddua."
+  },
+  {
+   "ref": "Neh 12:22-23",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+12%3A22-23&version=NASB",
+   "states": "\"As for the Levites, the heads of fathers' households were registered in the days of Eliashib, Joiada, and Johanan and Jaddua; so were the priests in the reign of Darius the Persian. The sons of Levi ... were registered in the Book of the Chronicles up to the days of Johanan the son of Eliashib.\"",
+   "bearing": "The lists extend to Jaddua and 'Darius the Persian', and cite a 'Book of the Chronicles' (sefer divre hayyamim) as source. Which Darius is meant (II, 423-404 BC, or III, 336-330 BC) is not stated."
+  },
+  {
+   "ref": "Neh 12:26, 47",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+12%3A26&version=NASB",
+   "states": "\"in the days of Nehemiah the governor and of Ezra the priest and scribe\"; 12:47 'in the days of Zerubbabel and Nehemiah'.",
+   "bearing": "Speaks of Nehemiah's time as a past period; the speaker is a narrator, not Nehemiah (inference)."
+  },
+  {
+   "ref": "Neh 13:6",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+13%3A6&version=NASB",
+   "states": "\"in the thirty-second year of Artaxerxes king of Babylon I had gone to the king. After some time, however, I asked leave from the king\"",
+   "bearing": "Latest first-person datum: Nehemiah's second stay begins after the 32nd year."
+  },
+  {
+   "ref": "Neh 13:28",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+13%3A28&version=NASB",
+   "states": "\"one of the sons of Joiada, the son of Eliashib the high priest, was a son-in-law of Sanballat the Horonite, so I drove him away from me.\"",
+   "bearing": "Links the narrative to Sanballat's family and the high-priestly line (see Elephantine)."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Sir 49:13",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+49%3A13&version=NRSVUE",
+   "states": "\"The memory of Nehemiah also is lasting; he raised our fallen walls...\"",
+   "bearing": "Nehemiah remembered as wall-builder in the 'Praise of the Fathers' (Sirach, early 2nd c. BC by its own prologue's chronology; not fixed in this pass); Ezra is not named."
+  },
+  {
+   "ref": "2 Macc 1:18-36",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+1%3A18-36&version=NRSVUE",
+   "states": "Nehemiah, 'who built the temple and the altar', offered sacrifice and recovered the hidden fire.",
+   "bearing": "A tradition about Nehemiah not found in the book of Nehemiah; recorded as a conflict of content, not harmonized."
+  },
+  {
+   "ref": "2 Macc 2:13-15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A13-15&version=NRSVUE",
+   "states": "\"The same things are reported in the records and in the memoirs of Nehemiah, and also that he founded a library and collected the books about the kings and prophets, and the writings of David, and letters of kings about votive offerings.\"",
+   "bearing": "Attests 'memoirs of Nehemiah' and attributes to him the collecting of books. Whether these memoirs are the book of Nehemiah or another writing is not stated."
+  },
+  {
+   "ref": "Ezra 1-10",
+   "link": "https://www.biblegateway.com/passage/?search=Ezra+1%3A1&version=NASB",
+   "states": "See the Ezra file: a companion book continuing from Cyrus to Ezra's reforms.",
+   "bearing": "The two books share subject matter and characters; their unity is a question recorded in both files."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "\"Ezra wrote the book that bears his name and the genealogies of the Book of Chronicles up to his own time.\" Asked who finished Chronicles: \"Nehemiah the son of Hachaliah.\" (Soncino translation; a translator's footnote states that the Ezra book 'includes Nehemiah'.)",
+   "direct_or_inference": "Direct (tradition)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles.",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.38-41",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets since then.",
+   "direct_or_inference": "Direct (for the principle); which books he counts among the thirteen is not stated and is inference",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 11.120-183",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "'Upon the death of Darius, Xerxes his son took the kingdom' (11.120); Esdras 'was well acquainted with king Xerxes' (11.121); 'Now there was one of those Jews that had been carried captive who was cup-bearer to king Xerxes; his name was Nehemiah' (11.159).",
+   "direct_or_inference": "Direct",
+   "link": "https://lexundria.com/j_aj/11.159-11.160/wst",
+   "verified": "fetched (11.120-121 and 11.159-160 only)"
+  },
+  {
+   "witness": "Elephantine papyrus: petition of Jedaniah and the priests to Bagoas (Cowley 30 / TAD A4.7), as translated in ANET 491-492",
+   "tier": 2,
+   "date": "20 Marheshwan, year 17 of Darius [II] = 407 BC",
+   "states": "Addressed 'To our lord Bagoas, governor of Judah'; earlier letters went 'to the high priest Johanan and his colleagues the priests in Jerusalem'; a letter was also sent 'to Delaiah and Shelemiah, the sons of Sanballat the governor of Samaria'; dated 'On the 20th of Marheshwan, year 17 of King Darius.'",
+   "direct_or_inference": "Direct for the persons and date; identification with Neh's Sanballat (2:10) and Johanan (12:22-23) is inference",
+   "link": "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/040.-ANET-491-492.pdf",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Bagohi Letter, c. 407 BCE (Center for Online Judaic Studies)",
+   "tier": 2,
+   "date": "c. 407 BC",
+   "states": "'Two drafts survive of a letter sent to Bagohi, the governor of Yehud'; earlier letters 'to Yehohanan the High Priest ... in Jerusalem had gone unanswered'.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=4859",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 11.297-312",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "After John's death 'his son Jaddua succeeded in the high priesthood' (11.302); Sanballat was 'sent by Darius, the last king [of Persia], into Samaria' (11.302); he gave his daughter Nicaso in marriage to Jaddua's brother Manasseh (11.303).",
+   "direct_or_inference": "Direct (to be verified)",
+   "link": "https://lexundria.com/j_aj/11.297-11.312/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Sanhedrin 93b",
+   "tier": 5,
+   "date": "amoraic, compiled c. AD 500",
+   "states": "Of Nehemiah son of Hachaliah, whose account the book narrates: 'why then was the book not called by his name?' R. Jeremiah b. Abba: because he claimed merit for himself ('Think upon me, my God, for good', Neh 5:19; 13:31), which David, the Gemara notes, did only as supplication; R. Joseph: because he spoke disparagingly of his predecessors (the former governors who were 'chargeable unto the people', Neh 5:15), and even of Daniel. The Soncino note infers: 'according to the Talmudic canon it was called Ezra.'",
+   "direct_or_inference": "Direct (that the Nehemiah material was not called by his name, and why); that it stood under Ezra's name is the editor's inference",
+   "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "'Esdras, First and Second in one, Ezra, that is, \"An assistant\"' (the NPNF footnote identifies these as Ezra and Nehemiah).",
+   "direct_or_inference": "Direct (one book in the Hebrew count)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Ezra-Nehemiah was compiled from the Nehemiah Memoir (largely 1:1-7:5; parts of 12-13), the Ezra material and lists, with the final edition c. 300 BC.",
+   "holders": "H. G. M. Williamson, Ezra, Nehemiah (WBC 16, 1985)",
+   "basis": "First-person vs third-person sections; lists extending to Jaddua and Darius the Persian (12:11, 22). Recorded from the analyst's knowledge of the commentary; listing only returned by search.",
+   "tier": 6,
+   "link": "https://www.everand.com/book/352412631/Ezra-Nehemiah-Volume-16",
+   "verified": "fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated"
+  },
+  {
+   "position": "Chronicles and Ezra-Nehemiah are separate works (Japhet, Williamson) vs. by a common 'Chronicler' (Zunz, Haran).",
+   "holders": "See the Ezra file; Williamson, Bible Review (1987)",
+   "basis": "As recorded in the Ezra file.",
+   "tier": 6,
+   "link": "https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/",
+   "verified": "fetched"
+  },
+  {
+   "position": "The Elephantine papyri fix Johanan's high priesthood c. 411-408 BC (the petition is dated 408 BC in the reference work opened; 407 is also commonly given) and show Sanballat as governor of Samaria with adult sons, supporting a mid-fifth-century date for Nehemiah under Artaxerxes I.",
+   "holders": "Jewish Virtual Library, 'Bagohi' (opened: the petition to 'Bagohi, governor of Judah' is dated 408 BCE; a parallel letter went to 'Delaiah and Shelemiah, sons of Sanballat, governor of Samaria'; an earlier appeal had gone to Johanan the high priest about three years before; the page does not itself argue for Nehemiah's date); standard handbooks",
+   "basis": "Elephantine petition (fetched above). The handbook page was not opened.",
+   "tier": 6,
+   "link": "https://www.jewishvirtuallibrary.org/bagohi",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Authorship: Neh 1:1 heads the book 'The words of Nehemiah' and much of it is first person; chs. 8-10 and parts of 12 are third person and 12:26, 47 speak of 'the days of Nehemiah' retrospectively. Baba Bathra 15a does not name Nehemiah as author of a book of Nehemiah (it treats Ezra as writing his book, and Nehemiah as finishing Chronicles). b. Sanhedrin 93b, however, speaks of the Nehemiah material as the account Nehemiah narrated and asks why the book was not called by his name, answering that he claimed merit for himself (Neh 5:19; 13:31) and disparaged his predecessors (Neh 5:15); the Soncino note infers that it was called Ezra. Origen counts 'Esdras, First and Second in one'.",
+  "Baba Bathra 15a says Nehemiah finished Chronicles; 2 Macc 2:13 says Nehemiah collected books about kings and prophets. These are two different claims about Nehemiah as a writer/collector, neither naming the book of Nehemiah.",
+  "2 Macc 1:18 says Nehemiah built the temple and the altar; the books of Ezra and Nehemiah attribute the temple to Zerubbabel and Jeshua's generation (Ezra 3-6) and Nehemiah's work to the walls.",
+  "'Darius the Persian' (12:22) and Jaddua: if Darius II, the lists end c. 404 BC; Josephus (Antiquities 11.302-303, fetched) has Jaddua high priest under Darius III and Alexander, which would bring the lists to c. 330 BC. Recorded without resolution.",
+  "Josephus (Ant. 11.159, fetched) places Nehemiah under Xerxes ('cup-bearer to king Xerxes'); the book says Artaxerxes (2:1; 5:14; 13:6)."
+ ],
+ "author": {
+  "summary": "Heading: 'The words of Nehemiah' (1:1); first-person memoir in 1:1-7:5 and parts of 12-13; third-person sections by an unnamed narrator. Tradition (BB 15a) folds it under Ezra.",
+  "detail": "Neh 1:1 attributes the following words to Nehemiah son of Hacaliah, and the account is in his first person through 7:5 and again in 12:31-43 and 13:4-31. Chapters 8-10 narrate Ezra's reading and the covenant in the third person, and 12:26, 47 refer to 'the days of Nehemiah' as past, which is inference for a later narrator or compiler. 2 Macc 2:13 attests 'memoirs of Nehemiah' (without identifying them with this book). Baba Bathra 15a names Ezra as writer of his book (the Soncino note says it includes Nehemiah) and Nehemiah as completer of Chronicles. Critical scholarship (Williamson) treats Nehemiah's memoir as authentic first-person source material incorporated by a later compiler. The author of the book in its present form is not named."
+ },
+ "composition_date": {
+  "summary": "Memoir: after Artaxerxes' 32nd year (433 BC) and Nehemiah's return; lists reach Jaddua and 'Darius the Persian' (404 or c. 330 BC); final edition c. 300 BC (Williamson).",
+  "detail": "Nehemiah's memoir is written retrospectively at least after the 32nd year of Artaxerxes (5:14; 13:6); if Artaxerxes I, after 433 BC. The Elephantine petition (407 BC) confirms Johanan as high priest and Sanballat as governor of Samaria with grown sons, consistent with Artaxerxes I. The lists of ch. 12 reach Jaddua and 'Darius the Persian' (12:11, 22), i.e. at least to Darius II (423-404 BC) and possibly Darius III (336-330 BC) if Josephus' placement of Jaddua is followed. Williamson places the final edition c. 300 BC. The envelope is 433-300 BC."
+ },
+ "original_audience": {
+  "summary": "Not named. The memoir's prayers address God ('Remember me, O my God'); the book's community is the people of Judah and Jerusalem (inference).",
+  "detail": "The first-person memoir repeatedly addresses God (5:19; 13:14, 22, 31), so the memoir presents itself in part as an account before God. No human addressee is named. That the book was for the community of Judah and Jerusalem, whose walls, covenant and lists it records, is inference.",
+  "basis": "direct for the prayers (Neh 5:19; 13:14, 22, 31); inference for the human audience"
+ },
+ "purpose_then": {
+  "summary": "By its own statements: an account of the rebuilding of the wall and the reforms, kept as a record before God ('Remember me ... for good'), and lists of the community.",
+  "detail": "The memoir's repeated petition 'Remember me, O my God, for good' (5:19; 13:31) and 'do not blot out my loyal deeds' (13:14) states a purpose: a record of Nehemiah's deeds before God. Chapters 8-10 record the community's commitment to the law (10:29 'to walk in God's law'). The lists (7; 11-12) record who belonged to the community and its officers. The book states no further purpose for itself as a written work."
+ },
+ "function_in_corpus": {
+  "summary": "Joined with Ezra (BB 15a note; BB 14b order 'Ezra and Chronicles'); Nehemiah is remembered as wall-builder (Sir 49:13) and as collector of books (2 Macc 2:13).",
+  "detail": "Canonical arrangement: Baba Bathra 14b names 'Ezra' (not Nehemiah) before Chronicles at the end of the Hagiographa, and the Soncino note says Ezra includes Nehemiah. Sirach 49:13 commemorates Nehemiah for the walls. 2 Maccabees 1-2 makes him the restorer of the altar fire and the founder of a library of books 'about the kings and prophets, and the writings of David', a role related to the formation of a collection but not claimed in the book itself. The New Testament does not cite the book by name."
+ },
+ "certainty": [
+  {
+   "claim": "Nehemiah is the first-person voice of the memoir sections.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Nehemiah compiled the whole book.",
+   "tiers": "scripture; early versions and Jewish tradition",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  },
+  {
+   "claim": "Johanan was high priest and Sanballat governor of Samaria c. 407 BC.",
+   "tiers": "material evidence",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Nehemiah served under Artaxerxes I (445-433 BC and after).",
+   "tiers": "scripture; material evidence; modern critical scholarship",
+   "direct_or_inference": "Inference from Elephantine correlation",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "The lists extend to Darius III.",
+   "tiers": "scripture; first-century writers",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Final edition c. 300 BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Josephus, Antiquities 11.159-160 and 11.297-312 opened on 2026-12-11 (Xerxes; Jaddua and Sanballat under 'Darius, the last king'); resolved as to the readings.",
+  "Identity of 'Darius the Persian' (12:22).",
+  "Whether the 'memoirs of Nehemiah' of 2 Macc 2:13 are the book of Nehemiah.",
+  "Wadi Daliyeh papyri and bullae (a later Sanballat) as further material evidence: not searched in this pass.",
+  "Boundaries of the Nehemiah Memoir and of other sources; open Williamson to confirm.",
+  "One-book count: Origen (EH 6.25) and b. Sanhedrin 93b opened on 2026-12-11 and recorded; the Masoretic notes remain to be checked."
+ ],
+ "timeline": {
+  "then": {
+   "from": -538,
+   "to": null,
+   "basis": "Nehemiah's narrative: 20th year of Artaxerxes (445 BC) to a second stay after the 32nd (433 BC) whose end is undated; lists in 7 and 12 reach back to the return under Zerubbabel and forward to Jaddua and 'Darius the Persian'. Open positions leave the lane open above.",
+   "positions": [
+    {
+     "label": "Nehemiah's governorship from Artaxerxes' 20th year (2:1; 5:14) and second stay after the 32nd year (13:6), Artaxerxes I; the second stay is undated ('after some time', 13:6); years: analyst's reckoning (conventional)",
+     "from": -445,
+     "to": null,
+     "tiers": "scripture; material evidence"
+    },
+    {
+     "label": "Lists from the return under Zerubbabel and Jeshua (7:6-7; 12:1); the lists name no closing date",
+     "from": -538,
+     "to": null,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Lists to Jaddua and Darius the Persian: Darius II; years: analyst's reckoning (conventional)",
+     "from": -423,
+     "to": -404,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Lists to Jaddua and Darius the Persian: Darius III (Josephus' Jaddua, Ant. 11.302, fetched); years: analyst's reckoning (conventional)",
+     "from": -336,
+     "to": -330,
+     "tiers": "scripture; first-century writers"
+    }
+   ]
+  },
+  "written": {
+   "from": -433,
+   "to": 94,
+   "basis": "Not established. Envelope of positions: Nehemiah's memoir after 433 BC (no stated end; upper bound closed by the earliest secured attestation, Josephus' retelling, c. AD 94), the lists completed after Darius II or III, and Williamson's final edition c. 300 BC. 2 Macc 2:13 ('memoirs of Nehemiah') is not dated here.",
+   "positions": [
+    {
+     "label": "Nehemiah's memoir, after the 32nd year of Artaxerxes I (5:14; 13:6); years: analyst's reckoning (conventional). Upper bound: earliest attestation, Josephus, Antiquities 11.159-183, c. AD 94",
+     "from": -433,
+     "to": 94,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Lists completed after Darius II or III (12:22); Darius III per Josephus' Jaddua (Ant. 11.302)",
+     "from": -404,
+     "to": -330,
+     "tiers": "scripture; first-century writers"
+    },
+    {
+     "label": "Final edition of Ezra-Nehemiah (Williamson) (from the analyst's knowledge of the commentary; not opened)",
+     "from": -300,
+     "to": -300,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -433,
+   "to": 94,
+   "basis": "Not established; inference: the community of Judah and Jerusalem. The read lane mirrors the written positions.",
+   "positions": [
+    {
+     "label": "Community of Judah and Jerusalem, readers of Nehemiah's memoir (inference); upper bound as for the written position",
+     "from": -433,
+     "to": 94,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "Community reading the completed lists, after Darius II or III (inference)",
+     "from": -404,
+     "to": -330,
+     "tiers": "scripture (inference); first-century writers"
+    },
+    {
+     "label": "Readers of the final edition of Ezra-Nehemiah (Williamson, c. 300 BC)",
+     "from": -300,
+     "to": -300,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 94,
+   "witness": "Josephus, Antiquities 11.159-183 (c. AD 93-94) retells Nehemiah's mission. Sir 49:13 and 2 Macc 1-2 attest the figure and 'memoirs of Nehemiah' (dates not established here)."
+  }
+ },
+ "books_json": {
+  "author": "'The words of Nehemiah' (1:1): his first-person memoir plus third-person sections; BB 15a folds it under Ezra",
+  "certainty": "Memoir after 433 BC (High-Moderate); final form not established, lists to 404 or c. 330 BC; c. 300 BC (Williamson)",
+  "basis": "Neh 1:1; 5:14; 13:6 (1st person, Artaxerxes' 20th-32nd years); 12:22-23 (Jaddua, Darius the Persian); Elephantine petition 407 BC; 2 Macc 2:13 (memoirs, library); Sir 49:13; BB 15a; Sanhedrin 93b (why not called by Nehemiah's name); Origen (Ezra-Nehemiah one book); Josephus AJ 11.159 (Xerxes), 11.302 (Jaddua).",
+  "audience": "Not named; memoir prayers address God ('Remember me', 5:19; 13:31); inference: the community of Judah and Jerusalem.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. \"Ezra wrote the book that bears his name and the genealogies of the Book of Chronicles up to his own time.\" Asked who finished Chronicles: \"Nehemiah the son of Hachaliah.\" (Soncino translation; a translator's footnote states that the Ezra book 'includes … Evidence: Direct (tradition).",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles. Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets … Evidence: Direct (for the principle); which books he counts among the thirteen is not stated and is inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.120-183 (c. AD 93-94). Source type: first-century writers. 'Upon the death of Darius, Xerxes his son took the kingdom' (11.120); Esdras 'was well acquainted with king Xerxes' (11.121); 'Now there was one of those Jews that had been carried captive who was cup-bearer to king Xerxes; his name was Nehemiah' (11.159). Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/11.159-11.160/wst",
+    "verified": "fetched (11.120-121 and 11.159-160 only)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Elephantine papyrus: petition of Jedaniah and the priests to Bagoas (Cowley 30 / TAD A4.7), as translated in ANET 491-492 (20 Marheshwan, year 17 of Darius [II] = 407 BC). Source type: material evidence. Addressed 'To our lord Bagoas, governor of Judah'; earlier letters went 'to the high priest Johanan and his colleagues the priests in Jerusalem'; a letter was also sent 'to Delaiah and Shelemiah, the sons of Sanballat the governor of Samaria'; dated 'On the … Evidence: Direct for the persons and date; identification with Neh's Sanballat (2:10) and Johanan (12:22-23) is inference.",
+    "link": "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/040.-ANET-491-492.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Bagohi Letter, c. 407 BCE (Center for Online Judaic Studies) (c. 407 BC). Source type: material evidence. 'Two drafts survive of a letter sent to Bagohi, the governor of Yehud'; earlier letters 'to Yehohanan the High Priest ... in Jerusalem had gone unanswered'. Evidence: Direct.",
+    "link": "https://cojs.org/?p=4859",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.297-312 (c. AD 93-94). Source type: first-century writers. After John's death 'his son Jaddua succeeded in the high priesthood' (11.302); Sanballat was 'sent by Darius, the last king [of Persia], into Samaria' (11.302); he gave his daughter Nicaso in marriage to Jaddua's brother Manasseh (11.303). Evidence: Direct (to be verified).",
+    "link": "https://lexundria.com/j_aj/11.297-11.312/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 93b (amoraic, compiled c. AD 500). Source type: early versions and Jewish tradition. Of Nehemiah son of Hachaliah, whose account the book narrates: 'why then was the book not called by his name?' R. Jeremiah b. Abba: because he claimed merit for himself ('Think upon me, my God, for good', Neh 5:19; 13:31), which David, the Gemara notes, did … Evidence: Direct (that the Nehemiah material was not called by his name, and why); that it stood under Ezra's name is the editor's inference.",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Esdras, First and Second in one, Ezra, that is, \"An assistant\"' (the NPNF footnote identifies these as Ezra and Nehemiah). Evidence: Direct (one book in the Hebrew count).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Ezra-Nehemiah was compiled from the Nehemiah Memoir (largely 1:1-7:5; parts of 12-13), the Ezra material and lists, with the final edition c. 300 BC. Held by: H. G. M. Williamson, Ezra, Nehemiah (WBC 16, 1985). Basis: First-person vs third-person sections; lists extending to Jaddua and Darius the Persian (12:11, 22). Recorded from the analyst's knowledge of the commentary; listing only returned by search.",
+    "link": "https://www.everand.com/book/352412631/Ezra-Nehemiah-Volume-16",
+    "verified": "fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Chronicles and Ezra-Nehemiah are separate works (Japhet, Williamson) vs. by a common 'Chronicler' (Zunz, Haran). Held by: See the Ezra file; Williamson, Bible Review (1987). Basis: As recorded in the Ezra file.",
+    "link": "https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: The Elephantine papyri fix Johanan's high priesthood c. 411-408 BC (the petition is dated 408 BC in the reference work opened; 407 is also commonly given) and show Sanballat as governor of Samaria … Held by: Jewish Virtual Library, 'Bagohi' (opened: the petition to 'Bagohi, governor of Judah' is dated 408 BCE; a parallel letter went to 'Delaiah and …. Basis: Elephantine petition (fetched above). The handbook page was not opened.",
+    "link": "https://www.jewishvirtuallibrary.org/bagohi",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Nehemiah is the first-person voice of the memoir sections.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Nehemiah compiled the whole book.: confidence Low; Inference; supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Johanan was high priest and Sanballat governor of Samaria c. 407 BC.: confidence High; Direct; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Nehemiah served under Artaxerxes I (445-433 BC and after).: confidence Moderate; Inference from Elephantine correlation; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The lists extend to Darius III.: confidence Contested; Inference; supported by scripture; first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Final edition c. 300 BC.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Nehemiah's narrative: 20th year of Artaxerxes (445 BC) to a second stay after the 32nd (433 BC) whose end is undated; lists in 7 and 12 reach back to the return under Zerubbabel and forward to Jaddua and 'Darius the Persian'. Open positions leave the lane open above. Positions: Nehemiah's governorship from Artaxerxes' 20th year (2:1; 5:14) and second stay after the 32nd year (13:6), Artaxerxes I; the second stay is undated ('after some time', 13:6); years: analyst's reckoning (conventional) (from 445 BC (later limit not established); scripture; material evidence); Lists from the return under Zerubbabel and Jeshua (7:6-7; 12:1); the lists name no closing date (from 538 BC (later limit not established); scripture); Lists to Jaddua and Darius the Persian: Darius II; years: analyst's reckoning (conventional) (423–404 BC; scripture; modern critical scholarship); Lists to Jaddua and Darius the Persian: Darius III (Josephus' Jaddua, Ant. 11.302, fetched); years: analyst's reckoning (conventional) (336–330 BC; scripture; first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions: Nehemiah's memoir after 433 BC (no stated end; upper bound closed by the earliest secured attestation, Josephus' retelling, c. AD 94), the lists completed after Darius II or III, and Williamson's final edition c. 300 BC. 2 Macc 2:13 ('memoirs of Nehemiah') is not dated here. Positions: Nehemiah's memoir, after the 32nd year of Artaxerxes I (5:14; 13:6); years: analyst's reckoning (conventional). Upper bound: earliest attestation, Josephus, Antiquities 11.159-183, c. AD 94 (433 BC – AD 94; scripture); Lists completed after Darius II or III (12:22); Darius III per Josephus' Jaddua (Ant. 11.302) (404–330 BC; scripture; first-century writers); Final edition of Ezra-Nehemiah (Williamson) (from the analyst's knowledge of the commentary; not opened) (c. 300 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; inference: the community of Judah and Jerusalem. The read lane mirrors the written positions. Positions: Community of Judah and Jerusalem, readers of Nehemiah's memoir (inference); upper bound as for the written position (433 BC – AD 94; scripture (inference)); Community reading the completed lists, after Darius II or III (inference) (404–330 BC; scripture (inference); first-century writers); Readers of the final edition of Ezra-Nehemiah (Williamson, c. 300 BC) (c. 300 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for the prayers (Neh 5:19; 13:14, 22, 31); inference for the human audience",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: from 538 BC (later limit not established). Written: 433 BC – AD 94. First received: 433 BC – AD 94."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "ANET 491-492, Elephantine petition (Univ. of Michigan course PDF)",
+   "link": "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/040.-ANET-491-492.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Bagohi Letter, c. 407 BCE (COJS)",
+   "link": "https://cojs.org/?p=4859",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 11.297-312 (lexundria)",
+   "link": "https://lexundria.com/j_aj/11.297-11.312/wst",
+   "verified": "search"
+  },
+  {
+   "title": "Jewish Virtual Library, Bagohi",
+   "link": "https://www.jewishvirtuallibrary.org/bagohi",
+   "verified": "fetched"
+  },
+  {
+   "title": "H. G. M. Williamson, Ezra-Nehemiah, WBC 16 (listing)",
+   "link": "https://www.everand.com/book/352412631/Ezra-Nehemiah-Volume-16",
+   "verified": "fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated"
+  },
+  {
+   "title": "H. G. M. Williamson, Did the Author of Chronicles Also Write the Books of Ezra and Nehemiah? (BAS Library)",
+   "link": "https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Sanhedrin 93 (Soncino, halakhah.com)",
+   "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, EH 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 11.159-160, lexundria",
+   "link": "https://lexundria.com/j_aj/11.159-11.160/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 11.297-312, lexundria",
+   "link": "https://lexundria.com/j_aj/11.297-11.312/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; conflicts[0]; unresolved[5]",
+   "change": "Added b. Sanhedrin 93b (tier 5) and Origen's list (tier 4), both fetched and quoted; conflicts[0] extended. The auditor's proposed wording ('carried under Ezra's name') is recorded as the Soncino editor's inference, since the Gemara itself does not name Ezra.",
+   "reason": "A direct tier-5 statement on the book's title and authorship was missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.then.positions[0]",
+   "change": "-445..-430 -> -445..null with the note 'second stay undated (13:6)'.",
+   "reason": "Neh 13:6 says only that he returned 'after some time'; the end year -430 was not backed by the text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[3], [6]; conflicts[3], [4]; unresolved[0]",
+   "change": "Josephus, Ant. 11.159-160 and 11.297-312 fetched and quoted with links.",
+   "reason": "The witnesses were unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3c, 3e",
+   "field": "timeline (then, written, read)",
+   "change": "Open upper bound of the memoir position closed by earliest secured attestation (Josephus, c. AD 94), labelled; read mirrors written; attestation under timeline.attested; conventional years marked as the analyst's reckoning.",
+   "reason": "Open positions may be closed only by attestation, with the basis stated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "unresolved[3]; tiers fields",
+   "change": "Bare tier numbers replaced by tier names (one prose phrase and 16 tiers fields).",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.then.from/to",
+   "change": "-538..-330 -> -538..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.written.from/to",
+   "change": "-433..-300 -> -433..94",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.read.from/to",
+   "change": "-433..-300 -> -433..94",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "'search' -> 'fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated'",
+   "reason": "Opened (Everand listing: H. G. M. Williamson, Ezra-Nehemiah, WBC 16, Zondervan, ebook released 2018). The description says only that the Introduction covers context, date, authorship and composition; it does not state the memoir-compilation theory or a final edition c. 300 BC. The positions remain the analyst's knowledge of the commentary, as the records already say."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7].verified",
+   "change": "'search' -> 'fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated'",
+   "reason": "Opened (Everand listing: H. G. M. Williamson, Ezra-Nehemiah, WBC 16, Zondervan, ebook released 2018). The description says only that the Introduction covers context, date, authorship and composition; it does not state the memoir-compilation theory or a final edition c. 300 BC. The positions remain the analyst's knowledge of the commentary, as the records already say."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[2]",
+   "change": "verified 'search' -> 'fetched'; holders, position corrected from the opened page",
+   "reason": "Opened (Jewish Virtual Library / Encyclopaedia Judaica, 'Bagohi'). The Elephantine letter to 'Bagohi, governor of Judah' is dated 408 BCE (not 407); a similar letter went to 'Delaiah and Shelemiah, sons of Sanballat, governor of Samaria'; an earlier appeal, about three years before, had gone to Johanan the high priest. The page does not itself draw the conclusion about Nehemiah's date; holders note corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Jewish Virtual Library / Encyclopaedia Judaica, 'Bagohi'). The Elephantine letter to 'Bagohi, governor of Judah' is dated 408 BCE (not 407); a similar letter went to 'Delaiah and Shelemiah, sons of Sanballat, governor of Samaria'; an earlier appeal, about three years before, had gone to Johanan the high priest. The page does not itself draw the conclusion about Nehemiah's date; holders note corrected."
+  }
+ ],
+ "display": {
+  "author": "Heading: 'The words of Nehemiah' (1:1); first-person memoir in 1:1-7:5 and parts of 12-13; third-person sections by an unnamed narrator. Tradition (BB 15a) folds it under Ezra.",
+  "audience": "Not named. The memoir's prayers address God ('Remember me, O my God'); the book's community is the people of Judah and Jerusalem (inference).",
+  "purpose": "By its own statements: an account of the rebuilding of the wall and the reforms, kept as a record before God ('Remember me ... for good'), and lists of the community.",
+  "function": "Joined with Ezra (BB 15a note; BB 14b order 'Ezra and Chronicles'); Nehemiah is remembered as wall-builder (Sir 49:13) and as collector of books (2 Macc 2:13).",
+  "dates": "Events: from 538 BC (later limit not established). Written: 433 BC – AD 94. First received: 433 BC – AD 94.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. \"Ezra wrote the book that bears his name and the genealogies of the Book of Chronicles up to his own time.\" Asked who finished Chronicles: \"Nehemiah the son of Hachaliah.\" (Soncino translation; a translator's footnote states that the Ezra book 'includes … Evidence: Direct (tradition).",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles. Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets … Evidence: Direct (for the principle); which books he counts among the thirteen is not stated and is inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.120-183 (c. AD 93-94). Source type: first-century writers. 'Upon the death of Darius, Xerxes his son took the kingdom' (11.120); Esdras 'was well acquainted with king Xerxes' (11.121); 'Now there was one of those Jews that had been carried captive who was cup-bearer to king Xerxes; his name was Nehemiah' (11.159). Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/11.159-11.160/wst",
+    "verified": "fetched (11.120-121 and 11.159-160 only)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Elephantine papyrus: petition of Jedaniah and the priests to Bagoas (Cowley 30 / TAD A4.7), as translated in ANET 491-492 (20 Marheshwan, year 17 of Darius [II] = 407 BC). Source type: material evidence. Addressed 'To our lord Bagoas, governor of Judah'; earlier letters went 'to the high priest Johanan and his colleagues the priests in Jerusalem'; a letter was also sent 'to Delaiah and Shelemiah, the sons of Sanballat the governor of Samaria'; dated 'On the … Evidence: Direct for the persons and date; identification with Neh's Sanballat (2:10) and Johanan (12:22-23) is inference.",
+    "link": "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/040.-ANET-491-492.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Bagohi Letter, c. 407 BCE (Center for Online Judaic Studies) (c. 407 BC). Source type: material evidence. 'Two drafts survive of a letter sent to Bagohi, the governor of Yehud'; earlier letters 'to Yehohanan the High Priest ... in Jerusalem had gone unanswered'. Evidence: Direct.",
+    "link": "https://cojs.org/?p=4859",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.297-312 (c. AD 93-94). Source type: first-century writers. After John's death 'his son Jaddua succeeded in the high priesthood' (11.302); Sanballat was 'sent by Darius, the last king [of Persia], into Samaria' (11.302); he gave his daughter Nicaso in marriage to Jaddua's brother Manasseh (11.303). Evidence: Direct (to be verified).",
+    "link": "https://lexundria.com/j_aj/11.297-11.312/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 93b (amoraic, compiled c. AD 500). Source type: early versions and Jewish tradition. Of Nehemiah son of Hachaliah, whose account the book narrates: 'why then was the book not called by his name?' R. Jeremiah b. Abba: because he claimed merit for himself ('Think upon me, my God, for good', Neh 5:19; 13:31), which David, the Gemara notes, did … Evidence: Direct (that the Nehemiah material was not called by his name, and why); that it stood under Ezra's name is the editor's inference.",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Esdras, First and Second in one, Ezra, that is, \"An assistant\"' (the NPNF footnote identifies these as Ezra and Nehemiah). Evidence: Direct (one book in the Hebrew count).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Ezra-Nehemiah was compiled from the Nehemiah Memoir (largely 1:1-7:5; parts of 12-13), the Ezra material and lists, with the final edition c. 300 BC. Held by: H. G. M. Williamson, Ezra, Nehemiah (WBC 16, 1985). Basis: First-person vs third-person sections; lists extending to Jaddua and Darius the Persian (12:11, 22). Recorded from the analyst's knowledge of the commentary; listing only returned by search.",
+    "link": "https://www.everand.com/book/352412631/Ezra-Nehemiah-Volume-16",
+    "verified": "fetched; retailer listing only (H. G. M. Williamson, Ezra-Nehemiah, Word Biblical Commentary 16, Zondervan ebook 2018): confirms the work; no compilation theory or date is stated"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Chronicles and Ezra-Nehemiah are separate works (Japhet, Williamson) vs. by a common 'Chronicler' (Zunz, Haran). Held by: See the Ezra file; Williamson, Bible Review (1987). Basis: As recorded in the Ezra file.",
+    "link": "https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: The Elephantine papyri fix Johanan's high priesthood c. 411-408 BC (the petition is dated 408 BC in the reference work opened; 407 is also commonly given) and show Sanballat as governor of Samaria … Held by: Jewish Virtual Library, 'Bagohi' (opened: the petition to 'Bagohi, governor of Judah' is dated 408 BCE; a parallel letter went to 'Delaiah and …. Basis: Elephantine petition (fetched above). The handbook page was not opened.",
+    "link": "https://www.jewishvirtuallibrary.org/bagohi",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Nehemiah is the first-person voice of the memoir sections.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Nehemiah compiled the whole book.: confidence Low; Inference; supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Johanan was high priest and Sanballat governor of Samaria c. 407 BC.: confidence High; Direct; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Nehemiah served under Artaxerxes I (445-433 BC and after).: confidence Moderate; Inference from Elephantine correlation; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The lists extend to Darius III.: confidence Contested; Inference; supported by scripture; first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Final edition c. 300 BC.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Nehemiah's narrative: 20th year of Artaxerxes (445 BC) to a second stay after the 32nd (433 BC) whose end is undated; lists in 7 and 12 reach back to the return under Zerubbabel and forward to Jaddua and 'Darius the Persian'. Open positions leave the lane open above. Positions: Nehemiah's governorship from Artaxerxes' 20th year (2:1; 5:14) and second stay after the 32nd year (13:6), Artaxerxes I; the second stay is undated ('after some time', 13:6); years: analyst's reckoning (conventional) (from 445 BC (later limit not established); scripture; material evidence); Lists from the return under Zerubbabel and Jeshua (7:6-7; 12:1); the lists name no closing date (from 538 BC (later limit not established); scripture); Lists to Jaddua and Darius the Persian: Darius II; years: analyst's reckoning (conventional) (423–404 BC; scripture; modern critical scholarship); Lists to Jaddua and Darius the Persian: Darius III (Josephus' Jaddua, Ant. 11.302, fetched); years: analyst's reckoning (conventional) (336–330 BC; scripture; first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions: Nehemiah's memoir after 433 BC (no stated end; upper bound closed by the earliest secured attestation, Josephus' retelling, c. AD 94), the lists completed after Darius II or III, and Williamson's final edition c. 300 BC. 2 Macc 2:13 ('memoirs of Nehemiah') is not dated here. Positions: Nehemiah's memoir, after the 32nd year of Artaxerxes I (5:14; 13:6); years: analyst's reckoning (conventional). Upper bound: earliest attestation, Josephus, Antiquities 11.159-183, c. AD 94 (433 BC – AD 94; scripture); Lists completed after Darius II or III (12:22); Darius III per Josephus' Jaddua (Ant. 11.302) (404–330 BC; scripture; first-century writers); Final edition of Ezra-Nehemiah (Williamson) (from the analyst's knowledge of the commentary; not opened) (c. 300 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; inference: the community of Judah and Jerusalem. The read lane mirrors the written positions. Positions: Community of Judah and Jerusalem, readers of Nehemiah's memoir (inference); upper bound as for the written position (433 BC – AD 94; scripture (inference)); Community reading the completed lists, after Darius II or III (inference) (404–330 BC; scripture (inference); first-century writers); Readers of the final edition of Ezra-Nehemiah (Williamson, c. 300 BC) (c. 300 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for the prayers (Neh 5:19; 13:14, 22, 31); inference for the human audience",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

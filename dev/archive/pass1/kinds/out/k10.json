@@ -1,0 +1,5653 @@
+{
+"batch": "k10",
+"complete": true,
+"new_kinds": [
+{
+"kind": "greeting",
+"definition": "Epistolary or formal salutation: the text performs or conveys a greeting (opening salutation or closing greetings sent from or to named persons). It is neither a truth claim, nor a command in substance, nor a blessing invoking divine favour.",
+"markers": "ἀσπάζομαι / ἀσπάζεται ὑμᾶς; ἀσπάσασθε (greeting conveyed through the addressees); infinitive χαίρειν in a letter prescript"
+}
+],
+"claims": {
+"John.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν ... ἦν ... ἦν (indicative imperfect, nominal clauses)",
+"basis": "narrator states the Word's pre-existence and deity"
+},
+"John.1.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο, ἦν (indicative)",
+"basis": "narrator states creation through the Word"
+},
+"John.1.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγένετο ἄνθρωπος (indicative)",
+"basis": "narrator states John's sending"
+},
+"John.1.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν τὸ φῶς; οὐκ ἔγνω (indicative)",
+"basis": "narrator states the light's coming and rejection"
+},
+"John.1.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν ἐξουσίαν (indicative aorist)",
+"basis": "narrator states the gift of becoming God's children"
+},
+"John.1.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "σὰρξ ἐγένετο; ἐθεασάμεθα (indicative)",
+"basis": "narrator states incarnation and beheld glory"
+},
+"John.1.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "μαρτυρεῖ ... λέγων· Οὗτος ἦν (indicative testimony)",
+"basis": "John's testimony as a statement of precedence"
+},
+"John.1.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλάβομεν; ἐδόθη; ἐγένετο (indicative)",
+"basis": "narrator states grace received through Christ"
+},
+"John.1.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδεὶς ἑώρακεν; ἐξηγήσατο (indicative)",
+"basis": "narrator states the Son made God known"
+},
+"John.1.19a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ὡμολόγησεν ... Ἐγὼ οὐκ εἰμὶ ὁ χριστός",
+"basis": "John's denial of identity; envoys' questions quoted"
+},
+"John.1.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ φωνὴ βοῶντος (nominal self-declaration)",
+"basis": "John declares his identity with Isaiah's words"
+},
+"John.1.24a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγὼ βαπτίζω ἐν ὕδατι; μέσος ὑμῶν ἕστηκεν",
+"basis": "John's answer states his role and the coming one"
+},
+"John.1.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ; οὗτός ἐστιν",
+"basis": "John declares Jesus the lamb of God"
+},
+"John.1.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "Τεθέαμαι ... μεμαρτύρηκα ὅτι οὗτός ἐστιν",
+"basis": "John's testimony of what he saw"
+},
+"John.1.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "narrative aorists (ἠκολούθησαν, ἔμειναν)",
+"basis": "narrated calling of two disciples"
+},
+"John.1.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "narrative aorists; Εὑρήκαμεν τὸν Μεσσίαν",
+"basis": "narrated finding of Simon"
+},
+"John.1.43a": {
+"kind": "assertion",
+"also": [],
+"marker": "narrative aorists; Ἀκολούθει μοι quoted",
+"basis": "narrated call of Philip and Nathanael"
+},
+"John.1.47a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἴδε ἀληθῶς Ἰσραηλίτης; σὺ εἶ ὁ υἱὸς τοῦ θεοῦ",
+"basis": "Jesus' estimation of Nathanael; Nathanael's confession"
+},
+"John.1.50a": {
+"kind": "prediction",
+"also": [],
+"marker": "ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα (future)",
+"basis": "Jesus foretells what they will see"
+},
+"John.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "γάμος ἐγένετο (narrative)",
+"basis": "narrated wedding and mother's request"
+},
+"John.2.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὸ ὕδωρ οἶνον γεγενημένον (narrative)",
+"basis": "narrated water become wine"
+},
+"John.2.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐποίησεν ἀρχὴν τῶν σημείων",
+"basis": "narrator states the first sign"
+},
+"John.2.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέβη (narrative aorist)",
+"basis": "itinerary notice"
+},
+"John.2.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "εὗρεν; ἐξέβαλεν; Ἄρατε ... μὴ ποιεῖτε quoted",
+"basis": "narrated temple cleansing; quoted command and prohibition"
+},
+"John.2.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμνήσθησαν ὅτι γεγραμμένον ἐστίν",
+"basis": "narrator states disciples' recollection of scripture"
+},
+"John.2.18a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Λύσατε ... ἐγερῶ αὐτόν",
+"basis": "dialogue; Jesus' saying about raising the temple"
+},
+"John.2.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔλεγεν περὶ τοῦ ναοῦ τοῦ σώματος",
+"basis": "narrator explains the saying"
+},
+"John.2.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπίστευσαν; οὐκ ἐπίστευεν (indicative)",
+"basis": "narrator states Jesus' knowledge of people"
+},
+"John.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "οἴδαμεν ὅτι ἀπὸ θεοῦ ἐλήλυθας",
+"basis": "Nicodemus' statement about Jesus"
+},
+"John.3.3a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐὰν μή ... οὐ δύναται",
+"basis": "Jesus states the condition for seeing the kingdom"
+},
+"John.3.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐὰν μή ... οὐ δύναται; δεῖ ὑμᾶς γεννηθῆναι",
+"basis": "Jesus states the necessity of new birth"
+},
+"John.3.9a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "καὶ ταῦτα οὐ γινώσκεις; πῶς ... πιστεύσετε;",
+"basis": "Jesus' rhetorical questions frame the reproach"
+},
+"John.3.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδεὶς ἀναβέβηκεν; ὑψωθῆναι δεῖ",
+"basis": "Jesus states the son of man's descent and necessary lifting"
+},
+"John.3.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὕτως γὰρ ἠγάπησεν ... ἔδωκεν (indicative)",
+"basis": "statement of God's love and purpose in sending the Son"
+},
+"John.3.18a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐ κρίνεται; ἤδη κέκριται",
+"basis": "pronounces the state of judgment of believer and unbeliever"
+},
+"John.3.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "αὕτη δέ ἐστιν ἡ κρίσις; πονηρὰ τὰ ἔργα",
+"basis": "defines the judgment and evaluates works as evil"
+},
+"John.3.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "narrative imperfects (ἐβάπτιζεν)",
+"basis": "narrated baptizing ministry"
+},
+"John.3.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγένετο ζήτησις; ἴδε οὗτος βαπτίζει",
+"basis": "narrated report to John"
+},
+"John.3.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐκ εἰμὶ ἐγὼ ὁ χριστός; ἐκεῖνον δεῖ αὐξάνειν",
+"basis": "John's declarations about his role"
+},
+"John.3.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπάνω πάντων ἐστίν (nominal)",
+"basis": "statement of the heavenly one's supremacy"
+},
+"John.3.34a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ἀγαπᾷ; δέδωκεν; ἡ ὀργὴ τοῦ θεοῦ μένει",
+"basis": "statement of the Son's authority; wrath on the disobedient"
+},
+"John.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤκουσαν; ἀφῆκεν (narrative)",
+"basis": "narrated departure for Galilee"
+},
+"John.4.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔρχεται; ἦν δὲ ἐκεῖ πηγή",
+"basis": "narrative setting"
+},
+"John.4.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Δός μοι πεῖν; Πῶς σὺ ... αἰτεῖς;",
+"basis": "narrated encounter; quoted request and question"
+},
+"John.4.10a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Εἰ ᾔδεις ... ἔδωκεν ἄν σοι (contrary-to-fact)",
+"basis": "Jesus states what she would have received; her question"
+},
+"John.4.13a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "τὸ ὕδωρ ὃ δώσω αὐτῷ; οὐ μὴ διψήσει",
+"basis": "Jesus commits to give water that ends thirst"
+},
+"John.4.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "Καλῶς εἶπας ... πέντε γὰρ ἄνδρας ἔσχες",
+"basis": "Jesus states the woman's history; her recognition"
+},
+"John.4.20a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἔρχεται ὥρα ὅτε ... προσκυνήσετε",
+"basis": "Jesus foretells a coming change of worship"
+},
+"John.4.23a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔρχεται ὥρα καὶ νῦν ἐστιν; πνεῦμα ὁ θεός; δεῖ προσκυνεῖν",
+"basis": "statement on true worship and God as spirit"
+},
+"John.4.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι, ὁ λαλῶν σοι",
+"basis": "Jesus' self-identification as Messiah"
+},
+"John.4.27a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐθαύμαζον; μήτι οὗτός ἐστιν ὁ χριστός;",
+"basis": "narrated return and the woman's report"
+},
+"John.4.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐμὸν βρῶμά ἐστιν (nominal)",
+"basis": "Jesus states what his food is"
+},
+"John.4.35a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐπάρατε ... θεάσασθε (imperatives)",
+"basis": "Jesus bids them see the ripe harvest"
+},
+"John.4.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπίστευσαν; οἴδαμεν ὅτι οὗτός ἐστιν ὁ σωτήρ",
+"basis": "narrated belief and Samaritan confession"
+},
+"John.4.43a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμαρτύρησεν ὅτι προφήτης ... τιμὴν οὐκ ἔχει",
+"basis": "narrator cites saying and states welcome"
+},
+"John.4.46a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἠρώτα; Πορεύου· ὁ υἱός σου ζῇ; ἐπίστευσεν",
+"basis": "narrated healing at a distance"
+},
+"John.4.51a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ παῖς αὐτοῦ ζῇ; δεύτερον σημεῖον ἐποίησεν",
+"basis": "narrated confirmation of the healing"
+},
+"John.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν ἑορτή; ἔστιν κολυμβήθρα",
+"basis": "narrative setting"
+},
+"John.5.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἔγειρε ἆρον ... περιπάτει quoted; ἐγένετο ὑγιής",
+"basis": "narrated healing at Bethesda"
+},
+"John.5.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔξεστίν σοι; ἐκεῖνός μοι εἶπεν",
+"basis": "narrated objection and the man's reply"
+},
+"John.5.14a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "μηκέτι ἁμάρτανε, ἵνα μὴ χεῖρόν σοί τι γένηται",
+"basis": "Jesus' warning lest worse befall"
+},
+"John.5.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ πατήρ μου ἕως ἄρτι ἐργάζεται κἀγὼ ἐργάζομαι",
+"basis": "Jesus' declaration and narrator's explanation"
+},
+"John.5.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ δύναται ὁ υἱός; φιλεῖ; δείξει",
+"basis": "Jesus declares the Son's dependence on the Father"
+},
+"John.5.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ζῳοποιεῖ; δέδωκεν τῷ υἱῷ",
+"basis": "Jesus declares the Son's life-giving and judging authority"
+},
+"John.5.24a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἔχει ζωὴν αἰώνιον ... μεταβέβηκεν",
+"basis": "Jesus declares the believer's present possession of life"
+},
+"John.5.25a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε ... ἀκούσουσιν",
+"basis": "Jesus foretells the dead hearing his voice"
+},
+"John.5.28a": {
+"kind": "prediction",
+"also": [],
+"marker": "ἔρχεται ὥρα ἐν ᾗ ... ἀκούσουσιν (future)",
+"basis": "foretells general resurrection"
+},
+"John.5.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐ δύναμαι; ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν",
+"basis": "Jesus states his dependence and just judgment"
+},
+"John.5.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "μεμαρτύρηκε τῇ ἀληθείᾳ; ἐκεῖνος ἦν ὁ λύχνος",
+"basis": "Jesus states the witnesses to him"
+},
+"John.5.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "μαρτυρεῖ περὶ ἐμοῦ ὅτι ὁ πατήρ με ἀπέσταλκεν",
+"basis": "Jesus states the Father's testimony"
+},
+"John.5.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐραυνᾶτε (indicative); ἐκεῖναί εἰσιν αἱ μαρτυροῦσαι",
+"basis": "Jesus states scripture testifies to him"
+},
+"John.5.41a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἔγνωκα ὑμᾶς ὅτι ... οὐκ ἔχετε; πῶς δύνασθε;",
+"basis": "Jesus' charge against hearers with rhetorical question"
+},
+"John.5.45a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "ἔστιν ὁ κατηγορῶν ὑμῶν Μωϋσῆς; πῶς ... πιστεύσετε;",
+"basis": "Moses as accuser; rhetorical question"
+},
+"John.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπῆλθεν; ἦν ἐγγὺς τὸ πάσχα",
+"basis": "narrative setting"
+},
+"John.6.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Πόθεν ἀγοράσωμεν; τοῦτο δὲ ἔλεγεν πειράζων",
+"basis": "narrated test of Philip"
+},
+"John.6.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "narrative aorists; ἐγέμισαν δώδεκα κοφίνους",
+"basis": "narrated feeding of five thousand"
+},
+"John.6.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὗτός ἐστιν ἀληθῶς ὁ προφήτης; ἀνεχώρησεν",
+"basis": "people's confession and Jesus' withdrawal"
+},
+"John.6.16a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Ἐγώ εἰμι, μὴ φοβεῖσθε quoted",
+"basis": "narrated walking on the sea"
+},
+"John.6.22a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "narrative; πότε ὧδε γέγονας;",
+"basis": "narrated crowd's search"
+},
+"John.6.26a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐργάζεσθε μή ... ἀλλά (imperative)",
+"basis": "Jesus commands work for enduring food"
+},
+"John.6.28a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Τοῦτό ἐστιν τὸ ἔργον τοῦ θεοῦ (nominal definition)",
+"basis": "Jesus defines God's work as believing"
+},
+"John.6.30a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Τί οὖν ποιεῖς σὺ σημεῖον;",
+"basis": "crowd demands a sign by question, citing manna"
+},
+"John.6.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ Μωϋσῆς δέδωκεν ... ἀλλ’ ὁ πατήρ μου δίδωσιν",
+"basis": "Jesus declares the Father gives the true bread"
+},
+"John.6.35a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς; οὐ μὴ πεινάσῃ",
+"basis": "self-declaration with assurance against hunger"
+},
+"John.6.37a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "οὐ μὴ ἐκβάλω ἔξω (emphatic first-person future negation)",
+"basis": "Jesus commits not to cast out any who come"
+},
+"John.6.39a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "τοῦτο δέ ἐστιν τὸ θέλημα; ἀναστήσω αὐτὸν ... τῇ ἐσχάτῃ ἡμέρᾳ",
+"basis": "states the Father's will, with commitment to raise"
+},
+"John.6.41a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγόγγυζον (narrative imperfect); Οὐχ οὗτός ἐστιν;",
+"basis": "narrated grumbling and objection"
+},
+"John.6.43a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "οὐδεὶς δύναται ἐλθεῖν ... ἐὰν μή; μὴ γογγύζετε",
+"basis": "Jesus states the Father's drawing; forbids grumbling"
+},
+"John.6.47a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ πιστεύων ἔχει ζωὴν αἰώνιον; ἐγώ εἰμι ὁ ἄρτος",
+"basis": "declaration of the believer's life and his identity"
+},
+"John.6.51a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐγώ εἰμι ὁ ἄρτος ὁ ζῶν; ὃν ἐγὼ δώσω",
+"basis": "self-declaration; commitment to give his flesh"
+},
+"John.6.52a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐὰν μὴ φάγητε ... οὐκ ἔχετε ζωήν; κἀγὼ ἀναστήσω",
+"basis": "condition of life stated; promise to raise"
+},
+"John.6.55a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἀληθής ἐστι βρῶσις; ζήσει εἰς τὸν αἰῶνα",
+"basis": "declaration about his flesh and blood"
+},
+"John.6.59a": {
+"kind": "assertion",
+"also": [],
+"marker": "ταῦτα εἶπεν ἐν συναγωγῇ",
+"basis": "narrator's closing notice"
+},
+"John.6.60a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Τοῦτο ὑμᾶς σκανδαλίζει; ἐὰν οὖν θεωρῆτε ...;",
+"basis": "Jesus answers the complaint with questions"
+},
+"John.6.63a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν; ᾔδει γάρ",
+"basis": "Jesus' statement and narrator's comment"
+},
+"John.6.66a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἀπῆλθον; σὺ εἶ ὁ ἅγιος τοῦ θεοῦ",
+"basis": "narrated defection and Peter's confession"
+},
+"John.6.70a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐξ ὑμῶν εἷς διάβολός ἐστιν; ἔλεγεν δὲ τὸν Ἰούδαν",
+"basis": "Jesus' statement about Judas, explained"
+},
+"John.7.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "οὐ γὰρ ἤθελεν; φανέρωσον σεαυτόν quoted",
+"basis": "narrated situation and brothers' urging"
+},
+"John.7.6a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ὁ καιρὸς ὁ ἐμὸς οὔπω πάρεστιν; ἀνάβητε",
+"basis": "Jesus states his time is not yet; bids them go up"
+},
+"John.7.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέβη ... ὡς ἐν κρυπτῷ",
+"basis": "narrated secret journey and murmuring"
+},
+"John.7.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἡ ἐμὴ διδαχὴ οὐκ ἔστιν ἐμή",
+"basis": "Jesus states the source of his teaching"
+},
+"John.7.19a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "οὐδεὶς ἐξ ὑμῶν ποιεῖ τὸν νόμον; τί με ζητεῖτε ἀποκτεῖναι;",
+"basis": "Jesus' charge that none keeps the law"
+},
+"John.7.21a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐμοὶ χολᾶτε ...;; μὴ κρίνετε κατ’ ὄψιν ... κρίνετε",
+"basis": "legal argument closing in a command to judge justly"
+},
+"John.7.25a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Οὐχ οὗτός ἐστιν ...; μήποτε ἀληθῶς ἔγνωσαν;",
+"basis": "Jerusalemites' questioning"
+},
+"John.7.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔστιν ἀληθινὸς ὁ πέμψας με; ἐγὼ οἶδα αὐτόν",
+"basis": "Jesus proclaims his sender"
+},
+"John.7.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδεὶς ἐπέβαλεν ... ὅτι οὔπω ἐληλύθει ἡ ὥρα",
+"basis": "narrated failed arrest"
+},
+"John.7.33a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ζητήσετέ με καὶ οὐχ εὑρήσετε (future)",
+"basis": "Jesus foretells his departure"
+},
+"John.7.37a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἐρχέσθω πρός με καὶ πινέτω (third-person imperatives)",
+"basis": "invitation to come and drink, with promised rivers"
+},
+"John.7.40a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "σχίσμα ἐγένετο; Μὴ ... ὁ χριστὸς ἔρχεται;",
+"basis": "narrated division in the crowd"
+},
+"John.7.45a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "Διὰ τί οὐκ ἠγάγετε; ἐπάρατοί εἰσιν",
+"basis": "Pharisees' questions and condemnation of the crowd"
+},
+"John.7.50a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "Μὴ ὁ νόμος ἡμῶν κρίνει ...;; ἐραύνησον καὶ ἴδε",
+"basis": "Nicodemus' question; their retort"
+},
+"John.8.12a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου; οὐ μὴ περιπατήσῃ",
+"basis": "self-declaration with assurance"
+},
+"John.8.13a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἡ μαρτυρία σου οὐκ ἔστιν ἀληθής",
+"basis": "Pharisees' judgement on his testimony"
+},
+"John.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀληθής ἐστιν ἡ μαρτυρία μου",
+"basis": "Jesus affirms his testimony"
+},
+"John.8.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "γέγραπται; ἐγώ εἰμι ὁ μαρτυρῶν",
+"basis": "Jesus states his two witnesses"
+},
+"John.8.19a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Οὔτε ἐμὲ οἴδατε οὔτε τὸν πατέρα μου",
+"basis": "Jesus' reply to the question"
+},
+"John.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλάλησεν; οὐδεὶς ἐπίασεν",
+"basis": "narrator's comment"
+},
+"John.8.21a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "ἐν τῇ ἁμαρτίᾳ ὑμῶν ἀποθανεῖσθε (future)",
+"basis": "Jesus warns they will die in their sin"
+},
+"John.8.23a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ἐγὼ ἐκ τῶν ἄνω εἰμί; ἐὰν μὴ πιστεύσητε ... ἀποθανεῖσθε",
+"basis": "declaration of origin with conditional threat"
+},
+"John.8.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ πέμψας με ἀληθής ἐστιν",
+"basis": "Jesus states his sender is true"
+},
+"John.8.28a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "Ὅταν ὑψώσητε ... τότε γνώσεσθε",
+"basis": "Jesus foretells recognition at his lifting up"
+},
+"John.8.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "πολλοὶ ἐπίστευσαν",
+"basis": "narrated belief"
+},
+"John.8.31a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "Ἐὰν μείνητε ... ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς",
+"basis": "conditional assurance of freedom"
+},
+"John.8.33a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Σπέρμα Ἀβραάμ ἐσμεν; πῶς σὺ λέγεις;",
+"basis": "objection by statement and question"
+},
+"John.8.34a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "δοῦλός ἐστιν τῆς ἁμαρτίας; ὄντως ἐλεύθεροι ἔσεσθε",
+"basis": "declaration on slavery to sin"
+},
+"John.8.37a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οἶδα ὅτι σπέρμα Ἀβραάμ ἐστε· ἀλλὰ ζητεῖτέ με ἀποκτεῖναι",
+"basis": "Jesus states their intent to kill him"
+},
+"John.8.39a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Εἰ τέκνα τοῦ Ἀβραάμ ἐστε ...; τοῦτο Ἀβραὰμ οὐκ ἐποίησεν",
+"basis": "judgement that they do not act as Abraham's children"
+},
+"John.8.41b": {
+"kind": "assertion",
+"also": [],
+"marker": "ἕνα πατέρα ἔχομεν τὸν θεόν",
+"basis": "their claim of descent"
+},
+"John.8.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον",
+"basis": "Jesus declares his origin from God"
+},
+"John.8.44a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ὑμεῖς ἐκ τοῦ πατρὸς τοῦ διαβόλου ἐστέ",
+"basis": "judgement on their paternity; statement on the devil"
+},
+"John.8.45a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "τὴν ἀλήθειαν λέγω; τίς ἐξ ὑμῶν ἐλέγχει με;",
+"basis": "Jesus states truth and challenges by question"
+},
+"John.8.48a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Οὐ καλῶς λέγομεν ... δαιμόνιον ἔχεις;",
+"basis": "accusation in rhetorical question"
+},
+"John.8.49a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ δαιμόνιον οὐκ ἔχω",
+"basis": "Jesus' denial"
+},
+"John.8.51a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἀμὴν ἀμὴν λέγω ὑμῖν ... θάνατον οὐ μὴ θεωρήσῃ",
+"basis": "solemn assurance to whoever keeps his word"
+},
+"John.8.52a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Νῦν ἐγνώκαμεν ὅτι δαιμόνιον ἔχεις; μὴ σὺ μείζων εἶ;",
+"basis": "accusation and questions"
+},
+"John.8.54a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔστιν ὁ πατήρ μου ὁ δοξάζων με",
+"basis": "Jesus states the Father glorifies him"
+},
+"John.8.56a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠγαλλιάσατο ... καὶ εἶδεν καὶ ἐχάρη",
+"basis": "Jesus states Abraham saw his day"
+},
+"John.8.57a": {
+"kind": "question",
+"also": [],
+"marker": "Ἀβραὰμ ἑώρακας;",
+"basis": "objecting question"
+},
+"John.8.58a": {
+"kind": "assertion",
+"also": [],
+"marker": "πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+"basis": "solemn self-declaration"
+},
+"John.8.59a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦραν λίθους; ἐκρύβη",
+"basis": "narrated attempt to stone"
+},
+"John.9.1a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τίς ἥμαρτεν ...;",
+"basis": "disciples' question on the cause of blindness"
+},
+"John.9.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὔτε οὗτος ἥμαρτεν ...; φῶς εἰμι τοῦ κόσμου",
+"basis": "Jesus states the purpose of the blindness"
+},
+"John.9.6a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔπτυσεν; Ὕπαγε νίψαι quoted; ἦλθεν βλέπων",
+"basis": "narrated healing"
+},
+"John.9.8a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγώ εἰμι; ἀνέβλεψα",
+"basis": "the man's report of his healing"
+},
+"John.9.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν δὲ σάββατον; βλέπω",
+"basis": "narrated hearing before the Pharisees"
+},
+"John.9.16a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Οὐκ ἔστιν οὗτος παρὰ θεοῦ; Προφήτης ἐστίν",
+"basis": "divided judgements on Jesus"
+},
+"John.9.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οἴδαμεν ὅτι ... τυφλὸς ἐγεννήθη; συνετέθειντο",
+"basis": "narrated questioning of the parents"
+},
+"John.9.24a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἁμαρτωλός ἐστιν; ἓν οἶδα ὅτι τυφλὸς ὢν ἄρτι βλέπω",
+"basis": "the man's testimony against their verdict"
+},
+"John.9.26a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἡμεῖς δὲ τοῦ Μωϋσέως ἐσμὲν μαθηταί",
+"basis": "Jews' declaration of allegiance to Moses"
+},
+"John.9.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἁμαρτωλῶν ὁ θεὸς οὐκ ἀκούει; εἰ μὴ ἦν οὗτος παρὰ θεοῦ",
+"basis": "the man's argument"
+},
+"John.9.34a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Ἐν ἁμαρτίαις σὺ ἐγεννήθης ὅλος",
+"basis": "condemnation and expulsion"
+},
+"John.9.35a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Σὺ πιστεύεις ...;; Πιστεύω, κύριε· καὶ προσεκύνησεν",
+"basis": "self-revelation and the man's confession"
+},
+"John.9.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εἰς κρίμα ἐγὼ ... ἦλθον",
+"basis": "Jesus states the purpose of his coming"
+},
+"John.9.40a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "ἡ ἁμαρτία ὑμῶν μένει",
+"basis": "Jesus pronounces their sin remains"
+},
+"John.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "κλέπτης ἐστίν; ποιμήν ἐστιν",
+"basis": "figure of the sheepfold"
+},
+"John.10.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔγνωσαν",
+"basis": "narrator's comment"
+},
+"John.10.7a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐγώ εἰμι ἡ θύρα; σωθήσεται",
+"basis": "self-declaration with assurance"
+},
+"John.10.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός",
+"basis": "self-declaration"
+},
+"John.10.14a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐγώ εἰμι ὁ ποιμὴν ὁ καλός; γενήσονται μία ποίμνη",
+"basis": "self-declaration and foretold one flock"
+},
+"John.10.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξουσίαν ἔχω θεῖναι ... λαβεῖν",
+"basis": "Jesus states his authority over his life"
+},
+"John.10.19a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Σχίσμα ἐγένετο; Δαιμόνιον ἔχει / οὐκ ἔστιν δαιμονιζομένου",
+"basis": "narrated division with opposing judgements"
+},
+"John.10.22a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἐγένετο τὰ ἐγκαίνια; εἰπὲ ἡμῖν παρρησίᾳ",
+"basis": "narrated setting and the Jews' demand"
+},
+"John.10.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὰ ἔργα ... μαρτυρεῖ περὶ ἐμοῦ",
+"basis": "Jesus states his works testify"
+},
+"John.10.27a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "δίδωμι αὐτοῖς ζωήν; οὐ μὴ ἀπόλωνται; ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν",
+"basis": "declaration about his sheep, with assurance of security"
+},
+"John.10.31a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐβάστασαν λίθους; διὰ ποῖον ... ἔργον ἐμὲ λιθάζετε;",
+"basis": "narrated attempt to stone and exchange"
+},
+"John.10.34a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Οὐκ ἔστιν γεγραμμένον ...;; ὑμεῖς λέγετε ὅτι Βλασφημεῖς;",
+"basis": "argument from scripture in rhetorical questions"
+},
+"John.10.37a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ πιστεύετέ μοι ... τοῖς ἔργοις πιστεύετε",
+"basis": "Jesus bids them believe the works"
+},
+"John.10.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν; ἀληθῆ ἦν; πολλοὶ ἐπίστευσαν",
+"basis": "narrated withdrawal and belief"
+},
+"John.11.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἦν δέ τις ἀσθενῶν",
+"basis": "narrator introduces Lazarus"
+},
+"John.11.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Αὕτη ἡ ἀσθένεια οὐκ ἔστιν πρὸς θάνατον",
+"basis": "Jesus declares the purpose of the illness"
+},
+"John.11.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἠγάπα; ἔμεινεν; Ἄγωμεν",
+"basis": "narrated love, delay and decision"
+},
+"John.11.8a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Οὐχὶ δώδεκα ὧραί εἰσιν ...;",
+"basis": "Jesus' saying on walking in daylight"
+},
+"John.11.11a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "κεκοίμηται; πορεύομαι ἵνα ἐξυπνίσω; Λάζαρος ἀπέθανεν",
+"basis": "Jesus states Lazarus' death and his intent to wake him"
+},
+"John.11.16a": {
+"kind": "command",
+"also": [],
+"marker": "Ἄγωμεν (hortatory subjunctive)",
+"basis": "Thomas exhorts the disciples to go and die with him"
+},
+"John.11.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὗρεν αὐτὸν τέσσαρας ἡμέρας ἔχοντα",
+"basis": "narrated arrival"
+},
+"John.11.20a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "εἰ ἦς ὧδε οὐκ ἂν ἀπέθανεν; νῦν οἶδα",
+"basis": "Martha's complaint and confidence"
+},
+"John.11.23a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "Ἀναστήσεται ὁ ἀδελφός σου (future)",
+"basis": "Jesus foretells Lazarus' rising"
+},
+"John.11.25a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ἐγώ εἰμι ἡ ἀνάστασις; κἂν ἀποθάνῃ ζήσεται; ἐγὼ πεπίστευκα",
+"basis": "self-declaration with assurance; Martha's confession"
+},
+"John.11.28a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "narrative; Κύριε, εἰ ἦς ὧδε ...",
+"basis": "narrated meeting with Mary"
+},
+"John.11.33a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐνεβριμήσατο; ἐδάκρυσεν ὁ Ἰησοῦς",
+"basis": "narrated grief of Jesus"
+},
+"John.11.38a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἄρατε τὸν λίθον; Οὐκ εἶπόν σοι ...;",
+"basis": "narrated order at the tomb"
+},
+"John.11.41a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Πάτερ, εὐχαριστῶ σοι",
+"basis": "thanksgiving addressed to the Father"
+},
+"John.11.43a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Λάζαρε, δεῦρο ἔξω; ἐξῆλθεν ὁ τεθνηκώς",
+"basis": "narrated raising of Lazarus"
+},
+"John.11.45a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐπίστευσαν; συνήγαγον; ἐλεύσονται οἱ Ῥωμαῖοι",
+"basis": "narrated belief and council's fear"
+},
+"John.11.49a": {
+"kind": "verdict",
+"also": [],
+"marker": "συμφέρει ὑμῖν ἵνα εἷς ἄνθρωπος ἀποθάνῃ",
+"basis": "Caiaphas' evaluation of what is expedient"
+},
+"John.11.51a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐπροφήτευσεν ὅτι ἔμελλεν Ἰησοῦς ἀποθνῄσκειν",
+"basis": "narrator interprets the saying as prophecy"
+},
+"John.11.53a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβουλεύσαντο; ἀπῆλθεν",
+"basis": "narrated plot and withdrawal"
+},
+"John.11.55a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἦν ἐγγὺς τὸ πάσχα; δεδώκεισαν ἐντολὰς ἵνα ... μηνύσῃ",
+"basis": "narrated search and order to report"
+},
+"John.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθεν; ἤλειψεν",
+"basis": "narrated anointing at Bethany"
+},
+"John.12.4a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Διὰ τί ...;; κλέπτης ἦν",
+"basis": "Judas' objection and narrator's evaluation"
+},
+"John.12.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἄφες αὐτήν; ἐμὲ δὲ οὐ πάντοτε ἔχετε",
+"basis": "Jesus defends the woman by command"
+},
+"John.12.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβουλεύσαντο ... ἀποκτείνωσιν",
+"basis": "narrated plot against Lazarus"
+},
+"John.12.12a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐκραύγαζον· Ὡσαννά, εὐλογημένος ὁ ἐρχόμενος",
+"basis": "narrated acclamation of the crowd"
+},
+"John.12.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκάθισεν ... καθώς ἐστιν γεγραμμένον",
+"basis": "narrated fulfilment of scripture"
+},
+"John.12.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμαρτύρει; ἴδε ὁ κόσμος ὀπίσω αὐτοῦ ἀπῆλθεν",
+"basis": "narrated testimony and Pharisees' dismay"
+},
+"John.12.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἦσαν δὲ Ἕλληνές τινες; θέλομεν τὸν Ἰησοῦν ἰδεῖν",
+"basis": "narrated request of the Greeks"
+},
+"John.12.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐλήλυθεν ἡ ὥρα",
+"basis": "Jesus declares his hour has come"
+},
+"John.12.25a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀπολλύει / φυλάξει; ἐμοὶ ἀκολουθείτω; τιμήσει",
+"basis": "saying on losing and keeping life, with call to follow"
+},
+"John.12.27a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "πάτερ, δόξασόν σου τὸ ὄνομα; ἡ ψυχή μου τετάρακται",
+"basis": "prayer out of a troubled soul"
+},
+"John.12.28b": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "Καὶ ἐδόξασα καὶ πάλιν δοξάσω (first-person future)",
+"basis": "the heavenly voice commits to glorify again"
+},
+"John.12.31a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "ἐκβληθήσεται; πάντας ἑλκύσω πρὸς ἐμαυτόν",
+"basis": "foretells the ruler's expulsion; commitment to draw all"
+},
+"John.12.34a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "περιπατεῖτε ... πιστεύετε, ἵνα μὴ σκοτία ὑμᾶς καταλάβῃ",
+"basis": "exhortation to walk in the light, with warning"
+},
+"John.12.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἐπίστευον, ἵνα ὁ λόγος Ἠσαΐου πληρωθῇ",
+"basis": "narrator explains unbelief by scripture"
+},
+"John.12.42a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐχ ὡμολόγουν; ἠγάπησαν τὴν δόξαν τῶν ἀνθρώπων",
+"basis": "narrator states and evaluates rulers' silence"
+},
+"John.12.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ πιστεύων εἰς ἐμὲ ... εἰς τὸν πέμψαντά με",
+"basis": "Jesus proclaims unity with his sender"
+},
+"John.12.47a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "οὐ κρίνω; ὁ λόγος ... κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ",
+"basis": "his purpose to save; judgement by his word"
+},
+"John.12.49a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα",
+"basis": "Jesus states his words are the Father's"
+},
+"John.13.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰδώς; εἰς τέλος ἠγάπησεν",
+"basis": "narrator's comment on his love"
+},
+"John.13.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤρξατο νίπτειν",
+"basis": "narrated footwashing"
+},
+"John.13.6a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἐὰν μὴ νίψω σε, οὐκ ἔχεις μέρος; καθαροί ἐστε, ἀλλ’ οὐχὶ πάντες",
+"basis": "dialogue on washing; pronouncement on cleanness"
+},
+"John.13.12a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ὀφείλετε ἀλλήλων νίπτειν; ἵνα ... ποιῆτε",
+"basis": "obligation to follow his example"
+},
+"John.13.16a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "οὐκ ἔστιν δοῦλος μείζων; μακάριοί ἐστε",
+"basis": "maxim with macarism"
+},
+"John.13.18a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἵνα ἡ γραφὴ πληρωθῇ; λέγω ὑμῖν πρὸ τοῦ γενέσθαι",
+"basis": "Jesus foretells betrayal per scripture"
+},
+"John.13.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ λαμβάνων ... ἐμὲ λαμβάνει",
+"basis": "solemn statement on reception"
+},
+"John.13.21a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "Ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι εἷς ἐξ ὑμῶν παραδώσει με",
+"basis": "announcement of betrayal and identification of Judas"
+},
+"John.13.27a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "εἰσῆλθεν ὁ Σατανᾶς; Ὃ ποιεῖς ποίησον τάχιον",
+"basis": "narrated departure of Judas"
+},
+"John.13.31a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Νῦν ἐδοξάσθη; δοξάσει αὐτόν",
+"basis": "declaration of glorification"
+},
+"John.13.33a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ζητήσετέ με; ὑμεῖς οὐ δύνασθε ἐλθεῖν",
+"basis": "foretells his departure"
+},
+"John.13.34a": {
+"kind": "command",
+"also": [],
+"marker": "ἐντολὴν καινὴν δίδωμι ὑμῖν ἵνα ἀγαπᾶτε (ἵνα-clause of command)",
+"basis": "new command to love"
+},
+"John.13.36a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "ἀκολουθήσεις δὲ ὕστερον; ἀρνήσῃ με τρίς",
+"basis": "foretells Peter's following and denial"
+},
+"John.14.1a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "πάλιν ἔρχομαι καὶ παραλήμψομαι ὑμᾶς; Μὴ ταρασσέσθω",
+"basis": "commitment to prepare a place and return"
+},
+"John.14.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγώ εἰμι ἡ ὁδὸς ...; οὐδεὶς ἔρχεται ... εἰ μὴ δι’ ἐμοῦ",
+"basis": "self-declaration"
+},
+"John.14.8a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα; οὐ πιστεύεις ...;",
+"basis": "declaration of the Father in him"
+},
+"John.14.12a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "τοῦτο ποιήσω; ἐγὼ ποιήσω (first-person future)",
+"basis": "commitment to do what is asked in his name"
+},
+"John.14.15a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἐρωτήσω τὸν πατέρα καὶ ... δώσει ὑμῖν",
+"basis": "commitment to ask for the Paraclete"
+},
+"John.14.18a": {
+"kind": "promise",
+"also": [],
+"marker": "Οὐκ ἀφήσω ὑμᾶς ὀρφανούς, ἔρχομαι πρὸς ὑμᾶς",
+"basis": "commitment to return"
+},
+"John.14.21a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἀγαπήσω αὐτὸν καὶ ἐμφανίσω αὐτῷ ἐμαυτόν",
+"basis": "commitment to love and reveal himself"
+},
+"John.14.22a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "ἐλευσόμεθα καὶ μονὴν ... ποιησόμεθα",
+"basis": "commitment of Father and Son to dwell"
+},
+"John.14.25a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ὃ πέμψει ὁ πατήρ; ἐκεῖνος ὑμᾶς διδάξει (third-person future)",
+"basis": "foretells the Paraclete's teaching"
+},
+"John.14.27a": {
+"kind": "blessing_curse",
+"also": [
+"prohibition"
+],
+"marker": "εἰρήνην ἀφίημι ὑμῖν ... δίδωμι (performative present)",
+"basis": "bestowal of peace; forbids fear"
+},
+"John.14.28a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ὁ πατὴρ μείζων μού ἐστιν; εἴρηκα ὑμῖν πρὶν γενέσθαι",
+"basis": "Jesus explains his departure to the Father"
+},
+"John.14.30a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔρχεται ὁ τοῦ κόσμου ἄρχων; Ἐγείρεσθε, ἄγωμεν",
+"basis": "statement on the coming ruler; call to rise"
+},
+"John.15.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινή",
+"basis": "self-declaration as the true vine"
+},
+"John.15.4a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "μείνατε ἐν ἐμοί (imperative); ἐβλήθη ἔξω ... καίεται",
+"basis": "command to remain, with warning of being burned"
+},
+"John.15.7a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "ὃ ἐὰν θέλητε αἰτήσασθε καὶ γενήσεται ὑμῖν",
+"basis": "conditional assurance of answered asking"
+},
+"John.15.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "μείνατε ἐν τῇ ἀγάπῃ τῇ ἐμῇ (imperative)",
+"basis": "command to remain in his love"
+},
+"John.15.12a": {
+"kind": "command",
+"also": [],
+"marker": "Αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμὴ ἵνα ἀγαπᾶτε",
+"basis": "command to love one another"
+},
+"John.15.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑμεῖς φίλοι μού ἐστε; ὑμᾶς δὲ εἴρηκα φίλους",
+"basis": "declaration of friendship"
+},
+"John.15.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐγὼ ἐξελεξάμην ὑμᾶς; ταῦτα ἐντέλλομαι ὑμῖν ἵνα ἀγαπᾶτε",
+"basis": "statement of election with command"
+},
+"John.15.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμὲ πρῶτον ὑμῶν μεμίσηκεν; διὰ τοῦτο μισεῖ ὑμᾶς",
+"basis": "explains the world's hatred"
+},
+"John.15.20a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "καὶ ὑμᾶς διώξουσιν (future); μνημονεύετε",
+"basis": "foretells persecution"
+},
+"John.15.22a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "πρόφασιν οὐκ ἔχουσιν περὶ τῆς ἁμαρτίας αὐτῶν",
+"basis": "pronounces the world without excuse"
+},
+"John.15.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἵνα πληρωθῇ ὁ λόγος",
+"basis": "states fulfilment of scripture"
+},
+"John.15.26a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "ὃν ἐγὼ πέμψω ὑμῖν (first-person future)",
+"basis": "commitment to send the Paraclete"
+},
+"John.16.1a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἀποσυναγώγους ποιήσουσιν ὑμᾶς; ἔρχεται ὥρα",
+"basis": "foretells expulsion and killing"
+},
+"John.16.5a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "συμφέρει ὑμῖν ἵνα ἐγὼ ἀπέλθω; πέμψω αὐτόν",
+"basis": "explains departure; commitment to send"
+},
+"John.16.8a": {
+"kind": "prediction",
+"also": [],
+"marker": "ἐλέγξει τὸν κόσμον (future)",
+"basis": "foretells the Paraclete's conviction of the world"
+},
+"John.16.12a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ὁδηγήσει ὑμᾶς ... ἀναγγελεῖ (future)",
+"basis": "foretells the Spirit's guidance"
+},
+"John.16.16a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "Μικρὸν καὶ οὐκέτι θεωρεῖτέ με ... ὄψεσθέ με",
+"basis": "foretells absence and return"
+},
+"John.16.20a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "κλαύσετε καὶ θρηνήσετε; ἡ λύπη ὑμῶν εἰς χαρὰν γενήσεται",
+"basis": "foretells grief turned to joy"
+},
+"John.16.23a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "ἀμὴν ἀμὴν ... δώσει ὑμῖν; αἰτεῖτε καὶ λήμψεσθε",
+"basis": "solemn assurance that asking will be granted"
+},
+"John.16.25a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "οὐκέτι ἐν παροιμίαις λαλήσω; αὐτὸς γὰρ ὁ πατὴρ φιλεῖ ὑμᾶς",
+"basis": "statement of the Father's love and his origin"
+},
+"John.16.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "νῦν οἴδαμεν ... πιστεύομεν ὅτι ἀπὸ θεοῦ ἐξῆλθες",
+"basis": "disciples' confession"
+},
+"John.16.31a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "Ἄρτι πιστεύετε; ἰδοὺ ἔρχεται ὥρα ... ἵνα σκορπισθῆτε",
+"basis": "foretells their scattering"
+},
+"John.16.33a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "θαρσεῖτε (imperative); ἐγὼ νενίκηκα τὸν κόσμον",
+"basis": "encouragement grounded in his victory"
+},
+"John.17.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Πάτερ ... δόξασόν σου τὸν υἱόν (vocative and imperative)",
+"basis": "prayer for glorification"
+},
+"John.17.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "δόξασόν με σύ, πάτερ",
+"basis": "prayer for the pre-existent glory"
+},
+"John.17.6a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Ἐφανέρωσά σου τὸ ὄνομα (address to God)",
+"basis": "report to the Father within prayer"
+},
+"John.17.9a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἐγὼ περὶ αὐτῶν ἐρωτῶ",
+"basis": "intercession"
+},
+"John.17.11a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "πάτερ ἅγιε, τήρησον αὐτούς",
+"basis": "petition to keep them"
+},
+"John.17.13a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "οὐκ ἐρωτῶ ἵνα ἄρῃς ... ἀλλ’ ἵνα τηρήσῃς",
+"basis": "petition to keep from the evil one"
+},
+"John.17.17a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἁγίασον αὐτούς; ὁ λόγος ὁ σὸς ἀλήθειά ἐστιν",
+"basis": "petition to sanctify"
+},
+"John.17.20a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Οὐ περὶ τούτων δὲ ἐρωτῶ μόνον",
+"basis": "intercession for future believers"
+},
+"John.17.22a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "τὴν δόξαν ... δέδωκα αὐτοῖς, ἵνα ὦσιν ἕν",
+"basis": "prayer for unity"
+},
+"John.17.24a": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "πάτερ, θέλω ἵνα; γνωρίσω",
+"basis": "prayer that they be with him"
+},
+"John.18.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν; ἔρχεται ἐκεῖ",
+"basis": "narrated arrival of the arresting party"
+},
+"John.18.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι; ἔπεσαν χαμαί",
+"basis": "narrated self-identification and recoil"
+},
+"John.18.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἄφετε τούτους ὑπάγειν; ἵνα πληρωθῇ",
+"basis": "narrated protection of the disciples"
+},
+"John.18.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔπαισεν; βάλε τὴν μάχαιραν; οὐ μὴ πίω αὐτό;",
+"basis": "narrated sword stroke and rebuke"
+},
+"John.18.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνέλαβον; ἔδησαν; ἤγαγον",
+"basis": "narrated arrest"
+},
+"John.18.15a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Οὐκ εἰμί",
+"basis": "narrated first denial"
+},
+"John.18.19a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγὼ παρρησίᾳ λελάληκα τῷ κόσμῳ; τί με δέρεις;",
+"basis": "Jesus' answer before Annas"
+},
+"John.18.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠρνήσατο; ἀλέκτωρ ἐφώνησεν",
+"basis": "narrated further denials"
+},
+"John.18.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἄγουσιν; οὐκ εἰσῆλθον",
+"basis": "narrated transfer to Pilate"
+},
+"John.18.31a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Λάβετε αὐτὸν ὑμεῖς; Ἡμῖν οὐκ ἔξεστιν",
+"basis": "exchange and fulfilment comment"
+},
+"John.18.33a": {
+"kind": "question",
+"also": [],
+"marker": "Σὺ εἶ ὁ βασιλεὺς τῶν Ἰουδαίων; τί ἐποίησας;",
+"basis": "Pilate's interrogation"
+},
+"John.18.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἡ βασιλεία ἡ ἐμὴ οὐκ ἔστιν ἐκ τοῦ κόσμου",
+"basis": "Jesus declares the nature of his kingdom"
+},
+"John.18.38a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Ἐγὼ οὐδεμίαν εὑρίσκω ἐν αὐτῷ αἰτίαν",
+"basis": "Pilate's judicial finding"
+},
+"John.19.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμαστίγωσεν; Χαῖρε, ὁ βασιλεύς",
+"basis": "narrated flogging and mockery"
+},
+"John.19.4a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐδεμίαν αἰτίαν εὑρίσκω; Ἰδοὺ ὁ ἄνθρωπος",
+"basis": "Pilate repeats his finding"
+},
+"John.19.6a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "Σταύρωσον; κατὰ τὸν νόμον ὀφείλει ἀποθανεῖν",
+"basis": "demand for death on a legal charge"
+},
+"John.19.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Οὐκ εἶχες ἐξουσίαν ... εἰ μὴ ἦν δεδομένον; μείζονα ἁμαρτίαν ἔχει",
+"basis": "Jesus on the source of authority and greater sin"
+},
+"John.19.12a": {
+"kind": "warning",
+"also": [],
+"marker": "Ἐὰν τοῦτον ἀπολύσῃς, οὐκ εἶ φίλος τοῦ Καίσαρος",
+"basis": "conditional threat to Pilate"
+},
+"John.19.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκάθισεν; παρέδωκεν αὐτὸν ... ἵνα σταυρωθῇ",
+"basis": "narrated sentence and handing over"
+},
+"John.19.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐσταύρωσαν",
+"basis": "narrated crucifixion"
+},
+"John.19.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔγραψεν τίτλον; Ὃ γέγραφα γέγραφα",
+"basis": "narrated title on the cross"
+},
+"John.19.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἵνα ἡ γραφὴ πληρωθῇ",
+"basis": "narrated division of garments"
+},
+"John.19.25a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Γύναι, ἴδε ὁ υἱός σου; ἔλαβεν",
+"basis": "narrated entrusting of his mother"
+},
+"John.19.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "Διψῶ; Τετέλεσται; παρέδωκεν τὸ πνεῦμα",
+"basis": "narrated death"
+},
+"John.19.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ κατέαξαν; ἐξῆλθεν αἷμα καὶ ὕδωρ",
+"basis": "narrated piercing"
+},
+"John.19.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀληθινὴ αὐτοῦ ἐστιν ἡ μαρτυρία",
+"basis": "narrator's attestation"
+},
+"John.19.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο ἵνα ἡ γραφὴ πληρωθῇ",
+"basis": "fulfilment notice"
+},
+"John.19.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠρώτησεν; ἔδησαν",
+"basis": "narrated burial preparation"
+},
+"John.19.41a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν κῆπος; ἔθηκαν",
+"basis": "narrated burial"
+},
+"John.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔρχεται; Ἦραν τὸν κύριον",
+"basis": "narrated empty tomb report"
+},
+"John.20.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "προέδραμεν; θεωρεῖ τὰ ὀθόνια",
+"basis": "narrated visit to the tomb"
+},
+"John.20.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδεν καὶ ἐπίστευσεν",
+"basis": "narrated belief"
+},
+"John.20.11a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "θεωρεῖ δύο ἀγγέλους; τί κλαίεις;",
+"basis": "narrated angelophany"
+},
+"John.20.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "θεωρεῖ τὸν Ἰησοῦν; Ραββουνι",
+"basis": "narrated recognition"
+},
+"John.20.17a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "Μή μου ἅπτου; πορεύου ... εἰπέ",
+"basis": "Jesus' charge to Mary"
+},
+"John.20.19a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "ἦλθεν ... καὶ ἔστη; Εἰρήνη ὑμῖν",
+"basis": "narrated appearance with peace greeting"
+},
+"John.20.21a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "κἀγὼ πέμπω ὑμᾶς; Λάβετε πνεῦμα ἅγιον",
+"basis": "commissioning and bestowal of the Spirit"
+},
+"John.20.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ μὴ πιστεύσω",
+"basis": "narrated absence and Thomas' condition"
+},
+"John.20.26a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "Φέρε; Ὁ κύριός μου καὶ ὁ θεός μου; μακάριοι οἱ μὴ ἰδόντες",
+"basis": "narrated appearance, confession, macarism"
+},
+"John.20.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ταῦτα δὲ γέγραπται ἵνα πιστεύητε",
+"basis": "purpose statement of the book"
+},
+"John.21.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐφανέρωσεν; ἐπίασαν οὐδέν",
+"basis": "narrated setting"
+},
+"John.21.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Βάλετε ... τὸ δίκτυον; Ὁ κύριός ἐστιν",
+"basis": "narrated catch and recognition"
+},
+"John.21.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἑκατὸν πεντήκοντα τριῶν; τρίτον ἐφανερώθη",
+"basis": "narrated meal and appearance count"
+},
+"John.21.15a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "ἀγαπᾷς με; Βόσκε τὰ ἀρνία μου",
+"basis": "threefold question and charge"
+},
+"John.21.18a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "ὅταν δὲ γηράσῃς ... οἴσει ὅπου οὐ θέλεις; Ἀκολούθει μοι",
+"basis": "foretells Peter's death; call to follow"
+},
+"John.21.20a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "τί πρὸς σέ; σύ μοι ἀκολούθει; οὐκ εἶπεν δὲ ὅτι οὐκ ἀποθνῄσκει",
+"basis": "exchange and narrator's correction of a rumour"
+},
+"John.21.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "οἴδαμεν ὅτι ἀληθὴς αὐτοῦ ἡ μαρτυρία ἐστίν",
+"basis": "colophon attesting the testimony"
+},
+"Acts.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Τὸν μὲν πρῶτον λόγον ἐποιησάμην",
+"basis": "author states the scope of his first account"
+},
+"Acts.1.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρέστησεν ἑαυτὸν ζῶντα",
+"basis": "narrator states the forty days of appearances"
+},
+"Acts.1.4a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "παρήγγειλεν ... μὴ χωρίζεσθαι ἀλλὰ περιμένειν; βαπτισθήσεσθε",
+"basis": "command to wait, with foretold baptism in the Spirit"
+},
+"Acts.1.6a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "λήμψεσθε δύναμιν ... ἔσεσθέ μου μάρτυρες (future)",
+"basis": "Jesus foretells power and worldwide witness"
+},
+"Acts.1.9a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐπήρθη; οὕτως ἐλεύσεται",
+"basis": "narrated ascension; angels foretell return"
+},
+"Acts.1.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑπέστρεψαν; ἦσαν προσκαρτεροῦντες",
+"basis": "narrated return and prayer"
+},
+"Acts.1.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδει πληρωθῆναι τὴν γραφήν",
+"basis": "Peter states scripture about Judas had to be fulfilled"
+},
+"Acts.1.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκτήσατο χωρίον; ἐλάκησεν μέσος",
+"basis": "parenthesis narrating Judas' end"
+},
+"Acts.1.20a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος; λαβέτω ἕτερος (jussives)",
+"basis": "cited imprecation and charge to replace Judas"
+},
+"Acts.1.21a": {
+"kind": "command",
+"also": [],
+"marker": "δεῖ οὖν ... μάρτυρα ... γενέσθαι ἕνα τούτων",
+"basis": "Peter states the requirement to appoint a witness"
+},
+"Acts.1.23a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἔστησαν; Σὺ κύριε καρδιογνῶστα ... ἀνάδειξον; ἔπεσεν ὁ κλῆρος",
+"basis": "narrated prayer and lot"
+},
+"Acts.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο ἄφνω ἦχος; ἐπλήσθησαν",
+"basis": "narrated Pentecost"
+},
+"Acts.2.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἦσαν δὲ ... κατοικοῦντες; πῶς ἡμεῖς ἀκούομεν;",
+"basis": "narrated bewilderment of the crowd"
+},
+"Acts.2.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "Πάρθοι καὶ Μῆδοι ...; ἀκούομεν",
+"basis": "crowd's list and report"
+},
+"Acts.2.12a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Τί θέλει τοῦτο εἶναι; Γλεύκους μεμεστωμένοι εἰσίν",
+"basis": "narrated perplexity and mockery"
+},
+"Acts.2.14a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "οὐ ... οὗτοι μεθύουσιν; ἐνωτίσασθε",
+"basis": "Peter rebuts drunkenness and identifies Joel"
+},
+"Acts.2.17a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "ἐκχεῶ ἀπὸ τοῦ πνεύματός μου (first-person future of God)",
+"basis": "God's commitment to pour out his Spirit"
+},
+"Acts.2.19a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "δώσω τέρατα; σωθήσεται",
+"basis": "God's commitment to signs; salvation of callers"
+},
+"Acts.2.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀποδεδειγμένον; ἀνείλατε; ὁ θεὸς ἀνέστησεν",
+"basis": "Peter states Jesus' attestation, killing and resurrection"
+},
+"Acts.2.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "Δαυὶδ γὰρ λέγει εἰς αὐτόν",
+"basis": "Peter reads the psalm as about Jesus"
+},
+"Acts.2.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐτελεύτησεν καὶ ἐτάφη; προϊδὼν ἐλάλησεν",
+"basis": "argument that David foresaw the resurrection"
+},
+"Acts.2.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέστησεν ὁ θεός; ἐξέχεεν",
+"basis": "declaration of resurrection and outpouring"
+},
+"Acts.2.34a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀσφαλῶς οὖν γινωσκέτω ... ὅτι ... ἐποίησεν ὁ θεός",
+"basis": "conclusion that God made Jesus Lord and Christ"
+},
+"Acts.2.37a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "Μετανοήσατε, καὶ βαπτισθήτω; λήμψεσθε τὴν δωρεάν",
+"basis": "call to repent and be baptized, with promise"
+},
+"Acts.2.40a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "παρεκάλει ... Σώθητε; ἐβαπτίσθησαν",
+"basis": "narrated exhortation and response"
+},
+"Acts.2.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦσαν προσκαρτεροῦντες",
+"basis": "summary of the community"
+},
+"Acts.2.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶχον ἅπαντα κοινά",
+"basis": "summary of shared life"
+},
+"Acts.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέβαινον; ἐβαστάζετο",
+"basis": "narrated setting"
+},
+"Acts.3.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ ... περιπάτει (imperative)",
+"basis": "Peter's healing command and its effect"
+},
+"Acts.3.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπεγίνωσκον; συνέδραμεν",
+"basis": "narrated reaction"
+},
+"Acts.3.12a": {
+"kind": "question",
+"also": [
+"prohibition"
+],
+"marker": "τί θαυμάζετε ...;",
+"basis": "rhetorical questions disclaiming apostolic power"
+},
+"Acts.3.13a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐδόξασεν τὸν παῖδα; ὑμεῖς δὲ ... ἠρνήσασθε ... ἀπεκτείνατε",
+"basis": "God's glorifying of Jesus; charge against hearers"
+},
+"Acts.3.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐστερέωσεν τὸ ὄνομα αὐτοῦ",
+"basis": "states the name healed the man"
+},
+"Acts.3.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "οἶδα ὅτι κατὰ ἄγνοιαν ἐπράξατε; ἐπλήρωσεν",
+"basis": "states ignorance and fulfilment"
+},
+"Acts.3.19a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "μετανοήσατε οὖν καὶ ἐπιστρέψατε ... ὅπως ἂν ἔλθωσιν καιροί",
+"basis": "call to repent with promised refreshing"
+},
+"Acts.3.22a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "Προφήτην ὑμῖν ἀναστήσει; ἐξολεθρευθήσεται",
+"basis": "cited prophecy of a prophet like Moses, with threat"
+},
+"Acts.3.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατήγγειλαν τὰς ἡμέρας ταύτας; ὑμεῖς ἐστε οἱ υἱοί",
+"basis": "statement on prophets and covenant"
+},
+"Acts.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπέβαλον ... τὰς χεῖρας; ἐπίστευσαν",
+"basis": "narrated arrest and growth"
+},
+"Acts.4.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "συναχθῆναι; Ἐν ποίᾳ δυνάμει ...;",
+"basis": "narrated hearing and question"
+},
+"Acts.4.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "γνωστὸν ἔστω ... ὅτι ἐν τῷ ὀνόματι Ἰησοῦ",
+"basis": "Peter declares the healing by Jesus' name"
+},
+"Acts.4.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔστιν ἐν ἄλλῳ οὐδενὶ ἡ σωτηρία",
+"basis": "declaration of exclusive salvation"
+},
+"Acts.4.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐθαύμαζον; οὐδὲν εἶχον ἀντειπεῖν",
+"basis": "narrated council's reaction"
+},
+"Acts.4.15a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "παρήγγειλαν τὸ καθόλου μὴ φθέγγεσθαι",
+"basis": "council's deliberation and prohibition"
+},
+"Acts.4.19a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "κρίνατε; οὐ δυνάμεθα ... μὴ λαλεῖν",
+"basis": "apostles refuse to stop speaking"
+},
+"Acts.4.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "προσαπειλησάμενοι ἀπέλυσαν",
+"basis": "narrated release"
+},
+"Acts.4.23a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Δέσποτα, σὺ ὁ ποιήσας τὸν οὐρανόν (vocative address)",
+"basis": "prayer addressing God as creator"
+},
+"Acts.4.25a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ὁ ... εἰπών (address to God within prayer)",
+"basis": "prayer citing the psalm"
+},
+"Acts.4.27a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἐπὶ τὸν ἅγιον παῖδά σου (address to God)",
+"basis": "prayer recounting the plot against Jesus"
+},
+"Acts.4.29a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "κύριε, ἔπιδε ... καὶ δός; ἐσαλεύθη ὁ τόπος",
+"basis": "petition for boldness and narrated answer"
+},
+"Acts.4.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν καρδία καὶ ψυχὴ μία",
+"basis": "summary of the community"
+},
+"Acts.4.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "πωλήσας ἤνεγκεν",
+"basis": "narrated gift of Barnabas"
+},
+"Acts.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνοσφίσατο ἀπὸ τῆς τιμῆς",
+"basis": "narrated deception"
+},
+"Acts.5.3a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "διὰ τί ἐπλήρωσεν ὁ Σατανᾶς ...;; οὐκ ἐψεύσω ἀνθρώποις ἀλλὰ τῷ θεῷ",
+"basis": "Peter's judgement on Ananias' lie"
+},
+"Acts.5.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "πεσὼν ἐξέψυξεν",
+"basis": "narrated death of Ananias"
+},
+"Acts.5.7a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Ναί, τοσούτου; ἐξοίσουσίν σε; ἔπεσεν",
+"basis": "narrated exposure and death of Sapphira"
+},
+"Acts.5.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγίνετο σημεῖα καὶ τέρατα",
+"basis": "summary of signs and growth"
+},
+"Acts.5.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐθεραπεύοντο ἅπαντες",
+"basis": "summary of healings"
+},
+"Acts.5.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπλήσθησαν ζήλου",
+"basis": "narrated arrest"
+},
+"Acts.5.19a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἄγγελος ... ἤνοιξε; Πορεύεσθε ... λαλεῖτε",
+"basis": "narrated release and angelic charge"
+},
+"Acts.5.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδίδασκον; οὐδένα εὕρομεν",
+"basis": "narrated discovery of the empty prison"
+},
+"Acts.5.27a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Παραγγελίᾳ παρηγγείλαμεν ...; πεπληρώκατε",
+"basis": "high priest's charge against the apostles"
+},
+"Acts.5.29a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις",
+"basis": "maxim of obligation to obey God"
+},
+"Acts.5.30a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἤγειρεν Ἰησοῦν, ὃν ὑμεῖς διεχειρίσασθε",
+"basis": "declaration of resurrection and exaltation"
+},
+"Acts.5.33a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ἐβούλοντο ἀνελεῖν; προσέχετε ἑαυτοῖς",
+"basis": "narrated rage and Gamaliel's caution"
+},
+"Acts.5.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέστη Θευδᾶς ... ἀνῃρέθη",
+"basis": "historical precedents"
+},
+"Acts.5.38a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ἀπόστητε ... ἄφετε; μήποτε καὶ θεομάχοι εὑρεθῆτε",
+"basis": "Gamaliel's counsel with warning"
+},
+"Acts.5.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "δείραντες παρήγγειλαν; ἐπορεύοντο χαίροντες",
+"basis": "narrated beating and rejoicing"
+},
+"Acts.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο γογγυσμός",
+"basis": "narrated complaint of the Hellenists"
+},
+"Acts.6.2a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "Οὐκ ἀρεστόν ἐστιν; ἐπισκέψασθε (imperative)",
+"basis": "the Twelve direct the choice of seven"
+},
+"Acts.6.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤρεσεν; ἐξελέξαντο; ἐπέθηκαν",
+"basis": "narrated appointment of the seven"
+},
+"Acts.6.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ λόγος τοῦ θεοῦ ηὔξανεν",
+"basis": "summary of growth"
+},
+"Acts.6.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐποίει τέρατα; οὐκ ἴσχυον ἀντιστῆναι",
+"basis": "narrated ministry of Stephen"
+},
+"Acts.6.11a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ὑπέβαλον; ἔστησάν τε μάρτυρας ψευδεῖς",
+"basis": "narrated false accusations"
+},
+"Acts.6.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον τὸ πρόσωπον αὐτοῦ ὡσεὶ πρόσωπον ἀγγέλου",
+"basis": "narrated appearance of Stephen"
+},
+"Acts.7.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ὁ θεὸς τῆς δόξης ὤφθη",
+"basis": "recital of God's call of Abraham"
+},
+"Acts.7.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατῴκησεν; ἐπηγγείλατο δοῦναι",
+"basis": "recital of Abraham's migration and promise"
+},
+"Acts.7.6a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "ἔσται τὸ σπέρμα αὐτοῦ πάροικον; κρινῶ ἐγώ",
+"basis": "reported divine forecast of bondage and judgement"
+},
+"Acts.7.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν αὐτῷ διαθήκην περιτομῆς",
+"basis": "recital of covenant and patriarchs"
+},
+"Acts.7.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέδοντο; ἦν ὁ θεὸς μετ’ αὐτοῦ",
+"basis": "recital of Joseph"
+},
+"Acts.7.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθεν δὲ λιμός; ἀνεγνωρίσθη",
+"basis": "recital of the famine"
+},
+"Acts.7.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "μετεκαλέσατο; ἐτέθησαν",
+"basis": "recital of descent to Egypt"
+},
+"Acts.7.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ηὔξησεν ὁ λαός; ἐκάκωσεν",
+"basis": "recital of oppression"
+},
+"Acts.7.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγεννήθη Μωϋσῆς",
+"basis": "recital of Moses' birth"
+},
+"Acts.7.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέβη ἐπὶ τὴν καρδίαν; οὐ συνῆκαν",
+"basis": "recital of Moses' intervention"
+},
+"Acts.7.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "Τίς σε κατέστησεν ...;; ἔφυγεν",
+"basis": "recital of rejection and flight"
+},
+"Acts.7.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὤφθη αὐτῷ ... ἄγγελος; Ἐγὼ ὁ θεὸς τῶν πατέρων σου",
+"basis": "recital of the burning bush"
+},
+"Acts.7.33a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Λῦσον τὸ ὑπόδημα; ἰδὼν εἶδον ... κατέβην ἐξελέσθαι; ἀποστείλω σε",
+"basis": "reported divine speech of deliverance and sending"
+},
+"Acts.7.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "τοῦτον ὁ θεὸς ... ἀπέσταλκεν",
+"basis": "declaration that the rejected Moses was God's sent ruler"
+},
+"Acts.7.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὗτός ἐστιν ὁ Μωϋσῆς ὁ εἴπας",
+"basis": "statement about Moses' prophecy and oracles"
+},
+"Acts.7.39a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐκ ἠθέλησαν ὑπήκοοι γενέσθαι; ἐμοσχοποίησαν",
+"basis": "recital of apostasy"
+},
+"Acts.7.42a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "παρέδωκεν αὐτούς; μετοικιῶ ὑμᾶς",
+"basis": "God's handing over, with cited threat of exile"
+},
+"Acts.7.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἡ σκηνὴ τοῦ μαρτυρίου ἦν",
+"basis": "recital of tabernacle and temple"
+},
+"Acts.7.48a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ; ποῖον οἶκον ...;",
+"basis": "statement on God's dwelling with cited question"
+},
+"Acts.7.51a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Σκληροτράχηλοι καὶ ἀπερίτμητοι; προδόται καὶ φονεῖς ἐγένεσθε",
+"basis": "Stephen's indictment of the council"
+},
+"Acts.7.54a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδεν δόξαν θεοῦ; Ἰδοὺ θεωρῶ",
+"basis": "narrated vision"
+},
+"Acts.7.57a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐλιθοβόλουν; Κύριε Ἰησοῦ, δέξαι; μὴ στήσῃς",
+"basis": "narrated stoning and dying prayers"
+},
+"Acts.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν συνευδοκῶν; διωγμὸς μέγας",
+"basis": "narrated persecution"
+},
+"Acts.8.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὐαγγελιζόμενοι; ἐκήρυσσεν",
+"basis": "narrated mission in Samaria"
+},
+"Acts.8.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "μαγεύων; Οὗτός ἐστιν ἡ Δύναμις τοῦ θεοῦ",
+"basis": "narrated background of Simon"
+},
+"Acts.8.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβαπτίζοντο; ἐπίστευσεν",
+"basis": "narrated conversions"
+},
+"Acts.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "προσηύξαντο; ἐλάμβανον πνεῦμα ἅγιον",
+"basis": "narrated reception of the Spirit"
+},
+"Acts.8.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "προσήνεγκεν χρήματα; Δότε κἀμοί",
+"basis": "narrated offer of money"
+},
+"Acts.8.20a": {
+"kind": "blessing_curse",
+"also": [
+"verdict"
+],
+"marker": "Τὸ ἀργύριόν σου σὺν σοὶ εἴη εἰς ἀπώλειαν (optative imprecation)",
+"basis": "Peter's curse and judgement on Simon"
+},
+"Acts.8.24a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Δεήθητε ὑμεῖς ὑπὲρ ἐμοῦ (imperative request)",
+"basis": "Simon's request for prayer; return of apostles"
+},
+"Acts.8.26a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἀνάστηθι καὶ πορεύου",
+"basis": "angelic instruction to Philip"
+},
+"Acts.8.29a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Πρόσελθε; Ἆρά γε γινώσκεις ...;",
+"basis": "narrated approach and dialogue"
+},
+"Acts.8.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἡ δὲ περιοχὴ ... ἦν αὕτη",
+"basis": "narrator gives the scripture passage"
+},
+"Acts.8.34a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "περὶ τίνος ὁ προφήτης λέγει τοῦτο;",
+"basis": "eunuch's question and Philip's proclamation"
+},
+"Acts.8.36a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "τί κωλύει με βαπτισθῆναι;; ἐβάπτισεν",
+"basis": "narrated baptism"
+},
+"Acts.8.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἥρπασεν; εὑρέθη",
+"basis": "narrated removal of Philip"
+},
+"Acts.9.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμπνέων ἀπειλῆς καὶ φόνου",
+"basis": "narrated intent of Saul"
+},
+"Acts.9.3a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Σαοὺλ Σαούλ, τί με διώκεις;; Ἐγώ εἰμι Ἰησοῦς",
+"basis": "narrated Damascus encounter and self-identification"
+},
+"Acts.9.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἱστήκεισαν ἐνεοί; μὴ βλέπων",
+"basis": "narrated aftermath"
+},
+"Acts.9.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ζήτησον ἐν οἰκίᾳ Ἰούδα Σαῦλον (imperative)",
+"basis": "the Lord's instruction to Ananias"
+},
+"Acts.9.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤκουσα ... ὅσα κακά",
+"basis": "Ananias' objection"
+},
+"Acts.9.15a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "Πορεύου; ἐγὼ γὰρ ὑποδείξω αὐτῷ",
+"basis": "commission, with the Lord's commitment"
+},
+"Acts.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ κύριος ἀπέσταλκέν με; ἀνέβλεψεν",
+"basis": "Ananias' message and narrated healing"
+},
+"Acts.9.19b": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκήρυσσεν ... ὅτι οὗτός ἐστιν ὁ υἱὸς τοῦ θεοῦ",
+"basis": "narrated preaching of Saul"
+},
+"Acts.9.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνεβουλεύσαντο; καθῆκαν",
+"basis": "narrated escape"
+},
+"Acts.9.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐφοβοῦντο; ἤγαγεν",
+"basis": "narrated reception in Jerusalem"
+},
+"Acts.9.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶχεν εἰρήνην; ἐπληθύνετο",
+"basis": "summary statement"
+},
+"Acts.9.32a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἰᾶταί σε Ἰησοῦς Χριστός· ἀνάστηθι; ἀνέστη",
+"basis": "narrated healing of Aeneas"
+},
+"Acts.9.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀσθενήσασαν ἀποθανεῖν",
+"basis": "narrated death of Tabitha"
+},
+"Acts.9.40a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ταβιθά, ἀνάστηθι; ἤνοιξεν τοὺς ὀφθαλμούς",
+"basis": "narrated raising of Tabitha"
+},
+"Acts.10.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "εὐσεβὴς καὶ φοβούμενος τὸν θεόν",
+"basis": "narrator introduces and commends Cornelius"
+},
+"Acts.10.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἀνέβησαν εἰς μνημόσυνον; πέμψον ἄνδρας",
+"basis": "angel's message and instruction"
+},
+"Acts.10.9a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου",
+"basis": "vision with voice forbidding to call common"
+},
+"Acts.10.17a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "κατάβηθι καὶ πορεύου ... μηδὲν διακρινόμενος",
+"basis": "the Spirit's instruction to Peter"
+},
+"Acts.10.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἰδοὺ ἐγώ εἰμι ὃν ζητεῖτε",
+"basis": "exchange with messengers"
+},
+"Acts.10.23b": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "προσεκύνησεν; Ἀνάστηθι· καὶ ἐγὼ αὐτὸς ἄνθρωπός εἰμι",
+"basis": "narrated obeisance and Peter's refusal"
+},
+"Acts.10.27a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἀθέμιτόν ἐστιν; κἀμοὶ ὁ θεὸς ἔδειξεν",
+"basis": "Peter states God's lesson"
+},
+"Acts.10.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰσηκούσθη σου ἡ προσευχή",
+"basis": "Cornelius recounts the vision"
+},
+"Acts.10.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔστιν προσωπολήμπτης ὁ θεός",
+"basis": "Peter declares God's impartiality"
+},
+"Acts.10.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὗτός ἐστιν πάντων κύριος; ἔχρισεν αὐτὸν ὁ θεός",
+"basis": "Peter proclaims Jesus Lord of all, anointed by God"
+},
+"Acts.10.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνεῖλαν; ὁ θεὸς ἤγειρεν; ἡμεῖς μάρτυρες",
+"basis": "testimony to death, resurrection and appearances"
+},
+"Acts.10.42a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "οὗτός ἐστιν ὁ ὡρισμένος ... κριτής; ἄφεσιν ἁμαρτιῶν λαβεῖν ... πάντα τὸν πιστεύοντα",
+"basis": "Jesus appointed judge; forgiveness for believers"
+},
+"Acts.10.44a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐπέπεσε τὸ πνεῦμα; Μήτι τὸ ὕδωρ δύναται κωλῦσαί τις;",
+"basis": "narrated outpouring and baptism of the nations"
+},
+"Acts.11.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐδέξαντο τὸν λόγον; Εἰσῆλθες ... καὶ συνέφαγες",
+"basis": "narrated criticism of Peter"
+},
+"Acts.11.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ ἤμην ἐν πόλει Ἰόππῃ ... καὶ εἶδον",
+"basis": "Peter recounts his vision"
+},
+"Acts.11.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶπεν δὲ τὸ πνεῦμά μοι; σωθήσῃ",
+"basis": "Peter recounts the Spirit's direction and the angel's word"
+},
+"Acts.11.15a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐπέπεσεν τὸ πνεῦμα; ἐγὼ τίς ἤμην δυνατὸς κωλῦσαι τὸν θεόν;",
+"basis": "Peter's conclusion that he could not hinder God"
+},
+"Acts.11.18a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἐδόξασαν τὸν θεόν; Ἄρα καὶ τοῖς ἔθνεσιν ... ἔδωκεν",
+"basis": "glorifying God for repentance given to the nations"
+},
+"Acts.11.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλάλουν; ἦν χεὶρ κυρίου μετ’ αὐτῶν",
+"basis": "narrated mission at Antioch"
+},
+"Acts.11.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐχάρη; ἦν ἀνὴρ ἀγαθός",
+"basis": "narrated mission of Barnabas with commendation"
+},
+"Acts.11.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "χρηματίσαι ... Χριστιανούς",
+"basis": "narrated teaching and the name Christians"
+},
+"Acts.11.27a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Ἅγαβος ἐσήμανεν ... λιμὸν μέλλειν ἔσεσθαι; ἥτις ἐγένετο",
+"basis": "narrated prophecy and relief"
+},
+"Acts.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνεῖλεν Ἰάκωβον; συλλαβεῖν καὶ Πέτρον",
+"basis": "narrated persecution by Herod"
+},
+"Acts.12.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἄγγελος κυρίου ἐπέστη; ἠνοίγη",
+"basis": "narrated rescue of Peter"
+},
+"Acts.12.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Νῦν οἶδα ἀληθῶς ὅτι ἐξαπέστειλεν ὁ κύριος",
+"basis": "Peter's recognition of divine rescue"
+},
+"Acts.12.12a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Μαίνῃ; διηγήσατο; Ἀπαγγείλατε",
+"basis": "narrated arrival at Mary's house"
+},
+"Acts.12.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν τάραχος; ἐκέλευσεν ἀπαχθῆναι",
+"basis": "narrated aftermath"
+},
+"Acts.12.20a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐπάταξεν αὐτὸν ἄγγελος κυρίου ἀνθ’ ὧν οὐκ ἔδωκεν τὴν δόξαν",
+"basis": "narrated death of Herod with its cause"
+},
+"Acts.12.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ λόγος τοῦ θεοῦ ηὔξανεν",
+"basis": "summary statement"
+},
+"Acts.13.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἀφορίσατε δή μοι (imperative of the Spirit)",
+"basis": "the Spirit commands setting apart Barnabas and Saul"
+},
+"Acts.13.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατήγγελλον; εὗρον ... μάγον ψευδοπροφήτην",
+"basis": "narrated mission on Cyprus"
+},
+"Acts.13.9a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "υἱὲ διαβόλου, ἐχθρὲ πάσης δικαιοσύνης; ἔσῃ τυφλός",
+"basis": "denunciation and sentence of blindness"
+},
+"Acts.13.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀνήχθησαν; λέγετε",
+"basis": "narrated journey and invitation to speak"
+},
+"Acts.13.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξελέξατο; ἐξήγαγεν; κατεκληρονόμησεν",
+"basis": "recital of Israel's history"
+},
+"Acts.13.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν αὐτοῖς ὁ θεὸς τὸν Σαούλ; Εὗρον Δαυίδ",
+"basis": "recital of the kings"
+},
+"Acts.13.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤγαγεν τῷ Ἰσραὴλ σωτῆρα Ἰησοῦν",
+"basis": "statement that God brought the saviour"
+},
+"Acts.13.26a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἡμῖν ὁ λόγος ... ἐξαπεστάλη; κρίναντες ἐπλήρωσαν",
+"basis": "statement of Jerusalem's fulfilment of prophecy"
+},
+"Acts.13.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ δὲ θεὸς ἤγειρεν αὐτόν",
+"basis": "resurrection as fulfilled promise"
+},
+"Acts.13.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤγειρεν ... οὐκ εἶδεν διαφθοράν",
+"basis": "scriptural argument for resurrection"
+},
+"Acts.13.38a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἄφεσις ἁμαρτιῶν καταγγέλλεται; πᾶς ὁ πιστεύων δικαιοῦται",
+"basis": "proclamation of forgiveness and justification"
+},
+"Acts.13.40a": {
+"kind": "warning",
+"also": [],
+"marker": "βλέπετε οὖν μὴ ἐπέλθῃ",
+"basis": "warning with cited prophecy"
+},
+"Acts.13.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρεκάλουν; ἀντέλεγον",
+"basis": "narrated response"
+},
+"Acts.13.46a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ὑμῖν ἦν ἀναγκαῖον; οὐκ ἀξίους κρίνετε ἑαυτούς; στρεφόμεθα εἰς τὰ ἔθνη",
+"basis": "declaration of turning to the nations"
+},
+"Acts.13.48a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπίστευσαν ὅσοι ἦσαν τεταγμένοι",
+"basis": "narrated belief and expulsion"
+},
+"Acts.14.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπίστευσαν; διδόντι σημεῖα",
+"basis": "narrated mission at Iconium"
+},
+"Acts.14.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἀνάστηθι ἐπὶ τοὺς πόδας σου; ἥλατο",
+"basis": "narrated healing at Lystra"
+},
+"Acts.14.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οἱ θεοὶ ὁμοιωθέντες ἀνθρώποις κατέβησαν",
+"basis": "narrated acclamation and attempted sacrifice"
+},
+"Acts.14.14a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ὁμοιοπαθεῖς ἐσμεν; ἐπιστρέφειν ἐπὶ θεὸν ζῶντα",
+"basis": "apostles' disclaimer and call to turn to God"
+},
+"Acts.14.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἀμάρτυρον αὑτὸν ἀφῆκεν",
+"basis": "statement of God's witness in creation"
+},
+"Acts.14.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "λιθάσαντες; ἀναστάς",
+"basis": "narrated stoning of Paul"
+},
+"Acts.14.21a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "παρακαλοῦντες ἐμμένειν; δεῖ ἡμᾶς εἰσελθεῖν",
+"basis": "narrated strengthening of churches"
+},
+"Acts.14.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνήγγελλον ... ἤνοιξεν τοῖς ἔθνεσιν θύραν πίστεως",
+"basis": "narrated return and report"
+},
+"Acts.15.1a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Ἐὰν μὴ περιτμηθῆτε ... οὐ δύνασθε σωθῆναι",
+"basis": "narrated teaching of circumcision and dispute"
+},
+"Acts.15.3a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐκδιηγούμενοι; δεῖ περιτέμνειν αὐτούς",
+"basis": "narrated report and Pharisaic demand"
+},
+"Acts.15.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξελέξατο ὁ θεός; οὐθὲν διέκρινεν",
+"basis": "Peter states God's acceptance of the nations"
+},
+"Acts.15.10a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τί πειράζετε τὸν θεόν ...;; πιστεύομεν σωθῆναι",
+"basis": "rhetorical question against the yoke; salvation by grace"
+},
+"Acts.15.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξηγουμένων; Συμεὼν ἐξηγήσατο",
+"basis": "narrated testimonies and James' summary"
+},
+"Acts.15.15a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἀναστρέψω καὶ ἀνοικοδομήσω (first-person future of the Lord)",
+"basis": "cited divine commitment to rebuild David's tent"
+},
+"Acts.15.19a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "ἐγὼ κρίνω μὴ παρενοχλεῖν ... ἀπέχεσθαι",
+"basis": "James' judicial decision"
+},
+"Acts.15.22a": {
+"kind": "assertion",
+"also": [
+"greeting"
+],
+"marker": "ἔδοξε; χαίρειν; ἀνθρώποις παραδεδωκόσι",
+"basis": "narrated choice of envoys and letter opening"
+},
+"Acts.15.28a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "ἔδοξεν ... μηδὲν πλέον ἐπιτίθεσθαι ... ἀπέχεσθαι",
+"basis": "decree requiring abstentions"
+},
+"Acts.15.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπέδωκαν τὴν ἐπιστολήν; ἐχάρησαν",
+"basis": "narrated delivery"
+},
+"Acts.15.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο παροξυσμός",
+"basis": "narrated separation of Paul and Barnabas"
+},
+"Acts.16.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "περιέτεμεν αὐτόν",
+"basis": "narrated circumcision of Timothy"
+},
+"Acts.16.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρεδίδοσαν ... τὰ δόγματα; ἐστερεοῦντο",
+"basis": "narrated delivery of decrees"
+},
+"Acts.16.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "κωλυθέντες ὑπὸ τοῦ ἁγίου πνεύματος",
+"basis": "narrated guidance by the Spirit"
+},
+"Acts.16.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὅραμα ... ὤφθη; βοήθησον ἡμῖν",
+"basis": "narrated Macedonian vision"
+},
+"Acts.16.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀναχθέντες; ἥτις ἐστὶν πρώτη",
+"basis": "itinerary"
+},
+"Acts.16.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ κύριος διήνοιξεν τὴν καρδίαν; ἐβαπτίσθη",
+"basis": "narrated conversion of Lydia"
+},
+"Acts.16.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Παραγγέλλω σοι ... ἐξελθεῖν; ἐξῆλθεν",
+"basis": "narrated exorcism"
+},
+"Acts.16.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Οὗτοι οἱ ἄνθρωποι ἐκταράσσουσιν ἡμῶν τὴν πόλιν",
+"basis": "owners' accusation"
+},
+"Acts.16.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκέλευον ῥαβδίζειν; ἔβαλεν εἰς φυλακήν",
+"basis": "narrated beating and imprisonment"
+},
+"Acts.16.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὕμνουν τὸν θεόν; σεισμὸς ἐγένετο",
+"basis": "narrated earthquake"
+},
+"Acts.16.29a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "Πίστευσον ἐπὶ τὸν κύριον Ἰησοῦν, καὶ σωθήσῃ",
+"basis": "instruction to believe with promised salvation"
+},
+"Acts.16.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἀπέσταλκαν οἱ στρατηγοὶ ἵνα ἀπολυθῆτε",
+"basis": "report of the release order"
+},
+"Acts.16.37a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Δείραντες ἡμᾶς δημοσίᾳ ἀκατακρίτους; ἐξαγαγέτωσαν",
+"basis": "Paul's protest and demand"
+},
+"Acts.17.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "διελέξατο ... ὅτι τὸν χριστὸν ἔδει παθεῖν",
+"basis": "narrated reasoning at Thessalonica"
+},
+"Acts.17.5a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐθορύβουν; Οἱ τὴν οἰκουμένην ἀναστατώσαντες",
+"basis": "narrated riot and accusation"
+},
+"Acts.17.10a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "εὐγενέστεροι; ἀνακρίνοντες τὰς γραφάς",
+"basis": "narrated Beroean reception with commendation"
+},
+"Acts.17.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθον ... σαλεύοντες; λαβόντες ἐντολήν",
+"basis": "narrated flight to Athens"
+},
+"Acts.17.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρωξύνετο τὸ πνεῦμα αὐτοῦ; σπερμολόγος",
+"basis": "narrated provocation and philosophers' reaction"
+},
+"Acts.17.19a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Δυνάμεθα γνῶναι ...;; εἰς οὐδὲν ἕτερον ηὐκαίρουν",
+"basis": "narrated summons and narrator's comment"
+},
+"Acts.17.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "δεισιδαιμονεστέρους ὑμᾶς θεωρῶ; τοῦτο ἐγὼ καταγγέλλω ὑμῖν",
+"basis": "Paul's observation and announcement"
+},
+"Acts.17.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ θεὸς ὁ ποιήσας τὸν κόσμον ... οὐκ ... κατοικεῖ",
+"basis": "declaration on the creator God"
+},
+"Acts.17.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐποίησέν τε ἐξ ἑνὸς πᾶν ἔθνος",
+"basis": "declaration of God's ordering of nations"
+},
+"Acts.17.28a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐν αὐτῷ γὰρ ζῶμεν; οὐκ ὀφείλομεν νομίζειν",
+"basis": "statement with inference against idols"
+},
+"Acts.17.30a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "παραγγέλλει ... πάντας πανταχοῦ μετανοεῖν; μέλλει κρίνειν",
+"basis": "God's command to repent, grounded in coming judgement"
+},
+"Acts.17.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐχλεύαζον; ἐπίστευσαν",
+"basis": "narrated response at Athens"
+},
+"Acts.18.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὑρών; ἦσαν γὰρ σκηνοποιοί",
+"basis": "narrated arrival at Corinth"
+},
+"Acts.18.4a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Τὸ αἷμα ὑμῶν ἐπὶ τὴν κεφαλὴν ὑμῶν· καθαρὸς ἐγώ",
+"basis": "narrated testimony and Paul's renunciation"
+},
+"Acts.18.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "Κρίσπος ... ἐπίστευσεν",
+"basis": "narrated conversions"
+},
+"Acts.18.9a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "διότι ἐγώ εἰμι μετὰ σοῦ ... οὐδεὶς ἐπιθήσεταί σοι; Μὴ φοβοῦ",
+"basis": "the Lord's assurance of presence and protection"
+},
+"Acts.18.12a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Παρὰ τὸν νόμον ἀναπείθει οὗτος",
+"basis": "accusation before Gallio"
+},
+"Acts.18.14a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "κριτὴς ἐγὼ τούτων οὐ βούλομαι εἶναι",
+"basis": "Gallio's refusal to judge"
+},
+"Acts.18.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶχεν γὰρ εὐχήν",
+"basis": "narrated departure and vow"
+},
+"Acts.18.19a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Πάλιν ἀνακάμψω πρὸς ὑμᾶς τοῦ θεοῦ θέλοντος",
+"basis": "narrated visit with Paul's undertaking to return"
+},
+"Acts.18.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέβη; στηρίζων",
+"basis": "itinerary"
+},
+"Acts.18.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνὴρ λόγιος; ἐξέθεντο",
+"basis": "narrated instruction of Apollos"
+},
+"Acts.18.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπιδεικνὺς διὰ τῶν γραφῶν",
+"basis": "narrated ministry of Apollos"
+},
+"Acts.19.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Εἰ πνεῦμα ἅγιον ἐλάβετε ...;; Ἰωάννης ἐβάπτισεν βάπτισμα μετανοίας",
+"basis": "Paul's question and explanation"
+},
+"Acts.19.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβαπτίσθησαν; ἦλθε τὸ πνεῦμα",
+"basis": "narrated reception of the Spirit"
+},
+"Acts.19.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "διαλεγόμενος; ἀκοῦσαι τὸν λόγον",
+"basis": "narrated ministry at Ephesus"
+},
+"Acts.19.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Δυνάμεις ... ὁ θεὸς ἐποίει",
+"basis": "narrated miracles"
+},
+"Acts.19.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "Τὸν Ἰησοῦν γινώσκω ...; ὑμεῖς δὲ τίνες ἐστέ;",
+"basis": "narrated failure of the exorcists"
+},
+"Acts.19.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμεγαλύνετο τὸ ὄνομα; κατέκαιον",
+"basis": "narrated burning of books"
+},
+"Acts.19.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔθετο; δεῖ με καὶ Ῥώμην ἰδεῖν",
+"basis": "narrated resolve"
+},
+"Acts.19.23a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "κινδυνεύει ἡμῖν; οὐκ εἰσὶν θεοὶ οἱ διὰ χειρῶν γινόμενοι",
+"basis": "Demetrius alarms the craftsmen about their trade"
+},
+"Acts.19.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "Μεγάλη ἡ Ἄρτεμις Ἐφεσίων",
+"basis": "narrated riot"
+},
+"Acts.19.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη",
+"basis": "narrated confusion"
+},
+"Acts.19.35a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "νεωκόρον οὖσαν; δέον ἐστὶν ὑμᾶς κατεσταλμένους ὑπάρχειν",
+"basis": "town clerk calms the assembly"
+},
+"Acts.19.38a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "κινδυνεύομεν ἐγκαλεῖσθαι στάσεως",
+"basis": "town clerk warns of a riot charge"
+},
+"Acts.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν; ἐγένετο γνώμης",
+"basis": "itinerary"
+},
+"Acts.20.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνείπετο; ἐξεπλεύσαμεν",
+"basis": "list and itinerary"
+},
+"Acts.20.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔπεσεν ... καὶ ἤρθη νεκρός",
+"basis": "narrated fall of Eutychus"
+},
+"Acts.20.10a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Μὴ θορυβεῖσθε, ἡ γὰρ ψυχὴ αὐτοῦ ἐν αὐτῷ ἐστιν; ἤγαγον ζῶντα",
+"basis": "narrated restoration of Eutychus"
+},
+"Acts.20.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "κεκρίκει; ἔσπευδεν",
+"basis": "itinerary"
+},
+"Acts.20.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑμεῖς ἐπίστασθε ... πῶς μεθ’ ὑμῶν ... ἐγενόμην",
+"basis": "Paul's review of his ministry"
+},
+"Acts.20.22a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "δεσμὰ καὶ θλίψεις με μένουσιν; οὐδενὸς λόγου ποιοῦμαι",
+"basis": "Paul's resolve facing foretold bonds"
+},
+"Acts.20.25a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "οὐκέτι ὄψεσθε τὸ πρόσωπόν μου; καθαρός εἰμι",
+"basis": "foretells final parting; declares himself clean"
+},
+"Acts.20.28a": {
+"kind": "command",
+"also": [],
+"marker": "προσέχετε ἑαυτοῖς ... ποιμαίνειν",
+"basis": "exhortation to shepherd the church"
+},
+"Acts.20.29a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "εἰσελεύσονται ... λύκοι βαρεῖς; διὸ γρηγορεῖτε",
+"basis": "foretells false teachers; command to watch"
+},
+"Acts.20.32a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "παρατίθεμαι ὑμᾶς τῷ θεῷ (performative commendation)",
+"basis": "committal of the elders to God"
+},
+"Acts.20.33a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀργυρίου ... οὐδενὸς ἐπεθύμησα; δεῖ ἀντιλαμβάνεσθαι; Μακάριόν ἐστιν",
+"basis": "his example and duty to help the weak"
+},
+"Acts.20.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "προσηύξατο; κλαυθμὸς ἐγένετο",
+"basis": "narrated farewell"
+},
+"Acts.21.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤλθομεν",
+"basis": "itinerary"
+},
+"Acts.21.4a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "ἔλεγον διὰ τοῦ πνεύματος μὴ ἐπιβαίνειν",
+"basis": "narrated warning at Tyre"
+},
+"Acts.21.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "θυγατέρες τέσσαρες παρθένοι προφητεύουσαι",
+"basis": "narrated stay with Philip"
+},
+"Acts.21.10a": {
+"kind": "prediction",
+"also": [],
+"marker": "Τάδε λέγει τὸ πνεῦμα ... δήσουσιν ... παραδώσουσιν (future)",
+"basis": "Agabus' prophecy of Paul's binding"
+},
+"Acts.21.12a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἑτοίμως ἔχω ... ἀποθανεῖν; Τοῦ κυρίου τὸ θέλημα γινέσθω",
+"basis": "Paul's readiness to die; submission to the Lord's will"
+},
+"Acts.21.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνεβαίνομεν; ἀπεδέξαντο",
+"basis": "narrated arrival in Jerusalem"
+},
+"Acts.21.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξηγεῖτο ... ὧν ἐποίησεν ὁ θεός",
+"basis": "narrated report to James"
+},
+"Acts.21.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "πόσαι μυριάδες εἰσίν; κατηχήθησαν δὲ περὶ σοῦ",
+"basis": "elders report rumours about Paul"
+},
+"Acts.21.23a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "τοῦτο οὖν ποίησον; φυλάσσεσθαι αὐτούς",
+"basis": "elders' instruction to Paul"
+},
+"Acts.21.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἁγνισθεὶς εἰσῄει εἰς τὸ ἱερόν",
+"basis": "narrated purification"
+},
+"Acts.21.27a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὗτός ἐστιν ὁ ἄνθρωπος ὁ κατὰ τοῦ λαοῦ ... διδάσκων; κεκοίνωκεν",
+"basis": "accusation by Jews from Asia"
+},
+"Acts.21.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκινήθη ἡ πόλις; ἐπαύσαντο τύπτοντες",
+"basis": "narrated riot"
+},
+"Acts.21.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκέλευσε δεθῆναι; Αἶρε αὐτόν",
+"basis": "narrated arrest by the tribune"
+},
+"Acts.21.37a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος;; Ἐγὼ ἄνθρωπος μέν εἰμι Ἰουδαῖος",
+"basis": "Paul identifies himself"
+},
+"Acts.22.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἀκούσατέ μου τῆς ... ἀπολογίας",
+"basis": "Paul asks a hearing"
+},
+"Acts.22.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος",
+"basis": "autobiographical statement"
+},
+"Acts.22.6a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγώ εἰμι Ἰησοῦς ὁ Ναζωραῖος",
+"basis": "recounted self-identification of Jesus"
+},
+"Acts.22.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "τὴν δὲ φωνὴν οὐκ ἤκουσαν; πορεύου εἰς Δαμασκόν",
+"basis": "recounted aftermath and instruction"
+},
+"Acts.22.12a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "προεχειρίσατό σε; ἔσῃ μάρτυς; βάπτισαι",
+"basis": "Ananias' announcement of Paul's calling"
+},
+"Acts.22.17a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "Σπεῦσον καὶ ἔξελθε; οὐ παραδέξονται",
+"basis": "recounted command to leave Jerusalem"
+},
+"Acts.22.19a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "Πορεύου, ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε",
+"basis": "the Lord's commitment to send Paul to the nations"
+},
+"Acts.22.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Αἶρε ἀπὸ τῆς γῆς τὸν τοιοῦτον, οὐ γὰρ καθῆκεν αὐτὸν ζῆν",
+"basis": "narrated outcry and scourging order"
+},
+"Acts.22.25a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Εἰ ἄνθρωπον Ῥωμαῖον ... ἔξεστιν ὑμῖν μαστίζειν;",
+"basis": "Paul invokes citizenship by question"
+},
+"Acts.22.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκέλευσεν συνελθεῖν",
+"basis": "narrated summons of the Sanhedrin"
+},
+"Acts.23.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "πάσῃ συνειδήσει ἀγαθῇ πεπολίτευμαι",
+"basis": "Paul's declaration of good conscience"
+},
+"Acts.23.3a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "Τύπτειν σε μέλλει ὁ θεός, τοῖχε κεκονιαμένε",
+"basis": "Paul's threat of divine judgement and charge against the high priest"
+},
+"Acts.23.4a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Οὐκ ᾔδειν; Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς",
+"basis": "Paul's apology citing the prohibition"
+},
+"Acts.23.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγὼ Φαρισαῖός εἰμι; περὶ ἐλπίδος ... κρίνομαι",
+"basis": "Paul's self-declaration before the council"
+},
+"Acts.23.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο στάσις; Σαδδουκαῖοι λέγουσιν μὴ εἶναι ἀνάστασιν",
+"basis": "narrated split with explanatory aside"
+},
+"Acts.23.9a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Οὐδὲν κακὸν εὑρίσκομεν ἐν τῷ ἀνθρώπῳ τούτῳ",
+"basis": "Pharisaic scribes' finding of no fault"
+},
+"Acts.23.11a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "Θάρσει; οὕτω σε δεῖ καὶ εἰς Ῥώμην μαρτυρῆσαι",
+"basis": "the Lord encourages Paul and foretells Rome"
+},
+"Acts.23.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνεθεμάτισαν ἑαυτούς",
+"basis": "narrated oath-bound plot"
+},
+"Acts.23.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπήγγειλεν τῷ Παύλῳ",
+"basis": "narrated discovery of the plot"
+},
+"Acts.23.20a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Οἱ Ἰουδαῖοι συνέθεντο; σὺ οὖν μὴ πεισθῇς αὐτοῖς",
+"basis": "nephew's report and plea"
+},
+"Acts.23.23a": {
+"kind": "command",
+"also": [],
+"marker": "Ἑτοιμάσατε στρατιώτας διακοσίους",
+"basis": "tribune's order for an escort"
+},
+"Acts.23.25a": {
+"kind": "greeting",
+"also": [
+"assertion"
+],
+"marker": "Κλαύδιος Λυσίας τῷ κρατίστῳ ἡγεμόνι Φήλικι χαίρειν",
+"basis": "letter opening greeting"
+},
+"Acts.23.27a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "μηδὲν ... ἄξιον θανάτου ἢ δεσμῶν ἔχοντα ἔγκλημα",
+"basis": "Lysias' finding of no capital charge"
+},
+"Acts.23.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔπεμψα πρὸς σέ, παραγγείλας καὶ τοῖς κατηγόροις",
+"basis": "Lysias reports the transfer"
+},
+"Acts.23.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤγαγον; ἀναδόντες τὴν ἐπιστολήν",
+"basis": "narrated transfer to Caesarea"
+},
+"Acts.23.34a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Διακούσομαί σου",
+"basis": "narrated reception with Felix's undertaking to hear"
+},
+"Acts.24.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνεφάνισαν τῷ ἡγεμόνι",
+"basis": "narrated arrival of accusers"
+},
+"Acts.24.2a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Πολλῆς εἰρήνης τυγχάνοντες διὰ σοῦ; παρακαλῶ ἀκοῦσαί σε",
+"basis": "Tertullus' flattering exordium"
+},
+"Acts.24.5a": {
+"kind": "verdict",
+"also": [],
+"marker": "εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν",
+"basis": "Tertullus' charge against Paul"
+},
+"Acts.24.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ πλείους εἰσίν μοι ἡμέραι; οὔτε ... εὗρόν με",
+"basis": "Paul's defence of his conduct"
+},
+"Acts.24.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁμολογῶ ... λατρεύω τῷ πατρῴῳ θεῷ",
+"basis": "Paul's confession of faith and hope"
+},
+"Acts.24.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὗρόν με ἡγνισμένον",
+"basis": "Paul's account of the temple incident"
+},
+"Acts.24.22a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἀνεβάλετο; διαγνώσομαι τὰ καθ’ ὑμᾶς",
+"basis": "narrated adjournment"
+},
+"Acts.24.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔμφοβος γενόμενος; ἐλπίζων ὅτι χρήματα δοθήσεται",
+"basis": "narrated hearings before Felix"
+},
+"Acts.24.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέλιπε τὸν Παῦλον δεδεμένον",
+"basis": "narrated transition to Festus"
+},
+"Acts.25.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνέδραν ποιοῦντες",
+"basis": "narrated plot under Festus"
+},
+"Acts.25.4a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "κατηγορείτωσαν αὐτοῦ (third-person imperative)",
+"basis": "Festus directs the accusers to Caesarea"
+},
+"Acts.25.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἴσχυον ἀποδεῖξαι; οὔτε ... τι ἥμαρτον",
+"basis": "narrated hearing and Paul's denial"
+},
+"Acts.25.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδὲν ἠδίκηκα; Καίσαρα ἐπικαλοῦμαι",
+"basis": "Paul's defence and appeal to Caesar"
+},
+"Acts.25.12a": {
+"kind": "verdict",
+"also": [],
+"marker": "Καίσαρα ἐπικέκλησαι, ἐπὶ Καίσαρα πορεύσῃ",
+"basis": "Festus' ruling on the appeal"
+},
+"Acts.25.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔστιν ἔθος Ῥωμαίοις",
+"basis": "Festus recounts the case"
+},
+"Acts.25.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ζητήματα δέ τινα ... εἶχον",
+"basis": "Festus describes the charges"
+},
+"Acts.25.22a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ἐβουλόμην; Αὔριον ἀκούσῃ αὐτοῦ",
+"basis": "Agrippa's wish and Festus' undertaking"
+},
+"Acts.25.23a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "μηδὲν ἄξιον αὐτὸν θανάτου πεπραχέναι",
+"basis": "Festus' finding before Agrippa"
+},
+"Acts.25.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀσφαλές τι γράψαι ... οὐκ ἔχω",
+"basis": "Festus explains the hearing"
+},
+"Acts.26.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἥγημαι ἐμαυτὸν μακάριον; δέομαι ... ἀκοῦσαί μου",
+"basis": "Paul's exordium"
+},
+"Acts.26.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔζησα Φαρισαῖος",
+"basis": "Paul's former life"
+},
+"Acts.26.6a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἕστηκα κρινόμενος; τί ἄπιστον κρίνεται ...;",
+"basis": "Paul declares he is tried for the hope"
+},
+"Acts.26.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδοξα ἐμαυτῷ ... ἐναντία πρᾶξαι",
+"basis": "Paul recounts his persecuting"
+},
+"Acts.26.12a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις",
+"basis": "recounted Damascus encounter"
+},
+"Acts.26.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἀνάστηθι; προχειρίσασθαί σε; ἐξαιρούμενός σε ... ἀποστέλλω σε",
+"basis": "Jesus' commission of Paul with promised rescue"
+},
+"Acts.26.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἐγενόμην ἀπειθής",
+"basis": "Paul's obedience and proclamation"
+},
+"Acts.26.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδὲν ἐκτὸς λέγων ὧν τε οἱ προφῆται ἐλάλησαν",
+"basis": "Paul declares his message agrees with prophets"
+},
+"Acts.26.24a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Μαίνῃ, Παῦλε; Οὐ μαίνομαι ... ἀληθείας ... ῥήματα",
+"basis": "Festus' charge and Paul's denial"
+},
+"Acts.26.27a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "πιστεύεις, βασιλεῦ Ἀγρίππα ...;; εὐξαίμην ἂν τῷ θεῷ",
+"basis": "Paul's question and wish-prayer"
+},
+"Acts.26.30a": {
+"kind": "verdict",
+"also": [],
+"marker": "Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον",
+"basis": "officials' finding of innocence"
+},
+"Acts.27.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρεδίδουν",
+"basis": "travel narrative"
+},
+"Acts.27.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "φιλανθρώπως ... χρησάμενος",
+"basis": "travel narrative"
+},
+"Acts.27.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑπεπλεύσαμεν; κατήλθομεν",
+"basis": "travel narrative"
+},
+"Acts.27.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤλθομεν",
+"basis": "travel narrative"
+},
+"Acts.27.9a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "θεωρῶ ὅτι μετὰ ὕβρεως καὶ πολλῆς ζημίας ... μέλλειν ἔσεσθαι",
+"basis": "Paul's warning of loss"
+},
+"Acts.27.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔθεντο βουλήν",
+"basis": "narrated decision to sail"
+},
+"Acts.27.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔβαλεν ... ἄνεμος τυφωνικός",
+"basis": "narrated storm"
+},
+"Acts.27.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "περιῃρεῖτο ἐλπὶς πᾶσα",
+"basis": "narrated despair"
+},
+"Acts.27.21a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "ἀποβολὴ γὰρ ψυχῆς οὐδεμία ἔσται; εὐθυμεῖν",
+"basis": "Paul's assurance that no life will be lost"
+},
+"Acts.27.23a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "Καίσαρί σε δεῖ παραστῆναι; κεχάρισταί σοι ὁ θεός",
+"basis": "reported angelic oracle of rescue"
+},
+"Acts.27.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "βολίσαντες εὗρον",
+"basis": "narrated soundings"
+},
+"Acts.27.30a": {
+"kind": "warning",
+"also": [],
+"marker": "Ἐὰν μὴ οὗτοι μείνωσιν ... σωθῆναι οὐ δύνασθε",
+"basis": "Paul's conditional warning"
+},
+"Acts.27.33a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "παρακαλῶ ὑμᾶς μεταλαβεῖν τροφῆς; οὐδενὸς ... θρὶξ ... ἀπολεῖται",
+"basis": "exhortation to eat with assurance"
+},
+"Acts.27.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὐχαρίστησεν τῷ θεῷ; ἤμεθα ... διακόσιαι ἑβδομήκοντα ἕξ",
+"basis": "narrated meal"
+},
+"Acts.27.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπέκειλαν τὴν ναῦν",
+"basis": "narrated grounding"
+},
+"Acts.27.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο πάντας διασωθῆναι",
+"basis": "narrated rescue"
+},
+"Acts.28.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἡ νῆσος καλεῖται; παρεῖχον",
+"basis": "narrated landing at Malta"
+},
+"Acts.28.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Πάντως φονεύς ἐστιν; θεὸν αὐτὸν εἶναι",
+"basis": "narrated viper and islanders' changing judgements"
+},
+"Acts.28.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἰάσατο αὐτόν",
+"basis": "narrated healings"
+},
+"Acts.28.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰς τὴν Ῥώμην ἤλθαμεν",
+"basis": "travel narrative"
+},
+"Acts.28.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὐχαριστήσας τῷ θεῷ ἔλαβε θάρσος",
+"basis": "narrated welcome"
+},
+"Acts.28.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐδὲν ἐναντίον ποιήσας; ἕνεκεν ... τῆς ἐλπίδος",
+"basis": "Paul's account to Roman Jews"
+},
+"Acts.28.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὔτε γράμματα ... ἐδεξάμεθα",
+"basis": "leaders' reply"
+},
+"Acts.28.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "διαμαρτυρόμενος; ἐπείθοντο; ἠπίστουν",
+"basis": "narrated day of testimony"
+},
+"Acts.28.25a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "Καλῶς τὸ πνεῦμα ... ἐλάλησεν; ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε",
+"basis": "Paul applies Isaiah's judgement to his hearers"
+},
+"Acts.28.28a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "τοῖς ἔθνεσιν ἀπεστάλη τὸ σωτήριον; αὐτοὶ καὶ ἀκούσονται",
+"basis": "declaration of salvation sent to the nations"
+},
+"Acts.28.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνέμεινεν; κηρύσσων",
+"basis": "closing summary"
+},
+"Rom.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Παῦλος δοῦλος ... ὃ προεπηγγείλατο",
+"basis": "self-identification and statement of the gospel's promise"
+},
+"Rom.1.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "τοῦ γενομένου ... τοῦ ὁρισθέντος υἱοῦ θεοῦ",
+"basis": "statement of the Son's descent and designation"
+},
+"Rom.1.5a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "ἐλάβομεν χάριν; χάρις ὑμῖν καὶ εἰρήνη",
+"basis": "apostolic commission and greeting"
+},
+"Rom.1.8a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "εὐχαριστῶ τῷ θεῷ μου",
+"basis": "thanksgiving for the Romans' faith"
+},
+"Rom.1.9a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "μάρτυς γάρ μού ἐστιν ὁ θεός; δεόμενος",
+"basis": "oath-like attestation of unceasing prayer"
+},
+"Rom.1.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπιποθῶ γὰρ ἰδεῖν ὑμᾶς",
+"basis": "Paul states his longing to visit"
+},
+"Rom.1.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "προεθέμην ἐλθεῖν ... καὶ ἐκωλύθην",
+"basis": "Paul reports his hindered plans"
+},
+"Rom.1.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὀφειλέτης εἰμί; πρόθυμον",
+"basis": "Paul declares his obligation and eagerness"
+},
+"Rom.1.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "δύναμις γὰρ θεοῦ ἐστιν εἰς σωτηρίαν",
+"basis": "thesis of the letter"
+},
+"Rom.1.18a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Ἀποκαλύπτεται γὰρ ὀργὴ θεοῦ; ἀναπολογήτους",
+"basis": "statement of revealed wrath"
+},
+"Rom.1.21a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐχ ὡς θεὸν ἐδόξασαν; ἐμωράνθησαν",
+"basis": "indictment of humanity's suppression of God"
+},
+"Rom.1.24a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "παρέδωκεν αὐτοὺς ὁ θεός; ὅς ἐστιν εὐλογητὸς ... ἀμήν",
+"basis": "God's handing over, with doxology"
+},
+"Rom.1.26a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "παρέδωκεν ... εἰς πάθη ἀτιμίας; παρὰ φύσιν; ἀσχημοσύνην",
+"basis": "judgement on unnatural relations"
+},
+"Rom.1.28a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "εἰς ἀδόκιμον νοῦν; πεπληρωμένους πάσῃ ἀδικίᾳ",
+"basis": "vice list as judgement"
+},
+"Rom.1.32a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἄξιοι θανάτου εἰσίν",
+"basis": "pronounces such practisers worthy of death"
+},
+"Rom.2.1a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "ἀναπολόγητος εἶ, ὦ ἄνθρωπε; σεαυτὸν κατακρίνεις",
+"basis": "judgement on the one who judges"
+},
+"Rom.2.4a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "ἢ ... καταφρονεῖς;; θησαυρίζεις σεαυτῷ ὀργήν",
+"basis": "warning of stored-up wrath"
+},
+"Rom.2.6a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ὃς ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ (future)",
+"basis": "statement of judgement by works"
+},
+"Rom.2.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπολοῦνται; κριθήσονται; δικαιωθήσονται",
+"basis": "principle of judgement by law"
+},
+"Rom.2.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἑαυτοῖς εἰσιν νόμος; κρίνει ὁ θεὸς τὰ κρυπτά",
+"basis": "the law written on hearts"
+},
+"Rom.2.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εἰ δὲ σὺ Ἰουδαῖος ἐπονομάζῃ",
+"basis": "protasis describing the interlocutor's claims"
+},
+"Rom.2.21a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "ὁ οὖν διδάσκων ἕτερον σεαυτὸν οὐ διδάσκεις;; βλασφημεῖται",
+"basis": "rhetorical questions exposing inconsistency"
+},
+"Rom.2.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "Περιτομὴ μὲν γὰρ ὠφελεῖ ἐὰν νόμον πράσσῃς",
+"basis": "conditional value of circumcision"
+},
+"Rom.2.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ γὰρ ὁ ἐν τῷ φανερῷ Ἰουδαῖός ἐστιν",
+"basis": "definition of the true Jew"
+},
+"Rom.3.1a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Τί οὖν τὸ περισσὸν τοῦ Ἰουδαίου;; πολύ",
+"basis": "question and answer on Jewish advantage"
+},
+"Rom.3.3a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "μὴ ... καταργήσει;; μὴ γένοιτο· γινέσθω δὲ ὁ θεὸς ἀληθής",
+"basis": "rejected question affirming God's faithfulness"
+},
+"Rom.3.5a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "μὴ ἄδικος ὁ θεός ...;; μὴ γένοιτο; ὧν τὸ κρίμα ἔνδικόν ἐστιν",
+"basis": "rejected objections; condemnation of slanderers"
+},
+"Rom.3.9a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "προεχόμεθα; οὐ πάντως",
+"basis": "question answered: all under sin"
+},
+"Rom.3.10a": {
+"kind": "verdict",
+"also": [],
+"marker": "Οὐκ ἔστιν δίκαιος οὐδὲ εἷς",
+"basis": "scriptural verdict of universal unrighteousness"
+},
+"Rom.3.13a": {
+"kind": "verdict",
+"also": [],
+"marker": "τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν; οὐκ ἔστιν φόβος θεοῦ",
+"basis": "continued scriptural indictment"
+},
+"Rom.3.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐ δικαιωθήσεται πᾶσα σάρξ",
+"basis": "law silences all"
+},
+"Rom.3.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "Νυνὶ δὲ χωρὶς νόμου δικαιοσύνη θεοῦ πεφανέρωται",
+"basis": "announcement of God's righteousness revealed"
+},
+"Rom.3.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "πάντες γὰρ ἥμαρτον; δικαιούμενοι δωρεάν",
+"basis": "universal sin and free justification"
+},
+"Rom.3.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὃν προέθετο ὁ θεὸς ἱλαστήριον",
+"basis": "statement of the atonement"
+},
+"Rom.3.27a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Ποῦ οὖν ἡ καύχησις; ἐξεκλείσθη; λογιζόμεθα",
+"basis": "boasting excluded; justification by faith"
+},
+"Rom.3.29a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "ἢ Ἰουδαίων ὁ θεὸς μόνον;; εἷς ὁ θεός; μὴ γένοιτο",
+"basis": "God of all; faith establishes law"
+},
+"Rom.4.1a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Τί οὖν ἐροῦμεν ...;; Ἐπίστευσεν δὲ Ἀβραάμ",
+"basis": "question on Abraham answered from scripture"
+},
+"Rom.4.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "λογίζεται ἡ πίστις αὐτοῦ εἰς δικαιοσύνην",
+"basis": "faith reckoned as righteousness"
+},
+"Rom.4.6a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "Δαυὶδ λέγει τὸν μακαρισμόν; Μακάριοι ὧν ἀφέθησαν",
+"basis": "David's macarism cited"
+},
+"Rom.4.9a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Ὁ μακαρισμὸς οὖν οὗτος ἐπὶ τὴν περιτομήν ...;; οὐκ ἐν περιτομῇ",
+"basis": "faith reckoned before circumcision"
+},
+"Rom.4.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "σημεῖον ἔλαβεν περιτομῆς, σφραγῖδα",
+"basis": "Abraham father of all believers"
+},
+"Rom.4.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐ γὰρ διὰ νόμου ἡ ἐπαγγελία",
+"basis": "promise through faith not law"
+},
+"Rom.4.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "Διὰ τοῦτο ἐκ πίστεως, ἵνα κατὰ χάριν",
+"basis": "promise secure to all the seed"
+},
+"Rom.4.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρ’ ἐλπίδα ἐπ’ ἐλπίδι ἐπίστευσεν",
+"basis": "description of Abraham's faith"
+},
+"Rom.4.22a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "οὐκ ἐγράφη δὲ δι’ αὐτὸν μόνον ... οἷς μέλλει λογίζεσθαι",
+"basis": "scripture written for us; righteousness to be reckoned"
+},
+"Rom.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰρήνην ἔχομεν πρὸς τὸν θεόν",
+"basis": "statement of peace with God"
+},
+"Rom.5.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "καυχώμεθα ἐν ταῖς θλίψεσιν; ἡ ἐλπὶς οὐ καταισχύνει",
+"basis": "boasting in afflictions"
+},
+"Rom.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "Χριστὸς ... ὑπὲρ ἀσεβῶν ἀπέθανεν",
+"basis": "God's love shown in Christ's death"
+},
+"Rom.5.9a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "σωθησόμεθα δι’ αὐτοῦ ἀπὸ τῆς ὀργῆς (future)",
+"basis": "a fortiori assurance of future salvation"
+},
+"Rom.5.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "δι’ ἑνὸς ἀνθρώπου ἡ ἁμαρτία εἰς τὸν κόσμον εἰσῆλθεν",
+"basis": "sin and death through Adam"
+},
+"Rom.5.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐχ ὡς τὸ παράπτωμα, οὕτως καὶ τὸ χάρισμα",
+"basis": "contrast of trespass and gift"
+},
+"Rom.5.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰς δικαίωσιν ζωῆς; δίκαιοι κατασταθήσονται",
+"basis": "conclusion of the Adam-Christ comparison"
+},
+"Rom.5.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑπερεπερίσσευσεν ἡ χάρις",
+"basis": "law, sin and abounding grace"
+},
+"Rom.6.1a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "ἐπιμένωμεν τῇ ἁμαρτίᾳ ...;; μὴ γένοιτο",
+"basis": "rejected question about continuing in sin"
+},
+"Rom.6.3a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἢ ἀγνοεῖτε ὅτι ...;; συνετάφημεν",
+"basis": "baptism into Christ's death"
+},
+"Rom.6.5a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἀλλὰ καὶ τῆς ἀναστάσεως ἐσόμεθα",
+"basis": "union with Christ in death and resurrection"
+},
+"Rom.6.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "συζήσομεν; λογίζεσθε ἑαυτούς",
+"basis": "statement with call to reckon oneself dead to sin"
+},
+"Rom.6.12a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "Μὴ οὖν βασιλευέτω ἡ ἁμαρτία; παραστήσατε",
+"basis": "prohibition and command on the use of members"
+},
+"Rom.6.15a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "ἁμαρτήσωμεν ...;; μὴ γένοιτο; χάρις δὲ τῷ θεῷ",
+"basis": "rejected question; thanksgiving for obedience"
+},
+"Rom.6.19a": {
+"kind": "command",
+"also": [],
+"marker": "παραστήσατε τὰ μέλη ὑμῶν δοῦλα τῇ δικαιοσύνῃ",
+"basis": "command to present members to righteousness"
+},
+"Rom.6.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος",
+"basis": "wages of sin and gift of God"
+},
+"Rom.7.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἢ ἀγνοεῖτε ...;; ἡ γὰρ ὕπανδρος γυνή",
+"basis": "legal illustration"
+},
+"Rom.7.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐθανατώθητε τῷ νόμῳ",
+"basis": "believers released from the law"
+},
+"Rom.7.7a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "ὁ νόμος ἁμαρτία; μὴ γένοιτο",
+"basis": "rejected question; law reveals sin"
+},
+"Rom.7.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἡ ἁμαρτία ἀνέζησεν; ὁ μὲν νόμος ἅγιος",
+"basis": "the commandment and death; holiness of law"
+},
+"Rom.7.13a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Τὸ οὖν ἀγαθὸν ἐμοὶ ἐγένετο θάνατος; μὴ γένοιτο",
+"basis": "rejected question; sin shown as sin"
+},
+"Rom.7.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ νόμος πνευματικός ἐστιν· ἐγὼ δὲ σάρκινός εἰμι",
+"basis": "the divided self"
+},
+"Rom.7.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ οἰκεῖ ἐν ἐμοί ... ἀγαθόν",
+"basis": "indwelling sin"
+},
+"Rom.7.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εὑρίσκω ἄρα τὸν νόμον",
+"basis": "law of sin in the members"
+},
+"Rom.7.24a": {
+"kind": "lament",
+"also": [
+"prayer_praise"
+],
+"marker": "ταλαίπωρος ἐγὼ ἄνθρωπος· τίς με ῥύσεται;; χάρις τῷ θεῷ",
+"basis": "cry of wretchedness answered by thanksgiving"
+},
+"Rom.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐδὲν ἄρα νῦν κατάκριμα",
+"basis": "no condemnation in Christ"
+},
+"Rom.8.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέκρινε τὴν ἁμαρτίαν ἐν τῇ σαρκί",
+"basis": "God's sending of the Son"
+},
+"Rom.8.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὸ γὰρ φρόνημα τῆς σαρκὸς θάνατος",
+"basis": "mind of flesh and Spirit"
+},
+"Rom.8.9a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ὑμεῖς δὲ οὐκ ἐστὲ ἐν σαρκί; ζῳοποιήσει",
+"basis": "indwelling Spirit and future life"
+},
+"Rom.8.12a": {
+"kind": "warning",
+"also": [
+"promise"
+],
+"marker": "εἰ ... κατὰ σάρκα ζῆτε μέλλετε ἀποθνῄσκειν ... ζήσεσθε",
+"basis": "conditional warning and promise"
+},
+"Rom.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὗτοι υἱοί εἰσιν θεοῦ; κληρονόμοι",
+"basis": "statement of adoption and inheritance"
+},
+"Rom.8.18a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "οὐκ ἄξια τὰ παθήματα; ἡ κτίσις ἐλευθερωθήσεται",
+"basis": "present suffering and coming glory"
+},
+"Rom.8.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "στενάζομεν; τῇ γὰρ ἐλπίδι ἐσώθημεν",
+"basis": "believers' groaning and hope"
+},
+"Rom.8.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὸ πνεῦμα ὑπερεντυγχάνει",
+"basis": "the Spirit's intercession"
+},
+"Rom.8.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "πάντα συνεργεῖ εἰς ἀγαθόν; οὓς προέγνω, καὶ προώρισεν",
+"basis": "chain of God's saving purpose"
+},
+"Rom.8.31a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "εἰ ὁ θεὸς ὑπὲρ ἡμῶν, τίς καθ’ ἡμῶν;",
+"basis": "rhetorical questions affirming security"
+},
+"Rom.8.35a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τίς ἡμᾶς χωρίσει ...;; ὑπερνικῶμεν",
+"basis": "rhetorical question answered by conquest"
+},
+"Rom.8.38a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "πέπεισμαι ὅτι ... οὐδὲ ... δυνήσεται ἡμᾶς χωρίσαι",
+"basis": "declared conviction of inseparable love"
+},
+"Rom.9.1a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "λύπη μοί ἐστιν μεγάλη καὶ ἀδιάλειπτος ὀδύνη; Ἀλήθειαν λέγω",
+"basis": "attested grief for his kin"
+},
+"Rom.9.4a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ὧν ἡ υἱοθεσία ...; θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας· ἀμήν",
+"basis": "Israel's privileges, closing in doxology"
+},
+"Rom.9.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ",
+"basis": "God's word has not failed"
+},
+"Rom.9.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐρρέθη αὐτῇ; Τὸν Ἰακὼβ ἠγάπησα",
+"basis": "election illustrated by Jacob and Esau"
+},
+"Rom.9.14a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "μὴ ἀδικία παρὰ τῷ θεῷ; μὴ γένοιτο",
+"basis": "rejected charge; mercy depends on God"
+},
+"Rom.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "λέγει γὰρ ἡ γραφὴ τῷ Φαραώ; ὃν θέλει ἐλεεῖ",
+"basis": "scripture on Pharaoh and conclusion"
+},
+"Rom.9.19a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "σὺ τίς εἶ ὁ ἀνταποκρινόμενος τῷ θεῷ;",
+"basis": "rebuttal by rhetorical questions (potter image)"
+},
+"Rom.9.22a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "εἰ δὲ θέλων ὁ θεός ... (unfinished conditional)",
+"basis": "rhetorical conditional on vessels of wrath and mercy"
+},
+"Rom.9.25a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "Καλέσω τὸν οὐ λαόν μου λαόν μου (first-person future)",
+"basis": "cited divine commitment to call a people"
+},
+"Rom.9.27a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "τὸ ὑπόλειμμα σωθήσεται",
+"basis": "cited prophecy of the remnant"
+},
+"Rom.9.30a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἔθνη ... κατέλαβεν δικαιοσύνην; Ἰσραὴλ ... οὐκ ἔφθασεν",
+"basis": "nations attained, Israel stumbled"
+},
+"Rom.10.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἡ δέησις ... εἰς σωτηρίαν; ζῆλον θεοῦ ἔχουσιν ἀλλ’ οὐ κατ’ ἐπίγνωσιν",
+"basis": "Paul's prayer and assessment of Israel"
+},
+"Rom.10.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "τέλος γὰρ νόμου Χριστός",
+"basis": "Christ the end of the law"
+},
+"Rom.10.6a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Μὴ εἴπῃς ἐν τῇ καρδίᾳ σου; Ἐγγύς σου τὸ ῥῆμά ἐστιν",
+"basis": "righteousness of faith speaks: the word is near"
+},
+"Rom.10.9a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἐὰν ὁμολογήσῃς ... σωθήσῃ",
+"basis": "conditional assurance of salvation"
+},
+"Rom.10.14a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Πῶς οὖν ἐπικαλέσωνται ...;; ἡ πίστις ἐξ ἀκοῆς",
+"basis": "chain of rhetorical questions"
+},
+"Rom.10.18a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "μὴ οὐκ ἤκουσαν; μενοῦνγε",
+"basis": "questions answered from scripture"
+},
+"Rom.11.1a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; μὴ γένοιτο",
+"basis": "rejected question; remnant precedent"
+},
+"Rom.11.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "λεῖμμα κατ’ ἐκλογὴν χάριτος γέγονεν",
+"basis": "remnant by grace"
+},
+"Rom.11.7a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "οἱ δὲ λοιποὶ ἐπωρώθησαν; Γενηθήτω ἡ τράπεζα αὐτῶν εἰς παγίδα",
+"basis": "hardening, with cited imprecation"
+},
+"Rom.11.11a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "μὴ ἔπταισαν ἵνα πέσωσιν; μὴ γένοιτο",
+"basis": "rejected question; salvation to the nations"
+},
+"Rom.11.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὴν διακονίαν μου δοξάζω",
+"basis": "Paul's ministry aimed at his kin"
+},
+"Rom.11.16a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ κατακαυχῶ τῶν κλάδων",
+"basis": "olive tree: prohibition of boasting"
+},
+"Rom.11.19a": {
+"kind": "warning",
+"also": [
+"prohibition"
+],
+"marker": "μὴ ὑψηλὰ φρόνει, ἀλλὰ φοβοῦ; οὐδὲ σοῦ φείσεται",
+"basis": "warning to the grafted branch"
+},
+"Rom.11.22a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "ἐπεὶ καὶ σὺ ἐκκοπήσῃ; ἐγκεντρισθήσονται",
+"basis": "kindness and severity; conditional threat and future grafting"
+},
+"Rom.11.25a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται",
+"basis": "disclosed mystery of Israel's salvation"
+},
+"Rom.11.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀμεταμέλητα γὰρ τὰ χαρίσματα",
+"basis": "irrevocable calling; mercy on all"
+},
+"Rom.11.33a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "Ὦ βάθος πλούτου; αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας, ἀμήν",
+"basis": "doxology"
+},
+"Rom.12.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "Παρακαλῶ ... παραστῆσαι; μὴ συσχηματίζεσθε",
+"basis": "exhortation to living sacrifice"
+},
+"Rom.12.3a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ ὑπερφρονεῖν ... ἀλλὰ φρονεῖν εἰς τὸ σωφρονεῖν",
+"basis": "command to sober self-estimate"
+},
+"Rom.12.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἓν σῶμά ἐσμεν; εἴτε προφητείαν ...",
+"basis": "one body, diverse gifts to be used"
+},
+"Rom.12.9a": {
+"kind": "command",
+"also": [],
+"marker": "Ἡ ἀγάπη ἀνυπόκριτος; imperatival participles",
+"basis": "series of exhortations"
+},
+"Rom.12.14a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "εὐλογεῖτε ... καὶ μὴ καταρᾶσθε",
+"basis": "command to bless persecutors"
+},
+"Rom.12.17a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μηδενὶ κακὸν ἀντὶ κακοῦ ἀποδιδόντες; εἰρηνεύοντες",
+"basis": "commands on non-retaliation and peace"
+},
+"Rom.12.19a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ ἑαυτοὺς ἐκδικοῦντες; ψώμιζε αὐτόν",
+"basis": "prohibition of revenge with positive command"
+},
+"Rom.13.1a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ὑποτασσέσθω (third-person imperative); κρίμα λήμψονται",
+"basis": "command to submit to authorities"
+},
+"Rom.13.3a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "θεοῦ γὰρ διάκονός ἐστιν; φοβοῦ",
+"basis": "role of rulers, warning to evildoers"
+},
+"Rom.13.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἀνάγκη ὑποτάσσεσθαι; ἀπόδοτε πᾶσι τὰς ὀφειλάς",
+"basis": "command to render dues"
+},
+"Rom.13.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Μηδενὶ μηδὲν ὀφείλετε εἰ μὴ τὸ ἀλλήλους ἀγαπᾶν",
+"basis": "command to love as fulfilment of law"
+},
+"Rom.13.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐνδύσασθε τὸν κύριον Ἰησοῦν Χριστόν; ἡ ἡμέρα ἤγγικεν",
+"basis": "eschatological exhortation"
+},
+"Rom.14.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "προσλαμβάνεσθε; μὴ ἐξουθενείτω; μὴ κρινέτω",
+"basis": "command to receive the weak"
+},
+"Rom.14.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἕκαστος ἐν τῷ ἰδίῳ νοῒ πληροφορείσθω",
+"basis": "each to be convinced; all act to the Lord"
+},
+"Rom.14.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "τοῦ κυρίου ἐσμέν",
+"basis": "belonging to the Lord"
+},
+"Rom.14.10a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "πάντες γὰρ παραστησόμεθα τῷ βήματι τοῦ θεοῦ; Ζῶ ἐγώ ... κάμψει",
+"basis": "coming judgement with cited oath"
+},
+"Rom.14.13a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "κρίνατε μὴ τιθέναι πρόσκομμα; μὴ ... ἀπόλλυε",
+"basis": "command not to cause stumbling"
+},
+"Rom.14.17a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "οὐ γάρ ἐστιν ἡ βασιλεία τοῦ θεοῦ βρῶσις; διώκωμεν",
+"basis": "nature of the kingdom; pursue peace"
+},
+"Rom.14.20a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ ... κατάλυε τὸ ἔργον τοῦ θεοῦ; πᾶν ... ἁμαρτία ἐστίν",
+"basis": "prohibition with principle of faith"
+},
+"Rom.15.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ὀφείλομεν δὲ ἡμεῖς οἱ δυνατοί",
+"basis": "obligation of the strong"
+},
+"Rom.15.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰς τὴν ἡμετέραν διδασκαλίαν ἐγράφη",
+"basis": "purpose of scripture"
+},
+"Rom.15.5a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "ὁ δὲ θεὸς ... δῴη ὑμῖν (optative wish)",
+"basis": "prayer-wish for like-mindedness"
+},
+"Rom.15.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "προσλαμβάνεσθε ἀλλήλους; λέγω γὰρ Χριστὸν διάκονον γεγενῆσθαι",
+"basis": "command grounded in Christ's ministry"
+},
+"Rom.15.9a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "καθὼς γέγραπται· ... Αἰνεῖτε, πάντα τὰ ἔθνη",
+"basis": "catena of citations on nations' praise"
+},
+"Rom.15.13a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "ὁ δὲ θεὸς τῆς ἐλπίδος πληρώσαι ὑμᾶς (optative)",
+"basis": "prayer-wish for joy and peace"
+},
+"Rom.15.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "πέπεισμαι; ἔγραψα; λειτουργόν",
+"basis": "Paul's reason for writing boldly"
+},
+"Rom.15.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατειργάσατο Χριστὸς δι’ ἐμοῦ",
+"basis": "Paul's completed mission"
+},
+"Rom.15.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνεκοπτόμην; ἐλπίζω",
+"basis": "travel plans"
+},
+"Rom.15.25a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "πορεύομαι εἰς Ἰερουσαλήμ; ἀπελεύσομαι ... εἰς Σπανίαν",
+"basis": "collection and plans"
+},
+"Rom.15.30a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "Παρακαλῶ ... συναγωνίσασθαί μοι; ὁ δὲ θεὸς τῆς εἰρήνης μετὰ πάντων",
+"basis": "request for prayer and benediction"
+},
+"Rom.16.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Συνίστημι ... ἵνα αὐτὴν προσδέξησθε",
+"basis": "commendation of Phoebe"
+},
+"Rom.16.3a": {
+"kind": "greeting",
+"also": [
+"assertion"
+],
+"marker": "Ἀσπάσασθε Πρίσκαν καὶ Ἀκύλαν",
+"basis": "greetings with commendations"
+},
+"Rom.16.6a": {
+"kind": "greeting",
+"also": [
+"command"
+],
+"marker": "ἀσπάσασθε ...; Ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἁγίῳ",
+"basis": "greeting list and holy kiss"
+},
+"Rom.16.17a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "σκοπεῖν ... καὶ ἐκκλίνετε; συντρίψει τὸν Σατανᾶν",
+"basis": "warning against divisive persons, with promise"
+},
+"Rom.16.21a": {
+"kind": "greeting",
+"also": [],
+"marker": "Ἀσπάζεται ὑμᾶς Τιμόθεος",
+"basis": "greetings from companions"
+},
+"Rom.16.22a": {
+"kind": "greeting",
+"also": [],
+"marker": "ἀσπάζομαι ὑμᾶς ἐγὼ Τέρτιος",
+"basis": "scribe's greeting"
+},
+"Rom.16.23a": {
+"kind": "greeting",
+"also": [
+"blessing_curse"
+],
+"marker": "ἀσπάζεται ὑμᾶς Γάϊος; Ἡ χάρις τοῦ κυρίου ... μετὰ πάντων",
+"basis": "greetings and grace wish"
+}
+}
+}

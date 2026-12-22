@@ -1,0 +1,142 @@
+{
+ "unit": "Gen-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Gen.1.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "The text contrasts the great light and the small light (הַמָּאוֹר הַגָּדֹל / הַמָּאוֹר הַקָּטֹן) by size and assigns each a domain; it sets neither over the other in rank, so a size contrast was wrongly recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gen.1.28a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "Elohim",
+    "mediator": null
+   },
+   "reason": "The entry consists of God's blessing and the imperatives he speaks (וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ); divine speech is typed god, consistent with the neighbouring speeches 1.26a and 1.29a."
+  },
+  {
+   "op": "set",
+   "id": "Gen.1.28a",
+   "field": "claim",
+   "value": "God blesses the humans and tells them to be fruitful, multiply, fill the earth, subdue it and rule over the fish of the sea, the birds of the heavens and every living thing that creeps on the earth.",
+   "reason": "The claim is restated as God's own speech to match the corrected speaker typing; its content is unchanged."
+  },
+  {
+   "op": "set",
+   "id": "Gen.1.28a",
+   "field": "gloss",
+   "value": "And God blessed them and God said to them: Be fruitful and multiply and fill the earth and subdue it",
+   "reason": "The gloss rendered 'and rule', which corresponds to וּרְדוּ, a word that stands outside the recorded excerpt; the gloss now translates the excerpt only."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.3.1a",
+   "ref": "Gen.2.25",
+   "reason": "Gen 3:1 עָרוּם ('shrewd') and Gen 2:25 עֲרוּמִּים ('naked') are different words from different roots that merely sound alike; the passages share no wording and the text draws no connection between them, so the callback rests on a sound-play only."
+  },
+  {
+   "op": "set",
+   "id": "Gen.3.11a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "lebilti",
+     "heb": "לְבִלְתִּי אֲכָל־מִמֶּנּוּ",
+     "gloss": "not to eat from it",
+     "class": "content",
+     "who": "YHWH Elohim (content of his command)"
+    }
+   ],
+   "reason": "לְבִלְתִּי here states the content of the command governed by צִוִּיתִיךָ ('I commanded you not to eat'), not the purpose of an action; the schema's class content fits, and negative_purpose was a fallback."
+  },
+  {
+   "op": "set",
+   "id": "Gen.3.11a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag existed only to explain the fallback classification as negative_purpose; with the class corrected to content, nothing remains uncertain."
+  },
+  {
+   "op": "set",
+   "id": "Gen.4.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "גָּדוֹל עֲוֺנִי מִנְּשֹׂא is a comparative of excess ('too great to bear'): it measures one thing against a capacity and sets nothing over anything else, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gen.5.28a",
+   "field": "claim",
+   "value": "The narrator states that Lamekh lived 182 years and fathered a son; Lamekh names him Noach, saying that he will bring them comfort (or rest) from their work and the toil of their hands on the ground that YHWH cursed.",
+   "reason": "Gen 5:28 gives Lamekh's age at the birth of his son (שְׁתַּיִם וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה, 182 years); the claim omitted the figure and no other entry records it."
+  },
+  {
+   "op": "set",
+   "id": "Gen.6.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Noach",
+     "ref": "Gen.6.8",
+     "note": "The narrator reports that Noach found favour in YHWH's eyes (וְנֹחַ מָצָא חֵן בְּעֵינֵי יְהוָה)."
+    }
+   ],
+   "reason": "The verse states YHWH's favourable regard for Noach, an evaluation by God as the narrator reports it; the evaluations field was empty."
+  },
+  {
+   "op": "set",
+   "id": "Gen.6.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Noach",
+     "ref": "Gen.6.9",
+     "note": "The narrator calls Noach a righteous man, blameless in his generations, who walked with God (נֹחַ אִישׁ צַדִּיק תָּמִים הָיָה בְּדֹרֹתָיו)."
+    }
+   ],
+   "reason": "The narrator explicitly characterises Noach as צַדִּיק תָּמִים; the evaluations field was empty."
+  },
+  {
+   "op": "set",
+   "id": "Gen.7.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Noach",
+     "ref": "Gen.7.1",
+     "note": "YHWH says he has seen Noach righteous before him in this generation (אֹתְךָ רָאִיתִי צַדִּיק לְפָנַי בַּדּוֹר הַזֶּה)."
+    }
+   ],
+   "reason": "YHWH's own speech pronounces Noach righteous; the evaluations field was empty."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.6.14a",
+   "finding": "Gilgamesh meta note says the boat has 'seven decks'; the tablet gives six decks dividing it into seven levels.",
+   "reason": "The finding is correct: Gilgamesh XI.61-62 reads that the boat was given six decks, dividing it into seven levels. The meta field lies outside the fields these operations may set, so the matrix thread must amend the note to read 'six decks, dividing it into seven levels' in place of 'seven decks'."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.1.26a",
+   "ref": "Gen.5.3",
+   "note": "shared root: בְּצַלְמֵנוּ כִּדְמוּתֵנוּ (1:26) / בִּדְמוּתוֹ כְּצַלְמוֹ (5:3), the pair of nouns in reverse order",
+   "reason": "The note quoted the lexical form צֶלֶם, which stands in neither verse; it now quotes the actual forms of both passages, which share the roots צלם and דמה."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.4.6a",
+   "ref": "Gen.3.16",
+   "note": "shared root: וְאֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ (4:7) / וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ (3:16)",
+   "reason": "The note quoted the lexical forms תְּשׁוּקָה and מָשַׁל, which stand in neither verse; it now quotes the actual forms, which share the noun תְּשׁוּקָה and the verb משׁל in the same construction."
+  }
+ ],
+ "unitemised": []
+}

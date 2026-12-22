@@ -1,0 +1,2243 @@
+[
+{
+"id": "Col.1.1a",
+"ref": "Col.1.1",
+"end": "Col.1.2",
+"heb": "Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ καὶ Τιμόθεος ὁ ἀδελφὸς τοῖς ἐν ⸀Κολοσσαῖς ἁγίοις καὶ πιστοῖς ἀδελφοῖς ἐν Χριστῷ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ⸀ἡμῶν",
+"gloss": "Paul, apostle of Christ Jesus through the will of God, and Timothy the brother, to the holy and faithful brothers in Christ in Colossae: grace to you and peace from God our Father",
+"claim": "Paul identifies himself as an apostle of Christ Jesus through the will of God, writing with Timothy to the saints in Colossae, and pronounces grace and peace from God the Father.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula (X to Y, χάρις ὑμῖν καὶ εἰρήνη)"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "2Cor.1.1",
+"type": "formula",
+"note": "identical sender formula Παῦλος ἀπόστολος Χριστοῦ Ἰησοῦ διὰ θελήματος θεοῦ καὶ Τιμόθεος ὁ ἀδελφὸς",
+"to": [
+"2Cor.1.1a"
+]
+}
+],
+"divergence": "Col.1.2: SBL marks variants: Κολοσσαῖς vs Κολασσαῖς; many manuscripts add καὶ κυρίου Ἰησοῦ Χριστοῦ after πατρὸς ἡμῶν (unverified).",
+"metaCandidate": "Colossae in the Lycus valley (Phrygia, Roman Asia): site and civic remains",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Col.1.3a",
+"ref": "Col.1.3",
+"end": "Col.1.5",
+"heb": "Εὐχαριστοῦμεν τῷ ⸀θεῷ πατρὶ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ πάντοτε … διὰ τὴν ἐλπίδα τὴν ἀποκειμένην ὑμῖν ἐν τοῖς οὐρανοῖς, ἣν προηκούσατε ἐν τῷ λόγῳ τῆς ἀληθείας τοῦ εὐαγγελίου",
+"gloss": "We give thanks to God, Father of our Lord Jesus Christ, always … because of the hope laid up for you in the heavens, which you heard before in the word of the truth of the gospel",
+"claim": "Paul writes that they constantly thank God, the Father of the Lord Jesus Christ, having heard of the Colossians' faith and love, on account of the hope stored up for them in the heavens, which they heard in the word of truth of the gospel.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Colossian believers",
+"ref": "Col.1.4",
+"note": "their faith in Christ Jesus and love for all the saints are reported and give cause for thanks"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter thanksgiving",
+"criterion": "εὐχαριστοῦμεν period following the greeting"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"keyTerms": [
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "Col.1.6a",
+"ref": "Col.1.6",
+"end": "Col.1.8",
+"heb": "καθὼς καὶ ἐν παντὶ τῷ ⸀κόσμῳ ἐστὶν καρποφορούμενον καὶ αὐξανόμενον … καθὼς ἐμάθετε ἀπὸ Ἐπαφρᾶ τοῦ ἀγαπητοῦ συνδούλου ἡμῶν, ὅς ἐστιν πιστὸς ὑπὲρ ⸀ἡμῶν διάκονος τοῦ Χριστοῦ",
+"gloss": "just as also in all the world it is bearing fruit and growing … just as you learned from Epaphras our beloved fellow-slave, who is a faithful minister of Christ on our behalf",
+"claim": "Paul writes that the gospel is bearing fruit and growing in all the world as among the Colossians since they knew the grace of God, that they learned it from Epaphras, and that Epaphras reported their love in the Spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Epaphras",
+"ref": "Col.1.7",
+"note": "beloved fellow-slave and faithful minister of Christ"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter thanksgiving (continued)",
+"criterion": "relative and καθώς clauses continuing the thanksgiving period"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"divergence": "Col.1.7: ἡμῶν (SBL) vs ὑμῶν in other manuscripts ('on our behalf' / 'on your behalf'); unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "καρποφορέω",
+"gloss": "bear fruit"
+},
+{
+"lemma": "αὐξάνω",
+"gloss": "grow"
+},
+{
+"lemma": "σύνδουλος",
+"gloss": "fellow-slave"
+},
+{
+"lemma": "διάκονος",
+"gloss": "minister"
+}
+]
+},
+{
+"id": "Col.1.9a",
+"ref": "Col.1.9",
+"end": "Col.1.11",
+"heb": "οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι καὶ αἰτούμενοι ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ, ⸀περιπατῆσαι ἀξίως τοῦ κυρίου",
+"gloss": "we do not cease praying for you and asking that you be filled with the knowledge of his will in all spiritual wisdom and understanding, to walk worthily of the Lord",
+"claim": "Paul writes that since hearing of them they pray without ceasing that the Colossians be filled with knowledge of God's will, so as to walk worthily of the Lord, bearing fruit and being strengthened for endurance with joy.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: intercession report",
+"criterion": "participial prayer report with ἵνα object clause"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ",
+"gloss": "that you be filled with the knowledge of his will",
+"class": "content",
+"who": "Paul and Timothy (content of their prayer)"
+},
+{
+"marker": "other",
+"heb": "περιπατῆσαι ἀξίως τοῦ κυρίου",
+"gloss": "to walk worthily of the Lord",
+"class": "purpose",
+"who": "Paul and Timothy (aim of the requested knowledge)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+}
+]
+},
+{
+"id": "Col.1.12a",
+"ref": "Col.1.12",
+"end": "Col.1.14",
+"heb": "εὐχαριστοῦντες τῷ πατρὶ τῷ ἱκανώσαντι ⸀ὑμᾶς εἰς τὴν μερίδα τοῦ κλήρου τῶν ἁγίων ἐν τῷ φωτί, ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ, ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν, τὴν ἄφεσιν τῶν ἁμαρτιῶν",
+"gloss": "giving thanks to the Father who qualified you for the share of the lot of the saints in the light, who rescued us from the authority of darkness and transferred us into the kingdom of the Son of his love, in whom we have the redemption, the forgiveness of sins",
+"claim": "Paul states that the Father qualified them for the inheritance of the saints in light, rescued them from the authority of darkness and transferred them into the kingdom of his beloved Son, in whom they have redemption, the forgiveness of sins.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "letter: confessional statement",
+"criterion": "aorist participle and relative clauses predicating acts of the Father"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.1.7",
+"type": "repetition",
+"note": "shares ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν … τὴν ἄφεσιν",
+"to": [
+"Eph.1.7a"
+]
+}
+],
+"divergence": "Col.1.12: ὑμᾶς (SBL) vs ἡμᾶς; Col.1.14: some later manuscripts add διὰ τοῦ αἵματος αὐτοῦ (cf. Eph.1.7); unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἱκανόω",
+"gloss": "qualify"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "ἀπολύτρωσις",
+"gloss": "redemption"
+}
+]
+},
+{
+"id": "Col.1.15a",
+"ref": "Col.1.15",
+"end": "Col.1.17",
+"heb": "ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, πρωτότοκος πάσης κτίσεως, ὅτι ἐν αὐτῷ ἐκτίσθη τὰ ⸀πάντα … τὰ πάντα δι’ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται· καὶ αὐτός ἐστιν πρὸ πάντων καὶ τὰ πάντα ἐν αὐτῷ συνέστηκεν",
+"gloss": "who is the image of the invisible God, firstborn of all creation, because in him all things were created … all things have been created through him and for him; and he is before all things and all things hold together in him",
+"claim": "Paul states that the Son is the image of the invisible God and firstborn of all creation, because all things in heaven and on earth, visible and invisible, thrones, lordships, rulers and authorities, were created in, through and for him, and that he is before all things and all things hold together in him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "relative-clause predications (ὅς ἐστιν …) with balanced ὅτι ground; elevated parallel style"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"priority": {
+"kind": "ranking",
+"heb": "πρωτότοκος πάσης κτίσεως … αὐτός ἐστιν πρὸ πάντων",
+"note": "the Son is ranked as firstborn of all creation and before all things"
+},
+"ambiguity": "Antecedent of ὅς is 'the Son of his love' (Col.1.13).",
+"keyTerms": [
+{
+"lemma": "εἰκών",
+"gloss": "image"
+},
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+},
+{
+"lemma": "συνίστημι",
+"gloss": "hold together"
+}
+]
+},
+{
+"id": "Col.1.18a",
+"ref": "Col.1.18",
+"end": "Col.1.18",
+"heb": "καὶ αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας· ὅς ⸀ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν, ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων",
+"gloss": "and he is the head of the body, the church; who is beginning, firstborn from the dead, so that he might come to be first in all things",
+"claim": "Paul states that the Son is head of the body, the church, the beginning and firstborn from the dead, so that in all things he might hold first place.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "second ὅς ἐστιν strophe paralleling Col.1.15"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων",
+"gloss": "that he might become first in all things",
+"class": "purpose",
+"who": "God (implied purpose behind the Son's being firstborn from the dead)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων",
+"note": "the Son is to be first in all things"
+},
+"links": [
+{
+"ref": "Col.1.15",
+"type": "repetition",
+"note": "repeats πρωτότοκος (of all creation / from the dead)",
+"to": [
+"Col.1.15a"
+]
+}
+],
+"ambiguity": "Whose purpose the ἵνα clause expresses is not stated (God's, implied by Col.1.19).",
+"keyTerms": [
+{
+"lemma": "κεφαλή",
+"gloss": "head"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+},
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+},
+{
+"lemma": "πρωτεύω",
+"gloss": "be first"
+}
+]
+},
+{
+"id": "Col.1.19a",
+"ref": "Col.1.19",
+"end": "Col.1.20",
+"heb": "ὅτι ἐν αὐτῷ εὐδόκησεν πᾶν τὸ πλήρωμα κατοικῆσαι καὶ δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν, εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ",
+"gloss": "because in him all the fullness was pleased to dwell and through him to reconcile all things to him, having made peace through the blood of his cross",
+"claim": "Paul states that all the fullness was pleased to dwell in the Son and through him to reconcile all things, on earth and in the heavens, having made peace through the blood of his cross.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "ὅτι ground clause with infinitives; parallelism εἴτε … εἴτε"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "other",
+"heb": "εὐδόκησεν … ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν",
+"gloss": "was pleased … to reconcile all things to him",
+"class": "purpose",
+"who": "God / the fullness (stated good pleasure behind reconciliation)"
+}
+],
+"divergence": "Col.1.20: SBL brackets the second δι’ αὐτοῦ, omitted in some manuscripts; unverified.",
+"ambiguity": "Subject of εὐδόκησεν may be 'all the fullness' or God understood; εἰς αὐτόν may refer to the Son or to God.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "be pleased"
+},
+{
+"lemma": "ἀποκαταλλάσσω",
+"gloss": "reconcile"
+},
+{
+"lemma": "σταυρός",
+"gloss": "cross"
+}
+]
+},
+{
+"id": "Col.1.21a",
+"ref": "Col.1.21",
+"end": "Col.1.23",
+"heb": "νυνὶ δὲ ⸀ἀποκατηλλάγητε ἐν τῷ σώματι τῆς σαρκὸς αὐτοῦ διὰ τοῦ θανάτου— παραστῆσαι ὑμᾶς ἁγίους καὶ ἀμώμους καὶ ἀνεγκλήτους κατενώπιον αὐτοῦ, εἴ γε ἐπιμένετε τῇ πίστει … οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος",
+"gloss": "but now you were reconciled in the body of his flesh through death, to present you holy and blameless and irreproachable before him, if indeed you remain in the faith … of which I, Paul, became a minister",
+"claim": "Paul writes that the Colossians, once alienated and hostile in mind in evil works, are now reconciled in his body of flesh through death in order to be presented holy and blameless before him, provided they remain in the faith and the hope of the gospel, which was proclaimed in all creation under heaven and of which Paul became a minister.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: application of confession",
+"criterion": "ποτε … νυνὶ δέ contrast addressed to 'you', with conditional εἴ γε"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "other",
+"heb": "παραστῆσαι ὑμᾶς ἁγίους καὶ ἀμώμους",
+"gloss": "to present you holy and blameless",
+"class": "purpose",
+"who": "God / Christ (aim of the reconciliation)"
+},
+{
+"marker": "other",
+"heb": "εἴ γε ἐπιμένετε τῇ πίστει",
+"gloss": "if indeed you remain in the faith",
+"class": "condition",
+"who": "the Colossians (condition of being presented)"
+}
+],
+"divergence": "Col.1.22: ἀποκατηλλάγητε (SBL) vs ἀποκατήλλαξεν and other forms; Col.1.23: πάσῃ κτίσει vs τῇ κτίσει; unverified.",
+"ambiguity": "Subject of the presenting (God or Christ) is not stated.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified; anacoluthon in v.21-22"
+},
+"keyTerms": [
+{
+"lemma": "ἀποκαταλλάσσω",
+"gloss": "reconcile"
+},
+{
+"lemma": "ἄμωμος",
+"gloss": "blameless"
+},
+{
+"lemma": "ἐπιμένω",
+"gloss": "remain"
+},
+{
+"lemma": "διάκονος",
+"gloss": "minister"
+}
+]
+},
+{
+"id": "Col.1.24a",
+"ref": "Col.1.24",
+"end": "Col.1.25",
+"heb": "Νῦν χαίρω ἐν τοῖς παθήμασιν ὑπὲρ ὑμῶν, καὶ ἀνταναπληρῶ τὰ ὑστερήματα τῶν θλίψεων τοῦ Χριστοῦ ἐν τῇ σαρκί μου ὑπὲρ τοῦ σώματος αὐτοῦ, ὅ ἐστιν ἡ ἐκκλησία",
+"gloss": "Now I rejoice in the sufferings on your behalf, and I fill up in turn the lacks of the afflictions of Christ in my flesh on behalf of his body, which is the church",
+"claim": "Paul says he rejoices in his sufferings for the Colossians and fills up in his flesh what is lacking of the afflictions of Christ for his body, the church, of which he became minister according to God's stewardship given him to fulfil the word of God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter: apostolic self-description",
+"criterion": "first-person singular statements of the writer about himself"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "other",
+"heb": "πληρῶσαι τὸν λόγον τοῦ θεοῦ",
+"gloss": "to fulfil the word of God",
+"class": "purpose",
+"who": "God (purpose of the stewardship given to Paul)"
+}
+],
+"ambiguity": "Whether τῶν θλίψεων τοῦ Χριστοῦ means afflictions Christ suffered or afflictions for Christ's sake is not specified.",
+"keyTerms": [
+{
+"lemma": "πάθημα",
+"gloss": "suffering"
+},
+{
+"lemma": "ἀνταναπληρόω",
+"gloss": "fill up"
+},
+{
+"lemma": "θλῖψις",
+"gloss": "affliction"
+},
+{
+"lemma": "οἰκονομία",
+"gloss": "stewardship"
+}
+]
+},
+{
+"id": "Col.1.26a",
+"ref": "Col.1.26",
+"end": "Col.1.27",
+"heb": "τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων καὶ ἀπὸ τῶν γενεῶν,— ⸀νῦν δὲ ἐφανερώθη τοῖς ἁγίοις αὐτοῦ, οἷς ἠθέλησεν ὁ θεὸς γνωρίσαι … ὅ ἐστιν Χριστὸς ἐν ὑμῖν, ἡ ἐλπὶς τῆς δόξης",
+"gloss": "the mystery hidden from the ages and from the generations, but now was made manifest to his saints, to whom God willed to make known … which is Christ in you, the hope of glory",
+"claim": "Paul states that the word of God is a mystery hidden from the ages and generations but now revealed to God's saints, to whom God willed to make known the riches of its glory among the nations, namely Christ in them, the hope of glory.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter: revelation statement",
+"criterion": "hidden-then-revealed (ἀποκεκρυμμένον … νῦν δὲ ἐφανερώθη) schema"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἠθέλησεν ὁ θεὸς γνωρίσαι",
+"gloss": "God willed to make known",
+"class": "content",
+"who": "God (stated will behind the disclosure)"
+}
+],
+"keyTerms": [
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "φανερόω",
+"gloss": "make manifest"
+},
+{
+"lemma": "γνωρίζω",
+"gloss": "make known"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "Col.1.28a",
+"ref": "Col.1.28",
+"end": "Col.1.29",
+"heb": "ὃν ἡμεῖς καταγγέλλομεν νουθετοῦντες πάντα ἄνθρωπον καὶ διδάσκοντες πάντα ἄνθρωπον ἐν πάσῃ σοφίᾳ, ἵνα παραστήσωμεν πάντα ἄνθρωπον τέλειον ἐν ⸀Χριστῷ",
+"gloss": "whom we proclaim, admonishing every person and teaching every person in all wisdom, so that we may present every person complete in Christ",
+"claim": "Paul states that they proclaim Christ, admonishing and teaching every person, to present every person complete in Christ, and that he toils for this, struggling according to Christ's working that works in him in power.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: apostolic self-description",
+"criterion": "first-person plural/singular statements of the mission"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα παραστήσωμεν πάντα ἄνθρωπον τέλειον ἐν ⸀Χριστῷ",
+"gloss": "that we may present every person complete in Christ",
+"class": "purpose",
+"who": "Paul and his co-workers"
+}
+],
+"keyTerms": [
+{
+"lemma": "καταγγέλλω",
+"gloss": "proclaim"
+},
+{
+"lemma": "νουθετέω",
+"gloss": "admonish"
+},
+{
+"lemma": "τέλειος",
+"gloss": "complete"
+},
+{
+"lemma": "κοπιάω",
+"gloss": "toil"
+}
+]
+},
+{
+"id": "Col.2.1a",
+"ref": "Col.2.1",
+"end": "Col.2.3",
+"heb": "Θέλω γὰρ ὑμᾶς εἰδέναι ἡλίκον ἀγῶνα ἔχω ⸀ὑπὲρ ὑμῶν καὶ τῶν ἐν Λαοδικείᾳ … ἵνα παρακληθῶσιν αἱ καρδίαι αὐτῶν … ἐν ᾧ εἰσιν πάντες οἱ θησαυροὶ τῆς σοφίας ⸀καὶ γνώσεως ἀπόκρυφοι",
+"gloss": "For I want you to know how great a struggle I have for you and those in Laodicea … that their hearts may be encouraged … in whom are all the treasures of wisdom and knowledge hidden",
+"claim": "Paul says he struggles greatly for the Colossians, those in Laodicea and all who have not seen him in person, so that their hearts may be encouraged and joined in love toward knowledge of God's mystery, Christ, in whom all treasures of wisdom and knowledge are hidden.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae (and those in Laodicea)",
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "letter: disclosure statement",
+"criterion": "θέλω ὑμᾶς εἰδέναι disclosure formula with ἵνα clause"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα παρακληθῶσιν αἱ καρδίαι αὐτῶν",
+"gloss": "that their hearts may be encouraged",
+"class": "purpose",
+"who": "Paul (aim of his struggle)"
+}
+],
+"divergence": "Col.2.2: the phrase τοῦ μυστηρίου τοῦ θεοῦ, Χριστοῦ has many manuscript forms (e.g. τοῦ θεοῦ πατρὸς τοῦ Χριστοῦ; τοῦ θεοῦ καὶ πατρὸς καὶ τοῦ Χριστοῦ); unverified.",
+"metaCandidate": "Laodicea on the Lycus (Roman Asia): site and inscriptions",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified; ἐν ᾧ may refer to Christ or to the mystery"
+},
+"keyTerms": [
+{
+"lemma": "ἀγών",
+"gloss": "struggle"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "θησαυρός",
+"gloss": "treasure"
+},
+{
+"lemma": "ἀπόκρυφος",
+"gloss": "hidden"
+}
+]
+},
+{
+"id": "Col.2.4a",
+"ref": "Col.2.4",
+"end": "Col.2.5",
+"heb": "τοῦτο λέγω ἵνα ⸀μηδεὶς ὑμᾶς παραλογίζηται ἐν πιθανολογίᾳ. εἰ γὰρ καὶ τῇ σαρκὶ ἄπειμι, ἀλλὰ τῷ πνεύματι σὺν ὑμῖν εἰμι",
+"gloss": "I say this so that no one may delude you with persuasive speech. For even if I am absent in the flesh, yet in the spirit I am with you",
+"claim": "Paul says he writes this so that no one deceive them with persuasive argument, and that though absent in body he is with them in spirit, rejoicing at their order and the firmness of their faith in Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Colossian believers",
+"ref": "Col.2.5",
+"note": "he sees their good order and the firmness of their faith in Christ"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter: statement of purpose",
+"criterion": "τοῦτο λέγω ἵνα metacomment on the letter itself"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀μηδεὶς ὑμᾶς παραλογίζηται ἐν πιθανολογίᾳ",
+"gloss": "so that no one delude you with persuasive speech",
+"class": "negative_purpose",
+"who": "Paul (aim of his words)"
+}
+],
+"keyTerms": [
+{
+"lemma": "παραλογίζομαι",
+"gloss": "delude"
+},
+{
+"lemma": "πιθανολογία",
+"gloss": "persuasive speech"
+},
+{
+"lemma": "στερέωμα",
+"gloss": "firmness"
+}
+]
+},
+{
+"id": "Col.2.6a",
+"ref": "Col.2.6",
+"end": "Col.2.7",
+"heb": "Ὡς οὖν παρελάβετε τὸν Χριστὸν Ἰησοῦν τὸν κύριον, ἐν αὐτῷ περιπατεῖτε, ἐρριζωμένοι καὶ ἐποικοδομούμενοι ἐν αὐτῷ",
+"gloss": "As therefore you received Christ Jesus the Lord, walk in him, rooted and being built up in him",
+"claim": "Paul exhorts that as they received Christ Jesus as Lord, they walk in him, rooted, built up and established in the faith as they were taught, abounding in thanksgiving.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter: exhortation",
+"criterion": "imperative περιπατεῖτε with ὡς οὖν"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"keyTerms": [
+{
+"lemma": "παραλαμβάνω",
+"gloss": "receive"
+},
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "ῥιζόω",
+"gloss": "root"
+}
+]
+},
+{
+"id": "Col.2.8a",
+"ref": "Col.2.8",
+"end": "Col.2.10",
+"heb": "Βλέπετε μή τις ὑμᾶς ἔσται ὁ συλαγωγῶν διὰ τῆς φιλοσοφίας καὶ κενῆς ἀπάτης κατὰ τὴν παράδοσιν τῶν ἀνθρώπων … ὅτι ἐν αὐτῷ κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς",
+"gloss": "Watch that no one will be the one carrying you off as spoil through philosophy and empty deceit according to the tradition of men … because in him dwells all the fullness of deity bodily",
+"claim": "Paul warns against anyone taking them captive by philosophy and empty deceit according to human tradition and the elements of the world rather than Christ, because in Christ all the fullness of deity dwells bodily, they are filled in him, and he is head of every rule and authority.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "anyone carrying them off by philosophy",
+"ref": "Col.2.8",
+"note": "such teaching is empty deceit according to human tradition, not according to Christ"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter: warning",
+"criterion": "βλέπετε μή warning with ὅτι ground"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"priority": {
+"kind": "ranking",
+"heb": "ὅς ἐστιν ἡ κεφαλὴ πάσης ἀρχῆς καὶ ἐξουσίας",
+"note": "Christ is set as head over every rule and authority"
+},
+"keyTerms": [
+{
+"lemma": "φιλοσοφία",
+"gloss": "philosophy"
+},
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+},
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+},
+{
+"lemma": "θεότης",
+"gloss": "deity"
+}
+]
+},
+{
+"id": "Col.2.11a",
+"ref": "Col.2.11",
+"end": "Col.2.12",
+"heb": "ἐν ᾧ καὶ περιετμήθητε περιτομῇ ἀχειροποιήτῳ … συνταφέντες αὐτῷ ἐν τῷ ⸀βαπτισμῷ, ἐν ᾧ καὶ συνηγέρθητε διὰ τῆς πίστεως τῆς ἐνεργείας τοῦ θεοῦ τοῦ ἐγείραντος αὐτὸν ⸀ἐκ νεκρῶν",
+"gloss": "in whom you were also circumcised with a circumcision not made by hands … buried with him in baptism, in which you were also raised with him through faith in the working of God who raised him from the dead",
+"claim": "Paul states that in Christ they were circumcised with a circumcision not made by hands, in the stripping off of the body of flesh, buried with him in baptism and raised with him through faith in the working of God, who raised him from the dead.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "letter: doctrinal statement",
+"criterion": "indicative second-person aorists in relative clauses"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"divergence": "Col.2.12: βαπτισμῷ (SBL) vs βαπτίσματι; Col.2.11: some manuscripts add τῶν ἁμαρτιῶν; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "περιτομή",
+"gloss": "circumcision"
+},
+{
+"lemma": "ἀχειροποίητος",
+"gloss": "not made with hands"
+},
+{
+"lemma": "βαπτισμός",
+"gloss": "baptism"
+},
+{
+"lemma": "συνεγείρω",
+"gloss": "raise with"
+}
+]
+},
+{
+"id": "Col.2.13a",
+"ref": "Col.2.13",
+"end": "Col.2.15",
+"heb": "συνεζωοποίησεν ὑμᾶς σὺν αὐτῷ· χαρισάμενος ἡμῖν πάντα τὰ παραπτώματα, ἐξαλείψας τὸ καθ’ ἡμῶν χειρόγραφον τοῖς δόγμασιν … προσηλώσας αὐτὸ τῷ σταυρῷ· ἀπεκδυσάμενος τὰς ἀρχὰς καὶ τὰς ἐξουσίας ἐδειγμάτισεν ἐν παρρησίᾳ",
+"gloss": "he made you alive together with him, having forgiven us all the trespasses, having wiped out the handwritten bond against us with its decrees … having nailed it to the cross; having stripped off the rulers and the authorities he made a public display of them openly",
+"claim": "Paul states that God made them, once dead in trespasses and uncircumcision, alive with Christ, forgave all trespasses, wiped out the handwritten bond of decrees against them by nailing it to the cross, and stripped the rulers and authorities, displaying them publicly and triumphing over them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "letter: doctrinal statement",
+"criterion": "chain of aorist participles dependent on συνεζωοποίησεν"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"metaCandidate": "Roman triumph procession (θριαμβεύω); Greco-Roman handwritten debt certificates (cheirographa) in papyri",
+"ambiguity": "Subject of συνεζωοποίησεν and of the following participles is God by context (Col.2.12); ἐν αὐτῷ in v.15 may be 'in him' (Christ) or 'in it' (the cross).",
+"keyTerms": [
+{
+"lemma": "χειρόγραφον",
+"gloss": "handwritten bond"
+},
+{
+"lemma": "ἐξαλείφω",
+"gloss": "wipe out"
+},
+{
+"lemma": "θριαμβεύω",
+"gloss": "lead in triumph"
+},
+{
+"lemma": "παράπτωμα",
+"gloss": "trespass"
+}
+]
+},
+{
+"id": "Col.2.16a",
+"ref": "Col.2.16",
+"end": "Col.2.17",
+"heb": "Μὴ οὖν τις ὑμᾶς κρινέτω ἐν βρώσει ⸀ἢ ἐν πόσει ἢ ἐν μέρει ἑορτῆς ἢ νουμηνίας ἢ σαββάτων, ἅ ἐστιν σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα ⸀τοῦ Χριστοῦ",
+"gloss": "Therefore let no one judge you in eating or in drinking or in respect of a feast or new moon or sabbaths, which are a shadow of the things to come, but the body is of Christ",
+"claim": "Paul instructs that no one should judge them over food, drink, feasts, new moons or sabbaths, which he calls a shadow of what was to come, the substance belonging to Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "letter: prohibition with ground",
+"criterion": "third-person imperative μὴ … κρινέτω followed by relative explanatory clause"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Hos.2.13",
+"type": "formula",
+"note": "same sequence feast, new moon, sabbath (חַגָּהּ חָדְשָׁהּ וְשַׁבַּתָּהּ ~ ἑορτῆς ἢ νουμηνίας ἢ σαββάτων)",
+"to": [
+"Hos.2.12a"
+]
+},
+{
+"ref": "Ezek.45.17",
+"type": "formula",
+"note": "feasts, new moons, sabbaths listed together (בַּחַגִּים וּבֶחֳדָשִׁים וּבַשַּׁבָּתוֹת)",
+"to": [
+"Ezek.45.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "σκιά",
+"gloss": "shadow"
+},
+{
+"lemma": "νουμηνία",
+"gloss": "new moon"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Col.2.16a -> Hos.2.13: ἑορτῆς ἢ νουμηνίας ἢ σαββάτων"
+]
+},
+{
+"id": "Col.2.18a",
+"ref": "Col.2.18",
+"end": "Col.2.19",
+"heb": "μηδεὶς ὑμᾶς καταβραβευέτω θέλων ἐν ταπεινοφροσύνῃ καὶ θρησκείᾳ τῶν ἀγγέλων, ⸀ἃ ἑόρακεν ἐμβατεύων, εἰκῇ φυσιούμενος ὑπὸ τοῦ νοὸς τῆς σαρκὸς αὐτοῦ, καὶ οὐ κρατῶν τὴν κεφαλήν",
+"gloss": "let no one disqualify you, delighting in humility and worship of the angels, entering into the things he has seen, vainly puffed up by the mind of his flesh, and not holding fast the head",
+"claim": "Paul instructs that no one disqualify them who insists on humility and worship of angels, entering into what he has seen and puffed up by a fleshly mind, not holding the head, from whom the whole body, supplied and joined, grows with the growth of God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the one who would disqualify them",
+"ref": "Col.2.18",
+"note": "vainly puffed up by the mind of his flesh and not holding fast the head"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter: prohibition",
+"criterion": "third-person imperative μηδεὶς … καταβραβευέτω with participial characterization"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"divergence": "Col.2.18: ἃ ἑόρακεν (SBL) vs ἃ μὴ ἑόρακεν in many manuscripts; unverified.",
+"metaCandidate": "Lycus valley religious inscriptions (angel cults, local Jewish communities)",
+"ambiguity": "θρησκείᾳ τῶν ἀγγέλων may mean worship directed to angels or worship performed by angels.",
+"flag": {
+"reason": "textual divergence unverified; ἐμβατεύων is a rare term whose sense here is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "καταβραβεύω",
+"gloss": "disqualify"
+},
+{
+"lemma": "θρησκεία",
+"gloss": "worship"
+},
+{
+"lemma": "ἐμβατεύω",
+"gloss": "enter into"
+},
+{
+"lemma": "κεφαλή",
+"gloss": "head"
+}
+]
+},
+{
+"id": "Col.2.20a",
+"ref": "Col.2.20",
+"end": "Col.2.23",
+"heb": "Εἰ ἀπεθάνετε σὺν Χριστῷ ἀπὸ τῶν στοιχείων τοῦ κόσμου, τί ὡς ζῶντες ἐν κόσμῳ δογματίζεσθε· Μὴ ἅψῃ μηδὲ γεύσῃ μηδὲ θίγῃς … κατὰ τὰ ἐντάλματα καὶ διδασκαλίας τῶν ἀνθρώπων",
+"gloss": "If you died with Christ from the elements of the world, why, as living in the world, do you submit to decrees: Do not handle, do not taste, do not touch … according to the commandments and teachings of men",
+"claim": "Paul asks why, having died with Christ from the elements of the world, they submit to decrees such as 'do not handle, taste, touch', which concern things perishing with use and follow human commands and teachings, and he says these have a reputation of wisdom in self-made worship, humility and severity to the body but are of no value against indulgence of the flesh.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the regulations and their teachers",
+"ref": "Col.2.23",
+"note": "they have a word of wisdom but no value against the indulgence of the flesh"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter: rhetorical question and evaluation",
+"criterion": "εἰ … τί question with quoted prohibitions"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Isa.29.13",
+"type": "callback",
+"note": "shares 'commandments of men' and 'teachings' (MT מִצְוַת אֲנָשִׁים מְלֻמָּדָה; Greek Isaiah ἐντάλματα ἀνθρώπων καὶ διδασκαλίας); wording nearer the Greek OT, unverified",
+"to": [
+"Isa.29.13a"
+]
+}
+],
+"flag": {
+"reason": "v.23 syntax (οὐκ ἐν τιμῇ τινι πρὸς πλησμονὴν τῆς σαρκός) is uncertain; Isaiah wording agreement unverified"
+},
+"keyTerms": [
+{
+"lemma": "δόγμα",
+"gloss": "decree"
+},
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+},
+{
+"lemma": "ἔνταλμα",
+"gloss": "commandment"
+},
+{
+"lemma": "ἐθελοθρησκία",
+"gloss": "self-made worship"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Col.2.20a -> Isa.29.13: ἐντάλματα ἀνθρώπων καὶ διδασκαλίας"
+]
+},
+{
+"id": "Col.3.1a",
+"ref": "Col.3.1",
+"end": "Col.3.4",
+"heb": "Εἰ οὖν συνηγέρθητε τῷ Χριστῷ, τὰ ἄνω ζητεῖτε, οὗ ὁ Χριστός ἐστιν ἐν δεξιᾷ τοῦ θεοῦ καθήμενος … ὅταν ὁ Χριστὸς φανερωθῇ, ἡ ζωὴ ⸀ὑμῶν, τότε καὶ ὑμεῖς σὺν αὐτῷ φανερωθήσεσθε ἐν δόξῃ",
+"gloss": "If therefore you were raised with Christ, seek the things above, where Christ is, seated at the right hand of God … when Christ, your life, is revealed, then you also will be revealed with him in glory",
+"claim": "Paul exhorts those raised with Christ to seek and think on things above, where Christ is seated at God's right hand, since they died and their life is hidden with Christ in God; when Christ appears, they will appear with him in glory.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "letter: exhortation with eschatological promise",
+"criterion": "εἰ οὖν + imperatives, γάρ ground, ὅταν … τότε future"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Ps.110.1",
+"type": "callback",
+"note": "seated at the right hand (שֵׁב לִימִינִי; ἐν δεξιᾷ … καθήμενος); allusive wording, unverified",
+"to": [
+"Ps.110.1a",
+"Ps.110.1b"
+]
+}
+],
+"divergence": "Col.3.4: ὑμῶν (SBL) vs ἡμῶν; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "συνεγείρω",
+"gloss": "raise with"
+},
+{
+"lemma": "ἄνω",
+"gloss": "above"
+},
+{
+"lemma": "δεξιά",
+"gloss": "right hand"
+},
+{
+"lemma": "φανερόω",
+"gloss": "reveal"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Col.3.1a -> Ps.110.1: ἐν δεξιᾷ",
+"link_words_not_in_target: Col.3.1a -> Ps.110.1: καθήμενος"
+]
+},
+{
+"id": "Col.3.5a",
+"ref": "Col.3.5",
+"end": "Col.3.7",
+"heb": "Νεκρώσατε οὖν τὰ ⸀μέλη τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν ἥτις ἐστὶν εἰδωλολατρία, δι’ ἃ ἔρχεται ἡ ὀργὴ τοῦ θεοῦ",
+"gloss": "Put to death therefore the members that are on the earth: sexual immorality, uncleanness, passion, evil desire, and greed, which is idolatry, on account of which the wrath of God is coming",
+"claim": "Paul commands them to put to death sexual immorality, uncleanness, passion, evil desire and greed, which he calls idolatry, stating that because of these the wrath of God is coming, and that they once walked in them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: vice list with command",
+"criterion": "aorist imperative with appositional vice catalogue"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "other",
+"heb": "δι’ ἃ ἔρχεται ἡ ὀργὴ τοῦ θεοῦ",
+"gloss": "on account of which the wrath of God is coming",
+"class": "causal",
+"who": "God (stated reason for his wrath)"
+}
+],
+"divergence": "Col.3.6: SBL brackets ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας, absent in some early manuscripts; Col.3.5 ὑμῶν added after μέλη in some; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "νεκρόω",
+"gloss": "put to death"
+},
+{
+"lemma": "πορνεία",
+"gloss": "sexual immorality"
+},
+{
+"lemma": "πλεονεξία",
+"gloss": "greed"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Col.3.8a",
+"ref": "Col.3.8",
+"end": "Col.3.10",
+"heb": "νυνὶ δὲ ἀπόθεσθε καὶ ὑμεῖς τὰ πάντα, ὀργήν, θυμόν, κακίαν, βλασφημίαν, αἰσχρολογίαν … ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον σὺν ταῖς πράξεσιν αὐτοῦ, καὶ ἐνδυσάμενοι τὸν νέον τὸν ἀνακαινούμενον εἰς ἐπίγνωσιν κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν",
+"gloss": "but now put away also all these: anger, wrath, malice, slander, foul talk … having stripped off the old man with his practices, and having put on the new one, being renewed into knowledge according to the image of the one who created him",
+"claim": "Paul commands them to put away anger, wrath, malice, slander, foul speech and lying, since they have stripped off the old self with its practices and put on the new self, renewed in knowledge according to the image of its creator.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter: vice list with command",
+"criterion": "imperatives with clothing metaphor participles"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Gen.1.27",
+"type": "callback",
+"note": "image and creating (בְּצַלְמוֹ … בָּרָא; Greek κατ’ εἰκόνα … ἐποίησεν); allusive, unverified",
+"to": [
+"Gen.1.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀποτίθημι",
+"gloss": "put away"
+},
+{
+"lemma": "παλαιός",
+"gloss": "old"
+},
+{
+"lemma": "ἀνακαινόω",
+"gloss": "renew"
+},
+{
+"lemma": "εἰκών",
+"gloss": "image"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Col.3.8a -> Gen.1.27: ἐποίησεν",
+"link_words_not_in_target: Col.3.8a -> Gen.1.27: κατ",
+"link_words_not_in_target: Col.3.8a -> Gen.1.27: εἰκόνα"
+]
+},
+{
+"id": "Col.3.11a",
+"ref": "Col.3.11",
+"end": "Col.3.11",
+"heb": "ὅπου οὐκ ἔνι Ἕλλην καὶ Ἰουδαῖος, περιτομὴ καὶ ἀκροβυστία, βάρβαρος, Σκύθης, δοῦλος, ἐλεύθερος, ἀλλὰ ⸀τὰ πάντα καὶ ἐν πᾶσιν Χριστός",
+"gloss": "where there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free, but Christ is all things and in all",
+"claim": "Paul states that in the renewed self there is no Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave or free, but Christ is all and in all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter: doctrinal statement",
+"criterion": "negated existential list (οὐκ ἔνι) with ἀλλά"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Gal.3.28",
+"type": "formula",
+"note": "shared οὐκ ἔνι Ἰουδαῖος … Ἕλλην … δοῦλος … ἐλεύθερος pattern",
+"to": [
+"Gal.3.26a"
+]
+}
+],
+"metaCandidate": "Scythians as a byword in Greek ethnography (Herodotus)",
+"keyTerms": [
+{
+"lemma": "Ἕλλην",
+"gloss": "Greek"
+},
+{
+"lemma": "Ἰουδαῖος",
+"gloss": "Jew"
+},
+{
+"lemma": "Σκύθης",
+"gloss": "Scythian"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "Col.3.12a",
+"ref": "Col.3.12",
+"end": "Col.3.14",
+"heb": "Ἐνδύσασθε οὖν ὡς ἐκλεκτοὶ τοῦ θεοῦ, ἅγιοι καὶ ἠγαπημένοι, σπλάγχνα οἰκτιρμοῦ … καθὼς καὶ ὁ ⸀κύριος ἐχαρίσατο ὑμῖν οὕτως καὶ ὑμεῖς· ἐπὶ πᾶσιν δὲ τούτοις τὴν ἀγάπην, ⸀ὅ ἐστιν σύνδεσμος τῆς τελειότητος",
+"gloss": "Put on therefore, as chosen ones of God, holy and beloved, a heart of compassion … just as the Lord forgave you, so also you; and above all these things, love, which is the bond of perfection",
+"claim": "Paul commands them, as God's chosen, holy and beloved, to put on compassion, kindness, humility, gentleness and patience, bearing with and forgiving one another as the Lord forgave them, and above all these, love, the bond of perfection.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Colossian believers",
+"ref": "Col.3.12",
+"note": "called chosen of God, holy and beloved"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter: virtue list with command",
+"criterion": "aorist imperative with virtue catalogue and καθὼς … οὕτως comparison"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ πᾶσιν δὲ τούτοις τὴν ἀγάπην",
+"note": "love is placed above all the listed virtues"
+},
+"keyTerms": [
+{
+"lemma": "ἐνδύω",
+"gloss": "put on"
+},
+{
+"lemma": "ἐκλεκτός",
+"gloss": "chosen"
+},
+{
+"lemma": "χαρίζομαι",
+"gloss": "forgive"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Col.3.15a",
+"ref": "Col.3.15",
+"end": "Col.3.17",
+"heb": "καὶ ἡ εἰρήνη τοῦ ⸀Χριστοῦ βραβευέτω ἐν ταῖς καρδίαις ὑμῶν … ὁ λόγος τοῦ Χριστοῦ ἐνοικείτω ἐν ὑμῖν πλουσίως ἐν πάσῃ σοφίᾳ· διδάσκοντες καὶ νουθετοῦντες ἑαυτοὺς ⸀ψαλμοῖς, ⸀ὕμνοις, ᾠδαῖς πνευματικαῖς",
+"gloss": "and let the peace of Christ rule in your hearts … let the word of Christ dwell in you richly in all wisdom, teaching and admonishing one another with psalms, hymns, spiritual songs",
+"claim": "Paul exhorts that the peace of Christ rule in their hearts, to which they were called in one body, that the word of Christ dwell in them richly as they teach one another with psalms, hymns and spiritual songs, singing to God, and that they do everything in the name of the Lord Jesus, giving thanks to God the Father through him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter: exhortation",
+"criterion": "third-person imperatives with participial elaboration"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.5.19",
+"type": "repetition",
+"note": "shares ψαλμοῖς καὶ ὕμνοις καὶ ᾠδαῖς πνευματικαῖς, ᾄδοντες … τῇ καρδίᾳ",
+"to": [
+"Eph.5.18a"
+]
+}
+],
+"divergence": "Col.3.15: Χριστοῦ vs θεοῦ; Col.3.16: τοῦ Χριστοῦ vs τοῦ κυρίου / τοῦ θεοῦ; τῷ θεῷ vs τῷ κυρίῳ; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "βραβεύω",
+"gloss": "rule"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ψαλμός",
+"gloss": "psalm"
+},
+{
+"lemma": "ᾠδή",
+"gloss": "song"
+}
+]
+},
+{
+"id": "Col.3.18a",
+"ref": "Col.3.18",
+"end": "Col.3.19",
+"heb": "Αἱ γυναῖκες, ὑποτάσσεσθε ⸀τοῖς ἀνδράσιν, ὡς ἀνῆκεν ἐν κυρίῳ. οἱ ἄνδρες, ἀγαπᾶτε τὰς γυναῖκας καὶ μὴ πικραίνεσθε πρὸς αὐτάς",
+"gloss": "Wives, submit to the husbands, as is fitting in the Lord. Husbands, love the wives and do not be embittered toward them",
+"claim": "Paul instructs wives to submit to their husbands as is fitting in the Lord, and husbands to love their wives and not be harsh with them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "wives and husbands among the Colossian believers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household code",
+"criterion": "vocative address of paired household members with imperatives"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.5.22",
+"type": "repetition",
+"note": "Αἱ γυναῖκες … τοῖς … ἀνδράσιν ὡς τῷ κυρίῳ",
+"to": [
+"Eph.5.22a"
+]
+},
+{
+"ref": "Eph.5.25",
+"type": "repetition",
+"note": "Οἱ ἄνδρες, ἀγαπᾶτε τὰς γυναῖκας",
+"to": [
+"Eph.5.25a"
+]
+}
+],
+"metaCandidate": "Greco-Roman household-management literature (e.g. Aristotle, Politics 1.1253b)",
+"keyTerms": [
+{
+"lemma": "ὑποτάσσω",
+"gloss": "submit"
+},
+{
+"lemma": "ἀνήκω",
+"gloss": "be fitting"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "πικραίνω",
+"gloss": "embitter"
+}
+]
+},
+{
+"id": "Col.3.20a",
+"ref": "Col.3.20",
+"end": "Col.3.21",
+"heb": "Τὰ τέκνα, ὑπακούετε τοῖς γονεῦσιν κατὰ πάντα, τοῦτο γὰρ ⸂εὐάρεστόν ἐστιν⸃ ἐν κυρίῳ. οἱ πατέρες, μὴ ἐρεθίζετε τὰ τέκνα ὑμῶν, ἵνα μὴ ἀθυμῶσιν",
+"gloss": "Children, obey the parents in all things, for this is well-pleasing in the Lord. Fathers, do not provoke your children, so that they not lose heart",
+"claim": "Paul instructs children to obey their parents in everything because this pleases the Lord, and fathers not to provoke their children, so that they do not become discouraged.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "children and fathers among the Colossian believers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household code",
+"criterion": "vocative address with imperatives and ground/purpose clauses"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἀθυμῶσιν",
+"gloss": "so that they not lose heart",
+"class": "negative_purpose",
+"who": "fathers (aim of the prohibition)"
+}
+],
+"links": [
+{
+"ref": "Eph.6.1",
+"type": "repetition",
+"note": "Τὰ τέκνα, ὑπακούετε τοῖς γονεῦσιν",
+"to": [
+"Eph.6.1a"
+]
+},
+{
+"ref": "Eph.6.4",
+"type": "repetition",
+"note": "οἱ πατέρες, μὴ παροργίζετε τὰ τέκνα ὑμῶν",
+"to": [
+"Eph.6.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑπακούω",
+"gloss": "obey"
+},
+{
+"lemma": "γονεύς",
+"gloss": "parent"
+},
+{
+"lemma": "ἐρεθίζω",
+"gloss": "provoke"
+},
+{
+"lemma": "ἀθυμέω",
+"gloss": "lose heart"
+}
+]
+},
+{
+"id": "Col.3.22a",
+"ref": "Col.3.22",
+"end": "Col.3.25",
+"heb": "οἱ δοῦλοι, ὑπακούετε κατὰ πάντα τοῖς κατὰ σάρκα κυρίοις … εἰδότες ὅτι ἀπὸ κυρίου ⸀ἀπολήμψεσθε τὴν ἀνταπόδοσιν τῆς κληρονομίας· ⸀τῷ κυρίῳ Χριστῷ δουλεύετε· ὁ ⸀γὰρ ἀδικῶν κομίσεται ὃ ἠδίκησεν, καὶ οὐκ ἔστιν προσωπολημψία",
+"gloss": "Slaves, obey in all things the lords according to the flesh … knowing that from the Lord you will receive the repayment of the inheritance; you serve the Lord Christ; for the wrongdoer will receive back what he did wrong, and there is no partiality",
+"claim": "Paul instructs slaves to obey their earthly masters in everything with sincerity, fearing the Lord, working from the soul as for the Lord and not men, since they will receive the inheritance as reward from the Lord whom they serve, and the wrongdoer will be repaid for his wrong, without partiality.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "slaves among the Colossian believers",
+"subject": [
+"law",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "household code",
+"criterion": "vocative address with imperatives and εἰδότες ὅτι ground"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.6.5",
+"type": "repetition",
+"note": "Οἱ δοῦλοι, ὑπακούετε τοῖς κατὰ σάρκα κυρίοις … ἐν ἁπλότητι τῆς καρδίας",
+"to": [
+"Eph.6.5a"
+]
+},
+{
+"ref": "Eph.6.6",
+"type": "repetition",
+"note": "μὴ κατ’ ὀφθαλμοδουλίαν ὡς ἀνθρωπάρεσκοι",
+"to": [
+"Eph.6.5a"
+]
+}
+],
+"metaCandidate": "Roman slavery law and practice",
+"ambiguity": "Whether ὁ ἀδικῶν in v.25 refers to slaves, masters, or both is not specified.",
+"keyTerms": [
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "ἀνταπόδοσις",
+"gloss": "repayment"
+},
+{
+"lemma": "προσωπολημψία",
+"gloss": "partiality"
+}
+]
+},
+{
+"id": "Col.4.1a",
+"ref": "Col.4.1",
+"end": "Col.4.1",
+"heb": "οἱ κύριοι, τὸ δίκαιον καὶ τὴν ἰσότητα τοῖς δούλοις παρέχεσθε, εἰδότες ὅτι καὶ ὑμεῖς ἔχετε κύριον ἐν ⸀οὐρανῷ",
+"gloss": "Lords, grant what is just and fair to the slaves, knowing that you also have a Lord in heaven",
+"claim": "Paul instructs masters to give their slaves what is just and fair, knowing they too have a Lord in heaven.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "masters among the Colossian believers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household code",
+"criterion": "vocative address with imperative and εἰδότες ὅτι ground"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.6.9",
+"type": "repetition",
+"note": "Καὶ οἱ κύριοι … εἰδότες ὅτι … κύριός ἐστιν ἐν οὐρανοῖς",
+"to": [
+"Eph.6.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κύριος",
+"gloss": "lord, master"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "just"
+},
+{
+"lemma": "ἰσότης",
+"gloss": "fairness"
+}
+]
+},
+{
+"id": "Col.4.2a",
+"ref": "Col.4.2",
+"end": "Col.4.4",
+"heb": "Τῇ προσευχῇ προσκαρτερεῖτε … προσευχόμενοι ἅμα καὶ περὶ ἡμῶν, ἵνα ὁ θεὸς ἀνοίξῃ ἡμῖν θύραν τοῦ λόγου, λαλῆσαι τὸ μυστήριον τοῦ Χριστοῦ, δι’ ὃ καὶ δέδεμαι, ἵνα φανερώσω αὐτὸ ὡς δεῖ με λαλῆσαι",
+"gloss": "Persevere in prayer … praying at the same time also for us, that God may open to us a door for the word, to speak the mystery of Christ, on account of which I am also bound, so that I may make it manifest as I must speak",
+"claim": "Paul exhorts them to persevere in prayer with thanksgiving and to pray for him and his companions that God open a door for the word to speak the mystery of Christ, for which he is in bonds, so that he may make it known as he ought.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: exhortation and prayer request",
+"criterion": "imperative with participial prayer request and two ἵνα clauses"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁ θεὸς ἀνοίξῃ ἡμῖν θύραν τοῦ λόγου",
+"gloss": "that God may open to us a door for the word",
+"class": "content",
+"who": "the Colossians (content of requested prayer)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα φανερώσω αὐτὸ ὡς δεῖ με λαλῆσαι",
+"gloss": "that I may make it manifest as I must speak",
+"class": "purpose",
+"who": "Paul"
+}
+],
+"metaCandidate": "Paul's imprisonment (place not named in the letter)",
+"ambiguity": "The second ἵνα clause may depend on the prayer request or on δέδεμαι.",
+"keyTerms": [
+{
+"lemma": "προσκαρτερέω",
+"gloss": "persevere"
+},
+{
+"lemma": "θύρα",
+"gloss": "door"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "δέω",
+"gloss": "bind"
+}
+]
+},
+{
+"id": "Col.4.5a",
+"ref": "Col.4.5",
+"end": "Col.4.6",
+"heb": "Ἐν σοφίᾳ περιπατεῖτε πρὸς τοὺς ἔξω, τὸν καιρὸν ἐξαγοραζόμενοι. ὁ λόγος ὑμῶν πάντοτε ἐν χάριτι, ἅλατι ἠρτυμένος",
+"gloss": "Walk in wisdom toward those outside, buying up the opportunity. Let your word be always with grace, seasoned with salt",
+"claim": "Paul exhorts them to conduct themselves wisely toward outsiders, making the most of the time, with speech always gracious and seasoned with salt, knowing how to answer each person.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter: exhortation",
+"criterion": "imperative and verbless injunction"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Eph.5.16",
+"type": "repetition",
+"note": "ἐξαγοραζόμενοι τὸν καιρόν",
+"to": [
+"Eph.5.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "ἐξαγοράζω",
+"gloss": "buy up"
+},
+{
+"lemma": "ἅλας",
+"gloss": "salt"
+}
+]
+},
+{
+"id": "Col.4.7a",
+"ref": "Col.4.7",
+"end": "Col.4.9",
+"heb": "Τὰ κατ’ ἐμὲ πάντα γνωρίσει ὑμῖν Τυχικὸς ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος καὶ σύνδουλος ἐν κυρίῳ, ὃν ἔπεμψα πρὸς ὑμᾶς εἰς αὐτὸ τοῦτο ἵνα ⸀γνῶτε τὰ περὶ ⸀ἡμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν, σὺν Ὀνησίμῳ τῷ πιστῷ καὶ ἀγαπητῷ ἀδελφῷ",
+"gloss": "Tychicus, the beloved brother and faithful minister and fellow-slave in the Lord, will make known to you all my affairs, whom I sent to you for this very thing, that you may know our affairs and he may encourage your hearts, with Onesimus the faithful and beloved brother",
+"claim": "Paul says he has sent Tychicus, a beloved brother, faithful minister and fellow-slave, to tell them all his news and encourage them, together with Onesimus, a faithful and beloved brother who is one of them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Tychicus",
+"ref": "Col.4.7",
+"note": "beloved brother, faithful minister and fellow-slave in the Lord"
+},
+{
+"evaluator": "Paul",
+"of": "Onesimus",
+"ref": "Col.4.9",
+"note": "faithful and beloved brother, one of the Colossians"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: commendation of messengers",
+"criterion": "travel/commendation notice in first person"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀γνῶτε τὰ περὶ ⸀ἡμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν",
+"gloss": "that you may know our affairs and he may encourage your hearts",
+"class": "purpose",
+"who": "Paul (aim of sending Tychicus)"
+}
+],
+"links": [
+{
+"ref": "Eph.6.21",
+"type": "repetition",
+"note": "Τυχικὸς ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος ἐν κυρίῳ",
+"to": [
+"Eph.6.21a"
+]
+},
+{
+"ref": "Eph.6.22",
+"type": "repetition",
+"note": "ὃν ἔπεμψα πρὸς ὑμᾶς εἰς αὐτὸ τοῦτο, ἵνα γνῶτε τὰ περὶ ἡμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν",
+"to": [
+"Eph.6.21a"
+]
+},
+{
+"ref": "Phlm.1.10",
+"type": "callback",
+"note": "Onesimus named (Ὀνήσιμον)",
+"to": [
+"Phlm.1.8a"
+]
+}
+],
+"divergence": "Col.4.8: ἵνα γνῶτε τὰ περὶ ἡμῶν (SBL) vs ἵνα γνῷ τὰ περὶ ὑμῶν; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "γνωρίζω",
+"gloss": "make known"
+},
+{
+"lemma": "πέμπω",
+"gloss": "send"
+},
+{
+"lemma": "παρακαλέω",
+"gloss": "encourage"
+}
+]
+},
+{
+"id": "Col.4.10a",
+"ref": "Col.4.10",
+"end": "Col.4.11",
+"heb": "Ἀσπάζεται ὑμᾶς Ἀρίσταρχος ὁ συναιχμάλωτός μου, καὶ Μᾶρκος ὁ ἀνεψιὸς Βαρναβᾶ … οἱ ὄντες ἐκ περιτομῆς, οὗτοι μόνοι συνεργοὶ εἰς τὴν βασιλείαν τοῦ θεοῦ, οἵτινες ἐγενήθησάν μοι παρηγορία",
+"gloss": "Aristarchus my fellow-prisoner greets you, and Mark the cousin of Barnabas … being of the circumcision, these alone are fellow-workers for the kingdom of God, who became a comfort to me",
+"claim": "Paul sends greetings from Aristarchus his fellow-prisoner, Mark the cousin of Barnabas (about whom they have instructions to welcome him if he comes) and Jesus called Justus, and says these are his only fellow-workers from the circumcision for the kingdom of God and have been a comfort to him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Aristarchus, Mark and Jesus Justus",
+"ref": "Col.4.11",
+"note": "the only fellow-workers of the circumcision for the kingdom of God, a comfort to Paul"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: greetings",
+"criterion": "third-person ἀσπάζεται greeting formula"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Phlm.1.24",
+"type": "repetition",
+"note": "same companions named: Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς",
+"to": [
+"Phlm.1.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀσπάζομαι",
+"gloss": "greet"
+},
+{
+"lemma": "συναιχμάλωτος",
+"gloss": "fellow-prisoner"
+},
+{
+"lemma": "ἀνεψιός",
+"gloss": "cousin"
+},
+{
+"lemma": "συνεργός",
+"gloss": "fellow-worker"
+}
+]
+},
+{
+"id": "Col.4.12a",
+"ref": "Col.4.12",
+"end": "Col.4.13",
+"heb": "ἀσπάζεται ὑμᾶς Ἐπαφρᾶς ὁ ἐξ ὑμῶν, δοῦλος ⸀Χριστοῦ, πάντοτε ἀγωνιζόμενος ὑπὲρ ὑμῶν ἐν ταῖς προσευχαῖς, ἵνα ⸀σταθῆτε τέλειοι … μαρτυρῶ γὰρ αὐτῷ ὅτι ἔχει ⸂πολὺν πόνον⸃ ὑπὲρ ὑμῶν",
+"gloss": "Epaphras, who is one of you, a slave of Christ, greets you, always struggling for you in the prayers, that you may stand complete … for I testify for him that he has much toil for you",
+"claim": "Paul sends greetings from Epaphras, a Colossian and slave of Christ, who always struggles in prayer that they stand mature and fully assured in all God's will, and Paul testifies that he labors much for them and for those in Laodicea and Hierapolis.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Epaphras",
+"ref": "Col.4.13",
+"note": "Paul testifies that he labors much for the Colossians, Laodiceans and Hierapolitans"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: greetings",
+"criterion": "ἀσπάζεται greeting with commendation"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀σταθῆτε τέλειοι καὶ ⸀πεπληροφορημένοι",
+"gloss": "that you may stand complete and fully assured",
+"class": "content",
+"who": "Epaphras (content of his prayer)"
+}
+],
+"metaCandidate": "Hierapolis and Laodicea (Lycus valley cities)",
+"keyTerms": [
+{
+"lemma": "ἀγωνίζομαι",
+"gloss": "struggle"
+},
+{
+"lemma": "πληροφορέω",
+"gloss": "fully assure"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+}
+]
+},
+{
+"id": "Col.4.14a",
+"ref": "Col.4.14",
+"end": "Col.4.15",
+"heb": "ἀσπάζεται ὑμᾶς Λουκᾶς ὁ ἰατρὸς ὁ ἀγαπητὸς καὶ Δημᾶς. ἀσπάσασθε τοὺς ἐν Λαοδικείᾳ ἀδελφοὺς καὶ ⸂Νύμφαν καὶ τὴν κατ’ οἶκον αὐτῆς⸃ ἐκκλησίαν",
+"gloss": "Luke the beloved physician greets you, and Demas. Greet the brothers in Laodicea and Nympha and the church at her house",
+"claim": "Paul sends greetings from Luke the beloved physician and Demas, and asks them to greet the brothers in Laodicea and Nympha with the church in her house.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Luke",
+"ref": "Col.4.14",
+"note": "beloved physician"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: greetings",
+"criterion": "ἀσπάζεται / ἀσπάσασθε greeting formulas"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "Phlm.1.24",
+"type": "repetition",
+"note": "Δημᾶς, Λουκᾶς named as companions",
+"to": [
+"Phlm.1.23a"
+]
+},
+{
+"ref": "2Tim.4.10",
+"type": "callback",
+"note": "Δημᾶς named",
+"to": [
+"2Tim.4.9a"
+]
+},
+{
+"ref": "2Tim.4.11",
+"type": "callback",
+"note": "Λουκᾶς named",
+"to": [
+"2Tim.4.9a"
+]
+}
+],
+"divergence": "Col.4.15: Νύμφαν … αὐτῆς (SBL) vs αὐτοῦ (masculine Nymphas) or αὐτῶν; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+},
+{
+"lemma": "οἶκος",
+"gloss": "house"
+}
+]
+},
+{
+"id": "Col.4.16a",
+"ref": "Col.4.16",
+"end": "Col.4.16",
+"heb": "καὶ ὅταν ἀναγνωσθῇ παρ’ ὑμῖν ἡ ἐπιστολή, ποιήσατε ἵνα καὶ ἐν τῇ ⸀Λαοδικέων ἐκκλησίᾳ ἀναγνωσθῇ, καὶ τὴν ἐκ Λαοδικείας ἵνα καὶ ὑμεῖς ἀναγνῶτε",
+"gloss": "And when the letter has been read among you, make it that it be read also in the church of the Laodiceans, and that you also read the one from Laodicea",
+"claim": "Paul instructs that after this letter is read among them it be read also in the church of the Laodiceans, and that they read the letter from Laodicea.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter closing: reading instruction",
+"criterion": "imperative ποιήσατε with ἵνα object clauses"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ ἐν τῇ ⸀Λαοδικέων ἐκκλησίᾳ ἀναγνωσθῇ",
+"gloss": "that it be read also in the church of the Laodiceans",
+"class": "content",
+"who": "Paul (instruction)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα καὶ ὑμεῖς ἀναγνῶτε",
+"gloss": "that you also read",
+"class": "content",
+"who": "Paul (instruction)"
+}
+],
+"ambiguity": "The identity of 'the letter from Laodicea' is not stated.",
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "ἀναγινώσκω",
+"gloss": "read"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+}
+]
+},
+{
+"id": "Col.4.17a",
+"ref": "Col.4.17",
+"end": "Col.4.17",
+"heb": "καὶ εἴπατε Ἀρχίππῳ· Βλέπε τὴν διακονίαν ἣν παρέλαβες ἐν κυρίῳ, ἵνα αὐτὴν πληροῖς",
+"gloss": "And say to Archippus: See to the ministry which you received in the Lord, that you fulfil it",
+"claim": "Paul tells them to say to Archippus that he should attend to the ministry he received in the Lord and fulfil it.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Timothy)",
+"mediator": null
+},
+"addressee": "the Colossian believers, for Archippus",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter closing: commission",
+"criterion": "embedded imperative message to a named individual"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτὴν πληροῖς",
+"gloss": "that you fulfil it",
+"class": "content",
+"who": "Paul (charge to Archippus)"
+}
+],
+"links": [
+{
+"ref": "Phlm.1.2",
+"type": "callback",
+"note": "Archippus named (Ἀρχίππῳ)",
+"to": [
+"Phlm.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "διακονία",
+"gloss": "ministry"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+}
+]
+},
+{
+"id": "Col.4.18a",
+"ref": "Col.4.18",
+"end": "Col.4.18",
+"heb": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου. μνημονεύετέ μου τῶν δεσμῶν. ἡ χάρις μεθ’ ⸀ὑμῶν",
+"gloss": "The greeting with my own hand, of Paul. Remember my bonds. Grace be with you",
+"claim": "Paul writes the greeting in his own hand, asks them to remember his bonds, and pronounces grace upon them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the saints and faithful brothers in Colossae",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter closing: autograph and benediction",
+"criterion": "autograph formula and grace wish"
+},
+"setting": "Letter of Paul and Timothy to the saints and faithful brothers in Colossae (Col.1.2), sent with Tychicus and Onesimus (Col.4.7-9); Paul writes as one bound (Col.4.3, 4.18); the letter is also to be read in Laodicea (Col.4.16)",
+"links": [
+{
+"ref": "2Thess.3.17",
+"type": "formula",
+"note": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου",
+"to": [
+"2Thess.3.17a"
+]
+},
+{
+"ref": "1Cor.16.21",
+"type": "formula",
+"note": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου",
+"to": [
+"1Cor.16.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀσπασμός",
+"gloss": "greeting"
+},
+{
+"lemma": "χείρ",
+"gloss": "hand"
+},
+{
+"lemma": "δεσμός",
+"gloss": "bond"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+}
+]

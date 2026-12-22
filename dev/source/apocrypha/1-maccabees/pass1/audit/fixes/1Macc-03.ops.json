@@ -1,0 +1,203 @@
+{
+ "unit": "1Macc-03",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "1Macc.9.26a",
+   "ref": "1Macc.4.46",
+   "reason": "The link rested on the common word προφήτην and the theme of a prophet's absence; 4.46 reads 'μέχρι τοῦ παραγενηθῆναι προφήτην', which shares no phrase with 9.27 'οὐκ ὤφθη προφήτης', and the quoted phrase is not in 4.46. Theme-only links are removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Macc.9.26a",
+   "ref": "1Macc.14.41",
+   "reason": "The link rested on the common word προφήτην and the theme of a prophet's absence; 14.41 'ἕως τοῦ ἀναστῆναι προφήτην πιστόν' shares no phrase with 9.27 'οὐκ ὤφθη προφήτης'. Theme-only links are removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.9.26a",
+   "field": "priority",
+   "value": null,
+   "reason": "'θλίψις μεγάλη, ἥτις οὐκ ἐγένετο ἀφʼ ἧς ἡμέρας …' ('such as had not been since …') has no comparative or superlative form; 'greater than any' is the analyst's paraphrase, not the text's wording. The priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.9.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀνὴρ ὅμοιος αὐτῷ οὐκ ἔστιν' ('there is no man like him') has no comparative or superlative form; the evaluation already records the praise. The priority entry is removed, consistent with the parallel 'Μὴ εὑρήσομεν ἄνδρα τοιοῦτον ἕνα;' at 10.16, which is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.9.37a",
+   "field": "claim",
+   "value": "The narrator states that Jonathan and Simon, told of a great wedding of the sons of Jambri, remembered their brother John, ambushed the wedding procession, killed many and took the spoil, so that the wedding became mourning and its music a dirge; thus they avenged their brother's blood and returned to the mountain of the Jordan.",
+   "reason": "9.42 in this text reads 'ἀπέστρεψαν εἰς τὸ ὄρος τοῦ Ἰορδάνου' (mountain); the claim had silently used the other reading 'marsh'."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.9.37a",
+   "field": "flag",
+   "value": {
+    "reason": "9.37 printed Υὁοὶ and παραπομτπῆς (OCR); 9.42 reads 'εἰς τὸ ὄρος τοῦ Ἰορδάνου' (mountain), where Brenton's Septuagint prints 'εἰς τὸ ἕλος τοῦ Ἰορδάνου' (marsh), as the English renders."
+   },
+   "reason": "The flag now names the printed alternative reading, so that the claim's use of the base text is clear."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.10.3a",
+   "field": "claim",
+   "value": "The narrator states that Demetrius wrote peaceably to Jonathan to raise his standing, reasoning that he must make peace with the Jews first, before Jonathan made peace with Alexander against him, since Jonathan would remember the evils done to him, his brothers and nation; he granted Jonathan authority to raise troops and make arms as his ally and ordered the hostages in the citadel handed over.",
+   "reason": "10.4 reads 'πρὶν ἢ θεῖναι αὐτὸν μετὰ Ἀλεξάνδρου καθʼ ἡμῶν': the subject of the second peace is Jonathan ('before he makes it with Alexander against us'), not Alexander."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.10.7a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'ὅτε ἤκουσαν' is temporal ('when they heard'), not causal; it was the only purposes item, so the list is emptied."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.10.46a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀρχηγὸς λόγων εἰρηνικῶν' names Alexander as the originator of peaceable words; it is neither a comparative nor a superlative, and 'Alexander is preferred' is not in the text. The priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.10.46a",
+   "field": "claim",
+   "value": "The narrator states that Jonathan and the people did not believe or accept Demetrius's offer because they remembered the great evil he had done in Israel and how he had oppressed them, and that they were well pleased with Alexander because he had been to them the originator of peaceable words, and were his allies always.",
+   "reason": "10.47 reads 'ὅτι αὐτὸς ἐγένετο αὐτοῖς ἀρχηγὸς λόγων εἰρηνικῶν'; 'had first offered peace' introduced a sequence the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.10.69a",
+   "field": "claim",
+   "value": "The narrator states that Demetrius appointed Apollonius, the one who was over Coele-Syria (the office he was given is not named), who gathered a great force, encamped at Jamnia and sent Jonathan a challenge: that Jonathan alone resisted them and made him a laughingstock, that he should come down to fight on the plain, that Jonathan's fathers had twice been routed in their own land, and that he could not withstand such cavalry on open ground with nowhere to flee.",
+   "reason": "10.69 reads 'κατέστησεν Δημήτριος Ἀπολλώνιον τὸν ὄντα ἐπὶ Κοίλης Συρίας': Apollonius is described as already over Coele-Syria, and the office given by κατέστησεν is not named."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.11.8a",
+   "field": "claim",
+   "value": "The narrator states that Ptolemy took the coastal cities as far as Seleucia, devised evil plans against Alexander, and offered Demetrius a covenant, his daughter and his father's kingdom, saying that Alexander had sought to kill him; the narrator adds that he reproached him on account of coveting his kingdom (11.11, the referents of the pronouns are not made explicit), and that Ptolemy took his daughter away and gave her to Demetrius.",
+   "reason": "The text does not call the stated reason the 'real motive', and 11.11 'ἐψόγισεν αὐτὸν χάριν τοῦ ἐπιθυμῆσαι αὐτὸν τῆς βασιλείας αὐτοῦ' leaves the pronouns unresolved, as the ambiguity field says; the claim no longer resolves them."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.11.38a",
+   "field": "claim",
+   "value": "The narrator states that Demetrius, seeing the land quiet, dismissed his ancestral troops but kept foreign mercenaries, earning their hatred, and that Tryphon, formerly Alexander's man, went to Sinmalkoue (Σινμαλκουή) the Arab, who was rearing Alexander's young son Antiochus, and pressed him to hand the boy over so that he might reign in his father's place.",
+   "reason": "11.39 in the base text reads 'πρὸς Σινμαλκουὴ τὸν Ἄραβα'; 'Imalkue' is a variant from other witnesses (Brenton's Septuagint prints Εἰμαλκουαὶ) and is left to the divergence field."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.11.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Οὐ μόνον ταῦτα … ἀλλ᾿ ἢ' ('not only … but') is neither a comparative nor a superlative; the priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.11.57a",
+   "field": "claim",
+   "value": "Antiochus the younger writes to Jonathan confirming him in the high priesthood, setting him over the four districts and making him one of the king's friends; he sends gold vessels and table service with the right to drink from gold, wear purple and have a gold buckle, and appoints Simon governor from the Ladder of Tyre to the border of Egypt.",
+   "reason": "11.57 makes two separate grants ('Ἵστημί σοι τὴν ἀρχιερωσύνην, καὶ καθίστημί σε ἐπὶ τῶν τεσσάρων νομῶον'); the claim had merged them into 'high priest over four districts'."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.11.57a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "Antiochus the younger",
+    "mediator": null
+   },
+   "reason": "The text names him 'Ἀντίοχος ὁ νεώτερος'; the regnal number VI is not in the text."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.11.32a",
+   "ref": "1Macc.10.30",
+   "note": "'τοὺς τρεῖς νομούς … προσετέθησαν τῇ Ἰουδαίᾳ ἀπὸ τῆς Σαμαρίτιδος' (11.34) ~ 10.30 'ἀπὸ τῶν τριῶν νομῶν τῶν προστιθεμένων αὐτῇ ἀπὸ τῆς Σαμαρίτιδος': the three districts added from Samaritis, promised earlier by Demetrius I.",
+   "reason": "The note gave the form 'νομοί', which stands in neither verse; it now quotes both verses as printed."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "9.1",
+   "english": "Furthermore, when Demetrius heard that Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host: [wording corrected; the digital source text reads \"heard the Nicanor\"]",
+   "reason": "Transcription slip; the KJV reads 'heard that Nicanor and his host were slain'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "9.6",
+   "english": "Who seeing the multitude of the other army to be so great were sore afraid; whereupon many conveyed themselves out of the host, insomuch as abode of them no more but eight hundred men. [wording corrected; the digital source text reads \"to he so great\"]",
+   "reason": "Transcription slip; the KJV reads 'to be so great'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "9.50",
+   "english": "Afterward returned Bacchides to Jerusalem and repaired the strong cities in Judea; the fort in Jericho, and Emmaus, and Bethhoron, and Bethel, and Thamnatha, Pharathoni, and Taphon, these did he strengthen with high walls, with gates and with bars. [wording corrected; the digital source text reads \"strong cites\"]",
+   "reason": "Transcription slip; the KJV reads 'the strong cities in Judea'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "10.30",
+   "english": "And from that which appertaineth unto me to receive for the third part of the seed, and the half of the fruit of the trees, I release it from this day forth, so that they shall not be taken of the land of Judea, nor of the three governments which are added thereunto out of the country of Samaria and Galilee, from this day forth for evermore. [wording corrected; the digital source text reads \"third part or the seed\"]",
+   "reason": "Transcription slip; the KJV reads 'the third part of the seed' (Greek 'τοῦ τρίτου τῆς σπορᾶς')."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "10.63",
+   "english": "And he made him sit by himself, and said unto his princes, Go with him into the midst of the city, and make proclamation, that no man complain against him of any matter, and that no man trouble him for any manner of cause. [wording corrected; the digital source text reads \"said into his princes\"]",
+   "reason": "Transcription slip; the KJV reads 'said unto his princes'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "10.67",
+   "english": "Furthermore in the hundred threescore and fifth year came Demetrius son of Demetrius out of Crete into the land of his fathers: [wording corrected; the digital source text reads \"in the; hundred\"]",
+   "reason": "Stray punctuation; the KJV reads 'in the hundred threescore and fifth year'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "10.75",
+   "english": "And he pitched his tents against Joppa: but they of Joppa shut him out of the city, because Apollonius had a garrison there. [wording corrected; the digital source text reads \"but; they\"]",
+   "reason": "Stray punctuation; the KJV reads 'but they of Joppa shut him out'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "10.87",
+   "english": "After this returned Jonathan and his host unto Jerusalem, having many spoils. [wording corrected; the digital source text reads \"having any spoils\"]",
+   "reason": "Transcription slip; the KJV reads 'having many spoils' (Greek 'σκῦλα πολλά')."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.9.11a",
+   "finding": "English clause displacement at 9.12-13, 9.54-55 and 9.66-67",
+   "reason": "These are clause-boundary shifts between neighbouring verses in the English column, not errors of wording; they are referred to the display layer, as for the other versification shifts."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.11.1a",
+   "finding": "1Macc 11.2 English 'into Spain' for Greek Συρίαν",
+   "reason": "The English column appears to follow the KJV, which as far as can be determined reads 'into Spain' here (an error of the translation, not of transcription; not checked against a printed KJV); a settext may correct only to the printed edition's wording, so the line is left. Brenton's Septuagint English reads 'into Syria'. Referred to the display layer if a note is wanted."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.11.32a",
+   "finding": "OCR defects in the Greek (9.50 ἀχυράς, 10.23 στήριύμας, 11.34 θστάκαμεν, 11.39 Γρύφαων, 11.59 Ἰύρου)",
+   "reason": "Faults of the digital source text, flagged by the entries and not built upon; the Greek column is not settable here, so they are referred to the source-text layer."
+  }
+ ],
+ "unitemised": []
+}

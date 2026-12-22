@@ -1,0 +1,617 @@
+{
+ "book": "Phlm",
+ "name": "Philemon",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Phlm 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A1-2&version=NASB",
+   "states": "'Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon our beloved brother and fellow worker, and to Apphia our sister, and to Archippus our fellow soldier, and to the church in your house'",
+   "bearing": "Two senders; a named individual with two others and a house church."
+  },
+  {
+   "ref": "Phlm 1:9",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A9&version=NASB",
+   "states": "'since I am such a person as Paul, the aged (presbytes), and now also a prisoner of Christ Jesus'",
+   "bearing": "Self-description; presbytes 'old man' versus the conjecture presbeutes 'ambassador' is debated."
+  },
+  {
+   "ref": "Phlm 1:10-16",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A10-16&version=NASB",
+   "states": "Paul appeals for Onesimus, 'whom I have begotten in my imprisonment', formerly useless, now useful; sent back 'no longer as a slave, but more than a slave, a beloved brother'",
+   "bearing": "Occasion and purpose."
+  },
+  {
+   "ref": "Phlm 1:19",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A19&version=NASB",
+   "states": "'I, Paul, am writing this with my own hand, I will repay it'",
+   "bearing": "Autograph statement (a promissory note)."
+  },
+  {
+   "ref": "Phlm 1:22",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A22&version=NASB",
+   "states": "'At the same time also prepare me a lodging'",
+   "bearing": "Paul expects release and a visit."
+  },
+  {
+   "ref": "Phlm 1:23-24",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A23-24&version=NASB",
+   "states": "Epaphras, my fellow prisoner; Mark, Aristarchus, Demas, Luke",
+   "bearing": "Same circle as Col 4:10-14."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Col 4:9",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A9&version=NASB",
+   "states": "'Onesimus, our faithful and beloved brother, who is one of your number'",
+   "bearing": "Places Onesimus at Colossae, and therefore (by inference) Philemon's household."
+  },
+  {
+   "ref": "Col 4:17",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A17&version=NASB",
+   "states": "'Say to Archippus, \"Take heed to the ministry\"'",
+   "bearing": "Archippus addressed in both letters."
+  },
+  {
+   "ref": "Col 4:10-14",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A10-14&version=NASB",
+   "states": "Aristarchus, Mark, Epaphras, Luke, Demas",
+   "bearing": "Shared companions with Phlm 23-24."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Tertullian, Against Marcion 5.21",
+   "tier": 4,
+   "date": "c. AD 207-208 (reporting Marcion, fl. c. AD 140)",
+   "states": "'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion.'",
+   "direct_or_inference": "Direct",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 46 (lost final leaves)",
+   "tier": 2,
+   "date": "c. AD 200 in much current literature",
+   "states": "Philemon is not among the surviving leaves; Kenyon estimated that the Pastorals and Philemon would not fit the remaining space; the question is held open by Duff and Nongbri.",
+   "direct_or_inference": "Inference",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, preface to the Commentary on Philemon",
+   "tier": 5,
+   "date": "c. AD 386-388",
+   "states": "Jerome's preface (AD 387) defends the letter against those who thought its subject beneath the dignity of inspiration, arguing that there are many degrees of inspiration and that Marcion left Philemon untouched; the further report that some denied Pauline authorship is not shown on this page and remains to be checked against the Latin preface.",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://bkv.unifr.ch/en/works/npnf2-06/versions/the-commentaries/divisions/8",
+   "verified": "fetched; NPNF 2nd series vol. 6 editorial summary of Jerome's commentaries (summary, not the full Latin preface)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Pauline authorship is undisputed.",
+   "holders": "Mainstream critical and conservative scholarship; Ehrman counts Philemon among the seven undisputed letters.",
+   "basis": "Self-claim; autograph note (19); personal content; Marcion's acceptance.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "position": "Philemon and Colossians belong to the same imprisonment and dispatch.",
+   "holders": "J. D. G. Dunn (commentary on both letters); widely held.",
+   "basis": "Shared names (Onesimus, Archippus, Epaphras, Mark, Aristarchus, Luke, Demas).",
+   "tier": 6,
+   "link": "https://bestcommentaries.com/book/3703",
+   "verified": "fetched; commentary-listing page confirming the work"
+  },
+  {
+   "position": "Place of writing: Rome, Caesarea, or Ephesus.",
+   "holders": "L. T. Stuckenbruck, 'Colossians and Philemon', ch. 8 in J. D. G. Dunn (ed.), The Cambridge Companion to St Paul (CUP, 2003); other holders not verified",
+   "basis": "Distance a runaway slave would travel; Paul's request for lodging (22).",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+   "verified": "fetched; publisher's chapter page (summary only)"
+  }
+ ],
+ "conflicts": [
+  "Philemon is undisputed, while Colossians, which shares its circle of names, is disputed; scholars who hold Colossians to be pseudonymous explain the shared names as borrowed from Philemon. Recorded without resolution.",
+  "The circumstances of Onesimus (runaway, or sent on an errand, or seeking Paul as an intercessor) are not stated in the letter; each reconstruction is inference.",
+  "Jerome (preface to his Commentary on Philemon, reported by the auditor, to be verified) reports that some in his time rejected Philemon as not Paul's or as unedifying; modern scholarship regards it as authentic. Not harmonized."
+ ],
+ "author": {
+  "summary": "Paul, a prisoner, with Timothy (1); autograph at 19; undisputed in modern scholarship (an ancient doubt is reported by Jerome, to be verified); accepted even by Marcion (Tertullian).",
+  "detail": "The letter names Paul and Timothy and contains Paul's own-hand promise to repay (19). Tertullian reports that it alone escaped Marcion's alterations because of its brevity; the Muratorian Fragment and Eusebius include it. Modern scholarship regards it as authentic."
+ },
+ "composition_date": {
+  "summary": "Written in imprisonment, place not stated; Rome c. AD 60-62, Caesarea c. AD 57-59, or Ephesus c. AD 53-55. Envelope c. AD 53-62.",
+  "detail": "The letter does not name the place of Paul's imprisonment. Three scholarly positions: Rome (Acts 28:16, 30-31; traditional), Caesarea (Acts 23:33-26:32), and Ephesus (an imprisonment not narrated in Acts, inferred from 1 Cor 15:32, 2 Cor 1:8-10, 2 Cor 11:23). Absolute dates are scholarly reckonings from the Acts sequence."
+ },
+ "original_audience": {
+  "summary": "Philemon, with Apphia, Archippus and the church in his house (1-2); location Colossae by inference from Col 4:9, 17.",
+  "detail": "The letter is personal but addressed also to a house church. The letter does not name the city; Colossae is inferred from Colossians.",
+  "basis": "direct: Phlm 1-2; inference: Colossae (Col 4:9, 4:17)"
+ },
+ "purpose_then": {
+  "summary": "From its own statements: to appeal for Onesimus (10), to send him back as 'a beloved brother' (16), to offer to repay any debt (18-19), and to request lodging (22).",
+  "detail": "Paul writes 'having confidence in your obedience ... knowing that you will do even more than what I say' (21). Whether he asks for Onesimus' manumission or his return to Paul's service (13-14) is not stated explicitly."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name elsewhere in the canon; 2 Pet 3:15-16 refers to Paul's letters as a group; the Muratorian Fragment groups it with the letters to individuals written 'out of affection and love'.",
+  "detail": "The canon gives no explicit indication of Philemon's function within the whole."
+ },
+ "certainty": [
+  {
+   "claim": "Senders Paul and Timothy; autograph 19",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Place and date",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Philemon's home at Colossae",
+   "tiers": "scripture",
+   "direct_or_inference": "Inference (Col 4:9, 17)",
+   "confidence": "Moderate"
+  }
+ ],
+ "unresolved": [
+  "Ignatius, To the Ephesians 1, names an Onesimus as bishop of Ephesus; the identification with Philemon's Onesimus (J. Knox) is to be verified and recorded with its basis. The New Advent page was opened only for chapter 12 in this pass.",
+  "presbytes versus presbeutes at verse 9: verify the manuscript evidence.",
+  "Place of imprisonment: name the holders of each position.",
+  "Name the holders of the Ephesian, Caesarean and Roman imprisonment positions from the commentaries themselves.",
+  "Verify the auditor's report of Jerome, preface to the Commentary on Philemon: Jerome reports that some in his day held that the letter was not Paul's, or, if Paul's, contained nothing for edification, and defends it",
+  "Ignatius, To the Ephesians 1-6 (Onesimus bishop of Ephesus): open the New Advent page (0104.htm) and record the passage with its bearing marked as inference (auditor finding 2, minor; deferred)."
+ ],
+ "books_json": {
+  "author": "Paul, a prisoner, with co-sender Timothy (1); own hand at 19; undisputed in modern scholarship; accepted by Marcion",
+  "certainty": "High (authorship); Contested (place and date)",
+  "basis": "Self-claim 1; autograph 19; companions shared with Colossians 4. Tertullian AM 5.21: its brevity protected it from Marcion. Muratorian Fragment: written 'out of affection and love'. Place not stated: Rome c. 60-62, Caesarea c. 57-59, Ephesus c. 53-55.",
+  "audience": "Philemon, Apphia, Archippus and the church in his house (1-2); Colossae inferred from Col 4:9, 17",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.21 (c. AD 207-208 (reporting Marcion, fl. c. AD 140)). Source type: early Christian writers to c. AD 300. 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion.' Evidence: Direct.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Papyrus 46 (lost final leaves) (c. AD 200 in much current literature). Source type: material evidence. Philemon is not among the surviving leaves; Kenyon estimated that the Pastorals and Philemon would not fit the remaining space; the question is held open by Duff and Nongbri. Evidence: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, preface to the Commentary on Philemon (c. AD 386-388). Source type: early versions and Jewish tradition. Jerome's preface (AD 387) defends the letter against those who thought its subject beneath the dignity of inspiration, arguing that there are many degrees of inspiration and that Marcion left Philemon untouched; the further report that some denied Pauline … Evidence: Not established (unverified report).",
+    "link": "https://bkv.unifr.ch/en/works/npnf2-06/versions/the-commentaries/divisions/8",
+    "verified": "fetched; NPNF 2nd series vol. 6 editorial summary of Jerome's commentaries (summary, not the full Latin preface)"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: Pauline authorship is undisputed. Held by: Mainstream critical and conservative scholarship; Ehrman counts Philemon among the seven undisputed letters.. Basis: Self-claim; autograph note (19); personal content; Marcion's acceptance.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Philemon and Colossians belong to the same imprisonment and dispatch. Held by: J. D. G. Dunn (commentary on both letters); widely held.. Basis: Shared names (Onesimus, Archippus, Epaphras, Mark, Aristarchus, Luke, Demas).",
+    "link": "https://bestcommentaries.com/book/3703",
+    "verified": "fetched; commentary-listing page confirming the work"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Place of writing: Rome, Caesarea, or Ephesus. Held by: L. T. Stuckenbruck, 'Colossians and Philemon', ch. 8 in J. D. G. Dunn (ed.), The Cambridge Companion to St Paul (CUP, 2003); other holders not …. Basis: Distance a runaway slave would travel; Paul's request for lodging (22).",
+    "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+    "verified": "fetched; publisher's chapter page (summary only)"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Senders Paul and Timothy; autograph 19: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence High; Direct; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Place and date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Philemon's home at Colossae: confidence Moderate; Inference (Col 4:9, 17); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the letter; place and date not stated. Positions: Paul's imprisonment and Onesimus' return named in the letter, on the three positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of composition: Not stated; envelope of three positions. Positions: Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions. Positions: Philemon's household, delivered with Onesimus (12) by inference; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Phlm 1-2; inference: Colossae (Col 4:9, 4:17)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 53–62. Written: AD 53–62. First received: AD 53–62."
+ },
+ "timeline": {
+  "then": {
+   "from": 53,
+   "to": 62,
+   "basis": "Setting named by the letter; place and date not stated.",
+   "positions": [
+    {
+     "label": "Paul's imprisonment and Onesimus' return named in the letter, on the three positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 53,
+   "to": 62,
+   "basis": "Not stated; envelope of three positions.",
+   "positions": [
+    {
+     "label": "Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor",
+     "from": 53,
+     "to": 55,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass",
+     "from": 57,
+     "to": 59,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass",
+     "from": 60,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": 53,
+   "to": 62,
+   "basis": "Follows the composition positions.",
+   "positions": [
+    {
+     "label": "Philemon's household, delivered with Onesimus (12) by inference; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Tertullian, Against Marcion 5.21 (ANF 3, CCEL)",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Papyrus 46' (summary of datings by Sanders, Kenyon, Kim, Griffin, Comfort and Barrett, Orsini and Clarysse; Duff; Nongbri)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "title": "J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, 1996), BestCommentaries entry",
+   "link": "https://bestcommentaries.com/book/3703",
+   "verified": "search"
+  },
+  {
+   "title": "'Colossians and Philemon', in The Cambridge Companion to St Paul (author not confirmed in this pass)",
+   "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline.written.positions (imprisonment positions)",
+   "change": "3 labels rewritten to mark the years as the analyst's reckoning and the holders as not named",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning (rule 3e)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "9 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[4]",
+   "change": "added witness: Jerome, preface to the Commentary on Philemon",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts; author.summary; books_json.author",
+   "change": "ancient doubt reported by Jerome recorded; 'undisputed' qualified as 'undisputed in modern scholarship'",
+   "reason": "A real ancient conflict should not be omitted; marked to be verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "2 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; commentary-listing page confirming the work\"",
+   "reason": "The page confirms J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, Eerdmans, 1996), covering both letters; it does not state the same-imprisonment position, reporting only that Dunn places Colossians in Rome or Ephesus in the mid-50s."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; publisher's chapter page (summary only)\"",
+   "reason": "The publisher's page names the chapter and author and supports only the Ephesus-or-Rome alternative for Colossians; Caesarea and the specific Philemon arguments are not on the visible page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Surveyed in commentary literature; holders not verified in this pass.\" -> \"L. T. Stuckenbruck, 'Colossians and Philemon', ch. 8 in J. D. G. Dunn (ed.), The Cambridge Companion to St Paul (CUP, 2003); other holders not verified\"",
+   "reason": "The chapter summary says that, if Pauline, Colossians was written during an imprisonment 'either in Ephesus (during the mid 50s CE) or in Rome'; it does not mention Caesarea or Philemon's place of writing directly."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://bkv.unifr.ch/en/works/npnf2-06/versions/the-commentaries/divisions/8\"",
+   "reason": "The NPNF summary confirms the preface, its date (AD 387) and Jerome's defence of the letter's worth, but not the authorship objection, which needs the Latin text (PL 26) or a full translation."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; NPNF 2nd series vol. 6 editorial summary of Jerome's commentaries (summary, not the full Latin preface)\"",
+   "reason": "The NPNF summary confirms the preface, its date (AD 387) and Jerome's defence of the letter's worth, but not the authorship objection, which needs the Latin text (PL 26) or a full translation."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].states",
+   "change": "\"Jerome reports that some in his day held that the letter was not Paul's, or, if Paul's, contained nothing for edification, and defends it [reported by auditor, to be verified]\" -> \"Jerome's preface (AD 387) defends the letter against those who thought its subject beneath the dignity of inspiration, arguing that there are many degrees of inspiration and that Marcion left Philemon untouched; the further report that some denied Pauline authorship is not shown on this page and remains to be checked against the Latin preface.\"",
+   "reason": "The NPNF summary says the preface defends the letter \"against those who thought its subject beneath the dignity of inspiration\" and does not mention any denial that the letter was Paul's."
+  }
+ ],
+ "display": {
+  "author": "Paul, a prisoner, with Timothy (1); autograph at 19; undisputed in modern scholarship (an ancient doubt is reported by Jerome, to be verified); accepted even by Marcion (Tertullian).",
+  "audience": "Philemon, with Apphia, Archippus and the church in his house (1-2); location Colossae by inference from Col 4:9, 17.",
+  "purpose": "From its own statements: to appeal for Onesimus (10), to send him back as 'a beloved brother' (16), to offer to repay any debt (18-19), and to request lodging (22).",
+  "function": "Not cited by name elsewhere in the canon; 2 Pet 3:15-16 refers to Paul's letters as a group; the Muratorian Fragment groups it with the letters to individuals written 'out of affection and love'.",
+  "dates": "Events: AD 53–62. Written: AD 53–62. First received: AD 53–62.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.21 (c. AD 207-208 (reporting Marcion, fl. c. AD 140)). Source type: early Christian writers to c. AD 300. 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion.' Evidence: Direct.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Papyrus 46 (lost final leaves) (c. AD 200 in much current literature). Source type: material evidence. Philemon is not among the surviving leaves; Kenyon estimated that the Pastorals and Philemon would not fit the remaining space; the question is held open by Duff and Nongbri. Evidence: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, preface to the Commentary on Philemon (c. AD 386-388). Source type: early versions and Jewish tradition. Jerome's preface (AD 387) defends the letter against those who thought its subject beneath the dignity of inspiration, arguing that there are many degrees of inspiration and that Marcion left Philemon untouched; the further report that some denied Pauline … Evidence: Not established (unverified report).",
+    "link": "https://bkv.unifr.ch/en/works/npnf2-06/versions/the-commentaries/divisions/8",
+    "verified": "fetched; NPNF 2nd series vol. 6 editorial summary of Jerome's commentaries (summary, not the full Latin preface)"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: Pauline authorship is undisputed. Held by: Mainstream critical and conservative scholarship; Ehrman counts Philemon among the seven undisputed letters.. Basis: Self-claim; autograph note (19); personal content; Marcion's acceptance.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Philemon and Colossians belong to the same imprisonment and dispatch. Held by: J. D. G. Dunn (commentary on both letters); widely held.. Basis: Shared names (Onesimus, Archippus, Epaphras, Mark, Aristarchus, Luke, Demas).",
+    "link": "https://bestcommentaries.com/book/3703",
+    "verified": "fetched; commentary-listing page confirming the work"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Place of writing: Rome, Caesarea, or Ephesus. Held by: L. T. Stuckenbruck, 'Colossians and Philemon', ch. 8 in J. D. G. Dunn (ed.), The Cambridge Companion to St Paul (CUP, 2003); other holders not …. Basis: Distance a runaway slave would travel; Paul's request for lodging (22).",
+    "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+    "verified": "fetched; publisher's chapter page (summary only)"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Senders Paul and Timothy; autograph 19: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence High; Direct; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Place and date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Philemon's home at Colossae: confidence Moderate; Inference (Col 4:9, 17); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the letter; place and date not stated. Positions: Paul's imprisonment and Onesimus' return named in the letter, on the three positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of composition: Not stated; envelope of three positions. Positions: Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions. Positions: Philemon's household, delivered with Onesimus (12) by inference; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Phlm 1-2; inference: Colossae (Col 4:9, 4:17)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

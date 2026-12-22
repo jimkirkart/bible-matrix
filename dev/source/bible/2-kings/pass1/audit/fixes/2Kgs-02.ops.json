@@ -1,0 +1,306 @@
+{
+ "unit": "2Kgs-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Kgs.14.25a",
+   "field": "claim",
+   "value": "The narrator states that Jeroboam restored Israel's border from Lebo-hamath to the sea of the Arabah, according to YHWH's word through his servant the prophet Jonah son of Amittai of Gath-hepher, because YHWH saw Israel's very bitter affliction with no helper and had not spoken to blot out Israel's name, so he saved them through Jeroboam son of Joash.",
+   "reason": "14:25 names 'יָם הָעֲרָבָה' (the sea of the Arabah); the identification with the Dead Sea is not made in the text."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.16.5a",
+   "field": "claim",
+   "value": "The narrator states that Rezin king of Aram and Pekah of Israel besieged Ahaz in Jerusalem but could not prevail, and that at that time Rezin king of Aram restored Elath to Aram and drove the Judeans from Eloth, and Arameans (ketiv; qere Edomites) came to Elath and dwell there to the narrator's day.",
+   "reason": "16:6 names the agent: 'הֵשִׁיב רְצִין מֶלֶךְ־אֲרָם אֶת־אֵילַת לַאֲרָם'. The former claim dropped him with a passive 'was taken from Judah'."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.17.13a",
+   "ref": "Deut.10.16",
+   "note": "'וַיַּקְשׁוּ אֶת־עָרְפָּם כְּעֹרֶף אֲבוֹתָם' (2Kgs 17:14) / 'וְעָרְפְּכֶם לֹא תַקְשׁוּ עוֹד' (Deut 10:16); shared roots קשׁה and ערף",
+   "reason": "Deut 10:16 does not contain 'עֹרֶף קָשָׁה' as the note quoted; it reads 'וְעָרְפְּכֶם לֹא תַקְשׁוּ'. The note now quotes both verses and says shared root."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.17.16a",
+   "field": "claim",
+   "value": "The narrator states that Israel forsook YHWH's commandments for the molten calves, Asherah, worship of the host of heaven and Baal, made their sons and daughters pass through the fire, practised divination and enchantment, and sold themselves to do evil, provoking YHWH, who in great anger removed them from his presence so that only the tribe of Judah remained.",
+   "reason": "17:17 says 'וַיַּעֲבִירוּ אֶת־בְּנֵיהֶם וְאֶת־בְּנוֹתֵיהֶם בָּאֵשׁ' ('made pass through the fire'); the text does not specify burning. 'Child-burning' resolved an open expression."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.17.16a",
+   "field": "topics",
+   "value": [
+    "idolatry",
+    "passing through fire",
+    "divination",
+    "anger"
+   ],
+   "reason": "The topic 'child sacrifice' carried the same resolution of 'הֶעֱבִיר ... בָּאֵשׁ' that the text leaves open; it is replaced by the text's own expression."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.17.34a",
+   "field": "claim",
+   "value": "The narrator states that to his day the settlers do according to the former customs and do not fear YHWH nor act according to the statutes, torah and commandment he gave the sons of Jacob, quoting YHWH's covenant charge to fear him alone, keep what he wrote, not forget the covenant, and be delivered by him; and states also that these nations and their descendants feared YHWH while serving their carved images.",
+   "reason": "17:34 says flatly 'אֵינָם יְרֵאִים אֶת־יְהוָה'; the word 'truly' was added to smooth the tension with 17:33 and 17:41, which the ambiguity field already records."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.18.13a",
+   "field": "claim",
+   "value": "The narrator states that Sennacherib took Judah's fortified cities; Hezekiah sent to him at Lachish saying 'I have sinned' and was assessed 300 talents of silver and 30 of gold; he gave all the silver found in the house of YHWH and the palace treasuries, and cut off the doors of the temple of YHWH and the posts which he had overlaid, and gave them to the king of Assyria.",
+   "reason": "18:16 says Hezekiah cut off 'אֶת־דַּלְתוֹת הֵיכַל יְהוָה וְאֶת־הָאֹמְנוֹת אֲשֶׁר צִפָּה'; it names no gold. The word 'gold' came from the English rendering."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.18.17a",
+   "field": "divergence",
+   "value": "The parallel account in Isa 36:2 names only the Rabshakeh as sent, where 2Kgs 18:17 names the Tartan, the Rab-saris and the Rabshakeh; 18:17 repeats 'וַיַּעֲלוּ וַיָּבֹאוּ'.",
+   "reason": "The former note asserted that 'some witnesses' of 2Kgs 18:17 name only the Rabshakeh; no such witness could be confirmed, and the difference stands in the parallel text of Isa 36:2. The note now states only what the two texts show."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.18.17a",
+   "field": "flag",
+   "value": {
+    "reason": "Whether the doubled 'וַיַּעֲלוּ וַיָּבֹאוּ' in 18:17 is deliberate or a copying slip is not decided by the text; no witness evidence has been checked."
+   },
+   "reason": "The divergence field had recorded a report about witnesses as unverified without setting a flag."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.18.19a",
+   "field": "claim",
+   "value": "The Rabshakeh, speaking in the name of the king of Assyria, challenges Hezekiah's trust: Egypt is a crushed reed; if they say they trust in YHWH, he asks whether YHWH is not the one whose high places and altars Hezekiah removed; Judah cannot even field riders for two thousand horses; and he claims YHWH himself told him to go up against the land and destroy it.",
+   "reason": "In 18:22 the Rabshakeh asks a rhetorical question ('הֲלוֹא־הוּא אֲשֶׁר הֵסִיר חִזְקִיָּהוּ אֶת־בָּמֹתָיו'); he does not say YHWH is offended. The word 'offended' was supplied."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.20.4a",
+   "ref": "2Kgs.19.34",
+   "note": "'וְגַנּוֹתִי אֶל־הָעִיר הַזֹּאת' (2Kgs 19:34) / 'וְגַנּוֹתִי עַל־הָעִיר הַזֹּאת' (2Kgs 20:6), each followed by 'לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי'",
+   "reason": "2Kgs 19:34 reads 'אֶל־הָעִיר', not 'עַל־הָעִיר' as the note quoted. The note now quotes each verse as it stands."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.20.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'נָקֵל לַצֵּל לִנְטוֹת ... לֹא כִי יָשׁוּב' contains no comparative or superlative wording: it calls one outcome easy and asks for the other. The ranking and its note about a harder, more decisive sign were built on the analyst's inference."
+  },
+  {
+   "op": "retype",
+   "id": "2Kgs.20.16a",
+   "ref": "2Kgs.25.13",
+   "type": "callback",
+   "reason": "2Kgs 25:13 contains no fulfilment notice and concerns the bronze of the temple, not 'all that is in your house' (20:17). Only the root נשׂא with 'בָּבֶלָה' is shared, so the link is a verbal callback, not a fulfilment."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.20.16a",
+   "ref": "2Kgs.25.13",
+   "note": "'וְנִשָּׂא ... בָּבֶלָה' (2Kgs 20:17) / 'וַיִּשְׂאוּ אֶת־נְחֻשְׁתָּם בָּבֶלָה' (2Kgs 25:13); shared root נשׂא with 'בָּבֶלָה'",
+   "reason": "The former note paraphrased; it now quotes the forms both verses share."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.21.4a",
+   "ref": "Deut.18.10",
+   "note": "'וְהֶעֱבִיר אֶת־בְּנוֹ בָּאֵשׁ וְעוֹנֵן וְנִחֵשׁ' (2Kgs 21:6) / 'מַעֲבִיר בְּנוֹ־וּבִתּוֹ בָּאֵשׁ' and 'מְעוֹנֵן וּמְנַחֵשׁ' (Deut 18:10); shared roots. The terms אוֹב and יִדְּעֹנִי stand in the following verse, Deut 18:11.",
+   "reason": "The words 'שֹׁאֵל אוֹב וְיִדְּעֹנִי' quoted for Deut 18:10 stand in Deut 18:11. The note now quotes the wording 18:10 shares with 2Kgs 21:6 and names 18:11 for the rest."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.21.7a",
+   "ref": "2Sam.7.10",
+   "reason": "2Kgs 21:8 ('וְלֹא אֹסִיף לְהָנִיד רֶגֶל יִשְׂרָאֵל') and 2Sam 7:10 ('וְלֹא יִרְגַּז עוֹד') share no wording, and the text draws no connection between them. A link resting on theme alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.22.3a",
+   "field": "ambiguity",
+   "value": "22:7 ('אַךְ לֹא־יֵחָשֵׁב אִתָּם הַכֶּסֶף ... כִּי בֶאֱמוּנָה הֵם עֹשִׂים') may continue Josiah's instruction or be the narrator's comment; the text marks no change of speaker.",
+   "reason": "The entry assigned 22:7 to Josiah's speech in the speaker and evaluation fields without disclosing that the verse can be read as narrator comment."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.22.3a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Josiah (or the narrator; see ambiguity)",
+     "of": "the workmen",
+     "ref": "2Kgs.22.7",
+     "note": "they act in faithfulness (בֶאֱמוּנָה)"
+    }
+   ],
+   "reason": "The evaluation in 22:7 may belong to Josiah or to the narrator; the evaluator now states that."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.18.19a",
+   "finding": "2Kgs.18.24 (ENG): 'my masters servants' missing an apostrophe",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "retype",
+   "id": "2Kgs.22.18a",
+   "ref": "2Kgs.23.30",
+   "type": "callback",
+   "reason": "2Kgs 23:30 contains no fulfilment notice, and the former note described a contrast rather than a fulfilment. The passages share only the root קבר, so the link is a verbal callback."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.22.18a",
+   "ref": "2Kgs.23.30",
+   "note": "'וְנֶאֱסַפְתָּ אֶל־קִבְרֹתֶיךָ בְּשָׁלוֹם' (2Kgs 22:20) / 'וַיִּקְבְּרֻהוּ בִּקְבֻרָתוֹ' (2Kgs 23:30); shared root קבר",
+   "reason": "The former note ('contrast בְּשָׁלוֹם') supplied an interpretation; the note now quotes the forms the two verses share. The tension is already recorded in the flag."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.23.8a",
+   "ref": "Deut.18.6",
+   "reason": "2Kgs 23:8-9 shares no wording with Deut 18:6, and the text draws no connection to that law. A link resting on theme alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.23.8a",
+   "field": "flag",
+   "value": {
+    "reason": "'בָּמוֹת הַשְּׁעָרִים' (23:8, 'high places of the gates') is an unusual expression whose sense is uncertain; proposed emendations have not been checked against any source."
+   },
+   "reason": "The former flag reported an emendation as 'often' made without a source. The flag now states the uncertainty of the wording and that no emendation has been verified."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.23.13a",
+   "field": "flag",
+   "value": {
+    "reason": "'הַר־הַמַּשְׁחִית' (23:13) occurs only here; the text does not explain the name."
+   },
+   "reason": "The former flag offered an unsourced explanation of the name as wordplay, which the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.23.13a",
+   "field": "setting",
+   "value": "facing Jerusalem, on the right of the Mount of the Destroyer",
+   "reason": "The setting identified the site as the Mount of Olives east of Jerusalem; the text says only 'עַל־פְּנֵי יְרוּשָׁלִַם אֲשֶׁר מִימִין לְהַר־הַמַּשְׁחִית'."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.23.13a",
+   "field": "claim",
+   "value": "The narrator states that Josiah defiled the high places facing Jerusalem, on the right of the Mount of the Destroyer, that Solomon had built for Ashtoreth, Chemosh and Milcom, broke the pillars, cut down the Asherim and filled their sites with human bones.",
+   "reason": "The claim placed the high places 'east of Jerusalem', an identification beyond the text's 'עַל־פְּנֵי יְרוּשָׁלִַם'."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.23.13a",
+   "ref": "1Kgs.11.7",
+   "note": "'יִבְנֶה שְׁלֹמֹה בָּמָה לִכְמוֹשׁ שִׁקֻּץ מוֹאָב' and 'שִׁקֻּץ בְּנֵי עַמּוֹן' (1Kgs 11:7) / 'אֲשֶׁר בָּנָה שְׁלֹמֹה' and 'וְלִכְמוֹשׁ שִׁקֻּץ מוֹאָב' (2Kgs 23:13)",
+   "reason": "The note quoted 'בָּנָה שְׁלֹמֹה בָּמָה' for 1Kgs 11:7, which reads 'יִבְנֶה שְׁלֹמֹה בָּמָה'. The note now quotes each verse as it stands."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.23.24a",
+   "ref": "2Kgs.18.5",
+   "note": "'וְכָמֹהוּ לֹא־הָיָה לְפָנָיו מֶלֶךְ' (2Kgs 23:25) / 'וְאַחֲרָיו לֹא־הָיָה כָמֹהוּ בְּכֹל מַלְכֵי יְהוּדָה' (2Kgs 18:5)",
+   "reason": "The note named an 'incomparability formula' without quoting either verse; a formula link must quote the shared wording."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.23.31a",
+   "field": "setting",
+   "value": "Jerusalem and Riblah in the land of Hamath, reign of Jehoahaz",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem and Riblah, 609')."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.24.8a",
+   "field": "setting",
+   "value": "Jerusalem, reign of Jehoiachin, the eighth year of Nebuchadnezzar",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem, reign of Jehoiachin, 597')."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.24.8a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag compared the text with the Babylonian Chronicle, a source outside the text. Under the governing rule of pure exegesis, outside records are not brought in; 24:12 states the eighth year and raises no internal difficulty."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.24.13a",
+   "field": "setting",
+   "value": "Jerusalem, reign of Jehoiachin",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem, reign of Jehoiachin, 597')."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.25.1a",
+   "field": "setting",
+   "value": "Jerusalem, Zedekiah's ninth to eleventh years; Riblah",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem, 588-586')."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.25.8a",
+   "field": "setting",
+   "value": "Jerusalem, the nineteenth year of Nebuchadnezzar",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem, 586')."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.25.8a",
+   "ref": "1Kgs.9.8",
+   "reason": "1Kgs 9:8 ('וְהַבַּיִת הַזֶּה יִהְיֶה עֶלְיוֹן') shares no wording with 25:8-12 beyond the common noun 'house', and the text draws no connection. A link resting on theme alone is removed."
+  },
+  {
+   "op": "retype",
+   "id": "2Kgs.25.13a",
+   "ref": "2Kgs.20.17",
+   "type": "callback",
+   "reason": "2Kgs 25:13 contains no fulfilment notice and concerns the temple bronze, not 'all that is in your house' (20:17). Only the root נשׂא with 'בָּבֶלָה' is shared."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.25.13a",
+   "ref": "2Kgs.20.17",
+   "note": "'וַיִּשְׂאוּ אֶת־נְחֻשְׁתָּם בָּבֶלָה' (2Kgs 25:13) / 'וְנִשָּׂא ... בָּבֶלָה' (2Kgs 20:17); shared root נשׂא with 'בָּבֶלָה'",
+   "reason": "The note now quotes the forms both verses share."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.25.13a",
+   "field": "setting",
+   "value": "Jerusalem temple, after the burning of the city",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Jerusalem temple, 586')."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.25.25a",
+   "ref": "Deut.17.16",
+   "reason": "The passages share only the place name Egypt ('מִצְרָיִם' / 'מִצְרַיְמָה'), and the text draws no connection to the law of the king. A link resting on a single name is removed."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.25.27a",
+   "field": "setting",
+   "value": "Babylon, the thirty-seventh year of Jehoiachin's exile",
+   "reason": "The setting gave an absolute calendar date drawn from outside the text as fact; the text dates events only by regnal years and months. The setting now uses the text's own frame. (was: 'Babylon, 561')."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.14.8a",
+   "ref": "Judg.9.15",
+   "note": "'הַחוֹחַ אֲשֶׁר בַּלְּבָנוֹן' and 'הָאֶרֶז' (2Kgs 14:9) / 'הָאָטָד' and 'אַרְזֵי הַלְּבָנוֹן' (Judg 9:15); a plant fable of a thorn and the cedar(s) of Lebanon",
+   "reason": "The doubtful link to Judg 9:8 was already moved to Judg 9:15 in the major-finding pass. The note quoted 'אָטָד', whereas Judg 9:15 reads 'הָאָטָד'; it now quotes the forms exactly as printed."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,56 @@
+{
+ "book": "Mal",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.read.from",
+   "problem": "read.from (-515) precedes written.from (-500): first reception placed before composition.",
+   "evidence": "tl check: read -515..-400; written -500..-250.",
+   "proposed_fix": "Set the read position to the composition positions (-500..-400 on Hill/Petersen; -458..-430 on the Targum identification) and read.from to -500."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Mal 4:4-6 (MT 3:22-24; the local Mal.json has no chapter 4); Luke 1:17 note 'Mal 4:6' (MT 3:24). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[1].states",
+   "problem": "The attribution of the Megillah 15a opinions may be reversed: the auditor's recollection is that R. Nahman identifies Malachi with Mordecai and R. Joshua b. Korha with Ezra, the reverse of the record. The record marks the item as reported and unverified (Wikipedia, search-only); the audit search budget was exhausted, so this could not be checked.",
+   "evidence": "Record states 'Malachi is Mordecai (R. Joshua b. Korha); Malachi is Ezra (R. Nahman)'.",
+   "proposed_fix": "Open b. Megillah 15a (e.g. halakhah.com Megillah page) and quote the attributions exactly before Pass 2 relies on them."
+  },
+  {
+   "severity": "minor",
+   "field": "function_in_corpus.summary",
+   "problem": "'Last of the Twelve in all attested orders' conflicts with the record's own shared scholarship entry that 4QXIIa may attest Jonah after Malachi (contested).",
+   "evidence": "Record scholarship (4QXIIa, Fuller/Jones vs Guillaume/Hartog).",
+   "proposed_fix": "Write 'Last of the Twelve in the MT and Greek orders; 4QXIIa may attest Jonah after Malachi (contested).'"
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions",
+   "problem": "The Megillah 15a identification with Mordecai (reported) is not plotted, though the Ezra identification is.",
+   "evidence": "Record.",
+   "proposed_fix": "Add a tier-5 position for the Mordecai identification (Persian period, dates as reckoned from Esther, labelled inference), or note why it is excluded."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Origen's list of the twenty-two books as quoted by Eusebius (EH 6.25) omits the Twelve, although the count requires them; this is commonly regarded as an accidental omission (auditor's knowledge, not re-fetched). It is a known feature of a major witness for the Twelve and is not recorded.",
+   "evidence": "Shared witness list (Baba Bathra, Josephus, Melito, Qumran, Seder Olam, Jerome).",
+   "proposed_fix": "Add Origen (EH 6.25) as a tier-4 witness with the omission stated and the explanation labelled as scholarly inference."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[2Esd 1:39-40].states",
+   "problem": "The quotation begins at 'Hosea', omitting that the list of leaders opens with 'Abraham, Isaac, and Jacob' (1:39).",
+   "evidence": "Local 2Esd.json 1.39: 'Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas'.",
+   "proposed_fix": "Write: \"Lists as leaders 'Abraham, Isaac and Jacob' and then 'Hosea and Amos and Micah ... and Malachi, who is also called the messenger of the Lord'.\""
+  }
+ ],
+ "verdict": "sound with corrections"
+}

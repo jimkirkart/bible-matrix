@@ -1,0 +1,193 @@
+{
+ "unit": "Luke-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Luke.6.17a",
+   "finding": "English 6.17 carries words that stand in Greek 6.18",
+   "reason": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Luke.7.18a",
+   "finding": "English 7.18/7.19 boundary differs from the SBLGNT",
+   "reason": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "set",
+   "id": "Luke.6.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.7.44a",
+   "field": "priority",
+   "value": null,
+   "reason": "πολύ and ὀλίγον are set against each other without comparative or superlative wording; the contrast is a plain antithesis, not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.9.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "The rhetorical question τί γὰρ ὠφελεῖται contains no comparative word; 'outweighs' was the analyst's inference."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.9.23a",
+   "ref": "Luke.12.9",
+   "note": "Shared root: 'ἀρνησάσθω ἑαυτὸν' (9:23) and 'ὁ δὲ ἀρνησάμενός με' … 'ἀπαρνηθήσεται ἐνώπιον τῶν ἀγγέλων τοῦ θεοῦ' (12:9); compare 'τῶν ἁγίων ἀγγέλων' (9:26).",
+   "reason": "The note stated a theme only; the link rests on the shared root of denial and the angels before whom the Son of Man acts, and the forms of both passages are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.9.21a",
+   "ref": "Luke.9.44",
+   "note": "Shared wording: 'τὸν υἱὸν τοῦ ἀνθρώπου' (9:22) and 'ὁ γὰρ υἱὸς τοῦ ἀνθρώπου μέλλει παραδίδοσθαι' (9:44), both announcing what the Son of Man will undergo.",
+   "reason": "The note quoted only the target verse; the wording of both passages is now quoted."
+  },
+  {
+   "op": "retarget",
+   "id": "Luke.9.21a",
+   "ref": "Luke.18.31",
+   "new": "Luke.18.33",
+   "note": "Shared root and phrase: 'ἀποκτανθῆναι καὶ τῇ τρίτῃ ἡμέρᾳ' (9:22) and 'ἀποκτενοῦσιν αὐτόν, καὶ τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστήσεται' (18:33).",
+   "reason": "The note named a theme without quoting wording; the shared words stand in 18:33, not 18:31, so the link is retargeted and the forms of both passages are quoted."
+  },
+  {
+   "op": "set",
+   "id": "Luke.6.35a",
+   "field": "claim",
+   "value": "Jesus commands love of enemies, doing good and lending expecting nothing back (or despairing of no one), promising a great reward and sonship of the Most High, because God is kind to the ungrateful and evil; he commands mercy as the Father is merciful.",
+   "reason": "μηδὲν ἀπελπίζοντες may mean 'expecting nothing in return' or 'despairing of nothing'; the claim chose one sense without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Luke.6.35a",
+   "field": "ambiguity",
+   "value": "μηδὲν ἀπελπίζοντες (6.35) may mean 'expecting nothing in return' or 'despairing of nothing / no one'.",
+   "reason": "The two senses were not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Luke.6.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "Ὕψιστος is a divine title used without comparison; divine titles are not rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "Luke.8.26a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry is chiefly narrative report, as its claim states, and the neighbouring entry Luke.8.30a, which also contains words of the possessed man, is typed narrator; the ambiguity field already discloses the voice of 8.28."
+  },
+  {
+   "op": "set",
+   "id": "Luke.8.26a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the narrator typing, as in Luke.8.30a."
+  },
+  {
+   "op": "set",
+   "id": "Luke.8.26a",
+   "field": "flag",
+   "value": {
+    "reason": "Place-name variant at 8.26 (Γερασηνῶν / Γαδαρηνῶν / Γεργεσηνῶν) unverified."
+   },
+   "reason": "The divergence field records a real variant, and every stated variant is flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Luke.6.20a",
+   "field": "claim",
+   "value": "Jesus declares blessed the poor, for the kingdom of God is yours; those hungry now, for they will be filled; those weeping now, for they will laugh; and those hated, excluded and reviled on account of the Son of Man, who are to rejoice because their reward is great in heaven, since the fathers treated the prophets the same way.",
+   "reason": "Luke 6:20 has the second person ὑμετέρα ἐστὶν ἡ βασιλεία τοῦ θεοῦ."
+  },
+  {
+   "op": "set",
+   "id": "Luke.7.27a",
+   "field": "claim",
+   "value": "Jesus states that John is the one of whom it is written, 'Behold, I send my messenger before your face, who will prepare your way before you'.",
+   "reason": "The quotation leaves the sending 'I' unnamed; the claim had supplied God as the sender."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.7.27a",
+   "ref": "Mal.3.1",
+   "note": "Luke 'Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου' … 'ὃς κατασκευάσει τὴν ὁδόν σου'; Hebrew 'הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי'; Greek OT (Swete) 'Ἰδοὺ ἐξαποστέλλω τὸν ἄγγελόν μου, καὶ ἐπιβλέψεται ὁδὸν πρὸ προσώπου μου'. The Hebrew is nearer κατασκευάσει τὴν ὁδόν; the second person σου agrees with neither.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.7.27a",
+   "ref": "Exod.23.20",
+   "note": "Luke 'Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου' agrees with the Greek OT (Swete) 'ἰδοὺ ἐγὼ ἀποστέλλω' … 'μου πρὸ προσώπου σου' except for ἐγώ; Hebrew 'הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ'.",
+   "reason": "The agreement, formerly marked unverified, has been checked in the Septuagint of Swete (whose digital text misprints the noun by OCR, so only the surrounding words are quoted); the former note's 'verbatim' passed over Luke's lack of ἐγώ."
+  },
+  {
+   "op": "set",
+   "id": "Luke.7.27a",
+   "field": "flag",
+   "value": {
+    "reason": "Composite quotation; the shift to second person 'your way' is not in Mal 3:1."
+   },
+   "reason": "The agreement with the Hebrew and the Greek OT has now been checked in the Septuagint of Swete; the composite form remains."
+  },
+  {
+   "op": "set",
+   "id": "Luke.8.4a",
+   "field": "form",
+   "value": {
+    "label": "parable",
+    "criterion": "narrative similitude introduced in Jesus' speech with a figure (ὁ σπείρων) and a closing call to hear"
+   },
+   "reason": "The parable has ὁ σπείρων, not an indefinite τις; the criterion now describes the text."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.7.21a",
+   "ref": "Isa.61.1",
+   "note": "Shared lemmas: Luke 'πτωχοὶ εὐαγγελίζονται'; Greek OT (Swete) 'εὐαγγελίσασθαι πτωχοῖς'; Hebrew 'לְבַשֵּׂר עֲנָוִים'. Luke agrees more closely with the Greek OT.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.7.21a",
+   "ref": "Isa.35.5",
+   "note": "Shared lemmas: Luke 'τυφλοὶ ἀναβλέπουσιν' … 'κωφοὶ ἀκούουσιν'; Greek OT (Swete) 'ὀφθαλμοὶ τυφλῶν' and 'ὦτα κωφῶν ἀκούσονται'; Hebrew 'עִוְרִים' and 'חֵרְשִׁים'. The lame (Luke 'χωλοὶ περιπατοῦσιν') stand in the next verse, 35:6.",
+   "reason": "The note quoted the word for the lame from 35:6 under a link to 35:5 and marked the whole unverified; the Septuagint of Swete has been checked, 35:5 is quoted verbatim, and 35:6 is described."
+  },
+  {
+   "op": "set",
+   "id": "Luke.7.21a",
+   "field": "flag",
+   "value": {
+    "reason": "OT allusions in the list rest on shared vocabulary only and are unmarked by a citation formula."
+   },
+   "reason": "The wording has now been checked in the Hebrew and in the Septuagint of Swete; the unmarked character of the allusions remains."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.9.54a",
+   "ref": "2Kgs.1.10",
+   "note": "Luke 'πῦρ καταβῆναι ἀπὸ τοῦ οὐρανοῦ'; Greek OT (Swete, 4 Kingdoms 1:10) 'καταβήσεται πῦρ ἐκ τοῦ οὐρανοῦ'; Hebrew 'תֵּרֶד אֵשׁ מִן־הַשָּׁמַיִם'. Shared lemmas; Luke has ἀπό for ἐκ and an infinitive for the future.",
+   "reason": "The former note called the wording near-verbatim and unverified; the Septuagint of Swete has been checked, and the differences in preposition and verb form are now stated."
+  }
+ ],
+ "unitemised": []
+}

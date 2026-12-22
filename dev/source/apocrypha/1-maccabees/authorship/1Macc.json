@@ -1,0 +1,734 @@
+{
+ "book": "1Macc",
+ "name": "1 Maccabees",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 Macc 1:1-9",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+1%3A1&version=NRSVUE",
+   "states": "The narrative opens with Alexander son of Philip defeating Darius and the division of his kingdom among his officers.",
+   "bearing": "Background setting; the narrative is framed as a sequel to the Macedonian conquest, not as a self-description of the author."
+  },
+  {
+   "ref": "1 Macc 1:10",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+1%3A10&version=NRSVUE",
+   "states": "Antiochus Epiphanes began to reign in the 137th year of the kingdom of the Greeks.",
+   "bearing": "The book dates events by an era of the Greek (Seleucid) kingdom; this is its own chronology."
+  },
+  {
+   "ref": "1 Macc 9:22",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+9%3A22&version=NRSVUE",
+   "states": "The rest of the acts of Judas, his wars and brave deeds and his greatness, were not written, for they were very many.",
+   "bearing": "The narrator acknowledges selection; uses the formula of the canonical books of Kings."
+  },
+  {
+   "ref": "1 Macc 4:46; 9:27 (project 9.26); 14:41",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+14%3A41&version=NRSVUE",
+   "states": "Stones of the defiled altar are stored until a prophet should come (4:46); great distress such as had not been since prophets ceased to appear (9:27); Simon is made leader and high priest for ever until a faithful prophet should arise (14:41).",
+   "bearing": "The book places its own time after the cessation of prophecy and does not claim prophetic authority for itself."
+  },
+  {
+   "ref": "1 Macc 14:27-49",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+14%3A27&version=NRSVUE",
+   "states": "A copy of the decree honouring Simon, dated 18 Elul of year 172, the third year of Simon as high priest, to be inscribed on bronze tablets on Mount Zion and deposited in the treasury.",
+   "bearing": "The author incorporates documents and claims to reproduce them; bearing on sources, not on authorship."
+  },
+  {
+   "ref": "1 Macc 16:23-24",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+16%3A23&version=NRSVUE",
+   "states": "The rest of the acts of John, his wars and brave deeds, the walls he built, and his achievements, are written in the book of the days of his high priesthood, from the time he became high priest after his father.",
+   "bearing": "The latest datum in the book: it knows John Hyrcanus' high priesthood and refers to a chronicle of it. Direct evidence for a date after Hyrcanus' accession (SE 177); whether his rule had ended when this was written is an inference from the closing formula, not a statement."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Macc 2:13-15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A13&version=NRSVUE",
+   "states": "Judas collected the books that had been lost on account of the war, and they are in our possession.",
+   "bearing": "Does not name 1 Maccabees; testifies only to book-collecting under Judas. No canonical text cites 1 Maccabees by name."
+  },
+  {
+   "ref": "4 Macc 3:19-4:26; 2 Macc 3-7",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+3%3A19&version=NRSVUE",
+   "states": "Later books narrate the same Seleucid crisis independently.",
+   "bearing": "Parallel accounts, not citations of 1 Maccabees. The canon gives no explicit use of 1 Maccabees."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Origen, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "Origen d. c. AD 253/254; Eusebius c. AD 311-325",
+   "states": "After the twenty-two books of the Hebrews: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel' (NPNF translation).",
+   "direct_or_inference": "Direct for a Semitic title known to Origen and for the book standing outside the 22. Which Maccabean book the title designates (1 Maccabees is generally assumed) is an inference; the meaning of the title is unresolved.",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391-392",
+   "states": "Books outside the Hebrew canon are to be placed among the apocrypha; the first book of Maccabees he found to be Hebrew, the second is Greek, which can be shown from the style itself.",
+   "direct_or_inference": "Direct: Jerome reports seeing a Hebrew first book of Maccabees. Whether it was the original or a retranslation is not stated by him.",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Jewish Antiquities 12-13",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Josephus narrates the Maccabean revolt through Simon's rule in an order closely parallel to 1 Maccabees.",
+   "direct_or_inference": "Inference (scholarly): Josephus does not name 1 Maccabees as his source. Not opened in this pass.",
+   "link": "https://lexundria.com/j_aj/12.265-12.286/wst",
+   "verified": "fetched; Whiston translation of Antiquities 12.265-286 (opening of the Maccabean narrative only)",
+   "note": "Pass 2: verify the parallel at the project-verified Antiquities host (lexundria.com/j_aj/12.<section>/wst)."
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Bearing: no book of Maccabees is named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit as books 'not indeed included in the Canon, but appointed by the Fathers to be read'. Maccabees is not mentioned anywhere in the letter. Bearing: Maccabees is neither in the canon nor among the books to be read.",
+   "direct_or_inference": "Direct as to the letter; absence of Maccabees",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical books; which two is not stated (Inference: 1 and 2 Maccabees).",
+   "direct_or_inference": "Direct as to the list; identification of the two books is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 1.21",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Refers to Esther and Mordecai, \"whose book is still extant, as also that of the Maccabees\" (Stromata 1.21).",
+   "direct_or_inference": "Not established",
+   "link": "https://logoslibrary.org/clement/stromata/121.html",
+   "verified": "fetched; Wilson translation (ANF) of Stromata 1.21",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Tertullian, Adversus Judaeos 4",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to refer to the Maccabees fighting on the sabbath (cf. 1 Macc 2:39-41). Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/works/cpl-33/versions/an-answer-to-the-jews/divisions/5",
+   "verified": "fetched; ANF translation of Adversus Judaeos chapter 4 (\"Of the Observance of the Sabbath\") at the BKV library",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Hippolytus, Commentary on Daniel",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "Draws on the Maccabean narrative: commenting on Daniel, Hippolytus writes, 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks' (Commentary on Daniel, section II.32 in the BKV English text). The book of Maccabees is not named in this passage.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35",
+   "verified": "fetched; BKV (Fribourg) English translation of Hippolytus, Commentarii in Danielem (CPG 1873), section II.32",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Written by a Judean Jew favourable to the Hasmonean house, in Hebrew, after the accession of John Hyrcanus (134 BC); commonly placed late in or shortly after Hyrcanus' reign (d. 104 BC) and before Pompey's capture of Jerusalem (63 BC), on the grounds that Rome is portrayed favourably (1 Macc 8).",
+   "holders": "Standard introductions (e.g. Goldstein, Anchor Bible 41, 1976; the USCCB introduction to 1 Maccabees, opened, says it 'was written about 100 B.C., in Hebrew' by 'probably a Palestinian Jew'). Specific attributions not verified this pass; the window is generic and is not to be read as any one holder's view (the auditor reports that Goldstein dates the book early in Hyrcanus' reign; to be verified).",
+   "basis": "16:23-24; Hebraic Greek; Jerome's report; pro-Roman chapter 8.",
+   "tier": 6,
+   "link": "https://bible.usccb.org/bible/1maccabees/0",
+   "verified": "fetched"
+  },
+  {
+   "position": "General reference account of authorship, language and date.",
+   "holders": "Jewish Virtual Library (Encyclopaedia Judaica entry)",
+   "basis": "Reference summary.",
+   "tier": 6,
+   "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-first-book-of",
+   "verified": "fetched; Encyclopaedia Judaica (2007, Gale) entry reproduced by the Jewish Virtual Library"
+  }
+ ],
+ "conflicts": [
+  "Origen (EH 6.25) gives a Semitic title 'Sarbeth Sabanaiel' and Jerome reports a Hebrew first book of Maccabees, while the book survives only in Greek and its versions; no Hebrew copy is known to the analyst. Recorded, not resolved.",
+  "1 Macc 16:23-24 uses the closing formula of the books of Kings, which may imply Hyrcanus' reign was complete (after 104 BC); the text does not state this. Scholarship divides on whether composition fell during or after his reign.",
+  "1 Macc 14:41 and 4:46 locate the narrative after the cessation of prophecy; 2 Maccabees, by contrast, narrates heavenly apparitions (2 Macc 2:21; 3:24-28). Different theological registers, recorded without harmonizing."
+ ],
+ "author": {
+  "summary": "Not named in the book; anonymous Judean writer. No ancient witness consulted names an author.",
+  "detail": "The book names no author and contains no first-person statement of authorship. Its final verses (16:23-24) refer to 'the book of the days of [John's] high priesthood', so the writer worked after John Hyrcanus became high priest. Origen (EH 6.25) and Jerome (Prologus Galeatus) testify to a Semitic title and a Hebrew text, but neither names an author. Scholarship infers a Judean, pro-Hasmonean writer from the book's perspective; that is inference."
+ },
+ "composition_date": {
+  "summary": "After 134 BC (16:23-24); scholarship commonly c. 134-63 BC; latest firm bound from witnesses: Origen (before c. AD 254).",
+  "detail": "Direct internal evidence fixes a terminus post quem at John Hyrcanus' accession, SE 177 (1 Macc 16:14-24), conventionally 134 BC (conversion of the Seleucid era is a tier-6 inference; Macedonian and Babylonian reckonings differ by about half a year). Scholarship commonly places composition before 63 BC on the inference that the favourable portrait of Rome (ch. 8) predates Pompey. If Josephus used it (scholarly inference, not verified this pass), it existed by c. AD 93-94. Origen's citation is the earliest witness consulted that names a book of Maccabees."
+ },
+ "original_audience": {
+  "summary": "Not stated; inferred: Jews of Judea under Hasmonean rule, reading in Hebrew.",
+  "detail": "The book has no address or dedication. Its Hebrew original (Jerome's report), its dating by the Seleucid era, its incorporation of public decrees for Simon (14:27-49) and its reference to Hyrcanus' annals suggest a Judean readership; this is inference.",
+  "basis": "inference: 16:23-24; 14:27-49; Jerome, Prologus Galeatus (Hebrew text)"
+ },
+ "purpose_then": {
+  "summary": "No purpose statement; the book records the deliverance of Israel through Mattathias and his sons and the establishment of Simon's high priesthood.",
+  "detail": "The book states no purpose. Its own emphases are the defilement of the sanctuary (1:20-64), its rededication and the institution of the annual feast (4:36-59), and the decree making Simon leader and high priest 'until a faithful prophet should arise' (14:41). Any statement that it legitimates the Hasmonean house is an inference from these emphases."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites it.",
+  "detail": "No book of the Hebrew Bible, deuterocanon or New Testament cites 1 Maccabees by name. Origen (EH 6.25) places it 'besides' the 22 Hebrew books; Jerome places it among the apocrypha. Its canonical status differs between communions (later reception, recorded separately). The feast of Dedication it institutes (1 Macc 4:59) is named in John 10:22 without reference to the book; that is a shared event, not a citation."
+ },
+ "certainty": [
+  {
+   "claim": "The book was written after John Hyrcanus became high priest.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (16:23-24)",
+   "confidence": "High"
+  },
+  {
+   "claim": "The book was originally written in Hebrew.",
+   "tiers": "early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship",
+   "direct_or_inference": "Direct report (Jerome) plus scholarly inference from style",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Composition before 63 BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Identity of the author.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Meaning and textual form of the title 'Sarbeth Sabanaiel' (Origen); the analyst has not consulted the Greek of EH 6.25 or the scholarly proposals.",
+  "Whether Josephus' Antiquities 12-13 depends on 1 Maccabees (open lexundria Ant. 12.240ff in Pass 2).",
+  "Whether 16:23-24 implies the end of Hyrcanus' reign.",
+  "Seleucid-era conversion convention used by the book (Macedonian vs Babylonian reckoning).",
+  "Verify the auditor-reported pre-Origen witnesses (Clement of Alexandria, Stromata 1.21; Tertullian, Adversus Judaeos 4; Hippolytus). If Clement is confirmed, the upper bound of the written lane moves to c. AD 200.",
+  "Verify each named holder's date for 1 Maccabees separately (Goldstein reported by the auditor to date it early in Hyrcanus' reign)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -334,
+   "to": -134,
+   "basis": "1 Macc 1:1-9 (Alexander background) and 1:10-16:24 (SE 137-177); BC conversions are tier-6 inference.",
+   "positions": [
+    {
+     "label": "prologue: Alexander and successors (1 Macc 1:1-9)",
+     "from": -334,
+     "to": -301,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "main narrative, SE 137 to SE 177 (1:10; 16:14)",
+     "from": -175,
+     "to": -134,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -134,
+   "to": 254,
+   "basis": "Terminus post quem 16:23-24 (direct), closed above by the earliest attestation (Origen); scholarly window within it.",
+   "positions": [
+    {
+     "label": "after Hyrcanus' accession (16:23-24); upper bound: earliest attestation, Origen's list in Eusebius EH 6.25 ('the Maccabees ... Sarbeth Sabanaiel'), before c. AD 254",
+     "from": -134,
+     "to": 254,
+     "tiers": "scripture, early Christian writers to c. AD 300"
+    },
+    {
+     "label": "common scholarly window: during or after Hyrcanus, before Pompey (standard introductions, e.g. Goldstein, USCCB; generic, unverified)",
+     "from": -134,
+     "to": -63,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -134,
+   "to": -63,
+   "basis": "Not stated; inferred first readership in Judea within the composition window.",
+   "positions": [
+    {
+     "label": "Judean readership (analyst's reckoning from the scholarly composition window)",
+     "from": -134,
+     "to": -63,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named; anonymous Judean writer after John Hyrcanus' accession (16:23-24)",
+  "certainty": "Author unknown; post-134 BC date direct; Hebrew original reported (Jerome)",
+  "basis": "1 Macc 16:23-24 refers to the annals of Hyrcanus' high priesthood. Origen (EH 6.25) gives a Semitic title, outside the 22; Jerome reports a Hebrew first Maccabees; not in Melito or Athanasius; Carthage 397: two books of Maccabees. Scholarship: c. 134-63 BC (inference from pro-Roman ch. 8).",
+  "audience": "Not stated; inferred Judean Jews under Hasmonean rule",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Origen, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (Origen d. c. AD 253/254; Eusebius c. AD 311-325). Source type: early Christian writers to c. AD 300. After the twenty-two books of the Hebrews: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel' (NPNF translation). Evidence: Direct for a Semitic title known to Origen and for the book standing outside the 22. Which Maccabean book the title designates (1 Maccabees is generally assumed) is an inference; the meaning of the title is unresolved..",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392). Source type: early versions and Jewish tradition. Books outside the Hebrew canon are to be placed among the apocrypha; the first book of Maccabees he found to be Hebrew, the second is Greek, which can be shown from the style itself. Evidence: Direct: Jerome reports seeing a Hebrew first book of Maccabees. Whether it was the original or a retranslation is not stated by him..",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities 12-13 (c. AD 93-94). Source type: first-century writers. Josephus narrates the Maccabean revolt through Simon's rule in an order closely parallel to 1 Maccabees. Evidence: Inference (scholarly): Josephus does not name 1 Maccabees as his source. Not opened in this pass..",
+    "link": "https://lexundria.com/j_aj/12.265-12.286/wst",
+    "verified": "fetched; Whiston translation of Antiquities 12.265-286 (opening of the Maccabean narrative only)"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the letter; absence of Maccabees.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical … Evidence: Direct as to the list; identification of the two books is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 1.21 (c. AD 200). Source type: early Christian writers to c. AD 300. Refers to Esther and Mordecai, \"whose book is still extant, as also that of the Maccabees\" (Stromata 1.21). Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/121.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 1.21"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, Adversus Judaeos 4 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to refer to the Maccabees fighting on the sabbath (cf. 1 Macc 2:39-41). Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpl-33/versions/an-answer-to-the-jews/divisions/5",
+    "verified": "fetched; ANF translation of Adversus Judaeos chapter 4 (\"Of the Observance of the Sabbath\") at the BKV library"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. Draws on the Maccabean narrative: commenting on Daniel, Hippolytus writes, 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks' (Commentary on Daniel, section II.32 in the BKV English text). … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35",
+    "verified": "fetched; BKV (Fribourg) English translation of Hippolytus, Commentarii in Danielem (CPG 1873), section II.32"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Written by a Judean Jew favourable to the Hasmonean house, in Hebrew, after the accession of John Hyrcanus (134 BC); commonly placed late in or shortly after Hyrcanus' reign (d. 104 BC) and before … Held by: Standard introductions (e.g. Goldstein, Anchor Bible 41, 1976; the USCCB introduction to 1 Maccabees, opened, says it 'was written about 100 B.C., in …. Basis: 16:23-24; Hebraic Greek; Jerome's report; pro-Roman chapter 8.",
+    "link": "https://bible.usccb.org/bible/1maccabees/0",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: General reference account of authorship, language and date. Held by: Jewish Virtual Library (Encyclopaedia Judaica entry). Basis: Reference summary.",
+    "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-first-book-of",
+    "verified": "fetched; Encyclopaedia Judaica (2007, Gale) entry reproduced by the Jewish Virtual Library"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The book was written after John Hyrcanus became high priest.: confidence High; Direct (16:23-24); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The book was originally written in Hebrew.: confidence Moderate; Direct report (Jerome) plus scholarly inference from style; supported by early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Composition before 63 BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Identity of the author.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: 1 Macc 1:1-9 (Alexander background) and 1:10-16:24 (SE 137-177); BC conversions are tier-6 inference. Positions: prologue: Alexander and successors (1 Macc 1:1-9) (334–301 BC; scripture, modern critical scholarship); main narrative, SE 137 to SE 177 (1:10; 16:14) (175–134 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Terminus post quem 16:23-24 (direct), closed above by the earliest attestation (Origen); scholarly window within it. Positions: after Hyrcanus' accession (16:23-24); upper bound: earliest attestation, Origen's list in Eusebius EH 6.25 ('the Maccabees ... Sarbeth Sabanaiel'), before c. AD 254 (134 BC – AD 254; scripture, early Christian writers to c. AD 300); common scholarly window: during or after Hyrcanus, before Pompey (standard introductions, e.g. Goldstein, USCCB; generic, unverified) (134–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: Not stated; inferred first readership in Judea within the composition window. Positions: Judean readership (analyst's reckoning from the scholarly composition window) (134–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference: 16:23-24; 14:27-49; Jerome, Prologus Galeatus (Hebrew text)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 334–134 BC. Written: 134 BC – AD 254. First received: 134–63 BC."
+ },
+ "sources": [
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (NPNF, CCEL)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Prologus Galeatus (tertullian.org)",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "USCCB, Introduction to 1 Maccabees",
+   "link": "https://bible.usccb.org/bible/1maccabees/0",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jewish Virtual Library, First Book of Maccabees",
+   "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-first-book-of",
+   "verified": "search"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Melito (absence), Athanasius FL 39 (Maccabees not mentioned) and Carthage 397 ('Machabaeorum libri duo'), all fetched; added Clement of Alexandria, Tertullian and Hippolytus as unverified entries; the latest bound stays at Origen until they are confirmed.",
+   "reason": "Pre-Origen witnesses and reception lists were missing; the earlier witnesses rest on the auditor's memory."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[2].verified",
+   "change": "Set to 'none: not opened' (link is null).",
+   "reason": "The verification field and the null link were inconsistent."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "internal_testimony[3].ref",
+   "change": "Added the project key for 9:27 (9.26).",
+   "reason": "The project numbering differs."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "scholarship[0].holders; unresolved",
+   "change": "Flagged that the window is generic and recorded the auditor's report on Goldstein as unverified.",
+   "reason": "The attribution was generic and not verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "The open upper bound of the text-based position closed by the earliest attestation (Origen, c. 254), labelled as such; the separate one-sided Origen position merged into it; envelope recomputed (-134 to 254, formerly a one-sided figure was used as the upper bound); holders named.",
+   "reason": "Lane bounds must be the envelope of positions with no one-sided figure used as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (8 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (USCCB, introduction to 1 Maccabees). The book 'was written about 100 B.C., in Hebrew, but the original has not come down to us'; the author was 'probably a Palestinian Jew'; it covers events 'from 175 to 134 B.C.' The introduction does not mention Hyrcanus' accession. Holders note updated with the USCCB's own date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (USCCB, introduction to 1 Maccabees). The book 'was written about 100 B.C., in Hebrew, but the original has not come down to us'; the author was 'probably a Palestinian Jew'; it covers events 'from 175 to 134 B.C.' The introduction does not mention Hyrcanus' accession. Holders note updated with the USCCB's own date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Encyclopaedia Judaica (2007, Gale) entry reproduced by the Jewish Virtual Library\"",
+   "reason": "The entry says the author's 'name is unknown' but he was 'almost certainly ... an eyewitness', and that the book is the work of a single author. It says the original language was Hebrew and that the author wrote 'at the beginning of John Hyrcanus' rule', covering 175-135 BCE. It does not say that Josephus used 1 Maccabees."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://logoslibrary.org/clement/stromata/121.html\"",
+   "reason": "Stromata 1.21 mentions an extant book of the Maccabees alongside that of Esther and Mordecai."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; Wilson translation (ANF) of Stromata 1.21\"",
+   "reason": "Stromata 1.21 mentions an extant book of the Maccabees alongside that of Esther and Mordecai."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].states",
+   "change": "\"Reported by the auditor to refer to 'the book of the Maccabees'. Not verified in this pass; no link established.\" -> \"Refers to Esther and Mordecai, \\\"whose book is still extant, as also that of the Maccabees\\\" (Stromata 1.21).\"",
+   "reason": "The page reads \"whose book is still extant, as also that of the Maccabees\"; the exact phrase \"the book of the Maccabees\" does not occur, although the sense is the same."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://bkv.unifr.ch/works/cpl-33/versions/an-answer-to-the-jews/divisions/5\"",
+   "reason": "Chapter 4 reads \"For in the times of the Maccabees, too, they did bravely in fighting on the sabbaths\", with a footnote to 1 Macc 2:41, which confirms the entry."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Adversus Judaeos chapter 4 (\\\"Of the Observance of the Sabbath\\\") at the BKV library\"",
+   "reason": "Chapter 4 reads \"For in the times of the Maccabees, too, they did bravely in fighting on the sabbaths\", with a footnote to 1 Macc 2:41, which confirms the entry."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://lexundria.com/j_aj/12.265-12.286/wst\"",
+   "reason": "Antiquities 12.265-286 narrates Mattathias at Modin, the sabbath massacre, his rule that \"if there be a necessity, we may fight on Sabbath days\", his death and charge to his sons, and Judas's succession, in the order of 1 Macc 2-3; the continuation through Simon in book 13 was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none: not opened\" -> \"fetched; Whiston translation of Antiquities 12.265-286 (opening of the Maccabean narrative only)\"",
+   "reason": "Antiquities 12.265-286 narrates Mattathias at Modin, the sabbath massacre, his rule that \"if there be a necessity, we may fight on Sabbath days\", his death and charge to his sons, and Judas's succession, in the order of 1 Macc 2-3; the continuation through Simon in book 13 was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35\"",
+   "reason": "The BKV English text of Hippolytus's Commentary on Daniel, section II.32, recounts Matthias and Judas Maccabaeus delivering the Jews from the Greeks; the date c. AD 204 was not checked on this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; BKV (Fribourg) English translation of Hippolytus, Commentarii in Danielem (CPG 1873), section II.32\"",
+   "reason": "The BKV English text of Hippolytus's Commentary on Daniel, section II.32, recounts Matthias and Judas Maccabaeus delivering the Jews from the Greeks; the date c. AD 204 was not checked on this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].states",
+   "change": "\"Reported by the auditor to use the Maccabean narrative. Not verified in this pass.\" -> \"Draws on the Maccabean narrative: commenting on Daniel, Hippolytus writes, 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks' (Commentary on Daniel, section II.32 in the BKV English text). The book of Maccabees is not named in this passage.\"",
+   "reason": "The page's text of section II.32 contains the sentence 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks'; the use of the Maccabean narrative is confirmed, and direct_or_inference may read 'Inference (narrative used, book not named)'."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; anonymous Judean writer. No ancient witness consulted names an author.",
+  "audience": "Not stated; inferred: Jews of Judea under Hasmonean rule, reading in Hebrew.",
+  "purpose": "No purpose statement; the book records the deliverance of Israel through Mattathias and his sons and the establishment of Simon's high priesthood.",
+  "function": "The canon gives no explicit indication; no canonical book cites it.",
+  "dates": "Events: 334–134 BC. Written: 134 BC – AD 254. First received: 134–63 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Origen, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (Origen d. c. AD 253/254; Eusebius c. AD 311-325). Source type: early Christian writers to c. AD 300. After the twenty-two books of the Hebrews: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel' (NPNF translation). Evidence: Direct for a Semitic title known to Origen and for the book standing outside the 22. Which Maccabean book the title designates (1 Maccabees is generally assumed) is an inference; the meaning of the title is unresolved..",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392). Source type: early versions and Jewish tradition. Books outside the Hebrew canon are to be placed among the apocrypha; the first book of Maccabees he found to be Hebrew, the second is Greek, which can be shown from the style itself. Evidence: Direct: Jerome reports seeing a Hebrew first book of Maccabees. Whether it was the original or a retranslation is not stated by him..",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities 12-13 (c. AD 93-94). Source type: first-century writers. Josephus narrates the Maccabean revolt through Simon's rule in an order closely parallel to 1 Maccabees. Evidence: Inference (scholarly): Josephus does not name 1 Maccabees as his source. Not opened in this pass..",
+    "link": "https://lexundria.com/j_aj/12.265-12.286/wst",
+    "verified": "fetched; Whiston translation of Antiquities 12.265-286 (opening of the Maccabean narrative only)"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the letter; absence of Maccabees.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical … Evidence: Direct as to the list; identification of the two books is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 1.21 (c. AD 200). Source type: early Christian writers to c. AD 300. Refers to Esther and Mordecai, \"whose book is still extant, as also that of the Maccabees\" (Stromata 1.21). Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/121.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 1.21"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, Adversus Judaeos 4 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to refer to the Maccabees fighting on the sabbath (cf. 1 Macc 2:39-41). Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpl-33/versions/an-answer-to-the-jews/divisions/5",
+    "verified": "fetched; ANF translation of Adversus Judaeos chapter 4 (\"Of the Observance of the Sabbath\") at the BKV library"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. Draws on the Maccabean narrative: commenting on Daniel, Hippolytus writes, 'For at that time Matthias arose, and Judas Maccabaeus, and helped them, and delivered them from the hand of the Greeks' (Commentary on Daniel, section II.32 in the BKV English text). … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35",
+    "verified": "fetched; BKV (Fribourg) English translation of Hippolytus, Commentarii in Danielem (CPG 1873), section II.32"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Written by a Judean Jew favourable to the Hasmonean house, in Hebrew, after the accession of John Hyrcanus (134 BC); commonly placed late in or shortly after Hyrcanus' reign (d. 104 BC) and before … Held by: Standard introductions (e.g. Goldstein, Anchor Bible 41, 1976; the USCCB introduction to 1 Maccabees, opened, says it 'was written about 100 B.C., in …. Basis: 16:23-24; Hebraic Greek; Jerome's report; pro-Roman chapter 8.",
+    "link": "https://bible.usccb.org/bible/1maccabees/0",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: General reference account of authorship, language and date. Held by: Jewish Virtual Library (Encyclopaedia Judaica entry). Basis: Reference summary.",
+    "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-first-book-of",
+    "verified": "fetched; Encyclopaedia Judaica (2007, Gale) entry reproduced by the Jewish Virtual Library"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The book was written after John Hyrcanus became high priest.: confidence High; Direct (16:23-24); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The book was originally written in Hebrew.: confidence Moderate; Direct report (Jerome) plus scholarly inference from style; supported by early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Composition before 63 BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Identity of the author.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: 1 Macc 1:1-9 (Alexander background) and 1:10-16:24 (SE 137-177); BC conversions are tier-6 inference. Positions: prologue: Alexander and successors (1 Macc 1:1-9) (334–301 BC; scripture, modern critical scholarship); main narrative, SE 137 to SE 177 (1:10; 16:14) (175–134 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Terminus post quem 16:23-24 (direct), closed above by the earliest attestation (Origen); scholarly window within it. Positions: after Hyrcanus' accession (16:23-24); upper bound: earliest attestation, Origen's list in Eusebius EH 6.25 ('the Maccabees ... Sarbeth Sabanaiel'), before c. AD 254 (134 BC – AD 254; scripture, early Christian writers to c. AD 300); common scholarly window: during or after Hyrcanus, before Pompey (standard introductions, e.g. Goldstein, USCCB; generic, unverified) (134–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: Not stated; inferred first readership in Judea within the composition window. Positions: Judean readership (analyst's reckoning from the scholarly composition window) (134–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference: 16:23-24; 14:27-49; Jerome, Prologus Galeatus (Hebrew text)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

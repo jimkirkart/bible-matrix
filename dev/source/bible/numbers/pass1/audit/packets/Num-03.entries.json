@@ -1,0 +1,4640 @@
+[
+{
+"id": "Num.18.11a",
+"ref": "Num.18.11",
+"end": "Num.18.13",
+"heb": "כֹּל חֵלֶב יִצְהָר וְכָל־חֵלֶב תִּירוֹשׁ וְדָגָן רֵאשִׁיתָם … לְךָ נְתַתִּים … כָּל־טָהוֹר בְּבֵיתְךָ יֹאכֲלֶנּוּ",
+"gloss": "All the best of the oil and all the best of new wine and grain, their first portion ... to you I have given them ... every clean one in your house shall eat it",
+"claim": "YHWH gives Aaron, his sons and daughters for ever the contributions of Israel's gifts and wave offerings, the best of oil, wine and grain, the first fruits brought to YHWH; any ritually clean person of his household may eat them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "divine statute (priestly dues)",
+"criterion": "first-person grant formula with list of items"
+},
+"setting": "tent of meeting",
+"keyTerms": [
+{
+"lemma": "רֵאשִׁית",
+"gloss": "first"
+},
+{
+"lemma": "בִּכּוּרִים",
+"gloss": "firstfruits"
+},
+{
+"lemma": "חֵלֶב",
+"gloss": "best"
+}
+]
+},
+{
+"id": "Num.18.14a",
+"ref": "Num.18.14",
+"end": "Num.18.18",
+"heb": "כָּל־חֵרֶם בְּיִשְׂרָאֵל לְךָ יִהְיֶה … וּפְדוּיָו מִבֶּן־חֹדֶשׁ תִּפְדֶּה … חֲמֵשֶׁת שְׁקָלִים בְּשֶׁקֶל הַקֹּדֶשׁ עֶשְׂרִים גֵּרָה הוּא … לֹא תִפְדֶּה קֹדֶשׁ הֵם",
+"gloss": "Every devoted thing in Israel shall be yours ... and its redemption from a month old you shall redeem ... five shekels by the shekel of the sanctuary, it is twenty gerahs ... you shall not redeem; they are holy",
+"claim": "YHWH gives Aaron every devoted thing and every firstborn offered to YHWH, human or animal; firstborn humans and unclean animals must be redeemed from a month old at five sanctuary shekels of twenty gerahs, but firstborn of cattle, sheep and goats are holy and not redeemed: their blood is dashed on the altar, their fat burned, and their meat belongs to the priest like the wave breast and right thigh.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "divine statute (priestly dues)",
+"criterion": "apodictic yiqtol rules with exception particle אַךְ"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Exod.13.13",
+"type": "repetition",
+"note": "redemption of firstborn: וְכֹל בְּכוֹר אָדָם ... תִּפְדֶּה",
+"to": [
+"Exod.13.11a"
+]
+},
+{
+"ref": "Num.3.47",
+"type": "repetition",
+"note": "חֲמֵשֶׁת שְׁקָלִים ... בְּשֶׁקֶל הַקֹּדֶשׁ ... עֶשְׂרִים גֵּרָה הַשָּׁקֶל",
+"to": [
+"Num.3.46a"
+]
+}
+],
+"metaCandidate": "Inscribed Iron Age Judahite shekel and gerah weights; ANE redemption-price practice",
+"meta": [
+{
+"key": "judahite_weights",
+"relation": "corroborates",
+"note": "Inscribed Judahite weights attest the shekel and gerah as Iron II denominations, corroborating the units in which the redemption price is expressed; the gerah numerals imply about twenty-four gerahs to the ordinary shekel rather than twenty, which some scholars explain by a distinct sanctuary standard.",
+"basis": "direct",
+"uncertain": true,
+"name": "Inscribed Judahite weights (shekel, beqa', gerah, nesef)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵרֶם",
+"gloss": "devoted thing"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "שֶׁקֶל",
+"gloss": "shekel"
+}
+]
+},
+{
+"id": "Num.18.19a",
+"ref": "Num.18.19",
+"end": "Num.18.20",
+"heb": "בְּרִית מֶלַח עוֹלָם הִוא לִפְנֵי יְהוָה … בְּאַרְצָם לֹא תִנְחָל … אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ בְּתוֹךְ בְּנֵי יִשְׂרָאֵל",
+"gloss": "It is a covenant of salt for ever before YHWH ... in their land you shall not inherit ... I am your portion and your inheritance among the sons of Israel",
+"claim": "YHWH declares that all holy contributions are given to Aaron and his descendants for ever as a perpetual covenant of salt before YHWH; Aaron shall have no inheritance or portion in the land, for YHWH himself is his portion and inheritance among the Israelites.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Aaron",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine statute with covenant formula",
+"criterion": "first-person divine self-description אֲנִי חֶלְקְךָ within apodictic speech"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "2Chr.13.5",
+"type": "formula",
+"note": "בְּרִית מֶלַח",
+"to": [
+"2Chr.13.4a"
+]
+},
+{
+"ref": "Lev.2.13",
+"type": "formula",
+"note": "מֶלַח בְּרִית אֱלֹהֶיךָ",
+"to": [
+"Lev.2.13a"
+]
+},
+{
+"ref": "Deut.18.2",
+"type": "repetition",
+"note": "יְהוָה הוּא נַחֲלָתוֹ for the Levitical priests",
+"to": [
+"Deut.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "מֶלַח",
+"gloss": "salt"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+}
+]
+},
+{
+"id": "Num.18.21a",
+"ref": "Num.18.21",
+"end": "Num.18.24",
+"heb": "וְלִבְנֵי לֵוִי הִנֵּה נָתַתִּי כָּל־מַעֲשֵׂר בְּיִשְׂרָאֵל לְנַחֲלָה חֵלֶף עֲבֹדָתָם … עַל־כֵּן אָמַרְתִּי לָהֶם בְּתוֹךְ בְּנֵי יִשְׂרָאֵל לֹא יִנְחֲלוּ נַחֲלָה",
+"gloss": "And to the sons of Levi, behold, I have given every tithe in Israel as an inheritance in return for their service ... therefore I have said to them, among the sons of Israel they shall not inherit an inheritance",
+"claim": "YHWH gives the Levites every tithe in Israel as their inheritance in return for their service at the tent; Israelites are no longer to approach the tent and incur deadly sin; the Levites do the service and bear the people's iniquity, a perpetual statute; they have no inheritance in Israel because YHWH gave them the tithe, which is why he said so.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Aaron",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "divine statute",
+"criterion": "first-person grant with ground clause עַל־כֵּן אָמַרְתִּי"
+},
+"setting": "tent of meeting",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן אָמַרְתִּי לָהֶם ... לֹא יִנְחֲלוּ נַחֲלָה",
+"gloss": "therefore I have said to them they shall not inherit",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.14.27",
+"type": "repetition",
+"note": "כִּי אֵין לוֹ חֵלֶק וְנַחֲלָה of the Levite",
+"to": [
+"Deut.14.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+}
+]
+},
+{
+"id": "Num.18.25a",
+"ref": "Num.18.25",
+"end": "Num.18.29",
+"heb": "וַהֲרֵמֹתֶם מִמֶּנּוּ תְּרוּמַת יְהוָה מַעֲשֵׂר מִן־הַמַּעֲשֵׂר … וּנְתַתֶּם מִמֶּנּוּ אֶת־תְּרוּמַת יְהוָה לְאַהֲרֹן הַכֹּהֵן",
+"gloss": "And you shall raise from it YHWH's contribution, a tithe of the tithe ... and you shall give from it YHWH's contribution to Aaron the priest",
+"claim": "YHWH tells Moses to instruct the Levites to set apart from the tithe they receive a tithe of the tithe as YHWH's contribution, reckoned to them like grain from the threshing floor and the fullness of the vat, giving it to Aaron the priest from the best part of all their gifts.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for the Levites",
+"subject": [
+"law"
+],
+"form": {
+"label": "divine statute",
+"criterion": "ki-clause with weqatal prescriptions"
+},
+"setting": "wilderness",
+"links": [
+{
+"ref": "Neh.10.39",
+"type": "repetition",
+"note": "וְהַלְוִיִּם יַעֲלוּ אֶת־מַעֲשַׂר הַמַּעֲשֵׂר",
+"to": [
+"Neh.10.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+},
+{
+"lemma": "גֹּרֶן",
+"gloss": "threshing floor"
+}
+]
+},
+{
+"id": "Num.18.30a",
+"ref": "Num.18.30",
+"end": "Num.18.32",
+"heb": "כִּי־שָׂכָר הוּא לָכֶם חֵלֶף עֲבֹדַתְכֶם … וְאֶת־קָדְשֵׁי בְנֵי־יִשְׂרָאֵל לֹא תְחַלְּלוּ וְלֹא תָמוּתוּ",
+"gloss": "For it is wages for you in return for your service ... and the holy things of the sons of Israel you shall not profane, and you shall not die",
+"claim": "YHWH tells Moses to tell the Levites that, once the best part has been set apart, the remainder counts as produce of threshing floor and vat and may be eaten anywhere by them and their households as wages for their service; by setting apart the best they will bear no sin, not profane Israel's holy things, and not die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for the Levites",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "divine statute",
+"criterion": "weqatal prescriptions with ki-ground and consequential negatives"
+},
+"setting": "wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שָׂכָר הוּא לָכֶם חֵלֶף עֲבֹדַתְכֶם",
+"gloss": "for it is wages for you in return for your service",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂכָר",
+"gloss": "wage"
+},
+{
+"lemma": "חִלֵּל",
+"gloss": "profane"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holy thing"
+}
+]
+},
+{
+"id": "Num.19.1a",
+"ref": "Num.19.1",
+"end": "Num.19.6",
+"heb": "זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר־צִוָּה יְהוָה … פָרָה אֲדֻמָּה תְּמִימָה אֲשֶׁר אֵין־בָּהּ מוּם אֲשֶׁר לֹא־עָלָה עָלֶיהָ עֹל",
+"gloss": "This is the statute of the torah which YHWH has commanded ... a red cow, whole, in which there is no blemish, upon which no yoke has come",
+"claim": "YHWH tells Moses and Aaron that this is the statute of the torah he commanded: Israel is to bring a flawless red cow never yoked; it is given to Eleazar the priest, taken outside the camp and slaughtered before him; he sprinkles its blood seven times toward the front of the tent, the cow is burned whole with hide, flesh, blood and dung, and the priest throws cedar wood, hyssop and crimson into the fire.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "heading זֹאת חֻקַּת הַתּוֹרָה followed by weqatal ritual sequence"
+},
+"setting": "outside the camp",
+"links": [
+{
+"ref": "Num.31.21",
+"type": "formula",
+"note": "verbatim זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר־צִוָּה יְהוָה",
+"to": [
+"Num.31.21a"
+]
+},
+{
+"ref": "Lev.14.4",
+"type": "repetition",
+"note": "עֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב in purification",
+"to": [
+"Lev.14.1a"
+]
+}
+],
+"metaCandidate": "Hittite and other ANE purification rituals using ashes, cedar and hyssop-type plants",
+"flag": {
+"reason": "'זֹאת חֻקַּת הַתּוֹרָה' is an unusual compound heading; 19.3 'וְשָׁחַט' has an indefinite subject"
+},
+"meta": [
+{
+"key": "hittite_rituals",
+"relation": "corroborates",
+"note": "Hittite and Hurro-Hittite purification rituals (e.g. the birth ritual of Papanikri, CTH 476, and other purification texts) employ cedar, red wool and burning of materials to remove impurity, corroborating the use of such ingredients in purification rites of the Late Bronze Age; no Hittite rite matches the burning of a red cow for ashes.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite rituals (elimination, purification and birth rituals)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּרָה",
+"gloss": "cow"
+},
+{
+"lemma": "אָדֹם",
+"gloss": "red"
+},
+{
+"lemma": "מוּם",
+"gloss": "blemish"
+},
+{
+"lemma": "עֹל",
+"gloss": "yoke"
+}
+]
+},
+{
+"id": "Num.19.7a",
+"ref": "Num.19.7",
+"end": "Num.19.10",
+"heb": "וְהָיְתָה לַעֲדַת בְּנֵי־יִשְׂרָאֵל לְמִשְׁמֶרֶת לְמֵי נִדָּה חַטָּאת הִוא … וְהָיְתָה לִבְנֵי יִשְׂרָאֵל וְלַגֵּר הַגָּר בְּתוֹכָם לְחֻקַּת עוֹלָם",
+"gloss": "And it shall be for the congregation of the sons of Israel for keeping, for water of impurity; it is a purification ... and it shall be for the sons of Israel and for the sojourner who sojourns among them a statute for ever",
+"claim": "YHWH prescribes that the priest, the one who burns the cow, and the one who gathers its ashes each wash clothes and are unclean until evening; a clean man gathers the ashes and deposits them in a clean place outside the camp, kept for the congregation for water of impurity, a purification; this is a perpetual statute for Israel and the resident sojourner.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal sequence with ḥuqqat olam formula"
+},
+"setting": "outside the camp",
+"flag": {
+"reason": "the paradox that preparing the purification water renders its handlers unclean is stated without explanation"
+},
+"keyTerms": [
+{
+"lemma": "נִדָּה",
+"gloss": "impurity"
+},
+{
+"lemma": "אֵפֶר",
+"gloss": "ashes"
+},
+{
+"lemma": "כִּבֵּס",
+"gloss": "wash"
+}
+]
+},
+{
+"id": "Num.19.11a",
+"ref": "Num.19.11",
+"end": "Num.19.13",
+"heb": "הַנֹּגֵעַ בְּמֵת לְכָל־נֶפֶשׁ אָדָם וְטָמֵא שִׁבְעַת יָמִים … אֶת־מִשְׁכַּן יְהוָה טִמֵּא וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִיִּשְׂרָאֵל",
+"gloss": "The one who touches a dead person of any human being shall be unclean seven days ... he has defiled the tabernacle of YHWH, and that person shall be cut off from Israel",
+"claim": "YHWH prescribes that whoever touches a human corpse is unclean seven days, must purify himself with the water on the third and seventh days to be clean; one who does not purify himself defiles YHWH's tabernacle and is cut off from Israel, because the water of impurity was not sprinkled on him; his uncleanness remains.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "participial case with yiqtol apodosis and karet sanction with ki-ground"
+},
+"setting": "wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי מֵי נִדָּה לֹא־זֹרַק עָלָיו",
+"gloss": "because the water of impurity was not sprinkled on him",
+"class": "causal",
+"who": "YHWH (ground of the sanction)"
+}
+],
+"keyTerms": [
+{
+"lemma": "נָגַע",
+"gloss": "touch"
+},
+{
+"lemma": "מֵת",
+"gloss": "dead"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Num.19.14a",
+"ref": "Num.19.14",
+"end": "Num.19.16",
+"heb": "זֹאת הַתּוֹרָה אָדָם כִּי־יָמוּת בְּאֹהֶל כָּל־הַבָּא אֶל־הָאֹהֶל וְכָל־אֲשֶׁר בָּאֹהֶל יִטְמָא שִׁבְעַת יָמִים",
+"gloss": "This is the torah: a man, when he dies in a tent, everyone who comes into the tent and everything in the tent shall be unclean seven days",
+"claim": "YHWH prescribes as 'the torah' that when a person dies in a tent all who enter and all in it are unclean seven days, every open vessel without a sealed cover is unclean, and anyone in the open field who touches one slain by the sword, a corpse, a human bone or a grave is unclean seven days.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "heading זֹאת הַתּוֹרָה followed by ki-case"
+},
+"setting": "wilderness",
+"links": [
+{
+"ref": "Lev.6.2",
+"type": "formula",
+"note": "heading זֹאת תּוֹרַת",
+"to": [
+"Lev.6.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "be unclean"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "vessel"
+}
+]
+},
+{
+"id": "Num.19.17a",
+"ref": "Num.19.17",
+"end": "Num.19.19",
+"heb": "וְלָקְחוּ לַטָּמֵא מֵעֲפַר שְׂרֵפַת הַחַטָּאת וְנָתַן עָלָיו מַיִם חַיִּים … וְהִזָּה הַטָּהֹר עַל־הַטָּמֵא בַּיּוֹם הַשְּׁלִישִׁי וּבַיּוֹם הַשְּׁבִיעִי",
+"gloss": "And they shall take for the unclean some of the dust of the burning of the purification, and put living water on it ... and the clean shall sprinkle on the unclean on the third day and on the seventh day",
+"claim": "YHWH prescribes that for the unclean person some ashes of the burnt purification are put in a vessel with running water; a clean man dips hyssop and sprinkles the tent, vessels, persons and anyone who touched bone, slain, corpse or grave, on the third and seventh days; on the seventh the unclean person is purified, washes clothes and body, and is clean at evening.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal ritual sequence"
+},
+"setting": "wilderness",
+"keyTerms": [
+{
+"lemma": "אֵפֶר",
+"gloss": "ashes"
+},
+{
+"lemma": "מַיִם חַיִּים",
+"gloss": "running water"
+},
+{
+"lemma": "אֵזוֹב",
+"gloss": "hyssop"
+},
+{
+"lemma": "נָזָה",
+"gloss": "sprinkle"
+}
+]
+},
+{
+"id": "Num.19.20a",
+"ref": "Num.19.20",
+"end": "Num.19.22",
+"heb": "כִּי אֶת־מִקְדַּשׁ יְהוָה טִמֵּא … וּמַזֵּה מֵי־הַנִּדָּה יְכַבֵּס בְּגָדָיו וְהַנֹּגֵעַ בְּמֵי הַנִּדָּה יִטְמָא עַד־הָעָרֶב",
+"gloss": "For he has defiled the sanctuary of YHWH ... and the one who sprinkles the water of impurity shall wash his clothes, and the one who touches the water of impurity shall be unclean until evening",
+"claim": "YHWH prescribes that one who becomes unclean and does not purify himself is cut off from the assembly because he defiled YHWH's sanctuary; as a perpetual statute, the one who sprinkles the water washes his clothes, anyone touching it is unclean until evening, whatever the unclean person touches becomes unclean, and the person touching it is unclean until evening.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "case with karet sanction, ki-ground, and ḥuqqat olam formula"
+},
+"setting": "wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אֶת־מִקְדַּשׁ יְהוָה טִמֵּא",
+"gloss": "because he has defiled the sanctuary of YHWH",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.19.13",
+"type": "repetition",
+"note": "near-verbatim מֵי נִדָּה לֹא־זֹרַק עָלָיו טָמֵא",
+"to": [
+"Num.19.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "טִמֵּא",
+"gloss": "defile"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "נִדָּה",
+"gloss": "impurity"
+}
+]
+},
+{
+"id": "Num.20.1a",
+"ref": "Num.20.1",
+"end": "Num.20.1",
+"heb": "וַיָּבֹאוּ בְנֵי־יִשְׂרָאֵל כָּל־הָעֵדָה מִדְבַּר־צִן בַּחֹדֶשׁ הָרִאשׁוֹן … וַתָּמָת שָׁם מִרְיָם וַתִּקָּבֵר שָׁם",
+"gloss": "And the sons of Israel, the whole congregation, came to the wilderness of Zin in the first month ... and Miriam died there and was buried there",
+"claim": "The narrator states that the whole congregation came to the wilderness of Zin in the first month and stayed at Kadesh, where Miriam died and was buried.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "wilderness of Zin, Kadesh",
+"links": [
+{
+"ref": "Num.33.36",
+"type": "repetition",
+"note": "בְּמִדְבַּר־צִן הִוא קָדֵשׁ",
+"to": [
+"Num.33.16a"
+]
+}
+],
+"metaCandidate": "Kadesh (Kadesh-barnea, commonly identified with Ein el-Qudeirat; excavated fortresses are Iron Age)",
+"flag": {
+"reason": "the year of this 'first month' is not stated"
+},
+"meta": [
+{
+"key": "kadesh_barnea",
+"relation": "complicates",
+"note": "Excavations at Tell el-Qudeirat by Dothan and Cohen revealed only Iron Age fortresses (tenth/ninth to sixth centuries BCE) and no Late Bronze occupation, so the site provides no evidence of a Late Bronze sojourn; the identification of Kadesh with 'Ein el-Qudeirat is widely accepted but not certain, and a mobile encampment might leave little trace.",
+"basis": "inference",
+"uncertain": true,
+"name": "Kadesh-barnea ('Ein el-Qudeirat / Tell el-Qudeirat)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+}
+]
+},
+{
+"id": "Num.20.2a",
+"ref": "Num.20.2",
+"end": "Num.20.5",
+"heb": "וְלוּ גָוַעְנוּ בִּגְוַע אַחֵינוּ לִפְנֵי יְהוָה … לֹא מְקוֹם זֶרַע וּתְאֵנָה וְגֶפֶן וְרִמּוֹן וּמַיִם אַיִן לִשְׁתּוֹת",
+"gloss": "Would that we had perished when our brothers perished before YHWH ... not a place of seed and fig and vine and pomegranate, and there is no water to drink",
+"claim": "The narrator states that there was no water and the congregation assembled against Moses and Aaron; the people contended, wishing they had died when their brothers died before YHWH, and asked why they were brought into this wilderness to die with their cattle, to an evil place without grain, fig, vine, pomegranate or water.",
+"speaker": {
+"type": "human",
+"name": "the people",
+"mediator": null
+},
+"addressee": "Moses (and Aaron)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with quoted complaint"
+},
+"setting": "Kadesh",
+"links": [
+{
+"ref": "Exod.17.2",
+"type": "repetition",
+"note": "וַיָּרֶב הָעָם עִם־מֹשֶׁה over lack of water",
+"to": [
+"Exod.17.1a"
+]
+},
+{
+"ref": "Num.17.27",
+"type": "callback",
+"note": "shared verb גָּוַעְנוּ recalling the deaths of 16.35 and 17.14",
+"to": [
+"Num.17.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "רִיב",
+"gloss": "contend"
+},
+{
+"lemma": "גָּוַע",
+"gloss": "perish"
+}
+]
+},
+{
+"id": "Num.20.6a",
+"ref": "Num.20.6",
+"end": "Num.20.8",
+"heb": "וְדִבַּרְתֶּם אֶל־הַסֶּלַע לְעֵינֵיהֶם וְנָתַן מֵימָיו",
+"gloss": "And you shall speak to the rock before their eyes, and it will give its water",
+"claim": "Moses and Aaron go to the tent entrance and fall on their faces, YHWH's glory appears, and YHWH tells Moses to take the staff, assemble the congregation with Aaron, speak to the rock before their eyes so it gives water, and so give drink to the congregation and its cattle.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine instruction",
+"criterion": "direct speech introduced by wayyomer/wayedabber"
+},
+"setting": "Kadesh, tent of meeting",
+"keyTerms": [
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Num.20.9a",
+"ref": "Num.20.9",
+"end": "Num.20.11",
+"heb": "וַיִּקַּח מֹשֶׁה אֶת־הַמַּטֶּה מִלִּפְנֵי יְהוָה … שִׁמְעוּ־נָא הַמֹּרִים הֲמִן־הַסֶּלַע הַזֶּה נוֹצִיא לָכֶם מָיִם … וַיַּךְ אֶת־הַסֶּלַע בְּמַטֵּהוּ פַּעֲמָיִם",
+"gloss": "And Moses took the staff from before YHWH ... Hear, please, you rebels: from this rock shall we bring out water for you? ... and he struck the rock with his staff twice",
+"claim": "The narrator states that Moses took the staff from before YHWH as commanded; Moses and Aaron assembled the people before the rock and Moses said, 'Hear now, rebels, shall we bring water out of this rock for you?'; he raised his hand and struck the rock twice with his staff, much water came out, and the congregation and cattle drank.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the assembly",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Num.20.12",
+"note": "YHWH says Moses and Aaron did not trust him to sanctify him before Israel; Num.20.24 says they rebelled against his mouth"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with quoted speech"
+},
+"setting": "Kadesh, the rock",
+"links": [
+{
+"ref": "Num.17.25",
+"type": "callback",
+"note": "the staff kept לִפְנֵי יְהוָה/הָעֵדוּת as a sign לִבְנֵי־מֶרִי; here Moses calls them הַמֹּרִים",
+"to": [
+"Num.17.25a"
+]
+},
+{
+"ref": "Exod.17.6",
+"type": "repetition",
+"note": "striking the rock: וְהִכִּיתָ בַצּוּר וְיָצְאוּ מִמֶּנּוּ מַיִם",
+"to": [
+"Exod.17.4a"
+]
+}
+],
+"flag": {
+"reason": "the text does not state explicitly which act (striking, speaking, 'we bring out') constitutes the failure named in 20.12"
+},
+"keyTerms": [
+{
+"lemma": "מֹרֶה",
+"gloss": "rebel"
+},
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.20.9a -> Num.17.25: הַמֹּרִים"
+]
+},
+{
+"id": "Num.20.12a",
+"ref": "Num.20.12",
+"end": "Num.20.13",
+"heb": "יַעַן לֹא־הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי לְעֵינֵי בְּנֵי יִשְׂרָאֵל לָכֵן לֹא תָבִיאוּ אֶת־הַקָּהָל הַזֶּה … הֵמָּה מֵי מְרִיבָה … וַיִּקָּדֵשׁ בָּם",
+"gloss": "Because you did not trust in me to sanctify me before the eyes of the sons of Israel, therefore you shall not bring this assembly ... These are the waters of Meribah ... and he was sanctified among them",
+"claim": "YHWH tells Moses and Aaron that because they did not trust him so as to sanctify him before Israel, they will not bring this assembly into the land he has given them; the narrator states these are the waters of Meribah where Israel contended with YHWH and he showed himself holy among them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine judgment speech",
+"criterion": "yaʿan ... lakhen judgment form, followed by narrator's naming aetiology"
+},
+"setting": "Kadesh, Meribah",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן לֹא־הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי",
+"gloss": "because you did not trust in me to sanctify me",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.17.7",
+"type": "repetition",
+"note": "naming מְרִיבָה at a water-from-rock episode",
+"to": [
+"Exod.17.7a"
+]
+},
+{
+"ref": "Num.27.14",
+"type": "back_reference",
+"note": "כַּאֲשֶׁר מְרִיתֶם פִּי ... לְהַקְדִּישֵׁנִי בַמַּיִם ... מֵי־מְרִיבַת קָדֵשׁ",
+"to": [
+"Num.27.12a"
+]
+},
+{
+"ref": "Deut.32.51",
+"type": "back_reference",
+"note": "עַל אֲשֶׁר מְעַלְתֶּם בִּי ... בְּמֵי־מְרִיבַת קָדֵשׁ",
+"to": [
+"Deut.32.48a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "trust"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "sanctify"
+},
+{
+"lemma": "מְרִיבָה",
+"gloss": "quarrel"
+}
+]
+},
+{
+"id": "Num.20.14a",
+"ref": "Num.20.14",
+"end": "Num.20.17",
+"heb": "כֹּה אָמַר אָחִיךָ יִשְׂרָאֵל … וַיָּרֵעוּ לָנוּ מִצְרַיִם … וַנִּצְעַק אֶל־יְהוָה וַיִּשְׁמַע קֹלֵנוּ וַיִּשְׁלַח מַלְאָךְ וַיֹּצִאֵנוּ מִמִּצְרָיִם … דֶּרֶךְ הַמֶּלֶךְ נֵלֵךְ",
+"gloss": "Thus says your brother Israel ... and Egypt did evil to us ... and we cried to YHWH and he heard our voice and sent a messenger and brought us out of Egypt ... by the king's road we will go",
+"claim": "Moses sends messengers from Kadesh to the king of Edom: Israel, his brother, recounts that their fathers went down to Egypt and lived there many days, Egypt mistreated them, they cried to YHWH who heard, sent a messenger and brought them out; now at Kadesh on Edom's border they ask to pass through, not through field or vineyard nor drinking well water, keeping to the King's Highway.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the king of Edom",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "diplomatic message",
+"criterion": "messenger formula כֹּה אָמַר with historical retrospect and request"
+},
+"setting": "Kadesh, border of Edom",
+"links": [
+{
+"ref": "Deut.26.7",
+"type": "repetition",
+"note": "near-verbatim וַנִּצְעַק אֶל־יְהוָה ... וַיִּשְׁמַע יְהוָה אֶת־קֹלֵנוּ",
+"to": [
+"Deut.26.6a"
+]
+},
+{
+"ref": "Judg.11.17",
+"type": "back_reference",
+"note": "וַיִּשְׁלַח יִשְׂרָאֵל מַלְאָכִים אֶל־מֶלֶךְ אֱדוֹם ... אֶעְבְּרָה־נָּא בְאַרְצֶךָ",
+"to": [
+"Judg.11.14a"
+]
+},
+{
+"ref": "Gen.25.30",
+"type": "callback",
+"note": "'your brother' with Edom as Esau's name",
+"to": [
+"Gen.25.29a"
+]
+}
+],
+"metaCandidate": "Edomite statehood and settlement in the Late Bronze/Iron Age (Egyptian references to Edom/Seir; Faynan copper mining); the King's Highway route",
+"flag": {
+"reason": "'מַלְאָךְ' may be a heavenly messenger or a human agent"
+},
+"meta": [
+{
+"key": "faynan",
+"relation": "complicates",
+"note": "Faynan excavations (Levy, Ben-Yosef) show large-scale copper production and an organised society in the Edom lowlands from the eleventh to ninth centuries BCE, but the Edomite plateau settlement and state are dated by many (Bienkowski) mainly to the eighth-sixth centuries; scholars are divided on whether an Edomite polity with a king existed at any Late Bronze date presupposed by the narrative.",
+"basis": "inference",
+"uncertain": true,
+"name": "Faynan (Feinan / biblical Punon) copper district",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָח",
+"gloss": "brother"
+},
+{
+"lemma": "רָעַע",
+"gloss": "mistreat"
+},
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+}
+]
+},
+{
+"id": "Num.20.18a",
+"ref": "Num.20.18",
+"end": "Num.20.21",
+"heb": "לֹא תַעֲבֹר בִּי פֶּן־בַּחֶרֶב אֵצֵא לִקְרָאתֶךָ … וַיְמָאֵן אֱדוֹם נְתֹן אֶת־יִשְׂרָאֵל עֲבֹר בִּגְבֻלוֹ",
+"gloss": "You shall not pass through me, lest with the sword I come out to meet you ... and Edom refused to let Israel pass through its border",
+"claim": "Edom refuses passage on pain of the sword; Israel offers to keep to the highway and pay for any water drunk; Edom refuses again and comes out with a heavy force and strong hand, and the narrator states that Edom refused passage and Israel turned away.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "dialogue exchange followed by wayyiqtol summary"
+},
+"setting": "border of Edom",
+"links": [
+{
+"ref": "Deut.2.4",
+"type": "repetition",
+"note": "Deuteronomy's retelling of passing Edom (בְּנֵי־עֵשָׂו) differs in outcome",
+"to": [
+"Deut.2.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָבַר",
+"gloss": "pass through"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+}
+]
+},
+{
+"id": "Num.20.22a",
+"ref": "Num.20.22",
+"end": "Num.20.26",
+"heb": "יֵאָסֵף אַהֲרֹן אֶל־עַמָּיו כִּי לֹא יָבֹא אֶל־הָאָרֶץ … עַל אֲשֶׁר־מְרִיתֶם אֶת־פִּי לְמֵי מְרִיבָה",
+"gloss": "Aaron shall be gathered to his people, for he shall not come into the land ... because you rebelled against my mouth at the waters of Meribah",
+"claim": "The narrator states that Israel journeyed from Kadesh to Hor the mountain on Edom's border; YHWH tells Moses and Aaron that Aaron will be gathered to his people and not enter the land given to Israel, because they rebelled against YHWH's word at the waters of Meribah; Moses is to take Aaron and Eleazar up the mountain, strip Aaron's garments, put them on Eleazar, and Aaron will die there.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"god_purposes",
+"law",
+"history_geography"
+],
+"form": {
+"label": "divine instruction",
+"criterion": "direct speech introduced by wayyomer/wayedabber"
+},
+"setting": "Hor the mountain, border of Edom",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל אֲשֶׁר־מְרִיתֶם אֶת־פִּי לְמֵי מְרִיבָה",
+"gloss": "because you rebelled against my mouth at the waters of Meribah",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.20.12",
+"type": "back_reference",
+"note": "the Meribah judgment is cited as the cause",
+"to": [
+"Num.20.12a"
+]
+},
+{
+"ref": "Gen.25.8",
+"type": "formula",
+"note": "וַיֵּאָסֶף אֶל־עַמָּיו",
+"to": [
+"Gen.25.7a"
+]
+}
+],
+"metaCandidate": "Location of Mount Hor (traditional Jebel Harun near Petra, or near Kadesh)",
+"keyTerms": [
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+},
+{
+"lemma": "מְרִיבָה",
+"gloss": "quarrel"
+}
+]
+},
+{
+"id": "Num.20.27a",
+"ref": "Num.20.27",
+"end": "Num.20.29",
+"heb": "וַיָּמָת אַהֲרֹן שָׁם בְּרֹאשׁ הָהָר … וַיִּבְכּוּ אֶת־אַהֲרֹן שְׁלֹשִׁים יוֹם כֹּל בֵּית יִשְׂרָאֵל",
+"gloss": "And Aaron died there on the top of the mountain ... and they wept for Aaron thirty days, all the house of Israel",
+"claim": "The narrator states that Moses did as YHWH commanded; they went up Hor the mountain before the congregation, Moses transferred Aaron's garments to Eleazar, Aaron died on the summit, Moses and Eleazar came down, and all Israel, seeing Aaron had expired, wept for him thirty days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "compliance formula followed by wayyiqtol chain"
+},
+"setting": "Hor the mountain",
+"links": [
+{
+"ref": "Num.20.26",
+"type": "fulfillment",
+"note": "each instruction executed: וַיַּפְשֵׁט ... וַיַּלְבֵּשׁ ... וַיָּמָת",
+"to": [
+"Num.20.22a"
+]
+},
+{
+"ref": "Num.33.38",
+"type": "repetition",
+"note": "וַיַּעַל אַהֲרֹן הַכֹּהֵן אֶל־הֹר הָהָר ... וַיָּמָת שָׁם, dated to the fortieth year",
+"to": [
+"Num.33.37a"
+]
+},
+{
+"ref": "Deut.10.6",
+"type": "repetition",
+"note": "שָׁם מֵת אַהֲרֹן, but located at Moserah",
+"to": [
+"Deut.10.6a"
+]
+},
+{
+"ref": "Deut.34.8",
+"type": "formula",
+"note": "thirty days' weeping: וַיִּבְכּוּ ... שְׁלֹשִׁים יוֹם",
+"to": [
+"Deut.34.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "בֶּגֶד",
+"gloss": "garment"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+}
+]
+},
+{
+"id": "Num.21.1a",
+"ref": "Num.21.1",
+"end": "Num.21.3",
+"heb": "אִם־נָתֹן תִּתֵּן אֶת־הָעָם הַזֶּה בְּיָדִי וְהַחֲרַמְתִּי אֶת־עָרֵיהֶם … וַיִּשְׁמַע יְהוָה בְּקוֹל יִשְׂרָאֵל … וַיִּקְרָא שֵׁם־הַמָּקוֹם חָרְמָה",
+"gloss": "If you will indeed give this people into my hand, I will devote their cities ... and YHWH listened to the voice of Israel ... and he called the name of the place Hormah",
+"claim": "The narrator states that the Canaanite king of Arad in the Negev heard Israel was coming by the way of Atharim, fought Israel and took captives; Israel vowed to YHWH that if he gave the people into its hand it would devote their cities; YHWH listened and gave the Canaanites, Israel devoted them and their cities, and the place was called Hormah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with vow (conditional im-clause) and naming aetiology"
+},
+"setting": "Negev, Arad, Hormah",
+"links": [
+{
+"ref": "Num.14.45",
+"type": "callback",
+"note": "the name חָרְמָה, site of the earlier defeat",
+"to": [
+"Num.14.44a"
+]
+},
+{
+"ref": "Judg.1.17",
+"type": "repetition",
+"note": "וַיַּחֲרִימוּ אוֹתָהּ וַיִּקְרָא אֶת־שֵׁם־הָעִיר חָרְמָה",
+"to": [
+"Judg.1.17a"
+]
+}
+],
+"metaCandidate": "Tel Arad and Tel Malhata excavations (Late Bronze occupation question); Shishak list naming Arad",
+"flag": {
+"reason": "'דֶּרֶךְ הָאֲתָרִים' is obscure (place name, or 'the scouts' path')"
+},
+"meta": [
+{
+"key": "tel_arad",
+"relation": "complicates",
+"note": "Tel Arad has an Early Bronze city and an Iron Age fortress (from the tenth or ninth century BCE) but no Late Bronze occupation, an absence where a Canaanite royal city would be expected; some scholars propose that 'Arad' denoted Tel Malhata or a region, so the identification is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+},
+{
+"key": "egyptian_topographical_lists",
+"relation": "corroborates",
+"note": "The Bubastite Portal list of Shoshenq I (c. 925 BCE) names 'Arad' (including 'Arad of the house of Yrhm', nos. 107-112), corroborating Arad as a Negev toponym in the tenth century; it is later than any Late Bronze setting and silent on the battle.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian topographical lists (Thutmose III, Ramesses II, Shoshenq I)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "שֶׁבִי",
+"gloss": "captives"
+}
+]
+},
+{
+"id": "Num.21.4a",
+"ref": "Num.21.4",
+"end": "Num.21.6",
+"heb": "לָמָה הֶעֱלִיתֻנוּ מִמִּצְרַיִם לָמוּת בַּמִּדְבָּר … וְנַפְשֵׁנוּ קָצָה בַּלֶּחֶם הַקְּלֹקֵל … וַיְשַׁלַּח יְהוָה בָּעָם אֵת הַנְּחָשִׁים הַשְּׂרָפִים",
+"gloss": "Why have you brought us up from Egypt to die in the wilderness ... and our soul loathes this worthless bread ... and YHWH sent among the people the fiery serpents",
+"claim": "The narrator states that Israel journeyed from Hor the mountain by the Reed Sea road to go around Edom, and the people grew impatient and spoke against God and Moses, asking why they were brought up from Egypt to die, with no bread or water and loathing the miserable bread; YHWH sent fiery serpents that bit the people, and many of Israel died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with quoted complaint"
+},
+"setting": "road around Edom toward the Reed Sea",
+"links": [
+{
+"ref": "Exod.17.3",
+"type": "repetition",
+"note": "near-verbatim לָמָּה זֶּה הֶעֱלִיתָנוּ מִמִּצְרַיִם",
+"to": [
+"Exod.17.1a"
+]
+},
+{
+"ref": "Deut.8.15",
+"type": "callback",
+"note": "נָחָשׁ שָׂרָף in the wilderness",
+"to": [
+"Deut.8.15a"
+]
+}
+],
+"flag": {
+"reason": "'הַקְּלֹקֵל' is a hapax of uncertain sense"
+},
+"keyTerms": [
+{
+"lemma": "קָצַר",
+"gloss": "be short"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "נָחָשׁ",
+"gloss": "serpent"
+},
+{
+"lemma": "שָׂרָף",
+"gloss": "fiery"
+}
+]
+},
+{
+"id": "Num.21.7a",
+"ref": "Num.21.7",
+"end": "Num.21.9",
+"heb": "חָטָאנוּ כִּי־דִבַּרְנוּ בַיהוָה וָבָךְ … עֲשֵׂה לְךָ שָׂרָף וְשִׂים אֹתוֹ עַל־נֵס וְהָיָה כָּל־הַנָּשׁוּךְ וְרָאָה אֹתוֹ וָחָי",
+"gloss": "We have sinned, for we spoke against YHWH and against you ... Make yourself a seraph and set it on a pole, and everyone who is bitten and sees it shall live",
+"claim": "The people confess to Moses that they sinned by speaking against YHWH and him and ask him to pray that YHWH remove the serpents; Moses prays; YHWH tells him to make a seraph and set it on a pole so that anyone bitten who looks at it lives; Moses made a bronze serpent on a pole, and whenever someone bitten looked at it he lived.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "confession and divine instruction in direct speech, then wayyiqtol execution with iterative weqatal"
+},
+"setting": "wilderness, around Edom",
+"links": [
+{
+"ref": "2Kgs.18.4",
+"type": "back_reference",
+"note": "נְחַשׁ הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה מֹשֶׁה, later destroyed by Hezekiah",
+"to": [
+"2Kgs.18.4a"
+]
+}
+],
+"metaCandidate": "Copper serpent from the Timna shrine and other Levantine bronze serpent figurines",
+"meta": [
+{
+"key": "timna",
+"relation": "corroborates",
+"note": "A copper serpent figurine, partly gilded, was found in the Hathor shrine at Timna in its twelfth-century BCE phase associated with Qurayyah ware, corroborating the use of metal serpent cult objects in the region in the Late Bronze/early Iron Age; that is the extent of the parallel.",
+"basis": "direct",
+"uncertain": false,
+"name": "Timna Valley copper mines and Hathor shrine",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "שָׂרָף",
+"gloss": "seraph serpent"
+},
+{
+"lemma": "נֵס",
+"gloss": "pole"
+}
+]
+},
+{
+"id": "Num.21.10a",
+"ref": "Num.21.10",
+"end": "Num.21.13",
+"heb": "וַיַּחֲנוּ מֵעֵבֶר אַרְנוֹן … כִּי אַרְנוֹן גְּבוּל מוֹאָב בֵּין מוֹאָב וּבֵין הָאֱמֹרִי",
+"gloss": "And they encamped beyond the Arnon ... for the Arnon is the border of Moab, between Moab and the Amorite",
+"claim": "The narrator states that Israel encamped at Oboth, then Iye-abarim in the wilderness facing Moab to the east, then the wadi Zered, then beyond the Arnon in the wilderness extending from Amorite territory, since the Arnon is Moab's border between Moab and the Amorites.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "repeated וַיִּסְעוּ ... וַיַּחֲנוּ stage formula"
+},
+"setting": "Transjordan: Oboth to the Arnon",
+"links": [
+{
+"ref": "Num.33.43",
+"type": "repetition",
+"note": "itinerary: וַיַּחֲנוּ בְּאֹבֹת ... בְּעִיֵּי הָעֲבָרִים",
+"to": [
+"Num.33.41a"
+]
+}
+],
+"metaCandidate": "Wadi Zered (el-Hasa) and Arnon (Wadi Mujib) geography; Mesha Stele on the Arnon and Moabite territory",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "The Mesha Stele names the Arnon (line 26, the road in the Arnon) as a Moabite landmark, corroborating the toponym; it also records Moabite claims north of the Arnon (Medeba, Ataroth, Nebo) in the ninth century, so the Arnon was not then Moab's northern limit, though Num 21:26 presents an earlier situation.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָנָה",
+"gloss": "encamp"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "אַרְנוֹן",
+"gloss": "Arnon"
+}
+]
+},
+{
+"id": "Num.21.14a",
+"ref": "Num.21.14",
+"end": "Num.21.15",
+"heb": "עַל־כֵּן יֵאָמַר בְּסֵפֶר מִלְחֲמֹת יְהוָה אֶת־וָהֵב בְּסוּפָה וְאֶת־הַנְּחָלִים אַרְנוֹן",
+"gloss": "Therefore it is said in the Book of the Wars of YHWH: Waheb in Suphah, and the wadis, Arnon",
+"claim": "The narrator cites the Book of the Wars of YHWH as saying 'Waheb in Suphah and the wadis of Arnon, and the slope of the wadis that turns to the seat of Ar and leans on the border of Moab', as support for the Arnon boundary.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "citation of a written source",
+"criterion": "'al-ken ye'amar be-sefer' formula introducing a poetic fragment"
+},
+"setting": "the Arnon",
+"links": [
+{
+"ref": "Josh.10.13",
+"type": "formula",
+"note": "citation of a named book: הֲלֹא־הִיא כְתוּבָה עַל־סֵפֶר הַיָּשָׁר",
+"to": [
+"Josh.10.12a"
+]
+}
+],
+"metaCandidate": "Otherwise unattested 'Book of the Wars of YHWH'; location of Ar of Moab",
+"flag": {
+"reason": "the fragment lacks a main verb; 'וָהֵב בְּסוּפָה' may be place names or a phrase; translation of the whole quotation is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "נַחַל",
+"gloss": "wadi"
+}
+]
+},
+{
+"id": "Num.21.16a",
+"ref": "Num.21.16",
+"end": "Num.21.18",
+"heb": "הִוא הַבְּאֵר אֲשֶׁר אָמַר יְהוָה לְמֹשֶׁה אֱסֹף אֶת־הָעָם וְאֶתְּנָה לָהֶם מָיִם אָז יָשִׁיר יִשְׂרָאֵל אֶת־הַשִּׁירָה הַזֹּאת עֲלִי בְאֵר עֱנוּ־לָהּ",
+"gloss": "That is the well of which YHWH said to Moses, 'Gather the people and I will give them water.' Then Israel sang this song: Spring up, well; sing to it",
+"claim": "The narrator states that they went to Beer, the well where YHWH told Moses to gather the people so he would give them water, and that Israel then sang this song: 'Spring up, well, sing to it; the well the princes dug, the nobles of the people delved, with the sceptre, with their staffs'.",
+"speaker": {
+"type": "human",
+"name": "Israel (the people, singing)",
+"mediator": null
+},
+"addressee": "the well",
+"subject": [
+"the_text",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "'az yashir ... et-ha-shirah ha-zot' formula introducing parallel poetic lines"
+},
+"setting": "Beer, Transjordan",
+"links": [
+{
+"ref": "Exod.15.1",
+"type": "formula",
+"note": "אָז יָשִׁיר ... אֶת־הַשִּׁירָה הַזֹּאת",
+"to": [
+"Exod.15.1a"
+]
+}
+],
+"flag": {
+"reason": "speaker is the collective people singing; YHWH's quoted words about the well are reported by the narrator without an earlier record of them; the song's end (21.18a or 21.18b) is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+},
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "sing"
+}
+]
+},
+{
+"id": "Num.21.18a",
+"ref": "Num.21.18",
+"end": "Num.21.20",
+"heb": "וּמִמִּדְבָּר מַתָּנָה וּמִמַּתָּנָה נַחֲלִיאֵל … רֹאשׁ הַפִּסְגָּה וְנִשְׁקָפָה עַל־פְּנֵי הַיְשִׁימֹן",
+"gloss": "And from the wilderness to Mattanah, and from Mattanah to Nahaliel ... the top of the Pisgah, which looks down on the face of the Jeshimon",
+"claim": "The narrator states that from the wilderness they went to Mattanah, Nahaliel, Bamoth, and the valley in the field of Moab at the top of Pisgah overlooking the Jeshimon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "chain of min ... stage notations"
+},
+"setting": "plains of Moab; Pisgah",
+"metaCandidate": "Location of Pisgah and Bamoth (Bamoth-baal) in Moab; Mesha Stele mentions Beth-bamoth",
+"flag": {
+"reason": "'וּמִמִּדְבָּר מַתָּנָה' may close the song ('from the wilderness, a gift') or begin the itinerary"
+},
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "Mesha Stele line 27 records that Mesha rebuilt Beth-bamoth, commonly identified with Bamoth/Bamoth-baal, corroborating a Moabite site of that name in the ninth century; the equation of the two names is an inference.",
+"basis": "inference",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "פִּסְגָּה",
+"gloss": "Pisgah"
+},
+{
+"lemma": "יְשִׁימוֹן",
+"gloss": "wasteland"
+}
+]
+},
+{
+"id": "Num.21.21a",
+"ref": "Num.21.21",
+"end": "Num.21.25",
+"heb": "וַיַּכֵּהוּ יִשְׂרָאֵל לְפִי־חָרֶב וַיִּירַשׁ אֶת־אַרְצוֹ מֵאַרְנֹן עַד־יַבֹּק עַד־בְּנֵי עַמּוֹן כִּי עַז גְּבוּל בְּנֵי עַמּוֹן",
+"gloss": "And Israel struck him by the mouth of the sword and possessed his land from the Arnon to the Jabbok, as far as the sons of Ammon, for strong was the border of the sons of Ammon",
+"claim": "The narrator states that Israel sent messengers to Sihon king of the Amorites asking passage by the King's Highway without turning into field or vineyard or drinking well water; Sihon refused, gathered his people, came out to fight at Jahaz; Israel struck him, possessed his land from the Arnon to the Jabbok up to the Ammonites, whose border was strong, took all these cities and dwelt in the Amorite cities, in Heshbon and its villages.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "messenger speech followed by wayyiqtol battle report"
+},
+"setting": "Transjordan, Jahaz, Heshbon",
+"links": [
+{
+"ref": "Num.20.17",
+"type": "repetition",
+"note": "near-verbatim request: לֹא נַעֲבֹר בְּשָׂדֶה וּבְכֶרֶם וְלֹא נִשְׁתֶּה מֵי בְאֵר דֶּרֶךְ הַמֶּלֶךְ נֵלֵךְ",
+"to": [
+"Num.20.14a"
+]
+},
+{
+"ref": "Judg.11.19",
+"type": "back_reference",
+"note": "וַיִּשְׁלַח יִשְׂרָאֵל מַלְאָכִים אֶל־סִיחוֹן מֶלֶךְ־הָאֱמֹרִי",
+"to": [
+"Judg.11.19a"
+]
+},
+{
+"ref": "Deut.2.32",
+"type": "repetition",
+"note": "וַיֵּצֵא סִיחֹן ... לַמִּלְחָמָה יָהְצָה",
+"to": [
+"Deut.2.32a"
+]
+}
+],
+"divergence": "LXX reads 'for Jazer is the border of the sons of Ammon' (Hebrew יעזר for עַז) (unverified)",
+"metaCandidate": "Tell Hesban (Heshbon) excavations and absence of Late Bronze remains; Jahaz in the Mesha Stele",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "Mesha Stele lines 18-20 name Jahaz (yhs) as a town built and held by the king of Israel and then taken and annexed to Dibon by Mesha, corroborating Jahaz as a contested site north of the Arnon; Sihon and the Amorites are not mentioned.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+},
+{
+"key": "tell_hesban",
+"relation": "complicates",
+"note": "Excavations at Tell Hesban (Andrews University Heshbon Expedition) found no Late Bronze occupation, the earliest remains being Iron I (c. twelfth century BCE), an absence where Sihon's capital would be expected; some scholars propose locating earlier Heshbon elsewhere (e.g. Tall Jalul), and the bearing of this absence is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tell Hesban (Heshbon)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "take possession"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+}
+]
+},
+{
+"id": "Num.21.26a",
+"ref": "Num.21.26",
+"end": "Num.21.26",
+"heb": "כִּי חֶשְׁבּוֹן עִיר סִיחֹן מֶלֶךְ הָאֱמֹרִי הִוא וְהוּא נִלְחַם בְּמֶלֶךְ מוֹאָב הָרִאשׁוֹן וַיִּקַּח אֶת־כָּל־אַרְצוֹ מִיָּדוֹ עַד־אַרְנֹן",
+"gloss": "For Heshbon was the city of Sihon king of the Amorites, and he had fought against the former king of Moab and taken all his land from his hand as far as the Arnon",
+"claim": "The narrator states that Heshbon was Sihon's city and that Sihon had earlier fought the former king of Moab and taken all his land up to the Arnon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrator's explanatory note",
+"criterion": "ki-clause with verbless and qatal clauses"
+},
+"setting": "Heshbon",
+"metaCandidate": "Moabite territorial history in the Mesha Stele; Late Bronze Transjordanian settlement",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "silent",
+"note": "The Mesha Stele shows that the land north of the Arnon (Medeba, Ataroth, Nebo, Jahaz) was disputed between Moab and Israel in the ninth century, but it does not mention Sihon, the Amorites or Heshbon; it is relevant context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עִיר",
+"gloss": "city"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "לָחַם",
+"gloss": "fight"
+}
+]
+},
+{
+"id": "Num.21.27a",
+"ref": "Num.21.27",
+"end": "Num.21.30",
+"heb": "עַל־כֵּן יֹאמְרוּ הַמֹּשְׁלִים בֹּאוּ חֶשְׁבּוֹן … כִּי־אֵשׁ יָצְאָה מֵחֶשְׁבּוֹן … אוֹי־לְךָ מוֹאָב אָבַדְתָּ עַם־כְּמוֹשׁ",
+"gloss": "Therefore the speakers of proverbs say: Come to Heshbon ... for fire went out from Heshbon ... Woe to you, Moab; you are lost, people of Chemosh",
+"claim": "The narrator cites what the 'moshlim' (makers of sayings) say: a call to rebuild Heshbon, Sihon's city, for fire went out from Heshbon and consumed Ar of Moab and the lords of the heights of Arnon; woe to Moab, the people of Chemosh is lost, he gave his sons as fugitives and daughters into captivity to Sihon; their dominion perished from Heshbon to Dibon, laid waste to Nophah and Medeba.",
+"speaker": {
+"type": "human",
+"name": "the moshlim (makers of sayings)",
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "song (taunt poem)",
+"criterion": "'al-ken yomeru ha-moshlim' citation formula introducing parallelistic poetry"
+},
+"setting": "Heshbon, Moab",
+"links": [
+{
+"ref": "Jer.48.45",
+"type": "repetition",
+"note": "near-verbatim כִּי־אֵשׁ יָצָא מֵחֶשְׁבּוֹן וְלֶהָבָה ... אוֹי־לְךָ מוֹאָב אָבַד עַם־כְּמוֹשׁ",
+"to": [
+"Jer.48.45a"
+]
+}
+],
+"divergence": "SP and LXX read in 21.30 'fire' (אֵשׁ) for MT אֲשֶׁר marked with an extraordinary point; MT 'וַנִּירָם' read differently by LXX (unverified)",
+"metaCandidate": "Chemosh as Moab's god in the Mesha Stele; sites Dibon (Dhiban), Medeba (Madaba)",
+"flag": {
+"reason": "21.30 is textually difficult (וַנִּירָם, נֹפַח, dotted אֲשֶׁר); whose victory the poem celebrates (Sihon's over Moab or Israel's over Sihon) is not explicit"
+},
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "The Mesha Stele names Kemosh as Moab's god (e.g. lines 3, 5, 9, 12-14), Mesha as 'the Dibonite' (lines 1-2) and Medeba (lines 8, 30), corroborating the deity name and the toponyms Dibon and Medeba in the ninth century; Heshbon, Ar and Nophah do not appear.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מֹשֵׁל",
+"gloss": "maker of sayings"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+}
+]
+},
+{
+"id": "Num.21.31a",
+"ref": "Num.21.31",
+"end": "Num.21.32",
+"heb": "וַיֵּשֶׁב יִשְׂרָאֵל בְּאֶרֶץ הָאֱמֹרִי וַיִּשְׁלַח מֹשֶׁה לְרַגֵּל אֶת־יַעְזֵר",
+"gloss": "And Israel dwelt in the land of the Amorite, and Moses sent to spy out Jazer",
+"claim": "The narrator states that Israel dwelt in the land of the Amorites, and Moses sent to spy out Jazer; they captured its villages and dispossessed the Amorites there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Amorite Transjordan, Jazer",
+"metaCandidate": "Location of Jazer",
+"flag": {
+"reason": "ketiv ויירש (qere וַיּוֹרֶשׁ, 'dispossessed')"
+},
+"keyTerms": [
+{
+"lemma": "רִגֵּל",
+"gloss": "spy out"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+},
+{
+"lemma": "יָשַׁב",
+"gloss": "dwell"
+}
+]
+},
+{
+"id": "Num.21.33a",
+"ref": "Num.21.33",
+"end": "Num.21.35",
+"heb": "אַל־תִּירָא אֹתוֹ כִּי בְיָדְךָ נָתַתִּי אֹתוֹ … וַיַּכּוּ אֹתוֹ וְאֶת־בָּנָיו וְאֶת־כָּל־עַמּוֹ עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד וַיִּירְשׁוּ אֶת־אַרְצוֹ",
+"gloss": "Do not fear him, for into your hand I have given him ... and they struck him and his sons and all his people until there was not left to him a survivor, and they possessed his land",
+"claim": "The narrator states that Israel turned up the road to Bashan and Og king of Bashan came out to battle at Edrei; YHWH told Moses not to fear him, for YHWH had given him, his people and land into Moses' hand, to do to him as to Sihon; they struck Og, his sons and all his people until no survivor was left, and possessed his land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with divine oracle of assurance (אַל־תִּירָא ... כִּי)"
+},
+"setting": "Bashan, Edrei",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+"gloss": "until not leaving him a survivor",
+"class": "result",
+"who": "Israel (outcome of the battle)"
+}
+],
+"links": [
+{
+"ref": "Deut.3.2",
+"type": "repetition",
+"note": "near-verbatim אַל־תִּירָא אֹתוֹ כִּי בְיָדְךָ נָתַתִּי אֹתוֹ ... כַּאֲשֶׁר עָשִׂיתָ לְסִיחֹן",
+"to": [
+"Deut.3.1a"
+]
+},
+{
+"ref": "Deut.3.3",
+"type": "repetition",
+"note": "עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+"to": [
+"Deut.3.3a"
+]
+},
+{
+"ref": "Num.21.24",
+"type": "back_reference",
+"note": "YHWH's 'as you did to Sihon' refers to that victory",
+"to": [
+"Num.21.21a"
+]
+}
+],
+"metaCandidate": "Bashan and Edrei (Der'a); Og and Bashan in Ugaritic texts (rpu at Ashtaroth and Edrei)",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "KTU 1.108 line 2-3 describes the god Rapiu, king of eternity, as dwelling in 'ttrt and judging (or ruling) in hdr'y, generally read as Ashtaroth and Edrei, the same pair associated with Og, last of the Rephaim (Deut 1:4; 3:11); this corroborates the toponyms and their Rephaim association by inference, though the reading of the line as place names is debated and Og is not named.",
+"basis": "inference",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Num.22.1a",
+"ref": "Num.22.1",
+"end": "Num.22.1",
+"heb": "וַיִּסְעוּ בְּנֵי יִשְׂרָאֵל וַיַּחֲנוּ בְּעַרְבוֹת מוֹאָב מֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ",
+"gloss": "And the sons of Israel journeyed and camped in the plains of Moab across the Jordan of Jericho",
+"claim": "The narrator states that Israel journeyed and encamped in the plains of Moab, across the Jordan from Jericho.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyiqtol pair nasa'/hanah with toponym, closed by setuma"
+},
+"setting": "plains of Moab, beyond the Jordan at Jericho",
+"links": [
+{
+"ref": "Num.33.48",
+"type": "repetition",
+"note": "shares בערבות מואב ... ירדן ירחו, the closing station of the itinerary",
+"to": [
+"Num.33.41a"
+]
+}
+],
+"metaCandidate": "Transjordanian geography of the plains of Moab opposite Jericho",
+"keyTerms": [
+{
+"lemma": "חָנָה",
+"gloss": "encamp"
+},
+{
+"lemma": "עֲרָבָה",
+"gloss": "plain"
+},
+{
+"lemma": "יַרְדֵּן",
+"gloss": "Jordan"
+}
+]
+},
+{
+"id": "Num.22.2a",
+"ref": "Num.22.2",
+"end": "Num.22.4",
+"heb": "וַיָּגָר מוֹאָב מִפְּנֵי הָעָם מְאֹד כִּי רַב־הוּא … עַתָּה יְלַחֲכוּ הַקָּהָל אֶת־כָּל־סְבִיבֹתֵינוּ כִּלְחֹךְ הַשּׁוֹר אֵת יֶרֶק הַשָּׂדֶה",
+"gloss": "And Moab dreaded the people greatly because it was many ... Now the assembly will lick up all around us as the ox licks up the green of the field",
+"claim": "The narrator states that Balak son of Zippor saw what Israel had done to the Amorite, that Moab was in dread of Israel because it was numerous, and that Balak was king of Moab at that time; Moab tells the elders of Midian that the assembly will consume all around them as an ox licks up grass.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with embedded direct speech of Moab and a circumstantial nominal clause on Balak's kingship"
+},
+"setting": "Moab, after Israel's defeat of the Amorite",
+"metaCandidate": "Moabite kingship and Moab-Midian relations in the Late Bronze/Iron Age Transjordan",
+"keyTerms": [
+{
+"lemma": "גּוּר",
+"gloss": "dread"
+},
+{
+"lemma": "רַב",
+"gloss": "numerous"
+},
+{
+"lemma": "לָחַךְ",
+"gloss": "lick up"
+}
+]
+},
+{
+"id": "Num.22.5a",
+"ref": "Num.22.5",
+"end": "Num.22.6",
+"heb": "הִנֵּה עַם יָצָא מִמִּצְרַיִם … כִּי־עָצוּם הוּא מִמֶּנִּי … כִּי יָדַעְתִּי אֵת אֲשֶׁר־תְּבָרֵךְ מְבֹרָךְ וַאֲשֶׁר תָּאֹר יוּאָר",
+"gloss": "Behold a people came out from Egypt ... for it is mightier than I ... for I know that whom you bless is blessed and whom you curse is cursed",
+"claim": "The narrator states that Balak sent messengers to Balaam son of Beor at Pethor by the River; Balak claims that a people from Egypt covers the land, that it is mightier than he, and that whom Balaam blesses is blessed and whom he curses is cursed.",
+"speaker": {
+"type": "human",
+"name": "Balak",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"humanity",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol sending followed by quoted message introduced by לאמר"
+},
+"setting": "Moab; Pethor by the River, land of the sons of his people",
+"priority": {
+"heb": "כִּי־עָצוּם הוּא מִמֶּנִּי",
+"note": "Balak ranks the people as mightier than himself",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Josh.24.9",
+"type": "back_reference",
+"note": "Joshua recalls that Balak son of Zippor sent and called Balaam son of Beor to curse",
+"to": [
+"Josh.24.8a"
+]
+},
+{
+"ref": "Num.24.9",
+"type": "repetition",
+"note": "the bless/curse pair ברך/ארר recurs reversed in Balaam's oracle about Israel",
+"to": [
+"Num.24.8a"
+]
+}
+],
+"divergence": "SP and some versions reportedly read בני עמון for בני עמו (unverified)",
+"metaCandidate": "Deir Alla plaster inscription naming Balaam son of Beor; Pitru on the Sajur in Assyrian records (Shalmaneser III)",
+"flag": {
+"reason": "'ארץ בני עמו' (land of the sons of his people) is unusual; SP, Vulgate and Peshitta are reported to read 'Ammon' (עמון) (unverified)"
+},
+"meta": [
+{
+"key": "deir_alla_inscription",
+"relation": "corroborates",
+"note": "Combination I of the Deir 'Alla plaster text (c. 800 BCE) introduces 'Balaam son of Beor, a seer of the gods' (bl'm brb'r 'sh hzh 'lhn), directly corroborating the person's name, patronym and role as a renowned seer; the text is from the Jordan Valley, not Pethor, and is centuries later than the narrative setting.",
+"basis": "direct",
+"uncertain": false,
+"name": "Deir 'Alla plaster inscription (Balaam text)",
+"tier": 2
+},
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Shalmaneser III's inscriptions name Pitru on the Sajur near the Euphrates (renamed Ana-Assur-utir-asbat), widely identified with Pethor 'by the River', corroborating the toponym if the identification holds; some scholars dispute the equation.",
+"basis": "inference",
+"uncertain": true,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "עָצוּם",
+"gloss": "mighty"
+}
+]
+},
+{
+"id": "Num.22.7a",
+"ref": "Num.22.7",
+"end": "Num.22.8",
+"heb": "וּקְסָמִים בְּיָדָם … וַהֲשִׁבֹתִי אֶתְכֶם דָּבָר כַּאֲשֶׁר יְדַבֵּר יְהוָה אֵלָי",
+"gloss": "and divinations in their hand ... and I will return you word as YHWH speaks to me",
+"claim": "The narrator states that the elders of Moab and Midian came to Balaam with qesamim in their hand; Balaam tells them to lodge the night and that he will answer as YHWH speaks to him.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "elders of Moab and Midian",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain with Balaam's quoted reply"
+},
+"setting": "Pethor",
+"flag": {
+"reason": "קְסָמִים 'divinations' here plausibly means the fee for divination; the sense is inferred from context. Balaam is classed 'prophet' because the text presents him as transmitting YHWH's word (23.5, 23.16), though it never calls him navi"
+},
+"keyTerms": [
+{
+"lemma": "קֶסֶם",
+"gloss": "divination fee"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Num.22.9a",
+"ref": "Num.22.9",
+"end": "Num.22.11",
+"heb": "וַיָּבֹא אֱלֹהִים אֶל־בִּלְעָם וַיֹּאמֶר מִי הָאֲנָשִׁים הָאֵלֶּה עִמָּךְ",
+"gloss": "And God came to Balaam and said, Who are these men with you?",
+"claim": "The narrator states that God came to Balaam and asked who the men were; Balaam answers that Balak king of Moab sent to have him curse the people that came out of Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of divine visit and dialogue"
+},
+"setting": "Pethor, night",
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "אִישׁ",
+"gloss": "man"
+}
+]
+},
+{
+"id": "Num.22.12a",
+"ref": "Num.22.12",
+"end": "Num.22.12",
+"heb": "לֹא תֵלֵךְ עִמָּהֶם לֹא תָאֹר אֶת־הָעָם כִּי בָרוּךְ הוּא",
+"gloss": "You shall not go with them; you shall not curse the people, for it is blessed",
+"claim": "God tells Balaam not to go and not to curse the people, giving as reason that the people is blessed.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apodictic prohibition in speech",
+"criterion": "double lo' + yiqtol prohibition with ki causal clause"
+},
+"setting": "Pethor, night",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בָרוּךְ הוּא",
+"gloss": "for it is blessed",
+"class": "causal",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+}
+]
+},
+{
+"id": "Num.22.13a",
+"ref": "Num.22.13",
+"end": "Num.22.14",
+"heb": "כִּי מֵאֵן יְהוָה לְתִתִּי לַהֲלֹךְ עִמָּכֶם … מֵאֵן בִּלְעָם הֲלֹךְ עִמָּנוּ",
+"gloss": "for YHWH has refused to give me to go with you ... Balaam refused to go with us",
+"claim": "Balaam tells Balak's officials that YHWH refused to let him go with them; the officials report to Balak that Balaam refused to go with them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with two reported speeches"
+},
+"setting": "Pethor and Moab",
+"keyTerms": [
+{
+"lemma": "מֵאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "הָלַךְ",
+"gloss": "go"
+}
+]
+},
+{
+"id": "Num.22.15a",
+"ref": "Num.22.15",
+"end": "Num.22.17",
+"heb": "שָׂרִים רַבִּים וְנִכְבָּדִים מֵאֵלֶּה … כִּי־כַבֵּד אֲכַבֶּדְךָ מְאֹד",
+"gloss": "officials more numerous and more honored than these ... for I will greatly honor you",
+"claim": "The narrator states that Balak sent officials more numerous and honored than the first; they convey Balak's message promising Balaam great honor and anything he asks if he will come and curse the people.",
+"speaker": {
+"type": "human",
+"name": "Balak",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain; messenger formula כה אמר בלק"
+},
+"setting": "Moab to Pethor",
+"priority": {
+"heb": "רַבִּים וְנִכְבָּדִים מֵאֵלֶּה",
+"note": "the narrator ranks the second embassy above the first in number and honor",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "שַׂר",
+"gloss": "official"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "honor"
+}
+]
+},
+{
+"id": "Num.22.18a",
+"ref": "Num.22.18",
+"end": "Num.22.19",
+"heb": "אִם־יִתֶּן־לִי בָלָק מְלֹא בֵיתוֹ כֶּסֶף וְזָהָב לֹא אוּכַל לַעֲבֹר אֶת־פִּי יְהוָה אֱלֹהָי לַעֲשׂוֹת קְטַנָּה אוֹ גְדוֹלָה",
+"gloss": "If Balak gives me his house full of silver and gold, I cannot transgress the mouth of YHWH my God to do small or great",
+"claim": "Balaam declares that no payment could enable him to go beyond the word of YHWH his God in anything small or great, and asks the men to stay the night so he may learn what more YHWH will speak.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "servants of Balak",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "conditional oath-like statement im ... lo' 'ukhal"
+},
+"setting": "Pethor",
+"links": [
+{
+"ref": "Num.24.13",
+"type": "repetition",
+"note": "near-verbatim: אם יתן לי בלק מלא ביתו כסף וזהב לא אוכל לעבר את פי יהוה",
+"to": [
+"Num.24.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "עָבַר",
+"gloss": "go beyond"
+},
+{
+"lemma": "פֶּה",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Num.22.20a",
+"ref": "Num.22.20",
+"end": "Num.22.20",
+"heb": "אִם־לִקְרֹא לְךָ בָּאוּ הָאֲנָשִׁים קוּם לֵךְ אִתָּם וְאַךְ אֶת־הַדָּבָר אֲשֶׁר־אֲדַבֵּר אֵלֶיךָ אֹתוֹ תַעֲשֶׂה",
+"gloss": "If to call you the men have come, rise, go with them; but only the word which I speak to you, that you shall do",
+"claim": "God tells Balaam at night that if the men came to call him he may go with them, but he must do only the word God speaks to him.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "direct speech; conditional permission",
+"criterion": "im-clause + imperatives + restrictive 'akh"
+},
+"setting": "Pethor, night",
+"links": [
+{
+"ref": "Num.22.35",
+"type": "repetition",
+"note": "את הדבר אשר אדבר אליך אתו repeated by the messenger of YHWH",
+"to": [
+"Num.22.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "קוּם",
+"gloss": "rise"
+},
+{
+"lemma": "הָלַךְ",
+"gloss": "go"
+}
+]
+},
+{
+"id": "Num.22.21a",
+"ref": "Num.22.21",
+"end": "Num.22.22",
+"heb": "וַיִּחַר־אַף אֱלֹהִים כִּי־הוֹלֵךְ הוּא וַיִּתְיַצֵּב מַלְאַךְ יְהוָה בַּדֶּרֶךְ לְשָׂטָן לוֹ",
+"gloss": "And the anger of God burned because he was going, and the messenger of YHWH stationed himself in the way as an adversary to him",
+"claim": "The narrator states that Balaam rose and went with the officials of Moab, that God's anger burned because he was going, and that the messenger of YHWH stood in the road as an adversary (satan) to him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "road from Pethor; Balaam on his donkey with two servants",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־הוֹלֵךְ הוּא ... לְשָׂטָן לוֹ",
+"gloss": "because he was going ... as an adversary to him",
+"class": "causal",
+"who": "God / the messenger of YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.22.32",
+"type": "repetition",
+"note": "לשטן repeated by the messenger himself",
+"to": [
+"Num.22.32a"
+]
+}
+],
+"flag": {
+"reason": "The narrator gives the anger's cause as Balaam's going, immediately after God's conditional permission in 22.20; the syntax is clear but the relation between the two verses is not stated by the text"
+},
+"keyTerms": [
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "שָׂטָן",
+"gloss": "adversary"
+}
+]
+},
+{
+"id": "Num.22.23a",
+"ref": "Num.22.23",
+"end": "Num.22.27",
+"heb": "וַתֵּרֶא הָאָתוֹן אֶת־מַלְאַךְ יְהוָה נִצָּב בַּדֶּרֶךְ וְחַרְבּוֹ שְׁלוּפָה בְּיָדוֹ",
+"gloss": "And the she-donkey saw the messenger of YHWH standing in the way with his sword drawn in his hand",
+"claim": "The narrator states that the donkey saw the messenger of YHWH three times (in the road, in a vineyard lane between walls, in a narrow place) and turned aside, pressed Balaam's foot, and lay down, and that Balaam struck her each time.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain in a threefold escalating sequence"
+},
+"setting": "road; vineyard lane; narrow place",
+"keyTerms": [
+{
+"lemma": "אָתוֹן",
+"gloss": "donkey"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Num.22.28a",
+"ref": "Num.22.28",
+"end": "Num.22.30",
+"heb": "וַיִּפְתַּח יְהוָה אֶת־פִּי הָאָתוֹן וַתֹּאמֶר לְבִלְעָם מֶה־עָשִׂיתִי לְךָ",
+"gloss": "And YHWH opened the mouth of the she-donkey and she said to Balaam, What have I done to you?",
+"claim": "The narrator states that YHWH opened the donkey's mouth and she spoke to Balaam, asking why he struck her three times and whether she had ever been accustomed to do so; Balaam answers that he would kill her if he had a sword and admits she had not.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue between Balaam and the donkey"
+},
+"setting": "road",
+"links": [
+{
+"ref": "2Pet.2.16",
+"type": "back_reference",
+"note": "refers to a mute beast of burden speaking with human voice and restraining the prophet",
+"to": [
+"2Pet.2.15a"
+]
+}
+],
+"flag": {
+"reason": "הַהַסְכֵּן הִסְכַּנְתִּי, rare verb skn (be accustomed / be of use); rendered 'have I been accustomed'"
+},
+"keyTerms": [
+{
+"lemma": "אָתוֹן",
+"gloss": "donkey"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Num.22.31a",
+"ref": "Num.22.31",
+"end": "Num.22.31",
+"heb": "וַיְגַל יְהוָה אֶת־עֵינֵי בִלְעָם וַיַּרְא אֶת־מַלְאַךְ יְהוָה",
+"gloss": "And YHWH uncovered the eyes of Balaam and he saw the messenger of YHWH",
+"claim": "The narrator states that YHWH uncovered Balaam's eyes, that he saw the messenger with drawn sword, and bowed to the ground.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "road",
+"links": [
+{
+"ref": "Num.24.4",
+"type": "callback",
+"note": "גלוי עינים in Balaam's self-description takes up the uncovering of his eyes (ויגל ... את עיני)",
+"to": [
+"Num.24.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּלָה",
+"gloss": "uncover"
+},
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.22.31a -> Num.24.4: ויגל"
+]
+},
+{
+"id": "Num.22.32a",
+"ref": "Num.22.32",
+"end": "Num.22.33",
+"heb": "הִנֵּה אָנֹכִי יָצָאתִי לְשָׂטָן כִּי־יָרַט הַדֶּרֶךְ לְנֶגְדִּי … כִּי עַתָּה גַּם־אֹתְכָה הָרַגְתִּי וְאוֹתָהּ הֶחֱיֵיתִי",
+"gloss": "Behold I came out as an adversary, because the way is precipitate before me ... for now I would also have killed you and let her live",
+"claim": "The messenger of YHWH tells Balaam that he came out as an adversary because Balaam's way was perverse before him, and that had the donkey not turned aside he would have killed Balaam and spared her.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech of the messenger with ki causal and counterfactual 'ulay ... ki 'attah"
+},
+"setting": "road",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְשָׂטָן כִּי־יָרַט הַדֶּרֶךְ לְנֶגְדִּי",
+"gloss": "as adversary, because the way is precipitate before me",
+"class": "causal",
+"who": "the messenger of YHWH"
+}
+],
+"flag": {
+"reason": "יָרַט is rare (cf. Job 16.11); the meaning 'precipitate/perverse' is uncertain; 'ulay in 22.33 is read as 'unless/had not', an uncommon sense"
+},
+"keyTerms": [
+{
+"lemma": "שָׂטָן",
+"gloss": "adversary"
+},
+{
+"lemma": "יָרַט",
+"gloss": "be perverse"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "Num.22.34a",
+"ref": "Num.22.34",
+"end": "Num.22.34",
+"heb": "חָטָאתִי כִּי לֹא יָדַעְתִּי כִּי אַתָּה נִצָּב לִקְרָאתִי בַּדָּרֶךְ",
+"gloss": "I have sinned, for I did not know that you were standing to meet me in the way",
+"claim": "Balaam says to the messenger that he has sinned, that he did not know the messenger stood against him, and offers to return if it is evil in the messenger's eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "the messenger of YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "confession qatal + ki clause, conditional offer"
+},
+"setting": "road",
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "נָצַב",
+"gloss": "stand"
+}
+]
+},
+{
+"id": "Num.22.35a",
+"ref": "Num.22.35",
+"end": "Num.22.35",
+"heb": "לֵךְ עִם־הָאֲנָשִׁים וְאֶפֶס אֶת־הַדָּבָר אֲשֶׁר־אֲדַבֵּר אֵלֶיךָ אֹתוֹ תְדַבֵּר",
+"gloss": "Go with the men, but only the word which I speak to you, it you shall speak",
+"claim": "The messenger of YHWH tells Balaam to go with the men but to speak only the word he speaks to him; Balaam went with Balak's officials.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "imperative + restrictive 'efes + yiqtol"
+},
+"setting": "road",
+"links": [
+{
+"ref": "Num.22.20",
+"type": "repetition",
+"note": "את הדבר אשר אדבר אליך אתו",
+"to": [
+"Num.22.20a"
+]
+}
+],
+"flag": {
+"reason": "The speaker 'I' who speaks the word is the messenger, the same formula as God's in 22.20; the identity relation is not stated"
+},
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Num.22.36a",
+"ref": "Num.22.36",
+"end": "Num.22.38",
+"heb": "הַדָּבָר אֲשֶׁר יָשִׂים אֱלֹהִים בְּפִי אֹתוֹ אֲדַבֵּר",
+"gloss": "The word which God puts in my mouth, it I will speak",
+"claim": "The narrator states that Balak met Balaam at Ir-Moab on the Arnon border and reproached him for not coming; Balaam answers that he cannot speak anything of himself, only the word God puts in his mouth.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "Ir-Moab on the border of the Arnon",
+"links": [
+{
+"ref": "Num.23.12",
+"type": "repetition",
+"note": "אשר ישים יהוה בפי אתו",
+"to": [
+"Num.23.11a"
+]
+},
+{
+"ref": "Deut.18.18",
+"type": "callback",
+"note": "ונתתי דברי בפיו: word placed in the mouth of a speaker",
+"to": [
+"Deut.18.18a"
+]
+}
+],
+"metaCandidate": "Arnon river (Wadi Mujib) as Moab's border",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "שׂוּם",
+"gloss": "put"
+}
+]
+},
+{
+"id": "Num.22.39a",
+"ref": "Num.22.39",
+"end": "Num.22.41",
+"heb": "וַיַּעֲלֵהוּ בָּמוֹת בָּעַל וַיַּרְא מִשָּׁם קְצֵה הָעָם",
+"gloss": "and he brought him up to Bamoth-Baal and he saw from there the edge of the people",
+"claim": "The narrator states that Balaam and Balak came to Kiriath-huzoth, Balak sacrificed cattle and sheep and sent portions to Balaam and the officials, and in the morning brought him up to Bamoth-Baal, from which he saw the edge of the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Kiriath-huzoth; Bamoth-Baal",
+"metaCandidate": "Moabite toponyms Bamoth-Baal (cf. Beth-Bamoth on the Mesha Stele)",
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "Mesha Stele line 27 names Beth-bamoth, commonly equated with Bamoth-baal, corroborating a Moabite site of that name by inference; Kiriath-huzoth is unattested.",
+"basis": "inference",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+},
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+},
+{
+"lemma": "קָצֶה",
+"gloss": "edge"
+}
+]
+},
+{
+"id": "Num.23.1a",
+"ref": "Num.23.1",
+"end": "Num.23.3",
+"heb": "בְּנֵה־לִי בָזֶה שִׁבְעָה מִזְבְּחֹת … אוּלַי יִקָּרֵה יְהוָה לִקְרָאתִי וּדְבַר מַה־יַּרְאֵנִי וְהִגַּדְתִּי לָךְ",
+"gloss": "Build for me here seven altars ... perhaps YHWH will meet me, and whatever word he shows me I will tell you",
+"claim": "Balaam has Balak build seven altars and offer a bull and a ram on each, then goes aside saying perhaps YHWH will meet him and he will report whatever YHWH shows him; he went to a bare height.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative with ritual instruction",
+"criterion": "wayyiqtol chain with imperative instructions in speech"
+},
+"setting": "Bamoth-Baal",
+"metaCandidate": "ANE sacrificial divination practice (seven altars; Mesopotamian baru rituals)",
+"flag": {
+"reason": "שֶׁפִי 'bare height' is rare and its sense uncertain"
+},
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "שֶׁבַע",
+"gloss": "seven"
+},
+{
+"lemma": "קָרָה",
+"gloss": "meet"
+}
+]
+},
+{
+"id": "Num.23.4a",
+"ref": "Num.23.4",
+"end": "Num.23.6",
+"heb": "וַיָּשֶׂם יְהוָה דָּבָר בְּפִי בִלְעָם וַיֹּאמֶר שׁוּב אֶל־בָּלָק וְכֹה תְדַבֵּר",
+"gloss": "And YHWH put a word in the mouth of Balaam and said, Return to Balak and thus you shall speak",
+"claim": "The narrator states that God met Balaam, who reported the seven altars, and that YHWH put a word in Balaam's mouth and sent him back to Balak, who stood by his burnt offering with the officials of Moab.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Bamoth-Baal",
+"links": [
+{
+"ref": "Num.23.16",
+"type": "repetition",
+"note": "וישם דבר בפיו ויאמר שוב אל בלק וכה תדבר",
+"to": [
+"Num.23.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+}
+]
+},
+{
+"id": "Num.23.7a",
+"ref": "Num.23.7",
+"end": "Num.23.8",
+"heb": "וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר … מָה אֶקֹּב לֹא קַבֹּה אֵל וּמָה אֶזְעֹם לֹא זָעַם יְהוָה",
+"gloss": "And he took up his mashal and said ... How shall I execrate whom El has not execrated, and how denounce whom YHWH has not denounced?",
+"claim": "In his first oracle Balaam states that Balak brought him from Aram and the eastern mountains to curse Jacob, and asks how he can curse whom El has not cursed or denounce whom YHWH has not denounced.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak (and hearers)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "oracle (mashal) in poetry",
+"criterion": "introduced by וישא משלו; synonymous parallelism (Jacob/Israel, El/YHWH)"
+},
+"setting": "Bamoth-Baal",
+"metaCandidate": "Aram as Balaam's homeland; Deir Alla inscription",
+"meta": [
+{
+"key": "deir_alla_inscription",
+"relation": "corroborates",
+"note": "The Deir 'Alla text corroborates Balaam son of Beor as a seer whose pronouncements concerned divine judgement; it places his tradition in the central Jordan Valley rather than Aram, and scholars are divided on whether its language is Aramaic, Canaanite or a local Gileadite dialect, so it neither confirms nor clearly excludes an Aramean origin.",
+"basis": "direct",
+"uncertain": true,
+"name": "Deir 'Alla plaster inscription (Balaam text)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "oracle"
+},
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "זָעַם",
+"gloss": "denounce"
+}
+]
+},
+{
+"id": "Num.23.9a",
+"ref": "Num.23.9",
+"end": "Num.23.10",
+"heb": "הֶן־עָם לְבָדָד יִשְׁכֹּן וּבַגּוֹיִם לֹא יִתְחַשָּׁב מִי מָנָה עֲפַר יַעֲקֹב",
+"gloss": "Behold, a people dwelling alone and not reckoning itself among the nations; who has counted the dust of Jacob?",
+"claim": "Balaam declares that from the rock tops he sees a people that dwells alone and is not reckoned among the nations, that Jacob's dust cannot be counted, and wishes to die the death of the upright and that his end be like his.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak (and hearers)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "parallel cola; rhetorical question; jussive wish"
+},
+"setting": "Bamoth-Baal",
+"links": [
+{
+"ref": "Gen.13.16",
+"type": "callback",
+"note": "עפר + מנה: counting the dust as image of the seed's number",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Deut.33.28",
+"type": "repetition",
+"note": "בדד ישכן said of Israel",
+"to": [
+"Deut.33.26a"
+]
+}
+],
+"divergence": "SP/LXX reportedly reflect a different word for רבע (e.g. 'myriads'/'peoples') (unverified)",
+"flag": {
+"reason": "רֹבַע 'fourth' or 'dust-cloud' is uncertain; some witnesses reportedly read רבבות (unverified)"
+},
+"keyTerms": [
+{
+"lemma": "בָּדָד",
+"gloss": "alone"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+}
+]
+},
+{
+"id": "Num.23.11a",
+"ref": "Num.23.11",
+"end": "Num.23.12",
+"heb": "לָקֹב אֹיְבַי לְקַחְתִּיךָ וְהִנֵּה בֵּרַכְתָּ בָרֵךְ … הֲלֹא אֵת אֲשֶׁר יָשִׂים יְהוָה בְּפִי אֹתוֹ אֶשְׁמֹר לְדַבֵּר",
+"gloss": "To execrate my enemies I took you, and behold you have utterly blessed ... Is it not what YHWH puts in my mouth that I must take care to speak?",
+"claim": "Balak complains that he took Balaam to curse his enemies but Balaam blessed them; Balaam answers that he must take care to speak what YHWH puts in his mouth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "direct speech dialogue",
+"criterion": "two quoted speeches with wayyomer/waya'an"
+},
+"setting": "Bamoth-Baal",
+"links": [
+{
+"ref": "Num.22.38",
+"type": "repetition",
+"note": "אשר ישים ... בפי אתו",
+"to": [
+"Num.22.36a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "take care"
+}
+]
+},
+{
+"id": "Num.23.13a",
+"ref": "Num.23.13",
+"end": "Num.23.17",
+"heb": "וַיִּקָּר יְהוָה אֶל־בִּלְעָם וַיָּשֶׂם דָּבָר בְּפִיו … וַיֹּאמֶר לוֹ בָּלָק מַה־דִּבֶּר יְהוָה",
+"gloss": "And YHWH met Balaam and put a word in his mouth ... and Balak said to him, What did YHWH speak?",
+"claim": "The narrator states that Balak took Balaam to the field of Zophim on the top of Pisgah to see only the edge of the people and curse them, built seven altars, and that YHWH met Balaam and put a word in his mouth; Balak asks what YHWH said.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain repeating the first ritual sequence"
+},
+"setting": "field of Zophim, top of Pisgah",
+"links": [
+{
+"ref": "Num.23.4",
+"type": "repetition",
+"note": "ויקר ... וישם ... דבר בפי ... שוב אל בלק וכה תדבר",
+"to": [
+"Num.23.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+}
+]
+},
+{
+"id": "Num.23.18a",
+"ref": "Num.23.18",
+"end": "Num.23.20",
+"heb": "לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם הַהוּא אָמַר וְלֹא יַעֲשֶׂה",
+"gloss": "El is not a man that he should lie, nor a son of man that he should repent; has he said and will he not do?",
+"claim": "In his second oracle Balaam declares that God is not a man who lies or a human who changes his mind, that what God says he does, and that Balaam has received a command to bless which he cannot reverse.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak son of Zippor",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "summons to hear (קום ... שמע ... האזינה), parallel cola and rhetorical questions"
+},
+"setting": "field of Zophim",
+"links": [
+{
+"ref": "1Sam.15.29",
+"type": "repetition",
+"note": "לא ישקר ולא ינחם כי לא אדם הוא להנחם: God not a man to repent",
+"to": [
+"1Sam.15.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כִּזֵּב",
+"gloss": "lie"
+},
+{
+"lemma": "נִחַם",
+"gloss": "change mind"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Num.23.21a",
+"ref": "Num.23.21",
+"end": "Num.23.22",
+"heb": "יְהוָה אֱלֹהָיו עִמּוֹ וּתְרוּעַת מֶלֶךְ בּוֹ אֵל מוֹצִיאָם מִמִּצְרָיִם כְּתוֹעֲפֹת רְאֵם לוֹ",
+"gloss": "YHWH his God is with him and the shout of a king is in him; El, bringing them out of Egypt, is like the horns(?) of the wild ox for him",
+"claim": "Balaam declares that no iniquity or trouble is beheld in Jacob, that YHWH his God is with him and a king's shout is among him, and that God who brought them out of Egypt is for him like the strength of a wild ox.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "synonymous parallelism"
+},
+"setting": "field of Zophim",
+"links": [
+{
+"ref": "Num.24.8",
+"type": "repetition",
+"note": "אל מוציאו/מוציאם ממצרים כתועפת ראם לו",
+"to": [
+"Num.24.8a"
+]
+}
+],
+"flag": {
+"reason": "תּוֹעֲפֹת is rare (horns / strength / peaks); the subject of 'like the horns of the wild ox for him' (God or Israel) is ambiguous; לא הביט may be read as God not beholding or one not seeing"
+},
+"keyTerms": [
+{
+"lemma": "אָוֶן",
+"gloss": "iniquity"
+},
+{
+"lemma": "תְּרוּעָה",
+"gloss": "shout"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "רְאֵם",
+"gloss": "wild ox"
+}
+]
+},
+{
+"id": "Num.23.23a",
+"ref": "Num.23.23",
+"end": "Num.23.24",
+"heb": "כִּי לֹא־נַחַשׁ בְּיַעֲקֹב וְלֹא־קֶסֶם בְּיִשְׂרָאֵל כָּעֵת יֵאָמֵר לְיַעֲקֹב … מַה־פָּעַל אֵל",
+"gloss": "For there is no omen in Jacob and no divination in Israel; at the time it will be said to Jacob ... what El has done",
+"claim": "Balaam declares that there is no omen or divination in (or against) Jacob, that it will be said of Israel what God has done, and that the people rises like a lion and does not lie down until it eats its prey.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "parallel cola, lion simile"
+},
+"setting": "field of Zophim",
+"links": [
+{
+"ref": "Num.24.9",
+"type": "repetition",
+"note": "כלביא ... כארי lion imagery repeated",
+"to": [
+"Num.24.8a"
+]
+},
+{
+"ref": "Gen.49.9",
+"type": "callback",
+"note": "כאריה וכלביא lion and lioness said of Judah",
+"to": [
+"Gen.49.8a"
+]
+}
+],
+"flag": {
+"reason": "The preposition ב in בְּיַעֲקֹב may mean 'in Jacob' or 'against Jacob'; כָּעֵת is ambiguous ('now' / 'at the due time')"
+},
+"keyTerms": [
+{
+"lemma": "נַחַשׁ",
+"gloss": "omen"
+},
+{
+"lemma": "קֶסֶם",
+"gloss": "divination"
+},
+{
+"lemma": "לָבִיא",
+"gloss": "lion"
+}
+]
+},
+{
+"id": "Num.23.25a",
+"ref": "Num.23.25",
+"end": "Num.23.26",
+"heb": "גַּם־קֹב לֹא תִקֳּבֶנּוּ גַּם־בָּרֵךְ לֹא תְבָרֲכֶנּוּ … כֹּל אֲשֶׁר־יְדַבֵּר יְהוָה אֹתוֹ אֶעֱשֶׂה",
+"gloss": "Neither execrate him at all nor bless him at all ... All that YHWH speaks, that I will do",
+"claim": "Balak tells Balaam neither to curse nor to bless Israel; Balaam replies that he told him he would do all that YHWH speaks.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech dialogue",
+"criterion": "two quoted speeches"
+},
+"setting": "field of Zophim",
+"links": [
+{
+"ref": "Num.22.38",
+"type": "back_reference",
+"note": "הלא דברתי אליך refers back to Balaam's earlier statement",
+"to": [
+"Num.22.36a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Num.23.27a",
+"ref": "Num.23.27",
+"end": "Num.23.30",
+"heb": "אוּלַי יִישַׁר בְּעֵינֵי הָאֱלֹהִים וְקַבֹּתוֹ לִי מִשָּׁם",
+"gloss": "Perhaps it will be right in the eyes of God and you will execrate him for me from there",
+"claim": "Balak takes Balaam to the top of Peor overlooking the Jeshimon, hoping it may please God for Balaam to curse from there; seven altars are built and offerings made as before.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with speech"
+},
+"setting": "top of Peor overlooking the Jeshimon",
+"metaCandidate": "Peor and Jeshimon toponyms in northern Moab",
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "יָשַׁר",
+"gloss": "please"
+}
+]
+},
+{
+"id": "Num.24.1a",
+"ref": "Num.24.1",
+"end": "Num.24.2",
+"heb": "וַיַּרְא בִּלְעָם כִּי טוֹב בְּעֵינֵי יְהוָה לְבָרֵךְ אֶת־יִשְׂרָאֵל וְלֹא־הָלַךְ כְּפַעַם־בְּפַעַם לִקְרַאת נְחָשִׁים … וַתְּהִי עָלָיו רוּחַ אֱלֹהִים",
+"gloss": "And Balaam saw that it was good in YHWH's eyes to bless Israel, and he did not go as time upon time to meet omens ... and the spirit of God came upon him",
+"claim": "The narrator states that Balaam saw it was good in YHWH's eyes to bless Israel, did not go as before to seek omens, looked toward the wilderness at Israel encamped by tribes, and the spirit of God came upon him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Num.11.25",
+"type": "formula",
+"note": "spirit resting upon a speaker (רוח ... עליהם) as a prelude to speaking",
+"to": [
+"Num.11.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "נַחַשׁ",
+"gloss": "omen"
+},
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+}
+]
+},
+{
+"id": "Num.24.3a",
+"ref": "Num.24.3",
+"end": "Num.24.4",
+"heb": "נְאֻם בִּלְעָם בְּנוֹ בְעֹר וּנְאֻם הַגֶּבֶר שְׁתֻם הָעָיִן נְאֻם שֹׁמֵעַ אִמְרֵי־אֵל אֲשֶׁר מַחֲזֵה שַׁדַּי יֶחֱזֶה נֹפֵל וּגְלוּי עֵינָיִם",
+"gloss": "Utterance of Balaam son of Beor, utterance of the man shetum of eye, utterance of one hearing the sayings of El, who sees the vision of Shaddai, falling and uncovered of eyes",
+"claim": "Balaam opens his third oracle by describing it as the utterance of one who hears God's words and sees the vision of Shaddai, falling down with uncovered eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "unspecified hearers",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "oracle heading",
+"criterion": "triple נאם formula with participial self-description"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Num.24.15",
+"type": "repetition",
+"note": "identical נאם heading",
+"to": [
+"Num.24.15a"
+]
+},
+{
+"ref": "2Sam.23.1",
+"type": "formula",
+"note": "נאם ... ונאם הגבר: oracle heading of David's last words",
+"to": [
+"2Sam.23.1a"
+]
+}
+],
+"metaCandidate": "Deir Alla inscription (Balaam as seer of the gods, night vision)",
+"flag": {
+"reason": "שְׁתֻם 'open' or 'closed' of eye is uncertain"
+},
+"meta": [
+{
+"key": "deir_alla_inscription",
+"relation": "corroborates",
+"note": "Combination I states that the gods came to Balaam by night and he saw a vision like an oracle of El, and names a council of sdyn (Shaddayin) gods, directly corroborating Balaam as a night-vision seer and the use of a Shaddai-type divine designation in connection with him.",
+"basis": "direct",
+"uncertain": false,
+"name": "Deir 'Alla plaster inscription (Balaam text)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נְאֻם",
+"gloss": "utterance"
+},
+{
+"lemma": "מַחֲזֶה",
+"gloss": "vision"
+},
+{
+"lemma": "שַׁדַּי",
+"gloss": "Shaddai"
+},
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+}
+]
+},
+{
+"id": "Num.24.5a",
+"ref": "Num.24.5",
+"end": "Num.24.7",
+"heb": "מַה־טֹּבוּ אֹהָלֶיךָ יַעֲקֹב … כַּאֲהָלִים נָטַע יְהוָה … וְיָרֹם מֵאֲגַג מַלְכּוֹ וְתִנַּשֵּׂא מַלְכֻתוֹ",
+"gloss": "How good are your tents, Jacob ... like aloes YHWH planted ... and his king will be higher than Agag and his kingdom exalted",
+"claim": "Balaam declares Israel's dwellings good, likens them to valleys, gardens by a river, aloes planted by YHWH and cedars by waters, says water will flow from his buckets and his seed be by many waters, and that his king will be higher than Agag.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Jacob/Israel (addressed in second person)",
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "vocative address, similes in parallel cola"
+},
+"setting": "top of Peor",
+"priority": {
+"heb": "וְיָרֹם מֵאֲגַג מַלְכּוֹ",
+"note": "Israel's king will be higher than Agag",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "1Sam.15.8",
+"type": "callback",
+"note": "Agag, king of Amalek, the rare royal name recurs",
+"to": [
+"1Sam.15.7a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'a man shall come out of his seed' in 24.7a and 'Gog' for Agag (unverified)",
+"flag": {
+"reason": "Rare imagery (אֲהָלִים 'aloes' homonym of 'tents'); the textual divergence for 24.7 is significant"
+},
+"keyTerms": [
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "גַּנָּה",
+"gloss": "garden"
+},
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "מַלְכוּת",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Num.24.8a",
+"ref": "Num.24.8",
+"end": "Num.24.9",
+"heb": "יֹאכַל גּוֹיִם צָרָיו … כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר",
+"gloss": "He will eat the nations, his foes ... He crouched, lay down like a lion and like a lioness; who will rouse him? Those blessing you are blessed and those cursing you are cursed",
+"claim": "Balaam declares that God brought Israel out of Egypt, that Israel will devour hostile nations, that it lies like a lion none dare rouse, and that whoever blesses Israel is blessed and whoever curses it is cursed.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "parallelism; blessing/curse formula"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Num.23.22",
+"type": "repetition",
+"note": "אל מוציאו ממצרים כתועפת ראם לו",
+"to": [
+"Num.23.21a"
+]
+},
+{
+"ref": "Gen.49.9",
+"type": "repetition",
+"note": "כרע ... כאריה וכלביא מי יקימנו",
+"to": [
+"Gen.49.8a"
+]
+},
+{
+"ref": "Gen.27.29",
+"type": "repetition",
+"note": "אררך ארור ומברכיך ברוך, inverted order",
+"to": [
+"Gen.27.26a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "callback",
+"note": "ברך/ארר of those who bless or curse",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "אֲרִי",
+"gloss": "lion"
+},
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "אָרוּר",
+"gloss": "cursed"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Num.24.8a -> Gen.12.3: ברך",
+"link_words_not_in_target: Num.24.8a -> Gen.12.3: ארר"
+]
+},
+{
+"id": "Num.24.10a",
+"ref": "Num.24.10",
+"end": "Num.24.11",
+"heb": "לָקֹב אֹיְבַי קְרָאתִיךָ וְהִנֵּה בֵּרַכְתָּ בָרֵךְ זֶה שָׁלֹשׁ פְּעָמִים … וְהִנֵּה מְנָעֲךָ יְהוָה מִכָּבוֹד",
+"gloss": "To execrate my enemies I called you, and behold you have utterly blessed these three times ... and behold YHWH has withheld you from honor",
+"claim": "Balak, angry and striking his hands, says he called Balaam to curse his enemies but he blessed them three times, tells him to flee home, and says YHWH has kept him from honor.",
+"speaker": {
+"type": "human",
+"name": "Balak",
+"mediator": null
+},
+"addressee": "Balaam",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "wayyiqtol introduction of reproach speech"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Neh.13.2",
+"type": "back_reference",
+"note": "ויהפך אלהינו הקללה לברכה: Balaam hired to curse, curse turned to blessing",
+"to": [
+"Neh.13.1a"
+]
+},
+{
+"ref": "Deut.23.6",
+"type": "back_reference",
+"note": "ויהפך יהוה אלהיך לך את הקללה לברכה",
+"to": [
+"Deut.23.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַב",
+"gloss": "curse"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "honor"
+}
+]
+},
+{
+"id": "Num.24.12a",
+"ref": "Num.24.12",
+"end": "Num.24.14",
+"heb": "לֹא אוּכַל לַעֲבֹר אֶת־פִּי יְהוָה לַעֲשׂוֹת טוֹבָה אוֹ רָעָה מִלִּבִּי … לְכָה אִיעָצְךָ אֲשֶׁר יַעֲשֶׂה הָעָם הַזֶּה לְעַמְּךָ בְּאַחֲרִית הַיָּמִים",
+"gloss": "I cannot transgress the mouth of YHWH to do good or evil from my heart ... come, I will advise you what this people will do to your people in the end of days",
+"claim": "Balaam reminds Balak that he told his messengers he could not go beyond YHWH's word to do good or evil of his own heart, and that he speaks what YHWH speaks; he offers to tell Balak what Israel will do to Moab in the latter days.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "direct speech",
+"criterion": "back-reference speech with quotation (לאמר) and announcement"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Num.22.18",
+"type": "back_reference",
+"note": "quotes his earlier answer near-verbatim",
+"to": [
+"Num.22.18a"
+]
+},
+{
+"ref": "Gen.49.1",
+"type": "formula",
+"note": "באחרית הימים introducing a forecast",
+"to": [
+"Gen.49.1a"
+]
+},
+{
+"ref": "Num.31.16",
+"type": "callback",
+"note": "Moses later attributes the Peor trespass to the word of Balaam (בדבר בלעם)",
+"to": [
+"Num.31.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּה",
+"gloss": "word"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "יָעַץ",
+"gloss": "advise"
+}
+]
+},
+{
+"id": "Num.24.15a",
+"ref": "Num.24.15",
+"end": "Num.24.16",
+"heb": "וְיֹדֵעַ דַּעַת עֶלְיוֹן",
+"gloss": "and knowing the knowledge of Elyon",
+"claim": "Balaam opens his fourth oracle with the same self-description, adding that he knows the knowledge of the Most High.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "unspecified hearers",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "oracle heading",
+"criterion": "triple נאם formula"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Num.24.3",
+"type": "repetition",
+"note": "identical נאם heading with added line ויודע דעת עליון",
+"to": [
+"Num.24.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דַּעַת",
+"gloss": "knowledge"
+},
+{
+"lemma": "עֶלְיוֹן",
+"gloss": "Most High"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.24.15a -> Num.24.3: ויודע דעת עליון"
+]
+},
+{
+"id": "Num.24.17a",
+"ref": "Num.24.17",
+"end": "Num.24.17",
+"heb": "אֶרְאֶנּוּ וְלֹא עַתָּה … דָּרַךְ כּוֹכָב מִיַּעֲקֹב וְקָם שֵׁבֶט מִיִּשְׂרָאֵל וּמָחַץ פַּאֲתֵי מוֹאָב וְקַרְקַר כָּל־בְּנֵי־שֵׁת",
+"gloss": "I see him but not now ... a star has trodden from Jacob and a scepter has risen from Israel and shall crush the temples of Moab and qarqar all the sons of Sheth",
+"claim": "Balaam declares that he sees a figure not now and not near: a star from Jacob and a scepter from Israel who will crush the borders of Moab and all the sons of Sheth.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak (and hearers)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "parallel cola, prophetic perfect"
+},
+"setting": "top of Peor",
+"links": [
+{
+"ref": "Jer.48.45",
+"type": "quotation",
+"note": "ותאכל פאת מואב וקדקד בני שאון near-verbatim",
+"to": [
+"Jer.48.45a"
+]
+},
+{
+"ref": "Gen.49.10",
+"type": "callback",
+"note": "שבט ... מיהודה/מישראל: scepter image",
+"to": [
+"Gen.49.8a"
+]
+}
+],
+"divergence": "SP reportedly reads קדקד 'crown of the head' for קרקר (cf. Jer 48.45) (unverified)",
+"metaCandidate": "Moabite-Israelite conflict (Mesha Stele); Shutu/Sutu in Egyptian execration texts as possible 'sons of Sheth'",
+"flag": {
+"reason": "קַרְקַר uncertain ('tear down' vs 'crown of head'); בְּנֵי־שֵׁת identity uncertain"
+},
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "silent",
+"note": "Mesha Stele lines 4-8 record that Omri and his son oppressed Moab, attesting ninth-century Israelite domination of Moab, which is relevant context for an oracle against Moab; it does not attest the star or sceptre figure.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+},
+{
+"key": "execration_texts",
+"relation": "corroborates",
+"note": "The Execration Texts name a land or people Shutu (Swtw) in the southern Levant, which Albright and others connected with the 'sons of Sheth'; the identification is an inference and is not universally accepted.",
+"basis": "inference",
+"uncertain": true,
+"name": "Egyptian Execration Texts",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כּוֹכָב",
+"gloss": "star"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "scepter"
+},
+{
+"lemma": "מָחַץ",
+"gloss": "crush"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.24.17a -> Gen.49.10: מישראל"
+]
+},
+{
+"id": "Num.24.18a",
+"ref": "Num.24.18",
+"end": "Num.24.19",
+"heb": "וְהָיָה אֱדוֹם יְרֵשָׁה … וְיִשְׂרָאֵל עֹשֶׂה חָיִל וְיֵרְדְּ מִיַּעֲקֹב",
+"gloss": "And Edom will be a possession ... and Israel doing valor; and one will rule from Jacob",
+"claim": "Balaam declares that Edom and Seir will become possessions of their enemies, that Israel will act valiantly, and that one from Jacob will rule and destroy the survivor from the city.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "Balak (and hearers)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "parallel weqatal predictions"
+},
+"setting": "top of Peor",
+"metaCandidate": "Edom (Seir) history and Israelite/Judahite control of Edom in the Iron Age",
+"flag": {
+"reason": "מֵעִיר 'from the city' is unspecific; the line division of 24.19 is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "יְרֵשָׁה",
+"gloss": "possession"
+},
+{
+"lemma": "חַיִל",
+"gloss": "valor"
+},
+{
+"lemma": "רָדָה",
+"gloss": "rule"
+}
+]
+},
+{
+"id": "Num.24.20a",
+"ref": "Num.24.20",
+"end": "Num.24.20",
+"heb": "רֵאשִׁית גּוֹיִם עֲמָלֵק וְאַחֲרִיתוֹ עֲדֵי אֹבֵד",
+"gloss": "First of nations is Amalek, and his end is unto perishing",
+"claim": "Balaam, seeing Amalek, declares that Amalek is first of the nations and that its end is destruction.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "unspecified hearers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "וישא משלו; antithetic pair ראשית/אחרית"
+},
+"setting": "top of Peor",
+"priority": {
+"heb": "רֵאשִׁית גּוֹיִם עֲמָלֵק",
+"note": "Amalek is called first of nations (in rank or time), contrasted with its end",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.17.14",
+"type": "callback",
+"note": "the destruction of Amalek's memory announced by YHWH",
+"to": [
+"Exod.17.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רֵאשִׁית",
+"gloss": "first"
+},
+{
+"lemma": "אַחֲרִית",
+"gloss": "end"
+},
+{
+"lemma": "אֹבֵד",
+"gloss": "destruction"
+}
+]
+},
+{
+"id": "Num.24.21a",
+"ref": "Num.24.21",
+"end": "Num.24.22",
+"heb": "אֵיתָן מוֹשָׁבֶךָ וְשִׂים בַּסֶּלַע קִנֶּךָ כִּי אִם־יִהְיֶה לְבָעֵר קָיִן עַד־מָה אַשּׁוּר תִּשְׁבֶּךָּ",
+"gloss": "Enduring is your dwelling and set in the rock your nest; yet Kain shall be for burning; how long? Asshur will take you captive",
+"claim": "Balaam, seeing the Kenite, declares his dwelling secure and his nest set in the rock, yet says Kain will be burned and Asshur will take him captive.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "the Kenite (second person)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "וישא משלו; wordplay קן/קין"
+},
+"setting": "top of Peor",
+"metaCandidate": "Kenites; Assyrian deportations",
+"flag": {
+"reason": "The syntax of כי אם ... עד מה is obscure"
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian annals (Tiglath-pileser III, Sargon II, Sennacherib) record the mass deportation of Levantine populations, corroborating the practice of Assyria taking peoples captive; the Kenites are not named, and some scholars read Asshur here as the Arabian Asshurim of Gen 25:3.",
+"basis": "direct",
+"uncertain": true,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹשָׁב",
+"gloss": "dwelling"
+},
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "קֵן",
+"gloss": "nest"
+},
+{
+"lemma": "שָׁבָה",
+"gloss": "take captive"
+}
+]
+},
+{
+"id": "Num.24.23a",
+"ref": "Num.24.23",
+"end": "Num.24.24",
+"heb": "אוֹי מִי יִחְיֶה מִשֻּׂמוֹ אֵל וְצִים מִיַּד כִּתִּים וְעִנּוּ אַשּׁוּר וְעִנּוּ־עֵבֶר וְגַם־הוּא עֲדֵי אֹבֵד",
+"gloss": "Woe, who shall live when El sets it? And ships from the hand of Kittim, and they will afflict Asshur and afflict Eber, and he also unto perishing",
+"claim": "Balaam's final oracle asks who will live when God does this, and declares that ships from Kittim will afflict Asshur and Eber, and that he too will perish.",
+"speaker": {
+"type": "prophet",
+"name": "Balaam",
+"mediator": null
+},
+"addressee": "unspecified hearers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle in poetry",
+"criterion": "וישא משלו; woe cry and parallel cola"
+},
+"setting": "top of Peor",
+"divergence": "LXX reportedly adds 'and seeing Og' before the oracle (unverified)",
+"metaCandidate": "Kittim (Kition, Cyprus) and Assyria; seaborne invaders in the eastern Mediterranean",
+"flag": {
+"reason": "מִשֻּׂמוֹ אֵל and צִים are obscure; LXX reportedly prefaces 24.23 with a reference to seeing Og (unverified)"
+},
+"keyTerms": [
+{
+"lemma": "צִי",
+"gloss": "ship"
+},
+{
+"lemma": "עִנָּה",
+"gloss": "afflict"
+},
+{
+"lemma": "אֹבֵד",
+"gloss": "destruction"
+}
+]
+},
+{
+"id": "Num.24.25a",
+"ref": "Num.24.25",
+"end": "Num.24.25",
+"heb": "וַיָּקָם בִּלְעָם וַיֵּלֶךְ וַיָּשָׁב לִמְקֹמוֹ וְגַם־בָּלָק הָלַךְ לְדַרְכּוֹ",
+"gloss": "And Balaam rose and went and returned to his place, and Balak also went his way",
+"claim": "The narrator states that Balaam returned to his place and Balak went his way.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain closed by petucha"
+},
+"setting": "Moab",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+},
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+}
+]
+},
+{
+"id": "Num.25.1a",
+"ref": "Num.25.1",
+"end": "Num.25.3",
+"heb": "וַיָּחֶל הָעָם לִזְנוֹת אֶל־בְּנוֹת מוֹאָב … וַיִּצָּמֶד יִשְׂרָאֵל לְבַעַל פְּעוֹר וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל",
+"gloss": "And the people began to whore with the daughters of Moab ... and Israel yoked itself to Baal of Peor, and the anger of YHWH burned against Israel",
+"claim": "The narrator states that at Shittim the people began to whore with Moabite women, who invited them to the sacrifices of their gods; the people ate and bowed down, Israel joined itself to Baal of Peor, and YHWH's anger burned against Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Shittim",
+"links": [
+{
+"ref": "Ps.106.28",
+"type": "back_reference",
+"note": "ויצמדו לבעל פעור ויאכלו זבחי מתים",
+"to": [
+"Ps.106.28a"
+]
+},
+{
+"ref": "Hos.9.10",
+"type": "back_reference",
+"note": "באו בעל פעור",
+"to": [
+"Hos.9.10a"
+]
+}
+],
+"metaCandidate": "Cult of Baal (Peor) in Moab; Moabite religion",
+"keyTerms": [
+{
+"lemma": "זָנָה",
+"gloss": "whore"
+},
+{
+"lemma": "צָמַד",
+"gloss": "join oneself"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+}
+]
+},
+{
+"id": "Num.25.4a",
+"ref": "Num.25.4",
+"end": "Num.25.4",
+"heb": "קַח אֶת־כָּל־רָאשֵׁי הָעָם וְהוֹקַע אוֹתָם לַיהוָה נֶגֶד הַשָּׁמֶשׁ וְיָשֹׁב חֲרוֹן אַף־יְהוָה מִיִּשְׂרָאֵל",
+"gloss": "Take all the heads of the people and expose them to YHWH before the sun, so that the burning anger of YHWH may turn from Israel",
+"claim": "YHWH commands Moses to take the heads of the people and expose them before YHWH in daylight so that YHWH's burning anger may turn from Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "direct command",
+"criterion": "imperatives followed by weyiqtol of intended outcome"
+},
+"setting": "Shittim",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְיָשֹׁב חֲרוֹן אַף־יְהוָה מִיִּשְׂרָאֵל",
+"gloss": "and the burning of YHWH's anger may turn from Israel",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "2Sam.21.6",
+"type": "repetition",
+"note": "והוקענום ליהוה, same rare verb יקע with ליהוה",
+"to": [
+"2Sam.21.2a"
+]
+}
+],
+"flag": {
+"reason": "הוֹקַע is rare (impale / expose / dismember); the object אוֹתָם may be the heads or the guilty"
+},
+"keyTerms": [
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+},
+{
+"lemma": "יָקַע",
+"gloss": "expose"
+},
+{
+"lemma": "חָרוֹן",
+"gloss": "burning anger"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Num.25.4a -> 2Sam.21.6: יקע"
+]
+},
+{
+"id": "Num.25.5a",
+"ref": "Num.25.5",
+"end": "Num.25.5",
+"heb": "הִרְגוּ אִישׁ אֲנָשָׁיו הַנִּצְמָדִים לְבַעַל פְּעוֹר",
+"gloss": "Kill each his men who yoked themselves to Baal of Peor",
+"claim": "Moses tells the judges of Israel that each is to kill those of his men who joined themselves to Baal of Peor.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "judges of Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "direct command",
+"criterion": "imperative to a group"
+},
+"setting": "Shittim",
+"flag": {
+"reason": "Moses' instruction (kill those joined to Baal Peor) differs in object from YHWH's command in 25.4 (the heads of the people); the text does not relate them"
+},
+"keyTerms": [
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+},
+{
+"lemma": "צָמַד",
+"gloss": "join oneself"
+}
+]
+},
+{
+"id": "Num.25.6a",
+"ref": "Num.25.6",
+"end": "Num.25.9",
+"heb": "וַיִּדְקֹר אֶת־שְׁנֵיהֶם … וַתֵּעָצַר הַמַּגֵּפָה מֵעַל בְּנֵי יִשְׂרָאֵל וַיִּהְיוּ הַמֵּתִים בַּמַּגֵּפָה אַרְבָּעָה וְעֶשְׂרִים אָלֶף",
+"gloss": "and he pierced both of them ... and the plague was restrained from upon the sons of Israel; and the dead in the plague were twenty-four thousand",
+"claim": "The narrator states that an Israelite brought a Midianite woman before Moses and the weeping congregation at the tent of meeting; Phinehas son of Eleazar took a spear, followed into the chamber and pierced both, and the plague was stopped; 24,000 died in the plague.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "הנה-clause followed by wayyiqtol chain; closing number"
+},
+"setting": "entrance of the tent of meeting, Shittim",
+"links": [
+{
+"ref": "Ps.106.30",
+"type": "back_reference",
+"note": "ויעמד פינחס ויפלל ותעצר המגפה",
+"to": [
+"Ps.106.28a"
+]
+},
+{
+"ref": "Num.17.13",
+"type": "repetition",
+"note": "ותעצר המגפה",
+"to": [
+"Num.17.9a"
+]
+}
+],
+"metaCandidate": "Number 24,000 (cf. 1 Cor 10.8 gives 23,000)",
+"flag": {
+"reason": "הַקֻּבָּה (tent chamber) and קֳבָתָהּ (her belly/chamber) are rare words; the plague is not previously introduced in this narrative"
+},
+"keyTerms": [
+{
+"lemma": "דָּקַר",
+"gloss": "pierce"
+},
+{
+"lemma": "מַגֵּפָה",
+"gloss": "plague"
+},
+{
+"lemma": "רֹמַח",
+"gloss": "spear"
+}
+]
+},
+{
+"id": "Num.25.10a",
+"ref": "Num.25.10",
+"end": "Num.25.13",
+"heb": "הֵשִׁיב אֶת־חֲמָתִי … בְּקַנְאוֹ אֶת־קִנְאָתִי … הִנְנִי נֹתֵן לוֹ אֶת־בְּרִיתִי שָׁלוֹם … בְּרִית כְּהֻנַּת עוֹלָם תַּחַת אֲשֶׁר קִנֵּא לֵאלֹהָיו וַיְכַפֵּר עַל־בְּנֵי יִשְׂרָאֵל",
+"gloss": "he turned back my wrath ... in his being zealous with my zeal ... behold I give him my covenant of peace ... a covenant of everlasting priesthood, because he was zealous for his God and made atonement for the sons of Israel",
+"claim": "YHWH declares that Phinehas turned back his wrath from Israel by being zealous with YHWH's zeal, so that YHWH did not consume Israel, and that therefore YHWH gives him his covenant of peace, an everlasting priesthood for him and his seed, because he was zealous for his God and made atonement for Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (to be told)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech; covenant grant",
+"criterion": "speech formula וידבר ... לאמר; לכן + הנני participle; causal תחת אשר"
+},
+"setting": "Shittim",
+"purposes": [
+{
+"marker": "other",
+"heb": "תַּחַת אֲשֶׁר קִנֵּא לֵאלֹהָיו וַיְכַפֵּר עַל־בְּנֵי יִשְׂרָאֵל",
+"gloss": "because he was zealous for his God and made atonement for the sons of Israel",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Mal.2.5",
+"type": "callback",
+"note": "בריתי היתה אתו החיים והשלום: covenant of peace with Levi",
+"to": [
+"Mal.2.5a"
+]
+},
+{
+"ref": "Ps.106.31",
+"type": "back_reference",
+"note": "ותחשב לו לצדקה לדר ודר",
+"to": [
+"Ps.106.28a"
+]
+},
+{
+"ref": "Exod.20.5",
+"type": "formula",
+"note": "אל קנא: divine zeal קנאה",
+"to": [
+"Exod.20.5a"
+]
+}
+],
+"metaCandidate": "Priestly lineage grants; ANE royal land/priestly grants to loyal servants",
+"keyTerms": [
+{
+"lemma": "קִנְאָה",
+"gloss": "zeal"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "כְּהֻנָּה",
+"gloss": "priesthood"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Num.25.10a -> Exod.20.5: קנאה"
+]
+},
+{
+"id": "Num.25.14a",
+"ref": "Num.25.14",
+"end": "Num.25.15",
+"heb": "וְשֵׁם אִישׁ יִשְׂרָאֵל הַמֻּכֶּה … זִמְרִי בֶּן־סָלוּא … כָּזְבִּי בַת־צוּר",
+"gloss": "And the name of the man of Israel who was struck ... Zimri son of Salu ... Cozbi daughter of Zur",
+"claim": "The narrator names the slain Israelite as Zimri son of Salu, a chief of a Simeonite father's house, and the Midianite woman as Cozbi daughter of Zur, head of the clans of a father's house in Midian.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "nominal clauses of naming (ושם ...)"
+},
+"setting": "Shittim",
+"links": [
+{
+"ref": "Num.31.8",
+"type": "repetition",
+"note": "Zur among the five kings of Midian",
+"to": [
+"Num.31.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+},
+{
+"lemma": "בֵּית אָב",
+"gloss": "father's house"
+}
+]
+},
+{
+"id": "Num.25.16a",
+"ref": "Num.25.16",
+"end": "Num.25.18",
+"heb": "צָרוֹר אֶת־הַמִּדְיָנִים וְהִכִּיתֶם אוֹתָם כִּי צֹרְרִים הֵם לָכֶם בְּנִכְלֵיהֶם … עַל־דְּבַר־פְּעוֹר",
+"gloss": "Harass the Midianites and strike them, for they harass you with their wiles ... in the matter of Peor",
+"claim": "YHWH commands Moses to harass and strike the Midianites because they harassed Israel by their deceits in the matter of Peor and of Cozbi, the daughter of a Midianite chief, slain on the day of the plague.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine command",
+"criterion": "infinitive absolute imperative + ki causal clause"
+},
+"setting": "Shittim",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי צֹרְרִים הֵם לָכֶם בְּנִכְלֵיהֶם",
+"gloss": "for they are harassers to you with their wiles",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.31.16",
+"type": "repetition",
+"note": "על דבר פעור",
+"to": [
+"Num.31.13a"
+]
+},
+{
+"ref": "Num.31.2",
+"type": "fulfillment",
+"note": "command to take vengeance on Midian carried out in ch. 31",
+"to": [
+"Num.31.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָרַר",
+"gloss": "harass"
+},
+{
+"lemma": "נֵכֶל",
+"gloss": "deceit"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Num.25.19a",
+"ref": "Num.25.19",
+"end": "Num.26.4",
+"heb": "וַיְהִי אַחֲרֵי הַמַּגֵּפָה … שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה",
+"gloss": "And it was after the plague ... Lift up the head of all the congregation of the sons of Israel from twenty years old and upward",
+"claim": "The narrator states that after the plague YHWH told Moses and Eleazar to count all Israelite men twenty years and older able to go to war, and that Moses and Eleazar spoke to them in the plains of Moab as YHWH commanded.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with census command",
+"criterion": "wayehi temporal clause, divine speech, execution formula כאשר צוה יהוה"
+},
+"setting": "plains of Moab, beyond the Jordan at Jericho",
+"links": [
+{
+"ref": "Num.1.2",
+"type": "repetition",
+"note": "שאו את ראש כל עדת בני ישראל ... מבן עשרים שנה ומעלה ... כל יצא צבא בישראל",
+"to": [
+"Num.1.2a"
+]
+}
+],
+"flag": {
+"reason": "Verse division: 25.19 is a one-clause verse that leads into 26.1; 26.3-4 are elliptical (the content of לאמר is abbreviated)"
+},
+"keyTerms": [
+{
+"lemma": "נָשָׂא רֹאשׁ",
+"gloss": "count"
+},
+{
+"lemma": "צָבָא",
+"gloss": "army"
+}
+]
+},
+{
+"id": "Num.26.5a",
+"ref": "Num.26.5",
+"end": "Num.26.7",
+"heb": "רְאוּבֵן בְּכוֹר יִשְׂרָאֵל … וַיִּהְיוּ פְקֻדֵיהֶם שְׁלֹשָׁה וְאַרְבָּעִים אֶלֶף וּשְׁבַע מֵאוֹת וּשְׁלֹשִׁים",
+"gloss": "Reuben, firstborn of Israel ... and their counted were forty-three thousand seven hundred and thirty",
+"claim": "The census lists the clans of Reuben, Israel's firstborn (Hanochite, Palluite, Hezronite, Carmite), numbering 43,730.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "census list",
+"criterion": "clan formula משפחת ה- + total פקדיהם"
+},
+"setting": "plains of Moab",
+"priority": {
+"heb": "רְאוּבֵן בְּכוֹר יִשְׂרָאֵל",
+"note": "Reuben is listed first as Israel's firstborn",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.46.9",
+"type": "repetition",
+"note": "the four sons of Reuben Hanoch, Pallu, Hezron, Carmi",
+"to": [
+"Gen.46.8a"
+]
+}
+],
+"metaCandidate": "ANE census records (Mari) and the scale of the numbers",
+"meta": [
+{
+"key": "mari_texts",
+"relation": "silent",
+"note": "Mari census texts corroborate the practice of counting tribal groups, but the tribal levies recorded there are of the order of hundreds or a few thousands, and they offer no support for clan totals of the magnitude given; they are context only, and the scale of the biblical numbers is a separate question.",
+"basis": "inference",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+}
+]
+},
+{
+"id": "Num.26.8a",
+"ref": "Num.26.8",
+"end": "Num.26.11",
+"heb": "הוּא־דָתָן וַאֲבִירָם … אֲשֶׁר הִצּוּ עַל־מֹשֶׁה וְעַל־אַהֲרֹן … וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע אֹתָם … וַיִּהְיוּ לְנֵס וּבְנֵי־קֹרַח לֹא־מֵתוּ",
+"gloss": "That Dathan and Abiram ... who strove against Moses and against Aaron ... and the earth opened its mouth and swallowed them ... and they became a sign; and the sons of Korah did not die",
+"claim": "The narrator notes within the Reubenite list that Dathan and Abiram, sons of Eliab, contended against Moses and Aaron and against YHWH with Korah's company, were swallowed by the earth while fire consumed 250 men so that they became a sign, and that Korah's sons did not die.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative aside within census",
+"criterion": "genealogical note expanding into wayyiqtol narrative"
+},
+"setting": "plains of Moab (recalling the wilderness)",
+"links": [
+{
+"ref": "Num.16.32",
+"type": "back_reference",
+"note": "ותפתח הארץ את פיה ותבלע אתם",
+"to": [
+"Num.16.31a"
+]
+},
+{
+"ref": "Num.16.35",
+"type": "back_reference",
+"note": "fire consuming the 250 men",
+"to": [
+"Num.16.31a"
+]
+},
+{
+"ref": "Num.17.3",
+"type": "repetition",
+"note": "ויהיו לאות; here ויהיו לנס",
+"to": [
+"Num.17.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָצָה",
+"gloss": "contend"
+},
+{
+"lemma": "בָּלַע",
+"gloss": "swallow"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+}
+]

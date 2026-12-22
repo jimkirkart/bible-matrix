@@ -1,0 +1,96 @@
+{
+ "unit": "1Cor-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Cor.12.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον … δεύτερον … τρίτον … ἔπειτα numbers the appointments in a list; sequence words are not rankings under the project's rule, and the text states no comparison of the gifts."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἔσχατον δὲ πάντων places the appearance to Paul last in a sequence of appearances, as the note itself says; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ states a temporal order (ἐν τῷ ἰδίῳ τάγματι); sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἔσχατος ἐχθρός names death as the last enemy in the sequence of abolition; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.45a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ πρῶτον … ἀλλὰ … ἔπειτα states an order of occurrence, as the note itself says ('Sequence'); sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Cor.11.7a",
+   "ref": "Gen.2.18",
+   "reason": "1 Cor 11:9 γυνὴ διὰ τὸν ἄνδρα and Gen 2:18 עֵזֶר כְּנֶגְדּוֹ share no wording, and Paul does not cite or name the verse; the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.12.7a",
+   "field": "claim",
+   "value": "Paul states that to each is given the manifestation of the Spirit for what is beneficial (πρὸς τὸ συμφέρον), lists word of wisdom, word of knowledge, faith, gifts of healings, workings of powers, prophecy, discernment of spirits, kinds of tongues and interpretation of tongues, and says the one Spirit works all these, distributing to each as it wills.",
+   "reason": "'Common' is not in πρὸς τὸ συμφέρον; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.12a",
+   "field": "claim",
+   "value": "Paul argues against some Corinthians who deny the resurrection of the dead: if there is none, Christ is not raised, preaching and faith are empty, 'we' are found false witnesses about God, believers remain in their sins, the dead in Christ have perished, and those who hope in Christ for this life only are more pitiable than all people.",
+   "reason": "The text has the first-person plural (εὑρισκόμεθα, ἐμαρτυρήσαμεν) without naming who 'we' are, so the claim no longer supplies 'the apostles'; it also rendered the comparative ἐλεεινότεροι πάντων ἀνθρώπων as a superlative and now follows the comparative, consistent with the entry's priority note."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.15.29a",
+   "field": "claim",
+   "value": "Paul asks what those baptized on behalf of the dead will do if the dead are not raised, why 'we' are in danger every hour, says he dies daily, and asks what gain his fighting beasts at Ephesus would be; if the dead are not raised, 'let us eat and drink, for tomorrow we die'.",
+   "reason": "The text has ἡμεῖς κινδυνεύομεν without naming who 'we' are; the claim no longer supplies 'the apostles'."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.16.1a",
+   "field": "claim",
+   "value": "Paul directs, as he did the churches of Galatia, that each Corinthian set aside and store up, on the first day of the week, whatever he may prosper in, for the collection for the saints so that no collections need be made when he comes; those they approve by letters he will send with the gift to Jerusalem, and they will go with him if fitting.",
+   "reason": "The text has θησαυρίζων ὅ τι ἐὰν εὐοδῶται and does not name money; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.11.27a",
+   "field": "claim",
+   "value": "Paul states that whoever eats or drinks unworthily will be guilty of the Lord's body and blood; each is to examine himself before eating, for one who eats and drinks without discerning the body eats and drinks judgment on himself; for this reason many of them are weak and ill and a number have died; if 'we' judged ourselves 'we' would not be judged, but being judged by the Lord 'we' are disciplined so as not to be condemned with the world.",
+   "reason": "In 11.31-32 Paul uses the first-person plural (διεκρίνομεν, ἐκρινόμεθα, παιδευόμεθα, κατακριθῶμεν) and includes himself; the claim had shifted these to the third person."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.15.45a",
+   "ref": "Gen.5.3",
+   "note": "1 Cor 15:49 τὴν εἰκόνα τοῦ χοϊκοῦ; Gen 5:3 כְּצַלְמוֹ, Adam's son begotten 'after his image'. Both passages speak of bearing the image of Adam, whom Paul names in 15:45.",
+   "reason": "The note quoted the lemmas εἰκών and צֶלֶם, which do not stand in either passage as printed; it now quotes the actual forms and states the connection."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.15.54a",
+   "ref": "Hos.13.14",
+   "note": "1 Cor 15:55 ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον; Hos 13:14 אֱהִי דְבָרֶיךָ מָוֶת אֱהִי קָטָבְךָ שְׁאוֹל. Paul addresses death in both questions, where the Hebrew addresses death and then Sheol. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (ποῦ ἡ δίκη σου … ᾅδη) that stands in neither passage as held and was not verified; the note now quotes 1 Cor 15:55 and the Hebrew of Hos 13:14."
+  }
+ ],
+ "unitemised": []
+}

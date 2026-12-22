@@ -1,0 +1,249 @@
+{
+ "unit": "Isa-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Isa.31.8a",
+   "field": "claim",
+   "value": "The prophet declares as YHWH's word that Assyria will fall by a sword not of man, will flee from the sword, its young men will be put to forced labour, its rock will pass away in terror and its officers will be dismayed at the banner, says YHWH, whose fire is in Zion and furnace in Jerusalem.",
+   "reason": "'וְחַתּוּ מִנֵּס שָׂרָיו' (31:9) means the officers are dismayed at the banner, not that they flee; flight is said of Assyria itself in 31:8 ('וְנָס לוֹ מִפְּנֵי־חֶרֶב')."
+  },
+  {
+   "op": "set",
+   "id": "Isa.31.8a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Isaiah"
+   },
+   "reason": "The oracle closes with 'נְאֻם־יְהוָה' (31:9), which marks it as divine speech relayed by the prophet; 37.33a, closed by the same formula, is typed god with Isaiah as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Isa.33.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "'יִרְאַת יְהוָה הִיא אוֹצָרוֹ' (33:6) contains no comparative or superlative wording and sets nothing over anything explicitly, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.33.2a",
+   "field": "claim",
+   "value": "The people pray for YHWH's grace and salvation, say peoples flee at his uproar and their spoil is gathered, and declare YHWH exalted, dwelling on high and filling Zion with justice and righteousness; the fear of YHWH is his treasure.",
+   "reason": "'אוֹצָרוֹ' has a third-person masculine suffix ('his treasure'); the former claim rendered it 'its treasure', referring it to Zion."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.33.13a",
+   "ref": "Ps.15.1",
+   "note": "'מִי יָגוּר לָנוּ' (Isa 33:14) / 'מִי־יָגוּר בְּאָהֳלֶךָ' (Ps 15:1); in both the question is answered by a description of the one who walks rightly (Isa 33:15; Ps 15:2)",
+   "reason": "The note cited 'הוֹלֵךְ ... צֶדֶק', which stands in Ps 15:2, not in the target verse 15:1, while 'צְדָקוֹת' is Isaiah's own word. The note now quotes the shared question as each verse prints it."
+  },
+  {
+   "op": "set",
+   "id": "Isa.33.13a",
+   "field": "ambiguity",
+   "value": "Only 33:13 is first-person divine speech ('אֲשֶׁר עָשִׂיתִי', 'גְּבֻרָתִי'); the voice that reports the sinners' question in 33:14 and answers it in 33:15-16 is not marked.",
+   "reason": "The speaker is typed god across 33:13-16, although 33:14-16 are not first-person divine speech; the entry now discloses where the divine first person ends."
+  },
+  {
+   "op": "set",
+   "id": "Isa.33.20a",
+   "field": "claim",
+   "value": "A voice speaking with the community ('קִרְיַת מוֹעֲדֵנוּ', 'שֹׁפְטֵנוּ') calls the hearer to behold Zion as a tent never moved, declares that YHWH is there in majesty for 'us' as a place of broad rivers no ship can cross, and that YHWH is their judge, lawgiver and king who will save them.",
+   "reason": "The claim began 'The prophet calls' while the speaker is typed collective; the first-person plural forms of 33:20-22 support the collective typing, so the claim now follows it."
+  },
+  {
+   "op": "set",
+   "id": "Isa.36.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "The royal title 'הַמֶּלֶךְ הַגָּדוֹל' (36:4) is an epithet; it contains no comparative or superlative wording and sets nothing over anything explicitly, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.36.21a",
+   "field": "claim",
+   "value": "The narrator states that they kept silent and did not answer the Rabshakeh a word, for the king had commanded them not to answer, and that Eliakim, Shebna and Joah came to Hezekiah with torn garments and reported the Rabshakeh's words.",
+   "reason": "'וַיַּחֲרִישׁוּ' (36:21) has no expressed subject; the claim supplied 'the people'."
+  },
+  {
+   "op": "set",
+   "id": "Isa.36.21a",
+   "field": "addressee",
+   "value": "reader",
+   "reason": "The addressee 'reader; Isaiah' was copied from 37.1a; Isaiah does not appear in 36:21-22."
+  },
+  {
+   "op": "set",
+   "id": "Isa.36.21a",
+   "field": "form",
+   "value": {
+    "label": "historical narrative",
+    "criterion": "wayyiqtol chain"
+   },
+   "reason": "The criterion cited a messenger formula 'כֹּה אָמַר חִזְקִיָּהוּ' that does not occur in 36:21-22; it was copied from 37.1a."
+  },
+  {
+   "op": "set",
+   "id": "Isa.36.21a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "חָרַשׁ",
+     "gloss": "be silent (hiphil)"
+    },
+    {
+     "lemma": "מִצְוָה",
+     "gloss": "command"
+    },
+    {
+     "lemma": "קָרַע",
+     "gloss": "tear"
+    }
+   ],
+   "reason": "The keyTerms (sackcloth, reproach, prayer, remnant) were copied from 37.1a and are absent from 36:21-22; they are replaced by terms that stand in the range ('וַיַּחֲרִישׁוּ', 'מִצְוַת', 'קְרוּעֵי')."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.37.8a",
+   "ref": "2Kgs.19.8",
+   "note": "parallel narrative beginning at 2Kgs 19:8 ('וַיָּשָׁב רַב־שָׁקֵה' in both); the list 'אֶת־גּוֹזָן וְאֶת־חָרָן וְרֶצֶף וּבְנֵי־עֶדֶן' stands at Isa 37:12 and at the parallel 2Kgs 19:12",
+   "reason": "The note quoted the list of cities as if it stood in 2Kgs 19:8; it stands at 2Kgs 19:12. The note now names where each part stands."
+  },
+  {
+   "op": "set",
+   "id": "Isa.37.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "The exclusive 'לְבַדְּךָ' ('you alone', 37:16) contains no comparative or superlative wording and sets nothing over anything explicitly, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.38.9a",
+   "field": "divergence",
+   "value": null,
+   "reason": "'מִכְתָּם' for 'מִכְתָּב' is a conjecture attributed to unnamed scholars, not the reading of a witness."
+  },
+  {
+   "op": "set",
+   "id": "Isa.38.15a",
+   "field": "claim",
+   "value": "Hezekiah writes that YHWH has spoken and acted, that by these things people live, that YHWH restored him, and that his bitterness was for his welfare: YHWH in love drew his soul from the pit of destruction and cast all his sins behind his back.",
+   "reason": "The claim followed an emended verb ('held back', חָשַׂכְתָּ) without saying so; the transmitted text reads 'חָשַׁקְתָּ' ('you loved'), as the gloss renders."
+  },
+  {
+   "op": "set",
+   "id": "Isa.38.15a",
+   "field": "ambiguity",
+   "value": "'וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי' (38:17) joins 'you loved' to 'from the pit'; no verb of delivering is expressed.",
+   "reason": "The ellipsis that led to the emended reading was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Isa.38.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "The contrast between Sheol and the living (38:18-19) contains no comparative or superlative wording and sets nothing over anything explicitly, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.40.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "The antithesis between withering grass and the word that stands (40:8) contains no comparative or superlative wording and sets nothing over anything explicitly, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.40.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "40:12-14 are rhetorical questions with no comparative or superlative wording; the note 'he is above every counsellor' built a hierarchy on them."
+  },
+  {
+   "op": "set",
+   "id": "Isa.40.12a",
+   "field": "claim",
+   "value": "The prophet asks who measured the waters, heavens, dust and mountains (40:12), and who has measured the spirit of YHWH or counselled and taught him justice and knowledge (40:13-14), implying that none has counselled him.",
+   "reason": "The phrase 'implying that none has' was applied to 40:12 as well, whose questions point to YHWH as the one who measured; it now applies only to the questions of 40:13-14."
+  },
+  {
+   "op": "set",
+   "id": "Isa.40.27a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "סָתַר",
+     "gloss": "hide"
+    },
+    {
+     "lemma": "מִשְׁפָּט",
+     "gloss": "right, justice"
+    },
+    {
+     "lemma": "יָעֵף",
+     "gloss": "faint"
+    },
+    {
+     "lemma": "תְּבוּנָה",
+     "gloss": "understanding"
+    }
+   ],
+   "reason": "'קָוָה' and 'כֹּחַ' were copied from 40.29a and do not occur in 40:27-28; they are replaced by 'נִסְתְּרָה' and 'מִשְׁפָּטִי', which do."
+  },
+  {
+   "op": "set",
+   "id": "Isa.41.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'רִאשׁוֹן וְאֶת־אַחֲרֹנִים' (41:4) is a sequence of first and last, not a ranking; sequence words are excluded by the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.41.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "'הֵן כֻּלָּם אָוֶן אֶפֶס מַעֲשֵׂיהֶם' (41:29) is a verdict of nothingness with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.41.28a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag held an empty reason; nothing in the entry is flagged as uncertain."
+  },
+  {
+   "op": "set",
+   "id": "Isa.42.8a",
+   "field": "claim",
+   "value": "YHWH declares that YHWH is his name and that he will not give his glory to another or his praise to carved images, and that the former things have come while he now declares new things and makes them heard before they spring up.",
+   "reason": "42:9 says 'הָרִאשֹׁנוֹת הִנֵּה־בָאוּ' without stating who announced them; the former claim supplied 'he announced'."
+  },
+  {
+   "op": "set",
+   "id": "Isa.42.10a",
+   "field": "form",
+   "value": {
+    "label": "hymn",
+    "criterion": "imperative and jussive calls to praise (שִׁירוּ, יִשְׂאוּ, יָרֹנּוּ, יָשִׂימוּ) followed by a description of YHWH going out as a warrior"
+   },
+   "reason": "The criterion named 'רָנּוּ' and a following כִּי clause, neither of which occurs in 42:10-13."
+  },
+  {
+   "op": "set",
+   "id": "Isa.42.22a",
+   "field": "flag",
+   "value": null,
+   "reason": "The ketiv 'למשוסה' stands in the text and the qere 'לִמְשִׁסָּה' is confirmed by the OSHB WLC, so the divergence is verified and needs no flag."
+  },
+  {
+   "op": "set",
+   "id": "Isa.43.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'נָתַתִּי כָפְרְךָ מִצְרַיִם' with 'מֵאֲשֶׁר יָקַרְתָּ בְעֵינַי' (43:3-4) states an exchange and its reason, not a comparison; the recorded wording also did not stand verbatim in the range."
+  }
+ ],
+ "unitemised": []
+}

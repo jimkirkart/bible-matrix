@@ -1,0 +1,258 @@
+[
+ {
+  "unit": "S001",
+  "op": "settext",
+  "book": "1Chr",
+  "key": "1.43",
+  "english": "Now these are the kings that reigned in the land of Edom, before there reigned any king over the children of Israel: Bela the son of Beor; and the name of his city was Dinhabah. [wording corrected; the digital source text reads \"before their reigned\"]",
+  "reason": "The possessive 'their' for the adverb 'there' is an evident transcription slip; the Hebrew לִפְנֵי מְלָךְ־מֶלֶךְ requires 'before there reigned any king', the wording of the parallel Gen 36:31 in the same edition."
+ },
+ {
+  "unit": "S002",
+  "op": "nochange",
+  "id": "1Chr.9.41",
+  "finding": "ENG has \"Taharea,and Ahaz\"",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line already reads 'and Taharea, and Ahaz.' with the space present; the reported slip is no longer in the text, and the wording stands as the edition's own."
+ },
+ {
+  "unit": "S003",
+  "op": "nochange",
+  "id": "1Chr.15.19",
+  "finding": "ENG \"Ethan,were\" (missing space)",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line already reads 'and Ethan, were appointed' with the space present; the reported slip is no longer in the text, and the wording stands as the edition's own."
+ },
+ {
+  "unit": "S004",
+  "op": "settext",
+  "book": "1Chr",
+  "key": "19.2",
+  "english": "And David said: 'I will show kindness unto Hanun the son of Nahash, because his father showed kindness to me.' So David sent messengers to comfort him concerning his father. And David's servants came into the land of the children of Ammon to Hanun, to comfort him. [wording corrected; the digital source text reads \"'l will\"]",
+  "reason": "The lower-case 'l' for the pronoun 'I' is an evident digitisation slip; the Hebrew אֶעֱשֶׂה is first person singular."
+ },
+ {
+  "unit": "S005",
+  "op": "settext",
+  "book": "1Chr",
+  "key": "22.6",
+  "english": "Then he called for Solomon his son, and charged him to build a house for the LORD, the God of Israel. [wording corrected; the digital source text reads \"Then He called\"]",
+  "reason": "The subject is David (named in 22:5 and 22:7), not God; the edition capitalises pronouns only of the Deity, so the capital is an evident transcription slip."
+ },
+ {
+  "unit": "S006",
+  "op": "nochange",
+  "id": "1En.22.1a",
+  "finding": "Source text: merged verses (no lines for 10.7, 10.14, 10.16, 14.10, 16.3, 18.6, 22.4, 25.2-3; 5.6-7 and 39.6-7 folded in), editorial sigla '**E**'/'**Gg**', slips '(me) I' (13.8) and a leading '.' (30.1).",
+  "status": "outside scope, reason stated",
+  "reason": "The merged verses, the editorial sigla and the slips '(me) I' (13.8) and the leading full stop (30.1) stand in the source-language column of 1 Enoch (the Charles English text, which serves as the original-language line; the English display column is empty); they are defects of the source text file and its verse keys, and belong to the source-text layer."
+ },
+ {
+  "unit": "S007",
+  "op": "nochange",
+  "id": "1Esd.5.46a",
+  "finding": "Verse label '1Esd.5.145' for 5.47.",
+  "status": "outside scope, reason stated",
+  "reason": "The fault is the verse key '5.145' in the source text file (the English line itself, 'Then stood up Jesus the son of Josedec...', is the KJV wording, marked [KJV 5:48]); re-keying belongs to the source-text numbering layer, not to the English display text."
+ },
+ {
+  "unit": "S008",
+  "op": "nochange",
+  "id": "1Kgs.3.10a",
+  "finding": "EX9: 1 Kgs 3:10 and 3:15 ENG \"LORD\" where the Hebrew has אֲדֹנָי.",
+  "status": "kept: printed edition's wording",
+  "reason": "The digital JPS 1917 renders אֲדֹנָי as 'Lord' elsewhere (Isa 6:1, Amos 7:7, Ps 2:4), so 'LORD' at 1 Kgs 3:10 and 3:15 is a deliberate distinction, not an optical or typing slip; both verses are among the places where the Masorah records אֲדֹנָי for the Tetragrammaton and some Hebrew editions print יהוה, so the edition plausibly rendered 'LORD' here. A check of the printed page would confirm it, but no correction is warranted."
+ },
+ {
+  "unit": "S009",
+  "op": "nochange",
+  "id": "1Kgs.4.14a",
+  "finding": "EX10: 1 Kgs 4:19 ENG adds \"over all the officers\".",
+  "status": "kept: printed edition's wording",
+  "reason": "The phrase 'one officer that was over all the officers in the land' (1 Kgs 4:19) is an interpretive rendering of וּנְצִיב אֶחָד אֲשֶׁר בָּאָרֶץ, not a typographic slip; the line is grammatical and intact, and the wording is plausibly the edition's own."
+ },
+ {
+  "unit": "S010",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "8.65",
+  "english": "So Solomon held the feast at that time, and all Israel with him, a great congregation, from the entrance of Hamath unto the Brook of Egypt, before the LORD our God, seven days and seven days, even fourteen days. [wording corrected; the digital source text reads \"from the entrance Hamath\"]",
+  "reason": "The construct מִלְּבוֹא חֲמָת requires 'of', and the same edition reads 'entrance of Hamath' at its eight other occurrences; the dropped function word is an evident transcription slip."
+ },
+ {
+  "unit": "S011",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "9.7",
+  "english": "then will I cut off Israel out of the land which I have given them; and this house, which I have hallowed for My name, will I cast out of My sight; and Israel shall be a proverb and a byword among all peoples; [wording corrected; the digital source text reads \"a by word\"]",
+  "reason": "The edition reads 'a byword' at its eight other occurrences; the split word is an evident digitisation slip (a broken word)."
+ },
+ {
+  "unit": "S012",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "12.21",
+  "english": "And when Rehoboam was come to Jerusalem, he assembled all the house of Judah, and the tribe of Benjamin, a hundred and fourscore thousand chosen men that were warriors, to fight against the house of Israel, to bring the kingdom back to Rehoboam the son of Solomon. [wording corrected; the digital source text reads \"be assembled\"]",
+  "reason": "The Hebrew וַיַּקְהֵל is active, with Rehoboam as subject; 'be' for 'he' is an evident optical slip."
+ },
+ {
+  "unit": "S013",
+  "op": "nochange",
+  "id": "1Kgs.22.5a",
+  "finding": "1Kgs.22.6 (ENG): 'LORD will deliver it' renders אֲדֹנָי",
+  "status": "kept: printed edition's wording",
+  "reason": "The digital JPS 1917 renders אֲדֹנָי as 'Lord' elsewhere, so 'LORD' at 1 Kgs 22:6 is a deliberate distinction, not an optical or typing slip; the verse is among the places where the Masorah records אֲדֹנָי for the Tetragrammaton and some Hebrew editions print יהוה (the parallel 2 Chr 18:5 reads הָאֱלֹהִים), so the edition plausibly rendered 'LORD' here. No correction is warranted."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "18.18",
+  "english": "And he answered: 'I have not troubled Israel; but thou, and thy father's house, in that ye have forsaken the commandments of the LORD, and thou hast followed the Baalim. [wording corrected; the digital source text reads \"And be answered\"]",
+  "reason": "The Hebrew וַיֹּאמֶר has Elijah as subject; 'be' for 'he' is an evident optical slip."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "18.29",
+  "english": "And it was so, when midday was past, that they prophesied until the time of the offering of the evening offering; but there was neither voice, nor any to answer, nor any that regarded. [wording corrected; the digital source text reads \"but their was\"]",
+  "reason": "The possessive 'their' for the existential 'there' (Hebrew וְאֵין) is an evident transcription slip."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "20.36",
+  "english": "Then said he unto him: 'Because thou hast not hearkened to the voice of the LORD, behold, as soon as thou art departed from me, a lion shall slay thee.' And as soon as he was departed from him, a lion found him; and slew him. [wording corrected; the digital source text reads \"hast not heartened to\"]",
+  "reason": "The Hebrew לֹא־שָׁמַעְתָּ בְּקוֹל is rendered 'hearkened to the voice' throughout the edition; 'heartened' is an evident optical slip."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "21.19",
+  "english": "And thou shalt speak unto him, saying: Thus saith the LORD: Hast thou killed, and also taken possession? and thou shalt speak unto him, saying: Thus saith the LORD: In the place where dogs licked the blood of Naboth shall dogs lick thy blood, even thine.' [wording corrected; the digital source text reads \"taken possessions?\"]",
+  "reason": "The Hebrew יָרָשְׁתָּ means 'taken possession'; the plural is an evident transcription slip."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "21.27",
+  "english": "And it came to pass, when Ahab heard those words, that he rent his clothes, and put sackcloth upon his flesh, and fasted, and lay in sackcloth, and went softly. [wording corrected; the digital source text reads \"went softy.\"]",
+  "reason": "The Hebrew אַט is adverbial ('softly'); 'softy' is a broken word."
+ },
+ {
+  "unit": "S014",
+  "op": "settext",
+  "book": "1Kgs",
+  "key": "22.24",
+  "english": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah on the cheek, and said: 'Which way went the spirit of the LORD from me to speak unto thee?' [wording corrected; the digital source text reads \"on the check,\"]",
+  "reason": "The Hebrew עַל־הַלֶּחִי means 'on the cheek'; 'check' is an evident optical slip."
+ },
+ {
+  "unit": "S015",
+  "op": "nochange",
+  "id": "1Macc.4.59a",
+  "finding": "OCR defects in the Greek of 4.57, 5.37, 5.40, 5.52, 5.65, 6.7, 6.31, 7.3, 8.14",
+  "status": "outside scope, reason stated",
+  "reason": "The defects are in the Greek original-language column of 1 Maccabees (digitisation faults of the source text), not in the English display line; they belong to the source-text layer."
+ },
+ {
+  "unit": "S016",
+  "op": "nochange",
+  "id": "1Macc.9.11a",
+  "finding": "English clause displacement at 9.12-13, 9.54-55 and 9.66-67",
+  "status": "outside scope, reason stated",
+  "reason": "The English lines reproduce the KJV wording and its own verse division, which differs from Swete at 9.12-13, 9.54-55 and 9.66-67; no word is corrupted, and the clause shifts are a versification alignment matter for the verse-alignment layer, not a display slip."
+ },
+ {
+  "unit": "S017",
+  "op": "nochange",
+  "id": "1Macc.11.1a",
+  "finding": "1Macc 11.2 English 'into Spain' for Greek Συρίαν",
+  "status": "kept: printed edition's wording",
+  "reason": "The KJV reads 'into Spain' at 1 Macc 11:2; this is the translation's own rendering, not a transcription slip, and a correction may restore only the printed edition's wording. A note on the Greek Συρίαν, if wanted, belongs to the annotation layer."
+ },
+ {
+  "unit": "S018",
+  "op": "nochange",
+  "id": "1Macc.11.32a",
+  "finding": "OCR defects in the Greek (9.50 ἀχυράς, 10.23 στήριύμας, 11.34 θστάκαμεν, 11.39 Γρύφαων, 11.59 Ἰύρου)",
+  "status": "outside scope, reason stated",
+  "reason": "The defects are in the Greek original-language column of 1 Maccabees (digitisation faults of the source text), not in the English display line; they belong to the source-text layer."
+ },
+ {
+  "unit": "S019",
+  "op": "nochange",
+  "id": "1Macc.14.27a",
+  "finding": "English 14.26/14.27: the bronze-tablet clause of Greek 14.26 is shown under 14.27",
+  "status": "outside scope, reason stated",
+  "reason": "The English lines reproduce the KJV wording and its verse division, which places the bronze-tablet clause at 14:27; no word is corrupted, and the shift is a versification alignment matter for the verse-alignment layer."
+ },
+ {
+  "unit": "S020",
+  "op": "settext",
+  "book": "1Sam",
+  "key": "2.13",
+  "english": "And the custom of the priests with the people was, that, when any man offered sacrifice, the priest's servant came, while the flesh was in seething, with a flesh-hook of three teeth in his hand; [wording corrected; the digital source text reads \"in his band;\"]",
+  "reason": "The Hebrew בְּיָדוֹ means 'in his hand'; 'band' is an evident optical slip."
+ },
+ {
+  "unit": "S021",
+  "op": "settext",
+  "book": "1Sam",
+  "key": "17.54",
+  "english": "And David took the head of the Philistine, and brought it to Jerusalem; but he put his armour in his tent. [wording corrected; the digital source text reads \"the philistine,\"]",
+  "reason": "The edition capitalises the gentilic 'Philistine' throughout 1 Sam 17; the lower-case form is an evident transcription slip."
+ },
+ {
+  "unit": "S022",
+  "op": "nochange",
+  "id": "1Sam.17.38a",
+  "finding": "EX12: 1 Sam 17:39 ENG missing space \"go,but\".",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line already reads 'to go, but could not' with the space present; the reported slip is no longer in the text, and the wording stands as the edition's own."
+ },
+ {
+  "unit": "S023",
+  "op": "settext",
+  "book": "1Sam",
+  "key": "31.3",
+  "english": "And the battle went sore against Saul, and the archers overtook him; and he was in great anguish by reason of the archers. [wording corrected; the digital source text reads \"Saul, an the archers\"]",
+  "reason": "The conjunction of וַיִּמְצָאֻהוּ is required; 'an' for 'and' is an evident transcription slip."
+ },
+ {
+  "unit": "S024",
+  "op": "nochange",
+  "id": "1Thess.1.2",
+  "finding": "ASV verse-boundary shifts at 1:2-3, 2:6-7 and 2:11-12 relative to SBLGNT.",
+  "status": "outside scope, reason stated",
+  "reason": "The English lines reproduce the ASV wording with its own verse division, which differs from SBLGNT at 1:2-3, 2:6-7 and 2:11-12; no word is corrupted, and the shifts are a versification alignment matter for the verse-alignment layer (as with the ASV realignments already made elsewhere)."
+ },
+ {
+  "unit": "S025",
+  "op": "nochange",
+  "id": "2Chr.1.7",
+  "finding": "ENG stray comma 'did God, appear'",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line reads 'In that night did God appear unto Solomon' with no stray comma; the reported slip is no longer in the text, and the wording stands as the edition's own."
+ },
+ {
+  "unit": "S026",
+  "op": "nochange",
+  "id": "2Chr.2.2",
+  "finding": "ENG missing space 'therein,even'",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line (2 Chr 2:2 in Masoretic numbering, 2:3 in English) already reads 'to dwell therein, even so deal with me' with the space present; the reported slip is no longer in the text, and the wording stands as the edition's own."
+ },
+ {
+  "unit": "S027",
+  "op": "settext",
+  "book": "2Chr",
+  "key": "6.32",
+  "english": "Moreover concerning the stranger, that is not of Thy people Israel, when he shall come out of a far country for Thy great name's sake, and Thy mighty hand, and Thine outstretched arm; when they shall come and pray toward this house; [wording corrected; the digital source text reads \"when be shall come\"]",
+  "reason": "The Hebrew וּבָא refers to the stranger; 'be' for 'he' is an evident optical slip."
+ }
+]

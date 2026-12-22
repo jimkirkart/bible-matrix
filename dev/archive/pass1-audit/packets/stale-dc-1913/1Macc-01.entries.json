@@ -1,0 +1,3831 @@
+[
+{
+"id": "1Macc.1.1a",
+"ref": "1Macc.1.1",
+"end": "1Macc.1.4",
+"heb": "ἐπάταξεν τὸν Δαρεῖον βασιλέα Περσῶν καὶ Μήδων, καὶ ἐβασίλευσεν ἀντʼ αὐτοῦ…καὶ ὑψώθη, καὶ ἐπήρθη ἡ καρδία αὐτοῦ·",
+"gloss": "he struck Darius king of the Persians and Medes and reigned in his place … and he was exalted, and his heart was lifted up",
+"claim": "The narrator states that Alexander son of Philip the Macedonian, who came from the land of Chettiim, defeated Darius king of the Persians and Medes and reigned in his place, waged many wars, killed kings, reached the ends of the earth and plundered many nations, so that the earth was quiet before him and his heart was lifted up; he ruled lands and peoples who paid him tribute.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Alexander",
+"ref": "1Macc.1.3",
+"note": "his heart was lifted up"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καὶ ἐγένετο + καί-chain of aorists"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "Num.24.24",
+"type": "callback",
+"note": "the rare name Kittim (כתים / Χεττιείμ) for the land of origin",
+"to": [
+"Num.24.23a"
+]
+}
+],
+"metaCandidate": "Arrian, Anabasis; Diodorus 17; Babylonian Astronomical Diaries (Alexander's defeat of Darius III, 331 BCE)",
+"ambiguity": "πρότερον ἐπὶ τὴν Ἑλλάδα in 1.1 may mean he had reigned first over Greece or reigned as the first over the Greek realm; syntax open.",
+"keyTerms": [
+{
+"lemma": "πατάσσω",
+"gloss": "strike"
+},
+{
+"lemma": "βασιλεύω",
+"gloss": "reign"
+},
+{
+"lemma": "ἐπαίρω",
+"gloss": "lift up"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.1.1a -> Num.24.24: Χεττιείμ"
+]
+},
+{
+"id": "1Macc.1.5a",
+"ref": "1Macc.1.5",
+"end": "1Macc.1.9",
+"heb": "καὶ ἐβασίλευσεν Ἀλέξανδρος ἔτη δώδεκα, καὶ ἀπέθανεν.…καὶ ἐπλήθυναν κακὰ ἐν τῇ γῆ.",
+"gloss": "and Alexander reigned twelve years and died … and evils multiplied in the land",
+"claim": "The narrator states that Alexander, knowing he was dying, divided his kingdom among his noble companions while still alive; he reigned twelve years and died; his servants ruled each in his place and put on diadems, as did their sons after them for many years, and evils multiplied in the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"metaCandidate": "Diodorus 18 and Arrian, Events after Alexander (reign c. 336-323 BCE; the Diadochi)",
+"flag": {
+"reason": "OCR fault γῆ (for γῇ) in 1.9; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "διαιρέω",
+"gloss": "divide"
+},
+{
+"lemma": "διάδημα",
+"gloss": "diadem"
+},
+{
+"lemma": "κακός",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "1Macc.1.10a",
+"ref": "1Macc.1.10",
+"end": "1Macc.1.10",
+"heb": "Καὶ ἐξῆλθεν ἐξ αὐτῶν ῥίζα ἁμαρτωλὸς Ἀντίοχος Ἐπιφανής…καὶ ἐθασίλευσεν ἔτει ἑκατοστῷ καὶ ἑβδόμῳ καὶ τριακοστῷ βασιλείας Ἑλλήνων.",
+"gloss": "And there came out from them a sinful root, Antiochus Epiphanes … and he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks",
+"claim": "The narrator states that from the successors came a sinful root, Antiochus Epiphanes, son of King Antiochus, who had been a hostage in Rome and began to reign in the 137th year of the kingdom of the Greeks.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus Epiphanes",
+"ref": "1Macc.1.10",
+"note": "a sinful root"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative with dating",
+"criterion": "regnal notice with era date"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"metaCandidate": "Polybius and Livy (Antiochus IV as hostage in Rome after Apamea); Seleucid era year 137 = 175 BCE (Babylonian king lists)",
+"flag": {
+"reason": "OCR faults ἐθασίλευσεν (ἐβασίλευσεν) and ὅμηρα (ὅμηρος) in 1.10."
+},
+"keyTerms": [
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinful"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "1Macc.1.11a",
+"ref": "1Macc.1.11",
+"end": "1Macc.1.13",
+"heb": "ἐξῆλθεν ἐξ Ἰσραὴλ υἱὸς παράνομος…Πορευθῶμεν καὶ διαθώμεθα διαθήκην μετὰ τῶν ἐθνῶν τῶν κύκλῳ ἡμῶν· ὅτι ἀφʼ ἧς ἐχωρίσθημεν ὑπʼ αὐτῶν, εὗρεν ἡμᾶς κακὰ πολλά.",
+"gloss": "there came out from Israel lawless sons … Let us go and make a covenant with the nations around us, because since we separated from them many evils have found us",
+"claim": "The narrator states that lawless men from Israel persuaded many to make a covenant with the surrounding nations, claiming that separation from them had brought many evils; the proposal pleased them, and some went to the king, who authorised them to practise the ordinances of the nations.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the men who proposed the covenant",
+"ref": "1Macc.1.11",
+"note": "lawless sons"
+}
+],
+"subject": [
+"history_geography",
+"law",
+"humanity"
+],
+"form": {
+"label": "historiographic narrative with quoted speech",
+"criterion": "καί-chain with embedded hortatory subjunctive"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἀφʼ ἧς ἐχωρίσθημεν ὑπʼ αὐτῶν, εὗρεν ἡμᾶς κακὰ πολλά",
+"gloss": "because since we were separated from them many evils found us",
+"class": "causal",
+"who": "the lawless men (their stated reason for the covenant)"
+}
+],
+"flag": {
+"reason": "υἱὸς παράνομος is singular with plural verb ἀνέπεισαν; read collectively as 'lawless sons'."
+},
+"keyTerms": [
+{
+"lemma": "παράνομος",
+"gloss": "lawless"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "1Macc.1.14a",
+"ref": "1Macc.1.14",
+"end": "1Macc.1.15",
+"heb": "καὶ ᾠκοδόμησαν γυμνάσιον ἐν Ἰεροσολύμοις κατὰ τὰ νόμιμα τῶν ἐθνῶν.…καὶ ἀπέστησαν ἀπὸ διαθήκης ἁγίας",
+"gloss": "and they built a gymnasium in Jerusalem according to the customs of the nations … and they departed from the holy covenant",
+"claim": "The narrator states that they built a gymnasium in Jerusalem according to the customs of the nations, made themselves foreskins, abandoned the holy covenant, joined themselves to the nations and sold themselves to do evil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Hellenizers",
+"ref": "1Macc.1.15",
+"note": "departed from the holy covenant and sold themselves to do evil"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "2Macc.4.12",
+"type": "callback",
+"note": "the gymnasium in Jerusalem (γυμνάσιον)",
+"to": [
+"2Macc.4.11a"
+]
+},
+{
+"ref": "1Kgs.21.20",
+"type": "callback",
+"note": "sold oneself to do evil (התמכרך לעשות הרע / ἐπράθης ποιῆσαι τὸ πονηρόν)",
+"to": [
+"1Kgs.21.20a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 12.241 (gymnasium in Jerusalem; epispasm)",
+"keyTerms": [
+{
+"lemma": "γυμνάσιον",
+"gloss": "gymnasium"
+},
+{
+"lemma": "ἀκροβυστία",
+"gloss": "foreskin"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.1.14a -> 1Kgs.21.20: ἐπράθης ποιῆσαι τὸ πονηρόν"
+]
+},
+{
+"id": "1Macc.1.16a",
+"ref": "1Macc.1.16",
+"end": "1Macc.1.19",
+"heb": "καὶ ὑπέλαβεν βασιλεῦσαι γῆς Αἰγύπτου, ὅπως βασιλεύσῃ ἐπὶ τὰς δύο βασιλείας.",
+"gloss": "and he undertook to reign over the land of Egypt, so that he might reign over the two kingdoms",
+"claim": "The narrator states that when his kingdom was established Antiochus resolved to rule Egypt in order to rule both kingdoms, invaded with a heavy force of chariots, elephants, cavalry and fleet, routed Ptolemy king of Egypt, took the fortified cities and plundered the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists with ὅπως clause"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως βασιλεύσῃ ἐπὶ τὰς δύο βασιλείας",
+"gloss": "so that he might reign over the two kingdoms",
+"class": "purpose",
+"who": "Antiochus IV"
+}
+],
+"metaCandidate": "Polybius 28-29; Porphyry; Egyptian papyri (Sixth Syrian War, Antiochus IV's invasions of Egypt 170-168 BCE)",
+"keyTerms": [
+{
+"lemma": "βασιλεύω",
+"gloss": "reign"
+},
+{
+"lemma": "Αἴγυπτος",
+"gloss": "Egypt"
+}
+]
+},
+{
+"id": "1Macc.1.20a",
+"ref": "1Macc.1.20",
+"end": "1Macc.1.24",
+"heb": "καὶ εἰσῆλθεν εἰς τὸ ἁγίασμα ἐν ὑπερηφανίᾳ, καὶ ἔλαβεν τὸ θυσιαστήριον τὸ χρυσοῦν, καὶ τὴν λυχνίαν τοῦ φωτὸς",
+"gloss": "and he entered the sanctuary in arrogance and took the golden altar and the lampstand of the light",
+"claim": "The narrator states that after striking Egypt in the 143rd year Antiochus went up against Israel and Jerusalem, entered the sanctuary arrogantly and took the golden altar, lampstand, table of presentation, vessels, curtain, crowns and gold ornament, stripping it all, together with silver, gold and hidden treasures, and returned to his land after committing slaughter and speaking great arrogance.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "1Macc.1.21",
+"note": "entered the sanctuary in arrogance; spoke great arrogance"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative with list",
+"criterion": "dated notice and inventory of plundered objects"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "Exod.25.30",
+"type": "callback",
+"note": "the table and bread of the presence (שלחן ... לחם פנים / τράπεζα ... προθέσεως)",
+"to": [
+"Exod.25.23a"
+]
+},
+{
+"ref": "2Macc.5.15",
+"type": "callback",
+"note": "Antiochus entering the sanctuary and taking vessels",
+"to": [
+"2Macc.5.15a"
+]
+}
+],
+"metaCandidate": "Polybius; Josephus, Antiquities 12.246-250 (temple plundered 169 BCE = Seleucid year 143)",
+"keyTerms": [
+{
+"lemma": "ἁγίασμα",
+"gloss": "sanctuary"
+},
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+},
+{
+"lemma": "λυχνία",
+"gloss": "lampstand"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.1.20a -> Exod.25.30: τράπεζα",
+"link_words_not_in_target: 1Macc.1.20a -> Exod.25.30: προθέσεως"
+]
+},
+{
+"id": "1Macc.1.25a",
+"ref": "1Macc.1.25",
+"end": "1Macc.1.28",
+"heb": "καὶ ἐγένετο πένθος μέγα ἐπὶ Ἰσραὴλ ἐν παντὶ τόπῳ αὐτῶν·…καὶ πᾶς ὁ οἶκος Ἰακὼβ ἐνεδύσατο αἰσχύνην.",
+"gloss": "and there was great mourning upon Israel in every place of theirs … and the whole house of Jacob was clothed with shame",
+"claim": "The narrator states, in poetic lament, that great mourning came on Israel: rulers and elders groaned, maidens and young men grew faint, women's beauty changed, bridegrooms and brides mourned, the land shook for its inhabitants and the house of Jacob was clothed with shame.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament (poetic insertion)",
+"criterion": "parallel cola describing mourning by social groups"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"divergence": "The file lacks 1Macc.1.26 as a separate line; its text appears inside 1.25 after an OCR numeral ²⁸.",
+"flag": {
+"reason": "Verse division damaged: 1.26 merged into 1.25 with a stray '²⁸' marker."
+},
+"keyTerms": [
+{
+"lemma": "πένθος",
+"gloss": "mourning"
+},
+{
+"lemma": "αἰσχύνη",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "1Macc.1.29a",
+"ref": "1Macc.1.29",
+"end": "1Macc.1.32",
+"heb": "καὶ ἐλάλησεν αὐτοῖς λόγους εἰρηνικοὺς ἐν δόλῳ, καὶ ἐπίστευσαν αὐτῷ, καὶ ἐπέπεσεν ἐπὶ τὴν πόλιν ἐξάπινα",
+"gloss": "and he spoke to them peaceable words in deceit, and they believed him, and he fell upon the city suddenly",
+"claim": "The narrator states that two years later the king sent a chief tax officer to the cities of Judah, who came to Jerusalem with a large force, spoke peaceably with deceit, then fell on the city suddenly, killed many, plundered and burned it, tore down its houses and walls, and took women, children and cattle captive.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the chief tax officer",
+"ref": "1Macc.1.30",
+"note": "spoke peaceable words in deceit"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "dated καί-chain"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "2Macc.5.24",
+"type": "callback",
+"note": "the king's officer sent against Jerusalem who attacked on a pretext of peace",
+"to": [
+"2Macc.5.24a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 12.248-252 (Apollonius's attack on Jerusalem, 167 BCE)",
+"keyTerms": [
+{
+"lemma": "δόλος",
+"gloss": "deceit"
+},
+{
+"lemma": "φορολογία",
+"gloss": "tribute collection"
+}
+]
+},
+{
+"id": "1Macc.1.33a",
+"ref": "1Macc.1.33",
+"end": "1Macc.1.36",
+"heb": "καὶ ᾠκοδόμησαν τὴν πόλιν Δαυεὶδ τείχει μεγάλῳ καὶ ὀχυρῷ, πύργοις ὀχυροῖς, καὶ ἐγένετο αὐτοῖς εἰς ἄκραν.…καὶ εἰς διάβολον πονηρὸν τῷ Ἰσραὴλ διὰ παντός.",
+"gloss": "and they built the city of David with a great and strong wall, strong towers, and it became for them a citadel … and an evil adversary to Israel continually",
+"claim": "The narrator states that they fortified the city of David as a citadel, garrisoned it with a sinful nation of lawless men, stored arms, food and the spoils of Jerusalem there, and it became a great snare, an ambush against the sanctuary and an evil adversary to Israel continually.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the garrison of the Akra",
+"ref": "1Macc.1.34",
+"note": "a sinful nation, lawless men"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists with evaluative predicates"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"metaCandidate": "Josephus, Antiquities 12.252; excavations of a Hellenistic fortification in the City of David (identified by some as the Akra)",
+"keyTerms": [
+{
+"lemma": "ἄκρα",
+"gloss": "citadel"
+},
+{
+"lemma": "παγίς",
+"gloss": "snare"
+},
+{
+"lemma": "διάβολος",
+"gloss": "adversary"
+}
+]
+},
+{
+"id": "1Macc.1.37a",
+"ref": "1Macc.1.37",
+"end": "1Macc.1.40",
+"heb": "καὶ ἐξέχεαν αἷμα ἀθῷον κύκλῳ τοῦ ἁγιάσματος. καὶ ἐμόλυναν τὸ ἁγίασμα.…τὸ ἁγίασμα αὐτῆς ἠρημώθη ὡς ἔρημος· αἱ ἑορταὶ αὐτῆς ἐστράφησαν εἰς πένθος",
+"gloss": "and they shed innocent blood around the sanctuary and defiled the sanctuary … her sanctuary was desolated like a wilderness; her feasts were turned into mourning",
+"claim": "The narrator states that they shed innocent blood around the sanctuary and defiled it, that Jerusalem's inhabitants fled and it became a dwelling of strangers, its sanctuary desolate, its feasts turned to mourning, its sabbaths to reproach, its honour to contempt and its exaltation to mourning.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "lament (poetic)",
+"criterion": "parallel cola with εἰς-transformation pattern"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "Amos.8.10",
+"type": "callback",
+"note": "feasts turned into mourning (והפכתי חגיכם לאבל / μεταστρέψω τὰς ἑορτὰς ὑμῶν εἰς πένθος)",
+"to": [
+"Amos.8.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μολύνω",
+"gloss": "defile"
+},
+{
+"lemma": "ἐρημόω",
+"gloss": "make desolate"
+},
+{
+"lemma": "ἑορτή",
+"gloss": "feast"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.1.37a -> Amos.8.10: μεταστρέψω τὰς ἑορτὰς ὑμῶν εἰς πένθος"
+]
+},
+{
+"id": "1Macc.1.41a",
+"ref": "1Macc.1.41",
+"end": "1Macc.1.43",
+"heb": "Καὶ ἔγραψεν ὁ βασιλεὺς πάσῃ τῇ βασιλείᾳ αὐτοῦ εἶναι πάντας εἰς λαὸν ἕνα, καὶ ἐγκαταλείπειν ἕκαστον τὰ νόμιμα αὐτοῦ·",
+"gloss": "And the king wrote to his whole kingdom that all should be one people and each should abandon his customs",
+"claim": "The narrator states that the king wrote to his whole kingdom that all should become one people and each abandon his own customs; all the nations accepted, and many from Israel took pleasure in his worship, sacrificed to idols and profaned the sabbath.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "many from Israel",
+"ref": "1Macc.1.43",
+"note": "consented to the king's worship, sacrificed to idols, profaned the sabbath"
+}
+],
+"subject": [
+"history_geography",
+"law",
+"the_text"
+],
+"form": {
+"label": "historiographic narrative (royal decree)",
+"criterion": "report of written decree with infinitive content"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"metaCandidate": "Josephus, Antiquities 12.253-256; Seleucid royal correspondence (no independent attestation of a universal decree; Antiochus IV's policies)",
+"flag": {
+"reason": "OCR spelling λατρίᾳ (λατρείᾳ) in 1.43."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "νόμιμα",
+"gloss": "customs"
+},
+{
+"lemma": "λατρεία",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "1Macc.1.44a",
+"ref": "1Macc.1.44",
+"end": "1Macc.1.50",
+"heb": "καὶ ἀπέστειλεν ὁ βασιλεὺς βιβλία ἐν χειρὶ ἀγγέλων εἰς Ἰερουσαλὴμ καὶ τὰς πόλεις Ἰούδα…ὥστε ἐπιλαθέσθαι τοῦ νόμου, καὶ ἀλλάξαι πάντα τὰ δικαιώματα.",
+"gloss": "and the king sent letters by the hand of messengers to Jerusalem and the cities of Judah … so as to forget the law and change all the ordinances",
+"claim": "The narrator states that the king sent letters to Jerusalem and Judah ordering them to follow foreign customs, stop burnt offerings, sacrifices and libations in the sanctuary, profane sabbaths and feasts, defile the sanctuary and the holy ones, build altars, precincts and idols, sacrifice swine and common animals, leave sons uncircumcised and make themselves abominable, so as to forget the law and change all the ordinances, on pain of death.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"law",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "historiographic narrative (royal decree)",
+"criterion": "report of written orders as infinitive list with ὥστε result and death penalty"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε ἐπιλαθέσθαι τοῦ νόμου, καὶ ἀλλάξαι πάντα τὰ δικαιώματα.",
+"gloss": "so as to forget the law and change all the ordinances",
+"class": "result",
+"who": "the king (aim/result of his decrees)"
+}
+],
+"links": [
+{
+"ref": "Lev.11.7",
+"type": "callback",
+"note": "the swine (החזיר / ὗς) as unclean",
+"to": [
+"Lev.11.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "letter, document"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "δικαίωμα",
+"gloss": "ordinance"
+}
+]
+},
+{
+"id": "1Macc.1.51a",
+"ref": "1Macc.1.51",
+"end": "1Macc.1.53",
+"heb": "κατὰ πάντας τοὺς λόγους τούτους ἔγραψεν τῇ βασιλείᾳ αὐτοῦ…καὶ συνηθροίσθησαν ἀπὸ τοῦ λαοῦ πρὸς αὐτοὺς πολλοί, πᾶς ὁ ἐνκαταλείπων τὸν νόμον·",
+"gloss": "according to all these words he wrote to his kingdom … and many of the people gathered to them, everyone who forsook the law",
+"claim": "The narrator states that the king wrote these words to his kingdom, appointed overseers over the people and ordered the cities of Judah to sacrifice city by city; many forsaking the law joined them, did evil in the land, and drove Israel into hiding places.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the collaborators",
+"ref": "1Macc.1.52",
+"note": "forsook the law and did evil in the land"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"keyTerms": [
+{
+"lemma": "ἐπίσκοπος",
+"gloss": "overseer"
+},
+{
+"lemma": "ἐγκαταλείπω",
+"gloss": "forsake"
+}
+]
+},
+{
+"id": "1Macc.1.54a",
+"ref": "1Macc.1.54",
+"end": "1Macc.1.55",
+"heb": "Καὶ πεντεκαιδεκάτῃ ἡμέρᾳ Χασελεὺ τῷ πέμπτῳ καὶ τεσσερακοστῷ ἔτει ᾠκοδόμησαν βδέλυγμα ἐρημώσεως ἐπὶ τὸ θυσιαστήριον·",
+"gloss": "And on the fifteenth day of Chaseleu in the hundred and forty-fifth year they built an abomination of desolation upon the altar",
+"claim": "The narrator states that on the fifteenth of Chislev in the 145th year they built an abomination of desolation on the altar, built altars in the surrounding cities of Judah and burned incense at house doors and in the streets.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "historiographic narrative with dating",
+"criterion": "dated notice"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "Dan.11.31",
+"type": "callback",
+"note": "the abomination of desolation (השקוץ משומם), the desolating abomination set up in place of the daily offering",
+"to": [
+"Dan.11.31a"
+]
+},
+{
+"ref": "Dan.12.11",
+"type": "callback",
+"note": "שקוץ שמם, abomination of desolation, with the cessation of the daily offering",
+"to": [
+"Dan.12.11a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 12.253 (desecration of the temple, December 167 BCE)",
+"keyTerms": [
+{
+"lemma": "βδέλυγμα",
+"gloss": "abomination"
+},
+{
+"lemma": "ἐρήμωσις",
+"gloss": "desolation"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "1Macc.1.56a",
+"ref": "1Macc.1.56",
+"end": "1Macc.1.58",
+"heb": "καὶ τὰ βιβλία τοῦ νόμου ἃ εὗρον, ἐνεπύρισαν πυρὶ κατασχίσαντες.…καὶ ὅπου εὑρίσκετο παρά τινι βιβλίον διαθήκης, καὶ εἴ τις συνευδόκει τῷ νόμῳ, τὸ σύγκριμα τοῦ βασιλέως ἐθανάτου αὐτόν.",
+"gloss": "and the books of the law which they found they burned with fire, having torn them up … and wherever a book of the covenant was found with anyone, and if anyone consented to the law, the king's decree put him to death",
+"claim": "The narrator states that the books of the law found were torn and burned, that anyone found with a book of the covenant or adhering to the law was put to death by the king's decree, and that this was done month by month to Israelites found in the cities.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"law",
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain with general relative clauses"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "Exod.24.7",
+"type": "callback",
+"note": "the book of the covenant (ספר הברית / τὸ βιβλίον τῆς διαθήκης)",
+"to": [
+"Exod.24.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "book, scroll"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.1.56a -> Exod.24.7: τὸ βιβλίον τῆς διαθήκης"
+]
+},
+{
+"id": "1Macc.1.59a",
+"ref": "1Macc.1.59",
+"end": "1Macc.1.61",
+"heb": "καὶ τὰς γυναῖκας τὰς περιτετμηκυίας τὰ τέκνα αὐτῶν ἐθανάτωσαν κατὰ τὸ πρόσταγμα,",
+"gloss": "and the women who had circumcised their children they put to death according to the decree",
+"claim": "The narrator states that on the twenty-fifth of the month they sacrificed on the altar that stood upon the altar of burnt offering, and that by the decree they killed women who had circumcised their children, hanging the infants from their necks, along with their households and those who had circumcised them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"links": [
+{
+"ref": "2Macc.6.10",
+"type": "callback",
+"note": "women executed for circumcising their children, infants hung at their breasts",
+"to": [
+"2Macc.6.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "θανατόω",
+"gloss": "put to death"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "decree"
+}
+]
+},
+{
+"id": "1Macc.1.62a",
+"ref": "1Macc.1.62",
+"end": "1Macc.1.64",
+"heb": "καὶ ἐπεδέξαντο ἀποθανεῖν, ἵνα μὴ μιανθῶσιν τοῖς βρώμασιν, καὶ μὴ βεβηλώσουσιν διαθήκην ἁγίαν· καὶ ἀπέθανον.",
+"gloss": "and they accepted to die, so that they might not be defiled by the foods and not profane the holy covenant; and they died",
+"claim": "The narrator states that many in Israel stood firm and resolved not to eat common food, chose to die rather than be defiled by foods and profane the holy covenant, and died; and very great wrath came upon Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the faithful in Israel",
+"ref": "1Macc.1.62",
+"note": "stood firm, refused unclean food, accepted death"
+}
+],
+"subject": [
+"humanity",
+"law",
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain with ἵνα μή clause"
+},
+"setting": "Hellenistic period: from Alexander's conquests to the reign of Antiochus IV Epiphanes and the measures in Judea and Jerusalem (Seleucid era dating, ἔτος βασιλείας Ἑλλήνων).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ μιανθῶσιν τοῖς βρώμασιν, καὶ μὴ βεβηλώσουσιν διαθήκην ἁγίαν",
+"gloss": "so that they might not be defiled by the foods nor profane the holy covenant",
+"class": "negative_purpose",
+"who": "the faithful Israelites who accepted death"
+}
+],
+"ambiguity": "The wrath (ὀργή) of 1.64 is not assigned an agent; whether God's or the persecutor's is left open.",
+"flag": {
+"reason": "OCR faults ὀχυρὠθησαν (1.62) and ἀργὴ for ὀργή (1.64); reading 'wrath' assumed."
+},
+"keyTerms": [
+{
+"lemma": "μιαίνω",
+"gloss": "defile"
+},
+{
+"lemma": "κοινός",
+"gloss": "common, unclean"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "1Macc.2.1a",
+"ref": "1Macc.2.1",
+"end": "1Macc.2.5",
+"heb": "Ἐν ταῖς ἡμέραις ἐκείναις ἀνέστη Ματταθίας Ἰωάννου τοῦ Συμεών, ἱερεὺς τῶν υἱῶν Ἰωαρείμ, ἀπὸ Ἰερουσαλήμ, καὶ ἐκάθισεν ἐν Μωδεείν.",
+"gloss": "In those days arose Mattathias son of John son of Symeon, a priest of the sons of Joarib, from Jerusalem, and he settled in Modein",
+"claim": "The narrator states that Mattathias son of John son of Symeon, a priest of the sons of Joarib, moved from Jerusalem to Modein, and had five sons: John called Gaddis, Simon called Thassis, Judas called Maccabeus, Eleazar called Auaran and Jonathan called Apphus.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy / list",
+"criterion": "patronymic notice and list of sons with epithets"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "1Chr.24.7",
+"type": "callback",
+"note": "the priestly course of Jehoiarib (יהויריב)",
+"to": [
+"1Chr.24.7a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 12.265 (Hasmonean genealogy; Modein)",
+"flag": {
+"reason": "OCR/spelling: Ἰωαρείμ (other witnesses Ἰωαρίβ), Ἐλεαὰρ (Ἐλεάζαρ), Αὑαράν, Σαφφούς (elsewhere Ἀπφοῦς)."
+},
+"keyTerms": [
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+},
+{
+"lemma": "ἐπικαλέω",
+"gloss": "surname"
+}
+]
+},
+{
+"id": "1Macc.2.6a",
+"ref": "1Macc.2.6",
+"end": "1Macc.2.9",
+"heb": "Οἴμοι, ἵνα τί τοῦτο ἐγενήθην ἰδεῖν τὰ συντρίμματα τοῦ λαοῦ μου καὶ τὸ σύντριμμα τῆς πόλεως τῆς ἁγίας",
+"gloss": "Woe is me, why was I born to see the ruin of my people and the ruin of the holy city",
+"claim": "Mattathias, seeing the blasphemies in Judah and Jerusalem, laments that he was born to see the ruin of his people and of the holy city given into enemies' hands, the sanctuary in foreigners' hands, the temple like a man dishonoured, its glorious vessels carried off, its infants and youths slain.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "none stated (lament)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "Οἴμοι exclamation, rhetorical question and parallel cola"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τί τοῦτο ἐγενήθην",
+"gloss": "for what purpose (why) was I born for this",
+"class": "purpose",
+"who": "Mattathias (interrogative ἵνα τί questioning the purpose of his birth)"
+}
+],
+"links": [
+{
+"ref": "Jer.20.18",
+"type": "callback",
+"note": "why was I born to see (למה זה מרחם יצאתי לראות)",
+"to": [
+"Jer.20.14a"
+]
+}
+],
+"flag": {
+"reason": "OCR faults: 'Καὶ δεν' (εἶδεν) in 2.6; 2.8 reads ὡς ἀνὴρ ἔνδοξος where sense requires ἄδοξος ('dishonoured'); reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "σύντριμμα",
+"gloss": "ruin"
+},
+{
+"lemma": "ἁγίασμα",
+"gloss": "sanctuary"
+}
+]
+},
+{
+"id": "1Macc.2.10a",
+"ref": "1Macc.2.10",
+"end": "1Macc.2.13",
+"heb": "ἀντὶ ἐλευθέρας ἐγενήθη εἰς δούλην.…ἵνα τί ἡμῖν ἔτι ζῆν",
+"gloss": "instead of free she has become a slave … why should we still live",
+"claim": "Mattathias laments that every nation has seized Jerusalem's spoils, her adornment is taken and she has become a slave instead of free, that the holy things, beauty and glory of the people are desolate and profaned by the nations, and asks why they should go on living.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "none stated (lament)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "rhetorical questions and parallel cola"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τί ἡμῖν ἔτι ζῆν",
+"gloss": "to what end is it for us still to live",
+"class": "purpose",
+"who": "Mattathias (interrogative ἵνα τί)"
+}
+],
+"keyTerms": [
+{
+"lemma": "δούλη",
+"gloss": "slave woman"
+},
+{
+"lemma": "βεβηλόω",
+"gloss": "profane"
+}
+]
+},
+{
+"id": "1Macc.2.14a",
+"ref": "1Macc.2.14",
+"end": "1Macc.2.16",
+"heb": "Καὶ ἦλθον οἱ παρὰ τοῦ βασιλέως οἱ καταναγκάζοντες τὴν ἀποστασίαν εἰς Μωδεεὶν τὴν πόλιν, ἴνα θυσιάσωσιν.",
+"gloss": "And the king's men who were enforcing the apostasy came to the city of Modein in order to (make them) sacrifice",
+"claim": "The narrator states that Mattathias and his sons tore their garments, put on sackcloth and mourned, and that the king's officers enforcing the apostasy came to Modein to have sacrifice offered; many Israelites went over to them while Mattathias and his sons gathered together.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain with ἵνα clause"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα θυσιάσωσιν",
+"gloss": "in order that they might sacrifice",
+"class": "purpose",
+"who": "the king's officers"
+}
+],
+"flag": {
+"reason": "ἴνα in 2.15 has a smooth breathing (OCR for ἵνα); not listed among the unit's markers but recorded."
+},
+"keyTerms": [
+{
+"lemma": "ἀποστασία",
+"gloss": "apostasy"
+},
+{
+"lemma": "σάκκος",
+"gloss": "sackcloth"
+}
+]
+},
+{
+"id": "1Macc.2.17a",
+"ref": "1Macc.2.17",
+"end": "1Macc.2.18",
+"heb": "νῦν πρόσελθε πρῶτος, καὶ ποίησον τὸ πρόσταγμα τοῦ βασιλέως…καὶ ἔσῃ σὺ καὶ ὁ οἵκός σου τῶν φίλων τοῦ βασιλέως",
+"gloss": "now come forward first and do the king's command … and you and your house will be among the king's Friends",
+"claim": "The king's officers tell Mattathias that he is a leader, honoured and great in the city, and urge him to be first to obey the king's command as all the nations, the men of Judah and those left in Jerusalem had done, promising that he and his house would be Friends of the king, honoured with silver, gold and many gifts.",
+"speaker": {
+"type": "human",
+"name": "the king's officers",
+"mediator": null
+},
+"addressee": "Mattathias",
+"evaluations": [
+{
+"evaluator": "the king's officers",
+"of": "Mattathias",
+"ref": "1Macc.2.17",
+"note": "a leader, honoured and great in the city, supported by sons and brothers"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech (persuasion)",
+"criterion": "quoted address with imperative and promise"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"metaCandidate": "Seleucid court title 'Friends of the king' (φίλοι τοῦ βασιλέως) attested in inscriptions and papyri",
+"keyTerms": [
+{
+"lemma": "πρόσταγμα",
+"gloss": "command"
+},
+{
+"lemma": "φίλος",
+"gloss": "friend"
+}
+]
+},
+{
+"id": "1Macc.2.19a",
+"ref": "1Macc.2.19",
+"end": "1Macc.2.22",
+"heb": "κἀγὼ καὶ οἱ υἱοί μου καὶ οἱ ἀδελφοί μου πορευσώμεθα ἐν διαθήκῃ πατέρων ἡμῶν.…τὸν νόμον τοῦ βασιλέως οὐκ ἀκουσόμεθα, παρελθεῖν τὴν λατρίαν ἡμῶν δεξιὰν ἡ ἀριστεράν.",
+"gloss": "I and my sons and my brothers will walk in the covenant of our fathers … the law of the king we will not obey, to turn aside from our worship to the right or the left",
+"claim": "Mattathias answers aloud that even if all the nations in the king's realm obey and abandon their ancestral worship, he, his sons and brothers will walk in the covenant of their fathers; far be it from them to abandon the law and ordinances, and they will not obey the king's law to turn from their worship right or left.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "the king's officers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "direct speech (refusal)",
+"criterion": "conditional concession followed by first-person resolve"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Deut.5.32",
+"type": "callback",
+"note": "not turning aside to the right or the left (לא תסרו ימין ושמאל)",
+"to": [
+"Deut.5.32a"
+]
+}
+],
+"flag": {
+"reason": "OCR: ἵλεως (for ἵλεως ἡμῖν = 'far be it') and ἡ for ἤ in 2.22; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "λατρεία",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "1Macc.2.23a",
+"ref": "1Macc.2.23",
+"end": "1Macc.2.26",
+"heb": "καὶ ὄιν Ματταθίας καὶ ἐζήλωσεν…καὶ ἐζήλωσεν τῷ νόμῳ, καθὼς ἐποίησεν Φινεὼς τῷ Ζαμβρὶ υἱῷ Σαλώμ.",
+"gloss": "and Mattathias saw and was zealous … and he was zealous for the law as Phinehas did to Zambri son of Salom",
+"claim": "The narrator states that when a Jew came forward before all to sacrifice on the altar at Modein by the king's order, Mattathias burned with zeal and righteous anger, killed him on the altar, killed the king's officer compelling sacrifice and pulled down the altar, being zealous for the law as Phinehas was against Zimri son of Salu.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Mattathias",
+"ref": "1Macc.2.26",
+"note": "zealous for the law like Phinehas"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain with explicit comparison καθώς"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Num.25.14",
+"type": "back_reference",
+"note": "Zimri son of Salu (זמרי בן סלוא / Ζαμβρι υἱὸς Σαλω) killed by Phinehas",
+"to": [
+"Num.25.14a"
+]
+},
+{
+"ref": "Num.25.11",
+"type": "callback",
+"note": "Phinehas's zeal (בקנאו את קנאתי / ζηλῶσαί μου τὸν ζῆλον)",
+"to": [
+"Num.25.10a"
+]
+}
+],
+"flag": {
+"reason": "OCR fault ὄιν (for εἶδεν) in 2.24; Σαλώμ for Σαλώ."
+},
+"keyTerms": [
+{
+"lemma": "ζηλόω",
+"gloss": "be zealous"
+},
+{
+"lemma": "βωμός",
+"gloss": "altar"
+},
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.2.23a -> Num.25.14: Ζαμβρι υἱὸς Σαλω",
+"link_words_not_in_target: 1Macc.2.23a -> Num.25.11: ζηλῶσαί μου τὸν ζῆλον"
+]
+},
+{
+"id": "1Macc.2.27a",
+"ref": "1Macc.2.27",
+"end": "1Macc.2.28",
+"heb": "Πᾶς ὁ ζηλῶν τῷ νόμῳ καὶ ἱστῶν διαθήκην, ἐξελθέτω ὀπίσω μου.",
+"gloss": "Everyone who is zealous for the law and maintains the covenant, let him come out after me",
+"claim": "Mattathias cries out in the city for all zealous for the law and upholding the covenant to follow him, and the narrator states that he and his sons fled to the hills, leaving all they had in the city.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "the people of Modein",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "direct speech (summons) with narrative",
+"criterion": "quoted jussive summons followed by narrative aorists"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Exod.32.26",
+"type": "callback",
+"note": "summons 'whoever is for YHWH, to me' (מי ליהוה אלי)",
+"to": [
+"Exod.32.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ζηλόω",
+"gloss": "be zealous"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "1Macc.2.29a",
+"ref": "1Macc.2.29",
+"end": "1Macc.2.31",
+"heb": "Τότε κατέβησαν πολλοὶ ζητοῦντες δικαιοσύνην καὶ κρίμα εἰς τὴν ἔρημον καθίσαι ἐκεῖ,",
+"gloss": "Then many seeking righteousness and justice went down into the wilderness to dwell there",
+"claim": "The narrator states that many seeking righteousness and justice went down with their sons, wives and cattle into the wilderness because evils had grown severe, and that the king's men and forces in Jerusalem, the city of David, were told that men who had defied the king's command had gone to the hiding places in the wilderness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "those who went to the wilderness",
+"ref": "1Macc.2.29",
+"note": "seeking righteousness and justice"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "τότε + aorists with ὅτι reason"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"keyTerms": [
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "κρίμα",
+"gloss": "justice"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "wilderness"
+}
+]
+},
+{
+"id": "1Macc.2.32a",
+"ref": "1Macc.2.32",
+"end": "1Macc.2.34",
+"heb": "Οὐκ ἐξελευσόμεθα, οὐδὲ ποιήσομεν τὸν λόγον τοῦ βασιλέως, βεβηλῶσαι τὴν ἡμέραν τῶν σαββάτων.",
+"gloss": "We will not come out, nor will we do the word of the king, to profane the day of the sabbaths",
+"claim": "The narrator states that a large force pursued them and prepared to fight them on the sabbath day, summoning them to come out and obey the king and live; they replied that they would not come out nor obey the king's word to profane the sabbath.",
+"speaker": {
+"type": "human",
+"name": "the refugees in the wilderness",
+"mediator": null
+},
+"addressee": "the king's forces",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "quoted demand and refusal"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"flag": {
+"reason": "OCR ζήσεοθε (ζήσεσθε) and αὐτηύς in 2.32-2.33."
+},
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "βεβηλόω",
+"gloss": "profane"
+}
+]
+},
+{
+"id": "1Macc.2.35a",
+"ref": "1Macc.2.35",
+"end": "1Macc.2.38",
+"heb": "Ἀποθάνωμεν οἱ πάντες ἐν τῆ ἁπλότητι ἡμῶν· μαρτυρεῖ ἐφʼ ἡμᾶς ὁ οὐρανὸς καὶ ἡ γῆ ὅτι ἀκρίτως ἀπόλλυτε ἡμᾶς.",
+"gloss": "Let us all die in our innocence; heaven and earth testify for us that you destroy us without judgment",
+"claim": "The narrator states that the enemy attacked; the refugees did not answer, throw a stone or block their hiding places, saying they would all die in their innocence with heaven and earth as witnesses that they were destroyed unjustly; they were attacked on the sabbath and died with wives, children and cattle, about a thousand persons.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with quoted speech",
+"criterion": "καί-chain with embedded first-person speech"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Deut.30.19",
+"type": "callback",
+"note": "heaven and earth as witnesses (העידתי בכם היום את השמים ואת הארץ)",
+"to": [
+"Deut.30.19a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 12.272-275 (sabbath massacre in the wilderness caves)",
+"keyTerms": [
+{
+"lemma": "ἁπλότης",
+"gloss": "simplicity, innocence"
+},
+{
+"lemma": "ἀκρίτως",
+"gloss": "without judgment"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+}
+]
+},
+{
+"id": "1Macc.2.39a",
+"ref": "1Macc.2.39",
+"end": "1Macc.2.41",
+"heb": "Πᾶς ἄνθρωπος ὃς ἐὰν ἔλθῃ πρὸς ἡμᾶς εἰς πόλεμον τῇ ἡμέρᾳ τῶν σαββάτων, πολεμήσωμεν κατέναντι αὐτοῦ",
+"gloss": "Every man who comes against us in war on the day of the sabbaths, let us fight against him",
+"claim": "The narrator states that Mattathias and his friends mourned greatly; they reasoned that if all did as their brothers had done and did not fight for their lives and ordinances, they would soon be destroyed from the earth, and resolved that day to fight anyone who attacked them on the sabbath so as not all to die as their brothers had in the hiding places.",
+"speaker": {
+"type": "human",
+"name": "Mattathias and his friends",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with deliberative speech",
+"criterion": "quoted conditional reasoning and hortatory resolution"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὑπὲρ τῆς ψυχῆς ἡμῶν καὶ τῶν δικαιωμάτων ἡμῶν",
+"gloss": "for our life and our ordinances",
+"class": "purpose",
+"who": "Mattathias and his friends (reason for fighting)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "νῦν τάχιον ἡμᾶς ὀλεθρεύσουσιν",
+"note": "comparative τάχιον: refusal to fight would bring destruction more quickly"
+},
+"metaCandidate": "Josephus, Antiquities 12.276-277 (decision to fight on the sabbath)",
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "πολεμέω",
+"gloss": "fight"
+},
+{
+"lemma": "δικαίωμα",
+"gloss": "ordinance"
+}
+]
+},
+{
+"id": "1Macc.2.42a",
+"ref": "1Macc.2.42",
+"end": "1Macc.2.44",
+"heb": "τότε συνήχθησαν πρὸς αὐτοὺς συναγωγὴ Ἁσιδαίων, ἰσχυρᾷ δυνάμει ἀπὸ Ἰσραήλ, πᾶς ὁ ἑκουσιαζόμενος τῷ νόμῳ.",
+"gloss": "then there gathered to them a company of Hasideans, mighty in strength from Israel, everyone who offered himself willingly for the law",
+"claim": "The narrator states that a company of Hasideans, mighty men of Israel each devoted to the law, and all fleeing the evils joined them and strengthened them; they formed an army and struck sinners and lawless men in their anger, and the rest fled to the nations for safety.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Hasideans",
+"ref": "1Macc.2.42",
+"note": "mighty in Israel, devoted willingly to the law"
+},
+{
+"evaluator": "narrator",
+"of": "their opponents",
+"ref": "1Macc.2.44",
+"note": "sinners and lawless men"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "τότε + καί-chain"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"metaCandidate": "Hasidim (חסידים) as a group; compare 2 Maccabees 14.6 and Qumran literature",
+"keyTerms": [
+{
+"lemma": "Ἀσιδαῖοι",
+"gloss": "Hasideans (pious ones)"
+},
+{
+"lemma": "ἑκουσιάζομαι",
+"gloss": "offer oneself willingly"
+}
+]
+},
+{
+"id": "1Macc.2.45a",
+"ref": "1Macc.2.45",
+"end": "1Macc.2.48",
+"heb": "καὶ περιέτεμον τὰ παιδάρια τὰ ἀπερίτμητα ὅσα εὗρεν ἐν ὁρίοις Ἰσραὴλ ἐν ἰσχύι.…καὶ ἀντελάβοντο τοῦ νόμου ἐκ χειρὸς τῶν ἐθνῶν καὶ ἐκ χειρὸς τῶν βασιλέων, καὶ οὐκ ἔδωκαν κέρας τῷ ἁμαρτωλῷ.",
+"gloss": "and they circumcised by force the uncircumcised boys whom they found within the borders of Israel … and they rescued the law from the hand of the nations and of the kings, and did not give a horn to the sinner",
+"claim": "The narrator states that Mattathias and his sons went round tearing down the altars, forcibly circumcised the uncircumcised boys within Israel's borders, pursued the arrogant, and prospered; they rescued the law from nations and kings and gave no power to the sinner.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the enemies",
+"ref": "1Macc.2.47",
+"note": "sons of arrogance"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "1Sam.2.10",
+"type": "callback",
+"note": "horn (קרן / κέρας) as power given or denied",
+"to": [
+"1Sam.2.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "κέρας",
+"gloss": "horn"
+},
+{
+"lemma": "κατευοδόω",
+"gloss": "prosper"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.2.45a -> 1Sam.2.10: κέρας"
+]
+},
+{
+"id": "1Macc.2.49a",
+"ref": "1Macc.2.49",
+"end": "1Macc.2.51",
+"heb": "καὶ νῦν, τέκνα, ζηλώσατε τῷ νόμῳ, καὶ δότε τὰς ψυχὰς ὑμῶν ὑπὲρ διαθήκης πατέρων ἡμῶν.…μνήσθητε τῶν πατέρων ἡμῶν τὰ ἔργα",
+"gloss": "and now, children, be zealous for the law and give your lives for the covenant of our fathers … remember the deeds of our fathers",
+"claim": "Mattathias, near death, tells his sons that arrogance, reproof, a time of overthrow and furious wrath now prevail, and exhorts them to be zealous for the law, give their lives for the ancestral covenant, and remember the deeds of the fathers in their generations to receive great and everlasting glory.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "farewell discourse (testament)",
+"criterion": "deathbed setting and imperatives to sons"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons. Mattathias's deathbed.",
+"links": [
+{
+"ref": "Gen.49.1",
+"type": "callback",
+"note": "dying father's address to his sons",
+"to": [
+"Gen.49.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ζηλόω",
+"gloss": "be zealous"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "1Macc.2.52a",
+"ref": "1Macc.2.52",
+"end": "1Macc.2.52",
+"heb": "Ἀβραὰμ οὐκ ἐν πειρασμῷ εὑρέθη πιστός, καὶ ἐλογίσθη αὐτῷ δικαιοσύνη;",
+"gloss": "Was not Abraham found faithful in testing, and it was reckoned to him as righteousness?",
+"claim": "Mattathias tells his sons that Abraham was found faithful when tested and it was reckoned to him as righteousness.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "Abraham",
+"ref": "1Macc.2.52",
+"note": "found faithful in testing"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "testament (exempla list)",
+"criterion": "rhetorical question in a catalogue of ancestors"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Gen.15.6",
+"type": "quotation",
+"note": "ויחשבה לו צדקה / ἐλογίσθη αὐτῷ εἰς δικαιοσύνην",
+"to": [
+"Gen.15.6a"
+]
+},
+{
+"ref": "Gen.22.1",
+"type": "back_reference",
+"note": "God tested Abraham (והאלהים נסה את אברהם)",
+"to": [
+"Gen.22.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πειρασμός",
+"gloss": "testing"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "λογίζομαι",
+"gloss": "reckon"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.2.52a -> Gen.15.6: ἐλογίσθη αὐτῷ εἰς δικαιοσύνην"
+]
+},
+{
+"id": "1Macc.2.53a",
+"ref": "1Macc.2.53",
+"end": "1Macc.2.54",
+"heb": "Ἰωσὴφ ἐν καιρῷ στενοχωρίας αὐτοῦ ἐφύλαξεν ἐντολήν, καὶ ἐγένετο κύριος Αἰγύπτου.…Φινεὲς ὁ πατὴρ ἡμῶν ἐν τῷ ζηλῶσαι ζῆλον ἔλαβεν διαθήκην ἱερωσύνης ἁγίας.",
+"gloss": "Joseph in the time of his distress kept a commandment and became lord of Egypt … Phinehas our father, in being zealous with zeal, received a covenant of holy priesthood",
+"claim": "Mattathias states that Joseph kept the commandment in his distress and became lord of Egypt, and that Phinehas, their father, received a covenant of holy priesthood by his zeal.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "Joseph",
+"ref": "1Macc.2.53",
+"note": "kept the commandment in distress"
+},
+{
+"evaluator": "Mattathias",
+"of": "Phinehas",
+"ref": "1Macc.2.54",
+"note": "zealous; 'our father'"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "testament (exempla list)",
+"criterion": "catalogue of named ancestors with deed and reward"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Gen.41.43",
+"type": "back_reference",
+"note": "Joseph set over all the land of Egypt",
+"to": [
+"Gen.41.41a"
+]
+},
+{
+"ref": "Num.25.13",
+"type": "back_reference",
+"note": "covenant of everlasting priesthood (ברית כהנת עולם) for his zeal (קנא)",
+"to": [
+"Num.25.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "ζῆλος",
+"gloss": "zeal"
+},
+{
+"lemma": "ἱερωσύνη",
+"gloss": "priesthood"
+}
+]
+},
+{
+"id": "1Macc.2.55a",
+"ref": "1Macc.2.55",
+"end": "1Macc.2.56",
+"heb": "Ἰησοῦς ἐν τῷ πληρῶσαι λόγον ἐγένετο κριτὴς ἐν Ἰσραήλ.…Χαλὲβ ἐν τῷ ἐπιμαρτύρασθαι τῇ ἐκκλησίᾳ ἔλαβεν γῆν κληρονομίαν.",
+"gloss": "Joshua, in fulfilling the word, became a judge in Israel … Caleb, in bearing witness before the assembly, received land as inheritance",
+"claim": "Mattathias states that Joshua became a judge in Israel by fulfilling the word, and Caleb received land as inheritance for testifying before the assembly.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "Joshua",
+"ref": "1Macc.2.55",
+"note": "fulfilled the word"
+},
+{
+"evaluator": "Mattathias",
+"of": "Caleb",
+"ref": "1Macc.2.56",
+"note": "testified before the assembly"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "testament (exempla list)",
+"criterion": "catalogue of named ancestors with deed and reward"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Num.14.6",
+"type": "back_reference",
+"note": "Caleb and Joshua's testimony to the congregation",
+"to": [
+"Num.14.5a"
+]
+},
+{
+"ref": "Josh.14.13",
+"type": "back_reference",
+"note": "Hebron given to Caleb as inheritance (לנחלה)",
+"to": [
+"Josh.14.13a"
+]
+}
+],
+"ambiguity": "'The word' (λόγον) Joshua fulfilled is not specified.",
+"keyTerms": [
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+},
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "1Macc.2.57a",
+"ref": "1Macc.2.57",
+"end": "1Macc.2.58",
+"heb": "Δαυεὶδ ἐν τῷ ἐλέει αὐτοῦ ἐκληρονόμησεν θρόνον βασιλείας αἰωνίας.…Ἠλίας ἐν τῷ ζηλῶσαι ζῆλον νόμου ἀνελήμφθη ὡς εἰς τὸν οὐρανόν.",
+"gloss": "David by his mercy inherited a throne of an everlasting kingdom … Elijah, in being zealous with zeal for the law, was taken up as into heaven",
+"claim": "Mattathias states that David by his mercy inherited the throne of an everlasting kingdom, and Elijah was taken up as into heaven for his zeal for the law.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "David",
+"ref": "1Macc.2.57",
+"note": "marked by mercy (ἔλεος)"
+},
+{
+"evaluator": "Mattathias",
+"of": "Elijah",
+"ref": "1Macc.2.58",
+"note": "zealous for the law"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "testament (exempla list)",
+"criterion": "catalogue of named ancestors with deed and reward"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "2Sam.7.16",
+"type": "back_reference",
+"note": "David's throne established forever (כסאך יהיה נכון עד עולם)",
+"to": [
+"2Sam.7.14a"
+]
+},
+{
+"ref": "2Kgs.2.11",
+"type": "back_reference",
+"note": "Elijah went up in a whirlwind to heaven (השמים / ὡς εἰς τὸν οὐρανόν)",
+"to": [
+"2Kgs.2.11a"
+]
+},
+{
+"ref": "1Kgs.19.10",
+"type": "callback",
+"note": "Elijah's zeal (קנא קנאתי / ζηλῶν ἐζήλωκα)",
+"to": [
+"1Kgs.19.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+},
+{
+"lemma": "ἀναλαμβάνω",
+"gloss": "take up"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Macc.2.57a -> 1Kgs.19.10: ζηλῶν ἐζήλωκα",
+"link_words_not_in_target: 1Macc.2.57a -> 2Kgs.2.11: ὡς εἰς τὸν οὐρανόν"
+]
+},
+{
+"id": "1Macc.2.59a",
+"ref": "1Macc.2.59",
+"end": "1Macc.2.61",
+"heb": "Ἀνανίας, Ἀζαρίας. Μισαήλ, πιστεύσαντες ἐσώθησαν ἐκ φλογός.…ὅτι πάντες οἱ ἐλπίζοντες ἐπʼ αὐτὸν οὐκ ἀσθενήσουσιν.",
+"gloss": "Ananias, Azarias, Misael, having believed, were saved from the flame … that all who hope in him will not grow weak",
+"claim": "Mattathias states that Ananias, Azarias and Misael were saved from the flame by believing, and Daniel was rescued from the lions' mouth by his innocence, and tells his sons to consider generation by generation that none who hope in Him will grow weak.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "Ananias, Azarias and Misael",
+"ref": "1Macc.2.59",
+"note": "believed"
+},
+{
+"evaluator": "Mattathias",
+"of": "Daniel",
+"ref": "1Macc.2.60",
+"note": "innocence (ἁπλότης)"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "testament (exempla list with conclusion)",
+"criterion": "catalogue closed by generalising ὅτι-clause"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Dan.3.27",
+"type": "back_reference",
+"note": "the three unharmed by the fire",
+"to": [
+"Dan.3.26a"
+]
+},
+{
+"ref": "Dan.6.23",
+"type": "back_reference",
+"note": "God shut the lions' mouths (סגר פם אריותא)",
+"to": [
+"Dan.6.20a"
+]
+},
+{
+"ref": "PrAzar.3.88",
+"type": "callback",
+"note": "Ἀνανία, Ἀζαρία, Μεισαήλ rescued from the flame (φλογός)",
+"to": [
+"PrAzar.3.88a"
+]
+}
+],
+"ambiguity": "αὐτόν in 2.61 has no expressed antecedent; God is implied.",
+"flag": {
+"reason": "OCR fault ἐνυοήθητε (ἐννοήθητε) in 2.61."
+},
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "ἁπλότης",
+"gloss": "innocence"
+},
+{
+"lemma": "ἐλπίζω",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "1Macc.2.62a",
+"ref": "1Macc.2.62",
+"end": "1Macc.2.64",
+"heb": "καὶ ἀπὸ λόγων ἀνδρὸς ἁμαρτωλοῦ μὴ φοβηθῆτε, ὅτι ἡ δόξα αὐτοῦ εἰς κόπρια καὶ εἰς σκώληκας.…ὅτι ἐπέστρεψεν εἰς τὸν χοῦν αὐτοῦ, καὶ ὁ διαλογισμὸς αὐτοῦ ἀπώλετο.",
+"gloss": "and do not fear the words of a sinful man, because his glory is for dung and worms … because he has returned to his dust and his plan has perished",
+"claim": "Mattathias tells his sons not to fear the words of a sinful man, whose glory goes to dung and worms; today exalted, tomorrow not found, returned to his dust with his plans perished; and he urges them to be strong and courageous in the law, for in it they will be glorified.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "the sinful man",
+"ref": "1Macc.2.62",
+"note": "his glory ends in dung and worms"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "testament (exhortation)",
+"criterion": "prohibitions and imperatives with ὅτι motivations"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Ps.146.4",
+"type": "callback",
+"note": "returns to his earth and his plans perish (ישב לאדמתו ... אבדו עשתנתיו / ἀπολοῦνται πάντες οἱ διαλογισμοὶ αὐτοῦ)",
+"to": [
+"Ps.146.3a"
+]
+},
+{
+"ref": "Josh.1.7",
+"type": "callback",
+"note": "be strong and courageous (חזק ואמץ / ἴσχυε καὶ ἀνδρίζου) concerning the law",
+"to": [
+"Josh.1.7a"
+]
+}
+],
+"ambiguity": "The 'sinful man' is unnamed; in context the king is implied.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "χοῦς",
+"gloss": "dust"
+},
+{
+"lemma": "ἀνδρίζομαι",
+"gloss": "be courageous"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.2.62a -> Ps.146.4: ἀπολοῦνται πάντες οἱ διαλογισμοὶ αὐτοῦ",
+"link_words_not_in_target: 1Macc.2.62a -> Josh.1.7: ἴσχυε καὶ ἀνδρίζου"
+]
+},
+{
+"id": "1Macc.2.65a",
+"ref": "1Macc.2.65",
+"end": "1Macc.2.66",
+"heb": "καὶ ἰδοὺ Συμεὼν ὁ ἀδελφὸς ὑμῶν, οἶδα ὅτι ἀνὴρ βουλῆς ἐστιν·…καὶ Ἰούδας ὁ Μακκαβαῖος αὐτός, ἰσχυρὸς ἐν δυνάμει αὐτὸς ἐκ νεότητος αὐτοῦ, οὗτος ὑμῖν ἔσται εἰς ἄρχοντα στρατιᾶς·",
+"gloss": "and look, Symeon your brother, I know that he is a man of counsel … and Judas Maccabeus, strong in might from his youth, he will be your army commander",
+"claim": "Mattathias tells his sons that Simeon is a man of counsel whom they should always heed as a father, and that Judas Maccabeus, strong from his youth, will be their army commander and lead the fight against the peoples.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Mattathias",
+"of": "Simeon",
+"ref": "1Macc.2.65",
+"note": "a man of counsel"
+},
+{
+"evaluator": "Mattathias",
+"of": "Judas Maccabeus",
+"ref": "1Macc.2.66",
+"note": "strong in might from youth"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "testament (appointment)",
+"criterion": "first-person designation of successors"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "ἄρχων",
+"gloss": "commander"
+}
+]
+},
+{
+"id": "1Macc.2.67a",
+"ref": "1Macc.2.67",
+"end": "1Macc.2.68",
+"heb": "ἀνταποδίδοτε ἀνταπόδομα τοῖς ἔθνεσιν, καὶ προσέχετε εἰς προστάγματα τοῦ νόμου.",
+"gloss": "repay retribution to the nations, and give heed to the commands of the law",
+"claim": "Mattathias tells his sons to gather all who do the law, avenge their people, repay the nations, and heed the commandments of the law.",
+"speaker": {
+"type": "human",
+"name": "Mattathias",
+"mediator": null
+},
+"addressee": "his sons",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "testament (exhortation)",
+"criterion": "imperatives"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"keyTerms": [
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+},
+{
+"lemma": "ἀνταπόδομα",
+"gloss": "retribution"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "command"
+}
+]
+},
+{
+"id": "1Macc.2.69a",
+"ref": "1Macc.2.69",
+"end": "1Macc.2.70",
+"heb": "καὶ ἀπέθανεν ἐν τῷ ἕκτῳ καὶ τεσσερακοστῷ καὶ ἑκατοστῷ ἔτει· καὶ ἔθαψαν αὐτὸν οἱ υἱοὶ αὐτοῦ ἐν τάφοις πατέρων αὐτοῦ ἐν Μωδεείν",
+"gloss": "and he died in the hundred and forty-sixth year, and his sons buried him in the tombs of his fathers in Modein",
+"claim": "The narrator states that Mattathias blessed his sons and was added to his fathers, died in the 146th year, was buried by his sons in the ancestral tombs at Modein, and all Israel mourned him greatly.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historiographic narrative (death notice)",
+"criterion": "dated death and burial formula"
+},
+"setting": "Modein and the Judean wilderness under Antiochus IV's decrees; Mattathias the priest and his sons.",
+"links": [
+{
+"ref": "Gen.25.8",
+"type": "formula",
+"note": "added/gathered to his people (ויאסף אל עמיו)",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "Bel.1.1",
+"type": "formula",
+"note": "προσετέθη πρὸς τοὺς πατέρας αὐτοῦ",
+"to": [
+"Bel.1.1a"
+]
+}
+],
+"metaCandidate": "Seleucid era year 146 = 166 BCE; Josephus, Antiquities 12.285; tombs at Modein (cf. 1 Macc 13.27-30)",
+"keyTerms": [
+{
+"lemma": "θάπτω",
+"gloss": "bury"
+},
+{
+"lemma": "κοπετός",
+"gloss": "lamentation"
+}
+]
+},
+{
+"id": "1Macc.3.1a",
+"ref": "1Macc.3.1",
+"end": "1Macc.3.2",
+"heb": "Καὶ ἀνέστη Ἰούδας ὁ καλούμενος Μακκαβαῖος υἱὸς αὐτοῦ ἀντʼ αὐτοῦ. … καὶ ἐπολέμουν τὸν πόλεμον Ἰσραὴλ μετʼ εὐφροσύνης",
+"gloss": "And Judas, the one called Maccabaeus, his son, arose in his place … and they fought the war of Israel with gladness",
+"claim": "The narrator states that Judas called Maccabaeus succeeded his father, and that his brothers and all who had joined his father helped him and fought Israel's war with gladness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Judea under Seleucid rule after the death of Mattathias; the narrator writes for Israel after the events",
+"links": [
+{
+"ref": "1Macc.2.66",
+"type": "back_reference",
+"note": "Mattathias names Ἰούδας Μακκαβαῖος as commander before his death; here he arises ἀντʼ αὐτοῦ",
+"to": [
+"1Macc.2.65a"
+]
+}
+],
+"metaCandidate": "Hasmonean revolt c. 166 BCE (Josephus, Ant. 12.285-287)",
+"keyTerms": [
+{
+"lemma": "Μακκαβαῖος",
+"gloss": "Maccabaeus (epithet)"
+},
+{
+"lemma": "πόλεμος",
+"gloss": "war"
+}
+]
+},
+{
+"id": "1Macc.3.3a",
+"ref": "1Macc.3.3",
+"end": "1Macc.3.9",
+"heb": "καὶ ἐπλάτυνεν δόξαν τῷ λαῷ αὐτοῦ· καὶ ἐνεδύσατο θώρακα ὡς γίγας … καὶ ὡμοιώθη λέοντι ἐν τοῖς ἔργοις αὐτοῦ … καὶ ἕως τοῦ αἰῶνος τὸ μνημόσυνον αὐτοῦ εἰς εὐλογίαν … καὶ ἀπέστρεψεν ὀργὴν ἀπὸ Ἰσραήλ",
+"gloss": "And he enlarged glory for his people and put on a breastplate like a giant … and he was likened to a lion in his deeds … and until the age his memorial is for blessing … and he turned away wrath from Israel",
+"claim": "The narrator praises Judas in poetic lines: he spread his people's glory, was like a lion, routed the lawless, brought salvation, embittered kings, gladdened Jacob, destroyed the ungodly, turned wrath away from Israel, was named to the end of the earth, and his memory is blessed forever.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas Maccabaeus",
+"ref": "1Macc.3.3",
+"note": "likened to a giant and a lion; his memory is for blessing forever; he turned away wrath from Israel"
+},
+{
+"evaluator": "narrator",
+"of": "opponents of Judas",
+"ref": "1Macc.3.5",
+"note": "called ἄνομοι, ἐργάται τῆς ἀνομίας and ἀσεβεῖς"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "encomium in parallel lines",
+"criterion": "paired cola with similes (ὡς γίγας, λέοντι, σκύμνος) and parallel clauses inside the narrative"
+},
+"setting": "Judea under Seleucid rule after the death of Mattathias; the narrator writes for Israel after the events",
+"ambiguity": "Whose ὀργή Judas turned away from Israel (3.8) is not stated.",
+"keyTerms": [
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+},
+{
+"lemma": "ἄνομος",
+"gloss": "lawless"
+}
+]
+},
+{
+"id": "1Macc.3.10a",
+"ref": "1Macc.3.10",
+"end": "1Macc.3.12",
+"heb": "Καὶ συνήγαγεν Ἀπολλώνιος ἔθνη, καὶ ἀπὸ Σαμαρίας δύναμιν μεγάλην τοῦ πολεμῆσαι πρὸς Ἰσραήλ … τὴν μάχαιραν Ἀπολλωνίου ἔλαβεν Ἰούδας, καὶ ἦν πολεμῶν ἐν αὐτῇ πάσας τὰς ἡμέρας",
+"gloss": "And Apollonius gathered nations, and from Samaria a great force to fight against Israel … the sword of Apollonius Judas took, and he was fighting with it all the days",
+"claim": "The narrator states that Apollonius gathered gentiles and a force from Samaria against Israel; Judas met him, struck and killed him, and afterward fought with Apollonius's sword all his days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Judea under Seleucid rule after the death of Mattathias; the narrator writes for Israel after the events",
+"metaCandidate": "Apollonius, Seleucid governor of Samaria (Josephus, Ant. 12.287)",
+"keyTerms": [
+{
+"lemma": "μάχαιρα",
+"gloss": "sword"
+},
+{
+"lemma": "Σαμάρεια",
+"gloss": "Samaria"
+}
+]
+},
+{
+"id": "1Macc.3.13a",
+"ref": "1Macc.3.13",
+"end": "1Macc.3.15",
+"heb": "καὶ εἶπεν Ποιήσω ἐμαυτῷ ὄνομα, καὶ δοξασθήσομαι ἐν τῇ βασιλείᾳ, καὶ πολεμήσω τὸν Ἰούδαν καὶ τοὺς σὺν αὐτῷ καὶ τοὺς ἐξουδενοῦντας τὸν λόγον τοῦ βασιλέως",
+"gloss": "And he said: I will make for myself a name, and I will be glorified in the kingdom, and I will fight Judas and those with him and those who disdain the word of the king",
+"claim": "Seron, commander of the Syrian force, hearing that Judas had gathered an assembly of faithful men, says he will make a name for himself by fighting Judas; an army of ungodly men goes up with him to take vengeance on the sons of Israel.",
+"speaker": {
+"type": "human",
+"name": "Seron",
+"mediator": null
+},
+"addressee": "himself / his force",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas's company",
+"ref": "1Macc.3.13",
+"note": "called ἐκκλησία πιστῶν"
+},
+{
+"evaluator": "narrator",
+"of": "Seron's army",
+"ref": "1Macc.3.15",
+"note": "called παρεμβολὴ ἀσεβῶν"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by εἶπεν / λέγοντες within the narrative chain"
+},
+"setting": "Judea under Seleucid rule after the death of Mattathias; the narrator writes for Israel after the events",
+"purposes": [
+{
+"marker": "other",
+"heb": "ποιῆσαι τὴν ἐκδίκησιν ἐν υἱοῖς Ἰσραήλ",
+"gloss": "to execute vengeance on the sons of Israel",
+"class": "purpose",
+"who": "the army of the ungodly"
+}
+],
+"links": [
+{
+"ref": "1Macc.5.57",
+"type": "repetition",
+"note": "Ποιήσω ἐμαυτῷ ὄνομα / Ποιήσομεν καὶ αὐτοὶ ἑαυτοῖς ὄνομα",
+"to": [
+"1Macc.5.55a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "ἀσεβής",
+"gloss": "ungodly"
+}
+]
+},
+{
+"id": "1Macc.3.16a",
+"ref": "1Macc.3.16",
+"end": "1Macc.3.17",
+"heb": "Τί δυνησόμεθα ὀλιγοστοὶ ὄντες πολεμῆσαι πρὸς πλῆθος τοσοῦτο; καὶ ἡμεῖς ἐκλελύμεθα ἀσιτοῦντες σήμερον",
+"gloss": "What shall we be able, being very few, to fight against so great a multitude? and we are faint, fasting today",
+"claim": "As Seron approaches the ascent of Beth-horon, Judas's men ask how so few, weakened by fasting, can fight so great a multitude.",
+"speaker": {
+"type": "collective",
+"name": "Judas's men",
+"mediator": null
+},
+"addressee": "Judas",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by εἶπεν / λέγοντες within the narrative chain"
+},
+"setting": "ascent of Beth-horon; Judas's small force facing Seron",
+"keyTerms": [
+{
+"lemma": "ὀλιγοστός",
+"gloss": "very few"
+},
+{
+"lemma": "πλῆθος",
+"gloss": "multitude"
+}
+]
+},
+{
+"id": "1Macc.3.18a",
+"ref": "1Macc.3.18",
+"end": "1Macc.3.22",
+"heb": "Εὔκοπόν ἐστιν συνκλεισθῆναι πολλοὺς ἐν χερσὶν ὀλίγων· καὶ οὐκ ἔστιν διαφορὰ ἐναντίον τοῦ οὐρανοῦ σώζειν ἐν πολλοῖς ἢ ἐν ὀλίγοις. … ὅτι οὐκ ἐν πλήθει δυνάμεως νίκη πολέμου ἐστίν, ἀλλ᾿ ἢ ἐκ τοῦ οὐρανοῦ ἰσχύς. … ἡμεῖς δὲ πολεμοῦμεν περὶ τῶν ψυχῶν ἡμῶν καὶ τῶν νομίμων ἡμῶν.",
+"gloss": "It is easy for many to be shut up in the hands of few; and there is no difference before heaven to save by many or by few. For not in the multitude of a force is victory of war, but strength is from heaven … but we fight for our lives and our ordinances",
+"claim": "Judas tells his men that heaven can save by few as by many, that victory comes not from numbers but strength from heaven, that the enemy comes in insolence to destroy them while they fight for their lives and laws, and that 'he' will crush them; they are not to fear.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "his men",
+"evaluations": [
+{
+"evaluator": "Judas",
+"of": "Seron's army",
+"ref": "1Macc.3.20",
+"note": "they come πλήθει ὕβρεως καὶ ἀνομίας"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation speech",
+"criterion": "direct speech with ὅτι-grounding, contrasting ἡμεῖς/αὐτοί, closing prohibition μὴ φοβηθῆτε"
+},
+"setting": "before the battle at Beth-horon",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ ἐξᾶραι ἡμᾶς",
+"gloss": "to remove us",
+"class": "purpose",
+"who": "the enemy, as stated by Judas"
+}
+],
+"links": [
+{
+"ref": "1Sam.14.6",
+"type": "callback",
+"note": "LXX 1 Kgdms 14:6 σῴζειν ἐν πολλοῖς ἢ ἐν ὀλίγοις, Jonathan's words; here σώζειν ἐν πολλοῖς ἢ ἐν ὀλίγοις",
+"to": [
+"1Sam.14.6a"
+]
+}
+],
+"ambiguity": "αὐτός in 3.22 (καὶ αὐτὸς συντρίψει) is unnamed; heaven (οὐρανός) is the antecedent in sense, used without the word θεός.",
+"keyTerms": [
+{
+"lemma": "οὐρανός",
+"gloss": "heaven"
+},
+{
+"lemma": "νίκη",
+"gloss": "victory"
+},
+{
+"lemma": "ἰσχύς",
+"gloss": "strength"
+},
+{
+"lemma": "νόμιμα",
+"gloss": "ordinances"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.3.18a -> 1Sam.14.6: σῴζειν ἐν πολλοῖς ἢ ἐν ὀλίγοις",
+"link_words_not_in_target: 1Macc.3.18a -> 1Sam.14.6: σώζειν ἐν πολλοῖς ἢ ἐν ὀλίγοις"
+]
+},
+{
+"id": "1Macc.3.23a",
+"ref": "1Macc.3.23",
+"end": "1Macc.3.26",
+"heb": "ἐνήλατο ἐπʼ αὐτοὺς ἄφνω, καὶ συνετρίβη Σήρων καὶ ἡ παρεμβολὴ αὐτοῦ ἐνώπιον αὐτοῦ. … καὶ ἔπεσον ἀπʼ αὐτῶν εἰς ἄνδρας ὀκτακοσίους … καὶ ἤγγισεν ἕως τοῦ βασιλέως τὸ ὄνομα αὐτοῦ",
+"gloss": "he leapt upon them suddenly, and Seron and his army were crushed before him … and there fell of them about eight hundred men … and his name came near to the king",
+"claim": "The narrator states that Judas attacked suddenly, Seron's army was crushed and pursued down Beth-horon to the plain with about 800 dead, the rest fled to Philistine land, and fear of Judas fell on the surrounding nations and his name reached the king.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "descent of Beth-horon to the plain",
+"metaCandidate": "Battle of Beth-horon c. 166 BCE (Josephus, Ant. 12.288-292)",
+"keyTerms": [
+{
+"lemma": "συντρίβω",
+"gloss": "crush"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "1Macc.3.27a",
+"ref": "1Macc.3.27",
+"end": "1Macc.3.31",
+"heb": "Ὡς δὲ ἤκουσεν Ἀντίοχος ὁ βασιλεὺς τοὺς λόγους τούτους, ὠργίσθη θμμῷ … καὶ ἴδεν ὅτι ἐξέλειπεν τὸ ἀργύριον ἀπὸ τῶν θησαυρῶν· καὶ οἱ φόροι τῆς χώρας ὀλίγοι χάριν τῆς διχοστασίας καὶ πληγῆς ἧς κατεσκεύασεν ἐν τῇ γῆ. … καὶ ἐβουλεύσατο τοῦ πορευθῆναι εἰς τὴν Περσίδα",
+"gloss": "And when Antiochus the king heard these words, he was angered with wrath … and he saw that the silver had failed from the treasuries, and the tributes of the land were few on account of the dissension and plague which he had brought about in the land … and he resolved to go to Persia",
+"claim": "The narrator states that Antiochus, enraged, gathered his whole army and paid it a year's wages, then found his treasury empty and revenues reduced by the strife he had caused by abolishing the ancient ordinances, and resolved to go to Persia to collect tribute.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "1Macc.3.29",
+"note": "the plague in the land was of his own making, by removing the ordinances of the earliest days"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Seleucid court at Antioch, year 147 SE",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ πορευθῆναι εἰς τὴν Περσίδα",
+"gloss": "to go to Persia",
+"class": "purpose",
+"who": "Antiochus"
+},
+{
+"marker": "other",
+"heb": "τοῦ ἆραι τὰ νόμιμα",
+"gloss": "to remove the ordinances",
+"class": "epexegetical",
+"who": "Antiochus"
+}
+],
+"metaCandidate": "Eastern campaign of Antiochus IV, 165 BCE; Seleucid fiscal strain (Polybius 31.9; 26.1 on his lavish gifts)",
+"flag": {
+"reason": "OCR faults: θμμῷ (for θυμῷ, 3.27), ἡνερῶν (for ἡμερῶν, 3.29), δα ιλῃ (probably δαψιλεῖ, 3.30), εὐλαβήθὴ; the infinitive τοῦ ἆραι in 3.29 is detached by a stop in the file, so its construction (epexegetical of πληγῆς) is my reading."
+},
+"keyTerms": [
+{
+"lemma": "φόρος",
+"gloss": "tribute"
+},
+{
+"lemma": "νόμιμα",
+"gloss": "ordinances"
+},
+{
+"lemma": "διχοστασία",
+"gloss": "dissension"
+}
+]
+},
+{
+"id": "1Macc.3.32a",
+"ref": "1Macc.3.32",
+"end": "1Macc.3.36",
+"heb": "καὶ κατέλειπεν Λυσίαν ἄνθρωπον ἔνδοξον καὶ ἀπὸ γένους τῆς βασιλείας ἐπὶ τῶν πραγμάτων τοῦ βασιλέως, ἀπὸ τοῦ ποταμοῦ Εὐφράτου ἕως τῶν ὁρίων Αἰγύπτου … τοῦ ἐκρίψαι καὶ ἐξᾶραι τὴν ἰσχὺν Ἰσραὴλ καὶ τὸ κατάλιμμα Ἰερουσαλήμ, καὶ ἆραι τὸ μνημόσυνον αὐτοῦ ἀπὸ τοῦ τόπου … καὶ κατοικῆσαι υἱοὺς ἀλλοτρίους ἐν πᾶσι τοῖς ὁρίοις αὐτῶν",
+"gloss": "And he left Lysias over the affairs of the king from the river Euphrates to the borders of Egypt … to uproot and remove the strength of Israel and the remnant of Jerusalem and to remove its memorial from the place … and to settle foreign sons in all their borders",
+"claim": "The narrator states that Antiochus left Lysias, a man of royal descent, in charge from the Euphrates to Egypt and guardian of his son, gave him half the forces and the elephants, and ordered him to send a force to uproot Israel and Jerusalem, erase its memory, and settle foreigners in the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Seleucid court at Antioch, year 147 SE",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ ἐκρίψαι καὶ ἐξᾶραι τὴν ἰσχὺν Ἰσραὴλ",
+"gloss": "to uproot and remove the strength of Israel",
+"class": "purpose",
+"who": "Antiochus via Lysias"
+}
+],
+"links": [
+{
+"ref": "1Macc.3.7",
+"type": "callback",
+"note": "τὸ μνημόσυνον: Judas's memorial is for blessing forever, the king seeks to remove Jerusalem's μνημόσυνον",
+"to": [
+"1Macc.3.3a"
+]
+}
+],
+"metaCandidate": "Lysias as regent for Antiochus V (Polybius 31; Josephus, Ant. 12.295-297)",
+"keyTerms": [
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "κατακληρονομέω",
+"gloss": "take as inheritance"
+},
+{
+"lemma": "ἐλέφας",
+"gloss": "elephant"
+}
+]
+},
+{
+"id": "1Macc.3.37a",
+"ref": "1Macc.3.37",
+"end": "1Macc.3.37",
+"heb": "καὶ ἀπῆρεν ἀπὸ Ἀντιοχίας, ἀπὸ πόλεως βασιλείας αὐτοῦ, ἔτους ἑβδόμου καὶ τεσσερακοστοῦ καὶ ἑκατοστοῦ",
+"gloss": "and he departed from Antioch, from the city of his kingdom, in the hundred and forty-seventh year",
+"claim": "The narrator states that the king took the remaining half of the forces, left Antioch in year 147, crossed the Euphrates and went through the upper countries.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Antioch, year 147 SE",
+"metaCandidate": "Seleucid era dating (147 SE = 166/165 BCE); eastern anabasis of Antiochus IV",
+"keyTerms": [
+{
+"lemma": "ἔτος",
+"gloss": "year"
+},
+{
+"lemma": "Εὐφράτης",
+"gloss": "Euphrates"
+}
+]
+},
+{
+"id": "1Macc.3.38a",
+"ref": "1Macc.3.38",
+"end": "1Macc.3.41",
+"heb": "Καὶ ἐπέλεξεν Λυσίας Πτολεμαῖον τὸν Δορυμένους, Νικάνορα καὶ Γοργίαν … τοῦ ἐλθεῖν εἰς γῆν Ἰούδα καὶ καταφθεῖραι αὐτὴν … τοῦ λαβεῖν τοὺς υἱοὺς Ἰσραὴλ εἰς πταῖδας",
+"gloss": "And Lysias chose Ptolemy son of Dorymenes, Nicanor and Gorgias … to come into the land of Judah and destroy it … to take the sons of Israel as slaves",
+"claim": "The narrator states that Lysias sent Ptolemy, Nicanor and Gorgias with 40,000 men and 7,000 horse to destroy Judah; they camped near Emmaus, and the region's merchants came with silver, gold and fetters to buy Israelites as slaves, while Syrian and foreign forces joined them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "plain near Emmaus",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ λαβεῖν τοὺς υἱοὺς Ἰσραὴλ εἰς πταῖδας",
+"gloss": "to take the sons of Israel as slaves",
+"class": "purpose",
+"who": "the merchants"
+}
+],
+"divergence": "Some editions read πέδας ('fetters') for the first παῖδας in 3.41; unverified.",
+"metaCandidate": "Seleucid slave trade; Nicanor and Gorgias (2 Macc 8:9-11; Josephus, Ant. 12.298-299)",
+"flag": {
+"reason": "OCR forms πταῖδας (for παῖδας) in 3.41; also παῖδας earlier in 3.41 is read in some editions as πέδας (fetters), which I take as the sense; the file's reading is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἔμπορος",
+"gloss": "merchant"
+},
+{
+"lemma": "παῖς",
+"gloss": "slave/servant"
+},
+{
+"lemma": "καταφθείρω",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "1Macc.3.42a",
+"ref": "1Macc.3.42",
+"end": "1Macc.3.44",
+"heb": "Ἀναστήσωμεν τὴν καθαίρεσιν τοῦ λαοῦ ἡμῶν καὶ τῶν ἁγίων. … καὶ ἡθροίσθησαν ἡ συναγωγὴ τοῦ εἶναι ἐτοίμους εἰς πόλεμον, καὶ τοῦ προσεύξασθαι καὶ αἰτῆσαι ἔλεον καὶ οἰκτειρμούς.",
+"gloss": "Let us raise up the overthrow of our people and of the holy things … and the assembly was gathered to be ready for war and to pray and ask mercy and compassions",
+"claim": "Judas and his brothers see the danger and the king's order to destroy the people; they say to one another that they will restore the ruin of the people and the sanctuary, and the assembly gathers to prepare for war and to pray for mercy.",
+"speaker": {
+"type": "collective",
+"name": "Judas and his brothers",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by εἶπεν / λέγοντες within the narrative chain"
+},
+"setting": "Judea, facing the army at Emmaus",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ εἶναι ἐτοίμους εἰς πόλεμον, καὶ τοῦ προσεύξασθαι",
+"gloss": "to be ready for war and to pray",
+"class": "purpose",
+"who": "the assembly"
+}
+],
+"keyTerms": [
+{
+"lemma": "καθαίρεσις",
+"gloss": "overthrow"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "συναγωγή",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "1Macc.3.45a",
+"ref": "1Macc.3.45",
+"end": "1Macc.3.45",
+"heb": "καὶ Ἰερουσαλὴμ ἦν ἀοίκητος ὡς ἔρημος· οὐκ ἦν ὁ εἰσπορευόμενος καὶ ἐκπορευόμενος ἐκ τῶν γενημάτων αὐτῆς· καὶ τὸ ἁγίασμα καταπατούμενον, καὶ υἱοὶ ἀλλογενῶν ἐν τῇ ἄκρᾳ, κατάλυμα ἐν τοῖε ἔθνεσιν· καὶ ἐξήρθη τέρψις ἐξ Ἰακώβ, καὶ ἐξέλειπεν αὐλὸς καὶ κινύρα.",
+"gloss": "And Jerusalem was uninhabited as a desert; there was none going in or out of her offspring; and the sanctuary was trampled, and sons of foreigners in the citadel, a lodging for the nations; and delight was taken from Jacob, and pipe and lyre ceased",
+"claim": "The narrator laments that Jerusalem was empty as a desert, the sanctuary trampled, foreigners held the citadel, and joy and music had ceased from Jacob.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "lament",
+"criterion": "parallel cola describing desolation (ἀοίκητος ὡς ἔρημος … ἐξήρθη τέρψις … ἐξέλειπεν αὐλὸς καὶ κινύρα)"
+},
+"setting": "Jerusalem under foreign occupation",
+"links": [
+{
+"ref": "1Macc.1.39",
+"type": "callback",
+"note": "τὸ ἁγίασμα … ἠρημώθη ὡς ἔρημος in the earlier lament",
+"to": [
+"1Macc.1.37a"
+]
+}
+],
+"metaCandidate": "Seleucid Akra in Jerusalem",
+"flag": {
+"reason": "OCR τοῖε for τοῖς in 3.45."
+},
+"keyTerms": [
+{
+"lemma": "ἁγίασμα",
+"gloss": "sanctuary"
+},
+{
+"lemma": "ἄκρα",
+"gloss": "citadel"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "desert"
+}
+]
+},
+{
+"id": "1Macc.3.46a",
+"ref": "1Macc.3.46",
+"end": "1Macc.3.49",
+"heb": "καὶ ἤλθοσαν εἰς Μασσηφὰ κατέναντι Ἰερουσαλήμ, ὅτι τόπος προσευχῆς εἰς Μασσηφὰ τὸ πρότερον τῷ Ἰσραήλ. … καὶ ἐξεπέτασαν τὸ βιβλίον τοῦ νόμου, περὶ ὦν ἐξηρεύνων τὰ ἔθνη τὰ ὁμοιώματὰ τῶν εἰδώλων αὐτῶν. … καὶ ἤγειραν τοὺς Ναζιραίους, οἳ ἐπλήρωσαν τὰς ἡμέρας",
+"gloss": "and they came to Mizpah opposite Jerusalem, because a place of prayer was in Mizpah formerly for Israel … and they spread open the book of the law, concerning which the nations were searching out the likenesses of their idols … and they roused the Nazirites who had fulfilled the days",
+"claim": "The narrator states that the assembly gathered at Mizpah, a former place of prayer for Israel; they fasted in sackcloth and ashes, spread out the book of the law (over which the gentiles had sought images of their idols), and brought priestly garments, firstfruits, tithes and the Nazirites who had completed their days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"the_text",
+"law",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Mizpah opposite Jerusalem, while the sanctuary was held by gentiles",
+"links": [
+{
+"ref": "1Sam.7.5",
+"type": "back_reference",
+"note": "Μασσηφὰ as τόπος προσευχῆς τὸ πρότερον; Samuel's assembly at Mizpah to pray",
+"to": [
+"1Sam.7.5a"
+]
+},
+{
+"ref": "Judg.20.1",
+"type": "back_reference",
+"note": "Israel assembled at Μασσηφα",
+"to": [
+"Judg.20.1a"
+]
+},
+{
+"ref": "Num.6.13",
+"type": "callback",
+"note": "Nazirites whose days are fulfilled (ἐπλήρωσαν τὰς ἡμέρας / πληρώσῃ ἡμέρας)",
+"to": [
+"Num.6.13a"
+]
+},
+{
+"ref": "1Macc.1.56",
+"type": "callback",
+"note": "books of the law sought out by the gentiles",
+"to": [
+"1Macc.1.56a"
+]
+}
+],
+"divergence": "Some witnesses add 'to paint on them' (τοῦ ἐπιγράφειν ἐπ' αὐτῶν) in 3.48; unverified.",
+"metaCandidate": "Tell en-Nasbeh / Nebi Samwil (Mizpah)",
+"flag": {
+"reason": "3.48 περὶ ὧν ἐξηρεύνων τὰ ἔθνη τὰ ὁμοιώματα τῶν εἰδώλων αὐτῶν is syntactically obscure; my rendering (the book over which the gentiles sought idol images) is tentative. Note too that the gloss 'formerly' for τὸ πρότερον implies a back-reference I have linked."
+},
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "Ναζιραῖος",
+"gloss": "Nazirite"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.3.46a -> 1Sam.7.5: Μασσηφὰ",
+"link_words_not_in_target: 1Macc.3.46a -> 1Sam.7.5: τόπος προσευχῆς τὸ πρότερον",
+"link_words_not_in_target: 1Macc.3.46a -> Judg.20.1: Μασσηφα",
+"link_words_not_in_target: 1Macc.3.46a -> Num.6.13: ἐπλήρωσαν τὰς ἡμέρας",
+"link_words_not_in_target: 1Macc.3.46a -> Num.6.13: πληρώσῃ ἡμέρας"
+]
+},
+{
+"id": "1Macc.3.50a",
+"ref": "1Macc.3.50",
+"end": "1Macc.3.54",
+"heb": "Τί ποιήσαρμεν τούτοις, καὶ ποῦ αὐτοὺς ἀπαγάγωμεν … καὶ τὰ ἅγιά σου καταπεπάτηται καὶ βεβήλωται … πῶς δυνησόμεθα ὑποστῆναι κατὰ πρόσωπον αὐτῶν, ἐὰν μὴ σὺ βοηθήσῃς ἡμῖν",
+"gloss": "What shall we do with these, and where shall we lead them? … and your holy things are trampled and profaned … how shall we be able to stand before them unless you help us?",
+"claim": "The assembly cries to heaven asking what to do with the offerings and Nazirites, since God's holy things are trampled and his priests mourn; they say the nations have gathered to destroy them, that God knows their plans, and that they cannot stand unless he helps; they sound trumpets.",
+"speaker": {
+"type": "collective",
+"name": "the assembly at Mizpah",
+"mediator": null
+},
+"addressee": "God (addressed as σύ, cried to εἰς τὸν οὐρανόν)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to God introduced by προσηύξατο / ἐβόησαν εἰς τὸν οὐρανόν"
+},
+"setting": "Mizpah",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ ἐξᾶραι ἡμᾶς",
+"gloss": "to remove us",
+"class": "purpose",
+"who": "the gathered nations"
+}
+],
+"flag": {
+"reason": "OCR ποιήσαρμεν (for ποιήσωμεν) in 3.50."
+},
+"keyTerms": [
+{
+"lemma": "βεβηλόω",
+"gloss": "profane"
+},
+{
+"lemma": "βοηθέω",
+"gloss": "help"
+},
+{
+"lemma": "σάλπιγξ",
+"gloss": "trumpet"
+}
+]
+},
+{
+"id": "1Macc.3.55a",
+"ref": "1Macc.3.55",
+"end": "1Macc.3.56",
+"heb": "κατέστησεν Ἰούδας ἡγουμένους τοῦ λαοῦ, χιλιάρχους καὶ ἑκατοντάρχους καὶ πεντηκοντάρχους καὶ δεκαδάρχους. … ἀποστρέφειν ἕκαστον εἰς τὸν οἶκον αὐτοῦ κατὰ τὸν νόμον",
+"gloss": "Judas appointed leaders of the people, chiliarchs and centurions and leaders of fifty and of ten … to return each to his house according to the law",
+"claim": "The narrator states that Judas appointed officers over thousands, hundreds, fifties and tens, and sent home, according to the law, those building houses, betrothed, planting vineyards, and the fearful.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Mizpah, organizing the army",
+"links": [
+{
+"ref": "Deut.20.5",
+"type": "back_reference",
+"note": "κατὰ τὸν νόμον: exemptions for one who built a house, planted a vineyard, betrothed a wife, and the fearful (Deut 20:5-8)",
+"to": [
+"Deut.20.5a"
+]
+},
+{
+"ref": "Deut.1.15",
+"type": "callback",
+"note": "χιλιάρχους καὶ ἑκατοντάρχους καὶ πεντηκοντάρχους καὶ δεκαδάρχους",
+"to": [
+"Deut.1.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "δειλός",
+"gloss": "fearful"
+},
+{
+"lemma": "χιλίαρχος",
+"gloss": "commander of a thousand"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.3.55a -> Deut.20.5: κατὰ τὸν νόμον",
+"link_words_not_in_target: 1Macc.3.55a -> Deut.1.15: χιλιάρχους καὶ ἑκατοντάρχους καὶ πεντηκο"
+]
+},
+{
+"id": "1Macc.3.57a",
+"ref": "1Macc.3.57",
+"end": "1Macc.3.60",
+"heb": "καὶ εἶπεν Ἰούδας Περιζώσασθε, καὶ γενέσθε εἰς υἱοὺς δυνατούς … ὅτι κρεῖσσον ἡμᾶς ἀποθανεῖν ἐν πολέμῳ, ἢ ἐφιδεῖν ἐπὶ τὰ κακὰ τοῦ ἔθνους ἡμῶν καὶ τῶν ἁγίων. … ὡς δʼ ἂν ᾖ θέλημα ἐν οὐρανῷ, οὕτως ποιήσει.",
+"gloss": "And Judas said: Gird yourselves and become mighty sons … for it is better for us to die in war than to look upon the evils of our nation and of the holy things. And as the will in heaven may be, so he will do.",
+"claim": "Encamped south of Emmaus, Judas tells his men to be ready for battle at dawn against the nations gathered to destroy them and their sanctuary, saying it is better to die in battle than to see the nation's and sanctuary's ruin, and that it will go as heaven wills.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "his army",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation speech",
+"criterion": "imperatives Περιζώσασθε … γίνεσθε grounded by ὅτι-clause"
+},
+"setting": "camp south of Emmaus",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐξᾶραι ἡμᾶς καὶ τὰ ἅγια ἡμῶν",
+"gloss": "to remove us and our holy things",
+"class": "purpose",
+"who": "the gathered nations"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖσσον ἡμᾶς ἀποθανεῖν ἐν πολέμῳ, ἢ ἐφιδεῖν",
+"note": "Judas ranks dying in battle above seeing the evils of the nation and sanctuary"
+},
+"ambiguity": "The subject of ποιήσει (3.60) is unnamed; it is the one whose θέλημα is ἐν οὐρανῷ.",
+"keyTerms": [
+{
+"lemma": "κρείσσων",
+"gloss": "better"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "οὐρανός",
+"gloss": "heaven"
+}
+]
+},
+{
+"id": "1Macc.4.1a",
+"ref": "1Macc.4.1",
+"end": "1Macc.4.5",
+"heb": "Καὶ παρέλαβεν Γοργίας πεντακισχιλίους ἄνδρας … καὶ οἱ υἱοὶ τῆς ἄκρας ἦσαν αὐτῷ ὁδηγοί … ὅτι εἶπεν Φεύγουσιν οὗτοι ἀφʼ ἡμῶν",
+"gloss": "And Gorgias took five thousand men … and the sons of the citadel were his guides … for he said: These flee from us",
+"claim": "The narrator states that Gorgias set out by night with 5,000 foot and 1,000 horse to surprise the Jewish camp, guided by men of the citadel; Judas moved out to strike the king's force at Emmaus while it was dispersed, and Gorgias, finding the camp empty, searched the hills thinking the Jews were fleeing.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Emmaus, night",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε ἐπιβαλεῖν ἐπὶ τὴν παρεμβολὴν τῶν Ἰουδαίων",
+"gloss": "so as to fall upon the camp of the Jews",
+"class": "purpose",
+"who": "Gorgias"
+}
+],
+"metaCandidate": "Battle of Emmaus 165 BCE (Josephus, Ant. 12.305-312; 2 Macc 8)",
+"keyTerms": [
+{
+"lemma": "ἄκρα",
+"gloss": "citadel"
+},
+{
+"lemma": "ὁδηγός",
+"gloss": "guide"
+}
+]
+},
+{
+"id": "1Macc.4.6a",
+"ref": "1Macc.4.6",
+"end": "1Macc.4.7",
+"heb": "καὶ ἄμα ἡμέρᾳ ὤφθη Ἰούδας ἐν τῷ πεδίῳ ἐν τρισχιλίοις ἀνδράσιν· πλὴν καλύμματα καὶ μάχαιραν οὐκ εἶχόν καθὼς ἠββούλοντο. … Μὴ φοβεῖσθε τὸ πλῆθος αὐτῶν, καὶ τὸ ὅρμημα αὐτῶν μὴ δειλωθῆτε.",
+"gloss": "and at daybreak Judas appeared in the plain with three thousand men; but they did not have armour and swords as they wished … Do not fear their multitude, and do not be cowed at their onrush",
+"claim": "The narrator states that at dawn Judas appeared with 3,000 men lacking armour and swords and saw a strong, trained gentile army with cavalry; Judas tells his men not to fear their number or their charge.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "his men",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by εἶπεν / λέγοντες within the narrative chain"
+},
+"setting": "plain at Emmaus, dawn",
+"flag": {
+"reason": "The file prints verse 8 (⁸καὶ εἶπεν Ἰούδας …) inside the line of 4.7; there is no separate 1Macc.4.8 line, so 4.8 is covered here. OCR ἠββούλοντο and a stray '|' in 4.6."
+},
+"keyTerms": [
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "δειλόω",
+"gloss": "be cowardly"
+}
+]
+},
+{
+"id": "1Macc.4.9a",
+"ref": "1Macc.4.9",
+"end": "1Macc.4.11",
+"heb": "μνήσθητε ὡς ἐσώθησαν οἱ πατέρες ἡμῶν ἐν θαλάσσῃ ἐρυθρᾷ, ὅτε ἐδίωξεν αὐτοὺς Φαραὼ ἐν δυνάμει. … καὶ μνησθήσεται διαθήκης πατέρων … καὶ γνώσονται πάντα τὰ ἔθνη, ὅτι ἔστιν ὁ λυτρούμενος καὶ σώζων τὸν Ἰσραήλ.",
+"gloss": "Remember how our fathers were saved in the Red Sea when Pharaoh pursued them with a force … and he will remember the covenant of the fathers … and all the nations will know that there is one who redeems and saves Israel",
+"claim": "Judas tells his men to remember the fathers' rescue at the Red Sea, to cry to heaven in hope that he will remember the covenant with the fathers and crush the army, so that all nations will know there is one who redeems and saves Israel.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "his men",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "exhortation speech",
+"criterion": "imperative μνήσθητε, cohortative βοήσωμεν, future result clauses"
+},
+"setting": "plain at Emmaus",
+"links": [
+{
+"ref": "Exod.14.9",
+"type": "back_reference",
+"note": "Pharaoh's pursuit (κατεδίωξαν … Φαραω) and rescue at the ἐρυθρὰ θάλασσα",
+"to": [
+"Exod.14.8a"
+]
+},
+{
+"ref": "Exod.2.24",
+"type": "callback",
+"note": "God remembering his covenant (ἐμνήσθη … τῆς διαθήκης) with the fathers",
+"to": [
+"Exod.2.23a"
+]
+}
+],
+"ambiguity": "The subject of θελήσει / μνησθήσεται is unnamed; 'heaven' (οὐρανός) is what is cried to.",
+"flag": {
+"reason": "4.10 εἰ θελήσει ἡμᾶς is elliptical (perhaps 'if he will favour us'); rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "λυτρόω",
+"gloss": "redeem"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "θάλασσα ἐρυθρά",
+"gloss": "Red Sea"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Macc.4.9a -> Exod.14.9: κατεδίωξαν",
+"link_words_in_neither: 1Macc.4.9a -> Exod.2.24: ἐμνήσθη",
+"link_words_not_in_target: 1Macc.4.9a -> Exod.14.9: Φαραω",
+"link_words_not_in_target: 1Macc.4.9a -> Exod.14.9: ἐρυθρὰ θάλασσα",
+"link_words_not_in_target: 1Macc.4.9a -> Exod.2.24: τῆς διαθήκης"
+]
+},
+{
+"id": "1Macc.4.12a",
+"ref": "1Macc.4.12",
+"end": "1Macc.4.15",
+"heb": "καὶ συνῆψαν, καὶ συνετρίβησαν τὰ ἔθνη καὶ ἔφυγον εἰς τὸ πεδίον. … καὶ ἔπεσαν ἐξ αὐτῶν εἰς ἄνδρας τρισχιλίους",
+"gloss": "And they engaged, and the nations were crushed and fled into the plain … and there fell of them about three thousand men",
+"claim": "The narrator states that the foreigners came out to battle, Judas's men sounded trumpets, the nations were crushed and pursued to Gazara and the plains of Idumea, Azotus and Jamnia, and about 3,000 fell.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "plain at Emmaus",
+"metaCandidate": "Gezer (Gazara), Azotus, Jamnia: sites of the coastal plain",
+"keyTerms": [
+{
+"lemma": "συντρίβω",
+"gloss": "crush"
+},
+{
+"lemma": "σαλπίζω",
+"gloss": "sound trumpet"
+}
+]
+},
+{
+"id": "1Macc.4.16a",
+"ref": "1Macc.4.16",
+"end": "1Macc.4.18",
+"heb": "Μὴ ἐπιθυμήσητε τῶν σκύλων, ὅτι πόλεμος ἐξ ἐναντίας ἡμῶν … καὶ μετὰ ταῦτα λάβετε σκῦλα καὶ μετὰ παρρησίας",
+"gloss": "Do not covet the spoils, for war is before us … and after these things take spoils, and with boldness",
+"claim": "Returning from the pursuit, Judas tells the people not to covet the spoils while Gorgias's force is still nearby, but to stand and fight first and then take spoil freely.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech in narrative",
+"criterion": "speech introduced by εἶπεν / λέγοντες within the narrative chain"
+},
+"setting": "Emmaus, after the pursuit",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι πόλεμος ἐξ ἐναντίας ἡμῶν",
+"gloss": "because war is before us",
+"class": "causal",
+"who": "Judas"
+}
+],
+"keyTerms": [
+{
+"lemma": "σκῦλον",
+"gloss": "spoil"
+},
+{
+"lemma": "ἐπιθυμέω",
+"gloss": "covet"
+}
+]
+},
+{
+"id": "1Macc.4.19a",
+"ref": "1Macc.4.19",
+"end": "1Macc.4.22",
+"heb": "ὁ γὰρ καπνὸς ὁ θεωρούμενος ἐνεφάνιζε τὸ γεγονός … ἔφυγον πάντες εἰς γῆν ἀλλοφύλων.",
+"gloss": "for the smoke that was seen made manifest what had happened … they all fled into the land of the foreigners",
+"claim": "The narrator states that Gorgias's detachment, looking down from the hill, saw their camp burning, and seeing Judas's army ready in the plain, fled to the land of the foreigners.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Emmaus",
+"ambiguity": "The subject of ἴδεν (4.20) is grammatically unclear (the detachment or Judas).",
+"keyTerms": [
+{
+"lemma": "καπνός",
+"gloss": "smoke"
+},
+{
+"lemma": "δειλόω",
+"gloss": "be afraid"
+}
+]
+},
+{
+"id": "1Macc.4.23a",
+"ref": "1Macc.4.23",
+"end": "1Macc.4.25",
+"heb": "καὶ Ἰούδας ἀνέστρεψεν ἐπὶ τὴν σκυλίαν τῆς παρεμβολῆς … καὶ ἐπιστρέψαντες ὕμνουν καὶ ηὐλόγουν εἰς οὐρανόν Ὅτι καλὸν εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ, … καὶ ἐγενήθη σωτηρία μεγάλη τῷ Ἰσραὴλ ἐν τῇ ἡμέρᾳ ἐκείνῃ.",
+"gloss": "And Judas returned to the plundering of the camp … and returning they were hymning and blessing toward heaven: For good, for ever is his mercy; and a great salvation came about for Israel on that day",
+"claim": "The narrator states that Judas plundered the camp (gold, silver, blue and purple cloth, great wealth), that they sang to heaven that his mercy is good forever, and that great salvation came to Israel that day.",
+"speaker": {
+"type": "collective",
+"name": "Judas's army",
+"mediator": null
+},
+"addressee": "heaven (God)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded hymn refrain",
+"criterion": "ὕμνουν καὶ ηὐλόγουν followed by ὅτι-refrain"
+},
+"setting": "Emmaus, after the victory",
+"links": [
+{
+"ref": "Ps.136.1",
+"type": "formula",
+"note": "refrain ὅτι χρηστός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ (LXX Ps 135:1); here Ὅτι καλὸν εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ",
+"to": [
+"Ps.136.1a"
+]
+},
+{
+"ref": "Ps.118.1",
+"type": "formula",
+"note": "same refrain",
+"to": [
+"Ps.118.1a"
+]
+},
+{
+"ref": "2Chr.5.13",
+"type": "formula",
+"note": "same refrain in praise",
+"to": [
+"2Chr.5.11a",
+"2Chr.5.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+},
+{
+"lemma": "ὑμνέω",
+"gloss": "sing hymns"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.4.23a -> Ps.136.1: ὅτι χρηστός",
+"link_words_not_in_target: 1Macc.4.23a -> Ps.136.1: ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ",
+"link_words_not_in_target: 1Macc.4.23a -> Ps.136.1: Ὅτι καλὸν εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ"
+]
+},
+{
+"id": "1Macc.4.26a",
+"ref": "1Macc.4.26",
+"end": "1Macc.4.27",
+"heb": "ὁ δὲ ἀκούσας πάντα συνεχύθη καὶ ἠθύμει, ὅτι οὐχ οἷα ἤθελεν τοιαῦτα γέγονεν τῷ Ἰσραήλ, καὶ οὐχ οἷα ἐνετείλατο αὐτῷ ὁ βασιλεὺς ἐξέβη.",
+"gloss": "and he, having heard everything, was confounded and despondent, because not such things as he wished had happened to Israel, and not such things as the king commanded him had come out",
+"claim": "The narrator states that survivors reported to Lysias, who was dismayed because events in Israel had not gone as he wished nor as the king had ordered.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Seleucid headquarters",
+"keyTerms": [
+{
+"lemma": "ἀθυμέω",
+"gloss": "be despondent"
+}
+]
+},
+{
+"id": "1Macc.4.28a",
+"ref": "1Macc.4.28",
+"end": "1Macc.4.29",
+"heb": "Καὶ ἐν τῷ ἐρχομένῳ ἐνιαυτῷ συνελόχησεν ἀνδρῶν ἐπιλέκτων ἑξήκοντα χιλιάδας καὶ πεντακισχιλίαν ἵππονο, ὥστε ἐκπολεμῆσαι αὐτούς. … καὶ συνήντησεν αὐτοῖς Ἰούδας ἐν δέκα χιλιάσιν ἀνδρῶν",
+"gloss": "And in the coming year he mustered sixty thousand chosen men and five thousand horse, so as to fight them down … and Judas met them with ten thousand men",
+"claim": "The narrator states that the next year Lysias mustered 60,000 picked men and 5,000 horse, came via Idumea and camped at Bethsura, where Judas met him with 10,000.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Beth-zur in the south",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε ἐκπολεμῆσαι αὐτούς",
+"gloss": "so as to defeat them in war",
+"class": "purpose",
+"who": "Lysias"
+}
+],
+"metaCandidate": "Lysias's first campaign and Beth-zur (Khirbet et-Tubeiqa excavations; 2 Macc 11)",
+"flag": {
+"reason": "OCR ἵππονο for ἵππον in 4.28."
+},
+"keyTerms": [
+{
+"lemma": "ἐπίλεκτος",
+"gloss": "chosen"
+},
+{
+"lemma": "Βεθσουρα",
+"gloss": "Beth-zur"
+}
+]
+},
+{
+"id": "1Macc.4.30a",
+"ref": "1Macc.4.30",
+"end": "1Macc.4.33",
+"heb": "Εὐλογητὸς εἶ ὁ σωτὴρ Ἰσραήλ, ὁ συντρίψας τὸ ὅρμημα τοῦ δυνατοῦ ἐν χειρὶ τοῦ δούλου σου Δαυείδ … σύνκλεισον τὴν παρεμβολὴν ταύτην εἰς χεῖρας λαοῦ σου Ἰσραήλ … καὶ αἰνεσάτωσάν σε πάντες οἱ ἰδόντες τὸ ὄνομά σου ἐν ὕμνοις.",
+"gloss": "Blessed are you, the saviour of Israel, who crushed the onrush of the mighty one by the hand of your servant David … shut up this army into the hands of your people Israel … and let all who know your name praise you with hymns",
+"claim": "Judas prays, blessing God as Israel's saviour who crushed the mighty one by David's hand and gave the Philistine camp to Jonathan son of Saul and his armour-bearer, and asks God to deliver this army to Israel, terrify it, and let those who love him strike them so that all who know his name praise him.",
+"speaker": {
+"type": "human",
+"name": "Judas",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Judas",
+"of": "David",
+"ref": "1Macc.4.30",
+"note": "called God's servant (δοῦλος)"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to God introduced by προσηύξατο / ἐβόησαν εἰς τὸν οὐρανόν"
+},
+"setting": "Beth-zur, before battle with Lysias",
+"links": [
+{
+"ref": "1Sam.17.49",
+"type": "back_reference",
+"note": "David's defeat of the Philistine champion (τοῦ δυνατοῦ … ἐν χειρὶ τοῦ δούλου σου Δαυείδ)",
+"to": [
+"1Sam.17.48a"
+]
+},
+{
+"ref": "1Sam.14.13",
+"type": "back_reference",
+"note": "Jonathan son of Saul and ὁ αἴρων τὰ σκεύη αὐτοῦ defeat the Philistine camp",
+"to": [
+"1Sam.14.13a"
+]
+}
+],
+"flag": {
+"reason": "OCR ἀγαπώνταων for ἀγαπώντων (4.33); ἰδόντες in 4.33 likely for εἰδότες ('who know'); I render 'know'."
+},
+"keyTerms": [
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "εὐλογητός",
+"gloss": "blessed"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "servant"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.4.30a -> 1Sam.17.49: τοῦ δυνατοῦ",
+"link_words_not_in_target: 1Macc.4.30a -> 1Sam.17.49: ἐν χειρὶ τοῦ δούλου σου Δαυείδ",
+"link_words_not_in_target: 1Macc.4.30a -> 1Sam.14.13: ὁ αἴρων τὰ σκεύη αὐτοῦ"
+]
+},
+{
+"id": "1Macc.4.34a",
+"ref": "1Macc.4.34",
+"end": "1Macc.4.35",
+"heb": "καὶ ἔπεσον ἐκ τῆς παρεμβολῆς Λυσίου εἰς πεντακισχιλίους ἄνδρας … καὶ ὡς ἕτοιμοί εἰσιν ἢ ζῆν ἢ τεθνηκέναι γενναίως, ἀπῆρεν εἰς Ἀντιοχίαν",
+"gloss": "and there fell from the army of Lysias about five thousand men … and how they were ready either to live or to die nobly, he departed to Antioch",
+"claim": "The narrator states that about 5,000 of Lysias's army fell, and that Lysias, seeing the rout and the courage of Judas's men, ready to live or die nobly, withdrew to Antioch to hire more troops.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"evaluations": [
+{
+"evaluator": "narrator (through Lysias's perception)",
+"of": "Judas's men",
+"ref": "1Macc.4.35",
+"note": "bold, ready to live or die nobly"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Beth-zur",
+"flag": {
+"reason": "The end of 4.35 (καὶ πλεοναστὸν πάλιν γενηθέντα παραγενέσθαι) is syntactically incomplete in the file; meaning 'intending to return with a larger force' is my inference."
+},
+"keyTerms": [
+{
+"lemma": "θάρσος",
+"gloss": "boldness"
+},
+{
+"lemma": "γενναίως",
+"gloss": "nobly"
+}
+]
+},
+{
+"id": "1Macc.4.36a",
+"ref": "1Macc.4.36",
+"end": "1Macc.4.40",
+"heb": "Ἰδοὺ συνετρίβησαν οἱ ἐχθροὶ ἡμῶν· ἀναβῶμεν καθαρίσαι τὰ ἅγια καὶ ἐνκαινίσαι. … καὶ ἴδον τὸ ἁγίασμα ἡμῶν ἠρημωμένον, καὶ τὸ θυσιαστήριον βεβηλωμένον",
+"gloss": "Behold, our enemies are crushed; let us go up to cleanse the holy things and to dedicate them … and they saw our sanctuary desolated and the altar profaned",
+"claim": "Judas and his brothers propose to go up and cleanse and rededicate the sanctuary; the army goes up to Mount Zion, finds the sanctuary desolate, the altar profaned, gates burned, courts overgrown and chambers torn down, and mourns with torn garments, ashes and trumpets.",
+"speaker": {
+"type": "collective",
+"name": "Judas and his brothers",
+"mediator": null
+},
+"addressee": "the army",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "direct speech followed by narrative chain",
+"criterion": "cohortative ἀναβῶμεν, then aorist sequence"
+},
+"setting": "Mount Zion, after Lysias's withdrawal",
+"purposes": [
+{
+"marker": "other",
+"heb": "καθαρίσαι τὰ ἅγια καὶ ἐνκαινίσαι",
+"gloss": "to cleanse and dedicate the holy things",
+"class": "purpose",
+"who": "Judas and his brothers"
+}
+],
+"links": [
+{
+"ref": "1Macc.1.54",
+"type": "callback",
+"note": "the profanation of the altar (βδέλυγμα ἐρημώσεως ἐπὶ τὸ θυσιαστήριον)",
+"to": [
+"1Macc.1.54a"
+]
+}
+],
+"ambiguity": "The narrator uses first-person plural τὸ ἁγίασμα ἡμῶν in 4.38, identifying with the community.",
+"keyTerms": [
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "ἐγκαινίζω",
+"gloss": "dedicate"
+},
+{
+"lemma": "ἁγίασμα",
+"gloss": "sanctuary"
+}
+]
+},
+{
+"id": "1Macc.4.41a",
+"ref": "1Macc.4.41",
+"end": "1Macc.4.43",
+"heb": "ἕως καθαρίσῃ τὰ ἅγια … Καὶ ἐπέλεξεν ἱερεῖς ἀμώμους θελητὰς νόμου· … καὶ ἦραν τοὺς λίθους τοῦ μιασμοῦ εἰς τόπον ἀκάθαρτον.",
+"gloss": "until he should cleanse the holy things … and he chose blameless priests, desirers of the law … and they carried the stones of defilement to an unclean place",
+"claim": "The narrator states that Judas ordered men to fight those in the citadel until he had cleansed the sanctuary, chose blameless priests devoted to the law, and they purified the sanctuary and removed the defiling stones to an unclean place.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the priests chosen by Judas",
+"ref": "1Macc.4.42",
+"note": "ἀμώμους θελητὰς νόμου: blameless, devoted to the law"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Jerusalem temple",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἕως καθαρίσῃ τὰ ἅγια",
+"gloss": "until he cleansed the holy things",
+"class": "purpose",
+"who": "Judas"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄμωμος",
+"gloss": "blameless"
+},
+{
+"lemma": "μιασμός",
+"gloss": "defilement"
+},
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+}
+]
+},
+{
+"id": "1Macc.4.44a",
+"ref": "1Macc.4.44",
+"end": "1Macc.4.47",
+"heb": "καθελεῖν αὐτό, μή ποτε γένηται αὐτοῖς εἰς ὄνειδος, ὅτι ἐμίαναν τὰ ἔθνη αὐτό … μέχρι τοῦ παραγενηθῆναι προφήτην τοῦ ἀποκριθῆναι περὶ αὐτῶν. … καὶ ἔλαβον λίθους ὁλοκλήρους κατὰ τὸν νόμον",
+"gloss": "to pull it down, lest it become a reproach to them, because the nations had defiled it … until a prophet should come to answer concerning them … and they took whole stones according to the law",
+"claim": "The narrator states that they decided to pull down the defiled altar of burnt offering lest it be a reproach, stored its stones on the temple mount until a prophet should come to give a ruling about them, and built a new altar of uncut stones according to the law.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader of the history (no addressee stated)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the council's decision",
+"ref": "1Macc.4.45",
+"note": "called βουλὴ ἀγαθή"
+}
+],
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "kai-parataxis chain of aorist verbs reporting sequential events"
+},
+"setting": "Jerusalem temple",
+"purposes": [
+{
+"marker": "other",
+"heb": "μή ποτε γένηται αὐτοῖς εἰς ὄνειδος",
+"gloss": "lest it become a reproach to them",
+"class": "negative_purpose",
+"who": "the priests/council"
+},
+{
+"marker": "other",
+"heb": "ὅτι ἐμίαναν τὰ ἔθνη αὐτό",
+"gloss": "because the nations defiled it",
+"class": "causal",
+"who": "the priests/council"
+}
+],
+"links": [
+{
+"ref": "Deut.27.6",
+"type": "back_reference",
+"note": "κατὰ τὸν νόμον: λίθους ὁλοκλήρους οἰκοδομήσεις θυσιαστήριον (LXX)",
+"to": [
+"Deut.27.4a"
+]
+},
+{
+"ref": "Exod.20.25",
+"type": "back_reference",
+"note": "altar not of hewn stone",
+"to": [
+"Exod.20.25a"
+]
+},
+{
+"ref": "1Macc.14.41",
+"type": "repetition",
+"note": "ἕως τοῦ ἀναστῆναι προφήτην πιστόν: awaiting a prophet",
+"to": [
+"1Macc.14.41a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ὁλόκληρος",
+"gloss": "whole/uncut"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+},
+{
+"lemma": "ὄνειδος",
+"gloss": "reproach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Macc.4.44a -> Deut.27.6: κατὰ τὸν νόμον",
+"link_words_not_in_target: 1Macc.4.44a -> Deut.27.6: λίθους ὁλοκλήρους οἰκοδομήσεις θυσιαστήρ"
+]
+}
+]

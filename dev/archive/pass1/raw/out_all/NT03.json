@@ -1,0 +1,4975 @@
+[
+ {
+  "id": "Matt.19.1a",
+  "ref": "Matt.19.1",
+  "end": "Matt.19.2",
+  "heb": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους τούτους, μετῆρεν ἀπὸ τῆς Γαλιλαίας καὶ ἦλθεν εἰς τὰ ὅρια τῆς Ἰουδαίας πέραν τοῦ Ἰορδάνου",
+  "gloss": "And it happened when Jesus finished these words, he departed from Galilee and came into the regions of Judea beyond the Jordan.",
+  "claim": "The narrator states that when Jesus had finished these words he left Galilee for the region of Judea beyond the Jordan, that large crowds followed him, and that he healed them there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "healing",
+   "crowd"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τελέω",
+    "gloss": "finish"
+   },
+   {
+    "lemma": "θεραπεύω",
+    "gloss": "heal"
+   }
+  ],
+  "form": {
+   "label": "narrative transition",
+   "criterion": "formulaic closing of a discourse (ἐτέλεσεν ... τοὺς λόγους) followed by itinerary"
+  },
+  "setting": "Jesus' journey from Galilee into the region of Judea beyond the Jordan, on the way to Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.7.28",
+    "type": "formula",
+    "note": "shares Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους"
+   },
+   {
+    "ref": "Matt.26.1",
+    "type": "formula",
+    "note": "shares ὅτε ἐτέλεσεν ὁ Ἰησοῦς ... τοὺς λόγους"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Geography of 'Judea beyond the Jordan' (Perea under Herod Antipas; Josephus)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.19.3a",
+  "ref": "Matt.19.3",
+  "end": "Matt.19.6",
+  "heb": "Εἰ ἔξεστιν ⸀ἀνθρώπῳ ἀπολῦσαι τὴν γυναῖκα αὐτοῦ κατὰ πᾶσαν αἰτίαν … ὁ ⸀κτίσας ἀπ’ ἀρχῆς ἄρσεν καὶ θῆλυ ἐποίησεν αὐτοὺς … ὃ οὖν ὁ θεὸς συνέζευξεν ἄνθρωπος μὴ χωριζέτω",
+  "gloss": "Is it lawful for a man to release his wife for every cause? … the one who created from the beginning made them male and female … what therefore God yoked together, let a human not separate.",
+  "claim": "The narrator states that Pharisees came testing Jesus with a question on divorce for any cause; Jesus answers from what the Creator made 'from the beginning' (male and female; the two become one flesh) that what God has joined a human must not separate.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Pharisees",
+    "ref": "Matt.19.3",
+    "note": "described as πειράζοντες αὐτόν, testing him"
+   }
+  ],
+  "subject": [
+   "law",
+   "humanity",
+   "the_text"
+  ],
+  "topics": [
+   "marriage",
+   "divorce",
+   "creation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀπολύω",
+    "gloss": "release, divorce"
+   },
+   {
+    "lemma": "συζεύγνυμι",
+    "gloss": "yoke together"
+   },
+   {
+    "lemma": "σάρξ",
+    "gloss": "flesh"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Judea beyond the Jordan; Pharisees approach Jesus",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.1.27",
+    "type": "quotation",
+    "note": "ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς; agrees with the Greek OT wording; Hebrew זָכָר וּנְקֵבָה בָּרָא אֹתָם; unverified"
+   },
+   {
+    "ref": "Gen.2.24",
+    "type": "quotation",
+    "note": "Ἕνεκα τούτου καταλείψει ἄνθρωπος ... καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν; 'the two' agrees with the Greek OT against the Hebrew (וְהָיוּ לְבָשָׂר אֶחָד); unverified"
+   }
+  ],
+  "divergence": "Variants at 19.4 (κτίσας / ποιήσας) and 19.5 (κολληθήσεται / προσκολληθήσεται) are marked in SBLGNT.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement with Hebrew/Greek OT is unverified (NT quotation)."
+  }
+ },
+ {
+  "id": "Matt.19.7a",
+  "ref": "Matt.19.7",
+  "end": "Matt.19.9",
+  "heb": "Τί οὖν Μωϋσῆς ἐνετείλατο δοῦναι βιβλίον ἀποστασίου καὶ ἀπολῦσαι ⸀αὐτήν … Μωϋσῆς πρὸς τὴν σκληροκαρδίαν ὑμῶν ἐπέτρεψεν ὑμῖν ἀπολῦσαι τὰς γυναῖκας ὑμῶν, ἀπ’ ἀρχῆς δὲ οὐ γέγονεν οὕτως … ὃς ἂν ἀπολύσῃ τὴν γυναῖκα αὐτοῦ μὴ ἐπὶ πορνείᾳ καὶ γαμήσῃ ἄλλην μοιχᾶται",
+  "gloss": "Why then did Moses command to give a scroll of divorce and release her? … Moses, toward your hardness of heart, permitted you to release your wives, but from the beginning it has not been so … whoever releases his wife not on account of sexual immorality and marries another commits adultery.",
+  "claim": "The Pharisees cite Moses' command of a certificate of divorce; Jesus replies that Moses permitted divorce because of their hardness of heart, that it was not so from the beginning, and declares that whoever divorces his wife except for sexual immorality and marries another commits adultery.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "Pharisees (and their forebears)",
+    "ref": "Matt.19.8",
+    "note": "Moses' permission was πρὸς τὴν σκληροκαρδίαν ὑμῶν, toward your hardness of heart"
+   }
+  ],
+  "subject": [
+   "law",
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "divorce",
+   "adultery",
+   "moses"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βιβλίον",
+    "gloss": "scroll, document"
+   },
+   {
+    "lemma": "σκληροκαρδία",
+    "gloss": "hardness of heart"
+   },
+   {
+    "lemma": "πορνεία",
+    "gloss": "sexual immorality"
+   },
+   {
+    "lemma": "μοιχάομαι",
+    "gloss": "commit adultery"
+   }
+  ],
+  "form": {
+   "label": "casuistic pronouncement in dialogue",
+   "criterion": "ὃς ἂν + subjunctive protasis with present-indicative apodosis, within question-answer exchange"
+  },
+  "setting": "Same exchange with the Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.24.1",
+    "type": "back_reference",
+    "note": "βιβλίον ἀποστασίου; agrees with the Greek OT term; Hebrew סֵפֶר כְּרִיתֻת; unverified"
+   },
+   {
+    "ref": "Matt.5.32",
+    "type": "repetition",
+    "note": "shares ἀπολύσῃ τὴν γυναῖκα αὐτοῦ ... πορνείας ... μοιχ-"
+   }
+  ],
+  "divergence": "The final clause of 19.9 (καὶ ὁ ἀπολελυμένην γαμήσας μοιχᾶται) is marked as variant in SBLGNT and absent in some witnesses; other witnesses read παρεκτὸς λόγου πορνείας.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified (NT quotation)."
+  }
+ },
+ {
+  "id": "Matt.19.10a",
+  "ref": "Matt.19.10",
+  "end": "Matt.19.12",
+  "heb": "Εἰ οὕτως ἐστὶν ἡ αἰτία τοῦ ἀνθρώπου μετὰ τῆς γυναικός, οὐ συμφέρει γαμῆσαι … Οὐ πάντες χωροῦσι τὸν λόγον ⸀τοῦτον ἀλλ’ οἷς δέδοται … εἰσὶν εὐνοῦχοι οἵτινες εὐνούχισαν ἑαυτοὺς διὰ τὴν βασιλείαν τῶν οὐρανῶν. ὁ δυνάμενος χωρεῖν χωρείτω",
+  "gloss": "If such is the case of the man with the woman, it is not advantageous to marry … Not all make room for this word, but those to whom it has been given … there are eunuchs who made themselves eunuchs because of the kingdom of the heavens. The one able to make room, let him make room.",
+  "claim": "The disciples say that if this is so it is better not to marry; Jesus says that not all can receive this word but those to whom it is given, and names three kinds of eunuchs: born so, made so by men, and those who made themselves so for the kingdom of the heavens.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "marriage",
+   "eunuch",
+   "kingdom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐνοῦχος",
+    "gloss": "eunuch"
+   },
+   {
+    "lemma": "χωρέω",
+    "gloss": "make room for, receive"
+   },
+   {
+    "lemma": "βασιλεία",
+    "gloss": "kingdom"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Private response to the disciples after the divorce dispute",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "τὸν λόγον τοῦτον may refer to the disciples' saying (not to marry) or to Jesus' preceding teaching.",
+  "flag": null
+ },
+ {
+  "id": "Matt.19.13a",
+  "ref": "Matt.19.13",
+  "end": "Matt.19.15",
+  "heb": "προσηνέχθησαν αὐτῷ παιδία ἵνα τὰς χεῖρας ἐπιθῇ αὐτοῖς καὶ προσεύξηται … Ἄφετε τὰ παιδία καὶ μὴ κωλύετε αὐτὰ ἐλθεῖν πρός με, τῶν γὰρ τοιούτων ἐστὶν ἡ βασιλεία τῶν οὐρανῶν",
+  "gloss": "Children were brought to him so that he might lay his hands on them and pray … Let the children be and do not hinder them from coming to me, for of such ones is the kingdom of the heavens.",
+  "claim": "The narrator states that children were brought for Jesus to lay hands on and pray and that the disciples rebuked them; Jesus says not to hinder them, because the kingdom of the heavens belongs to such ones, and lays his hands on them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "disciples",
+    "ref": "Matt.19.14",
+    "note": "implicitly corrects their rebuke: μὴ κωλύετε αὐτά"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "child",
+   "kingdom",
+   "prayer"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παιδίον",
+    "gloss": "little child"
+   },
+   {
+    "lemma": "βασιλεία",
+    "gloss": "kingdom"
+   },
+   {
+    "lemma": "κωλύω",
+    "gloss": "hinder"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Same region; before departing",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα τὰς χεῖρας ἐπιθῇ αὐτοῖς καὶ προσεύξηται",
+    "gloss": "so that he might lay his hands on them and pray",
+    "class": "purpose",
+    "who": "those who brought the children"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.19.16a",
+  "ref": "Matt.19.16",
+  "end": "Matt.19.19",
+  "heb": "Διδάσκαλε, τί ἀγαθὸν ποιήσω ἵνα ⸀σχῶ ζωὴν αἰώνιον … εἷς ἐστιν ὁ ἀγαθός⸃· εἰ δὲ θέλεις ⸂εἰς τὴν ζωὴν εἰσελθεῖν⸃, ⸀τήρησον τὰς ἐντολάς … Οὐ φονεύσεις, Οὐ μοιχεύσεις, Οὐ κλέψεις, Οὐ ψευδομαρτυρήσεις … Τίμα τὸν πατέρα καὶ τὴν μητέρα, καὶ Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν",
+  "gloss": "Teacher, what good shall I do so that I may have eternal life? … One is the good. But if you wish to enter into life, keep the commandments … You shall not murder, you shall not commit adultery, you shall not steal, you shall not bear false witness; honour father and mother, and you shall love your neighbour as yourself.",
+  "claim": "A man asks what good he must do to have eternal life; Jesus says that One is good and that to enter life he must keep the commandments, and lists commands on murder, adultery, theft, false witness, honouring parents and loving the neighbour as oneself.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "a man (later called νεανίσκος)",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "god_nature",
+   "the_text"
+  ],
+  "topics": [
+   "commandment",
+   "eternal life",
+   "goodness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀγαθός",
+    "gloss": "good"
+   },
+   {
+    "lemma": "ἐντολή",
+    "gloss": "commandment"
+   },
+   {
+    "lemma": "ζωὴ αἰώνιος",
+    "gloss": "eternal life"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "On the road in the same region",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα σχῶ ζωὴν αἰώνιον",
+    "gloss": "so that I may have eternal life",
+    "class": "purpose",
+    "who": "the questioner"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.20.13",
+    "type": "quotation",
+    "note": "Οὐ φονεύσεις, Οὐ μοιχεύσεις, Οὐ κλέψεις, Οὐ ψευδομαρτυρήσεις (Exod.20.13-16 / Deut.5.17-20); order agrees with Hebrew Exodus; future-indicative form agrees with Greek OT; unverified"
+   },
+   {
+    "ref": "Exod.20.12",
+    "type": "quotation",
+    "note": "Τίμα τὸν πατέρα καὶ τὴν μητέρα; agrees with Greek OT and Hebrew in substance; unverified"
+   },
+   {
+    "ref": "Lev.19.18",
+    "type": "quotation",
+    "note": "Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν; agrees with Greek OT verbatim and with Hebrew; unverified"
+   }
+  ],
+  "divergence": "Many witnesses read 19.16-17 as Διδάσκαλε ἀγαθέ ... Τί με λέγεις ἀγαθόν; οὐδεὶς ἀγαθὸς εἰ μὴ εἷς ὁ θεός; SBLGNT reads Τί με ἐρωτᾷς περὶ τοῦ ἀγαθοῦ; εἷς ἐστιν ὁ ἀγαθός.",
+  "metaCandidate": null,
+  "ambiguity": "εἷς ἐστιν ὁ ἀγαθός does not name the One in this text form.",
+  "flag": {
+   "reason": "Quotation agreement unverified (NT quotation); significant textual variant at 19.17."
+  }
+ },
+ {
+  "id": "Matt.19.20a",
+  "ref": "Matt.19.20",
+  "end": "Matt.19.22",
+  "heb": "Πάντα ταῦτα⸃ ⸀ἐφύλαξα· τί ἔτι ὑστερῶ … Εἰ θέλεις τέλειος εἶναι, ὕπαγε πώλησόν σου τὰ ὑπάρχοντα καὶ ⸀δὸς πτωχοῖς, καὶ ἕξεις θησαυρὸν ἐν ⸀οὐρανοῖς, καὶ δεῦρο ἀκολούθει μοι … ἀπῆλθεν λυπούμενος, ἦν γὰρ ἔχων κτήματα πολλά",
+  "gloss": "All these I have kept; what do I still lack? … If you wish to be complete, go, sell your possessions and give to the poor, and you will have treasure in the heavens, and come, follow me … he went away grieving, for he was one having many possessions.",
+  "claim": "The young man says he has kept all these and asks what he still lacks; Jesus tells him that to be complete he should sell his possessions, give to the poor, have treasure in heaven, and follow him; the narrator states that he went away grieving because he had many possessions.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the young man",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the young man",
+    "ref": "Matt.19.22",
+    "note": "went away grieving because he had many possessions"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "wealth",
+   "poverty",
+   "discipleship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τέλειος",
+    "gloss": "complete, perfect"
+   },
+   {
+    "lemma": "θησαυρός",
+    "gloss": "treasure"
+   },
+   {
+    "lemma": "κτῆμα",
+    "gloss": "possession"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Same encounter",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.19.23a",
+  "ref": "Matt.19.23",
+  "end": "Matt.19.26",
+  "heb": "πλούσιος δυσκόλως⸃ εἰσελεύσεται εἰς τὴν βασιλείαν τῶν οὐρανῶν … εὐκοπώτερόν ἐστιν κάμηλον διὰ ⸀τρυπήματος ῥαφίδος ⸀εἰσελθεῖν ἢ πλούσιον ⸂εἰς τὴν βασιλείαν τοῦ θεοῦ … Παρὰ ἀνθρώποις τοῦτο ἀδύνατόν ἐστιν, παρὰ δὲ θεῷ πάντα δυνατά",
+  "gloss": "A rich man will with difficulty enter into the kingdom of the heavens … it is easier for a camel to go through the hole of a needle than a rich man into the kingdom of God … With humans this is impossible, but with God all things are possible.",
+  "claim": "Jesus tells the disciples that a rich man will enter the kingdom of the heavens with difficulty, that it is easier for a camel to pass through a needle's eye; to their astonished question who can be saved, he says that with humans it is impossible but with God all things are possible.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "wealth",
+   "kingdom",
+   "salvation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πλούσιος",
+    "gloss": "rich"
+   },
+   {
+    "lemma": "δυσκόλως",
+    "gloss": "with difficulty"
+   },
+   {
+    "lemma": "δυνατός",
+    "gloss": "possible"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "After the young man's departure",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "εὐκοπώτερόν ἐστιν κάμηλον ... εἰσελθεῖν ἢ πλούσιον",
+   "note": "a camel's passing through a needle's eye is called easier than a rich man's entering the kingdom"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.19.27a",
+  "ref": "Matt.19.27",
+  "end": "Matt.19.29",
+  "heb": "Ἰδοὺ ἡμεῖς ἀφήκαμεν πάντα καὶ ἠκολουθήσαμέν σοι· τί ἄρα ἔσται ἡμῖν … ἐν τῇ παλιγγενεσίᾳ, ὅταν καθίσῃ ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ θρόνου δόξης αὐτοῦ, ⸀καθήσεσθε καὶ ⸀ὑμεῖς ἐπὶ δώδεκα θρόνους κρίνοντες τὰς δώδεκα φυλὰς τοῦ Ἰσραήλ … ἑκατονταπλασίονα λήμψεται καὶ ζωὴν αἰώνιον κληρονομήσει",
+  "gloss": "Look, we left everything and followed you; what then will there be for us? … in the regeneration, when the Son of Man sits on the throne of his glory, you also will sit on twelve thrones judging the twelve tribes of Israel … will receive a hundredfold and will inherit eternal life.",
+  "claim": "Peter asks what those who left everything will receive; Jesus declares that in the regeneration, when the Son of Man sits on his glorious throne, they will sit on twelve thrones judging the twelve tribes of Israel, and that everyone who left house or kin or fields for his name will receive a hundredfold and inherit eternal life.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Peter and the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "judgment",
+   "throne",
+   "reward",
+   "israel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παλιγγενεσία",
+    "gloss": "regeneration"
+   },
+   {
+    "lemma": "θρόνος",
+    "gloss": "throne"
+   },
+   {
+    "lemma": "φυλή",
+    "gloss": "tribe"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Response to Peter",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.25.31",
+    "type": "repetition",
+    "note": "shares καθίσει/καθίσῃ ἐπὶ θρόνου δόξης αὐτοῦ"
+   }
+  ],
+  "divergence": "Variant at 19.29: ἑκατονταπλασίονα / πολλαπλασίονα; also variant inclusion of γυναῖκα.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.19.30a",
+  "ref": "Matt.19.30",
+  "end": "Matt.19.30",
+  "heb": "πολλοὶ δὲ ἔσονται πρῶτοι ἔσχατοι καὶ ἔσχατοι πρῶτοι",
+  "gloss": "But many first will be last, and last first.",
+  "claim": "Jesus says that many who are first will be last and the last first.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "reversal",
+   "reward"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πρῶτος",
+    "gloss": "first"
+   },
+   {
+    "lemma": "ἔσχατος",
+    "gloss": "last"
+   }
+  ],
+  "form": {
+   "label": "aphorism",
+   "criterion": "chiastic antithetical saying"
+  },
+  "setting": "Concluding the answer to Peter",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "πρῶτοι ἔσχατοι καὶ ἔσχατοι πρῶτοι",
+   "note": "states a reversal of rank between first and last"
+  },
+  "links": [
+   {
+    "ref": "Matt.20.16",
+    "type": "repetition",
+    "note": "shares ἔσχατοι πρῶτοι καὶ ... πρῶτοι ἔσχατοι"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.1a",
+  "ref": "Matt.20.1",
+  "end": "Matt.20.7",
+  "heb": "Ὁμοία γάρ ἐστιν ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ οἰκοδεσπότῃ ὅστις ἐξῆλθεν ἅμα πρωῒ μισθώσασθαι ἐργάτας … ὃ ἐὰν ᾖ δίκαιον δώσω ὑμῖν … Ὅτι οὐδεὶς ἡμᾶς ἐμισθώσατο",
+  "gloss": "For the kingdom of the heavens is like a man, a householder, who went out early in the morning to hire workers … whatever is just I will give you … Because no one hired us.",
+  "claim": "Jesus tells a parable likening the kingdom of the heavens to a householder who hires workers for his vineyard for a denarius at dawn and others at the third, sixth, ninth and eleventh hours, promising what is just.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "kingdom",
+   "labour",
+   "wage"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "οἰκοδεσπότης",
+    "gloss": "householder"
+   },
+   {
+    "lemma": "ἐργάτης",
+    "gloss": "worker"
+   },
+   {
+    "lemma": "ἀμπελών",
+    "gloss": "vineyard"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Continuation of the answer to Peter (γάρ links to 19.30)",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.8a",
+  "ref": "Matt.20.8",
+  "end": "Matt.20.12",
+  "heb": "ἀπόδος ⸀αὐτοῖς τὸν μισθὸν ἀρξάμενος ἀπὸ τῶν ἐσχάτων ἕως τῶν πρώτων … ἴσους ⸂αὐτοὺς ἡμῖν⸃ ἐποίησας τοῖς βαστάσασι τὸ βάρος τῆς ἡμέρας καὶ τὸν καύσωνα",
+  "gloss": "Pay them the wage, beginning from the last to the first … you made them equal to us who bore the burden of the day and the scorching heat.",
+  "claim": "In the parable the owner has the wage paid from last to first, each receiving a denarius; the first-hired grumble that the last were made equal to them who bore the day's burden.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the first-hired workers",
+    "of": "the householder",
+    "ref": "Matt.20.12",
+    "note": "complain he made the last equal to them"
+   }
+  ],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "wage",
+   "justice"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μισθός",
+    "gloss": "wage"
+   },
+   {
+    "lemma": "γογγύζω",
+    "gloss": "grumble"
+   },
+   {
+    "lemma": "ἴσος",
+    "gloss": "equal"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable continued",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.13a",
+  "ref": "Matt.20.13",
+  "end": "Matt.20.16",
+  "heb": "Ἑταῖρε, οὐκ ἀδικῶ σε· οὐχὶ δηναρίου συνεφώνησάς μοι … ἢ ὁ ὀφθαλμός σου πονηρός ἐστιν ὅτι ἐγὼ ἀγαθός εἰμι … οὕτως ἔσονται οἱ ἔσχατοι πρῶτοι καὶ οἱ πρῶτοι ⸀ἔσχατοι",
+  "gloss": "Comrade, I do you no wrong; did you not agree with me for a denarius? … or is your eye evil because I am good? … So the last will be first and the first last.",
+  "claim": "The householder answers that he does no wrong since the worker agreed to a denarius, that he may do what he wishes with his own, and asks whether the worker's eye is evil because he is good; Jesus concludes that thus the last will be first and the first last.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the householder",
+    "of": "the grumbling worker",
+    "ref": "Matt.20.15",
+    "note": "ὁ ὀφθαλμός σου πονηρός, your eye is evil"
+   },
+   {
+    "evaluator": "the householder",
+    "of": "himself",
+    "ref": "Matt.20.15",
+    "note": "ἐγὼ ἀγαθός εἰμι, I am good"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "justice",
+   "generosity",
+   "reversal"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀδικέω",
+    "gloss": "wrong"
+   },
+   {
+    "lemma": "ἀγαθός",
+    "gloss": "good"
+   },
+   {
+    "lemma": "πονηρός",
+    "gloss": "evil"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable conclusion and application",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἔσονται οἱ ἔσχατοι πρῶτοι καὶ οἱ πρῶτοι ἔσχατοι",
+   "note": "reversal of rank between last and first"
+  },
+  "links": [
+   {
+    "ref": "Matt.19.30",
+    "type": "repetition",
+    "note": "shares ἔσχατοι πρῶτοι / πρῶτοι ἔσχατοι"
+   }
+  ],
+  "divergence": "Many later witnesses add at 20.16 πολλοὶ γάρ εἰσιν κλητοὶ ὀλίγοι δὲ ἐκλεκτοί (cf. Matt.22.14); not in SBLGNT.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.17a",
+  "ref": "Matt.20.17",
+  "end": "Matt.20.19",
+  "heb": "ὁ υἱὸς τοῦ ἀνθρώπου παραδοθήσεται τοῖς ἀρχιερεῦσιν καὶ γραμματεῦσιν, καὶ κατακρινοῦσιν αὐτὸν θανάτῳ … παραδώσουσιν αὐτὸν τοῖς ἔθνεσιν εἰς τὸ ἐμπαῖξαι καὶ μαστιγῶσαι καὶ σταυρῶσαι, καὶ τῇ τρίτῃ ἡμέρᾳ ⸀ἐγερθήσεται",
+  "gloss": "The Son of Man will be handed over to the chief priests and scribes, and they will condemn him to death … they will hand him over to the nations to mock and flog and crucify, and on the third day he will be raised.",
+  "claim": "Going up to Jerusalem, Jesus tells the twelve privately that the Son of Man will be handed over to the chief priests and scribes, condemned to death, handed to the Gentiles to be mocked, flogged and crucified, and raised on the third day.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the twelve disciples, privately",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "death",
+   "crucifixion",
+   "resurrection",
+   "prophecy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παραδίδωμι",
+    "gloss": "hand over"
+   },
+   {
+    "lemma": "σταυρόω",
+    "gloss": "crucify"
+   },
+   {
+    "lemma": "ἐγείρω",
+    "gloss": "raise"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future indicatives in Jesus' speech about the Son of Man"
+  },
+  "setting": "On the road up to Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.16.21",
+    "type": "repetition",
+    "note": "shares ἀρχιερέων καὶ γραμματέων ... τῇ τρίτῃ ἡμέρᾳ ἐγερθῆναι"
+   },
+   {
+    "ref": "Matt.17.23",
+    "type": "repetition",
+    "note": "shares τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται"
+   }
+  ],
+  "divergence": "Variant at 20.19: ἐγερθήσεται / ἀναστήσεται.",
+  "metaCandidate": "Roman crucifixion and flogging practice in Judea (Josephus; Roman sources)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.20a",
+  "ref": "Matt.20.20",
+  "end": "Matt.20.23",
+  "heb": "Εἰπὲ ἵνα καθίσωσιν οὗτοι οἱ δύο υἱοί μου εἷς ἐκ δεξιῶν ⸀σου καὶ εἷς ἐξ εὐωνύμων σου ἐν τῇ βασιλείᾳ σου … Τὸ μὲν ποτήριόν μου ⸀πίεσθε, τὸ δὲ καθίσαι ἐκ δεξιῶν μου καὶ ἐξ ⸀εὐωνύμων οὐκ ἔστιν ⸀ἐμὸν δοῦναι, ἀλλ’ οἷς ἡτοίμασται ὑπὸ τοῦ πατρός μου",
+  "gloss": "Say that these two sons of mine may sit one at your right and one at your left in your kingdom … My cup you will drink, but to sit at my right and at the left is not mine to give, but for those for whom it has been prepared by my Father.",
+  "claim": "The mother of Zebedee's sons asks that her sons sit at Jesus' right and left in his kingdom; Jesus says they do not know what they ask, that they will drink his cup, but that the seats are not his to give and belong to those for whom his Father has prepared them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the mother of Zebedee's sons and her sons",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the petitioners",
+    "ref": "Matt.20.22",
+    "note": "Οὐκ οἴδατε τί αἰτεῖσθε, you do not know what you ask"
+   }
+  ],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "kingdom",
+   "cup",
+   "father"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ποτήριον",
+    "gloss": "cup"
+   },
+   {
+    "lemma": "ἑτοιμάζω",
+    "gloss": "prepare"
+   },
+   {
+    "lemma": "πατήρ",
+    "gloss": "father"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "On the way to Jerusalem",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα καθίσωσιν οὗτοι οἱ δύο υἱοί μου",
+    "gloss": "that these two sons of mine may sit",
+    "class": "content",
+    "who": "the mother of Zebedee's sons"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.24a",
+  "ref": "Matt.20.24",
+  "end": "Matt.20.28",
+  "heb": "ὃς ⸀ἂν θέλῃ ἐν ὑμῖν μέγας γενέσθαι ἔσται ὑμῶν διάκονος … ὃς ⸀ἂν θέλῃ ἐν ὑμῖν εἶναι πρῶτος ⸀ἔσται ὑμῶν δοῦλος … ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν",
+  "gloss": "Whoever wishes to become great among you will be your servant … whoever wishes to be first among you will be your slave … the Son of Man did not come to be served but to serve and to give his life a ransom in place of many.",
+  "claim": "The ten are indignant at the two brothers; Jesus contrasts the rulers of the nations who lord it over them with his followers, among whom the one who would be great must be servant and the first a slave, as the Son of Man came not to be served but to serve and give his life as a ransom for many.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the twelve",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the ten",
+    "ref": "Matt.20.24",
+    "note": "ἠγανάκτησαν, were indignant"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "rulers of the nations",
+    "ref": "Matt.20.25",
+    "note": "κατακυριεύουσιν ... κατεξουσιάζουσιν, they lord it and exercise authority over them"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "service",
+   "ransom",
+   "greatness",
+   "rule"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διάκονος",
+    "gloss": "servant"
+   },
+   {
+    "lemma": "λύτρον",
+    "gloss": "ransom"
+   },
+   {
+    "lemma": "ψυχή",
+    "gloss": "life"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Among the twelve after the request",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν",
+    "gloss": "did not come to be served but to serve and to give his life as a ransom for many",
+    "class": "purpose",
+    "who": "the Son of Man"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὃς ἂν θέλῃ ἐν ὑμῖν μέγας γενέσθαι ἔσται ὑμῶν διάκονος",
+   "note": "greatness and being first among the disciples are tied to being servant and slave"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.20.29a",
+  "ref": "Matt.20.29",
+  "end": "Matt.20.34",
+  "heb": "Κύριε, ἐλέησον ἡμᾶς⸃, ⸀υἱὸς Δαυίδ … ὁ δὲ ὄχλος ἐπετίμησεν αὐτοῖς ἵνα σιωπήσωσιν … Κύριε, ἵνα ⸂ἀνοιγῶσιν οἱ ὀφθαλμοὶ ἡμῶν … σπλαγχνισθεὶς δὲ ὁ Ἰησοῦς ἥψατο τῶν ⸀ὀμμάτων αὐτῶν, καὶ εὐθέως ⸀ἀνέβλεψαν",
+  "gloss": "Lord, have mercy on us, son of David … the crowd rebuked them that they should be silent … Lord, that our eyes be opened … moved with compassion, Jesus touched their eyes, and immediately they saw again.",
+  "claim": "The narrator states that as they left Jericho two blind men called Jesus Lord and son of David, the crowd rebuked them to be silent, they asked that their eyes be opened, and Jesus, moved with compassion, touched their eyes; they regained sight and followed him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "two blind men",
+    "of": "Jesus",
+    "ref": "Matt.20.30",
+    "note": "address him as Κύριε and υἱὸς Δαυίδ"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "blindness",
+   "healing",
+   "compassion",
+   "david"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐλεέω",
+    "gloss": "have mercy"
+   },
+   {
+    "lemma": "υἱὸς Δαυίδ",
+    "gloss": "son of David"
+   },
+   {
+    "lemma": "σπλαγχνίζομαι",
+    "gloss": "be moved with compassion"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Departing from Jericho, a large crowd following",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἐπετίμησεν αὐτοῖς ἵνα σιωπήσωσιν",
+    "gloss": "rebuked them that they be silent",
+    "class": "content",
+    "who": "the crowd"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἀνοιγῶσιν οἱ ὀφθαλμοὶ ἡμῶν",
+    "gloss": "that our eyes be opened",
+    "class": "content",
+    "who": "the two blind men"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Jericho (Herodian Jericho excavations)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.1a",
+  "ref": "Matt.21.1",
+  "end": "Matt.21.3",
+  "heb": "εὑρήσετε ὄνον δεδεμένην καὶ πῶλον μετ’ αὐτῆς· λύσαντες ⸀ἀγάγετέ μοι … Ὁ κύριος αὐτῶν χρείαν ἔχει",
+  "gloss": "You will find a donkey tied and a colt with her; untie them and bring them to me … The Lord has need of them.",
+  "claim": "The narrator states that near Jerusalem at Bethphage on the Mount of Olives Jesus sent two disciples, telling them they would find a tied donkey with a colt, to bring them, and to answer any objection that the Lord needs them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "two disciples",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "donkey",
+   "journey"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὄνος",
+    "gloss": "donkey"
+   },
+   {
+    "lemma": "πῶλος",
+    "gloss": "colt"
+   },
+   {
+    "lemma": "κύριος",
+    "gloss": "lord"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Bethphage at the Mount of Olives, approaching Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Location of Bethphage on the Mount of Olives",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.4a",
+  "ref": "Matt.21.4",
+  "end": "Matt.21.5",
+  "heb": "Τοῦτο ⸀δὲ γέγονεν ἵνα πληρωθῇ τὸ ῥηθὲν διὰ τοῦ προφήτου λέγοντος … Εἴπατε τῇ θυγατρὶ Σιών· Ἰδοὺ ὁ βασιλεύς σου ἔρχεταί σοι πραῢς καὶ ἐπιβεβηκὼς ἐπὶ ὄνον καὶ ⸀ἐπὶ πῶλον υἱὸν ὑποζυγίου",
+  "gloss": "This happened so that what was spoken through the prophet might be fulfilled, saying: Say to the daughter of Zion, Look, your king comes to you, gentle and mounted on a donkey and on a colt, son of a beast of burden.",
+  "claim": "The narrator states that this happened to fulfil what was spoken through the prophet: that the daughter of Zion's king comes to her gentle and mounted on a donkey and a colt.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "prophecy",
+   "fulfilment",
+   "kingship",
+   "zion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πληρόω",
+    "gloss": "fulfil"
+   },
+   {
+    "lemma": "βασιλεύς",
+    "gloss": "king"
+   },
+   {
+    "lemma": "πραΰς",
+    "gloss": "gentle"
+   }
+  ],
+  "form": {
+   "label": "fulfilment formula",
+   "criterion": "ἵνα πληρωθῇ τὸ ῥηθὲν διὰ τοῦ προφήτου λέγοντος + quotation"
+  },
+  "setting": "Narrator's comment on the sending for the donkey",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα πληρωθῇ τὸ ῥηθὲν διὰ τοῦ προφήτου",
+    "gloss": "so that what was spoken through the prophet might be fulfilled",
+    "class": "purpose",
+    "who": "unstated agent (divine passive, per narrator)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Zech.9.9",
+    "type": "quotation",
+    "note": "ἰδοὺ ὁ βασιλεύς σου ἔρχεταί σοι πραῢς ... ἐπιβεβηκὼς ἐπὶ ... πῶλον; πραΰς agrees with Greek OT against Hebrew עָנִי; υἱὸν ὑποζυγίου closer to Hebrew בֶּן־אֲתֹנוֹת than Greek OT πῶλον νέον; mixed; unverified"
+   },
+   {
+    "ref": "Isa.62.11",
+    "type": "quotation",
+    "note": "Εἴπατε τῇ θυγατρὶ Σιών; agrees with Greek OT and Hebrew אִמְרוּ לְבַת־צִיּוֹן; unverified"
+   },
+   {
+    "ref": "Matt.1.22",
+    "type": "formula",
+    "note": "shares ἵνα πληρωθῇ τὸ ῥηθὲν ... διὰ τοῦ προφήτου λέγοντος"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The prophet is not named.",
+  "flag": {
+   "reason": "Composite quotation; agreement with Hebrew/Greek OT unverified."
+  }
+ },
+ {
+  "id": "Matt.21.6a",
+  "ref": "Matt.21.6",
+  "end": "Matt.21.9",
+  "heb": "ἤγαγον τὴν ὄνον καὶ τὸν πῶλον, καὶ ἐπέθηκαν ⸀ἐπ’ αὐτῶν τὰ ⸀ἱμάτια, καὶ ἐπεκάθισεν ἐπάνω αὐτῶν … Ὡσαννὰ τῷ υἱῷ Δαυίδ· Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου· Ὡσαννὰ ἐν τοῖς ὑψίστοις",
+  "gloss": "They brought the donkey and the colt, and put on them the garments, and he sat upon them … Hosanna to the son of David; blessed is the one coming in the name of the Lord; Hosanna in the highest.",
+  "claim": "The narrator states that the disciples did as instructed and Jesus sat on the animals, that most of the crowd spread garments and branches on the road, and that the crowds cried Hosanna to the son of David and blessed the one coming in the name of the Lord.",
+  "speaker": {
+   "type": "collective",
+   "name": "the crowds",
+   "mediator": null
+  },
+  "addressee": "Jesus / onlookers",
+  "evaluations": [
+   {
+    "evaluator": "the crowds",
+    "of": "Jesus",
+    "ref": "Matt.21.9",
+    "note": "acclaim him υἱὸς Δαυίδ and ὁ ἐρχόμενος ἐν ὀνόματι κυρίου"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "entry",
+   "hosanna",
+   "david",
+   "crowd"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὡσαννά",
+    "gloss": "hosanna"
+   },
+   {
+    "lemma": "εὐλογέω",
+    "gloss": "bless"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Approach to Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.118.26",
+    "type": "quotation",
+    "note": "Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου; agrees with Greek OT and Hebrew בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה; unverified"
+   },
+   {
+    "ref": "Ps.118.25",
+    "type": "callback",
+    "note": "ὡσαννά transliterates הוֹשִׁיעָה נָּא; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "ἐπάνω αὐτῶν may refer to the garments or to the two animals.",
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.21.10a",
+  "ref": "Matt.21.10",
+  "end": "Matt.21.11",
+  "heb": "ἐσείσθη πᾶσα ἡ πόλις λέγουσα· Τίς ἐστιν οὗτος … Οὗτός ἐστιν ⸂ὁ προφήτης Ἰησοῦς⸃ ὁ ἀπὸ Ναζαρὲθ τῆς Γαλιλαίας",
+  "gloss": "The whole city was shaken, saying, Who is this? … This is the prophet Jesus, the one from Nazareth of Galilee.",
+  "claim": "The narrator states that on his entry the whole city was stirred asking who he was, and the crowds said he was the prophet Jesus from Nazareth of Galilee.",
+  "speaker": {
+   "type": "collective",
+   "name": "the crowds",
+   "mediator": null
+  },
+  "addressee": "the city of Jerusalem",
+  "evaluations": [
+   {
+    "evaluator": "the crowds",
+    "of": "Jesus",
+    "ref": "Matt.21.11",
+    "note": "ὁ προφήτης Ἰησοῦς, the prophet"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "prophet",
+   "city",
+   "identity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σείω",
+    "gloss": "shake"
+   },
+   {
+    "lemma": "προφήτης",
+    "gloss": "prophet"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Entry into Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Nazareth in Galilee (archaeology of first-century Nazareth)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.12a",
+  "ref": "Matt.21.12",
+  "end": "Matt.21.13",
+  "heb": "ἐξέβαλεν πάντας τοὺς πωλοῦντας καὶ ἀγοράζοντας ἐν τῷ ἱερῷ καὶ τὰς τραπέζας τῶν κολλυβιστῶν κατέστρεψεν … Γέγραπται· Ὁ οἶκός μου οἶκος προσευχῆς κληθήσεται, ὑμεῖς δὲ αὐτὸν ⸀ποιεῖτε σπήλαιον λῃστῶν",
+  "gloss": "He drove out all those selling and buying in the temple and overturned the tables of the money-changers … It is written: My house shall be called a house of prayer, but you are making it a cave of robbers.",
+  "claim": "The narrator states that Jesus entered the temple, drove out sellers and buyers, and overturned the tables of money-changers and the seats of dove-sellers; Jesus says it is written that God's house will be called a house of prayer, but they make it a cave of robbers.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "those trading in the temple",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the traders",
+    "ref": "Matt.21.13",
+    "note": "ὑμεῖς δὲ αὐτὸν ποιεῖτε σπήλαιον λῃστῶν"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "temple",
+   "prayer",
+   "commerce"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἱερόν",
+    "gloss": "temple"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "προσευχή",
+    "gloss": "prayer"
+   },
+   {
+    "lemma": "λῃστής",
+    "gloss": "robber"
+   }
+  ],
+  "form": {
+   "label": "narrative with scriptural citation",
+   "criterion": "aorist report + Γέγραπται formula"
+  },
+  "setting": "Jerusalem temple courts",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.56.7",
+    "type": "quotation",
+    "note": "ὁ οἶκός μου οἶκος προσευχῆς κληθήσεται; agrees with Greek OT and Hebrew בֵּיתִי בֵּית־תְּפִלָּה יִקָּרֵא (Matthew omits 'for all the peoples'); unverified"
+   },
+   {
+    "ref": "Jer.7.11",
+    "type": "quotation",
+    "note": "σπήλαιον λῃστῶν; agrees with Greek OT and Hebrew מְעָרַת פָּרִצִים; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Herodian temple courts, money-changers and Tyrian shekels (Josephus; Mishnah Sheqalim; temple excavations)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.21.14a",
+  "ref": "Matt.21.14",
+  "end": "Matt.21.17",
+  "heb": "ἰδόντες δὲ οἱ ἀρχιερεῖς καὶ οἱ γραμματεῖς τὰ θαυμάσια ἃ ἐποίησεν … οὐδέποτε ἀνέγνωτε ὅτι Ἐκ στόματος νηπίων καὶ θηλαζόντων κατηρτίσω αἶνον",
+  "gloss": "The chief priests and the scribes, seeing the wonders which he did … Have you never read, Out of the mouth of infants and nursing babies you have prepared praise?",
+  "claim": "The narrator states that blind and lame came and Jesus healed them in the temple; the chief priests and scribes, seeing the wonders and children crying Hosanna to the son of David, were indignant; Jesus answers from scripture that praise has been prepared from the mouths of infants, and leaves for Bethany.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and scribes",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "chief priests and scribes",
+    "ref": "Matt.21.15",
+    "note": "ἠγανάκτησαν, they were indignant"
+   },
+   {
+    "evaluator": "the children",
+    "of": "Jesus",
+    "ref": "Matt.21.15",
+    "note": "Ὡσαννὰ τῷ υἱῷ Δαυίδ"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "healing",
+   "praise",
+   "child",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θαυμάσιος",
+    "gloss": "wonderful"
+   },
+   {
+    "lemma": "αἶνος",
+    "gloss": "praise"
+   },
+   {
+    "lemma": "ἀναγινώσκω",
+    "gloss": "read"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Jerusalem temple; then Bethany for the night",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.8.3",
+    "type": "quotation",
+    "note": "Ἐκ στόματος νηπίων καὶ θηλαζόντων κατηρτίσω αἶνον; αἶνον agrees with Greek OT against Hebrew יִסַּדְתָּ עֹז (strength); unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.21.18a",
+  "ref": "Matt.21.18",
+  "end": "Matt.21.20",
+  "heb": "οὐδὲν εὗρεν ἐν αὐτῇ εἰ μὴ φύλλα μόνον, καὶ λέγει αὐτῇ· ⸀Μηκέτι ἐκ σοῦ καρπὸς γένηται εἰς τὸν αἰῶνα· καὶ ἐξηράνθη παραχρῆμα ἡ συκῆ",
+  "gloss": "He found nothing on it except leaves only, and says to it, Let no fruit come from you any more forever; and the fig tree withered at once.",
+  "claim": "The narrator states that, hungry on returning to the city in the morning, Jesus found a fig tree with leaves only, said no fruit would come from it forever, and that it withered at once, to the disciples' amazement.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "fig tree",
+   "fruit",
+   "curse"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "συκῆ",
+    "gloss": "fig tree"
+   },
+   {
+    "lemma": "καρπός",
+    "gloss": "fruit"
+   },
+   {
+    "lemma": "ξηραίνω",
+    "gloss": "wither"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Morning, on the road back into Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.21a",
+  "ref": "Matt.21.21",
+  "end": "Matt.21.22",
+  "heb": "ἐὰν ἔχητε πίστιν καὶ μὴ διακριθῆτε, οὐ μόνον τὸ τῆς συκῆς ποιήσετε … πάντα ὅσα ⸀ἂν αἰτήσητε ἐν τῇ προσευχῇ πιστεύοντες λήμψεσθε",
+  "gloss": "If you have faith and do not doubt, not only will you do what was done to the fig tree … all things whatever you ask in prayer, believing, you will receive.",
+  "claim": "Jesus tells the disciples that if they have faith and do not doubt they will not only do the fig-tree deed but even a mountain will be cast into the sea at their word, and that whatever they ask in prayer believing they will receive.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "faith",
+   "prayer",
+   "mountain"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πίστις",
+    "gloss": "faith"
+   },
+   {
+    "lemma": "διακρίνω",
+    "gloss": "doubt"
+   },
+   {
+    "lemma": "αἰτέω",
+    "gloss": "ask"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Same occasion",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.23a",
+  "ref": "Matt.21.23",
+  "end": "Matt.21.27",
+  "heb": "Ἐν ποίᾳ ἐξουσίᾳ ταῦτα ποιεῖς; καὶ τίς σοι ἔδωκεν τὴν ἐξουσίαν ταύτην … τὸ βάπτισμα ⸀τὸ Ἰωάννου πόθεν ἦν; ἐξ οὐρανοῦ ἢ ἐξ ἀνθρώπων … Οὐδὲ ἐγὼ λέγω ὑμῖν ἐν ποίᾳ ἐξουσίᾳ ταῦτα ποιῶ",
+  "gloss": "By what authority do you do these things, and who gave you this authority? … The baptism of John, where was it from? From heaven or from humans? … Neither do I tell you by what authority I do these things.",
+  "claim": "The chief priests and elders ask Jesus by what authority he acts; he asks whether John's baptism was from heaven or from humans; the narrator reports their reasoning and fear of the crowd, who held John a prophet; they say they do not know, and Jesus declines to tell them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and elders of the people",
+  "evaluations": [
+   {
+    "evaluator": "the crowd",
+    "of": "John",
+    "ref": "Matt.21.26",
+    "note": "ὡς προφήτην ἔχουσιν τὸν Ἰωάννην, they hold John as a prophet"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "authority",
+   "baptism",
+   "prophet"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξουσία",
+    "gloss": "authority"
+   },
+   {
+    "lemma": "βάπτισμα",
+    "gloss": "baptism"
+   },
+   {
+    "lemma": "οὐρανός",
+    "gloss": "heaven"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple, while Jesus was teaching",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "John the Baptist (Josephus, Antiquities 18)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.28a",
+  "ref": "Matt.21.28",
+  "end": "Matt.21.32",
+  "heb": "τίς ἐκ τῶν δύο ἐποίησεν τὸ θέλημα τοῦ πατρός … οἱ τελῶναι καὶ αἱ πόρναι προάγουσιν ὑμᾶς εἰς τὴν βασιλείαν τοῦ θεοῦ … ἦλθεν γὰρ ⸂Ἰωάννης πρὸς ὑμᾶς⸃ ἐν ὁδῷ δικαιοσύνης, καὶ οὐκ ἐπιστεύσατε αὐτῷ",
+  "gloss": "Which of the two did the will of the father? … the tax collectors and the prostitutes go ahead of you into the kingdom of God … For John came to you in the way of righteousness, and you did not believe him.",
+  "claim": "Jesus tells of two sons, one who refused but later went to work in the vineyard and one who agreed but did not go; when his hearers say the first did the father's will, he declares that tax collectors and prostitutes go ahead of them into the kingdom of God, because they believed John, who came in the way of righteousness, while the hearers did not repent and believe.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and elders",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the hearers (chief priests and elders)",
+    "ref": "Matt.21.32",
+    "note": "οὐκ ἐπιστεύσατε αὐτῷ ... οὐδὲ μετεμελήθητε"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "John",
+    "ref": "Matt.21.32",
+    "note": "came ἐν ὁδῷ δικαιοσύνης"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "tax collectors and prostitutes",
+    "ref": "Matt.21.32",
+    "note": "ἐπίστευσαν αὐτῷ"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "repentance",
+   "faith",
+   "kingdom",
+   "obedience"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θέλημα",
+    "gloss": "will"
+   },
+   {
+    "lemma": "μεταμέλομαι",
+    "gloss": "change one's mind"
+   },
+   {
+    "lemma": "δικαιοσύνη",
+    "gloss": "righteousness"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Temple, continuing the authority dispute",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οἱ τελῶναι καὶ αἱ πόρναι προάγουσιν ὑμᾶς",
+   "note": "tax collectors and prostitutes precede the hearers into the kingdom"
+  },
+  "links": [],
+  "divergence": "Witnesses differ on the order of the sons in 21.29-31 and on the answer (ὁ πρῶτος / ὁ ὕστερος / ὁ ἔσχατος).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Significant textual variation in the order of the two sons."
+  }
+ },
+ {
+  "id": "Matt.21.33a",
+  "ref": "Matt.21.33",
+  "end": "Matt.21.36",
+  "heb": "Ἄνθρωπος ἦν οἰκοδεσπότης ὅστις ἐφύτευσεν ἀμπελῶνα καὶ φραγμὸν αὐτῷ περιέθηκεν καὶ ὤρυξεν ἐν αὐτῷ ληνὸν καὶ ᾠκοδόμησεν πύργον … ὃν μὲν ἔδειραν, ὃν δὲ ἀπέκτειναν, ὃν δὲ ἐλιθοβόλησαν",
+  "gloss": "There was a man, a householder, who planted a vineyard and put a fence around it and dug a winepress in it and built a tower … one they beat, one they killed, one they stoned.",
+  "claim": "Jesus tells a parable of a householder who planted and equipped a vineyard, leased it to tenants, and sent servants for the fruit; the tenants beat, killed and stoned them, and did the same to a larger second group.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and elders",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "vineyard",
+   "servant",
+   "violence"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀμπελών",
+    "gloss": "vineyard"
+   },
+   {
+    "lemma": "γεωργός",
+    "gloss": "tenant farmer"
+   },
+   {
+    "lemma": "δοῦλος",
+    "gloss": "servant"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Temple, same audience",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.5.2",
+    "type": "repetition",
+    "note": "ἐφύτευσεν ἀμπελῶνα, φραγμὸν περιέθηκεν, ὤρυξεν ληνόν, ᾠκοδόμησεν πύργον; near-verbatim with Greek OT Isa 5.1-2; Hebrew also has tower (מִגְדָּל) and wine vat (יֶקֶב); unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Agreement with Isa 5 wording unverified."
+  }
+ },
+ {
+  "id": "Matt.21.37a",
+  "ref": "Matt.21.37",
+  "end": "Matt.21.41",
+  "heb": "ἀπέστειλεν πρὸς αὐτοὺς τὸν υἱὸν αὐτοῦ λέγων· Ἐντραπήσονται τὸν υἱόν μου … Οὗτός ἐστιν ὁ κληρονόμος· δεῦτε ἀποκτείνωμεν αὐτὸν … Κακοὺς κακῶς ἀπολέσει αὐτούς, καὶ τὸν ἀμπελῶνα ἐκδώσεται ἄλλοις γεωργοῖς",
+  "gloss": "He sent to them his son, saying, They will respect my son … This is the heir; come, let us kill him … Bad men he will badly destroy, and the vineyard he will lease to other farmers.",
+  "claim": "In the parable the owner finally sends his son, whom the tenants kill to seize the inheritance; asked what the owner will do, the hearers answer that he will destroy them and lease the vineyard to others who will render the fruits.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and elders",
+  "evaluations": [
+   {
+    "evaluator": "the hearers",
+    "of": "the tenants",
+    "ref": "Matt.21.41",
+    "note": "Κακοὺς κακῶς, bad men badly"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "son",
+   "inheritance",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "υἱός",
+    "gloss": "son"
+   },
+   {
+    "lemma": "κληρονόμος",
+    "gloss": "heir"
+   },
+   {
+    "lemma": "ἀπόλλυμι",
+    "gloss": "destroy"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable continued; hearers answer",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.21.42a",
+  "ref": "Matt.21.42",
+  "end": "Matt.21.44",
+  "heb": "Οὐδέποτε ἀνέγνωτε ἐν ταῖς γραφαῖς· Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας … ἀρθήσεται ἀφ’ ὑμῶν ἡ βασιλεία τοῦ θεοῦ καὶ δοθήσεται ἔθνει ποιοῦντι τοὺς καρποὺς αὐτῆς",
+  "gloss": "Have you never read in the scriptures: The stone which the builders rejected, this has become the head of the corner … the kingdom of God will be taken from you and given to a nation producing its fruits.",
+  "claim": "Jesus cites the scriptures on the rejected stone that became the head of the corner, the Lord's doing, and declares that therefore the kingdom of God will be taken from his hearers and given to a nation producing its fruits; whoever falls on the stone will be broken.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and elders",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "stone",
+   "scripture",
+   "kingdom",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λίθος",
+    "gloss": "stone"
+   },
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "ἀποδοκιμάζω",
+    "gloss": "reject"
+   },
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Temple, conclusion of the parable",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.118.22",
+    "type": "quotation",
+    "note": "Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες ... παρὰ κυρίου ἐγένετο αὕτη (Ps.118.22-23); agrees verbatim with Greek OT and with Hebrew; unverified"
+   }
+  ],
+  "divergence": "21.44 is bracketed in SBLGNT and absent from some witnesses (e.g. D, 33, Old Latin).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified; 21.44 textually uncertain."
+  }
+ },
+ {
+  "id": "Matt.21.45a",
+  "ref": "Matt.21.45",
+  "end": "Matt.21.46",
+  "heb": "ἔγνωσαν ὅτι περὶ αὐτῶν λέγει … ἐφοβήθησαν τοὺς ὄχλους, ⸂ἐπεὶ εἰς⸃ προφήτην αὐτὸν εἶχον",
+  "gloss": "They knew that he was speaking about them … they feared the crowds, since they held him to be a prophet.",
+  "claim": "The narrator states that the chief priests and Pharisees knew the parables were about them and sought to seize him, but feared the crowds, who held him a prophet.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "the crowds",
+    "of": "Jesus",
+    "ref": "Matt.21.46",
+    "note": "εἰς προφήτην αὐτὸν εἶχον, held him as a prophet"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "prophet",
+   "fear",
+   "crowd"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γινώσκω",
+    "gloss": "know"
+   },
+   {
+    "lemma": "κρατέω",
+    "gloss": "seize"
+   },
+   {
+    "lemma": "προφήτης",
+    "gloss": "prophet"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.1a",
+  "ref": "Matt.22.1",
+  "end": "Matt.22.3",
+  "heb": "Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ βασιλεῖ, ὅστις ἐποίησεν γάμους τῷ υἱῷ αὐτοῦ … καὶ οὐκ ἤθελον ἐλθεῖν",
+  "gloss": "The kingdom of the heavens has been likened to a man, a king, who made a wedding feast for his son … and they did not want to come.",
+  "claim": "Jesus tells a parable likening the kingdom of the heavens to a king who made a wedding feast for his son and sent servants to call the invited, who would not come.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "chief priests and Pharisees (context)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "wedding",
+   "invitation",
+   "kingdom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γάμος",
+    "gloss": "wedding feast"
+   },
+   {
+    "lemma": "καλέω",
+    "gloss": "call, invite"
+   },
+   {
+    "lemma": "βασιλεύς",
+    "gloss": "king"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Temple, continuing",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.4a",
+  "ref": "Matt.22.4",
+  "end": "Matt.22.7",
+  "heb": "Ἰδοὺ τὸ ἄριστόν μου ⸀ἡτοίμακα … οἱ δὲ ἀμελήσαντες ἀπῆλθον … πέμψας τὰ στρατεύματα αὐτοῦ ἀπώλεσεν τοὺς φονεῖς ἐκείνους καὶ τὴν πόλιν αὐτῶν ἐνέπρησεν",
+  "gloss": "Look, I have prepared my meal … but they, disregarding it, went off … sending his troops he destroyed those murderers and set their city on fire.",
+  "claim": "In the parable the king sends more servants announcing the feast is ready; the invited ignore it, others seize and kill the servants; the king in anger sends troops, destroys the murderers and burns their city.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "same audience",
+  "evaluations": [
+   {
+    "evaluator": "Jesus (in the parable)",
+    "of": "those invited",
+    "ref": "Matt.22.7",
+    "note": "called τοὺς φονεῖς ἐκείνους, those murderers"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "invitation",
+   "murder",
+   "wrath",
+   "city"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀμελέω",
+    "gloss": "disregard"
+   },
+   {
+    "lemma": "ὀργίζω",
+    "gloss": "be angry"
+   },
+   {
+    "lemma": "ἐμπίπρημι",
+    "gloss": "set on fire"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable continued",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.8a",
+  "ref": "Matt.22.8",
+  "end": "Matt.22.10",
+  "heb": "Ὁ μὲν γάμος ἕτοιμός ἐστιν, οἱ δὲ κεκλημένοι οὐκ ἦσαν ἄξιοι … συνήγαγον πάντας ⸀οὓς εὗρον, πονηρούς τε καὶ ἀγαθούς",
+  "gloss": "The wedding is ready, but those invited were not worthy … they gathered all whom they found, both bad and good.",
+  "claim": "The king declares the invited unworthy and sends servants to the roads to invite whoever they find; they gather bad and good and the hall is filled.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "same audience",
+  "evaluations": [
+   {
+    "evaluator": "the king (in the parable)",
+    "of": "those invited",
+    "ref": "Matt.22.8",
+    "note": "οὐκ ἦσαν ἄξιοι, they were not worthy"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "invitation",
+   "worthiness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄξιος",
+    "gloss": "worthy"
+   },
+   {
+    "lemma": "συνάγω",
+    "gloss": "gather"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable continued",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.11a",
+  "ref": "Matt.22.11",
+  "end": "Matt.22.14",
+  "heb": "Ἑταῖρε, πῶς εἰσῆλθες ὧδε μὴ ἔχων ἔνδυμα γάμου … ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων … πολλοὶ γάρ εἰσιν κλητοὶ ὀλίγοι δὲ ἐκλεκτοί",
+  "gloss": "Comrade, how did you come in here not having a wedding garment? … there will be the weeping and the grinding of the teeth … For many are called, but few chosen.",
+  "claim": "The king finds a guest without a wedding garment, who is speechless, and has him bound and cast into the outer darkness where there will be weeping and grinding of teeth; Jesus concludes that many are called but few chosen.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "same audience",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "garment",
+   "judgment",
+   "election"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔνδυμα",
+    "gloss": "garment"
+   },
+   {
+    "lemma": "κλητός",
+    "gloss": "called"
+   },
+   {
+    "lemma": "ἐκλεκτός",
+    "gloss": "chosen"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Parable conclusion",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.8.12",
+    "type": "formula",
+    "note": "shares ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων; also Matt.24.51, 25.30"
+   },
+   {
+    "ref": "Matt.25.30",
+    "type": "formula",
+    "note": "shares εἰς τὸ σκότος τὸ ἐξώτερον· ἐκεῖ ἔσται ὁ κλαυθμὸς"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.15a",
+  "ref": "Matt.22.15",
+  "end": "Matt.22.17",
+  "heb": "συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ … οἴδαμεν ὅτι ἀληθὴς εἶ καὶ τὴν ὁδὸν τοῦ θεοῦ ἐν ἀληθείᾳ διδάσκεις … ἔξεστιν δοῦναι κῆνσον Καίσαρι ἢ οὔ",
+  "gloss": "They took counsel how they might trap him in speech … we know that you are true and teach the way of God in truth … is it lawful to give the census-tax to Caesar or not?",
+  "claim": "The narrator states that the Pharisees plotted to trap Jesus in speech and sent their disciples with the Herodians, who praise him as true and impartial and ask whether it is lawful to pay the census tax to Caesar.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "Pharisees' disciples and Herodians",
+    "of": "Jesus",
+    "ref": "Matt.22.16",
+    "note": "ἀληθὴς εἶ ... οὐ γὰρ βλέπεις εἰς πρόσωπον ἀνθρώπων"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "tax",
+   "caesar",
+   "trap"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παγιδεύω",
+    "gloss": "entrap"
+   },
+   {
+    "lemma": "κῆνσος",
+    "gloss": "census tax"
+   },
+   {
+    "lemma": "ἀληθής",
+    "gloss": "true"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί/δέ connectives, third-person report"
+  },
+  "setting": "Temple; Pharisees with the Herodians",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ",
+    "gloss": "in order that they might trap him in speech",
+    "class": "purpose",
+    "who": "the Pharisees"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman provincial census tax in Judea (Josephus on the census of 6 CE; Herodians)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.18a",
+  "ref": "Matt.22.18",
+  "end": "Matt.22.22",
+  "heb": "γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν εἶπεν· Τί με πειράζετε, ὑποκριταί … Τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή … Ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ",
+  "gloss": "Knowing their wickedness, Jesus said, Why do you test me, hypocrites? … Whose is this image and the inscription? … Render then the things of Caesar to Caesar and the things of God to God.",
+  "claim": "Knowing their wickedness, Jesus calls them hypocrites, asks for the coin of the tax, asks whose image and inscription it bears, and on their answer 'Caesar's' says to render to Caesar what is Caesar's and to God what is God's; they marvel and leave.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pharisees' disciples and Herodians",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the questioners",
+    "ref": "Matt.22.18",
+    "note": "τὴν πονηρίαν αὐτῶν, their wickedness"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the questioners",
+    "ref": "Matt.22.18",
+    "note": "ὑποκριταί, hypocrites"
+   }
+  ],
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "topics": [
+   "tax",
+   "caesar",
+   "image",
+   "coin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εἰκών",
+    "gloss": "image"
+   },
+   {
+    "lemma": "ἐπιγραφή",
+    "gloss": "inscription"
+   },
+   {
+    "lemma": "ἀποδίδωμι",
+    "gloss": "render, pay back"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Denarius bearing emperor's image and inscription (Tiberius denarius, numismatics)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.22.23a",
+  "ref": "Matt.22.23",
+  "end": "Matt.22.28",
+  "heb": "Σαδδουκαῖοι, ⸀λέγοντες μὴ εἶναι ἀνάστασιν … Μωϋσῆς εἶπεν· Ἐάν τις ἀποθάνῃ μὴ ἔχων τέκνα, ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα αὐτοῦ καὶ ἀναστήσει σπέρμα τῷ ἀδελφῷ αὐτοῦ … ἐν τῇ ⸂ἀναστάσει οὖν⸃ τίνος τῶν ἑπτὰ ἔσται γυνή",
+  "gloss": "Sadducees, saying there is no resurrection … Moses said: If anyone dies not having children, his brother shall marry his wife and raise up seed for his brother … in the resurrection then, of which of the seven will she be wife?",
+  "claim": "The narrator states that Sadducees, who say there is no resurrection, came to Jesus; they cite Moses' law that a brother should marry a childless dead man's widow and raise offspring, and pose the case of seven brothers and one wife, asking whose wife she will be in the resurrection.",
+  "speaker": {
+   "type": "human",
+   "name": "Sadducees",
+   "mediator": null
+  },
+  "addressee": "Jesus",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "resurrection",
+   "levirate",
+   "marriage"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀνάστασις",
+    "gloss": "resurrection"
+   },
+   {
+    "lemma": "ἐπιγαμβρεύω",
+    "gloss": "marry as brother-in-law"
+   },
+   {
+    "lemma": "σπέρμα",
+    "gloss": "seed, offspring"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple, the same day",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.25.5",
+    "type": "back_reference",
+    "note": "Μωϋσῆς εἶπεν; paraphrase of the levirate law; wording agrees with neither Hebrew nor Greek OT exactly; unverified"
+   },
+   {
+    "ref": "Gen.38.8",
+    "type": "callback",
+    "note": "ἐπιγάμβρευσαι ... ἀνάστησον σπέρμα τῷ ἀδελφῷ σου in Greek OT; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Sadducean denial of resurrection (Josephus, War 2.165; Antiquities 18.16)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.22.29a",
+  "ref": "Matt.22.29",
+  "end": "Matt.22.33",
+  "heb": "Πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ … ἐν γὰρ τῇ ἀναστάσει οὔτε γαμοῦσιν οὔτε ⸀γαμίζονται … οὐκ ἀνέγνωτε τὸ ῥηθὲν ὑμῖν ὑπὸ τοῦ θεοῦ λέγοντος … Ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ; οὐκ ἔστιν ⸂ὁ θεὸς⸃ νεκρῶν ἀλλὰ ζώντων",
+  "gloss": "You go astray, not knowing the scriptures nor the power of God … for in the resurrection they neither marry nor are given in marriage … have you not read what was spoken to you by God, saying: I am the God of Abraham and the God of Isaac and the God of Jacob? He is not God of the dead but of the living.",
+  "claim": "Jesus tells the Sadducees they err, knowing neither the scriptures nor God's power: in the resurrection people do not marry but are like angels in heaven; and he cites God's word to them, 'I am the God of Abraham, Isaac and Jacob', as showing that God is God not of the dead but of the living; the crowds are astonished.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Sadducees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "Sadducees",
+    "ref": "Matt.22.29",
+    "note": "Πλανᾶσθε μὴ εἰδότες τὰς γραφάς, you err"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Jesus' teaching",
+    "ref": "Matt.22.33",
+    "note": "the crowds ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "the_text",
+   "reality"
+  ],
+  "topics": [
+   "resurrection",
+   "scripture",
+   "angel",
+   "patriarch"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "δύναμις",
+    "gloss": "power"
+   },
+   {
+    "lemma": "ἀνάστασις",
+    "gloss": "resurrection"
+   },
+   {
+    "lemma": "ζάω",
+    "gloss": "live"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple; crowds listening",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.3.6",
+    "type": "quotation",
+    "note": "Ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ; agrees with Greek OT (ἐγώ εἰμι ὁ θεὸς τοῦ πατρός σου, θεὸς Αβρααμ...) in substance; Hebrew אָנֹכִי אֱלֹהֵי אָבִיךָ אֱלֹהֵי אַבְרָהָם; Matthew omits 'of your father'; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Speaker of the self-identification is God as quoted by Jesus (τὸ ῥηθὲν ὑπὸ τοῦ θεοῦ).",
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.22.34a",
+  "ref": "Matt.22.34",
+  "end": "Matt.22.40",
+  "heb": "Διδάσκαλε, ποία ἐντολὴ μεγάλη ἐν τῷ νόμῳ … Ἀγαπήσεις κύριον τὸν θεόν σου ἐν ὅλῃ ⸀τῇ καρδίᾳ σου καὶ ἐν ὅλῃ ⸁τῇ ψυχῇ σου καὶ ἐν ὅλῃ τῇ διανοίᾳ σου … αὕτη ἐστὶν ⸂ἡ μεγάλη καὶ πρώτη⸃ ἐντολή … Δευτέρα ⸀δὲ ὁμοία ⸀αὐτῇ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν … ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος ⸂κρέμαται καὶ οἱ προφῆται",
+  "gloss": "Teacher, which commandment is great in the law? … You shall love the Lord your God with all your heart and with all your soul and with all your mind … this is the great and first commandment … a second is like it: you shall love your neighbour as yourself … on these two commandments the whole law hangs, and the prophets.",
+  "claim": "A lawyer among the Pharisees asks, testing Jesus, which commandment is great in the law; Jesus answers that loving the Lord God with all heart, soul and mind is the great and first commandment, that the second, like it, is to love one's neighbour as oneself, and that the whole law and the prophets hang on these two.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "a lawyer of the Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the lawyer",
+    "ref": "Matt.22.35",
+    "note": "πειράζων αὐτόν, testing him"
+   }
+  ],
+  "subject": [
+   "law",
+   "the_text",
+   "god_nature"
+  ],
+  "topics": [
+   "love",
+   "commandment",
+   "law",
+   "neighbour"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐντολή",
+    "gloss": "commandment"
+   },
+   {
+    "lemma": "ἀγαπάω",
+    "gloss": "love"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "κρεμάννυμι",
+    "gloss": "hang"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple; Pharisees gathered after the Sadducees were silenced",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "αὕτη ἐστὶν ἡ μεγάλη καὶ πρώτη ἐντολή. Δευτέρα δὲ ὁμοία αὐτῇ",
+   "note": "love of God is called the great and first commandment, love of neighbour the second, like it; the whole law and prophets hang on the two"
+  },
+  "links": [
+   {
+    "ref": "Deut.6.5",
+    "type": "quotation",
+    "note": "Ἀγαπήσεις κύριον τὸν θεόν σου ἐν ὅλῃ τῇ καρδίᾳ σου ...; triad heart/soul/mind agrees exactly with neither the Hebrew (לֵבָב, נֶפֶשׁ, מְאֹד) nor the Greek OT (καρδία/διάνοια, ψυχή, δύναμις); unverified"
+   },
+   {
+    "ref": "Lev.19.18",
+    "type": "quotation",
+    "note": "Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν; agrees with Greek OT and Hebrew; unverified"
+   },
+   {
+    "ref": "Matt.19.19",
+    "type": "repetition",
+    "note": "shares Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.22.41a",
+  "ref": "Matt.22.41",
+  "end": "Matt.22.46",
+  "heb": "Τί ὑμῖν δοκεῖ περὶ τοῦ χριστοῦ; τίνος υἱός ἐστιν … Πῶς οὖν Δαυὶδ ἐν πνεύματι ⸂καλεῖ αὐτὸν κύριον … Εἶπεν κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ⸀ὑποκάτω τῶν ποδῶν σου … καὶ οὐδεὶς ἐδύνατο ⸂ἀποκριθῆναι αὐτῷ⸃ λόγον",
+  "gloss": "What do you think about the Christ? Whose son is he? … How then does David in the Spirit call him Lord … The Lord said to my Lord, Sit at my right until I put your enemies under your feet … and no one was able to answer him a word.",
+  "claim": "Jesus asks the Pharisees whose son the Christ is; when they say David's, he asks how David, speaking in the Spirit, calls him Lord in the words 'The Lord said to my Lord, sit at my right', and how then he is his son; the narrator states that no one could answer and no one dared question him further.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pharisees",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "messiah",
+   "david",
+   "lordship",
+   "scripture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χριστός",
+    "gloss": "anointed one"
+   },
+   {
+    "lemma": "κύριος",
+    "gloss": "lord"
+   },
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "spirit"
+   }
+  ],
+  "form": {
+   "label": "controversy dialogue",
+   "criterion": "question-and-answer exchange in direct speech"
+  },
+  "setting": "Temple; Pharisees gathered",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.110.1",
+    "type": "quotation",
+    "note": "Εἶπεν κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου; agrees with Greek OT except ὑποκάτω for ὑποπόδιον; Hebrew נְאֻם יְהוָה לַאדֹנִי ... הֲדֹם לְרַגְלֶיךָ; unverified"
+   }
+  ],
+  "divergence": "Variant at 22.44: ὑποκάτω / ὑποπόδιον.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.23.1a",
+  "ref": "Matt.23.1",
+  "end": "Matt.23.3",
+  "heb": "Ἐπὶ τῆς Μωϋσέως καθέδρας ἐκάθισαν οἱ γραμματεῖς καὶ οἱ Φαρισαῖοι … πάντα οὖν ὅσα ⸀ἐὰν εἴπωσιν ὑμῖν ⸂ποιήσατε καὶ τηρεῖτε⸃, κατὰ δὲ τὰ ἔργα αὐτῶν μὴ ποιεῖτε, λέγουσιν γὰρ καὶ οὐ ποιοῦσιν",
+  "gloss": "On the seat of Moses the scribes and the Pharisees have sat … all things therefore whatever they tell you, do and keep, but according to their works do not do, for they say and do not do.",
+  "claim": "Jesus tells the crowds and disciples that the scribes and Pharisees sit on Moses' seat, that they should do and keep whatever these tell them, but not act according to their works, because they say and do not do.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the crowds and his disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.3",
+    "note": "λέγουσιν γὰρ καὶ οὐ ποιοῦσιν, they say and do not do"
+   }
+  ],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "teaching",
+   "hypocrisy",
+   "moses"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καθέδρα",
+    "gloss": "seat"
+   },
+   {
+    "lemma": "τηρέω",
+    "gloss": "keep"
+   },
+   {
+    "lemma": "ἔργον",
+    "gloss": "work"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Jerusalem temple; Jesus speaks to the crowds and his disciples about the scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "'Seat of Moses' (stone seats found in synagogues at Chorazin, Delos, Hammath Tiberias)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.4a",
+  "ref": "Matt.23.4",
+  "end": "Matt.23.7",
+  "heb": "δεσμεύουσιν ⸀δὲ φορτία ⸀βαρέα καὶ ἐπιτιθέασιν ἐπὶ τοὺς ὤμους τῶν ἀνθρώπων … πάντα δὲ τὰ ἔργα αὐτῶν ποιοῦσιν πρὸς τὸ θεαθῆναι τοῖς ἀνθρώποις· πλατύνουσι ⸀γὰρ τὰ φυλακτήρια αὐτῶν καὶ μεγαλύνουσι τὰ ⸀κράσπεδα",
+  "gloss": "They bind heavy burdens and lay them on the shoulders of people … all their works they do in order to be seen by people; for they broaden their phylacteries and enlarge their fringes.",
+  "claim": "Jesus says the scribes and Pharisees bind heavy burdens on others but will not move them with a finger, do all their works to be seen, broaden phylacteries and lengthen fringes, and love first places at dinners and in synagogues, greetings in markets and being called Rabbi.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the crowds and his disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.5",
+    "note": "all their works are done πρὸς τὸ θεαθῆναι"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "hypocrisy",
+   "honour",
+   "phylactery"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φορτίον",
+    "gloss": "burden"
+   },
+   {
+    "lemma": "φυλακτήριον",
+    "gloss": "phylactery"
+   },
+   {
+    "lemma": "κράσπεδον",
+    "gloss": "fringe, tassel"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Jerusalem temple; Jesus speaks to the crowds and his disciples about the scribes and Pharisees",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "πρὸς τὸ θεαθῆναι τοῖς ἀνθρώποις",
+    "gloss": "in order to be seen by people",
+    "class": "purpose",
+    "who": "scribes and Pharisees"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Phylacteries (tefillin) found at Qumran; tassels (tzitzit)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.8a",
+  "ref": "Matt.23.8",
+  "end": "Matt.23.12",
+  "heb": "εἷς γάρ ἐστιν ὑμῶν ὁ ⸀διδάσκαλος, πάντες δὲ ὑμεῖς ἀδελφοί ἐστε … εἷς γάρ ἐστιν ⸂ὑμῶν ὁ πατὴρ⸃ ὁ ⸀οὐράνιος … καθηγητὴς ὑμῶν ἐστιν εἷς⸃ ὁ χριστός … ὁ δὲ μείζων ὑμῶν ἔσται ὑμῶν διάκονος … ὅστις δὲ ὑψώσει ἑαυτὸν ταπεινωθήσεται, καὶ ὅστις ταπεινώσει ἑαυτὸν ⸀ὑψωθήσεται",
+  "gloss": "For one is your teacher, and you are all brothers … for one is your Father, the heavenly one … your instructor is one, the Christ … the greater of you will be your servant … whoever will exalt himself will be humbled, and whoever will humble himself will be exalted.",
+  "claim": "Jesus tells his hearers not to be called Rabbi, father or instructor, because they have one teacher and are all brothers, one Father who is heavenly, and one instructor, the Christ; the greater among them will be their servant, and self-exaltation leads to humbling and self-humbling to exaltation.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the crowds and his disciples",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "topics": [
+   "title",
+   "humility",
+   "brother",
+   "father"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διδάσκαλος",
+    "gloss": "teacher"
+   },
+   {
+    "lemma": "καθηγητής",
+    "gloss": "instructor"
+   },
+   {
+    "lemma": "ταπεινόω",
+    "gloss": "humble"
+   },
+   {
+    "lemma": "ὑψόω",
+    "gloss": "exalt"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Jerusalem temple; Jesus speaks to the crowds and his disciples about the scribes and Pharisees",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὁ δὲ μείζων ὑμῶν ἔσται ὑμῶν διάκονος",
+   "note": "the greater among them is to be their servant; exaltation and humbling reversed"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.13a",
+  "ref": "Matt.23.13",
+  "end": "Matt.23.13",
+  "heb": "Οὐαὶ ⸀δὲ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι κλείετε τὴν βασιλείαν τῶν οὐρανῶν ἔμπροσθεν τῶν ἀνθρώπων",
+  "gloss": "Woe to you, scribes and Pharisees, hypocrites, because you shut the kingdom of the heavens before people.",
+  "claim": "Jesus pronounces woe on the scribes and Pharisees, calling them hypocrites, because they shut the kingdom of the heavens before people, neither entering themselves nor letting those entering go in.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "kingdom",
+   "hypocrisy",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "οὐαί",
+    "gloss": "woe"
+   },
+   {
+    "lemma": "ὑποκριτής",
+    "gloss": "hypocrite"
+   },
+   {
+    "lemma": "κλείω",
+    "gloss": "shut"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "Matt.23.14 (woe on devouring widows' houses) is absent from SBLGNT and from early witnesses; present in later manuscripts, placed before or after 23.13.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.15a",
+  "ref": "Matt.23.15",
+  "end": "Matt.23.15",
+  "heb": "περιάγετε τὴν θάλασσαν καὶ τὴν ξηρὰν ποιῆσαι ἕνα προσήλυτον, καὶ ὅταν γένηται ποιεῖτε αὐτὸν υἱὸν γεέννης διπλότερον ὑμῶν",
+  "gloss": "You travel around the sea and the dry land to make one proselyte, and when he becomes one you make him a son of Gehenna twice more than yourselves.",
+  "claim": "Jesus pronounces woe on the scribes and Pharisees because they cross sea and land to make one proselyte and then make him a son of Gehenna twice as much as themselves.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "proselyte",
+   "gehenna",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προσήλυτος",
+    "gloss": "proselyte"
+   },
+   {
+    "lemma": "γέεννα",
+    "gloss": "Gehenna"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "υἱὸν γεέννης διπλότερον ὑμῶν",
+   "note": "the proselyte is made a son of Gehenna twice more than his teachers"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Jewish proselytism in the first century (Josephus; Roman authors)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.16a",
+  "ref": "Matt.23.16",
+  "end": "Matt.23.19",
+  "heb": "Οὐαὶ ὑμῖν, ὁδηγοὶ τυφλοὶ οἱ λέγοντες· Ὃς ἂν ὀμόσῃ ἐν τῷ ναῷ, οὐδέν ἐστιν … τίς γὰρ μείζων ἐστίν, ὁ χρυσὸς ἢ ὁ ναὸς ὁ ⸀ἁγιάσας τὸν χρυσόν … τί γὰρ μεῖζον, τὸ δῶρον ἢ τὸ θυσιαστήριον τὸ ἁγιάζον τὸ δῶρον",
+  "gloss": "Woe to you, blind guides, who say: Whoever swears by the sanctuary, it is nothing … for which is greater, the gold or the sanctuary that sanctified the gold? … for which is greater, the gift or the altar that sanctifies the gift?",
+  "claim": "Jesus pronounces woe on blind guides who teach that oaths by the sanctuary or the altar are nothing but oaths by its gold or by the gift on it are binding, asking which is greater, the gold or the sanctuary that sanctifies it, the gift or the altar that sanctifies it.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.17",
+    "note": "ὁδηγοὶ τυφλοί; μωροὶ καὶ τυφλοί, blind guides, fools and blind"
+   }
+  ],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "oath",
+   "temple",
+   "altar",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὀμνύω",
+    "gloss": "swear"
+   },
+   {
+    "lemma": "ναός",
+    "gloss": "sanctuary"
+   },
+   {
+    "lemma": "θυσιαστήριον",
+    "gloss": "altar"
+   },
+   {
+    "lemma": "ἁγιάζω",
+    "gloss": "sanctify"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τίς γὰρ μείζων ἐστίν, ὁ χρυσὸς ἢ ὁ ναὸς ὁ ἁγιάσας τὸν χρυσόν",
+   "note": "the sanctuary is implied greater than its gold, and the altar greater than the gift, as that which sanctifies"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.20a",
+  "ref": "Matt.23.20",
+  "end": "Matt.23.22",
+  "heb": "ὁ ὀμόσας ἐν τῷ ναῷ ὀμνύει ἐν αὐτῷ καὶ ἐν τῷ ⸀κατοικοῦντι αὐτόν … ὁ ὀμόσας ἐν τῷ οὐρανῷ ὀμνύει ἐν τῷ θρόνῳ τοῦ θεοῦ καὶ ἐν τῷ καθημένῳ ἐπάνω αὐτοῦ",
+  "gloss": "The one who swore by the sanctuary swears by it and by the one dwelling in it … the one who swore by heaven swears by the throne of God and by the one sitting upon it.",
+  "claim": "Jesus states that one who swears by the altar swears by it and all on it, by the sanctuary swears by it and the one dwelling in it, and by heaven swears by God's throne and the one seated on it.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "topics": [
+   "oath",
+   "temple",
+   "throne",
+   "heaven"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὀμνύω",
+    "gloss": "swear"
+   },
+   {
+    "lemma": "κατοικέω",
+    "gloss": "dwell"
+   },
+   {
+    "lemma": "θρόνος",
+    "gloss": "throne"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "direct speech of Jesus introduced by εἶπεν/λέγει"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "τῷ κατοικοῦντι αὐτόν, the one dwelling in the sanctuary, is not named.",
+  "flag": null
+ },
+ {
+  "id": "Matt.23.23a",
+  "ref": "Matt.23.23",
+  "end": "Matt.23.24",
+  "heb": "ἀποδεκατοῦτε τὸ ἡδύοσμον καὶ τὸ ἄνηθον καὶ τὸ κύμινον, καὶ ἀφήκατε τὰ βαρύτερα τοῦ νόμου, τὴν κρίσιν καὶ ⸂τὸ ἔλεος⸃ καὶ τὴν πίστιν· ⸀ταῦτα ἔδει ποιῆσαι κἀκεῖνα μὴ ⸀ἀφιέναι … οἱ διϋλίζοντες τὸν κώνωπα τὴν δὲ κάμηλον καταπίνοντες",
+  "gloss": "You tithe the mint and the dill and the cumin, and have left the heavier things of the law, judgment and mercy and faithfulness; these it was necessary to do and those not to leave … who strain out the gnat but swallow the camel.",
+  "claim": "Jesus pronounces woe because they tithe mint, dill and cumin but neglect the weightier matters of the law, justice, mercy and faithfulness, which they ought to have done without neglecting the others; they strain a gnat and swallow a camel.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.24",
+    "note": "ὁδηγοὶ τυφλοί, blind guides"
+   }
+  ],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "tithe",
+   "justice",
+   "mercy",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀποδεκατόω",
+    "gloss": "tithe"
+   },
+   {
+    "lemma": "βαρύς",
+    "gloss": "heavy, weighty"
+   },
+   {
+    "lemma": "ἔλεος",
+    "gloss": "mercy"
+   },
+   {
+    "lemma": "κρίσις",
+    "gloss": "judgment, justice"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τὰ βαρύτερα τοῦ νόμου, τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν",
+   "note": "justice, mercy and faithfulness are called the weightier matters of the law compared with tithing herbs, though both are to be done"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.25a",
+  "ref": "Matt.23.25",
+  "end": "Matt.23.26",
+  "heb": "καθαρίζετε τὸ ἔξωθεν τοῦ ποτηρίου καὶ τῆς παροψίδος, ἔσωθεν δὲ γέμουσιν ἐξ ἁρπαγῆς καὶ ⸀ἀκρασίας … καθάρισον πρῶτον τὸ ἐντὸς τοῦ ποτηρίου ⸂καὶ τῆς παροψίδος⸃, ἵνα γένηται καὶ τὸ ἐκτὸς ⸀αὐτοῦ καθαρόν",
+  "gloss": "You clean the outside of the cup and the dish, but inside they are full from plunder and self-indulgence … clean first the inside of the cup and the dish, so that the outside of it also may become clean.",
+  "claim": "Jesus pronounces woe because they clean the outside of cup and dish while inside these are full of plunder and self-indulgence, and tells the blind Pharisee to clean the inside first so that the outside too may be clean.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the Pharisee",
+    "ref": "Matt.23.26",
+    "note": "Φαρισαῖε τυφλέ, blind Pharisee"
+   }
+  ],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "purity",
+   "cup",
+   "greed",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καθαρίζω",
+    "gloss": "cleanse"
+   },
+   {
+    "lemma": "ἁρπαγή",
+    "gloss": "plunder"
+   },
+   {
+    "lemma": "ἀκρασία",
+    "gloss": "self-indulgence"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα γένηται καὶ τὸ ἐκτὸς αὐτοῦ καθαρόν",
+    "gloss": "so that the outside of it also may become clean",
+    "class": "purpose",
+    "who": "the addressee (Pharisee) commanded by Jesus"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "καθάρισον πρῶτον τὸ ἐντός",
+   "note": "the inside is to be cleaned first, before the outside"
+  },
+  "links": [],
+  "divergence": "Variant at 23.25 (ἀκρασίας / ἀδικίας) and at 23.26 (καὶ τῆς παροψίδος omitted in some witnesses).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.27a",
+  "ref": "Matt.23.27",
+  "end": "Matt.23.28",
+  "heb": "παρομοιάζετε τάφοις κεκονιαμένοις, οἵτινες ἔξωθεν μὲν φαίνονται ὡραῖοι ἔσωθεν δὲ γέμουσιν ὀστέων νεκρῶν καὶ πάσης ἀκαθαρσίας … ἔσωθεν δέ ⸂ἐστε μεστοὶ⸃ ὑποκρίσεως καὶ ἀνομίας",
+  "gloss": "You are like whitewashed tombs, which outwardly appear beautiful but inside are full of bones of the dead and of all uncleanness … but inside you are full of hypocrisy and lawlessness.",
+  "claim": "Jesus pronounces woe because they resemble whitewashed tombs, beautiful outside and full of dead bones and uncleanness inside; so they appear righteous to people but are full of hypocrisy and lawlessness within.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "hypocrisy",
+   "tomb",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τάφος",
+    "gloss": "tomb"
+   },
+   {
+    "lemma": "κονιάω",
+    "gloss": "whitewash"
+   },
+   {
+    "lemma": "ἀνομία",
+    "gloss": "lawlessness"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Whitewashing of tombs in Judea (Mishnah Sheqalim 1.1; ossuary-tomb archaeology)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.29a",
+  "ref": "Matt.23.29",
+  "end": "Matt.23.33",
+  "heb": "οἰκοδομεῖτε τοὺς τάφους τῶν προφητῶν καὶ κοσμεῖτε τὰ μνημεῖα τῶν δικαίων … ὥστε μαρτυρεῖτε ἑαυτοῖς ὅτι υἱοί ἐστε τῶν φονευσάντων τοὺς προφήτας … ὄφεις γεννήματα ἐχιδνῶν, πῶς φύγητε ἀπὸ τῆς κρίσεως τῆς γεέννης",
+  "gloss": "You build the tombs of the prophets and adorn the memorials of the righteous … so you testify against yourselves that you are sons of those who murdered the prophets … snakes, offspring of vipers, how will you flee from the judgment of Gehenna?",
+  "claim": "Jesus pronounces woe because they build prophets' tombs and say they would not have shared their fathers' bloodshed, and so testify that they are sons of the prophets' murderers; he tells them to fill up their fathers' measure and asks how they will escape the judgment of Gehenna.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.13",
+    "note": "ὑποκριταί, hypocrites"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "scribes and Pharisees",
+    "ref": "Matt.23.33",
+    "note": "ὄφεις γεννήματα ἐχιδνῶν, snakes, offspring of vipers"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "prophet",
+   "tomb",
+   "murder",
+   "gehenna",
+   "woe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προφήτης",
+    "gloss": "prophet"
+   },
+   {
+    "lemma": "μνημεῖον",
+    "gloss": "memorial, tomb"
+   },
+   {
+    "lemma": "μέτρον",
+    "gloss": "measure"
+   },
+   {
+    "lemma": "γέεννα",
+    "gloss": "Gehenna"
+   }
+  ],
+  "form": {
+   "label": "woe oracle",
+   "criterion": "οὐαὶ ὑμῖν + vocative + ὅτι clause stating the charge"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.3.7",
+    "type": "repetition",
+    "note": "shares γεννήματα ἐχιδνῶν ... φυγεῖν (John's words)"
+   },
+   {
+    "ref": "Matt.12.34",
+    "type": "repetition",
+    "note": "shares γεννήματα ἐχιδνῶν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Monumental tombs in the Kidron valley associated with prophets/righteous (Second Temple funerary architecture)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.23.34a",
+  "ref": "Matt.23.34",
+  "end": "Matt.23.36",
+  "heb": "διὰ τοῦτο ἰδοὺ ἐγὼ ἀποστέλλω πρὸς ὑμᾶς προφήτας καὶ σοφοὺς καὶ γραμματεῖς … ὅπως ἔλθῃ ἐφ’ ὑμᾶς πᾶν αἷμα δίκαιον ἐκχυννόμενον ἐπὶ τῆς γῆς ἀπὸ τοῦ αἵματος Ἅβελ τοῦ δικαίου ἕως τοῦ αἵματος Ζαχαρίου υἱοῦ Βαραχίου, ὃν ἐφονεύσατε μεταξὺ τοῦ ναοῦ καὶ τοῦ θυσιαστηρίου … ἥξει ⸂ταῦτα πάντα⸃ ἐπὶ τὴν γενεὰν ταύτην",
+  "gloss": "Therefore look, I send to you prophets and wise men and scribes … so that there may come upon you all righteous blood being poured out on the earth, from the blood of Abel the righteous to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar … all these things will come upon this generation.",
+  "claim": "Jesus declares that he sends prophets, wise men and scribes whom they will kill, crucify, flog and pursue, so that all righteous blood shed on earth, from Abel to Zechariah son of Barachiah murdered between sanctuary and altar, may come upon them, and that all this will come upon this generation.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "scribes and Pharisees",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "Abel",
+    "ref": "Matt.23.35",
+    "note": "Ἅβελ τοῦ δικαίου, Abel the righteous"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "prophet",
+   "blood",
+   "judgment",
+   "generation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀποστέλλω",
+    "gloss": "send"
+   },
+   {
+    "lemma": "αἷμα",
+    "gloss": "blood"
+   },
+   {
+    "lemma": "δίκαιος",
+    "gloss": "righteous"
+   },
+   {
+    "lemma": "γενεά",
+    "gloss": "generation"
+   }
+  ],
+  "form": {
+   "label": "prophetic judgment speech",
+   "criterion": "διὰ τοῦτο + ἰδοὺ ἐγὼ + present for future, followed by ἀμὴν λέγω ὑμῖν"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως ἔλθῃ ἐφ’ ὑμᾶς πᾶν αἷμα δίκαιον",
+    "gloss": "so that all righteous blood may come upon you",
+    "class": "purpose",
+    "who": "Jesus (the sender), stating why he sends; result reading also possible"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.4.8",
+    "type": "back_reference",
+    "note": "named Abel; Gen 4.10 'the voice of your brother's blood' (קוֹל דְּמֵי אָחִיךָ)"
+   },
+   {
+    "ref": "2Chr.24.21",
+    "type": "back_reference",
+    "note": "Zechariah stoned in the court of the house of YHWH (בַּחֲצַר בֵּית יְהוָה); there son of Jehoiada"
+   },
+   {
+    "ref": "Zech.1.1",
+    "type": "callback",
+    "note": "name Zechariah son of Berechiah (זְכַרְיָה בֶּן־בֶּרֶכְיָה / Greek OT Ζαχαριαν τὸν τοῦ Βαραχιου)"
+   }
+  ],
+  "divergence": "υἱοῦ Βαραχίου is omitted in Codex Sinaiticus (first hand); the parallel Luke 11.51 lacks it.",
+  "metaCandidate": null,
+  "ambiguity": "Which Zechariah is meant is not stated beyond the patronym; the killing place matches 2Chr 24 while the patronym matches Zech 1.1.",
+  "flag": {
+   "reason": "Class of ὅπως (purpose vs result) uncertain; identification of Zechariah son of Barachiah uncertain."
+  }
+ },
+ {
+  "id": "Matt.23.37a",
+  "ref": "Matt.23.37",
+  "end": "Matt.23.39",
+  "heb": "Ἰερουσαλὴμ Ἰερουσαλήμ, ἡ ⸀ἀποκτείνουσα τοὺς προφήτας καὶ λιθοβολοῦσα τοὺς ἀπεσταλμένους πρὸς αὐτήν— ποσάκις ἠθέλησα ἐπισυναγαγεῖν τὰ τέκνα σου … ἰδοὺ ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν ⸀ἔρημος … οὐ μή με ἴδητε ἀπ’ ἄρτι ἕως ἂν εἴπητε· Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου",
+  "gloss": "Jerusalem, Jerusalem, the one killing the prophets and stoning those sent to her, how often I wished to gather your children … look, your house is left to you desolate … you will not see me from now until you say, Blessed is the one coming in the name of the Lord.",
+  "claim": "Jesus laments over Jerusalem, which kills the prophets and stones those sent to it, saying how often he wished to gather its children as a hen gathers her brood and they were unwilling; their house is left desolate, and they will not see him until they say 'Blessed is the one coming in the name of the Lord'.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "Jerusalem",
+    "ref": "Matt.23.37",
+    "note": "ἡ ἀποκτείνουσα τοὺς προφήτας ... οὐκ ἠθελήσατε"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "jerusalem",
+   "prophet",
+   "lament",
+   "house"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπισυνάγω",
+    "gloss": "gather together"
+   },
+   {
+    "lemma": "ἔρημος",
+    "gloss": "desolate"
+   },
+   {
+    "lemma": "οἶκος",
+    "gloss": "house"
+   }
+  ],
+  "form": {
+   "label": "lament",
+   "criterion": "double vocative address with participial charge and rhetorical question"
+  },
+  "setting": "Jerusalem temple; woes addressed to scribes and Pharisees",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.118.26",
+    "type": "quotation",
+    "note": "Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου; agrees with Greek OT and Hebrew; unverified"
+   },
+   {
+    "ref": "Matt.21.9",
+    "type": "repetition",
+    "note": "shares Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου"
+   }
+  ],
+  "divergence": "ἔρημος in 23.38 is absent from some witnesses (e.g. B, L).",
+  "metaCandidate": null,
+  "ambiguity": "ὁ οἶκος ὑμῶν may refer to the temple or to the city/people.",
+  "flag": {
+   "reason": "Quotation agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.24.1a",
+  "ref": "Matt.24.1",
+  "end": "Matt.24.2",
+  "heb": "προσῆλθον οἱ μαθηταὶ αὐτοῦ ἐπιδεῖξαι αὐτῷ τὰς οἰκοδομὰς τοῦ ἱεροῦ … οὐ μὴ ἀφεθῇ ὧδε λίθος ἐπὶ λίθον ὃς οὐ καταλυθήσεται",
+  "gloss": "His disciples came to show him the buildings of the temple … there will certainly not be left here stone upon stone which will not be thrown down.",
+  "claim": "The narrator states that as Jesus left the temple the disciples pointed out its buildings; Jesus declares that not one stone will be left on another that will not be thrown down.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "temple",
+   "destruction",
+   "prophecy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "οἰκοδομή",
+    "gloss": "building"
+   },
+   {
+    "lemma": "λίθος",
+    "gloss": "stone"
+   },
+   {
+    "lemma": "καταλύω",
+    "gloss": "throw down"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "ἀμὴν λέγω ὑμῖν + emphatic future negation οὐ μή"
+  },
+  "setting": "Leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Destruction of the Jerusalem temple in 70 CE (Josephus, Jewish War 6-7; Arch of Titus; Herodian stones at the Western Wall)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.24.3a",
+  "ref": "Matt.24.3",
+  "end": "Matt.24.5",
+  "heb": "Εἰπὸν ἡμῖν πότε ταῦτα ἔσται, καὶ τί τὸ σημεῖον τῆς σῆς παρουσίας ⸀καὶ συντελείας τοῦ αἰῶνος … Βλέπετε μή τις ὑμᾶς πλανήσῃ … πολλοὶ γὰρ ἐλεύσονται ἐπὶ τῷ ὀνόματί μου λέγοντες· Ἐγώ εἰμι ὁ χριστός, καὶ πολλοὺς πλανήσουσιν",
+  "gloss": "Tell us when these things will be, and what is the sign of your coming and of the completion of the age … See that no one leads you astray … for many will come in my name saying, I am the Christ, and they will lead many astray.",
+  "claim": "On the Mount of Olives the disciples ask privately when these things will be and what the sign of his coming and of the end of the age is; Jesus warns them not to be led astray, because many will come in his name saying 'I am the Christ' and will mislead many.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "those who will come saying Ἐγώ εἰμι ὁ χριστός",
+    "ref": "Matt.24.5",
+    "note": "πολλοὺς πλανήσουσιν, they will mislead many"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "deception",
+   "messiah",
+   "coming",
+   "age"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παρουσία",
+    "gloss": "coming, presence"
+   },
+   {
+    "lemma": "συντέλεια",
+    "gloss": "completion"
+   },
+   {
+    "lemma": "πλανάω",
+    "gloss": "lead astray"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The ἐγώ εἰμι ὁ χριστός is a claim Jesus attributes to future deceivers, not his own self-identification.",
+  "flag": null
+ },
+ {
+  "id": "Matt.24.6a",
+  "ref": "Matt.24.6",
+  "end": "Matt.24.8",
+  "heb": "μὴ θροεῖσθε· δεῖ ⸀γὰρ γενέσθαι, ἀλλ’ οὔπω ἐστὶν τὸ τέλος … ἐγερθήσεται γὰρ ἔθνος ἐπὶ ἔθνος καὶ βασιλεία ἐπὶ βασιλείαν … πάντα δὲ ταῦτα ἀρχὴ ὠδίνων",
+  "gloss": "Do not be alarmed; for it must happen, but the end is not yet … for nation will rise against nation and kingdom against kingdom … all these things are a beginning of birth pains.",
+  "claim": "Jesus tells the disciples that they will hear of wars but are not to be alarmed, since these must happen but the end is not yet; nation will rise against nation, with famines and earthquakes, and all this is the beginning of birth pains.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "famine",
+   "earthquake",
+   "end"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δεῖ",
+    "gloss": "it is necessary"
+   },
+   {
+    "lemma": "τέλος",
+    "gloss": "end"
+   },
+   {
+    "lemma": "ὠδίν",
+    "gloss": "birth pain"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Dan.2.28",
+    "type": "callback",
+    "note": "δεῖ γενέσθαι (Greek OT Dan 2.28 ἃ δεῖ γενέσθαι); unverified"
+   },
+   {
+    "ref": "Isa.19.2",
+    "type": "callback",
+    "note": "Greek OT πόλις ἐπὶ πόλιν καὶ νομὸς ἐπὶ νομόν; partial structural echo; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Echoes of Dan 2.28 and Isa 19.2 are formal but not certain quotations; unverified."
+  }
+ },
+ {
+  "id": "Matt.24.9a",
+  "ref": "Matt.24.9",
+  "end": "Matt.24.14",
+  "heb": "ἔσεσθε μισούμενοι ὑπὸ πάντων τῶν ἐθνῶν διὰ τὸ ὄνομά μου … ὁ δὲ ὑπομείνας εἰς τέλος οὗτος σωθήσεται … κηρυχθήσεται τοῦτο τὸ εὐαγγέλιον τῆς βασιλείας ἐν ὅλῃ τῇ οἰκουμένῃ εἰς μαρτύριον πᾶσιν τοῖς ἔθνεσιν, καὶ τότε ἥξει τὸ τέλος",
+  "gloss": "You will be hated by all the nations on account of my name … the one who endures to the end, this one will be saved … this gospel of the kingdom will be proclaimed in the whole inhabited world as a testimony to all the nations, and then the end will come.",
+  "claim": "Jesus tells the disciples that they will be handed over, killed and hated by all nations for his name; many will fall away, betray and hate one another, false prophets will mislead many, love will grow cold through lawlessness; the one who endures to the end will be saved, and the gospel of the kingdom will be proclaimed to all nations before the end comes.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "persecution",
+   "endurance",
+   "gospel",
+   "nation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μισέω",
+    "gloss": "hate"
+   },
+   {
+    "lemma": "ὑπομένω",
+    "gloss": "endure"
+   },
+   {
+    "lemma": "εὐαγγέλιον",
+    "gloss": "good news"
+   },
+   {
+    "lemma": "μαρτύριον",
+    "gloss": "testimony"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.10.22",
+    "type": "repetition",
+    "note": "shares ἔσεσθε μισούμενοι ὑπὸ πάντων διὰ τὸ ὄνομά μου· ὁ δὲ ὑπομείνας εἰς τέλος οὗτος σωθήσεται"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.24.15a",
+  "ref": "Matt.24.15",
+  "end": "Matt.24.20",
+  "heb": "Ὅταν οὖν ἴδητε τὸ βδέλυγμα τῆς ἐρημώσεως τὸ ῥηθὲν διὰ Δανιὴλ τοῦ προφήτου ⸀ἑστὸς ἐν τόπῳ ἁγίῳ, ὁ ἀναγινώσκων νοείτω … τότε οἱ ἐν τῇ Ἰουδαίᾳ φευγέτωσαν ⸀ἐπὶ τὰ ὄρη … προσεύχεσθε δὲ ἵνα μὴ γένηται ἡ φυγὴ ὑμῶν χειμῶνος μηδὲ σαββάτῳ",
+  "gloss": "When therefore you see the abomination of desolation, spoken of through Daniel the prophet, standing in a holy place (let the reader understand), then let those in Judea flee to the mountains … pray that your flight may not happen in winter nor on a sabbath.",
+  "claim": "Jesus tells the disciples that when they see the abomination of desolation spoken of through Daniel the prophet standing in a holy place, those in Judea must flee to the mountains without returning for goods or cloak; woe to pregnant and nursing women in those days; they should pray that their flight not be in winter or on a sabbath.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "abomination",
+   "flight",
+   "sabbath",
+   "prophecy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βδέλυγμα",
+    "gloss": "abomination"
+   },
+   {
+    "lemma": "ἐρήμωσις",
+    "gloss": "desolation"
+   },
+   {
+    "lemma": "φεύγω",
+    "gloss": "flee"
+   },
+   {
+    "lemma": "ἀναγινώσκω",
+    "gloss": "read"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ γένηται ἡ φυγὴ ὑμῶν χειμῶνος μηδὲ σαββάτῳ",
+    "gloss": "that your flight may not happen in winter nor on a sabbath",
+    "class": "content",
+    "who": "the disciples (content of their prayer)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Dan.9.27",
+    "type": "back_reference",
+    "note": "τὸ ῥηθὲν διὰ Δανιὴλ τοῦ προφήτου; βδέλυγμα τῶν ἐρημώσεων in Greek OT Dan 9.27; Hebrew שִׁקּוּצִים מְשֹׁמֵם; unverified"
+   },
+   {
+    "ref": "Dan.11.31",
+    "type": "back_reference",
+    "note": "Hebrew הַשִּׁקּוּץ מְשׁוֹמֵם; Greek OT βδέλυγμα ἠφανισμένον / ἐρημώσεως; unverified"
+   },
+   {
+    "ref": "Dan.12.11",
+    "type": "back_reference",
+    "note": "Greek OT τὸ βδέλυγμα τῆς ἐρημώσεως agrees exactly with Matthew; Hebrew שִׁקּוּץ שֹׁמֵם; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Events in the Jerusalem temple and flight of Judean inhabitants 66-70 CE (Josephus; Eusebius on flight to Pella)",
+  "ambiguity": "ὁ ἀναγινώσκων νοείτω may be Jesus' words or the narrator's aside to the reader of the book or of Daniel.",
+  "flag": {
+   "reason": "Speaker of the parenthesis ὁ ἀναγινώσκων νοείτω uncertain; Daniel wording agreement unverified."
+  }
+ },
+ {
+  "id": "Matt.24.21a",
+  "ref": "Matt.24.21",
+  "end": "Matt.24.22",
+  "heb": "ἔσται γὰρ τότε θλῖψις μεγάλη οἵα οὐ γέγονεν ἀπ’ ἀρχῆς κόσμου ἕως τοῦ νῦν οὐδ’ οὐ μὴ γένηται … διὰ δὲ τοὺς ἐκλεκτοὺς κολοβωθήσονται αἱ ἡμέραι ἐκεῖναι",
+  "gloss": "For there will then be a great tribulation such as has not happened from the beginning of the world until now, nor ever will … but on account of the elect those days will be cut short.",
+  "claim": "Jesus says that then there will be a great tribulation unequalled from the beginning of the world until now or ever, and that unless those days were cut short no flesh would be saved, but for the sake of the elect they will be cut short.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "tribulation",
+   "elect"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θλῖψις",
+    "gloss": "tribulation"
+   },
+   {
+    "lemma": "κολοβόω",
+    "gloss": "cut short"
+   },
+   {
+    "lemma": "ἐκλεκτός",
+    "gloss": "chosen"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ δὲ τοὺς ἐκλεκτοὺς κολοβωθήσονται αἱ ἡμέραι ἐκεῖναι",
+    "gloss": "on account of the elect those days will be shortened",
+    "class": "causal",
+    "who": "the unnamed agent of the passive (divine passive)"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "θλῖψις μεγάλη οἵα οὐ γέγονεν ἀπ’ ἀρχῆς κόσμου ἕως τοῦ νῦν οὐδ’ οὐ μὴ γένηται",
+   "note": "the coming tribulation is ranked above every tribulation past and future"
+  },
+  "links": [
+   {
+    "ref": "Dan.12.1",
+    "type": "callback",
+    "note": "θλῖψις οἵα οὐ γέγονεν ... (Theodotion Dan 12.1 θλῖψις οἵα οὐ γέγονεν); Hebrew עֵת צָרָה אֲשֶׁר לֹא־נִהְיְתָה; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Agreement with Dan 12.1 wording unverified."
+  }
+ },
+ {
+  "id": "Matt.24.23a",
+  "ref": "Matt.24.23",
+  "end": "Matt.24.28",
+  "heb": "ἐγερθήσονται γὰρ ψευδόχριστοι καὶ ψευδοπροφῆται, καὶ δώσουσιν σημεῖα μεγάλα καὶ τέρατα ὥστε ⸀πλανῆσαι εἰ δυνατὸν καὶ τοὺς ἐκλεκτούς … ἰδοὺ προείρηκα ὑμῖν … ὥσπερ γὰρ ἡ ἀστραπὴ ἐξέρχεται ἀπὸ ἀνατολῶν καὶ φαίνεται ἕως δυσμῶν, οὕτως ⸀ἔσται ἡ παρουσία τοῦ υἱοῦ τοῦ ἀνθρώπου",
+  "gloss": "For false christs and false prophets will arise, and will give great signs and wonders so as to mislead, if possible, even the elect … look, I have told you beforehand … for as the lightning comes out from the east and shines as far as the west, so will be the coming of the Son of Man.",
+  "claim": "Jesus warns not to believe claims that the Christ is here or there, because false christs and false prophets will give great signs to mislead even the elect if possible; he says he has told them beforehand, and that the coming of the Son of Man will be like lightning from east to west; where the corpse is, the eagles gather.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "false christs and false prophets",
+    "ref": "Matt.24.24",
+    "note": "their signs aim ὥστε πλανῆσαι"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "the_text"
+  ],
+  "topics": [
+   "deception",
+   "sign",
+   "coming",
+   "lightning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ψευδόχριστος",
+    "gloss": "false christ"
+   },
+   {
+    "lemma": "προλέγω",
+    "gloss": "foretell"
+   },
+   {
+    "lemma": "ἀστραπή",
+    "gloss": "lightning"
+   },
+   {
+    "lemma": "παρουσία",
+    "gloss": "coming"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὥστε πλανῆσαι εἰ δυνατὸν καὶ τοὺς ἐκλεκτούς",
+    "gloss": "so as to mislead, if possible, even the elect",
+    "class": "purpose",
+    "who": "false christs and false prophets"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The saying on the corpse and eagles/vultures (24.28) is not applied explicitly.",
+  "flag": null
+ },
+ {
+  "id": "Matt.24.29a",
+  "ref": "Matt.24.29",
+  "end": "Matt.24.31",
+  "heb": "ὁ ἥλιος σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς, καὶ οἱ ἀστέρες πεσοῦνται ἀπὸ τοῦ οὐρανοῦ … κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς καὶ ὄψονται τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ μετὰ δυνάμεως καὶ δόξης πολλῆς … ἀποστελεῖ τοὺς ἀγγέλους αὐτοῦ μετὰ ⸀σάλπιγγος μεγάλης, καὶ ἐπισυνάξουσιν τοὺς ἐκλεκτοὺς αὐτοῦ",
+  "gloss": "The sun will be darkened, and the moon will not give its light, and the stars will fall from heaven … all the tribes of the earth will mourn and will see the Son of Man coming on the clouds of heaven with power and much glory … he will send his angels with a great trumpet, and they will gather his elect.",
+  "claim": "Jesus says that immediately after the tribulation sun and moon will be darkened, stars will fall and the powers of heaven be shaken; the sign of the Son of Man will appear, all tribes of the earth will mourn and see him coming on the clouds with power and glory, and he will send his angels with a great trumpet to gather his elect from the four winds.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "coming",
+   "sky",
+   "angel",
+   "elect"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκοτίζω",
+    "gloss": "darken"
+   },
+   {
+    "lemma": "νεφέλη",
+    "gloss": "cloud"
+   },
+   {
+    "lemma": "σάλπιγξ",
+    "gloss": "trumpet"
+   },
+   {
+    "lemma": "ἐπισυνάγω",
+    "gloss": "gather"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.13.10",
+    "type": "quotation",
+    "note": "sun darkened, moon not giving its light (Greek OT ὁ ἥλιος ... σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φῶς αὐτῆς); Matthew φέγγος; unverified"
+   },
+   {
+    "ref": "Isa.34.4",
+    "type": "callback",
+    "note": "stars falling, powers of heaven (Greek OT πάντα τὰ ἄστρα πεσεῖται); unverified"
+   },
+   {
+    "ref": "Dan.7.13",
+    "type": "quotation",
+    "note": "ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ ... υἱὸς ἀνθρώπου ἐρχόμενος; agrees with Greek OT ἐπὶ τῶν νεφελῶν; Aramaic עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ; unverified"
+   },
+   {
+    "ref": "Zech.12.12",
+    "type": "callback",
+    "note": "κόψονται ... φυλαί (Greek OT Zech 12.12 κόψεται ἡ γῆ κατὰ φυλὰς φυλάς); unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Composite allusions; agreement with Hebrew/Greek OT unverified."
+  }
+ },
+ {
+  "id": "Matt.24.32a",
+  "ref": "Matt.24.32",
+  "end": "Matt.24.35",
+  "heb": "Ἀπὸ δὲ τῆς συκῆς μάθετε τὴν παραβολήν … οὐ μὴ παρέλθῃ ἡ γενεὰ αὕτη ἕως ἂν πάντα ταῦτα γένηται … ὁ οὐρανὸς καὶ ἡ γῆ ⸀παρελεύσεται, οἱ δὲ λόγοι μου οὐ μὴ παρέλθωσιν",
+  "gloss": "From the fig tree learn the parable … this generation will certainly not pass away until all these things happen … heaven and earth will pass away, but my words will certainly not pass away.",
+  "claim": "Jesus tells the disciples to learn from the fig tree that when they see all these things it is near, at the doors; he declares that this generation will not pass away until all these things happen, and that heaven and earth will pass away but his words will not.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "fig tree",
+   "generation",
+   "word"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "συκῆ",
+    "gloss": "fig tree"
+   },
+   {
+    "lemma": "γενεά",
+    "gloss": "generation"
+   },
+   {
+    "lemma": "λόγος",
+    "gloss": "word"
+   },
+   {
+    "lemma": "παρέρχομαι",
+    "gloss": "pass away"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.5.18",
+    "type": "repetition",
+    "note": "shares ἕως ἂν παρέλθῃ ὁ οὐρανὸς καὶ ἡ γῆ ... οὐ μὴ παρέλθῃ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The subject of ἐγγύς ἐστιν (24.33) is unexpressed: 'he' or 'it'. The scope of ἡ γενεὰ αὕτη is not defined.",
+  "flag": null
+ },
+ {
+  "id": "Matt.24.36a",
+  "ref": "Matt.24.36",
+  "end": "Matt.24.36",
+  "heb": "Περὶ δὲ τῆς ἡμέρας ἐκείνης καὶ ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν ⸂οὐδὲ ὁ υἱός⸃, εἰ μὴ ὁ ⸀πατὴρ μόνος",
+  "gloss": "But concerning that day and hour no one knows, not even the angels of the heavens nor the Son, except the Father alone.",
+  "claim": "Jesus states that no one knows that day and hour, not the angels of heaven nor the Son, but the Father alone.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "knowledge",
+   "day",
+   "father",
+   "son"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "οἶδα",
+    "gloss": "know"
+   },
+   {
+    "lemma": "ὥρα",
+    "gloss": "hour"
+   },
+   {
+    "lemma": "πατήρ",
+    "gloss": "father"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "οὐδὲ ὁ υἱός is absent from many witnesses (including the Byzantine tradition); SBLGNT includes it.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Significant textual variant (οὐδὲ ὁ υἱός)."
+  }
+ },
+ {
+  "id": "Matt.24.37a",
+  "ref": "Matt.24.37",
+  "end": "Matt.24.41",
+  "heb": "ὥσπερ ⸀γὰρ αἱ ἡμέραι τοῦ Νῶε, οὕτως ⸀ἔσται ἡ παρουσία τοῦ υἱοῦ τοῦ ἀνθρώπου … ἄχρι ἧς ἡμέρας εἰσῆλθεν Νῶε εἰς τὴν κιβωτόν … εἷς παραλαμβάνεται καὶ ⸁εἷς ἀφίεται",
+  "gloss": "For as the days of Noah, so will be the coming of the Son of Man … until the day Noah entered into the ark … one is taken and one is left.",
+  "claim": "Jesus says the coming of the Son of Man will be like the days of Noah, when people ate, drank and married until Noah entered the ark and did not know until the flood took them all; two will be in a field or grinding at the mill, one taken and one left.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "flood",
+   "noah",
+   "coming"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κατακλυσμός",
+    "gloss": "flood"
+   },
+   {
+    "lemma": "κιβωτός",
+    "gloss": "ark"
+   },
+   {
+    "lemma": "παραλαμβάνω",
+    "gloss": "take along"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.7.7",
+    "type": "back_reference",
+    "note": "εἰσῆλθεν Νῶε εἰς τὴν κιβωτόν; agrees with Greek OT εἰσῆλθεν δὲ Νωε ... εἰς τὴν κιβωτόν and Hebrew וַיָּבֹא נֹחַ ... אֶל־הַתֵּבָה; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether 'taken' or 'left' is the favourable outcome is not stated.",
+  "flag": null
+ },
+ {
+  "id": "Matt.24.42a",
+  "ref": "Matt.24.42",
+  "end": "Matt.24.44",
+  "heb": "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε ποίᾳ ⸀ἡμέρᾳ ὁ κύριος ὑμῶν ἔρχεται … διὰ τοῦτο καὶ ὑμεῖς γίνεσθε ἕτοιμοι, ὅτι ᾗ ⸂οὐ δοκεῖτε ὥρᾳ⸃ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται",
+  "gloss": "Keep awake therefore, because you do not know on what day your Lord comes … for this reason you also be ready, because at an hour you do not think the Son of Man comes.",
+  "claim": "Jesus tells the disciples to keep watch since they do not know the day their Lord comes; as a householder would watch if he knew when the thief came, they must be ready, for the Son of Man comes at an unexpected hour.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "watchfulness",
+   "thief",
+   "coming"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γρηγορέω",
+    "gloss": "keep awake"
+   },
+   {
+    "lemma": "ἕτοιμος",
+    "gloss": "ready"
+   },
+   {
+    "lemma": "κλέπτης",
+    "gloss": "thief"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.24.45a",
+  "ref": "Matt.24.45",
+  "end": "Matt.24.47",
+  "heb": "Τίς ἄρα ἐστὶν ὁ πιστὸς δοῦλος καὶ φρόνιμος … μακάριος ὁ δοῦλος ἐκεῖνος ὃν ἐλθὼν ὁ κύριος αὐτοῦ εὑρήσει ⸂οὕτως ποιοῦντα … ἐπὶ πᾶσιν τοῖς ὑπάρχουσιν αὐτοῦ καταστήσει αὐτόν",
+  "gloss": "Who then is the faithful and prudent servant … blessed is that servant whom his master, when he comes, will find so doing … over all his possessions he will appoint him.",
+  "claim": "Jesus describes the faithful and prudent servant set over the household to give food in season, declares him blessed if found so doing when his master comes, and says the master will set him over all his possessions.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the faithful servant",
+    "ref": "Matt.24.46",
+    "note": "μακάριος, blessed; ὁ πιστὸς δοῦλος καὶ φρόνιμος"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "servant",
+   "faithfulness",
+   "reward"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πιστός",
+    "gloss": "faithful"
+   },
+   {
+    "lemma": "φρόνιμος",
+    "gloss": "prudent"
+   },
+   {
+    "lemma": "μακάριος",
+    "gloss": "blessed"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.24.48a",
+  "ref": "Matt.24.48",
+  "end": "Matt.24.51",
+  "heb": "ἐὰν δὲ εἴπῃ ὁ κακὸς δοῦλος ἐκεῖνος ἐν τῇ καρδίᾳ αὐτοῦ· Χρονίζει ⸂μου ὁ κύριος … καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων",
+  "gloss": "But if that bad servant says in his heart, My master delays … and he will cut him in two and assign his portion with the hypocrites; there will be the weeping and the grinding of the teeth.",
+  "claim": "Jesus says that if the bad servant thinks his master delays and beats his fellow servants and drinks with drunkards, the master will come on an unexpected day, cut him in two and assign him a place with the hypocrites, where there will be weeping and grinding of teeth.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the servant",
+    "ref": "Matt.24.48",
+    "note": "ὁ κακὸς δοῦλος, the bad servant"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "servant",
+   "judgment",
+   "delay"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χρονίζω",
+    "gloss": "delay"
+   },
+   {
+    "lemma": "διχοτομέω",
+    "gloss": "cut in two"
+   },
+   {
+    "lemma": "ὑποκριτής",
+    "gloss": "hypocrite"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, private discourse to the disciples after leaving the temple",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.22.13",
+    "type": "formula",
+    "note": "shares ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "διχοτομήσει may mean literal dismemberment or severe punishment/separation.",
+  "flag": {
+   "reason": "Sense of διχοτομέω here uncertain."
+  }
+ },
+ {
+  "id": "Matt.25.1a",
+  "ref": "Matt.25.1",
+  "end": "Matt.25.5",
+  "heb": "ὁμοιωθήσεται ἡ βασιλεία τῶν οὐρανῶν δέκα παρθένοις … πέντε δὲ ⸂ἐξ αὐτῶν ἦσαν⸃ ⸂μωραὶ καὶ πέντε φρόνιμοι … χρονίζοντος δὲ τοῦ νυμφίου ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον",
+  "gloss": "The kingdom of the heavens will be likened to ten virgins … five of them were foolish and five prudent … while the bridegroom delayed, they all grew drowsy and slept.",
+  "claim": "Jesus likens the kingdom of the heavens to ten virgins going to meet the bridegroom, five foolish who took no oil and five prudent who took oil in flasks; as the bridegroom delayed, all slept.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the five virgins without oil",
+    "ref": "Matt.25.2",
+    "note": "μωραί, foolish"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the five with oil",
+    "ref": "Matt.25.2",
+    "note": "φρόνιμοι, prudent"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "wedding",
+   "lamp",
+   "oil",
+   "readiness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παρθένος",
+    "gloss": "virgin"
+   },
+   {
+    "lemma": "μωρός",
+    "gloss": "foolish"
+   },
+   {
+    "lemma": "φρόνιμος",
+    "gloss": "prudent"
+   },
+   {
+    "lemma": "νυμφίος",
+    "gloss": "bridegroom"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.6a",
+  "ref": "Matt.25.6",
+  "end": "Matt.25.9",
+  "heb": "Ἰδοὺ ὁ ⸀νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν ⸀αὐτοῦ … Δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν, ὅτι αἱ λαμπάδες ἡμῶν σβέννυνται … πορεύεσθε μᾶλλον πρὸς τοὺς πωλοῦντας καὶ ἀγοράσατε ἑαυταῖς",
+  "gloss": "Look, the bridegroom; come out to meet him … Give us some of your oil, because our lamps are going out … go rather to those who sell and buy for yourselves.",
+  "claim": "In the parable a midnight cry announces the bridegroom; the foolish ask the prudent for oil as their lamps go out, and the prudent refuse lest there be not enough and send them to buy.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "lamp",
+   "oil",
+   "readiness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔλαιον",
+    "gloss": "oil"
+   },
+   {
+    "lemma": "λαμπάς",
+    "gloss": "lamp"
+   },
+   {
+    "lemma": "ἀπάντησις",
+    "gloss": "meeting"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.10a",
+  "ref": "Matt.25.10",
+  "end": "Matt.25.13",
+  "heb": "αἱ ἕτοιμοι εἰσῆλθον μετ’ αὐτοῦ εἰς τοὺς γάμους, καὶ ἐκλείσθη ἡ θύρα … Ἀμὴν λέγω ὑμῖν, οὐκ οἶδα ὑμᾶς … γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ⸀ὥραν",
+  "gloss": "The ready ones went in with him into the wedding feast, and the door was shut … Truly I say to you, I do not know you … keep awake therefore, because you do not know the day nor the hour.",
+  "claim": "While the foolish went to buy, the bridegroom came, the ready went in to the feast and the door was shut; to the others' plea he says he does not know them; Jesus concludes that they must keep watch because they know neither the day nor the hour.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "readiness",
+   "door",
+   "watchfulness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἕτοιμος",
+    "gloss": "ready"
+   },
+   {
+    "lemma": "κλείω",
+    "gloss": "shut"
+   },
+   {
+    "lemma": "γρηγορέω",
+    "gloss": "keep awake"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.24.42",
+    "type": "repetition",
+    "note": "shares γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.14a",
+  "ref": "Matt.25.14",
+  "end": "Matt.25.18",
+  "heb": "ἄνθρωπος ἀποδημῶν ἐκάλεσεν τοὺς ἰδίους δούλους καὶ παρέδωκεν αὐτοῖς τὰ ὑπάρχοντα αὐτοῦ … ᾧ μὲν ἔδωκεν πέντε τάλαντα ᾧ δὲ δύο ᾧ δὲ ἕν, ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν … ὤρυξεν ⸀γῆν καὶ ⸀ἔκρυψεν τὸ ἀργύριον τοῦ κυρίου αὐτοῦ",
+  "gloss": "A man going abroad called his own servants and handed over to them his possessions … to one he gave five talents, to another two, to another one, to each according to his own ability … he dug the ground and hid his master's silver.",
+  "claim": "Jesus tells of a man going abroad who entrusts his property to servants, five talents, two and one, each by his ability; the first two trade and double them, the third digs and hides his master's money.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "talent",
+   "servant",
+   "stewardship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τάλαντον",
+    "gloss": "talent"
+   },
+   {
+    "lemma": "δύναμις",
+    "gloss": "ability"
+   },
+   {
+    "lemma": "κρύπτω",
+    "gloss": "hide"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Value of the talent as a monetary unit (Greek and Roman sources)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.19a",
+  "ref": "Matt.25.19",
+  "end": "Matt.25.23",
+  "heb": "Εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου",
+  "gloss": "Well done, good and faithful servant; over a few things you were faithful, over many I will set you; enter into the joy of your master.",
+  "claim": "After a long time the master settles accounts; the servants who doubled five and two talents are each praised as good and faithful, promised charge over much, and bidden to enter their master's joy.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the master (in the parable)",
+    "of": "the first two servants",
+    "ref": "Matt.25.21",
+    "note": "δοῦλε ἀγαθὲ καὶ πιστέ, good and faithful servant"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "talent",
+   "reward",
+   "faithfulness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πιστός",
+    "gloss": "faithful"
+   },
+   {
+    "lemma": "ἀγαθός",
+    "gloss": "good"
+   },
+   {
+    "lemma": "χαρά",
+    "gloss": "joy"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω",
+   "note": "faithfulness over few things leads to charge over many"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.24a",
+  "ref": "Matt.25.24",
+  "end": "Matt.25.30",
+  "heb": "Κύριε, ἔγνων σε ὅτι σκληρὸς εἶ ἄνθρωπος … Πονηρὲ δοῦλε καὶ ὀκνηρέ … τῷ γὰρ ἔχοντι παντὶ δοθήσεται καὶ περισσευθήσεται … τὸν ἀχρεῖον δοῦλον ἐκβάλετε εἰς τὸ σκότος τὸ ἐξώτερον",
+  "gloss": "Master, I knew you that you are a hard man … Wicked and lazy servant … for to everyone who has it will be given and he will have abundance … cast the useless servant into the outer darkness.",
+  "claim": "The servant with one talent says he knew his master was hard and hid the talent out of fear; the master calls him wicked and lazy, says he should have put the money with bankers, orders the talent given to the one with ten, states that to everyone who has more will be given and from the one who has not even what he has will be taken, and orders the useless servant cast into the outer darkness.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the third servant",
+    "of": "the master",
+    "ref": "Matt.25.24",
+    "note": "σκληρὸς εἶ ἄνθρωπος, you are a hard man"
+   },
+   {
+    "evaluator": "the master (in the parable)",
+    "of": "the third servant",
+    "ref": "Matt.25.26",
+    "note": "Πονηρὲ δοῦλε καὶ ὀκνηρέ; τὸν ἀχρεῖον δοῦλον"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "talent",
+   "judgment",
+   "fear",
+   "laziness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκληρός",
+    "gloss": "hard"
+   },
+   {
+    "lemma": "ὀκνηρός",
+    "gloss": "lazy"
+   },
+   {
+    "lemma": "ἀχρεῖος",
+    "gloss": "useless"
+   },
+   {
+    "lemma": "τόκος",
+    "gloss": "interest"
+   }
+  ],
+  "form": {
+   "label": "parable",
+   "criterion": "fictional narrative introduced or framed as comparison (ὁμοία/ὡμοιώθη/παραβολή) told by Jesus"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.13.12",
+    "type": "repetition",
+    "note": "shares ὅστις γὰρ ἔχει, δοθήσεται αὐτῷ καὶ περισσευθήσεται"
+   },
+   {
+    "ref": "Matt.22.13",
+    "type": "formula",
+    "note": "shares εἰς τὸ σκότος τὸ ἐξώτερον· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Banking and interest-bearing deposits with τραπεζῖται in the Roman east",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.31a",
+  "ref": "Matt.25.31",
+  "end": "Matt.25.33",
+  "heb": "Ὅταν δὲ ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου ἐν τῇ δόξῃ αὐτοῦ καὶ πάντες ⸀οἱ ἄγγελοι μετ’ αὐτοῦ, τότε καθίσει ἐπὶ θρόνου δόξης αὐτοῦ … συναχθήσονται ἔμπροσθεν αὐτοῦ πάντα τὰ ἔθνη, καὶ ἀφορίσει αὐτοὺς ἀπ’ ἀλλήλων, ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων",
+  "gloss": "When the Son of Man comes in his glory and all the angels with him, then he will sit on the throne of his glory … all the nations will be gathered before him, and he will separate them from one another, as the shepherd separates the sheep from the goats.",
+  "claim": "Jesus declares that when the Son of Man comes in glory with all the angels he will sit on his glorious throne, all nations will be gathered before him, and he will separate them as a shepherd separates sheep from goats, sheep at his right and goats at his left.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "judgment",
+   "throne",
+   "nation",
+   "shepherd"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "θρόνος",
+    "gloss": "throne"
+   },
+   {
+    "lemma": "ἀφορίζω",
+    "gloss": "separate"
+   },
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Matt.19.28",
+    "type": "repetition",
+    "note": "shares καθίσῃ/καθίσει ... ἐπὶ θρόνου δόξης αὐτοῦ"
+   },
+   {
+    "ref": "Matt.16.27",
+    "type": "repetition",
+    "note": "shares ἔρχεσθαι ἐν τῇ δόξῃ ... μετὰ τῶν ἀγγέλων αὐτοῦ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.34a",
+  "ref": "Matt.25.34",
+  "end": "Matt.25.36",
+  "heb": "Δεῦτε, οἱ εὐλογημένοι τοῦ πατρός μου, κληρονομήσατε τὴν ἡτοιμασμένην ὑμῖν βασιλείαν ἀπὸ καταβολῆς κόσμου … ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν",
+  "gloss": "Come, you blessed of my Father, inherit the kingdom prepared for you from the foundation of the world … for I was hungry and you gave me to eat.",
+  "claim": "Jesus says the king will tell those at his right, the blessed of his Father, to inherit the kingdom prepared for them from the foundation of the world, because when he was hungry, thirsty, a stranger, naked, sick and in prison they fed, gave drink, welcomed, clothed, visited and came to him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the king",
+    "of": "those at his right",
+    "ref": "Matt.25.34",
+    "note": "οἱ εὐλογημένοι τοῦ πατρός μου, blessed of my Father"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "kingdom",
+   "hospitality",
+   "inheritance",
+   "father"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐλογέω",
+    "gloss": "bless"
+   },
+   {
+    "lemma": "κληρονομέω",
+    "gloss": "inherit"
+   },
+   {
+    "lemma": "ἑτοιμάζω",
+    "gloss": "prepare"
+   },
+   {
+    "lemma": "καταβολή",
+    "gloss": "foundation"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν",
+    "gloss": "for I was hungry and you gave me to eat",
+    "class": "causal",
+    "who": "the king, stating why he grants the kingdom"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.37a",
+  "ref": "Matt.25.37",
+  "end": "Matt.25.40",
+  "heb": "Κύριε, πότε σε εἴδομεν πεινῶντα καὶ ἐθρέψαμεν … ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε",
+  "gloss": "Lord, when did we see you hungry and fed you … inasmuch as you did it to one of these my brothers, the least, you did it to me.",
+  "claim": "The righteous ask when they saw him in need and helped; the king answers that whatever they did for one of the least of these his brothers they did for him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "those at the right",
+    "ref": "Matt.25.37",
+    "note": "called οἱ δίκαιοι, the righteous"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "hospitality",
+   "brother",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δίκαιος",
+    "gloss": "righteous"
+   },
+   {
+    "lemma": "ἐλάχιστος",
+    "gloss": "least"
+   },
+   {
+    "lemma": "ἀδελφός",
+    "gloss": "brother"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The scope of 'these my brothers, the least' is not defined in the passage.",
+  "flag": null
+ },
+ {
+  "id": "Matt.25.41a",
+  "ref": "Matt.25.41",
+  "end": "Matt.25.43",
+  "heb": "Πορεύεσθε ἀπ’ ἐμοῦ ⸀οἱ κατηραμένοι εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ … ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν",
+  "gloss": "Go from me, you cursed, into the eternal fire prepared for the devil and his angels … for I was hungry and you did not give me to eat.",
+  "claim": "Jesus says the king will tell those at his left, the cursed, to depart into the eternal fire prepared for the devil and his angels, because they did not feed, give drink, welcome, clothe or visit him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "the king",
+    "of": "those at his left",
+    "ref": "Matt.25.41",
+    "note": "οἱ κατηραμένοι, the cursed"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity",
+   "reality"
+  ],
+  "topics": [
+   "fire",
+   "devil",
+   "curse",
+   "hospitality"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καταράομαι",
+    "gloss": "curse"
+   },
+   {
+    "lemma": "πῦρ",
+    "gloss": "fire"
+   },
+   {
+    "lemma": "διάβολος",
+    "gloss": "devil"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν",
+    "gloss": "for I was hungry and you did not give me to eat",
+    "class": "causal",
+    "who": "the king, stating why he condemns"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Matt.25.44a",
+  "ref": "Matt.25.44",
+  "end": "Matt.25.46",
+  "heb": "Κύριε, πότε σε εἴδομεν πεινῶντα … ἐφ’ ὅσον οὐκ ἐποιήσατε ἑνὶ τούτων τῶν ἐλαχίστων, οὐδὲ ἐμοὶ ἐποιήσατε … καὶ ἀπελεύσονται οὗτοι εἰς κόλασιν αἰώνιον, οἱ δὲ δίκαιοι εἰς ζωὴν αἰώνιον",
+  "gloss": "Lord, when did we see you hungry … inasmuch as you did not do it to one of these least, neither did you do it to me … and these will go away into eternal punishment, but the righteous into eternal life.",
+  "claim": "Those at the left ask when they failed to serve him; the king answers that whatever they did not do for one of the least they did not do for him; Jesus states that these will go into eternal punishment and the righteous into eternal life.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "those at the right",
+    "ref": "Matt.25.46",
+    "note": "οἱ δίκαιοι, the righteous"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "punishment",
+   "eternal life",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κόλασις",
+    "gloss": "punishment"
+   },
+   {
+    "lemma": "αἰώνιος",
+    "gloss": "eternal"
+   },
+   {
+    "lemma": "ζωή",
+    "gloss": "life"
+   }
+  ],
+  "form": {
+   "label": "eschatological discourse",
+   "criterion": "future-tense prediction and imperatives in Jesus' speech about coming events"
+  },
+  "setting": "Mount of Olives, continuing the private discourse to the disciples",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ }
+]

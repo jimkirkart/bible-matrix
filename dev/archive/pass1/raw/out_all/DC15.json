@@ -1,0 +1,4050 @@
+[
+ {
+  "id": "1Macc.15.1a",
+  "ref": "1Macc.15.1",
+  "end": "1Macc.15.2",
+  "heb": "ἀπέστειλεν Ἀντίοχος υἱὸς Δημητρίου τοῦ βασιλέως ἐπιστολὰς ἀπὸ τῶν νήσων τῆς θαλάσσης Σίμωνι ἱερεῖ καὶ ἐθνάρχῃ τῶν Ἰουδαίων … Βασιλεὺς Ἀντίοχος Σίμωνι ἱερεῖ μεγάλῳ καὶ ἐθνάρχῃ καὶ ἔθνει Ἰουδαίων χαίρειν",
+  "gloss": "Antiochus son of Demetrius the king sent letters from the islands of the sea to Simon priest and ethnarch of the Jews … King Antiochus to Simon great priest and ethnarch and to the nation of the Jews, greeting",
+  "claim": "The narrator states that Antiochus son of Demetrius sent letters from the islands to Simon, priest and ethnarch, and to the Jewish nation, and quotes their greeting.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of the book; within the letter, Simon and the Jewish nation",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "letter",
+   "kingship",
+   "priesthood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιστολή",
+    "gloss": "letter"
+   },
+   {
+    "lemma": "ἐθνάρχης",
+    "gloss": "ethnarch"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript (sender, addressee, χαίρειν) embedded in narrative"
+  },
+  "setting": "Seleucid Syria and Judea under Simon the high priest and ethnarch, c. 174-177 of the Seleucid era; narrated for a Judean readership",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Macc.14.47",
+    "type": "callback",
+    "note": "Simon's titles ἀρχιερεὺς … ἐθνάρχης recur from the decree of 1Macc 14"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Seleucid royal correspondence of Antiochus VII Sidetes (c. 139/138 BCE); Josephus, Antiquities 13",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.3a",
+  "ref": "1Macc.15.3",
+  "end": "1Macc.15.4",
+  "heb": "ἐπειδή τινες λοιμοὶ κατεκράτησαν τῆς βασιλείας τῶν πατέρων ἡμῶν, βουλεύομαι δὲ ἀντιποιήσασθαι τῆς βασιλείας, ὅπαως ἀποκαταστήσω αὐτὴν ὡς ἦν τὸ πρότερον … βούλομαι δὲ ἐκβῆναι κατὰ τὴν χώραν, ὅπως μετέλθω τοὺς κατεφθαρκότας τὴν χώραν ἡμῶν καὶ τοὺς ἠρημωκότας πόλεις πολλὰς ἐν τῇ βασιλεία",
+  "gloss": "since certain pestilent men have seized the kingdom of our fathers, and I intend to lay claim to the kingdom, that I may restore it as it was before … and I wish to land in the country, that I may pursue those who have ruined our country and laid waste many cities in the kingdom",
+  "claim": "Antiochus writes that pestilent men have seized his fathers' kingdom and that he has raised troops and warships in order to reclaim it and punish those who ravaged it.",
+  "speaker": {
+   "type": "human",
+   "name": "Antiochus VII (letter)",
+   "mediator": null
+  },
+  "addressee": "Simon and the Jewish nation",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "war",
+   "usurpation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λοιμός",
+    "gloss": "pestilent man"
+   },
+   {
+    "lemma": "ἀποκαθίστημι",
+    "gloss": "restore"
+   }
+  ],
+  "form": {
+   "label": "royal letter",
+   "criterion": "first-person royal discourse within quoted letter"
+  },
+  "setting": "Seleucid Syria and Judea under Simon the high priest and ethnarch, c. 174-177 of the Seleucid era; narrated for a Judean readership",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπαως ἀποκαταστήσω αὐτὴν ὡς ἦν τὸ πρότερον",
+    "gloss": "that I may restore it as it was before",
+    "class": "purpose",
+    "who": "Antiochus"
+   },
+   {
+    "marker": "hopos",
+    "heb": "ὅπως μετέλθω τοὺς κατεφθαρκότας τὴν χώραν ἡμῶν καὶ τοὺς ἠρημωκότας πόλεις πολλὰς ἐν τῇ βασιλεία",
+    "gloss": "that I may pursue those who ruined our land",
+    "class": "purpose",
+    "who": "Antiochus"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Antiochus VII's return against Tryphon (Diodotus); Tryphon's coinage",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ὅπαως in 15.3 is evidently ὅπως; read as purpose clause though the markers file does not list it"
+  }
+ },
+ {
+  "id": "1Macc.15.5a",
+  "ref": "1Macc.15.5",
+  "end": "1Macc.15.9",
+  "heb": "νῦν οὗν ἵστημί σοι πάντα τὰ ἀφαιρέματα ἃ ἀφῆκάν σοι οἱ πρὸ ἐμοῦ βασιλεῖς … ποιῆσαι κόμμα ἴδιον νόμισμα τῆς χώρας σου … Ἰερουσαλὴμ δέ καὶ τὰ ἅγια εἶναι ἐλεύθερα … δοξάσωμέν σε καὶ τὸ ἔθνος σου καὶ τὸ ἱερὸν δόξῃ μεγάλῃ",
+  "gloss": "now therefore I confirm to you all the remissions which the kings before me remitted to you … to make a coinage of your own, money for your country … and Jerusalem and the holy things to be free … we will glorify you and your nation and the temple with great glory",
+  "claim": "Antiochus confirms earlier tax remissions, grants Simon the right to strike his own coinage, declares Jerusalem and the sanctuary free, leaves him his arms and fortresses, remits royal debts for ever, and promises great glory to Simon, the nation and the temple once his kingdom is secured.",
+  "speaker": {
+   "type": "human",
+   "name": "Antiochus VII (letter)",
+   "mediator": null
+  },
+  "addressee": "Simon",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "coinage",
+   "tax",
+   "temple",
+   "freedom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀφαίρεμα",
+    "gloss": "remission"
+   },
+   {
+    "lemma": "κόμμα",
+    "gloss": "coinage"
+   },
+   {
+    "lemma": "ἐλεύθερος",
+    "gloss": "free"
+   }
+  ],
+  "form": {
+   "label": "royal grant",
+   "criterion": "sequence of infinitives and imperatives of concession in a letter"
+  },
+  "setting": "Seleucid Syria and Judea under Simon the high priest and ethnarch, c. 174-177 of the Seleucid era; narrated for a Judean readership",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Macc.10.31",
+    "type": "callback",
+    "note": "Jerusalem declared free (ἐλευθέρα) as in Demetrius I's letter"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Hasmonean coinage (no coins securely attributed to Simon; numismatic evidence bears on the coinage grant)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: τῇ ῆ in 15.9 for τῇ γῇ"
+  }
+ },
+ {
+  "id": "1Macc.15.10a",
+  "ref": "1Macc.15.10",
+  "end": "1Macc.15.14",
+  "heb": "Ἔτους τετάρτου καὶ ἑβδομηκοστοῦ καὶ ἑκατοστοῦ ἐξῆλθεν Ἀντίοχος εἰς τὴν γῆν τῶν πατέρων αὐτοῦ, καὶ συνῆλθον πρὸς αὐτὸν πᾶσαι αἱ δυνάμεις, ὥστε ὀλίγους εἶναι σὺν Τρύφωνι … καὶ σὺν αὐτῷ δώδεκα μυριάδες ἀνδρῶν πολεμιστῶν καὶ ὀκτακισχιλία ἵππος",
+  "gloss": "in the year one hundred seventy-four Antiochus went out into the land of his fathers, and all the forces gathered to him, so that few were with Tryphon … and with him twelve myriads of warriors and eight thousand horse",
+  "claim": "The narrator states that in year 174 Antiochus entered his ancestral land, the forces deserted Tryphon, who fled to Dor by the sea, and Antiochus besieged Dor by land and sea with 120,000 infantry and 8,000 cavalry.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "siege",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Δωρά",
+    "gloss": "Dor"
+   },
+   {
+    "lemma": "μυριάς",
+    "gloss": "myriad"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "Dor on the coast, 174 SE (c. 138 BCE)",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Tel Dor excavations; siege of Dor by Antiochus VII (Josephus, Antiquities 13.223-224)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.15a",
+  "ref": "1Macc.15.15",
+  "end": "1Macc.15.18",
+  "heb": "Καὶ ἦλθεν Νουμήνιος καὶ οἱ παρʼ αὐτοῦ ἐκ Ῥώμης ἔχοντες ἐπιστολὰς τοῖς βασιλεῦσι καὶ ταῖς χώραις, ἐν αἷς ἐγέγραπτο τάδε … Λεύκιος ὕπατος Ῥωμαίων Πτολεμαίῳ βασιλεῖ χαίρειν … οἱ πρεσβευταὶ τῶν Ἰουδαίων ἦλθαν πρὸς ἡμᾶς φίλοι ἡμῶν καὶ σύμμαχοι, ἀνανεούμενοι τὴν ἐξ ἀρχῆς φιλίαν ακὶ συμμαχίαν … ἤνεγκαν δὲ ἀσπίδα χρυσῆν ἀπὸ μνῶν πεντακισχιλίων",
+  "gloss": "and Numenius and those with him came from Rome having letters to the kings and the countries, in which was written thus … Lucius consul of the Romans to King Ptolemy, greeting … the envoys of the Jews came to us, our friends and allies, renewing the friendship and alliance from the beginning … they brought a gold shield of five thousand minas",
+  "claim": "The narrator quotes a letter of Lucius, consul of the Romans, to King Ptolemy stating that Jewish envoys sent by Simon the high priest came renewing the ancient friendship and alliance and brought a gold shield of 5,000 minas.",
+  "speaker": {
+   "type": "human",
+   "name": "Lucius, consul (letter)",
+   "mediator": null
+  },
+  "addressee": "King Ptolemy; readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "alliance",
+   "letter",
+   "rome"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὕπατος",
+    "gloss": "consul"
+   },
+   {
+    "lemma": "συμμαχία",
+    "gloss": "alliance"
+   },
+   {
+    "lemma": "ἀσπίς",
+    "gloss": "shield"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript (sender, addressee, χαίρειν) embedded in narrative"
+  },
+  "setting": "Rome and the eastern kings; letter carried by Numenius",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Macc.14.24",
+    "type": "callback",
+    "note": "Numenius sent to Rome ἔχοντα ἀσπίδα χρυσῆν; 14.24 gives 1,000 minas, here 5,000"
+   },
+   {
+    "ref": "1Macc.8.17",
+    "type": "callback",
+    "note": "φιλία καὶ συμμαχία with Rome renewed"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Roman senatus consultum for the Jews (cf. Josephus, Antiquities 14.145-148); Roman consular lists (Lucius Caecilius Metellus or L. Calpurnius Piso)",
+  "ambiguity": "Which Lucius is meant is not stated; the weight of the shield differs from 1Macc 14.24",
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.19a",
+  "ref": "1Macc.15.19",
+  "end": "1Macc.15.21",
+  "heb": "ἤρεσεν οὖν ἡμῖν γράψαι τοῖς βασιλεῦσιν καὶ ταῖς χώραις, ὅπως μὴ ἐκζητήσωσιν αὐτοῖς κακά, καὶ μὴ πολεμήσωσιν αὐτοὺς καὶ τὰς πόλεις αὐτῶν καὶ τὰς χώρας αὐτῶν, καὶ ἵνα μὴ συμμαχῶσιν τοῖς πολεμοῦσιν αὐτοὺς … παράδοτε αὐτοὺς τῷ Σίμωνι τῷ ἀρχιερεῖ, ὅπως ἐκδικήσει αὐτοὺς κατὰ τὸν νόμον αὐτῶν",
+  "gloss": "it pleased us therefore to write to the kings and the countries, that they not seek evil against them nor war against them … and that they not ally with those warring against them … hand them over to Simon the high priest, that he may punish them according to their law",
+  "claim": "The Roman consul writes that Rome has resolved to forbid kings and countries to harm or war against the Jews or to aid their enemies, accepts the shield, and orders that pestilent fugitives from Judea be handed to Simon to be punished according to Jewish law.",
+  "speaker": {
+   "type": "human",
+   "name": "Lucius, consul (letter)",
+   "mediator": null
+  },
+  "addressee": "King Ptolemy and other kings",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "alliance",
+   "extradition",
+   "law"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐκδικέω",
+    "gloss": "punish"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "λοιμός",
+    "gloss": "pestilent man"
+   }
+  ],
+  "form": {
+   "label": "diplomatic decree",
+   "criterion": "resolution formula ἤρεσεν/ἔδοξεν ἡμῖν with imperative"
+  },
+  "setting": "Roman letter on behalf of the Jews",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως μὴ ἐκζητήσωσιν αὐτοῖς κακά, καὶ μὴ πολεμήσωσιν αὐτοὺς καὶ τὰς πόλεις αὐτῶν καὶ τὰς χώρας αὐτῶν",
+    "gloss": "that they not seek evil for them nor war against them",
+    "class": "negative_purpose",
+    "who": "Roman consul/senate"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ συμμαχῶσιν τοῖς πολεμοῦσιν αὐτοὺς",
+    "gloss": "and that they not ally with those warring against them",
+    "class": "negative_purpose",
+    "who": "Roman consul/senate"
+   },
+   {
+    "marker": "hopos",
+    "heb": "ὅπως ἐκδικήσει αὐτοὺς κατὰ τὸν νόμον αὐτῶν",
+    "gloss": "that he may punish them according to their law",
+    "class": "purpose",
+    "who": "Roman consul"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether ὅπως/ἵνα in 15.19 express purpose of writing or content of the injunction is open; classed as negative purpose",
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.22a",
+  "ref": "1Macc.15.22",
+  "end": "1Macc.15.24",
+  "heb": "καὶ ταὐτὰ ἔγραψεν Δημητρίῳ τῷ βασιλεῖ καὶ Ἀττάλῳ καὶ Ἀράθῃ καὶ Ἀρσάκῃ … τὸ δὲ ἀντίγραφον αὐτῶν ἔγραψεν Σίμωνι τῷ ἀρχιερεῖ",
+  "gloss": "and the same he wrote to Demetrius the king and to Attalus and Arathes and Arsaces … and the copy of them he wrote to Simon the high priest",
+  "claim": "The narrator lists the kings and places to which the same letter was sent (Demetrius, Attalus, Ariarathes, Arsaces, Sampsames, Sparta, Delos, Myndos, Sicyon, Caria, Samos, Pamphylia, Lycia, Halicarnassus, Cos, Side, Aradus, Rhodes, Phaselis, Gortyna, Cnidus, Cyprus, Cyrene) and states a copy was written to Simon.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "letter",
+   "geography",
+   "alliance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀντίγραφον",
+    "gloss": "copy"
+   }
+  ],
+  "form": {
+   "label": "list",
+   "criterion": "enumeration of recipients with εἰς"
+  },
+  "setting": "distribution of the Roman letter",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Hellenistic political geography c. 140-138 BCE (Attalid, Cappadocian, Parthian kings; Delos, Rhodes, Cos inscriptions)",
+  "ambiguity": "Σαμψάκῃ and Ἀράθῃ are unclear name forms (Sampsames? Ariarathes)",
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.25a",
+  "ref": "1Macc.15.25",
+  "end": "1Macc.15.27",
+  "heb": "Ἀντίοχος δὲ ὁ βασιλεὺς παρενέβαλεν ἐπὶ Δωρὰ ἐν τῇ δευτέρᾳ … καὶ ἀπέστειλεν αὐτῷ Σίμων δισχιλίους ἄνδρας ἐκλεκτοὺς συμμαχῆσαι αὐτῷ … καὶ οὐκ ἠβούλετο αὐτὰ δέξασθαι, ἀλλὰ ἠθέτησεν πάντα ὅσα ἐσυνέθετο αὐτῷ τὸ πρότερον, καὶ ἠλλοτριοῦτο αὐτῷ",
+  "gloss": "Antiochus the king encamped against Dor on the second day … and Simon sent him two thousand chosen men to fight with him … and he would not receive them, but set aside all that he had agreed with him before, and was estranged from him",
+  "claim": "The narrator states that while Antiochus besieged Tryphon in Dor, Simon sent 2,000 men with silver, gold and equipment, but Antiochus refused them, broke his former agreements and became hostile.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Antiochus VII",
+    "ref": "1Macc.15.27",
+    "note": "broke all he had previously agreed with Simon"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "alliance",
+   "treachery",
+   "siege"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀθετέω",
+    "gloss": "set aside"
+   },
+   {
+    "lemma": "ἀλλοτριόω",
+    "gloss": "estrange"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "siege of Dor",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "ἐν τῇ δευτέρᾳ (on the second [day]? in the second [year]?) is elliptical",
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.28a",
+  "ref": "1Macc.15.28",
+  "end": "1Macc.15.31",
+  "heb": "Ὑμεῖς κατακρατεῖτε τῆς Ἰόππης καὶ Γαζαρηνῶν καὶ τῆς ἄκρας ἐν Ἰερουσαλήμ, πόλεις τῆς βασιλείας μου … εἰ δὲ μή, δότε ἀντʼ αὐτῶν πεντακόσια τάλαντα ἀργυρίου",
+  "gloss": "you hold Joppa and Gazara and the citadel in Jerusalem, cities of my kingdom … but if not, give in place of them five hundred talents of silver",
+  "claim": "Antiochus, through his friend Athenobius, claims that Joppa, Gazara and the Jerusalem citadel are cities of his kingdom and demands their surrender and tribute or 1,000 talents in all, under threat of war.",
+  "speaker": {
+   "type": "human",
+   "name": "Antiochus VII",
+   "mediator": "Athenobius"
+  },
+  "addressee": "Simon",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "territory",
+   "tribute",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φόρος",
+    "gloss": "tribute"
+   },
+   {
+    "lemma": "τάλαντον",
+    "gloss": "talent"
+   }
+  ],
+  "form": {
+   "label": "embassy speech",
+   "criterion": "direct speech introduced by λέγων"
+  },
+  "setting": "Antiochus' envoy to Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.32a",
+  "ref": "1Macc.15.32",
+  "end": "1Macc.15.35",
+  "heb": "καὶ εἶδεν τὴν δόξαν Σίμωνος καὶ κυλίκιον μετὰ χρυσωμάτων καὶ ἀργυρωμάτων καὶ παράστασιν ἱκανὴν· καὶ ἐξιστάτο … Οὔτε γῆν ἀλλοτρίαν εἰλήφαμεν, οὕτε ἀλλοτρίων κεκρατήκαμεν, ἀλλὰ τῆς κληρονομίας τῶν πατέρων ἡμῶν· ὑπὸ δέ ἐχθρῶν ἡμῶν ἀκρίτως ἔν τινι καιρῷ κατεκρατήθη … τούτων δώσομεν τάλαντα ἑκατόν",
+  "gloss": "and he saw the glory of Simon … and was amazed … neither have we taken foreign land nor ruled over what is others', but the inheritance of our fathers; by our enemies it was wrongly held at a certain time … for these we will give a hundred talents",
+  "claim": "The narrator states that Athenobius was amazed at Simon's splendor; Simon replies that the Jews have taken no foreign land but recovered their fathers' inheritance unjustly seized by enemies, and offers 100 talents for Joppa and Gazara, which had harmed the people.",
+  "speaker": {
+   "type": "human",
+   "name": "Simon",
+   "mediator": null
+  },
+  "addressee": "Athenobius",
+  "evaluations": [
+   {
+    "evaluator": "Simon",
+    "of": "enemies of the Jews",
+    "ref": "1Macc.15.33",
+    "note": "held the ancestral land ἀκρίτως, without just judgment"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "inheritance",
+   "land",
+   "territory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κληρονομία",
+    "gloss": "inheritance"
+   },
+   {
+    "lemma": "ἀλλότριος",
+    "gloss": "foreign"
+   }
+  ],
+  "form": {
+   "label": "diplomatic reply",
+   "criterion": "direct speech answering the demand (ἀποκριθεὶς … εἶπεν)"
+  },
+  "setting": "Jerusalem, Simon's court",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.15.36a",
+  "ref": "1Macc.15.36",
+  "end": "1Macc.15.37",
+  "heb": "καὶ ὠργίσθη ὁ βασιλεὺς ὀργὴν μεγάλην … Γρύφων δὲ ἐμβὰς εἰς πλοῖον ἔφυγεν εἰς Ὀρθωσίαν",
+  "gloss": "and the king was angered with great anger … and Tryphon embarking on a ship fled to Orthosia",
+  "claim": "The narrator states that Athenobius returned in anger and reported to the king, who became greatly enraged, and that Tryphon escaped by ship to Orthosia.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "anger",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὀργίζω",
+    "gloss": "be angry"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "Dor and the Phoenician coast",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: Γρύφων in 15.37 for Τρύφων"
+  }
+ },
+ {
+  "id": "1Macc.15.38a",
+  "ref": "1Macc.15.38",
+  "end": "1Macc.15.41",
+  "heb": "καὶ κατέστησεν ὁ βασιλεὺς τὸν Κενδεβαῖον ἐπιστράτηγον τῆς παραλίας … καὶ ἐνετείλατο αὐτῷ οἰκοδομῆσαι τὴν Κεδρὼν καὶ ὀχυρῶσαι τὰς πόλεις, καὶ ὅπως πολεμῇ τὸν λαόν … ὅπως ἐκπορευόμενοι ἐξοδεύωσιν τὰς ὁδοὺς τῆς Ἰουδαίας, καθὰ συνέταξεν αὐτῷ ὁ βασιλεύς",
+  "gloss": "and the king appointed Kendebaeus commander of the coast … and commanded him to build Kedron and fortify the cities, and that he should make war on the people … that going out they might patrol the roads of Judea, as the king had ordered him",
+  "claim": "The narrator states that the king made Kendebaeus commander of the coast with infantry and cavalry, ordered him to fortify Kedron and make war on the people; Kendebaeus came to Jamnia, raided Judea, built Kedron and stationed troops to patrol Judea's roads.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "fortification",
+   "raid"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιστράτηγος",
+    "gloss": "commander"
+   },
+   {
+    "lemma": "Κεδρών",
+    "gloss": "Kedron"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "Judean coastal plain (Jamnia, Kedron)",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως πολεμῇ τὸν λαόν",
+    "gloss": "that he should make war on the people",
+    "class": "content",
+    "who": "Antiochus VII"
+   },
+   {
+    "marker": "hopos",
+    "heb": "ὅπως ἐκπορευόμενοι ἐξοδεύωσιν τὰς ὁδοὺς τῆς Ἰουδαίας",
+    "gloss": "that going out they might patrol the roads of Judea",
+    "class": "purpose",
+    "who": "Kendebaeus"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: Κεωδεβαῖος in 15.40 for Κενδεβαῖος; ὅπως in 15.39 is coordinated with infinitives after ἐνετείλατο, so read as content of command"
+  }
+ },
+ {
+  "id": "1Macc.16.1a",
+  "ref": "1Macc.16.1",
+  "end": "1Macc.16.3",
+  "heb": "Ἐγὼ καὶ οἱ ἀδελφοί μου καὶ ὁ οἶκος τοῦ πατρός μου ἐπολεμήσαμεν τοὺς πολέμους Ἰσραὴλ ἀπὸ νεότητος ἕως τῆς σήμερον ἡμέρας, καὶ εὐοδώθη ἐν ταῖς χερσὶν ἡμῶν ῥύσασθαι τὸν Ἰσραὴλ πλεονάκις … νῦν δὲ γεγήρακα, καὶ ὑμεῖς δὲ ἐν τῷ ἐλέει ἱκανοί ἐστε ἐν τοῖς ἔτεσιν· γίνεσθε ἀντʼ ἐμοῦ καὶ τοῦ ἀδελφοῦ μου, καὶ ἐξελθόντες ὑπερμαχεῖτε ὑπέρ τοῦ ἔθνους ἡμῶν, ἡ δὲ ἐκ τοῦ οὐρανοῦ βοήθεια ἤτω μεθʼ ὑμῶν",
+  "gloss": "I and my brothers and the house of my father fought the wars of Israel from youth until this day, and it prospered in our hands to deliver Israel many times; but now I have grown old … take the place of me and my brother, and going out fight for our nation, and may the help from heaven be with you",
+  "claim": "Simon, told by John of Kendebaeus' actions, tells his elder sons Judas and John that he and his family fought Israel's wars and often delivered Israel, that he is now old, and charges them to take his and his brother's place, wishing them help from heaven.",
+  "speaker": {
+   "type": "human",
+   "name": "Simon",
+   "mediator": null
+  },
+  "addressee": "his sons Judas and John",
+  "evaluations": [
+   {
+    "evaluator": "Simon",
+    "of": "Simon, his brothers and father's house",
+    "ref": "1Macc.16.2",
+    "note": "fought Israel's wars and delivered Israel many times"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "succession",
+   "war",
+   "old age",
+   "heaven"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βοήθεια",
+    "gloss": "help"
+   },
+   {
+    "lemma": "ῥύομαι",
+    "gloss": "deliver"
+   },
+   {
+    "lemma": "οὐρανός",
+    "gloss": "heaven"
+   }
+  ],
+  "form": {
+   "label": "farewell charge",
+   "criterion": "first-person retrospect followed by imperatives"
+  },
+  "setting": "Judea, 177 SE (c. 135/134 BCE), end of Simon's rule",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τοὺς πρεσβυτέρους",
+   "note": "the two elder sons are singled out"
+  },
+  "links": [
+   {
+    "ref": "1Macc.15.40",
+    "type": "back_reference",
+    "note": "reports ἃ συνετέλει Κενδεβαῖος"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.16.4a",
+  "ref": "1Macc.16.4",
+  "end": "1Macc.16.10",
+  "heb": "καὶ εἶδεν τὸν λαὸν δειλούμενον διαπερᾶσαι τὸν χειμάρρουν, καὶ διεπέρασεν πρῶτος … καὶ ἐτροπώθη Κενδεβαῖος καὶ ἡ παρεμβολὴ αὐτοῦ, καὶ ἔπεσον ἐξ αὐτοῦ τραυματίαι πολλοί … καὶ ἀπέστρεψεν εἰς τὴν Ἰουδαίαν μετʼ εἰρήνης",
+  "gloss": "and he saw the people afraid to cross the torrent, and he crossed first … and Kendebaeus and his camp were routed, and many wounded fell from him … and he returned to Judea in peace",
+  "claim": "The narrator states that John led 20,000 men and cavalry from Modein, crossed the torrent first when the people feared, divided his forces, routed Kendebaeus with trumpets, pursued to Kedron, burned the towers near Azotus killing about 1,000, and returned to Judea in peace, though his brother Judas was wounded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "John",
+    "ref": "1Macc.16.6",
+    "note": "crossed first when the people were afraid"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "courage",
+   "victory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διαπεράω",
+    "gloss": "cross"
+   },
+   {
+    "lemma": "τροπόω",
+    "gloss": "rout"
+   },
+   {
+    "lemma": "σάλπιγξ",
+    "gloss": "trumpet"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "plain near Modein, Kedron and Azotus",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Subject of 16.4-6 (Simon or John) is not named; 16.9-10 makes John the leader",
+  "flag": null
+ },
+ {
+  "id": "1Macc.16.11a",
+  "ref": "1Macc.16.11",
+  "end": "1Macc.16.13",
+  "heb": "Καὶ Πτολεμαῖος ὁ τοῦ Ἀβούβου ἦν καθεσταμένος στρατηγὸς εἰς τὸ πεδίον Ἰεριχώ … ᾖν γὰρ γαμβρὸς τοῦ ἀρχιερέως … καὶ ὑψώθη ἡ καρδία αὐτοῦ, καὶ ἠβουλήθη κατακρατῆσαι τῆς χώρας. καὶ ἐβουλεύετο δόλῳ κατὰ Σίμωνος καὶ κατὰ τῶν υἱῶν αὐτοῦ ἄραι αὐτούς",
+  "gloss": "and Ptolemy son of Abubus was appointed commander over the plain of Jericho … for he was son-in-law of the high priest … and his heart was lifted up, and he wished to seize the country, and plotted by deceit against Simon and his sons to remove them",
+  "claim": "The narrator states that Ptolemy son of Abubus, commander at Jericho, wealthy and son-in-law of the high priest, became proud, sought to rule the land, and plotted treacherously to do away with Simon and his sons.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Ptolemy son of Abubus",
+    "ref": "1Macc.16.13",
+    "note": "his heart was lifted up; he plotted by deceit"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "pride",
+   "treachery",
+   "ambition"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὑψόω",
+    "gloss": "lift up"
+   },
+   {
+    "lemma": "δόλος",
+    "gloss": "deceit"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "plain of Jericho",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.16.14a",
+  "ref": "1Macc.16.14",
+  "end": "1Macc.16.17",
+  "heb": "ἔτους ἑβδόμου καὶ ἑβδομηκοστοῦ καὶ ἑκατοστοῦ ἐν μηνὶ ἑνδεκάτῳ· οὗτος ὁ μὴν Σαβάτ … καὶ ἀπέκτειναν αὐτὸν καὶ τοὺς υἱοὺς αὐτοῦ, καί τινας τῶν παιδαρίων αὐτοῦ … καὶ ἐποίησεν ἀθείαν μεγάλην, καὶ ἀνταπέδωκεν κακὰ ἀντὶ ἀγαθῶν",
+  "gloss": "in the year one hundred seventy-seven, in the eleventh month, this is the month Shebat … and they killed him and his sons and some of his servants … and he committed a great impiety and repaid evil for good",
+  "claim": "The narrator states that while Simon was inspecting the cities he came down to Jericho with Mattathias and Judas in Shebat of year 177; Ptolemy received them with deceit in the fortress Dok, made a great feast, and when they were drunk killed Simon, his sons and some servants, committing great impiety and repaying evil for good.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Ptolemy son of Abubus",
+    "ref": "1Macc.16.17",
+    "note": "committed great impiety and repaid evil for good"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Simon",
+    "ref": "1Macc.16.14",
+    "note": "diligent in inspecting and caring for the cities"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "murder",
+   "treachery",
+   "feast"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀθεΐα",
+    "gloss": "impiety"
+   },
+   {
+    "lemma": "ἀνταποδίδωμι",
+    "gloss": "repay"
+   },
+   {
+    "lemma": "Δώκ",
+    "gloss": "Dok"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "fortress Dok near Jericho, Shebat 177 SE",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.35.12",
+    "type": "callback",
+    "note": "repaying evil for good (ἀνταπεδίδοσάν μοι πονηρὰ ἀντὶ καλῶν in the Greek Psalter); phrase only"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Josephus, Antiquities 13.228-235 and War 1.54-60 (death of Simon, fortress Dagon/Dok)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Link to Ps 35:12 rests on a shared idiom, not certain quotation"
+  }
+ },
+ {
+  "id": "1Macc.16.18a",
+  "ref": "1Macc.16.18",
+  "end": "1Macc.16.20",
+  "heb": "καὶ ἔγραψεν ταῦτα Πτολεμαῖος. καὶ ἀπέστειλεν τῷ βασιλεῖ ὅπως ἀποστείλῃ αὐτῷ δυνάμεις εἰς βοήθειαν, καὶ παραδῷ τὴν Χώραν αὐτῶν καὶ τὰς πόλεις … ὅπως δῷ αὐτοῖς ἀργύριον καὶ χρυσίον καὶ δόματα … καὶ ἑτέρους ἀπέστειλεν καταλαβέσθαι τὴν Ἰερουσαλὴμ καὶ τὸ ὄρος τοῦ ἱεροῦ",
+  "gloss": "and Ptolemy wrote these things and sent to the king that he might send him forces for help and hand over to him their country and cities … that he might give them silver and gold and gifts … and others he sent to seize Jerusalem and the mount of the temple",
+  "claim": "The narrator states that Ptolemy wrote to the king asking for troops and the grant of the country, sent men to Gazara to kill John, wrote to the commanders of thousands offering silver, gold and gifts, and sent others to seize Jerusalem and the temple mount.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "treachery",
+   "bribery",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόμα",
+    "gloss": "gift"
+   },
+   {
+    "lemma": "χιλίαρχος",
+    "gloss": "commander of a thousand"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "aftermath of the murder",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως ἀποστείλῃ αὐτῷ δυνάμεις εἰς βοήθειαν, καὶ παραδῷ τὴν Χώραν αὐτῶν καὶ τὰς πόλεις",
+    "gloss": "that he might send him forces and hand over the country",
+    "class": "purpose",
+    "who": "Ptolemy son of Abubus"
+   },
+   {
+    "marker": "hopos",
+    "heb": "ὅπως δῷ αὐτοῖς ἀργύριον καὶ χρυσίον καὶ δόματα",
+    "gloss": "that he might give them silver, gold and gifts",
+    "class": "purpose",
+    "who": "Ptolemy son of Abubus"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.16.21a",
+  "ref": "1Macc.16.21",
+  "end": "1Macc.16.22",
+  "heb": "ὅτι ἀπώλετο ὁ πατὴρ αὐτοῦ καὶ οἱ ἀδελφοὶ αὐτοῦ, καὶ ὅτι Ἀπέσταλκε καὶ σέ ἀποκτεῖναι … καὶ ἀπέκτεινεν αὐτούς, ἔγνω γὰρ ὅτι ἐζητοῦσαν αὐτὸν ἀπολέσαι",
+  "gloss": "that his father and his brothers had perished, and that he has sent to kill you too … and he killed them, for he knew that they sought to destroy him",
+  "claim": "The narrator states that a runner forewarned John at Gazara of the deaths and of the plot against him, and John seized and killed the men sent to kill him, knowing their intent.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "warning",
+   "murder"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προτρέχω",
+    "gloss": "run ahead"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with καί"
+  },
+  "setting": "Gazara",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "1Macc.16.23a",
+  "ref": "1Macc.16.23",
+  "end": "1Macc.16.24",
+  "heb": "Καὶ τὰ λοιπὰ τῶν λόγων Ἰωάννου καὶ τῶν πολέμων αὐτοῦ καὶ τῶν ἀνδραγαθιῶν αὐτοῦ ὧν ἠνδραγάθησεν καὶ τῆς οἰκοδομῆς τῶν τειχέων ὧν ᾠκοδόμησεν καὶ τῶν πράξεων αὐτοῦ … ἰδοὺ ταῦτα γέγραπται ἐπὶ βιβλίου ἡμερῶν ἀρχιερωσύνης αὐτοῦ, ἀφʼ οὗ ἐγενήθη ἀρχιερεὺς μετὰ τὸν πατέρα αὐτοῦ",
+  "gloss": "and the rest of the words of John and of his wars and of his brave deeds which he did, and of the building of the walls which he built, and of his acts … behold, these are written in the book of the days of his high priesthood, from when he became high priest after his father",
+  "claim": "The narrator states that the rest of John's deeds, wars, valor and wall-building are written in the book of the days of his high priesthood, from when he succeeded his father as high priest.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "book",
+   "high priesthood",
+   "record"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "ἀρχιερωσύνη",
+    "gloss": "high priesthood"
+   }
+  ],
+  "form": {
+   "label": "closing source formula",
+   "criterion": "concluding regnal formula τὰ λοιπὰ τῶν λόγων … ἰδοὺ γέγραπται ἐπὶ βιβλίου"
+  },
+  "setting": "close of the book; John Hyrcanus high priest",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Kgs.11.41",
+    "type": "formula",
+    "note": "regnal formula 'the rest of the words of … are they not written in the book of the acts/days' (ויתר דברי … כתובים על ספר)"
+   },
+   {
+    "ref": "2Kgs.20.20",
+    "type": "formula",
+    "note": "same closing source formula"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Josephus on John Hyrcanus (Antiquities 13); implies composition after Hyrcanus' accession (134 BCE)",
+  "ambiguity": "Whether the 'book of the days of his high priesthood' is extant or known otherwise is not stated",
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.1a",
+  "ref": "2Macc.1.1",
+  "end": "2Macc.1.6",
+  "heb": "ἀδελφοῖς τοῖς κατʼ Αἴγυπτον Ἰουδαίοις χαίρειν … καὶ μνησθῆναι τῆς διαθήκης αὐτοῦ τῆς πρὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακὼβ τῶν δούλων αὐτοῦ τῶν πιστῶν … καὶ δώῃ ὑμῖν καρδίαν πᾶσιν εἰς τὸ σέβεσθαι αὐτὸν καὶ ποιεῖν αὐτοῦ τὰ θελήματα καρδίᾳ μεγάλῃ καὶ ψυχῇ βουλομένῃ … Καὶ νῦν ὧδέ ἐσμεν προσευχόμενοι περὶ ὑμῶν",
+  "gloss": "to the brothers, the Jews in Egypt, greeting … and may he remember his covenant with Abraham and Isaac and Jacob his faithful servants … and may he give you all a heart to worship him and do his will with a great heart and a willing soul … and now we are here praying for you",
+  "claim": "The Jews of Jerusalem and Judea greet their brothers in Egypt and pray that God do them good, remember his covenant with Abraham, Isaac and Jacob, give them a heart to worship him and do his will, open their hearts to his law, hear their prayers, be reconciled and not forsake them in an evil time.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Jerusalem",
+    "of": "Abraham, Isaac and Jacob",
+    "ref": "2Macc.1.2",
+    "note": "God's faithful servants"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "the_text"
+  ],
+  "topics": [
+   "covenant",
+   "prayer",
+   "law",
+   "letter"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διαθήκη",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "καταλλάσσω",
+    "gloss": "reconcile"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript and body (χαίρειν, wishes, first-person plural senders)"
+  },
+  "setting": "first festal letter from the Jews of Jerusalem and Judea to the Jews in Egypt, dated in the reign of Demetrius",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.2.24",
+    "type": "callback",
+    "note": "God remembering τῆς διαθήκης αὐτοῦ τῆς πρὸς Αβρααμ καὶ Ισαακ καὶ Ιακωβ (Hebrew את בריתו את אברהם את יצחק ואת יעקב)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Jewish community of Egypt (Leontopolis temple; Elephantine-type festal correspondence)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: initial 'A ΤΟΙΣ' in 1.1 carries a stray Latin letter"
+  }
+ },
+ {
+  "id": "2Macc.1.7a",
+  "ref": "2Macc.1.7",
+  "end": "2Macc.1.8",
+  "heb": "βασιλεύοντος Δημητρίου, ἔτους ἐκατοστοῦ ἑξηκοστοῦ ἐνάτου, ἡμεῖς οἱ Ἰουδαῖοι γεγράφαμεν ὑμῖν … ἀφʼ οὖ ἀπέστη Ἰάσων καὶ οἱ μετ᾿ αὐτοῦ ἀπὸ τῆς ἁγίας γῆς καὶ τῆς βασιλείας … καὶ ἐδεήθημεν τοῦ κυρίου καὶ εἰσηκούσθημεν",
+  "gloss": "in the reign of Demetrius, in the year one hundred sixty-nine, we the Jews wrote to you … from when Jason and those with him revolted from the holy land and the kingdom … and we besought the Lord and were heard",
+  "claim": "The senders state that in year 169 under Demetrius they had written to the Egyptian Jews of the distress since Jason's revolt from the holy land, when the gate was burned and innocent blood shed, and that they prayed, were heard, and restored sacrifice, lamps and loaves.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Jerusalem",
+    "of": "Jason and his party",
+    "ref": "2Macc.1.7",
+    "note": "revolted from the holy land; innocent blood shed"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "letter",
+   "apostasy",
+   "prayer",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θλῖψις",
+    "gloss": "affliction"
+   },
+   {
+    "lemma": "εἰσακούω",
+    "gloss": "hear"
+   },
+   {
+    "lemma": "ἀφίστημι",
+    "gloss": "revolt"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript and body (χαίρειν, wishes, first-person plural senders)"
+  },
+  "setting": "first festal letter from the Jews of Jerusalem and Judea to the Jews in Egypt, dated in the reign of Demetrius",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Macc.4.7",
+    "type": "callback",
+    "note": "Ἰάσων, whose seizure of the high priesthood is narrated in 2Macc 4"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Seleucid era dating (169 SE = 143/142 BCE)",
+  "ambiguity": "Whether 'we wrote' refers to an earlier letter or to this one; whether the year 169 dates that letter or the present one",
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.9a",
+  "ref": "2Macc.1.9",
+  "end": "2Macc.1.9",
+  "heb": "καὶ νῦν ἴνα ἄγητε τὰς ἡμέρας τῆς σκηνοπηγίας τοῦ Χασελεὺ μηνός",
+  "gloss": "and now [see] that you keep the days of tabernacles of the month Chislev",
+  "claim": "The senders exhort the Egyptian Jews to keep the days of tabernacles in the month Chislev.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "festival",
+   "tabernacles",
+   "calendar"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκηνοπηγία",
+    "gloss": "feast of tabernacles"
+   },
+   {
+    "lemma": "Χασελεῦ",
+    "gloss": "Chislev"
+   }
+  ],
+  "form": {
+   "label": "exhortation",
+   "criterion": "independent ἵνα clause with subjunctive as request"
+  },
+  "setting": "first festal letter from the Jews of Jerusalem and Judea to the Jews in Egypt, dated in the reign of Demetrius",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἴνα ἄγητε τὰς ἡμέρας τῆς σκηνοπηγίας τοῦ Χασελεὺ μηνός",
+    "gloss": "that you keep the days of tabernacles of Chislev",
+    "class": "content",
+    "who": "the senders"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Macc.4.59",
+    "type": "callback",
+    "note": "festival of the altar's dedication in Chislev"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "ἴνα printed with smooth breathing (OCR for ἵνα); independent imperatival ἵνα classed as content"
+  }
+ },
+ {
+  "id": "2Macc.1.10a",
+  "ref": "2Macc.1.10",
+  "end": "2Macc.1.10",
+  "heb": "ἔτους ὀγδοηκοστοῦ καὶ ὀγδόου ἐν Ἰεροσολύμοις … Καὶ οἱ ἐν τῇ Ἰουδαίᾳ καὶ ἡ γερουσία καὶ Ἰούδας Ἀριστοβούλῳ διδασκάλῳ Πτολεμαίου τοῦ βασιλέως, ὄντι δὲ ἀπὸ τοῦ τῶν χριστῶν ἱερέων γένους, καὶ τοῖς ἐν Αἰγύπτῳ Ἰουδαίοις, χαίρειν καὶ ὑγιαίνειν",
+  "gloss": "year eighty-eight in Jerusalem … those in Judea and the senate and Judas to Aristobulus, teacher of Ptolemy the king, being of the family of the anointed priests, and to the Jews in Egypt, greeting and good health",
+  "claim": "The text dates a letter to year [1]88 in Jerusalem and opens a letter from the people of Judea, the senate and Judas to Aristobulus, teacher of King Ptolemy and of the anointed priestly family, and to the Jews in Egypt.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "letter",
+   "priesthood",
+   "teacher"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γερουσία",
+    "gloss": "senate"
+   },
+   {
+    "lemma": "διδάσκαλος",
+    "gloss": "teacher"
+   },
+   {
+    "lemma": "χριστός",
+    "gloss": "anointed"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript and body (χαίρειν, wishes, first-person plural senders)"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Aristobulus the Jewish philosopher of Alexandria (fragments in Eusebius); Ptolemy VI Philometor",
+  "ambiguity": "The date may close the first letter or open the second; the year number lacks a hundred-digit",
+  "flag": {
+   "reason": "Date 'eighty-eighth year' reads as 188 SE only by inference"
+  }
+ },
+ {
+  "id": "2Macc.1.11a",
+  "ref": "2Macc.1.11",
+  "end": "2Macc.1.12",
+  "heb": "ἐκ μεγάλων κιωδύνων ὑπὸ τοῦ θεοῦ σεσωσμένοι μεγάλως εὐχαριστοῦμεν αὐτῷ … αὐτὸς γὰρ ἐξέβρασεν τοὺς παρατασσομένους ἐν τῇ ἁγίᾳ πόλει εἰς τὴν Περσίδα",
+  "gloss": "having been saved by God from great dangers we greatly give thanks to him … for he himself cast out those arrayed in the holy city into Persia",
+  "claim": "The senders say they were saved by God from great dangers and thank him, since he cast out into Persia those who fought against the holy city.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "thanksgiving",
+   "deliverance",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σῴζω",
+    "gloss": "save"
+   },
+   {
+    "lemma": "εὐχαριστέω",
+    "gloss": "give thanks"
+   },
+   {
+    "lemma": "ἐκβράζω",
+    "gloss": "cast out"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "epistolary prescript and body (χαίρειν, wishes, first-person plural senders)"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: κιωδύνων for κινδύνων in 1.11"
+  }
+ },
+ {
+  "id": "2Macc.1.13a",
+  "ref": "2Macc.1.13",
+  "end": "2Macc.1.16",
+  "heb": "γενόμενος γὰρ ὁ ἡγεμὼν καὶ ἡ περὶ αὐτὸν ἀνυπόστατος δοκοῦσα εἶναι δύναμις, κατεκόπησαν ἐν τῷ τῆς Ναναίας ἱερῷ, παραλογισμῷ χρησαμένων τῶν περὶ τὴν Ναναίαν ἱερέων … χάριν τοῦ λαβεῖν τὰ χρήματα πλείονα εἰς φερνῆς λόγον … βάλλοντες πέτρους συνεκεραύνωσαν τὸν ἡγεμόνα",
+  "gloss": "for the leader and the force with him that seemed irresistible, having come into Persia, were cut down in the temple of Nanaia, the priests of Nanaia using a deception … in order to take the greater part of the money as dowry … throwing stones they struck down the leader",
+  "claim": "The senders relate that the leader Antiochus and his seemingly invincible force came to Persia to take the treasures of Nanaia's temple as a dowry under pretext of marrying the goddess, and that Nanaia's priests shut them in, stoned them through a hidden door in the ceiling, dismembered them and threw out their heads.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "temple",
+   "plunder",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Ναναία",
+    "gloss": "Nanaia"
+   },
+   {
+    "lemma": "φερνή",
+    "gloss": "dowry"
+   },
+   {
+    "lemma": "παραλογισμός",
+    "gloss": "deception"
+   }
+  ],
+  "form": {
+   "label": "letter narrative",
+   "criterion": "explanatory γάρ narration within letter"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem; temple of Nanaia in Persis/Elymais",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "χάριν τοῦ λαβεῖν τὰ χρήματα πλείονα εἰς φερνῆς λόγον",
+    "gloss": "for the sake of taking the money as dowry",
+    "class": "purpose",
+    "who": "Antiochus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Macc.9.1",
+    "type": "callback",
+    "note": "another account of Antiochus' death in Persia within this book"
+   },
+   {
+    "ref": "1Macc.6.1",
+    "type": "callback",
+    "note": "Antiochus in Elymais seeking the temple's wealth; differing account"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Polybius 31.9 and Elymaean temple raids (Antiochus III, Antiochus IV); Nanaia cult",
+  "ambiguity": "Which Antiochus is meant is not stated; the account differs from 2Macc 9 and 1Macc 6",
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.17a",
+  "ref": "2Macc.1.17",
+  "end": "2Macc.1.17",
+  "heb": "κατὰ πάντα εὐλογητὸς ἡμῶν ὁ θεός, ὃς ἔδωκεν τοὺς ἀσεβήσαντας",
+  "gloss": "in all things blessed be our God, who handed over the impious",
+  "claim": "The senders bless God, who delivered up those who acted impiously.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Judea",
+    "of": "Antiochus and his force",
+    "ref": "2Macc.1.17",
+    "note": "τοὺς ἀσεβήσαντας, the impious"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "blessing",
+   "impiety",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐλογητός",
+    "gloss": "blessed"
+   },
+   {
+    "lemma": "ἀσεβέω",
+    "gloss": "act impiously"
+   }
+  ],
+  "form": {
+   "label": "benediction",
+   "criterion": "εὐλογητός formula with relative clause"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.18a",
+  "ref": "2Macc.1.18",
+  "end": "2Macc.1.18",
+  "heb": "ἅγειν ἐν τῷ Κασελεὺ πέμπτῃ καὶ εἰκάδι τὸν καθαρισμὸν τοῦ ἱεροῦ, δέον ἡγησάμεθα διασαφῆσαι ὑμῖν … ἴνα καὶ αὐτοὶ ἄγητε σκηνοπηγίας καὶ τοῦ πυρός, ὅτε Νεεμίας, ὁ οἰκοδομήσας τότε τὸ ἱερὸν καὶ τὸ θυσιαστήριον, ἀνήνεγκεν θυσίας",
+  "gloss": "being about to keep on the twenty-fifth of Chislev the purification of the temple, we thought it necessary to inform you, that you too may keep tabernacles and [the feast] of the fire, when Nehemiah, who built the temple and the altar, offered sacrifices",
+  "claim": "The senders state that because they are about to keep the purification of the temple on 25 Chislev, they write so that the Egyptian Jews also keep tabernacles and the feast of the fire from when Nehemiah, builder of the temple and altar, offered sacrifice.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "festival",
+   "purification",
+   "fire",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καθαρισμός",
+    "gloss": "purification"
+   },
+   {
+    "lemma": "σκηνοπηγία",
+    "gloss": "tabernacles"
+   },
+   {
+    "lemma": "πῦρ",
+    "gloss": "fire"
+   }
+  ],
+  "form": {
+   "label": "letter purpose statement",
+   "criterion": "participle of intent with δέον ἡγησάμεθα and ἵνα clause"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἴνα καὶ αὐτοὶ ἄγητε σκηνοπηγίας καὶ τοῦ πυρός",
+    "gloss": "that you too may keep tabernacles and the [feast] of the fire",
+    "class": "purpose",
+    "who": "the senders"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Neh.2.5",
+    "type": "callback",
+    "note": "Nehemiah sent to rebuild (Νεεμίας)"
+   },
+   {
+    "ref": "1Macc.4.52",
+    "type": "callback",
+    "note": "25th of Chislev purification of the temple"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "That Nehemiah built the temple and altar differs from Ezra's attribution of the rebuilding to Zerubbabel and Jeshua",
+  "flag": {
+   "reason": "OCR: Μέλλοντεςς and ἴνα (smooth breathing for ἵνα); markers file does not list this ἵνα"
+  }
+ },
+ {
+  "id": "2Macc.1.19a",
+  "ref": "2Macc.1.19",
+  "end": "2Macc.1.22",
+  "heb": "οἵ τε εὐσεβεῖς ἱερεῖς λαβόντες ἀπὸ τοῦ πυρὸς τοῦ θυσιαστηρίου λαθραίως … ὅτε ἔδοξεν τῷ θεῷ, ἀποσταλεὶς Νεεμίας ἀπὸ τοῦ βασιλέως τῆς Περσίδος τοὺς ἐκγόνους τῶν ἱερέων τῶν ἀποκρυψάντων ἔπεμψεν ἐπὶ τὸ πῦρ … μὴ εὑρηκέναι πῦρ ἀλλὰ ὕδωρ παχύ … ἀνήφθη πυρὰ μεγάλη, ὥστε θαυμάσαι πάντας",
+  "gloss": "the pious priests, taking from the fire of the altar secretly … when it seemed good to God, Nehemiah, sent by the king of Persia, sent the descendants of the priests who had hidden it to the fire … had not found fire but thick water … a great blaze was kindled, so that all marvelled",
+  "claim": "The senders relate that when the fathers were taken to Persia, pious priests hid altar fire in a dry cistern; when God willed, Nehemiah, sent by the Persian king, had the priests' descendants fetch it, they found thick liquid, which he had sprinkled on the wood and sacrifices, and when the sun shone a great fire blazed up.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Judea",
+    "of": "priests at the exile",
+    "ref": "2Macc.1.19",
+    "note": "εὐσεβεῖς, pious"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "fire",
+   "exile",
+   "priesthood",
+   "miracle"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πῦρ",
+    "gloss": "fire"
+   },
+   {
+    "lemma": "ὕδωρ",
+    "gloss": "water"
+   },
+   {
+    "lemma": "φρέαρ",
+    "gloss": "cistern"
+   }
+  ],
+  "form": {
+   "label": "letter narrative",
+   "criterion": "sequence of temporal clauses (ὅτε, ὡς) in narration"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem; return under Persian rule",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Neh.2.6",
+    "type": "callback",
+    "note": "Nehemiah sent by the Persian king"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Persian-period Jerusalem under Nehemiah (Elephantine papyri, Persian administration)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.23a",
+  "ref": "2Macc.1.23",
+  "end": "2Macc.1.25",
+  "heb": "Κύριε ὁ θεός, ὁ πάντων κτίστης, ὁ φοβερὸς καὶ ὁ ἰσχυρὸς καὶ δίκαιος καὶ ἐλεήμων, ὁ μόνος βασιλεὺς καὶ χρηστός … ὁ μόνος χορηγός, ὁ μόνος δίκαιος καὶ παντοκράτωρ καὶ αἰώνιος, ὁ διασώζων τὸν Ἰσραὴλ ἐκ παντὸς κακοῦ, ὁ ποιήσας τοὺς πατέρας ἐκλεκτούς, καὶ ἁγιάσας αὐτοὺς",
+  "gloss": "Lord God, creator of all, the fearsome and strong and just and merciful, the only king and good … the only provider, the only just and almighty and eternal, who rescues Israel from every evil, who made the fathers chosen and sanctified them",
+  "claim": "The priests, led by Jonathan, pray to God as creator of all, fearsome, strong, just, merciful, the only king, the only provider, the only just one, almighty and eternal, who rescues Israel and chose and sanctified the fathers.",
+  "speaker": {
+   "type": "collective",
+   "name": "priests and people, led by Jonathan",
+   "mediator": null
+  },
+  "addressee": "God",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "prayer",
+   "creation",
+   "kingship",
+   "election"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κτίστης",
+    "gloss": "creator"
+   },
+   {
+    "lemma": "παντοκράτωρ",
+    "gloss": "almighty"
+   },
+   {
+    "lemma": "μόνος",
+    "gloss": "only"
+   }
+  ],
+  "form": {
+   "label": "prayer (invocation)",
+   "criterion": "vocative address with string of attributive participles and titles"
+  },
+  "setting": "Nehemiah's sacrifice in Jerusalem, as related in the letter",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὁ μόνος βασιλεὺς",
+   "note": "God alone is king, provider and just: exclusive predication setting him above all others"
+  },
+  "links": [
+   {
+    "ref": "Neh.9.6",
+    "type": "callback",
+    "note": "prayer of the Nehemiah period addressing God as maker of all"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "ὡς Νεεμίου in 1.23 may mean 'as Nehemiah [did]' or 'with Nehemiah'",
+  "flag": {
+   "reason": "Link to Neh 9:6 is thematic-formulaic only"
+  }
+ },
+ {
+  "id": "2Macc.1.26a",
+  "ref": "2Macc.1.26",
+  "end": "2Macc.1.29",
+  "heb": "πρόσδεξαι τὴν θυσίαν ὑπέρ παντὸς τοῦ λαοῦ σου Ἰσραήλ, καὶ διαφύλαξον τὴν μερίδα σου καὶ καθαγίασον … ἐπισυνάγαγε τὴν διασπορὰν ἡμῶν, ἐλευθέρωσον τοὺς δουλεύοντας ἐν τοῖς ἔθνεσιν, τοὺς ἐξουθενημένους καὶ βδελυκτοὺς ἔφιδε· καὶ γνώτωσαν τὰ ἔθνη ὅτι σὺ ὁ θεὸς ἡμῶν … καταφύτευσον τὸν λαόν σου εἰς τὸν τόπον τὸν ἅγιόν σου, καθὼς εἶπεν Μωσῆς",
+  "gloss": "receive the sacrifice on behalf of all your people Israel, and guard your portion and sanctify it … gather our dispersion … and let the nations know that you are our God … plant your people in your holy place, as Moses said",
+  "claim": "The prayer asks God to accept the sacrifice, guard and sanctify his portion, gather the dispersion, free those enslaved among the nations, look on the despised, let the nations know he is Israel's God, punish the arrogant oppressors, and plant his people in his holy place as Moses said.",
+  "speaker": {
+   "type": "collective",
+   "name": "priests and people, led by Jonathan",
+   "mediator": null
+  },
+  "addressee": "God",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "the_text"
+  ],
+  "topics": [
+   "dispersion",
+   "prayer",
+   "land",
+   "sacrifice"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διασπορά",
+    "gloss": "dispersion"
+   },
+   {
+    "lemma": "καταφυτεύω",
+    "gloss": "plant"
+   },
+   {
+    "lemma": "μερίς",
+    "gloss": "portion"
+   }
+  ],
+  "form": {
+   "label": "prayer (petition)",
+   "criterion": "series of aorist imperatives addressed to God"
+  },
+  "setting": "Nehemiah's sacrifice, as related in the letter",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.15.17",
+    "type": "back_reference",
+    "note": "'as Moses said': planting the people in God's holy place (תטעמו … מקדש; Greek καταφύτευσον)"
+   },
+   {
+    "ref": "Deut.30.3",
+    "type": "back_reference",
+    "note": "gathering the dispersed, words of Moses"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Which Mosaic text is meant by καθὼς εἶπεν Μωσῆς is not stated"
+  }
+ },
+ {
+  "id": "2Macc.1.30a",
+  "ref": "2Macc.1.30",
+  "end": "2Macc.1.32",
+  "heb": "Οἱ δὲ ἱερεῖς ἐπέψαλλον τοὺς ὕμνους … τὸ περιλειπόμενον ὕδωρ ὁ Νεεμίας ἐκέλευσεν λίθους μείζονας καταχεῖν … φλὸξ ἀνήφθη· τοῦ δὲ ἀπὸ τοῦ θυσιαστηρίου ἀντιλάμψαντος φωτὸς ἐδαπανήθη",
+  "gloss": "and the priests sang the hymns … Nehemiah ordered the remaining water to be poured on large stones … a flame was kindled, but it was consumed by the light shining back from the altar",
+  "claim": "The senders relate that the priests sang hymns, and when the sacrifice was consumed Nehemiah had the remaining liquid poured on large stones; a flame flared up and was consumed by the light from the altar.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "fire",
+   "hymn",
+   "miracle"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φλόξ",
+    "gloss": "flame"
+   },
+   {
+    "lemma": "ὕμνος",
+    "gloss": "hymn"
+   }
+  ],
+  "form": {
+   "label": "letter narrative",
+   "criterion": "temporal clauses with ὡς/καθώς"
+  },
+  "setting": "Nehemiah's sacrifice",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "λίθους μείζονας",
+   "note": "comparative: large(r) stones; no ranking of worth"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.1.33a",
+  "ref": "2Macc.1.33",
+  "end": "2Macc.1.36",
+  "heb": "καὶ διηγγέλη τῷ βασιλεῖ τῶν Περσῶν ὅτι εἰς τὸν τόπον οὗ τὸ πῦρ ἔκρυψαν οἱ μεταχθέντες ἱερεῖς τὸ ὕδωρ ἐφάνη … περιφράξας δὲ ὁ βασιλεὺς ἱερὸν ἐποίησεν … προσηγόρευσαν δὲ οἱ περὶ τὸν Νεεμίαν τοῦτο Νεφθάρ",
+  "gloss": "and it was reported to the king of the Persians that in the place where the deported priests hid the fire the water had appeared … and the king, having fenced it, made it sacred … and those with Nehemiah called this Nephthar, which is interpreted Purification; but it is called by most Nephthar",
+  "claim": "The senders relate that the Persian king, on hearing of the liquid, tested the matter, fenced the place, made it a sanctuary and shared revenues from it; Nehemiah's people named it Nephthar, interpreted 'purification', and most call it Nephthar.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "reality"
+  ],
+  "topics": [
+   "naming",
+   "sanctuary",
+   "fire"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Νεφθάρ",
+    "gloss": "Nephthar"
+   },
+   {
+    "lemma": "καθαρισμός",
+    "gloss": "purification"
+   },
+   {
+    "lemma": "διερμηνεύω",
+    "gloss": "interpret"
+   }
+  ],
+  "form": {
+   "label": "etiology",
+   "criterion": "naming formula προσηγόρευσαν … ὃ διερμηνεύεται"
+  },
+  "setting": "Persian court",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "naphtha deposits of Persia/Mesopotamia; Persian royal sanctuaries",
+  "ambiguity": "Etymology Nephthar = Katharismos is asserted without explanation; likely related to naphtha",
+  "flag": {
+   "reason": "Clause in 1.35 (καὶ οἷς … ἐλάμβανεν καὶ μετεδίδου) is syntactically elliptical"
+  }
+ },
+ {
+  "id": "2Macc.2.1a",
+  "ref": "2Macc.2.1",
+  "end": "2Macc.2.3",
+  "heb": "Εὑρίσκεται δὲ ἐν ταῖς ἀπογραφαῖς Ἰερεμίας ὁ προφήτης ὅτι ἐκέλευσεν τοῦ πυρὸς λαβεῖν τοὺς μεταγενομένους, ὡς σεσήμανται … δοὺς αὐτοῖς τὸν νόμον, ἵνα μὴ ἐπιλάθωνται τῶν προσταγμάτων τοῖ κυρίου … παρεκάλει μὴ ἀποστῆναι τὸν νόμον ἀπὸ τῆς καρδίας αὐτῶν",
+  "gloss": "it is found in the records that Jeremiah the prophet ordered the deportees to take of the fire, as has been indicated … giving them the law, that they not forget the commands of the Lord … he exhorted that the law not depart from their heart",
+  "claim": "The senders state that the records show Jeremiah the prophet ordering the deportees to take some of the fire, and that, giving them the law, he commanded them not to forget the Lord's commands nor be led astray by gold and silver idols, and urged that the law not depart from their hearts.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Judea",
+    "of": "Jeremiah",
+    "ref": "2Macc.2.1",
+    "note": "ὁ προφήτης, the prophet"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "topics": [
+   "record",
+   "law",
+   "idolatry",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀπογραφή",
+    "gloss": "record"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "ἄγαλμα",
+    "gloss": "image"
+   }
+  ],
+  "form": {
+   "label": "report of written source",
+   "criterion": "εὑρίσκεται ἐν ταῖς ἀπογραφαῖς with ὅτι-clause"
+  },
+  "setting": "Babylonian deportation, as related in the letter",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ ἐπιλάθωνται τῶν προσταγμάτων τοῖ κυρίου",
+    "gloss": "that they not forget the commands of the Lord",
+    "class": "negative_purpose",
+    "who": "Jeremiah"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἴνα μὴ ἀποπλανηθῶσιν ταῖς διανοίαις",
+    "gloss": "and that they not be led astray in their thoughts",
+    "class": "negative_purpose",
+    "who": "Jeremiah"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "EpJer.1.4",
+    "type": "callback",
+    "note": "Jeremiah warning exiles against gold and silver images (θεοὺς χρυσοῦς καὶ ἀργυροῦς)"
+   },
+   {
+    "ref": "Jer.10.3",
+    "type": "callback",
+    "note": "warning against silver and gold idols"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: τοῖ for τοῦ and second ἴνα with smooth breathing in 2.2; the 'records' are not identified"
+  }
+ },
+ {
+  "id": "2Macc.2.4a",
+  "ref": "2Macc.2.4",
+  "end": "2Macc.2.6",
+  "heb": "ἦν δὲ ἐν τῇ γραφῇ, ὡς τὴν σκηνὴν καὶ τὴν κιβωτὸν ἐκέλευσεν ὁ προφήτης χρηματισμοῦ γενηθέντος αὐτῷ συνακολουθεῖν … εἰς τὸ ὄρος οὗ ὁ Μωυσῆς ἀναβὰς ἐθεάσατο τὴν τοῦ θεοῦ κληρονομίαν … καὶ ἐλθὼν ὁ Ἱερεμίας εὗρεν οἶκον ἀντρώδη, καὶ τὴν σκηνὴν καὶ τὴν κιβωτὸν καὶ τὸ θυσιαστήριον τοῦ θυμιάματος εἰσήνεγκεν ἐκεῖ, καὶ τὴν θύραν ἐνέφραξεν",
+  "gloss": "and it was in the writing that the prophet, an oracle having come to him, ordered the tent and the ark to follow … to the mountain where Moses went up and saw the inheritance of God … and Jeremiah, coming, found a cave-dwelling, and brought in the tent and the ark and the altar of incense, and blocked the door",
+  "claim": "The senders state that the same writing tells how Jeremiah, by divine oracle, had the tent and ark follow him to the mountain from which Moses saw God's inheritance, hid them with the incense altar in a cave and sealed it, and that some who followed could not find the way.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "ark",
+   "tabernacle",
+   "cave",
+   "oracle"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "writing"
+   },
+   {
+    "lemma": "κιβωτός",
+    "gloss": "ark"
+   },
+   {
+    "lemma": "χρηματισμός",
+    "gloss": "oracle"
+   }
+  ],
+  "form": {
+   "label": "report of written source",
+   "criterion": "ἦν ἐν τῇ γραφῇ with narrative"
+  },
+  "setting": "end of the monarchy, mountain of Moses' view",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.34.1",
+    "type": "back_reference",
+    "note": "the mountain where Moses went up and saw the land (Nebo)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Mount Nebo; the fate of the ark after 586 BCE",
+  "ambiguity": "Mountain is not named; 'the writing' is unidentified",
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.7a",
+  "ref": "2Macc.2.7",
+  "end": "2Macc.2.8",
+  "heb": "Καὶ ἄγνωστοι ὁ τόπος ἔσται, ἕως ἂν συνάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ, καὶ ἔλεος γένηται … καὶ τότε ὁ κύριος ἀναδείξει ταῦτα, καὶ ὀφθήσεται ἡ δόξα τοῦ κυρίου καὶ ἡ νεφέλη, ὡς ἐπὶ Μωσῇ ἐδηλοῦτο, ὡς καὶ ὁ Σαλωμὼν ἠξίωσεν, ἵνα ὁ τόπος καθαγιασθῇ μεγάλως",
+  "gloss": "and unknown the place shall be, until God gathers a gathering of the people and mercy comes; and then the Lord will disclose these things, and the glory of the Lord will be seen and the cloud, as it was shown in the time of Moses, as also Solomon asked, that the place be greatly sanctified",
+  "claim": "Jeremiah, rebuking those who sought the cave, declares that the place will be unknown until God gathers his people and shows mercy, and that then the Lord will reveal these things and his glory and the cloud will appear as with Moses and as when Solomon prayed that the place be greatly sanctified.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "those who followed him",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah",
+    "of": "his followers",
+    "ref": "2Macc.2.7",
+    "note": "μεμψάμενος, he rebuked them"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "the_text"
+  ],
+  "topics": [
+   "prophecy",
+   "glory",
+   "cloud",
+   "ingathering"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπισυναγωγή",
+    "gloss": "gathering"
+   },
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "νεφέλη",
+    "gloss": "cloud"
+   }
+  ],
+  "form": {
+   "label": "prophetic prediction",
+   "criterion": "future indicatives in direct speech of a prophet"
+  },
+  "setting": "Jeremiah at the hidden cave, as related in the letter",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὁ τόπος καθαγιασθῇ μεγάλως",
+    "gloss": "that the place be greatly sanctified",
+    "class": "purpose",
+    "who": "Solomon (in his request)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.40.34",
+    "type": "back_reference",
+    "note": "the cloud and glory of the Lord in Moses' time (הענן … כבוד יהוה)"
+   },
+   {
+    "ref": "1Kgs.8.10",
+    "type": "back_reference",
+    "note": "cloud and glory filling Solomon's house"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The ἵνα clause may express Solomon's purpose or the purpose of the future manifestation",
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.9a",
+  "ref": "2Macc.2.9",
+  "end": "2Macc.2.12",
+  "heb": "ὡς σοφίαν ἔχων ἀνήνεγκεν θυσίαν ἐγκαινισμοῦ καὶ τῆς τελειώσεως τοῦ ἱεροῦ … καθὼς καὶ Μωυσῆς προσηύξατο πρὸς Κύριον, καὶ κατέβη πῦρ ἐκ τοῖ οὐρανοῦ καὶ τὰ τῆς θυσίας ἐδαπάνησεν, οὕτως Σαλωμὼν προσηύξατο πρὸς Κύριον, καὶ καταβὰν τὸ πῦρ ἀνήλωσεν τὰ ὁλοκαυτώματα … Διὰ τὸ μὴ βεβρῶσθαι τὸ περὶ τῆς ἁμαρτίας ἀνηλώθη … τὰς ὀκτὼ ἡμέρας ἤγαγεν",
+  "gloss": "as having wisdom he offered a sacrifice of dedication and of the completion of the temple … just as Moses prayed to the Lord and fire came down from heaven and consumed the sacrifice, so Solomon prayed to the Lord and the fire coming down consumed the whole burnt offerings … because the sin offering had not been eaten it was consumed … kept the eight days",
+  "claim": "The senders state that Solomon, having wisdom, offered the dedication sacrifice, that as fire came down from heaven when Moses prayed, so it came down when Solomon prayed; that Moses said the sin offering was consumed because it was not eaten; and that Solomon kept the eight days.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [
+   {
+    "evaluator": "Jews of Judea",
+    "of": "Solomon",
+    "ref": "2Macc.2.9",
+    "note": "as having wisdom"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_nature",
+   "the_text"
+  ],
+  "topics": [
+   "fire",
+   "dedication",
+   "sacrifice",
+   "wisdom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐγκαινισμός",
+    "gloss": "dedication"
+   },
+   {
+    "lemma": "πῦρ",
+    "gloss": "fire"
+   },
+   {
+    "lemma": "σοφία",
+    "gloss": "wisdom"
+   }
+  ],
+  "form": {
+   "label": "letter narrative with comparison",
+   "criterion": "καθώς … οὕτως parallel"
+  },
+  "setting": "Mosaic tabernacle and Solomonic temple recalled",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.24",
+    "type": "back_reference",
+    "note": "fire came out from before YHWH and consumed the burnt offering (ותצא אש)"
+   },
+   {
+    "ref": "2Chr.7.1",
+    "type": "back_reference",
+    "note": "fire came down from heaven at Solomon's prayer (והאש ירדה מהשמים)"
+   },
+   {
+    "ref": "Lev.10.17",
+    "type": "back_reference",
+    "note": "Moses on the uneaten sin offering"
+   },
+   {
+    "ref": "2Chr.7.9",
+    "type": "back_reference",
+    "note": "Solomon kept the feast seven/eight days"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Attribution of 2.11 to a saying of Moses has no verbatim counterpart; Lev 10:16-19 is the nearest; OCR τοῖ in 2.10, ὡσαύς in 2.12"
+  }
+ },
+ {
+  "id": "2Macc.2.13a",
+  "ref": "2Macc.2.13",
+  "end": "2Macc.2.15",
+  "heb": "Ἐξηγοῦντο δὲ καὶ ἐν ταῖς ἀναγραφαῖς καὶ ἐν τοῖς ὑπομνηματισμοῖς τοῖς κατὰ τὸν Νεεμίαν τὰ αὐτά, καὶ ὡς καταβαλλόμενος βιβλιοθήκην ἐπισυνήγαγεν τὰ περὶ τῶν βασιλέων καὶ προφητῶν βιβλία, καὶ τὰ τοῦ Δαυείδ, καὶ ἐπιστολὰς βασιλέων περὶ ἀναθεμάτων … ὡσαύτως δὲ καὶ Ἰούδας τὰ διαπεπτωκότα διὰ τὸν γεγονότα πόλεμον ἡμῖν ἐπισυνήγαγεν ταῦτα, καὶ ἔστιν παρʼ ἡμῖν … ὧν οὖν ἐὰν χρείαν ἔχητε, τοὺς ἀποκομιοῦντας ὑμῖν ἀποστέλλετε",
+  "gloss": "the same things were related also in the records and in the memoirs of Nehemiah, and how, founding a library, he collected the books about the kings and prophets, and those of David, and letters of kings about votive offerings … likewise Judas also collected the things that had been scattered because of the war that came upon us, and they are with us … whichever of them you need, send people to fetch them for you",
+  "claim": "The senders state that Nehemiah's records and memoirs tell how he founded a library collecting the books about kings and prophets, those of David and royal letters about offerings; that Judas likewise gathered the books scattered by the war; and that the Egyptian Jews may send for any they need.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "book",
+   "library",
+   "record"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βιβλιοθήκη",
+    "gloss": "library"
+   },
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "ὑπομνηματισμός",
+    "gloss": "memoir"
+   }
+  ],
+  "form": {
+   "label": "report of written source",
+   "criterion": "verbs of narration (ἐξηγοῦντο) citing records"
+  },
+  "setting": "Nehemiah's Jerusalem and the Maccabean war",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ezra.6.3",
+    "type": "callback",
+    "note": "letters of kings regarding the temple"
+   },
+   {
+    "ref": "1Macc.1.56",
+    "type": "callback",
+    "note": "books destroyed in the persecution"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "formation of Jewish scriptural collections; Nehemiah memoir",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Links here are inferential; the text names no specific canonical books"
+  }
+ },
+ {
+  "id": "2Macc.2.16a",
+  "ref": "2Macc.2.16",
+  "end": "2Macc.2.18",
+  "heb": "Μέλλοντες οὗν ἄγειν τὸν καθαρισμὸν ἐγράψαμεν ὑμῖν· καλῶς οὗν ποιήσετε ἄγειν τὰς ἡμέρας … ὁ δὲ θεὸς ὁ σώσας τὸν πάντα λαὸν αὐτοῦ, καὶ ἀποδοὺς τὴν κληρονομίαν αὐτοῦ πᾶσιν καὶ τὸ βασίλειον καὶ τὸ ἱεράτευμα καὶ τὸν ἁγιασμόν … καθὼς ἐπηγγείλατο διὰ τοῦ νόμου· ἐλπίζομεν γὰρ ἐπὶ τῷ θεῷ, ὅτι ταχέως ἡμᾶς ἐλεήσει, καὶ ἐπισυνάξει ἐκ τῆς ὑπὸ τὸν οὐρανὸν εἰς τὸν ἅγιον τόπον· ἐξείλατο γὰρ ἡμᾶς ἐκ μεγάλων κακῶν, καὶ τὸν τόπον ἐκαθέρισεν",
+  "gloss": "being about to keep the purification we have written to you; you will do well therefore to keep the days … and God who saved all his people and gave back the inheritance to all, and the kingdom and the priesthood and the sanctification, as he promised through the law; for we hope in God that he will quickly have mercy on us and gather us from under heaven into the holy place, for he rescued us from great evils and purified the place",
+  "claim": "The senders urge the Egyptian Jews to keep the days of purification and state that God, who saved his people and restored inheritance, kingdom, priesthood and sanctification as he promised through the law, will soon have mercy and gather them into the holy place, since he rescued them and purified the place.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews of Jerusalem and Judea (letter)",
+   "mediator": null
+  },
+  "addressee": "Aristobulus and the Jews in Egypt",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "the_text",
+   "law"
+  ],
+  "topics": [
+   "festival",
+   "promise",
+   "ingathering",
+   "priesthood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπαγγέλλομαι",
+    "gloss": "promise"
+   },
+   {
+    "lemma": "βασίλειον",
+    "gloss": "kingdom"
+   },
+   {
+    "lemma": "ἱεράτευμα",
+    "gloss": "priesthood"
+   }
+  ],
+  "form": {
+   "label": "letter closing exhortation",
+   "criterion": "aorist epistolary ἐγράψαμεν with exhortation and causal γάρ"
+  },
+  "setting": "second festal letter from Judea, the senate and Judas to Aristobulus and the Jews in Egypt, Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.19.6",
+    "type": "callback",
+    "note": "βασίλειον ἱεράτευμα (Hebrew ממלכת כהנים), promised through the law"
+   },
+   {
+    "ref": "Deut.30.3",
+    "type": "callback",
+    "note": "gathering from under heaven promised in the law"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.19a",
+  "ref": "2Macc.2.19",
+  "end": "2Macc.2.23",
+  "heb": "Τὰ δὲ κατὰ τὸν Ἰούδαν τὸν Μακκαβαῖον καὶ τοὺς τούτου ἀδελφοὺς καὶ τὸν τοῦ ἱεροῦ τοῦ μεγίστου καθαρισμὸν καὶ τὸν τοῦ βωμοῦ ἐγκαινισμόν … καὶ τὰς ἐξ οὐρανοῦ γενομένας ἐπιφανείας τοῖς ὑπέρ τοῦ Ἰουδαισμοῦ φιλοτίμως ἀνδραγαθήσασιν … ὑπὸ Ἰάσωνος τοῦ Κυρηναίου δεδηλωμένα διὰ πέντε βιβλίων, πειρασόμεθα δι᾿ ἑνὸς συντάγματος ἐπιτεμεῖν",
+  "gloss": "the things concerning Judas the Maccabee and his brothers and the purification of the greatest temple and the dedication of the altar … and the appearances from heaven that came to those who strove zealously for Judaism … set out by Jason of Cyrene in five books, we shall try to abridge in a single composition",
+  "claim": "The epitomist states that his subject is Judas Maccabeus and his brothers, the purification of the temple and dedication of the altar, the wars against Antiochus Epiphanes and Eupator, and the heavenly manifestations to those who fought for Judaism, and that he will abridge into one book what Jason of Cyrene set out in five.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "epitomist",
+    "of": "those who fought for Judaism",
+    "ref": "2Macc.2.21",
+    "note": "strove φιλοτίμως and valiantly, few against barbarian hordes"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "book",
+   "history",
+   "temple",
+   "judaism"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιτέμνω",
+    "gloss": "abridge"
+   },
+   {
+    "lemma": "ἐπιφάνεια",
+    "gloss": "manifestation"
+   },
+   {
+    "lemma": "Ἰουδαϊσμός",
+    "gloss": "Judaism"
+   }
+  ],
+  "form": {
+   "label": "preface",
+   "criterion": "first-person authorial statement of subject and source"
+  },
+  "setting": "preface of the epitome",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τοῦ ἱεροῦ τοῦ μεγίστου",
+   "note": "superlative: the temple called 'the greatest'"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Jason of Cyrene (otherwise unknown); Antiochus IV and V; Hanukkah",
+  "ambiguity": "τοῦ κυρίου … ἵλεω γενομένου (2.22) assigns success to the Lord's favor",
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.24a",
+  "ref": "2Macc.2.24",
+  "end": "2Macc.2.27",
+  "heb": "συνορῶντες γὰρ τὸ χύμα τῶν ἀριθμῶν, καὶ τὴν οὖσαν δυσχέρειαν τοῖς θέλουσιν εἰσκυκλεῖσθαι τοῖς τῆς ἱστορίας διηγήμασιν διὰ τὸ πλῆθος τῆς ὕλης … ἐφροντίσαμεν τοῖς μέν βουλομένοις ἀναγινώσκειν ψυχαγωγίαν, τοῖς δέ φιλοφρονοῦσιν εἰς τὸ διὰ μνήμης ἀναλαβεῖν εὐκοπίαν, πᾶσιν δὲ τοῖς ἐντυγχάνουσιν ὡφέλειαν … ὅμως διὰ τὴν τῶν πολλῶν εὐχαριστίαν ἡδέως τὴν κακοπάθειαν ὑποίσομεν",
+  "gloss": "for seeing the flood of numbers and the difficulty there is for those wishing to enter into the narratives of the history because of the mass of material … we took thought for pleasure for those wishing to read, ease for those eager to commit to memory, and profit for all who read … yet for the gratitude of the many we will gladly endure the toil",
+  "claim": "The epitomist states that because of the mass of figures and material he aimed to give readers pleasure, ease of memorizing and profit, and that the toil of abridging, like preparing a banquet, is hard but borne gladly for the gratitude of many.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "book",
+   "reading",
+   "memory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ψυχαγωγία",
+    "gloss": "pleasure"
+   },
+   {
+    "lemma": "ὠφέλεια",
+    "gloss": "profit"
+   },
+   {
+    "lemma": "ἐπιτομή",
+    "gloss": "abridgment"
+   }
+  ],
+  "form": {
+   "label": "preface",
+   "criterion": "first-person authorial statement of purpose with simile (καθάπερ)"
+  },
+  "setting": "preface of the epitome",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ἐφροντίσαμεν τοῖς μέν βουλομένοις ἀναγινώσκειν ψυχαγωγίαν, τοῖς δέ φιλοφρονοῦσιν εἰς τὸ διὰ μνήμης ἀναλαβεῖν εὐκοπίαν, πᾶσιν δὲ τοῖς ἐντυγχάνουσιν ὡφέλειαν",
+    "gloss": "we took thought for pleasure, ease and profit for readers",
+    "class": "purpose",
+    "who": "the epitomist"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.28a",
+  "ref": "2Macc.2.28",
+  "end": "2Macc.2.31",
+  "heb": "τὸ μέν διακριβοῦν περὶ ἑκάστων τῷ συγγραφεῖ παραχωρήσαντες … καθάπερ γὰρ τῆς καινῆς οἰκίας ἀρχιτέκτονι τῆς ὅλης καταβολῆς φροντιστέον, τῷ δὲ ἐνκαινίζειν καὶ ζωγραφεῖν ἐπιχειροῦντι τὰ ἐπιτήδεια πρὸς διακόσμησιν ἐξεταστέον … τὸ δὲ σύντομον τῆς λέξεως μεταδιώκειν, καὶ τὸ ἐξεργαστικὸν τῆς πραγματίας παραιτεῖσθαι, τῷ τὴν μετάφρασιν ποιουμένῳ συνχωρητέον",
+  "gloss": "leaving exact treatment of every detail to the writer … for as the master-builder of a new house must care for the whole structure, while the one undertaking to decorate and paint must examine what is fitting for adornment … but pursuing brevity of expression and declining exhaustive treatment is to be granted to the one making the paraphrase",
+  "claim": "The epitomist states that he leaves precise detail to the original historian and follows the outlines, comparing the historian to the architect of a house and himself to the decorator, and claims for the abridger brevity rather than exhaustive research.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "history",
+   "method",
+   "house"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιτομή",
+    "gloss": "abridgment"
+   },
+   {
+    "lemma": "συγγραφεύς",
+    "gloss": "writer"
+   },
+   {
+    "lemma": "μετάφρασις",
+    "gloss": "paraphrase"
+   }
+  ],
+  "form": {
+   "label": "preface",
+   "criterion": "first-person methodological statement with architectural simile"
+  },
+  "setting": "preface of the epitome",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἀρχιτέκτονι τῆς ὅλης καταβολῆς φροντιστέον",
+   "note": "the historian (architect) is responsible for the whole, the abridger only for adornment"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.2.32a",
+  "ref": "2Macc.2.32",
+  "end": "2Macc.2.32",
+  "heb": "Ἐντεῦθεν οὖν 'ρξώμεθα τῆς διηγήσεως … εὔηθες γὰρ τὸ μὲν πρὸ τῆς ἱστορίας πλεονάζειν, τὴν δὲ ἱστορίαν ἐπιτέμνειν",
+  "gloss": "from here therefore let us begin the narrative … for it is foolish to be lengthy before the history and cut short the history itself",
+  "claim": "The epitomist begins the narrative, saying it is foolish to expand the preface and shorten the history.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "history",
+   "preface"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διήγησις",
+    "gloss": "narrative"
+   },
+   {
+    "lemma": "ἱστορία",
+    "gloss": "history"
+   }
+  ],
+  "form": {
+   "label": "preface closing",
+   "criterion": "hortatory subjunctive and γάρ gnome"
+  },
+  "setting": "transition to narrative",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: 'ρξώμεθα for ἀρξώμεθα"
+  }
+ },
+ {
+  "id": "2Macc.3.1a",
+  "ref": "2Macc.3.1",
+  "end": "2Macc.3.3",
+  "heb": "Γῆς ἁγίας πόλεως κατοικουμένης μετὰ πάσης εἰρήνης, καὶ τῶν νόμων ὅτι κάλλιστα συντηρουμένων διὰ τὴν Ὀνείον τοῦ ἀρχιερέως εὐσέβειάν τε καὶ μισοπονηρίαν … συνέβαινεν καὶ αὐτοὺς τοὺς βασιλεῖς τιμᾷν τὸν τόπον, καὶ τὸ ἱερὸν ἀποστολαῖς ταῖς κρατίσταις δοξάζειν … ὥστε καὶ Σέλευκον τὸν τῆς Ἀσίας βασιλέα χορηγεῖν ἐκ τῶν ἰδίων προσόδων πάντα τὰ πρὸς τὰς λειτουργίας τῶν θυσιῶν ἐπιβάλλοντα δαπανήματα",
+  "gloss": "when the holy city was inhabited in all peace and the laws were kept as well as possible because of the piety and hatred of evil of Onias the high priest … it came about that the kings themselves honored the place and glorified the temple with the finest gifts … so that even Seleucus king of Asia supplied from his own revenues all the expenses for the sacrificial services",
+  "claim": "The narrator states that while the holy city lived in peace and the laws were well kept because of Onias the high priest's piety and hatred of wickedness, the kings honored the temple with the finest gifts and Seleucus king of Asia paid the costs of the sacrifices.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Onias the high priest",
+    "ref": "2Macc.3.1",
+    "note": "εὐσέβεια and μισοπονηρία, piety and hatred of evil"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "peace",
+   "temple",
+   "priesthood",
+   "piety"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐσέβεια",
+    "gloss": "piety"
+   },
+   {
+    "lemma": "μισοπονηρία",
+    "gloss": "hatred of evil"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem under the high priest Onias in the reign of Seleucus IV",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ταῖς κρατίσταις",
+   "note": "superlative: the kings sent 'the finest' gifts; laws kept κάλλιστα (best)"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Seleucus IV Philopator; Seleucid subsidy of temple cult (cf. Antiochus III's decree in Josephus, Antiquities 12.138-144)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.3.4a",
+  "ref": "2Macc.3.4",
+  "end": "2Macc.3.7",
+  "heb": "Σίμων δέ τις ἐκ τῆς Βενιαμεὶν φυλῆς προστάτης τοῦ ἱεροῦ καθεσταμένος, διηνέχθη τῷ ἀρχιερεῖ περὶ τῆς κατὰ τὴν πόλιν ἀγορανομίας … χρημάτων ἀμυθήτων γέμειν τὸ ἐν Ἰεροσολύμοις γαζοφυλάκιον … ὁ δέ προχειρισάμενος Ἡλιόδωρον τὸν ἐπὶ τῶν πραγμάτων ἀπέστειλεν, δοὺς ἐντολὰς τὴν τῶν προειρημένων χρημάτων ἐκκομιδὴν ποιήσασθαι",
+  "gloss": "a certain Simon of the tribe of Benjamin, appointed overseer of the temple, quarrelled with the high priest about the market administration of the city … that the treasury in Jerusalem was full of untold money … and he, choosing Heliodorus who was over affairs, sent him, giving orders to carry out the removal of the said money",
+  "claim": "The narrator states that Simon of Benjamin, temple overseer, quarrelled with Onias over the city market, failed to prevail, and informed Apollonius governor of Coelesyria and Phoenicia that the Jerusalem treasury held untold wealth not needed for sacrifices; the king sent Heliodorus to remove it.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "treasury",
+   "informer",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γαζοφυλάκιον",
+    "gloss": "treasury"
+   },
+   {
+    "lemma": "προστάτης",
+    "gloss": "overseer"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem under the high priest Onias in the reign of Seleucus IV",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "Some Greek witnesses (and Latin, Armenian) read Bilgah, a priestly course, for Benjamin; unverified",
+  "metaCandidate": "Heliodorus stele (178 BCE, Seleucus IV's letter to Heliodorus on temple oversight); Apollonius son of Thraseas",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Divergence Benjamin/Bilgah recorded from memory"
+  }
+ },
+ {
+  "id": "2Macc.3.8a",
+  "ref": "2Macc.3.8",
+  "end": "2Macc.3.13",
+  "heb": "παρακαταθήκας εἶναι χηρῶν τε καὶ ὀρφανῶν … οὐχ οὕτως διαβάλλων ὁ δυσσεβὴς Σίμων … ἀδικῆσαί τε τοὺς πεπιστευκότας τῇ τοῦ τόπου ἁγιωσύνῃ καὶ τῇ τοῦ τετιμημένου κατὰ τὸν σύμπαντα κόσμον ἱεροῦ σεμνότητι καὶ ἀσυλία, παντελῶς ἀμήχανον εἶναι … πάντως ἔλεγεν εἰς τὸ βασιλικὸν ἀναλημπτέα ταῦτα εἶναι",
+  "gloss": "that there were deposits of widows and orphans … not as the impious Simon slandered … and that to wrong those who had trusted in the holiness of the place and the majesty and inviolability of the temple honored throughout the whole world was utterly impossible … he said that by all means these must be taken into the royal treasury",
+  "claim": "The narrator states that Heliodorus, under pretext of a tour, came to Jerusalem, was received by the high priest and asked about the report; Onias replied that the funds were deposits of widows and orphans and of Hyrcanus son of Tobias, 400 talents of silver and 200 of gold, not as the impious Simon alleged, and that wronging those who trusted the temple was impossible; Heliodorus insisted on royal orders.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Simon the informer",
+    "ref": "2Macc.3.11",
+    "note": "ὁ δυσσεβὴς Σίμων, the impious Simon, who slandered"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Hyrcanus son of Tobias",
+    "ref": "2Macc.3.11",
+    "note": "a man of very high standing"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "deposit",
+   "widow",
+   "orphan",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παρακαταθήκη",
+    "gloss": "deposit"
+   },
+   {
+    "lemma": "ἀσυλία",
+    "gloss": "inviolability"
+   },
+   {
+    "lemma": "δυσσεβής",
+    "gloss": "impious"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem temple, reception of Heliodorus",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Tobiad family (Araq el-Emir; Josephus, Antiquities 12.160-236 on Hyrcanus son of Joseph the Tobiad)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.3.14a",
+  "ref": "2Macc.3.14",
+  "end": "2Macc.3.17",
+  "heb": "οἱ δὲ ἱερεῖς πρὸ τοῦ θυσιαστηρίου ἐν ταῖς ἱερατικαῖς στολαῖς ῥίψαντες ἑαυτοὺς ἐπεκαλοῦντο εἰς οὐρανὸν τὸν περὶ παρακαταθήκης νομοθετήσαντα τοῖς παρακαταθεμένοις ταῦτα σῷα διαφυλάξαι … ἦν δὲ ὁρῶντα τὴν τοῦ ἀρχιερέως εἰδέαν τιτρώσκεσθαι τὴν διάνοιαν",
+  "gloss": "and the priests before the altar in their priestly vestments, throwing themselves down, called upon heaven, him who legislated concerning deposits, to keep these safe for those who had deposited them … it was to wound the mind to see the appearance of the high priest",
+  "claim": "The narrator states that on the appointed day of inspection the whole city was in anguish; the priests prostrated themselves before the altar calling on the One who gave the law on deposits to keep them safe, and the high priest's look, color and trembling showed his inner agony.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "prayer",
+   "deposit",
+   "priesthood",
+   "anguish"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "νομοθετέω",
+    "gloss": "legislate"
+   },
+   {
+    "lemma": "παρακαταθήκη",
+    "gloss": "deposit"
+   },
+   {
+    "lemma": "ἀγωνία",
+    "gloss": "anguish"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem temple, day of inspection",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.22.6",
+    "type": "back_reference",
+    "note": "the law on goods deposited with a neighbor (כי יתן איש אל רעהו כסף או כלים לשמר), referred to as 'him who legislated about deposits'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.3.18a",
+  "ref": "2Macc.3.18",
+  "end": "2Macc.3.22",
+  "heb": "οἱ δὲ ἐκ τῶν οἰκιῶν ἀγεληδὸν ἐξεπήδων ἐπὶ πάνδημον ἱκετίαν, διὰ τὸ μὴ μέλλειν εἰς καταφρόνησιν ἔρχεσθαι τὸν τόπον … πᾶσαι δέ προτείνουσαι τὰς χεῖρας εἰς τὸν οὐρανὸν ἐποιοῦντο τὴν λιτανείαν … ἐπεκαλοῦντο τὸν πανκρατῆ κύριον τὰ πεπιστευμένα τοῖς πεπιστευκόσιν σῶα διαφυλάσσειν μετὰ πάσης ἀσφαλείας",
+  "gloss": "and people rushed out of their houses in crowds to a public supplication, because the place was about to come into contempt … and all, stretching out their hands to heaven, made supplication … they called upon the almighty Lord to keep the things entrusted safe for those who had entrusted them with all security",
+  "claim": "The narrator states that people streamed out in public supplication because the holy place was about to be despised; women in sackcloth filled the streets, secluded virgins ran to gates and walls or looked from windows, and all stretched hands to heaven, calling on the almighty Lord to keep the deposits safe.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "supplication",
+   "sackcloth",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἱκετεία",
+    "gloss": "supplication"
+   },
+   {
+    "lemma": "παντοκράτης",
+    "gloss": "almighty"
+   },
+   {
+    "lemma": "λιτανεία",
+    "gloss": "entreaty"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem, public lament",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ τὸ μὴ μέλλειν εἰς καταφρόνησιν ἔρχεσθαι τὸν τόπον",
+    "gloss": "because the place was about to come into contempt",
+    "class": "causal",
+    "who": "the people of Jerusalem"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "3.21 ἐλεεῖν … has no finite verb (ἦν understood); OCR Ιἱ for Οἱ in 3.22 and προσδοκίον"
+  }
+ },
+ {
+  "id": "2Macc.3.23a",
+  "ref": "2Macc.3.23",
+  "end": "2Macc.3.26",
+  "heb": "ὁ τῶν πνευμάτων καὶ πάσης ἐξουσίας δυνάστης ἐπιφανίαν μεγάλην ἐποίησεν, ὥστε πάντας τοὺς κατατολμήσαντας συνελθεῖν, καταπλαγέντας τὴν τοῦ θεοῦ δύναμιν … ὤφθη γάρ τις ἵππος αὐτοῖς φοβερὸν ἔχων τὸν ἐπιβάτην … ἕτεροι δὲ δύο ἐφάνησαν αὐτῷ νεανίαι τῇ ῥώμῃ μέν ἐκπρεπεῖς, κάλλιστοι δέ τὴν γλῶσσαν, διαπρεπεῖς δὲ τὴν περιβολήν· οἳ καὶ παριστάντες ἐξ ἑκατέρου μέρους ἐμαστίγουν αὐτὸν ἀδιαλείπτως, πολλὰς ἐπιριπτοῦντες αὐτῷ πληγάς",
+  "gloss": "the Sovereign of spirits and of all authority made a great manifestation, so that all who had dared to come together, struck by the power of God, turned to faintness and terror … for there appeared to them a horse with a fearsome rider … and two other young men appeared to him, remarkable in strength … who, standing on either side, scourged him unceasingly, laying many blows on him",
+  "claim": "The narrator states that as Heliodorus reached the treasury, the Sovereign of spirits and all authority made a great manifestation: a horse with a terrifying gold-armored rider struck him with its forefeet, and two splendid young men flogged him unceasingly.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "apparition",
+   "temple",
+   "judgment",
+   "horse"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιφάνεια",
+    "gloss": "manifestation"
+   },
+   {
+    "lemma": "δυνάστης",
+    "gloss": "sovereign"
+   },
+   {
+    "lemma": "νεανίας",
+    "gloss": "young man"
+   }
+  ],
+  "form": {
+   "label": "epiphany narrative",
+   "criterion": "report of appearance (ὤφθη, ἐφάνησαν) within narrative"
+  },
+  "setting": "Jerusalem temple treasury",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "κάλλιστοι δέ τὴν γλῶσσαν",
+   "note": "superlatives describing the apparitions: finest trappings, most beautiful youths"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The rider and young men are not named; κάλλιστοι τὴν γλῶσσαν ('most beautiful in tongue') is odd",
+  "flag": {
+   "reason": "κάλλιστοι … τὴν γλῶσσαν in 3.26 is probably corrupt (one expects δόξαν or similar); Ῥύθην for ῥύδην in 3.25 is OCR"
+  }
+ },
+ {
+  "id": "2Macc.3.27a",
+  "ref": "2Macc.3.27",
+  "end": "2Macc.3.30",
+  "heb": "ἀβοήθητον αὐτὸν τοῖς ὅλοις καθεστῶτα, φανερῶς τὴν δυναστίαν ἐπεγνωωκότα … καὶ ὁ μέν διὰ τὴν θείαν ἐνέργειαν ἄφωνος καὶ πάσης ἐστερημένος ἐλπίδος καὶ σωτηρίας ἔριπτο … οἱ δὲ τὸν κύριον εὐλόγουν τὸν παραδοξάζοντα τὸν ἑαυτοῦ τόπον· καὶ τὸ μικρῷ πρότερον δέους καὶ ταραχῆς γέμον ἱερόν, τοῦ παντοκράτορος ἐπιφανέντος κυρίου, χαρᾶς καὶ εὐφροσύνης ἐπλήρωτο",
+  "gloss": "helpless in every way, clearly having recognized the sovereignty … and he, through the divine working, lay speechless and bereft of all hope and safety … and they blessed the Lord who had acted marvellously for his own place, and the temple, shortly before full of fear and confusion, was filled with joy and gladness, the almighty Lord having appeared",
+  "claim": "The narrator states that Heliodorus fell in darkness, was carried out on a litter helpless, having clearly recognized God's sovereignty, lay speechless through the divine action, while the people blessed the Lord who had glorified his place, and the temple was filled with joy.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "temple",
+   "blessing",
+   "joy",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐνέργεια",
+    "gloss": "working"
+   },
+   {
+    "lemma": "δυναστεία",
+    "gloss": "sovereignty"
+   },
+   {
+    "lemma": "παντοκράτωρ",
+    "gloss": "almighty"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem temple",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ἐπεγνωωκότα in 3.28"
+  }
+ },
+ {
+  "id": "2Macc.3.31a",
+  "ref": "2Macc.3.31",
+  "end": "2Macc.3.34",
+  "heb": "ἠξίουν τὸν Ὀνίαν ἐπικαλέσασθαι τὸν ὕψιστον … Πολλὰ Ὀνίᾳα τῷ ἀρχιερεῖ χάριτας ἔχε, διὰ γὰρ αὐτὸν σοὶ κεχάρισται τὸ ζῆν Κύριος … σὺ δὲ ἐξ οὐρανοῦ μεμαστιγωμένος διάγγελλε πᾶσι τὸ μεγαλεῖον τοῦ θεοῦ κράτος",
+  "gloss": "they asked Onias to call upon the Most High … give much thanks to Onias the high priest, for on his account the Lord has granted you life; and you, scourged from heaven, proclaim to all the majestic power of God",
+  "claim": "The narrator states that Heliodorus' companions asked Onias to pray to the Most High; Onias, fearing the king would suspect Jewish foul play, offered sacrifice; the same young men reappeared and told Heliodorus that the Lord had spared his life because of Onias and that he must proclaim God's great power to all.",
+  "speaker": {
+   "type": "other_being",
+   "name": "the two young men",
+   "mediator": null
+  },
+  "addressee": "Heliodorus",
+  "evaluations": [
+   {
+    "evaluator": "the young men",
+    "of": "Onias",
+    "ref": "2Macc.3.33",
+    "note": "the Lord granted Heliodorus life on Onias' account"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "intercession",
+   "sacrifice",
+   "healing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὕψιστος",
+    "gloss": "Most High"
+   },
+   {
+    "lemma": "ἱλασμός",
+    "gloss": "atonement"
+   },
+   {
+    "lemma": "κράτος",
+    "gloss": "power"
+   }
+  ],
+  "form": {
+   "label": "epiphany speech",
+   "criterion": "direct speech of the apparitions (στάντες εἶπαν) within narrative"
+  },
+  "setting": "Jerusalem temple, Onias' sacrifice",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ γὰρ αὐτὸν σοὶ κεχάρισται τὸ ζῆν Κύριος",
+    "gloss": "for on his account the Lord has granted you life",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τὸν ὕψιστον",
+   "note": "title 'the Most High' (superlative) for God; also τὸ μεγαλεῖον … κράτος"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: Ὀνίᾳα in 3.33"
+  }
+ },
+ {
+  "id": "2Macc.3.35a",
+  "ref": "2Macc.3.35",
+  "end": "2Macc.3.36",
+  "heb": "ὁ δὲ Ἡλιόδωρος θυσίαν ἀνενεγκὼν τῷ θεῷ, καὶ εὐχὰς μεγίστας εὐξάμενος τῷ τὸ ζῆν περιποιήσαντι … ἐξεμαρτύρει δὲ πᾶσιν ἅπερ ἦν ὑπʼ ὄψιν τεθεαμένος ἔργα τοῦ μεγίστου θεοῦ",
+  "gloss": "and Heliodorus, offering a sacrifice to God and vowing very great vows to the one who had preserved his life … and he bore witness to all of the works of the greatest God which he had seen with his eyes",
+  "claim": "The narrator states that Heliodorus offered sacrifice, made great vows to the preserver of his life, took leave of Onias, returned to the king and testified to all of the works of the greatest God he had seen.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "vow",
+   "sacrifice",
+   "testimony"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐκμαρτυρέω",
+    "gloss": "testify"
+   },
+   {
+    "lemma": "μέγιστος",
+    "gloss": "greatest"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Heliodorus' departure",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τοῦ μεγίστου θεοῦ",
+   "note": "God called 'the greatest God'"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.3.37a",
+  "ref": "2Macc.3.37",
+  "end": "2Macc.3.39",
+  "heb": "Εἴ τινα ἔχεις πολέμιον ἡ πραγμάτων ἐπίβουλον, πέμψον αὐτὸν ἐκεῖ, καὶ μεμαστιγωμένον αὐτὸν προσδέξῃ, ἐάνπερ καὶ διασωθῇ, διὰ τὸ περὶ τὸν τόπον ἀληθῶς εἶναί τινα θεοῦ δύναμιν … αὐτὸς γὰρ ὁ τὴν κατοικίαν ἐπουράνιον ἔχων ἐπόπτης ἐστὶν καὶ βοηθὸς ἐκείνου τοῦ τόπου, καὶ τοὺς παραγινομένους ἐπὶ κακώσει τύπτων ἀπολλύει",
+  "gloss": "if you have any enemy or plotter against the state, send him there, and you will receive him back scourged, if indeed he survives, because there is truly some power of God around the place; for he who has his dwelling in heaven is overseer and helper of that place, and those who come to harm it he strikes and destroys",
+  "claim": "Heliodorus tells the king, who asked whom to send next to Jerusalem, to send an enemy, for he will return flogged if he survives, since a power of God is truly about the place, and the One dwelling in heaven watches over and defends it and destroys those who come to harm it.",
+  "speaker": {
+   "type": "human",
+   "name": "Heliodorus",
+   "mediator": null
+  },
+  "addressee": "King Seleucus",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "temple",
+   "protection",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπόπτης",
+    "gloss": "overseer"
+   },
+   {
+    "lemma": "βοηθός",
+    "gloss": "helper"
+   },
+   {
+    "lemma": "δύναμις",
+    "gloss": "power"
+   }
+  ],
+  "form": {
+   "label": "speech",
+   "criterion": "direct speech introduced by ἔφησεν"
+  },
+  "setting": "Seleucid court",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ τὸ περὶ τὸν τόπον ἀληθῶς εἶναί τινα θεοῦ δύναμιν",
+    "gloss": "because there is truly some power of God about the place",
+    "class": "causal",
+    "who": "God (as protector)"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.3.40a",
+  "ref": "2Macc.3.40",
+  "end": "2Macc.3.40",
+  "heb": "καὶ τὰ μέν καθʼ Ἡλιόδωρον καὶ τὴν τοῦ γαζοφυλακίου τήρησιν οὕτως ἐχώρησεν",
+  "gloss": "and the matters concerning Heliodorus and the protection of the treasury turned out thus",
+  "claim": "The narrator closes the episode of Heliodorus and the protection of the treasury.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "treasury",
+   "conclusion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τήρησις",
+    "gloss": "keeping"
+   }
+  ],
+  "form": {
+   "label": "episode closing formula",
+   "criterion": "summary sentence with μέν … οὕτως"
+  },
+  "setting": "end of the Heliodorus episode",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.1a",
+  "ref": "2Macc.4.1",
+  "end": "2Macc.4.6",
+  "heb": "Ὁ δὲ προειρημένος Σίμων, ὁ τῶν χρημάτων καὶ τῆς πατρίδος ἐνδείκτης γεγονώς, ἐκακολόγει τὸν Ὀνίαν ὡς οὗτός τε εἴη τὸν Ἡλιόδωρον ἐπισεσεικὼς καὶ τῶν κακῶν δημιουργὸς καθεστηκώς … καὶ τὸν εὐεργέτην τῆς πόλεως καὶ τὸν κηδεμόνα τῶν ὁμοεθνῶν καὶ ζηλωτὴν τῶν νόμων, ἐπίβουλον τῶν πραγμάτων ἐτόλμα λέγειν … ἑώρα γὰρ ἄνευ βασιλικῆς προνοίας ἀδύνατον εἶναι τυχεῖν εἰρήνης ἐπὶ τὰ πράγματα, καὶ τὸν Σίμωνα παῦλαν οὐ λημψόμενον τῆς ἀνοίας",
+  "gloss": "the aforementioned Simon, who had become informer about the money and against his country, slandered Onias as if he had incited Heliodorus and been the author of the evils … and the benefactor of the city and the protector of his compatriots and zealot for the laws he dared to call a plotter against the state … for he saw that without royal providence it was impossible for affairs to find peace, and that Simon would not cease from his folly",
+  "claim": "The narrator states that Simon slandered Onias as instigator of the evils and dared to call the city's benefactor and zealot for the laws a plotter; as the feud led to murders and Apollonius encouraged Simon, Onias went to the king, not as accuser of citizens but for the common good, seeing no peace possible without royal intervention.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Onias",
+    "ref": "2Macc.4.2",
+    "note": "benefactor of the city, protector of compatriots, zealot for the laws"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Simon",
+    "ref": "2Macc.4.1",
+    "note": "informer against money and country; his ἄνοια (folly)"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Onias",
+    "ref": "2Macc.4.5",
+    "note": "not an accuser of citizens but seeking the common good"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "slander",
+   "peace",
+   "priesthood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐεργέτης",
+    "gloss": "benefactor"
+   },
+   {
+    "lemma": "ζηλωτής",
+    "gloss": "zealot"
+   },
+   {
+    "lemma": "ἄνοια",
+    "gloss": "folly"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem under the high priest Onias in the reign of Seleucus IV",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ἑώρα γὰρ ἄνευ βασιλικῆς προνοίας ἀδύνατον εἶναι τυχεῖν εἰρήνης ἐπὶ τὰ πράγματα",
+    "gloss": "for he saw that without royal providence peace was impossible",
+    "class": "causal",
+    "who": "Onias"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.7a",
+  "ref": "2Macc.4.7",
+  "end": "2Macc.4.10",
+  "heb": "ὑπενόθευσεν Ἰάσων ὁ ἀδελφὸς Ὀνίου τὴν ἀρχιερωσύνην … ἐὰν ἐπιχορηγηθῇ διὰ τῆς ἐξουσίας αὐτοῦ γυμνάσιον καὶ ἐφηβίαν αὐτῷ συστήσασθαι, καὶ τοὺς ἐν Ἰεροσολύμοις Ἀντιοχεῖς ἀναγράψαι … εὐθέως πρὸς τὸν Ἑλληνικὸν χαρακτῆρα τοὺς ὁμοφύλους μετέστησε",
+  "gloss": "Jason the brother of Onias obtained the high priesthood by corruption … if it were granted through his authority to set up a gymnasium and ephebate for him, and to register those in Jerusalem as Antiochenes … at once he shifted his fellow countrymen to the Greek way of life",
+  "claim": "The narrator states that when Seleucus died and Antiochus Epiphanes took the throne, Jason, Onias' brother, gained the high priesthood by promising 360 talents and 80 more, plus 150 for the right to found a gymnasium and ephebate and enroll Jerusalemites as Antiochenes, and on taking office converted his countrymen to the Greek way.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jason",
+    "ref": "2Macc.4.7",
+    "note": "obtained the high priesthood by corruption (ὑπενόθευσεν)"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "high priesthood",
+   "bribery",
+   "gymnasium",
+   "hellenism"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὑπονοθεύω",
+    "gloss": "obtain by corruption"
+   },
+   {
+    "lemma": "γυμνάσιον",
+    "gloss": "gymnasium"
+   },
+   {
+    "lemma": "Ἑλληνικός",
+    "gloss": "Greek"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Macc.1.14",
+    "type": "callback",
+    "note": "building a gymnasium in Jerusalem (γυμνάσιον ἐν Ιεροσολύμοις)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Josephus, Antiquities 12.237-241; Seleucid royal finance; gymnasium/polis grants in Hellenistic inscriptions (e.g. Tyriaion)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.11a",
+  "ref": "2Macc.4.11",
+  "end": "2Macc.4.12",
+  "heb": "καὶ τὰ κείμενα τοῖς Ἰουδαίοις φιλάνθρωπα βασιλικὰ διὰ Ἰωάννου τοῦ πατρὸς Εὐπολέμου, τοῦ ποιησαμένου τὴν πρεσβίαν ὑπέρ φιλίας καὶ συμμαχίας πρὸς τοὺς Ῥωμαίους, παρώσας … καὶ τὰς μέν νομίμας καταλύων πολιτίας, παρανόμους ἐθισμοὺς ἐκαίνιζεν … ἀσμένως γὰρ ὑπʼ αὐτὴν ἀκρόπολιν γυμνάσιον καθίδρυσεν, καὶ τοὺς κρατίστους τῶν ἐφʼ ἡμῶν ὑποτάσσων ὑπὸ πέτασον ἤγαγεν",
+  "gloss": "and setting aside the royal privileges established for the Jews through John father of Eupolemus, who made the embassy for friendship and alliance with the Romans … and dissolving the lawful polities, he introduced unlawful customs … for gladly he founded a gymnasium right under the citadel, and leading the best of the young men he put them under the petasos",
+  "claim": "The narrator states that Jason set aside the royal privileges obtained by John father of Eupolemus, abolished the lawful constitution, introduced unlawful customs, founded a gymnasium under the citadel and made the noblest youths wear the petasos.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jason",
+    "ref": "2Macc.4.11",
+    "note": "dissolved lawful polities and introduced unlawful customs"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "hellenism",
+   "gymnasium",
+   "law",
+   "alliance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φιλάνθρωπον",
+    "gloss": "privilege"
+   },
+   {
+    "lemma": "παράνομος",
+    "gloss": "unlawful"
+   },
+   {
+    "lemma": "πέτασος",
+    "gloss": "petasos hat"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τοὺς κρατίστους",
+   "note": "superlative: 'the best' of the young men"
+  },
+  "links": [
+   {
+    "ref": "1Macc.8.17",
+    "type": "callback",
+    "note": "Eupolemus son of John sent to Rome for φιλία καὶ συμμαχία"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Eupolemus the Jewish historian (fragments); Antiochus III's grant to the Jews (Josephus, Antiquities 12.138-144)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.13a",
+  "ref": "2Macc.4.13",
+  "end": "2Macc.4.15",
+  "heb": "ἀκμὴ τοῦ Ἑλληνισμοῦ καὶ πρόσβασις ἀλλοφυλισμοῦ διὰ τὴν τοῦ ἀσεβοῦς καὶ οὐκ ἀρχιερέως Ἰάσονος ὑπερβάλλουσαν ἀναγνείαν … ὥστε μηκέτι περὶ τὰς τοῦ θυσιαστηρίου λειτουργίας προθύμους εἶναι τοὺς ἱερεῖς, ἀλλὰ τοῦ μέν νεὼ καταφρονοῦντες καὶ τῶν θυσιῶν ἀμελοῦντες ἔσπευδον μετέχειν τῆς ἐν παλαίστρῃ παρανόμου χορηγίας … καὶ τὰς μέν πατρῴας τιμὰς ἐν οὐδενὶ τεθειμένοι, τὰς δὲ Ἐλληνικὰς δόξας καλλίστας ἡγούμενοι",
+  "gloss": "a height of Hellenism and advance of foreign ways through the surpassing impurity of Jason, impious and no high priest … so that the priests were no longer eager for the services of the altar, but, despising the sanctuary and neglecting the sacrifices, they hastened to share in the unlawful provision in the palaestra … setting at nothing the ancestral honors and esteeming the Greek glories finest",
+  "claim": "The narrator states that through the impurity of Jason, impious and no high priest, Hellenism reached a peak, so that the priests neglected the altar and sacrifices to join the unlawful exercises in the palaestra at the gong, valuing Greek honors above ancestral ones.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jason",
+    "ref": "2Macc.4.13",
+    "note": "τοῦ ἀσεβοῦς καὶ οὐκ ἀρχιερέως, impious and no high priest"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the priests",
+    "ref": "2Macc.4.14",
+    "note": "despised the sanctuary and neglected the sacrifices"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "hellenism",
+   "priesthood",
+   "sacrifice",
+   "gymnasium"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Ἑλληνισμός",
+    "gloss": "Hellenism"
+   },
+   {
+    "lemma": "ἀλλοφυλισμός",
+    "gloss": "foreign ways"
+   },
+   {
+    "lemma": "ἀναγνεία",
+    "gloss": "impurity"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τὰς δὲ Ἐλληνικὰς δόξας καλλίστας ἡγούμενοι",
+   "note": "the priests rank Greek honors as finest and ancestral honors as nothing (the narrator reports and censures this ranking)"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ἧυ for ἦν in 4.13"
+  }
+ },
+ {
+  "id": "2Macc.4.16a",
+  "ref": "2Macc.4.16",
+  "end": "2Macc.4.17",
+  "heb": "ὦς καὶ χάριν περιέσχεν αὐτοὺς χαλεπὴ περίστασις, καὶ ὧν ἐζήλουν τὰς ἀγωγὰς καὶ καθʼ ὃ ἅπαν ἤθελον ἐξομοιοῦσθαι, τοὺς πολεμίους καὶ τιμωρητάς ἔσχον … ἀσεβεῖν γὰρ εἰς τοὺς θείους νόμους οὐ ῥᾴδιον· ἀλλὰ ταῦτα ὁ ἀκόλουθος καιρὸς δηλώσει",
+  "gloss": "for which reason a grievous calamity overtook them, and those whose ways they emulated and wished to be like in everything, they had as enemies and avengers … for to act impiously against the divine laws is no light thing; but this the following time will show",
+  "claim": "The narrator states that for this reason disaster overtook them and those they imitated became their enemies and punishers, since impiety against the divine laws is not a light matter, as the subsequent events will show.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "retribution",
+   "impiety",
+   "law"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀσεβέω",
+    "gloss": "act impiously"
+   },
+   {
+    "lemma": "τιμωρητής",
+    "gloss": "avenger"
+   },
+   {
+    "lemma": "θεῖος",
+    "gloss": "divine"
+   }
+  ],
+  "form": {
+   "label": "narrator's comment",
+   "criterion": "gnomic sentence with γάρ and forward reference (ὁ ἀκόλουθος καιρὸς δηλώσει)"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὦς καὶ χάριν",
+    "gloss": "for which reason",
+    "class": "causal",
+    "who": "narrator's explanation of the calamity"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Macc.5.1",
+    "type": "callback",
+    "note": "forward reference to the later narrative of calamity"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "ὦς χάριν (4.16) printed with circumflex; read as ὧν χάριν/ὡς; links to the book's later chapters are by forward reference only"
+  }
+ },
+ {
+  "id": "2Macc.4.18a",
+  "ref": "2Macc.4.18",
+  "end": "2Macc.4.20",
+  "heb": "Ἀγομένου δέ πενταετηρικοῦ ἀγῶνος ἐν Τύρῳ … ἀπέστειλεν Ἰάσων ὁ μιερὸς θεωροὺς ὡς ἀπὸ Ἰεροσολύμων Ἀντιοχέας παρακομίζοντας ἀργυρίου δραχμὰς τριακοσίους εἰς τὴν τοῦ Ἡρακλέους θυσίαν … εἰς τὰς τῶν τριηρέων κατασκευάς",
+  "gloss": "when the quinquennial games were being held at Tyre … the polluted Jason sent envoys as Antiochenes from Jerusalem carrying three hundred silver drachmas for the sacrifice of Heracles … for the construction of the triremes",
+  "claim": "The narrator states that at the quinquennial games at Tyre, in the king's presence, the vile Jason sent delegates as Antiochenes from Jerusalem with 300 drachmas for the sacrifice to Heracles, but the bearers asked that it be used not for sacrifice but for building triremes.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jason",
+    "ref": "2Macc.4.19",
+    "note": "ὁ μιερὸς, the polluted"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the envoys",
+    "ref": "2Macc.4.19",
+    "note": "asked not to use the money for sacrifice"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "games",
+   "idolatry",
+   "sacrifice"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θεωρός",
+    "gloss": "envoy"
+   },
+   {
+    "lemma": "Ἡρακλῆς",
+    "gloss": "Heracles"
+   },
+   {
+    "lemma": "μιαρός",
+    "gloss": "polluted"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Tyre, quinquennial games",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Tyrian Heracles (Melqart) cult and games; Phoenician inscriptions",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: μιερὸς for μιαρὸς"
+  }
+ },
+ {
+  "id": "2Macc.4.21a",
+  "ref": "2Macc.4.21",
+  "end": "2Macc.4.22",
+  "heb": "Ἀποσταλέντος δέ εἰς Αἴγυπτον Ἀπολλωνίου τοῦ Μενεσθέως διὰ τὰ πρωτοκλήσια ξοῦ Φιλομήτορος βασιλέως … μεγαλομερῶς δὲ ὑπὸ τοῦ Ἰάσονος καὶ τῆς πόλεως ἀποδεχθεὶς μετὰ δᾳδουχίας καὶ βοῶν εἰσεδέχθη",
+  "gloss": "when Apollonius son of Menestheus was sent to Egypt for the enthronement of Philometor the king … magnificently received by Jason and the city, he was welcomed with torches and shouts",
+  "claim": "The narrator states that when Apollonius went to Egypt for Ptolemy Philometor's enthronement, Antiochus, learning that Philometor was hostile, looked to his security, came via Joppa to Jerusalem, was received with torches and acclamation by Jason and the city, and then marched to Phoenicia.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "reception",
+   "egypt"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πρωτοκλήσια",
+    "gloss": "enthronement"
+   },
+   {
+    "lemma": "δᾳδουχία",
+    "gloss": "torch procession"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Joppa and Jerusalem, c. 172 BCE",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ptolemy VI Philometor's coming of age (c. 172 BCE); Polybius on Seleucid-Ptolemaic relations",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ξοῦ for τοῦ in 4.21; αὐτὸν refers to Philometor, not Apollonius, by sense"
+  }
+ },
+ {
+  "id": "2Macc.4.23a",
+  "ref": "2Macc.4.23",
+  "end": "2Macc.4.26",
+  "heb": "εἰς ἑαυτὸν κατήντησεν ἀρχιερωσύνην, ὑπερβάλλων τὸν Ἰάσονα τάλαντα ἀργυρίου τριακόσια … τῆς μέν ἀρχιερωσύνης οὐδὲν ἄξιον φέρων, θυμοὺς δὲ ὠμοῦ τυράννου καὶ θηρὸς βαρβάρου ὀργὰς ἔχων … καὶ ὁ μέν Ἰάσων ὁ τὸν ἴδιον ἀδελφὸν ὑπονοθεύσας, ὑπονοθευθεὶς ὑφʼ ἑτέρου φυγὰς εἰς τὴν Ἀμμανῖτιν χώραν συνήλαστο",
+  "gloss": "he secured the high priesthood for himself, outbidding Jason by three hundred talents of silver … bringing nothing worthy of the high priesthood, but having the passions of a cruel tyrant and the rage of a savage beast … and Jason, who had supplanted his own brother, supplanted by another, was driven as a fugitive into the Ammanite country",
+  "claim": "The narrator states that after three years Jason sent Menelaus, brother of Simon, with money to the king; Menelaus flattered the king and secured the high priesthood by outbidding Jason by 300 talents, came with royal orders but nothing worthy of the office, with a tyrant's and beast's temper, and Jason, who had supplanted his brother, was himself supplanted and fled to Ammanitis.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Menelaus",
+    "ref": "2Macc.4.25",
+    "note": "nothing worthy of the high priesthood; passions of a cruel tyrant and rage of a savage beast"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Jason",
+    "ref": "2Macc.4.26",
+    "note": "the supplanter supplanted"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "high priesthood",
+   "bribery",
+   "tyranny",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρχιερωσύνη",
+    "gloss": "high priesthood"
+   },
+   {
+    "lemma": "τύραννος",
+    "gloss": "tyrant"
+   },
+   {
+    "lemma": "ὑπονοθεύω",
+    "gloss": "supplant"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὑπερβάλλων τὸν Ἰάσονα τάλαντα ἀργυρίου τριακόσια",
+   "note": "Menelaus outbids Jason by 300 talents"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ἡ δὲ for ὁ δὲ in 4.24"
+  }
+ },
+ {
+  "id": "2Macc.4.27a",
+  "ref": "2Macc.4.27",
+  "end": "2Macc.4.29",
+  "heb": "ὁ δὲ Μενέλαος τῆς μέν ἀρχῆς ἐκράτει, τῶν δὲ ἐπηγγελμένων τῷ βασιλεῖ χρημάτων οὐδὲν εὐτάκτει … δι᾿ ἣν αἰτίαν οἱ δύο ὑπὸ τοῦ βασιλέως προσεκλήθησαν",
+  "gloss": "and Menelaus held the office, but of the money promised to the king he paid nothing regularly … for which reason the two were summoned by the king",
+  "claim": "The narrator states that Menelaus failed to pay the promised money despite demands by Sostratus, commander of the citadel, so both were summoned by the king, Menelaus leaving his brother Lysimachus as deputy and Sostratus leaving Crates.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "tribute",
+   "high priesthood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀπαίτησις",
+    "gloss": "demand for payment"
+   },
+   {
+    "lemma": "διάδοχος",
+    "gloss": "deputy"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem and the Seleucid court under Antiochus IV Epiphanes",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "δι᾿ ἣν αἰτίαν",
+    "gloss": "for which reason",
+    "class": "causal",
+    "who": "the king"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.30a",
+  "ref": "2Macc.4.30",
+  "end": "2Macc.4.34",
+  "heb": "συνέβη Ταρσεῖς καὶ Μαλλώτας στασιάζειν, διὰ τὸ Ἀντιοχίδι τῇ παλλακῇ τοῦ βασιλέως ἐν δωρεᾷ δίδοσθαι … χρυσώματά τινα τῶν τοῦ ἱεροῦ νοσφισάμενος ἐχαρίσατο τῷ Ἀνδρονίκῳ … παρεκάλει χειρώσασθαι τὸν Ὀνίαν … ὃν καὶ παραχρῆμα παρέκλεισεν, οὐκ αἰδεσθεὶς τὸ δίκαιον",
+  "gloss": "it happened that the people of Tarsus and Mallus revolted, because they were given as a gift to Antiochis the king's concubine … stealing some gold vessels of the temple he gave them to Andronicus … he urged him to do away with Onias … whom he at once put out of the way, not respecting justice",
+  "claim": "The narrator states that while the king went to quell a revolt of Tarsus and Mallus, leaving Andronicus as deputy, Menelaus stole temple gold vessels, gave some to Andronicus and sold others in Tyre; Onias exposed him from the asylum at Daphne, and Menelaus induced Andronicus, who lured Onias out with sworn pledges and killed him without regard for justice.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Andronicus",
+    "ref": "2Macc.4.34",
+    "note": "lured Onias by deceit and sworn pledge, οὐκ αἰδεσθεὶς τὸ δίκαιον"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Menelaus",
+    "ref": "2Macc.4.32",
+    "note": "stole temple vessels"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "sacrilege",
+   "murder",
+   "asylum",
+   "oath"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄσυλος",
+    "gloss": "inviolable"
+   },
+   {
+    "lemma": "νοσφίζω",
+    "gloss": "embezzle"
+   },
+   {
+    "lemma": "δόλος",
+    "gloss": "deceit"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Antioch and Daphne",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ τὸ Ἀντιοχίδι τῇ παλλακῇ τοῦ βασιλέως ἐν δωρεᾷ δίδοσθαι",
+    "gloss": "because they were given as a gift to Antiochis",
+    "class": "causal",
+    "who": "the cities of Tarsus and Mallus"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "sanctuary of Apollo at Daphne near Antioch; Tarsus and Mallus in Cilicia; murder of Onias III (cf. Diodorus 30.7.2 on Andronicus)",
+  "ambiguity": "ἀπήνεγκεν in 4.33 (he 'reported'/'denounced') lacks an explicit object",
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.35a",
+  "ref": "2Macc.4.35",
+  "end": "2Macc.4.38",
+  "heb": "οὐ μόνον Ἰουδαῖοι, πολλοὶ δὲ καὶ τῶν ἄλλων ἐθνῶν ἐδείναζον καὶ ἐδυσφόρουν ἐπὶ τῷ τοῦ ἀνδρὸς ἀδίκῳ φόνῳ … δακρύσας διὰ τὴν τοῦ μετηλλαχότος σωφροσύνην καὶ πολλὴν εὐταξίαν … ἐκεῖτὸν μιαιφόνον ἀπεκόσμησεν, τοῦ κυρίου τὴν ἀξίαν αὐτῷ κόλασιν ἀποδόντος",
+  "gloss": "not only Jews but many of the other nations were indignant and grieved at the unjust murder of the man … weeping because of the self-control and great good order of the deceased … there he removed the murderer from the world, the Lord repaying him the punishment he deserved",
+  "claim": "The narrator states that Jews and many Gentiles resented Onias' unjust murder; on the king's return the Jews of the city, with Greeks sharing their hatred of evil, petitioned him; Antiochus, grieved and weeping for Onias' virtue, stripped Andronicus and executed him at the very place of his crime, the Lord rendering him due punishment.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Onias",
+    "ref": "2Macc.4.37",
+    "note": "σωφροσύνη and great εὐταξία"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Andronicus",
+    "ref": "2Macc.4.38",
+    "note": "μιαιφόνος, bloodstained murderer"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the Greeks of the city",
+    "ref": "2Macc.4.36",
+    "note": "shared hatred of evil"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "justice",
+   "murder",
+   "punishment",
+   "mourning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κόλασις",
+    "gloss": "punishment"
+   },
+   {
+    "lemma": "μιαιφόνος",
+    "gloss": "murderer"
+   },
+   {
+    "lemma": "σωφροσύνη",
+    "gloss": "self-control"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Antioch",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Diodorus 30.7.2 (execution of Andronicus, though for another murder)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: ἐκεῖτὸν (missing space) in 4.38"
+  }
+ },
+ {
+  "id": "2Macc.4.39a",
+  "ref": "2Macc.4.39",
+  "end": "2Macc.4.42",
+  "heb": "Γενομένων δὲ πολλῶν ἱεροσυλημάτων κατὰ τὴν πόλιν ὑπὸ τοῦ Λυσιμάχου μετὰ τῆς τοῦ Μενελάου γνώμης … κατήρξατο χειρῶν ἀδίκων, προηγησαμένου τινὸς Αὑρανοῦ προβεβηκότος τὴν ἡλικίαν, οὐδὲν δὲ ἧττον καὶ τὴν ἄγνοιαν … αὐτὸν δὲ τὸν ἱερόσυλον παρὰ τὸ γαζοφυλάκιον ἐχειρώσαντο",
+  "gloss": "when many sacrileges had been committed in the city by Lysimachus with the consent of Menelaus … he began unjust violence, led by a certain Auranus, advanced in age and no less in folly … and the temple-robber himself they killed beside the treasury",
+  "claim": "The narrator states that when Lysimachus, with Menelaus' consent, committed many sacrileges and the crowd rose against him, he armed about 3,000 men and began violence under Auranus; the people attacked with stones, clubs and ashes, wounded and routed them, and killed the temple-robber by the treasury.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Lysimachus",
+    "ref": "2Macc.4.42",
+    "note": "ὁ ἱερόσυλος, the temple-robber"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Auranus",
+    "ref": "2Macc.4.40",
+    "note": "advanced in age and no less in folly"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "sacrilege",
+   "riot",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἱεροσύλημα",
+    "gloss": "sacrilege"
+   },
+   {
+    "lemma": "ἱερόσυλος",
+    "gloss": "temple-robber"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Jerusalem",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "δι᾿ ἣν αἰτίαν",
+    "gloss": "for which reason",
+    "class": "causal",
+    "who": "the crowd"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οὐδὲν δὲ ἧττον καὶ τὴν ἄγνοιαν",
+   "note": "comparison: Auranus' folly no less than his age"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.43a",
+  "ref": "2Macc.4.43",
+  "end": "2Macc.4.47",
+  "heb": "Περὶ δὲ τούτων ἐνέστη κρίσις ἐπὶ τὸν Μενέλαον … ἐπηγγείλατο χρήματα ἱκανὰ τῷ Πτολεμαίῳ Δορυμένους, πρὸς τὸ πεῖσαι τὸν βασιλέα … καὶ τὸν μέν τῆς ὅλης κακίας αἴτιον Μενέλαον ἀπέλυσεν τῶν κατηγορημένων, τοῖς δὲ ταλαιπώροις, οἵτινες εἰ καὶ ἐπὶ Σκυθῶν ἔλεγον ἀπελύθησαν ἀκατάγνωστοι, τούτοις θάνατον ἀπέκρινεν",
+  "gloss": "and concerning these things a case was brought against Menelaus … promised much money to Ptolemy son of Dorymenes to persuade the king … and Menelaus, the cause of the whole evil, he acquitted of the charges, and those wretched men, who would have been released as innocent even if they had pleaded before Scythians, he sentenced to death",
+  "claim": "The narrator states that three men from the senate accused Menelaus before the king at Tyre; Menelaus bribed Ptolemy son of Dorymenes, who swayed the king, so that Menelaus, cause of all the evil, was acquitted and the accusers, who would have been acquitted even by Scythians, were condemned to death.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Menelaus",
+    "ref": "2Macc.4.47",
+    "note": "cause of the whole evil"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the accusers",
+    "ref": "2Macc.4.47",
+    "note": "innocent; would be acquitted even before Scythians"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "trial",
+   "bribery",
+   "injustice"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κρίσις",
+    "gloss": "judgment"
+   },
+   {
+    "lemma": "κακία",
+    "gloss": "evil"
+   },
+   {
+    "lemma": "ἀκατάγνωστος",
+    "gloss": "blameless"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Tyre, royal hearing",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "πρὸς τὸ πεῖσαι τὸν βασιλέα",
+    "gloss": "in order to persuade the king",
+    "class": "purpose",
+    "who": "Menelaus"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "εἰ καὶ ἐπὶ Σκυθῶν",
+   "note": "implied comparison: the king's judgment worse than that of Scythians"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Macc.4.48a",
+  "ref": "2Macc.4.48",
+  "end": "2Macc.4.50",
+  "heb": "ταχέως οὗν τὴν ἄδικον ζημίαν ὑπέσχον οἱ περὶ πόλεως καὶ δήμων καὶ τῶν ἱερῶν σκευῶν προηγορήσαντες … καὶ Τύριοι μισοπονηρεύσαντες τὰ πρὸς τὴν κηδίαν αὐτῶν μεγαλομερῶς ἐχορήγησαν … ὁ δὲ Μενέλαος διὰ τὰς τῶν κρατούντων πλεονεξίας ἔμενεν ἐπὶ τῇ ἀρχῇ, ἐπιφυόμενος τῇ κακίᾳ, μέγας τῶν πολιτῶν ἐπίβουλος καθεστώς",
+  "gloss": "quickly therefore those who had spoken for the city and the people and the sacred vessels suffered the unjust penalty … and the Tyrians, hating the evil, provided magnificently for their burial … but Menelaus, through the greed of those in power, remained in office, growing in wickedness, a great plotter against the citizens",
+  "claim": "The narrator states that the advocates for the city, people and sacred vessels suffered unjust execution, that the Tyrians, hating the wrong, buried them lavishly, and that Menelaus stayed in office through the greed of the powerful, growing in wickedness as a great enemy of the citizens.",
+  "speaker": {
+   "type": "narrator",
+   "name": "the epitomist",
+   "mediator": null
+  },
+  "addressee": "readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Menelaus",
+    "ref": "2Macc.4.50",
+    "note": "grew in wickedness, great plotter against the citizens"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the Tyrians",
+    "ref": "2Macc.4.49",
+    "note": "hated evil and buried the victims"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "those in power",
+    "ref": "2Macc.4.50",
+    "note": "greed"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "injustice",
+   "burial",
+   "greed"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πλεονεξία",
+    "gloss": "greed"
+   },
+   {
+    "lemma": "μισοπονηρέω",
+    "gloss": "hate evil"
+   },
+   {
+    "lemma": "ἐπίβουλος",
+    "gloss": "plotter"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historiographic narrative with participial chains and γάρ explanations"
+  },
+  "setting": "Tyre and Jerusalem",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "δι᾿ ἣν αἰτίαν",
+    "gloss": "for which reason",
+    "class": "causal",
+    "who": "the Tyrians"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ }
+]

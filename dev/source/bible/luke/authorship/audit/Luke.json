@@ -1,0 +1,42 @@
+{
+ "book": "Luke",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.from",
+   "problem": "The lane's lower bound (62) is the upper figure of an early-date position whose own lower bound is null (early date before Acts: None..62). The lane therefore does not envelope that position and narrows the range by convention, not by evidence. The Pauline analyst (Eph, Col, 2Thess, Pastorals) and the Hebrews-Revelation analyst (Heb, Jas, 1-2Pet, Rev) set the lane bound to null whenever a position's bound is open; the Gospels/Acts analyst alone substitutes a number. Similar evidence therefore yields a numeric envelope here and null elsewhere.",
+   "evidence": "Computed the envelope of timeline.written.positions with a script: at least one position has from=null, yet the lane gives from=62. Compared with Eph.json, Col.json, 2Thess.json, 1Tim.json, Heb.json, Rev.json, whose lanes carry null where any position is open.",
+   "proposed_fix": "Set timeline.written.from to null and add to basis: 'Lower bound open: the early-date position (early date before Acts: None..62) gives only an upper figure.' Alternatively, record the holder's own lower figure once verified from the work, and use it."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read",
+   "problem": "The 'read' lane extends to c. 170-180 by adding attestation termini (Papias, Muratorian Fragment, Irenaeus) as positions. These are latest dates by which the book existed or was named, not the first audience's reception, which the brief defines as the 'read' lane. The Pauline and Hebrews-Revelation analysts set 'read' equal to the composition positions. Across the three analysts the same kind of evidence is placed in different lanes, so the three-time band is not comparable from book to book.",
+   "evidence": "Luke.json timeline.read.positions contain 'None..130' (Papias) and/or 'None..170'/'None..180' (Muratorian, Irenaeus); compare Rom.json, Phil.json, Heb.json, Rev.json, where read = written positions.",
+   "proposed_fix": "Make timeline.read follow the composition positions only (first audience on receipt, by inference), as in the other two corpora. Move the attestation termini into timeline.written as explicit 'terminus ante quem' positions (from null, to = year) or into the basis text, and apply the same rule in all 27 New Testament records."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Missing major witnesses to the attribution: Irenaeus, Against Heresies 3.14.1 (Luke inseparable from Paul, argued from the 'we' passages; flagged unresolved), Eusebius EH 3.4.6 (Luke, of Antioch, a physician, wrote the Gospel and Acts), Jerome, De viris illustribus 7. Marcion's Gospel (c. 140) as a witness to Luke is flagged but not recorded.",
+   "evidence": "witnesses[] holds Irenaeus 3.1.1 only; unresolved[0] and [1].",
+   "proposed_fix": "Add these witnesses with links and tiers; add Marcion (via Tertullian, Against Marcion 4) with the Tyson debate as a conflict."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[8]",
+   "problem": "A tier-3 claim (Josephus on Quirinius' census) is sourced to a tier-6 Wikipedia survey; the primary was not opened.",
+   "evidence": "witnesses[8].link = en.wikipedia.org/wiki/Census_of_Quirinius; verified 'search'.",
+   "proposed_fix": "Link Josephus, Antiquities 18.1-2 on lexundria.com (the host pattern the project has verified) and mark verified accordingly."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[7].link; scholarship[4].link etc.",
+   "problem": "Link host or path is malformed or non-canonical: https://Www.Wikipedia.org/wiki/Papyrus_4; https://wikipedia.com/wiki/Lukan_authorship; https://wikipedia.com/wiki/Griesbach_theory.",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

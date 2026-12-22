@@ -1,0 +1,42 @@
+{
+ "book": "Esth",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Major witnesses bearing directly on Esther's status are missing. (1) Origen's list (Eusebius EH 6.25) includes Esther; it is on the project-verified CCEL page, yet appears only under unresolved, while Melito's omission is recorded. (2) b. Megillah 7a records the debate on whether Esther was composed by the Holy Spirit and Samuel's view that Esther 'does not defile the hands'. (3) Athanasius, Festal Letter 39 (AD 367), places Esther outside the canon. It falls after the AD 300 tier-4 limit but is a principal reception witness. Recording Melito's omission without Origen's inclusion leaves the reception evidence one-sided.",
+   "evidence": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html (Origen's list; host verified by the project). Megillah and Athanasius (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Add Origen (tier 4) and b. Megillah 7a (tier 5) as witnesses, and Athanasius as later reception. Add to conflicts: 'Origen lists Esther; Melito omits it; b. Megillah 7a records a debate over its inspiration.'"
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[3]",
+   "problem": "Josephus, Ant. 11.184-296 has no link, although the lexundria pattern is verified. To the auditor's knowledge the content (the king is Artaxerxes, Xerxes' son) is accurate.",
+   "evidence": "BRIEF.md host list; (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add https://lexundria.com/j_aj/11.184-11.296/wst (or a narrower range) after fetching."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[4]",
+   "problem": "Melito is marked 'search', but the same page is marked 'fetched' in every other record of this wave, and its content (no Esther) is correct.",
+   "evidence": "https://bible-researcher.com/melito.html",
+   "proposed_fix": "Quote the list from the fetched page and set verified to 'fetched'."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[0]",
+   "problem": "The Fox and Berlin positions are recorded from works not opened, under verified 'search'. The brief requires such content to be flagged as prior knowledge.",
+   "evidence": "Record: scholarship[0].basis.",
+   "proposed_fix": "Append to verified: 'search; position from the analyst's prior knowledge, unverified'."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions[0]",
+   "problem": "'Jews of the Persian provinces receive the Purim letters' concerns letters described inside the narrative, not the reception of the book.",
+   "evidence": "Record: original_audience.basis.",
+   "proposed_fix": "Label: '(letters within the narrative; reception of the book is inference)'."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

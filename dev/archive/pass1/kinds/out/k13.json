@@ -1,0 +1,5739 @@
+{
+ "batch": "k13",
+ "complete": true,
+ "new_kinds": [
+  {
+   "kind": "confession",
+   "definition": "Confession of sin: the speaker acknowledges his own, his people's or his fathers' sin or guilt, usually before God; distinct from a neutral narrative of the past because the utterance is itself an admission of guilt.",
+   "markers": "first-person ἡμάρτομεν / ἥμαρτον / ἡμάρτηκα; ᾔσχυμμαι; ἠπειθήσαμεν, οὐκ ἠκούσαμεν; Hebrew חטאנו"
+  },
+  {
+   "kind": "grant",
+   "definition": "Performative grant or appointment: an authority, by the act of declaring it, confers an office, status, right, gift, exemption, release or pardon (as distinct from commanding a future act of the addressee or promising a future act of the speaker).",
+   "markers": "first-person present or perfect performatives ἀφίημι, ἀπολύω, δίδωμι, ἵστημι, καθίστημι, καθεστάκαμεν, ἀπολελύκαμεν; decree formulas κρίνομεν, εὐδόκησαν τοῦ εἶναι; jussive grants of immunity (ἔστωσαν ἀτελείας)"
+  }
+ ],
+ "claims": {
+  "Bar.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὗτοι οἱ λόγοι nominal superscription",
+   "basis": "book's self-designation of author, place, date"
+  },
+  "Bar.1.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέγνω aorist indicative",
+   "basis": "narrative report of public reading"
+  },
+  "Bar.1.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔκλαιον, συνήγαγον indicatives",
+   "basis": "narrative of exiles' mourning and collection"
+  },
+  "Bar.1.10a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "προσεύξασθε, ἀγοράσατε imperatives",
+   "basis": "exiles instruct Jerusalem to offer and pray for the king"
+  },
+  "Bar.1.13a": {
+   "kind": "command",
+   "also": [],
+   "marker": "προσεύξασθε imperative; ἀναγνώσεσθε future as command",
+   "basis": "request for prayer and instruction to read the book"
+  },
+  "Bar.1.15a": {
+   "kind": "confession",
+   "also": [
+    "prayer_praise",
+    "verdict"
+   ],
+   "marker": "ἐρεῖτε; ἡμῖν δὲ αἰσχύνη; ὧν ἡμάρτομεν",
+   "basis": "prescribed confession of sin ascribing righteousness to God and shame to the people"
+  },
+  "Bar.1.19a": {
+   "kind": "confession",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἥμεθα ἀπειθοῦντες; οὐκ ἠκούσαμεν first-person plural",
+   "basis": "confession of continuous disobedience since the Exodus"
+  },
+  "Bar.2.1a": {
+   "kind": "assertion",
+   "also": [
+    "confession"
+   ],
+   "marker": "ἔστησεν Κύριος aorist; ὅτι ἡμάρτομεν",
+   "basis": "confession states God fulfilled his word because they sinned"
+  },
+  "Bar.2.6a": {
+   "kind": "verdict",
+   "also": [
+    "confession",
+    "prayer_praise"
+   ],
+   "marker": "δίκαιος ὁ κύριος evaluative predicate",
+   "basis": "confession declares the Lord righteous and the people shamed"
+  },
+  "Bar.2.11a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "vocative Κύριε; ἐξελοῦ imperative of petition",
+   "basis": "petition for deliverance with confession"
+  },
+  "Bar.2.16a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "vocative Κύριε; κάτιδε, κλῖνον imperatives",
+   "basis": "petition that God look and hear, with argument from the dead"
+  },
+  "Bar.2.19a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "καταβάλλομεν τὸν ἔλεον κατὰ πρόσωπόν σου, vocative",
+   "basis": "supplication disclaiming merit"
+  },
+  "Bar.2.21a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "Οὕτως εἶπεν Κύριος; Κλίνατε imperative; conditional threat",
+   "basis": "quoted oracle commanding submission with threat on disobedience"
+  },
+  "Bar.2.24a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἔστησας aorist indicative addressed to God",
+   "basis": "confession that God fulfilled prophetic threats"
+  },
+  "Bar.2.27a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise",
+    "warning"
+   ],
+   "marker": "ἐποίησας indicative; quoted Ἐὰν μὴ ἀκούσητε threat",
+   "basis": "confession of God's gentle dealing and recall of Mosaic warning"
+  },
+  "Bar.2.30a": {
+   "kind": "promise",
+   "also": [
+    "prediction"
+   ],
+   "marker": "δώσω first-person future; γνώσονται",
+   "basis": "quoted divine speech promising a new heart and foretelling return"
+  },
+  "Bar.2.34a": {
+   "kind": "promise",
+   "also": [],
+   "marker": "ἀποστρέψω, στήσω first-person futures",
+   "basis": "quoted divine promise of return and everlasting covenant"
+  },
+  "Bar.3.1a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἄκουσον, ἐλέησον imperatives; κέκραγεν πρὸς σέ",
+   "basis": "cry for mercy from distress"
+  },
+  "Bar.3.4a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἄκουσον δή; μὴ μνησθῇς",
+   "basis": "petition not to remember fathers' iniquity"
+  },
+  "Bar.3.9a": {
+   "kind": "command",
+   "also": [
+    "question",
+    "verdict"
+   ],
+   "marker": "Ἄκουε imperative; τί ὅτι interrogative",
+   "basis": "summons to hear, with rhetorical question and indictment"
+  },
+  "Bar.3.14a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "μάθε imperative; τίς εὗρεν",
+   "basis": "summons to learn where wisdom is, with rhetorical questions"
+  },
+  "Bar.3.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐκ ἔγνωσαν negated indicative",
+   "basis": "statement that nations did not know wisdom's way"
+  },
+  "Bar.3.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὡς μέγας exclamation; indicatives",
+   "basis": "statement on God's house and the perished giants"
+  },
+  "Bar.3.29a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "τίς ἀνέβη interrogative",
+   "basis": "rhetorical questions on reaching wisdom, answered negatively"
+  },
+  "Bar.3.32a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "hymnic participles ὁ εἰδώς, ὁ ἀποστέλλων",
+   "basis": "third-person hymnic description of God's knowledge and creation"
+  },
+  "Bar.3.36a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "οὗτος ὁ θεὸς ἡμῶν nominal clause",
+   "basis": "declaration of God's incomparability and gift of wisdom"
+  },
+  "Bar.4.1a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "blessing_curse"
+   ],
+   "marker": "Αὕτη ἡ βίβλος nominal clause; μακάριοί ἐσμεν",
+   "basis": "identifies wisdom with the law, with call to turn and macarism"
+  },
+  "Bar.4.5a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "verdict"
+   ],
+   "marker": "ἐπράθητε, παρεδόθητε indicatives; θαρσεῖτε",
+   "basis": "explanation of exile as consequence of provoking God"
+  },
+  "Bar.4.9a": {
+   "kind": "lament",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "ἐπήγαγέν μοι πένθος; μηδεὶς ἐπιχαιρέτω",
+   "basis": "personified Jerusalem mourns as widow and forbids gloating"
+  },
+  "Bar.4.14a": {
+   "kind": "command",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἐλθάτωσαν, μνήσθητε imperatives",
+   "basis": "Jerusalem calls neighbours to remember her children's captivity"
+  },
+  "Bar.4.17a": {
+   "kind": "lament",
+   "also": [
+    "prediction"
+   ],
+   "marker": "τί δυνατή; σάκκον; ἐξελεῖται future",
+   "basis": "Jerusalem's grief with assurance that God will deliver"
+  },
+  "Bar.4.21a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "βοήσατε imperative; ἐξελεῖται, ὄψονται futures",
+   "basis": "call to cry to God with foretold deliverance"
+  },
+  "Bar.4.25a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "μακροθυμήσατε, δεκαπλασιάσατε imperatives; ἐπάξει",
+   "basis": "call to endure and seek God with foretold joy"
+  },
+  "Bar.4.30a": {
+   "kind": "prediction",
+   "also": [
+    "warning",
+    "command"
+   ],
+   "marker": "παρακαλέσει, ἐπελεύσεται futures; δείλαιοι; Θάρσει",
+   "basis": "comfort of Jerusalem and doom of the hostile city foretold"
+  },
+  "Bar.4.36a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "περίβλεψαι, ἴδε imperatives; ἰδοὺ ἔρχονται",
+   "basis": "Jerusalem told to look for returning sons"
+  },
+  "Bar.5.1a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "Ἔκδυσαι, ἔνδυσαι imperatives; δείξει future",
+   "basis": "Jerusalem told to put on glory, with foretold renaming"
+  },
+  "Bar.5.5a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "ἀνάστηθι, στῆθι, ἴδε imperatives; εἰσάγει",
+   "basis": "Jerusalem told to see the gathered children brought back"
+  },
+  "Bar.5.7a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "συνέταξεν aorist; ἡγήσεται future",
+   "basis": "God has ordered the way levelled and will lead Israel"
+  },
+  "EpJer.1.0a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀντίγραφον ἐπιστολῆς ἧς ἀπέστειλεν superscription",
+   "basis": "heading designating the letter and its sender"
+  },
+  "EpJer.1.1a": {
+   "kind": "prediction",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἀχθήσεσθε, ἔσεσθε futures; ἐξάξω first-person future",
+   "basis": "exile foretold for sins, with divine commitment to bring them out"
+  },
+  "EpJer.1.3a": {
+   "kind": "warning",
+   "also": [
+    "prediction",
+    "command"
+   ],
+   "marker": "εὐλαβήθητε μή; ὄψεσθε future; εἴπατε imperative",
+   "basis": "warning not to imitate idol-worshippers in Babylon"
+  },
+  "EpJer.1.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἄγγελός μου μεθʼ ὑμῶν ἐστίν nominal-verbal statement",
+   "basis": "statement that God's angel is with the exiles"
+  },
+  "EpJer.1.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ψευδῆ ἐστιν, οὐ δύνανται λαλεῖν indicatives",
+   "basis": "polemical description of idols and their priests"
+  },
+  "EpJer.1.11a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "οὐ διασώζονται; μὴ οὖν φοβηθῆτε",
+   "basis": "idols cannot protect themselves; hence do not fear them"
+  },
+  "EpJer.1.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὥσπερ σκεῦος comparison; indicatives",
+   "basis": "idols likened to broken vessels, guarded like prisoners"
+  },
+  "EpJer.1.19a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "ἔστιν ὥσπερ δοκός; μὴ οὖν φοβεῖσθε",
+   "basis": "idol like a beam; know they are not gods, do not fear"
+  },
+  "EpJer.1.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐ μὴ στίλψωσιν; οὐκ ἔστιν πνεῦμα",
+   "basis": "idols lack sense and breath"
+  },
+  "EpJer.1.27a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "καταχρῶνται indicative; μὴ φοβηθῆτε",
+   "basis": "priests' misuse of sacrifices shows idols not gods"
+  },
+  "EpJer.1.29a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Πόθεν γὰρ κληθείησαν θεοί; interrogative",
+   "basis": "rhetorical question why these could be called gods"
+  },
+  "EpJer.1.33a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "οὐ δυνήσονται; πῶς οὖν νομιστέον",
+   "basis": "idols' impotence listed, closed by rhetorical question"
+  },
+  "EpJer.1.40a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀτιμαζόντων; πάντα ... ἐστὶν ψευδῆ",
+   "basis": "Chaldeans dishonour their own gods; all is false"
+  },
+  "EpJer.1.45a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "κατεσκευασμένα εἰσίν; πῶς οὖν οὐκ ἔστιν αἰσθέσθαι",
+   "basis": "idols made by craftsmen, evidently not gods"
+  },
+  "EpJer.1.50a": {
+   "kind": "prediction",
+   "also": [],
+   "marker": "γνωσθήσεται, φανερὸν ἔσται futures",
+   "basis": "idols will later be known as false by all nations"
+  },
+  "EpJer.1.52a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "οὐ μὴ ἀναστήσωσιν; πῶς οὖν ἐκδεκτέον",
+   "basis": "idols' impotence against kings and fire"
+  },
+  "EpJer.1.57a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐ μὴ βοηθήσωσιν; κρεῖσσον εἶναι",
+   "basis": "idols worse than a useful vessel or door"
+  },
+  "EpJer.1.59a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εὐήκοα εἰσιν; οὐκ ἀφωμοιωμένα ἐστίν",
+   "basis": "celestial bodies obey God, idols resemble them not"
+  },
+  "EpJer.1.64a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "μὴ φοβηθῆτε (twice); οὐ μὴ καταράσωνται",
+   "basis": "repeated instruction not to fear powerless idols"
+  },
+  "EpJer.1.69a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "ὥσπερ προβασκάνιον comparison; γνωσθήσεται",
+   "basis": "idols likened to scarecrow and corpse"
+  },
+  "EpJer.1.72a": {
+   "kind": "verdict",
+   "also": [
+    "prediction"
+   ],
+   "marker": "κρείσσων ἄνθρωπος δίκαιος evaluative predicate",
+   "basis": "conclusion: the righteous without idols is better"
+  },
+  "PrAzar.3.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "περιεπάτουν, προσηύξατο indicatives",
+   "basis": "narrative of the youths walking and Azariah praying"
+  },
+  "PrAzar.3.26a": {
+   "kind": "prayer_praise",
+   "also": [
+    "verdict",
+    "blessing_curse"
+   ],
+   "marker": "Εὐλογητὸς εἶ, Κύριε; δίκαιος εἶ",
+   "basis": "benediction of God declaring him righteous"
+  },
+  "PrAzar.3.28a": {
+   "kind": "verdict",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "κρίματα ἀληθείας ἐποίησας; ἐν ἀληθείᾳ καὶ κρίσει",
+   "basis": "God's judgements on Jerusalem pronounced true"
+  },
+  "PrAzar.3.29a": {
+   "kind": "confession",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἡμάρτομεν; οὐκ ἠκούσαμεν οὐδὲ συνετηρήσαμεν",
+   "basis": "confession of the people's sin and disobedience"
+  },
+  "PrAzar.3.32a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "παρέδωκας ἡμᾶς; αἰσχύνη καὶ ὄνειδος",
+   "basis": "complaint of being handed to a wicked king and shamed"
+  },
+  "PrAzar.3.34a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "μὴ δὴ παραδοῖς, μὴ διασκεδάσῃς petition to God",
+   "basis": "petition not to abandon the people or annul the covenant"
+  },
+  "PrAzar.3.37a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐσμικρύνθημεν; οὐκ ἔστιν ἄρχων",
+   "basis": "complaint of diminution and loss of cult"
+  },
+  "PrAzar.3.39a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "προσδεχθείημεν optative; γενέσθω θυσία",
+   "basis": "petition that contrition be accepted as sacrifice"
+  },
+  "PrAzar.3.42a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "ἐξελοῦ, δὸς δόξαν imperatives; γνώτωσαν",
+   "basis": "petition for deliverance and vindication of God's name"
+  },
+  "PrAzar.3.46a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διεχεῖτο ἡ φλόξ indicative",
+   "basis": "narrative of the furnace flame rising"
+  },
+  "PrAzar.3.49a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνκατέβη, οὐχ ἥψατο indicatives",
+   "basis": "narrative of the angel protecting the three"
+  },
+  "PrAzar.3.51a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "εὐλογημένος εἶ; ὕμνουν",
+   "basis": "hymn blessing God, introduced by narrator"
+  },
+  "PrAzar.3.54a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "εὐλογημένος εἶ ὁ ἐπιβλέπων",
+   "basis": "hymnic blessing of God enthroned on cherubim"
+  },
+  "PrAzar.3.57a": {
+   "kind": "prayer_praise",
+   "also": [
+    "command"
+   ],
+   "marker": "εὐλογεῖτε imperative call to praise",
+   "basis": "summons to the works of the Lord to bless him"
+  },
+  "PrAzar.3.64a": {
+   "kind": "prayer_praise",
+   "also": [
+    "command"
+   ],
+   "marker": "εὐλογείτω, εὐλογεῖτε calls to praise",
+   "basis": "summons to weather and times to bless the Lord"
+  },
+  "PrAzar.3.74a": {
+   "kind": "prayer_praise",
+   "also": [
+    "command"
+   ],
+   "marker": "εὐλογείτω ἡ γῆ call to praise",
+   "basis": "summons to earth and creatures to bless the Lord"
+  },
+  "PrAzar.3.82a": {
+   "kind": "prayer_praise",
+   "also": [
+    "command"
+   ],
+   "marker": "εὐλογεῖτε, Ἰσραήλ call to praise",
+   "basis": "summons to humans, Israel and priests to bless the Lord"
+  },
+  "PrAzar.3.88a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "εὐλογεῖτε with ὅτι ἐξείλατο motive",
+   "basis": "call to praise with deliverance from the furnace as motive"
+  },
+  "PrAzar.3.89a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "ἐξομολογεῖσθε ... ὅτι χρηστός; εὐλογεῖτε",
+   "basis": "closing call to thanksgiving to the God of gods"
+  },
+  "Sus.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔλαβεν γυναῖκα; καλὴ σφόδρα καὶ φοβουμένη",
+   "basis": "story opening introducing Joakim and Susanna"
+  },
+  "Sus.1.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦν πλούσιος σφόδρα",
+   "basis": "narrative of Joakim's wealth and honour"
+  },
+  "Sus.1.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπεδείχθησαν; cited ἐξῆλθεν ἀνομία",
+   "basis": "narrative of judges' appointment with the Master's judgement on them"
+  },
+  "Sus.1.7a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "διέστρεψαν τὸν ἑαυτῶν νοῦν",
+   "basis": "narrative of the elders' lust and corruption"
+  },
+  "Sus.1.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνετάξαντο καιρόν aorist",
+   "basis": "narrative of the elders' conspiracy"
+  },
+  "Sus.1.15a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐγένετο; quoted Ἐνέγκατε, κλείσατε",
+   "basis": "narrative of Susanna's preparation to bathe"
+  },
+  "Sus.1.19a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "συνκατάθου, γενοῦ imperatives; threat of false testimony",
+   "basis": "elders' demand and threat to Susanna"
+  },
+  "Sus.1.22a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "αἱρετόν μοί ἐστιν; στενά μοι πάντοθεν",
+   "basis": "Susanna's declaration that she prefers their hands to sin"
+  },
+  "Sus.1.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατῃσχύνθησαν indicative",
+   "basis": "narrative of the outcry and servants' shame"
+  },
+  "Sus.1.28a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐκέλευσαν; οἱ παράνομοι",
+   "basis": "narrative of Susanna's summons and unveiling by lawless men"
+  },
+  "Sus.1.34a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέβλεψεν; ἦν πεποιθυῖα",
+   "basis": "narrative of Susanna's trust in the Lord"
+  },
+  "Sus.1.36a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "false testimony ἀνέπεσε μετʼ αὐτῆς; κατέκριναν",
+   "basis": "elders' testimony and the assembly's condemnation"
+  },
+  "Sus.1.42a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "vocative Ὁ θεὸς ὁ αἰώνιος; σὺ ἐπίστασαι",
+   "basis": "Susanna's cry to God protesting false witness"
+  },
+  "Sus.1.44a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εἰσήκουσεν; ἐξήγειρεν indicatives",
+   "basis": "narrative of God hearing and rousing Daniel"
+  },
+  "Sus.1.47a": {
+   "kind": "question",
+   "also": [
+    "verdict",
+    "command"
+   ],
+   "marker": "Οὕτως μωροί ... ; κατεκρίνατε; interrogative",
+   "basis": "rebuke of Israel by rhetorical question, with call to return to court"
+  },
+  "Sus.1.50a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "quoted Δεῦρο κάθισον, ἀνάγγειλον",
+   "basis": "narrative of the elders inviting Daniel to judge"
+  },
+  "Sus.1.52a": {
+   "kind": "verdict",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "Πεπαλαιωμένε ἡμερῶν κακῶν; quoted οὐκ ἀποκτενεῖς",
+   "basis": "Daniel's indictment of the first elder"
+  },
+  "Sus.1.54a": {
+   "kind": "verdict",
+   "also": [
+    "question",
+    "prediction"
+   ],
+   "marker": "Ὀρθῶς ἔψευσαι; σχίσει σε future",
+   "basis": "interrogation and sentence on the first elder"
+  },
+  "Sus.1.56a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "Σπέρμα Χανάαν καὶ οὐκ Ἰούδα; ἐξηπάτησέν σε",
+   "basis": "Daniel's indictment of the second elder"
+  },
+  "Sus.1.58a": {
+   "kind": "verdict",
+   "also": [
+    "prediction"
+   ],
+   "marker": "ἔψευσαι; μένει ὁ ἄγγελος ... πρίσαι σε",
+   "basis": "sentence on the second elder"
+  },
+  "Sus.1.60a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "εὐλόγησαν; ἀπέκτειναν; ἐσώθη indicatives",
+   "basis": "narrative of the assembly's praise and execution of the elders"
+  },
+  "Sus.1.63a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾔνεσαν; ἐγένετο μέγας",
+   "basis": "closing narrative of praise and Daniel's renown"
+  },
+  "Bel.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσετέθη, παρέλαβεν indicatives",
+   "basis": "story opening: Cyrus succeeds Astyages"
+  },
+  "Bel.1.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦν συμβιωτής",
+   "basis": "Daniel's standing with the king"
+  },
+  "Bel.1.3a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "ἦν εἴδωλον; quoted Διὰ τί οὐ προσκυνεῖς",
+   "basis": "narrative of Bel's cult and the king's question"
+  },
+  "Bel.1.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐ σέβομαι εἴδωλα ... ἀλλὰ τὸν ζῶντα θεόν; ἔσωθέν ἐστι πηλός",
+   "basis": "Daniel's declaration of the living God and exposure of Bel"
+  },
+  "Bel.1.8a": {
+   "kind": "warning",
+   "also": [
+    "command"
+   ],
+   "marker": "Ἐὰν μὴ εἴπητε ... ἀποθανεῖσθε conditional threat",
+   "basis": "king's threat of death to priests or Daniel"
+  },
+  "Bel.1.10a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἀπόκλεισον, σφράγισον imperatives; ἤσαν ἱερεῖς",
+   "basis": "priests' proposed test, with narrator's note"
+  },
+  "Bel.1.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατεφρόνουν; πεποιήκεισαν",
+   "basis": "aside revealing the secret entrance"
+  },
+  "Bel.1.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέταξεν; ἤνεγκαν τέφραν",
+   "basis": "narrative of the ash test and priests' night meal"
+  },
+  "Bel.1.16a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐβόησεν; quoted Μέγας εἶ, Βήλ (acclamation addressed to the idol)",
+   "basis": "narrative of the king's mistaken acclamation of Bel"
+  },
+  "Bel.1.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐγέλασεν; κατέστρεψεν indicatives",
+   "basis": "narrative of exposure and destruction of Bel"
+  },
+  "Bel.1.23a": {
+   "kind": "assertion",
+   "also": [
+    "promise",
+    "command"
+   ],
+   "marker": "προσκυνήσω first-person future; οὗτός ἐστιν θεὸς ζῶν",
+   "basis": "dragon narrative with Daniel's declaration of allegiance"
+  },
+  "Bel.1.27a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐποίησεν μάζας; διερράγη; Ἴδετε",
+   "basis": "narrative of the dragon's death"
+  },
+  "Bel.1.28a": {
+   "kind": "assertion",
+   "also": [
+    "warning",
+    "command"
+   ],
+   "marker": "Ἰουδαῖος γέγονεν ὁ βασιλεύς; threat to the king",
+   "basis": "Babylonians' accusation and threatening demand"
+  },
+  "Bel.1.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνέβαλον; οὐκ ἐδόθη",
+   "basis": "narrative of Daniel in the lions' pit"
+  },
+  "Bel.1.33a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἦν Ἁμβακούμ; quoted Ἀπένεγκε",
+   "basis": "narrative of Habakkuk carried to Babylon"
+  },
+  "1Macc.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπάταξεν, ἐβασίλευσεν aorists",
+   "basis": "narrative of Alexander's conquests"
+  },
+  "1Macc.1.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐβασίλευσεν, ἀπέθανεν; ἐπλήθυναν κακά",
+   "basis": "narrative of Alexander's death and the successors"
+  },
+  "1Macc.1.10a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐξῆλθεν; ῥίζα ἁμαρτωλός",
+   "basis": "narrative of Antiochus's accession, evaluated as sinful root"
+  },
+  "1Macc.1.11a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐξῆλθεν υἱοὶ παράνομοι; quoted Πορευθῶμεν",
+   "basis": "narrative of apostates' proposal of covenant with the nations"
+  },
+  "1Macc.1.14a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ᾠκοδόμησαν; ἀπέστησαν ἀπὸ διαθήκης ἁγίας",
+   "basis": "narrative of the gymnasium and apostasy"
+  },
+  "1Macc.1.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὑπέλαβεν βασιλεῦσαι; aorists",
+   "basis": "narrative of Antiochus's Egyptian campaign"
+  },
+  "1Macc.1.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εἰσῆλθεν ἐν ὑπερηφανίᾳ, ἔλαβεν",
+   "basis": "narrative of the plundering of the sanctuary"
+  },
+  "1Macc.1.25a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐγένετο πένθος μέγα poetic lament",
+   "basis": "narrator's poetic lament over Israel"
+  },
+  "1Macc.1.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐλάλησεν ἐν δόλῳ; ἐπέπεσεν",
+   "basis": "narrative of the treacherous attack on Jerusalem"
+  },
+  "1Macc.1.33a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησαν τὴν πόλιν Δαυείδ; ἐγένετο εἰς ἄκραν",
+   "basis": "narrative of the citadel's fortification"
+  },
+  "1Macc.1.37a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἠρημώθη; αἱ ἑορταὶ ἐστράφησαν εἰς πένθος",
+   "basis": "narrator's poetic lament over the desolate sanctuary"
+  },
+  "1Macc.1.41a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἔγραψεν ὁ βασιλεύς + infinitive decree",
+   "basis": "narrative of the royal decree of uniformity"
+  },
+  "1Macc.1.44a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀπέστειλεν βιβλία; decree infinitives",
+   "basis": "narrative of letters ordering foreign worship"
+  },
+  "1Macc.1.51a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγραψεν; κατέστησεν; συνηθροίσθησαν",
+   "basis": "narrative of overseers and apostates"
+  },
+  "1Macc.1.54a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησαν βδέλυγμα ἐρημώσεως; dating formula",
+   "basis": "narrative of the abomination on the altar"
+  },
+  "1Macc.1.56a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνεπύρισαν; ἐθανάτου",
+   "basis": "narrative of burning law books and executions"
+  },
+  "1Macc.1.59a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐθανάτωσαν κατὰ τὸ πρόσταγμα",
+   "basis": "narrative of sacrifices and killing of mothers"
+  },
+  "1Macc.1.62a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπεδέξαντο ἀποθανεῖν; ἀπέθανον",
+   "basis": "narrative of the faithful choosing death"
+  },
+  "1Macc.2.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέστη Ματταθίας; genealogy",
+   "basis": "introduction of Mattathias and his sons"
+  },
+  "1Macc.2.6a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "Οἴμοι, ἵνα τί ἐγενήθην",
+   "basis": "Mattathias laments the ruin of people and city"
+  },
+  "1Macc.2.10a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "ἀντὶ ἐλευθέρας ἐγενήθη εἰς δούλην; ἵνα τί ἡμῖν ἔτι ζῆν",
+   "basis": "Mattathias laments Jerusalem's enslavement"
+  },
+  "1Macc.2.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦλθον; aorists",
+   "basis": "narrative of mourning and the officers' arrival"
+  },
+  "1Macc.2.17a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "πρόσελθε, ποίησον imperatives; ἔσῃ τῶν φίλων",
+   "basis": "officers urge Mattathias to sacrifice, promising royal favour"
+  },
+  "1Macc.2.19a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "πορευσώμεθα ἐν διαθήκῃ; οὐκ ἀκουσόμεθα first-person resolve",
+   "basis": "Mattathias's sworn resolve to keep the covenant"
+  },
+  "1Macc.2.23a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐζήλωσεν; ἀπέκτεινεν; καθὼς ἐποίησεν Φινεές",
+   "basis": "narrative of Mattathias's zealous killing"
+  },
+  "1Macc.2.27a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐξελθέτω ὀπίσω μου imperative",
+   "basis": "Mattathias's summons to the zealous"
+  },
+  "1Macc.2.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέβησαν πολλοί",
+   "basis": "narrative of flight to the wilderness"
+  },
+  "1Macc.2.32a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "κατεδίωξαν; quoted Οὐκ ἐξελευσόμεθα",
+   "basis": "narrative of the sabbath standoff and refusal"
+  },
+  "1Macc.2.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέθεντο; ἀπέθανον; quoted Ἀποθάνωμεν",
+   "basis": "narrative of the sabbath massacre"
+  },
+  "1Macc.2.39a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐβουλεύσαντο; πολεμήσωμεν hortative",
+   "basis": "narrative of the decision to fight on the sabbath"
+  },
+  "1Macc.2.42a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνήχθησαν; ἐπάταξαν",
+   "basis": "narrative of the Hasideans joining"
+  },
+  "1Macc.2.45a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "περιέτεμον; ἀντελάβοντο τοῦ νόμου",
+   "basis": "narrative of Mattathias's campaign"
+  },
+  "1Macc.2.49a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ζηλώσατε, δότε, μνήσθητε imperatives",
+   "basis": "testament exhortation to zeal for the law"
+  },
+  "1Macc.2.52a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "οὐκ ... εὑρέθη πιστός; rhetorical question",
+   "basis": "exemplum of Abraham framed as rhetorical question"
+  },
+  "1Macc.2.53a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐφύλαξεν, ἐγένετο; ἔλαβεν",
+   "basis": "exempla of Joseph and Phinehas"
+  },
+  "1Macc.2.55a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐγένετο κριτής; ἔλαβεν γῆν",
+   "basis": "exempla of Joshua and Caleb"
+  },
+  "1Macc.2.57a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐκληρονόμησεν; ἀνελήμφθη",
+   "basis": "exempla of David and Elijah"
+  },
+  "1Macc.2.59a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐσώθησαν; ἐννοήθητε imperative",
+   "basis": "exempla of the three youths and Daniel with conclusion"
+  },
+  "1Macc.2.62a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "μὴ φοβηθῆτε; ἀνδρίζεσθε",
+   "basis": "testament: do not fear the sinner, be strong in the law"
+  },
+  "1Macc.2.65a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "αὐτοῦ ἀκούετε; ἔσται εἰς ἄρχοντα",
+   "basis": "appointment of Simeon as counsellor and Judas as commander"
+  },
+  "1Macc.2.67a": {
+   "kind": "command",
+   "also": [],
+   "marker": "προσάξετε, ἐκδικήσατε, προσέχετε imperatives",
+   "basis": "testament charge to avenge and keep the law"
+  },
+  "1Macc.2.69a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέθανεν; ἔθαψαν",
+   "basis": "death notice of Mattathias"
+  },
+  "1Macc.3.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέστη Ἰούδας",
+   "basis": "narrative of Judas's succession"
+  },
+  "1Macc.3.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπλάτυνεν δόξαν; ὡμοιώθη λέοντι; εἰς εὐλογίαν",
+   "basis": "poetic encomium of Judas"
+  },
+  "1Macc.3.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνήγαγεν; ἀπέκτεινεν",
+   "basis": "narrative of Apollonius's defeat"
+  },
+  "1Macc.3.13a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Ποιήσω ἐμαυτῷ ὄνομα, πολεμήσω first-person futures",
+   "basis": "Seron's boastful resolve to fight Judas"
+  },
+  "1Macc.3.16a": {
+   "kind": "question",
+   "also": [],
+   "marker": "Τί δυνησόμεθα interrogative",
+   "basis": "Judas's men ask how so few can fight"
+  },
+  "1Macc.3.18a": {
+   "kind": "assertion",
+   "also": [
+    "prediction",
+    "prohibition"
+   ],
+   "marker": "Εὔκοπόν ἐστιν; οὐκ ἐν πλήθει νίκη; συντρίψει; μὴ φοβεῖσθε",
+   "basis": "Judas states victory comes from heaven, not numbers"
+  },
+  "1Macc.3.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνήλατο; συνετρίβη",
+   "basis": "narrative of Seron's defeat"
+  },
+  "1Macc.3.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὠργίσθη; ἐβουλεύσατο",
+   "basis": "narrative of Antiochus's rage and empty treasury"
+  },
+  "1Macc.3.32a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "κατέλειπεν Λυσίαν; ἐνετείλατο infinitives",
+   "basis": "narrative of Lysias's appointment and orders"
+  },
+  "1Macc.3.37a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπῆρεν; dating formula",
+   "basis": "narrative of the king's departure"
+  },
+  "1Macc.3.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέλεξεν; παρενέβαλον",
+   "basis": "narrative of the army sent against Judah"
+  },
+  "1Macc.3.42a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Ἀναστήσωμεν hortative subjunctive",
+   "basis": "mutual resolve to restore people and sanctuary"
+  },
+  "1Macc.3.45a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἦν ἀοίκητος ὡς ἔρημος; ἐξήρθη τέρψις poetic lament",
+   "basis": "narrator's lament over desolate Jerusalem"
+  },
+  "1Macc.3.46a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦλθοσαν εἰς Μασσηφά; ἐνήστευσαν",
+   "basis": "narrative of fasting and assembly at Mizpah"
+  },
+  "1Macc.3.50a": {
+   "kind": "prayer_praise",
+   "also": [
+    "question",
+    "lament"
+   ],
+   "marker": "ἐβόησαν εἰς οὐρανόν; Τί ποιήσωμεν; ἐὰν μὴ σὺ βοηθήσῃς",
+   "basis": "assembly's cry to God for help"
+  },
+  "1Macc.3.55a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέστησεν; κατὰ τὸν νόμον",
+   "basis": "narrative of appointing officers and exemptions"
+  },
+  "1Macc.3.57a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Περιζώσασθε, γενέσθε imperatives; κρεῖσσον ἡμᾶς ἀποθανεῖν",
+   "basis": "Judas's charge to be ready for battle"
+  },
+  "1Macc.4.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρέλαβεν Γοργίας; aorists",
+   "basis": "narrative of Gorgias's night march"
+  },
+  "1Macc.4.6a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Μὴ φοβεῖσθε, μὴ δειλωθῆτε",
+   "basis": "Judas forbids fear of the enemy's numbers"
+  },
+  "1Macc.4.9a": {
+   "kind": "command",
+   "also": [
+    "prediction"
+   ],
+   "marker": "μνήσθητε; βοήσωμεν; γνώσονται future",
+   "basis": "call to remember the Exodus and cry to heaven"
+  },
+  "1Macc.4.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνῆψαν; συνετρίβησαν",
+   "basis": "narrative of victory at Emmaus"
+  },
+  "1Macc.4.16a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "Μὴ ἐπιθυμήσητε; στῆτε, λάβετε",
+   "basis": "Judas forbids taking spoil before the battle"
+  },
+  "1Macc.4.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔφυγον",
+   "basis": "narrative of Gorgias's detachment fleeing"
+  },
+  "1Macc.4.23a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἀνέστρεψεν; ὕμνουν ... ὅτι καλόν",
+   "basis": "narrative of plunder and thanksgiving"
+  },
+  "1Macc.4.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνεχύθη καὶ ἠθύμει",
+   "basis": "narrative of Lysias's dismay"
+  },
+  "1Macc.4.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνελόχησεν; συνήντησεν",
+   "basis": "narrative of Lysias's second campaign"
+  },
+  "1Macc.4.30a": {
+   "kind": "prayer_praise",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "Εὐλογητὸς εἶ ὁ σωτήρ; σύνκλεισον imperative",
+   "basis": "Judas blesses God and asks deliverance"
+  },
+  "1Macc.4.34a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔπεσον; ἀπῆρεν",
+   "basis": "narrative of Lysias's defeat and withdrawal"
+  },
+  "1Macc.4.36a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀναβῶμεν hortative; ἴδον τὸ ἁγίασμα ἠρημωμένον",
+   "basis": "proposal to cleanse and narrative of finding the sanctuary desolate"
+  },
+  "1Macc.4.41a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέταξεν; ἐπέλεξεν; ἐκαθάρισαν",
+   "basis": "narrative of purifying the sanctuary"
+  },
+  "1Macc.4.44a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐβουλεύσαντο; μέχρι τοῦ παραγενηθῆναι προφήτην",
+   "basis": "narrative of the altar stones stored for a prophet"
+  },
+  "1Macc.4.48a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησαν; ἐτέλεσαν",
+   "basis": "narrative of rebuilding the sanctuary"
+  },
+  "1Macc.4.52a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ὤρθρισαν; ἐνεκαινίσθη; ηὐλόγησαν",
+   "basis": "narrative of rededication on the anniversary"
+  },
+  "1Macc.4.56a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐποίησαν τὸν ἐγκαινισμόν",
+   "basis": "narrative of the eight-day dedication"
+  },
+  "1Macc.4.59a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἔστησεν ... ἵνα ἄγωνται decree",
+   "basis": "institution of the annual festival of dedication"
+  },
+  "1Macc.4.60a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησαν τείχη",
+   "basis": "narrative of fortifying Zion and Beth-zur"
+  },
+  "1Macc.5.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὠργίσθησαν; ἐβουλεύσαντο",
+   "basis": "narrative of the nations' hostility"
+  },
+  "1Macc.5.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπολέμει; ἐπάταξεν",
+   "basis": "narrative of war with Edom"
+  },
+  "1Macc.5.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐμνήσθη τῆς κακίας; ἀνεθεμάτισεν",
+   "basis": "narrative of the sons of Baean destroyed"
+  },
+  "1Macc.5.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διεπέρασεν; προκατελάβετο",
+   "basis": "narrative of war with the Ammonites"
+  },
+  "1Macc.5.9a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀπέστειλαν γράμματα; ἐξελοῦ ἡμᾶς",
+   "basis": "letter reporting siege with plea for rescue"
+  },
+  "1Macc.5.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρεγένοντο; Ἐπισυνήχθη",
+   "basis": "messengers report the Galilean threat"
+  },
+  "1Macc.5.16a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "Ἐπίλεξον, πορεύου; μὴ συνάψητε πόλεμον",
+   "basis": "Judas's dispositions and orders not to engage"
+  },
+  "1Macc.5.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπορεύθη Σίμων; συνετρίβη",
+   "basis": "narrative of Simon's Galilean campaign"
+  },
+  "1Macc.5.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διέβησαν; ἀπήγγειλαν",
+   "basis": "narrative of the Gilead march"
+  },
+  "1Macc.5.28a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "κατελάβετο; quoted Πολεμήσατε",
+   "basis": "narrative of Bosor and the relief of the stronghold"
+  },
+  "1Macc.5.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέκλινεν; ἐπολέμησεν",
+   "basis": "narrative of the capture of Gilead's cities"
+  },
+  "1Macc.5.37a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Ἐὰν διαβῇ ... οὐ δυνησόμεθα conditional forecast",
+   "basis": "Timothy's forecast of the battle's outcome"
+  },
+  "1Macc.5.42a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "prohibition"
+   ],
+   "marker": "ἔστησεν; quoted Μὴ ἀφῆτε, ἐρχέσθωσαν",
+   "basis": "narrative of the crossing and burning of the precinct"
+  },
+  "1Macc.5.45a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "συνήγαγεν; quoted Διελεύσομαι ... οὐδεὶς κακοποιήσει",
+   "basis": "narrative of the Ephron episode with offer of passage"
+  },
+  "1Macc.5.52a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διέβησαν; προσήγαγον ὁλοκαυτώματα",
+   "basis": "narrative of the return to Zion"
+  },
+  "1Macc.5.55a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "Ποιήσωμεν ... πορευθῶμεν hortative; ἐτροπώθη",
+   "basis": "narrative of Joseph and Azariah's rash attack"
+  },
+  "1Macc.5.61a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ὅτι οὐκ ἤκουσαν; οὐκ ἦσαν ἐκ τοῦ σπέρματος",
+   "basis": "narrator's evaluation of the defeat"
+  },
+  "1Macc.5.63a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐδοξάσθησαν σφόδρα",
+   "basis": "narrative of the brothers' renown"
+  },
+  "1Macc.5.65a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπολέμουν; ἐπάταξεν",
+   "basis": "narrative of the southern campaign"
+  },
+  "1Macc.5.67a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἔπεσαν ἱερεῖς; ἀβουλεύτως",
+   "basis": "narrative of rash priests falling"
+  },
+  "1Macc.5.68a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "καθεῖλεν τοὺς βωμούς; κατέκαυσεν",
+   "basis": "narrative of Azotus"
+  },
+  "1Macc.6.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤκουσεν; ἔφυγεν",
+   "basis": "narrative of Antiochus at Elymais"
+  },
+  "1Macc.6.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπαγγέλλων ὅτι τετρόπωνται",
+   "basis": "messenger's report of defeats in Judah"
+  },
+  "1Macc.6.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐθαμβήθη; ἐνέπεσεν εἰς ἀρρωστίαν",
+   "basis": "narrative of the king's sickness"
+  },
+  "1Macc.6.10a": {
+   "kind": "confession",
+   "also": [
+    "lament"
+   ],
+   "marker": "μιμνήσκομαι τῶν κακῶν ὧν ἐποίησα; ἔγνων ὅτι χάριν τούτων",
+   "basis": "Antiochus's deathbed acknowledgment of his evils in Jerusalem"
+  },
+  "1Macc.6.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδωκεν τὸ διάδημα; ἀπέθανεν",
+   "basis": "narrative of Philip's appointment and the king's death"
+  },
+  "1Macc.6.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέστησεν; ἐκάλεσεν",
+   "basis": "narrative of Eupator's accession"
+  },
+  "1Macc.6.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦσαν συγκλείοντες; ἐλογίσατο",
+   "basis": "narrative of the siege of the citadel"
+  },
+  "1Macc.6.21a": {
+   "kind": "lament",
+   "also": [
+    "question",
+    "warning"
+   ],
+   "marker": "Ἕως πότε οὐ ποιήσεις κρίσιν; μείζονα ποιήσουσιν",
+   "basis": "complaint of the citadel men to the king"
+  },
+  "1Macc.6.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦν ὁ ἀριθμός",
+   "basis": "narrative of the royal army's size"
+  },
+  "1Macc.6.32a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρενέβαλεν; ὤρθρισεν",
+   "basis": "narrative of camps at Beth-zechariah"
+  },
+  "1Macc.6.34a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδειξαν; descriptive imperfects",
+   "basis": "description of the elephant formation"
+  },
+  "1Macc.6.40a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐσαλεύοντο; ἔπεσαν",
+   "basis": "narrative of the battle's opening"
+  },
+  "1Macc.6.43a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδωκεν ἑαυτόν; ἀπέθανεν",
+   "basis": "narrative of Eleazar's self-sacrifice"
+  },
+  "1Macc.6.47a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξέκλιναν",
+   "basis": "narrative of the Jewish withdrawal"
+  },
+  "1Macc.6.48a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὅτι σάββατον ἦν τῇ γῇ",
+   "basis": "narrative of Beth-zur's surrender"
+  },
+  "1Macc.6.51a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "βρώματα οὐκ ἦν",
+   "basis": "narrative of siege and famine"
+  },
+  "1Macc.6.55a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "στήσωμεν hortative; Ἐκλείπομεν καθʼ ἡμέραν",
+   "basis": "Lysias advises peace and restoration of Jewish laws"
+  },
+  "1Macc.6.60a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἤρεσεν; ἠθέτησεν τὸν ὁρκισμόν",
+   "basis": "narrative of the treaty and its breach"
+  },
+  "1Macc.7.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξῆλθεν Δημήτριος; ἐκάθισεν",
+   "basis": "narrative of Demetrius's accession"
+  },
+  "1Macc.7.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἄνδρες ἄνομοι καὶ ἀσεβεῖς; quoted accusation",
+   "basis": "narrative of Alcimus's accusation"
+  },
+  "1Macc.7.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέλεξεν; ἀπέστειλεν",
+   "basis": "narrative of Bacchides' mission"
+  },
+  "1Macc.7.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "λόγοις εἰρηνικοῖς μετὰ δόλου",
+   "basis": "narrative of the deceitful overture"
+  },
+  "1Macc.7.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπισυνήχθησαν; ἐπεζήτουν εἰρήνην",
+   "basis": "narrative of the scribes and Hasideans seeking peace"
+  },
+  "1Macc.7.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνέλαβεν; ἀπέκτεινεν κατὰ τοὺς λόγους οὓς ἔγραψεν",
+   "basis": "narrative of the massacre with scriptural citation"
+  },
+  "1Macc.7.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπέπεσεν ὁ φόβος; Οὐκ ἔστιν ἐν αὐτοῖς ἀλήθεια",
+   "basis": "people's fear and judgement on the oath-breakers"
+  },
+  "1Macc.7.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπῆρεν; ἔθυσεν",
+   "basis": "narrative of Bacchides' slaughter at Bezeth"
+  },
+  "1Macc.7.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠγωνίσατο; ἐποίησαν πληγὴν μεγάλην",
+   "basis": "narrative of Alcimus's party harming Israel"
+  },
+  "1Macc.7.23a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἴδεν πᾶσαν τὴν κακίαν ... ὑπὲρ τὰ ἔθνη",
+   "basis": "narrative of Judas's vengeance on deserters"
+  },
+  "1Macc.7.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέστρεψεν; κατηγόρησεν πονηρά",
+   "basis": "narrative of Alcimus's accusation"
+  },
+  "1Macc.7.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν; ἐνετείλατο; quoted Μὴ ἔστω μάχη",
+   "basis": "narrative of Nicanor's deceitful approach"
+  },
+  "1Macc.7.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠσπάσαντο; ἐγνώσθη ὁ λόγος",
+   "basis": "narrative of the exposed deceit"
+  },
+  "1Macc.7.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγνω; ἔπεσαν",
+   "basis": "narrative of the battle at Capharsalama"
+  },
+  "1Macc.7.33a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "ἐμυκτήρισεν; ὤμοσεν ... ἐμπυριῶ threat",
+   "basis": "narrative of Nicanor's mockery and threatening oath"
+  },
+  "1Macc.7.36a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Σὺ ἐξελέξω; ποίησον ἐκδίκησιν imperative to God",
+   "basis": "priests' prayer for vengeance on Nicanor"
+  },
+  "1Macc.7.39a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐξῆλθεν ἄγγελός σου; σύντριψον imperative",
+   "basis": "Judas's prayer recalling Sennacherib's defeat"
+  },
+  "1Macc.7.43a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνῆψαν; ἔπεσεν πρῶτος",
+   "basis": "narrative of Nicanor's defeat"
+  },
+  "1Macc.7.48a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ηὐφράνθη; ἔστησαν τοῦ ἄγειν κατʼ ἐνιαυτόν",
+   "basis": "narrative of rejoicing and the annual Nicanor day"
+  },
+  "1Macc.8.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤκουσεν ... ὅτι εἰσὶν δυνατοί",
+   "basis": "report of the Romans' reputation"
+  },
+  "1Macc.8.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνέτριψαν; ἔλαβον",
+   "basis": "report of Roman victories over Macedon and Antiochus"
+  },
+  "1Macc.8.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐβουλεύσαντο; κατεδουλώσαντο",
+   "basis": "report of Roman conquest of the Greeks"
+  },
+  "1Macc.8.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠφάνισαν; βασιλεύσουσιν",
+   "basis": "report of Roman dominion"
+  },
+  "1Macc.8.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐκ ἐπέθεντο διάδημα; βουλευτήριον ἐποίησαν",
+   "basis": "report of Roman senate and governance"
+  },
+  "1Macc.8.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέλεξεν; ἀπέστειλεν",
+   "basis": "narrative of the embassy to Rome"
+  },
+  "1Macc.8.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπορεύθησαν; quoted ἀπέστειλαν ἡμᾶς",
+   "basis": "narrative of the envoys' address to the senate"
+  },
+  "1Macc.8.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦτο τὸ ἀντίγραφον τῆς γραφῆς",
+   "basis": "introduction of the treaty copy"
+  },
+  "1Macc.8.23a": {
+   "kind": "promise",
+   "also": [
+    "command",
+    "blessing_curse"
+   ],
+   "marker": "Καλῶς γένοιτο optative; συμμαχήσει future stipulations",
+   "basis": "treaty wishes and mutual alliance stipulations"
+  },
+  "1Macc.8.29a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἔστησαν; ἔσται κύρια",
+   "basis": "treaty conclusion and amendment clause"
+  },
+  "1Macc.8.31a": {
+   "kind": "warning",
+   "also": [
+    "question"
+   ],
+   "marker": "Διὰ τί ἐβάρυνας; ἐὰν ... πολεμήσομεν conditional threat",
+   "basis": "Romans' letter warning Demetrius"
+  },
+  "1Macc.9.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤκουσεν; προσέθετο; παρενέβαλον",
+   "basis": "narrative of Bacchides' second campaign"
+  },
+  "1Macc.9.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦν παρεμβεβληκώς; συνετρίβη τῇ καρδίᾳ",
+   "basis": "narrative of desertion at Alasa"
+  },
+  "1Macc.9.8a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Μή μοι γένοιτο; ἀποθάνωμεν hortative",
+   "basis": "Judas refuses flight and urges dying bravely"
+  },
+  "1Macc.9.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπῆρεν; ἐσείσθη ἡ γῆ",
+   "basis": "description of the battle order"
+  },
+  "1Macc.9.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνετρίβη; Ἰούδας ἔπεσεν",
+   "basis": "narrative of Judas's death in battle"
+  },
+  "1Macc.9.19a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἔθαψαν; ἐπένθουν; Πῶς ἔπεσεν δυνατός",
+   "basis": "narrative of Judas's burial and Israel's lament"
+  },
+  "1Macc.9.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐ κατεγράφη",
+   "basis": "closing formula on Judas's unrecorded acts"
+  },
+  "1Macc.9.23a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐξέκυψαν οἱ ἄνομοι; ἐξέλεξεν τοὺς ἀσεβεῖς",
+   "basis": "narrative of the lawless resurgence and famine"
+  },
+  "1Macc.9.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξεζήτουν; ἐξεδίκα",
+   "basis": "narrative of persecution of Judas's friends"
+  },
+  "1Macc.9.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐγένετο θλῖψις μεγάλη ... οὐκ ὤφθη προφήτης",
+   "basis": "narrator's summary of unequalled affliction"
+  },
+  "1Macc.9.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "σε ᾑρετισάμεθα performative aorist",
+   "basis": "friends choose Jonathan as leader"
+  },
+  "1Macc.9.32a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐζήτει; ἔφυγον",
+   "basis": "narrative of flight to Tekoa"
+  },
+  "1Macc.9.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν; συνέλαβον",
+   "basis": "narrative of John's capture"
+  },
+  "1Macc.9.37a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνήδρευσαν; μετεστράφη ὁ γάμος εἰς πένθος",
+   "basis": "narrative of the ambush of the wedding"
+  },
+  "1Macc.9.43a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Ἀναστῶμεν, πολεμήσωμεν hortative; κεκράξατε imperative",
+   "basis": "Jonathan's exhortation at the Jordan"
+  },
+  "1Macc.9.47a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξέτεινεν; διεκολύμβησαν",
+   "basis": "narrative of the escape across the Jordan"
+  },
+  "1Macc.9.50a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησαν πόλεις; ἔλαβον ὅμηρα",
+   "basis": "narrative of Bacchides' fortifications"
+  },
+  "1Macc.9.54a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέταξεν καθαιρεῖν; ἐπλήγη Ἄλκιμος",
+   "basis": "narrative of Alcimus's demolition and death"
+  },
+  "1Macc.9.57a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἡσύχασεν ἡ γῆ",
+   "basis": "narrative of two years of rest"
+  },
+  "1Macc.9.58a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐβουλεύσαντο; quoted ἄξομεν τὸν Βακχίδην",
+   "basis": "narrative of the failed plot against Jonathan"
+  },
+  "1Macc.9.62a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξεχώρησεν; ἐπολέμησεν",
+   "basis": "narrative of the siege of Bethbasi"
+  },
+  "1Macc.9.65a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνεπύρισαν; συνετρίβη",
+   "basis": "narrative of Bacchides' defeat at Bethbasi"
+  },
+  "1Macc.9.69a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἀπέκτεινεν; ὤμοσεν μὴ ἐκζητῆσαι κακόν",
+   "basis": "narrative of peace with Bacchides under oath"
+  },
+  "1Macc.9.73a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέπαυσεν ῥομφαία; ἤρξατο κρίνειν",
+   "basis": "narrative of peace and Jonathan's judgeship"
+  },
+  "1Macc.10.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέβη Ἀλέξανδρος; συνήγαγεν",
+   "basis": "narrative of Alexander's arrival and Demetrius's muster"
+  },
+  "1Macc.10.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν ἐπιστολάς; quoted Προφθάσωμεν",
+   "basis": "narrative of Demetrius's overture and motive"
+  },
+  "1Macc.10.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέγνω; παρέδωκαν",
+   "basis": "narrative of reading the letters and return of hostages"
+  },
+  "1Macc.10.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾤκησεν; ἤρξατο οἰκοδομεῖν",
+   "basis": "narrative of rebuilding Jerusalem"
+  },
+  "1Macc.10.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔφυγον; ὑπελείφθησαν",
+   "basis": "narrative of foreigners leaving the strongholds"
+  },
+  "1Macc.10.15a": {
+   "kind": "assertion",
+   "also": [
+    "question",
+    "command"
+   ],
+   "marker": "ἤκουσεν; quoted Μὴ εὑρήσομεν; ποιήσωμεν",
+   "basis": "narrative of Alexander's resolve to befriend Jonathan"
+  },
+  "1Macc.10.18a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "καθεστάκαμέν σε σήμερον ἀρχιερέα performative perfect",
+   "basis": "Alexander's letter appointing Jonathan high priest and Friend"
+  },
+  "1Macc.10.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνεδύσατο τὴν ἁγίαν στολήν",
+   "basis": "narrative of Jonathan assuming the vestment"
+  },
+  "1Macc.10.22a": {
+   "kind": "question",
+   "also": [
+    "promise"
+   ],
+   "marker": "Τί τοῦτο ἐποιήσαμεν; γράψω κἀγώ",
+   "basis": "Demetrius's dismayed question and resolve to write"
+  },
+  "1Macc.10.25a": {
+   "kind": "promise",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐνμείνατε imperative; ἀνταποδώσομεν future",
+   "basis": "Demetrius's letter promising reward for loyalty"
+  },
+  "1Macc.10.29a": {
+   "kind": "grant",
+   "also": [],
+   "marker": "ἀπολύω καὶ ἀφίημι performative present",
+   "basis": "Demetrius remits tribute, salt tax and crown tax"
+  },
+  "1Macc.10.32a": {
+   "kind": "grant",
+   "also": [],
+   "marker": "ἀφίημι, δίδωμι performative present",
+   "basis": "Demetrius cedes the citadel and frees captives"
+  },
+  "1Macc.10.34a": {
+   "kind": "grant",
+   "also": [
+    "command",
+    "prohibition"
+   ],
+   "marker": "ἔστωσαν jussive; μηδεὶς ἐξουσίαν ἐχέτω",
+   "basis": "decree of tax immunity on feasts and sabbaths"
+  },
+  "1Macc.10.36a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "προγραφήτωσαν, πορευέσθωσαν jussives",
+   "basis": "decree enrolling Jews in royal forces under their own laws"
+  },
+  "1Macc.10.38a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "προστεθήτω jussive",
+   "basis": "decree annexing the three districts under the high priest"
+  },
+  "1Macc.10.39a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "δέδωκα δόμα; δίδωμι κατʼ ἐνιαυτόν",
+   "basis": "grant of Ptolemais and revenues to the sanctuary"
+  },
+  "1Macc.10.43a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀπολελύσθωσαν jussive; δοθήσεται",
+   "basis": "decree of temple asylum and royal funding of building"
+  },
+  "1Macc.10.46a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐκ ἐπίστευσαν; εὐδόκησαν",
+   "basis": "narrative of the rejection of Demetrius's offer"
+  },
+  "1Macc.10.48a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνῆψαν; ἔπεσεν Δημήτριος",
+   "basis": "narrative of Demetrius's fall"
+  },
+  "1Macc.10.51a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "promise"
+   ],
+   "marker": "δός μοι imperative request; ἐπιγαμβρεύσω",
+   "basis": "Alexander's request for Ptolemy's daughter"
+  },
+  "1Macc.10.55a": {
+   "kind": "promise",
+   "also": [
+    "command"
+   ],
+   "marker": "ποιήσω σοι ἃ ἔγραψας; ἀπάντησον",
+   "basis": "Ptolemy's acceptance and invitation"
+  },
+  "1Macc.10.57a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξῆλθεν; ἐποίησεν τὸν γάμον",
+   "basis": "narrative of the royal wedding"
+  },
+  "1Macc.10.59a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγραψεν; εὗρεν χάριν",
+   "basis": "narrative of Jonathan at Ptolemais"
+  },
+  "1Macc.10.61a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "verdict"
+   ],
+   "marker": "ἄνδρες λοιμοί; quoted κηρύξατε",
+   "basis": "narrative of the accusers rebuffed"
+  },
+  "1Macc.10.65a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐδόξασεν; ἔθετο αὐτὸν στρατηγόν",
+   "basis": "narrative of Jonathan's honours"
+  },
+  "1Macc.10.67a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦλθεν Δημήτριος; ἐλυπήθη",
+   "basis": "narrative of Demetrius II's arrival"
+  },
+  "1Macc.10.69a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "κατάβηθι imperative challenge; Σὺ μονώτατος ἐπαίρῃ",
+   "basis": "Apollonius's taunting challenge to Jonathan"
+  },
+  "1Macc.10.74a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐκινήθη; ἐκυρίευσεν Ἰόππης",
+   "basis": "narrative of the capture of Joppa"
+  },
+  "1Macc.10.77a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέλειπεν; ἐκύκλωσαν",
+   "basis": "narrative of the ambush near Azotus"
+  },
+  "1Macc.10.82a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνεπύρισεν; ἐγένοντο οἱ πεπτωκότες",
+   "basis": "narrative of the burning of Azotus and Beth-dagon"
+  },
+  "1Macc.10.86a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξῆλθον εἰς συνάντησιν; ἀπέστειλεν πόρπην",
+   "basis": "narrative of honours at Ascalon"
+  },
+  "1Macc.11.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἤθροισεν; ἐζήτησεν ... δόλῳ",
+   "basis": "narrative of Ptolemy's deceitful entry"
+  },
+  "1Macc.11.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδειξαν; ἐσιώπησεν",
+   "basis": "narrative of Azotus's complaint to Ptolemy"
+  },
+  "1Macc.11.8a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "διελογίζετο; quoted δώσω σοι τὴν θυγατέρα",
+   "basis": "narrative of Ptolemy's offer to Demetrius"
+  },
+  "1Macc.11.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "περιέθετο; ἀπέθανεν; ἐβασίλευσεν",
+   "basis": "narrative of Alexander's and Ptolemy's deaths"
+  },
+  "1Macc.11.20a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "συνήγαγεν; ἄνδρες παράνομοι",
+   "basis": "narrative of the citadel siege and accusation"
+  },
+  "1Macc.11.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εὗρεν χάριν; ἔστησεν τὴν ἀρχιερωσύνην",
+   "basis": "narrative of Jonathan's confirmation"
+  },
+  "1Macc.11.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠξίωσεν; ἔγραψεν",
+   "basis": "narrative introducing Demetrius's letter"
+  },
+  "1Macc.11.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Βασιλεὺς Δημήτριος ... χαίρειν; γεγράφαμεν",
+   "basis": "letter opening enclosing a copy"
+  },
+  "1Macc.11.32a": {
+   "kind": "grant",
+   "also": [],
+   "marker": "ἐκρίναμεν ἀγαθοποιῆσαι; ἑστάκαμεν αὐτοῖς τὰ ὅρια",
+   "basis": "royal letter confirming territory and districts to the Jews"
+  },
+  "1Macc.11.35a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "πάντα ἐπαρκέσομεν; οὐκ ἀθετηθήσεται; ἀντίγραφον δοθήτω",
+   "basis": "grant of tithes and tolls in perpetuity with publication order"
+  },
+  "1Macc.11.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέλυσεν; ἤχθρασαν",
+   "basis": "narrative of discontent and Tryphon's plot"
+  },
+  "1Macc.11.41a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἀπέστειλεν; quoted ποιήσω σοι ... δοξάσω σε",
+   "basis": "narrative of Jonathan's request and Demetrius's promise"
+  },
+  "1Macc.11.44a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν; ἔσωσαν τὸν βασιλέα",
+   "basis": "narrative of the Jews rescuing Demetrius in Antioch"
+  },
+  "1Macc.11.49a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠξίωσαν; ἐδοξάσθησαν",
+   "basis": "narrative of Antioch's surrender"
+  },
+  "1Macc.11.52a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐψεύσατο πάντα ὅσα εἶπεν",
+   "basis": "narrator's judgement on Demetrius's broken promises"
+  },
+  "1Macc.11.54a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστρεψεν; κατεκράτησεν",
+   "basis": "narrative of Tryphon and young Antiochus"
+  },
+  "1Macc.11.57a": {
+   "kind": "grant",
+   "also": [],
+   "marker": "Ἵστημί σοι τὴν ἀρχιερωσύνην, καθίστημί σε performative present",
+   "basis": "Antiochus confirms Jonathan's high priesthood and appoints Simon"
+  },
+  "1Macc.11.60a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἡθροίσθησαν; διῆλθεν",
+   "basis": "narrative of Jonathan's campaign to Gaza and Damascus"
+  },
+  "1Macc.11.63a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρῆσαν; κατελάβετο",
+   "basis": "narrative of Kedesh and Beth-zur"
+  },
+  "1Macc.11.67a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρενέβαλον; ἔφυγον",
+   "basis": "narrative of the ambush at Hazor"
+  },
+  "1Macc.11.71a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "διέρρηξεν; προσηύξατο; ἐτροπώσατο",
+   "basis": "narrative of Jonathan's prayer and victory"
+  },
+  "1Macc.12.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν εἰς Ῥώμην; quoted ἀπέστειλαν ἡμᾶς",
+   "basis": "narrative of renewed embassy to Rome"
+  },
+  "1Macc.12.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦτο ἀντίγραφον; χαίρειν; ἀπεστάλησαν",
+   "basis": "letter to Sparta recalling Areios's earlier letter"
+  },
+  "1Macc.12.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπροσδεεῖς ὄντες; μιμνησκόμεθα ὑμῶν",
+   "basis": "letter declares reliance on holy books and remembrance in prayers"
+  },
+  "1Macc.12.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐκύκλωσαν θλίψεις; ἔχομεν τὴν ἐξ οὐρανῶν βοήθειαν",
+   "basis": "letter states help from heaven against enemies"
+  },
+  "1Macc.12.16a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐπελέξαμεν; καλῶς ποιήσετε ἀντιφωνήσαντες",
+   "basis": "letter names envoys and requests reply"
+  },
+  "1Macc.12.19a": {
+   "kind": "assertion",
+   "also": [
+    "grant"
+   ],
+   "marker": "εὑρέθη ἐν γραφῇ ὅτι ἀδελφοί εἰσιν; τὰ ἡμῶν ὑμῖν ἐστιν",
+   "basis": "Spartan letter claiming kinship and sharing goods"
+  },
+  "1Macc.12.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέστρεψαν; ἀπήγγειλαν",
+   "basis": "narrative of the Hamath campaign"
+  },
+  "1Macc.12.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέταξεν; ἐφοβήθησαν",
+   "basis": "narrative of the enemy's flight by night"
+  },
+  "1Macc.12.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξέκλινεν; προκατελάβετο",
+   "basis": "narrative of Zabadaeans and Joppa"
+  },
+  "1Macc.12.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐβουλεύσατο; ᾠκοδόμησεν",
+   "basis": "narrative of fortifying Jerusalem and isolating the citadel"
+  },
+  "1Macc.12.39a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐζήτησεν; ηὐλαβήθη",
+   "basis": "narrative of Tryphon's designs"
+  },
+  "1Macc.12.43a": {
+   "kind": "assertion",
+   "also": [
+    "question",
+    "promise"
+   ],
+   "marker": "ἐπεδέξατο; quoted Ἵνα τί ἔκοψας; παραδώσω σοι",
+   "basis": "narrative of Tryphon's deceitful reception"
+  },
+  "1Macc.12.48a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέκλεισαν; συνέλαβον",
+   "basis": "narrative of Jonathan's capture"
+  },
+  "1Macc.12.51a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἐπένθησεν Ἰσραὴλ πένθος μέγα; quoted πολεμήσωμεν",
+   "basis": "narrative of mourning and the nations' hostility"
+  },
+  "1Macc.13.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤκουσεν; εἶδεν τὸν λαὸν ἔντρομον",
+   "basis": "narrative of Simon assembling the people"
+  },
+  "1Macc.13.3a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Αὐτοὶ οἴδατε; ἐκδικήσω first-person future",
+   "basis": "Simon recalls his family's sacrifice and vows to avenge the nation"
+  },
+  "1Macc.13.7a": {
+   "kind": "grant",
+   "also": [
+    "promise",
+    "command"
+   ],
+   "marker": "Σὺ εἶ ἡμῶν ἡγούμενος; πολέμησον; ποιήσομεν",
+   "basis": "people acclaim Simon as leader and pledge obedience"
+  },
+  "1Macc.13.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐτάχυνεν; ἀπέστειλεν",
+   "basis": "narrative of Jerusalem walls and Joppa"
+  },
+  "1Macc.13.12a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀπῆρεν; quoted ἀπόστειλον ἀργυρίου",
+   "basis": "narrative of Tryphon's ransom demand"
+  },
+  "1Macc.13.17a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἔγνω ὅτι δόλῳ; διεψεύσατο",
+   "basis": "narrative of Simon's payment and Tryphon's lie"
+  },
+  "1Macc.13.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦλθεν; ἀπέκτεινεν τὸν Ἰωναθάν",
+   "basis": "narrative of the snow and Jonathan's death"
+  },
+  "1Macc.13.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔθαψεν; ἔστησεν ἑπτὰ πυραμίδας",
+   "basis": "narrative of Jonathan's burial and the monument"
+  },
+  "1Macc.13.31a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπορεύετο δόλῳ; ἀπέκτεινεν",
+   "basis": "narrative of Tryphon's murder of the young king"
+  },
+  "1Macc.13.33a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ᾠκοδόμησεν; ἀπέστειλεν",
+   "basis": "narrative introducing Demetrius's reply"
+  },
+  "1Macc.13.36a": {
+   "kind": "grant",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἕστηκεν; ἀφίεμεν ὑμῖν ἀγνοήματα performative",
+   "basis": "royal letter confirming grants and pardoning offences"
+  },
+  "1Macc.13.41a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤρθη ὁ ζυγός; ἤρξατο γράφειν",
+   "basis": "notice of independence and Simon's era"
+  },
+  "1Macc.13.43a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "παρενέβαλεν; quoted Μὴ ἡμῖν χρήσῃ",
+   "basis": "narrative of Gaza's plea for terms"
+  },
+  "1Macc.13.47a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐκαθέρισεν; εἰσῆλθεν ὑμνῶν καὶ εὐλογῶν",
+   "basis": "narrative of the purification of Gazara"
+  },
+  "1Macc.13.49a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐκαθέρισεν τὴν ἄκραν; ἔστησεν ἄγειν κατʼ ἐνιαυτόν",
+   "basis": "narrative of the citadel's fall and the annual feast"
+  },
+  "1Macc.13.53a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔθετο αὐτὸν ἡγούμενον",
+   "basis": "narrative of John made commander"
+  },
+  "1Macc.14.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπορεύθη; ἔθετο αὐτὸν ἐν φυλακῇ",
+   "basis": "narrative of Demetrius captured by Arsaces"
+  },
+  "1Macc.14.4a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἡσύχασεν ἡ γῆ; encomiastic aorists",
+   "basis": "poetic encomium of Simon's rule"
+  },
+  "1Macc.14.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦσαν γεωργοῦντες; ἐκάθισεν ἕκαστος ὑπὸ τὴν ἄμπελον",
+   "basis": "poetic description of peace under Simon"
+  },
+  "1Macc.14.13a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "τὸν νόμον ἐξεζήτησεν; ἐξῆρεν πάντα ἄνομον",
+   "basis": "poetic encomium of Simon's piety"
+  },
+  "1Macc.14.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠκούσθη; ἔγραψαν δέλτοις χαλκαῖς",
+   "basis": "narrative of Rome and Sparta renewing friendship"
+  },
+  "1Macc.14.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦτο τὸ ἀντίγραφον; ἀπήγγειλαν; ἐτάξαμεν",
+   "basis": "Spartan letter recording the envoys' report"
+  },
+  "1Macc.14.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν ἀσπίδα χρυσῆν",
+   "basis": "narrative of the gold shield sent to Rome"
+  },
+  "1Macc.14.25a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Τίνα χάριν ἀποδώσομεν interrogative; κατέγραψαν",
+   "basis": "people's question how to repay Simon, with record set up"
+  },
+  "1Macc.14.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦτο τὸ ἀντίγραφον τῆς γραφῆς; dating",
+   "basis": "heading of the honorific decree"
+  },
+  "1Macc.14.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπεὶ ... ἔδωκαν ἑαυτοὺς τῷ κινδύνῳ",
+   "basis": "decree preamble on Simon's family's service"
+  },
+  "1Macc.14.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐδαπάνησεν; ὠχύρωσεν",
+   "basis": "decree lists Simon's benefactions"
+  },
+  "1Macc.14.35a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "εἶδεν τὴν πίστιν; ἔθεντο αὐτὸν ἡγούμενον; τὴν δικαιοσύνην",
+   "basis": "decree grounds Simon's appointment in his righteousness"
+  },
+  "1Macc.14.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔστησεν αὐτῷ τὴν ἀρχιερωσύνην; ἠκούσθη",
+   "basis": "decree recalls royal and Roman recognition"
+  },
+  "1Macc.14.41a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "εὐδόκησαν τοῦ εἶναι Σίμωνα ἡγούμενον; ὅπως ἀκούηται",
+   "basis": "resolution conferring perpetual leadership and high priesthood"
+  },
+  "1Macc.14.44a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "οὐκ ἔξεστιν οὐδενί; ἔνοχος ἔσται",
+   "basis": "decree forbids contravention, with penalty"
+  },
+  "1Macc.14.46a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εὐδόκησεν πᾶς ὁ λαός; ἐπεδέξατο Σίμων",
+   "basis": "narrative of Simon's acceptance"
+  },
+  "1Macc.14.48a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "εἶπαν θέσθαι ἐν δέλτοις infinitive of command",
+   "basis": "order to inscribe and deposit the decree"
+  },
+  "1Macc.15.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν ἐπιστολάς; χαίρειν",
+   "basis": "narrative of Antiochus VII's letter and greeting"
+  },
+  "1Macc.15.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "βουλεύομαι ἀντιποιήσασθαι",
+   "basis": "letter states intention to reclaim the kingdom"
+  },
+  "1Macc.15.5a": {
+   "kind": "grant",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἵστημί σοι; ἐπέτρεψά σοι κόμμα; δοξάσομέν σε",
+   "basis": "grant of remissions and coinage, with promise of glory"
+  },
+  "1Macc.15.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξῆλθεν; περιεκάθισεν Δωρά",
+   "basis": "narrative of the siege of Dor"
+  },
+  "1Macc.15.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦλθεν Νουμήνιος; quoted ἦλθαν πρὸς ἡμᾶς",
+   "basis": "consul's letter reporting the Jewish embassy"
+  },
+  "1Macc.15.19a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "ὅπως μὴ ἐκζητήσωσιν, μὴ πολεμήσωσιν; παράδοτε",
+   "basis": "Roman resolution forbidding harm to the Jews and ordering extradition"
+  },
+  "1Macc.15.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγραψεν; list of recipients",
+   "basis": "list of kings and cities sent the letter"
+  },
+  "1Macc.15.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐκ ἠβούλετο; ἠθέτησεν πάντα",
+   "basis": "narrative of Antiochus spurning Simon's aid"
+  },
+  "1Macc.15.28a": {
+   "kind": "command",
+   "also": [
+    "warning",
+    "assertion"
+   ],
+   "marker": "δότε imperative; εἰ δὲ μή ... πολεμήσομεν",
+   "basis": "Antiochus's demand for the cities under threat of war"
+  },
+  "1Macc.15.32a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "Οὔτε γῆν ἀλλοτρίαν εἰλήφαμεν; δώσομεν τάλαντα ἑκατόν",
+   "basis": "Simon's reply claiming ancestral inheritance with counter-offer"
+  },
+  "1Macc.15.36a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὠργίσθη; ἔφυγεν",
+   "basis": "narrative of the king's anger and Tryphon's escape"
+  },
+  "1Macc.15.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέστησεν; ἐνετείλατο",
+   "basis": "narrative of Kendebaeus's commission"
+  },
+  "1Macc.16.1a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐπολεμήσαμεν; γένεσθε ἀντʼ ἐμοῦ imperative charge",
+   "basis": "Simon recalls his family's wars and charges his sons"
+  },
+  "1Macc.16.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διεπέρασεν πρῶτος; ἐτροπώθη",
+   "basis": "narrative of John's victory over Kendebaeus"
+  },
+  "1Macc.16.11a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὑψώθη ἡ καρδία; ἐβουλεύετο δόλῳ",
+   "basis": "narrative of Ptolemy son of Abubus's treachery"
+  },
+  "1Macc.16.14a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπέκτειναν; ἐποίησεν ἀθεσίαν μεγάλην",
+   "basis": "narrative of Simon's murder"
+  },
+  "1Macc.16.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγραψεν; ἀπέστειλεν",
+   "basis": "narrative of Ptolemy's appeals and plots"
+  },
+  "1Macc.16.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προδραμών; ἀπέκτεινεν",
+   "basis": "narrative of John forewarned"
+  },
+  "1Macc.16.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἰδοὺ ταῦτα γέγραπται",
+   "basis": "closing source formula"
+  },
+  "2Macc.1.1a": {
+   "kind": "blessing_curse",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "χαίρειν; ἀγαθοποιήσαι, μνησθείη, δῴη optatives of wish",
+   "basis": "greeting with prayer-wish that God bless the Egyptian Jews"
+  },
+  "2Macc.1.7a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "γεγράφαμεν; ἐδεήθημεν καὶ εἰσηκούσθημεν",
+   "basis": "letter recalls earlier distress and answered prayer"
+  },
+  "2Macc.1.9a": {
+   "kind": "command",
+   "also": [],
+   "marker": "ἵνα ἄγητε ἵνα-clause of command",
+   "basis": "exhortation to keep tabernacles in Chislev"
+  },
+  "2Macc.1.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "dating; ... χαίρειν καὶ ὑγιαίνειν letter prescript",
+   "basis": "heading and greeting of the second letter"
+  },
+  "2Macc.1.11a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "μεγάλως εὐχαριστοῦμεν αὐτῷ",
+   "basis": "thanksgiving for deliverance from Antiochus"
+  },
+  "2Macc.1.13a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατεκόπησαν ἐν τῷ τῆς Ναναίας ἱερῷ",
+   "basis": "narrative of Antiochus's death in Nanaia's temple"
+  },
+  "2Macc.1.17a": {
+   "kind": "prayer_praise",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "κατὰ πάντα εὐλογητὸς ἡμῶν ὁ θεός",
+   "basis": "benediction of God for punishing the impious"
+  },
+  "2Macc.1.18a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "δέον ἡγησάμεθα διασαφῆσαι; ἵνα καὶ αὐτοὶ ἄγητε",
+   "basis": "purpose: Egyptian Jews to keep the feast of fire and purification"
+  },
+  "2Macc.1.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔκρυψαν; ἔπεμψεν; μὴ εὑρηκέναι πῦρ ἀλλὰ ὕδωρ",
+   "basis": "narrative of the hidden altar fire"
+  },
+  "2Macc.1.23a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "vocative Κύριε ὁ θεός; predications ὁ πάντων κτίστης",
+   "basis": "invocation of God as creator and only king"
+  },
+  "2Macc.1.26a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "πρόσδεξαι, διαφύλαξον, ἐπισυνάγαγε imperatives to God",
+   "basis": "petition for acceptance of sacrifice and gathering of the dispersion"
+  },
+  "2Macc.1.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπέψαλλον; ἐκέλευσεν; φλὸξ ἀνήφθη",
+   "basis": "narrative of the flame kindled by Nehemiah"
+  },
+  "2Macc.1.33a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διηγγέλη; ἐποίησεν ἱερόν; προσηγόρευσαν Νεφθάρ",
+   "basis": "aetiology of Nephthar"
+  },
+  "2Macc.2.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "Εὑρίσκεται ἐν ταῖς ἀπογραφαῖς ὅτι ἐκέλευσεν",
+   "basis": "report from records of Jeremiah's instructions"
+  },
+  "2Macc.2.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦν ἐν τῇ γραφῇ; ἐκέλευσεν; εὗρεν οἶκον ἀντρώδη",
+   "basis": "report of Jeremiah hiding tent and ark"
+  },
+  "2Macc.2.7a": {
+   "kind": "prediction",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἄγνωστος ὁ τόπος ἔσται; ἀναδείξει; ὀφθήσεται",
+   "basis": "Jeremiah foretells the hidden place revealed at the ingathering"
+  },
+  "2Macc.2.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνήνεγκεν; κατέβη πῦρ ἐκ τοῦ οὐρανοῦ",
+   "basis": "narrative of fire descending for Moses and Solomon"
+  },
+  "2Macc.2.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Ἐξηγοῦντο ἐν ταῖς ἀναγραφαῖς; ἐπισυνήγαγεν βιβλιοθήκην",
+   "basis": "report of Nehemiah's and Judas's book collections"
+  },
+  "2Macc.2.16a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "καλῶς οὖν ποιήσετε ἄγειν; ἐλπίζομεν ὅτι ἐπισυνάξει",
+   "basis": "closing exhortation with hope of ingathering"
+  },
+  "2Macc.2.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Τὰ δὲ κατὰ τὸν Ἰούδαν ... preface statement of subject",
+   "basis": "epitomist's statement of the subject"
+  },
+  "2Macc.2.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐφροντίσαμεν; first-person authorial statement",
+   "basis": "epitomist's statement of aim"
+  },
+  "2Macc.2.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παραχωρήσαντες; καθάπερ ἀρχιτέκτονι comparison",
+   "basis": "epitomist's statement of method"
+  },
+  "2Macc.2.32a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀρξώμεθα; εὔηθες γάρ",
+   "basis": "transition to narrative with maxim on prefaces"
+  },
+  "2Macc.3.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατοικουμένης μετὰ πάσης εἰρήνης; εὐσέβειαν καὶ μισοπονηρίαν",
+   "basis": "narrative of peace under pious Onias"
+  },
+  "2Macc.3.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διηνέχθη; προσήγγειλεν",
+   "basis": "narrative of Simon's information against the treasury"
+  },
+  "2Macc.3.8a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὁ δυσσεβὴς Σίμων; παντελῶς ἀμήχανον",
+   "basis": "narrative of Heliodorus's visit and Onias's reply"
+  },
+  "2Macc.3.14a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπεκαλοῦντο εἰς οὐρανόν",
+   "basis": "narrative of priests' supplication and high priest's anguish"
+  },
+  "2Macc.3.18a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐξεπήδων ἐπὶ πάνδημον ἱκετίαν; ἐπεκαλοῦντο τὸν πανκρατῆ",
+   "basis": "narrative of the city's public supplication"
+  },
+  "2Macc.3.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπιφάνειαν μεγάλην ἐποίησεν; ὤφθη ἵππος",
+   "basis": "epiphany narrative of the horse and rider"
+  },
+  "2Macc.3.27a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἔριπτο ἄφωνος; τὸν κύριον εὐλόγουν",
+   "basis": "narrative of Heliodorus's collapse and the people's praise"
+  },
+  "2Macc.3.31a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἔχε χάριτας; διάγγελλε imperatives; κεχάρισται τὸ ζῆν",
+   "basis": "the young men charge Heliodorus to thank Onias and proclaim God's power"
+  },
+  "2Macc.3.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "θυσίαν ἀνενεγκών; ἐξεμαρτύρει",
+   "basis": "narrative of Heliodorus's sacrifice and testimony"
+  },
+  "2Macc.3.37a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "πέμψον imperative; μεμαστιγωμένον προσδέξῃ; ἀληθῶς εἶναί τινα θεοῦ δύναμιν",
+   "basis": "Heliodorus advises the king, affirming God's power over the place"
+  },
+  "2Macc.3.40a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὕτως ἐχώρησεν closing formula",
+   "basis": "episode closing"
+  },
+  "2Macc.4.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐκακολόγει; τὸν εὐεργέτην τῆς πόλεως",
+   "basis": "narrative of Simon's slander of Onias"
+  },
+  "2Macc.4.7a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὑπενόθευσεν τὴν ἀρχιερωσύνην",
+   "basis": "narrative of Jason's purchase of the high priesthood"
+  },
+  "2Macc.4.11a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "καταλύων νομίμους; παρανόμους ἐθισμούς",
+   "basis": "narrative of Jason's abolition of the lawful constitution"
+  },
+  "2Macc.4.13a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀκμὴ τοῦ Ἑλληνισμοῦ; τοῦ ἀσεβοῦς καὶ οὐκ ἀρχιερέως",
+   "basis": "narrative of Hellenism's peak and the priests' neglect"
+  },
+  "2Macc.4.16a": {
+   "kind": "verdict",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "ἀσεβεῖν εἰς τοὺς θείους νόμους οὐ ῥᾴδιον; δηλώσει",
+   "basis": "narrator's judgement that impiety brought retribution"
+  },
+  "2Macc.4.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπέστειλεν Ἰάσων ὁ μιαρός",
+   "basis": "narrative of the gift for Heracles diverted to triremes"
+  },
+  "2Macc.4.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀποσταλέντος; εἰσεδέχθη",
+   "basis": "narrative of Antiochus's reception in Jerusalem"
+  },
+  "2Macc.4.23a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατήντησεν ἀρχιερωσύνην; θυμοὺς ὠμοῦ τυράννου",
+   "basis": "narrative of Menelaus's purchase of the high priesthood"
+  },
+  "2Macc.4.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὐδὲν εὐτάκτει; προσεκλήθησαν",
+   "basis": "narrative of Menelaus's default and summons"
+  },
+  "2Macc.4.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνέβη στασιάζειν; νοσφισάμενος; παρέκλεισεν",
+   "basis": "narrative of temple theft and Onias's murder"
+  },
+  "2Macc.4.35a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐδείναζον ἐπὶ τῷ ἀδίκῳ φόνῳ; τοῦ κυρίου τὴν ἀξίαν ἀποδόντος",
+   "basis": "narrative of Andronicus's punishment as just requital"
+  },
+  "2Macc.4.39a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατήρξατο χειρῶν ἀδίκων; τὸν ἱερόσυλον",
+   "basis": "narrative of Lysimachus's sacrilege and death"
+  },
+  "2Macc.4.43a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπέλυσεν τὸν τῆς ὅλης κακίας αἴτιον",
+   "basis": "narrative of Menelaus's bribed acquittal"
+  },
+  "2Macc.4.48a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "τὴν ἄδικον ζημίαν ὑπέσχον; μισοπονηρεύσαντες",
+   "basis": "narrative of the unjust executions"
+  },
+  "2Macc.5.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "φαίνεσθαι ἱππεῖς; ἠξίουν ἐπʼ ἀγαθῷ",
+   "basis": "narrative of aerial apparitions"
+  },
+  "2Macc.5.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐποιεῖτο σφαγὰς τῶν ἰδίων; οὐ συννοῶν",
+   "basis": "narrative of Jason's attack on his own people"
+  },
+  "2Macc.5.8a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "πέρας κακῆς καταστροφῆς ἔτυχεν; στυγούμενος ὡς ἀποστάτης",
+   "basis": "narrative of Jason's fitting end"
+  },
+  "2Macc.5.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔλαβεν τὴν πόλιν; κατεφθάρησαν",
+   "basis": "narrative of the massacre in Jerusalem"
+  },
+  "2Macc.5.15a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατετόλμησεν εἰσελθεῖν; ταῖς μιαραῖς χερσίν",
+   "basis": "narrative of Antiochus's sacrilege"
+  },
+  "2Macc.5.17a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "διὰ τὰς ἁμαρτίας ἀπώργισται; ὁ κύριος ἐξελέξατο",
+   "basis": "theological explanation of God's brief anger"
+  },
+  "2Macc.5.21a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπενεγκάμενος; ἀπὸ τῆς ὑπερηφανίας",
+   "basis": "narrative of plunder and wicked overseers"
+  },
+  "2Macc.5.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔπεμψεν; ἐπέσχεν ἕως τοῦ σαββάτου",
+   "basis": "narrative of Apollonius's sabbath attack"
+  },
+  "2Macc.5.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀναχωρήσας; διέζη",
+   "basis": "narrative of Judas's withdrawal to the mountains"
+  },
+  "2Macc.6.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξαπέστειλεν; ἀναγκάζειν",
+   "basis": "narrative of the Athenian sent to enforce apostasy"
+  },
+  "2Macc.6.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "χαλεπὴ ἡ ἐπίστασις τῆς κακίας; ἐπεπληροῦτο",
+   "basis": "narrative of the temple's profanation"
+  },
+  "2Macc.6.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦγον μετὰ πικρᾶς ἀνάγκης; ψήφισμα ἐξέπεσεν",
+   "basis": "narrative of forced pagan rites"
+  },
+  "2Macc.6.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνήχθησαν; ἐκρήμνισαν",
+   "basis": "narrative of martyred mothers and sabbath-keepers"
+  },
+  "2Macc.6.12a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "Παρακαλῶ ... μὴ συστέλλεσθαι, λογίζεσθαι",
+   "basis": "epitomist exhorts readers to read calamities as discipline"
+  },
+  "2Macc.6.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "μεγάλης εὐεργεσίας σημεῖόν ἐστιν; οὐκ ... ἀναμένει",
+   "basis": "epitomist's theological explanation of swift punishment"
+  },
+  "2Macc.6.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ταῦθʼ ἡμῖν εἰρήσθω; ἐλευστέον",
+   "basis": "authorial transition"
+  },
+  "2Macc.6.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἠναγκάζετο; τὸν μετʼ εὐκλείας θάνατον",
+   "basis": "narrative of Eleazar's refusal"
+  },
+  "2Macc.6.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐνεκάλουν; ὑποκρῖναι",
+   "basis": "narrative of the officials' proposal"
+  },
+  "2Macc.6.23a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "λογισμὸν ἀστεῖον ἀναλαβών; ἀπεφήνατο",
+   "basis": "narrative praising Eleazar's reasoning"
+  },
+  "2Macc.6.24a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "Οὐ ... ἄξιόν ἐστιν ὑποκριθῆναι; καταλείψω ὑπόδειγμα",
+   "basis": "Eleazar's refusal to dissemble, with resolve to die nobly"
+  },
+  "2Macc.6.29a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "Τῷ κυρίῳ ... φανερόν ἐστιν ὅτι",
+   "basis": "Eleazar's dying declaration before the Lord"
+  },
+  "2Macc.6.31a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "μετήλλαξεν; ὑπόδειγμα γενναιότητος",
+   "basis": "narrative of Eleazar's exemplary death"
+  },
+  "2Macc.7.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "Μέλλεις ἐρωτᾶν; ἕτοιμοι ἀποθνήσκειν ἐσμέν",
+   "basis": "arrest of the seven brothers and spokesman's declaration"
+  },
+  "2Macc.7.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσέταξεν γλωσσοτομεῖν; παρεκάλουν",
+   "basis": "narrative of the first brother's torture"
+  },
+  "2Macc.7.6a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "Ὁ κύριος ἐφορᾷ; quoted παρακληθήσεται",
+   "basis": "brothers' declaration of God's compassion citing Moses"
+  },
+  "2Macc.7.7a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἀναστήσει future",
+   "basis": "second brother declares the King of the world will raise them"
+  },
+  "2Macc.7.10a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "Ἐξ οὐρανοῦ ταῦτα κέκτημαι; ἐλπίζω κομίζεσθαι",
+   "basis": "third brother's hope to receive his limbs again"
+  },
+  "2Macc.7.13a": {
+   "kind": "prediction",
+   "also": [
+    "warning"
+   ],
+   "marker": "ἀναστήσεσθαι; σοὶ ἀνάστασις εἰς ζωὴν οὐκ ἔσται",
+   "basis": "fourth brother foretells resurrection for himself and none for the king"
+  },
+  "2Macc.7.15a": {
+   "kind": "warning",
+   "also": [
+    "prohibition",
+    "assertion"
+   ],
+   "marker": "μὴ δόκει; θεώρει ... ὡς σέ βασανιεῖ",
+   "basis": "fifth brother threatens the king with God's torment"
+  },
+  "2Macc.7.18a": {
+   "kind": "confession",
+   "also": [
+    "warning"
+   ],
+   "marker": "ἁμαρτόντες εἰς τὸν ἑαυτῶν θεόν; μὴ νομίσῃς ἀθῷος ἔσεσθαι",
+   "basis": "sixth brother confesses the people's sin and warns the king"
+  },
+  "2Macc.7.20a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἀγαθὴ καὶ μνήμης ἀγαθῆς ἀξία",
+   "basis": "narrator's praise of the mother"
+  },
+  "2Macc.7.22a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "Οὐκ οἶδʼ ὅπως; ὁ κτίστης ... ἀποδίδωσιν",
+   "basis": "mother declares the Creator will restore life"
+  },
+  "2Macc.7.24a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "δι᾿ ὅρκων ἐπίστου πλουτιεῖν",
+   "basis": "narrative of the king's sworn offer"
+  },
+  "2Macc.7.27a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐλέησον; ἀξιῶ σε γνῶναι; μὴ φοβηθῇς",
+   "basis": "mother's appeal to her youngest, on creation not from existing things"
+  },
+  "2Macc.7.30a": {
+   "kind": "assertion",
+   "also": [
+    "warning",
+    "confession"
+   ],
+   "marker": "οὐχ ὑπακούω; οὐ μὴ διαφύγῃς; διὰ τὰς ἁμαρτίας",
+   "basis": "youngest refuses the king, confesses sin, warns of God's hand"
+  },
+  "2Macc.7.34a": {
+   "kind": "warning",
+   "also": [
+    "verdict",
+    "prediction"
+   ],
+   "marker": "ὦ ἀνόσιε; οὔπω ἐκπέφευγας τὴν κρίσιν; δίκαια τὰ πρόστιμα",
+   "basis": "youngest declares the king under God's judgement"
+  },
+  "2Macc.7.39a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "χειρίστως ἀπήντησεν; καθαρῶς μετήλλαξεν",
+   "basis": "narrative of the youngest's and the mother's deaths"
+  },
+  "2Macc.7.42a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "δεδηλώσθω perfect imperative of closure",
+   "basis": "authorial transition closing the martyr accounts"
+  },
+  "2Macc.8.1a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "συνήγαγον; ἐπεκαλοῦντο τὸν κύριον",
+   "basis": "narrative of Judas gathering men and praying"
+  },
+  "2Macc.8.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνυπόστατος ἐγίνετο; τῆς ὀργῆς εἰς ἔλεον τραπείσης",
+   "basis": "narrative of Judas's successes as the Lord's wrath turned"
+  },
+  "2Macc.8.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέστειλεν; διεστήσατο",
+   "basis": "narrative of Nicanor's mission and slave-sale plan"
+  },
+  "2Macc.8.12a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "διεδίδρασκον; ἠξίουν ῥύσασθαι",
+   "basis": "narrative of desertions and prayer for deliverance"
+  },
+  "2Macc.8.16a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "παρεκάλει μὴ καταπλαγῆναι; ἡμεῖς ἐπὶ τῷ παντοκράτορι πεποίθαμεν",
+   "basis": "Judas exhorts his men, declaring trust in the Almighty"
+  },
+  "2Macc.8.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσαναλεξάμενος; ἀπώλοντο",
+   "basis": "Judas recounts past divine help"
+  },
+  "2Macc.8.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παραναγνοὺς τὴν ἱερὰν βίβλον; δοὺς σύνθημα",
+   "basis": "narrative of the battle order and watchword"
+  },
+  "2Macc.8.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "γενομένου τοῦ παντοκράτορος συμμάχου κατέσφαξαν",
+   "basis": "narrative of victory over Nicanor"
+  },
+  "2Macc.8.27a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "εὐλογοῦντες καὶ ἐξομολογούμενοι; μερίσαντες",
+   "basis": "narrative of sabbath thanksgiving and sharing spoils"
+  },
+  "2Macc.8.30a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀνεῖλον; ἀνοσιώτατον ἄνδρα",
+   "basis": "narrative of victory over Timothy and Bacchides"
+  },
+  "2Macc.8.34a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὁ τρισαλιτήριος Νικάνωρ; κατήγγελλεν ὑπέρμαχον ἔχειν",
+   "basis": "narrative of Nicanor's humiliation and confession of the Jews' Defender"
+  },
+  "2Macc.9.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπεχείρησεν ἱεροσυλεῖν; ὑπερηφάνως εἶπεν",
+   "basis": "narrative of Antiochus's retreat and arrogant boast"
+  },
+  "2Macc.9.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπάταξεν αὐτὸν ... πάνυ δικαίως",
+   "basis": "narrative of God striking Antiochus, judged just"
+  },
+  "2Macc.9.7a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἔπεσεν; φανερὰν τοῦ θεοῦ τὴν δύναμιν; τοῦ δυσσεβοῦς",
+   "basis": "narrative of Antiochus's fall and decay"
+  },
+  "2Macc.9.11a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Δίκαιον ὑποτάσσεσθαι τῷ θεῷ evaluative predicate",
+   "basis": "Antiochus acknowledges it right to submit to God"
+  },
+  "2Macc.9.13a": {
+   "kind": "assertion",
+   "also": [
+    "promise",
+    "verdict"
+   ],
+   "marker": "ηὔχετο ὁ μιαρός; ἐλευθέραν ἀναδεῖξαι vow",
+   "basis": "narrative of Antiochus's futile vow"
+  },
+  "2Macc.9.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "δικαία ἡ τοῦ θεοῦ κρίσις; ἔγραψεν",
+   "basis": "narrative introducing the supplicatory letter"
+  },
+  "2Macc.9.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "χαίρειν καὶ ὑγιαίνειν; ἐμνημόνευον",
+   "basis": "letter greeting and report of illness"
+  },
+  "2Macc.9.23a": {
+   "kind": "assertion",
+   "also": [
+    "grant"
+   ],
+   "marker": "θεωρῶν; ἀνέδειξα βασιλέα Ἀντίοχον",
+   "basis": "letter explains appointment of his son as successor"
+  },
+  "2Macc.9.26a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "παρακαλῶ οὖν ὑμᾶς καὶ ἀξιῶ; πέπεισμαι",
+   "basis": "letter appeals for continued goodwill"
+  },
+  "2Macc.9.28a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὁ ἀνδροφόνος καὶ βλάσφημος; κατέστρεψεν τὸν βίον",
+   "basis": "narrative of Antiochus's death as requital"
+  },
+  "2Macc.10.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦ κυρίου προάγοντος; ἐκομίσαντο; ἐκαθάρισαν",
+   "basis": "narrative of the temple's recovery and purification"
+  },
+  "2Macc.10.5a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "συνέβη τὸν καθαρισμὸν γενέσθαι; ἦγον ἡμέρας ὀκτώ; ἐδογμάτισαν",
+   "basis": "narrative of the feast on the anniversary of profanation"
+  },
+  "2Macc.10.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὕτως εἶχεν; δηλώσομεν",
+   "basis": "authorial transition to Eupator's reign"
+  },
+  "2Macc.10.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέδειξεν Λυσίαν; ἐπειρᾶτο",
+   "basis": "narrative of Lysias's appointment and Ptolemy Macron"
+  },
+  "2Macc.10.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξενοτρόφει; ἐγύμναζον",
+   "basis": "narrative of Gorgias and the Idumeans"
+  },
+  "2Macc.10.16a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ποιησάμενοι λιτανείαν; ὥρμησαν",
+   "basis": "narrative of prayer and assault on Idumean strongholds"
+  },
+  "2Macc.10.20a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "φιλαργυρήσαντες; κατηγόρησεν ὡς ἀργυρίου πέπρακαν",
+   "basis": "narrative of bribery and execution of traitors"
+  },
+  "2Macc.10.24a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἠξίουν ἵλεων αὐτοῖς γενόμενον",
+   "basis": "narrative of supplication before Timothy's attack"
+  },
+  "2Macc.10.27a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἔγγυον ἔχοντες ... τὴν ἐπὶ τὸν κύριον καταφυγήν",
+   "basis": "narrative contrasting trust in the Lord with fury"
+  },
+  "2Macc.10.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐφάνησαν ἐξ οὐρανοῦ πέντε ἄνδρες",
+   "basis": "epiphany narrative of heavenly riders"
+  },
+  "2Macc.10.32a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνέφυγεν; ἐβλασφήμουν; ἐνεπύρισαν",
+   "basis": "narrative of the siege of Gazara"
+  },
+  "2Macc.10.37a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "κατέσφαξαν; μεθʼ ὕμνων εὐλόγουν",
+   "basis": "narrative of Timothy's death and thanksgiving"
+  },
+  "2Macc.11.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρεγίνετο; λογιζόμενος",
+   "basis": "narrative of Lysias's campaign and aims"
+  },
+  "2Macc.11.5a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "συνεγγίσας; ἱκέτευον τὸν κύριον",
+   "basis": "narrative of siege and prayer for an angel"
+  },
+  "2Macc.11.8a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐφάνη ἔφιππος; εὐλόγησαν τὸν ἐλεήμονα θεόν",
+   "basis": "epiphany narrative of the white horseman"
+  },
+  "2Macc.11.13a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "συννοήσας ἀνικήτους εἶναι; ἐπένευσεν",
+   "basis": "narrative of Lysias's settlement offer"
+  },
+  "2Macc.11.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "χαίρειν; ἠξίουν; διεσάφησα",
+   "basis": "Lysias's letter reporting the envoys' petition"
+  },
+  "2Macc.11.19a": {
+   "kind": "promise",
+   "also": [],
+   "marker": "ἐὰν συντηρήσητε ... πειράσομαι παραίτιος ἀγαθῶν",
+   "basis": "Lysias's conditional promise of further benefits"
+  },
+  "2Macc.11.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Βασιλεὺς Ἀντίοχος ... χαίρειν; ἀκηκοότες",
+   "basis": "royal letter reporting the Jews' request"
+  },
+  "2Macc.11.25a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "κρίνομεν τὸ ἱερὸν ἀποκατασταθῆναι; εὖ οὖν ποιήσεις",
+   "basis": "royal decision restoring the temple and ancestral customs"
+  },
+  "2Macc.11.27a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ὑπάρξει δεξιὰ μετὰ ἀδείας",
+   "basis": "royal grant of safe-conduct to returning Jews"
+  },
+  "2Macc.11.31a": {
+   "kind": "grant",
+   "also": [
+    "promise"
+   ],
+   "marker": "χρῆσθαι τοὺς Ἰουδαίους τοῖς ἑαυτῶν νόμοις; οὐδεὶς παρενοχληθήσεται",
+   "basis": "royal permission to keep their laws, with amnesty"
+  },
+  "2Macc.11.34a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "ἡμεῖς συνευδοκοῦμεν; πέμψατε",
+   "basis": "Roman envoys ratify Lysias's concessions"
+  },
+  "2Macc.11.37a": {
+   "kind": "command",
+   "also": [],
+   "marker": "σπεύσατε, πέμψατε imperatives",
+   "basis": "Roman envoys urge a prompt embassy"
+  },
+  "2Macc.12.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐγίνοντο περὶ τὴν γεωργίαν; οὐκ εἴων",
+   "basis": "narrative of continued harassment after the treaty"
+  },
+  "2Macc.12.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "συνετελέσαντο δυσσέβημα; ἐβύθισαν",
+   "basis": "narrative of the Joppa drowning"
+  },
+  "2Macc.12.5a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπικαλεσάμενος τὸν δίκαιον κριτὴν θεόν; ἐνέπρησεν",
+   "basis": "narrative of Judas's reprisal on Joppa"
+  },
+  "2Macc.12.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὑφῆψεν τὸν λιμένα",
+   "basis": "narrative of the burning of Jamnia's harbour"
+  },
+  "2Macc.12.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εὐημερησάντων; εἰρήνην ἄξειν",
+   "basis": "narrative of victory over Arabs and peace"
+  },
+  "2Macc.12.13a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπικαλεσάμενοι τὸν μέγαν δυνάστην; ἐποιήσαντο σφαγάς",
+   "basis": "narrative of the capture of Caspin"
+  },
+  "2Macc.12.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διήνυσαν; ἀπώλεσαν",
+   "basis": "narrative of Charax and Timothy's garrison"
+  },
+  "2Macc.12.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "φόβου ἐκ τῆς ἐπιφανείας γενομένης; διέφθειρεν",
+   "basis": "narrative of Timothy's rout"
+  },
+  "2Macc.12.24a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἠξίου μετὰ γοητείας; ὁρίσαντος; ἀπέλυσαν",
+   "basis": "narrative of Timothy's release on pledge"
+  },
+  "2Macc.12.26a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "κατέσφαξεν; ἐπικαλεσάμενοι τὸν δυνάστην",
+   "basis": "narrative of Carnion and Ephron"
+  },
+  "2Macc.12.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπομαρτυρησάντων; παρεγενήθησαν",
+   "basis": "narrative of Scythopolis and return for Pentecost"
+  },
+  "2Macc.12.32a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὥρμησαν; τὸν κατάρατον λαβεῖν",
+   "basis": "narrative of the battle with Gorgias"
+  },
+  "2Macc.12.36a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπικαλεσάμενος τὸν κύριον; μεθʼ ὕμνων κραυγήν",
+   "basis": "narrative of Judas's prayer and charge"
+  },
+  "2Macc.12.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἁγνισθέντες τὸ σάββατον διῆγον",
+   "basis": "narrative of sabbath at Adullam"
+  },
+  "2Macc.12.39a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "εὗρον ἱερώματα εἰδώλων; σαφὲς ἐγένετο διὰ τήνδε τὴν αἰτίαν",
+   "basis": "narrative of idol amulets on the fallen"
+  },
+  "2Macc.12.41a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "εὐλογήσαντες τοῦ δικαιοκρίτου κυρίου; ἀξιώσαντες ἐξαλειφθῆναι",
+   "basis": "narrative of praise and supplication for the sin"
+  },
+  "2Macc.12.43a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "πάνυ καλῶς καὶ ἀστείως πράττων; ὑπὲρ ἀναστάσεως",
+   "basis": "narrator approves the sin offering for the dead"
+  },
+  "2Macc.13.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσέπεσεν; dating",
+   "basis": "narrative of Eupator's invasion"
+  },
+  "2Macc.13.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "μετὰ πολλῆς εἰρωνείας; ἐξήγειρεν τὸν θυμόν",
+   "basis": "narrative of Menelaus's hypocrisy and downfall"
+  },
+  "2Macc.13.5a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "πάνυ δικαίως; ἐν σποδῷ τὸν θάνατον",
+   "basis": "narrator judges Menelaus's death in ash just"
+  },
+  "2Macc.13.9a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἤρχετο; παρήγγειλεν ἐπικαλέσασθαι",
+   "basis": "narrative of the king's approach and Judas's call to prayer"
+  },
+  "2Macc.13.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διέγνω; δοὺς τὴν ἐπιτροπὴν τῷ κυρίῳ",
+   "basis": "narrative of Judas's resolve to march out"
+  },
+  "2Macc.13.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "σύνθημα ΘΕΟΥ ΝΙΚΗΝ; ἀνεῖλεν",
+   "basis": "narrative of the night attack on the royal camp"
+  },
+  "2Macc.13.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσῆγεν, ἐτροποῦτο asyndetic aorists",
+   "basis": "narrative of Beth-zur and Rhodocus's betrayal"
+  },
+  "2Macc.13.23a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἐνέδωκεν; ὤμοσεν ἐπὶ πᾶσι τοῖς δικαίοις",
+   "basis": "narrative of the king's oath and honouring the temple"
+  },
+  "2Macc.14.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσέπεσεν; κεκρατηκέναι",
+   "basis": "narrative of Demetrius's landing"
+  },
+  "2Macc.14.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἑκουσίως δὲ μεμολυσμένος; ἦλθεν",
+   "basis": "narrative of Alcimus coming to Demetrius"
+  },
+  "2Macc.14.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Οἱ λεγόμενοι Ἁσιδαῖοι ... πολεμοτροφοῦσιν",
+   "basis": "Alcimus's accusation before the king"
+  },
+  "2Macc.14.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προχειρισάμενος; ἐξαπέστειλεν",
+   "basis": "narrative of Nicanor's commission"
+  },
+  "2Macc.14.15a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "καταπασάμενοι γῆν ἐλιτάνευσαν",
+   "basis": "narrative of prayer and skirmish"
+  },
+  "2Macc.14.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὑπευλαβεῖτο; ἐπένευσαν ταῖς συνθήκαις",
+   "basis": "narrative of the treaty with Nicanor"
+  },
+  "2Macc.14.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔπραττεν οὐθὲν ἄτοπον; ἐγάμησεν",
+   "basis": "narrative of Nicanor's friendship with Judas"
+  },
+  "2Macc.14.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔλεγεν; ἔγραψεν κελεύων",
+   "basis": "narrative of Alcimus's slander and royal order"
+  },
+  "2Macc.14.31a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "ἐκέλευσεν; Ἐὰν μὴ ... παραδῶτε ... ποιήσω conditional threat",
+   "basis": "narrative of Nicanor's threat against the temple"
+  },
+  "2Macc.14.34a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "Σύ, Κύριε ... ηὐδόκησας; διατήρησον imperative",
+   "basis": "priests' prayer that God keep the temple undefiled"
+  },
+  "2Macc.14.37a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐμηνύθη; ἀνὴρ φιλοπολίτης καὶ σφόδρα καλῶς ἀκούων",
+   "basis": "narrative of Razis denounced"
+  },
+  "2Macc.14.41a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "εὐγενῶς θέλων ἀποθανεῖν; μετήλλαξεν",
+   "basis": "narrative of Razis's death and hope of restoration"
+  },
+  "2Macc.15.1a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "ἐβουλεύσατο; quoted Μηδαμῶς ἀπολέσῃς",
+   "basis": "narrative of Nicanor's sabbath plan and the Jews' plea"
+  },
+  "2Macc.15.3a": {
+   "kind": "assertion",
+   "also": [
+    "question",
+    "command"
+   ],
+   "marker": "ἐπηρώτησεν εἰ ἔστιν; Ἔστιν ὁ κύριος ζῶν; ὁ προστάσσων",
+   "basis": "dialogue on the sovereign in heaven and Nicanor's retort"
+  },
+  "2Macc.15.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διεγνώκει",
+   "basis": "narrative of Nicanor's intent to set up a trophy"
+  },
+  "2Macc.15.7a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἦν πεποιθώς; παρεκάλει μὴ δειλιᾶν",
+   "basis": "narrative of Judas's trust and encouragement"
+  },
+  "2Macc.15.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὄνειρον ἀξιόπιστον; Ὀνίαν ... ἄνδρα καλὸν καὶ ἀγαθόν",
+   "basis": "narrative of Judas's dream of Onias"
+  },
+  "2Macc.15.14a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "Ὁ φιλάδελφος οὗτός ἐστιν; Λάβε imperative; θραύσεις",
+   "basis": "in the dream Jeremiah is identified and gives the holy sword"
+  },
+  "2Macc.15.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διέγνωσαν; ἦν ὁ περὶ γυναικῶν ... ἐν ἥττονι μέρει",
+   "basis": "narrative of the men's resolve"
+  },
+  "2Macc.15.20a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπεκαλέσατο τὸν τερατοποιὸν κύριον; γινώσκων ὅτι οὐκ ἔστιν δι᾿ ὅπλων",
+   "basis": "narrative of Judas's invocation"
+  },
+  "2Macc.15.22a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "Σύ, δέσποτα, ἀπέστειλας; ἀπόστειλον imperative",
+   "basis": "Judas's prayer for a good angel"
+  },
+  "2Macc.15.25a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "κατέστρωσαν; εὐλόγουν τὸν δυνάστην",
+   "basis": "narrative of victory and Nicanor's death"
+  },
+  "2Macc.15.30a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "προσέταξεν; τοῦ δυσφήμου; ἐπίχειρα τῆς ἀνοίας",
+   "basis": "narrative of the display of Nicanor's head and hand"
+  },
+  "2Macc.15.34a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Εὐλογητὸς ὁ διατηρήσας τὸν ἑαυτοῦ τόπον",
+   "basis": "people's blessing of the Lord and the trophy"
+  },
+  "2Macc.15.36a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐδογμάτισαν μετὰ κοινοῦ ψηφίσματος μηδαμῶς ἐᾶσαι",
+   "basis": "decree instituting Nicanor's day"
+  },
+  "2Macc.15.37a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "καταπαύσω; εἰ μὲν καλῶς ... ἤθελον",
+   "basis": "author's epilogue"
+  },
+  "1Esd.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤγαγεν Ἰωσείας τὸ πάσχα; ἔθυσαν",
+   "basis": "narrative of Josiah's passover"
+  },
+  "1Esd.1.3a": {
+   "kind": "command",
+   "also": [],
+   "marker": "ἁγιάσθητε; Οὐκ ἔσται ὑμῖν ἄραι; λατρεύετε, ἑτοιμάσατε",
+   "basis": "Josiah's charge to the Levites"
+  },
+  "1Esd.1.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐδωρήσατο; list of animals given",
+   "basis": "list of passover offerings"
+  },
+  "1Esd.1.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔστησαν; ὤπτησαν ὡς καθήκει",
+   "basis": "narrative of the passover rites according to Moses"
+  },
+  "1Esd.1.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἦσαν ἐπὶ τῆς τάξεως αὐτῶν",
+   "basis": "narrative of singers and gatekeepers in order"
+  },
+  "1Esd.1.17a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐκ ἤχθη τὸ πάσχα τοιοῦτο",
+   "basis": "statement of the passover's unequalled character"
+  },
+  "1Esd.1.21a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ὠρθώθη τὰ ἔργα Ἰωσείου ... ἐν καρδίᾳ πλήρει εὐσεβείας",
+   "basis": "narrator's evaluation of Josiah's works and Israel's sin"
+  },
+  "1Esd.1.23a": {
+   "kind": "warning",
+   "also": [
+    "assertion",
+    "prohibition"
+   ],
+   "marker": "οὐχὶ πρὸς σὲ ἐξαπέσταλμαι; Κύριος μετʼ ἐμοῦ; μὴ ἐναντιοῦ",
+   "basis": "Pharaoh's message warning Josiah not to oppose the Lord"
+  },
+  "1Esd.1.26a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐκ ἀπέστρεψεν; οὐ προσέχων ῥήμασιν Ἰερεμίου",
+   "basis": "narrative of Josiah's fatal disregard of the prophet"
+  },
+  "1Esd.1.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέβησαν; quoted Ἀποστήσατέ με; μετήλλαξεν",
+   "basis": "narrative of Josiah's death"
+  },
+  "1Esd.1.30a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἐπένθησαν; ἐθρήνησεν Ἱερεμίας; ἐξεδόθη",
+   "basis": "narrative of mourning and lament for Josiah"
+  },
+  "1Esd.1.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ταῦτα ἀναγέγραπται",
+   "basis": "source citation formula"
+  },
+  "1Esd.1.32a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέδειξαν βασιλέα; ἐζημίωσεν",
+   "basis": "narrative of Jechonias's short reign"
+  },
+  "1Esd.1.35a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδησεν; ἀνήγαγεν",
+   "basis": "narrative of Joakim's accession"
+  },
+  "1Esd.1.37a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐποίησεν τὸ πονηρὸν ἐνώπιον Κυρίου; ἔδησεν",
+   "basis": "narrative of Joakim's evil and exile"
+  },
+  "1Esd.1.41a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐβασίλευσεν; ἐποίησεν τὸ πονηρόν",
+   "basis": "narrative of young Joakim's evil reign"
+  },
+  "1Esd.1.43a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "μετήγαγεν; οὐκ ἐνετράπη",
+   "basis": "narrative of Zedekiah's evil and deafness to Jeremiah"
+  },
+  "1Esd.1.46a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐφιορκήσας ἀπέστη; ἠσέβησαν καὶ ἠνόμησαν",
+   "basis": "narrative of Zedekiah's perjury and the leaders' impiety"
+  },
+  "1Esd.1.48a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἀπέστειλεν μετακαλέσαι; ἦσαν ἐκπαίζοντες",
+   "basis": "narrative of God's warnings mocked"
+  },
+  "1Esd.1.50a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέκτειναν; ἐνεπύρισαν τὸν οἶκον τοῦ κυρίου",
+   "basis": "narrative of the destruction of Jerusalem"
+  },
+  "1Esd.1.54a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "εἰς ἀναπλήρωσιν τοῦ ῥήματος; quoted σαββατιεῖ",
+   "basis": "fulfilment of Jeremiah's seventy years"
+  },
+  "1Esd.2.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤγειρεν Κύριος τὸ πνεῦμα Κύρου; ἐκήρυξεν",
+   "basis": "narrative of Cyrus's spirit stirred by the Lord"
+  },
+  "1Esd.2.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Τάδε λέγει; Ἐμὲ ἀνέδειξεν βασιλέα ὁ κύριος",
+   "basis": "Cyrus declares the Lord made him king and charged him to build"
+  },
+  "1Esd.2.5a": {
+   "kind": "command",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "ἀναβὰς οἰκοδομείτω; βοηθείτωσαν jussives; ἔστω ὁ κύριος μετʼ αὐτοῦ",
+   "basis": "Cyrus's decree permitting return and building with neighbours' aid"
+  },
+  "1Esd.2.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀναστάντες; ἐβοήθησαν",
+   "basis": "narrative of the return and assistance"
+  },
+  "1Esd.2.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξήνεγκεν τὰ ἅγια σκεύη; παρεδόθησαν",
+   "basis": "narrative of the vessels returned"
+  },
+  "1Esd.2.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "list of vessels; ἀνηνέχθη",
+   "basis": "inventory of vessels brought up"
+  },
+  "1Esd.2.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατέγραψεν; ὑπογεγραμμένην ἐπιστολήν",
+   "basis": "narrative introducing the accusers' letter"
+  },
+  "1Esd.2.17a": {
+   "kind": "assertion",
+   "also": [
+    "prediction",
+    "verdict"
+   ],
+   "marker": "τὴν πόλιν τὴν ἀποστάτιν καὶ πονηράν; οὐ μὴ ὑπομείνωσιν",
+   "basis": "officials' accusation against the rebuilding"
+  },
+  "1Esd.2.21a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "εὑρέθη ὅτι ... ἀντιπαρατάσσουσα; ἐπέταξα ἀποκωλῦσαι",
+   "basis": "Artaxerxes's findings and order to stop building"
+  },
+  "1Esd.2.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἤρξαντο κωλύειν; ἤργει ἡ οἰκοδομή",
+   "basis": "narrative of the work stopped"
+  },
+  "1Esd.3.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐποίησεν δοχὴν μεγάλην",
+   "basis": "narrative of Darius's banquet"
+  },
+  "1Esd.3.4a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "Εἴπωμεν hortative; δώσει αὐτῷ Δαρεῖος",
+   "basis": "bodyguards' proposed contest and prize"
+  },
+  "1Esd.3.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐσφραγίσαντο; ἔθηκαν",
+   "basis": "narrative of the sealed sayings"
+  },
+  "1Esd.3.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Ὑπερισχύει ὁ οἶνος; νικᾷ ἡ ἀλήθεια",
+   "basis": "the three written sayings"
+  },
+  "1Esd.3.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐκάθισεν; ἀνεγνώσθη",
+   "basis": "narrative of the hearing before the king"
+  },
+  "1Esd.3.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὑπερισχύει ὁ οἶνος; πλανᾷ τὴν διάνοιαν",
+   "basis": "first youth's argument for wine"
+  },
+  "1Esd.3.20a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "ποιεῖ πλουσίας; οὐχ ὑπερισχύει ὁ οἶνος;",
+   "basis": "first youth's argument concluded by rhetorical question"
+  },
+  "1Esd.4.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "οὐχ ὑπερισχύουσιν οἱ ἄνθρωποι; ὁ βασιλεὺς ὑπερισχύει",
+   "basis": "second youth's argument for the king"
+  },
+  "1Esd.4.7a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "ἐὰν εἴπῃ ἀποκτεῖναι, ἀποκτέννουσιν; πῶς οὐχ ὑπερισχύει",
+   "basis": "second youth's argument concluded by rhetorical question"
+  },
+  "1Esd.4.13a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "οὗτός ἐστιν Ζοροβαβέλ; τίς οὖν ὁ δεσπόζων; οὐχ αἱ γυναῖκες;",
+   "basis": "Zerubbabel identified; argument that women rule"
+  },
+  "1Esd.4.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "αἱρετίζουσιν μᾶλλον; πρὸς τὴν ἰδίαν γυναῖκα κολλᾶται",
+   "basis": "argument from men's preference for women"
+  },
+  "1Esd.4.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "δεῖ ὑμᾶς γνῶναι ὅτι αἱ γυναῖκες κυριεύουσιν",
+   "basis": "argument that women rule men's labours"
+  },
+  "1Esd.4.28a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "Ἀπάμην ... ἀφαιροῦσαν τὸ διάδημα; πῶς οὐκ ἰσχυραί;",
+   "basis": "anecdote of Apame, closed by rhetorical question"
+  },
+  "1Esd.4.33a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "μεγάλη ἡ γῆ; οὐχὶ μέγας ὃς ταῦτα ποιεῖ; ἡ ἀλήθεια μεγάλη",
+   "basis": "Zerubbabel turns to the maker of creation and truth"
+  },
+  "1Esd.4.36a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "πᾶσα ἡ γῆ τὴν ἀλήθειαν καλεῖ; ἄδικος ὁ οἶνος",
+   "basis": "truth endures while all else is unjust"
+  },
+  "1Esd.4.39a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "οὐκ ἔστιν παρʼ αὐτῇ λαμβάνειν πρόσωπα; εὐλογητὸς ὁ θεὸς τῆς ἀληθείας",
+   "basis": "praise of truth closing with benediction of God"
+  },
+  "1Esd.4.41a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐφώνησαν; Μεγάλη ἡ ἀλήθεια καὶ ὑπερισχύει acclamation",
+   "basis": "people's acclamation of truth"
+  },
+  "1Esd.4.42a": {
+   "kind": "promise",
+   "also": [
+    "command",
+    "grant"
+   ],
+   "marker": "Αἴτησαι imperative; δώσομέν σοι; καθήσῃ, κληθήσῃ",
+   "basis": "Darius offers Zerubbabel a reward and kinship"
+  },
+  "1Esd.4.43a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "Μνήσθητι τὴν εὐχήν; δέομαι ἵνα ποιήσῃς",
+   "basis": "Zerubbabel petitions Darius to fulfil his vow to rebuild"
+  },
+  "1Esd.4.47a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἔγραψεν ἐπιστολὰς ἵνα προπέμψωσιν",
+   "basis": "narrative of letters for escort and materials"
+  },
+  "1Esd.4.49a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἔγραψεν ὑπὲρ τῆς ἐλευθερίας; ἀφορολόγητον ὑπάρχειν",
+   "basis": "reported royal grant of freedom and tax exemption"
+  },
+  "1Esd.4.51a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "δοθῆναι κατʼ ἐνιαυτὸν τάλαντα; ἔγραψε δοῦναι",
+   "basis": "reported royal grants for temple and returnees"
+  },
+  "1Esd.4.57a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐξαπέστειλεν; ἐπέταξεν ποιῆσαι",
+   "basis": "narrative of Darius sending the vessels"
+  },
+  "1Esd.4.58a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "εὐλόγησεν τῷ βασιλεῖ τοῦ οὐρανοῦ; Παρὰ σοῦ νίκη; εὐλογητὸς εἶ",
+   "basis": "Zerubbabel's benediction of the King of heaven"
+  },
+  "1Esd.4.61a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "εὐλόγησαν τὸν θεὸν τῶν πατέρων",
+   "basis": "narrative of the exiles' praise and celebration"
+  },
+  "1Esd.5.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξελέγησαν; συναπέστειλεν",
+   "basis": "narrative of the departure with escort"
+  },
+  "1Esd.5.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ταῦτα τὰ ὀνόματα; genealogy",
+   "basis": "heading of the list of returnees"
+  },
+  "1Esd.5.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οἱ ἀναβάντες ἐκ τῆς αἰχμαλωσίας",
+   "basis": "heading of the people who returned"
+  },
+  "1Esd.5.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀριθμὸς τῶν ἀπὸ τοῦ ἔθνους; census",
+   "basis": "census of lay returnees"
+  },
+  "1Esd.5.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οἱ ἱερεῖς; census",
+   "basis": "census of priests"
+  },
+  "1Esd.5.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οἱ Λευῖται; census",
+   "basis": "census of Levites, singers and gatekeepers"
+  },
+  "1Esd.5.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οἱ ἱερόδουλοι; census",
+   "basis": "census of temple-servants"
+  },
+  "1Esd.5.36a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "οὐκ ἠδύναντο ἀπαγγεῖλαι; ἐχωρίσθησαν; μὴ μετέχειν τῶν ἁγίων ἕως",
+   "basis": "narrative of those excluded pending a priest with Urim"
+  },
+  "1Esd.5.41a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Οἱ δὲ πάντες ἦσαν; totals",
+   "basis": "census totals"
+  },
+  "1Esd.5.43a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ηὔξαντο ἐγεῖραι τὸν οἶκον; δοῦναι",
+   "basis": "narrative of the family heads' vow and gifts"
+  },
+  "1Esd.5.46a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἡτοίμασαν τὸ θυσιαστήριον; κατὰ τὰ ἐν τῇ Μωσέως βίβλῳ",
+   "basis": "narrative of the altar prepared in the seventh month"
+  },
+  "1Esd.5.49a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπισυνήχθησαν; ἀνέφερον ὁλοκαυτώματα",
+   "basis": "narrative of sacrifices amid hostile nations"
+  },
+  "1Esd.5.50a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠγάγοσαν τὴν σκηνοπηγίας ἑορτὴν ὡς ἐπιτέτακται",
+   "basis": "narrative of tabernacles and regular offerings"
+  },
+  "1Esd.5.53a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔδωκαν ἀργύριον; κατὰ τὸ πρόσταγμα Κύρου",
+   "basis": "narrative of payments for cedar and labour"
+  },
+  "1Esd.5.54a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐθεμελίωσαν τὸν ναόν; ἔστησαν τοὺς Λευίτας",
+   "basis": "narrative of the foundation laid"
+  },
+  "1Esd.5.57a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ὑμνοῦντες τῷ κυρίῳ; ὅτι ἡ χρηστότης αὐτοῦ εἰς τοὺς αἰῶνας",
+   "basis": "narrative of praise at the foundation"
+  },
+  "1Esd.5.60a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἦλθον μετὰ κραυγῆς καὶ κλαυθμοῦ μεγάλου",
+   "basis": "narrative of weeping and joy mingled"
+  },
+  "1Esd.5.63a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ἐπέγνωσαν; quoted Συνοικοδομήσομεν ὑμῖν",
+   "basis": "enemies' offer to build together"
+  },
+  "1Esd.5.67a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "Οὐχ ὑμῖν τοῦ οἰκοδομῆσαι; ἡμεῖς μόνοι οἰκοδομήσομεν",
+   "basis": "leaders' refusal and resolve to build alone"
+  },
+  "1Esd.5.69a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "εἶργον τοῦ οἰκοδομεῖν; εἴρχθησαν",
+   "basis": "narrative of obstruction until Darius"
+  },
+  "1Esd.6.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπροφήτευσεν Ἁγγαῖος; ἤρξαντο οἰκοδομεῖν",
+   "basis": "narrative of Haggai and Zechariah's prophecy and resumed building"
+  },
+  "1Esd.6.3a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "παρῆν Σισίννης; quoted Τίνος ὑμῖν συντάξαντος",
+   "basis": "narrative of the governor's challenge and the elders' favour"
+  },
+  "1Esd.6.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Ἀντίγραφον ἐπιστολῆς; εὕρομεν",
+   "basis": "officials' letter reporting the building"
+  },
+  "1Esd.6.10a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "ἐπηρωτήσαμεν; Ἐσμὲν παῖδες τοῦ κυρίου τοῦ κτίσαντος",
+   "basis": "elders' answer that they serve the creator"
+  },
+  "1Esd.6.13a": {
+   "kind": "assertion",
+   "also": [
+    "confession"
+   ],
+   "marker": "οἰκοδομεῖτο ... καὶ ἐπετελέσθη; οἱ πατέρες ἡμῶν ἥμαρτον",
+   "basis": "elders' recital of the first temple and exile for sin"
+  },
+  "1Esd.6.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔγραψεν Κῦρος οἰκοδομῆσαι; ἐξήνεγκεν",
+   "basis": "elders' recital of Cyrus's decree and vessels"
+  },
+  "1Esd.6.20a": {
+   "kind": "command",
+   "also": [],
+   "marker": "ἐπισκεπήτω, προσφωνησάτω jussives of request",
+   "basis": "officials request a search of the archives"
+  },
+  "1Esd.6.22a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "προσέταξεν ἐπισκέψασθαι; εὑρέθη; Κῦρος προσέταξεν",
+   "basis": "narrative of the archive search and Cyrus's memorandum"
+  },
+  "1Esd.6.25a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "ἀποκατασταθῆναι; ἀπέχεσθαι τοῦ τόπου, ἐᾶσαι",
+   "basis": "Cyrus's order to restore vessels and leave the builders alone"
+  },
+  "1Esd.6.27a": {
+   "kind": "command",
+   "also": [
+    "grant"
+   ],
+   "marker": "ἐπέταξα οἰκοδομῆσαι; σύνταξιν δίδοσθαι",
+   "basis": "Darius orders the building completed and provisions for sacrifice"
+  },
+  "1Esd.6.31a": {
+   "kind": "command",
+   "also": [
+    "blessing_curse",
+    "warning"
+   ],
+   "marker": "ὅσοι ἐὰν παραβῶσιν ... κρεμασθῆναι; ὁ κύριος ἀφανίσαι imprecation",
+   "basis": "penal clause and imprecation protecting the house"
+  },
+  "1Esd.7.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατακολουθήσαντες; συνετέλεσαν διὰ προστάγματος τοῦ κυρίου",
+   "basis": "narrative of the work completed by God's command"
+  },
+  "1Esd.7.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνετελέσθη ὁ οἶκος; dating",
+   "basis": "date of the temple's completion"
+  },
+  "1Esd.7.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐποίησαν ἀκολούθως τοῖς ἐν τῇ Μωσέως βίβλῳ; προσήνεγκαν",
+   "basis": "narrative of the dedication offerings"
+  },
+  "1Esd.7.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠγάγοσαν τὸ πάσχα; ἡγνίσθησαν",
+   "basis": "narrative of the passover of the returned exiles"
+  },
+  "1Esd.7.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἠγάγοσαν τὴν ἑορτὴν τῶν ἀζύμων; ὅτι μετέστρεψεν",
+   "basis": "narrative of unleavened bread and its ground"
+  },
+  "1Esd.8.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "προσέβη Ἔσρας; genealogy to Aaron",
+   "basis": "introduction of Ezra's priestly descent"
+  },
+  "1Esd.8.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀνέβη ὡς γραμματεὺς εὐφυής; ἔδωκεν αὐτῷ δόξαν",
+   "basis": "narrative of Ezra's ascent and royal favour"
+  },
+  "1Esd.8.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνανέβησαν; παρεγένοντο",
+   "basis": "narrative of the company's journey"
+  },
+  "1Esd.8.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "πολλὴν ἐπιστήμην περιεῖχεν",
+   "basis": "explanation of Ezra's learning in the law"
+  },
+  "1Esd.8.8a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "τὰ φιλάνθρωπα ἐγὼ κρίνας προσέταξα",
+   "basis": "royal letter permitting Jews to go with Ezra"
+  },
+  "1Esd.8.11a": {
+   "kind": "command",
+   "also": [
+    "grant"
+   ],
+   "marker": "συνεξορμάσθωσαν jussive; ἀπενεγκεῖν δῶρα",
+   "basis": "royal decree for the journey and gifts"
+  },
+  "1Esd.8.16a": {
+   "kind": "grant",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐπιτέλει κατὰ τὸ θέλημα τοῦ θεοῦ σου; δώσεις ἐκ τοῦ βασιλικοῦ",
+   "basis": "authorisation of funds and vessels"
+  },
+  "1Esd.8.19a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "προσέταξα ἵνα διδῶσιν; ὅπως μὴ γένηται ὀργή",
+   "basis": "order to the treasurers, lest wrath come on the kingdom"
+  },
+  "1Esd.8.22a": {
+   "kind": "grant",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "μηδεμία φορολογία γίνηται; μηδένα ἔχειν ἐξουσίαν",
+   "basis": "exemption of temple personnel from tribute"
+  },
+  "1Esd.8.23a": {
+   "kind": "command",
+   "also": [
+    "grant",
+    "warning"
+   ],
+   "marker": "ἀνάδειξον κριτάς imperative; διδάξεις; κολασθήσονται",
+   "basis": "commission to appoint judges and punish transgressors"
+  },
+  "1Esd.8.25a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "εὐλογητὸς μόνος ὁ κύριος",
+   "basis": "Ezra's benediction and account of his courage"
+  },
+  "1Esd.8.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὗτοι οἱ προηγούμενοι; list",
+   "basis": "list of family heads with Ezra"
+  },
+  "1Esd.8.41a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συναγαγών; παρενεβάλομεν; ἀπεστείλαμεν",
+   "basis": "Ezra's account of recruiting Levites and temple servants"
+  },
+  "1Esd.8.49a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "εὐξάμην νηστείαν; Ἰσχὺς τοῦ κυρίου ἔσται μετὰ τῶν ἐπιζητούντων",
+   "basis": "Ezra's fast and trust instead of an escort"
+  },
+  "1Esd.8.54a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐχώρισα; ἔστησα; Καὶ ὑμεῖς ἅγιοί ἐστε; φυλάσσετε",
+   "basis": "Ezra entrusts the holy vessels to the priests"
+  },
+  "1Esd.8.60a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀναζεύξαντες; ἐρύσατο ἡμᾶς",
+   "basis": "account of the journey under the Lord's hand"
+  },
+  "1Esd.8.61a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παρεδόθη; προσήνεγκαν θυσίας",
+   "basis": "account of the weighing and sacrifices"
+  },
+  "1Esd.8.65a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "Οὐκ ἐχώρισαν; ἐπεμίγη τὸ σπέρμα τὸ ἅγιον",
+   "basis": "leaders report the mixed marriages"
+  },
+  "1Esd.8.68a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἔρρηξα τὰ ἱμάτια; ἐκάθισα σύννους καὶ περίλυπος",
+   "basis": "Ezra's mourning before prayer"
+  },
+  "1Esd.8.71a": {
+   "kind": "confession",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "Κύριε, ᾔσχυμμαι; αἱ ἁμαρτίαι ἡμῶν ἐπλεόνασαν",
+   "basis": "Ezra's confession of the people's sins"
+  },
+  "1Esd.8.75a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐγενήθη ἔλεος; οὐκ ἐνκατελείφθημεν",
+   "basis": "acknowledgement of God's mercy within the prayer"
+  },
+  "1Esd.8.79a": {
+   "kind": "confession",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "παρέβησαν τὰ προστάγματά σου; quoted μὴ συνοικίσητε",
+   "basis": "confession of transgressing the law against intermarriage"
+  },
+  "1Esd.8.83a": {
+   "kind": "confession",
+   "also": [
+    "question",
+    "verdict"
+   ],
+   "marker": "διὰ τὰ ἔργα ἡμῶν τὰ πονηρά; ἀληθινὸς εἶ; οὐ γὰρ ἔστιν στῆναι",
+   "basis": "confession closing the prayer with God declared true"
+  },
+  "1Esd.8.88a": {
+   "kind": "confession",
+   "also": [
+    "assertion",
+    "promise"
+   ],
+   "marker": "Ἡμεῖς ἡμάρτομεν; ὁρκισμὸς ἐκβαλεῖν proposal",
+   "basis": "crowd gathers; Jechonias confesses and proposes an oath"
+  },
+  "1Esd.8.92a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "ὥρκισεν; ὤμοσαν",
+   "basis": "narrative of the leaders' oath"
+  },
+  "1Esd.9.1a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἐπορεύθη; πενθῶν ὑπὲρ τῶν ἀνομιῶν",
+   "basis": "narrative of Ezra's fasting and mourning"
+  },
+  "1Esd.9.3a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "κήρυγμα συναχθῆναι; ἀνιερωθήσονται τὰ κτήνη",
+   "basis": "proclamation of assembly with penalty for absence"
+  },
+  "1Esd.9.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπισυνήχθησαν; τρέμοντες",
+   "basis": "narrative of the assembly in winter"
+  },
+  "1Esd.9.7a": {
+   "kind": "command",
+   "also": [
+    "verdict"
+   ],
+   "marker": "Ὑμεῖς ἠνομήσατε; δότε ὁμολογίαν; χωρίσθητε imperatives",
+   "basis": "Ezra indicts the people and commands separation"
+  },
+  "1Esd.9.10a": {
+   "kind": "promise",
+   "also": [
+    "confession",
+    "command"
+   ],
+   "marker": "Οὕτως ὡς εἴρηκας ποιήσομεν; ἡμάρτομεν",
+   "basis": "assembly's pledge with request for procedure"
+  },
+  "1Esd.9.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπεδέξαντο; ἐποίησαν; συνεκλείσθησαν",
+   "basis": "narrative of the inquiry"
+  },
+  "1Esd.9.18a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "εὑρέθησαν; ἐπέβαλον τὰς χεῖρας ἐκβαλεῖν",
+   "basis": "priests found with foreign wives and their pledge"
+  },
+  "1Esd.9.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "list; ἀπέλυσαν αὐτὰς σὺν τέκνοις",
+   "basis": "list of offenders and dismissal of wives"
+  },
+  "1Esd.9.37a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατῴκησαν",
+   "basis": "narrative of settlement"
+  },
+  "1Esd.9.38a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "συνήχθη; ἐκόμισεν; ἀνεγίνωσκεν",
+   "basis": "narrative of the reading of the law"
+  },
+  "1Esd.9.42a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἔστη; εὐλόγησεν Ἀζαρίας τῷ ὑψίστῳ θεῷ",
+   "basis": "narrative of the reading platform and blessing"
+  },
+  "1Esd.9.48a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐδίδασκον τὸν νόμον; ἀνεγίνωσκον",
+   "basis": "narrative of the Levites teaching the law"
+  },
+  "1Esd.9.49a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "Ἡ ἡμέρα αὕτη ἐστὶν ἁγία; φάγετε, ἀποστείλατε; δοξάσει ὑμᾶς",
+   "basis": "instruction to celebrate the holy day"
+  },
+  "1Esd.9.53a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "ἐκέλευον; μὴ λυπεῖσθε; ᾤχοντο",
+   "basis": "narrative of the Levites' instruction and the people's rejoicing"
+  },
+  "PrMan.1.1a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "vocative Κύριε παντοκράτωρ; hymnic participles ὁ ποιήσας",
+   "basis": "invocation praising the creator God of the fathers"
+  },
+  "PrMan.1.5a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ὅτι σὺ εἶ Κύριος ὕψιστος, εὔσπλαγχνος",
+   "basis": "praise of God's glory, wrath and mercy"
+  },
+  "PrMan.1.8a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "οὐκ ἔθου μετάνοιαν δικαίοις ... ἀλλʼ ἔθου ἐμοί",
+   "basis": "declaration that repentance is appointed for the sinner"
+  },
+  "PrMan.1.9a": {
+   "kind": "confession",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἥμαρτον ὑπὲρ ἀριθμὸν ψάμμου; οὐκ εἰμὶ ἄξιος",
+   "basis": "confession of manifold sin and its burden"
+  },
+  "PrMan.1.11a": {
+   "kind": "prayer_praise",
+   "also": [
+    "confession"
+   ],
+   "marker": "ἡμάρτηκα, Κύριε; ἄνες μοι imperative; μὴ συναπολέσῃς",
+   "basis": "confession with petition for release"
+  },
+  "PrMan.1.14a": {
+   "kind": "prayer_praise",
+   "also": [
+    "promise"
+   ],
+   "marker": "δείξῃς; αἰνέσω σε future vow; σοῦ ἐστιν ἡ δόξα",
+   "basis": "petition, vow of praise and doxology"
+  },
+  "Ps151.1.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Οὗτος ὁ ψαλμός nominal superscription",
+   "basis": "heading designating the psalm and its occasion"
+  },
+  "Ps151.1.6b": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξῆλθον, ἐπικατηράσατο indicatives",
+   "basis": "David's account of meeting the Philistine"
+  },
+  "Ps151.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Μικρὸς ἤμην; ἐποίησαν indicatives",
+   "basis": "David's account of his youth and music"
+  },
+  "Ps151.1.3a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "τίς ἀναγγελεῖ; αὐτὸς εἰσακούει; ἔχρισέν με",
+   "basis": "David's account of being heard and anointed"
+  },
+  "Ps151.1.5a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "οὐκ εὐδόκησεν ἐν αὐτοῖς Κύριος",
+   "basis": "David's brothers not chosen by the Lord"
+  },
+  "Ps151.1.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπεκεφάλισα, ἦρα indicatives",
+   "basis": "David's account of beheading the Philistine"
+  },
+  "3Macc.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "μαθών; ἐξώρμησεν",
+   "basis": "narrative of Philopator's march to Raphia"
+  },
+  "3Macc.1.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "διεκομίσθη νύκτωρ; Δωσίθεος ... μεταβαλὼν τὰ νόμιμα",
+   "basis": "narrative of the foiled assassination"
+  },
+  "3Macc.1.4a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "παρεκάλει; ἐπαγγελλομένη δώσειν",
+   "basis": "narrative of Arsinoe's appeal and the victory"
+  },
+  "3Macc.1.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔκρινεν παρακαλέσαι; δωρεὰς ἀπονείμας",
+   "basis": "narrative of the king's visit to the cities"
+  },
+  "3Macc.1.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "θύσας τῷ πιστῷ θεῷ; ἐνεθυμήθη",
+   "basis": "narrative of the king's visit to Jerusalem and resolve to enter"
+  },
+  "3Macc.1.11a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "τῶν δὲ εἰπόντων μὴ καθήκειν; οὐδʼ ὣς ἀπέλειπεν",
+   "basis": "narrative of the Jews' objection and the king's insistence"
+  },
+  "3Macc.1.16a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "προσπεσόντων καὶ δεομένων τοῦ μεγίστου θεοῦ",
+   "basis": "narrative of priests' and people's supplication"
+  },
+  "3Macc.1.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "φωνήσαντες; ἀποτραπέντες",
+   "basis": "narrative of the citizens restrained from arms"
+  },
+  "3Macc.1.25a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπικαλεῖσθαι τὸν πᾶν κράτος ἔχοντα",
+   "basis": "narrative of the united cry to the All-powerful"
+  },
+  "3Macc.2.2a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "Κύριε, Κύριε, βασιλεῦ τῶν οὐρανῶν; πρόσχες imperative",
+   "basis": "high priest's invocation and plea"
+  },
+  "3Macc.2.4a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "σὺ ... διέφθειρας; κατέφλεξας second-person aorists",
+   "basis": "prayer recalls the flood and Sodom"
+  },
+  "3Macc.2.6a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "σὺ τὸν θρασὺν Φαραώ ... ἐγνώρισας",
+   "basis": "prayer recalls the punishment of Pharaoh"
+  },
+  "3Macc.2.9a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐξελέξω τὴν πόλιν; ἐπηγγείλω",
+   "basis": "prayer recalls the election of Jerusalem and the promise to hear"
+  },
+  "3Macc.2.13a": {
+   "kind": "confession",
+   "also": [
+    "lament",
+    "prayer_praise"
+   ],
+   "marker": "διὰ τὰς πολλὰς ἡμῶν ἁμαρτίας καταπονούμεθα",
+   "basis": "confession of sin and complaint of the king's outrage"
+  },
+  "3Macc.2.17a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "μὴ ἐκδικήσῃς; ἐξάλειψον; ταχὺ προκαταλαβέτωσαν",
+   "basis": "petition not to punish and to show mercy"
+  },
+  "3Macc.2.21a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "εἰσακούσας; ἐμάστιξεν; δικαίᾳ κρίσει",
+   "basis": "narrative of God scourging the king"
+  },
+  "3Macc.2.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "τὰ τῆς κακίας ἐπαύξων; τοῦ παντὸς δικαίου κεχωρισμένων",
+   "basis": "narrative of the king's increasing wickedness"
+  },
+  "3Macc.2.27a": {
+   "kind": "command",
+   "also": [
+    "prohibition",
+    "warning"
+   ],
+   "marker": "Μηδένα εἰσιέναι; ἀχθῆναι; τοῦ ζῆν μεταστῆσαι",
+   "basis": "stele decree against the Jews"
+  },
+  "3Macc.2.31a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐδίδοσαν ἑαυτούς; γενναίᾳ ψυχῇ ἐνίσχυσαν",
+   "basis": "narrative of defectors and the steadfast majority"
+  },
+  "3Macc.3.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ὁ δυσσεβὴς ἐξεχόλησεν; προστάξαι",
+   "basis": "narrative of the order to gather the Jews"
+  },
+  "3Macc.3.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "φυλάσσοντες; χωρισμὸν ἐποίουν",
+   "basis": "narrative of Jewish loyalty and separateness"
+  },
+  "3Macc.3.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "θεωροῦντες; πίστεις ἐδίδουν",
+   "basis": "narrative of the Alexandrian Greeks' sympathy"
+  },
+  "3Macc.3.11a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "γεγαυρωμένος; οὐ καθορῶν τὸ τοῦ μεγίστου θεοῦ κράτος",
+   "basis": "narrative introducing the king's letter"
+  },
+  "3Macc.3.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "χαίρειν καὶ ἐρρῶσθαι; ἔρρωμαι",
+   "basis": "letter greeting"
+  },
+  "3Macc.3.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀχθείσης; προσήλθομεν",
+   "basis": "king's account of his campaign and Jerusalem visit"
+  },
+  "3Macc.3.17a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "εἶρξαν ἡμᾶς; ὑψαυχενοῦντες",
+   "basis": "king's accusation of Jewish arrogance"
+  },
+  "3Macc.3.20a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "καταξιῶσαι πολιτείας; τῇ συμφύτῳ κακοηθείᾳ",
+   "basis": "king's account of rejected citizenship"
+  },
+  "3Macc.3.24a": {
+   "kind": "command",
+   "also": [
+    "verdict"
+   ],
+   "marker": "προστετάχαμεν ... ἀποστεῖλαι; τοὺς δυσσεβεῖς",
+   "basis": "order to send all Jews in chains for death"
+  },
+  "3Macc.3.27a": {
+   "kind": "command",
+   "also": [
+    "warning",
+    "promise"
+   ],
+   "marker": "ὃς δʼ ἂν σκεπάσῃ ... ἀποτυμπανισθήσεται; λήμψεται",
+   "basis": "casuistic decree punishing shelterers and rewarding informers"
+  },
+  "3Macc.3.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "οὕτως ἐγέγραπτο",
+   "basis": "closing formula of the letter"
+  },
+  "3Macc.4.1a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "εὐωχία; ἄλεκτον πένθος; τίς νομός",
+   "basis": "narrative of gentile feasting and Jewish mourning"
+  },
+  "3Macc.4.4a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "ἐξαπεστέλλοντο; θρῆνον ἀντὶ ὑμεναίων",
+   "basis": "narrative of the pitiless deportation"
+  },
+  "3Macc.4.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "κατήχθησαν θηρίων τρόπον",
+   "basis": "narrative of transport in chains"
+  },
+  "3Macc.4.11a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "προσέταξεν παρεμβαλεῖν",
+   "basis": "narrative of confinement in the hippodrome"
+  },
+  "3Macc.4.14a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἀπογραφῆναι; ἀφανίσαι",
+   "basis": "narrative of the forty-day registration"
+  },
+  "3Macc.4.16a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐπαινῶν κωφὰ εἴδωλα; βεβήλῳ στόματι",
+   "basis": "narrative of the king's feasts before idols"
+  },
+  "3Macc.4.17a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "προηνέγκαντο; ἐνέργεια τῆς ἀνικήτου προνοίας",
+   "basis": "narrative of the failed registration as providence"
+  },
+  "3Macc.5.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "προσκαλεσάμενος; ποτίσαι; εἰσαγαγεῖν",
+   "basis": "narrative of the order to drug the elephants"
+  },
+  "3Macc.5.7a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐπεκαλέσαντο; ἀνέβη ἡ δέησις",
+   "basis": "narrative of the bound Jews' cry to God"
+  },
+  "3Macc.5.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ὕπνου μέρος ἀπέστειλεν; τῇ ἐνεργείᾳ τοῦ δεσπότου",
+   "basis": "narrative of God sending sleep on the king"
+  },
+  "3Macc.5.13a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ᾔνουν θεόν; ἠξίουν",
+   "basis": "narrative of praise and renewed petition"
+  },
+  "3Macc.5.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἔνυξεν; ἐκέλευσεν",
+   "basis": "narrative of the king's late waking and banquet"
+  },
+  "3Macc.5.18a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐπυνθάνετο; ἔφη; ἑτοιμάζειν ἐκέλευσεν",
+   "basis": "narrative of the king's renewed order"
+  },
+  "3Macc.5.23a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἐδέοντο τοῦ μεγίστου θεοῦ; ἀγνωσίᾳ κεκρατημένος",
+   "basis": "narrative of the Jews' prayer and the king's confusion"
+  },
+  "3Macc.5.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "τοῦτο δὲ ἦν ἐνέργεια τοῦ θεοῦ; λήθην ἐντεθεικότος",
+   "basis": "narrator ascribes the king's forgetfulness to God"
+  },
+  "3Macc.5.31a": {
+   "kind": "warning",
+   "also": [
+    "verdict"
+   ],
+   "marker": "ἐσκεύασαν θοίναν; ἀνεγκλήτων ... βεβαίαν πίστιν",
+   "basis": "king's threat to Hermon, with praise of Jewish loyalty"
+  },
+  "3Macc.5.36a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "καθόπλισον imperative; μέχρι τίνος διαπειράζεις",
+   "basis": "renewed order and the kinsmen's protest"
+  },
+  "3Macc.5.42a": {
+   "kind": "assertion",
+   "also": [
+    "promise",
+    "verdict"
+   ],
+   "marker": "ὅρκον ὁρισάμενος; ἀτελέστατον",
+   "basis": "narrative of the king's unfulfilled oath"
+  },
+  "3Macc.5.45a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀγιοχώς; ἐξώρμησε",
+   "basis": "narrative of the king's advance with the beasts"
+  },
+  "3Macc.5.48a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἀνεβόησαν φωνῇ μεγάλῃ ἱκετεύοντες",
+   "basis": "narrative of the Jews' last cry"
+  },
+  "3Macc.6.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Ἐλεάζαρος ... προσηύξατο τάδε",
+   "basis": "introduction of Eleazar's prayer"
+  },
+  "3Macc.6.2a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "Βασιλεῦ μεγαλοκράτωρ vocative; ἔπιδε imperative",
+   "basis": "Eleazar's invocation for Abraham's seed"
+  },
+  "3Macc.6.4a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "σὺ Φαραὼ ... ἀπώλεσας; second-person recital",
+   "basis": "prayer recalls past deliverances"
+  },
+  "3Macc.6.9a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "ἐπιφάνηθι imperative; εἰ δὲ ἀσεβείαις",
+   "basis": "petition for swift appearance and rescue"
+  },
+  "3Macc.6.12a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "ἐλέησον; πτηξάτω; δειχθήτω",
+   "basis": "petition for mercy and display of God's power"
+  },
+  "3Macc.6.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐπιφάνας τὸ ἅγιον πρόσωπον; κατέβησαν ἄγγελοι",
+   "basis": "narrative of the angelic epiphany"
+  },
+  "3Macc.6.22a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "Παραβασιλεύετε; τίς τοὺς ... ἐπιδεδεγμένους",
+   "basis": "king's rebuke of his friends' cruelty"
+  },
+  "3Macc.6.27a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "λύσατε, ἀπολύσατε imperatives; υἱοὺς τοῦ παντοκράτορος θεοῦ",
+   "basis": "king orders the Jews released as sons of the living God"
+  },
+  "3Macc.6.30a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "ἐκέλευσεν χορηγεῖν; ἀνέλαβον ᾠδήν",
+   "basis": "narrative of the provisioned celebration"
+  },
+  "3Macc.6.33a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἀνθωμολογεῖτο; κατεστέναξαν αἰσχύνην",
+   "basis": "narrative of the king's thanksgiving and enemies' shame"
+  },
+  "3Macc.6.36a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "θεσμὸν ὁρισάμενοι ... ἄγειν ἔστησαν",
+   "basis": "institution of the festival for all generations"
+  },
+  "3Macc.6.37a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "Ἀπογράφονται; dating",
+   "basis": "chronology of registration and deliverance"
+  },
+  "3Macc.6.40a": {
+   "kind": "assertion",
+   "also": [
+    "grant"
+   ],
+   "marker": "εὐωχοῦντο; συναινέσας ἔγραψεν",
+   "basis": "narrative of the feast and the king's consent"
+  },
+  "3Macc.7.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "χαίρειν; ἐρρώμεθα; κατευθύνοντος τοῦ μεγάλου θεοῦ",
+   "basis": "letter greeting"
+  },
+  "3Macc.7.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "κατὰ κακοήθειαν συνέπεισαν; ἀγριωτέραν ὠμότητα",
+   "basis": "king blames his friends' malice"
+  },
+  "3Macc.7.6a": {
+   "kind": "grant",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἐγνωκότες ὑπερησπικότα; δικαίως ἀπολελύκαμεν",
+   "basis": "king acquits the Jews, acknowledging God's protection"
+  },
+  "3Macc.7.8a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "προστετάχαμεν ἐπιστρέφειν; θεὸν ὕψιστον ἀντικείμενον ἕξομεν",
+   "basis": "order of safe return with warning of God's vengeance"
+  },
+  "3Macc.7.10a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "προσηξίωσαν; παραβεβηκότας τοῦ θεοῦ τὸν νόμον",
+   "basis": "narrative of the request to punish apostates"
+  },
+  "3Macc.7.12a": {
+   "kind": "assertion",
+   "also": [
+    "grant",
+    "prayer_praise"
+   ],
+   "marker": "ἔδωκεν αὐτοῖς ἄδειαν; ἐπιφωνήσαντες τὸ ἁλληλουιά",
+   "basis": "narrative of licence granted and departure with praise"
+  },
+  "3Macc.7.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἀπέκτεννον; ἀνεῖλον",
+   "basis": "narrative of the killing of apostates"
+  },
+  "3Macc.7.16a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "ἀνέλυσαν; εὐχαριστοῦντες τῷ θεῷ",
+   "basis": "narrative of departure with thanksgiving"
+  },
+  "3Macc.7.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "παραγενηθέντες; ἐποίησαν πότον σωτηρίου",
+   "basis": "narrative of the feast at Ptolemais"
+  },
+  "3Macc.7.19a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "ἔστησαν ταύτας ἄγειν τὰς ἡμέρας",
+   "basis": "institution of days of gladness and a place of prayer"
+  },
+  "3Macc.7.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "ἐξουσίαν ἐσχηκότες; ἀπέλαβον",
+   "basis": "narrative of restored property and honour"
+  },
+  "3Macc.7.23a": {
+   "kind": "prayer_praise",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "Εὐλογητὸς ὁ ῥύστης Ἰσραήλ; ἀμήν",
+   "basis": "closing benediction"
+  }
+ }
+}

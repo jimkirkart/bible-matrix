@@ -1,0 +1,165 @@
+{
+ "unit": "John-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "John.10.14a",
+   "field": "claim",
+   "value": "Jesus declares that he is the good shepherd who knows his own as the Father knows him, lays down his life for the sheep, and has other sheep not of this fold whom he must bring; they will hear his voice, and there will be one flock, one shepherd.",
+   "reason": "The text joins the clauses by καί with future indicatives (καὶ τῆς φωνῆς μου ἀκούσουσιν, καὶ γενήσονται μία ποίμνη, εἷς ποιμήν); it has no purpose construction, and the claim no longer supplies one."
+  },
+  {
+   "op": "renote",
+   "id": "John.10.14a",
+   "ref": "Ezek.37.24",
+   "note": "John 10:16 εἷς ποιμήν; Ezek 37:24 וְרוֹעֶה אֶחָד, one shepherd. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament ποιμὴν εἷς, which stands in neither passage as held and was not verified, and quoted the Hebrew without its conjunction; it now quotes the forms as printed."
+  },
+  {
+   "op": "renote",
+   "id": "John.10.14a",
+   "ref": "Ezek.34.23",
+   "note": "John 10:16 εἷς ποιμήν; Ezek 34:23 רֹעֶה אֶחָד, one shepherd. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament ποιμένα ἕνα, which stands in neither passage as held and was not verified; it now quotes John 10:16 and the Hebrew of Ezek 34:23, which share the phrase 'one shepherd'."
+  },
+  {
+   "op": "retype",
+   "id": "John.11.43a",
+   "ref": "John.12.17",
+   "type": "repetition",
+   "reason": "John 12:17 lies later in the text and restates the calling of Lazarus from the tomb (τὸν Λάζαρον ἐφώνησεν ἐκ τοῦ μνημείου); a back_reference must point to an earlier passage, so the forward link is typed as a repetition."
+  },
+  {
+   "op": "retype",
+   "id": "John.12.1a",
+   "ref": "John.11.2",
+   "type": "repetition",
+   "reason": "John 11:2 is the narrator's anticipatory identification of Mary (ἡ ἀλείψασα τὸν κύριον μύρῳ καὶ ἐκμάξασα τοὺς πόδας αὐτοῦ ταῖς θριξὶν αὐτῆς), not a prediction, so the text marks no fulfilment; the two passages repeat the same wording of anointing and wiping with her hair."
+  },
+  {
+   "op": "set",
+   "id": "John.11.49a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "συμφέρει ⸀ὑμῖν ἵνα εἷς ἄνθρωπος ἀποθάνῃ",
+     "gloss": "it is advantageous for you that one man die",
+     "class": "content",
+     "who": "Caiaphas' counsel"
+    }
+   ],
+   "reason": "The excerpt dropped the variant marker printed before ὑμῖν in the source text (11:50); it is now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "John.12.9a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα καὶ τὸν Λάζαρον ἴδωσιν",
+     "gloss": "in order that they might see Lazarus also",
+     "class": "purpose",
+     "who": "the crowd"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἐβουλεύσαντο δὲ οἱ ἀρχιερεῖς ἵνα καὶ τὸν Λάζαρον ἀποκτείνωσιν",
+     "gloss": "plotted that they should kill Lazarus also",
+     "class": "content",
+     "who": "the chief priests"
+    }
+   ],
+   "reason": "The excerpt abbreviated the clause with an ASCII ellipsis and was not verbatim; 12:10 is now quoted in full."
+  },
+  {
+   "op": "set",
+   "id": "John.13.2a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "βεβληκότος εἰς τὴν καρδίαν ⸂ἵνα παραδοῖ αὐτὸν Ἰούδας",
+     "gloss": "having put into the heart that Judas should betray him",
+     "class": "content",
+     "who": "the devil"
+    }
+   ],
+   "reason": "The excerpt dropped the variant marker printed before ἵνα in the source text (13:2); it is now quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.14a",
+   "ref": "Zech.9.9",
+   "note": "John 12:15 ἰδοὺ ὁ βασιλεύς σου ἔρχεται, καθήμενος ἐπὶ πῶλον ὄνου; Zech 9:9 הִנֵּה מַלְכֵּךְ יָבוֹא לָךְ … וְעַל־עַיִר בֶּן־אֲתֹנוֹת. John abbreviates: ἰδοὺ ὁ βασιλεύς σου ἔρχεται corresponds to הִנֵּה מַלְכֵּךְ יָבוֹא, while the opening Μὴ φοβοῦ, θυγάτηρ Σιών differs from גִּילִי מְאֹד בַּת־צִיּוֹן. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note stated that the quotation agrees with neither the Hebrew nor the Greek Old Testament, whereas the audit reports a partial verbatim agreement with the Greek Old Testament that cannot be checked here; the note now states the partial agreement with the Hebrew and leaves the Greek Old Testament unverified."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.14a",
+   "ref": "Zeph.3.16",
+   "note": "John 12:15 Μὴ φοβοῦ, θυγάτηρ Σιών; Zeph 3:16 אַל־תִּירָאִי צִיּוֹן, 'do not fear, Zion'. John names no source for this phrase.",
+   "reason": "The note quoted Greek Old Testament wording (Θάρσει Σιων) that stands in neither passage as held and was not verified, and named Isa 40:9 without a link; it now quotes the corresponding forms in both passages."
+  },
+  {
+   "op": "retype",
+   "id": "John.13.16a",
+   "ref": "John.15.20",
+   "type": "repetition",
+   "reason": "John 15:20 lies later in the text and repeats Οὐκ ἔστιν δοῦλος μείζων τοῦ κυρίου αὐτοῦ verbatim; a back_reference must point to an earlier passage, so the forward link is typed as a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "John.14.25a",
+   "ref": "John.12.16",
+   "note": "John 14:26 ὑπομνήσει ὑμᾶς πάντα ἃ εἶπον ὑμῖν; John 12:16 τότε ἐμνήσθησαν ὅτι ταῦτα ἦν ἐπ’ αὐτῷ γεγραμμένα (shared root, of the disciples' later remembering)",
+   "reason": "The link rests on a shared root, not on the same form; the note now quotes the actual forms in both passages, says 'shared root', and drops the reference to John 2:22, which is not the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "John.11.55a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate cites Josephus, War 6.290, for purification before Passover; the audit reports that the passage concerns a portent at the feast rather than purification. The reference is unverified and should not be relied on."
+   },
+   "reason": "The metaCandidate field cannot be corrected by these operations, and the Josephus reference cannot be checked here; the entry is flagged so that the doubtful reference is not relied on."
+  },
+  {
+   "op": "set",
+   "id": "John.14.1a",
+   "field": "ambiguity",
+   "value": "πιστεύετε εἰς τὸν θεόν, καὶ εἰς ἐμὲ πιστεύετε (14:1): each πιστεύετε may be indicative ('you believe') or imperative ('believe'); the gloss renders both as imperatives, which the form does not decide.",
+   "reason": "The second-person plural πιστεύετε has the same form in the indicative and the imperative, and the entry did not disclose that the gloss chooses one reading for both."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.12a",
+   "ref": "Ps.118.25",
+   "note": "John 12:13 Ὡσαννά; Ps 118:25 הוֹשִׁיעָה נָּא. Ὡσαννά transliterates the Hebrew petition. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament σῶσον δή, which stands in neither passage as held and was not verified; the transliteration of הוֹשִׁיעָה נָּא by Ὡσαννά is kept as the ground of the link."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.12a",
+   "ref": "Ps.118.26",
+   "note": "John 12:13 εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου; Ps 118:26 בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה. John adds καὶ ὁ βασιλεὺς τοῦ Ἰσραήλ. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note asserted verbatim agreement with the Greek Old Testament, which cannot be verified here; it now compares John 12:13 with the Hebrew of Ps 118:26 only."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.31a",
+   "ref": "John.8.28",
+   "note": "John 12:32 ἐὰν ὑψωθῶ ἐκ τῆς γῆς; John 8:28 Ὅταν ὑψώσητε τὸν υἱὸν τοῦ ἀνθρώπου (shared root)",
+   "reason": "The note quoted the lemma ὑψόω, which stands in neither verse; it now quotes the actual forms ὑψωθῶ and ὑψώσητε and marks the shared root."
+  },
+  {
+   "op": "renote",
+   "id": "John.12.42a",
+   "ref": "John.9.22",
+   "note": "John 12:42 οὐχ ὡμολόγουν ἵνα μὴ ἀποσυνάγωγοι γένωνται; John 9:22 ἐάν τις αὐτὸν ὁμολογήσῃ χριστόν, ἀποσυνάγωγος γένηται (shared roots, with γένωνται / γένηται)",
+   "reason": "The note quoted the lemmas ὁμολογέω and ἀποσυνάγωγος, which do not stand as printed; it now quotes the actual forms in both verses and marks the shared roots."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,2379 @@
+{
+ "batch": "v20",
+ "complete": true,
+ "booksDone": [
+  "Rom",
+  "1Cor",
+  "2Cor",
+  "Gal",
+  "Eph"
+ ],
+ "passages": {
+  "Rom.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.1.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Roman senatorial history (Tacitus, Annals 15.44) independently attests that by 64 CE a large body of people called Christians lived in Rome, whom Nero punished after the fire, and that the movement had spread from Judaea to Rome. This corroborates the letter's presupposition of an established community of Christ-believers in Rome some years earlier, though Tacitus gives no date for its founding.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "suetonius_claudius_25",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Roman imperial biography (Suetonius, Claudius 25.4) records that Claudius expelled from Rome Jews who were causing disturbances 'at the instigation of Chrestus', usually dated c. 49 CE. Many scholars take 'Chrestus' as a garbled reference to Christ, which would place controversy over Jesus within the Roman Jewish community before Romans was written; others hold that Chrestus was an otherwise unknown agitator. The bearing on this passage therefore depends on a disputed identification.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.1.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.1.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_historians_egypt",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek historians of Egypt (Herodotus, Histories 2.65-76; Diodorus Siculus, Book 1) describe the veneration of sacred animals, including birds, quadrupeds, crocodiles and serpents, and their representation in cult. This corroborates, as a matter of religious practice in the Mediterranean world, the existence of worship directed to images in the form of humans, birds, four-footed animals and reptiles that the passage describes; the passage itself names no people, and the source has no bearing on its theological judgement.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.1.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.1.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.2.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.3.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.4.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.4.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.5.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.6.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.7.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.8.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.9.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.9.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.10.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.11.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.11.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.12.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.13.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.13.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.13.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "A Roman senatorial history (Tacitus, Annals 13.50-51) reports that in 58 CE persistent public complaints against the tax-farmers led Nero to consider abolishing all indirect taxes (vectigalia), and that instead regulations on their collection were published. This attests both direct tribute and indirect tolls as burdens on provincial and urban populations, and popular resentment of them, within a year or two of the letter's usual date; it corroborates the practice the passage presupposes in distinguishing tribute (phoros) from toll (telos). Tacitus does not mention Christians in this connection, and any link between the passage and the unrest is a scholarly inference.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.13.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.13.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.14.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.15.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.15.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.15.25a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.15.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.16.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "kenchreai_excavations",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Excavations at Kenchreai, conducted by the American School of Classical Studies at Athens (1962-1969, and since 2002), have exposed the Roman harbour, warehouses, sanctuaries, a residential quarter and an Early Roman cemetery at Corinth's eastern port. They corroborate the existence of Cenchreae as a populated harbour town in the first century, where the passage places a church; they offer no evidence of the church itself.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "junia_theodora_inscription",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Honorific decrees inscribed on a stele found at Corinth (SEG 18.143), of the mid-first century CE, praise Junia Theodora, a Roman woman resident at Corinth, for her patronage (prostasia) and hospitality towards Lycian travellers and officials. This corroborates, from the same city and period, the social practice of a woman acting as patron and protector of others, which the passage attributes to Phoebe with the cognate term prostatis; it does not, of course, mention Phoebe.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.16.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.16.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "narcissus_freedman",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tiberius Claudius Narcissus, Claudius' powerful freedman secretary, was forced to his death at the start of Nero's reign in 54 CE (Tacitus, Annals 13.1). Since J. B. Lightfoot, many commentators have proposed that 'those of the household of Narcissus' were his slaves and freedmen, who would have passed into the imperial household (as 'Narcissiani') after his death. The identification is a conjecture: the name was not rare, and the passage gives no further detail.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "aristobulus_herodian",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus records an Aristobulus, grandson of Herod the Great and brother of Agrippa I, who was raised at Rome and lived there in a private station (e.g. Jewish Antiquities 18.273-276). Some commentators have proposed that 'those of the household of Aristobulus' were his household, which may have passed to the emperor; the proximity of the greeting to Herodion, whom Paul calls his kinsman, is cited in support. The identification is conjectural and is not accepted by all scholars.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.16.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Rom.16.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Rom.16.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "roman_letter_secretaries",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Roman letter-writing practice, as attested above all in Cicero's correspondence and its frequent references to his secretary Tiro, involved the dictation of letters to a slave or freedman secretary. This corroborates the custom implied by Tertius' statement that he wrote the letter; the degree of freedom such secretaries had in composition varied and is discussed in scholarship on Paul's letters.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Rom.16.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "erastus_inscription_corinth",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Latin paving inscription at Corinth (Corinth VIII.3, no. 232) records that one Erastus laid the pavement at his own expense in return for his aedileship, and is commonly dated to the mid-first century CE. Since the excavators' publication some scholars have identified this Erastus with the 'steward of the city' (oikonomos tes poleos) of the passage, which would attest a man of that name holding civic office at Corinth. Others reject the identification: the Greek title is not the usual equivalent of aedile, the date of the inscription has been questioned, and S. J. Friesen has argued that the inscription itself was imperfectly published. The relation is therefore uncertain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.1.4a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.1.10a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.1.13a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.1.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.1.20a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.1.22a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.1.26a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.1.30a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.2.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.2.9a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.3.5a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.3.10a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.3.16a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.3.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.3.21a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.4.6a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.4.8a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.4.14a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.4.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.5.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gaius_institutes",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Roman private law, as set out in Gaius' Institutes (1.63), lists among the women a man may not marry one who has been his stepmother (noverca), even after the bond has ended. Although the textbook dates from c. 161 CE, it states long-standing civil law, and so corroborates the passage's claim that a union with one's 'father's wife' was condemned among the gentiles as well. The passage does not say whether the union was a marriage or concubinage, nor whether the father was living.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.5.3a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.5.6a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.5.9a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.6.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.6.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.6.9a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.6.15a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.6.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.6a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.10a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Jewish Antiquities 12.241), in agreement with 1 Maccabees 1.15, reports that Hellenizing Jews in the second century BCE concealed their circumcision so as to appear Greek when unclothed. This attests the practice of removing the marks of circumcision (epispasm) to which the passage's instruction 'let him not draw over' (me epispastho) refers; the passage presupposes the practice rather than reporting a case.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.7.21a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.25a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.29a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.32a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.36a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.7.39a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.8.4a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.8.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.8.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "temple_dining_evidence",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Excavated dining rooms with couches at the Asklepieion of Corinth and at the sanctuary of Demeter and Kore on Acrocorinth, together with papyrus invitations from Egypt to dine 'at the couch of the lord Sarapis' in his temple (e.g. P.Oxy. I 110), attest the custom of reclining at meals within sanctuaries. This corroborates the situation the passage envisages, a believer 'reclining in an idol's temple'; most of the papyrus invitations are of the second and third centuries, and the precise date of use of the Corinthian dining rooms varies by building.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.9.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.9.3a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.9.8a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.9.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.9.15a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.9.19a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.9.24a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "isthmian_games",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Isthmian Games, held at the sanctuary of Poseidon near Corinth and administered from Roman Corinth, included foot-races and boxing, and their victors received a perishable wreath of pine or wild celery (Pausanias; Plutarch, Table Talk 5.3). This corroborates the athletic customs the passage draws on, including the 'perishable wreath'; the passage does not name the Isthmian Games, and the connection is an inference from the letter's Corinthian address.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.10.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.10.6a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.10.11a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.10.14a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.10.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.10.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "corinth_macellum_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Fragmentary Latin building inscriptions from Roman Corinth record a macellum, a provisions and meat market (Corinth VIII.2; H. J. Cadbury, JBL 53, 1934). They corroborate the existence at Corinth of the institution the passage names with the loanword makellon, where meat that may have come from sacrifices was sold. The exact date of the inscriptions and the location of the building are discussed in scholarship.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.10.31a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.2a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.4a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.13a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_letters",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Pliny the Younger (Letters 2.6) describes a dinner at which the host served choice dishes and wine to himself and a few favoured guests and inferior fare to lesser friends and freedmen, graded by rank, a practice Pliny criticises. This corroborates the custom of status-differentiated dining in Roman households which many scholars (following G. Theissen) see behind the divisions at the Corinthian meal, where 'one is hungry and another drunk'. Pliny writes some fifty years later and of Italy; the application to the Corinthian assembly is a scholarly reconstruction.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.11.23a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.11.26a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.11.27a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.11.33a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.4a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.7a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.14a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.21a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.27a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.12.31a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.13.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.13.4a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.13.8a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.13.13a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.6a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.18a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.20a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.21a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.22a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.26a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.29a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.34a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.37a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.14.39a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.1a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Roman senatorial history (Tacitus, Annals 15.44) states that Christus, from whom the Christians took their name, suffered the extreme penalty in the reign of Tiberius at the hands of the governor Pontius Pilate. This independently corroborates the claim that Christ died, and by implication the manner and setting of his death by Roman execution; it does not bear on the burial, and the claims that the death was 'for our sins' and that he was raised are theological and receive no evidence record. Most scholars hold the passage to be authentic; Tacitus calls Pilate procurator, whereas the Pilate inscription from Caesarea gives the title prefect.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The paragraph on Jesus in Josephus' Jewish Antiquities (18.63-64, the 'Testimonium Flavianum') states that Pilate, upon the accusation of leading men among the Jews, condemned Jesus to the cross. The paragraph has certainly been expanded by Christian copyists; most scholars hold that a shorter authentic core mentioning the crucifixion under Pilate goes back to Josephus, while a minority regard the whole as interpolated. It therefore corroborates the death of Jesus by crucifixion only with that qualification.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.15.5a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.15.9a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.15.11a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.12a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.20a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.23a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.25a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.29a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.15.33a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.35a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.39a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.42a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.45a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.50a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.51a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.54a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.15.58a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.16.1a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.16.5a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.16.10a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.16.12a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.16.13a": {
+   "historical": false,
+   "records": []
+  },
+  "1Cor.16.15a": {
+   "historical": true,
+   "records": []
+  },
+  "1Cor.16.19a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "roman_letter_secretaries",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Roman letter-writing practice, attested in Cicero's correspondence and its many references to his secretary Tiro, involved dictating letters to a secretary, with the sender sometimes adding words in his own hand. This corroborates the custom implied by Paul's remark that he writes the greeting 'with my own hand' (1 Corinthians 16.21), which presupposes that the body of the letter was written by another.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "1Cor.16.22a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.1.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.1.8a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.1.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.1.15a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.1.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.1.21a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.1.23a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.2.3a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.2.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.2.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.2.12a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.3.4a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.3.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.3.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.3.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.5a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.13a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.4.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.6a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.14a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.18a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.5.21a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.6.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.6.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.6.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.6.14a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.6.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.7.2a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.7.5a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.7.8a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.7.13a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.6a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.8.10a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.13a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.8.16a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.18a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.8.22a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.9.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.9.3a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.9.6a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.9.8a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.9.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.10.17a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.5a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.7a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.11.12a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.16a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.22a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.11.24a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Josephus, paraphrasing the law of Deuteronomy 25.1-3 for his first-century readers (Jewish Antiquities 4.238, 4.248), states that the penalty of flogging was 'forty stripes save one'. This corroborates, as Jewish judicial practice of Paul's time, the form of punishment Paul says he received five times from Jews; the later rabbinic regulations on the procedure (Mishnah Makkot 3) are of c. 200 CE. The individual incidents are not attested outside Paul's letter.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Cor.11.28a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.30a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.11.32a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "aretas_iv_nabataean",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Nabataean royal coins and inscriptions attest Aretas IV as 'king of the Nabataeans' from c. 9 BCE to 40 CE, and Josephus (Jewish Antiquities 18.109-115) narrates his war with Herod Antipas in the 30s CE. This corroborates the existence, title and date of the 'King Aretas' whose ethnarch the passage names, which places Paul's escape from Damascus before 40 CE.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "aretas_iv_nabataean",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "No source other than this passage attests Nabataean authority in Damascus, which belonged to the Roman province of Syria; Damascene civic coinage bears Tiberius' portrait to 33/34 CE and Nero's from 62/63 CE, with a gap in between that some scholars have read as a period of Nabataean control. Resolutions offered in scholarship include: a short Nabataean tenure of the city granted or tolerated after 37 CE; an 'ethnarch' who headed the Nabataean community or merchant colony within Damascus rather than governing it; or a Nabataean tribal chief watching the city from outside, which would fit the passage's 'guarding the city' less closely than Acts 9.24, where the Jews watch the gates. The difficulty remains open.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "2Cor.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.5a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.8a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.9a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.12.14a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.12.16a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.12.19a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.1a": {
+   "historical": true,
+   "records": []
+  },
+  "2Cor.13.3a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.5a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.7a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.10a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.11a": {
+   "historical": false,
+   "records": []
+  },
+  "2Cor.13.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.1.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.1.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.1.15a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.1.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish Antiquities 20.200) records that in 62 CE the high priest Ananus had 'the brother of Jesus who was called Christ, whose name was James' tried by the Sanhedrin and stoned. Most scholars regard this notice as authentic. It independently corroborates the existence of James as the brother of Jesus, a figure of standing in Jerusalem, whom the passage names as 'James the Lord's brother'; Paul's visit itself is not attested outside the New Testament.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Gal.1.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish War 7.43-45) describes the Jewish community of Antioch as especially large and states that it continually drew a great number of Greeks to its religious ceremonies and in some measure made them part of itself. This corroborates the setting the passage presupposes: a city in which Jews and gentile adherents were in close association, so that the question of Jews eating with gentiles could arise. Josephus says nothing of the believers in Christ or of the incident at Antioch.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Gal.2.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.2.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.2.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.2.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.2.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gaius_institutes",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "The passage argues from human practice that no one annuls or adds to a ratified diatheke. If diatheke is taken as a Roman testament, Roman law raises a difficulty: a testator could revoke his will by making a later one (Gaius, Institutes 2.144), and could add codicils. Scholars offer several resolutions without consensus: that Paul refers to a Greek or Hellenistic testamentary instrument, or to the Jewish gift inter vivos (mattenat bari) that could not be revoked once made (E. Bammel); that the argument concerns third parties, who may not alter another's ratified will; or that diatheke here carries its biblical sense of 'covenant' and the legal analogy is loose.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Gal.3.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.3.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.3.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.4.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gaius_institutes",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "The passage states that an heir under age is under guardians (epitropoi) and managers (oikonomoi) 'until the time set by the father'. In Roman law, as set out by Gaius (Institutes 1.142-196), a father could appoint a guardian by will, but the guardianship of a minor (tutela impuberum) ended by law at puberty (for boys, fourteen), and curatorship of young adults until twenty-five rested on statute, not on a term fixed by the father. Scholars propose that Paul reflects Greek or provincial practice in which a testator could fix the term, that the detail is shaped by the application to God's appointed time, or that the analogy is not meant as precise legal description.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Gal.4.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.4.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.4.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.4.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.4.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.4.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.4.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.4.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.5.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "roman_letter_secretaries",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Roman letter-writing practice, attested in Cicero's correspondence and its many references to his secretary Tiro, involved dictating letters to a secretary, with the sender at times writing a closing in his own hand. This corroborates the custom that Paul's remark about the large letters he writes 'with my own hand' presupposes: a change of hand at the end of a letter otherwise written by a secretary.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Gal.6.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Gal.6.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Gal.6.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Eph.1.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.1.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.2.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Eph.3.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.3.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Eph.4.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.4.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.5.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Eph.6.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Eph.6.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Eph.6.23a": {
+   "historical": false,
+   "records": []
+  }
+ },
+ "newSources": [
+  {
+   "key": "tacitus_annals",
+   "name": "Tacitus, Annals (Ab excessu divi Augusti)",
+   "date": "written c. 105-116 CE",
+   "what": "Roman senatorial history of the principates from Tiberius to Nero. Book 13 records the death of Claudius' freedman Narcissus (13.1) and the complaints about tax-farmers in 58 CE (13.50-51); Book 15 records Nero's punishment of the Christians at Rome after the fire of 64 CE and the execution of Christus under Pontius Pilate (15.44).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Annals_(Tacitus)",
+     "label": "Wikipedia: Annals (Tacitus)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+     "label": "Wikipedia: Tacitus on Jesus (Annals 15.44)"
+    }
+   ]
+  },
+  {
+   "key": "suetonius_claudius_25",
+   "name": "Suetonius, Life of Claudius 25.4 (expulsion of Jews 'impulsore Chresto')",
+   "date": "written c. 119-121 CE; event usually dated c. 49 CE",
+   "what": "Suetonius reports that Claudius expelled from Rome the Jews who were constantly causing disturbances at the instigation of 'Chrestus'. Whether 'Chrestus' denotes Christ is debated.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Chrestus",
+     "label": "Wikipedia: Chrestus (Suetonius, Claudius 25.4)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
+     "label": "Wikipedia: The Twelve Caesars"
+    }
+   ]
+  },
+  {
+   "key": "erastus_inscription_corinth",
+   "name": "Erastus pavement inscription, Corinth",
+   "date": "probably mid-first century CE (dating disputed)",
+   "what": "Latin inscription set in a paved plaza north-east of the theatre at Corinth: 'Erastus pro aedilitate s(ua) p(ecunia) stravit', recording that one Erastus laid the paving at his own expense in return for his aedileship (published by J. H. Kent, Corinth VIII.3, no. 232).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Erastus_of_Corinth",
+     "label": "Wikipedia: Erastus of Corinth (inscription and debate)"
+    }
+   ]
+  },
+  {
+   "key": "kenchreai_excavations",
+   "name": "Kenchreai (Cenchreae), eastern harbour of Corinth: excavations",
+   "date": "excavated 1962-1969 and since 2002; Roman-period remains",
+   "what": "Excavations by the American School of Classical Studies at Athens (and later with the Greek Ministry of Culture) exposed the Roman harbour with breakwaters, warehouses, sanctuaries, a residential quarter and an Early Roman cemetery at Corinth's Saronic port.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kenchreai",
+     "label": "Wikipedia: Kenchreai"
+    }
+   ]
+  },
+  {
+   "key": "junia_theodora_inscription",
+   "name": "Honorific decrees for Junia Theodora (Corinth)",
+   "date": "mid-first century CE",
+   "what": "A marble stele found at Corinth (SEG 18.143) carrying decrees of the Lycian federation and of Lycian cities honouring Junia Theodora, a Roman woman resident at Corinth, for her patronage (prostasia) and hospitality towards Lycians.",
+   "urls": []
+  },
+  {
+   "key": "aretas_iv_nabataean",
+   "name": "Aretas IV Philopatris, king of the Nabataeans: inscriptions and coinage",
+   "date": "reigned c. 9 BCE - 40 CE",
+   "what": "Nabataean royal coinage and inscriptions of Aretas IV ('king of the Nabataeans, lover of his people'), whose war with Herod Antipas is also narrated by Josephus (Jewish Antiquities 18.109-115). The extent of any Nabataean authority in Damascus in the 30s CE is debated.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Aretas_IV_Philopatris",
+     "label": "Wikipedia: Aretas IV Philopatris"
+    }
+   ]
+  },
+  {
+   "key": "isthmian_games",
+   "name": "Isthmian Games at the sanctuary of Poseidon, Isthmia",
+   "date": "biennial festival, continuing through the Roman period",
+   "what": "Pan-Hellenic games held near Corinth at the sanctuary of Poseidon, administered from Roman Corinth and returned to the Isthmus about 42/43 CE; victors received a perishable wreath of pine or wild celery (Pausanias; Plutarch, Table Talk 5.3).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Isthmian_Games",
+     "label": "Wikipedia: Isthmian Games"
+    }
+   ]
+  },
+  {
+   "key": "gaius_institutes",
+   "name": "Gaius, Institutes (Roman private law)",
+   "date": "c. 161 CE (codifying earlier law)",
+   "what": "Elementary textbook of Roman private law preserved in the Verona palimpsest. It treats prohibited marriages (1.63, including a stepmother), guardianship of minors (tutela, 1.142-196) and the revocation of wills (2.144).",
+   "urls": [
+    {
+     "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Gaius_Poste.html",
+     "label": "Gaius, Institutes, trans. E. Poste (Grenoble Alpes University)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Institutes_of_Gaius",
+     "label": "Wikipedia: Institutes of Gaius"
+    }
+   ]
+  },
+  {
+   "key": "corinth_macellum_inscriptions",
+   "name": "Latin inscriptions of the macellum (meat market) at Corinth",
+   "date": "early imperial period (exact date and location of the building discussed)",
+   "what": "Fragmentary Latin building inscriptions from Roman Corinth recording a macellum (meat and provisions market), published in Corinth VIII.2 and discussed by H. J. Cadbury, 'The Macellum of Corinth', JBL 53 (1934).",
+   "urls": []
+  },
+  {
+   "key": "temple_dining_evidence",
+   "name": "Dining in sanctuaries: Corinthian dining rooms and papyrus dinner invitations",
+   "date": "Corinthian dining rooms in use in the Roman period; invitations mainly 1st-3rd centuries CE",
+   "what": "Excavated dining rooms with couches at the Asklepieion of Corinth (Corinth XIV) and the sanctuary of Demeter and Kore on Acrocorinth, together with papyrus invitations from Oxyrhynchus to dine 'at the couch of the lord Sarapis' (e.g. P.Oxy. I 110).",
+   "urls": []
+  },
+  {
+   "key": "pliny_letters",
+   "name": "Pliny the Younger, Letters",
+   "date": "c. 97-112 CE",
+   "what": "Collected letters of a Roman senator. Letter 2.6 describes a host who served choice food and wine to himself and a few guests and inferior fare to lesser friends and freedmen, graded by rank.",
+   "urls": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/2811",
+     "label": "Project Gutenberg: Letters of Pliny (trans. Melmoth, rev. Bosanquet)"
+    }
+   ]
+  },
+  {
+   "key": "josephus_war",
+   "name": "Flavius Josephus, Jewish War",
+   "date": "c. 75-79 CE",
+   "what": "Josephus' history of the Jewish revolt against Rome; Book 7.43-45 describes the large Jewish community of Antioch, which drew many Greeks to its worship.",
+   "urls": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/2850",
+     "label": "Project Gutenberg: The Wars of the Jews (trans. Whiston)"
+    }
+   ]
+  },
+  {
+   "key": "roman_letter_secretaries",
+   "name": "Secretaries and dictation in Roman letter-writing (Cicero's correspondence and Tiro)",
+   "date": "first century BCE onward",
+   "what": "Cicero's letters, which mention his secretary Tiro in more than sixty letters, attest dictation of correspondence to a slave or freedman secretary; the practice of the amanuensis is general in Roman letter-writing.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Marcus_Tullius_Tiro",
+     "label": "Wikipedia: Marcus Tullius Tiro"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amanuensis",
+     "label": "Wikipedia: Amanuensis"
+    }
+   ]
+  },
+  {
+   "key": "narcissus_freedman",
+   "name": "Tiberius Claudius Narcissus, freedman of Claudius",
+   "date": "died 54 CE",
+   "what": "Claudius' powerful freedman secretary (ab epistulis), forced to his death at the beginning of Nero's reign (Tacitus, Annals 13.1).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tiberius_Claudius_Narcissus",
+     "label": "Wikipedia: Tiberius Claudius Narcissus"
+    }
+   ]
+  },
+  {
+   "key": "aristobulus_herodian",
+   "name": "Aristobulus, brother of Agrippa I (Herodian prince educated at Rome)",
+   "date": "died before c. 49 CE (exact date uncertain)",
+   "what": "Herodian prince, grandson of Herod the Great, raised at Rome with Agrippa I and Herod of Chalcis; mentioned by Josephus (e.g. Jewish Antiquities 18.273-276).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Aristobulus_Minor",
+     "label": "Wikipedia: Aristobulus Minor"
+    }
+   ]
+  }
+ ]
+}

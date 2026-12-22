@@ -1,0 +1,377 @@
+{
+ "unit": "1Sam-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Sam.18.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "The parallelism of thousands and ten thousands uses no comparative construction, so it is not recorded as a ranking; the contrast remains in the evaluation field."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.18.6a",
+   "field": "divergence",
+   "value": "Ketiv לשור / qere לָשִׁיר (18:6), ketiv באלפו / qere בַּאֲלָפָיו (18:7), ketiv עון / qere עוֹיֵן (18:9); LXX (Vaticanus) is reported to lack parts of 18:6-11.",
+   "reason": "The qere at 18:7 is בַּאֲלָפָיו, not בַּאֲלָפָו; the ketiv/qere pairs have been checked against OSHB."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.18.6a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported Vaticanus omissions in 18:6-11 have not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag records that status."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.18.12a",
+   "field": "claim",
+   "value": "The narrator states that Saul feared David because YHWH was with David and had left Saul; Saul removed David from his presence and made him commander of a thousand, David succeeded in all his ways, Saul dreaded him, and all Israel and Judah loved him.",
+   "reason": "The claim omitted וַיְסִרֵהוּ שָׁאוּל מֵעִמּוֹ (18:13), which precedes the appointment."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.18.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported Vaticanus omission in 18:12 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.18.12a",
+   "ref": "1Sam.16.14",
+   "note": "וּמֵעִם שָׁאוּל סָר (1 Sam 18:12) / וְרוּחַ יְהוָה סָרָה מֵעִם שָׁאוּל (1 Sam 16:14): shared root סור with מֵעִם שָׁאוּל",
+   "reason": "Doubtful link: סור is the root and stands in neither verse; the note now quotes the actual forms and says \"shared root\"."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.19.8a",
+   "ref": "1Sam.18.10",
+   "note": "וַתְּהִי רוּחַ יְהוָה רָעָה אֶל־שָׁאוּל ... וְדָוִד מְנַגֵּן בְּיָד (1 Sam 19:9) / וַתִּצְלַח רוּחַ אֱלֹהִים רָעָה אֶל־שָׁאוּל ... וְדָוִד מְנַגֵּן בְּיָדוֹ (1 Sam 18:10); the spear-cast אַכֶּה בְדָוִד וּבַקִּיר follows in 18:11 (לְהַכּוֹת בַּחֲנִית בְּדָוִד וּבַקִּיר, 19:10)",
+   "reason": "אַכֶּה בְדָוִד וּבַקִּיר stands in 18:11, not 18:10; the note now quotes what 18:10 shares and places the spear-cast at 18:11."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.21.14a",
+   "ref": "Ps.34.1",
+   "type": "callback",
+   "reason": "The later Psalm superscription refers back to this episode; from this entry the link is not a back reference."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.21.14a",
+   "ref": "Ps.34.1",
+   "note": "וַיְשַׁנּוֹ אֶת־טַעְמוֹ (1 Sam 21:14) / בְּשַׁנּוֹתוֹ אֶת־טַעְמוֹ לִפְנֵי אֲבִימֶלֶךְ (Ps 34:1): shared root שׁנה with טַעְמוֹ; the superscription refers back to this episode",
+   "reason": "The note now quotes both texts and states the direction of the reference."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.21.14a",
+   "field": "divergence",
+   "value": "Ketiv ויתו / qere וַיְתָיו in 21:14 (LXX \"drummed\").",
+   "reason": "The ketiv/qere has been checked against OSHB; the LXX reading remains unchecked and is flagged."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.21.14a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX reading \"drummed\" at 21:14 has not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag records that status."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.31.7a",
+   "ref": "2Sam.2.4",
+   "type": "callback",
+   "reason": "2 Sam 2:4 is the later text and refers back to the burial; from this entry the link is not a back reference."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.31.7a",
+   "ref": "2Sam.2.4",
+   "note": "וַיִּקְבְּרוּ תַחַת־הָאֶשֶׁל בְּיָבֵשָׁה (1 Sam 31:13) / אַנְשֵׁי יָבֵישׁ גִּלְעָד אֲשֶׁר קָבְרוּ אֶת־שָׁאוּל (2 Sam 2:4): shared root קבר with Jabesh; 2 Sam 2:4 refers back to this burial",
+   "reason": "The note now quotes both verses and states the direction of the reference."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.23.15a",
+   "ref": "1Sam.20.16",
+   "type": "callback",
+   "reason": "Only the root כרת is shared, so the link is a callback rather than a back reference to a named earlier covenant."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.23.15a",
+   "ref": "1Sam.20.16",
+   "note": "וַיִּכְרְתוּ שְׁנֵיהֶם בְּרִית (1 Sam 23:18) / וַיִּכְרֹת יְהוֹנָתָן עִם־בֵּית דָּוִד (1 Sam 20:16): shared root כרת for Jonathan's covenant with David",
+   "reason": "The note had called this a \"renewed covenant\"; it now quotes the shared root in both verses."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.23.15a",
+   "field": "ambiguity",
+   "value": "בַּחֹרְשָׁה / חֹרְשָׁה (23:15-16, 18) may be the place name Horesh or \"in the wood\" (חֹרֶשׁ); the claim follows the place-name reading.",
+   "reason": "The alternative reading of חֹרְשָׁה is now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.24.17a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "צַדִּיק אַתָּה מִמֶּנִּי",
+    "note": "Saul ranks David as more righteous than himself."
+   },
+   "reason": "The heb excerpt is now quoted pointed, verbatim from 24:18."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.24.17a",
+   "field": "divergence",
+   "value": "24:19 ketiv ואת vs qere וְאַתָּה ('and you').",
+   "reason": "The qere at 24:19 is וְאַתָּה, not וְאַתְּ, as checked against OSHB."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.24.17a",
+   "ref": "1Sam.20.15",
+   "note": "אִם־תַּכְרִית אֶת־זַרְעִי אַחֲרָי (1 Sam 24:22) / וְלֹא־תַכְרִת אֶת־חַסְדְּךָ מֵעִם בֵּיתִי (1 Sam 20:15): shared root כרת in a request to David concerning Saul's house",
+   "reason": "The note now quotes the pointed forms in both verses."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.24.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "David",
+     "of": "David",
+     "ref": "1Sam.24.15",
+     "note": "David calls himself a dead dog, a single flea (כֶּלֶב מֵת ... פַּרְעֹשׁ אֶחָד), pursued by the king of Israel"
+    },
+    {
+     "evaluator": "David",
+     "of": "David",
+     "ref": "1Sam.24.12",
+     "note": "David declares there is no evil or transgression in his hand and he has not sinned against Saul."
+    }
+   ],
+   "reason": "The dead dog and flea describe David himself, so the evaluation is of David, not of Saul."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.24.9a",
+   "ref": "Gen.16.5",
+   "note": "יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ (1 Sam 24:13) / יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶיׄךָ (Gen 16:5): the same appeal to YHWH as judge between two parties",
+   "reason": "The note quoted the formula unpointed; it is now quoted as printed in both verses."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.25.23a",
+   "field": "ambiguity",
+   "value": "'כְּכֹל אֲשֶׁר־דִּבֶּר אֶת־הַטּוֹבָה עָלֶיךָ' refers to an unspecified word of YHWH about David.",
+   "reason": "The quotation misread כְּכֹל as כככל; it is now quoted verbatim from 25:30."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.25.23a",
+   "ref": "1Sam.2.35",
+   "note": "בַּיִת נֶאֱמָן (1 Sam 25:28 and 1 Sam 2:35): shared phrase, a sure house made by YHWH",
+   "reason": "The note quoted the phrase unpointed; it is now quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.25.23a",
+   "ref": "1Sam.13.14",
+   "note": "וְצִוְּךָ לְנָגִיד עַל־יִשְׂרָאֵל (1 Sam 25:30) / וַיְצַוֵּהוּ יְהוָה לְנָגִיד עַל־עַמּוֹ (1 Sam 13:14): shared root צוה with לְנָגִיד עַל־",
+   "reason": "The note quoted unpointed forms; both are now quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.25.23a",
+   "ref": "1Sam.18.17",
+   "note": "מִלְחֲמוֹת יְהוָה (1 Sam 25:28 and 1 Sam 18:17): shared phrase \"battles of YHWH\" with David as fighter",
+   "reason": "The note quoted the phrase unpointed; it is now quoted as printed."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Sam.26.6a",
+   "ref": "Gen.2.21",
+   "reason": "The link rests on the single word תַּרְדֵּמָה and the text draws no connection to Gen 2."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.26.6a",
+   "ref": "1Sam.24.7",
+   "note": "חָלִילָה לִּי מֵיהוָה מִשְּׁלֹחַ יָדִי בִּמְשִׁיחַ יְהוָה (1 Sam 26:11) / חָלִילָה לִּי מֵיהוָה ... לִשְׁלֹחַ יָדִי בּוֹ כִּי־מְשִׁיחַ יְהוָה הוּא (1 Sam 24:7): the same oath formula with שׁלח יד against YHWH's anointed",
+   "reason": "The note quoted unpointed forms; both are now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.26.13a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וּמִי כָמוֹךָ בְּיִשְׂרָאֵל",
+    "note": "incomparability formula: no one in Israel is like Abner (said in reproach)"
+   },
+   "reason": "The incomparability formula is recorded as a ranking, as in 1Sam.21.9a and 1Sam.22.11a."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.26.17a",
+   "field": "claim",
+   "value": "David asks Saul why he pursues him, proposing that if YHWH has incited Saul an offering be accepted, but if men have, they are cursed before YHWH, for they have driven him out today from sharing in YHWH's inheritance, saying, \"Go, serve other gods\"; he asks that his blood not fall to the ground away from YHWH's presence.",
+   "reason": "The text quotes the men (לֵאמֹר לֵךְ עֲבֹד אֱלֹהִים אֲחֵרִים); the claim had softened this to \"as if\"."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.26.17a",
+   "ref": "1Sam.24.15",
+   "note": "יָצָא מֶלֶךְ יִשְׂרָאֵל ... פַּרְעֹשׁ אֶחָד (1 Sam 26:20 and 1 Sam 24:15): David as a single flea pursued by the king of Israel",
+   "reason": "The note quoted the phrase unpointed; it is now quoted as printed."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.27.1a",
+   "finding": "EX12: metaCandidate attributes \"Ikausu\" to the Ekron inscription.",
+   "reason": "The meta and metaCandidate fields are not settable through the ops format; the point is reported for the matrix thread."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.27.8a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "פֶּן־יַגִּדוּ עָלֵינוּ",
+     "gloss": "lest they report about us",
+     "class": "negative_purpose",
+     "who": "David"
+    }
+   ],
+   "reason": "The heb excerpt is now quoted pointed, verbatim from 27:11."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.27.8a",
+   "field": "divergence",
+   "value": "Ketiv והגרזי vs qere וְהַגִּזְרִי (Gizrites).",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.31.1a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "פֶּן־יָבוֹאוּ הָעֲרֵלִים הָאֵלֶּה",
+     "gloss": "lest these uncircumcised come",
+     "class": "negative_purpose",
+     "who": "Saul"
+    }
+   ],
+   "reason": "The heb excerpt is now quoted pointed, verbatim from 31:4."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.31.1a",
+   "field": "claim",
+   "value": "The narrator states that Israel fled before the Philistines on Mount Gilboa, Saul's sons Jonathan, Abinadab and Malchishua were killed, the archers found Saul and he was in great anguish because of them (וַיָּחֶל מְאֹד), and when his armour-bearer refused to kill him Saul fell on his own sword; the armour-bearer did likewise, and Saul, his three sons, his armour-bearer and his men all died that day.",
+   "reason": "וַיָּחֶל מְאֹד מֵהַמּוֹרִים states anguish or trembling because of the archers, not a wound."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.31.1a",
+   "finding": "EX14: 1 Sam 31:3 ENG \"an the archers\" for \"and\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.28.3a",
+   "ref": "1Sam.25.1",
+   "note": "וּשְׁמוּאֵל מֵת וַיִּסְפְּדוּ־לוֹ כָּל־יִשְׂרָאֵל וַיִּקְבְּרֻהוּ בָרָמָה (1 Sam 28:3) / וַיָּמָת שְׁמוּאֵל ... וַיִּסְפְּדוּ־לוֹ וַיִּקְבְּרֻהוּ בְּבֵיתוֹ בָּרָמָה (1 Sam 25:1): shared וַיִּסְפְּדוּ־לוֹ, וַיִּקְבְּרֻהוּ and בָרָמָה / בָּרָמָה, with root מות",
+   "reason": "The note quoted 28:3 unpointed as if it were the target's wording; both verses are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.28.3a",
+   "ref": "Lev.19.31",
+   "note": "הָאֹבוֹת וְאֶת־הַיִּדְּעֹנִים (1 Sam 28:3) / הָאֹבֹת וְאֶל־הַיִּדְּעֹנִים (Lev 19:31): the same pair of nouns",
+   "reason": "The note quoted the pair unpointed; both forms are now quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.28.3a",
+   "ref": "Deut.18.11",
+   "note": "הָאֹבוֹת וְאֶת־הַיִּדְּעֹנִים (1 Sam 28:3) / אוֹב וְיִדְּעֹנִי (Deut 18:11): the same pair of nouns",
+   "reason": "The note quoted the pair unpointed; both forms are now quoted as printed."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Sam.28.8a",
+   "ref": "1Sam.15.27",
+   "reason": "The link rests on the single word מְעִיל and the text draws no connection to 15:27."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.28.8a",
+   "field": "divergence",
+   "value": "Ketiv קסומי vs qere קָסֳמִי.",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.29.1a",
+   "ref": "1Sam.18.7",
+   "note": "הִכָּה שָׁאוּל בַּאֲלָפָיו וְדָוִד ברבבתו (1 Sam 29:5) / הִכָּה שָׁאוּל באלפו וְדָוִד בְּרִבְבֹתָיו (1 Sam 18:7): the same song, with written and read forms distributed differently",
+   "reason": "The note quoted the qere forms, which stand in neither verse together; each verse is now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.29.1a",
+   "field": "divergence",
+   "value": "Ketiv ברבבתו vs qere בְּרִבְבֹתָיו (29:5).",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.30.7a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": null
+   },
+   "reason": "In 30:8 YHWH answers David directly (וַיֹּאמֶר לוֹ); the ephod inquiry is typed without a mediator, as in 1Sam.23.1a and 1Sam.23.9a."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.30.21a",
+   "finding": "Doubtful link 1Sam.30.21a -> Num.31.27: חצה.",
+   "reason": "The link was already removed in the major pass; no op is needed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.30.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "some of David's men",
+     "ref": "1Sam.30.22",
+     "note": "every evil and worthless man (כָּל־אִישׁ־רָע וּבְלִיַּעַל)"
+    }
+   ],
+   "reason": "The quoted phrase is now pointed, verbatim from 30:22."
+  }
+ ],
+ "unitemised": []
+}

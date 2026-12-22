@@ -1,0 +1,2771 @@
+{
+ "batch": "r06",
+ "complete": true,
+ "passages": {
+  "Isa.2.5a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 2.6 the Masoretic Text reads כִּי מָלְאוּ מִקֶּדֶם ('for they are full from the east'), a clause without an expressed object of what they are full of. Brenton's Septuagint reads ὅτι ἐνεπλήσθη ὡς τὸ ἀπʼ ἀρχῆς ἡ χώρα αὐτῶν κληδονισμῶν ('because their land is filled, as at the beginning, with divinations'): it supplies a subject ('their land') and an object ('divinations'), and takes מִקֶּדֶם temporally ('from of old') rather than as 'from the east'; it also reads 'the house of Israel' for בֵּית יַעֲקֹב and 'he has forsaken his people' in the third person. The Septuagint contains both 2.9b (καὶ οὐ μὴ ἀνήσω αὐτούς, 'and I will not pardon them', for MT וְאַל־תִּשָּׂא לָהֶם, 'and do not forgive them') and 2.10, so the omission of 2.9b-10 attributed to 1QIsa-a is not shared by the Septuagint. The reading of 1QIsa-a at 2.6 and its reported lack of 2.9b-10 could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי מָלְאוּ מִקֶּדֶם … וְאַל־תִּשָּׂא לָהֶם (2.9b) … בּוֹא בַצּוּר (2.10)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι ἐνεπλήσθη ὡς τὸ ἀπʼ ἀρχῆς ἡ χώρα αὐτῶν κληδονισμῶν … καὶ οὐ μὴ ἀνήσω αὐτούς … Καὶ νῦν εἰσέλθετε εἰς τὰς πέτρας",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of Isaiah 2.6-10 were compared, confirming that the Septuagint supplies 'their land' and 'divinations' at 2.6 and contains 2.9b-10; the 1QIsa-a claims remain unchecked."
+  },
+  "Isa.2.19a": {
+   "status": "verified with sources",
+   "divergence": "Isaiah 2.22 in the Masoretic Text reads חִדְלוּ לָכֶם מִן־הָאָדָם אֲשֶׁר נְשָׁמָה בְּאַפּוֹ כִּי־בַמֶּה נֶחְשָׁב הוּא ('cease from man, who has breath in his nostrils, for in what is he to be reckoned?'). Brenton's Septuagint has no text at 2.22: the verse slot is empty, the chapter ending with 2.21 (ὅταν ἀναστῇ θραῦσαι τὴν γῆν, 'when he shall arise to strike terribly the earth'), and the wording of 2.22 does not occur elsewhere in Brenton's Isaiah. The verse is therefore absent from the Septuagint as printed by Brenton.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חִדְלוּ לָכֶם מִן־הָאָדָם אֲשֶׁר נְשָׁמָה בְּאַפּוֹ כִּי־בַמֶּה נֶחְשָׁב הוּא",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "(verse absent; 2.21 ends ὅταν ἀναστῇ θραῦσαι τὴν γῆν)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and Brenton's Septuagint were compared at Isaiah 2.22, confirming that the verse is present in the former and absent from the latter."
+  },
+  "Isa.3.13a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 3.15 the Westminster Leningrad Codex prints the consonants מלכם without vowels, the mark in this edition of a ketiv (written form) whose vocalization belongs to a different qere (read form); the qere, reported as מַה־לָּכֶם ('what do you mean'), is not reproduced in the local text. Read as written, מלכם would be one word ('your king'). The Septuagint reads Τί ὑμεῖς ἀδικεῖτε τὸν λαόν μου ('why do you wrong my people'), which supports the two-word reading מַה־לָּכֶם, and the English translation held with the Masoretic Text likewise renders 'What mean ye'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מלכם (ketiv, unpointed); qere מַה־לָּכֶם not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Τί ὑμεῖς ἀδικεῖτε",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv מלכם was confirmed in the Westminster Leningrad Codex at Isaiah 3.15, and the Septuagint's Τί ὑμεῖς was found to support the qere 'what do you mean'."
+  },
+  "Isa.3.16a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 3.16 the Westminster Leningrad Codex prints נטוות unpointed, marking a ketiv; the qere נְטוּיוֹת ('outstretched', feminine plural passive participle) is not reproduced in the local text. The Septuagint renders the phrase ὑψηλῷ τραχήλῳ ('with a lofty neck'), which agrees in sense with 'outstretched of neck' and does not distinguish between the two spellings.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נטוות גָּרוֹן (ketiv, unpointed); qere נְטוּיוֹת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὑψηλῷ τραχήλῳ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv נטוות was confirmed in the Westminster Leningrad Codex at Isaiah 3.16; the Septuagint agrees in sense and cannot decide between ketiv and qere."
+  },
+  "Isa.3.24a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 3.24 the Masoretic Text ends with the clause כִּי־תַחַת יֹפִי ('for instead of beauty'), whose first noun is generally taken as כִּי ('branding'), so that no further noun follows; the English translation held with the Masoretic Text renders 'branding instead of beauty'. Brenton's Septuagint has no equivalent of this final clause: its verse ends with περιζώσῃ σάκκον ('you shall gird yourself with sackcloth'). The reported addition of בושת ('shame') in 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי־תַחַת יֹפִי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "(clause absent; verse ends περιζώσῃ σάκκον)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic wording and the Septuagint's lack of the final clause were confirmed at Isaiah 3.24, but the note's central claim about 1QIsa-a rests on a witness not available here."
+  },
+  "Isa.5.11a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 5.17 the Masoretic Text reads וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵלוּ ('and sojourners will eat the ruins of the fat ones'). Brenton's Septuagint reads καὶ τὰς ἐρήμους τῶν ἀπειλημμένων ἄρνες φάγονται ('and lambs shall feed on the waste places of them that are taken away'), rendering 'lambs' where the Masoretic Text has גָּרִים, consistent with a Hebrew text כָּרִים. The Septuagint also differs in the first half of the verse, reading οἱ διηρπασμένοι ὡς ταῦροι ('those that were spoiled, as bulls') for MT כְבָשִׂים כְּדָבְרָם ('lambs as in their pasture').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְרָעוּ כְבָשִׂים כְּדָבְרָם וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵלוּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ βοσκηθήσονται οἱ διηρπασμένοι ὡς ταῦροι, καὶ τὰς ἐρήμους τῶν ἀπειλημμένων ἄρνες φάγονται",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of Isaiah 5.17 were compared, confirming the Septuagint's 'lambs' (ἄρνες) for MT גָּרִים and noting a further difference in the first clause."
+  },
+  "Isa.5.26a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 5.29 the Westminster Leningrad Codex prints ושאג unpointed, marking a ketiv (consonantally 'and he roars' or 'and they roar'); the qere, reported as יִשְׁאַג ('he roars', without the conjunction), is not reproduced in the local text. Brenton's Septuagint paraphrases the line (Ὀργιῶσιν ὡς λέοντες, καὶ παρέστηκαν ὡς σκύμνοι λέοντος, 'they rage as lions and draw near as lion's whelps') and gives no clear evidence for either form.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ושאג כַּכְּפִירִים (ketiv, unpointed); qere יִשְׁאַג not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ παρέστηκαν ὡς σκύμνοι λέοντος",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ושאג was confirmed at Isaiah 5.29 in the Westminster Leningrad Codex; the Septuagint does not bear on the ketiv-qere choice."
+  },
+  "Isa.6.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 6.3 the Masoretic Text reads קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ ('holy, holy, holy') and Brenton's Septuagint agrees with the threefold form, ἅγιος ἅγιος ἅγιος. The reported twofold reading קדוש קדוש in 1QIsa-a could not be checked here; neither available witness shows it.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἅγιος ἅγιος ἅγιος",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and the Septuagint were both found to read the threefold 'holy' at Isaiah 6.3; the reported twofold reading of 1QIsa-a rests on a witness not available here."
+  },
+  "Isa.6.8a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 6.9-10 the Masoretic Text gives imperatives: שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ ('hear indeed, but do not understand') and הַשְׁמֵן לֵב־הָעָם הַזֶּה וְאָזְנָיו הַכְבֵּד וְעֵינָיו הָשַׁע ('make the heart of this people fat, make its ears heavy, shut its eyes'). Brenton's Septuagint has future indicatives in 6.9 (ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε, 'you will hear indeed and will not understand') and past indicatives in 6.10 (Ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου … τοὺς ὀφθαλμοὺς ἐκάμμυσαν, 'for the heart of this people has grown dull … they have closed their eyes'), so that the prophet's commission becomes a description of the people's state; it ends καὶ ἰάσομαι αὐτούς ('and I should heal them') for MT וְרָפָא לוֹ ('and one heal it').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שִׁמְעוּ שָׁמוֹעַ … הַשְׁמֵן לֵב־הָעָם הַזֶּה … וְרָפָא לוֹ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀκοῇ ἀκούσετε … Ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου … καὶ ἰάσομαι αὐτούς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of Isaiah 6.9-10 were compared, confirming that the Septuagint renders the imperatives as indicatives, with the further difference 'and I should heal them' noted."
+  },
+  "Isa.6.11a": {
+   "status": "verified with sources",
+   "divergence": "Isaiah 6.13 in the Masoretic Text ends אֲשֶׁר בְּשַׁלֶּכֶת מַצֶּבֶת בָּם זֶרַע קֹדֶשׁ מַצַּבְתָּהּ ('whose stump remains when they are felled; the holy seed is its stump'). Brenton's Septuagint ends ὡς βάλανος ὅταν ἐκπέσῃ ἐκ τῆς θήκης αὐτῆς ('as an acorn when it falls out of its husk') and has no equivalent of זֶרַע קֹדֶשׁ מַצַּבְתָּהּ ('the holy seed is its stump'). The variant wording reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מַצֶּבֶת בָּם זֶרַע קֹדֶשׁ מַצַּבְתָּהּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὡς βάλανος ὅταν ἐκπέσῃ ἐκ τῆς θήκης αὐτῆς (no equivalent of 'holy seed')",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The absence of 'the holy seed is its stump' from Brenton's Septuagint at Isaiah 6.13 was confirmed; the 1QIsa-a wording remains unchecked."
+  },
+  "Isa.7.10a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 7.11 the Masoretic Text is vocalized הַעְמֵק שְׁאָלָה ('make it deep, ask'), שְׁאָלָה being pointed as the lengthened imperative of שָׁאַל ('ask'); the same consonants could be vocalized שְׁאֹלָה ('to Sheol'), which would pair with לְמָעְלָה ('to the height above'). This is a possible alternative vocalization of the consonantal text, not a reading attested in the local witnesses. Brenton's Septuagint renders εἰς βάθος, ἢ εἰς ὕψος ('in the depth or in the height'), which gives no separate equivalent for a second 'ask' and is compatible with, though not proof of, a locative understanding of the word.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַעְמֵק שְׁאָלָה אוֹ הַגְבֵּהַּ לְמָעְלָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς βάθος, ἢ εἰς ὕψος",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic vocalization שְׁאָלָה ('ask') at Isaiah 7.11 was confirmed, the alternative 'to Sheol' was restated as a possible revocalization, and the Septuagint's 'in the depth or in the height' was recorded as compatible with it."
+  },
+  "Isa.7.14a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 7.14 the Masoretic Text reads הִנֵּה הָעַלְמָה הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת שְׁמוֹ ('behold, the young woman is pregnant and bearing a son, and she will call his name'). Brenton's Septuagint reads ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται … καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἐμμανουήλ ('behold, the virgin shall conceive … and you shall call his name Immanuel'): it renders הָעַלְמָה by ἡ παρθένος, puts the conception in the future, and has the second person singular καλέσεις ('you shall call') for MT וְקָרָאת ('she will call', or archaic 'you will call'). The reading וקרא ('he/one will call') reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הָעַלְמָה הָרָה … וְקָרָאת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἡ παρθένος ἐν γαστρὶ λήψεται … καλέσεις",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's παρθένος for הָעַלְמָה at Isaiah 7.14 was confirmed and its second-person καλέσεις was added; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.8.23a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 9.2 (Hebrew numbering) the Westminster Leningrad Codex prints הִרְבִּיתָ הַגּוֹי לא הִגְדַּלְתָּ הַשִּׂמְחָה with לא unpointed, marking a ketiv ('you have multiplied the nation, you have not increased the joy'); the qere לוֹ ('you have increased its joy') is not reproduced in the local text, but the English translation held with the Masoretic Text follows it ('Thou hast increased their joy'). Brenton's Septuagint (Τὸ πλεῖστον τοῦ λαοῦ, ὃ κατήγαγες ἐν εὐφροσύνῃ σου, 'the multitude of the people which you have brought down in your joy') contains no negative. The numbering note is correct: Hebrew 8.23 is 9.1 in English Bibles and Hebrew 9.1-6 is English 9.2-7; Brenton's Septuagint keys follow the Hebrew division here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לא הִגְדַּלְתָּ הַשִּׂמְחָה (ketiv, unpointed); qere לוֹ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Τὸ πλεῖστον τοῦ λαοῦ, ὃ κατήγαγες ἐν εὐφροσύνῃ σου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv לא at Isaiah 9.2 was confirmed in the Westminster Leningrad Codex, the Septuagint was found to lack any negative, and the versification note was confirmed."
+  },
+  "Isa.9.5a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 9.6 (Hebrew numbering) the Westminster Leningrad Codex reads לםרבה with a final mem in the middle of the word, unpointed; the word is read לְמַרְבֵּה ('to the increase of'). Brenton's Septuagint renders the clause Μεγάλη ἡ ἀρχὴ αὐτοῦ ('great is his government'). In 9.5 the Masoretic Text gives the names פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַד שַׂר־שָׁלוֹם ('Wonder-Counsellor, Mighty God, Father-of-Eternity, Prince-of-Peace'); Brenton's Septuagint reads instead καλεῖται τὸ ὄνομα αὐτοῦ, Μεγάλης βουλῆς ἄγγελος· ἄξω γὰρ εἰρήνην ἐπὶ τοὺς ἄρχοντας, καὶ ὑγίειαν αὐτῷ ('his name is called Messenger of great counsel; for I will bring peace upon the princes, and health to him').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַד שַׂר־שָׁלוֹם … לםרבה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Μεγάλης βουλῆς ἄγγελος· ἄξω γὰρ εἰρήνην ἐπὶ τοὺς ἄρχοντας … Μεγάλη ἡ ἀρχὴ αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The mid-word final mem in לםרבה at Isaiah 9.6 and the Septuagint's 'Messenger of great counsel' at 9.5 were both confirmed, and the Septuagint's further clause was added."
+  },
+  "Isa.10.5a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 10.6 the Westminster Leningrad Codex prints ולשימו unpointed, marking a ketiv (a plene spelling with yod); the qere וּלְשׂוּמוֹ ('and to make him/it', infinitive with suffix) is not reproduced in the local text. Brenton's Septuagint renders the clause καὶ καταπατεῖν τὰς πόλεις, καὶ θεῖναι αὐτὰς εἰς κονιορτόν ('to trample the cities and to make them dust'), using the infinitive θεῖναι ('to set, make'), which agrees with the sense of either spelling.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ולשימו מִרְמָס (ketiv, unpointed); qere וּלְשׂוּמוֹ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ θεῖναι αὐτὰς εἰς κονιορτόν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ולשימו at Isaiah 10.6 was confirmed in the Westminster Leningrad Codex; the Septuagint agrees in sense and does not distinguish the spellings."
+  },
+  "Isa.10.12a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 10.13 the Westminster Leningrad Codex prints ועתידתיהם unpointed, marking a ketiv; the qere וַעֲתוּדֹתֵיהֶם ('and their stores, their treasures') is not reproduced in the local text, while the English translation held with the Masoretic Text renders 'their treasures'. Brenton's Septuagint renders καὶ τὴν ἰσχὺν αὐτῶν προνομεύσω ('and I will spoil their strength'), which does not distinguish the two spellings.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ועתידתיהם שׁוֹשֵׂתִי (ketiv, unpointed); qere וַעֲתוּדֹתֵיהֶם not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ τὴν ἰσχὺν αὐτῶν προνομεύσω",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ועתידתיהם at Isaiah 10.13 was confirmed in the Westminster Leningrad Codex; the Septuagint's 'their strength' does not bear on the ketiv-qere choice."
+  },
+  "Isa.10.28a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 10.32 the Westminster Leningrad Codex reads הַר בית־צִיּוֹן with בית unpointed, marking a ketiv ('mount of the house of Zion'); the qere בַּת־צִיּוֹן ('the daughter of Zion') is not reproduced in the local text. Brenton's Septuagint reads τὸ ὄρος τὴν θυγατέρα Σιών ('the mountain, the daughter of Zion'), and the English translation held with the Masoretic Text renders 'the daughter of Zion'; both agree with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַר בית־צִיּוֹן (ketiv, unpointed); qere בַּת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸ ὄρος τὴν θυγατέρα Σιών",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv בית at Isaiah 10.32 was confirmed, and the Septuagint's θυγατέρα Σιών was found to agree with the qere 'daughter of Zion'."
+  },
+  "Isa.11.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 11.2-3 the Masoretic Text names six qualities in 11.2, ending רוּחַ דַּעַת וְיִרְאַת יְהוָה ('a spirit of knowledge and of the fear of YHWH'), and 11.3 begins וַהֲרִיחוֹ בְּיִרְאַת יְהוָה ('and his delight is in the fear of YHWH'). Brenton's Septuagint ends 11.2 with πνεῦμα γνώσεως καὶ εὐσεβείας ('a spirit of knowledge and piety'), rendering the first יִרְאַת יְהוָה by εὐσέβεια, and continues in 11.3 ἐμπλήσει αὐτὸν πνεῦμα φόβου Θεοῦ ('the spirit of the fear of God shall fill him'), rendering the second. The Septuagint thus names seven qualities (wisdom, understanding, counsel, strength, knowledge, piety, fear of God); it does not add a word to 11.2 but distributes the Hebrew's two references to 'the fear of YHWH' as 'piety' and 'fear of God'. It also reads πνεῦμα τοῦ Θεοῦ ('the spirit of God') for רוּחַ יְהוָה.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "רוּחַ דַּעַת וְיִרְאַת יְהוָה וַהֲרִיחוֹ בְּיִרְאַת יְהוָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πνεύμα γνώσεως καὶ εὐσεβείας· ἐμπλήσει αὐτὸν, πνεῦμα φόβου Θεοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's εὐσέβεια at Isaiah 11.2 was confirmed, and the note was corrected to show that it renders the Hebrew 'fear of YHWH' while 11.3 supplies 'fear of God', rather than being a simple addition."
+  },
+  "Isa.12.4a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 12.5 the Westminster Leningrad Codex prints מידעת unpointed, marking a ketiv (a Pual participle, 'made known'); the qere מוּדַעַת (Hophal participle, 'made known') is not reproduced in the local text, and the English translation held with the Masoretic Text renders 'this is made known'. Brenton's Septuagint reads the imperative ἀναγγείλατε ταῦτα ('declare this'), which matches neither participle exactly and does not decide between them.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מידעת זֹאת (ketiv, unpointed); qere מוּדַעַת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀναγγείλατε ταῦτα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv מידעת at Isaiah 12.5 was confirmed in the Westminster Leningrad Codex, and the Septuagint's imperative was recorded as not bearing on the ketiv-qere choice."
+  },
+  "Isa.13.14a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 13.16 the Westminster Leningrad Codex prints תשגלנה unpointed, marking a ketiv ('they will be violated'); the qere תִּשָּׁכַבְנָה ('they will be lain with'), a euphemistic substitute, is not reproduced in the local text. Brenton's Septuagint renders καὶ τὰς γυναῖκας αὐτῶν ἕξουσιν ('and they shall take their wives'), itself a restrained rendering that does not decide between the forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּנְשֵׁיהֶם תשגלנה (ketiv, unpointed); qere תִּשָּׁכַבְנָה not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ τὰς γυναῖκας αὐτῶν ἕξουσιν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv תשגלנה at Isaiah 13.16 was confirmed in the Westminster Leningrad Codex; the Septuagint's euphemistic rendering does not decide the ketiv-qere choice."
+  },
+  "Isa.14.3a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 14.4 the Masoretic Text reads שָׁבְתָה מַדְהֵבָה, a word of uncertain meaning, rendered in the English translation held with the Masoretic Text as 'the exactress of gold'. Brenton's Septuagint reads ἀναπέπαυται ὁ ἐπισπουδαστής ('the taskmaster, the one who urges on, has ceased'), a rendering of the sense that is compatible with a Hebrew מרהבה ('onslaught, oppression') but does not prove it. The reading מרהבה reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שָׁבְתָה מַדְהֵבָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀναπέπαυται ὁ ἐπισπουδαστής",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic מַדְהֵבָה at Isaiah 14.4 and the Septuagint's ἐπισπουδαστής were confirmed, but the reported 1QIsa-a reading מרהבה rests on a witness not available here and the Septuagint alone does not establish it."
+  },
+  "Isa.15.5a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 15.9 the Masoretic Text twice reads דִּימוֹן (Dimon): כִּי מֵי דִימוֹן מָלְאוּ דָם כִּי־אָשִׁית עַל־דִּימוֹן נוֹסָפוֹת. Brenton's Septuagint agrees with the Masoretic Text on the name, reading Δειμών twice, but differs elsewhere in the verse: it has Ἄραβας ('Arabians') for נוֹסָפוֹת ('more') and Ἀριήλ ('Ariel') where the Masoretic Text has אַרְיֵה ('a lion'). The reading דיבון (Dibon) reported for 1QIsa-a and the Vulgate could not be checked here; neither available witness shows it.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מֵי דִימוֹן … עַל־דִּימוֹן",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Τὸ δὲ ὕδωρ τὸ Δειμὼν … ἐπὶ Δειμὼν",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Vulgate",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and the Septuagint were both found to read Dimon at Isaiah 15.9; the reported Dibon of 1QIsa-a and the Vulgate rests on witnesses not available here."
+  },
+  "Isa.16.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 16.3 the Westminster Leningrad Codex prints הביאו unpointed, marking a ketiv (masculine plural imperative, 'bring'); the qere הָבִיאִי (feminine singular imperative), which agrees with the following feminine singular imperatives שִׁיתִי and סַתְּרִי, is not reproduced in the local text. Brenton's Septuagint begins the verse with the singular imperative βουλεύου ('take counsel'), which agrees in number with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הביאו עֵצָה (ketiv, unpointed); qere הָבִיאִי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "βουλεύου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv הביאו at Isaiah 16.3 was confirmed, and the Septuagint's singular βουλεύου was found to agree in number with the qere."
+  },
+  "Isa.17.7a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 17.9 the Masoretic Text reads כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר ('like the deserted places of the wood and the hilltop'). Brenton's Septuagint reads ὃν τρόπον κατέλιπον οἱ Ἀμοῤῥαῖοι καὶ οἱ Εὐαῖοι ('as the Amorites and the Hivites deserted [theirs]'), naming two peoples where the Masoretic Text has two landscape terms; it also reads αἱ πόλεις σου ('your cities') for עָרֵי מָעֻזּוֹ ('his strong cities').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν τρόπον κατέλιπον οἱ Ἀμοῤῥαῖοι καὶ οἱ Εὐαῖοι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'the Amorites and the Hivites' for MT הַחֹרֶשׁ וְהָאָמִיר at Isaiah 17.9 was confirmed."
+  },
+  "Isa.18.4a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 18.4 the Westminster Leningrad Codex prints אשקוטה unpointed, marking a ketiv; the qere אֶשְׁקֳטָה ('I will be quiet') is not reproduced in the local text. Brenton's Septuagint paraphrases (ἀσφάλεια ἔσται ἐν τῇ ἐμῇ πόλει, 'there shall be security in my city') and does not bear on the spelling. In 18.7 the Masoretic Text reads יוּבַל־שַׁי לַיהוָה צְבָאוֹת עַם מְמֻשָּׁךְ ('a gift will be brought to YHWH of hosts, a people tall'), without a preposition, and then וּמֵעַם נוֹרָא ('and from a people feared'). Brenton's Septuagint reads ἐκ λαοῦ τεθλιμμένου καὶ τετιλμένου, καὶ ἀπὸ λαοῦ μεγάλου ('from a people afflicted and peeled, and from a people great'), with 'from' before the first people as well. The reading reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אשקוטה (ketiv, unpointed) … עַם מְמֻשָּׁךְ וּמוֹרָט וּמֵעַם נוֹרָא",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐκ λαοῦ τεθλιμμένου καὶ τετιλμένου, καὶ ἀπὸ λαοῦ μεγάλου",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv אשקוטה at Isaiah 18.4 and the Septuagint's 'from a people' (ἐκ λαοῦ) against MT עַם at 18.7 were confirmed; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.19.18a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 19.18 the Masoretic Text reads עִיר הַהֶרֶס יֵאָמֵר לְאֶחָת ('one will be called City of Destruction'). Brenton's Septuagint reads πόλις ἀσεδὲκ κληθήσεται ἡ μία πόλις ('one city shall be called the city of Asedek'), a transliteration that corresponds to Hebrew הַצֶּדֶק ('of righteousness'). The reading הַחֶרֶס ('of the sun') reported for 1QIsa-a and some Hebrew manuscripts could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עִיר הַהֶרֶס",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πόλις ἀσεδὲκ",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Medieval Hebrew manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic הַהֶרֶס and the Septuagint's ἀσεδέκ at Isaiah 19.18 were confirmed; the reported reading 'of the sun' rests on witnesses not available here."
+  },
+  "Isa.19.23a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 19.25 the Masoretic Text reads בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל ('Blessed be my people Egypt, and the work of my hands Assyria, and my inheritance Israel'). Brenton's Septuagint reads εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ, καὶ ὁ ἐν Ἀσσυρίοις, καὶ ἡ κληρονομία μου Ἰσραήλ ('Blessed be my people that is in Egypt, and that is among the Assyrians, and Israel my inheritance'): Egypt and Assyria become the places where God's people live, and 'the work of my hands' has no equivalent.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ, καὶ ὁ ἐν Ἀσσυρίοις",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'my people that is in Egypt … among the Assyrians' at Isaiah 19.25 was confirmed against the Masoretic Text, and its lack of 'the work of my hands' was added."
+  },
+  "Isa.21.6a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 21.8 the Masoretic Text reads וַיִּקְרָא אַרְיֵה עַל־מִצְפֶּה ('and he cried, a lion: upon the watchtower'). Brenton's Septuagint reads καὶ κάλεσον Οὐρίαν εἰς τὴν σκοπιάν ('and call Urias to the watchtower'), a proper name that may reflect a reading of the consonants of אַרְיֵה but does not show the reading הראה ('the seer'). The reading הראה reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּקְרָא אַרְיֵה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ κάλεσον Οὐρίαν",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic אַרְיֵה and the Septuagint's Οὐρίαν at Isaiah 21.8 were confirmed, but the reported 1QIsa-a reading 'the seer' rests on a witness not available here."
+  },
+  "Isa.21.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 21.16 the Masoretic Text reads בְּעוֹד שָׁנָה כִּשְׁנֵי שָׂכִיר ('within a year, like the years of a hired worker'), and Brenton's Septuagint agrees in the number, reading ἔτι ἐνιαυτὸς ὡς ἐνιαυτὸς μισθωτοῦ ('yet a year, as the year of a hireling'). The reading 'three years' reported for 1QIsa-a could not be checked here; neither available witness shows it.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּעוֹד שָׁנָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἔτι ἐνιαυτὸς",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and the Septuagint were both found to read 'a year' at Isaiah 21.16; the reported 'three years' of 1QIsa-a rests on a witness not available here."
+  },
+  "Isa.23.10a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 23.12 the Westminster Leningrad Codex prints כתיים unpointed, marking a ketiv (a gentilic spelling, 'Kittites'); the qere כִּתִּים (Kittim) is not reproduced in the local text. Brenton's Septuagint reads εἰς Κιτιεῖς ('to the Kittians'), and the English translation held with the Masoretic Text renders 'Kittim'; both refer to Cyprus and do not distinguish sharply between the spellings.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כתיים (ketiv, unpointed); qere כִּתִּים not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς Κιτιεῖς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv כתיים at Isaiah 23.12 was confirmed in the Westminster Leningrad Codex, with the Septuagint's Κιτιεῖς recorded."
+  },
+  "Isa.23.13a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 23.13 the Westminster Leningrad Codex prints הֵקִימוּ בחיניו with בחיניו unpointed, marking a ketiv; the qere בַּחוּנָיו ('its siege towers') is not reproduced in the local text. Brenton's Septuagint gives a much shorter verse (Καὶ εἰς γῆν Χαλδαίων, καὶ αὕτη ἠρήμωται ἀπὸ τῶν Ἀσσυρίων, ὅτι ὁ τοῖχος αὐτῆς πέπτωκεν, 'and to the land of the Chaldeans: this too is laid waste by the Assyrians, for her wall has fallen') with no equivalent of the clause containing בחיניו.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הֵקִימוּ בחיניו (ketiv, unpointed); qere בַּחוּנָיו not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι ὁ τοῖχος αὐτῆς πέπτωκεν (no equivalent of the clause)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv בחיניו at Isaiah 23.13 was confirmed in the Westminster Leningrad Codex, and the Septuagint was found to lack the clause."
+  },
+  "Isa.25.9a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 25.10 the Westminster Leningrad Codex prints כְּהִדּוּשׁ מַתְבֵּן במי מַדְמֵנָה with במי unpointed, marking a ketiv ('in the waters of a dung-pit'); the qere בְּמוֹ ('in') is not reproduced in the local text. Brenton's Septuagint renders the simile differently, ὃν τρόπον πατοῦσιν ἅλωνα ἐν ἁμάξαις ('as they tread the threshing-floor with wagons'), and does not bear on the choice.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "במי מַדְמֵנָה (ketiv, unpointed); qere בְּמוֹ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν τρόπον πατοῦσιν ἅλωνα ἐν ἁμάξαις",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv במי at Isaiah 25.10 was confirmed in the Westminster Leningrad Codex; the Septuagint's different simile does not decide the ketiv-qere choice."
+  },
+  "Isa.26.20a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 26.20 the Westminster Leningrad Codex prints two unpointed ketiv forms: וּסְגֹר דלתיך ('shut your doors', plural) and עַד־יעבור־זָעַם ('until the indignation passes'); the qere forms דְּלָתְךָ ('your door', singular) and יַעֲבָר are not reproduced in the local text. Brenton's Septuagint reads ἀπόκλεισον τὴν θύραν σου ('shut your door', singular), agreeing in number with the qere, and ἕως ἂν παρέλθῃ ἡ ὀργὴ Κυρίου ('until the anger of the Lord has passed'), which adds 'of the Lord'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דלתיך … יעבור (ketiv, unpointed); qere דְּלָתְךָ, יַעֲבָר not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπόκλεισον τὴν θύραν σου … ἕως ἂν παρέλθῃ ἡ ὀργὴ Κυρίου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 26.20 were confirmed in the Westminster Leningrad Codex, and the Septuagint's singular 'your door' was found to agree with the qere."
+  },
+  "Isa.28.14a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 28.15 the Westminster Leningrad Codex prints two unpointed ketiv forms: שיט שׁוֹטֵף ('the overflowing scourge') and כִּי־עבר לֹא יְבוֹאֵנוּ ('when it passes, it will not reach us'); the qere forms שׁוֹט and יַעֲבֹר are not reproduced in the local text. Brenton's Septuagint renders καταιγὶς φερομένη ἐὰν παρέλθῃ ('if the rushing storm should pass'), whose subjunctive agrees in sense with the imperfect of the qere; it also reverses the order of death and Sheol (μετὰ τοῦ ᾅδου … μετὰ τοῦ θανάτου).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שיט שׁוֹטֵף כִּי־עבר (ketiv, unpointed); qere שׁוֹט, יַעֲבֹר not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καταιγὶς φερομένη ἐὰν παρέλθῃ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 28.15 were confirmed in the Westminster Leningrad Codex; the Septuagint agrees in sense and does not distinguish the spellings."
+  },
+  "Isa.28.16a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 28.16 the Masoretic Text reads הַמַּאֲמִין לֹא יָחִישׁ ('the one who trusts will not hasten'). Brenton's Septuagint reads καὶ ὁ πιστεύων οὐ μὴ καταισχυνθῇ ('and the one who believes shall not be put to shame'). Brenton's Greek has no ἐπʼ αὐτῷ ('in him'); the words 'on him' occur only in the accompanying English translation. The Septuagint also describes the stone differently (λίθον πολυτελῆ, ἐκλεκτὸν, ἀκρογωνιαῖον, ἔντιμον, 'a costly stone, choice, a cornerstone, precious').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַמַּאֲמִין לֹא יָחִישׁ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ πιστεύων οὐ μὴ καταισχυνθῇ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'shall not be put to shame' for MT לֹא יָחִישׁ at Isaiah 28.16 was confirmed, and the absence of 'in him' from Brenton's Greek was noted."
+  },
+  "Isa.29.9a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 29.11 the Westminster Leningrad Codex prints אֶל־יוֹדֵעַ הספר with הספר unpointed, marking a ketiv ('one who knows the writing', with the article); the qere סֵפֶר (without the article) is not reproduced in the local text. Brenton's Septuagint renders ἀνθρώπῳ ἐπισταμένῳ γράμματα ('to a man who knows letters'), without an article, which is compatible with the qere but does not decide the matter.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יוֹדֵעַ הספר (ketiv, unpointed); qere סֵפֶר not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀνθρώπῳ ἐπισταμένῳ γράμματα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv הספר in the second occurrence at Isaiah 29.11 was confirmed in the Westminster Leningrad Codex; the Septuagint's anarthrous γράμματα is compatible with the qere."
+  },
+  "Isa.29.13a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 29.13b the Masoretic Text reads וַתְּהִי יִרְאָתָם אֹתִי מִצְוַת אֲנָשִׁים מְלֻמָּדָה ('and their fear of me is a commandment of men learned by rote'). Brenton's Septuagint reads μάτην δὲ σέβονταί με, διδάσκοντες ἐντάλματα ἀνθρώπων καὶ διδασκαλίας ('but in vain do they worship me, teaching the commandments and doctrines of men'), which adds 'in vain' and 'and doctrines' and makes the people the teachers.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַתְּהִי יִרְאָתָם אֹתִי מִצְוַת אֲנָשִׁים מְלֻמָּדָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "μάτην δὲ σέβονταί με, διδάσκοντες ἐντάλματα ἀνθρώπων καὶ διδασκαλίας",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'in vain do they worship me, teaching commandments of men' at Isaiah 29.13 was confirmed, with its further words 'and doctrines' added."
+  },
+  "Isa.30.3a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 30.5 the Westminster Leningrad Codex prints כֹּל הבאיש with הבאיש unpointed, marking a ketiv (consonantally 'made to stink'); the qere הֹבִישׁ ('has been put to shame') is not reproduced in the local text, while the English translation held with the Masoretic Text renders 'they shall all be ashamed'. Brenton's Septuagint reads Μάτην κοπιάσουσι πρὸς λαόν ('in vain shall they labour toward a people'), which does not bear on the choice.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כֹּל הבאיש (ketiv, unpointed); qere הֹבִישׁ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Μάτην κοπιάσουσι πρὸς λαὸν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv הבאיש at Isaiah 30.5 was confirmed in the Westminster Leningrad Codex; the Septuagint's rendering does not decide the ketiv-qere choice."
+  },
+  "Isa.30.8a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 30.8 the Masoretic Text is vocalized לְיוֹם אַחֲרוֹן לָעַד עַד־עוֹלָם ('for a later day, for ever, for all time'), taking לָעַד as 'for ever'. The consonants לעד also permit the vocalization לְעֵד ('for a witness'); this is an alternative reading of the consonantal text, not a reading attested in the local witnesses. Brenton's Septuagint reads ὅτι ἔσται εἰς ἡμέρας ταῦτα καιρῷ, καὶ ἕως εἰς τὸν αἰῶνα ('for these things shall be for days to come, and even for ever'), which has no word for 'witness' and so does not support the alternative.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְיוֹם אַחֲרוֹן לָעַד עַד־עוֹלָם",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι ἔσται εἰς ἡμέρας ταῦτα καιρῷ, καὶ ἕως εἰς τὸν αἰῶνα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic vocalization לָעַד ('for ever') at Isaiah 30.8 was confirmed, the reading 'for a witness' was restated as a revocalization, and the Septuagint was found not to support it."
+  },
+  "Isa.30.31a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints two unpointed ketiv forms in this passage: in Isaiah 30.32 נִלְחַם־בה ('he fights against her/it'), with qere בָּם ('against them'), and in 30.33 תָּפְתֶּה גַּם־הוא ('Topheth, it also', masculine pronoun), with qere הִיא (feminine). The qere forms are not reproduced in the local text. Brenton's Septuagint renders both verses freely (πολεμήσουσιν αὐτὸν ἐκ μεταβολῆς, 'they shall war against him in turn'; Σὺ γὰρ πρὸ ἡμερῶν ἀπαιτηθήσῃ, 'for you shall be required before your time') and does not bear on either choice.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נִלְחַם־בה … גַּם־הוא (ketiv, unpointed); qere בָּם, הִיא not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πολεμήσουσιν αὐτὸν ἐκ μεταβολῆς … Σὺ γὰρ πρὸ ἡμερῶν ἀπαιτηθήσῃ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 30.32-33 were confirmed in the Westminster Leningrad Codex; the Septuagint's free rendering does not decide either ketiv-qere choice."
+  },
+  "Isa.32.6a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 32.7 the Westminster Leningrad Codex prints לְחַבֵּל ענוים with ענוים unpointed, marking a ketiv ('the humble'); the qere עֲנִיִּים ('the poor') is not reproduced in the local text. Brenton's Septuagint reads καταφθεῖραι ταπεινούς ('to destroy the lowly'), a word that suits either form.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ענוים (ketiv, unpointed); qere עֲנִיִּים not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καταφθεῖραι ταπεινοὺς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ענוים at Isaiah 32.7 was confirmed in the Westminster Leningrad Codex; the Septuagint's ταπεινούς does not distinguish the forms."
+  },
+  "Isa.32.15a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 32.15 the Westminster Leningrad Codex prints וכרמל לַיַּעַר יֵחָשֵׁב with וכרמל unpointed, marking a ketiv ('and garden-land', without the article); the qere וְהַכַּרְמֶל ('and the garden-land') is not reproduced in the local text. Brenton's Septuagint reads καὶ ὁ Χέρμελ εἰς δρυμὸν λογισθήσεται ('and Carmel shall be counted for a forest'), with the article, as in the qere. The Septuagint also reverses the first clause: καὶ ἔσται ἔρημος ὁ Χέρμελ ('and Carmel shall be desert') for MT וְהָיָה מִדְבָּר לַכַּרְמֶל ('and the wilderness becomes garden-land').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וכרמל לַיַּעַר (ketiv, unpointed); qere וְהַכַּרְמֶל not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ὁ Χέρμελ εἰς δρυμὸν λογισθήσεται",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv וכרמל at Isaiah 32.15 was confirmed, and the Septuagint's articular ὁ Χέρμελ was found to agree with the qere."
+  },
+  "Isa.33.7a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 33.8 the Masoretic Text reads הֵפֵר בְּרִית מָאַס עָרִים ('he has broken covenant, he has despised cities'). Brenton's Septuagint reads καὶ ἡ πρὸς τούτους διαθήκη αἴρεται, καὶ οὐ μὴ λογίσησθε αὐτοὺς ἀνθρώπους ('and the covenant with these is taken away, and you shall not regard them as men') and has no equivalent of מָאַס עָרִים, so it offers no evidence for either 'cities' or 'witnesses'. The reading עדים ('witnesses') attributed to 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מָאַס עָרִים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "(no equivalent of מָאַס עָרִים)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic עָרִים at Isaiah 33.8 was confirmed and the Septuagint was found to lack the phrase, so the reported 1QIsa-a reading 'witnesses' rests on a witness not available here."
+  },
+  "Isa.36.1a": {
+   "status": "verified with sources",
+   "divergence": "Isaiah 36.1 corresponds closely to 2 Kings 18.13 (בְּאַרְבַּע עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ חִזְקִיָּהוּ עָלָה סַנְחֵרִיב, 'in the fourteenth year of King Hezekiah Sennacherib came up'), and Isaiah 36.2 corresponds to 2 Kings 18.17. The intervening 2 Kings 18.14-16, in which Hezekiah sends to Lachish saying חָטָאתִי ('I have done wrong') and pays three hundred talents of silver and thirty talents of gold, has no counterpart in Isaiah in the Masoretic Text, nor in Brenton's Septuagint of Isaiah, which passes likewise from the capture of the cities (36.1) to the sending of the Rabshakeh (36.2). In Isaiah 36.2 only the Rabshakeh is sent, whereas 2 Kings 18.17 names the Tartan, the Rab-saris and the Rabshakeh.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Isa 36.1-2 = 2 Kgs 18.13, 18.17; no equivalent of 2 Kgs 18.14-16",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Isa 36.1-2: ἀνέβη Σενναχηρεὶμ … Καὶ ἀπέστειλε βασιλεὺς Ἀσσυρίων τὸν Ῥαβσάκην (no tribute passage)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Isaiah 36.1-2 was compared with 2 Kings 18.13-17 in the Masoretic Text and in Brenton's Septuagint, confirming that the tribute passage of 2 Kings 18.14-16 is absent from Isaiah, and the difference in the envoys named was added."
+  },
+  "Isa.36.11a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 36.12 the Westminster Leningrad Codex prints two unpointed ketiv forms, לֶאֱכֹל אֶת־חראיהם ('to eat their excrement') and וְלִשְׁתּוֹת אֶת־שיניהם ('to drink their urine'); the euphemistic qere forms צוֹאָתָם ('their filth') and מֵימֵי רַגְלֵיהֶם ('the water of their feet') are not reproduced in the local text. Brenton's Septuagint renders ἵνα φάγωσι κόπρον, καὶ πίωσιν οὖρον ('that they may eat dung and drink urine'), plain words that do not reproduce the euphemism.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חראיהם … שיניהם (ketiv, unpointed); qere צוֹאָתָם, מֵימֵי רַגְלֵיהֶם not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἵνα φάγωσι κόπρον, καὶ πίωσιν οὖρον",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 36.12 were confirmed in the Westminster Leningrad Codex, and the Septuagint was found to render them plainly."
+  },
+  "Isa.37.26a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 37.27 the Masoretic Text ends וּשְׁדֵמָה לִפְנֵי קָמָה ('and a field before the standing grain'); the parallel 2 Kings 19.26 in the Masoretic Text reads וּשְׁדֵפָה לִפְנֵי קָמָה ('and blighted [grain] before it is grown'). Brenton's Septuagint of Isaiah gives a shorter verse ending καὶ ὡς ἄγρωστις ('and as grass'), with no equivalent of either word, while the Septuagint of 2 Kings 19.26 reads καὶ πάτημα ἀπέναντι ἑστηκότος ('and that which is trodden down before one standing'). The divergent reading reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Isa 37.27 וּשְׁדֵמָה; 2 Kgs 19.26 וּשְׁדֵפָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Isa 37.27 καὶ ὡς ἄγρωστις; 4 Kgdms 19.26 καὶ πάτημα ἀπέναντι ἑστηκότος",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic difference שְׁדֵמָה (Isaiah 37.27) against שְׁדֵפָה (2 Kings 19.26) was confirmed and the Septuagint evidence was added; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.37.30a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 37.30 the Westminster Leningrad Codex prints וְנִטְעוּ כְרָמִים ואכול פִרְיָם with ואכול unpointed, marking a ketiv (infinitive absolute, 'and eating'); the qere וְאִכְלוּ ('and eat', plural imperative), which matches the preceding imperatives זִרְעוּ וְקִצְרוּ וְנִטְעוּ, is not reproduced in the local text. Brenton's Septuagint reads καὶ φάγεσθε τὸν καρπὸν αὐτῶν ('and you shall eat their fruit'), a finite second person plural agreeing in person and number with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ואכול פִרְיָם (ketiv, unpointed); qere וְאִכְלוּ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ φάγεσθε τὸν καρπὸν αὐτῶν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ואכול at Isaiah 37.30 was confirmed, and the Septuagint's second person plural was found to agree with the qere."
+  },
+  "Isa.38.21a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah the Masoretic Text places the fig-cake instruction (38.21, יִשְׂאוּ דְּבֶלֶת תְּאֵנִים, 'let them take a cake of figs') and Hezekiah's question about a sign (38.22, מָה אוֹת כִּי אֶעֱלֶה בֵּית יְהוָה, 'what is the sign that I shall go up to the house of YHWH?') at the end of the chapter, after the sign of the shadow (38.7-8) and Hezekiah's psalm (38.9-20). In 2 Kings the corresponding verses (20.7-8) stand before the sign (20.9-11). Brenton's Septuagint of Isaiah has the same order as the Masoretic Text. The report that 1QIsa-a shows these verses as a later addition could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Isa 38.21-22 after 38.7-8 and 38.9-20; 2 Kgs 20.7-8 before 20.9-11",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Isa 38.21-22 at the end of the chapter: λάβε παλάθην ἐκ σύκων … τοῦτο σημεῖον πρὸς Ἐζεκίαν",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The different placement of Isaiah 38.21-22 and 2 Kings 20.7-8 was confirmed in the Masoretic Text and in the Septuagint of Isaiah; the 1QIsa-a claim remains unchecked."
+  },
+  "Isa.39.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 39.2 the Westminster Leningrad Codex prints וַיַּרְאֵם אֶת־בֵּית נכתה with נכתה unpointed, marking a ketiv ('his treasure-house', with the older third person suffix ה); the qere is not reproduced in the local text. The form given in the earlier note, נְכֹתֹה, has the same consonants as the ketiv and so does not express a distinct qere; the qere could not be identified from the local witnesses. Brenton's Septuagint transliterates the word, τὸν οἶκον τοῦ νεχωθᾶ ('the house of Nechotha'), and the English translation held with the Masoretic Text renders 'his treasure-house'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֵּית נכתה (ketiv, unpointed); qere not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸν οἶκον τοῦ νεχωθᾶ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv נכתה at Isaiah 39.2 was confirmed and the verse reference corrected from 39.1 to 39.2, and the stated qere was noted to share the ketiv's consonants and could not be confirmed."
+  },
+  "Isa.40.3a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 40.3 the Masoretic Text reads קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה יַשְּׁרוּ בָּעֲרָבָה מְסִלָּה לֵאלֹהֵינוּ ('a voice cries: in the wilderness prepare the way of YHWH, make straight in the desert a highway for our God'); the parallel בָּעֲרָבָה ('in the desert') shows that בַּמִּדְבָּר belongs with 'prepare'. The local Masoretic text is printed without cantillation accents, so the accentuation itself could not be inspected here. Brenton's Septuagint reads Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ, ἑτοιμάσατε τὴν ὁδὸν Κυρίου, εὐθείας ποιεῖτε τὰς τρίβους τοῦ Θεοῦ ἡμῶν ('a voice of one crying in the wilderness: prepare the way of the Lord, make straight the paths of our God'); it has no equivalent of בָּעֲרָבָה, which allows 'in the wilderness' to be read with 'the voice of one crying'. In 40.5 the Masoretic Text reads וְרָאוּ כָל־בָּשָׂר יַחְדָּו ('and all flesh will see it together'), whereas the Septuagint reads καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ Θεοῦ ('and all flesh shall see the salvation of God'), adding 'the salvation of God' and lacking 'together'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ … יַשְּׁרוּ בָּעֲרָבָה … וְרָאוּ כָל־בָּשָׂר יַחְדָּו",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ, ἑτοιμάσατε … εὐθείας ποιεῖτε τὰς τρίβους … ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ Θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic accentuation (cantillation)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of Isaiah 40.3 and 40.5 were compared, confirming the Septuagint's lack of 'in the desert' and its added 'the salvation of God'; the Masoretic accents are not printed in the local text and were not inspected."
+  },
+  "Isa.40.6a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 40.6 the Masoretic Text reads קְרָא וְאָמַר מָה אֶקְרָא ('Cry! And he said: what shall I cry?'), while Brenton's Septuagint reads βόησον· καὶ εἶπα, τί βοήσω; ('Cry! And I said: what shall I cry?'), in the first person. In 40.7-8 the Masoretic Text reads יָבֵשׁ חָצִיר נָבֵל צִיץ כִּי רוּחַ יְהוָה נָשְׁבָה בּוֹ אָכֵן חָצִיר הָעָם יָבֵשׁ חָצִיר נָבֵל צִיץ וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם; the Septuagint has only Ἐξηράνθη ὁ χόρτος, καὶ τὸ ἄνθος ἐξέπεσε· τὸ δὲ ῥῆμα τοῦ Θεοῦ ἡμῶν μένει εἰς τὸν αἰῶνα ('the grass withers and the flower falls, but the word of our God abides for ever'). The Septuagint therefore lacks not the whole of 40.7 but its second half (כִּי רוּחַ יְהוָה נָשְׁבָה בּוֹ אָכֵן חָצִיר הָעָם, 'for the breath of YHWH blows on it; surely the people is grass') together with the repeated line. The first-person reading ואומרה and the correction reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאָמַר מָה אֶקְרָא … כִּי רוּחַ יְהוָה נָשְׁבָה בּוֹ אָכֵן חָצִיר הָעָם יָבֵשׁ חָצִיר נָבֵל צִיץ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ εἶπα, τί βοήσω; … Ἐξηράνθη ὁ χόρτος, καὶ τὸ ἄνθος ἐξέπεσε· τὸ δὲ ῥῆμα",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's first-person καὶ εἶπα at Isaiah 40.6 was confirmed, and the note was corrected to show that the Septuagint lacks 40.7b and the repeated line of 40.8a rather than the whole of 40.7; the 1QIsa-a claims remain unchecked."
+  },
+  "Isa.40.12a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 40.13 (not 40.12) the Masoretic Text reads מִי־תִכֵּן אֶת־רוּחַ יְהוָה ('who has measured the spirit of YHWH?'). Brenton's Septuagint reads Τίς ἔγνω νοῦν Κυρίου; ('who has known the mind of the Lord?'), rendering רוּחַ by νοῦς ('mind') and תִכֵּן ('measured, regulated') by ἔγνω ('knew').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִי־תִכֵּן אֶת־רוּחַ יְהוָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Τίς ἔγνω νοῦν Κυρίου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'who has known the mind of the Lord' was confirmed against the Masoretic Text, and the verse reference was corrected to Isaiah 40.13."
+  },
+  "Isa.41.21a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 41.23 (not 41.21) the Westminster Leningrad Codex prints וְנִשְׁתָּעָה ונרא יַחְדָּו with ונרא unpointed, marking a ketiv (consonantally either 'and let us fear' or 'and let us see'); the qere וְנִרְאֶה ('and let us see') is not reproduced in the local text. Brenton's Septuagint reads καὶ ὀψόμεθα ἅμα ('and we shall see together'), agreeing with the qere's sense.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ונרא יַחְדָּו (ketiv, unpointed); qere וְנִרְאֶה not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ὀψόμεθα ἅμα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ונרא was confirmed in the Westminster Leningrad Codex at Isaiah 41.23 (the verse reference being corrected from 41.21), and the Septuagint's 'we shall see' was found to agree with the qere."
+  },
+  "Isa.42.18a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 42.20 the Westminster Leningrad Codex prints ראית רַבּוֹת with ראית unpointed, marking a ketiv (perfect, 'you have seen'); the qere רָאוֹת (infinitive, 'seeing') is not reproduced in the local text, but the English translation held with the Masoretic Text follows it ('seeing many things'). Brenton's Septuagint reads Εἴδετε πλεονάκις ('you have often seen'), a finite past verb that agrees with the ketiv, though in the plural.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ראית רַבּוֹת (ketiv, unpointed); qere רָאוֹת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Εἴδετε πλεονάκις",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ראית at Isaiah 42.20 was confirmed in the Westminster Leningrad Codex, and the Septuagint's finite Εἴδετε was found to agree with the ketiv rather than the qere."
+  },
+  "Isa.42.22a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 42.24 the Westminster Leningrad Codex prints מִי־נָתַן למשוסה יַעֲקֹב with למשוסה unpointed, marking a ketiv; the qere לִמְשִׁסָּה ('for plunder') is not reproduced in the local text. Brenton's Septuagint reads εἰς διαρπαγήν ('for plunder'), which suits either spelling.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "למשוסה (ketiv, unpointed); qere לִמְשִׁסָּה not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς διαρπαγὴν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv למשוסה at Isaiah 42.24 was confirmed in the Westminster Leningrad Codex; the Septuagint does not distinguish the spellings."
+  },
+  "Isa.44.9a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 44.9 the Westminster Leningrad Codex prints וְעֵדֵיהֶם הֵׄמָּׄהׄ בַּל־יִרְאוּ ('and their witnesses, they do not see') with an extraordinary dot (punctum extraordinarium) over each letter of הֵׄמָּׄהׄ ('they'), a Masoretic mark generally taken to question the word. Brenton's Septuagint has no equivalent of the clause containing the word ('their witnesses, they do not see and do not know'); its verse runs from 'they that framed false gods' to ἀλλὰ αἰσχυνθήσονται ('but they shall be ashamed').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְעֵדֵיהֶם הֵׄמָּׄהׄ בַּל־יִרְאוּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "(no equivalent of the clause; … ἃ οὐκ ὠφελήσει αὐτούς· ἀλλὰ αἰσχυνθήσονται)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The extraordinary dots over הֵׄמָּׄהׄ at Isaiah 44.9 were confirmed in the Westminster Leningrad Codex, and the Septuagint was found to lack the clause in which the word stands."
+  },
+  "Isa.44.15a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 44.17 the Westminster Leningrad Codex prints לְפִסְלוֹ יסגוד־לוֹ with יסגוד unpointed, marking a ketiv (a plene spelling); the qere יִסְגָּד ('he bows down') is not reproduced in the local text. Brenton's Septuagint reads καὶ προσκυνεῖ ('and he worships'), which suits either spelling.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יסגוד־לוֹ (ketiv, unpointed); qere יִסְגָּד not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ προσκυνεῖ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv יסגוד at Isaiah 44.17 was confirmed in the Westminster Leningrad Codex; the Septuagint does not distinguish the spellings."
+  },
+  "Isa.44.24a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 44.24 the Westminster Leningrad Codex ends רֹקַע הָאָרֶץ מי אתי with the two words unpointed, marking a ketiv (מִי אִתִּי, 'who was with me?'); the qere מֵאִתִּי ('by myself') is not reproduced in the local text, but the English translation held with the Masoretic Text follows it ('by Myself'). Brenton's Septuagint reads καὶ ἐστερέωσα τὴν γῆν ('and I established the earth') and has no equivalent of either form.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "רֹקַע הָאָרֶץ מי אתי (ketiv, unpointed); qere מֵאִתִּי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐστερέωσα τὴν γῆν (no equivalent)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed two-word ketiv מי אתי at Isaiah 44.24 was confirmed in the Westminster Leningrad Codex, and the Septuagint was found to have no equivalent of the phrase."
+  },
+  "Isa.45.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 45.2 the Westminster Leningrad Codex prints וַהֲדוּרִים אושר with אושר unpointed, marking a ketiv; the qere אֲיַשֵּׁר ('I will make level') is not reproduced in the local text. The preceding word הֲדוּרִים is of uncertain meaning (the English translation held with the Masoretic Text renders 'the crooked places'). Brenton's Septuagint reads καὶ ὄρη ὁμαλιῶ ('and I will level mountains'), with ὄρη ('mountains') where the Masoretic Text has הֲדוּרִים; this agrees in sense with the reading הררים ('mountains') reported for 1QIsa-a, which itself could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַהֲדוּרִים אושר (ketiv, unpointed); qere אֲיַשֵּׁר not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ὄρη ὁμαλιῶ",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv אושר at Isaiah 45.2 was confirmed, and the Septuagint's ὄρη ('mountains') was found to support the sense of the reading הררים reported for 1QIsa-a, which remains unchecked."
+  },
+  "Isa.46.8a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 46.11 the Westminster Leningrad Codex prints אִישׁ עצתו with עצתו unpointed, marking a ketiv ('the man of his counsel'); the qere עֲצָתִי ('the man of my counsel') is not reproduced in the local text, but the English translation held with the Masoretic Text follows it ('the man of My counsel'). Brenton's Septuagint reads περὶ ὧν βεβούλευμαι ('for the things which I have planned'), in the first person, agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אִישׁ עצתו (ketiv, unpointed); qere עֲצָתִי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "περὶ ὧν βεβούλευμαι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv עצתו at Isaiah 46.11 was confirmed, and the Septuagint's first-person βεβούλευμαι was found to agree with the qere 'my counsel'."
+  },
+  "Isa.47.12a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 47.13 the Westminster Leningrad Codex prints הברו שָׁמַיִם with הברו unpointed, marking a ketiv; the qere הֹבְרֵי ('those who divide [the heavens]', i.e. astrologers) is not reproduced in the local text. Brenton's Septuagint reads οἱ ἀστρολόγοι τοῦ οὐρανοῦ ('the astrologers of the heaven'), agreeing with the sense of the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הברו שָׁמַיִם (ketiv, unpointed); qere הֹבְרֵי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οἱ ἀστρολόγοι τοῦ οὐρανοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv הברו at Isaiah 47.13 was confirmed in the Westminster Leningrad Codex, and the Septuagint's 'astrologers of the heaven' was found to agree with the qere's sense."
+  },
+  "Isa.48.9a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 48.10 the Masoretic Text reads הִנֵּה צְרַפְתִּיךָ וְלֹא בְכָסֶף בְּחַרְתִּיךָ בְּכוּר עֹנִי ('behold, I have refined you, but not as silver; I have chosen you in the furnace of affliction'). Brenton's Septuagint reads Ἰδοὺ πέπρακά σε, οὐχ ἕνεκεν ἀργυρίου· ἐξειλάμην δέ σε ἐκ καμίνου πτωχείας ('behold, I have sold you, not for silver; but I have rescued you from the furnace of affliction'), which supports neither 'chosen' nor 'tested' for בְּחַרְתִּיךָ. The reading בחנתיכה ('I have tested you') reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "צְרַפְתִּיךָ … בְּחַרְתִּיךָ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πέπρακά σε … ἐξειλάμην δέ σε",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic בְּחַרְתִּיךָ and the Septuagint's ἐξειλάμην at Isaiah 48.10 were confirmed, but the reported 1QIsa-a reading 'I have tested you' rests on a witness not available here."
+  },
+  "Isa.49.4a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 49.5 the Westminster Leningrad Codex prints וְיִשְׂרָאֵל לא יֵאָסֵף with לא unpointed, marking a ketiv ('and Israel is not gathered'); the qere לוֹ ('and Israel is gathered to him') is not reproduced in the local text, but the English translation held with the Masoretic Text follows it. Brenton's Septuagint reads τοῦ συναγαγεῖν τὸν Ἰακὼβ πρὸς αὐτὸν καὶ Ἰσραήλ· συναχθήσομαι ('to gather Jacob to him and Israel; I shall be gathered'), with no negative. In 49.6 the codex prints ונצירי יִשְׂרָאֵל with ונצירי unpointed, marking a ketiv; the qere וּנְצוּרֵי ('and the preserved of Israel') is not reproduced in the local text. The Septuagint renders τὴν διασπορὰν τοῦ Ἰσραήλ ('the dispersion of Israel'), which does not bear on the spelling.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לא יֵאָסֵף … ונצירי (ketiv, unpointed); qere לוֹ, וּנְצוּרֵי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "συναχθήσομαι … τὴν διασπορὰν τοῦ Ἰσραὴλ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 49.5-6 were confirmed in the Westminster Leningrad Codex, and the Septuagint was found to lack any negative at 49.5."
+  },
+  "Isa.49.11a": {
+   "status": "unresolved, stated openly",
+   "divergence": "In Isaiah 49.12 (not 49.11) the Masoretic Text reads וְאֵלֶּה מֵאֶרֶץ סִינִים ('and these from the land of Sinim'). Brenton's Septuagint reads ἄλλοι δὲ ἐκ γῆς Περσῶν ('and others from the land of the Persians'), which supports neither סִינִים nor Syene. The reading סונים ('Syene', Aswan) reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מֵאֶרֶץ סִינִים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐκ γῆς Περσῶν",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic סִינִים and the Septuagint's 'land of the Persians' at Isaiah 49.12 were confirmed and the verse reference corrected, but the reported 1QIsa-a reading Syene rests on a witness not available here."
+  },
+  "Isa.49.13a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 49.13 the Westminster Leningrad Codex prints יפצחו הָרִים רִנָּה with יפצחו unpointed, marking a ketiv (third person, 'let the mountains break forth'); the qere וּפִצְחוּ ('and break forth', second person plural imperative) is not reproduced in the local text. Brenton's Septuagint reads ῥηξάτωσαν τὰ ὄρη εὐφροσύνην ('let the mountains break forth with joy'), a third person imperative that agrees with the ketiv rather than the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יפצחו הָרִים (ketiv, unpointed); qere וּפִצְחוּ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ῥηξάτωσαν τὰ ὄρη εὐφροσύνην",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv יפצחו at Isaiah 49.13 was confirmed in the Westminster Leningrad Codex, and the Septuagint's third person ῥηξάτωσαν was found to agree with the ketiv."
+  },
+  "Isa.49.24a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 49.24 the Masoretic Text reads וְאִם־שְׁבִי צַדִּיק יִמָּלֵט ('or can the captives of a righteous one be rescued?'). Brenton's Septuagint reads καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως, σωθήσεται; ('and if one takes captive unjustly, shall [the captive] be saved?'): it has no equivalent of 'righteous one' and instead speaks of unjust capture, which is compatible with a Hebrew word for a violent or ruthless captor, as in 49.25 (עָרִיץ), though the Greek adverb does not itself show עריץ. The reading עריץ ('tyrant') reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאִם־שְׁבִי צַדִּיק יִמָּלֵט",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως, σωθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint was found to lack 'righteous one' at Isaiah 49.24 and to read 'unjustly', and the note was corrected to state that this is compatible with, but not proof of, the reading 'tyrant'; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.51.17a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 51.19 the Masoretic Text ends מִי אֲנַחֲמֵךְ ('who am I to comfort you?' or 'how shall I comfort you?'), in the first person. Brenton's Septuagint reads τίς παρακαλέσει σε; ('who will comfort you?'), in the third person. The reading reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִי אֲנַחֲמֵךְ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τίς παρακαλέσει σε",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's third person 'who will comfort you' against MT מִי אֲנַחֲמֵךְ at Isaiah 51.19 was confirmed; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.52.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 52.2 the Westminster Leningrad Codex prints התפתחו מוֹסְרֵי צַוָּארֵךְ with התפתחו unpointed, marking a ketiv (masculine plural, 'the bonds of your neck have loosed themselves', or plural imperative); the qere הִתְפַּתְּחִי ('loose yourself', feminine singular imperative), which agrees with the surrounding feminine singular imperatives, is not reproduced in the local text. Brenton's Septuagint reads ἔκδυσαι τὸν δεσμὸν τοῦ τραχήλου σου ('put off the band of your neck'), a singular imperative agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "התפתחו (ketiv, unpointed); qere הִתְפַּתְּחִי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἔκδυσαι τὸν δεσμὸν τοῦ τραχήλου σου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv התפתחו at Isaiah 52.2 was confirmed, and the Septuagint's singular imperative ἔκδυσαι was found to agree with the qere."
+  },
+  "Isa.52.3a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 52.5 the Westminster Leningrad Codex prints two unpointed ketiv forms: וְעַתָּה מי־לי־פֹה ('and now, who is mine here?') and משלו יְהֵילִילוּ ('its rulers howl'); the qere forms מַה־לִּי ('what have I here?') and מֹשְׁלָיו are not reproduced in the local text, while the English translation held with the Masoretic Text follows the first qere ('what do I here'). Brenton's Septuagint reads Καὶ νῦν τί ἐστὲ ὧδε; ('and now why are you here?') and θαυμάζετε καὶ ὀλολύζετε ('wonder and howl'), with no word for 'rulers'; it agrees with the qere in using 'what/why' but does not bear on משלו. It also adds ἐν τοῖς ἔθνεσι ('among the nations') at the end of the verse.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מי־לי־פֹה … משלו (ketiv, unpointed); qere מַה־לִּי, מֹשְׁלָיו not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ νῦν τί ἐστὲ ὧδε … θαυμάζετε καὶ ὀλολύζετε",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms at Isaiah 52.5 were confirmed in the Westminster Leningrad Codex, and the Septuagint's 'why' was found to agree with the first qere."
+  },
+  "Isa.52.13a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 52.15 the Masoretic Text reads כֵּן יַזֶּה גּוֹיִם רַבִּים ('so he will sprinkle many nations'). Brenton's Septuagint reads Οὕτω θαυμάσονται ἔθνη πολλὰ ἐπʼ αὐτῷ ('thus many nations shall marvel at him'), with 'marvel' where the Masoretic Text has יַזֶּה.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כֵּן יַזֶּה גּוֹיִם רַבִּים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Οὕτω θαυμάσονται ἔθνη πολλὰ ἐπʼ αὐτῷ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'many nations shall marvel at him' for MT יַזֶּה at Isaiah 52.15 was confirmed, with the verse reference made explicit."
+  },
+  "Isa.53.7a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 53.9 the Masoretic Text reads וְאֶת־עָשִׁיר בְּמֹתָיו ('and with a rich man in his deaths'), with a plural noun. Brenton's Septuagint reads καὶ τοὺς πλουσίους ἀντὶ τοῦ θανάτου αὐτοῦ ('and the rich for his death'), with a singular 'death', agreeing in number with the reading במותו ('in his death') reported for 1QIsa-a; the scroll itself could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּמֹתָיו",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀντὶ τοῦ θανάτου αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic plural בְּמֹתָיו at Isaiah 53.9 and the Septuagint's singular 'his death' were confirmed; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.53.11a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 53.11 the Masoretic Text reads מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע ('from the travail of his soul he will see, he will be satisfied'), with no object for יִרְאֶה. Brenton's Septuagint reads ἀφελεῖν ἀπὸ τοῦ πόνου τῆς ψυχῆς αὐτοῦ, δεῖξαι αὐτῷ φῶς ('to take away from the travail of his soul, to show him light'), which has the object 'light'. The addition of אור reported for 1QIsa-a could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "δεῖξαι αὐτῷ φῶς",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (1QIsa-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's 'light' (φῶς) as object of seeing at Isaiah 53.11 was confirmed against the Masoretic Text; the 1QIsa-a reading remains unchecked."
+  },
+  "Isa.54.15a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 54.16 the Westminster Leningrad Codex begins הן אָנֹכִי בָּרָאתִי with הן unpointed, marking a ketiv ('behold', short form); the qere הִנֵּה ('behold') is not reproduced in the local text. The two forms have the same meaning. Brenton's Septuagint reads Ἰδοὺ ἐγὼ ἔκτισά σε ('behold, I have created you'), which suits either form; the rest of the Greek verse differs substantially from the Masoretic Text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הן אָנֹכִי (ketiv, unpointed); qere הִנֵּה not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰδοὺ ἐγὼ ἔκτισά σε",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv הן at Isaiah 54.16 was confirmed in the Westminster Leningrad Codex; the Septuagint's Ἰδού does not distinguish the forms."
+  },
+  "Isa.55.12a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 55.13 the Westminster Leningrad Codex prints the second תחת unpointed (תחת הַסִּרְפַּד, 'instead of the brier'), marking a ketiv without the conjunction; the qere וְתַחַת ('and instead of') is not reproduced in the local text. Brenton's Septuagint reads ἀντὶ δὲ τῆς κονύζης ('and instead of the nettle'), with a connective particle, agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תחת הַסִּרְפַּד (ketiv, unpointed); qere וְתַחַת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀντὶ δὲ τῆς κονύζης",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv תחת at Isaiah 55.13 was confirmed, and the Septuagint's connective δέ was found to agree with the qere's conjunction."
+  },
+  "Isa.56.9a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 56.10 the Westminster Leningrad Codex begins צפו עִוְרִים כֻּלָּם with צפו unpointed, marking a ketiv (consonantally 'they watch' or 'watch!'); the qere צֹפָיו ('his watchmen') is not reproduced in the local text, while the English translation held with the Masoretic Text follows it ('his watchmen are all blind'). Brenton's Septuagint reads Ἴδετε, ὅτι ἐκτετύφλωνται πάντες ('see how they are all blinded'), a verb form that agrees with the consonants of the ketiv rather than the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "צפו עִוְרִים (ketiv, unpointed); qere צֹפָיו not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἴδετε, ὅτι ἐκτετύφλωνται πάντες",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv צפו at Isaiah 56.10 was confirmed, and the Septuagint's imperative Ἴδετε was found to follow the ketiv consonants as a verb rather than the qere 'his watchmen'."
+  },
+  "Isa.57.17a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 57.19 the Westminster Leningrad Codex begins בּוֹרֵא נוב שְׂפָתָיִם with נוב unpointed, marking a ketiv; the qere נִיב ('fruit') is not reproduced in the local text, while the English translation held with the Masoretic Text follows it ('the fruit of the lips'). Brenton's Septuagint has no equivalent of the phrase: 57.18 ends with ἔδωκα αὐτῷ παράκλησιν ἀληθινήν ('I have given him true comfort') and 57.19 begins εἰρήνην ἐπʼ εἰρήνῃ ('peace upon peace').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בּוֹרֵא נוב שְׂפָתָיִם (ketiv, unpointed); qere נִיב not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "(no equivalent; εἰρήνην ἐπʼ εἰρήνῃ τοῖς μακρὰν)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv נוב at Isaiah 57.19 was confirmed in the Westminster Leningrad Codex, and the Septuagint was found to lack the phrase."
+  },
+  "Isa.60.21a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 60.21 the Westminster Leningrad Codex prints נֵצֶר מטעו with מטעו unpointed, marking a ketiv ('the shoot of his planting'); the qere מַטָּעַי ('of my planting'), which matches the following מַעֲשֵׂה יָדַי ('the work of my hands'), is not reproduced in the local text. Brenton's Septuagint reads φυλάσσων τὸ φύτευμα, ἔργα χειρῶν αὐτοῦ ('preserving the planting, the works of his hands'), in the third person, agreeing with the ketiv rather than the qere and differing from the Masoretic 'my hands'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נֵצֶר מטעו (ketiv, unpointed) … מַעֲשֵׂה יָדַי; qere מַטָּעַי not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "φυλάσσων τὸ φύτευμα, ἔργα χειρῶν αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv מטעו at Isaiah 60.21 was confirmed, and the Septuagint's third person 'his hands' was found to agree with the ketiv's person."
+  },
+  "Isa.61.8a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 61.8 the Masoretic Text is vocalized שֹׂנֵא גָזֵל בְּעוֹלָה, which as pointed reads 'hating robbery with a burnt offering'; the same consonants can be vocalized בְּעַוְלָה ('with wrongdoing'), and the English translation held with the Masoretic Text renders 'robbery with iniquity'. Brenton's Septuagint reads μισῶν ἁρπάγματα ἐξ ἀδικίας ('hating robberies of injustice'), which agrees with the reading 'wrongdoing'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שֹׂנֵא גָזֵל בְּעוֹלָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "μισῶν ἁρπάγματα ἐξ ἀδικίας",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic vocalization בְּעוֹלָה at Isaiah 61.8 was confirmed, and the Septuagint's ἐξ ἀδικίας was found to support the reading 'with wrongdoing'."
+  },
+  "Isa.62.3a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 62.3 the Westminster Leningrad Codex prints וצנוף מְלוּכָה with וצנוף unpointed, marking a ketiv; the qere וּצְנִיף ('and a diadem of') is not reproduced in the local text. Brenton's Septuagint reads καὶ διάδημα βασιλείας ('and a royal diadem'), which suits either spelling.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וצנוף מְלוּכָה (ketiv, unpointed); qere וּצְנִיף not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ διάδημα βασιλείας",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv וצנוף at Isaiah 62.3 was confirmed in the Westminster Leningrad Codex; the Septuagint does not distinguish the spellings."
+  },
+  "Isa.63.1a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 63.3 the Masoretic Text ends וְכָל־מַלְבּוּשַׁי אֶגְאָלְתִּי ('and I have stained all my garments'), a mixed form with the first person prefix א of the imperfect and the first person ending תִּי of the perfect. Brenton's Septuagint has no equivalent of this clause; it ends καὶ κατήγαγον τὸ αἷμα αὐτῶν εἰς γῆν ('and brought down their blood to the earth'). In 63.1 the Masoretic Text reads צֹעֶה בְּרֹב כֹּחוֹ ('stooping, or striding, in the greatness of his strength'); the Septuagint reads βίᾳ μετὰ ἰσχύος ('with force, with strength'), which has no equivalent of צֹעֶה as a verb of motion. Ancient versions other than the Septuagint could not be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "צֹעֶה בְּרֹב כֹּחוֹ … אֶגְאָלְתִּי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "βίᾳ μετὰ ἰσχύος … (no equivalent of אֶגְאָלְתִּי)",
+     "checked": true
+    },
+    {
+     "witness": "Other ancient versions",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The mixed form אֶגְאָלְתִּי at Isaiah 63.3 and the Masoretic צֹעֶה at 63.1 were confirmed, and the Septuagint's renderings were recorded; other ancient versions remain unchecked."
+  },
+  "Isa.63.7a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 63.9 the Westminster Leningrad Codex prints בְּכָל־צָרָתָם לא צָר with לא unpointed, marking a ketiv ('in all their distress he was not distressed'); the qere לוֹ ('in all their distress he was distressed') is not reproduced in the local text, while the English translation held with the Masoretic Text follows it. Brenton's Septuagint divides the words differently: ἐκ πάσης θλίψεως αὐτῶν· οὐ πρέσβυς, οὐδὲ ἄγγελος, ἀλλʼ αὐτὸς ἔσωσεν αὐτούς ('out of all their affliction; not an envoy nor a messenger, but he himself saved them'), reading the negative of the ketiv and taking צָר as 'envoy' and פָּנָיו ('his face') as 'he himself'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לא צָר וּמַלְאַךְ פָּנָיו הוֹשִׁיעָם (ketiv, unpointed); qere לוֹ not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐ πρέσβυς, οὐδὲ ἄγγελος, ἀλλʼ αὐτὸς ἔσωσεν αὐτούς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv לא at Isaiah 63.9 was confirmed, and the Septuagint's division 'not an envoy nor a messenger, but he himself saved them' was confirmed as following the ketiv's negative."
+  },
+  "Isa.65.3a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 65.4 the Westminster Leningrad Codex prints ופרק פִּגֻּלִים with ופרק unpointed, marking a ketiv ('and a piece of'); the qere וּמְרַק ('and broth of') is not reproduced in the local text. Brenton's Septuagint reads καὶ ζωμὸν θυσιῶν ('and broth of sacrifices'), agreeing with the qere. In 65.5 the Masoretic Text is vocalized כִּי קְדַשְׁתִּיךָ, a form with an object suffix ('for I have made you holy', or 'I am holy to you'); the English translation held with the Masoretic Text renders 'I am holier than thou', but Brenton's Septuagint reads ὅτι καθαρός εἰμι ('for I am pure'), which is intransitive but not comparative.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ופרק פִּגֻּלִים (ketiv, unpointed) … כִּי קְדַשְׁתִּיךָ; qere וּמְרַק not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ζωμὸν θυσιῶν … ὅτι καθαρός εἰμι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ופרק at Isaiah 65.4 was confirmed with the Septuagint's 'broth' agreeing with the qere, and the note was corrected to state that the Septuagint at 65.5 reads 'I am pure' rather than 'I am holier than you'."
+  },
+  "Isa.65.6a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 65.7 the Westminster Leningrad Codex prints רִאשֹׁנָה על־חֵיקָם with על unpointed, marking a ketiv ('upon their bosom'); the qere אֶל ('into their bosom') is not reproduced in the local text. Brenton's Septuagint reads εἰς τὸν κόλπον αὐτῶν ('into their bosom'), agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "על־חֵיקָם (ketiv, unpointed); qere אֶל not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς τὸν κόλπον αὐτῶν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv על at Isaiah 65.7 was confirmed in the Westminster Leningrad Codex, and the Septuagint's εἰς was found to agree with the qere."
+  },
+  "Isa.66.15a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 66.17 the Westminster Leningrad Codex prints אַחַר אחד בַּתָּוֶךְ with אחד unpointed, marking a ketiv (masculine, 'after one in the midst'); the qere אַחַת (feminine) is not reproduced in the local text. Brenton's Septuagint has no equivalent of the phrase, reading instead καὶ ἐν τοῖς προθύροις ἔσθοντες ('and eating in the porches').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אַחַר אחד בַּתָּוֶךְ (ketiv, unpointed); qere אַחַת not printed in the local text",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐν τοῖς προθύροις (no equivalent)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv אחד at Isaiah 66.17 was confirmed in the Westminster Leningrad Codex, and the Septuagint was found to lack the phrase."
+  },
+  "Isa.66.18a": {
+   "status": "verified with sources",
+   "divergence": "In Isaiah 66.19 the Masoretic Text reads תַּרְשִׁישׁ פּוּל וְלוּד מֹשְׁכֵי קֶשֶׁת ('Tarshish, Pul and Lud, who draw the bow'). Brenton's Greek reads εἰς Θαρσὶς, καὶ Φοὺδ, καὶ Λοὺδ, καὶ Μοσόχ ('to Tarshish and Phoud and Lud and Mosoch'), giving Φούδ (Put) for פּוּל and the proper name Μοσόχ (Meshech) where the Masoretic Text has מֹשְׁכֵי ('drawers of'); it also renders יָוָן by τὴν Ἑλλάδα ('Greece'). The English translation accompanying Brenton's text renders 'Pul', which does not reflect the Greek Φούδ.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תַּרְשִׁישׁ פּוּל וְלוּד מֹשְׁכֵי קֶשֶׁת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς Θαρσὶς, καὶ Φοὺδ, καὶ Λοὺδ, καὶ Μοσόχ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's Φούδ for MT פּוּל at Isaiah 66.19 was confirmed, and its Μοσόχ for מֹשְׁכֵי was added."
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "unit": "2Esd-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Esd.5.50a",
+   "field": "flag",
+   "value": {
+    "reason": "5.52 reads 'Wherefore are unto they' where the sense requires 'Wherefore are not they'; 5.53 reads 'the the'. Probable slips of the digital source edition, unverified against the 1611 print; the entry does not build on them."
+   },
+   "reason": "The meaning-changing slip in 5.52 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.2.1a",
+   "field": "flag",
+   "value": {
+    "reason": "2.1 reads 'menservants the prophets' where the sense requires 'my servants the prophets'; a slip shared with the digital source edition, unverified against the 1611 print."
+   },
+   "reason": "The slip in 2.1 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.2.24a",
+   "field": "flag",
+   "value": {
+    "reason": "2.24 reads 'thy quietness still come' where the sense requires 'shall come'; a slip shared with the digital source edition, unverified against the 1611 print."
+   },
+   "reason": "The slip in 2.24 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.3.32a",
+   "field": "flag",
+   "value": {
+    "reason": "3.34 reads 'dwell the world' (the preposition 'in' is missing); typographic slip in the source edition, reading unaffected."
+   },
+   "reason": "The slip in 3.34 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.4.1a",
+   "field": "flag",
+   "value": {
+    "reason": "4.2 reads 'gone to far' for 'gone too far'; typographic slip in the source edition, reading unaffected."
+   },
+   "reason": "The slip in 4.2 was not flagged."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.1.1a",
+   "finding": "2Esd 1.2 garbled genealogy ('the son of And he spake unto the of Borith').",
+   "reason": "Source-edition corruption, already flagged on 2Esd.1.1a; the English-only text of 2 Esdras stands in the ORIG column, which correction operations do not alter."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.2.18a",
+   "finding": "2Esd 2.18 'Esau and Jeremy' for Isaiah.",
+   "reason": "Source-edition error, already flagged and disclosed on 2Esd.2.18a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.3.20a",
+   "field": "claim",
+   "value": "Esdras says God did not take away from them the wicked heart, 'that thy law might bring forth fruit in them' (a clause whose sense is that the retained heart hindered the fruit); the first Adam, bearing a wicked heart, transgressed and was overcome, as are all born of him, so infirmity became permanent with the law in the heart along with the root's malignity.",
+   "reason": "The claim presented the law's bearing fruit as God's purpose in leaving the wicked heart; 3.20-22 states that the wicked heart remained and the good departed, so the fruit is what the heart prevented."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.4.22a",
+   "field": "claim",
+   "value": "Esdras asks not about high things but why Israel is made a reproach to the nations, the beloved people handed over, the ancestral law brought to nothing and the written covenants made void, why they pass away out of the world as grasshoppers, their life astonishment and fear, and they not worthy to obtain mercy, and what God will do for his name.",
+   "reason": "4.24 reads 'as grasshoppers' and adds 'we are not worthy to obtain mercy'; the claim substituted 'locusts' and omitted the clause."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.5.13a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "5.13 is Uriel's speech ('To shew thee such tokens I have leave'), matching the typing of Uriel's speech in the neighbouring entries; only 5.14-15 is Esdras's narration, as the entry's claim already states."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.5.13a",
+   "field": "ambiguity",
+   "value": "The entry combines Uriel's speech (5.13) with Esdras's first-person narration of his waking (5.14-15).",
+   "reason": "The mixed voice of the range is disclosed now that the speaker is typed as Uriel."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.5.43a",
+   "field": "claim",
+   "value": "Esdras asks why all generations could not be made at once to hasten judgment; the angel replies that the creature may not hasten above the maker nor the world hold all at once; Esdras objects that, since God has given life at once to the creature and it bore it, it might also bear all those now present at once.",
+   "reason": "The claim omitted Esdras's counter-argument in 5.45."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.4.13a",
+   "ref": "Judg.9.8",
+   "reason": "2 Esd 4.13 and Judg 9:8 share only the motif of trees acting in a fable; they share no wording and the text draws no connection."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.3.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'to the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.4.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the way of the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.4.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the way of the Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.5.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'if the most High grant thee to live' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.5.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "'talk with the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  }
+ ],
+ "unitemised": []
+}

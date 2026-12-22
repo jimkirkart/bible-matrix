@@ -1,0 +1,26 @@
+{
+ "unit": "Phlm-01",
+ "entries_examined": 8,
+ "verses_examined": 25,
+ "verdicts": {
+  "Phlm.1.1a": "minor",
+  "Phlm.1.4a": "minor",
+  "Phlm.1.8a": "minor",
+  "Phlm.1.13a": "ok",
+  "Phlm.1.15a": "ok",
+  "Phlm.1.17a": "minor",
+  "Phlm.1.21a": "ok",
+  "Phlm.1.23a": "ok"
+ },
+ "issues": [],
+ "minor_count": 5,
+ "minor_examples": [
+  "Phlm.1.1a: metaCandidate 'Roman imprisonment ... (Colossae/Lycus valley)' imports a traditional setting; the letter names neither Rome nor Colossae.",
+  "Phlm.1.8a: metaCandidate frames the case as 'runaway slaves'; the text says only that Onesimus 'was separated' (ἐχωρίσθη, v15) and may have wronged or owe Philemon (v18), never that he ran away. Pliny Ep. 9.21 is a real letter, but it intercedes for a freedman.",
+  "Phlm.1.4a: the claim leaves out Paul's statement that he had much joy and comfort over Philemon's love (v7, χαρὰν ... πολλὴν ἔσχον καὶ παράκλησιν).",
+  "Phlm.1.17a: the claim leaves out the v20 requests (ὀναίμην ἐν κυρίῳ; ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ), although the entry's range runs to v20.",
+  "Phlm.1.17a: keyTerms lemma ἐλλογάω differs from MorphGNT's ἐλλογέω (both forms are attested, so this is a trivial inconsistency with the morphology anchor)."
+ ],
+ "unit_observations": "All Greek excerpts (heb, purposes, priority) are verbatim from SBLGNT after NFC normalisation; every ENG line is the correct ASV verse; the only display difference is the ASV's base-text wording at v25 ('our Lord ... Amen'), which is a known display gap. All eight link targets exist and visibly share the cited names or formulae (Col 1:1, 4:9, 4:10, 4:12, 4:14, 4:17, 4:18; Gal 6:11), and the two mechanical candidates are inflection citations of names (Ἀρχίππῳ, Ὀνησίμῳ), so they are not errors. The only weaknesses are traditional-setting assumptions confined to metaCandidate fields and small omissions in claims.",
+ "auditor_uncertainty": "The divergence at v2 (ἀγαπητῇ for ἀδελφῇ) is recalled from memory as the Byzantine/Textus Receptus reading (cf. KJV 'our beloved Apphia'); I believe it is real, and the entry already marks it unverified. Whether metaCandidate fields should be held to the no-imported-framework rule as strictly as claims is unclear; I treated them as minor. The ranking labels on μᾶλλον (v9) and ὑπὲρ/μάλιστα/πόσῳ μᾶλλον (v16) follow the project owner's rule for comparatives and superlatives."
+}

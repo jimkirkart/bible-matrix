@@ -1,0 +1,49 @@
+{
+ "book": "Matt",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.from",
+   "problem": "The lane's lower bound (60) is the upper figure of an early-date position whose own lower bound is null (Robinson, before 70: None..69). The lane therefore does not envelope that position and narrows the range by convention, not by evidence. The Pauline analyst (Eph, Col, 2Thess, Pastorals) and the Hebrews-Revelation analyst (Heb, Jas, 1-2Pet, Rev) set the lane bound to null whenever a position's bound is open; the Gospels/Acts analyst alone substitutes a number. Similar evidence therefore yields a numeric envelope here and null elsewhere.",
+   "evidence": "Computed the envelope of timeline.written.positions with a script: at least one position has from=null, yet the lane gives from=60. Compared with Eph.json, Col.json, 2Thess.json, 1Tim.json, Heb.json, Rev.json, whose lanes carry null where any position is open.",
+   "proposed_fix": "Set timeline.written.from to null and add to basis: 'Lower bound open: the early-date position (Robinson, before 70: None..69) gives only an upper figure.' Alternatively, record the holder's own lower figure once verified from the work, and use it."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read",
+   "problem": "The 'read' lane extends to c. 170-180 by adding attestation termini (Papias, Muratorian Fragment, Irenaeus) as positions. These are latest dates by which the book existed or was named, not the first audience's reception, which the brief defines as the 'read' lane. The Pauline and Hebrews-Revelation analysts set 'read' equal to the composition positions. Across the three analysts the same kind of evidence is placed in different lanes, so the three-time band is not comparable from book to book.",
+   "evidence": "Matt.json timeline.read.positions contain 'None..130' (Papias) and/or 'None..170'/'None..180' (Muratorian, Irenaeus); compare Rom.json, Phil.json, Heb.json, Rev.json, where read = written positions.",
+   "proposed_fix": "Make timeline.read follow the composition positions only (first audience on receipt, by inference), as in the other two corpora. Move the attestation termini into timeline.written as explicit 'terminus ante quem' positions (from null, to = year) or into the basis text, and apply the same rule in all 27 New Testament records."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Major ancient witnesses on Matthew are missing: Jerome, De viris illustribus 3 (Matthew composed the Gospel in Hebrew; a copy kept in the library at Caesarea), which the brief places in tier 5 and which the record excludes as 'outside tier 4'; Eusebius, EH 3.24.6 (Matthew wrote when about to go to other peoples); EH 5.10.3 (Pantaenus found Matthew 'in Hebrew letters' in India).",
+   "evidence": "witnesses[] contains Papias, Irenaeus, Origen, Clement, Tertullian, Justin, papyri; unresolved[4] states Jerome was 'outside tier 4' and not examined. BRIEF.md tier 5 names Jerome explicitly.",
+   "proposed_fix": "Add the three witnesses with links found by search (Jerome: newadvent.org/fathers/2708.htm, already used in Heb.json; Eusebius book 3 and 5 pages), tier 5 and 4 respectively, and add them to conflicts[0] (language)."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[0].tiers",
+   "problem": "Tier 3 (Josephus, for Herod's death) is claimed, but no Josephus witness appears in the record.",
+   "evidence": "witnesses[] has no Josephus entry.",
+   "proposed_fix": "Add Josephus, Antiquities 17 on Herod's death as a tier-3 witness with link, or remove '3' from the tiers."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[8].link; witnesses[10].link; scholarship[2].link",
+   "problem": "Link host or path is malformed or non-canonical: https://Www.Wikipedia.org/wiki/Papyrus_4; https://www.magd.ox.ac.uk/blog/the-magdalen-papyrus-p64-possibly-the- (path truncated); https://wikipedia.com/wiki/Griesbach_theory.",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony",
+   "problem": "Reference style differs from the Hebrews-Revelation records (abbreviations without spaces such as '2Tim', 'Phlm 24' without chapter, versus full book names there). Harmless but inconsistent for automated linking.",
+   "evidence": "Script parsing of refs across the 27 records.",
+   "proposed_fix": "Adopt one reference style for all NT records (e.g. 'Phlm 1:24', '2 Tim 4:11')."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

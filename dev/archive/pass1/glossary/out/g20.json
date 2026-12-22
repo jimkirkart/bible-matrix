@@ -1,0 +1,1475 @@
+[
+ {
+  "id": "G:βασανιστησ",
+  "type": "candidate",
+  "lemma": "βασανιστής",
+  "transliteration": "basanistēs",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Matt.18.34"
+  ],
+  "count": 1,
+  "passages": [
+   "Matt.18.31a"
+  ],
+  "meaning": "In the parable of the unforgiving servant the angry master hands the servant over 'to the torturers' until he repays the whole debt; the term denotes those who inflict torment, here functioning as gaolers who hold a debtor under duress.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "βασανιστής, -οῦ, ὁ (< βασανίζω), properly 'a torturer'; 'used of a gaoler, Mt 18:34'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "The noun βασανιστής does not occur in Brenton's Greek Old Testament; a stem search finds only the related neuter βασανιστήριον ('instrument of torture') at 4 Macc 6:1; 8:11, 18, 24.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Abbott-Smith gives the proper sense 'torturer' and notes the application to a gaoler at Matt 18:34; whether the figures are torturers in the strict sense or gaolers who keep the debtor in harsh custody is a matter of emphasis rather than a lexical dispute.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/61-Mt-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:αυτοπτησ",
+  "type": "candidate",
+  "lemma": "αὐτόπτης",
+  "transliteration": "autoptēs",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Luke.1.2"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.1.1a"
+  ],
+  "meaning": "In the prologue to Luke those who handed down the tradition are described as 'eyewitnesses and servants of the word' from the beginning: persons who had seen the events for themselves.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "αὐτόπτης, -ου, ὁ, 'an eye-witness: Lk 1:2'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (αὐτοπτ-).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:θηρευω",
+  "type": "candidate",
+  "lemma": "θηρεύω",
+  "transliteration": "thēreuō",
+  "pos": "verb",
+  "occurrences": [
+   "Luke.11.54"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.11.53a"
+  ],
+  "meaning": "The scribes and Pharisees lie in wait for Jesus 'to catch something out of his mouth': the hunting verb is used figuratively of trying to trap him in an incriminating statement.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "θηρεύω (< θήρα), '[in LXX for צוּד, etc.;] to hunt, ensnare, catch: metaph., Lk 11:54'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "The verb is common in the Septuagint, literally of hunting game and figuratively of pursuing people: Gen 27:3, 5, 33; Lev 17:13; Job 18:7; 38:39; Ps 58:4; 139:12 (LXX numbering; MT 59:4; 140:12); Eccl 9:12; Jer 5:6; 16:16; Lam 3:52; 4:18; Sir 27:19. Abbott-Smith notes that it renders Hebrew צוּד.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:υποκρινομαι",
+  "type": "candidate",
+  "lemma": "ὑποκρίνομαι",
+  "transliteration": "hypokrinomai",
+  "pos": "verb (deponent)",
+  "occurrences": [
+   "Luke.20.20"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.20.20a"
+  ],
+  "meaning": "The opponents send agents 'pretending to be righteous' so that they may seize on something Jesus says: the verb denotes feigning or playing a part.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "ὑποκρίνομαι: originally 'to answer, reply' (Homer, Herodotus), then 'to answer on the stage, play a part'; 'metaph., to feign, pretend (Demos., Polyb.): c. acc. et inf., Lk 20:20 (cf. Ps Sol 4:22)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Occurs in the Greek deuterocanonical books: Sir 1:29; 35:15; 36:2 (Brenton numbering; Abbott-Smith 35(32):15, 36(33):2); 2 Macc 5:25; 6:21, 24; 4 Macc 6:15, 17. Abbott-Smith also cites Job 39:32 (40:2) in Codex Sinaiticus (first hand) and Psalms of Solomon 4:22.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:γενετη",
+  "type": "candidate",
+  "lemma": "γενετή",
+  "transliteration": "genetē",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "John.9.1"
+  ],
+  "count": 1,
+  "passages": [
+   "John.9.1a"
+  ],
+  "meaning": "Jesus sees a man 'blind from birth' (ἐκ γενετῆς); the phrase fixes the blindness as congenital, which prompts the disciples' question about whose sin caused it.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "γενετή, -ῆς, ἡ, Ionic for γενεά; '[in LXX: Le 25:47 (עֵקֶר מִשְׁפַּחַת), Es 4:17 *;] birth: ἐκ γ., Jo 9:1'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Lev 25:47 (ἐκ γενετῆς, of a sojourner's family stock) and in the Greek additions to Esther at Brenton's Esth 4:18 (Abbott-Smith: Es 4:17).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:μεγαλειοσ",
+  "type": "candidate",
+  "lemma": "μεγαλεῖος",
+  "transliteration": "megaleios",
+  "pos": "adjective (here substantival neuter plural)",
+  "occurrences": [
+   "Acts.2.11"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.2.9a"
+  ],
+  "meaning": "At Pentecost the crowd hears the apostles speaking in their own languages 'the mighty deeds of God' (τὰ μεγαλεῖα τοῦ θεοῦ): the neuter plural adjective denotes God's magnificent works.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "μεγαλεῖος, -εία, -εῖον (< μέγας), '[in LXX: Ps 70 (71):19 (גָּדוֹל), al., freq. in Sir;] magnificent, splendid (Xen., Plut., al.): Ac 2:11'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Deut 11:2; Tob 11:15; Sir 17:8, 10, 13; 18:4; 33:8; 42:21; 43:15; 45:24; 2 Macc 3:34; 7:17; 3 Macc 7:22 (Brenton numbering); Abbott-Smith also cites Ps 70(71):19, which could not be checked because the Brenton file available lacks that verse. The related noun μεγαλειότης is excluded.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:σκληροτραχηλοσ",
+  "type": "candidate",
+  "lemma": "σκληροτράχηλος",
+  "transliteration": "sklērotrachēlos",
+  "pos": "adjective",
+  "occurrences": [
+   "Acts.7.51"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.7.51a"
+  ],
+  "meaning": "Stephen calls his hearers 'stiff-necked and uncircumcised in heart and ears': obstinate and unwilling to yield, like their ancestors who resisted the Spirit.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "σκληροτράχηλος, -ον (σκληρός, τράχηλος), '[in LXX: Ex 33:3, 5 (קְשֵׁה־עֹרֶף), etc.;] stiff-necked: metaph., Ac 7:51'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Exod 33:3, 5; 34:9; Deut 9:6, 13; Prov 29:1; Sir 16:11; Bar 2:30. In the Pentateuch it renders the Hebrew idiom 'hard of neck' used of Israel, which is the background of Stephen's charge.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:κολωνια",
+  "type": "candidate",
+  "lemma": "κολωνία",
+  "transliteration": "kolōnia",
+  "pos": "noun, feminine (Latin loanword)",
+  "occurrences": [
+   "Acts.16.12"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.16.11a"
+  ],
+  "meaning": "Philippi is described as a city of Macedonia and 'a colony', that is, a Roman colonia with the legal status of a settlement of Roman citizens.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "κολωνία (Rec. -ώνια), -ας, ἡ (< Lat. colonia), 'a colony: Ac 16:12 (v. Lft., Phi., 50 f.)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (κολωνι-); the word is a Latin loan.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:διοπετησ",
+  "type": "candidate",
+  "lemma": "διοπετής",
+  "transliteration": "diopetēs",
+  "pos": "adjective (here substantival neuter)",
+  "occurrences": [
+   "Acts.19.35"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.19.35a"
+  ],
+  "meaning": "The Ephesian town clerk calls the city temple-warden of Artemis 'and of the thing fallen from heaven', an object (probably a cult image or sacred stone) believed to have fallen from Zeus or the sky.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "διοπετής (also διϊπ-), -ές (< δῖος, πίπτω), 'fallen from heaven (R, mg.): τὸ δ. (sc. ἄγαλμα, statue, image), Ac 19:35'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (διοπετ-, διιπετ-).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "The meaning 'fallen from heaven' is clear; what the neuter substantive refers to is not stated. Abbott-Smith supplies ἄγαλμα ('statue, image'), implying a cult statue; the Revised Version margin renders 'fallen from heaven'; the term could also denote a meteoric stone. The text does not decide between an image and a stone.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:βιωσισ",
+  "type": "candidate",
+  "lemma": "βίωσις",
+  "transliteration": "biōsis",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Acts.26.4"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.26.4a"
+  ],
+  "meaning": "Paul says that all the Jews know 'my manner of life from my youth': his way of living and conduct as a Pharisee.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "βίωσις, -εως, ἡ (< βιόω), '[in LXX: Si prol. 12 *;] manner of life: Ac 26:4'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Once, in the prologue to Sirach (Brenton key Sir 1:1, which contains the prologue; Abbott-Smith: Si prol. 12).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:δικαιοκρισια",
+  "type": "candidate",
+  "lemma": "δικαιοκρισία",
+  "transliteration": "dikaiokrisia",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Rom.2.5"
+  ],
+  "count": 1,
+  "passages": [
+   "Rom.2.4a"
+  ],
+  "meaning": "Paul warns the impenitent that they store up wrath for the day of wrath and 'revelation of the righteous judgment of God': God's just verdict made manifest.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "δικαιοκρισία, -ας, ἡ, 'righteous judgment: Ro 2:5 (cf. τ. δικαίας κρίσεως, II Th 1:5; τὴν δ. κ., Jo 7:24. For use in π., v. Deiss., LAE, 89 f.)' (π. = papyri).",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (δικαιοκρισ-). Abbott-Smith refers to its use in the papyri (Deissmann, Light from the Ancient East, 89 f.) and to the equivalent phrase δικαία κρίσις.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:λειμμα",
+  "type": "candidate",
+  "lemma": "λεῖμμα",
+  "transliteration": "leimma",
+  "pos": "noun, neuter",
+  "occurrences": [
+   "Rom.11.5"
+  ],
+  "count": 1,
+  "passages": [
+   "Rom.11.5a"
+  ],
+  "meaning": "Paul argues that 'at the present time there is a remnant chosen by grace': a residue of Israel preserved by God's election, as in the seven thousand of Elijah's time.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "λεῖμμα (WH λίμμα), -τος, τό (< λείπω), '[in LXX: IV Ki 19:4 A (שְׁאֵרִית)*;] a remnant: Ro 11:5'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "2 Kgs 19:4 (4 Kingdoms), 'pray for the remnant (τοῦ λείμματος) that is found', rendering שְׁאֵרִית.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:εγκοπη",
+  "type": "candidate",
+  "lemma": "ἐγκοπή",
+  "transliteration": "enkopē",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "1Cor.9.12"
+  ],
+  "count": 1,
+  "passages": [
+   "1Cor.9.12a"
+  ],
+  "meaning": "Paul says he endures everything rather than put 'any hindrance' in the way of the gospel: an obstacle that would interrupt its progress.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "Under ἐνκοπή (Rec. ἐγκ-), -ῆς, ἡ (< ἐγκόπτω): 'an incision, a cutting, break. Metaph., an interruption, a hindrance: I Co 9:12'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "The noun does not occur in Brenton's Greek Old Testament; a stem search finds only the unrelated adjective ἔγκοπος ('wearisome') at Job 19:2; Eccl 1:8; Isa 43:23.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/67-1Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:καπηλευω",
+  "type": "candidate",
+  "lemma": "καπηλεύω",
+  "transliteration": "kapēleuō",
+  "pos": "verb",
+  "occurrences": [
+   "2Cor.2.17"
+  ],
+  "count": 1,
+  "passages": [
+   "2Cor.2.14a"
+  ],
+  "meaning": "Paul contrasts himself with the many who are 'peddling' the word of God: treating it as merchandise for gain, or, on the alternative sense, adulterating it as a dishonest retailer waters wine.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "καπηλεύω (< κάπηλος, a huckster, cf. Is 1:22 LXX, Si 26:29), 'to make a trade of (RV, mg., make merchandise of), or perhaps (cf. Is 1:22 LXX) to corrupt (RV, txt.): II Co 2:17'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "The verb does not occur in Brenton's Greek Old Testament; the noun κάπηλος occurs at Isa 1:22 ('thy wine merchants mix the wine with water') and Sir 26:29.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Two senses are proposed. (1) 'To make a trade of, peddle', from κάπηλος, a retail dealer (Revised Version margin). (2) 'To corrupt, adulterate', supported by the association of the κάπηλος with diluting wine in Isa 1:22 LXX (Revised Version text). The following ἐξ εἰλικρινείας ('from sincerity') fits either sense.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/68-2Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:καταρτισισ",
+  "type": "candidate",
+  "lemma": "κατάρτισις",
+  "transliteration": "katartisis",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "2Cor.13.9"
+  ],
+  "count": 1,
+  "passages": [
+   "2Cor.13.7a"
+  ],
+  "meaning": "Paul prays for the Corinthians' 'restoration' or 'being made complete': their being put in proper order.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "κατάρτισις, -εως, ἡ (< καταρτίζω), 'a strengthening, making fit: in ethical sense, II Co 13:9'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "The noun does not occur in Brenton's Greek Old Testament; only the cognate verb καταρτίζω is found (e.g. Ezra 4:12-16; 5:3-11; Ps 8:3; 39:7, LXX numbering).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "The base verb καταρτίζω covers both 'restore, mend' and 'equip, make complete'. Abbott-Smith glosses 'a strengthening, making fit'; English versions render 'perfecting' or 'restoration'. Both senses are possible after the discord addressed in the letter.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/68-2Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:καταρτισμοσ",
+  "type": "candidate",
+  "lemma": "καταρτισμός",
+  "transliteration": "katartismos",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Eph.4.12"
+  ],
+  "count": 1,
+  "passages": [
+   "Eph.4.11a"
+  ],
+  "meaning": "The gifts of apostles, prophets, evangelists, pastors and teachers are given 'for the equipping of the saints for the work of ministry': fitting them out or bringing them to completeness.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "καταρτισμός, -οῦ, ὁ, '[in Sm.: Is 38:12*;] = κατάρτισις (but v. ICC, Eph 4:12): Eph 4:12'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not in Brenton's Greek Old Testament by stem search (καταρτισμ-); Abbott-Smith cites it from Symmachus at Isa 38:12.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Abbott-Smith equates it with κατάρτισις ('making fit, strengthening') but notes the International Critical Commentary's discussion of a distinct nuance at Eph 4:12. Proposed senses are 'equipping, preparing' and 'perfecting, completing'.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/70-Eph-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:στερεωμα",
+  "type": "candidate",
+  "lemma": "στερέωμα",
+  "transliteration": "stereōma",
+  "pos": "noun, neuter",
+  "occurrences": [
+   "Col.2.5"
+  ],
+  "count": 1,
+  "passages": [
+   "Col.2.4a"
+  ],
+  "meaning": "Paul rejoices to see the Colossians' good order and 'the firmness of your faith in Christ': its solidity and steadfastness.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "στερέωμα, -τος, τό (< στερεόω), 'a solid body; a support, foundation (Arist., al.); metaph., strength ...; steadfastness, firmness: τ. πίστεως, Col 2:5; the dome of heaven ... the firmament (LXX)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Frequent: for the 'firmament' (רָקִיעַ) at Gen 1:6-8, 14-20; Ps 18:2 and 150:1 (LXX numbering); Ezek 1:22-25; 10:1; and figuratively for 'strength, support' at Ps 17:3; 70:3; 72:4 (LXX); Ezek 13:5; also Exod 24:10; Deut 33:26; Esth 9:29; Sir 43:1, 8; 1 Macc 9:14; 1 Esd 8:81.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "The lexicon gives 'steadfastness, firmness' for Col 2:5. Some interpreters, noting the paired τάξις ('order'), read both terms as military images (a soldiers' ordered rank and solid front); this is an interpretive proposal and Abbott-Smith does not record it.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/72-Col-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:υπεραυξανω",
+  "type": "candidate",
+  "lemma": "ὑπεραυξάνω",
+  "transliteration": "hyperauxanō",
+  "pos": "verb",
+  "occurrences": [
+   "2Thess.1.3"
+  ],
+  "count": 1,
+  "passages": [
+   "2Thess.1.3a"
+  ],
+  "meaning": "Paul gives thanks because the Thessalonians' faith 'is growing abundantly', beyond ordinary measure.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "ὑπεραυξάνω, 'to increase beyond measure: II Th 1:3 (v. Lft., Notes, 98)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (ὑπεραυξ-).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/74-2Th-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:ψευδωνυμοσ",
+  "type": "candidate",
+  "lemma": "ψευδώνυμος",
+  "transliteration": "pseudōnymos",
+  "pos": "adjective",
+  "occurrences": [
+   "1Tim.6.20"
+  ],
+  "count": 1,
+  "passages": [
+   "1Tim.6.20a"
+  ],
+  "meaning": "Timothy is told to avoid the contradictions 'of what is falsely called knowledge': a γνῶσις that bears the name without deserving it.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "ψευδώνυμος, -ον (< ψευδής, ὄνομα), 'under a false name, falsely called: I Ti 6:20 (Æsch., Plut., al.)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (ψευδωνυμ-). Abbott-Smith cites classical use in Aeschylus and Plutarch.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/75-1Ti-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:σωφρονιζω",
+  "type": "candidate",
+  "lemma": "σωφρονίζω",
+  "transliteration": "sōphronizō",
+  "pos": "verb",
+  "occurrences": [
+   "Titus.2.4"
+  ],
+  "count": 1,
+  "passages": [
+   "Titus.2.3a"
+  ],
+  "meaning": "Older women are to teach what is good so that they may 'train' or 'bring to sound judgment' the younger women to love their husbands and children.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "σωφρονίζω, '[in Aq.: Is 38:16 *;] to make σώφρων, recall one to his senses, control (RV, train): c. acc. pers., Tit 2:4'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (σωφρονιζ-, σωφρονισ-); Abbott-Smith cites it from Aquila at Isa 38:16.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Abbott-Smith lists 'to make σώφρων', 'recall one to his senses', 'control', and the Revised Version's 'train'. Whether the verb here means 'admonish, bring to their senses' (corrective) or 'train, school in self-control' (formative) is a matter of emphasis.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/77-Tit-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:αφομοιοω",
+  "type": "candidate",
+  "lemma": "ἀφομοιόω",
+  "transliteration": "aphomoioō",
+  "pos": "verb",
+  "occurrences": [
+   "Heb.7.3"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.7.1a"
+  ],
+  "meaning": "Melchizedek, without recorded father, mother or genealogy, is 'made like to the Son of God' and remains a priest for ever: the perfect passive participle presents him as resembling, or likened to, the Son.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "ἀφομοιόω, '[in LXX: Wi 13:14, Ep. Jer 5, 63, 71*;] to make like: pass., He 7:3'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Letter of Jeremiah 5 (twice), 63, 71 (Brenton keys LJE 1:5, 63, 71). At Wis 13:14, which Abbott-Smith cites, Brenton's text reads ὡμοίωσεν rather than a form of ἀφομοιόω. Sir 1:1 (prologue) ἀφόμοιον is a different word.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:καταγωνιζομαι",
+  "type": "candidate",
+  "lemma": "καταγωνίζομαι",
+  "transliteration": "katagōnizomai",
+  "pos": "verb (deponent)",
+  "occurrences": [
+   "Heb.11.33"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.11.32a"
+  ],
+  "meaning": "The heroes of faith 'conquered kingdoms': they struggled against and overcame them.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "καταγωνίζομαι, deponent, a 'perfective' compound; 'to struggle against; to conquer, overcome: He 11:33'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament by stem search (καταγωνι-, κατηγωνι-).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:νομοθετησ",
+  "type": "candidate",
+  "lemma": "νομοθέτης",
+  "transliteration": "nomothetēs",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Jas.4.12"
+  ],
+  "count": 1,
+  "passages": [
+   "Jas.4.11a"
+  ],
+  "meaning": "James says there is one 'lawgiver' and judge, who can save and destroy; therefore no one should judge a neighbour.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "νομοθέτης, -ου, ὁ (< νόμος, τίθημι), '[in LXX: Ps 9:20*;] a lawgiver: Ja 4:12'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Ps 9:21 in Brenton's numbering (Abbott-Smith 9:20; MT 9:21): 'Appoint, O Lord, a lawgiver over them'. The cognate verb νομοθετέω is more frequent (e.g. Exod 24:12; Deut 17:10; Ps 24:8; 26:11; 83:7, LXX).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/80-Jas-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:χαρτησ",
+  "type": "candidate",
+  "lemma": "χάρτης",
+  "transliteration": "chartēs",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "2John.1.12"
+  ],
+  "count": 1,
+  "passages": [
+   "2John.1.12a"
+  ],
+  "meaning": "The elder has much to write but does not wish to do so 'with paper and ink', hoping instead to speak face to face; χάρτης is a sheet of papyrus writing material.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "χάρτης, -ου, ὁ, '[in LXX: Is 8:1 A, Je 43 (36):2, 6, 23 (מְגִלָּה) *;] a sheet of paper, made of papyrus strips ...: II Jo 12 (Plat., Inscr.)'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Not found in Brenton's Greek Old Testament in this form; Brenton reads the diminutive χαρτίον at Jer 43:2, 4, 6 (LXX numbering; MT 36). Abbott-Smith reports χάρτης at Isa 8:1 in Codex Alexandrinus, where Brenton's text has τόμος, and at Jer 43(36):2, 6, 23.",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/84-2Jn-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:γωγ",
+  "type": "candidate",
+  "lemma": "Γώγ",
+  "transliteration": "Gōg",
+  "pos": "proper noun, indeclinable",
+  "occurrences": [
+   "Rev.20.8"
+  ],
+  "count": 1,
+  "passages": [
+   "Rev.20.7a"
+  ],
+  "meaning": "After the thousand years Satan goes out to deceive the nations at the four corners of the earth, 'Gog and Magog', and gather them for battle; the names, drawn from Ezekiel 38-39, stand for the nations hostile to God's people.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922)",
+    "text": "Γώγ, ὁ (Heb. גּוֹג), indeclinable, 'Gog, assoc. with Magog (q.v.): Re 20:8'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich"
+   },
+   {
+    "source": "Abbott-Smith, TEI markup",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "finding": "Ezek 38:2, 14, 17, 18; 39:1, 6, 11, 15; also Num 24:7 (where the Hebrew has Agag); Amos 7:1 (Septuagint only); Sir 48:17 (Brenton text).",
+    "source": "Brenton Greek text (keys in Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/87-Re-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "U:παχύνω",
+  "type": "check",
+  "lemma": "παχύνω",
+  "status": "not rare",
+  "reason": "The MorphGNT lemma is παχύνομαι, which occurs twice (Matt 13:15 and Acts 28:27, both quoting Isa 6:10).",
+  "occurrences": [
+   "Matt.13.15",
+   "Acts.28.27"
+  ],
+  "count": 2,
+  "passages": [
+   "Matt.13.13a",
+   "Acts.28.25a"
+  ]
+ },
+ {
+  "id": "U:παραλύω",
+  "type": "check",
+  "lemma": "παραλύω",
+  "status": "not rare",
+  "reason": "The MorphGNT lemma is παραλύομαι, which occurs five times (Luke 5:18, 24; Acts 8:7; 9:33; Heb 12:12).",
+  "occurrences": [
+   "Luke.5.18",
+   "Luke.5.24",
+   "Acts.8.7",
+   "Acts.9.33",
+   "Heb.12.12"
+  ],
+  "count": 5,
+  "passages": [
+   "Luke.5.17a"
+  ]
+ },
+ {
+  "id": "U:συντίθημι",
+  "type": "check",
+  "lemma": "συντίθημι",
+  "status": "not rare",
+  "reason": "The MorphGNT lemma is συντίθεμαι, which occurs three times (Luke 22:5; John 9:22; Acts 23:20).",
+  "occurrences": [
+   "Luke.22.5",
+   "John.9.22",
+   "Acts.23.20"
+  ],
+  "count": 3,
+  "passages": [
+   "Acts.23.20a"
+  ]
+ },
+ {
+  "id": "U:κοιμάω",
+  "type": "check",
+  "lemma": "κοιμάω",
+  "status": "not rare",
+  "reason": "The MorphGNT lemma is κοιμάομαι, which occurs eighteen times, including three times in 1 Thess 4:13-15.",
+  "occurrences": [
+   "Matt.27.52",
+   "Matt.28.13",
+   "Luke.22.45",
+   "John.11.11",
+   "John.11.12",
+   "Acts.7.60",
+   "Acts.12.6",
+   "Acts.13.36",
+   "1Cor.7.39",
+   "1Cor.11.30",
+   "1Cor.15.6",
+   "1Cor.15.18",
+   "1Cor.15.20",
+   "1Cor.15.51",
+   "1Thess.4.13",
+   "1Thess.4.14",
+   "1Thess.4.15",
+   "2Pet.3.4"
+  ],
+  "count": 18,
+  "passages": [
+   "1Thess.4.13a"
+  ]
+ },
+ {
+  "id": "H5551",
+  "type": "candidate",
+  "lemma": "סֻלָּם",
+  "transliteration": "sullam",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Gen.28.12"
+  ],
+  "count": 1,
+  "passages": [
+   "Gen.28.10a"
+  ],
+  "meaning": "In Jacob's dream at Bethel a סֻלָּם stands set on the earth with its top reaching heaven, and the messengers of God ascend and descend on it: an ascending structure linking earth and heaven, conventionally a ladder or stairway.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "סֻלָּם n.m. 'ladder;—Gn 28:12 (E)'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "Gen 28:12",
+    "greek": "κλίμαξ",
+    "english": "ladder",
+    "note": null,
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "BDB and the Septuagint (κλίμαξ, which can denote a ladder or a flight of steps) give 'ladder'. Strong's dictionary derives the noun from סָלַל 'cast up, raise (a highway)' and defines it as 'a stair-case'; on that derivation the image may be a stairway or ramp rather than a ladder. The single occurrence does not settle between the two.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H843",
+  "type": "candidate",
+  "lemma": "אַשְׁרֵי",
+  "status": "not rare",
+  "reason": "The match is wrong: Strong's H843 is the gentilic אָשֵׁרִי 'Asherite' (Judg 1:32), whereas the passages use the interjection-noun אַשְׁרֵי 'happy, blessed' (Strong's H835), which occurs 45 times in OSHB.",
+  "passages": [
+   "Deut.33.26a",
+   "Isa.32.19a",
+   "Isa.56.1a",
+   "Ps.1.1a",
+   "Ps.41.2a",
+   "Ps.84.2a",
+   "Ps.94.12a",
+   "Ps.106.1a",
+   "Ps.112.1a",
+   "Ps.128.1b",
+   "Ps.144.12a",
+   "Ps.146.5a",
+   "Job.5.17a",
+   "Prov.3.13a",
+   "Prov.8.32a",
+   "Prov.14.20a",
+   "Eccl.10.16a",
+   "Dan.12.11a"
+  ]
+ },
+ {
+  "id": "H5438",
+  "type": "candidate",
+  "lemma": "סִבָּה",
+  "transliteration": "sibbah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "1Kgs.12.15"
+  ],
+  "count": 1,
+  "passages": [
+   "1Kgs.12.15a"
+  ],
+  "meaning": "Rehoboam did not listen to the people 'because it was a turn of affairs from the LORD', brought about so that the LORD might fulfil the word spoken through Ahijah to Jeroboam: the noun denotes an outcome turned or arranged by God.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "סִבָּה n.f. 'turn of affairs;—only abs. 1 K 12:15'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "1 Kgdms (3 Kingdoms) 12:15",
+    "greek": "μεταστροφή",
+    "english": "change, turning",
+    "note": "The parallel at 2 Chr 10:15 reads the related noun נְסִבָּה (Strong's H5252, also occurring once), which the Septuagint likewise renders μεταστροφή.",
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Kgs.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H969",
+  "type": "candidate",
+  "lemma": "בָּחוֹן",
+  "transliteration": "bachon",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Jer.6.27"
+  ],
+  "count": 1,
+  "passages": [
+   "Jer.6.27a"
+  ],
+  "meaning": "The LORD tells Jeremiah, 'I have made you a בָּחוֹן among my people ... that you may know and test (וּבָחַנְתָּ) their way'; the following verses use the imagery of refining silver, so the prophet is cast as one who tests the people as metal is tested.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "בָּחוֹן n.[m.] 'assayer, one who tries metals Je 6:27'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "Jer 6:27",
+    "greek": "δοκιμαστής",
+    "english": "tester, assayer",
+    "note": "The Septuagint reads 'I have made you a tester among tested peoples', taking מִבְצָר ('fortress') in a different sense.",
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Two senses are proposed. (1) 'Assayer, tester' (BDB), supported by the cognate verb בָּחַן in the same verse, the refining imagery of verses 28-30, and the Septuagint's δοκιμαστής. (2) 'Tower, watchtower', as in the JPS 1917 rendering given in the matrix ('a tower and a fortress'), relating the word to בַּחוּן 'siege-tower' (Isa 23:13) and to the parallel מִבְצָר 'fortress'.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H4644",
+  "type": "candidate",
+  "lemma": "מֹף",
+  "transliteration": "Moph",
+  "pos": "proper noun, place",
+  "occurrences": [
+   "Hos.9.6"
+  ],
+  "count": 1,
+  "passages": [
+   "Hos.9.4a"
+  ],
+  "meaning": "Hosea announces that those who flee destruction will be gathered by Egypt and buried by מֹף, Memphis, the ancient capital of Lower Egypt; the city stands for death in exile.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "מֹף n.pr.loc. 'Memphis'; the same city is spelled נֹף elsewhere, and BDB enters נֹף with a cross-reference 'v. מֹף'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "Hos 9:6",
+    "greek": "Μέμφις",
+    "english": "Memphis",
+    "note": "The Septuagint makes Memphis the subject of 'shall receive them' and reads the following מַחְמַד as a place name, Μαχμάς, which 'shall bury them'.",
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H7370",
+  "type": "candidate",
+  "lemma": "רָחַשׁ",
+  "transliteration": "rachash",
+  "pos": "verb (Qal)",
+  "occurrences": [
+   "Ps.45.2"
+  ],
+  "count": 1,
+  "passages": [
+   "Ps.45.2a"
+  ],
+  "meaning": "The psalmist says 'my heart רָחַשׁ a good word' before addressing the king: the heart is stirred and brims over with the composition he is about to speak, his tongue being the pen of a ready scribe.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "רָחַשׁ vb. 'keep moving, stir;—ψ 45:2'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "Ps 44:2 (LXX numbering)",
+    "greek": "ἐξηρεύξατο",
+    "english": "poured forth, uttered (literally 'belched forth')",
+    "note": null,
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "BDB gives 'keep moving, stir' (the heart is astir with a theme); the Septuagint's ἐξηρεύξατο and the JPS 1917 'overfloweth' take it as pouring forth or overflowing. The related noun מַרְחֶשֶׁת 'stew-pan' (Lev 2:7; 7:9), from the same root, is compatible with an image of bubbling over. These are differences of image rather than of the basic sense of inner agitation that issues in speech.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H4000",
+  "type": "candidate",
+  "lemma": "מֵבִין",
+  "status": "not rare",
+  "reason": "The form is the Hiphil participle of בִּין 'understand' (Strong's H995, 171 tokens in OSHB), so tagged at Prov 17:10, 1 Chr 15:22 and 1 Chr 25:7; Strong's H4000 (מָבוֹן) has no occurrence in OSHB.",
+  "occurrences": [
+   "Prov.17.10",
+   "1Chr.15.22",
+   "1Chr.25.7"
+  ],
+  "count": 3,
+  "passages": [
+   "Prov.17.10a",
+   "1Chr.15.22a",
+   "1Chr.25.7a"
+  ]
+ },
+ {
+  "id": "H5206",
+  "type": "candidate",
+  "lemma": "נִידָה",
+  "transliteration": "nidah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Lam.1.8"
+  ],
+  "count": 1,
+  "passages": [
+   "Lam.1.8a"
+  ],
+  "meaning": "Jerusalem 'has sinned grievously; therefore she has become a נִידָה'; those who honoured her despise her because they have seen her nakedness. The word describes her degraded state, either as something unclean and shunned or as an object of head-shaking and derision.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "נִידָה n.f. 'id.' [= נִדָּה, 'impurity (as abhorrent, shunned)'];—'of Jerusalem La 1:8'. BDB lists it under the root נָדַד 'retreat, flee, wander'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "Lam 1:8",
+    "greek": "εἰς σάλον",
+    "english": "into tossing, commotion",
+    "note": "The Septuagint renders 'therefore she came into tossing' (εἰς σάλον), reading the word as derived from a verb of motion.",
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "Three explanations are attested. (1) A by-form of נִדָּה 'impurity, menstrual uncleanness' (BDB 'id.'; JPS 1917 'as one unclean'), supported by the reference to her nakedness and by נִדָּה in Lam 1:17. (2) From נוּד 'shake (the head), wander', giving 'object of head-shaking, scorn' (the matrix gloss) or 'wanderer, exile' (Strong's: 'removal, i.e. exile'). (3) The Septuagint's 'tossing, commotion' (εἰς σάλον), also from a verb of motion. The evidence does not decide among them.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H153",
+  "type": "candidate",
+  "lemma": "אֶדְרָע",
+  "transliteration": "edra'",
+  "pos": "noun (Aramaic)",
+  "occurrences": [
+   "Ezra.4.23"
+  ],
+  "count": 1,
+  "passages": [
+   "Ezra.4.23a"
+  ],
+  "meaning": "After Artaxerxes' letter is read, Rehum and Shimshai go to Jerusalem and stop the Jews' work 'by אֶדְרָע and power': by force of arms. The Aramaic noun is the word for 'arm' with a prefixed aleph, used of force.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "אֶדְרַע n.[f.] 'force;—abs. Ezr 4:23'; listed with the Biblical Aramaic דְּרַע 'arm' (Dn 2:32).",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "source": "BDB, Open Scriptures markup",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": [
+   {
+    "text": "Septuagint",
+    "ref": "2 Esdras (Ezra) 4:23",
+    "greek": "ἐν ἵπποις",
+    "english": "with horses",
+    "note": "The Septuagint reads 'they caused them to cease with horses and an armed force' (ἐν ἵπποις καὶ δυνάμει).",
+    "source": "Brenton Greek Old Testament (lxx_brenton.tsv; Septuagint chapter and verse numbering)",
+    "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  ],
+  "uncertainty": "BDB's 'force' (from 'arm') is the accepted sense. The Septuagint's 'with horses' differs; it may reflect a different reading or a free rendering, and the text does not show which.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+  "status": "entered"
+ },
+ {
+  "id": "U:מְצוּדָה",
+  "type": "check",
+  "lemma": "מְצוּדָה",
+  "status": "not rare",
+  "reason": "מְצוּדָה (Strong's H4686) occurs 23 times in OSHB: 19 in the sense 'stronghold' (e.g. 1 Sam 22:4-5; 2 Sam 5:7; Ps 18:3; 31:3-4; 71:3; 91:2; 144:2) and 4 in the sense 'net' (Ezek 12:13; 13:21; 17:20; Ps 66:11).",
+  "passages": [
+   "1Chr.11.4a",
+   "1Sam.22.3a",
+   "1Sam.22.5a",
+   "Ezek.12.13a",
+   "Ps.144.1b",
+   "Ps.18.2a",
+   "Ps.31.2a",
+   "Ps.71.1a",
+   "Ps.91.1a"
+  ]
+ },
+ {
+  "id": "U:בַּעֲבוּר",
+  "type": "check",
+  "lemma": "בַּעֲבוּר",
+  "status": "not rare",
+  "reason": "בַּעֲבוּר is the preposition בְּ with עֲבוּר 'for the sake of' (Strong's H5668), which occurs 49 times in OSHB (e.g. Gen 18:29; 1 Sam 23:10).",
+  "passages": [
+   "1Sam.23.9a",
+   "2Sam.5.11a",
+   "Gen.18.29a"
+  ]
+ },
+ {
+  "id": "U:מְקַלֵּל",
+  "type": "check",
+  "lemma": "מְקַלֵּל",
+  "status": "not rare",
+  "reason": "מְקַלֵּל is the Piel participle of קָלַל 'curse, be light' (Strong's H7043, 82 tokens in OSHB), occurring at Lev 24:14, 23 among many forms of the verb.",
+  "passages": [
+   "Lev.24.13a",
+   "Lev.24.23a"
+  ]
+ },
+ {
+  "id": "U:צֹלֵעָה",
+  "type": "check",
+  "lemma": "צֹלֵעָה",
+  "status": "not rare",
+  "reason": "צֹלֵעָה is the feminine Qal participle of צָלַע 'limp' (Strong's H6760), which occurs four times: Gen 32:32; Mic 4:6, 7; Zeph 3:19.",
+  "occurrences": [
+   "Gen.32.32",
+   "Mic.4.6",
+   "Mic.4.7",
+   "Zeph.3.19"
+  ],
+  "count": 4,
+  "passages": [
+   "Mic.4.6a",
+   "Zeph.3.18a"
+  ]
+ },
+ {
+  "id": "U:אֲבַעְבֻּעֹת",
+  "type": "check",
+  "lemma": "אֲבַעְבֻּעֹת",
+  "status": "not rare",
+  "reason": "אֲבַעְבֻּעֹת 'blisters, boils' (Strong's H76) occurs twice, at Exod 9:9 and 9:10.",
+  "occurrences": [
+   "Exod.9.9",
+   "Exod.9.10"
+  ],
+  "count": 2,
+  "passages": [
+   "Exod.9.8a"
+  ]
+ },
+ {
+  "id": "U:נִקְלָה",
+  "type": "check",
+  "lemma": "נִקְלָה",
+  "status": "not rare",
+  "reason": "נִקְלָה is the Niphal of קָלָה 'be dishonoured' (Strong's H7034), which occurs six times: Deut 25:3; 27:16; 1 Sam 18:23; Isa 3:5; 16:14; Prov 12:9.",
+  "passages": [
+   "Deut.25.1a"
+  ]
+ },
+ {
+  "id": "U:הִתְחַתֵּן",
+  "type": "check",
+  "lemma": "הִתְחַתֵּן",
+  "status": "not rare",
+  "reason": "הִתְחַתֵּן is the Hithpael of חָתַן 'become a son-in-law, intermarry' (Strong's H2859, 33 tokens in OSHB), occurring four times in 1 Sam 18:21-27 alone.",
+  "passages": [
+   "1Sam.18.22a"
+  ]
+ },
+ {
+  "id": "U:שְׁכוּלָה",
+  "type": "check",
+  "lemma": "שְׁכוּלָה",
+  "status": "not rare",
+  "reason": "שְׁכוּלָה (Isa 49:21) is the feminine Qal passive participle of שָׁכֹל 'be bereaved' (Strong's H7921, 24 tokens in OSHB). The adjacent noun שִׁכֻּלִים 'bereavement' (Isa 49:20, Strong's H7923) does occur once but is not the listed key term.",
+  "passages": [
+   "Isa.49.20a"
+  ]
+ },
+ {
+  "id": "U:שִׁדָּפוֹן",
+  "type": "check",
+  "lemma": "שִׁדָּפוֹן",
+  "status": "not rare",
+  "reason": "שִׁדָּפוֹן 'blight' (Strong's H7711) occurs five times: Deut 28:22; 1 Kgs 8:37; 2 Chr 6:28; Amos 4:9; Hag 2:17.",
+  "occurrences": [
+   "Deut.28.22",
+   "1Kgs.8.37",
+   "2Chr.6.28",
+   "Amos.4.9",
+   "Hag.2.17"
+  ],
+  "count": 5,
+  "passages": [
+   "Hag.2.15a"
+  ]
+ },
+ {
+  "id": "U:הִשְׁפִּיל",
+  "type": "check",
+  "lemma": "הִשְׁפִּיל",
+  "status": "not rare",
+  "reason": "הִשְׁפִּיל is the Hiphil of שָׁפֵל 'be low' (Strong's H8213, 29 tokens in OSHB), here יַשְׁפִּיל at Ps 75:8 and also e.g. 1 Sam 2:7.",
+  "passages": [
+   "Ps.75.7a"
+  ]
+ },
+ {
+  "id": "U:נִרְדָּף",
+  "type": "check",
+  "lemma": "נִרְדָּף",
+  "status": "not rare",
+  "reason": "נִרְדָּף (Eccl 3:15) is the Niphal participle of רָדַף 'pursue' (Strong's H7291, 144 tokens in OSHB).",
+  "passages": [
+   "Eccl.3.14a"
+  ]
+ }
+]

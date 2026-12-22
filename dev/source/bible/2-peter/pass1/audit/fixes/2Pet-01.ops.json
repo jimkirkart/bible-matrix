@@ -1,0 +1,59 @@
+{
+ "unit": "2Pet-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Pet.1.8a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "διὸ μᾶλλον, ἀδελφοί, σπουδάσατε",
+    "note": "comparative μᾶλλον: 'all the more' be diligent; the comparand is not stated"
+   },
+   "reason": "The ranking on μᾶλλον is correct, but the note supplied a comparison ('over against blindness') the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "2Pet.2.9a",
+   "field": "claim",
+   "value": "Peter concludes that the Lord knows how to rescue the godly from trial and to keep the unrighteous under punishment for the day of judgment, especially those who follow the flesh in defiling desire and despise lordship, whom he calls daring and self-willed, blaspheming glories without trembling.",
+   "reason": "κολαζομένους is a present passive participle ('being punished'), as the gloss renders it; the claim had made the punishment wait for the day of judgment."
+  },
+  {
+   "op": "set",
+   "id": "2Pet.2.9a",
+   "field": "ambiguity",
+   "value": "δόξας ('glories') is not defined; referent (angelic beings or other) left open. κολαζομένους τηρεῖν (2:9) may mean keeping the unrighteous under punishment until the day of judgment or keeping them to be punished on that day.",
+   "reason": "The claim silently resolved the known ambiguity of the present participle κολαζομένους."
+  },
+  {
+   "op": "set",
+   "id": "2Pet.2.13a",
+   "field": "claim",
+   "value": "Peter describes the false teachers as suffering wrong as the wage of wrongdoing, counting daytime indulgence pleasure, spots and blemishes reveling while feasting with the readers, with eyes full of adultery and unceasing sin, enticing unstable souls, trained in greed, children of curse.",
+   "reason": "The SBLGNT text has ἀδικούμενοι ('suffering wrong'), as the gloss renders it; 'receiving' reflects the variant κομιούμενοι."
+  },
+  {
+   "op": "set",
+   "id": "2Pet.2.17a",
+   "field": "claim",
+   "value": "Peter calls the false teachers waterless springs and storm-driven mists for whom gloom of darkness is kept; speaking empty boasts they entice those who are barely escaping from those who live in error, promising freedom while slaves of corruption, since one is enslaved to whatever overcomes him.",
+   "reason": "The Greek is ὀλίγως ἀποφεύγοντας τοὺς ἐν πλάνῃ ἀναστρεφομένους: barely escaping those who live in error, not 'escaping error'."
+  },
+  {
+   "op": "renote",
+   "id": "2Pet.3.5a",
+   "ref": "Gen.1.6",
+   "note": "ἐξ ὕδατος καὶ δι’ ὕδατος συνεστῶσα τῷ τοῦ θεοῦ λόγῳ (2 Pet 3:5) ~ וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם (Gen 1:6): a firmament amid the waters at God's word. 2 Peter refers to the formation of heavens and earth; Gen 1:6 itself names only the firmament and the waters.",
+   "reason": "The note implied that Gen 1:6 mentions heavens and earth, which it does not; it now quotes the printed forms in both passages and states what Gen 1:6 contains."
+  },
+  {
+   "op": "renote",
+   "id": "2Pet.2.4a",
+   "ref": "Gen.7.13",
+   "note": "ὄγδοον Νῶε … ἐφύλαξεν (2 Pet 2:5) ~ נֹחַ וְשֵׁם־וְחָם וָיֶפֶת בְּנֵי־נֹחַ וְאֵשֶׁת נֹחַ וּשְׁלֹשֶׁת נְשֵׁי־בָנָיו (Gen 7:13): Noah with seven others, eight persons, entering the ark. The flood itself (κατακλυσμόν, 2 Pet 2:5) is not named in Gen 7:13.",
+   "reason": "The note still cited the Greek OT word κατακλυσμός, which stands in neither Gen 7:13 nor the Hebrew; it now quotes the printed forms in both passages."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,4514 @@
+[
+{
+"id": "EsthGk.0.1a",
+"ref": "EsthGk.0.1",
+"end": "EsthGk.0.3",
+"heb": "ΕΤΟΥΣ δευτέρου βασιλεύοντος Ἀρταξέρξου τοῦ μεγάλου βασιλέως τῇ μιᾷ τοῦ Νεισὰ ἐνύπνιον ἴδεν Μαρδοχαῖος ὁ τοῦ Ἰαείρου τοῦ Σεμεείου τοῦ Κεισαίου ἐκ φυλῆς Βενιαμείν … ἄνθρωπος μέγας, θεραπεύων ἐν τῇ αὐλῇ τοῦ βασιλέως … ἐκ τῆς αἰχμαλωσίας ἧς ᾐχμαλώτευσεν Ναβουχοδονοσὸρ βασιλεὺς Βαβυλῶνος ἐξ Ἰερουσαλὴμ μετὰ Ἰεχονίου τοῦ βασιλέως τῆς Ἰουδαίας",
+"gloss": "In the second year of the reign of Artaxerxes the great king, on the first of Nisa, Mordecai son of Iaeiros son of Semeeios son of Keisaios, of the tribe of Benjamin, saw a dream ... a great man, serving in the court of the king ... he was of the captivity which Nabouchodonosor king of Babylon carried captive from Jerusalem with Iechonias the king of Judea.",
+"claim": "The narrator dates Mordecai's dream to Artaxerxes' second year, 1 Nisa, gives his Benjaminite lineage, and states that he was a great man serving at court in Susa, from the captivity taken from Jerusalem by Nebuchadnezzar with Jeconiah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Mordecai",
+"ref": "EsthGk.0.2",
+"note": "called ἄνθρωπος μέγας, 'a great man'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative opening with dating formula",
+"criterion": "regnal-year date, genealogy and third-person introduction"
+},
+"setting": "Susa; second year of Artaxerxes, first of Nisa",
+"links": [
+{
+"ref": "EsthGk.2.5",
+"type": "repetition",
+"note": "same genealogy Μαρδοχαῖος ὁ τοῦ Ἰαείρου τοῦ Σεμεείου τοῦ Κεισαίου ἐκ φυλῆς Βενιαμείν",
+"to": [
+"EsthGk.2.5a"
+]
+},
+{
+"ref": "2Kgs.24.15",
+"type": "back_reference",
+"note": "exile of Jehoiachin (Ἰεχονίας) by Nebuchadnezzar from Jerusalem",
+"to": [
+"2Kgs.24.13a"
+]
+}
+],
+"divergence": "Opening addition (A) has no counterpart in the Masoretic Esther; a second Greek form (the so-called A or Lucianic text) also exists. MT names the king Ahasuerus (אחשורוש), not Artaxerxes. Unverified.",
+"metaCandidate": "Persian royal chronology (identity of 'Artaxerxes'); Babylonian Chronicle and ration tablets (Jehoiachin's exile)",
+"ambiguity": "Whether Mordecai himself or his ancestor is the one 'of the captivity' is left open by ἦν δέ.",
+"keyTerms": [
+{
+"lemma": "ἐνύπνιον",
+"gloss": "dream"
+},
+{
+"lemma": "αἰχμαλωσία",
+"gloss": "captivity"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: EsthGk.0.1a -> 2Kgs.24.15: Ἰεχονίας"
+]
+},
+{
+"id": "EsthGk.0.4a",
+"ref": "EsthGk.0.4",
+"end": "EsthGk.0.10",
+"heb": "ἰδοὺ φωναὶ καὶ θόρυβος, βρονταὶ καὶ σεισμός, τάραχος ἐπὶ τῆς γῆς … δύο δράκοντες μέγαλοι … ἡτοιμάσθη πᾶν ἔθνος εἰς πόλεμον ὥστε πολεμῆσαι δικαίων ἔθνος … ἐβόησαν πρὸς τὸν θεόν. ἀπὸ δὲ τῆς βοῆς αὐτῶν ἐγένετο ὡσανεὶ ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας … οἱ ταπεινοὶ ὑψώθησαν καὶ κατέφαγον τοὺς ἐνδόξους",
+"gloss": "behold voices and tumult, thunders and earthquake, confusion upon the earth ... two great dragons ... every nation was prepared for war so as to fight a nation of righteous ones ... they cried to God, and from their cry came as from a small spring a great river ... the lowly were exalted and devoured the glorious.",
+"claim": "The narrator reports Mordecai's dream: two great dragons come forth to fight, every nation prepares to war against a righteous nation, a day of darkness and distress falls, the righteous nation cries to God, from their cry a great river arises, light and sun rise, and the lowly are exalted and devour the glorious.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the threatened nation",
+"ref": "EsthGk.0.6",
+"note": "called δικαίων ἔθνος, 'a nation of righteous ones'"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dream report",
+"criterion": "καὶ ἰδού sequence of visionary images introduced by τοῦτο αὐτοῦ τὸ ἐνύπνιον"
+},
+"setting": "Mordecai's dream on 1 Nisa",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε πολεμῆσαι δικαίων ἔθνος",
+"gloss": "so as to fight a righteous nation",
+"class": "purpose",
+"who": "the nations"
+}
+],
+"ambiguity": "The dragons and nations are not identified within this unit; an interpretation of the dream is not given in this chunk.",
+"keyTerms": [
+{
+"lemma": "δράκων",
+"gloss": "dragon"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "βοάω",
+"gloss": "cry out"
+},
+{
+"lemma": "ταπεινός",
+"gloss": "lowly"
+}
+]
+},
+{
+"id": "EsthGk.0.11a",
+"ref": "EsthGk.0.11",
+"end": "EsthGk.0.11",
+"heb": "ἑωρακὼς τὸ ἐνύπνιον τοῦτο, καὶ τί ὁ θεὸς βεβούλευται ποιῆσαι, εἶχεν αὐτὸ ἐν τῇ καρδία, καὶ ἐν παντὶ λόγῳ ἤθελεν ἐπιγνῶναι αὐτὸ ἕως τῆς νυκτός",
+"gloss": "having seen this dream, and what God has resolved to do, he held it in his heart, and in every word he wished to understand it until the night.",
+"claim": "The narrator states that the dream showed what God had resolved to do, and that Mordecai kept it in his heart and sought to understand it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Mordecai on waking",
+"keyTerms": [
+{
+"lemma": "βουλεύω",
+"gloss": "resolve, plan"
+},
+{
+"lemma": "ἐπιγινώσκω",
+"gloss": "understand"
+}
+]
+},
+{
+"id": "EsthGk.0.12a",
+"ref": "EsthGk.0.12",
+"end": "EsthGk.0.16",
+"heb": "ἔμαθεν ὅτι ἑτοιμάζουσιν τὰς χεῖρας ἐπιβαλεῖν Ἀρταξέρξῃ τῷ βασιλεῖ καὶ ὑπέδειξεν τῷ βασιλεῖ περὶ αὐτῶν … ἔγραψεν ὁ βασιλεὺς τοὺς λόγους τούτους εἰς μνημόσυνον, καὶ Μαρδοχαῖος ἔγραψεν περὶ τῶν λόγων τούτων",
+"gloss": "he learned that they were preparing to lay hands on Artaxerxes the king, and he disclosed to the king about them ... the king wrote these words for a memorial, and Mordecai wrote about these words.",
+"claim": "The narrator states that Mordecai overheard two eunuchs, Gabatha and Tharra, plotting against Artaxerxes, informed the king, the eunuchs confessed and were led off; the king recorded the matter as a memorial, Mordecai also wrote about it, and the king appointed him to serve at court with gifts.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.2.21",
+"type": "repetition",
+"note": "a second account of a plot by δύο εὐνοῦχοι against Ἀρταξέρξην, recorded εἰς μνημόσυνον (2.23)",
+"to": [
+"EsthGk.2.21a"
+]
+}
+],
+"divergence": "Addition A; MT has only the plot at Esth 2:21-23 (Bigthan and Teresh). Unverified.",
+"metaCandidate": "Persian court record-keeping (royal chronicles); Herodotus on Persian 'benefactors' lists",
+"ambiguity": "Whether 0.12-16 and 2.21-23 narrate one plot or two is not made explicit.",
+"keyTerms": [
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial record"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+}
+]
+},
+{
+"id": "EsthGk.0.17a",
+"ref": "EsthGk.0.17",
+"end": "EsthGk.0.17",
+"heb": "καὶ ἦν Ἀμὰν Ἀμαδάθου Βουγαῖος ἔνδοξος ἐνώπιον τοῦ βασιλέως, καὶ ἐζήτησεν κακοποιῆσαι τὸν Μαρδοχαῖον καὶ τὸν λαὸν αὐτοῦ ὑπέρ τῶν δύο εὐνούχων τοῦ βασιλέως",
+"gloss": "and Aman son of Amadathos, the Bougaean, was honoured before the king, and he sought to do evil to Mordecai and his people on account of the two eunuchs of the king.",
+"claim": "The narrator states that Haman the Bougaean, honoured by the king, sought to harm Mordecai and his people because of the two eunuchs.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Haman",
+"ref": "EsthGk.0.17",
+"note": "ἔνδοξος before the king, yet sought κακοποιῆσαι"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὑπέρ τῶν δύο εὐνούχων τοῦ βασιλέως",
+"gloss": "on account of the two eunuchs of the king",
+"class": "causal",
+"who": "Haman"
+}
+],
+"divergence": "MT calls Haman 'the Agagite' (האגגי); Greek has Βουγαῖος here and Μακεδών at 8.10a and 9.24. Unverified.",
+"ambiguity": "The text does not say how Haman was connected to the two eunuchs.",
+"keyTerms": [
+{
+"lemma": "κακοποιέω",
+"gloss": "do evil"
+}
+]
+},
+{
+"id": "EsthGk.1.1a",
+"ref": "EsthGk.1.1",
+"end": "EsthGk.1.3",
+"heb": "οὗτος ὁ Ἀρταξέρξης ἀπὸ τῆς Ἰνδικῆς ἑκατὸν εἴκοσι ἑπτὰ χωρῶν ἐκράτησεν … ἐν τῷ τρίτῳ ἔτει βασιλεύοντος αὐτοῦ, δοχὴν ἐποίησεν τοῖς φίλοις καὶ τοῖς λοιποῖς ἔθνεσιν καὶ τοῖς ΙΙερσῶν καὶ Μήδων ἐνδόξοις καὶ τοῖς ἄρχουσιν τῶν σατραπῶν",
+"gloss": "this Artaxerxes ruled from India over one hundred twenty-seven lands ... in the third year of his reign he made a reception for his friends and the other nations and the nobles of the Persians and Medes and the rulers of the satraps.",
+"claim": "The narrator states that Artaxerxes ruled 127 lands from India, was enthroned in Susa, and in his third year gave a banquet for friends, nations, Persian and Median nobles and satrapal rulers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.3.12",
+"type": "repetition",
+"note": "ἑκατὸν εἴκοσι ἑπτὰ χώραις",
+"to": [
+"EsthGk.3.12a"
+]
+},
+{
+"ref": "EsthGk.8.9",
+"type": "repetition",
+"note": "ἑκατὸν εἴκοσι ἑπτὰ σατραπίαις",
+"to": [
+"EsthGk.8.9a"
+]
+}
+],
+"divergence": "MT 1:1 has 'from India to Cush'; Greek 1.1 here only ἀπὸ τῆς Ἰνδικῆς. Unverified.",
+"metaCandidate": "Achaemenid administrative geography (satrapies; Behistun and Persepolis inscriptions; Herodotus 3.89)",
+"keyTerms": [
+{
+"lemma": "χώρα",
+"gloss": "land, province"
+},
+{
+"lemma": "δοχή",
+"gloss": "reception, banquet"
+}
+]
+},
+{
+"id": "EsthGk.1.4a",
+"ref": "EsthGk.1.4",
+"end": "EsthGk.1.8",
+"heb": "μετὰ τὸ δεῖξαι αὐτοῖς τὸν πλοῦτον τῆς βασιλείας αὐτοῦ καὶ τὴν δόξαν τῆς εὐφροσύνης τοῦ πλούτου αὐτοῦ ἐν ἡμέραις ἑκατὸν ὀγδοήκοντα … ἀνεπληρώθησαν αἱ ἡμέραι τοῦ γάμου … ὁ δὲ πότος οὗτος οὐ κατὰ προκείμενον νόμον ἐγένετο· οὕτως δὲ ἠθέλησεν ὁ βασιλεύς",
+"gloss": "after showing them the wealth of his kingdom and the glory of the joy of his wealth for one hundred eighty days ... the days of the wedding were completed ... this drinking-feast was not according to an established law; but so the king willed.",
+"claim": "The narrator describes a 180-day display of royal wealth followed by a six-day drinking feast in the palace court, with lavish furnishings, gold and silver vessels and wine, and states that the drinking was not by a set law but as the king willed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with descriptive list",
+"criterion": "inventory of furnishings within narrative chain"
+},
+"setting": "Susa, court of the royal house",
+"divergence": "τοῦ γάμου ('of the wedding') in 1.5 has no counterpart in MT 1:5. Unverified.",
+"metaCandidate": "Susa and Persepolis palace excavations (apadana, furnishings); Greek accounts of Persian banquets",
+"flag": {
+"reason": "The reference to a wedding (γάμου) in 1.5 is unexplained in context; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πλοῦτος",
+"gloss": "wealth"
+},
+{
+"lemma": "πότος",
+"gloss": "drinking-feast"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "EsthGk.1.9a",
+"ref": "EsthGk.1.9",
+"end": "EsthGk.1.12",
+"heb": "εἰσαγαγεῖν τὴν βασίλισσαν πρὸς αὐτόν, βασιλεύειν αὐτὴν καὶ περιθεῖναι αὐτῇ τὸ διάδημα καὶ δεῖξαι αὐτὴν τοῖς ἄρχουσιν καὶ τοῖς ἔθνεσιν τὸ κάλλος αὐτῆς· ὅτι καλὴ ἦν … οὐκ εἰσήκουσεν αὐτοῦ Ἀστὶν ἡ βασίλισσα ἐλθεῖν μετὰ τῶν εὐνούχων. καὶ ἐλυπήθη ὁ βασιλεὺς καὶ ὠργίσθη",
+"gloss": "to bring the queen to him, to make her queen and put the diadem on her and show her beauty to the rulers and the nations, for she was beautiful ... and Astin the queen did not obey him to come with the eunuchs; and the king was grieved and angered.",
+"claim": "The narrator states that Queen Astin held a feast for the women; on the seventh day the merry king ordered seven eunuchs to bring her to show her beauty, she refused, and the king grew angry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Astin",
+"ref": "EsthGk.1.11",
+"note": "καλὴ ἦν, 'she was beautiful'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "βασίλισσα",
+"gloss": "queen"
+},
+{
+"lemma": "κάλλος",
+"gloss": "beauty"
+}
+]
+},
+{
+"id": "EsthGk.1.13a",
+"ref": "EsthGk.1.13",
+"end": "EsthGk.1.15",
+"heb": "ποιήσατε οὖν περὶ τούτου νόμον καὶ κρίσιν … οἱ πρῶτοι παρακαθήμενοι τῷ βασιλεῖ … κατὰ τοὺς νόμους ὡς δεῖ ποιῆσαι",
+"gloss": "make therefore concerning this a law and judgment ... the first ones sitting beside the king ... according to the laws how one must deal with Astin.",
+"claim": "The narrator reports that the king asked his friends for a law and judgment on Astin, and the leading Persian and Median officials advised him according to the laws because she had not done what the king commanded.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "οἱ πρῶτοι παρακαθήμενοι τῷ βασιλεῖ",
+"note": "the three officials ranked as 'first' among those seated beside the king"
+},
+"metaCandidate": "Persian royal council of seven (Herodotus 3.84; Ezra 7:14)",
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "EsthGk.1.16a",
+"ref": "EsthGk.1.16",
+"end": "EsthGk.1.20",
+"heb": "Oὐ τὸν βασιλέα μόνον ἠδίκησεν Ἀστιν ἡ βασίλισσα … γραφήτω κατὰ τοὺς νόμους Μήδων καὶ Περσῶν … δότω ὁ βασιλεὺς γυναικὶ κρείττονι αὐτῆς … πᾶσαι αἱ γυναῖκες περιθήσουσιν τιμὴν τοῖς ἀνδράσιν ἑαυτῶν, ἀπὸ πτωχοῦ ἕως πλουσίου",
+"gloss": "Not the king only has Astin the queen wronged ... let it be written according to the laws of the Medes and Persians ... let the king give her queenship to a woman better than she ... all the women will give honour to their husbands, from poor to rich.",
+"claim": "Mouchaios tells the king and rulers that Astin wronged all the rulers, that other noble women will dishonour their husbands, and proposes an unalterable written royal decree removing her and giving her queenship to a better woman, so that all wives will honour their husbands.",
+"speaker": {
+"type": "human",
+"name": "Mouchaios",
+"mediator": null
+},
+"addressee": "the king and the rulers",
+"evaluations": [
+{
+"evaluator": "Mouchaios",
+"of": "Astin",
+"ref": "EsthGk.1.16",
+"note": "ἠδίκησεν, 'she wronged' the king and all rulers"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "counsel speech",
+"criterion": "direct speech with conditional proposal εἰ οὖν δοκεῖ τῷ βασιλεῖ and jussives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "καὶ οὕτως πᾶσαι αἱ γυναῖκες περιθήσουσιν τιμὴν",
+"gloss": "and so all the women will put honour on their husbands",
+"class": "result",
+"who": "Mouchaios / the king"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "γυναικὶ κρείττονι αὐτῆς",
+"note": "another woman to be 'better than' Astin"
+},
+"links": [
+{
+"ref": "Dan.6.9",
+"type": "formula",
+"note": "law of Medes and Persians (Aramaic דת־מדי ופרס); Greek here νόμους Μήδων καὶ Περσῶν",
+"to": [
+"Dan.6.6a"
+]
+}
+],
+"metaCandidate": "Persian royal law and its unalterability (cf. Diodorus 17.30)",
+"keyTerms": [
+{
+"lemma": "ἀδικέω",
+"gloss": "wrong"
+},
+{
+"lemma": "τιμή",
+"gloss": "honour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.1.16a -> Dan.6.9: νόμους Μήδων καὶ Περσῶν"
+]
+},
+{
+"id": "EsthGk.1.21a",
+"ref": "EsthGk.1.21",
+"end": "EsthGk.1.22",
+"heb": "ἀπέστειλεν εἰς πᾶσαν τὴν βασιλείαν κατὰ χώραν, κατὰ τὴν λέξιν αὐτῶν, ὥστε εἶναι φόβον αὐτοῖς ἐν ταῖς οἰκίαις αὐτῶν",
+"gloss": "he sent into all the kingdom, land by land, according to their language, so that there should be fear in their houses.",
+"claim": "The narrator states that the king did as Mouchaios said and sent letters to every land in its own language so that there should be fear in their households.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε εἶναι φόβον αὐτοῖς",
+"gloss": "so that there be fear for them",
+"class": "purpose",
+"who": "the king"
+}
+],
+"divergence": "MT 1:22 adds that every man should rule in his house and speak his people's language; Greek reads ὥστε εἶναι φόβον. Unverified.",
+"metaCandidate": "Achaemenid multilingual administration (Aramaic chancery; Elephantine papyri)",
+"keyTerms": [
+{
+"lemma": "λέξις",
+"gloss": "speech, language"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "EsthGk.2.1a",
+"ref": "EsthGk.2.1",
+"end": "EsthGk.2.4",
+"heb": "Ζητηθήτω τῷ βασιλεῖ κοράσια ἄφθορα καλὰ τῷ εἴδει … ἡ γυνὴ ἣ ἂν ἀρέσῃ τῷ βασιλεῖ βασιλεύσει ἀντὶ Ἀστιν",
+"gloss": "Let there be sought for the king girls uncorrupted, beautiful in form ... and the woman who pleases the king shall be queen instead of Astin.",
+"claim": "The narrator states that when the king's anger subsided, his servants proposed gathering beautiful virgins from all lands to Susa so the one pleasing the king would reign instead of Astin, and the king agreed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "κοράσιον",
+"gloss": "girl"
+},
+{
+"lemma": "ἄφθορος",
+"gloss": "uncorrupted"
+}
+]
+},
+{
+"id": "EsthGk.2.5a",
+"ref": "EsthGk.2.5",
+"end": "EsthGk.2.7",
+"heb": "ἄνθρωπος ἦν Ἰουδαῖος ἐν Σούσοις τῇ πόλει, καὶ ὄνομα αὐτῷ Μαρδοχαῖος ὁ τοῦ Ἰαείρου τοῦ Σεμεείου τοῦ Κεισαίου ἐκ φυλῆς Βενιαμείν … θυγάτηρ Ἀμειναδὰβ ἀδελφοῦ πατρὸς αὐτοῦ, καὶ ὄνομα αὐτῇ Ἐσθήρ· ἐν δὲ τῷ μεταλλάξαι αὐτῆς τοὺς γονεῖς ἐπαίδευσεν αὐτὴν ἑαυτῷ εἰς γυναῖκα",
+"gloss": "there was a Jewish man in Susa the city, and his name Mordecai son of Iaeiros son of Semeeios son of Keisaios of the tribe of Benjamin ... daughter of Ameinadab, his father's brother, and her name Esther; when her parents died he brought her up for himself as a wife.",
+"claim": "The narrator introduces Mordecai, a Benjaminite captive from Jerusalem living in Susa, and Esther, daughter of his uncle Ameinadab, whom he raised after her parents' death to be his wife; she was beautiful.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Esther",
+"ref": "EsthGk.2.7",
+"note": "τὸ κοράσιον καλὸν τῷ εἴδει, 'beautiful in form'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.0.1",
+"type": "repetition",
+"note": "identical genealogy",
+"to": [
+"EsthGk.0.1a"
+]
+},
+{
+"ref": "EsthGk.0.3",
+"type": "repetition",
+"note": "ᾐχμαλώτευσεν Ναβουχοδονοσὸρ βασιλεὺς Βαβυλῶνος",
+"to": [
+"EsthGk.0.1a"
+]
+}
+],
+"divergence": "MT 2:7 says Mordecai took her 'as a daughter' (לבת) and names her father Abihail and gives the name Hadassah; Greek has εἰς γυναῖκα and Ἀμειναδάβ. Unverified.",
+"metaCandidate": "Persepolis Fortification Tablets / Murashu archive (name Marduka in Persian administration)",
+"keyTerms": [
+{
+"lemma": "Ἰουδαῖος",
+"gloss": "Jew"
+},
+{
+"lemma": "παιδεύω",
+"gloss": "bring up"
+}
+]
+},
+{
+"id": "EsthGk.2.8a",
+"ref": "EsthGk.2.8",
+"end": "EsthGk.2.11",
+"heb": "ἤρεσεν αὐτῷ τὸ κοράσιον, καὶ εὗρεν χάριν ἐνώπιον αὐτοῦ … οὐχ ὑπέδειξεν ἑσθὴρ τὸ γένος αὐτῆς οὐδὲ τὴν πατρίδα· ὁ γὰρ Μαρδοχαῖος ἐνετείλατο αὐτῇ μὴ ἀπαγγεῖλαι",
+"gloss": "the girl pleased him and found favour before him ... Esther did not disclose her race nor her homeland, for Mordecai had commanded her not to tell.",
+"claim": "The narrator states that Esther, gathered with many girls under Gai the keeper of women, won his favour and received provisions and seven maids, did not reveal her people at Mordecai's command, and Mordecai walked daily by the women's court to see what would happen to her.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Gai",
+"of": "Esther",
+"ref": "EsthGk.2.9",
+"note": "she pleased him and found favour"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὁ γὰρ Μαρδοχαῖος ἐνετείλατο αὐτῇ μὴ ἀπαγγεῖλαι",
+"gloss": "for Mordecai had commanded her not to tell",
+"class": "causal",
+"who": "Esther"
+}
+],
+"keyTerms": [
+{
+"lemma": "χάρις",
+"gloss": "favour"
+},
+{
+"lemma": "γένος",
+"gloss": "race, kin"
+}
+]
+},
+{
+"id": "EsthGk.2.12a",
+"ref": "EsthGk.2.12",
+"end": "EsthGk.2.14",
+"heb": "ὅταν ἀναπληρώσῃ μῆνας ιβ΄ … μῆνας ἓξ ἀλιφόμεναι ἐν σμυρνίνῳ ἐλαίῳ … οὐκέτι εἰσπορεύεται πρὸς τὸν βασιλέα ἐὰν μὴ κληθῇ ὀνόματι",
+"gloss": "when she has completed twelve months ... six months anointed with oil of myrrh ... and she no longer goes in to the king unless she is called by name.",
+"claim": "The narrator describes the procedure: twelve months of beautification with myrrh oil and spices, then one night with the king, after which a girl goes to the second harem and does not return unless called by name.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "descriptive custom",
+"criterion": "present-tense general description of a procedure inserted in narrative"
+},
+"setting": "Susa, court of Artaxerxes",
+"metaCandidate": "Persian royal harem practice (Herodotus, Plutarch Artaxerxes)",
+"keyTerms": [
+{
+"lemma": "θεραπεία",
+"gloss": "treatment"
+},
+{
+"lemma": "σμύρνινος",
+"gloss": "of myrrh"
+}
+]
+},
+{
+"id": "EsthGk.2.15a",
+"ref": "EsthGk.2.15",
+"end": "EsthGk.2.18",
+"heb": "ἦν γὰρ Ἐσθὴρ εὑρίσκουσα χάριν παρὰ πάντων τῶν βλεπόντων αὐτήν … τῷ δωδεκάτῳ μηνὶ ὅς ἐστιν Ἀδάρ, τῷ ἑβδόμῳ ἔτει τῆς βασιλείας αὐτοῦ … ἠράσθη ὁ βασιλεὺς Ἐσθὴρ, καὶ εὗρεν χάριν παρὰ πάσας τὰς παρθένους",
+"gloss": "for Esther was finding favour with all who saw her ... in the twelfth month which is Adar, in the seventh year of his reign ... the king loved Esther, and she found favour beyond all the virgins.",
+"claim": "The narrator states that Esther set aside nothing the eunuch commanded, found favour with all, went in to Artaxerxes in Adar of his seventh year, was loved beyond all the virgins and crowned, and the king held a seven-day wedding feast and granted a remission to his subjects.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Esther",
+"ref": "EsthGk.2.15",
+"note": "found favour with all who saw her"
+},
+{
+"evaluator": "the king",
+"of": "Esther",
+"ref": "EsthGk.2.17",
+"note": "loved her above all virgins"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "εὗρεν χάριν παρὰ πάσας τὰς παρθένους",
+"note": "Esther's favour ranked above that of all the virgins"
+},
+"divergence": "MT 2:16 dates to the tenth month, Tebeth; Greek has twelfth month Adar. Unverified.",
+"metaCandidate": "Achaemenid regnal chronology",
+"keyTerms": [
+{
+"lemma": "χάρις",
+"gloss": "favour"
+},
+{
+"lemma": "διάδημα",
+"gloss": "diadem"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "remission"
+}
+]
+},
+{
+"id": "EsthGk.2.19a",
+"ref": "EsthGk.2.19",
+"end": "EsthGk.2.20",
+"heb": "ἡ δὲ Ἐσθὴρ οὐχ ὑπέδειξεν τὴν πατρίδα αὐτῆς· οὕτως γὰρ ἐνετείλατο αὐτῇ Μαρδοχαῖος, φοβεῖσθαι τὸν θεὸν καὶ ποιεῖν τὰ προστάγματα αὐτοῦ, καθὼς ἦν μετʼ αὐτοῦ· καὶ Ἐσθὴρ οὐ μετήλλαξεν τὴν ἀγωγὴν αὐτῆς",
+"gloss": "Esther did not disclose her homeland; for so Mordecai had commanded her, to fear God and do his ordinances, just as when she was with him; and Esther did not change her way of life.",
+"claim": "The narrator states that Esther kept her homeland secret at Mordecai's command and that he had commanded her to fear God and keep his ordinances, and that she did not change her conduct.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Esther",
+"ref": "EsthGk.2.20",
+"note": "did not change her way of life (οὐ μετήλλαξεν τὴν ἀγωγὴν)"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "The command to fear God and do his ordinances is absent from MT 2:20. Unverified.",
+"keyTerms": [
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "ordinance"
+},
+{
+"lemma": "ἀγωγή",
+"gloss": "way of life"
+}
+]
+},
+{
+"id": "EsthGk.2.21a",
+"ref": "EsthGk.2.21",
+"end": "EsthGk.2.23",
+"heb": "ἐλυπήθησαν οἱ δύο εὐνοῦχοι τοῦ βασιλέως οἱ ἀρχισωματοφύλακες ὅτι προήχθη Μαρδοχαῖος … προσέταξεν ὁ βασιλεὺς καταχωρίσαι εἰς μνημόσυνον ἐν τῇ βασιλικῇ βιβλιοθήκῃ ὑπὲρ τῆς εὐνοίας Μαρδοχαίου ἐν ἐγκωμίῳ",
+"gloss": "the two eunuchs of the king, the chief bodyguards, were grieved that Mordecai was promoted ... the king commanded to register it as a memorial in the royal library on behalf of the goodwill of Mordecai, in praise.",
+"claim": "The narrator states that two chief bodyguards, resentful of Mordecai's promotion, sought to kill Artaxerxes; Mordecai learned it, told Esther, she told the king; the king examined and hanged them and ordered the matter entered in the royal library in praise of Mordecai's goodwill.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "the king",
+"of": "Mordecai",
+"ref": "EsthGk.2.23",
+"note": "his εὔνοια recorded ἐν ἐγκωμίῳ, 'in praise'"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι προήχθη Μαρδοχαῖος",
+"gloss": "because Mordecai was promoted",
+"class": "causal",
+"who": "the eunuchs"
+}
+],
+"links": [
+{
+"ref": "EsthGk.0.12",
+"type": "repetition",
+"note": "plot of the two eunuchs and memorial record",
+"to": [
+"EsthGk.0.12a"
+]
+},
+{
+"ref": "EsthGk.6.1",
+"type": "callback",
+"note": "γράμματα μνημόσυνα read to the king",
+"to": [
+"EsthGk.6.1a"
+]
+}
+],
+"divergence": "MT 2:21 gives the eunuchs' names (Bigthan, Teresh) and no motive; Greek gives Mordecai's promotion as motive. Unverified.",
+"metaCandidate": "Persian royal archives (Ezra 6:1-2; Herodotus 8.85 on benefactor records)",
+"keyTerms": [
+{
+"lemma": "βιβλιοθήκη",
+"gloss": "library, archive"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "εὔνοια",
+"gloss": "goodwill"
+}
+]
+},
+{
+"id": "EsthGk.3.1a",
+"ref": "EsthGk.3.1",
+"end": "EsthGk.3.4",
+"heb": "ἐδόξασεν ὁ βασιλεὺς Ἀρταξέρξης Ἀμὰν Ἁμαδάθου Βουγαῖον, καὶ ὕψωσεν αὐτὸν καὶ ἐπρωτοβάθρει πάντων τῶν φίλων αὐτοῦ … ὁ δὲ Μαρδοχαῖος οὐ προσεκύνει αὐτῷ … ὑπέδειξεν αὐτοῖς ὁ Μαρδοχαῖος ὅτι Ἰουδαῖός ἐστιν",
+"gloss": "King Artaxerxes glorified Aman son of Amadathos the Bougaean, and exalted him and gave him first seat of all his friends ... but Mordecai did not do obeisance to him ... Mordecai showed them that he was a Jew.",
+"claim": "The narrator states that the king exalted Haman above all his friends and ordered all at court to bow to him; Mordecai refused and, when questioned daily, declared that he was a Jew.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "the courtiers",
+"of": "Mordecai",
+"ref": "EsthGk.3.4",
+"note": "τοῖς τοῦ βασιλέως λόγοις ἀντιτασσόμενον, 'opposing the king's words'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπρωτοβάθρει πάντων τῶν φίλων αὐτοῦ",
+"note": "Haman given first rank above all the king's friends"
+},
+"ambiguity": "The text gives being a Jew as Mordecai's stated explanation but does not spell out the connection to his refusal here (cf. 4.5a-7a).",
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "do obeisance"
+},
+{
+"lemma": "πρωτοβαθρέω",
+"gloss": "take first seat"
+}
+]
+},
+{
+"id": "EsthGk.3.5a",
+"ref": "EsthGk.3.5",
+"end": "EsthGk.3.7",
+"heb": "ἐβουλεύσατο ἀφανίσαι πάντας τοὺς ὑπὸ τὴν Ἀρταξέρξου βασιλείαν Ἰουδαίους … ἔβαλεν κλήρους ἡμέραν ἐξ ἡμέρας καὶ μῆνα ἐκ μηνὸς ὥστε ἀπολέσαι ἐν μιᾷ ἡμέρᾳ τὸ γένος Μαρδοχαίου",
+"gloss": "he resolved to annihilate all the Jews under the kingdom of Artaxerxes ... he cast lots day by day and month by month so as to destroy in one day the race of Mordecai.",
+"claim": "The narrator states that Haman, enraged, resolved to destroy all Jews in Artaxerxes' kingdom, made a decree in the twelfth year, and cast lots to destroy Mordecai's race in one day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε ἀπολέσαι ἐν μιᾷ ἡμέρᾳ τὸ γένος Μαρδοχαίου",
+"gloss": "so as to destroy in one day the race of Mordecai",
+"class": "purpose",
+"who": "Haman"
+}
+],
+"links": [
+{
+"ref": "EsthGk.9.24",
+"type": "back_reference",
+"note": "ψήφισμα καὶ κλῆρον ἀφανίσαι αὐτούς",
+"to": [
+"EsthGk.9.23a"
+]
+}
+],
+"divergence": "MT 3:7 names the lot פור (pur) and dates it to the first month, Nisan. Unverified.",
+"keyTerms": [
+{
+"lemma": "κλῆρος",
+"gloss": "lot"
+},
+{
+"lemma": "ἀφανίζω",
+"gloss": "annihilate"
+},
+{
+"lemma": "ψήφισμα",
+"gloss": "decree"
+}
+]
+},
+{
+"id": "EsthGk.3.8a",
+"ref": "EsthGk.3.8",
+"end": "EsthGk.3.9",
+"heb": "Ὑπάρχει ἔθνος διεσπαρμένον ἐν τοῖς ἔθνεσιν ἐν πάσῃ τῇ βασιλείᾳ σου, οἱ δὲ νόμοι αὐτῶν ἔξαλλοι παρὰ πάντα τὰ ἔθνη, τῶν δὲ νόμων τοῦ βασιλέως παρακούουσιν, καὶ οὐ συμφέρει τῷ βασιλεῖ ἐᾶσαι αὐτούς … ἀργυρίου τάλαντα μύρια",
+"gloss": "There exists a nation scattered among the nations in all your kingdom, and their laws are different beyond all the nations, and they disobey the laws of the king, and it is not profitable for the king to tolerate them ... ten thousand talents of silver.",
+"claim": "Haman, after the lot fell on the fourteenth of Adar, tells the king that a scattered nation with laws different from all others disobeys the king's laws, and offers ten thousand talents for a decree to destroy them.",
+"speaker": {
+"type": "human",
+"name": "Haman",
+"mediator": null
+},
+"addressee": "King Artaxerxes",
+"evaluations": [
+{
+"evaluator": "Haman",
+"of": "the Jews",
+"ref": "EsthGk.3.8",
+"note": "disobey the king's laws; not profitable to tolerate"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "accusation speech",
+"criterion": "direct speech, statement of charge then conditional request εἰ δοκεῖ τῷ βασιλεῖ"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "ἔξαλλοι παρὰ πάντα τὰ ἔθνη",
+"note": "Jewish laws said to differ beyond those of all nations (comparative)"
+},
+"divergence": "Greek dates the lot to 14 Adar (3.8) where MT 3:7,13 has the 13th of Adar. Unverified.",
+"metaCandidate": "Persian treasury and talent values (Herodotus 3.95)",
+"keyTerms": [
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "διασπείρω",
+"gloss": "scatter"
+}
+]
+},
+{
+"id": "EsthGk.3.10a",
+"ref": "EsthGk.3.10",
+"end": "EsthGk.3.11",
+"heb": "περιελόμενος ὁ βασιλεὺς τὸν δακτύλιον ἔδωκεν εἰς χεῖρα τῷ Ἁμάν, σφραγίσαι κατὰ τῶν γεγραμμένων κατὰ τῶν Ἰουδαίων … Τὸ μέν ἀργύριον ἔχε, τῷ δὲ ἔθνει χρῶ ὡς βούλει",
+"gloss": "the king, taking off his ring, gave it into Aman's hand to seal against what was written against the Jews ... Keep the silver, and treat the nation as you will.",
+"claim": "The narrator states that the king gave Haman his signet ring to seal the writings against the Jews, and the king tells Haman to keep the silver and do with the nation as he wishes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.8.2",
+"type": "callback",
+"note": "τὸν δακτύλιον ... ἔδωκεν αὐτὸν Μαρδοχαίῳ",
+"to": [
+"EsthGk.8.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δακτύλιος",
+"gloss": "signet ring"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "EsthGk.3.12a",
+"ref": "EsthGk.3.12",
+"end": "EsthGk.3.13",
+"heb": "ἐκλήθησαν οἱ γραμματεῖς τοῦ βασιλέως μηνὶ πρώτῳ τῇ τρισκαιδεκάτῃ, καὶ ἔγραψαν ὡς ἐπέταξεν Ἁμὰν … ἀφανίσαι τὸ γένος τῶν Ἰουδαίων ἐν ἡμέρᾳ μιᾷ μηνὸς δωδεκάτου, ὅς ἐστιν Ἀδάρ, καὶ διαρπάσαι τὰ ὑπάρχοντα αὐτῶν",
+"gloss": "the king's scribes were called in the first month on the thirteenth, and they wrote as Aman commanded ... to annihilate the race of the Jews on one day of the twelfth month, which is Adar, and to plunder their possessions.",
+"claim": "The narrator states that on 13 of the first month the royal scribes wrote Haman's orders to officials of the 127 lands from India to Ethiopia, each in its language, in the king's name, sent by couriers, to destroy the Jews on one day of Adar and plunder their goods.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.8.9",
+"type": "repetition",
+"note": "ἐκλήθησαν ... οἱ γραμματεῖς ... ἀπὸ τῆς Ἰνδικῆς ἕως τῆς Αἰθιοπίας",
+"to": [
+"EsthGk.8.9a"
+]
+}
+],
+"metaCandidate": "Achaemenid royal post (angareion; Herodotus 8.98)",
+"keyTerms": [
+{
+"lemma": "γραμματεύς",
+"gloss": "scribe"
+},
+{
+"lemma": "βιβλιαφόρος",
+"gloss": "letter-carrier"
+}
+]
+},
+{
+"id": "EsthGk.3.1aa",
+"ref": "EsthGk.3.1a",
+"end": "EsthGk.3.2a",
+"heb": "Τῆς δὲ ἐπιστολῆς ἐστὶν τὸ ἀντίγραφον τόδε Βασιλεὺς μέγας Ἀρταξέρξης τοῖς ἀπὸ τῆς Ἰνδικῆς ἕως τῆς Αἰθιοπίας ἑκατὸν εἴκοσι ἑπτὰ χωρῶν ἄρχουσι καὶ τοπάρχαις ὑποτεταγμένοις τάδε γράφει … πολλῶν ἐπάρξας ἐθνῶν καὶ πάσης ἐπικρατήσας οἰκουμένης, ἐβουλήθην, μὴ τῷ θράσει τῆς ἐξουσίας ἐπαιρόμενος ἐπιεικέστερον δὲ καὶ μετὰ ἠπιότητος ἀεὶ διεξάγων, τοὺς τῶν ὑποτεταγμένωυ ἀκυμάτους διὰ παντὸς καταστῆσαι βίους, τήν τε βασιλείαν ἥμερον καὶ πορευτὴν μέχρι περάτων παρεξόμενος ἀνανεώσασθαί τε τὴν ποθουμένην τοῖς πᾶσιν ἀνθρώποις εἰρήνην",
+"gloss": "Of the letter this is the copy: The great king Artaxerxes to the rulers of the 127 lands from India to Ethiopia and the subordinate governors writes these things ... having ruled many nations and mastered the whole inhabited world, I resolved, not elated by the arrogance of authority but always conducting affairs more reasonably and with gentleness, ... to renew the peace desired by all men.",
+"claim": "The narrator presents a copy of Artaxerxes' first letter, in which the king describes himself as ruling many nations and the whole world and claims his aim is to govern with moderation and secure peace for all subjects.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers and governors of the 127 lands",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "royal letter opening",
+"criterion": "copy formula plus epistolary prescript 'King X to Y writes these things' and first-person royal proem"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπιεικέστερον δὲ καὶ μετὰ ἠπιότητος",
+"note": "the king claims to act 'more reasonably' rather than by arrogance of power"
+},
+"links": [
+{
+"ref": "EsthGk.8.1a",
+"type": "formula",
+"note": "Βασιλεὺς μέγας Ἀρταξέρξης τοῖς ἀπὸ τῆς Ἰνδικῆς ἕως τῆς Αἰθιοπίας ἑκατὸν εἴκοσι ἑπτὰ",
+"to": [
+"EsthGk.8.1aa"
+]
+}
+],
+"divergence": "Addition B; no counterpart in MT. Unverified.",
+"metaCandidate": "Hellenistic and Achaemenid royal letter formulae (e.g. Persian letters in Ezra; Ptolemaic chancery style)",
+"keyTerms": [
+{
+"lemma": "ἀντίγραφον",
+"gloss": "copy"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "EsthGk.3.3aa",
+"ref": "EsthGk.3.3a",
+"end": "EsthGk.3.5a",
+"heb": "δεύτερον τῶν βασιλειῶν γέρας ἀπενηνεγμένος Ἁμὰν … ἀναμεμίχθαι δυσμενῆ λαόν τινα, τοῖς νόμοις ἀντίθετον πρὸς πᾶν ἔθνος … τόδε τὸ ἔθνος μονώτατον ἐν ἀντιπαραγωγῇ παντὶ διὰ παντὸς ἀνθρώπῳ κείμενον, διαγωγὴν νόμων ξενίζουσαν παραλλάσσον, καὶ δυσνοοῦν τοῖς ἡμετέροις πράγμασιν τὰ χείριστα συντελοῦν κακὰ",
+"gloss": "Aman, who has carried off the second honour of the kingdom ... showed us that mixed among all the tribes in the world is a certain hostile people, opposed in laws to every nation ... this nation alone set in opposition to every man always, ... accomplishing the worst evils.",
+"claim": "The king's letter states that Haman, praised for prudence and loyalty and holding second rank, reported a hostile people scattered among all tribes, opposed in laws to every nation and ignoring royal commands, which the king judges to be uniquely opposed to all and doing the worst evils.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers and governors of the 127 lands",
+"evaluations": [
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Haman",
+"ref": "EsthGk.3.3a",
+"note": "σωφροσύνῃ διενέγκας, of unchanging goodwill and firm faithfulness"
+},
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "the Jews",
+"ref": "EsthGk.3.5a",
+"note": "δυσμενῆ λαόν, accomplishing τὰ χείριστα κακά"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal narrative and judgment"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "δεύτερον τῶν βασιλειῶν γέρας … μονώτατον … τὰ χείριστα",
+"note": "Haman holds the second honour of the kingdom; the people judged 'most alone' in opposition and doing 'the worst' evils"
+},
+"divergence": "Addition B; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "δυσμενής",
+"gloss": "hostile"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "EsthGk.3.6aa",
+"ref": "EsthGk.3.6a",
+"end": "EsthGk.3.7a",
+"heb": "πάντας σὺν γυναιξὶ καὶ τέκνοις ἀπολέσαι ὁλορριζεὶ ταῖς τῶν ἐχθρῶν μαχαίραις ἄνευ παντὸς οἴκτου καὶ φειδοῦς … τῇ τεσσαρεσκαιδεκάτῃ τοῦ δωδεκάτου μηνὸς Ἀδὰρ τοῦ ἐνεστῶτος ἔτους … ὅπως οἱ πάλαι καὶ νῦν δυσμενεῖς ἐν ἡμέρᾳ μιᾷ βιαίως εἰς τὸν ᾅδην κατελθόντες",
+"gloss": "all, with wives and children, to destroy root and branch by the swords of the enemies without any pity or sparing, on the fourteenth of the twelfth month Adar of the present year, so that those long and now hostile, having gone down violently in one day into Hades ...",
+"claim": "The letter orders that all designated by Haman, called the king's second father, be destroyed with wives and children without pity on 14 Adar, so that the hostile ones going down to Hades in one day will leave the king's affairs stable thereafter.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers and governors of the 127 lands",
+"evaluations": [
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Haman",
+"ref": "EsthGk.3.6a",
+"note": "δευτέρου πατρὸς ἡμῶν, 'our second father'"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "royal decree",
+"criterion": "perfect προστετάχαμεν with infinitive command and ὅπως purpose clause"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως οἱ πάλαι καὶ νῦν δυσμενεῖς",
+"gloss": "so that those hostile of old and now, going down into Hades, may render our affairs stable and untroubled",
+"class": "purpose",
+"who": "Artaxerxes (letter)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "δευτέρου πατρὸς ἡμῶν",
+"note": "Haman ranked as 'second father' of the king"
+},
+"divergence": "Date 14 Adar here vs 13 Adar in MT 3:13 and Greek 8.12/8.20a. Unverified.",
+"flag": {
+"reason": "The text's own dates for the planned slaughter vary (3.8, 3.6a: 14th; 3.13 'one day' of Adar; 8.12, 8.20a: 13th); recorded as given."
+},
+"keyTerms": [
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "destroy"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "εὐσταθής",
+"gloss": "stable"
+}
+]
+},
+{
+"id": "EsthGk.3.14a",
+"ref": "EsthGk.3.14",
+"end": "EsthGk.3.15",
+"heb": "τὰ δὲ ἀντίγραφα τῶν ἐπιστολῶν ἐξετίθετο κατὰ χώραν· καὶ προσετάγη πᾶσι τοῖς ἔθνεσιν ἑτοίμους εἶναι εἰς τὴν ἡμέραν ταύτην … ὁ δὲ βασιλεὺς καὶ Ἁμὰν ἐκωθωνίζοντο, ἐταράσσετο δὲ ἡ πόλις",
+"gloss": "the copies of the letters were set out land by land, and all the nations were ordered to be ready for this day ... the king and Aman were drinking, but the city was troubled.",
+"claim": "The narrator states that copies were posted in every land ordering readiness for the day, the matter was hastened to Susa, and while the king and Haman drank the city was in turmoil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "ἀντίγραφον",
+"gloss": "copy"
+},
+{
+"lemma": "ταράσσω",
+"gloss": "trouble"
+}
+]
+},
+{
+"id": "EsthGk.4.1a",
+"ref": "EsthGk.4.1",
+"end": "EsthGk.4.3",
+"heb": "διέρρηξεν τὰ ἱμάτια ἑαυτοῦ, καὶ ἐνεδύσατο σάκκον καὶ κατεπάσατο σποδόν … Αἴρεται ἔθνος μηδὲν ἠδικηκός … κραυγὴ καὶ κοπετὸς καὶ πένθος μέγα τοῖς Ἰουδαίοις",
+"gloss": "he tore his garments and put on sackcloth and sprinkled himself with ashes ... A nation that has done no wrong is being taken away ... crying and lamentation and great mourning for the Jews.",
+"claim": "The narrator states that Mordecai tore his clothes, put on sackcloth and ashes and cried in the city square that a guiltless nation was being destroyed, stopped at the king's gate since sackcloth was not permitted inside, and the Jews in every land mourned.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Mordecai",
+"of": "the Jews",
+"ref": "EsthGk.4.1",
+"note": "ἔθνος μηδὲν ἠδικηκός, 'a nation that has done no wrong'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "οὐ γὰρ ἦν ἐξὸν αὐτῷ εἰσελθεῖν",
+"gloss": "for it was not permitted him to enter",
+"class": "causal",
+"who": "Mordecai"
+}
+],
+"divergence": "Mordecai's cry Αἴρεται ἔθνος μηδὲν ἠδικηκός has no counterpart in MT 4:1 (a loud bitter cry only). Unverified.",
+"keyTerms": [
+{
+"lemma": "σάκκος",
+"gloss": "sackcloth"
+},
+{
+"lemma": "σποδός",
+"gloss": "ashes"
+},
+{
+"lemma": "ἀδικέω",
+"gloss": "do wrong"
+}
+]
+},
+{
+"id": "EsthGk.4.4a",
+"ref": "EsthGk.4.4",
+"end": "EsthGk.4.5",
+"heb": "ἐταράχθη ἀκούσασα τὸ γεγονός, καὶ ἀπέστειλεν στολίσαι τὸν Μαρδοχαῖον καὶ ἀφελέσθαι αὐτοῦ τὸν σάκκον· ὁ δὲ οὐκ ἐπείσθη … ἀπέστειλεν μαθεῖν αὐτῇ παρὰ τοῦ Μαρδοχαίου τὸ ἀκριβές",
+"gloss": "she was troubled hearing what had happened, and sent to clothe Mordecai and take his sackcloth from him; but he was not persuaded ... she sent to learn for herself from Mordecai the exact matter.",
+"claim": "The narrator states that Esther, told by her maids and eunuchs, sent clothes to Mordecai, which he refused, and then sent her eunuch Achrathaios to learn the facts.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "No verse numbered 4.6 appears in the file; MT 4:6 (Hathach going out to the square) has no separate Greek verse here. The eunuch is Hathach in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "σάκκος",
+"gloss": "sackcloth"
+},
+{
+"lemma": "ἀκριβής",
+"gloss": "exact"
+}
+]
+},
+{
+"id": "EsthGk.4.7a",
+"ref": "EsthGk.4.7",
+"end": "EsthGk.4.8",
+"heb": "τὴν ἐπαγγελίαν ἣν ἐπηγγείλατο Ἁμὰν τῷ βασιλεῖ εἰς τὴν γάζαν μυρίων ταλάντων, ἵνα ἀπολέσῃ τοὺς Ἰουδαίους … μνησθεῖσα ἡμερῶν ταπεινώσεώς σου ὡς ἐτράφης ἐν χειρί μου, διότι Ἁμὰν ὁ δευτερεύων τῷ βασιλεῖ ἐλάλησεν καθʼ ἡμῶν εἰς θάνατον· ἐπικάλεσαι τὸν κύριον καὶ λάλησον τῷ βασιλεῖ περὶ ἡμῶν καὶ ῥῦσαι ἡμᾶς ἐκ θανάτου",
+"gloss": "the promise which Aman promised the king for the treasury, of ten thousand talents, in order that he might destroy the Jews ... remembering the days of your lowliness, how you were nourished by my hand, because Aman who is second to the king has spoken against us to death; call upon the Lord and speak to the king about us and rescue us from death.",
+"claim": "Mordecai tells Achrathaios of Haman's payment offered to destroy the Jews, gives him the posted decree for Esther, and charges Esther to remember her humble upbringing, to call on the Lord, and to speak to the king to rescue them from death.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "Esther, through the eunuch Achrathaios",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with embedded charge",
+"criterion": "indirect then direct speech with imperatives ἐπικάλεσαι ... λάλησον ... ῥῦσαι"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀπολέσῃ τοὺς Ἰουδαίους",
+"gloss": "in order that he might destroy the Jews",
+"class": "purpose",
+"who": "Haman"
+},
+{
+"marker": "other",
+"heb": "διότι Ἁμὰν ὁ δευτερεύων",
+"gloss": "because Aman ... has spoken against us to death",
+"class": "causal",
+"who": "Mordecai"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Ἁμὰν ὁ δευτερεύων τῷ βασιλεῖ",
+"note": "Haman ranked second to the king"
+},
+"links": [
+{
+"ref": "EsthGk.3.9",
+"type": "back_reference",
+"note": "ἀργυρίου τάλαντα μύρια / μυρίων ταλάντων",
+"to": [
+"EsthGk.3.8a"
+]
+}
+],
+"divergence": "'Call upon the Lord' and the reminder of her upbringing are absent from MT 4:8. Unverified.",
+"ambiguity": "The shift from indirect speech (to the eunuch) to direct second person (to Esther) is unmarked.",
+"keyTerms": [
+{
+"lemma": "ἐπικαλέω",
+"gloss": "call upon"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "ταπείνωσις",
+"gloss": "lowliness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.4.7a -> EsthGk.3.9: μυρίων ταλάντων"
+]
+},
+{
+"id": "EsthGk.4.9a",
+"ref": "EsthGk.4.9",
+"end": "EsthGk.4.12",
+"heb": "Τὰ ἔθνη πάντα τῆς βασιλείας γινώσκει, ὅτι πᾶς ἄνθρωπος ἢ γυνὴ ὃς εἰσελεύσεται πρὸς τὸν βασιλέα εἰς τὴν αὐλὴν τὴν ἐσωτέραν ἄκλητος, οὐκ ἔστιν αὐτῷ σωτηρία· πλὴν ᾧ ἐκτείνει ὁ βασιλεὺς τὴν χρυσῆν ῥάβδον, οὗτος σωθήσεται· κἀγὼ οὐ κέκλημαι εἰσελθεῖν πρὸς τὸν βασιλέα, εἰσὶν αὗται ἡμέραι τριάκοντα",
+"gloss": "All the nations of the kingdom know that every man or woman who goes in to the king to the inner court uncalled, there is no safety for him; except the one to whom the king extends the golden rod, he will be saved; and I have not been called to go in to the king, these are thirty days.",
+"claim": "Esther replies through Achrathaios that by a known rule anyone approaching the king uncalled is not safe unless he extends the golden sceptre, and that she has not been called for thirty days.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "Mordecai, through Achrathaios",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "reported message",
+"criterion": "direct speech introduced by Πορεύθητι ... καὶ εἰπὸν ὅτι"
+},
+"setting": "Susa, court of Artaxerxes",
+"metaCandidate": "Persian court protocol for audiences (Herodotus 1.99, 3.118)",
+"keyTerms": [
+{
+"lemma": "ἄκλητος",
+"gloss": "uncalled"
+},
+{
+"lemma": "ῥάβδος",
+"gloss": "rod, sceptre"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "safety"
+}
+]
+},
+{
+"id": "EsthGk.4.13a",
+"ref": "EsthGk.4.13",
+"end": "EsthGk.4.14",
+"heb": "μὴ εἴπῃς σεαυτῇ ὅτι σωθήσῃ μόνη ἐν τῇ βασιλείᾳ παρὰ πάντας τοὺς Ἰουδαίους … ἐὰν παρακούσῃς ἐν τούτῳ τῷ καιρῷ, ἄλλοθεν βοήθεια καὶ σκέπη ἔσται τοῖς Ἰουδαίοις· σὺ δὲ καὶ ὁ οἶκος τοῦ πατρός σου ἀπολεῖσθε. καὶ τίς οἶδεν εἰ εἰς τὸν καιρὸν τοῦτον ἐβασίλευσας;",
+"gloss": "Do not say to yourself that you alone will be saved in the kingdom beyond all the Jews; for if you disregard at this time, from elsewhere help and shelter will come to the Jews, but you and your father's house will perish; and who knows whether for this time you became queen?",
+"claim": "Mordecai tells Esther not to expect to escape alone, that if she stays silent help for the Jews will come from elsewhere while she and her father's house perish, and asks whether she became queen for this very time.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "Esther, through Achrathaios",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "admonition",
+"criterion": "prohibitive μὴ εἴπῃς, conditional threat and rhetorical question"
+},
+"setting": "Susa, court of Artaxerxes",
+"ambiguity": "The source of help 'from elsewhere' (ἄλλοθεν) is not named.",
+"keyTerms": [
+{
+"lemma": "βοήθεια",
+"gloss": "help"
+},
+{
+"lemma": "σκέπη",
+"gloss": "shelter"
+},
+{
+"lemma": "καιρός",
+"gloss": "time"
+}
+]
+},
+{
+"id": "EsthGk.4.15a",
+"ref": "EsthGk.4.15",
+"end": "EsthGk.4.17",
+"heb": "ἐκκλησίασον τοὺς Ἰουδαίους τοὺς ἐν Σούσοις, καὶ νηστεύσατε ἐπʼ ἐμοί, καὶ μὴ φάγητε μηδὲ πίητε ἐπὶ ἡμέρας τρεῖς νύκτα καὶ ἡμέραν … εἰσελεύσομαι πρὸς τὸν βασιλέα παρὰ τὸν νόμον, ἐὰν καὶ ἀπολέσθαι με ᾖ",
+"gloss": "assemble the Jews in Susa, and fast for me, and do not eat or drink for three days, night and day ... I will go in to the king contrary to the law, even if I must perish.",
+"claim": "Esther instructs Mordecai to gather the Jews of Susa to fast for her three days and nights, says she and her maids will fast, and that she will go to the king against the law even at risk of death; Mordecai does all she commanded.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "Mordecai",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction speech",
+"criterion": "imperatives followed by first-person resolve"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "νηστεύω",
+"gloss": "fast"
+},
+{
+"lemma": "ἐκκλησιάζω",
+"gloss": "assemble"
+}
+]
+},
+{
+"id": "EsthGk.4.1aa",
+"ref": "EsthGk.4.1a",
+"end": "EsthGk.4.4a",
+"heb": "ἐδεήθη Κυρίου, μνημονεύων πάντα τὰ ἔργα Κυρίου … Κύριε, κύριε βασιλεῦ πάντων κρατῶν, ὅτι ἐν ἐξουσίᾳ σου τὸ πᾶν ἐστιν, καὶ οὐκ ἔστιν ὁ ἀντιδοξῶν σοι ἐν τῷ θέλειν σε σῶσαι τὸν Ἰσραήλ … σὺ ἐποίησας τὸν οὐρανὸν καὶ τὴν γῆν καὶ πᾶν θαυμαζόμενον ἐν τῇ ὑπʼ οὐρανόν … κύριος εἶ πάντων, καὶ οὐκ ἔστιν ὃς ἀντιτάξεταί σοι τῷ κυρίῳ",
+"gloss": "he besought the Lord, remembering all the works of the Lord ... Lord, Lord, king ruling all things, for in your authority the whole is, and there is none who opposes you when you will to save Israel; for you made the heaven and the earth and every wondrous thing under heaven, and you are Lord of all, and there is none who will resist you the Lord.",
+"claim": "Mordecai prays, recalling the Lord's works, and declares that the Lord is king over all, that everything is in his power, that none can oppose his will to save Israel, that he made heaven and earth, and that he is Lord of all.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, during the threat of Haman's decree",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐν ἐξουσίᾳ σου τὸ πᾶν ἐστιν",
+"gloss": "for in your authority the whole is",
+"class": "causal",
+"who": "Mordecai"
+}
+],
+"links": [
+{
+"ref": "Gen.1.1",
+"type": "callback",
+"note": "God made heaven and earth (ἐποίησας τὸν οὐρανὸν καὶ τὴν γῆν; cf. LXX Gen 1:1 ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν)",
+"to": [
+"Gen.1.1a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "κύριος",
+"gloss": "Lord"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ποιέω",
+"gloss": "make"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.4.1aa -> Gen.1.1: ἐποίησας τὸν οὐρανὸν καὶ τὴν γῆν",
+"link_words_not_in_target: EsthGk.4.1aa -> Gen.1.1: ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν"
+]
+},
+{
+"id": "EsthGk.4.5aa",
+"ref": "EsthGk.4.5a",
+"end": "EsthGk.4.7a",
+"heb": "σὺ πάντα γινώσκεις, σὺ οἶδας, Κύριε, ὅτι οὐκ ἐν ὕβρει οὐδὲ ἐν ὑπερηφανίᾳ οὐδὲ ἐν φιλοδοξίᾳ ἐποίησα τοῦτο, τὸ μὴ προσκυνεῖν τὸν ὑπερήφανον Ἀμάν … ὅτι ηὐδόκουν φιλεῖν πέλματα ποδῶν αὐτοῦ πρὸς σωτηρίαν Ἰσραήλ … ἀλλὰ ἐποίησα τοῦτο ἵνα μὴ θῶ δόξαν ἀνθρώπου ὑπεράνω δόξης θεοῦ· καὶ οὐ προσκυνήσω οὐδένα πλὴν σοῦ τοῦ κυρίου μου, καὶ οὐ ποιήσω αὐτὰ ἐν ὑπερηφανίᾳ",
+"gloss": "you know all things; you know, Lord, that not in insolence nor in arrogance nor in love of glory did I do this, not to bow down to the arrogant Aman; for I would have been glad to kiss the soles of his feet for the salvation of Israel; but I did this in order that I might not set the glory of a man above the glory of God; and I will bow down to no one except you my Lord, and I will not do it in arrogance.",
+"claim": "Mordecai declares before the Lord that he refused to bow to arrogant Haman not out of pride but so as not to place human glory above God's glory, and that he will bow to none but the Lord.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Mordecai",
+"of": "Haman",
+"ref": "EsthGk.4.5a",
+"note": "τὸν ὑπερήφανον Ἀμάν, 'the arrogant Aman'"
+},
+{
+"evaluator": "Mordecai",
+"of": "himself",
+"ref": "EsthGk.4.5a",
+"note": "denies insolence, arrogance and love of glory"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ θῶ δόξαν ἀνθρώπου ὑπεράνω δόξης θεοῦ",
+"gloss": "in order that I might not set a man's glory above God's glory",
+"class": "negative_purpose",
+"who": "Mordecai"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "δόξαν ἀνθρώπου ὑπεράνω δόξης θεοῦ",
+"note": "Mordecai refuses to rank human glory above God's glory; God's glory is placed over man's"
+},
+"links": [
+{
+"ref": "EsthGk.3.2",
+"type": "back_reference",
+"note": "ὁ δὲ Μαρδοχαῖος οὐ προσεκύνει αὐτῷ",
+"to": [
+"EsthGk.3.1a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "bow down, worship"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+}
+]
+},
+{
+"id": "EsthGk.4.8aa",
+"ref": "EsthGk.4.8a",
+"end": "EsthGk.4.10a",
+"heb": "Κύριε ὁ θεὸς ὁ βασιλεὺς ὁ θεὸς Ἀβραάμ, φεῖσαι τοῦ λαοῦ σου, ὅτι ἐπιβλέπουσιν ἡμῖν εἰς καταφθορὰν καὶ ἐπεθύμησαν ἀπολέσαι τὴν ἐξ ἀρχῆς κληρονομίαν σου … μὴ ὑπερίδῃς τὴν μερίδα σου ἣν σεαυτῷ ἐλυτρώσω ἐκ γῆς Αἰγύπτου … στρέψον τὸ πένθος ἡμῶν εἰς εὐωχίαν, ἵνα ζῶντες ὑμνῶμέν σου τὸ ὄνομα, Κὐριε, καὶ μὴ ἀφανίσῃς στόμα αἰνούντων σοι",
+"gloss": "Lord God, the king, the God of Abraham, spare your people, for they look on us for destruction and have desired to destroy your inheritance from the beginning; do not overlook your portion which you redeemed for yourself out of the land of Egypt ... turn our mourning into feasting, in order that living we may hymn your name, Lord, and do not destroy the mouth of those who praise you.",
+"claim": "Mordecai asks the God of Abraham to spare his people, his ancient inheritance redeemed from Egypt, to hear his prayer and turn mourning to feasting so that the living may praise his name.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ζῶντες ὑμνῶμέν σου τὸ ὄνομα",
+"gloss": "in order that living we may hymn your name",
+"class": "purpose",
+"who": "Mordecai / the people"
+}
+],
+"links": [
+{
+"ref": "Deut.9.26",
+"type": "callback",
+"note": "prayer for God's μερίς/נחלה 'which you redeemed' (ἐλυτρώσω / פדית) from Egypt",
+"to": [
+"Deut.9.25a"
+]
+},
+{
+"ref": "EsthGk.9.22",
+"type": "callback",
+"note": "στρέψον τὸ πένθος ... εἰς εὐωχίαν / ἐστράφη ... ἀπὸ πένθους εἰς χαράν",
+"to": [
+"EsthGk.9.20a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "μερίς",
+"gloss": "portion"
+},
+{
+"lemma": "λυτρόω",
+"gloss": "redeem"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: EsthGk.4.8aa -> Deut.9.26: μερίς",
+"link_words_in_neither: EsthGk.4.8aa -> Deut.9.26: נחלה",
+"link_words_not_in_target: EsthGk.4.8aa -> Deut.9.26: ἐλυτρώσω",
+"link_words_not_in_target: EsthGk.4.8aa -> EsthGk.9.22: στρέψον τὸ πένθος"
+]
+},
+{
+"id": "EsthGk.4.1a1a",
+"ref": "EsthGk.4.1a1",
+"end": "EsthGk.4.1a1",
+"heb": "καὶ πᾶς Ἰσραὴλ ἐκέκραξαν ἐξ ἰσχύος αὐτῶν, ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς αὐτόῶν.",
+"gloss": "and all Israel cried out with their strength, for their death was before their eyes.",
+"claim": "The narrator states that all Israel cried out with all their strength because death was before their eyes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς",
+"gloss": "for their death was in their eyes",
+"class": "causal",
+"who": "Israel"
+}
+],
+"divergence": "Addition C. The verse label '4.1a1' stands in sequence where 4.11a is expected (OCR/numbering fault). Unverified.",
+"keyTerms": [
+{
+"lemma": "κράζω",
+"gloss": "cry out"
+}
+]
+},
+{
+"id": "EsthGk.4.12aa",
+"ref": "EsthGk.4.12a",
+"end": "EsthGk.4.13a",
+"heb": "κατέφυγεν ἐπὶ τὸν κύριον ἐν ἀγῶνι θανάτου κατειλημμένη … ἀφελομένη τὰ ἱμάτια τῆς δόξης αὐτῆς ἐνεδύσατο ἱμάτια στενοχαορίας καὶ πένθους, καὶ ἀντὶ τῶν ὑπερηφάνων ἡδυσμάτων σποδοῦ καὶ κοπριῶν ἔπλησεν τὴν κεφαλήν",
+"gloss": "fled for refuge to the Lord, seized by the agony of death ... taking off the garments of her glory, she put on garments of distress and mourning, and instead of proud perfumes she filled her head with ashes and dung.",
+"claim": "The narrator states that Queen Esther, in mortal anguish, took refuge in the Lord, put off her royal garments for mourning clothes, covered her head with ashes and dung and humbled her body.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "καταφεύγω",
+"gloss": "flee for refuge"
+},
+{
+"lemma": "ταπεινόω",
+"gloss": "humble"
+}
+]
+},
+{
+"id": "EsthGk.4.14aa",
+"ref": "EsthGk.4.14a",
+"end": "EsthGk.4.15a",
+"heb": "Κύριέ μου, ὁ βασιλεὺς ἡμῶν, σὺ εἶ μόνος· βοήθησόν μοι τῇ μόνῃ καὶ μὴ ἐχούσῃ βοηθὸν εἰ μὴ σέ. … κἰνδυνός μου ἐν χερί μου",
+"gloss": "My Lord, our king, you alone are; help me who am alone and have no helper except you ... my danger is in my hand.",
+"claim": "Esther prays to the Lord God of Israel that he alone is king and asks help as one who has no helper but him, since her danger is at hand.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord God of Israel",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι κἰνδυνός μου ἐν χερί μου",
+"gloss": "for my danger is in my hand",
+"class": "causal",
+"who": "Esther"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "σὺ εἶ μόνος",
+"note": "exclusive claim: the Lord alone is king/helper"
+},
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"flag": {
+"reason": "OCR forms κἰνδυνός and χερί in 4.15a; reading 'my danger is in my hand' assumed."
+},
+"keyTerms": [
+{
+"lemma": "μόνος",
+"gloss": "alone"
+},
+{
+"lemma": "βοηθός",
+"gloss": "helper"
+}
+]
+},
+{
+"id": "EsthGk.4.16aa",
+"ref": "EsthGk.4.16a",
+"end": "EsthGk.4.16a",
+"heb": "ἐγὼ δκουον ἐκ γενετῆς μου ἐν φυλῇ πατριᾶς μου, ὅτι σύ, Κύριε, ἔλαβες τὸν Ἰσραὴλ ἐκ πάντων τῶν ἐθνῶν καὶ τοὺς πατέρας ἡμῶν ἐκ πάντων τῶν προγόνων αὐτῶν εἰς κληρονομίαν αἰώνιον, καὶ ἐποί ησας αὐτοῖς ὅσα ἐλάλησας.",
+"gloss": "I heard from my birth in the tribe of my family that you, Lord, took Israel from all the nations and our fathers from all their ancestors for an everlasting inheritance, and you did for them all that you spoke.",
+"claim": "Esther states that she heard from birth within her tribe that the Lord chose Israel out of all nations as an eternal inheritance and did for them everything he had promised.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "Deut.7.6",
+"type": "callback",
+"note": "chosen from all the nations (מכל העמים / ἐκ πάντων τῶν ἐθνῶν)",
+"to": [
+"Deut.7.6a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"flag": {
+"reason": "OCR δκουον read as ἤκουον 'I heard'."
+},
+"keyTerms": [
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "λαλέω",
+"gloss": "speak"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.4.16aa -> Deut.7.6: ἐκ πάντων τῶν ἐθνῶν"
+]
+},
+{
+"id": "EsthGk.4.17aa",
+"ref": "EsthGk.4.17a",
+"end": "EsthGk.4.18a",
+"heb": "καὶ νῦν ἡμάρτομεν ἐνώπιόν σου, καὶ παρέδωκας ἡμᾶς εἰς χεῖρας τῶν ἐχθρῶν ἡμῶν … ἀνθʼ ὧν ἐδοξάσαμεν τοὺς θεοὺς αὐτῶν. δίκαιος εἶ, Κύριε",
+"gloss": "and now we have sinned before you, and you handed us over into the hands of our enemies, because we glorified their gods. You are righteous, Lord.",
+"claim": "Esther confesses that the people sinned and were handed over to their enemies by the Lord because they honoured the enemies' gods, and declares the Lord righteous.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "the Lord",
+"ref": "EsthGk.4.18a",
+"note": "δίκαιος εἶ, 'you are righteous'"
+},
+{
+"evaluator": "Esther",
+"of": "Israel",
+"ref": "EsthGk.4.17a",
+"note": "ἡμάρτομεν, 'we have sinned'"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "confession within prayer",
+"criterion": "first-person plural confession with ἀνθʼ ὧν ground and doxology δίκαιος εἶ"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀνθʼ ὧν ἐδοξάσαμεν τοὺς θεοὺς αὐτῶν",
+"gloss": "because we glorified their gods",
+"class": "causal",
+"who": "the Lord (reason for handing over)"
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "EsthGk.4.19aa",
+"ref": "EsthGk.4.19a",
+"end": "EsthGk.4.21a",
+"heb": "οὐχ ἱκανώθησαν ἐν πικρασμῷ δουλείας ἡμῶν … ἐξᾶραι ὁρισμὸν στόματός σου καὶ ἀφανίσαι κληρονομίαν σου, καὶ ἐμφράξαι στόμα αἰνούντων σοι καὶ σβέσαι δόξαν οἴκου σου καὶ θυσιαστήριόν σου … θαυμασθῆναι βασιλέα σάρκινον εἰς αἰῶνα",
+"gloss": "they were not satisfied with the bitterness of our slavery ... to remove the decree of your mouth and destroy your inheritance, and stop the mouth of those praising you and quench the glory of your house and your altar ... and that a king of flesh be marvelled at for ever.",
+"claim": "Esther states that the enemies, not content with Israel's servitude, have sworn to annul the Lord's decree, destroy his inheritance, silence his praise, extinguish his house and altar, open the nations' mouths to praise of idols, and have a mortal king admired forever.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"ambiguity": "'They placed their hands' is elliptical (presumably on their idols' hands, as in an oath); the object is not named.",
+"flag": {
+"reason": "Syntax of ἔθηκαν τὰς χεῖρας αὐτῶν followed by infinitives is compressed; rendering 'set their hands (to)' is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+},
+{
+"lemma": "ὁρισμός",
+"gloss": "decree"
+},
+{
+"lemma": "μάταιος",
+"gloss": "vain thing"
+}
+]
+},
+{
+"id": "EsthGk.4.22aa",
+"ref": "EsthGk.4.22a",
+"end": "EsthGk.4.25a",
+"heb": "μὴ παραδῷς, Κύριε, τὸ σκῆπτρόν σου τοῖς μὴ οὖσιν, καὶ μὴ καταγελασάτωσαν ἐν τῇ πτώσει ἡμῶν, ἀλλὰ στρέψον τὴν βουλὴν αὐτῶν ἐπʼ αὐτούς· τὸν δὲ ἀρξάμενον ἐφʼ ἡμᾶς παραδιγμάτισον … βασιλεῦ τῶν θεῶν καὶ πάσης ἀρχῆς ἐπικρατῶν … δὸς λόγον εὔρυθμον εἰς τὸ στόμα μου ἐνώπιον τοῦ λέοντος, καὶ μετάθες τὴν καρδίαν αὐτοῦ εἰς μῖσος τοῦ πολεμοῦντος ἡμᾶς",
+"gloss": "do not hand over, Lord, your sceptre to those who are not, and let them not laugh at our fall, but turn their counsel upon themselves, and make an example of the one who began against us ... king of the gods and ruler over every dominion ... give a well-measured word in my mouth before the lion, and change his heart to hatred of the one fighting us.",
+"claim": "Esther asks the Lord, king of the gods and ruler of every power, not to yield his sceptre to non-existent gods, to turn the enemies' plan on them and punish their leader, to give her persuasive words before the 'lion' and turn his heart against Israel's enemy, and to save his people.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "the gods of the nations",
+"ref": "EsthGk.4.22a",
+"note": "τοῖς μὴ οὖσιν, 'those who are not'"
+},
+{
+"evaluator": "Esther",
+"of": "the king",
+"ref": "EsthGk.4.24a",
+"note": "called τοῦ λέοντος, 'the lion'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "βασιλεῦ τῶν θεῶν",
+"note": "the Lord addressed as king over the gods"
+},
+"links": [
+{
+"ref": "Deut.10.17",
+"type": "callback",
+"note": "God of gods / king of gods (אלהי האלהים)",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"ambiguity": "'The lion' is not named; context implies the king.",
+"keyTerms": [
+{
+"lemma": "σκῆπτρον",
+"gloss": "sceptre"
+},
+{
+"lemma": "εὔρυθμος",
+"gloss": "well-measured"
+},
+{
+"lemma": "καρδία",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "EsthGk.4.25aa",
+"ref": "EsthGk.4.25a",
+"end": "EsthGk.4.29a",
+"heb": "πάντων γνῶσιν ἔχεις … ἐμίσησα δόξαν ἀνόμων, καὶ βδελύσσομαι κοίτην ἀπεριτμήτων καὶ παντὸς ἀλλοτρίου … βδελύσσομαι τὸ σημεῖον τῆς ὑπερηφανίας μου ὅ ἐστιν ἐπὶ τῆς κεφαλῆς μου ἐν ἡμέραις ὀπτασίας μου … οὐκ ἔφαγεν ἡ δούλη σου τράπεζαν Ἁμάν, καὶ οὐκ ἐδόξασα συμπόσιον βασιλέως, οὐδὲ ἔπιον οἶνον σπονδῶν",
+"gloss": "you have knowledge of all things, and you know that I hated the glory of the lawless and abhor the bed of the uncircumcised and of every foreigner ... I abhor the sign of my arrogance which is on my head in the days of my appearing ... your servant has not eaten at Aman's table, nor honoured the king's banquet, nor drunk wine of libations.",
+"claim": "Esther declares to the all-knowing Lord that she hates the glory of the lawless, abhors the bed of the uncircumcised, detests her crown and wears it only when required, has not eaten at Haman's table or drunk libation wine, and has rejoiced in nothing since her change but in the Lord.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "herself",
+"ref": "EsthGk.4.28a",
+"note": "declares abstention from Haman's table and libation wine"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "protestation of innocence in prayer",
+"criterion": "σὺ οἶδας ὅτι followed by first-person negative declarations"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.2.20",
+"type": "callback",
+"note": "her keeping of God's προστάγματα and unchanged ἀγωγή",
+"to": [
+"EsthGk.2.19a"
+]
+}
+],
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "βδελύσσομαι",
+"gloss": "abhor"
+},
+{
+"lemma": "ἀπερίτμητος",
+"gloss": "uncircumcised"
+},
+{
+"lemma": "σπονδή",
+"gloss": "libation"
+}
+]
+},
+{
+"id": "EsthGk.4.30aa",
+"ref": "EsthGk.4.30a",
+"end": "EsthGk.4.30a",
+"heb": "ὁ θεὸς ὁ ἰσχύων ἐπὶ πάντας, εἰσάκουσον φωνὴν ἀπηλπισμένων καὶ ῥῦσαι ἡμᾶς ἐκ χειρὸς τῶν πονηρευομένων, καὶ ῥῦσαί με ἐκ τοῦ φόβου μου.",
+"gloss": "God who is strong over all, hear the voice of the despairing and rescue us from the hand of the evildoers, and rescue me from my fear.",
+"claim": "Esther closes by asking God, mighty over all, to hear the despairing, rescue the people from evildoers and rescue her from her fear.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to κύριε with ὅτι grounds and imperatives"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "Addition C; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἰσχύω",
+"gloss": "be strong"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+}
+]
+},
+{
+"id": "EsthGk.4.1ba",
+"ref": "EsthGk.4.1b",
+"end": "EsthGk.4.5b",
+"heb": "ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ὡς ἐπαύσατο προσευχομένη, ἐξεδύσατο τὰ ἱμάτια τῆς θεραπείας καὶ περιεβάλετο τὴν δόξαν αὐτῆς … ἐπικαλεσαμένη τὸν πάντων ἐπόπτην θεὸν καὶ σωτῆρα … τὸ πρόσωπον αὐτῆς ἱλαρὸν ὡς προσφιλές, ἡ δὲ καρδία αὐτῆς ἀπεστενωμένη ἀπὸ τοῦ φόβου",
+"gloss": "on the third day, when she ceased praying, she took off the garments of service and put on her glory ... having called on the all-seeing God and saviour ... her face cheerful as if loving, but her heart constricted from fear.",
+"claim": "The narrator states that on the third day Esther put on her royal glory, called on the all-seeing God and saviour, and went with two maids, radiant in beauty but inwardly afraid.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Esther",
+"ref": "EsthGk.4.5b",
+"note": "ἀκμῇ κάλλους, 'at the height of beauty', yet her heart constricted from fear"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "Addition D; replaces MT 5:1-2, which are not present as such in the file. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐπόπτης",
+"gloss": "overseer, all-seeing"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+}
+]
+},
+{
+"id": "EsthGk.4.6ba",
+"ref": "EsthGk.4.6b",
+"end": "EsthGk.4.7b",
+"heb": "αὐτὸς ἐκάθητο ἐπὶ τοῦ θρόνου τῆς βασιλείας αὐτοῦ, καὶ πᾶσαν στολὴν τῆς ἐπιφανείας αὐτοῦ ἐνεδεδύκει, ὅλος διὰ χρυσοῦ καὶ λίθων πολυτελῶν, καὶ ἦν φοβερὸς σφόδρα … ἐν ἀκμῇ θυμοῦ ἔβλεψεν· καὶ ἔπεσεν ἡ βασίλισσα",
+"gloss": "he sat upon the throne of his kingdom, and had put on all the robe of his splendour, all with gold and precious stones, and he was very terrifying ... he looked in the height of anger, and the queen fell.",
+"claim": "The narrator states that Esther came before the king enthroned in gold and jewels, terrifying in appearance; he looked at her in fierce anger and she collapsed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the king",
+"ref": "EsthGk.4.6b",
+"note": "φοβερὸς σφόδρα, 'very terrifying'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "Addition D; no counterpart in MT. Unverified.",
+"metaCandidate": "Persepolis reliefs of the enthroned king (audience scenes)",
+"keyTerms": [
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+},
+{
+"lemma": "φοβερός",
+"gloss": "terrifying"
+},
+{
+"lemma": "θυμός",
+"gloss": "anger"
+}
+]
+},
+{
+"id": "EsthGk.4.8ba",
+"ref": "EsthGk.4.8b",
+"end": "EsthGk.4.12b",
+"heb": "μετέβαλεν ὁ θεὸς τὸ πνεῦμα τοῦ βασιλέως εἰς πραύτητα … ἐγὼ ὁ ἀδελφός σου, θάρσει … οὐ μὴ ἀποθάνῃς· ὅτι κοινὸν τὸ πρόσταγμα ἡμῶν ἐοτὰ … ἄρας τὴν χρυσῆν ῥάβδον ἐπέθηκεν ἐπὶ τὸν τράχηλον αὐτῆς",
+"gloss": "God changed the spirit of the king to gentleness ... I am your brother, take courage, you shall not die; for our command is common ... lifting the golden rod he placed it on her neck.",
+"claim": "The narrator states that God changed the king's spirit to gentleness; the king leapt up, held Esther, and told her he is her brother, that she will not die since the command applies to subjects, and touched her neck with the golden sceptre.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.4.11",
+"type": "callback",
+"note": "ᾧ ἐκτείνει ὁ βασιλεὺς τὴν χρυσῆν ῥάβδον, οὗτος σωθήσεται",
+"to": [
+"EsthGk.4.9a"
+]
+}
+],
+"divergence": "Addition D; no counterpart in MT. Unverified.",
+"flag": {
+"reason": "4.10b ἐοτὰ is an OCR fault (likely ἐστιν); the sense of κοινὸν τὸ πρόσταγμα ἡμῶν ('our command is common/for commoners') is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "μεταβάλλω",
+"gloss": "change"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "πραΰτης",
+"gloss": "gentleness"
+}
+]
+},
+{
+"id": "EsthGk.4.13ba",
+"ref": "EsthGk.4.13b",
+"end": "EsthGk.4.16b",
+"heb": "Εἶδόν σε, κύριε, ὡς ἄγγελον θεοῦ, καὶ ἐταράχθη ἡ καρδία μου ἀπὸ φόβου τῆς δόξης σου … θαυμαστὸς εἶ, κύριε, καὶ τὸ πρόσωπόν σου χαρίτων μεστόν",
+"gloss": "I saw you, lord, as an angel of God, and my heart was troubled from fear of your glory; for you are wonderful, lord, and your face is full of graces.",
+"claim": "Esther tells the king that she saw him like an angel of God and feared his glory, for he is wonderful and gracious in face; she faints again and the king and his attendants comfort her.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "the king",
+"ref": "EsthGk.4.13b",
+"note": "ὡς ἄγγελον θεοῦ ... θαυμαστὸς εἶ"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech with ὅτι ground, then narrative"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "2Sam.14.17",
+"type": "callback",
+"note": "the king compared to an angel/messenger of God (כמלאך האלהים)",
+"to": [
+"2Sam.14.15a"
+]
+}
+],
+"divergence": "Addition D; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel, messenger"
+},
+{
+"lemma": "θαυμαστός",
+"gloss": "wonderful"
+}
+]
+},
+{
+"id": "EsthGk.5.3a",
+"ref": "EsthGk.5.3",
+"end": "EsthGk.5.5",
+"heb": "Τί θέλεις, Ἐσθήρ; καὶ τί σού ἐστιν τὸ ἀξίωμα; ἕως τοῦ ἡμίσους τῆς βασιλείας μου, καὶ ἔσται σοι … εἰ οὗν δοκεῖ τῷ βασιλεῖ, ἐλθάτω καὶ αὐτὸς καὶ Ἀμὰν εἰς τὴν δοχὴν ἣν ποιήσω σήμερον … Κατασπεύσατε Ἀμὰν ὅπως ποιήσωμεν τὸν λόγον Ἐσθῆρ",
+"gloss": "What do you wish, Esther, and what is your request? Up to half of my kingdom, and it shall be yours ... if it seems good to the king, let him and Aman come to the reception that I will make today ... Hurry Aman, so that we may do the word of Esther.",
+"claim": "The king offers Esther up to half his kingdom; she invites him and Haman to a banquet that day; the king orders Haman hurried so they may do as Esther said, and both come.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "Esther; attendants",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ποιήσωμεν τὸν λόγον Ἐσθῆρ",
+"gloss": "so that we may do the word of Esther",
+"class": "purpose",
+"who": "the king"
+}
+],
+"divergence": "The file has no verses numbered 5.1-5.2 (covered by Addition D at 4.1b-16b). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀξίωμα",
+"gloss": "request"
+},
+{
+"lemma": "δοχή",
+"gloss": "reception"
+}
+]
+},
+{
+"id": "EsthGk.5.6a",
+"ref": "EsthGk.5.6",
+"end": "EsthGk.5.8",
+"heb": "Τί ἐστιν, βασίλισσα Ἐσθήρ; καὶ ἔσται ὅσα ἀξιοῖς … ἐλθάτω ὁ βασιλεὺς καὶ Ἀμὰν ἔτι τὴν αὔριον εἰς τὴν δοχὴν ἣν ποιήσω αὐτοῖς, καὶ αὔριον ποιήσω τὰ αὐτά",
+"gloss": "What is it, queen Esther? and whatever you ask shall be ... let the king and Aman come again tomorrow to the reception I will make for them, and tomorrow I will do the same.",
+"claim": "At the drinking feast the king repeats his offer; Esther defers her request and invites the king and Haman to a second banquet the next day.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"flag": {
+"reason": "5.7 opens with OCR Γὸ for Τὸ; the verse is elliptical ('My petition and request:')."
+},
+"keyTerms": [
+{
+"lemma": "αἴτημα",
+"gloss": "petition"
+},
+{
+"lemma": "χάρις",
+"gloss": "favour"
+}
+]
+},
+{
+"id": "EsthGk.5.9a",
+"ref": "EsthGk.5.9",
+"end": "EsthGk.5.13",
+"heb": "ὑπερχαρὴς εὐφραινόμενος· ἐν δὲ τῷ ἰδεῖν Ἀμὰν Μαρδοχαῖον τὸν Ἰουδαῖον ἐν τῆ αὐλῇ ἐθυμώθη σφόδρα … ὡς ἐποίησεν αὐτὸν πρωτεύειν καὶ ἡγεῖσθαι τῆς βασιλείας … ταῦτά μοι οὐκ ἀρέσκει, ὅταν ἴδω Μαρδοχαῖον τὸν Ἰουδαῖον ἐν τῇ αὐλῇ",
+"gloss": "exceedingly glad, rejoicing ... seeing Mordecai the Jew in the court he was greatly angered ... how he had made him first and leader of the kingdom ... these things do not please me when I see Mordecai the Jew in the court.",
+"claim": "The narrator states that Haman left elated but was enraged at seeing Mordecai, then boasted to his friends and wife Zosara of his wealth, rank and exclusive invitation, yet said none of it satisfied him while Mordecai sat in the court.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "πρωτεύειν καὶ ἡγεῖσθαι τῆς βασιλείας",
+"note": "Haman claims to have been made first in the kingdom"
+},
+"flag": {
+"reason": "5.12 ἐμέκαὶ is fused in the file (ἐμὲ καί)."
+},
+"keyTerms": [
+{
+"lemma": "πρωτεύω",
+"gloss": "be first"
+},
+{
+"lemma": "πλοῦτος",
+"gloss": "wealth"
+}
+]
+},
+{
+"id": "EsthGk.5.14a",
+"ref": "EsthGk.5.14",
+"end": "EsthGk.5.14",
+"heb": "Κοπήτω σοι ξύλον πηχῶν πεντήκοντα, ὄρθρου δὲ εἰπὸν τῷ βασιλεῖ καὶ κρεμασθήτω Μαρδοχαῖος ἐπὶ τοῦ ξύλου· σὺ δὲ εἴσελθε εἰς τὴν δοχὴν σὺν τῷ βασιλεῖ καὶ εὐφραίνου. καὶ ἤρεσεν τὸ ῥῆμα τῷ Ἀμάν, καὶ ἡτοιμάσθη τὸ ξύλον",
+"gloss": "Let a tree of fifty cubits be cut for you, and at dawn speak to the king and let Mordecai be hanged on the tree; and you go in to the reception with the king and be merry. And the word pleased Aman, and the tree was prepared.",
+"claim": "Zosara and Haman's friends advise him to prepare a fifty-cubit gallows and ask the king at dawn to hang Mordecai; Haman agrees and the gallows is made.",
+"speaker": {
+"type": "collective",
+"name": "Zosara and Haman's friends",
+"mediator": null
+},
+"addressee": "Haman",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "ξύλον",
+"gloss": "tree, gallows"
+},
+{
+"lemma": "κρεμάννυμι",
+"gloss": "hang"
+}
+]
+},
+{
+"id": "EsthGk.6.1a",
+"ref": "EsthGk.6.1",
+"end": "EsthGk.6.3",
+"heb": "Ὁ δὲ κύριος ἀπέστησεν τὸν ὕπνον ἀπὸ τοῦ βασιλέως τὴν νύκτα ἐκείνην, καὶ εἶπεν τῷ διδασκάλῳ αὐτοῦ εἰσφέρειν γράμματα μνημόσυνα τῶν ἡμερῶν ἀναγινώσκειν αὐτῷ … εὗρευ δὲ τὰ γράμματα τὰ γραφέντα περὶ Μαρδοχαίου … Οὐκ ἐποίησας αὐτῷ οὐδέν",
+"gloss": "The Lord removed sleep from the king that night, and he told his teacher to bring the memorial writings of the days to read to him ... he found the writings written about Mordecai ... You have done nothing for him.",
+"claim": "The narrator states that the Lord took the king's sleep away that night, that the king had the memorial records read, found the record of Mordecai's report on the eunuchs, and learned that Mordecai had received no honour.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.2.23",
+"type": "back_reference",
+"note": "καταχωρίσαι εἰς μνημόσυνον — the record now read",
+"to": [
+"EsthGk.2.21a"
+]
+},
+{
+"ref": "EsthGk.0.15",
+"type": "back_reference",
+"note": "ἔγραψεν ὁ βασιλεὺς τοὺς λόγους τούτους εἰς μνημόσυνον",
+"to": [
+"EsthGk.0.12a"
+]
+}
+],
+"divergence": "MT 6:1 says only that the king's sleep fled; Greek makes ὁ κύριος the agent. Unverified.",
+"metaCandidate": "Persian royal chronicles (Ezra 4:15; Herodotus)",
+"keyTerms": [
+{
+"lemma": "κύριος",
+"gloss": "Lord"
+},
+{
+"lemma": "γράμμα",
+"gloss": "writing"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+}
+]
+},
+{
+"id": "EsthGk.6.4a",
+"ref": "EsthGk.6.4",
+"end": "EsthGk.6.9",
+"heb": "Τί ποιήσω τῷ ἀνθρώπῳ ὃν ἐγὼ θέλω δοξάσαι; … Τίνα θέλει ὁ βασιλεὺς δοξάσαι εἰ μὴ ἐμέ; … Οὕτως ἔσται παντὶ ἀνθρώπῳ ὃν ὁ βασιλεὺς δοξάζει",
+"gloss": "What shall I do for the man whom I wish to glorify? ... Whom does the king wish to glorify but me? ... So it shall be for every man whom the king glorifies.",
+"claim": "As Haman arrives to ask for Mordecai's hanging, the king asks him how to honour the man he wishes to honour; Haman, assuming it is himself, proposes the king's robe, horse and a proclamation by a noble.",
+"speaker": {
+"type": "human",
+"name": "Haman",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Haman",
+"ref": "EsthGk.6.6",
+"note": "his inner thought exposes self-regard: τίνα ... εἰ μὴ ἐμέ"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"metaCandidate": "Persian royal honours (Herodotus 3.140; Xenophon Cyropaedia 8.2)",
+"keyTerms": [
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "στολή",
+"gloss": "robe"
+}
+]
+},
+{
+"id": "EsthGk.6.10a",
+"ref": "EsthGk.6.10",
+"end": "EsthGk.6.12",
+"heb": "Καλῶς ἐλάλησας· οὕτως ποίησον τῷ Μαρδοχαίῳ τῷ Ἰουδαίῳ τῷ θεραπεύοντι ἐν τῇ αὐλῇ … Οὕτως ἔσται παντὶ ἀνθρώπῳ ὃν ὁ βασιλεὺς θέλει δοξάσαι … λυπούμενος κατὰ κεφαλῆς",
+"gloss": "You have spoken well; do so to Mordecai the Jew who serves in the court ... So it shall be for every man whom the king wishes to glorify ... grieving, head covered.",
+"claim": "The king orders Haman to do all this for Mordecai the Jew; Haman robes Mordecai, leads him through the square proclaiming him, and returns home in grief.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "the king",
+"of": "Haman's proposal",
+"ref": "EsthGk.6.10",
+"note": "Καλῶς ἐλάλησας, 'you have spoken well'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.6.9",
+"type": "repetition",
+"note": "Οὕτως ἔσται παντὶ ἀνθρώπῳ ὃν ὁ βασιλεὺς",
+"to": [
+"EsthGk.6.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "λυπέω",
+"gloss": "grieve"
+}
+]
+},
+{
+"id": "EsthGk.6.13a",
+"ref": "EsthGk.6.13",
+"end": "EsthGk.6.13",
+"heb": "Εἰ ἐκ γένους Ἰουδαίων Μαρδοχαῖος, ἦρξαι ταπεινοῦσθαι ἐνώπιον αὐτοῦ, πεσὼν πεσῇ· οὐ μὴ δύνῃ αὐτὸν ἀμύνασθαι, ὅτι θεὸς ζῶν μετʼ αὐτοῦ … ἔτι αὐτῶν λαλούντων παραγίνονται οἱ εὐνοῦχοι ἐπισπεύδοντες τὸν Ἀμὰν ἐπὶ τὸν πότον ὃν ἡτοίμασεν Ἐσθῆήρ",
+"gloss": "If Mordecai is of the race of the Jews, you have begun to be humbled before him; falling you will fall; you will not be able to ward him off, because a living God is with him ... while they were still speaking the eunuchs arrive hurrying Aman to the drinking-feast which Esther prepared.",
+"claim": "Haman's friends and wife tell him that if Mordecai is a Jew, Haman's humiliation before him has begun and he will surely fall, because a living God is with Mordecai; the eunuchs then hurry Haman to Esther's banquet.",
+"speaker": {
+"type": "collective",
+"name": "Haman's friends and wife Zosara",
+"mediator": null
+},
+"addressee": "Haman",
+"evaluations": [
+{
+"evaluator": "Haman's friends and wife",
+"of": "Mordecai",
+"ref": "EsthGk.6.13",
+"note": "θεὸς ζῶν μετʼ αὐτοῦ, 'a living God is with him'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι θεὸς ζῶν μετʼ αὐτοῦ",
+"gloss": "because a living God is with him",
+"class": "causal",
+"who": "Haman's advisers (ground of their prediction)"
+}
+],
+"divergence": "'Because a living God is with him' is absent from MT 6:13. Unverified.",
+"flag": {
+"reason": "The file embeds verse 14 (marked ¹⁴) inside the line for 6.13; there is no separate 6.14 line."
+},
+"keyTerms": [
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "ταπεινόω",
+"gloss": "humble"
+},
+{
+"lemma": "πίπτω",
+"gloss": "fall"
+}
+]
+},
+{
+"id": "EsthGk.7.1a",
+"ref": "EsthGk.7.1",
+"end": "EsthGk.7.4",
+"heb": "δοθήτω ἡ ψυχὴ τῷ αἰτήματί μου, καὶ ὁ λόγος μου τῷ ἀξιώματί μου … ἐπράθημεν γὰρ ἐγὼ τε καὶ ὁ λαός μου εἰς ἀπωλίαν καὶ διαρπαγὴν καὶ δουλίαν … οὐ γὰρ ἄξιος ὁ διάβολος τῆς αὐλῆς τοῦ βασιλέως",
+"gloss": "let my life be given at my petition and my people at my request; for we have been sold, I and my people, for destruction and plunder and slavery ... for the slanderer is not worthy of the court of the king.",
+"claim": "At the second banquet Esther asks for her life and her people's, stating they have been sold for destruction, plunder and slavery, and that the slanderer is unworthy of the king's court.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "Haman (unnamed)",
+"ref": "EsthGk.7.4",
+"note": "ὁ διάβολος, 'the slanderer', οὐ ... ἄξιος"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐπράθημεν γὰρ",
+"gloss": "for we have been sold",
+"class": "causal",
+"who": "Esther"
+}
+],
+"divergence": "MT 7:4 says that if sold as slaves she would have kept silent, since the distress would not be worth the king's damage; Greek reads καὶ παρήκουσα ... οὐ γὰρ ἄξιος ὁ διάβολος. Unverified.",
+"flag": {
+"reason": "καὶ παρήκουσα ('and I disregarded'?) in 7.4 is difficult in context."
+},
+"keyTerms": [
+{
+"lemma": "πιπράσκω",
+"gloss": "sell"
+},
+{
+"lemma": "διάβολος",
+"gloss": "slanderer"
+},
+{
+"lemma": "ἀπώλεια",
+"gloss": "destruction"
+}
+]
+},
+{
+"id": "EsthGk.7.5a",
+"ref": "EsthGk.7.5",
+"end": "EsthGk.7.6",
+"heb": "Τίς οὗτος ὅστις ἐτόλμησεν ποιῆσαι τὸ πρᾶγμα τοῦτο; … Ἁνθρωπος ἐχθρὸς Ἀμὰν ὁ πονηρὸς οὗτος",
+"gloss": "Who is this who dared to do this thing? ... A man, an enemy: Aman, this wicked one.",
+"claim": "The king asks who dared this; Esther names Haman as the enemy and calls him wicked, and Haman is terrified.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "Esther",
+"of": "Haman",
+"ref": "EsthGk.7.6",
+"note": "ἐχθρός ... ὁ πονηρὸς οὗτος"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"keyTerms": [
+{
+"lemma": "ἐχθρός",
+"gloss": "enemy"
+},
+{
+"lemma": "πονηρός",
+"gloss": "wicked"
+}
+]
+},
+{
+"id": "EsthGk.7.7a",
+"ref": "EsthGk.7.7",
+"end": "EsthGk.7.10",
+"heb": "ἑώρα γὰρ ἑαυτὸν ἐν κακοῖς ὄντα … Ὡστε καὶ τὴν γυναῖκα βιάζῃ ἐν τῇ οἰκίᾳ μου; … Ἰδοὺ καὶ ξύλον ἡτοίμασεν Ἀμὰν Μαρδοχαίῳ τῷ λαλήσαντι περὶ τοῦ βασιλέως, καὶ ὤρθωται ἐν τοῖς Ἀμὰν ξύλον πηχῶν πεντήκοντα. εἶπεν δὲ ὁ βασιλεύς Σταυρωθήτω ἐπʼ αὐτοῦ … καὶ ἐκρεμάσθη Ἀμὰν ἐπὶ τοῦ ξύλου ὃ ἡτοιμάσθη Μαρδοχαίῳ. καὶ τότε ὁ βασιλεὺς ἐκόπασεν τοῦ θυμοῦ",
+"gloss": "for he saw himself in evils ... Do you even force the wife in my house? ... Behold, Aman also prepared a tree for Mordecai who spoke concerning the king ... Let him be impaled on it ... and Aman was hanged on the tree that was prepared for Mordecai, and then the king's anger abated.",
+"claim": "The narrator states that the king went into the garden, Haman pleaded with the queen and fell on her couch, the king accused him of assaulting her, the eunuch Bougathan reported the gallows prepared for Mordecai, and Haman was hanged on it, after which the king's anger subsided.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Bougathan",
+"of": "Mordecai",
+"ref": "EsthGk.7.9",
+"note": "τῷ λαλήσαντι περὶ τοῦ βασιλέως, 'who spoke on the king's behalf'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.5.14",
+"type": "callback",
+"note": "ξύλον πηχῶν πεντήκοντα",
+"to": [
+"EsthGk.5.14a"
+]
+},
+{
+"ref": "EsthGk.2.1",
+"type": "formula",
+"note": "ἐκόπασεν ὁ βασιλεὺς τοῦ θυμοῦ",
+"to": [
+"EsthGk.2.1a"
+]
+}
+],
+"metaCandidate": "Persian practice of impalement (Herodotus 3.159; Behistun inscription)",
+"keyTerms": [
+{
+"lemma": "ξύλον",
+"gloss": "tree, gallows"
+},
+{
+"lemma": "σταυρόω",
+"gloss": "impale, hang"
+}
+]
+},
+{
+"id": "EsthGk.8.1a",
+"ref": "EsthGk.8.1",
+"end": "EsthGk.8.2",
+"heb": "ἐδωρήσατο Ἐσθὴρ ὅσα ὑπῆρχεν Ἀμὰν τῷ διαβόλῳ … ἔδωκεν αὐτὸν Μαρδοχαίῳ, καὶ κατέστησεν Ἐσθὴρ Μαρδοχαῖον ἐπὶ πάντων τῶν Ἀμάν",
+"gloss": "he gave to Esther all that belonged to Aman the slanderer ... gave it to Mordecai, and Esther set Mordecai over all the things of Aman.",
+"claim": "The narrator states that the king gave Haman's property to Esther, summoned Mordecai after Esther revealed their kinship, gave him the ring taken from Haman, and Esther set him over Haman's estate.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Haman",
+"ref": "EsthGk.8.1",
+"note": "τῷ διαβόλῳ, 'the slanderer'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.3.10",
+"type": "callback",
+"note": "τὸν δακτύλιον",
+"to": [
+"EsthGk.3.10a"
+]
+}
+],
+"metaCandidate": "Persian confiscation of traitors' property (Herodotus 3.129)",
+"keyTerms": [
+{
+"lemma": "δακτύλιος",
+"gloss": "signet ring"
+},
+{
+"lemma": "διάβολος",
+"gloss": "slanderer"
+}
+]
+},
+{
+"id": "EsthGk.8.3a",
+"ref": "EsthGk.8.3",
+"end": "EsthGk.8.6",
+"heb": "ἠξίου ἀφελεῖν τὴν Ἀμὰν κακίαν καὶ ὅσα ἐποίησεν τοῖς Ἰουδαίοις … πεμφθήτω ἀποστραφῆναι τὰ γράμματα τὰ ἀπεσταλμένα ὑπὸ Ἀμάν, τὰ γραφέντα ἀπολέσθαι τοὺς Ἰουδαίους οἵ εἰσιν ἐν τῇ βασιλείᾳ σου … πῶς γὰρ δυνήσομαι ἰδεῖυ τὴν κάκωσιν τοῦ λαοῦ μου, καὶ πῶς δυνήσομαι σωθῆναι ἐν τῇ ἀπωλείᾳ τῆς πατρίδος μου;",
+"gloss": "she asked to remove the evil of Aman and all he had done to the Jews ... let it be sent to turn back the letters sent by Aman, written to destroy the Jews who are in your kingdom; for how shall I be able to see the affliction of my people?",
+"claim": "Esther falls at the king's feet, asks him to undo Haman's evil, and, after he extends the golden sceptre, asks that Haman's letters ordering the Jews' destruction be revoked, since she cannot bear her people's ruin.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "πῶς γὰρ δυνήσομαι",
+"gloss": "for how shall I be able",
+"class": "causal",
+"who": "Esther"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀποστρέφω",
+"gloss": "turn back, revoke"
+},
+{
+"lemma": "κάκωσις",
+"gloss": "affliction"
+}
+]
+},
+{
+"id": "EsthGk.8.7a",
+"ref": "EsthGk.8.7",
+"end": "EsthGk.8.8",
+"heb": "αὐτὸν ἐκρέμασα ἐπὶ ξύλου ὅτι τὰς χεῖρας ἐπήνεγκε τοῖς Ἰουδαίοις … γράψατε καὶ ὑμεῖς ἐκ τοῦ ὀνόματός μου ὡς δοκεῖ ὑμῖν, καὶ σφραγίσατε τῷ δακτυλίῳ μου· ὅσα γὰρ γράφεται τοῦ βασιλέως ἐπιτάξαντος καὶ σφραγισθῇ τῷ δακτυλίῳ μου, οὐκ ἔστιν αὐτοῖς ἀντειπεῖν",
+"gloss": "I hanged him on a tree because he laid hands on the Jews ... write you also in my name as seems good to you, and seal with my ring; for whatever is written at the king's command and sealed with my ring, it is not possible to contradict.",
+"claim": "The king tells Esther he has given her Haman's goods and hanged him for attacking the Jews, and authorises her and Mordecai to write in his name and seal with his ring, since what is so written and sealed cannot be countermanded.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "Esther (and Mordecai)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι τὰς χεῖρας ἐπήνεγκε τοῖς Ἰουδαίοις",
+"gloss": "because he laid hands on the Jews",
+"class": "causal",
+"who": "the king"
+}
+],
+"links": [
+{
+"ref": "EsthGk.7.10",
+"type": "back_reference",
+"note": "ἐκρεμάσθη Ἀμὰν ἐπὶ τοῦ ξύλου",
+"to": [
+"EsthGk.7.7a"
+]
+},
+{
+"ref": "EsthGk.1.19",
+"type": "callback",
+"note": "irrevocability of royal written law",
+"to": [
+"EsthGk.1.16a"
+]
+}
+],
+"metaCandidate": "Unalterability of Persian royal decrees (Dan 6:9; Diodorus 17.30)",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+},
+{
+"lemma": "ἀντιλέγω",
+"gloss": "contradict"
+}
+]
+},
+{
+"id": "EsthGk.8.9a",
+"ref": "EsthGk.8.9",
+"end": "EsthGk.8.12",
+"heb": "ἐκλήθησαν δὲ οἱ γραμματεῖς ἐν τῷ πρώτῳ μηνὶ ὅς ἐστι Νισά, τρίτῃ καὶ εἰκάδι τοῦ αὐτοῦ ἔτους … χρῆσθαι τοῖς νόμοις αὐτῶν ἐν πάσῃ τῇ πόλει, βοηθῆσαί τε αὑτοῖς καὶ χρῆσθαι τοῖς ἀντιδίκοις αὐτῶν καὶ τοῖς ἀντικειμένοις αὐτῶν ὡς βούλονται … τῇ τρισκαιδεκάτῃ τοῦ δωδεκάτου μηνὸς ὅς ἐστιν Ἄδαρ",
+"gloss": "the scribes were called in the first month, which is Nisa, on the twenty-third of the same year ... to use their own laws in every city, to help themselves and deal with their opponents and adversaries as they wish ... on the thirteenth of the twelfth month which is Adar.",
+"claim": "The narrator states that on 23 Nisa the scribes wrote to the Jews and to officials of the 127 satrapies in their own languages, under the king's seal, permitting the Jews to live by their laws and defend themselves against opponents on 13 Adar.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.3.12",
+"type": "repetition",
+"note": "ἐκλήθησαν οἱ γραμματεῖς ... ἀπὸ τῆς Ἰνδικῆς ἕως τῆς Αἰθιοπίας",
+"to": [
+"EsthGk.3.12a"
+]
+}
+],
+"divergence": "MT 8:9 dates to the third month, Sivan, 23rd; Greek has first month Nisa. Unverified.",
+"metaCandidate": "Achaemenid royal post and multilingual chancery",
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "βοηθέω",
+"gloss": "help"
+}
+]
+},
+{
+"id": "EsthGk.8.1aa",
+"ref": "EsthGk.8.1a",
+"end": "EsthGk.8.6a",
+"heb": "Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς τὰ ὑπογεγραμμένα Βασιλεὺς μέγας Ἀρταξέρξης τοῖς ἀπὸ τῆς Ἰνδικῆς ἕως τῆς Αἰθιοπίας ἑκατὸν εἴκοσι ἑπτὰ σατραπείαις χαορῶν ἄρχουσι καὶ τοῖς τὰ ἡμέτερα φρονοῦσι χαίρειν … πολλοὶ τῇ πλείστῃ τῶν εὐεργετούνταων χρηστότητι πυκνότερον τιμώμενοι μεῖζον ἐφρόνησαν … τοῦ τὰ πάντα κατοπτεύοντος ἀεὶ θεοῦ μισοπόνηρον ὑπολαμβάνουσιν ἐκφεύξεσθαι δίκην",
+"gloss": "Of which the following is a copy of the letter: The great king Artaxerxes to the rulers of lands in 127 satrapies from India to Ethiopia and to those loyal to our interests, greeting. Many, the more often honoured by the very great kindness of benefactors, have thought too highly ... they suppose they will escape the evil-hating justice of God who always watches over all things.",
+"claim": "The narrator presents the copy of the king's second letter, which opens with a general observation that many honoured by benefactors grow arrogant, plot against their benefactors and suppose they will escape the justice of the all-seeing God who hates evil, and that persuasion by such men has made officials complicit in innocent blood.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies and loyal subjects",
+"subject": [
+"the_text",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "royal letter opening",
+"criterion": "copy formula, prescript with χαίρειν, then gnomic proem"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "τῇ πλείστῃ … πυκνότερον … μεῖζον ἐφρόνησαν",
+"note": "superlative and comparatives: the 'very great' kindness of benefactors, honoured 'more often', men who 'thought greater' (grew arrogant)"
+},
+"links": [
+{
+"ref": "EsthGk.3.1a",
+"type": "formula",
+"note": "Βασιλεὺς μέγας Ἀρταξέρξης ... ἑκατὸν εἴκοσι ἑπτὰ",
+"to": [
+"EsthGk.3.1aa"
+]
+}
+],
+"divergence": "Addition E; no counterpart in MT. Unverified.",
+"metaCandidate": "Hellenistic royal letters and decrees (chancery style)",
+"keyTerms": [
+{
+"lemma": "μισοπόνηρος",
+"gloss": "evil-hating"
+},
+{
+"lemma": "δίκη",
+"gloss": "justice"
+},
+{
+"lemma": "εὐεργέτης",
+"gloss": "benefactor"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.8.1aa -> EsthGk.3.1a: ἑκατὸν εἴκοσι ἑπτὰ"
+]
+},
+{
+"id": "EsthGk.8.7aa",
+"ref": "EsthGk.8.7a",
+"end": "EsthGk.8.9a",
+"heb": "οὐ τοσοῦτον ἐκ τῶν παλαιοτέεων ὡς παρεδώκαμεν ἱστοριῶν … εἰς τὸ τὴν βασιλείαν ἀτάραχον τοῖς πᾶσιν ἀνθρώποις μετʼ εἰρήνης παρεξόμεθα … μετʼ ἐπιεικεστέρας ἀπαντήσεως",
+"gloss": "not so much from the older histories which we have handed down ... for the future, to make the kingdom untroubled for all men with peace ... with more reasonable treatment.",
+"claim": "The letter says such wrongs can be seen not so much from old histories as from recent events caused by unworthy officials, and that the king will in future secure peace by making changes and judging matters with greater fairness.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal argument and directives"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ τοσοῦτον … ὅσα ἐστὶν παρὰ πόδας … ἐπιεικεστέρας",
+"note": "present events ranked above 'older histories' as evidence; future treatment to be 'more reasonable'"
+},
+"divergence": "Addition E; no counterpart in MT. Unverified.",
+"flag": {
+"reason": "OCR παλαιοτέεων (for παλαιοτέρων) in 8.7a."
+},
+"keyTerms": [
+{
+"lemma": "ἱστορία",
+"gloss": "history, account"
+},
+{
+"lemma": "ἐπιεικής",
+"gloss": "reasonable"
+}
+]
+},
+{
+"id": "EsthGk.8.10aa",
+"ref": "EsthGk.8.10a",
+"end": "EsthGk.8.14a",
+"heb": "Ἀμὰν Ἀμαδάθου Μακεδὼν ταῖς ἀληθείαις ἀλλότριος τοῦ τῶν Περκῶν αἵματος καὶ πολὺ διεστηκὼς τῆς ἡμετέρας χρηστότητος … ὥστε ἀναγορεύεσθαι ἡμῶν πατέρα καὶ προσκυνούμενον ὑπὸ πάντων τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον διατελεῖν … τόν τε ἡμέτερον σαωτῆρα καὶ διὰ παντὸς εὐεργέτην Μαρδοχαῖον καὶ τὴν ἄμεμπτον τῆς βασιλείας κοινωνὸν Ἐσθὴρ σὺν παντὶ τῷ τούτων ἔθνει πολυπλόκοις μεθόδων παραλογισμοῖς αἰτησάμενος εἰς ἀπωλίαν … τὴν τῶν Περσῶν ἐπικράτησιν εἰς τοὺς Μακεδόνας μετάξαι",
+"gloss": "Aman son of Amadathos, a Macedonian, in truth alien to the blood of the Persians and far removed from our kindness ... so that he was proclaimed our father and continued as the person second to the royal throne, honoured by all ... our saviour and perpetual benefactor Mordecai and the blameless partner of the kingdom Esther with their whole nation, asking for their destruction ... to transfer the rule of the Persians to the Macedonians.",
+"claim": "The letter states that Haman, a Macedonian alien to Persian blood, was received kindly and honoured as the king's father and second to the throne, but in arrogance plotted to deprive the king of rule and life by seeking the destruction of Mordecai, the king's saviour, and blameless Esther with their nation, aiming to transfer Persian rule to the Macedonians.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"evaluations": [
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Haman",
+"ref": "EsthGk.8.12a",
+"note": "οὐκ ἐνέγκας ... τὴν ὑπερηφονίαν, plotting treason"
+},
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Mordecai",
+"ref": "EsthGk.8.13a",
+"note": "σωτῆρα καὶ διὰ παντὸς εὐεργέτην"
+},
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Esther",
+"ref": "EsthGk.8.13a",
+"note": "τὴν ἄμεμπτον τῆς βασιλείας κοινωνόν"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal argument and directives"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον",
+"note": "Haman held the second place after the royal throne"
+},
+"divergence": "Addition E; Haman is Μακεδών here and at 9.24, but Βουγαῖος at 0.17, 3.1 and 9.10; MT has 'Agagite'. Unverified.",
+"metaCandidate": "Persian-Macedonian conflict (anachronism question for an Achaemenid setting)",
+"flag": {
+"reason": "OCR forms in range (Περκῶν for Περσῶν, ὑπερηφονίαν, σαωτῆρα); readings assumed."
+},
+"keyTerms": [
+{
+"lemma": "Μακεδών",
+"gloss": "Macedonian"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+}
+]
+},
+{
+"id": "EsthGk.8.15aa",
+"ref": "EsthGk.8.15a",
+"end": "EsthGk.8.16a",
+"heb": "εὺρίσκομεν οὐ κακούργους ὄντας, δικαιοτάτοις δὲ πολιτευομένους νόμοις … ὄντας δὲ υἱοὺς τοῦ ὑψίστου μεγίστου ζῶντος θεοῦ τοῦ κατευθύνοντος ἡμῖν τε καὶ τοῖς προγόνοις ἡμῶν τὴν βασιλείαν ἐν τῆ καλλίστῃ διαθέσει",
+"gloss": "we find the Jews, handed over to annihilation by the thrice-accursed one, not to be evildoers, but governed by most righteous laws, and being sons of the most high, greatest, living God, who directs the kingdom for us and our ancestors in the finest order.",
+"claim": "The king's letter declares that the Jews are not evildoers but live by most just laws and are sons of the most high, greatest, living God, who has guided the kingdom for the king and his ancestors.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"evaluations": [
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "the Jews",
+"ref": "EsthGk.8.15a",
+"note": "οὐ κακούργους ... δικαιοτάτοις πολιτευομένους νόμοις"
+},
+{
+"evaluator": "Artaxerxes (letter)",
+"of": "Haman",
+"ref": "EsthGk.8.15a",
+"note": "τοῦ τρισαλιτηρίου, 'the thrice-accursed'"
+}
+],
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal argument and directives"
+},
+"setting": "Susa, court of Artaxerxes",
+"priority": {
+"kind": "ranking",
+"heb": "δικαιοτάτοις … τοῦ ὑψίστου μεγίστου … καλλίστῃ",
+"note": "superlatives: Jewish laws 'most righteous'; God 'most high, greatest'; the kingdom ordered in 'finest' arrangement"
+},
+"links": [
+{
+"ref": "EsthGk.3.4a",
+"type": "callback",
+"note": "reverses the charge τοῖς νόμοις ἀντίθετον ... δυσμενῆ λαόν",
+"to": [
+"EsthGk.3.3aa"
+]
+}
+],
+"divergence": "Addition E; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "ὕψιστος",
+"gloss": "most high"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: EsthGk.8.15aa -> EsthGk.3.4a: δυσμενῆ λαόν"
+]
+},
+{
+"id": "EsthGk.8.17aa",
+"ref": "EsthGk.8.17a",
+"end": "EsthGk.8.18a",
+"heb": "καλῶς οὖν ποιήσετε μὴ προσχρησάμενοι τοῖς ὑπὸ Ἀμὰν Ἀμαδάθου ἀποσταλεῖσι γράμμασιν … διὰ τὸ αὐτὸν τὸν ταῦτα ἐξεργασάμενον πρὸς ταῖς Σούσων πύλαις ἐσταυρῶσθαι σὺν τῇ πανοικίᾳ, τὴν καταξίαν τοῦ τὰ πάντα ἐπικρατοῦντος θεοῦ διὰ τάχους ἀποδόντος αὐτῷ κρίσιν",
+"gloss": "You will do well therefore not making use of the letters sent by Aman son of Amadathos, because the one who carried these out has been impaled at the gates of Susa with all his household, God who rules all things having speedily rendered to him the judgment he deserved.",
+"claim": "The letter instructs officials not to act on Haman's letters, since Haman has been hanged at the gates of Susa with his household, God the ruler of all having swiftly given him the judgment he deserved.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal argument and directives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τὸ αὐτὸν τὸν ταῦτα ἐξεργασάμενον",
+"gloss": "because the one who carried these out has been impaled",
+"class": "causal",
+"who": "the king (ground of the instruction)"
+}
+],
+"links": [
+{
+"ref": "EsthGk.7.10",
+"type": "back_reference",
+"note": "Haman's hanging (ἐκρεμάσθη / ἐσταυρῶσθαι)",
+"to": [
+"EsthGk.7.7a"
+]
+}
+],
+"divergence": "Addition E; 'with all his household' anticipates the sons' hanging only at 9.14 in the narrative. Unverified.",
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "ἐπικρατέω",
+"gloss": "rule over"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.8.17aa -> EsthGk.7.10: ἐσταυρῶσθαι"
+]
+},
+{
+"id": "EsthGk.8.19aa",
+"ref": "EsthGk.8.19a",
+"end": "EsthGk.8.21a",
+"heb": "ἐᾷν τοὺς Ἰουδαίους χρῆσθαι τοῖς ἑαυτῶν νομίμοις … ὅπως τοὺς ἐν καιρῷ θλίψεως ἐπιθεμένους αὐτοῖς ἀμύνωνται … ταύτην γὰρ ὁ πάντα δυναστεύων θεὸς ἀντʼ ὀλεθρίας τοῦ ἐκλεκτοῦ γένους ἐποίησεν αὐτοῖς εὐφροσύνην",
+"gloss": "to allow the Jews to use their own customs ... so that they may ward off those who attack them in the time of affliction ... for God who rules all things made this day for them a joy instead of destruction of the chosen race.",
+"claim": "The letter orders it posted everywhere that the Jews may keep their customs and be helped to defend themselves on 13 Adar, because God, ruler of all, has made that day a joy for the chosen race instead of destruction.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "royal letter body",
+"criterion": "first-person plural royal argument and directives"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως τοὺς ἐν καιρῷ θλίψεως ἐπιθεμένους αὐτοῖς ἀμύνωνται",
+"gloss": "so that they may ward off those attacking them in the time of affliction",
+"class": "purpose",
+"who": "the king"
+},
+{
+"marker": "other",
+"heb": "ταύτην γὰρ",
+"gloss": "for this (day) God made a joy",
+"class": "causal",
+"who": "God (stated by the king)"
+}
+],
+"divergence": "Addition E; no counterpart in MT. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐκλεκτός",
+"gloss": "chosen"
+},
+{
+"lemma": "εὐφροσύνη",
+"gloss": "joy"
+},
+{
+"lemma": "ἀμύνω",
+"gloss": "ward off"
+}
+]
+},
+{
+"id": "EsthGk.8.22aa",
+"ref": "EsthGk.8.22a",
+"end": "EsthGk.8.24a",
+"heb": "ἐν ταῖς ἐπωνύμοις ὑμῶν ἑορταῖς ἐπί σημον ἡμέραν μετὰ πάσης εὐωχίας ἄγετε … ὅπως καὶ νῦν καὶ μετὰ ταῦτα σωτηρία ἡμῖν καὶ τοῖς εὐνοοῦσιν Πέρσαις, τοῖς δὲ ἡμῖν ἐπιβουλεύουσιν μνημόσυνον τῆς ἀπωλείας … ἔχθιστος κατασταθήσεται",
+"gloss": "and you therefore among your named festivals keep it as a notable day with all feasting, so that now and hereafter it may be salvation for us and the loyal Persians, but for those who plot against us a memorial of destruction ... it will be made most hateful.",
+"claim": "The letter commands that the day be kept among the festivals with feasting, so that it may mean deliverance for the king and loyal Persians and a reminder of destruction for plotters, and threatens any city or land that does not comply with destruction by spear and fire, leaving it desolate forever.",
+"speaker": {
+"type": "human",
+"name": "Artaxerxes",
+"mediator": null
+},
+"addressee": "rulers of the 127 satrapies",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "royal decree conclusion",
+"criterion": "imperative ἄγετε with ὅπως clause and sanction clause"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως καὶ νῦν καὶ μετὰ ταῦτα σωτηρία ἡμῖν",
+"gloss": "so that now and hereafter there be salvation for us",
+"class": "purpose",
+"who": "the king"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔχθιστος",
+"note": "superlative: a non-compliant place to be 'most hateful' even to beasts and birds"
+},
+"divergence": "Addition E; no counterpart in MT. Unverified.",
+"ambiguity": "Whose festivals 'your named festivals' are (Persian officials' or Jewish) is not specified.",
+"flag": {
+"reason": "8.23a has no finite verb; ὅπως-clause elliptical (supply 'may be')."
+},
+"keyTerms": [
+{
+"lemma": "ἑορτή",
+"gloss": "festival"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "EsthGk.8.13a",
+"ref": "EsthGk.8.13",
+"end": "EsthGk.8.14",
+"heb": "τὰ δὲ ἀντίγραφα ἐκτιθέσθωσαν ὀφθαλμοφανῶς ἐν πάσῃ τῇ βασιλεία, ἑτοίμους τε εἶναι πάντας τοὺς Ἰουδαίους εἰς ταύτην τὴν ἡμέραν πολεμῆσαι αὐτῶν τοὺς ὑπεναντίους … ἐξετέθη δὲ τὸ πρόσταγμα καὶ ἐν Σούσοις",
+"gloss": "let the copies be set out conspicuously in all the kingdom, and all the Jews be ready for this day to fight their opponents ... and the ordinance was set out also in Susa.",
+"claim": "The narrator states that the copies were to be posted throughout the kingdom with the Jews ready to fight their opponents on that day, horsemen hurried out, and the decree was posted in Susa.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.3.14",
+"type": "repetition",
+"note": "τὰ δὲ ἀντίγραφα ... ἑτοίμους εἶναι ... εἰς τὴν ἡμέραν ταύτην",
+"to": [
+"EsthGk.3.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀντίγραφον",
+"gloss": "copy"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "ordinance"
+}
+]
+},
+{
+"id": "EsthGk.8.15a",
+"ref": "EsthGk.8.15",
+"end": "EsthGk.8.17",
+"heb": "ὁ δὲ Μαρδοχαῖος ἐξῆλθεν ἐστολισμένος τὴν βασιλικὴν στολὴν καὶ στέφανον ἔχων χρυσοῦν καὶ διάδημα βύσσινον πορφυροῦν … τοῖς δὲ Ἰουδαίοις ἐγένετο φῶς καὶ εὐφροσύνη … πολλοὶ τῶν ἐθνῶν περιετέμοντο καὶ ἰουδάιζον διὰ τὸν φόβον τῶν Ἰουδαίων",
+"gloss": "Mordecai went out robed in the royal robe and having a golden crown and a diadem of purple linen ... for the Jews there was light and gladness ... many of the nations were circumcised and judaized because of the fear of the Jews.",
+"claim": "The narrator states that Mordecai went out in royal robes and crown, Susa rejoiced, the Jews had light and gladness wherever the decree came, and many gentiles were circumcised and became Jews from fear of the Jews.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τὸν φόβον τῶν Ἰουδαίων",
+"gloss": "because of the fear of the Jews",
+"class": "causal",
+"who": "gentiles"
+}
+],
+"links": [
+{
+"ref": "EsthGk.0.10",
+"type": "callback",
+"note": "φῶς ... ἀνέτειλεν in the dream / ἐγένετο φῶς",
+"to": [
+"EsthGk.0.4a"
+]
+}
+],
+"divergence": "MT 8:17 says many 'became Jews' (מתיהדים) without explicit circumcision; Greek adds περιετέμοντο. Unverified.",
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "ἰουδαΐζω",
+"gloss": "live as a Jew"
+},
+{
+"lemma": "φῶς",
+"gloss": "light"
+}
+]
+},
+{
+"id": "EsthGk.9.1a",
+"ref": "EsthGk.9.1",
+"end": "EsthGk.9.4",
+"heb": "ἀπώλοντο οἱ ἀντικείμενοι τοῖς Ἰουδαίοις· οὐδεὶς γὰρ ἀντέστη, φοβούμενος αὐτούς … ὁ γὰρ φοβος Μαρδοχαίου ἐνέκειτο αὐτοῖς",
+"gloss": "the opponents of the Jews perished; for no one stood against them, fearing them ... for the fear of Mordecai lay upon them.",
+"claim": "The narrator states that on 13 Adar the opponents of the Jews perished since none resisted, the officials honoured the Jews out of fear of Mordecai, and the king's decree was proclaimed everywhere.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὁ γὰρ φοβος Μαρδοχαίου ἐνέκειτο αὐτοῖς",
+"gloss": "for the fear of Mordecai lay upon them",
+"class": "causal",
+"who": "the officials"
+}
+],
+"divergence": "No verse numbered 9.5 in the file; MT 9:5 (Jews struck their enemies) has no Greek counterpart here. Unverified.",
+"keyTerms": [
+{
+"lemma": "φόβος",
+"gloss": "fear"
+},
+{
+"lemma": "ἀντίκειμαι",
+"gloss": "oppose"
+}
+]
+},
+{
+"id": "EsthGk.9.6a",
+"ref": "EsthGk.9.6",
+"end": "EsthGk.9.11",
+"heb": "ἀπέκτειναν οἱ Ἰουδαῖοι ἄνδρας πεντακοσίους … τόν τε Φαρσὰν καὶ Νεσταὶν καὶ Δελφὼν καὶ Φασγὰ … τοὺς δέκα υἱοὺς Ἀμὰν Ἀμαδάθου Βουγαίου τοῦ ἐχθροῦ τῶν Ἰουδαίων",
+"gloss": "the Jews killed five hundred men ... Pharsan and Nestain and Delphon and Phasga ... the ten sons of Aman son of Amadathos the Bougaean, the enemy of the Jews.",
+"claim": "The narrator states that in Susa the Jews killed five hundred men including Haman's ten named sons, plundered, and the number was reported to the king.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Haman",
+"ref": "EsthGk.9.10",
+"note": "τοῦ ἐχθροῦ τῶν Ἰουδαίων, 'the enemy of the Jews'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with name list",
+"criterion": "list of ten personal names within narrative"
+},
+"setting": "Susa, court of Artaxerxes",
+"divergence": "9.10 says the Jews διήρπασαν (plundered); MT 9:10 says they did not lay hands on the plunder; names differ in form from MT. Unverified.",
+"flag": {
+"reason": "Greek 9.10 'and they plundered' runs on into 9.11 and conflicts with 9.15-16 'they plundered nothing'; reading as given."
+},
+"keyTerms": [
+{
+"lemma": "ἀποκτείνω",
+"gloss": "kill"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+}
+]
+},
+{
+"id": "EsthGk.9.12a",
+"ref": "EsthGk.9.12",
+"end": "EsthGk.9.14",
+"heb": "Ἀπώλεσαν οἱ Ἰουδαῖοι ἐν Σούσοις τῇ πόλει ἄνδρας πεντακοσίους· ἐν δὲ τῇ περιχώρῳ πῶς οἴει ἐχρήσαντο; τί οὖν ἀξιοῖς ἔτι καὶ ἔσται σοι; … Δοθήτω τοῖς Ἰουδαίοις χρῆσθαι ὡσαύτως τὴν αὕριον, ὥστε τοὺς δέκα υἱοὺς κρεμάσαι Ἀμάν",
+"gloss": "The Jews destroyed in Susa the city five hundred men; in the surrounding region how do you think they have acted? What further do you ask, and it shall be yours? ... Let it be granted to the Jews to act likewise tomorrow, so as to hang the ten sons of Aman.",
+"claim": "The king tells Esther of the five hundred slain and asks her further request; she asks that the Jews be permitted the same the next day and that Haman's ten sons be hanged, and the king grants it.",
+"speaker": {
+"type": "human",
+"name": "Esther",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "direct speech exchanges within καί/δέ narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε τοὺς δέκα υἱοὺς κρεμάσαι Ἀμάν",
+"gloss": "so as to hang the ten sons of Aman",
+"class": "purpose",
+"who": "Esther"
+}
+],
+"keyTerms": [
+{
+"lemma": "κρεμάννυμι",
+"gloss": "hang"
+},
+{
+"lemma": "ἀξιόω",
+"gloss": "ask"
+}
+]
+},
+{
+"id": "EsthGk.9.15a",
+"ref": "EsthGk.9.15",
+"end": "EsthGk.9.19",
+"heb": "ἀπώλεσαν γάρ αὐτῶν μυρίους πεντακισχιλίους τῇ τρισκαιδεκάτῃ τοῦ Ἀδάρ, καὶ οὐδὲν διήρπασαν … διὰ τοῦτο οὗν οἱ Ἰουδαῖοι οἱ διεσπαρμένοι ἐν πάσῃ χώρᾳ τῇ ἔξω ἄγουσιν τὴν τεσσαρεσκαιδεκάτην τοῦ Ἄδαρ ἡμέραν ἀγαθὴν μετ εὐφροσύνης, ἀποστέλλοντες μερίδας ἕκαστος τῷ πλησίον",
+"gloss": "for they destroyed fifteen thousand of them on the thirteenth of Adar, and plundered nothing ... therefore the Jews dispersed in every land outside keep the fourteenth of Adar as a good day with gladness, sending portions each to his neighbour.",
+"claim": "The narrator states that the Jews in Susa killed three hundred more on 14 Adar, those in the provinces killed fifteen thousand on the 13th, neither plundered, and they rested and celebrated; therefore dispersed Jews keep the 14th of Adar and those in the cities the 15th as well, sending portions to neighbours.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο",
+"gloss": "therefore",
+"class": "causal",
+"who": "the Jews (origin of custom)"
+}
+],
+"divergence": "MT 9:16 gives 75,000 slain; Greek has 15,000 (μυρίους πεντακισχιλίους). The Greek of 9.19 adds the 15th for city-dwellers. Unverified.",
+"metaCandidate": "Second Temple observance of Purim (2 Macc 15:36 'Mordecai's day'; Josephus Ant. 11.295)",
+"keyTerms": [
+{
+"lemma": "ἀναπαύω",
+"gloss": "rest"
+},
+{
+"lemma": "μερίς",
+"gloss": "portion"
+},
+{
+"lemma": "εὐφροσύνη",
+"gloss": "gladness"
+}
+]
+},
+{
+"id": "EsthGk.9.20a",
+"ref": "EsthGk.9.20",
+"end": "EsthGk.9.22",
+"heb": "Ἔγραψεν δὲ Μαρδοχαῖος τοὺς λόγους τούτους εἰς βιβλίον … στῆσαι τὰς ἡμέρας ταύτας ἀγαθάς, ἄγειν τε τὴν τεσσαρεσκαιδεκάτην καὶ τὴν πεντεκαιδεκάτην τοῦ Ἀδαρ … ἐστράφη αὐτοῖς, ὃς ἦν Ἀδάρ, ἀπὸ πένθους εἰς χαρὰν καὶ ἀπὸ ὀδύνης εἰς ἀγαθὴν ἡμέραν",
+"gloss": "Mordecai wrote these words into a book, and sent to the Jews ... to establish these days as good, and to keep the fourteenth and the fifteenth of Adar ... in which it was turned for them from mourning into joy and from pain into a good day.",
+"claim": "The narrator states that Mordecai wrote these things in a book and sent it to all the Jews of the kingdom, near and far, to establish the 14th and 15th of Adar as days of rest, feasting and gladness with portions sent to friends and the poor, because in that month their mourning was turned to joy.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "narrative report of written instruction",
+"criterion": "ἔγραψεν ... εἰς βιβλίον with infinitive content clauses"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐν γὰρ ταύταις ταῖς ἡμέραις ἀνεπαύσαντο",
+"gloss": "for in these days the Jews rested",
+"class": "causal",
+"who": "Mordecai (ground of the festival)"
+}
+],
+"links": [
+{
+"ref": "EsthGk.4.10a",
+"type": "callback",
+"note": "στρέψον τὸ πένθος ἡμῶν / ἐστράφη ... ἀπὸ πένθους εἰς χαράν",
+"to": [
+"EsthGk.4.8aa"
+]
+}
+],
+"ambiguity": "Whether 'these words' (τοὺς λόγους τούτους) means the whole narrative or only the instruction is left open.",
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "στρέφω",
+"gloss": "turn"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.9.20a -> EsthGk.4.10a: ἐστράφη"
+]
+},
+{
+"id": "EsthGk.9.23a",
+"ref": "EsthGk.9.23",
+"end": "EsthGk.9.25",
+"heb": "πῶς Ἀμὰν Ἀμαδάθου ὁ Μακεδὼν ἐπολέμει αὐτούς, καθὼς ἔθετο ψήφισμα καὶ κλῆρον ἀφανίσαι αὐτούς … ὅσα δὲ ἐπεχείρησεν ἐπάξαι ἐπὶ τοὺς Ἰουδαίους κακά ἐπʼ αὐτὸν ἐγένοντο, καὶ ἐκρεμάσθη αὐτὸς καὶ τὰ τέκνα αὐτοῦ",
+"gloss": "how Aman son of Amadathos the Macedonian made war on them, as he set a decree and lot to annihilate them ... and all the evils he attempted to bring on the Jews came upon himself, and he was hanged, and his children.",
+"claim": "The narrator states that the Jews accepted what Mordecai wrote, recounting how Haman the Macedonian decreed and cast lots to destroy them, and how the evils he planned came upon him and he and his children were hanged.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Haman",
+"ref": "EsthGk.9.25",
+"note": "his evils returned upon himself"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.3.7",
+"type": "back_reference",
+"note": "ψήφισμα ... κλήρους",
+"to": [
+"EsthGk.3.5a"
+]
+},
+{
+"ref": "EsthGk.7.10",
+"type": "back_reference",
+"note": "ἐκρεμάσθη",
+"to": [
+"EsthGk.7.7a"
+]
+},
+{
+"ref": "EsthGk.8.10a",
+"type": "repetition",
+"note": "Ἀμὰν Ἀμαδάθου Μακεδών",
+"to": [
+"EsthGk.8.10aa"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κλῆρος",
+"gloss": "lot"
+},
+{
+"lemma": "ψήφισμα",
+"gloss": "decree"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.9.23a -> EsthGk.8.10a: Ἀμὰν Ἀμαδάθου Μακεδών"
+]
+},
+{
+"id": "EsthGk.9.26a",
+"ref": "EsthGk.9.26",
+"end": "EsthGk.9.28",
+"heb": "ἐπεκλήθησαν αἱ ἡμέραι αὗται Φρουραὶ διὰ τοὺς κλήρους … αἱ δὲ ἡμέραι αὗται μνημόσυνον ἐπιτελούμενον κατὰ γενεὰν καὶ γενεὰν καὶ πόλιν καὶ πατριάν καὶ χώραν … αἰ δὲ ἡμέραι αὗται τῶν Φρουραὶ ἀχθήσονται εἰς τὸν ἃπαντα χρόνον, καὶ τὸ μνημόσυνον αὐτῶν οὐ μὴ ἐκλίπῃ ἐκ τῶν γενεῶν",
+"gloss": "these days were called Phrourai because of the lots ... these days are a memorial carried out from generation to generation and city and family and land ... these days of Phrourai shall be kept for all time, and their memorial shall not fail from the generations.",
+"claim": "The narrator states that the days were named Phrourai after the lots, in their own dialect, because of this letter and what they had suffered; the Jews accepted them for themselves, their descendants and those joining them, to be kept without fail as a memorial in every generation and place forever.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-linked aorist narrative chain in third person"
+},
+"setting": "Susa, court of Artaxerxes",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοὺς κλήρους",
+"gloss": "because of the lots",
+"class": "causal",
+"who": "naming of the festival"
+}
+],
+"links": [
+{
+"ref": "EsthGk.3.7",
+"type": "callback",
+"note": "κλήρους — the lots that name the festival",
+"to": [
+"EsthGk.3.5a"
+]
+}
+],
+"divergence": "MT names the festival Purim (פורים) from pur; Greek has Φρουραί. Unverified.",
+"metaCandidate": "Jewish festival calendars; 2 Macc 15:36",
+"flag": {
+"reason": "The explanation of Φρουραί 'in their dialect' is obscure; the relation of name and 'lots' is not explained in Greek."
+},
+"keyTerms": [
+{
+"lemma": "Φρουραί",
+"gloss": "Phrourai (Purim)"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "EsthGk.9.29a",
+"ref": "EsthGk.9.29",
+"end": "EsthGk.9.31",
+"heb": "καὶ ἔγραψεν Ἐσθῆρ ἡ βασίλισσα θυγάτηρ Ἀμιναδὰβ καὶ Μαρδοχαῖος ὁ Ἰουδαῖος ὅσα ἐποίησαν τό τε στερέωμα τῆς ἐπιστολῆς τῶν Φρουραί … καὶ Ἐσθὴρ λόγῳ ἔστησεν εἰς τὸν αἰῶνα, καὶ ἐγράφη εἰς μνημόσυνον",
+"gloss": "and Esther the queen, daughter of Aminadab, and Mordecai the Jew wrote all that they had done and the confirmation of the letter of Phrourai ... and Esther established it by a word for ever, and it was written for a memorial.",
+"claim": "The narrator states that Queen Esther and Mordecai wrote down what they had done and the confirmation of the Phrourai letter, bound themselves to it, and that Esther established it by decree for ever and it was written as a memorial.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "narrative report of writing",
+"criterion": "ἔγραψεν / ἐγράφη εἰς μνημόσυνον in narrative chain"
+},
+"setting": "Susa, court of Artaxerxes",
+"links": [
+{
+"ref": "EsthGk.2.7",
+"type": "repetition",
+"note": "θυγάτηρ Ἀμειναδάβ / Ἀμιναδάβ",
+"to": [
+"EsthGk.2.5a"
+]
+}
+],
+"flag": {
+"reason": "9.30 (ἔστησαν ἑαυτοῖς καθʼ ἑαυτῶν ... κατὰ τῆς ὑγιείας ἑαυτῶν) is syntactically obscure; rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "στερέωμα",
+"gloss": "confirmation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.9.29a -> EsthGk.2.7: Ἀμιναδάβ"
+]
+},
+{
+"id": "EsthGk.10.1aa",
+"ref": "EsthGk.10.1a",
+"end": "EsthGk.10.2a",
+"heb": "Ἔγραψεν δὲ ὁ βασιλεὺς ἐπὶ τὴν βασιλείαν τῆς γῆς … ἰδοὺ γέγραπται ἐν βιβλίῳ βασιλέων Ιερσῶν καὶ Μήδων εἰς μνημόσυνον",
+"gloss": "And the king wrote upon the kingdom of the land … behold, it is written in the book of the kings of the Persians and Medes for a memorial",
+"claim": "The narrator states that the king wrote (imposed) upon his kingdom by land and sea, and that his strength, valour, wealth and glory are written in the book of the kings of the Persians and Medes as a memorial.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "third-person past narration with appeal to a written source ('it is written in the book')"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "Esth.10.1",
+"type": "repetition",
+"note": "Greek retelling of MT 'וַיָּשֶׂם הַמֶּלֶךְ ... מַס עַל־הָאָרֶץ וְאִיֵּי הַיָּם'",
+"to": [
+"Esth.10.1a"
+]
+},
+{
+"ref": "Esth.10.2",
+"type": "back_reference",
+"note": "'γέγραπται ἐν βιβλίῳ βασιλέων Περσῶν καὶ Μήδων' renders 'כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי מָדַי וּפָרָס'",
+"to": [
+"Esth.10.1a"
+]
+}
+],
+"divergence": "MT Esth 10:1 has the king 'laid tribute' (וַיָּשֶׂם מַס); the Greek has 'wrote' (ἔγραψεν). Unverified at this stage.",
+"metaCandidate": "Achaemenid royal records/chronicles (book of the kings of Persia and Media)",
+"flag": {
+"reason": "OCR: 'Ιερσῶν' stands for Περσῶν; 'θαλασσης' lacks accent. The object of ἔγραψεν is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.10.1aa -> Esth.10.2: γέγραπται ἐν βιβλίῳ βασιλέων Περσῶν καὶ "
+]
+},
+{
+"id": "EsthGk.10.3aa",
+"ref": "EsthGk.10.3a",
+"end": "EsthGk.10.3a",
+"heb": "ὁ δὲ Μαρδοχαῖος διεδέχετο τὸν βασιλέα Ἀρταξέρξην, καὶ μέγας ἦν ἐν τῇ βασιλείᾳ καὶ δεδοξασμένος ὑπὸ τῶν Ἰουδαίων",
+"gloss": "And Mordecai succeeded (was next to) King Artaxerxes, and was great in the kingdom and glorified by the Jews",
+"claim": "The narrator states that Mordecai was next in rank to King Artaxerxes, great in the kingdom, honoured by the Jews, and, being loved, recounted the way of life to all his nation.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Mordecai",
+"ref": "EsthGk.10.3a",
+"note": "great in the kingdom, glorified by the Jews, loved"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "third-person past narration"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "Esth.10.3",
+"type": "repetition",
+"note": "Greek retelling of 'כִּי מָרְדֳּכַי הַיְּהוּדִי מִשְׁנֶה לַמֶּלֶךְ ... וְגָדוֹל לַיְּהוּדִים'",
+"to": [
+"Esth.10.3a"
+]
+}
+],
+"divergence": "MT names the king Ahasuerus (אֲחַשְׁוֵרוֹשׁ); the Greek Esther names Artaxerxes. MT 10:3 ends 'seeking the good of his people and speaking peace'; Greek has 'recounted the way of life to all his nation'. Unverified.",
+"metaCandidate": "Persian court of Xerxes/Artaxerxes (Achaemenid administrative records)",
+"keyTerms": [
+{
+"lemma": "διαδέχομαι",
+"gloss": "succeed, be next to"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "EsthGk.10.1a",
+"ref": "EsthGk.10.1",
+"end": "EsthGk.10.3",
+"heb": "Παρὰ τοῦ θεοῦ ἐγένετο ταῦτα … ἐμνήσθην γὰρ περὶ τοῦ ἐνυπνίου … οὐδέ γὰρ παρῆλθευ ἀπ … ἡ μικρὰ πηγὴ ἣ ἐγένετο ποταμός … Ἐσθήρ ἐστιν ὁ ποταμός",
+"gloss": "From God these things came about … for I remembered the dream … for not … passed away from them … the small spring which became a river … Esther is the river",
+"claim": "Mordecai declares that these events came from God, that he remembered his dream about these matters and that not one word of it failed, and he interprets the small spring that became a river as Esther, whom the king married and made queen.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "unstated (spoken aloud; hearers not named)",
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dream interpretation",
+"criterion": "first-person speech decoding symbolic elements of an earlier dream ('X is the river')"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "EsthGk.0.9",
+"type": "back_reference",
+"note": "interprets the dream of 'μικρᾶς πηγῆς ποταμὸς' in the opening addition",
+"to": [
+"EsthGk.0.4a"
+]
+},
+{
+"ref": "EsthGk.0.5",
+"type": "back_reference",
+"note": "same dream report",
+"to": [
+"EsthGk.0.4a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 'Μαρδοχαῖς', 'κἶδον', 'παρῆλθευ' are misprints for Μαρδοχαῖος, εἶδον, παρῆλθεν."
+},
+"keyTerms": [
+{
+"lemma": "ἐνύπνιον",
+"gloss": "dream"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "πηγή",
+"gloss": "spring"
+}
+]
+},
+{
+"id": "EsthGk.10.4a",
+"ref": "EsthGk.10.4",
+"end": "EsthGk.10.5",
+"heb": "οἱ δὲ δύο δράκοντες, ἐγώ εἰμι καὶ Ἁμάν … τὰ δὲ ἔθνη, τὰ ἐπισυναχθέντα ἀπολέσαι τὸ ὄνομα τῶν Ἰουδαίων",
+"gloss": "And the two dragons: I am (one) and Haman … and the nations, those gathered to destroy the name of the Jews",
+"claim": "Mordecai identifies the two dragons of his dream as himself and Haman, and the nations of the dream as those gathered to destroy the name of the Jews.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "unstated",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "dream interpretation",
+"criterion": "first-person identification formula ('the two dragons: I am ...'); ordinary human use of ἐγώ εἰμι"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "EsthGk.0.5",
+"type": "back_reference",
+"note": "'δύο δράκοντες' of the opening dream",
+"to": [
+"EsthGk.0.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δράκων",
+"gloss": "dragon"
+},
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+}
+]
+},
+{
+"id": "EsthGk.10.6a",
+"ref": "EsthGk.10.6",
+"end": "EsthGk.10.6",
+"heb": "τὸ δὲ ἔθνος τὸ ἐμόν, οὗτός ἐστιν Ἰσραὴλ οἱ βοήσαντες πρὸς τὸν θεὸν καὶ σωθέντες … καὶ ἐποίησεν ὁ θεὸς τὰ σημεῖα καὶ τὰ τέρατα τὰ μεγάλα ἃ οὐ γέγονεν ἐν τοῖς ἔθνεσιν",
+"gloss": "And my nation, this is Israel, those who cried to God and were saved … and God did the signs and the great wonders which have not happened among the nations",
+"claim": "Mordecai declares that his nation in the dream is Israel, who cried to God and were saved; the Lord saved his people from all these evils and did great signs and wonders such as have not happened among the nations.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "unstated",
+"subject": [
+"god_nature",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "dream interpretation with praise",
+"criterion": "first-person speech; identification then report of divine acts"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "EsthGk.0.9",
+"type": "back_reference",
+"note": "'ἐβόησαν πρὸς τὸν θεόν' in the dream is matched by 'οἱ βοήσαντες πρὸς τὸν θεόν'",
+"to": [
+"EsthGk.0.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "τέρας",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "EsthGk.10.7a",
+"ref": "EsthGk.10.7",
+"end": "EsthGk.10.9",
+"heb": "διὰ τοῦτο ἐποίησεν κλήρους δύο, ἕνα τῷ λαῷ τοῦ θεοῦ καὶ ἕνα πᾶσι τοῖς ἔθνεσιν … καὶ ἐμνήσθη ὁ θεὸς τοῦ λαοῦ αὐτοῦ, καὶ ἐδικαίωσεν τὴν κληρονομίαν ἑαυτοῦ",
+"gloss": "Therefore he made two lots, one for the people of God and one for all the nations … and God remembered his people and vindicated his inheritance",
+"claim": "Mordecai declares that God therefore made two lots, one for his people and one for the nations, which came to an hour, season and day of judgment before God, and that God remembered his people and vindicated his inheritance.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "unstated",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "interpretive declaration",
+"criterion": "first-person speech explaining divine action with 'therefore' (διὰ τοῦτο)"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο ἐποίησεν κλήρους δύο",
+"gloss": "therefore he made two lots",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Esth.9.24",
+"type": "callback",
+"note": "'κλήρους' recalls 'הִפִּיל פּוּר הוּא הַגּוֹרָל'; the Greek reinterprets the lots as God's",
+"to": [
+"Esth.9.23a"
+]
+}
+],
+"ambiguity": "Subject of ἐποίησεν in 10.7 is unexpressed; most naturally God (10.6).",
+"keyTerms": [
+{
+"lemma": "κλῆρος",
+"gloss": "lot"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.10.7a -> Esth.9.24: κλήρους"
+]
+},
+{
+"id": "EsthGk.10.10a",
+"ref": "EsthGk.10.10",
+"end": "EsthGk.10.10",
+"heb": "καὶ ἔσονται αὐτοῖς αἱ ἡμέραι αὗται ἐν μηνὶ Ἀδάρ, τῇ τεσσαρεσκαιδεκάτῃ καὶ τῇ πεντεκαιδεκάτῃ",
+"gloss": "And these days shall be for them in the month Adar, on the fourteenth and on the fifteenth",
+"claim": "Mordecai declares that these days, the fourteenth and fifteenth of Adar, shall be kept with assembly, joy and gladness before God throughout generations for ever among his people Israel.",
+"speaker": {
+"type": "human",
+"name": "Mordecai",
+"mediator": null
+},
+"addressee": "unstated (Israel in view)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "festival ordinance",
+"criterion": "future-tense institution of dated days 'for generations forever'"
+},
+"setting": "Close of Greek Esther (Addition F and colophon): after the deliverance of the Jews under the Persian king; Mordecai interprets his earlier dream.",
+"links": [
+{
+"ref": "Esth.9.21",
+"type": "repetition",
+"note": "'יוֹם אַרְבָּעָה עָשָׂר לְחֹדֶשׁ אֲדָר וְאֵת יוֹם־חֲמִשָּׁה עָשָׂר'",
+"to": [
+"Esth.9.20a"
+]
+},
+{
+"ref": "Esth.9.28",
+"type": "repetition",
+"note": "'בְּכָל־דּוֹר וָדוֹר' ~ 'κατὰ γενεὰς εἰς τὸν αἰῶνα'",
+"to": [
+"Esth.9.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "Ἀδάρ",
+"gloss": "Adar"
+},
+{
+"lemma": "συναγωγή",
+"gloss": "assembly"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.10.10a -> Esth.9.28: κατὰ γενεὰς εἰς τὸν αἰῶνα"
+]
+},
+{
+"id": "EsthGk.10.11a",
+"ref": "EsthGk.10.11",
+"end": "EsthGk.10.11",
+"heb": "Ἔτους τετάρτου βασιλεύοντος Πτολεμαίου καὶ Κλεοπάτρας εἰσήνεγκεν Δοσίθεος … τὴν προκειμένην ἐπιστολὴν τῶν Φρουραί, ἣν ἔφασαν εἶναι καὶ ἑρμηνευκέναι Λυσίμαχον Πτολεμαίου τῶν ἐν Ἰερουσαλήμ",
+"gloss": "In the fourth year of the reign of Ptolemy and Cleopatra, Dositheus brought … the foregoing letter of Phrourai, which they said was (genuine) and that Lysimachus son of Ptolemy, of those in Jerusalem, had translated",
+"claim": "The colophon states that in the fourth year of Ptolemy and Cleopatra, Dositheus, who said he was a priest and Levite, and his son Ptolemy brought the foregoing letter of Phrourai, which they said was authentic and had been translated by Lysimachus son of Ptolemy, one of those in Jerusalem.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "colophon",
+"criterion": "scribal subscription with regnal date, named bearers and translator"
+},
+"setting": "Subscription to the Greek Esther: transmission of the book to (Ptolemaic) Egypt from Jerusalem.",
+"links": [
+{
+"ref": "Esth.9.26",
+"type": "callback",
+"note": "'τῶν Φρουραί' and 'ἐπιστολήν' recall 'עַל־כֵּן קָרְאוּ לַיָּמִים הָאֵלֶּה פוּרִים ... דִּבְרֵי הָאִגֶּרֶת הַזֹּאת'",
+"to": [
+"Esth.9.26a"
+]
+},
+{
+"ref": "Esth.9.29",
+"type": "callback",
+"note": "second letter of Purim 'אִגֶּרֶת הַפֻּרִים'",
+"to": [
+"Esth.9.29a"
+]
+}
+],
+"metaCandidate": "Ptolemaic regnal dating (which Ptolemy reigned with a Cleopatra: e.g. 114/113 or 78/77 BCE); Ptolemaic papyri on Jewish priests in Egypt",
+"ambiguity": "'ἣν ἔφασαν εἶναι' - what they claimed it to be (authentic) is elliptical.",
+"flag": {
+"reason": "Colophon is a scribal statement about the text's transmission; 'Φρουραί' is the Greek form of the festival name; which Ptolemy is meant is not stated."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "ἑρμηνεύω",
+"gloss": "translate"
+},
+{
+"lemma": "Φρουραί",
+"gloss": "Phrourai (Purim)"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: EsthGk.10.11a -> Esth.9.26: τῶν Φρουραί",
+"link_words_not_in_target: EsthGk.10.11a -> Esth.9.26: ἐπιστολήν"
+]
+}
+]

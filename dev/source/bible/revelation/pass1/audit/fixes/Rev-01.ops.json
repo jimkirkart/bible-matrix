@@ -1,0 +1,174 @@
+{
+ "unit": "Rev-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Rev.1.7a",
+   "field": "speaker",
+   "value": {
+    "type": "apostle",
+    "name": "John",
+    "mediator": null
+   },
+   "reason": "Rev 1:7 continues John's own address to the churches begun in 1:4-6 (Rev.1.4a, typed 'apostle'); the same voice is now typed consistently."
+  },
+  {
+   "op": "set",
+   "id": "Rev.1.9a",
+   "field": "flag",
+   "value": {
+    "reason": "metaCandidate describes Patmos as a 'place of relegation'; the text says only that John was there διὰ τὸν λόγον τοῦ θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ. The description is from memory and unverified."
+   },
+   "reason": "The metaCandidate asserts a memory-derived historical fact without a flag; the metaCandidate field cannot be set by this pass, so the entry is flagged."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.2.18a",
+   "ref": "Rev.1.14",
+   "note": "τοὺς ὀφθαλμοὺς αὐτοῦ ὡς φλόγα πυρός (Rev 2:18) ~ οἱ ὀφθαλμοὶ αὐτοῦ ὡς φλὸξ πυρός (Rev 1:14): eyes like a flame of fire, shared lemma. The feet like burnished bronze stand in the following verse, Rev 1:15.",
+   "reason": "The note quoted πόδες … χαλκολιβάνῳ, which stands in Rev 1:15, not the cited Rev 1:14, and gave the eyes phrase in one form only; it now quotes the actual forms in both passages for the cited verse."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.2.26a",
+   "ref": "Ps.2.9",
+   "note": "ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται (Rev 2:27) ~ תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל כִּכְלִי יוֹצֵר תְּנַפְּצֵם (Ps 2:9): rod of iron, potter's vessels shattered. ποιμανεῖ ('shepherd') differs from the MT pointing of תְּרֹעֵם ('break'); the reported agreement with the Greek OT is not held in the matrix text and is unverified.",
+   "reason": "The note quoted a hybrid form (ὡς τὰ σκεύη κεραμέως συντρίβεται) found in neither passage and the Greek OT form ποιμανεῖς; it now quotes the printed forms in both."
+  },
+  {
+   "op": "set",
+   "id": "Rev.3.17a",
+   "field": "flag",
+   "value": {
+    "reason": "metaCandidate attributes Phrygian eye-powder to Strabo; the attribution is recalled from memory and doubtful. Unverified."
+   },
+   "reason": "The metaCandidate asserts a doubtful, memory-derived attribution as fact; the metaCandidate field cannot be set by this pass, so the entry is flagged."
+  },
+  {
+   "op": "set",
+   "id": "Rev.6.7a",
+   "field": "claim",
+   "value": "At the fourth seal a pale horse appears ridden by Death, followed by Hades; they are given authority over a fourth of the earth to kill with sword, famine, death and by the wild beasts of the earth.",
+   "reason": "The text has ἐν θανάτῳ ('with death'), as the gloss renders it; 'plague' was an undisclosed interpretive choice."
+  },
+  {
+   "op": "set",
+   "id": "Rev.6.7a",
+   "field": "ambiguity",
+   "value": "ἐν θανάτῳ (6:8) may denote death in general or pestilence.",
+   "reason": "The possible sense 'pestilence' is now disclosed rather than silently adopted."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rev.7.4a",
+   "ref": "Gen.49.8",
+   "reason": "The passages share only the name Judah, and the note's statement that Judah is named first among the tribes is false of Gen 49, where Reuben is first; the link rested on name alone."
+  },
+  {
+   "op": "set",
+   "id": "Rev.7.4a",
+   "field": "claim",
+   "value": "John hears that 144,000 are sealed from every tribe of Israel, twelve thousand each from Judah, Reuben, Gad, Asher, Naphtali, Manasseh, Simeon, Levi, Issachar, Zebulun, Joseph and Benjamin.",
+   "reason": "The claim added an observation about tribes the text does not name; it now records what the text lists."
+  },
+  {
+   "op": "set",
+   "id": "Rev.7.4a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned the removed Gen 49:8 link and the added observation about absent tribes, both of which are withdrawn."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.10.5a",
+   "ref": "Dan.12.7",
+   "note": "ἦρεν τὴν χεῖρα αὐτοῦ τὴν δεξιὰν εἰς τὸν οὐρανὸν καὶ ὤμοσεν ἐν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων (Rev 10:5-6) ~ וַיָּרֶם יְמִינוֹ וּשְׂמֹאלוֹ אֶל־הַשָּׁמַיִם וַיִּשָּׁבַע בְּחֵי הָעוֹלָם (Dan 12:7): Daniel's figure raises right and left hand; Revelation's angel raises the right hand.",
+   "reason": "The note said Daniel's figure 'raised his right hand', whereas the Hebrew has יְמִינוֹ וּשְׂמֹאלוֹ (right and left); the note now quotes the printed forms."
+  },
+  {
+   "op": "set",
+   "id": "Rev.11.3a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "unidentified speaker (continuing the voice of 11.1)",
+    "mediator": null
+   },
+   "reason": "The text does not name the speaker of 'my two witnesses', and the entry's ambiguity says it continues the unidentified voice of 11:1, typed 'other_being' in Rev.11.1a; the same voice is now typed consistently."
+  },
+  {
+   "op": "set",
+   "id": "Rev.11.3a",
+   "field": "flag",
+   "value": {
+    "reason": "Speaker unidentified; other_being used as a placeholder for the unnamed voice of 11.1. 'My two witnesses' may suggest divine speech, but the text does not name the speaker."
+   },
+   "reason": "The flag is restated to match the consistent typing of the unidentified voice."
+  },
+  {
+   "op": "set",
+   "id": "Rev.11.7a",
+   "field": "flag",
+   "value": {
+    "reason": "metaCandidate 'Crucifixion at Jerusalem' identifies the great city, which the text and the entry's ambiguity leave unnamed; not drawn from the text."
+   },
+   "reason": "The metaCandidate identifies what the text leaves open; the metaCandidate field cannot be set by this pass, so the entry is flagged."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.12.3a",
+   "ref": "Dan.8.10",
+   "note": "ἔβαλεν αὐτοὺς εἰς τὴν γῆν (Rev 12:4, of a third of the stars) ~ וַתַּפֵּל אַרְצָה מִן־הַצָּבָא וּמִן־הַכּוֹכָבִים (Dan 8:10): stars cast to the ground.",
+   "reason": "The note gave the Hebrew phrases in reversed order, which does not stand verbatim in Dan 8:10; it now quotes the printed order."
+  },
+  {
+   "op": "nochange",
+   "id": "Rev.2.27",
+   "finding": "ASV places 'as I also have received of my Father' in 2:27 while SBLGNT has it in 2:28.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.1.4a",
+   "ref": "Exod.19.6",
+   "note": "ἐποίησεν ἡμᾶς βασιλείαν, ἱερεῖς (Rev 1:6) ~ מַמְלֶכֶת כֹּהֲנִים (Exod 19:6): a kingdom of priests. The Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form βασίλειον ἱεράτευμα, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.1.7a",
+   "ref": "Zech.12.10",
+   "note": "οἵτινες αὐτὸν ἐξεκέντησαν, καὶ κόψονται ἐπ’ αὐτόν (Rev 1:7) ~ אֵת אֲשֶׁר־דָּקָרוּ וְסָפְדוּ עָלָיו (Zech 12:10): the pierced one mourned. ἐξεκέντησαν corresponds to the Hebrew דָּקָרוּ; the reported Greek OT rendering is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form κατωρχήσαντο, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.3.19a",
+   "ref": "Prov.3.12",
+   "note": "ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω (Rev 3:19) ~ אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ (Prov 3:12): the one loved is reproved. The Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT wording ὃν γὰρ ἀγαπᾷ κύριος παιδεύει, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.4.2a",
+   "ref": "Ezek.1.26",
+   "note": "θρόνος ἔκειτο ἐν τῷ οὐρανῷ, καὶ ἐπὶ τὸν θρόνον καθήμενος (Rev 4:2) ~ דְּמוּת כִּסֵּא וְעַל דְּמוּת הַכִּסֵּא דְּמוּת כְּמַרְאֵה אָדָם עָלָיו (Ezek 1:26): a throne with a figure upon it.",
+   "reason": "The note still quoted the participle יוֹשֵׁב, which does not stand in Ezek 1:26; it now quotes only the printed forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.4.8a",
+   "ref": "Isa.6.3",
+   "note": "Ἅγιος ἅγιος ἅγιος κύριος, ὁ θεός, ὁ παντοκράτωρ (Rev 4:8) ~ קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת (Isa 6:3): the threefold 'holy'; Revelation has ὁ παντοκράτωρ where the Hebrew has צְבָאוֹת. The Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form σαβαωθ, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.11.16a",
+   "ref": "Ps.99.1",
+   "note": "ἐβασίλευσας (Rev 11:17) … καὶ τὰ ἔθνη ὠργίσθησαν (Rev 11:18) ~ יְהוָה מָלָךְ יִרְגְּזוּ עַמִּים (Ps 99:1): the LORD reigns, the peoples tremble/rage. The Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form ὀργιζέσθωσαν, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,187 @@
+{
+ "unit": "1Sam-02",
+ "ops": [
+  {
+   "op": "retype",
+   "id": "1Sam.12.1a",
+   "ref": "Num.16.15",
+   "type": "callback",
+   "reason": "Only the noun חֲמוֹר is shared and the verbs differ, so the link is a callback rather than a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.12.1a",
+   "ref": "Num.16.15",
+   "note": "וַחֲמוֹר מִי לָקַחְתִּי (1 Sam 12:3) / לֹא חֲמוֹר אֶחָד מֵהֶם נָשָׂאתִי (Num 16:15): shared חֲמוֹר in a leader's denial of taking; the verbs differ (לקח / נשׂא)",
+   "reason": "The note now quotes both verses and states the extent of the shared wording."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.12.1a",
+   "ref": "1Sam.8.3",
+   "note": "וּמִיַּד־מִי לָקַחְתִּי כֹפֶר (1 Sam 12:3) / וַיִּקְחוּ־שֹׁחַד (1 Sam 8:3): shared root לקח with a noun for a bribe; Samuel's denial contrasts with his sons' conduct",
+   "reason": "The link rests on the shared verb, which the note now quotes in both forms."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.12.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX plus at 12:3 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.12.9a",
+   "field": "claim",
+   "value": "Samuel recounts that the fathers forgot YHWH and he sold them to Sisera, the Philistines and the king of Moab; they cried out confessing that they had forsaken YHWH for the Baals and Ashtaroth, and YHWH sent Jerubbaal, Bedan, Jephthah and Samuel and delivered \"you\" from the enemies all around, so that they lived securely.",
+   "reason": "In 12:11 the subject of וַיַּצֵּל is YHWH and the object is אֶתְכֶם; the claim had made the judges the deliverers."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.12.12a",
+   "field": "claim",
+   "value": "Samuel states that when Nahash came against them they demanded a king although YHWH was their king, and that YHWH has now set a king over them; if they fear, serve and obey YHWH and do not rebel, both they and the king who reigns over them will be following YHWH their God (12:14 states no further outcome), but if they do not obey and rebel, YHWH's hand will be against them and their fathers.",
+   "reason": "The claim had supplied an apodosis \"it will be well\" absent from 12:14 and omitted וּבַאֲבֹתֵיכֶם from 12:15."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.12.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX reading at 12:15 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Sam.12.20a",
+   "ref": "Gen.1.2",
+   "reason": "The link rests on the single word תֹּהוּ and the text draws no connection to creation."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.13.13a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי לֹא שָׁמַרְתָּ אֵת אֲשֶׁר־צִוְּךָ יְהוָה",
+     "gloss": "because you did not keep what YHWH commanded you",
+     "class": "causal",
+     "who": "Samuel's reason for YHWH's action"
+    }
+   ],
+   "reason": "The causal clause of 13:14 gives the ground of YHWH's action and is recorded as the parallel clauses in 15.22a and 15.26a are."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.14.24a",
+   "field": "purposes",
+   "value": [],
+   "reason": "עַד־הָעֶרֶב וְנִקַּמְתִּי מֵאֹיְבַי is temporal (\"until evening, until I am avenged\"), not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.14.24a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "\"The men of Israel were hard pressed\" is a circumstantial notice, not an evaluation of Saul."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.15.12a",
+   "field": "claim",
+   "value": "Samuel is told that Saul came to Carmel and is setting up a monument for himself, and has turned and gone down to Gilgal; Saul greets Samuel and claims he has carried out YHWH's word.",
+   "reason": "The monument is reported as what was told to Samuel (וַיֻּגַּד לִשְׁמוּאֵל לֵאמֹר), not as the narrator's own statement."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.15.26a",
+   "field": "claim",
+   "value": "Samuel refuses to return because Saul rejected YHWH's word; as Samuel turns to go, the hem of a robe is seized and tears (the text does not say whose hand or robe), and Samuel declares that YHWH has torn the kingdom from Saul today and given it to a neighbour better than he.",
+   "reason": "In 15:27 the seizer is unnamed and וַיִּקָּרַע is niphal; the claim no longer has Saul tear the robe, in line with the entry's ambiguity note."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.15.26a",
+   "ref": "1Sam.28.17",
+   "type": "fulfillment",
+   "reason": "1 Sam 28:17 is the later text and marks the tearing of the kingdom as done כַּאֲשֶׁר דִּבֶּר בְּיָדִי."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.15.26a",
+   "ref": "1Sam.28.17",
+   "note": "קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ ... וּנְתָנָהּ לְרֵעֲךָ (1 Sam 15:28) / וַיִּקְרַע יְהוָה אֶת־הַמַּמְלָכָה מִיָּדֶךָ וַיִּתְּנָהּ לְרֵעֲךָ (1 Sam 28:17): shared root קרע and לְרֵעֲךָ; 28:17 marks it done כַּאֲשֶׁר דִּבֶּר בְּיָדִי",
+   "reason": "The note now quotes both verses and the textual marker of fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.16.14a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וְנִגֵּן בְּיָדוֹ וְטוֹב לָךְ",
+     "gloss": "and he will play with his hand and it will be well for you",
+     "class": "result",
+     "who": "Saul's servants"
+    }
+   ],
+   "reason": "וְנִגֵּן בְּיָדוֹ וְטוֹב לָךְ is the consequence in a conditional sequence (וְהָיָה בִּהְיוֹת ...), not a purpose clause."
+  },
+  {
+   "op": "retarget",
+   "id": "1Sam.17.12a",
+   "ref": "1Sam.16.10",
+   "new": "1Sam.16.6",
+   "note": "אֱלִיאָב הַבְּכוֹר וּמִשְׁנֵהוּ אֲבִינָדָב וְהַשְּׁלִשִׁי שַׁמָּה (1 Sam 17:13) / אֱלִיאָב (1 Sam 16:6), with אֲבִינָדָב and שַׁמָּה following in 16:8-9: the same three sons of Jesse",
+   "reason": "1 Sam 16:10 contains none of the names; the link is moved to 16:6, where the list of sons begins with Eliab."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.17.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported Vaticanus omission of 17:12-31 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.17.45a",
+   "ref": "1Sam.14.6",
+   "note": "כִּי־לֹא בְּחֶרֶב וּבַחֲנִית יְהוֹשִׁיעַ יְהוָה (1 Sam 17:47) / כִּי אֵין לַיהוָה מַעְצוֹר לְהוֹשִׁיעַ בְּרַב אוֹ בִמְעָט (1 Sam 14:6): shared root ישׁע with YHWH as subject, in a denial that means decide his saving",
+   "reason": "The note now quotes the actual forms and says \"shared root\"."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.14.23a",
+   "ref": "1Sam.14.6",
+   "type": "callback",
+   "reason": "The two verses share only the root ישׁע, so the link is a callback rather than a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.14.23a",
+   "ref": "1Sam.14.6",
+   "note": "וַיּוֹשַׁע יְהוָה (1 Sam 14:23) / לְהוֹשִׁיעַ (1 Sam 14:6): shared root ישׁע with YHWH as subject; Jonathan's confidence in 14:6 is borne out in 14:23",
+   "reason": "Doubtful link: יָשַׁע is the lexical form and stands in neither verse; the note now quotes the actual forms and says \"shared root\"."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.17.54a",
+   "finding": "EX11: 1 Sam 17:54 ENG lowercase \"philistine\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.17.38a",
+   "finding": "EX12: 1 Sam 17:39 ENG missing space \"go,but\".",
+   "reason": "The current English line reads \"to go, but could not\" with the space present; the slip is no longer there."
+  }
+ ],
+ "unitemised": []
+}

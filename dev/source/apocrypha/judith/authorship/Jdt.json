@@ -1,0 +1,887 @@
+{
+ "book": "Jdt",
+ "name": "Judith",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Jdt 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+1%3A1&version=NRSVUE",
+   "states": "'In the twelfth year of the reign of Nebuchadnezzar, who reigned in Nineveh, the great city; in the days of Arphaxad, which reigned over the Medes in Ecbatana.'",
+   "bearing": "The book's own dating of its setting; it names Nebuchadnezzar as ruling from Nineveh."
+  },
+  {
+   "ref": "Jdt 1:13; 2:1",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+2%3A1&version=NRSVUE",
+   "states": "Campaign against Arphaxad in the seventeenth year; in the eighteenth year 'there was talk in the house of Nebuchadnezzar king of the Assyrians'.",
+   "bearing": "Internal chronology of the setting (12th-18th regnal years)."
+  },
+  {
+   "ref": "Jdt 4:3",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+4%3A3&version=NRSVUE",
+   "states": "The Israelites 'were newly returned from the captivity ... and the vessels, and the altar, and the house, were sanctified after the profanation.'",
+   "bearing": "Places the setting after the return from exile and a rededication of the temple."
+  },
+  {
+   "ref": "Jdt 4:6; 15:8",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+4%3A6&version=NRSVUE",
+   "states": "Joakim the high priest in Jerusalem writes to Bethulia and later comes with the elders to see Judith.",
+   "bearing": "Names a high priest; no king of Judah appears."
+  },
+  {
+   "ref": "Jdt 8:1",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+8%3A1&version=NRSVUE",
+   "states": "Judith's genealogy back to Israel through the tribe of Simeon (cf. 9:2).",
+   "bearing": "Characterisation; no author statement."
+  },
+  {
+   "ref": "Jdt 16:23-25",
+   "link": "https://www.biblegateway.com/passage/?search=Judith+16%3A23&version=NRSVUE",
+   "states": "Judith lived to 105 and died in Bethulia; 'none made the children of Israel anymore afraid in the days of Judith, nor a long time after her death.'",
+   "bearing": "Implies a narrator writing some time after Judith's death; no author or date given."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No canonical book cites Judith or names Judith daughter of Merari, Holofernes or Bethulia.",
+   "bearing": "No canonical testimony to authorship or date."
+  },
+  {
+   "ref": "2 Kgs 24:1, 10-16; 25:1-21; Jer 52:28-30",
+   "link": "https://www.biblegateway.com/passage/?search=2+Kings+25%3A8&version=NASB",
+   "states": "The canonical books present Nebuchadnezzar as king of Babylon who captured and burned Jerusalem.",
+   "bearing": "Conflicts with Jdt 1:1 and 2:1 ('king of the Assyrians' reigning in Nineveh) and with Jdt 4:3 (a post-exilic setting under Nebuchadnezzar). Recorded, not explained."
+  },
+  {
+   "ref": "Nah 3:7; Zeph 2:13",
+   "link": "https://www.biblegateway.com/passage/?search=Nahum+3%3A7&version=NASB",
+   "states": "The prophets announce the desolation of Nineveh.",
+   "bearing": "Canonical background: in the canon's own sequence Nineveh's fall precedes Nebuchadnezzar's destruction of Jerusalem."
+  },
+  {
+   "ref": "Ezra 1:1-4; 6:15",
+   "link": "https://www.biblegateway.com/passage/?search=Ezra+6%3A15&version=NASB",
+   "states": "Return under Cyrus; temple completed in Darius' sixth year.",
+   "bearing": "The canonical frame for a 'newly returned' community with a rededicated temple (Jdt 4:3) is the Persian period, not Nebuchadnezzar's reign."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether Judith falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "1 Clement 55:4-6",
+   "tier": 4,
+   "date": "c. AD 96 (traditional; date debated)",
+   "states": "'The blessed Judith, when her city was besieged, asked the elders to suffer her to go out into the camp of the strangers ... the Lord delivered over Holofernes by the hand of a woman.' Esther is cited in the same passage.",
+   "direct_or_inference": "Direct (earliest datable citation found; Judith is not named as a book)",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 13",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.'",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface to Judith",
+   "tier": 5,
+   "date": "c. AD 398-407 (date not verified)",
+   "states": "Among the Hebrews Judith is read among the Hagiographa (or, in some editions, Apocrypha; Latin to be verified), with lesser authority for confirming disputed matters; it was written in Chaldee; 'the Nicene Council' is said to have counted it among the Sacred Scriptures; he translated it quickly, 'more sense from sense than word from word', keeping only what he could confirm from the Chaldean.",
+   "direct_or_inference": "Direct as to Jerome's statements; his report about Nicaea is not confirmed by any surviving Nicene canon (unresolved)",
+   "link": "https://tertullian.org/fathers/jerome_preface_judith_e.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Judith is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Judith is not named among the twenty-two.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel, the Scroll of Esther, Ezra, Chronicles); no deuterocanonical book is named on the page. Bearing: Judith is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391-392 (date not verified; post-AD 300 reception)",
+   "states": "Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not in the canon.' He adds: 'I have found the First Book of the Maccabees (is) Hebrew, the Second is Greek, which may also be proven by their styles.' Bearing: Jerome places Judith outside the canon, among the apocrypha (contrast his preface to Judith, witnesses[5]).",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Jewish Antiquities (silence on Judith)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Reported by the auditor: the Antiquities do not narrate the Judith story. Not verified in this pass.",
+   "direct_or_inference": "Not established (an argument from silence)",
+   "link": null,
+   "verified": "none: no opened page states that Josephus omits Judith",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 2.7 and 4.19 (to be verified)",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Stromata 4.19 cites Judith as an example of a woman made perfect: 'Judith too, who became perfect among women, in the siege of the city', who went into the strangers' camp and took 'the head of Holofernes'. The reference in Stromata 2.7 has not been checked.",
+   "direct_or_inference": "Not established",
+   "link": "https://logoslibrary.org/clement/stromata/419.html",
+   "verified": "fetched; Wilson translation (ANF) of Stromata 4.19; Stromata 2.7 not opened",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Judith is a deliberately fictional or didactic narrative; the conflation of Assyrian, Babylonian and Persian elements is either intentional (signalling fiction) or careless.",
+   "holders": "C. A. Moore, Judith (Anchor Bible 40, 1985); deSilva, Introducing the Apocrypha",
+   "basis": "Jdt 1:1, 2:1, 4:3; the composite geography and the names Holofernes and Bagoas.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "Composed in Hebrew in the Hasmonean period (c. 135-78 BC), reflecting Maccabean-era concerns; extant only in Greek and later versions.",
+   "holders": "Moore; deSilva (as the analyst reports). The NABRE introduction (USCCB, opened) does not give this range or language: it says the book 'may have been written around 100 B.C.', survives in 'four Greek recensions', and that 'no ancient Aramaic or Hebrew manuscripts have been found'",
+   "basis": "Hebraisms in the Greek; parallels to Hasmonean conflicts; temple-centred piety; high priest and council governing.",
+   "tier": 6,
+   "link": "https://bible.usccb.org/bible/judith/0",
+   "verified": "fetched"
+  },
+  {
+   "position": "The names Holofernes and Bagoas match officers in Artaxerxes III Ochus' campaigns (c. 350s BC), suggesting a Persian-period source or setting behind the story.",
+   "holders": "Y. M. Grintz, Encyclopaedia Judaica, 'Judith, Book of' (ties the story's historical core to Artaxerxes III's campaign of c. 352 BC, in which a Cappadocian prince Holofernes took part, citing Diodorus); a fully Persian origin is reported there only as a suggestion of unnamed scholars.",
+   "basis": "Diodorus Siculus 31.19.2-3 (Holophernes) and 16.47-50 (Bagoas), as located by the auditor; to be verified in Pass 2 (not consulted).",
+   "tier": 6,
+   "link": "https://www.encyclopedia.com/philosophy-and-religion/bible/bible-apocrypha/judith",
+   "verified": "fetched; reference article: Y. M. Grintz, 'Judith, Book of', Encyclopaedia Judaica, as reproduced on Encyclopedia.com"
+  }
+ ],
+ "conflicts": [
+  "Jdt 1:1 and 2:1 call Nebuchadnezzar king of the Assyrians reigning in Nineveh; the canon (2 Kgs 24-25; Jer 52) makes him king of Babylon, and Nineveh had fallen before his reign (Nahum; extra-biblical records, 612 BC). Recorded, not explained away.",
+  "Jdt 4:3 sets the story after the return from captivity and the rededication of the temple; under the canon's own chronology (Ezra 1-6) the return followed the end of the Babylonian kingdom. The book's setting therefore cannot be placed in a single historical period from its own data.",
+  "'Arphaxad' king of the Medes (1:1) is not attested in the canon or (according to scholarship) in other sources.",
+  "Jerome says the Nicene Council counted Judith among the Sacred Scriptures; no extant canon of Nicaea contains such a list. Recorded as Jerome's report.",
+  "Origen (c. 240) says Jews did not use Judith; Jerome (c. 400) says Hebrews read it among the Hagiographa (or Apocrypha, according to the edition; Latin to be verified). Both recorded.",
+  "Jerome's Prologus Galeatus places Judith among the books 'not in the canon', while his preface to Judith reports that the Nicene Council counted it among the Sacred Scriptures and he translated it at the bishops' request. Both are Jerome's statements; recorded without harmonizing."
+ ],
+ "author": {
+  "summary": "Not named in the book or in any witness consulted; Jerome reports a Chaldee (Aramaic) text.",
+  "detail": "The book has an anonymous third-person narrator who writes after Judith's death (16:23-25). No canonical book, no first-century writer, and no Christian writer before AD 300 consulted names an author. Jerome translated from a 'Chaldean' text. Scholarship (prior knowledge, to be verified) regards the author as an unnamed Judean writer of the Hasmonean period who wrote in Hebrew."
+ },
+ "composition_date": {
+  "summary": "Not stated. Scholarship: Hasmonean, c. 135-78 BC. Latest: 1 Clement 55 (c. AD 96).",
+  "detail": "The book gives no date of writing; 16:25 implies that 'a long time' had passed since Judith's death. Mainstream scholarship places composition in the Hasmonean period (c. 135-78 BC; prior knowledge, unverified). The first datable citation is 1 Clement 55 (c. AD 96), which sets a latest date. No manuscript earlier than the Greek uncials was identified in Pass 1; no Qumran copy is known to the analyst (to be verified)."
+ },
+ "original_audience": {
+  "summary": "Not named. Within the story, Judith's speeches address the elders of Bethulia (8:11-27) and the people. Scholarship infers Judeans of the Hasmonean era.",
+  "detail": "The book names no addressee. Internally, Judith addresses the rulers of Bethulia (8:11-27), God (ch. 9), Holofernes (chs. 11-12) and the assembly (13:14; 14:1-4), and leads the song of ch. 16 'in all Israel' (15:14). Any wider first audience is inference: the Hebrew-speaking Judean community implied by the temple-centred setting and the Semitic original reported by Jerome (scholarly inference, modern critical scholarship).",
+  "basis": "inference; internal addressees direct at Jdt 8:11; 13:14; 15:14"
+ },
+ "purpose_then": {
+  "summary": "Not stated by the author. Internally: to show that God delivers Israel when it does not provoke him (5:17-21; 8:11-27) and by weak hands (9:10-11; 16:5-6).",
+  "detail": "Achior's speech (5:5-21) states the governing principle that Israel is defeated only when it sins. Judith's address to the elders (8:11-27) rebukes testing God by setting a deadline, and her prayer (9:10-11) asks that the enemy fall 'by the hand of a woman'. The closing song (16:1-17) praises God for the deliverance, and 16:25 records the peace that followed. Jerome reads the book as an example of chastity; that is his application, not the book's statement."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; Judith is not cited by any canonical book.",
+  "detail": "No canonical text cites Judith. Judith herself recalls Simeon at Shechem (9:2; Gen 34) and the song recalls the Exodus pattern; these are the book's uses of earlier Scripture, not the canon's use of Judith. Later placement is attested only by reception: 1 Clement 55 uses Judith as an example; Athanasius classes it among books to be read; Carthage (397) lists it as canonical; Jerome reports Nicene recognition."
+ },
+ "certainty": [
+  {
+   "claim": "Author identity.",
+   "tiers": "scripture, early versions and Jewish tradition",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "Composed in Hebrew or Aramaic.",
+   "tiers": "early versions and Jewish tradition, modern critical scholarship",
+   "direct_or_inference": "Jerome (Aramaic exemplar); scholarship (Hebraisms)",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Composed in the Hasmonean period.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "The book's historical setting corresponds to a single real period.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct internal data conflict",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Known to Christian writers by c. AD 96.",
+   "tiers": "early Christian writers to c. AD 300",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  }
+ ],
+ "unresolved": [
+  "Verify the Latin of Jerome's preface ('inter hagiographa' or 'inter apocrypha') and the basis of his claim about Nicaea.",
+  "Determine whether any Hebrew or Aramaic text of Judith, or any Qumran copy, exists (the analyst knows of none; not verified).",
+  "Verify the Persian-period names (Holofernes, Bagoas) in Diodorus Siculus and identify which scholars hold the Persian-period source view.",
+  "Verify the Hasmonean dating attributed to Moore and deSilva.",
+  "The 'then' lane: the book's two internal anchors (Nebuchadnezzar's 12th-18th years; a post-exilic temple) cannot both be historically placed; analysts should decide at Pass 2 how the timeline shows a setting the text itself makes non-historical.",
+  "Verify Josephus' silence on Judith in the Antiquities and Clement of Alexandria's references (Stromata 2.7; 4.19), both reported by the auditor."
+ ],
+ "timeline": {
+  "then": {
+   "from": -593,
+   "to": -515,
+   "basis": "The text names Nebuchadnezzar's 12th-18th regnal years (1:1; 1:13; 2:1) and a post-exilic setting (4:3). These are incompatible on the canon's own chronology; both are recorded and the envelope spans them. The narrative extends over Judith's remaining life and an unspecified time after her death (16:23-25); no year can be assigned.",
+   "positions": [
+    {
+     "label": "Nebuchadnezzar II's 12th-18th regnal years, if that king is meant (Jdt 1:1; 2:1)",
+     "from": -593,
+     "to": -587,
+     "tiers": "scripture (years: conventional Babylonian chronology, modern critical scholarship)"
+    },
+    {
+     "label": "after the return and temple rededication (Jdt 4:3; cf. Ezra 1:1; 6:15)",
+     "from": -538,
+     "to": -515,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 96,
+   "basis": "Not stated in the text. Positions: scholarly dating (Hasmonean) and the earliest attestation as an upper bound; because the attestation position has no lower bound, the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "Hasmonean period (Moore, deSilva, NABRE; prior knowledge, unverified)",
+     "from": -135,
+     "to": -78,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest attestation, 1 Clement 55, c. AD 96 (no lower bound)",
+     "from": null,
+     "to": 96,
+     "tiers": "early Christian writers to c. AD 300"
+    }
+   ]
+  },
+  "read": {
+   "from": -135,
+   "to": -78,
+   "basis": "No first reception is stated. Inference from the scholarly date of composition. The first attested reader (1 Clement 55) is attestation, not reception, and is recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Judean readers of the Semitic original (inference)",
+     "from": -135,
+     "to": -78,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 96,
+   "witness": "1 Clement 55:4-6"
+  }
+ },
+ "books_json": {
+  "author": "Not named; anonymous narrator writing after Judith's death (16:23-25); Jerome: Chaldee original",
+  "certainty": "Author unknown; date Hasmonean by inference; setting internally conflicting",
+  "basis": "Jdt 1:1, 2:1 (Nebuchadnezzar king of Assyrians in Nineveh) vs 4:3 (post-exilic) recorded; 1 Clement 55 (c. AD 96) first citation; Origen to Africanus 13 (Jews do not use it); absent from Melito, Origen's 22, Baba Bathra; Jerome: preface (Chaldee, Nicaea) vs Prologus Galeatus (not in canon); Athanasius FL 39 (to be read); Carthage 397 (canonical).",
+  "audience": "Not named; internal addressees the elders and people of Bethulia (8:11; 13:14); Judeans of the Hasmonean era by inference",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Judith falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "1 Clement 55:4-6 (c. AD 96 (traditional; date debated)). Source type: early Christian writers to c. AD 300. 'The blessed Judith, when her city was besieged, asked the elders to suffer her to go out into the camp of the strangers ... the Lord delivered over Holofernes by the hand of a woman.' Esther is cited in the same passage. Evidence: Direct (earliest datable citation found; Judith is not named as a book).",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 13 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.' Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Preface to Judith (c. AD 398-407 (date not verified)). Source type: early versions and Jewish tradition. Among the Hebrews Judith is read among the Hagiographa (or, in some editions, Apocrypha; Latin to be verified), with lesser authority for confirming disputed matters; it was written in Chaldee; 'the Nicene Council' is said to have counted it among the Sacred … Evidence: Direct as to Jerome's statements; his report about Nicaea is not confirmed by any surviving Nicene canon (unresolved).",
+    "link": "https://tertullian.org/fathers/jerome_preface_judith_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities (silence on Judith) (c. AD 93-94). Source type: first-century writers. Reported by the auditor: the Antiquities do not narrate the Judith story. Not verified in this pass. Evidence: Not established (an argument from silence).",
+    "link": null,
+    "verified": "none: no opened page states that Josephus omits Judith"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.7 and 4.19 (to be verified) (c. AD 200). Source type: early Christian writers to c. AD 300. Stromata 4.19 cites Judith as an example of a woman made perfect: 'Judith too, who became perfect among women, in the siege of the city', who went into the strangers' camp and took 'the head of Holofernes'. The reference in Stromata 2.7 has not been checked. Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/419.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 4.19; Stromata 2.7 not opened"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Judith is a deliberately fictional or didactic narrative; the conflation of Assyrian, Babylonian and Persian elements is either intentional (signalling fiction) or careless. Held by: C. A. Moore, Judith (Anchor Bible 40, 1985); deSilva, Introducing the Apocrypha. Basis: Jdt 1:1, 2:1, 4:3; the composite geography and the names Holofernes and Bagoas.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Hebrew in the Hasmonean period (c. 135-78 BC), reflecting Maccabean-era concerns; extant only in Greek and later versions. Held by: Moore; deSilva (as the analyst reports). The NABRE introduction (USCCB, opened) does not give this range or language: it says the book 'may have been …. Basis: Hebraisms in the Greek; parallels to Hasmonean conflicts; temple-centred piety; high priest and council governing.",
+    "link": "https://bible.usccb.org/bible/judith/0",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: The names Holofernes and Bagoas match officers in Artaxerxes III Ochus' campaigns (c. 350s BC), suggesting a Persian-period source or setting behind the story. Held by: Y. M. Grintz, Encyclopaedia Judaica, 'Judith, Book of' (ties the story's historical core to Artaxerxes III's campaign of c. 352 BC, in which a …. Basis: Diodorus Siculus 31.19.2-3 (Holophernes) and 16.47-50 (Bagoas), as located by the auditor; to be verified in Pass 2 (not consulted).",
+    "link": "https://www.encyclopedia.com/philosophy-and-religion/bible/bible-apocrypha/judith",
+    "verified": "fetched; reference article: Y. M. Grintz, 'Judith, Book of', Encyclopaedia Judaica, as reproduced on Encyclopedia.com"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by scripture, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Hebrew or Aramaic.: confidence Moderate; Jerome (Aramaic exemplar); scholarship (Hebraisms); supported by early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Composed in the Hasmonean period.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "The book's historical setting corresponds to a single real period.: confidence Contested; Direct internal data conflict; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Known to Christian writers by c. AD 96.: confidence High; Direct; supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: The text names Nebuchadnezzar's 12th-18th regnal years (1:1; 1:13; 2:1) and a post-exilic setting (4:3). These are incompatible on the canon's own chronology; both are recorded and the envelope spans them. The narrative extends over Judith's remaining life and an unspecified time after her death (16:23-25); no year can be assigned. Positions: Nebuchadnezzar II's 12th-18th regnal years, if that king is meant (Jdt 1:1; 2:1) (593–587 BC; scripture (years: conventional Babylonian chronology, modern critical scholarship)); after the return and temple rededication (Jdt 4:3; cf. Ezra 1:1; 6:15) (538–515 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Not stated in the text. Positions: scholarly dating (Hasmonean) and the earliest attestation as an upper bound; because the attestation position has no lower bound, the lane's lower bound is open. Positions: Hasmonean period (Moore, deSilva, NABRE; prior knowledge, unverified) (135–78 BC; modern critical scholarship); upper bound: earliest attestation, 1 Clement 55, c. AD 96 (no lower bound) (by AD 96 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Inference from the scholarly date of composition. The first attested reader (1 Clement 55) is attestation, not reception, and is recorded under timeline.attested. Positions: Judean readers of the Semitic original (inference) (135–78 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal addressees direct at Jdt 8:11; 13:14; 15:14",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 593–515 BC. Written: by AD 96 (earlier limit not established). First received: 135–78 BC."
+ },
+ "sources": [
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "1 Clement 55:4-6",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, Letter to Africanus 13",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to Judith",
+   "link": "https://tertullian.org/fathers/jerome_preface_judith_e.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "C. A. Moore, Judith (Anchor Bible 40, 1985); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Moore; deSilva (as the analyst reports). The NABRE introduction (USCCB, opened) does not give this range or language: it says the book 'may have been written around 100 B.C.', survives in 'four Greek recensions', and that 'no ancient Aramaic or Hebrew manuscripts have been found'",
+   "link": "https://bible.usccb.org/bible/judith/0",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; conflicts",
+   "change": "Added Melito (EH 4.26), Origen (EH 6.25), Baba Bathra 14b and Jerome Prologus Galeatus (all fetched; each an absence or exclusion of Judith); added Josephus' silence in the Antiquities and Clement of Alexandria as unverified entries; recorded the conflict between Jerome's two statements.",
+   "reason": "Major negative and positive witnesses were missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "scholarship[2].basis",
+   "change": "Separated the Diodorus references for Holophernes and Bagoas, marked unverified.",
+   "reason": "Citing 31.19 for both names was imprecise."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "timeline.then.basis",
+   "change": "Noted that the narrative continues beyond the last datable anchor.",
+   "reason": "The lane ended silently at the temple rebuilding."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "witnesses[5].states; conflicts[4]",
+   "change": "Recorded both editorial readings of Jerome's Latin.",
+   "reason": "Only one rendering was used although the reading is unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3c",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lane lower bound set to null (one position is open below); the 1 Clement position labelled as the earliest attestation; 1 Clement removed from the read lane and recorded under timeline.attested.",
+   "reason": "A one-sided figure may not serve as the other bound; attestation is not reception."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (11 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; specific positions are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6].verified",
+   "change": "\"search; specific positions are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1]",
+   "change": "verified 'search; introduction found by search, not opened' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (USCCB, introduction to Judith, NABRE). Judith 'may have been written around 100 B.C.'; 'four Greek recensions'; 'no ancient Aramaic or Hebrew manuscripts have been found', despite Jerome's claim to have translated an Aramaic text. The introduction states no original language and does not give 'c. 135-78 BC'; holders note corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7]",
+   "change": "verified 'search; introduction found by search, not opened' -> 'fetched'; title corrected from the opened page",
+   "reason": "Opened (USCCB, introduction to Judith, NABRE). Judith 'may have been written around 100 B.C.'; 'four Greek recensions'; 'no ancient Aramaic or Hebrew manuscripts have been found', despite Jerome's claim to have translated an Aramaic text. The introduction states no original language and does not give 'c. 135-78 BC'; holders note corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].link",
+   "change": "null -> \"https://logoslibrary.org/clement/stromata/419.html\"",
+   "reason": "Clement's Stromata 4.19 narrates Judith's deed by name alongside Esther, confirming a reference to Judith before AD 300."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].verified",
+   "change": "\"none\" -> \"fetched; Wilson translation (ANF) of Stromata 4.19; Stromata 2.7 not opened\"",
+   "reason": "Clement's Stromata 4.19 narrates Judith's deed by name alongside Esther, confirming a reference to Judith before AD 300."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].states",
+   "change": "\"Reported by the auditor to refer to Judith before AD 300. Not verified in this pass; wording and link not established.\" -> \"Stromata 4.19 cites Judith as an example of a woman made perfect: 'Judith too, who became perfect among women, in the siege of the city', who went into the strangers' camp and took 'the head of Holofernes'. The reference in Stromata 2.7 has not been checked.\"",
+   "reason": "The page for 4.19 contains this passage; 2.7 was not opened within budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "null -> \"https://www.encyclopedia.com/philosophy-and-religion/bible/bible-apocrypha/judith\"",
+   "reason": "The Encyclopaedia Judaica article supports the Holofernes-Artaxerxes III link but not the Bagoas link; the Diodorus reference was reported from the page as 'xvii, 6, 1' by the fetch summary and does not match the entry's 31.19.2-3, so the passage numbers remain to be checked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"none: no link found in Pass 1 (search budget exhausted); attribution from the analyst's prior knowledge, to be verified in Pass 2\" -> \"fetched; reference article: Y. M. Grintz, 'Judith, Book of', Encyclopaedia Judaica, as reproduced on Encyclopedia.com\"",
+   "reason": "The Encyclopaedia Judaica article supports the Holofernes-Artaxerxes III link but not the Bagoas link; the Diodorus reference was reported from the page as 'xvii, 6, 1' by the fetch summary and does not match the entry's 31.19.2-3, so the passage numbers remain to be checked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Proposed in older and some recent scholarship (holders not verified in Pass 1)\" -> \"Y. M. Grintz, Encyclopaedia Judaica, 'Judith, Book of' (ties the story's historical core to Artaxerxes III's campaign of c. 352 BC, in which a Cappadocian prince Holofernes took part, citing Diodorus); a fully Persian origin is reported there only as a suggestion of unnamed scholars.\"",
+   "reason": "The article ties the story's historical core to events under Artaxerxes III in 352 BCE, when a Cappadocian prince named Holofernes fought the Egyptians, citing Diodorus; it lists Bagoas only among the book's Persian names without linking him to Artaxerxes III, and says it 'has been suggested' that the whole book is a Persian production. The position should therefore describe Holofernes as a Cappadocian prince serving in Ochus' campaign rather than an officer, and should not claim the Bagoas link on this source."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"none: no opened page states that Josephus omits Judith\"",
+   "reason": "Across rounds 4 and 5 the following were opened and none states that the Antiquities omit Judith: lexundria Ant. 10.219-281 (no Judith or Holofernes), the Catholic Encyclopedia (newadvent 08554a), the Encyclopedia of the Bible (BibleGateway) and biblicaltraining.org articles on Judith (no mention of Josephus), the Wikipedia Book of Judith article (Josephus cited only on Tigranes) and van Henten and Castelli, 'Massah and Meribah Re-interpreted: Biblical Accounts, Judith, and Josephus' (Leiden repository record; does not address the point); the argument from silence remains unsourced."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book or in any witness consulted; Jerome reports a Chaldee (Aramaic) text.",
+  "audience": "Not named. Within the story, Judith's speeches address the elders of Bethulia (8:11-27) and the people. Scholarship infers Judeans of the Hasmonean era.",
+  "purpose": "Not stated by the author. Internally: to show that God delivers Israel when it does not provoke him (5:17-21; 8:11-27) and by weak hands (9:10-11; 16:5-6).",
+  "function": "The canon gives no explicit indication; Judith is not cited by any canonical book.",
+  "dates": "Events: 593–515 BC. Written: by AD 96 (earlier limit not established). First received: 135–78 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Judith falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "1 Clement 55:4-6 (c. AD 96 (traditional; date debated)). Source type: early Christian writers to c. AD 300. 'The blessed Judith, when her city was besieged, asked the elders to suffer her to go out into the camp of the strangers ... the Lord delivered over Holofernes by the hand of a woman.' Esther is cited in the same passage. Evidence: Direct (earliest datable citation found; Judith is not named as a book).",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 13 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.' Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Preface to Judith (c. AD 398-407 (date not verified)). Source type: early versions and Jewish tradition. Among the Hebrews Judith is read among the Hagiographa (or, in some editions, Apocrypha; Latin to be verified), with lesser authority for confirming disputed matters; it was written in Chaldee; 'the Nicene Council' is said to have counted it among the Sacred … Evidence: Direct as to Jerome's statements; his report about Nicaea is not confirmed by any surviving Nicene canon (unresolved).",
+    "link": "https://tertullian.org/fathers/jerome_preface_judith_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities (silence on Judith) (c. AD 93-94). Source type: first-century writers. Reported by the auditor: the Antiquities do not narrate the Judith story. Not verified in this pass. Evidence: Not established (an argument from silence).",
+    "link": null,
+    "verified": "none: no opened page states that Josephus omits Judith"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.7 and 4.19 (to be verified) (c. AD 200). Source type: early Christian writers to c. AD 300. Stromata 4.19 cites Judith as an example of a woman made perfect: 'Judith too, who became perfect among women, in the siege of the city', who went into the strangers' camp and took 'the head of Holofernes'. The reference in Stromata 2.7 has not been checked. Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/419.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 4.19; Stromata 2.7 not opened"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Judith is a deliberately fictional or didactic narrative; the conflation of Assyrian, Babylonian and Persian elements is either intentional (signalling fiction) or careless. Held by: C. A. Moore, Judith (Anchor Bible 40, 1985); deSilva, Introducing the Apocrypha. Basis: Jdt 1:1, 2:1, 4:3; the composite geography and the names Holofernes and Bagoas.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Hebrew in the Hasmonean period (c. 135-78 BC), reflecting Maccabean-era concerns; extant only in Greek and later versions. Held by: Moore; deSilva (as the analyst reports). The NABRE introduction (USCCB, opened) does not give this range or language: it says the book 'may have been …. Basis: Hebraisms in the Greek; parallels to Hasmonean conflicts; temple-centred piety; high priest and council governing.",
+    "link": "https://bible.usccb.org/bible/judith/0",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: The names Holofernes and Bagoas match officers in Artaxerxes III Ochus' campaigns (c. 350s BC), suggesting a Persian-period source or setting behind the story. Held by: Y. M. Grintz, Encyclopaedia Judaica, 'Judith, Book of' (ties the story's historical core to Artaxerxes III's campaign of c. 352 BC, in which a …. Basis: Diodorus Siculus 31.19.2-3 (Holophernes) and 16.47-50 (Bagoas), as located by the auditor; to be verified in Pass 2 (not consulted).",
+    "link": "https://www.encyclopedia.com/philosophy-and-religion/bible/bible-apocrypha/judith",
+    "verified": "fetched; reference article: Y. M. Grintz, 'Judith, Book of', Encyclopaedia Judaica, as reproduced on Encyclopedia.com"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by scripture, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Hebrew or Aramaic.: confidence Moderate; Jerome (Aramaic exemplar); scholarship (Hebraisms); supported by early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Composed in the Hasmonean period.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "The book's historical setting corresponds to a single real period.: confidence Contested; Direct internal data conflict; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Known to Christian writers by c. AD 96.: confidence High; Direct; supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: The text names Nebuchadnezzar's 12th-18th regnal years (1:1; 1:13; 2:1) and a post-exilic setting (4:3). These are incompatible on the canon's own chronology; both are recorded and the envelope spans them. The narrative extends over Judith's remaining life and an unspecified time after her death (16:23-25); no year can be assigned. Positions: Nebuchadnezzar II's 12th-18th regnal years, if that king is meant (Jdt 1:1; 2:1) (593–587 BC; scripture (years: conventional Babylonian chronology, modern critical scholarship)); after the return and temple rededication (Jdt 4:3; cf. Ezra 1:1; 6:15) (538–515 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Not stated in the text. Positions: scholarly dating (Hasmonean) and the earliest attestation as an upper bound; because the attestation position has no lower bound, the lane's lower bound is open. Positions: Hasmonean period (Moore, deSilva, NABRE; prior knowledge, unverified) (135–78 BC; modern critical scholarship); upper bound: earliest attestation, 1 Clement 55, c. AD 96 (no lower bound) (by AD 96 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Inference from the scholarly date of composition. The first attested reader (1 Clement 55) is attestation, not reception, and is recorded under timeline.attested. Positions: Judean readers of the Semitic original (inference) (135–78 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal addressees direct at Jdt 8:11; 13:14; 15:14",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

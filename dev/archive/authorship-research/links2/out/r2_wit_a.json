@@ -1,0 +1,562 @@
+[
+ {
+  "id": "1Pet|witnesses|10",
+  "outcome": "corrected",
+  "link": "https://www.newadvent.org/fathers/0318.htm",
+  "verified": "fetched; ANF translation of Tertullian, Scorpiace",
+  "correction": {
+   "field": "witness",
+   "new": "Tertullian, Scorpiace 12",
+   "reason": "Scorpiace 12 introduces Peter's words to the Christians of Pontus ('How great indeed is the glory, if you suffer patiently, without being punished as evildoers', 1 Pet 2:20); no passage of Clement was identified or opened, so Clement should be removed from this entry or entered separately with a passage."
+  },
+  "note": "Tertullian, Scorpiace 12, quotes 1 Peter 2:20 as Peter's words to the Christians of Pontus; the Clement half of the entry remains unverified."
+ },
+ {
+  "id": "EpJer|witnesses|6",
+  "outcome": "verified",
+  "link": "https://www.newadvent.org/fathers/0318.htm",
+  "verified": "fetched; ANF translation of Tertullian, Scorpiace",
+  "correction": null,
+  "note": "Scorpiace 8 cites 'the words of Jeremias writing to those over whom that captivity was impending' (Letter of Jeremiah = Baruch 6:3): 'Beware, therefore, that you also do not be altogether like the foreigners'."
+ },
+ {
+  "id": "2Macc|witnesses|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the New Advent page for Stromata 5 (https://www.newadvent.org/fathers/02105.htm) was fetched twice, but the stored copy served is truncated at 120,000 characters and ends in chapter 10, so chapter 14 could not be read",
+  "correction": null,
+  "note": "Chapter 14 was not reached; the reference to the epitomist of the Maccabean affairs remains unverified."
+ },
+ {
+  "id": "1Esd|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the New Advent page for Stromata 1 (https://www.newadvent.org/fathers/02101.htm) is served as a stored copy truncated at 120,000 characters, ending in chapter 15, so chapter 21 could not be read",
+  "correction": null,
+  "note": "Stromata 1.21 was not reached; the Zerubbabel account remains unverified."
+ },
+ {
+  "id": "1Macc|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the New Advent page for Stromata 1 (https://www.newadvent.org/fathers/02101.htm) is served as a stored copy truncated at 120,000 characters, ending in chapter 15, so chapter 21 could not be read",
+  "correction": null,
+  "note": "Stromata 1.21 was not reached; the reference to the book of the Maccabees remains unverified."
+ },
+ {
+  "id": "2Esd|witnesses|4",
+  "outcome": "corrected",
+  "link": "https://www.newadvent.org/fathers/3010.htm",
+  "verified": "fetched; NPNF translation of Jerome, Against Vigilantius",
+  "correction": {
+   "field": "witness",
+   "new": "Jerome, Against Vigilantius 6",
+   "reason": "The passage is in section 6, not 7: Jerome calls it 'an apocryphal book which, under the name of Esdras, is read by you' and says 'I have never read the book: for what need is there to take up what the Church does not receive?'"
+  },
+  "note": "Jerome rejects an apocryphal book circulating under Esdras' name as not received by the Church, in section 6."
+ },
+ {
+  "id": "2Esd|witnesses|1",
+  "outcome": "verified",
+  "link": "https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/12.1-12.11",
+  "verified": "fetched; English translation of Barnabas 12 (the page does not display verse numbers)",
+  "correction": null,
+  "note": "Barnabas 12 cites 'another Prophet': 'When the tree shall fall and rise, and when blood shall flow from the tree', without naming Ezra, matching the parallel to 4 Ezra 4:33 and 5:5."
+ },
+ {
+  "id": "Amos|witnesses|1",
+  "outcome": "verified",
+  "link": "https://ccat.sas.upenn.edu/rak/courses/225/CD1910.html",
+  "verified": "fetched; English translation of the Damascus Document (the page labels the passage 'ch 9' in its own numbering, corresponding to CD 7)",
+  "correction": null,
+  "note": "The text quotes 'I will cause to go into captivity Siccuth your King and Chiyun your images, from the tents of Damascus' and 'I will raise up the tent of David that is fallen', interpreting 'the books of the Law' as 'the Tent of the King'; Amos is not named."
+ },
+ {
+  "id": "Bar|witnesses|6",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10",
+  "verified": "fetched; ANF translation of Athenagoras, Plea 9, on the BKV site",
+  "correction": {
+   "field": "states",
+   "new": "Plea 9 ('The Testimony of the Prophets') gives 'The Lord is our God; no other can be compared with Him' among the words of the prophets (Moses, Isaiah and Jeremiah are named nearby). The wording resembles Bar 3:35, but the edition's footnote refers it to Isa 41:4 and Exod 20:2-3 'as to sense'; the identification with Baruch is an inference.",
+   "reason": "The page does not cite Baruch; its footnote cites Isaiah 41:4 and Exodus 20:2-3 '(as to sense)'."
+  },
+  "note": "Athenagoras, Plea 9, presents the sentence as prophetic testimony, but the edition does not identify it as Baruch."
+ },
+ {
+  "id": "Esth|witnesses|8",
+  "outcome": "verified",
+  "link": "https://www.newadvent.org/fathers/2806039.htm",
+  "verified": "fetched; NPNF translation of Athanasius, Festal Letter 39",
+  "correction": null,
+  "note": "Paragraph 7 places Esther with Wisdom, Sirach, Judith and Tobit among books 'not indeed included in the Canon, but appointed by the Fathers to be read', distinguishing them from 'the former' books that 'are included in the Canon'."
+ },
+ {
+  "id": "2Macc|witnesses|7",
+  "outcome": "verified",
+  "link": "https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/552",
+  "verified": "fetched; English translation of City of God 18.36 on the Bibliothek der Kirchenväter site",
+  "correction": null,
+  "note": "Chapter 36 ('About Esdras and the Books of the Maccabees') says of the books of the Maccabees: 'These are held as canonical, not by the Jews, but by the Church.'"
+ },
+ {
+  "id": "Ezek|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the Sefaria page returned by search (https://www.sefaria.org/Shabbat.13b-18a) served only navigation and metadata, without the text",
+  "correction": null,
+  "note": "The Hananiah ben Hezekiah passage could not be read in this round."
+ },
+ {
+  "id": "EsthGk|witnesses|8",
+  "outcome": "corrected",
+  "link": "https://tertullian.org/fathers/jerome_preface_esther_notes.htm",
+  "verified": "fetched; Kevin P. Edgecomb's 2006 English translation of Jerome's notes on the additions to Esther",
+  "correction": {
+   "field": "witness",
+   "new": "Jerome, notes on the additions to Esther (appended to his Latin translation of Esther from the Hebrew); not the Preface to Esther",
+   "reason": "The Preface (https://tertullian.org/fathers/jerome_preface_esther.htm, also fetched) does not mention the additions; the notes say, e.g., that a passage is 'found neither in the Hebrew nor among any other translations', and that Jerome moved the additions to the end of the book, marking material with 'an obelus, that is, a spit'."
+  },
+  "note": "Jerome's notes mark the Greek additions as absent from the Hebrew and relegate them to the end of his Latin Esther."
+ },
+ {
+  "id": "1Kgs|witnesses|8",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list dates the Mesha Stele c. 850 BC (Louvre) and says it 'Describes the victories of Moabite king Mesha over the House of Omri (kingdom of Israel)'."
+ },
+ {
+  "id": "1Kgs|witnesses|9",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list says Shalmaneser III's Kurkh monolith describes the Battle of Qarqar and contains 'A-ha-ab-bu Sir-ila-a-a', generally accepted as Ahab of Israel, though some scholars dispute the identification."
+ },
+ {
+  "id": "1Kgs|witnesses|10",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list dates the Black Obelisk c. 825 BC and describes the kneeling figure as 'possibly Jehu son Omri' or Jehu's ambassador, a qualification the entry may wish to note."
+ },
+ {
+  "id": "1Kgs|witnesses|11",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page",
+  "correction": null,
+  "note": "The list says Sennacherib's Annals (British Museum, Oriental Institute of Chicago, Israel Museum) describe his siege of Jerusalem in 701 BC during the reign of Hezekiah."
+ },
+ {
+  "id": "1Kgs|witnesses|12",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording",
+  "correction": null,
+  "note": "The list says the Nebuchadnezzar Chronicle describes 'Nebuchadnezzar's first siege of Jerusalem in 597 BC' and that Jehoiachin's Rations Tablets record rations for 'a royal captive identified with Jehoiachin, king of Judah'."
+ },
+ {
+  "id": "1Kgs|witnesses|13",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the reference list fetched for the other Kings items has no entry for Amel-Marduk; no further page was opened in this round",
+  "correction": null,
+  "note": "Amel-Marduk's accession remains unverified."
+ },
+ {
+  "id": "2Kgs|witnesses|8",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list dates the Mesha Stele c. 850 BC (Louvre) and says it 'Describes the victories of Moabite king Mesha over the House of Omri (kingdom of Israel)'."
+ },
+ {
+  "id": "2Kgs|witnesses|9",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list says Shalmaneser III's Kurkh monolith describes the Battle of Qarqar and contains 'A-ha-ab-bu Sir-ila-a-a', generally accepted as Ahab of Israel, though some scholars dispute the identification."
+ },
+ {
+  "id": "2Kgs|witnesses|10",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list dates the Black Obelisk c. 825 BC and describes the kneeling figure as 'possibly Jehu son Omri' or Jehu's ambassador, a qualification the entry may wish to note."
+ },
+ {
+  "id": "2Kgs|witnesses|11",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page",
+  "correction": null,
+  "note": "The list says Sennacherib's Annals (British Museum, Oriental Institute of Chicago, Israel Museum) describe his siege of Jerusalem in 701 BC during the reign of Hezekiah."
+ },
+ {
+  "id": "2Kgs|witnesses|12",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording",
+  "correction": null,
+  "note": "The list says the Nebuchadnezzar Chronicle describes 'Nebuchadnezzar's first siege of Jerusalem in 597 BC' and that Jehoiachin's Rations Tablets record rations for 'a royal captive identified with Jehoiachin, king of Judah'."
+ },
+ {
+  "id": "2Kgs|witnesses|13",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the reference list fetched for the other Kings items has no entry for Amel-Marduk; no further page was opened in this round",
+  "correction": null,
+  "note": "Amel-Marduk's accession remains unverified."
+ },
+ {
+  "id": "1Sam|witnesses|9",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list describes the Tel Dan Stele (c. 800 BC, Old Aramaic, found 1993, Israel Museum), whose lines 8 and 9 mention a 'king of Israel' and a 'house of David'."
+ },
+ {
+  "id": "2Sam|witnesses|9",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+  "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+  "correction": null,
+  "note": "The list describes the Tel Dan Stele (c. 800 BC, Old Aramaic, found 1993, Israel Museum), whose lines 8 and 9 mention a 'king of Israel' and a 'house of David'."
+ },
+ {
+  "id": "1En|witnesses|7",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/I_Enoch",
+  "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself",
+  "correction": {
+   "field": "date",
+   "new": "6th century AD (two papyri, per the reference article)",
+   "reason": "The article says the Akhmim find 'consists of fragments of two 6th-century papyri containing portions of chapters 1–32', published in 1892."
+  },
+  "note": "The article confirms the Akhmim Greek witness to 1 Enoch 1-32 and dates it to the 6th century."
+ },
+ {
+  "id": "1En|witnesses|8",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/I_Enoch",
+  "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself; the article names Chester Beatty Papyrus XII but neither the Michigan portion nor a date",
+  "correction": null,
+  "note": "The article lists Chester Beatty Papyrus XII as containing 1 Enoch 97:6-107:3 (less chapter 105), that is, the Epistle of Enoch."
+ },
+ {
+  "id": "1En|witnesses|9",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/I_Enoch",
+  "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself",
+  "correction": {
+   "field": "date",
+   "new": "15th century and later (earliest listed: Kebrān Gabre'ēl, Lake Tana MS 9, 15th century)",
+   "reason": "The article says 'The full Book of Enoch survives in its entirety only in the Geʽez translation' and lists Family α manuscripts of the 15th-16th centuries, the earliest being Lake Tana MS 9."
+  },
+  "note": "The article confirms that the Ge'ez version is the only complete text and gives 15th-century and later manuscripts."
+ },
+ {
+  "id": "1En|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the Book of Enoch article names Clement among Fathers who treated Enoch as scripture but does not mention the Eclogae; the intertextual.bible page was not opened in this round",
+  "correction": null,
+  "note": "Eclogae Propheticae 53 remains unverified."
+ },
+ {
+  "id": "4Macc|witnesses|2",
+  "outcome": "verified",
+  "link": "https://ccel.org/ccel/swete/greekot.iii.v.html",
+  "verified": "fetched; H. B. Swete, Introduction to the Old Testament in Greek, chapter on manuscripts (reference work)",
+  "correction": null,
+  "note": "Swete says Sinaiticus contains '1 and 4 Maccabees' (fourth century) and that the second volume of Alexandrinus (fifth century) runs 'Hosea—4 Maccabees'."
+ },
+ {
+  "id": "3Macc|witnesses|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: Swete's chapter (https://ccel.org/ccel/swete/greekot.iii.v.html) was fetched, but the portion read gives the range of Alexandrinus' second volume ('Hosea—4 Maccabees') without naming 3 Maccabees; the remainder of the page was not read",
+  "correction": null,
+  "note": "The presence of 3 Maccabees in Alexandrinus is implied by the range but not stated on the portion read."
+ },
+ {
+  "id": "1Esd|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1John|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Kgs|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Kgs|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Macc|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Macc|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Macc|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Sam|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "1Sam|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Esd|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Esd|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Kgs|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Kgs|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Macc|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Sam|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "2Sam|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "3Macc|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "3Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "4Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Acts|witnesses|13",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bar|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bar|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bel|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bel|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bel|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Bel|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Col|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Dan|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Dan|witnesses|12",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Eccl|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Eccl|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Eccl|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Eph|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ },
+ {
+  "id": "Ezek|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 2; the analyst's share of the shared web-fetch budget (about 20 fetches) was spent on pages covering several items",
+  "correction": null,
+  "note": "Not checked in this round."
+ }
+]

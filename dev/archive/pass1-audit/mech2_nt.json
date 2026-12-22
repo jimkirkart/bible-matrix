@@ -1,0 +1,230 @@
+{
+ "stats": {
+  "Matt": {
+   "verses": 1068,
+   "sbl": 1068,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Mark": {
+   "verses": 673,
+   "sbl": 673,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Luke": {
+   "verses": 1149,
+   "sbl": 1149,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "John": {
+   "verses": 866,
+   "sbl": 866,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Acts": {
+   "verses": 1002,
+   "sbl": 1002,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Rom": {
+   "verses": 430,
+   "sbl": 430,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "1Cor": {
+   "verses": 437,
+   "sbl": 437,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "2Cor": {
+   "verses": 256,
+   "sbl": 256,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Gal": {
+   "verses": 149,
+   "sbl": 149,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Eph": {
+   "verses": 155,
+   "sbl": 155,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Phil": {
+   "verses": 104,
+   "sbl": 104,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Col": {
+   "verses": 95,
+   "sbl": 95,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "1Thess": {
+   "verses": 89,
+   "sbl": 89,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "2Thess": {
+   "verses": 47,
+   "sbl": 47,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "1Tim": {
+   "verses": 113,
+   "sbl": 113,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "2Tim": {
+   "verses": 83,
+   "sbl": 83,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Titus": {
+   "verses": 46,
+   "sbl": 46,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Phlm": {
+   "verses": 25,
+   "sbl": 25,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Heb": {
+   "verses": 303,
+   "sbl": 303,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Jas": {
+   "verses": 108,
+   "sbl": 108,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "1Pet": {
+   "verses": 105,
+   "sbl": 105,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "2Pet": {
+   "verses": 61,
+   "sbl": 61,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "1John": {
+   "verses": 105,
+   "sbl": 105,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "2John": {
+   "verses": 13,
+   "sbl": 13,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "3John": {
+   "verses": 15,
+   "sbl": 15,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Jude": {
+   "verses": 25,
+   "sbl": 25,
+   "mismatch": 0,
+   "missing": 0
+  },
+  "Rev": {
+   "verses": 405,
+   "sbl": 405,
+   "mismatch": 0,
+   "missing": 0
+  }
+ },
+ "out": {
+  "nt_parity": [
+   "Matt 17: SBLGNT 26 / ASV 27",
+   "Matt 18: SBLGNT 34 / ASV 35",
+   "Matt 23: SBLGNT 38 / ASV 39",
+   "Mark 7: SBLGNT 36 / ASV 37",
+   "Mark 9: SBLGNT 48 / ASV 50",
+   "Mark 11: SBLGNT 32 / ASV 33",
+   "Mark 15: SBLGNT 46 / ASV 47",
+   "Luke 17: SBLGNT 36 / ASV 37",
+   "Luke 23: SBLGNT 55 / ASV 56",
+   "John 5: SBLGNT 46 / ASV 47",
+   "John 7: SBLGNT 52 / ASV 53",
+   "John 8: SBLGNT 48 / ASV 59",
+   "Acts 8: SBLGNT 39 / ASV 40",
+   "Acts 15: SBLGNT 40 / ASV 41",
+   "Acts 19: SBLGNT 40 / ASV 41",
+   "Acts 24: SBLGNT 26 / ASV 27",
+   "Acts 28: SBLGNT 30 / ASV 31",
+   "Rom 16: SBLGNT 24 / ASV 27",
+   "2Cor 13: SBLGNT 13 / ASV 14",
+   "3John 1: SBLGNT 15 / ASV 14",
+   "Rev 12: SBLGNT 18 / ASV 17"
+  ],
+  "nt_no_english": [
+   "Rom.16.24",
+   "3John.1.15",
+   "Rev.12.18"
+  ],
+  "asv_verses_not_shown": [
+   "Matt.17.21: ",
+   "Matt.18.11: ",
+   "Matt.23.14: ",
+   "Mark.7.16: ",
+   "Mark.9.44: ",
+   "Mark.9.46: ",
+   "Mark.11.26: ",
+   "Mark.15.28: ",
+   "Luke.17.36: ",
+   "Luke.23.17: ",
+   "John.5.4: ",
+   "John.7.53: [And they went every man unto his own house:",
+   "John.8.1: but Jesus went unto the mount of Olives.",
+   "John.8.2: And early in the morning he came again into the temple, and all the people came ",
+   "John.8.3: And the scribes and the Pharisees bring a woman taken in adultery; and having se",
+   "John.8.4: they say unto him, Teacher, this woman hath been taken in adultery, in the very ",
+   "John.8.5: Now in the law Moses commanded us to stone such: what then sayest thou of her?",
+   "John.8.6: And this they said, trying him, that they might have whereof to accuse him. But ",
+   "John.8.7: But when they continued asking him, he lifted up himself, and said unto them, He",
+   "John.8.8: And again he stooped down, and with his finger wrote on the ground.",
+   "John.8.9: And they, when they heard it, went out one by one, beginning from the eldest, ev",
+   "John.8.10: And Jesus lifted up himself, and said unto her, Woman, where are they? did no ma",
+   "John.8.11: And she said, No man, Lord. And Jesus said, Neither do I condemn thee: go thy wa",
+   "Acts.8.37: ",
+   "Acts.15.34: ",
+   "Acts.19.41: And when he had thus spoken, he dismissed the assembly.",
+   "Acts.24.7: ",
+   "Acts.28.29: ",
+   "Rom.16.25: Now to him that is able to establish you according to my gospel and the preachin",
+   "Rom.16.26: but now is manifested, and by the scriptures of the prophets, according to the c",
+   "Rom.16.27: to the only wise God, through Jesus Christ, to whom be the glory for ever. Amen.",
+   "2Cor.13.14: The grace of the Lord Jesus Christ, and the love of God, and the communion of th"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "unit": "Prov-04",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Prov.25.24a",
+   "ref": "Prov.21.9",
+   "note": "near-verbatim with Prov.21.9 טוֹב לָשֶׁבֶת עַל־פִּנַּת־גָּג מֵאֵשֶׁת מִדְיָנִים וּבֵית חָבֶר (25.24 has שֶׁבֶת and ketiv מדונים)",
+   "reason": "The note said verbatim 'except ketiv', but Prov 21.9 also reads לָשֶׁבֶת where 25.24 has שֶׁבֶת."
+  },
+  {
+   "op": "set",
+   "id": "Prov.26.17a",
+   "field": "ambiguity",
+   "value": "עֹבֵר (26.17) may describe the dog ('a passing dog') or the man who passes by and meddles in a quarrel not his own (JPS 'He that passeth by, and meddleth').",
+   "reason": "The claim attached עֹבֵר to the dog without noting that it can describe the meddler."
+  },
+  {
+   "op": "set",
+   "id": "Prov.27.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse ranks by rhetorical question with no comparative form, as the note itself admits; Prov.31.30a declines a ranking for lack of comparative form, and the same rule applies here."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "חֲכָמִים מְחֻכָּמִים ('wise, made wise') is an intensifier, not a comparison; nothing is set over anything else."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.30.18a",
+   "finding": "נִפְלְאוּ מִמֶּנִּי ('too wonderful for me') is treated as a ranking although nothing is compared.",
+   "reason": "נִפְלְאוּ מִמֶּנִּי is comparative מִן of excess ('beyond me'), the comparative wording the ranking rule admits; it is recorded the same way at Ps.139.1b (פלאיה דַעַת מִמֶּנִּי) and Job.42.1a (נִפְלָאוֹת מִמֶּנִּי)."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.2a",
+   "field": "claim",
+   "value": "Agur says he is more brutish than any man and has not human understanding, that he has not learned wisdom, and that he knows the knowledge of the Holy One (or holy ones; the negation of 30.3a may carry over, 'nor do I know'); he asks who has ascended to heaven and come down, gathered the wind in his fists, wrapped the waters in a garment and established all the ends of the earth, and what his name and his son's name are, if the hearer knows.",
+   "reason": "The claim said Agur 'does not know the knowledge of the Holy One', although 30.3b וְדַעַת קְדֹשִׁים אֵדָע is positive in form; the carry-over of the negation is now disclosed, and the doubled 'Agur states that Agur says' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.2a",
+   "field": "ambiguity",
+   "value": "The answer to the questions and the referent of 'his son' are not given in the text. 30.3b וְדַעַת קְדֹשִׁים אֵדָע is positive in form ('and I know the knowledge of the Holy One'); it may be read with the negation of 30.3a carried over ('nor do I know') or as an ironic or concessive statement.",
+   "reason": "The carry-over of the negation from 30.3a was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.27.14a",
+   "field": "claim",
+   "value": "The proverbs state that blessing one's neighbour with a loud voice early in the morning will be counted a curse to him; a continual dripping on a rainy day and a contentious woman are alike; whoever hides her hides the wind, and his right hand meets oil (27.16, obscure).",
+   "reason": "27.16 צֹפְנֶיהָ צָפַן־רוּחַ וְשֶׁמֶן יְמִינוֹ יִקְרָא is obscure; the claim paraphrased it as 'restraining her' and 'grasping oil' without marking the difficulty."
+  },
+  {
+   "op": "set",
+   "id": "Prov.27.14a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual divergence recorded and unverified at this stage. 27.16 (צֹפְנֶיהָ צָפַן־רוּחַ וְשֶׁמֶן יְמִינוֹ יִקְרָא) is obscure; rendering uncertain."
+   },
+   "reason": "The obscure 27.16 was paraphrased without a flag; the existing flag is kept and the difficulty added."
+  },
+  {
+   "op": "set",
+   "id": "Prov.28.10a",
+   "field": "claim",
+   "value": "The proverbs state that one who leads the upright astray into an evil way falls into his own pit while the blameless inherit good; the rich man is wise in his own eyes but the discerning poor man searches him out; when the righteous exult there is great glory, but when the wicked rise a man is searched for.",
+   "reason": "28.12b has יְחֻפַּשׂ אָדָם ('a man is searched for'); the claim had borrowed 'people hide' from 28.28 (יִסָּתֵר אָדָם)."
+  },
+  {
+   "op": "rmlink",
+   "id": "Prov.29.1a",
+   "ref": "Prov.28.12",
+   "reason": "Prov 28.12 and 29.2 share only the word צַדִּיקִים and the theme of the righteous and the wicked; there is no shared formula, so the link is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Prov.28.27a",
+   "ref": "Prov.29.2",
+   "reason": "Prov 28.28 and 29.2 share only the word צַדִּיקִים and the theme of the wicked rising and the righteous increasing; there is no shared formula, so the link is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Prov.30.21a",
+   "ref": "Prov.19.10",
+   "reason": "The link shares only the word עֶבֶד (verbs differ: יִמְלוֹךְ against מְשֹׁל) and rests on theme, so it is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.29.23a",
+   "ref": "Prov.18.10",
+   "note": "נִשְׂגָּב (18.10, the righteous who runs into the name of YHWH) and יְשֻׂגָּב (29.25, the one who trusts in YHWH): shared root שׂגב",
+   "reason": "The note said Prov 18.10 speaks of 'one trusting YHWH', but 18.10 speaks of the righteous running into YHWH's name; the passages share the root שׂגב only, and the note now quotes both forms."
+  },
+  {
+   "op": "set",
+   "id": "Prov.31.2a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "mother of Lemuel",
+    "mediator": "Lemuel, king (Prov.31.1: 'king of Massa' or 'king; an oracle')"
+   },
+   "reason": "The mediator asserted the reading 'king of Massa', which Prov.31.1a leaves open as an ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Prov.31.2a",
+   "field": "claim",
+   "value": "Lemuel's mother addresses him three times as her son, son of her womb and son of her vows, and tells him not to give his strength to women or his ways to those who destroy kings.",
+   "reason": "The claim repeated itself ('Lemuel's mother instructs that Lemuel's mother addresses him')."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.15a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.17a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.18a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.21a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.29a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.32a",
+   "field": "ambiguity",
+   "value": "Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; Prov.30.10a and 30.11a disclose this, and this entry did not."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.24a",
+   "field": "ambiguity",
+   "value": "'מְחֻכָּמִים' is read as a pual participle ('made wise'), not 'than the wise'; if read 'wiser than the wise' it is a comparative. Whether Agur continues as speaker from 30.10 onward is not stated.",
+   "reason": "Agur is named as speaker although the text does not mark the speaker after 30.9; the disclosure made at Prov.30.10a and 30.11a is added."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.5a",
+   "field": "form",
+   "value": {
+    "label": "reflective speech",
+    "criterion": "statement about God's word followed by a prohibition with a פֶּן motive clause"
+   },
+   "reason": "The form 'numerical saying' with a graded x / x+1 pattern does not fit 30.5-6, which contains no numerical pattern."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.10a",
+   "field": "form",
+   "value": {
+    "label": "admonition",
+    "criterion": "prohibition (אַל) with a פֶּן motive clause"
+   },
+   "reason": "The form 'numerical saying' with a graded x / x+1 pattern does not fit 30.10, which contains no numerical pattern."
+  },
+  {
+   "op": "set",
+   "id": "Prov.30.17a",
+   "field": "form",
+   "value": {
+    "label": "proverb (threat)",
+    "criterion": "subject description followed by a stated consequence"
+   },
+   "reason": "The form 'numerical saying' with a graded x / x+1 pattern does not fit 30.17, which contains no numerical pattern."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.26.17a",
+   "finding": "Unit-wide: empty evaluations on many sayings that plainly evaluate the fool, the sluggard or the wicked.",
+   "reason": "The finding names no entry, and the sentence sayings of Prov 25-29 describe outcomes rather than issue a verdict by a named evaluator in most cases; entries were corrected here only where an example named them. A systematic review of evaluations in this unit would add data no example itemises, so it is left for a separate pass."
+  }
+ ],
+ "unitemised": []
+}

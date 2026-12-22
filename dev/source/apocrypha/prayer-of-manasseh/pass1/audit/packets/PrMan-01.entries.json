@@ -1,0 +1,336 @@
+[
+{
+"id": "PrMan.1.1a",
+"ref": "PrMan.1.1",
+"end": "PrMan.1.4",
+"heb": "Κύριε παντοκράτωρ ἐπουράνιε, ὁ θεὸς τῶν πατέρων ἡμῶν, τοῦ Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ … ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν … ὁ πεδήσας τὴν θάλασσαν τῷ λόγῳ τοῦ προστάγματός σου. ὁ κλείσας τὴν ἄβυσσον καὶ σφραγισάμενος τῷ φοβερῷ καὶ ἐνδόξῳ ὀνόματί σου … ὃν πάντα φρίττει καὶ τρέμει",
+"gloss": "Lord almighty, heavenly, the God of our fathers, of Abraham and Isaac and Jacob … who made the heaven and the earth … who fettered the sea by the word of your command, who shut the abyss and sealed it with your fearful and glorious name … whom all things shudder at and tremble",
+"claim": "The suppliant addresses the Lord as almighty God of the fathers Abraham, Isaac and Jacob and of their righteous seed, maker of heaven and earth, who bound the sea by his command and sealed the abyss with his name, before whose power all things tremble.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "suppliant",
+"of": "seed of Abraham, Isaac and Jacob",
+"ref": "PrMan.1.1",
+"note": "called τοῦ σπέρματος αὐτῶν τοῦ δικαίου, their righteous seed"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "penitential prayer",
+"criterion": "second-person address to God (Κύριε … σύ), confession in first person singular"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"links": [
+{
+"ref": "Exod.3.15",
+"type": "formula",
+"note": "God of the fathers named Abraham, Isaac, Jacob: θεὸς τῶν πατέρων … Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ ~ אלהי אבתיכם אלהי אברהם אלהי יצחק ואלהי יעקב",
+"to": [
+"Exod.3.15a"
+]
+}
+],
+"divergence": "The prayer survives in Greek within the Odes appended to the Psalter (Codex Alexandrinus) and in the Didascalia; no Semitic original is extant (unverified).",
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file.",
+"keyTerms": [
+{
+"lemma": "παντοκράτωρ",
+"gloss": "almighty"
+},
+{
+"lemma": "πεδάω",
+"gloss": "fetter, bind"
+},
+{
+"lemma": "ἄβυσσος",
+"gloss": "abyss"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: PrMan.1.1a -> Exod.3.15: θεὸς τῶν πατέρων",
+"link_words_not_in_target: PrMan.1.1a -> Exod.3.15: Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ"
+]
+},
+{
+"id": "PrMan.1.5a",
+"ref": "PrMan.1.5",
+"end": "PrMan.1.7",
+"heb": "ὅτι ἄστεκτος ἡ μεγαλοπρεπία τῆς δόξης σου, καὶ ἀνυπόστατος ἡ ὀργὴ τῆς ἐπὶ ἁμαρτωλοὺς ἀπειλῆς σου … ἀμέτρητόν τε καὶ ἀνεξιχνίαστον τὸ ἔλεος τῆς ἐπαγγελίας … ὅτι σὺ εἶ Κύριος ὕψιστος, εὔσπλαγχνος, μακρόθυμος, καὶ πολυέλεος, καὶ μετανοῶν ἐπὶ κακίαις ἀνθρώπων",
+"gloss": "for unbearable is the magnificence of your glory, and irresistible the wrath of your threat upon sinners … immeasurable and unsearchable the mercy of the promise … for you are the Lord most high, compassionate, long-suffering and abounding in mercy, and relenting over the evils of men",
+"claim": "The suppliant states that God's glory is unbearable and his threatened wrath on sinners irresistible, yet the mercy of his promise is measureless, because he is the Lord most high, compassionate, long-suffering, rich in mercy and relenting over human evils.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "penitential prayer",
+"criterion": "second-person address to God (Κύριε … σύ), confession in first person singular"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"priority": {
+"kind": "ranking",
+"heb": "Κύριος ὕψιστος",
+"note": "The Lord is called 'most high' (superlative); his mercy is called 'immeasurable', set against his unbearable wrath."
+},
+"links": [
+{
+"ref": "Joel.2.13",
+"type": "formula",
+"note": "ἐλεήμων… μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ ταῖς κακίαις ~ ארך אפים ורב חסד ונחם על הרעה",
+"to": [
+"Joel.2.12a"
+]
+},
+{
+"ref": "Exod.34.6",
+"type": "formula",
+"note": "μακρόθυμος καὶ πολυέλεος ~ ארך אפים ורב חסד",
+"to": [
+"Exod.34.6a"
+]
+}
+],
+"divergence": "PrMan.1.6 ends without a main verb or closing clause in this file ('the mercy of the promise'); other witnesses add 'σου' or continue the sentence (unverified).",
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file.",
+"keyTerms": [
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "μακρόθυμος",
+"gloss": "long-suffering"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "relent, repent"
+},
+{
+"lemma": "ὕψιστος",
+"gloss": "most high"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: PrMan.1.5a -> Joel.2.13: ἐλεήμων",
+"link_words_not_in_target: PrMan.1.5a -> Joel.2.13: μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπ",
+"link_words_not_in_target: PrMan.1.5a -> Exod.34.6: μακρόθυμος καὶ πολυέλεος"
+]
+},
+{
+"id": "PrMan.1.8a",
+"ref": "PrMan.1.8",
+"end": "PrMan.1.8",
+"heb": "Κύριε ὁ θεὸς τῶν δικαίων. οὐκ ἔθου μετάνοιαν δικαίοις, τῷ Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ, τοῖς οὐχ ἡμαρτηκόσιν σοι, ἀλλ᾿ ἔθου μετάνοιαν ἐμοὶ τῷ ἁμαρτωλῷ",
+"gloss": "Lord, the God of the righteous, you did not appoint repentance for the righteous, for Abraham and Isaac and Jacob, who had not sinned against you, but you appointed repentance for me the sinner",
+"claim": "The suppliant declares that God did not appoint repentance for the righteous patriarchs Abraham, Isaac and Jacob, who did not sin against him, but appointed it for him, a sinner.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "suppliant",
+"of": "Abraham, Isaac and Jacob",
+"ref": "PrMan.1.8",
+"note": "righteous, 'who had not sinned against you'"
+},
+{
+"evaluator": "suppliant",
+"of": "himself",
+"ref": "PrMan.1.8",
+"note": "'the sinner'"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "penitential prayer",
+"criterion": "second-person address to God (Κύριε … σύ), confession in first person singular"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file.",
+"keyTerms": [
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+}
+]
+},
+{
+"id": "PrMan.1.9a",
+"ref": "PrMan.1.9",
+"end": "PrMan.1.10",
+"heb": "διότι ἥμαρτον ὑπέρ ἀριθμὸν ψάμμου θαλάσσης … οὐκ εἰμὶ ἄξιος ἀτενίσαι καὶ ἰδεῖν τὸ ὕψος … κατικαμπτόμενος πολλῷ δεσμῷ σιδήρου … διότι παρώργισα τὸν θυμόν σου, καὶ τὸ πονηρὸν ἐνώπιόν σου ἐποίησα, στήσας βδελύγματα καὶ πληθύνας προσοχθίσματα",
+"gloss": "for I have sinned beyond the number of the sand of the sea … I am not worthy to gaze and see the height … bowed down by many a fetter of iron … for I provoked your anger and did evil before you, setting up abominations and multiplying offensive things",
+"claim": "The suppliant confesses sins more than the sand of the sea, declares himself unworthy to look up to heaven, says he is bent under an iron fetter with no relief, because he provoked God's anger by setting up abominations and multiplying offences.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "suppliant",
+"of": "himself",
+"ref": "PrMan.1.9",
+"note": "unworthy (οὐκ εἰμὶ ἄξιος); one who did evil before God"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "penitential prayer",
+"criterion": "second-person address to God (Κύριε … σύ), confession in first person singular"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι παρώργισα τὸν θυμόν σου",
+"gloss": "because I provoked your anger",
+"class": "causal",
+"who": "the suppliant (reason for his bondage)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ὑπέρ ἀριθμὸν ψάμμου θαλάσσης",
+"note": "His sins are said to exceed the number of the sand of the sea."
+},
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file. The 'iron fetter' may be literal or figurative.",
+"flag": {
+"reason": "OCR faults in this file affect the wording: 1.9 'τοὶ οὐρανοί' (for τοῦ οὐρανοῦ), 1.10 'ὑτπὲρ ἁμαρτιίῶν', 'μτοι'; 1.10 'εἰς τὸ ἀνανεῦσαί με' is read as 'so that I cannot lift my head', which presumes a negative lost or implied."
+},
+"keyTerms": [
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+},
+{
+"lemma": "βδέλυγμα",
+"gloss": "abomination"
+},
+{
+"lemma": "προσόχθισμα",
+"gloss": "offence, offensive thing"
+}
+]
+},
+{
+"id": "PrMan.1.11a",
+"ref": "PrMan.1.11",
+"end": "PrMan.1.13",
+"heb": "κλίνω γόνυ καρδίας … ἡμάρτηκα, Κύριε. ἡμάρτηκα, καὶ τὰς ἀνομίας μου ἐγὼ γινώσκω … ἄνες μοι, Κύριε, ἄνες μοι, μὴ συναπολέσῃς με ταῖς ἀνομίαις μου … ὅτι σὺ εἶ, Κύριε, ὁ θεὸς τῶν μετανοούντων",
+"gloss": "I bend the knee of the heart … I have sinned, Lord, I have sinned, and my lawless deeds I myself know … release me, Lord, release me, do not destroy me together with my lawless deeds … for you, Lord, are the God of those who repent",
+"claim": "The suppliant bends 'the knee of the heart', twice confesses his sin, and asks the Lord to release him, not to destroy him with his iniquities nor keep his evils for ever nor condemn him to the lowest parts of the earth, because the Lord is the God of the penitent.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "penitential prayer",
+"criterion": "second-person address to God (Κύριε … σύ), confession in first person singular"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι σὺ εἶ, Κύριε, ὁ θεὸς τῶν μετανοούντων",
+"gloss": "for you, Lord, are the God of those who repent",
+"class": "causal",
+"who": "the suppliant (ground of his request)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐν τοῖς κατωτάτοις τῆς γῆς",
+"note": "Superlative 'the lowest parts of the earth' as place of condemnation."
+},
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file.",
+"keyTerms": [
+{
+"lemma": "ἀνίημι",
+"gloss": "release, forgive"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+}
+]
+},
+{
+"id": "PrMan.1.14a",
+"ref": "PrMan.1.14",
+"end": "PrMan.1.15",
+"heb": "ἐν ἐμοὶ δείξῃς τὴν ἀγαθωσύνην σου· ὅτι ἀνάξιον ὄντα σώσεις με κατὰ τὸ πολὺ ἔλεός σου … αἰνέσω σε διὰ παντὸς ἐν ταῖς ἡμέραις τῆς ζωῆς μου. ὅτι σὲ ὑμνεῖ πᾶσα ἡ δύναμις τῶν οὐρανῶν, καὶ σοῦ ἐστιν ἡ δόξα εἰς τοὺς αἰῶνας. ἀμήν",
+"gloss": "and in me you will show your goodness, for, though I am unworthy, you will save me according to your great mercy … and I will praise you continually all the days of my life; for all the host of the heavens hymns you, and yours is the glory to the ages. Amen",
+"claim": "The suppliant expresses confidence that God will show his goodness in him by saving him though unworthy, vows lifelong praise, and states that all the host of heaven hymns God, whose glory is for ever.",
+"speaker": {
+"type": "human",
+"name": "Manasseh (by the Odes title; unnamed in the text)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "doxology",
+"criterion": "vow of praise and closing doxology with ἀμήν"
+},
+"setting": "Prayer of a penitent king; the text itself names no speaker or occasion (the name Manasseh comes from the collection's title, not from this file).",
+"ambiguity": "The speaker is unnamed in the text; the attribution to Manasseh rests on the title outside this file.",
+"keyTerms": [
+{
+"lemma": "ἀγαθωσύνη",
+"gloss": "goodness"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "αἰνέω",
+"gloss": "praise"
+}
+]
+}
+]

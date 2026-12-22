@@ -1,0 +1,202 @@
+[
+ {
+  "id": "1John|witnesses|10",
+  "outcome": "verified",
+  "link": "https://logoslibrary.org/clement/stromata/215.html",
+  "verified": "fetched; Wilson translation (ANF) of Stromata 2.15",
+  "correction": null,
+  "note": "Stromata 2.15 reads \"John, too, manifestly teaches the differences of sins, in his larger Epistle\", and then cites 1 John 5:16-17, which confirms the entry."
+ },
+ {
+  "id": "1Macc|witnesses|7",
+  "outcome": "verified",
+  "link": "https://bkv.unifr.ch/works/cpl-33/versions/an-answer-to-the-jews/divisions/5",
+  "verified": "fetched; ANF translation of Adversus Judaeos chapter 4 (\"Of the Observance of the Sabbath\") at the BKV library",
+  "correction": null,
+  "note": "Chapter 4 reads \"For in the times of the Maccabees, too, they did bravely in fighting on the sabbaths\", with a footnote to 1 Macc 2:41, which confirms the entry."
+ },
+ {
+  "id": "1Macc|witnesses|2",
+  "outcome": "verified",
+  "link": "https://lexundria.com/j_aj/12.265-12.286/wst",
+  "verified": "fetched; Whiston translation of Antiquities 12.265-286 (opening of the Maccabean narrative only)",
+  "correction": null,
+  "note": "Antiquities 12.265-286 narrates Mattathias at Modin, the sabbath massacre, his rule that \"if there be a necessity, we may fight on Sabbath days\", his death and charge to his sons, and Judas's succession, in the order of 1 Macc 2-3; the continuation through Simon in book 13 was not opened."
+ },
+ {
+  "id": "1Kgs|witnesses|7",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls",
+  "verified": "fetched; reference article (Wikipedia list of Dead Sea Scrolls)",
+  "correction": {
+   "field": "date",
+   "new": "Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates)",
+   "reason": "The list gives 4QKgs (4Q54, 1 Kgs 7:31-41; 8:1-9,16-18) as \"Herodian\", and 5QKgs (5Q2) and 6QpapKgs (6Q4) as \"Hasmonean\"."
+  },
+  "note": "The list records three Qumran manuscripts of Kings, 4QKgs (Herodian), 5QKgs (Hasmonean) and 6QpapKgs (Hasmonean, 94 fragments covering 1 and 2 Kings), so the Herodian copy extends the date range beyond the 1st century BC."
+ },
+ {
+  "id": "2Kgs|witnesses|7",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls",
+  "verified": "fetched; reference article (Wikipedia list of Dead Sea Scrolls)",
+  "correction": {
+   "field": "date",
+   "new": "Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates); of these, only 6QpapKgs preserves text of 2 Kings",
+   "reason": "The list gives 4QKgs as \"Herodian\" with 1 Kings text only, 5QKgs as \"Hasmonean\" with 1 Kgs 1, and 6QpapKgs as \"Hasmonean\" with 1 Kings and 2 Kgs 5:26; 6:32; 7:8-10,20; 8:1-5; 9:1-2; 10:19-21."
+  },
+  "note": "Of the three Qumran Kings manuscripts listed, only 6QpapKgs (Hasmonean) contains 2 Kings, and 4QKgs is dated Herodian rather than 2nd-1st century BC."
+ },
+ {
+  "id": "1Kgs|witnesses|6",
+  "outcome": "verified",
+  "link": "https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db",
+  "verified": "fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition",
+  "correction": null,
+  "note": "Joosten's abstract describes \"the 'miscellanies' appended to 3 Rgs (1 Kgs) 2:35, 46 in the Septuagint\" as missing in all other witnesses, and the 1 Kings 12 article states that Codex Vaticanus has \"an addition before verse 25, numbered as 24a to 24z\" on Jeroboam; the translation date remains unverified."
+ },
+ {
+  "id": "2Kgs|witnesses|6",
+  "outcome": "verified",
+  "link": "https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db",
+  "verified": "fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition",
+  "correction": null,
+  "note": "Joosten's abstract describes \"the 'miscellanies' appended to 3 Rgs (1 Kgs) 2:35, 46 in the Septuagint\" as missing in all other witnesses, and the 1 Kings 12 article states that Codex Vaticanus has \"an addition before verse 25, numbered as 24a to 24z\" on Jeroboam; the translation date remains unverified."
+ },
+ {
+  "id": "3Macc|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://muse.jhu.edu/article/363498",
+  "verified": "fetched; Project MUSE article page",
+  "correction": {
+   "field": "holders",
+   "new": "U. Rappaport, '3 Maccabees and the Jews of Egypt', Jewish Quarterly Review 99.4 (Fall 2009) 551-557 (review essay of N. C. Croy, 3 Maccabees, and J. Mélèze Modrzejewski)",
+   "reason": "The MUSE page names the author as Uriel Rappaport, in Jewish Quarterly Review 99.4 (2009), pp. 551-557, a review essay on books by N. Clayton Croy and Joseph Mélèze Modrzejewski."
+  },
+  "note": "The page identifies the item as Uriel Rappaport's review essay in JQR 99.4 (2009) on the dating, purpose and Egyptian setting of 3 Maccabees."
+ },
+ {
+  "id": "3Macc|scholarship|2",
+  "outcome": "verified",
+  "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+  "verified": "fetched; Jewish Virtual Library reprint of the Encyclopaedia Judaica (2007) article",
+  "correction": null,
+  "note": "The page, 'Third Book of Maccabees' from the Encyclopaedia Judaica (2007), dates the book \"probably ... from the first century B.C.E.\" and sets it in Egypt under Ptolemy IV Philopator."
+ },
+ {
+  "id": "2Pet|scholarship|0",
+  "outcome": "verified",
+  "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+  "verified": "fetched; Themelios review (by David Wenham) of Bauckham, Word Biblical Commentary: Jude, 2 Peter, replacing the unopenable Logos product page",
+  "correction": null,
+  "note": "The review reports that Bauckham \"agrees with the majority of critical commentators that 2 Peter is a pseudonymous work\" written after Peter's death in the testament genre, and that the author \"used the carefully constructed letter of Jude\", which confirms the entry's position."
+ },
+ {
+  "id": "Acts|witnesses|13",
+  "outcome": "corrected",
+  "link": "https://www.newadvent.org/fathers/03125.htm",
+  "verified": "fetched; ANF translation of Against Marcion Book V (chapters 1-2 read; Prescription 22-23 not opened)",
+  "correction": {
+   "field": "states",
+   "new": "Tertullian defends the Acts of the Apostles as a genuine and authoritative document against Marcion (Against Marcion 5.1-2: \"The Acts of the Apostles Shown to Be Genuine\"); these chapters do not name Luke as its author.",
+   "reason": "Chapter 2 is headed \"The Acts of the Apostles Shown to Be Genuine Against Marcion\" and says \"since the Acts of the Apostles thus agree with Paul, it becomes apparent why you reject them\", but chapters 1-2 do not attribute Acts to Luke."
+  },
+  "note": "Against Marcion 5.1-2 treats the Acts of the Apostles as authoritative and genuine against Marcion, but the attribution to Luke reported by the auditor is not in these chapters and remains unverified."
+ },
+ {
+  "id": "Amos|scholarship|0",
+  "outcome": "verified",
+  "link": "https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1979-2/1979-2-20.pdf",
+  "verified": "fetched; review by W. H. Shea in Andrews University Seminary Studies (1979) of H. W. Wolff, Joel and Amos (Hermeneia; Philadelphia: Fortress, 1977)",
+  "correction": null,
+  "note": "The review states that \"Wolff sees this as the end product of a long history of literary growth\" and that he separates the final promise to Israel from the rest of the book, which supports the entry in general terms; the review does not itemise the Deuteronomistic or oracle-against-the-nations additions."
+ },
+ {
+  "id": "Amos|scholarship|1",
+  "outcome": "verified",
+  "link": "https://search.ub.tum.de/vufind/Record/DE-604.BV004657137",
+  "verified": "fetched; library catalogue record (TUM) confirming S. M. Paul's commentary only",
+  "correction": null,
+  "note": "The catalogue confirms Shalom M. Paul, Amos: A Commentary on the Book of Amos (Hermeneia; Minneapolis: Fortress, 1991); it does not state his position, and the Andersen and Freedman Anchor Bible volume was not checked."
+ },
+ {
+  "id": "3Macc|scholarship|3",
+  "outcome": "verified",
+  "link": "https://libcat.library.tamu.edu/Record/in00002105908/Description",
+  "verified": "fetched; library catalogue record (Texas A&M) confirming Croy's commentary only",
+  "correction": null,
+  "note": "The catalogue confirms N. Clayton Croy, 3 Maccabees (Septuagint Commentary Series; Leiden and Boston: Brill, 2006); H. Anderson's contribution to OTP vol. 2 was not checked, and no dating position is recorded."
+ },
+ {
+  "id": "2Esd|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: chapter-level text of Stromata 3.16 not located within budget",
+  "correction": null,
+  "note": "Round 4 searched for a chapter-level page; ellopos.net Stromata III page 70 (https://www.ellopos.net/Elpenor/greek-texts/fathers/clement-alexandria/stromata-3.asp?pg=70) was opened but does not contain the Esdras citation, and bkv.unifr.ch division 65 proved to be the 'Elucidations' notes rather than the text; the EWTN Books III-V text (https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362) remains unopened."
+ },
+ {
+  "id": "2Macc|witnesses|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: chapter-level text of Stromata 5.14 not located within budget",
+  "correction": null,
+  "note": "Round 4 opened ellopos.net Stromata V page 25 (https://www.ellopos.net/Elpenor/greek-texts/fathers/clement-alexandria/stromata-5.asp?pg=25), which does not reach the passage; a search for the exact phrase returned only the Gutenberg text (https://gutenberg.org/ebooks/73020.txt.utf-8), which a later round could read with a WebFetch offset."
+ },
+ {
+  "id": "4Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: candidate pages not opened or refused",
+  "correction": null,
+  "note": "The Oxford Cult of Saints record E01043 on Oration 15 (portal.sds.ox.ac.uk, item 13803995) was refused by the fetch proxy because its URL is too long; untried candidates from search are https://bkv.unifr.ch/works/cpg-301015/versions/BKV1-59-Rede15/divisions (German BKV translation) and https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html."
+ },
+ {
+  "id": "1Sam|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; a page on the shorter Old Greek of 1 Sam 17-18 and the Kingdoms titling is still needed."
+ },
+ {
+  "id": "2Sam|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; a page on the shorter Old Greek of 1 Sam 17-18 and the Kingdoms titling is still needed (one page would serve 1Sam|witnesses|7 as well)."
+ },
+ {
+  "id": "1Macc|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; a chapter-level text of Hippolytus's Commentary on Daniel is still needed."
+ },
+ {
+  "id": "2Esd|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; a catalogue or reference page for Codex Sangermanensis and the Ambrosian Syriac codex of 4 Ezra is still needed."
+ },
+ {
+  "id": "2Macc|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; the entry names no passages in Cyprian or Hippolytus, so a passage (for example in Cyprian's Exhortation to Martyrdom) must be identified first."
+ },
+ {
+  "id": "3Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not searched in round 4 (fetch budget)",
+  "correction": null,
+  "note": "Not reached in round 4; a reference page on the Syriac (Peshitta) transmission of 3 Maccabees is still needed."
+ }
+]

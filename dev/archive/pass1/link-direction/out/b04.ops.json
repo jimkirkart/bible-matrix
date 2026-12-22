@@ -1,0 +1,1055 @@
+[
+ {
+  "unit": "Gen.49.1a>Num.24.12a>formula",
+  "outcome": "merge confirmed",
+  "from": "Num.24.12a",
+  "to": "Gen.49.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Num 24:14 closes Balaam's offer with the forecast formula בְּאַחֲרִית הַיָּמִים, as Gen 49:1 introduces Jacob's forecast with אֵת אֲשֶׁר־יִקְרָא אֶתְכֶם בְּאַחֲרִית הַיָּמִים. The existing formula link, noted as באחרית הימים introducing a forecast, already records this connection."
+ },
+ {
+  "unit": "Gen.49.1a>Deut.31.27a>formula",
+  "outcome": "confirmed",
+  "from": "Deut.31.27a",
+  "to": "Gen.49.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Deut 31:29 וְקָרָאת אֶתְכֶם הָרָעָה בְּאַחֲרִית הַיָּמִים reproduces the construction of Gen 49:1 אֲשֶׁר־יִקְרָא אֶתְכֶם בְּאַחֲרִית הַיָּמִים, with the verb קרא, the object אֶתְכֶם and the temporal phrase together. The shared triple wording supports the link from the later forecast to Jacob's summons."
+ },
+ {
+  "unit": "Gen.49.1a>Gen.49.28a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.49.28a",
+  "to": "Gen.49.1a",
+  "type": "repetition",
+  "keep_note": "frame closes: וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם",
+  "reason": "Gen 49:28 וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם closes the frame that Gen 49:1-2 opens with Jacob's call to his sons and to יִשְׂרָאֵל אֲבִיכֶם. The existing repetition link captures the frame, but its note lacks the closing wording, which is kept."
+ },
+ {
+  "unit": "Gen.49.3a>1Chr.5.1a>back_reference",
+  "outcome": "confirmed",
+  "from": "1Chr.5.1a",
+  "to": "Gen.49.3a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "1 Chr 5:1 וּבְחַלְּלוֹ יְצוּעֵי אָבִיו explicitly takes up Gen 49:4 אָז חִלַּלְתָּ יְצוּעִי together with Reuben as בְּכוֹר, explaining the loss of the birthright. The Chronicler's wording and explanation show dependence on the Genesis saying."
+ },
+ {
+  "unit": "Gen.49.8a>Num.24.8a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Num.24.8a",
+  "to": "Gen.49.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 24:9 כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ reproduces Gen 49:9 כָּרַע רָבַץ כְּאַרְיֵה וּכְלָבִיא מִי יְקִימֶנּוּ almost word for word. The existing repetition link already records this wording, so nothing is lost."
+ },
+ {
+  "unit": "Gen.49.11a>Zech.9.9a>callback",
+  "outcome": "confirmed",
+  "from": "Zech.9.9a",
+  "to": "Gen.49.11a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Zech 9:9 עַל־חֲמוֹר וְעַל־עַיִר בֶּן־אֲתֹנוֹת takes up the rare pairing of Gen 49:11 עירה with בְּנִי אֲתֹנוֹ in a royal setting that matches the Judah oracle. The collocation of עַיִר with a construct of אָתוֹן is distinctive enough to support the link from the later king oracle to Jacob's saying."
+ },
+ {
+  "unit": "Gen.49.13a>Deut.33.18a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Deut.33.18a",
+  "to": "Gen.49.13a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 49:13 לְחוֹף יַמִּים and Deut 33:19 שֶׁפַע יַמִּים יִינָקוּ share only the association of Zebulun with יַמִּים, in otherwise different wording. These are two tribal sayings drawing on a common tradition about Zebulun, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Gen.49.20a>Deut.33.24a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Deut.33.24a",
+  "to": "Gen.49.20a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 49:20 מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ and Deut 33:24 וְטֹבֵל בַּשֶּׁמֶן רַגְלוֹ share the root שמן applied to Asher, a common motif of fatness in two tribal sayings. The wording otherwise differs, and neither text shows that it draws on the other."
+ },
+ {
+  "unit": "Gen.49.22a>Isa.49.24a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Isa.49.24a",
+  "to": "Gen.49.22a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 49:26 מוֹשִׁיעֵךְ וְגֹאֲלֵךְ אֲבִיר יַעֲקֹב and Gen 49:24 מִידֵי אֲבִיר יַעֲקֹב share the divine title אֲבִיר יַעֲקֹב, but Isaiah uses it as a liturgical epithet without taking up anything else from the Joseph saying. The shared title is a traditional formula, and neither text shows dependence."
+ },
+ {
+  "unit": "Gen.49.22a>Gen.50.15a>repetition",
+  "outcome": "removed",
+  "from": "Gen.50.15a",
+  "to": "Gen.49.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 50:15 לוּ יִשְׂטְמֵנוּ יוֹסֵף and Gen 49:23 וַיִּשְׂטְמֻהוּ בַּעֲלֵי חִצִּים share only the verb שטם, with different subjects and objects: archers hating Joseph in the blessing, and the brothers fearing Joseph's hatred in the narrative. The text draws no connection between the two, so the link rests on common vocabulary alone."
+ },
+ {
+  "unit": "Gen.49.25a>Deut.33.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.33.13a",
+  "to": "Gen.49.25a",
+  "type": "repetition",
+  "keep_note": "מִמֶּגֶד שָׁמַיִם ... וּמִתְּהוֹם רֹבֶצֶת תָּחַת",
+  "reason": "Deut 33:13 מִמֶּגֶד שָׁמַיִם מִטָּל וּמִתְּהוֹם רֹבֶצֶת תָּחַת corresponds to Gen 49:25 בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת, a connection the existing repetition link already records. The existing note gives only the Genesis wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Gen.49.25a>Deut.33.13a>quotation",
+  "outcome": "confirmed",
+  "from": "Deut.33.13a",
+  "to": "Gen.49.25a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Deut 33:16 תָּבוֹאתָה לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו reproduces Gen 49:26 תִּהְיֶין לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו verbatim apart from the verb. The clause closes a Joseph blessing that also repeats the heaven, deep and everlasting-hills sequence of Gen 49:25-26 in the same order, which supports a quotation link from Moses' blessing to Jacob's."
+ },
+ {
+  "unit": "Gen.49.25a>Deut.33.13a>repetition#2",
+  "outcome": "merge confirmed",
+  "from": "Deut.33.13a",
+  "to": "Gen.49.25a",
+  "type": "repetition",
+  "keep_note": "גִּבְעוֹת עוֹלָם",
+  "reason": "Deut 33:15 מִמֶּגֶד גִּבְעוֹת עוֹלָם shares גִּבְעֹת עוֹלָם with Gen 49:26, within the same Joseph blessing that the existing repetition and quotation links already connect. The existing notes do not mention this phrase, so it is kept."
+ },
+ {
+  "unit": "Gen.49.28a>Deut.33.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Deut.33.1a",
+  "to": "Gen.49.28a",
+  "type": "formula",
+  "keep_note": "וְזֹאת הַבְּרָכָה אֲשֶׁר בֵּרַךְ ... אֶת־בְּנֵי יִשְׂרָאֵל",
+  "reason": "Deut 33:1 וְזֹאת הַבְּרָכָה אֲשֶׁר בֵּרַךְ מֹשֶׁה ... אֶת־בְּנֵי יִשְׂרָאֵל matches the frame of Gen 49:28 וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם וַיְבָרֶךְ אוֹתָם, which the existing formula link records. The existing note gives only the Genesis wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Gen.50.22a>Num.26.28a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Num.26.28a",
+  "to": "Gen.50.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 26:29 בְּנֵי מְנַשֶּׁה לְמָכִיר and Gen 50:23 בְּנֵי מָכִיר בֶּן־מְנַשֶּׁה share only the genealogical datum that Machir is Manasseh's son. The same datum is stated in two settings, a census and a death notice, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Gen.50.24a>Exod.13.19a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Exod.13.19a",
+  "to": "Gen.50.24a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Exod 13:19 cites Joseph's adjuration in nearly the words of Gen 50:25, פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם וְהַעֲלִיתֶם אֶת־עַצְמֹתַי מִזֶּה, adding only אִתְּכֶם, and introduces it with הַשְׁבֵּעַ הִשְׁבִּיעַ. The existing quotation link already records the near-verbatim wording."
+ },
+ {
+  "unit": "Gen.50.24a>Josh.24.32a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Josh.24.32a",
+  "to": "Gen.50.24a",
+  "type": "fulfillment",
+  "keep_note": "וְאֶת־עַצְמוֹת יוֹסֵף ... קָבְרוּ בִשְׁכֶם",
+  "reason": "Josh 24:32 וְאֶת־עַצְמוֹת יוֹסֵף אֲשֶׁר־הֶעֱלוּ בְנֵי־יִשְׂרָאֵל מִמִּצְרַיִם reports the fulfilment of Joseph's oath in Gen 50:25 וְהַעֲלִתֶם אֶת־עַצְמֹתַי, which the existing fulfillment link records. The existing note gives only the oath wording, so the Joshua wording is kept."
+ },
+ {
+  "unit": "Gen.50.24a>Exod.3.16a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.3.16a",
+  "to": "Gen.50.24a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 3:16-17 פָּקֹד פָּקַדְתִּי אֶתְכֶם ... אַעֲלֶה אֶתְכֶם, spoken in the name of אֱלֹהֵי אַבְרָהָם יִצְחָק וְיַעֲקֹב, answers Joseph's promise in Gen 50:24 פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם with the same paired verbs. The combination of the infinitive-absolute construction of פקד with עלה and the patriarchal triad supports the link to Joseph's words."
+ },
+ {
+  "unit": "Gen.50.24a>Deut.34.1a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Deut.34.1a",
+  "to": "Gen.50.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Deut 34:4 הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב and Gen 50:24 הָאָרֶץ אֲשֶׁר נִשְׁבַּע לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב share the stock formula of the land sworn to the patriarchs, which recurs throughout the Pentateuch. Nothing in Deut 34 takes up Joseph's speech in particular, so the link is a parallel without direction."
+ },
+ {
+  "unit": "Gen.50.26a>Josh.24.29a>repetition",
+  "outcome": "confirmed",
+  "from": "Josh.24.29a",
+  "to": "Gen.50.26a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Josh 24:29 וַיָּמָת יְהוֹשֻׁעַ ... בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים repeats the death notice of Gen 50:26 וַיָּמָת יוֹסֵף בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים, and Josh 24:32 then narrates the burial of עַצְמוֹת יוֹסֵף. The Joshua passage itself sets the two deaths side by side, which supports a link from Joshua's death notice back to Joseph's."
+ },
+ {
+  "unit": "Exod.2.21a>Exod.18.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.18.1a",
+  "to": "Exod.2.21a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 18:3 repeats verbatim the naming formula of Exod 2:22, גֵּרְשֹׁם כִּי אָמַר גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה. The existing repetition link carries the same wording, so nothing is lost."
+ },
+ {
+  "unit": "Exod.2.23a>Exod.6.4a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.6.4a",
+  "to": "Exod.2.23a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 6:5 שָׁמַעְתִּי אֶת־נַאֲקַת ... וָאֶזְכֹּר אֶת־בְּרִיתִי restates in divine first person the narrator's report in Exod 2:24 וַיִּשְׁמַע אֱלֹהִים אֶת־נַאֲקָתָם וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ. The existing repetition link quotes both forms already."
+ },
+ {
+  "unit": "Exod.2.23a>Lev.26.40a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Lev.26.40a",
+  "to": "Exod.2.23a",
+  "type": "repetition",
+  "keep_note": "וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב … יִצְחָק … אַבְרָהָם אֶזְכֹּר",
+  "reason": "Lev 26:42 וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב ... יִצְחָק ... אַבְרָהָם אֶזְכֹּר takes up, in reversed order, Exod 2:24 וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ אֶת־אַבְרָהָם אֶת־יִצְחָק וְאֶת־יַעֲקֹב, which the existing repetition link records. The existing note gives only the Exodus wording, so the Leviticus form is kept."
+ },
+ {
+  "unit": "Exod.3.4a>Josh.5.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Josh.5.13a",
+  "to": "Exod.3.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Josh 5:15 שַׁל־נַעַלְךָ מֵעַל רַגְלֶךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עֹמֵד עָלָיו קֹדֶשׁ הוּא reproduces Exod 3:5 almost verbatim, casting Joshua's encounter on Moses' at the bush. The existing repetition link records the same wording."
+ },
+ {
+  "unit": "Exod.3.7a>Exod.3.16a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.3.16a",
+  "to": "Exod.3.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 3:17 אַעֲלֶה אֶתְכֶם מֵעֳנִי מִצְרַיִם אֶל־אֶרֶץ הַכְּנַעֲנִי ... אֶל־אֶרֶץ זָבַת חָלָב וּדְבָשׁ repeats, in the message Moses is to carry to the elders, the wording of Exod 3:7-8 עֳנִי עַמִּי ... וּלְהַעֲלֹתוֹ ... אֶל־אֶרֶץ זָבַת חָלָב וּדְבָשׁ with the same six-people list. The later instruction restates the earlier declaration within the same speech."
+ },
+ {
+  "unit": "Exod.3.12a>Exod.3.13a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.3.13a",
+  "to": "Exod.3.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 3:14 אֶהְיֶה אֲשֶׁר אֶהְיֶה ... אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם takes up the promise of Exod 3:12 כִּי־אֶהְיֶה עִמָּךְ together with the sending formula אָנֹכִי שְׁלַחְתִּיךָ. The name given in answer to Moses' question plays on the first-person אֶהְיֶה of the preceding assurance in the same dialogue."
+ },
+ {
+  "unit": "Exod.3.16a>Exod.4.29a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.4.29a",
+  "to": "Exod.3.16a",
+  "type": "fulfillment",
+  "keep_note": "כִּי־פָקַד יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל",
+  "reason": "Exod 4:31 וַיִּשְׁמְעוּ כִּי־פָקַד יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל reports the elders hearing the message of Exod 3:16 פָּקֹד פָּקַדְתִּי אֶתְכֶם, as the existing fulfillment link records. The existing note does not give the wording of Exod 4:31, so it is kept."
+ },
+ {
+  "unit": "Exod.3.18a>Exod.5.3a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.5.3a",
+  "to": "Exod.3.18a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 5:3 אֱלֹהֵי הָעִבְרִים נִקְרָא עָלֵינוּ נֵלֲכָה נָּא דֶּרֶךְ שְׁלֹשֶׁת יָמִים בַּמִּדְבָּר וְנִזְבְּחָה carries out nearly verbatim the speech prescribed in Exod 3:18. The existing repetition link records the same near-verbatim wording."
+ },
+ {
+  "unit": "Exod.3.21a>Exod.12.33a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.12.33a",
+  "to": "Exod.3.21a",
+  "type": "fulfillment",
+  "keep_note": "נָתַן אֶת־חֵן הָעָם בְּעֵינֵי מִצְרַיִם",
+  "reason": "Exod 12:36 וַיהוָה נָתַן אֶת־חֵן הָעָם בְּעֵינֵי מִצְרַיִם ... וַיְנַצְּלוּ אֶת־מִצְרָיִם fulfils Exod 3:21-22 וְנָתַתִּי אֶת־חֵן הָעָם־הַזֶּה בְּעֵינֵי מִצְרָיִם ... וְנִצַּלְתֶּם אֶת־מִצְרָיִם. The existing fulfillment link notes only the plundering clause, so the favour clause is kept."
+ },
+ {
+  "unit": "Exod.3.21a>Exod.11.3a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.11.3a",
+  "to": "Exod.3.21a",
+  "type": "fulfillment",
+  "keep_note": "וַיִּתֵּן יְהוָה אֶת־חֵן הָעָם בְּעֵינֵי מִצְרָיִם",
+  "reason": "Exod 11:3 וַיִּתֵּן יְהוָה אֶת־חֵן הָעָם בְּעֵינֵי מִצְרָיִם reports the fulfilment of Exod 3:21 וְנָתַתִּי אֶת־חֵן הָעָם־הַזֶּה בְּעֵינֵי מִצְרָיִם, as the existing fulfillment link records. The existing note gives only the promise, so the wording of the fulfilment is kept."
+ },
+ {
+  "unit": "Exod.4.6a>Exod.7.19a>callback",
+  "outcome": "confirmed",
+  "from": "Exod.7.19a",
+  "to": "Exod.4.6a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 7:19 עַל־מֵימֵי מִצְרַיִם ... וְיִהְיוּ־דָם carries out on all of Egypt's waters the sign announced in Exod 4:9 מִמֵּימֵי הַיְאֹר ... וְהָיוּ לְדָם בַּיַּבָּשֶׁת. Within the same narrative the first plague takes up the third sign of water turned to blood, which supports the callback from the later passage."
+ },
+ {
+  "unit": "Exod.4.14a>Exod.7.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.7.1a",
+  "to": "Exod.4.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 7:1 נְתַתִּיךָ אֱלֹהִים לְפַרְעֹה וְאַהֲרֹן אָחִיךָ יִהְיֶה נְבִיאֶךָ restates Exod 4:16 הוּא יִהְיֶה־לְּךָ לְפֶה וְאַתָּה תִּהְיֶה־לּוֹ לֵאלֹהִים. The existing repetition link records the same pairing of Moses as אֱלֹהִים with Aaron as his mouth or prophet."
+ },
+ {
+  "unit": "Exod.4.21a>Exod.9.12a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.9.12a",
+  "to": "Exod.4.21a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 9:12 וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה ... כַּאֲשֶׁר דִּבֶּר יְהוָה אֶל־מֹשֶׁה explicitly marks the fulfilment of Exod 4:21 וַאֲנִי אֲחַזֵּק אֶת־לִבּוֹ. The existing fulfillment link already quotes both forms."
+ },
+ {
+  "unit": "Exod.4.22a>Exod.12.29a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Exod.12.29a",
+  "to": "Exod.4.22a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 12:29 וַיהוָה הִכָּה כָל־בְּכוֹר ... מִבְּכֹר פַּרְעֹה carries out the threat of Exod 4:23 הִנֵּה אָנֹכִי הֹרֵג אֶת־בִּנְךָ בְּכֹרֶךָ. The death of Pharaoh's firstborn is the event announced in the earlier passage."
+ },
+ {
+  "unit": "Exod.5.2a>Exod.7.17a>callback",
+  "outcome": "merge confirmed",
+  "from": "Exod.7.17a",
+  "to": "Exod.5.2a",
+  "type": "callback",
+  "keep_note": "בְּזֹאת תֵּדַע כִּי אֲנִי יְהוָה",
+  "reason": "Exod 7:17 בְּזֹאת תֵּדַע כִּי אֲנִי יְהוָה answers Pharaoh's words in Exod 5:2 לֹא יָדַעְתִּי אֶת־יְהוָה, as the existing callback link records. The existing note gives only Pharaoh's words, so the wording of the answer is kept."
+ },
+ {
+  "unit": "Exod.6.1a>Exod.12.33a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Exod.12.33a",
+  "to": "Exod.6.1a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 12:33 וַתֶּחֱזַק מִצְרַיִם עַל־הָעָם לְמַהֵר לְשַׁלְּחָם מִן־הָאָרֶץ realises the announcement of Exod 6:1 כִּי בְיָד חֲזָקָה יְשַׁלְּחֵם ... מֵאַרְצוֹ, sharing the verb שלח, the root חזק and the expulsion from the land. The narrative report takes up the earlier prediction."
+ },
+ {
+  "unit": "Exod.6.1a>Exod.11.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.11.1a",
+  "to": "Exod.6.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 11:1 יְשַׁלַּח אֶתְכֶם ... גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה repeats the paired verbs of Exod 6:1 יְשַׁלְּחֵם ... יְגָרְשֵׁם. The existing repetition link records the same wording."
+ },
+ {
+  "unit": "Exod.6.6a>Lev.26.9a>formula",
+  "outcome": "merge confirmed",
+  "from": "Lev.26.9a",
+  "to": "Exod.6.6a",
+  "type": "formula",
+  "keep_note": "וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ־לִי לְעָם",
+  "reason": "Lev 26:12 וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ־לִי לְעָם, followed in 26:13 by אֲשֶׁר הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם, shares the covenant formula of Exod 6:7 with the exodus clause. The existing formula link records this connection with the Exodus wording only, so the Leviticus form is kept."
+ },
+ {
+  "unit": "Exod.6.14a>Num.3.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Num.3.17a",
+  "to": "Exod.6.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 3:17-20 lists בְנֵי־לֵוִי ... גֵּרְשׁוֹן וּקְהָת וּמְרָרִי with Libni and Shimei, Amram, Izhar, Hebron and Uzziel, Mahli and Mushi, as Exod 6:16-19 does. The existing repetition link already records the same names and clans."
+ },
+ {
+  "unit": "Exod.7.3a>Exod.14.1a>formula",
+  "outcome": "confirmed",
+  "from": "Exod.14.1a",
+  "to": "Exod.7.3a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 14:4 וְחִזַּקְתִּי אֶת־לֵב־פַּרְעֹה ... וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה takes up the programme of Exod 7:3-5 וַאֲנִי אַקְשֶׁה אֶת־לֵב פַּרְעֹה ... וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה, pairing the hardening with the recognition formula. Within the same narrative the sea episode carries the announced purpose to its completion."
+ },
+ {
+  "unit": "Exod.8.5a>Exod.9.13a>formula",
+  "outcome": "confirmed",
+  "from": "Exod.9.13a",
+  "to": "Exod.8.5a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 9:14 בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ repeats, now in YHWH's own voice, Moses' statement in Exod 8:6 לְמַעַן תֵּדַע כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ. Within the plague sequence the later declaration escalates the earlier one, addressed to the same Pharaoh."
+ },
+ {
+  "unit": "Exod.8.14a>Exod.31.18a>callback",
+  "outcome": "merge confirmed",
+  "from": "Exod.31.18a",
+  "to": "Exod.8.14a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 31:18 כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים shares the rare phrase אֶצְבַּע אֱלֹהִים with the magicians' confession in Exod 8:15. The existing callback link records this phrase, so nothing is lost."
+ },
+ {
+  "unit": "Exod.9.16b>Exod.10.2a>callback",
+  "outcome": "confirmed",
+  "from": "Exod.10.2a",
+  "to": "Exod.9.16b",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 10:2 וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ takes up Exod 9:16 וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ in the next divine speech, with the same purpose clause and verb ספר. The recounting of YHWH's deeds is extended from all the earth to Israel's own children."
+ },
+ {
+  "unit": "Exod.9.29a>Ps.24.1a>repetition",
+  "outcome": "removed",
+  "from": "Ps.24.1a",
+  "to": "Exod.9.29a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps.24.1a is the superscription לְדָוִד מִזְמוֹר, which shares no wording with Exod 9:29; the phrase לַיהוָה הָאָרֶץ belongs to Ps.24.1b. The same pair is already linked from Ps.24.1b, so this link to the superscription is spurious."
+ },
+ {
+  "unit": "Exod.9.29a>Ps.24.1b>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.24.1b",
+  "to": "Exod.9.29a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 24:1 לַיהוָה הָאָרֶץ וּמְלוֹאָהּ and Exod 9:29 כִּי לַיהוָה הָאָרֶץ share a short confession of YHWH's ownership of the earth. The psalm grounds it in creation, not in the plague narrative, so the texts show a common formula rather than dependence."
+ },
+ {
+  "unit": "Exod.10.2a>Exod.13.8a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Exod.13.8a",
+  "to": "Exod.10.2a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 13:8 וְהִגַּדְתָּ לְבִנְךָ and Exod 10:2 תְּסַפֵּר בְּאָזְנֵי בִנְךָ share the motif of telling one's son what YHWH did in Egypt, with different verbs. The instruction to children recurs as a catechetical motif, and neither text shows that it takes up the other."
+ },
+ {
+  "unit": "Exod.10.12a>Joel.2.1a>formula",
+  "outcome": "confirmed",
+  "from": "Joel.2.1a",
+  "to": "Exod.10.12a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Joel 2:2 כָּמֹהוּ לֹא נִהְיָה מִן־הָעוֹלָם וְאַחֲרָיו לֹא יוֹסֵף takes up the incomparability formula of the locust plague in Exod 10:14 לֹא־הָיָה כֵן אַרְבֶּה כָּמֹהוּ וְאַחֲרָיו לֹא יִהְיֶה־כֵּן, together with darkness (יוֹם חֹשֶׁךְ; cf. וַתֶּחְשַׁךְ הָאָרֶץ, Exod 10:15). Joel's locust-army oracle applies the Egyptian plague's language to the day of YHWH."
+ },
+ {
+  "unit": "Exod.11.4a>Exod.12.29a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.12.29a",
+  "to": "Exod.11.4a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 12:29-30 מִבְּכֹר פַּרְעֹה הַיֹּשֵׁב עַל־כִּסְאוֹ ... וַתְּהִי צְעָקָה גְדֹלָה fulfils the announcement of Exod 11:5-6 in nearly the same words. The two existing fulfillment links already record both phrases."
+ },
+ {
+  "unit": "Exod.12.12a>Num.33.3a>repetition",
+  "outcome": "confirmed",
+  "from": "Num.33.3a",
+  "to": "Exod.12.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 33:4 אֵת אֲשֶׁר הִכָּה יְהוָה בָּהֶם כָּל־בְּכוֹר וּבֵאלֹהֵיהֶם עָשָׂה יְהוָה שְׁפָטִים reports as accomplished the announcement of Exod 12:12 וְהִכֵּיתִי כָל־בְּכוֹר ... וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים. The rare phrase of judgments on the gods together with the firstborn supports the link."
+ },
+ {
+  "unit": "Exod.12.12a>Exod.12.21a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.12.21a",
+  "to": "Exod.12.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 12:23 וְעָבַר יְהוָה לִנְגֹּף אֶת־מִצְרַיִם וְרָאָה אֶת־הַדָּם ... וּפָסַח יְהוָה עַל־הַפֶּתַח relays to the elders the divine words of Exod 12:12-13 וְעָבַרְתִּי ... וְרָאִיתִי אֶת־הַדָּם וּפָסַחְתִּי עֲלֵכֶם. Moses' instruction repeats the earlier speech in the third person."
+ },
+ {
+  "unit": "Exod.12.24a>Exod.13.14a>formula",
+  "outcome": "merge confirmed",
+  "from": "Exod.13.14a",
+  "to": "Exod.12.24a",
+  "type": "formula",
+  "keep_note": "וְהָיָה כִּי־יִשְׁאָלְךָ בִנְךָ ... וְאָמַרְתָּ",
+  "reason": "Exod 13:14 וְהָיָה כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר מַה־זֹּאת וְאָמַרְתָּ follows the pattern of Exod 12:26-27 וְהָיָה כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם מָה ... וַאֲמַרְתֶּם. The existing formula link records the question and answer without wording, so the wording is kept."
+ },
+ {
+  "unit": "Exod.12.24a>Deut.6.20a>formula",
+  "outcome": "merge confirmed",
+  "from": "Deut.6.20a",
+  "to": "Exod.12.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Deut 6:20-21 כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר מָה ... וְאָמַרְתָּ לְבִנְךָ shares the children's question formula with Exod 12:26-27 כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם מָה ... וַאֲמַרְתֶּם. The existing formula link quotes both forms already."
+ },
+ {
+  "unit": "Exod.12.37a>Num.11.21a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Num.11.21a",
+  "to": "Exod.12.37a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 11:21 שֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי הָעָם repeats the figure of Exod 12:37 כְּשֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי. The existing repetition link records the same phrase."
+ },
+ {
+  "unit": "Exod.12.46a>Num.9.9a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Num.9.9a",
+  "to": "Exod.12.46a",
+  "type": "repetition",
+  "keep_note": "וְעֶצֶם לֹא יִשְׁבְּרוּ־בוֹ",
+  "reason": "Num 9:12 וְעֶצֶם לֹא יִשְׁבְּרוּ־בוֹ כְּכָל־חֻקַּת הַפֶּסַח applies to the second Passover the rule of Exod 12:46 וְעֶצֶם לֹא תִשְׁבְּרוּ־בוֹ, explicitly referring to the existing statute. The existing link gives the Exodus form only, so the Numbers form is kept."
+ },
+ {
+  "unit": "Exod.12.48a>Num.15.13a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Num.15.13a",
+  "to": "Exod.12.48a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 15:15-16 חֻקָּה אַחַת ... תּוֹרָה אַחַת וּמִשְׁפָּט אֶחָד יִהְיֶה לָכֶם וְלַגֵּר הַגָּר אִתְּכֶם and Exod 12:49 תּוֹרָה אַחַת יִהְיֶה לָאֶזְרָח וְלַגֵּר הַגָּר בְּתוֹכְכֶם state the same principle of one law for native and sojourner. The principle is applied in two different settings, offerings and the Passover, and neither text refers to the other."
+ },
+ {
+  "unit": "Exod.13.3a>Exod.20.2a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Exod.20.2a",
+  "to": "Exod.13.3a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 20:2 הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים and Exod 13:3 יְצָאתֶם מִמִּצְרַיִם מִבֵּית עֲבָדִים share the stock exodus formula with מִבֵּית עֲבָדִים, which recurs throughout the Pentateuch. The Decalogue prologue does not take up Moses' Passover speech in particular."
+ },
+ {
+  "unit": "Exod.13.9a>Deut.6.6a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Deut.6.6a",
+  "to": "Exod.13.9a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 6:8 וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ and Exod 13:9 וְהָיָה לְךָ לְאוֹת עַל־יָדְךָ וּלְזִכָּרוֹן בֵּין עֵינֶיךָ share the sign-on-the-hand formula, applied to different objects: the commanded words in Deuteronomy and the festival in Exodus. Neither text marks the other as its source, so the link is kept as a parallel without direction."
+ },
+ {
+  "unit": "Exod.13.9a>Exod.13.14a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.13.14a",
+  "to": "Exod.13.9a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 13:16 וְהָיָה לְאוֹת עַל־יָדְכָה וּלְטוֹטָפֹת בֵּין עֵינֶיךָ כִּי בְּחֹזֶק יָד הוֹצִיאָנוּ יְהוָה מִמִּצְרָיִם repeats, for the firstborn law, the closing formula of Exod 13:9 לְאוֹת עַל־יָדְךָ וּלְזִכָּרוֹן בֵּין עֵינֶיךָ ... כִּי בְּיָד חֲזָקָה הוֹצִאֲךָ. Within the same speech the second instruction echoes the first as a refrain."
+ },
+ {
+  "unit": "Exod.13.11a>Exod.34.19a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.34.19a",
+  "to": "Exod.13.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 34:20 וּפֶטֶר חֲמוֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ repeats verbatim the law of Exod 13:13. The existing repetition link carries the same wording."
+ },
+ {
+  "unit": "Exod.13.14a>Deut.6.6a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Deut.6.6a",
+  "to": "Exod.13.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 6:8 וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ and Exod 13:16 וּלְטוֹטָפֹת בֵּין עֵינֶיךָ share the frontlets formula, but Deuteronomy applies it to the commanded words and Exodus to the redemption of the firstborn. Neither text marks the other as its source, so the link is kept as a parallel without direction."
+ },
+ {
+  "unit": "Exod.14.13a>Exod.14.23a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Exod.14.23a",
+  "to": "Exod.14.13a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "The Egyptians' cry in Exod 14:25 כִּי יְהוָה נִלְחָם לָהֶם בְּמִצְרָיִם answers Moses' promise in Exod 14:14 יְהוָה יִלָּחֵם לָכֶם. The existing fulfillment link already quotes both forms."
+ },
+ {
+  "unit": "Exod.14.29a>Num.12.4a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Num.12.4a",
+  "to": "Exod.14.29a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Num 12:7 עַבְדִּי מֹשֶׁה ... נֶאֱמָן הוּא and Exod 14:31 וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ share the title of Moses as YHWH's servant, a recurrent designation, and the root אמן in different senses. Neither passage shows that it takes up the other."
+ },
+ {
+  "unit": "Exod.15.1a>Exod.15.20a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.15.20a",
+  "to": "Exod.15.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 15:21 וַתַּעַן לָהֶם מִרְיָם שִׁירוּ לַיהוָה כִּי־גָאֹה גָּאָה סוּס וְרֹכְבוֹ רָמָה בַיָּם repeats the opening line of the song in Exod 15:1 with the imperative שִׁירוּ for אָשִׁירָה. The narrative presents Miriam's refrain as a response to the song already sung."
+ },
+ {
+  "unit": "Exod.15.2a>Ps.118.10a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.118.10a",
+  "to": "Exod.15.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 118:14 עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה reproduces Exod 15:2 verbatim. The existing repetition link records the same verbatim wording."
+ },
+ {
+  "unit": "Exod.15.2a>Isa.12.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.12.1a",
+  "to": "Exod.15.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 12:2 כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי־לִי לִישׁוּעָה reproduces Exod 15:2 עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה with only יְהוָה added. The song is set for בַּיּוֹם הַהוּא after Isa 11:16 has recalled בְּיוֹם עֲלֹתוֹ מֵאֶרֶץ מִצְרָיִם, so Isaiah draws on the Song of the Sea."
+ },
+ {
+  "unit": "Exod.15.11a>Ps.86.8a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.86.8a",
+  "to": "Exod.15.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 86:8-10 אֵין־כָּמוֹךָ בָאֱלֹהִים ... וְעֹשֵׂה נִפְלָאוֹת and Exod 15:11 מִי־כָמֹכָה בָּאֵלִם ... עֹשֵׂה פֶלֶא share the liturgical formula of YHWH's incomparability among the gods and his wonders. The formula is common in hymnic speech, and the psalm does not take up the setting of the Song of the Sea."
+ },
+ {
+  "unit": "Exod.15.14a>Josh.2.8a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Josh.2.8a",
+  "to": "Exod.15.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Josh 2:9 וְכִי־נָפְלָה אֵימַתְכֶם עָלֵינוּ וְכִי נָמֹגוּ כָּל־יֹשְׁבֵי הָאָרֶץ takes up Exod 15:15-16 נָמֹגוּ כֹּל יֹשְׁבֵי כְנָעַן ... תִּפֹּל עֲלֵיהֶם אֵימָתָה, with Rahab citing the drying of יַם־סוּף. The existing repetition link records both phrases already."
+ },
+ {
+  "unit": "Exod.15.25a>Exod.16.4a>callback",
+  "outcome": "confirmed",
+  "from": "Exod.16.4a",
+  "to": "Exod.15.25a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 16:4 לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא takes up, in the next episode, Exod 15:25 שָׂם לוֹ חֹק וּמִשְׁפָּט וְשָׁם נִסָּהוּ, again pairing a divine test with a rule to be kept. The manna episode continues the testing begun at Marah."
+ },
+ {
+  "unit": "Exod.16.4a>Deut.8.15a>callback",
+  "outcome": "confirmed",
+  "from": "Deut.8.15a",
+  "to": "Exod.16.4a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 8:16 הַמַּאֲכִלְךָ מָן בַּמִּדְבָּר ... לְמַעַן נַסֹּתֶךָ recalls the manna together with its stated purpose in Exod 16:4 לֶחֶם מִן־הַשָּׁמָיִם ... לְמַעַן אֲנַסֶּנּוּ. Moses' retrospect explicitly looks back on the wilderness feeding and its test."
+ },
+ {
+  "unit": "Exod.16.25a>Exod.20.8a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Exod.20.8a",
+  "to": "Exod.16.25a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 20:9-10 שֵׁשֶׁת יָמִים ... וְיוֹם הַשְּׁבִיעִי שַׁבָּת and Exod 16:26 שֵׁשֶׁת יָמִים ... וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת share the six-and-seventh-day sabbath formula, which recurs in several legal settings. The Decalogue states the law in general terms and does not take up the manna regulation."
+ },
+ {
+  "unit": "Exod.16.31a>Num.11.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Num.11.7a",
+  "to": "Exod.16.31a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 11:7 וְהַמָּן כִּזְרַע־גַּד הוּא repeats the description of the manna in Exod 16:31 וְהוּא כְּזֶרַע גַּד לָבָן. The existing repetition link records the same phrase."
+ },
+ {
+  "unit": "Exod.16.32a>Exod.25.10a>callback",
+  "outcome": "direction restored",
+  "from": "Exod.16.32a",
+  "to": "Exod.25.10a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 16:34 has Aaron place the manna לִפְנֵי הָעֵדֻת, a testimony that the text itself introduces only in Exod 25:16 וְנָתַתָּ אֶל־הָאָרֹן אֵת הָעֵדֻת אֲשֶׁר אֶתֵּן אֵלֶיךָ, still in the future, and places in the ark in Exod 40:20. The manna passage presupposes the ark instructions, so the link should run from Exod 16:32-34 to Exod 25:10-16."
+ },
+ {
+  "unit": "Exod.16.35a>Josh.5.10a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Josh.5.10a",
+  "to": "Exod.16.35a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Josh 5:12 וַיִּשְׁבֹּת הַמָּן ... וַיֹּאכְלוּ מִתְּבוּאַת אֶרֶץ כְּנַעַן reports the end that Exod 16:35 announces, אֶת־הַמָּן אָכְלוּ עַד־בֹּאָם אֶל־קְצֵה אֶרֶץ כְּנָעַן. The cessation of the manna on entry to Canaan answers the earlier notice."
+ },
+ {
+  "unit": "Exod.17.7a>Deut.6.16a>callback",
+  "outcome": "confirmed",
+  "from": "Deut.6.16a",
+  "to": "Exod.17.7a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 6:16 לֹא תְנַסּוּ אֶת־יְהוָה ... כַּאֲשֶׁר נִסִּיתֶם בַּמַּסָּה explicitly refers back to the episode named in Exod 17:7 מַסָּה ... וְעַל נַסֹּתָם אֶת־יְהוָה. The comparative clause with the place-name marks the earlier narrative as its source."
+ },
+ {
+  "unit": "Exod.17.7a>Ps.95.7a>callback",
+  "outcome": "merge confirmed",
+  "from": "Ps.95.7a",
+  "to": "Exod.17.7a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Ps 95:8-9 כִּמְרִיבָה כְּיוֹם מַסָּה בַּמִּדְבָּר אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם recalls the naming in Exod 17:7 מַסָּה וּמְרִיבָה ... נַסֹּתָם אֶת־יְהוָה. The existing callback link records the place-names and the testing."
+ },
+ {
+  "unit": "Exod.17.14a>Deut.25.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.25.17a",
+  "to": "Exod.17.14a",
+  "type": "repetition",
+  "keep_note": "תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם",
+  "reason": "Deut 25:19 תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם turns into a command the divine resolve of Exod 17:14 מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם, introduced by זָכוֹר אֵת אֲשֶׁר־עָשָׂה לְךָ עֲמָלֵק. The existing note gives only the Exodus form, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Exod.18.24a>Deut.1.13a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.1.13a",
+  "to": "Exod.18.24a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 1:15 וָאֶתֵּן אֹתָם רָאשִׁים עֲלֵיכֶם שָׂרֵי אֲלָפִים וְשָׂרֵי מֵאוֹת וְשָׂרֵי חֲמִשִּׁים וְשָׂרֵי עֲשָׂרֹת retells in Moses' voice the appointment of Exod 18:25 וַיִּתֵּן אֹתָם רָאשִׁים עַל־הָעָם שָׂרֵי אֲלָפִים שָׂרֵי מֵאוֹת שָׂרֵי חֲמִשִּׁים וְשָׂרֵי עֲשָׂרֹת. Deuteronomy's retrospect takes up the same event in nearly the same words."
+ },
+ {
+  "unit": "Exod.19.1a>Num.33.5a>repetition",
+  "outcome": "confirmed",
+  "from": "Num.33.5a",
+  "to": "Exod.19.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 33:15 וַיִּסְעוּ מֵרְפִידִם וַיַּחֲנוּ בְּמִדְבַּר סִינָי, within the station list that begins at 33:5, records the stage narrated in Exod 19:2 וַיִּסְעוּ מֵרְפִידִים וַיָּבֹאוּ מִדְבַּר סִינַי וַיַּחֲנוּ בַּמִּדְבָּר. The itinerary summarises the journey already narrated in Exodus."
+ },
+ {
+  "unit": "Exod.19.3a>Deut.32.10a>callback",
+  "outcome": "merge confirmed",
+  "from": "Deut.32.10a",
+  "to": "Exod.19.3a",
+  "type": "callback",
+  "keep_note": "נֶשֶׁר … כְּנָפָיו … יִשָּׂאֵהוּ",
+  "reason": "Deut 32:11 כְּנֶשֶׁר ... יִפְרֹשׂ כְּנָפָיו יִקָּחֵהוּ יִשָּׂאֵהוּ takes up the image of Exod 19:4 וָאֶשָּׂא אֶתְכֶם עַל־כַּנְפֵי נְשָׁרִים, which the existing callback link records. The existing note lacks the shared verb נשא, so the moved note is kept."
+ },
+ {
+  "unit": "Exod.19.5a>Deut.7.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.7.6a",
+  "to": "Exod.19.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 7:6 עַם קָדוֹשׁ ... לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים takes up Exod 19:5-6 סְגֻלָּה מִכָּל־הָעַמִּים ... וְגוֹי קָדוֹשׁ. The existing repetition link records the rare phrase, so nothing is lost."
+ },
+ {
+  "unit": "Exod.19.5a>Deut.14.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.14.1a",
+  "to": "Exod.19.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 14:2 כִּי עַם קָדוֹשׁ אַתָּה ... לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים combines, as Exod 19:5-6 does, the rare term סְגֻלָּה with מִכָּל־הָעַמִּים and Israel's holiness (גוֹי קָדוֹשׁ). The pairing of the two designations supports the link from the Deuteronomic formula to the Sinai declaration."
+ },
+ {
+  "unit": "Exod.19.7a>Exod.24.3a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.24.3a",
+  "to": "Exod.19.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 24:3 כָּל־הַדְּבָרִים אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה renews the people's pledge of Exod 19:8 כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה. The existing repetition link records the same wording."
+ },
+ {
+  "unit": "Exod.19.7a>Exod.24.7a>repetition",
+  "outcome": "confirmed",
+  "from": "Exod.24.7a",
+  "to": "Exod.19.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 24:7 כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה וְנִשְׁמָע repeats the pledge of Exod 19:8 כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה at the covenant ceremony, adding וְנִשְׁמָע. Within the Sinai narrative the later pledge takes up the earlier one."
+ },
+ {
+  "unit": "Exod.19.10a>Exod.19.16a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Exod.19.16a",
+  "to": "Exod.19.10a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 19:16 וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיֹת הַבֹּקֶר narrates the arrival of the day announced in Exod 19:11 כִּי בַּיּוֹם הַשְּׁלִישִׁי יֵרֵד יְהוָה, with the shofar blast that 19:13 had named as the signal. The narrative fulfils the preceding instruction."
+ },
+ {
+  "unit": "Exod.19.10a>Exod.19.20a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Exod.19.20a",
+  "to": "Exod.19.10a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Exod 19:20 וַיֵּרֶד יְהוָה עַל־הַר סִינַי reports the descent announced in Exod 19:11 יֵרֵד יְהוָה ... עַל־הַר סִינָי, and 19:21 renews the warning against approaching the mountain from 19:12. The later passage carries out the earlier announcement in the same words."
+ },
+ {
+  "unit": "Exod.20.1a>Deut.5.22a>back_reference",
+  "outcome": "confirmed",
+  "from": "Deut.5.22a",
+  "to": "Exod.20.1a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Deut 5:22 אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם refers back to the Decalogue, which Exod 20:1 introduces with וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה. Moses' retrospect explicitly recalls the speaking of these words at the mountain."
+ },
+ {
+  "unit": "Exod.20.1a>Exod.34.28a>callback",
+  "outcome": "confirmed",
+  "from": "Exod.34.28a",
+  "to": "Exod.20.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Exod 34:28 וַיִּכְתֹּב עַל־הַלֻּחֹת אֵת דִּבְרֵי הַבְּרִית עֲשֶׂרֶת הַדְּבָרִים names as a set the words that Exod 20:1 introduces as כָּל־הַדְּבָרִים הָאֵלֶּה, and Exod 34:1 has already tied the new tablets to הַדְּבָרִים אֲשֶׁר הָיוּ עַל־הַלֻּחֹת הָרִאשֹׁנִים. The later passage refers back to the words first spoken at Sinai."
+ },
+ {
+  "unit": "Exod.20.2a>Deut.5.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.6a",
+  "to": "Exod.20.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:6 reproduces verbatim the Decalogue prologue of Exod 20:2, אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים. The existing repetition link records the same verbatim wording."
+ },
+ {
+  "unit": "Exod.20.2a>Exod.29.43a>formula",
+  "outcome": "merge confirmed",
+  "from": "Exod.29.43a",
+  "to": "Exod.20.2a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 29:46 וְיָדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרַיִם shares the self-introduction and exodus clause of Exod 20:2. The existing formula link records אֲשֶׁר הוֹצֵאתִי … מֵאֶרֶץ מִצְרַיִם, so nothing is lost."
+ },
+ {
+  "unit": "Exod.20.3a>Deut.5.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.7a",
+  "to": "Exod.20.3a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:7 לֹא־יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָיַ reproduces Exod 20:3 verbatim. The existing repetition link quotes both forms."
+ },
+ {
+  "unit": "Exod.20.4a>Deut.5.7a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.7a",
+  "to": "Exod.20.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:8 לֹא־תַעֲשֶׂה לְךָ פֶסֶל כָּל־תְּמוּנָה אֲשֶׁר בַּשָּׁמַיִם מִמַּעַל ... מִתַּחַת לָאָרֶץ reproduces Exod 20:4 with only the conjunction before כָּל־תְּמוּנָה omitted. Deuteronomy presents the Decalogue as words spoken at Horeb (Deut 5:22), so the link runs from its restatement to Exodus."
+ },
+ {
+  "unit": "Exod.20.4a>Deut.4.15a>callback",
+  "outcome": "confirmed",
+  "from": "Deut.4.15a",
+  "to": "Exod.20.4a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 4:16-18 פֶּסֶל תְּמוּנַת כָּל־סָמֶל ... תַּבְנִית כָּל־דָּגָה אֲשֶׁר־בַּמַּיִם מִתַּחַת לָאָרֶץ expounds the prohibition of Exod 20:4 פֶסֶל וְכָל־תְּמוּנָה ... וַאֲשֶׁר בַּמַּיִם מִתַּחַת לָאָרֶץ, and 4:15 grounds it explicitly in בְּיוֹם דִּבֶּר יְהוָה אֲלֵיכֶם בְּחֹרֵב. Moses' exhortation refers back to the commandment given at the mountain."
+ },
+ {
+  "unit": "Exod.20.5a>Deut.5.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.7a",
+  "to": "Exod.20.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:9-10 כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא פֹּקֵד עֲוֺן אָבוֹת עַל־בָּנִים reproduces Exod 20:5-6. The existing repetition link records the same wording."
+ },
+ {
+  "unit": "Exod.20.5a>Exod.34.6a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Exod.34.6a",
+  "to": "Exod.20.5a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 34:7 נֹצֵר חֶסֶד לָאֲלָפִים ... פֹּקֵד עֲוֺן אָבוֹת עַל־בָּנִים ... עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים and Exod 20:5-6 share the formula of visiting iniquity and keeping kindness to thousands. The formula recurs as a fixed confession of YHWH's attributes (also Num 14:18), and Exod 34:6-7 does not mark the Decalogue as its source."
+ },
+ {
+  "unit": "Exod.20.5a>Exod.34.14a>formula",
+  "outcome": "confirmed",
+  "from": "Exod.34.14a",
+  "to": "Exod.20.5a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 34:14 כִּי לֹא תִשְׁתַּחֲוֶה לְאֵל אַחֵר כִּי יְהוָה קַנָּא שְׁמוֹ אֵל קַנָּא הוּא pairs, as Exod 20:5 לֹא־תִשְׁתַּחֲוֶה לָהֶם ... כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא does, the ban on bowing to other gods with the motive אֵל קַנָּא. The renewal of the covenant on the new tablets (Exod 34:1) restates the Decalogue's prohibition with its motive clause."
+ },
+ {
+  "unit": "Exod.20.7a>Deut.5.11a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.11a",
+  "to": "Exod.20.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:11 reproduces Exod 20:7 verbatim, לֹא תִשָּׂא אֶת־שֵׁם־יְהוָה אֱלֹהֶיךָ לַשָּׁוְא כִּי לֹא יְנַקֶּה יְהוָה. Deuteronomy presents the Decalogue as the words spoken at Horeb (Deut 5:22), so the link runs from its restatement to Exodus."
+ },
+ {
+  "unit": "Exod.20.8a>Deut.5.12a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.12a",
+  "to": "Exod.20.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:12 שָׁמוֹר אֶת־יוֹם הַשַׁבָּת לְקַדְּשׁוֹ כַּאֲשֶׁר צִוְּךָ יְהוָה אֱלֹהֶיךָ restates Exod 20:8 זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ, with 5:13-14 repeating 20:9-10 nearly verbatim. The clause כַּאֲשֶׁר צִוְּךָ explicitly marks the command as given before."
+ },
+ {
+  "unit": "Exod.20.11a>Exod.31.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Exod.31.15a",
+  "to": "Exod.20.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Exod 31:17 כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת repeats the creation motive of Exod 20:11. The existing repetition link records the same wording."
+ },
+ {
+  "unit": "Exod.20.11a>Deut.5.12a>callback",
+  "outcome": "confirmed",
+  "from": "Deut.5.12a",
+  "to": "Exod.20.11a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 5:14-15 לְמַעַן יָנוּחַ ... וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ ... עַל־כֵּן צִוְּךָ יְהוָה puts a new motive in the place of Exod 20:11 וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה, keeping the root נוח and the עַל־כֵּן clause. The Deuteronomic command, which cites itself as given before (כַּאֲשֶׁר צִוְּךָ), reworks the Exodus motive clause."
+ },
+ {
+  "unit": "Exod.20.12a>Deut.5.16a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.16a",
+  "to": "Exod.20.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:16 כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ כַּאֲשֶׁר צִוְּךָ ... וּלְמַעַן יִיטַב לָךְ restates Exod 20:12 with two additions, one of which marks the command as given before. The existing repetition link records those additions."
+ },
+ {
+  "unit": "Exod.20.13a>Deut.5.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.17a",
+  "to": "Exod.20.13a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:17 לֹא תִּרְצָח reproduces Exod 20:13 verbatim. The existing repetition link records the same prohibition and notes the joining וְ of the following Deuteronomic series."
+ },
+ {
+  "unit": "Exod.20.14a>Deut.5.17a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.17a",
+  "to": "Exod.20.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:18 וְלֹא תִּנְאָף reproduces Exod 20:14 לֹא תִּנְאָף, adding only the conjunction. Deuteronomy presents the Decalogue as the words spoken at Horeb (Deut 5:22), so the link runs from its restatement to Exodus."
+ },
+ {
+  "unit": "Exod.20.15a>Deut.5.17a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.17a",
+  "to": "Exod.20.15a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:19 וְלֹא תִּגְנֹב reproduces Exod 20:15 לֹא תִּגְנֹב, adding only the conjunction. Deuteronomy presents the Decalogue as the words spoken at Horeb (Deut 5:22), so the link runs from its restatement to Exodus."
+ },
+ {
+  "unit": "Exod.20.16a>Deut.5.17a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.17a",
+  "to": "Exod.20.16a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:20 וְלֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁוְא restates Exod 20:16 לֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר with שָׁוְא for שָׁקֶר. The prohibition is the same commandment in the Decalogue that Deuteronomy presents as spoken at Horeb (Deut 5:22)."
+ },
+ {
+  "unit": "Exod.20.17a>Deut.5.21a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.21a",
+  "to": "Exod.20.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:21 וְלֹא תַחְמֹד אֵשֶׁת רֵעֶךָ וְלֹא תִתְאַוֶּה בֵּית רֵעֶךָ שָׂדֵהוּ restates Exod 20:17 with the order and verb varied. The existing repetition link records these variations."
+ },
+ {
+  "unit": "Exod.20.18a>Deut.5.23a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.5.23a",
+  "to": "Exod.20.18a",
+  "type": "repetition",
+  "keep_note": "וְעַתָּה לָמָּה נָמוּת",
+  "reason": "Deut 5:25-27 וְעַתָּה לָמָּה נָמוּת ... קְרַב אַתָּה וּשֲׁמָע ... וְשָׁמַעְנוּ retells the people's request of Exod 20:19 דַּבֵּר־אַתָּה עִמָּנוּ וְנִשְׁמָעָה ... פֶּן־נָמוּת, which the existing repetition link records. The existing note gives only the Exodus wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Exod.20.18a>Deut.18.16a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Deut.18.16a",
+  "to": "Exod.20.18a",
+  "type": "back_reference",
+  "keep_note": "לֹא אֹסֵף לִשְׁמֹעַ … וְלֹא אָמוּת",
+  "reason": "Deut 18:16 כְּכֹל אֲשֶׁר־שָׁאַלְתָּ ... בְּחֹרֵב בְּיוֹם הַקָּהָל לֵאמֹר לֹא אֹסֵף לִשְׁמֹעַ ... וְלֹא אָמוּת explicitly recalls the request of Exod 20:19 וְנִשְׁמָעָה ... פֶּן־נָמוּת, which the existing back_reference link records. The existing note gives only the Exodus wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Exod.20.20a>Deut.8.2a>callback",
+  "outcome": "removed",
+  "from": "Deut.8.2a",
+  "to": "Exod.20.20a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 8:2 לְמַעַן עַנֹּתְךָ לְנַסֹּתְךָ refers to the forty years of wilderness wandering, while Exod 20:20 לְבַעֲבוּר נַסּוֹת אֶתְכֶם בָּא הָאֱלֹהִים refers to the theophany at Sinai. The two share only the verb נסה and the general motif of divine testing, which is not a connection the text draws."
+ },
+ {
+  "unit": "Exod.20.21a>Deut.5.22a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.5.22a",
+  "to": "Exod.20.21a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 5:22 דִּבֶּר יְהוָה ... בָּהָר מִתּוֹךְ הָאֵשׁ הֶעָנָן וְהָעֲרָפֶל recalls the scene of Exod 20:21 וּמֹשֶׁה נִגַּשׁ אֶל־הָעֲרָפֶל אֲשֶׁר־שָׁם הָאֱלֹהִים, the same moment at the mountain. Moses' retrospect describes the theophany narrated in Exodus with the shared term עֲרָפֶל."
+ },
+ {
+  "unit": "Exod.20.22a>Deut.4.35a>repetition",
+  "outcome": "confirmed",
+  "from": "Deut.4.35a",
+  "to": "Exod.20.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 4:35-36 אַתָּה הָרְאֵתָ ... מִן־הַשָּׁמַיִם הִשְׁמִיעֲךָ אֶת־קֹלוֹ takes up Exod 20:22 אַתֶּם רְאִיתֶם כִּי מִן־הַשָּׁמַיִם דִּבַּרְתִּי עִמָּכֶם, pairing what Israel saw with speech from heaven. Moses' exhortation recalls the Sinai address in the same terms."
+ },
+ {
+  "unit": "Exod.20.25a>Deut.27.4a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.27.4a",
+  "to": "Exod.20.25a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Deut 27:5 מִזְבַּח אֲבָנִים לֹא־תָנִיף עֲלֵיהֶם בַּרְזֶל applies to the altar on Mount Ebal the law of Exod 20:25 וְאִם־מִזְבַּח אֲבָנִים ... כִּי חַרְבְּךָ הֵנַפְתָּ עָלֶיהָ. The existing repetition link records both forms of the prohibition."
+ },
+ {
+  "unit": "Exod.20.25a>Josh.8.30a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Josh.8.30a",
+  "to": "Exod.20.25a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Josh 8:31 כַּכָּתוּב בְּסֵפֶר תּוֹרַת מֹשֶׁה מִזְבַּח אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל explicitly cites the written law whose base form is Exod 20:25 מִזְבַּח אֲבָנִים ... חַרְבְּךָ הֵנַפְתָּ עָלֶיהָ. Joshua's wording stands closer to Deut 27:5-6, but the citation formula marks the altar law as its source."
+ },
+ {
+  "unit": "Exod.21.1a>Exod.24.3a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Exod.24.3a",
+  "to": "Exod.21.1a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Exod 24:3 וַיְסַפֵּר לָעָם ... וְאֵת כָּל־הַמִּשְׁפָּטִים refers back to the collection introduced in Exod 21:1 וְאֵלֶּה הַמִּשְׁפָּטִים אֲשֶׁר תָּשִׂים לִפְנֵיהֶם. The existing back_reference link records the term הַמִּשְׁפָּטִים."
+ },
+ {
+  "unit": "Exod.21.2a>Deut.15.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.15.12a",
+  "to": "Exod.21.2a",
+  "type": "repetition",
+  "keep_note": "הָעִבְרִי … וַעֲבָדְךָ שֵׁשׁ שָׁנִים וּבַשָּׁנָה הַשְּׁבִיעִת תְּשַׁלְּחֶנּוּ חָפְשִׁי",
+  "reason": "Deut 15:12 הָעִבְרִי ... וַעֲבָדְךָ שֵׁשׁ שָׁנִים וּבַשָּׁנָה הַשְּׁבִיעִת תְּשַׁלְּחֶנּוּ חָפְשִׁי restates the release law of Exod 21:2 עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים יַעֲבֹד וּבַשְּׁבִעִת יֵצֵא לַחָפְשִׁי, as the existing repetition link records. The existing note gives only the Exodus wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Exod.21.2a>Jer.34.12a>quotation",
+  "outcome": "confirmed",
+  "from": "Jer.34.12a",
+  "to": "Exod.21.2a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Jer 34:13-14 אָנֹכִי כָּרַתִּי בְרִית אֶת־אֲבוֹתֵיכֶם בְּיוֹם הוֹצִאִי אוֹתָם ... הָעִבְרִי ... וַעֲבָדְךָ שֵׁשׁ שָׁנִים וְשִׁלַּחְתּוֹ חָפְשִׁי explicitly cites the release law as part of the covenant made at the exodus, the law first given in Exod 21:2 עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים ... לַחָפְשִׁי. The quoted wording is closest to Deut 15:12, but Jeremiah marks the law as earlier covenant law."
+ },
+ {
+  "unit": "Exod.21.5a>Deut.15.16a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Deut.15.16a",
+  "to": "Exod.21.5a",
+  "type": "repetition",
+  "keep_note": "וְלָקַחְתָּ אֶת־הַמַּרְצֵעַ וְנָתַתָּה בְאָזְנוֹ … וְהָיָה לְךָ עֶבֶד עוֹלָם",
+  "reason": "Deut 15:16-17 לֹא אֵצֵא מֵעִמָּךְ כִּי אֲהֵבְךָ ... וְלָקַחְתָּ אֶת־הַמַּרְצֵעַ וְנָתַתָּה בְאָזְנוֹ ... עֶבֶד עוֹלָם restates Exod 21:5-6, which the two existing repetition links record. The existing notes give only the Exodus wording, so the Deuteronomy form is kept."
+ },
+ {
+  "unit": "Exod.21.12a>Num.35.9a>repetition",
+  "outcome": "confirmed",
+  "from": "Num.35.9a",
+  "to": "Exod.21.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Num 35:11 עָרֵי מִקְלָט ... וְנָס שָׁמָּה רֹצֵחַ מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה designates the place promised in Exod 21:13 וַאֲשֶׁר לֹא צָדָה ... וְשַׂמְתִּי לְךָ מָקוֹם אֲשֶׁר יָנוּס שָׁמָּה. The later law gives effect to the earlier promise of refuge for the unintentional killer, with the shared verb נוס and שָׁמָּה."
+ }
+]

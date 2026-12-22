@@ -1,0 +1,4156 @@
+[
+{
+"id": "John.6.22a",
+"ref": "John.6.22",
+"end": "John.6.25",
+"heb": "πλοιάριον ἄλλο οὐκ ἦν ἐκεῖ εἰ μὴ ⸀ἕν … ἦλθεν ⸀πλοιάρια ἐκ Τιβεριάδος ἐγγὺς τοῦ τόπου ὅπου ἔφαγον τὸν ἄρτον εὐχαριστήσαντος τοῦ κυρίου … Ῥαββί, πότε ὧδε γέγονας;",
+"gloss": "Another boat was not there except one … boats came from Tiberias near the place where they ate the bread after the Lord gave thanks … Rabbi, when did you come here?",
+"claim": "The narrator states that the next day the crowd, having seen there had been only one boat and that Jesus had not boarded it, took boats that came from Tiberias and went to Capernaum seeking him; finding him across the sea they asked when he had come.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "day notice; circumstantial explanation"
+},
+"setting": "Next day; Capernaum.",
+"links": [
+{
+"ref": "John.6.11",
+"type": "back_reference",
+"note": "εὐχαριστήσαντος recalls εὐχαριστήσας at the feeding",
+"to": [
+"John.6.10a"
+]
+}
+],
+"divergence": "v.23: the phrase εὐχαριστήσαντος τοῦ κυρίου is absent in some witnesses (e.g. Codex Bezae); other variants in vv.22-23. Unverified.",
+"keyTerms": [
+{
+"lemma": "πλοιάριον",
+"gloss": "small boat"
+},
+{
+"lemma": "Τιβεριάς",
+"gloss": "Tiberias"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.6.22a -> John.6.11: εὐχαριστήσαντος"
+]
+},
+{
+"id": "John.6.26a",
+"ref": "John.6.26",
+"end": "John.6.27",
+"heb": "ζητεῖτέ με οὐχ ὅτι εἴδετε σημεῖα ἀλλ’ ὅτι ἐφάγετε ἐκ τῶν ἄρτων καὶ ἐχορτάσθητε· … ἐργάζεσθε μὴ τὴν βρῶσιν τὴν ἀπολλυμένην ἀλλὰ τὴν βρῶσιν τὴν μένουσαν εἰς ζωὴν αἰώνιον … τοῦτον γὰρ ὁ πατὴρ ἐσφράγισεν ὁ θεός",
+"gloss": "You seek me not because you saw signs but because you ate of the loaves and were filled; … work not for the food that perishes but for the food that remains to eternal life … for this one the father, God, has sealed",
+"claim": "Jesus tells the crowd that they seek him not because they saw signs but because they ate and were filled, and commands them to work not for perishing food but for food enduring to eternal life which the son of man will give, for God the Father has set his seal on him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the crowd",
+"ref": "John.John.6.26",
+"note": "seek him because they ate and were filled, not because of signs"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦτον γὰρ ὁ πατὴρ ἐσφράγισεν ὁ θεός",
+"gloss": "for this one God the father has sealed",
+"class": "causal",
+"who": "God the Father"
+}
+],
+"keyTerms": [
+{
+"lemma": "βρῶσις",
+"gloss": "food"
+},
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "perish"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "John.6.28a",
+"ref": "John.6.28",
+"end": "John.6.29",
+"heb": "Τί ποιῶμεν ἵνα ἐργαζώμεθα τὰ ἔργα τοῦ θεοῦ; … Τοῦτό ἐστιν τὸ ἔργον τοῦ θεοῦ ἵνα ⸀πιστεύητε εἰς ὃν ἀπέστειλεν ἐκεῖνος.",
+"gloss": "What should we do in order that we may work the works of God? … This is the work of God, that you believe in the one whom that one sent.",
+"claim": "The crowd asks what they must do to work the works of God; Jesus answers that the work of God is to believe in the one he sent.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐργαζώμεθα τὰ ἔργα τοῦ θεοῦ",
+"gloss": "in order that we may work the works of God",
+"class": "purpose",
+"who": "the crowd"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ⸀πιστεύητε εἰς ὃν ἀπέστειλεν ἐκεῖνος",
+"gloss": "that you believe in the one whom he sent",
+"class": "epexegetical",
+"who": "God (the work defined)"
+}
+],
+"ambiguity": "\"The work of God\" may be work God requires or work God performs; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "John.6.30a",
+"ref": "John.6.30",
+"end": "John.6.31",
+"heb": "Τί οὖν ποιεῖς σὺ σημεῖον, ἵνα ἴδωμεν καὶ πιστεύσωμέν σοι; … οἱ πατέρες ἡμῶν τὸ μάννα ἔφαγον ἐν τῇ ἐρήμῳ, καθώς ἐστιν γεγραμμένον· Ἄρτον ἐκ τοῦ οὐρανοῦ ἔδωκεν αὐτοῖς φαγεῖν.",
+"gloss": "What sign then do you do, in order that we may see and believe you? … Our fathers ate the manna in the wilderness, as it is written: Bread out of heaven he gave them to eat.",
+"claim": "The crowd asks what sign Jesus does so that they may see and believe, citing that their fathers ate manna in the wilderness, as it is written, \"He gave them bread from heaven to eat.\"",
+"speaker": {
+"type": "collective",
+"name": "the crowd",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "dialogue with scriptural citation",
+"criterion": "καθώς ἐστιν γεγραμμένον formula"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἴδωμεν καὶ πιστεύσωμέν σοι",
+"gloss": "in order that we may see and believe you",
+"class": "purpose",
+"who": "the crowd"
+}
+],
+"links": [
+{
+"ref": "Ps.78.24",
+"type": "quotation",
+"note": "Hebrew וּדְגַן שָׁמַיִם נָתַן לָמוֹ (\"grain of heaven he gave them\"); Greek OT ἄρτον οὐρανοῦ ἔδωκεν αὐτοῖς; John's ἄρτον ἐκ τοῦ οὐρανοῦ … φαγεῖν is closest to the Greek OT here, with φαγεῖν added",
+"to": [
+"Ps.78.23a"
+]
+},
+{
+"ref": "Exod.16.4",
+"type": "quotation",
+"note": "לֶחֶם מִן־הַשָּׁמָיִם (bread from the heavens)",
+"to": [
+"Exod.16.4a"
+]
+},
+{
+"ref": "Exod.16.15",
+"type": "quotation",
+"note": "הַלֶּחֶם אֲשֶׁר נָתַן יְהוָה לָכֶם לְאָכְלָה (the bread YHWH gave you to eat)",
+"to": [
+"Exod.16.13a"
+]
+},
+{
+"ref": "Neh.9.15",
+"type": "quotation",
+"note": "וְלֶחֶם מִשָּׁמַיִם נָתַתָּה לָהֶם",
+"to": [
+"Neh.9.12a"
+]
+}
+],
+"flag": {
+"reason": "Source of the citation (Ps 78:24 / Exod 16:4,15 / Neh 9:15) and its agreement with Hebrew or Greek OT unverified; no single text matches exactly."
+},
+"keyTerms": [
+{
+"lemma": "μάννα",
+"gloss": "manna"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "οὐρανός",
+"gloss": "heaven"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.6.30a -> Ps.78.24: ἄρτον οὐρανοῦ ἔδωκεν αὐτοῖς",
+"link_words_not_in_target: John.6.30a -> Ps.78.24: ἄρτον ἐκ τοῦ οὐρανοῦ",
+"link_words_not_in_target: John.6.30a -> Ps.78.24: φαγεῖν",
+"link_words_not_in_target: John.6.30a -> Ps.78.24: φαγεῖν"
+]
+},
+{
+"id": "John.6.32a",
+"ref": "John.6.32",
+"end": "John.6.34",
+"heb": "οὐ Μωϋσῆς ⸀δέδωκεν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ, ἀλλ’ ὁ πατήρ μου δίδωσιν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ τὸν ἀληθινόν· … ὁ γὰρ ἄρτος τοῦ θεοῦ ἐστιν ὁ καταβαίνων ἐκ τοῦ οὐρανοῦ καὶ ζωὴν διδοὺς τῷ κόσμῳ. … πάντοτε δὸς ἡμῖν τὸν ἄρτον τοῦτον.",
+"gloss": "Not Moses has given you the bread out of heaven, but my father gives you the true bread out of heaven; … for the bread of God is the one coming down out of heaven and giving life to the world. … Always give us this bread.",
+"claim": "Jesus declares that it was not Moses who gave them the bread from heaven but his Father who gives the true bread from heaven, for the bread of God is the one who comes down from heaven and gives life to the world; they ask him always to give them this bread.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"links": [
+{
+"ref": "John.6.31",
+"type": "back_reference",
+"note": "takes up Ἄρτον ἐκ τοῦ οὐρανοῦ ἔδωκεν, reassigning the giver",
+"to": [
+"John.6.30a"
+]
+}
+],
+"ambiguity": "ὁ καταβαίνων may be \"that which\" (the bread) or \"he who\" comes down; the text allows both.",
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "ἀληθινός",
+"gloss": "true"
+},
+{
+"lemma": "καταβαίνω",
+"gloss": "come down"
+}
+]
+},
+{
+"id": "John.6.35a",
+"ref": "John.6.35",
+"end": "John.6.36",
+"heb": "Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς· ὁ ἐρχόμενος πρὸς ἐμὲ οὐ μὴ πεινάσῃ, καὶ ὁ πιστεύων εἰς ⸀ἐμὲ οὐ μὴ ⸀διψήσει πώποτε. … εἶπον ὑμῖν ὅτι καὶ ἑωράκατέ με καὶ οὐ πιστεύετε.",
+"gloss": "I am the bread of life; the one coming to me will never hunger, and the one believing in me will never ever thirst. … I said to you that you have both seen me and do not believe.",
+"claim": "Jesus declares, \"I am the bread of life\": whoever comes to him will never hunger and whoever believes in him will never thirst; and he says they have seen him and do not believe.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the crowd",
+"ref": "John.John.6.36",
+"note": "have seen him and do not believe"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "self-declaration",
+"criterion": "Ἐγώ εἰμι with predicate noun"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"links": [
+{
+"ref": "John.6.48",
+"type": "repetition",
+"note": "ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς",
+"to": [
+"John.6.47a"
+]
+},
+{
+"ref": "John.4.14",
+"type": "callback",
+"note": "οὐ μὴ διψήσει recalls the living-water saying",
+"to": [
+"John.4.13a"
+]
+}
+],
+"ambiguity": "The earlier saying referred to by εἶπον ὑμῖν is not identified.",
+"keyTerms": [
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+},
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "πεινάω",
+"gloss": "hunger"
+}
+]
+},
+{
+"id": "John.6.37a",
+"ref": "John.6.37",
+"end": "John.6.38",
+"heb": "πᾶν ὃ δίδωσίν μοι ὁ πατὴρ πρὸς ἐμὲ ἥξει, καὶ τὸν ἐρχόμενον πρός ⸀με οὐ μὴ ἐκβάλω ἔξω, … ὅτι καταβέβηκα ⸀ἀπὸ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με",
+"gloss": "All that the father gives me will come to me, and the one coming to me I will never cast out, … because I have come down from heaven not in order that I do my will but the will of the one who sent me",
+"claim": "Jesus declares that all the Father gives him will come to him and he will not cast out anyone who comes, because he came down from heaven not to do his own will but the will of the one who sent him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι καταβέβηκα ⸀ἀπὸ τοῦ οὐρανοῦ",
+"gloss": "because I have come down from heaven",
+"class": "causal",
+"who": "Jesus"
+},
+{
+"marker": "hina",
+"heb": "οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν",
+"gloss": "not in order that I do my own will",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "δίδωμι",
+"gloss": "give"
+},
+{
+"lemma": "ἐκβάλλω",
+"gloss": "cast out"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "John.6.39a",
+"ref": "John.6.39",
+"end": "John.6.40",
+"heb": "τοῦτο δέ ἐστιν τὸ θέλημα τοῦ πέμψαντός ⸀με ἵνα πᾶν ὃ δέδωκέν μοι μὴ ἀπολέσω ἐξ αὐτοῦ ἀλλὰ ἀναστήσω ⸀αὐτὸ τῇ ἐσχάτῃ ἡμέρᾳ. … ἵνα πᾶς ὁ θεωρῶν τὸν υἱὸν καὶ πιστεύων εἰς αὐτὸν ἔχῃ ζωὴν αἰώνιον, καὶ ἀναστήσω αὐτὸν ⸀ἐγὼ τῇ ἐσχάτῃ ἡμέρᾳ.",
+"gloss": "And this is the will of the one who sent me, that of all that he has given me I lose nothing but raise it up on the last day. … that everyone beholding the son and believing in him may have eternal life, and I will raise him up on the last day.",
+"claim": "Jesus declares that the will of the one who sent him is that he lose none of all the Father has given him but raise it up on the last day; and that the will of his Father is that everyone who sees the Son and believes in him have eternal life, and he will raise him up on the last day.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd / the Jews at Capernaum",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πᾶν ὃ δέδωκέν μοι μὴ ἀπολέσω",
+"gloss": "that of all he has given me I lose nothing",
+"class": "epexegetical",
+"who": "the one who sent Jesus"
+},
+{
+"marker": "hina",
+"heb": "ἵνα πᾶς ὁ θεωρῶν τὸν υἱὸν",
+"gloss": "that everyone beholding the son …",
+"class": "epexegetical",
+"who": "the Father"
+}
+],
+"links": [
+{
+"ref": "John.6.44",
+"type": "repetition",
+"note": "ἀναστήσω αὐτὸν … τῇ ἐσχάτῃ ἡμέρᾳ",
+"to": [
+"John.6.43a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "ἀνίστημι",
+"gloss": "raise up"
+},
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+}
+]
+},
+{
+"id": "John.6.41a",
+"ref": "John.6.41",
+"end": "John.6.42",
+"heb": "Ἐγόγγυζον οὖν οἱ Ἰουδαῖοι περὶ αὐτοῦ ὅτι εἶπεν· Ἐγώ εἰμι ὁ ἄρτος ὁ καταβὰς ἐκ τοῦ οὐρανοῦ … Οὐχ οὗτός ἐστιν Ἰησοῦς ὁ υἱὸς Ἰωσήφ, οὗ ἡμεῖς οἴδαμεν τὸν πατέρα καὶ τὴν μητέρα;",
+"gloss": "The Jews were grumbling about him because he said: I am the bread that came down out of heaven … Is this not Jesus the son of Joseph, whose father and mother we know?",
+"claim": "The narrator states that the Jews grumbled because Jesus said \"I am the bread that came down from heaven\", saying that he is Jesus son of Joseph whose father and mother they know, and asking how he can say he came down from heaven.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "one another",
+"evaluations": [
+{
+"evaluator": "the Jews",
+"of": "Jesus",
+"ref": "John.John.6.42",
+"note": "Jesus son of Joseph, whose parents they know"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with reported objection",
+"criterion": "ὅτι εἶπεν citing Jesus' Ἐγώ εἰμι saying"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"links": [
+{
+"ref": "John.6.38",
+"type": "back_reference",
+"note": "Ἐκ τοῦ οὐρανοῦ καταβέβηκα cites καταβέβηκα ἀπὸ τοῦ οὐρανοῦ",
+"to": [
+"John.6.37a"
+]
+},
+{
+"ref": "Exod.16.2",
+"type": "callback",
+"note": "grumbling (γογγύζω; Greek OT διεγόγγυζεν) in a manna context; Hebrew וַיִּלּוֹנוּ",
+"to": [
+"Exod.16.2a"
+]
+}
+],
+"flag": {
+"reason": "Link to Exod 16:2 rests on the shared verb of grumbling in a manna context (Greek OT διαγογγύζω vs γογγύζω); unverified."
+},
+"keyTerms": [
+{
+"lemma": "γογγύζω",
+"gloss": "grumble"
+},
+{
+"lemma": "καταβαίνω",
+"gloss": "come down"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.6.41a -> Exod.16.2: γογγύζω",
+"link_words_in_neither: John.6.41a -> Exod.16.2: διεγόγγυζεν",
+"link_words_in_neither: John.6.41a -> Exod.16.2: וַיִּלּוֹנוּ"
+]
+},
+{
+"id": "John.6.43a",
+"ref": "John.6.43",
+"end": "John.6.46",
+"heb": "οὐδεὶς δύναται ἐλθεῖν πρός ⸀με ἐὰν μὴ ὁ πατὴρ ὁ πέμψας με ἑλκύσῃ αὐτόν … ἔστιν γεγραμμένον ἐν τοῖς προφήταις· Καὶ ἔσονται πάντες διδακτοὶ θεοῦ· … οὐχ ὅτι τὸν πατέρα ⸂ἑώρακέν τις⸃ εἰ μὴ ὁ ὢν παρὰ τοῦ θεοῦ, οὗτος ἑώρακεν τὸν πατέρα.",
+"gloss": "No one can come to me unless the father who sent me draws him … It is written in the prophets: And they shall all be taught of God; … Not that anyone has seen the father except the one who is from God; this one has seen the father.",
+"claim": "Jesus tells them not to grumble; no one can come to him unless the Father who sent him draws him, and he will raise him on the last day; it is written in the prophets, \"they shall all be taught by God\", and everyone who has heard and learned from the Father comes to him; not that anyone has seen the Father except the one from God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"the_text",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "discourse with scriptural citation",
+"criterion": "ἔστιν γεγραμμένον ἐν τοῖς προφήταις formula"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"links": [
+{
+"ref": "Isa.54.13",
+"type": "quotation",
+"note": "Hebrew וְכָל־בָּנַיִךְ לִמּוּדֵי יְהוָה (\"all your sons taught of YHWH\"); Greek OT πάντας τοὺς υἱούς σου διδακτοὺς θεοῦ; John's διδακτοὶ θεοῦ agrees with the Greek OT wording but omits \"your sons\"; neither exactly",
+"to": [
+"Isa.54.11a"
+]
+},
+{
+"ref": "John.1.18",
+"type": "repetition",
+"note": "θεὸν οὐδεὶς ἑώρακεν / τὸν πατέρα ἑώρακέν τις εἰ μὴ",
+"to": [
+"John.1.18a"
+]
+}
+],
+"flag": {
+"reason": "Form of the Isaiah citation relative to Hebrew and Greek OT unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἑλκύω",
+"gloss": "draw"
+},
+{
+"lemma": "διδακτός",
+"gloss": "taught"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.6.43a -> Isa.54.13: πάντας τοὺς υἱούς σου διδακτοὺς θεοῦ",
+"link_words_not_in_target: John.6.43a -> Isa.54.13: διδακτοὶ θεοῦ"
+]
+},
+{
+"id": "John.6.47a",
+"ref": "John.6.47",
+"end": "John.6.50",
+"heb": "ὁ ⸀πιστεύων ἔχει ζωὴν αἰώνιον. … ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς· … οἱ πατέρες ὑμῶν ἔφαγον ⸂ἐν τῇ ἐρήμῳ τὸ μάννα⸃ καὶ ἀπέθανον· … ἵνα τις ἐξ αὐτοῦ φάγῃ καὶ μὴ ἀποθάνῃ",
+"gloss": "The one believing has eternal life. … I am the bread of life; … your fathers ate the manna in the wilderness and died; … in order that one may eat of it and not die",
+"claim": "Jesus declares that the believer has eternal life; that he is the bread of life; that their fathers ate manna in the wilderness and died; and that this is the bread coming down from heaven so that one may eat of it and not die.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "self-declaration in discourse",
+"criterion": "Ἐγώ εἰμι with predicate; Ἀμὴν ἀμὴν formula"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τις ἐξ αὐτοῦ φάγῃ καὶ μὴ ἀποθάνῃ",
+"gloss": "in order that one may eat of it and not die",
+"class": "purpose",
+"who": "God / the bread's descent"
+}
+],
+"links": [
+{
+"ref": "John.6.35",
+"type": "repetition",
+"note": "ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς",
+"to": [
+"John.6.35a"
+]
+},
+{
+"ref": "Exod.16.35",
+"type": "back_reference",
+"note": "the fathers ate manna in the wilderness: וּבְנֵי יִשְׂרָאֵל אָכְלוּ אֶת־הַמָּן אַרְבָּעִים שָׁנָה",
+"to": [
+"Exod.16.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+},
+{
+"lemma": "μάννα",
+"gloss": "manna"
+},
+{
+"lemma": "ἀποθνῄσκω",
+"gloss": "die"
+}
+]
+},
+{
+"id": "John.6.51a",
+"ref": "John.6.51",
+"end": "John.6.51",
+"heb": "ἐγώ εἰμι ὁ ἄρτος ὁ ζῶν ὁ ἐκ τοῦ οὐρανοῦ καταβάς· ἐάν τις φάγῃ ἐκ τούτου τοῦ ἄρτου ⸀ζήσει εἰς τὸν αἰῶνα, καὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω ἡ σάρξ μού ⸀ἐστιν ὑπὲρ τῆς τοῦ κόσμου ζωῆς",
+"gloss": "I am the living bread which came down out of heaven; if anyone eats of this bread he will live forever, and the bread which I will give is my flesh, on behalf of the life of the world",
+"claim": "Jesus declares that he is the living bread come down from heaven; whoever eats of it will live forever; and the bread he will give is his flesh, for the life of the world.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "self-declaration",
+"criterion": "Ἐγώ εἰμι with predicate and conditional promise"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"divergence": "Word order of the final clause varies in the manuscripts (some add ἣν ἐγὼ δώσω after σάρξ μου). Unverified.",
+"keyTerms": [
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "ὑπέρ",
+"gloss": "on behalf of"
+}
+]
+},
+{
+"id": "John.6.52a",
+"ref": "John.6.52",
+"end": "John.6.54",
+"heb": "Πῶς δύναται οὗτος ἡμῖν δοῦναι τὴν σάρκα ⸀αὐτοῦ φαγεῖν; … ἐὰν μὴ φάγητε τὴν σάρκα τοῦ υἱοῦ τοῦ ἀνθρώπου καὶ πίητε αὐτοῦ τὸ αἷμα, οὐκ ἔχετε ζωὴν ἐν ἑαυτοῖς. … κἀγὼ ἀναστήσω αὐτὸν τῇ ἐσχάτῃ ἡμέρᾳ",
+"gloss": "How can this one give us his flesh to eat? … Unless you eat the flesh of the son of man and drink his blood, you do not have life in yourselves. … and I will raise him up on the last day",
+"claim": "The Jews dispute how he can give his flesh to eat; Jesus declares that unless they eat the flesh of the son of man and drink his blood they have no life in themselves, and whoever eats his flesh and drinks his blood has eternal life and he will raise him on the last day.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "dispute followed by Ἀμὴν ἀμὴν saying"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"keyTerms": [
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "τρώγω",
+"gloss": "eat, chew"
+}
+]
+},
+{
+"id": "John.6.55a",
+"ref": "John.6.55",
+"end": "John.6.58",
+"heb": "ἡ γὰρ σάρξ μου ⸀ἀληθής ἐστι βρῶσις, καὶ τὸ αἷμά μου ⸁ἀληθής ἐστι πόσις. … ἐν ἐμοὶ μένει κἀγὼ ἐν αὐτῷ. … καθὼς ἀπέστειλέν με ὁ ζῶν πατὴρ κἀγὼ ζῶ διὰ τὸν πατέρα … ὁ τρώγων τοῦτον τὸν ἄρτον ⸀ζήσει εἰς τὸν αἰῶνα.",
+"gloss": "For my flesh is true food, and my blood is true drink. … remains in me and I in him. … As the living father sent me and I live because of the father … the one eating this bread will live forever.",
+"claim": "Jesus declares that his flesh is true food and his blood true drink; whoever eats and drinks them abides in him and he in them; as the living Father sent him and he lives because of the Father, whoever eats him will live because of him; this bread, unlike what the fathers ate who died, gives life forever.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse in dialogue",
+"criterion": "crowd questions answered by Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν and Ἐγώ εἰμι sayings"
+},
+"setting": "Capernaum synagogue (6:59), the day after the feeding; Passover near (6:4).",
+"links": [
+{
+"ref": "John.6.49",
+"type": "repetition",
+"note": "ἔφαγον οἱ πατέρες καὶ ἀπέθανον",
+"to": [
+"John.6.47a"
+]
+}
+],
+"divergence": "v.55: ἀληθής (true) in SBLGNT; many manuscripts ἀληθῶς (truly). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀληθής",
+"gloss": "true"
+},
+{
+"lemma": "μένω",
+"gloss": "remain"
+},
+{
+"lemma": "πόσις",
+"gloss": "drink"
+}
+]
+},
+{
+"id": "John.6.59a",
+"ref": "John.6.59",
+"end": "John.6.59",
+"heb": "ταῦτα εἶπεν ἐν συναγωγῇ διδάσκων ἐν Καφαρναούμ.",
+"gloss": "These things he said in a synagogue, teaching in Capernaum.",
+"claim": "The narrator states that Jesus said these things teaching in a synagogue in Capernaum.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrator closing notice",
+"criterion": "summary place notice"
+},
+"setting": "Capernaum.",
+"metaCandidate": "First-century synagogue at Capernaum (basalt foundations under the later limestone synagogue).",
+"keyTerms": [
+{
+"lemma": "συναγωγή",
+"gloss": "synagogue"
+},
+{
+"lemma": "διδάσκω",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "John.6.60a",
+"ref": "John.6.60",
+"end": "John.6.62",
+"heb": "Σκληρός ἐστιν ⸂ὁ λόγος οὗτος⸃· τίς δύναται αὐτοῦ ἀκούειν; … Τοῦτο ὑμᾶς σκανδαλίζει; … ἐὰν οὖν θεωρῆτε τὸν υἱὸν τοῦ ἀνθρώπου ἀναβαίνοντα ὅπου ἦν τὸ πρότερον;",
+"gloss": "Hard is this word; who can hear it? … Does this offend you? … What if you behold the son of man ascending where he was before?",
+"claim": "Many of his disciples say the word is hard; Jesus, knowing they grumble, asks whether this offends them, and what if they see the son of man ascending where he was before.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "disciples' complaint and Jesus' questions"
+},
+"setting": "Capernaum, after the discourse.",
+"ambiguity": "The apodosis of the conditional in v.62 is unstated.",
+"keyTerms": [
+{
+"lemma": "σκληρός",
+"gloss": "hard"
+},
+{
+"lemma": "σκανδαλίζω",
+"gloss": "offend, cause to stumble"
+},
+{
+"lemma": "ἀναβαίνω",
+"gloss": "go up"
+}
+]
+},
+{
+"id": "John.6.63a",
+"ref": "John.6.63",
+"end": "John.6.65",
+"heb": "τὸ πνεῦμά ἐστιν τὸ ζῳοποιοῦν, ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν· τὰ ῥήματα ἃ ἐγὼ ⸀λελάληκα ὑμῖν πνεῦμά ἐστιν καὶ ζωή ἐστιν. … ᾔδει γὰρ ἐξ ἀρχῆς ὁ Ἰησοῦς τίνες εἰσὶν οἱ μὴ πιστεύοντες καὶ τίς ἐστιν ὁ παραδώσων αὐτόν. … οὐδεὶς δύναται ἐλθεῖν πρός με ἐὰν μὴ ᾖ δεδομένον αὐτῷ ἐκ τοῦ ⸀πατρός",
+"gloss": "The spirit is what gives life; the flesh profits nothing; the words which I have spoken to you are spirit and are life. … For Jesus knew from the beginning who were those not believing and who it was who would hand him over. … no one can come to me unless it has been given him from the father",
+"claim": "Jesus declares that the spirit gives life and the flesh profits nothing, and that his words are spirit and life, but some of them do not believe; the narrator states Jesus knew from the beginning who did not believe and who would betray him; Jesus says this is why he told them no one can come unless it is given by the Father.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"evaluations": [
+{
+"evaluator": "narrator (reporting Jesus' knowledge)",
+"of": "some disciples; the betrayer",
+"ref": "John.John.6.64",
+"note": "do not believe; one would hand him over"
+}
+],
+"subject": [
+"god_nature",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "discourse with narrator aside",
+"criterion": "sayings interrupted by explanatory γάρ"
+},
+"setting": "Capernaum.",
+"links": [
+{
+"ref": "John.6.44",
+"type": "back_reference",
+"note": "Διὰ τοῦτο εἴρηκα ὑμῖν ὅτι οὐδεὶς δύναται ἐλθεῖν πρός με ἐὰν μὴ …",
+"to": [
+"John.6.43a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ζῳοποιέω",
+"gloss": "give life"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+}
+]
+},
+{
+"id": "John.6.66a",
+"ref": "John.6.66",
+"end": "John.6.69",
+"heb": "πολλοὶ ⸀ἐκ ⸂τῶν μαθητῶν αὐτοῦ ἀπῆλθον⸃ εἰς τὰ ὀπίσω … Μὴ καὶ ὑμεῖς θέλετε ὑπάγειν; … Κύριε, πρὸς τίνα ἀπελευσόμεθα; ῥήματα ζωῆς αἰωνίου ἔχεις, … σὺ εἶ ὁ ⸀ἅγιος τοῦ ⸀θεοῦ.",
+"gloss": "Many of his disciples went away back … Do you also want to go away? … Lord, to whom shall we go? Words of eternal life you have, … you are the holy one of God.",
+"claim": "The narrator states that many disciples turned back; Jesus asks the Twelve if they also want to leave; Simon Peter answers that he has words of eternal life and that they have believed and known that he is the Holy One of God.",
+"speaker": {
+"type": "apostle",
+"name": "Simon Peter",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "Simon Peter",
+"of": "Jesus",
+"ref": "John.John.6.69",
+"note": "has words of eternal life; the Holy One of God"
+},
+{
+"evaluator": "narrator",
+"of": "many disciples",
+"ref": "John.John.6.66",
+"note": "went back and no longer walked with him"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with confession",
+"criterion": "question to the Twelve and Peter's answer"
+},
+"setting": "Capernaum.",
+"links": [
+{
+"ref": "Mark.1.24",
+"type": "repetition",
+"note": "ὁ ἅγιος τοῦ θεοῦ",
+"to": [
+"Mark.1.23a"
+]
+}
+],
+"divergence": "v.69: SBLGNT ὁ ἅγιος τοῦ θεοῦ; other manuscripts read ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ (τοῦ ζῶντος) and similar. Unverified.",
+"flag": {
+"reason": "Major variant in Peter's confession (v.69) unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "ἀπέρχομαι",
+"gloss": "go away"
+}
+]
+},
+{
+"id": "John.6.70a",
+"ref": "John.6.70",
+"end": "John.6.71",
+"heb": "Οὐκ ἐγὼ ὑμᾶς τοὺς δώδεκα ἐξελεξάμην; καὶ ἐξ ὑμῶν εἷς διάβολός ἐστιν. … ἔλεγεν δὲ τὸν Ἰούδαν Σίμωνος ⸀Ἰσκαριώτου· οὗτος γὰρ ἔμελλεν ⸂παραδιδόναι αὐτόν",
+"gloss": "Did I not choose you, the twelve? And of you one is a devil. … He was speaking of Judas son of Simon Iscariot; for this one was going to hand him over",
+"claim": "Jesus says he chose the Twelve and one of them is a devil; the narrator states he meant Judas son of Simon Iscariot, one of the Twelve, who was going to hand him over.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Twelve",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "one of the Twelve (Judas)",
+"ref": "John.John.6.70",
+"note": "is a devil"
+},
+{
+"evaluator": "narrator",
+"of": "Judas son of Simon Iscariot",
+"ref": "John.John.6.71",
+"note": "was going to hand him over"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "saying with narrator explanation",
+"criterion": "question, statement, ἔλεγεν δέ gloss"
+},
+"setting": "Capernaum.",
+"divergence": "v.71: Ἰσκαριώτου (genitive, of Simon) in SBLGNT; variants read Ἰσκαριώτην or ἀπὸ Καρυώτου. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐκλέγομαι",
+"gloss": "choose"
+},
+{
+"lemma": "διάβολος",
+"gloss": "devil, slanderer"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+}
+]
+},
+{
+"id": "John.7.1a",
+"ref": "John.7.1",
+"end": "John.7.5",
+"heb": "οὐ γὰρ ἤθελεν ἐν τῇ Ἰουδαίᾳ περιπατεῖν, ὅτι ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι. … ἡ σκηνοπηγία … ἵνα καὶ οἱ μαθηταί σου ⸀θεωρήσουσιν ⸂σοῦ τὰ ἔργα⸃ ἃ ποιεῖς … φανέρωσον σεαυτὸν τῷ κόσμῳ. … οὐδὲ γὰρ οἱ ἀδελφοὶ αὐτοῦ ἐπίστευον εἰς αὐτόν.",
+"gloss": "For he did not wish to walk in Judea, because the Jews were seeking to kill him. … Tabernacles … in order that your disciples also may behold your works which you do … show yourself to the world. … For not even his brothers were believing in him.",
+"claim": "The narrator states that Jesus stayed in Galilee, not wishing to be in Judea because the Jews sought to kill him; with Tabernacles near, his brothers told him to go to Judea so his disciples could see his works and to show himself to the world; the narrator adds that even his brothers did not believe in him.",
+"speaker": {
+"type": "human",
+"name": "Jesus' brothers",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus' brothers",
+"ref": "John.John.7.5",
+"note": "did not believe in him"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "setting notice, brothers' speech, narrator comment"
+},
+"setting": "Galilee, before the feast of Tabernacles.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ οἱ μαθηταί σου ⸀θεωρήσουσιν",
+"gloss": "in order that your disciples also may behold",
+"class": "purpose",
+"who": "the brothers"
+}
+],
+"links": [
+{
+"ref": "John.5.18",
+"type": "back_reference",
+"note": "ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι",
+"to": [
+"John.5.17a"
+]
+}
+],
+"metaCandidate": "Feast of Tabernacles (Sukkot) observance in the Second Temple period (Josephus; Mishnah Sukkah).",
+"keyTerms": [
+{
+"lemma": "σκηνοπηγία",
+"gloss": "feast of Tabernacles"
+},
+{
+"lemma": "ἀδελφός",
+"gloss": "brother"
+},
+{
+"lemma": "φανερόω",
+"gloss": "show, reveal"
+}
+]
+},
+{
+"id": "John.7.6a",
+"ref": "John.7.6",
+"end": "John.7.9",
+"heb": "Ὁ καιρὸς ὁ ἐμὸς οὔπω πάρεστιν … ἐμὲ δὲ μισεῖ, ὅτι ἐγὼ μαρτυρῶ περὶ αὐτοῦ ὅτι τὰ ἔργα αὐτοῦ πονηρά ἐστιν. … ἐγὼ ⸀οὐκ ἀναβαίνω εἰς τὴν ἑορτὴν ταύτην, ὅτι ὁ ⸂ἐμὸς καιρὸς⸃ οὔπω πεπλήρωται.",
+"gloss": "My time is not yet present … but me it hates, because I testify about it that its works are evil. … I am not going up to this feast, because my time has not yet been fulfilled.",
+"claim": "Jesus tells his brothers that his time is not yet present while theirs is always ready; the world cannot hate them but hates him because he testifies that its works are evil; they should go up to the feast, but he is not going up to this feast because his time is not yet fulfilled; he remained in Galilee.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his brothers",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the world",
+"ref": "John.John.7.7",
+"note": "its works are evil"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "reply with contrast ὁ ἐμός / ὁ ὑμέτερος"
+},
+"setting": "Galilee.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐγὼ μαρτυρῶ περὶ αὐτοῦ ὅτι τὰ ἔργα αὐτοῦ πονηρά ἐστιν",
+"gloss": "because I testify about it that its works are evil",
+"class": "causal",
+"who": "the world (reason for its hatred)"
+},
+{
+"marker": "other",
+"heb": "ὅτι ὁ ⸂ἐμὸς καιρὸς⸃ οὔπω πεπλήρωται",
+"gloss": "because my time has not yet been fulfilled",
+"class": "causal",
+"who": "Jesus"
+}
+],
+"divergence": "v.8: SBLGNT οὐκ ἀναβαίνω (\"I am not going up\"); many manuscripts read οὔπω (\"not yet\"). Unverified.",
+"flag": {
+"reason": "Variant οὐκ / οὔπω in v.8 unverified; it bears directly on the claim as read alongside 7:10."
+},
+"keyTerms": [
+{
+"lemma": "καιρός",
+"gloss": "time, season"
+},
+{
+"lemma": "μισέω",
+"gloss": "hate"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "John.7.10a",
+"ref": "John.7.10",
+"end": "John.7.13",
+"heb": "τότε καὶ αὐτὸς ἀνέβη⸃, οὐ φανερῶς ἀλλὰ ὡς ἐν κρυπτῷ. … Ποῦ ἐστιν ἐκεῖνος; … οἱ μὲν ἔλεγον ὅτι Ἀγαθός ἐστιν, ἄλλοι ⸀δὲ ἔλεγον· Οὔ, ἀλλὰ πλανᾷ τὸν ὄχλον. … διὰ τὸν φόβον τῶν Ἰουδαίων",
+"gloss": "Then he also went up, not openly but as in secret. … Where is that one? … Some were saying: He is good; but others were saying: No, but he deceives the crowd. … because of the fear of the Jews",
+"claim": "The narrator states that after his brothers went up, Jesus also went up, not openly but as in secret; the Jews looked for him at the feast; there was much murmuring among the crowds, some saying he is good, others that he deceives the crowd; yet no one spoke openly of him for fear of the Jews.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "some in the crowds",
+"of": "Jesus",
+"ref": "John.John.7.12",
+"note": "he is good"
+},
+{
+"evaluator": "others in the crowds",
+"of": "Jesus",
+"ref": "John.John.7.12",
+"note": "he deceives the crowd"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "temporal clause and imperfects of reported opinion"
+},
+"setting": "Jerusalem, at the feast of Tabernacles.",
+"keyTerms": [
+{
+"lemma": "κρυπτός",
+"gloss": "secret"
+},
+{
+"lemma": "γογγυσμός",
+"gloss": "murmuring"
+},
+{
+"lemma": "πλανάω",
+"gloss": "deceive, lead astray"
+}
+]
+},
+{
+"id": "John.7.14a",
+"ref": "John.7.14",
+"end": "John.7.18",
+"heb": "Πῶς οὗτος γράμματα οἶδεν μὴ μεμαθηκώς; … Ἡ ἐμὴ διδαχὴ οὐκ ἔστιν ἐμὴ ἀλλὰ τοῦ πέμψαντός με· … γνώσεται περὶ τῆς διδαχῆς πότερον ἐκ τοῦ θεοῦ ἐστιν ἢ ἐγὼ ἀπ’ ἐμαυτοῦ λαλῶ. … ὁ δὲ ζητῶν τὴν δόξαν τοῦ πέμψαντος αὐτὸν οὗτος ἀληθής ἐστιν καὶ ἀδικία ἐν αὐτῷ οὐκ ἔστιν.",
+"gloss": "How does this one know letters, not having learned? … My teaching is not mine but of the one who sent me; … he will know concerning the teaching whether it is from God or I speak from myself. … but the one seeking the glory of the one who sent him, this one is true and unrighteousness is not in him.",
+"claim": "The narrator states that midway through the feast Jesus taught in the temple; the Jews marvelled how he knew letters without having studied; Jesus answers that his teaching is not his own but the sender's; whoever wills to do God's will shall know whether it is from God; one seeking the sender's glory is true and without unrighteousness.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews in the temple",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the one seeking the sender's glory",
+"ref": "John.John.7.18",
+"note": "is true; no unrighteousness in him"
+}
+],
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "dispute in the temple",
+"criterion": "Jesus' sayings answered by crowd objections and narrator comments"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"ambiguity": "γράμματα may mean literacy or scriptural learning; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "γράμμα",
+"gloss": "letter, learning"
+},
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "unrighteousness"
+}
+]
+},
+{
+"id": "John.7.19a",
+"ref": "John.7.19",
+"end": "John.7.20",
+"heb": "Οὐ Μωϋσῆς ⸀δέδωκεν ὑμῖν τὸν νόμον; καὶ οὐδεὶς ἐξ ὑμῶν ποιεῖ τὸν νόμον. τί με ζητεῖτε ἀποκτεῖναι; … Δαιμόνιον ἔχεις· τίς σε ζητεῖ ἀποκτεῖναι;",
+"gloss": "Has not Moses given you the law? And none of you does the law. Why do you seek to kill me? … You have a demon; who is seeking to kill you?",
+"claim": "Jesus says that Moses gave them the law yet none of them keeps the law, and asks why they seek to kill him; the crowd answers that he has a demon and asks who seeks to kill him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews in the temple",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.7.19",
+"note": "none of you does the law"
+},
+{
+"evaluator": "the crowd",
+"of": "Jesus",
+"ref": "John.John.7.20",
+"note": "you have a demon"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "dispute in the temple",
+"criterion": "Jesus' sayings answered by crowd objections and narrator comments"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"links": [
+{
+"ref": "John.5.18",
+"type": "back_reference",
+"note": "ζητεῖτε ἀποκτεῖναι recalls ἐζήτουν αὐτὸν … ἀποκτεῖναι",
+"to": [
+"John.5.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "ἀποκτείνω",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "John.7.21a",
+"ref": "John.7.21",
+"end": "John.7.24",
+"heb": "Ἓν ἔργον ἐποίησα καὶ πάντες θαυμάζετε. … Μωϋσῆς δέδωκεν ὑμῖν τὴν περιτομήν— οὐχ ὅτι ἐκ τοῦ Μωϋσέως ἐστὶν ἀλλ’ ἐκ τῶν πατέρων— … ἵνα μὴ λυθῇ ὁ νόμος Μωϋσέως, ἐμοὶ χολᾶτε ὅτι ὅλον ἄνθρωπον ὑγιῆ ἐποίησα ἐν σαββάτῳ; … μὴ κρίνετε κατ’ ὄψιν, ἀλλὰ τὴν δικαίαν κρίσιν ⸀κρίνετε.",
+"gloss": "One work I did and you all marvel. … Moses has given you circumcision—not that it is from Moses but from the fathers— … in order that the law of Moses not be broken, are you angry with me because I made a whole man well on a sabbath? … Do not judge by appearance, but judge the just judgment.",
+"claim": "Jesus states that he did one work and they all marvel; Moses gave them circumcision (which is from the fathers, not Moses) and they circumcise on the sabbath so that the law of Moses is not broken; so why be angry that he made a whole man well on the sabbath; they should not judge by appearance but judge justly.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews in the temple",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "legal argument",
+"criterion": "argument from the practice of sabbath circumcision, with parenthesis and imperative"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ λυθῇ ὁ νόμος Μωϋσέως",
+"gloss": "in order that the law of Moses not be broken",
+"class": "negative_purpose",
+"who": "those who circumcise"
+}
+],
+"links": [
+{
+"ref": "Lev.12.3",
+"type": "back_reference",
+"note": "circumcision on the eighth day: וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל",
+"to": [
+"Lev.12.1a"
+]
+},
+{
+"ref": "Gen.17.10",
+"type": "back_reference",
+"note": "circumcision from the fathers: הִמּוֹל לָכֶם כָּל־זָכָר",
+"to": [
+"Gen.17.9a"
+]
+},
+{
+"ref": "John.5.9",
+"type": "back_reference",
+"note": "Ἓν ἔργον … ὅλον ἄνθρωπον ὑγιῆ ἐποίησα ἐν σαββάτῳ recalls ἐγένετο ὑγιὴς … Ἦν δὲ σάββατον",
+"to": [
+"John.5.5a"
+]
+}
+],
+"ambiguity": "διὰ τοῦτο may conclude v.21 (\"marvel because of this\") or begin v.22; punctuation is debated.",
+"keyTerms": [
+{
+"lemma": "περιτομή",
+"gloss": "circumcision"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.7.21a -> John.5.9: Ἓν ἔργον"
+]
+},
+{
+"id": "John.7.25a",
+"ref": "John.7.25",
+"end": "John.7.27",
+"heb": "Οὐχ οὗτός ἐστιν ὃν ζητοῦσιν ἀποκτεῖναι; … μήποτε ἀληθῶς ἔγνωσαν οἱ ἄρχοντες ὅτι οὗτός ⸀ἐστιν ὁ χριστός; … ὁ δὲ χριστὸς ὅταν ἔρχηται οὐδεὶς γινώσκει πόθεν ἐστίν.",
+"gloss": "Is this not the one whom they seek to kill? … Can it be that the rulers truly knew that this is the Christ? … but the Christ, when he comes, no one knows where he is from.",
+"claim": "Some Jerusalemites ask whether this is not the man they seek to kill, who speaks openly unopposed, and whether the rulers have recognized him as the Christ; but they say they know where he is from, whereas when the Christ comes no one will know where he is from.",
+"speaker": {
+"type": "collective",
+"name": "some of the people of Jerusalem",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "reported speech",
+"criterion": "crowd voices in imperfect ἔλεγον"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"ambiguity": "The text does not state the source of the view that no one will know where the Christ is from.",
+"keyTerms": [
+{
+"lemma": "χριστός",
+"gloss": "Christ"
+},
+{
+"lemma": "πόθεν",
+"gloss": "from where"
+},
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+}
+]
+},
+{
+"id": "John.7.28a",
+"ref": "John.7.28",
+"end": "John.7.29",
+"heb": "Κἀμὲ οἴδατε καὶ οἴδατε πόθεν εἰμί· καὶ ἀπ’ ἐμαυτοῦ οὐκ ἐλήλυθα, ἀλλ’ ἔστιν ἀληθινὸς ὁ πέμψας με, ὃν ὑμεῖς οὐκ οἴδατε· … ἐγὼ οἶδα αὐτόν, ὅτι παρ’ αὐτοῦ εἰμι κἀκεῖνός με ἀπέστειλεν.",
+"gloss": "You both know me and know where I am from; and from myself I have not come, but the one who sent me is true, whom you do not know; … I know him, because I am from him and that one sent me.",
+"claim": "Jesus cries out in the temple that they know him and where he is from, yet he has not come of himself; the one who sent him is true, whom they do not know; he knows him because he is from him and was sent by him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the people in the temple",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the one who sent him",
+"ref": "John.John.7.28",
+"note": "is true"
+},
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.7.28",
+"note": "do not know the one who sent him"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "proclamation",
+"criterion": "ἔκραξεν … λέγων introducing first-person declaration"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"ambiguity": "Κἀμὲ οἴδατε may be a statement or an ironic question; the text does not mark it.",
+"keyTerms": [
+{
+"lemma": "ἀληθινός",
+"gloss": "true"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "οἶδα",
+"gloss": "know"
+}
+]
+},
+{
+"id": "John.7.30a",
+"ref": "John.7.30",
+"end": "John.7.32",
+"heb": "οὐδεὶς ἐπέβαλεν ἐπ’ αὐτὸν τὴν χεῖρα, ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ. … Ὁ χριστὸς ὅταν ἔλθῃ ⸀μὴ πλείονα ⸀σημεῖα ποιήσει ὧν οὗτος ἐποίησεν; … ἀπέστειλαν ⸂οἱ ἀρχιερεῖς καὶ οἱ Φαρισαῖοι ὑπηρέτας⸃ ἵνα πιάσωσιν αὐτόν.",
+"gloss": "No one laid a hand on him, because his hour had not yet come. … The Christ, when he comes, will he do more signs than this one has done? … the chief priests and the Pharisees sent officers in order that they might arrest him.",
+"claim": "The narrator states that they sought to arrest him but no one laid a hand on him because his hour had not yet come; many of the crowd believed, asking whether the Christ would do more signs than he; hearing this murmuring, the chief priests and Pharisees sent officers to arrest him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "imperfects and aorists with explanatory ὅτι and crowd speech"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ",
+"gloss": "because his hour had not yet come",
+"class": "causal",
+"who": "narrator (reason no one seized him)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα πιάσωσιν αὐτόν",
+"gloss": "in order that they might arrest him",
+"class": "purpose",
+"who": "the chief priests and Pharisees"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μὴ πλείονα ⸀σημεῖα ποιήσει ὧν οὗτος ἐποίησεν",
+"note": "the crowd compares the expected Christ's signs with Jesus' signs (not more)"
+},
+"links": [
+{
+"ref": "John.2.4",
+"type": "callback",
+"note": "οὔπω … ἡ ὥρα μου / οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ",
+"to": [
+"John.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πιάζω",
+"gloss": "seize, arrest"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+},
+{
+"lemma": "ὑπηρέτης",
+"gloss": "officer"
+}
+]
+},
+{
+"id": "John.7.33a",
+"ref": "John.7.33",
+"end": "John.7.36",
+"heb": "Ἔτι ⸂χρόνον μικρὸν⸃ μεθ’ ὑμῶν εἰμι καὶ ὑπάγω πρὸς τὸν πέμψαντά με. … ζητήσετέ με καὶ οὐχ ⸀εὑρήσετε, καὶ ὅπου εἰμὶ ἐγὼ ὑμεῖς οὐ δύνασθε ἐλθεῖν. … μὴ εἰς τὴν διασπορὰν τῶν Ἑλλήνων μέλλει πορεύεσθαι καὶ διδάσκειν τοὺς Ἕλληνας;",
+"gloss": "Yet a little time I am with you and I go to the one who sent me. … You will seek me and will not find, and where I am you cannot come. … Is he about to go to the dispersion of the Greeks and teach the Greeks?",
+"claim": "Jesus says he is with them a little while longer and then goes to the one who sent him; they will seek him and not find him, and where he is they cannot come; the Jews ask one another whether he means to go to the dispersion among the Greeks and teach the Greeks.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the officers and the Jews",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "saying with misunderstanding",
+"criterion": "pronouncement followed by puzzled reported speech repeating it verbatim"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"links": [
+{
+"ref": "John.7.36",
+"type": "repetition",
+"note": "Ζητήσετέ με καὶ οὐχ εὑρήσετε, καὶ ὅπου εἰμὶ ἐγὼ ὑμεῖς οὐ δύνασθε ἐλθεῖν repeated verbatim",
+"to": []
+}
+],
+"metaCandidate": "Jewish diaspora communities among Greek-speaking cities (inscriptions; Philo; Josephus).",
+"ambiguity": "\"The dispersion of the Greeks\" may mean Jews dispersed among Greeks or Greeks themselves; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "ὑπάγω",
+"gloss": "go away"
+},
+{
+"lemma": "διασπορά",
+"gloss": "dispersion"
+},
+{
+"lemma": "Ἕλλην",
+"gloss": "Greek"
+}
+]
+},
+{
+"id": "John.7.37a",
+"ref": "John.7.37",
+"end": "John.7.39",
+"heb": "Ἐν δὲ τῇ ἐσχάτῃ ἡμέρᾳ τῇ μεγάλῃ τῆς ἑορτῆς … Ἐάν τις διψᾷ ἐρχέσθω πρός με καὶ πινέτω. … ὁ πιστεύων εἰς ἐμέ, καθὼς εἶπεν ἡ γραφή, ποταμοὶ ἐκ τῆς κοιλίας αὐτοῦ ῥεύσουσιν ὕδατος ζῶντος. … τοῦτο δὲ εἶπεν περὶ τοῦ πνεύματος … οὔπω γὰρ ἦν ⸀πνεῦμα, ὅτι Ἰησοῦς ⸀οὐδέπω ἐδοξάσθη.",
+"gloss": "On the last day, the great [day] of the feast … If anyone thirsts, let him come to me and drink. … The one believing in me, as the scripture said, rivers out of his belly will flow of living water. … This he said about the spirit … for not yet was there spirit, because Jesus had not yet been glorified.",
+"claim": "On the last great day of the feast Jesus cries out that anyone who thirsts should come to him and drink, and that for the one believing in him, as the scripture said, rivers of living water will flow from his belly; the narrator explains he spoke of the spirit which believers were to receive, for the spirit was not yet, since Jesus was not yet glorified.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd at the feast",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "proclamation with citation and narrator gloss",
+"criterion": "ἔκραξεν λέγων; καθὼς εἶπεν ἡ γραφή; τοῦτο δὲ εἶπεν περί gloss"
+},
+"setting": "Last day of the feast of Tabernacles, Jerusalem temple.",
+"links": [
+{
+"ref": "Zech.14.8",
+"type": "callback",
+"note": "מַיִם־חַיִּים (living waters) going out from Jerusalem; Greek OT ὕδωρ ζῶν",
+"to": [
+"Zech.14.6a"
+]
+},
+{
+"ref": "Ezek.47.1",
+"type": "callback",
+"note": "water going out from under the threshold of the house",
+"to": [
+"Ezek.47.1a"
+]
+},
+{
+"ref": "Isa.58.11",
+"type": "callback",
+"note": "כְּמוֹצָא מַיִם (a spring of water)",
+"to": [
+"Isa.58.10a"
+]
+}
+],
+"divergence": "v.39: SBLGNT οὔπω γὰρ ἦν πνεῦμα; many manuscripts add ἅγιον and/or δεδομένον (\"the holy spirit was not yet given\"). Unverified.",
+"metaCandidate": "Water rites on the last days of Tabernacles (Mishnah Sukkah 4.9-10, 5.1-4).",
+"ambiguity": "\"His belly\" may refer to the believer or to Jesus; the punctuation of vv.37-38 allows both. No single scripture is named.",
+"flag": {
+"reason": "The cited \"scripture\" (v.38) matches no single OT text verbatim; candidates linked are unverified; punctuation of vv.37-38 uncertain; v.39 variant unverified."
+},
+"keyTerms": [
+{
+"lemma": "διψάω",
+"gloss": "thirst"
+},
+{
+"lemma": "κοιλία",
+"gloss": "belly"
+},
+{
+"lemma": "ὕδωρ ζῶν",
+"gloss": "living water"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.7.37a -> Zech.14.8: ὕδωρ ζῶν"
+]
+},
+{
+"id": "John.7.40a",
+"ref": "John.7.40",
+"end": "John.7.44",
+"heb": "Οὗτός ἐστιν ἀληθῶς ὁ προφήτης· … Οὗτός ἐστιν ὁ χριστός· … Μὴ γὰρ ἐκ τῆς Γαλιλαίας ὁ χριστὸς ἔρχεται; … οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυίδ, καὶ ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ, ⸂ἔρχεται ὁ χριστός⸃; … σχίσμα οὖν ⸂ἐγένετο ἐν τῷ ὄχλῳ⸃ δι’ αὐτόν.",
+"gloss": "This is truly the prophet. … This is the Christ. … Does the Christ come out of Galilee? … Did not the scripture say that from the seed of David, and from Bethlehem the village where David was, the Christ comes? … A division therefore came about in the crowd because of him.",
+"claim": "Some in the crowd say he is truly the prophet, others the Christ, others ask whether the Christ comes from Galilee, since the scripture says the Christ comes from David's seed and from Bethlehem, David's village; the crowd was divided, and some wanted to seize him but no one laid hands on him.",
+"speaker": {
+"type": "collective",
+"name": "the crowd",
+"mediator": null
+},
+"addressee": "one another",
+"evaluations": [
+{
+"evaluator": "some in the crowd",
+"of": "Jesus",
+"ref": "John.John.7.40",
+"note": "truly the prophet"
+},
+{
+"evaluator": "others",
+"of": "Jesus",
+"ref": "John.John.7.41",
+"note": "the Christ"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "reported debate",
+"criterion": "sequence of crowd voices ἔλεγον … ἄλλοι … οἱ δέ"
+},
+"setting": "Jerusalem temple during the feast of Tabernacles; the crowd and the Jews (7:11-15).",
+"links": [
+{
+"ref": "Mic.5.1",
+"type": "back_reference",
+"note": "Bethlehem as origin of a ruler: וְאַתָּה בֵּית־לֶחֶם אֶפְרָתָה … מִמְּךָ לִי יֵצֵא; John does not quote the wording",
+"to": [
+"Mic.4.14a"
+]
+},
+{
+"ref": "2Sam.7.12",
+"type": "back_reference",
+"note": "seed of David: וַהֲקִימֹתִי אֶת־זַרְעֲךָ אַחֲרֶיךָ; Greek OT τὸ σπέρμα σου",
+"to": [
+"2Sam.7.12a"
+]
+},
+{
+"ref": "1Sam.16.1",
+"type": "back_reference",
+"note": "Bethlehem as David's town: יִשַׁי בֵּית־הַלַּחְמִי",
+"to": [
+"1Sam.16.1a"
+]
+}
+],
+"metaCandidate": "Bethlehem as a Judean village in the first century.",
+"flag": {
+"reason": "The crowd's summary of \"the scripture\" is not a verbatim quotation; the linked passages and agreement with Hebrew or Greek OT are unverified."
+},
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "Βηθλέεμ",
+"gloss": "Bethlehem"
+},
+{
+"lemma": "σχίσμα",
+"gloss": "division"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.7.40a -> 2Sam.7.12: τὸ σπέρμα σου"
+]
+},
+{
+"id": "John.7.45a",
+"ref": "John.7.45",
+"end": "John.7.49",
+"heb": "Διὰ τί οὐκ ἠγάγετε αὐτόν; … Οὐδέποτε ⸂ἐλάλησεν οὕτως⸃ ⸀ἄνθρωπος. … Μὴ καὶ ὑμεῖς πεπλάνησθε; … μή τις ἐκ τῶν ἀρχόντων ἐπίστευσεν εἰς αὐτὸν ἢ ἐκ τῶν Φαρισαίων; … ὁ ὄχλος οὗτος ὁ μὴ γινώσκων τὸν νόμον ⸀ἐπάρατοί εἰσιν.",
+"gloss": "Why did you not bring him? … Never did a man speak thus. … Have you also been deceived? … Has anyone of the rulers believed in him, or of the Pharisees? … this crowd, which does not know the law, are accursed.",
+"claim": "The officers return to the chief priests and Pharisees, who ask why they did not bring him; the officers say no man ever spoke like this; the Pharisees ask whether they too are deceived, whether any ruler or Pharisee has believed in him, and declare that this crowd which does not know the law is accursed.",
+"speaker": {
+"type": "human",
+"name": "the Pharisees",
+"mediator": null
+},
+"addressee": "the officers",
+"evaluations": [
+{
+"evaluator": "the officers",
+"of": "Jesus",
+"ref": "John.John.7.46",
+"note": "no man ever spoke thus"
+},
+{
+"evaluator": "the Pharisees",
+"of": "the crowd",
+"ref": "John.John.7.49",
+"note": "does not know the law; accursed"
+},
+{
+"evaluator": "the Pharisees",
+"of": "the officers",
+"ref": "John.John.7.47",
+"note": "asked whether they too are deceived"
+}
+],
+"subject": [
+"law",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "report and interrogation exchange"
+},
+"setting": "Before the chief priests and Pharisees.",
+"priority": {
+"kind": "ranking",
+"heb": "Οὐδέποτε ⸂ἐλάλησεν οὕτως⸃ ⸀ἄνθρωπος",
+"note": "the officers rank Jesus' speech above any man's"
+},
+"divergence": "v.46: many manuscripts add ὡς οὗτος λαλεῖ ὁ ἄνθρωπος (or similar); SBLGNT has the short text. Unverified.",
+"keyTerms": [
+{
+"lemma": "πλανάω",
+"gloss": "deceive"
+},
+{
+"lemma": "ἐπάρατος",
+"gloss": "accursed"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "John.7.50a",
+"ref": "John.7.50",
+"end": "John.7.52",
+"heb": "Νικόδημος … ὁ ⸀ἐλθὼν πρὸς αὐτὸν ⸀πρότερον … Μὴ ὁ νόμος ἡμῶν κρίνει τὸν ἄνθρωπον ἐὰν μὴ ἀκούσῃ ⸂πρῶτον παρ’ αὐτοῦ⸃ καὶ γνῷ τί ποιεῖ; … Μὴ καὶ σὺ ἐκ τῆς Γαλιλαίας εἶ; ἐραύνησον καὶ ἴδε ὅτι ⸂ἐκ τῆς Γαλιλαίας προφήτης⸃ οὐκ ⸀ἐγείρεται.",
+"gloss": "Nicodemus … the one who had come to him before … Does our law judge the man unless it first hears from him and knows what he does? … Are you also from Galilee? Search and see that out of Galilee a prophet does not arise.",
+"claim": "Nicodemus, one of them who had come to Jesus before, asks whether their law judges a man without first hearing him and knowing what he does; they answer by asking whether he too is from Galilee, telling him to search and see that no prophet arises from Galilee.",
+"speaker": {
+"type": "human",
+"name": "Nicodemus",
+"mediator": null
+},
+"addressee": "the chief priests and Pharisees",
+"evaluations": [
+{
+"evaluator": "the Pharisees",
+"of": "Nicodemus",
+"ref": "John.John.7.52",
+"note": "asked whether he too is from Galilee"
+}
+],
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "legal question and retort"
+},
+"setting": "Council of chief priests and Pharisees.",
+"links": [
+{
+"ref": "John.3.2",
+"type": "back_reference",
+"note": "ὁ ἐλθὼν πρὸς αὐτὸν πρότερον recalls ἦλθεν πρὸς αὐτὸν νυκτός",
+"to": [
+"John.3.1a"
+]
+},
+{
+"ref": "Deut.1.16",
+"type": "back_reference",
+"note": "\"our law\" on hearing before judging: שָׁמֹעַ בֵּין־אֲחֵיכֶם וּשְׁפַטְתֶּם צֶדֶק; not quoted verbatim",
+"to": [
+"Deut.1.16a"
+]
+},
+{
+"ref": "John.5.39",
+"type": "repetition",
+"note": "ἐραυνάω used of searching (the scriptures)",
+"to": [
+"John.5.39a"
+]
+}
+],
+"divergence": "SBLGNT does not print John 7:53-8:11 (the account of the woman taken in adultery); the passage is absent from the earliest Greek manuscripts and appears at this point in many later ones (and elsewhere in some). Also v.52: SBLGNT ἐκ τῆς Γαλιλαίας προφήτης; P66 reads ὁ προφήτης (\"the prophet\"). Unverified.",
+"ambiguity": "\"Search\" has no stated object; the scriptures are implied by the parallel use in 5:39.",
+"flag": {
+"reason": "SBLGNT omits John 7:53-8:11 after this verse; the omission and the article variant in v.52 are unverified."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+},
+{
+"lemma": "ἐραυνάω",
+"gloss": "search"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.7.50a -> John.5.39: ἐραυνάω"
+]
+},
+{
+"id": "John.8.12a",
+"ref": "John.8.12",
+"end": "John.8.12",
+"heb": "Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν ⸀ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ, ἀλλ’ ἕξει τὸ φῶς τῆς ζωῆς.",
+"gloss": "I am the light of the world; the one following me will certainly not walk in the darkness, but will have the light of life.",
+"claim": "Jesus declares that he is the light of the world and that whoever follows him will not walk in darkness but will have the light of life.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "them (the Pharisees and hearers in the temple, cf. 8:13)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (self-declaration)",
+"criterion": "ἐγώ εἰμι with predicate nominative followed by participial promise"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.9.5",
+"type": "repetition",
+"note": "shares φῶς ... τοῦ κόσμου",
+"to": [
+"John.9.3a"
+]
+},
+{
+"ref": "John.12.46",
+"type": "repetition",
+"note": "shares φῶς and ἐν τῇ σκοτίᾳ",
+"to": [
+"John.12.44a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "κόσμος",
+"gloss": "world"
+},
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+},
+{
+"lemma": "σκοτία",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "John.8.13a",
+"ref": "John.8.13",
+"end": "John.8.13",
+"heb": "Σὺ περὶ σεαυτοῦ μαρτυρεῖς· ἡ μαρτυρία σου οὐκ ἔστιν ἀληθής.",
+"gloss": "You testify about yourself; your testimony is not true.",
+"claim": "The Pharisees tell Jesus that his testimony about himself is not true.",
+"speaker": {
+"type": "collective",
+"name": "the Pharisees",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "the Pharisees",
+"of": "Jesus",
+"ref": "John.8.13",
+"note": "his self-testimony is not true"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.5.31",
+"type": "repetition",
+"note": "shares ἐὰν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ ... ἡ μαρτυρία μου οὐκ ἔστιν ἀληθής (Jesus' own earlier words)",
+"to": [
+"John.5.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἀληθής",
+"gloss": "true"
+}
+]
+},
+{
+"id": "John.8.14a",
+"ref": "John.8.14",
+"end": "John.8.16",
+"heb": "Κἂν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ, ἀληθής ἐστιν ἡ μαρτυρία μου, ὅτι οἶδα πόθεν ἦλθον καὶ ποῦ ὑπάγω· … ὑμεῖς κατὰ τὴν σάρκα κρίνετε, ἐγὼ οὐ κρίνω οὐδένα. … ὅτι μόνος οὐκ εἰμί, ἀλλ’ ἐγὼ καὶ ὁ πέμψας με πατήρ.",
+"gloss": "Even if I testify about myself, my testimony is true, because I know where I came from and where I am going … You judge according to the flesh; I judge no one … because I am not alone, but I and the one who sent me, the Father.",
+"claim": "Jesus answers that his testimony is true because he knows where he came from and where he goes, that they judge according to the flesh while he judges no one, and that if he judges, his judgment is true because the Father who sent him is with him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "John.8.15",
+"note": "they judge according to the flesh and do not know where he comes from"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "8:16 ἀληθινή; some manuscripts read ἀληθής (SBL apparatus mark ⸀). 8:14 ἢ / καί variant. Unverified.",
+"flag": {
+"reason": "Textual variants marked in SBL at 8:14 and 8:16; unverified."
+},
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "πέμπω",
+"gloss": "send"
+}
+]
+},
+{
+"id": "John.8.17a",
+"ref": "John.8.17",
+"end": "John.8.18",
+"heb": "καὶ ἐν τῷ νόμῳ δὲ τῷ ὑμετέρῳ γέγραπται ὅτι δύο ἀνθρώπων ἡ μαρτυρία ἀληθής ἐστιν. … ἐγώ εἰμι ὁ μαρτυρῶν περὶ ἐμαυτοῦ καὶ μαρτυρεῖ περὶ ἐμοῦ ὁ πέμψας με πατήρ.",
+"gloss": "And in your law also it is written that the testimony of two men is true. I am the one testifying about myself, and the Father who sent me testifies about me.",
+"claim": "Jesus states that their law writes that the testimony of two men is true, and that he testifies about himself and the Father who sent him testifies about him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"subject": [
+"the_text",
+"law",
+"god_nature"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "Deut.19.15",
+"type": "back_reference",
+"note": "γέγραπται ... δύο ἀνθρώπων ἡ μαρτυρία; Deut 19:15 עַל־פִּי שְׁנֵי עֵדִים / LXX ἐπὶ στόματος δύο μαρτύρων; John's wording agrees verbatim with neither (paraphrase); unverified",
+"to": [
+"Deut.19.15a"
+]
+},
+{
+"ref": "Deut.17.6",
+"type": "back_reference",
+"note": "two witnesses: שְׁנַיִם עֵדִים; not verbatim; unverified",
+"to": [
+"Deut.17.6a"
+]
+}
+],
+"flag": {
+"reason": "Citation of the law is a paraphrase; correspondence to Hebrew or Greek wording unverified."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "δύο",
+"gloss": "two"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.8.17a -> Deut.19.15: γέγραπται",
+"link_words_not_in_target: John.8.17a -> Deut.19.15: δύο ἀνθρώπων ἡ μαρτυρία",
+"link_words_not_in_target: John.8.17a -> Deut.19.15: ἐπὶ στόματος δύο μαρτύρων"
+]
+},
+{
+"id": "John.8.19a",
+"ref": "John.8.19",
+"end": "John.8.19",
+"heb": "Ποῦ ἐστιν ὁ πατήρ σου; ἀπεκρίθη Ἰησοῦς· Οὔτε ἐμὲ οἴδατε οὔτε τὸν πατέρα μου· εἰ ἐμὲ ᾔδειτε, καὶ τὸν πατέρα μου ⸂ἂν ᾔδειτε⸃.",
+"gloss": "Where is your father? Jesus answered: You know neither me nor my Father; if you knew me, you would know my Father also.",
+"claim": "They ask where his father is; Jesus replies that they know neither him nor his Father, and that knowing him would mean knowing his Father.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "John.8.19",
+"note": "they know neither him nor his Father"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.14.7",
+"type": "repetition",
+"note": "shares εἰ ... με ... καὶ τὸν πατέρα μου ἂν ᾔδειτε",
+"to": [
+"John.14.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "οἶδα",
+"gloss": "know"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+}
+]
+},
+{
+"id": "John.8.20a",
+"ref": "John.8.20",
+"end": "John.8.20",
+"heb": "ταῦτα τὰ ῥήματα ⸀ἐλάλησεν ἐν τῷ γαζοφυλακίῳ διδάσκων ἐν τῷ ἱερῷ· καὶ οὐδεὶς ἐπίασεν αὐτόν, ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ.",
+"gloss": "These words he spoke in the treasury, teaching in the temple; and no one seized him, because his hour had not yet come.",
+"claim": "The narrator states that Jesus spoke these words in the treasury while teaching in the temple and that no one seized him because his hour had not yet come.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrator's comment",
+"criterion": "third-person explanatory aside (δέ/γάρ) interrupting narrative, giving reason or interpretation"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.7.30",
+"type": "repetition",
+"note": "shares οὐδεὶς ... ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ",
+"to": [
+"John.7.30a"
+]
+},
+{
+"ref": "John.12.23",
+"type": "formula",
+"note": "ἡ ὥρα: 'the hour has come'",
+"to": [
+"John.12.23a"
+]
+}
+],
+"metaCandidate": "Herodian temple treasury (Josephus, Mishnah Sheqalim on treasury chests)",
+"keyTerms": [
+{
+"lemma": "γαζοφυλάκιον",
+"gloss": "treasury"
+},
+{
+"lemma": "ἱερόν",
+"gloss": "temple"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+},
+{
+"lemma": "πιάζω",
+"gloss": "seize"
+}
+]
+},
+{
+"id": "John.8.21a",
+"ref": "John.8.21",
+"end": "John.8.22",
+"heb": "Ἐγὼ ὑπάγω καὶ ζητήσετέ με, καὶ ἐν τῇ ἁμαρτίᾳ ὑμῶν ἀποθανεῖσθε· ὅπου ἐγὼ ὑπάγω ὑμεῖς οὐ δύνασθε ἐλθεῖν. … Μήτι ἀποκτενεῖ ἑαυτὸν ὅτι λέγει· Ὅπου ἐγὼ ὑπάγω ὑμεῖς οὐ δύνασθε ἐλθεῖν;",
+"gloss": "I am going away and you will seek me, and in your sin you will die; where I am going you cannot come … Surely he will not kill himself, since he says: Where I am going you cannot come?",
+"claim": "Jesus tells them that he is going away, that they will seek him and die in their sin, and that they cannot come where he goes; the Jews ask whether he will kill himself.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "them (the Jews)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.7.34",
+"type": "repetition",
+"note": "shares ζητήσετέ με ... ὅπου ... ὑμεῖς οὐ δύνασθε ἐλθεῖν",
+"to": [
+"John.7.33a"
+]
+},
+{
+"ref": "John.13.33",
+"type": "back_reference",
+"note": "13:33 καθὼς εἶπον τοῖς Ἰουδαίοις ὅτι Ὅπου ἐγὼ ὑπάγω ὑμεῖς οὐ δύνασθε ἐλθεῖν",
+"to": [
+"John.13.33a"
+]
+}
+],
+"ambiguity": "The referent of 'where I go' is not stated in the passage; the Jews' question shows they do not understand it.",
+"keyTerms": [
+{
+"lemma": "ὑπάγω",
+"gloss": "go away"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "ἀποθνῄσκω",
+"gloss": "die"
+},
+{
+"lemma": "ζητέω",
+"gloss": "seek"
+}
+]
+},
+{
+"id": "John.8.23a",
+"ref": "John.8.23",
+"end": "John.8.24",
+"heb": "Ὑμεῖς ἐκ τῶν κάτω ἐστέ, ἐγὼ ἐκ τῶν ἄνω εἰμί· ὑμεῖς ἐκ ⸂τούτου τοῦ κόσμου⸃ ἐστέ, ἐγὼ οὐκ εἰμὶ ἐκ τοῦ κόσμου τούτου. … ἐὰν γὰρ μὴ πιστεύσητε ὅτι ἐγώ εἰμι, ἀποθανεῖσθε ἐν ταῖς ἁμαρτίαις ὑμῶν.",
+"gloss": "You are from the things below, I am from the things above; you are of this world, I am not of this world … for unless you believe that I am, you will die in your sins.",
+"claim": "Jesus declares that they are from below and of this world while he is from above and not of this world, and that unless they believe that 'I am' they will die in their sins.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.23",
+"note": "they are from below and of this world"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "Isa.43.10",
+"type": "formula",
+"note": "absolute ἐγώ εἰμι with πιστεύσητε ὅτι, cf. LXX Isa 43:10 ἵνα ... πιστεύσητε ... ὅτι ἐγώ εἰμι; Hebrew כִּי־אֲנִי הוּא; agreement is with the Greek wording; unverified",
+"to": [
+"Isa.43.10a"
+]
+}
+],
+"ambiguity": "ἐγώ εἰμι stands without a predicate; the text does not supply one.",
+"flag": {
+"reason": "Absolute ἐγώ εἰμι without stated predicate; reading as a full assertion versus ellipsis is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἄνω",
+"gloss": "above"
+},
+{
+"lemma": "κάτω",
+"gloss": "below"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "εἰμί",
+"gloss": "be"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.8.23a -> Isa.43.10: ἵνα",
+"link_words_not_in_target: John.8.23a -> Isa.43.10: ἐγώ εἰμι",
+"link_words_not_in_target: John.8.23a -> Isa.43.10: πιστεύσητε ὅτι",
+"link_words_not_in_target: John.8.23a -> Isa.43.10: πιστεύσητε",
+"link_words_not_in_target: John.8.23a -> Isa.43.10: ὅτι ἐγώ εἰμι"
+]
+},
+{
+"id": "John.8.25a",
+"ref": "John.8.25",
+"end": "John.8.27",
+"heb": "Σὺ τίς εἶ; ⸀εἶπεν αὐτοῖς ὁ Ἰησοῦς· Τὴν ἀρχὴν ⸂ὅ τι⸃ καὶ λαλῶ ὑμῖν; … ὁ πέμψας με ἀληθής ἐστιν, κἀγὼ ἃ ἤκουσα παρ’ αὐτοῦ ταῦτα ⸀λαλῶ εἰς τὸν κόσμον. … οὐκ ἔγνωσαν ὅτι τὸν πατέρα αὐτοῖς ἔλεγεν.",
+"gloss": "Who are you? … (At) the beginning, what I am even speaking to you? … The one who sent me is true, and what I heard from him, these things I speak to the world. They did not know that he spoke to them of the Father.",
+"claim": "Asked who he is, Jesus replies with an obscure phrase about what he has been telling them from the beginning, states that the one who sent him is true and that he speaks to the world what he heard from him; the narrator states that they did not understand that he spoke of the Father.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Jews",
+"ref": "John.8.27",
+"note": "they did not know he spoke of the Father"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "8:25 ὅ τι / ὅτι divisible differently (SBL marks variant); P66 reads εἶπον ὑμῖν τὴν ἀρχήν; unverified.",
+"flag": {
+"reason": "Syntax of Τὴν ἀρχὴν ὅ τι καὶ λαλῶ ὑμῖν is notoriously uncertain (question, exclamation or statement); rendering tentative."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχή",
+"gloss": "beginning"
+},
+{
+"lemma": "πέμπω",
+"gloss": "send"
+},
+{
+"lemma": "ἀληθής",
+"gloss": "true"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "John.8.28a",
+"ref": "John.8.28",
+"end": "John.8.29",
+"heb": "Ὅταν ὑψώσητε τὸν υἱὸν τοῦ ἀνθρώπου, τότε γνώσεσθε ὅτι ἐγώ εἰμι, καὶ ἀπ’ ἐμαυτοῦ ποιῶ οὐδέν, ἀλλὰ καθὼς ἐδίδαξέν με ὁ ⸀πατὴρ ταῦτα λαλῶ. … καὶ ὁ πέμψας με μετ’ ἐμοῦ ἐστιν· οὐκ ἀφῆκέν με ⸀μόνον, ὅτι ἐγὼ τὰ ἀρεστὰ αὐτῷ ποιῶ πάντοτε.",
+"gloss": "When you lift up the Son of Man, then you will know that I am, and from myself I do nothing, but as the Father taught me, these things I speak. And the one who sent me is with me; he has not left me alone, because I always do the things pleasing to him.",
+"claim": "Jesus states that when they lift up the Son of Man they will know that 'I am', that he does nothing from himself but speaks as the Father taught him, and that the sender has not left him alone because he always does what pleases him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"links": [
+{
+"ref": "John.3.14",
+"type": "repetition",
+"note": "shares ὑψόω with τὸν υἱὸν τοῦ ἀνθρώπου",
+"to": [
+"John.3.13a"
+]
+},
+{
+"ref": "John.12.32",
+"type": "repetition",
+"note": "shares ὑψωθῶ",
+"to": [
+"John.12.31a"
+]
+},
+{
+"ref": "Isa.43.10",
+"type": "formula",
+"note": "γνώσεσθε ὅτι ἐγώ εἰμι, cf. LXX Isa 43:10 γνῶτε ... ὅτι ἐγώ εἰμι; Greek wording; unverified",
+"to": [
+"Isa.43.10a"
+]
+}
+],
+"ambiguity": "ἐγώ εἰμι again without predicate.",
+"keyTerms": [
+{
+"lemma": "ὑψόω",
+"gloss": "lift up"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "Son of Man"
+},
+{
+"lemma": "διδάσκω",
+"gloss": "teach"
+},
+{
+"lemma": "ἀρεστός",
+"gloss": "pleasing"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.8.28a -> John.3.14: ὑψόω",
+"link_words_in_neither: John.8.28a -> Isa.43.10: γνῶτε",
+"link_words_not_in_target: John.8.28a -> Isa.43.10: γνώσεσθε ὅτι ἐγώ εἰμι",
+"link_words_not_in_target: John.8.28a -> Isa.43.10: ὅτι ἐγώ εἰμι"
+]
+},
+{
+"id": "John.8.30a",
+"ref": "John.8.30",
+"end": "John.8.30",
+"heb": "ταῦτα αὐτοῦ λαλοῦντος πολλοὶ ἐπίστευσαν εἰς αὐτόν.",
+"gloss": "As he was speaking these things, many believed in him.",
+"claim": "The narrator states that while he spoke these things many believed in him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/imperfect narrative chain with οὖν/δέ connectives, third-person report"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "John.8.31a",
+"ref": "John.8.31",
+"end": "John.8.32",
+"heb": "Ἐὰν ὑμεῖς μείνητε ἐν τῷ λόγῳ τῷ ἐμῷ, ἀληθῶς μαθηταί μού ἐστε, … καὶ γνώσεσθε τὴν ἀλήθειαν, καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς.",
+"gloss": "If you remain in my word, you are truly my disciples, and you will know the truth, and the truth will set you free.",
+"claim": "Jesus tells the Jews who had believed him that if they remain in his word they are truly his disciples, will know the truth, and the truth will make them free.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews who had believed him",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "μένω",
+"gloss": "remain"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "ἐλευθερόω",
+"gloss": "set free"
+}
+]
+},
+{
+"id": "John.8.33a",
+"ref": "John.8.33",
+"end": "John.8.33",
+"heb": "Σπέρμα Ἀβραάμ ἐσμεν καὶ οὐδενὶ δεδουλεύκαμεν πώποτε· πῶς σὺ λέγεις ὅτι Ἐλεύθεροι γενήσεσθε;",
+"gloss": "We are seed of Abraham and have never been enslaved to anyone; how do you say: You will become free?",
+"claim": "They answer that they are Abraham's seed and have never been slaves to anyone, and ask how he can say they will become free.",
+"speaker": {
+"type": "collective",
+"name": "the Jews who had believed him",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "Ἀβραάμ",
+"gloss": "Abraham"
+},
+{
+"lemma": "δουλεύω",
+"gloss": "be enslaved"
+}
+]
+},
+{
+"id": "John.8.34a",
+"ref": "John.8.34",
+"end": "John.8.36",
+"heb": "πᾶς ὁ ποιῶν τὴν ἁμαρτίαν δοῦλός ἐστιν τῆς ἁμαρτίας· … ὁ δὲ δοῦλος οὐ μένει ἐν τῇ οἰκίᾳ εἰς τὸν αἰῶνα· ⸀ὁ υἱὸς μένει εἰς τὸν αἰῶνα. … ἐὰν οὖν ὁ υἱὸς ὑμᾶς ἐλευθερώσῃ, ὄντως ἐλεύθεροι ἔσεσθε.",
+"gloss": "Everyone doing sin is a slave of sin; and the slave does not remain in the house forever; the son remains forever. If then the son sets you free, you will be free indeed.",
+"claim": "Jesus declares that everyone who does sin is a slave of sin, that the slave does not remain in the house forever while the son does, and that if the son frees them they will be truly free.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "8:34 τῆς ἁμαρτίας absent in some witnesses (D, some Old Latin); 8:35 ὁ υἱός variant (SBL ⸀). Unverified.",
+"flag": {
+"reason": "Textual variants at 8:34-35; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "ἐλευθερόω",
+"gloss": "set free"
+}
+]
+},
+{
+"id": "John.8.37a",
+"ref": "John.8.37",
+"end": "John.8.38",
+"heb": "οἶδα ὅτι σπέρμα Ἀβραάμ ἐστε· ἀλλὰ ζητεῖτέ με ἀποκτεῖναι, ὅτι ὁ λόγος ὁ ἐμὸς οὐ χωρεῖ ἐν ὑμῖν. … ἑώρακα παρὰ τῷ ⸀πατρὶ λαλῶ· καὶ ὑμεῖς οὖν ⸂ἃ ἠκούσατε⸃ παρὰ ⸂τοῦ πατρὸς⸃ ποιεῖτε.",
+"gloss": "I know that you are seed of Abraham; but you seek to kill me, because my word has no room in you … I have seen with the Father I speak; and you then do what you heard from the father.",
+"claim": "Jesus grants that they are Abraham's seed but says they seek to kill him because his word finds no place in them; he speaks what he has seen with the Father, and they do what they heard from their father.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.37",
+"note": "they seek to kill him; his word has no room in them"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "8:38 several variants (μου after πατρί; ἑωράκατε for ἠκούσατε; τοῦ πατρὸς ὑμῶν); SBL marks them. Whether 'the father' in 38b is the same Father is affected. Unverified.",
+"ambiguity": "The father of 8:38b is not named in SBL text; 8:41-44 later identifies it.",
+"flag": {
+"reason": "Variants at 8:38 affect whether the second 'father' is God or another; unverified."
+},
+"keyTerms": [
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "ἀποκτείνω",
+"gloss": "kill"
+},
+{
+"lemma": "χωρέω",
+"gloss": "have room"
+},
+{
+"lemma": "ὁράω",
+"gloss": "see"
+}
+]
+},
+{
+"id": "John.8.39a",
+"ref": "John.8.39",
+"end": "John.8.41",
+"heb": "Ὁ πατὴρ ἡμῶν Ἀβραάμ ἐστιν. λέγει αὐτοῖς ὁ Ἰησοῦς· Εἰ τέκνα τοῦ Ἀβραάμ ⸀ἐστε, τὰ ἔργα τοῦ Ἀβραὰμ ⸀ἐποιεῖτε· … νῦν δὲ ζητεῖτέ με ἀποκτεῖναι, ἄνθρωπον ὃς τὴν ἀλήθειαν ὑμῖν λελάληκα ἣν ἤκουσα παρὰ τοῦ θεοῦ· τοῦτο Ἀβραὰμ οὐκ ἐποίησεν. … ὑμεῖς ποιεῖτε τὰ ἔργα τοῦ πατρὸς ὑμῶν.",
+"gloss": "Our father is Abraham. Jesus says: If you are children of Abraham, you would be doing the works of Abraham; but now you seek to kill me, a man who has spoken to you the truth which I heard from God; this Abraham did not do. You do the works of your father.",
+"claim": "They claim Abraham as their father; Jesus answers that Abraham's children would do Abraham's works, that they seek to kill him who spoke the truth heard from God, which Abraham did not do, and that they do their father's works.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Abraham",
+"ref": "John.8.40",
+"note": "Abraham did not seek to kill one who spoke truth from God"
+},
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.41",
+"note": "they do the works of their (other) father"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "8:39 ἐστε / ἦτε and ἐποιεῖτε / ποιεῖτε (+ἄν) variants marked in SBL; unverified.",
+"flag": {
+"reason": "Conditional mixed by variant in 8:39; unverified."
+},
+"keyTerms": [
+{
+"lemma": "τέκνον",
+"gloss": "child"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "Ἀβραάμ",
+"gloss": "Abraham"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "John.8.41b",
+"ref": "John.8.41",
+"end": "John.8.41",
+"heb": "Ἡμεῖς ἐκ πορνείας ⸂οὐ γεγεννήμεθα⸃· ἕνα πατέρα ἔχομεν τὸν θεόν.",
+"gloss": "We were not born of fornication; we have one father, God.",
+"claim": "They reply that they were not born of fornication and that they have one father, God.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"ambiguity": "Whether the retort implies an insinuation about Jesus' birth is not stated.",
+"keyTerms": [
+{
+"lemma": "πορνεία",
+"gloss": "fornication"
+},
+{
+"lemma": "γεννάω",
+"gloss": "beget"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+}
+]
+},
+{
+"id": "John.8.42a",
+"ref": "John.8.42",
+"end": "John.8.43",
+"heb": "Εἰ ὁ θεὸς πατὴρ ὑμῶν ἦν ἠγαπᾶτε ἂν ἐμέ, ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον καὶ ἥκω· οὐδὲ γὰρ ἀπ’ ἐμαυτοῦ ἐλήλυθα, ἀλλ’ ἐκεῖνός με ἀπέστειλεν. … διὰ τί τὴν λαλιὰν τὴν ἐμὴν οὐ γινώσκετε; ὅτι οὐ δύνασθε ἀκούειν τὸν λόγον τὸν ἐμόν.",
+"gloss": "If God were your father, you would love me, for I came out from God and am here; for I have not come from myself, but that one sent me. Why do you not understand my speech? Because you cannot hear my word.",
+"claim": "Jesus declares that if God were their father they would love him, since he came out from God and was sent by him, and that they do not understand his speech because they cannot hear his word.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.43",
+"note": "they cannot hear his word"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "ἐξέρχομαι",
+"gloss": "come out"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "λαλιά",
+"gloss": "speech"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+}
+]
+},
+{
+"id": "John.8.44a",
+"ref": "John.8.44",
+"end": "John.8.44",
+"heb": "ὑμεῖς ἐκ τοῦ πατρὸς τοῦ διαβόλου ἐστὲ καὶ τὰς ἐπιθυμίας τοῦ πατρὸς ὑμῶν θέλετε ποιεῖν. ἐκεῖνος ἀνθρωποκτόνος ἦν ἀπ’ ἀρχῆς, καὶ ἐν τῇ ἀληθείᾳ ⸂οὐκ ἔστηκεν⸃, ὅτι οὐκ ἔστιν ἀλήθεια ἐν αὐτῷ. ὅταν λαλῇ τὸ ψεῦδος, ἐκ τῶν ἰδίων λαλεῖ, ὅτι ψεύστης ἐστὶν καὶ ὁ πατὴρ αὐτοῦ.",
+"gloss": "You are from the father, the devil, and you want to do the desires of your father. That one was a man-killer from the beginning, and did not stand in the truth, because there is no truth in him. Whenever he speaks the lie, he speaks from his own, because he is a liar and the father of it.",
+"claim": "Jesus tells them that they are of their father the devil and want to do his desires; the devil was a murderer from the beginning, does not stand in the truth, and is a liar and the father of the lie.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.44",
+"note": "they are of their father the devil"
+},
+{
+"evaluator": "Jesus",
+"of": "the devil",
+"ref": "John.8.44",
+"note": "murderer from the beginning, no truth in him, liar and father of the lie"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"ambiguity": "καὶ ὁ πατὴρ αὐτοῦ: 'father of it (the lie)' or 'of him (the liar)'; the antecedent is open.",
+"keyTerms": [
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+},
+{
+"lemma": "ἀνθρωποκτόνος",
+"gloss": "murderer"
+},
+{
+"lemma": "ψεῦδος",
+"gloss": "lie"
+},
+{
+"lemma": "ψεύστης",
+"gloss": "liar"
+}
+]
+},
+{
+"id": "John.8.45a",
+"ref": "John.8.45",
+"end": "John.8.47",
+"heb": "ἐγὼ δὲ ὅτι τὴν ἀλήθειαν λέγω, οὐ πιστεύετέ μοι. … τίς ἐξ ὑμῶν ἐλέγχει με περὶ ἁμαρτίας; … ὁ ὢν ἐκ τοῦ θεοῦ τὰ ῥήματα τοῦ θεοῦ ἀκούει· διὰ τοῦτο ὑμεῖς οὐκ ἀκούετε ὅτι ἐκ τοῦ θεοῦ οὐκ ἐστέ.",
+"gloss": "But I, because I speak the truth, you do not believe me … Which of you convicts me of sin? … The one who is from God hears the words of God; for this reason you do not hear, because you are not from God.",
+"claim": "Jesus states that they do not believe him because he speaks the truth, challenges them to convict him of sin, and says that whoever is from God hears God's words and that they do not hear because they are not from God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.47",
+"note": "they are not from God"
+},
+{
+"evaluator": "Jesus",
+"of": "Jesus",
+"ref": "John.8.46",
+"note": "implicitly none can convict him of sin"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "convict"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+}
+]
+},
+{
+"id": "John.8.48a",
+"ref": "John.8.48",
+"end": "John.8.48",
+"heb": "Οὐ καλῶς λέγομεν ἡμεῖς ὅτι Σαμαρίτης εἶ σὺ καὶ δαιμόνιον ἔχεις;",
+"gloss": "Do we not say well that you are a Samaritan and have a demon?",
+"claim": "The Jews say that they rightly call Jesus a Samaritan who has a demon.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "the Jews",
+"of": "Jesus",
+"ref": "John.8.48",
+"note": "a Samaritan with a demon"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "Σαμαρίτης",
+"gloss": "Samaritan"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+}
+]
+},
+{
+"id": "John.8.49a",
+"ref": "John.8.49",
+"end": "John.8.50",
+"heb": "Ἐγὼ δαιμόνιον οὐκ ἔχω, ἀλλὰ τιμῶ τὸν πατέρα μου, καὶ ὑμεῖς ἀτιμάζετέ με. … ἐγὼ δὲ οὐ ζητῶ τὴν δόξαν μου· ἔστιν ὁ ζητῶν καὶ κρίνων.",
+"gloss": "I do not have a demon, but I honour my Father, and you dishonour me. But I do not seek my glory; there is one who seeks and judges.",
+"claim": "Jesus denies having a demon, says he honours his Father while they dishonour him, and that he does not seek his own glory, for there is one who seeks it and judges.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.49",
+"note": "they dishonour him"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "τιμάω",
+"gloss": "honour"
+},
+{
+"lemma": "ἀτιμάζω",
+"gloss": "dishonour"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "John.8.51a",
+"ref": "John.8.51",
+"end": "John.8.51",
+"heb": "ἀμὴν ἀμὴν λέγω ὑμῖν, ἐάν τις τὸν ⸂ἐμὸν λόγον⸃ τηρήσῃ, θάνατον οὐ μὴ θεωρήσῃ εἰς τὸν αἰῶνα.",
+"gloss": "Amen, amen I say to you, if anyone keeps my word, he will certainly not see death forever.",
+"claim": "Jesus solemnly declares that whoever keeps his word will never see death.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "solemn pronouncement",
+"criterion": "ἀμὴν ἀμὴν λέγω ὑμῖν formula with conditional promise"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "θάνατος",
+"gloss": "death"
+}
+]
+},
+{
+"id": "John.8.52a",
+"ref": "John.8.52",
+"end": "John.8.53",
+"heb": "Νῦν ἐγνώκαμεν ὅτι δαιμόνιον ἔχεις. Ἀβραὰμ ἀπέθανεν καὶ οἱ προφῆται, καὶ σὺ λέγεις· Ἐάν τις τὸν λόγον μου τηρήσῃ, οὐ μὴ γεύσηται θανάτου εἰς τὸν αἰῶνα· … μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἀβραάμ, ὅστις ἀπέθανεν; καὶ οἱ προφῆται ἀπέθανον· τίνα ⸀σεαυτὸν ποιεῖς;",
+"gloss": "Now we know that you have a demon. Abraham died, and the prophets, and you say: If anyone keeps my word, he will certainly not taste death forever. You are not greater than our father Abraham, who died? And the prophets died; whom do you make yourself?",
+"claim": "The Jews say they now know he has a demon, since Abraham and the prophets died, and ask whether he is greater than Abraham and whom he makes himself.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "the Jews",
+"of": "Jesus",
+"ref": "John.8.52",
+"note": "has a demon"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἀβραάμ",
+"note": "the Jews question whether Jesus is greater than Abraham (comparative in a question expecting no)"
+},
+"links": [
+{
+"ref": "John.8.51",
+"type": "repetition",
+"note": "quotes Jesus' saying with γεύσηται θανάτου for θεωρήσῃ θάνατον",
+"to": [
+"John.8.51a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "μείζων",
+"gloss": "greater"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "γεύομαι",
+"gloss": "taste"
+}
+]
+},
+{
+"id": "John.8.54a",
+"ref": "John.8.54",
+"end": "John.8.55",
+"heb": "Ἐὰν ἐγὼ ⸀δοξάσω ἐμαυτόν, ἡ δόξα μου οὐδέν ἐστιν· ἔστιν ὁ πατήρ μου ὁ δοξάζων με, … καὶ οὐκ ἐγνώκατε αὐτόν, ἐγὼ δὲ οἶδα αὐτόν· κἂν εἴπω ὅτι οὐκ οἶδα αὐτόν, ἔσομαι ὅμοιος ⸀ὑμῖν ψεύστης· ἀλλὰ οἶδα αὐτὸν καὶ τὸν λόγον αὐτοῦ τηρῶ.",
+"gloss": "If I glorify myself, my glory is nothing; it is my Father who glorifies me … and you have not known him, but I know him; and if I say that I do not know him, I will be like you, a liar; but I know him and keep his word.",
+"claim": "Jesus says that self-glorification would be nothing, that his Father whom they call their God glorifies him, that they have not known him while he knows him and keeps his word, and that to deny it would make him a liar like them.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Jews",
+"ref": "John.8.55",
+"note": "they have not known God; they are liars"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"keyTerms": [
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "οἶδα",
+"gloss": "know"
+},
+{
+"lemma": "ψεύστης",
+"gloss": "liar"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "John.8.56a",
+"ref": "John.8.56",
+"end": "John.8.56",
+"heb": "Ἀβραὰμ ὁ πατὴρ ὑμῶν ἠγαλλιάσατο ἵνα ἴδῃ τὴν ἡμέραν τὴν ἐμήν, καὶ εἶδεν καὶ ἐχάρη.",
+"gloss": "Abraham your father exulted that he should see my day, and he saw and rejoiced.",
+"claim": "Jesus declares that their father Abraham exulted to see his day, and saw it and rejoiced.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Abraham",
+"ref": "John.8.56",
+"note": "rejoiced to see Jesus' day"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἠγαλλιάσατο ἵνα ἴδῃ",
+"gloss": "exulted that he should see",
+"class": "content",
+"who": "Abraham's rejoicing"
+}
+],
+"ambiguity": "When and how Abraham saw the day is not stated.",
+"flag": {
+"reason": "ἵνα after ἀγαλλιάομαι is unusual; content versus purpose classification uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀγαλλιάω",
+"gloss": "exult"
+},
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "χαίρω",
+"gloss": "rejoice"
+}
+]
+},
+{
+"id": "John.8.57a",
+"ref": "John.8.57",
+"end": "John.8.57",
+"heb": "Πεντήκοντα ἔτη οὔπω ἔχεις καὶ Ἀβραὰμ ἑώρακας;",
+"gloss": "You do not yet have fifty years, and you have seen Abraham?",
+"claim": "The Jews object that he is not yet fifty years old and ask whether he has seen Abraham.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"divergence": "Some witnesses (P75, Sinaiticus*, Sahidic) read 'and Abraham has seen you' (ἑώρακέν σε); unverified.",
+"flag": {
+"reason": "Textual variant on who saw whom; unverified."
+},
+"keyTerms": [
+{
+"lemma": "πεντήκοντα",
+"gloss": "fifty"
+},
+{
+"lemma": "ἔτος",
+"gloss": "year"
+}
+]
+},
+{
+"id": "John.8.58a",
+"ref": "John.8.58",
+"end": "John.8.58",
+"heb": "Ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί.",
+"gloss": "Amen, amen I say to you, before Abraham came to be, I am.",
+"claim": "Jesus solemnly declares: before Abraham came into being, 'I am'.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "solemn pronouncement",
+"criterion": "ἀμὴν ἀμὴν formula with absolute ἐγὼ εἰμί contrasted with γενέσθαι"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"priority": {
+"kind": "ranking",
+"heb": "πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί",
+"note": "temporal precedence of Jesus' 'I am' over Abraham's coming to be"
+},
+"ambiguity": "ἐγὼ εἰμί stands absolutely, without predicate.",
+"keyTerms": [
+{
+"lemma": "γίνομαι",
+"gloss": "come to be"
+},
+{
+"lemma": "εἰμί",
+"gloss": "be"
+},
+{
+"lemma": "πρίν",
+"gloss": "before"
+}
+]
+},
+{
+"id": "John.8.59a",
+"ref": "John.8.59",
+"end": "John.8.59",
+"heb": "ἦραν οὖν λίθους ἵνα βάλωσιν ἐπ’ αὐτόν· Ἰησοῦς δὲ ἐκρύβη καὶ ἐξῆλθεν ἐκ τοῦ ⸀ἱεροῦ.",
+"gloss": "So they took up stones to throw at him; but Jesus was hidden and went out of the temple.",
+"claim": "The narrator states that they picked up stones to throw at him, but Jesus was hidden and left the temple.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/imperfect narrative chain with οὖν/δέ connectives, third-person report"
+},
+"setting": "Jerusalem, the temple treasury (8:20), at the time of the feast of Tabernacles (7:2, 7:37); Jesus disputes with Pharisees and Jews.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα βάλωσιν ἐπ’ αὐτόν",
+"gloss": "in order to throw at him",
+"class": "purpose",
+"who": "the Jews"
+}
+],
+"divergence": "Some later manuscripts add 'passing through the midst of them, and so passed by'; unverified.",
+"keyTerms": [
+{
+"lemma": "λίθος",
+"gloss": "stone"
+},
+{
+"lemma": "κρύπτω",
+"gloss": "hide"
+}
+]
+},
+{
+"id": "John.9.1a",
+"ref": "John.9.1",
+"end": "John.9.2",
+"heb": "εἶδεν ἄνθρωπον τυφλὸν ἐκ γενετῆς. … Ῥαββί, τίς ἥμαρτεν, οὗτος ἢ οἱ γονεῖς αὐτοῦ, ἵνα τυφλὸς γεννηθῇ;",
+"gloss": "He saw a man blind from birth … Rabbi, who sinned, this man or his parents, that he was born blind?",
+"claim": "The narrator states that Jesus saw a man blind from birth; the disciples ask whether the man or his parents sinned so that he was born blind.",
+"speaker": {
+"type": "collective",
+"name": "the disciples",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τυφλὸς γεννηθῇ",
+"gloss": "so that he was born blind",
+"class": "result",
+"who": "consequence of sin assumed by the disciples"
+}
+],
+"keyTerms": [
+{
+"lemma": "τυφλός",
+"gloss": "blind"
+},
+{
+"lemma": "γενετή",
+"gloss": "birth"
+},
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "John.9.3a",
+"ref": "John.9.3",
+"end": "John.9.5",
+"heb": "Οὔτε οὗτος ἥμαρτεν οὔτε οἱ γονεῖς αὐτοῦ, ἀλλ’ ἵνα φανερωθῇ τὰ ἔργα τοῦ θεοῦ ἐν αὐτῷ. … δεῖ ἐργάζεσθαι τὰ ἔργα τοῦ πέμψαντός με ἕως ἡμέρα ἐστίν· ἔρχεται νὺξ ὅτε οὐδεὶς δύναται ἐργάζεσθαι. … ὅταν ἐν τῷ κόσμῳ ὦ, φῶς εἰμι τοῦ κόσμου.",
+"gloss": "Neither this man sinned nor his parents, but in order that the works of God might be manifested in him. … must work the works of the one who sent me while it is day; night comes when no one can work. Whenever I am in the world, I am light of the world.",
+"claim": "Jesus answers that neither the man nor his parents sinned, but that the works of God might be shown in him; the works of the sender must be done while it is day, and while he is in the world he is the light of the world.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἀλλ’ ἵνα φανερωθῇ τὰ ἔργα τοῦ θεοῦ",
+"gloss": "but in order that the works of God be shown",
+"class": "purpose",
+"who": "God (elliptical main clause)"
+}
+],
+"links": [
+{
+"ref": "John.8.12",
+"type": "repetition",
+"note": "shares φῶς ... τοῦ κόσμου",
+"to": [
+"John.8.12a"
+]
+}
+],
+"divergence": "9:4 ἡμᾶς / ἐμέ variant; some read 'I must work' (SBL ⸀); unverified.",
+"flag": {
+"reason": "Variant ἡμᾶς/ἐμέ at 9:4; elliptical ἵνα clause; unverified."
+},
+"keyTerms": [
+{
+"lemma": "φανερόω",
+"gloss": "manifest"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "νύξ",
+"gloss": "night"
+}
+]
+},
+{
+"id": "John.9.6a",
+"ref": "John.9.6",
+"end": "John.9.7",
+"heb": "ἔπτυσεν χαμαὶ καὶ ἐποίησεν πηλὸν ἐκ τοῦ πτύσματος, … Ὕπαγε νίψαι εἰς τὴν κολυμβήθραν τοῦ Σιλωάμ (ὃ ἑρμηνεύεται Ἀπεσταλμένος). ἀπῆλθεν οὖν καὶ ἐνίψατο, καὶ ἦλθεν βλέπων.",
+"gloss": "He spat on the ground and made clay from the spittle … Go, wash in the pool of Siloam (which is translated Sent). So he went away and washed, and came seeing.",
+"claim": "The narrator states that Jesus made clay with spittle, anointed the man's eyes, and told him to wash in the pool of Siloam, translated 'Sent'; he washed and came back seeing.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"metaCandidate": "Pool of Siloam (excavations in Jerusalem; Siloam inscription for the channel)",
+"keyTerms": [
+{
+"lemma": "πηλός",
+"gloss": "clay"
+},
+{
+"lemma": "κολυμβήθρα",
+"gloss": "pool"
+},
+{
+"lemma": "Σιλωάμ",
+"gloss": "Siloam"
+},
+{
+"lemma": "νίπτω",
+"gloss": "wash"
+}
+]
+},
+{
+"id": "John.9.8a",
+"ref": "John.9.8",
+"end": "John.9.12",
+"heb": "Οὐχ οὗτός ἐστιν ὁ καθήμενος καὶ προσαιτῶν; … ἐκεῖνος ἔλεγεν ὅτι Ἐγώ εἰμι. … ὁ⸃ λεγόμενος Ἰησοῦς πηλὸν ἐποίησεν καὶ ἐπέχρισέν μου τοὺς ὀφθαλμοὺς καὶ εἶπέν μοι ⸀ὅτι Ὕπαγε εἰς ⸀τὸν Σιλωὰμ καὶ νίψαι· ἀπελθὼν ⸀οὖν καὶ νιψάμενος ἀνέβλεψα. … Ποῦ ἐστιν ἐκεῖνος; λέγει· Οὐκ οἶδα.",
+"gloss": "Is this not the one who sat and begged? … That one said: I am (he). … The man called Jesus made clay and anointed my eyes and said to me: Go to Siloam and wash; so having gone and washed I received sight. … Where is that one? He says: I do not know.",
+"claim": "Neighbours dispute whether he is the former beggar; the man says 'I am (he)' and reports that the man called Jesus made clay, anointed his eyes and sent him to wash in Siloam, after which he saw; he does not know where Jesus is.",
+"speaker": {
+"type": "human",
+"name": "the healed man",
+"mediator": null
+},
+"addressee": "neighbours and acquaintances",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"ambiguity": "Ἐγώ εἰμι here is an ordinary self-identification ('I am the man').",
+"keyTerms": [
+{
+"lemma": "προσαιτέω",
+"gloss": "beg"
+},
+{
+"lemma": "ἀναβλέπω",
+"gloss": "receive sight"
+},
+{
+"lemma": "πηλός",
+"gloss": "clay"
+}
+]
+},
+{
+"id": "John.9.13a",
+"ref": "John.9.13",
+"end": "John.9.15",
+"heb": "ἦν δὲ σάββατον ⸂ἐν ᾗ ἡμέρᾳ⸃ τὸν πηλὸν ἐποίησεν ὁ Ἰησοῦς καὶ ἀνέῳξεν αὐτοῦ τοὺς ὀφθαλμούς. … Πηλὸν ἐπέθηκέν μου ἐπὶ τοὺς ὀφθαλμούς, καὶ ἐνιψάμην, καὶ βλέπω.",
+"gloss": "Now it was a sabbath on the day Jesus made the clay and opened his eyes … He put clay on my eyes, and I washed, and I see.",
+"claim": "The narrator states that they brought the man to the Pharisees and that the day Jesus made clay and opened his eyes was a sabbath; the man tells the Pharisees he had clay put on his eyes, washed and now sees.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "ἀνοίγω",
+"gloss": "open"
+},
+{
+"lemma": "πηλός",
+"gloss": "clay"
+}
+]
+},
+{
+"id": "John.9.16a",
+"ref": "John.9.16",
+"end": "John.9.17",
+"heb": "Οὐκ ἔστιν οὗτος παρὰ θεοῦ ὁ ἄνθρωπος⸃, ὅτι τὸ σάββατον οὐ τηρεῖ. ⸀ἄλλοι ἔλεγον· Πῶς δύναται ἄνθρωπος ἁμαρτωλὸς τοιαῦτα σημεῖα ποιεῖν; καὶ σχίσμα ἦν ἐν αὐτοῖς. … Τί σὺ⸃ λέγεις περὶ αὐτοῦ, ὅτι ἠνέῳξέν σου τοὺς ὀφθαλμούς; ὁ δὲ εἶπεν ὅτι Προφήτης ἐστίν.",
+"gloss": "This man is not from God, because he does not keep the sabbath. Others said: How can a sinful man do such signs? And there was a division among them … What do you say about him, since he opened your eyes? He said: He is a prophet.",
+"claim": "Some Pharisees say Jesus is not from God because he does not keep the sabbath; others ask how a sinner could do such signs; there is a division; the healed man says he is a prophet.",
+"speaker": {
+"type": "collective",
+"name": "the Pharisees",
+"mediator": null
+},
+"addressee": "one another and the healed man",
+"evaluations": [
+{
+"evaluator": "some Pharisees",
+"of": "Jesus",
+"ref": "John.9.16",
+"note": "not from God; does not keep the sabbath"
+},
+{
+"evaluator": "other Pharisees",
+"of": "Jesus",
+"ref": "John.9.16",
+"note": "a sinner could not do such signs"
+},
+{
+"evaluator": "the healed man",
+"of": "Jesus",
+"ref": "John.9.17",
+"note": "a prophet"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "σχίσμα",
+"gloss": "division"
+}
+]
+},
+{
+"id": "John.9.18a",
+"ref": "John.9.18",
+"end": "John.9.23",
+"heb": "Οἴδαμεν ὅτι οὗτός ἐστιν ὁ υἱὸς ἡμῶν καὶ ὅτι τυφλὸς ἐγεννήθη· … ταῦτα εἶπαν οἱ γονεῖς αὐτοῦ ὅτι ἐφοβοῦντο τοὺς Ἰουδαίους, ἤδη γὰρ συνετέθειντο οἱ Ἰουδαῖοι ἵνα ἐάν τις αὐτὸν ὁμολογήσῃ χριστόν, ἀποσυνάγωγος γένηται.",
+"gloss": "We know that this is our son and that he was born blind … His parents said these things because they feared the Jews, for the Jews had already agreed that if anyone confessed him as Christ, he would be put out of the synagogue.",
+"claim": "The Jews doubt the healing and summon the parents, who confirm their son was born blind but decline to say how he sees; the narrator explains that they feared the Jews, who had agreed that anyone confessing Jesus as Christ would be expelled from the synagogue.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the parents",
+"ref": "John.9.22",
+"note": "they spoke out of fear of the Jews"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "συνετέθειντο ... ἵνα ἐάν τις αὐτὸν ὁμολογήσῃ χριστόν, ἀποσυνάγωγος γένηται",
+"gloss": "had agreed that if anyone confessed him as Christ he would become expelled",
+"class": "content",
+"who": "the Jews' agreement"
+}
+],
+"metaCandidate": "Exclusion from the synagogue in the first century (debated relation to Birkat ha-Minim)",
+"keyTerms": [
+{
+"lemma": "ἀποσυνάγωγος",
+"gloss": "expelled from synagogue"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "χριστός",
+"gloss": "Christ"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "John.9.24a",
+"ref": "John.9.24",
+"end": "John.9.25",
+"heb": "Δὸς δόξαν τῷ θεῷ· ἡμεῖς οἴδαμεν ὅτι ⸂οὗτος ὁ ἄνθρωπος⸃ ἁμαρτωλός ἐστιν. … Εἰ ἁμαρτωλός ἐστιν οὐκ οἶδα· ἓν οἶδα ὅτι τυφλὸς ὢν ἄρτι βλέπω.",
+"gloss": "Give glory to God; we know that this man is a sinner … Whether he is a sinner I do not know; one thing I know, that being blind, now I see.",
+"claim": "The Jews tell the man to give glory to God and say they know Jesus is a sinner; the man answers that he does not know whether he is a sinner but knows that he was blind and now sees.",
+"speaker": {
+"type": "human",
+"name": "the healed man",
+"mediator": null
+},
+"addressee": "the Jews (Pharisees)",
+"evaluations": [
+{
+"evaluator": "the Jews",
+"of": "Jesus",
+"ref": "John.9.24",
+"note": "a sinner"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "βλέπω",
+"gloss": "see"
+}
+]
+},
+{
+"id": "John.9.26a",
+"ref": "John.9.26",
+"end": "John.9.29",
+"heb": "μὴ καὶ ὑμεῖς θέλετε αὐτοῦ μαθηταὶ γενέσθαι; … ἡμεῖς δὲ τοῦ Μωϋσέως ἐσμὲν μαθηταί· … ἡμεῖς οἴδαμεν ὅτι Μωϋσεῖ λελάληκεν ὁ θεός, τοῦτον δὲ οὐκ οἴδαμεν πόθεν ἐστίν.",
+"gloss": "Do you also want to become his disciples? … but we are disciples of Moses; we know that God has spoken to Moses, but this one we do not know where he is from.",
+"claim": "The man asks whether they also want to become Jesus' disciples; they revile him and declare that they are disciples of Moses, that God has spoken to Moses, and that they do not know where Jesus is from.",
+"speaker": {
+"type": "collective",
+"name": "the Jews (Pharisees)",
+"mediator": null
+},
+"addressee": "the healed man",
+"evaluations": [
+{
+"evaluator": "the Pharisees",
+"of": "the healed man",
+"ref": "John.9.28",
+"note": "reviled him as Jesus' disciple"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "μαθητής",
+"gloss": "disciple"
+},
+{
+"lemma": "Μωϋσῆς",
+"gloss": "Moses"
+},
+{
+"lemma": "λαλέω",
+"gloss": "speak"
+},
+{
+"lemma": "λοιδορέω",
+"gloss": "revile"
+}
+]
+},
+{
+"id": "John.9.30a",
+"ref": "John.9.30",
+"end": "John.9.33",
+"heb": "ὅτι ⸂ἁμαρτωλῶν ὁ θεὸς⸃ οὐκ ἀκούει, ἀλλ’ ἐάν τις θεοσεβὴς ᾖ καὶ τὸ θέλημα αὐτοῦ ποιῇ τούτου ἀκούει. … ἐκ τοῦ αἰῶνος οὐκ ἠκούσθη ὅτι ἠνέῳξέν τις ὀφθαλμοὺς τυφλοῦ γεγεννημένου· … εἰ μὴ ἦν οὗτος παρὰ θεοῦ, οὐκ ἠδύνατο ποιεῖν οὐδέν.",
+"gloss": "that God does not hear sinners, but if anyone is God-fearing and does his will, this one he hears. From the age it has not been heard that anyone opened eyes of one born blind; if this man were not from God, he could do nothing.",
+"claim": "The healed man argues that God does not listen to sinners but to the God-fearing who do his will, that never has anyone opened the eyes of one born blind, and that if Jesus were not from God he could do nothing.",
+"speaker": {
+"type": "human",
+"name": "the healed man",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "the healed man",
+"of": "Jesus",
+"ref": "John.9.33",
+"note": "he is from God"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "θεοσεβής",
+"gloss": "God-fearing"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+}
+]
+},
+{
+"id": "John.9.34a",
+"ref": "John.9.34",
+"end": "John.9.34",
+"heb": "Ἐν ἁμαρτίαις σὺ ἐγεννήθης ὅλος, καὶ σὺ διδάσκεις ἡμᾶς; καὶ ἐξέβαλον αὐτὸν ἔξω.",
+"gloss": "In sins you were born entirely, and you teach us? And they threw him out.",
+"claim": "They tell the man he was born wholly in sins and ask whether he teaches them, and they throw him out.",
+"speaker": {
+"type": "collective",
+"name": "the Pharisees",
+"mediator": null
+},
+"addressee": "the healed man",
+"evaluations": [
+{
+"evaluator": "the Pharisees",
+"of": "the healed man",
+"ref": "John.9.34",
+"note": "born entirely in sins"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative chain containing reported speech of figures"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "ἐκβάλλω",
+"gloss": "throw out"
+}
+]
+},
+{
+"id": "John.9.35a",
+"ref": "John.9.35",
+"end": "John.9.38",
+"heb": "Σὺ πιστεύεις εἰς τὸν υἱὸν τοῦ ⸀ἀνθρώπου; … Καὶ τίς ἐστιν, κύριε, ἵνα πιστεύσω εἰς αὐτόν; … Καὶ ἑώρακας αὐτὸν καὶ ὁ λαλῶν μετὰ σοῦ ἐκεῖνός ἐστιν. … Πιστεύω, κύριε· καὶ προσεκύνησεν αὐτῷ.",
+"gloss": "Do you believe in the Son of Man? … And who is he, lord, that I may believe in him? … You have both seen him, and the one speaking with you is he. … I believe, lord; and he worshipped him.",
+"claim": "Jesus finds the expelled man and asks if he believes in the Son of Man; told that the one speaking with him is he, the man declares that he believes and worships him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the healed man",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πιστεύσω εἰς αὐτόν",
+"gloss": "in order that I may believe in him",
+"class": "purpose",
+"who": "the healed man"
+}
+],
+"divergence": "9:35 some manuscripts read 'Son of God' (τοῦ θεοῦ); 9:38-39a absent from P75, Sinaiticus* and others; unverified.",
+"flag": {
+"reason": "Variant Son of Man / Son of God and omission of 9:38 in early witnesses; unverified."
+},
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "Son of Man"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "John.9.39a",
+"ref": "John.9.39",
+"end": "John.9.39",
+"heb": "Εἰς κρίμα ἐγὼ εἰς τὸν κόσμον τοῦτον ἦλθον, ἵνα οἱ μὴ βλέποντες βλέπωσιν καὶ οἱ βλέποντες τυφλοὶ γένωνται.",
+"gloss": "For judgment I came into this world, in order that those not seeing may see and those seeing may become blind.",
+"claim": "Jesus declares that he came into this world for judgment, so that those who do not see may see and those who see may become blind.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the healed man and those present",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα οἱ μὴ βλέποντες βλέπωσιν καὶ οἱ βλέποντες τυφλοὶ γένωνται",
+"gloss": "in order that those not seeing see and those seeing become blind",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+},
+{
+"lemma": "βλέπω",
+"gloss": "see"
+},
+{
+"lemma": "τυφλός",
+"gloss": "blind"
+},
+{
+"lemma": "κόσμος",
+"gloss": "world"
+}
+]
+},
+{
+"id": "John.9.40a",
+"ref": "John.9.40",
+"end": "John.9.41",
+"heb": "Μὴ καὶ ἡμεῖς τυφλοί ἐσμεν; … Εἰ τυφλοὶ ἦτε, οὐκ ἂν εἴχετε ἁμαρτίαν· νῦν δὲ λέγετε ὅτι Βλέπομεν· ⸀ἡ ἁμαρτία ὑμῶν μένει.",
+"gloss": "Surely we also are not blind? … If you were blind, you would not have sin; but now you say: We see; your sin remains.",
+"claim": "Some Pharisees ask whether they too are blind; Jesus answers that if they were blind they would have no sin, but since they say they see, their sin remains.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Pharisees with him",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "John.9.41",
+"note": "their sin remains"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "discourse (dialogue)",
+"criterion": "direct speech of Jesus introduced by verbs of saying (λέγω/ἀποκρίνομαι) in exchange with interlocutors"
+},
+"setting": "Jerusalem, on a sabbath (9:14); healing of a man blind from birth and the inquiry by Pharisees.",
+"keyTerms": [
+{
+"lemma": "τυφλός",
+"gloss": "blind"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "μένω",
+"gloss": "remain"
+}
+]
+},
+{
+"id": "John.10.1a",
+"ref": "John.10.1",
+"end": "John.10.5",
+"heb": "ὁ μὴ εἰσερχόμενος διὰ τῆς θύρας εἰς τὴν αὐλὴν τῶν προβάτων ἀλλὰ ἀναβαίνων ἀλλαχόθεν ἐκεῖνος κλέπτης ἐστὶν καὶ λῃστής· … ὁ δὲ εἰσερχόμενος διὰ τῆς θύρας ποιμήν ἐστιν τῶν προβάτων. … καὶ τὰ πρόβατα τῆς φωνῆς αὐτοῦ ἀκούει … ἀλλοτρίῳ δὲ οὐ μὴ ⸀ἀκολουθήσουσιν ἀλλὰ φεύξονται ἀπ’ αὐτοῦ, ὅτι οὐκ οἴδασι τῶν ἀλλοτρίων τὴν φωνήν.",
+"gloss": "The one not entering through the door into the fold of the sheep but climbing up elsewhere, that one is a thief and a robber; but the one entering through the door is shepherd of the sheep … and the sheep hear his voice … but a stranger they will certainly not follow but will flee from him, because they do not know the voice of strangers.",
+"claim": "Jesus states in a figure that whoever does not enter the sheepfold by the door is a thief and robber, while the one who enters by the door is the shepherd, whom the doorkeeper admits, who calls his own sheep by name and leads them out, and whose voice they know, whereas they flee a stranger.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees (9:40)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the one not entering by the door",
+"ref": "John.10.1",
+"note": "thief and robber"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "figurative discourse (παροιμία)",
+"criterion": "extended image of door, shepherd and sheep in present-tense generalizations, called παροιμία in 10:6"
+},
+"setting": "Jerusalem; continuation of Jesus' words to Pharisees after the healing of the blind man (9:40-10:21).",
+"keyTerms": [
+{
+"lemma": "θύρα",
+"gloss": "door"
+},
+{
+"lemma": "ποιμήν",
+"gloss": "shepherd"
+},
+{
+"lemma": "πρόβατον",
+"gloss": "sheep"
+},
+{
+"lemma": "φωνή",
+"gloss": "voice"
+}
+]
+},
+{
+"id": "John.10.6a",
+"ref": "John.10.6",
+"end": "John.10.6",
+"heb": "ταύτην τὴν παροιμίαν εἶπεν αὐτοῖς ὁ Ἰησοῦς· ἐκεῖνοι δὲ οὐκ ἔγνωσαν τίνα ⸀ἦν ἃ ἐλάλει αὐτοῖς.",
+"gloss": "This figure Jesus spoke to them; but those did not know what the things were which he was speaking to them.",
+"claim": "The narrator states that Jesus told them this figure but they did not understand what he was saying to them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the hearers",
+"ref": "John.10.6",
+"note": "they did not understand"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrator's comment",
+"criterion": "third-person explanatory aside (δέ/γάρ) interrupting narrative, giving reason or interpretation"
+},
+"setting": "Jerusalem; continuation of Jesus' words to Pharisees after the healing of the blind man (9:40-10:21).",
+"keyTerms": [
+{
+"lemma": "παροιμία",
+"gloss": "figure of speech"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+}
+]
+}
+]

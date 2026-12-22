@@ -1,0 +1,54 @@
+{
+ "unit": "Sus-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Sus.1.63a",
+   "field": "claim",
+   "value": "The narrator states that Chelkias and his wife, with Joakim her husband and all their kin, gave praise concerning their daughter because nothing shameful was found in her, and that Daniel became great before the people from that day on.",
+   "reason": "1.63 reads 'ἤνεσαν περὶ τῆς θυγατρὸς αὐτῶν' with no expressed object; 'praised God' followed the English column, not the Greek."
+  },
+  {
+   "op": "set",
+   "id": "Sus.1.63a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR fault Xελκίας with Latin X in 1.63; reading unaffected. In 1.63 the file reads 'εἰρέθη' ('was said'), an OCR form for 'εὑρέθη' ('was found'), which Brenton's Septuagint prints; the claim and the link to Deut 24:1 follow εὑρέθη."
+   },
+   "reason": "The claim and the Deut 24:1 link silently read the file's 'εἰρέθη' as 'found'; the dependence on the corrected form is now flagged."
+  },
+  {
+   "op": "set",
+   "id": "Sus.1.13a",
+   "field": "claim",
+   "value": "The narrator states that the elders said to each other, 'Let us go home, for it is the hour for the meal', went out and parted from one another; then they turned back and came to the same place, questioned each other about the cause, confessed their desire, and agreed together on a time when they could find her alone.",
+   "reason": "The text reports only what the elders said and that they parted and turned back; 'pretending' was the analyst's inference, and the claim now states the actions as the text gives them."
+  },
+  {
+   "op": "retype",
+   "id": "Sus.1.60a",
+   "ref": "Deut.19.19",
+   "type": "back_reference",
+   "reason": "The text signals the act as done 'κατὰ τὸν νόμον Μωυσῆ' (according to the law of Moses) rather than quoting the verse, though the wording 'ὃν τρόπον ἐπονηρεύσαντο' echoes it; back_reference fits that signal."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.13a",
+   "finding": "Verse boundaries 1.13/14, 1.28/29, 1.40/41 and 1.61/62: clauses of the Greek verse are shown with the neighbouring English line.",
+   "reason": "The English column follows the KJV's verse division of Susanna; this is not a typing slip, so settext (confined to printed wording) does not apply, and the entries render the Greek. The placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.34a",
+   "finding": "Sus.1.35 ORIG line begins with a stray verse numeral '35'.",
+   "reason": "The numeral is an artefact of the digital source text; excerpts must reproduce the file as printed, and no entry builds on it."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.28a",
+   "finding": "OCR slips in ORIG (v2 ᾖ, v9 διέ. στρεψαν, v11 ήσχύνοντο, v15/16, v27, v34, v49, v52 εἰς for εἷς, v54/58, v54/59, v62 οὐτούς, v63 Xελκίας and εἰρέθη).",
+   "reason": "These are defects of the digital source text; the entries flag most of them and none builds on a misread word (εἰρέθη at 1.63 is now flagged in Sus.1.63a). Excerpts must reproduce the file as printed, so no further field needs correction."
+  }
+ ],
+ "unitemised": []
+}

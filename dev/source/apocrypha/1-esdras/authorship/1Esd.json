@@ -1,0 +1,641 @@
+{
+ "book": "1Esd",
+ "name": "1 Esdras",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 Esd 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Esdras+1%3A1&version=NRSVUE",
+   "states": "Josiah kept the passover in Jerusalem to his Lord on the fourteenth day of the first month.",
+   "bearing": "The book begins abruptly with Josiah's passover, parallel to 2 Chr 35:1; no title, author or purpose statement."
+  },
+  {
+   "ref": "1 Esd 3:1-5:6",
+   "link": "https://www.biblegateway.com/passage/?search=1+Esdras+3%3A1&version=NRSVUE",
+   "states": "King Darius' banquet; three young bodyguards contend over what is strongest (wine, the king, women, truth); the third, identified as Zerubbabel (4:13), wins and obtains the king's support for rebuilding Jerusalem and the temple.",
+   "bearing": "Material with no counterpart in Ezra-Nehemiah or Chronicles; the book's distinctive unit."
+  },
+  {
+   "ref": "1 Esd 5:6",
+   "link": "https://www.biblegateway.com/passage/?search=1+Esdras+5%3A6&version=NRSVUE",
+   "states": "'Who spake wise sentences before Darius the king of Persia in the second year of his reign, in the month Nisan, which is the first month' (project English text).",
+   "bearing": "The book's own date for the Darius episode (second year of Darius), differing from Josephus' 'first year'."
+  },
+  {
+   "ref": "1 Esd 9:37-55",
+   "link": "https://www.biblegateway.com/passage/?search=1+Esdras+9%3A37&version=NRSVUE",
+   "states": "The reading of the law by Ezra; the Levites tell the people the day is holy; all go to eat, drink and rejoice; the text in the analyst's Greek source ends 'and they gathered together' (9:55).",
+   "bearing": "Parallel to Neh 7:73-8:12; the book ends without a formal conclusion."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Chr 35:1-36:23",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+35%3A1&version=NASB",
+   "states": "Josiah's passover to the decree of Cyrus.",
+   "bearing": "Parallel text to 1 Esd 1:1-2:5 (reported parallel; detailed alignment not performed this pass)."
+  },
+  {
+   "ref": "Ezra 1:1-10:44",
+   "link": "https://www.biblegateway.com/passage/?search=Ezra+1%3A1&version=NASB",
+   "states": "Return under Cyrus, rebuilding, Ezra's mission and the mixed marriages.",
+   "bearing": "Parallel to most of 1 Esdras, in a different order at Ezra 4 (1 Esd 2:16-30 places the Artaxerxes correspondence before the Darius story)."
+  },
+  {
+   "ref": "Neh 7:73-8:12 (MT 7:72-8:12)",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+8%3A1&version=NASB",
+   "states": "Ezra reads the law; the day declared holy.",
+   "bearing": "Parallel to 1 Esd 9:37-55; 1 Esdras has no Nehemiah memoir and associates the reading with Ezra alone."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Jewish Antiquities 11.33-58",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Josephus narrates that in the first year of his reign Darius feasted, and three bodyguards answered whether wine, kings or women are strongest, or truth; Zorobabel argues for women and truth and obtains decrees to rebuild Jerusalem and the temple (11.57-63).",
+   "direct_or_inference": "Direct that Josephus tells the Three Guardsmen story, which among extant texts is found only in 1 Esdras; that he used 1 Esdras as a source is inference (he does not name it).",
+   "link": "https://lexundria.com/j_aj/11.31-11.74/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Bearing: 'Esdras, First and Second in one'. Whether 'Esdras' here includes the book now called 1 Esdras is Inference: the page's footnote identifies the two books as Ezra and Nehemiah.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit as books 'not indeed included in the Canon, but appointed by the Fathers to be read'. Maccabees is not mentioned anywhere in the letter. Bearing: 'Ezra, the first and second' as one book. Whether this includes 1 Esdras is Inference.",
+   "direct_or_inference": "Direct as to the list; identification is Inference",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: Whether 'Esdras' here includes the book now called 1 Esdras is Inference: the page's footnote identifies the two books as Ezra and Nehemiah.",
+   "direct_or_inference": "Direct as to the list; identification is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Bearing: 'Esdras' is named as one item; whether it includes 1 Esdras is Inference.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, preface to Ezra",
+   "tier": 5,
+   "date": "c. AD 394 (post-AD 300 reception; date not verified)",
+   "states": "Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 1.21",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to recount Zerubbabel's victory by wisdom before Darius. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://logoslibrary.org/clement/stromata/121.html",
+   "verified": "fetched; Wilson translation (ANF) of Stromata 1.21",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Cyprian, Epistle 73/74.9",
+   "tier": 4,
+   "date": "c. AD 256",
+   "states": "Reported by the auditor to quote 1 Esd 4:38-40 on truth. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.newadvent.org/fathers/050673.htm",
+   "verified": "fetched; ANF translation, Cyprian Epistle 73 (To Pompey)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "1 Esdras is a Greek book overlapping 2 Chr 35-36, Ezra and Neh 8, with the unique Three Guardsmen story; its date is commonly placed in the 2nd century BC, before Josephus; whether it translates a Semitic Vorlage different from MT and whether it is a fragment of a larger work are debated.",
+   "holders": "Z. Talshir (I Esdras: From Origin to Translation); L. S. Fried (ed.), Was 1 Esdras First? (SBL 2011; opened: overlap with 2 Chr 35-36, Ezra and Neh 8 stated by Fulton and Knoppers; a '(presumably) second-century translation' given as one view; Becking dates the guardsmen story to the Hasmonean period; Harvey sets a terminus post quem under Ptolemy II); Oxford Handbook of the Historical Books. Positions per scholar not verified this pass.",
+   "basis": "Comparison with MT and LXX Esdras B; Josephus' use; language.",
+   "tier": 6,
+   "link": "https://www.sbl-site.org/wp-content/uploads/2024/12/FriedEsdras.pdf",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Order of events differs from Ezra: 1 Esdras places the Artaxerxes correspondence (Ezra 4:7-24) before the Darius/Zerubbabel story (1 Esd 2:16-30), and introduces Zerubbabel's return under Darius (1 Esd 4-5) where Ezra 1-2 places the return under Cyrus. Recorded, not harmonized.",
+  "Josephus (Ant. 11.33) places the contest in the first year of Darius; 1 Esd 5:6 places Zerubbabel's wise speech before Darius 'in the second year of his reign, in the month Nisan' (3:1 itself gives no year). The antecedent of the relative clause in 5:6 is debated in scholarship (reported by the auditor; to be verified). Recorded without harmonizing.",
+  "1 Esd 9:37-55 associates the law-reading with Ezra without Nehemiah (contrast Neh 8:9, which names Nehemiah).",
+  "Names: the book is 'Esdras A' in LXX codices, '3 Esdras' in the Vulgate appendix, '1 Esdras' in English Bibles; naming conflicts reflect reception, not the book."
+ ],
+ "author": {
+  "summary": "Not named in the book; no ancient witness consulted names an author or compiler.",
+  "detail": "The book has no superscription, author statement or colophon. Its narrator is anonymous. The author or compiler is unknown; scholarship treats it as a compilation and/or translation, which is inference from the parallels."
+ },
+ "composition_date": {
+  "summary": "Not established; after the latest events it narrates; known to Josephus (c. AD 93-94); scholarship commonly 2nd century BC.",
+  "detail": "The book contains no date of composition. Josephus' retelling of the Three Guardsmen story (Ant. 11.33-58, fetched) shows the story existed by c. AD 93-94; dependence on 1 Esdras in its present form is inference. Scholarship commonly places it in the 2nd century BC; the analyst has not verified the arguments."
+ },
+ "original_audience": {
+  "summary": "Not stated; inference from Greek language: Greek-speaking Jews.",
+  "detail": "No address. Any identification of the first readers (e.g. Greek-speaking Jews, possibly in Egypt) is inference from language and has not been tested in this pass.",
+  "basis": "inference only"
+ },
+ "purpose_then": {
+  "summary": "No purpose statement.",
+  "detail": "The book states no purpose. Its own content runs from Josiah's passover to the reading of the law, with emphasis on temple, passover and law; the Three Guardsmen story concludes with praise of truth (4:38-41) and Zerubbabel's thanksgiving (4:58-60). Any further purpose is inference."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; it parallels Chronicles-Ezra-Nehemiah and is not cited.",
+  "detail": "No canonical book cites 1 Esdras. Its relation to the canon is one of parallel text (2 Chr 35-36; Ezra; Neh 8). Its positioning varies by tradition (LXX codices 'Esdras A'; Vulgate appendix '3 Esdras'), which is later reception."
+ },
+ "certainty": [
+  {
+   "claim": "The book's content parallels 2 Chr 35-36, Ezra and Neh 8, with a unique Three Guardsmen story.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct comparison",
+   "confidence": "High"
+  },
+  {
+   "claim": "Josephus knew the Three Guardsmen story.",
+   "tiers": "first-century writers",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Josephus used 1 Esdras as such.",
+   "tiers": "first-century writers, modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Author and date.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Whether 1 Esdras or Ezra-Nehemiah preserves the earlier literary form (Fried, ed., Was 1 Esdras First?).",
+  "Original language of the Three Guardsmen story.",
+  "Which Artaxerxes and which Darius the text assumes; the absolute dates of Ezra's mission depend on that identification.",
+  "Whether the book's abrupt opening and ending indicate a fragment.",
+  "Verify the scholarly debate on the antecedent of the relative clause in 1 Esd 5:6 (reported by the auditor).",
+  "Verify the auditor-reported witnesses: Jerome's preface to Ezra ('dreams' of the third and fourth books), Clement of Alexandria Stromata 1.21 and Cyprian Ep. 73/74.9; find links. If Clement is confirmed, it is an earlier Christian attestation than any recorded."
+ ],
+ "timeline": {
+  "then": {
+   "from": -622,
+   "to": -398,
+   "basis": "Josiah's passover to Ezra's reading of the law; BC dates depend on conventional chronology and on the identity of Artaxerxes (I or II).",
+   "positions": [
+    {
+     "label": "Josiah's 18th year passover (1:1, 1:22) to Ezra's reading, if Artaxerxes I",
+     "from": -622,
+     "to": -458,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "same, if Ezra's Artaxerxes is Artaxerxes II",
+     "from": -622,
+     "to": -398,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "the Darius episode: second year of Darius, Nisan (1 Esd 5:6); year from the conventional chronology of Darius I",
+     "from": -520,
+     "to": -520,
+     "tiers": "scripture (years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": -458,
+   "to": 94,
+   "basis": "After the latest narrated events (direct), closed above by the earliest attestation (Josephus); scholarly placement within it.",
+   "positions": [
+    {
+     "label": "after the latest narrated events (Ezra's reading; Artaxerxes I or II); upper bound: earliest attestation, Josephus, Ant. 11.33-58, retells the Three Guardsmen story found only in this book, c. AD 93-94",
+     "from": -458,
+     "to": 94,
+     "tiers": "scripture, first-century writers, modern critical scholarship"
+    },
+    {
+     "label": "common scholarly placement, 2nd c. BC (Talshir; Fried, ed.; not verified)",
+     "from": -200,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -458,
+   "to": 94,
+   "basis": "Not established.",
+   "positions": [
+    {
+     "label": "first readership not established; analyst's reckoning, mirroring the composition window",
+     "from": -458,
+     "to": 94,
+     "tiers": "scripture, first-century writers, modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named; compiler/translator unknown",
+  "certainty": "Author and date not established; known to Josephus (c. AD 93-94)",
+  "basis": "No self-testimony. Parallels 2 Chr 35-36, Ezra, Neh 8, with the unique Three Guardsmen story (3:1-5:6; dated 2nd year of Darius, 5:6), which Josephus retells (Ant. 11.33-58, first year). 'Esdras first and second' in Origen, Athanasius, Carthage (identification inferred). Scholarship commonly 2nd c. BC (not verified).",
+  "audience": "Not stated; Greek-speaking Jews inferred from language",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities 11.33-58 (c. AD 93-94). Source type: first-century writers. Josephus narrates that in the first year of his reign Darius feasted, and three bodyguards answered whether wine, kings or women are strongest, or truth; Zorobabel argues for women and truth and obtains decrees to rebuild Jerusalem and the temple (11.57-63). Evidence: Direct that Josephus tells the Three Guardsmen story, which among extant texts is found only in 1 Esdras; that he used 1 Esdras as a source is inference (he does not name it)..",
+    "link": "https://lexundria.com/j_aj/11.31-11.74/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the list; identification is Inference.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: Whether 'Esdras' here includes the book now … Evidence: Direct as to the list; identification is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, preface to Ezra (c. AD 394 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 1.21 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to recount Zerubbabel's victory by wisdom before Darius. Not verified in this pass. Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/121.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 1.21"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Cyprian, Epistle 73/74.9 (c. AD 256). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote 1 Esd 4:38-40 on truth. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/050673.htm",
+    "verified": "fetched; ANF translation, Cyprian Epistle 73 (To Pompey)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 1 Esdras is a Greek book overlapping 2 Chr 35-36, Ezra and Neh 8, with the unique Three Guardsmen story; its date is commonly placed in the 2nd century BC, before Josephus; whether it translates a … Held by: Z. Talshir (I Esdras: From Origin to Translation); L. S. Fried (ed.), Was 1 Esdras First? (SBL 2011; opened: overlap with 2 Chr 35-36, Ezra and Neh 8 …. Basis: Comparison with MT and LXX Esdras B; Josephus' use; language.",
+    "link": "https://www.sbl-site.org/wp-content/uploads/2024/12/FriedEsdras.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "The book's content parallels 2 Chr 35-36, Ezra and Neh 8, with a unique Three Guardsmen story.: confidence High; Direct comparison; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Josephus knew the Three Guardsmen story.: confidence High; Direct; supported by first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Josephus used 1 Esdras as such.: confidence Moderate; Inference; supported by first-century writers, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Author and date.: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: Josiah's passover to Ezra's reading of the law; BC dates depend on conventional chronology and on the identity of Artaxerxes (I or II). Positions: Josiah's 18th year passover (1:1, 1:22) to Ezra's reading, if Artaxerxes I (622–458 BC; scripture, modern critical scholarship); same, if Ezra's Artaxerxes is Artaxerxes II (622–398 BC; scripture, modern critical scholarship); the Darius episode: second year of Darius, Nisan (1 Esd 5:6); year from the conventional chronology of Darius I (c. 520 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: After the latest narrated events (direct), closed above by the earliest attestation (Josephus); scholarly placement within it. Positions: after the latest narrated events (Ezra's reading; Artaxerxes I or II); upper bound: earliest attestation, Josephus, Ant. 11.33-58, retells the Three Guardsmen story found only in this book, c. AD 93-94 (458 BC – AD 94; scripture, first-century writers, modern critical scholarship); common scholarly placement, 2nd c. BC (Talshir; Fried, ed.; not verified) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Positions: first readership not established; analyst's reckoning, mirroring the composition window (458 BC – AD 94; scripture, first-century writers, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference only",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 622–398 BC. Written: 458 BC – AD 94. First received: 458 BC – AD 94."
+ },
+ "sources": [
+  {
+   "title": "Josephus, Antiquities 11.31-74 (lexundria)",
+   "link": "https://lexundria.com/j_aj/11.31-11.74/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Fried (ed.), Was 1 Esdras First? (SBL PDF)",
+   "link": "https://www.sbl-site.org/wp-content/uploads/2024/12/FriedEsdras.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[1]; internal_testimony; timeline.then",
+   "change": "Conflict rewritten: the book dates the episode to Darius' second year (1 Esd 5:6, checked in the project text) against Josephus' first year; 1 Esd 5:6 added to internal_testimony and as a position in the then lane.",
+   "reason": "The former conflict stated that the book does not date the episode, which misrepresents 1 Esd 5:6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses",
+   "change": "Added Origen's list (EH 6.25), Athanasius FL 39, Carthage 397 and Melito, all fetched, each noting that whether 'Esdras' includes this book is inference; added Jerome's preface to Ezra, Clement of Alexandria and Cyprian as unverified entries.",
+   "reason": "Only Josephus was recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[2].ref",
+   "change": "Added Masoretic numbering.",
+   "reason": "English Neh 7:73 is MT 7:72."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "scholarship[1]; sources",
+   "change": "Removed the Encyclopaedia Britannica summary (no named scholar; adds no argument); no replacement found in this pass.",
+   "reason": "It added no argued position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "The open upper bound of the post-event position closed by the earliest attestation (Josephus) and the separate one-sided Josephus position merged into it; holders named.",
+   "reason": "Lane bounds must be the envelope of positions with no one-sided figure used as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (10 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_ezra_e.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Preface to Ezra, tertullian.org; already cited and fetched in the Ezra record). Readers should not be 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not found among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Confirms the auditor's report."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (L. S. Fried (ed.), Was 1 Esdras First? An Investigation into the Priority and Nature of 1 Esdras, SBL, AIL 7, 2011; first 100,000 characters). Fulton and Knoppers: 1 Esdras 'contains a version of the material in 2 Chr 35-36, much of Ezra, and ch. 8 of Nehemiah in succession'; the guardsmen story (3:1-5:6) 'has no direct parallels anywhere else in the Scriptures'; one view a '(presumably) second-century translation'; Becking dates the story to the Hasmonean period; Harvey gives a terminus post quem under Ptolemy II (283-246 BC). Supports the overlap and debate; the 2nd-century date appears only as one view. Holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (L. S. Fried (ed.), Was 1 Esdras First? An Investigation into the Priority and Nature of 1 Esdras, SBL, AIL 7, 2011; first 100,000 characters). Fulton and Knoppers: 1 Esdras 'contains a version of the material in 2 Chr 35-36, much of Ezra, and ch. 8 of Nehemiah in succession'; the guardsmen story (3:1-5:6) 'has no direct parallels anywhere else in the Scriptures'; one view a '(presumably) second-century translation'; Becking dates the story to the Hasmonean period; Harvey gives a terminus post quem under Ptolemy II (283-246 BC). Supports the overlap and debate; the 2nd-century date appears only as one view. Holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://logoslibrary.org/clement/stromata/121.html\"",
+   "reason": "Stromata 1.21 states that \"Zorobabel, having by his wisdom overcome his opponents, and obtained leave from Darius for the rebuilding of Jerusalem\", which confirms the entry."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; Wilson translation (ANF) of Stromata 1.21\"",
+   "reason": "Stromata 1.21 states that \"Zorobabel, having by his wisdom overcome his opponents, and obtained leave from Darius for the rebuilding of Jerusalem\", which confirms the entry."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/050673.htm\"",
+   "reason": "Epistle 73 to Pompey, section 9, cites Esdras: \"Truth endures and grows strong to eternity, and lives and prevails for ever and ever\" (1 Esd 4:38), confirming the entry under the ANF numbering 73."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; ANF translation, Cyprian Epistle 73 (To Pompey)\"",
+   "reason": "Epistle 73 to Pompey, section 9, cites Esdras: \"Truth endures and grows strong to eternity, and lives and prevails for ever and ever\" (1 Esd 4:38), confirming the entry under the ANF numbering 73."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; no ancient witness consulted names an author or compiler.",
+  "audience": "Not stated; inference from Greek language: Greek-speaking Jews.",
+  "purpose": "No purpose statement.",
+  "function": "The canon gives no explicit indication; it parallels Chronicles-Ezra-Nehemiah and is not cited.",
+  "dates": "Events: 622–398 BC. Written: 458 BC – AD 94. First received: 458 BC – AD 94.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Jewish Antiquities 11.33-58 (c. AD 93-94). Source type: first-century writers. Josephus narrates that in the first year of his reign Darius feasted, and three bodyguards answered whether wine, kings or women are strongest, or truth; Zorobabel argues for women and truth and obtains decrees to rebuild Jerusalem and the temple (11.57-63). Evidence: Direct that Josephus tells the Three Guardsmen story, which among extant texts is found only in 1 Esdras; that he used 1 Esdras as a source is inference (he does not name it)..",
+    "link": "https://lexundria.com/j_aj/11.31-11.74/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the list; identification is Inference.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: Whether 'Esdras' here includes the book now … Evidence: Direct as to the list; identification is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, preface to Ezra (c. AD 394 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 1.21 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to recount Zerubbabel's victory by wisdom before Darius. Not verified in this pass. Evidence: Not established.",
+    "link": "https://logoslibrary.org/clement/stromata/121.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 1.21"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Cyprian, Epistle 73/74.9 (c. AD 256). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote 1 Esd 4:38-40 on truth. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/050673.htm",
+    "verified": "fetched; ANF translation, Cyprian Epistle 73 (To Pompey)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 1 Esdras is a Greek book overlapping 2 Chr 35-36, Ezra and Neh 8, with the unique Three Guardsmen story; its date is commonly placed in the 2nd century BC, before Josephus; whether it translates a … Held by: Z. Talshir (I Esdras: From Origin to Translation); L. S. Fried (ed.), Was 1 Esdras First? (SBL 2011; opened: overlap with 2 Chr 35-36, Ezra and Neh 8 …. Basis: Comparison with MT and LXX Esdras B; Josephus' use; language.",
+    "link": "https://www.sbl-site.org/wp-content/uploads/2024/12/FriedEsdras.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "The book's content parallels 2 Chr 35-36, Ezra and Neh 8, with a unique Three Guardsmen story.: confidence High; Direct comparison; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Josephus knew the Three Guardsmen story.: confidence High; Direct; supported by first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Josephus used 1 Esdras as such.: confidence Moderate; Inference; supported by first-century writers, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Author and date.: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: Josiah's passover to Ezra's reading of the law; BC dates depend on conventional chronology and on the identity of Artaxerxes (I or II). Positions: Josiah's 18th year passover (1:1, 1:22) to Ezra's reading, if Artaxerxes I (622–458 BC; scripture, modern critical scholarship); same, if Ezra's Artaxerxes is Artaxerxes II (622–398 BC; scripture, modern critical scholarship); the Darius episode: second year of Darius, Nisan (1 Esd 5:6); year from the conventional chronology of Darius I (c. 520 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: After the latest narrated events (direct), closed above by the earliest attestation (Josephus); scholarly placement within it. Positions: after the latest narrated events (Ezra's reading; Artaxerxes I or II); upper bound: earliest attestation, Josephus, Ant. 11.33-58, retells the Three Guardsmen story found only in this book, c. AD 93-94 (458 BC – AD 94; scripture, first-century writers, modern critical scholarship); common scholarly placement, 2nd c. BC (Talshir; Fried, ed.; not verified) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Positions: first readership not established; analyst's reckoning, mirroring the composition window (458 BC – AD 94; scripture, first-century writers, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference only",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "unit": "Isa-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Isa.24.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "24:23 says moon and sun will be ashamed 'כִּי־מָלַךְ יְהוָה צְבָאוֹת'; it is a causal clause with no comparative or superlative wording, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.26.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "'בְּעָלוּנוּ אֲדֹנִים זוּלָתֶךָ לְבַד־בְּךָ נַזְכִּיר שְׁמֶךָ' (26:13) contrasts other lords with exclusive confession of YHWH; it contains no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.29.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אִם־כְּחֹמֶר הַיֹּצֵר יֵחָשֵׁב' (29:16) denies an equation of potter and clay; it is not comparative wording, and the note's 'the maker is above the thing made' built a hierarchy the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Isa.22.12a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Isaiah",
+    "mediator": null
+   },
+   "reason": "22:12-13 is the prophet's narration, and 22:14 reports in his first person a revealed divine oath ('וְנִגְלָה בְאָזְנָי'). The entry and its claim are the prophet's account framing a short divine word, matching the neighbouring entries 22.1a and 22.15a."
+  },
+  {
+   "op": "set",
+   "id": "Isa.19.23a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Isaiah",
+    "mediator": null
+   },
+   "reason": "19:23-25 is the prophet's announcement in the third person about YHWH; YHWH's own words are only the quoted blessing of 19:25 introduced by 'אֲשֶׁר בֵּרֲכוֹ יְהוָה צְבָאוֹת לֵאמֹר'. The claim already says 'The prophet declares', and the neighbouring entry 19.18a is typed prophet."
+  },
+  {
+   "op": "set",
+   "id": "Isa.25.9a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Isaiah",
+    "mediator": null
+   },
+   "reason": "Only 25:9 is the people's speech, introduced by 'וְאָמַר בַּיּוֹם הַהוּא'; 25:10-12 is the prophet's announcement about Moab. The claim already says 'The prophet foretells', and the neighbouring entry 25.6a is typed prophet."
+  },
+  {
+   "op": "rmlink",
+   "id": "Isa.22.5a",
+   "ref": "Isa.7.3",
+   "reason": "The link rests on the common noun 'הַבְּרֵכָה' alone, and the pools differ ('הַבְּרֵכָה הַתַּחְתּוֹנָה', 'הַבְּרֵכָה הַיְשָׁנָה' at 22:9-11; 'הַבְּרֵכָה הָעֶלְיוֹנָה' at 7:3). The text draws no connection, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Isa.22.5a",
+   "field": "divergence",
+   "value": null,
+   "reason": "'אֲרָם' for 'אָדָם' in 22:6 is a conjecture, not a reading of any witness, and was reported without a source."
+  },
+  {
+   "op": "rmlink",
+   "id": "Isa.29.22a",
+   "ref": "Gen.17.5",
+   "reason": "The passages share only the name 'אַבְרָהָם'; Gen 17:5 says nothing of redemption, and the former note suggested it did. A link resting on a name alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "Isa.30.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "the people",
+     "ref": "Isa.30.12",
+     "note": "'יַעַן מָאָסְכֶם בַּדָּבָר הַזֶּה וַתִּבְטְחוּ בְּעֹשֶׁק וְנָלוֹז'"
+    }
+   ],
+   "reason": "In 30:12 the Holy One of Israel indicts the people for rejecting the word and trusting in oppression. The claim records this, but the evaluations field was empty."
+  },
+  {
+   "op": "set",
+   "id": "Isa.27.10a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Isaiah",
+     "of": "the people of the fortified city",
+     "ref": "Isa.27.11",
+     "note": "'כִּי לֹא עַם־בִּינוֹת הוּא'"
+    }
+   ],
+   "reason": "27:11 judges the people as 'not a people of understanding'; the evaluations field omitted this."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.22.15a",
+   "finding": "Isa.22.18 (ENG): 'thou shame of the lord's house' for 'thy lord's house'",
+   "reason": "The English display line of a non-deuterocanonical book cannot be corrected by an ops file, since display corrections are confined to the deuterocanon. The entry's own fields do not repeat the wording. Because the build may have altered a word here, the line is reported for checking against the JPS 1917 source by the text maintainers."
+  }
+ ],
+ "unitemised": []
+}

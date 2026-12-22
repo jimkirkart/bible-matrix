@@ -1,0 +1,1055 @@
+[
+ {
+  "unit": "Gen.1.1a>Gen.2.4a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.2.4a",
+  "to": "Gen.1.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 2:4a resumes the heading of Gen 1:1 with הַשָּׁמַיִם וְהָאָרֶץ and the verb ברא (בְּהִבָּרְאָם / בָּרָא). The existing link records the same wording, so absorbing the moved link loses nothing."
+ },
+ {
+  "unit": "Gen.1.2a>Jer.4.23a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.4.23a",
+  "to": "Gen.1.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 4:23 takes up the rare pair תֹהוּ וָבֹהוּ of Gen 1:2 with הָאָרֶץ, depicting creation undone. The existing link already records the verbatim pair."
+ },
+ {
+  "unit": "Gen.1.3a>Gen.1.31a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.1.31a",
+  "to": "Gen.1.3a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 1:31 completes the refrain begun in Gen 1:4-5, וַיַּרְא אֱלֹהִים … טוֹב and וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר, intensified as וְהִנֵּה־טוֹב מְאֹד. Within one account the later refrain takes up the earlier."
+ },
+ {
+  "unit": "Gen.1.20a>Gen.1.28a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.1.28a",
+  "to": "Gen.1.20a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 1:28 repeats the blessing of Gen 1:22, וַיְבָרֶךְ אֹתָם אֱלֹהִים … פְּרוּ וּרְבוּ וּמִלְאוּ, now applied to humanity and the earth. The sequence within the account runs from the fifth day to the sixth."
+ },
+ {
+  "unit": "Gen.1.26a>Gen.5.3a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gen.5.3a",
+  "to": "Gen.1.26a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 5:3 reverses the pair of Gen 1:26, בְּצַלְמֵנוּ כִּדְמוּתֵנוּ, as בִּדְמוּתוֹ כְּצַלְמוֹ. The existing link records the same reversal."
+ },
+ {
+  "unit": "Gen.1.27a>Gen.5.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.5.1a",
+  "to": "Gen.1.27a",
+  "type": "repetition",
+  "keep_note": "בְּיוֹם בְּרֹא אֱלֹהִים אָדָם בִּדְמוּת אֱלֹהִים … זָכָר וּנְקֵבָה בְּרָאָם",
+  "reason": "Gen 5:1-2 restates Gen 1:27 with בְּרֹא אֱלֹהִים אָדָם and זָכָר וּנְקֵבָה בְּרָאָם. The existing link captures the connection; the phrase בִּדְמוּת אֱלֹהִים from the moved note is kept."
+ },
+ {
+  "unit": "Gen.1.27a>Gen.9.5a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Gen.9.5a",
+  "to": "Gen.1.27a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Gen 9:6 grounds the blood law in Gen 1:27 with כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת־הָאָדָם. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.1.28a>Gen.9.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.9.1a",
+  "to": "Gen.1.28a",
+  "type": "repetition",
+  "keep_note": "וַיְבָרֶךְ אֱלֹהִים … פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ",
+  "reason": "Gen 9:1 renews the blessing of Gen 1:28 verbatim: וַיְבָרֶךְ … פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ. The existing link holds the command; the blessing formula וַיְבָרֶךְ אֱלֹהִים from the moved note is kept."
+ },
+ {
+  "unit": "Gen.1.28a>Gen.8.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.8.15a",
+  "to": "Gen.1.28a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 8:17 echoes the creation mandate of Gen 1:28 with וּפָרוּ וְרָבוּ עַל־הָאָרֶץ. The existing link records פְּרוּ וּרְבוּ and loses nothing of substance."
+ },
+ {
+  "unit": "Gen.1.29a>Gen.9.1a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Gen.9.1a",
+  "to": "Gen.1.29a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Gen 9:3 refers back to the food grant of Gen 1:29-30 with כְּיֶרֶק עֵשֶׂב נָתַתִּי לָכֶם. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.1.31a>Gen.6.11a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.6.11a",
+  "to": "Gen.1.31a",
+  "type": "formula",
+  "keep_note": "וַיַּרְא אֱלֹהִים אֶת־… וְהִנֵּה with נִשְׁחָתָה in place of טוֹב",
+  "reason": "Gen 6:12 inverts the verdict of Gen 1:31 with וַיַּרְא אֱלֹהִים אֶת־… וְהִנֵּה, where נִשְׁחָתָה replaces טוֹב מְאֹד. The existing link records the formula; the contrast in the moved note is kept."
+ },
+ {
+  "unit": "Gen.2.1a>Exod.20.11a>back_reference",
+  "outcome": "confirmed",
+  "from": "Exod.20.11a",
+  "to": "Gen.2.1a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Exod 20:11 grounds the sabbath command explicitly in Gen 2:2-3 (כִּי שֵׁשֶׁת־יָמִים עָשָׂה), taking up וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי and בֵּרַךְ … וַיְקַדְּשֵׁהוּ from וַיְבָרֶךְ … וַיְקַדֵּשׁ אֹתוֹ כִּי בוֹ שָׁבַת. The causal clause shows the dependence."
+ },
+ {
+  "unit": "Gen.2.1a>Exod.31.15a>back_reference",
+  "outcome": "confirmed",
+  "from": "Exod.31.15a",
+  "to": "Gen.2.1a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Exod 31:17 cites the creation week as the ground of the sign: כִּי־שֵׁשֶׁת יָמִים עָשָׂה … וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת, taking up כִּי בוֹ שָׁבַת of Gen 2:2-3. The explanatory כִּי clause shows the direction."
+ },
+ {
+  "unit": "Gen.2.4a>Gen.5.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.5.1a",
+  "to": "Gen.2.4a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 5:1 continues the series of תּוֹלְדֹת headings begun at Gen 2:4. The existing link records the same formula."
+ },
+ {
+  "unit": "Gen.2.4a>Gen.6.9a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.6.9a",
+  "to": "Gen.2.4a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 6:9 opens a further section with the heading אֵלֶּה תּוֹלְדֹת, continuing the series begun at Gen 2:4 אֵלֶּה תוֹלְדוֹת. Within the one book the later heading takes up the framework of the earlier."
+ },
+ {
+  "unit": "Gen.2.5a>Gen.2.15a>callback",
+  "outcome": "confirmed",
+  "from": "Gen.2.15a",
+  "to": "Gen.2.5a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 2:15 answers the lack stated in Gen 2:5, וְאָדָם אַיִן לַעֲבֹד אֶת־הָאֲדָמָה, by placing the man in the garden לְעָבְדָהּ. The narrative sequence shows the later verse taking up the earlier."
+ },
+ {
+  "unit": "Gen.2.5a>Gen.3.23a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.3.23a",
+  "to": "Gen.2.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 3:23 repeats verbatim the phrase of Gen 2:5, לַעֲבֹד אֶת־הָאֲדָמָה, as the man is sent out of the garden. The later narrative takes up the earlier wording."
+ },
+ {
+  "unit": "Gen.2.7a>Gen.3.17a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.17a",
+  "to": "Gen.2.7a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 3:19 takes up Gen 2:7 with עָפָר, הָאֲדָמָה and כִּי מִמֶּנָּה לֻקָּחְתָּ. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.2.7a>Gen.7.21a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.21a",
+  "to": "Gen.2.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 7:22 echoes Gen 2:7 with נִשְׁמַת־רוּחַ חַיִּים בְּאַפָּיו. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.2.8a>Gen.3.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.6a",
+  "to": "Gen.2.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 3:6 takes up Gen 2:9 with טוֹב … לְמַאֲכָל and נֶחְמָד. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.2.8a>Gen.3.22a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.3.22a",
+  "to": "Gen.2.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 3:22 names עֵץ הַחַיִּים, the tree introduced in Gen 2:9 (וְעֵץ הַחַיִּים בְּתוֹךְ הַגָּן). The later verse refers to the tree planted in the earlier."
+ },
+ {
+  "unit": "Gen.2.15a>Gen.3.23a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.23a",
+  "to": "Gen.2.15a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 3:23 takes up לְעָבְדָהּ of Gen 2:15 with לַעֲבֹד אֶת־הָאֲדָמָה. The existing link records both verbs, לַעֲבֹד / לְעָבְדָהּ and לִשְׁמֹר / לְשָׁמְרָהּ."
+ },
+ {
+  "unit": "Gen.2.15a>Gen.3.23a>callback#2",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.23a",
+  "to": "Gen.2.15a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 3:24 takes up וּלְשָׁמְרָהּ of Gen 2:15 with לִשְׁמֹר אֶת־דֶּרֶךְ עֵץ הַחַיִּים. The existing link already records the pair לִשְׁמֹר / לְשָׁמְרָהּ."
+ },
+ {
+  "unit": "Gen.2.16a>Gen.3.2a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.2a",
+  "to": "Gen.2.16a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "In Gen 3:3 the woman reports the command of Gen 2:17 as לֹא תֹאכְלוּ מִמֶּנּוּ … פֶּן־תְּמֻתוּן. The existing link records the report and its alterations more fully."
+ },
+ {
+  "unit": "Gen.2.16a>Gen.3.4a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.4a",
+  "to": "Gen.2.16a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "In Gen 3:4 the serpent negates מוֹת תָּמוּת of Gen 2:17 as לֹא־מוֹת תְּמֻתוּן. The existing link records the same negation."
+ },
+ {
+  "unit": "Gen.2.16a>Gen.3.11a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.11a",
+  "to": "Gen.2.16a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Gen 3:11 refers back to the command of Gen 2:16-17 with הֲמִן־הָעֵץ אֲשֶׁר צִוִּיתִיךָ לְבִלְתִּי אֲכָל־מִמֶּנּוּ. The existing link records the same back-reference."
+ },
+ {
+  "unit": "Gen.2.16a>Gen.3.17a>back_reference",
+  "outcome": "confirmed",
+  "from": "Gen.3.17a",
+  "to": "Gen.2.16a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Gen 3:17 cites the command of Gen 2:17 explicitly: אֲשֶׁר צִוִּיתִיךָ לֵאמֹר לֹא תֹאכַל מִמֶּנּוּ, repeating לֹא תֹאכַל מִמֶּנּוּ verbatim. The citation formula shows the direction."
+ },
+ {
+  "unit": "Gen.2.18a>Gen.2.19a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.2.19a",
+  "to": "Gen.2.18a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 2:20 reports that the purpose announced in Gen 2:18, אֶעֱשֶׂהּ־לּוֹ עֵזֶר כְּנֶגְדּוֹ, was not yet met: וּלְאָדָם לֹא־מָצָא עֵזֶר כְּנֶגְדּוֹ. The later verse takes up the earlier phrase."
+ },
+ {
+  "unit": "Gen.2.25a>Gen.3.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.7a",
+  "to": "Gen.2.25a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 3:7 takes up עֲרוּמִּים of Gen 2:25 with עֵירֻמִּם הֵם. The existing link records the same pair."
+ },
+ {
+  "unit": "Gen.3.4a>Gen.3.7a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.7a",
+  "to": "Gen.3.4a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 3:7 fulfils the serpent's word of Gen 3:5, וְנִפְקְחוּ עֵינֵיכֶם, with וַתִּפָּקַחְנָה עֵינֵי שְׁנֵיהֶם. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.3.4a>Gen.3.22a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.3.22a",
+  "to": "Gen.3.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 3:22 takes up the serpent's promise of Gen 3:5, כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע, with כְּאַחַד מִמֶּנּוּ לָדַעַת טוֹב וָרָע. The existing link records both phrases."
+ },
+ {
+  "unit": "Gen.3.14a>Gen.3.17a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.3.17a",
+  "to": "Gen.3.14a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Within the one speech of judgement, Gen 3:17 continues the curse on the serpent, אָרוּר אַתָּה (3:14), with אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ. The later curse follows the pattern set by the earlier, both introduced by a כִּי clause of cause."
+ },
+ {
+  "unit": "Gen.3.14a>Gen.4.10a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.4.10a",
+  "to": "Gen.3.14a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 4:11 repeats the curse formula of Gen 3:14, אָרוּר אַתָּה מִן־, as וְעַתָּה אָרוּר אָתָּה מִן־הָאֲדָמָה, after the same question מֶה עָשִׂיתָ / כִּי עָשִׂיתָ זֹּאת. The Cain narrative patterns itself on the garden judgement."
+ },
+ {
+  "unit": "Gen.3.16a>Gen.4.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.4.6a",
+  "to": "Gen.3.16a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 4:7 reproduces the clause of Gen 3:16, וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ, as וְאֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.3.17a>Gen.5.28a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Gen.5.28a",
+  "to": "Gen.3.17a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Gen 5:29 refers back to Gen 3:17 with מִן־הָאֲדָמָה אֲשֶׁר אֵרְרָהּ יְהוָה and וּמֵעִצְּבוֹן. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.3.17a>Gen.8.21a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.8.21a",
+  "to": "Gen.3.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 8:21 revokes the curse of Gen 3:17 in matching wording: לְקַלֵּל עוֹד אֶת־הָאֲדָמָה בַּעֲבוּר הָאָדָם answers אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ. The word עוֹד marks the reference to the earlier curse."
+ },
+ {
+  "unit": "Gen.4.10a>Gen.4.13a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.4.13a",
+  "to": "Gen.4.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "In Gen 4:14 Cain repeats the sentence of Gen 4:12, נָע וָנָד תִּהְיֶה בָאָרֶץ, as וְהָיִיתִי נָע וָנָד בָּאָרֶץ. The later speech quotes the earlier."
+ },
+ {
+  "unit": "Gen.4.15a>Gen.4.23a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.4.23a",
+  "to": "Gen.4.15a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 4:24 quotes Gen 4:15, שִׁבְעָתַיִם יֻקָּם, as כִּי שִׁבְעָתַיִם יֻקַּם־קָיִן and outbids it. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.5.21a>Gen.6.9a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.6.9a",
+  "to": "Gen.5.21a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 6:9 applies to Noah the phrase used of Enoch in Gen 5:22, 24, אֶת־הָאֱלֹהִים הִתְהַלֶּךְ. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.5.30a>Gen.6.9a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.6.9a",
+  "to": "Gen.5.30a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 6:10 resumes the genealogical notice of Gen 5:32, וַיּוֹלֶד נֹחַ אֶת־שֵׁם אֶת־חָם וְאֶת־יָפֶת, in the same words. The later toledot section takes up the earlier list."
+ },
+ {
+  "unit": "Gen.6.4a>Num.13.31a>callback",
+  "outcome": "merge confirmed",
+  "from": "Num.13.31a",
+  "to": "Gen.6.4a",
+  "type": "callback",
+  "keep_note": "הַנְּפִילִים recurs with the gloss בְּנֵי עֲנָק מִן־הַנְּפִלִים",
+  "reason": "Num 13:33 names הַנְּפִילִים, the rare term of Gen 6:4, and glosses them as בְּנֵי עֲנָק מִן־הַנְּפִלִים, tracing them back to the earlier figures. The existing link records the rare term; the gloss from the moved note is kept."
+ },
+ {
+  "unit": "Gen.6.5a>Gen.8.21a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.8.21a",
+  "to": "Gen.6.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 8:21 repeats the verdict of Gen 6:5 with יֵצֶר לֵב הָאָדָם רַע. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.6.7a>Gen.7.21a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.21a",
+  "to": "Gen.6.7a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 7:23 executes the decision of Gen 6:7 with וַיִּמַח and the list מֵאָדָם עַד־בְּהֵמָה עַד־רֶמֶשׂ וְעַד־עוֹף הַשָּׁמַיִם. The existing link records the same list."
+ },
+ {
+  "unit": "Gen.6.7a>Gen.7.2a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.7.2a",
+  "to": "Gen.6.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 7:4 restates the decision of Gen 6:7, אֶמְחֶה … מֵעַל פְּנֵי הָאֲדָמָה, as וּמָחִיתִי אֶת־כָּל־הַיְקוּם … מֵעַל פְּנֵי הָאֲדָמָה. The announcement of the date takes up the earlier decision."
+ },
+ {
+  "unit": "Gen.6.9a>Gen.7.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.1a",
+  "to": "Gen.6.9a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 7:1 takes up the description of Gen 6:9, צַדִּיק … בְּדֹרֹתָיו, with צַדִּיק לְפָנַי בַּדּוֹר הַזֶּה. The existing link records the fuller wording."
+ },
+ {
+  "unit": "Gen.6.17a>Gen.7.21a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.21a",
+  "to": "Gen.6.17a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 7:21 fulfils the announcement of Gen 6:17, כֹּל אֲשֶׁר־בָּאָרֶץ יִגְוָע, with וַיִּגְוַע כָּל־בָּשָׂר. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.6.17a>Gen.9.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.9.12a",
+  "to": "Gen.6.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 9:15 promises that the waters will not again become לְמַבּוּל לְשַׁחֵת כָּל־בָּשָׂר, taking up לְשַׁחֵת כָּל־בָּשָׂר of Gen 6:17. The existing link records the same phrase."
+ },
+ {
+  "unit": "Gen.6.18a>Gen.9.8a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.9.8a",
+  "to": "Gen.6.18a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 9:9 fulfils the promise of Gen 6:18, וַהֲקִמֹתִי אֶת־בְּרִיתִי אִתָּךְ, with הִנְנִי מֵקִים אֶת־בְּרִיתִי אִתְּכֶם. The existing links record the same covenant wording."
+ },
+ {
+  "unit": "Gen.6.18a>Gen.9.8a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.9.8a",
+  "to": "Gen.6.18a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 9:11 repeats verbatim the promise of Gen 6:18, וַהֲקִמֹתִי אֶת־בְּרִיתִי, now with אִתְּכֶם. The covenant speech after the flood takes up the earlier promise."
+ },
+ {
+  "unit": "Gen.6.18a>Gen.7.6a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Gen.7.6a",
+  "to": "Gen.6.18a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 7:9 reports the carrying out of Gen 6:19-20 with שְׁנַיִם שְׁנַיִם … זָכָר וּנְקֵבָה and the explicit notice כַּאֲשֶׁר צִוָּה אֱלֹהִים אֶת־נֹחַ. The compliance formula shows the direction."
+ },
+ {
+  "unit": "Gen.6.22a>Exod.40.16a>formula",
+  "outcome": "merge confirmed",
+  "from": "Exod.40.16a",
+  "to": "Gen.6.22a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Exod 40:16 reproduces the compliance formula of Gen 6:22 word for word, וַיַּעַשׂ … כְּכֹל אֲשֶׁר צִוָּה … אֹתוֹ כֵּן עָשָׂה, closing the tabernacle account as the formula closes the ark account. The existing link records the full formula."
+ },
+ {
+  "unit": "Gen.6.22a>Gen.7.5a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.5a",
+  "to": "Gen.6.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 7:5 repeats the compliance notice of Gen 6:22, וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר־צִוָּהוּ. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.7.2a>Gen.7.10a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.10a",
+  "to": "Gen.7.2a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 7:12 fulfils the announcement of Gen 7:4 with אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה. The existing link records the fuller wording, including לְיָמִים עוֹד שִׁבְעָה."
+ },
+ {
+  "unit": "Gen.7.2a>Gen.7.21a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.7.21a",
+  "to": "Gen.7.2a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 7:23 executes Gen 7:4, וּמָחִיתִי אֶת־כָּל־הַיְקוּם, with וַיִּמַח אֶת־כָּל־הַיְקוּם. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.7.2a>Gen.8.20a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gen.8.20a",
+  "to": "Gen.7.2a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 8:20 takes up מִכֹּל הַבְּהֵמָה הַטְּהוֹרָה of Gen 7:2 for Noah's offering. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.7.10a>Gen.8.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.8.1a",
+  "to": "Gen.7.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 8:2 reverses the opening of the flood in Gen 7:11: וַיִּסָּכְרוּ מַעְיְנֹת תְּהוֹם וַאֲרֻבֹּת הַשָּׁמָיִם answers נִבְקְעוּ כָּל־מַעְיְנֹת תְּהוֹם … וַאֲרֻבֹּת הַשָּׁמַיִם נִפְתָּחוּ. The later verse closes what the earlier opened."
+ },
+ {
+  "unit": "Gen.8.1a>Gen.9.12a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.9.12a",
+  "to": "Gen.8.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 9:15-16 takes up the remembering of Gen 8:1, וַיִּזְכֹּר אֱלֹהִים אֶת־נֹחַ וְאֵת כָּל־הַחַיָּה, with וְזָכַרְתִּי אֶת־בְּרִיתִי … וּבֵין כָּל־נֶפֶשׁ חַיָּה. Within the one flood narrative the divine remembering of Noah and the living creatures becomes a standing pledge; the link rests on a key word rather than an extended phrase."
+ },
+ {
+  "unit": "Gen.8.21a>Lev.1.3a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Lev.1.3a",
+  "to": "Gen.8.21a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "The shared wording is the cultic formula רֵיחַ (הַ)נִּיחֹחַ with עֹלָה (Gen 8:20-21; Lev 1:9, עֹלָה … רֵיחַ־נִיחוֹחַ לַיהוָה), which recurs throughout the sacrificial laws. Neither text points to the other; the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.9.4a>Deut.12.23a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Deut.12.23a",
+  "to": "Gen.9.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 9:4, בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ, and Deut 12:23, כִּי הַדָּם הוּא הַנָּפֶשׁ וְלֹא־תֹאכַל הַנֶּפֶשׁ עִם־הַבָּשָׂר, state the same blood prohibition in different settings. Deuteronomy gives no sign that it refers to the Noah command, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.9.4a>Lev.17.13a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Lev.17.13a",
+  "to": "Gen.9.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Lev 17:14, כִּי־נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ בְנַפְשׁוֹ הוּא … לֹא תֹאכֵלוּ, and Gen 9:4, בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ, state the same law in different settings; the וָאֹמַר of Lev 17:14 points to the speech to Israel in Lev 17:10-12, not to Noah. The link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.9.8a>Isa.54.9a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Isa.54.9a",
+  "to": "Gen.9.8a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Isa 54:9 refers explicitly to the Noah oath of Gen 9:11, כִּי־מֵי נֹחַ זֹאת לִי אֲשֶׁר נִשְׁבַּעְתִּי מֵעֲבֹר מֵי־נֹחַ עוֹד עַל־הָאָרֶץ, taking up וְלֹא־יִהְיֶה עוֹד מַבּוּל. The existing link records the same reference."
+ },
+ {
+  "unit": "Gen.9.12a>Gen.17.9a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.17.9a",
+  "to": "Gen.9.12a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 17:11 names circumcision לְאוֹת בְּרִית, taking up the phrase of Gen 9:12-13, זֹאת אוֹת־הַבְּרִית … וְהָיְתָה לְאוֹת בְּרִית. The existing link records both forms of the phrase."
+ },
+ {
+  "unit": "Gen.9.18a>Gen.10.31a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.10.31a",
+  "to": "Gen.9.18a",
+  "type": "repetition",
+  "keep_note": "וּמֵאֵלֶּה נָפְצָה כָל־הָאָרֶץ / וּמֵאֵלֶּה נִפְרְדוּ הַגּוֹיִם בָּאָרֶץ",
+  "reason": "Gen 10:32 resumes Gen 9:19, וּמֵאֵלֶּה נָפְצָה כָל־הָאָרֶץ, with וּמֵאֵלֶּה נִפְרְדוּ הַגּוֹיִם בָּאָרֶץ, closing the table of nations. The existing link records only the earlier half, so the paired wording is kept."
+ },
+ {
+  "unit": "Gen.9.20a>Lev.18.7a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Lev.18.7a",
+  "to": "Gen.9.20a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 9:22-23 (עֶרְוַת אָבִיו … וְעֶרְוַת אֲבִיהֶם לֹא רָאוּ) and Lev 18:7 (עֶרְוַת אָבִיךָ … לֹא תְגַלֵּה) share the idiom עֶרְוַת אָב, but the law makes no reference to the Ham narrative and the narrative cites no law. The link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.10.1a>Gen.10.31a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.10.31a",
+  "to": "Gen.10.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 10:32 closes the section opened in Gen 10:1 with לְתוֹלְדֹתָם … אַחַר הַמַּבּוּל, forming an inclusio. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.10.2a>1Chr.1.5a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.1.5a",
+  "to": "Gen.10.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:5 reproduces the list of Gen 10:2 verbatim, בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן וְתֻבָל וּמֶשֶׁךְ וְתִירָס; the Chronicler's genealogy draws on Genesis. The existing link records the same list."
+ },
+ {
+  "unit": "Gen.10.2a>Gen.10.15a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.10.15a",
+  "to": "Gen.10.2a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 10:20 repeats the summary of Gen 10:5, לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם בְּגוֹיֵהֶם, for the sons of Ham. The existing link records the same summary formula."
+ },
+ {
+  "unit": "Gen.10.2a>Gen.10.31a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.10.31a",
+  "to": "Gen.10.2a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 10:31 closes the line of Shem with the summary used for Japheth in Gen 10:5, לְמִשְׁפְּחֹתָם לִלְשֹׁנֹתָם בְּאַרְצֹתָם לְגוֹיֵהֶם. Within the one table the later summary follows the pattern set by the first."
+ },
+ {
+  "unit": "Gen.10.6a>1Chr.1.8a>repetition",
+  "outcome": "confirmed",
+  "from": "1Chr.1.8a",
+  "to": "Gen.10.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:8-10 reproduces Gen 10:6-8, בְּנֵי חָם כּוּשׁ וּמִצְרַיִם פּוּט וּכְנָעַן and וְכוּשׁ יָלַד אֶת־נִמְרוֹד הוּא הֵחֵל לִהְיוֹת גִּבּוֹר בָּאָרֶץ. The Chronicler's genealogy depends on Genesis."
+ },
+ {
+  "unit": "Gen.10.8a>Gen.11.8a>callback",
+  "outcome": "confirmed",
+  "from": "Gen.11.8a",
+  "to": "Gen.10.8a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 11:9 explains the name of בָּבֶל, the city named in Gen 10:10 as רֵאשִׁית מַמְלַכְתּוֹ בָּבֶל … בְּאֶרֶץ שִׁנְעָר. The later narrative takes up the city introduced in the table of nations."
+ },
+ {
+  "unit": "Gen.10.8a>Gen.11.2a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.11.2a",
+  "to": "Gen.10.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 11:2 sets the tower narrative בְּאֶרֶץ שִׁנְעָר, the region named in Gen 10:10 as the seat of Nimrod's kingdom with בָּבֶל. The later narrative takes up the place introduced in the earlier."
+ },
+ {
+  "unit": "Gen.10.8a>Mic.5.3a>callback",
+  "outcome": "confirmed",
+  "from": "Mic.5.3a",
+  "to": "Gen.10.8a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Mic 5:5 names אֶרֶץ נִמְרֹד in parallel with אֶרֶץ אַשּׁוּר, a pairing that presupposes Gen 10:8-11, where Nimrod's realm extends to Assyria. The figure of Nimrod is known only from Gen 10:8-9 and its copy in 1 Chr 1:10, so the direction is clear."
+ },
+ {
+  "unit": "Gen.10.13a>Amos.9.7a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Amos.9.7a",
+  "to": "Gen.10.13a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Amos 9:7 brings the Philistines מִכַּפְתּוֹר, whereas Gen 10:14 derives them from the Casluhim (אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים) and lists Caphtorim separately. The two texts reflect a common tradition of Philistine origins without verbal dependence, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.10.13a>Deut.2.20a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Deut.2.20a",
+  "to": "Gen.10.13a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Deut 2:23, כַּפְתֹּרִים הַיֹּצְאִים מִכַּפְתּוֹר, and Gen 10:14, אֲשֶׁר יָצְאוּ מִשָּׁם … כַּפְתֹּרִים, share the name and the verb יצא, but Deuteronomy describes a migration that Genesis does not narrate. They are independent uses of a common tradition, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.10.21a>Gen.10.22a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.10.22a",
+  "to": "Gen.10.21a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 10:21 introduces Shem as אֲבִי כָּל־בְּנֵי־עֵבֶר, and Gen 10:24 traces the line to that figure: וְשֶׁלַח יָלַד אֶת־עֵבֶר. The later verse supplies the descent that the earlier anticipates."
+ },
+ {
+  "unit": "Gen.10.22a>1Chr.1.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.1.17a",
+  "to": "Gen.10.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:17 reproduces the list of Gen 10:22-23, בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר וְאַרְפַּכְשַׁד וְלוּד וַאֲרָם; the Chronicler's genealogy draws on Genesis. The existing link records the same list."
+ },
+ {
+  "unit": "Gen.10.22a>Gen.11.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.11.12a",
+  "to": "Gen.10.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 11:12-14 restates in the toledot of Shem the descent given in Gen 10:24, וְאַרְפַּכְשַׁד יָלַד אֶת־שָׁלַח וְשֶׁלַח יָלַד אֶת־עֵבֶר, with the formula וַיּוֹלֶד אֶת־שָׁלַח. The existing link records the same names."
+ },
+ {
+  "unit": "Gen.10.25a>1Chr.1.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.1.17a",
+  "to": "Gen.10.25a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:19 copies Gen 10:25 verbatim, וּלְעֵבֶר יֻלַּד שְׁנֵי בָנִים … כִּי בְיָמָיו נִפְלְגָה הָאָרֶץ. The existing link records the same verbatim wording."
+ },
+ {
+  "unit": "Gen.10.25a>Gen.11.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.11.12a",
+  "to": "Gen.10.25a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 11:16 restates the birth of Peleg from Eber given in Gen 10:25, וַיְחִי־עֵבֶר … וַיּוֹלֶד אֶת־פָּלֶג. The existing link records the same name."
+ },
+ {
+  "unit": "Gen.10.26a>1Chr.1.17a>repetition",
+  "outcome": "confirmed",
+  "from": "1Chr.1.17a",
+  "to": "Gen.10.26a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:20-23 reproduces the list of Joktan's sons of Gen 10:26-29, beginning וְיָקְטָן יָלַד אֶת־אַלְמוֹדָד וְאֶת־שָׁלֶף. The Chronicler's genealogy depends on Genesis."
+ },
+ {
+  "unit": "Gen.11.2a>Gen.11.8a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Gen.11.8a",
+  "to": "Gen.11.2a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Gen 11:8-9 answers the builders' fear of Gen 11:4, פֶּן־נָפוּץ עַל־פְּנֵי כָל־הָאָרֶץ, with וַיָּפֶץ יְהוָה אֹתָם מִשָּׁם עַל־פְּנֵי כָל־הָאָרֶץ. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.11.2a>Gen.11.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.11.6a",
+  "to": "Gen.11.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "In Gen 11:7 the divine הָבָה נֵרְדָה וְנָבְלָה answers the builders' הָבָה נִלְבְּנָה and הָבָה נִבְנֶה of Gen 11:3-4. The existing link records the same pattern."
+ },
+ {
+  "unit": "Gen.11.12a>1Chr.1.24a>repetition",
+  "outcome": "confirmed",
+  "from": "1Chr.1.24a",
+  "to": "Gen.11.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 1:24-27 condenses the line of Gen 11:10-26 into a bare list, שֵׁם אַרְפַּכְשַׁד שָׁלַח … תָּרַח, ending אַבְרָם הוּא אַבְרָהָם. The Chronicler's list depends on the Genesis genealogy."
+ },
+ {
+  "unit": "Gen.11.27a>Gen.15.7a>callback",
+  "outcome": "confirmed",
+  "from": "Gen.15.7a",
+  "to": "Gen.11.27a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 15:7, אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים, refers back to the origin stated in Gen 11:28, בְּאֶרֶץ מוֹלַדְתּוֹ בְּאוּר כַּשְׂדִּים. The later self-presentation recalls the earlier narrative setting."
+ },
+ {
+  "unit": "Gen.11.31a>Gen.12.4a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.12.4a",
+  "to": "Gen.11.31a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 12:5 completes the journey begun in Gen 11:31, לָלֶכֶת אַרְצָה כְּנַעַן, repeating the phrase verbatim, and Gen 12:4 notes the departure מֵחָרָן where Terah had stopped. The later narrative continues the earlier."
+ },
+ {
+  "unit": "Gen.11.31a>Gen.15.7a>callback",
+  "outcome": "confirmed",
+  "from": "Gen.15.7a",
+  "to": "Gen.11.31a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 15:7, אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים, recasts the departure of Gen 11:31, וַיֵּצְאוּ אִתָּם מֵאוּר כַּשְׂדִּים, as a divine act, with the same verb יצא. The later verse refers back to the earlier narrative."
+ },
+ {
+  "unit": "Gen.12.1a>Gen.28.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.28.13a",
+  "to": "Gen.12.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 28:14 repeats to Jacob the promise of Gen 12:3, וְנִבְרְכוּ בְךָ כָּל־מִשְׁפְּחֹת הָאֲדָמָה. The existing link records the same verbatim clause."
+ },
+ {
+  "unit": "Gen.12.1a>Gen.18.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.18.17a",
+  "to": "Gen.12.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 18:18 restates the promise of Gen 12:2-3, לְגוֹי גָּדוֹל and וְנִבְרְכוּ בוֹ כֹּל גּוֹיֵי הָאָרֶץ. The two existing links record both phrases."
+ },
+ {
+  "unit": "Gen.12.1a>Gen.22.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.22.1a",
+  "to": "Gen.12.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 22:2 echoes the opening command of Gen 12:1 with וְלֶךְ־לְךָ, a form found only in these two divine commands to Abraham. The existing link records the same phrase."
+ },
+ {
+  "unit": "Gen.12.6a>Gen.24.5a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Gen.24.5a",
+  "to": "Gen.12.6a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "In Gen 24:7 Abraham quotes the promise of Gen 12:7 verbatim, לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת. The existing link records the same quotation."
+ },
+ {
+  "unit": "Gen.12.6a>Gen.15.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.15.17a",
+  "to": "Gen.12.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 15:18 turns the promise of Gen 12:7, לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת, into the perfect of covenant grant, לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.12.6a>Gen.13.5a>formula",
+  "outcome": "confirmed",
+  "from": "Gen.13.5a",
+  "to": "Gen.12.6a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 13:7 repeats the narrator's notice of Gen 12:6, וְהַכְּנַעֲנִי אָז בָּאָרֶץ, as וְהַכְּנַעֲנִי וְהַפְּרִזִּי אָז יֹשֵׁב בָּאָרֶץ. The later notice expands the earlier one within the same narrative."
+ },
+ {
+  "unit": "Gen.12.8a>Gen.13.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.13.1a",
+  "to": "Gen.12.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 13:3-4 returns Abram explicitly to the place of Gen 12:8, בֵּין בֵּית־אֵל וּבֵין הָעָי … אֶל־מְקוֹם הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹׁנָה, and repeats וַיִּקְרָא … בְּשֵׁם יְהוָה. The words בַּתְּחִלָּה and בָּרִאשֹׁנָה mark the back-reference."
+ },
+ {
+  "unit": "Gen.12.11a>Gen.20.11a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.20.11a",
+  "to": "Gen.12.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "In Gen 20:13 Abraham describes the standing arrangement made when they left his father's house, אִמְרִי־לִי אָחִי הוּא, which takes up his instruction of Gen 12:13, אִמְרִי־נָא אֲחֹתִי אָתְּ. The later speech refers back to the earlier arrangement."
+ },
+ {
+  "unit": "Gen.12.11a>Gen.26.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.26.6a",
+  "to": "Gen.12.11a",
+  "type": "repetition",
+  "keep_note": "אֲחֹתִי הִוא, with the wife's appearance as the reason (12:11 יְפַת־מַרְאֶה; 26:7 טוֹבַת מַרְאֶה)",
+  "reason": "Gen 26:7 repeats the claim of Gen 12:13, אֲחֹתִי הִוא, with the wife's appearance as the reason, and Gen 26:1 refers explicitly to הָרָעָב הָרִאשׁוֹן אֲשֶׁר הָיָה בִּימֵי אַבְרָהָם. The existing link records the sister claim; the note on the appearance motive is kept."
+ },
+ {
+  "unit": "Gen.12.17a>Gen.20.17a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.20.17a",
+  "to": "Gen.12.17a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 20:18 repeats the closing phrase of Gen 12:17, עַל־דְּבַר שָׂרַי אֵשֶׁת אַבְרָם, as עַל־דְּבַר שָׂרָה אֵשֶׁת אַבְרָהָם, giving the cause of the divine affliction in both stories. The existing link records the same phrase."
+ },
+ {
+  "unit": "Gen.12.17a>Exod.11.1a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Exod.11.1a",
+  "to": "Gen.12.17a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 12:17, וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה נְגָעִים, and Exod 11:1, עוֹד נֶגַע אֶחָד אָבִיא עַל־פַּרְעֹה … יְשַׁלַּח אֶתְכֶם, share the root נגע with Pharaoh and the sequel of sending away (Gen 12:20 וַיְשַׁלְּחוּ). The two narratives share a pattern, but neither text marks the other as its source, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.12.18a>Gen.20.8a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.20.8a",
+  "to": "Gen.12.18a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Abimelech's reproach in Gen 20:9, מֶה־עָשִׂיתָ לָּנוּ, repeats Pharaoh's in Gen 12:18, מַה־זֹּאת עָשִׂיתָ לִּי. The existing link records the same question."
+ },
+ {
+  "unit": "Gen.12.18a>Gen.26.6a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.26.6a",
+  "to": "Gen.12.18a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 26:9-10 repeats Pharaoh's reproach of Gen 12:18-19, מַה־זֹּאת עָשִׂיתָ … לָמָה אָמַרְתָּ אֲחֹתִי הִוא, as מַה־זֹּאת עָשִׂיתָ לָּנוּ and וְאֵיךְ אָמַרְתָּ אֲחֹתִי הִוא. Gen 26:1 refers explicitly to הָרָעָב הָרִאשׁוֹן אֲשֶׁר הָיָה בִּימֵי אַבְרָהָם, which marks the direction."
+ },
+ {
+  "unit": "Gen.13.5a>Gen.36.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.36.6a",
+  "to": "Gen.13.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 36:7 repeats the wording of Gen 13:6 for Esau and Jacob, כִּי־הָיָה רְכוּשָׁם רָב מִשֶּׁבֶת יַחְדָּו … לָשֵׂאת אֹתָם. The existing link records the same wording."
+ },
+ {
+  "unit": "Gen.13.10a>Gen.19.27a>callback",
+  "outcome": "confirmed",
+  "from": "Gen.19.27a",
+  "to": "Gen.13.10a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 19:29, בְּשַׁחֵת אֱלֹהִים אֶת־עָרֵי הַכִּכָּר … הֶעָרִים אֲשֶׁר־יָשַׁב בָּהֵן לוֹט, takes up Gen 13:10-12, שַׁחֵת יְהוָה אֶת־סְדֹם and וְלוֹט יָשַׁב בְּעָרֵי הַכִּכָּר. The proleptic clause of 13:10 anticipates the event, but the later verse refers back to Lot's settlement in the cities of the plain."
+ },
+ {
+  "unit": "Gen.13.10a>Isa.51.1a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Isa.51.1a",
+  "to": "Gen.13.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 13:10 and Isa 51:3 share the rare simile כְּגַן־יְהוָה, but Isaiah pairs it with כְּעֵדֶן and draws on the Eden image, not on the plain of the Jordan. The two texts use a common image independently, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.13.14a>Gen.28.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.28.13a",
+  "to": "Gen.13.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 28:13-14 repeats to Jacob the promise of Gen 13:14-16: לְךָ אֶתְּנֶנָּה וּלְזַרְעֶךָ, כַּעֲפַר הָאָרֶץ, and the four directions יָמָּה וָקֵדְמָה וְצָפֹנָה וָנֶגְבָּה. The three existing links record each of these phrases."
+ },
+ {
+  "unit": "Gen.14.5a>Deut.2.10a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Deut.2.10a",
+  "to": "Gen.14.5a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 14:5 and Deut 2:10-11 share the rare names רְפָאִים and הָאֵימִים, but Deuteronomy gives an antiquarian note on Moabite usage (וְהַמֹּאָבִים יִקְרְאוּ לָהֶם אֵמִים) that does not refer to the campaign of Gen 14. The two texts draw independently on a common tradition about the early peoples, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.14.5a>2Chr.20.1a>callback",
+  "outcome": "confirmed",
+  "from": "2Chr.20.1a",
+  "to": "Gen.14.5a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "2 Chr 20:2 places the invaders בְּחַצְצוֹן תָּמָר הִיא עֵין גֶּדִי, glossing the old name found in Gen 14:7, בְּחַצְצֹן תָּמָר. The gloss treats the name as an older one needing identification, which shows the Chronicles passage taking it up from the earlier text."
+ },
+ {
+  "unit": "Gen.14.13a>Gen.14.21a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.14.21a",
+  "to": "Gen.14.13a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 14:24 names Abram's allies עָנֵר אֶשְׁכֹּל וּמַמְרֵא, introduced in Gen 14:13 as בַּעֲלֵי בְרִית־אַבְרָם. The later verse refers back to the men introduced earlier in the same narrative."
+ },
+ {
+  "unit": "Gen.14.17a>Ps.110.4a>callback",
+  "outcome": "merge confirmed",
+  "from": "Ps.110.4a",
+  "to": "Gen.14.17a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Ps 110:4, אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק, names the priest-king of Gen 14:18, מַלְכִּי־צֶדֶק מֶלֶךְ שָׁלֵם … כֹהֵן לְאֵל עֶלְיוֹן, as the model of the royal priesthood. The existing link records the same rare name and its context."
+ },
+ {
+  "unit": "Gen.14.17a>Gen.14.21a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.14.21a",
+  "to": "Gen.14.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "In Gen 14:22 Abram takes up Melchizedek's title of Gen 14:19, אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ, and identifies it with יְהוָה. The later speech adopts the wording of the earlier blessing."
+ },
+ {
+  "unit": "Gen.14.17a>Gen.15.1a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gen.15.1a",
+  "to": "Gen.14.17a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gen 15:1, אָנֹכִי מָגֵן לָךְ, follows directly on Gen 14:20, אֲשֶׁר־מִגֵּן צָרֶיךָ בְּיָדֶךָ, with the root מגן. The existing link records the same pair."
+ },
+ {
+  "unit": "Gen.15.1a>Gen.26.23a>formula",
+  "outcome": "merge confirmed",
+  "from": "Gen.26.23a",
+  "to": "Gen.15.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 26:24 addresses Isaac with the reassurance given to Abram in Gen 15:1, אַל־תִּירָא, and grounds it explicitly in אֱלֹהֵי אַבְרָהָם אָבִיךָ … בַּעֲבוּר אַבְרָהָם עַבְדִּי. The existing link records the formula addressed to a patriarch."
+ },
+ {
+  "unit": "Gen.15.4a>Gen.22.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Gen.22.15a",
+  "to": "Gen.15.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 22:17, וְהַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם, confirms by oath the promise of Gen 15:5, הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ. The existing link records the same image."
+ },
+ {
+  "unit": "Gen.15.4a>Gen.26.2a>repetition",
+  "outcome": "confirmed",
+  "from": "Gen.26.2a",
+  "to": "Gen.15.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Gen 26:3-4 renews to Isaac the oath sworn to Abraham, וַהֲקִמֹתִי אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם אָבִיךָ, with וְהִרְבֵּיתִי אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם, taking up the stars of Gen 15:5. The explicit reference to the oath to Abraham shows the direction."
+ },
+ {
+  "unit": "Gen.15.4a>Deut.10.20a>fulfillment",
+  "outcome": "confirmed",
+  "from": "Deut.10.20a",
+  "to": "Gen.15.4a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Deut 10:22, וְעַתָּה שָׂמְךָ יְהוָה אֱלֹהֶיךָ כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב, declares fulfilled the promise of Gen 15:5, הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ. The contrast with בְּשִׁבְעִים נֶפֶשׁ יָרְדוּ אֲבֹתֶיךָ marks the reference to the patriarchal promise."
+ },
+ {
+  "unit": "Gen.15.6a>Ps.106.28a>repetition",
+  "outcome": "confirmed",
+  "from": "Ps.106.28a",
+  "to": "Gen.15.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 106:31, וַתֵּחָשֶׁב לוֹ לִצְדָקָה, applies to Phinehas the clause of Gen 15:6, וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה, the only other place where חשב is joined with צְדָקָה for a person. The psalm retells the Torah narrative of Num 25 and borrows the Genesis wording."
+ },
+ {
+  "unit": "Gen.15.7a>Exod.20.2a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Exod.20.2a",
+  "to": "Gen.15.7a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Gen 15:7, אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים, and Exod 20:2, אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם, share the divine self-presentation formula, which recurs widely (e.g. Lev 25:38, Deut 5:6). Neither text points to the other, so the link stays as a parallel without direction."
+ },
+ {
+  "unit": "Gen.15.7a>Neh.9.7a>back_reference",
+  "outcome": "merge confirmed",
+  "from": "Neh.9.7a",
+  "to": "Gen.15.7a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "Neh 9:7 recites Gen 15:7 in the third person, וְהוֹצֵאתוֹ מֵאוּר כַּשְׂדִּים, within a prayer that retells the Genesis narrative (וְשַׂמְתָּ שְּׁמוֹ אַבְרָהָם … וְכָרוֹת עִמּוֹ הַבְּרִית). The existing link records the shared phrase."
+ },
+ {
+  "unit": "Gen.15.9a>Jer.34.17a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Jer.34.17a",
+  "to": "Gen.15.9a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Jer 34:18, הָעֵגֶל אֲשֶׁר כָּרְתוּ לִשְׁנַיִם וַיַּעַבְרוּ בֵּין בְּתָרָיו, and Gen 15:10, 17, וַיִּתֵּן אִישׁ־בִּתְרוֹ … אֲשֶׁר עָבַר בֵּין הַגְּזָרִים, share the rare noun בֶּתֶר and the rite of passing between the pieces. Jeremiah describes a contemporary covenant ceremony and makes no reference to Abraham, so the two texts reflect a common rite and the link stays as a parallel without direction."
+ }
+]

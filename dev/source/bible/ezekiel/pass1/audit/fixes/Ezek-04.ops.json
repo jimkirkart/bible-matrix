@@ -1,0 +1,204 @@
+{
+ "unit": "Ezek-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ezek.38.18a",
+   "field": "addressee",
+   "value": "the hearers of the oracle (through Ezekiel); Gog is spoken of in the third person",
+   "reason": "Ezek 38.18-23 refer to Gog in the third person (בּוֹא גוֹג, עָלָיו, אִתּוֹ), unlike the second-person address of 38.14-17, so Gog is not the addressee of this section."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.40.44a",
+   "field": "claim",
+   "value": "Ezekiel reports chambers in the inner court, and the man tells him that the south-facing chamber is for priests in charge of the house and the north-facing one for priests in charge of the altar, these being the sons of Zadok, who from among the sons of Levi draw near to YHWH to minister to him.",
+   "reason": "The text says only הֵמָּה בְנֵי־צָדוֹק הַקְּרֵבִים מִבְּנֵי־לֵוִי אֶל־יְהוָה; the word 'alone' in the old claim was an inference beyond the wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.40.44a",
+   "finding": "Ezek.40.44 (verse, ENG): the English reads 'chambers for the guard' for לִשְׁכוֹת שָׁרִים ('singers').",
+   "reason": "The entry's own gloss correctly renders 'chambers of singers'; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the wording of the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.41.1a",
+   "field": "claim",
+   "value": "Ezekiel reports the measuring of the nave (40 by 20 cubits), that the man went inside and measured the inner room 20 by 20 cubits, and that he told him that this is the most holy place.",
+   "reason": "The text says only וּבָא לִפְנִימָה ('he went inside'); 'alone' was added beyond the wording."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.41.1a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the man with the measuring reed",
+    "mediator": null
+   },
+   "reason": "The entry's key words זֶה קֹדֶשׁ הַקֳּדָשִׁים are spoken by the guide (וַיֹּאמֶר אֵלַי), and the parallel entries 40.44a and 41.22a, where the guide identifies a feature, are typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.41.1a",
+   "field": "addressee",
+   "value": "Ezekiel",
+   "reason": "The guide's identification in 41.4 is addressed אֵלַי, to Ezekiel, as in 40.44a and 41.22a."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.41.5a",
+   "field": "claim",
+   "value": "Ezekiel reports that the house wall was six cubits thick, surrounded by side chambers four cubits wide, set one upon another 'three and thirty times', resting on offsets so as not to be fastened into the wall, widening upward, on a raised platform, with a five-cubit outer wall, a free space, and twenty cubits between the house and the chambers.",
+   "reason": "The text reads צֵלָע אֶל־צֵלָע שָׁלוֹשׁ וּשְׁלֹשִׁים פְּעָמִים; the old claim resolved this flagged phrase as 'three tiers of thirty', an interpretation the wording does not state."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.43.1a",
+   "ref": "Ezek.9.1",
+   "note": "the vision 'when I came to destroy the city' (43.3 בְּבֹאִי לְשַׁחֵת אֶת־הָעִיר) refers back to the destruction vision; 9.1 has כְּלִי מַשְׁחֵתוֹ (shared root שׁחת)",
+   "reason": "Ezek 9.1 does not contain לְשַׁחֵת; it reads מַשְׁחֵתוֹ. The link stands because 43.3 itself refers back to that vision, and the note now quotes the actual forms in both passages."
+  },
+  {
+   "op": "retarget",
+   "id": "Ezek.44.25a",
+   "ref": "Lev.21.1",
+   "new": "Lev.21.2",
+   "note": "כִּי אִם־לִשְׁאֵרוֹ … לְאִמּוֹ וּלְאָבִיו וְלִבְנוֹ וּלְבִתּוֹ וּלְאָחִיו (Ezek 44.25 כִּי אִם־לְאָב וּלְאֵם וּלְבֵן וּלְבַת לְאָח); the unmarried sister follows in Lev 21.3",
+   "reason": "The quoted list of exceptions stands in Lev 21.2-3, not in Lev 21.1, which has only the general prohibition לְנֶפֶשׁ לֹא־יִטַּמָּא בְּעַמָּיו."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.45.10a",
+   "field": "form",
+   "value": {
+    "label": "apodictic law",
+    "criterion": "positive commands in divine speech with jussive יְהִי and yiqtol יִהְיֶה"
+   },
+   "reason": "Ezek 45.10-12 contain no prohibition with לֹא; the commands are framed with יְהִי לָכֶם and יִהְיֶה, so the old criterion was boilerplate that did not fit the passage."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.45.21a",
+   "ref": "Lev.23.5",
+   "note": "בַּחֹדֶשׁ הָרִאשׁוֹן בְּאַרְבָּעָה עָשָׂר לַחֹדֶשׁ … פֶּסַח (Ezek 45.21 בָּרִאשׁוֹן בְּאַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ … הַפָּסַח)",
+   "reason": "Lev 23.5 reads בַּחֹדֶשׁ הָרִאשׁוֹן, not בָּרִאשׁוֹן; the note now quotes the target as printed and gives Ezekiel's form separately."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezek.47.13a",
+   "ref": "Gen.48.5",
+   "reason": "Gen 48.5 shares no wording with יוֹסֵף חֲבָלִים, and Ezek 47.13 does not itself refer to Jacob's adoption of Ephraim and Manasseh; the link rested on theme only."
+  },
+  {
+   "op": "retarget",
+   "id": "Ezek.47.15a",
+   "ref": "Num.34.7",
+   "new": "Num.34.8",
+   "note": "northern border: Num 34.8 לְבֹא חֲמָת … צְדָדָה (Ezek 47.15 לְבוֹא צְדָדָה, 47.20 לְבוֹא חֲמָת); the line continues to Hazar-enan in Num 34.9",
+   "reason": "The quoted names stand in Num 34.8-9, not 34.7, which names only the Great Sea and Mount Hor; Ezekiel's spelling differs (לְבוֹא) and are now given separately."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.48.11a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "קֹדֶשׁ קָדָשִׁים",
+    "note": "superlative construction 'holy of holies': the priests' portion is designated קֹדֶשׁ קָדָשִׁים"
+   },
+   "reason": "The text designates the portion קֹדֶשׁ קָדָשִׁים but does not compare it with the other allotted lands; the clause 'the highest degree of holiness among the allotted lands' added a comparison the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.48.13a",
+   "field": "claim",
+   "value": "The Levites receive a strip of 25,000 by 10,000 beside the priests; they may not sell, exchange or transfer any of it, the first portion of the land, because it is holy to YHWH.",
+   "reason": "The motive clause of 48.14 is only כִּי־קֹדֶשׁ לַיהוָה; רֵאשִׁית הָאָרֶץ is the object of the prohibitions, not part of the reason given."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.48.30a",
+   "field": "claim",
+   "value": "The city's four sides, each measuring 4,500 (no unit is stated), each have three gates named after the tribes of Israel: north Reuben, Judah, Levi; east Joseph, Benjamin, Dan; south Simeon, Issachar, Zebulun; west Gad, Asher, Naphtali.",
+   "reason": "The text gives the figure with מִדָּה ('by measure') and names no unit; the old claim inserted '(cubits)'."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.48.35a",
+   "field": "claim",
+   "value": "The city's circumference is 18,000 (no unit is stated), and from that day the city's name shall be 'YHWH is there'.",
+   "reason": "The text reads סָבִיב שְׁמֹנָה עָשָׂר אָלֶף and names no unit; the old claim inserted '(cubits)'."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.46.16a",
+   "ref": "Lev.25.10",
+   "note": "Lev 25.10 דְּרוֹר … וְשַׁבְתֶּם אִישׁ אֶל־אֲחֻזָּתוֹ; Ezek 46.17-18 שְׁנַת הַדְּרוֹר … וְשָׁבַת לַנָּשִׂיא … אִישׁ מֵאֲחֻזָּתוֹ (rare דְּרוֹר; shared root שׁוב)",
+   "reason": "The lexical form אֲחֻזָּה stands in neither verse; both read inflected forms (Lev אֲחֻזָּתוֹ, Ezek אֲחֻזָּתָם/אֲחֻזָּתוֹ), and the return verb differs in form (וְשַׁבְתֶּם, וְשָׁבַת). The link is kept with the actual forms quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.46.16a",
+   "ref": "Ezek.45.8",
+   "note": "45.8 וְלֹא־יוֹנוּ עוֹד נְשִׂיאַי אֶת־עַמִּי; 46.18 לְהוֹנֹתָם (shared root ינה): the prince is not to wrong the people",
+   "reason": "The lexical form יָנָה stands in neither verse; 45.8 has יוֹנוּ and 46.18 has לְהוֹנֹתָם. The link rests on the shared root and is kept with the actual forms quoted."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.40.47a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek figures 'twelve' for the porch width and 'ten steps' in 40.49 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.41.22a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek width 'two cubits' and 'base' for the second וְאָרְכּוֹ in 41.22 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.43.10a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek wording of the conditional in 43.11 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.44.6a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek and Syriac 'you broke' for MT וַיָּפֵרוּ in 44.7 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.45.18a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek 'in the seventh month, on the first of the month' for MT בְּשִׁבְעָה בַחֹדֶשׁ in 45.20 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.46.13a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek third-person 'he shall make' in 46.13 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag. The MT wording cited is confirmed in the printed text; only the versional reading remains unchecked."
+  }
+ ],
+ "unitemised": []
+}

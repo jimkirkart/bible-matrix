@@ -1,0 +1,28 @@
+{
+ "book": "Rev",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Justin Martyr, Dialogue with Trypho 81.4 (c. AD 155-160): 'a certain man with us, whose name was John, one of the apostles of Christ, who prophesied by a revelation that was made to him' - the earliest attribution of the book to the apostle John, a generation before Irenaeus - is flagged but not recorded, though it is load-bearing for author and for the earliest terminus. Also absent: Clement of Alexandria, Who Is the Rich Man 42 (John returned from the island after 'the tyrant's' death, tyrant unnamed), Tertullian, Prescription 36, and Gaius of Rome on Cerinthus (EH 3.28), whom conflicts[2] mentions only generically.",
+   "evidence": "witnesses[]; unresolved[1]; conflicts[2].",
+   "proposed_fix": "Add these with links; enter Justin as tier 4, Direct, in author.detail and as the earliest attestation."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[2]",
+   "problem": "The Neronic position is entered as the whole of Nero's reign (54-68), broader than the holder's proposal; flagged as 'to be verified'. Acceptable as an envelope, but the label should state that the range is the reign, not Gentry's date.",
+   "evidence": "positions[2].label.",
+   "proposed_fix": "Relabel: 'Neronic dating (Gentry): within Nero's reign; Gentry's narrower date to be verified.'"
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[0].holders",
+   "problem": "Aune and Koester are named 'from the analyst's knowledge', unverified; the position is otherwise sourced to a Substack post.",
+   "evidence": "scholarship[0].",
+   "proposed_fix": "Verify from the commentaries and link them."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

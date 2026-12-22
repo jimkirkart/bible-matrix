@@ -1,0 +1,3050 @@
+[
+ {
+  "id": "G:χαναναιοσ",
+  "type": "candidate",
+  "lemma": "Χαναναῖος",
+  "transliteration": "Chananaios",
+  "pos": "adjective (used of a person: 'Canaanite')",
+  "occurrences": [
+   "Matt.15.22"
+  ],
+  "count": 1,
+  "passages": [
+   "Matt.15.21a"
+  ],
+  "meaning": "At Matt 15.22 the woman who approaches Jesus in the district of Tyre and Sidon is called γυνὴ Χαναναία, 'a Canaanite woman'. The term identifies her as a non-Israelite inhabitant of the Phoenician coast by the ancient ethnic name of the land's pre-Israelite population; the parallel at Mark 7.26 describes her instead as Ἑλληνίς, Συροφοινίκισσα.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "Χαναναῖος, -α, -ον, Canaanite: γυνή, Mt 15:22.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Common in the Septuagint as the ethnic name for the Canaanites: about 72 occurrences in Brenton's Greek of forms beginning Χαναναι-, e.g. GEN 10:18, GEN 12:6, EXO 3:8, NUM 13:29, DEU 7:1, JOS 3:10 (Brenton keys).",
+   "other": "Abbott-Smith cites no further usage."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/61-Mt-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:κατευλογεω",
+  "type": "candidate",
+  "lemma": "κατευλογέω",
+  "transliteration": "kateulogeō",
+  "pos": "verb",
+  "occurrences": [
+   "Mark.10.16"
+  ],
+  "count": 1,
+  "passages": [
+   "Mark.10.13a"
+  ],
+  "meaning": "At Mark 10.16 Jesus takes the children in his arms and 'was blessing' them (imperfect κατευλόγει) while laying his hands on them. The compound with κατα- is commonly read as intensive: he blessed them fervently or repeatedly.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "κατ-ευλογέω, -ῶ, [in LXX: To 11:1, 17*;] to bless fervently: Mk 10:16 (v. Swete, in l.).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek at TOB 11:1 (κατευλόγει) and TOB 11:17 (κατευλόγησεν); not found in the books of the Hebrew canon.",
+   "other": "Abbott-Smith cites only Tobit."
+  },
+  "uncertainty": "The meaning 'bless' is clear; whether the prefix adds intensity ('bless fervently', Abbott-Smith) or is merely perfective is a matter of interpretation. The word's presence also depends on the text followed: the SBLGNT apparatus records κατευλόγει (WH, NA28), κατηυλόγει (Tregelles), and εὐλόγει with different word order in the Robinson-Pierpont Byzantine text, so in the Byzantine text the hapax is absent.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/62-Mk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:αναλημψισ",
+  "type": "candidate",
+  "lemma": "ἀνάλημψις",
+  "transliteration": "analēmpsis",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Luke.9.51"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.9.51a"
+  ],
+  "meaning": "At Luke 9.51 'the days of his ἀνάλημψις' were being fulfilled when Jesus set his face to go to Jerusalem. The noun means 'a taking up'; in context it designates the culmination of Jesus' course that awaits him in Jerusalem.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "ἀνά-λημψις, -εως, ἡ (κοινή form of ἀνάληψις; v. Th., Gr., 108 f.), a taking up: Lk 9:51 (MM, VGT, s.v.).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The noun does not occur in Brenton's Greek (searched by the stems ἀναλημψ- and ἀναληψ-; only forms of the verb ἀναλαμβάνω were found, e.g. PSA 145:9, ISA 46:4, EXO 28:12).",
+   "other": "Abbott-Smith refers to Moulton-Milligan (VGT) for non-biblical usage."
+  },
+  "uncertainty": "The referent of 'taking up' is debated. (1) Jesus' ascension: the cognate verb ἀναλαμβάνω is used of his being taken up into heaven in Acts 1.2, 1.11, 1.22 and Mark 16.19 (MorphGNT). (2) His departure from life, i.e. his death, or the whole complex of death, resurrection and ascension, on the ground that the 'days' being fulfilled lead to Jerusalem, where he is to die (cf. Luke 9.31, τὴν ἔξοδον αὐτοῦ). Abbott-Smith gives only the general sense 'a taking up' and does not decide.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:πραγματευομαι",
+  "type": "candidate",
+  "lemma": "πραγματεύομαι",
+  "transliteration": "pragmateuomai",
+  "pos": "verb (deponent)",
+  "occurrences": [
+   "Luke.19.13"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.19.11a"
+  ],
+  "meaning": "In the parable of the minas (Luke 19.13) the nobleman gives ten slaves a mina each and commands Πραγματεύσασθε, 'do business, trade (with this)', until he returns. The word denotes commercial activity with entrusted capital.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "πραγματεύομαι (< πρᾶγμα), [in LXX: III Ki 10:22 B, 9:19 A (חשׁק), Da LXX 8:27 (אֶת־מְלֶאכֶת עָשָׂה)*;] to busy oneself. to be engaged in business, esp. to trade: Lk 19:13 (cf. δια-πραγματεύομαι).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has ἐπραγματεύσατο at 1KI 10:22 (Brenton key; = 3 Kingdoms 10:22). Abbott-Smith also cites 3 Kgdms 9:19 (Codex A) and Old Greek Daniel 8:27, which Brenton's text does not contain in this form.",
+   "other": "Abbott-Smith compares the compound διαπραγματεύομαι (Luke 19.15)."
+  },
+  "uncertainty": "The sense 'trade, do business' is clear. The SBLGNT apparatus records the infinitive πραγματεύσασθαι in Westcott-Hort against the imperative Πραγματεύσασθε (Tregelles, NA28, RP); the lemma is unaffected.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:συχαρ",
+  "type": "candidate",
+  "lemma": "Συχάρ",
+  "transliteration": "Sychar",
+  "pos": "proper noun, place (indeclinable)",
+  "occurrences": [
+   "John.4.5"
+  ],
+  "count": 1,
+  "passages": [
+   "John.4.5a"
+  ],
+  "meaning": "Sychar is the Samaritan town 'near the plot which Jacob gave to Joseph his son' (John 4.5), beside which lay Jacob's well, where Jesus meets the Samaritan woman.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "Συχάρ (Ε, Σιχάρ), indecl., ἡ, Sychar, a town of Samaria: Jo 4:5.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The name does not occur in Brenton's Greek (stem Συχαρ- searched).",
+   "other": "Abbott-Smith records the variant spelling Σιχάρ in Codex E."
+  },
+  "uncertainty": "The meaning of the word as a place name is clear, but the town's identification is not given by the lexicon and has been disputed. One proposal identifies Sychar with Shechem, on the basis of John's reference to the plot Jacob gave Joseph, which Gen 48.22 and Josh 24.32 locate at Shechem; another distinguishes it as a separate village near Jacob's well. Abbott-Smith states only 'a town of Samaria'.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:εμφυσαω",
+  "type": "candidate",
+  "lemma": "ἐμφυσάω",
+  "transliteration": "emphysaō",
+  "pos": "verb",
+  "occurrences": [
+   "John.20.22"
+  ],
+  "count": 1,
+  "passages": [
+   "John.20.21a"
+  ],
+  "meaning": "At John 20.22 the risen Jesus 'breathed' (ἐνεφύσησεν) and said to the disciples, 'Receive Holy Spirit'. The verb denotes breathing into or upon; no object is expressed in the Greek, so the act is understood as directed toward the disciples.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "ἐμ-φυσάω, -ῶ (< φυσάω, to blow), [in LXX for נָפַח, etc.;] to breathe into (cf. Ge 2:7, Wi 15:11, al.), breathe upon: Jo 20:22.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has the verb at GEN 2:7 (ἐνεφύσησεν, God breathing the breath of life into the man), 1KI 17:21 (Brenton key; Elijah over the widow's son), JOB 4:21, EZK 21:36, EZK 37:9 (ἐμφύσησον, the breath entering the slain), NAM 2:2, WIS 15:11 and SIR 43:4. (ἐμφυσιόω at 1ES 9:48, 55 is a different verb.)",
+   "other": "Abbott-Smith cites Gen 2.7 and Wis 15.11."
+  },
+  "uncertainty": "The lexical meaning is clear. Abbott-Smith allows both 'breathe into' and 'breathe upon'; because the Greek supplies no object, translations differ between 'breathed on them' and 'breathed' without object.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:κατασοφιζομαι",
+  "type": "candidate",
+  "lemma": "κατασοφίζομαι",
+  "transliteration": "katasophizomai",
+  "pos": "verb (deponent)",
+  "occurrences": [
+   "Acts.7.19"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.7.17a"
+  ],
+  "meaning": "In Stephen's speech (Acts 7.19) the new king of Egypt, 'dealing craftily with our race', oppressed the fathers by forcing the exposure of their infants. The verb means to outwit or use cunning against a group; the wording echoes Exod 1.10.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "κατα-σοφίζομαι, [in LXX: Ex 1:10 (חכם hith.), Jth 5:11 10:19*;] to deal craftily with, outwit: Ac 7:19(LXX).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has EXO 1:10 (κατασοφισώμεθα, 'let us deal craftily with them', rendering the Hithpael of חכם), JDT 5:11 (κατεσοφίσαντο, of Egypt's treatment of Israel) and JDT 10:19 (κατασοφίσασθαι).",
+   "other": "Abbott-Smith marks Acts 7.19 as drawn from the Septuagint."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:καρποφοροσ",
+  "type": "candidate",
+  "lemma": "καρποφόρος",
+  "transliteration": "karpophoros",
+  "pos": "adjective",
+  "occurrences": [
+   "Acts.14.17"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.14.16a"
+  ],
+  "meaning": "At Lystra Paul and Barnabas say that God did not leave himself without witness, giving rains from heaven and 'fruitful seasons' (καιροὺς καρποφόρους, Acts 14.17): seasons that bring crops to harvest.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "καρπο-φόρος, -ον (< καρπός, φέρω), [in LXX: Je 2:21 (זֶרַע), Ps 106 (107):34 148:9 (פְּרִי)*;] fruitful: Ac 14:17.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has the adjective at PSA 106:34 (γῆν καρποφόρον), PSA 148:9 (ξύλα καρποφόρα) and JER 2:21 (ἄμπελον καρποφόρον). The related verb καρποφορέω occurs at HAB 3:17 and WIS 10:7.",
+   "other": "None cited by Abbott-Smith."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:σχολη",
+  "type": "candidate",
+  "lemma": "σχολή",
+  "transliteration": "scholē",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Acts.19.9"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.19.8a"
+  ],
+  "meaning": "At Ephesus, after withdrawing from the synagogue, Paul reasoned daily 'in the σχολή of Tyrannus' (Acts 19.9): a lecture hall, the place where a teacher held discourses.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "σχολή, -ῆς, ἡ [in LXX: Ge 33:14 (κατὰ σ., לְאִטִּי), Pr 28:19, Si 38:24*;] leisure. Later (from Plato on), that for which leisure is employed, a disputation, lecture; the place where lectures are delivered, a school: Ac 19:9.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has the noun at GEN 33:14 (κατὰ σχολήν, 'at leisure, slowly'), PRO 28:19 and SIR 38:24 (σχολή, 'leisure'), always in the older sense 'leisure', not 'school'. The verb σχολάζω occurs at EXO 5:8, 5:17 and PSA 45:11.",
+   "other": "Abbott-Smith traces the sense 'lecture, school' to Greek usage from Plato onward and refers to Moulton-Milligan for later usage."
+  },
+  "uncertainty": "The sense 'lecture hall, school' is generally accepted. Whether Tyrannus was the owner of the hall or a teacher who lectured there is not settled by the word itself; the Byzantine text (RP, per the SBLGNT apparatus) adds τινός, 'a certain Tyrannus'.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:δεισιδαιμονια",
+  "type": "candidate",
+  "lemma": "δεισιδαιμονία",
+  "transliteration": "deisidaimonia",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Acts.25.19"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.25.17a"
+  ],
+  "meaning": "Festus tells King Agrippa that Paul's accusers had certain questions against him 'about their own δεισιδαιμονία' (Acts 25.19), that is, about matters of their own religion.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "δεισιδαιμονία, -ας, ἡ (< δεισιδαίμων, q.v.); fear of the gods; piety, religion; superstition. Objectively, a religion: Ac 25:19 (Cremer, 72, 682).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The noun does not occur in Brenton's Greek (stem δεισιδαιμον- searched).",
+   "other": "Abbott-Smith cites Cremer; the related adjective δεισιδαίμων occurs in the NT at Acts 17.22 (comparative)."
+  },
+  "uncertainty": "The word ranges from neutral 'religion, piety' to pejorative 'superstition'. Abbott-Smith takes it here objectively as 'a religion'. A neutral sense is supported by the setting, in which Festus addresses Agrippa, himself acquainted with Jewish customs; a dismissive sense ('superstition') is supported by the outsider's perspective of a Roman governor describing a dispute he regards as internal to another people's cult.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:διοσκουροι",
+  "type": "candidate",
+  "lemma": "Διόσκουροι",
+  "transliteration": "Dioskouroi",
+  "pos": "proper noun, plural",
+  "occurrences": [
+   "Acts.28.11"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.28.11a"
+  ],
+  "meaning": "Paul's party sailed from Malta in an Alexandrian ship whose ensign or figurehead was the Dioscuri (παρασήμῳ Διοσκούροις, Acts 28.11): Castor and Pollux, the twin sons of Zeus, regarded as protectors of sailors.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "Διόσ-κουροι, -ων, οἱ (Ion. and κοινή form of Att., Διόσκοροι; < Διός, gen. of Ζεύς + κόρος, a son), the Dioscuri (Castor and Pollux), twin sons of Zeus and Leda (RV, The Twin Brothers): Ac 28:11.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The name does not occur in Brenton's Greek (stem Διοσκουρ- searched).",
+   "other": "Abbott-Smith notes the Attic form Διόσκοροι."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:πλασμα",
+  "type": "candidate",
+  "lemma": "πλάσμα",
+  "transliteration": "plasma",
+  "pos": "noun, neuter",
+  "occurrences": [
+   "Rom.9.20"
+  ],
+  "count": 1,
+  "passages": [
+   "Rom.9.19a"
+  ],
+  "meaning": "At Rom 9.20 Paul asks, 'Will the thing formed (τὸ πλάσμα) say to the one who formed it, Why did you make me thus?' The word denotes a thing moulded, as a clay vessel is moulded by a potter, and is applied to the human being in relation to God.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "πλάσμα, -τος, τό (< πλάσσω), [in LXX chiefly for יֵצֶר;] that which is moulded or formed: Ro 9:20(LXX).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has πλάσμα at JOB 40:19, PSA 102:14, ISA 29:16, ISA 45:9, HAB 2:18 and JDT 8:29. Rom 9.20 closely matches ISA 29:16 (μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι) and recalls ISA 45:9.",
+   "other": "Abbott-Smith marks Rom 9.20 as drawn from the Septuagint."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:απελευθεροσ",
+  "type": "candidate",
+  "lemma": "ἀπελεύθερος",
+  "transliteration": "apeleutheros",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "1Cor.7.22"
+  ],
+  "count": 1,
+  "passages": [
+   "1Cor.7.21a"
+  ],
+  "meaning": "At 1 Cor 7.22 Paul says that the slave called in the Lord is 'the Lord's freedman' (ἀπελεύθερος κυρίου). The word is the technical term for a manumitted slave, who remained bound to his former master as patron.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "ἀπ-ελεύθερος, -ου, ὁ, ἡ, a freedman: τ. κυρίου (MM, s.v.), I Co 7:22.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The word does not occur in Brenton's Greek (stem ἀπελευθερ- searched).",
+   "other": "Abbott-Smith refers to Moulton-Milligan for documentary usage."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/67-1Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:εκνηφω",
+  "type": "candidate",
+  "lemma": "ἐκνήφω",
+  "transliteration": "eknēphō",
+  "pos": "verb",
+  "occurrences": [
+   "1Cor.15.34"
+  ],
+  "count": 1,
+  "passages": [
+   "1Cor.15.33a"
+  ],
+  "meaning": "At 1 Cor 15.34 Paul commands ἐκνήψατε δικαίως, 'sober up as is right', and stop sinning. The verb, literally to become sober after drunkenness, is used figuratively of coming to one's senses from a confused or deluded state of mind.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "ἐκ-νήφω [in LXX: Ge 9:24, Hb 2:7 (יָקַץ), Jl 1:5, Hb 2:19 (קַיץ hi.), I Ki 25:37 (יָצָא), Si 34 (31)2*;] to become sober after drunkenness: metaph., of sobriety of mind, I Co 15:34.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has the verb at GEN 9:24 (Ἐξένηψε, Noah awaking from his wine), 1SA 25:37 (Brenton key = 1 Kingdoms; ἐξένηψεν, Nabal), JOL 1:5 (Ἐκνήψατε, μεθύοντες), HAB 2:7, HAB 2:19 and SIR 34:2. The noun ἔκνηψις occurs at LAM 2:18 and 3:49.",
+   "other": "None beyond the Septuagint cited by Abbott-Smith."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/67-1Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:σαργανη",
+  "type": "candidate",
+  "lemma": "σαργάνη",
+  "transliteration": "sarganē",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "2Cor.11.33"
+  ],
+  "count": 1,
+  "passages": [
+   "2Cor.11.32a"
+  ],
+  "meaning": "At 2 Cor 11.33 Paul recounts that he was let down through a window in the wall of Damascus 'in a σαργάνη', a basket made of plaited rope (Acts 9.25 uses σπυρίς for the same event).",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "σαργάνη, -ης, ἡ a plaited rope (Æsch.). a hamper, a basket made of ropes: II Co 11:33.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The word does not occur in Brenton's Greek (stem σαργαν- searched).",
+   "other": "Abbott-Smith cites Aeschylus for the older sense 'plaited rope'."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/68-2Co-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:κληροω",
+  "type": "candidate",
+  "lemma": "κληρόω",
+  "transliteration": "klēroō",
+  "pos": "verb",
+  "occurrences": [
+   "Eph.1.11"
+  ],
+  "count": 1,
+  "passages": [
+   "Eph.1.11a"
+  ],
+  "meaning": "At Eph 1.11 the passive ἐκληρώθημεν, said of believers 'predestined according to the purpose of him who works all things', concerns their being allotted or appointed by God; the precise construal of the passive is disputed (see uncertainty).",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "κληρόω, -ῶ, [in LXX: I Ki 14:41 (לכד ni.), Es 4:11 A (קרא ni.), Is 17:11*;] to cast lots. to choose by lot. to assign by lot, assign a portion: pass., ἐν ᾧ καὶ ἐκληρώθημεν, Eph 1:11 (on the various interpretations, v. ICC; AR; Ellic., in l.).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has κληροῦται at 1SA 14:41 (Brenton key = 1 Kingdoms; Jonathan and Saul 'are taken' by lot) and κληρώσῃ twice at ISA 17:11. Abbott-Smith also cites Esth 4:11 in Codex A, not found in Brenton's text.",
+   "other": "Abbott-Smith refers to the commentaries of Abbott (ICC), Armitage Robinson and Ellicott for the interpretations."
+  },
+  "uncertainty": "Abbott-Smith notes 'various interpretations'. (1) 'We were made a heritage / chosen as God's portion': the passive taken to mean that believers became God's allotted possession, supported by the Old Testament idea of Israel as the Lord's portion. (2) 'We obtained an inheritance / were assigned a portion': the passive taken as receiving a lot, supported by the following reference to 'our inheritance' (κληρονομίας ἡμῶν, 1.14). (3) 'We were chosen (as by lot)', supported by the Septuagint use of 1 Kgdms 14.41 and the following προορισθέντες.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/70-Eph-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:συζυγοσ",
+  "type": "candidate",
+  "lemma": "σύζυγος",
+  "transliteration": "syzygos",
+  "pos": "noun or adjective used as noun, possibly a proper name",
+  "occurrences": [
+   "Phil.4.3"
+  ],
+  "count": 1,
+  "passages": [
+   "Phil.4.1a"
+  ],
+  "meaning": "At Phil 4.3 Paul asks γνήσιε σύζυγε, 'true yokefellow', to help Euodia and Syntyche. The word means a yoke-fellow, a companion who shares a burden or task; the person addressed is not named otherwise.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "σύν-ζυγος (Rec. συζ-), or as WH, mg., Σύνζυγος, -ον (< συνζεύγνυμι), [in Aq., Ez 23:21*;] a yoke fellow. Prob., as proper name, Σ. γνήσιε, genuinely Synzygus, S. properly so-called, Phl 4:3 (v. ICC, Lft., in l.; MM, xxiii).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The word does not occur in Brenton's Greek (stems συζυγ- and συνζυγ- searched; the only hit, συζυγεῖς at 3MA 4:8, is from the adjective συζυγής).",
+   "other": "Abbott-Smith cites Aquila's version at Ezek 23.21."
+  },
+  "uncertainty": "Two readings are proposed. (1) A common noun, 'true yokefellow', addressing an unnamed colleague of Paul, supported by the ordinary sense of the word. (2) A proper name, Syzygus, with γνήσιε as a play on it ('Syzygus, true to your name'), which Abbott-Smith judges probable, following the Westcott-Hort margin; this is supported by the fact that other persons in the verse are named and by the pun on γνήσιε. Abbott-Smith's headword spells the lemma σύνζυγος; MorphGNT lemmatises it σύζυγος.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/71-Php-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:τροφοσ",
+  "type": "candidate",
+  "lemma": "τροφός",
+  "transliteration": "trophos",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "1Thess.2.7"
+  ],
+  "count": 1,
+  "passages": [
+   "1Thess.2.5a"
+  ],
+  "meaning": "At 1 Thess 2.7 Paul says that he and his companions were gentle among the Thessalonians 'as a nurse cherishes her own children'. The word denotes a nurse, especially a wet-nurse; with 'her own children' it evokes a nursing mother.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "τροφός, -οῦ, ἡ (< τρέφω), [in LXX: Ge 35:8, IV Ki 11:2, II Ch 22:11 Is 49:23 (מֵינֶקֶת)*;] a nurse: I Th 2:7.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has τρόφος at GEN 35:8 (Deborah, Rebekah's nurse), τροφόν at 2KI 11:2 (Brenton key = 4 Kingdoms) and 2CH 22:11 (Joash's nurse), and τροφοί at ISA 49:23 (queens as nurses), rendering מֵינֶקֶת.",
+   "other": "None further cited by Abbott-Smith."
+  },
+  "uncertainty": "The meaning 'nurse' is clear. Whether the figure is a hired wet-nurse caring for her own children or, by extension, a nursing mother is a matter of interpretation. The adjacent text varies between ἤπιοι, 'gentle' (Tregelles, RP) and νήπιοι, 'infants' (WH, NA28) per the SBLGNT apparatus, which affects the surrounding image but not this word.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/73-1Th-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:οικοδεσποτεω",
+  "type": "candidate",
+  "lemma": "οἰκοδεσποτέω",
+  "transliteration": "oikodespoteō",
+  "pos": "verb",
+  "occurrences": [
+   "1Tim.5.14"
+  ],
+  "count": 1,
+  "passages": [
+   "1Tim.5.11a"
+  ],
+  "meaning": "At 1 Tim 5.14 the writer wishes younger widows to marry, bear children and οἰκοδεσποτεῖν, 'manage their households', so as to give the adversary no occasion for reproach.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "οἰκο-δεσποτέω, -ῶ (< οἰκοδεσπότης), to rule a household: I Ti 5:14.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The verb does not occur in Brenton's Greek (stem οἰκοδεσπ- searched).",
+   "other": "Abbott-Smith cites no other usage."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/75-1Ti-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:χαλκευσ",
+  "type": "candidate",
+  "lemma": "χαλκεύς",
+  "transliteration": "chalkeus",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "2Tim.4.14"
+  ],
+  "count": 1,
+  "passages": [
+   "2Tim.4.14a"
+  ],
+  "meaning": "At 2 Tim 4.14 'Alexander the χαλκεύς' is said to have done the writer much harm. The word denotes a worker in metal, especially a coppersmith or bronze-smith; it identifies Alexander by trade.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "χαλκεύς, -έως, ὁ (< χαλκός), [in LXX for חָרָשׁ, etc.;] a worker in metal, esp. a copper-smith: II Ti 4:14.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has χαλκεύς at GEN 4:22 (Tubal-cain), ISA 41:7, ISA 54:16 and SIR 38:28; plural χαλκεῖς at 2CH 24:12; genitive χαλκέως at JOB 32:19.",
+   "other": "None further cited by Abbott-Smith."
+  },
+  "uncertainty": "The meaning is clear. The word may denote a worker in any metal (Abbott-Smith: 'a worker in metal, esp. a copper-smith'), so 'coppersmith' is the specific, not the only, sense.",
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/76-2Ti-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:μετριοπαθεω",
+  "type": "candidate",
+  "lemma": "μετριοπαθέω",
+  "transliteration": "metriopatheō",
+  "pos": "verb",
+  "occurrences": [
+   "Heb.5.2"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.5.1a"
+  ],
+  "meaning": "At Heb 5.2 every high priest is able μετριοπαθεῖν, 'to deal gently', with the ignorant and erring, since he himself is beset with weakness. The word denotes moderating one's emotions, hence bearing gently with others, neither harsh nor indulgent.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "μετριοπαθέω, -ῶ (< μετριοπαθής, moderating one's passions), to hold one's passions or emotions in restraint; hence, to bear gently with, feel gently towards: He 5:2.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The verb does not occur in Brenton's Greek (stem μετριοπαθ- searched).",
+   "other": "Abbott-Smith derives it from μετριοπαθής, a term of philosophical ethics; no other text is cited."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:μισθαποδοτησ",
+  "type": "candidate",
+  "lemma": "μισθαποδότης",
+  "transliteration": "misthapodotēs",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Heb.11.6"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.11.5a"
+  ],
+  "meaning": "At Heb 11.6 the one who approaches God must believe that he exists and that he becomes a μισθαποδότης, 'a rewarder', of those who seek him.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "μισθ-απο-δότης, -ου, ὁ, (v. supr.), one who pays wages; meton., a rewarder: He 11:6.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The word does not occur in Brenton's Greek (stem μισθαποδ- searched).",
+   "other": "Abbott-Smith cites no other usage; the related noun μισθαποδοσία occurs in Hebrews (2.2, 10.35, 11.26)."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:φρισσω",
+  "type": "candidate",
+  "lemma": "φρίσσω",
+  "transliteration": "phrissō",
+  "pos": "verb",
+  "occurrences": [
+   "Jas.2.19"
+  ],
+  "count": 1,
+  "passages": [
+   "Jas.2.18a"
+  ],
+  "meaning": "At Jas 2.19 'even the demons believe, and shudder'. The verb denotes shivering or bristling with fear; the demons' belief that God is one produces terror, not saving faith.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "φρίσσω (Att. -ττω, and so IV Mac 14:9 17:7) [in LXX: Jb 4:15 (סמר pi.), etc.;] to be rough, bristle. to shiver, shudder, tremble, from fear: Ja 2:19 (v. Hort, in l.).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has ἔφριξαν at JOB 4:15 (hair bristling), ἔφριξεν at JER 2:12, Ἔφριξαν at JDT 16:10, φρίσσει at MAN 1:4 (Prayer of Manasseh), and Attic φρίττομεν at 4MA 14:9. Abbott-Smith also cites 4 Macc 17:7, not found in this form in Brenton's text.",
+   "other": "Abbott-Smith refers to Hort's commentary."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/80-Jas-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:κατακλυζω",
+  "type": "candidate",
+  "lemma": "κατακλύζω",
+  "transliteration": "kataklyzō",
+  "pos": "verb",
+  "occurrences": [
+   "2Pet.3.6"
+  ],
+  "count": 1,
+  "passages": [
+   "2Pet.3.5a"
+  ],
+  "meaning": "At 2 Pet 3.6 'the world of that time, flooded (κατακλυσθείς) with water, perished': the verb means to inundate or deluge and refers to the Flood of Genesis.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "κατα-κλύζω, [in LXX for שׁטף, Ps 77 (78):20, al.;] to inundate, deluge: pass., II Pe 3:6.",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "Brenton's Greek has the verb at JOB 14:19, PSA 77:20 (κατεκλύσθησαν), JER 29:2 (Brenton numbering; twice), EZK 13:11, EZK 13:13, EZK 38:22, WIS 10:4 (of the Flood) and WIS 10:19. The noun κατακλυσμός is used of the Flood throughout GEN 6–11.",
+   "other": "None further cited by Abbott-Smith."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/82-2Pe-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "G:ποταμοφορητοσ",
+  "type": "candidate",
+  "lemma": "ποταμοφόρητος",
+  "transliteration": "potamophorētos",
+  "pos": "adjective",
+  "occurrences": [
+   "Rev.12.15"
+  ],
+  "count": 1,
+  "passages": [
+   "Rev.12.13a"
+  ],
+  "meaning": "At Rev 12.15 the serpent pours water like a river from its mouth after the woman 'so that he might make her ποταμοφόρητον', swept away by the river.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith",
+    "quote": "ποταμο-φόρητος, -ον, carried away by a stream: Re 12:15 (for two exx. in π., v. MM, xxi).",
+    "urls": [
+     {
+      "source": "Abbott-Smith, Manual Greek Lexicon of the NT (1922), scan",
+      "url": "https://archive.org/details/manualgreeklexic00abborich"
+     },
+     {
+      "source": "Abbott-Smith, TEI markup",
+      "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+     }
+    ]
+   }
+  ],
+  "versions": {
+   "septuagint": "The word does not occur in Brenton's Greek (stem ποταμοφορ- searched).",
+   "other": "Abbott-Smith refers to two examples in the papyri recorded by Moulton-Milligan."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/87-Re-morphgnt.txt",
+  "status": "entered"
+ },
+ {
+  "id": "U:εἰδωλόθυτος",
+  "type": "check",
+  "lemma": "εἰδωλόθυτον (MorphGNT lemma; listed as εἰδωλόθυτος)",
+  "transliteration": "eidōlothyton",
+  "pos": "adjective used as noun",
+  "occurrences": [
+   "Acts.15.29",
+   "Acts.21.25",
+   "1Cor.8.1",
+   "1Cor.8.4",
+   "1Cor.8.7",
+   "1Cor.8.10",
+   "1Cor.10.19",
+   "Rev.2.14",
+   "Rev.2.20"
+  ],
+  "count": 9,
+  "passages": [
+   "1Cor.8.1a",
+   "Acts.15.28a",
+   "Rev.2.14a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/ (all 27 book files)",
+  "status": "not rare",
+  "reason": "The word, lemmatised εἰδωλόθυτον in MorphGNT, occurs nine times in the New Testament (Acts, 1 Corinthians, Revelation), so it is not rare."
+ },
+ {
+  "id": "U:ἡγούμενος",
+  "type": "check",
+  "lemma": "ἡγέομαι (ἡγούμενος is its present middle participle)",
+  "transliteration": "hēgeomai",
+  "pos": "verb",
+  "occurrences": [
+   "Matt.2.6",
+   "Luke.22.26",
+   "Acts.7.10",
+   "Acts.14.12",
+   "Acts.15.22",
+   "Acts.26.2",
+   "2Cor.9.5",
+   "Phil.2.3",
+   "Phil.2.6",
+   "Phil.2.25",
+   "Phil.3.7",
+   "Phil.3.8",
+   "Phil.3.8",
+   "1Thess.5.13",
+   "2Thess.3.15",
+   "1Tim.1.12",
+   "1Tim.6.1",
+   "Heb.10.29",
+   "Heb.11.11",
+   "Heb.11.26",
+   "Heb.13.7",
+   "Heb.13.17",
+   "Heb.13.24",
+   "Jas.1.2",
+   "2Pet.1.13",
+   "2Pet.2.13",
+   "2Pet.3.9",
+   "2Pet.3.15"
+  ],
+  "count": 28,
+  "passages": [
+   "Matt.2.3a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/ (all 27 book files)",
+  "status": "not rare",
+  "reason": "ἡγούμενος at Matt 2.6 is the participle of the common verb ἡγέομαι, which occurs 28 times in the New Testament."
+ },
+ {
+  "id": "U:προσκαλέω",
+  "type": "check",
+  "lemma": "προσκαλέομαι (MorphGNT lemma)",
+  "transliteration": "proskaleomai",
+  "pos": "verb",
+  "occurrences": [
+   "Matt.10.1",
+   "Matt.15.10",
+   "Matt.15.32",
+   "Matt.18.2",
+   "Matt.18.32",
+   "Matt.20.25",
+   "Mark.3.13",
+   "Mark.3.23",
+   "Mark.6.7",
+   "Mark.7.14",
+   "Mark.8.1",
+   "Mark.8.34",
+   "Mark.10.42",
+   "Mark.12.43",
+   "Mark.15.44",
+   "Luke.7.18",
+   "Luke.15.26",
+   "Luke.16.5",
+   "Luke.18.16",
+   "Acts.2.39",
+   "Acts.5.40",
+   "Acts.6.2",
+   "Acts.13.2",
+   "Acts.13.7",
+   "Acts.16.10",
+   "Acts.23.17",
+   "Acts.23.18",
+   "Acts.23.23",
+   "Jas.5.14"
+  ],
+  "count": 29,
+  "passages": [
+   "Acts.2.37a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/ (all 27 book files)",
+  "status": "not rare",
+  "reason": "The verb, lemmatised as the middle προσκαλέομαι in MorphGNT, occurs 29 times in the New Testament (including Acts 2.39), so it is not rare."
+ },
+ {
+  "id": "U:προσκολλάω",
+  "type": "check",
+  "lemma": "προσκολλάομαι (MorphGNT lemma)",
+  "transliteration": "proskollaomai",
+  "pos": "verb",
+  "occurrences": [
+   "Mark.10.7",
+   "Eph.5.31"
+  ],
+  "count": 2,
+  "passages": [
+   "Eph.5.31a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/ (all 27 book files)",
+  "status": "not rare",
+  "reason": "The verb, lemmatised προσκολλάομαι in MorphGNT, occurs twice in the New Testament (Mark 10.7 and Eph 5.31, both citing Gen 2.24), so it is not rare by the once-only criterion."
+ },
+ {
+  "id": "U:ἐρημόω",
+  "type": "check",
+  "lemma": "ἐρημόομαι (MorphGNT lemma)",
+  "transliteration": "erēmoomai",
+  "pos": "verb",
+  "occurrences": [
+   "Matt.12.25",
+   "Luke.11.17",
+   "Rev.17.16",
+   "Rev.18.17",
+   "Rev.18.19"
+  ],
+  "count": 5,
+  "passages": [
+   "Rev.18.15a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/ (all 27 book files)",
+  "status": "not rare",
+  "reason": "The verb, lemmatised ἐρημόομαι in MorphGNT, occurs five times in the New Testament (including Rev 18.17 and 18.19), so it is not rare."
+ },
+ {
+  "id": "H7190",
+  "type": "candidate",
+  "lemma": "קְשִׁי",
+  "transliteration": "qeshi",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Deut.9.27"
+  ],
+  "count": 1,
+  "passages": [
+   "Deut.9.25a"
+  ],
+  "meaning": "In Moses' intercession (Deut 9.27) he asks YHWH not to turn to 'the stubbornness (קְשִׁי) of this people', nor to their wickedness and sin. The noun, from the root קשׁה 'be hard', denotes hardness in the moral sense: obstinacy, stubborn resistance.",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "קְשִׁי n.[m.] stubbornness;—cstr. Dt 9:27.",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "from 7185 [קָשָׁה]; obstinacy. KJV: stubbornness.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "DEU 9:27 (Brenton): μὴ ἐπιβλέψῃς ἐπὶ τὴν σκληρότητα τοῦ λαοῦ τούτου, 'look not upon the hardness of heart of this people' (σκληρότης, 'hardness')."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Deut.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H6888",
+  "type": "candidate",
+  "lemma": "צְרוֹר (Strong's H6872); the candidate headword H6888 is צְרֵרָה, Zererah",
+  "transliteration": "tseror",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "1Sam.9.1",
+   "1Sam.25.29",
+   "2Sam.17.13",
+   "Amos.9.9",
+   "Gen.42.35",
+   "Gen.42.35",
+   "Hag.1.6",
+   "Job.14.17",
+   "Prov.7.20",
+   "Song.1.13"
+  ],
+  "count": 10,
+  "passages": [
+   "1Sam.25.23a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "The match is wrong: H6888 is the place name Zererah (Judg 7.22), whereas the key term צְרוֹר הַחַיִּים 'bundle of the living' (1 Sam 25.29) uses צְרוֹר, H6872, which occurs ten times in nine verses (as 'bundle', 'pebble' and the personal name Zeror), so it is not rare; the phrase as a whole occurs only at 1 Sam 25.29 but is not a single lemma."
+ },
+ {
+  "id": "H2322",
+  "type": "candidate",
+  "lemma": "חָדָשׁ (Strong's H2319); the candidate headword H2322 is the place name חֲדָשָׁה, Hadashah",
+  "transliteration": "chadash",
+  "pos": "adjective (feminine חֲדָשָׁה used as noun)",
+  "occurrences": [
+   "1Chr.13.7",
+   "1Kgs.11.29",
+   "1Kgs.11.30",
+   "1Sam.6.7",
+   "2Chr.20.5",
+   "2Kgs.2.20",
+   "2Sam.6.3",
+   "2Sam.6.3",
+   "2Sam.21.16",
+   "Deut.20.5",
+   "Deut.22.8",
+   "Deut.24.5",
+   "Deut.32.17",
+   "Eccl.1.9",
+   "Eccl.1.10",
+   "Exod.1.8",
+   "Ezek.11.19",
+   "Ezek.18.31",
+   "Ezek.18.31",
+   "Ezek.36.26",
+   "Ezek.36.26",
+   "Isa.41.15",
+   "Isa.42.9",
+   "Isa.42.10",
+   "Isa.43.19",
+   "Isa.48.6",
+   "Isa.62.2",
+   "Isa.65.17",
+   "Isa.65.17",
+   "Isa.66.22",
+   "Isa.66.22",
+   "Jer.26.10",
+   "Jer.31.22",
+   "Jer.31.31",
+   "Jer.36.10",
+   "Job.29.20",
+   "Job.32.19",
+   "Josh.9.13",
+   "Judg.5.8",
+   "Judg.15.13",
+   "Judg.16.11",
+   "Judg.16.12",
+   "Lam.3.23",
+   "Lev.23.16",
+   "Lev.26.10",
+   "Num.28.26",
+   "Ps.33.3",
+   "Ps.40.4",
+   "Ps.96.1",
+   "Ps.98.1",
+   "Ps.144.9",
+   "Ps.149.1",
+   "Song.7.14"
+  ],
+  "count": 53,
+  "passages": [
+   "Isa.43.18a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "The match is wrong: H2322 is the town Hadashah (Josh 15.37), whereas חֲדָשָׁה 'a new thing' at Isa 43.19 is the feminine of the common adjective חָדָשׁ, H2319, which occurs 53 times (OSHB tags Isa 43.19 as 2319), so it is not rare."
+ },
+ {
+  "id": "H7824",
+  "type": "candidate",
+  "lemma": "שְׂחִיף",
+  "transliteration": "sechif",
+  "pos": "noun or adjective (construct); BDB 'adj. (?)'",
+  "occurrences": [
+   "Ezek.41.16"
+  ],
+  "count": 1,
+  "passages": [
+   "Ezek.41.16a"
+  ],
+  "meaning": "In the description of the temple's interior (Ezek 41.16) the thresholds, windows and galleries are said to be שְׂחִיף עֵץ 'all around'. The phrase is usually understood as a wooden covering: panelling or wainscotting with wood, from the floor up to the windows.",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "[שָׁחִיף] adj. (?), doubtful;—cstr. Ez 41:16 usually panelled, wainscotted, with wood.",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "from the same as 7828; a board (as chipped thin). KJV: cieled with.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "EZK 41:16 (Brenton): καὶ ὁ οἶκος καὶ τὰ πλησίον ἐξυλωμένα κύκλῳ, 'the house and the parts adjoining were planked round about' (ἐξυλωμένα, perfect passive participle of ξυλόω, 'cover with wood'). The Greek of the verse differs considerably from the Hebrew."
+  },
+  "uncertainty": "BDB marks the word as doubtful ('adj. (?)') and gives 'panelled, wainscotted, with wood' as the usual interpretation, not a certain one. Strong's takes it as a noun, 'a board (as chipped thin)', from an unattested root shared with H7828 (a bird name). The part of speech (adjective 'panelled' or noun 'panelling') and the exact sense are therefore uncertain; the context of wood around the walls and the Septuagint's 'planked' support a wooden facing. The BDB markup spells the headword with shin (שָׁחִיף), the OSHB text with sin (שְׂחִיף).",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H1629",
+  "type": "candidate",
+  "lemma": "גָּרַז",
+  "transliteration": "garaz",
+  "pos": "verb (Niphal)",
+  "occurrences": [
+   "Ps.31.23"
+  ],
+  "count": 1,
+  "passages": [
+   "Ps.31.22a"
+  ],
+  "meaning": "At Ps 31.23 the psalmist recalls, 'I said in my alarm, נִגְרַזְתִּי from before your eyes': 'I am cut off from your sight', i.e. abandoned by God; yet God heard his supplication.",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "[גָּרַז] vb. cut, cut off Niph. ψ 31:23 = destroyed out of Yahweh's sight.",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "a primitive root; to cut off.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "Not available: the supplied Brenton Greek lacks LXX Ps 30:14-25 (= MT Ps 31.15-25), so the Septuagint rendering at this verse could not be read from the project sources."
+  },
+  "uncertainty": "The meaning 'cut off' is given by BDB without qualification, but the form is unique and resembles the more common נִגְרַשְׁתִּי 'I am driven out' (from גָּרַשׁ, H1644), which stands in the close parallel Jonah 2.5, 'I said, I am driven out from before your eyes' (OSHB). Two explanations are therefore possible: (1) a genuine rare verb גָּרַז 'cut off', as BDB and Strong's take it; (2) a variant or scribal alteration of נִגְרַשְׁתִּי, supported by the Jonah parallel. The supplied sources do not report manuscript evidence on this point.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H930",
+  "type": "candidate",
+  "lemma": "בְּהֵמוֹת",
+  "transliteration": "behemot",
+  "pos": "noun, masculine (name of a creature)",
+  "occurrences": [
+   "Job.40.15"
+  ],
+  "count": 1,
+  "passages": [
+   "Job.40.15a"
+  ],
+  "meaning": "In YHWH's second speech (Job 40.15-24) 'Behemoth, which I made along with you' is a single great beast that eats grass like an ox, whose strength is in its loins and which is called 'the first of the ways of God' (40.19). The word names this creature.",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "בְּהֵמוֹת n.m. behemoth, i.e. hippopotamus (listed in the markup under the root בהם, after בְּהֵמָה 'beast, animal, cattle').",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "in form a plural or [of] 929, but really a singular of Egyptian derivation; a water-ox, i.e. the hippopotamus or Nile-horse. KJV: Behemoth.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "JOB 40:15 (Brenton): ἀλλὰ δὴ ἰδοὺ θηρία παρὰ σοί, χόρτον ἶσα βουσὶν ἐσθίουσιν, 'look at the wild beasts with thee; they eat grass like oxen'. The Septuagint renders the word as an ordinary plural, θηρία 'wild beasts', with plural verbs."
+  },
+  "uncertainty": "Rarity depends on lemmatisation: OSHB tags Job 40.15 alone as H930, but the identical spelling בְּהֵמוֹת occurs elsewhere as the ordinary plural of בְּהֵמָה 'beast' (H929; e.g. Deut 32.24, Ps 50.10, Ps 73.22, Hab 2.17). As a distinct lexeme it occurs once. Its identity is disputed: (1) the hippopotamus, as BDB and Strong's state, with Strong's proposing an Egyptian derivation; (2) a plural of majesty or intensive plural of בְּהֵמָה, 'the great beast', supported by the form and by the singular verbs and pronouns of the passage; (3) a mythic or primeval creature, a reading based on the description of it as 'the first of the ways of God' (40.19) and its pairing with Leviathan (40.25), which is not stated in the supplied lexicons. The Septuagint's plural θηρία treats it as a common plural.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Job.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H7514",
+  "type": "candidate",
+  "lemma": "רָפַק",
+  "transliteration": "rafaq",
+  "pos": "verb (Hithpael)",
+  "occurrences": [
+   "Song.8.5"
+  ],
+  "count": 1,
+  "passages": [
+   "Song.8.5a"
+  ],
+  "meaning": "At Song 8.5 the chorus asks, 'Who is this coming up from the wilderness, מִתְרַפֶּקֶת on her beloved?': leaning, supporting herself, on him.",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "[רָפַק] vb. Hithp. support oneself, lean;—Ct 8:5.",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "a primitive root; to recline. KJV: lean.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "SNG 8:5 (Brenton): ἐπιστηριζομένη ἐπὶ τὸν ἀδελφιδὸν αὐτῆς, 'leaning on her kinsman' (ἐπιστηρίζομαι, 'lean upon'). The Greek adds λελευκανθισμένη, 'made white'."
+  },
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Song.xml",
+  "status": "entered"
+ },
+ {
+  "id": "H2852",
+  "type": "candidate",
+  "lemma": "חָתַךְ",
+  "transliteration": "chatak",
+  "pos": "verb (Niphal)",
+  "occurrences": [
+   "Dan.9.24"
+  ],
+  "count": 1,
+  "passages": [
+   "Dan.9.24a"
+  ],
+  "meaning": "At Dan 9.24 Gabriel declares, 'Seventy sevens נֶחְתַּךְ upon your people and upon your holy city': they are decreed, determined or apportioned as a fixed period for the purposes that follow (to finish transgression, atone for iniquity, and so on).",
+  "lexicons": [
+   {
+    "source": "BDB",
+    "quote": "[חָתַךְ] vb. divide, determine—only Niph. Dn 9:24.",
+    "urls": [
+     {
+      "source": "Brown-Driver-Briggs, Hebrew and English Lexicon, scan",
+      "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+     },
+     {
+      "source": "Brown-Driver-Briggs, Open Scriptures markup",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+     }
+    ]
+   },
+   {
+    "source": "Strong's Hebrew Dictionary",
+    "quote": "a primitive root; properly, to cut off, i.e. (figuratively) to decree. KJV: determine.",
+    "urls": []
+   }
+  ],
+  "versions": {
+   "septuagint": "Not available: Daniel is absent from the supplied Brenton Greek, so the Greek rendering at this verse could not be read from the project sources."
+  },
+  "uncertainty": "The general sense 'determine, decree' is agreed (BDB 'divide, determine'; Strong's 'cut off', figuratively 'decree'). Two nuances are proposed: (1) 'decreed, determined', a fixed divine appointment, the sense given by both lexicons; (2) 'cut off, cut out', i.e. a period apportioned or marked off from the whole of time, based on the literal meaning 'cut off', which Strong's records as the word's proper sense. A singular verb with the plural subject שָׁבֻעִים is usually explained as treating 'seventy sevens' as a single period.",
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+  "status": "entered"
+ },
+ {
+  "id": "U:תְּבוּנָה",
+  "type": "check",
+  "lemma": "תְּבוּנָה (Strong's H8394)",
+  "transliteration": "tevunah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "1Kgs.5.9",
+   "1Kgs.7.14",
+   "Deut.32.28",
+   "Exod.31.3",
+   "Exod.35.31",
+   "Exod.36.1",
+   "Ezek.28.4",
+   "Hos.13.2",
+   "Isa.40.14",
+   "Isa.40.28",
+   "Isa.44.19",
+   "Jer.10.12",
+   "Jer.51.15",
+   "Job.12.12",
+   "Job.12.13",
+   "Job.26.12",
+   "Job.32.11",
+   "Obad.1.7",
+   "Obad.1.8",
+   "Prov.2.2",
+   "Prov.2.3",
+   "Prov.2.6",
+   "Prov.2.11",
+   "Prov.3.13",
+   "Prov.3.19",
+   "Prov.5.1",
+   "Prov.8.1",
+   "Prov.10.23",
+   "Prov.11.12",
+   "Prov.14.29",
+   "Prov.15.21",
+   "Prov.17.27",
+   "Prov.18.2",
+   "Prov.19.8",
+   "Prov.20.5",
+   "Prov.21.30",
+   "Prov.24.3",
+   "Prov.28.16",
+   "Ps.49.4",
+   "Ps.78.72",
+   "Ps.136.5",
+   "Ps.147.5"
+  ],
+  "count": 42,
+  "passages": [
+   "1Kgs.5.9a",
+   "Deut.32.28a",
+   "Exod.36.1a",
+   "Isa.40.27a",
+   "Isa.40.29a",
+   "Obad.1.5a",
+   "Prov.18.1a",
+   "Prov.19.8a",
+   "Prov.24.3a",
+   "Prov.3.19a",
+   "Ps.136.4a",
+   "Ps.147.4a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "The noun תְּבוּנָה 'understanding' (H8394) occurs 42 times in the Hebrew Bible, so it is not rare."
+ },
+ {
+  "id": "U:עֲצֶרֶת",
+  "type": "check",
+  "lemma": "עֲצָרָה / עֲצֶרֶת (Strong's H6116)",
+  "transliteration": "atsarah / atseret",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "2Chr.7.9",
+   "2Kgs.10.20",
+   "Amos.5.21",
+   "Deut.16.8",
+   "Isa.1.13",
+   "Jer.9.1",
+   "Joel.1.14",
+   "Joel.2.15",
+   "Lev.23.36",
+   "Neh.8.18",
+   "Num.29.35"
+  ],
+  "count": 11,
+  "passages": [
+   "2Chr.7.8a",
+   "Lev.23.33a",
+   "Neh.8.16a",
+   "Num.29.35a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "The noun עֲצֶרֶת (with its by-form עֲצָרָה) 'solemn assembly' (H6116) occurs eleven times, including Lev 23.36, Num 29.35, Neh 8.18 and 2 Chr 7.9, so it is not rare."
+ },
+ {
+  "id": "U:נְפִילִים",
+  "type": "check",
+  "lemma": "נְפִילִים (Strong's H5303)",
+  "transliteration": "nefilim",
+  "pos": "noun, masculine plural",
+  "occurrences": [
+   "Gen.6.4",
+   "Num.13.33",
+   "Num.13.33"
+  ],
+  "count": 3,
+  "passages": [
+   "Gen.6.4a",
+   "Num.13.31a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "The noun נְפִילִים 'Nephilim' (H5303) occurs three times, at Gen 6.4 and twice in Num 13.33, so it is not rare by the once-only criterion."
+ },
+ {
+  "id": "U:מְצֹרָע",
+  "type": "check",
+  "lemma": "צָרַע (Strong's H6879); מְצֹרָע is its Pual participle",
+  "transliteration": "tsara",
+  "pos": "verb",
+  "occurrences": [
+   "2Chr.26.20",
+   "2Chr.26.21",
+   "2Chr.26.21",
+   "2Chr.26.23",
+   "2Kgs.5.1",
+   "2Kgs.5.11",
+   "2Kgs.5.27",
+   "2Kgs.7.3",
+   "2Kgs.7.8",
+   "2Kgs.15.5",
+   "2Sam.3.29",
+   "Exod.4.6",
+   "Lev.13.44",
+   "Lev.13.45",
+   "Lev.14.2",
+   "Lev.14.3",
+   "Lev.22.4",
+   "Num.5.2",
+   "Num.12.10",
+   "Num.12.10"
+  ],
+  "count": 20,
+  "passages": [
+   "2Kgs.15.5a",
+   "2Sam.3.28a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "מְצֹרָע 'leprous' is the Pual participle of צָרַע (H6879), which occurs 20 times, including 2 Kgs 15.5 and 2 Sam 3.29, so it is not rare."
+ },
+ {
+  "id": "U:עֲשָׂרָה",
+  "type": "check",
+  "lemma": "עֶשֶׂר / עֲשָׂרָה (Strong's H6235)",
+  "transliteration": "eser / asarah",
+  "pos": "numeral",
+  "occurrences": [
+   "1Chr.6.46",
+   "1Chr.29.7",
+   "1Kgs.5.3",
+   "1Kgs.5.28",
+   "1Kgs.6.3",
+   "1Kgs.6.23",
+   "1Kgs.6.24",
+   "1Kgs.6.25",
+   "1Kgs.6.26",
+   "1Kgs.7.10",
+   "1Kgs.7.23",
+   "1Kgs.7.24",
+   "1Kgs.7.27",
+   "1Kgs.7.37",
+   "1Kgs.7.38",
+   "1Kgs.7.38",
+   "1Kgs.7.43",
+   "1Kgs.7.43",
+   "1Kgs.11.31",
+   "1Kgs.11.31",
+   "1Kgs.11.35",
+   "1Kgs.14.3",
+   "1Sam.1.8",
+   "1Sam.15.4",
+   "1Sam.17.17",
+   "1Sam.17.18",
+   "1Sam.25.5",
+   "1Sam.25.38",
+   "2Chr.4.1",
+   "2Chr.4.2",
+   "2Chr.4.3",
+   "2Chr.4.6",
+   "2Chr.4.7",
+   "2Chr.4.8",
+   "2Chr.13.23",
+   "2Chr.25.11",
+   "2Chr.25.12",
+   "2Chr.27.5",
+   "2Chr.27.5",
+   "2Chr.30.24",
+   "2Chr.36.9",
+   "2Kgs.5.5",
+   "2Kgs.5.5",
+   "2Kgs.13.7",
+   "2Kgs.13.7",
+   "2Kgs.14.7",
+   "2Kgs.15.17",
+   "2Kgs.20.9",
+   "2Kgs.20.9",
+   "2Kgs.20.10",
+   "2Kgs.20.10",
+   "2Kgs.20.11",
+   "2Kgs.24.14",
+   "2Kgs.25.25",
+   "2Sam.15.16",
+   "2Sam.18.3",
+   "2Sam.18.11",
+   "2Sam.18.15",
+   "2Sam.19.44",
+   "2Sam.20.3",
+   "Amos.5.3",
+   "Amos.6.9",
+   "Dan.1.12",
+   "Dan.1.14",
+   "Dan.1.15",
+   "Dan.1.20",
+   "Deut.1.15",
+   "Deut.4.13",
+   "Deut.10.4",
+   "Eccl.7.19",
+   "Esth.3.9",
+   "Esth.9.10",
+   "Esth.9.12",
+   "Esth.9.13",
+   "Esth.9.14",
+   "Exod.18.21",
+   "Exod.18.25",
+   "Exod.26.1",
+   "Exod.26.16",
+   "Exod.27.12",
+   "Exod.27.12",
+   "Exod.34.28",
+   "Exod.36.8",
+   "Exod.36.21",
+   "Exod.38.12",
+   "Exod.38.12",
+   "Ezek.40.11",
+   "Ezek.41.2",
+   "Ezek.42.4",
+   "Ezek.45.1",
+   "Ezek.45.3",
+   "Ezek.45.5",
+   "Ezek.45.12",
+   "Ezek.45.14",
+   "Ezek.45.14",
+   "Ezek.48.9",
+   "Ezek.48.10",
+   "Ezek.48.10",
+   "Ezek.48.13",
+   "Ezek.48.13",
+   "Ezek.48.18",
+   "Ezek.48.18",
+   "Ezra.1.10",
+   "Ezra.8.12",
+   "Ezra.8.24",
+   "Gen.5.14",
+   "Gen.16.3",
+   "Gen.18.32",
+   "Gen.18.32",
+   "Gen.24.10",
+   "Gen.24.22",
+   "Gen.31.7",
+   "Gen.31.41",
+   "Gen.32.16",
+   "Gen.32.16",
+   "Gen.42.3",
+   "Gen.45.23",
+   "Gen.45.23",
+   "Gen.50.22",
+   "Gen.50.26",
+   "Hag.2.16",
+   "Isa.5.10",
+   "Isa.38.8",
+   "Isa.38.8",
+   "Jer.32.9",
+   "Jer.41.1",
+   "Jer.41.2",
+   "Jer.41.8",
+   "Jer.42.7",
+   "Job.19.3",
+   "Josh.15.57",
+   "Josh.17.5",
+   "Josh.21.5",
+   "Josh.21.26",
+   "Josh.22.14",
+   "Josh.24.29",
+   "Judg.1.4",
+   "Judg.2.8",
+   "Judg.3.29",
+   "Judg.4.6",
+   "Judg.4.10",
+   "Judg.4.14",
+   "Judg.6.27",
+   "Judg.7.3",
+   "Judg.12.11",
+   "Judg.17.10",
+   "Judg.20.10",
+   "Judg.20.34",
+   "Lev.26.26",
+   "Lev.27.5",
+   "Lev.27.7",
+   "Neh.4.6",
+   "Neh.5.18",
+   "Neh.11.1",
+   "Num.7.14",
+   "Num.7.20",
+   "Num.7.26",
+   "Num.7.32",
+   "Num.7.38",
+   "Num.7.44",
+   "Num.7.50",
+   "Num.7.56",
+   "Num.7.62",
+   "Num.7.68",
+   "Num.7.74",
+   "Num.7.80",
+   "Num.7.86",
+   "Num.7.86",
+   "Num.11.19",
+   "Num.11.32",
+   "Num.14.22",
+   "Num.29.23",
+   "Ruth.1.4",
+   "Ruth.4.2",
+   "Zech.5.2",
+   "Zech.8.23"
+  ],
+  "count": 176,
+  "passages": [
+   "Gen.18.32a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "עֲשָׂרָה 'ten' at Gen 18.32 is the masculine form of the numeral עֶשֶׂר (H6235), which occurs 176 times, so it is not rare."
+ },
+ {
+  "id": "U:הִסִּיג",
+  "type": "check",
+  "lemma": "נָסַג (Strong's H5253); הִסִּיג is the Hiphil",
+  "transliteration": "nasag",
+  "pos": "verb",
+  "occurrences": [
+   "Deut.19.14",
+   "Deut.27.17",
+   "Hos.5.10",
+   "Isa.59.13",
+   "Isa.59.14",
+   "Mic.2.6",
+   "Mic.6.14",
+   "Prov.22.28",
+   "Prov.23.10"
+  ],
+  "count": 9,
+  "passages": [
+   "Deut.19.14a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "הִסִּיג 'move back (a boundary)' is the Hiphil of נָסַג (H5253), which occurs nine times, including Deut 19.14, Deut 27.17, Prov 22.28 and 23.10, so it is not rare."
+ },
+ {
+  "id": "U:הָרַע",
+  "type": "check",
+  "lemma": "רַע (Strong's H7451) with the article",
+  "transliteration": "ra",
+  "pos": "adjective / noun",
+  "occurrences": [
+   "1Chr.2.3",
+   "1Chr.4.10",
+   "1Chr.7.23",
+   "1Chr.21.15",
+   "1Kgs.1.52",
+   "1Kgs.2.44",
+   "1Kgs.2.44",
+   "1Kgs.3.9",
+   "1Kgs.5.18",
+   "1Kgs.9.9",
+   "1Kgs.11.6",
+   "1Kgs.11.25",
+   "1Kgs.13.33",
+   "1Kgs.14.10",
+   "1Kgs.14.22",
+   "1Kgs.15.26",
+   "1Kgs.15.34",
+   "1Kgs.16.7",
+   "1Kgs.16.19",
+   "1Kgs.16.25",
+   "1Kgs.16.30",
+   "1Kgs.20.7",
+   "1Kgs.21.20",
+   "1Kgs.21.21",
+   "1Kgs.21.25",
+   "1Kgs.21.29",
+   "1Kgs.21.29",
+   "1Kgs.22.8",
+   "1Kgs.22.18",
+   "1Kgs.22.23",
+   "1Kgs.22.53",
+   "1Sam.2.23",
+   "1Sam.6.9",
+   "1Sam.10.19",
+   "1Sam.12.17",
+   "1Sam.12.19",
+   "1Sam.12.20",
+   "1Sam.15.19",
+   "1Sam.16.14",
+   "1Sam.16.15",
+   "1Sam.16.16",
+   "1Sam.16.23",
+   "1Sam.18.10",
+   "1Sam.19.9",
+   "1Sam.20.7",
+   "1Sam.20.9",
+   "1Sam.20.13",
+   "1Sam.23.9",
+   "1Sam.24.10",
+   "1Sam.24.12",
+   "1Sam.24.18",
+   "1Sam.25.3",
+   "1Sam.25.17",
+   "1Sam.25.21",
+   "1Sam.25.26",
+   "1Sam.25.28",
+   "1Sam.25.39",
+   "1Sam.25.39",
+   "1Sam.26.18",
+   "1Sam.29.6",
+   "1Sam.29.7",
+   "1Sam.30.22",
+   "2Chr.7.14",
+   "2Chr.7.22",
+   "2Chr.12.14",
+   "2Chr.18.7",
+   "2Chr.18.17",
+   "2Chr.18.22",
+   "2Chr.20.9",
+   "2Chr.21.6",
+   "2Chr.21.19",
+   "2Chr.22.4",
+   "2Chr.25.19",
+   "2Chr.29.6",
+   "2Chr.33.2",
+   "2Chr.33.6",
+   "2Chr.33.9",
+   "2Chr.33.22",
+   "2Chr.34.24",
+   "2Chr.34.28",
+   "2Chr.36.5",
+   "2Chr.36.9",
+   "2Chr.36.12",
+   "2Kgs.2.19",
+   "2Kgs.3.2",
+   "2Kgs.4.41",
+   "2Kgs.6.33",
+   "2Kgs.8.12",
+   "2Kgs.8.18",
+   "2Kgs.8.27",
+   "2Kgs.13.2",
+   "2Kgs.13.11",
+   "2Kgs.14.10",
+   "2Kgs.14.24",
+   "2Kgs.15.9",
+   "2Kgs.15.18",
+   "2Kgs.15.24",
+   "2Kgs.15.28",
+   "2Kgs.17.2",
+   "2Kgs.17.11",
+   "2Kgs.17.13",
+   "2Kgs.17.17",
+   "2Kgs.21.2",
+   "2Kgs.21.6",
+   "2Kgs.21.9",
+   "2Kgs.21.12",
+   "2Kgs.21.15",
+   "2Kgs.21.16",
+   "2Kgs.21.20",
+   "2Kgs.22.16",
+   "2Kgs.22.20",
+   "2Kgs.23.32",
+   "2Kgs.23.37",
+   "2Kgs.24.9",
+   "2Kgs.24.19",
+   "2Sam.3.39",
+   "2Sam.3.39",
+   "2Sam.12.9",
+   "2Sam.12.11",
+   "2Sam.12.18",
+   "2Sam.13.16",
+   "2Sam.13.22",
+   "2Sam.14.17",
+   "2Sam.15.14",
+   "2Sam.16.8",
+   "2Sam.17.14",
+   "2Sam.18.32",
+   "2Sam.19.8",
+   "2Sam.19.36",
+   "2Sam.24.16",
+   "Amos.3.6",
+   "Amos.5.13",
+   "Amos.5.14",
+   "Amos.5.15",
+   "Amos.6.3",
+   "Amos.9.4",
+   "Amos.9.10",
+   "Dan.9.12",
+   "Dan.9.13",
+   "Dan.9.14",
+   "Deut.1.35",
+   "Deut.1.39",
+   "Deut.4.25",
+   "Deut.6.22",
+   "Deut.7.15",
+   "Deut.9.18",
+   "Deut.13.6",
+   "Deut.13.12",
+   "Deut.15.21",
+   "Deut.17.1",
+   "Deut.17.2",
+   "Deut.17.5",
+   "Deut.17.7",
+   "Deut.17.12",
+   "Deut.19.19",
+   "Deut.19.20",
+   "Deut.21.21",
+   "Deut.22.14",
+   "Deut.22.19",
+   "Deut.22.21",
+   "Deut.22.22",
+   "Deut.22.24",
+   "Deut.23.10",
+   "Deut.24.7",
+   "Deut.28.35",
+   "Deut.28.59",
+   "Deut.29.20",
+   "Deut.30.15",
+   "Deut.31.17",
+   "Deut.31.17",
+   "Deut.31.18",
+   "Deut.31.21",
+   "Deut.31.29",
+   "Deut.31.29",
+   "Deut.32.23",
+   "Eccl.1.13",
+   "Eccl.2.17",
+   "Eccl.2.21",
+   "Eccl.4.3",
+   "Eccl.4.8",
+   "Eccl.4.17",
+   "Eccl.5.12",
+   "Eccl.5.12",
+   "Eccl.5.13",
+   "Eccl.5.15",
+   "Eccl.6.1",
+   "Eccl.6.2",
+   "Eccl.7.14",
+   "Eccl.7.15",
+   "Eccl.8.3",
+   "Eccl.8.5",
+   "Eccl.8.6",
+   "Eccl.8.9",
+   "Eccl.8.11",
+   "Eccl.8.11",
+   "Eccl.8.12",
+   "Eccl.9.3",
+   "Eccl.9.3",
+   "Eccl.9.12",
+   "Eccl.9.12",
+   "Eccl.10.5",
+   "Eccl.10.13",
+   "Eccl.11.2",
+   "Eccl.11.10",
+   "Eccl.12.1",
+   "Eccl.12.14",
+   "Esth.7.6",
+   "Esth.7.7",
+   "Esth.8.3",
+   "Esth.8.6",
+   "Esth.9.2",
+   "Esth.9.25",
+   "Exod.5.19",
+   "Exod.10.10",
+   "Exod.21.8",
+   "Exod.23.2",
+   "Exod.32.12",
+   "Exod.32.12",
+   "Exod.32.14",
+   "Exod.32.22",
+   "Exod.33.4",
+   "Ezek.5.16",
+   "Ezek.5.17",
+   "Ezek.6.9",
+   "Ezek.6.10",
+   "Ezek.6.11",
+   "Ezek.7.5",
+   "Ezek.7.5",
+   "Ezek.7.24",
+   "Ezek.8.9",
+   "Ezek.11.2",
+   "Ezek.13.22",
+   "Ezek.14.15",
+   "Ezek.14.21",
+   "Ezek.14.21",
+   "Ezek.14.22",
+   "Ezek.16.23",
+   "Ezek.16.57",
+   "Ezek.20.43",
+   "Ezek.20.44",
+   "Ezek.30.12",
+   "Ezek.33.11",
+   "Ezek.34.25",
+   "Ezek.36.31",
+   "Ezek.38.10",
+   "Ezra.9.13",
+   "Gen.2.9",
+   "Gen.2.17",
+   "Gen.3.5",
+   "Gen.3.22",
+   "Gen.6.5",
+   "Gen.6.5",
+   "Gen.8.21",
+   "Gen.13.13",
+   "Gen.19.19",
+   "Gen.24.50",
+   "Gen.26.29",
+   "Gen.28.8",
+   "Gen.31.24",
+   "Gen.31.29",
+   "Gen.31.29",
+   "Gen.31.52",
+   "Gen.37.2",
+   "Gen.37.20",
+   "Gen.37.33",
+   "Gen.38.7",
+   "Gen.39.9",
+   "Gen.40.7",
+   "Gen.41.3",
+   "Gen.41.4",
+   "Gen.41.19",
+   "Gen.41.20",
+   "Gen.41.21",
+   "Gen.41.27",
+   "Gen.44.4",
+   "Gen.44.29",
+   "Gen.44.34",
+   "Gen.47.9",
+   "Gen.48.16",
+   "Gen.50.15",
+   "Gen.50.17",
+   "Gen.50.20",
+   "Hab.1.13",
+   "Hab.2.9",
+   "Hab.2.9",
+   "Hos.7.1",
+   "Hos.7.2",
+   "Hos.7.3",
+   "Hos.7.15",
+   "Hos.9.15",
+   "Hos.10.15",
+   "Hos.10.15",
+   "Isa.3.9",
+   "Isa.3.11",
+   "Isa.5.20",
+   "Isa.5.20",
+   "Isa.7.5",
+   "Isa.7.15",
+   "Isa.7.16",
+   "Isa.13.11",
+   "Isa.31.2",
+   "Isa.32.7",
+   "Isa.33.15",
+   "Isa.45.7",
+   "Isa.47.10",
+   "Isa.47.11",
+   "Isa.56.2",
+   "Isa.57.1",
+   "Isa.59.7",
+   "Isa.59.15",
+   "Isa.65.12",
+   "Isa.66.4",
+   "Jer.1.14",
+   "Jer.1.16",
+   "Jer.2.3",
+   "Jer.2.13",
+   "Jer.2.19",
+   "Jer.2.19",
+   "Jer.2.27",
+   "Jer.2.28",
+   "Jer.2.33",
+   "Jer.3.2",
+   "Jer.3.5",
+   "Jer.3.17",
+   "Jer.4.6",
+   "Jer.4.14",
+   "Jer.4.18",
+   "Jer.5.12",
+   "Jer.5.28",
+   "Jer.6.1",
+   "Jer.6.7",
+   "Jer.6.19",
+   "Jer.6.29",
+   "Jer.7.6",
+   "Jer.7.12",
+   "Jer.7.24",
+   "Jer.7.30",
+   "Jer.8.3",
+   "Jer.8.6",
+   "Jer.9.2",
+   "Jer.9.2",
+   "Jer.11.8",
+   "Jer.11.11",
+   "Jer.11.12",
+   "Jer.11.14",
+   "Jer.11.15",
+   "Jer.11.17",
+   "Jer.11.17",
+   "Jer.11.23",
+   "Jer.12.4",
+   "Jer.12.14",
+   "Jer.13.10",
+   "Jer.14.16",
+   "Jer.15.11",
+   "Jer.15.21",
+   "Jer.16.10",
+   "Jer.16.12",
+   "Jer.17.17",
+   "Jer.17.18",
+   "Jer.18.8",
+   "Jer.18.8",
+   "Jer.18.10",
+   "Jer.18.11",
+   "Jer.18.11",
+   "Jer.18.12",
+   "Jer.18.20",
+   "Jer.19.3",
+   "Jer.19.15",
+   "Jer.21.10",
+   "Jer.22.22",
+   "Jer.23.10",
+   "Jer.23.11",
+   "Jer.23.12",
+   "Jer.23.14",
+   "Jer.23.17",
+   "Jer.23.22",
+   "Jer.24.2",
+   "Jer.24.3",
+   "Jer.24.3",
+   "Jer.24.8",
+   "Jer.24.9",
+   "Jer.25.5",
+   "Jer.25.7",
+   "Jer.25.32",
+   "Jer.26.3",
+   "Jer.26.3",
+   "Jer.26.13",
+   "Jer.26.19",
+   "Jer.26.19",
+   "Jer.28.8",
+   "Jer.29.11",
+   "Jer.32.23",
+   "Jer.32.30",
+   "Jer.32.32",
+   "Jer.32.42",
+   "Jer.33.5",
+   "Jer.35.15",
+   "Jer.35.17",
+   "Jer.36.3",
+   "Jer.36.3",
+   "Jer.36.7",
+   "Jer.36.31",
+   "Jer.38.4",
+   "Jer.39.12",
+   "Jer.39.16",
+   "Jer.40.2",
+   "Jer.41.11",
+   "Jer.42.6",
+   "Jer.42.10",
+   "Jer.42.17",
+   "Jer.44.2",
+   "Jer.44.3",
+   "Jer.44.5",
+   "Jer.44.7",
+   "Jer.44.9",
+   "Jer.44.9",
+   "Jer.44.9",
+   "Jer.44.9",
+   "Jer.44.9",
+   "Jer.44.11",
+   "Jer.44.17",
+   "Jer.44.23",
+   "Jer.44.27",
+   "Jer.44.29",
+   "Jer.45.5",
+   "Jer.48.2",
+   "Jer.48.16",
+   "Jer.49.23",
+   "Jer.49.37",
+   "Jer.51.2",
+   "Jer.51.24",
+   "Jer.51.60",
+   "Jer.51.64",
+   "Jer.52.2",
+   "Job.1.1",
+   "Job.1.8",
+   "Job.2.3",
+   "Job.2.7",
+   "Job.2.10",
+   "Job.2.11",
+   "Job.5.19",
+   "Job.20.12",
+   "Job.21.30",
+   "Job.22.5",
+   "Job.28.28",
+   "Job.30.26",
+   "Job.31.29",
+   "Job.35.12",
+   "Job.42.11",
+   "Joel.2.13",
+   "Joel.4.13",
+   "Jonah.1.2",
+   "Jonah.1.7",
+   "Jonah.1.8",
+   "Jonah.3.8",
+   "Jonah.3.10",
+   "Jonah.3.10",
+   "Jonah.4.1",
+   "Jonah.4.2",
+   "Jonah.4.6",
+   "Josh.23.15",
+   "Josh.24.15",
+   "Judg.2.11",
+   "Judg.2.15",
+   "Judg.3.7",
+   "Judg.3.12",
+   "Judg.3.12",
+   "Judg.4.1",
+   "Judg.6.1",
+   "Judg.9.23",
+   "Judg.9.56",
+   "Judg.9.57",
+   "Judg.10.6",
+   "Judg.11.27",
+   "Judg.13.1",
+   "Judg.15.3",
+   "Judg.20.3",
+   "Judg.20.12",
+   "Judg.20.13",
+   "Judg.20.34",
+   "Judg.20.41",
+   "Lam.1.21",
+   "Lam.1.22",
+   "Lam.3.38",
+   "Lev.26.6",
+   "Lev.27.10",
+   "Lev.27.10",
+   "Lev.27.12",
+   "Lev.27.14",
+   "Lev.27.33",
+   "Mal.1.8",
+   "Mal.1.8",
+   "Mal.2.17",
+   "Mic.1.12",
+   "Mic.2.1",
+   "Mic.2.3",
+   "Mic.2.3",
+   "Mic.3.2",
+   "Mic.3.11",
+   "Mic.7.3",
+   "Nah.1.11",
+   "Nah.3.19",
+   "Neh.1.3",
+   "Neh.2.1",
+   "Neh.2.2",
+   "Neh.2.10",
+   "Neh.2.17",
+   "Neh.6.2",
+   "Neh.6.13",
+   "Neh.9.28",
+   "Neh.9.35",
+   "Neh.13.7",
+   "Neh.13.17",
+   "Neh.13.18",
+   "Neh.13.27",
+   "Num.11.1",
+   "Num.11.15",
+   "Num.13.19",
+   "Num.14.27",
+   "Num.14.35",
+   "Num.14.37",
+   "Num.20.5",
+   "Num.24.13",
+   "Num.32.13",
+   "Num.35.23",
+   "Obad.1.13",
+   "Prov.1.16",
+   "Prov.1.33",
+   "Prov.2.12",
+   "Prov.2.14",
+   "Prov.2.14",
+   "Prov.3.7",
+   "Prov.3.29",
+   "Prov.3.30",
+   "Prov.4.14",
+   "Prov.4.27",
+   "Prov.5.14",
+   "Prov.6.14",
+   "Prov.6.18",
+   "Prov.6.24",
+   "Prov.8.13",
+   "Prov.8.13",
+   "Prov.11.15",
+   "Prov.11.19",
+   "Prov.11.21",
+   "Prov.11.27",
+   "Prov.12.12",
+   "Prov.12.13",
+   "Prov.12.20",
+   "Prov.12.21",
+   "Prov.13.17",
+   "Prov.13.19",
+   "Prov.13.21",
+   "Prov.14.16",
+   "Prov.14.19",
+   "Prov.14.22",
+   "Prov.14.32",
+   "Prov.15.3",
+   "Prov.15.10",
+   "Prov.15.15",
+   "Prov.15.26",
+   "Prov.15.28",
+   "Prov.16.4",
+   "Prov.16.6",
+   "Prov.16.17",
+   "Prov.16.27",
+   "Prov.16.30",
+   "Prov.17.11",
+   "Prov.17.13",
+   "Prov.17.13",
+   "Prov.17.20",
+   "Prov.19.23",
+   "Prov.20.8",
+   "Prov.20.14",
+   "Prov.20.14",
+   "Prov.20.22",
+   "Prov.20.30",
+   "Prov.21.10",
+   "Prov.21.12",
+   "Prov.22.3",
+   "Prov.23.6",
+   "Prov.24.1",
+   "Prov.24.16",
+   "Prov.24.20",
+   "Prov.25.20",
+   "Prov.26.23",
+   "Prov.26.26",
+   "Prov.27.12",
+   "Prov.28.5",
+   "Prov.28.10",
+   "Prov.28.14",
+   "Prov.28.22",
+   "Prov.29.6",
+   "Prov.31.12",
+   "Ps.5.5",
+   "Ps.7.5",
+   "Ps.7.10",
+   "Ps.10.6",
+   "Ps.10.15",
+   "Ps.15.3",
+   "Ps.21.12",
+   "Ps.23.4",
+   "Ps.27.5",
+   "Ps.28.3",
+   "Ps.34.14",
+   "Ps.34.15",
+   "Ps.34.17",
+   "Ps.34.20",
+   "Ps.34.22",
+   "Ps.35.4",
+   "Ps.35.12",
+   "Ps.35.26",
+   "Ps.36.5",
+   "Ps.37.19",
+   "Ps.37.27",
+   "Ps.38.13",
+   "Ps.38.21",
+   "Ps.40.13",
+   "Ps.40.15",
+   "Ps.41.2",
+   "Ps.41.6",
+   "Ps.41.8",
+   "Ps.49.6",
+   "Ps.50.19",
+   "Ps.51.6",
+   "Ps.52.3",
+   "Ps.52.5",
+   "Ps.54.7",
+   "Ps.55.16",
+   "Ps.56.6",
+   "Ps.64.6",
+   "Ps.70.3",
+   "Ps.71.13",
+   "Ps.71.20",
+   "Ps.71.24",
+   "Ps.73.8",
+   "Ps.78.49",
+   "Ps.88.4",
+   "Ps.90.15",
+   "Ps.91.10",
+   "Ps.94.13",
+   "Ps.94.23",
+   "Ps.97.10",
+   "Ps.101.4",
+   "Ps.107.26",
+   "Ps.107.34",
+   "Ps.107.39",
+   "Ps.109.5",
+   "Ps.109.20",
+   "Ps.112.7",
+   "Ps.119.101",
+   "Ps.121.7",
+   "Ps.140.2",
+   "Ps.140.3",
+   "Ps.140.12",
+   "Ps.141.4",
+   "Ps.141.5",
+   "Ps.144.10",
+   "Zech.1.4",
+   "Zech.1.4",
+   "Zech.1.15",
+   "Zech.7.10",
+   "Zech.8.17",
+   "Zeph.3.15"
+  ],
+  "count": 664,
+  "passages": [
+   "1Sam.15.16a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "הָרַע at 1 Sam 15.19 ('you did the evil in the eyes of YHWH') is the article with the common word רַע 'evil' (OSHB tags it H7451), which occurs 664 times (OSHB tokens), so it is not rare."
+ },
+ {
+  "id": "U:הִשְׁחִית",
+  "type": "check",
+  "lemma": "שָׁחַת (Strong's H7843); הִשְׁחִית is the Hiphil",
+  "transliteration": "shachat",
+  "pos": "verb",
+  "occurrences": [
+   "1Chr.20.1",
+   "1Chr.21.12",
+   "1Chr.21.15",
+   "1Chr.21.15",
+   "1Chr.21.15",
+   "1Sam.6.5",
+   "1Sam.13.17",
+   "1Sam.14.15",
+   "1Sam.23.10",
+   "1Sam.26.9",
+   "1Sam.26.15",
+   "2Chr.12.7",
+   "2Chr.12.12",
+   "2Chr.21.7",
+   "2Chr.24.23",
+   "2Chr.25.16",
+   "2Chr.26.16",
+   "2Chr.27.2",
+   "2Chr.34.11",
+   "2Chr.35.21",
+   "2Chr.36.19",
+   "2Kgs.8.19",
+   "2Kgs.13.23",
+   "2Kgs.18.25",
+   "2Kgs.18.25",
+   "2Kgs.19.12",
+   "2Sam.1.14",
+   "2Sam.11.1",
+   "2Sam.14.11",
+   "2Sam.20.15",
+   "2Sam.20.20",
+   "2Sam.24.16",
+   "2Sam.24.16",
+   "Amos.1.11",
+   "Dan.8.24",
+   "Dan.8.24",
+   "Dan.8.25",
+   "Dan.9.26",
+   "Dan.11.17",
+   "Deut.4.16",
+   "Deut.4.25",
+   "Deut.4.31",
+   "Deut.9.12",
+   "Deut.9.26",
+   "Deut.10.10",
+   "Deut.20.19",
+   "Deut.20.20",
+   "Deut.31.29",
+   "Deut.31.29",
+   "Deut.32.5",
+   "Exod.8.20",
+   "Exod.12.23",
+   "Exod.21.26",
+   "Exod.32.7",
+   "Ezek.5.16",
+   "Ezek.9.8",
+   "Ezek.16.47",
+   "Ezek.20.17",
+   "Ezek.20.44",
+   "Ezek.22.30",
+   "Ezek.23.11",
+   "Ezek.26.4",
+   "Ezek.28.17",
+   "Ezek.30.11",
+   "Ezek.43.3",
+   "Gen.6.11",
+   "Gen.6.12",
+   "Gen.6.12",
+   "Gen.6.13",
+   "Gen.6.17",
+   "Gen.9.11",
+   "Gen.9.15",
+   "Gen.13.10",
+   "Gen.18.28",
+   "Gen.18.28",
+   "Gen.18.31",
+   "Gen.18.32",
+   "Gen.19.13",
+   "Gen.19.13",
+   "Gen.19.14",
+   "Gen.19.29",
+   "Gen.38.9",
+   "Hos.9.9",
+   "Hos.11.9",
+   "Hos.13.9",
+   "Isa.1.4",
+   "Isa.11.9",
+   "Isa.14.20",
+   "Isa.36.10",
+   "Isa.36.10",
+   "Isa.37.12",
+   "Isa.51.13",
+   "Isa.54.16",
+   "Isa.65.8",
+   "Isa.65.8",
+   "Isa.65.25",
+   "Jer.2.30",
+   "Jer.4.7",
+   "Jer.5.10",
+   "Jer.6.5",
+   "Jer.6.28",
+   "Jer.11.19",
+   "Jer.12.10",
+   "Jer.13.7",
+   "Jer.13.9",
+   "Jer.13.14",
+   "Jer.15.3",
+   "Jer.15.6",
+   "Jer.18.4",
+   "Jer.22.7",
+   "Jer.36.29",
+   "Jer.48.18",
+   "Jer.49.9",
+   "Jer.51.1",
+   "Jer.51.11",
+   "Jer.51.20",
+   "Jer.51.25",
+   "Josh.22.33",
+   "Judg.2.19",
+   "Judg.6.4",
+   "Judg.6.5",
+   "Judg.20.21",
+   "Judg.20.25",
+   "Judg.20.35",
+   "Judg.20.42",
+   "Lam.2.5",
+   "Lam.2.6",
+   "Lam.2.8",
+   "Lev.19.27",
+   "Mal.1.14",
+   "Mal.2.8",
+   "Mal.3.11",
+   "Nah.2.3",
+   "Num.32.15",
+   "Prov.6.32",
+   "Prov.11.9",
+   "Prov.18.9",
+   "Prov.23.8",
+   "Prov.25.26",
+   "Prov.28.24",
+   "Ps.14.1",
+   "Ps.53.2",
+   "Ps.78.38",
+   "Ps.78.45",
+   "Ps.106.23",
+   "Ruth.4.6",
+   "Zeph.3.7"
+  ],
+  "count": 147,
+  "passages": [
+   "Isa.36.8a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "הִשְׁחִית 'destroy' is the Hiphil of שָׁחַת (H7843), which occurs 147 times, including twice at Isa 36.10, so it is not rare."
+ },
+ {
+  "id": "U:מְשֻׁלָּשׁ",
+  "type": "check",
+  "lemma": "שָׁלַשׁ (Strong's H8027); מְשֻׁלָּשׁ is its Pual participle",
+  "transliteration": "shalash",
+  "pos": "verb",
+  "occurrences": [
+   "1Kgs.18.34",
+   "1Kgs.18.34",
+   "1Sam.20.19",
+   "Deut.19.3",
+   "Eccl.4.12",
+   "Ezek.42.6",
+   "Gen.15.9",
+   "Gen.15.9",
+   "Gen.15.9"
+  ],
+  "count": 9,
+  "passages": [
+   "Ezek.42.1a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "מְשֻׁלָּשׁוֹת 'in three stories' at Ezek 42.6 is the Pual participle of שָׁלַשׁ (H8027), which occurs nine times; the Pual participle itself also occurs at Gen 15.9 (three times) and Eccl 4.12, so it is not rare."
+ },
+ {
+  "id": "U:נִשְׁבָּר",
+  "type": "check",
+  "lemma": "שָׁבַר (Strong's H7665); נִשְׁבָּר is the Niphal",
+  "transliteration": "shavar",
+  "pos": "verb",
+  "occurrences": [
+   "1Kgs.13.26",
+   "1Kgs.13.28",
+   "1Kgs.19.11",
+   "1Kgs.22.49",
+   "1Sam.4.18",
+   "2Chr.14.2",
+   "2Chr.14.12",
+   "2Chr.20.37",
+   "2Chr.23.17",
+   "2Chr.31.1",
+   "2Chr.34.4",
+   "2Kgs.11.18",
+   "2Kgs.18.4",
+   "2Kgs.23.14",
+   "2Kgs.25.13",
+   "Amos.1.5",
+   "Dan.8.7",
+   "Dan.8.8",
+   "Dan.8.22",
+   "Dan.8.25",
+   "Dan.11.4",
+   "Dan.11.20",
+   "Dan.11.22",
+   "Dan.11.26",
+   "Deut.7.5",
+   "Deut.9.17",
+   "Deut.10.2",
+   "Deut.12.3",
+   "Eccl.12.6",
+   "Exod.9.25",
+   "Exod.12.46",
+   "Exod.22.9",
+   "Exod.22.13",
+   "Exod.23.24",
+   "Exod.23.24",
+   "Exod.32.19",
+   "Exod.34.1",
+   "Exod.34.13",
+   "Ezek.4.16",
+   "Ezek.5.16",
+   "Ezek.6.4",
+   "Ezek.6.6",
+   "Ezek.6.9",
+   "Ezek.14.13",
+   "Ezek.26.2",
+   "Ezek.27.26",
+   "Ezek.27.34",
+   "Ezek.29.7",
+   "Ezek.30.8",
+   "Ezek.30.18",
+   "Ezek.30.21",
+   "Ezek.30.22",
+   "Ezek.30.22",
+   "Ezek.30.24",
+   "Ezek.31.12",
+   "Ezek.32.28",
+   "Ezek.34.4",
+   "Ezek.34.16",
+   "Ezek.34.27",
+   "Gen.19.9",
+   "Hos.1.5",
+   "Hos.2.20",
+   "Isa.8.15",
+   "Isa.14.5",
+   "Isa.14.25",
+   "Isa.14.29",
+   "Isa.21.9",
+   "Isa.24.10",
+   "Isa.27.11",
+   "Isa.28.13",
+   "Isa.30.14",
+   "Isa.38.13",
+   "Isa.42.3",
+   "Isa.45.2",
+   "Isa.61.1",
+   "Isa.66.9",
+   "Jer.2.13",
+   "Jer.2.20",
+   "Jer.5.5",
+   "Jer.8.21",
+   "Jer.14.17",
+   "Jer.17.18",
+   "Jer.19.10",
+   "Jer.19.11",
+   "Jer.19.11",
+   "Jer.22.20",
+   "Jer.23.9",
+   "Jer.28.2",
+   "Jer.28.4",
+   "Jer.28.10",
+   "Jer.28.11",
+   "Jer.28.12",
+   "Jer.28.13",
+   "Jer.30.8",
+   "Jer.43.13",
+   "Jer.48.4",
+   "Jer.48.17",
+   "Jer.48.25",
+   "Jer.48.38",
+   "Jer.49.35",
+   "Jer.50.23",
+   "Jer.51.8",
+   "Jer.51.30",
+   "Jer.52.17",
+   "Job.24.20",
+   "Job.29.17",
+   "Job.31.22",
+   "Job.38.10",
+   "Job.38.15",
+   "Jonah.1.4",
+   "Judg.7.20",
+   "Lam.1.15",
+   "Lam.2.9",
+   "Lam.3.4",
+   "Lev.6.21",
+   "Lev.11.33",
+   "Lev.15.12",
+   "Lev.22.22",
+   "Lev.26.13",
+   "Lev.26.19",
+   "Lev.26.26",
+   "Nah.1.13",
+   "Num.9.12",
+   "Prov.6.15",
+   "Prov.25.15",
+   "Prov.29.1",
+   "Ps.3.8",
+   "Ps.10.15",
+   "Ps.29.5",
+   "Ps.29.5",
+   "Ps.34.19",
+   "Ps.34.21",
+   "Ps.37.15",
+   "Ps.37.17",
+   "Ps.46.10",
+   "Ps.48.8",
+   "Ps.51.19",
+   "Ps.51.19",
+   "Ps.69.21",
+   "Ps.74.13",
+   "Ps.76.4",
+   "Ps.104.11",
+   "Ps.105.16",
+   "Ps.105.33",
+   "Ps.107.16",
+   "Ps.124.7",
+   "Ps.147.3",
+   "Zech.11.16"
+  ],
+  "count": 148,
+  "passages": [
+   "Ps.51.18a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "נִשְׁבָּר 'broken' at Ps 51.19 is the Niphal of the common verb שָׁבַר (H7665), which occurs 148 times, so it is not rare."
+ },
+ {
+  "id": "U:מַשְׂכֶּלֶת",
+  "type": "check",
+  "lemma": "שָׂכַל (Strong's H7919); מַשְׂכָּלֶת is the feminine Hiphil participle",
+  "transliteration": "sakal",
+  "pos": "verb",
+  "occurrences": [
+   "1Chr.28.19",
+   "1Kgs.2.3",
+   "1Sam.18.5",
+   "1Sam.18.14",
+   "1Sam.18.15",
+   "1Sam.18.30",
+   "2Chr.30.22",
+   "2Kgs.18.7",
+   "Amos.5.13",
+   "Dan.1.4",
+   "Dan.1.17",
+   "Dan.9.13",
+   "Dan.9.22",
+   "Dan.9.25",
+   "Dan.11.33",
+   "Dan.11.35",
+   "Dan.12.3",
+   "Dan.12.10",
+   "Deut.29.8",
+   "Deut.32.29",
+   "Gen.3.6",
+   "Gen.48.14",
+   "Isa.41.20",
+   "Isa.44.18",
+   "Isa.52.13",
+   "Jer.3.15",
+   "Jer.9.23",
+   "Jer.10.21",
+   "Jer.20.11",
+   "Jer.23.5",
+   "Jer.50.9",
+   "Job.22.2",
+   "Job.34.27",
+   "Job.34.35",
+   "Josh.1.7",
+   "Josh.1.8",
+   "Neh.8.13",
+   "Neh.9.20",
+   "Prov.1.3",
+   "Prov.10.5",
+   "Prov.10.19",
+   "Prov.14.35",
+   "Prov.15.24",
+   "Prov.16.20",
+   "Prov.16.23",
+   "Prov.17.2",
+   "Prov.17.8",
+   "Prov.19.14",
+   "Prov.21.11",
+   "Prov.21.12",
+   "Prov.21.16",
+   "Ps.2.10",
+   "Ps.14.2",
+   "Ps.32.8",
+   "Ps.36.4",
+   "Ps.41.2",
+   "Ps.47.8",
+   "Ps.53.3",
+   "Ps.64.10",
+   "Ps.94.8",
+   "Ps.101.2",
+   "Ps.106.7",
+   "Ps.119.99"
+  ],
+  "count": 63,
+  "passages": [
+   "Prov.19.13a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "מַשְׂכָּלֶת 'prudent (wife)' at Prov 19.14 is the feminine Hiphil participle of שָׂכַל (H7919), which occurs 63 times, so it is not rare."
+ },
+ {
+  "id": "U:הִתְיַחֵשׂ",
+  "type": "check",
+  "lemma": "יָחַשׂ (Strong's H3187); הִתְיַחֵשׂ is the Hithpael",
+  "transliteration": "yachas",
+  "pos": "verb",
+  "occurrences": [
+   "1Chr.4.33",
+   "1Chr.5.1",
+   "1Chr.5.7",
+   "1Chr.5.17",
+   "1Chr.7.5",
+   "1Chr.7.7",
+   "1Chr.7.9",
+   "1Chr.7.40",
+   "1Chr.9.1",
+   "1Chr.9.22",
+   "2Chr.12.15",
+   "2Chr.31.16",
+   "2Chr.31.17",
+   "2Chr.31.18",
+   "2Chr.31.19",
+   "Ezra.2.62",
+   "Ezra.8.1",
+   "Ezra.8.3",
+   "Neh.7.5",
+   "Neh.7.64"
+  ],
+  "count": 20,
+  "passages": [
+   "2Chr.31.14a"
+  ],
+  "meaning": null,
+  "lexicons": [],
+  "versions": null,
+  "uncertainty": null,
+  "morphology_source": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/ (all 39 book files)",
+  "status": "not rare",
+  "reason": "הִתְיַחֵשׂ 'be enrolled by genealogy' is the Hithpael of יָחַשׂ (H3187), which occurs 20 times, four of them in 2 Chr 31.16-19, so it is not rare."
+ }
+]

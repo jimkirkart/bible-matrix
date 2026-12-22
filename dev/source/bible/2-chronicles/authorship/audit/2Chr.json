@@ -1,0 +1,35 @@
+{
+ "book": "2Chr",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "scholarship[2].link",
+   "problem": "The dates attributed to Williamson's NCBC commentary (c. 350 BC) and Japhet's OTL commentary (late fourth century) are linked to the HUJI record of Japhet's 1968 Vetus Testamentum article, a different work that does not contain these datings. The link therefore does not support the claim it is attached to. To the auditor's knowledge the positions themselves are correctly stated.",
+   "evidence": "https://cris.huji.ac.il/en/publications/the-supposed-common-authorship-of-chronicles-and-ezra-nehemia-inv/ (record title: the 1968 article). (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Set link to null and verified to 'none: positions from the analyst's prior knowledge, unverified'. Alternatively locate pages for the two commentaries."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Major list witnesses are missing. Origen (EH 6.25: Chronicles, first and second in one, under its Hebrew title) and Melito (EH 4.26: 'two books of Chronicles') both bear on the one-book versus two-book question that the record discusses. Jerome (Prologus Galeatus, and his preface to Chronicles) is also missing, and Eupolemus is listed only under unresolved.",
+   "evidence": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html; https://bible-researcher.com/melito.html (both project-verified)",
+   "proposed_fix": "Add Origen and Melito (tier 4) and Jerome (tier 5) as witnesses, with links, and cite them in conflicts on the division of the book."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "The Prayer of Manasseh (PrMan, in the project's canon) presents itself as the prayer referred to in 2 Chr 33:18-19. This is reception of Chronicles inside the expanded canon and is not recorded.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/PrMan.json 1.1; 2Chr.json 33.18-19.",
+   "proposed_fix": "Add PrMan as canonical testimony, with the bearing 'later composition attached to 2 Chr 33:18-19'."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[2].tiers",
+   "problem": "Cyrus' first year is given tiers '1, 2', but the record cites no tier-2 source for that date. The Cyrus Cylinder, cited in the Ezra record, does not date a 'first year' decree.",
+   "evidence": "Record: witnesses (no tier-2 entry).",
+   "proposed_fix": "tiers: '1, 6 (conventional)', or cite the tier-2 source."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

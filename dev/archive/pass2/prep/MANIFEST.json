@@ -1,0 +1,770 @@
+{
+ "Gen": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Gen.tsv",
+  "editions_sha256": "0470007ae36d7aae97efb823584516f6c4b867c77a6535fbede2b5cc284ba6fc",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Gen.tsv",
+  "words_sha256": "b30bcb98705944a0e5688b2677b0365db866c0cdf3c891bdf8556b12041d2180"
+ },
+ "Exod": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Exod.tsv",
+  "editions_sha256": "1925bc9cbf48109698f0377ca9dca1ee6f51b3933c720b6875585e9214351a75",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Exod.tsv",
+  "words_sha256": "6fd47f07bf7e41cb5888a1c8dd155151602189ab4cb2502f9dffc11eeee220f7"
+ },
+ "Lev": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Lev.tsv",
+  "editions_sha256": "6db0039133e201515f7841812386a6d73fe0f6058bdf322add3ad40349ff58ee",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Lev.tsv",
+  "words_sha256": "068ae0633c1ff770536a95a5363cde0280e4a18db068142942a8e87e1661d8f0"
+ },
+ "Num": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Num.tsv",
+  "editions_sha256": "0201b85455e81c7fb1d402031797443d2b3599718e7ff17407a3151f389fa08a",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Num.tsv",
+  "words_sha256": "215e7835f4ec119e0b2dafc085f28a71aad8e0be4d4de26eaef7290a2cc6e582"
+ },
+ "Deut": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Deut.tsv",
+  "editions_sha256": "19da97d7e535d360adab214083f6b93022081be7ad3aeaa3fbc7aec664ac90e6",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Deut.tsv",
+  "words_sha256": "7d0e26bc5344627d93d4ccdaf62199960368d3a4a49b8585779a05503bfbe591"
+ },
+ "Josh": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Josh.tsv",
+  "editions_sha256": "c107d7024205d8fb04f58c6cfae2ef9bbdf7c9624f714be2b1cbaa5f020763c9",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Josh.tsv",
+  "words_sha256": "3f97738e37bb8f27663ba5130b9dab132274581acf66c11671721da33930122b"
+ },
+ "Judg": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Judg.tsv",
+  "editions_sha256": "2301805e2dfc6fefce2dfdb647cb01c81e6a7553e7a5a5fc7ac5063fd51fcd99",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Judg.tsv",
+  "words_sha256": "e7932d97f770428e1bc40460491a50efe21412d4fddb445e6b192b900d9015d7"
+ },
+ "1Sam": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Sam.tsv",
+  "editions_sha256": "1956ee3e2057e331b5493e41186ec1762c8c6bd93a6d17ac195bc53f608a43c8",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Sam.tsv",
+  "words_sha256": "a55eedb86828138d10d7db486c7423825a179f873a065068dd0bee19b7306ff4"
+ },
+ "2Sam": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Sam.tsv",
+  "editions_sha256": "da28eb09d578ea23121ec820b5a458139ba85c28e1c6a4d70421209df2c1c58b",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Sam.tsv",
+  "words_sha256": "cf50c09fa5bcebcd2e857536c9f5d6b910a1cdf9d08c8d4247b8a988e36906d5"
+ },
+ "1Kgs": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Kgs.tsv",
+  "editions_sha256": "6cfaae195ea11dd35d09939e230694c3106ca5469a42edd9db53e1906e9928c6",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Kgs.tsv",
+  "words_sha256": "d05749291ee758530f46b00a5a1ab5d69d05f0ff67b349e9389c679f2ff19f6f"
+ },
+ "2Kgs": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Kgs.tsv",
+  "editions_sha256": "d49ad8a1ebd6f441af26b217389ea6327b84845d1ead3351c08741b85ccea50a",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Kgs.tsv",
+  "words_sha256": "87d76c8c3ade0c355c5a98bf5dc77ebc6659fe33dbe2151d1b51ea193f76072b"
+ },
+ "Isa": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Isa.tsv",
+  "editions_sha256": "926af3d21ddc440356ecede18f6fccd21cf74c62db2ce1897bb30ce1f7d00134",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Isa.tsv",
+  "words_sha256": "a7c9647f78b2018cc98979f7764e7cf4d84151af0a292d94707a00aa71102904"
+ },
+ "Jer": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jer.tsv",
+  "editions_sha256": "6e6e7c2efb053833847e2412bdc4d30e3e4d3b1d4afebcd2ef554debc61a67e9",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Jer.tsv",
+  "words_sha256": "5708aa8452fd1f3a986e1962cf06e18f0510ed13be1628b52e52912ad98f0d58"
+ },
+ "Ezek": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Ezek.tsv",
+  "editions_sha256": "51fd2dbf174d68e0fbaf89a2eff72a7e07927d55fb6a1d0f6070551b91c00a28",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Ezek.tsv",
+  "words_sha256": "446aa790bbc21ceb7ff70ad4b83ec1d472add7701590cff3f749617ec917ef57"
+ },
+ "Hos": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Hos.tsv",
+  "editions_sha256": "ffe4d655aef625bb2e704b709e02ab20bf6357fe35199c26342366f5e0acc669",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Hos.tsv",
+  "words_sha256": "d0f8899ba2e9730bd6cfe95811b1634038274dbb851222b6d9e6ec36b55683b8"
+ },
+ "Joel": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Joel.tsv",
+  "editions_sha256": "6661784d7de0756e5db5cdeec83fbfc55271c17a0314997aeae9ed0e2362db95",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Joel.tsv",
+  "words_sha256": "28ac7fa4e5c01ddaf48a9e34d192713fd38f5006e04ef466d44c0e92ffbad528"
+ },
+ "Amos": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Amos.tsv",
+  "editions_sha256": "d08c33661183d82a019353c0914818508caf860d7c5cfbeacca9be40e4405848",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Amos.tsv",
+  "words_sha256": "6d15773115fd3b9da3319334abd3d9de96eafb5535e5b5b4f63c23f45516c3b4"
+ },
+ "Obad": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Obad.tsv",
+  "editions_sha256": "07ce6cd9bf8d232dffbe081748975aaa16fd6d1d6fc8ee5f28e91acdaab748e7",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Obad.tsv",
+  "words_sha256": "8976964a934de26fd3a974b57d8b1f5d7a3e8544e51fd14dba6ced5faf893a04"
+ },
+ "Jonah": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jonah.tsv",
+  "editions_sha256": "da7ed477518dc1eefc61c037a18c65ce1c331bef7b4f1368ba82973163be52b4",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Jonah.tsv",
+  "words_sha256": "20efc0fbd32b9a1d8f72590a648b2f20778bf9015266342889d2523169a5ad94"
+ },
+ "Mic": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Mic.tsv",
+  "editions_sha256": "d511d420d6c571cbed8190d9aab065f35f697b24fed8079580808165f9099fa4",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Mic.tsv",
+  "words_sha256": "ca4170c31be3913e00a244eb6cc9c66598a93361ff8e300b3a35520cc15e48a4"
+ },
+ "Nah": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Nah.tsv",
+  "editions_sha256": "a85ae3bf4fd83cb036c07bc5a2638ed6cea34a500cc54aee92fa76cb53618e08",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Nah.tsv",
+  "words_sha256": "5c2c1e0833b6b3997e4e7166167f75169fd3651cb361bdf97f2f33aad0257588"
+ },
+ "Hab": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Hab.tsv",
+  "editions_sha256": "662b74495b2cd81114f3b8d89ee5e5fb245cb4b0a40ec3b33e85d8ceba4582da",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Hab.tsv",
+  "words_sha256": "44b38496b9d39ae957adfa01baa1018c752abd96bdb45e28c1168e15dbba02a1"
+ },
+ "Zeph": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Zeph.tsv",
+  "editions_sha256": "515cfdc14f8feca3ae368ffd3448bc0b69e0a062891fa1fecf4ee76b24047c2b",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Zeph.tsv",
+  "words_sha256": "99706414bb23caccc0500419ba371a6cfa01b00976349e5595bb45361b739f5a"
+ },
+ "Hag": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Hag.tsv",
+  "editions_sha256": "4f5506d8b8eeb458dfa6daa964b23e9679d1b2fe4b6a8ca4adf4f382c5426ef1",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Hag.tsv",
+  "words_sha256": "819e743d01a91e763434329d1033ac762865eb8410d4027d228abc9484a4fc5b"
+ },
+ "Zech": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Zech.tsv",
+  "editions_sha256": "8dedd07f3fb68c1bc054afe5790508ffa3dc7004285b744a82dd1b68bf4c1f41",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Zech.tsv",
+  "words_sha256": "fe152dbbf69ea17b32543981e792205371e977389339633b93c989450cef6f5a"
+ },
+ "Mal": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Mal.tsv",
+  "editions_sha256": "803edc28a189a964a6ae13ac568b221980d4d8a3ef122947456ad0a570486bc2",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Mal.tsv",
+  "words_sha256": "47fc557da7023c5583a082b9b0bc8f937fdfbfa4387c8eb0b4530bcaced53e41"
+ },
+ "Ps": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Ps.tsv",
+  "editions_sha256": "4753a0108b63dea082ba2a3cc6f5990ca10ab1a939ab49fffdc60415674634e9",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Ps.tsv",
+  "words_sha256": "3784d6b2b51040e73bf121d59cfc7007ccc6b47584f22a312eeba5e3888beb04"
+ },
+ "Job": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Job.tsv",
+  "editions_sha256": "c949dab2d54c9914b6c67e5a2751f5708bae348433e162744a779bd520a0a2ad",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Job.tsv",
+  "words_sha256": "6c656d9a45d3f1f5d9febaf143229296c5d9c6434e8e752ead98269b7f5f6167"
+ },
+ "Prov": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Prov.tsv",
+  "editions_sha256": "cb6c08049a8ae03bc1c380882e76970dc9fd4ff93165319896250841b98c5eee",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Prov.tsv",
+  "words_sha256": "fd61649602cc18d935b1e3c7d9416cd36a241a82ed81373964d75262ecdee3b2"
+ },
+ "Ruth": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Ruth.tsv",
+  "editions_sha256": "cc634358362f727ed19e46ab1a1832630c327e487b1171fda2191bf99d238e0a",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Ruth.tsv",
+  "words_sha256": "a1e3584f530fd4bd2c384fa022538bfca3c657320f81dff50ec7f1c89333b8ca"
+ },
+ "Song": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Song.tsv",
+  "editions_sha256": "c0b131785dafbd9c6c8a005fbf4d3d3e87e820b11a97f63bf0afc1a0e81150fe",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Song.tsv",
+  "words_sha256": "65c907382559a4845f8f3161ed188428d86a46bb114f2d784fbbc278fef6e9fd"
+ },
+ "Eccl": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Eccl.tsv",
+  "editions_sha256": "25d36101b0ba51261ce643161029f679582845c7f01307fb80e1db136afb2255",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Eccl.tsv",
+  "words_sha256": "1a61c358ac235bdac969ced5147fd71c11cfc137883dbfcf5e642cc5597b9abb"
+ },
+ "Lam": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Lam.tsv",
+  "editions_sha256": "7cb6e91668a712c442650ab0a33dfe5e4a67ea7bc59f5aba50122f2b4e5d29d7",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Lam.tsv",
+  "words_sha256": "c2ff0c89361ec6022e674cc4d0a863cb3115b355a7f4a0787226ace51b2af62f"
+ },
+ "Esth": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Esth.tsv",
+  "editions_sha256": "e011e6c736404ccb9cf49f0ac60e56aed8f2aaf69f1f822e376f6f84e09efadc",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Esth.tsv",
+  "words_sha256": "be471db999047e12ace67730fc39a5371ebcf4bbf9d2222728c540ef0e5d4e4c"
+ },
+ "Dan": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Dan.tsv",
+  "editions_sha256": "f2b19a66401ca1eca2f5b9a6c7fcdd15df4b7ae2a2a859e83156c4cbaaa4ff7e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Dan.tsv",
+  "words_sha256": "a07204f2d562d11fd1708042a39dc34cd7a7edd80f39f4f8454ca99b44fe1eff"
+ },
+ "Ezra": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Ezra.tsv",
+  "editions_sha256": "ee07374d91e9f98db962421f5de23aaf979fd0ce2684877d8bdc28541efe1259",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Ezra.tsv",
+  "words_sha256": "609aa3130ffb83474e962711c411db595a91f90971223f13e4095076325e3d03"
+ },
+ "Neh": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Neh.tsv",
+  "editions_sha256": "0f426244700a1f968e49dd89213f3fbdcbd4b1b6c077c45badf8107db8d5646e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Neh.tsv",
+  "words_sha256": "b8c6afe75230151520170e57389abb4cc333cf63a8a8b5043ebec2b13468d3d1"
+ },
+ "1Chr": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Chr.tsv",
+  "editions_sha256": "d68b82fb5a5b39c642164555f1d103dfed54b77d70d68718540d9c853b8e32f3",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Chr.tsv",
+  "words_sha256": "0dd757bc53ede21e1c75baebec7e2b70c39d4e43eef9e265dffa7e94c094541d"
+ },
+ "2Chr": {
+  "edition": "Westminster Leningrad Codex 4.20 via Open Scriptures Hebrew Bible (accents removed; vowels kept; qere shown as ⟨qere: ...⟩)",
+  "source": "github.com/openscriptures/morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "numbering": "Masoretic",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Chr.tsv",
+  "editions_sha256": "3d559bef763365a3d51d543b61c18fc6054a4689edb4ccadf9407bbd627b20c3",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Chr.tsv",
+  "words_sha256": "9e7f3f0e991ed82bdd6bf0b2aefcf220f940e7ed359ed44fa8eee4220bfec33e"
+ },
+ "Matt": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Matt.tsv",
+  "editions_sha256": "231650620872b42d9997f4f112af78beb9c6b7163267a8277de9c52cc58d5fec",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Matt.tsv",
+  "words_sha256": "db85e7eb1b9faae2c8032ed563431de12b3891408ff626860445bff3499fb48c"
+ },
+ "Mark": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Mark.tsv",
+  "editions_sha256": "cdefdea31022af0e718b41045eb56dadcf97c939af165ddd067379bc66f39f1c",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Mark.tsv",
+  "words_sha256": "0e1b5d34765d7465966f738d30757b597f7eee1faaa96edd0df7ad2f7fc8726b"
+ },
+ "Luke": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Luke.tsv",
+  "editions_sha256": "969dea467823a8d8c66a57a2911a8b2c48cfad57086f66eebfb9b28f05de8805",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Luke.tsv",
+  "words_sha256": "10ce9468f20ec9dc9779110999c5cbdb35d0e35fbd1dd8f10e966a33dfc5955d"
+ },
+ "John": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/John.tsv",
+  "editions_sha256": "2cd9fd6d798a37854b447c5e033f93b5f14f7890392a0b328a19f295c7c62671",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/John.tsv",
+  "words_sha256": "d51ba57918d2e5c3c26e1ec3b990baa32530539da520d03b24fcd5f23f9934b1"
+ },
+ "Acts": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Acts.tsv",
+  "editions_sha256": "b81661a228a10322af82547eab6614999e1441edda260927bc2ce397d4c742fd",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Acts.tsv",
+  "words_sha256": "64027df96b7de08aa748162464256615d22df864ee84b61ee16dedbe433906c1"
+ },
+ "Rom": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Rom.tsv",
+  "editions_sha256": "8b4330f3885378473a3c775d99c237a873c59ee6d5bd9603665ad05b4343075c",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Rom.tsv",
+  "words_sha256": "51069b37f7245d25cc9b5bfaaff5a22704c01857ba4422f7881e529ba73da630"
+ },
+ "1Cor": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Cor.tsv",
+  "editions_sha256": "1f86367faa4ee99c6c5bf0a66a95e79c0df6b150f05e2446c0eb9a1dd63361ad",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Cor.tsv",
+  "words_sha256": "a0e819d53fcc15322d146e030f59244bdeb247229bf578efbf8607de42a36ac9"
+ },
+ "2Cor": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Cor.tsv",
+  "editions_sha256": "48bd34ef8830ee451e3d3f5dd5c15b6dc89e0aa80fbd23833415d0c52d0d4c54",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Cor.tsv",
+  "words_sha256": "184e9a5cec0a09211ce976c8cf40c6ab2f8f4666acdd762056b4bb16b2f9adf7"
+ },
+ "Gal": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Gal.tsv",
+  "editions_sha256": "7ca24530fb3b5f7e597b3141b5cc8891574ab5438cbc5722480d20629340c3f4",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Gal.tsv",
+  "words_sha256": "25aa4f3b29b667130155a552910c424f8497f8ed028a54f47d9af31fa49ac63d"
+ },
+ "Eph": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Eph.tsv",
+  "editions_sha256": "c00e76075316222178a6a0a4d60a28b032147f89cb0e024f35252e5e779b4915",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Eph.tsv",
+  "words_sha256": "21704864a59a07ea57168f342fe3401ea2e4ebc4ae1b9e3a11c4ba720f4fc2b3"
+ },
+ "Phil": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Phil.tsv",
+  "editions_sha256": "eeec36c0b18e161a48307b55aa1e44751af8b5ab62b99e0c2926be7e409924a3",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Phil.tsv",
+  "words_sha256": "0ecdda4d08cd2b1cb33af57f343e40bc0d2ab78990e23a3f2efd4e2ed09de7e0"
+ },
+ "Col": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Col.tsv",
+  "editions_sha256": "c4d7169dfea8325ae5a4496d468623a798cc322be1b2c00926ebf5658177c528",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Col.tsv",
+  "words_sha256": "7ba751cb8a3a72f289698cecdf6a047636165875e4878bfbed50119e90cab099"
+ },
+ "1Thess": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Thess.tsv",
+  "editions_sha256": "fdea7306526fae50f332e984536134c7122199a1ed12b654ebbb8c2d476096eb",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Thess.tsv",
+  "words_sha256": "292a3306151368076b1984ad6630ca232b83ff06f97789e7037d171875ac01a7"
+ },
+ "2Thess": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Thess.tsv",
+  "editions_sha256": "931a691816672171b9f0da8e2abc4d0a45d18f8a4e049b6cb862464a15485fde",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Thess.tsv",
+  "words_sha256": "8e00177a4f0fc9d431da321462cd582f19e923db2b931dc3bed2858fdaa37d25"
+ },
+ "1Tim": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Tim.tsv",
+  "editions_sha256": "01f6410022bf9d92f5fde8c153d37461b8d3e5c5fc32788d5dae56d25c3e60af",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Tim.tsv",
+  "words_sha256": "beb5eb63d60f15e3171dd2946b94b8cbb109d0345bebe6a6bafd4a2ee90d0df9"
+ },
+ "2Tim": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Tim.tsv",
+  "editions_sha256": "dcc068cf68fd76d60c2cc1d614efbee651c251be15123c24297709cbc464010c",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Tim.tsv",
+  "words_sha256": "280083375e89aefeb69fa100110d8301d4017912d654da4dae0c643dc33ea06e"
+ },
+ "Titus": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Titus.tsv",
+  "editions_sha256": "b20a677230eeb610138e5f5690e9c878d09fa59872c096b1174d100e13e16dd2",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Titus.tsv",
+  "words_sha256": "f0a9487c9a3aef782afb3cc0aaa464b7879ecf5d7ec9897b573a80058d705624"
+ },
+ "Phlm": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Phlm.tsv",
+  "editions_sha256": "13fe96500b02d096bee77db5448587aa1d05cc2a80394eb2e32285cf621adaa8",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Phlm.tsv",
+  "words_sha256": "05486725f4d20411d26c47cc421809e0fac3004efa1f932ac323347c5f72476b"
+ },
+ "Heb": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Heb.tsv",
+  "editions_sha256": "3c7969ccb6e43f6bf62d7cf9ef80c4dde5eda00805b32b6d182bf75c349ffd2e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Heb.tsv",
+  "words_sha256": "6e04da79b4e8aac8b0e168b0b771443c6408b1b63ea60344b1544397c5802983"
+ },
+ "Jas": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jas.tsv",
+  "editions_sha256": "a63cc3f6c7b54dfcf19197e2e5db2ef9740a1c37824c04613a4f4095bd1e9d9e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Jas.tsv",
+  "words_sha256": "fc7839bbdbf1b1f664208a69b1be63a4ece6b9bf21d18cab54b28d5411c2bdff"
+ },
+ "1Pet": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Pet.tsv",
+  "editions_sha256": "99b037c1869e2577b8c03ccf903c7b7e963c454464c253a534172fb7f7bb186e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Pet.tsv",
+  "words_sha256": "e3d89c78bf46d9c3449d832f701d4f2f896b1297deebf9f3826b6125245bfe4f"
+ },
+ "2Pet": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Pet.tsv",
+  "editions_sha256": "8fe6acdec361531a493e67c18f953aeac8708f29bee52a30edd1418c7b5b8f7d",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Pet.tsv",
+  "words_sha256": "1dfd1349af9558e50c100ed7633b6a358ef19dc63f892f10c67d6505f56f0633"
+ },
+ "1John": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1John.tsv",
+  "editions_sha256": "b620146e03b56802c5463bd62a922887a2cfe0930965908844eb437292659ece",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1John.tsv",
+  "words_sha256": "b9effc9ede8d8218ff2c8ad58a9eff101223ffd0d240d87bc0cbc0bdc71b2c2b"
+ },
+ "2John": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2John.tsv",
+  "editions_sha256": "2b3dedd4be550396bff5447aa04354c99e50a434609bc4153992e25cf94033b6",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2John.tsv",
+  "words_sha256": "b2554b00117df5696cc392b04dcd3b1e5234aa4c8dbb43560dff0023f4ed3a10"
+ },
+ "3John": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/3John.tsv",
+  "editions_sha256": "e2bb68b689e0a0885b24d659ebe538a81a2fa282fd14877f976c2f165b075a4d",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/3John.tsv",
+  "words_sha256": "49e74a6aa51beef4710d0136a7f5a4ac422e5574994ffdb631aaa44576b4ac62"
+ },
+ "Jude": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jude.tsv",
+  "editions_sha256": "bcd64b02da6c08725ca09a5fd4f13295d269621e135a66d6fb7cfd6d6a668a31",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Jude.tsv",
+  "words_sha256": "325b3f3e1f30e84ecbcd0449b1d9876cac78cb2f055723758aea8973c02f8e6a"
+ },
+ "Rev": {
+  "edition": "SBL Greek New Testament (2010) with MorphGNT analysis",
+  "source": "github.com/morphgnt/sblgnt@aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "numbering": "standard",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Rev.tsv",
+  "editions_sha256": "b364d225d2766696be5fd8c3abf845853ee7eafa4f40c3c259cd80b5c0399f3e",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Rev.tsv",
+  "words_sha256": "fa714c51cfc66655847607f77ab1842f398d80a0508eb29996f63ee1e924eaf3"
+ },
+ "Tob": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Tob.json",
+  "auto_lemma_unknown": "2662/5449",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Tob.tsv",
+  "editions_sha256": "a0c474177a19f305d89fc8dc8988dd7556ccace9b6339c8fdde1cc00d6a91c8a",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Tob.tsv",
+  "words_sha256": "dfeef37403a7b539b5576f990b9df2061486550059f980bb5677be691f1607e8"
+ },
+ "Jdt": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Jdt.json",
+  "auto_lemma_unknown": "4419/9120",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jdt.tsv",
+  "editions_sha256": "c7348f0d5e4c73fc7bfbc5f87286b2279d60ab7544bd5b38f5c891dc9811b975",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Jdt.tsv",
+  "words_sha256": "817b2b7980dee2e6c6042fa8bd5a412344a5a2075f53fd2cd6d9073975fb523a"
+ },
+ "EsthGk": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/EsthGk.json",
+  "auto_lemma_unknown": "3006/5830",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/EsthGk.tsv",
+  "editions_sha256": "096a03ef1e410b53f30691993c7f90e502c3fc504c1b05c3869e07d938c93639",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/EsthGk.tsv",
+  "words_sha256": "5d4239cbf06528c764e6e8d087f4d8d80cb75cdff67e9643dd36838ba42f91bc"
+ },
+ "Wis": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Wis.json",
+  "auto_lemma_unknown": "3751/6935",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Wis.tsv",
+  "editions_sha256": "2308e3e97516a660c66d89a212eb45ba2539a07073d16b3ae370c7ff22b34f03",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Wis.tsv",
+  "words_sha256": "b33cf726c342c65b98a378defc093266150058800b1da783ab2087dc1428c67a"
+ },
+ "Sir": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Sir.json",
+  "auto_lemma_unknown": "9376/18667",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Sir.tsv",
+  "editions_sha256": "fd2dc8b1769b28e9b64f78e2f84ee8da36505fb6c9c8fa1a035c369e8cdf48b0",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Sir.tsv",
+  "words_sha256": "fcfaeec11c2a5e3ae1084ed69fcd1cefddb5f87c38e6f415349d44a7ed8609ca"
+ },
+ "Bar": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Bar.json",
+  "auto_lemma_unknown": "1127/2609",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Bar.tsv",
+  "editions_sha256": "3abaf3b2a9ff7e843e667ebb96dab961fd042a51c9736067254b0b4f0805f589",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Bar.tsv",
+  "words_sha256": "ea13d97b1eb3519ecb17a5ec7cfa129e0998fad6947c34cc9e6ec19be38be78f"
+ },
+ "EpJer": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/EpJer.json",
+  "auto_lemma_unknown": "662/1284",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/EpJer.tsv",
+  "editions_sha256": "ab819103e89095a6941579bf38cbf0cb179cd54fff033d7b1e2f9e211df8c417",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/EpJer.tsv",
+  "words_sha256": "5351787fa76176feaa57c69a8f5dde3010cc22e2ea0cf22f3d37d8fd7e03994c"
+ },
+ "PrAzar": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/PrAzar.json",
+  "auto_lemma_unknown": "544/1064",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/PrAzar.tsv",
+  "editions_sha256": "a381b5f8af67816888cad244fde4daad52d072373f8d2376c5b10878572afe31",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/PrAzar.tsv",
+  "words_sha256": "512ed38a415e1cd483188fd8c0a675170da0bb441118650f33467cd92b7c269c"
+ },
+ "Sus": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Sus.json",
+  "auto_lemma_unknown": "541/1130",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Sus.tsv",
+  "editions_sha256": "2cc3bb5426ee7a232c2af5862204f217320ebbfbff783c662dc665f00bcdcf9b",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Sus.tsv",
+  "words_sha256": "daec0ced76743a95d66a5b5684bd7f7a54ba97f53804e2f346c72ffaa709e49f"
+ },
+ "Bel": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Bel.json",
+  "auto_lemma_unknown": "480/861",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Bel.tsv",
+  "editions_sha256": "0aa5e8ed647a3ea5ec914a43252a92e93b34404f12e345dbc84c9740bb21bf81",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Bel.tsv",
+  "words_sha256": "b831940cadb532c374b61cf7ac3f4907f29e397a1cdde1c61907ff34947b156c"
+ },
+ "1Macc": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/1Macc.json",
+  "auto_lemma_unknown": "9324/18305",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Macc.tsv",
+  "editions_sha256": "b512d3569b0c5bdb0dfba00ec31e838cb165855c1de8b192d426472e8d64d1f9",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Macc.tsv",
+  "words_sha256": "604c2529987b25d6a9f2dd4d2df2c392811363c137edd96088a102992beb0754"
+ },
+ "2Macc": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/2Macc.json",
+  "auto_lemma_unknown": "6998/11875",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Macc.tsv",
+  "editions_sha256": "1ff5000a17c9708d24abb9f370e2044fd1d92f8959bf9536ecc0d6fe919acaed",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/2Macc.tsv",
+  "words_sha256": "e155d50117032efb0b8fccfc21564974ad074416f6706b06aa5d01ad9bca24a3"
+ },
+ "1Esd": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/1Esd.json",
+  "auto_lemma_unknown": "4424/8806",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1Esd.tsv",
+  "editions_sha256": "2d9ecaa00fb873a8557a35e2fe8c291fab9471ca75a88cd34bcc95952fedacf4",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/1Esd.tsv",
+  "words_sha256": "01d731e4bb648052aef12402bc2820a632900483b535f70acb60b0680202811e"
+ },
+ "PrMan": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/PrMan.json",
+  "auto_lemma_unknown": "126/290",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/PrMan.tsv",
+  "editions_sha256": "7c234f2daa83d2f146404712d5c1d54d22a5c4bb095e10fd62b4435ffcb4d657",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/PrMan.tsv",
+  "words_sha256": "e0b07b9a8ed553330bb24f2ca1a2a3cecb6e35ee979742d22994c61cf7c8c5d9"
+ },
+ "Ps151": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/Ps151.json",
+  "auto_lemma_unknown": "43/116",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Ps151.tsv",
+  "editions_sha256": "3d70188820a24310360d70b09467c2161b8103a64528957110a022a5a914db07",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/Ps151.tsv",
+  "words_sha256": "5897ffdc766efca1848bd47a80ccc84fff22d739ef0b037837539fedc4adf0aa"
+ },
+ "3Macc": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/3Macc.json",
+  "auto_lemma_unknown": "2943/5087",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/3Macc.tsv",
+  "editions_sha256": "d99fad8a6d0323f98bd4589865f0c409bc5935ceab70967d5209ca16d18ab714",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/3Macc.tsv",
+  "words_sha256": "be248b46538b97735170343e346ade8c38c3407d8e5a15befb14c9817a05a974"
+ },
+ "4Macc": {
+  "edition": "Swete, The Old Testament in Greek, machine-read text (nathans/lxx-swete, Open Greek and Latin) with the matrix's logged corrections",
+  "source": "matrix base snapshot 1797367692-a89d text/4Macc.json",
+  "auto_lemma_unknown": "4612/7893",
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/4Macc.tsv",
+  "editions_sha256": "25a69251519be1fe68be4703c3674136ec788cb2ac577cc1b5f984371dd3f7c7",
+  "words_file": "/mnt/project-files/matrix/pass2/prep/words/4Macc.tsv",
+  "words_sha256": "693c97f9b738be19d590ed80a3ccfb13747847cd0600a9de3a0340bd38239883"
+ },
+ "2Esd": {
+  "edition": "King James Version (1611) Apocrypha, eBible.org text as in the matrix; Latin not checked",
+  "source": "matrix base snapshot 1797367692-a89d text/2Esd.json",
+  "auto_lemma_unknown": null,
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/2Esd.tsv",
+  "editions_sha256": "b9a9aa6f39b523e5e953f7e00e460693c33d65cc4dd0fc2b8660f58305d41fdc"
+ },
+ "1En": {
+  "edition": "R. H. Charles's English translation (scrollmapper deuterocanonical collection, as in the matrix); no source identifies which Charles edition",
+  "source": "matrix base snapshot 1797367692-a89d text/1En.json",
+  "auto_lemma_unknown": null,
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/1En.tsv",
+  "editions_sha256": "a05a86fc314044a4682f5bae04be67286014a94d88a5ed9590f034ab4291da9a"
+ },
+ "Jub": {
+  "edition": "R. H. Charles's English translation (scrollmapper deuterocanonical collection, as in the matrix); no source identifies which Charles edition",
+  "source": "matrix base snapshot 1797367692-a89d text/Jub.json",
+  "auto_lemma_unknown": null,
+  "editions_file": "/mnt/project-files/matrix/pass2/prep/editions/Jub.tsv",
+  "editions_sha256": "4117976363f8e973f97f107a684285d5955023494ffad0c6c8386edd2fc8cd66"
+ }
+}

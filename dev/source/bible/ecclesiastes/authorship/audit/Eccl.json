@@ -1,0 +1,42 @@
+{
+ "book": "Eccl",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "conflicts[1]",
+   "problem": "The record asserts that 'in the canon's account David alone ruled in Jerusalem before Solomon', in order to set up a tension with Eccl 1:16 ('all who were over Jerusalem before me'). The canon names earlier rulers of Jerusalem: Adoni-zedek 'king of Jerusalem' (Josh 10:1) and Melchizedek 'king of Salem' (Gen 14:18; Salem is paired with Zion in Ps 76:2 [MT 76:3]). Eccl 1:16 says 'over Jerusalem', not 'over Israel'.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Josh.json 10.1; Gen.json 14.18; Ps.json 76.3. https://www.biblegateway.com/passage/?search=Joshua+10%3A1&version=NASB",
+   "proposed_fix": "conflicts[1]: \"Eccl 1:16 ('all who were over Jerusalem before me') presupposes predecessors over Jerusalem. On the canon's account the only Israelite king in Jerusalem before Solomon was David, but the canon also names earlier rulers of the city (Adoni-zedek, Josh 10:1; Melchizedek of Salem, Gen 14:18). Whether the phrase is meant to include them is not stated.\""
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing); author",
+   "problem": "No witness identifying Qoheleth with Solomon is recorded, so the identification appears only as the analyst's inference. Ancient Jewish witnesses state it directly. Tosefta Yadayim 2:14 says Ecclesiastes does not defile the hands because it is Solomon's own wisdom. b. Shabbat 30a addresses Solomon over Eccl 4:2 against Ps 115:17. The Targum of Qoheleth opens by naming Qoheleth as Solomon son of David. Jerome's Commentary on Ecclesiastes (c. AD 388) is listed only under unresolved.",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add these witnesses (tier 5; Jerome tier 5) with links once located. In author.summary and certainty[1], record that the identification with Solomon is direct in tier-5 Jewish tradition and inferred from 1:1, 12 at tier 1."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[3]; scholarship[0]",
+   "problem": "The position 'Persian period, 5th c. BC (Seow, as reported by Kolia)', -500 to -400, attributes a fifth-century range to Seow. To the auditor's knowledge, Seow's Anchor Bible commentary (1997) dates the book between the second half of the fifth and the first half of the fourth century BC (c. 450-350). The range shown appears to be Kolia's characterization, not Seow's.",
+   "evidence": "Kolia PDF as cited in the record; Seow, Ecclesiastes (AB 18C, 1997) (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Relabel as 'Persian period, 5th c. BC (Kolia 2023, following Seow)'. Add a separate Seow position with his own stated range after opening Seow."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[1]",
+   "problem": "Rom 8:20 (mataiotes) is listed as canonical testimony with no argued link to Ecclesiastes; function_in_corpus calls it only a candidate.",
+   "evidence": "Record: function_in_corpus.detail.",
+   "proposed_fix": "Move it to unresolved, or give the argument: LXX Ecclesiastes renders hevel as mataiotes, a link of shared vocabulary only."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[0]",
+   "problem": "1 Kgs 4:29-34 is in English numbering (MT 5:9-14).",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/1Kgs.json (no 4.29).",
+   "proposed_fix": "Append '(MT 1 Kgs 5:9-14)'."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

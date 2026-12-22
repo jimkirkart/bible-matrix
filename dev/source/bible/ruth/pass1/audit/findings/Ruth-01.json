@@ -1,0 +1,82 @@
+{
+ "unit": "Ruth-01",
+ "entries_examined": 32,
+ "verses_examined": 85,
+ "verdicts": {
+  "Ruth.1.1a": "ok",
+  "Ruth.1.3a": "ok",
+  "Ruth.1.6a": "ok",
+  "Ruth.1.8a": "ok",
+  "Ruth.1.11a": "ok",
+  "Ruth.1.14a": "minor",
+  "Ruth.1.16a": "ok",
+  "Ruth.1.19a": "ok",
+  "Ruth.1.22a": "ok",
+  "Ruth.2.1a": "ok",
+  "Ruth.2.4a": "ok",
+  "Ruth.2.8a": "ok",
+  "Ruth.2.10a": "minor",
+  "Ruth.2.14a": "ok",
+  "Ruth.2.17a": "minor",
+  "Ruth.2.20a": "ok",
+  "Ruth.2.21a": "ok",
+  "Ruth.3.1a": "ok",
+  "Ruth.3.6a": "ok",
+  "Ruth.3.10a": "minor",
+  "Ruth.3.12a": "ok",
+  "Ruth.3.14a": "minor",
+  "Ruth.3.16a": "ok",
+  "Ruth.4.1a": "ok",
+  "Ruth.4.3a": "minor",
+  "Ruth.4.5a": "minor",
+  "Ruth.4.7a": "minor",
+  "Ruth.4.9a": "minor",
+  "Ruth.4.11a": "major",
+  "Ruth.4.13a": "ok",
+  "Ruth.4.16a": "ok",
+  "Ruth.4.18a": "major"
+ },
+ "issues": [
+  {
+   "id": "Ruth.2.13",
+   "criterion": 1,
+   "severity": "major",
+   "what": "The English line renders Ruth's address to Boaz אֲדֹנִי as 'my LORD' (divine-name capitals), making a human address read as an address to YHWH; JPS 1917 has 'my lord'.",
+   "evidence": "ORIG: אֶמְצָא־חֵן בְּעֵינֶיךָ אֲדֹנִי; ENG: 'Let me find favour in thy sight, my LORD'",
+   "source": "Ruth-01.text.tsv, Ruth.2.13 ORIG/ENG lines",
+   "confidence": "high"
+  },
+  {
+   "id": "Ruth.4.11a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The link to Gen.38.29 states that the target 'names פֶּרֶץ, תָמָר and יְהוּדָה', but Gen 38:29 names only Perez; Tamar and Judah appear elsewhere in Gen 38 (e.g. 38:6, 38:24-26), not in the target verse.",
+   "evidence": "links: {ref: Gen.38.29, type: callback, note: 'names פֶּרֶץ, תָמָר and יְהוּדָה'}; _mechanical_candidates: link_words_not_in_target תָמָר, יְהוּדָה",
+   "source": "Ruth-01.entries.json, Ruth.4.11a",
+   "confidence": "high"
+  },
+  {
+   "id": "Ruth.4.18a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The link to 1Chr.2.10 is described as the 'same line' quoting נַחְשׁוֹן ... בֹּעַז ... עוֹבֵד ... יִשָׁי, but 1Chr 2:10 contains only Ram, Amminadab and Nahshon; Salma, Boaz, Obed and Jesse are in 1Chr 2:11-12, so the quoted wording is not in the target verse (the link should have been a range).",
+   "evidence": "links: {ref: 1Chr.2.10, type: repetition, note: 'same line וְרָם הוֹלִיד אֶת־עַמִּינָדָב ... נַחְשׁוֹן ... בֹּעַז ... עוֹבֵד ... יִשָׁי'}",
+   "source": "Ruth-01.entries.json, Ruth.4.18a",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 9,
+ "minor_examples": [
+  "Ruth.1.14a: keyTerm/gloss renders Naomi's אֱלֹהֶיהָ as plural 'her gods' without noting 'her god' is equally possible (cf. 1.16 'your God'); claim says Orpah 'left' in 1.14, which only Naomi's words in 1.15 state.",
+  "Ruth.2.10a: claim omits Ruth's self-lowering clause in 2.13 וְאָנֹכִי לֹא אֶהְיֶה כְּאַחַת שִׁפְחֹתֶיךָ.",
+  "Ruth.2.17a: Naomi's blessing יְהִי מַכִּירֵךְ בָּרוּךְ (2.19) on Ruth's benefactor not recorded in evaluations.",
+  "Ruth.3.10a: priority note asserts the 'first' kindness was toward Naomi 'per 2.11' and the latter was 'seeking him'; the text does not identify either kindness, so this is analyst inference.",
+  "Ruth.3.14a: divergence asserts from memory that Hebrew manuscripts and versions read וַתָּבֹא at 3.15 (real variant, hedged as 'reportedly') but no flag is set as the brief requires.",
+  "Ruth.4.3a: וְאָנֹכִי אַחֲרֶיךָ (order of redemption right) recorded as priority 'ranking'; this is sequence, not a comparative; also the 4.4 versional variant תִגְאַל is stated without a flag.",
+  "Ruth.4.5a: divergence imports a scholarly emendation ('וּמֵאֵת רוּת is often read as גַּם אֶת־רוּת') that is not a manuscript reading; entry is flagged, so minor.",
+  "Ruth.4.7a: subject includes 'the_text' for a narrator's aside about a former custom; the aside is not a statement about the text or writing.",
+  "Ruth.4.9a: link to Deut.25.6 typed 'formula' though only שֵׁם is shared and the verbs differ (יִמָּחֶה vs יִכָּרֵת); the note discloses this, so thematic-plus-one-word only."
+ ],
+ "unit_observations": "All 32 heb excerpts are verbatim (after NFC) and all 85 verses of Ruth are covered; glosses agree with the OSHB morphology, and the ketiv/qere notes (1.8, 2.1, 3.3-5, 3.12, 3.14, 3.17, 4.4-6) are accurate. Ambiguities that change meaning (מִכֶּם 1.13, עָנָה בִי 1.21, the antecedent in 2.20, ketiv/qere at 4.5) are disclosed rather than resolved. The weaknesses are a few cross-reference link notes that quote names or words found near, but not in, the target verse, and a habit of recording divergences without setting the flag the brief requires.",
+ "auditor_uncertainty": "I checked the link targets outside Ruth (Gen 29:16, Gen 38:29, Deut 25:6-7, 1Sam 3:17, 1Sam 16:1, 1Chr 2:10-12) from memory of the Masoretic text, not against a packet. The two major link issues are therefore high confidence on content but depend on how strictly the 'wording not in the target' rule is applied when the words occur in adjacent verses. The Ruth 2.13 'my LORD' slip may come from the source digital edition, not the build."
+}

@@ -1,0 +1,35 @@
+{
+ "book": "2Pet",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[2]",
+   "problem": "Position 'later critical positions (2nd century)', 100..None, has no named holder and no corresponding scholarship entry; it is not backed by a source in the record. It is also absent from the read lane, so 'read' does not mirror 'written'.",
+   "evidence": "scholarship[] lists only Bauckham and a conservative position; timeline.read.positions has two entries.",
+   "proposed_fix": "Name holders and add a scholarship entry with link, then add the same position to timeline.read; or remove the position."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.to",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: Origen (EH 6.25, first half of third century; witness W0) and P72 (third-fourth century; W4) attest the letter, yet the lane 'to' is null. The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  },
+  {
+   "severity": "minor",
+   "field": "function_in_corpus.summary",
+   "problem": "'The only canonical text calling Paul's letters Scripture' is firmer than the wording ('as they do also the rest of the Scriptures', 3:16), which implies but does not state the classification; internal_testimony[5] renders it correctly.",
+   "evidence": "Local text 2Pet 3:16: 'as they do also the other scriptures'.",
+   "proposed_fix": "Reword: 'the only canonical text that sets Paul's letters beside \"the rest of the Scriptures\" (3:16).'"
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then",
+   "problem": "The lane is null although the letter recalls the transfiguration (1:16-18), an event the Gospel records date numerically (within c. AD 26-33) from the same scholarship. Similar evidence yields numbers in Matt/Mark and null here.",
+   "evidence": "Matt.json and Mark.json timeline.then.",
+   "proposed_fix": "Either add a 'then' position for the recalled event with the Gospel records' reckoning, or state in basis why recalled events are excluded."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

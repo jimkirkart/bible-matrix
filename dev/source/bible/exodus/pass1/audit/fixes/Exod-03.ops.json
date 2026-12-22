@@ -1,0 +1,204 @@
+{
+ "unit": "Exod-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Exod.12.46a",
+   "field": "form",
+   "value": {
+    "label": "apodictic prohibition",
+    "criterion": "lo + yiqtol prohibitions (לֹא־תוֹצִיא, לֹא תִשְׁבְּרוּ) with a closing positive command (12:47)"
+   },
+   "reason": "The criterion cited a karet penalty clause, which does not stand in 12:46-47; the verses contain two prohibitions and the command that all the congregation keep the rite."
+  },
+  {
+   "op": "set",
+   "id": "Exod.13.5a",
+   "field": "flag",
+   "value": {
+    "reason": "The Samaritan Pentateuch and the Septuagint are reported to give a fuller list of peoples in 13:5 than the Masoretic text; the report has not been checked against an edition."
+   },
+   "reason": "The entry records a textual divergence but carried no flag; a recorded divergence requires a flag stating its unverified status."
+  },
+  {
+   "op": "set",
+   "id": "Exod.13.8a",
+   "field": "form",
+   "value": {
+    "label": "catechetical instruction",
+    "criterion": "second-person weqatal וְהִגַּדְתָּ לְבִנְךָ with the words the father is to say (לֵאמֹר)"
+   },
+   "reason": "Exod 13:8 contains no question from the son; the criterion 'when your son asks … you shall say' describes 13:14, not this verse."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.13.8a",
+   "ref": "Exod.10.2",
+   "reason": "Exod 10:2 (לְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ) and Exod 13:8 (וְהִגַּדְתָּ לְבִנְךָ) use different verbs of telling and share only the common noun 'son'; the link rested on the theme of telling a son."
+  },
+  {
+   "op": "set",
+   "id": "Exod.14.29a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Moses",
+     "ref": "Exod.14.31",
+     "note": "The narrator calls Moses YHWH's servant (וּבְמֹשֶׁה עַבְדּוֹ)."
+    }
+   ],
+   "reason": "The narrator's designation of Moses as עַבְדּוֹ ('his servant') is a characterisation by the narrator and was not recorded in the evaluations."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.15.6a",
+   "ref": "Exod.14.21",
+   "note": "shared: בְּרוּחַ קָדִים … הַמָּיִם (14:21) / וּבְרוּחַ אַפֶּיךָ נֶעֶרְמוּ מַיִם (15:8)",
+   "reason": "The note named only the common word רוח, unpointed; the song, which the text itself presents as sung at that event (אָז יָשִׁיר, 15:1), speaks of the wind and the waters with the forms quoted, and the note now quotes them as printed."
+  },
+  {
+   "op": "set",
+   "id": "Exod.15.20a",
+   "field": "addressee",
+   "value": "them (לָהֶם, masculine plural; referent not stated)",
+   "reason": "Exod 15:21 has וַתַּעַן לָהֶם, a masculine plural with no stated referent; the addressee 'the women of Israel' resolved it silently."
+  },
+  {
+   "op": "set",
+   "id": "Exod.16.2a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "the congregation of the sons of Israel",
+     "ref": "Exod.16.8",
+     "note": "Moses declares that their grumblings are not against Moses and Aaron but against YHWH (לֹא־עָלֵינוּ תְלֻנֹּתֵיכֶם כִּי עַל־יְהוָה)."
+    }
+   ],
+   "reason": "The note attributes the verdict to Moses (16:8 וַיֹּאמֶר מֹשֶׁה), so the evaluator is Moses, not the text."
+  },
+  {
+   "op": "set",
+   "id": "Exod.16.2a",
+   "field": "flag",
+   "value": {
+    "reason": "16:2 has the ketiv וילינו, printed without vowels (morphology Hiphil), with the qere וַיִּלּוֹנוּ (Niphal) according to the Westminster Leningrad Codex."
+   },
+   "reason": "The ketiv in 16:2, which the text prints unpointed, was not recorded; it is now flagged with the qere as given in the OSHB edition of the Westminster Leningrad Codex."
+  },
+  {
+   "op": "set",
+   "id": "Exod.16.6a",
+   "field": "claim",
+   "value": "Moses and Aaron tell Israel that in the evening they will know YHWH brought them out and in the morning they will see YHWH's glory; Moses then adds (16:8) that YHWH will give meat at evening and bread in the morning and that their grumblings are against YHWH, not against Moses and Aaron.",
+   "reason": "Exod 16:8 is introduced by וַיֹּאמֶר מֹשֶׁה, Moses alone; the claim attributed it to Moses and Aaron jointly."
+  },
+  {
+   "op": "set",
+   "id": "Exod.16.6a",
+   "field": "flag",
+   "value": {
+    "reason": "16:7 has the ketiv תלונו, printed without vowels, with the qere תַלִּינוּ (Hiphil) according to the Westminster Leningrad Codex."
+   },
+   "reason": "The ketiv in 16:7, which the text prints unpointed, was not recorded; it is now flagged with the qere as given in the OSHB edition of the Westminster Leningrad Codex."
+  },
+  {
+   "op": "set",
+   "id": "Exod.16.11a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+     "gloss": "and you shall know that I am YHWH your God",
+     "class": "purpose",
+     "who": "YHWH"
+    }
+   ],
+   "reason": "The recognition formula וִידַעְתֶּם כִּי אֲנִי יְהוָה is classed purpose in 14.1a and 14.15a; the same formula is classed the same way here for consistency."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.16.22a",
+   "ref": "Gen.2.3",
+   "reason": "Exod 16:22-24 contains no 'seventh day' wording and shares no word with Gen 2:3 (וַיְבָרֶךְ … אֶת־יוֹם הַשְּׁבִיעִי); the link rested on theme."
+  },
+  {
+   "op": "retarget",
+   "id": "Exod.16.25a",
+   "ref": "Exod.20.9",
+   "new": "Exod.20.10",
+   "note": "וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת (16:26) / וְיוֹם הַשְּׁבִיעִי שַׁבָּת (20:10)",
+   "reason": "The note quoted 'וביום השביעי שבת' as Exod 20:9, which has only שֵׁשֶׁת יָמִים; the seventh-day clause stands in 20:10, so the link is moved there and quotes the pointed forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.17.4a",
+   "ref": "Num.20.8",
+   "reason": "Exod 17:5-6 (הַצּוּר, וְהִכִּיתָ) and Num 20:8 (הַסֶּלַע, וְדִבַּרְתֶּם) use different words for the rock and the action and share only the common words 'staff' and 'water'; the link rested on the theme of water from a rock."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.17.14a",
+   "ref": "Exod.24.4",
+   "reason": "Exod 17:14 (כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר) and Exod 24:4 (וַיִּכְתֹּב מֹשֶׁה אֵת כָּל־דִּבְרֵי יְהוָה) share only the common verb כתב, and the text draws no connection between the two writings."
+  },
+  {
+   "op": "set",
+   "id": "Exod.18.1a",
+   "field": "claim",
+   "value": "The narrator states that Jethro, priest of Midian, heard all God had done for Moses and Israel in bringing them out of Egypt, and brought Zipporah, whom Moses had sent away, and her two sons: Gershom, named because Moses had been a sojourner in a foreign land, and Eliezer, named because the God of his father was his help and delivered him from Pharaoh's sword.",
+   "reason": "Exod 18:3 explains Gershom's name by גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה; only Eliezer is named for God's help (18:4). The claim gave both names the same explanation."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.16.27a",
+   "finding": "Exod.16.29 (ENG): English line reads 'on the seventh clay' for 'day' (changed word in the English column).",
+   "reason": "The displayed English of Exod 16:29 still reads 'on the seventh clay'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'on the seventh day'."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.18.10a",
+   "ref": "Exod.15.11",
+   "note": "מִי־כָמֹכָה בָּאֵלִם יְהוָה (15:11) / גָדוֹל יְהוָה מִכָּל־הָאֱלֹהִים (18:11)",
+   "reason": "The note quoted 'באלם' and 'מכל האלהים' unpointed; neither form stands as printed. It now quotes the pointed wording of both verses."
+  },
+  {
+   "op": "set",
+   "id": "Exod.18.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jethro",
+     "of": "Moses",
+     "ref": "Exod.18.17",
+     "note": "Jethro tells Moses that what he is doing is not good (לֹא־טוֹב הַדָּבָר אֲשֶׁר אַתָּה עֹשֶׂה)."
+    }
+   ],
+   "reason": "Jethro's explicit verdict on Moses' practice stands in the excerpt and was not recorded in the evaluations."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.18.17a",
+   "ref": "Gen.2.18",
+   "note": "לֹא־טוֹב … לְבַדּוֹ (Gen 2:18) / לֹא־טוֹב … לְבַדֶּךָ (Exod 18:17-18)",
+   "reason": "The note quoted the shared words unpointed, as they stand in neither verse; it now quotes the pointed forms."
+  },
+  {
+   "op": "set",
+   "id": "Exod.19.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "סְגֻלָּה מִכָּל־הָעַמִּים is partitive ('a treasured possession out of all the peoples'): it states a selection, not a comparison, and the text sets no ranking among the peoples in comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Exod.19.14a",
+   "field": "claim",
+   "value": "The narrator states that Moses consecrated the people and they washed their garments; Moses tells them to be ready for three days (לִשְׁלֹשֶׁת יָמִים) and not to approach a woman, an instruction not contained in YHWH's preceding speech.",
+   "reason": "The text reads הֱיוּ נְכֹנִים לִשְׁלֹשֶׁת יָמִים ('be ready for three days'); the claim's 'for the third day' adopted the reading of 19:11 instead of 19:15."
+  }
+ ],
+ "unitemised": []
+}

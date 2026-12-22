@@ -1,0 +1,1385 @@
+{
+ "revision": {
+  "date": "2026-12-16",
+  "reason": "Written at the end of step 1 with 23 units read as points; on opening the matrix, the rule of Part 5 (where unsure, leave the Pass 1 passage as it is and record the doubt) was applied: only the six Pass 1 divisions that clearly split one point are joined; the other reading units of step 1 are kept as sections (Gal.S13-S26), so that no Pass 1 passage is joined on a doubtful judgement. Pass 1 ids were filled in."
+ },
+ "passages": [
+  {
+   "range": "1.1-1.5",
+   "point": "Paul, an apostle sent not from men but through Jesus Christ and God the Father, greets the churches of Galatia with grace and peace from God and from Christ, who gave himself to rescue us from the present evil age, and gives God glory.",
+   "boundaryWording": "1.6 \"Θαυμάζω ὅτι οὕτως ταχέως μετατίθεσθε\"",
+   "pass1": [
+    "Gal.1.1a",
+    "Gal.1.3a"
+   ],
+   "change": "join",
+   "reason": "1.1-2 (prescript) and 1.3-5 (greeting and doxology) are one epistolary opening, closed by \"ἀμήν\" (1.5); the sender's credentials and the greeting make one point."
+  },
+  {
+   "range": "1.6-1.9",
+   "point": "There is no other gospel than the one the Galatians received, and anyone who preaches contrary to it, even Paul or an angel from heaven, is accursed.",
+   "boundaryWording": "1.10 \"Ἄρτι γὰρ ἀνθρώπους πείθω ἢ τὸν θεόν;\"",
+   "pass1": [
+    "Gal.1.6a",
+    "Gal.1.8a"
+   ],
+   "change": "join",
+   "reason": "1.8 opens \"ἀλλὰ καὶ ἐὰν ἡμεῖς\", answering those who \"θέλοντες μεταστρέψαι τὸ εὐαγγέλιον\" (1.7); the astonishment and the curse are one point."
+  },
+  {
+   "range": "1.10-1.10",
+   "point": "Paul does not seek to please men; if he did he would not be Christ's slave.",
+   "boundaryWording": "1.11 \"Γνωρίζω γὰρ ὑμῖν, ἀδελφοί\"",
+   "pass1": [
+    "Gal.1.10a"
+   ],
+   "change": "unchanged",
+   "reason": "A saying with its own point; whether it closes 1.6-9 or opens 1.11 is unsure (recorded)."
+  },
+  {
+   "range": "1.11-1.12",
+   "point": "The gospel Paul preached is not according to man: he received it by revelation of Jesus Christ, not from a man.",
+   "boundaryWording": "1.13 \"Ἠκούσατε γὰρ τὴν ἐμὴν ἀναστροφήν\"",
+   "pass1": [
+    "Gal.1.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.13-1.14",
+   "point": "Paul's former life in Judaism, persecuting the church and surpassing his contemporaries in zeal for the ancestral traditions, shows he did not receive the gospel from its adherents.",
+   "boundaryWording": "1.15 \"ὅτε δὲ εὐδόκησεν ὁ ἀφορίσας με\"",
+   "pass1": [
+    "Gal.1.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.15-1.17",
+   "point": "When God, who set Paul apart from the womb and called him, revealed His Son in him to preach Him among the nations, Paul consulted no one and did not go up to Jerusalem.",
+   "boundaryWording": "1.18 \"Ἔπειτα μετὰ ἔτη τρία\"",
+   "pass1": [
+    "Gal.1.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.18-1.20",
+   "point": "Paul's first visit to Jerusalem, three years later, was a fifteen-day stay with Cephas, seeing only James besides, and he swears before God that he does not lie.",
+   "boundaryWording": "1.21 \"ἔπειτα ἦλθον εἰς τὰ κλίματα τῆς Συρίας\"",
+   "pass1": [
+    "Gal.1.18a"
+   ],
+   "change": "unchanged",
+   "reason": "Whether 1.18-20 and 1.21-24 make one point is unsure (recorded)."
+  },
+  {
+   "range": "1.21-1.24",
+   "point": "Away in Syria and Cilicia, Paul remained unknown by face to the churches of Judea, who only heard that their former persecutor was preaching the faith, and glorified God because of him.",
+   "boundaryWording": "2.1 \"Ἔπειτα διὰ δεκατεσσάρων ἐτῶν πάλιν ἀνέβην\"",
+   "pass1": [
+    "Gal.1.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.1-2.2",
+   "point": "Fourteen years later Paul went up to Jerusalem by revelation and privately laid his gospel before those of repute, lest he run in vain.",
+   "boundaryWording": "2.3 \"ἀλλ’ οὐδὲ Τίτος ὁ σὺν ἐμοί\"",
+   "pass1": [
+    "Gal.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Whether 2.1-2 and 2.3-5 make one point is unsure (recorded)."
+  },
+  {
+   "range": "2.3-2.5",
+   "point": "Titus, a Greek, was not compelled to be circumcised, and Paul did not yield for an hour to the false brothers who sought to enslave, so that the truth of the gospel might remain for the Galatians.",
+   "boundaryWording": "2.6 \"ἀπὸ δὲ τῶν δοκούντων εἶναί τι\"",
+   "pass1": [
+    "Gal.2.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.6-2.10",
+   "point": "Those of repute added nothing to Paul but, recognising the grace given him for the nations as to Peter for the circumcision, gave him and Barnabas the right hand of fellowship, asking only that they remember the poor.",
+   "boundaryWording": "2.11 \"Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν\"",
+   "pass1": [
+    "Gal.2.6a",
+    "Gal.2.9a"
+   ],
+   "change": "join",
+   "reason": "2.6-10 is one sentence (\"ἀπὸ δὲ τῶν δοκούντων ... ἀλλὰ τοὐναντίον ἰδόντες ... καὶ γνόντες ... δεξιὰς ἔδωκαν\"); Pass 1 divided it in mid-sentence."
+  },
+  {
+   "range": "2.11-2.14",
+   "point": "At Antioch Paul opposed Cephas to his face because, for fear of those of the circumcision, he withdrew from eating with the nations and drew others into hypocrisy, and Paul asked him before all how he could compel the nations to live as Jews.",
+   "boundaryWording": "2.15 \"Ἡμεῖς φύσει Ἰουδαῖοι\"",
+   "pass1": [
+    "Gal.2.11a",
+    "Gal.2.14a"
+   ],
+   "change": "join",
+   "reason": "2.11 announces \"κατὰ πρόσωπον αὐτῷ ἀντέστην\"; 2.14 narrates that confrontation; one episode, one point."
+  },
+  {
+   "range": "2.15-2.16",
+   "point": "Even Jews by birth know that no one is justified from works of law but through faith of Jesus Christ, and so believed in Christ Jesus.",
+   "boundaryWording": "2.17 \"εἰ δὲ ζητοῦντες δικαιωθῆναι ἐν Χριστῷ\"",
+   "pass1": [
+    "Gal.2.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.17-2.18",
+   "point": "Seeking justification in Christ does not make Christ a servant of sin; rebuilding what one tore down is what makes one a transgressor.",
+   "boundaryWording": "2.19 \"ἐγὼ γὰρ διὰ νόμου νόμῳ ἀπέθανον\"",
+   "pass1": [
+    "Gal.2.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.19-2.20",
+   "point": "Through law Paul died to law to live to God; crucified with Christ, he lives by faith in the Son of God who loved him and gave himself for him.",
+   "boundaryWording": "2.21 \"οὐκ ἀθετῶ τὴν χάριν τοῦ θεοῦ\"",
+   "pass1": [
+    "Gal.2.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.21-2.21",
+   "point": "Paul does not set aside God's grace, for if righteousness were through law Christ died for nothing.",
+   "boundaryWording": "3.1 \"Ὦ ἀνόητοι Γαλάται\"",
+   "pass1": [
+    "Gal.2.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.1-3.5",
+   "point": "The Galatians received the Spirit and saw powers worked among them from hearing of faith, not from works of law, so having begun by the Spirit they cannot be completed by the flesh.",
+   "boundaryWording": "3.6 \"καθὼς Ἀβραὰμ ἐπίστευσεν τῷ θεῷ\"",
+   "pass1": [
+    "Gal.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.6-3.9",
+   "point": "As Abraham believed and was counted righteous, those of faith are his sons and are blessed with him, as Scripture announced beforehand that in him all nations would be blessed.",
+   "boundaryWording": "3.10 \"Ὅσοι γὰρ ἐξ ἔργων νόμου\"",
+   "pass1": [
+    "Gal.3.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.10-3.10",
+   "point": "Those of works of law are under a curse, as the law itself writes a curse on all who do not abide by all its words.",
+   "boundaryWording": "3.11 \"ὅτι δὲ ἐν νόμῳ οὐδεὶς δικαιοῦται\"",
+   "pass1": [
+    "Gal.3.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.11-3.12",
+   "point": "No one is justified in law before God, since the righteous will live from faith, and the law is not from faith but says the one who does them will live by them.",
+   "boundaryWording": "3.13 \"Χριστὸς ἡμᾶς ἐξηγόρασεν\"",
+   "pass1": [
+    "Gal.3.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.13-3.14",
+   "point": "Christ redeemed us from the curse of the law by becoming a curse for us, so that the blessing of Abraham might come to the nations and we might receive the promise of the Spirit through faith.",
+   "boundaryWording": "3.15 \"Ἀδελφοί, κατὰ ἄνθρωπον λέγω\"",
+   "pass1": [
+    "Gal.3.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.15-3.18",
+   "point": "As no one annuls a ratified covenant, the law that came 430 years later does not annul the promise God ratified to Abraham and his seed, who is Christ; the inheritance is by promise.",
+   "boundaryWording": "3.19 \"Τί οὖν ὁ νόμος;\"",
+   "pass1": [
+    "Gal.3.15a",
+    "Gal.3.17a"
+   ],
+   "change": "join",
+   "reason": "3.15 states an analogy whose application is given only at 3.17 (\"τοῦτο δὲ λέγω\"); one point."
+  },
+  {
+   "range": "3.19-3.20",
+   "point": "The law was added for the sake of transgressions until the promised seed should come, ordained through angels by a mediator, whereas God is one.",
+   "boundaryWording": "3.21 \"Ὁ οὖν νόμος κατὰ τῶν ἐπαγγελιῶν\"",
+   "pass1": [
+    "Gal.3.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.21-3.22",
+   "point": "The law is not against God's promises, since no law could make alive; Scripture shut up all under sin so that the promise from faith of Jesus Christ might be given to those who believe.",
+   "boundaryWording": "3.23 \"Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν\"",
+   "pass1": [
+    "Gal.3.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.23-3.25",
+   "point": "Before faith came we were held under law as under a guardian until Christ, so that we might be justified from faith; now faith has come we are no longer under a guardian.",
+   "boundaryWording": "3.26 \"πάντες γὰρ υἱοὶ θεοῦ ἐστε\"",
+   "pass1": [
+    "Gal.3.23a"
+   ],
+   "change": "unchanged",
+   "reason": "Whether 3.23-25 and 3.26-29 make one point is unsure (recorded)."
+  },
+  {
+   "range": "3.26-3.29",
+   "point": "All who were baptised into Christ are sons of God through faith, one in Christ without distinction, and so Abraham's seed and heirs by promise.",
+   "boundaryWording": "4.1 \"Λέγω δέ, ἐφ’ ὅσον χρόνον\"",
+   "pass1": [
+    "Gal.3.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.1-4.3",
+   "point": "As an heir under age differs nothing from a slave until the father's appointed time, so we, as minors, were enslaved under the elements of the world.",
+   "boundaryWording": "4.4 \"ὅτε δὲ ἦλθεν τὸ πλήρωμα τοῦ χρόνου\"",
+   "pass1": [
+    "Gal.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Whether 4.1-3 and 4.4-7 make one point is unsure (recorded)."
+  },
+  {
+   "range": "4.4-4.5",
+   "point": "At the fullness of time God sent His Son, born of a woman and under law, to redeem those under law so that we might receive adoption.",
+   "boundaryWording": "4.6 \"ὅτι δέ ἐστε υἱοί\"",
+   "pass1": [
+    "Gal.4.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.6-4.7",
+   "point": "Because they are sons, God sent the Spirit of His Son into their hearts crying Abba Father, so each is no longer a slave but a son and heir.",
+   "boundaryWording": "4.8 \"Ἀλλὰ τότε μὲν οὐκ εἰδότες θεόν\"",
+   "pass1": [
+    "Gal.4.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.8-4.11",
+   "point": "Having been known by God after serving what are not gods, the Galatians are turning back to serve the weak elements by observing days and seasons, so that Paul fears his labour was in vain.",
+   "boundaryWording": "4.12 \"Γίνεσθε ὡς ἐγώ\"",
+   "pass1": [
+    "Gal.4.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.12-4.16",
+   "point": "Paul begs the Galatians to become as he is, recalling how they received him in his weakness as an angel of God, and asks whether telling them the truth has made him their enemy.",
+   "boundaryWording": "4.17 \"ζηλοῦσιν ὑμᾶς οὐ καλῶς\"",
+   "pass1": [
+    "Gal.4.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.17-4.20",
+   "point": "The rivals court the Galatians to shut them out, while Paul, in labour again until Christ is formed in them, wishes he were present because he is perplexed about them.",
+   "boundaryWording": "4.21 \"Λέγετέ μοι, οἱ ὑπὸ νόμον θέλοντες εἶναι\"",
+   "pass1": [
+    "Gal.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.21-4.27",
+   "point": "Those who want to be under law should hear the law: Abraham's two sons, by the slave woman and by the free woman, stand for two covenants, Sinai bearing into slavery and the Jerusalem above, free, our mother, as Isaiah calls the barren to rejoice.",
+   "boundaryWording": "4.28 \"ὑμεῖς δέ, ἀδελφοί\"",
+   "pass1": [
+    "Gal.4.21a",
+    "Gal.4.24a"
+   ],
+   "change": "join",
+   "reason": "4.21-23 gives the account without its point; 4.24 \"ἅτινά ἐστιν ἀλληγορούμενα\" takes it up; one point."
+  },
+  {
+   "range": "4.28-4.31",
+   "point": "The Galatians are children of promise like Isaac; as the son of the flesh persecuted the son of the Spirit, so now; but Scripture says to cast out the slave woman and her son, so we are children of the free woman.",
+   "boundaryWording": "5.1 \"τῇ ἐλευθερίᾳ ἡμᾶς Χριστὸς ἠλευθέρωσεν\"",
+   "pass1": [
+    "Gal.4.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.1-5.1",
+   "point": "Christ set us free for freedom, so stand and do not be subject again to a yoke of slavery.",
+   "boundaryWording": "5.2 \"Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν\"",
+   "pass1": [
+    "Gal.5.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Hinge between 4.21-31 and 5.2-12; kept as its own passage."
+  },
+  {
+   "range": "5.2-5.4",
+   "point": "If the Galatians are circumcised Christ will profit them nothing; the circumcised man is obliged to the whole law, and those justified in law are severed from Christ and fallen from grace.",
+   "boundaryWording": "5.5 \"ἡμεῖς γὰρ πνεύματι ἐκ πίστεως\"",
+   "pass1": [
+    "Gal.5.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.5-5.6",
+   "point": "By the Spirit from faith we await the hope of righteousness, for in Christ neither circumcision nor uncircumcision avails, but faith working through love.",
+   "boundaryWording": "5.7 \"Ἐτρέχετε καλῶς\"",
+   "pass1": [
+    "Gal.5.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.7-5.10",
+   "point": "The Galatians were running well until someone hindered them; the persuasion is not from God, a little leaven leavens the whole, and the troubler will bear his judgment.",
+   "boundaryWording": "5.11 \"ἐγὼ δέ, ἀδελφοί, εἰ περιτομὴν ἔτι κηρύσσω\"",
+   "pass1": [
+    "Gal.5.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.11-5.12",
+   "point": "If Paul still preached circumcision he would not be persecuted, and the offence of the cross would be removed; he wishes the agitators would cut themselves off.",
+   "boundaryWording": "5.13 \"Ὑμεῖς γὰρ ἐπ’ ἐλευθερίᾳ ἐκλήθητε\"",
+   "pass1": [
+    "Gal.5.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.13-5.15",
+   "point": "Called to freedom, the Galatians are to serve one another through love, since the whole law is fulfilled in the command to love one's neighbour, and biting one another ends in ruin.",
+   "boundaryWording": "5.16 \"Λέγω δέ, πνεύματι περιπατεῖτε\"",
+   "pass1": [
+    "Gal.5.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.16-5.18",
+   "point": "Walk by the Spirit and you will not carry out the desire of the flesh, for the two oppose each other; if led by the Spirit you are not under law.",
+   "boundaryWording": "5.19 \"φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός\"",
+   "pass1": [
+    "Gal.5.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.19-5.21",
+   "point": "The works of the flesh are evident, and those who practise them will not inherit the kingdom of God.",
+   "boundaryWording": "5.22 \"Ὁ δὲ καρπὸς τοῦ πνεύματος\"",
+   "pass1": [
+    "Gal.5.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.22-5.23",
+   "point": "The fruit of the Spirit is love, joy, peace and the rest, and against such there is no law.",
+   "boundaryWording": "5.24 \"οἱ δὲ τοῦ Χριστοῦ τὴν σάρκα ἐσταύρωσαν\"",
+   "pass1": [
+    "Gal.5.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.24-5.26",
+   "point": "Those of Christ have crucified the flesh; living by the Spirit, let them keep in step with the Spirit and not be conceited or envious.",
+   "boundaryWording": "6.1 \"Ἀδελφοί, ἐὰν καὶ προλημφθῇ ἄνθρωπος\"",
+   "pass1": [
+    "Gal.5.24a"
+   ],
+   "change": "unchanged",
+   "reason": "5.26 may open 6.1-5 (recorded)."
+  },
+  {
+   "range": "6.1-6.2",
+   "point": "The spiritual are to restore one overtaken in a trespass gently, watching themselves, and to bear one another's burdens, so fulfilling the law of Christ.",
+   "boundaryWording": "6.3 \"εἰ γὰρ δοκεῖ τις εἶναί τι\"",
+   "pass1": [
+    "Gal.6.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.3-6.5",
+   "point": "Whoever thinks himself something deceives himself; each must test his own work, for each will carry his own load.",
+   "boundaryWording": "6.6 \"Κοινωνείτω δὲ ὁ κατηχούμενος\"",
+   "pass1": [
+    "Gal.6.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.6-6.6",
+   "point": "The one taught the word is to share all good things with the one who teaches.",
+   "boundaryWording": "6.7 \"μὴ πλανᾶσθε, θεὸς οὐ μυκτηρίζεται\"",
+   "pass1": [
+    "Gal.6.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.7-6.8",
+   "point": "God is not mocked: what one sows he reaps, corruption from the flesh or eternal life from the Spirit.",
+   "boundaryWording": "6.9 \"τὸ δὲ καλὸν ποιοῦντες μὴ ἐγκακῶμεν\"",
+   "pass1": [
+    "Gal.6.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.9-6.10",
+   "point": "Let us not tire of doing good, for we shall reap in due time; let us do good to all, especially to the household of faith.",
+   "boundaryWording": "6.11 \"Ἴδετε πηλίκοις ὑμῖν γράμμασιν\"",
+   "pass1": [
+    "Gal.6.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.11-6.11",
+   "point": "Paul marks what follows as written in large letters in his own hand.",
+   "boundaryWording": "6.12 \"ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί\"",
+   "pass1": [
+    "Gal.6.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.12-6.13",
+   "point": "Those who compel circumcision do so to avoid persecution for the cross and to boast in the Galatians' flesh, not keeping the law themselves.",
+   "boundaryWording": "6.14 \"ἐμοὶ δὲ μὴ γένοιτο καυχᾶσθαι\"",
+   "pass1": [
+    "Gal.6.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.14-6.16",
+   "point": "Paul boasts only in the cross, through which the world is crucified to him; circumcision is nothing, new creation everything; peace and mercy on those who walk by this rule and on the Israel of God.",
+   "boundaryWording": "6.17 \"Τοῦ λοιποῦ κόπους μοι μηδεὶς παρεχέτω\"",
+   "pass1": [
+    "Gal.6.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.17-6.17",
+   "point": "Let no one trouble Paul further, for he bears the marks of Jesus in his body.",
+   "boundaryWording": "6.18 \"Ἡ χάρις τοῦ κυρίου ἡμῶν\"",
+   "pass1": [
+    "Gal.6.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.18-6.18",
+   "point": "Paul closes with the grace of the Lord Jesus Christ upon the brothers' spirit.",
+   "boundaryWording": "end of the letter, \"ἀμήν\"",
+   "pass1": [
+    "Gal.6.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "Gal.S1",
+   "range": "1.1-1.5",
+   "parent": null,
+   "boundaryWording": "opens \"Παῦλος ἀπόστολος\"; closes \"ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν\" (1.5)",
+   "speakers": "Paul and the brothers with him (1.1-2) to the churches of Galatia",
+   "intent": {
+    "withinPassage": {
+     "statement": "To present the sender's authority as from God and to greet the churches with grace, naming Christ's self-giving for rescue from the present evil age.",
+     "basis": "stated",
+     "evidence": "\"οὐκ ἀπ’ ἀνθρώπων οὐδὲ δι’ ἀνθρώπου\" (1.1); \"ὅπως ἐξέληται ἡμᾶς\" (1.4)"
+    },
+    "towardFirstAudience": {
+     "statement": "The Galatians would hear at once, before any argument, that Paul's commission is not derived from men, the issue the letter then defends.",
+     "basis": "inferred",
+     "evidence": "1.1 anticipates 1.11-12 (\"οὐκ ἔστιν κατὰ ἄνθρωπον\")."
+    },
+    "withinWhole": {
+     "statement": "Shares the greeting formula of Paul's letters (2 Cor 1:2) and the self-giving formula of Titus 2:14 and 1 Tim 2:6.",
+     "basis": "stated",
+     "evidence": "wording at both ends; see entries."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S2",
+   "range": "1.6-1.10",
+   "parent": null,
+   "boundaryWording": "opens \"Θαυμάζω\" (1.6); next unit opens with the disclosure formula \"Γνωρίζω γὰρ ὑμῖν, ἀδελφοί\" (1.11)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To declare that there is no other gospel and to curse any contrary preaching.",
+     "basis": "stated",
+     "evidence": "\"ὃ οὐκ ἔστιν ἄλλο\" (1.7); \"ἀνάθεμα ἔστω\" (1.8, 1.9)"
+    },
+    "towardFirstAudience": {
+     "statement": "To halt the Galatians' turning by putting the received gospel above every messenger, Paul included.",
+     "basis": "stated",
+     "evidence": "\"ἐὰν ἡμεῖς ἢ ἄγγελος ἐξ οὐρανοῦ\" (1.8)"
+    },
+    "withinWhole": {
+     "statement": "No relation to an earlier text shown.",
+     "basis": "inferred",
+     "evidence": "none found"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S3",
+   "range": "1.11-2.21",
+   "parent": null,
+   "boundaryWording": "opens \"Γνωρίζω γὰρ ὑμῖν ... τὸ εὐαγγέλιον ... ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον\" (1.11); ends before the change of address \"Ὦ ἀνόητοι Γαλάται\" (3.1)",
+   "speakers": "Paul to the Galatians, narrating; embedded report of the Judean churches (1.23) and Paul's speech to Cephas (from 2.14b)",
+   "intent": {
+    "withinPassage": {
+     "statement": "To show that Paul's gospel came by revelation, was not received from Jerusalem, was recognised there, and was defended even against Cephas, and to state its ground: justification through faith of Christ, not works of law.",
+     "basis": "stated",
+     "evidence": "\"Γνωρίζω γὰρ ὑμῖν ... ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον\" (1.11); \"οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου\" (2.16)"
+    },
+    "towardFirstAudience": {
+     "statement": "The Galatians, hearing claims that compete with Paul's, are given his own account of events, sworn to (1.20), so they may judge where the gospel they received came from.",
+     "basis": "inferred",
+     "evidence": "\"ἃ δὲ γράφω ὑμῖν, ἰδοὺ ἐνώπιον τοῦ θεοῦ ὅτι οὐ ψεύδομαι\" (1.20)"
+    },
+    "withinWhole": {
+     "statement": "Parallels Acts' accounts of Paul's call and visits (Acts 9; 15) with differences; alludes to Isa 49:1 and Ps 143:2.",
+     "basis": "stated",
+     "evidence": "see entries"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S4",
+   "range": "1.11-2.10",
+   "parent": "Gal.S3",
+   "boundaryWording": "sequence \"Ὅτε δὲ\" (1.15), \"Ἔπειτα\" (1.18, 1.21, 2.1); ends with the agreement \"μόνον τῶν πτωχῶν ἵνα μνημονεύωμεν\" (2.10) before the new scene \"Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν\" (2.11)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To prove the divine origin and independence of Paul's gospel by narrative.",
+     "basis": "stated",
+     "evidence": "1.11-12 thesis; \"οὐ προσανεθέμην σαρκὶ καὶ αἵματι\" (1.16); \"ἐμοὶ γὰρ οἱ δοκοῦντες οὐδὲν προσανέθεντο\" (2.6)"
+    },
+    "towardFirstAudience": {
+     "statement": "To show the Galatians that the Jerusalem leaders added nothing to what they had heard from Paul.",
+     "basis": "stated",
+     "evidence": "2.6, 2.9"
+    },
+    "withinWhole": {
+     "statement": "Parallel accounts in Acts 9:19-30 and possibly Acts 15.",
+     "basis": "stated",
+     "evidence": "see entries"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S13",
+   "range": "1.11-1.17",
+   "parent": "Gal.S4",
+   "boundaryWording": "opens \"Γνωρίζω γὰρ ὑμῖν\" (1.11); ends before \"Ἔπειτα μετὰ ἔτη τρία\" (1.18)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "The gospel received by revelation; former life; call; no consultation.",
+     "basis": "stated",
+     "evidence": "opens \"Γνωρίζω γὰρ ὑμῖν\" (1.11); ends before \"Ἔπειτα μετὰ ἔτη τρία\" (1.18)"
+    },
+    "towardFirstAudience": {
+     "statement": "Serves the thesis of 1.11-12 for the Galatians: the gospel they received was not from men.",
+     "basis": "stated",
+     "evidence": "1.11-12"
+    },
+    "withinWhole": {
+     "statement": "Parallel accounts in Acts (see entries).",
+     "basis": "stated",
+     "evidence": "Acts 9:19-30; 15:1-4"
+    }
+   },
+   "relations": [],
+   "note": "The gospel received by revelation; former life; call; no consultation."
+  },
+  {
+   "id": "Gal.S14",
+   "range": "1.18-1.24",
+   "parent": "Gal.S4",
+   "boundaryWording": "opens \"Ἔπειτα μετὰ ἔτη τρία\" (1.18); ends \"ἐδόξαζον ἐν ἐμοὶ τὸν θεόν\" (1.24)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "First visit to Jerusalem and its brevity.",
+     "basis": "stated",
+     "evidence": "opens \"Ἔπειτα μετὰ ἔτη τρία\" (1.18); ends \"ἐδόξαζον ἐν ἐμοὶ τὸν θεόν\" (1.24)"
+    },
+    "towardFirstAudience": {
+     "statement": "Serves the thesis of 1.11-12 for the Galatians: the gospel they received was not from men.",
+     "basis": "stated",
+     "evidence": "1.11-12"
+    },
+    "withinWhole": {
+     "statement": "Parallel accounts in Acts (see entries).",
+     "basis": "stated",
+     "evidence": "Acts 9:19-30; 15:1-4"
+    }
+   },
+   "relations": [],
+   "note": "First visit to Jerusalem and its brevity."
+  },
+  {
+   "id": "Gal.S15",
+   "range": "2.1-2.10",
+   "parent": "Gal.S4",
+   "boundaryWording": "opens \"Ἔπειτα διὰ δεκατεσσάρων ἐτῶν\" (2.1); ends \"ὃ καὶ ἐσπούδασα αὐτὸ τοῦτο ποιῆσαι\" (2.10)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Second visit; the gospel laid out and recognised.",
+     "basis": "stated",
+     "evidence": "opens \"Ἔπειτα διὰ δεκατεσσάρων ἐτῶν\" (2.1); ends \"ὃ καὶ ἐσπούδασα αὐτὸ τοῦτο ποιῆσαι\" (2.10)"
+    },
+    "towardFirstAudience": {
+     "statement": "Serves the thesis of 1.11-12 for the Galatians: the gospel they received was not from men.",
+     "basis": "stated",
+     "evidence": "1.11-12"
+    },
+    "withinWhole": {
+     "statement": "Parallel accounts in Acts (see entries).",
+     "basis": "stated",
+     "evidence": "Acts 9:19-30; 15:1-4"
+    }
+   },
+   "relations": [],
+   "note": "Second visit; the gospel laid out and recognised."
+  },
+  {
+   "id": "Gal.S5",
+   "range": "2.11-2.21",
+   "parent": "Gal.S3",
+   "boundaryWording": "opens \"Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν\" (2.11)",
+   "speakers": "Paul to the Galatians, quoting his words to Cephas \"ἔμπροσθεν πάντων\" (2.14); end of the quotation unmarked",
+   "intent": {
+    "withinPassage": {
+     "statement": "To report Paul's public rebuke of Cephas and to state the ground of it: Jews too are justified through faith of Christ, not works of law.",
+     "basis": "stated",
+     "evidence": "2.14; 2.16"
+    },
+    "towardFirstAudience": {
+     "statement": "The Galatians, pressed to live as Jews, hear that Paul resisted the same compulsion when Cephas yielded to it.",
+     "basis": "inferred",
+     "evidence": "\"πῶς τὰ ἔθνη ἀναγκάζεις Ἰουδαΐζειν;\" (2.14) and \"οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι\" (6.12)"
+    },
+    "withinWhole": {
+     "statement": "Alludes to Ps 143:2; repeated in Rom 3:20.",
+     "basis": "stated",
+     "evidence": "see Gal.2.15a"
+    }
+   },
+   "relations": [
+    {
+     "to": "Acts.11.1a",
+     "note": "Observation: Peter, \"οἱ ἐκ περιτομῆς\" and eating with Gentiles (Acts 11:2-3); recorded on Gal.2.11b."
+    }
+   ]
+  },
+  {
+   "id": "Gal.S16",
+   "range": "2.15-2.21",
+   "parent": "Gal.S5",
+   "boundaryWording": "opens \"Ἡμεῖς φύσει Ἰουδαῖοι\" (2.15); ends \"ἄρα Χριστὸς δωρεὰν ἀπέθανεν\" (2.21)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Justification not from works of law.",
+     "basis": "stated",
+     "evidence": "opens \"Ἡμεῖς φύσει Ἰουδαῖοι\" (2.15); ends \"ἄρα Χριστὸς δωρεὰν ἀπέθανεν\" (2.21)"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Justification not from works of law."
+  },
+  {
+   "id": "Gal.S6",
+   "range": "3.1-4.31",
+   "parent": null,
+   "boundaryWording": "opens \"Ὦ ἀνόητοι Γαλάται\" (3.1); closes \"διό, ἀδελφοί, οὐκ ἐσμὲν παιδίσκης τέκνα ἀλλὰ τῆς ἐλευθέρας\" (4.31)",
+   "speakers": "Paul to the Galatians; Scripture cited as speaking (3.8, 3.16, 4.30)",
+   "intent": {
+    "withinPassage": {
+     "statement": "To show from the Galatians' own experience of the Spirit and from the Scriptures about Abraham and the law that those of faith are Abraham's sons and heirs, free and not slaves.",
+     "basis": "stated",
+     "evidence": "3.2; 3.7; 3.29; 4.7; 4.31"
+    },
+    "towardFirstAudience": {
+     "statement": "To recall the Galatians from seeking to be under law, which the text names as their wish.",
+     "basis": "stated",
+     "evidence": "\"οἱ ὑπὸ νόμον θέλοντες εἶναι\" (4.21); \"πάλιν ἄνωθεν δουλεύειν θέλετε\" (4.9)"
+    },
+    "withinWhole": {
+     "statement": "Quotes Gen 15:6; 12:3/18:18; Deut 27:26; Hab 2:4; Lev 18:5; Deut 21:23; Gen 13:15 etc.; Isa 54:1; Gen 21:10.",
+     "basis": "stated",
+     "evidence": "citation formulas \"γέγραπται\" (3.10, 3.13, 4.22, 4.27), \"ἡ γραφή\" (3.8, 3.22, 4.30)"
+    }
+   },
+   "relations": [
+    {
+     "to": "Gen 12-21 (Abraham)",
+     "note": "The section as a whole reads the Abraham narratives: promise (3.6-18), the two sons (4.21-31). Recorded at passage level where the wording shows each relation."
+    }
+   ]
+  },
+  {
+   "id": "Gal.S7",
+   "range": "3.1-3.14",
+   "parent": "Gal.S6",
+   "boundaryWording": "opens with the question \"τὸ πνεῦμα ἐλάβετε\" (3.2); closes \"ἵνα τὴν ἐπαγγελίαν τοῦ πνεύματος λάβωμεν διὰ τῆς πίστεως\" (3.14); next opens \"Ἀδελφοί, κατὰ ἄνθρωπον λέγω\" (3.15)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To show that the Spirit and Abraham's blessing come from faith, not works of law, through Christ's bearing the curse.",
+     "basis": "stated",
+     "evidence": "3.2, 3.9, 3.13-14"
+    },
+    "towardFirstAudience": {
+     "statement": "The Galatians are asked to judge from what they themselves received.",
+     "basis": "stated",
+     "evidence": "\"τοῦτο μόνον θέλω μαθεῖν ἀφ’ ὑμῶν\" (3.2)"
+    },
+    "withinWhole": {
+     "statement": "Quotes Gen 15:6, Gen 12:3 with 18:18, Deut 27:26, Hab 2:4, Lev 18:5, Deut 21:23.",
+     "basis": "stated",
+     "evidence": "see entries"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S17",
+   "range": "3.10-3.14",
+   "parent": "Gal.S7",
+   "boundaryWording": "opens \"Ὅσοι γὰρ ἐξ ἔργων νόμου\" (3.10); ends with the double ἵνα of 3.14",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Curse of the law and redemption from it.",
+     "basis": "stated",
+     "evidence": "opens \"Ὅσοι γὰρ ἐξ ἔργων νόμου\" (3.10); ends with the double ἵνα of 3.14"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Curse of the law and redemption from it."
+  },
+  {
+   "id": "Gal.S8",
+   "range": "3.15-4.7",
+   "parent": "Gal.S6",
+   "boundaryWording": "opens \"Ἀδελφοί, κατὰ ἄνθρωπον λέγω\" (3.15); closes \"ὥστε οὐκέτι εἶ δοῦλος ἀλλὰ υἱός· εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ\" (4.7)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To show that the promise to Abraham's seed precedes and is not annulled by the law, which served a bounded purpose until faith came, so that those in Christ are sons and heirs.",
+     "basis": "stated",
+     "evidence": "3.17; 3.19 \"ἄχρις οὗ ἔλθῃ τὸ σπέρμα\"; 3.24-25; 4.7"
+    },
+    "towardFirstAudience": {
+     "statement": "Addresses the Galatians as those already sons (\"ὅτι δέ ἐστε υἱοί\", 4.6), who need nothing added.",
+     "basis": "stated",
+     "evidence": "3.26; 4.6-7"
+    },
+    "withinWhole": {
+     "statement": "Back-reference to Exod 12:40; quotation of the Genesis promise to the seed; allusion to Deut 6:4 and Gen 1:27.",
+     "basis": "stated",
+     "evidence": "see entries"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S18",
+   "range": "3.19-3.22",
+   "parent": "Gal.S8",
+   "boundaryWording": "opens \"Τί οὖν ὁ νόμος;\" (3.19)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Why the law was given.",
+     "basis": "stated",
+     "evidence": "opens \"Τί οὖν ὁ νόμος;\" (3.19)"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Why the law was given."
+  },
+  {
+   "id": "Gal.S19",
+   "range": "3.23-3.29",
+   "parent": "Gal.S8",
+   "boundaryWording": "opens \"Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν\" (3.23); ends \"κατ’ ἐπαγγελίαν κληρονόμοι\" (3.29)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Under the guardian, then sons.",
+     "basis": "stated",
+     "evidence": "opens \"Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν\" (3.23); ends \"κατ’ ἐπαγγελίαν κληρονόμοι\" (3.29)"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Under the guardian, then sons."
+  },
+  {
+   "id": "Gal.S20",
+   "range": "4.1-4.7",
+   "parent": "Gal.S8",
+   "boundaryWording": "opens \"Λέγω δέ\" (4.1); ends \"κληρονόμος διὰ θεοῦ\" (4.7)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "The heir under age; the sending of the Son and the Spirit.",
+     "basis": "stated",
+     "evidence": "opens \"Λέγω δέ\" (4.1); ends \"κληρονόμος διὰ θεοῦ\" (4.7)"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "The heir under age; the sending of the Son and the Spirit."
+  },
+  {
+   "id": "Gal.S9",
+   "range": "4.8-4.20",
+   "parent": "Gal.S6",
+   "boundaryWording": "opens \"Ἀλλὰ τότε μὲν\" (4.8), turning from argument to the Galatians' own conduct; closes \"ἀποροῦμαι ἐν ὑμῖν\" (4.20)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To confront the Galatians' return to servitude and to appeal to their former bond with Paul.",
+     "basis": "stated",
+     "evidence": "4.9; 4.12; 4.19"
+    },
+    "towardFirstAudience": {
+     "statement": "Personal appeal from their founder, recalling their first reception of him.",
+     "basis": "stated",
+     "evidence": "\"εὐηγγελισάμην ὑμῖν τὸ πρότερον\" (4.13)"
+    },
+    "withinWhole": {
+     "statement": "No earlier text cited.",
+     "basis": "inferred",
+     "evidence": "none found"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S21",
+   "range": "4.12-4.20",
+   "parent": "Gal.S9",
+   "boundaryWording": "opens \"Γίνεσθε ὡς ἐγώ\" (4.12); ends \"ἀποροῦμαι ἐν ὑμῖν\" (4.20)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Personal appeal.",
+     "basis": "stated",
+     "evidence": "opens \"Γίνεσθε ὡς ἐγώ\" (4.12); ends \"ἀποροῦμαι ἐν ὑμῖν\" (4.20)"
+    },
+    "towardFirstAudience": {
+     "statement": "Direct appeal and command to the Galatians in their present situation.",
+     "basis": "stated",
+     "evidence": "imperatives and second-person address in the section"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Personal appeal."
+  },
+  {
+   "id": "Gal.S22",
+   "range": "4.21-4.31",
+   "parent": "Gal.S6",
+   "boundaryWording": "opens \"Λέγετέ μοι, οἱ ὑπὸ νόμον θέλοντες εἶναι\" (4.21); ends \"ἀλλὰ τῆς ἐλευθέρας\" (4.31)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "The two women and two covenants.",
+     "basis": "stated",
+     "evidence": "opens \"Λέγετέ μοι, οἱ ὑπὸ νόμον θέλοντες εἶναι\" (4.21); ends \"ἀλλὰ τῆς ἐλευθέρας\" (4.31)"
+    },
+    "towardFirstAudience": {
+     "statement": "Part of the argument meant to keep the Galatians from seeking righteousness under law (4.21; 5.4).",
+     "basis": "stated",
+     "evidence": "4.21; 5.4"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "The two women and two covenants."
+  },
+  {
+   "id": "Gal.S10",
+   "range": "5.1-6.10",
+   "parent": null,
+   "boundaryWording": "opens with the first command of the letter's closing movement, \"στήκετε οὖν\" (5.1); closes \"μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως\" (6.10) before the autograph \"Ἴδετε πηλίκοις ὑμῖν γράμμασιν\" (6.11)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To command the Galatians to keep the freedom Christ gave, not by circumcision, and to use it in love, walking by the Spirit.",
+     "basis": "stated",
+     "evidence": "5.1; 5.13; 5.16"
+    },
+    "towardFirstAudience": {
+     "statement": "Turns the argument into commands for the churches' conduct.",
+     "basis": "stated",
+     "evidence": "imperatives 5.1, 5.13, 5.16, 6.1-2"
+    },
+    "withinWhole": {
+     "statement": "Quotes Lev 19:18; repeated in Rom 13:9.",
+     "basis": "stated",
+     "evidence": "5.14"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S23",
+   "range": "5.1-5.12",
+   "parent": "Gal.S10",
+   "boundaryWording": "opens \"τῇ ἐλευθερίᾳ ... στήκετε οὖν\" (5.1); ends \"ὄφελον καὶ ἀποκόψονται\" (5.12)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Freedom against circumcision.",
+     "basis": "stated",
+     "evidence": "opens \"τῇ ἐλευθερίᾳ ... στήκετε οὖν\" (5.1); ends \"ὄφελον καὶ ἀποκόψονται\" (5.12)"
+    },
+    "towardFirstAudience": {
+     "statement": "Direct appeal and command to the Galatians in their present situation.",
+     "basis": "stated",
+     "evidence": "imperatives and second-person address in the section"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Freedom against circumcision."
+  },
+  {
+   "id": "Gal.S11",
+   "range": "5.13-6.10",
+   "parent": "Gal.S10",
+   "boundaryWording": "opens \"Ὑμεῖς γὰρ ἐπ’ ἐλευθερίᾳ ἐκλήθητε, ἀδελφοί· μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί\" (5.13)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "To show how freedom is lived: love, the Spirit against the flesh, mutual burden-bearing, and doing good.",
+     "basis": "stated",
+     "evidence": "5.13-14; 5.16; 6.2; 6.10"
+    },
+    "towardFirstAudience": {
+     "statement": "Guards the Galatians against turning freedom into license and mutual harm.",
+     "basis": "stated",
+     "evidence": "\"μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί\" (5.13); 5.15"
+    },
+    "withinWhole": {
+     "statement": "Lev 19:18 quoted.",
+     "basis": "stated",
+     "evidence": "5.14"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Gal.S24",
+   "range": "5.16-5.26",
+   "parent": "Gal.S11",
+   "boundaryWording": "opens \"Λέγω δέ, πνεύματι περιπατεῖτε\" (5.16); ends \"ἀλλήλοις φθονοῦντες\" (5.26)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Spirit and flesh.",
+     "basis": "stated",
+     "evidence": "opens \"Λέγω δέ, πνεύματι περιπατεῖτε\" (5.16); ends \"ἀλλήλοις φθονοῦντες\" (5.26)"
+    },
+    "towardFirstAudience": {
+     "statement": "Direct appeal and command to the Galatians in their present situation.",
+     "basis": "stated",
+     "evidence": "imperatives and second-person address in the section"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Spirit and flesh."
+  },
+  {
+   "id": "Gal.S25",
+   "range": "6.1-6.5",
+   "parent": "Gal.S11",
+   "boundaryWording": "opens \"Ἀδελφοί, ἐὰν καὶ προλημφθῇ\" (6.1)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Bearing burdens.",
+     "basis": "stated",
+     "evidence": "opens \"Ἀδελφοί, ἐὰν καὶ προλημφθῇ\" (6.1)"
+    },
+    "towardFirstAudience": {
+     "statement": "Direct appeal and command to the Galatians in their present situation.",
+     "basis": "stated",
+     "evidence": "imperatives and second-person address in the section"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Bearing burdens."
+  },
+  {
+   "id": "Gal.S26",
+   "range": "6.6-6.10",
+   "parent": "Gal.S11",
+   "boundaryWording": "opens \"Κοινωνείτω δέ\" (6.6); ends \"τοὺς οἰκείους τῆς πίστεως\" (6.10)",
+   "speakers": "Paul to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "Sowing and reaping; doing good.",
+     "basis": "stated",
+     "evidence": "opens \"Κοινωνείτω δέ\" (6.6); ends \"τοὺς οἰκείους τῆς πίστεως\" (6.10)"
+    },
+    "towardFirstAudience": {
+     "statement": "Direct appeal and command to the Galatians in their present situation.",
+     "basis": "stated",
+     "evidence": "imperatives and second-person address in the section"
+    },
+    "withinWhole": {
+     "statement": "See the relations recorded on its passages.",
+     "basis": "stated",
+     "evidence": "entries"
+    }
+   },
+   "relations": [],
+   "note": "Sowing and reaping; doing good."
+  },
+  {
+   "id": "Gal.S12",
+   "range": "6.11-6.18",
+   "parent": null,
+   "boundaryWording": "opens \"Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί\" (6.11); closes \"ἀμήν\" (6.18)",
+   "speakers": "Paul, in his own hand, to the Galatians",
+   "intent": {
+    "withinPassage": {
+     "statement": "In his own hand, to expose the circumcisers' motive, state that only the cross and new creation count, and bless those who walk by this rule.",
+     "basis": "stated",
+     "evidence": "6.11-16"
+    },
+    "towardFirstAudience": {
+     "statement": "A final summary for the Galatians, authenticated by Paul's own hand.",
+     "basis": "stated",
+     "evidence": "\"ἔγραψα τῇ ἐμῇ χειρί\" (6.11)"
+    },
+    "withinWhole": {
+     "statement": "Echoes the peace on Israel of Ps 125:5 / 128:6 (observation).",
+     "basis": "inferred",
+     "evidence": "\"ἐπὶ τὸν Ἰσραήλ\""
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "3.1-3.5"
+   ],
+   "points": [
+    {
+     "ref": "Gal 3.2",
+     "wording": "ἐξ ἔργων νόμου τὸ πνεῦμα ἐλάβετε ἢ ἐξ ἀκοῆς πίστεως"
+    },
+    {
+     "ref": "Gal 3.5",
+     "wording": "ἐξ ἔργων νόμου ἢ ἐξ ἀκοῆς πίστεως"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "3.1-3.5",
+    "3.6-3.9",
+    "3.10-3.10",
+    "3.11-3.12",
+    "3.13-3.14"
+   ],
+   "points": [
+    {
+     "ref": "Gal 3.2",
+     "wording": "τὸ πνεῦμα ἐλάβετε"
+    },
+    {
+     "ref": "Gal 3.14",
+     "wording": "τὴν ἐπαγγελίαν τοῦ πνεύματος λάβωμεν διὰ τῆς πίστεως"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "5.5-5.6",
+    "6.14-6.16"
+   ],
+   "points": [
+    {
+     "ref": "Gal 5.6",
+     "wording": "οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις δι’ ἀγάπης ἐνεργουμένη"
+    },
+    {
+     "ref": "Gal 6.15",
+     "wording": "οὔτε γὰρ περιτομή τί ἐστιν οὔτε ἀκροβυστία, ἀλλὰ καινὴ κτίσις"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "3.26-3.29",
+    "4.6-4.7"
+   ],
+   "points": [
+    {
+     "ref": "Gal 3.29",
+     "wording": "κατ’ ἐπαγγελίαν κληρονόμοι"
+    },
+    {
+     "ref": "Gal 4.7",
+     "wording": "εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "4.4-4.5",
+    "4.6-4.7"
+   ],
+   "points": [
+    {
+     "ref": "Gal 4.4",
+     "wording": "ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ"
+    },
+    {
+     "ref": "Gal 4.6",
+     "wording": "ἐξαπέστειλεν ὁ θεὸς τὸ πνεῦμα τοῦ υἱοῦ αὐτοῦ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "5.19-5.21",
+    "5.22-5.23"
+   ],
+   "points": [
+    {
+     "ref": "Gal 5.19",
+     "wording": "φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός"
+    },
+    {
+     "ref": "Gal 5.22",
+     "wording": "Ὁ δὲ καρπὸς τοῦ πνεύματός ἐστιν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1.1-1.5",
+    "6.18-6.18"
+   ],
+   "points": [
+    {
+     "ref": "Gal 1.3",
+     "wording": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς καὶ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ"
+    },
+    {
+     "ref": "Gal 6.18",
+     "wording": "Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "4.21-4.27"
+   ],
+   "points": [
+    {
+     "ref": "Gal 4.22",
+     "wording": "ἕνα ἐκ τῆς παιδίσκης καὶ ἕνα ἐκ τῆς ἐλευθέρας"
+    },
+    {
+     "ref": "Gal 4.23",
+     "wording": "ὁ μὲν ἐκ τῆς παιδίσκης κατὰ σάρκα γεγέννηται, ὁ δὲ ἐκ τῆς ἐλευθέρας δι’ ἐπαγγελίας"
+    },
+    {
+     "ref": "Gal 4.24",
+     "wording": "δύο διαθῆκαι, μία μὲν ἀπὸ ὄρους Σινᾶ, εἰς δουλείαν γεννῶσα, ἥτις ἐστὶν Ἁγάρ"
+    },
+    {
+     "ref": "Gal 4.26",
+     "wording": "ἡ δὲ ἄνω Ἰερουσαλὴμ ἐλευθέρα ἐστίν"
+    }
+   ],
+   "status": "finding"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "unit": "Ps-09",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "Ps.106.6a",
+   "ref": "Exod.14.11",
+   "reason": "Exod 14.11 shares no wording with Ps 106.6-7; the link rested on the theme of complaint at the sea alone, and theme-only links are removed."
+  },
+  {
+   "op": "set",
+   "id": "Ps.106.16a",
+   "field": "claim",
+   "value": "The psalmist recounts that they (the fathers, the subject of the recital) envied Moses in the camp and Aaron, the holy one of YHWH, and that the earth swallowed Dathan and covered Abiram's company and fire consumed the wicked.",
+   "reason": "וַיְקַנְאוּ is an unrestricted third-person plural continuing the fathers of 106.7; the claim had narrowed it to 'some in the camp', which the verse does not say."
+  },
+  {
+   "op": "set",
+   "id": "Ps.106.19a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לְהַשְׁמִידָם",
+     "gloss": "(he said) to destroy them",
+     "class": "content",
+     "who": "God (the content of what he said)"
+    },
+    {
+     "marker": "other",
+     "heb": "לְהָשִׁיב חֲמָתוֹ מֵהַשְׁחִית",
+     "gloss": "to turn back his wrath from destroying",
+     "class": "purpose",
+     "who": "Moses"
+    }
+   ],
+   "reason": "לְהַשְׁמִידָם follows וַיֹּאמֶר and states the content of what God said ('he said he would destroy them'); it is not a purpose clause."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.106.19a",
+   "ref": "Exod.32.10",
+   "reason": "Exod 32.10 (וַאֲכַלֵּם) shares no wording with Ps 106.19-23; the link rested on theme only. The verbal parallel (לְהַשְׁמִיד) is carried by the Deut 9.8 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.106.32a",
+   "ref": "Num.20.12",
+   "reason": "Num 20.12 shares no wording with Ps 106.32-33; the note ('Moses penalised at Meribah') states a theme only. The verbal link (מֵי מְרִיבָה) is carried by the Num 20.13 link."
+  },
+  {
+   "op": "set",
+   "id": "Ps.106.40a",
+   "field": "claim",
+   "value": "The psalmist recounts that YHWH's anger burned against his people and he abhorred his inheritance, gave them into the hand of nations whose haters ruled and whose enemies oppressed them, and that though he delivered them many times they rebelled in their counsel and sank low in their iniquity.",
+   "reason": "The claim omitted וַיְתָעֵב אֶת־נַחֲלָתוֹ ('he abhorred his inheritance', 106.40), an explicit statement of the text."
+  },
+  {
+   "op": "set",
+   "id": "Ps.106.40a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as recounted by the psalmist)",
+     "of": "his people, his inheritance",
+     "ref": "Ps.106.40",
+     "note": "וַיְתָעֵב אֶת־נַחֲלָתוֹ (he abhorred his inheritance)"
+    },
+    {
+     "evaluator": "psalmist",
+     "of": "Israel",
+     "ref": "Ps.106.43",
+     "note": "they rebelled in their counsel (יַמְרוּ בַעֲצָתָם) and sank low in their iniquity (בַּעֲוֺנָם)"
+    }
+   ],
+   "reason": "The text states YHWH's verdict on his people (106.40) and the psalmist's on their conduct (106.43), but evaluations was empty."
+  },
+  {
+   "op": "set",
+   "id": "Ps.106.44a",
+   "field": "purposes",
+   "value": [],
+   "reason": "בְּשָׁמְעוֹ אֶת־רִנָּתָם is a temporal infinitive clause ('when he heard their cry'), not a causal clause; the purposes field records purpose and cause only, so the item is removed."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.107.10a",
+   "finding": "עֶלְיוֹן ('Most High', 107.11) has no priority entry.",
+   "reason": "עֶלְיוֹן is a divine title used without comparison in 107.11; the ranking rule excludes divine titles unless the text itself compares, so no priority is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Ps.107.39a",
+   "field": "claim",
+   "value": "The psalmist declares that they are diminished and bowed down through oppression, evil and sorrow; that YHWH pours contempt on nobles and makes them wander in a trackless waste, while he lifts the needy out of affliction and makes their families like a flock; that the upright see and rejoice and all injustice shuts its mouth; and he calls whoever is wise to keep these things and consider YHWH's loyal loves.",
+   "reason": "The claim omitted 107.39 (they are diminished and bowed down) and 107.41b (families made like a flock), both stated in the range."
+  },
+  {
+   "op": "set",
+   "id": "Ps.108.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "עַל in 'be exalted above the heavens' is spatial; the verse uses no comparative or superlative wording, so the recorded ranking 'above heaven and earth' was a hierarchy the text does not state."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.108.6a",
+   "ref": "Ps.60.7",
+   "note": "לְמַעַן יֵחָלְצוּן יְדִידֶיךָ הוֹשִׁיעָה יְמִינְךָ; Ps 60.7 has the ketiv ועננו where Ps 108.7 reads וַעֲנֵנִי",
+   "reason": "The note quoted וַעֲנֵנִי as if it stood in Ps 60.7, which prints the ketiv ועננו; the note now quotes the shared wording and states the difference."
+  },
+  {
+   "op": "set",
+   "id": "Ps.108.8a",
+   "field": "ambiguity",
+   "value": "בְּקָדְשׁוֹ may mean 'in his holiness' or 'in his sanctuary'. The first-person declarations of 108.8b-10 are typed as God's speech after the formula אֱלֹהִים דִּבֶּר בְּקָדְשׁוֹ; the verbs could also be read as the psalmist's own words (JPS 'God spoke in His holiness, that I would exult').",
+   "reason": "The assignment of the first-person lines to God is the natural reading after the speech formula, but the alternative that the psalmist speaks them was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Ps.110.1b",
+   "field": "purposes",
+   "value": [],
+   "reason": "עַד־אָשִׁית is a temporal clause ('until I set'), not a purpose clause; the purposes field records purpose and cause only, so the item is removed."
+  },
+  {
+   "op": "set",
+   "id": "Ps.110.2a",
+   "field": "form",
+   "value": {
+    "label": "royal psalm",
+    "criterion": "second-person address to the one called 'my lord', with YHWH in the third person and an imperative (רְדֵה)"
+   },
+   "reason": "The criterion cited the oracle formula נְאֻם יְהוָה, which stands in 110.1, not in 110.2-3; these verses address the king with YHWH in the third person."
+  },
+  {
+   "op": "set",
+   "id": "Ps.110.5a",
+   "field": "form",
+   "value": {
+    "label": "royal psalm",
+    "criterion": "third-person description of the Lord (אֲדֹנָי) at the addressee's right hand shattering kings and judging nations"
+   },
+   "reason": "The criterion cited the oracle formula נְאֻם יְהוָה and first-person divine speech, neither of which stands in 110.5-7."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.111.1a",
+   "ref": "Ps.112.4",
+   "note": "חַנּוּן וְרַחוּם recurs in Ps 112.4",
+   "reason": "The note said צִדְקָתוֹ עֹמֶדֶת לָעַד recurs in Ps 112.4; that phrase stands in Ps 112.3 and 112.9, not 112.4. Only חַנּוּן וְרַחוּם stands in the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "Ps.111.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית ('beginning') is a sequence word; the verse sets the fear of YHWH at the beginning of wisdom without comparative wording, so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Ps.114.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX joining of Ps 114 and Ps 115 into one psalm (LXX Ps 113) is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is recorded without the flag that marks it as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Ps.115.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX joining of Ps 114 and Ps 115 into one psalm (LXX Ps 113) is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is recorded without the flag that marks it as unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.115.4a",
+   "ref": "Ps.135.15",
+   "note": "near-verbatim: עֲצַבֵּי הַגּוֹיִם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם (Ps 115.4 עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם); the parallel list continues to Ps 135.18",
+   "reason": "The note quoted כְּמוֹהֶם יִהְיוּ עֹשֵׂיהֶם as standing in Ps 135.15; those words stand in Ps 135.18. The note now quotes only the wording of 135.15."
+  },
+  {
+   "op": "set",
+   "id": "Ps.118.28a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ",
+     "gloss": "for he is good, for his kindness is forever",
+     "class": "causal",
+     "who": "the psalmist, grounding the call to thanks"
+    }
+   ],
+   "reason": "The כִּי clauses of the hodu formula in 118.29 ground the call to thanks; the same formula is recorded as causal in 106.1a, 107.1a and 118.1a."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.106.48",
+   "finding": "English line ends with the heading 'BOOK V'; Ps 119.1/9/17 English lines begin with the acrostic headings 'ALEPH.', 'BETH.', 'GIMEL.'.",
+   "reason": "The headings come from the JPS source edition; English display corrections (settext) are confined to deuterocanonical typing slips, so the line is left as printed and the point is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.116.7",
+   "finding": "Pronoun capitalisation in Ps 116.7, 116.8 and 116.17 is wrong.",
+   "reason": "The capitalisation matches the JPS source text (matrix/src/jps.tsv); settext is confined to deuterocanonical typing slips, so the source wording is left unchanged."
+  }
+ ],
+ "unitemised": []
+}

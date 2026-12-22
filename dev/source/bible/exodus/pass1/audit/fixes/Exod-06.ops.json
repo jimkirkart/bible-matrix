@@ -1,0 +1,122 @@
+{
+ "unit": "Exod-06",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Exod.33.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְנִפְלֵינוּ … מִכָּל־הָעָם uses a separative מִן ('distinguished from all the people'); it is not comparative wording, and the note itself says only that Israel is set apart."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.33.18a",
+   "ref": "Exod.3.14",
+   "reason": "Exod 33:19 (וְחַנֹּתִי אֶת־אֲשֶׁר אָחֹן) and Exod 3:14 (אֶהְיֶה אֲשֶׁר אֶהְיֶה) share a grammatical construction (X אֲשֶׁר X) but no word; a shared construction is not shared wording."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.34.1a",
+   "ref": "Exod.19.13",
+   "reason": "The quoted words אִם־בְּהֵמָה … לֹא יִחְיֶה do not stand in Exod 34:1-3, which has וְאִישׁ לֹא־יַעֲלֶה … גַּם־הַצֹּאן וְהַבָּקָר אַל־יִרְעוּ; the passages share no wording, and the link rested on the theme of restricted approach."
+  },
+  {
+   "op": "set",
+   "id": "Exod.34.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "the people",
+     "ref": "Exod.34.9",
+     "note": "Moses calls Israel a stiff-necked people (כִּי עַם־קְשֵׁה־עֹרֶף הוּא)."
+    }
+   ],
+   "reason": "Moses' explicit characterisation of the people stands in the excerpt and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.34.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "נִפְלָאֹת אֲשֶׁר לֹא־נִבְרְאוּ בְכָל־הָאָרֶץ states that the wonders are unprecedented; it uses no comparative or superlative wording and sets them over nothing named, so the note's 'set above' imposed a ranking."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.34.15a",
+   "ref": "Num.25.2",
+   "type": "callback",
+   "reason": "The wording is genuinely shared, but Num 25 does not present the events as the fulfilment of Exod 34:15; the link is a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.34.15a",
+   "ref": "Num.25.2",
+   "note": "shared root: וְזָבְחוּ לֵאלֹהֵיהֶם וְקָרָא לְךָ וְאָכַלְתָּ מִזִּבְחוֹ (Exod 34:15) / וַתִּקְרֶאןָ לָעָם לְזִבְחֵי אֱלֹהֵיהֶן וַיֹּאכַל הָעָם (Num 25:2)",
+   "reason": "The note quoted only the target and paraphrased the source; it now quotes the forms of both, which share the roots קרא, זבח and אכל with 'their gods'."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.35.2a",
+   "finding": "Exod.35.2a: שַׁבַּת שַׁבָּתוֹן (a formal gradation the brief names as its example) has no priority entry, whereas קֹדֶשׁ קָדָשִׁים in Exod.40.9a is recorded; inconsistent treatment.",
+   "reason": "Under the governing rules a ranking requires comparative or superlative wording or an explicit setting of one thing over another, and intensifiers are excluded; שַׁבַּת שַׁבָּתוֹן intensifies the sabbath and compares it with nothing. קֹדֶשׁ קָדָשִׁים in 40.9a is retained as a superlative construct of the 'X of Xs' type, which שַׁבַּת שַׁבָּתוֹן is not, so the two entries are treated consistently with the rule."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.39.32a",
+   "ref": "Gen.2.1",
+   "note": "shared root: וַיְכֻלּוּ הַשָּׁמַיִם וְהָאָרֶץ (Gen 2:1) / וַתֵּכֶל כָּל־עֲבֹדַת מִשְׁכַּן אֹהֶל מוֹעֵד (Exod 39:32)",
+   "reason": "The note named the root כלה in lexical form; it now quotes the actual forms in both verses and states that the link rests on the shared root."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.39.32a",
+   "ref": "Gen.2.1",
+   "type": "callback",
+   "reason": "The two verses share a root, not repeated wording; with the companion links of 39.42a to Gen 1:31 and 2:3 the completion notice is a callback, not a repetition."
+  },
+  {
+   "op": "set",
+   "id": "Exod.39.42a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "the sons of Israel",
+     "ref": "Exod.39.43",
+     "note": "Moses sees all the work and finds it done as YHWH commanded (וְהִנֵּה עָשׂוּ אֹתָהּ כַּאֲשֶׁר צִוָּה יְהוָה כֵּן עָשׂוּ), and blesses them."
+    }
+   ],
+   "reason": "Moses' inspection and approval of the work is an explicit verdict on the workers and was not recorded in the evaluations."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.40.34a",
+   "ref": "1Kgs.8.10",
+   "note": "וְהֶעָנָן מָלֵא אֶת־בֵּית יְהוָה (1Kgs 8:10) / וַיְכַס הֶעָנָן … וּכְבוֹד יְהוָה מָלֵא אֶת־הַמִּשְׁכָּן (Exod 40:34)",
+   "reason": "The note quoted כִּי־מָלֵא כְבוֹד־יְהוָה אֶת־בֵּית יְהוָה, which stands in 1 Kgs 8:11, not 8:10; it now quotes the wording of 8:10, which shares הֶעָנָן and the verb מלא with Exod 40:34."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.40.34a",
+   "ref": "Exod.25.8",
+   "type": "callback",
+   "reason": "The link rests on the shared root שׁכן and the text marks no fulfilment; it is a callback."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.40.34a",
+   "ref": "Exod.29.43",
+   "type": "callback",
+   "reason": "The link rests on the shared root כבד and the text marks no fulfilment; it is a callback."
+  },
+  {
+   "op": "set",
+   "id": "Exod.40.34a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag explained that the fulfilment links to 25.8 and 29.43 rested only on shared roots; with those links retyped as callbacks, nothing uncertain remains."
+  }
+ ],
+ "unitemised": []
+}

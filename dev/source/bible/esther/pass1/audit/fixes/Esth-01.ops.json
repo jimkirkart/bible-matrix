@@ -1,0 +1,193 @@
+{
+ "unit": "Esth-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Esth.3.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "שֹׁוֶה ('be worth, be fitting') states a valuation without comparative or superlative wording; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Esth.5.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "שֹׁוֶה ('be worth, be fitting') states a valuation without comparative or superlative wording; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Esth.7.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֵין הַצָּר שֹׁוֶה states a valuation without comparative wording, and the note added 'in contrast to destruction' on a verse the entry flags as difficult; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Esth.9.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "הוֹלֵךְ וְגָדוֹל describes progressive growth and גָּדוֹל מָרְדֳּכַי states greatness; neither compares one thing with another."
+  },
+  {
+   "op": "set",
+   "id": "Esth.10.3a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "מִשְׁנֶה לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ",
+    "note": "Precedence stated by the text: Mordecai is second (מִשְׁנֶה) to king Ahasuerus."
+   },
+   "reason": "The ranking also covered גָּדוֹל לַיְּהוּדִים, which states greatness without comparison, and the note added 'above all other officials', which the text does not state."
+  },
+  {
+   "op": "rmlink",
+   "id": "Esth.8.7a",
+   "ref": "Esth.1.19",
+   "reason": "Esth 1.19 (וְלֹא יַעֲבוֹר) and 8.8 (אֵין לְהָשִׁיב) share no wording; the link rests on the theme of irrevocable law and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Esth.8.7a",
+   "field": "claim",
+   "value": "The king tells Esther and Mordecai that he has given Haman's house to Esther and that they hanged Haman on the tree because he laid his hand on the Jews, and authorizes them to write concerning the Jews as they see fit in the king's name and seal it with his ring, explaining that a writing in the king's name sealed with his ring cannot be revoked.",
+   "reason": "The claim said the king hanged Haman, but 8.7 has the third plural תָּלוּ ('they hanged')."
+  },
+  {
+   "op": "rmlink",
+   "id": "Esth.9.29a",
+   "ref": "Esth.4.16",
+   "reason": "The link rests only on the root צום (9.31 הַצֹּמוֹת, 4.16 וְצוּמוּ / אָצוּם); זְעָקָה stands in 4.1, not 4.16, and reading the fasts of 9.31 as the fast of 4.16 is an inference the text does not draw."
+  },
+  {
+   "op": "set",
+   "id": "Esth.2.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The claim is written as the narrator's report and the range is mainly narrative, with the attendants' proposal (2.2-4) reported within it; the speaker is typed narrator, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.2.1a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the corrected narrator typing, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.3.10a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The claim is written as the narrator's report and the range is mainly narrative, with the king's words to Haman (3.11) reported within it; the speaker is typed narrator, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.3.10a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the corrected narrator typing, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.8.3a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The claim is written as the narrator's report and the range is mainly narrative, with Esther's petition (8.5-6) reported within it; the speaker is typed narrator, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.8.3a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the corrected narrator typing, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.9.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The claim is written as the narrator's report and the range is mainly narrative, with the exchange between the king and Esther (9.12-13) reported within it; the speaker is typed narrator, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.9.11a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the corrected narrator typing, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.6.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The claim is written as the narrator's report and the range is mainly narrative, with the words of Haman's wise men and Zeresh (6.13) reported within it; the speaker is typed narrator, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.6.12a",
+   "field": "addressee",
+   "value": "readers",
+   "reason": "The addressee follows the corrected narrator typing, as in the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "Esth.6.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Haman's wise men and Zeresh",
+     "of": "Haman",
+     "ref": "Esth.6.13",
+     "note": "he will surely fall before Mordecai"
+    },
+    {
+     "evaluator": "Haman's wise men and Zeresh",
+     "of": "Mordecai",
+     "ref": "Esth.6.13",
+     "note": "if he is of the seed of the Jews, Haman will not prevail against him (conditional)"
+    }
+   ],
+   "reason": "The evaluation generalized to 'the Jews' a conditional said about Mordecai only (אִם מִזֶּרַע הַיְּהוּדִים מָרְדֳּכַי)."
+  },
+  {
+   "op": "set",
+   "id": "Esth.3.7a",
+   "field": "claim",
+   "value": "The narrator states that in Nisan of the king's twelfth year pur, that is the lot, was cast before Haman from day to day and from month to month, to the twelfth month, that is Adar; the outcome of the lot is not stated.",
+   "reason": "The claim said the lot fell on Adar, but the MT does not state the outcome; the entry's own divergence note calls the clause elliptical."
+  },
+  {
+   "op": "nochange",
+   "id": "Esth.2.12",
+   "finding": "The English reads 'six month with sweet odours' for 'months'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 2:12); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Esth.8.15",
+   "finding": "The English reads 'a rob of fine linen' for 'robe'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 8:15); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

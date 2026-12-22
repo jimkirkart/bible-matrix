@@ -1,0 +1,5876 @@
+[
+ {
+  "id": "Jub.23.1a",
+  "ref": "Jub.23.1",
+  "end": "Jub.23.7",
+  "heb": "he blessed the God of gods, and he covered his face and stretched out his feet and slept the sleep of eternity, and was gathered to his fathers. … buried him in the double cave, near Sarah his wife, and they wept for him forty days",
+  "gloss": "",
+  "claim": "The narrator states that Abraham, after blessing the God of gods, died with Jacob lying in his bosom; Jacob found him dead and told Rebecca and Isaac, and Isaac and Ishmael buried him in the double cave beside Sarah and wept forty days.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "death",
+   "burial",
+   "mourning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "sleep of eternity",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "double cave",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Abraham's house (Hebron region), the night of Abraham's death, continuing the deathbed scene with Jacob",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the God of gods",
+   "note": "God is named as above the gods (superlative title)."
+  },
+  "links": [
+   {
+    "ref": "Gen.25.8",
+    "type": "back_reference",
+    "note": "retells Abraham's death: 'gathered to his fathers' / Gen 'gathered to his people'"
+   },
+   {
+    "ref": "Gen.25.9",
+    "type": "back_reference",
+    "note": "retells the burial by Isaac and Ishmael in the cave (Machpelah, here 'double cave') with Sarah"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Machpelah / Haram el-Khalil tomb tradition at Hebron",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.8a",
+  "ref": "Jub.23.8",
+  "end": "Jub.23.10",
+  "heb": "he lived three jubilees and four weeks of years, one hundred and seventy-five years … after the Flood they began to grow less than nineteen jubilees, and to decrease in jubilees, and to grow old quickly, and to be full of their days by reason of manifold tribulation and the wickedness of their ways … Abraham was perfect in all his deeds with the Lord",
+  "gloss": "",
+  "claim": "The narrator states that Abraham lived 175 years, that before the Flood lifespans were nineteen jubilees and afterwards shortened because of tribulation and wicked ways, and that Abraham, though perfect with the Lord, did not reach four jubilees because of the wickedness (of his time).",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Abraham",
+    "ref": "Jub.23.10",
+    "note": "perfect in all his deeds with the Lord, well-pleasing in righteousness all his days"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "lifespan",
+   "flood",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "jubilee",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "perfect",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Comment on Abraham's age at death",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "by reason of manifold tribulation and the wickedness of their ways",
+    "gloss": "",
+    "class": "causal",
+    "who": "narrator's explanation of shortened lives"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "began to grow less than nineteen jubilees",
+   "note": "Post-Flood lifespans are less than those of the forefathers."
+  },
+  "links": [
+   {
+    "ref": "Gen.25.7",
+    "type": "back_reference",
+    "note": "Abraham's years: 'one hundred and seventy-five years' (Gen 25:7 'an hundred threescore and fifteen years')"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "23.9 excepts Abraham from the decline, while 23.10 says his life was shortened 'by reason of the wickedness'; whose wickedness is left open.",
+  "flag": null
+ },
+ {
+  "id": "Jub.23.11a",
+  "ref": "Jub.23.11",
+  "end": "Jub.23.13",
+  "heb": "all the generations which shall arise from this time until the day of the great judgment shall grow old quickly … the greater part of his days are pain and sorrow and tribulation … calamity follows on calamity",
+  "gloss": "",
+  "claim": "The narrator declares that all generations until the great judgment will age quickly, lose their knowledge, and that a man living a jubilee and a half will be said to have lived long amid continual calamities.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "lifespan",
+   "old age",
+   "calamity",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "great judgment",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "grow old",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future-tense 'shall' statements about coming generations, with a quoted future saying"
+  },
+  "setting": "Forecast attached to Abraham's death",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the greater part of his days are pain and sorrow",
+   "note": "most of a long life is pain."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR/printing fault in 23.11 ('old age Land all their know- ledge'): 'Land' read as 'and'."
+  }
+ },
+ {
+  "id": "Jub.23.14a",
+  "ref": "Jub.23.14",
+  "end": "Jub.23.15",
+  "heb": "an evil generation, which transgresses on the earth … The days of the forefathers were many (even), unto a thousand years, and were good; but behold, the days of our life, if a man has lived many, are three score years and ten, and, if he is strong, four score years",
+  "gloss": "",
+  "claim": "The narrator declares that these ills will come on an evil generation marked by uncleanness and fornication, which will say that the forefathers lived up to a thousand good years whereas they live seventy or eighty evil years.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the evil generation",
+    "ref": "Jub.23.14",
+    "note": "their works are uncleanness, fornication, pollution and abominations"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "generation",
+   "lifespan",
+   "fornication"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "evil generation",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "uncleanness",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' with quoted future speech"
+  },
+  "setting": "Forecast of an evil generation",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "The days of the forefathers were many (even), unto a thousand years, and were good",
+   "note": "forefathers' long good days set above present short evil days."
+  },
+  "links": [
+   {
+    "ref": "Ps.90.10",
+    "type": "callback",
+    "note": "'three score years and ten, and, if he is strong, four score years' echoes Ps 90:10"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.16a",
+  "ref": "Jub.23.16",
+  "end": "Jub.23.17",
+  "heb": "the sons shall convict their fathers and their elders of sin and unrighteousness, and of the words of their mouth and the great wickednesses which they perpetrate, and concerning their forsaking the covenant which the Lord made between them and Him … For all have done evil, and every mouth speaks iniquity",
+  "gloss": "",
+  "claim": "The narrator declares that in that generation sons will convict fathers and elders of sin and of forsaking the covenant to keep all the Lord's commandments, for all have done evil.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "the sons (future)",
+    "of": "their fathers and elders",
+    "ref": "Jub.23.16",
+    "note": "convicted of sin, unrighteousness, wickedness, forsaking the covenant"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "all of that generation",
+    "ref": "Jub.23.17",
+    "note": "all have done evil; ways are pollution and destruction"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "covenant",
+   "commandment",
+   "sin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "covenant",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "commandments",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' statements"
+  },
+  "setting": "Forecast of the evil generation",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.5.32",
+    "type": "formula",
+    "note": "'without departing either to the right hand or the left' = 'ye shall not turn aside to the right hand or to the left'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.18a",
+  "ref": "Jub.23.18",
+  "end": "Jub.23.18",
+  "heb": "the earth shall be destroyed on account of all their works, and there shall be no seed of the vine, and no oil; for their works are altogether faithless, and they shall all perish together, beasts and cattle and birds, and all the fish of the sea, on account of the children of men.",
+  "gloss": "",
+  "claim": "The narrator declares that the earth will be destroyed because of their works: no vine or oil, and beasts, birds and fish will perish because of humans.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "humanity"
+  ],
+  "topics": [
+   "earth",
+   "animal",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "destroyed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "works",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' statement"
+  },
+  "setting": "Forecast of the evil generation",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "on account of all their works",
+    "gloss": "",
+    "class": "causal",
+    "who": "why the earth is destroyed"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.19a",
+  "ref": "Jub.23.19",
+  "end": "Jub.23.21",
+  "heb": "they shall strive one with another, the young with the old, and the old with the young, the poor with the rich, the lowly with the great, and the beggar with the prince, on account of the law and the covenant; for they have forgotten commandment, and covenant, and feasts, and months, and Sabbaths, and jubilees … they shall defile the holy of holies",
+  "gloss": "",
+  "claim": "The narrator declares that people will strive with one another over the law and covenant, since they have forgotten commandments, feasts, months, sabbaths and jubilees; there will be bloodshed, and those who escape will turn to deceit and wealth, name the great name falsely, and defile the holy of holies.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "those who escape",
+    "ref": "Jub.23.21",
+    "note": "exalt themselves to deceit and wealth; name the great name not in truth"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "strife",
+   "sabbath",
+   "calendar",
+   "temple"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "law",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Sabbaths",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "holy of holies",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' statements"
+  },
+  "setting": "Forecast of the evil generation",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "on account of the law and the covenant",
+    "gloss": "",
+    "class": "causal",
+    "who": "cause of the strife"
+   },
+   {
+    "marker": "other",
+    "heb": "that they may each take all that is his neighbour's",
+    "gloss": "",
+    "class": "purpose",
+    "who": "those who escape"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the holy of holies",
+   "note": "superlative designation of the most holy place."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.22a",
+  "ref": "Jub.23.22",
+  "end": "Jub.23.25",
+  "heb": "a great punishment shall befall the deeds of this generation from the Lord … He will wake up against them the sinners of the Gentiles, who have neither mercy nor compassion, and who shall respect the person of none, neither old nor young, nor any one, for they are more wicked and strong to do evil than all the children of men … But none shall be saved.",
+  "gloss": "",
+  "claim": "The narrator declares that the Lord will punish this generation for its deeds, giving it to sword and captivity and rousing merciless Gentile sinners against Israel; they will cry to be saved but none will be saved, and children will look old.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the sinners of the Gentiles",
+    "ref": "Jub.23.23",
+    "note": "without mercy or compassion; more wicked than all men"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "punishment",
+   "gentile",
+   "captivity",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "punishment",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Gentiles",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall/will' statements"
+  },
+  "setting": "Forecast of the evil generation",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "the deeds of this generation",
+    "gloss": "",
+    "class": "causal",
+    "who": "the Lord's (reason for punishment)"
+   },
+   {
+    "marker": "other",
+    "heb": "that they may be saved from the hand of the sinners",
+    "gloss": "",
+    "class": "content",
+    "who": "the people's prayer"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "more wicked and strong to do evil than all the children of men",
+   "note": "the Gentile sinners exceed all humans in wickedness."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.26a",
+  "ref": "Jub.23.26",
+  "end": "Jub.23.28",
+  "heb": "the children shall begin to study the laws … their days draw nigh to one thousand years. And to a greater number of years than (before) was the number of the days",
+  "gloss": "",
+  "claim": "The narrator declares that the children will begin to study the laws and return to righteousness, and then days will increase until near a thousand years, with none old or unsatisfied.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "law",
+   "lifespan",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "study",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "laws",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' statements"
+  },
+  "setting": "Forecast of restoration",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "to a greater number of years than (before)",
+   "note": "future lifespans greater than before."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "'(before)' in 23.27 and '(as)' in 23.28 are Charles's insertions; the comparison depends on them."
+  }
+ },
+ {
+  "id": "Jub.23.29a",
+  "ref": "Jub.23.29",
+  "end": "Jub.23.31",
+  "heb": "there shall be no Satan nor any evil destroyer … the Lord will heal His servants … their bones shall rest in the earth, and their spirits shall have much joy, and they shall know that it is the Lord who executes judgment, and shows mercy to hundreds and thousands and to all that love Him",
+  "gloss": "",
+  "claim": "The narrator declares that then there will be no Satan or destroyer; the Lord will heal His servants, the righteous will see judgment on their enemies, their bones will rest in the earth while their spirits rejoice, and they will know the Lord judges and shows mercy to those who love Him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "peace",
+   "healing",
+   "satan",
+   "spirit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Satan",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heal",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "spirits",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prediction",
+   "criterion": "future 'shall' statements"
+  },
+  "setting": "Forecast of restoration",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.20.6",
+    "type": "callback",
+    "note": "'shows mercy to ... thousands and to all that love Him' / 'shewing mercy unto thousands of them that love me'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.23.32a",
+  "ref": "Jub.23.32",
+  "end": "Jub.23.32",
+  "heb": "And do thou, Moses, write down these words; for thus are they written, and they record (them) on the heavenly tablets for a testimony for the generations for ever.",
+  "gloss": "",
+  "claim": "The narrating angel tells Moses to write these words, for they are written on the heavenly tablets as a testimony for all generations.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "writing",
+   "heavenly tablets",
+   "testimony"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "write",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "command",
+   "criterion": "second-person imperative to Moses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses on Sinai what is on the heavenly tablets",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for thus are they written",
+    "gloss": "",
+    "class": "causal",
+    "who": "reason Moses must write"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Speaker identified from the book's frame (narrating angel); not named in this verse.",
+  "flag": null
+ },
+ {
+  "id": "Jub.24.1a",
+  "ref": "Jub.24.1",
+  "end": "Jub.24.2",
+  "heb": "the Lord blessed Isaac his son, and he arose from Hebron and went and dwelt at the Well of the Vision … a famine began in the land, besides the first famine, which had been in the days of Abraham",
+  "gloss": "",
+  "claim": "The narrator states that after Abraham's death the Lord blessed Isaac, who moved from Hebron to the Well of the Vision, and that a famine began, besides the first famine in Abraham's days.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "blessing",
+   "famine",
+   "chronology"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "blessed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "famine",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "After Abraham's death; dated by jubilee chronology",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.25.11",
+    "type": "back_reference",
+    "note": "'God blessed Isaac his son' and dwelling at the well (Lahai-roi)"
+   },
+   {
+    "ref": "Gen.26.1",
+    "type": "back_reference",
+    "note": "'besides the first famine ... in the days of Abraham'"
+   }
+  ],
+  "divergence": "'[2073 A.M.]' in 24.1 is Charles's editorial date, not the text.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.24.3a",
+  "ref": "Jub.24.3",
+  "end": "Jub.24.7",
+  "heb": "Sell to me thy primogeniture … Esau despised his birthright; for this reason was Esau's name called Edom … Jacob became the elder, and Esau was brought down from his dignity.",
+  "gloss": "",
+  "claim": "The narrator states that Jacob bought Esau's birthright for bread and lentil pottage under oath, that Esau despised it, that he was therefore called Edom, and that Jacob became the elder.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Esau",
+    "ref": "Jub.24.6",
+    "note": "Esau despised his birthright"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "birthright",
+   "oath",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "birthright",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Edom",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Famine time; Jacob and Esau",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "on account of the red pottage",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of the name Edom"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "Jacob became the elder, and Esau was brought down from his dignity",
+   "note": "Jacob placed above Esau in rank."
+  },
+  "links": [
+   {
+    "ref": "Gen.25.30",
+    "type": "back_reference",
+    "note": "'red pottage' / name Edom"
+   },
+   {
+    "ref": "Gen.25.34",
+    "type": "back_reference",
+    "note": "'Esau despised his birthright'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.24.8a",
+  "ref": "Jub.24.8",
+  "end": "Jub.24.11",
+  "heb": "Go not down into Egypt … I will establish My oath which I sware unto Abraham thy father … because thy father obeyed My voice, and kept My charge and My commandments",
+  "gloss": "",
+  "claim": "The Lord tells Isaac, on his way toward Egypt and at Gerar, not to go down to Egypt but to sojourn in the land; He will give it to his seed, confirm the oath to Abraham, and bless the nations in his seed because Abraham obeyed His voice and kept His commandments.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": null
+  },
+  "addressee": "Isaac",
+  "evaluations": [
+   {
+    "evaluator": "God",
+    "of": "Abraham",
+    "ref": "Jub.24.11",
+    "note": "obeyed My voice and kept My charge, commandments, laws, ordinances and covenant"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "promise",
+   "land",
+   "oath",
+   "obedience"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "oath",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "seed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "obeyed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "theophany speech",
+   "criterion": "'the Lord appeared ... and said' with divine first-person promise"
+  },
+  "setting": "Famine; Isaac at Gerar with Abimelech",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because thy father obeyed My voice",
+    "gloss": "",
+    "class": "causal",
+    "who": "God's (reason for blessing)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.2",
+    "type": "back_reference",
+    "note": "'Go not down into Egypt; dwell in the land that I shall tell thee of'"
+   },
+   {
+    "ref": "Gen.26.5",
+    "type": "back_reference",
+    "note": "'because ... Abraham obeyed my voice, and kept my charge, my commandments'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.24.12a",
+  "ref": "Jub.24.12",
+  "end": "Jub.24.17",
+  "heb": "he dwelt in Gelar three weeks of years … Isaac became exceedingly great, and the Philistines envied him … Go from us, for thou art much mightier than we",
+  "gloss": "",
+  "claim": "The narrator states that Isaac dwelt in Gerar three weeks of years under Abimelech's protection, prospered greatly, was envied by the Philistines, who had stopped Abraham's wells, and was sent away as mightier than they.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "Abimelech",
+    "of": "Isaac",
+    "ref": "Jub.24.17",
+    "note": "much mightier than we"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "wealth",
+   "well",
+   "envy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Philistines",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "wells",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Gerar among the Philistines",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "thou art much mightier than we",
+   "note": "Isaac stronger than the Philistines."
+  },
+  "links": [
+   {
+    "ref": "Gen.26.11",
+    "type": "back_reference",
+    "note": "Abimelech's charge: touching him means death"
+   },
+   {
+    "ref": "Gen.26.16",
+    "type": "back_reference",
+    "note": "'Go from us; for thou art much mightier than we'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Philistines at Gerar (Tel Haror / Iron Age Philistine settlement chronology)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "24.12 reads 'Gelar' for Gerar (24.8, 24.17): misprint in the file."
+  }
+ },
+ {
+  "id": "Jub.24.18a",
+  "ref": "Jub.24.18",
+  "end": "Jub.24.21",
+  "heb": "he called their names as Abraham his father had named them … Isaac called the name of the well 'Perversity', because they had been perverse with us … Now the Lord hath made room for us, and we have increased in the land.",
+  "gloss": "",
+  "claim": "The narrator states that Isaac reopened Abraham's wells with their old names and named new wells Perversity, Enmity and Room, saying the Lord had made room for them; then he went to the Well of the Oath.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "well",
+   "name",
+   "strife"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Room",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Enmity",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Valley of Gerar",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because they had been perverse with us",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of the well's name"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.18",
+    "type": "back_reference",
+    "note": "reopened wells, same names as his father"
+   },
+   {
+    "ref": "Gen.26.22",
+    "type": "back_reference",
+    "note": "'Now the LORD hath made room for us'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "'with us' (24.19) is first person inside third-person narration; unclear whether quotation of Isaac or a translation slip."
+  }
+ },
+ {
+  "id": "Jub.24.22a",
+  "ref": "Jub.24.22",
+  "end": "Jub.24.23",
+  "heb": "I am the God of Abraham thy father; fear not, for I am with thee, and shall bless thee and shall surely multiply thy seed as the sand of the earth, for the sake of Abraham my servant.",
+  "gloss": "",
+  "claim": "The Lord appears to Isaac at the new moon of the first month, identifies Himself as the God of Abraham, promises presence, blessing and many descendants for Abraham's sake; Isaac builds an altar where Abraham had built.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": null
+  },
+  "addressee": "Isaac",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "self-identification",
+   "promise",
+   "altar"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "God of Abraham",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "servant",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "theophany speech",
+   "criterion": "'the Lord appeared ... and said' with 'I am' self-identification"
+  },
+  "setting": "Well of the Oath, night of the new moon of the first month",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for the sake of Abraham my servant",
+    "gloss": "",
+    "class": "causal",
+    "who": "God's (reason for multiplying the seed)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.24",
+    "type": "back_reference",
+    "note": "'I am the God of Abraham thy father: fear not, for I am with thee ... for my servant Abraham's sake'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.24.24a",
+  "ref": "Jub.24.24",
+  "end": "Jub.24.27",
+  "heb": "did not find water … he called the name of that place the Well of the Oath; for there he had sworn to Abimelech … under constraint he had sworn to them to make peace with them",
+  "gloss": "",
+  "claim": "The narrator states that one well gave water and another did not; Isaac named the place Well of the Oath because he had sworn there to Abimelech, Ahuzzath and Phicol, and recognized that he had sworn peace under constraint.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "oath",
+   "well",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Well of the Oath",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sworn",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Well of the Oath",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for there he had sworn to Abimelech",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of the place name"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.32",
+    "type": "back_reference",
+    "note": "servants report on the well; Genesis has 'We have found water', here 'had not found water'"
+   },
+   {
+    "ref": "Gen.26.33",
+    "type": "back_reference",
+    "note": "naming Shebah / Beer-sheba"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Isaac's words 'this thing has been announced to us' (24.25) leave the link between the dry well and the oath unstated.",
+  "flag": {
+   "reason": "24.26 'Phicol the prefect Or his host': 'Or' appears to be an OCR fault for 'of'."
+  }
+ },
+ {
+  "id": "Jub.24.28a",
+  "ref": "Jub.24.28",
+  "end": "Jub.24.32",
+  "heb": "Cursed be the Philistines unto the day of wrath and indignation … though he ascend unto heaven, thence shall he be brought down, and though he make himself strong on earth, thence shall he be dragged forth, and though he hide himself amongst the nations, even from thence shall he be rooted out; and though he descend into Sheol, there also shall his condemnation be great",
+  "gloss": "",
+  "claim": "Isaac curses the Philistines to the day of wrath: may they be given into the hands of the Gentiles and the Kittim and rooted out by the righteous nation, with no remnant, name or seed, wherever they go, even Sheol.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "God / the Philistines (spoken publicly)",
+  "evaluations": [
+   {
+    "evaluator": "Isaac",
+    "of": "the Philistines",
+    "ref": "Jub.24.29",
+    "note": "enemies and foes of my children throughout their generations"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "curse",
+   "philistines",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "cursed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Kittim",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Caphtorim",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "curse",
+   "criterion": "'Cursed be' formula followed by jussives and future predictions"
+  },
+  "setting": "Well of the Oath, the day of the forced oath",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for they shall be the enemies and foes of my children",
+    "gloss": "",
+    "class": "causal",
+    "who": "Isaac's reason for the curse"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Amos.9.2",
+    "type": "callback",
+    "note": "'though he ascend unto heaven, thence shall he be brought down ... though he descend into Sheol' echoes Amos 9:2-3"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Kittim and Caphtorim (Kition/Cyprus, Caphtor); Philistine history",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.24.33a",
+  "ref": "Jub.24.33",
+  "end": "Jub.24.33",
+  "heb": "And thus is it written and engraved concerning him on the heavenly tablets, to do unto him on the day of judgment, so that he may be rooted out of the earth.",
+  "gloss": "",
+  "claim": "The narrating angel states that this is written and engraved concerning the Philistine on the heavenly tablets, to be done on the day of judgment so that he is rooted out.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "heavenly tablets",
+   "judgment",
+   "philistines"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "written",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "engraved",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrator comment",
+   "criterion": "statement on the heavenly tablets following a curse"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses on Sinai what is on the heavenly tablets",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "so that he may be rooted out of the earth",
+    "gloss": "",
+    "class": "purpose",
+    "who": "what is decreed on the tablets"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jub.24.28",
+    "type": "back_reference",
+    "note": "confirms Isaac's curse"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.25.1a",
+  "ref": "Jub.25.1",
+  "end": "Jub.25.3",
+  "heb": "do not take thee a wife of the daughters of Canaan, as Esau, thy brother, who took him two wives of the daughters of Canaan, and they have embittered my soul with all their unclean deeds: for all their deeds are fornication and lust … the Most High God will bless thee, and thy children shall be a righteous generation and a holy seed.",
+  "gloss": "",
+  "claim": "Rebecca tells Jacob not to marry a Canaanite as Esau did, whose wives grieve her with unclean deeds, but to marry from her father's house, and the Most High God will bless him with a holy seed.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebecca",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [
+   {
+    "evaluator": "Rebecca",
+    "of": "Esau's Canaanite wives",
+    "ref": "Jub.25.1",
+    "note": "deeds are fornication and lust, no righteousness, evil"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "marriage",
+   "canaanite",
+   "seed"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "daughters of Canaan",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "holy seed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "instruction speech",
+   "criterion": "direct speech with prohibitions and imperatives"
+  },
+  "setting": "Second year of the week; Rebecca's house",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the Most High God",
+   "note": "God called highest."
+  },
+  "links": [
+   {
+    "ref": "Gen.26.35",
+    "type": "callback",
+    "note": "Esau's wives 'embittered my soul' / 'a grief of mind unto Isaac and to Rebekah'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.25.4a",
+  "ref": "Jub.25.4",
+  "end": "Jub.25.10",
+  "heb": "I neither know nor have I touched any woman … I remember, mother, the words of Abraham, our father, for he commanded me not to take a wife of the daughters of Canaan … I will not act wickedly as my brother has done.",
+  "gloss": "",
+  "claim": "Jacob answers that at sixty-three he has touched no woman, remembers Abraham's command not to marry a Canaanite, has long resisted Esau's urging, and swears never to marry from Canaan's seed.",
+  "speaker": {
+   "type": "human",
+   "name": "Jacob",
+   "mediator": null
+  },
+  "addressee": "Rebecca",
+  "evaluations": [
+   {
+    "evaluator": "Jacob",
+    "of": "Esau",
+    "ref": "Jub.25.9",
+    "note": "has acted wickedly in marrying Canaanites"
+   },
+   {
+    "evaluator": "Jacob",
+    "of": "himself",
+    "ref": "Jub.25.7",
+    "note": "guarded himself against sinning all his days"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "marriage",
+   "chastity",
+   "oath"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "swear",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "daughters of Canaan",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech",
+   "criterion": "first-person reply with oath"
+  },
+  "setting": "Same conversation",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for this reason I have guarded myself in my spirit against sinning",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob's"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jub.22.20",
+    "type": "back_reference",
+    "note": "'the words of Abraham ... commanded me not to take a wife of the daughters of Canaan' refers to Abraham's charge to Jacob"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.25.11a",
+  "ref": "Jub.25.11",
+  "end": "Jub.25.13",
+  "heb": "blessed the Most High God, who had created the heaven and the earth … who has given me Jacob as a pure son and a holy seed … that I may bless him.",
+  "gloss": "",
+  "claim": "Rebecca blesses the Most High God, creator of heaven and earth, for giving her Jacob as a pure son and holy seed, and asks the Lord to put the blessing of righteousness in her mouth.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebecca",
+   "mediator": null
+  },
+  "addressee": "God",
+  "evaluations": [
+   {
+    "evaluator": "Rebecca",
+    "of": "Jacob",
+    "ref": "Jub.25.12",
+    "note": "a pure son and a holy seed"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "blessing",
+   "creation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Most High",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "holy seed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prayer of praise",
+   "criterion": "gestures of prayer and second-person address to God"
+  },
+  "setting": "Same occasion",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that I may bless him",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Rebecca"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the Most High God",
+   "note": "God called highest."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.25.14a",
+  "ref": "Jub.25.14",
+  "end": "Jub.25.18",
+  "heb": "when the spirit of righteousness descended into her mouth … may He bless thee beyond all the generations of men … their numbers be more than the sand of the sea … as He said He would give it to Abraham",
+  "gloss": "",
+  "claim": "The narrator states that the spirit of righteousness descended into Rebecca's mouth; she blesses Jacob that God give him righteousness, many sons and countless seed, and the land promised to Abraham.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebecca",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "blessing",
+   "seed",
+   "land",
+   "spirit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "spirit of righteousness",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "seed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "blessing",
+   "criterion": "jussive 'may He ...' series introduced by hands laid on the head"
+  },
+  "setting": "Same occasion; hands on Jacob's head",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "beyond all the generations of men",
+   "note": "Jacob blessed above all generations; seed 'more than the sand of the sea'."
+  },
+  "links": [
+   {
+    "ref": "Gen.22.17",
+    "type": "callback",
+    "note": "seed as stars of heaven and sand of the sea"
+   },
+   {
+    "ref": "Gen.13.15",
+    "type": "back_reference",
+    "note": "'as He said He would give it to Abraham and to his seed'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.25.19a",
+  "ref": "Jub.25.19",
+  "end": "Jub.25.23",
+  "heb": "by them may His sanctuary be built unto all the ages … Blessed be he that blesseth thee, and all flesh that curseth thee falsely, may it be cursed.",
+  "gloss": "",
+  "claim": "Rebecca continues: may his seed be perfect and have peace on the great day of peace, may the Most High be their God and His sanctuary be built by them; blessed be who blesses him and cursed who curses him.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebecca",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "blessing",
+   "sanctuary",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "sanctuary",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "blessed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "blessing",
+   "criterion": "jussive series and blessing/curse formula"
+  },
+  "setting": "Same occasion",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the Most High God",
+   "note": "God called highest."
+  },
+  "links": [
+   {
+    "ref": "Gen.27.29",
+    "type": "formula",
+    "note": "'cursed be every one that curseth thee, and blessed be he that blesseth thee'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.1a",
+  "ref": "Jub.26.1",
+  "end": "Jub.26.2",
+  "heb": "I am old, my son, and behold my eyes are dim in seeing … that I may eat, and that my soul may bless thee before I die.",
+  "gloss": "",
+  "claim": "Isaac, old and dim-sighted, tells Esau his elder son to hunt and prepare savoury meat so that he may eat and bless him before he dies.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Esau",
+  "evaluations": [],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "blessing",
+   "old age",
+   "hunting"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "savoury meat",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "bless",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech",
+   "criterion": "direct speech with imperatives"
+  },
+  "setting": "Seventh year of the week; Isaac's house",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that I may eat, and that my soul may bless thee before I die",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Isaac"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.1",
+    "type": "back_reference",
+    "note": "'I am old ... I know not the day of my death' (Gen 27:1-4)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.3a",
+  "ref": "Jub.26.3",
+  "end": "Jub.26.9",
+  "heb": "obey my voice in that which I command thee: Go to thy flock and fetch me two good kids of the goats, and I will make them savoury meat for thy father, such as he loves, and thou shalt bring (it) to thy father that he may eat and bless thee before the Lord before he die, and that thou mayst be blessed. … I shall bring upon myself a curse, and not a blessing. … Upon me be thy curse, my son, only obey my voice.",
+  "gloss": "",
+  "claim": "Rebecca, having overheard, tells Jacob to fetch two kids so she can prepare the meal and he can receive the blessing; Jacob fears detection and a curse, and Rebecca takes the curse upon herself.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebecca",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [
+   {
+    "evaluator": "Jacob",
+    "of": "himself",
+    "ref": "Jub.26.8",
+    "note": "would appear before Isaac as an evildoer"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "deception",
+   "blessing",
+   "curse"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "obey my voice",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "curse",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "dialogue",
+   "criterion": "alternating direct speech"
+  },
+  "setting": "Same day, while Esau hunts",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that he may eat and bless thee before the Lord before he die, and that thou mayst be blessed",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Rebecca"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.13",
+    "type": "back_reference",
+    "note": "'Upon me be thy curse, my son: only obey my voice'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.10a",
+  "ref": "Jub.26.10",
+  "end": "Jub.26.17",
+  "heb": "I am thy son: I have done according as thou badest me … Because the Lord thy God caused me to find. … The voice is Jacob's voice, but the hands are the hands of Esau",
+  "gloss": "",
+  "claim": "The narrator states that Rebecca dressed Jacob in Esau's garments and goat skins; Jacob told Isaac 'I am thy son' and that the Lord made him find game quickly; Isaac felt him and said the voice was Jacob's but the hands Esau's.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "deception",
+   "disguise",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "voice",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "hands",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Isaac's chamber",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that I may feel thee",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Isaac"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.20",
+    "type": "back_reference",
+    "note": "'Because the LORD thy God brought it to me'"
+   },
+   {
+    "ref": "Gen.27.22",
+    "type": "back_reference",
+    "note": "'The voice is Jacob's voice, but the hands are the hands of Esau'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.18a",
+  "ref": "Jub.26.18",
+  "end": "Jub.26.20",
+  "heb": "he discerned him not, because it was a dispensation from heaven to remove his power of perception and Isaac discerned not, for his hands were hairy as his brother Esau's, so that he blessed him.",
+  "gloss": "",
+  "claim": "The narrator states that Isaac did not recognize Jacob because it was ordained from heaven to remove his perception, so that he blessed him; Jacob then served him food and wine.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "perception",
+   "blessing",
+   "providence"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "dispensation from heaven",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "perception",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Isaac's chamber",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because it was a dispensation from heaven",
+    "gloss": "",
+    "class": "causal",
+    "who": "heaven's (why Isaac did not discern)"
+   },
+   {
+    "marker": "other",
+    "heb": "so that he blessed him",
+    "gloss": "",
+    "class": "result",
+    "who": "heaven / narrative outcome"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "The divine causation rests on Charles's rendering 'dispensation from heaven'; Ge'ez wording not seen."
+  }
+ },
+ {
+  "id": "Jub.26.21a",
+  "ref": "Jub.26.21",
+  "end": "Jub.26.24",
+  "heb": "the smell of my son is as the smell of a full field which the Lord hath blessed … Be lord over thy brethren, and let thy mother's sons bow down to thee; and may all the blessings wherewith the Lord hath blessed me and blessed Abraham, my father, be imparted to thee and to thy seed for ever: cursed be he that curseth thee, and blessed be he that blesseth thee.",
+  "gloss": "",
+  "claim": "Isaac kisses Jacob and blesses him: dew of heaven and earth, corn and oil, nations serving him, lordship over his brothers, the blessings of Abraham, and blessing or curse on those who bless or curse him.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Jacob (taken as Esau)",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "blessing",
+   "lordship",
+   "abundance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "dew",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "lord over thy brethren",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "blessing",
+   "criterion": "jussive blessing series with blessing/curse formula"
+  },
+  "setting": "Isaac's chamber",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "Be lord over thy brethren",
+   "note": "Jacob set over his brothers."
+  },
+  "links": [
+   {
+    "ref": "Gen.27.27",
+    "type": "back_reference",
+    "note": "'the smell of a field which the LORD hath blessed'"
+   },
+   {
+    "ref": "Gen.27.29",
+    "type": "back_reference",
+    "note": "'Be lord over thy brethren ... cursed be every one that curseth thee'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.25a",
+  "ref": "Jub.26.25",
+  "end": "Jub.26.32",
+  "heb": "I have eaten of all before thou camest, and have blessed him: (and) he shall be blessed … Thy brother came with guile, and hath taken away thy blessing.' And he said: 'Now I know why his name is named Jacob: behold, he hath supplanted me these two times",
+  "gloss": "",
+  "claim": "The narrator states that Esau came with his meal; Isaac, astonished, said he had already blessed the other and he would be blessed; Esau cried out; Isaac said Jacob came with guile, and Esau said Jacob had supplanted him twice.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "Isaac",
+    "of": "Jacob",
+    "ref": "Jub.26.30",
+    "note": "came with guile"
+   },
+   {
+    "evaluator": "Esau",
+    "of": "Jacob",
+    "ref": "Jub.26.30",
+    "note": "supplanted me these two times"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "blessing",
+   "deception",
+   "birthright"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "guile",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "supplanted",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Isaac's chamber after Jacob leaves",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that thy soul may bless me",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Esau"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.35",
+    "type": "back_reference",
+    "note": "'Thy brother came with subtilty, and hath taken away thy blessing'"
+   },
+   {
+    "ref": "Gen.27.36",
+    "type": "back_reference",
+    "note": "name Jacob, 'supplanted me these two times'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.26.33a",
+  "ref": "Jub.26.33",
+  "end": "Jub.26.35",
+  "heb": "far from the dew of the earth shall be thy dwelling … thou shalt sin a complete sin unto death, and thy seed shall be rooted out from under heaven. … so that I may slay my brother Jacob.",
+  "gloss": "",
+  "claim": "Isaac tells Esau he will dwell far from the dew, live by the sword and serve his brother, and when he throws off the yoke he will sin a sin unto death and his seed be rooted out; Esau resolves to kill Jacob after Isaac's death.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Esau",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "blessing",
+   "edom",
+   "sword",
+   "murder"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "sin unto death",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "yoke",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "oracle-like word",
+   "criterion": "future 'shall' statements addressed to Esau, followed by narrative"
+  },
+  "setting": "Same occasion",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because of the blessing wherewith his father blessed him",
+    "gloss": "",
+    "class": "causal",
+    "who": "Esau's threats"
+   },
+   {
+    "marker": "other",
+    "heb": "so that I may slay my brother Jacob",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Esau"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "thou wilt serve thy brother",
+   "note": "Esau subordinated to Jacob."
+  },
+  "links": [
+   {
+    "ref": "Gen.27.39",
+    "type": "back_reference",
+    "note": "dwelling away from the dew; 'by thy sword shalt thou live'"
+   },
+   {
+    "ref": "Gen.27.41",
+    "type": "back_reference",
+    "note": "Esau's plan to slay Jacob after the days of mourning"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.1a",
+  "ref": "Jub.27.1",
+  "end": "Jub.27.7",
+  "heb": "the words of Esau, her elder son, were told to Rebecca in a dream … I am not afraid; if he wishes to kill me, I will kill him. … I will not go; when he sends me, then only will I go.",
+  "gloss": "",
+  "claim": "The narrator states that Esau's words were told to Rebecca in a dream; she urges Jacob to flee to Laban; Jacob says he is not afraid and will not leave without his father's sending, and Rebecca undertakes to obtain it.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "dream",
+   "flight",
+   "family"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "dream",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "flee",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Rebecca's house after the blessing",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because I leave him and go away from you",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob's reason for refusing"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.42",
+    "type": "back_reference",
+    "note": "words of Esau told to Rebekah; flight to Laban in Haran (Gen 27:42-45)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.8a",
+  "ref": "Jub.27.8",
+  "end": "Jub.27.12",
+  "heb": "the daughters of Canaan are evil … that thou mayest become a company of nations, and give thee the blessings of my father Abraham, to thee and to thy seed after thee, that thou mayest inherit the land of thy sojournings",
+  "gloss": "",
+  "claim": "Rebecca tells Isaac she loathes her life because of Esau's Hittite wives; Isaac charges Jacob not to marry a Canaanite but a daughter of Laban, blesses him with Abraham's blessing, and sends him to Mesopotamia.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [
+   {
+    "evaluator": "Rebecca",
+    "of": "the daughters of Canaan",
+    "ref": "Jub.27.8",
+    "note": "evil"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "marriage",
+   "blessing",
+   "journey"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "daughters of Canaan",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "company of nations",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "dialogue and charge",
+   "criterion": "direct speech with prohibition, imperatives and blessing"
+  },
+  "setting": "Isaac's house; Jacob sent to Mesopotamia",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that thou mayest become a company of nations",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Isaac's blessing"
+   },
+   {
+    "marker": "other",
+    "heb": "that thou mayest inherit the land of thy sojournings",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Isaac's blessing"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.27.46",
+    "type": "back_reference",
+    "note": "'I am weary of my life because of the daughters of Heth'"
+   },
+   {
+    "ref": "Gen.28.3",
+    "type": "back_reference",
+    "note": "'God Almighty bless thee ... that thou mayest be a multitude of people'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.13a",
+  "ref": "Jub.27.13",
+  "end": "Jub.27.18",
+  "heb": "The Most High God will preserve him from all evil … he is on the upright path and he is a perfect man: and he is faithful and will not perish.",
+  "gloss": "",
+  "claim": "Isaac comforts the weeping Rebecca: Jacob goes and will return in peace, the Most High God will preserve him, for he is upright, perfect and faithful.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Rebecca",
+  "evaluations": [
+   {
+    "evaluator": "Isaac",
+    "of": "Jacob",
+    "ref": "Jub.27.17",
+    "note": "on the upright path, a perfect man, faithful"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "comfort",
+   "protection",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Most High",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "perfect",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech of comfort",
+   "criterion": "direct speech with assurances"
+  },
+  "setting": "After Jacob's departure",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for He will not forsake him all his days",
+    "gloss": "",
+    "class": "causal",
+    "who": "Isaac's ground for confidence"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "The Most High God",
+   "note": "God called highest."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.19a",
+  "ref": "Jub.27.19",
+  "end": "Jub.27.21",
+  "heb": "he came to Luz on the mountains, that is, Bethel … behold a ladder set up on the earth, and the top of it reached to heaven, and behold, the angels of the Lord ascended and descended on it: and behold, the Lord stood upon it.",
+  "gloss": "",
+  "claim": "The narrator states that Jacob, travelling to Haran, came to Luz (Bethel) at the new moon of the first month, slept with a stone at his head, and dreamed of a ladder to heaven with angels ascending and descending and the Lord standing on it.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "reality"
+  ],
+  "topics": [
+   "dream",
+   "ladder",
+   "angel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ladder",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "angels",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Luz/Bethel, first year of the second week of the forty-fourth jubilee",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.12",
+    "type": "back_reference",
+    "note": "'a ladder set up on the earth, and the top of it reached to heaven ... angels ... ascending and descending'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Bethel (Beitin) site",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.22a",
+  "ref": "Jub.27.22",
+  "end": "Jub.27.24",
+  "heb": "I am the Lord God of Abraham, thy father, and the God of Isaac … for I will not leave thee until I do everything that I told thee of.",
+  "gloss": "",
+  "claim": "The Lord identifies Himself as the God of Abraham and Isaac and promises Jacob the land, countless seed spreading in every direction, blessing to all families through him, and His protection until He has done all He promised.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "self-identification",
+   "promise",
+   "land",
+   "seed"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "God of Abraham",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "seed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "theophany speech",
+   "criterion": "divine first person with 'I am' self-identification in a dream"
+  },
+  "setting": "Bethel, in the dream",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for I will not leave thee until I do everything that I told thee of",
+    "gloss": "",
+    "class": "causal",
+    "who": "God"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.13",
+    "type": "back_reference",
+    "note": "'I am the LORD God of Abraham thy father, and the God of Isaac'"
+   },
+   {
+    "ref": "Gen.28.15",
+    "type": "back_reference",
+    "note": "'I will not leave thee, until I have done that which I have spoken'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.27.25a",
+  "ref": "Jub.27.25",
+  "end": "Jub.27.27",
+  "heb": "Truly this place is the house of the Lord, and I knew it not.' And he was afraid and said: 'Dreadful is this place which is none other than the house of God, and this is the gate of heaven. … I shall give the tenth to thee, my God.",
+  "gloss": "",
+  "claim": "Jacob wakes and declares the place the house of God and gate of heaven, sets up the stone as a pillar, names it Bethel (formerly Luz), and vows that if the Lord keeps him and brings him home he will be his God and receive a tenth.",
+  "speaker": {
+   "type": "human",
+   "name": "Jacob",
+   "mediator": null
+  },
+  "addressee": "God",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "vow",
+   "tithe",
+   "pillar"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "house of God",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "vow",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "tenth",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech and vow",
+   "criterion": "exclamation and conditional vow 'If ... then'"
+  },
+  "setting": "Bethel, morning",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "so that I come again to my father's house in peace",
+    "gloss": "",
+    "class": "condition",
+    "who": "Jacob's vow"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.17",
+    "type": "back_reference",
+    "note": "'none other but the house of God, and this is the gate of heaven'"
+   },
+   {
+    "ref": "Gen.28.22",
+    "type": "back_reference",
+    "note": "'of all that thou shalt give me I will surely give the tenth'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.1a",
+  "ref": "Jub.28.1",
+  "end": "Jub.28.5",
+  "heb": "Jacob did not know, for he thought that she was Rachel … Jacob loved Rachel more than Leah",
+  "gloss": "",
+  "claim": "The narrator states that Jacob served Laban a week of years for Rachel, Laban gave him Leah instead, and Jacob protested; Jacob loved Rachel more than Leah, whose eyes were weak.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "Jacob",
+    "of": "Laban",
+    "ref": "Jub.28.5",
+    "note": "thou hast done evil to me"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "marriage",
+   "deception",
+   "love"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "served",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Rachel",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Laban's house in the east",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "Jacob loved Rachel more than Leah",
+   "note": "Rachel preferred to Leah."
+  },
+  "links": [
+   {
+    "ref": "Gen.29.25",
+    "type": "back_reference",
+    "note": "'wherefore then hast thou beguiled me?' / 'Why hast thou wronged me?'"
+   },
+   {
+    "ref": "Gen.29.30",
+    "type": "back_reference",
+    "note": "'he loved also Rachel more than Leah'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.6a",
+  "ref": "Jub.28.6",
+  "end": "Jub.28.6",
+  "heb": "It is not so done in our country, to give the younger before the elder.",
+  "gloss": "",
+  "claim": "Laban tells Jacob that in his country the younger is not given before the elder.",
+  "speaker": {
+   "type": "human",
+   "name": "Laban",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "marriage",
+   "custom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "younger",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "elder",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech",
+   "criterion": "direct speech of Laban"
+  },
+  "setting": "Laban's house",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "to give the younger before the elder",
+   "note": "the elder daughter given before the younger."
+  },
+  "links": [
+   {
+    "ref": "Gen.29.26",
+    "type": "back_reference",
+    "note": "'It must not be so done in our country, to give the younger before the firstborn'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.6b",
+  "ref": "Jub.28.6",
+  "end": "Jub.28.7",
+  "heb": "for thus it is ordained and written in the heavenly tablets, that no one should give his younger daughter before the elder; but the elder, one gives first and after her the younger - and the man who does so, they set down guilt against him in heaven, and none is righteous that does this thing, for this deed is evil before the Lord. … command thou the children of Israel that they do not this thing",
+  "gloss": "",
+  "claim": "The narrating angel declares that giving the younger daughter before the elder is not right, is written on the heavenly tablets, brings guilt recorded in heaven and is evil before the Lord, and tells Moses to command Israel not to do it.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "marriage",
+   "heavenly tablets",
+   "daughter"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "ordained",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "halakhic comment",
+   "criterion": "statute grounded in the heavenly tablets with imperative to Moses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses on Sinai what is on the heavenly tablets",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for this deed is evil before the Lord",
+    "gloss": "",
+    "class": "causal",
+    "who": "reason for the law"
+   },
+   {
+    "marker": "other",
+    "heb": "that they do not this thing",
+    "gloss": "",
+    "class": "content",
+    "who": "command to Israel"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the elder, one gives first and after her the younger",
+   "note": "the elder daughter given first."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.8a",
+  "ref": "Jub.28.8",
+  "end": "Jub.28.10",
+  "heb": "that thou mayst serve me another seven years … for Leah had been given to him for nothing.",
+  "gloss": "",
+  "claim": "The narrator states that after Leah's feast week Laban gave Rachel with Bilhah as handmaid, and Jacob served another seven years for Rachel, since Leah had been given for nothing.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "marriage",
+   "service"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "seven years",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "handmaid",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Laban's house",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that thou mayst serve me another seven years",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Laban"
+   },
+   {
+    "marker": "other",
+    "heb": "for Leah had been given to him for nothing",
+    "gloss": "",
+    "class": "causal",
+    "who": "narrator"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.29.27",
+    "type": "back_reference",
+    "note": "'Fulfil her week ... serve with me yet seven other years'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.11a",
+  "ref": "Jub.28.11",
+  "end": "Jub.28.15",
+  "heb": "the Lord opened the womb of Leah … the womb of Rachel was closed, for the Lord saw that Leah was hated and Rachel loved.",
+  "gloss": "",
+  "claim": "The narrator states that the Lord opened Leah's womb and closed Rachel's because Leah was hated and Rachel loved, and that Leah bore Reuben, Simeon, Levi and Judah on stated dates.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "birth",
+   "womb",
+   "genealogy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "opened the womb",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "hated",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "birth list",
+   "criterion": "repeated 'conceived, and bare ... called his name' with dates"
+  },
+  "setting": "Laban's land",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for the Lord saw that Leah was hated and Rachel loved",
+    "gloss": "",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.29.31",
+    "type": "back_reference",
+    "note": "'when the LORD saw that Leah was hated, he opened her womb'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.16a",
+  "ref": "Jub.28.16",
+  "end": "Jub.28.19",
+  "heb": "Rachel envied Leah … Go in unto Bilhah my handmaid, and she will conceive",
+  "gloss": "",
+  "claim": "The narrator states that Rachel, envying Leah, gave Bilhah to Jacob, who bore Dan and Naphtali on stated dates.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "birth",
+   "envy",
+   "handmaid"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "envied",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "handmaid",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "birth list",
+   "criterion": "repeated birth formula with dates"
+  },
+  "setting": "Laban's land",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for she did not bear",
+    "gloss": "",
+    "class": "causal",
+    "who": "Rachel's envy"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.30.1",
+    "type": "back_reference",
+    "note": "'Rachel envied her sister ... Give me children'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.20a",
+  "ref": "Jub.28.20",
+  "end": "Jub.28.24",
+  "heb": "she also gave her handmaid Zilpah to Jacob to wife … the Lord was gracious to Rachel, and opened her womb",
+  "gloss": "",
+  "claim": "The narrator states that Leah gave Zilpah, who bore Gad and Asher; Leah bore Issachar, Zebulun and Dinah; and the Lord was gracious to Rachel, who bore Joseph, each on stated dates.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "birth",
+   "genealogy",
+   "womb"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "gracious",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Joseph",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "birth list",
+   "criterion": "repeated birth formula with dates"
+  },
+  "setting": "Laban's land",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.30.22",
+    "type": "back_reference",
+    "note": "'God remembered Rachel ... opened her womb'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.28.25a",
+  "ref": "Jub.28.25",
+  "end": "Jub.28.30",
+  "heb": "those of the lambs and kids which were born black and spotted and white … Jacob's possessions multiplied exceedingly … Laban and his sons envied Jacob",
+  "gloss": "",
+  "claim": "The narrator states that Jacob asked to leave; Laban had him stay for wages of the spotted and dark young; the flocks bore such young, Jacob grew very rich, and Laban and his sons envied him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "wages",
+   "flock",
+   "wealth",
+   "envy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "wages",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "spotted",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Laban's land, after Joseph's birth",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for I have completed the years",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob's request"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.30.32",
+    "type": "back_reference",
+    "note": "speckled and spotted wages"
+   },
+   {
+    "ref": "Gen.31.1",
+    "type": "back_reference",
+    "note": "Laban's sons' resentment"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.1a",
+  "ref": "Jub.29.1",
+  "end": "Jub.29.4",
+  "heb": "he told them how he had seen everything in a dream, even all that He had spoken unto him that he should return to his father's house, and they said: 'To every place whither thou goest we will go with thee.",
+  "gloss": "",
+  "claim": "The narrator states that while Laban was shearing, Jacob told Leah and Rachel of his dream commanding his return; they agreed, and he blessed God and left secretly with all, crossing the river to Gilead.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "dream",
+   "departure"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "dream",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Gilead",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Laban shearing three days away",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they should come with him to the land of Canaan",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Jacob"
+   },
+   {
+    "marker": "other",
+    "heb": "that he should return to his father's house",
+    "gloss": "",
+    "class": "content",
+    "who": "God's word in the dream"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.31.19",
+    "type": "back_reference",
+    "note": "Laban gone to shear his sheep"
+   },
+   {
+    "ref": "Gen.31.21",
+    "type": "back_reference",
+    "note": "crossed the river toward mount Gilead"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.5a",
+  "ref": "Jub.29.5",
+  "end": "Jub.29.8",
+  "heb": "the Lord did not suffer him to injure Jacob; for he appeared to him in a dream by night … The Heap of Witness",
+  "gloss": "",
+  "claim": "The narrator states that Laban overtook Jacob in Gilead, but the Lord prevented him from harming Jacob by appearing in a dream; they feasted and swore not to cross the mountain against each other, and Jacob made the Heap of Witness.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "covenant",
+   "oath",
+   "witness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Heap of Witness",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sware",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Mountain of Gilead, third month",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for he appeared to him in a dream by night",
+    "gloss": "",
+    "class": "causal",
+    "who": "the Lord"
+   },
+   {
+    "marker": "other",
+    "heb": "after this heap",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of name"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.31.24",
+    "type": "back_reference",
+    "note": "God came to Laban in a dream by night"
+   },
+   {
+    "ref": "Gen.31.47",
+    "type": "back_reference",
+    "note": "the heap of witness (Galeed)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.9a",
+  "ref": "Jub.29.9",
+  "end": "Jub.29.11",
+  "heb": "the land of the Rephaim; for it was the land of the Rephaim, and the Rephaim were born (there), giants whose height was ten, nine, eight down to seven cubits … the Lord destroyed them because of the evil of their deeds; for they were very malignant, and the Amorites dwelt in their stead, wicked and sinful, and there is no people to-day which has wrought to the full all their sins",
+  "gloss": "",
+  "claim": "The narrator states that Gilead was formerly the land of the Rephaim, giants of seven to ten cubits ruling from Ammon to Hermon from Karnaim, Ashtaroth, Edrei, Misur and Beon; the Lord destroyed them for their evil, and the wicked Amorites replaced them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the Rephaim",
+    "ref": "Jub.29.11",
+    "note": "very malignant"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the Amorites",
+    "ref": "Jub.29.11",
+    "note": "wicked and sinful; no people has fully wrought all their sins"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "giant",
+   "rephaim",
+   "amorite",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Rephaim",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "giants",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Amorites",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Etiological note on Gilead",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because of the evil of their deeds",
+    "gloss": "",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "there is no people to-day which has wrought to the full all their sins",
+   "note": "Amorite sinfulness exceeds that of any present people."
+  },
+  "links": [
+   {
+    "ref": "Deut.3.13",
+    "type": "back_reference",
+    "note": "Gilead/Bashan 'called the land of giants' (Rephaim)"
+   },
+   {
+    "ref": "Deut.1.4",
+    "type": "callback",
+    "note": "Ashtaroth and Edrei as royal seats"
+   },
+   {
+    "ref": "Gen.15.16",
+    "type": "callback",
+    "note": "Amorite sin 'to the full' / 'not yet full'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Ashtaroth and Edrei in Ugaritic Rephaim texts and Amarna letters; Karnaim",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.12a",
+  "ref": "Jub.29.12",
+  "end": "Jub.29.13",
+  "heb": "Esau, his brother, came to him, and he was reconciled to him",
+  "gloss": "",
+  "claim": "The narrator states that Laban returned to Mesopotamia; Jacob crossed the Jabbok, Esau met and was reconciled to him and went to Seir, and Jacob dwelt in tents.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "reconciliation",
+   "journey"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "reconciled",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Jabbok",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Gilead and Jabbok, ninth month",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.32.23",
+    "type": "back_reference",
+    "note": "crossing the Jabbok"
+   },
+   {
+    "ref": "Gen.33.16",
+    "type": "back_reference",
+    "note": "Esau returns to Seir"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.14a",
+  "ref": "Jub.29.14",
+  "end": "Jub.29.16",
+  "heb": "he sent to his father Isaac of all his substance … four times a year",
+  "gloss": "",
+  "claim": "The narrator states that Jacob crossed the Jordan, pastured widely, and sent provisions to Isaac and to Rebecca four times a year at the tower of Abraham.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "honour of parents",
+   "provision",
+   "pasture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "substance",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "tower of Abraham",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Beyond the Jordan, first year of the fifth week",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Toponyms Bethshan, Dothan, Akrabbim",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.29.17a",
+  "ref": "Jub.29.17",
+  "end": "Jub.29.20",
+  "heb": "left Isaac his father at the Well of the Oath alone. … they blessed Jacob with all their heart and with all their soul.",
+  "gloss": "",
+  "claim": "The narrator states that Esau married Mahalath daughter of Ishmael, took his father's flocks and left Isaac alone, so Isaac moved to Abraham's tower at Hebron, where Jacob provided for his parents and they blessed him wholeheartedly.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Esau",
+    "ref": "Jub.29.18",
+    "note": "took his father's flocks and left him alone"
+   },
+   {
+    "evaluator": "Isaac and Rebecca",
+    "of": "Jacob",
+    "ref": "Jub.29.20",
+    "note": "blessed with all their heart"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "honour of parents",
+   "marriage",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Mahalath",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "alone",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Hebron, tower of Abraham",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "For in the days when Jacob went to Mesopotamia",
+    "gloss": "",
+    "class": "causal",
+    "who": "explains Isaac's move"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.9",
+    "type": "back_reference",
+    "note": "Esau takes Mahalath daughter of Ishmael"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.1a",
+  "ref": "Jub.30.1",
+  "end": "Jub.30.4",
+  "heb": "he lay with her and defiled her, and she was a little girl, a child of twelve years. … Simeon and Levi came unexpectedly to Shechem and executed judgment on all the men of Shechem, and slew all the men whom they found in it, and left not a single one remaining in it: they slew all in torments because they had dishonoured their sister Dinah.",
+  "gloss": "",
+  "claim": "The narrator states that at Salem near Shechem, Shechem son of Hamor took and defiled Dinah, aged twelve; Jacob and his sons, angry, dealt deceitfully, and Simeon and Levi killed all the men of Shechem because they had dishonoured her.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Shechem",
+    "ref": "Jub.30.2",
+    "note": "defiled Dinah"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Simeon and Levi",
+    "ref": "Jub.30.4",
+    "note": "executed judgment"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "rape",
+   "vengeance",
+   "shechem"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "defiled",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "executed judgment",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Salem, east of Shechem, fourth month of the first year of the sixth week",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because they had dishonoured their sister Dinah",
+    "gloss": "",
+    "class": "causal",
+    "who": "Simeon and Levi"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.34.2",
+    "type": "back_reference",
+    "note": "Shechem son of Hamor the Hivite, prince of the land, lay with her and defiled her"
+   },
+   {
+    "ref": "Gen.34.25",
+    "type": "back_reference",
+    "note": "Simeon and Levi slay all the males"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Shechem (Tell Balata) excavations",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.5a",
+  "ref": "Jub.30.5",
+  "end": "Jub.30.6",
+  "heb": "judgment is ordained in heaven against them … the Lord delivered them into the hands of the sons of Jacob that they might exterminate them with the sword and execute judgment upon them, and that it might not thus again be done in Israel that a virgin of Israel should be defiled.",
+  "gloss": "",
+  "claim": "The narrating angel declares that judgment against the Shechemites was ordained in heaven because they wrought shame in Israel, and that the Lord gave them into the sons' hands so that a virgin of Israel should not again be defiled.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "judgment",
+   "virginity",
+   "shame"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ordained in heaven",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "shame in Israel",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "halakhic comment",
+   "criterion": "jussive prohibition and heavenly ordinance"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because they had wrought shame in Israel",
+    "gloss": "",
+    "class": "causal",
+    "who": "heaven's judgment"
+   },
+   {
+    "marker": "other",
+    "heb": "that they might exterminate them with the sword",
+    "gloss": "",
+    "class": "purpose",
+    "who": "the Lord"
+   },
+   {
+    "marker": "other",
+    "heb": "that it might not thus again be done in Israel",
+    "gloss": "",
+    "class": "negative_purpose",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.34.7",
+    "type": "callback",
+    "note": "'wrought folly/shame in Israel'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.7a",
+  "ref": "Jub.30.7",
+  "end": "Jub.30.10",
+  "heb": "to give his daughter or his sister to any man who is of the seed of the Gentiles he shall surely die … For thus has it been ordained and written in the heavenly tablets … because he has given of his seed to Moloch",
+  "gloss": "",
+  "claim": "The narrating angel declares as a law of the heavenly tablets that a man in Israel who gives his daughter or sister to a Gentile is to be stoned and the woman burned, for Israel is holy; the law has no limit, remission or atonement, since such a man has given his seed to Moloch.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "intermarriage",
+   "gentile",
+   "stoning",
+   "moloch"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Gentiles",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Moloch",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "'if there is any man who ... he shall surely die' with penalty and motive clause"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for he hath wrought shame in Israel",
+    "gloss": "",
+    "class": "causal",
+    "who": "ground of penalty"
+   },
+   {
+    "marker": "other",
+    "heb": "for Israel is holy unto the Lord",
+    "gloss": "",
+    "class": "causal",
+    "who": "ground of law"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.20.2",
+    "type": "callback",
+    "note": "'giveth any of his seed unto Molech; he shall surely be put to death: ... stone him with stones'"
+   },
+   {
+    "ref": "Lev.21.9",
+    "type": "callback",
+    "note": "burning the woman who profanes her father"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.11a",
+  "ref": "Jub.30.11",
+  "end": "Jub.30.12",
+  "heb": "do thou, Moses, command the children of Israel and exhort them not to give their daughters to the Gentiles … For this reason I have written for thee in the words of the Law all the deeds of the Shechemites, which they wrought against Dinah, and how the sons of Jacob spake, saying: 'We will not give our daughter to a man who is uncircumcised; for that were a reproach unto us.",
+  "gloss": "",
+  "claim": "The narrating angel tells Moses to forbid Israel giving or taking daughters with the Gentiles, and says he wrote the Shechem account in the words of the Law for this reason, including the sons' saying that giving a daughter to the uncircumcised is a reproach.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [
+   {
+    "evaluator": "angel",
+    "of": "marriage with Gentiles",
+    "ref": "Jub.30.11",
+    "note": "abominable before the Lord"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "topics": [
+   "intermarriage",
+   "writing",
+   "circumcision"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "written",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "words of the Law",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "uncircumcised",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "command and statement about the text",
+   "criterion": "imperative to Moses; first-person 'I have written'"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "For this reason I have written for thee",
+    "gloss": "",
+    "class": "causal",
+    "who": "the narrating angel"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.34.14",
+    "type": "quotation",
+    "note": "'We will not give our daughter to a man who is uncircumcised; for that were a reproach unto us'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.13a",
+  "ref": "Jub.30.13",
+  "end": "Jub.30.16",
+  "heb": "Israel will not be free from this uncleanness … will the whole nation together be judged for all the uncleanness and profanation of this man. … no receiving at his hands of fruits and offerings",
+  "gloss": "",
+  "claim": "The narrating angel declares that intermarriage is a reproach and uncleanness to Israel; if one does it, or overlooks those who defile the sanctuary, plagues and curses come and the whole nation is judged, and his offerings are not accepted.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "topics": [
+   "intermarriage",
+   "sanctuary",
+   "offering",
+   "plague"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "uncleanness",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sanctuary",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "plague",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "legal warning",
+   "criterion": "conditional sanctions with motive clauses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "if he do this thing",
+    "gloss": "",
+    "class": "condition",
+    "who": "conditions of judgment"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.17a",
+  "ref": "Jub.30.17",
+  "end": "Jub.30.20",
+  "heb": "it was (reckoned) unto them for righteousness … the seed of Levi was chosen for the priesthood, and to be Levites, that they might minister before the Lord, as we, continually, and that Levi and his sons may be blessed for ever; for he was zealous to execute righteousness and judgment and vengeance … he has been recorded on the heavenly tablets as a friend and a righteous man.",
+  "gloss": "",
+  "claim": "The narrating angel says he commanded Moses to testify that the slaughter of the Shechemites was counted to the two sons as righteousness; Levi's seed was chosen for priesthood to minister like the angels because of his zeal, and he is recorded on the heavenly tablets as friend and righteous.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [
+   {
+    "evaluator": "heavenly record (per the angel)",
+    "of": "Simeon and Levi",
+    "ref": "Jub.30.17",
+    "note": "their killing reckoned for righteousness"
+   },
+   {
+    "evaluator": "heavenly record (per the angel)",
+    "of": "Levi",
+    "ref": "Jub.30.20",
+    "note": "a friend and a righteous man"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "priesthood",
+   "righteousness",
+   "zeal",
+   "heavenly tablets"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "righteousness",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "priesthood",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "friend",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "testimony to Moses",
+   "criterion": "quoted command 'Testify this testimony' with heavenly-record statements"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they might minister before the Lord, as we, continually",
+    "gloss": "",
+    "class": "purpose",
+    "who": "God's choice of Levi"
+   },
+   {
+    "marker": "other",
+    "heb": "that Levi and his sons may be blessed for ever",
+    "gloss": "",
+    "class": "purpose",
+    "who": "God"
+   },
+   {
+    "marker": "other",
+    "heb": "for he was zealous",
+    "gloss": "",
+    "class": "causal",
+    "who": "God's reason for choosing Levi"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.106.31",
+    "type": "callback",
+    "note": "'counted unto him for righteousness unto all generations' (Phinehas's zeal)"
+   },
+   {
+    "ref": "Gen.15.6",
+    "type": "callback",
+    "note": "'counted it to him for righteousness'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "'as we' (30.18) places the speaking angels among those who minister before the Lord.",
+  "flag": {
+   "reason": "'(reckoned)' is Charles's insertion; 'friend' may render a Ge'ez term of uncertain sense."
+  }
+ },
+ {
+  "id": "Jub.30.21a",
+  "ref": "Jub.30.21",
+  "end": "Jub.30.23",
+  "heb": "All this account I have written for thee … they will be destroyed out of the book of life … a writing was recorded in their favour in heaven",
+  "gloss": "",
+  "claim": "The narrating angel says he wrote all this so Israel would keep the covenant and be recorded as friends; transgressors will be recorded as adversaries and blotted out of the book of life; on the day of Shechem a writing in favour of Jacob's sons was recorded in heaven.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "book of life",
+   "covenant",
+   "heavenly record"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "book of life",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "recorded",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "statement about the text",
+   "criterion": "first-person 'I have written' with conditional consequences"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they should not commit sin nor transgress the ordinances",
+    "gloss": "",
+    "class": "purpose",
+    "who": "the narrating angel's writing"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.69.29",
+    "type": "callback",
+    "note": "'blotted out of the book of the living'"
+   },
+   {
+    "ref": "Exod.32.33",
+    "type": "callback",
+    "note": "blotting out of God's book"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.30.24a",
+  "ref": "Jub.30.24",
+  "end": "Jub.30.26",
+  "heb": "he reproached them because they had put the city to the sword for he feared … the dread of the Lord was upon all the cities which are around about Shechem",
+  "gloss": "",
+  "claim": "The narrator states that the sons rescued Dinah and plundered Shechem; Jacob reproached them out of fear of the Canaanites and Perizzites, but the dread of the Lord fell on the surrounding cities so they did not pursue.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "Jacob",
+    "of": "Simeon and Levi",
+    "ref": "Jub.30.25",
+    "note": "reproached for putting the city to the sword"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "plunder",
+   "fear",
+   "shechem"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "dread of the Lord",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "reproached",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Shechem after the slaughter",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for he feared those who dwelt in the land",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob"
+   },
+   {
+    "marker": "other",
+    "heb": "for terror had fallen upon them",
+    "gloss": "",
+    "class": "causal",
+    "who": "the cities"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.34.30",
+    "type": "back_reference",
+    "note": "Jacob's fear of the Canaanites and Perizzites"
+   },
+   {
+    "ref": "Gen.35.5",
+    "type": "back_reference",
+    "note": "'the terror of God was upon the cities ... they did not pursue after the sons of Jacob'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.31.1a",
+  "ref": "Jub.31.1",
+  "end": "Jub.31.3",
+  "heb": "Purify yourselves and change your garments, and let us arise and go up to Bethel, where I vowed a vow to Him on the day when I fled from the face of Esau my brother, because he has been with me and brought me into this land in peace … he burnt and brake them to pieces",
+  "gloss": "",
+  "claim": "Jacob orders his household to purify themselves and put away strange gods to go to Bethel, where he had vowed, because God had been with him; they surrender idols including Rachel's, which he destroys and hides under the oak at Shechem; at Bethel he builds an altar and invites his parents.",
+  "speaker": {
+   "type": "human",
+   "name": "Jacob",
+   "mediator": null
+  },
+  "addressee": "his household",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_nature"
+  ],
+  "topics": [
+   "idolatry",
+   "purity",
+   "altar"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "strange gods",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "purify",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech and narrative",
+   "criterion": "direct speech with imperatives followed by narrative"
+  },
+  "setting": "New moon; departure for Bethel, seventh month",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because he has been with me",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.2",
+    "type": "back_reference",
+    "note": "'Put away the strange gods ... be clean, and change your garments'"
+   },
+   {
+    "ref": "Gen.35.4",
+    "type": "back_reference",
+    "note": "hid them under the oak by Shechem"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "31.1 'that arc among you': 'arc' is an OCR fault for 'are'."
+  }
+ },
+ {
+  "id": "Jub.31.4a",
+  "ref": "Jub.31.4",
+  "end": "Jub.31.7",
+  "heb": "Let my son Jacob come, and let me see him before I die. … In you shall the seed of Abraham become illustrious, and ye shall prove a blessing on the earth.",
+  "gloss": "",
+  "claim": "The narrator states that Jacob went to his parents with Levi and Judah; Rebecca came out, kissed Jacob, recognised and blessed his two sons, saying Abraham's seed would become illustrious through them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "blessing",
+   "family",
+   "reunion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "illustrious",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "blessing",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Tower of Abraham (Hebron)",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for her spirit had revived",
+    "gloss": "",
+    "class": "causal",
+    "who": "Rebecca"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.31.8a",
+  "ref": "Jub.31.8",
+  "end": "Jub.31.11",
+  "heb": "the darkness left the eyes of Isaac … thou hast truly seen that they are truly my sons",
+  "gloss": "",
+  "claim": "The narrator states that Jacob kissed Isaac, the darkness left Isaac's eyes, he saw Levi and Judah, was assured they were Jacob's sons, and embraced them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "sight",
+   "family",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "darkness",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "eyes",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Isaac's chamber",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Shift between indirect and direct speech in 31.10 leaves the exact wording of Jacob's answer unclear.",
+  "flag": null
+ },
+ {
+  "id": "Jub.31.12a",
+  "ref": "Jub.31.12",
+  "end": "Jub.31.17",
+  "heb": "the spirit of prophecy came down into his mouth … he turned to Levi first, and began to bless him first … to approach Him to serve in His sanctuary as the angels of the presence and as the holy ones … they shall declare My ways to Jacob and My paths to Israel",
+  "gloss": "",
+  "claim": "The narrator states that the spirit of prophecy came into Isaac's mouth; he blessed Levi first: his seed shall serve in God's sanctuary like the angels of the presence, be judges and princes, speak the Lord's word, bless Israel, and eat at the Lord's table; his name means joined to the Lord.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Levi",
+  "evaluations": [
+   {
+    "evaluator": "Isaac",
+    "of": "Rebecca",
+    "ref": "Jub.31.16",
+    "note": "justly named Levi"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "priesthood",
+   "prophecy",
+   "blessing",
+   "sanctuary"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "spirit of prophecy",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sanctuary",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "angels of the presence",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prophetic blessing",
+   "criterion": "spirit-of-prophecy formula introducing jussive and future blessing"
+  },
+  "setting": "Isaac's chamber at the tower of Abraham",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "he turned to Levi first, and began to bless him first",
+   "note": "Levi blessed before Judah; his seed chosen 'from among all flesh'."
+  },
+  "links": [
+   {
+    "ref": "Deut.33.10",
+    "type": "callback",
+    "note": "'declare My ways to Jacob and My paths to Israel' / 'They shall teach Jacob thy judgments, and Israel thy law'"
+   },
+   {
+    "ref": "Gen.29.34",
+    "type": "back_reference",
+    "note": "Levi's name: 'joined'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "31.15 shifts into divine first person ('My ways', 'My paths') inside Isaac's speech; uncertain whether this is the text's prophetic voice or a translation feature."
+  }
+ },
+ {
+  "id": "Jub.31.18a",
+  "ref": "Jub.31.18",
+  "end": "Jub.31.20",
+  "heb": "a prince shalt thou be, thou and one of thy sons, over the sons of Jacob … In thee shall be the help of Jacob, and in thee be found the salvation of Israel.",
+  "gloss": "",
+  "claim": "Isaac, under the same spirit of prophecy, blesses Judah with strength over his enemies, princely rule with one of his sons over Jacob's sons, nations' fear, and says in him are Jacob's help and Israel's salvation, with peace when he sits on the throne.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Judah",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "blessing",
+   "salvation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "prince",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "throne",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "salvation",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "prophetic blessing",
+   "criterion": "jussive and future blessing"
+  },
+  "setting": "Same occasion",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "a prince shalt thou be, thou and one of thy sons, over the sons of Jacob",
+   "note": "Judah set over the sons of Jacob."
+  },
+  "links": [
+   {
+    "ref": "Gen.27.29",
+    "type": "formula",
+    "note": "'blessed be he that blesseth thee' / cursing formula"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "'one of thy sons' is not named.",
+  "flag": null
+ },
+ {
+  "id": "Jub.31.21a",
+  "ref": "Jub.31.21",
+  "end": "Jub.31.25",
+  "heb": "it was counted to him for righteousness … how the Lord had shown him great mercy … who had not withdrawn his mercy and his righteousness from the sons of his servant Isaac.",
+  "gloss": "",
+  "claim": "The narrator states that Isaac rejoiced, the grandsons slept at his sides, which was counted to him for righteousness; Jacob told of the Lord's mercy, and Isaac blessed the God of Abraham for His mercy.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Isaac",
+    "ref": "Jub.31.23",
+    "note": "counted to him for righteousness"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "topics": [
+   "mercy",
+   "righteousness",
+   "joy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "mercy",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "righteousness",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Night at the tower of Abraham",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for he had seen the sons of Jacob his son in very truth",
+    "gloss": "",
+    "class": "causal",
+    "who": "Isaac's joy"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "31.22-23: the subjects ('he went forth from between his feet', 'it was counted to him') are not specified (Jacob or Isaac).",
+  "flag": null
+ },
+ {
+  "id": "Jub.31.26a",
+  "ref": "Jub.31.26",
+  "end": "Jub.31.29",
+  "heb": "for I am one hundred and sixty-five years this day … put not off thy vow; for thou shalt be called to account as touching the vow",
+  "gloss": "",
+  "claim": "Isaac, at 165 years, declines to go to Bethel and sends Rebecca; he blesses the day and tells Jacob to perform his vow without delay, for he will be called to account for it.",
+  "speaker": {
+   "type": "human",
+   "name": "Isaac",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "vow",
+   "old age"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "vow",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "called to account",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "speech",
+   "criterion": "direct speech with imperatives and motive clauses"
+  },
+  "setting": "Morning at the tower of Abraham",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for thou shalt be called to account as touching the vow",
+    "gloss": "",
+    "class": "causal",
+    "who": "Isaac's warning"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.23.22",
+    "type": "callback",
+    "note": "'thou shalt not slack to pay it: for the LORD thy God will surely require it of thee'"
+   },
+   {
+    "ref": "Eccl.5.3",
+    "type": "callback",
+    "note": "'defer not to pay it'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.31.30a",
+  "ref": "Jub.31.30",
+  "end": "Jub.31.32",
+  "heb": "Now I know that I have an eternal hope, and my sons also, before the God of all'; and thus is it ordained concerning the two; and they record it as an eternal testimony unto them on the heavenly tablets how Isaac blessed them.",
+  "gloss": "",
+  "claim": "The narrator states that Rebecca and Deborah went with Jacob to Bethel; Jacob rejoiced at the blessing of Levi and Judah, declaring an eternal hope, and it is recorded on the heavenly tablets as eternal testimony.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "hope",
+   "heavenly tablets",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "eternal hope",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Journey to Bethel",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jub.31.13",
+    "type": "back_reference",
+    "note": "refers back to Isaac's blessing of Levi and Judah"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.1a",
+  "ref": "Jub.32.1",
+  "end": "Jub.32.3",
+  "heb": "Levi dreamed that they had ordained and made him the priest of the Most High God, him and his sons for ever … Levi fell to the portion of the Lord, and his father clothed him in the garments of the priesthood and filled his hands.",
+  "gloss": "",
+  "claim": "The narrator states that Levi dreamed he and his sons were ordained priests of the Most High for ever; Jacob tithed all he had, and counting his sons, Levi fell as the Lord's portion and was invested as priest.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "priesthood",
+   "tithe",
+   "dream"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "priest",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "tithe",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "filled his hands",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Bethel, fourteenth of the seventh month; Rachel pregnant with Benjamin",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "the Most High God",
+   "note": "God called highest."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "'counted his sons from him upwards' (32.3): the counting method (from Benjamin, unborn) depends on Charles's rendering."
+  }
+ },
+ {
+  "id": "Jub.32.4a",
+  "ref": "Jub.32.4",
+  "end": "Jub.32.7",
+  "heb": "fourteen oxen from amongst the cattle, and twenty-eight rams, and forty-nine sheep … in consequence of the vow which he had vowed that he would give a tenth",
+  "gloss": "",
+  "claim": "The narrator states that Jacob offered specified numbers of oxen, rams, sheep, lambs and kids as burnt offering in fulfilment of his tithe vow, burned incense, made thank offerings daily for seven days, and feasted joyfully, thanking the Lord.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "sacrifice",
+   "vow",
+   "feast"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "burnt-offering",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "vow",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative with ritual list",
+   "criterion": "enumerated offerings in narrative chain"
+  },
+  "setting": "Bethel, fifteenth of the month for seven days",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "in consequence of the vow",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.8a",
+  "ref": "Jub.32.8",
+  "end": "Jub.32.9",
+  "heb": "the unclean animals he gave (not) to Levi his son … Levi discharged the priestly office at Bethel before Jacob his father in preference to his ten brothers",
+  "gloss": "",
+  "claim": "The narrator states that Jacob tithed clean animals as sacrifice, gave Levi the human souls, Levi served as priest at Bethel in preference to his ten brothers, and Jacob tithed the tithe again to the Lord.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "tithe",
+   "priesthood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "tithed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "priestly office",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Bethel",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "in preference to his ten brothers",
+   "note": "Levi preferred over his brothers for the priesthood."
+  },
+  "links": [],
+  "divergence": "'(not)' in 32.8 is Charles's editorial insertion.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Meaning of 32.8 turns on Charles's inserted '(not)'."
+  }
+ },
+ {
+  "id": "Jub.32.10a",
+  "ref": "Jub.32.10",
+  "end": "Jub.32.12",
+  "heb": "it is ordained on the heavenly tablets as a law for the tithing again the tithe … This ordinance is written that it may be fulfilled from year to year",
+  "gloss": "",
+  "claim": "The narrating angel states that, for this reason, the heavenly tablets ordain an everlasting law that the second tithe be eaten yearly before the Lord in the chosen place, within its year.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "tithe",
+   "heavenly tablets",
+   "sanctuary"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "second tithe",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "ritual law",
+   "criterion": "'it is ordained ... as a law' with time limits"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for this reason it is ordained",
+    "gloss": "",
+    "class": "causal",
+    "who": "origin of the law"
+   },
+   {
+    "marker": "other",
+    "heb": "that it may be fulfilled from year to year",
+    "gloss": "",
+    "class": "purpose",
+    "who": "the ordinance"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.14.23",
+    "type": "callback",
+    "note": "eating the tithe 'before the LORD ... in the place which he shall choose to place his name there'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.13a",
+  "ref": "Jub.32.13",
+  "end": "Jub.32.15",
+  "heb": "let it be burnt with fire, for it is unclean … all the tithes of the oxen and sheep shall be holy unto the Lord, and shall belong to his priests",
+  "gloss": "",
+  "claim": "The narrating angel states that leftover tithe is unclean and must be burned, it must be eaten in the sanctuary, and all tithes of cattle and sheep are holy to the Lord for His priests, as engraved on the heavenly tablets.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "tithe",
+   "priest",
+   "purity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "tithes",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "holy",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "ritual law",
+   "criterion": "jussive regulations with motive clauses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for it is unclean",
+    "gloss": "",
+    "class": "causal",
+    "who": "reason for burning"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.27.32",
+    "type": "callback",
+    "note": "'the tithe of the herd, or of the flock ... shall be holy unto the LORD'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.16a",
+  "ref": "Jub.32.16",
+  "end": "Jub.32.20",
+  "heb": "Thy name shall not be called Jacob, but Israel shall they name thy name. … I am the Lord who created the heaven and the earth … I will give to thy seed all the earth which is under heaven",
+  "gloss": "",
+  "claim": "The Lord appears to Jacob at night, names him Israel, identifies Himself as creator of heaven and earth, and promises increase, kings who will judge everywhere, and possession of the whole earth for his seed; then ascends.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "self-identification",
+   "name",
+   "kingship",
+   "creation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Israel",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "created",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "kings",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "theophany speech",
+   "criterion": "'the Lord appeared ... said' with 'I am' self-identification"
+  },
+  "setting": "Bethel, night of the twenty-second of the month; Jacob planning to build",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.10",
+    "type": "back_reference",
+    "note": "'thy name shall not be called any more Jacob, but Israel'"
+   },
+   {
+    "ref": "Gen.35.11",
+    "type": "back_reference",
+    "note": "'kings shall come out of thy loins'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.21a",
+  "ref": "Jub.32.21",
+  "end": "Jub.32.23",
+  "heb": "an angel descended from heaven with seven tablets in his hands, and he gave them to Jacob, and he read them and knew all that was written therein which would befall him and his sons throughout all the ages … Do not build this place, and do not make it an eternal sanctuary",
+  "gloss": "",
+  "claim": "The narrator states that in a night vision an angel brought Jacob seven tablets, he read what would befall him and his sons in all ages, and the angel forbade him to make Bethel an eternal sanctuary, telling him to dwell with Isaac, and that he would die in Egypt and be buried with his fathers.",
+  "speaker": {
+   "type": "other_being",
+   "name": "an angel",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "tablets",
+   "sanctuary",
+   "vision"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "seven tablets",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sanctuary",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "'he saw in a vision of the night, and behold' with angelic speech"
+  },
+  "setting": "Bethel, night vision",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for this is not the place",
+    "gloss": "",
+    "class": "causal",
+    "who": "the angel's prohibition"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.47.30",
+    "type": "callback",
+    "note": "burial with his fathers"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.24a",
+  "ref": "Jub.32.24",
+  "end": "Jub.32.26",
+  "heb": "do thou write down everything as thou hast seen and read … I will bring all things to thy remembrance. … he wrote down all the words which he had read and seen.",
+  "gloss": "",
+  "claim": "The angel tells Jacob that all will happen as read and to write it down; Jacob asks how he can remember, the angel promises to bring all to his remembrance, and Jacob writes down all he read and saw.",
+  "speaker": {
+   "type": "other_being",
+   "name": "an angel",
+   "mediator": null
+  },
+  "addressee": "Jacob",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "writing",
+   "memory",
+   "revelation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "write down",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "remembrance",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "vision dialogue",
+   "criterion": "angelic command and promise with narrated fulfilment"
+  },
+  "setting": "Bethel, night vision",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jub.23.32",
+    "type": "formula",
+    "note": "command to write down what is revealed"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.27a",
+  "ref": "Jub.32.27",
+  "end": "Jub.32.29",
+  "heb": "called its name 'Addition,' for this day was added … it is written on the heavenly tablets: wherefore it was revealed to him that he should celebrate it",
+  "gloss": "",
+  "claim": "The narrator states that Jacob celebrated an added day called Addition, as written on the heavenly tablets and revealed to him, appended to the seven feast days according to the count of days of the year.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "feast",
+   "calendar",
+   "heavenly tablets"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Addition",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "feast",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Bethel, end of the seven-day feast",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for this day was added",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of the name"
+   },
+   {
+    "marker": "other",
+    "heb": "that he should celebrate it",
+    "gloss": "",
+    "class": "content",
+    "who": "what was revealed"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.23.36",
+    "type": "callback",
+    "note": "eighth day after the seven days of the feast"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.30a",
+  "ref": "Jub.32.30",
+  "end": "Jub.32.32",
+  "heb": "Deborah Rebecca's nurse died, and they buried her beneath the city under the oak of the river, and he called the name of this place, 'The river of Deborah,' and the oak, 'The oak of the mourning of Deborah.",
+  "gloss": "",
+  "claim": "The narrator states that Deborah, Rebecca's nurse, died and was buried under the oak by the river; Rebecca returned home with provisions from Jacob, and Jacob followed to Kabratan.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "death",
+   "burial",
+   "place name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Deborah",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "oak",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Bethel, twenty-third of the month",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.8",
+    "type": "back_reference",
+    "note": "Deborah Rebekah's nurse buried beneath Bethel under an oak, 'Allon-bachuth'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.32.33a",
+  "ref": "Jub.32.33",
+  "end": "Jub.32.34",
+  "heb": "called his name 'Son of my sorrow '; for she suffered in giving him birth … the land of Ephrath, the same is Bethlehem",
+  "gloss": "",
+  "claim": "The narrator states that Rachel bore a son she named Son of my sorrow, whom Jacob named Benjamin, and died and was buried at Ephrath (Bethlehem), where Jacob set a pillar.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "birth",
+   "death",
+   "burial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Benjamin",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Ephrath",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Kabratan/Ephrath, eighth month",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for she suffered in giving him birth",
+    "gloss": "",
+    "class": "causal",
+    "who": "etiology of the name"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.18",
+    "type": "back_reference",
+    "note": "Ben-oni / Benjamin"
+   },
+   {
+    "ref": "Gen.35.19",
+    "type": "back_reference",
+    "note": "'Ephrath, which is Bethlehem'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Rachel's tomb tradition near Bethlehem",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.1a",
+  "ref": "Jub.33.1",
+  "end": "Jub.33.6",
+  "heb": "Reuben saw Bilhah, Rachel's maid, the concubine of his father, bathing in water … he lay with her … did not tell it to any one.",
+  "gloss": "",
+  "claim": "The narrator states that Reuben saw Bilhah bathing, entered her house at night, and lay with her while she slept; she cried out, he fled, and she lamented and told no one.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "incest",
+   "concubine"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Bilhah",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "lay with",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Near Magdaladra'ef, tenth month",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.22",
+    "type": "back_reference",
+    "note": "'Reuben went and lay with Bilhah his father's concubine'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Place name 'Magdaladra'ef' (33.1) is a transliteration of uncertain form."
+  }
+ },
+ {
+  "id": "Jub.33.7a",
+  "ref": "Jub.33.7",
+  "end": "Jub.33.9",
+  "heb": "I am not clean for thee, for I have been defiled as regards thee … any man who uncovers his father's skirt his deed is wicked exceedingly, for he is abominable before the Lord.",
+  "gloss": "",
+  "claim": "The narrator states that Bilhah told Jacob she was defiled for him; Jacob was very angry with Reuben and did not approach her again; any man who uncovers his father's skirt is abominable before the Lord.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "any man who uncovers his father's skirt (Reuben)",
+    "ref": "Jub.33.9",
+    "note": "wicked exceedingly, abominable before the Lord"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "incest",
+   "purity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "defiled",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "father's skirt",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Jacob's return",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "because he had uncovered his father's skirt",
+    "gloss": "",
+    "class": "causal",
+    "who": "Jacob's anger"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.23.1",
+    "type": "callback",
+    "note": "'uncover his father's skirt' (Hebrew Deut 23:1)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.10a",
+  "ref": "Jub.33.10",
+  "end": "Jub.33.12",
+  "heb": "it is written and ordained on the heavenly tablets that a man should not lie with his father's wife … Cursed be he who lieth with the wife of his father, for he hath uncovered his father's shame'; and all the holy ones of the Lord said 'So be it; so be it.",
+  "gloss": "",
+  "claim": "The narrating angel declares that the heavenly tablets forbid lying with one's father's wife on pain of death for both; nothing unclean may be in God's chosen nation; it is written a second time as a curse to which the holy ones answered 'So be it'.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "incest",
+   "heavenly tablets",
+   "curse"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "heavenly tablets",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "cursed",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "apodictic law with curse",
+   "criterion": "prohibition, death penalty, and quoted curse with response"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "for they have wrought uncleanness on the earth",
+    "gloss": "",
+    "class": "causal",
+    "who": "ground of penalty"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.27.20",
+    "type": "quotation",
+    "note": "'Cursed be he that lieth with his father's wife; because he uncovereth his father's skirt'"
+   },
+   {
+    "ref": "Lev.20.11",
+    "type": "callback",
+    "note": "death for both who lie with the father's wife"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.13a",
+  "ref": "Jub.33.13",
+  "end": "Jub.33.14",
+  "heb": "there is no atonement for ever to atone for the man who has committed this … to no man who does so in Israel is it permitted to remain alive a single day",
+  "gloss": "",
+  "claim": "The narrating angel tells Moses to command Israel to keep this word, which carries death without atonement by stoning; no such man may live a single day.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "incest",
+   "atonement",
+   "stoning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "atonement",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "stoned",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "command and law",
+   "criterion": "imperative to Moses with penalty clauses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they observe this word",
+    "gloss": "",
+    "class": "content",
+    "who": "command"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.15a",
+  "ref": "Jub.33.15",
+  "end": "Jub.33.17",
+  "heb": "let them not say: to Reuben was granted life and forgiveness … For until that time there had not been revealed the ordinance and judgment and law in its completeness for all",
+  "gloss": "",
+  "claim": "The narrating angel says no one should argue from Reuben's being spared, because the law had not been fully revealed until then; in Moses' days it is revealed as an everlasting law without atonement.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "topics": [
+   "revelation",
+   "forgiveness",
+   "law"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "revealed",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "everlasting law",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "legal argument",
+   "criterion": "anticipated objection and reply with 'for'"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "For until that time there had not been revealed",
+    "gloss": "",
+    "class": "causal",
+    "who": "explains Reuben's survival"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.18a",
+  "ref": "Jub.33.18",
+  "end": "Jub.33.20",
+  "heb": "do thou, Moses, write (it) down for Israel that they may observe it, and do according to these words, and not commit a sin unto death; for the Lord our God is judge, who respects not persons and accepts not gifts … there is no greater sin than the fornication which they commit on earth; for Israel is a holy nation unto the Lord its God, and a nation of inheritance, and a priestly and royal nation",
+  "gloss": "",
+  "claim": "The narrating angel tells Moses to write this for Israel so they keep it and are not destroyed, since God is an impartial judge; there is no greater sin than fornication, for Israel is a holy, priestly and royal nation.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "law",
+   "god_nature"
+  ],
+  "topics": [
+   "writing",
+   "fornication",
+   "holiness",
+   "judge"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "write",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "holy nation",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "fornication",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "command about the text",
+   "criterion": "imperative to Moses with motive clauses"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they may observe it",
+    "gloss": "",
+    "class": "purpose",
+    "who": "writing for Israel"
+   },
+   {
+    "marker": "other",
+    "heb": "that they may hear and observe",
+    "gloss": "",
+    "class": "purpose",
+    "who": "telling the covenant words"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "there is no greater sin than the fornication",
+   "note": "fornication ranked the greatest sin."
+  },
+  "links": [
+   {
+    "ref": "Deut.10.17",
+    "type": "callback",
+    "note": "'regardeth not persons, nor taketh reward'"
+   },
+   {
+    "ref": "Exod.19.6",
+    "type": "callback",
+    "note": "'a kingdom of priests, and an holy nation'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.33.21a",
+  "ref": "Jub.33.21",
+  "end": "Jub.33.23",
+  "heb": "these were the names of the sons of Jacob … Isaac rejoiced exceedingly",
+  "gloss": "",
+  "claim": "The narrator states that Jacob and his sons dwelt near Isaac and Rebecca, lists the sons by mother and Dinah, and says the grandparents blessed them and Isaac rejoiced.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "genealogy",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "sons of Jacob",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "first-born",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "name list",
+   "criterion": "'these were the names' list within narrative"
+  },
+  "setting": "House of Abraham, third year of the sixth week",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.23",
+    "type": "back_reference",
+    "note": "sons of Leah, Rachel, Bilhah, Zilpah"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.34.1a",
+  "ref": "Jub.34.1",
+  "end": "Jub.34.5",
+  "heb": "the seven kings of the Amorites assembled themselves together against them … for this reason remained with his father",
+  "gloss": "",
+  "claim": "The narrator states that while Jacob's sons pastured near Shechem, seven Amorite kings (named) gathered to kill them and take their cattle; Jacob, Levi, Judah, Joseph and Benjamin were with the sorrowful Isaac.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "amorite"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "kings of the Amorites",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "Shechem",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Pastures of Shechem, sixth year of the week",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "to slay them",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Amorite kings"
+   },
+   {
+    "marker": "other",
+    "heb": "for his spirit was sorrowful",
+    "gloss": "",
+    "class": "causal",
+    "who": "why they stayed"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Toponyms Tappuah, Beth-horon",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.34.6a",
+  "ref": "Jub.34.6",
+  "end": "Jub.34.9",
+  "heb": "he slew them in the pastures of Shechem … until the day that he and his sons went down into Egypt.",
+  "gloss": "",
+  "claim": "The narrator states that Jacob with his sons and servants, six thousand men, killed the kings, recovered his herds, imposed tribute, built Robel and Tamnatares, and the Amorites served him until he went to Egypt.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "tribute"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "tribute",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "sword",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Shechem region",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they should pay him tribute",
+    "gloss": "",
+    "class": "purpose",
+    "who": "Jacob"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Toponyms Robel, Tamnatares (Timnath)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.34.10a",
+  "ref": "Jub.34.10",
+  "end": "Jub.34.14",
+  "heb": "they sold him to Ishmaelite merchants, and they brought him down into Egypt, and they sold him to Potiphar, the eunuch of Pharaoh, the chief of the cooks, priest of the city of 'Elew. … An evil beast hath devoured Joseph",
+  "gloss": "",
+  "claim": "The narrator states that Joseph's brothers plotted to kill him, sold him to Ishmaelites who sold him in Egypt to Potiphar, sent his blood-dipped coat to Jacob on the tenth of the seventh month, and Jacob mourned and refused comfort.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the sons of Jacob",
+    "ref": "Jub.34.11",
+    "note": "dealt treacherously with Joseph"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "slavery",
+   "mourning",
+   "deception"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "sold",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "coat",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Dothan; Jacob's house, tenth of seventh month",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.37.28",
+    "type": "back_reference",
+    "note": "sold to Ishmaelites"
+   },
+   {
+    "ref": "Gen.37.33",
+    "type": "back_reference",
+    "note": "'an evil beast hath devoured him'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Egyptian title 'chief of the cooks'; city 'Elew (Heliopolis/On?)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "''Elew' (34.11) and Potiphar's added title 'priest' depend on transliteration; identification uncertain."
+  }
+ },
+ {
+  "id": "Jub.34.15a",
+  "ref": "Jub.34.15",
+  "end": "Jub.34.17",
+  "heb": "there came these three mournings upon Israel in one month. … Let me go down to the grave mourning for my son",
+  "gloss": "",
+  "claim": "The narrator states that Bilhah died mourning Joseph and Dinah also died, three mournings in one month; they were buried near Rachel's tomb, and Jacob mourned Joseph a year.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "death",
+   "mourning",
+   "burial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "mournings",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "grave",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "'And ...' clause chain of past-tense events (Charles's rendering of Ge'ez narrative)"
+  },
+  "setting": "Same month",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.37.35",
+    "type": "back_reference",
+    "note": "'I will go down into the grave unto my son mourning'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.34.18a",
+  "ref": "Jub.34.18",
+  "end": "Jub.34.19",
+  "heb": "For this reason it is ordained for the children of Israel that they should afflict themselves on the tenth of the seventh month - on the day that the news which made him weep for Joseph came to Jacob his father - that they should make atonement for themselves thereon with a young goat on the tenth of the seventh month, once a year, for their sins; for they had grieved the affection of their father regarding Joseph his son. … so that they might cleanse themselves on that day once a year.",
+  "gloss": "",
+  "claim": "The narrating angel states that, because of this, Israel is ordained to afflict themselves and make atonement with a goat on the tenth of the seventh month once a year for their sins, since the sons grieved their father over Joseph.",
+  "speaker": {
+   "type": "other_being",
+   "name": "angel of the presence (the book's narrating angel)",
+   "mediator": null
+  },
+  "addressee": "Moses",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "atonement",
+   "fast",
+   "calendar"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "afflict themselves",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "atonement",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "young goat",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "etiological ordinance",
+   "criterion": "'For this reason it is ordained' with date and purpose"
+  },
+  "setting": "Book frame: the angel of the presence dictates to Moses",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "that they should make atonement for themselves thereon with a young goat",
+    "gloss": "",
+    "class": "purpose",
+    "who": "the ordinance"
+   },
+   {
+    "marker": "other",
+    "heb": "so that they might cleanse themselves on that day once a year",
+    "gloss": "",
+    "class": "purpose",
+    "who": "the ordinance"
+   },
+   {
+    "marker": "other",
+    "heb": "for they had grieved the affection of their father",
+    "gloss": "",
+    "class": "causal",
+    "who": "origin of the day"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.16.29",
+    "type": "callback",
+    "note": "'in the seventh month, on the tenth day ... ye shall afflict your souls'"
+   },
+   {
+    "ref": "Lev.16.34",
+    "type": "callback",
+    "note": "atonement 'once a year'"
+   },
+   {
+    "ref": "Jub.34.12",
+    "type": "back_reference",
+    "note": "the coat sent 'on the tenth of the seventh month'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Jub.34.20a",
+  "ref": "Jub.34.20",
+  "end": "Jub.34.21",
+  "heb": "the sons of Jacob took unto themselves wives … Simeon repented, and took a second wife from Mesopotamia",
+  "gloss": "",
+  "claim": "The narrator lists the wives of Jacob's twelve sons, noting Canaanite, Aramean and Egyptian origins, and states that Simeon repented and took a second wife from Mesopotamia.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Moses (implied hearer of the account dictated to him in the book's frame)",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Simeon",
+    "ref": "Jub.34.21",
+    "note": "repented (of his Canaanite marriage)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "marriage",
+   "genealogy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "wives",
+    "gloss": "English (translation)"
+   },
+   {
+    "lemma": "repented",
+    "gloss": "English (translation)"
+   }
+  ],
+  "form": {
+   "label": "name list",
+   "criterion": "'the name of X's wife' list"
+  },
+  "setting": "After Joseph's disappearance",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ }
+]

@@ -1,0 +1,466 @@
+{
+ "unit": "Jub-03",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "Jub.16.20a",
+   "ref": "Num.29.13",
+   "reason": "Num 29:13 prescribes thirteen bulls, two rams and fourteen lambs (the he-goat at 29:16), while Jub 16 has two oxen, two rams and seven sheep; no wording is shared and the link was thematic."
+  },
+  {
+   "op": "set",
+   "id": "Jub.17.8a",
+   "field": "flag",
+   "value": {
+    "reason": "The Nebaioth name etiology ('The Lord was nigh to me') is not in Genesis and its wordplay is not recoverable from the English; speaker of 17.14 'she said' may be Ishmael's wife or Hagar"
+   },
+   "reason": "The flag was stored as a bare string; it is now an object with 'reason', as the schema requires, with its wording unchanged."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jub.18.13a",
+   "ref": "2Chr.3.1",
+   "reason": "The link rested on 'Moriah', which does not stand in Jub 18 (18.13 names 'Mount Sion'); the passages share no wording."
+  },
+  {
+   "op": "set",
+   "id": "Jub.19.16a",
+   "field": "claim",
+   "value": "Abraham, seeing Esau's deeds, charges Rebecca to watch over Jacob, declaring that the Lord will choose him as a people for His possession above all peoples, that he loves Jacob beyond all his sons, that in Jacob's seed his name and the names of his fathers back to Adam shall be blessed, and that 'these' (referent uncertain) shall serve to lay the foundations of the heaven, strengthen the earth and renew the luminaries.",
+   "reason": "19.24 says the names 'shall be blessed' in Jacob's seed, not that they belong to it, and the referent of 'these' in 19.25 is uncertain, as the flag notes; the claim had resolved it."
+  },
+  {
+   "op": "set",
+   "id": "Jub.20.6a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "lest ye make our name a curse",
+     "gloss": "lest ye make our name a curse",
+     "class": "negative_purpose",
+     "who": "Abraham (warning)"
+    },
+    {
+     "marker": "other",
+     "heb": "that He may have pleasure in you and grant you His mercy",
+     "gloss": "that He may have pleasure in you and grant you His mercy",
+     "class": "purpose",
+     "who": "the sons' worship, as Abraham urges"
+    },
+    {
+     "marker": "other",
+     "heb": "that they may be blessed as I am",
+     "gloss": "that they may be blessed as I am",
+     "class": "purpose",
+     "who": "your sons (the nearer antecedent in 20.10)"
+    }
+   ],
+   "reason": "In 20.10 the nearer antecedent of 'they' in 'that they may be blessed as I am' is 'your sons', not 'the nations'."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'The days of the forefathers were many ... and were good' sets a contrast with the present short days but contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.22a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "that they may be saved from the hand of the sinners",
+     "gloss": "",
+     "class": "content",
+     "who": "the people's prayer"
+    }
+   ],
+   "reason": "'the deeds of this generation' is the object on which the punishment 'shall befall' (23.22), not a causal clause."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Jacob became the elder, and Esau was brought down from his dignity' states a change of status and birthright with no comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Be lord over thy brethren' states lordship and contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.25a",
+   "field": "claim",
+   "value": "The narrator states that Esau came with his meal; Isaac, astonished, said he had already blessed the other and he would be blessed; Esau cried out; Isaac said Jacob came with guile, Esau said Jacob had supplanted him twice; Isaac said he had made Jacob his lord and given him all his brethren for servants, and Esau pleaded for a blessing for himself also.",
+   "reason": "The claim omitted Isaac's statement at 26.31 ('I have made him thy lord, and all his brethren have I given to him for servants') and Esau's plea at 26.32."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.33a",
+   "field": "priority",
+   "value": null,
+   "reason": "'thou wilt serve thy brother' states subordination and contains no comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Jub.27.25a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "so that I come again to my father's house in peace",
+     "gloss": "",
+     "class": "purpose",
+     "who": "Jacob's vow"
+    }
+   ],
+   "reason": "'so that I come again to my father's house in peace' (27.27) is a purpose or result clause inside the protasis of the vow, not itself the condition."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "'to give the younger before the elder' states a sequence of giving in marriage, not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.6b",
+   "field": "priority",
+   "value": null,
+   "reason": "'the elder, one gives first and after her the younger' states a sequence, not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.6b",
+   "field": "ambiguity",
+   "value": "Whether the second half of 28.6 ('And it is not right to do this; for thus it is ordained ...') continues Laban's words or is the angel's comment is not marked in the text; it is read as the angel's comment, followed by the command to Moses in 28.7.",
+   "reason": "The attribution of the second half of 28.6 to the angel is a reading the text does not mark, and it was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.11a",
+   "field": "claim",
+   "value": "The narrator states that the Lord opened Leah's womb, while Rachel's womb was closed, for the Lord saw that Leah was hated and Rachel loved, and that Leah bore Reuben, Simeon, Levi and Judah on stated dates.",
+   "reason": "28.12 is passive ('the womb of Rachel was closed') and does not name the Lord as the one who closed it."
+  },
+  {
+   "op": "renote",
+   "id": "Jub.28.11a",
+   "ref": "Gen.29.31",
+   "note": "'וַיַּרְא יְהוָה כִּי־שְׂנוּאָה לֵאָה וַיִּפְתַּח אֶת־רַחְמָהּ' (Gen 29:31) ~ 'the Lord opened the womb of Leah ... for the Lord saw that Leah was hated' (Jub 28.11-12)",
+   "reason": "The note quoted an English rendering of Gen 29:31, which does not stand in the Hebrew text cited; the Hebrew is now quoted verbatim beside the Jubilees wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.19.16a",
+   "finding": "Source defects: 19.24 'Noab', 23.11 'old age Land all their know- ledge', 24.12 'Gelar', 24.26 'Or his host', 26.11 'rainment', 28.19 'Napthali'.",
+   "reason": "Slips of the digital Charles text, mostly flagged by the covering entries; the ORIG column is not altered by correction operations, and none of the slips changes what an entry states."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.14a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.16a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.19a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.22a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.26a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.29a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.23.32a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's direct address to Moses (commentary or ordinance in the second person), which is typed other_being; the name is made uniform as 'angel of the presence'."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.3a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.24a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.24.33a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's direct address to Moses (commentary or ordinance in the second person), which is typed other_being; the name is made uniform as 'angel of the presence'."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.10a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.26.25a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.27.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.27.19a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.6b",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's direct address to Moses (commentary or ordinance in the second person), which is typed other_being; the name is made uniform as 'angel of the presence'."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Jub.28.16a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The narrating voice is named 'angel of the presence' in Jub.16.20a-22.25a and in the narrator entries of the other Jubilees units; entries from 23.1a had left the name empty, which is made consistent."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,49 @@
+{
+ "book": "Mark",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.from",
+   "problem": "The lane's lower bound (50) is the upper figure of an early-date position whose own lower bound is null (Crossley, before c. 50: None..50; Clement, None..68). The lane therefore does not envelope that position and narrows the range by convention, not by evidence. The Pauline analyst (Eph, Col, 2Thess, Pastorals) and the Hebrews-Revelation analyst (Heb, Jas, 1-2Pet, Rev) set the lane bound to null whenever a position's bound is open; the Gospels/Acts analyst alone substitutes a number. Similar evidence therefore yields a numeric envelope here and null elsewhere.",
+   "evidence": "Computed the envelope of timeline.written.positions with a script: at least one position has from=null, yet the lane gives from=50. Compared with Eph.json, Col.json, 2Thess.json, 1Tim.json, Heb.json, Rev.json, whose lanes carry null where any position is open.",
+   "proposed_fix": "Set timeline.written.from to null and add to basis: 'Lower bound open: the early-date position (Crossley, before c. 50: None..50; Clement, None..68) gives only an upper figure.' Alternatively, record the holder's own lower figure once verified from the work, and use it."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[1]",
+   "problem": "Position 'Irenaeus and anti-Marcionite prologue: after Peter's death; lower bound from the Neronian persecution of 64', tiers '3, 4'. Tacitus (tier 3) does not mention Peter, and the record itself notes that Irenaeus' word is exodos ('departure'), which may mean departure rather than death. The bound 64 and the reading 'death' are presumptions stated as a position.",
+   "evidence": "witnesses[1].states ('After the departure (exodos) of Peter and Paul'); witnesses[8].direct_or_inference ('it does not mention Mark, Peter or any writing').",
+   "proposed_fix": "Change to from: null, tiers '4'; label: 'After the exodos (departure or death) of Peter and Paul (Irenaeus); after Peter's death (anti-Marcionite prologue, date contested); no year given.' Move 64 into a note as an inference resting on the unverified tradition of Peter's death under Nero."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read",
+   "problem": "The 'read' lane extends to c. 170-180 by adding attestation termini (Papias, Muratorian Fragment, Irenaeus) as positions. These are latest dates by which the book existed or was named, not the first audience's reception, which the brief defines as the 'read' lane. The Pauline and Hebrews-Revelation analysts set 'read' equal to the composition positions. Across the three analysts the same kind of evidence is placed in different lanes, so the three-time band is not comparable from book to book.",
+   "evidence": "Mark.json timeline.read.positions contain 'None..130' (Papias) and/or 'None..170'/'None..180' (Muratorian, Irenaeus); compare Rom.json, Phil.json, Heb.json, Rev.json, where read = written positions.",
+   "proposed_fix": "Make timeline.read follow the composition positions only (first audience on receipt, by inference), as in the other two corpora. Move the attestation termini into timeline.written as explicit 'terminus ante quem' positions (from null, to = year) or into the basis text, and apply the same rule in all 27 New Testament records."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses; conflicts",
+   "problem": "Missing witnesses that bear directly on the timing conflict recorded in conflicts[0]: Eusebius EH 2.15 (Clement: Peter ratified the writing; flagged unresolved), EH 2.16 and 2.24 (Mark in Egypt; Annianus succeeded him in the eighth year of Nero), and Jerome, De viris illustribus 8 (Mark died in Nero's eighth year at Alexandria). The latter two set Mark's death c. AD 62, before the traditional death of Peter, in tension with the reading of Irenaeus as 'after Peter's death'. The Muratorian Fragment's damaged first line, commonly taken of Mark, is also absent.",
+   "evidence": "witnesses[] lacks Eusebius book 2 and Jerome; conflicts[] does not record the Alexandrian tradition.",
+   "proposed_fix": "Add the witnesses (tier 4 and 5) with links found by search, and add a conflict: 'Eusebius (EH 2.24) and Jerome (Vir. ill. 8) place Mark's death or succession in Nero's eighth year, which sits uneasily with composition after Peter's death; not harmonized.'"
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[5]",
+   "problem": "Tertullian, Against Marcion 4.5 is reported but marked as not confirmed, and duplicated in scholarship[12] as tier 4 under 'scholarship'.",
+   "evidence": "witnesses[5].direct_or_inference; scholarship[12].tier = 4.",
+   "proposed_fix": "Open 4.5 and confirm; remove the tier-4 primary text from scholarship[]."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[7].link; scholarship[2].link; scholarship[7].link",
+   "problem": "Link host or path is malformed or non-canonical: https://wikipedia.com/wiki/Mark_16:8; https://wikipedia.com/wiki/Griesbach_theory; https://wikipedia.com/wiki/Jesus_and_the_Eyewitnesses.",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

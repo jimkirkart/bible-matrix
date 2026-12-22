@@ -1,0 +1,193 @@
+{
+ "unit": "1Esd-01",
+ "ops": [
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "1.4",
+   "english": "And said, Ye shall no more bear the ark upon your shoulders: now therefore serve the Lord your God, and minister unto his people Israel, and prepare you after your families and kindreds, According as David the king of Israel prescribed, and according to the magnificence of Solomon his son: [KJV 1:4, 1:5a] [wording corrected; the digital source text reads \"And said, Ye shall no more bear the ark upon your shoulders: now therefore serve the Lord your God, and minister unto his people Israel, and prepare you after your families and kindreds,\"]",
+   "reason": "The ORIG line for 1.4 ends with 'κατὰ τὴν γραφὴν Δαυεὶδ ... Σαλωμὼν τοῦ υἱοῦ αὐτοῦ' (KJV 1:5a), but that English stood on the 1.5 line; the clause is moved, without change of wording, to the line whose Greek it renders."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "1.5",
+   "english": "and standing in the temple according to the several dignity of the families of you the Levites, who minister in the presence of your brethren the children of Israel, [KJV 1:5b] [wording corrected; the digital source text reads \"According as David the king of Israel prescribed, and according to the magnificence of Solomon his son: and standing in the temple according to the several dignity of the families of you the Levites, who minister in the presence of your brethren the children of Israel,\"]",
+   "reason": "The clause 'According as David ... Solomon his son' renders Greek printed on the 1.4 line and is moved there; the remaining KJV wording is unchanged."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "1.11",
+   "english": "And they roasted the passover with fire, as appertaineth: as for the sacrifices, they sod them in brass pots and pans with a good savour, And set them before all the people: [KJV 1:12, 1:13a] [wording corrected; the digital source text reads \"And they roasted the passover with fire, as appertaineth: as for the sacrifices, they sod them in brass pots and pans with a good savour, [KJV 1:12]\"]",
+   "reason": "'καὶ ἀπήνεγκαν πᾶσι τοῖς ἐκ τοῦ λαοῦ' ends the ORIG 1.11 line, but its English ('And set them before all the people') stood on the 1.12 line; the clause is moved without change of wording."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "1.12",
+   "english": "And afterward they prepared for themselves, and for the priests their brethren, the sons of Aaron. [KJV 1:13b] [wording corrected; the digital source text reads \"And set them before all the people: and afterward they prepared for themselves, and for the priests their brethren, the sons of Aaron. [KJV 1:13]\"]",
+   "reason": "The opening clause renders Greek printed on the 1.11 line and is moved there; the remaining KJV wording is unchanged apart from the initial capital."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "4.18",
+   "english": "Yea, and if men have gathered together gold and silver, or any other goodly thing, do they not love a woman which is comely in favour and beauty? And letting all those things go, do they not gape, and even with open mouth fix their eyes fast on her; and have not all men more desire unto her than unto silver or gold, or any goodly thing whatsoever? [KJV 4:18, 4:19] [wording corrected; the digital source text reads \"Yea, and if men have gathered together gold and silver, or any other goodly thing, do they not love a woman which is comely in favour and beauty?\"]",
+   "reason": "The ORIG 4.18 line includes verse 19 after the numeral ¹⁹, but the English gave only KJV 4:18; the KJV 4:19 wording is appended so that the English covers the Greek shown."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "5.10",
+   "english": "The sons of Ares, seven hundred fifty and six: [KJV 5:10] [wording corrected; the digital source text reads \"[Included in the KJV English given at v. 5:9]\"]",
+   "reason": "The 5.10 line pointed to the English of 5.9, but the English for 'υἱοὶ Ἀρές, ἑπτακόσιοι πεντήκοντα ἕξ' stood on the 5.11 line; the KJV 5:10 wording is placed on its own line."
+  },
+  {
+   "op": "settext",
+   "book": "1Esd",
+   "key": "5.11",
+   "english": "The sons of Phaath Moab, two thousand eight hundred and twelve: [KJV 5:11] [wording corrected; the digital source text reads \"The sons of Ares, seven hundred fifty and six: The sons of Phaath Moab, two thousand eight hundred and twelve: [KJV 5:10-11]\"]",
+   "reason": "KJV 5:10 is moved to the 5.10 line, whose Greek it renders; the 5.11 line keeps KJV 5:11 unchanged. The Saphat clause on the 5.9 line has no counterpart in the file's 5.9 Greek and is a base-text difference recorded on 1Esd.5.9a."
+  },
+  {
+   "op": "nochange",
+   "id": "1Esd.2.1a",
+   "finding": "ORIG OCR defects (2.1 'ῥήΒασιλεύοντος ματος', 5.21 'δύοΝειφεῖς', 5.28 porters list, 1.26 'Μετααδδοῦς').",
+   "reason": "These are faults of the source Greek, not of the entries; 1Esd.2.1a, 1Esd.5.9a, 1Esd.5.26a and 1Esd.1.26a already flag each of them, and the printed Greek is not altered by correction operations."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Esd.1.21a",
+   "ref": "2Kgs.23.26",
+   "reason": "1 Esd 1.22 ('οἱ λόγοι τοῦ κυρίου ἀνέστησαν ἐπὶ Ἰσραήλ') and 2 Kgs 23:26 ('אַךְ לֹא־שָׁב יְהוָה מֵחֲרוֹן אַפּוֹ') share no wording, and the text draws no connection between them; the link was thematic only."
+  },
+  {
+   "op": "renote",
+   "id": "1Esd.1.37a",
+   "ref": "2Chr.36.8",
+   "note": "'וְתֹעֲבֹתָיו ... כְּתוּבִים עַל־סֵפֶר מַלְכֵי יִשְׂרָאֵל'",
+   "reason": "The note normalised the spelling to 'וְתוֹעֲבֹתָיו'; 2 Chr 36:8 prints the defective form 'וְתֹעֲבֹתָיו', which is now quoted verbatim."
+  },
+  {
+   "op": "renote",
+   "id": "1Esd.1.46a",
+   "ref": "2Chr.36.14",
+   "note": "'הִרְבּוּ לִמְעָול־מַעַל ... כְּכֹל תֹּעֲבוֹת הַגּוֹיִם וַיְטַמְּאוּ אֶת־בֵּית יְהוָה'",
+   "reason": "The note normalised 'לִמְעָול' to 'לִמְעוֹל'; the form printed in 2 Chr 36:14, 'לִמְעָול־מַעַל', is now quoted verbatim."
+  },
+  {
+   "op": "renote",
+   "id": "1Esd.5.7a",
+   "ref": "Ezra.2.1",
+   "note": "'וְאֵלֶּה בְּנֵי הַמְּדִינָה הָעֹלִים מִשְּׁבִי הַגּוֹלָה אֲשֶׁר הֶגְלָה נבוכדנצור'",
+   "reason": "The note gave the name as 'נְבוּכַדְנֶצַּר'; Ezra 2:1 prints the unpointed ketiv 'נבוכדנצור', which is now quoted verbatim."
+  },
+  {
+   "op": "renote",
+   "id": "1Esd.5.4a",
+   "ref": "Hag.1.1",
+   "note": "'זְרֻבָּבֶל בֶּן־שְׁאַלְתִּיאֵל ... וְאֶל־יְהוֹשֻׁעַ בֶּן־יְהוֹצָדָק'",
+   "reason": "Hag 1:1 reads 'וְאֶל־יְהוֹשֻׁעַ', not 'וִיהוֹשֻׁעַ'; the quotation now stands verbatim."
+  },
+  {
+   "op": "renote",
+   "id": "1Esd.5.4a",
+   "ref": "1Chr.5.40",
+   "note": "'וּשְׂרָיָה הוֹלִיד אֶת־יְהוֹצָדָק', matching 'Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ τοῦ Σαραίου' (1 Esd 5.5)",
+   "reason": "'וִיהוֹצָדָק' stands in 1 Chr 5:41, not 5:40; 5:40 reads 'וּשְׂרָיָה הוֹלִיד אֶת־יְהוֹצָדָק', which is now quoted and carries both names."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.5.4a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "the one who spoke wise words before Darius (Joakim or Zerubbabel; ὃς is ambiguous)",
+     "ref": "1Esd.5.6",
+     "note": "spoke wise words before Darius"
+    }
+   ],
+   "reason": "The evaluation assigned 'ὃς ἐλάλησεν ... λόγους σοφοὺς' to Zerubbabel, although the relative may refer to Joakim, as the entry's own ambiguity states."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "'τίς οὖν ὁ δεσπόζων αὐτῶν ... οὐχ αἱ γυναῖκες;' contains no comparative or superlative wording; 4.13-17 sets nothing explicitly above anything else."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Esd.4.13a",
+   "ref": "Hag.1.1",
+   "reason": "Hag 1:1 shares only the name Zerubbabel with 1 Esd 4.13; the text draws no connection to that passage."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Esd.4.13a",
+   "ref": "Ezra.2.2",
+   "reason": "Ezra 2:2 shares only the name Zerubbabel with 1 Esd 4.13; the text draws no connection to that passage."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "'οὐχὶ μέγας ὁ βασιλεὺς τῇ ἐξουσίᾳ αὐτοῦ;' holds no comparative, and 4.28-32 sets the king below nothing in comparative wording; the comparative of the speech stands at 4.35 and is recorded on 1Esd.4.33a."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.36a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἡ ἀλήθεια μένει καὶ ἰσχύει εἰς τὸν αἰῶνα' holds no comparative; the explicit ranking 'ἰσχυροτέρα παρὰ πάντα' (4.35) is already recorded on 1Esd.4.33a."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.39a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἡ μεγαλειότης τῶν πάντων αἰώνων' ascribes majesty to truth but compares nothing; the comparative of the speech (4.35) is recorded on 1Esd.4.33a."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.42a",
+   "field": "claim",
+   "value": "Darius tells Zerubbabel to ask what he wishes beyond what was written, since he was found wiser, and that he will sit next to the king and be called his kinsman.",
+   "reason": "The Greek is the comparative 'σοφώτερος', not a superlative; the gloss already reads 'wiser'."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.5.43a",
+   "field": "claim",
+   "value": "The narrator states that some family heads, on coming to the temple of God in Jerusalem, vowed to raise the house on its site as they were able and to give to the sacred treasury of the works 1,000 minas of gold, 5,000 of silver and 100 priestly robes, and that priests, Levites, people, singers and gatekeepers settled in Jerusalem, the land and the villages.",
+   "reason": "5.43-44 has the family heads vow ('ηὔξαντο') to raise the house 'καὶ δοῦναι', so the gift is part of the vow, not a reported payment."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.5.9a",
+   "field": "divergence",
+   "value": "Many names and numbers differ from Ezra 2:3-35 and Nehemiah 7:8-38 (unverified). The file's 'υἱοὶ Φορός, ἑβδομήκοντα δύο χιλιάδες' (5.9) against 2,172 in Ezra 2:3 is not secured as a textual difference, since the file's 5.9 is visibly defective.",
+   "reason": "The figure 72,000 had been presented as a textual difference although the file's 5.9 lacks the Saphat entry carried by the English and may be a digitisation fault."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.5.9a",
+   "field": "flag",
+   "value": {
+    "reason": "Several numbers are missing or garbled (5.16 υἱοὶ Ἀρσειφουρείθ without number; 5.18 Ζαμμώθ; 5.21 'δύοΝειφεῖς'); OCR faults 'δισχλιοι', 'ἐξακόσιοι'. 5.9 is defective: it lacks the sons of Saphat (present in the English), and its figure for the sons of Phoros (ἑβδομήκοντα δύο χιλιάδες) may be a digitisation fault; unverified against the printed edition."
+   },
+   "reason": "The defect of the file's 5.9 was not recorded in the flag."
+  },
+  {
+   "op": "set",
+   "id": "1Esd.4.18a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held a note on the file's verse numbering (4.19 printed inside 4.18), which is not a textual divergence; the entry's flag already records it."
+  }
+ ],
+ "unitemised": []
+}

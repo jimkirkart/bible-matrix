@@ -1,0 +1,21 @@
+{
+ "book": "Jude",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Missing major witnesses: Tertullian, On the Apparel of Women 1.3 (cites Jude in defending Enoch), Clement of Alexandria (Paedagogus 3.8.44; Stromata 3.2.11, naming Jude), and Origen (Commentary on Matthew 10.17, 'Jude wrote an epistle of few lines', and 17.30, 'if anyone accepts the epistle of Jude', recording doubt). These would also bear on conflicts[0]. Hegesippus on Jude's grandsons (EH 3.20) is flagged.",
+   "evidence": "witnesses[]; unresolved[2].",
+   "proposed_fix": "Add with links; add Origen's doubt to conflicts[0]."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written; timeline.read",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: all lanes are null although the Muratorian Fragment (counts Jude; c. 170 or fourth century) is already a witness; the Gospels analyst uses the same fragment as a numeric terminus (to 170) for Luke and Acts, and Tertullian/Clement (c. 200) and P72 would bound the late position. The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

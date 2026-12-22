@@ -1,0 +1,544 @@
+{
+ "book": "PrMan",
+ "name": "Prayer of Manasseh",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "PrMan 1-4",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Manasseh+1%3A1&version=NRSVUE",
+   "states": "Lord Almighty, God of our fathers, of Abraham, Isaac and Jacob, who made heaven and earth and bound the sea by the word of your command.",
+   "bearing": "Address to God; the prayer itself names no speaker."
+  },
+  {
+   "ref": "PrMan 9-10",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Manasseh+1%3A9&version=NRSVUE",
+   "states": "The suppliant has sinned more than the sand of the sea, is bent by many an iron fetter, and has set up abominations and multiplied offences.",
+   "bearing": "Internal details (iron fetter, abominations) match the Chronicler's account of Manasseh (2 Chr 33:2-7, 11); the identification of the speaker as Manasseh is from the title, not from the body."
+  },
+  {
+   "ref": "PrMan 11-13",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Manasseh+1%3A11&version=NRSVUE",
+   "states": "I bend the knee of my heart; I have sinned, Lord; release me; you are the God of those who repent.",
+   "bearing": "The prayer's own declared character: confession and petition for forgiveness."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Chr 33:12-13",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+33%3A12&version=NASB",
+   "states": "In distress Manasseh entreated the LORD and humbled himself; he prayed and God was moved, heard him and brought him back to Jerusalem.",
+   "bearing": "The canon reports that Manasseh prayed but does not give the words."
+  },
+  {
+   "ref": "2 Chr 33:18-19",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+33%3A18&version=NASB",
+   "states": "His prayer to his God is written among the records of the kings of Israel; his prayer and how God was entreated are written in the records of the Hozai (or: the seers).",
+   "bearing": "The canon names written sources containing Manasseh's prayer. Whether the extant Prayer of Manasseh reproduces or was composed to fill that reference is not stated by any text; identification is inference."
+  },
+  {
+   "ref": "2 Kgs 21:1-18",
+   "link": "https://www.biblegateway.com/passage/?search=2+Kings+21%3A1&version=NASB",
+   "states": "Kings records Manasseh's sins without captivity or repentance.",
+   "bearing": "A canonical account with no prayer; recorded as a difference from Chronicles."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Didascalia Apostolorum (Syriac), and Apostolic Constitutions 2.22",
+   "tier": 4,
+   "date": "Didascalia 3rd c. AD (scholarly dating); Apostolic Constitutions late 4th c. AD",
+   "states": "Apostolic Constitutions 2.22 (opened) narrates Manasseh's captivity, prayer, release and restoration and gives the full text of the prayer. The Syriac Didascalia, the source of this section, is reported in reference works to contain the same; it was not opened.",
+   "direct_or_inference": "Direct for the Apostolic Constitutions; the Didascalia as reported",
+   "link": "https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/35",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Codex Alexandrinus (Odes appended to the Psalter)",
+   "tier": 2,
+   "date": "5th century AD (not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to transmit the prayer among the Odes. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+   "verified": "fetched; reference article",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Qumran 4Q381 fragment 33",
+   "tier": 2,
+   "date": "manuscript; date not verified",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to contain a Hebrew prayer attributed to Manasseh king of Judah, distinct from the Greek prayer. Not verified in this pass.",
+   "direct_or_inference": "Not established (Direct as to a Hebrew prayer attributed to Manasseh, not the Greek prayer, if verified)",
+   "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+   "verified": "fetched; reference article; fragment number not confirmed",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Composed in Greek (or possibly a Semitic original) by an unknown Jewish author mostly dated to the 2nd or 1st century BC, possibly the first half of the 1st century AD, and before AD 70 (survey linked, opened); that it was written to supply the prayer referred to in 2 Chr 33:18-19 is the analyst's inference, not stated in that survey; earliest attestation in the Didascalia; transmitted in the Odes appended to the Psalter in some Greek codices.",
+   "holders": "Reference works (Wikipedia summary; Encyclopedia of the Bible); J. H. Charlesworth's OTP translation (vol. 2) is the standard English edition. Specific positions per scholar not verified this pass.",
+   "basis": "Language; 2 Chr 33:18-19; manuscript attestation.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+   "verified": "fetched"
+  },
+  {
+   "position": "Reference article.",
+   "holders": "Encyclopedia of the Bible (Bible Gateway), 'Prayer Manasses'",
+   "basis": "Reference",
+   "tier": 6,
+   "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Prayer-Manasses",
+   "verified": "fetched; reference article"
+  },
+  {
+   "position": "The prayer is a Greek composition by a Jewish author (Hebrew original asserted by Ewald and Budde but not proven), of undeterminable date and place; it stands among the Odes appended to the Psalms in some LXX manuscripts, at the end of 2 Chronicles in some Latin manuscripts, and in the Apostolic Constitutions (ii. 22) and the Didascalia.",
+   "holders": "Jewish Encyclopedia (1901-1906), 'Manasseh, Prayer of'",
+   "basis": "Not opened; basis not recorded.",
+   "tier": 6,
+   "link": "https://www.jewishencyclopedia.com/articles/10344-manasseh-prayer-of",
+   "verified": "fetched; reference article"
+  }
+ ],
+ "conflicts": [
+  "2 Kgs 21 records Manasseh with no repentance; 2 Chr 33:11-19 records captivity, prayer and restoration. The Prayer presupposes the Chronicles account. Recorded without harmonizing.",
+  "The attribution to Manasseh rests on the title and the Chronicles context; the body of the prayer does not name its speaker.",
+  "A Hebrew 'Prayer of Manasseh, king of Judah' is reported among Qumran texts (4Q381 33:8-11) that differs from the Greek prayer (reported; not verified this pass)."
+ ],
+ "author": {
+  "summary": "Traditionally Manasseh king of Judah, by the title in the manuscripts that transmit it (Odes; the Didascalia's narrative context), not in the body of the prayer (cf. 2 Chr 33:12-19); actual author not established.",
+  "detail": "The prayer's speaker is identified as Manasseh only by its title and setting, which follow 2 Chr 33:12-13, 18-19, where the Chronicler says Manasseh's prayer is written in the records of the kings and of the seers. No witness consulted claims to possess that source. Scholarship regards the extant prayer as a later composition by an unknown Jewish writer; this is inference."
+ },
+ "composition_date": {
+  "summary": "Not established; earliest attestation Didascalia (3rd c. AD); scholarship c. 2nd c. BC to 1st c. AD.",
+  "detail": "The text contains no date. Its first attestation in the witnesses consulted is the Didascalia Apostolorum, 3rd century AD (reported). Scholarly estimates (2nd c. BC to 1st c. AD) are inference from language and theology, not verified this pass."
+ },
+ "original_audience": {
+  "summary": "Within its setting: addressed to God. Actual first readers not established.",
+  "detail": "The prayer is addressed to the Lord (v. 1). Who first read or used it is not stated. Its later use is liturgical (Odes; church orders), which is reception.",
+  "basis": "direct: v. 1 (addressee God); first human readership not established"
+ },
+ "purpose_then": {
+  "summary": "Confession and plea for forgiveness (vv. 11-13), praising God as 'God of those who repent'.",
+  "detail": "The prayer's purpose is stated in its own petitions: release from sin and its punishment (vv. 12-13), with a vow of praise (v. 15). Whether it was composed to supply the prayer cited in 2 Chr 33:18-19 is inference."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication. 2 Chr 33:12-13, 18-19 report that Manasseh prayed and that his prayer was recorded; whether this text is, or was composed to supply, that prayer is not stated by any source (inference). Not cited elsewhere.",
+  "detail": "The canon itself only reports that Manasseh prayed and that the prayer was written in named records (2 Chr 33:18-19). No canonical book cites this text. Its placement among the Odes after the Psalter in some Greek codices is reported, not verified this pass."
+ },
+ "certainty": [
+  {
+   "claim": "Chronicles reports Manasseh's prayer and names written sources for it.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "The extant prayer is the prayer of 2 Chr 33.",
+   "tiers": "-",
+   "direct_or_inference": "Tradition by title",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date of composition.",
+   "tiers": "early Christian writers to c. AD 300, modern critical scholarship",
+   "direct_or_inference": "Inference; terminus ante quem from Didascalia",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Open the Didascalia (Connolly/Gibson editions) and Apostolic Constitutions 2.22 to verify the quotation and its framing.",
+  "Verify 4Q381 33 and its relation to the Greek prayer.",
+  "Original language (Greek or Semitic).",
+  "Manuscript placement in the Odes (Codex Alexandrinus) not verified."
+ ],
+ "timeline": {
+  "then": {
+   "from": -697,
+   "to": -642,
+   "basis": "Setting: Manasseh's captivity and repentance (2 Chr 33:11-13); BC dates from conventional regnal chronology (modern critical scholarship).",
+   "positions": [
+    {
+     "label": "Manasseh's reign (conventional)",
+     "from": -697,
+     "to": -642,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 250,
+   "basis": "Not established. Positions: the scholarly range and the earliest attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "scholarly range (reference works; Charlesworth, OTP vol. 2; not verified)",
+     "from": -200,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest attestation, Didascalia Apostolorum, 3rd c. AD (scholarly dating; not opened); no lower bound",
+     "from": null,
+     "to": 250,
+     "tiers": "early Christian writers to c. AD 300"
+    }
+   ]
+  },
+  "read": {
+   "from": -200,
+   "to": 100,
+   "basis": "Not established; the position mirrors the scholarly composition range. The Didascalia is attestation, not reception, and is recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "first readership not established; analyst's reckoning, mirroring the scholarly composition range",
+     "from": -200,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 250,
+   "witness": "Didascalia Apostolorum (3rd c. AD by scholarly dating; not opened)"
+  }
+ },
+ "books_json": {
+  "author": "Ascribed to Manasseh by manuscript title and context (Odes; Didascalia), not in the prayer's body; author unknown",
+  "certainty": "Attribution by title only; date not established",
+  "basis": "2 Chr 33:18-19 says Manasseh's prayer is written in the records of the kings and of the seers; the extant prayer names no speaker in its body. Earliest attestation: Didascalia (3rd c. AD); later Apostolic Constitutions 2.22. Scholarship: 2nd c. BC-1st c. AD (not verified).",
+  "audience": "Addressed to God; first human readers not established",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Didascalia Apostolorum (Syriac), and Apostolic Constitutions 2.22 (Didascalia 3rd c. AD (scholarly dating); Apostolic Constitutions late 4th c. AD). Source type: early Christian writers to c. AD 300. Apostolic Constitutions 2.22 (opened) narrates Manasseh's captivity, prayer, release and restoration and gives the full text of the prayer. The Syriac Didascalia, the source of this section, is reported in reference works to contain the same; it was not … Evidence: Direct for the Apostolic Constitutions; the Didascalia as reported.",
+    "link": "https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/35",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Codex Alexandrinus (Odes appended to the Psalter) (5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to transmit the prayer among the Odes. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Qumran 4Q381 fragment 33 (manuscript; date not verified). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to contain a Hebrew prayer attributed to Manasseh king of Judah, distinct from the Greek prayer. Not verified in this pass. Evidence: Not established (Direct as to a Hebrew prayer attributed to Manasseh, not the Greek prayer, if verified).",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched; reference article; fragment number not confirmed"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek (or possibly a Semitic original) by an unknown Jewish author mostly dated to the 2nd or 1st century BC, possibly the first half of the 1st century AD, and before AD 70 (survey … Held by: Reference works (Wikipedia summary; Encyclopedia of the Bible); J. H. Charlesworth's OTP translation (vol. 2) is the standard English edition. …. Basis: Language; 2 Chr 33:18-19; manuscript attestation.",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Reference article. Held by: Encyclopedia of the Bible (Bible Gateway), 'Prayer Manasses'. Basis: Reference",
+    "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Prayer-Manasses",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: The prayer is a Greek composition by a Jewish author (Hebrew original asserted by Ewald and Budde but not proven), of undeterminable date and place; it stands among the Odes appended to the Psalms in … Held by: Jewish Encyclopedia (1901-1906), 'Manasseh, Prayer of'. Basis: Not opened; basis not recorded.",
+    "link": "https://www.jewishencyclopedia.com/articles/10344-manasseh-prayer-of",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Chronicles reports Manasseh's prayer and names written sources for it.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "The extant prayer is the prayer of 2 Chr 33.: confidence Contested; Tradition by title; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Low; Inference; terminus ante quem from Didascalia; supported by early Christian writers to c. AD 300, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of events: Setting: Manasseh's captivity and repentance (2 Chr 33:11-13); BC dates from conventional regnal chronology (modern critical scholarship). Positions: Manasseh's reign (conventional) (697–642 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: the scholarly range and the earliest attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarly range (reference works; Charlesworth, OTP vol. 2; not verified) (200 BC – AD 100; modern critical scholarship); upper bound: earliest attestation, Didascalia Apostolorum, 3rd c. AD (scholarly dating; not opened); no lower bound (by AD 250 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; the position mirrors the scholarly composition range. The Didascalia is attestation, not reception, and is recorded under timeline.attested. Positions: first readership not established; analyst's reckoning, mirroring the scholarly composition range (200 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: v. 1 (addressee God); first human readership not established",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 697–642 BC. Written: by AD 250 (earlier limit not established). First received: 200 BC – AD 100."
+ },
+ "sources": [
+  {
+   "title": "Apostolic Constitutions (BKV), Book 2 division",
+   "link": "https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/35",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jewish Encyclopedia, Manasseh, Prayer of",
+   "link": "https://www.jewishencyclopedia.com/articles/10344-manasseh-prayer-of",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, Prayer of Manasseh",
+   "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+   "verified": "fetched"
+  },
+  {
+   "title": "Encyclopedia of the Bible, Prayer Manasses",
+   "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Prayer-Manasses",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "function_in_corpus.summary",
+   "change": "Replaced the statement that the book gives words to the Chronicler's prayer with a statement that the canon gives no explicit indication and that the identification is inference.",
+   "reason": "An inference was stated as the canon's use of the book."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses; scholarship",
+   "change": "Added Codex Alexandrinus (Odes) and 4Q381 frg. 33 as unverified material-evidence entries; moved the Jewish Encyclopedia to scholarship.",
+   "reason": "No manuscript witness was entered; a modern reference work stood among the witnesses."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "author.summary; books_json.author",
+   "change": "Specified where the ascription is found.",
+   "reason": "The project text has no title line; the title varies among witnesses."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3c, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lower bound set to null; the Didascalia removed from the read lane and recorded under timeline.attested; holders named.",
+   "reason": "Attestation is not reception; a one-sided figure may not serve as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (7 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'search' -> 'fetched'; direct_or_inference, states corrected from the opened page",
+   "reason": "Opened (Constitutions of the Holy Apostles, Book II, section XXII, BKV/ANF 7). It narrates Manasseh's captivity, prayer, release and restoration, and includes the full prayer. The Didascalia was not opened; its inclusion of the prayer remains as reported in reference works."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Constitutions of the Holy Apostles, Book II, section XXII, BKV/ANF 7). It narrates Manasseh's captivity, prayer, release and restoration, and includes the full prayer. The Didascalia was not opened; its inclusion of the prayer remains as reported in reference works."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Prayer of Manasseh'). Most scholars: Greek, a minority a Semitic original; most date it to the 2nd or 1st century BC, possibly the first half of the 1st century AD, 'in any case before 70 AD'; the page notes 2 Chr 33:19 mentions a prayer but does not say the composition was made to supply it; it reports a Hebrew prayer of Manasseh at Qumran (4Q381). The purpose clause is marked as the analyst's inference."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Prayer of Manasseh'). Most scholars: Greek, a minority a Semitic original; most date it to the 2nd or 1st century BC, possibly the first half of the 1st century AD, 'in any case before 70 AD'; the page notes 2 Chr 33:19 mentions a prayer but does not say the composition was made to supply it; it reports a Hebrew prayer of Manasseh at Qumran (4Q381). The purpose clause is marked as the analyst's inference."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; reference article\"",
+   "reason": "The Encyclopedia of the Bible article places the prayer among the Odes appended to the Psalms in Codex A (5th century), gives Syriac Didascalia II.21 as the earliest literary evidence followed by the Apostolic Constitutions, dates it between the 2nd century BC and 1st century AD (likely the Maccabean era), and leaves the original language uncertain."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Prayer_of_Manasseh\"",
+   "reason": "The article states that 'the fifth-century Codex Alexandrinus' includes the prayer 'among fourteen Odes appearing just after the Psalms', confirming the entry and its date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].verified",
+   "change": "\"none\" -> \"fetched; reference article\"",
+   "reason": "The article states that 'the fifth-century Codex Alexandrinus' includes the prayer 'among fourteen Odes appearing just after the Psalms', confirming the entry and its date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Prayer_of_Manasseh\"",
+   "reason": "The article confirms that a different Hebrew work of the same title was found at Qumran but cites it as '4Q381:17', not fragment 33, and gives no date; the fragment number therefore needs a primary or catalogue source before it is relied on."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; reference article; fragment number not confirmed\"",
+   "reason": "The article confirms that a different Hebrew work of the same title was found at Qumran but cites it as '4Q381:17', not fragment 33, and gives no date; the fragment number therefore needs a primary or catalogue source before it is relied on."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; reference article\"",
+   "reason": "The Jewish Encyclopedia article by C. H. Toy and J. F. McLaughlin gives the prayer's witnesses (LXX Odes, Latin manuscripts after 2 Chronicles, Apostolic Constitutions ii. 22, Didascalia) and leaves its date and place of origin undetermined."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].position",
+   "change": "\"Reference article on the prayer's witnesses and origin (content not opened).\" -> \"The prayer is a Greek composition by a Jewish author (Hebrew original asserted by Ewald and Budde but not proven), of undeterminable date and place; it stands among the Odes appended to the Psalms in some LXX manuscripts, at the end of 2 Chronicles in some Latin manuscripts, and in the Apostolic Constitutions (ii. 22) and the Didascalia.\"",
+   "reason": "The article (C. H. Toy and J. F. McLaughlin) calls it a Greek poetic composition and says place and date cannot be definitively determined; it lists these witnesses."
+  }
+ ],
+ "display": {
+  "author": "Traditionally Manasseh king of Judah, by the title in the manuscripts that transmit it (Odes; the Didascalia's narrative context), not in the body of the prayer (cf. 2 Chr 33:12-19); actual author not established.",
+  "audience": "Within its setting: addressed to God. Actual first readers not established.",
+  "purpose": "Confession and plea for forgiveness (vv. 11-13), praising God as 'God of those who repent'.",
+  "function": "The canon gives no explicit indication. 2 Chr 33:12-13, 18-19 report that Manasseh prayed and that his prayer was recorded; whether this text is, or was composed to supply, that prayer is not stated by any source (inference). Not cited elsewhere.",
+  "dates": "Events: 697–642 BC. Written: by AD 250 (earlier limit not established). First received: 200 BC – AD 100.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Didascalia Apostolorum (Syriac), and Apostolic Constitutions 2.22 (Didascalia 3rd c. AD (scholarly dating); Apostolic Constitutions late 4th c. AD). Source type: early Christian writers to c. AD 300. Apostolic Constitutions 2.22 (opened) narrates Manasseh's captivity, prayer, release and restoration and gives the full text of the prayer. The Syriac Didascalia, the source of this section, is reported in reference works to contain the same; it was not … Evidence: Direct for the Apostolic Constitutions; the Didascalia as reported.",
+    "link": "https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/35",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Codex Alexandrinus (Odes appended to the Psalter) (5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to transmit the prayer among the Odes. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Qumran 4Q381 fragment 33 (manuscript; date not verified). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to contain a Hebrew prayer attributed to Manasseh king of Judah, distinct from the Greek prayer. Not verified in this pass. Evidence: Not established (Direct as to a Hebrew prayer attributed to Manasseh, not the Greek prayer, if verified).",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched; reference article; fragment number not confirmed"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek (or possibly a Semitic original) by an unknown Jewish author mostly dated to the 2nd or 1st century BC, possibly the first half of the 1st century AD, and before AD 70 (survey … Held by: Reference works (Wikipedia summary; Encyclopedia of the Bible); J. H. Charlesworth's OTP translation (vol. 2) is the standard English edition. …. Basis: Language; 2 Chr 33:18-19; manuscript attestation.",
+    "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Reference article. Held by: Encyclopedia of the Bible (Bible Gateway), 'Prayer Manasses'. Basis: Reference",
+    "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Prayer-Manasses",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: The prayer is a Greek composition by a Jewish author (Hebrew original asserted by Ewald and Budde but not proven), of undeterminable date and place; it stands among the Odes appended to the Psalms in … Held by: Jewish Encyclopedia (1901-1906), 'Manasseh, Prayer of'. Basis: Not opened; basis not recorded.",
+    "link": "https://www.jewishencyclopedia.com/articles/10344-manasseh-prayer-of",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Chronicles reports Manasseh's prayer and names written sources for it.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "The extant prayer is the prayer of 2 Chr 33.: confidence Contested; Tradition by title; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Low; Inference; terminus ante quem from Didascalia; supported by early Christian writers to c. AD 300, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of events: Setting: Manasseh's captivity and repentance (2 Chr 33:11-13); BC dates from conventional regnal chronology (modern critical scholarship). Positions: Manasseh's reign (conventional) (697–642 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: the scholarly range and the earliest attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarly range (reference works; Charlesworth, OTP vol. 2; not verified) (200 BC – AD 100; modern critical scholarship); upper bound: earliest attestation, Didascalia Apostolorum, 3rd c. AD (scholarly dating; not opened); no lower bound (by AD 250 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; the position mirrors the scholarly composition range. The Didascalia is attestation, not reception, and is recorded under timeline.attested. Positions: first readership not established; analyst's reckoning, mirroring the scholarly composition range (200 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: v. 1 (addressee God); first human readership not established",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

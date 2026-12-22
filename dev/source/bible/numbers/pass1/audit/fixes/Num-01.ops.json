@@ -1,0 +1,93 @@
+{
+ "unit": "Num-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Num.1.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "בְּכֹר יִשְׂרָאֵל states Reuben's birth order and places him first in the list; the text makes no comparison, so the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.2.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "רִאשֹׁנָה is a sequence word in a marching order; the brief excludes sequence words from rankings, so the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.2.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "וּשְׁנִיִּם is a sequence word in a marching order; the brief excludes sequence words from rankings, so the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.2.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "וּשְׁלִשִׁים is a sequence word in a marching order; the brief excludes sequence words from rankings, so the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.2.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "לָאַחֲרֹנָה is a sequence word in a marching order; the brief excludes sequence words from rankings, so the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.3.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַבְּכוֹר נָדָב states birth order without comparison; the priority is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.7.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "בַּיּוֹם הָרִאשׁוֹן is a day in a sequence of twelve; the note's link to the camp order is an inference the text does not state, and the priority is removed."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.3.39a",
+   "finding": "Num.3.39a: heb excerpt drops the puncta extraordinaria present in ORIG (וְׄאַׄהֲׄרֹׄןׄ), so it is not verbatim, although the divergence field itself discusses those dots.",
+   "reason": "The finding is correct: the source (WLC as held in the text file) marks וְׄאַׄהֲׄרֹׄןׄ with puncta extraordinaria, which the heb excerpt omits. The heb field is not settable by these operations, so the matrix thread must restore the dots in the excerpt."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.5.23a",
+   "ref": "Exod.32.33",
+   "reason": "Num 5:23 (בַּסֵּפֶר וּמָחָה) and Exod 32:33 (אֶמְחֶנּוּ מִסִּפְרִי) share only the roots מחה and ספר in different settings (washing ink into water, removal from YHWH's book); the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.5.9a",
+   "field": "claim",
+   "value": "YHWH rules that every contribution among Israel's holy gifts brought to the priest shall be his (לוֹ יִהְיֶה), and that each man's holy things shall be his and what a man gives to the priest shall be his; the referents of לוֹ (owner or priest) are not specified.",
+   "reason": "The claim resolved the referent of לוֹ in 5:10 ('until he gives them to the priest'), which the entry's flag declares ambiguous; it now keeps the wording open."
+  },
+  {
+   "op": "retype",
+   "id": "Num.6.24a",
+   "ref": "Ps.67.2",
+   "type": "repetition",
+   "reason": "Ps 67:2 shares the phrase יָאֵר פָּנָיו and the pair bless/be gracious in another order and person; this is repeated wording, not a quotation."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.1.1a",
+   "finding": "Num.1.1 (ENG): JPS line reads 'after the were come out' for 'after they were come out' (changed word; compare Num.9.1 ENG 'after they were come out').",
+   "reason": "The displayed English of Num 1:1 still reads 'after the were come out'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'after they were come out'."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.7.18a",
+   "finding": "Num.7.59 (ENG): 'five he-lamb of the first year' where every parallel verse reads 'he-lambs' (possible transcription slip; low confidence whether the source edition has it).",
+   "reason": "The displayed English of Num 7:59 reads 'five he-lamb'; every parallel verse reads 'he-lambs'. Whether the source edition has the singular is unverified; the matrix thread should check the edition before correcting the Torah English display, since settext is confined to the deuterocanon."
+  }
+ ],
+ "unitemised": []
+}

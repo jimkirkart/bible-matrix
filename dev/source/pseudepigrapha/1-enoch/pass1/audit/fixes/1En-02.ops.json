@@ -1,0 +1,131 @@
+{
+ "unit": "1En-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1En.43.1a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field recorded a gap in the file (chapter 44 has no line), which is not a textual divergence; the gap is now recorded in the flag."
+  },
+  {
+   "op": "set",
+   "id": "1En.43.1a",
+   "field": "flag",
+   "value": {
+    "reason": "43.4 contains the translator's note '(lit. 'their parable')'; the rendering 'parabolic meaning' is his. The title 'Lord of Spirits' and the figures 'Elect One', 'Son of Man' and 'Anointed' are Charles's renderings of Ge'ez expressions; wording depends on the translator. Chapter 44 has no line in this file (the unit passes from 43.4 to 45.1)."
+   },
+   "reason": "The gap at chapter 44, moved from the divergence field, is recorded here."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.42.1a",
+   "ref": "Prov.8.31",
+   "reason": "Prov 8:31 shares only the phrase 'children of men' (בְּנֵי אָדָם) with 1 En 42; it says nothing of Wisdom seeking a dwelling, and the text draws no connection to it."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.47.3a",
+   "ref": "1En.14.22",
+   "reason": "1 En 14.22 shares only 'before Him' with 47.3; it speaks of ten thousand times ten thousand, not of the host and counsellors, so the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "1En.50.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Enoch",
+    "mediator": null
+   },
+   "reason": "50.1-4 is Enoch's discourse, as the entry's own ambiguity states; only 50.5 is marked as divine speech ('saith the Lord of Spirits'), so the entry is typed by its governing voice, with the divine line disclosed in the ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "1En.50.1a",
+   "field": "claim",
+   "value": "Enoch declares that the holy and elect will be glorified and victorious, that the Lord of Spirits will make others witness it so that they may repent; that they shall have no honour through the name of the Lord of Spirits, yet through His name shall be saved, for His compassion is great; that He is righteous in judgement and the unrepentant will perish, and the Lord of Spirits says He will thereafter have no mercy on them.",
+   "reason": "The claim omitted 50.3a ('They shall have no honour through the name of the Lord of Spirits')."
+  },
+  {
+   "op": "set",
+   "id": "1En.53.1a",
+   "field": "claim",
+   "value": "Enoch states that he saw a deep valley with open mouths, that all who dwell on earth, sea and islands shall bring gifts to 'him' (unnamed), and that the valley shall not become full, and declares that sinners who devour those they oppress will be destroyed before the Lord of Spirits and perish for ever.",
+   "reason": "53.1 has 'shall bring to him gifts', a future with an unstated referent, as the entry's ambiguity notes; the claim had made the valley the recipient and turned the future into a present."
+  },
+  {
+   "op": "set",
+   "id": "1En.60.6a",
+   "field": "flag",
+   "value": {
+    "reason": "The file places 60.25 directly after 60.6 (Charles's transposition); 60.5 has no line of its own, its content ('And Michael said unto me ...') being printed within the 60.4 line. The sense of 'may not come, in vain' depends on Charles's punctuation of the Ethiopic."
+   },
+   "reason": "60.5 is not absent: its content is printed in the 60.4 line."
+  },
+  {
+   "op": "set",
+   "id": "1En.60.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the first man' and 'the seventh from Adam' are ordinals of sequence, not rankings."
+  },
+  {
+   "op": "set",
+   "id": "1En.62.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "'him who rules over all' is a universal with no comparison, and 'the Most High' is a divine title; neither is recorded as a ranking unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "1En.60.17a",
+   "field": "claim",
+   "value": "The seer states that the spirit of the hoar-frost is his own angel and the spirit of the hail a good angel, that the spirit of the snow has forsaken his chambers, and that the mist has a special chamber with an angel in it.",
+   "reason": "60.18 says the snow's spirit 'has forsaken his chambers'; the claim had generalised that each spirit has its own chamber."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.64.1a",
+   "ref": "Gen.6.2",
+   "reason": "64.2 has neither 'sons of God' nor 'daughters of men'; it shares no wording with Gen 6:2 and the link was thematic."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.65.11a",
+   "ref": "Gen.6.9",
+   "reason": "'pure and guiltless' (65.11) and 'אִישׁ צַדִּיק תָּמִים' (Gen 6:9) share no wording; the link was thematic."
+  },
+  {
+   "op": "set",
+   "id": "1En.66.1a",
+   "field": "claim",
+   "value": "Noah reports that Enoch showed him the angels of punishment prepared to loose the waters beneath the earth to bring judgement, and that the Lord of Spirits commanded them to hold the waters in check; then Noah left Enoch.",
+   "reason": "66.2 says only that they should 'hold them in check'; 'for the time' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "1En.69.26a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "69.26-29 continues the report of the adjoining 69.22a and closes the block that 70.1a follows, both typed narrator; nothing in 69.26-29 marks Enoch's own voice."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.69.12a",
+   "finding": "ORIG 69.12 has a stray control character U+0091 inside a name.",
+   "reason": "Source defect, already disclosed in the 1En.69.12a flag."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.43.1a",
+   "finding": "Charles's 44.1 is absent from ORIG; 60.5 and 60.16 have no line of their own.",
+   "reason": "Source and build gaps, not entry errors; they are now recorded in the flags of 1En.43.1a and 1En.60.6a, and correction operations do not add lines to the text."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,974 @@
+{
+ "book": "Tob",
+ "name": "Tobit",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Tob 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+1%3A1-2&version=NRSVUE",
+   "states": "Heading in the third person: 'The book of the words of Tobit, son of Tobiel ... of the tribe of Naphtali', who was taken captive from Thisbe in the days of Shalmaneser king of the Assyrians.",
+   "bearing": "Names the book as Tobit's words and dates the setting to an Assyrian deportation; it does not say who wrote the heading."
+  },
+  {
+   "ref": "Tob 1:3-3:6",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+1%3A3&version=NRSVUE",
+   "states": "First-person narration by Tobit ('I Tobit have walked all the days of my life in the way of truth', 1:3) through his prayer for death (3:1-6).",
+   "bearing": "The book presents its opening section as Tobit's own account."
+  },
+  {
+   "ref": "Tob 3:7",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+3%3A7&version=NRSVUE",
+   "states": "Narration changes to the third person with Sarah in Ecbatana ('It came to pass the same day ...') and remains third person to the end.",
+   "bearing": "A second narrative voice; the book does not identify the narrator of 3:7-14:15."
+  },
+  {
+   "ref": "Tob 12:20",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+12%3A20&version=NRSVUE",
+   "states": "Raphael: 'give God thanks: for I go up to him that sent me; but write all things which are done in a book' (project English text).",
+   "bearing": "An internal command to put the events in writing; it does not state that the present book is that writing."
+  },
+  {
+   "ref": "Tob 13:1",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+13%3A1&version=NRSVUE",
+   "states": "'Then Tobit wrote a prayer of rejoicing, and said ...' (project English text; the wording differs in other Greek recensions and translations).",
+   "bearing": "Attributes the written composition of the hymn in ch. 13 to Tobit."
+  },
+  {
+   "ref": "Tob 2:6",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+2%3A6&version=NRSVUE",
+   "states": "Tobit remembers 'that prophecy of Amos', quoting Amos 8:10.",
+   "bearing": "The book cites a canonical prophet by name; evidence of the writer's scriptural horizon."
+  },
+  {
+   "ref": "Tob 14:4-5",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+14%3A4&version=NRSVUE",
+   "states": "Tobit, dying, says he believes what 'Jonah the prophet' spoke of Nineveh (Swete's text; other Greek witnesses read Nahum), foretells the burning of the temple, a return, a second temple 'not like to the first', and a later glorious rebuilding 'as the prophets have spoken'.",
+   "bearing": "Forward-looking frame within the narrative; scholars use it in dating (see scholarship)."
+  },
+  {
+   "ref": "Tob 14:10",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+14%3A10&version=NRSVUE",
+   "states": "Refers to Ahikar and Nadab (also 1:21-22, 2:10, 11:18).",
+   "bearing": "Points to the Story of Ahikar, neighbouring literature attested on fifth-century BC papyri from Elephantine (material evidence; no link found in Pass 1)."
+  },
+  {
+   "ref": "Tob 14:15",
+   "link": "https://www.biblegateway.com/passage/?search=Tobit+14%3A15&version=NRSVUE",
+   "states": "Before his death Tobias heard of the destruction of Nineveh, 'taken by Nebuchadnezzar and Ahasuerus' (Swete's text; other witnesses name other kings).",
+   "bearing": "Gives the latest event in the narrative."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No book of the Hebrew Bible, the New Testament or the rest of the deuterocanon cites Tobit by name or refers to Tobit or Tobias. (Checked against the project's texts by keyword; 2 Macc 3:11 'Hyrcanus son of Tobias' and 1 Esd 5:28 'sons of Tobis' concern other persons.) Proposed allusions (e.g. Tob 12:15 and Rev 8:2; Tob 4:15 and Matt 7:12) are discussed in scholarship; none names Tobit; to be assessed in Pass 2.",
+   "bearing": "No canonical testimony to authorship or date."
+  },
+  {
+   "ref": "2 Kgs 15:29",
+   "link": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A29&version=NASB",
+   "states": "Tiglath-pileser king of Assyria captured the land of Naphtali and carried the people captive to Assyria.",
+   "bearing": "The canonical account assigns the Naphtali deportation to Tiglath-pileser, whereas Tob 1:2 names Shalmaneser; recorded as a conflict."
+  },
+  {
+   "ref": "2 Kgs 18:9-11; 2 Kgs 19:37",
+   "link": "https://www.biblegateway.com/passage/?search=2+Kings+18%3A9&version=NASB",
+   "states": "Shalmaneser besieged Samaria; Sennacherib was succeeded by his son Esarhaddon.",
+   "bearing": "Canonical frame for the kings named in Tob 1:2, 1:15, 1:21. The canon does not state who Sennacherib's father was; Tob 1:15 calls him Shalmaneser's son."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Qumran Cave 4 Tobit manuscripts (4Q196-199 Aramaic, 4Q200 Hebrew), ed. J. A. Fitzmyer in DJD 19",
+   "tier": 2,
+   "date": "manuscripts conventionally dated 1st century BC to early 1st century AD (palaeographic dates not verified in Pass 1)",
+   "states": "Fragments of Tobit in Aramaic (four copies) and Hebrew (one copy) were found in Cave 4; the Orion record (fetched) confirms 4Q199 as '4QTobit d ar', published by Fitzmyer in DJD 19 (1995), pp. 61-62.",
+   "direct_or_inference": "Direct as to existence and publication; the identification of 4Q196-198 and 4Q200 and their dates rest on the analyst's prior knowledge and need verification",
+   "link": "https://orion-bibliography.huji.ac.il/node/67056",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether Tobit falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Polycarp, Letter to the Philippians 10:2",
+   "tier": 4,
+   "date": "c. AD 110-140 (date debated)",
+   "states": "Contains the saying that almsgiving delivers from death, which matches Tob 4:10 and 12:9 in substance; Polycarp does not name Tobit.",
+   "direct_or_inference": "Inference (allusion without attribution; page not opened)",
+   "link": "https://bkv.unifr.ch/en/works/cpg-1040/versions/the-epistle-of-polycarp-to-the-philippians/divisions/11",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 13",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.' Origen nevertheless reports that the churches use Tobit.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface to Tobit",
+   "tier": 5,
+   "date": "c. AD 398-407 (the fourthcentury.com edition dates it c. 407; date not verified)",
+   "states": "Addressed to bishops Chromatius and Heliodorus, who asked him to translate Tobit 'from Chaldean into Latin', although Hebrew tradition excludes it from the Divine Scriptures; he used a speaker of both languages and a scribe, preferring 'to be subject to the commands of bishops' over 'the opinion of the Pharisees'.",
+   "direct_or_inference": "Direct (that Jerome worked from an Aramaic text; that this was the original language is his implication, not his statement)",
+   "link": "https://tertullian.org/fathers/jerome_preface_tobit.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Tobit is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Tobit is not named among the twenty-two.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391-392 (date not verified; post-AD 300 reception)",
+   "states": "Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not in the canon.' He adds: 'I have found the First Book of the Maccabees (is) Hebrew, the Second is Greek, which may also be proven by their styles.' Bearing: Jerome places Tobit ('Tobias') outside the canon, among the apocrypha.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel, the Scroll of Esther, Ezra, Chronicles); no deuterocanonical book is named on the page. Bearing: Tobit is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 2.23 (139), quoting Tobit 4:15",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://intertextual.bible/p/702",
+   "verified": "fetched; reference page (Texts in Conversation) pairing Tobit 4:15 with Clement, Stromata 2.23",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Cyprian, On Works and Alms",
+   "tier": 4,
+   "date": "c. AD 250",
+   "states": "Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.newadvent.org/fathers/050708.htm",
+   "verified": "fetched; ANF translation (New Advent) of Cyprian, Treatise 8, On Works and Alms",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Original language Aramaic or Hebrew; Greek a translation; two main Greek forms (shorter GI in Vaticanus/Alexandrinus, longer GII in Sinaiticus), the Qumran fragments agreeing more closely with GII.",
+   "holders": "J. A. Fitzmyer (DJD 19; Tobit, Commentaries on Early Jewish Literature, 2003); C. A. Moore (Anchor Bible 40A, 1996)",
+   "basis": "Comparison of the Qumran Aramaic and Hebrew fragments with the Greek recensions.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/67056",
+   "verified": "fetched; record confirms the DJD edition only"
+  },
+  {
+   "position": "Composed c. 250/225-175 BC, probably in the Eastern Diaspora or Palestine; place debated.",
+   "holders": "Fitzmyer; Moore; deSilva, Introducing the Apocrypha (2002)",
+   "basis": "Absence of any reflection of the Antiochene persecution (167-164 BC) in 14:4-7, which looks to the rebuilt temple; Qumran copies set a latest date; language and theology.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "The book is a didactic story using historical setting freely; the historical errors (Shalmaneser for Tiglath-pileser; Sennacherib as Shalmaneser's son; the fall of Nineveh 'by Nebuchadnezzar and Ahasuerus') are taken as signs of composition long after the setting.",
+   "holders": "Moore; deSilva",
+   "basis": "Comparison of Tob 1:2, 1:15, 14:15 with Assyrian records and 2 Kings.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "Jerome's translation from an Aramaic text and his attitude to the book's status are discussed in a study of why he translated Tobit and Judith.",
+   "holders": "Edmon L. Gallagher, 'Why Did Jerome Translate Tobit and Judith?', Harvard Theological Review 108.3 (2015) 356-375 (DOI 10.1017/S0017816015000231)",
+   "basis": "Jerome's prefaces and letters.",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/why-did-jerome-translate-tobit-and-judith/C4B3F527964D985883F5B7DC6E125AEE",
+   "verified": "fetched; publisher's article page (Cambridge, Harvard Theological Review)"
+  }
+ ],
+ "conflicts": [
+  "Tob 1:2 places the deportation of Naphtali under Shalmaneser; 2 Kgs 15:29 assigns the capture of Naphtali to Tiglath-pileser.",
+  "Tob 1:15 calls Sennacherib the son of Shalmaneser; Isa 20:1 names Sargon as an Assyrian king between them and Assyrian records make Sennacherib Sargon's son (the canon itself does not name Sennacherib's father).",
+  "Tob 14:15 (Swete) says Nineveh was taken by 'Nebuchadnezzar and Ahasuerus'; other Greek witnesses differ, and the extra-biblical record of 612 BC (Babylonians under Nabopolassar with the Medes) is not reconciled with either reading. Recorded, not explained.",
+  "Tob 14:4: Swete's text (GI) names Jonah as the prophet of Nineveh's overthrow; GII (Sinaiticus) is reported to read Nahum. The project's base text follows GI.",
+  "The book's internal frame makes Tobit a first-person writer (1:3-3:6; 13:1) and records a command to write the events (12:20); mainstream scholarship dates composition c. 250-175 BC, some four centuries after the setting. Both are recorded.",
+  "Origen (Letter to Africanus 13) reports that the Jews of his day did not use Tobit even among 'Hebrew apocrypha'; Aramaic and Hebrew copies nonetheless existed at Qumran. Recorded without harmonizing (Origen speaks of his own time and informants)."
+ ],
+ "author": {
+  "summary": "Not established. The text presents Tobit's first-person account (1:3-3:6) and his written hymn (13:1); the rest has an anonymous narrator.",
+  "detail": "The heading (1:1-2) names the book 'the words of Tobit' in the third person; Tobit speaks in the first person from 1:3 to 3:6, after which an unnamed narrator continues in the third person. Raphael commands that the events be written in a book (12:20) and Tobit is said to write the prayer of ch. 13 (13:1); the text does not say that the present book is the writing commanded in 12:20 nor who composed the narrative frame. No other canonical book, and no witness consulted before AD 300, names an author. Jerome reports only that he translated from a 'Chaldean' (Aramaic) text. Scholarship regards the author as an unnamed Jewish writer of the Hellenistic period (modern critical scholarship, prior knowledge, to be verified)."
+ },
+ "composition_date": {
+  "summary": "Text's frame: 8th-7th c. BC (Tobit's lifetime). Scholarship: c. 250/225-175 BC. Latest: Qumran copies (1st c. BC, palaeography unverified).",
+  "detail": "No date of writing is stated. The narrative frame (1:2 Shalmaneser; 14:15 fall of Nineveh) spans roughly 727-612 BC on the conventional chronology of the kings named. Mainstream scholarship (Fitzmyer, Moore, deSilva; prior knowledge) dates composition c. 250/225-175 BC. The Qumran copies give the latest possible date; their palaeographic dates are reported in scholarship as first century BC to early first century AD but were not verified in Pass 1."
+ },
+ "original_audience": {
+  "summary": "Not named. Within the frame, Tobit's instructions are addressed to Tobias and his sons (4:3-19; 14:3-11). Scholarship infers a Jewish audience, probably in the Diaspora.",
+  "detail": "The book names no addressee. Internally, the testamentary speeches (4:3-19; 14:3-11) address Tobias and his children, and Raphael addresses Tobit and Tobias (12:6-20). Any wider first audience is inference: the Diaspora setting, the stress on endogamy, burial of the dead, almsgiving and Jerusalem worship from exile point to Jews living away from the land (scholarly inference, modern critical scholarship). The Qumran copies show that Jews in Judea read it by the first century BC.",
+  "basis": "inference (no direct statement); internal addressees direct at Tob 4:3, 12:6, 14:3"
+ },
+ "purpose_then": {
+  "summary": "Self-stated within the story: to give thanks and make known God's works (12:6-7, 12:20; 13:1-18) and to commend almsgiving and fidelity (4:3-19; 14:8-11).",
+  "detail": "Raphael tells Tobit and Tobias to bless God and to 'declare the works of God' and to write the events in a book (12:6-7, 12:20). Tobit's testaments urge almsgiving, righteousness, endogamy and the burial of parents (4:3-19; 14:8-11) and end: 'consider what alms does, and how righteousness delivers' (14:11). Tobit's hymn (ch. 13) and 14:4-7 look to the restoration of Jerusalem and the gathering of the exiles. No preface states the writer's own purpose."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication: Tobit is not cited by any other canonical book.",
+  "detail": "No canonical text cites or names Tobit. Tobit itself cites Amos (2:6) and Jonah or Nahum (14:4) and recalls the prophets' promises (14:5), placing itself after the prophetic books. Its position in the canon is attested only by later lists: Athanasius places it among books to be read by catechumens (Festal Letter 39.7), the Council of Carthage (397) among the canonical books, and Origen reports church use with Jewish non-use."
+ },
+ "certainty": [
+  {
+   "claim": "The book presents Tobit's first-person account in 1:3-3:6 and a written hymn by Tobit in ch. 13.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "The book was composed in a Semitic language (Aramaic or Hebrew).",
+   "tiers": "material evidence, early versions and Jewish tradition, modern critical scholarship",
+   "direct_or_inference": "Inference from Qumran fragments and Jerome's Aramaic exemplar",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Composed c. 250/225-175 BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Author identity.",
+   "tiers": "scripture",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "First audience: Diaspora Jews.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify the palaeographic dates and contents of 4Q196-200 (DJD 19) and which Greek recension each supports.",
+  "Verify the wording of Tob 12:20 and 13:1 in GI and GII (whether 13:1 says Tobit 'wrote' in both).",
+  "Verify which prophet (Jonah or Nahum) each recension names at 14:4, and the kings named at 14:15 in GII.",
+  "Locate and verify a link for the Elephantine Ahikar papyri and assess the Ahikar connection.",
+  "Verify Polycarp, Phil. 10:2 wording and its relation to Tob 4:10 and 12:9.",
+  "Verify the scholarly dating positions attributed to Fitzmyer, Moore and deSilva (Pass 1 search and fetch budgets were exhausted before these could be opened).",
+  "Place of composition (Eastern Diaspora, Palestine or Egypt): not established.",
+  "Clement of Alexandria (Stromata) and Cyprian (On Works and Alms) are reported by the auditor to cite Tobit before AD 300: identify the passages, verify the wording and find links.",
+  "Verify the author of the HTR article 'Why Did Jerome Translate Tobit and Judith?' (reported by the auditor as Edmon L. Gallagher, HTR 108, 2015).",
+  "Assess the proposed allusions to Tobit in the New Testament (Tob 12:15 and Rev 8:2; Tob 4:15 and Matt 7:12); none names the book."
+ ],
+ "timeline": {
+  "then": {
+   "from": -727,
+   "to": -612,
+   "basis": "The text's own chronology: deportation under Shalmaneser (1:2) to the report of Nineveh's fall at the end of Tobias' life (14:15); years from the conventional chronology of the kings named. Tob 1:4-8 narrates Tobit's youth in Naphtali and his pilgrimages to Jerusalem before the deportation, without a dated anchor; the lower bound -727 is the deportation, not the start of the narrated events.",
+   "positions": [
+    {
+     "label": "text's own frame: Shalmaneser (Tob 1:2) to Nineveh's fall (Tob 14:15)",
+     "from": -727,
+     "to": -612,
+     "tiers": "scripture (years: conventional Assyrian chronology, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": -727,
+   "to": -175,
+   "basis": "Envelope of the text's own frame and the scholarly dating; neither is privileged.",
+   "positions": [
+    {
+     "label": "text's frame: command to write (Tob 12:20) and Tobit's written hymn (Tob 13:1); the book does not identify itself as that writing",
+     "from": -727,
+     "to": -612,
+     "tiers": "scripture"
+    },
+    {
+     "label": "mainstream scholarship (Fitzmyer, Moore, deSilva; prior knowledge, unverified)",
+     "from": -250,
+     "to": -175,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -727,
+   "to": -175,
+   "basis": "No first reception is stated. Positions: the internal addressees within the frame; scholarly inference of a Hellenistic-era Jewish readership, mirroring the composition position. The Qumran copies are attestation, not reception, and are recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "within the frame: Tobias and his sons (Tob 4:3; 14:3)",
+     "from": -727,
+     "to": -612,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Jewish readers of the book after composition (inference; mirrors the scholarly composition position)",
+     "from": -250,
+     "to": -175,
+     "tiers": "modern critical scholarship (analyst's inference from the scholarly composition date)"
+    }
+   ]
+  },
+  "attested": {
+   "year": null,
+   "witness": "Qumran 4Q196-200 (DJD 19); palaeographic dates reported as 1st c. BC to early 1st c. AD, not verified"
+  }
+ },
+ "books_json": {
+  "author": "Not established; first-person frame of Tobit (1:3-3:6; 13:1), anonymous narrator thereafter",
+  "certainty": "Author unknown; date c. 250-175 BC (scholarship) vs Tobit's lifetime (frame)",
+  "basis": "Tob 1:1-3, 3:7, 12:20, 13:1 (frame); Qumran 4Q196-200 Aramaic/Hebrew; Origen to Africanus 13 (Jews do not use it); not in Melito, Origen's 22, Baba Bathra; Jerome: outside the canon, translated from Aramaic; Athanasius FL 39 (to be read); Carthage 397 (canonical). Historical tensions at 1:2, 1:15, 14:15 recorded.",
+  "audience": "Not named; internal addressees Tobias and his sons (4:3; 14:3); Diaspora Jews by scholarly inference",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Cave 4 Tobit manuscripts (4Q196-199 Aramaic, 4Q200 Hebrew), ed. J. A. Fitzmyer in DJD 19 (manuscripts conventionally dated 1st century BC to early 1st century AD (palaeographic dates not verified in Pass 1)). Source type: material evidence. Fragments of Tobit in Aramaic (four copies) and Hebrew (one copy) were found in Cave 4; the Orion record (fetched) confirms 4Q199 as '4QTobit d ar', published by Fitzmyer in DJD 19 (1995), pp. 61-62. Evidence: Direct as to existence and publication; the identification of 4Q196-198 and 4Q200 and their dates rest on the analyst's prior knowledge and need verification.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67056",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Tobit falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Polycarp, Letter to the Philippians 10:2 (c. AD 110-140 (date debated)). Source type: early Christian writers to c. AD 300. Contains the saying that almsgiving delivers from death, which matches Tob 4:10 and 12:9 in substance; Polycarp does not name Tobit. Evidence: Inference (allusion without attribution; page not opened).",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1040/versions/the-epistle-of-polycarp-to-the-philippians/divisions/11",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 13 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.' Origen nevertheless reports that the churches use Tobit. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, Preface to Tobit (c. AD 398-407 (the fourthcentury.com edition dates it c. 407; date not verified)). Source type: early versions and Jewish tradition. Addressed to bishops Chromatius and Heliodorus, who asked him to translate Tobit 'from Chaldean into Latin', although Hebrew tradition excludes it from the Divine Scriptures; he used a speaker of both languages and a scribe, preferring 'to be subject to the … Evidence: Direct (that Jerome worked from an Aramaic text; that this was the original language is his implication, not his statement).",
+    "link": "https://tertullian.org/fathers/jerome_preface_tobit.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.23 (139), quoting Tobit 4:15 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/702",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Tobit 4:15 with Clement, Stromata 2.23"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Cyprian, On Works and Alms (c. AD 250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/050708.htm",
+    "verified": "fetched; ANF translation (New Advent) of Cyprian, Treatise 8, On Works and Alms"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Original language Aramaic or Hebrew; Greek a translation; two main Greek forms (shorter GI in Vaticanus/Alexandrinus, longer GII in Sinaiticus), the Qumran fragments agreeing more closely with GII. Held by: J. A. Fitzmyer (DJD 19; Tobit, Commentaries on Early Jewish Literature, 2003); C. A. Moore (Anchor Bible 40A, 1996). Basis: Comparison of the Qumran Aramaic and Hebrew fragments with the Greek recensions.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67056",
+    "verified": "fetched; record confirms the DJD edition only"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Composed c. 250/225-175 BC, probably in the Eastern Diaspora or Palestine; place debated. Held by: Fitzmyer; Moore; deSilva, Introducing the Apocrypha (2002). Basis: Absence of any reflection of the Antiochene persecution (167-164 BC) in 14:4-7, which looks to the rebuilt temple; Qumran copies set a latest date; language and theology.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The book is a didactic story using historical setting freely; the historical errors (Shalmaneser for Tiglath-pileser; Sennacherib as Shalmaneser's son; the fall of Nineveh 'by Nebuchadnezzar and … Held by: Moore; deSilva. Basis: Comparison of Tob 1:2, 1:15, 14:15 with Assyrian records and 2 Kings.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Jerome's translation from an Aramaic text and his attitude to the book's status are discussed in a study of why he translated Tobit and Judith. Held by: Edmon L. Gallagher, 'Why Did Jerome Translate Tobit and Judith?', Harvard Theological Review 108.3 (2015) 356-375 (DOI 10.1017/S0017816015000231). Basis: Jerome's prefaces and letters.",
+    "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/why-did-jerome-translate-tobit-and-judith/C4B3F527964D985883F5B7DC6E125AEE",
+    "verified": "fetched; publisher's article page (Cambridge, Harvard Theological Review)"
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "The book presents Tobit's first-person account in 1:3-3:6 and a written hymn by Tobit in ch. 13.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "The book was composed in a Semitic language (Aramaic or Hebrew).: confidence Moderate; Inference from Qumran fragments and Jerome's Aramaic exemplar; supported by material evidence, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Composed c. 250/225-175 BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "First audience: Diaspora Jews.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of events: The text's own chronology: deportation under Shalmaneser (1:2) to the report of Nineveh's fall at the end of Tobias' life (14:15); years from the conventional chronology of the kings named. Tob 1:4-8 narrates Tobit's youth in Naphtali and his pilgrimages to Jerusalem before the deportation, without a dated anchor; the lower bound -727 is the deportation, not the start of the narrated events. Positions: text's own frame: Shalmaneser (Tob 1:2) to Nineveh's fall (Tob 14:15) (727–612 BC; scripture (years: conventional Assyrian chronology, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's own frame and the scholarly dating; neither is privileged. Positions: text's frame: command to write (Tob 12:20) and Tobit's written hymn (Tob 13:1); the book does not identify itself as that writing (727–612 BC; scripture); mainstream scholarship (Fitzmyer, Moore, deSilva; prior knowledge, unverified) (250–175 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Positions: the internal addressees within the frame; scholarly inference of a Hellenistic-era Jewish readership, mirroring the composition position. The Qumran copies are attestation, not reception, and are recorded under timeline.attested. Positions: within the frame: Tobias and his sons (Tob 4:3; 14:3) (727–612 BC; scripture); Jewish readers of the book after composition (inference; mirrors the scholarly composition position) (250–175 BC; modern critical scholarship (analyst's inference from the scholarly composition date))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference (no direct statement); internal addressees direct at Tob 4:3, 12:6, 14:3",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 727–612 BC. Written: 727–175 BC. First received: 727–175 BC."
+ },
+ "sources": [
+  {
+   "title": "Qumran Cave 4 Tobit manuscripts (4Q196-199 Aramaic, 4Q200 Hebrew), ed. J. A. Fitzmyer in DJD 19",
+   "link": "https://orion-bibliography.huji.ac.il/node/67056",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Polycarp, Letter to the Philippians 10:2",
+   "link": "https://bkv.unifr.ch/en/works/cpg-1040/versions/the-epistle-of-polycarp-to-the-philippians/divisions/11",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, Letter to Africanus 13",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to Tobit",
+   "link": "https://tertullian.org/fathers/jerome_preface_tobit.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Fitzmyer; Moore; deSilva, Introducing the Apocrypha (2002)",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Harvard Theological Review, 'Why Did Jerome Translate Tobit and Judith?' (author to be verified)",
+   "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/why-did-jerome-translate-tobit-and-judith/C4B3F527964D985883F5B7DC6E125AEE",
+   "verified": "search"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses",
+   "change": "Added Melito (EH 4.26), Origen (EH 6.25), Jerome Prologus Galeatus and Baba Bathra 14b, each fetched and stating an absence or exclusion of Tobit; added Clement of Alexandria and Cyprian as unverified entries.",
+   "reason": "Major witnesses bearing on the book's status were missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.written.positions[0].label",
+   "change": "Relabelled the frame position.",
+   "reason": "The text claims only that Tobit wrote the hymn of ch. 13; the former label overstated the frame for the whole book."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "timeline.then.basis",
+   "change": "Noted that 1:4-8 narrates earlier, undated events.",
+   "reason": "The lower bound is the deportation, not the beginning of the narrative."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "scholarship[3].holders",
+   "change": "Recorded the auditor's identification as unverified and carried it to unresolved.",
+   "reason": "The auditor's identification rests on memory; not verified in this pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor)",
+   "field": "canonical_testimony[0].states",
+   "change": "Added 1 Esd 5:28 to the keyword note and recorded the proposed allusions as candidates.",
+   "reason": "Allusive parallels discussed in scholarship were not recorded even as candidates."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 6 (minor)",
+   "field": "internal_testimony[0].link",
+   "change": "Link now covers Tobit 1:1-2.",
+   "reason": "The link targeted 1:1 only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3c",
+   "field": "timeline.read",
+   "change": "Removed the Qumran copies (-100) from the read lane; the second read position now mirrors composition (-250 to -175); lane recomputed as the envelope; Qumran recorded under timeline.attested with year left null (palaeography unverified).",
+   "reason": "Attestation dates are not reception dates."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (13 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[1]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Polycarp, Philippians ch. X, BKV/ANF): 'When you can do good, defer it not, because \"alms delivers from death.\"' Polycarp does not name Tobit; the editor's footnote cites Tob 4:10 and 12:9."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Polycarp, Philippians ch. X, BKV/ANF): 'When you can do good, defer it not, because \"alms delivers from death.\"' Polycarp does not name Tobit; the editor's footnote cites Tob 4:10 and 12:9."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search; record found by search; specific dating as attributed is the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[2].verified",
+   "change": "'search' -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7].verified",
+   "change": "\"search; record found by search; specific dating as attributed is the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search\" -> \"fetched; publisher's article page (Cambridge, Harvard Theological Review)\"",
+   "reason": "The page confirms the auditor's report of the author and volume and the article's subject, Jerome's treatment of books outside the Hebrew canon."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].holders",
+   "change": "\"Article in Harvard Theological Review; author not recorded from the search result (the auditor reports Edmon L. Gallagher, HTR 108, 2015; to be verified)\" -> \"Edmon L. Gallagher, 'Why Did Jerome Translate Tobit and Judith?', Harvard Theological Review 108.3 (2015) 356-375 (DOI 10.1017/S0017816015000231)\"",
+   "reason": "The page names Edmon L. Gallagher as author, HTR vol. 108, issue 3, pp. 356-375, published online 20 July 2015; the abstract notes that in the Helmeted Preface 'Jerome named six books outside the Jewish canon', including Tobit and Judith."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[12].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/050708.htm\"",
+   "reason": "Cyprian quotes Tob 12:8-9 as the words of 'Raphael the angel' ('Prayer is good, with fasting and alms; because alms does deliver from death') in section 5, and Tob 14:10-11 and 4:5-11 as Tobias' charge to his son in section 20."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[12].verified",
+   "change": "\"none\" -> \"fetched; ANF translation (New Advent) of Cyprian, Treatise 8, On Works and Alms\"",
+   "reason": "Cyprian quotes Tob 12:8-9 as the words of 'Raphael the angel' ('Prayer is good, with fasting and alms; because alms does deliver from death') in section 5, and Tob 14:10-11 and 4:5-11 as Tobias' charge to his son in section 20."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].link",
+   "change": "null -> \"https://intertextual.bible/p/702\"",
+   "reason": "The page shows Clement at Stromata 2.23.139 quoting Tobit 4:15 ('What you hate, you shall not do to another') and introducing it as Scripture, which confirms the auditor's report and identifies the passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].verified",
+   "change": "\"none\" -> \"fetched; reference page (Texts in Conversation) pairing Tobit 4:15 with Clement, Stromata 2.23\"",
+   "reason": "The page shows Clement at Stromata 2.23.139 quoting Tobit 4:15 ('What you hate, you shall not do to another') and introducing it as Scripture, which confirms the auditor's report and identifies the passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].witness",
+   "change": "\"Clement of Alexandria, Stromata (passage not identified)\" -> \"Clement of Alexandria, Stromata 2.23 (139), quoting Tobit 4:15\"",
+   "reason": "The page identifies the passage as Stromata 2.23 (section 139), where Clement writes: 'Scripture has shown this briefly when it says, What you hate, you shall not do to another.'"
+  }
+ ],
+ "display": {
+  "author": "Not established. The text presents Tobit's first-person account (1:3-3:6) and his written hymn (13:1); the rest has an anonymous narrator.",
+  "audience": "Not named. Within the frame, Tobit's instructions are addressed to Tobias and his sons (4:3-19; 14:3-11). Scholarship infers a Jewish audience, probably in the Diaspora.",
+  "purpose": "Self-stated within the story: to give thanks and make known God's works (12:6-7, 12:20; 13:1-18) and to commend almsgiving and fidelity (4:3-19; 14:8-11).",
+  "function": "The canon gives no explicit indication: Tobit is not cited by any other canonical book.",
+  "dates": "Events: 727–612 BC. Written: 727–175 BC. First received: 727–175 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Cave 4 Tobit manuscripts (4Q196-199 Aramaic, 4Q200 Hebrew), ed. J. A. Fitzmyer in DJD 19 (manuscripts conventionally dated 1st century BC to early 1st century AD (palaeographic dates not verified in Pass 1)). Source type: material evidence. Fragments of Tobit in Aramaic (four copies) and Hebrew (one copy) were found in Cave 4; the Orion record (fetched) confirms 4Q199 as '4QTobit d ar', published by Fitzmyer in DJD 19 (1995), pp. 61-62. Evidence: Direct as to existence and publication; the identification of 4Q196-198 and 4Q200 and their dates rest on the analyst's prior knowledge and need verification.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67056",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Tobit falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Polycarp, Letter to the Philippians 10:2 (c. AD 110-140 (date debated)). Source type: early Christian writers to c. AD 300. Contains the saying that almsgiving delivers from death, which matches Tob 4:10 and 12:9 in substance; Polycarp does not name Tobit. Evidence: Inference (allusion without attribution; page not opened).",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1040/versions/the-epistle-of-polycarp-to-the-philippians/divisions/11",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 13 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Tobias (as also Judith), we ought to notice, the Jews do not use. They are not even found in the Hebrew Apocrypha, as I learned from the Jews themselves.' Origen nevertheless reports that the churches use Tobit. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, Preface to Tobit (c. AD 398-407 (the fourthcentury.com edition dates it c. 407; date not verified)). Source type: early versions and Jewish tradition. Addressed to bishops Chromatius and Heliodorus, who asked him to translate Tobit 'from Chaldean into Latin', although Hebrew tradition excludes it from the Divine Scriptures; he used a speaker of both languages and a scribe, preferring 'to be subject to the … Evidence: Direct (that Jerome worked from an Aramaic text; that this was the original language is his implication, not his statement).",
+    "link": "https://tertullian.org/fathers/jerome_preface_tobit.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.23 (139), quoting Tobit 4:15 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/702",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Tobit 4:15 with Clement, Stromata 2.23"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Cyprian, On Works and Alms (c. AD 250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Tobit before AD 300. Not verified in this pass; no passage, wording or link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/050708.htm",
+    "verified": "fetched; ANF translation (New Advent) of Cyprian, Treatise 8, On Works and Alms"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Original language Aramaic or Hebrew; Greek a translation; two main Greek forms (shorter GI in Vaticanus/Alexandrinus, longer GII in Sinaiticus), the Qumran fragments agreeing more closely with GII. Held by: J. A. Fitzmyer (DJD 19; Tobit, Commentaries on Early Jewish Literature, 2003); C. A. Moore (Anchor Bible 40A, 1996). Basis: Comparison of the Qumran Aramaic and Hebrew fragments with the Greek recensions.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67056",
+    "verified": "fetched; record confirms the DJD edition only"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Composed c. 250/225-175 BC, probably in the Eastern Diaspora or Palestine; place debated. Held by: Fitzmyer; Moore; deSilva, Introducing the Apocrypha (2002). Basis: Absence of any reflection of the Antiochene persecution (167-164 BC) in 14:4-7, which looks to the rebuilt temple; Qumran copies set a latest date; language and theology.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The book is a didactic story using historical setting freely; the historical errors (Shalmaneser for Tiglath-pileser; Sennacherib as Shalmaneser's son; the fall of Nineveh 'by Nebuchadnezzar and … Held by: Moore; deSilva. Basis: Comparison of Tob 1:2, 1:15, 14:15 with Assyrian records and 2 Kings.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Jerome's translation from an Aramaic text and his attitude to the book's status are discussed in a study of why he translated Tobit and Judith. Held by: Edmon L. Gallagher, 'Why Did Jerome Translate Tobit and Judith?', Harvard Theological Review 108.3 (2015) 356-375 (DOI 10.1017/S0017816015000231). Basis: Jerome's prefaces and letters.",
+    "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/why-did-jerome-translate-tobit-and-judith/C4B3F527964D985883F5B7DC6E125AEE",
+    "verified": "fetched; publisher's article page (Cambridge, Harvard Theological Review)"
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "The book presents Tobit's first-person account in 1:3-3:6 and a written hymn by Tobit in ch. 13.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "The book was composed in a Semitic language (Aramaic or Hebrew).: confidence Moderate; Inference from Qumran fragments and Jerome's Aramaic exemplar; supported by material evidence, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Composed c. 250/225-175 BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "First audience: Diaspora Jews.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of events: The text's own chronology: deportation under Shalmaneser (1:2) to the report of Nineveh's fall at the end of Tobias' life (14:15); years from the conventional chronology of the kings named. Tob 1:4-8 narrates Tobit's youth in Naphtali and his pilgrimages to Jerusalem before the deportation, without a dated anchor; the lower bound -727 is the deportation, not the start of the narrated events. Positions: text's own frame: Shalmaneser (Tob 1:2) to Nineveh's fall (Tob 14:15) (727–612 BC; scripture (years: conventional Assyrian chronology, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's own frame and the scholarly dating; neither is privileged. Positions: text's frame: command to write (Tob 12:20) and Tobit's written hymn (Tob 13:1); the book does not identify itself as that writing (727–612 BC; scripture); mainstream scholarship (Fitzmyer, Moore, deSilva; prior knowledge, unverified) (250–175 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Positions: the internal addressees within the frame; scholarly inference of a Hellenistic-era Jewish readership, mirroring the composition position. The Qumran copies are attestation, not reception, and are recorded under timeline.attested. Positions: within the frame: Tobias and his sons (Tob 4:3; 14:3) (727–612 BC; scripture); Jewish readers of the book after composition (inference; mirrors the scholarly composition position) (250–175 BC; modern critical scholarship (analyst's inference from the scholarly composition date))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference (no direct statement); internal addressees direct at Tob 4:3, 12:6, 14:3",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

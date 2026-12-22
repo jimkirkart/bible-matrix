@@ -1,0 +1,867 @@
+{
+ "book": "1En",
+ "name": "1 Enoch",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 En 1:1-2",
+   "link": "https://ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+   "states": "The words of the blessing of Enoch, wherewith he blessed the elect and righteous, who will be living in the day of tribulation ... Enoch a righteous man, whose eyes were opened by God, saw the vision of the Holy One ... but not for this generation, but for a remote one which is for to come (Charles).",
+   "bearing": "The book attributes itself to Enoch and states that it is written not for his generation but for a remote one. A text explicitly addressed to later readers; that does not make it about any particular later reader."
+  },
+  {
+   "ref": "1 En 14:1",
+   "link": "https://sacred-texts.com/book/the-book-of-enoch/chapter-xiv",
+   "states": "The book of the words of righteousness, and of the reprimand of the eternal Watchers.",
+   "bearing": "Internal heading within the Book of Watchers.",
+   "link_note": "Chapter XIV page as linked from the fetched sacred-texts table of contents; the chapter page itself was not opened."
+  },
+  {
+   "ref": "1 En 37:1",
+   "link": null,
+   "states": "The second vision which he saw, the vision of wisdom, which Enoch the son of Jared ... the son of Adam, saw.",
+   "bearing": "Heading of the Parables (Similitudes, chs. 37-71), a distinct booklet.",
+   "link_note": "The former link (sacred-texts boe004.htm) opens chapter 1 only. The chapter page was not reached in this pass (the site's table of contents is paginated and its further pages could not be opened; the web-search budget was exhausted). Wording confirmed in the project text (v2/data/text/1En.json)."
+  },
+  {
+   "ref": "1 En 72:1",
+   "link": null,
+   "states": "The book of the courses of the luminaries of the heaven ... which Uriel, the holy angel, who was with me, showed me.",
+   "bearing": "Heading of the Astronomical Book (chs. 72-82).",
+   "link_note": "The former link (sacred-texts boe004.htm) opens chapter 1 only. The chapter page was not reached in this pass (the site's table of contents is paginated and its further pages could not be opened; the web-search budget was exhausted). Wording confirmed in the project text (v2/data/text/1En.json)."
+  },
+  {
+   "ref": "1 En 82:1-3",
+   "link": null,
+   "states": "Enoch tells Methuselah he has written books and gives them to him to preserve and hand to the generations.",
+   "bearing": "Self-testimony of written transmission through Methuselah.",
+   "link_note": "The former link (sacred-texts boe004.htm) opens chapter 1 only. The chapter page was not reached in this pass (the site's table of contents is paginated and its further pages could not be opened; the web-search budget was exhausted). Wording confirmed in the project text (v2/data/text/1En.json)."
+  },
+  {
+   "ref": "1 En 92:1; 108:1",
+   "link": null,
+   "states": "The book written by Enoch ... for all my children who shall dwell on the earth; another book which Enoch wrote for his son Methuselah and for those who will come after him, and keep the law in the last days.",
+   "bearing": "Headings of the Epistle (91-105) and the final appendix (108), naming addressees.",
+   "link_note": "The former link (sacred-texts boe004.htm) opens chapter 1 only. The chapter page was not reached in this pass (the site's table of contents is paginated and its further pages could not be opened; the web-search budget was exhausted). Wording confirmed in the project text (v2/data/text/1En.json)."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Jude 14-15",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+1%3A14&version=NASB",
+   "states": "It was also about these men that Enoch, in the seventh generation from Adam, prophesied, saying, 'Behold, the Lord came with many thousands of His holy ones, to execute judgment upon all ...'",
+   "bearing": "A New Testament book names Enoch as prophesying and quotes words corresponding to 1 En 1:9. Direct citation by name of the figure; it does not name a book."
+  },
+  {
+   "ref": "2 Pet 2:4",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+2%3A4&version=NASB",
+   "states": "God did not spare angels when they sinned, but cast them into hell (tartarus) and committed them to pits of darkness, reserved for judgment.",
+   "bearing": "Parallel to the Watchers' imprisonment (1 En 10:4-6, 12-13); no citation. Allusion is inference."
+  },
+  {
+   "ref": "1 Pet 3:19-20",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+3%3A19&version=NASB",
+   "states": "He went and made proclamation to the spirits in prison, who once were disobedient ... in the days of Noah.",
+   "bearing": "Possible connection to the Watchers tradition (1 En 12-16); contested inference."
+  },
+  {
+   "ref": "Gen 5:18-24",
+   "link": "https://www.biblegateway.com/passage/?search=Genesis+5%3A21&version=NASB",
+   "states": "Enoch walked with God; and he was not, for God took him.",
+   "bearing": "The canonical figure to whom the book is attributed; Genesis mentions no writings."
+  },
+  {
+   "ref": "Jub 4:17-23",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+   "states": "Enoch was the first among men who learnt writing and knowledge and wisdom; he wrote the signs of heaven in a book and wrote a testimony; taken into Eden, he writes down the condemnation of the world.",
+   "bearing": "Within the expanded corpus, Jubilees testifies to Enochic writings."
+  },
+  {
+   "ref": "Sir 44:16; 49:14",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+44%3A16&version=NRSVUE",
+   "states": "Enoch pleased the Lord and was taken up; no one like Enoch has been created on earth.",
+   "bearing": "Praises Enoch; mentions no writings."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Qumran Aramaic Enoch manuscripts (4Q201-212), ed. J. T. Milik, The Books of Enoch: Aramaic Fragments of Qumran Cave 4 (Oxford 1976)",
+   "tier": 2,
+   "date": "copies from c. 2nd c. BC to 1st c. AD (reported)",
+   "states": "Aramaic fragments of the Book of Watchers, Astronomical Book and Dream Visions (listed in the description of the archive.org copy of Milik 1976, opened); fragments of the Epistle and the absence of any fragment of the Parables (37-71) are reported but were not confirmed from that page.",
+   "direct_or_inference": "Direct manuscript evidence (reported); dates and contents not opened this pass.",
+   "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, On the Apparel of Women 1.3",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "The Scripture of Enoch 'is not received by some, because it is not admitted into the Jewish canon either'; Noah, Enoch's great-grandson, could have preserved it; 'Enoch possesses a testimony in the Apostle Jude.'",
+   "direct_or_inference": "Direct: Tertullian defends the book and reports that it is outside the Jewish canon.",
+   "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Augustine, City of God 15.23",
+   "tier": 5,
+   "date": "c. AD 413-426",
+   "states": "'We cannot deny that Enoch, the seventh from Adam, left some divine writings', as Jude asserts, but they were not in the canon kept by the priests; their antiquity made them suspect and 'it was impossible to ascertain whether these were his genuine writings'; they are rightly judged not genuine and placed among the apocrypha.",
+   "direct_or_inference": "Direct",
+   "link": "https://logoslibrary.org/augustine/city/1523.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Epistle of Barnabas 4:3; 16:5",
+   "tier": 4,
+   "date": "c. AD 100-135 (date debated)",
+   "states": "Reported by the auditor to cite Enoch ('as Enoch says', 4:3) and to introduce Animal Apocalypse material as 'Scripture' (16:5). Not verified in this pass.",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": "https://www.newadvent.org/fathers/0124.htm",
+   "verified": "fetched; ANF translation (Roberts-Donaldson) at a project-verified host",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Origen, Contra Celsum 5.54-55; De Principiis 4.4.8",
+   "tier": 4,
+   "date": "c. AD 220-248",
+   "states": "Reported by the auditor to discuss the books of Enoch and to report that they are not generally held divine in the churches. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/en/works/cpg-1476/versions/origen-against-celsus/divisions/397",
+   "verified": "fetched; ANF translation of Contra Celsum 5.54 (Bibliothek der Kirchenväter, Fribourg); 5.55 and De Principiis 4.4.8 not opened",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 4.16.2",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus says that Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness' (4.16.2). Enoch's embassy to the angels corresponds to 1 Enoch 12-16; Irenaeus does not name a book of Enoch here, so use of 1 Enoch is an inference.",
+   "direct_or_inference": "Direct as to Irenaeus statement about Enoch; Inference (dependence on 1 Enoch; the book is not named)",
+   "link": "https://www.newadvent.org/fathers/0103416.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Eclogae Propheticae 2, 53",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to use Enochic material. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://intertextual.bible/text/1-enoch-8.1/clement-of-alexandria-selections-from-the-prophets-53.4",
+   "verified": "fetched; intertextual reference page giving an English rendering of Eclogae Propheticae 53.4 (translator not named)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Codex Panopolitanus (Akhmim), Greek 1 Enoch 1-32",
+   "tier": 2,
+   "date": "6th century AD (two papyri, per the reference article)",
+   "states": "Reported by the auditor as a Greek material witness. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/I_Enoch",
+   "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Chester Beatty-Michigan papyrus (Greek Epistle of Enoch)",
+   "tier": 2,
+   "date": "date not verified",
+   "states": "Reported by the auditor as a Greek material witness to the Epistle. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/I_Enoch",
+   "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself; the article names Chester Beatty Papyrus XII but neither the Michigan portion nor a date",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Ethiopic (Ge'ez) manuscripts of 1 Enoch",
+   "tier": 2,
+   "date": "15th century and later (earliest listed: Kebrān Gabre'ēl, Lake Tana MS 9, 15th century)",
+   "states": "The only complete text (as stated in the record's scholarship); individual manuscripts not identified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/I_Enoch",
+   "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "1 Enoch is a collection of at least five booklets: Book of Watchers (1-36), Parables (37-71), Astronomical Book (72-82), Dream Visions incl. Animal Apocalypse (83-90), Epistle (91-108). The Astronomical Book and Book of Watchers are dated to the 3rd century BC (pre-Maccabean); Dream Visions to c. 160s BC; Epistle 2nd c. BC; the Parables, absent at Qumran, late 1st c. BC to 1st c. AD. Full text survives only in Ge'ez (Ethiopic); Greek portions survive.",
+   "holders": "G. W. E. Nickelsburg (Hermeneia 1 Enoch 1). Not verified this pass. The Encyclopedia.com article 'Enoch Literature' (P. W. Skehan, New Catholic Encyclopedia) is removed from this group: it reports Milik's datings, including the Parables at about AD 270.",
+   "basis": "Qumran palaeography; historical allusions (e.g. Animal Apocalypse and the Maccabean revolt); absence of Parables at Qumran.",
+   "tier": 6,
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+   "verified": "fetched; reference article (P. W. Skehan, New Catholic Encyclopedia), which reports J. T. Milik's datings, not the position as stated"
+  },
+  {
+   "position": "The Parables (37-71) are a Christian composition of about AD 270; their absence at Qumran is evidence of late date (minority view, reported as widely rejected).",
+   "holders": "J. T. Milik, The Books of Enoch (1976), pp. 89-98 (as reported by the auditor; not verified)",
+   "basis": "Absence of the Parables among the Qumran Aramaic fragments (as reported).",
+   "tier": 6,
+   "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+   "verified": "fetched; archive.org scan of the work itself (only the description page was read). The position is confirmed by a reference article: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature"
+  },
+  {
+   "position": "Review of Milik's edition.",
+   "holders": "BSOAS review of Milik (ed.), The Books of Enoch",
+   "basis": "Review",
+   "tier": 6,
+   "link": "https://cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/j-t-milik-ed-the-books-of-enoch-aramaic-fragments-of-qumran-cave-4-with-the-collaboration-of-matthew-black-xv-439-pp-32-plates-oxford-clarendon-press-1976-30/5B0C73B7138E0007ACD5ECCE3E2D8C92",
+   "verified": "none: WebFetch refused the URL as longer than the maximum fetchable length; a repeat search returned only the same URL"
+  }
+ ],
+ "conflicts": [
+  "Self-attribution to Enoch (1:2; 92:1) and Jude's naming of Enoch as prophet (Jude 14) vs scholarship's composite, Second Temple dating. Recorded without harmonizing; Jude's wording names the speaker, not the book or its date.",
+  "Tertullian (early Christian writers to c. AD 300) defends the book and cites Jude; Augustine (later reception, recorded at the early versions and Jewish tradition level) accepts that Enoch left divine writings but denies that the extant writings are demonstrably genuine. Both cite Jude 14.",
+  "Tertullian and Augustine both report the book outside the Jewish canon; the Ethiopian Orthodox Church includes it in its canon (reception; not verified by link this pass).",
+  "Jude 14-15 and the Charles translation of 1 En 1:9 differ in detail ('came' vs 'cometh'; wording of the triple 'ungodly'); Aramaic 4QEn-c and Greek witnesses are reported to preserve the verse. Not yet compared."
+ ],
+ "author": {
+  "summary": "Self-attributed to Enoch, seventh from Adam (1:1-2; 92:1); scholarship: several anonymous Jewish authors across the 3rd c. BC to 1st c. AD.",
+  "detail": "The book speaks as Enoch in the first person and names him as writer (92:1; 108:1) and as transmitting books to Methuselah (82:1-3). Jude 14 names Enoch as prophesying words that correspond to 1 En 1:9. Tertullian accepts the attribution; Augustine judges authenticity unascertainable. Scholarship treats the work as a composite of booklets by different anonymous authors. Each claim is recorded at its tier."
+ },
+ "composition_date": {
+  "summary": "Composite: Astronomical Book and Watchers 3rd c. BC; Dream Visions and Epistle 2nd c. BC; Parables late 1st c. BC-1st c. AD (scholarship, not verified this pass).",
+  "detail": "The Qumran Aramaic copies (material evidence) give latest-possible dates for the booklets they contain; the oldest copies are reported as 2nd century BC. The Parables are not attested at Qumran and are dated later on that and internal grounds. Jude 14-15 shows that the words of 1 En 1:9 were known when Jude was written (Jude's date not established here)."
+ },
+ "original_audience": {
+  "summary": "Self-stated: the elect and righteous living in the day of tribulation, 'not for this generation, but for a remote one' (1:1-2); Methuselah and descendants (82:1-3; 92:1; 108:1).",
+  "detail": "The text explicitly addresses future generations: the elect of the day of tribulation (1:1), Enoch's children who shall dwell on the earth (92:1), and those who keep the law in the last days (108:1). The historical first audience is inferred as Judean Jewish circles of the 3rd-1st centuries BC (and those who copied it at Qumran).",
+  "basis": "direct: 1:1-2; 82:1-3; 92:1; 108:1; inference for historical audience"
+ },
+ "purpose_then": {
+  "summary": "Self-stated: blessing and exhortation of the righteous in the day of tribulation (1:1); preservation of wisdom for the generations (82:1-3).",
+  "detail": "The book declares its purpose as a blessing for the elect at the judgement (1:1), a reprimand of the Watchers (14:1), instruction in the courses of the luminaries (72:1) and a 'complete doctrine of wisdom' for Enoch's descendants (92:1)."
+ },
+ "function_in_corpus": {
+  "summary": "Jude 14-15 cites words of Enoch matching 1 En 1:9 (without naming a book); Jubilees 4:17-23 testifies that Enoch wrote a testimony and the signs of heaven (without naming this book); 2 Pet 2:4 and 1 Pet 3:19-20 possibly allude.",
+  "detail": "Within the canon, Jude names Enoch 'in the seventh generation from Adam' as prophesying, quoting words that correspond to 1 En 1:9; this is the one explicit use. 2 Pet 2:4 and 1 Pet 3:19-20 share the motif of imprisoned spirits/angels; dependence is inference. Within the expanded corpus, Jubilees 4:17-23 describes Enoch writing a testimony. Genesis and Sirach praise Enoch without mentioning writings."
+ },
+ "certainty": [
+  {
+   "claim": "Jude 14-15 quotes words corresponding to 1 En 1:9.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct citation by name",
+   "confidence": "High"
+  },
+  {
+   "claim": "Enoch wrote the book.",
+   "tiers": "scripture (self-claim), early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship",
+   "direct_or_inference": "Self-attribution; disputed by witnesses and scholarship",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Parts existed in Aramaic by the 2nd c. BC.",
+   "tiers": "material evidence",
+   "direct_or_inference": "Direct (reported)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Parables later than other booklets.",
+   "tiers": "material evidence, modern critical scholarship",
+   "direct_or_inference": "Inference from absence at Qumran",
+   "confidence": "Moderate"
+  }
+ ],
+ "unresolved": [
+  "Compare Jude 14-15 with the Aramaic (4QEn-c), Greek and Ethiopic of 1 En 1:9.",
+  "Verify the palaeographic dates of 4Q201 and 4Q208 (Astronomical) in Milik and later editions.",
+  "Verify the Ethiopian Orthodox canon listing with a citable source.",
+  "Assess 2 Pet 2:4 and 1 Pet 3:19-20 relation with scholarly argument.",
+  "Verify Milik's dating of the Parables (The Books of Enoch, 1976, pp. 89-98; reported by the auditor as a Christian composition of c. AD 270) and, if confirmed, add it as a written position (c. AD 250-300) and widen the envelope.",
+  "Verify the auditor-reported witnesses: Barnabas 4:3 and 16:5; Origen, Contra Celsum 5.54-55 and De Principiis 4.4.8; Irenaeus AH 4.16.2; Clement of Alexandria, Eclogae Propheticae; Codex Panopolitanus; the Chester Beatty-Michigan papyrus; the principal Ethiopic manuscripts.",
+  "Find chapter links (sacred-texts or CCEL Charles) for 1 En 37:1, 72:1, 82:1-3, 92:1 and 108:1."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Setting: Enoch, seventh from Adam (Gen 5; Jude 14); antediluvian; no absolute date established.",
+   "positions": [
+    {
+     "label": "antediluvian setting; not datable",
+     "from": null,
+     "to": null,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": -300,
+   "to": 100,
+   "basis": "Composite; booklets dated separately by scholarship (not verified this pass); Qumran copies give latest bounds. A late date for the Parables (Milik, c. AD 270, reported by the auditor) is not entered as a position until verified; if confirmed, the lane's upper bound moves to c. AD 300.",
+   "positions": [
+    {
+     "label": "Astronomical Book and Book of Watchers (3rd c. BC; Nickelsburg; reference works; Qumran copies)",
+     "from": -300,
+     "to": -200,
+     "tiers": "material evidence, modern critical scholarship"
+    },
+    {
+     "label": "Dream Visions and Epistle (2nd c. BC; Nickelsburg; reference works; Qumran copies)",
+     "from": -200,
+     "to": -100,
+     "tiers": "material evidence, modern critical scholarship"
+    },
+    {
+     "label": "Parables (late 1st c. BC-1st c. AD; Nickelsburg; reference works; not verified)",
+     "from": -40,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -300,
+   "to": 100,
+   "basis": "Historical first readership not established; inferred from composition windows.",
+   "positions": [
+    {
+     "label": "Judean Jewish readers of the earliest booklets (analyst's reckoning from the scholarly composition dates)",
+     "from": -300,
+     "to": -100,
+     "tiers": "material evidence, modern critical scholarship"
+    },
+    {
+     "label": "readers of the Parables (analyst's reckoning from the scholarly composition date)",
+     "from": -40,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Self-attributed to Enoch (1:2; 92:1); composite of anonymous authors (scholarship)",
+  "certainty": "Attribution contested; composite dating 3rd c. BC-1st c. AD (moderate)",
+  "basis": "Jude 14-15 quotes words matching 1 En 1:9 as Enoch's prophecy. Aramaic copies at Qumran (4Q201-212, Milik); Parables absent. Tertullian (Apparel 1.3) defends it; Augustine (City of God 15.23) judges authenticity unascertainable.",
+  "audience": "Self-stated: the elect in the day of tribulation, a remote generation (1:1-2); Methuselah and descendants",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Aramaic Enoch manuscripts (4Q201-212), ed. J. T. Milik, The Books of Enoch: Aramaic Fragments of Qumran Cave 4 (Oxford 1976) (copies from c. 2nd c. BC to 1st c. AD (reported)). Source type: material evidence. Aramaic fragments of the Book of Watchers, Astronomical Book and Dream Visions (listed in the description of the archive.org copy of Milik 1976, opened); fragments of the Epistle and the absence of any fragment of the Parables (37-71) are reported but were … Evidence: Direct manuscript evidence (reported); dates and contents not opened this pass..",
+    "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Tertullian, On the Apparel of Women 1.3 (c. AD 200). Source type: early Christian writers to c. AD 300. The Scripture of Enoch 'is not received by some, because it is not admitted into the Jewish canon either'; Noah, Enoch's great-grandson, could have preserved it; 'Enoch possesses a testimony in the Apostle Jude.' Evidence: Direct: Tertullian defends the book and reports that it is outside the Jewish canon..",
+    "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Augustine, City of God 15.23 (c. AD 413-426). Source type: early versions and Jewish tradition. 'We cannot deny that Enoch, the seventh from Adam, left some divine writings', as Jude asserts, but they were not in the canon kept by the priests; their antiquity made them suspect and 'it was impossible to ascertain whether these were his genuine writings'; … Evidence: Direct.",
+    "link": "https://logoslibrary.org/augustine/city/1523.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Epistle of Barnabas 4:3; 16:5 (c. AD 100-135 (date debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Enoch ('as Enoch says', 4:3) and to introduce Animal Apocalypse material as 'Scripture' (16:5). Not verified in this pass. Evidence: Not established (Direct if verified).",
+    "link": "https://www.newadvent.org/fathers/0124.htm",
+    "verified": "fetched; ANF translation (Roberts-Donaldson) at a project-verified host"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, Contra Celsum 5.54-55; De Principiis 4.4.8 (c. AD 220-248). Source type: early Christian writers to c. AD 300. Reported by the auditor to discuss the books of Enoch and to report that they are not generally held divine in the churches. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1476/versions/origen-against-celsus/divisions/397",
+    "verified": "fetched; ANF translation of Contra Celsum 5.54 (Bibliothek der Kirchenväter, Fribourg); 5.55 and De Principiis 4.4.8 not opened"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.16.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus says that Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness' (4.16.2). Enoch's embassy to the angels corresponds to 1 Enoch 12-16; Irenaeus does not name … Evidence: Direct as to Irenaeus statement about Enoch; Inference (dependence on 1 Enoch; the book is not named).",
+    "link": "https://www.newadvent.org/fathers/0103416.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Eclogae Propheticae 2, 53 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to use Enochic material. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/text/1-enoch-8.1/clement-of-alexandria-selections-from-the-prophets-53.4",
+    "verified": "fetched; intertextual reference page giving an English rendering of Eclogae Propheticae 53.4 (translator not named)"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Codex Panopolitanus (Akhmim), Greek 1 Enoch 1-32 (6th century AD (two papyri, per the reference article)). Source type: material evidence. Reported by the auditor as a Greek material witness. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Chester Beatty-Michigan papyrus (Greek Epistle of Enoch) (date not verified). Source type: material evidence. Reported by the auditor as a Greek material witness to the Epistle. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself; the article names Chester Beatty Papyrus XII but neither the Michigan portion nor a date"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Ethiopic (Ge'ez) manuscripts of 1 Enoch (15th century and later (earliest listed: Kebrān Gabre'ēl, Lake Tana MS 9, 15th century)). Source type: material evidence. The only complete text (as stated in the record's scholarship); individual manuscripts not identified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: 1 Enoch is a collection of at least five booklets: Book of Watchers (1-36), Parables (37-71), Astronomical Book (72-82), Dream Visions incl. Animal Apocalypse (83-90), Epistle (91-108). The … Held by: G. W. E. Nickelsburg (Hermeneia 1 Enoch 1). Not verified this pass. The Encyclopedia.com article 'Enoch Literature' (P. W. Skehan, New Catholic …. Basis: Qumran palaeography; historical allusions (e.g. Animal Apocalypse and the Maccabean revolt); absence of Parables at Qumran.",
+    "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+    "verified": "fetched; reference article (P. W. Skehan, New Catholic Encyclopedia), which reports J. T. Milik's datings, not the position as stated"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: The Parables (37-71) are a Christian composition of about AD 270; their absence at Qumran is evidence of late date (minority view, reported as widely rejected). Held by: J. T. Milik, The Books of Enoch (1976), pp. 89-98 (as reported by the auditor; not verified). Basis: Absence of the Parables among the Qumran Aramaic fragments (as reported).",
+    "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+    "verified": "fetched; archive.org scan of the work itself (only the description page was read). The position is confirmed by a reference article: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Review of Milik's edition. Held by: BSOAS review of Milik (ed.), The Books of Enoch. Basis: Review",
+    "link": "https://cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/j-t-milik-ed-the-books-of-enoch-aramaic-fragments-of-qumran-cave-4-with-the-collaboration-of-matthew-black-xv-439-pp-32-plates-oxford-clarendon-press-1976-30/5B0C73B7138E0007ACD5ECCE3E2D8C92",
+    "verified": "none: WebFetch refused the URL as longer than the maximum fetchable length; a repeat search returned only the same URL"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Jude 14-15 quotes words corresponding to 1 En 1:9.: confidence High; Direct citation by name; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Enoch wrote the book.: confidence Contested; Self-attribution; disputed by witnesses and scholarship; supported by scripture (self-claim), early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Parts existed in Aramaic by the 2nd c. BC.: confidence High; Direct (reported); supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Parables later than other booklets.: confidence Moderate; Inference from absence at Qumran; supported by material evidence, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of events: Setting: Enoch, seventh from Adam (Gen 5; Jude 14); antediluvian; no absolute date established. Positions: antediluvian setting; not datable (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of composition: Composite; booklets dated separately by scholarship (not verified this pass); Qumran copies give latest bounds. A late date for the Parables (Milik, c. AD 270, reported by the auditor) is not entered as a position until verified; if confirmed, the lane's upper bound moves to c. AD 300. Positions: Astronomical Book and Book of Watchers (3rd c. BC; Nickelsburg; reference works; Qumran copies) (300–200 BC; material evidence, modern critical scholarship); Dream Visions and Epistle (2nd c. BC; Nickelsburg; reference works; Qumran copies) (200–100 BC; material evidence, modern critical scholarship); Parables (late 1st c. BC-1st c. AD; Nickelsburg; reference works; not verified) (40 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of first reception: Historical first readership not established; inferred from composition windows. Positions: Judean Jewish readers of the earliest booklets (analyst's reckoning from the scholarly composition dates) (300–100 BC; material evidence, modern critical scholarship); readers of the Parables (analyst's reckoning from the scholarly composition date) (40 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1-2; 82:1-3; 92:1; 108:1; inference for historical audience",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: 300 BC – AD 100. First received: 300 BC – AD 100."
+ },
+ "sources": [
+  {
+   "title": "Charles, 1 Enoch ch. 1 (CCEL)",
+   "link": "https://ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+   "verified": "fetched"
+  },
+  {
+   "title": "Charles, Book of Enoch (sacred-texts), chapter XIV",
+   "link": "https://sacred-texts.com/book/the-book-of-enoch/chapter-xiv",
+   "verified": "link taken from the fetched table of contents; page not opened"
+  },
+  {
+   "title": "Tertullian, On the Apparel of Women 1.3 (BKV)",
+   "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+   "verified": "fetched"
+  },
+  {
+   "title": "Augustine, City of God 15.23 (logoslibrary)",
+   "link": "https://logoslibrary.org/augustine/city/1523.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Milik, The Books of Enoch (archive.org)",
+   "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+   "verified": "fetched"
+  },
+  {
+   "title": "Encyclopedia.com, Enoch Literature",
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+   "verified": "search"
+  },
+  {
+   "title": "BSOAS review of Milik",
+   "link": "https://cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/j-t-milik-ed-the-books-of-enoch-aramaic-fragments-of-qumran-cave-4-with-the-collaboration-of-matthew-black-xv-439-pp-32-plates-oxford-clarendon-press-1976-30/5B0C73B7138E0007ACD5ECCE3E2D8C92",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "scholarship[0].holders; scholarship[1]; timeline.written.basis",
+   "change": "Removed Milik from the holders of the majority Parables date; entered Milik's reported late dating as a separate, unverified scholarship entry; not entered as a timeline position until verified, with the reason stated in the lane basis and in unresolved.",
+   "reason": "The group attribution may misstate a named scholar's position; the auditor's correction rests on memory and was not verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Barnabas, Origen, Irenaeus, Clement of Alexandria and the Greek and Ethiopic material witnesses as unverified entries.",
+   "reason": "Major early witnesses were missing; their content rests on the auditor's memory."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "internal_testimony[1-5].link; sources",
+   "change": "1 En 14:1 linked to the sacred-texts chapter XIV page (from the fetched table of contents); the links for 37:1, 72:1, 82:1-3, 92:1 and 108:1 set to null with a note; the source entry updated.",
+   "reason": "All five links opened chapter 1 only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "function_in_corpus.summary",
+   "change": "Stated that Jubilees 4:17-23 does not identify Enoch's writing with this book.",
+   "reason": "Jubilees does not name this book."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (11 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'search' -> 'fetched'; states corrected from the opened page",
+   "reason": "Opened (archive.org item 'MILIK - The Book of Enoch Aramaic Fragments Qumran Cave 4', J. T. Milik, 1976; uploaded by a third party). The item description lists 'Astronomical Book, Book of Watchers, Book of Dreams'. It does not mention the Epistle or the absence of the Parables; those parts of the record, and Milik's AD 270 dating of the Parables (scholarship[1]), remain unverified from this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[4]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (archive.org item 'MILIK - The Book of Enoch Aramaic Fragments Qumran Cave 4', J. T. Milik, 1976; uploaded by a third party). The item description lists 'Astronomical Book, Book of Watchers, Book of Dreams'. It does not mention the Epistle or the absence of the Parables; those parts of the record, and Milik's AD 270 dating of the Parables (scholarship[1]), remain unverified from this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103416.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 4.16, New Advent). 4.16.2: Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness'. 4.16.5: 'for this reason Peter says' with 1 Pet 2:16 ('not ... liberty as a cloak of maliciousness'). AH 4.9.2 and 5.7.2 were not opened (fetch budget refused)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/0124.htm\"",
+   "reason": "In chapter 4 the saying 'For for this end the Lord has cut short the times and the days' is introduced as Enoch's. In chapter 16 the epistle cites Scripture that 'the Lord will deliver up the sheep of His pasture, and their sheep-fold and tower, to destruction'. The page has no verse numbers, so 4:3 and 16:5 are taken from the entry. The witness can now be classed as Direct."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"none\" -> \"fetched; ANF translation (Roberts-Donaldson) at a project-verified host\"",
+   "reason": "In chapter 4 the saying 'For for this end the Lord has cut short the times and the days' is introduced as Enoch's. In chapter 16 the epistle cites Scripture that 'the Lord will deliver up the sheep of His pasture, and their sheep-fold and tower, to destruction'. The page has no verse numbers, so 4:3 and 16:5 are taken from the entry. The witness can now be classed as Direct."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://bkv.unifr.ch/en/works/cpg-1476/versions/origen-against-celsus/divisions/397\"",
+   "reason": "Contra Celsum 5.54 says that the books of Enoch 'do not at all circulate in the Churches as divine', and that Celsus drew on them without understanding them. Contra Celsum 5.55 and De Principiis 4.4.8 were not checked because the budget ran out; candidate pages from the search are newadvent.org/fathers/04165.htm (Contra Celsum Book V) and newadvent.org/fathers/04124.htm (De Principiis)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Contra Celsum 5.54 (Bibliothek der Kirchenväter, Fribourg); 5.55 and De Principiis 4.4.8 not opened\"",
+   "reason": "Contra Celsum 5.54 says that the books of Enoch 'do not at all circulate in the Churches as divine', and that Celsus drew on them without understanding them. Contra Celsum 5.55 and De Principiis 4.4.8 were not checked because the budget ran out; candidate pages from the search are newadvent.org/fathers/04165.htm (Contra Celsum Book V) and newadvent.org/fathers/04124.htm (De Principiis)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; reference article (P. W. Skehan, New Catholic Encyclopedia), which reports J. T. Milik's datings, not the position as stated\"",
+   "reason": "The article sets out the five-part structure and the Aramaic, Greek and Ethiopic transmission, but its datings follow Milik. It therefore supports the next entry (Milik) rather than this one."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].holders",
+   "change": "\"G. W. E. Nickelsburg (Hermeneia 1 Enoch 1); Encyclopedia.com 'Enoch Literature'. Per-scholar dates not verified this pass. J. T. Milik (1976) is removed from this group: the auditor reports that Milik dated the Parables much later (see the next entry).\" -> \"G. W. E. Nickelsburg (Hermeneia 1 Enoch 1). Not verified this pass. The Encyclopedia.com article 'Enoch Literature' (P. W. Skehan, New Catholic Encyclopedia) is removed from this group: it reports Milik's datings, including the Parables at about AD 270.\"",
+   "reason": "The page dates the Astronomical Book to the Persian period ('fifth-fourth centuries b.c.'), the Book of Watchers to the third century BC, the Dream Visions to '164 b.c. (according to Milik)', the Epistle to 'not later than 100 b.c.', and the Parables, following Milik, to 'about a.d. 270', 'written originally in Greek'. It does not mention Nickelsburg and does not support a late first-century BC to first-century AD date for the Parables."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"none: reported by auditor, to be verified at this archive.org copy\" -> \"fetched; archive.org scan of the work itself (only the description page was read). The position is confirmed by a reference article: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature\"",
+   "reason": "The archive.org page holds Milik's 1976 volume, but its description does not mention the Parables. P. W. Skehan's New Catholic Encyclopedia article confirms that Milik dates the Parables 'about a.d. 270', 'written originally in Greek', and adds that 'This evaluation will no doubt be controverted'. Neither page confirmed the words 'Christian composition' or pp. 89-98."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"none: WebFetch refused the URL as longer than the maximum fetchable length; a repeat search returned only the same URL\"",
+   "reason": "The page could not be opened, so the reviewer, volume and year are unconfirmed. Orion bibliography records (orion-bibliography.huji.ac.il) appeared in the search and might give the details."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/I_Enoch\"",
+   "reason": "The article confirms the Akhmim Greek witness to 1 Enoch 1-32 and dates it to the 6th century."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself\"",
+   "reason": "The article confirms the Akhmim Greek witness to 1 Enoch 1-32 and dates it to the 6th century."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].date",
+   "change": "\"date not verified\" -> \"6th century AD (two papyri, per the reference article)\"",
+   "reason": "The article says the Akhmim find 'consists of fragments of two 6th-century papyri containing portions of chapters 1–32', published in 1892."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/I_Enoch\"",
+   "reason": "The article lists Chester Beatty Papyrus XII as containing 1 Enoch 97:6-107:3 (less chapter 105), that is, the Epistle of Enoch."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself; the article names Chester Beatty Papyrus XII but neither the Michigan portion nor a date\"",
+   "reason": "The article lists Chester Beatty Papyrus XII as containing 1 Enoch 97:6-107:3 (less chapter 105), that is, the Epistle of Enoch."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/I_Enoch\"",
+   "reason": "The article confirms that the Ge'ez version is the only complete text and gives 15th-century and later manuscripts."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself\"",
+   "reason": "The article confirms that the Ge'ez version is the only complete text and gives 15th-century and later manuscripts."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].date",
+   "change": "\"dates not verified\" -> \"15th century and later (earliest listed: Kebrān Gabre'ēl, Lake Tana MS 9, 15th century)\"",
+   "reason": "The article says 'The full Book of Enoch survives in its entirety only in the Geʽez translation' and lists Family α manuscripts of the 15th-16th centuries, the earliest being Lake Tana MS 9."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://intertextual.bible/text/1-enoch-8.1/clement-of-alexandria-selections-from-the-prophets-53.4\"",
+   "reason": "The page renders Eclogae Propheticae 53.4 as \"Enoch had already said that the angels who transgressed taught human beings astronomy\", linked to 1 Enoch 8:1-4, and cites VanderKam (1996) as treating it as an allusion; the precise reference is 53.4."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; intertextual reference page giving an English rendering of Eclogae Propheticae 53.4 (translator not named)\"",
+   "reason": "The page renders Eclogae Propheticae 53.4 as \"Enoch had already said that the angels who transgressed taught human beings astronomy\", linked to 1 Enoch 8:1-4, and cites VanderKam (1996) as treating it as an allusion; the precise reference is 53.4."
+  }
+ ],
+ "display": {
+  "author": "Self-attributed to Enoch, seventh from Adam (1:1-2; 92:1); scholarship: several anonymous Jewish authors across the 3rd c. BC to 1st c. AD.",
+  "audience": "Self-stated: the elect and righteous living in the day of tribulation, 'not for this generation, but for a remote one' (1:1-2); Methuselah and descendants (82:1-3; 92:1; 108:1).",
+  "purpose": "Self-stated: blessing and exhortation of the righteous in the day of tribulation (1:1); preservation of wisdom for the generations (82:1-3).",
+  "function": "Jude 14-15 cites words of Enoch matching 1 En 1:9 (without naming a book); Jubilees 4:17-23 testifies that Enoch wrote a testimony and the signs of heaven (without naming this book); 2 Pet 2:4 and 1 Pet 3:19-20 possibly allude.",
+  "dates": "Events: not established. Written: 300 BC – AD 100. First received: 300 BC – AD 100.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Aramaic Enoch manuscripts (4Q201-212), ed. J. T. Milik, The Books of Enoch: Aramaic Fragments of Qumran Cave 4 (Oxford 1976) (copies from c. 2nd c. BC to 1st c. AD (reported)). Source type: material evidence. Aramaic fragments of the Book of Watchers, Astronomical Book and Dream Visions (listed in the description of the archive.org copy of Milik 1976, opened); fragments of the Epistle and the absence of any fragment of the Parables (37-71) are reported but were … Evidence: Direct manuscript evidence (reported); dates and contents not opened this pass..",
+    "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Tertullian, On the Apparel of Women 1.3 (c. AD 200). Source type: early Christian writers to c. AD 300. The Scripture of Enoch 'is not received by some, because it is not admitted into the Jewish canon either'; Noah, Enoch's great-grandson, could have preserved it; 'Enoch possesses a testimony in the Apostle Jude.' Evidence: Direct: Tertullian defends the book and reports that it is outside the Jewish canon..",
+    "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Augustine, City of God 15.23 (c. AD 413-426). Source type: early versions and Jewish tradition. 'We cannot deny that Enoch, the seventh from Adam, left some divine writings', as Jude asserts, but they were not in the canon kept by the priests; their antiquity made them suspect and 'it was impossible to ascertain whether these were his genuine writings'; … Evidence: Direct.",
+    "link": "https://logoslibrary.org/augustine/city/1523.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Epistle of Barnabas 4:3; 16:5 (c. AD 100-135 (date debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Enoch ('as Enoch says', 4:3) and to introduce Animal Apocalypse material as 'Scripture' (16:5). Not verified in this pass. Evidence: Not established (Direct if verified).",
+    "link": "https://www.newadvent.org/fathers/0124.htm",
+    "verified": "fetched; ANF translation (Roberts-Donaldson) at a project-verified host"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, Contra Celsum 5.54-55; De Principiis 4.4.8 (c. AD 220-248). Source type: early Christian writers to c. AD 300. Reported by the auditor to discuss the books of Enoch and to report that they are not generally held divine in the churches. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1476/versions/origen-against-celsus/divisions/397",
+    "verified": "fetched; ANF translation of Contra Celsum 5.54 (Bibliothek der Kirchenväter, Fribourg); 5.55 and De Principiis 4.4.8 not opened"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.16.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus says that Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness' (4.16.2). Enoch's embassy to the angels corresponds to 1 Enoch 12-16; Irenaeus does not name … Evidence: Direct as to Irenaeus statement about Enoch; Inference (dependence on 1 Enoch; the book is not named).",
+    "link": "https://www.newadvent.org/fathers/0103416.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Clement of Alexandria, Eclogae Propheticae 2, 53 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to use Enochic material. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/text/1-enoch-8.1/clement-of-alexandria-selections-from-the-prophets-53.4",
+    "verified": "fetched; intertextual reference page giving an English rendering of Eclogae Propheticae 53.4 (translator not named)"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Codex Panopolitanus (Akhmim), Greek 1 Enoch 1-32 (6th century AD (two papyri, per the reference article)). Source type: material evidence. Reported by the auditor as a Greek material witness. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Chester Beatty-Michigan papyrus (Greek Epistle of Enoch) (date not verified). Source type: material evidence. Reported by the auditor as a Greek material witness to the Epistle. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself; the article names Chester Beatty Papyrus XII but neither the Michigan portion nor a date"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Ethiopic (Ge'ez) manuscripts of 1 Enoch (15th century and later (earliest listed: Kebrān Gabre'ēl, Lake Tana MS 9, 15th century)). Source type: material evidence. The only complete text (as stated in the record's scholarship); individual manuscripts not identified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/I_Enoch",
+    "verified": "fetched; reference article (Wikipedia, Book of Enoch), not the manuscript itself"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: 1 Enoch is a collection of at least five booklets: Book of Watchers (1-36), Parables (37-71), Astronomical Book (72-82), Dream Visions incl. Animal Apocalypse (83-90), Epistle (91-108). The … Held by: G. W. E. Nickelsburg (Hermeneia 1 Enoch 1). Not verified this pass. The Encyclopedia.com article 'Enoch Literature' (P. W. Skehan, New Catholic …. Basis: Qumran palaeography; historical allusions (e.g. Animal Apocalypse and the Maccabean revolt); absence of Parables at Qumran.",
+    "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+    "verified": "fetched; reference article (P. W. Skehan, New Catholic Encyclopedia), which reports J. T. Milik's datings, not the position as stated"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: The Parables (37-71) are a Christian composition of about AD 270; their absence at Qumran is evidence of late date (minority view, reported as widely rejected). Held by: J. T. Milik, The Books of Enoch (1976), pp. 89-98 (as reported by the auditor; not verified). Basis: Absence of the Parables among the Qumran Aramaic fragments (as reported).",
+    "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+    "verified": "fetched; archive.org scan of the work itself (only the description page was read). The position is confirmed by a reference article: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Review of Milik's edition. Held by: BSOAS review of Milik (ed.), The Books of Enoch. Basis: Review",
+    "link": "https://cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/j-t-milik-ed-the-books-of-enoch-aramaic-fragments-of-qumran-cave-4-with-the-collaboration-of-matthew-black-xv-439-pp-32-plates-oxford-clarendon-press-1976-30/5B0C73B7138E0007ACD5ECCE3E2D8C92",
+    "verified": "none: WebFetch refused the URL as longer than the maximum fetchable length; a repeat search returned only the same URL"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Jude 14-15 quotes words corresponding to 1 En 1:9.: confidence High; Direct citation by name; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Enoch wrote the book.: confidence Contested; Self-attribution; disputed by witnesses and scholarship; supported by scripture (self-claim), early Christian writers to c. AD 300, early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Parts existed in Aramaic by the 2nd c. BC.: confidence High; Direct (reported); supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Parables later than other booklets.: confidence Moderate; Inference from absence at Qumran; supported by material evidence, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of events: Setting: Enoch, seventh from Adam (Gen 5; Jude 14); antediluvian; no absolute date established. Positions: antediluvian setting; not datable (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of composition: Composite; booklets dated separately by scholarship (not verified this pass); Qumran copies give latest bounds. A late date for the Parables (Milik, c. AD 270, reported by the auditor) is not entered as a position until verified; if confirmed, the lane's upper bound moves to c. AD 300. Positions: Astronomical Book and Book of Watchers (3rd c. BC; Nickelsburg; reference works; Qumran copies) (300–200 BC; material evidence, modern critical scholarship); Dream Visions and Epistle (2nd c. BC; Nickelsburg; reference works; Qumran copies) (200–100 BC; material evidence, modern critical scholarship); Parables (late 1st c. BC-1st c. AD; Nickelsburg; reference works; not verified) (40 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of first reception: Historical first readership not established; inferred from composition windows. Positions: Judean Jewish readers of the earliest booklets (analyst's reckoning from the scholarly composition dates) (300–100 BC; material evidence, modern critical scholarship); readers of the Parables (analyst's reckoning from the scholarly composition date) (40 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1-2; 82:1-3; 92:1; 108:1; inference for historical audience",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,3718 @@
+[
+{
+"id": "Wis.11.9a",
+"ref": "Wis.11.9",
+"end": "Wis.11.14",
+"heb": "ὅτε γὰρ ἐπειράσθησαν, καίπερ ἐν ἐλέει παιδευόμενοι … τούτους μὲν γὰρ ὡς πατὴρ νουθετῶν ἐδοκίμασας, ἐκείνους δὲ ὡς ἀπότομος βασιλεὺς καταδικάζων ἐξήτασας … ᾔσθοντο τοῦ κυρίου",
+"gloss": "For when they were tested, though disciplined in mercy … for these you tested as a father admonishing, but those you examined as a stern king condemning … they perceived the Lord",
+"claim": "The sage tells God that when Israel was tested, disciplined in mercy, they learned how the ungodly were tormented in wrath; God tested Israel as an admonishing father but examined the enemies as a stern king condemning; the enemies suffered double grief and, hearing that their own punishments benefited Israel, perceived the Lord and marvelled at the one they had long ago exposed and mocked.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical contrast (synkrisis)",
+"criterion": "μέν/δέ antithesis with ὡς comparisons"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"links": [
+{
+"ref": "Exod.2.3",
+"type": "back_reference",
+"note": "'τὸν ἐν ἐκθέσει πάλαι ῥιφέντα' refers to the exposed infant",
+"to": [
+"Exod.2.3a"
+]
+}
+],
+"ambiguity": "The exposed one (Moses) is unnamed.",
+"keyTerms": [
+{
+"lemma": "παιδεύω",
+"gloss": "discipline"
+},
+{
+"lemma": "νουθετέω",
+"gloss": "admonish"
+},
+{
+"lemma": "καταδικάζω",
+"gloss": "condemn"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.11.9a -> Exod.2.3: τὸν ἐν ἐκθέσει πάλαι ῥιφέντα"
+]
+},
+{
+"id": "Wis.11.15a",
+"ref": "Wis.11.15",
+"end": "Wis.11.16",
+"heb": "ἐθρήσκευον ἄλογα ἑρπετὰ καὶ κνώδαλα εὐτελῆ, ἐπαπέστειλας αὐτοῖς πλῆθος ἀλόγων ζῴων εἰς ἐκδίκησιν … ἵνα γνῶσιν ὅτι δι",
+"gloss": "They worshipped irrational reptiles and worthless vermin, you sent upon them a multitude of irrational animals for vengeance … so that they might know that through",
+"claim": "The sage tells God that, in return for the foolish reasonings by which the enemies worshipped irrational reptiles and vermin, he sent them a multitude of irrational creatures for vengeance, so that they would know that one is punished by the very things through which one sins.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "retributive principle",
+"criterion": "ἀντί ... ἵνα structure stating measure-for-measure principle"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα γνῶσιν ὅτι δι᾿ ὧν τις ἁμαρτάνει, διὰ τούτων κολάζεται",
+"gloss": "so that they might know that by what one sins, by these he is punished",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.8.2",
+"type": "back_reference",
+"note": "plague of frogs (MT numbering Exod 8:2)",
+"to": [
+"Exod.8.1a"
+]
+}
+],
+"metaCandidate": "Egyptian animal cults (sacred animals, zoolatry)",
+"keyTerms": [
+{
+"lemma": "θρησκεύω",
+"gloss": "worship"
+},
+{
+"lemma": "ἑρπετόν",
+"gloss": "reptile"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+}
+]
+},
+{
+"id": "Wis.11.17a",
+"ref": "Wis.11.17",
+"end": "Wis.11.20",
+"heb": "οὐ γὰρ ἠπόρει ἡ παντοδύναμός σου χεὶρ καὶ κτίσασα τὸν κόσμον ἐξ ἀμόρφου ὕλης … ἀλλὰ πάντα μέτρῳ καὶ ἀριθμῷ καὶ σταθμῷ διέταξας",
+"gloss": "For your all-powerful hand, which created the world out of formless matter, was not at a loss … but you arranged all things by measure and number and weight",
+"claim": "The sage tells God that his all-powerful hand, which made the world from formless matter, could have sent bears, lions or newly created fierce beasts whose sight alone would destroy, or could have scattered the enemies with one breath, but he ordered all things by measure, number and weight.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "argument from possibility",
+"criterion": "counterfactual list followed by ἀλλά"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"metaCandidate": "Greek philosophical cosmology ('formless matter', cf. Plato's Timaeus)",
+"keyTerms": [
+{
+"lemma": "ἄμορφος ὕλη",
+"gloss": "formless matter"
+},
+{
+"lemma": "μέτρον",
+"gloss": "measure"
+},
+{
+"lemma": "σταθμός",
+"gloss": "weight"
+}
+]
+},
+{
+"id": "Wis.11.21a",
+"ref": "Wis.11.21",
+"end": "Wis.11.22",
+"heb": "τὸ γὰρ μεγάλως ἰσχύειν πάρεστίν σοι πάντοτε … ὅτι ὡς ῥοπὴ ἐκ πλαστίγγων ὅλος ὁ κόσμος ἐναντίον σου",
+"gloss": "For to be greatly strong is always present to you … for as a tip of the scales is the whole world before you",
+"claim": "The sage tells God that great strength is always his and none can withstand his arm, for the whole world before him is like a tip of the balance or a drop of morning dew.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymnic assertion",
+"criterion": "second-person predication with similes"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"links": [
+{
+"ref": "Isa.40.15",
+"type": "callback",
+"note": "'ὡς ῥοπὴ' recalls LXX Isa 40:15 'ὡς ῥοπὴ ζυγοῦ ἐλογίσθησαν' (MT 'כְּשַׁחַק מֹאזְנַיִם')",
+"to": [
+"Isa.40.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἰσχύω",
+"gloss": "be strong"
+},
+{
+"lemma": "ῥοπή",
+"gloss": "turn of the scale"
+},
+{
+"lemma": "δρόσος",
+"gloss": "dew"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.11.21a -> Isa.40.15: ὡς ῥοπὴ",
+"link_words_not_in_target: Wis.11.21a -> Isa.40.15: ὡς ῥοπὴ ζυγοῦ ἐλογίσθησαν"
+]
+},
+{
+"id": "Wis.11.23a",
+"ref": "Wis.11.23",
+"end": "Wis.12.1",
+"heb": "ἐλεεῖς δὲ πάντας, ὅτι πάντα δύνασαι, καὶ παρορᾷς ἁμαρτήματα ἀνθρώπων εἰς μετάνοιαν … ἀγαπᾷς γὰρ τὰ ὄντα πάντα … τὸ γὰρ ἄφθαρτόν σου πνεῦμά ἐστιν ἐν πᾶσιν",
+"gloss": "But you have mercy on all, because you can do all things, and you overlook the sins of humans with a view to repentance … for you love all things that exist … for your incorruptible spirit is in all",
+"claim": "The sage tells God that he has mercy on all because he can do all things and overlooks human sins for repentance; he loves all that exists and loathes nothing he made, for he would not have made anything he hated; nothing endures unless he wills; he spares all because they are his, Master who loves souls, for his incorruptible spirit is in all things.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymnic assertion",
+"criterion": "second-person predications with ὅτι/γάρ grounds"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι πάντα δύνασαι",
+"gloss": "because you can do all things",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "εἰς μετάνοιαν",
+"gloss": "with a view to repentance",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "ὅτι σά ἐστιν",
+"gloss": "because they are yours",
+"class": "causal",
+"who": "God"
+}
+],
+"flag": {
+"reason": "OCR 'ἐποησας' (ἐποίησας)."
+},
+"keyTerms": [
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "φιλόψυχος",
+"gloss": "lover of souls"
+}
+]
+},
+{
+"id": "Wis.12.2a",
+"ref": "Wis.12.2",
+"end": "Wis.12.2",
+"heb": "διὸ τοὺς παραπίπτοντας κατ",
+"gloss": "Therefore those who fall away you rebuke little by little",
+"claim": "The sage tells God that he therefore corrects transgressors little by little, reminding them of their sins and admonishing them, so that, freed from wickedness, they may believe in him.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "hymnic assertion",
+"criterion": "διό consequence with ἵνα purpose"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀπαλλαγέντες τῆς κακίας πιστεύσωσιν ἐπὶ σέ, Κύριε",
+"gloss": "so that, released from wickedness, they may believe in you, Lord",
+"class": "purpose",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐλέγχω",
+"gloss": "rebuke"
+},
+{
+"lemma": "νουθετέω",
+"gloss": "admonish"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "Wis.12.3a",
+"ref": "Wis.12.3",
+"end": "Wis.12.7",
+"heb": "Καὶ γὰρ τοὺς παλαιοὺς οἰκήτορας τῆς ἁγίας σου γῆς … μισήσας ἐπὶ τῷ ἔχθιστα πράσσειν ἔργα φαρμακειῶν … τέκνων τε φονέας ἀνελεήμονας … ἵνα ἀξίαν ἀποικίαν δέξηται θεοῦ παίδων ἡ παρὰ σοὶ πασῶν τιμιωτάτη γῆ",
+"gloss": "For the ancient inhabitants of your holy land … hating them for practising most hateful works of sorcery … and merciless murderers of children … so that the land most precious of all to you might receive a worthy colony of God's children",
+"claim": "The sage tells God that he hated the ancient inhabitants of his holy land for their most hateful practices of sorcery and unholy rites, merciless child-killing, feasts of human flesh and blood, and parents murdering helpless souls, and willed to destroy them by the hands of our fathers so that the land most precious to him might receive a worthy colony of God's children.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the ancient inhabitants of the land",
+"ref": "Wis.12.4",
+"note": "hated by God for most hateful practices"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical recital",
+"criterion": "second-person narration with ἵνα purpose"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀξίαν ἀποικίαν δέξηται θεοῦ παίδων ἡ παρὰ σοὶ πασῶν τιμιωτάτη γῆ",
+"gloss": "so that the land most precious of all to you might receive a worthy colony of God's children",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔχθιστα … πασῶν τιμιωτάτη γῆ",
+"note": "the practices are 'most hateful'; the land is 'most precious of all' to God"
+},
+"links": [
+{
+"ref": "Deut.12.31",
+"type": "callback",
+"note": "'μισήσας' and child-killing recall 'אֲשֶׁר שָׂנֵא ... כִּי גַם אֶת־בְּנֵיהֶם ... יִשְׂרְפוּ בָאֵשׁ'",
+"to": [
+"Deut.12.29a"
+]
+},
+{
+"ref": "Deut.18.10",
+"type": "callback",
+"note": "sorcery: 'φαρμακειῶν' ~ 'מְכַשֵּׁף'",
+"to": [
+"Deut.18.9a"
+]
+}
+],
+"metaCandidate": "Canaanite/Phoenician child sacrifice (Punic tophet evidence, classical reports)",
+"ambiguity": "The inhabitants (Canaanites) are not named.",
+"keyTerms": [
+{
+"lemma": "γῆ",
+"gloss": "land"
+},
+{
+"lemma": "φαρμακεία",
+"gloss": "sorcery"
+},
+{
+"lemma": "ἀποικία",
+"gloss": "colony"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.12.3a -> Deut.12.31: μισήσας",
+"link_words_not_in_target: Wis.12.3a -> Deut.18.10: φαρμακειῶν"
+]
+},
+{
+"id": "Wis.12.8a",
+"ref": "Wis.12.8",
+"end": "Wis.12.11",
+"heb": "ἀλλὰ καὶ τούτων ὡς ἀνθρώπων ἐφείσω, ἀπέστειλάς τε προδρόμους τοῦ στρατοπέδου σου σφῆκας, ἵνα αὐτοὺς κατὰ βραχὺ ἐξολεθρεύσωσιν … κρίνων δὲ κατὰ βραχὺ ἐδίδους τόπον μετανοίας … σπέρμα γὰρ ἦν κατηραμένον ἀπ",
+"gloss": "But even these you spared as humans, and sent wasps as forerunners of your army, so that they might destroy them little by little … judging little by little you gave a place of repentance … for it was a seed cursed from",
+"claim": "The sage tells God that he spared even these as human beings, sending wasps ahead of his army to destroy them gradually, though able to subdue them at once; judging little by little he gave room for repentance, knowing their origin was evil, their wickedness inborn and their thinking unchangeable, for they were a seed cursed from the beginning, and he did not grant impunity out of fear of anyone.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical recital",
+"criterion": "second-person narration with participial explanations"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτοὺς κατὰ βραχὺ ἐξολεθρεύσωσιν",
+"gloss": "so that they might destroy them little by little",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "κρίνων δὲ κατὰ βραχὺ ἐδίδους τόπον μετανοίας",
+"gloss": "judging little by little you gave place for repentance",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.23.28",
+"type": "callback",
+"note": "'σφῆκας' recalls 'וְשָׁלַחְתִּי אֶת־הַצִּרְעָה לְפָנֶיךָ'",
+"to": [
+"Exod.23.27a"
+]
+},
+{
+"ref": "Deut.7.22",
+"type": "callback",
+"note": "'κατὰ βραχὺ' ~ 'מְעַט מְעָט'",
+"to": [
+"Deut.7.22a"
+]
+},
+{
+"ref": "Gen.9.25",
+"type": "callback",
+"note": "'σπέρμα ... κατηραμένον' recalls 'אָרוּר כְּנָעַן'",
+"to": [
+"Gen.9.24a"
+]
+}
+],
+"flag": {
+"reason": "OCR: stray 'C' in 12.10. 'Cursed seed' relies on an allusion the text does not name."
+},
+"keyTerms": [
+{
+"lemma": "σφήξ",
+"gloss": "wasp"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "κατάρατος",
+"gloss": "cursed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.12.8a -> Exod.23.28: σφῆκας",
+"link_words_not_in_target: Wis.12.8a -> Deut.7.22: κατὰ βραχὺ",
+"link_words_not_in_target: Wis.12.8a -> Gen.9.25: σπέρμα",
+"link_words_not_in_target: Wis.12.8a -> Gen.9.25: κατηραμένον"
+]
+},
+{
+"id": "Wis.12.12a",
+"ref": "Wis.12.12",
+"end": "Wis.12.14",
+"heb": "τίς γὰρ ἐρεῖ Τί ἐποίησας … οὔτε γὰρ θεός ἐστιν πλὴν σοῦ, ᾧ μέλει περὶ πάντων, ἵνα δείξῃς ὅτι οὐκ ἀδίκως ἔκρινας",
+"gloss": "For who will say, What have you done … for there is no god besides you, who cares for all, so that you should show that you did not judge unjustly",
+"claim": "The sage tells God that no one can question or withstand his judgment or accuse him over perished nations he made, for there is no god besides him who cares for all, to whom he must prove that he did not judge unjustly, and no king or tyrant can confront him about those he punished.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "rhetorical questions",
+"criterion": "τίς-questions followed by negated γάρ assertions"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δείξῃς ὅτι οὐκ ἀδίκως ἔκρινας",
+"gloss": "(no god besides you) to whom you would have to show that you did not judge unjustly",
+"class": "purpose",
+"who": "God (under negation)"
+}
+],
+"links": [
+{
+"ref": "Job.9.12",
+"type": "callback",
+"note": "'τίς ἐρεῖ Τί ἐποίησας' ~ 'מִי־יֹאמַר אֵלָיו מַה־תַּעֲשֶׂה'",
+"to": [
+"Job.9.11a"
+]
+},
+{
+"ref": "Isa.45.21",
+"type": "formula",
+"note": "'οὔτε ... θεός ἐστιν πλὴν σοῦ' ~ 'וְאֵין־עוֹד אֱלֹהִים מִבַּלְעָדַי'",
+"to": [
+"Isa.45.20a"
+]
+}
+],
+"flag": {
+"reason": "The ἵνα clause depends on a negated main clause; classing it as purpose is an interpretive judgment. OCR 'ἐκαλέσει' (ἐγκαλέσει)."
+},
+"keyTerms": [
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+},
+{
+"lemma": "πλήν",
+"gloss": "besides"
+},
+{
+"lemma": "μέλει",
+"gloss": "care"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.12.12a -> Job.9.12: τίς ἐρεῖ Τί ἐποίησας",
+"link_words_not_in_target: Wis.12.12a -> Isa.45.21: οὔτε",
+"link_words_not_in_target: Wis.12.12a -> Isa.45.21: θεός ἐστιν πλὴν σοῦ"
+]
+},
+{
+"id": "Wis.12.15a",
+"ref": "Wis.12.15",
+"end": "Wis.12.18",
+"heb": "δίκαιος δὲ ὢν δικαίως τὰ πάντα διέπεις … ἡ γὰρ ἰσχύς σου δικαιοσύνης ἀρχή … σὺ δὲ δεσπόζων ἰσχύος ἐν ἐπιεικείᾳ κρίνεις",
+"gloss": "Being righteous you govern all things righteously … for your strength is the beginning of righteousness … but you, being master of strength, judge in gentleness",
+"claim": "The sage tells God that, being just, he governs all justly and counts it alien to his power to condemn one who does not deserve punishment; his strength is the source of righteousness and his mastery of all makes him spare all; he shows strength when his power is doubted, yet judges with gentleness and governs with great forbearance, having power whenever he wills.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymnic assertion",
+"criterion": "second-person predications with γάρ grounds"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"flag": {
+"reason": "OCR 'ἡυούμενος' (ἡγούμενος)."
+},
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "just"
+},
+{
+"lemma": "ἰσχύς",
+"gloss": "strength"
+},
+{
+"lemma": "ἐπιείκεια",
+"gloss": "gentleness"
+}
+]
+},
+{
+"id": "Wis.12.19a",
+"ref": "Wis.12.19",
+"end": "Wis.12.22",
+"heb": "ἐδίδαξας δέ σου τὸν λαὸν διὰ τῶν τοιούτων ἔργων, ὅτι δεῖ τὸν δίκαιον εἶναι φιλάνθραωπον … μετὰ πόσης ἀκριβείας ἔκρινας τοὺς υἱούς σου … ἵνα σου τὴν ἀγαθότητα μεριμνῶμεν κρίνοντες",
+"gloss": "You taught your people through such works that the righteous must be humane … with what great exactness you judged your sons … so that we may ponder your goodness when we judge",
+"claim": "The sage tells God that by such deeds he taught his people that the righteous must be humane and gave his sons hope because he grants repentance for sins; if he punished his children's enemies, who deserved death, with such care, giving time and place to turn from evil, with how much more exactness he judged his own sons, to whose fathers he gave oaths and covenants; he scourges enemies ten-thousandfold while disciplining us, so that we may think on his goodness when judging and hope for mercy when judged.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "a fortiori argument",
+"criterion": "εἰ ... μετὰ πόσης conditional comparison; ἵνα clause"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα σου τὴν ἀγαθότητα μεριμνῶμεν κρίνοντες, κρινόμενοι δὲ προσδοκπῶμεν ἔλεος",
+"gloss": "so that when judging we may ponder your goodness and when judged expect mercy",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "ὅτι διδοῖς ἐπὶ ἁμαρτήμασιν μετάνοιαν",
+"gloss": "because you give repentance for sins",
+"class": "causal",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μετὰ πόσης ἀκριβείας … ἐν μυριότητι",
+"note": "a fortiori: God's exactness toward his sons exceeds his care toward enemies; enemies scourged ten-thousandfold"
+},
+"links": [
+{
+"ref": "Gen.22.16",
+"type": "callback",
+"note": "'ὅρκους ... τοῖς πατράσιν' refers to the oath 'בִּי נִשְׁבַּעְתִּי' to the fathers",
+"to": [
+"Gen.22.15a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'μάστγοῖς', 'προσδοκπῶμεν', 'φιλάνθραωπον'."
+},
+"keyTerms": [
+{
+"lemma": "φιλάνθρωπος",
+"gloss": "humane"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "ἀγαθότης",
+"gloss": "goodness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.12.19a -> Gen.22.16: ὅρκους",
+"link_words_not_in_target: Wis.12.19a -> Gen.22.16: τοῖς πατράσιν"
+]
+},
+{
+"id": "Wis.12.23a",
+"ref": "Wis.12.23",
+"end": "Wis.12.27",
+"heb": "διὰ τῶν ἰδίων ἐβασάνισας βδελυγμάτων … καὶ γὰρ τῶν πλάνης ὁδῶν μακρότερον ἐπλανήθησαν … ἰδόντες ὃν πάλαι ἠρνοῦντο εἰδέναι θεὸν ἐπέγνωσα ἀληθῆ",
+"gloss": "You tormented through their own abominations … for they strayed farther than the ways of error … seeing him whom they long denied knowing, they recognised (him) as true God",
+"claim": "The sage tells God that he tormented those who lived foolishly and unjustly through their own abominations, since they strayed farther than any path of error, taking as gods the most despised animals, deceived like infants; therefore he sent a mocking judgment; those not corrected by it experience a judgment worthy of God, and, punished through those they thought gods, they recognised as true God the one they had denied, and the final condemnation came on them.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical recital",
+"criterion": "second-person narration with διὰ τοῦτο/διό consequences"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text. Address to God recalling the exodus and Egypt's punishments (figures unnamed).",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο ὡς παισὶν ἀλογίστοις τὴν κρίσιν εἰς ἐμπαιγμὸν ἔπεμψας",
+"gloss": "therefore as to senseless children you sent judgment as mockery",
+"class": "causal",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τῶν πλάνης ὁδῶν μακρότερον ἐπλανήθησαν",
+"note": "they strayed farther than the ways of error"
+},
+"metaCandidate": "Egyptian animal worship",
+"flag": {
+"reason": "OCR 'ἐπέγνωσα' (ἐπέγνωσαν)."
+},
+"keyTerms": [
+{
+"lemma": "βδέλυγμα",
+"gloss": "abomination"
+},
+{
+"lemma": "ἐπιγινώσκω",
+"gloss": "recognise"
+},
+{
+"lemma": "καταδίκη",
+"gloss": "condemnation"
+}
+]
+},
+{
+"id": "Wis.13.1a",
+"ref": "Wis.13.1",
+"end": "Wis.13.5",
+"heb": "Μάταιοι μέν γὰρ πάντες ἄνθρωποι φύσει, οἷς παρῆν θεοῦ ἀγνωσία … γνώτωσαν πόσῳ τούτων ὁ δεσπότης ἐστὶ βελτίων … ἐκ γὰρ μεγέθους καλλονῆς καὶ κτισμάτων ἀναλόγως ὁ γενεσιουργὸς αὐτῶν θεωρεῖται",
+"gloss": "For vain by nature are all humans in whom there was ignorance of God … let them know how much better than these is their master … for from the greatness of beauty of created things, by analogy, their originator is perceived",
+"claim": "The sage states that all people who were ignorant of God were foolish by nature, unable from visible goods to know Him who is or to recognise the craftsman from his works, but took fire, wind, air, stars, water or heavenly lights as gods; if delighted by their beauty they should know how much better their Lord is, and if awed by their power how much more powerful their maker, for the creator is perceived by analogy from the greatness and beauty of creatures.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "polemic against nature worship",
+"criterion": "generalising γάρ assertion with concessive εἰ clauses and imperatives"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "πόσῳ τούτων ὁ δεσπότης ἐστὶ βελτίων … πόσῳ ὁ κατασκευάσας αὐτὰ δυνατώτερός ἐστιν",
+"note": "the Lord is better and more powerful than the elements and luminaries taken as gods"
+},
+"links": [
+{
+"ref": "Exod.3.14",
+"type": "callback",
+"note": "'τὸν ὄντα' recalls LXX Exod 3:14 'ἐγώ εἰμι ὁ ὤν' (MT 'אֶהְיֶה אֲשֶׁר אֶהְיֶה')",
+"to": [
+"Exod.3.13a"
+]
+}
+],
+"metaCandidate": "Greek philosophical deification of elements and heavenly bodies (Presocratic/Stoic)",
+"keyTerms": [
+{
+"lemma": "ἀγνωσία",
+"gloss": "ignorance"
+},
+{
+"lemma": "τεχνίτης",
+"gloss": "craftsman"
+},
+{
+"lemma": "ἀναλόγως",
+"gloss": "by analogy"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.13.1a -> Exod.3.14: ἐγώ εἰμι ὁ ὤν",
+"link_words_not_in_target: Wis.13.1a -> Exod.3.14: τὸν ὄντα"
+]
+},
+{
+"id": "Wis.13.6a",
+"ref": "Wis.13.6",
+"end": "Wis.13.9",
+"heb": "ἀλλ … ἐπὶ τούτοις ἐστὶν μέμψις ὀλίγη … πάλιν δ … εἰ γὰρ τοσοῦτον ἴσχυσαν εἰδέναι ἴνα δύνωνται στοχάσασθαι τὸν αἰῶνα",
+"gloss": "But … upon these there is little blame … yet again … for if they had strength to know so much that they could estimate the world",
+"claim": "The sage states that these deserve little blame, since they perhaps go astray while seeking God and wanting to find him, and are persuaded by the beauty of what they see; yet they are not pardonable, for if they could know enough to investigate the world, they should have found its Lord sooner.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "nature-worshippers",
+"ref": "Wis.13.6",
+"note": "little blame, yet not pardonable"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "qualified verdict",
+"criterion": "concession (ἀλλ᾿ ὅμως) followed by counter-verdict (πάλιν δ᾿)"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα δύνωνται στοχάσασθαι τὸν αἰῶνα",
+"gloss": "so as to be able to investigate the world",
+"class": "result",
+"who": "the nature-worshippers"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πῶς τάχιον οὐχ εὗρον",
+"note": "comparative 'sooner': finding the Lord ought to have preceded study of the world"
+},
+"ambiguity": "αἰῶνα may mean the world or the age.",
+"flag": {
+"reason": "OCR 'ἴνα' (for ἵνα; not in marker list); ἵνα here is consecutive."
+},
+"keyTerms": [
+{
+"lemma": "μέμψις",
+"gloss": "blame"
+},
+{
+"lemma": "συγγνωστός",
+"gloss": "pardonable"
+},
+{
+"lemma": "στοχάζομαι",
+"gloss": "investigate"
+}
+]
+},
+{
+"id": "Wis.13.10a",
+"ref": "Wis.13.10",
+"end": "Wis.13.10",
+"heb": "Ταλαίπωροι δὲ καὶ ἐν νεκροῖς αἱ ἐλπίδες αὐτῶν, οἵτινες ἐκάλεσαν θεοὺς ἔργα χειρῶν ἀνθρώπωον",
+"gloss": "But wretched, and their hopes among dead things, are those who called gods the works of human hands",
+"claim": "The sage declares wretched those whose hopes are in dead things, who called gods the works of human hands, gold and silver crafted with skill, likenesses of animals, or a useless stone carved by an ancient hand.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "makers and worshippers of idols",
+"ref": "Wis.13.10",
+"note": "wretched"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "woe-like verdict",
+"criterion": "predicate adjective verdict with relative clause"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"links": [
+{
+"ref": "Ps.115.4",
+"type": "callback",
+"note": "'ἔργα χειρῶν ἀνθρώπων, χρυσὸν καὶ ἄργυρον' ~ 'עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם'",
+"to": [
+"Ps.115.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ταλαίπωρος",
+"gloss": "wretched"
+},
+{
+"lemma": "ἔργα χειρῶν",
+"gloss": "works of hands"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.13.10a -> Ps.115.4: ἔργα χειρῶν ἀνθρώπων",
+"link_words_not_in_target: Wis.13.10a -> Ps.115.4: χρυσὸν καὶ ἄργυρον"
+]
+},
+{
+"id": "Wis.13.11a",
+"ref": "Wis.13.11",
+"end": "Wis.13.16",
+"heb": "εἰ δὲ καί τις ὑλοτόμος τέκτων εὐκίνητον φυτὸν ἐκπρίσας … ἀπείκασεν αὐτὸ εἰκόνι ἀνθρώπου … ἐν τοίχῳ ἔθηκεν αὐτὸ ἀσφαλισάμενος σιδήρῳ … ἵνα μέν οὗν μὴ καταπέσῃ προενόησεν αὐτοῦ",
+"gloss": "And if a woodcutting craftsman, sawing out a manageable tree … he made it like an image of a man … he set it in a wall, securing it with iron … so then, that it might not fall, he took forethought for it",
+"claim": "The sage describes a woodworker who makes a useful vessel, burns the scraps to cook food, then carves the useless crooked leftover in idle hours into the likeness of a man or animal, paints it red, sets it in a niche fastened with iron, and takes care that it not fall, knowing it cannot help itself, being an image needing help.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "satirical description",
+"criterion": "extended conditional narrative of a craftsman's actions"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μέν οὗν μὴ καταπέσῃ προενόησεν αὐτοῦ",
+"gloss": "that it might not fall he took forethought for it",
+"class": "negative_purpose",
+"who": "the craftsman"
+}
+],
+"links": [
+{
+"ref": "Isa.44.15",
+"type": "callback",
+"note": "the same piece of wood used for fire, cooking and a god: 'εἰς ἑτοιμασίαν τροφῆς ... εἰκόνι ἀνθρώπου' ~ 'וַיַּעַשׂ כְּתַבְנִית אִישׁ' (Isa 44:13)",
+"to": [
+"Isa.44.15a"
+]
+},
+{
+"ref": "Jer.10.4",
+"type": "callback",
+"note": "fastening the idol 'ἀσφαλισάμενος σιδήρῳ ... ἵνα μὴ καταπέσῃ' ~ 'בְּמַסְמְרוֹת ... יְחַזְּקוּם וְלוֹא יָפִיק'",
+"to": [
+"Jer.10.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "τέκτων",
+"gloss": "craftsman"
+},
+{
+"lemma": "ξύλον",
+"gloss": "wood"
+},
+{
+"lemma": "εἰκών",
+"gloss": "image"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.13.11a -> Isa.44.15: εἰς ἑτοιμασίαν τροφῆς",
+"link_words_not_in_target: Wis.13.11a -> Isa.44.15: εἰκόνι ἀνθρώπου",
+"link_words_not_in_target: Wis.13.11a -> Jer.10.4: ἀσφαλισάμενος σιδήρῳ",
+"link_words_not_in_target: Wis.13.11a -> Jer.10.4: ἵνα μὴ καταπέσῃ"
+]
+},
+{
+"id": "Wis.13.17a",
+"ref": "Wis.13.17",
+"end": "Wis.13.19",
+"heb": "οὐκ αἰσχύνεται τῷ ἀψύχῳ προσλαλῶν … περὶ δὲ ζωῆς τὸ νεκρὸν ἀξιοῖ … τὸ ἀδρανέστατον ταῖς χερσὶν εὐδράνειαν αἰτεῖται",
+"gloss": "He is not ashamed to address the lifeless thing … for life he entreats the dead … from the most powerless in its hands he asks strength",
+"claim": "The sage states that the idol-maker, praying about property, marriage and children, is not ashamed to speak to a lifeless thing, asking the weak for health, the dead for life, the most inexperienced for help, what cannot walk for a journey, and the most powerless for success in work.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "satirical catalogue",
+"criterion": "series of περὶ ... antitheses"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "τὸ ἀπειρότατον … τὸ ἀδρανέστατον",
+"note": "superlatives 'most inexperienced', 'most powerless' for the idol"
+},
+"keyTerms": [
+{
+"lemma": "ἄψυχος",
+"gloss": "lifeless"
+},
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+},
+{
+"lemma": "ἀδρανής",
+"gloss": "powerless"
+}
+]
+},
+{
+"id": "Wis.14.1a",
+"ref": "Wis.14.1",
+"end": "Wis.14.4",
+"heb": "τοῦ φέροντος αὐτὸν πλοίου σαθρότερον ξύλον ἐπιβοᾶται … ἡ δὲ σή, πάτερ, διακυβερνᾷ πρόνοια … ὅτι ἔδωκας καὶ ἐν θαλάσσῃ ὁδὸν καὶ ἐν κύμασι τρίβον ἀσφαλῆ … ἴνα κἂν ἄνευ τέχνης τις ἐπιβῇ",
+"gloss": "He calls upon wood more rotten than the ship that carries him … but your providence, Father, steers … for you gave even in the sea a way and in the waves a safe path … so that even without skill one may embark",
+"claim": "The sage states that a sailor about to cross wild waves calls on a piece of wood more fragile than his ship; desire for gain devised the ship and wisdom the craftswoman built it, but God's providence, addressed as Father, steers it, because he gave a way in the sea and a safe path in the waves, showing he can save from everything, so that even one without skill may embark.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers; God addressed as Father in 14.3",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "polemic with apostrophe",
+"criterion": "description followed by second-person address to God"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα κἂν ἄνευ τέχνης τις ἐπιβῇ",
+"gloss": "so that even if one embarks without skill (he may be saved)",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ φέροντος αὐτὸν πλοίου σαθρότερον ξύλον",
+"note": "the idol is 'more rotten' than the ship"
+},
+"links": [
+{
+"ref": "Isa.43.16",
+"type": "callback",
+"note": "'ἔδωκας καὶ ἐν θαλάσσῃ ὁδὸν καὶ ἐν κύμασι τρίβον' ~ 'הַנּוֹתֵן בַּיָּם דָּרֶךְ וּבְמַיִם עַזִּים נְתִיבָה'",
+"to": [
+"Isa.43.16a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'ἴνα' (for ἵνα; not in marker list); the ἵνα clause is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "πρόνοια",
+"gloss": "providence"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+},
+{
+"lemma": "πλοῖον",
+"gloss": "ship"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.14.1a -> Isa.43.16: ἔδωκας καὶ ἐν θαλάσσῃ ὁδὸν καὶ ἐν κύμασι"
+]
+},
+{
+"id": "Wis.14.5a",
+"ref": "Wis.14.5",
+"end": "Wis.14.7",
+"heb": "θέλεις δὲ μὴ ἀργὰ εἶναι τὰ τῆς σοφίας σου ἔργα … καὶ ἀρχῆς γὰρ ἀπολλυμένων ὑπερηφάνων γιγάντων … εὐλόγηται γὰρ ξύλον δι",
+"gloss": "You will that the works of your wisdom be not idle … for also at the beginning, when the arrogant giants were perishing … for blessed is wood through which",
+"claim": "The sage tells God that he wills the works of his wisdom not to be idle, so humans trust their lives to the smallest wood and are saved by raft; at the beginning, when the proud giants perished, the hope of the world took refuge on a raft steered by God's hand and left the world a seed of generation; blessed is the wood through which righteousness comes.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical recital",
+"criterion": "second-person statement with διὰ τοῦτο and γάρ exemplum"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο καὶ ἐλαχίστῳ ξύλῳ πιστεύουσιν ἄνθρωποι ψυχάς",
+"gloss": "for this reason humans entrust their lives even to the smallest wood",
+"class": "causal",
+"who": "God's will"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐλαχίστῳ ξύλῳ",
+"note": "superlative 'smallest' wood"
+},
+"links": [
+{
+"ref": "Gen.6.4",
+"type": "callback",
+"note": "'γιγάντων' recalls 'הַנְּפִלִים' (LXX 'οἱ δὲ γίγαντες')",
+"to": [
+"Gen.6.4a"
+]
+},
+{
+"ref": "Gen.7.23",
+"type": "back_reference",
+"note": "survival on the ark and the seed of a new generation",
+"to": [
+"Gen.7.21a"
+]
+}
+],
+"ambiguity": "Noah is not named; 'ξύλον δι᾿ οὗ γίνεται δικαιοσύνη' is general.",
+"keyTerms": [
+{
+"lemma": "σχεδία",
+"gloss": "raft"
+},
+{
+"lemma": "γίγας",
+"gloss": "giant"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.14.5a -> Gen.6.4: οἱ δὲ γίγαντες",
+"link_words_not_in_target: Wis.14.5a -> Gen.6.4: γιγάντων"
+]
+},
+{
+"id": "Wis.14.8a",
+"ref": "Wis.14.8",
+"end": "Wis.14.11",
+"heb": "τὸ χειροποίητον δέ, ἐπικατάρατον αὐτὸ καὶ ὁ ποιήσας αὐτό … ἐν ἴσῳ γὰρ μισητὰ θεῷ καὶ ὁ ἀσεβῶν καὶ ἡ ἀσέβεια αὐτοῦ … διὰ τοῦτο καὶ ἐν εἰδώλοις ἐθνῶν ἐπισκοπὴ ἔσται",
+"gloss": "But the handmade thing is accursed, both it and the one who made it … for equally hateful to God are the ungodly and his ungodliness … therefore there will be a visitation also on the idols of the nations",
+"claim": "The sage declares that the handmade idol and its maker are cursed, the one for making it and the perishable thing for being called god; the ungodly and his ungodliness are equally hateful to God, the deed will be punished with the doer, and therefore the idols of the nations will be visited, because in God's creation they became an abomination, a stumbling-block and a snare.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "curse declaration",
+"criterion": "verdict formula ἐπικατάρατος with ὅτι/διὰ τοῦτο grounds"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐν κτίσματι θεοῦ εἰς βδέλυγμα ἐγενήθησαν",
+"gloss": "because among God's creatures they became an abomination",
+"class": "causal",
+"who": "God (judgment)"
+}
+],
+"links": [
+{
+"ref": "Deut.27.15",
+"type": "callback",
+"note": "'ἐπικατάρατον ... ὁ ποιήσας' recalls 'אָרוּר הָאִישׁ אֲשֶׁר יַעֲשֶׂה פֶסֶל' (LXX 'ἐπικατάρατος ἄνθρωπος ὅστις ποιήσει γλυπτόν')",
+"to": [
+"Deut.27.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χειροποίητος",
+"gloss": "handmade"
+},
+{
+"lemma": "ἐπικατάρατος",
+"gloss": "accursed"
+},
+{
+"lemma": "ἐπισκοπή",
+"gloss": "visitation"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.14.8a -> Deut.27.15: ἐπικατάρατος ἄνθρωπος ὅστις ποιήσει γλυπ",
+"link_words_not_in_target: Wis.14.8a -> Deut.27.15: ἐπικατάρατον",
+"link_words_not_in_target: Wis.14.8a -> Deut.27.15: ὁ ποιήσας"
+]
+},
+{
+"id": "Wis.14.12a",
+"ref": "Wis.14.12",
+"end": "Wis.14.14",
+"heb": "Ἀρχὴ γὰρ πορνείας ἐπίνοια εἰδώλων … οὔτε γὰρ ἦν ἀπ … κενοδοξίᾳ γὰρ ἀνθρώπων εἰσῆλθεν εἰς κόσμον",
+"gloss": "For the beginning of fornication is the devising of idols … for neither were they from … for by the vainglory of humans they entered the world",
+"claim": "The sage states that the invention of idols was the beginning of fornication and their discovery the corruption of life; they did not exist from the beginning nor will exist forever, but entered the world through human vainglory, and therefore a swift end has been planned for them.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "aetiology",
+"criterion": "γάρ-chain of origin statements"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"flag": {
+"reason": "OCR 'ξωῆς' (ζωῆς)."
+},
+"keyTerms": [
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "πορνεία",
+"gloss": "fornication"
+},
+{
+"lemma": "κενοδοξία",
+"gloss": "vainglory"
+}
+]
+},
+{
+"id": "Wis.14.15a",
+"ref": "Wis.14.15",
+"end": "Wis.14.17",
+"heb": "ἀώρῳ γὰρ πένθει τρυχόμενος πατὴρ τοῦ ταχέως ἀφαιρεθέντος τέκνου εἰκόνα ποιήσας … καὶ τυράννων ἐπιταγαῖς ἐθρησκεύετο τὰ γλυπτά … ἵνα τὸν ἀπόντα ὡς παρόντα κολακεύωσιν διὰ τῆς σπουδῆς",
+"gloss": "For a father, consumed by untimely grief for a child quickly taken, having made an image … and by the commands of tyrants carved images were worshipped … so that they might flatter the absent one as present through their zeal",
+"claim": "The sage states that a father grieving an untimely-dead child made an image and honoured the dead man as a god, handing on mysteries and rites; in time the ungodly custom was kept as law and carved images were worshipped by rulers' commands; people unable to honour a distant king in person made a visible image of him so that they might flatter the absent one as present.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "aetiology",
+"criterion": "narrative of origins with ἵνα purpose"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὸν ἀπόντα ὡς παρόντα κολακεύωσιν διὰ τῆς σπουδῆς",
+"gloss": "so that they might flatter the absent one as if present by their zeal",
+"class": "purpose",
+"who": "the image-makers"
+}
+],
+"metaCandidate": "Hellenistic ruler cult and funerary/royal portrait statues; Greek theories of the origin of gods (Euhemerus)",
+"keyTerms": [
+{
+"lemma": "εἰκών",
+"gloss": "image"
+},
+{
+"lemma": "γλυπτός",
+"gloss": "carved image"
+},
+{
+"lemma": "κολακεύω",
+"gloss": "flatter"
+}
+]
+},
+{
+"id": "Wis.14.18a",
+"ref": "Wis.14.18",
+"end": "Wis.14.21",
+"heb": "εἰς ἐπίτασιν δὲ θρησκείας καὶ τοὺς ἀγνοοῦντας ἡ τοῦ τεχνίτου προετρέψατο φιλοτιμία … ἐξεβιάσατο τῇ τέχνῃ τὴν ὁμοιότητα ἐπὶ τὸ κάλλιον … τὸ ἀκοινώνητον ὄνομα λίθοις καὶ ξύλοις περιέθεσαν",
+"gloss": "The ambition of the craftsman urged on even those who did not know to intensify worship … he forced the likeness by his art toward the more beautiful … they bestowed the incommunicable name on stones and wood",
+"claim": "The sage states that the craftsman's ambition spread worship even among those who did not know the king, since wishing to please the ruler he forced the likeness to be more beautiful; the crowd, attracted by the work's grace, counted as an object of worship one shortly before honoured as a man; this became a snare, because people enslaved to misfortune or tyranny gave the incommunicable name to stones and wood.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "aetiology",
+"criterion": "narrative of origins with ὅτι ground"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ τὸ κάλλιον",
+"note": "comparative: the likeness made 'more beautiful' than the original"
+},
+"flag": {
+"reason": "OCR: 'C 19' embedded at the start of 14.19."
+},
+"keyTerms": [
+{
+"lemma": "τεχνίτης",
+"gloss": "craftsman"
+},
+{
+"lemma": "σέβασμα",
+"gloss": "object of worship"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Wis.14.22a",
+"ref": "Wis.14.22",
+"end": "Wis.14.26",
+"heb": "οὐκ ἤρκεσεν τὸ πλανᾶσθαι περὶ τὴν τοῦ θεοῦ γνῶσιν … τὰ τοσαῦτα κακὰ εἰρήνην προσαγορεύουσιν … ἢ γὰρ τεκνοφόνους τελετὰς ἢ κρύφια μυστήρια … γάμων ἀταξία, μοιχεία καὶ ἀσέλγεια",
+"gloss": "It was not enough to err concerning the knowledge of God … such great evils they call peace … for either child-murdering rites or secret mysteries … disorder in marriages, adultery and debauchery",
+"claim": "The sage states that besides erring about the knowledge of God, people living in a great war of ignorance call such evils peace: performing child-murdering rites, secret mysteries and frenzied revels, they keep neither lives nor marriages pure, kill or grieve one another by adultery, and everything is a confusion of blood, murder, theft, deceit, corruption, faithlessness, perjury, ingratitude, defilement, sexual perversion, disorder in marriage, adultery and licentiousness.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "vice list",
+"criterion": "asyndetic catalogue of vices"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"metaCandidate": "Hellenistic mystery cults and ecstatic revels (Dionysiac), classical reports of child sacrifice",
+"flag": {
+"reason": "OCR: 'νοθεύαων', 'θ6ορυβος'."
+},
+"keyTerms": [
+{
+"lemma": "ἄγνοια",
+"gloss": "ignorance"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery rite"
+},
+{
+"lemma": "μοιχεία",
+"gloss": "adultery"
+}
+]
+},
+{
+"id": "Wis.14.27a",
+"ref": "Wis.14.27",
+"end": "Wis.14.31",
+"heb": "ἡ γὰρ τῶν ἀνωνύμων εἰδώλων θρησκεία παντὸς ἀρχὴ κακοῦ καὶ αἰτία καὶ πέρας ἐστίν … ἢ προφητεύουσιν ψευδῆ … ὅτι κακῶς ἐφρόνησαν περὶ θεοῦ προσχόντες εἰδώλοις",
+"gloss": "For the worship of nameless idols is the beginning and cause and end of every evil … or they prophesy falsehoods … because they thought evilly about God, giving heed to idols",
+"claim": "The sage declares that the worship of nameless idols is the beginning, cause and end of every evil; its devotees rave, prophesy falsely, live unjustly and perjure readily, expecting no harm because their idols are lifeless; just penalties will overtake them on both counts, because they thought wrongly of God by attending to idols and swore unjustly in deceit, for it is the penalty due to sinners, not the power of what they swear by, that pursues transgression.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "rulers",
+"subject": [
+"god_purposes",
+"humanity",
+"law"
+],
+"form": {
+"label": "sapiential verdict",
+"criterion": "general statement with γάρ and ὅτι grounds"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι κακῶς ἐφρόνησαν περὶ θεοῦ προσχόντες εἰδώλοις, καὶ ἀδίκως ὤμοσαν ἐν δόλῳ",
+"gloss": "because they thought wrongly of God, attending to idols, and swore unjustly in deceit",
+"class": "causal",
+"who": "the just penalties (God's judgment)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "παντὸς ἀρχὴ κακοῦ καὶ αἰτία καὶ πέρας",
+"note": "idol worship set as beginning, cause and end of every evil"
+},
+"flag": {
+"reason": "OCR: a dash '—' inside 14.29."
+},
+"keyTerms": [
+{
+"lemma": "θρησκεία",
+"gloss": "worship"
+},
+{
+"lemma": "ἐπιορκέω",
+"gloss": "perjure"
+},
+{
+"lemma": "δίκη",
+"gloss": "penalty"
+}
+]
+},
+{
+"id": "Wis.15.1a",
+"ref": "Wis.15.1",
+"end": "Wis.15.3",
+"heb": "Σὺ δὲ ὁ θεὸς ἡμῶν χρηστὸς καὶ ἀληθής, μακρόθυμος καὶ ἐλέει διοικῶν τὰ πάντα … καὶ γὰρ ἐὰν ἁμάρτωμεν, σοί ἐσμεν … τὸ γὰρ ἐπίστασθαί σε ὁλόκληρος δικαιοσύνη",
+"gloss": "But you, our God, are kind and true, long-suffering, and governing all things in mercy … for even if we sin, we are yours … for to know you is complete righteousness",
+"claim": "The sage, speaking for 'us', tells God that he is kind and true, patient and governs all in mercy; even if we sin we are his, knowing his power, yet we will not sin, knowing we are counted his; to know him is complete righteousness and to know his power is the root of immortality.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "confession of trust",
+"criterion": "second-person hymnic predication, first-person plural confession"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"links": [
+{
+"ref": "Exod.34.6",
+"type": "formula",
+"note": "'μακρόθυμος ... ἀληθής ... ἐλέει' recalls 'אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת' (LXX 'μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός')",
+"to": [
+"Exod.34.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χρηστός",
+"gloss": "kind"
+},
+{
+"lemma": "μακρόθυμος",
+"gloss": "long-suffering"
+},
+{
+"lemma": "ἀθανασία",
+"gloss": "immortality"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.15.1a -> Exod.34.6: μακρόθυμος",
+"link_words_not_in_target: Wis.15.1a -> Exod.34.6: ἀληθής",
+"link_words_not_in_target: Wis.15.1a -> Exod.34.6: ἐλέει",
+"link_words_not_in_target: Wis.15.1a -> Exod.34.6: μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός"
+]
+},
+{
+"id": "Wis.15.4a",
+"ref": "Wis.15.4",
+"end": "Wis.15.6",
+"heb": "οὔτε γὰρ ἐπλάνησεν ἡμᾶς ἀνθρώπων κακότεχνος ἐπίνοια … κακῶν ἐρασταὶ ἄξιοί τε τοιούτων ἐλπίδων",
+"gloss": "For neither did the evil-crafted invention of humans lead us astray … lovers of evil and worthy of such hopes",
+"claim": "The sage, speaking for 'us', states that neither human evil invention nor the painters' fruitless toil, a figure stained with varied colours, led them astray; its sight arouses desire in fools for the breathless form of a dead image, and those who make, desire and worship such things are lovers of evil, worthy of such hopes.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "makers, lovers and worshippers of images",
+"ref": "Wis.15.6",
+"note": "lovers of evil, worthy of such hopes"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "confession and verdict",
+"criterion": "first-person plural denial followed by verdict on others"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"flag": {
+"reason": "OCR 'ποθοῦυτες'."
+},
+"keyTerms": [
+{
+"lemma": "ἐπίνοια",
+"gloss": "invention"
+},
+{
+"lemma": "σκιαγράφος",
+"gloss": "painter"
+},
+{
+"lemma": "ἐραστής",
+"gloss": "lover"
+}
+]
+},
+{
+"id": "Wis.15.7a",
+"ref": "Wis.15.7",
+"end": "Wis.15.10",
+"heb": "Καὶ γὰρ κεραμεὺς ἁπαλὴν γῆν θλίων … καὶ κακόμοχθος θεὸν μάταιον ἐκ τοῦ αὐτοῦ πλάσσει πηλοῦ … μετ … ποδὸς ἡ καρδία αὐτοῦ, καὶ γῆς εὐτελεστέρα ἡ ἐλπὶς αὐτοῦ, πηλοῦ τε ἀτιμότερος ὁ βίος αὐτοῦ",
+"gloss": "For a potter, kneading soft earth … and with wicked labour he moulds a vain god from the same clay … after … his heart is ashes, and his hope cheaper than earth, and his life more worthless than clay",
+"claim": "The sage states that a potter, moulding from the same clay vessels for clean uses and their opposite, moulds with misspent toil a futile god, though he himself was made from earth shortly before and soon returns to that from which he was taken when his soul is demanded back; caring not about death but competing with gold- and silversmiths and glorying in making counterfeits, his heart is ashes, his hope cheaper than earth and his life more worthless than clay.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the potter who makes idols",
+"ref": "Wis.15.10",
+"note": "heart ashes, hope cheaper than earth, life more worthless than clay"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "satirical description",
+"criterion": "descriptive narrative closing in comparative verdict"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "γῆς εὐτελεστέρα ἡ ἐλπὶς αὐτοῦ, πηλοῦ τε ἀτιμότερος ὁ βίος αὐτοῦ",
+"note": "his hope cheaper than earth, his life more worthless than clay"
+},
+"links": [
+{
+"ref": "Gen.3.19",
+"type": "callback",
+"note": "'ἐξ ἧς ἐλήμφθη' ~ 'כִּי מִמֶּנָּה לֻקָּחְתָּ' (LXX 'ἐξ ἧς ἐλήμφθης')",
+"to": [
+"Gen.3.17a"
+]
+},
+{
+"ref": "Isa.44.20",
+"type": "callback",
+"note": "'σποδὸς ἡ καρδία αὐτοῦ' ~ LXX Isa 44:20 'γνῶτε ὅτι σποδὸς ἡ καρδία αὐτῶν' (MT 'רֹעֶה אֵפֶר')",
+"to": [
+"Isa.44.18a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 'σ ποδὸς' (σποδὸς) split, so the excerpt begins mid-word; 'ἕκαστου'."
+},
+"keyTerms": [
+{
+"lemma": "κεραμεύς",
+"gloss": "potter"
+},
+{
+"lemma": "πηλός",
+"gloss": "clay"
+},
+{
+"lemma": "κίβδηλος",
+"gloss": "counterfeit"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.15.7a -> Gen.3.19: ἐξ ἧς ἐλήμφθης",
+"link_words_not_in_target: Wis.15.7a -> Gen.3.19: ἐξ ἧς ἐλήμφθη",
+"link_words_not_in_target: Wis.15.7a -> Isa.44.20: σποδὸς ἡ καρδία αὐτοῦ",
+"link_words_not_in_target: Wis.15.7a -> Isa.44.20: γνῶτε ὅτι σποδὸς ἡ καρδία αὐτῶν"
+]
+},
+{
+"id": "Wis.15.11a",
+"ref": "Wis.15.11",
+"end": "Wis.15.13",
+"heb": "ὅτι ἠγνόησεν τὸν πλάσαντα αὐτὸν … καὶ ἐμφυσήσαντα πνεῦμα ζωτικόν … οὗτος γὰρ παρὰ πάντας οἶδεν ὅτι ἁμαρτάνει",
+"gloss": "Because he did not know the one who formed him … and breathed into him a life-giving spirit … for this man knows beyond all that he sins",
+"claim": "The sage states that the idol-maker did not know the one who formed him and breathed into him an active soul and a living spirit, but counted life a game and existence a profitable fair, saying one must make gain by any means, even evil; he more than all knows that he sins, making fragile vessels and carved images from earthy matter.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "satirical verdict",
+"criterion": "ὅτι causal clause with reported maxim (φησιν)"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἠγνόησεν τὸν πλάσαντα αὐτὸν",
+"gloss": "because he did not know the one who formed him",
+"class": "causal",
+"who": "the sage's verdict"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "παρὰ πάντας οἶδεν ὅτι ἁμαρτάνει",
+"note": "he knows more than all that he sins"
+},
+"links": [
+{
+"ref": "Gen.2.7",
+"type": "callback",
+"note": "'ἐμφυσήσαντα πνεῦμα ζωτικόν' ~ 'וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים' (LXX 'ἐνεφύσησεν ... πνοὴν ζωῆς')",
+"to": [
+"Gen.2.7a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'ἐνεργοῖσαν'."
+},
+"keyTerms": [
+{
+"lemma": "πλάσσω",
+"gloss": "form"
+},
+{
+"lemma": "ἐμφυσάω",
+"gloss": "breathe into"
+},
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.15.11a -> Gen.2.7: ἐνεφύσησεν",
+"link_words_in_neither: Wis.15.11a -> Gen.2.7: πνοὴν ζωῆς",
+"link_words_not_in_target: Wis.15.11a -> Gen.2.7: ἐμφυσήσαντα πνεῦμα ζωτικόν"
+]
+},
+{
+"id": "Wis.15.14a",
+"ref": "Wis.15.14",
+"end": "Wis.15.17",
+"heb": "πάντες δὲ ἀφρονέστατοι καὶ τάλανες ὑπέρ ψυχὴν νηπίου … οὔτε ὀμμάτων χρῆσις εἰς ὄρασιν … κρείττων γάρ ἐστιν τῶν σεβασμάτων αὐτοῦ",
+"gloss": "But most foolish of all and more wretched than the soul of an infant … neither the use of eyes for seeing … for he is better than the objects of his worship",
+"claim": "The sage tells God that the enemies who oppressed his people are the most foolish of all and more wretched than an infant, because they took all the nations' idols as gods, which have no use of eyes, noses, ears, fingers or feet; a man with borrowed spirit made them, and no man can form a god like himself; a mortal makes a dead thing, and he is better than the things he worships, since he lived and they never did.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the enemies who oppressed God's people",
+"ref": "Wis.15.14",
+"note": "most foolish and more wretched than an infant"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "polemic",
+"criterion": "superlative verdict with ὅτι ground and list of senses"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "ἀφρονέστατοι καὶ τάλανες ὑπέρ ψυχὴν νηπίου … κρείττων γάρ ἐστιν τῶν σεβασμάτων αὐτοῦ",
+"note": "the oppressors most foolish, more wretched than an infant; the human maker better than his idols"
+},
+"links": [
+{
+"ref": "Ps.115.5",
+"type": "callback",
+"note": "idols without seeing, hearing, smelling, handling, walking: 'עֵינַיִם לָהֶם וְלֹא יִרְאוּ ... רַגְלֵיהֶם וְלֹא יְהַלֵּכוּ' (Ps 115:5-7)",
+"to": [
+"Ps.115.4a"
+]
+}
+],
+"ambiguity": "The oppressors (Egyptians in the context of chs. 11-12) are not named.",
+"flag": {
+"reason": "OCR 'οδτε' (οὔτε) in 15.15."
+},
+"keyTerms": [
+{
+"lemma": "ἀφρονέστατος",
+"gloss": "most foolish"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "κρείττων",
+"gloss": "better"
+}
+]
+},
+{
+"id": "Wis.15.18a",
+"ref": "Wis.15.18",
+"end": "Wis.15.19",
+"heb": "Καὶ τὰ ζῷα δὲ τὰ ἔχθιστα σέβονται … ἀνοίᾳ γὰρ συγκρινόμενα τῶν ἄλλων ἐστὶ χείρονα … ἐκπέφευγεν δέ καὶ τὸν τοῦ θεοῦ ἔπαινον",
+"gloss": "And they worship even the most hateful animals … for compared in senselessness they are worse than the others … and they have escaped both the praise of God",
+"claim": "The sage states that they worship even the most hateful animals, worse than others in senselessness, without even such beauty as animals may have to be desired, and that these have escaped God's praise and his blessing.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed royal first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "comparative verdict with γάρ"
+},
+"setting": "Book of Wisdom, discourse addressed to 'those who judge the earth' (1.1) and kings (6.1); no place or date stated in the text.",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ ἔχθιστα … συγκρινόμενα τῶν ἄλλων ἐστὶ χείρονα",
+"note": "the worshipped animals are 'most hateful' and 'worse' than other animals"
+},
+"links": [
+{
+"ref": "Gen.1.22",
+"type": "callback",
+"note": "'τὴν εὐλογίαν' of God on the animals ~ 'וַיְבָרֶךְ אֹתָם אֱלֹהִים'",
+"to": [
+"Gen.1.20a"
+]
+}
+],
+"metaCandidate": "Egyptian animal worship",
+"flag": {
+"reason": "OCR: the end of 15.19 is broken ('κοίτὴν εὐλογίαν οὐ'); the final clause cannot be read with confidence."
+},
+"keyTerms": [
+{
+"lemma": "ζῷον",
+"gloss": "animal"
+},
+{
+"lemma": "σέβομαι",
+"gloss": "worship"
+},
+{
+"lemma": "εὐλογία",
+"gloss": "blessing"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.15.18a -> Gen.1.22: τὴν εὐλογίαν"
+]
+},
+{
+"id": "Wis.16.1a",
+"ref": "Wis.16.1",
+"end": "Wis.16.4",
+"heb": "διὰ τοῦτο δι᾿ ὁμοίων ἐκολάσθησαν ἀξίως … εὐεργετήσας τὸν λαόν σου, εἰς ἐπιθυμίαν ὀρέξεως ξένην γεῦσιν, τροφὴν ἡτοίμασας ὀρτυγομήτραν … ἵνα ἐκεῖνοι μὲν ἐπιθυμοῦντες τροφὴν διὰ τὴν δειχθεῖσαν τῶν ἐπαπεσταλμένων καὶ τὴν ἀναγκαίαν ὄρεξιν ἀποστρέφωνται",
+"gloss": "Therefore through like things they were punished worthily … having benefited your people, … you prepared quail as food … so that those, desiring food, … might turn away",
+"claim": "The sage tells God that the Egyptians were justly punished through creatures like those they worshipped, while God fed his people quail, so that the Egyptians would turn from food out of loathing while Israel, briefly in want, shared a strange taste.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.16.1",
+"note": "punished ἀξίως, 'worthily'"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐκεῖνοι μὲν ἐπιθυμοῦντες τροφὴν διὰ τὴν δειχθεῖσαν τῶν ἐπαπεσταλμένων καὶ τὴν ἀναγκαίαν ὄρεξιν ἀποστρέφωνται, αὐτοὶ δὲ ἐπʼ ὀλίγον ἐνδεεῖς γενόμενοι καὶ ξένης μετάσχωσι γεύσεως",
+"gloss": "so that those ... might turn away, but these ... might share a strange taste",
+"class": "purpose",
+"who": "God's"
+}
+],
+"links": [
+{
+"ref": "Exod.16.13",
+"type": "callback",
+"note": "quail (LXX ὀρτυγομήτρα) given in the wilderness",
+"to": [
+"Exod.16.13a"
+]
+},
+{
+"ref": "Num.11.31",
+"type": "callback",
+"note": "quail brought to the camp",
+"to": [
+"Num.11.31a"
+]
+}
+],
+"ambiguity": "'They' (16.1) and 'those' (16.3) are not named; context implies the Egyptians.",
+"flag": {
+"reason": "OCR: 16.4 ends in truncated words (τυραννοῦσ, ἐβασανίζο); the sense of 16.4 is read from the surviving words."
+},
+"keyTerms": [
+{
+"lemma": "κολάζω",
+"gloss": "punish"
+},
+{
+"lemma": "ὀρτυγομήτρα",
+"gloss": "quail"
+},
+{
+"lemma": "εὐεργετέω",
+"gloss": "do good"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.16.1a -> Exod.16.13: ὀρτυγομήτρα"
+]
+},
+{
+"id": "Wis.16.5a",
+"ref": "Wis.16.5",
+"end": "Wis.16.7",
+"heb": "οὐ μέχρι τέλους ἔμεινεν ἡ ὀργή σου … σύμβολον ἔχοντες σωτηρίας … ὁ γὰρ ἐπιστραφεὶς οὐ διὰ τὸ θεωρούμενον ἐσώζετο, ἀλλὰ διὰ σέ, τὸν πάντων σωτῆρα",
+"gloss": "your wrath did not remain to the end … having a symbol of salvation … for the one who turned was saved not because of what was seen, but because of you, the saviour of all",
+"claim": "The sage states that when serpents bit Israel God's wrath did not last, the plague was a brief warning with a sign of salvation recalling the law's command, and the one who turned was saved by God, not by the object seen.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Num.21.6",
+"type": "callback",
+"note": "biting serpents (ὄφεις) in the wilderness and the sign that saved those who looked (Num 21:6-9)",
+"to": [
+"Num.21.4a"
+]
+}
+],
+"flag": {
+"reason": "OCR/text: 16.6 has a displaced 'σου.' between ἐταράχθησαν and σύμβολον; read as belonging to ἐντολῆς νόμου σου."
+},
+"keyTerms": [
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "σύμβολον",
+"gloss": "sign, token"
+},
+{
+"lemma": "νουθεσία",
+"gloss": "warning"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.16.5a -> Num.21.6: ὄφεις"
+]
+},
+{
+"id": "Wis.16.8a",
+"ref": "Wis.16.8",
+"end": "Wis.16.10",
+"heb": "ἔπεισας τοὺς ἐχθροὺς ἡμῶν, ὅτι σὺ εἶ ὁ ῥυόμενος ἐκ παντὸς κακοῦ … ὅτι ἄξιοι ἦσαν ὑπὸ τοιούτων κολασθῆναι … τὸ ἔλεος γάρ σου ἀντιπαρῆλθεν καὶ ἰάσατο αὐτούς",
+"gloss": "you persuaded our enemies that you are the one who delivers from every evil … because they were worthy to be punished by such … for your mercy came to meet them and healed them",
+"claim": "The sage states that the Egyptians, killed by the bites of locusts and flies without remedy because they deserved it, were thereby persuaded that God delivers from every evil, while God's mercy healed his sons even from serpents.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.16.9",
+"note": "ἄξιοι ἦσαν ... κολασθῆναι, 'worthy to be punished'"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.10.4",
+"type": "callback",
+"note": "plague of locusts (ἀκρίς)",
+"to": [
+"Exod.10.3a"
+]
+},
+{
+"ref": "Exod.8.17",
+"type": "callback",
+"note": "plague of flies (MT numbering)",
+"to": [
+"Exod.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ῥύομαι",
+"gloss": "deliver"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "ἴαμα",
+"gloss": "healing"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.16.8a -> Exod.10.4: ἀκρίς"
+]
+},
+{
+"id": "Wis.16.11a",
+"ref": "Wis.16.11",
+"end": "Wis.16.12",
+"heb": "εἰς γὰρ ὑπόμνησιν τῶν λογίων σου ἐνεκεντρίζοντο, καὶ ὀξέως διεσώζοντο, ἴνα μὴ εἰς βαθεῖαν ἐμπεσόντες λήθην ἀπερίσπαστοι γέναωνται τῆς σῆς εὐεργεσίας … ἀλλὰ ὁ σός, Κύριε, λόγος ὁ πάντα ἰώμενος",
+"gloss": "for as a reminder of your oracles they were stung, and quickly saved, so that they might not fall into deep forgetfulness and become unmindful of your benefaction … but your word, Lord, which heals all things",
+"claim": "The sage states that Israel was bitten as a reminder of God's sayings and quickly saved, lest they forget God's kindness, and that no herb or plaster healed them but God's word.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"god_purposes",
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἴνα μὴ εἰς βαθεῖαν ἐμπεσόντες λήθην ἀπερίσπαστοι γέναωνται τῆς σῆς εὐεργεσίας",
+"gloss": "so that, not falling into deep forgetfulness, they might not become unmindful of your benefaction",
+"class": "negative_purpose",
+"who": "God's"
+}
+],
+"flag": {
+"reason": "OCR: ἴνα printed with acute (for ἵνα) and γέναωνται (for γένωνται) in 16.11; this ἵνα is not in the markers file."
+},
+"keyTerms": [
+{
+"lemma": "λόγιον",
+"gloss": "oracle, saying"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ὑπόμνησις",
+"gloss": "reminder"
+}
+]
+},
+{
+"id": "Wis.16.13a",
+"ref": "Wis.16.13",
+"end": "Wis.16.15",
+"heb": "σὺ γὰρ ζωῆς καὶ θανάτου ἐξουσίαν ἔχεις, καὶ κατάγεις εἰς πύλας ᾄδου καὶ ἀνάγεις … ἐξελθὸν δὲ πνεῦμα οὐκ ἀναστρέφει … Τὴν δὲ σὴν χεῖρα φυγεῖν ἀδύνατόν ἐστιν",
+"gloss": "for you have authority of life and death, and you lead down to the gates of Hades and lead up … the spirit gone out does not return … but to flee your hand is impossible",
+"claim": "The sage declares that God has power over life and death and brings down to Hades and up again, whereas a human may kill but cannot bring back the departed spirit; no one can escape God's hand.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "1Sam.2.6",
+"type": "callback",
+"note": "LXX 1Sam 2:6 κατάγει εἰς ᾅδου καὶ ἀνάγει, 'brings down to Hades and brings up'",
+"to": [
+"1Sam.2.6a"
+]
+},
+{
+"ref": "Deut.32.39",
+"type": "callback",
+"note": "God who kills and makes alive; none delivers from his hand",
+"to": [
+"Deut.32.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "ψυχή",
+"gloss": "soul"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.16.13a -> 1Sam.2.6: κατάγει εἰς ᾅδου καὶ ἀνάγει"
+]
+},
+{
+"id": "Wis.16.16a",
+"ref": "Wis.16.16",
+"end": "Wis.16.19",
+"heb": "ἀρνούμενοι γάρ σε εἰδέναι ἀσεβεῖς ἐν ἰσχύι βραχίονός σου ἐμαστιγώθησαν … τὸ γὰρ παραδοξότατον, ἐν τῷ πάντα σβεννύντι ὕδατι πλεῖον ἐνήργει τὸ πῦρ, ὑπέρμαχος γὰρ ὁ κόσμος ἐστὶν δικαίων … ἴνα μὴ καταφλέξῃ τὰ ἐπʼ ἀσεβεῖς ἀπεσταλμένα ζῷα, ἀλλʼ αὐτοὶ βλέποντες εἰδῶσιν ὅτι θεοῦ κρίσει ἐλαύνονται",
+"gloss": "for the ungodly, refusing to know you, were scourged by the strength of your arm … for the most paradoxical thing: in the water that quenches all the fire was more active, for the world is champion of the righteous … so that it might not burn up the creatures sent against the ungodly, but they, seeing, might know that they are driven by God's judgement",
+"claim": "The sage states that the ungodly who refused to know God were scourged by rain, hail and fire, that fire burned more strongly in water because the cosmos fights for the righteous, and that the flame was at times subdued so the plague animals survived and the ungodly would recognise God's judgement, and at times blazed to destroy the crops.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.16.16",
+"note": "ἀσεβεῖς, 'ungodly', who refused to know God"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἴνα μὴ καταφλέξῃ τὰ ἐπʼ ἀσεβεῖς ἀπεσταλμένα ζῷα, ἀλλʼ αὐτοὶ βλέποντες εἰδῶσιν ὅτι θεοῦ κρίσει ἐλαύνονται",
+"gloss": "so that it might not burn up the creatures ... but that they, seeing, might know that they are driven by God's judgement",
+"class": "negative_purpose",
+"who": "God's"
+},
+{
+"marker": "other",
+"heb": "ἴνα ἀδίκου γῆς γενήματα διαφθείρῃ",
+"gloss": "so that it might destroy the produce of an unjust land",
+"class": "purpose",
+"who": "God's"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τὸ γὰρ παραδοξότατον … πλεῖον ἐνήργει τὸ πῦρ … ὑπέρ τὴν πυρὸς δύναμιν",
+"note": "The text calls fire burning in water 'the most paradoxical' thing and says it worked 'more' in water, even 'beyond the power of fire'."
+},
+"links": [
+{
+"ref": "Exod.9.23",
+"type": "callback",
+"note": "hail with fire running along the ground in the seventh plague",
+"to": [
+"Exod.9.22a"
+]
+}
+],
+"flag": {
+"reason": "OCR: ἴνα with acute twice (16.18, 16.19); these purpose clauses are not in the markers file."
+},
+"keyTerms": [
+{
+"lemma": "κόσμος",
+"gloss": "world, ordered universe"
+},
+{
+"lemma": "ὑπέρμαχος",
+"gloss": "champion"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgement"
+}
+]
+},
+{
+"id": "Wis.16.20a",
+"ref": "Wis.16.20",
+"end": "Wis.16.21",
+"heb": "ἀγγέλων τροφὴν ἐψώμισας τὸν λαόν σου, καὶ ἕτοιμον ἄρτον αὐτοῖς ἀπʼ οὐρανοῦ ἔπεμψας … τὴν σὴν γλυκύτητα πρὸς τέκνα ἐνεφάνισεν",
+"gloss": "food of angels you fed your people, and ready bread from heaven you sent them … manifested your sweetness toward children",
+"claim": "The sage states that instead of punishment God fed his people angels' food, bread sent from heaven without toil, which suited every taste and changed to whatever each wished.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Ps.78.25",
+"type": "callback",
+"note": "bread of the mighty (LXX ἄρτον ἀγγέλων, 'bread of angels') given in the wilderness",
+"to": [
+"Ps.78.23a"
+]
+},
+{
+"ref": "Exod.16.4",
+"type": "callback",
+"note": "bread (ἄρτους) rained from heaven (ἐκ τοῦ οὐρανοῦ)",
+"to": [
+"Exod.16.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "γλυκύτης",
+"gloss": "sweetness"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.16.20a -> Exod.16.4: ἄρτους",
+"link_words_not_in_target: Wis.16.20a -> Ps.78.25: ἄρτον ἀγγέλων",
+"link_words_not_in_target: Wis.16.20a -> Exod.16.4: ἐκ τοῦ οὐρανοῦ"
+]
+},
+{
+"id": "Wis.16.22a",
+"ref": "Wis.16.22",
+"end": "Wis.16.23",
+"heb": "χιὼν δὲ καὶ κρύσταλλος ὑπέμεινε πῦρ καὶ οὐκ ἐτήκετο … ἵνα γνῶσιν ὅτι τοὺς τῶν ἐχθρῶν καρποὺς κατέφθειρε πῦρ φλεγόμενον … ἴνα τραφῶσιν δίκαιοι",
+"gloss": "snow and ice endured fire and did not melt, so that they might know that the fruits of the enemies a blazing fire destroyed … so that the righteous might be fed",
+"claim": "The sage states that the manna, like snow and ice, endured fire without melting, so that Israel would know that fire in the hail destroyed the enemies' crops, and that the same fire forgot its own power so that the righteous might be fed.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"god_purposes",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα γνῶσιν ὅτι τοὺς τῶν ἐχθρῶν καρποὺς κατέφθειρε πῦρ φλεγόμενον ἐν τῇ χαλάζρῃ καὶ ἐν τοῖς ὑετοῖς διαστράπτον",
+"gloss": "so that they might know that a blazing fire ... destroyed the fruits of the enemies",
+"class": "purpose",
+"who": "God's"
+},
+{
+"marker": "other",
+"heb": "ἴνα τραφῶσιν δίκαιοι",
+"gloss": "so that the righteous might be fed",
+"class": "purpose",
+"who": "God's"
+}
+],
+"ambiguity": "The 'snow and ice' (16.22) is not named as manna; the context (16.20, 16.27) suggests it.",
+"flag": {
+"reason": "OCR: χαλάζρῃ (16.22) and δυνάμεαως (16.23) are misprints; ἴνα with acute in 16.23."
+},
+"keyTerms": [
+{
+"lemma": "χιών",
+"gloss": "snow"
+},
+{
+"lemma": "κρύσταλλος",
+"gloss": "ice"
+},
+{
+"lemma": "τρέφω",
+"gloss": "feed"
+}
+]
+},
+{
+"id": "Wis.16.24a",
+"ref": "Wis.16.24",
+"end": "Wis.16.26",
+"heb": "ἡ γὰρ κτίσις σοι τῷ ποιήσαντι ὑπηρετοῦσα ἐπιτείνεται εἰς κόλασιν κατὰ τῶν ἀδίκων, καὶ ἀνίεται εἰς εὐεργεσίαν ὑπέρ τῶν εἰς σἐ πεποιθότων … ἴνα μάθωσιν οἱ υἱοί σου, οὓς ἠγάπησας, Κύριε, ὅτι οὐχ αἱ γενέσεις τῶν καρπῶν τρέφουσιν ἄνθρωπον, ἀλλὰ τὸ ῥῆμά σου τοὺς σοὶ πιστεύοντας διατηρεῖ",
+"gloss": "for creation, serving you who made it, is tightened for punishment against the unjust and slackened for benefit on behalf of those who trust in you … so that your sons, whom you loved, Lord, might learn that it is not the productions of fruits that nourish a human, but your word preserves those who believe you",
+"claim": "The sage states that creation serves its maker, intensifying to punish the unjust and relaxing to benefit those who trust God, and that it served God's all-nourishing gift so that Israel would learn that God's word, not crops, sustains believers.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"reality",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἴνα μάθωσιν οἱ υἱοί σου, οὓς ἠγάπησας, Κύριε, ὅτι οὐχ αἱ γενέσεις τῶν καρπῶν τρέφουσιν ἄνθρωπον, ἀλλὰ τὸ ῥῆμά σου τοὺς σοὶ πιστεύοντας διατηρεῖ",
+"gloss": "so that your sons ... might learn that ... your word preserves those who believe you",
+"class": "purpose",
+"who": "God's"
+}
+],
+"links": [
+{
+"ref": "Deut.8.3",
+"type": "callback",
+"note": "what nourishes a human is not food alone but God's word (LXX ῥήματι)",
+"to": [
+"Deut.8.3a"
+]
+}
+],
+"flag": {
+"reason": "OCR: σἐ, τἰς, δαωρεᾷ, θέλησιαυ in 16.24-25; ἴνα with acute in 16.26 (not in markers file)."
+},
+"keyTerms": [
+{
+"lemma": "κτίσις",
+"gloss": "creation"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "τρέφω",
+"gloss": "nourish"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.16.24a -> Deut.8.3: ῥήματι"
+]
+},
+{
+"id": "Wis.16.27a",
+"ref": "Wis.16.27",
+"end": "Wis.16.29",
+"heb": "τὸ γὰρ ὑπὸ πυρὸς μὴ φθειρόμενον ἁπλῶς ὑπὸ βραχείας ἀκτῖνος ἡλίου θερμαινόμενον ἐτήκετο … Μπως γνωστὸν ἧν ὅτι δεῖ φθάνειν τὸν ἥλιον ἐπʼ εὐχαριστίαν καὶ πρὸς ἀνατολὴν φωτὸς ἐντυγχάνειν σοι … ἀχαρίστου γὰρ ἐλπὶς ὡς χειμέριος πάχνη τακήσεται",
+"gloss": "for what was not destroyed by fire, warmed simply by a brief ray of the sun, melted, so that it might be known that one must anticipate the sun for thanksgiving and meet you at the rising of light … for the hope of the ungrateful will melt like winter frost",
+"claim": "The sage states that the manna that fire did not destroy melted in a little sunshine, to make known that one must rise before the sun to thank God and pray at dawn; the hope of the ungrateful melts like frost.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the ungrateful",
+"ref": "Wis.16.29",
+"note": "their hope melts like frost, useless water"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "Μπως γνωστὸν ἧν ὅτι δεῖ φθάνειν τὸν ἥλιον ἐπʼ εὐχαριστίαν καὶ πρὸς ἀνατολὴν φωτὸς ἐντυγχάνειν σοι",
+"gloss": "so that it might be known that one must anticipate the sun for thanksgiving and meet you at the rising of light",
+"class": "purpose",
+"who": "God's"
+}
+],
+"links": [
+{
+"ref": "Exod.16.21",
+"type": "callback",
+"note": "when the sun grew hot the manna melted (ἐτήκετο)",
+"to": [
+"Exod.16.19a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 'Μπως' in 16.28 is read as ὅπως (and ἧν as ἦν); this ὅπως is not in the markers file."
+},
+"keyTerms": [
+{
+"lemma": "εὐχαριστία",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "ἐντυγχάνω",
+"gloss": "entreat, meet"
+},
+{
+"lemma": "ἀχάριστος",
+"gloss": "ungrateful"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.16.27a -> Exod.16.21: ἐτήκετο"
+]
+},
+{
+"id": "Wis.17.1a",
+"ref": "Wis.17.1",
+"end": "Wis.17.2",
+"heb": "Μεγάλαι γάρ σου αἱ κρίσεις καὶ δυσδιήγητοι· διὰ τοῦτο ἀπαίδευτοι ψυχαὶ ἐπλανήθησαν … δέσμιοι σκότους καὶ μακρᾶς πεδῆται νυκτὸς κατακλεισθέντες ὀρόφοις, φυγάδες τῆς αἰωνίου προνοίας ἕκειντο",
+"gloss": "For great are your judgements and hard to describe; therefore uninstructed souls went astray … prisoners of darkness … fugitives from eternal providence they lay",
+"claim": "The sage declares God's judgements great and hard to recount, and states that the lawless who thought to oppress the holy nation lay shut in as prisoners of darkness, exiled from eternal providence.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.17.2",
+"note": "ἄνομοι, 'lawless', ἀπαίδευτοι ψυχαί, 'uninstructed souls'"
+},
+{
+"evaluator": "the sage",
+"of": "Israel",
+"ref": "Wis.17.2",
+"note": "ἔθνος ἅγιον, 'holy nation'"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.10.22",
+"type": "callback",
+"note": "the plague of darkness over Egypt",
+"to": [
+"Exod.10.21a"
+]
+}
+],
+"flag": {
+"reason": "OCR: καταδυναστεύεια (17.2) for καταδυναστεύειν."
+},
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgement"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+},
+{
+"lemma": "πρόνοια",
+"gloss": "providence"
+}
+]
+},
+{
+"id": "Wis.17.3a",
+"ref": "Wis.17.3",
+"end": "Wis.17.6",
+"heb": "λανθάνειν γὰρ νομίζοντες ἐπὶ κρυφαίοις ἁμαρτήμασιν, ἀφεγγεῖ λήθης παρακαλύμματι ἐσκορπίσθησαν … καὶ πυρὸς μέν οὐδεμία βία κατίσχυεν φωτίζειν … ἡγοῦυτο χείραω τὰ βλεπόμενα",
+"gloss": "for thinking to lie hidden in secret sins, they were scattered under a lightless veil of forgetfulness … and no force of fire prevailed to give light … they considered the things seen worse",
+"claim": "The sage states that those who thought their secret sins hidden were scattered in darkness, terrified by sounds and apparitions; no fire or star could light that night, and terrified by what they could not see they judged what they saw to be worse.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "ἡγοῦυτο χείραω τὰ βλεπόμενα",
+"note": "The Egyptians judged the things seen 'worse' (comparative, OCR χείραω) than the unseen sight."
+},
+"flag": {
+"reason": "OCR: ἡγοῦυτο χείραω (17.6) read as ἡγοῦντο χείρω, 'thought worse'."
+},
+"keyTerms": [
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+},
+{
+"lemma": "λήθη",
+"gloss": "forgetfulness"
+},
+{
+"lemma": "φάσμα",
+"gloss": "apparition"
+}
+]
+},
+{
+"id": "Wis.17.7a",
+"ref": "Wis.17.7",
+"end": "Wis.17.10",
+"heb": "μαγικῆς δέ ἐμπαίγματα κατέκειτο τέχνης, καὶ τῆς ἐπὶ φρονήσει ἀλαζονίας ἔλεγχος ἐφύβριστος … οὗτοι καταγέλαστον εὐλάβειαν ἐνόσουν",
+"gloss": "the mockeries of magic art lay prostrate, and the reproof of its boasting in wisdom was insulting … these were sick with a laughable fear",
+"claim": "The sage states that the magicians' art was humiliated: those who promised to drive away terror from sick souls were themselves sick with ridiculous fear, perishing in trembling at the passing of vermin and the hiss of reptiles.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptian magicians",
+"ref": "Wis.17.8",
+"note": "their fear was καταγέλαστον, 'laughable'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.8.14",
+"type": "callback",
+"note": "the magicians' failure against the plagues (MT numbering)",
+"to": [
+"Exod.8.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μαγικός",
+"gloss": "magical"
+},
+{
+"lemma": "ἀλαζονεία",
+"gloss": "boasting"
+},
+{
+"lemma": "εὐλάβεια",
+"gloss": "fear, caution"
+}
+]
+},
+{
+"id": "Wis.17.11a",
+"ref": "Wis.17.11",
+"end": "Wis.17.13",
+"heb": "δειλὸν γὰρ ἰδίως πονηρία μαρτυρεῖ … οὐθὲν γάρ ἐστιν φόβος εἰ μὴ προδοσία τῶν ἀπὸ λογισμοῦ βοηθημάτων … ἥττων ἡ προσδοκία πλείονα λογίζεται τὴν ἄγνοιαν τῆς παρεχούσης τὴν βάσανον αἰτίας",
+"gloss": "for wickedness, cowardly, bears witness of its own accord … for fear is nothing but a betrayal of the aids that come from reason … the expectation within, being weaker, reckons ignorance of the cause that brings the torment greater",
+"claim": "The sage states that wickedness is cowardly and condemned by its own witness, always pressed by conscience to expect the worst, and that fear is nothing but the surrender of the help reason gives.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "didactic aphorism within the retrospect",
+"criterion": "general present-tense statements (ἐστιν, μαρτυρεῖ) explaining the narrative with γάρ"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "ἥττων ἡ προσδοκία πλείονα λογίζεται",
+"note": "Inner expectation, being 'weaker' (ἥττων), reckons ignorance of the cause 'greater' (πλείονα) than the torment."
+},
+"flag": {
+"reason": "OCR: 17.11 has a truncated word 'καταδικ' (καταδικαζομένη?) and the clause is broken; 17.13 syntax is difficult."
+},
+"keyTerms": [
+{
+"lemma": "συνείδησις",
+"gloss": "conscience"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+},
+{
+"lemma": "λογισμός",
+"gloss": "reasoning"
+}
+]
+},
+{
+"id": "Wis.17.14a",
+"ref": "Wis.17.14",
+"end": "Wis.17.17",
+"heb": "οἱ δὲ τὴν ἀδύνατον ὄντως νύκτα … αἰφνίδιος γὰρ αὐτοῖς καὶ ἀπροσδόκητος φόβος ἐπῆλθεν … ἐφρουρεῖτο εἰς τὴν ἀσίδηρον εἱρκτὴν κατακλεισθείς",
+"gloss": "but they, through the night that was truly powerless … for sudden and unexpected fear came upon them … he was guarded, shut into the prison without iron",
+"claim": "The sage states that through that night, come from the recesses of Hades, all slept the same sleep, haunted by apparitions, and whoever fell down there, farmer, shepherd or labourer, was held as in a prison without bars.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"flag": {
+"reason": "OCR: γεαοργὸς and ἡ for ἢ in 17.17."
+},
+"keyTerms": [
+{
+"lemma": "νύξ",
+"gloss": "night"
+},
+{
+"lemma": "εἱρκτή",
+"gloss": "prison"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+}
+]
+},
+{
+"id": "Wis.17.18a",
+"ref": "Wis.17.18",
+"end": "Wis.17.19",
+"heb": "μιᾷ γὰρ ἁλύσει σκότους πάντες ἐδέθησαν … ὠρυομένων ἀπηνεστάτων θηρίων φωνή … παρέλυσεν αὐτοὺς ἐκφοβοῦντα",
+"gloss": "for with one chain of darkness all were bound … the voice of the most savage roaring beasts … paralysed them, terrifying",
+"claim": "The sage states that all were bound by one chain of darkness, and every natural sound, wind, birdsong, water, falling rocks, beasts, echoes, terrified them.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "ἀπηνεστάτων θηρίων",
+"note": "Superlative: 'the most savage' beasts, among the sounds that terrified."
+},
+"flag": {
+"reason": "OCR: πετρῶυ, σκιρτώνταον, ἡ for ἢ, and a leading asterisk in 17.19."
+},
+"keyTerms": [
+{
+"lemma": "ἅλυσις",
+"gloss": "chain"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+},
+{
+"lemma": "ἦχος",
+"gloss": "sound"
+}
+]
+},
+{
+"id": "Wis.17.20a",
+"ref": "Wis.17.20",
+"end": "Wis.17.21",
+"heb": "ὅλος γὰρ ὁ κόσμος λαμπρῷ κατελάμπετο φωτί … μόνοις δὲ ἐκείνοις ἐπέτατο βαρεῖα νύξ, εἰκὼν τοῦ μέλλοντος αὐτοὺς διαδέχεσθαι σκότους, ἑαυτοῖς δὲ ἦσαν βαρύτεροι σκότους",
+"gloss": "for the whole world was shone upon with bright light … but over those alone was spread a heavy night, an image of the darkness that was about to receive them, but to themselves they were heavier than darkness",
+"claim": "The sage states that while the whole world had light and unhindered work, heavy night lay on the Egyptians alone, an image of the darkness awaiting them, and they were more burdensome to themselves than the darkness.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "ἑαυτοῖς δὲ ἦσαν βαρύτεροι σκότους",
+"note": "The Egyptians were 'heavier' to themselves than the darkness."
+},
+"ambiguity": "'The darkness about to receive them' is not specified (death or a later fate).",
+"keyTerms": [
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "εἰκών",
+"gloss": "image"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "Wis.18.1a",
+"ref": "Wis.18.1",
+"end": "Wis.18.2",
+"heb": "τοῖς δὲ ὁσίοις σου μέγιστον ἦν φῶς … ὅτι δʼ οὐ βλάπτουσιν προηδικημένοι, εὐχαριστοῦσιν, καὶ τοῦ διενεχθῆναι χάριν ἐδέοντο",
+"gloss": "but for your holy ones there was very great light … that they did not harm them, though wronged before, they gave thanks, and begged favour for having been at variance",
+"claim": "The sage states that God's holy ones had great light; the Egyptians, hearing their voices without seeing them, counted them happy, thanked them for not taking revenge and asked pardon for the enmity.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "μέγιστον ἦν φῶς",
+"note": "Superlative: for the holy ones there was 'very great / greatest' light, in contrast to the Egyptians' darkness."
+},
+"ambiguity": "The subjects of ἐμακάριζον, εὐχαριστοῦσιν and ἐδέοντο are not named; most naturally the Egyptians.",
+"flag": {
+"reason": "Syntax of 18.1-2 (who 'had suffered', who gave thanks) is compressed and uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ὅσιος",
+"gloss": "holy, devout"
+},
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+}
+]
+},
+{
+"id": "Wis.18.3a",
+"ref": "Wis.18.3",
+"end": "Wis.18.4",
+"heb": "πυριφλεγῆ στύλον, ὁδηγὸν μὲν ἀγνώστου ὁδοιπορίας … ἄξιοι μὲν γὰρ ἐκεῖνοι στερηθῆναι φωτὸς καὶ φυλακισθῆναι σκότει … δι᾿ ὧν ἤμελλεν τὸ ἄφθαρτον νόμου φῶς τῷ αἰῶνι δίδοσθαι",
+"gloss": "a flaming pillar, guide of an unknown journey … for those were worthy to be deprived of light and imprisoned in darkness … through whom the imperishable light of the law was to be given to the world",
+"claim": "The sage states that God gave Israel a pillar of fire as guide and harmless sun, while the Egyptians deserved darkness for imprisoning God's sons, through whom the imperishable light of the law was to be given to the world.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.18.4",
+"note": "ἄξιοι ... στερηθῆναι φωτός, 'worthy to be deprived of light'"
+}
+],
+"subject": [
+"history_geography",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.13.21",
+"type": "callback",
+"note": "pillar of fire (στῦλος πυρός) guiding Israel by night",
+"to": [
+"Exod.13.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "στῦλος",
+"gloss": "pillar"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἄφθαρτος",
+"gloss": "imperishable"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.18.3a -> Exod.13.21: στῦλος πυρός"
+]
+},
+{
+"id": "Wis.18.5a",
+"ref": "Wis.18.5",
+"end": "Wis.18.5",
+"heb": "βουλευσαμένους αὐτοὺς τὰ τῶν ὁσίων ἀποκτεῖναι νήπια … ἑυὸς ἐκτεθέντος τέκνου καὶ σωθέντος … ὁμοθυμαδὸν ἀπώλεσας ἐν ὕδατι σφοδρῷ",
+"gloss": "when they had resolved to kill the infants of the holy ones … one child having been exposed and saved … you destroyed them together in mighty water",
+"claim": "The sage states that because the Egyptians planned to kill the infants of the holy ones, and one exposed child was saved, God in reproof took away their multitude of children and destroyed them all together in mighty water.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.1.22",
+"type": "callback",
+"note": "order to throw newborn sons into the river",
+"to": [
+"Exod.1.22a"
+]
+},
+{
+"ref": "Exod.2.3",
+"type": "callback",
+"note": "the child set out in the reeds and saved",
+"to": [
+"Exod.2.3a"
+]
+},
+{
+"ref": "Exod.14.28",
+"type": "callback",
+"note": "the waters covered Pharaoh's army",
+"to": [
+"Exod.14.26a"
+]
+}
+],
+"ambiguity": "The exposed child is not named.",
+"flag": {
+"reason": "OCR: ἑυὸς for ἑνός and ἀφείλω for ἀφείλου in 18.5."
+},
+"keyTerms": [
+{
+"lemma": "νήπιος",
+"gloss": "infant"
+},
+{
+"lemma": "ἐκτίθημι",
+"gloss": "expose"
+},
+{
+"lemma": "ἔλεγχος",
+"gloss": "reproof"
+}
+]
+},
+{
+"id": "Wis.18.6a",
+"ref": "Wis.18.6",
+"end": "Wis.18.8",
+"heb": "ἐκείνη ἡ νὺξ προεγνώσθη πατράσιν ἡμῶν, ἵνα ἀσφαλῶς εἰδότες οἶς ἐπίστευσαν ὅρκοις ἐπευθυμήσωσιν … σωτηρία μὲν δικαίων, ἐχθρῶν δὲ ἀπωλία … τούτῳ ἡμᾶς προσκαλεσάμενος ἐδόξασας",
+"gloss": "that night was made known beforehand to our fathers, so that knowing surely to what oaths they had trusted they might be of good cheer … salvation of the righteous and destruction of enemies … by this, having called us to you, you glorified us",
+"claim": "The sage states that the night of the Egyptians' destruction was foreknown to the fathers so that they might take courage in the oaths they trusted, and that by punishing the adversaries God called and glorified Israel.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀσφαλῶς εἰδότες οἶς ἐπίστευσαν ὅρκοις ἐπευθυμήσωσιν",
+"gloss": "so that, knowing surely the oaths they had trusted, they might take heart",
+"class": "purpose",
+"who": "God's"
+}
+],
+"links": [
+{
+"ref": "Exod.12.42",
+"type": "callback",
+"note": "the night (νύξ) of keeping for YHWH when Israel was brought out",
+"to": [
+"Exod.12.42a"
+]
+}
+],
+"ambiguity": "'Our fathers' may be the patriarchs (to whom oaths were given) or the exodus generation.",
+"flag": {
+"reason": "OCR: ἐτιμωρήσαω (18.8) for ἐτιμωρήσω."
+},
+"keyTerms": [
+{
+"lemma": "ὅρκος",
+"gloss": "oath"
+},
+{
+"lemma": "προγινώσκω",
+"gloss": "know beforehand"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.18.6a -> Exod.12.42: νύξ"
+]
+},
+{
+"id": "Wis.18.9a",
+"ref": "Wis.18.9",
+"end": "Wis.18.9",
+"heb": "κρυφῇ γὰρ ἐθυσίαζον ὅσιοι παῖδες ἀγαθῶν, καὶ τὸν τῆς θειότητος νόμον ἐν ὁμονοίᾳ διέθεντο … πατέρων ἤδη προαναμελπόντων αἴνους",
+"gloss": "for in secret the holy children of good men sacrificed, and with one mind they established the law of divinity … the fathers already singing praises beforehand",
+"claim": "The sage states that the holy children of the good sacrificed in secret and agreed together to the divine law, that the holy ones would share alike in good things and dangers, while already singing the fathers' praises.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.12.27",
+"type": "callback",
+"note": "the Passover sacrifice offered in Egypt on the night of the firstborns' death",
+"to": [
+"Exod.12.24a"
+]
+}
+],
+"ambiguity": "'Fathers' singing praises may be ancestors or the elders of that generation.",
+"keyTerms": [
+{
+"lemma": "θυσιάζω",
+"gloss": "sacrifice"
+},
+{
+"lemma": "θειότης",
+"gloss": "divinity"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Wis.18.10a",
+"ref": "Wis.18.10",
+"end": "Wis.18.13",
+"heb": "ὁμοίᾳ δὲ δίκῃ δοῦλος ἅμα δεσπότῃ κολασθείς … ἡ ἐντιμοτέρα γένεσις αὐτῶν διεφθάρη … ἐπὶ τῷ τῶν πρωτοτόκων ὀλέθρῳ ὡμολόγησαν θεοῦ υἱὸν λαὸν εἶναι",
+"gloss": "the slave punished with the same penalty together with the master … their more precious offspring was destroyed … at the destruction of the firstborn they confessed the people to be God's son",
+"claim": "The sage states that a discordant cry rose from the enemies; slave and master, commoner and king suffered alike, the living could not bury the dead, and those who had disbelieved because of sorceries confessed at the death of the firstborn that the people was God's son.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "ἡ ἐντιμοτέρα γένεσις αὐτῶν",
+"note": "Comparative: the firstborn are 'their more precious offspring'."
+},
+"links": [
+{
+"ref": "Exod.12.29",
+"type": "callback",
+"note": "death of every firstborn from Pharaoh to the captive",
+"to": [
+"Exod.12.29a"
+]
+},
+{
+"ref": "Exod.4.22",
+"type": "callback",
+"note": "Israel called God's firstborn son (υἱὸς πρωτότοκός μου)",
+"to": [
+"Exod.4.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "φαρμακεία",
+"gloss": "sorcery"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.18.10a -> Exod.4.22: υἱὸς πρωτότοκός μου"
+]
+},
+{
+"id": "Wis.18.14a",
+"ref": "Wis.18.14",
+"end": "Wis.18.16",
+"heb": "ἡσύχου γὰρ σιγῆς περιεχούσης τὰ πάντα … ὁ παντοδύναμός σου λόγος ἀπʼ οὐρανῶν ἐκ θρόνων βασιλείων ἀπότομος πολεμιστὴς εἰς μέσον τῆς ὀλεθρίας ἥλατο γῆς … καὶ οὐρανοῦ μέν ἥπτετο, βεβήκει δʼ ἐπὶ γῆς",
+"gloss": "for while gentle silence enveloped all things … your all-powerful word from heaven, from royal thrones, a stern warrior, leapt into the midst of the doomed land … and it touched heaven yet stood upon earth",
+"claim": "The sage states that at midnight God's all-powerful word leapt from the royal thrones of heaven into the doomed land as a stern warrior bearing God's command as a sharp sword, filling all with death, touching heaven while standing on earth.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address, with personification",
+"criterion": "the word (λόγος) is the grammatical agent of motion verbs (ἥλατο, στάς) and bears a sword"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.12.29",
+"type": "callback",
+"note": "at midnight (MT בַּחֲצִי הַלַּיְלָה) the firstborn were struck",
+"to": [
+"Exod.12.29a"
+]
+},
+{
+"ref": "1Chr.21.16",
+"type": "callback",
+"note": "the messenger standing between earth and heaven with drawn sword",
+"to": [
+"1Chr.21.16a"
+]
+}
+],
+"flag": {
+"reason": "OCR: ἐπλήραοσεν (18.16) for ἐπλήρωσεν."
+},
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "παντοδύναμος",
+"gloss": "all-powerful"
+},
+{
+"lemma": "ἐπιταγή",
+"gloss": "command"
+}
+]
+},
+{
+"id": "Wis.18.17a",
+"ref": "Wis.18.17",
+"end": "Wis.18.19",
+"heb": "φαντασίαι μὲν ὀνείρων δεινῶς ἐξετάραξαν αὐτούς … οἱ γὰρ ὄνειροι θορυβήσαντες αὐτοὺς τοῦτο προεμήνυσαν, ἵνα μὴ ἀγνοοῦντες δι᾿ ὃ κακῶς πάσχουσιν ἀπόλωνται",
+"gloss": "apparitions of dreams terribly troubled them … for the dreams that disturbed them foretold this, so that they might not perish ignorant of why they suffer evil",
+"claim": "The sage states that dreams terrified the Egyptians and the dying showed why they died, because the dreams had announced it beforehand so that they would not perish ignorant of the reason for their suffering.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἀγνοοῦντες δι᾿ ὃ κακῶς πάσχουσιν ἀπόλωνται",
+"gloss": "so that they might not perish ignorant of why they suffer evil",
+"class": "negative_purpose",
+"who": "implied God's (agency of the dreams)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὄνειρος",
+"gloss": "dream"
+},
+{
+"lemma": "προμηνύω",
+"gloss": "announce beforehand"
+}
+]
+},
+{
+"id": "Wis.18.20a",
+"ref": "Wis.18.20",
+"end": "Wis.18.23",
+"heb": "Ἥψατο δὲ καὶ δικαίων πεῖρα θανάτου … σπεύσας γὰρ ἀνὴρ ἄμεμπτος προεμάχησεν … δεικνὺς ὅτι σός ἐστιν θεράπων … λόγῳ τὸν κολάζοντα ὑπέταξεν, ὅρκους πατέρων καὶ διαθήκας ὑπομνήσας",
+"gloss": "the experience of death touched the righteous too … for a blameless man hastened and fought in front … showing that he is your servant … by word he subdued the punisher, reminding of the oaths and covenants of the fathers",
+"claim": "The sage states that death struck the righteous in the wilderness too, but wrath did not last: a blameless man with prayer and incense stood between the dead and the living, halted the wrath and subdued the destroyer by recalling the oaths and covenants of the fathers.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the unnamed blameless man",
+"ref": "Wis.18.21",
+"note": "ἀνὴρ ἄμεμπτος, 'blameless man', shown to be God's θεράπων, 'servant'"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Num.17.11",
+"type": "callback",
+"note": "incense and atonement standing between the dead and the living to stop the plague (MT Num 17:11-13)",
+"to": [
+"Num.17.9a"
+]
+}
+],
+"ambiguity": "The 'blameless man' is not named.",
+"flag": {
+"reason": "OCR: 18.22 has 'ἐνερἀλλὰ' (ἐνεργείᾳ, ἀλλά run together)."
+},
+"keyTerms": [
+{
+"lemma": "θυμίαμα",
+"gloss": "incense"
+},
+{
+"lemma": "ἐξιλασμός",
+"gloss": "propitiation"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Wis.18.24a",
+"ref": "Wis.18.24",
+"end": "Wis.18.25",
+"heb": "ἐπὶ γὰρ ποδήρους ἐνδύματος ἦν ὅλος ὁ κόσμος … πατέρων δόξαι ἐπὶ τετραστίχου λίθου γλυφῆς … τούτοις εἶξεν ὁ ὀλοθρεύων",
+"gloss": "for upon the full-length robe was the whole world … the glories of the fathers upon the engraving of the four rows of stone … to these the destroyer yielded",
+"claim": "The sage states that the whole world was on the man's long robe, the fathers' glories engraved on four rows of stones and God's majesty on his head-diadem, and that the destroyer yielded to these, since the mere taste of wrath was enough.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.28.17",
+"type": "callback",
+"note": "four rows of stones (LXX τετράστιχος) on the breastpiece",
+"to": [
+"Exod.28.15a"
+]
+},
+{
+"ref": "Exod.28.36",
+"type": "callback",
+"note": "engraved plate on the head-covering",
+"to": [
+"Exod.28.36a"
+]
+},
+{
+"ref": "Exod.12.23",
+"type": "callback",
+"note": "the destroyer (LXX ὀλεθρεύων) not permitted to enter",
+"to": [
+"Exod.12.21a"
+]
+}
+],
+"flag": {
+"reason": "18.24 begins with a stray numeral '24' in the file."
+},
+"keyTerms": [
+{
+"lemma": "ποδήρης",
+"gloss": "full-length robe"
+},
+{
+"lemma": "ὀλοθρεύων",
+"gloss": "destroyer"
+},
+{
+"lemma": "διάδημα",
+"gloss": "diadem"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.18.24a -> Exod.28.17: τετράστιχος",
+"link_words_in_neither: Wis.18.24a -> Exod.12.23: ὀλεθρεύων"
+]
+},
+{
+"id": "Wis.19.1a",
+"ref": "Wis.19.1",
+"end": "Wis.19.5",
+"heb": "Τοῖς δὲ ἀσεβέσιν μέχρι τέλους ἀνελεήμων θυμὸς ἐπέστη … εἷλκεν γὰρ αὐτοὺς ἡ ἀξία ἐπὶ τοῦτο πέρας ἀνάγκη … ἵνα τὴν λείπουσαυ ταῖς βασάνοις προσαναπληρῶσαωσιν κόλασιν",
+"gloss": "but upon the ungodly pitiless wrath came to the end … for the deserved necessity drew them to this end … so that they might fill up the punishment lacking to their torments",
+"claim": "The sage states that pitiless wrath pursued the ungodly to the end, since God foreknew they would pursue those they had sent away; a deserved necessity drew them on and made them forget, so that they would complete their punishment and Israel make a wondrous journey while they met a strange death.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.19.1",
+"note": "ἀσεβεῖς, 'ungodly'; their thought was λογισμὸς ἀνοίας, 'reasoning of folly' (19.3)"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὴν λείπουσαυ ταῖς βασάνοις προσαναπληρῶσαωσιν κόλασιν",
+"gloss": "so that they might fill up the punishment lacking to their torments (continued in 19.5)",
+"class": "purpose",
+"who": "of the 'deserved necessity', in God's foreknowledge"
+}
+],
+"links": [
+{
+"ref": "Exod.14.5",
+"type": "callback",
+"note": "Pharaoh's change of mind and pursuit after letting Israel go",
+"to": [
+"Exod.14.5a"
+]
+}
+],
+"ambiguity": "The subject of προῄδει (19.1, 'he foreknew') is unstated; God is implied.",
+"flag": {
+"reason": "OCR: λείπουσαυ, προσαναπληρῶσαωσιν (19.4)."
+},
+"keyTerms": [
+{
+"lemma": "ἀνάγκη",
+"gloss": "necessity"
+},
+{
+"lemma": "κόλασις",
+"gloss": "punishment"
+},
+{
+"lemma": "θυμός",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Wis.19.6a",
+"ref": "Wis.19.6",
+"end": "Wis.19.9",
+"heb": "ὅλη γὰρ ἡ κτίσις ἐν ἰδίῳ γένει πάλιν ἄνωθεν διετυποῦτο, ὑπηρετοῦσα ταῖς ἰδίαις ἐπιταγαῖς, ἵνα οἱ σοὶ παῖδες φυλαχθῶσιν ἀβλαβεῖς … ἐξ ἐρυθρᾶς θαλάσσης ὁδὸς ἀνεμπόδιστος … αἰνοῦντές σε, Κύριε, τὸν ῥυόμενον αὐτούς",
+"gloss": "for the whole creation in its own kind was fashioned again anew, serving your commands, so that your children might be kept unharmed … out of the Red Sea an unhindered way … praising you, Lord, who delivered them",
+"claim": "The sage states that the whole creation was refashioned in its kind to serve God's commands so that his children would be kept unharmed: cloud over the camp, dry land from water, an open road through the Red Sea; they crossed as a whole nation and praised the Lord their deliverer.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα οἱ σοὶ παῖδες φυλαχθῶσιν ἀβλαβεῖς",
+"gloss": "so that your children might be kept unharmed",
+"class": "purpose",
+"who": "God's"
+}
+],
+"links": [
+{
+"ref": "Exod.14.22",
+"type": "callback",
+"note": "Israel went through the sea on dry ground",
+"to": [
+"Exod.14.21a"
+]
+},
+{
+"ref": "Exod.14.19",
+"type": "callback",
+"note": "the cloud (νεφέλη) over the camp",
+"to": [
+"Exod.14.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κτίσις",
+"gloss": "creation"
+},
+{
+"lemma": "θάλασσα",
+"gloss": "sea"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "deliver"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.19.6a -> Exod.14.19: νεφέλη"
+]
+},
+{
+"id": "Wis.19.10a",
+"ref": "Wis.19.10",
+"end": "Wis.19.12",
+"heb": "ἀντὶ μὲν γενέσεως ζῴων ἐξήγαγεν ἡ γῆ σκνῖπα, ἀντὶ δὲ ἐνύδρων ἐξηρεύξατο ὁ ποταμὸς πλῆθος βατράχων … ἀνέβη αὐτοῖς ἀπὸ θαλάσσης ὀρτυγομήτρα",
+"gloss": "instead of the birth of animals the land brought forth gnats, instead of water creatures the river belched out a multitude of frogs … quail came up for them from the sea",
+"claim": "The sage states that Israel remembered how in Egypt the land produced gnats and the river frogs, and that later, when they asked for luxurious food, quail came up from the sea for their comfort.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Exod.8.13",
+"type": "callback",
+"note": "the dust became gnats (LXX σκνῖφες; MT numbering)",
+"to": [
+"Exod.8.12a"
+]
+},
+{
+"ref": "Exod.7.28",
+"type": "callback",
+"note": "the river teeming with frogs (MT numbering)",
+"to": [
+"Exod.7.26a"
+]
+},
+{
+"ref": "Num.11.31",
+"type": "callback",
+"note": "quail brought from the sea",
+"to": [
+"Num.11.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σκνίψ",
+"gloss": "gnat"
+},
+{
+"lemma": "βάτραχος",
+"gloss": "frog"
+},
+{
+"lemma": "ὀρτυγομήτρα",
+"gloss": "quail"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Wis.19.10a -> Exod.8.13: σκνῖφες"
+]
+},
+{
+"id": "Wis.19.13a",
+"ref": "Wis.19.13",
+"end": "Wis.19.17",
+"heb": "δικαίως γὰρ ἔπασχον ταῖς ἰδίαις αὐτῶν πονηρίαις … χαλεπωτέραν μισοξενίαν ἐπετήδευσαν … οὗτοι δὲ εὐεργέτας ξενους ἐδουλοῦντο … ἐπλήγησαν δὲ καὶ ἀορασίᾳ, ὥσπερ ἐκεῖνοι ἐπὶ ταῖς τοῦ δικαίου θύραις",
+"gloss": "for they suffered justly for their own wickednesses … they practised a harsher hatred of strangers … but these enslaved guests who were benefactors … they were struck also with blindness, as those were at the doors of the righteous man",
+"claim": "The sage states that the Egyptians suffered justly, having shown a worse hatred of strangers than others who did not receive strangers: they enslaved guests who had been their benefactors, and were struck with blindness like those at the righteous man's door.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the Egyptians",
+"ref": "Wis.19.13",
+"note": "suffered δικαίως, 'justly', for harsher μισοξενία"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"priority": {
+"kind": "ranking",
+"heb": "χαλεπωτέραν μισοξενίαν",
+"note": "The Egyptians' hatred of strangers is 'harsher' than that of those who merely did not receive strangers."
+},
+"links": [
+{
+"ref": "Gen.19.11",
+"type": "callback",
+"note": "those at the door struck with blindness (LXX ἀορασίᾳ)",
+"to": [
+"Gen.19.9a"
+]
+},
+{
+"ref": "Exod.1.11",
+"type": "callback",
+"note": "enslavement of Israel in Egypt",
+"to": [
+"Exod.1.11a"
+]
+}
+],
+"ambiguity": "'Those' (οἱ μέν, 19.14) and 'the righteous man' (19.17) are not named; the blindness at the door implies Sodom and Lot.",
+"flag": {
+"reason": "OCR: an internal '(¹³)' numeral in 19.13 and ξενους unaccented in 19.14; 19.15-16 contrast is compressed."
+},
+"keyTerms": [
+{
+"lemma": "μισοξενία",
+"gloss": "hatred of strangers"
+},
+{
+"lemma": "ξένος",
+"gloss": "stranger"
+},
+{
+"lemma": "ἀορασία",
+"gloss": "blindness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.19.13a -> Gen.19.11: ἀορασίᾳ"
+]
+},
+{
+"id": "Wis.19.18a",
+"ref": "Wis.19.18",
+"end": "Wis.19.21",
+"heb": "δι᾿ ἑαυτῶν γὰρ τὰ στοιχεῖα μεθαρμοζόμενα, ὥσπερ ἐν ψαλτηρίῳ φθόγγοι τοῦ ῥυθμοῦ τὸ ὄνομα διαλλάσσουσιν … πῦρ ἴσχυσεν ἐν ὕδατι τῆς ἰδίας δυνάμεως",
+"gloss": "for the elements, being changed in harmony among themselves, as on a harp the notes change the name of the rhythm … fire was strong in water beyond its own power",
+"claim": "The sage states that the elements were rearranged among themselves like notes on a harp changing the rhythm while keeping the sound: land creatures went into water, swimmers onto land, fire kept its power in water, and flames did not consume flesh or melt the ice-like food.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "historical retrospect in prayer address",
+"criterion": "second-person address to God (σου, σύ) recounting past events, joined by explanatory γάρ clauses and contrasts of 'those' (ἐκεῖνοι) and 'your people'"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"links": [
+{
+"ref": "Wis.16.17",
+"type": "repetition",
+"note": "fire active in water (ἐν ... ὕδατι ... πῦρ)",
+"to": [
+"Wis.16.16a"
+]
+},
+{
+"ref": "Wis.16.22",
+"type": "repetition",
+"note": "ice-like food that fire does not melt (κρύσταλλος / κρυσταλλοειδές)",
+"to": [
+"Wis.16.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+},
+{
+"lemma": "μεθαρμόζω",
+"gloss": "re-tune, rearrange"
+},
+{
+"lemma": "ψαλτήριον",
+"gloss": "harp"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Wis.19.18a -> Wis.16.22: κρυσταλλοειδές"
+]
+},
+{
+"id": "Wis.19.22a",
+"ref": "Wis.19.22",
+"end": "Wis.19.22",
+"heb": "Κατὰ πάντα γάρ, Κύριε, ἐμεγάλυνας τὸν λαόν σου καὶ ἐδόξασας. καὶ οὐχ ὑπερεῖδες ἐν παντὶ καιρῷ καὶ τόπῳ παριστάμενος",
+"gloss": "For in all things, Lord, you magnified your people and glorified them, and you did not overlook them, standing by them at every time and place",
+"claim": "The sage concludes that in all things the Lord magnified and glorified his people and stood by them at every time and place.",
+"speaker": {
+"type": "human",
+"name": "the sage (unnamed first-person speaker of Wisdom)",
+"mediator": null
+},
+"addressee": "God, addressed in the second person",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "doxological conclusion",
+"criterion": "vocative Κύριε and summarising κατὰ πάντα closing the book"
+},
+"setting": "Retrospect on the plagues of Egypt, the exodus and the wilderness, spoken to God in prayer-address; the first hearers are not named in this unit.",
+"keyTerms": [
+{
+"lemma": "μεγαλύνω",
+"gloss": "magnify"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "λαός",
+"gloss": "people"
+}
+]
+}
+]

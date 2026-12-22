@@ -1,0 +1,1427 @@
+[
+ {
+  "id": "G:βατταλογεω",
+  "type": "candidate",
+  "lemma": "βατταλογέω",
+  "transliteration": "battalogeō",
+  "pos": "verb",
+  "occurrences": [
+   "Matt.6.7"
+  ],
+  "count": 1,
+  "passages": [
+   "Matt.6.7a"
+  ],
+  "meaning": "In the instruction on prayer, the hearers are told not to 'babble' (aorist subjunctive βατταλογήσητε) as the gentiles do, who expect to be heard for their many words (πολυλογία); the verb denotes the heaping up of empty or repetitive utterance in prayer.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "βατταλογέω: 'to stammer, repeat idly', probably onomatopoeic; the Textus Receptus reads βαττολ-, Codex D βλαττ-; compared with βατταρίζω (to stammer). Marked as not found in the Greek Old Testament and not in classical writers.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored).",
+   "other": "Abbott-Smith cites no other ancient usage beyond the cognate βατταρίζω; the word is not attested in classical Greek."
+  },
+  "uncertainty": {
+   "note": "The precise sense is debated because the word is not otherwise attested before Matthew.",
+   "proposals": [
+    {
+     "meaning": "to stammer or babble (onomatopoeic, from a sound such as 'batta')",
+     "basis": "Abbott-Smith's etymology and the comparison with βατταρίζω"
+    },
+    {
+     "meaning": "to repeat idly, to use vain repetitions",
+     "basis": "Abbott-Smith's second gloss and the contrast with πολυλογία in the same verse"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/61-Mt-morphgnt.txt"
+ },
+ {
+  "id": "G:καταθεματιζω",
+  "type": "candidate",
+  "lemma": "καταθεματίζω",
+  "transliteration": "katathematizō",
+  "pos": "verb",
+  "occurrences": [
+   "Matt.26.74"
+  ],
+  "count": 1,
+  "passages": [
+   "Matt.26.73a"
+  ],
+  "meaning": "At his third denial Peter 'began to curse and to swear' (καταθεματίζειν καὶ ὀμνύειν) that he did not know the man; the verb denotes calling down a curse, whether on himself if he were lying or on another, before the cock crows.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "κατα-θεματίζω: 'to curse vehemently'; compare ἀναθεματίζω. Marked as not found in the Greek Old Testament and not in classical writers.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored).",
+   "other": "Abbott-Smith refers only to the cognate ἀναθεματίζω and cites no other ancient usage."
+  },
+  "uncertainty": {
+   "note": "The object of the curse is not stated.",
+   "proposals": [
+    {
+     "meaning": "Peter invoked a curse on himself if his denial was false",
+     "basis": "the pairing with ὀμνύειν (to swear an oath) in the same clause"
+    },
+    {
+     "meaning": "Peter cursed another, possibly Jesus",
+     "basis": "the transitive use of the cognate ἀναθεματίζω and the absence of a stated object"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/61-Mt-morphgnt.txt"
+ },
+ {
+  "id": "G:ηγεμονια",
+  "type": "candidate",
+  "lemma": "ἡγεμονία",
+  "transliteration": "hēgemonia",
+  "pos": "noun",
+  "occurrences": [
+   "Luke.3.1"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.3.1a"
+  ],
+  "meaning": "Luke dates the word of God coming to John 'in the fifteenth year of the rule (ἡγεμονία) of Tiberius Caesar'; the noun denotes the emperor's sovereignty or reign, distinguished in the same verse from the governorship (ἡγεμονεύω) of Pontius Pilate.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἡγεμονία (from ἡγεμών): 'rule, sovereignty'; Lk 3:1 is the only New Testament instance.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Gen 36:30 (ἡγεμονίαις, 'principalities', for אַלּוּף), Num 1:52 and 2:17 (for דֶּגֶל, 'company, standard'), Sir 7:4, Sir 10:1, 4 Macc 6:33 and 4 Macc 13:4, as Abbott-Smith also lists.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"
+ },
+ {
+  "id": "G:κοροσ",
+  "type": "candidate",
+  "lemma": "κόρος",
+  "transliteration": "koros",
+  "pos": "noun",
+  "occurrences": [
+   "Luke.16.7"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.16.5a"
+  ],
+  "meaning": "In the parable of the unjust steward the second debtor owes 'a hundred kors of wheat' (ἑκατὸν κόρους σίτου), reduced to eighty; the κόρος is a large Hebrew dry measure (the כֹּר).",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "κόρος (Hebrew כֹּר): 'a cor, a Hebrew measure' (AV and RV 'measure'); in the Septuagint at Lev 27:16, Num 11:32 and Ezek 45:13 for חֹמֶר, and more frequently, as at 2 Chr 27:5, for כֹּר.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs as the measure in Brenton's Greek Old Testament at Lev 27:16, Num 11:32, 1 Kgs 5:2 and 5:25 (Brenton keys; 3 Kingdoms), 2 Chr 2:9 (twice), 2 Chr 27:5, Ezra 7:22, Ezek 45:13 and 1 Esd 8:20. The form κόρον at Esth (Greek) 8:13 is not the measure and is excluded.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"
+ },
+ {
+  "id": "G:αγωνια",
+  "type": "candidate",
+  "lemma": "ἀγωνία",
+  "transliteration": "agōnia",
+  "pos": "noun",
+  "occurrences": [
+   "Luke.22.44"
+  ],
+  "count": 1,
+  "passages": [
+   "Luke.22.43a"
+  ],
+  "meaning": "On the Mount of Olives Jesus, 'being in agony' (ἐν ἀγωνίᾳ), prayed more earnestly, and his sweat became like drops of blood; the noun denotes intense mental anguish or the strain of a struggle. The verse stands within brackets in the SBLGNT text (Luke 22:43-44 is absent from some early witnesses).",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἀγωνία (from ἀγών): 'a contest, wrestling' (Euripides, Xenophon); of the mind, 'great fear, agony, anguish' (Demosthenes, Aristotle); Lk 22:44.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament only in 2 Macc 3:14, 3:16 and 15:19, matching Abbott-Smith's list (the verb ἀγωνιάω at Greek Esth 5:2 is a different lemma).",
+   "other": "Abbott-Smith cites classical use as 'contest' (Euripides, Xenophon) and as 'anguish' (Demosthenes, Aristotle)."
+  },
+  "uncertainty": {
+   "note": "The lexical meaning is clear; the authenticity of Luke 22:43-44 is disputed on text-critical grounds, which affects whether the word belongs to the original text.",
+   "proposals": [
+    {
+     "meaning": "anguish, agony of mind",
+     "basis": "Abbott-Smith's mental sense and the context of earnest prayer"
+    },
+    {
+     "meaning": "the tension of a contest or struggle",
+     "basis": "Abbott-Smith's primary sense 'contest, wrestling', derived from ἀγών"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"
+ },
+ {
+  "id": "G:τεταρταιοσ",
+  "type": "candidate",
+  "lemma": "τεταρταῖος",
+  "transliteration": "tetartaios",
+  "pos": "adjective",
+  "occurrences": [
+   "John.11.39"
+  ],
+  "count": 1,
+  "passages": [
+   "John.11.38a"
+  ],
+  "meaning": "Martha objects to removing the stone from Lazarus' tomb because 'he is a fourth-day one' (τεταρταῖος γάρ ἐστιν), that is, he has been dead four days and the body already smells.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "τεταρταῖος (from τέταρτος): 'of or on the fourth day'; τ. εἶναι (Herodotus, τ. γενέσθαι), 'to be four days dead', Jn 11:39; in the Septuagint only at 2 Kgdms 3:4 in Codex A (for רְבִיעִי).",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form occurs in Brenton's Greek text (searched by stem); Abbott-Smith reports it only in Codex Alexandrinus at 2 Kingdoms (2 Samuel) 3:4.",
+   "other": "Abbott-Smith cites Herodotus for the idiom of being 'on the fourth day'."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt"
+ },
+ {
+  "id": "G:αποκαταστασισ",
+  "type": "candidate",
+  "lemma": "ἀποκατάστασις",
+  "transliteration": "apokatastasis",
+  "pos": "noun",
+  "occurrences": [
+   "Acts.3.21"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.3.19a"
+  ],
+  "meaning": "Peter says that heaven must receive Jesus 'until the times of the restoration of all things (ἀποκαταστάσεως πάντων) of which God spoke by the mouth of his holy prophets'; the noun denotes the restoring of things to their proper state at the end of the present age.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἀπο-κατά-στασις (from ἀποκαθίστημι): 'restoration'; Ac 3:21; in the papyri of repairs and restorations of temples. Marked as not found in the Greek Old Testament.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored). The cognate verb ἀποκαθίστημι is used in the New Testament (e.g. Acts 1:6).",
+   "other": "Abbott-Smith cites papyrus usage for the repair and restoration of temples (via Moulton and Milligan)."
+  },
+  "uncertainty": {
+   "note": "The construction of the relative clause bears on the meaning.",
+   "proposals": [
+    {
+     "meaning": "the restoration of all things (a universal renewal)",
+     "basis": "taking πάντων as the object of the restoration"
+    },
+    {
+     "meaning": "the establishment or fulfilment of all things that God spoke through the prophets",
+     "basis": "taking πάντων as antecedent of ὧν ἐλάλησεν, so that the noun refers to the fulfilment of prophetic words"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt"
+ },
+ {
+  "id": "G:περιοχη",
+  "type": "candidate",
+  "lemma": "περιοχή",
+  "transliteration": "periochē",
+  "pos": "noun",
+  "occurrences": [
+   "Acts.8.32"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.8.32a"
+  ],
+  "meaning": "Luke states that 'the passage (περιοχή) of the scripture' which the Ethiopian official was reading was Isa 53:7-8; the noun denotes a delimited section of a text.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "περι-οχή (from περιέχω): 'compass, circumference'; 'a portion circumscribed, a section', Ac 8:32; in the Septuagint for מְצוּדָה, מָצוֹר, etc.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs about 23 times in Brenton's Greek Old Testament in the sense 'stronghold, siege', for example 1 Sam 22:4-5, 2 Sam 5:7, 5:9, 1 Chr 11:5, 2 Kgs 24:10, 25:2, Jer 19:9, Ezek 4:2 and Zech 12:2; the sense 'section of a text' does not occur there.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt"
+ },
+ {
+  "id": "G:δεισιδαιμων",
+  "type": "candidate",
+  "lemma": "δεισιδαίμων",
+  "transliteration": "deisidaimōn",
+  "pos": "adjective",
+  "occurrences": [
+   "Acts.17.22"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.17.22a"
+  ],
+  "meaning": "On the Areopagus Paul tells the Athenians, 'in every respect I see that you are very δεισιδαιμονεστέρους', using the comparative; the adjective describes reverence toward divine beings, here the Athenians' evident devotion to many gods.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "δεισι-δαίμων (from δείδω 'fear' and δαίμων 'deity'): 'reverent to the deity, religious'; comparative -μονεστέρους (AV 'too superstitious', RV text 'somewhat superstitious', a sense in which the word is sometimes used), 'more religious, God-fearing, than others, quite religious'. Marked as not found in the Greek Old Testament.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored). The cognate noun δεισιδαιμονία occurs once in the New Testament (Acts 25:19) as a separate lemma.",
+   "other": "Abbott-Smith refers to discussions by Field, Abbott and Deissmann; it gives the synonyms εὐσεβής, θεοσεβής and θρῆσκος."
+  },
+  "uncertainty": {
+   "note": "The word may be used approvingly or disparagingly.",
+   "proposals": [
+    {
+     "meaning": "very religious, devout",
+     "basis": "Abbott-Smith's preferred gloss and the conciliatory opening of the speech"
+    },
+    {
+     "meaning": "superstitious",
+     "basis": "the AV and RV text, and the negative sense the word sometimes carries, as Abbott-Smith notes"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt"
+ },
+ {
+  "id": "G:τοιχοσ",
+  "type": "candidate",
+  "lemma": "τοῖχος",
+  "transliteration": "toichos",
+  "pos": "noun",
+  "occurrences": [
+   "Acts.23.3"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.23.3a"
+  ],
+  "meaning": "Paul addresses the high priest Ananias as 'you whitewashed wall' (τοῖχε κεκονιαμένε), a figure for one whose outward appearance conceals what is within, while he judges according to the law yet orders Paul struck contrary to the law.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "τοῖχος: 'a wall, especially of a house'; figurative at Ac 23:3; compare τεῖχος (city wall); in the Septuagint chiefly for קִיר.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Frequent in Brenton's Greek Old Testament (about 63 verses), for example Lev 14:37, Num 22:25, 1 Sam 19:10, 1 Kgs 6:5 and Isa 59:10; note especially Ezek 13:10-15, where a wall that has been plastered over falls under judgement.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt"
+ },
+ {
+  "id": "G:βραδυπλοεω",
+  "type": "candidate",
+  "lemma": "βραδυπλοέω",
+  "transliteration": "bradyploeō",
+  "pos": "verb",
+  "occurrences": [
+   "Acts.27.7"
+  ],
+  "count": 1,
+  "passages": [
+   "Acts.27.7a"
+  ],
+  "meaning": "In the voyage narrative 'we were sailing slowly (βραδυπλοοῦντες) for many days' and came with difficulty off Cnidus, the wind not allowing further progress.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "βραδυπλοέω (from βραδύς 'slow' and πλοῦς 'voyage'): 'to sail slowly'; Ac 27:7. Marked as not found in the Greek Old Testament and not in classical writers.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored).",
+   "other": "Abbott-Smith cites no other ancient usage."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt"
+ },
+ {
+  "id": "G:παρεσισ",
+  "type": "candidate",
+  "lemma": "πάρεσις",
+  "transliteration": "paresis",
+  "pos": "noun",
+  "occurrences": [
+   "Rom.3.25"
+  ],
+  "count": 1,
+  "passages": [
+   "Rom.3.25a"
+  ],
+  "meaning": "God set forth Christ as ἱλαστήριον to show his righteousness 'because of the πάρεσις of sins committed beforehand' in the forbearance of God; the noun denotes the passing over or letting go of those former sins.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "πάρεσις (from παρίημι): 'a letting go, dismissal'; 'praetermission, passing by (of debt or sin)'; Ro 3:25; synonym ἄφεσις. Marked as not found in the Greek Old Testament.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the noun occurs in Brenton's Greek Old Testament; the stem search returned only forms of παρασιωπάω (Gen 24:21, 34:5, Hos 10:13), which is a different word.",
+   "other": "Abbott-Smith cites no further ancient usage and gives ἄφεσις as a synonym."
+  },
+  "uncertainty": {
+   "note": "The relation of πάρεσις to ἄφεσις is debated.",
+   "proposals": [
+    {
+     "meaning": "passing over, temporary non-punishment of sins",
+     "basis": "Abbott-Smith's 'praetermission, passing by', and the parallel with God's forbearance (ἀνοχή) in the context"
+    },
+    {
+     "meaning": "remission, forgiveness",
+     "basis": "Abbott-Smith's listing of ἄφεσις as a synonym and the sense 'letting go (of debt)'"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt"
+ },
+ {
+  "id": "G:ιερουργεω",
+  "type": "candidate",
+  "lemma": "ἱερουργέω",
+  "transliteration": "hierourgeō",
+  "pos": "verb",
+  "occurrences": [
+   "Rom.15.16"
+  ],
+  "count": 1,
+  "passages": [
+   "Rom.15.14a"
+  ],
+  "meaning": "Paul describes himself as a minister (λειτουργός) of Christ Jesus to the gentiles, 'serving the gospel of God as a priest' (ἱερουργοῦντα τὸ εὐαγγέλιον), so that the offering of the gentiles may be acceptable; the verb presents his preaching in sacrificial, priestly terms.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἱερουργέω (from ἱερουργός, a sacrificing priest): 'to perform sacred rites'; with accusative, 'to minister in priestly service' (RV margin 'minister in sacrifice'), τὸ εὐαγγέλιον, Ro 15:16; in the Septuagint only 4 Macc 7:3 in Codex R (the noun -γία at 4 Macc 3:30).",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "The verb does not occur in Brenton's Greek text; the noun ἱερουργία occurs at 4 Macc 3:20 (Brenton key). Abbott-Smith reports the verb only in one manuscript (R) at 4 Macc 7:3.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt"
+ },
+ {
+  "id": "G:ιεροθυτοσ",
+  "type": "candidate",
+  "lemma": "ἱερόθυτος",
+  "transliteration": "hierothytos",
+  "pos": "adjective",
+  "occurrences": [
+   "1Cor.10.28"
+  ],
+  "count": 1,
+  "passages": [
+   "1Cor.10.23a"
+  ],
+  "meaning": "Paul advises that if someone says, 'This has been offered in sacrifice' (ἱερόθυτον), the believer should not eat it, for the sake of the informant and of conscience; the adjective describes meat sacrificed in a temple, the term a non-Christian would use.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἱερόθυτος (from ἱερός and θύω): 'offered in sacrifice'; I Co 10:28 (the Textus Receptus reads εἰδωλόθυτον). Marked as not found in the Greek Old Testament.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored).",
+   "other": "Abbott-Smith cites no other ancient usage."
+  },
+  "uncertainty": {
+   "note": "The lexical meaning is clear; the reading itself varies, since the Textus Receptus has εἰδωλόθυτον ('offered to an idol') in place of ἱερόθυτον, as the SBLGNT apparatus sign at this word and Abbott-Smith both indicate.",
+   "proposals": []
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/67-1Co-morphgnt.txt"
+ },
+ {
+  "id": "G:μολυσμοσ",
+  "type": "candidate",
+  "lemma": "μολυσμός",
+  "transliteration": "molysmos",
+  "pos": "noun",
+  "occurrences": [
+   "2Cor.7.1"
+  ],
+  "count": 1,
+  "passages": [
+   "2Cor.7.1a"
+  ],
+  "meaning": "Having the promises, Paul exhorts, 'let us cleanse ourselves from every defilement (μολυσμοῦ) of flesh and spirit'; the noun denotes moral and religious pollution.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "μολυσμός (from μολύνω): 'defilement'; with objective genitive, II Co 7:1; also in Plutarch and Josephus; in the Septuagint at Jer 23:15 (for חֲנֻפָּה), 1 Esd 8:83 and 2 Macc 5:27.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Jer 23:15, 1 Esd 8:83 and 2 Macc 5:27, as Abbott-Smith lists.",
+   "other": "Abbott-Smith cites Plutarch and Josephus."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/68-2Co-morphgnt.txt"
+ },
+ {
+  "id": "G:προευαγγελιζομαι",
+  "type": "candidate",
+  "lemma": "προευαγγελίζομαι",
+  "transliteration": "proeuangelizomai",
+  "pos": "verb",
+  "occurrences": [
+   "Gal.3.8"
+  ],
+  "count": 1,
+  "passages": [
+   "Gal.3.6a"
+  ],
+  "meaning": "Scripture, foreseeing that God would justify the gentiles by faith, 'announced the gospel beforehand' (προευηγγελίσατο) to Abraham with the words 'In you all the nations shall be blessed'; the verb presents the promise to Abraham as a prior proclamation of the gospel.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "προ-ευαγγελίζομαι: 'to announce glad tidings beforehand'; Ga 3:8. Marked as not found in the Greek Old Testament and not in classical writers.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored).",
+   "other": "Abbott-Smith cites no other ancient usage."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/69-Ga-morphgnt.txt"
+ },
+ {
+  "id": "G:αρπαγμοσ",
+  "type": "candidate",
+  "lemma": "ἁρπαγμός",
+  "transliteration": "harpagmos",
+  "pos": "noun",
+  "occurrences": [
+   "Phil.2.6"
+  ],
+  "count": 1,
+  "passages": [
+   "Phil.2.5a"
+  ],
+  "meaning": "Christ, being in the form of God, 'did not regard equality with God as ἁρπαγμός'; the noun concerns seizing or a thing seized, and the clause describes his attitude toward equality with God before he emptied himself.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἁρπαγμός (from ἁρπάζω): by its formation properly active, 'the act of seizing, robbery' (Plutarch), Phl 2:6 AV; passively = ἅρπαγμα, 'a thing seized, hence a prize', Phl 2:6 RV. 'The lexical data favour the active meaning, but as they also admit the possibility of the alternative, most modern expositors have accepted the latter ... The lexical difficulty, however, remains.'",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "ἁρπαγμός does not occur in Brenton's Greek Old Testament; the related ἅρπαγμα ('plunder, prey') occurs at Lev 5:23, Job 29:17, Isa 42:22, 61:8, Ezek 18:7, 12, 16, 18, 19:3, 6, 22:25, 27, 29, 33:15, Mal 1:13 and Sir 16:13.",
+   "other": "Abbott-Smith cites Plutarch (de Puerorum Educatione 12A) for the active sense."
+  },
+  "uncertainty": {
+   "note": "The meaning is disputed, as Abbott-Smith states explicitly.",
+   "proposals": [
+    {
+     "meaning": "the act of seizing, robbery (Christ did not consider equality with God a usurpation)",
+     "basis": "the active formation of nouns in -μός and Plutarch's usage; the AV rendering"
+    },
+    {
+     "meaning": "a thing seized or to be seized, a prize to be grasped or held fast",
+     "basis": "treating it as equivalent to ἅρπαγμα; the RV rendering and most modern expositors cited by Abbott-Smith"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/71-Php-morphgnt.txt"
+ },
+ {
+  "id": "G:εμβατευω",
+  "type": "candidate",
+  "lemma": "ἐμβατεύω",
+  "transliteration": "embateuō",
+  "pos": "verb",
+  "occurrences": [
+   "Col.2.18"
+  ],
+  "count": 1,
+  "passages": [
+   "Col.2.18a"
+  ],
+  "meaning": "Paul warns against anyone who would disqualify the Colossians, delighting in humility and the worship of angels, 'ἃ ἑόρακεν ἐμβατεύων', puffed up by a fleshly mind; the participle describes some engagement with 'the things he has seen', and its sense is contested.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἐμβατεύω (from ἐμβάτης, ἐμβαίνω): 'to step in or on' (Sophocles), hence 'to frequent, haunt, dwell in' (Aeschylus, Euripides); metaphorically Col 2:18 (RV text 'dwelling in', RV margin 'taking his stand upon'); 'to invade' (1 Maccabees); 'to enter on, come into possession of' (Euripides, Demosthenes; LXX Joshua). Abbott-Smith refers to 'the difficulties of reading and interpretation in this passage'.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Josh 19:49 and 19:51 (to take possession), 1 Macc 12:25, 13:20, 14:31 and 15:40 (to invade), and 2 Macc 2:30 (to go into a subject in detail).",
+   "other": "Abbott-Smith cites Sophocles, Aeschylus, Euripides and Demosthenes, and papyrus examples (via Moulton and Milligan)."
+  },
+  "uncertainty": {
+   "note": "Both the text and the meaning are disputed; Abbott-Smith notes difficulties of reading and interpretation.",
+   "proposals": [
+    {
+     "meaning": "dwelling on, poring over the things he has seen (visions)",
+     "basis": "the sense 'frequent, dwell in' and the RV text"
+    },
+    {
+     "meaning": "taking his stand on, or entering into, what he has seen, possibly a technical term of entry into a sanctuary",
+     "basis": "the sense 'enter on', and papyrus examples cited through Moulton and Milligan"
+    },
+    {
+     "meaning": "invading, intruding into (things he has seen)",
+     "basis": "the 1 Maccabees usage cited by Abbott-Smith, applied metaphorically"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/72-Col-morphgnt.txt"
+ },
+ {
+  "id": "G:θεοσεβεια",
+  "type": "candidate",
+  "lemma": "θεοσέβεια",
+  "transliteration": "theosebeia",
+  "pos": "noun",
+  "occurrences": [
+   "1Tim.2.10"
+  ],
+  "count": 1,
+  "passages": [
+   "1Tim.2.8a"
+  ],
+  "meaning": "Women are to adorn themselves with good works, 'as befits women who profess θεοσέβεια'; the noun denotes reverence for God, godliness, as a professed way of life.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "θεοσέβεια (from θεοσεβής): 'fear of God, godliness'; I Ti 2:10; in the Septuagint at Gen 20:11 and Job 28:28 (for יִרְאַת אֱלֹהִים / אֲדֹנָי), Sir 1:24, Bar 5:4 and 4 Maccabees.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Gen 20:11, Job 28:28, Sir 1:25 (Abbott-Smith 1:24), Bar 5:4, 4 Macc 7:6 and 4 Macc 17:15; the adjective θεοσεβής appears at Exod 18:21.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/75-1Ti-morphgnt.txt"
+ },
+ {
+  "id": "G:ορθοτομεω",
+  "type": "candidate",
+  "lemma": "ὀρθοτομέω",
+  "transliteration": "orthotomeō",
+  "pos": "verb",
+  "occurrences": [
+   "2Tim.2.15"
+  ],
+  "count": 1,
+  "passages": [
+   "2Tim.2.14a"
+  ],
+  "meaning": "Timothy is to present himself to God as an unashamed workman 'ὀρθοτομοῦντα the word of truth'; the verb, literally 'cutting straight', describes handling the word of truth correctly.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ὀρθοτομέω (from ὀρθός and τέμνω): 'to cut straight, as a road' (τ. ὁδούς, figuratively Pr 3:6, 11:5); metaphorically τ. λόγον τ. ἀληθείας, II Ti 2:15; 'not found elsewhere' in this sense.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Prov 3:6 and Prov 11:5 (Abbott-Smith 11:6), of making paths straight, for the piel of ישׁר.",
+   "other": "Abbott-Smith notes that the metaphorical use with λόγος is not found elsewhere."
+  },
+  "uncertainty": {
+   "note": "The image behind the metaphor is debated.",
+   "proposals": [
+    {
+     "meaning": "handling or expounding the word of truth correctly",
+     "basis": "the general sense 'cutting straight' applied to teaching, and the contrast with word-battles in v. 14"
+    },
+    {
+     "meaning": "cutting a straight road for the word of truth, guiding it straight",
+     "basis": "the Septuagint use for making paths straight (Prov 3:6, 11:5), cited by Abbott-Smith"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/76-2Ti-morphgnt.txt"
+ },
+ {
+  "id": "G:αποτινω",
+  "type": "candidate",
+  "lemma": "ἀποτίνω",
+  "transliteration": "apotinō",
+  "pos": "verb",
+  "occurrences": [
+   "Phlm.1.19"
+  ],
+  "count": 1,
+  "passages": [
+   "Phlm.1.17a"
+  ],
+  "meaning": "Paul writes in his own hand, 'I will repay' (ἀποτίσω), undertaking to make good any loss Onesimus caused Philemon; the verb is the legal term for paying compensation.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἀπο-τίνω (or -τίω): 'to pay off, repay'; Phm 19; in the Septuagint chiefly for the piel of שׁלם.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Frequent in Brenton's Greek Old Testament for legal restitution, for example Exod 21:19, 21:34-37, 22:3-16, Lev 5:16, 5:24, 2 Sam 12:6, Prov 6:31 and Ezek 33:15 (about 30 verses); Sir 20:12 has the by-form ἀποτιννύω.",
+   "other": "Abbott-Smith cites papyrus usage (via Moulton and Milligan)."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/78-Phm-morphgnt.txt"
+ },
+ {
+  "id": "G:αγνοημα",
+  "type": "candidate",
+  "lemma": "ἀγνόημα",
+  "transliteration": "agnoēma",
+  "pos": "noun",
+  "occurrences": [
+   "Heb.9.7"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.9.6a"
+  ],
+  "meaning": "Into the second tent the high priest enters once a year, not without blood, which he offers for himself and 'for the ἀγνοημάτων of the people'; the noun denotes sins committed in ignorance or error.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἀγνόημα (from ἀγνοέω): 'a sin of ignorance' (so in the papyri); He 9:7; in the Septuagint at Gen 43:12 (for מִשְׁגֶּה), Tob 3:3, Jdt 5:20, Sir 23:2, 51:19 and 1 Macc 13:39.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Gen 43:12, Tob 3:3, Jdt 5:20, Sir 23:2, Sir 51:19 and 1 Macc 13:39, as Abbott-Smith lists.",
+   "other": "Abbott-Smith cites papyrus usage for a sin of ignorance."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt"
+ },
+ {
+  "id": "G:τροχια",
+  "type": "candidate",
+  "lemma": "τροχιά",
+  "transliteration": "trochia",
+  "pos": "noun",
+  "occurrences": [
+   "Heb.12.13"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.12.12a"
+  ],
+  "meaning": "The readers are told to 'make straight paths (τροχιάς) for your feet', so that what is lame may be healed rather than put out of joint; the phrase echoes Prov 4:26 in the Greek Old Testament.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "τροχιά (from τροχός, wheel): 'the track of a wheel, hence a track, path'; figurative, He 12:13 (from the Septuagint); in the Septuagint at Pr 2:15, 4:11, 26, 27, 5:6, 21 (for מַעְגָּל) and Ezek 27:19 in Codex A.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "Occurs in Brenton's Greek Old Testament at Prov 2:15, 4:11, 4:26, 4:27, 5:6, 5:21 and Ezek 27:19; Prov 4:26 reads ὀρθὰς τροχιὰς ποίει σοῖς ποσί, the wording taken up in Heb 12:13. The form τροχιαῖον at 4 Macc 11:10 belongs to a different word.",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt"
+ },
+ {
+  "id": "G:αρχιποιμην",
+  "type": "candidate",
+  "lemma": "ἀρχιποίμην",
+  "transliteration": "archipoimēn",
+  "pos": "noun",
+  "occurrences": [
+   "1Pet.5.4"
+  ],
+  "count": 1,
+  "passages": [
+   "1Pet.5.1a"
+  ],
+  "meaning": "The elders who shepherd the flock are promised that 'when the chief shepherd (ἀρχιποίμενος) appears' they will receive the unfading crown of glory; the title designates Christ as the shepherd over the under-shepherds.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "ἀρχι-ποίμην: 'chief shepherd', of Christ, I Pe 5:4; in Symmachus at 4 Kgdms 3:4; found on an Egyptian mummy label (Deissmann, Light from the Ancient East); used by modern Greeks of tribal chiefs.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored). Abbott-Smith reports it in Symmachus' version at 4 Kingdoms (2 Kings) 3:4.",
+   "other": "Abbott-Smith cites an Egyptian mummy label (Deissmann) and modern Greek usage for tribal chiefs."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/81-1Pe-morphgnt.txt"
+ },
+ {
+  "id": "G:γογγυστησ",
+  "type": "candidate",
+  "lemma": "γογγυστής",
+  "transliteration": "gongystēs",
+  "pos": "noun",
+  "occurrences": [
+   "Jude.1.16"
+  ],
+  "count": 1,
+  "passages": [
+   "Jude.1.16a"
+  ],
+  "meaning": "Jude describes the intruders as 'grumblers (γογγυσταί), complainers, walking according to their desires'; the noun recalls the murmuring of Israel in the wilderness.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "γογγυστής (from γογγύζω): 'a murmurer'; Ju 16; in Symmachus at Prov 26:22 and Isa 29:24, and in Theodotion at Prov 26:20. Marked as not in the Septuagint proper and not in classical writers.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of the stem occurs in Brenton's Greek Old Testament and Apocrypha (searched by stem, accents ignored). Abbott-Smith reports it in Symmachus (Prov 26:22, Isa 29:24) and Theodotion (Prov 26:20).",
+   "other": null
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/86-Jud-morphgnt.txt"
+ },
+ {
+  "id": "U:ἐλεέω",
+  "type": "check",
+  "lemma": "ἐλεέω",
+  "status": "not rare",
+  "reason": "The verb (lemmatized ἐλεάω in MorphGNT) occurs 32 times in the New Testament, from Matt 5:7 to Jude 23, including Matt 9:27, 15:22, 20:30-31, Mark 5:19, Phil 2:27, Rom 9:15-18, 11:30-32 and 1 Tim 1:13, 16.",
+  "count": 32
+ },
+ {
+  "id": "U:κραταιόω",
+  "type": "check",
+  "lemma": "κραταιόω",
+  "status": "not rare",
+  "reason": "The verb (lemmatized κραταιόομαι in MorphGNT) occurs four times: Luke 1:80, Luke 2:40, 1 Cor 16:13 and Eph 3:16.",
+  "occurrences": [
+   "Luke.1.80",
+   "Luke.2.40",
+   "1Cor.16.13",
+   "Eph.3.16"
+  ],
+  "count": 4
+ },
+ {
+  "id": "U:ὀδυνάω",
+  "type": "check",
+  "lemma": "ὀδυνάω",
+  "status": "not rare",
+  "reason": "The verb (lemmatized ὀδυνάομαι in MorphGNT) occurs four times: Luke 2:48, Luke 16:24, Luke 16:25 and Acts 20:38.",
+  "occurrences": [
+   "Luke.2.48",
+   "Luke.16.24",
+   "Luke.16.25",
+   "Acts.20.38"
+  ],
+  "count": 4
+ },
+ {
+  "id": "U:συνθάπτω",
+  "type": "check",
+  "lemma": "συνθάπτω",
+  "status": "not rare",
+  "reason": "The verb (lemmatized συνθάπτομαι in MorphGNT) occurs twice, at Rom 6:4 and Col 2:12.",
+  "occurrences": [
+   "Rom.6.4",
+   "Col.2.12"
+  ],
+  "count": 2
+ },
+ {
+  "id": "U:τομός",
+  "type": "check",
+  "lemma": "τομός",
+  "transliteration": "tomos",
+  "pos": "adjective (comparative τομώτερος)",
+  "occurrences": [
+   "Heb.4.12"
+  ],
+  "count": 1,
+  "passages": [
+   "Heb.4.12a"
+  ],
+  "meaning": "The word of God is 'sharper (τομώτερος) than any two-edged sword', piercing to the division of soul and spirit; the adjective, 'cutting, sharp', appears only in the comparative.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922)",
+    "text": "τομός (from τέμνω): 'sharp'; comparative -ώτερος, metaphorical, He 4:12. Marked as not found in the Greek Old Testament.",
+    "url": "https://archive.org/details/manualgreeklexic00abborich",
+    "markupUrl": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": "No form of τομός or τομώτερος occurs in Brenton's Greek Old Testament; the similar words τομή (Job 15:32, Song 2:12) and τόμος (Isa 8:1) are different lemmas.",
+   "other": "Abbott-Smith cites no other ancient usage."
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+  "lemmaNote": "MorphGNT lemmatizes the form as τομώτερος (one occurrence, Heb 4:12); the positive τομός does not occur in the New Testament, so the adjective occurs once whichever lemma is used."
+ },
+ {
+  "id": "H4958",
+  "type": "candidate",
+  "lemma": "מְשָׁרֵת",
+  "status": "not rare",
+  "reason": "The listed word in Exod 24:13, Isa 61:6 and Ezra 8:17 is מְשָׁרֵת, the piel participle of שׁרת (Strong's 8334), which occurs 46 times as a participle in the Hebrew Bible; the script matched it to the homograph מַשְׂרֵת 'pan' (Strong's 4958, only 2 Sam 13:9), which no listed passage contains.",
+  "count": 46,
+  "matchedHeadword": {
+   "strong": "H4958",
+   "lemma": "מַשְׂרֵת",
+   "gloss": "pan, dish (BDB 'appar. = pan, dish, only 2 S 13:9')",
+   "occurrences": [
+    "2Sam.13.9"
+   ],
+   "note": "This headword is itself a hapax, but it is not a key term of any listed passage; 2Sam.13.6a, which contains the verse, lists only לְבִבָה and חֶדֶר."
+  }
+ },
+ {
+  "id": "H8063",
+  "type": "candidate",
+  "lemma": "שְׂמִיכָה",
+  "transliteration": "semikhah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Judg.4.18"
+  ],
+  "count": 1,
+  "passages": [
+   "Judg.4.17a"
+  ],
+  "meaning": "Jael brings Sisera into her tent 'and covered him with the שְׂמִיכָה'; the word denotes some thick covering, a rug, blanket or mantle, with which she conceals him.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "שְׂמִיכָה n.f. 'rug or thick coverlet (?)'; abs. Ju 4:18 (with a reference to G. F. Moore's commentary).",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Judg.4.18",
+    "greek": "ἐπιβολαίῳ (ἐπιβόλαιον)",
+    "english": "a covering, mantle (Brenton: 'she covered him with a mantle')",
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  },
+  "uncertainty": {
+   "note": "BDB marks its gloss with a query.",
+   "proposals": [
+    {
+     "meaning": "rug or thick coverlet",
+     "basis": "BDB, from context"
+    },
+    {
+     "meaning": "mantle, a garment used as a covering",
+     "basis": "Strong's Hebrew dictionary ('rug ... mantle') and the Greek rendering ἐπιβόλαιον"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Judg.xml"
+ },
+ {
+  "id": "H4200",
+  "type": "candidate",
+  "lemma": "מָזוּ",
+  "transliteration": "mazu",
+  "pos": "noun, masculine (plural with suffix)",
+  "occurrences": [
+   "Ps.144.13"
+  ],
+  "count": 1,
+  "passages": [
+   "Ps.144.12a"
+  ],
+  "meaning": "In the prayer for a prosperous people, 'our מְזָוֵינוּ are full, supplying produce of every kind'; the plural noun denotes storehouses or granaries.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "[מָ֫זוּ] n.m. 'garner'; only plural with suffix, ψ 144:13.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Ps.144.13 (LXX Ps 143:13)",
+    "greek": null,
+    "english": null,
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt",
+    "note": "The verse is absent from the supplied Brenton files: their eBible verse alignment stops LXX Psalm 143 at verse 12. From memory, unverified against the supplied files, the Septuagint reads τὰ ταμιεῖα αὐτῶν πλήρη ('their storehouses full')."
+   }
+  },
+  "uncertainty": {
+   "note": "BDB gives 'garner' without alternatives, but the root is uncertain; Strong's says it is 'probably from an unused root meaning to gather in'. The meaning rests mainly on the context (full, supplying produce).",
+   "proposals": [
+    {
+     "meaning": "garner, granary, storehouse",
+     "basis": "BDB, Strong's, and the parallel with flocks multiplying in the fields"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+  "matchNote": "The batch item gave the lemma as מַזָּלוֹת 'constellations' and conflated two passages: Ps.144.12a lists מָזוּ 'barn' (Strong's 4200, the headword counted), while 2Kgs.23.4a lists מַזָּלוֹת (Strong's 4208), a different word. מַזָּלוֹת is also a hapax and is recorded separately under id H4208."
+ },
+ {
+  "id": "H4208",
+  "type": "candidate (added: split from H4200)",
+  "lemma": "מַזָּלוֹת",
+  "transliteration": "mazzalot",
+  "pos": "noun, plural",
+  "occurrences": [
+   "2Kgs.23.5"
+  ],
+  "count": 1,
+  "passages": [
+   "2Kgs.23.4a"
+  ],
+  "meaning": "Josiah removes the priests who burned incense 'to Baal, to the sun and to the moon and to the מַזָּלוֹת and to all the host of heaven'; the word denotes heavenly bodies venerated in astral worship, either constellations (perhaps the signs of the zodiac) or planets.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "מַזָּלוֹת n.[f.] pl. 'constellations, perhaps signs of the zodiac'. BDB also states that מַזָּרוֹת (Job 38:32) is 'prob. = מַזָּלוֹת'.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "2Kgs.23.5",
+    "greek": "μαζουρωθ",
+    "english": "a transliteration, left untranslated (Brenton: 'Mazuroth'); the same transliteration renders מַזָּרוֹת at Job 38:32",
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  },
+  "uncertainty": {
+   "note": "The exact reference is uncertain, and so is the word's relation to מַזָּרוֹת.",
+   "proposals": [
+    {
+     "meaning": "constellations, perhaps the signs of the zodiac",
+     "basis": "BDB"
+    },
+    {
+     "meaning": "planets, or zodiacal signs thought to affect the weather",
+     "basis": "Strong's Hebrew dictionary (4208), from a root of 'raining'"
+    },
+    {
+     "meaning": "the same word as מַזָּרוֹת in Job 38:32 (Strong's 4216, tagged as a proper noun in the OSHB)",
+     "basis": "BDB's 'prob. = מַזָּלוֹת' and the shared Greek transliteration; if the two are one lemma, it occurs twice"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+  "matchNote": "Not in the batch as its own item. It was conflated with H4200 in the batch and is recorded here so that 2Kgs.23.4a has a record."
+ },
+ {
+  "id": "H1206",
+  "type": "candidate",
+  "lemma": "בֹּץ",
+  "transliteration": "bots",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Jer.38.22"
+  ],
+  "count": 1,
+  "passages": [
+   "Jer.38.21a"
+  ],
+  "meaning": "In the vision Jeremiah reports to Zedekiah, the women of the palace taunt the king that his trusted friends misled him, and now 'your feet are sunk in the mire (בֹּץ)'; the word denotes mud, used of the king's helpless predicament and recalling Jeremiah's own cistern (38:6).",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "בֹּץ n.[m.] 'mire'; Je 38:22.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Jer.38.22 (LXX Jer 45:22)",
+    "greek": null,
+    "english": null,
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt",
+    "note": "The verse is absent from the supplied Brenton files: their eBible verse alignment stops LXX Jeremiah 45 at verse 5. No Greek equivalent can be cited from the supplied sources."
+   }
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+  "relatedNote": "The related noun בִּצָּה 'swamp' (BDB) is a separate lemma."
+ },
+ {
+  "id": "H5239",
+  "type": "candidate",
+  "lemma": "נִלְוָה",
+  "status": "not rare",
+  "reason": "The listed word in Zech 2:15 (וְנִלְווּ, 'and shall join themselves') is the niphal of לָוָה I (Strong's 3867), which occurs 26 times, 11 of them in the niphal (e.g. Gen 29:34, Num 18:2, 4, Isa 14:1, 56:3, 6); the script matched it to נָלָה 'complete' (Strong's 5239), a different word whose single occurrence is Isa 33:1.",
+  "count": 26
+ },
+ {
+  "id": "H5388",
+  "type": "candidate",
+  "lemma": "נְשִׁיָּה",
+  "transliteration": "neshiyyah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Ps.88.13"
+  ],
+  "count": 1,
+  "passages": [
+   "Ps.88.11a"
+  ],
+  "meaning": "The psalmist asks whether God's righteousness will be known 'in the land of forgetfulness (אֶרֶץ נְשִׁיָּה)', parallel to 'the darkness'; the phrase designates the realm of the dead as the place where the dead forget and are forgotten.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "נְשִׁיָּה n.f. 'forgetfulness, oblivion'; ψ 88:13.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Ps.88.13 (LXX Ps 87:13)",
+    "greek": null,
+    "english": null,
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt",
+    "note": "The verse is absent from the supplied Brenton files: their eBible verse alignment stops LXX Psalm 87 at verse 7. From memory, unverified against the supplied files, the Septuagint reads ἐν γῇ ἐπιλελησμένῃ ('in a land that has been forgotten')."
+   }
+  },
+  "uncertainty": {
+   "note": "The noun's meaning is clear; whether the phrase is active or passive in sense is open.",
+   "proposals": [
+    {
+     "meaning": "the land where the dead forget",
+     "basis": "the abstract sense 'forgetfulness' (BDB)"
+    },
+    {
+     "meaning": "the land where the dead are forgotten",
+     "basis": "the passive participle in the Greek rendering (from memory) and the context of v. 6 ('whom you remember no more')"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"
+ },
+ {
+  "id": "H3601",
+  "type": "candidate",
+  "lemma": "כִּישׁוֹר",
+  "transliteration": "kishor",
+  "pos": "noun, masculine",
+  "occurrences": [
+   "Prov.31.19"
+  ],
+  "count": 1,
+  "passages": [
+   "Prov.31.16a"
+  ],
+  "meaning": "The capable woman 'puts her hands to the כִּישׁוֹר, and her palms grasp the spindle (פֶּלֶךְ)'; the word names a spinning implement, paired with the spindle.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "כִּישׁוֹר n.[m.] 'distaff'; only in Pr 31:19.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Prov.31.19",
+    "greek": "ἐπὶ τὰ συμφέροντα ... εἰς ἄτρακτον",
+    "english": "'She reaches forth her arms to needful (profitable) works, and applies her hands to the spindle' (Brenton); ἄτρακτος 'spindle' corresponds to the second line, and the first line has no implement, perhaps reading the word as related to כשׁר 'be profitable'",
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  },
+  "uncertainty": {
+   "note": "The precise implement is uncertain.",
+   "proposals": [
+    {
+     "meaning": "distaff, the staff holding the unspun fibre",
+     "basis": "BDB"
+    },
+    {
+     "meaning": "spindle-whorl or the shank of the spindle by which it is twirled",
+     "basis": "Strong's Hebrew dictionary ('the spindle or shank of a distaff ... spindle')"
+    },
+    {
+     "meaning": "profitable things",
+     "basis": "the Septuagint's τὰ συμφέροντα, which may reflect a reading from כשׁר"
+    }
+   ]
+  },
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Prov.xml"
+ },
+ {
+  "id": "H2020",
+  "type": "candidate",
+  "lemma": "הַצָּלָה",
+  "transliteration": "hatsalah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "Esth.4.14"
+  ],
+  "count": 1,
+  "passages": [
+   "Esth.4.13a"
+  ],
+  "meaning": "Mordecai warns Esther that if she keeps silent, 'relief and deliverance (הַצָּלָה) will arise for the Jews from another place'; the noun denotes rescue from the threatened destruction.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "הַצָּלָה n.f. 'deliverance'; Est 4:14.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "Esth.4.14 (Greek Esther, Brenton key ESG 4:15)",
+    "greek": "βοήθεια καὶ σκέπη",
+    "english": "'help and protection will be to the Jews from another quarter' (Brenton); following the order of the Hebrew pair, σκέπη ('shelter, protection') corresponds to הַצָּלָה",
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml"
+ },
+ {
+  "id": "H5252",
+  "type": "candidate",
+  "lemma": "נְסִבָּה",
+  "transliteration": "nesibbah",
+  "pos": "noun, feminine",
+  "occurrences": [
+   "2Chr.10.15"
+  ],
+  "count": 1,
+  "passages": [
+   "2Chr.10.15a"
+  ],
+  "meaning": "Rehoboam did not listen to the people 'for it was a turn of affairs (נְסִבָּה) from God', so that the LORD might establish the word spoken through Ahijah; the noun presents the outcome as brought about by God.",
+  "lexicons": [
+   {
+    "source": "Brown-Driver-Briggs, Hebrew and English Lexicon",
+    "text": "נְסִבָּה n.f. 'turn of affairs'; abs. 2 Ch 10:15.",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft",
+    "markupUrl": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml"
+   }
+  ],
+  "versions": {
+   "septuagint": {
+    "ref": "2Chr.10.15",
+    "greek": "μεταστροφή",
+    "english": "'a change, turning' (Brenton: 'there was a change of their minds from God')",
+    "source": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+   }
+  },
+  "uncertainty": null,
+  "status": "entered",
+  "countSource": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+  "relatedNote": "The parallel 1 Kgs 12:15 uses סִבָּה (Strong's 5438), which also occurs only there; the Greek there also has μεταστροφή."
+ },
+ {
+  "id": "U:נָבוֹן",
+  "type": "check",
+  "lemma": "נָבוֹן",
+  "status": "not rare",
+  "reason": "The word is the niphal participle of בִּין 'understand' (Strong's 995, 171 occurrences), a form found repeatedly (e.g. Gen 41:33, Deut 1:13, 1 Sam 16:18, Prov 17:28).",
+  "count": 171
+ },
+ {
+  "id": "U:הֵיטִיב",
+  "type": "check",
+  "lemma": "הֵיטִיב",
+  "status": "not rare",
+  "reason": "The word is the hiphil of יָטַב 'be good' (Strong's 3190, 112 occurrences; e.g. 2 Chr 6:8, Judg 17:13, Zech 8:15).",
+  "count": 112
+ },
+ {
+  "id": "U:הִסְגִּיר",
+  "type": "check",
+  "lemma": "הִסְגִּיר",
+  "status": "not rare",
+  "reason": "The word is the hiphil of סָגַר 'shut' (Strong's 5462, 91 occurrences), used of handing someone over at Deut 23:16 and 1 Sam 23:11, 12, 20.",
+  "count": 91
+ },
+ {
+  "id": "U:נִבְחָר",
+  "type": "check",
+  "lemma": "נִבְחָר",
+  "status": "not rare",
+  "reason": "The word is the niphal participle of בָּחַר 'choose' (Strong's 977, 170 occurrences), which recurs in Proverbs (e.g. 16:16, 21:3).",
+  "count": 170
+ },
+ {
+  "id": "U:הִתְיַלֵּד",
+  "type": "check",
+  "lemma": "הִתְיַלֵּד",
+  "status": "not rare",
+  "reason": "The form וַיִּתְיַלְדוּ (Num 1:18) is the hithpael of יָלַד 'bear' (Strong's 3205, about 500 occurrences); the hithpael stem occurs only here, but the lemma is common.",
+  "count": 500
+ },
+ {
+  "id": "U:הֶאֱזִין",
+  "type": "check",
+  "lemma": "הֶאֱזִין",
+  "status": "not rare",
+  "reason": "The word is the hiphil of אָזַן 'give ear' (Strong's 238, 41 occurrences; e.g. Deut 32:1).",
+  "count": 41
+ },
+ {
+  "id": "U:סֹכֶנֶת",
+  "type": "check",
+  "lemma": "סֹכֶנֶת",
+  "status": "not rare",
+  "reason": "The word is the feminine qal participle of סָכַן (Strong's 5532), which occurs 12 times, including 1 Kgs 1:2 and 1:4, Isa 22:15 and Job 22:2.",
+  "count": 12,
+  "occurrences": [
+   "Num.22.30",
+   "Num.22.30",
+   "1Kgs.1.2",
+   "1Kgs.1.4",
+   "Isa.22.15",
+   "Ps.139.3",
+   "Job.15.3",
+   "Job.22.2",
+   "Job.22.2",
+   "Job.22.21",
+   "Job.34.9",
+   "Job.35.3"
+  ]
+ },
+ {
+  "id": "U:צִפְעֹנִי",
+  "type": "check",
+  "lemma": "צִפְעֹנִי",
+  "status": "not rare",
+  "reason": "The word (Strong's 6848, צֶפַע / צִפְעֹנִי) occurs five times: Isa 11:8, 14:29, 59:5, Jer 8:17 and Prov 23:32.",
+  "count": 5,
+  "occurrences": [
+   "Isa.11.8",
+   "Isa.14.29",
+   "Isa.59.5",
+   "Jer.8.17",
+   "Prov.23.32"
+  ]
+ },
+ {
+  "id": "U:לְבָד",
+  "type": "check",
+  "lemma": "לְבָד",
+  "status": "not rare",
+  "reason": "The word is the preposition לְ with בַּד 'separation' (Strong's 905, 202 occurrences); לְבָד occurs five times in Zech 12:12 alone.",
+  "count": 202
+ },
+ {
+  "id": "U:הֵקִיץ",
+  "type": "check",
+  "lemma": "הֵקִיץ",
+  "status": "not rare",
+  "reason": "The word is the hiphil of קוּץ 'awake' (Strong's 6974, 23 occurrences; e.g. Ps 139:18).",
+  "count": 23
+ },
+ {
+  "id": "U:תַּלְתָּא",
+  "type": "check",
+  "lemma": "תַּלְתָּא",
+  "status": "not rare",
+  "reason": "The Aramaic ordinal 'third' (Strong's 8531) occurs twice in the OSHB, at Dan 5:16 and 5:29, and the closely related form at Dan 5:7 is tagged Strong's 8523.",
+  "count": 2,
+  "occurrences": [
+   "Dan.5.16",
+   "Dan.5.29"
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+{
+ "unit": "Prov-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Prov.12.20a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "lying lips",
+     "ref": "Prov.12.22",
+     "note": "abomination"
+    },
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "those who act faithfully",
+     "ref": "Prov.12.22",
+     "note": "his delight"
+    }
+   ],
+   "reason": "The abomination/delight saying (תּוֹעֲבַת יְהוָה ... רְצוֹנוֹ) stands in Prov 12.22, not 12.20."
+  },
+  {
+   "op": "set",
+   "id": "Prov.13.18a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "fools",
+     "ref": "Prov.13.19",
+     "note": "to them turning from evil is an abomination (תוֹעֲבַת כְּסִילִים)"
+    }
+   ],
+   "reason": "תוֹעֲבַת כְּסִילִים stands in Prov 13.19, not 13.18."
+  },
+  {
+   "op": "set",
+   "id": "Prov.17.14a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "one who justifies the wicked",
+     "ref": "Prov.17.15",
+     "note": "abomination"
+    },
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "one who condemns the righteous",
+     "ref": "Prov.17.15",
+     "note": "abomination"
+    }
+   ],
+   "reason": "מַצְדִּיק רָשָׁע ... תּוֹעֲבַת יְהוָה stands in Prov 17.15, not 17.14."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.13.1a",
+   "ref": "Prov.21.23",
+   "note": "shares פִּיו, שֹׁמֵר and נַפְשׁוֹ: Prov 13.3 נֹצֵר פִּיו שֹׁמֵר נַפְשׁוֹ; Prov 21.23 שֹׁמֵר פִּיו ... שֹׁמֵר מִצָּרוֹת נַפְשׁוֹ",
+   "reason": "The note quoted שֹׁמֵר פִּיו as shared, but Prov 13.3 reads נֹצֵר פִּיו; the note now quotes the actual forms in both verses."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.15.10a",
+   "ref": "Prov.27.20",
+   "note": "Prov 15.11 שְׁאוֹל וַאֲבַדּוֹן; Prov 27.20 שְׁאוֹל ואבדה (ketiv): the same pair of nouns in different forms",
+   "reason": "The note quoted שְׁאוֹל וַאֲבַדּוֹן as standing in Prov 27.20, which writes ואבדה; the note now quotes the forms of both verses."
+  },
+  {
+   "op": "set",
+   "id": "Prov.17.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "פָּגוֹשׁ ... וְאַל־ is a jussive preference with no comparative word; the note itself called it an 'implicit comparative'. A ranking is recorded only where the text uses comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.8a",
+   "field": "ambiguity",
+   "value": "אֱוִלִים יָלִיץ אָשָׁם (14.9) has a plural noun with a singular verb: it may mean 'fools mock at guilt' or 'guilt (the guilt offering) mocks fools' (JPS 'Amends pleadeth for fools').",
+   "reason": "The claim silently resolved the syntax of 14.9 as 'fools mock guilt'; the alternative is now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.13.21a",
+   "field": "ambiguity",
+   "value": "וְאֶת־צַדִּיקִים יְשַׁלֶּם־טוֹב (13.21b) may mean 'good repays the righteous' or, with an unnamed agent, 'he repays the righteous with good'.",
+   "reason": "The rendering 'good repays the righteous' was given without noting the possible unnamed agent."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.5a",
+   "field": "claim",
+   "value": "The proverbs state that a faithful witness does not lie while a false witness breathes out lies; a scoffer seeks wisdom and there is none while knowledge is easy for the discerning; go from the presence of a foolish man, and you have not known lips of knowledge.",
+   "reason": "14.7 has the perfect וּבַל־יָדַעְתָּ ('and you did not know') with no causal particle; the claim had made it a causal future ('for you will not find')."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.32a",
+   "field": "claim",
+   "value": "The proverbs state that the wicked is thrust down in his evil while the righteous takes refuge in his death; wisdom rests in the heart of the discerning and in the midst of fools it is made known.",
+   "reason": "The claim added 'even' ('made known even among fools'), which וּבְקֶרֶב כְּסִילִים תִּוָּדֵעַ does not have."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "the one who walks in uprightness",
+     "ref": "Prov.14.2",
+     "note": "he fears YHWH (יְרֵא יְהוָה)"
+    },
+    {
+     "evaluator": "the proverb",
+     "of": "the one devious in his ways",
+     "ref": "Prov.14.2",
+     "note": "he despises him (בּוֹזֵהוּ), referring to YHWH"
+    }
+   ],
+   "reason": "14.2 evaluates both the upright and the devious in relation to YHWH, but evaluations was empty."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.20a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "one who despises his neighbour",
+     "ref": "Prov.14.21",
+     "note": "he sins (חוֹטֵא)"
+    },
+    {
+     "evaluator": "the proverb",
+     "of": "one gracious to the poor (ketiv עניים, qere עֲנָוִים 'humble')",
+     "ref": "Prov.14.21",
+     "note": "declared happy (אַשְׁרָיו)"
+    }
+   ],
+   "reason": "14.21 states explicit verdicts (חוֹטֵא, אַשְׁרָיו), but evaluations was empty."
+  },
+  {
+   "op": "set",
+   "id": "Prov.14.31a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "one who oppresses the poor",
+     "ref": "Prov.14.31",
+     "note": "reproaches his Maker (חֵרֵף עֹשֵׂהוּ)"
+    },
+    {
+     "evaluator": "the proverb",
+     "of": "one gracious to the needy",
+     "ref": "Prov.14.31",
+     "note": "honours him (וּמְכַבְּדוֹ), his Maker"
+    }
+   ],
+   "reason": "The verse states a verdict on both conduct and its relation to the Maker, but evaluations was empty."
+  },
+  {
+   "op": "set",
+   "id": "Prov.16.20a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "one who trusts in YHWH",
+     "ref": "Prov.16.20",
+     "note": "declared happy (אַשְׁרָיו)"
+    }
+   ],
+   "reason": "The אַשְׁרָיו verdict on the one who trusts in YHWH was not recorded in evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Prov.17.4a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the proverb",
+     "of": "one who mocks the poor",
+     "ref": "Prov.17.5",
+     "note": "reproaches his Maker (חֵרֵף עֹשֵׂהוּ)"
+    },
+    {
+     "evaluator": "the proverb",
+     "of": "one glad at calamity",
+     "ref": "Prov.17.5",
+     "note": "will not go unpunished (לֹא יִנָּקֶה)"
+    }
+   ],
+   "reason": "17.5 states explicit verdicts on the mocker and on the one glad at calamity, but evaluations was empty."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.16.4",
+   "finding": "The English reads 'every things' for 'every thing'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 16:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.17.4",
+   "finding": "The English reads 'A evil-doer' for 'An evil-doer'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 17:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.17.11",
+   "finding": "The English reads 'An rebellious man' for 'A rebellious man'.",
+   "reason": "The matrix display line reads 'An rebellious man' while the JPS source text (matrix/src/jps.tsv, PRO 17:11) reads 'A rebellious man', so the slip arises in the build, not the source; settext is confined to the deuterocanonical books, so it is referred to the display layer for correction there."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.18.1",
+   "finding": "The English reads 'snarlest' for 'snarleth'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 18:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

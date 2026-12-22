@@ -1,0 +1,151 @@
+{
+ "unit": "Ps-08",
+ "ops": [
+  {
+   "op": "retype",
+   "id": "Ps.90.3a",
+   "ref": "2Pet.3.8",
+   "type": "callback",
+   "reason": "2 Pet 3.8 introduces its saying with no quotation formula and does not reproduce the psalm verbatim; the link is a callback on shared wording, not a marked quotation."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.90.3a",
+   "ref": "2Pet.3.8",
+   "note": "2 Pet 3.8 χίλια ἔτη ὡς ἡμέρα μία; Ps 90.4 אֶלֶף שָׁנִים בְּעֵינֶיךָ כְּיוֹם",
+   "reason": "The note quoted only the Hebrew of the psalm as if it stood in the cited verse; it now quotes the Greek of 2 Pet 3.8 alongside the psalm's wording."
+  },
+  {
+   "op": "set",
+   "id": "Ps.92.11a",
+   "field": "claim",
+   "value": "The psalmist declares that YHWH has raised his horn like a wild ox's and that he is anointed (בַּלֹּתִי, obscure) with fresh oil, and that his eye has looked on his watchers and his ears hear of the evildoers who rise against him.",
+   "reason": "'Downfall' is in neither the text nor the gloss; the claim now reports only what the eye saw and the ears heard."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.104.5a",
+   "ref": "Gen.9.15",
+   "reason": "The quoted וְלֹא־יִהְיֶה עוֹד stands in Gen 9.15 but not in Ps 104.5-9 (which has בַּל־יְשׁוּבוּן לְכַסּוֹת הָאָרֶץ), and the two passages share no other distinctive wording; the link rested on the theme of waters not returning."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.105.12a",
+   "ref": "Gen.12.17",
+   "reason": "Gen 12.17 (וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה … עַל־דְּבַר שָׂרַי) shares no wording with Ps 105.12-15, which speaks of kings rebuked (וַיּוֹכַח עֲלֵיהֶם מְלָכִים); the link rested on theme, and the shared wording with Genesis is carried by the Gen 20.7 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.97.1a",
+   "ref": "Exod.19.16",
+   "reason": "Exod 19.16 shares only the common noun עָנָן with Ps 97.2; the distinctive pair עָנָן וַעֲרָפֶל is carried by the retained Deut 4.11 link."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.103.15a",
+   "ref": "Isa.40.6",
+   "note": "Isa 40.6 כָּל־הַבָּשָׂר חָצִיר … כְּצִיץ הַשָּׂדֶה; Ps 103.15 אֱנוֹשׁ כֶּחָצִיר יָמָיו כְּצִיץ הַשָּׂדֶה",
+   "reason": "The note cited כַּחָצִיר, a form found in neither verse; it now quotes חָצִיר and כֶּחָצִיר as they stand, with the shared phrase כְּצִיץ הַשָּׂדֶה."
+  },
+  {
+   "op": "set",
+   "id": "Ps.94.20a",
+   "field": "gloss",
+   "value": "Can a throne of destruction be allied with you, one that frames trouble by statute? They band together against the soul of the righteous and condemn innocent blood. But YHWH has become a stronghold for me, and my God the rock of my refuge. And he has turned back on them their iniquity, and in their evil he will destroy them; YHWH our God will destroy them.",
+   "reason": "וַיָּשֶׁב is a wayyiqtol form, glossed as a future without disclosure; it is now rendered as past, with the futurate reading recorded under ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Ps.94.20a",
+   "field": "claim",
+   "value": "The psalmist asks whether a throne of destruction that frames trouble by statute can be allied with God, complains that they condemn innocent blood, and declares that YHWH has become his stronghold, has turned back their iniquity on them, and will destroy them in their evil.",
+   "reason": "The claim's 'will repay' rendered the wayyiqtol וַיָּשֶׁב as future without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Ps.94.20a",
+   "field": "ambiguity",
+   "value": "וַיָּשֶׁב (94.23) is a wayyiqtol form ('he has turned back'), followed by imperfects (יַצְמִיתֵם); it may report a past act or, with the following verbs, announce a future one.",
+   "reason": "Records the tense question that the gloss and claim had resolved silently."
+  },
+  {
+   "op": "set",
+   "id": "Ps.90.7a",
+   "field": "claim",
+   "value": "The community states that it is consumed by God's anger and terrified by his wrath, that he has set its iniquities before him and its secret sins in the light of his face, that human life lasts seventy or at most eighty years of toil before it flies away, and asks God to teach them to number their days so as to gain a heart of wisdom.",
+   "reason": "90.8 stands in parataxis with 90.7 and has no causal marker; the claim's 'because' imposed a causal link."
+  },
+  {
+   "op": "set",
+   "id": "Ps.96.4a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "נוֹרָא הוּא עַל־כָּל־אֱלֹהִים",
+    "note": "YHWH is 'feared above all gods' (עַל־כָּל־אֱלֹהִים): set over every god."
+   },
+   "reason": "Only עַל־כָּל־אֱלֹהִים sets YHWH over others; the intensifier מְהֻלָּל מְאֹד is not a ranking and is removed from the priority excerpt and note."
+  },
+  {
+   "op": "set",
+   "id": "Ps.94.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "psalmist",
+     "of": "the man whom Yah disciplines and teaches",
+     "ref": "Ps.94.12",
+     "note": "אַשְׁרֵי הַגֶּבֶר אֲשֶׁר־תְּיַסְּרֶנּוּ יָּהּ, 'blessed is the man whom you discipline, Yah'"
+    }
+   ],
+   "reason": "The beatitude on the disciplined man, the core of the entry, was not recorded in the evaluations field."
+  },
+  {
+   "op": "set",
+   "id": "Ps.104.27a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לָתֵת אָכְלָם בְּעִתּוֹ",
+     "gloss": "to give their food in its season",
+     "class": "purpose",
+     "who": "God (the giving for which the creatures wait)"
+    }
+   ],
+   "reason": "The giving in לָתֵת אָכְלָם is God's act, for which the creatures wait; the 'who' field had assigned it to the creatures."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.105.29a",
+   "ref": "Ps.78.51",
+   "note": "Ps 78.51 וַיַּךְ כָּל־בְּכוֹר בְּמִצְרָיִם רֵאשִׁית אוֹנִים; Ps 105.36 וַיַּךְ כָּל־בְּכוֹר בְּאַרְצָם רֵאשִׁית לְכָל־אוֹנָם (shared root אוֹן in different forms)",
+   "reason": "The note cited a bare אוֹן, a form found in neither verse; it now quotes the forms that stand in both verses."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.53a",
+   "finding": "Ps.89.53: ENG line appends 'BOOK IV' (book heading) to the verse text.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.100.1b",
+   "finding": "Ps.100.3: ENG reads 'we our His' for JPS 'we are His' (transcription slip, likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.91.3a",
+   "finding": "Ps.91.7: ENG 'at Thy side' capitalised as if divine; addressee is the human hearer (likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.91.14a",
+   "finding": "Ps.91.16: ENG 'make Him to behold' capitalises the human devotee (likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  }
+ ],
+ "unitemised": []
+}

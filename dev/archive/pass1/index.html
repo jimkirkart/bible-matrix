@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-testimony matrix</title>
+<meta name="claude:search" content="A searchable research database of the claims the biblical text makes about itself, God, humanity, history and reality, read from the Hebrew text, one row per claim. Readers filter by book, speaker, subject, form, purpose clauses, the text's own priority statements, uncertainty flags and external evidence, and follow cross-references between entries. It resembles a scholarly concordance or critical apparatus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, scholarly, quiet; a reference work, not a poster.
+   IDEA: a critical apparatus: the claim set above, witnesses and cross-references beneath, like a page of a concordance.
+   PICTURE: the coverage strip: every verse of the corpus drawn as a ribbon, shaded by entry density, clickable.
+   COLOUR and TYPE: white ground, ink, one deep indigo accent, muted red for flags; Source Serif for claims, Frank Ruhl Libre for Hebrew, Source Sans for labels.
+   LAYOUT: header with figures and ribbon; filter rail, result list, and entry apparatus in three columns on wide screens, stacked below 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e6e6e3);--mute:light-dark(#5d626b,#9da2aa);--rule:light-dark(#dcdde0,#2c3036);--acc:light-dark(#2b3a67,#9fb0e6);--soft:light-dark(#f3f4f7,#1b1e23);--flag:light-dark(#9b2c2c,#f19a9a);--ok:light-dark(#2f6b45,#8fd1a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.05;margin:0 0 8px;font-weight:600;text-wrap:balance}
+.lede{max-width:70ch;color:var(--mute);margin:0 0 16px}
+.sans{font-family:"Source Sans 3",system-ui,sans-serif}
+.figs{display:flex;flex-wrap:wrap;gap:8px 28px;margin:12px 0 18px}
+.figs div{font-family:"Source Sans 3",sans-serif}.figs b{display:block;font:600 26px/1.1 "Source Serif 4",serif;color:var(--acc)}
+.figs span{font-size:13px;color:var(--mute)}
+#ribbon{display:flex;height:46px;gap:3px;align-items:stretch}
+#ribbon .bk{display:flex;flex-direction:column;flex:var(--n) 1 0}
+#ribbon .bk canvas{width:100%;height:28px;cursor:pointer;border:1px solid var(--rule)}
+#ribbon .bk small{font:13px "Source Sans 3",sans-serif;color:var(--mute)}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,1.25fr);gap:0;border-top:1px solid var(--rule)}
+.rail,.list,.det{padding:18px max(1.4vw,14px)}
+.rail{border-right:1px solid var(--rule);font-family:"Source Sans 3",sans-serif;font-size:14px}
+.rail label{display:block;font-weight:600;margin:12px 0 4px}
+.rail select,.rail input{width:100%;font:16px "Source Sans 3",sans-serif;padding:8px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);min-height:44px}
+.rail .chk{display:flex;gap:8px;align-items:center;font-weight:400;margin:6px 0;min-height:32px}
+.rail .chk input{width:auto;min-height:0}
+button{font:600 14px "Source Sans 3",sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);border-radius:4px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.list{border-right:1px solid var(--rule);max-height:calc(100vh - 20px);overflow:auto;position:sticky;top:0}
+.count{font:14px "Source Sans 3",sans-serif;color:var(--mute);margin-bottom:8px}
+.row{display:block;width:100%;text-align:start;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);padding:10px 4px;font:15px/1.45 "Source Serif 4",serif;cursor:pointer;min-height:44px;border-radius:0}
+.row:hover,.row[aria-current=true]{background:var(--soft)}
+.row .r{font:600 13px "Source Sans 3",sans-serif;color:var(--acc);margin-inline-end:6px;white-space:nowrap}
+.tag{display:inline-block;font:13px "Source Sans 3",sans-serif;padding:0 6px;border:1px solid var(--rule);border-radius:3px;margin:2px 4px 0 0;color:var(--mute)}
+.tag.f{color:var(--flag);border-color:currentColor}.tag.p{color:var(--acc);border-color:currentColor}
+.det{max-height:calc(100vh - 20px);overflow:auto;position:sticky;top:0}
+.det h2{font-size:28px;line-height:1.1;margin:0 0 6px}
+.he{font:22px/1.7 "Frank Ruhl Libre",serif;direction:rtl;text-align:right;margin:10px 0;padding:10px 12px;background:var(--soft);border-radius:4px}
+.gl{font-style:italic;margin:0 0 12px}
+.claim{font-size:18px;margin:0 0 14px}
+dl{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:6px 12px;margin:0 0 16px;font-size:15px}
+dt{font:600 14px "Source Sans 3",sans-serif;color:var(--mute)}dd{margin:0}
+h3{font:600 16px "Source Sans 3",sans-serif;margin:18px 0 6px;border-bottom:1px solid var(--rule);padding-bottom:4px}
+ul.ln{list-style:none;padding:0;margin:0}ul.ln li{padding:5px 0;border-bottom:1px dotted var(--rule);font-size:15px}
+a{color:var(--acc)}
+.rel{font:600 13px "Source Sans 3",sans-serif}.rel.corroborates{color:var(--ok)}.rel.complicates{color:var(--flag)}.rel.silent{color:var(--mute)}
+.flagbox{border-left:3px solid var(--flag);padding:6px 10px;background:var(--soft);font-size:15px}
+.more{margin:12px 0}
+.empty{color:var(--mute);font-style:italic}
+details{margin-top:16px;font-size:15px}summary{cursor:pointer;font:600 15px "Source Sans 3",sans-serif;min-height:32px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.rail,.list{border-right:0;border-bottom:1px solid var(--rule)}.list,.det{position:static;max-height:none}.list{max-height:60vh}}
+@media(max-width:600px){dl{grid-template-columns:1fr}dt{margin-top:6px}#ribbon .bk small{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.det{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Self-testimony matrix</h1>
+<p class="lede">Pass 1 of a whole-canon reading: each entry records one claim the text makes, read from the Hebrew (Westminster Leningrad Codex), with its speaker, form, purpose and priority statements, the cross-references the text itself makes, and external evidence. Present scope: the Torah (Genesis to Deuteronomy). Entries are working readings, not conclusions; flagged entries await the uncertainty review.</p>
+<div class="figs" id="figs"><div><b>Loading</b><span id="prog">Fetching data</span></div></div>
+<div id="ribbon" aria-label="Coverage of entries across the books"></div>
+</header>
+<main class="wrap">
+<aside class="rail">
+<label for="q">Search claims, glosses, Hebrew</label><input id="q" type="search" placeholder="e.g. know that I am, covenant, לְמַעַן">
+<label for="fb">Book</label><select id="fb"></select>
+<label for="fs">Speaker</label><select id="fs"></select>
+<label for="fj">Subject</label><select id="fj"></select>
+<label for="ff">Form (grouped)</label><select id="ff"></select>
+<label for="fm">External evidence</label><select id="fm"><option value="">Any</option><option value="any">Has evidence</option><option value="corroborates">Corroborates</option><option value="complicates">Complicates</option><option value="silent">Silent</option></select>
+<label class="chk"><input type="checkbox" id="cp"> Purpose or reason clause</label>
+<label class="chk"><input type="checkbox" id="cr"> Text's own priority statement</label>
+<label class="chk"><input type="checkbox" id="ce"> Text evaluates the speaker</label>
+<label class="chk"><input type="checkbox" id="ct"> Statements about the text</label>
+<label class="chk"><input type="checkbox" id="cf"> Flagged as uncertain</label>
+<label class="chk"><input type="checkbox" id="cd"> Textual divergence noted</label>
+<p><button id="clr" type="button">Clear filters</button></p>
+<details><summary>Method and schema</summary><p>Read from the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a> (WLC with morphology). Purpose markers (לְמַעַן, בַּעֲבוּר, לְבִלְתִּי) were extracted by lemma and each classified from its syntax; other reason clauses are marked "other". Links record only connections the text makes visible (repetition, formula, back-reference, named fulfilment, quotation, callback); inbound links are computed. Subjects locate entries and carry no weight. Verse numbers follow the Hebrew text, which differs from English Bibles in places (e.g. Lev 5:20-26, Num 17, Deut 28:69).</p></details>
+</aside>
+<section class="list" aria-label="Entries"><div class="count" id="count"></div><div id="rows"></div><div class="more"><button id="more" type="button" hidden>Show more</button></div></section>
+<article class="det" id="det" aria-live="polite"><p class="empty">Select an entry to see its full record.</p></article>
+</main>
+<script>
+{
+const BN={Gen:'genesis',Exod:'exodus',Lev:'leviticus',Num:'numbers',Deut:'deuteronomy',Josh:'joshua',Judg:'judges',Ruth:'ruth','1Sam':'1_samuel','2Sam':'2_samuel','1Kgs':'1_kings','2Kgs':'2_kings','1Chr':'1_chronicles','2Chr':'2_chronicles',Ezra:'ezra',Neh:'nehemiah',Esth:'esther',Job:'job',Ps:'psalms',Prov:'proverbs',Eccl:'ecclesiastes',Song:'songs',Isa:'isaiah',Jer:'jeremiah',Lam:'lamentations',Ezek:'ezekiel',Dan:'daniel',Hos:'hosea',Joel:'joel',Amos:'amos',Obad:'obadiah',Jonah:'jonah',Mic:'micah',Nah:'nahum',Hab:'habakkuk',Zeph:'zephaniah',Hag:'haggai',Zech:'zechariah',Mal:'malachi',Matt:'matthew',Mark:'mark',Luke:'luke',John:'john',Acts:'acts',Rom:'romans',Heb:'hebrews','2Pet':'2_peter',Rev:'revelation'};
+const SF={Gen:'Genesis',Exod:'Exodus',Lev:'Leviticus',Num:'Numbers',Deut:'Deuteronomy'};
+const BOOKS=['Gen','Exod','Lev','Num','Deut'];
+const SUBJ={god_nature:"God's nature",god_purposes:"God's stated purposes",humanity:'Humanity',the_text:'The text itself',history_geography:'History and geography',law:'Law',reality:'Nature of reality'};
+const SPK={narrator:'Narrator',god:'God (direct speech)',prophet:'Prophet (Moses and others)',human:'Human character',other_being:'Other being'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const pretty=r=>{const [b,c,v]=String(r).split('.');return `${b} ${c}:${v}`};
+const span=e=>e.ref===e.end?pretty(e.ref):pretty(e.ref)+'–'+(e.end.split('.')[1]===e.ref.split('.')[1]?e.end.split('.')[2]:e.end.split('.').slice(1).join(':'));
+const bh=r=>{const [b,c,v]=String(r).split('.');return BN[b]?`https://biblehub.com/${BN[b]}/${c}-${parseInt(v)}.htm`:null};
+const sef=r=>{const [b,c,v]=String(r).split('.');return SF[b]?`https://www.sefaria.org/${SF[b]}.${c}.${parseInt(v)}?lang=he`:null};
+const hid=id=>'e-'+id.replace(/\./g,'-');
+let E=[],BY={},R={},view=[],shown=0,cur=null;
+const opt=(sel,pairs,all)=>{$(sel).innerHTML=`<option value="">${all}</option>`+pairs.map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join('')};
+async function getJSON(u){const r=await fetch(u);const rd=r.body.getReader();let n=0,ch=[];for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;$('prog').textContent=`Received ${(n/1048576).toFixed(1)} MB`}const b=new Uint8Array(n);let o=0;for(const c of ch){b.set(c,o);o+=c.length}return JSON.parse(new TextDecoder().decode(b))}
+function stats(){const f=E.filter(e=>e.flag).length,p=E.filter(e=>e.purpose).length,l=E.reduce((a,e)=>a+e.links.length,0),m=E.filter(e=>e.meta.length).length,pr=E.filter(e=>e.priority).length;
+$('figs').innerHTML=[[E.length.toLocaleString(),'entries'],[p,'purpose or reason clauses'],[pr,'priority statements'],[l.toLocaleString(),'cross-references'],[m,'entries with external evidence'],[f,'flagged for review']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}
+function ribbon(){const host=$('ribbon');const counts={};for(const b of BOOKS)counts[b]={};for(const e of E){const [b,c]=e.ref.split('.');counts[b][c]=(counts[b][c]||0)+1}
+host.innerHTML=BOOKS.map(b=>`<div class="bk" style="--n:${Object.keys(counts[b]).length}"><canvas data-b="${b}" title="${b}: entries per chapter (darker = more)"></canvas><small>${b}</small></div>`).join('');
+const draw=()=>{for(const cv of host.querySelectorAll('canvas')){const b=cv.dataset.b,ch=Object.keys(counts[b]).map(Number).sort((a,c)=>a-c),W=cv.clientWidth,H=cv.clientHeight;cv.width=W;cv.height=H;const x=cv.getContext('2d'),mx=Math.max(...Object.values(counts[b])),w=W/ch.length,acc=(()=>{const i=document.createElement('i');i.style.color='var(--acc)';document.body.append(i);const c=getComputedStyle(i).color;i.remove();return c})();ch.forEach((c,i)=>{x.globalAlpha=.15+.85*counts[b][c]/mx;x.fillStyle=acc;x.fillRect(i*w,0,Math.max(1,w-1),H)});
+cv.onclick=ev=>{const i=Math.floor(ev.offsetX/w);$('fb').value=b;$('q').value='';apply();const tgt=view.find(e=>+e.ref.split('.')[1]>=ch[i]);if(tgt){while(view.indexOf(tgt)>=shown)more();show(tgt.id,true)}}}};
+const ro=new ResizeObserver(draw);ro.observe(host)}
+function apply(){const q=$('q').value.trim().toLowerCase(),b=$('fb').value,s=$('fs').value,j=$('fj').value,fm=$('ff').value,m=$('fm').value;
+view=E.filter(e=>(!b||e.ref.startsWith(b+'.'))&&(!s||e.speaker.type===s)&&(!j||e.subject.includes(j))&&(!fm||e.formFamily===fm)
+&&(!m||(m==='any'?e.meta.length:e.meta.some(x=>x.relation===m)))&&(!$('cp').checked||e.purpose)&&(!$('cr').checked||e.priority)&&(!$('ce').checked||e.speakerEval)&&(!$('ct').checked||e.subject.includes('the_text'))&&(!$('cf').checked||e.flag)&&(!$('cd').checked||e.divergence)
+&&(!q||(e._t||(e._t=[e.claim,e.gloss,e.heb,e.speaker.name,e.id,e.setting].join(' ').toLowerCase())).includes(q)));
+$('count').textContent=`${view.length.toLocaleString()} of ${E.length.toLocaleString()} entries`;$('rows').innerHTML='';shown=0;more()}
+function more(){const sl=view.slice(shown,shown+150);shown+=sl.length;$('rows').insertAdjacentHTML('beforeend',sl.map(e=>`<button class="row" type="button" data-id="${esc(e.id)}" aria-current="${cur===e.id}"><span class="r">${esc(span(e))}</span>${esc(e.claim)}<br>${e.purpose?'<span class="tag p">purpose</span>':''}${e.priority?'<span class="tag p">priority</span>':''}${e.meta.length?'<span class="tag">evidence</span>':''}${e.flag?'<span class="tag f">flag</span>':''}</button>`).join(''));$('more').hidden=shown>=view.length}
+const refLink=(r,label)=>{const ids=(BY._cov(r));if(ids.length)return ids.map(i=>`<a href="#${hid(i)}">${esc(label||span(BY[i]))}</a>`).join(', ');const u=bh(r);return u?`<a href="${u}">${esc(pretty(r))}</a> <span class="tag">outside present scope</span>`:esc(r)};
+function show(id,scroll){const e=BY[id];if(!e)return;cur=id;for(const r of document.querySelectorAll('.row'))r.setAttribute('aria-current',r.dataset.id===id);
+const L=(e.links||[]).map(l=>`<li><span class="tag">${esc(l.type)}</span> ${l.to&&l.to.length?l.to.map(t=>`<a href="#${hid(t)}">${esc(span(BY[t]))}</a>`).join(', '):refLink(String(l.ref).split('-')[0])}: ${esc(l.note)}</li>`).join('');
+const I=(e.inbound||[]).map(l=>`<li><span class="tag">${esc(l.type)}</span> from <a href="#${hid(l.from)}">${esc(span(BY[l.from]))}</a>: ${esc(l.note)}</li>`).join('');
+const M=e.meta.map(x=>{const w=R[x.key]||{};const urls=(w.urls||[]).map(u=>`<a href="${esc(u.url)}">${esc(u.label)}</a>`).join('; ');return `<li><span class="rel ${esc(x.relation)}">${esc(x.relation)}</span> · <b>${esc(x.name)}</b> (tier ${esc(x.tier)}${w.date?', '+esc(w.date):''}) · ${esc(x.basis)}${x.uncertain?' · <span class="rel complicates">disputed</span>':''}<br>${esc(x.note)}${urls?'<br><span class="sans" style="font-size:14px">Verify: '+urls+'</span>':''}</li>`}).join('');
+const p=e.purpose,pr=e.priority,se=e.speakerEval,ref1=bh(e.ref),sf=sef(e.ref);
+$('det').innerHTML=`<h2>${esc(span(e))}</h2><div class="sans" style="font-size:14px;color:var(--mute)">Entry ${esc(e.id)} · Read: <a href="${sf}">Hebrew (Sefaria)</a> · <a href="${ref1}">Bible Hub parallel</a></div>
+<div class="he" lang="he">${esc(e.heb)}</div><p class="gl">${esc(e.gloss)}</p><p class="claim">${esc(e.claim)}</p>
+<dl><dt>Speaker</dt><dd>${esc(SPK[e.speaker.type]||e.speaker.type)}${e.speaker.name?' · '+esc(e.speaker.name):''}</dd><dt>Addressee</dt><dd>${esc(e.addressee)}</dd>
+<dt>Text's evaluation of speaker</dt><dd>${se?`${refLink(se.ref)}: ${esc(se.note)}`:'<span class="empty">None stated</span>'}</dd>
+<dt>Subject</dt><dd>${e.subject.map(s=>esc(SUBJ[s]||s)).join(', ')}</dd><dt>Form</dt><dd>${esc(e.form&&e.form.label)} <span class="tag">${esc(e.formFamily)}</span>${e.form&&e.form.criterion?' · <span style="color:var(--mute)">'+esc(e.form.criterion)+'</span>':''}</dd><dt>Setting</dt><dd>${esc(e.setting)}</dd>
+${p?`<dt>Purpose or reason</dt><dd><span lang="he" style="font-family:'Frank Ruhl Libre'">${esc(p.heb)}</span>, "${esc(p.gloss)}" · ${esc(p['class'])} (${esc(p.marker)}) · of ${esc(p.who)}</dd>`:''}
+${pr?`<dt>Text's own priority</dt><dd><span lang="he" style="font-family:'Frank Ruhl Libre'">${esc(pr.heb)}</span> · ${esc(pr.note)}</dd>`:''}
+${e.divergence?`<dt>Textual divergence</dt><dd>${esc(e.divergence)}</dd>`:''}</dl>
+<h3>Cross-references made by this passage (${e.links.length})</h3>${L?`<ul class="ln">${L}</ul>`:'<p class="empty">None recorded</p>'}
+<h3>Passages that refer to this one (${e.inbound.length})</h3>${I?`<ul class="ln">${I}</ul>`:'<p class="empty">None recorded in present scope</p>'}
+<h3>External evidence</h3>${M?`<ul class="ln">${M}</ul>`:(e.metaCandidate?`<p class="empty">Candidate not yet assessed: ${esc(e.metaCandidate)}</p>`:'<p class="empty">None identified in Pass 1</p>')}
+<h3>Uncertainty</h3>${e.flag?`<div class="flagbox">${esc(e.flag.reason)}${e.flag.consulted?'<br>Consulted: '+esc(e.flag.consulted)+'<br>Outcome: '+esc(e.flag.outcome||'pending'):'<br><span class="sans" style="font-size:14px">Status: awaiting uncertainty review</span>'}</div>`:'<p class="empty">Not flagged</p>'}`;
+if(location.hash!=='#'+hid(id))history.replaceState(null,'','#'+hid(id));if(scroll&&innerWidth<=900)$('det').scrollIntoView({behavior:'smooth'})}
+function route(){const h=location.hash.slice(1);if(!h.startsWith('e-'))return;const id=Object.keys(BY).find(k=>k!=='_cov'&&hid(k)===h);if(id)show(id,true)}
+(async()=>{try{const[d,r]=await Promise.all([getJSON('data/torah.json'),getJSON('data/register.json')]);E=d;for(const x of r)R[x.key]=x;for(const e of E)BY[e.id]=e;
+const key=r=>{const[b,c,v]=String(r).split('.');return[b,+c,parseInt(v)]};const idx={};for(const e of E){const[b,c1,v1]=key(e.ref),[,c2,v2]=key(e.end);(idx[b]=idx[b]||[]).push([c1*1000+v1,c2*1000+v2,e.id])}
+Object.defineProperty(BY,'_cov',{value:r=>{const[b,c,v]=key(r);return(idx[b]||[]).filter(([s,t])=>s<=c*1000+v&&c*1000+v<=t).map(x=>x[2])}});
+opt('fb',BOOKS.map(b=>[b,b]),'All books');opt('fs',Object.entries(SPK),'All speakers');opt('fj',Object.entries(SUBJ),'All subjects');
+const fc={};for(const e of E){const l=e.formFamily;if(l)fc[l]=(fc[l]||0)+1}opt('ff',Object.entries(fc).sort((a,b)=>b[1]-a[1]).map(([l,n])=>[l,`${l} (${n})`]),'All forms');
+stats();ribbon();apply();route()}catch(err){$('figs').innerHTML='<div><b>Data could not be loaded</b><span>'+esc(err.message)+'</span></div>'}})();
+for(const i of['fb','fs','fj','ff','fm','cp','cr','ce','ct','cf','cd'])$(i).addEventListener('change',apply);
+let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(apply,200)});
+$('clr').onclick=()=>{for(const i of['fb','fs','fj','ff','fm','q'])$(i).value='';for(const i of['cp','cr','ce','ct','cf','cd'])$(i).checked=false;apply()};
+$('more').onclick=more;$('rows').addEventListener('click',ev=>{const b=ev.target.closest('.row');if(b)show(b.dataset.id,true)});
+addEventListener('hashchange',route);
+}
+</script>
+</body>
+</html>

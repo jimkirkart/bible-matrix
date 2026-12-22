@@ -1,0 +1,1411 @@
+[
+{
+"id": "2Pet.1.1a",
+"ref": "2Pet.1.1",
+"end": "2Pet.1.2",
+"heb": "Συμεὼν Πέτρος δοῦλος καὶ ἀπόστολος Ἰησοῦ Χριστοῦ … ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ … χάρις ὑμῖν καὶ εἰρήνη πληθυνθείη ἐν ἐπιγνώσει τοῦ θεοῦ καὶ Ἰησοῦ τοῦ κυρίου ἡμῶν",
+"gloss": "Symeon Peter, slave and apostle of Jesus Christ … in the righteousness of our God and saviour Jesus Christ … grace to you and peace be multiplied in knowledge of God and of Jesus our Lord",
+"claim": "Symeon Peter identifies himself as slave and apostle of Jesus Christ, writing to those who obtained a faith equal in honour to 'ours' in the righteousness of 'our God and saviour Jesus Christ', and wishes them grace and peace multiplied in knowledge of God and Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "those who have obtained a faith of equal honour with 'us'",
+"evaluations": [
+{
+"evaluator": "Symeon Peter",
+"of": "Symeon Peter",
+"ref": "2Pet.1.1",
+"note": "self-designation as δοῦλος καὶ ἀπόστολος of Jesus Christ"
+}
+],
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula (name, title, dative addressees, χάρις … εἰρήνη wish)"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"divergence": "Συμεών is marked by the edition's variant siglum; some witnesses read Σίμων. Unverified.",
+"ambiguity": "Whether 'our God and saviour Jesus Christ' names one figure or two (God, and the saviour Jesus Christ) is left open by the syntax (one article governing both nouns).",
+"flag": {
+"reason": "Variant at Συμεών unverified; identity of the referent(s) of θεοῦ … καὶ σωτῆρος open."
+},
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "ἰσότιμος",
+"gloss": "of equal honour"
+},
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+}
+]
+},
+{
+"id": "2Pet.1.3a",
+"ref": "2Pet.1.3",
+"end": "2Pet.1.4",
+"heb": "πάντα ἡμῖν τῆς θείας δυνάμεως αὐτοῦ τὰ πρὸς ζωὴν καὶ εὐσέβειαν δεδωρημένης … τίμια καὶ μέγιστα ἡμῖν⸃ ἐπαγγέλματα δεδώρηται, ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως",
+"gloss": "his divine power having granted us all things pertaining to life and godliness … he has granted the precious and greatest promises, so that through these you may become sharers of divine nature",
+"claim": "Peter writes that the divine power of the one who called 'us' has granted all things for life and godliness through knowledge of him, and has granted precious and very great promises so that the readers may become sharers of divine nature, having escaped the corruption in the world through desire.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "letter body: thanksgiving-like statement",
+"criterion": "participial clauses with perfect δεδώρηται and ἵνα clause, grounding the following exhortation"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως",
+"gloss": "so that through these you may become sharers of divine nature",
+"class": "purpose",
+"who": "the giver of the promises (the one who called them; divine power)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τίμια καὶ μέγιστα ἡμῖν⸃ ἐπαγγέλματα",
+"note": "superlative μέγιστα: the promises are called 'greatest'"
+},
+"ambiguity": "αὐτοῦ ('his divine power') and the one who called may refer to God or to Jesus (both named in 1.2).",
+"keyTerms": [
+{
+"lemma": "ἐπάγγελμα",
+"gloss": "promise"
+},
+{
+"lemma": "κοινωνός",
+"gloss": "sharer"
+},
+{
+"lemma": "φύσις",
+"gloss": "nature"
+},
+{
+"lemma": "εὐσέβεια",
+"gloss": "godliness"
+}
+]
+},
+{
+"id": "2Pet.1.5a",
+"ref": "2Pet.1.5",
+"end": "2Pet.1.7",
+"heb": "σπουδὴν πᾶσαν παρεισενέγκαντες ἐπιχορηγήσατε ἐν τῇ πίστει ὑμῶν τὴν ἀρετήν … ἐν δὲ τῇ φιλαδελφίᾳ τὴν ἀγάπην",
+"gloss": "bringing in all diligence, supply in your faith virtue … and in brotherly affection love",
+"claim": "Peter commands the readers to add, with all diligence, to faith virtue, knowledge, self-control, endurance, godliness, brotherly affection and love.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "exhortation: climactic chain",
+"criterion": "imperative ἐπιχορηγήσατε followed by a linked series ἐν δὲ τῇ X τὴν Y (each item resumed in the next)"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"keyTerms": [
+{
+"lemma": "ἐπιχορηγέω",
+"gloss": "supply"
+},
+{
+"lemma": "ἀρετή",
+"gloss": "virtue"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+}
+]
+},
+{
+"id": "2Pet.1.8a",
+"ref": "2Pet.1.8",
+"end": "2Pet.1.11",
+"heb": "ταῦτα γὰρ ὑμῖν ὑπάρχοντα καὶ πλεονάζοντα οὐκ ἀργοὺς οὐδὲ ἀκάρπους καθίστησιν … ᾧ γὰρ μὴ πάρεστιν ταῦτα, τυφλός ἐστιν μυωπάζων … σπουδάσατε βεβαίαν ὑμῶν τὴν κλῆσιν καὶ ἐκλογὴν ποιεῖσθαι … ἐπιχορηγηθήσεται ὑμῖν ἡ εἴσοδος εἰς τὴν αἰώνιον βασιλείαν",
+"gloss": "for these being present and abounding make you not idle nor fruitless … for whoever lacks these is blind, short-sighted … be diligent to make your calling and election firm … the entrance into the eternal kingdom will be supplied to you",
+"claim": "Peter states that these qualities make the readers fruitful in the knowledge of Jesus Christ, that the one lacking them is blind and has forgotten the cleansing of former sins, and urges them to make their calling and election firm, promising that they will not stumble and will be richly granted entrance into the eternal kingdom of Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "whoever lacks these qualities",
+"ref": "2Pet.1.9",
+"note": "called blind and short-sighted, having forgotten the cleansing of former sins"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "exhortation with motive clauses",
+"criterion": "γάρ-clauses supporting the imperative σπουδάσατε, with future promise"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "διὸ μᾶλλον, ἀδελφοί, σπουδάσατε",
+"note": "comparative μᾶλλον: 'all the more' be diligent; intensifies the call to diligence over against blindness"
+},
+"keyTerms": [
+{
+"lemma": "κλῆσις",
+"gloss": "calling"
+},
+{
+"lemma": "ἐκλογή",
+"gloss": "election"
+},
+{
+"lemma": "εἴσοδος",
+"gloss": "entrance"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "2Pet.1.12a",
+"ref": "2Pet.1.12",
+"end": "2Pet.1.15",
+"heb": "μελλήσω ἀεὶ ὑμᾶς ὑπομιμνῄσκειν περὶ τούτων … ταχινή ἐστιν ἡ ἀπόθεσις τοῦ σκηνώματός μου, καθὼς καὶ ὁ κύριος ἡμῶν Ἰησοῦς Χριστὸς ἐδήλωσέν μοι … μετὰ τὴν ἐμὴν ἔξοδον τὴν τούτων μνήμην ποιεῖσθαι",
+"gloss": "I will always be ready to remind you about these things … the putting off of my tent is soon, just as our Lord Jesus Christ made clear to me … after my departure to have the memory of these things",
+"claim": "Peter says he will keep reminding the readers though they are established in the truth, that he thinks it right to rouse them while he is in 'this tent', knowing that its putting off is soon as the Lord Jesus Christ showed him, and that he will make efforts so that after his departure they can recall these things.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "personal statement within letter",
+"criterion": "first-person future and present statements (μελλήσω, ἡγοῦμαι, σπουδάσω) about the writer's purpose and impending death"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"ambiguity": "The occasion on which the Lord Jesus Christ 'made clear' Peter's impending death is not specified; how Peter will ensure remembrance after his departure (e.g. by this writing) is not stated.",
+"keyTerms": [
+{
+"lemma": "ὑπομιμνῄσκω",
+"gloss": "remind"
+},
+{
+"lemma": "σκήνωμα",
+"gloss": "tent"
+},
+{
+"lemma": "ἔξοδος",
+"gloss": "departure"
+},
+{
+"lemma": "μνήμη",
+"gloss": "memory"
+}
+]
+},
+{
+"id": "2Pet.1.16a",
+"ref": "2Pet.1.16",
+"end": "2Pet.1.18",
+"heb": "Οὐ γὰρ σεσοφισμένοις μύθοις ἐξακολουθήσαντες ἐγνωρίσαμεν ὑμῖν … ἐπόπται γενηθέντες τῆς ἐκείνου μεγαλειότητος … Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν⸃, εἰς ὃν ἐγὼ εὐδόκησα … ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν σὺν αὐτῷ ὄντες ἐν τῷ ⸂ἁγίῳ ὄρει",
+"gloss": "for not following cleverly devised myths did we make known to you … but having become eyewitnesses of his majesty … 'My son, my beloved, this is, in whom I was well pleased' … we heard borne from heaven, being with him on the holy mountain",
+"claim": "Peter states that 'we' made known the power and coming of the Lord Jesus Christ not by following devised myths but as eyewitnesses of his majesty, when a voice from the majestic glory said 'This is my beloved son in whom I was well pleased', a voice 'we' heard from heaven while with him on the holy mountain.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "God the Father (voice from the majestic glory)",
+"of": "Jesus Christ",
+"ref": "2Pet.1.17",
+"note": "'my son, my beloved', in whom 'I was well pleased'"
+},
+{
+"evaluator": "Peter",
+"of": "Peter and his companions",
+"ref": "2Pet.1.16",
+"note": "not followers of devised myths but eyewitnesses"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "eyewitness testimony with embedded quoted divine speech",
+"criterion": "first-person plural aorists (ἐγνωρίσαμεν, ἠκούσαμεν) and direct speech marked by φωνῆς … τοιᾶσδε"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "Matt.17.5",
+"type": "repetition",
+"note": "the voice: οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἐν ᾧ εὐδόκησα (Matthew) vs Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα; mountain setting",
+"to": [
+"Matt.17.5a"
+]
+},
+{
+"ref": "Mark.9.7",
+"type": "repetition",
+"note": "οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός at the mountain",
+"to": [
+"Mark.9.5a"
+]
+}
+],
+"divergence": "Word order of the quoted voice is marked by the edition's variant brackets; some witnesses read οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός. Unverified.",
+"ambiguity": "The 'holy mountain' is not named.",
+"flag": {
+"reason": "Variant in the wording of the quoted voice unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπόπτης",
+"gloss": "eyewitness"
+},
+{
+"lemma": "μῦθος",
+"gloss": "myth"
+},
+{
+"lemma": "μεγαλειότης",
+"gloss": "majesty"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "be well pleased"
+}
+]
+},
+{
+"id": "2Pet.1.19a",
+"ref": "2Pet.1.19",
+"end": "2Pet.1.21",
+"heb": "ἔχομεν βεβαιότερον τὸν προφητικὸν λόγον … πᾶσα προφητεία γραφῆς ἰδίας ἐπιλύσεως οὐ γίνεται … οὐ γὰρ θελήματι ἀνθρώπου ἠνέχθη ⸂προφητεία ποτέ⸃, ἀλλὰ ὑπὸ πνεύματος ἁγίου φερόμενοι ἐλάλησαν ⸀ἀπὸ θεοῦ ἄνθρωποι",
+"gloss": "we have the prophetic word more firm … every prophecy of scripture does not come about from one's own unloosing … for not by the will of a human was prophecy ever borne, but carried by the Holy Spirit humans spoke from God",
+"claim": "Peter states that 'we' have the prophetic word as more firm, to which the readers do well to attend as to a lamp in a dark place until day dawns, and that no prophecy of scripture comes from private interpretation, since prophecy was never borne by human will but humans carried by the Holy Spirit spoke from God.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "didactic statement on scripture",
+"criterion": "assertion with τοῦτο πρῶτον γινώσκοντες ὅτι and γάρ explanation; οὐ … ἀλλά contrast"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦτο πρῶτον γινώσκοντες",
+"note": "'knowing this first of all': the point about prophecy's origin is placed first; also comparative βεβαιότερον ('more firm') ranks the prophetic word"
+},
+"links": [
+{
+"ref": "2Pet.3.3",
+"type": "formula",
+"note": "τοῦτο πρῶτον γινώσκοντες ὅτι repeated",
+"to": [
+"2Pet.3.3a"
+]
+}
+],
+"divergence": "ἀπὸ θεοῦ is marked by the edition's variant siglum; some witnesses read ἅγιοι θεοῦ. Unverified.",
+"ambiguity": "ἰδίας ἐπιλύσεως may refer to the prophet's own interpretation (origin) or the reader's private interpretation; βεβαιότερον may compare the prophetic word with the eyewitness voice or mean 'made more firm'.",
+"flag": {
+"reason": "Sense of ἰδίας ἐπιλύσεως and of the comparative βεβαιότερον uncertain; variant at ἀπὸ θεοῦ unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφητικός",
+"gloss": "prophetic"
+},
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "ἐπίλυσις",
+"gloss": "interpretation, unloosing"
+},
+{
+"lemma": "φέρω",
+"gloss": "carry"
+}
+]
+},
+{
+"id": "2Pet.2.1a",
+"ref": "2Pet.2.1",
+"end": "2Pet.2.3",
+"heb": "Ἐγένοντο δὲ καὶ ψευδοπροφῆται ἐν τῷ λαῷ, ὡς καὶ ἐν ὑμῖν ἔσονται ψευδοδιδάσκαλοι … τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι … οἷς τὸ κρίμα ἔκπαλαι οὐκ ἀργεῖ",
+"gloss": "there were also false prophets among the people, as among you too there will be false teachers … denying the master who bought them … for whom the judgment from long ago is not idle",
+"claim": "Peter predicts that, as there were false prophets among the people, false teachers will arise among the readers, introducing destructive sects and denying the master who bought them; many will follow their licentiousness, the way of truth will be blasphemed, and their long-standing judgment is not idle.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the coming false teachers",
+"ref": "2Pet.2.1-3",
+"note": "deny the master who bought them, licentious, greedy, exploit with fabricated words; judgment awaits them"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prediction within letter",
+"criterion": "future indicatives (ἔσονται, παρεισάξουσιν, ἐξακολουθήσουσιν) with historical comparison ὡς καί"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"ambiguity": "'The people' (ὁ λαός) is not further identified.",
+"keyTerms": [
+{
+"lemma": "ψευδοδιδάσκαλος",
+"gloss": "false teacher"
+},
+{
+"lemma": "ψευδοπροφήτης",
+"gloss": "false prophet"
+},
+{
+"lemma": "αἵρεσις",
+"gloss": "sect"
+},
+{
+"lemma": "ἀπώλεια",
+"gloss": "destruction"
+}
+]
+},
+{
+"id": "2Pet.2.4a",
+"ref": "2Pet.2.4",
+"end": "2Pet.2.8",
+"heb": "ὁ θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο … ὄγδοον Νῶε δικαιοσύνης κήρυκα ἐφύλαξεν, κατακλυσμὸν κόσμῳ ἀσεβῶν ἐπάξας … πόλεις Σοδόμων καὶ Γομόρρας τεφρώσας ⸀καταστροφῇ κατέκρινεν … δίκαιον Λὼτ καταπονούμενον",
+"gloss": "God did not spare angels who sinned … he guarded Noah, the eighth, a herald of righteousness, bringing a flood on a world of ungodly … reducing the cities of Sodom and Gomorrah to ashes he condemned them with overthrow … righteous Lot, worn down",
+"claim": "Peter states that God did not spare sinning angels but consigned them to chains of gloom in Tartarus kept for judgment, did not spare the ancient world but guarded Noah as eighth when bringing the flood, condemned Sodom and Gomorrah to ashes as an example, and rescued righteous Lot who was tormented by the lawless conduct around him.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Noah",
+"ref": "2Pet.2.5",
+"note": "herald of righteousness"
+},
+{
+"evaluator": "Peter",
+"of": "Lot",
+"ref": "2Pet.2.7-8",
+"note": "righteous, tormented in his righteous soul by lawless deeds"
+},
+{
+"evaluator": "Peter",
+"of": "the angels who sinned",
+"ref": "2Pet.2.4",
+"note": "sinned; kept for judgment"
+},
+{
+"evaluator": "Peter",
+"of": "the inhabitants of Sodom and Gomorrah",
+"ref": "2Pet.2.6-7",
+"note": "ungodly, lawless"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical exempla in conditional series",
+"criterion": "protasis Εἰ γάρ with series of aorist clauses (οὐκ ἐφείσατο … ἐφύλαξεν … κατέκρινεν … ἐρρύσατο)"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "Gen.7.13",
+"type": "callback",
+"note": "Noah preserved with his household in the flood; Νῶε, κατακλυσμός; 'eighth' (ὄγδοον) presupposes the eight persons of Gen.7.13",
+"to": [
+"Gen.7.13a"
+]
+},
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "Sodom and Gomorrah (סְדֹם … עֲמֹרָה) destroyed; Σοδόμων καὶ Γομόρρας",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "Gen.19.29",
+"type": "callback",
+"note": "Lot rescued from the overthrow (הַהֲפֵכָה; καταστροφῇ)",
+"to": [
+"Gen.19.27a"
+]
+}
+],
+"divergence": "σειραῖς ('chains') is marked by the edition's variant siglum; some witnesses read σιροῖς ('pits'). καταστροφῇ and ἀσεβέσιν also carry variant sigla. Unverified.",
+"metaCandidate": "Southern Dead Sea Early Bronze sites (e.g. Bab edh-Dhra, Numeira) discussed for Sodom and Gomorrah; ancient Near Eastern flood traditions",
+"flag": {
+"reason": "Variants σειραῖς/σιροῖς and others unverified."
+},
+"keyTerms": [
+{
+"lemma": "ταρταρόω",
+"gloss": "consign to Tartarus"
+},
+{
+"lemma": "κατακλυσμός",
+"gloss": "flood"
+},
+{
+"lemma": "ὑπόδειγμα",
+"gloss": "example"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 2Pet.2.4a -> Gen.7.13: κατακλυσμός",
+"link_words_not_in_target: 2Pet.2.4a -> Gen.7.13: Νῶε",
+"link_words_not_in_target: 2Pet.2.4a -> Gen.7.13: ὄγδοον",
+"link_words_not_in_target: 2Pet.2.4a -> Gen.19.24: Σοδόμων καὶ Γομόρρας",
+"link_words_not_in_target: 2Pet.2.4a -> Gen.19.29: καταστροφῇ"
+]
+},
+{
+"id": "2Pet.2.9a",
+"ref": "2Pet.2.9",
+"end": "2Pet.2.10",
+"heb": "οἶδεν κύριος εὐσεβεῖς ἐκ πειρασμοῦ ῥύεσθαι, ἀδίκους δὲ εἰς ἡμέραν κρίσεως κολαζομένους τηρεῖν … μάλιστα δὲ τοὺς ὀπίσω σαρκὸς ἐν ἐπιθυμίᾳ μιασμοῦ πορευομένους … Τολμηταί, αὐθάδεις, δόξας οὐ τρέμουσιν, βλασφημοῦντες",
+"gloss": "the Lord knows how to rescue the godly from trial, and to keep the unrighteous under punishment for the day of judgment … especially those going after flesh in desire of defilement … daring, self-willed, they do not tremble at glories, blaspheming",
+"claim": "Peter concludes that the Lord knows how to rescue the godly from trial and to keep the unrighteous for punishment on the day of judgment, especially those who follow the flesh in defiling desire and despise lordship, whom he calls daring and self-willed, blaspheming glories without trembling.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.2.10",
+"note": "daring, self-willed, despising lordship, blaspheming glories"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "apodosis and denunciation",
+"criterion": "apodosis οἶδεν κύριος to the εἰ γάρ series; verbless epithets Τολμηταί, αὐθάδεις"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα δὲ τοὺς ὀπίσω σαρκὸς",
+"note": "superlative μάλιστα: those going after flesh and despising lordship are 'especially' kept for punishment among the unrighteous"
+},
+"ambiguity": "δόξας ('glories') is not defined; referent (angelic beings or other) left open.",
+"keyTerms": [
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "κυριότης",
+"gloss": "lordship"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "2Pet.2.11a",
+"ref": "2Pet.2.11",
+"end": "2Pet.2.12",
+"heb": "ἄγγελοι ἰσχύϊ καὶ δυνάμει μείζονες ὄντες οὐ φέρουσιν κατ’ ⸀αὐτῶν βλάσφημον κρίσιν … ὡς ἄλογα ζῷα ⸂γεγεννημένα φυσικὰ⸃ εἰς ἅλωσιν καὶ φθοράν",
+"gloss": "angels, being greater in strength and power, do not bring against them a blasphemous judgment … like irrational animals born as creatures of instinct for capture and destruction",
+"claim": "Peter contrasts angels, greater in strength and power, who do not bring a blasphemous judgment against them, with these men, who like irrational animals born for capture and destruction blaspheme what they do not know and will be destroyed in their destruction.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.2.12",
+"note": "like irrational animals, blaspheming what they do not know"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "denunciation by comparison",
+"criterion": "ὅπου contrast clause and ὡς simile"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "ἰσχύϊ καὶ δυνάμει μείζονες",
+"note": "comparative μείζονες: angels are greater in strength and power (than the blasphemers or than the 'glories')"
+},
+"divergence": "Some witnesses add παρὰ κυρίου / παρὰ κυρίῳ after κρίσιν in 2.11; αὐτῶν carries the edition's variant siglum. Unverified.",
+"ambiguity": "'Greater' than whom (the false teachers or the 'glories') and the referent of κατ’ αὐτῶν are left open.",
+"flag": {
+"reason": "Variant at 2.11 unverified; referent of κατ’ αὐτῶν uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "βλάσφημος",
+"gloss": "blasphemous"
+},
+{
+"lemma": "ἄλογος",
+"gloss": "irrational"
+},
+{
+"lemma": "φθορά",
+"gloss": "destruction"
+}
+]
+},
+{
+"id": "2Pet.2.13a",
+"ref": "2Pet.2.13",
+"end": "2Pet.2.14",
+"heb": "ἀδικούμενοι μισθὸν ἀδικίας … σπίλοι καὶ μῶμοι ἐντρυφῶντες ἐν ταῖς ⸀ἀπάταις αὐτῶν συνευωχούμενοι ὑμῖν … ὀφθαλμοὺς ἔχοντες μεστοὺς μοιχαλίδος … κατάρας τέκνα",
+"gloss": "suffering wrong as the wage of wrongdoing … spots and blemishes, reveling in their deceptions while feasting with you … having eyes full of an adulteress … children of curse",
+"claim": "Peter describes the false teachers as receiving the wage of wrongdoing, counting daytime indulgence pleasure, spots and blemishes reveling while feasting with the readers, with eyes full of adultery and unceasing sin, enticing unstable souls, trained in greed, children of curse.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.2.13-14",
+"note": "spots and blemishes, adulterous eyes, enticers, greedy, children of curse"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "denunciation: catalogue of vices",
+"criterion": "participial and nominal predications piled in apposition"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"divergence": "ἀδικούμενοι and ἀπάταις carry variant sigla; some witnesses read κομιούμενοι and ἀγάπαις ('love-feasts'). Unverified.",
+"flag": {
+"reason": "Variants ἀπάταις/ἀγάπαις and ἀδικούμενοι/κομιούμενοι unverified."
+},
+"keyTerms": [
+{
+"lemma": "σπίλος",
+"gloss": "spot"
+},
+{
+"lemma": "πλεονεξία",
+"gloss": "greed"
+},
+{
+"lemma": "δελεάζω",
+"gloss": "entice"
+},
+{
+"lemma": "κατάρα",
+"gloss": "curse"
+}
+]
+},
+{
+"id": "2Pet.2.15a",
+"ref": "2Pet.2.15",
+"end": "2Pet.2.16",
+"heb": "ἐξακολουθήσαντες τῇ ὁδῷ τοῦ Βαλαὰμ τοῦ ⸀Βοσὸρ ὃς μισθὸν ἀδικίας ἠγάπησεν … ὑποζύγιον ἄφωνον ἐν ἀνθρώπου φωνῇ φθεγξάμενον ἐκώλυσεν τὴν τοῦ προφήτου παραφρονίαν",
+"gloss": "following the way of Balaam son of Bosor, who loved the wage of wrongdoing … a voiceless beast of burden, speaking with a human voice, restrained the prophet's madness",
+"claim": "Peter states that the false teachers have left the straight way and followed the way of Balaam son of Bosor, who loved the wage of wrongdoing but was rebuked for his transgression when a speechless donkey spoke with a human voice and restrained the prophet's madness.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Balaam",
+"ref": "2Pet.2.15-16",
+"note": "loved the wage of wrongdoing; rebuked for his transgression; his madness; called a prophet"
+},
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.2.15",
+"note": "left the straight way and went astray"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical exemplum within denunciation",
+"criterion": "relative clause ὃς … ἠγάπησεν and narrative aorists ἔσχεν, ἐκώλυσεν"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "Num.22.28",
+"type": "callback",
+"note": "the donkey speaks to Balaam (וַיִּפְתַּח יְהוָה אֶת־פִּי הָאָתוֹן); Βαλαάμ, ὑποζύγιον",
+"to": [
+"Num.22.28a"
+]
+},
+{
+"ref": "Num.22.5",
+"type": "callback",
+"note": "בִּלְעָם בֶּן־בְּעֹר: patronymic, here Βοσόρ",
+"to": [
+"Num.22.5a"
+]
+}
+],
+"divergence": "Βοσόρ carries the edition's variant siglum; some witnesses read Βεώρ, matching Hebrew בְּעֹר. Unverified.",
+"metaCandidate": "Deir Alla plaster inscription (Balaam son of Beor)",
+"flag": {
+"reason": "Patronymic Βοσόρ/Βεώρ variant unverified."
+},
+"keyTerms": [
+{
+"lemma": "Βαλαάμ",
+"gloss": "Balaam"
+},
+{
+"lemma": "μισθός",
+"gloss": "wage"
+},
+{
+"lemma": "ὑποζύγιον",
+"gloss": "beast of burden"
+},
+{
+"lemma": "παραφρονία",
+"gloss": "madness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Pet.2.15a -> Num.22.28: Βαλαάμ",
+"link_words_not_in_target: 2Pet.2.15a -> Num.22.28: ὑποζύγιον",
+"link_words_not_in_target: 2Pet.2.15a -> Num.22.5: Βοσόρ"
+]
+},
+{
+"id": "2Pet.2.17a",
+"ref": "2Pet.2.17",
+"end": "2Pet.2.19",
+"heb": "Οὗτοί εἰσιν πηγαὶ ἄνυδροι … ἐλευθερίαν αὐτοῖς ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς … ᾧ γάρ τις ἥττηται, τούτῳ ⸀καὶ δεδούλωται",
+"gloss": "these are waterless springs … promising them freedom, themselves being slaves of corruption … for by what one is overcome, to this he has been enslaved",
+"claim": "Peter calls the false teachers waterless springs and storm-driven mists for whom gloom of darkness is kept; speaking empty boasts they entice those barely escaping error, promising freedom while slaves of corruption, since one is enslaved to whatever overcomes him.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.2.17-19",
+"note": "waterless springs, mists, speaking empty boasts, slaves of corruption"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "denunciation with maxim",
+"criterion": "metaphors in nominal sentence (Οὗτοί εἰσιν …) and gnomic γάρ maxim"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"divergence": "Several words carry variant sigla (ὁμίχλαι, σκότους, ὀλίγως, ἀποφεύγοντας); some witnesses add εἰς αἰῶνα after τετήρηται. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐλευθερία",
+"gloss": "freedom"
+},
+{
+"lemma": "δουλόω",
+"gloss": "enslave"
+},
+{
+"lemma": "φθορά",
+"gloss": "corruption"
+},
+{
+"lemma": "ἡττάομαι",
+"gloss": "be overcome"
+}
+]
+},
+{
+"id": "2Pet.2.20a",
+"ref": "2Pet.2.20",
+"end": "2Pet.2.22",
+"heb": "γέγονεν αὐτοῖς τὰ ἔσχατα χείρονα τῶν πρώτων … κρεῖττον γὰρ ἦν αὐτοῖς μὴ ἐπεγνωκέναι τὴν ὁδὸν τῆς δικαιοσύνης … συμβέβηκεν αὐτοῖς τὸ τῆς ἀληθοῦς παροιμίας· Κύων ἐπιστρέψας ἐπὶ τὸ ἴδιον ἐξέραμα, καί· Ὗς λουσαμένη εἰς ⸀κυλισμὸν βορβόρου",
+"gloss": "the last things have become worse for them than the first … for it was better for them not to have known the way of righteousness … the thing of the true proverb has happened to them: 'A dog returning to its own vomit', and: 'A sow, having washed, to wallowing in mire'",
+"claim": "Peter states that those who escaped the world's defilements through knowing the Lord and saviour Jesus Christ and are again entangled end worse than at first, that it would have been better not to have known the way of righteousness than to turn back from the holy command delivered to them, and that the true proverbs of the dog and the washed sow apply to them.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "those who turn back after knowing",
+"ref": "2Pet.2.20-22",
+"note": "their end worse than their beginning; likened to dog and sow"
+},
+{
+"evaluator": "Peter",
+"of": "the proverb",
+"ref": "2Pet.2.22",
+"note": "called true (ἀληθοῦς)"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "warning with proverb citation",
+"criterion": "conditional εἰ γάρ with comparative judgments and cited proverbs introduced by τὸ τῆς ἀληθοῦς παροιμίας"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖττον γὰρ ἦν αὐτοῖς μὴ ἐπεγνωκέναι",
+"note": "comparatives: not having known the way of righteousness is 'better' than turning back after knowing; the last state 'worse' (χείρονα) than the first"
+},
+"links": [
+{
+"ref": "Prov.26.11",
+"type": "quotation",
+"note": "dog returning to its vomit: Hebrew כְּכֶלֶב שָׁב עַל־קֵאוֹ; Greek here Κύων ἐπιστρέψας ἐπὶ τὸ ἴδιον ἐξέραμα. Wording appears closer to the Hebrew than to the Greek Old Testament (which has ὥσπερ κύων ὅταν ἐπέλθῃ ἐπὶ τὸν ἑαυτοῦ ἔμετον); unverified",
+"to": [
+"Prov.26.10a"
+]
+}
+],
+"flag": {
+"reason": "Agreement of the dog proverb with Hebrew or Greek Old Testament unverified; source of the sow proverb not stated in the text."
+},
+"keyTerms": [
+{
+"lemma": "παροιμία",
+"gloss": "proverb"
+},
+{
+"lemma": "ἐπιστρέφω",
+"gloss": "turn back"
+},
+{
+"lemma": "χείρων",
+"gloss": "worse"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "command"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Pet.2.20a -> Prov.26.11: Κύων ἐπιστρέψας ἐπὶ τὸ ἴδιον ἐξέραμα",
+"link_words_not_in_target: 2Pet.2.20a -> Prov.26.11: ὥσπερ κύων ὅταν ἐπέλθῃ ἐπὶ τὸν ἑαυτοῦ ἔμ"
+]
+},
+{
+"id": "2Pet.3.1a",
+"ref": "2Pet.3.1",
+"end": "2Pet.3.2",
+"heb": "Ταύτην ἤδη, ἀγαπητοί, δευτέραν ὑμῖν γράφω ἐπιστολήν … μνησθῆναι τῶν προειρημένων ῥημάτων ὑπὸ τῶν ἁγίων προφητῶν καὶ τῆς τῶν ἀποστόλων ὑμῶν ἐντολῆς τοῦ κυρίου καὶ σωτῆρος",
+"gloss": "this now, beloved, is the second letter I write to you … to remember the words spoken beforehand by the holy prophets and the command of the Lord and saviour through your apostles",
+"claim": "Peter states that this is the second letter he writes to the readers, in both of which he stirs up their sincere mind by reminder, so that they remember the words foretold by the holy prophets and the command of the Lord and saviour given through their apostles.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the prophets",
+"ref": "2Pet.3.2",
+"note": "called holy (ἁγίων)"
+}
+],
+"subject": [
+"the_text"
+],
+"form": {
+"label": "statement about the letter",
+"criterion": "first-person present γράφω with self-reference ταύτην … ἐπιστολήν and infinitive of purpose μνησθῆναι"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"purposes": [
+{
+"marker": "other",
+"heb": "μνησθῆναι τῶν προειρημένων ῥημάτων",
+"gloss": "to remember the words spoken beforehand",
+"class": "purpose",
+"who": "Peter (writer)"
+}
+],
+"ambiguity": "The first letter referred to is not identified in the text.",
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "προλέγω",
+"gloss": "say beforehand"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "command"
+}
+]
+},
+{
+"id": "2Pet.3.3a",
+"ref": "2Pet.3.3",
+"end": "2Pet.3.4",
+"heb": "ἐλεύσονται ἐπ’ ⸀ἐσχάτων τῶν ἡμερῶν ⸂ἐν ἐμπαιγμονῇ⸃ ἐμπαῖκται … Ποῦ ἐστιν ἡ ἐπαγγελία τῆς παρουσίας αὐτοῦ … πάντα οὕτως διαμένει ἀπ’ ἀρχῆς κτίσεως",
+"gloss": "there will come in the last of the days scoffers with scoffing … 'Where is the promise of his coming? … all things continue thus from the beginning of creation'",
+"claim": "Peter states as something to know first that in the last days scoffers will come, walking by their own desires and saying 'Where is the promise of his coming? Since the fathers fell asleep all things continue as from the beginning of creation.'",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the scoffers",
+"ref": "2Pet.3.3",
+"note": "walking according to their own desires"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prediction with quoted opponents' speech",
+"criterion": "future ἐλεύσονται with participle λέγοντες introducing direct speech"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦτο πρῶτον γινώσκοντες",
+"note": "'knowing this first of all': this prediction is placed first"
+},
+"links": [
+{
+"ref": "2Pet.1.20",
+"type": "formula",
+"note": "τοῦτο πρῶτον γινώσκοντες ὅτι repeated",
+"to": [
+"2Pet.1.19a"
+]
+}
+],
+"ambiguity": "'The fathers' who fell asleep are not identified; 'his coming' refers back to the Lord (3.2).",
+"keyTerms": [
+{
+"lemma": "ἐμπαίκτης",
+"gloss": "scoffer"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "παρουσία",
+"gloss": "coming"
+},
+{
+"lemma": "κτίσις",
+"gloss": "creation"
+}
+]
+},
+{
+"id": "2Pet.3.5a",
+"ref": "2Pet.3.5",
+"end": "2Pet.3.7",
+"heb": "οὐρανοὶ ἦσαν ἔκπαλαι καὶ γῆ ἐξ ὕδατος καὶ δι’ ὕδατος συνεστῶσα τῷ τοῦ θεοῦ λόγῳ … ὁ τότε κόσμος ὕδατι κατακλυσθεὶς ἀπώλετο … οἱ δὲ νῦν οὐρανοὶ καὶ ἡ γῆ τῷ ⸀αὐτῷ λόγῳ τεθησαυρισμένοι εἰσὶν πυρὶ",
+"gloss": "heavens existed long ago and an earth constituted out of water and through water by the word of God … the world of that time, flooded with water, perished … but the present heavens and the earth by the same word are stored up for fire",
+"claim": "Peter states that the scoffers willingly overlook that heavens and earth existed long ago, formed out of and through water by God's word, through which the world of that time perished by flood, and that the present heavens and earth are stored up by the same word for fire, kept for the day of judgment and destruction of ungodly people.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the scoffers",
+"ref": "2Pet.3.5",
+"note": "willingly overlook (λανθάνει … θέλοντας) what God's word did"
+}
+],
+"subject": [
+"reality",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "argument from creation and flood",
+"criterion": "γάρ refutation of the quoted speech; contrast τότε / νῦν"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "Gen.1.6",
+"type": "callback",
+"note": "heavens and earth separated by and from waters (מַיִם) at God's word (וַיֹּאמֶר אֱלֹהִים)",
+"to": [
+"Gen.1.6a"
+]
+},
+{
+"ref": "2Pet.2.5",
+"type": "repetition",
+"note": "κατακλυσμὸν / κατακλυσθείς: the flood on the world",
+"to": [
+"2Pet.2.4a"
+]
+}
+],
+"divergence": "αὐτῷ in 3.7 carries the edition's variant siglum (some witnesses αὐτοῦ). Unverified.",
+"ambiguity": "δι’ ὧν ('through which') may refer to the waters, or to water and word.",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ὕδωρ",
+"gloss": "water"
+},
+{
+"lemma": "κατακλύζω",
+"gloss": "flood"
+},
+{
+"lemma": "πῦρ",
+"gloss": "fire"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Pet.3.5a -> 2Pet.2.5: κατακλυσθείς"
+]
+},
+{
+"id": "2Pet.3.8a",
+"ref": "2Pet.3.8",
+"end": "2Pet.3.9",
+"heb": "μία ἡμέρα παρὰ κυρίῳ ὡς χίλια ἔτη καὶ χίλια ἔτη ὡς ἡμέρα μία … οὐ βραδύνει ⸀κύριος τῆς ἐπαγγελίας … μακροθυμεῖ εἰς ⸀ὑμᾶς, μὴ βουλόμενός τινας ἀπολέσθαι ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι",
+"gloss": "one day with the Lord is as a thousand years and a thousand years as one day … the Lord is not slow about the promise … he is patient toward you, not wishing any to perish but all to come to repentance",
+"claim": "Peter tells the beloved not to overlook that with the Lord one day is as a thousand years and a thousand years as one day; the Lord is not slow concerning the promise as some count slowness, but is patient toward them, not wishing any to perish but all to come to repentance.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "didactic assertion",
+"criterion": "nominal comparison ὡς … ὡς (chiasm) followed by οὐ … ἀλλά correction"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"purposes": [
+{
+"marker": "other",
+"heb": "μὴ βουλόμενός τινας ἀπολέσθαι ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι",
+"gloss": "not wishing any to perish but all to come to repentance",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Ps.90.4",
+"type": "callback",
+"note": "a thousand years as a day: Hebrew כִּי אֶלֶף שָׁנִים בְּעֵינֶיךָ כְּיוֹם אֶתְמוֹל; Greek here χίλια ἔτη ὡς ἡμέρα; the reverse 'one day as a thousand years' has no counterpart there. Not introduced as quotation; agreement with Hebrew or Greek Old Testament unverified",
+"to": [
+"Ps.90.3a"
+]
+}
+],
+"divergence": "κύριος and ὑμᾶς carry variant sigla (some witnesses ὁ κύριος; δι’ ὑμᾶς / ἡμᾶς). Unverified.",
+"flag": {
+"reason": "Allusion to Ps.90.4 not marked by the text; link basis is near-verbatim wording, unverified."
+},
+"keyTerms": [
+{
+"lemma": "μακροθυμέω",
+"gloss": "be patient"
+},
+{
+"lemma": "βραδύνω",
+"gloss": "be slow"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "βούλομαι",
+"gloss": "wish"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Pet.3.8a -> Ps.90.4: χίλια ἔτη ὡς ἡμέρα"
+]
+},
+{
+"id": "2Pet.3.10a",
+"ref": "2Pet.3.10",
+"end": "2Pet.3.10",
+"heb": "ἥξει δὲ ⸀ἡμέρα κυρίου ὡς ⸀κλέπτης … οἱ οὐρανοὶ ῥοιζηδὸν παρελεύσονται, στοιχεῖα δὲ καυσούμενα ⸀λυθήσεται, καὶ γῆ καὶ τὰ ἐν αὐτῇ ἔργα ⸀εὑρεθήσεται",
+"gloss": "the day of the Lord will come as a thief … the heavens will pass away with a rushing noise, elements burning will be dissolved, and earth and the works in it will be found",
+"claim": "Peter states that the day of the Lord will come like a thief, in which the heavens will pass away with a rush, the elements will be dissolved by burning, and the earth and the works in it will be found (exposed).",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "prophetic prediction",
+"criterion": "future indicatives (ἥξει, παρελεύσονται, λυθήσεται, εὑρεθήσεται) with simile ὡς κλέπτης"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "1Thess.5.2",
+"type": "formula",
+"note": "ἡμέρα κυρίου ὡς κλέπτης",
+"to": [
+"1Thess.5.1a"
+]
+}
+],
+"divergence": "εὑρεθήσεται carries the edition's variant siglum; witnesses read κατακαήσεται ('will be burned up'), ἀφανισθήσονται, or add negation; some add ἐν νυκτί after κλέπτης. Unverified.",
+"flag": {
+"reason": "Major variant at the final verb (εὑρεθήσεται vs κατακαήσεται etc.) unverified; sense of 'will be found' uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "κλέπτης",
+"gloss": "thief"
+},
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+},
+{
+"lemma": "εὑρίσκω",
+"gloss": "find"
+}
+]
+},
+{
+"id": "2Pet.3.11a",
+"ref": "2Pet.3.11",
+"end": "2Pet.3.13",
+"heb": "ποταποὺς δεῖ ὑπάρχειν ὑμᾶς ἐν ἁγίαις ἀναστροφαῖς καὶ εὐσεβείαις … προσδοκῶντας καὶ σπεύδοντας τὴν παρουσίαν τῆς τοῦ θεοῦ ἡμέρας … καινοὺς δὲ οὐρανοὺς καὶ γῆν καινὴν κατὰ τὸ ἐπάγγελμα αὐτοῦ προσδοκῶμεν, ἐν οἷς δικαιοσύνη κατοικεῖ",
+"gloss": "what sort must you be in holy conduct and godliness … awaiting and hastening the coming of the day of God … but new heavens and a new earth according to his promise we await, in which righteousness dwells",
+"claim": "Peter states that since all these things are to be dissolved, the readers ought to live in holy conduct and godliness, awaiting and hastening the coming of the day of God when heavens burn and elements melt, and that 'we' await new heavens and a new earth according to his promise, in which righteousness dwells.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"subject": [
+"reality",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "exhortation with eschatological assertion",
+"criterion": "rhetorical ποταπούς δεῖ and first-person plural προσδοκῶμεν grounded in κατὰ τὸ ἐπάγγελμα"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"links": [
+{
+"ref": "Isa.65.17",
+"type": "back_reference",
+"note": "κατὰ τὸ ἐπάγγελμα αὐτοῦ: new heavens and new earth (שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה); Greek καινοὺς … οὐρανοὺς καὶ γῆν καινήν. Agreement unverified",
+"to": [
+"Isa.65.17a"
+]
+},
+{
+"ref": "Isa.66.22",
+"type": "back_reference",
+"note": "הַשָּׁמַיִם הַחֲדָשִׁים וְהָאָרֶץ הַחֲדָשָׁה",
+"to": [
+"Isa.66.22a"
+]
+}
+],
+"ambiguity": "'His promise' is not located by the text; the Isaiah links rest on the shared phrase.",
+"flag": {
+"reason": "The promise referred to is not cited explicitly; links to Isaiah rest on shared wording, unverified."
+},
+"keyTerms": [
+{
+"lemma": "καινός",
+"gloss": "new"
+},
+{
+"lemma": "ἐπάγγελμα",
+"gloss": "promise"
+},
+{
+"lemma": "προσδοκάω",
+"gloss": "await"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Pet.3.11a -> Isa.65.17: κατὰ τὸ ἐπάγγελμα αὐτοῦ",
+"link_words_not_in_target: 2Pet.3.11a -> Isa.65.17: καινοὺς",
+"link_words_not_in_target: 2Pet.3.11a -> Isa.65.17: οὐρανοὺς καὶ γῆν καινήν"
+]
+},
+{
+"id": "2Pet.3.14a",
+"ref": "2Pet.3.14",
+"end": "2Pet.3.16",
+"heb": "σπουδάσατε ἄσπιλοι καὶ ἀμώμητοι αὐτῷ εὑρεθῆναι ἐν εἰρήνῃ … ὁ ἀγαπητὸς ἡμῶν ἀδελφὸς Παῦλος κατὰ τὴν ⸂δοθεῖσαν αὐτῷ⸃ σοφίαν ἔγραψεν ὑμῖν … ἐστιν δυσνόητά τινα, ἃ οἱ ἀμαθεῖς καὶ ἀστήρικτοι στρεβλοῦσιν ὡς καὶ τὰς λοιπὰς γραφὰς",
+"gloss": "be diligent to be found by him spotless and blameless in peace … our beloved brother Paul, according to the wisdom given to him, wrote to you … there are some things hard to understand, which the unlearned and unstable twist, as also the rest of the scriptures",
+"claim": "Peter urges the readers to be found spotless and blameless and to regard the Lord's patience as salvation, as Paul, 'our beloved brother', wrote to them according to the wisdom given him, as in all his letters, in which some things are hard to understand that the unlearned and unstable distort, as they do the other scriptures, to their own destruction.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Paul",
+"ref": "2Pet.3.15",
+"note": "beloved brother; wrote according to wisdom given him; his letters contain things hard to understand"
+},
+{
+"evaluator": "Peter",
+"of": "the unlearned and unstable",
+"ref": "2Pet.3.16",
+"note": "twist Paul's letters and the other scriptures to their own destruction"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "exhortation with statement about writings",
+"criterion": "imperatives σπουδάσατε, ἡγεῖσθε with καθὼς … ἔγραψεν back-reference"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"ambiguity": "Which letter(s) of Paul to these readers are meant is not specified; τὰς λοιπὰς γραφάς places Paul's letters alongside 'the rest of the scriptures' without listing them.",
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "δυσνόητος",
+"gloss": "hard to understand"
+},
+{
+"lemma": "στρεβλόω",
+"gloss": "twist"
+}
+]
+},
+{
+"id": "2Pet.3.17a",
+"ref": "2Pet.3.17",
+"end": "2Pet.3.18",
+"heb": "φυλάσσεσθε ἵνα μὴ τῇ τῶν ἀθέσμων πλάνῃ συναπαχθέντες ἐκπέσητε τοῦ ἰδίου στηριγμοῦ … αὐξάνετε δὲ ἐν χάριτι καὶ γνώσει τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ. αὐτῷ ἡ δόξα καὶ νῦν καὶ εἰς ἡμέραν αἰῶνος",
+"gloss": "guard yourselves, so that you do not, carried away by the error of the lawless, fall from your own firmness … grow in grace and knowledge of our Lord and saviour Jesus Christ. To him be the glory both now and to the day of eternity",
+"claim": "Peter commands the readers, knowing these things beforehand, to guard themselves so as not to be carried away by the error of the lawless and fall from their firmness, and to grow in grace and knowledge of the Lord and saviour Jesus Christ, ascribing glory to him now and to the day of eternity.",
+"speaker": {
+"type": "apostle",
+"name": "Symeon Peter",
+"mediator": null
+},
+"addressee": "the recipients of the letter (those who obtained an equally honoured faith; 'beloved')",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the false teachers",
+"ref": "2Pet.3.17",
+"note": "called lawless (ἀθέσμων), in error"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "letter closing: final exhortation and doxology",
+"criterion": "imperatives with ἵνα μή clause; doxology αὐτῷ ἡ δόξα"
+},
+"setting": "Letter of Symeon Peter (2Pet.1.1), who says his death is near (2Pet.1.14) and calls this his second letter (2Pet.3.1); addressed to those who have obtained a faith of equal honour, warned of coming false teachers",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ τῇ τῶν ἀθέσμων πλάνῃ συναπαχθέντες ἐκπέσητε",
+"gloss": "so that you not, carried away by the error of the lawless, fall",
+"class": "negative_purpose",
+"who": "the readers (commanded by Peter)"
+}
+],
+"divergence": "ἀμήν carries the edition's variant siglum (omitted in some witnesses). Unverified.",
+"keyTerms": [
+{
+"lemma": "φυλάσσω",
+"gloss": "guard"
+},
+{
+"lemma": "στηριγμός",
+"gloss": "firmness"
+},
+{
+"lemma": "αὐξάνω",
+"gloss": "grow"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+]
+}
+]

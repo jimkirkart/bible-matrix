@@ -1,0 +1,2472 @@
+{
+ "applied": 3952,
+ "nochange": [
+  {
+   "op": "nochange",
+   "id": "1Chr.1.43",
+   "finding": "The English reads 'before their reigned any king' for 'there'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, 1CH 1:43); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.12.17a",
+   "finding": "whole entry typed human although the speech is introduced by רוּחַ לָבְשָׁה",
+   "reason": "The text says only that 'a spirit' (רוּחַ, without article or divine name) clothed Amasai and gives the words as Amasai's; it does not present them as divine speech, so typing them god would add what the text does not say. The entry's ambiguity field already records the point."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.14.8a",
+   "finding": "whole entry typed speaker god/YHWH although it also carries David's question and his Baal-perazim saying",
+   "reason": "The entry centres on the oracular answer of YHWH (1Chr 14:10), and the parallel entry 2Sam.5.17a and the following inquiry 1Chr.14.13a are typed god; the claim already attributes the question and the Baal-perazim saying to David. Typing is kept consistent with the neighbouring entries of the same exchange."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.9.41",
+   "finding": "ENG has \"Taharea,and Ahaz\"",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.15.19",
+   "finding": "ENG \"Ethan,were\" (missing space)",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.19.2",
+   "finding": "ENG \"'l will\" (lowercase L for I)",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.22.6a",
+   "finding": "ENG 22:6 'Then He called' capitalises He as if God",
+   "reason": "The capital stands in the JPS 1917 source edition; it is a display matter of a Hebrew Bible book, for which no settext operation is provided, and it does not affect the entry."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.22.1a",
+   "finding": "Source text: merged verses (no lines for 10.7, 10.14, 10.16, 14.10, 16.3, 18.6, 22.4, 25.2-3; 5.6-7 and 39.6-7 folded in), editorial sigla '**E**'/'**Gg**', slips '(me) I' (13.8) and a leading '.' (30.1).",
+   "reason": "Source-file defects, not entry errors; the covering entries (e.g. 1En.5.5a, 1En.13.7a, 1En.22.1a, 1En.30.1a) already disclose them in flags."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.69.12a",
+   "finding": "ORIG 69.12 has a stray control character U+0091 inside a name.",
+   "reason": "Source defect, already disclosed in the 1En.69.12a flag."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.43.1a",
+   "finding": "Charles's 44.1 is absent from ORIG; 60.5 and 60.16 have no line of their own.",
+   "reason": "Source and build gaps, not entry errors; they are now recorded in the flags of 1En.43.1a and 1En.60.6a, and correction operations do not add lines to the text."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.106.17a",
+   "finding": "The end ref 106.16 precedes the ref 106.17 numerically.",
+   "reason": "The file prints 106.17 before 106.15-106.16 (Charles's order), so the range is contiguous in the file; the entry already flags the order."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.106.8a",
+   "finding": "106.8 ends in a dangling 'And'; Charles's verse continues with Enoch's reply.",
+   "reason": "A truncation of the source or build, which correction operations cannot restore; 1En.106.8a already flags the stray 'And'. Charles's continuation is not verified here."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.91.12a",
+   "finding": "91.14 merged into 91.13 with markers; OCR slips at 90.29 'beer', 100.9 'as wrought', 103.14 'And are complained'.",
+   "reason": "No text is lost at 91.13-14, and the slips are flagged by the covering entries."
+  },
+  {
+   "op": "nochange",
+   "id": "1Esd.2.1a",
+   "finding": "ORIG OCR defects (2.1 'ῥήΒασιλεύοντος ματος', 5.21 'δύοΝειφεῖς', 5.28 porters list, 1.26 'Μετααδδοῦς').",
+   "reason": "These are faults of the source Greek, not of the entries; 1Esd.2.1a, 1Esd.5.9a, 1Esd.5.26a and 1Esd.1.26a already flag each of them, and the printed Greek is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "1Esd.5.46a",
+   "finding": "Verse label '1Esd.5.145' for 5.47.",
+   "reason": "The label is a numbering fault in the source text file, which correction operations cannot re-key; 1Esd.5.46a covers the verse and already flags the fault."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.3.10a",
+   "finding": "EX9: 1 Kgs 3:10 and 3:15 ENG \"LORD\" where the Hebrew has אֲדֹנָי.",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.4.14a",
+   "finding": "EX10: 1 Kgs 4:19 ENG adds \"over all the officers\".",
+   "reason": "The wording may be the source edition's own rendering and is in a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.8.65a",
+   "finding": "EX13: 1 Kgs 8:65 ENG \"from the entrance Hamath\" drops \"of\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.9.6a",
+   "finding": "EX14: 1 Kgs 9:7 ENG \"a by word\" for \"a byword\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.12.8a",
+   "finding": "comparative 'קָטָנִּי עָבָה מִמָּתְנֵי אָבִי' not recorded as priority ranking",
+   "reason": "The comparative 'עָבָה מִמָּתְנֵי' sets the size of a little finger against the size of loins. The governing rule excludes size contrasts from priority rankings, so the priority field correctly remains empty."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.12.21a",
+   "finding": "1Kgs.12.21 (verse): ENG reads 'be assembled' for 'he assembled'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.14.17a",
+   "finding": "Mechanical candidate 1Kgs.14.17a -> 14.12 ('וְהַנַּעַר מֵת') is acceptable; not counted",
+   "reason": "The audit itself judges the link acceptable and records no fault."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.22.5a",
+   "finding": "1Kgs.22.6 (ENG): 'LORD will deliver it' renders אֲדֹנָי",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change. The entry's gloss and claim are not affected."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.18.17a",
+   "finding": "ENG transcription slips: 18:18 'be answered', 18:29 'their was', 20:36 'heartened', 21:19 'possessions', 21:27 'softy', 22:24 'check', 20:34 punctuation",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.4.59a",
+   "finding": "OCR defects in the Greek of 4.57, 5.37, 5.40, 5.52, 5.65, 6.7, 6.31, 7.3, 8.14",
+   "reason": "These are faults of the digital source text, most already flagged by the entries and none built upon; the Greek text column is not settable here, so they are referred to the source-text layer."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.9.11a",
+   "finding": "English clause displacement at 9.12-13, 9.54-55 and 9.66-67",
+   "reason": "These are clause-boundary shifts between neighbouring verses in the English column, not errors of wording; they are referred to the display layer, as for the other versification shifts."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.11.1a",
+   "finding": "1Macc 11.2 English 'into Spain' for Greek Συρίαν",
+   "reason": "The English column appears to follow the KJV, which as far as can be determined reads 'into Spain' here (an error of the translation, not of transcription; not checked against a printed KJV); a settext may correct only to the printed edition's wording, so the line is left. Brenton's Septuagint English reads 'into Syria'. Referred to the display layer if a note is wanted."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.11.32a",
+   "finding": "OCR defects in the Greek (9.50 ἀχυράς, 10.23 στήριύμας, 11.34 θστάκαμεν, 11.39 Γρύφαων, 11.59 Ἰύρου)",
+   "reason": "Faults of the digital source text, flagged by the entries and not built upon; the Greek column is not settable here, so they are referred to the source-text layer."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.14.29a",
+   "finding": "Link to 1Macc.2.1 quotes 'Μαθαθιας' and wording not in 2.1",
+   "reason": "The note as it now stands quotes 'Ματταθίας … ἱερεὺς τῶν υἱῶν Ἰωαρείμ', which is verbatim in 2.1 ('ἀνέστη Ματταθίας Ἰωάννου τοῦ Συμεών, ἱερεὺς τῶν υἱῶν Ἰωαρείμ'), and records the spelling Ἰωαρίβ at 14.29; no change is needed."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.14.27a",
+   "finding": "English 14.26/14.27: the bronze-tablet clause of Greek 14.26 is shown under 14.27",
+   "reason": "This follows the KJV verse division; the wording is not at fault, and the clause-boundary shift is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.2.13a",
+   "finding": "EX3: 1 Sam 2:13 ENG \"in his band\" for \"hand\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.17.54a",
+   "finding": "EX11: 1 Sam 17:54 ENG lowercase \"philistine\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.17.38a",
+   "finding": "EX12: 1 Sam 17:39 ENG missing space \"go,but\".",
+   "reason": "The current English line reads \"to go, but could not\" with the space present; the slip is no longer there."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.27.1a",
+   "finding": "EX12: metaCandidate attributes \"Ikausu\" to the Ekron inscription.",
+   "reason": "The meta and metaCandidate fields are not settable through the ops format; the point is reported for the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.31.1a",
+   "finding": "EX14: 1 Sam 31:3 ENG \"an the archers\" for \"and\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.30.21a",
+   "finding": "Doubtful link 1Sam.30.21a -> Num.31.27: חצה.",
+   "reason": "The link was already removed in the major pass; no op is needed."
+  },
+  {
+   "op": "nochange",
+   "id": "1Thess.1.2",
+   "finding": "ASV verse-boundary shifts at 1:2-3, 2:6-7 and 2:11-12 relative to SBLGNT.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.3a",
+   "finding": "speaker typed god/mediator Solomon for the whole entry, though vv.3-4 are Solomon's own blessing",
+   "reason": "The entry's excerpt and most of its range (6:5-6) are YHWH's first-person words quoted by Solomon, which the governing rule types god with the human relayer as mediator; the entry's ambiguity field already records that 6:3-4 are Solomon's own blessing, and the claim attributes them to him."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.7a",
+   "finding": "speaker typed god/mediator Solomon though v.7 is Solomon's own statement",
+   "reason": "The excerpt (6:8-9) is wholly YHWH's first-person word quoted by Solomon, so the god typing with mediator Solomon stands; the point about 6:7 is now recorded in the ambiguity field."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.1.7",
+   "finding": "ENG stray comma 'did God, appear'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.2.2",
+   "finding": "ENG missing space 'therein,even'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.32",
+   "finding": "ENG 'when be shall come' for 'he'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.24.6",
+   "finding": "ENG 'and unto him' omits 'said'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.18.23",
+   "finding": "ENG 'check' for 'cheek'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.18.28",
+   "finding": "ENG 'the kind of Judah' for 'the king of Judah'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.26.9a",
+   "finding": "ENG 26.10 reads 'And be built towers' for 'he built'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.1.1a",
+   "finding": "2Esd 1.2 garbled genealogy ('the son of And he spake unto the of Borith').",
+   "reason": "Source-edition corruption, already flagged on 2Esd.1.1a; the English-only text of 2 Esdras stands in the ORIG column, which correction operations do not alter."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.2.18a",
+   "finding": "2Esd 2.18 'Esau and Jeremy' for Isaiah.",
+   "reason": "Source-edition error, already flagged and disclosed on 2Esd.2.18a."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.6.41a",
+   "finding": "ORIG slips already flagged: 6.42 'six pats', 8.35 'them is no man', 9.44 'make my, prayer', 10.20 'counselled. by me', 11.13 'stood up. and reigned', 11.36 'I head a voice'.",
+   "reason": "Source-edition slips, each already flagged on the covering entry (2Esd.6.41a, 2Esd.8.31a, 2Esd.9.43a, 2Esd.10.19a, 2Esd.11.12a, 2Esd.11.36a); the ORIG column of English-only 2 Esdras is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.16.68a",
+   "finding": "Speaker typed prophet although 16.73 has God's first person ('my chosen'), whereas 2Esd.16.40a is typed god.",
+   "reason": "16.68-72 speaks of 'the Lord' in the third person ('those that fear the Lord', 16.70-71), so the prophet's voice governs the range and only 16.73 shifts; 16.40-46 is in the first person from its opening ('O my people, hear my word'). The two cases differ, and the shift is disclosed in the ambiguity."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.12.1a",
+   "finding": "ORIG source defects: 12.2 'fill of uproar', 12.34 'the the', 14.4 'the mount of where', 15.32 'troubled bled', 13.5 missing final stop, 13.12 'Multitude' capitalised.",
+   "reason": "Source-edition slips; 12.2, 12.34, 14.4 and 15.32 are already flagged on 2Esd.12.1a, 2Esd.12.31a, 2Esd.14.3a and 2Esd.15.28a, and the missing stop at 13.5 and the capital at 13.12 do not affect the reading. The ORIG column is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.4.22a",
+   "finding": "ENG 2Kgs.4.27 'hath not told Me'; 2Kgs.12.19 'Jehoash king Judah'; 2Kgs.12.17 'it was the priests'",
+   "reason": "The English display lines belong to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entries' own fields do not repeat the slips, so no entry needs a change."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.1.13a",
+   "finding": "ENG 2Kgs.1.16 'whether thou art gone up'; 2Kgs.2.11 'assunder'",
+   "reason": "The English display lines belong to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entries' own fields do not repeat the slips, so no entry needs a change."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.18.19a",
+   "finding": "2Kgs.18.24 (ENG): 'my masters servants' missing an apostrophe",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.6.7a",
+   "finding": "metaCandidate cites the Ptolemaic Canopus decree (OGIS 56) as evidence for Seleucid monthly birthday rites",
+   "reason": "The finding is sound, but metaCandidate lies outside the settable fields, so the matrix thread must amend it."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.4.18a",
+   "finding": "Greek text of 4.19-4.20 looks truncated (lacks 'διὰ τὸ μὴ καθήκειν …' and 'ἐγένετο μὲν διὰ τὸν ἀποστείλαντα …')",
+   "reason": "A defect of the digital Greek source; the Greek column is not settable here, so it is referred to the source-text layer."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.1.19a",
+   "finding": "KJV half-verse divisions at 1.20/1.21 and 4.27/4.28 put part of the next Greek verse in the preceding English line",
+   "reason": "This follows the KJV verse division; the wording is not at fault, and the clause-boundary shift is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.7.22a",
+   "finding": "EX8: 2 Sam 7:22 ENG \"O LORD God\" for אֲדֹנָי יְהוִה.",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.24.11a",
+   "finding": "EX10: 2 Sam 24:13 ENG \"Him that sent Me\" capitalises Gad's pronoun.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.15.32a",
+   "finding": "EX8: 2 Sam 15:33 ENG \"a burden unto Me\" capitalises David's pronoun.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.22.26a",
+   "finding": "EX9: 2 Sam 22:27 ENG \"Thou dost show myself pure\" for \"Thyself\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.17.24a",
+   "finding": "EX11: 2 Sam 17:25 ENG \"Ithra the Jesraelite\" for הַיִּשְׂרְאֵלִי.",
+   "reason": "The English reading may be that of the source edition and is in a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.14.28a",
+   "finding": "EX12: 2 Sam 14:28 ENG \"the kings face\" lacks the apostrophe.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Thess.1.7",
+   "finding": "ASV places 'in flaming fire' at the end of 1:7 while SBLGNT has ἐν φλογὶ πυρός in 1:8.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.1.8a",
+   "finding": "μᾶλλον and ὡς τάχιστα in 1.8 are not recorded as rankings.",
+   "reason": "'συνέβη μᾶλλον αὐτὸν προθυμηθῆναι, ὡς τάχιστα ... παραγενέσθαι' intensifies the king's eagerness and haste and sets nothing above anything else; intensifiers are not recorded as rankings."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.6.1a",
+   "finding": "The English of 6.1 reads 'an illustrious priest' where the Greek has 'τῶν ἀπὸ τῆς χώρας Ἰουδαίων'.",
+   "reason": "The English follows a base text with a different reading and is not a digital slip; the entry follows the Greek and does not call Eleazar a priest."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.1.8a",
+   "finding": "The English of 1.9 reads 'the Greatest God' where the Greek has 'τῷ πιστῷ θεῷ'.",
+   "reason": "This is a base-text difference in the English edition, not a digital slip; the entry follows the Greek."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.7.16a",
+   "finding": "Words are missing from the Greek of 7.16 between 'ἐκ τῆς πόλεως' and 'βοῆς'.",
+   "reason": "Source defect, already flagged on 3Macc.7.16a; the printed Greek is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.7.19a",
+   "finding": "Words are lost at the join of 7.20 and 7.21.",
+   "reason": "Source defect, already flagged on 3Macc.7.19a."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.2.2a",
+   "finding": "Greek 2.1 is missing; the name Simon in the speaker field comes from outside the file.",
+   "reason": "The absence of 2.1 is disclosed and flagged on 3Macc.2.2a; the finding itself records no entry error."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.1.25a",
+   "finding": "The English of 1.26 adds 'faithlessness', which has no counterpart in the Greek list.",
+   "reason": "This is a base-text difference in Brenton's printed English, not a digital slip, and the entry builds on the Greek; the English column is corrected only to the printed edition's wording."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.16.3a",
+   "finding": "Doubtful link 4Macc.16.3a -> Dan.3.20: 'מִישָׁאֵל'",
+   "reason": "Already resolved by the major-finding pass: the note no longer quotes 'מִישָׁאֵל' and now quotes 'אַתּוּן נוּרָא', which stands in Dan 3:20 ('לְאַתּוּן נוּרָא יָקִדְתָּא'), and it states that Mishael is named at Dan 1:6-7."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.11.1a",
+   "finding": "English omissions: 11.12 omits ἄκων, 16.14 omits 'than a man', 16.24 omits 'rather to die', 13.9 reads 'Assyria' for Συρίας.",
+   "reason": "Whether these readings are in the printed English edition or arose in digitisation cannot be verified here; the English column is corrected only to the printed edition's wording, so these lines are left unverified and unchanged."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.17.7a",
+   "finding": "ORIG 17.9-17.10 shows the literal string 'U+03F2' for lunate sigma.",
+   "reason": "This is a conversion defect in the Greek display text, which correction operations on entries cannot alter; it is left for the text build to repair."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.12.1a",
+   "finding": "ORIG OCR source defects (9.15 'Γύραννε', 18.16 'Ξλον', 18.17 'Εἰζήσεται', 12.1 stray '⁷').",
+   "reason": "Source defects, flagged consistently by the entries; no entry builds on a misread word."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.2.9a",
+   "finding": "Acts.2.10-11 (ENG): the ASV puts 'both Jews and proselytes' at the end of v.10, while the SBLGNT has Ἰουδαῖοί τε καὶ προσήλυτοι in v.11.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.3.19a",
+   "finding": "Acts.3.19-20 (ENG): the ASV v.19 contains 'that so there may come seasons of refreshing', which in the SBLGNT is v.20.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.5.38a",
+   "finding": "Acts.5.39-40 (ENG): SBLGNT v.39 ends with ἐπείσθησαν δὲ αὐτῷ, but the ASV places 'And to him they agreed' at the start of v.40.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.4.27a",
+   "finding": "Acts.4.28 (ENG): 'thy council foreordained' should read 'counsel' (βουλή); probably a slip in the source digital ASV.",
+   "reason": "The settext operation is reserved for display slips in the deuterocanon, and the printed ASV cannot be checked here; the possible slip ('council' for 'counsel', rendering βουλή) is left for the matrix thread to verify against the printed edition."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.9.26a",
+   "finding": "Acts.9.28-29 (ENG): the ASV places 'preaching boldly in the name of the Lord' at the start of 9:29, whereas SBLGNT has it in 9:28.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.13.16a",
+   "finding": "Acts.13.19-20 (ENG): the ASV ends 13:19 with 'for about four hundred and fifty years', which SBLGNT has in 13:20.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.13.38a",
+   "finding": "Acts.13.38-39 (ENG): the ASV moves 'from all things, from which ye could not be justified by the law of Moses' into 13:39, whereas SBLGNT has it in 13:38.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.16.16a",
+   "finding": "16.17 θεοῦ τοῦ ὑψίστου ('Most High') is a superlative the owner's rule records as ranking, but no priority is recorded.",
+   "reason": "Under the governing rule, divine titles are not recorded as rankings unless the text itself compares; θεοῦ τοῦ ὑψίστου is a title of God in the slave girl's cry, and nothing is set beside it for comparison. The absence of a priority record is correct."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.15.15a",
+   "finding": "Acts.15.17-18 (ENG): ASV verse boundary differs; ENG 15.17 lacks 'saith the Lord, who maketh these things', which ENG 15.18 carries.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.21.4a",
+   "finding": "Acts.21.5-6 (ENG): ENG 21.5 includes 'and bade each other farewell', which ORIG places at 21.6.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.5a",
+   "finding": "The setting 'Babylon under Cyrus' is repeated in every entry though the text never states it as a place in v.1.",
+   "reason": "For the entries after 1.1 the setting is supported by 1.1 (Cyrus) and 1.3 ('τοῖς Βαβυλωνίοις'), which the audit itself calls defensible; only Bel.1.1a, which covers v.1 alone, is corrected."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.23a",
+   "finding": "Bel.1.24 ENG adds 'Wilt thou also say that this is of brass? lo, he liveth…', absent from Swete's Theodotion.",
+   "reason": "The English is the KJV's own wording, translated from a different base text; it is not a typing slip, so settext does not apply, and no entry builds on it. The difference is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.33a",
+   "finding": "Bel.1.36 ORIG breaks off mid-phrase at 'ἐν τῷ ῥοίζῳ τοῦ'.",
+   "reason": "This belongs to the source gap of Bel 37-42, already reported, and the entry flags it correctly; no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Bel.1.10a",
+   "finding": "Bel.1.3-29 OCR slips in ORIG (ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν, οἰ, ψευδόμένος, θὑραν, ὤρθρίσεν, δι ὅν, οὺ, ΙΙαράδος, ἴδεν).",
+   "reason": "These are defects of the digital source text, mostly flagged in the entries, and no entry builds on a misread word; excerpts must reproduce the file as printed."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.6.1a",
+   "finding": "metaCandidate asserts as fact that no extra-biblical 'Darius the Mede' is attested.",
+   "reason": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.3.15",
+   "finding": "The English reads 'which I have made,well' without a space.",
+   "reason": "The matrix display line reads 'which I have made, well;' with the space, as the JPS source text does (matrix/src/jps.tsv, DAN 3:15); the finding does not match the data."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.7.26",
+   "finding": "The English reads 'to be destroy unto the end' and 'his dominions'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, DAN 7:26); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.12.8",
+   "finding": "The English gives 'O my Lord' (capitalised) for אֲדֹנִי addressed to the man in linen.",
+   "reason": "The capitalisation stands in the JPS source text (matrix/src/jps.tsv, DAN 12:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.11.40a",
+   "finding": "metaCandidate states as fact, from memory, that the campaign is unattested.",
+   "reason": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.4.35a",
+   "finding": "Deut.4.35 (ENG): 'that thou mightiest know' for JPS 'mightest'.",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 4:35 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.5.12a",
+   "finding": "Deut.5.15 (ENG): 'thou was a servant' for JPS 'thou wast'.",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 5:15 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.6.10a",
+   "finding": "Deut.6.11 (ENG): 'which thou the didst not hew' (stray 'the').",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 6:11 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.12.8a",
+   "finding": "Deut.12.9 (ENG): 'LORD your God giveth thee' where ORIG has אֱלֹהֶיךָ ('thy God').",
+   "reason": "ORIG reads אֱלֹהֶיךָ (singular 'thy'), so the English 'your God' does not match it; whether the printed JPS edition reads 'thy' could not be checked here, and the settext operation is in any case restricted to the deuterocanon. Left for the matrix thread to verify at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.16.21a",
+   "finding": "Deut.16.21a: the Tel Arad meta places the standing stones 'beside its altar'.",
+   "reason": "The finding appears correct (at Arad the standing stone stood in the cella niche and the sacrificial altar in the courtyard), but the meta field cannot be changed by these operations; the wording of the Tel Arad evidence note is left for the matrix thread to correct."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.16.3a",
+   "finding": "Deut.16.4 (ENG): 'in all they borders' for 'thy borders'.",
+   "reason": "The finding is correct as to the digital English line for Deut 16:4, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.16.9a",
+   "finding": "Deut.16.11 (ENG): 'within they gates' for 'thy gates'.",
+   "reason": "The finding is correct as to the digital English line for Deut 16:11, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.17.8a",
+   "finding": "Deut.17.9 (ENG): 'thou shall come' for 'thou shalt come'.",
+   "reason": "The finding is correct as to the digital English line for Deut 17:9, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.19.1a",
+   "finding": "Deut.19.2 (ENG): 'the LORD thy GOD' with GOD in capitals.",
+   "reason": "The finding is correct as to the digital English line for Deut 19:2, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.19.15a",
+   "finding": "Deut.19.15 (ENG): 'shall a matter be establishment' for 'established', with final punctuation missing.",
+   "reason": "The finding is correct as to the digital English line for Deut 19:15, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.26.5a",
+   "finding": "Deut.26.5a: meta assigns Tiglath-pileser I (Middle Assyrian) to the Neo-Assyrian inscriptions key.",
+   "reason": "The meta field cannot be changed by these operations; the misfiled key (a Middle Assyrian king under a Neo-Assyrian key) is left for the matrix thread to correct."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.28.30a",
+   "finding": "Deut.28.33 (ENG): 'crushed away:' for JPS 'crushed alway'.",
+   "reason": "The finding is correct as to the digital English line for Deut 28:33, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.28.68a",
+   "finding": "Deut.28.68 (ENG): 'for bondmen and for bondwoman' for JPS 'bondwomen'.",
+   "reason": "The finding is correct as to the digital English line for Deut 28:68, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Eccl.1.1",
+   "finding": "The English reads 'THE WORDS OF the Koheleth' with an article.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, ECC 1:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Eccl.11.8",
+   "finding": "The English has a lower-case sentence start 'all that cometh is vanity'.",
+   "reason": "The matrix display line reads 'All that cometh is vanity.' with a capital, as the JPS source text does (matrix/src/jps.tsv, ECC 11:8); the finding does not match the data."
+  },
+  {
+   "op": "nochange",
+   "id": "EpJer.1.3a",
+   "finding": "EpJer.1.4-1.5, 1.25-1.26, 1.46-1.47, 1.53-1.54, 1.55-1.56 (ENG): clauses of one Greek verse are shown with the neighbouring English line.",
+   "reason": "The English column follows the verse division of the KJV (Baruch 6), which places these clauses at the neighbouring verse; this is not a typing slip, so settext (confined to printed wording) does not apply, and the entries render the Greek. The clause placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "EpJer.1.33a",
+   "finding": "Pervasive OCR defects in the Swete text (e.g. 'ἁχόησομένους' 1.0, 'Μνθρωπον τυφλὸυ' 1.36, 'ζώστε' 1.58, 'χ ό τε' 1.62, 'φελῆσαι' 1.67).",
+   "reason": "These are defects of the digital source text, flagged by the entries and built upon by none; excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Esth.2.12",
+   "finding": "The English reads 'six month with sweet odours' for 'months'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 2:12); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Esth.8.15",
+   "finding": "The English reads 'a rob of fine linen' for 'robe'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 8:15); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.6.13",
+   "finding": "ORIG 6.13 contains verse 14; no separate 6.14 line.",
+   "reason": "A defect of the source numbering; the finding records that the entry flags it, and no entry misstates the text."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.4.1a1",
+   "finding": "Verse label fault for 4.11a.",
+   "reason": "A defect of the source labelling; the finding records that the entry notes it, and no entry misstates the text."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.4.19a",
+   "finding": "Printed editions may continue ἔθηκαν τὰς χεῖρας αὐτῶν with words the OCR text lacks.",
+   "reason": "The auditor marks this low-confidence and unverified; it cannot be checked against the printed edition here, so nothing is supplied. The claim of EsthGk.4.19aa is corrected to follow the printed text, and the entry's flag already records the uncertainty."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.1.9a",
+   "finding": "Exod.1.9a: priority.kind 'ranking' assigned to the king's size comparison רַב וְעָצוּם מִמֶּנּוּ, which compares number and strength, not importance or precedence.",
+   "reason": "רַב וְעָצוּם מִמֶּנּוּ is explicit comparative wording ('more numerous and mightier than we') that sets one people over another in number and strength; the governing rules record a ranking wherever the text uses comparative wording of this kind, so the entry stands."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.5.6a",
+   "finding": "Exod.5.6a meta item is named 'Papyrus Anastasi VI ... (Shasu of Edom)' while its note relies on other documents.",
+   "reason": "The finding is correct: the item's note rests on the Louvre leather roll E 3226 and Papyrus Anastasi IV and states that Anastasi VI does not treat bricks. The meta field lies outside the fields these operations may set, so the matrix thread must rename the item to the documents its note actually cites."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.6.2a",
+   "finding": "Exod.6.3 (verse): ENG shows 'by My name \"LORD\"' where JPS 1917 is believed to print YHWH; low confidence, from memory.",
+   "reason": "Already resolved: the displayed English of Exod 6:3 now prints יהוה, with the printed footnote."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.6.20a",
+   "finding": "Exod.6.20a -> Lev.18.12: דודתו",
+   "reason": "Already resolved: the link to Lev 18:12 was removed in the major-finding pass, because the passages share no wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.7.10a",
+   "finding": "Exod.7.10a: meta labels Papyrus Westcar 'corroborates' though it only attests Egyptian court-magic tales in general, not this episode",
+   "reason": "The finding is correct: Papyrus Westcar attests Egyptian tales of court magic in general, not this episode, so 'corroborates' overstates it. The meta field lies outside the fields these operations may set, so the matrix thread must weaken the item's relation."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.12.37a",
+   "finding": "Exod.12.37a: meta equates Succoth with Tjeku as basis 'direct', uncertain:false; the identification is a scholarly inference",
+   "reason": "The finding is correct: the item's own note says Tjeku is 'generally equated' with Succoth, which is a scholarly inference, yet its basis is 'direct' and uncertain false. The meta field lies outside the fields these operations may set, so the matrix thread must set basis 'inference' and uncertain true."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.7.17a",
+   "finding": "(systemic) messenger-formula entries (e.g. 7.17a, 7.26a, 9.13a, 10.3a, 11.4a) set speaker.mediator null and put the mediator only in addressee, contrary to the schema",
+   "reason": "Applied to every messenger-formula entry of the unit addressed to Pharaoh through Moses or through Moses and Aaron: 7.17a, 7.26a, 8.16a, 8.18a, 8.18b, 9.1a, 9.13a, 9.15a, 9.16a, 9.16b, 9.17a, 10.3a, 11.4a and 11.7a now carry the mediator. Instructions addressed to Moses and Aaron themselves (12.1a-12.18a) are YHWH's direct speech to them and keep mediator null."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.16.27a",
+   "finding": "Exod.16.29 (ENG): English line reads 'on the seventh clay' for 'day' (changed word in the English column).",
+   "reason": "The displayed English of Exod 16:29 still reads 'on the seventh clay'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'on the seventh day'."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.35.2a",
+   "finding": "Exod.35.2a: שַׁבַּת שַׁבָּתוֹן (a formal gradation the brief names as its example) has no priority entry, whereas קֹדֶשׁ קָדָשִׁים in Exod.40.9a is recorded; inconsistent treatment.",
+   "reason": "Under the governing rules a ranking requires comparative or superlative wording or an explicit setting of one thing over another, and intensifiers are excluded; שַׁבַּת שַׁבָּתוֹן intensifies the sabbath and compares it with nothing. קֹדֶשׁ קָדָשִׁים in 40.9a is retained as a superlative construct of the 'X of Xs' type, which שַׁבַּת שַׁבָּתוֹן is not, so the two entries are treated consistently with the rule."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.20.13a",
+   "finding": "The phrase 'צְבִי הִיא לְכָל־הָאֲרָצוֹת' (20:15) gets no priority here, while Ezek.20.5a records it as a ranking.",
+   "reason": "The phrase carries no explicit comparative or superlative wording, so the absence of a priority here is correct; the inconsistency is resolved by removing the priority from Ezek.20.5a."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.21.13a",
+   "finding": "The English line of Ezek 21:14 reads 'Thus saith the LORD' where the Hebrew has 'כֹּה אָמַר אֲדֹנָי'.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.25.12a",
+   "finding": "The English line of Ezek 25:14 has 'my vengeance' with a lowercase divine pronoun.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.31.18a",
+   "finding": "'אֶל־מִי דָמִיתָ' gets no priority, while the incomparability wording in Ezek.27.28a and Ezek.31.3a is recorded as ranking.",
+   "reason": "A rhetorical question carries no explicit comparative or superlative wording, so its absence here is correct; Ezek.27.28a is corrected instead, and Ezek.31.3a keeps its ranking because 'גָּבְהָא קֹמָתוֹ מִכֹּל עֲצֵי הַשָּׂדֶה' has an explicit comparative."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.37.15a",
+   "finding": "The English line of Ezek 37:19 reads 'say into them' for 'דַּבֵּר אֲלֵהֶם'.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.40.44a",
+   "finding": "Ezek.40.44 (verse, ENG): the English reads 'chambers for the guard' for לִשְׁכוֹת שָׁרִים ('singers').",
+   "reason": "The entry's own gloss correctly renders 'chambers of singers'; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the wording of the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.5.11a",
+   "finding": "metaCandidate says the Babylonian Chronicle covers 586 BC, but the surviving chronicle breaks off before then.",
+   "reason": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread to be corrected or marked unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.6.3a",
+   "finding": "Doubtful link Ezra.6.3a -> 1Kgs.6.2 quoting 'שְׁלֹשָׁה טוּרֵי גָזִית וְטוּר כְּרֻתֹת'.",
+   "reason": "The link has already been removed by the major-finding correction recorded on the entry; no further change is needed."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.10.3",
+   "finding": "The English 'the counsel of the LORD' renders אֲדֹנָי with the form used for YHWH.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 10:3); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.5.4",
+   "finding": "The English line has a missing space and an inserted gloss ('manner,wrote they').",
+   "reason": "The matrix line has the space ('manner, wrote they'), so that part of the finding is mistaken; the words 'wrote they' stand in the JPS source text (matrix/src/jps.tsv, EZR 5:4), and settext is confined to deuterocanonical typing slips, so the line is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.8.27",
+   "finding": "The English reads 'bowels of gold' for 'bowls'.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 8:27); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Gal.2.19a",
+   "finding": "Gal.2.19/2.20 (ENG): ENG 2.20 begins with 'I have been crucified with Christ', which ORIG places at the end of 2.19.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.6.14a",
+   "finding": "Gilgamesh meta note says the boat has 'seven decks'; the tablet gives six decks dividing it into seven levels.",
+   "reason": "The finding is correct: Gilgamesh XI.61-62 reads that the boat was given six decks, dividing it into seven levels. The meta field lies outside the fields these operations may set, so the matrix thread must amend the note to read 'six decks, dividing it into seven levels' in place of 'seven decks'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.7.17a",
+   "finding": "Meta note gives the Gilgamesh flood as 'seven days' where 7.10a correctly says six days and seven nights.",
+   "reason": "The finding is correct: Gilgamesh XI.128 gives the storm six days and seven nights, and it ceases on the seventh day. The meta field lies outside the fields these operations may set, so the matrix thread must amend the note's 'seven days' to 'six days and seven nights'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.9.12a",
+   "finding": "Gilgamesh lapis-necklace meta is marked relation 'corroborates' although its own note calls the comparison inferential and disputed.",
+   "reason": "The finding is correct in substance: the item's own note and its basis 'inference' and uncertain true do not support 'corroborates'. The meta field lies outside the fields these operations may set, so the matrix thread must change this item's relation to 'silent' (or the weaker relation the schema provides)."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.9.24a",
+   "finding": "עֶבֶד עֲבָדִים is a superlative construct of the 'holy of holies' type, which the brief classes as 'gradation', not 'ranking'.",
+   "reason": "Under the governing rules a ranking is recorded where the text uses superlative wording or explicitly sets one thing over another; עֶבֶד עֲבָדִים יִהְיֶה לְאֶחָיו is a superlative construct that expressly sets Kena'an beneath his brothers, so the ranking stands."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.12.11a",
+   "finding": "Gen.16.14 ENG has a stray opening quote mark ('Beer-lahai-roi).",
+   "reason": "The stray quotation mark is confirmed in the displayed English of Gen 16:14. The settext operation is confined to the deuterocanon, so the matrix thread must remove the mark from the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.17.9a",
+   "finding": "Gen.17.9a: the meta note says Herodotus 2.37 records Egyptian priestly circumcision; 2.37 states circumcision of Egyptians in general (for cleanliness).",
+   "reason": "The finding is correct: Herodotus 2.37 reports that the Egyptians circumcise themselves for cleanliness, without restricting the practice to priests. The meta field lies outside the fields these operations may set, so the matrix thread must change 'and 2.37 notes Egyptian priestly circumcision' to 'and 2.37 notes Egyptian circumcision for cleanliness'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.19.23a",
+   "finding": "Gen.19.25 (verse): ENG reads 'and He overthrow those cities' (JPS: 'overthrew').",
+   "reason": "The displayed English of Gen 19:25 still reads 'He overthrow', where JPS 1917 reads 'He overthrew'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.25.29a",
+   "finding": "Gen.25.31 (verse): ENG reads 'thy birth right' (JPS: 'birthright').",
+   "reason": "Already resolved: the displayed English of Gen 25:31 now reads 'thy birthright'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.17.19a",
+   "finding": "Gen.17.19 (verse): ENG opens with a doubled quotation mark (\"And God said: ''Nay\").",
+   "reason": "Already resolved: the displayed English of Gen 17:19 now opens with a single quotation mark ('Nay, but Sarah …')."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.29.31a",
+   "finding": "Gen.29.35 (verse): ENG carries a stray footnote fragment 'Therefore she called his name Judah;Heb. and she left off bearing.'",
+   "reason": "The displayed English of Gen 29:35 still carries the footnote fragment 'Judah;Heb.' The settext operation is confined to the deuterocanon, so the matrix thread must remove the fragment from the Torah English display so that it reads 'Therefore she called his name Judah; and she left off bearing.'"
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.36.9a",
+   "finding": "Gen.36.9 (verse, ENG): 'the father of a the Edomites': a stray footnote letter 'a' remains in the displayed JPS text.",
+   "reason": "The displayed English of Gen 36:9 still reads 'the father of a the Edomites'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray footnote letter from the Torah English display ('the father of the Edomites')."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.42.1a",
+   "finding": "Gen.42.5 (verse, ENG): 'the land of Caanan' is misspelled; JPS reads 'Canaan'.",
+   "reason": "The displayed English of Gen 42:5 still reads 'Caanan'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'Canaan'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.41.17a",
+   "finding": "Gen.41.17a: 'לֹא־רָאִיתִי כָהֵנָּה … לָרֹעַ' is recorded as a ranking. It is an expression of extreme degree, not a ranking of importance.",
+   "reason": "The text compares the lean cows with every cow in the land of Egypt (לֹא־רָאִיתִי כָהֵנָּה בְּכָל־אֶרֶץ מִצְרַיִם לָרֹעַ), an explicit comparison that sets them below all others; under the governing rule a comparative of this kind is a ranking, unlike a bare intensifier, so the entry stands."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.49.8a",
+   "finding": "Gen.49.8a: meta marks the Tel Dan stele as 'corroborates' with uncertain:false although basis is inference and the note admits the prediction is not addressed; priority treats bowing as an explicit ranking.",
+   "reason": "The meta part of the finding is correct: the item's basis is 'inference' and its note admits that the poem's predictions are not addressed, yet it is marked uncertain false with relation 'corroborates'. The meta field lies outside the fields these operations may set, so the matrix thread must set uncertain to true and weaken the relation. The priority part is corrected by the accompanying set operation."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.49.29a",
+   "finding": "Gen.49.29 (verse): ENG reads 'And be charged them' (typo for 'he charged').",
+   "reason": "The displayed English of Gen 49:29 still reads 'And be charged them'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'And he charged them'."
+  },
+  {
+   "op": "nochange",
+   "id": "Hab.3.18a",
+   "finding": "Hab.3.19 (ENG): JPS 1917 prints 'GOD, the Lord'; the displayed line reads 'God, the Lord'.",
+   "reason": "The entry's own fields are unaffected (the excerpt keeps יְהוִהּ אֲדֹנָי and the gloss reads 'YHWH the Lord'); the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Hag.2.14a",
+   "finding": "Hag.2.14 (ENG): 'before me' is lower-case where JPS 1917 capitalises divine pronouns.",
+   "reason": "The entry's own fields are unaffected; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Heb.7.20a",
+   "finding": "Speaker typed 'apostle' while Heb.5.5a, citing the same Ps 110:4, is typed 'god'.",
+   "reason": "Heb.7.20a is the author's argument about the oath, in which the citation is embedded, and it matches its neighbouring entry Heb.7.15a, which cites the same verse within the author's argument and is typed 'apostle'; Heb.5.5a by contrast consists chiefly of the quoted divine address. The claim attributes the oath to the Lord correctly."
+  },
+  {
+   "op": "nochange",
+   "id": "Heb.7.20",
+   "finding": "ASV verse-boundary shift at 7:20-21.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.3.13a",
+   "finding": "speaker typed god for 3.13-14a, which is the prophet's third-person narration",
+   "reason": "The entry's substance is the divine charge of 3:14b-15, closed by 'נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת'; the type god with Isaiah as mediator already records the prophet who frames and relays it, and the claim now names the frame. Re-typing the whole entry as prophet would misstate the larger part."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.12.1a",
+   "finding": "Isa.12.1 ENG reads 'though Thou was angry'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.22.15a",
+   "finding": "Isa.22.18 (ENG): 'thou shame of the lord's house' for 'thy lord's house'",
+   "reason": "The English display line of a non-deuterocanonical book cannot be corrected by an ops file, since display corrections are confined to the deuterocanon. The entry's own fields do not repeat the wording. Because the build may have altered a word here, the line is reported for checking against the JPS 1917 source by the text maintainers."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.44.26a",
+   "finding": "metaCandidate cites 'Ezra 1 decree tradition', which is biblical text rather than external evidence",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.47.8a",
+   "finding": "Isa.47.11 (ENG) reads 'Yet shall evil came upon thee'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.50.4a",
+   "finding": "Isa.50.6 (ENG) reads 'my checks' for 'my cheeks'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.59.18a",
+   "finding": "speaker typed god for a range whose first two verses the entry itself assigns to the prophetic voice",
+   "reason": "The range joins two verses of prophetic announcement to two verses marked 'נְאֻם יְהוָה' and 'אָמַר יְהוָה'; one speaker type must stand for the entry, and its ambiguity field already states that 59:18-19 is the prophetic voice."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.2.23",
+   "finding": "ENG 'children of Israel' where the Greek has υἱοὺς Ἰσμαήλ.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.7.14",
+   "finding": "ENG 'consumed with fire' where the Greek has τακήσονται ἐν τῷ λιμῷ.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.6.9",
+   "finding": "ENG 'that they shall be taken' renders the opposite of ὅτι οὐ λημφθήσονται.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.6.2",
+   "finding": "ENG verse division offset at 6.2-6.3.",
+   "reason": "The finding concerns the versification of the English display, not an entry; no entry misstates the text, and display versification is outside the correction ops."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.1.7",
+   "finding": "ORIG text lost to OCR at 1.7, 1.16 and 6.4.",
+   "reason": "These are defects of the source text; the finding itself records that the entries flag them, and supplying the missing Greek from memory would be invented data."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.9.7",
+   "finding": "ENG 9.7 ends with 'the Lord is thy name', which renders the opening of Greek 9.8.",
+   "reason": "The finding concerns the versification of the English display, not an entry; no entry misstates the text, and the English wording itself is not a digital typo."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.9.19",
+   "finding": "Source numbers the last verse of ch. 9 as 9.19 with no English shown.",
+   "reason": "This is a numbering defect of the source text; the finding records that Jdt.9.19a flags it, and no English can be supplied without inventing data."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.11.1",
+   "finding": "ENG 11.1 has content absent from the OCR-damaged Greek.",
+   "reason": "The Greek is lost to OCR in the source; the finding records that the entry flags it, and supplying the Greek from memory would be invented data."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.16.1a",
+   "finding": "Exod 15:3 link typed 'callback' here but 'quotation' at Jdt.9.7a.",
+   "reason": "Jdt.16.1a's typing ('callback') is correct for an unmarked use; the inconsistency is resolved by retyping the Jdt.9.7a link to 'callback'."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.3.6a",
+   "finding": "Jer.3.7 (ENG) 'she will return unto me' has a lowercase divine pronoun",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.5.18a",
+   "finding": "Jer.5.19 (ENG) 'then shalt Thou say unto them' capitalises a pronoun addressed to the prophet",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.1.13a",
+   "finding": "Jer.1.16 (ENG) 'they have forsaken me' has a lowercase divine pronoun",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.5.14a",
+   "finding": "Jer.5.17 (ENG) 'wherein thou trusteth' for 'trustest'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.15.1a",
+   "finding": "Jer.15.2 (ENG) reads 'then thou shall tell them' for 'thou shalt'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.21.1a",
+   "finding": "metaCandidate cites the Babylonian Chronicle for 588-586, a period the extant chronicle does not cover",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.25.34a",
+   "finding": "speaker typed god for 25.34-38, in which YHWH is referred to in the third person, while 30.23-24 is typed prophet",
+   "reason": "25:34-38 continues the oracle that YHWH commands Jeremiah to prophesy from 25:30 ('וְאַתָּה תִּנָּבֵא אֲלֵיהֶם'), so relayed divine speech takes the god type with the prophet as mediator; the entry's ambiguity already discloses the third-person reference, and the inconsistency is removed by retyping Jer.30.23a instead."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.23.30a",
+   "finding": "Jer.23.31 (ENG) reads 'that use there tongues' for 'their tongues'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.32.9a",
+   "finding": "Jer.32.12 (ENG) reads 'Hanamel mine uncle 's son' where the Hebrew has 'חֲנַמְאֵל דֹּדִי'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.38.1a",
+   "finding": "metaCandidate names a Gemaryahu bulla, but no Gemariah appears in 38.1-3",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.44.19a",
+   "finding": "link to Num.30.7 quotes 'נְדָרֵינוּ' (doubtful link)",
+   "reason": "The entry no longer carries a link to Num 30:7, so no link op can apply; the quoted 'נְדָרֵינוּ' stands in neither Jer 44:19 nor Num 30:7, which has 'וּנְדָרֶיהָ', and the link should not be restored."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.3.20",
+   "finding": "The English begins 'Wherewith is light given' where JPS 1917 reads 'Wherefore'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, JOB 3:20); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.21.6",
+   "finding": "The English reads 'hath taketh hold' for JPS 'hath taken hold'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, JOB 21:6); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.42.10a",
+   "finding": "metaCandidate 'patriarchal-era exchange' imports a dating the text does not give.",
+   "reason": "The finding is correct, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread for removal of the phrase 'patriarchal-era exchange'."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.37.11",
+   "finding": "The English reads 'moister' for 'moisture'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, JOB 37:11); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Joel.2.15a",
+   "finding": "Joel.2.17 (verse): the ENG line reads 'Spare thy people, O LORD' with a lower-case divine pronoun.",
+   "reason": "The entry's own fields are unaffected; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the capitalisation in the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "John.19.13a",
+   "finding": "John.19.16-17 and John.19.24-25 (verse lines): ENG follows ASV verse division, so 'They took Jesus therefore' appears under 19.17 although ORIG 19.16 holds Παρέλαβον οὖν τὸν Ἰησοῦν.",
+   "reason": "The English column follows the ASV's verse division, which places the clause at 19:17; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "John.19.23a",
+   "finding": "John.19.24-25 (verse lines): 'These things therefore the soldiers did' appears under 19.25 although ORIG 19.24 ends Οἱ μὲν οὖν στρατιῶται ταῦτα ἐποίησαν.",
+   "reason": "The English column follows the ASV's verse division, which places the sentence at 19:25; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Jonah.3.5a",
+   "finding": "Jonah.3.5a: heb excerpt ends mid-clause at וְלֹא while the gloss continues.",
+   "reason": "The heb field is not among the fields a correction op may set; the excerpt is verbatim and the gloss renders the full clause of 3.9 correctly. The truncation is referred to the matrix thread, which may extend the excerpt to וְלֹא נֹאבֵד."
+  },
+  {
+   "op": "nochange",
+   "id": "Josh.1.12a",
+   "finding": "EX0: Josh 1:13 ENG stray comma \"commanded, you, saying\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.15.33a",
+   "finding": "The angel is typed other_being here but narrator from Jub.10.1a onward.",
+   "reason": "15.33-34 is the angel's direct address to Moses ('I announce unto thee'), not narrative report; direct address is typed other_being, while the narrative entries of this unit are now typed narrator."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.12.1a",
+   "finding": "Doubtful link Jub.12.1a -> Jer.10.5: 'לֹא יוּכְלוּ'.",
+   "reason": "Already resolved by the major-finding pass: the note now quotes 'נָשׂוֹא יִנָּשׂוּא כִּי לֹא יִצְעָדוּ … וְגַם־הֵיטֵיב אֵין אוֹתָם', all of which stands in Jer 10:5."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.9.2a",
+   "finding": "ORIG 9.2 reads 'the first portion came forth for Ham' in Shem's division; source slips at 8.16, 9.1, 9.2, 14.17, 15.7.",
+   "reason": "Source-text defects; the entries flag 9.2 (Ham for Elam, unverified against the printed Charles), 8.16, 9.1 and 14.17, and the ORIG column is not altered by correction operations. 9.2 'approachcs' and 15.7 'buut' do not affect the reading."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.19.16a",
+   "finding": "Source defects: 19.24 'Noab', 23.11 'old age Land all their know- ledge', 24.12 'Gelar', 24.26 'Or his host', 26.11 'rainment', 28.19 'Napthali'.",
+   "reason": "Slips of the digital Charles text, mostly flagged by the covering entries; the ORIG column is not altered by correction operations, and none of the slips changes what an entry states."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.31.1a",
+   "finding": "Source slips: 31.1 'that arc among you', 36.23 'Jacob,and', 32.5 'drink- offerings'.",
+   "reason": "Slips of the digital Charles text; 31.1 is flagged on Jub.31.1a and the others do not affect the reading. The ORIG column is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.1.30a",
+   "finding": "EX9: Judg 1:30 ENG stray colon \"nor the: inhabitants\".",
+   "reason": "The current English line reads \"nor the inhabitants of Nahalol\" with no colon; the slip is no longer present."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.3.24a",
+   "finding": "EX10: Judg 3:24 ENG stray comma \"and they, said\".",
+   "reason": "The current English line reads \"and they said\" with no comma; the slip is no longer present."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.7.12a",
+   "finding": "EX0: Judg 7:13 ENG \"unto his follow\" for \"fellow\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.7.22a",
+   "finding": "EX1: Judg 7:22 ENG stray \"a\" in \"sword a against his fellow\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.20.26a",
+   "finding": "EX6: metaCandidate names no external evidence.",
+   "reason": "The meta and metaCandidate fields are not settable through the ops format; the point is reported for the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.13.8a",
+   "finding": "EX10: Judg 13:8 ENG \"Oh, LORD\" for בִּי אֲדוֹנָי (Adonai).",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.20.3a",
+   "finding": "EX11: Judg 20:7 ENG \"advice and council\" for \"counsel\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Lam.3.30",
+   "finding": "The English 'him that smiteth him let him be filled' lacks a comma.",
+   "reason": "The wording stands as in the JPS source text (matrix/src/jps.tsv, LAM 3:30); settext is confined to deuterocanonical typing slips, so the punctuation is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.4.3a",
+   "finding": "Lev.4.9 ENG: 'by kidneys', where JPS 1917 has 'by the kidneys' (an article other than before LORD is dropped).",
+   "reason": "The displayed English of Lev 4:9 still reads 'take away by kidneys'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the article ('by the kidneys') in the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.11.24a",
+   "finding": "Lev.11.26 ENG: 'every one that to toucheth them' has a stray 'to'.",
+   "reason": "The displayed English of Lev 11:26 still reads 'every one that to toucheth them'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray 'to' from the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.11.1a",
+   "finding": "Lev.11.6 ENG: the final full stop is missing.",
+   "reason": "Already resolved: the displayed English of Lev 11:6 now ends with a full stop."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.18.7a",
+   "finding": "Lev.18.14 (ENG): 'thy fathers brother' is missing its apostrophe; a typo in the English column.",
+   "reason": "The displayed English of Lev 18:14 still reads 'thy fathers brother'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the apostrophe ('thy father's brother') in the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.18.7a",
+   "finding": "Lev.18.15 (ENG): 'thy son' wife' drops the s of son's; a typo in the English column.",
+   "reason": "The displayed English of Lev 18:15 still reads 'thy son' wife'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'thy son's wife'."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.19.3a",
+   "finding": "Unit-wide (criterion 7): some claims record the closing self-identification 'I am YHWH' (18.6a, 18.21a, 18.29a, 19.35a, 20.7a) and others leave it out (19.3a, 19.4a, 19.9a, 19.13a, 19.15a, 19.17a, 19.30a, 19.32a, 19.37a), although the formula is in every heb excerpt.",
+   "reason": "Applied: the claims of 19.3a, 19.4a, 19.9a, 19.13a, 19.15a, 19.17a, 19.30a, 19.32a and 19.37a now record the closing self-identification, as the claims of 18.6a, 18.21a, 18.29a, 19.35a and 20.7a do."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.23.1a",
+   "finding": "Lev.23.1a: 'שַׁבַּת שַׁבָּתוֹן' (23.3) not recorded in priority although the brief names 'sabbath of sabbaths' as a gradation example, while 'קֹדֶשׁ קָדָשִׁים' is recorded elsewhere in the unit (inconsistent).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.23.26a",
+   "finding": "Lev.23.26a: same omission of priority for 'שַׁבַּת שַׁבָּתוֹן' (23.32).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.25.1a",
+   "finding": "Lev.25.1a: same omission of priority for 'שַׁבַּת שַׁבָּתוֹן' (25.4).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.25.44a",
+   "finding": "Lev.25.44a: meta says LH §280-281 let foreign-born slaves 'be kept'; §281 actually has the original owner redeem them by repaying the merchant's price; imprecise but relation unaffected.",
+   "reason": "The finding is correct: LH §281 provides for redemption of foreign-born slaves at the merchant's price rather than their being kept. The meta field is not settable by these operations, so the matrix thread must correct the Hammurabi description; the entry's relations are unaffected."
+  },
+  {
+   "op": "nochange",
+   "id": "Luke.6.17a",
+   "finding": "English 6.17 carries words that stand in Greek 6.18",
+   "reason": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Luke.7.18a",
+   "finding": "English 7.18/7.19 boundary differs from the SBLGNT",
+   "reason": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Mark.3.19-3.20",
+   "finding": "ENG line for 3.19 ends with 'And he cometh into a house.', the opening of SBL 3.20",
+   "reason": "The ASV 1901 divides Mark 3:19-20 differently from the SBLGNT; this is the known base-text and versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Mark.12.15",
+   "finding": "ASV line opens with 'Shall we give, or shall we not give?', which the SBLGNT places at the end of 12.14",
+   "reason": "This is the known versification difference between the ASV 1901 and the SBLGNT, not an entry error; no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Neh.3.1a",
+   "finding": "metaCandidate says the Elephantine papyri name Johanan as grandson of Eliashib.",
+   "reason": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread, since the descent from Eliashib comes from Neh 12, not from the papyri."
+  },
+  {
+   "op": "nochange",
+   "id": "Neh.9.18",
+   "finding": "The English lacks a closing quotation mark after the calf speech.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, NEH 9:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.3.39a",
+   "finding": "Num.3.39a: heb excerpt drops the puncta extraordinaria present in ORIG (וְׄאַׄהֲׄרֹׄןׄ), so it is not verbatim, although the divergence field itself discusses those dots.",
+   "reason": "The finding is correct: the source (WLC as held in the text file) marks וְׄאַׄהֲׄרֹׄןׄ with puncta extraordinaria, which the heb excerpt omits. The heb field is not settable by these operations, so the matrix thread must restore the dots in the excerpt."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.1.1a",
+   "finding": "Num.1.1 (ENG): JPS line reads 'after the were come out' for 'after they were come out' (changed word; compare Num.9.1 ENG 'after they were come out').",
+   "reason": "The displayed English of Num 1:1 still reads 'after the were come out'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'after they were come out'."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.7.18a",
+   "finding": "Num.7.59 (ENG): 'five he-lamb of the first year' where every parallel verse reads 'he-lambs' (possible transcription slip; low confidence whether the source edition has it).",
+   "reason": "The displayed English of Num 7:59 reads 'five he-lamb'; every parallel verse reads 'he-lambs'. Whether the source edition has the singular is unverified; the matrix thread should check the edition before correcting the Torah English display, since settext is confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.16.20a",
+   "finding": "Num.16.20a: heb has וַאֲכַלֶּה (hataf patah) where ORIG 16.21 has וַאַכַלֶּה; excerpt not verbatim (vocalisation only).",
+   "reason": "The finding is correct: the WLC (Leningrad) reads וַאַכַלֶּה with patah in 16:21, while the excerpt has hataf patah. The heb field is not settable by these operations, so the matrix thread must restore the source vocalisation."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.16.4a",
+   "finding": "Num.16.6 (verse): ENG reads 'censors' for censers; possibly a slip in the source edition.",
+   "reason": "The displayed English of Num 16:6 reads 'censors' for 'censers'; whether the source edition has the slip is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.16.28a",
+   "finding": "Num.16.29 (verse): ENG 'LORD hath not sent Me' capitalises Moses' own 'me' as a divine pronoun; possibly a slip in the source edition.",
+   "reason": "The displayed English of Num 16:29 capitalises 'Me' in Moses' own words; whether the source edition has this is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display to 'me'."
+  },
+  {
+   "op": "nochange",
+   "id": "Num.26.28a",
+   "finding": "Num.26.34 (ENG): the JPS line ends with a stray closing quotation mark.",
+   "reason": "The English line for Num 26:34 in the current matrix text reads \"...fifty and two thousand and seven hundred.\" with no stray quotation mark, so the slip is already absent; no entry field is affected."
+  },
+  {
+   "op": "nochange",
+   "id": "Phil.2.7",
+   "finding": "Verse-boundary difference between SBLGNT 2:7 and the ASV display line of 2:8.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "PrAzar.3.42a",
+   "finding": "PrAzar.3.43/3.44 ENG: 'let all them that do thy servants hurt be ashamed' (Greek 3.44a) appears under 3.43.",
+   "reason": "The English follows the KJV's verse division of the Song of the Three, which places the clause in its v. 20; this is not a typing slip, so settext does not apply, and the entries render the Greek. The placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.3.18",
+   "finding": "The English reads 'every one that holdest her fast' for 'holdeth'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 3:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.6.8",
+   "finding": "The English reads 'and gatherest her food' for 'gathereth'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 6:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.16.4",
+   "finding": "The English reads 'every things' for 'every thing'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 16:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.17.4",
+   "finding": "The English reads 'A evil-doer' for 'An evil-doer'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 17:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.17.11",
+   "finding": "The English reads 'An rebellious man' for 'A rebellious man'.",
+   "reason": "The matrix display line reads 'An rebellious man' while the JPS source text (matrix/src/jps.tsv, PRO 17:11) reads 'A rebellious man', so the slip arises in the build, not the source; settext is confined to the deuterocanonical books, so it is referred to the display layer for correction there."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.18.1",
+   "finding": "The English reads 'snarlest' for 'snarleth'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 18:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.30.18a",
+   "finding": "נִפְלְאוּ מִמֶּנִּי ('too wonderful for me') is treated as a ranking although nothing is compared.",
+   "reason": "נִפְלְאוּ מִמֶּנִּי is comparative מִן of excess ('beyond me'), the comparative wording the ranking rule admits; it is recorded the same way at Ps.139.1b (פלאיה דַעַת מִמֶּנִּי) and Job.42.1a (נִפְלָאוֹת מִמֶּנִּי)."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.26.17a",
+   "finding": "Unit-wide: empty evaluations on many sayings that plainly evaluate the fool, the sluggard or the wicked.",
+   "reason": "The finding names no entry, and the sentence sayings of Prov 25-29 describe outcomes rather than issue a verdict by a named evaluator in most cases; entries were corrected here only where an example named them. A systematic review of evaluations in this unit would add data no example itemises, so it is left for a separate pass."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.7.18a",
+   "finding": "Ps.7.18a: עֶלְיוֹן 'Most High' recorded with no priority.",
+   "reason": "The binding rule excludes divine titles from rankings unless the text compares; עֶלְיוֹן is used here as a title with no comparative wording, so no priority is recorded. The audit's appeal to a project decision on superlatives is superseded by the rule in the correction brief."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.9.2a",
+   "finding": "Ps.9.2a: עֶלְיוֹן (v.3) 'Most High' has no priority entry.",
+   "reason": "The binding rule excludes divine titles from rankings unless the text compares; עֶלְיוֹן is used here as a title with no comparative wording, so no priority is recorded. The audit's appeal to a project decision on superlatives is superseded by the rule in the correction brief."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.8.7a",
+   "finding": "Ps.8.7 (ENG): 'under His feet' is capitalised, making God the referent, while רַגְלָיו refers to man.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.9.10a",
+   "finding": "Ps.9.11 (ENG): the divine pronoun is lowercase ('for thou, LORD').",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.11.1a",
+   "finding": "Ps.11.1 and Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.14.1a",
+   "finding": "Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.25.8a",
+   "finding": "Ps.25.9 (verse): the English line reads 'He guideth The humble in justice', with a stray capital 'The'.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.37.23a",
+   "finding": "Ps.37.23 (ENG): 'He delighted in his way' renders an imperfect (יֶחְפָּץ).",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the audit's own mechanical check found no deviation from the digital JPS; the JPS 1917 print could not be checked here, so the line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.41.14a",
+   "finding": "Ps.41.14 (verse): the ENG line adds the book heading 'BOOK II' after 'Amen, and Amen.', which is not part of the verse; it probably comes from the source edition.",
+   "reason": "The finding is correct, but it concerns the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's own fields are unaffected, and the stray heading is referred to the matrix thread for correction of the text file."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.56.9a",
+   "finding": "Ps.56.9 (ENG): 'Thou has counted my wanderings' (for 'hast'); likely a slip in the source JPS 1917 digital edition.",
+   "reason": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread for correction of the text file."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.72.20a",
+   "finding": "Ps.72.20 (ENG): the English line appends the edition's section heading 'BOOK III' to the verse ('...are ended. BOOK III'); not part of the verse.",
+   "reason": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.77.2a",
+   "finding": "Ps.77.2 (ENG): 'an cry' for 'and cry'; transcription slip, possibly in the source edition.",
+   "reason": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); it is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.30a",
+   "finding": "Ps.78.31 (ENG): 'lustieth' for JPS 'lustiest'; probably a slip in the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.70a",
+   "finding": "Ps.78.72 (ENG): 'and lead them' for JPS 'and led them'; may come from the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the JPS 1917 print could not be checked here, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.10a",
+   "finding": "Ps.89.11 (ENG): 'Thou didst scattered' for 'Thou didst scatter'; may come from the source edition.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); it is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.17a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.32a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.78.56a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.82.5a",
+   "finding": "עֶלְיוֹן ('Most High') has no priority entry here, while Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking (inconsistency).",
+   "reason": "עֶלְיוֹן here is a divine title with no comparative or superlative construction setting God over anything named; under the ranking rule it is correctly left without a priority entry. In בְנֵי עֶלְיוֹן (82.6) the title names a relation, not a comparison."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.83.14a",
+   "finding": "Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking, unlike Ps.78.17a etc.",
+   "reason": "The inconsistency is only apparent: in 83.19 the text explicitly sets YHWH over others (לְבַדֶּךָ עֶלְיוֹן עַל־כָּל־הָאָרֶץ, 'you alone are Most High over all the earth'), which the ranking rule admits, whereas the bare title elsewhere does not."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.25a",
+   "finding": "Ps.83.14a and Ps.89.25a record עֶלְיוֹן as a ranking, unlike Ps.78.17a etc.",
+   "reason": "In 89.28 עֶלְיוֹן is not a divine title but a superlative applied to David over named others (עֶלְיוֹן לְמַלְכֵי־אָרֶץ, 'highest of the kings of the earth'), which the ranking rule admits."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.89.53a",
+   "finding": "Ps.89.53: ENG line appends 'BOOK IV' (book heading) to the verse text.",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.100.1b",
+   "finding": "Ps.100.3: ENG reads 'we our His' for JPS 'we are His' (transcription slip, likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.91.3a",
+   "finding": "Ps.91.7: ENG 'at Thy side' capitalised as if divine; addressee is the human hearer (likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.91.14a",
+   "finding": "Ps.91.16: ENG 'make Him to behold' capitalises the human devotee (likely source edition).",
+   "reason": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.107.10a",
+   "finding": "עֶלְיוֹן ('Most High', 107.11) has no priority entry.",
+   "reason": "עֶלְיוֹן is a divine title used without comparison in 107.11; the ranking rule excludes divine titles unless the text itself compares, so no priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.106.48",
+   "finding": "English line ends with the heading 'BOOK V'; Ps 119.1/9/17 English lines begin with the acrostic headings 'ALEPH.', 'BETH.', 'GIMEL.'.",
+   "reason": "The headings come from the JPS source edition; English display corrections (settext) are confined to deuterocanonical typing slips, so the line is left as printed and the point is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.116.7",
+   "finding": "Pronoun capitalisation in Ps 116.7, 116.8 and 116.17 is wrong.",
+   "reason": "The capitalisation matches the JPS source text (matrix/src/jps.tsv); settext is confined to deuterocanonical typing slips, so the source wording is left unchanged."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.119.100",
+   "finding": "English reads 'because I have keep Thy precepts' for 'have kept'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PSA 119:100); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.139.1b",
+   "finding": "The ketiv/qere at 139.6 is unflagged.",
+   "reason": "The ketiv/qere at 139.6 has now been checked against the OSHB WLC text and the corrected qere recorded, so no unverified flag is needed."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps151.1.6a",
+   "finding": "The packet places verse 6 before verse 1 and the English column was absent.",
+   "reason": "The entry already flags the irregular order, which belongs to the source file; the English column now carries a public-domain English line for every verse, so the absence reported no longer holds."
+  },
+  {
+   "op": "nochange",
+   "id": "Rev.2.27",
+   "finding": "ASV places 'as I also have received of my Father' in 2:27 while SBLGNT has it in 2:28.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "nochange",
+   "id": "Rev.18.11a",
+   "finding": "Speaker typed other_being (voice from heaven), inconsistent with 18.9a/18.15a (collective).",
+   "reason": "Rev.18.11a's typing (the voice from heaven of 18:4) matches the frame of the passage; the inconsistency is resolved by retyping Rev.18.9a and Rev.18.15a to the same voice."
+  },
+  {
+   "op": "nochange",
+   "id": "Rom.9.10a",
+   "finding": "Rom.9.11/9.12 (ENG): ENG 9.11 includes 'not of works, but of him that calleth', which ORIG places in 9.12.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.5.1a",
+   "finding": "Sir.5.1 ENG 'Set thy heart upon thy goods' reverses the prohibition μὴ ἔπεχε.",
+   "reason": "Already resolved: the English line of 5.1 now reads 'Set not thy heart upon thy goods', the printed KJV wording, with a note recording the digital reading."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.3.3a",
+   "finding": "Sir.3.5 ORIG repeats the 3.4 line (source/OCR doublet).",
+   "reason": "The doublet is a defect of the digital source text, and entry Sir.3.3a already flags it; no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.17.6a",
+   "finding": "Sir.17.9/17.10: the packet prints 17.10 before 17.9; the English stays aligned with the Greek.",
+   "reason": "The order is that of the source text, and the English is aligned by content; no entry misreads the verses, so nothing needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.16.7a",
+   "finding": "Many ORIG lines have OCR defects (e.g. υόησον, ἔητιν, πταχεία, δοῦ, τοὕτη ἐπείυασαν οὔτη, stray verse numbers).",
+   "reason": "These are defects of the digital source text, and the entries flag them consistently; excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.38.34a",
+   "finding": "Sir.38.34/39.1: ENG 38.34 lacks the 'Πλὴν τοῦ ἐπιδόντος … ἐν νόμῳ Ὑψίστου' clause, which appears in ENG 39.1.",
+   "reason": "The KJV Apocrypha prints this clause at 39:1; the placement follows its verse division and is not a typing slip, so settext does not apply and the entries render the Greek. The clause placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.40.18a",
+   "finding": "Sir.40.25 ENG 'counsel is esteemed above them both' where Swete reads 'γυνὴ εὐδοκιμεῖται'.",
+   "reason": "The English is the KJV's own wording, translated from a different Greek reading; it is not a typing slip, so settext does not apply, and the entry renders the Greek printed. The difference is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.41.1a",
+   "finding": "ORIG OCR defects throughout (e.g. Sir.41.4 '4δοῦ', Sir.41.2 'καλ0ν', Sir.38.1 'ίμα 1Τἰατρὸν').",
+   "reason": "These are defects of the digital source text, consistently flagged by the entries; excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.50.20a",
+   "finding": "'παρὰ Ὑψίστου' (50.21) is not recorded as a ranking, inconsistently with other 'Most High' entries in the unit.",
+   "reason": "Under the governing rule a divine title is not a ranking unless the text compares; 'παρὰ Ὑψίστου' compares nothing, so the empty priority field is correct. The inconsistency lies with entries that record the title as a ranking."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.45.14a",
+   "finding": "ORIG OCR or source defects: 45.17 'φονῆσαι', 49.13 'νέμουσιν', 45.25 'υἱῷ' with Ἰεσσαί missing, 48.17 'τὸν Γώγ'.",
+   "reason": "These are defects of the digital source text, and the audit found them appropriately flagged by the entries; excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.13a",
+   "finding": "Verse boundaries 1.13/14, 1.28/29, 1.40/41 and 1.61/62: clauses of the Greek verse are shown with the neighbouring English line.",
+   "reason": "The English column follows the KJV's verse division of Susanna; this is not a typing slip, so settext (confined to printed wording) does not apply, and the entries render the Greek. The placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.34a",
+   "finding": "Sus.1.35 ORIG line begins with a stray verse numeral '35'.",
+   "reason": "The numeral is an artefact of the digital source text; excerpts must reproduce the file as printed, and no entry builds on it."
+  },
+  {
+   "op": "nochange",
+   "id": "Sus.1.28a",
+   "finding": "OCR slips in ORIG (v2 ᾖ, v9 διέ. στρεψαν, v11 ήσχύνοντο, v15/16, v27, v34, v49, v52 εἰς for εἷς, v54/58, v54/59, v62 οὐτούς, v63 Xελκίας and εἰρέθη).",
+   "reason": "These are defects of the digital source text; the entries flag most of them and none builds on a misread word (εἰρέθη at 1.63 is now flagged in Sus.1.63a). Excerpts must reproduce the file as printed, so no further field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.1.7",
+   "finding": "ENG 1.7 stops at the second tithe while Greek 1.7 includes verse 8.",
+   "reason": "The English display line for 1.7 now carries the third tithe and Deborah's command and is marked '[English 1:7, 1:8]'; the finding is already resolved."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.4.20",
+   "finding": "ENG 4.20 'I signify this to they' and ENG 10.12 'where are do not entreat her evil' are garbled.",
+   "reason": "The English display lines now read 'I signify this to thee' (4:20) and 'wherefore do not entreat her evil' (10:12), the printed KJV wording; the finding is already resolved."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.1.15",
+   "finding": "ENG at 1.15/1.18/1.21/11.17/13.8/14.14 follows a different recension from the Greek.",
+   "reason": "The KJV English follows a different Greek recension from the printed text; this is the known recension difference of the display, not a digital typo, and no entry relies on the English wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.1.15a",
+   "finding": "English verse-boundary shifts against the Greek at 1.15/16, 2.14/15, 4.14/15, 4.18/19, 4.21/5.1, 5.3/4, 6.17/18, 6.19/20, 9.18/19, 10.13/14, 11.7/8.",
+   "reason": "The clause placement follows the verse division printed in the KJV Apocrypha, which differs from Swete's; it is not a typing slip, so settext (confined to printed wording) does not apply, and 4.21/5.1 and 9.18/19 are already marked in the display. No entry misstates the Greek, and the remaining boundary differences are referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.4.10a",
+   "finding": "Unit-wide OCR damage in the Greek (e.g. 4.13 'ἐπλήρπνσεν χρόνοαος ωαρούς').",
+   "reason": "The OCR damage is a defect of the digital source text, and the entries covering the damaged verses, this one included, already disclose it in their flags; no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.1.4a",
+   "finding": "Wis.1.4a and Wis.7.27a: the heb excerpts are cut mid-word ('παιδε', 'θὲν').",
+   "reason": "The finding is correct: Wis.1.4a's excerpt should end 'παιδεἰας' and Wis.7.27a's should read 'σύθὲν γὰρ ἀγαπῷ' (as the file prints 7.28). The excerpt field lies outside the fields these operations may set, so the matrix thread must amend both excerpts."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.11.9a",
+   "finding": "English clause placement at 11.9/11.14, 12.3-12.6, 13.17/13.18 and 17.17/17.18 differs from the Greek.",
+   "reason": "The English column follows the verse division of the KJV Apocrypha, which differs from Swete's; these are not typing slips, so settext (confined to printed wording) does not apply. The entries render the Greek, not the English, so no entry field needs correction; the clause placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.12.3a",
+   "finding": "Wis.12.3-12.6 ENG redistributes content across verses relative to the Greek.",
+   "reason": "The redistribution follows the KJV Apocrypha's own verse division; it is not a typing slip and no entry misstates the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.13.17a",
+   "finding": "Wis.13.17/13.18 ENG: 'For health he calleth upon that which is weak' shown at 13.18.",
+   "reason": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.17.14a",
+   "finding": "Wis.17.17/17.18 ENG: 'for they were all bound with one chain of darkness' shown at 17.17.",
+   "reason": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.13.1a",
+   "finding": "ORIG OCR defects throughout (16.4, 17.11, 18.22, 15.19, 12.10, 14.19, 18.24, 19.13, 16.28; unflagged 'ἀνθρώπωον' 13.10, 'ὁραωμένων' 13.1).",
+   "reason": "These are defects of the digital source text; the audit found that no entry builds on a misread word, and the excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Zech.8.14a",
+   "finding": "Zech.8.14 (ENG): English reads 'LORD of host' for 'LORD of hosts'.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Zech.14.3a",
+   "finding": "Zech.14.4 (ENG): English reads 'shall cleft' with 'be' missing.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Zeph.1.7a",
+   "finding": "Zeph.1.7a: typed speaker god although 1.7 is third-person prophetic speech.",
+   "reason": "The entry's ambiguity field already records that the speaker shifts from the prophet (1.7) to YHWH (1.8), and the claim separates the voices; the typing god follows the divine first-person speech that makes up most of the range (1.8-9), so no further change is made."
+  },
+  {
+   "op": "nochange",
+   "id": "Zeph.1.17a",
+   "finding": "Zeph.1.18 (ENG): 'He will make and end' should read 'an end'; the same slip is in the source file.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+  }
+ ],
+ "rejected": [],
+ "text": [
+  [
+   "text",
+   "1Esd",
+   "1.4",
+   "And said, Ye shall no more bear the ark upon your shoulders: now therefore serve the Lord your God, and minister unto his people Israel, and prepare you after your families and kindreds,",
+   "And said, Ye shall no more bear the ark upon your shoulders: now therefore serve the Lord your God, and minister unto his people Israel, and prepare you after your families and kindreds, According as David the king of Israel prescribed, and according to the magnificence of Solomon his son: [KJV 1:4, 1:5a] [wording corrected; the digital source text reads \"And said, Ye shall no more bear the ark upon your shoulders: now therefore serve the Lord your God, and minister unto his people Israel, and prepare you after your families and kindreds,\"]",
+   "The ORIG line for 1.4 ends with 'κατὰ τὴν γραφὴν Δαυεὶδ ... Σαλωμὼν τοῦ υἱοῦ αὐτοῦ' (KJV 1:5a), but that English stood on the 1.5 line; the clause is moved, without change of wording, to the line whose Greek it renders."
+  ],
+  [
+   "text",
+   "1Esd",
+   "1.5",
+   "According as David the king of Israel prescribed, and according to the magnificence of Solomon his son: and standing in the temple according to the several dignity of the families of you the Levites, who minister in the presence of your brethren the children of Israel,",
+   "and standing in the temple according to the several dignity of the families of you the Levites, who minister in the presence of your brethren the children of Israel, [KJV 1:5b] [wording corrected; the digital source text reads \"According as David the king of Israel prescribed, and according to the magnificence of Solomon his son: and standing in the temple according to the several dignity of the families of you the Levites, who minister in the presence of your brethren the children of Israel,\"]",
+   "The clause 'According as David ... Solomon his son' renders Greek printed on the 1.4 line and is moved there; the remaining KJV wording is unchanged."
+  ],
+  [
+   "text",
+   "1Esd",
+   "1.11",
+   "And they roasted the passover with fire, as appertaineth: as for the sacrifices, they sod them in brass pots and pans with a good savour, [KJV 1:12]",
+   "And they roasted the passover with fire, as appertaineth: as for the sacrifices, they sod them in brass pots and pans with a good savour, And set them before all the people: [KJV 1:12, 1:13a] [wording corrected; the digital source text reads \"And they roasted the passover with fire, as appertaineth: as for the sacrifices, they sod them in brass pots and pans with a good savour, [KJV 1:12]\"]",
+   "'καὶ ἀπήνεγκαν πᾶσι τοῖς ἐκ τοῦ λαοῦ' ends the ORIG 1.11 line, but its English ('And set them before all the people') stood on the 1.12 line; the clause is moved without change of wording."
+  ],
+  [
+   "text",
+   "1Esd",
+   "1.12",
+   "And set them before all the people: and afterward they prepared for themselves, and for the priests their brethren, the sons of Aaron. [KJV 1:13]",
+   "And afterward they prepared for themselves, and for the priests their brethren, the sons of Aaron. [KJV 1:13b] [wording corrected; the digital source text reads \"And set them before all the people: and afterward they prepared for themselves, and for the priests their brethren, the sons of Aaron. [KJV 1:13]\"]",
+   "The opening clause renders Greek printed on the 1.11 line and is moved there; the remaining KJV wording is unchanged apart from the initial capital."
+  ],
+  [
+   "text",
+   "1Esd",
+   "4.18",
+   "Yea, and if men have gathered together gold and silver, or any other goodly thing, do they not love a woman which is comely in favour and beauty?",
+   "Yea, and if men have gathered together gold and silver, or any other goodly thing, do they not love a woman which is comely in favour and beauty? And letting all those things go, do they not gape, and even with open mouth fix their eyes fast on her; and have not all men more desire unto her than unto silver or gold, or any goodly thing whatsoever? [KJV 4:18, 4:19] [wording corrected; the digital source text reads \"Yea, and if men have gathered together gold and silver, or any other goodly thing, do they not love a woman which is comely in favour and beauty?\"]",
+   "The ORIG 4.18 line includes verse 19 after the numeral ¹⁹, but the English gave only KJV 4:18; the KJV 4:19 wording is appended so that the English covers the Greek shown."
+  ],
+  [
+   "text",
+   "1Esd",
+   "5.10",
+   "[Included in the KJV English given at v. 5:9]",
+   "The sons of Ares, seven hundred fifty and six: [KJV 5:10] [wording corrected; the digital source text reads \"[Included in the KJV English given at v. 5:9]\"]",
+   "The 5.10 line pointed to the English of 5.9, but the English for 'υἱοὶ Ἀρές, ἑπτακόσιοι πεντήκοντα ἕξ' stood on the 5.11 line; the KJV 5:10 wording is placed on its own line."
+  ],
+  [
+   "text",
+   "1Esd",
+   "5.11",
+   "The sons of Ares, seven hundred fifty and six: The sons of Phaath Moab, two thousand eight hundred and twelve: [KJV 5:10-11]",
+   "The sons of Phaath Moab, two thousand eight hundred and twelve: [KJV 5:11] [wording corrected; the digital source text reads \"The sons of Ares, seven hundred fifty and six: The sons of Phaath Moab, two thousand eight hundred and twelve: [KJV 5:10-11]\"]",
+   "KJV 5:10 is moved to the 5.10 line, whose Greek it renders; the 5.11 line keeps KJV 5:11 unchanged. The Saphat clause on the 5.9 line has no counterpart in the file's 5.9 Greek and is a base-text difference recorded on 1Esd.5.9a."
+  ],
+  [
+   "text",
+   "1Macc",
+   "5.35",
+   "This done, Judas turned aside to Maspha; and after he had assaulted it he took and slew all the males therein, and received the spoils thereof and and burnt it with fire.",
+   "This done, Judas turned aside to Maspha; and after he had assaulted it he took and slew all the males therein, and received the spoils thereof and burnt it with fire. [wording corrected; the digital source text reads \"and and burnt\"]",
+   "Duplicated word; the KJV reads 'and burnt it with fire'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "5.64",
+   "Insomuch as the the people assembled unto them with joyful acclamations.",
+   "Insomuch as the people assembled unto them with joyful acclamations. [wording corrected; the digital source text reads \"the the people\"]",
+   "Duplicated article; the KJV reads 'the people assembled unto them'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "8.1",
+   "Now Judas had heard of the the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;",
+   "Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them; [wording corrected; the digital source text reads \"heard of the the Romans\"]",
+   "A word has dropped out; the KJV reads 'heard of the fame of the Romans', rendering 'ἤκουσεν Ἰούδας τὸ ὄνομα τῶν Ῥωμαίων'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "6.14",
+   "Then called he for Philip, one of his friends, who he made ruler over all his realm,",
+   "Then called he for Philip, one of his friends, whom he made ruler over all his realm, [wording corrected; the digital source text reads \"who he made\"]",
+   "Transcription slip; the KJV reads 'whom he made ruler'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "6.27",
+   "Wherefore if thou dost not prevent them quickly, they will do the greater things than these, neither shalt thou be able to rule them.",
+   "Wherefore if thou dost not prevent them quickly, they will do greater things than these, neither shalt thou be able to rule them. [wording corrected; the digital source text reads \"do the greater things\"]",
+   "Transcription slip; the KJV reads 'they will do greater things than these'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "9.1",
+   "Furthermore, when Demetrius heard the Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host:",
+   "Furthermore, when Demetrius heard that Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host: [wording corrected; the digital source text reads \"heard the Nicanor\"]",
+   "Transcription slip; the KJV reads 'heard that Nicanor and his host were slain'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "9.6",
+   "Who seeing the multitude of the other army to he so great were sore afraid; whereupon many conveyed themselves out of the host, insomuch as abode of them no more but eight hundred men.",
+   "Who seeing the multitude of the other army to be so great were sore afraid; whereupon many conveyed themselves out of the host, insomuch as abode of them no more but eight hundred men. [wording corrected; the digital source text reads \"to he so great\"]",
+   "Transcription slip; the KJV reads 'to be so great'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "9.50",
+   "Afterward returned Bacchides to Jerusalem and repaired the strong cites in Judea; the fort in Jericho, and Emmaus, and Bethhoron, and Bethel, and Thamnatha, Pharathoni, and Taphon, these did he strengthen with high walls, with gates and with bars.",
+   "Afterward returned Bacchides to Jerusalem and repaired the strong cities in Judea; the fort in Jericho, and Emmaus, and Bethhoron, and Bethel, and Thamnatha, Pharathoni, and Taphon, these did he strengthen with high walls, with gates and with bars. [wording corrected; the digital source text reads \"strong cites\"]",
+   "Transcription slip; the KJV reads 'the strong cities in Judea'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "10.30",
+   "And from that which appertaineth unto me to receive for the third part or the seed, and the half of the fruit of the trees, I release it from this day forth, so that they shall not be taken of the land of Judea, nor of the three governments which are added thereunto out of the country of Samaria and Galilee, from this day forth for evermore.",
+   "And from that which appertaineth unto me to receive for the third part of the seed, and the half of the fruit of the trees, I release it from this day forth, so that they shall not be taken of the land of Judea, nor of the three governments which are added thereunto out of the country of Samaria and Galilee, from this day forth for evermore. [wording corrected; the digital source text reads \"third part or the seed\"]",
+   "Transcription slip; the KJV reads 'the third part of the seed' (Greek 'τοῦ τρίτου τῆς σπορᾶς')."
+  ],
+  [
+   "text",
+   "1Macc",
+   "10.63",
+   "And he made him sit by himself, and said into his princes, Go with him into the midst of the city, and make proclamation, that no man complain against him of any matter, and that no man trouble him for any manner of cause.",
+   "And he made him sit by himself, and said unto his princes, Go with him into the midst of the city, and make proclamation, that no man complain against him of any matter, and that no man trouble him for any manner of cause. [wording corrected; the digital source text reads \"said into his princes\"]",
+   "Transcription slip; the KJV reads 'said unto his princes'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "10.67",
+   "Furthermore in the; hundred threescore and fifth year came Demetrius son of Demetrius out of Crete into the land of his fathers:",
+   "Furthermore in the hundred threescore and fifth year came Demetrius son of Demetrius out of Crete into the land of his fathers: [wording corrected; the digital source text reads \"in the; hundred\"]",
+   "Stray punctuation; the KJV reads 'in the hundred threescore and fifth year'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "10.75",
+   "And he pitched his tents against Joppa: but; they of Joppa shut him out of the city, because Apollonius had a garrison there.",
+   "And he pitched his tents against Joppa: but they of Joppa shut him out of the city, because Apollonius had a garrison there. [wording corrected; the digital source text reads \"but; they\"]",
+   "Stray punctuation; the KJV reads 'but they of Joppa shut him out'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "10.87",
+   "After this returned Jonathan and his host unto Jerusalem, having any spoils.",
+   "After this returned Jonathan and his host unto Jerusalem, having many spoils. [wording corrected; the digital source text reads \"having any spoils\"]",
+   "Transcription slip; the KJV reads 'having many spoils' (Greek 'σκῦλα πολλά')."
+  ],
+  [
+   "text",
+   "1Macc",
+   "12.16",
+   "For this cause we chose Numenius the son of Antiochus, and Antipater he son of Jason, and sent them unto the Romans, to renew the amity that we had with them, and the former league.",
+   "For this cause we chose Numenius the son of Antiochus, and Antipater the son of Jason, and sent them unto the Romans, to renew the amity that we had with them, and the former league. [wording corrected; the digital source text reads \"Antipater he son\"]",
+   "Transcription slip; the KJV reads 'Antipater the son of Jason'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "12.24",
+   "Now when Jonathan heard that Demebius’ princes were come to fight against him with a greater host than afore,",
+   "Now when Jonathan heard that Demetrius’ princes were come to fight against him with a greater host than afore, [wording corrected; the digital source text reads \"Demebius’\"]",
+   "Transcription slip; the KJV reads 'Demetrius' princes' (Greek 'οἱ ἄρχοντες Δημητρίου')."
+  ],
+  [
+   "text",
+   "1Macc",
+   "12.53",
+   "Then all the heathen that were round about then sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men.",
+   "Then all the heathen that were round about them sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men. [wording corrected; the digital source text reads \"round about then\"]",
+   "Transcription slip; the KJV reads 'round about them'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "13.40",
+   "And look who are meet among you to be in our court, let then be enrolled, and let there be peace betwixt us.",
+   "And look who are meet among you to be in our court, let them be enrolled, and let there be peace betwixt us. [wording corrected; the digital source text reads \"let then be enrolled\"]",
+   "Transcription slip; the KJV reads 'let them be enrolled'."
+  ],
+  [
+   "text",
+   "1Macc",
+   "14.1",
+   "Now in the hundred threescore and twelfth year king Demetrius gathered his forces together, and went into Media to get him help to fight against Tryphone.",
+   "Now in the hundred threescore and twelfth year king Demetrius gathered his forces together, and went into Media to get him help to fight against Tryphon. [wording corrected; the digital source text reads \"Tryphone\"]",
+   "Transcription slip; the name is spelled 'Tryphon' in every other verse of the English column (e.g. 13.20, 15.10)."
+  ],
+  [
+   "text",
+   "1Macc",
+   "15.41",
+   "And when he had built up Cedrou, he set horsemen there, and an host of footmen, to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him.",
+   "And when he had built up Cedron, he set horsemen there, and an host of footmen, to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him. [wording corrected; the digital source text reads \"Cedrou\"]",
+   "Transcription slip (u for n); the English column reads 'Cedron' at 15.39 and 16.9 (Greek 'Κεδρών')."
+  ],
+  [
+   "text",
+   "2Macc",
+   "3.15",
+   "But the priests, prostrating themselves before the altar in their priests’ vestments, called unto heaven upon him that made a law concerning things given to he kept, that they should safely be preserved for such as had committed them to be kept.",
+   "But the priests, prostrating themselves before the altar in their priests’ vestments, called unto heaven upon him that made a law concerning things given to be kept, that they should safely be preserved for such as had committed them to be kept. [wording corrected; the digital source text reads \"given to he kept\"]",
+   "Transcription slip; the KJV reads 'things given to be kept'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "3.37",
+   "And when the king Heliodorus, who might be a fit man to be sent yet once again to Jerusalem, he said,",
+   "And when the king asked Heliodorus, who might be a fit man to be sent yet once again to Jerusalem, he said, [wording corrected; the digital source text reads \"when the king Heliodorus\"]",
+   "A word has dropped out; the KJV reads 'when the king asked Heliodorus' (Greek 'ἐπερωτήσαντος')."
+  ],
+  [
+   "text",
+   "2Macc",
+   "4.18",
+   "Now when the game that was used every faith year was kept at Tyrus, the king being present,",
+   "Now when the game that was used every fifth year was kept at Tyrus, the king being present, [wording corrected; the digital source text reads \"every faith year\"]",
+   "Transcription slip; the KJV reads 'every fifth year' (Greek 'πενταετηρικοῦ')."
+  ],
+  [
+   "text",
+   "2Macc",
+   "4.30",
+   "While those things were in doing, they of Tarsus and Mallos made insurrection, because they were given to the king’s concubine, called Antiochus.",
+   "While those things were in doing, they of Tarsus and Mallos made insurrection, because they were given to the king’s concubine, called Antiochis. [wording corrected; the digital source text reads \"called Antiochus\"]",
+   "Transcription slip; the KJV reads 'called Antiochis' (Greek 'Ἀντιοχίδι')."
+  ],
+  [
+   "text",
+   "2Macc",
+   "5.11",
+   "Now when this that was done came to the king’s car, he thought that Judea had revolted: whereupon removing out of Egypt in a furious mind, he took the city by force of arms,",
+   "Now when this that was done came to the king’s ear, he thought that Judea had revolted: whereupon removing out of Egypt in a furious mind, he took the city by force of arms, [wording corrected; the digital source text reads \"king’s car\"]",
+   "Transcription slip; the KJV reads 'came to the king's ear'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "5.19",
+   "Nevertheless God did not choose the people for the place’s sake, but the place far the people’s sake.",
+   "Nevertheless God did not choose the people for the place’s sake, but the place for the people’s sake. [wording corrected; the digital source text reads \"the place far the people’s sake\"]",
+   "Transcription slip; the KJV reads 'the place for the people's sake'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "6.10",
+   "For there were two women brought, who had circumcised their children; whom when they had openly led round about the city, the babes handing at their breasts, they cast them down headlong from the wall.",
+   "For there were two women brought, who had circumcised their children; whom when they had openly led round about the city, the babes hanging at their breasts, they cast them down headlong from the wall. [wording corrected; the digital source text reads \"the babes handing\"]",
+   "Transcription slip; the KJV reads 'the babes hanging at their breasts'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "6.17",
+   "But let this that we at spoken be for a warning unto us. And now will we come to the declaring of the matter in a few words.",
+   "But let this that we have spoken be for a warning unto us. And now will we come to the declaring of the matter in a few words. [wording corrected; the digital source text reads \"that we at spoken\"]",
+   "Transcription slip; the KJV reads 'this that we have spoken'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "7.7",
+   "So when the first was dead after this number, they brought the second to make him a mocking stock: and when they had pulled off the skin of his head with the hair, they asked him, Wilt thou eat, before thou be punished throughout every member of thy body?",
+   "So when the first was dead after this manner, they brought the second to make him a mocking stock: and when they had pulled off the skin of his head with the hair, they asked him, Wilt thou eat, before thou be punished throughout every member of thy body? [wording corrected; the digital source text reads \"after this number\"]",
+   "Transcription slip; the KJV reads 'after this manner'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "7.27",
+   "But she bowing herself toward him, laughing the cruel tyrant to scorn, spake in her country language on this manner; O my son, have pity upon me that bare thee nine months in my womb, and gave thee such three years, and nourished thee, and brought thee up unto this age, and endured the troubles of education.",
+   "But she bowing herself toward him, laughing the cruel tyrant to scorn, spake in her country language on this manner; O my son, have pity upon me that bare thee nine months in my womb, and gave thee suck three years, and nourished thee, and brought thee up unto this age, and endured the troubles of education. [wording corrected; the digital source text reads \"gave thee such three years\"]",
+   "Transcription slip; the KJV reads 'gave thee suck three years'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "7.39",
+   "Then the king, being in a rage, handed him worse than all the rest, and took it grievously that he was mocked.",
+   "Then the king, being in a rage, handled him worse than all the rest, and took it grievously that he was mocked. [wording corrected; the digital source text reads \"handed him worse\"]",
+   "Transcription slip; the KJV reads 'handled him worse than all the rest'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "9.5",
+   "But the Lord Almighty, the God of Isreal, smote him with an incurable and invisible plague: or as soon as he had spoken these words, a pain of the bowels that was remediless came upon him, and sore torments of the inner parts;",
+   "But the Lord Almighty, the God of Israel, smote him with an incurable and invisible plague: or as soon as he had spoken these words, a pain of the bowels that was remediless came upon him, and sore torments of the inner parts; [wording corrected; the digital source text reads \"God of Isreal\"]",
+   "Digital typo 'Isreal'; the printed KJV and the Greek (Ἰσραήλ) read Israel."
+  ],
+  [
+   "text",
+   "2Macc",
+   "10.30",
+   "And took Maccabeus betwixt them, and covered him on every side weapons, and kept him safe, but shot arrows and lightnings against the enemies: so that being confounded with blindness, and full of trouble, they were killed.",
+   "And took Maccabeus betwixt them, and covered him on every side with their weapons, and kept him safe, but shot arrows and lightnings against the enemies: so that being confounded with blindness, and full of trouble, they were killed. [wording corrected; the digital source text reads \"on every side weapons\"]",
+   "A word is dropped in the digital text; the printed KJV reads 'covered him on every side with their weapons' (Greek ταῖς ἑαυτῶν πανοπλίαις)."
+  ],
+  [
+   "text",
+   "2Macc",
+   "10.32",
+   "As for Timotheus himself, he fled into a very strong hold, called Gawra, where Chereas was governor.",
+   "As for Timotheus himself, he fled into a very strong hold, called Gazara, where Chereas was governor. [wording corrected; the digital source text reads \"called Gawra\"]",
+   "Digital slip 'Gawra'; the printed KJV reads Gazara (Greek Γάζαρα)."
+  ],
+  [
+   "text",
+   "2Macc",
+   "11.1",
+   "Not long after the, Lysias the king’s protector and cousin, who also managed the affairs, took sore displeasure for the things that were done.",
+   "Not long after this, Lysias the king’s protector and cousin, who also managed the affairs, took sore displeasure for the things that were done. [wording corrected; the digital source text reads \"Not long after the,\"]",
+   "Digital slip 'after the,'; the printed KJV reads 'Not long after this'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "14.9",
+   "Wherefore, O king, seeing knowest all these things, be careful for the country, and our nation, which is pressed on every side, according to the clemency that thou readily shewest unto all.",
+   "Wherefore, O king, seeing thou knowest all these things, be careful for the country, and our nation, which is pressed on every side, according to the clemency that thou readily shewest unto all. [wording corrected; the digital source text reads \"seeing knowest\"]",
+   "A word is dropped in the digital text; the printed KJV reads 'seeing thou knowest' (Greek ἐπεγνωκὼς σύ)."
+  ],
+  [
+   "text",
+   "2Macc",
+   "14.22",
+   "Ludas placed armed men ready in convenient places, lest some treachery should be suddenly practised by the enemies: so they made a peaceable conference.",
+   "Judas placed armed men ready in convenient places, lest some treachery should be suddenly practised by the enemies: so they made a peaceable conference. [wording corrected; the digital source text reads \"Ludas placed\"]",
+   "Digital typo 'Ludas'; the printed KJV and the Greek (Ἰούδας) read Judas."
+  ],
+  [
+   "text",
+   "2Macc",
+   "14.24",
+   "And he would not willingly have Judas out of his sight: for he love the man from his heart",
+   "And he would not willingly have Judas out of his sight: for he loved the man from his heart [wording corrected; the digital source text reads \"for he love the man\"]",
+   "Digital slip 'he love'; the printed KJV reads 'he loved the man'."
+  ],
+  [
+   "text",
+   "2Macc",
+   "15.36",
+   "And they ordained all with a common decree in no case to let that day pass without solemnity, but to celebrate the thirtieth day of the twelfth month, which in the Syrian tongue is called Adar, the day before Mardocheus’ day.",
+   "And they ordained all with a common decree in no case to let that day pass without solemnity, but to celebrate the thirteenth day of the twelfth month, which in the Syrian tongue is called Adar, the day before Mardocheus’ day. [wording corrected; the digital source text reads \"the thirtieth day of the twelfth month\"]",
+   "The digital text reads 'thirtieth'; the printed KJV reads 'thirteenth', matching the Greek τρισκαιδεκάτην."
+  ],
+  [
+   "text",
+   "2Macc",
+   "11.29",
+   "Menelaus declared unto us, that your desire was to return home, and to follow your own business:",
+   "Menelaus declared unto us, that your desire was to return home, and to follow your own business: Wherefore they that will depart shall have safe conduct till the thirtieth day of Xanthicus with security. [English 11:29, 11:30] [wording corrected; the digital source text reads \"Menelaus declared unto us, that your desire was to return home, and to follow your own business:\" and gives KJV 11:30 on no line]",
+   "The ORIG line for 11.29 includes the text of 11.30 after an inline '30', but the English line lacked KJV 11:30; the KJV 11:30 wording is appended so that the English covers the Greek shown. The ORIG versification defect is already flagged on 2Macc.11.27a."
+  ],
+  [
+   "text",
+   "3Macc",
+   "5.9",
+   "[Included in the English given at v. 5:8]",
+   "Their litany so earnest went up to heaven. [English 5:9] [wording corrected; the digital source text reads \"[Included in the English given at v. 5:8]\"]",
+   "The 5.9 line pointed to the English of 5.8, but the English for 'τούτων μὲν οὖν ἡ λιτανία ἐκτενῶς ἀνέβαινεν εἰς τὸν οὐρανόν' stood at the start of the 5.10 line; it is placed on its own line without change of wording."
+  ],
+  [
+   "text",
+   "3Macc",
+   "5.10",
+   "Their litany so earnest went up to heaven. Then Hermon, who had filled his merciless elephants with copious draughts of mingled wine and frankincense, came early to the palace to certify the king thereof. [English 5:9, 5:10]",
+   "Then Hermon, who had filled his merciless elephants with copious draughts of mingled wine and frankincense, came early to the palace to certify the king thereof. [English 5:10] [wording corrected; the digital source text reads \"Their litany so earnest went up to heaven. Then Hermon, who had filled his merciless elephants with copious draughts of mingled wine and frankincense, came early to the palace to certify the king thereof. [English 5:9, 5:10]\"]",
+   "The English of 5.9 is moved to the 5.9 line; the remaining wording of the 5.10 line is unchanged."
+  ],
+  [
+   "text",
+   "4Macc",
+   "5.10",
+   "And you will, moreover, be despising me to your own punishment.",
+   "And you will, moreover, be despising me to your own punishment. Will you not awake from your trifling philosophy? [wording corrected; the digital source text reads \"And you will, moreover, be despising me to your own punishment.\"]",
+   "The ORIG 5.10 line ends with 'οὐκ ἐξυπνώσεις ἀπὸ τῆς φλυάρου φιλοσοφίας ὑμῶν;', but its English stood on the 5.11 line (Brenton's verse division); the question is moved without change of wording."
+  ],
+  [
+   "text",
+   "4Macc",
+   "5.11",
+   "Will you not awake from your trifling philosophy? and give up the folly of your notions; and, regaining understanding worthy of your age, search into the truth of an expedient course?",
+   "And give up the folly of your notions; and, regaining understanding worthy of your age, search into the truth of an expedient course? [wording corrected; the digital source text reads \"Will you not awake from your trifling philosophy? and give up the folly of your notions; and, regaining understanding worthy of your age, search into the truth of an expedient course?\"]",
+   "The opening question renders Greek printed on the 5.10 line and is moved there; the remaining wording is unchanged apart from the initial capital."
+  ],
+  [
+   "text",
+   "Bar",
+   "1.8",
+   "At the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of the month Sivan, namely, silver vessels, which Sedecias the son of Josias king of Jada had made,",
+   "At the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of the month Sivan, namely, silver vessels, which Sedecias the son of Josias king of Juda had made, [wording corrected; the digital source text reads \"king of Jada\"]",
+   "Digital slip 'Jada'; the printed KJV reads 'king of Juda', the spelling the same line uses for 'the land of Juda' (Greek βασιλεὺς Ἰούδα)."
+  ],
+  [
+   "text",
+   "Bar",
+   "2.23",
+   "I will cause to cease out of the cites of Judah, and from without Jerusalem, the voice of mirth, and the voice of joy, the voice of the bridegroom, and the voice of the bride: and the whole land shall be desolate of inhabitants.",
+   "I will cause to cease out of the cities of Judah, and from without Jerusalem, the voice of mirth, and the voice of joy, the voice of the bridegroom, and the voice of the bride: and the whole land shall be desolate of inhabitants. [wording corrected; the digital source text reads \"cites\"]",
+   "Digital slip 'cites'; the printed KJV wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'out of the cities of Judah' (Greek ἐκ πόλεων Ἰούδα)."
+  ],
+  [
+   "text",
+   "Bel",
+   "1.18",
+   "And as soon as he had opened the dour, the king looked upon the table, and cried with a loud voice, Great art thou, O Bel, and with thee is no deceit at all.",
+   "And as soon as he had opened the door, the king looked upon the table, and cried with a loud voice, Great art thou, O Bel, and with thee is no deceit at all. [wording corrected; the digital source text reads \"dour\"]",
+   "Digital slip 'dour'; the printed KJV reads 'opened the door' (Greek τῷ ἀνοῖξαι τὰς θύρας)."
+  ],
+  [
+   "text",
+   "EpJer",
+   "1.4",
+   "Beware therefore that ye in no wise be like to strangers, neither be ye and of them, when ye see the multitude before them and behind them, worshipping them. [KJV Bar 6:5]",
+   "Beware therefore that ye in no wise be like to strangers, neither be ye afraid of them, when ye see the multitude before them and behind them, worshipping them. [KJV Bar 6:5] [wording corrected; the digital source text reads \"neither be ye and of them\"]",
+   "Digital corruption 'and'; the printed KJV wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'neither be ye afraid of them' (Greek καὶ φόβος ὑμᾶς λάβῃ ἐπʼ αὐτοῖς)."
+  ],
+  [
+   "text",
+   "EpJer",
+   "1.39",
+   "[Included in the KJV English given at v. 1:38]",
+   "[Included in the KJV English given at v. 1:40] [wording corrected; the digital source text reads \"[Included in the KJV English given at v. 1:38]\"]",
+   "The English for 1.39 ('How should a man then think and say that they are gods') stands at the start of the line for 1.40, not in 1.38; the display marker pointed to the wrong line."
+  ],
+  [
+   "text",
+   "EpJer",
+   "1.58",
+   "Therefore it is better to be a king that sheweth his power, or else a profitable vessel in an house, which the owner shall have use of, than such false gods; or to be a door in an house, to keep such things therein, than such false gods. or a pillar of wood in a a palace, than such false gods. [KJV Bar 6:59]",
+   "Therefore it is better to be a king that sheweth his power, or else a profitable vessel in an house, which the owner shall have use of, than such false gods; or to be a door in an house, to keep such things therein, than such false gods. or a pillar of wood in a palace, than such false gods. [KJV Bar 6:59] [wording corrected; the digital source text reads \"in a a palace\"]",
+   "Doubled article in the digital text; the printed KJV (Bar 6:59) reads 'a pillar of wood in a palace'."
+  ],
+  [
+   "text",
+   "EpJer",
+   "1.70",
+   "And likewise their gods of wood, and laid over with silver and gold, are like to a white thorn in an orchard, that every bird sitteth upon; as also to a dead body, that is east into the dark. [KJV Bar 6:71]",
+   "And likewise their gods of wood, and laid over with silver and gold, are like to a white thorn in an orchard, that every bird sitteth upon; as also to a dead body, that is cast into the dark. [KJV Bar 6:71] [wording corrected; the digital source text reads \"east into the dark\"]",
+   "Digital slip 'east'; the printed KJV (Bar 6:71) reads 'a dead body, that is cast into the dark' (Greek νεκρῷ ἐρριμμένῳ ἐν σκότει)."
+  ],
+  [
+   "text",
+   "Jdt",
+   "11.13",
+   "And are resolved to spend the firstfruits of the the tenths of wine and oil, which they had sanctified, and reserved for the priests that serve in Jerusalem before the face of our God; the which things it is not lawful for any of the people so much as to touch with their hands.",
+   "And are resolved to spend the firstfruits of the corn, and the tenths of wine and oil, which they had sanctified, and reserved for the priests that serve in Jerusalem before the face of our God; the which things it is not lawful for any of the people so much as to touch with their hands. [wording corrected; the digital source text reads \"the firstfruits of the the tenths of wine and oil\"]",
+   "The digital line has dropped 'corn, and' and doubled the article; the Greek τὰς ἀπαρχὰς τοῦ σίτου καὶ τὰς δεκάτας τοῦ οἴνου καὶ τοῦ ἐλαίου confirms the missing words. The printed KJV could not be consulted directly (host blocked), so the restoration rests on the Greek and the KJV's rendering pattern."
+  ],
+  [
+   "text",
+   "Jdt",
+   "12.6",
+   "And sent to Holofernes, saving, Let my lord now command that thine handmaid may go forth unto prayer.",
+   "And sent to Holofernes, saying, Let my lord now command that thine handmaid may go forth unto prayer. [wording corrected; the digital source text reads \"saving\"]",
+   "'saving' is a digital slip for 'saying' (Greek λέγουσα)."
+  ],
+  [
+   "text",
+   "Jdt",
+   "12.15",
+   "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on the ground for her over against Holofernes, which she had received of Bagoas far her daily use, that she might sit and eat upon them.",
+   "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on the ground for her over against Holofernes, which she had received of Bagoas for her daily use, that she might sit and eat upon them. [wording corrected; the digital source text reads \"far her daily use\"]",
+   "'far' is a digital slip for 'for' (Greek εἰς τὴν καθημερινὴν δίαιταν αὐτῆς)."
+  ],
+  [
+   "text",
+   "Jdt",
+   "13.2",
+   "And Judith was left along in the tent, and Holofernes lying along upon his bed: for he was filled with wine.",
+   "And Judith was left alone in the tent, and Holofernes lying along upon his bed: for he was filled with wine. [wording corrected; the digital source text reads \"left along\"]",
+   "'left along' is a digital slip for 'left alone' (Greek ὑπελείφθη … μόνη); 'lying along' later in the line is the genuine KJV idiom and is kept. The printed KJV could not be consulted directly (host blocked)."
+  ],
+  [
+   "text",
+   "PrAzar",
+   "3.35",
+   "And cause not thy mercy to depart from us, for thy beloved Abraham’s sake, for thy servant Issac’s sake, and for thy holy Israel’s sake; [KJV Song of the Three v. 12]",
+   "And cause not thy mercy to depart from us, for thy beloved Abraham’s sake, for thy servant Isaac’s sake, and for thy holy Israel’s sake; [KJV Song of the Three v. 12] [wording corrected; the digital source text reads \"Issac\"]",
+   "Digital typo 'Issac'; the printed KJV and the Greek (Ἰσαάκ) read Isaac."
+  ],
+  [
+   "text",
+   "PrAzar",
+   "3.88",
+   "O Ananias, Azarias, and Misael, bless ye the Lord: praise and exalt him above all for ever: far he hath delivered us from hell, and saved us from the hand of death, and delivered us out of the midst of the furnace and burning flame: even out of the midst of the fire hath he delivered us. [KJV Song of the Three v. 66]",
+   "O Ananias, Azarias, and Misael, bless ye the Lord: praise and exalt him above all for ever: for he hath delivered us from hell, and saved us from the hand of death, and delivered us out of the midst of the furnace and burning flame: even out of the midst of the fire hath he delivered us. [KJV Song of the Three v. 66] [wording corrected; the digital source text reads \"far he hath delivered\"]",
+   "Digital slip 'far'; the printed KJV reads 'for he hath delivered us from hell', rendering the Greek ὅτι ἐξείλατο ἡμᾶς."
+  ],
+  [
+   "text",
+   "Sir",
+   "1.12",
+   "The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life.",
+   "The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life. Whoso feareth the Lord, it shall go well with him at the last, and he shall find favour in the day of his death. [English 1:12, 1:13] [wording corrected; the digital source text reads \"The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life.\" and gives KJV 1:13 on no line]",
+   "The Greek line 1.12 contains the saying the KJV numbers 1:13 ('τῷ φοβουμένῳ τὸν κύριον εὖ ἔσται ἐπʼ ἐσχάτων'), and the file has no line 1.13; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Whoso feareth the Lord, it shall go well with him at the last, and he shall find favour in the day of his death.'"
+  ],
+  [
+   "text",
+   "Sir",
+   "7.6",
+   "Seek not to be judge, being not able to take away iniquity; lest at any time thou fear the person of the mighty, an stumblingblock in the way of thy uprightness.",
+   "Seek not to be judge, being not able to take away iniquity; lest at any time thou fear the person of the mighty, and lay a stumblingblock in the way of thy uprightness. [wording corrected; the digital source text reads \"an stumblingblock\"]",
+   "Words dropped in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And lay a stumbling block in the way of thy uprightness' (Greek καὶ θήσεις σκάνδαλον)."
+  ],
+  [
+   "text",
+   "Sir",
+   "6.37",
+   "Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine owns desire.",
+   "Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire. [wording corrected; the digital source text reads \"thine owns desire\"]",
+   "Digital slip 'owns'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'give thee wisdom at thine own desire'."
+  ],
+  [
+   "text",
+   "Sir",
+   "16.24",
+   "by son, hearken unto me, and learn knowledge, and mark my words with thy heart.",
+   "My son, hearken unto me, and learn knowledge, and mark my words with thy heart. [wording corrected; the digital source text reads \"by son\"]",
+   "Digital slip 'by son'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'My son, hearken unto me' (Greek Ἄκουσόν μου, τέκνον)."
+  ],
+  [
+   "text",
+   "Sir",
+   "11.18",
+   "There is that waxeth rich by his wariness and pinching, and this his the portion of his reward:",
+   "There is that waxeth rich by his wariness and pinching, and this is the portion of his reward: [wording corrected; the digital source text reads \"this his the portion\"]",
+   "Digital slip 'this his'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And this is the portion of his reward'."
+  ],
+  [
+   "text",
+   "Sir",
+   "19.1",
+   "A labouring man that A is given to drunkenness shall not be rich: and he that contemneth small things shall fall by little and little.",
+   "A labouring man that is given to drunkenness shall not be rich: and he that contemneth small things shall fall by little and little. [wording corrected; the digital source text reads \"that A is given\"]",
+   "A stray letter in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'A laboring man that is given to drunkenness'."
+  ],
+  [
+   "text",
+   "Sir",
+   "23.14",
+   "Remember thy father and thy mother, when thou sittest among great men. Be not forgetful before them, and so thou by thy custom become a fool, and wish that thou hadst not been born, and curse they day of thy nativity.",
+   "Remember thy father and thy mother, when thou sittest among great men. Be not forgetful before them, and so thou by thy custom become a fool, and wish that thou hadst not been born, and curse the day of thy nativity. [wording corrected; the digital source text reads \"curse they day\"]",
+   "Digital slip 'they'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And curse the day of thy nativity'."
+  ],
+  [
+   "text",
+   "Sir",
+   "29.16",
+   "A sinner will overthrow the good estate of his surety:",
+   "A sinner will overthrow the good estate of his surety: and he that is of an unthankful mind will leave him in danger that delivered him. [English 29:16, 29:17] [wording corrected; the digital source text reads \"A sinner will overthrow the good estate of his surety:\" and gives KJV 29:17 on no line]",
+   "The Greek line 29.16 contains the colon the KJV numbers 29:17 ('ἀχάριστος ἐν διανοίᾳ ἐγκαταλείψει ῥυσάμενον'), which had no English; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And he that is of an unthankful mind will leave him in danger that delivered him.'"
+  ],
+  [
+   "text",
+   "Sir",
+   "30.17",
+   "Death is better than a bitter life or continual sickness.",
+   "Death is better than a bitter life or continual sickness. Delicacies poured upon a mouth shut up are as messes of meat set upon a grave. [English 30:17, 30:18] [wording corrected; the digital source text reads \"Death is better than a bitter life or continual sickness.\" and gives KJV 30:18 on no line]",
+   "The Greek line 30.17 contains the saying the KJV numbers 30:18 ('ἀγαθὰ ἐκκεχυμένα ἐπὶ στόματι κεκλεισμένα'), which had no English; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Delicacies poured upon a mouth shut up Are as messes of meat set upon a grave.'"
+  ],
+  [
+   "text",
+   "Sir",
+   "31.16",
+   "Eat as it becometh a man, those things which are set before thee; and devour note, lest thou be hated.",
+   "Eat as it becometh a man, those things which are set before thee; and devour not, lest thou be hated. [wording corrected; the digital source text reads \"devour note\"]",
+   "Digital slip 'note'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And devour not, lest thou be hated' (Greek καὶ μὴ διαμασῶ)."
+  ],
+  [
+   "text",
+   "Sir",
+   "36.10",
+   "Sake the time short, remember the covenant, and let them declare thy wonderful works. [KJV 36:8]",
+   "Make the time short, remember the covenant, and let them declare thy wonderful works. [KJV 36:8] [wording corrected; the digital source text reads \"Sake the time short\"]",
+   "Digital slip 'Sake'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Make the time short, remember the covenant' (Greek σύντομον καιρόν)."
+  ],
+  [
+   "text",
+   "Sir",
+   "38.20",
+   "Take no heaviness to heart: drive it away, and member the last end.",
+   "Take no heaviness to heart: drive it away, and remember the last end. [wording corrected; the digital source text reads \"member the last end\"]",
+   "Digital slip 'member'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Drive it away, and remember the last end' (Greek μνησθεὶς τὰ ἔσχατα)."
+  ],
+  [
+   "text",
+   "Sir",
+   "37.21",
+   "For grace is not given, him from the Lord, because he is deprived of all wisdom.",
+   "For grace is not given him from the Lord, because he is deprived of all wisdom. [wording corrected; the digital source text reads \"given, him\"]",
+   "Stray comma in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'For grace is not given him from the Lord'."
+  ],
+  [
+   "text",
+   "Sir",
+   "42.1",
+   "Of these things be not thou ashamed, and accept no person to sin thereby:",
+   "Or of iterating and speaking again that which thou hast heard; and of revealing of secrets. So shalt thou be truly shamefaced, and find favour before all men. Of these things be not thou ashamed, and accept no person to sin thereby: [English 41:23, 41:24, 42:1] [wording corrected; the digital source text reads \"Of these things be not thou ashamed, and accept no person to sin thereby:\" and gives KJV 41:23-24 on no line]",
+   "The Greek line 42.1 contains the material the KJV numbers 41:23-24 ('ἀπὸ δευτερώσεως καὶ λόγου ἀκοῆς … καὶ ἔσῃ αἰσχυντηρὸς ἀληθινῶς'), which had no English; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Or of iterating and speaking again that which thou hast heard; And of revealing of secrets; So shalt thou be truly shamefaced, And find favor before all men.'"
+  ],
+  [
+   "text",
+   "Sir",
+   "44.22",
+   "With Isaac did he establish likewise for Abraham his father’s sake the blessing of all men, and the covenant, And made it rest upon the head of Jacob. He acknowledged him in his blessing, and gave him an heritage, and divided his portions; among the twelve tribes did he part them.",
+   "With Isaac did he establish likewise for Abraham his father’s sake the blessing of all men, and the covenant, [wording corrected; the digital source text reads \"With Isaac did he establish likewise for Abraham his father’s sake the blessing of all men, and the covenant, And made it rest upon the head of Jacob. He acknowledged him in his blessing, and gave him an heritage, and divided his portions; among the twelve tribes did he part them.\"]",
+   "The digital text ran KJV 44:23 into 44:22; the Greek line 44.22 ends at 'εὐλογίαν πάντων ἀνθρώπων καὶ διαθήκην', and The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 44:22 as 'With Isaac did he establish likewise, for Abraham his father’s sake, The blessing of all men, and the covenant,'."
+  ],
+  [
+   "text",
+   "Sir",
+   "44.23",
+   "[No corresponding verse in the KJV Apocrypha]",
+   "And made it rest upon the head of Jacob. He acknowledged him in his blessing, and gave him an heritage, and divided his portions; among the twelve tribes did he part them. [English 44:23; the closing words of this Greek line are rendered at 45:1] [wording corrected; the digital source text reads \"[No corresponding verse in the KJV Apocrypha]\"]",
+   "The Greek line 44.23 ('καὶ κατέπαυσεν ἐπὶ κεφαλὴν Ἰακώβ … ἐν φυλαῖς ἐμέρισεν δέκα δύο') is KJV 44:23, whose wording the digital text had placed on 44.22; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And made it rest upon the head of Jacob. He acknowledged him in his blessing, And gave him a heritage, And divided his portions; Among the twelve tribes did he part them.' The line's last clause (the man of mercy) is KJV 45:1, already shown at 45.1."
+  ],
+  [
+   "text",
+   "Sir",
+   "45.4",
+   "He sanctified him in his faithfuless and meekness, and chose him out of all men.",
+   "He sanctified him in his faithfulness and meekness, and chose him out of all men. [wording corrected; the digital source text reads \"faithfuless\"]",
+   "Digital slip 'faithfuless'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'He sanctified him in his faithfulness and meekness'."
+  ],
+  [
+   "text",
+   "Sir",
+   "51.3",
+   "And hast delivered me, according to the multitude of they mercies and greatness of thy name, from the teeth of them that were ready to devour me, and out of the hands of such as sought after my life, and from the manifold afflictions which I had;",
+   "And hast delivered me, according to the multitude of thy mercies and greatness of thy name, from the teeth of them that were ready to devour me, and out of the hands of such as sought after my life, and from the manifold afflictions which I had; [wording corrected; the digital source text reads \"they mercies\"]",
+   "Digital slip 'they'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'according to the multitude of thy mercies'."
+  ],
+  [
+   "text",
+   "Sir",
+   "51.12",
+   "For thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless they name, O Lord.",
+   "For thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless thy name, O Lord. [wording corrected; the digital source text reads \"bless they name\"]",
+   "Digital slip 'they'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And bless thy name, O Lord'."
+  ],
+  [
+   "text",
+   "Wis",
+   "12.12",
+   "For who shall say, What hast thou done? or who shall withstand thy judgment? or who shall accuse thee for the nations that perish, whom thou made? or who shall come to stand against thee, to be revenged for the unrighteous men?",
+   "For who shall say, What hast thou done? or who shall withstand thy judgment? or who shall accuse thee for the nations that perish, whom thou hast made? or who shall come to stand against thee, to be revenged for the unrighteous men? [wording corrected; the digital source text reads \"whom thou made\"]",
+   "A word is dropped in the digital text; the printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'whom thou hast made' (Greek ἃ σὺ ἐποίησας)."
+  ]
+ ],
+ "unitemised": [
+  {
+   "id": "Exod.33.12a",
+   "reason": "Re-examined against 33:12-13: heb, gloss, claim, speaker, purposes (לְמַעַן אֶמְצָא־חֵן) and the link to 33:17 are accurate, and the flag discloses that the cited divine statement was not previously narrated. The setting is marked as inferred from context. No fault was found to correct."
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+[
+{
+"id": "Zeph.1.1a",
+"ref": "Zeph.1.1",
+"end": "Zeph.1.1",
+"heb": "דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־צְפַנְיָה בֶּן־כּוּשִׁי בֶן־גְּדַלְיָה בֶּן־אֲמַרְיָה בֶּן־חִזְקִיָּה בִּימֵי יֹאשִׁיָּהוּ בֶן־אָמוֹן מֶלֶךְ יְהוּדָה",
+"gloss": "The word of YHWH which came to Zephaniah son of Cushi son of Gedaliah son of Amariah son of Hezekiah, in the days of Josiah son of Amon king of Judah",
+"claim": "The superscription states that the word of YHWH came to Zephaniah, whose descent it traces through four generations to Hezekiah, in the days of Josiah son of Amon, king of Judah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "word-event formula with genealogy and regnal date"
+},
+"setting": "heading of the book; reign of Josiah",
+"links": [
+{
+"ref": "Hos.1.1",
+"type": "formula",
+"note": "shares דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־ ... בִּימֵי",
+"to": [
+"Hos.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דְּבַר־יְהוָה",
+"gloss": "word of YHWH"
+},
+{
+"lemma": "הָיָה אֶל",
+"gloss": "came to"
+}
+]
+},
+{
+"id": "Zeph.1.2a",
+"ref": "Zeph.1.2",
+"end": "Zeph.1.3",
+"heb": "אָסֹף אָסֵף כֹּל מֵעַל פְּנֵי הָאֲדָמָה נְאֻם־יְהוָה … אָסֵף אָדָם וּבְהֵמָה אָסֵף עוֹף־הַשָּׁמַיִם וּדְגֵי הַיָּם … אֶת־הָרְשָׁעִים וְהִכְרַתִּי אֶת־הָאָדָם מֵעַל פְּנֵי הָאֲדָמָה נְאֻם־יְהוָה",
+"gloss": "I will utterly sweep away everything from upon the face of the ground, utterance of YHWH. I will sweep away man and beast, I will sweep away bird of the heavens and fish of the sea … and I will cut off humankind from upon the face of the ground, utterance of YHWH",
+"claim": "YHWH declares that he will sweep away everything from the face of the ground, man and beast, birds and fish, together with the stumbling-blocks and the wicked, and cut off humankind from the ground.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "first-person divine verbs with נְאֻם־יְהוָה"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"links": [
+{
+"ref": "Gen.6.7",
+"type": "callback",
+"note": "shares מֵעַל פְּנֵי הָאֲדָמָה with אָדָם, בְּהֵמָה, עוֹף הַשָּׁמַיִם",
+"to": [
+"Gen.6.7a"
+]
+}
+],
+"flag": {
+"reason": "וְהַמַּכְשֵׁלוֹת אֶת־הָרְשָׁעִים (1.3) is obscure ('the stumbling-blocks with the wicked')"
+},
+"keyTerms": [
+{
+"lemma": "אָסַף",
+"gloss": "gather, sweep away"
+},
+{
+"lemma": "אֲדָמָה",
+"gloss": "ground"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Zeph.1.4a",
+"ref": "Zeph.1.4",
+"end": "Zeph.1.6",
+"heb": "וְנָטִיתִי יָדִי עַל־יְהוּדָה … מִן־הַמָּקוֹם הַזֶּה אֶת־שְׁאָר הַבַּעַל אֶת־שֵׁם הַכְּמָרִים עִם־הַכֹּהֲנִים … וְאֶת־הַמִּשְׁתַּחֲוִים עַל־הַגַּגּוֹת לִצְבָא הַשָּׁמָיִם וְאֶת־הַמִּשְׁתַּחֲוִים הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם … וְאֶת־הַנְּסוֹגִים מֵאַחֲרֵי יְהוָה",
+"gloss": "And I will stretch out my hand against Judah … and I will cut off from this place the remnant of Baal, the name of the idol-priests with the priests … and those bowing on the roofs to the host of heaven, and those bowing who swear to YHWH and swear by Malkam … and those turning back from after YHWH",
+"claim": "YHWH declares that he will stretch out his hand against Judah and Jerusalem and cut off the remnant of Baal, the idol-priests, those who worship the host of heaven on the roofs, those who swear both by YHWH and by Malkam, and those who turn away from YHWH and do not seek him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "worshippers in Judah and Jerusalem",
+"ref": "Zeph.1.6",
+"note": "turned back from after YHWH, did not seek or inquire of him"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "first-person divine verbs with catalogue of object groups"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"divergence": "LXX reads κατὰ τοῦ βασιλέως αὐτῶν ('by their king'); some versions read Milcom for MT בְּמַלְכָּם (unverified)",
+"metaCandidate": "Astral cult on rooftops in 7th-century Judah; Ammonite deity Milkom in Ammonite inscriptions",
+"ambiguity": "מַלְכָּם may be 'their king' or the Ammonite god Milkom",
+"flag": {
+"reason": "Referent of מַלְכָּם and the versional readings unverified"
+},
+"keyTerms": [
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+},
+{
+"lemma": "כְּמָרִים",
+"gloss": "idol-priests"
+},
+{
+"lemma": "צְבָא הַשָּׁמַיִם",
+"gloss": "host of heaven"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Zeph.1.7a",
+"ref": "Zeph.1.7",
+"end": "Zeph.1.9",
+"heb": "הַס מִפְּנֵי אֲדֹנָי יְהוִה כִּי קָרוֹב יוֹם יְהוָה כִּי־הֵכִין יְהוָה זֶבַח הִקְדִּישׁ קְרֻאָיו … וְהָיָה בְּיוֹם זֶבַח יְהוָה וּפָקַדְתִּי עַל־הַשָּׂרִים וְעַל־בְּנֵי הַמֶּלֶךְ וְעַל כָּל־הַלֹּבְשִׁים",
+"gloss": "Hush before the Lord YHWH, for near is the day of YHWH, for YHWH has prepared a sacrifice, he has consecrated his invited ones … And it will be on the day of YHWH's sacrifice, and I will visit upon the officials and upon the sons of the king and upon all who wear foreign clothing",
+"claim": "The prophet calls for silence before the Lord YHWH because his day is near and he has prepared a sacrifice and consecrated guests; YHWH declares that on that day he will punish the officials, the king's sons, those in foreign dress, those who leap over the threshold, and those who fill their master's house with violence and deceit.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "officials, king's sons and servants",
+"ref": "Zeph.1.9",
+"note": "filling their master's house with violence and deceit"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "call to silence with כִּי clauses, then first-person divine verbs"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"links": [
+{
+"ref": "Hab.2.20",
+"type": "formula",
+"note": "shares הַס מִפְּנֵי",
+"to": [
+"Hab.2.18a"
+]
+},
+{
+"ref": "Zech.2.17",
+"type": "formula",
+"note": "shares הַס ... מִפְּנֵי יְהוָה",
+"to": [
+"Zech.2.14a"
+]
+}
+],
+"ambiguity": "Whose 'master' (אֲדֹנֵיהֶם) is meant is not stated; the speaker shifts from prophet (1.7) to YHWH (1.8)",
+"keyTerms": [
+{
+"lemma": "יוֹם יְהוָה",
+"gloss": "day of YHWH"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit, punish"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+}
+]
+},
+{
+"id": "Zeph.1.10a",
+"ref": "Zeph.1.10",
+"end": "Zeph.1.11",
+"heb": "וְהָיָה בַיּוֹם הַהוּא נְאֻם־יְהוָה קוֹל צְעָקָה מִשַּׁעַר הַדָּגִים וִילָלָה מִן־הַמִּשְׁנֶה וְשֶׁבֶר גָּדוֹל מֵהַגְּבָעוֹת … הֵילִילוּ יֹשְׁבֵי הַמַּכְתֵּשׁ כִּי נִדְמָה כָּל־עַם כְּנַעַן נִכְרְתוּ כָּל־נְטִילֵי כָסֶף",
+"gloss": "And it will be in that day, utterance of YHWH: a sound of crying from the Fish Gate and wailing from the Second Quarter and a great crash from the hills. Wail, inhabitants of the Maktesh, for all the people of Canaan are silenced; all who weigh silver are cut off",
+"claim": "YHWH declares that on that day there will be crying from the Fish Gate, wailing from the Second Quarter and crashing from the hills, and calls the inhabitants of the Maktesh to wail because the traders and those weighing silver are cut off.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "inhabitants of the Maktesh",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "בַּיּוֹם הַהוּא formula with sound-catalogue and imperative"
+},
+"setting": "Jerusalem's quarters",
+"metaCandidate": "Fish Gate and Mishneh quarter of 7th-century Jerusalem (western hill expansion, archaeology)",
+"ambiguity": "עַם כְּנַעַן may mean 'people of Canaan' or 'traders'",
+"keyTerms": [
+{
+"lemma": "שַׁעַר הַדָּגִים",
+"gloss": "Fish Gate"
+},
+{
+"lemma": "מִשְׁנֶה",
+"gloss": "Second Quarter"
+},
+{
+"lemma": "כְּנַעַן",
+"gloss": "Canaan, traders"
+}
+]
+},
+{
+"id": "Zeph.1.12a",
+"ref": "Zeph.1.12",
+"end": "Zeph.1.13",
+"heb": "וְהָיָה בָּעֵת הַהִיא אֲחַפֵּשׂ אֶת־יְרוּשָׁלִַם בַּנֵּרוֹת וּפָקַדְתִּי עַל־הָאֲנָשִׁים הַקֹּפְאִים עַל־שִׁמְרֵיהֶם הָאֹמְרִים בִּלְבָבָם לֹא־יֵיטִיב יְהוָה וְלֹא יָרֵעַ … לִשְׁמָמָה וּבָנוּ בָתִּים וְלֹא יֵשֵׁבוּ",
+"gloss": "And it will be at that time: I will search Jerusalem with lamps, and I will visit upon the men thickening on their lees, who say in their heart, YHWH will not do good and will not do evil … and they will build houses and not dwell, and plant vineyards and not drink their wine",
+"claim": "YHWH declares that he will search Jerusalem with lamps and punish the complacent who say in their heart that YHWH does neither good nor evil, so that their wealth will be plundered and they will build houses and plant vineyards without enjoying them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "complacent men of Jerusalem",
+"ref": "Zeph.1.12",
+"note": "thickening on their lees; deny that YHWH acts"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "first-person divine verbs with quoted inner speech and futility curse"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"links": [
+{
+"ref": "Amos.5.11",
+"type": "repetition",
+"note": "near-verbatim futility curse: בְּנִיתֶם וְלֹא־תֵשְׁבוּ ... נְטַעְתֶּם וְלֹא תִשְׁתּוּ אֶת־יֵינָם",
+"to": [
+"Amos.5.10a"
+]
+},
+{
+"ref": "Deut.28.30",
+"type": "repetition",
+"note": "shares בַּיִת תִּבְנֶה וְלֹא־תֵשֵׁב בּוֹ",
+"to": [
+"Deut.28.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חִפֵּשׂ",
+"gloss": "search"
+},
+{
+"lemma": "שֶׁמֶר",
+"gloss": "lees"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+}
+]
+},
+{
+"id": "Zeph.1.14a",
+"ref": "Zeph.1.14",
+"end": "Zeph.1.16",
+"heb": "קָרוֹב יוֹם־יְהוָה הַגָּדוֹל קָרוֹב וּמַהֵר מְאֹד … יוֹם עֶבְרָה הַיּוֹם הַהוּא יוֹם צָרָה וּמְצוּקָה יוֹם שֹׁאָה וּמְשׁוֹאָה יוֹם חֹשֶׁךְ וַאֲפֵלָה יוֹם עָנָן וַעֲרָפֶל",
+"gloss": "Near is the great day of YHWH, near and hastening greatly … A day of fury is that day, a day of distress and anguish, a day of ruin and devastation, a day of darkness and gloom, a day of cloud and thick darkness",
+"claim": "The prophet declares that the great day of YHWH is near and hastening, a day of wrath, distress, ruin, darkness and cloud, of trumpet blast against fortified cities and high towers, when the warrior cries bitterly.",
+"speaker": {
+"type": "prophet",
+"name": "Zephaniah",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle (description of the day)",
+"criterion": "anaphoric יוֹם chain"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"links": [
+{
+"ref": "Joel.2.2",
+"type": "repetition",
+"note": "shares יוֹם חֹשֶׁךְ וַאֲפֵלָה יוֹם עָנָן וַעֲרָפֶל",
+"to": [
+"Joel.2.1a"
+]
+},
+{
+"ref": "Joel.1.15",
+"type": "formula",
+"note": "shares קָרוֹב יוֹם יְהוָה",
+"to": [
+"Joel.1.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יוֹם יְהוָה",
+"gloss": "day of YHWH"
+},
+{
+"lemma": "עֶבְרָה",
+"gloss": "fury"
+},
+{
+"lemma": "חֹשֶׁךְ",
+"gloss": "darkness"
+},
+{
+"lemma": "שׁוֹפָר",
+"gloss": "trumpet"
+}
+]
+},
+{
+"id": "Zeph.1.17a",
+"ref": "Zeph.1.17",
+"end": "Zeph.1.18",
+"heb": "וַהֲצֵרֹתִי לָאָדָם וְהָלְכוּ כַּעִוְרִים כִּי לַיהוָה … גַּם־כַּסְפָּם גַּם־זְהָבָם לֹא־יוּכַל לְהַצִּילָם בְּיוֹם עֶבְרַת יְהוָה וּבְאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ כִּי־כָלָה אַךְ־נִבְהָלָה יַעֲשֶׂה אֵת",
+"gloss": "And I will bring distress on humankind, and they will walk like the blind, for against YHWH they have sinned … Neither their silver nor their gold will be able to deliver them in the day of YHWH's fury, and in the fire of his jealousy all the earth will be devoured",
+"claim": "YHWH declares he will bring distress on people so that they walk like the blind because they sinned against him; the prophet adds that neither silver nor gold will save them in the day of YHWH's wrath, when the fire of his jealousy devours the whole earth and he makes an end of all its inhabitants.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "first-person divine verb with כִּי reason clause, then third-person description"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"links": [
+{
+"ref": "Ezek.7.19",
+"type": "repetition",
+"note": "near-verbatim: כַּסְפָּם וּזְהָבָם לֹא־יוּכַל לְהַצִּילָם בְּיוֹם עֶבְרַת יְהוָה",
+"to": [
+"Ezek.7.19a"
+]
+},
+{
+"ref": "Zeph.3.8",
+"type": "repetition",
+"note": "shares בְּאֵשׁ קִנְאָת־ ... תֵּאָכֵל כָּל־הָאָרֶץ",
+"to": [
+"Zeph.3.8a"
+]
+}
+],
+"ambiguity": "Speaker shifts from YHWH (1.17, 'I') to third-person reference to YHWH (1.18)",
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+},
+{
+"lemma": "עֶבְרָה",
+"gloss": "fury"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "end"
+}
+]
+},
+{
+"id": "Zeph.2.1a",
+"ref": "Zeph.2.1",
+"end": "Zeph.2.3",
+"heb": "הִתְקוֹשְׁשׁוּ וָקוֹשּׁוּ הַגּוֹי לֹא נִכְסָף … בַּקְּשׁוּ אֶת־יְהוָה כָּל־עַנְוֵי הָאָרֶץ אֲשֶׁר מִשְׁפָּטוֹ פָּעָלוּ בַּקְּשׁוּ־צֶדֶק בַּקְּשׁוּ עֲנָוָה אוּלַי תִּסָּתְרוּ בְּיוֹם אַף־יְהוָה",
+"gloss": "Gather yourselves and gather, nation not longing … Seek YHWH, all the humble of the land who have done his justice; seek righteousness, seek humility; perhaps you will be hidden in the day of YHWH's anger",
+"claim": "The prophet summons the unashamed nation to gather before the decree takes effect and the day of YHWH's anger comes, and calls the humble of the land who do his justice to seek YHWH, righteousness and humility, that perhaps they may be hidden on that day.",
+"speaker": {
+"type": "prophet",
+"name": "Zephaniah",
+"mediator": null
+},
+"addressee": "the nation; the humble of the land",
+"evaluations": [
+{
+"evaluator": "Zephaniah",
+"of": "the humble of the land",
+"ref": "Zeph.2.3",
+"note": "have done his justice"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic exhortation",
+"criterion": "imperatives with בְּטֶרֶם clauses and אוּלַי"
+},
+"setting": "days of Josiah king of Judah; Judah and Jerusalem addressed",
+"flag": {
+"reason": "Rare verb קשׁשׁ and נִכְסָף (2.1) and the syntax of 2.2 are difficult"
+},
+"keyTerms": [
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "עָנָו",
+"gloss": "humble"
+},
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+},
+{
+"lemma": "עֲנָוָה",
+"gloss": "humility"
+}
+]
+},
+{
+"id": "Zeph.2.4a",
+"ref": "Zeph.2.4",
+"end": "Zeph.2.7",
+"heb": "כִּי עַזָּה עֲזוּבָה תִהְיֶה וְאַשְׁקְלוֹן לִשְׁמָמָה … הוֹי יֹשְׁבֵי חֶבֶל הַיָּם גּוֹי כְּרֵתִים … וְהָיָה חֶבֶל לִשְׁאֵרִית בֵּית יְהוּדָה … כִּי יִפְקְדֵם יְהוָה אֱלֹהֵיהֶם וְשָׁב שבותם",
+"gloss": "For Gaza will be forsaken and Ashkelon a desolation … Woe, inhabitants of the seacoast, nation of Cherethites, the word of YHWH is against you … And the coast will be for the remnant of the house of Judah … for YHWH their God will visit them and restore their fortunes",
+"claim": "The prophet announces that Gaza, Ashkelon, Ashdod and Ekron will be desolated, that YHWH's word is against the Cherethites and the land of the Philistines, and that the coast will become pasture for the remnant of Judah because YHWH will visit them and restore their fortunes.",
+"speaker": {
+"type": "prophet",
+"name": "Zephaniah",
+"mediator": null
+},
+"addressee": "the Philistine cities; hearers",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "oracle against nations",
+"criterion": "הוֹי address with first-person divine verdict and כִּי clause"
+},
+"setting": "oracles against the nations",
+"divergence": "Ketiv שבותם; qere שְׁבִיתָם (2.7)",
+"metaCandidate": "Babylonian destruction of Ashkelon (604 BCE) and Ekron (Ekron royal inscription; Babylonian Chronicle)",
+"keyTerms": [
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "כְּרֵתִים",
+"gloss": "Cherethites"
+},
+{
+"lemma": "שְׁבוּת",
+"gloss": "fortunes"
+}
+]
+},
+{
+"id": "Zeph.2.8a",
+"ref": "Zeph.2.8",
+"end": "Zeph.2.11",
+"heb": "שָׁמַעְתִּי חֶרְפַּת מוֹאָב וְגִדּוּפֵי בְּנֵי … לָכֵן חַי־אָנִי נְאֻם יְהוָה צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל כִּי־מוֹאָב כִּסְדֹם תִּהְיֶה וּבְנֵי עַמּוֹן כַּעֲמֹרָה מִמְשַׁק … זֹאת לָהֶם תַּחַת גְּאוֹנָם … נוֹרָא יְהוָה עֲלֵיהֶם כִּי רָזָה אֵת כָּל־אֱלֹהֵי",
+"gloss": "I have heard the reproach of Moab and the revilings of the sons of Ammon … Therefore, as I live, utterance of YHWH of hosts the God of Israel, Moab will be like Sodom and the sons of Ammon like Gomorrah … This is theirs instead of their pride … Feared is YHWH against them, for he has starved all the gods of the earth",
+"claim": "YHWH swears by his own life that, because Moab and Ammon reproached his people and boasted against their border, they will become like Sodom and Gomorrah and the remnant of his people will possess them; the prophet adds that YHWH will be feared, will starve the gods of the earth, and that the coastlands of the nations will bow to him each from its place.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Moab and Ammon",
+"ref": "Zeph.2.10",
+"note": "proud; reproached and magnified themselves against YHWH's people"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "oracle against nations",
+"criterion": "לָכֵן with divine oath formula חַי־אָנִי and reason clauses"
+},
+"setting": "oracles against the nations",
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "names סְדֹם and עֲמֹרָה as paradigm of overthrow",
+"to": [
+"Gen.19.23a"
+]
+}
+],
+"divergence": "Ketiv גוי; qere גוֹיִי (2.9)",
+"ambiguity": "Speaker shifts from YHWH (2.8-9) to third person (2.10-11)",
+"keyTerms": [
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "חַי־אָנִי",
+"gloss": "as I live"
+},
+{
+"lemma": "גָּאוֹן",
+"gloss": "pride"
+},
+{
+"lemma": "רָזָה",
+"gloss": "make lean"
+}
+]
+},
+{
+"id": "Zeph.2.12a",
+"ref": "Zeph.2.12",
+"end": "Zeph.2.15",
+"heb": "גַּם־אַתֶּם כּוּשִׁים חַלְלֵי חַרְבִּי הֵמָּה … וְיֵט יָדוֹ עַל־צָפוֹן וִיאַבֵּד אֶת־אַשּׁוּר וְיָשֵׂם אֶת־נִינְוֵה לִשְׁמָמָה צִיָּה כַּמִּדְבָּר … זֹאת הָעִיר הָעַלִּיזָה הַיּוֹשֶׁבֶת לָבֶטַח הָאֹמְרָה בִּלְבָבָהּ אֲנִי וְאַפְסִי עוֹד אֵיךְ הָיְתָה",
+"gloss": "You too, Cushites, slain of my sword are they. And he will stretch his hand against the north and destroy Assyria, and make Nineveh a desolation, dry like the wilderness … This is the exultant city that dwelt securely, that said in her heart, I, and there is none besides me; how she has become a desolation",
+"claim": "YHWH declares the Cushites slain by his sword; the prophet announces that YHWH will destroy Assyria and make Nineveh a dry desolation where flocks and wild animals lie, the city that said in her heart 'I and none besides me', at which passers-by hiss.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "Cushites; hearers",
+"evaluations": [
+{
+"evaluator": "Zephaniah",
+"of": "Nineveh",
+"ref": "Zeph.2.15",
+"note": "exultant, dwelt securely, said \"I and none besides me\""
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "oracle against nations with taunt",
+"criterion": "address, third-person announcement, and זֹאת הָעִיר taunt"
+},
+"setting": "oracles against the nations",
+"links": [
+{
+"ref": "Isa.47.8",
+"type": "repetition",
+"note": "shares אֲנִי וְאַפְסִי עוֹד in the self-boast of a city",
+"to": [
+"Isa.47.8a"
+]
+}
+],
+"metaCandidate": "Fall of Nineveh 612 BCE (Babylonian Chronicle); Egypt's Kushite dynasty",
+"flag": {
+"reason": "Zoological terms קָאַת, קִפֹּד and the phrase כִּי אַרְזָה עֵרָה (2.14) are uncertain"
+},
+"keyTerms": [
+{
+"lemma": "אַשּׁוּר",
+"gloss": "Assyria"
+},
+{
+"lemma": "נִינְוֵה",
+"gloss": "Nineveh"
+},
+{
+"lemma": "שְׁמָמָה",
+"gloss": "desolation"
+},
+{
+"lemma": "עַלִּיז",
+"gloss": "exultant"
+}
+]
+},
+{
+"id": "Zeph.3.1a",
+"ref": "Zeph.3.1",
+"end": "Zeph.3.4",
+"heb": "הוֹי מֹרְאָה וְנִגְאָלָה הָעִיר הַיּוֹנָה … לֹא שָׁמְעָה בְּקוֹל לֹא לָקְחָה מוּסָר בַּיהוָה לֹא בָטָחָה אֶל־אֱלֹהֶיהָ לֹא קָרֵבָה … נְבִיאֶיהָ פֹּחֲזִים אַנְשֵׁי בֹּגְדוֹת כֹּהֲנֶיהָ חִלְּלוּ־קֹדֶשׁ חָמְסוּ תּוֹרָה",
+"gloss": "Woe, rebellious and defiled, the oppressing city! She did not listen to a voice, did not receive discipline; in YHWH she did not trust, to her God she did not draw near … Her prophets are reckless, men of treachery; her priests profane what is holy, they do violence to torah",
+"claim": "The prophet pronounces woe on the rebellious, defiled and oppressing city that neither listened, accepted discipline, trusted YHWH nor drew near to God, whose officials are roaring lions, judges evening wolves, prophets reckless and priests profaners of the holy who do violence to torah.",
+"speaker": {
+"type": "prophet",
+"name": "Zephaniah",
+"mediator": null
+},
+"addressee": "the city (Jerusalem implied)",
+"evaluations": [
+{
+"evaluator": "Zephaniah",
+"of": "the city",
+"ref": "Zeph.3.2",
+"note": "did not listen, receive discipline, trust YHWH, draw near"
+},
+{
+"evaluator": "Zephaniah",
+"of": "officials and judges",
+"ref": "Zeph.3.3",
+"note": "roaring lions, evening wolves"
+},
+{
+"evaluator": "Zephaniah",
+"of": "prophets and priests",
+"ref": "Zeph.3.4",
+"note": "reckless, treacherous; profane the holy, do violence to torah"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "הוֹי with descriptive accusation and leadership catalogue"
+},
+"setting": "against the city",
+"links": [
+{
+"ref": "Ezek.22.26",
+"type": "repetition",
+"note": "near-verbatim: כֹּהֲנֶיהָ חָמְסוּ תוֹרָתִי וַיְחַלְּלוּ קָדָשַׁי",
+"to": [
+"Ezek.22.23a"
+]
+}
+],
+"ambiguity": "The city is not named in 3.1-7; Jerusalem is named in 3.14-16",
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "חִלֵּל",
+"gloss": "profane"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "torah"
+}
+]
+},
+{
+"id": "Zeph.3.5a",
+"ref": "Zeph.3.5",
+"end": "Zeph.3.7",
+"heb": "יְהוָה צַדִּיק בְּקִרְבָּהּ לֹא יַעֲשֶׂה עַוְלָה … הִכְרַתִּי גוֹיִם נָשַׁמּוּ … אָמַרְתִּי אַךְ־תִּירְאִי אוֹתִי תִּקְחִי מוּסָר … הִשְׁכִּימוּ הִשְׁחִיתוּ כֹּל עֲלִילוֹתָם",
+"gloss": "YHWH is righteous in her midst; he does not do injustice … I cut off nations; their corners are desolate … I said: Surely you will fear me, you will receive discipline … but they rose early, they corrupted all their deeds",
+"claim": "The prophet declares that YHWH in the city's midst is righteous, does no wrong and gives his justice every morning; YHWH says he cut off nations and expected the city would fear him and accept discipline, but its people eagerly corrupted all their deeds.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "the city",
+"evaluations": [
+{
+"evaluator": "Zephaniah",
+"of": "YHWH",
+"ref": "Zeph.3.5",
+"note": "righteous, does no injustice, gives his justice every morning"
+},
+{
+"evaluator": "YHWH",
+"of": "the city's people",
+"ref": "Zeph.3.7",
+"note": "rose early to corrupt all their deeds"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic accusation",
+"criterion": "assertion about YHWH followed by first-person retrospect"
+},
+"setting": "against the city",
+"keyTerms": [
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "עַוְלָה",
+"gloss": "injustice"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "שִׁחֵת",
+"gloss": "corrupt"
+}
+]
+},
+{
+"id": "Zeph.3.8a",
+"ref": "Zeph.3.8",
+"end": "Zeph.3.8",
+"heb": "לָכֵן חַכּוּ־לִי נְאֻם־יְהוָה לְיוֹם קוּמִי לְעַד כִּי מִשְׁפָּטִי לֶאֱסֹף גּוֹיִם לְקָבְצִי מַמְלָכוֹת לִשְׁפֹּךְ עֲלֵיהֶם זַעְמִי כֹּל חֲרוֹן אַפִּי כִּי בְּאֵשׁ קִנְאָתִי תֵּאָכֵל כָּל־הָאָרֶץ",
+"gloss": "Therefore wait for me, utterance of YHWH, for the day I rise up for prey, for my decision is to gather nations, to assemble kingdoms, to pour out upon them my indignation, all the burning of my anger; for in the fire of my jealousy all the earth will be devoured",
+"claim": "YHWH tells the hearers to wait for him for the day he rises, stating that his decision is to gather nations and kingdoms to pour out his wrath on them, for the whole earth will be consumed by the fire of his jealousy.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "plural hearers",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "לָכֵן with imperative and כִּי clauses giving YHWH's purpose"
+},
+"setting": "announcement to the hearers",
+"links": [
+{
+"ref": "Zeph.1.18",
+"type": "repetition",
+"note": "shares בְּאֵשׁ קִנְאָת־ ... תֵּאָכֵל כָּל־הָאָרֶץ",
+"to": [
+"Zeph.1.17a"
+]
+}
+],
+"divergence": "LXX εἰς μαρτύριον reflects לְעֵד ('as witness') for MT לְעַד ('for prey') (unverified)",
+"flag": {
+"reason": "Vocalisation of לְעַד and the versional reading unverified"
+},
+"keyTerms": [
+{
+"lemma": "חִכָּה",
+"gloss": "wait"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "decision, judgment"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+},
+{
+"lemma": "זַעַם",
+"gloss": "indignation"
+}
+]
+},
+{
+"id": "Zeph.3.9a",
+"ref": "Zeph.3.9",
+"end": "Zeph.3.10",
+"heb": "כִּי־אָז אֶהְפֹּךְ אֶל־עַמִּים שָׂפָה בְרוּרָה לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה לְעָבְדוֹ שְׁכֶם אֶחָד … מֵעֵבֶר לְנַהֲרֵי־כוּשׁ עֲתָרַי בַּת־פוּצַי יוֹבִלוּן מִנְחָתִי",
+"gloss": "For then I will turn to the peoples a purified lip, for all of them to call on the name of YHWH, to serve him with one shoulder. From beyond the rivers of Cush my suppliants, the daughter of my scattered ones, will bring my offering",
+"claim": "YHWH declares that he will give the peoples a pure speech so that all may call on his name and serve him together, and that his worshippers from beyond the rivers of Cush will bring him offerings.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of salvation",
+"criterion": "כִּי־אָז with first-person divine verb and infinitives of purpose"
+},
+"setting": "promise following judgment",
+"flag": {
+"reason": "בַּת־פוּצַי (3.10) is obscure ('daughter of my scattered ones')"
+},
+"keyTerms": [
+{
+"lemma": "שָׂפָה",
+"gloss": "lip, speech"
+},
+{
+"lemma": "בָּרוּר",
+"gloss": "purified"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "offering"
+}
+]
+},
+{
+"id": "Zeph.3.11a",
+"ref": "Zeph.3.11",
+"end": "Zeph.3.13",
+"heb": "בַּיּוֹם הַהוּא לֹא תֵבוֹשִׁי מִכֹּל … וְהִשְׁאַרְתִּי בְקִרְבֵּךְ עַם עָנִי וָדָל וְחָסוּ בְּשֵׁם יְהוָה … שְׁאֵרִית יִשְׂרָאֵל לֹא־יַעֲשׂוּ עַוְלָה וְלֹא־יְדַבְּרוּ",
+"gloss": "In that day you will not be ashamed of all your deeds … And I will leave in your midst a people humble and poor, and they will take refuge in the name of YHWH. The remnant of Israel will not do injustice and will not speak a lie",
+"claim": "YHWH declares that on that day the city will not be shamed, for he will remove its proud exulters from his holy mountain and leave a humble and poor people who take refuge in his name; the remnant of Israel will do no wrong, speak no lies, and lie down with none to frighten them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "the city (feminine singular)",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the remnant of Israel",
+"ref": "Zeph.3.13",
+"note": "do no injustice, speak no lie, no deceitful tongue"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of salvation",
+"criterion": "בַּיּוֹם הַהוּא with first-person divine verbs"
+},
+"setting": "promise to the city",
+"links": [
+{
+"ref": "Mic.4.4",
+"type": "formula",
+"note": "shares וְאֵין מַחֲרִיד",
+"to": [
+"Mic.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָנִי",
+"gloss": "poor, humble"
+},
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "חָסָה",
+"gloss": "take refuge"
+},
+{
+"lemma": "גַּאֲוָה",
+"gloss": "pride"
+}
+]
+},
+{
+"id": "Zeph.3.14a",
+"ref": "Zeph.3.14",
+"end": "Zeph.3.17",
+"heb": "רָנִּי בַּת־צִיּוֹן הָרִיעוּ יִשְׂרָאֵל … הֵסִיר יְהוָה מִשְׁפָּטַיִךְ פִּנָּה אֹיְבֵךְ מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ לֹא־תִירְאִי רָע עוֹד … יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּך גִּבּוֹר יוֹשִׁיעַ",
+"gloss": "Sing, daughter of Zion; shout, Israel … YHWH has removed your judgments, he has turned away your enemy; the king of Israel, YHWH, is in your midst; you will fear evil no more … YHWH your God is in your midst, a warrior who saves",
+"claim": "The prophet calls daughter Zion to rejoice because YHWH has removed her judgments and enemy, the king of Israel YHWH is in her midst, she need fear no more, and he rejoices over her with gladness and is quiet in his love.",
+"speaker": {
+"type": "prophet",
+"name": "Zephaniah",
+"mediator": null
+},
+"addressee": "daughter Zion, Jerusalem",
+"evaluations": [
+{
+"evaluator": "Zephaniah",
+"of": "YHWH",
+"ref": "Zeph.3.15",
+"note": "king of Israel in her midst; mighty one who saves"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn of joy",
+"criterion": "imperatives to Zion followed by perfects stating grounds"
+},
+"setting": "Jerusalem addressed",
+"divergence": "LXX καινιεῖ ('he will renew') suggests יְחַדֵּשׁ for MT יַחֲרִישׁ (3.17) (unverified)",
+"flag": {
+"reason": "Meaning of יַחֲרִישׁ בְּאַהֲבָתוֹ and the versional reading uncertain"
+},
+"keyTerms": [
+{
+"lemma": "רָנַן",
+"gloss": "sing"
+},
+{
+"lemma": "מֶלֶךְ יִשְׂרָאֵל",
+"gloss": "king of Israel"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "warrior"
+},
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Zeph.3.18a",
+"ref": "Zeph.3.18",
+"end": "Zeph.3.20",
+"heb": "נוּגֵי מִמּוֹעֵד אָסַפְתִּי מִמֵּךְ … הִנְנִי עֹשֶׂה אֶת־כָּל־מְעַנַּיִךְ בָּעֵת הַהִיא וְהוֹשַׁעְתִּי אֶת־הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ … בָּעֵת הַהִיא אָבִיא אֶתְכֶם וּבָעֵת קַבְּצִי אֶתְכֶם כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם לְעֵינֵיכֶם אָמַר יְהוָה",
+"gloss": "Those grieving away from the appointed feast I have gathered … Behold, I am dealing with all your oppressors at that time, and I will save the lame and the outcast I will gather … At that time I will bring you, and at the time of my gathering you; for I will make you a name and a praise among all the peoples of the earth, when I restore your fortunes before your eyes, said YHWH",
+"claim": "YHWH declares that he gathers those grieving for the appointed feasts, will deal with Zion's oppressors, save the lame, gather the outcast, and make them a name and praise among all peoples when he restores their fortunes before their eyes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Zephaniah"
+},
+"addressee": "Zion and her people",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle of salvation",
+"criterion": "first-person divine verbs with הִנְנִי and closing אָמַר יְהוָה"
+},
+"setting": "promise to Zion",
+"links": [
+{
+"ref": "Mic.4.6",
+"type": "repetition",
+"note": "near-verbatim: הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּצָה",
+"to": [
+"Mic.4.6a"
+]
+}
+],
+"flag": {
+"reason": "Zeph.3.18 is syntactically obscure (נוּגֵי מִמּוֹעֵד ... מַשְׂאֵת עָלֶיהָ חֶרְפָּה)"
+},
+"keyTerms": [
+{
+"lemma": "קִבֵּץ",
+"gloss": "gather"
+},
+{
+"lemma": "צֹלֵעָה",
+"gloss": "lame"
+},
+{
+"lemma": "שְׁבוּת",
+"gloss": "fortunes"
+},
+{
+"lemma": "תְּהִלָּה",
+"gloss": "praise"
+}
+]
+}
+]

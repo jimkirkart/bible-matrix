@@ -1,0 +1,760 @@
+{
+ "book": "Bar",
+ "name": "Baruch",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Bar 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+1%3A1&version=NRSVUE",
+   "states": "'These are the words of the book, which Baruch the son of Neriah, the son of Mahseiah ... wrote in Babylon, in the fifth year, and in the seventh day of the month, what time as the Chaldeans took Jerusalem, and burned it with fire.'",
+   "bearing": "Direct claim of author (Baruch son of Neriah), place (Babylon) and time ('the fifth year'; the era of reckoning is not stated)."
+  },
+  {
+   "ref": "Bar 1:3-4",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+1%3A3&version=NRSVUE",
+   "states": "Baruch read the book to Jeconiah son of Jehoiakim king of Judah and to all the people dwelling in Babylon by the river Sud.",
+   "bearing": "First hearers named: the exiles in Babylon with Jeconiah."
+  },
+  {
+   "ref": "Bar 1:5-9",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+1%3A7&version=NRSVUE",
+   "states": "The exiles wept, fasted, collected money and sent it to Jerusalem to 'Jehoiakim the high priest, the son of Hilkiah', with temple vessels returned in Sivan.",
+   "bearing": "Second addressees: the priests and people in Jerusalem."
+  },
+  {
+   "ref": "Bar 1:10-14",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+1%3A11&version=NRSVUE",
+   "states": "The Jerusalem community is asked to offer sacrifices, to 'pray for the life of Nebuchadnezzar king of Babylon, and for the life of Belshazzar his son', and to 'read this book which we have sent unto you, to make confession in the house of the Lord, upon the feasts and solemn days' (1:14).",
+   "bearing": "States the book's purpose: liturgical confession in the temple at the feasts."
+  },
+  {
+   "ref": "Bar 1:15-3:8; 3:9-4:4; 4:5-5:9",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+3%3A9&version=NRSVUE",
+   "states": "A confession of sin, a wisdom poem identifying wisdom with 'the book of the commandments of God' (4:1), and poems of consolation addressed to Jerusalem.",
+   "bearing": "The book's internal sections; scholarship treats them as of different origin."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Jer 36:4, 32; 32:12-16; 45:1-5",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+36%3A4&version=NASB",
+   "states": "Baruch son of Neriah is Jeremiah's scribe who wrote Jeremiah's words from dictation.",
+   "bearing": "Canonical testimony to Baruch as a writer; none of these names a book of Baruch's own."
+  },
+  {
+   "ref": "Jer 43:3-7",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+43%3A6&version=NASB",
+   "states": "After the fall of Jerusalem, Baruch was taken with Jeremiah to Egypt (Tahpanhes).",
+   "bearing": "Conflicts with Bar 1:1 (Baruch writing in Babylon after the burning of Jerusalem), unless 'the fifth year' refers to a time before 587 BC or Baruch later went to Babylon (no text says so)."
+  },
+  {
+   "ref": "Jer 51:59-64",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+51%3A59&version=NASB",
+   "states": "Seraiah son of Neriah, son of Mahseiah, went to Babylon with Zedekiah in his fourth year and read Jeremiah's scroll there.",
+   "bearing": "Seraiah is Baruch's brother by the shared patronymic Neriah son of Mahseiah (Jer 51:59; 32:12); Bar 1:1 extends Baruch's genealogy beyond Mahseiah. A canonical precedent of Neriah's family reading a scroll in Babylon."
+  },
+  {
+   "ref": "Dan 5:2, 11, 18",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+5%3A2&version=NASB",
+   "states": "Belshazzar is presented as son of Nebuchadnezzar.",
+   "bearing": "Agrees with Bar 1:11; extra-biblical records make Belshazzar the son of Nabonidus (modern critical scholarship)."
+  },
+  {
+   "ref": "Dan 9:4-19",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+9%3A4&version=NASB",
+   "states": "Daniel's prayer of confession.",
+   "bearing": "Close verbal parallels with Bar 1:15-2:19 are noted in scholarship; direction of dependence is debated (inference)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether Baruch falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Bearing: Jeremiah is counted 'with Lamentations and the epistle in one'; Baruch is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Bearing: Jeremiah is named; Baruch is not.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 5.35.1",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Quotes Bar 4:36-5:9 ('Look around Jerusalem towards the east') under the name of Jeremiah: 'And Jeremiah the prophet has pointed out ...'. Baruch is not named.",
+   "direct_or_inference": "Direct (quotation, attributed to Jeremiah)",
+   "link": "https://www.newadvent.org/fathers/0103535.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athenagoras, Plea for the Christians 9",
+   "tier": 4,
+   "date": "c. AD 177",
+   "states": "Plea 9 ('The Testimony of the Prophets') gives 'The Lord is our God; no other can be compared with Him' among the words of the prophets (Moses, Isaiah and Jeremiah are named nearby). The wording resembles Bar 3:35, but the edition's footnote refers it to Isa 41:4 and Exod 20:2-3 'as to sense'; the identification with Baruch is an inference.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10",
+   "verified": "fetched; ANF translation of Athenagoras, Plea 9, on the BKV site",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Clement of Alexandria, Paedagogus 1.10",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to use Baruch. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://intertextual.bible/p/1523",
+   "verified": "fetched; intertextual reference page quoting the Paedagogus passage",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Cyprian, Testimonia 2.6",
+   "tier": 4,
+   "date": "c. AD 250",
+   "states": "Reported by the auditor to cite Bar 3:35-37 as Jeremiah. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://ccel.org/ccel/schaff/anf05.iv.v.xii.iii.vii.html",
+   "verified": "fetched; ANF translation (ccel.org), Testimonies heading 6, \"That Christ is God\"",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Baruch is composite: 1:1-3:8 prose (probably translated from Hebrew), 3:9-4:4 wisdom poem, 4:5-5:9 consolation poems (with parallels to Psalms of Solomon 11); composed or compiled in the 2nd or 1st century BC; the Baruch attribution is pseudonymous.",
+   "holders": "E. Tov, The Book of Baruch (1975); C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha",
+   "basis": "Change of style and subject between sections; Hebraisms in 1:1-3:8; dependence on Dan 9 and Jeremiah; historical difficulties in 1:1-14.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "Baruch is not by Jeremiah's secretary ('Very few scholars now hold that the book was composed by Jeremiah's secretary'); the first part depends on Daniel and combines two confessions put together by an editor in the Maccabean period; the second part fits the early Maccabean period, though some critics date it after the Roman capture of Jerusalem.",
+   "holders": "Jewish Encyclopedia (1906), 'Baruch, Book of'",
+   "basis": "Not opened; basis not recorded.",
+   "tier": 6,
+   "link": "https://www.jewishencyclopedia.com/articles/2565",
+   "verified": "fetched; reference article (Jewish Encyclopedia, 'Baruch, Book of', by Crawford Howell Toy)"
+  }
+ ],
+ "conflicts": [
+  "Bar 1:1-2 puts Baruch in Babylon after the burning of Jerusalem; Jer 43:6-7 has him taken to Egypt with Jeremiah. Recorded without harmonizing.",
+  "Bar 1:7 names 'Jehoiakim the high priest, the son of Hilkiah'; the canon names no high priest Jehoiakim in this period (Jer 52:24 names Seraiah as chief priest at the fall).",
+  "Bar 1:11 and Dan 5 call Belshazzar Nebuchadnezzar's son; extra-biblical sources make him Nabonidus' son (modern critical scholarship). The canon and Baruch agree; the external record differs.",
+  "Bar 1:8-9 has temple vessels returned in Sivan of the fifth year; the canon records their return under Cyrus (Ezra 1:7-11).",
+  "'The fifth year' (1:2) has no stated era: fifth year after the deportation of 597 BC (cf. Ezek 1:2) or after the burning in 587/586 BC. Both readings recorded.",
+  "Athanasius (sec. 4) counts Baruch with Jeremiah inside his twenty-two-book canon; the Carthage list names only 'Jeremias'; Origen's list (EH 6.25, fetched) has 'Jeremiah, with Lamentations and the epistle in one' and does not name Baruch; Melito names Jeremiah alone."
+ ],
+ "author": {
+  "summary": "Text: Baruch son of Neriah, writing in Babylon (1:1). Scholarship: unnamed authors or compiler of composite sections, 2nd-1st c. BC.",
+  "detail": "The heading attributes the book to Baruch son of Neriah, Jeremiah's scribe known from Jer 32, 36, 43 and 45, writing in Babylon. No other canonical book mentions a book written by Baruch. Athanasius counts Baruch as part of 'Jeremiah' rather than as an independent author's work. Scholarship regards the attribution as pseudonymous and the book as composite (prior knowledge, to be verified). Both are recorded; neither is privileged."
+ },
+ "composition_date": {
+  "summary": "Text: 'the fifth year' after the fall (593 or 582 BC). Scholarship: 2nd-1st c. BC (composite).",
+  "detail": "The text dates the writing to the fifth year, on the seventh of the month, in connection with the Chaldean capture and burning of Jerusalem (1:2). If counted from Jehoiachin's deportation (597 BC) this is c. 593 BC; if from the burning (587/586 BC), c. 582 BC. Scholarship dates the composite book to the second or first century BC (prior knowledge, unverified). No Qumran copy of Baruch 1-5 is known to the analyst (to be verified)."
+ },
+ "original_audience": {
+  "summary": "Direct: Jeconiah and the exiles in Babylon (1:3-4), then the priests and people of Jerusalem, who are to read it at the feasts (1:7, 14).",
+  "detail": "The text names two audiences: the exiles in Babylon who heard Baruch read the book, and the Jerusalem community to whom it was sent with money and vessels and who were to read it in the temple at the feasts. Scholarship, dating the book later, infers a Jewish community in the land or the Diaspora of the Hellenistic period (inference).",
+  "basis": "direct (Bar 1:3-4, 1:7, 1:14); later actual readers by inference"
+ },
+ "purpose_then": {
+  "summary": "Self-stated: to be read 'to make confession in the house of the Lord, upon the feasts and solemn days' (1:14).",
+  "detail": "The book prescribes its own liturgical use: confession in the temple at the festivals (1:14), prayer for the rulers of Babylon (1:11-12), and acceptance of exile as just punishment (1:15-3:8). The wisdom poem directs Israel to the law as wisdom (4:1), and the consolations promise the return of Jerusalem's children (4:36-5:9)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites Baruch. Reception joins it to Jeremiah.",
+  "detail": "No canonical book cites Baruch. Its content depends on Jeremiah and parallels Daniel 9. Athanasius attaches it to Jeremiah within the twenty-two books (Festal Letter 39.4), and the Carthage list names only Jeremiah. These are reception witnesses, not canonical testimony."
+ },
+ "certainty": [
+  {
+   "claim": "The text claims authorship by Baruch son of Neriah in Babylon.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Baruch son of Neriah wrote this book.",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Contested (Jer 43:6-7; scholarship)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "The book is composite and of the 2nd-1st c. BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Original language of 1:1-3:8 Hebrew.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  }
+ ],
+ "unresolved": [
+  "Verify Tov's and Moore's positions on the Hebrew original and date.",
+  "Determine the era of 'the fifth year' (1:2).",
+  "Confirm whether any Qumran or other pre-Christian manuscript of Baruch 1-5 exists.",
+  "Verify the pre-AD 300 citations reported by the auditor: Irenaeus AH 5.35.1 (Bar 4:36-5:9 as Jeremiah), Athenagoras Plea 9 (Bar 3:35), Clement of Alexandria Paed. 1.10, Cyprian Testimonia 2.6 (Bar 3:35-37 as Jeremiah); find links. If verified, they bear on the function in the corpus (reception joining Baruch to Jeremiah).",
+  "Verify whether any named scholar dates the compilation of Baruch, or 4:5-5:9, after AD 70; if so, add a position to the written lane."
+ ],
+ "timeline": {
+  "then": {
+   "from": -593,
+   "to": -582,
+   "basis": "The text's setting: the fifth year in connection with the Chaldean capture and burning of Jerusalem (1:2); the era is not stated, so both readings are recorded.",
+   "positions": [
+    {
+     "label": "fifth year of Jehoiachin's exile (cf. Ezek 1:2)",
+     "from": -593,
+     "to": -593,
+     "tiers": "scripture (era: inference)"
+    },
+    {
+     "label": "fifth year after the burning of Jerusalem",
+     "from": -582,
+     "to": -582,
+     "tiers": "scripture (era: inference)"
+    }
+   ]
+  },
+  "written": {
+   "from": -593,
+   "to": -1,
+   "basis": "Envelope of the text's own date and scholarly dating.",
+   "positions": [
+    {
+     "label": "text: Baruch in Babylon, fifth year (Bar 1:1-2)",
+     "from": -593,
+     "to": -582,
+     "tiers": "scripture"
+    },
+    {
+     "label": "scholarship: composite, 2nd-1st c. BC (Tov; Moore; deSilva; prior knowledge, unverified)",
+     "from": -200,
+     "to": -1,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -593,
+   "to": -1,
+   "basis": "The text names its first hearers; scholarship infers later actual readers.",
+   "positions": [
+    {
+     "label": "exiles in Babylon, then Jerusalem at the feasts (Bar 1:3-14)",
+     "from": -593,
+     "to": -582,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Hellenistic-era Jewish readers (analyst's reckoning from the scholarly composition date)",
+     "from": -200,
+     "to": -1,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Text: Baruch son of Neriah in Babylon (1:1); scholarship: composite, pseudonymous",
+  "certainty": "Attribution contested (Jer 43:6-7; scholarship); date 593/582 BC (text) vs 2nd-1st c. BC",
+  "basis": "Bar 1:1-14 (Babylon, fifth year, read to Jeconiah, sent to Jerusalem for confession at the feasts); Jer 36, 43 (Baruch the scribe; taken to Egypt); Dan 9 parallels; Athanasius FL 39.4 (Jeremiah with Baruch); Carthage 397 (Jeremias only); Origen's and Melito's lists do not name Baruch.",
+  "audience": "Direct: Jeconiah and the exiles in Babylon (1:3-4), then priests and people of Jerusalem at the feasts (1:7, 14)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Baruch falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.35.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Quotes Bar 4:36-5:9 ('Look around Jerusalem towards the east') under the name of Jeremiah: 'And Jeremiah the prophet has pointed out ...'. Baruch is not named. Evidence: Direct (quotation, attributed to Jeremiah).",
+    "link": "https://www.newadvent.org/fathers/0103535.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Athenagoras, Plea for the Christians 9 (c. AD 177). Source type: early Christian writers to c. AD 300. Plea 9 ('The Testimony of the Prophets') gives 'The Lord is our God; no other can be compared with Him' among the words of the prophets (Moses, Isaiah and Jeremiah are named nearby). The wording resembles Bar 3:35, but the edition's footnote refers it to Isa … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10",
+    "verified": "fetched; ANF translation of Athenagoras, Plea 9, on the BKV site"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Clement of Alexandria, Paedagogus 1.10 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to use Baruch. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1523",
+    "verified": "fetched; intertextual reference page quoting the Paedagogus passage"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Cyprian, Testimonia 2.6 (c. AD 250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Bar 3:35-37 as Jeremiah. Not verified in this pass. Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iv.v.xii.iii.vii.html",
+    "verified": "fetched; ANF translation (ccel.org), Testimonies heading 6, \"That Christ is God\""
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Baruch is composite: 1:1-3:8 prose (probably translated from Hebrew), 3:9-4:4 wisdom poem, 4:5-5:9 consolation poems (with parallels to Psalms of Solomon 11); composed or compiled in the 2nd or 1st … Held by: E. Tov, The Book of Baruch (1975); C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha. Basis: Change of style and subject between sections; Hebraisms in 1:1-3:8; dependence on Dan 9 and Jeremiah; historical difficulties in 1:1-14.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Baruch is not by Jeremiah's secretary ('Very few scholars now hold that the book was composed by Jeremiah's secretary'); the first part depends on Daniel and combines two confessions put together by … Held by: Jewish Encyclopedia (1906), 'Baruch, Book of'. Basis: Not opened; basis not recorded.",
+    "link": "https://www.jewishencyclopedia.com/articles/2565",
+    "verified": "fetched; reference article (Jewish Encyclopedia, 'Baruch, Book of', by Crawford Howell Toy)"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The text claims authorship by Baruch son of Neriah in Babylon.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Baruch son of Neriah wrote this book.: confidence Contested; Contested (Jer 43:6-7; scholarship); supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The book is composite and of the 2nd-1st c. BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Original language of 1:1-3:8 Hebrew.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: The text's setting: the fifth year in connection with the Chaldean capture and burning of Jerusalem (1:2); the era is not stated, so both readings are recorded. Positions: fifth year of Jehoiachin's exile (cf. Ezek 1:2) (c. 593 BC; scripture (era: inference)); fifth year after the burning of Jerusalem (c. 582 BC; scripture (era: inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's own date and scholarly dating. Positions: text: Baruch in Babylon, fifth year (Bar 1:1-2) (593–582 BC; scripture); scholarship: composite, 2nd-1st c. BC (Tov; Moore; deSilva; prior knowledge, unverified) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: The text names its first hearers; scholarship infers later actual readers. Positions: exiles in Babylon, then Jerusalem at the feasts (Bar 1:3-14) (593–582 BC; scripture); Hellenistic-era Jewish readers (analyst's reckoning from the scholarly composition date) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (Bar 1:3-4, 1:7, 1:14); later actual readers by inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 593–582 BC. Written: 593–1 BC. First received: 593–1 BC."
+ },
+ "sources": [
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jewish Encyclopedia (1906), 'Baruch, Book of'",
+   "link": "https://www.jewishencyclopedia.com/articles/2565",
+   "verified": "search"
+  },
+  {
+   "title": "E. Tov, The Book of Baruch (1975); C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification in this pass",
+   "field": "witnesses[1]; conflicts[5]; unresolved",
+   "change": "Origen's list opened (NPNF, EH 6.25): Baruch is not named; entry made Direct with link; unresolved item removed; conflict updated.",
+   "reason": "Fetched in this pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Melito (EH 4.26, fetched: Jeremiah without Baruch); added Irenaeus AH 5.35.1, Athenagoras Plea 9, Clement Paed. 1.10 and Cyprian Testimonia 2.6 as unverified entries; merged the earlier Irenaeus item into one unresolved entry.",
+   "reason": "Pre-AD 300 citations and Melito's list were missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[4]; scholarship[1]",
+   "change": "Moved the Jewish Encyclopedia from witnesses to scholarship; removed Wikipedia from scholarship and sources (no named reference work found to replace it in this pass).",
+   "reason": "A modern reference work is not an ancient witness; Wikipedia is not a named scholar or standard reference work."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "unresolved",
+   "change": "Added the open question of post-AD 70 datings.",
+   "reason": "The scholarly range rests on prior knowledge and should not be treated as closed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "canonical_testimony[2].bearing",
+   "change": "Reworded the genealogical relation (checked in the project text: Jer 51:59; 32:12; Bar 1:1).",
+   "reason": "The former wording was confusing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (11 strings); named the holders of the scholarly timeline positions.",
+   "reason": "Bare tier numbers are opaque; every position must name its holders."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103535.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 5.35, New Advent). The passage 'Look around Jerusalem towards the east' (Bar 4:36-5:9) is introduced with 'And Jeremiah the prophet has pointed out'; Baruch is not named. Confirms the auditor's report."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[4].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; reference article (Jewish Encyclopedia, 'Baruch, Book of', by Crawford Howell Toy)\"",
+   "reason": "The Jewish Encyclopedia article by C. H. Toy rejects authorship by Baruch the scribe and dates the book's parts to the Maccabean period or later; its basis is the first part's dependence on Daniel."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].position",
+   "change": "\"Reference article on the book's authorship and date (content not opened).\" -> \"Baruch is not by Jeremiah's secretary ('Very few scholars now hold that the book was composed by Jeremiah's secretary'); the first part depends on Daniel and combines two confessions put together by an editor in the Maccabean period; the second part fits the early Maccabean period, though some critics date it after the Roman capture of Jerusalem.\"",
+   "reason": "The article, now opened, states these conclusions; the recorded position ('content not opened') can be replaced. It also names the author as C. H. Toy and says the book was 'often quoted by Athenagoras, Clement of Alexandria, and many others'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10\"",
+   "reason": "Athenagoras, Plea 9, presents the sentence as prophetic testimony, but the edition does not identify it as Baruch."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Athenagoras, Plea 9, on the BKV site\"",
+   "reason": "Athenagoras, Plea 9, presents the sentence as prophetic testimony, but the edition does not identify it as Baruch."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].states",
+   "change": "\"Reported by the auditor to quote Bar 3:35 as a prophet's words. Not verified in this pass.\" -> \"Plea 9 ('The Testimony of the Prophets') gives 'The Lord is our God; no other can be compared with Him' among the words of the prophets (Moses, Isaiah and Jeremiah are named nearby). The wording resembles Bar 3:35, but the edition's footnote refers it to Isa 41:4 and Exod 20:2-3 'as to sense'; the identification with Baruch is an inference.\"",
+   "reason": "The page does not cite Baruch; its footnote cites Isaiah 41:4 and Exodus 20:2-3 '(as to sense)'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://ccel.org/ccel/schaff/anf05.iv.v.xii.iii.vii.html\"",
+   "reason": "Under the heading \"That Christ is God\" (Book 2, heading 6) Cyprian cites, as from Jeremiah, \"This is our God, and no other shall be esteemed beside Him\" with the margin reference Baruch 3:35-37."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; ANF translation (ccel.org), Testimonies heading 6, \\\"That Christ is God\\\"\"",
+   "reason": "Under the heading \"That Christ is God\" (Book 2, heading 6) Cyprian cites, as from Jeremiah, \"This is our God, and no other shall be esteemed beside Him\" with the margin reference Baruch 3:35-37."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://intertextual.bible/p/1523\"",
+   "reason": "The page connects Baruch 3:9 with Paedagogus 1.10, where Clement writes \"wisdom and knowledge are mentioned by the same prophet\" (Jeremiah, named just before) and quotes \"Listen, Israel, to the commandments of life\"; the ANF text itself was not opened because the New Advent copy is truncated before chapter 10."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; intertextual reference page quoting the Paedagogus passage\"",
+   "reason": "The page connects Baruch 3:9 with Paedagogus 1.10, where Clement writes \"wisdom and knowledge are mentioned by the same prophet\" (Jeremiah, named just before) and quotes \"Listen, Israel, to the commandments of life\"; the ANF text itself was not opened because the New Advent copy is truncated before chapter 10."
+  }
+ ],
+ "display": {
+  "author": "Text: Baruch son of Neriah, writing in Babylon (1:1). Scholarship: unnamed authors or compiler of composite sections, 2nd-1st c. BC.",
+  "audience": "Direct: Jeconiah and the exiles in Babylon (1:3-4), then the priests and people of Jerusalem, who are to read it at the feasts (1:7, 14).",
+  "purpose": "Self-stated: to be read 'to make confession in the house of the Lord, upon the feasts and solemn days' (1:14).",
+  "function": "The canon gives no explicit indication; no canonical book cites Baruch. Reception joins it to Jeremiah.",
+  "dates": "Events: 593–582 BC. Written: 593–1 BC. First received: 593–1 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Baruch falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.35.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Quotes Bar 4:36-5:9 ('Look around Jerusalem towards the east') under the name of Jeremiah: 'And Jeremiah the prophet has pointed out ...'. Baruch is not named. Evidence: Direct (quotation, attributed to Jeremiah).",
+    "link": "https://www.newadvent.org/fathers/0103535.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Athenagoras, Plea for the Christians 9 (c. AD 177). Source type: early Christian writers to c. AD 300. Plea 9 ('The Testimony of the Prophets') gives 'The Lord is our God; no other can be compared with Him' among the words of the prophets (Moses, Isaiah and Jeremiah are named nearby). The wording resembles Bar 3:35, but the edition's footnote refers it to Isa … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10",
+    "verified": "fetched; ANF translation of Athenagoras, Plea 9, on the BKV site"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Clement of Alexandria, Paedagogus 1.10 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to use Baruch. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1523",
+    "verified": "fetched; intertextual reference page quoting the Paedagogus passage"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Cyprian, Testimonia 2.6 (c. AD 250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Bar 3:35-37 as Jeremiah. Not verified in this pass. Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iv.v.xii.iii.vii.html",
+    "verified": "fetched; ANF translation (ccel.org), Testimonies heading 6, \"That Christ is God\""
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Baruch is composite: 1:1-3:8 prose (probably translated from Hebrew), 3:9-4:4 wisdom poem, 4:5-5:9 consolation poems (with parallels to Psalms of Solomon 11); composed or compiled in the 2nd or 1st … Held by: E. Tov, The Book of Baruch (1975); C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha. Basis: Change of style and subject between sections; Hebraisms in 1:1-3:8; dependence on Dan 9 and Jeremiah; historical difficulties in 1:1-14.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Baruch is not by Jeremiah's secretary ('Very few scholars now hold that the book was composed by Jeremiah's secretary'); the first part depends on Daniel and combines two confessions put together by … Held by: Jewish Encyclopedia (1906), 'Baruch, Book of'. Basis: Not opened; basis not recorded.",
+    "link": "https://www.jewishencyclopedia.com/articles/2565",
+    "verified": "fetched; reference article (Jewish Encyclopedia, 'Baruch, Book of', by Crawford Howell Toy)"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The text claims authorship by Baruch son of Neriah in Babylon.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Baruch son of Neriah wrote this book.: confidence Contested; Contested (Jer 43:6-7; scholarship); supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The book is composite and of the 2nd-1st c. BC.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Original language of 1:1-3:8 Hebrew.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: The text's setting: the fifth year in connection with the Chaldean capture and burning of Jerusalem (1:2); the era is not stated, so both readings are recorded. Positions: fifth year of Jehoiachin's exile (cf. Ezek 1:2) (c. 593 BC; scripture (era: inference)); fifth year after the burning of Jerusalem (c. 582 BC; scripture (era: inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's own date and scholarly dating. Positions: text: Baruch in Babylon, fifth year (Bar 1:1-2) (593–582 BC; scripture); scholarship: composite, 2nd-1st c. BC (Tov; Moore; deSilva; prior knowledge, unverified) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: The text names its first hearers; scholarship infers later actual readers. Positions: exiles in Babylon, then Jerusalem at the feasts (Bar 1:3-14) (593–582 BC; scripture); Hellenistic-era Jewish readers (analyst's reckoning from the scholarly composition date) (200–1 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (Bar 1:3-4, 1:7, 1:14); later actual readers by inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

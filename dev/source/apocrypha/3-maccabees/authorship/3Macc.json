@@ -1,0 +1,588 @@
+{
+ "book": "3Macc",
+ "name": "3 Maccabees",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "3 Macc 1:1-7",
+   "link": "https://www.biblegateway.com/passage/?search=3+Maccabees+1%3A1&version=NRSVUE",
+   "states": "Philopator, learning that Antiochus had taken places under his control, marched with his forces and his sister Arsinoe to the region of Raphia, where Antiochus was encamped.",
+   "bearing": "The text sets its narrative under Ptolemy IV Philopator at the battle of Raphia; the book begins abruptly with 'Now Philopator', suggesting a lost or omitted beginning (inference)."
+  },
+  {
+   "ref": "3 Macc 6:36",
+   "link": "https://www.biblegateway.com/passage/?search=3+Maccabees+6%3A36&version=NRSVUE",
+   "states": "The Jews instituted an ordinance for their whole community for generations to keep these days as a festival, not for drinking and gluttony but because of the deliverance that came through God.",
+   "bearing": "The book records the origin of a diaspora festival; bearing on its function for Egyptian Jews."
+  },
+  {
+   "ref": "3 Macc 7:17-20",
+   "link": "https://www.biblegateway.com/passage/?search=3+Maccabees+7%3A19&version=NRSVUE",
+   "states": "Having arrived at Ptolemais (7:17), they determined to keep these days during their sojourn as days of joyfulness (7:19), registered them as sacred upon a pillar and dedicated the place of their festivity as a place of prayer (7:20) (project English text).",
+   "bearing": "A second festival foundation; the narrator writes from within the Egyptian Jewish community's memory (inference)."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "3 Macc 2:1-20; 6:1-15",
+   "link": "https://www.biblegateway.com/passage/?search=3+Maccabees+6%3A1&version=NRSVUE",
+   "states": "The prayers of Simon the high priest and of Eleazar recall God's acts: the giants, Sodom, Pharaoh, Sennacherib, the three youths in the furnace, Daniel, Jonah.",
+   "bearing": "The book draws on earlier scriptural narratives (back-references). No canonical book cites 3 Maccabees."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Against Apion 2.53-55",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Ptolemy Physco, having attacked Onias' army, seized the Jews of Alexandria with their children and wives and 'exposed [them] naked and in bonds to his elephants', making the elephants drunk; the elephants turned on Physco's friends and killed many; Physco saw a terrifying apparition forbidding him to harm the Jews, and at his concubine's entreaty relented; the Alexandrian Jews 'celebrate this day' as a deliverance from God (festival not named).",
+   "direct_or_inference": "Direct as to Josephus' story; its relation to 3 Maccabees (set under Ptolemy IV) is Inference; Josephus does not name the book",
+   "link": "https://lexundria.com/j_ap/2.53-2.55/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Codex Alexandrinus",
+   "tier": 2,
+   "date": "5th century AD (not verified)",
+   "states": "Reported by the auditor to contain 3 Maccabees, which would give a firm latest-possible date. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/Alexandrinus",
+   "verified": "fetched; reference article (Wikipedia, Codex Alexandrinus); Swete's Introduction (ccel.org/ccel/swete/greekot.iii.v.html) was also opened and gives volume ii as Hosea to 4 Maccabees",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Apostolic Canons 85",
+   "tier": 5,
+   "date": "late 4th century AD (post-AD 300 reception; not verified)",
+   "states": "Reported by the auditor to list three books of Maccabees. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bible-researcher.com/apostolic.html",
+   "verified": "fetched; Bible Research canon-list page giving the Greek (after Westcott, 1870) and an English rendering of canon 85",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Syriac (Peshitta) transmission",
+   "tier": 5,
+   "date": "date not established",
+   "states": "Reported by the auditor as a transmission witness. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.syriaca.org/work/62",
+   "verified": "fetched; reference catalogue record (Syriaca.org, '3 Maccabees (Peshitta version)')",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Composed in Greek by an Alexandrian Jew; date disputed between the late 2nd/1st century BC and the early Roman period, with arguments for the Roman period drawn from the registration (laographia) of 2:28.",
+   "holders": "M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36 (2017) (Orion abstract opened: composed 'not too long after the inauguration of the Herodian Temple', an 'Alexandrian composition'); Oxford Handbook of the Apocrypha chapter on 3 Maccabees; Wikipedia summary. Specific scholars and arguments not verified this pass.",
+   "basis": "Language; administrative terms; parallels with Esther and the Letter of Aristeas (reported).",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/orion_editor/node/112178",
+   "verified": "fetched"
+  },
+  {
+   "position": "3 Maccabees and the Jews of Egypt (journal article).",
+   "holders": "U. Rappaport, '3 Maccabees and the Jews of Egypt', Jewish Quarterly Review 99.4 (Fall 2009) 551-557 (review essay of N. C. Croy, 3 Maccabees, and J. Mélèze Modrzejewski)",
+   "basis": "Historical setting",
+   "tier": 6,
+   "link": "https://muse.jhu.edu/article/363498",
+   "verified": "fetched; Project MUSE article page"
+  },
+  {
+   "position": "Reference summary.",
+   "holders": "Jewish Virtual Library, 'Third Book of Maccabees'",
+   "basis": "Reference",
+   "tier": 6,
+   "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+   "verified": "fetched; Jewish Virtual Library reprint of the Encyclopaedia Judaica (2007) article"
+  },
+  {
+   "position": "Standard commentaries on 3 Maccabees with dating arguments (not opened; positions not recorded).",
+   "holders": "N. C. Croy, 3 Maccabees (2006); H. Anderson, in J. H. Charlesworth (ed.), OTP vol. 2 (named by the auditor; not verified)",
+   "basis": "Not consulted.",
+   "tier": 6,
+   "link": "https://libcat.library.tamu.edu/Record/in00002105908/Description",
+   "verified": "fetched; library catalogue record (Texas A&M) confirming Croy's commentary only"
+  }
+ ],
+ "conflicts": [
+  "The title 'Maccabees' is not supported by the content: the book concerns Egyptian Jews under Ptolemy IV (c. 217 BC), decades before the Maccabean revolt. Title is reception, not self-designation.",
+  "Josephus (Against Apion 2.53-55, fetched) tells an elephant story set under Ptolemy Physcon (Ptolemy VIII), with the Jews of Alexandria exposed to drunken elephants that turn on the king's friends and a day celebrated by the Alexandrian Jews; 3 Maccabees sets a similar story under Ptolemy IV Philopator. Two settings for one tradition, recorded side by side without harmonizing."
+ ],
+ "author": {
+  "summary": "Not named; unknown Jewish writer in Greek, commonly located in Alexandria (inference).",
+  "detail": "The book names no author and has no preface or colophon (it begins abruptly). No witness consulted attributes it. Provenance in Egypt is inferred from its setting and its foundation of festivals for Egyptian Jews (6:36; 7:19)."
+ },
+ "composition_date": {
+  "summary": "Not established; after the setting (217 BC); scholarship divides between Hellenistic and early Roman dates.",
+  "detail": "Terminus post quem is the setting under Ptolemy IV (reigned 221-204 BC). No witness consulted gives a terminus ante quem. Scholarship ranges from the late 2nd century BC to the 1st century AD; the analyst has not verified the arguments."
+ },
+ "original_audience": {
+  "summary": "Not stated; inferred: Jews of Egypt (the festival community of 6:36; 7:19).",
+  "detail": "The book has no address. The festival foundations for 'their whole community for generations' in Egypt make Egyptian Jews the most likely first audience; this is inference.",
+  "basis": "inference: 6:36; 7:19-20"
+ },
+ "purpose_then": {
+  "summary": "No explicit purpose; the narrative explains the origin of commemorative festival days for Egyptian Jews.",
+  "detail": "The book records the institution of days of gladness 'because of the deliverance that came through God' (6:36). Any further purpose (e.g. encouragement under civic pressure) is inference."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites it.",
+  "detail": "No canonical text cites 3 Maccabees. Its own back-references to Genesis, Exodus, Kings and Daniel situate it after those narratives."
+ },
+ "certainty": [
+  {
+   "claim": "Setting under Ptolemy IV Philopator, battle of Raphia.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (1:1)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Egyptian Jewish audience.",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Date and author.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Assess the laographia argument (2:28) for a Roman date.",
+  "Whether the book has lost its beginning.",
+  "Earliest patristic or canon-list witness (e.g. Apostolic Canons 85) not verified.",
+  "Verify the auditor-reported witnesses (Codex Alexandrinus; Apostolic Canons 85; Peshitta). If Codex Alexandrinus is confirmed, close the written lane's upper bound with it (c. AD 450).",
+  "Identify the authors of the Orion item ('The Date of III Maccabees: Additional Support for the Roman Period') and of the Project MUSE article; consult Croy and Anderson for named dating arguments."
+ ],
+ "timeline": {
+  "then": {
+   "from": -217,
+   "to": -204,
+   "basis": "Setting: Raphia and its aftermath under Ptolemy IV (BC dates conventional).",
+   "positions": [
+    {
+     "label": "battle of Raphia and following events under Ptolemy IV",
+     "from": -217,
+     "to": -204,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -217,
+   "to": null,
+   "basis": "Not established. The text-based position is open above (no verified attestation), so the lane's upper bound is open; scholarly range reported.",
+   "positions": [
+    {
+     "label": "after the setting under Ptolemy IV (1:1); no verified attestation closes the upper bound",
+     "from": -217,
+     "to": null,
+     "tiers": "scripture"
+    },
+    {
+     "label": "scholarly range, Hellenistic to early Roman (Orion item; Oxford Handbook chapter; authors not identified; not verified)",
+     "from": -150,
+     "to": 70,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -150,
+   "to": 70,
+   "basis": "Not established; Egyptian Jewish readership inferred.",
+   "positions": [
+    {
+     "label": "Egyptian Jewish readership (analyst's reckoning from the scholarly range)",
+     "from": -150,
+     "to": 70,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named; unknown Greek-writing Jew, likely Alexandrian (inference)",
+  "certainty": "Author and date not established",
+  "basis": "Setting under Ptolemy IV after Raphia (1:1). The book founds festival days for Egyptian Jews (6:36; 7:19-20). Josephus (Ap. 2.53-55) tells a similar elephant story under Ptolemy Physcon. Scholarship dates it between the later 2nd c. BC and 1st c. AD (not verified).",
+  "audience": "Not stated; Jews of Egypt inferred from the festival foundations",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 2.53-55 (c. AD 94-100). Source type: first-century writers. Ptolemy Physco, having attacked Onias' army, seized the Jews of Alexandria with their children and wives and 'exposed [them] naked and in bonds to his elephants', making the elephants drunk; the elephants turned on Physco's friends and killed many; Physco saw … Evidence: Direct as to Josephus' story; its relation to 3 Maccabees (set under Ptolemy IV) is Inference; Josephus does not name the book.",
+    "link": "https://lexundria.com/j_ap/2.53-2.55/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Codex Alexandrinus (5th century AD (not verified)). Source type: material evidence. Reported by the auditor to contain 3 Maccabees, which would give a firm latest-possible date. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Alexandrinus",
+    "verified": "fetched; reference article (Wikipedia, Codex Alexandrinus); Swete's Introduction (ccel.org/ccel/swete/greekot.iii.v.html) was also opened and gives volume ii as Hosea to 4 Maccabees"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Apostolic Canons 85 (late 4th century AD (post-AD 300 reception; not verified)). Source type: early versions and Jewish tradition. Reported by the auditor to list three books of Maccabees. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bible-researcher.com/apostolic.html",
+    "verified": "fetched; Bible Research canon-list page giving the Greek (after Westcott, 1870) and an English rendering of canon 85"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Syriac (Peshitta) transmission (date not established). Source type: early versions and Jewish tradition. Reported by the auditor as a transmission witness. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.syriaca.org/work/62",
+    "verified": "fetched; reference catalogue record (Syriaca.org, '3 Maccabees (Peshitta version)')"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek by an Alexandrian Jew; date disputed between the late 2nd/1st century BC and the early Roman period, with arguments for the Roman period drawn from the registration (laographia) of … Held by: M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36 (2017) (Orion abstract opened: composed …. Basis: Language; administrative terms; parallels with Esther and the Letter of Aristeas (reported).",
+    "link": "https://orion-bibliography.huji.ac.il/orion_editor/node/112178",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: 3 Maccabees and the Jews of Egypt (journal article). Held by: U. Rappaport, '3 Maccabees and the Jews of Egypt', Jewish Quarterly Review 99.4 (Fall 2009) 551-557 (review essay of N. C. Croy, 3 Maccabees, and J. …. Basis: Historical setting",
+    "link": "https://muse.jhu.edu/article/363498",
+    "verified": "fetched; Project MUSE article page"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Reference summary. Held by: Jewish Virtual Library, 'Third Book of Maccabees'. Basis: Reference",
+    "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+    "verified": "fetched; Jewish Virtual Library reprint of the Encyclopaedia Judaica (2007) article"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Standard commentaries on 3 Maccabees with dating arguments (not opened; positions not recorded). Held by: N. C. Croy, 3 Maccabees (2006); H. Anderson, in J. H. Charlesworth (ed.), OTP vol. 2 (named by the auditor; not verified). Basis: Not consulted.",
+    "link": "https://libcat.library.tamu.edu/Record/in00002105908/Description",
+    "verified": "fetched; library catalogue record (Texas A&M) confirming Croy's commentary only"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Setting under Ptolemy IV Philopator, battle of Raphia.: confidence High; Direct (1:1); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Egyptian Jewish audience.: confidence Moderate; Inference; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Date and author.: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of events: Setting: Raphia and its aftermath under Ptolemy IV (BC dates conventional). Positions: battle of Raphia and following events under Ptolemy IV (217–204 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "date",
+    "text": "Dates of composition: Not established. The text-based position is open above (no verified attestation), so the lane's upper bound is open; scholarly range reported. Positions: after the setting under Ptolemy IV (1:1); no verified attestation closes the upper bound (from 217 BC (later limit not established); scripture); scholarly range, Hellenistic to early Roman (Orion item; Oxford Handbook chapter; authors not identified; not verified) (150 BC – AD 70; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; Egyptian Jewish readership inferred. Positions: Egyptian Jewish readership (analyst's reckoning from the scholarly range) (150 BC – AD 70; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference: 6:36; 7:19-20",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 217–204 BC. Written: from 217 BC (later limit not established). First received: 150 BC – AD 70."
+ },
+ "sources": [
+  {
+   "title": "Orion bibliography: The Date of III Maccabees",
+   "link": "https://orion-bibliography.huji.ac.il/orion_editor/node/112178",
+   "verified": "fetched"
+  },
+  {
+   "title": "Project MUSE, 3 Maccabees and the Jews of Egypt",
+   "link": "https://muse.jhu.edu/article/363498",
+   "verified": "search"
+  },
+  {
+   "title": "Jewish Virtual Library, Third Book of Maccabees",
+   "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+   "verified": "search"
+  },
+  {
+   "title": "Josephus, Against Apion 2.53-55",
+   "link": "https://lexundria.com/j_ap/2.53-2.55/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; conflicts[1]; unresolved",
+   "change": "Opened Josephus, Against Apion 2.53-55 (lexundria) and entered it; rewrote conflicts[1] on the verified wording; added Codex Alexandrinus, Apostolic Canons 85 and the Peshitta as unverified entries; no latest-possible position added because none is verified.",
+   "reason": "The witnesses array was empty."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "internal_testimony[2]",
+   "change": "Reference widened to 7:17-20 and the statement aligned with the project text.",
+   "reason": "The arrival at Ptolemais is at 7:17, not in 7:19-20."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "scholarship; unresolved",
+   "change": "Added the standard commentaries named by the auditor as unverified; carried identification of the unnamed authors to unresolved.",
+   "reason": "No named scholar was given for any position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lane upper bound set to null (the text-based position is open above and no verified attestation closes it); holders named.",
+   "reason": "A one-sided figure may not serve as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (7 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Orion bibliography: M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36, 2017, 45-54). Abstract: the date has long been debated between the Hellenistic period in Egypt and the Roman period; Orian argues for composition 'not too long after the inauguration of the Herodian Temple in Jerusalem'; calls it an 'Alexandrian composition'. Holders amended with the author's name."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Orion bibliography: M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36, 2017, 45-54). Abstract: the date has long been debated between the Hellenistic period in Egypt and the Roman period; Orian argues for composition 'not too long after the inauguration of the Herodian Temple in Jerusalem'; calls it an 'Alexandrian composition'. Holders amended with the author's name."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Alexandrinus\"",
+   "reason": "The page dates the codex to the fifth century (INTF) and lists \"3 and 4 Maccabees, Psalm 151 and the 14 Odes\" among its Old Testament contents."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Codex Alexandrinus); Swete's Introduction (ccel.org/ccel/swete/greekot.iii.v.html) was also opened and gives volume ii as Hosea to 4 Maccabees\"",
+   "reason": "The page dates the codex to the fifth century (INTF) and lists \"3 and 4 Maccabees, Psalm 151 and the 14 Odes\" among its Old Testament contents."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://bible-researcher.com/apostolic.html\"",
+   "reason": "Canon 85 lists \"three of the Maccabees\", and the page dates the list to about AD 380."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; Bible Research canon-list page giving the Greek (after Westcott, 1870) and an English rendering of canon 85\"",
+   "reason": "Canon 85 lists \"three of the Maccabees\", and the page dates the list to about AD 380."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Project MUSE article page\"",
+   "reason": "The page identifies the item as Uriel Rappaport's review essay in JQR 99.4 (2009) on the dating, purpose and Egyptian setting of 3 Maccabees."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"Project MUSE article\" -> \"U. Rappaport, '3 Maccabees and the Jews of Egypt', Jewish Quarterly Review 99.4 (Fall 2009) 551-557 (review essay of N. C. Croy, 3 Maccabees, and J. Mélèze Modrzejewski)\"",
+   "reason": "The MUSE page names the author as Uriel Rappaport, in Jewish Quarterly Review 99.4 (2009), pp. 551-557, a review essay on books by N. Clayton Croy and Joseph Mélèze Modrzejewski."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; Jewish Virtual Library reprint of the Encyclopaedia Judaica (2007) article\"",
+   "reason": "The page, 'Third Book of Maccabees' from the Encyclopaedia Judaica (2007), dates the book \"probably ... from the first century B.C.E.\" and sets it in Egypt under Ptolemy IV Philopator."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].link",
+   "change": "null -> \"https://libcat.library.tamu.edu/Record/in00002105908/Description\"",
+   "reason": "The catalogue confirms N. Clayton Croy, 3 Maccabees (Septuagint Commentary Series; Leiden and Boston: Brill, 2006); H. Anderson's contribution to OTP vol. 2 was not checked, and no dating position is recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; library catalogue record (Texas A&M) confirming Croy's commentary only\"",
+   "reason": "The catalogue confirms N. Clayton Croy, 3 Maccabees (Septuagint Commentary Series; Leiden and Boston: Brill, 2006); H. Anderson's contribution to OTP vol. 2 was not checked, and no dating position is recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://www.syriaca.org/work/62\"",
+   "reason": "Syriaca.org lists a Peshitta version of 3 Maccabees with a Syriac incipit, its electronic text \"Based on Milan, Ambrosian Library B. 21. Inf.\" and the Leiden Peshitta Institute text as edition; it gives no date for the manuscript or the translation, consistent with the entry's 'date not established'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"none\" -> \"fetched; reference catalogue record (Syriaca.org, '3 Maccabees (Peshitta version)')\"",
+   "reason": "Syriaca.org lists a Peshitta version of 3 Maccabees with a Syriac incipit, its electronic text \"Based on Milan, Ambrosian Library B. 21. Inf.\" and the Leiden Peshitta Institute text as edition; it gives no date for the manuscript or the translation, consistent with the entry's 'date not established'."
+  }
+ ],
+ "display": {
+  "author": "Not named; unknown Jewish writer in Greek, commonly located in Alexandria (inference).",
+  "audience": "Not stated; inferred: Jews of Egypt (the festival community of 6:36; 7:19).",
+  "purpose": "No explicit purpose; the narrative explains the origin of commemorative festival days for Egyptian Jews.",
+  "function": "The canon gives no explicit indication; no canonical book cites it.",
+  "dates": "Events: 217–204 BC. Written: from 217 BC (later limit not established). First received: 150 BC – AD 70.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 2.53-55 (c. AD 94-100). Source type: first-century writers. Ptolemy Physco, having attacked Onias' army, seized the Jews of Alexandria with their children and wives and 'exposed [them] naked and in bonds to his elephants', making the elephants drunk; the elephants turned on Physco's friends and killed many; Physco saw … Evidence: Direct as to Josephus' story; its relation to 3 Maccabees (set under Ptolemy IV) is Inference; Josephus does not name the book.",
+    "link": "https://lexundria.com/j_ap/2.53-2.55/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Codex Alexandrinus (5th century AD (not verified)). Source type: material evidence. Reported by the auditor to contain 3 Maccabees, which would give a firm latest-possible date. Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Alexandrinus",
+    "verified": "fetched; reference article (Wikipedia, Codex Alexandrinus); Swete's Introduction (ccel.org/ccel/swete/greekot.iii.v.html) was also opened and gives volume ii as Hosea to 4 Maccabees"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Apostolic Canons 85 (late 4th century AD (post-AD 300 reception; not verified)). Source type: early versions and Jewish tradition. Reported by the auditor to list three books of Maccabees. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bible-researcher.com/apostolic.html",
+    "verified": "fetched; Bible Research canon-list page giving the Greek (after Westcott, 1870) and an English rendering of canon 85"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Syriac (Peshitta) transmission (date not established). Source type: early versions and Jewish tradition. Reported by the auditor as a transmission witness. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.syriaca.org/work/62",
+    "verified": "fetched; reference catalogue record (Syriaca.org, '3 Maccabees (Peshitta version)')"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek by an Alexandrian Jew; date disputed between the late 2nd/1st century BC and the early Roman period, with arguments for the Roman period drawn from the registration (laographia) of … Held by: M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36 (2017) (Orion abstract opened: composed …. Basis: Language; administrative terms; parallels with Esther and the Letter of Aristeas (reported).",
+    "link": "https://orion-bibliography.huji.ac.il/orion_editor/node/112178",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: 3 Maccabees and the Jews of Egypt (journal article). Held by: U. Rappaport, '3 Maccabees and the Jews of Egypt', Jewish Quarterly Review 99.4 (Fall 2009) 551-557 (review essay of N. C. Croy, 3 Maccabees, and J. …. Basis: Historical setting",
+    "link": "https://muse.jhu.edu/article/363498",
+    "verified": "fetched; Project MUSE article page"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: Reference summary. Held by: Jewish Virtual Library, 'Third Book of Maccabees'. Basis: Reference",
+    "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+    "verified": "fetched; Jewish Virtual Library reprint of the Encyclopaedia Judaica (2007) article"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Standard commentaries on 3 Maccabees with dating arguments (not opened; positions not recorded). Held by: N. C. Croy, 3 Maccabees (2006); H. Anderson, in J. H. Charlesworth (ed.), OTP vol. 2 (named by the auditor; not verified). Basis: Not consulted.",
+    "link": "https://libcat.library.tamu.edu/Record/in00002105908/Description",
+    "verified": "fetched; library catalogue record (Texas A&M) confirming Croy's commentary only"
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Setting under Ptolemy IV Philopator, battle of Raphia.: confidence High; Direct (1:1); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Egyptian Jewish audience.: confidence Moderate; Inference; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Date and author.: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of events: Setting: Raphia and its aftermath under Ptolemy IV (BC dates conventional). Positions: battle of Raphia and following events under Ptolemy IV (217–204 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "date",
+    "text": "Dates of composition: Not established. The text-based position is open above (no verified attestation), so the lane's upper bound is open; scholarly range reported. Positions: after the setting under Ptolemy IV (1:1); no verified attestation closes the upper bound (from 217 BC (later limit not established); scripture); scholarly range, Hellenistic to early Roman (Orion item; Oxford Handbook chapter; authors not identified; not verified) (150 BC – AD 70; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; Egyptian Jewish readership inferred. Positions: Egyptian Jewish readership (analyst's reckoning from the scholarly range) (150 BC – AD 70; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference: 6:36; 7:19-20",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

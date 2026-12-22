@@ -1,0 +1,35 @@
+{
+ "book": "Josh",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "unresolved[0]",
+   "problem": "The record leaves unverified the first-person forms in Josh 5:1 (Ketiv) and 5:6. The project's local Hebrew text settles the reading: 5:1 has the consonantal עברנו ('we had passed over', Ketiv) and 5:6 has לָתֶת לָנוּ ('to give us'). Whether they show an eyewitness writer remains interpretation.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/Josh.json 5.1 and 5.6, Hebrew column.",
+   "proposed_fix": "Replace the unresolved item with: 'Local MT confirms Ketiv עברנו (5:1) and לָתֶת לָנוּ (5:6); significance for authorship to be argued with scholarship (Pass 2).'"
+  },
+  {
+   "severity": "minor",
+   "field": "conflicts",
+   "problem": "The record bases the then-lane on 1 Kgs 6:1 (480 years) but does not record Josephus' differing chronology (Ant. 8.61, 592 years from the exodus to the temple; auditor's prior knowledge, not re-fetched because the search budget was exhausted).",
+   "evidence": "Josephus Ant. 8.61 at the project-verified host pattern lexundria.com/j_aj/8.61/wst (not fetched).",
+   "proposed_fix": "Verify and add the conflict: 1 Kgs 6:1 (480) vs Josephus Ant. 8.61 (592)."
+  },
+  {
+   "severity": "minor",
+   "field": "function_in_corpus.summary",
+   "problem": "'an incomplete \"rest\" pointing beyond itself (Heb 4:8)' adds an interpretive phrase; Heb 4:8-9 says Joshua did not give rest and that a sabbath rest remains.",
+   "evidence": "Local Heb 4:8.",
+   "proposed_fix": "Write: 'in Hebrews, as not having given the rest of which God later spoke (Heb 4:8-9)'."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[*].link; witnesses (Melito, Origen, Jerome, LXX, Qumran, inscriptions).link",
+   "problem": "All scholarship entries and the tier-2/4/5 list witnesses carry link null with verified 'none'. The record acknowledges this (unresolved: budgets exhausted), so it is not a fabrication, but the brief requires a checkable link for each source.",
+   "evidence": "Record fields; unresolved list.",
+   "proposed_fix": "Attach links in Pass 2 (Eusebius EH via newadvent.org/fathers/250104.htm and 250106.htm once found by search; Prologus Galeatus; DJD editions); until then keep verified 'none' as is."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,28 @@
+{
+ "book": "Ruth",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "conflicts[0]; author.detail; certainty[1]",
+   "problem": "The record states a tension between Baba Bathra's attribution to Samuel and the genealogy 'ending with David (4:17-22), against 1 Sam 25:1 (Samuel's death before David's reign)'. Ruth 4:17, 22 names David without the title king. On the canon's own account Samuel knew and anointed David (1 Sam 16:13), so David's birth and name fall within Samuel's lifetime. The tension exists only if the book presupposes David's kingship, which the text does not state. The conflict is therefore constructed by the analyst, not found in the sources.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Ruth.json 4.17, 4.22 ('David' without title); 1Sam.json 16.13 (Samuel anoints David). https://www.biblegateway.com/passage/?search=1+Samuel+16%3A13&version=NASB",
+   "proposed_fix": "conflicts[0]: \"Baba Bathra 14b: Samuel wrote Ruth. Ruth 4:17-22 names David without the title king; Samuel anointed David (1 Sam 16:13) and died before David reigned (1 Sam 25:1). Whether the genealogy presupposes David's kingship or fame is not stated; no conflict is established by the text itself.\" Amend author.detail accordingly, and in certainty[1] replace 'in tension with 4:17-22 and 1 Sam 25:1' with 'no tier-1 support'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[3].ref",
+   "problem": "Deut 23:3 is the English number; MT is Deut 23:4. The project's local Deut 23.3 is the verse on the mamzer.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Deut.json 23.4 'An Ammonite or a Moabite shall not enter...'.",
+   "proposed_fix": "ref: 'Deut 23:3 (MT 23:4)'."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[5]",
+   "problem": "Josephus, Antiquities 5.318-337 has no link, although the lexundria pattern is verified in BRIEF.md.",
+   "evidence": "BRIEF.md host list.",
+   "proposed_fix": "Add link https://lexundria.com/j_aj/5.318-5.337/wst after fetching, and quote it."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

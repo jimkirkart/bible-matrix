@@ -1,0 +1,50 @@
+{
+ "unit": "Zeph-01",
+ "entries_examined": 19,
+ "verses_examined": 53,
+ "verdicts": {
+  "Zeph.1.1a": "ok",
+  "Zeph.1.2a": "ok",
+  "Zeph.1.4a": "ok",
+  "Zeph.1.7a": "minor",
+  "Zeph.1.10a": "ok",
+  "Zeph.1.12a": "ok",
+  "Zeph.1.14a": "ok",
+  "Zeph.1.17a": "minor",
+  "Zeph.2.1a": "minor",
+  "Zeph.2.4a": "major",
+  "Zeph.2.8a": "minor",
+  "Zeph.2.12a": "ok",
+  "Zeph.3.1a": "ok",
+  "Zeph.3.5a": "minor",
+  "Zeph.3.8a": "ok",
+  "Zeph.3.9a": "minor",
+  "Zeph.3.11a": "minor",
+  "Zeph.3.14a": "ok",
+  "Zeph.3.18a": "ok"
+ },
+ "issues": [
+  {
+   "id": "Zeph.2.4a",
+   "criterion": 3,
+   "severity": "major",
+   "what": "The entry types the whole of 2.4-7 as the prophet's own speech and its claim drops YHWH's first-person verdict on Philistia in 2.5 ('I will destroy you until there is no inhabitant'), reducing it to 'YHWH's word is against' them, although the entry's own form criterion cites a 'first-person divine verdict'; other entries in the unit with mixed voices (1.7a, 1.17a, 2.8a, 3.5a) are typed god.",
+   "evidence": "ORIG 2.5: וְהַאֲבַדְתִּיךְ מֵאֵין יוֹשֵׁב; MORPH: וְ/הַאֲבַדְתִּי/ךְ[c/6|HC/Vhq1cs/Sp3fs]; entry speaker {type: prophet, mediator: null}; form.criterion 'הוֹי address with first-person divine verdict'; claim 'The prophet announces ... that YHWH's word is against the Cherethites and the land of the Philistines'",
+   "source": "packet Zeph-01.text.tsv line Zeph.2.5 ORIG/MORPH; Zeph-01.entries.json Zeph.2.4a",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 8,
+ "minor_examples": [
+  "Zeph.1.7a: typed speaker god although 1.7 is third-person prophetic speech (the claim and ambiguity do separate the voices); the Hab.2.20 link note quotes הַס מִפְּנֵי, but Hab has הַס מִפָּנָיו (an inflectional difference); the evaluation lumps officials and king's sons with the threshold-leapers of 1.9 who fill their masters' house with violence.",
+  "Zeph.1.17a: the claim leaves out 1.17b (blood poured out like dust, flesh like dung) and the qualifier אַךְ־נִבְהָלָה ('a sudden/terrifying end').",
+  "Zeph.2.1a: the gloss renders לֹא נִכְסָף 'not longing' but the claim says 'unashamed nation', so it silently picks a different sense from its own gloss (the verse is flagged).",
+  "Zeph.2.8a: the evaluation of Moab/Ammon is credited to YHWH at ref Zeph.2.10, a verse the entry's own ambiguity note gives to a third-person voice ('the people of YHWH of hosts').",
+  "Zeph.3.5a: the claim leaves out 3.5b וְלֹא־יוֹדֵעַ עַוָּל בֹּשֶׁת ('the unjust knows no shame'); the entry is typed god although 3.5 speaks of YHWH in the third person.",
+  "Zeph.3.9a: the claim settles who brings what in 3.10 (עֲתָרַי ... יוֹבִלוּן מִנְחָתִי: suppliants as bringers, against suppliants as the thing brought) without disclosing it; the flag covers only בַּת־פוּצַי. The form criterion names purpose infinitives (לִקְרֹא, לְעָבְדוֹ) but purposes is empty (not a mandatory marker).",
+  "Zeph.3.11a: the claim leaves out that the deeds are those 'by which you transgressed against me' (אֲשֶׁר פָּשַׁעַתְּ בִּי), and it merges the removal of the proud from the city's midst with 'no more haughty on my holy mountain'.",
+  "Zeph.1.18 (ENG): 'He will make and end' should read 'an end'. The same slip is in src/jps.tsv, so it comes from the source edition."
+ ],
+ "unit_observations": "Every heb excerpt is verbatim, all 53 verses are covered, every link target exists and shares the quoted wording, and the stated divergences (LXX 1.5 'their king', 3.8 εἰς μαρτύριον, 3.17 καινιεῖ; ketiv/qere at 2.7 and 2.9) match the LXX translation and Masoretic forms available. The main weakness is that speaker typing does not follow one rule where prophetic third-person speech and divine first-person speech mix within one entry: some such entries are typed god, others prophet. The claims generally separate the voices correctly in prose.",
+ "auditor_uncertainty": "The LXX divergences were checked only against the Brenton English translation of the LXX in matrix/src/lxxup.tsv, not the Greek, and the ketiv/qere forms from memory. The major rating for Zeph.2.4a is a judgement call: under the calibration note on speaker typing it could be minor if the omission of the 2.5 first-person verdict is not held to change what is claimed. The rendering of מֹרְאָה (3.1) as 'rebellious' was accepted as a standard lexical option although it is not disclosed as a choice."
+}

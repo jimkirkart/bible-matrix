@@ -1,0 +1,759 @@
+[
+ {
+  "id": "1Pet|witnesses|10",
+  "book": "1Pet",
+  "kind": "witnesses",
+  "index": 10,
+  "entry": {
+   "witness": "Tertullian, Scorpiace 12; Clement of Alexandria",
+   "tier": 4,
+   "date": "c. AD 200-210",
+   "states": "Tertullian and Clement quote 1 Peter as Peter's [reported by auditor, to be verified]",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  }
+ },
+ {
+  "id": "1Pet|scholarship|0",
+  "book": "1Pet",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Written by Peter (perhaps through Silvanus as secretary) from Rome before his death",
+   "holders": "Conservative scholarship; e.g. the case argued in the linked BYU Religious Studies Center study",
+   "basis": "Self-claim (1:1; 5:1); early and uncontested reception (Papias; EH 3.3); 'Babylon' read as Rome; Silvanus accounting for the Greek style.",
+   "tier": 6,
+   "link": "https://rsc.byu.edu/ministry-peter-chief-apostle/case-petrine-authorship-1-peter",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "1Sam|witnesses|7",
+  "book": "1Sam",
+  "kind": "witnesses",
+  "index": 7,
+  "entry": {
+   "witness": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings. The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Brenton's translation in the project (src/lxxup.tsv) has no text at 1 Sam 17:12 (the second introduction of David) and none at 13:1 (the defective regnal formula).",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|witnesses|8",
+  "book": "1Sam",
+  "kind": "witnesses",
+  "index": 8,
+  "entry": {
+   "witness": "Qumran manuscripts of Samuel (4QSam-a, 4QSam-b, 4QSam-c; 1QSam)",
+   "tier": 2,
+   "date": "4QSam-b reported by F. M. Cross as c. 3rd century BC; 4QSam-a 1st century BC (editors' dates, not verified in this pass)",
+   "states": "4QSam-a is reported to agree often with the Old Greek against MT and to contain a paragraph on Nahash the Ammonite's gouging of right eyes before 1 Sam 11, absent from MT (also reflected, per the editors, in Josephus' Antiquities book 6).",
+   "direct_or_inference": "Direct for the manuscripts; priority of readings is inference",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|witnesses|9",
+  "book": "1Sam",
+  "kind": "witnesses",
+  "index": 9,
+  "entry": {
+   "witness": "Tel Dan Stele",
+   "tier": 2,
+   "date": "9th century BC (editors' dating)",
+   "states": "Aramaic royal inscription mentioning 'the house of David' (bytdwd).",
+   "direct_or_inference": "Direct for a Judahite dynasty named after David by the 9th century BC; it does not bear on the authorship of Samuel.",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|0",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "The book was completed after the division of the kingdom (c. 931 BC) by an author using records of Samuel, Nathan and Gad.",
+   "holders": "C. F. Keil (Keil & Delitzsch, Commentary on Samuel); Gleason L. Archer, A Survey of Old Testament Introduction",
+   "basis": "1 Sam 27:6 ('kings of Judah', plural, presupposing the separate southern kingdom); 1 Chr 29:29; the absence of any reference to the fall of Samaria. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|1",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "Samuel incorporates earlier connected sources: an Ark Narrative (1 Sam 4-6; 2 Sam 6), a History of David's Rise (1 Sam 16 - 2 Sam 5), and a Succession Narrative or Court History (2 Sam 9-20; 1 Kgs 1-2) composed close to the events, perhaps under Solomon.",
+   "holders": "Leonhard Rost, Die Überlieferung von der Thronnachfolge Davids (1926); Gerhard von Rad (1944) on the Succession Narrative as early history-writing",
+   "basis": "Distinct styles, themes and closures of these blocks. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|2",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "A prophetic history of the late 8th century BC, shaping the story of Samuel, Saul and David around prophetic designation and rejection, preceded the Deuteronomistic edition; the David material functions as a royal apology.",
+   "holders": "P. Kyle McCarter Jr., I Samuel (Anchor Bible, 1980) and II Samuel (1984); Baruch Halpern, David's Secret Demons (2001)",
+   "basis": "Prophetic-designation scenes (1 Sam 9-10; 15; 16); defensive treatment of David's innocence in the deaths of Saul, Abner, Ishbosheth and Absalom. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|3",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 3,
+  "entry": {
+   "position": "4QSam-a and the Old Greek preserve, in many places, a text of Samuel superior to MT; MT Samuel has suffered unusually heavy scribal damage.",
+   "holders": "Frank Moore Cross; Eugene Ulrich, The Qumran Text of Samuel and Josephus (1978); Emanuel Tov",
+   "basis": "Comparison of MT, LXX and 4QSam-a; adoption of the Nahash paragraph in the NRSV. DIRECT for the variants; INFERENCE for priority.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|4",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 4,
+  "entry": {
+   "position": "Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to explain the fall of Israel and Judah as the just outcome of disobedience to the law of Deuteronomy.",
+   "holders": "Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981)",
+   "basis": "Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; the ending in exile. INFERENCE from literary features; no source names the author.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|5",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 5,
+  "entry": {
+   "position": "Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of Jehoiachin.",
+   "holders": "Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History (1981)",
+   "basis": "Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and kingdom. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|6",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 6,
+  "entry": {
+   "position": "Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN).",
+   "holders": "Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school')",
+   "basis": "Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|7",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 7,
+  "entry": {
+   "position": "The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff).",
+   "holders": "Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks')",
+   "basis": "2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|8",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 8,
+  "entry": {
+   "position": "Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book.",
+   "holders": "Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard G. Kratz, The Composition of the Narrative Books of the Old Testament (2000; Eng. 2005); Ernst Axel Knauf",
+   "basis": "Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|9",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 9,
+  "entry": {
+   "position": "Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions.",
+   "holders": "Thomas Römer, The So-Called Deuteronomistic History (2005)",
+   "basis": "Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|10",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 10,
+  "entry": {
+   "position": "Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles.",
+   "holders": "A. Graeme Auld, Kings Without Privilege (1994)",
+   "basis": "Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Sam|scholarship|11",
+  "book": "1Sam",
+  "kind": "scholarship",
+  "index": 11,
+  "entry": {
+   "position": "Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from the Masoretic Text.",
+   "holders": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999)",
+   "basis": "Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "1Tim|scholarship|2",
+  "book": "1Tim",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "1 and 2 Timothy are by Paul (with secretarial help), and the case against authenticity is weaker than usually presented.",
+   "holders": "L. T. Johnson, The First and Second Letters to Timothy (Anchor Bible 35A, 2001).",
+   "basis": "Each letter is to be read on its own rather than as a block; diversity of the undisputed letters; the role of secretaries and co-authors; external attestation.",
+   "tier": 6,
+   "link": "https://denverjournal.denverseminary.edu/?p=10325",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "1Tim|scholarship|3",
+  "book": "1Tim",
+  "kind": "scholarship",
+  "index": 3,
+  "entry": {
+   "position": "P46's lost ending is not evidence for or against the Pastorals in the codex.",
+   "holders": "J. Duff (1998); B. Nongbri (2022), as summarized in the fetched P46 article.",
+   "basis": "Codicological reconstruction.",
+   "tier": 6,
+   "link": "https://resolve.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Chr|witnesses|3",
+  "book": "2Chr",
+  "kind": "witnesses",
+  "index": 3,
+  "entry": {
+   "witness": "Septuagint title 'Paraleipomena' ('things omitted / passed over')",
+   "tier": 5,
+   "date": "Greek translation, date not fixed in this pass",
+   "states": "The Greek tradition names the two books 'Paraleipomena', treating them as supplementary to Samuel-Kings, and divides them into two books; the Hebrew title is 'Divre hayyamim' ('events of the days'). Recorded from the analyst's knowledge; not linked in this pass.",
+   "direct_or_inference": "Direct (to be verified)",
+   "link": null,
+   "verified": null
+  }
+ },
+ {
+  "id": "2Chr|witnesses|4",
+  "book": "2Chr",
+  "kind": "witnesses",
+  "index": 4,
+  "entry": {
+   "witness": "Jewish Encyclopedia (1906), 'Chronicles, Books of'",
+   "tier": 6,
+   "date": "1901-1906",
+   "states": "Encyclopedia article on authorship and date (returned by search; not opened).",
+   "direct_or_inference": "Report",
+   "link": "https://www.jewishencyclopedia.com/articles/4371-chronicles-books-of.html",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Chr|scholarship|2",
+  "book": "2Chr",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "Date of composition in the fourth century BC: Williamson mid-fourth century (c. 350 BC); Japhet end of the Persian or beginning of the Hellenistic period (late fourth century).",
+   "holders": "H. G. M. Williamson, 1 and 2 Chronicles (NCBC, 1982); Sara Japhet, I & II Chronicles (OTL, 1993)",
+   "basis": "The genealogy of 1 Chr 3:17-24, the darics of 1 Chr 29:7, language, and the relation to Ezra-Nehemiah. Recorded from the analyst's knowledge of the works; the HUJI record of Japhet's 1968 article was returned by search and not opened; neither commentary was opened in this pass.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: positions from the analyst's prior knowledge, unverified"
+  }
+ },
+ {
+  "id": "2Chr|scholarship|3",
+  "book": "2Chr",
+  "kind": "scholarship",
+  "index": 3,
+  "entry": {
+   "position": "Overview of Ezra-Nehemiah and Chronicles (texts, versions, composition).",
+   "holders": "Encyclopaedia Britannica, 'Biblical literature: Ezra, Nehemiah, and Chronicles'",
+   "basis": "Returned by search; not opened.",
+   "tier": 6,
+   "link": "https://www.britannica.com/topic/biblical-literature/Ezra-Nehemiah-and-Chronicles",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Cor|scholarship|1",
+  "book": "2Cor",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "2 Corinthians is a composite of two or more letters (e.g. chs. 1-9 and 10-13; chs. 8 and 9 separate; 6:14-7:1 an insertion); alternatively, a unity.",
+   "holders": "Partition theories discussed by Ehrman ('Is 2 Corinthians Five Letters?') and in Cambridge's 'Reconstructing Paul's Corinthian Correspondence'; names of individual holders (e.g. Bornkamm, Betz, Furnish, Thrall) not verified in this pass.",
+   "basis": "The abrupt change of tone at ch. 10; apparent doublets in chs. 8-9; the break in thought at 6:14-7:1. No manuscript is reported to transmit the parts separately (to be verified).",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/is-2-corinthians-five-letters/",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Esd|witnesses|0",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 0,
+  "entry": {
+   "witness": "Clement of Alexandria, Stromata 3.16",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to quote 4 Ezra 5:35 as 'Esdras the prophet'. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  }
+ },
+ {
+  "id": "2Esd|witnesses|1",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 1,
+  "entry": {
+   "witness": "Epistle of Barnabas 12:1",
+   "tier": 4,
+   "date": "c. AD 100-135 (date debated)",
+   "states": "Reported by the auditor as a parallel to 4 Ezra 4:33 and 5:5; does not name Ezra. Not verified in this pass.",
+   "direct_or_inference": "Inference (parallel without attribution), if verified",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  }
+ },
+ {
+  "id": "2Esd|witnesses|2",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 2,
+  "entry": {
+   "witness": "Latin manuscripts (e.g. Codex Sangermanensis, AD 822) and the Syriac (Ambrosian codex)",
+   "tier": 2,
+   "date": "9th century AD and earlier (dates not verified)",
+   "states": "Reported by the auditor as the material basis of the versional statements the record makes (via Stone). Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  }
+ },
+ {
+  "id": "2Esd|witnesses|4",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 4,
+  "entry": {
+   "witness": "Jerome, Against Vigilantius 7",
+   "tier": 5,
+   "date": "c. AD 406 (post-AD 300 reception)",
+   "states": "Reported by the auditor as a further rejection of the fourth book of Esdras. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  }
+ },
+ {
+  "id": "2Esd|scholarship|2",
+  "book": "2Esd",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "Origin and text of 6 Ezra.",
+   "holders": "T. A. Bergren, Sixth Ezra: The Text and Origin (OUP)",
+   "basis": "Textual study",
+   "tier": 6,
+   "link": "https://academic.oup.com/book/49953",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Esd|scholarship|3",
+  "book": "2Esd",
+  "kind": "scholarship",
+  "index": 3,
+  "entry": {
+   "position": "Recensions of 5 Ezra.",
+   "holders": "R. A. Kraft (publication page)",
+   "basis": "Textual study",
+   "tier": 6,
+   "link": "https://ccat.sas.upenn.edu/gopher/other/journals/kraftpub/Recensions%20of%205%20Ezra",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Esd|scholarship|4",
+  "book": "2Esd",
+  "kind": "scholarship",
+  "index": 4,
+  "entry": {
+   "position": "Reference summary.",
+   "holders": "Encyclopaedia Britannica, 'Second Book of Esdras'",
+   "basis": "Reference",
+   "tier": 6,
+   "link": "https://www.britannica.com/topic/Second-Book-of-Esdras",
+   "verified": "search"
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|6",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 6,
+  "entry": {
+   "witness": "Septuagint (Old Greek) 3-4 Kingdoms (= 1-2 Kings)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the third and fourth books of 'Kingdoms', continuous with Samuel. The Greek of 3 Kingdoms differs from MT in order and content, including additional summary passages on Solomon (the so-called miscellanies after 1 Kgs 2:35 and 2:46) and an alternative account of Jeroboam's rise (after 1 Kgs 12:24).",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|7",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 7,
+  "entry": {
+   "witness": "Qumran manuscripts of Kings (4QKgs, 5QKgs, 6QpapKgs)",
+   "tier": 2,
+   "date": "2nd-1st century BC (editors' dates, not verified in this pass)",
+   "states": "Fragmentary copies; give a latest possible date for the text they preserve.",
+   "direct_or_inference": "Direct (existence)",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|8",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 8,
+  "entry": {
+   "witness": "Mesha Stele (Moabite Stone)",
+   "tier": 2,
+   "date": "c. 840 BC (editors' dating)",
+   "states": "Mesha king of Moab records that Omri king of Israel had oppressed Moab and that Mesha later threw off Israel's rule.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 3:4-5 (Mesha's rebellion after Ahab's death); does not bear on authorship.",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|9",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 9,
+  "entry": {
+   "witness": "Kurkh Monolith of Shalmaneser III",
+   "tier": 2,
+   "date": "853 BC (battle of Qarqar)",
+   "states": "Lists 'Ahab the Israelite' among the coalition at Qarqar.",
+   "direct_or_inference": "Direct for Ahab's reign at 853 BC; an anchor of the absolute chronology of Kings. Kings does not mention Qarqar.",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|10",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 10,
+  "entry": {
+   "witness": "Black Obelisk of Shalmaneser III",
+   "tier": 2,
+   "date": "c. 841 BC",
+   "states": "Depicts tribute of 'Jehu son of Omri'.",
+   "direct_or_inference": "Direct for Jehu (2 Kgs 9-10); anchor for the absolute chronology.",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|11",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 11,
+  "entry": {
+   "witness": "Annals of Sennacherib (Taylor and Chicago prisms)",
+   "tier": 2,
+   "date": "701 BC campaign",
+   "states": "Sennacherib records shutting up Hezekiah of Judah in Jerusalem and receiving tribute.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 18:13-16; the accounts differ in outcome emphasis (2 Kgs 19:35-37).",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|12",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 12,
+  "entry": {
+   "witness": "Babylonian Chronicle (ABC 5) and Jehoiachin ration tablets",
+   "tier": 2,
+   "date": "597 BC capture of Jerusalem; ration tablets from Babylon in the 590s-580s BC",
+   "states": "The Chronicle records Nebuchadnezzar's capture of 'the city of Judah' and appointment of a king of his choice; ration tablets list rations for 'Ya'ukin, king of Judah' and his sons in Babylon.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 24:10-17 and 25:27-30 (Jehoiachin as a royal captive in Babylon).",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|witnesses|13",
+  "book": "2Kgs",
+  "kind": "witnesses",
+  "index": 13,
+  "entry": {
+   "witness": "Babylonian king lists and documents for Amel-Marduk (Evil-merodach)",
+   "tier": 2,
+   "date": "reign 562-560 BC (conventional chronology)",
+   "states": "Amel-Marduk's accession in 562 BC.",
+   "direct_or_inference": "Direct anchor for 2 Kgs 25:27 'in the year that he began to reign': the release of Jehoiachin falls in 562/561 BC.",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|0",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Kings was composed by one author in the Babylonian exile after 561 BC (the last event), using official annals that the book cites by name; the Jeremianic tradition is possible but not demonstrable.",
+   "holders": "Gleason L. Archer, A Survey of Old Testament Introduction; C. F. Keil (Keil & Delitzsch, Commentary on Kings)",
+   "basis": "2 Kgs 25:27-30; the source citations; the uniform evaluative formulas; absence of any reference to the return under Cyrus. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|1",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "The absolute chronology of the kings can be reconciled with Assyrian and Babylonian synchronisms by co-regencies, accession- and non-accession-year reckoning, and differing new-year reckonings in Israel and Judah; division of the kingdom 931/930 BC.",
+   "holders": "Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings (1951; 3rd ed. 1983)",
+   "basis": "Kings' synchronisms (e.g. 1 Kgs 15:1, 9; 22:51) with Assyrian eponym lists and the Kurkh and Black Obelisk inscriptions. INFERENCE (reconstruction).",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|2",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "Alternative absolute chronology: Solomon's accession c. 961, division 922 BC.",
+   "holders": "William F. Albright (1945)",
+   "basis": "Different treatment of the regnal data, with emendations. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|3",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 3,
+  "entry": {
+   "position": "Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to explain the fall of Israel and Judah as the just outcome of disobedience to the law of Deuteronomy.",
+   "holders": "Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981)",
+   "basis": "Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; the ending in exile. INFERENCE from literary features; no source names the author.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|4",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 4,
+  "entry": {
+   "position": "Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of Jehoiachin.",
+   "holders": "Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History (1981)",
+   "basis": "Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and kingdom. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|5",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 5,
+  "entry": {
+   "position": "Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN).",
+   "holders": "Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school')",
+   "basis": "Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|6",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 6,
+  "entry": {
+   "position": "The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff).",
+   "holders": "Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks')",
+   "basis": "2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|7",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 7,
+  "entry": {
+   "position": "Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book.",
+   "holders": "Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard G. Kratz, The Composition of the Narrative Books of the Old Testament (2000; Eng. 2005); Ernst Axel Knauf",
+   "basis": "Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|8",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 8,
+  "entry": {
+   "position": "Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions.",
+   "holders": "Thomas Römer, The So-Called Deuteronomistic History (2005)",
+   "basis": "Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|9",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 9,
+  "entry": {
+   "position": "Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles.",
+   "holders": "A. Graeme Auld, Kings Without Privilege (1994)",
+   "basis": "Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ },
+ {
+  "id": "2Kgs|scholarship|10",
+  "book": "2Kgs",
+  "kind": "scholarship",
+  "index": 10,
+  "entry": {
+   "position": "Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from the Masoretic Text.",
+   "holders": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999)",
+   "basis": "Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ }
+]

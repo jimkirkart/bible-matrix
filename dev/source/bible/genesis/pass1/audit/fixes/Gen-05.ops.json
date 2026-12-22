@@ -1,0 +1,121 @@
+{
+ "unit": "Gen-05",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Gen.36.9a",
+   "finding": "Gen.36.9 (verse, ENG): 'the father of a the Edomites': a stray footnote letter 'a' remains in the displayed JPS text.",
+   "reason": "The displayed English of Gen 36:9 still reads 'the father of a the Edomites'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray footnote letter from the Torah English display ('the father of the Edomites')."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.42.1a",
+   "finding": "Gen.42.5 (verse, ENG): 'the land of Caanan' is misspelled; JPS reads 'Canaan'.",
+   "reason": "The displayed English of Gen 42:5 still reads 'Caanan'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'Canaan'."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.35.16a",
+   "ref": "Gen.30.24",
+   "reason": "Gen 30:24 (יֹסֵף יְהוָה לִי בֵּן אַחֵר) and Gen 35:17 (כִּי־גַם־זֶה לָךְ בֵּן) share only the common noun בֵּן, and the text does not mark the birth as the fulfilment of Rachel's wish; the reverse link was removed on the same ground."
+  },
+  {
+   "op": "set",
+   "id": "Gen.36.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "רָב מִשֶּׁבֶת יַחְדָּו is a comparative of excess ('too great to dwell together'): it measures the property against a capacity and sets nothing over anything else, so it is not a ranking."
+  },
+  {
+   "op": "retarget",
+   "id": "Gen.36.15a",
+   "ref": "1Chr.1.51",
+   "new": "1Chr.1.36",
+   "note": "בְּנֵי אֱלִיפַז … תֵּימָן … אוֹמָר … צְפוֹ … קְנַז (Gen 36:15) / בְּנֵי אֱלִיפָז תֵּימָן וְאוֹמָר צְפִי … קְנַז (1Chr 1:36)",
+   "reason": "1 Chr 1:51-54 parallels Gen 36:40-43 and shares only the word אַלּוּף with 36:15-19; the names of Eliphaz's sons that 36:15 lists stand together in 1 Chr 1:36, so the link is moved there and quotes the shared names."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.36.31a",
+   "ref": "Gen.35.11",
+   "reason": "Gen 36:31 (לִפְנֵי מְלָךְ־מֶלֶךְ לִבְנֵי יִשְׂרָאֵל) and Gen 35:11 (וּמְלָכִים מֵחֲלָצֶיךָ יֵצֵאוּ) share only the common root מלך; the text draws no connection between the Edomite king list and the promise, so the link rests on theme."
+  },
+  {
+   "op": "set",
+   "id": "Gen.37.31a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation named no one evaluated and its own note conceded that the text gives no verdict word; the narrator reports the brothers' act without evaluating it, so no evaluation stands in the text."
+  },
+  {
+   "op": "set",
+   "id": "Gen.38.11a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Judah",
+     "of": "Judah",
+     "ref": "Gen.38.26",
+     "note": "Judah later admits that he did not give Tamar to Shelah his son (צָדְקָה מִמֶּנִּי כִּי־עַל־כֵּן לֹא־נְתַתִּיהָ לְשֵׁלָה בְנִי); the narrator states in 38:14 that Shelah had grown up and she had not been given to him as wife."
+    }
+   ],
+   "reason": "The evaluation had evaluator 'text' and named no one evaluated; the verdict on Judah's withholding of Shelah is Judah's own admission in 38:26."
+  },
+  {
+   "op": "set",
+   "id": "Gen.38.25a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Judah",
+     "of": "Tamar and Judah",
+     "ref": "Gen.38.26",
+     "note": "Judah evaluates Tamar and himself explicitly: צָדְקָה מִמֶּנִּי."
+    }
+   ],
+   "reason": "The note states that Judah is the one who evaluates and that Tamar and Judah himself are evaluated; the fields had evaluator 'text' and of 'Judah'."
+  },
+  {
+   "op": "set",
+   "id": "Gen.38.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "זֶה יָצָא רִאשֹׁנָה states birth order; a sequence word is not a ranking, and the text compares the twins in no other way."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.41.17a",
+   "finding": "Gen.41.17a: 'לֹא־רָאִיתִי כָהֵנָּה … לָרֹעַ' is recorded as a ranking. It is an expression of extreme degree, not a ranking of importance.",
+   "reason": "The text compares the lean cows with every cow in the land of Egypt (לֹא־רָאִיתִי כָהֵנָּה בְּכָל־אֶרֶץ מִצְרַיִם לָרֹעַ), an explicit comparison that sets them below all others; under the governing rule a comparative of this kind is a ranking, unlike a bare intensifier, so the entry stands."
+  },
+  {
+   "op": "set",
+   "id": "Gen.41.37a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "Joseph",
+     "ref": "Gen.41.39",
+     "note": "Pharaoh evaluates Joseph as one with רוּחַ אֱלֹהִים and unmatched in discernment (אֵין־נָבוֹן וְחָכָם כָּמוֹךָ)."
+    }
+   ],
+   "reason": "The note states that Pharaoh evaluates Joseph; the fields had evaluator 'text' and of 'Pharaoh'."
+  },
+  {
+   "op": "set",
+   "id": "Gen.41.47a",
+   "field": "priority",
+   "value": null,
+   "reason": "כִּי־אֵין מִסְפָּר states that the grain could not be counted; it compares nothing with anything else and is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gen.42.35a",
+   "field": "claim",
+   "value": "The narrator states that all found their silver and were afraid; Jacob accuses them of bereaving him and refuses to send Benjamin despite Reuben's pledge of his two sons, saying that Benjamin's brother is dead and he alone is left, and that harm would bring his grey hair down to Sheol.",
+   "reason": "Gen 42:38 says only כִּי־אָחִיו מֵת וְהוּא לְבַדּוֹ נִשְׁאָר ('his brother is dead and he alone is left'); 'of his mother' was the analyst's addition."
+  }
+ ],
+ "unitemised": []
+}

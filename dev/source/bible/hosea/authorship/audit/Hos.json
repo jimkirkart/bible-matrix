@@ -1,0 +1,42 @@
+{
+ "book": "Hos",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Hos 14:9 (MT 14:10); Hos 13:16 in timeline (MT 14:1); Hos 1:10 (MT 2:1); Hos 2:23 (MT 2:25). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "composition_date.summary",
+   "problem": "'c. 790-715 BC' does not agree with the then lane (-792..-686), which runs to the end of Hezekiah's reign named in 1:1.",
+   "evidence": "Record fields.",
+   "proposed_fix": "Write 'c. 792-686 BC (conventional dates for Uzziah to Hezekiah)'."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The read lane has no position for the redaction of the Twelve (-540..-250), although the written lane records it; first reception on that position is therefore not plotted.",
+   "evidence": "Comparison of timeline.written and timeline.read positions.",
+   "proposed_fix": "Add the corresponding read position(s) with the same range and tiers as the written position(s), marked as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Origen's list of the twenty-two books as quoted by Eusebius (EH 6.25) omits the Twelve, although the count requires them; this is commonly regarded as an accidental omission (auditor's knowledge, not re-fetched). It is a known feature of a major witness for the Twelve and is not recorded.",
+   "evidence": "Shared witness list (Baba Bathra, Josephus, Melito, Qumran, Seder Olam, Jerome).",
+   "proposed_fix": "Add Origen (EH 6.25) as a tier-4 witness with the omission stated and the explanation labelled as scholarly inference."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[2Esd 1:39-40].states",
+   "problem": "The quotation begins at 'Hosea', omitting that the list of leaders opens with 'Abraham, Isaac, and Jacob' (1:39).",
+   "evidence": "Local 2Esd.json 1.39: 'Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas'.",
+   "proposed_fix": "Write: \"Lists as leaders 'Abraham, Isaac and Jacob' and then 'Hosea and Amos and Micah ... and Malachi, who is also called the messenger of the Lord'.\""
+  }
+ ],
+ "verdict": "sound with corrections"
+}

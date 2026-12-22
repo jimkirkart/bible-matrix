@@ -1,0 +1,330 @@
+[
+ {
+  "id": "Bel|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "The BKV text of Hippolytus On Daniel (https://bkv.unifr.ch/works/cpg-1873/versions/on-daniel/divisions) was opened at its preface only, which names Susanna but not Bel; later divisions not opened."
+ },
+ {
+  "id": "Bel|witnesses|9",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/Papyrus_967",
+  "verified": "fetched; reference article (Wikipedia, Papyrus 967)",
+  "correction": {
+   "field": "states",
+   "new": "Papyrus 967, 'a 3rd-century CE' manuscript, contains the Old Greek (pre-Hexaplaric) Daniel including Bel and the Dragon and Susanna, in the order in which 'the story of Susanna in the bath (Dan 13) follows the story of Bel and the dragon (Dan 14)'; Ezekiel precedes Daniel in the codex. Date: 3rd century AD.",
+   "reason": "The article gives the date as '3rd-century CE' and states that Susanna follows Bel and the Dragon; a cited scholar calls it 'the only pre-Hexaplaric witness to the OG version of Daniel'."
+  },
+  "note": "The report that P967 contains Bel is confirmed; the date and the order of the additions are now stated from the page."
+ },
+ {
+  "id": "Col|witnesses|3",
+  "outcome": "verified",
+  "link": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+  "verified": "fetched; Church and Brodribb translation of Annals 14 (Internet Classics Archive)",
+  "correction": null,
+  "note": "The translation reads 'One of the famous cities of Asia, Laodicea, was that same year overthrown by an earthquake' and says it recovered from its own resources without Roman aid; only Laodicea is named, under the year preceding the consulship of Caesonius Paetus and Petronius Turpilianus (AD 61), that is AD 60."
+ },
+ {
+  "id": "Col|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Dan|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Two 4Q174 pages were opened (virtualreligion.net/iho/4Qflor.html, intertextual.bible/book/4q174/chapter/1); neither contains the column citing 'the book of Daniel the prophet'."
+ },
+ {
+  "id": "Dan|witnesses|12",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/works/cpg-1873/versions/on-daniel/divisions",
+  "verified": "fetched; English text of Hippolytus, On Daniel (CPG 1873), Bibliothek der Kirchenväter, preface only",
+  "correction": {
+   "field": "states",
+   "new": "Hippolytus' commentary On Daniel survives; its preface ('Preface by the most holy Hippolytus, (Bishop) of Rome') presents Daniel as having 'appeared as the vindicator of Susanna'. Its standing as the earliest surviving Christian commentary on a biblical book was not checked; the page gives no date of composition.",
+   "reason": "The page opened contains the preface with these words; it states no date and makes no claim about priority."
+  },
+  "note": "The existence of the work and its treatment of Susanna as part of Daniel are confirmed; the auditor's priority claim and the date c. AD 204 remain unverified."
+ },
+ {
+  "id": "Eccl|witnesses|7",
+  "outcome": "corrected",
+  "link": "https://dornsife.usc.edu/wsrp/qohelet-ecclesiastes/",
+  "verified": "fetched; USC West Semitic Research Project page on 4Q109",
+  "correction": {
+   "field": "date",
+   "new": "4Q109 (4QQoh a): about 175-150 BC (USC West Semitic Research Project); the date of 4Q110 (4QQoh b) is not given on the page opened.",
+   "reason": "The page reads: 'This fragment is among the oldest of the Dead Sea Scrolls found at Qumran, dating from about 175-150 BCE', and says it contains text from chapters 5 to 7."
+  },
+  "note": "The earliest Qumran copy of Ecclesiastes is dated to the first half of the 2nd century BC, which supports the entry's statement."
+ },
+ {
+  "id": "Eccl|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Eccl|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Eccl|scholarship|5",
+  "outcome": "pending",
+  "link": "https://bibleinterp.arizona.edu/node/3398",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Eccl|scholarship|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "EpJer|scholarship|1",
+  "outcome": "pending",
+  "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Eph|witnesses|9",
+  "outcome": "verified",
+  "link": "https://www.newadvent.org/fathers/02104.htm",
+  "verified": "fetched",
+  "correction": null,
+  "note": "Stromata 4.8 (ANF translation) reads: 'Wherefore also in the Epistle to the Ephesians it is written, \"Subjecting yourselves one to another in the fear of God.\"' (Eph 5:21)."
+ },
+ {
+  "id": "Esth|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Esth|scholarship|2",
+  "outcome": "pending",
+  "link": "https://repository.upenn.edu/handle/20.500.14332/37780",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Ezek|witnesses|6",
+  "outcome": "corrected",
+  "link": "https://tertullian.org/fathers/jerome_preface_ezekiel.htm",
+  "verified": "fetched; English translation by K. P. Edgecomb (2006); NPNF2-06 dates the preface c. 393",
+  "correction": {
+   "field": "states",
+   "new": "Jerome's prologue to Ezekiel (c. 393) states that 'The Prophet Ezekiel was led captive with Joachin king of Judah to Babylon' and that 'in his thirtieth year of age, and in the fifth year of the captivity, he began to speak to his fellow captives'; it calls his style 'neither greatly eloquent nor excessively rustic' and the book's beginning and end 'wrapped in great obscurities'.",
+   "reason": "These sentences appear in the translation opened."
+  },
+  "note": "Jerome takes the prophet among the exiles in Babylon as the speaker of the book."
+ },
+ {
+  "id": "Ezek|witnesses|7",
+  "outcome": "verified",
+  "link": "https://www.sefaria.org/Shabbat.13b.8",
+  "verified": "fetched; Sefaria segment returned only its opening ('that man is remembered for the good, and his name is Ḥananya ben Ḥizkiya ... if not for him, the book of Ezekiel would'), completed by the reference article https://en.wikipedia.org/wiki/Hananiah_ben_Hezekiah_ben_Garon",
+  "correction": null,
+  "note": "The reference article, citing Shabbat 13b, gives 'If it were not him, the Book of Ezekiel would have been hidden' and the story of the 300 barrels of oil by which he resolved 'the contradictions of the Book of Ezekiel' (it cites Menachot 45b for that story), which supports the entry."
+ },
+ {
+  "id": "Ezek|scholarship|2",
+  "outcome": "pending",
+  "link": "https://www.lehmanns.ch/media/87289752",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Hag|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Heb|scholarship|2",
+  "outcome": "pending",
+  "link": "https://cambridge.org/core/journals/harvard-theological-review/article/epistle-to-the-hebrews-and-the-pauline-letter-collection/466EE75058095B9737E1A4C60863EDD0",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Isa|witnesses|9",
+  "outcome": "corrected",
+  "link": "https://tertullian.org/fathers/jerome_preface_isaiah.htm",
+  "verified": "fetched; English translation by K. P. Edgecomb (2006); NPNF2-06 dates the preface c. 393",
+  "correction": {
+   "field": "states",
+   "new": "Jerome's prologue to Isaiah (c. 393) treats Isaiah as the author and praises his style ('a man noble and of urbane elegance'), says the book is spoken 'not only by a prophet, but by an evangelist', places his ministry 'when the ten tribes had not yet been led into captivity', and says he 'indicated the return of the people to Judea after the Babylonian captivity'; it says nothing on the authorship of the later chapters.",
+   "reason": "The translation opened contains these sentences and no discussion of multiple authorship."
+  },
+  "note": "Jerome reads the whole book, including the return from Babylon, as Isaiah's prophecy."
+ },
+ {
+  "id": "Isa|scholarship|2",
+  "outcome": "pending",
+  "link": "https://openlibrary.org/books/OL6086476M/The_unity_of_Isaiah",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Isa|scholarship|3",
+  "outcome": "pending",
+  "link": "https://academic.oup.com/book/27499",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Jas|witnesses|5",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/Epistle_of_James",
+  "verified": "fetched; reference article only, the Greek text of Origen's Commentary on John book 19 not opened",
+  "correction": {
+   "field": "states",
+   "new": "Origen is reported by the reference article as giving the first explicit references to the Epistle of James (e.g. Commentary on John 19.23); the wording 'the epistle current under the name of James' is not confirmed by the page opened.",
+   "reason": "The page reads: 'The first explicit references to the Epistle of James are found in the writings of Origen of Alexandria (e.g. Comm. on John., 19.23) in the third century.' The phrase 'current under the name of James' does not appear."
+  },
+  "note": "The reference article supports the citation and its priority but not the quoted wording; the primary text remains unopened."
+ },
+ {
+  "id": "Jas|witnesses|6",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/Epistle_of_James",
+  "verified": "fetched; reference article (Wikipedia, Epistle of James)",
+  "correction": null,
+  "note": "The article lists Papyrus 20 (early 3rd century) and Papyrus 23 (c. 250) among the earliest manuscripts and states that 'The earliest extant manuscripts of James date to the mid-to-late 3rd century.'"
+ },
+ {
+  "id": "Jas|scholarship|0",
+  "outcome": "verified",
+  "link": "https://yalebooks.yale.edu/book/9780300139907/letter-james",
+  "verified": "fetched; publisher's page confirming the work and the holder's position",
+  "correction": null,
+  "note": "Yale University Press describes L. T. Johnson's commentary: 'Johnson boldly identifies the first-century author as none other than James, the brother of Jesus Christ.' (The page does not show the series number or date.)"
+ },
+ {
+  "id": "Jas|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/Epistle_of_James",
+  "verified": "fetched; reference article (Wikipedia, Epistle of James)",
+  "correction": {
+   "field": "link",
+   "new": "https://en.wikipedia.org/wiki/Epistle_of_James",
+   "reason": "The recorded link (wiki/James_1) is a chapter page; the article on the epistle states it is 'dated between the mid-1st and mid-2nd century AD' and sets out the traditional attribution to James the brother of Jesus against the view that 'the real author chose to write under the name James'."
+  },
+  "note": "The article summarizes both authorship positions and their dates, and observes that 'The historiographic debate currently seems to be leaning to the side of those in favor of early dating.'"
+ },
+ {
+  "id": "Jdt|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Jdt|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "New Advent Stromata IV (https://www.newadvent.org/fathers/02104.htm) was opened, but the stored copy is cut off in chapter 12, so chapter 19 could not be read; Stromata II not opened."
+ },
+ {
+  "id": "Jdt|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Jer|witnesses|8",
+  "outcome": "corrected",
+  "link": "https://tertullian.org/fathers/jerome_preface_jeremiah.htm",
+  "verified": "fetched; English translation by K. P. Edgecomb (2006); NPNF2-06 dates the preface c. 393",
+  "correction": {
+   "field": "states",
+   "new": "Jerome's prologue to Jeremiah (c. 393) calls Jeremiah 'more rustic in style than Isaiah and Hosea', states that he corrected 'the order of visions, which is entirely confused among the Greeks and Latins', and that 'the Book of Baruch, his scribe, which is neither read nor found among the Hebrews, we have omitted'.",
+   "reason": "These sentences appear in the translation opened."
+  },
+  "note": "The prologue bears on the book's arrangement (Greek versus Hebrew order) and excludes Baruch, attributing him the role of Jeremiah's scribe."
+ },
+ {
+  "id": "Jer|scholarship|2",
+  "outcome": "pending",
+  "link": "https://www.thegospelcoalition.org/themelios/article/jeremiah-prophet-and-book/",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Job|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Job|scholarship|2",
+  "outcome": "pending",
+  "link": "https://cal.huc.edu/newsletter/Zuckreed.html",
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Josh|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Josh|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ },
+ {
+  "id": "Josh|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached in round 3 (fetch allocation of about 20 used)",
+  "correction": null,
+  "note": "Not checked in round 3; the existing entry is unchanged."
+ }
+]

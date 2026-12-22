@@ -1,0 +1,3824 @@
+{
+ "date": "2026-12-15",
+ "note": "Written at the end of step 1. Passage ids for joined passages: 2Chr.1.7b, 2Chr.5.11b, 2Chr.7.12b, 2Chr.20.35b, 2Chr.25.7b, 2Chr.33.7b, 2Chr.33.10b.",
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "Solomon son of David was established over his kingdom, with YHWH his God with him making him exceedingly great.",
+   "boundaryWording": "1.2: \"וַיֹּאמֶר שְׁלֹמֹה לְכָל־יִשְׂרָאֵל\"",
+   "pass1": [
+    "2Chr.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.2-1.6",
+   "point": "Solomon led the whole assembly to the high place at Gibeon because the tent of meeting and Bezalel's bronze altar were there, and offered a thousand burnt offerings before YHWH.",
+   "boundaryWording": "1.7: \"בַּלַּיְלָה הַהוּא נִרְאָה אֱלֹהִים\"",
+   "pass1": [
+    "2Chr.1.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.7-1.10",
+   "point": "God appeared by night inviting Solomon to ask, and Solomon, recalling God's loyal love to David, asked wisdom and knowledge to lead and judge God's great people.",
+   "boundaryWording": "1.11: \"וַיֹּאמֶר־אֱלֹהִים לִשְׁלֹמֹה יַעַן\"",
+   "pass1": [
+    "2Chr.1.7a",
+    "2Chr.1.8a"
+   ],
+   "change": "join",
+   "reason": "1:7 is only God's offer ('שְׁאַל מָה אֶתֶּן־לָךְ'); the point of offer and request is completed in 1:8-10, so Pass 1 divided one exchange; God's reply (1:11-12) remains its own passage."
+  },
+  {
+   "range": "1.11-1.12",
+   "point": "God, because wisdom was what was in Solomon's heart, granted wisdom and knowledge and added riches, possessions and honour beyond all kings before and after.",
+   "boundaryWording": "1.13: \"וַיָּבֹא שְׁלֹמֹה לַבָּמָה אֲשֶׁר\"",
+   "pass1": [
+    "2Chr.1.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.13-1.13",
+   "point": "Solomon returned from the high place at Gibeon to Jerusalem and reigned over Israel.",
+   "boundaryWording": "1.14: \"וַיֶּאֱסֹף שְׁלֹמֹה רֶכֶב וּפָרָשִׁים\"",
+   "pass1": [
+    "2Chr.1.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.14-1.17",
+   "point": "Solomon amassed chariots and horsemen and made silver and gold as common as stones in Jerusalem, with horses and chariots traded from Egypt and Kue.",
+   "boundaryWording": "1.18: \"וַיֹּאמֶר שְׁלֹמֹה לִבְנוֹת בַּיִת\"",
+   "pass1": [
+    "2Chr.1.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.18-2.1",
+   "point": "Solomon resolved to build a house for YHWH's name and a house for his kingdom, and counted out burden-bearers, quarriers and overseers.",
+   "boundaryWording": "2.2: \"וַיִּשְׁלַח שְׁלֹמֹה אֶל־חוּרָם\"",
+   "pass1": [
+    "2Chr.1.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.2-2.3",
+   "point": "Solomon asked Huram of Tyre for help as he had helped David, because he was building a house to YHWH's name for incense, showbread and the appointed burnt offerings that are Israel's perpetual duty.",
+   "boundaryWording": "2.4: \"וְהַבַּיִת אֲשֶׁר־אֲנִי בוֹנֶה\"",
+   "pass1": [
+    "2Chr.2.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.4-2.5",
+   "point": "The house will be great because Israel's God is greater than all gods, yet no house can contain the one whom the heavens cannot, so it is only a place to burn incense before him.",
+   "boundaryWording": "2.6: \"וְעַתָּה שְׁלַח־לִי אִישׁ\"",
+   "pass1": [
+    "2Chr.2.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.6-2.9",
+   "point": "Solomon asked Huram for a skilled craftsman and for Lebanon timber, offering wheat, barley, wine and oil for the woodcutters.",
+   "boundaryWording": "2.10: \"וַיֹּאמֶר חוּרָם מֶלֶךְ־צֹר\"",
+   "pass1": [
+    "2Chr.2.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.10-2.11",
+   "point": "Huram replied in writing that YHWH made Solomon king because he loves his people, blessing the Maker of heaven and earth who gave David a wise son to build the house.",
+   "boundaryWording": "2.12: \"וְעַתָּה שָׁלַחְתִּי אִישׁ־חָכָם\"",
+   "pass1": [
+    "2Chr.2.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.12-2.13",
+   "point": "Huram sent Huram-abi, son of a Danite woman and a Tyrian father, skilled in every craft, to work with Solomon's and David's craftsmen.",
+   "boundaryWording": "2.14: \"וְעַתָּה הַחִטִּים וְהַשְּׂעֹרִים הַשֶּׁמֶן\"",
+   "pass1": [
+    "2Chr.2.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.14-2.15",
+   "point": "Huram asked for the promised provisions and undertook to float the timber to Joppa for Solomon to bring up to Jerusalem.",
+   "boundaryWording": "2.16: \"וַיִּסְפֹּר שְׁלֹמֹה כָּל־הָאֲנָשִׁים\"",
+   "pass1": [
+    "2Chr.2.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.16-2.17",
+   "point": "Solomon counted the resident aliens in Israel after David's census and set them as burden-bearers, quarriers and overseers.",
+   "boundaryWording": "3.1: \"וַיָּחֶל שְׁלֹמֹה לִבְנוֹת אֶת\"",
+   "pass1": [
+    "2Chr.2.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.1-3.2",
+   "point": "Solomon began building the house of YHWH in Jerusalem on Mount Moriah, at the threshing floor of Ornan where YHWH had appeared to David, in the second month of his fourth year.",
+   "boundaryWording": "3.3: \"וְאֵלֶּה הוּסַד שְׁלֹמֹה לִבְנוֹת\"",
+   "pass1": [
+    "2Chr.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.3-3.7",
+   "point": "The foundation dimensions of the house and its porch are given, and the house was overlaid with gold, precious stones, and engraved cherubim.",
+   "boundaryWording": "3.8: \"וַיַּעַשׂ אֶת־בֵּית־קֹדֶשׁ\"",
+   "pass1": [
+    "2Chr.3.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.8-3.9",
+   "point": "The most holy place, twenty by twenty cubits, was overlaid with six hundred talents of fine gold.",
+   "boundaryWording": "3.10: \"וַיַּעַשׂ בְּבֵית־קֹדֶשׁ הַקֳּדָשִׁים\"",
+   "pass1": [
+    "2Chr.3.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.10-3.13",
+   "point": "Two carved cherubim overlaid with gold stood in the most holy place, their wings spanning twenty cubits, facing the house.",
+   "boundaryWording": "3.14: \"וַיַּעַשׂ אֶת־הַפָּרֹכֶת תְּכֵלֶת\"",
+   "pass1": [
+    "2Chr.3.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.14-3.14",
+   "point": "Solomon made the veil of blue, purple, crimson and fine linen with cherubim worked on it.",
+   "boundaryWording": "3.15: \"וַיַּעַשׂ לִפְנֵי הַבַּיִת עַמּוּדִים\"",
+   "pass1": [
+    "2Chr.3.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.15-3.17",
+   "point": "Two pillars with capitals, chains and pomegranates were set before the temple and named Jachin and Boaz.",
+   "boundaryWording": "4.1: \"וַיַּעַשׂ מִזְבַּח נְחֹשֶׁת עֶשְׂרִים\"",
+   "pass1": [
+    "2Chr.3.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.1-4.5",
+   "point": "Solomon made the bronze altar and the cast sea standing on twelve oxen.",
+   "boundaryWording": "4.6: \"וַיַּעַשׂ כִּיּוֹרִים עֲשָׂרָה וַיִּתֵּן\"",
+   "pass1": [
+    "2Chr.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.6-4.10",
+   "point": "Ten lavers for washing the burnt offering, the sea for the priests' washing, ten lampstands, ten tables, gold basins and the courts were made and placed.",
+   "boundaryWording": "4.11: \"וַיַּעַשׂ חוּרָם אֶת־הַסִּירוֹת\"",
+   "pass1": [
+    "2Chr.4.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.11-4.18",
+   "point": "Huram finished the bronze work for King Solomon in the house of God, cast in the Jordan plain in quantity beyond weighing.",
+   "boundaryWording": "4.19: \"וַיַּעַשׂ שְׁלֹמֹה אֵת כָּל\"",
+   "pass1": [
+    "2Chr.4.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.19-4.22",
+   "point": "Solomon made all the gold furnishings of the house: the golden altar, tables, lampstands and doors.",
+   "boundaryWording": "5.1: \"וַתִּשְׁלַם כָּל־הַמְּלָאכָה אֲשֶׁר\"",
+   "pass1": [
+    "2Chr.4.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.1-5.1",
+   "point": "The work was completed and Solomon brought David's dedicated things into the treasuries of the house.",
+   "boundaryWording": "5.2: \"אָז יַקְהֵיל שְׁלֹמֹה אֶת\"",
+   "pass1": [
+    "2Chr.5.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.2-5.6",
+   "point": "Solomon assembled Israel's elders at the feast to bring up the ark of the covenant, which the Levites carried with the tent, while countless sacrifices were offered.",
+   "boundaryWording": "5.7: \"וַיָּבִיאוּ הַכֹּהֲנִים אֶת־אֲרוֹן\"",
+   "pass1": [
+    "2Chr.5.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.7-5.9",
+   "point": "The priests brought the ark to its place in the inner sanctuary under the cherubim's wings, where its poles remain to this day.",
+   "boundaryWording": "5.10: \"אֵין בָּאָרוֹן רַק שְׁנֵי\"",
+   "pass1": [
+    "2Chr.5.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.10-5.10",
+   "point": "Nothing was in the ark but the two tablets Moses put there at Horeb when YHWH made covenant with Israel.",
+   "boundaryWording": "5.11: \"וַיְהִי בְּצֵאת הַכֹּהֲנִים מִן\"",
+   "pass1": [
+    "2Chr.5.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.11-5.14",
+   "point": "When all the sanctified priests and the Levite singers sounded as one to praise YHWH 'for he is good, for his loyal love is forever', the house was filled with a cloud, the glory of YHWH, so the priests could not stand to minister.",
+   "boundaryWording": "6.1: \"אָז אָמַר שְׁלֹמֹה יְהוָה\"",
+   "pass1": [
+    "2Chr.5.11a",
+    "2Chr.5.13a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 assigned 5:13 to both 2Chr.5.11a and 2Chr.5.13a (an overlap). The point runs from 'וַיְהִי בְּצֵאת הַכֹּהֲנִים' (5:11) to 'כִּי־מָלֵא כְבוֹד־יְהוָה' (5:14): the praise as one voice and the filling are one event (5:13 'וּכְהָרִים קוֹל ... וְהַבַּיִת מָלֵא עָנָן')."
+  },
+  {
+   "range": "6.1-6.2",
+   "point": "Solomon declared that YHWH said he would dwell in thick darkness, and that he had built him an exalted house to dwell in forever.",
+   "boundaryWording": "6.3: \"וַיַּסֵּב הַמֶּלֶךְ אֶת־פָּנָיו\"",
+   "pass1": [
+    "2Chr.6.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.3-6.6",
+   "point": "Solomon blessed the assembly and blessed YHWH who fulfilled with his hand what he promised David: he chose Jerusalem for his name and David over his people.",
+   "boundaryWording": "6.7: \"וַיְהִי עִם־לְבַב דָּוִיד\"",
+   "pass1": [
+    "2Chr.6.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.7-6.9",
+   "point": "David purposed to build the house, and YHWH approved the purpose but said his son would build it.",
+   "boundaryWording": "6.10: \"וַיָּקֶם יְהוָה אֶת־דְּבָרוֹ\"",
+   "pass1": [
+    "2Chr.6.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.10-6.11",
+   "point": "YHWH fulfilled his word: Solomon rose in David's place, built the house and set there the ark containing YHWH's covenant.",
+   "boundaryWording": "6.12: \"וַיַּעֲמֹד לִפְנֵי מִזְבַּח יְהוָה\"",
+   "pass1": [
+    "2Chr.6.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.12-6.13",
+   "point": "Solomon stood on a bronze platform before the altar and the assembly, knelt and spread his hands toward heaven.",
+   "boundaryWording": "6.14: \"וַיֹּאמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל\"",
+   "pass1": [
+    "2Chr.6.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.14-6.15",
+   "point": "Solomon praised the incomparable God who keeps covenant and loyal love and has fulfilled his word to David.",
+   "boundaryWording": "6.16: \"וְעַתָּה יְהוָה אֱלֹהֵי יִשְׂרָאֵל\"",
+   "pass1": [
+    "2Chr.6.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.16-6.17",
+   "point": "Solomon asked YHWH to keep his promise that David would not lack a man on the throne if his sons walk in his law, and to confirm his word.",
+   "boundaryWording": "6.18: \"כִּי הַאֻמְנָם יֵשֵׁב אֱלֹהִים\"",
+   "pass1": [
+    "2Chr.6.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.18-6.18",
+   "point": "Solomon asks whether God will really dwell with man on earth, when heaven and the highest heaven cannot contain him, much less this house.",
+   "boundaryWording": "6.19: \"וּפָנִיתָ אֶל־תְּפִלַּת עַבְדְּךָ\"",
+   "pass1": [
+    "2Chr.6.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.19-6.21",
+   "point": "Solomon asked God to attend to prayer toward this house, where he said he would set his name, and to hear from heaven and forgive.",
+   "boundaryWording": "6.22: \"אִם־יֶחֱטָא אִישׁ לְרֵעֵהוּ\"",
+   "pass1": [
+    "2Chr.6.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.22-6.23",
+   "point": "When a man sins against his neighbour and an oath is brought before the altar, Solomon asks God to hear and judge, requiting the wicked and vindicating the righteous.",
+   "boundaryWording": "6.24: \"וְאִם־יִנָּגֵף עַמְּךָ יִשְׂרָאֵל\"",
+   "pass1": [
+    "2Chr.6.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.24-6.25",
+   "point": "When Israel is defeated for sin and turns, confesses and prays in this house, Solomon asks God to forgive and restore them to the land.",
+   "boundaryWording": "6.26: \"בְּהֵעָצֵר הַשָּׁמַיִם וְלֹא־יִהְיֶה\"",
+   "pass1": [
+    "2Chr.6.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.26-6.27",
+   "point": "When the heavens are shut for sin and the people pray toward this place and turn, Solomon asks God to forgive, teach the good way and send rain.",
+   "boundaryWording": "6.28: \"רָעָב כִּי־יִהְיֶה בָאָרֶץ\"",
+   "pass1": [
+    "2Chr.6.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.28-6.31",
+   "point": "In famine, plague, blight or siege, when each knows his affliction and spreads his hands toward this house, Solomon asks God, who alone knows hearts, to forgive and repay each by his ways, so that they fear him.",
+   "boundaryWording": "6.32: \"וְגַם אֶל־הַנָּכְרִי אֲשֶׁר\"",
+   "pass1": [
+    "2Chr.6.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.32-6.33",
+   "point": "When a foreigner comes for God's great name and prays toward this house, Solomon asks God to hear, so that all peoples know and fear his name.",
+   "boundaryWording": "6.34: \"כִּי־יֵצֵא עַמְּךָ לַמִּלְחָמָה\"",
+   "pass1": [
+    "2Chr.6.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.34-6.35",
+   "point": "When Israel goes to war where God sends them and prays toward the chosen city and house, Solomon asks God to hear and uphold their cause.",
+   "boundaryWording": "6.36: \"כִּי יֶחֶטְאוּ־לָךְ כִּי\"",
+   "pass1": [
+    "2Chr.6.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.36-6.39",
+   "point": "When Israel sins (for there is no one who does not sin) and is exiled, then repents with all heart and soul in captivity and prays toward land, city and house, Solomon asks God to hear and forgive.",
+   "boundaryWording": "6.40: \"עַתָּה אֱלֹהַי יִהְיוּ־נָא\"",
+   "pass1": [
+    "2Chr.6.36a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.40-6.42",
+   "point": "Solomon closed asking God's eyes and ears to be open to prayer in this place, and that YHWH arise to his resting place with the ark and remember David's loyal deeds.",
+   "boundaryWording": "7.1: \"וּכְכַלּוֹת שְׁלֹמֹה לְהִתְפַּלֵּל וְהָאֵשׁ\"",
+   "pass1": [
+    "2Chr.6.40a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.1-7.3",
+   "point": "When Solomon finished praying, fire came down from heaven and consumed the offerings and YHWH's glory filled the house, and all Israel bowed and praised 'for he is good, for his loyal love is forever'.",
+   "boundaryWording": "7.4: \"וְהַמֶּלֶךְ וְכָל־הָעָם זֹבְחִים\"",
+   "pass1": [
+    "2Chr.7.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.4-7.7",
+   "point": "The king and people offered immense sacrifices and dedicated the house, with priests at their posts and Levites praising with David's instruments, and Solomon consecrated the middle court for the overflow.",
+   "boundaryWording": "7.8: \"וַיַּעַשׂ שְׁלֹמֹה אֶת־הֶחָג\"",
+   "pass1": [
+    "2Chr.7.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.8-7.10",
+   "point": "Solomon kept the feast seven days with all Israel, then the solemn assembly, and sent the people home joyful for the good YHWH had done for David, Solomon and Israel.",
+   "boundaryWording": "7.11: \"וַיְכַל שְׁלֹמֹה אֶת־בֵּית\"",
+   "pass1": [
+    "2Chr.7.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.11-7.11",
+   "point": "Solomon completed the house of YHWH and the king's house and succeeded in all he purposed.",
+   "boundaryWording": "7.12: \"וַיֵּרָא יְהוָה אֶל־שְׁלֹמֹה\"",
+   "pass1": [
+    "2Chr.7.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.12-7.16",
+   "point": "YHWH appeared by night: he has heard the prayer and chosen this house for sacrifice; when he sends drought, locust or plague, if his people humble themselves, pray, seek his face and turn, he will hear, forgive and heal their land; his eyes, ears and heart will be on this house forever.",
+   "boundaryWording": "7.17: \"וְאַתָּה אִם־תֵּלֵךְ לְפָנַי\"",
+   "pass1": [
+    "2Chr.7.12a",
+    "2Chr.7.13a",
+    "2Chr.7.16a"
+   ],
+   "change": "join",
+   "reason": "7:12 ('שָׁמַעְתִּי אֶת־תְּפִלָּתֶךָ וּבָחַרְתִּי בַּמָּקוֹם הַזֶּה'), 7:13-15 and 7:16 ('וְעַתָּה בָּחַרְתִּי וְהִקְדַּשְׁתִּי') develop one point, God's answer to the prayer of ch. 6, framed by 'בָּחַרְתִּי' (7:12, 7:16); the conditions on the king follow at 'וְאַתָּה אִם־תֵּלֵךְ' (7:17)."
+  },
+  {
+   "range": "7.17-7.18",
+   "point": "If Solomon walks before God as David did, God will establish his royal throne as he covenanted with David.",
+   "boundaryWording": "7.19: \"וְאִם־תְּשׁוּבוּן אַתֶּם וַעֲזַבְתֶּם\"",
+   "pass1": [
+    "2Chr.7.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.19-7.22",
+   "point": "If Israel turns away to other gods, God will uproot them and cast off this house, and passers-by will say it happened because they forsook YHWH who brought them out of Egypt.",
+   "boundaryWording": "8.1: \"וַיְהִי מִקֵּץ עֶשְׂרִים שָׁנָה\"",
+   "pass1": [
+    "2Chr.7.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.1-8.6",
+   "point": "After twenty years Solomon built and settled cities, storage cities, chariot cities and all he desired to build.",
+   "boundaryWording": "8.7: \"כָּל־הָעָם הַנּוֹתָר מִן\"",
+   "pass1": [
+    "2Chr.8.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.7-8.10",
+   "point": "Solomon conscripted the remaining Canaanite peoples for forced labour, but made Israelites soldiers and officers, not slaves.",
+   "boundaryWording": "8.11: \"וְאֶת־בַּת־פַּרְעֹה הֶעֱלָה\"",
+   "pass1": [
+    "2Chr.8.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.11-8.11",
+   "point": "Solomon moved Pharaoh's daughter out of the city of David because the places where the ark had come are holy.",
+   "boundaryWording": "8.12: \"אָז הֶעֱלָה שְׁלֹמֹה עֹלוֹת\"",
+   "pass1": [
+    "2Chr.8.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.12-8.13",
+   "point": "Solomon offered burnt offerings on YHWH's altar day by day according to the command of Moses for sabbaths, new moons and the three annual feasts.",
+   "boundaryWording": "8.14: \"וַיַּעֲמֵד כְּמִשְׁפַּט דָּוִיד־אָבִיו\"",
+   "pass1": [
+    "2Chr.8.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.14-8.16",
+   "point": "Solomon appointed priests, Levites and gatekeepers by David's ordinance, they kept the king's command, and the whole work of the house was completed.",
+   "boundaryWording": "8.17: \"אָז הָלַךְ שְׁלֹמֹה לְעֶצְיוֹן\"",
+   "pass1": [
+    "2Chr.8.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.17-8.18",
+   "point": "Solomon went to Ezion-geber and Huram's servants sailed with his to Ophir, bringing back 450 talents of gold.",
+   "boundaryWording": "9.1: \"וּמַלְכַּת־שְׁבָא שָׁמְעָה אֶת\"",
+   "pass1": [
+    "2Chr.8.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.1-9.4",
+   "point": "The queen of Sheba came to test Solomon with hard questions, and his answers, house, table and ascent to YHWH's house left her breathless.",
+   "boundaryWording": "9.5: \"וַתֹּאמֶר אֶל־הַמֶּלֶךְ אֱמֶת\"",
+   "pass1": [
+    "2Chr.9.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.5-9.8",
+   "point": "The queen confessed the report true and exceeded, blessed the attendants, and blessed YHWH who set Solomon on his throne as king for him, out of love for Israel, to do justice and righteousness.",
+   "boundaryWording": "9.9: \"וַתִּתֵּן לַמֶּלֶךְ מֵאָה וְעֶשְׂרִים\"",
+   "pass1": [
+    "2Chr.9.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.9-9.9",
+   "point": "The queen gave Solomon gold, abundant spices unequalled, and precious stones.",
+   "boundaryWording": "9.10: \"וְגַם־עַבְדֵי חירם ⟨qere:\"",
+   "pass1": [
+    "2Chr.9.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.10-9.12",
+   "point": "Algum wood brought from Ophir was made into steps and instruments unseen before in Judah, and Solomon gave the queen all she desired before she returned home.",
+   "boundaryWording": "9.13: \"וַיְהִי מִשְׁקַל הַזָּהָב אֲשֶׁר\"",
+   "pass1": [
+    "2Chr.9.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.13-9.16",
+   "point": "Solomon received 666 talents of gold a year besides trade and tribute, and made gold shields for the House of the Forest of Lebanon.",
+   "boundaryWording": "9.17: \"וַיַּעַשׂ הַמֶּלֶךְ כִּסֵּא־שֵׁן\"",
+   "pass1": [
+    "2Chr.9.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.17-9.19",
+   "point": "Solomon made a great ivory throne overlaid with gold, with six steps and twelve lions, unmatched in any kingdom.",
+   "boundaryWording": "9.20: \"וְכֹל כְּלֵי מַשְׁקֵה הַמֶּלֶךְ\"",
+   "pass1": [
+    "2Chr.9.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.20-9.21",
+   "point": "All Solomon's vessels were gold, and silver was counted nothing, because his ships to Tarshish brought gold, silver, ivory, apes and peacocks.",
+   "boundaryWording": "9.22: \"וַיִּגְדַּל הַמֶּלֶךְ שְׁלֹמֹה מִכֹּל\"",
+   "pass1": [
+    "2Chr.9.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.22-9.24",
+   "point": "Solomon exceeded all the kings of the earth in riches and wisdom, and they sought his presence to hear the wisdom God put in his heart, bringing yearly gifts.",
+   "boundaryWording": "9.25: \"וַיְהִי לִשְׁלֹמֹה אַרְבַּעַת אֲלָפִים\"",
+   "pass1": [
+    "2Chr.9.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.25-9.28",
+   "point": "Solomon had stalls for horses and chariots, ruled from the River to Egypt's border, and made silver as stones in Jerusalem.",
+   "boundaryWording": "9.29: \"וּשְׁאָר דִּבְרֵי שְׁלֹמֹה הָרִאשֹׁנִים\"",
+   "pass1": [
+    "2Chr.9.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.29-9.29",
+   "point": "The rest of Solomon's acts are written in the records of Nathan, Ahijah and Iddo.",
+   "boundaryWording": "9.30: \"וַיִּמְלֹךְ שְׁלֹמֹה בִירוּשָׁלִַם עַל\"",
+   "pass1": [
+    "2Chr.9.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.30-9.31",
+   "point": "Solomon reigned forty years over all Israel, died, was buried in the city of David, and Rehoboam reigned.",
+   "boundaryWording": "10.1: \"וַיֵּלֶךְ רְחַבְעָם שְׁכֶמָה כִּי\"",
+   "pass1": [
+    "2Chr.9.30a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.1-10.5",
+   "point": "At Shechem all Israel with Jeroboam asked Rehoboam to lighten his father's heavy yoke, and he told them to return in three days.",
+   "boundaryWording": "10.6: \"וַיִּוָּעַץ הַמֶּלֶךְ רְחַבְעָם אֶת\"",
+   "pass1": [
+    "2Chr.10.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.6-10.7",
+   "point": "The elders counselled Rehoboam to be kind and speak good words so the people would serve him always.",
+   "boundaryWording": "10.8: \"וַיַּעֲזֹב אֶת־עֲצַת הַזְּקֵנִים\"",
+   "pass1": [
+    "2Chr.10.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.8-10.11",
+   "point": "Rehoboam forsook the elders' counsel and took the young men's advice to answer with a heavier yoke and scorpions.",
+   "boundaryWording": "10.12: \"וַיָּבֹא יָרָבְעָם וְכָל־הָעָם\"",
+   "pass1": [
+    "2Chr.10.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.12-10.14",
+   "point": "On the third day Rehoboam answered harshly by the young men's counsel.",
+   "boundaryWording": "10.15: \"וְלֹא־שָׁמַע הַמֶּלֶךְ אֶל\"",
+   "pass1": [
+    "2Chr.10.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.15-10.15",
+   "point": "The king did not listen because it was a turn of affairs from God, to establish his word spoken by Ahijah to Jeroboam.",
+   "boundaryWording": "10.16: \"וְכָל־יִשְׂרָאֵל כִּי לֹא\"",
+   "pass1": [
+    "2Chr.10.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.16-10.19",
+   "point": "Israel rejected the house of David, stoned Hadoram, and Rehoboam fled; Israel has rebelled against David's house to this day.",
+   "boundaryWording": "11.1: \"וַיָּבֹא רְחַבְעָם יְרוּשָׁלִַם וַיַּקְהֵל\"",
+   "pass1": [
+    "2Chr.10.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.1-11.4",
+   "point": "Rehoboam mustered Judah and Benjamin to fight Israel, but YHWH's word through Shemaiah forbade war against their brothers, 'for this thing is from me', and they obeyed.",
+   "boundaryWording": "11.5: \"וַיֵּשֶׁב רְחַבְעָם בִּירוּשָׁלִָם וַיִּבֶן\"",
+   "pass1": [
+    "2Chr.11.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.5-11.12",
+   "point": "Rehoboam fortified and provisioned cities in Judah and Benjamin.",
+   "boundaryWording": "11.13: \"וְהַכֹּהֲנִים וְהַלְוִיִּם אֲשֶׁר בְּכָל\"",
+   "pass1": [
+    "2Chr.11.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.13-11.17",
+   "point": "Priests and Levites rejected by Jeroboam, and those from all tribes who set their hearts to seek YHWH, came to Jerusalem and strengthened Judah for three years while they walked in the way of David and Solomon.",
+   "boundaryWording": "11.18: \"וַיִּקַּח־לוֹ רְחַבְעָם אִשָּׁה\"",
+   "pass1": [
+    "2Chr.11.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.18-11.23",
+   "point": "Rehoboam took many wives, loved Maacah most, made her son Abijah chief prince to make him king, and wisely dispersed his sons through the fortified cities.",
+   "boundaryWording": "12.1: \"וַיְהִי כְּהָכִין מַלְכוּת רְחַבְעָם\"",
+   "pass1": [
+    "2Chr.11.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.1-12.4",
+   "point": "When Rehoboam's kingdom was established and strong he and all Israel forsook YHWH's law, and in his fifth year Shishak came up because they were unfaithful.",
+   "boundaryWording": "12.5: \"וּשְׁמַעְיָה הַנָּבִיא בָּא אֶל\"",
+   "pass1": [
+    "2Chr.12.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.5-12.6",
+   "point": "Shemaiah announced 'You forsook me, so I forsook you to Shishak', and the king and princes humbled themselves saying 'YHWH is righteous'.",
+   "boundaryWording": "12.7: \"וּבִרְאוֹת יְהוָה כִּי נִכְנָעוּ\"",
+   "pass1": [
+    "2Chr.12.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.7-12.8",
+   "point": "Because they humbled themselves YHWH would not destroy them but grant some deliverance, yet they would serve Shishak to learn the difference between serving him and serving the kingdoms.",
+   "boundaryWording": "12.9: \"וַיַּעַל שִׁישַׁק מֶלֶךְ־מִצְרַיִם\"",
+   "pass1": [
+    "2Chr.12.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.9-12.11",
+   "point": "Shishak took the treasures of the house of YHWH and of the king, including the gold shields, which Rehoboam replaced with bronze.",
+   "boundaryWording": "12.12: \"וּבְהִכָּנְעוֹ שָׁב מִמֶּנּוּ אַף\"",
+   "pass1": [
+    "2Chr.12.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.12-12.12",
+   "point": "Because he humbled himself YHWH's anger turned from him, so as not to destroy completely, and conditions in Judah were good.",
+   "boundaryWording": "12.13: \"וַיִּתְחַזֵּק הַמֶּלֶךְ רְחַבְעָם בִּירוּשָׁלִַם\"",
+   "pass1": [
+    "2Chr.12.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.13-12.14",
+   "point": "Rehoboam reigned seventeen years in Jerusalem, the city YHWH chose for his name, and did evil because he did not set his heart to seek YHWH.",
+   "boundaryWording": "12.15: \"וְדִבְרֵי רְחַבְעָם הָרִאשֹׁנִים וְהָאֲחַרוֹנִים\"",
+   "pass1": [
+    "2Chr.12.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.15-12.16",
+   "point": "Rehoboam's acts are written in the records of Shemaiah and Iddo; there were wars with Jeroboam continually; he died and Abijah reigned.",
+   "boundaryWording": "13.1: \"בִּשְׁנַת שְׁמוֹנֶה עֶשְׂרֵה לַמֶּלֶךְ\"",
+   "pass1": [
+    "2Chr.12.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.1-13.3",
+   "point": "Abijah began to reign and went to war against Jeroboam with 400,000 men against 800,000.",
+   "boundaryWording": "13.4: \"וַיָּקָם אֲבִיָּה מֵעַל לְהַר\"",
+   "pass1": [
+    "2Chr.13.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.4-13.7",
+   "point": "On Mount Zemaraim Abijah reminded Jeroboam and Israel that YHWH gave the kingdom to David and his sons by a covenant of salt, and that Jeroboam rebelled with worthless men.",
+   "boundaryWording": "13.8: \"וְעַתָּה אַתֶּם אֹמְרִים לְהִתְחַזֵּק\"",
+   "pass1": [
+    "2Chr.13.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.8-13.9",
+   "point": "Abijah charged that Israel now opposes YHWH's kingdom in the hand of David's sons, with golden calves for gods and priests not of Aaron.",
+   "boundaryWording": "13.10: \"וַאֲנַחְנוּ יְהוָה אֱלֹהֵינוּ וְלֹא\"",
+   "pass1": [
+    "2Chr.13.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.10-13.12",
+   "point": "Abijah declared that Judah has not forsaken YHWH, whose priests and Levites keep his service; God is with Judah at its head; so Israel should not fight YHWH, for they will not succeed.",
+   "boundaryWording": "13.13: \"וְיָרָבְעָם הֵסֵב אֶת־הַמַּאְרָב\"",
+   "pass1": [
+    "2Chr.13.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.13-13.18",
+   "point": "Ambushed front and rear, Judah cried to YHWH, the priests sounded trumpets, God struck Jeroboam's army, and Judah prevailed because they relied on YHWH.",
+   "boundaryWording": "13.19: \"וַיִּרְדֹּף אֲבִיָּה אַחֲרֵי יָרָבְעָם\"",
+   "pass1": [
+    "2Chr.13.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.19-13.21",
+   "point": "Abijah took cities from Jeroboam, who never recovered and whom YHWH struck so that he died, while Abijah grew strong.",
+   "boundaryWording": "13.22: \"וְיֶתֶר דִּבְרֵי אֲבִיָּה וּדְרָכָיו\"",
+   "pass1": [
+    "2Chr.13.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.22-13.23",
+   "point": "Abijah's acts are written in the midrash of Iddo; he died, Asa reigned, and the land was quiet ten years.",
+   "boundaryWording": "14.1: \"וַיַּעַשׂ אָסָא הַטּוֹב וְהַיָּשָׁר\"",
+   "pass1": [
+    "2Chr.13.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.1-14.4",
+   "point": "Asa did good and right, removed foreign altars and high places, and commanded Judah to seek YHWH and keep the law, and the kingdom had quiet.",
+   "boundaryWording": "14.5: \"וַיִּבֶן עָרֵי מְצוּרָה בִּיהוּדָה\"",
+   "pass1": [
+    "2Chr.14.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.5-14.6",
+   "point": "Asa built fortified cities in the rest YHWH gave, saying 'because we sought YHWH he has given us rest on every side', and they prospered.",
+   "boundaryWording": "14.7: \"וַיְהִי לְאָסָא חַיִל נֹשֵׂא\"",
+   "pass1": [
+    "2Chr.14.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.7-14.9",
+   "point": "Asa's army of Judah and Benjamin met Zerah the Cushite's vast army at Mareshah.",
+   "boundaryWording": "14.10: \"וַיִּקְרָא אָסָא אֶל־יְהוָה\"",
+   "pass1": [
+    "2Chr.14.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.10-14.10",
+   "point": "Asa cried to YHWH that nothing is with him to help between many and powerless, and asked help because they rely on him and came in his name.",
+   "boundaryWording": "14.11: \"וַיִּגֹּף יְהוָה אֶת־הַכּוּשִׁים\"",
+   "pass1": [
+    "2Chr.14.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.11-14.14",
+   "point": "YHWH struck the Cushites before Asa, who pursued to Gerar and took great spoil, for the fear of YHWH was on the cities.",
+   "boundaryWording": "15.1: \"וַעֲזַרְיָהוּ בֶּן־עוֹדֵד הָיְתָה\"",
+   "pass1": [
+    "2Chr.14.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.1-15.2",
+   "point": "The Spirit of God came on Azariah son of Oded, who told Asa and Judah that YHWH is with them while they are with him; if they seek him he will be found, if they forsake him he will forsake them.",
+   "boundaryWording": "15.3: \"וְיָמִים רַבִּים לְיִשְׂרָאֵל לְלֹא\"",
+   "pass1": [
+    "2Chr.15.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.3-15.6",
+   "point": "Azariah recalled long days when Israel was without the true God, a teaching priest and law, yet in distress turned to YHWH and found him, while turmoil afflicted every land because God troubled them.",
+   "boundaryWording": "15.7: \"וְאַתֶּם חִזְקוּ וְאַל־יִרְפּוּ\"",
+   "pass1": [
+    "2Chr.15.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.7-15.7",
+   "point": "Azariah urged them to be strong and not let their hands go slack, for their work will be rewarded.",
+   "boundaryWording": "15.8: \"וְכִשְׁמֹעַ אָסָא הַדְּבָרִים הָאֵלֶּה\"",
+   "pass1": [
+    "2Chr.15.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.8-15.9",
+   "point": "Hearing the prophecy, Asa took courage, removed the detestable things, renewed YHWH's altar, and gathered Judah with many defectors from Israel who saw YHWH was with him.",
+   "boundaryWording": "15.10: \"וַיִּקָּבְצוּ יְרוּשָׁלִַם בַּחֹדֶשׁ הַשְּׁלִישִׁי\"",
+   "pass1": [
+    "2Chr.15.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.10-15.15",
+   "point": "In the fifteenth year the assembly entered a covenant to seek YHWH with all heart and soul on pain of death, swore with joy, sought him wholeheartedly, found him, and YHWH gave rest round about.",
+   "boundaryWording": "15.16: \"וְגַם־מַעֲכָה אֵם אָסָא\"",
+   "pass1": [
+    "2Chr.15.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.16-15.19",
+   "point": "Asa deposed Maacah for her Asherah image; though the high places remained, his heart was whole all his days; he brought dedicated gifts into the house, and there was no war until his thirty-fifth year.",
+   "boundaryWording": "16.1: \"בִּשְׁנַת שְׁלֹשִׁים וָשֵׁשׁ לְמַלְכוּת\"",
+   "pass1": [
+    "2Chr.15.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.1-16.6",
+   "point": "When Baasha fortified Ramah, Asa sent temple and palace treasure to Ben-hadad to break his treaty with Baasha, and so removed the threat and used Ramah's materials to build Geba and Mizpah.",
+   "boundaryWording": "16.7: \"וּבָעֵת הַהִיא בָּא חֲנָנִי\"",
+   "pass1": [
+    "2Chr.16.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.7-16.9",
+   "point": "Hanani rebuked Asa for relying on Aram rather than YHWH, recalling that YHWH gave the Cushites into his hand when he relied on him, for YHWH's eyes range the earth to strengthen the whole-hearted; henceforth he will have wars.",
+   "boundaryWording": "16.10: \"וַיִּכְעַס אָסָא אֶל־הָרֹאֶה\"",
+   "pass1": [
+    "2Chr.16.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.10-16.10",
+   "point": "Asa, enraged, imprisoned the seer and oppressed some of the people.",
+   "boundaryWording": "16.11: \"וְהִנֵּה דִּבְרֵי אָסָא הָרִאשׁוֹנִים\"",
+   "pass1": [
+    "2Chr.16.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.11-16.12",
+   "point": "Asa's acts are written in the book of the kings; in his thirty-ninth year he was diseased in his feet and even in his disease did not seek YHWH but physicians.",
+   "boundaryWording": "16.13: \"וַיִּשְׁכַּב אָסָא עִם־אֲבֹתָיו\"",
+   "pass1": [
+    "2Chr.16.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.13-16.14",
+   "point": "Asa died and was buried in his own tomb on a bier of spices, with a very great burning.",
+   "boundaryWording": "17.1: \"וַיִּמְלֹךְ יְהוֹשָׁפָט בְּנוֹ תַּחְתָּיו\"",
+   "pass1": [
+    "2Chr.16.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.1-17.6",
+   "point": "Jehoshaphat strengthened himself; YHWH was with him because he walked in David's first ways and sought his father's God, so YHWH established his kingdom with riches and honour, and his heart was high in YHWH's ways.",
+   "boundaryWording": "17.7: \"וּבִשְׁנַת שָׁלוֹשׁ לְמָלְכוֹ שָׁלַח\"",
+   "pass1": [
+    "2Chr.17.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.7-17.9",
+   "point": "In his third year Jehoshaphat sent princes, Levites and priests to teach in Judah's cities with the book of YHWH's law.",
+   "boundaryWording": "17.10: \"וַיְהִי פַּחַד יְהוָה עַל\"",
+   "pass1": [
+    "2Chr.17.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.10-17.11",
+   "point": "The fear of YHWH fell on the surrounding kingdoms so they did not war with Jehoshaphat, and Philistines and Arabians brought tribute.",
+   "boundaryWording": "17.12: \"וַיְהִי יְהוֹשָׁפָט הֹלֵךְ וְגָדֵל\"",
+   "pass1": [
+    "2Chr.17.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.12-17.19",
+   "point": "Jehoshaphat grew great, built fortresses and store cities, and had mighty warriors in Jerusalem listed by their commanders.",
+   "boundaryWording": "18.1: \"וַיְהִי לִיהוֹשָׁפָט עֹשֶׁר וְכָבוֹד\"",
+   "pass1": [
+    "2Chr.17.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.1-18.3",
+   "point": "Jehoshaphat, rich and honoured, allied by marriage with Ahab, who feasted him and enticed him to go up against Ramoth-gilead; Jehoshaphat pledged himself.",
+   "boundaryWording": "18.4: \"וַיֹּאמֶר יְהוֹשָׁפָט אֶל־מֶלֶךְ\"",
+   "pass1": [
+    "2Chr.18.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.4-18.5",
+   "point": "Jehoshaphat asked first to inquire for YHWH's word, and Ahab's four hundred prophets said 'Go up'.",
+   "boundaryWording": "18.6: \"וַיֹּאמֶר יְהוֹשָׁפָט הַאֵין פֹּה\"",
+   "pass1": [
+    "2Chr.18.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.6-18.8",
+   "point": "Jehoshaphat asked for a prophet of YHWH besides; Ahab named Micaiah, whom he hated for prophesying evil, and sent for him.",
+   "boundaryWording": "18.9: \"וּמֶלֶךְ יִשְׂרָאֵל וִיהוֹשָׁפָט מֶלֶךְ\"",
+   "pass1": [
+    "2Chr.18.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.9-18.11",
+   "point": "The two kings sat enthroned while the prophets, led by Zedekiah with iron horns, prophesied victory.",
+   "boundaryWording": "18.12: \"וְהַמַּלְאָךְ אֲשֶׁר־הָלַךְ לִקְרֹא\"",
+   "pass1": [
+    "2Chr.18.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.12-18.13",
+   "point": "The messenger urged Micaiah to agree with the others, but he swore to speak only what his God says.",
+   "boundaryWording": "18.14: \"וַיָּבֹא אֶל־הַמֶּלֶךְ וַיֹּאמֶר\"",
+   "pass1": [
+    "2Chr.18.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.14-18.17",
+   "point": "Micaiah first echoed the prophets, then, adjured to speak truth, told his vision of Israel scattered like sheep without a shepherd, and Ahab complained he prophesies only evil.",
+   "boundaryWording": "18.18: \"וַיֹּאמֶר לָכֵן שִׁמְעוּ דְבַר\"",
+   "pass1": [
+    "2Chr.18.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.18-18.22",
+   "point": "Micaiah reported seeing YHWH enthroned with the host of heaven, and a spirit sent to be a lying spirit in the mouth of Ahab's prophets, for YHWH has spoken evil against him.",
+   "boundaryWording": "18.23: \"וַיִּגַּשׁ צִדְקִיָּהוּ בֶן־כְּנַעֲנָה\"",
+   "pass1": [
+    "2Chr.18.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.23-18.27",
+   "point": "Zedekiah struck Micaiah, Ahab ordered him imprisoned until his safe return, and Micaiah answered that if he returns in peace YHWH has not spoken by him.",
+   "boundaryWording": "18.28: \"וַיַּעַל מֶלֶךְ־יִשְׂרָאֵל וִיהוֹשָׁפָט\"",
+   "pass1": [
+    "2Chr.18.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.28-18.32",
+   "point": "In battle Ahab disguised himself; the Arameans pursued Jehoshaphat, who cried out, and YHWH helped him and God drew them away.",
+   "boundaryWording": "18.33: \"וְאִישׁ מָשַׁךְ בַּקֶּשֶׁת לְתֻמּוֹ\"",
+   "pass1": [
+    "2Chr.18.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.33-18.34",
+   "point": "An arrow drawn at random struck the king of Israel, who stayed propped in his chariot until evening and died at sunset.",
+   "boundaryWording": "19.1: \"וַיָּשָׁב יְהוֹשָׁפָט מֶלֶךְ־יְהוּדָה\"",
+   "pass1": [
+    "2Chr.18.33a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.1-19.3",
+   "point": "Jehu son of Hanani rebuked Jehoshaphat for helping the wicked and loving those who hate YHWH, so wrath is on him, yet good is found in him for removing Asherahs and setting his heart to seek God.",
+   "boundaryWording": "19.4: \"וַיֵּשֶׁב יְהוֹשָׁפָט בִּירוּשָׁלִָם {ס}\"",
+   "pass1": [
+    "2Chr.19.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.4-19.7",
+   "point": "Jehoshaphat went out among the people to bring them back to YHWH and appointed judges in the fortified cities, charging them that they judge for YHWH, with whom there is no injustice, partiality or bribe.",
+   "boundaryWording": "19.8: \"וְגַם בִּירוּשָׁלִַם הֶעֱמִיד יְהוֹשָׁפָט\"",
+   "pass1": [
+    "2Chr.19.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.8-19.11",
+   "point": "Jehoshaphat appointed Levites, priests and heads in Jerusalem for YHWH's judgement and disputes, charging them to act in fear of YHWH and warn their brothers so wrath not come, under the chief priest and the governor.",
+   "boundaryWording": "20.1: \"וַיְהִי אַחֲרֵי כֵן בָּאוּ\"",
+   "pass1": [
+    "2Chr.19.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.1-20.4",
+   "point": "When Moab, Ammon and others came against him, Jehoshaphat feared, set himself to seek YHWH and proclaimed a fast, and Judah gathered from all its cities to seek YHWH.",
+   "boundaryWording": "20.5: \"וַיַּעֲמֹד יְהוֹשָׁפָט בִּקְהַל יְהוּדָה\"",
+   "pass1": [
+    "2Chr.20.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.5-20.9",
+   "point": "Jehoshaphat stood in the assembly and prayed to the God who rules all nations, who gave the land to Abraham's seed, recalling that the sanctuary was built for crying out to him in calamity.",
+   "boundaryWording": "20.10: \"וְעַתָּה הִנֵּה בְנֵי־עַמּוֹן\"",
+   "pass1": [
+    "2Chr.20.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.10-20.12",
+   "point": "Jehoshaphat pleaded that the nations Israel spared are repaying them by coming to drive them out; they have no power and do not know what to do, but their eyes are on God.",
+   "boundaryWording": "20.13: \"וְכָל־יְהוּדָה עֹמְדִים לִפְנֵי\"",
+   "pass1": [
+    "2Chr.20.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.13-20.17",
+   "point": "As all Judah stood before YHWH with their families, the Spirit of YHWH came on Jahaziel, who said: Do not fear, the battle is not yours but God's; stand and see YHWH's salvation.",
+   "boundaryWording": "20.18: \"וַיִּקֹּד יְהוֹשָׁפָט אַפַּיִם אָרְצָה\"",
+   "pass1": [
+    "2Chr.20.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.18-20.19",
+   "point": "Jehoshaphat and Judah bowed to the ground and worshipped, and the Levites rose to praise YHWH with a very loud voice.",
+   "boundaryWording": "20.20: \"וַיַּשְׁכִּימוּ בַבֹּקֶר וַיֵּצְאוּ לְמִדְבַּר\"",
+   "pass1": [
+    "2Chr.20.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.20-20.21",
+   "point": "Setting out, Jehoshaphat urged 'Believe in YHWH your God and you will be established; believe his prophets and succeed', and set singers before the army praising 'Give thanks to YHWH, for his loyal love is forever'.",
+   "boundaryWording": "20.22: \"וּבְעֵת הֵחֵלּוּ בְרִנָּה וּתְהִלָּה\"",
+   "pass1": [
+    "2Chr.20.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.22-20.24",
+   "point": "When they began to sing YHWH set ambushes, and the enemies destroyed one another so that Judah found only corpses.",
+   "boundaryWording": "20.25: \"וַיָּבֹא יְהוֹשָׁפָט וְעַמּוֹ לָבֹז\"",
+   "pass1": [
+    "2Chr.20.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.25-20.26",
+   "point": "Judah plundered for three days and on the fourth blessed YHWH in the valley named Beracah.",
+   "boundaryWording": "20.27: \"וַיָּשֻׁבוּ כָּל־אִישׁ יְהוּדָה\"",
+   "pass1": [
+    "2Chr.20.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.27-20.30",
+   "point": "Judah returned joyfully to the house of YHWH with music, the fear of God fell on all kingdoms who heard YHWH fought for Israel, and Jehoshaphat's realm had rest.",
+   "boundaryWording": "20.31: \"וַיִּמְלֹךְ יְהוֹשָׁפָט עַל־יְהוּדָה\"",
+   "pass1": [
+    "2Chr.20.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.31-20.33",
+   "point": "Jehoshaphat reigned twenty-five years and walked in Asa's way doing right, but the high places remained and the people had not set their hearts on God.",
+   "boundaryWording": "20.34: \"וְיֶתֶר דִּבְרֵי יְהוֹשָׁפָט הָרִאשֹׁנִים\"",
+   "pass1": [
+    "2Chr.20.31a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.34-20.34",
+   "point": "Jehoshaphat's acts are written in the records of Jehu son of Hanani in the book of the kings of Israel.",
+   "boundaryWording": "20.35: \"וְאַחֲרֵי כֵן אֶתְחַבַּר יְהוֹשָׁפָט\"",
+   "pass1": [
+    "2Chr.20.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.35-20.37",
+   "point": "Jehoshaphat joined with the wicked Ahaziah of Israel to build ships for Tarshish, and Eliezer prophesied that because of the alliance YHWH would break his works, and the ships were wrecked.",
+   "boundaryWording": "21.1: \"וַיִּשְׁכַּב יְהוֹשָׁפָט עִם־אֲבֹתָיו\"",
+   "pass1": [
+    "2Chr.20.35a",
+    "2Chr.20.37a"
+   ],
+   "change": "join",
+   "reason": "20:35-36 narrates only the alliance and shipbuilding; the point ('כְּהִתְחַבֶּרְךָ עִם־אֲחַזְיָהוּ פָּרַץ יְהוָה אֶת־מַעֲשֶׂיךָ') is made in 20:37, which depends on 20:35-36 for its subject: Pass 1 divided one point."
+  },
+  {
+   "range": "21.1-21.4",
+   "point": "Jehoshaphat died; Jehoram, given the kingdom as firstborn, established himself by killing all his brothers and some princes.",
+   "boundaryWording": "21.5: \"בֶּן־שְׁלֹשִׁים וּשְׁתַּיִם שָׁנָה\"",
+   "pass1": [
+    "2Chr.21.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.5-21.7",
+   "point": "Jehoram walked in the way of Ahab's house, having married Ahab's daughter, yet YHWH would not destroy David's house because of the covenant and promise of a lamp.",
+   "boundaryWording": "21.8: \"בְּיָמָיו פָּשַׁע אֱדוֹם מִתַּחַת\"",
+   "pass1": [
+    "2Chr.21.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.8-21.11",
+   "point": "Edom and Libnah revolted because Jehoram forsook YHWH, and he made high places and led Jerusalem and Judah into harlotry.",
+   "boundaryWording": "21.12: \"וַיָּבֹא אֵלָיו מִכְתָּב מֵאֵלִיָּהוּ\"",
+   "pass1": [
+    "2Chr.21.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.12-21.15",
+   "point": "A letter from Elijah announced that because Jehoram walked in Israel's kings' ways and killed his better brothers, YHWH would strike his people and house and afflict him with a bowel disease.",
+   "boundaryWording": "21.16: \"וַיָּעַר יְהוָה עַל־יְהוֹרָם\"",
+   "pass1": [
+    "2Chr.21.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.16-21.17",
+   "point": "YHWH stirred the Philistines and Arabs, who carried off the king's possessions, sons and wives, leaving only Jehoahaz.",
+   "boundaryWording": "21.18: \"וְאַחֲרֵי כָּל־זֹאת נְגָפוֹ\"",
+   "pass1": [
+    "2Chr.21.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.18-21.20",
+   "point": "YHWH struck Jehoram with an incurable bowel disease; he died in agony without honour or burning and was buried outside the kings' tombs.",
+   "boundaryWording": "22.1: \"וַיַּמְלִיכוּ יוֹשְׁבֵי יְרוּשָׁלִַם אֶת\"",
+   "pass1": [
+    "2Chr.21.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.1-22.4",
+   "point": "Jerusalem made Ahaziah king; he walked in Ahab's house's ways because his mother and Ahab's house counselled him to his ruin.",
+   "boundaryWording": "22.5: \"גַּם בַּעֲצָתָם הָלַךְ וַיֵּלֶךְ\"",
+   "pass1": [
+    "2Chr.22.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.5-22.6",
+   "point": "Following their counsel Ahaziah joined Joram of Israel against Aram and visited the wounded Joram at Jezreel.",
+   "boundaryWording": "22.7: \"וּמֵאֱלֹהִים הָיְתָה תְּבוּסַת אֲחַזְיָהוּ\"",
+   "pass1": [
+    "2Chr.22.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.7-22.9",
+   "point": "Ahaziah's downfall was from God: visiting Joram he met Jehu, whom YHWH anointed to cut off Ahab's house, and was killed, buried for Jehoshaphat's sake, leaving his house no power to reign.",
+   "boundaryWording": "22.10: \"וַעֲתַלְיָהוּ אֵם אֲחַזְיָהוּ רָאֲתָה\"",
+   "pass1": [
+    "2Chr.22.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.10-22.12",
+   "point": "Athaliah destroyed the royal seed, but Jehoshabeath hid the infant Joash in the house of God six years while Athaliah ruled.",
+   "boundaryWording": "23.1: \"וּבַשָּׁנָה הַשְּׁבִעִית הִתְחַזַּק יְהוֹיָדָע\"",
+   "pass1": [
+    "2Chr.22.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.1-23.3",
+   "point": "In the seventh year Jehoiada made a covenant with the captains, gathered Levites and heads, and the assembly made a covenant with the king, for the king's son shall reign as YHWH spoke of David's sons.",
+   "boundaryWording": "23.4: \"זֶה הַדָּבָר אֲשֶׁר תַּעֲשׂוּ\"",
+   "pass1": [
+    "2Chr.23.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.4-23.7",
+   "point": "Jehoiada ordered the priests and Levites to guard the house and the king, letting only the holy enter.",
+   "boundaryWording": "23.8: \"וַיַּעֲשׂוּ הַלְוִיִּם וְכָל־יְהוּדָה\"",
+   "pass1": [
+    "2Chr.23.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.8-23.11",
+   "point": "The Levites and Judah did as Jehoiada commanded, armed with David's weapons, and brought out the king's son, crowned him, gave him the testimony and anointed him: 'Long live the king'.",
+   "boundaryWording": "23.12: \"וַתִּשְׁמַע עֲתַלְיָהוּ אֶת־קוֹל\"",
+   "pass1": [
+    "2Chr.23.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.12-23.15",
+   "point": "Athaliah came at the noise, cried 'Conspiracy', and was taken out and killed at the Horse Gate, not in YHWH's house.",
+   "boundaryWording": "23.16: \"וַיִּכְרֹת יְהוֹיָדָע בְּרִית בֵּינוֹ\"",
+   "pass1": [
+    "2Chr.23.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.16-23.17",
+   "point": "Jehoiada made a covenant between himself, the people and the king that they be YHWH's people, and the people tore down Baal's house and killed his priest.",
+   "boundaryWording": "23.18: \"וַיָּשֶׂם יְהוֹיָדָע פְּקֻדֹּת בֵּית\"",
+   "pass1": [
+    "2Chr.23.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.18-23.21",
+   "point": "Jehoiada restored the temple service as written in Moses' law and ordered by David, posted gatekeepers against the unclean, enthroned the king, and the city was quiet.",
+   "boundaryWording": "24.1: \"בֶּן־שֶׁבַע שָׁנִים יֹאָשׁ\"",
+   "pass1": [
+    "2Chr.23.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.1-24.3",
+   "point": "Joash reigned forty years and did right all the days of Jehoiada the priest, who gave him wives.",
+   "boundaryWording": "24.4: \"וַיְהִי אַחֲרֵי כֵן הָיָה\"",
+   "pass1": [
+    "2Chr.24.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.4-24.7",
+   "point": "Joash resolved to restore the house and rebuked the slow Levites and Jehoiada for not collecting Moses' levy, since Athaliah's sons had broken into the house.",
+   "boundaryWording": "24.8: \"וַיֹּאמֶר הַמֶּלֶךְ וַיַּעֲשׂוּ אֲרוֹן\"",
+   "pass1": [
+    "2Chr.24.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.8-24.11",
+   "point": "A chest was set at the gate, the levy of Moses was proclaimed, and the princes and people gladly filled it day by day.",
+   "boundaryWording": "24.12: \"וַיִּתְּנֵהוּ הַמֶּלֶךְ וִיהוֹיָדָע אֶל\"",
+   "pass1": [
+    "2Chr.24.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.12-24.14",
+   "point": "The money hired craftsmen who restored the house to its proper state, and the rest made vessels; burnt offerings continued all Jehoiada's days.",
+   "boundaryWording": "24.15: \"וַיִּזְקַן יְהוֹיָדָע וַיִּשְׂבַּע יָמִים\"",
+   "pass1": [
+    "2Chr.24.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.15-24.16",
+   "point": "Jehoiada died full of days at 130 and was buried among the kings because he had done good in Israel toward God and his house.",
+   "boundaryWording": "24.17: \"וְאַחֲרֵי מוֹת יְהוֹיָדָע בָּאוּ\"",
+   "pass1": [
+    "2Chr.24.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.17-24.19",
+   "point": "After Jehoiada's death the princes won the king over, they forsook YHWH's house for Asherim and idols, wrath came, and prophets sent to bring them back were not heeded.",
+   "boundaryWording": "24.20: \"וְרוּחַ אֱלֹהִים לָבְשָׁה אֶת\"",
+   "pass1": [
+    "2Chr.24.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.20-24.20",
+   "point": "The Spirit of God clothed Zechariah son of Jehoiada, who declared 'Why do you transgress YHWH's commands? You will not prosper; because you forsook YHWH he has forsaken you'.",
+   "boundaryWording": "24.21: \"וַיִּקְשְׁרוּ עָלָיו וַיִּרְגְּמֻהוּ אֶבֶן\"",
+   "pass1": [
+    "2Chr.24.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.21-24.22",
+   "point": "They stoned Zechariah in the court of YHWH's house at the king's command; Joash did not remember Jehoiada's loyalty, and Zechariah died saying 'May YHWH see and require it'.",
+   "boundaryWording": "24.23: \"וַיְהִי לִתְקוּפַת הַשָּׁנָה עָלָה\"",
+   "pass1": [
+    "2Chr.24.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.23-24.24",
+   "point": "At the year's turn a small Aramean force defeated Judah's great army because they forsook YHWH, executing judgements on Joash.",
+   "boundaryWording": "24.25: \"וּבְלֶכְתָּם מִמֶּנּוּ כִּי־עָזְבוּ\"",
+   "pass1": [
+    "2Chr.24.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.25-24.26",
+   "point": "His servants conspired against Joash for the blood of Jehoiada's sons and killed him on his bed; he was not buried in the kings' tombs.",
+   "boundaryWording": "24.27: \"וּבָנָיו ורב ⟨qere: יִרֶב⟩\"",
+   "pass1": [
+    "2Chr.24.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.27-24.27",
+   "point": "Joash's sons, the oracles against him and the house's restoration are written in the midrash of the book of the kings; Amaziah reigned.",
+   "boundaryWording": "25.1: \"בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה\"",
+   "pass1": [
+    "2Chr.24.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.1-25.2",
+   "point": "Amaziah reigned twenty-nine years and did right, but not with a whole heart.",
+   "boundaryWording": "25.3: \"וַיְהִי כַּאֲשֶׁר חָזְקָה הַמַּמְלָכָה\"",
+   "pass1": [
+    "2Chr.25.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.3-25.4",
+   "point": "Amaziah executed his father's assassins but not their sons, as written in Moses' law that each shall die for his own sin.",
+   "boundaryWording": "25.5: \"וַיִּקְבֹּץ אֲמַצְיָהוּ אֶת־יְהוּדָה\"",
+   "pass1": [
+    "2Chr.25.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.5-25.6",
+   "point": "Amaziah mustered 300,000 of Judah and hired 100,000 Israelite warriors for a hundred talents.",
+   "boundaryWording": "25.7: \"וְאִישׁ הָאֱלֹהִים בָּא אֵלָיו\"",
+   "pass1": [
+    "2Chr.25.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.7-25.10",
+   "point": "A man of God warned Amaziah not to take Israel's army, for YHWH is not with Ephraim and God has power to help or to fell; YHWH can give more than the hundred talents; Amaziah dismissed them and they went home in anger.",
+   "boundaryWording": "25.11: \"וַאֲמַצְיָהוּ הִתְחַזַּק וַיִּנְהַג אֶת\"",
+   "pass1": [
+    "2Chr.25.7a",
+    "2Chr.25.9a"
+   ],
+   "change": "join",
+   "reason": "The man of God's warning (25:7-8) and the exchange over the hundred talents with the dismissal (25:9-10) make one point, obedience to the word at cost; the question 'וּמַה־לַּעֲשׂוֹת לִמְאַת הַכִּכָּר' (25:9) is answered within the same exchange, and the unit closes with the dismissal 'וַיָּשׁוּבוּ לִמְקוֹמָם בָּחֳרִי־אָף' before the petuchah."
+  },
+  {
+   "range": "25.11-25.13",
+   "point": "Amaziah defeated Seir in the Valley of Salt, while the dismissed troops raided Judah's cities.",
+   "boundaryWording": "25.14: \"וַיְהִי אַחֲרֵי בוֹא אֲמַצְיָהוּ\"",
+   "pass1": [
+    "2Chr.25.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.14-25.16",
+   "point": "Amaziah brought Edom's gods home and worshipped them, and a prophet asked why he sought gods that could not save their people, and announced God's counsel to destroy him when he silenced him.",
+   "boundaryWording": "25.17: \"וַיִּוָּעַץ אֲמַצְיָהוּ מֶלֶךְ יְהוּדָה\"",
+   "pass1": [
+    "2Chr.25.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.17-25.19",
+   "point": "Amaziah challenged Joash of Israel, who answered with the fable of thistle and cedar, warning him not to provoke disaster.",
+   "boundaryWording": "25.20: \"וְלֹא־שָׁמַע אֲמַצְיָהוּ כִּי\"",
+   "pass1": [
+    "2Chr.25.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.20-25.22",
+   "point": "Amaziah would not listen, for it was from God to give them into hand because they sought Edom's gods, and Judah was routed.",
+   "boundaryWording": "25.23: \"וְאֵת אֲמַצְיָהוּ מֶלֶךְ־יְהוּדָה\"",
+   "pass1": [
+    "2Chr.25.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.23-25.24",
+   "point": "Joash captured Amaziah, broke Jerusalem's wall, and took the gold, silver, vessels, treasures and hostages to Samaria.",
+   "boundaryWording": "25.25: \"וַיְחִי אֲמַצְיָהוּ בֶן־יוֹאָשׁ\"",
+   "pass1": [
+    "2Chr.25.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.25-25.26",
+   "point": "Amaziah lived fifteen years after Joash; his acts are written in the book of the kings.",
+   "boundaryWording": "25.27: \"וּמֵעֵת אֲשֶׁר־סָר אֲמַצְיָהוּ\"",
+   "pass1": [
+    "2Chr.25.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.27-25.28",
+   "point": "From the time Amaziah turned from YHWH a conspiracy pursued him to Lachish where he was killed, and he was buried with his fathers.",
+   "boundaryWording": "26.1: \"וַיִּקְחוּ כָּל־עַם יְהוּדָה\"",
+   "pass1": [
+    "2Chr.25.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.1-26.2",
+   "point": "All Judah made sixteen-year-old Uzziah king; he rebuilt Eloth for Judah.",
+   "boundaryWording": "26.3: \"בֶּן־שֵׁשׁ עֶשְׂרֵה שָׁנָה\"",
+   "pass1": [
+    "2Chr.26.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.3-26.5",
+   "point": "Uzziah reigned fifty-two years, did right, sought God in the days of Zechariah, and as long as he sought YHWH God made him prosper.",
+   "boundaryWording": "26.6: \"וַיֵּצֵא וַיִּלָּחֶם בַּפְּלִשְׁתִּים וַיִּפְרֹץ\"",
+   "pass1": [
+    "2Chr.26.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.6-26.8",
+   "point": "God helped Uzziah against Philistines, Arabs and Meunites, the Ammonites paid tribute, and his fame spread to Egypt.",
+   "boundaryWording": "26.9: \"וַיִּבֶן עֻזִּיָּהוּ מִגְדָּלִים בִּירוּשָׁלִַם\"",
+   "pass1": [
+    "2Chr.26.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.9-26.10",
+   "point": "Uzziah built towers in Jerusalem and the wilderness and cisterns, for he had much livestock and loved the soil.",
+   "boundaryWording": "26.11: \"וַיְהִי לְעֻזִּיָּהוּ חַיִל עֹשֵׂה\"",
+   "pass1": [
+    "2Chr.26.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.11-26.15",
+   "point": "Uzziah had an organized army, equipment and engines, and his fame spread far, for he was marvellously helped until he was strong.",
+   "boundaryWording": "26.16: \"וּכְחֶזְקָתוֹ גָּבַהּ לִבּוֹ עַד\"",
+   "pass1": [
+    "2Chr.26.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.16-26.18",
+   "point": "When strong, Uzziah's heart grew proud to his ruin; he entered YHWH's temple to burn incense, and Azariah and eighty priests withstood him: burning incense belongs to Aaron's consecrated sons.",
+   "boundaryWording": "26.19: \"וַיִּזְעַף עֻזִּיָּהוּ וּבְיָדוֹ מִקְטֶרֶת\"",
+   "pass1": [
+    "2Chr.26.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.19-26.21",
+   "point": "Raging with the censer in hand, Uzziah was struck with leprosy on his forehead before the priests, hurried out because YHWH struck him, and lived as a leper cut off from YHWH's house while Jotham governed.",
+   "boundaryWording": "26.22: \"וְיֶתֶר דִּבְרֵי עֻזִּיָּהוּ הָרִאשֹׁנִים\"",
+   "pass1": [
+    "2Chr.26.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "26.22-26.23",
+   "point": "Isaiah son of Amoz wrote Uzziah's acts; he was buried in the burial field of the kings because he was a leper.",
+   "boundaryWording": "27.1: \"בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה\"",
+   "pass1": [
+    "2Chr.26.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "27.1-27.2",
+   "point": "Jotham reigned sixteen years and did right like Uzziah, except that he did not enter YHWH's temple, while the people still acted corruptly.",
+   "boundaryWording": "27.3: \"הוּא בָּנָה אֶת־שַׁעַר\"",
+   "pass1": [
+    "2Chr.27.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "27.3-27.5",
+   "point": "Jotham built the upper gate of YHWH's house, walls, cities and towers, and subdued Ammon for tribute three years.",
+   "boundaryWording": "27.6: \"וַיִּתְחַזֵּק יוֹתָם כִּי הֵכִין\"",
+   "pass1": [
+    "2Chr.27.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "27.6-27.6",
+   "point": "Jotham grew strong because he ordered his ways before YHWH his God.",
+   "boundaryWording": "27.7: \"וְיֶתֶר דִּבְרֵי יוֹתָם וְכָל\"",
+   "pass1": [
+    "2Chr.27.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "27.7-27.9",
+   "point": "Jotham's acts are written in the book of the kings; he died and Ahaz reigned.",
+   "boundaryWording": "28.1: \"בֶּן־עֶשְׂרִים שָׁנָה אָחָז\"",
+   "pass1": [
+    "2Chr.27.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.1-28.4",
+   "point": "Ahaz did not do right as David but walked in Israel's kings' ways, made molten Baal images, burned his sons in the fire and sacrificed on high places.",
+   "boundaryWording": "28.5: \"וַיִּתְּנֵהוּ יְהוָה אֱלֹהָיו בְּיַד\"",
+   "pass1": [
+    "2Chr.28.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.5-28.8",
+   "point": "YHWH gave Ahaz into the hands of Aram and of Israel, and Pekah killed 120,000 in Judah because they had forsaken YHWH, and Israel took 200,000 captives.",
+   "boundaryWording": "28.9: \"וְשָׁם הָיָה נָבִיא לַיהוָה\"",
+   "pass1": [
+    "2Chr.28.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.9-28.11",
+   "point": "The prophet Oded told the returning army that YHWH gave Judah into their hand in wrath, but they killed in a rage reaching heaven and now would enslave their brothers, though guilty themselves; they must return the captives, for YHWH's anger is on them.",
+   "boundaryWording": "28.12: \"וַיָּקֻמוּ אֲנָשִׁים מֵרָאשֵׁי בְנֵי\"",
+   "pass1": [
+    "2Chr.28.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.12-28.13",
+   "point": "Ephraimite chiefs forbade bringing the captives in, lest they add to Israel's great guilt.",
+   "boundaryWording": "28.14: \"וַיַּעֲזֹב הֶחָלוּץ אֶת־הַשִּׁבְיָה\"",
+   "pass1": [
+    "2Chr.28.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.14-28.15",
+   "point": "The army released the captives and the named men clothed, fed, anointed and carried them to their brothers at Jericho.",
+   "boundaryWording": "28.16: \"בָּעֵת הַהִיא שָׁלַח הַמֶּלֶךְ\"",
+   "pass1": [
+    "2Chr.28.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.16-28.19",
+   "point": "Ahaz sent to Assyria's kings for help while Edomites and Philistines raided, for YHWH humbled Judah because of Ahaz's unfaithfulness.",
+   "boundaryWording": "28.20: \"וַיָּבֹא עָלָיו תִּלְּגַת פִּלְנְאֶסֶר\"",
+   "pass1": [
+    "2Chr.28.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.20-28.21",
+   "point": "Tilgath-pilneser came and distressed Ahaz rather than strengthening him, though Ahaz paid him from the temple and palace; it was no help.",
+   "boundaryWording": "28.22: \"וּבְעֵת הָצֵר לוֹ וַיּוֹסֶף\"",
+   "pass1": [
+    "2Chr.28.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.22-28.25",
+   "point": "In his distress Ahaz grew more unfaithful, sacrificed to Damascus' gods thinking they would help him though they were his ruin, shut YHWH's house and made altars everywhere, provoking YHWH.",
+   "boundaryWording": "28.26: \"וְיֶתֶר דְּבָרָיו וְכָל־דְּרָכָיו\"",
+   "pass1": [
+    "2Chr.28.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "28.26-28.27",
+   "point": "Ahaz's acts are written in the book of the kings; he was buried in Jerusalem but not in the kings' tombs, and Hezekiah reigned.",
+   "boundaryWording": "29.1: \"יְחִזְקִיָּהוּ מָלַךְ בֶּן־עֶשְׂרִים\"",
+   "pass1": [
+    "2Chr.28.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.1-29.2",
+   "point": "Hezekiah reigned twenty-nine years and did right like David.",
+   "boundaryWording": "29.3: \"הוּא בַשָּׁנָה הָרִאשׁוֹנָה לְמָלְכוֹ\"",
+   "pass1": [
+    "2Chr.29.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.3-29.4",
+   "point": "In his first month Hezekiah opened and repaired the doors of YHWH's house and gathered priests and Levites.",
+   "boundaryWording": "29.5: \"וַיֹּאמֶר לָהֶם שְׁמָעוּנִי הַלְוִיִּם\"",
+   "pass1": [
+    "2Chr.29.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.5-29.9",
+   "point": "Hezekiah told the Levites to sanctify themselves and the house, for the fathers were unfaithful, shut the doors and stopped the service, so wrath brought sword and captivity.",
+   "boundaryWording": "29.10: \"עַתָּה עִם־לְבָבִי לִכְרוֹת\"",
+   "pass1": [
+    "2Chr.29.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.10-29.11",
+   "point": "Hezekiah purposed to make a covenant with YHWH so his anger would turn, and urged the Levites not to be negligent, for YHWH chose them to minister.",
+   "boundaryWording": "29.12: \"וַיָּקֻמוּ הַלְוִיִּם מַחַת בֶּן\"",
+   "pass1": [
+    "2Chr.29.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.12-29.14",
+   "point": "Named Levites of the Kohathite, Merarite, Gershonite and singer families arose.",
+   "boundaryWording": "29.15: \"וַיַּאַסְפוּ אֶת־אֲחֵיהֶם וַיִּתְקַדְּשׁוּ\"",
+   "pass1": [
+    "2Chr.29.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.15-29.17",
+   "point": "The Levites sanctified themselves and cleansed the house according to the king's command by YHWH's words, finishing in sixteen days.",
+   "boundaryWording": "29.18: \"וַיָּבוֹאוּ פְנִימָה אֶל־חִזְקִיָּהוּ\"",
+   "pass1": [
+    "2Chr.29.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.18-29.19",
+   "point": "The Levites reported that the house, altar, table and all the vessels Ahaz discarded were cleansed and set before the altar.",
+   "boundaryWording": "29.20: \"וַיַּשְׁכֵּם יְחִזְקִיָּהוּ הַמֶּלֶךְ וַיֶּאֱסֹף\"",
+   "pass1": [
+    "2Chr.29.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.20-29.24",
+   "point": "Hezekiah and the city's rulers brought sin offerings for kingdom, sanctuary and Judah, and the priests made atonement for all Israel, as the king commanded.",
+   "boundaryWording": "29.25: \"וַיַּעֲמֵד אֶת־הַלְוִיִּם בֵּית\"",
+   "pass1": [
+    "2Chr.29.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.25-29.26",
+   "point": "Hezekiah stationed the Levites with David's instruments by the command of David, Gad and Nathan, for the command was from YHWH through his prophets.",
+   "boundaryWording": "29.27: \"וַיֹּאמֶר חִזְקִיָּהוּ לְהַעֲלוֹת הָעֹלָה\"",
+   "pass1": [
+    "2Chr.29.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.27-29.30",
+   "point": "When the burnt offering began, YHWH's song and the trumpets began, the assembly worshipped until it was finished, and the Levites praised with the words of David and Asaph with gladness.",
+   "boundaryWording": "29.31: \"וַיַּעַן יְחִזְקִיָּהוּ וַיֹּאמֶר עַתָּה\"",
+   "pass1": [
+    "2Chr.29.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.31-29.33",
+   "point": "Hezekiah declared they had consecrated themselves to YHWH, and the assembly brought sacrifices, thank offerings and freewill burnt offerings in number.",
+   "boundaryWording": "29.34: \"רַק הַכֹּהֲנִים הָיוּ לִמְעָט\"",
+   "pass1": [
+    "2Chr.29.31a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.34-29.35",
+   "point": "The priests were too few to flay the burnt offerings, so the Levites, more upright in heart to sanctify themselves than the priests, helped, and the service of the house was restored.",
+   "boundaryWording": "29.36: \"וַיִּשְׂמַח יְחִזְקִיָּהוּ וְכָל־הָעָם\"",
+   "pass1": [
+    "2Chr.29.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "29.36-29.36",
+   "point": "Hezekiah and the people rejoiced over what God had prepared for the people, because it came about suddenly.",
+   "boundaryWording": "30.1: \"וַיִּשְׁלַח יְחִזְקִיָּהוּ עַל־כָּל\"",
+   "pass1": [
+    "2Chr.29.36a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.1-30.5",
+   "point": "Hezekiah sent to all Israel and Judah to come keep Passover in Jerusalem, decided with the assembly to hold it in the second month, since it had not been kept in great numbers as written.",
+   "boundaryWording": "30.6: \"וַיֵּלְכוּ הָרָצִים בָּאִגְּרוֹת מִיַּד\"",
+   "pass1": [
+    "2Chr.30.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.6-30.9",
+   "point": "The king's letters called Israel to return to YHWH so that he would return to the remnant, not to be stiff-necked like their fathers, for YHWH is gracious and compassionate and will not turn his face from them if they return.",
+   "boundaryWording": "30.10: \"וַיִּהְיוּ הָרָצִים עֹבְרִים מֵעִיר\"",
+   "pass1": [
+    "2Chr.30.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.10-30.12",
+   "point": "The couriers were mocked in Ephraim and Manasseh, but some from Asher, Manasseh and Zebulun humbled themselves and came, and God's hand gave Judah one heart to obey.",
+   "boundaryWording": "30.13: \"וַיֵּאָסְפוּ יְרוּשָׁלִַם עַם־רָב\"",
+   "pass1": [
+    "2Chr.30.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.13-30.15",
+   "point": "A great assembly removed Jerusalem's altars and slaughtered the Passover, and the ashamed priests and Levites sanctified themselves.",
+   "boundaryWording": "30.16: \"וַיַּעַמְדוּ עַל־עָמְדָם כְּמִשְׁפָּטָם\"",
+   "pass1": [
+    "2Chr.30.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.16-30.17",
+   "point": "Priests and Levites stood at their posts by Moses' law, the Levites slaughtering for the unclean.",
+   "boundaryWording": "30.18: \"כִּי מַרְבִּית הָעָם רַבַּת\"",
+   "pass1": [
+    "2Chr.30.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.18-30.20",
+   "point": "Many from the north ate the Passover unpurified contrary to what was written, but Hezekiah prayed that the good YHWH pardon everyone who set his heart to seek God, and YHWH heard and healed the people.",
+   "boundaryWording": "30.21: \"וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל הַנִּמְצְאִים\"",
+   "pass1": [
+    "2Chr.30.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.21-30.22",
+   "point": "Israel kept the feast of unleavened bread seven days with great joy, and Hezekiah encouraged the skilful Levites.",
+   "boundaryWording": "30.23: \"וַיִּוָּעֲצוּ כָּל־הַקָּהָל לַעֲשׂוֹת\"",
+   "pass1": [
+    "2Chr.30.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.23-30.24",
+   "point": "The assembly agreed to keep seven more days, with offerings given by Hezekiah and the princes, and many priests sanctified themselves.",
+   "boundaryWording": "30.25: \"וַיִּשְׂמְחוּ כָּל־קְהַל יְהוּדָה\"",
+   "pass1": [
+    "2Chr.30.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "30.25-30.27",
+   "point": "All the assembly, including sojourners, rejoiced; there had been no such joy in Jerusalem since Solomon, and the priests' blessing was heard in heaven.",
+   "boundaryWording": "31.1: \"וּכְכַלּוֹת כָּל־זֹאת יָצְאוּ\"",
+   "pass1": [
+    "2Chr.30.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.1-31.1",
+   "point": "After the feast all Israel present broke down pillars, Asherim, high places and altars throughout Judah, Benjamin, Ephraim and Manasseh, and returned home.",
+   "boundaryWording": "31.2: \"וַיַּעֲמֵד יְחִזְקִיָּהוּ אֶת־מַחְלְקוֹת\"",
+   "pass1": [
+    "2Chr.31.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.2-31.4",
+   "point": "Hezekiah appointed the priestly and Levitical divisions, gave from his own property for the burnt offerings as written, and commanded the people to give the priests' portion so they might devote themselves to YHWH's law.",
+   "boundaryWording": "31.5: \"וְכִפְרֹץ הַדָּבָר הִרְבּוּ בְנֵי\"",
+   "pass1": [
+    "2Chr.31.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.5-31.7",
+   "point": "Israel and Judah brought firstfruits and tithes in abundance, piled in heaps from the third to the seventh month.",
+   "boundaryWording": "31.8: \"וַיָּבֹאוּ יְחִזְקִיָּהוּ וְהַשָּׂרִים וַיִּרְאוּ\"",
+   "pass1": [
+    "2Chr.31.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.8-31.10",
+   "point": "Hezekiah and the princes blessed YHWH and his people for the heaps, and Azariah said the people have eaten and had plenty left because YHWH blessed his people.",
+   "boundaryWording": "31.11: \"וַיֹּאמֶר יְחִזְקִיָּהוּ לְהָכִין לְשָׁכוֹת\"",
+   "pass1": [
+    "2Chr.31.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.11-31.13",
+   "point": "Storerooms were prepared and the offerings brought faithfully under Conaniah, Shimei and named overseers.",
+   "boundaryWording": "31.14: \"וְקוֹרֵא בֶן־יִמְנָה הַלֵּוִי\"",
+   "pass1": [
+    "2Chr.31.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.14-31.19",
+   "point": "Kore and his assistants faithfully distributed the holy portions to priests and Levites by divisions and genealogy, including families.",
+   "boundaryWording": "31.20: \"וַיַּעַשׂ כָּזֹאת יְחִזְקִיָּהוּ בְּכָל\"",
+   "pass1": [
+    "2Chr.31.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "31.20-31.21",
+   "point": "Hezekiah did good, right and faithful before YHWH, and every work he began in seeking his God he did with all his heart and prospered.",
+   "boundaryWording": "32.1: \"אַחֲרֵי הַדְּבָרִים וְהָאֱמֶת הָאֵלֶּה\"",
+   "pass1": [
+    "2Chr.31.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.1-32.5",
+   "point": "After these acts of faithfulness Sennacherib invaded Judah, and Hezekiah with his officers stopped the springs and strengthened the walls.",
+   "boundaryWording": "32.6: \"וַיִּתֵּן שָׂרֵי מִלְחָמוֹת עַל\"",
+   "pass1": [
+    "2Chr.32.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.6-32.8",
+   "point": "Hezekiah encouraged the people: be strong, do not fear Assyria, for more is with us than with him: with him an arm of flesh, with us YHWH to help and fight our battles; and the people relied on his words.",
+   "boundaryWording": "32.9: \"אַחַר זֶה שָׁלַח סַנְחֵרִיב\"",
+   "pass1": [
+    "2Chr.32.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.9-32.12",
+   "point": "Sennacherib's servants asked Jerusalem what they trusted in, claiming Hezekiah was misleading them and had removed YHWH's high places.",
+   "boundaryWording": "32.13: \"הֲלֹא תֵדְעוּ מֶה עָשִׂיתִי\"",
+   "pass1": [
+    "2Chr.32.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.13-32.15",
+   "point": "Sennacherib boasted that no god of any nation could deliver from his hand, much less their God.",
+   "boundaryWording": "32.16: \"וְעוֹד דִּבְּרוּ עֲבָדָיו עַל\"",
+   "pass1": [
+    "2Chr.32.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.16-32.19",
+   "point": "Sennacherib's servants spoke against YHWH, he wrote letters reviling him, and they shouted in Judean to terrify the people, speaking of Jerusalem's God as of man-made gods.",
+   "boundaryWording": "32.20: \"וַיִּתְפַּלֵּל יְחִזְקִיָּהוּ הַמֶּלֶךְ וִישַׁעְיָהוּ\"",
+   "pass1": [
+    "2Chr.32.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.20-32.21",
+   "point": "Hezekiah and Isaiah prayed and cried to heaven, and YHWH sent an angel who destroyed Assyria's warriors; Sennacherib returned in shame and was killed by his own offspring in his god's house.",
+   "boundaryWording": "32.22: \"וַיּוֹשַׁע יְהוָה אֶת־יְחִזְקִיָּהוּ\"",
+   "pass1": [
+    "2Chr.32.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.22-32.23",
+   "point": "YHWH saved Hezekiah and Jerusalem and guided them on every side, and many brought gifts to YHWH and to Hezekiah, who was exalted before all nations.",
+   "boundaryWording": "32.24: \"בַּיָּמִים הָהֵם חָלָה יְחִזְקִיָּהוּ\"",
+   "pass1": [
+    "2Chr.32.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.24-32.26",
+   "point": "Hezekiah, deathly ill, prayed and was given a sign, but did not repay the benefit, for his heart was proud, until he humbled himself with Jerusalem and wrath did not come in his days.",
+   "boundaryWording": "32.27: \"וַיְהִי לִיחִזְקִיָּהוּ עֹשֶׁר וְכָבוֹד\"",
+   "pass1": [
+    "2Chr.32.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.27-32.29",
+   "point": "Hezekiah had very great riches and honour, treasuries, storehouses, cities and flocks, for God had given him great possessions.",
+   "boundaryWording": "32.30: \"וְהוּא יְחִזְקִיָּהוּ סָתַם אֶת\"",
+   "pass1": [
+    "2Chr.32.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.30-32.30",
+   "point": "Hezekiah stopped the upper Gihon and channelled it west to the city of David, and prospered in all his works.",
+   "boundaryWording": "32.31: \"וְכֵן בִּמְלִיצֵי שָׂרֵי בָּבֶל\"",
+   "pass1": [
+    "2Chr.32.30a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.31-32.31",
+   "point": "With the Babylonian envoys who came to inquire about the sign, God left Hezekiah to test him, to know all that was in his heart.",
+   "boundaryWording": "32.32: \"וְיֶתֶר דִּבְרֵי יְחִזְקִיָּהוּ וַחֲסָדָיו\"",
+   "pass1": [
+    "2Chr.32.31a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "32.32-32.33",
+   "point": "Hezekiah's acts and loyal deeds are written in the vision of Isaiah; he was buried with honour, and Manasseh reigned.",
+   "boundaryWording": "33.1: \"בֶּן־שְׁתֵּים עֶשְׂרֵה שָׁנָה\"",
+   "pass1": [
+    "2Chr.32.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.1-33.2",
+   "point": "Manasseh reigned fifty-five years and did evil like the abominations of the nations YHWH dispossessed.",
+   "boundaryWording": "33.3: \"וַיָּשָׁב וַיִּבֶן אֶת־הַבָּמוֹת\"",
+   "pass1": [
+    "2Chr.33.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.3-33.6",
+   "point": "Manasseh rebuilt the high places, built altars to Baals and the host of heaven even in YHWH's house, burned his sons in Hinnom, and practised divination and necromancy, provoking YHWH.",
+   "boundaryWording": "33.7: \"וַיָּשֶׂם אֶת־פֶּסֶל הַסֶּמֶל\"",
+   "pass1": [
+    "2Chr.33.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.7-33.9",
+   "point": "Manasseh set an idol in the house where God said he would put his name forever and keep Israel in the land if they obeyed Moses' law, and led Judah to do more evil than the nations YHWH destroyed.",
+   "boundaryWording": "33.10: \"וַיְדַבֵּר יְהוָה אֶל־מְנַשֶּׁה\"",
+   "pass1": [
+    "2Chr.33.7a",
+    "2Chr.33.9a"
+   ],
+   "change": "split+join",
+   "reason": "Pass 1 2Chr.33.9a joined 33:9 (the summary of Manasseh's evil, 'וַיֶּתַע מְנַשֶּׁה ... לַעֲשׂוֹת רָע מִן־הַגּוֹיִם') with 33:10 (the start of judgement). The petuchah after 33:9 and the subject change at 33:10 ('וַיְדַבֵּר יְהוָה אֶל־מְנַשֶּׁה') mark the move: 33:9 completes the point of 33:7-8 (contrast between God's promise for the house and Manasseh's leading astray) and 33:10 opens the judgement and restoration of 33:11-13."
+  },
+  {
+   "range": "33.10-33.13",
+   "point": "YHWH spoke to Manasseh and his people but they did not listen, so YHWH brought Assyria's commanders who took Manasseh to Babylon in hooks; in distress he humbled himself greatly and prayed, God heard and restored him, and Manasseh knew YHWH is God.",
+   "boundaryWording": "33.14: \"וְאַחֲרֵי־כֵן בָּנָה חוֹמָה\"",
+   "pass1": [
+    "2Chr.33.9a",
+    "2Chr.33.11a"
+   ],
+   "change": "split+join",
+   "reason": "33:10 ('וְלֹא הִקְשִׁיבוּ') is the cause of 33:11 ('וַיָּבֵא יְהוָה עֲלֵיהֶם'); the point (warning refused, judgement, humbling, prayer heard, restoration) runs 33:10-13 and ends at 'וַיֵּדַע מְנַשֶּׁה כִּי יְהוָה הוּא הָאֱלֹהִים'; the rebuilding follows at 'וְאַחֲרֵי־כֵן' (33:14)."
+  },
+  {
+   "range": "33.14-33.17",
+   "point": "Afterwards Manasseh built the outer wall, removed the foreign gods and the idol, restored YHWH's altar and commanded Judah to serve YHWH, though the people still sacrificed on high places, to YHWH only.",
+   "boundaryWording": "33.18: \"וְיֶתֶר דִּבְרֵי מְנַשֶּׁה וּתְפִלָּתוֹ\"",
+   "pass1": [
+    "2Chr.33.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.18-33.20",
+   "point": "Manasseh's acts, prayer and the seers' words are written in the records of the kings and of the seers; he was buried at his house and Amon reigned.",
+   "boundaryWording": "33.21: \"בֶּן־עֶשְׂרִים וּשְׁתַּיִם שָׁנָה\"",
+   "pass1": [
+    "2Chr.33.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.21-33.23",
+   "point": "Amon did evil like Manasseh but did not humble himself as Manasseh did, increasing guilt.",
+   "boundaryWording": "33.24: \"וַיִּקְשְׁרוּ עָלָיו עֲבָדָיו וַיְמִיתֻהוּ\"",
+   "pass1": [
+    "2Chr.33.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "33.24-33.25",
+   "point": "Amon's servants killed him; the people of the land killed the conspirators and made Josiah king.",
+   "boundaryWording": "34.1: \"בֶּן־שְׁמוֹנֶה שָׁנִים יֹאשִׁיָּהוּ\"",
+   "pass1": [
+    "2Chr.33.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.1-34.2",
+   "point": "Josiah reigned thirty-one years, did right and walked in David's ways, turning neither right nor left.",
+   "boundaryWording": "34.3: \"וּבִשְׁמוֹנֶה שָׁנִים לְמָלְכוֹ וְהוּא\"",
+   "pass1": [
+    "2Chr.34.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.3-34.7",
+   "point": "In his eighth year Josiah began to seek David's God and in his twelfth to purge Judah, Jerusalem and the northern cities of high places and images, burning priests' bones on their altars.",
+   "boundaryWording": "34.8: \"וּבִשְׁנַת שְׁמוֹנֶה עֶשְׂרֵה לְמָלְכוֹ\"",
+   "pass1": [
+    "2Chr.34.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.8-34.13",
+   "point": "In his eighteenth year Josiah sent officials to repair the house with money the Levites collected, given to faithful workmen under Levite overseers.",
+   "boundaryWording": "34.14: \"וּבְהוֹצִיאָם אֶת־הַכֶּסֶף הַמּוּבָא\"",
+   "pass1": [
+    "2Chr.34.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.14-34.18",
+   "point": "While bringing out the money Hilkiah found the book of YHWH's law given through Moses, and Shaphan reported to the king and read it to him.",
+   "boundaryWording": "34.19: \"וַיְהִי כִּשְׁמֹעַ הַמֶּלֶךְ אֵת\"",
+   "pass1": [
+    "2Chr.34.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.19-34.21",
+   "point": "Hearing the law, the king tore his clothes and sent to inquire of YHWH for the remnant, for great wrath is poured out because the fathers did not keep YHWH's word written in this book.",
+   "boundaryWording": "34.22: \"וַיֵּלֶךְ חִלְקִיָּהוּ וַאֲשֶׁר הַמֶּלֶךְ\"",
+   "pass1": [
+    "2Chr.34.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.22-34.25",
+   "point": "Huldah the prophetess declared that YHWH will bring on this place all the curses written in the book, because they forsook him and burned incense to other gods; his wrath will not be quenched.",
+   "boundaryWording": "34.26: \"וְאֶל־מֶלֶךְ יְהוּדָה הַשֹּׁלֵחַ\"",
+   "pass1": [
+    "2Chr.34.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.26-34.28",
+   "point": "To the king Huldah said that because his heart was tender and he humbled himself and wept, YHWH heard him, and he will be gathered to his grave in peace and not see the disaster.",
+   "boundaryWording": "34.29: \"וַיִּשְׁלַח הַמֶּלֶךְ וַיֶּאֱסֹף אֶת\"",
+   "pass1": [
+    "2Chr.34.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.29-34.32",
+   "point": "Josiah gathered all the people, read the book of the covenant, made the covenant before YHWH to keep his commands with all heart and soul, and made all present stand to it.",
+   "boundaryWording": "34.33: \"וַיָּסַר יֹאשִׁיָּהוּ אֶת־כָּל\"",
+   "pass1": [
+    "2Chr.34.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "34.33-34.33",
+   "point": "Josiah removed all abominations from Israel's lands and made all serve YHWH; all his days they did not turn from following YHWH.",
+   "boundaryWording": "35.1: \"וַיַּעַשׂ יֹאשִׁיָּהוּ בִירוּשָׁלִַם פֶּסַח\"",
+   "pass1": [
+    "2Chr.34.33a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.1-35.6",
+   "point": "Josiah kept the Passover on the fourteenth of the first month and instructed the priests and Levites, putting the ark in Solomon's house, by David's and Solomon's writing and the word through Moses.",
+   "boundaryWording": "35.7: \"וַיָּרֶם יֹאשִׁיָּהוּ לִבְנֵי הָעָם\"",
+   "pass1": [
+    "2Chr.35.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.7-35.9",
+   "point": "Josiah, his princes and the Levite chiefs gave Passover animals for the people, priests and Levites.",
+   "boundaryWording": "35.10: \"וַתִּכּוֹן הָעֲבוֹדָה וַיַּעַמְדוּ הַכֹּהֲנִים\"",
+   "pass1": [
+    "2Chr.35.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.10-35.15",
+   "point": "The service was prepared: priests and Levites slaughtered, sprinkled, roasted and distributed as written in Moses' book, and the Levites prepared for the priests, singers and gatekeepers.",
+   "boundaryWording": "35.16: \"וַתִּכּוֹן כָּל־עֲבוֹדַת יְהוָה\"",
+   "pass1": [
+    "2Chr.35.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.16-35.19",
+   "point": "All YHWH's service was prepared that day as Josiah commanded; no Passover like it had been kept since Samuel, nor by any king of Israel.",
+   "boundaryWording": "35.20: \"אַחֲרֵי כָל־זֹאת אֲשֶׁר\"",
+   "pass1": [
+    "2Chr.35.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.20-35.22",
+   "point": "When Neco went up to Carchemish, Josiah went out against him and, not heeding Neco's words from the mouth of God, disguised himself and fought at Megiddo.",
+   "boundaryWording": "35.23: \"וַיֹּרוּ הַיֹּרִים לַמֶּלֶךְ יֹאשִׁיָּהוּ\"",
+   "pass1": [
+    "2Chr.35.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.23-35.24",
+   "point": "Archers wounded Josiah, who was taken to Jerusalem and died, and all Judah mourned him.",
+   "boundaryWording": "35.25: \"וַיְקוֹנֵן יִרְמְיָהוּ עַל־יֹאשִׁיָּהוּ\"",
+   "pass1": [
+    "2Chr.35.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.25-35.25",
+   "point": "Jeremiah lamented for Josiah, and singers speak of him in laments to this day, made a statute in Israel and written in the laments.",
+   "boundaryWording": "35.26: \"וְיֶתֶר דִּבְרֵי יֹאשִׁיָּהוּ וַחֲסָדָיו\"",
+   "pass1": [
+    "2Chr.35.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "35.26-35.27",
+   "point": "Josiah's acts and loyal deeds according to YHWH's law are written in the book of the kings.",
+   "boundaryWording": "36.1: \"וַיִּקְחוּ עַם־הָאָרֶץ אֶת\"",
+   "pass1": [
+    "2Chr.35.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.1-36.4",
+   "point": "The people made Jehoahaz king; after three months Neco deposed him, fined the land, made Eliakim king as Jehoiakim, and took Jehoahaz to Egypt.",
+   "boundaryWording": "36.5: \"בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה\"",
+   "pass1": [
+    "2Chr.36.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.5-36.8",
+   "point": "Jehoiakim did evil; Nebuchadnezzar bound him to take him to Babylon and took vessels of YHWH's house to his temple.",
+   "boundaryWording": "36.9: \"בֶּן־שְׁמוֹנֶה שָׁנִים יְהוֹיָכִין\"",
+   "pass1": [
+    "2Chr.36.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.9-36.10",
+   "point": "Jehoiachin did evil and at the turn of the year was brought to Babylon with the precious vessels, and Zedekiah was made king.",
+   "boundaryWording": "36.11: \"בֶּן־עֶשְׂרִים וְאַחַת שָׁנָה\"",
+   "pass1": [
+    "2Chr.36.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.11-36.13",
+   "point": "Zedekiah did evil, did not humble himself before Jeremiah speaking from YHWH, rebelled against Nebuchadnezzar who made him swear by God, and hardened himself against returning to YHWH.",
+   "boundaryWording": "36.14: \"גַּם כָּל־שָׂרֵי הַכֹּהֲנִים\"",
+   "pass1": [
+    "2Chr.36.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.14-36.16",
+   "point": "The leaders, priests and people multiplied unfaithfulness and defiled the house; YHWH persistently sent messengers because he had compassion on his people and dwelling, but they mocked them until his wrath rose beyond remedy.",
+   "boundaryWording": "36.17: \"וַיַּעַל עֲלֵיהֶם אֶת־מֶלֶךְ\"",
+   "pass1": [
+    "2Chr.36.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.17-36.19",
+   "point": "YHWH brought the Chaldean king, who killed without pity, carried all vessels and treasures to Babylon, and burned the house and the walls.",
+   "boundaryWording": "36.20: \"וַיֶּגֶל הַשְּׁאֵרִית מִן־הַחֶרֶב\"",
+   "pass1": [
+    "2Chr.36.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.20-36.21",
+   "point": "The remnant was exiled to Babylon as servants until Persia ruled, to fulfil YHWH's word through Jeremiah until the land enjoyed its sabbaths for seventy years.",
+   "boundaryWording": "36.22: \"וּבִשְׁנַת אַחַת לְכוֹרֶשׁ מֶלֶךְ\"",
+   "pass1": [
+    "2Chr.36.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "36.22-36.23",
+   "point": "In Cyrus' first year, to complete YHWH's word through Jeremiah, YHWH stirred Cyrus to proclaim that YHWH the God of heaven charged him to build him a house in Jerusalem: whoever is of his people, YHWH his God be with him, and let him go up.",
+   "boundaryWording": "36.23: end of book, \"וְיָעַל\"",
+   "pass1": [
+    "2Chr.36.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "2Chr.S1",
+   "range": "1.1-9.31",
+   "parent": null,
+   "boundaryWording": "opens 1:1 'וַיִּתְחַזֵּק שְׁלֹמֹה בֶן־דָּוִיד עַל־מַלְכוּתוֹ'; closes 9:31 'וַיִּשְׁכַּב שְׁלֹמֹה ... וַיִּמְלֹךְ רְחַבְעָם בְּנוֹ תַּחְתָּיו'",
+   "speakers": "narrator; Solomon, God, Huram, the queen of Sheba",
+   "intent": {
+    "withinSection": {
+     "statement": "Solomon, made great by YHWH, builds and dedicates the house for YHWH's name, which YHWH accepts with fire and glory and binds to conditional promises, and Solomon's wisdom and wealth are shown to the nations.",
+     "basis": "stated",
+     "evidence": "1:1 'וַיהוָה אֱלֹהָיו עִמּוֹ וַיְגַדְּלֵהוּ'; 1:18 'לִבְנוֹת בַּיִת לְשֵׁם יְהוָה'; 7:1-3; 7:12-22; 9:22-23"
+    },
+    "towardFirstAudience": {
+     "statement": "For readers after the exile who know the house was burned (36:19), the section presents the house's founding, its purpose of prayer and sacrifice, and the conditions (7:14,19-22) under which it stands or falls.",
+     "basis": "inferred",
+     "evidence": "36:19-23 within the same work; 1Chr 9:1-3 (post-exilic list)"
+    },
+    "withinWhole": {
+     "statement": "Retells 1Kgs 1-11 (from 1Kgs 3:4) with Chronicles' own additions, and continues 1Chr 22-29 (David's preparations).",
+     "basis": "stated",
+     "evidence": "parallel accounts throughout; 2:16 'אַחֲרֵי הַסְּפָר אֲשֶׁר סְפָרָם דָּוִיד'; 3:1"
+    }
+   },
+   "relations": [
+    {
+     "to": "1Kgs.3.4a-11.43",
+     "kind": "parallel account",
+     "note": "section-level retelling; individual alignments recorded on passages"
+    },
+    {
+     "to": "1Chr.29.22a",
+     "kind": "repetition",
+     "note": "1:1 resumes 1Chr 29:23-25"
+    }
+   ]
+  },
+  {
+   "id": "2Chr.S2",
+   "range": "1.1-1.17",
+   "parent": "2Chr.S1",
+   "boundaryWording": "closes before 1:18 'וַיֹּאמֶר שְׁלֹמֹה לִבְנוֹת בַּיִת'",
+   "speakers": "narrator; God; Solomon",
+   "intent": {
+    "withinSection": {
+     "statement": "YHWH establishes Solomon, gives him the wisdom he asked to judge the people, and adds unequalled wealth.",
+     "basis": "stated",
+     "evidence": "1:10-12; 1:14-17"
+    },
+    "towardFirstAudience": {
+     "statement": "Shows the first audience that Solomon's kingship and its gifts came from God, in answer to a request made for the people's sake.",
+     "basis": "inferred",
+     "evidence": "1:10 'כִּי־מִי יִשְׁפֹּט אֶת־עַמְּךָ'"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 3:4-15; 10:26-29.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S3",
+   "range": "1.18-8.16",
+   "parent": "2Chr.S1",
+   "boundaryWording": "opens 1:18 'לִבְנוֹת בַּיִת לְשֵׁם יְהוָה'; closes 8:16 'וַתִּכֹּן כָּל־מְלֶאכֶת שְׁלֹמֹה ... שָׁלֵם בֵּית יְהוָה'",
+   "speakers": "narrator; Solomon; Huram; YHWH",
+   "intent": {
+    "withinSection": {
+     "statement": "The house for YHWH's name is prepared, built, furnished, filled with glory, dedicated in prayer, answered by YHWH, and set in order for daily worship.",
+     "basis": "stated",
+     "evidence": "1:18; 5:1; 5:14; 7:1; 7:12; 8:16"
+    },
+    "towardFirstAudience": {
+     "statement": "Gives the restored community the founding charter of the house and its worship (Moses' command 8:13, David's ordinance 8:14).",
+     "basis": "inferred",
+     "evidence": "8:13-14"
+    },
+    "withinWhole": {
+     "statement": "Retells 1Kgs 5-9.",
+     "basis": "stated",
+     "evidence": "parallel accounts"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S4",
+   "range": "1.18-2.17",
+   "parent": "2Chr.S3",
+   "boundaryWording": "inclusio of the labour count: 2:1 'שִׁבְעִים אֶלֶף אִישׁ סַבָּל וּשְׁמוֹנִים אֶלֶף אִישׁ חֹצֵב' and 2:17 'שִׁבְעִים אֶלֶף סַבָּל וּשְׁמֹנִים אֶלֶף חֹצֵב'",
+   "speakers": "Solomon; Huram (letter)",
+   "intent": {
+    "withinSection": {
+     "statement": "Solomon secures labour, craftsman and materials for a house great because its God is greater than all gods.",
+     "basis": "stated",
+     "evidence": "2:4"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed beyond the stated purpose"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 5:15-32.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S5",
+   "range": "3.1-5.1",
+   "parent": "2Chr.S3",
+   "boundaryWording": "opens 3:1 'וַיָּחֶל שְׁלֹמֹה לִבְנוֹת'; closes 5:1 'וַתִּשְׁלַם כָּל־הַמְּלָאכָה'",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "The house and its furnishings are built as a sequence of works on Mount Moriah where YHWH appeared to David.",
+     "basis": "stated",
+     "evidence": "3:1; 5:1"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 6-7 (abridged).",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S6",
+   "range": "5.2-7.22",
+   "parent": "2Chr.S3",
+   "boundaryWording": "opens 5:2 'אָז יַקְהֵיל שְׁלֹמֹה'; closes 7:22 'עַל־כֵּן הֵבִיא עֲלֵיהֶם אֵת כָּל־הָרָעָה הַזֹּאת'",
+   "speakers": "narrator; Solomon; YHWH; people",
+   "intent": {
+    "withinSection": {
+     "statement": "The ark is installed, glory fills the house, Solomon blesses and prays, fire and glory answer, the house is dedicated, and YHWH answers the prayer with promise and warning.",
+     "basis": "stated",
+     "evidence": "5:13-14; 7:1-3; 7:12-22"
+    },
+    "towardFirstAudience": {
+     "statement": "Sets before the first audience the terms on which prayer at this house is heard (7:14) and why the house was cast off (7:19-22).",
+     "basis": "inferred",
+     "evidence": "7:14; 7:20-22 with 36:14-19"
+    },
+    "withinWhole": {
+     "statement": "Retells 1Kgs 8:1-9:9 with additions (5:11-13; 6:41-42 = Ps 132:8-10; 7:1-3; 7:13-15).",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S7",
+   "range": "6.1-6.42",
+   "parent": "2Chr.S6",
+   "boundaryWording": "opens 6:1 'אָז אָמַר שְׁלֹמֹה'; closes 6:42 'זָכְרָה לְחַסְדֵי דָּוִיד עַבְדֶּךָ'",
+   "speakers": "Solomon to YHWH and to the assembly",
+   "intent": {
+    "withinSection": {
+     "statement": "Solomon blesses YHWH for keeping his word to David and asks that YHWH hear from heaven every prayer made toward this house and forgive.",
+     "basis": "stated",
+     "evidence": "6:4,10,15; refrain 'וְאַתָּה תִּשְׁמַע מִן־הַשָּׁמַיִם' 6:21-39"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "see S6"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 8:12-53; ends with Ps 132:8-10.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S8",
+   "range": "8.1-8.16",
+   "parent": "2Chr.S3",
+   "boundaryWording": "opens 8:1 'וַיְהִי מִקֵּץ עֶשְׂרִים שָׁנָה'; closes 8:16 'שָׁלֵם בֵּית יְהוָה'",
+   "speakers": "narrator; Solomon (8:11)",
+   "intent": {
+    "withinSection": {
+     "statement": "Solomon's further building and labour arrangements, and the setting of regular worship by Moses' command and David's ordinance, complete the work.",
+     "basis": "stated",
+     "evidence": "8:13-16"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 9:10-25.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S9",
+   "range": "8.17-9.31",
+   "parent": "2Chr.S1",
+   "boundaryWording": "opens 8:17 'אָז הָלַךְ שְׁלֹמֹה לְעֶצְיוֹן־גֶּבֶר'; closes 9:31",
+   "speakers": "narrator; queen of Sheba",
+   "intent": {
+    "withinSection": {
+     "statement": "Solomon's God-given wisdom and wealth draw the nations and their kings, and his reign ends.",
+     "basis": "stated",
+     "evidence": "9:8; 9:22-23"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 9:26-10:29; 11:41-43; 9:25-28 repeats 1:14-17.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S10",
+   "range": "10.1-36.23",
+   "parent": null,
+   "boundaryWording": "opens 10:1 'וַיֵּלֶךְ רְחַבְעָם שְׁכֶמָה'; closes 36:23 'וְיָעַל'",
+   "speakers": "narrator; kings; prophets; foreign kings",
+   "intent": {
+    "withinSection": {
+     "statement": "The kings of David's line are measured reign by reign by whether they seek YHWH or forsake him, with prophets sent to warn, until the people mock the messengers, the house is burned and the land keeps its sabbaths, and YHWH stirs Cyrus to rebuild.",
+     "basis": "stated",
+     "evidence": "15:2; 24:19-20; 36:15-16; 36:21-23"
+    },
+    "towardFirstAudience": {
+     "statement": "Addresses the community after the exile with the call to go up (36:23) and the pattern of humbling and restoration (7:14; 33:12-13).",
+     "basis": "inferred",
+     "evidence": "36:23; 33:12-13"
+    },
+    "withinWhole": {
+     "statement": "Retells 1Kgs 12-2Kgs 25 for Judah's kings and ends with the opening of Ezra (Ezra 1:1-3).",
+     "basis": "stated",
+     "evidence": "parallel accounts"
+    }
+   },
+   "relations": [
+    {
+     "to": "Ezra.1.1a",
+     "kind": "repetition",
+     "note": "36:22-23 = Ezra 1:1-3"
+    }
+   ]
+  },
+  {
+   "id": "2Chr.S11",
+   "range": "10.1-12.16",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 10:1; closes 12:16 'וַיִּמְלֹךְ אֲבִיָּה בְנוֹ תַּחְתָּיו'",
+   "speakers": "narrator; Israel; Rehoboam; counsellors; Shemaiah",
+   "intent": {
+    "withinSection": {
+     "statement": "Rehoboam's harshness, turned by God to fulfil Ahijah's word, splits the kingdom; his strength lasts while Judah walks in David's way, and when he forsakes the law Shishak comes, but humbling brings partial deliverance.",
+     "basis": "stated",
+     "evidence": "10:15; 11:17; 12:1,5-7,12"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "pattern of 7:14 shown first in 12:6-12"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 12:1-24; 14:21-31.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S12",
+   "range": "13.1-13.23",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 13:1 'בִּשְׁנַת שְׁמוֹנֶה עֶשְׂרֵה'; closes 13:23",
+   "speakers": "Abijah",
+   "intent": {
+    "withinSection": {
+     "statement": "Abijah declares the Davidic kingdom YHWH's and Judah faithful to his service, and Judah prevails because they relied on YHWH.",
+     "basis": "stated",
+     "evidence": "13:8,10-12,18"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel frame 1Kgs 15:1-8; speech and battle Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S13",
+   "range": "14.1-16.14",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 14:1 'וַיַּעַשׂ אָסָא הַטּוֹב וְהַיָּשָׁר'; closes 16:14",
+   "speakers": "Asa; Azariah; Hanani",
+   "intent": {
+    "withinSection": {
+     "statement": "Asa seeks YHWH and is given rest and victory, covenants to seek him, but late in his reign relies on Aram and physicians instead of YHWH and is rebuked.",
+     "basis": "stated",
+     "evidence": "14:6,10; 15:2,12-15; 16:7-9,12"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 15:9-24, with Chronicles' additions 14:5-15:15; 16:7-10.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S14",
+   "range": "17.1-20.37",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 17:1 'וַיִּמְלֹךְ יְהוֹשָׁפָט'; closes 20:37 'וְלֹא עָצְרוּ לָלֶכֶת אֶל־תַּרְשִׁישׁ'",
+   "speakers": "Jehoshaphat; Ahab; prophets; Micaiah; Jehu; Jahaziel; Eliezer",
+   "intent": {
+    "withinSection": {
+     "statement": "Jehoshaphat seeks YHWH, teaches the law, sets judges, and is delivered by praise and faith, but is rebuked for alliances with Israel's wicked kings.",
+     "basis": "stated",
+     "evidence": "17:3-4,9; 19:2-3,6-7; 20:15,20; 20:37"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 1Kgs 22 (ch. 18; 20:31-37); chs 17, 19, 20:1-30 Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S15",
+   "range": "21.1-21.20",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 21:1; closes 21:20 'וְלֹא בְּקִבְרוֹת הַמְּלָכִים'",
+   "speakers": "narrator; Elijah (letter)",
+   "intent": {
+    "withinSection": {
+     "statement": "Jehoram walks in Ahab's ways and kills his brothers; YHWH spares David's house for the covenant but strikes Jehoram as Elijah's letter announced.",
+     "basis": "stated",
+     "evidence": "21:6-7,12-15,18-19"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 8:16-24; letter Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S16",
+   "range": "22.1-22.9",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 22:1; closes 22:9 'וְאֵין לְבֵית אֲחַזְיָהוּ לַעְצֹר כֹּחַ לְמַמְלָכָה'",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "Ahaziah, counselled by Ahab's house, falls by God's ordering when Jehu cuts off Ahab's house.",
+     "basis": "stated",
+     "evidence": "22:3-4,7"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 8:24-29; 9:21-28 (with differences).",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S17",
+   "range": "22.10-23.21",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 22:10 'וַעֲתַלְיָהוּ אֵם אֲחַזְיָהוּ'; closes 23:21 'וְהָעִיר שָׁקָטָה'",
+   "speakers": "Jehoiada; Athaliah; people",
+   "intent": {
+    "withinSection": {
+     "statement": "The hidden son of David is crowned by covenant under Jehoiada as YHWH spoke of David's sons, Athaliah is killed, and covenant and temple order are restored.",
+     "basis": "stated",
+     "evidence": "23:3,16,18"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 11.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S18",
+   "range": "24.1-24.27",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 24:1; closes 24:27; turn at 24:17 'וְאַחֲרֵי מוֹת יְהוֹיָדָע'",
+   "speakers": "Joash; Zechariah",
+   "intent": {
+    "withinSection": {
+     "statement": "Joash does right and restores the house while Jehoiada lives, then forsakes YHWH, kills Zechariah, and is judged.",
+     "basis": "stated",
+     "evidence": "24:2,17-25"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 12; 24:15-22 Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S19",
+   "range": "25.1-25.28",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 25:1; closes 25:28",
+   "speakers": "Amaziah; man of God; prophet; Joash of Israel",
+   "intent": {
+    "withinSection": {
+     "statement": "Amaziah, right but not wholehearted, obeys a prophet once, then seeks Edom's gods, rejects counsel, and is defeated by God's design.",
+     "basis": "stated",
+     "evidence": "25:2,7-10,14-16,20"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 14:1-20.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S20",
+   "range": "26.1-26.23",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 26:1; turn at 26:16 'וּכְחֶזְקָתוֹ גָּבַהּ לִבּוֹ'; closes 26:23",
+   "speakers": "priests (26:18)",
+   "intent": {
+    "withinSection": {
+     "statement": "Uzziah prospers while he seeks God, but strength makes him proud; he usurps the priests' incense and is struck with leprosy.",
+     "basis": "stated",
+     "evidence": "26:5,15-21"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 14:21-22; 15:1-7.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S21",
+   "range": "27.1-27.9",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 27:1; closes 27:9",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "Jotham grows strong because he ordered his ways before YHWH.",
+     "basis": "stated",
+     "evidence": "27:6"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 15:32-38.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S22",
+   "range": "28.1-28.27",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 28:1; closes 28:27",
+   "speakers": "Oded; Ephraimite chiefs; Ahaz",
+   "intent": {
+    "withinSection": {
+     "statement": "Ahaz's apostasy brings defeat and humiliation; northern captors release Judah's captives at a prophet's word; Assyria does not help and Ahaz grows more unfaithful.",
+     "basis": "stated",
+     "evidence": "28:5-6,9-15,19-23"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 16 (with large differences).",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S23",
+   "range": "29.1-32.33",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 29:1; closes 32:33",
+   "speakers": "Hezekiah; Levites; Azariah; Sennacherib",
+   "intent": {
+    "withinSection": {
+     "statement": "Hezekiah reopens and cleanses the house, restores atonement and worship, calls all Israel back to Passover, provides for priests, and in faith is delivered from Assyria; his pride is humbled.",
+     "basis": "stated",
+     "evidence": "29:3-11; 30:6-9; 31:20-21; 32:7-8,20-22,25-26"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 18-20; Isa 36-39 (chs 32 only partly); chs 29-31 Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S24",
+   "range": "29.3-29.36",
+   "parent": "2Chr.S23",
+   "boundaryWording": "opens 29:3 'פָּתַח אֶת־דַּלְתוֹת'; closes 29:36",
+   "speakers": "Hezekiah; Levites",
+   "intent": {
+    "withinSection": {
+     "statement": "The house is cleansed and its worship restored in sixteen days.",
+     "basis": "stated",
+     "evidence": "29:17,35-36"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Reverses 28:24 'וַיִּסְגֹּר אֶת־דַּלְתוֹת בֵּית־יְהוָה'.",
+     "basis": "stated",
+     "evidence": "29:3,7"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S25",
+   "range": "30.1-30.27",
+   "parent": "2Chr.S23",
+   "boundaryWording": "opens 30:1; closes 30:27",
+   "speakers": "Hezekiah (letters, prayer)",
+   "intent": {
+    "withinSection": {
+     "statement": "All Israel is called to return and keep Passover; the humble come, the unclean are pardoned at Hezekiah's prayer, and joy unmatched since Solomon follows.",
+     "basis": "stated",
+     "evidence": "30:6-9,18-20,26"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Uses Num 9:6-13 (second month).",
+     "basis": "inferred",
+     "evidence": "30:2 'בַּחֹדֶשׁ הַשֵּׁנִי'"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S26",
+   "range": "31.1-31.21",
+   "parent": "2Chr.S23",
+   "boundaryWording": "opens 31:1 'וּכְכַלּוֹת כָּל־זֹאת'; closes 31:21",
+   "speakers": "Azariah",
+   "intent": {
+    "withinSection": {
+     "statement": "Idols are removed and the people's offerings provide abundantly for priests and Levites; Hezekiah prospers in all he did with his whole heart.",
+     "basis": "stated",
+     "evidence": "31:4,10,21"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "no section-level relation shown"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S27",
+   "range": "32.1-32.23",
+   "parent": "2Chr.S23",
+   "boundaryWording": "opens 32:1 'אַחֲרֵי הַדְּבָרִים וְהָאֱמֶת הָאֵלֶּה'; closes 32:23",
+   "speakers": "Hezekiah; Sennacherib",
+   "intent": {
+    "withinSection": {
+     "statement": "Sennacherib's boast that no god can deliver is answered by YHWH's angel after Hezekiah and Isaiah pray.",
+     "basis": "stated",
+     "evidence": "32:13-15,20-22"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 18:13-19:37; Isa 36-37.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S28",
+   "range": "33.1-33.20",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 33:1; closes 33:20",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "Manasseh does more evil than the nations, is taken captive, humbles himself, is restored, and knows YHWH is God.",
+     "basis": "stated",
+     "evidence": "33:9,12-13"
+    },
+    "towardFirstAudience": {
+     "statement": "Shows that even the worst king, in captivity in Babylon, was heard when he humbled himself.",
+     "basis": "inferred",
+     "evidence": "33:11-13 with 7:14; 6:36-39"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 21:1-18; 33:11-17 Chronicles only.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S29",
+   "range": "33.21-33.25",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 33:21; closes 33:25",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "Amon does evil and does not humble himself as Manasseh did, and is killed.",
+     "basis": "stated",
+     "evidence": "33:23"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 21:19-24.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S30",
+   "range": "34.1-35.27",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 34:1; closes 35:27",
+   "speakers": "Josiah; Hilkiah; Shaphan; Huldah; Neco",
+   "intent": {
+    "withinSection": {
+     "statement": "Josiah seeks God, purges the land, repairs the house, responds to the found book with humbling and covenant, keeps an unequalled Passover, and dies having disregarded God's word through Neco.",
+     "basis": "stated",
+     "evidence": "34:3,27,31; 35:18,22"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "not disclosed"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 22:1-23:30.",
+     "basis": "stated",
+     "evidence": "wording aligned"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "2Chr.S31",
+   "range": "36.1-36.23",
+   "parent": "2Chr.S10",
+   "boundaryWording": "opens 36:1; closes 36:23 'וְיָעַל'",
+   "speakers": "narrator; Cyrus",
+   "intent": {
+    "withinSection": {
+     "statement": "The last kings do evil, the people mock YHWH's messengers, the house is burned and the people exiled until the land keeps its sabbaths, fulfilling Jeremiah's word, and YHWH stirs Cyrus to build his house.",
+     "basis": "stated",
+     "evidence": "36:15-16,21-23"
+    },
+    "towardFirstAudience": {
+     "statement": "Ends with a call to the first audience: 'מִי־בָכֶם מִכָּל־עַמּוֹ ... וְיָעַל'.",
+     "basis": "stated",
+     "evidence": "36:23"
+    },
+    "withinWhole": {
+     "statement": "Parallel to 2Kgs 23:31-25:21; cites Jeremiah's seventy years (Jer 25:11-12; 29:10) with Lev 26:34-35 wording; 36:22-23 = Ezra 1:1-3.",
+     "basis": "stated",
+     "evidence": "36:21-22"
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Chr.1.1a",
+    "2Chr.36.22a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.1.1",
+     "wording": "וַיהוָה אֱלֹהָיו עִמּוֹ"
+    },
+    {
+     "ref": "2Chr.36.23",
+     "wording": "יְהוָה אֱלֹהָיו עִמּוֹ"
+    }
+   ],
+   "status": "observation",
+   "note": "The exact phrase stands in the first and last verses of 2 Chronicles (elsewhere only 15:9 and Num 23:21); Ezra 1:3 at the same point reads 'יְהִי אֱלֹהָיו עִמּוֹ' without the divine name. Whether this frames the book deliberately awaits a second analyst."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Chr.1.14a",
+    "2Chr.9.25a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.1.14",
+     "wording": "וַיַּנִּיחֵם בְּעָרֵי הָרֶכֶב וְעִם־הַמֶּלֶךְ בִּירוּשָׁלִָם"
+    },
+    {
+     "ref": "2Chr.9.25",
+     "wording": "וַיַּנִּיחֵם בְּעָרֵי הָרֶכֶב וְעִם־הַמֶּלֶךְ בִּירוּשָׁלִָם"
+    },
+    {
+     "ref": "2Chr.1.15",
+     "wording": "וְאֵת הָאֲרָזִים נָתַן כַּשִּׁקְמִים אֲשֶׁר־בַּשְּׁפֵלָה לָרֹב"
+    },
+    {
+     "ref": "2Chr.9.27",
+     "wording": "וְאֵת הָאֲרָזִים נָתַן כַּשִּׁקְמִים אֲשֶׁר־בַּשְּׁפֵלָה לָרֹב"
+    }
+   ],
+   "status": "finding",
+   "note": "The same wealth notice opens and closes Solomon's reign."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Chr.1.18a",
+    "2Chr.2.16a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.2.1",
+     "wording": "שִׁבְעִים אֶלֶף אִישׁ סַבָּל וּשְׁמוֹנִים אֶלֶף אִישׁ חֹצֵב בָּהָר"
+    },
+    {
+     "ref": "2Chr.2.17",
+     "wording": "שִׁבְעִים אֶלֶף סַבָּל וּשְׁמֹנִים אֶלֶף חֹצֵב בָּהָר"
+    }
+   ],
+   "status": "finding",
+   "note": "The labour count frames the exchange with Huram."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Chr.1.18a",
+    "2Chr.8.14a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.1.18",
+     "wording": "לִבְנוֹת בַּיִת לְשֵׁם יְהוָה"
+    },
+    {
+     "ref": "2Chr.8.16",
+     "wording": "וַתִּכֹּן כָּל־מְלֶאכֶת שְׁלֹמֹה ... שָׁלֵם בֵּית יְהוָה"
+    }
+   ],
+   "status": "observation",
+   "note": "Purpose to build and completion frame the building account; wording differs, so held as observation."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Chr.5.11b",
+    "2Chr.7.1a",
+    "2Chr.7.4a",
+    "2Chr.20.20a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.5.13",
+     "wording": "כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ"
+    },
+    {
+     "ref": "2Chr.7.3",
+     "wording": "כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ"
+    },
+    {
+     "ref": "2Chr.7.6",
+     "wording": "כִּי־לְעוֹלָם חַסְדּוֹ"
+    },
+    {
+     "ref": "2Chr.20.21",
+     "wording": "הוֹדוּ לַיהוָה כִּי לְעוֹלָם חַסְדּוֹ"
+    }
+   ],
+   "status": "finding",
+   "note": "Levitical praise refrain at the filling of the house, the fire, the dedication, and the march of Jehoshaphat."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Chr.12.5a",
+    "2Chr.15.1a",
+    "2Chr.24.20a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.12.5",
+     "wording": "אַתֶּם עֲזַבְתֶּם אֹתִי וְאַף־אֲנִי עָזַבְתִּי אֶתְכֶם"
+    },
+    {
+     "ref": "2Chr.15.2",
+     "wording": "וְאִם־תַּעַזְבֻהוּ יַעֲזֹב אֶתְכֶם"
+    },
+    {
+     "ref": "2Chr.24.20",
+     "wording": "כִּי־עֲזַבְתֶּם אֶת־יְהוָה וַיַּעֲזֹב אֶתְכֶם"
+    }
+   ],
+   "status": "finding",
+   "note": "Reciprocal forsaking stated by three prophets (cf 1Chr 28:9)."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "2Chr.7.12b",
+    "2Chr.12.5a",
+    "2Chr.12.7a",
+    "2Chr.12.12a",
+    "2Chr.30.10a",
+    "2Chr.32.24a",
+    "2Chr.33.10b",
+    "2Chr.33.21a",
+    "2Chr.34.26a",
+    "2Chr.36.11a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.7.14",
+     "wording": "וְיִכָּנְעוּ עַמִּי"
+    },
+    {
+     "ref": "2Chr.12.6",
+     "wording": "וַיִּכָּנְעוּ שָׂרֵי־יִשְׂרָאֵל וְהַמֶּלֶךְ"
+    },
+    {
+     "ref": "2Chr.12.12",
+     "wording": "וּבְהִכָּנְעוֹ שָׁב מִמֶּנּוּ אַף־יְהוָה"
+    },
+    {
+     "ref": "2Chr.30.11",
+     "wording": "נִכְנְעוּ וַיָּבֹאוּ לִירוּשָׁלִָם"
+    },
+    {
+     "ref": "2Chr.32.26",
+     "wording": "וַיִּכָּנַע יְחִזְקִיָּהוּ"
+    },
+    {
+     "ref": "2Chr.33.12",
+     "wording": "וַיִּכָּנַע מְאֹד"
+    },
+    {
+     "ref": "2Chr.33.23",
+     "wording": "וְלֹא נִכְנַע ... כְּהִכָּנַע מְנַשֶּׁה"
+    },
+    {
+     "ref": "2Chr.34.27",
+     "wording": "וַתִּכָּנַע מִלִּפְנֵי אֱלֹהִים"
+    },
+    {
+     "ref": "2Chr.36.12",
+     "wording": "לֹא נִכְנַע מִלִּפְנֵי יִרְמְיָהוּ"
+    }
+   ],
+   "status": "observation",
+   "note": "Key word repeated (finding as repetition); that the later uses are deliberately shaped as the outworking of 7:14 is held as observation."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Chr.18.28a",
+    "2Chr.18.33a",
+    "2Chr.35.20a",
+    "2Chr.35.23a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.18.29",
+     "wording": "וַיִּתְחַפֵּשׂ מֶלֶךְ יִשְׂרָאֵל"
+    },
+    {
+     "ref": "2Chr.35.22",
+     "wording": "כִּי לְהִלָּחֵם־בּוֹ הִתְחַפֵּשׂ"
+    },
+    {
+     "ref": "2Chr.18.33",
+     "wording": "וְהוֹצֵאתַנִי מִן־הַמַּחֲנֶה כִּי הָחֳלֵיתִי"
+    },
+    {
+     "ref": "2Chr.35.23",
+     "wording": "הַעֲבִירוּנִי כִּי הָחֳלֵיתִי מְאֹד"
+    },
+    {
+     "ref": "2Chr.18.33",
+     "wording": "וְאִישׁ מָשַׁךְ בַּקֶּשֶׁת"
+    },
+    {
+     "ref": "2Chr.35.23",
+     "wording": "וַיֹּרוּ הַיֹּרִים"
+    }
+   ],
+   "status": "observation",
+   "note": "Josiah's death is told with Ahab's wording: disguise against a prophetic warning, archers, 'כִּי הָחֳלֵיתִי', removal from the chariot. Specific enough to be unlikely chance, but the intent is held as observation."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Chr.14.10a",
+    "2Chr.20.10a",
+    "2Chr.32.6a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.14.10",
+     "wording": "כִּי־עָלֶיךָ נִשְׁעַנּוּ וּבְשִׁמְךָ בָאנוּ עַל־הֶהָמוֹן הַזֶּה"
+    },
+    {
+     "ref": "2Chr.20.12",
+     "wording": "כִּי אֵין בָּנוּ כֹּחַ לִפְנֵי הֶהָמוֹן הָרָב הַזֶּה"
+    },
+    {
+     "ref": "2Chr.32.7",
+     "wording": "וּמִלִּפְנֵי כָּל־הֶהָמוֹן אֲשֶׁר־עִמּוֹ כִּי־עִמָּנוּ רַב מֵעִמּוֹ"
+    }
+   ],
+   "status": "observation",
+   "note": "Three kings facing a 'הָמוֹן' answer by reliance on YHWH; held as observation."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Chr.11.13a",
+    "2Chr.12.1a",
+    "2Chr.15.16a",
+    "2Chr.16.1a",
+    "2Chr.24.1a",
+    "2Chr.24.17a",
+    "2Chr.26.3a",
+    "2Chr.26.16a"
+   ],
+   "points": [
+    {
+     "ref": "2Chr.11.17",
+     "wording": "לְשָׁנִים שָׁלוֹשׁ"
+    },
+    {
+     "ref": "2Chr.12.1",
+     "wording": "וַיְהִי כְּהָכִין מַלְכוּת רְחַבְעָם וּכְחֶזְקָתוֹ עָזַב"
+    },
+    {
+     "ref": "2Chr.24.2",
+     "wording": "כָּל־יְמֵי יְהוֹיָדָע הַכֹּהֵן"
+    },
+    {
+     "ref": "2Chr.24.17",
+     "wording": "וְאַחֲרֵי מוֹת יְהוֹיָדָע"
+    },
+    {
+     "ref": "2Chr.26.5",
+     "wording": "וּבִימֵי דָּרְשׁוֹ אֶת־יְהוָה הִצְלִיחוֹ"
+    },
+    {
+     "ref": "2Chr.26.16",
+     "wording": "וּכְחֶזְקָתוֹ גָּבַהּ לִבּוֹ"
+    }
+   ],
+   "status": "observation",
+   "note": "Reigns told in a faithful phase and a turn, marked by time phrases ('כְּחֶזְקָתוֹ' 12:1 and 26:16 share wording)."
+  }
+ ]
+}

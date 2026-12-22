@@ -1,0 +1,50 @@
+{
+ "unit": "3John-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "3John.1.9a",
+   "field": "claim",
+   "value": "The elder states that he wrote something to the church, that Diotrephes, who loves to be first among them, does not receive 'us', talks nonsense against 'us' with evil words, refuses the brothers, hinders those who wish to receive them and expels them from the church; he says he will bring these works to mind if he comes.",
+   "reason": "The text has the plural ἡμᾶς in both 1:9 and 1:10, as the gloss renders it; the claim narrowed it to the elder alone."
+  },
+  {
+   "op": "set",
+   "id": "3John.1.2a",
+   "field": "form",
+   "value": {
+    "label": "letter opening (health wish and joy statement)",
+    "criterion": "health wish and thanksgiving-like joy statement typical of letter openings"
+   },
+   "reason": "The entry's own criterion calls the health wish typical of letter openings; the label 'letter body' contradicted it."
+  },
+  {
+   "op": "set",
+   "id": "3John.1.2a",
+   "field": "claim",
+   "value": "The elder prays for Gaius' prosperity and health as his soul prospers, reports that brothers coming testified to Gaius' truth, as he walks in truth, and states that he has no greater joy than hearing that his children walk in the truth.",
+   "reason": "ἐρχομένων ἀδελφῶν is 'brothers coming'; 'travelling' added a qualifier not stated in 1:3."
+  },
+  {
+   "op": "set",
+   "id": "3John.1.2a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "brothers who came",
+     "of": "Gaius",
+     "ref": "3John.1.3",
+     "note": "testify that he walks in truth"
+    },
+    {
+     "evaluator": "the elder",
+     "of": "Gaius",
+     "ref": "3John.1.3",
+     "note": "'you walk in truth'"
+    }
+   ],
+   "reason": "The evaluator label carried the same unstated qualifier 'travelling'."
+  }
+ ],
+ "unitemised": []
+}

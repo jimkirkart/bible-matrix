@@ -1,0 +1,81 @@
+{
+ "unit": "Ps151-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ps151.1.6a",
+   "field": "claim",
+   "value": "The superscription states that this psalm is 'ἰδιόγραφος εἰς Δαυείδ' (written in one's own hand, for or concerning David), that it stands outside the number (of the psalms), and that it belongs to the time of his single combat with Goliath.",
+   "reason": "The claim stated flatly that the psalm is David's autograph, although 'εἰς Δαυεὶδ' may mean 'for' or 'concerning' David and does not by itself name him as the writer."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.6a",
+   "field": "ambiguity",
+   "value": "'ἰδιόγραφος εἰς Δαυείδ': whether the heading calls the psalm David's own autograph or a psalm written 'for' or 'concerning' David is not settled by εἰς.",
+   "reason": "The sense of εἰς in the superscription was not disclosed as open."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.6a",
+   "field": "flag",
+   "value": {
+    "reason": "The file places this verse (numbered 6) before verse 1 and combines the superscription with the first line of the combat narrative; verse numbering is irregular. OCR form 'ἐμονομάκησεν' stands for ἐμονομάχησεν; the reading is unaffected."
+   },
+   "reason": "The source slip 'ἐμονομάκησεν' was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.1a",
+   "field": "gloss",
+   "value": "Small was I among my brothers and younger in the house of my father … my hands made an instrument, my fingers tuned a harp",
+   "reason": "'νεώτερος' is a comparative ('younger'); it states birth order, which is sequence, so it is glossed exactly but not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.1a",
+   "field": "claim",
+   "value": "David says he was small among his brothers and younger in his father's house, shepherded his father's sheep, and made and tuned musical instruments with his hands.",
+   "reason": "'νεώτερος' is comparative ('younger'), not superlative."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.3a",
+   "field": "claim",
+   "value": "David says that the Lord himself hears him, and that the Lord sent his messenger, and that he took him from his father's sheep and anointed him with his anointing oil.",
+   "reason": "The subject of 'ἦρέν με ... καὶ ἔχρισέν με' may be the Lord or the messenger just named; the claim had silently resolved it to the Lord."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.3a",
+   "field": "ambiguity",
+   "value": "'my lord' (τῷ κυρίῳ μου) in 1.3 may mean God or a human master; the answer 'the Lord himself' suggests God. 'His messenger' (τὸν ἄγγελον) is unnamed; it may refer to an angel or to a human envoy. The subject of 'ἤρέν με ... καὶ ἔχρισέν με' (1.4) may be the Lord or the messenger just named.",
+   "reason": "The ambiguity of subject in 1.4 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.3a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR accent slip 'ἤρέν' (for ἦρέν) in 1.4; the reading is unaffected."
+   },
+   "reason": "The source slip in 1.4 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "Ps151.1.7a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR accent slip 'ἤρα' (for ἦρα) in 1.7; the reading is unaffected."
+   },
+   "reason": "The source slip in 1.7 was not flagged."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps151.1.6a",
+   "finding": "The packet places verse 6 before verse 1 and the English column was absent.",
+   "reason": "The entry already flags the irregular order, which belongs to the source file; the English column now carries a public-domain English line for every verse, so the absence reported no longer holds."
+  }
+ ],
+ "unitemised": []
+}

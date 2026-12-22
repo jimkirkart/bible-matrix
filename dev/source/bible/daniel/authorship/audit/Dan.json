@@ -1,0 +1,42 @@
+{
+ "book": "Dan",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "canonical_testimony (missing)",
+   "problem": "Deuterocanonical testimonies in the project's canon are missing. 3 Macc 6:7 and 4 Macc 16:3, 16:21 and 18:13 cite Daniel in the lions' den, with Hananiah, Azariah and Mishael. 2 Esd 12:11 refers to 'the fourth kingdom which appeared in a vision to your brother Daniel', an explicit late first-century attribution of Dan 7 to Daniel as visionary. BRIEF.md requires the deuterocanon, including 4 Ezra, to be searched.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/3Macc.json 6.7; 4Macc.json 16.3, 16.21, 18.13. The local 2Esd.json is empty, so 2 Esd 12:11 is (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Add 2 Esd 12:11 (NRSVUE link), 3 Macc 6:7 and 4 Macc 16:3, 21; 18:13 to canonical_testimony, with bearings. 2 Esd 12:11 also bears on function_in_corpus."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Melito (EH 4.26: 'Isaiah, Jeremiah, the Twelve in one book, Daniel, Ezekiel, Esdras') and Origen (EH 6.25) both list Daniel. Melito places it among the prophets. This bears directly on the record's conflict over prophets versus Writings, which cites only Josephus and Baba Bathra.",
+   "evidence": "https://bible-researcher.com/melito.html; https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "proposed_fix": "Add both as tier-4 witnesses, and add to conflicts[1]: 'Melito lists Daniel among the prophets.'"
+  },
+  {
+   "severity": "minor",
+   "field": "certainty[3]; conflicts[2]",
+   "problem": "'A copy of Daniel existed by 220-165 BC' reads the radiocarbon range as the date of the copy. Radiocarbon dates the death of the animal that supplied the parchment; the writing follows its preparation.",
+   "evidence": "Record: witnesses[0].",
+   "proposed_fix": "certainty[3].claim: '4Q114 parchment radiocarbon-dated 220-165 BC (as reported); the writing follows the preparation of the parchment'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "Sirach's 'Praise of the Fathers' omits Daniel. The record uses this only inside the basis of scholarship[0]; the Esther record records the equivalent absence as canonical testimony.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Sir.json 49.",
+   "proposed_fix": "Add a canonical_testimony entry: 'Sir 44-49 does not name Daniel', with the bearing stated neutrally."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses (missing)",
+   "problem": "Hippolytus, Commentary on Daniel (c. AD 204), the earliest surviving Christian commentary on a biblical book, is not recorded.",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add it as a tier-4 witness with a link once located."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

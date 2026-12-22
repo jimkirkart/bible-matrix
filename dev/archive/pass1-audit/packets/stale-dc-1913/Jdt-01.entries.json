@@ -1,0 +1,3144 @@
+[
+{
+"id": "Jdt.1.1a",
+"ref": "Jdt.1.1",
+"end": "Jdt.1.4",
+"heb": "ΕΤΟΥΣ δωδεκάτου τῆς βασιλείας Ναβουχοδονοσόρ … Ἀσσυρίων ἐν Νινευὴ τῇ πόλει τῇ μεγάλη … Ἀρφαξάδ, ὃς ἐβασίλευσεν Μήδων ἐν Ἐκβατάνοις … τὸ ὕψος τοῦ τείχους πηχῶν ἑβδομήκοντα",
+"gloss": "In the twelfth year of the reign of Nebuchadnezzar ... of the Assyrians in Nineveh the great city ... Arphaxad, who reigned over the Medes in Ecbatana ... the height of the wall seventy cubits",
+"claim": "The narrator dates the story to the twelfth year of Nebuchadnezzar, whom it calls king of the Assyrians in Nineveh, and states that Arphaxad king of the Medes built walls, towers and gates around Ecbatana of stated cubit dimensions.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative opening with dating formula",
+"criterion": "regnal-year dating followed by kai + aorist description of building"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"metaCandidate": "Babylonian Chronicles and royal inscriptions (Nebuchadnezzar II as king of Babylon, not of Assyria; Nineveh fell 612); Herodotus 1.98 (walls of Ecbatana); no known Median king Arphaxad",
+"flag": {
+"reason": "OCR fault in 1.1: 'ἐβαἡμέραις σίλευσεν' splits ἐβασίλευσεν with ἡμέραις inserted, and '(1)ἐν ταῖς' is displaced; the reading 'in the days of Arphaxad' is reconstructed from the broken order."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "reign, kingdom"
+},
+{
+"lemma": "τεῖχος",
+"gloss": "wall"
+},
+{
+"lemma": "πῆχυς",
+"gloss": "cubit"
+}
+]
+},
+{
+"id": "Jdt.1.5a",
+"ref": "Jdt.1.5",
+"end": "Jdt.1.6",
+"heb": "ἐποίησεν πόλεμον ἐν ταῖς ἡμέραις ἐκείναις βασιλεὺς Ναβουχοδονοσὸρ πρὸς βασιλέα Ἀρφαξὰβ … τοῖς ὁρίοις Ῥαγαύ … Ἀριὼχ ὁ βασιλεὺς Ἐλυμαίων",
+"gloss": "King Nebuchadnezzar made war in those days against king Arphaxad ... the borders of Ragau ... Arioch the king of the Elymaeans",
+"claim": "The narrator states that Nebuchadnezzar made war on Arphaxad in the great plain at the borders of Ragau, and that the hill-dwellers, those of the Euphrates, Tigris and Hydaspes, and Arioch king of the Elymaeans gathered, many nations joining the battle line of the sons of Chelod.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"metaCandidate": "Rhagae (Ray, near Tehran); Elymais (Elam) in Hellenistic sources",
+"ambiguity": "Whom the gathered peoples joined ('συνήντησαν πρὸς αὐτόν') is not stated; 'Ἀρφαξὰβ' in 1.5 is spelled differently from 'Ἀρφαξάδ' elsewhere, probably OCR.",
+"flag": {
+"reason": "OCR: 'Ἀρφαξὰβ' (1.5) for Ἀρφαξάδ, and 'καὶ πεδίῳ Ἀριὼχ' with a stray marker '(⁶)'; reading of 1.6 sequence uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πόλεμος",
+"gloss": "war"
+},
+{
+"lemma": "πεδίον",
+"gloss": "plain"
+}
+]
+},
+{
+"id": "Jdt.1.7a",
+"ref": "Jdt.1.7",
+"end": "Jdt.1.10",
+"heb": "Καὶ κατοικοῦντας τὴν Περσίδα … τὴν Κιλικίαν καὶ Δαμασκόν … ἕως Ἰερουσαλὴμ … πᾶσαν γῆν Γέσεμ … ἐπὶ τὰ ὅρια τῆς Αἰθιοπίας",
+"gloss": "And those dwelling in Persia ... Cilicia and Damascus ... as far as Jerusalem ... all the land of Goshen ... to the borders of Ethiopia",
+"claim": "The narrator lists the peoples from Persia westward through Cilicia, Damascus, Lebanon, the coast, Carmel, Gilead, Galilee, Esdraelon, Samaria, Jerusalem and Egypt to the borders of Ethiopia as addressees of Nebuchadnezzar's call.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "accusative list of peoples and places"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"links": [
+{
+"ref": "Gen.47.27",
+"type": "callback",
+"note": "land of Goshen, Gk γῆν Γέσεμ = אֶרֶץ גֹּשֶׁן",
+"to": [
+"Gen.47.27a"
+]
+}
+],
+"metaCandidate": "Geographical list (Tahpanhes, Rameses, Tanis, Memphis): Egyptian and Levantine toponymy",
+"flag": {
+"reason": "The governing verb of 1.7 (Swete has 'and Nebuchadnezzar sent to...') is absent from the file; the accusatives hang without a verb, so the sense 'he sent to' is inferred."
+},
+"keyTerms": [
+{
+"lemma": "κατοικέω",
+"gloss": "dwell"
+},
+{
+"lemma": "ὅριον",
+"gloss": "border"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.1.7a -> Gen.47.27: γῆν Γέσεμ"
+]
+},
+{
+"id": "Jdt.1.11a",
+"ref": "Jdt.1.11",
+"end": "Jdt.1.11",
+"heb": "ἐφαύλισαν πάντες οἱ κατοικοῦντες πᾶσαν τὴν γῆν τὸ ῥῆμα Ναβουχοδονοσὸρ … ὅτι οὐκ ἐφοβήθησαν αὐτὸν ἀλλ\\᾿ ἦν ἐναντίον αὐτῶν ὡς ἀνὴρ ἴσος",
+"gloss": "All those dwelling in the whole land made light of the word of Nebuchadnezzar ... because they did not fear him, but he was before them as an equal man",
+"claim": "The narrator states that all the peoples despised Nebuchadnezzar's summons, did not join his war because they did not fear him and regarded him as an equal man, and sent his messengers back empty and dishonoured.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Nebuchadnezzar",
+"ref": "Jdt.1.11",
+"note": "the peoples regard him as 'ἀνὴρ ἴσος', an equal man, not to be feared"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἐφοβήθησαν αὐτὸν",
+"gloss": "because they did not fear him",
+"class": "causal",
+"who": "the peoples"
+}
+],
+"keyTerms": [
+{
+"lemma": "φαυλίζω",
+"gloss": "despise"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Jdt.1.12a",
+"ref": "Jdt.1.12",
+"end": "Jdt.1.12",
+"heb": "ἐθυμώθη Ναβουχοδονοσὸρ … σφόδρα, καὶ ὤμοσε κατὰ τοῦ θρόνου καὶ τῆς βασιλείας αὐτοῦ, εἰ μὴν ἐκδικήσειν πάντα τὰ ὅρια",
+"gloss": "Nebuchadnezzar was very angry ... and swore by his throne and his kingdom that he would surely avenge himself on all the territories",
+"claim": "The narrator states that Nebuchadnezzar, enraged, swore by his throne and kingdom to take vengeance on Cilicia, Damascus, Syria, Moab, Ammon, Idumaea and Egypt as far as the two seas.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰ μὴν ἐκδικήσειν",
+"gloss": "that he would surely avenge",
+"class": "content",
+"who": "Nebuchadnezzar"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὄμνυμι",
+"gloss": "swear"
+},
+{
+"lemma": "ἐκδικέω",
+"gloss": "avenge"
+}
+]
+},
+{
+"id": "Jdt.1.13a",
+"ref": "Jdt.1.13",
+"end": "Jdt.1.16",
+"heb": "ἐν τῷ ἔτει τῷ ἑπτακαιδεκάτῳ … ἀνέστρεψεν πᾶσαν τὴν δύναμιν Ἀρφαξὰδ … ἔλαβε τὸν Ἀρφαξὰδ ἐν τοῖς ὄρεσι Ῥαγαύ … ἐφʼ ἡμέρας ἑκατὸν εἴκοσι",
+"gloss": "In the seventeenth year ... he overturned all the force of Arphaxad ... he took Arphaxad in the mountains of Ragau ... for one hundred and twenty days",
+"claim": "The narrator states that in his seventeenth year Nebuchadnezzar defeated Arphaxad, took his cities, plundered Ecbatana and turned its beauty to shame, speared Arphaxad in the mountains of Ragau, and returned with his force for one hundred and twenty days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Opening of the book: the reign of Nebuchadnezzar over the Assyrians at Nineveh; no first hearers are named.",
+"metaCandidate": "Fall of Ecbatana (taken by Cyrus 550, per Nabonidus Chronicle); no record of a Babylonian capture",
+"flag": {
+"reason": "1.16 appears truncated in the file (Swete continues with the feasting at Nineveh); 'returned with them ... for 120 days' is incomplete as it stands."
+},
+"keyTerms": [
+{
+"lemma": "κυριεύω",
+"gloss": "become master"
+},
+{
+"lemma": "ἐξολεθρεύω",
+"gloss": "destroy utterly"
+}
+]
+},
+{
+"id": "Jdt.2.1a",
+"ref": "Jdt.2.1",
+"end": "Jdt.2.3",
+"heb": "ἐν τῷ ἔτει τῷ ὀκτωκαιδεκάτῳ … ἐγένετο λόγος ἐν οἴκῳ Ναβουχοδονοσὸρ … ἐκδικῆσαι πᾶσαν τὴν γῆν καθὼς ἐλάλησεν … ὀλεθρεῦσαι πᾶσαν σάρκα οἳ οὐκ ἠκολούθησαν τῷ λόγῳ τοῦ στόματος αὐτοῦ",
+"gloss": "In the eighteenth year ... there was a word in the house of Nebuchadnezzar ... to avenge the whole earth as he had spoken ... to destroy all flesh who had not followed the word of his mouth",
+"claim": "The narrator states that on the twenty-second of the first month of the eighteenth year Nebuchadnezzar convened his servants and nobles, laid before them his secret plan, and they decided to destroy all flesh that had not obeyed him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Nebuchadnezzar's council and commission of Holofernes in his eighteenth year, at Nineveh.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐκδικῆσαι πᾶσαν τὴν γῆν",
+"gloss": "to avenge the whole earth",
+"class": "purpose",
+"who": "Nebuchadnezzar"
+}
+],
+"links": [
+{
+"ref": "Jdt.1.12",
+"type": "back_reference",
+"note": "καθὼς ἐλάλησεν refers back to the oath to avenge, ἐκδικήσειν / ἐκδικῆσαι",
+"to": [
+"Jdt.1.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "counsel, plan"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "secret"
+},
+{
+"lemma": "ὀλεθρεύω",
+"gloss": "destroy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.2.1a -> Jdt.1.12: καθὼς ἐλάλησεν",
+"link_words_not_in_target: Jdt.2.1a -> Jdt.1.12: ἐκδικῆσαι"
+]
+},
+{
+"id": "Jdt.2.4a",
+"ref": "Jdt.2.4",
+"end": "Jdt.2.6",
+"heb": "Ὀλοφέρνην ἀρχιστράτηγον τῆς δυνάμεως αὐτοῦ, δεύτερον ὄντα μετʼ αὐτάν … Τάδε λέγει ὁ βασιλεὺς ὁ μέγας, ὁ κύριος πάσης τῆς γῆς … ὅτι ἠπείθησαν τῷ ῥήματι τοῦ στόματός μου",
+"gloss": "Holofernes, chief general of his force, being second after him ... Thus says the great king, the lord of all the earth ... because they disobeyed the word of my mouth",
+"claim": "The narrator states that Nebuchadnezzar summoned Holofernes, his chief general and second after him; Nebuchadnezzar, in messenger-formula style, styles himself 'the great king, lord of all the earth' and orders him to march west with 120,000 foot and a mass of horse because the west disobeyed his word.",
+"speaker": {
+"type": "human",
+"name": "Nebuchadnezzar",
+"mediator": null
+},
+"addressee": "Holofernes",
+"evaluations": [
+{
+"evaluator": "Nebuchadnezzar",
+"of": "Nebuchadnezzar",
+"ref": "Jdt.2.5",
+"note": "self-styled 'ὁ βασιλεὺς ὁ μέγας, ὁ κύριος πάσης τῆς γῆς'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal speech with messenger formula",
+"criterion": "τάδε λέγει + first-person royal decree in direct speech"
+},
+"setting": "Nebuchadnezzar's council and commission of Holofernes in his eighteenth year, at Nineveh.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἠπείθησαν τῷ ῥήματι τοῦ στόματός μου",
+"gloss": "because they disobeyed the word of my mouth",
+"class": "causal",
+"who": "Nebuchadnezzar"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "δεύτερον ὄντα μετʼ αὐτάν",
+"note": "Holofernes ranks second after Nebuchadnezzar"
+},
+"links": [
+{
+"ref": "2Kgs.18.19",
+"type": "formula",
+"note": "royal messenger formula 'thus says the great king', Heb כֹּה אָמַר הַמֶּלֶךְ הַגָּדוֹל, Gk Τάδε λέγει ὁ βασιλεὺς ὁ μέγας",
+"to": [
+"2Kgs.18.19a"
+]
+}
+],
+"ambiguity": "2.5 gives the cavalry as 'μυριάδας δέκα δύο' (120,000), whereas 2.15 gives 12,000 mounted archers.",
+"flag": {
+"reason": "OCR: 'μετʼ αὐτάν' for μετʼ αὐτόν; cavalry number in 2.5 may be a textual or OCR error."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχιστράτηγος",
+"gloss": "chief general"
+},
+{
+"lemma": "κύριος",
+"gloss": "lord"
+},
+{
+"lemma": "ἀπειθέω",
+"gloss": "disobey"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.2.4a -> 2Kgs.18.19: Τάδε λέγει ὁ βασιλεὺς ὁ μέγας"
+]
+},
+{
+"id": "Jdt.2.7a",
+"ref": "Jdt.2.7",
+"end": "Jdt.2.9",
+"heb": "ἑτοιμάζειν γῆν καὶ ὕδωρ, ὅτι ἐξελεύσομαι ἐν θυμῷ μου ἐπʼ αὐτούς, καὶ καλύψω πᾶν τὸ πρόσωπον τῆς γῆς … ἄξω τὴν αἰχμαλαωσίαν αὐτῶν ἐπὶ τὰ ἄκρα πάσης τῆς γῆς",
+"gloss": "to prepare earth and water, for I will go out in my wrath against them and cover the whole face of the earth ... I will lead their captivity to the ends of the whole earth",
+"claim": "Nebuchadnezzar orders that earth and water be prepared, and declares that he will go out in wrath, cover the earth with his army's feet, fill ravines and rivers with their dead, and carry them captive to the ends of the earth.",
+"speaker": {
+"type": "human",
+"name": "Nebuchadnezzar",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal speech",
+"criterion": "first-person future threats in direct speech"
+},
+"setting": "Nebuchadnezzar's council and commission of Holofernes in his eighteenth year, at Nineveh.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐξελεύσομαι ἐν θυμῷ μου ἐπʼ αὐτούς",
+"gloss": "for I will go out in my wrath against them",
+"class": "causal",
+"who": "Nebuchadnezzar"
+}
+],
+"metaCandidate": "Persian demand of 'earth and water' as token of submission (Herodotus 4.126, 6.48, 7.131)",
+"flag": {
+"reason": "OCR: 'αἰχμαλαωσίαν'. The infinitive ἑτοιμάζειν is syntactically loose (command to Holofernes or to the peoples); I read it as an order to have the peoples prepare earth and water."
+},
+"keyTerms": [
+{
+"lemma": "θυμός",
+"gloss": "wrath"
+},
+{
+"lemma": "αἰχμαλωσία",
+"gloss": "captivity"
+}
+]
+},
+{
+"id": "Jdt.2.10a",
+"ref": "Jdt.2.10",
+"end": "Jdt.2.13",
+"heb": "διατηρήσεις ἐμοὶ αὐτοὺς εἰς ἡμέραν ἐλεγμοῦ αὐτῶν … ἐπὶ δὲ τοὺς ἀπειθοῦντας οὐ φείσεται ὁ ὀφθαλμός σου … ὅτι ζῶν ἐγὼ καὶ τὸ κράτος τῆς βασιλείας μου, λελάληκα καὶ ποιήσω ταῦτα ἐν χειρί μου",
+"gloss": "you will keep them for me for the day of their reproof ... but on the disobedient your eye shall not spare ... for as I live and the might of my kingdom, I have spoken and I will do these things by my hand",
+"claim": "Nebuchadnezzar commands Holofernes to seize the territories, hold those who surrender for the day of their reproof, spare none who resist, and not transgress any of his words, swearing by his life and kingdom that he has spoken and will act.",
+"speaker": {
+"type": "human",
+"name": "Nebuchadnezzar",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal speech",
+"criterion": "second-person commands with oath formula"
+},
+"setting": "Nebuchadnezzar's council and commission of Holofernes in his eighteenth year, at Nineveh.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἡμέραν ἐλεγμοῦ αὐτῶν",
+"gloss": "for the day of their reproof",
+"class": "purpose",
+"who": "Nebuchadnezzar"
+}
+],
+"links": [
+{
+"ref": "Deut.13.9",
+"type": "formula",
+"note": "'your eye shall not spare', Heb לֹא־תָחוֹס עֵינְךָ, Gk οὐ φείσεται ὁ ὀφθαλμός σου",
+"to": [
+"Deut.13.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀπειθέω",
+"gloss": "disobey"
+},
+{
+"lemma": "φείδομαι",
+"gloss": "spare"
+},
+{
+"lemma": "κράτος",
+"gloss": "might"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.2.10a -> Deut.13.9: οὐ φείσεται ὁ ὀφθαλμός σου"
+]
+},
+{
+"id": "Jdt.2.14a",
+"ref": "Jdt.2.14",
+"end": "Jdt.2.18",
+"heb": "ἠρίθμησεν ἐκλεκτοὺς ἄνδρας εἰς παράταξιν, καθότι ἐκέλευσεν αὐτῷ ὁ κύριος αὐτοῦ, εἰς μυριάδας δέκα δύο καὶ ἱππεῖς τοξότας μυρίους δισχιλίους",
+"gloss": "he numbered chosen men for battle, as his lord had commanded him, to twelve myriads, and mounted archers twelve thousand",
+"claim": "The narrator states that Holofernes left the king, mustered 120,000 chosen men and 12,000 mounted archers as commanded, and took camels, asses, mules, flocks without number, provisions and much gold and silver from the king's house.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with muster figures",
+"criterion": "kai + aorist chain with numbered troops"
+},
+"setting": "Nebuchadnezzar's council and commission of Holofernes in his eighteenth year, at Nineveh.",
+"links": [
+{
+"ref": "Jdt.2.5",
+"type": "repetition",
+"note": "καθότι ἐκέλευσεν αὐτῷ ὁ κύριος αὐτοῦ: execution of the command of 2.5, same 'χιλιάδας/μυριάδας ... δέκα δύο'",
+"to": [
+"Jdt.2.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀριθμέω",
+"gloss": "number"
+},
+{
+"lemma": "παράταξις",
+"gloss": "battle line"
+}
+]
+},
+{
+"id": "Jdt.2.19a",
+"ref": "Jdt.2.19",
+"end": "Jdt.2.20",
+"heb": "ἐξῆλθεν αὐτὸς καὶ πᾶσα ἡ δύναμις αὐτοῦ … καλύψαι πᾶν τὸ πρόσωπον τῆς γῆς πρὸς δυσμαῖς … ὡς ἀκρὶς … καὶ ὡς ἡ ἄμμος τῆς γῆς, οὐ γὰρ ἦν ἀριθμὸς",
+"gloss": "he went out and all his force ... to cover the whole face of the earth westward ... like the locust ... and like the sand of the earth, for there was no number",
+"claim": "The narrator states that Holofernes set out ahead of the king to cover the western earth with chariots, horsemen and infantry, and that a great mixed multitude, like locusts and sand, went with them beyond counting.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ προελθεῖν βασιλέως Ναβουχοδονοσὸρ καὶ καλύψαι πᾶν τὸ πρόσωπον τῆς γῆς",
+"gloss": "to go before king Nebuchadnezzar and cover the whole face of the earth",
+"class": "purpose",
+"who": "Holofernes"
+}
+],
+"links": [
+{
+"ref": "Jdt.2.7",
+"type": "repetition",
+"note": "καλύψω / καλύψαι πᾶν τὸ πρόσωπον τῆς γῆς",
+"to": [
+"Jdt.2.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπίμικτος",
+"gloss": "mixed multitude"
+},
+{
+"lemma": "ἀκρίς",
+"gloss": "locust"
+}
+]
+},
+{
+"id": "Jdt.2.21a",
+"ref": "Jdt.2.21",
+"end": "Jdt.2.24",
+"heb": "ἐπῆλθον ἐκ Νινευὴ ὁδὸν τριῶν ἡμερῶν ἐπὶ πρόσωπον τοῦ πεδίου Βαικτειλαίθ … διέκοψεν τὸ Φοὺδ καὶ Λούδ … παρῆλθεν τὸν Εὐφράτην",
+"gloss": "they went from Nineveh a three days' journey to the plain of Bectileth ... he cut through Put and Lud ... he crossed the Euphrates",
+"claim": "The narrator traces the march: three days from Nineveh to Bectileth near upper Cilicia, into the hill country, through Put and Lud, plundering Rassis and the Ishmaelites south of the Chaldeans, across the Euphrates and Mesopotamia, razing the high cities on the brook Abrona to the sea.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary narrative",
+"criterion": "sequence of motion verbs with toponyms"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"metaCandidate": "Toponyms Bectileth, Put, Lud, Rassis, Abrona: historical geography of the route",
+"ambiguity": "The sequence (Cilicia, then crossing the Euphrates eastward) is not geographically linear as stated.",
+"keyTerms": [
+{
+"lemma": "ὀρινή",
+"gloss": "hill country"
+},
+{
+"lemma": "διασκάπτω",
+"gloss": "raze"
+}
+]
+},
+{
+"id": "Jdt.2.25a",
+"ref": "Jdt.2.25",
+"end": "Jdt.2.27",
+"heb": "κατελάβετο τὰ ὅρια τῆς Κιλικίας … ἐκύκλωσεν πάντας τοὺς υἱοὺς Μαδιάμ … κατέβη εἰς πεδίον Δαμασκοῦ ἐν ἡμέραις θερισμοῦ πυρῶν καὶ ἐνέπρησεν πάντας τοὺς ἀγροὺς αὐτῶν",
+"gloss": "he seized the territories of Cilicia ... he encircled all the sons of Midian ... he went down into the plain of Damascus in the days of wheat harvest and burned all their fields",
+"claim": "The narrator states that Holofernes seized Cilicia, cut down resisters, reached Japheth facing Arabia, burned the Midianites' tents, and at wheat harvest burned the fields of the Damascus plain, destroyed flocks, sacked cities and killed the young men with the sword.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"metaCandidate": "Assyrian royal annals' descriptions of crop-burning and plunder in the Damascus region",
+"keyTerms": [
+{
+"lemma": "ἐμπίπρημι",
+"gloss": "burn"
+},
+{
+"lemma": "θερισμός",
+"gloss": "harvest"
+}
+]
+},
+{
+"id": "Jdt.2.28a",
+"ref": "Jdt.2.28",
+"end": "Jdt.2.28",
+"heb": "ἐπέπεσεν φόβος καὶ τρόμος αὐτοῦ ἐπὶ τοὺς κατοικοῦντας τὴν παραλίαν, τοὺς ὄντας ἐν Σιδῶνι καὶ Τύρῳ … ἐν Ἀζώτῳ καὶ Ἀσκάλωνι ἐφοβήθησαν αὐτὸν σφόδρα",
+"gloss": "fear and trembling of him fell on those dwelling on the coast, those in Sidon and Tyre ... in Azotus and Ascalon feared him greatly",
+"claim": "The narrator states that fear and trembling of Holofernes fell on the coastal peoples of Sidon, Tyre, Sur, Ocina, Jamnia, Azotus and Ascalon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"links": [
+{
+"ref": "Exod.15.16",
+"type": "formula",
+"note": "'fear and trembling fell on', Heb תִּפֹּל עֲלֵיהֶם אֵימָתָה וָפַחַד, Gk ἐπιπέσοι ἐπ' αὐτοὺς φόβος καὶ τρόμος",
+"to": [
+"Exod.15.14a"
+]
+}
+],
+"metaCandidate": "Philistine and Phoenician coastal cities (Ashdod, Ashkelon, Jamnia, Tyre, Sidon)",
+"keyTerms": [
+{
+"lemma": "φόβος",
+"gloss": "fear"
+},
+{
+"lemma": "τρόμος",
+"gloss": "trembling"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jdt.2.28a -> Exod.15.16: ἐπιπέσοι ἐπ",
+"link_words_not_in_target: Jdt.2.28a -> Exod.15.16: αὐτοὺς φόβος καὶ τρόμος"
+]
+},
+{
+"id": "Jdt.3.1a",
+"ref": "Jdt.3.1",
+"end": "Jdt.3.4",
+"heb": "ἀπέστειλαν πρὸς αὐτὸν ἀγγέλους λόγοις εἰρηνικοῖς … Ἰδοὺ ἡμεῖς οἱ παῖδες Ναβουχοδονοσὸρ βασιλέως μεγάλου παρακείμεθα ἐνώπιόν σου … δοῦλοι σοί εἰσιν",
+"gloss": "they sent messengers to him with words of peace ... Behold, we the servants of Nebuchadnezzar the great king lie before you ... are your slaves",
+"claim": "The narrator states that the coastal peoples sent envoys with words of peace; the envoys declare themselves servants of Nebuchadnezzar and place their farms, fields, flocks, folds, cities and inhabitants at Holofernes' disposal.",
+"speaker": {
+"type": "collective",
+"name": "envoys of the coastal peoples",
+"mediator": null
+},
+"addressee": "Holofernes",
+"evaluations": [
+{
+"evaluator": "envoys",
+"of": "Nebuchadnezzar",
+"ref": "Jdt.3.2",
+"note": "called 'βασιλέως μεγάλου', great king"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "embassy speech",
+"criterion": "direct speech with repeated ἰδού clauses"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"ambiguity": "The file merges verse 3.2 into the line for 3.1 (marked '²'); there is no separate Jdt.3.2 line.",
+"keyTerms": [
+{
+"lemma": "εἰρηνικός",
+"gloss": "peaceable"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "παῖς",
+"gloss": "servant"
+}
+]
+},
+{
+"id": "Jdt.3.5a",
+"ref": "Jdt.3.5",
+"end": "Jdt.3.7",
+"heb": "ἀπήγγειλαν αὐτῷ κατὰ τὰ ῥήματα ταῦτα … ἐφρούρωσε τὰς πόλεις τὰς ὑψηλάς … ἐδέξαντο αὐτὸν … μετὰ στεφάνων καὶ χορῶν καὶ τυμπάνων",
+"gloss": "they reported to him according to these words ... he garrisoned the high cities ... they received him ... with garlands and dances and drums",
+"claim": "The narrator states that after the envoys reported, Holofernes went down to the coast, garrisoned its high cities, took picked men as auxiliaries, and was welcomed by them and their surroundings with garlands, dances and drums.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"keyTerms": [
+{
+"lemma": "φρουρέω",
+"gloss": "garrison"
+},
+{
+"lemma": "στέφανος",
+"gloss": "garland"
+}
+]
+},
+{
+"id": "Jdt.3.8a",
+"ref": "Jdt.3.8",
+"end": "Jdt.3.8",
+"heb": "κατέσκαψεν πάντα τὰ ὅρια οὐτῶν, καὶ τὰ ἄλση αὐτῶν ἐξέκοψεν· καὶ ἦν δεδομένον αὐτῷ ἐξολεθρεῦσαι πάντας τοὺς θεοὺς τῆς γῆς, ὅπως αὐτῷ μόνῳ τῷ Ναβουχοδονοσὸρ λατρεύωσι πάντα τὰ ἔθνη",
+"gloss": "he razed all their territories and cut down their groves; and it had been given to him to destroy all the gods of the land, so that all the nations should serve Nebuchadnezzar alone",
+"claim": "The narrator states that Holofernes razed their territories and cut down their sacred groves, having been commissioned to destroy all the gods of the land so that all nations, tongues and tribes would worship Nebuchadnezzar alone and invoke him as god.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' westward campaign from Nineveh to the Levantine coast.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως αὐτῷ μόνῳ τῷ Ναβουχοδονοσὸρ λατρεύωσι πάντα τὰ ἔθνη",
+"gloss": "so that all the nations should serve Nebuchadnezzar alone",
+"class": "purpose",
+"who": "Nebuchadnezzar (through Holofernes' commission)"
+}
+],
+"ambiguity": "The giver in 'ἦν δεδομένον αὐτῷ' is unstated (presumably Nebuchadnezzar); 'ὅρια' may mean shrines or territories.",
+"flag": {
+"reason": "OCR: 'οὐτῶν' for αὐτῶν. 'κατέσκαψεν τὰ ὅρια' (razed territories) is odd; whether shrines are meant is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "λατρεύω",
+"gloss": "serve, worship"
+},
+{
+"lemma": "ἄλσος",
+"gloss": "grove"
+},
+{
+"lemma": "θεός",
+"gloss": "god"
+}
+]
+},
+{
+"id": "Jdt.3.9a",
+"ref": "Jdt.3.9",
+"end": "Jdt.3.10",
+"heb": "ἦλθεν κατὰ πρόσωπον Ἐσδραηλὼν πλησίον τῆς Δωταίας … ἀπέναντι τοῦ πρίονος τοῦ μεγάλου τῆς Ἰουδαίας … ἀνὰ μέσον Γαιβαὶ καὶ Σκυθῶν πόλεως … μῆνα ἡμερῶν",
+"gloss": "he came opposite Esdraelon near Dothan ... facing the great ridge (saw) of Judea ... between Geba and Scythopolis ... a month of days",
+"claim": "The narrator states that Holofernes came to Esdraelon near Dothan, facing the great ridge of Judea, and camped between Geba and Scythopolis for a month to gather his army's baggage.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Holofernes' arrival at the edge of Judea, valley of Esdraelon.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ συλλέξαι πᾶσαν τὴν ἀπαρτίαν τῆς δυνάμεως αὐτοῦ",
+"gloss": "to gather all the baggage of his force",
+"class": "purpose",
+"who": "Holofernes"
+}
+],
+"metaCandidate": "Scythopolis (Beth-shean), a Hellenistic-period name; Dothan (Tell Dothan)",
+"keyTerms": [
+{
+"lemma": "πρίων",
+"gloss": "saw, ridge"
+},
+{
+"lemma": "στρατοπεδεύω",
+"gloss": "encamp"
+}
+]
+},
+{
+"id": "Jdt.4.1a",
+"ref": "Jdt.4.1",
+"end": "Jdt.4.3",
+"heb": "ἤκουσαν οἱ υἱοὶ Ἰσραὴλ … ἐφοβήθησαν σφόδρα σφόδρα … περὶ Ἰερουσαλὴμ καὶ τοῦ ναοῦ Κυρίου θεοῦ αὐτῶν ἐταράχθησαν. ὅτι προσφάτως ἦσαν ἀναβεβηκότες ἐκ τῆς αἰχμαλωσίας … ἐκ τῆς βεβηλώσεως ἡγιασμένα ἦν",
+"gloss": "The sons of Israel heard ... they feared exceedingly, exceedingly ... they were troubled for Jerusalem and the temple of the Lord their God, for they had recently come up from the captivity ... had been sanctified after the profanation",
+"claim": "The narrator states that the Israelites in Judea heard how Holofernes had plundered the nations' sanctuaries, feared greatly for Jerusalem and the temple, because they had only recently returned from captivity and the vessels, altar and house had just been re-sanctified after profanation.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judea, on news of Holofernes' approach; the people recently returned from captivity.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι προσφάτως ἦσαν ἀναβεβηκότες ἐκ τῆς αἰχμαλωσίας",
+"gloss": "because they had recently come up from the captivity",
+"class": "causal",
+"who": "the Israelites"
+}
+],
+"metaCandidate": "Return from Babylonian exile and rededication of the temple (Cyrus Cylinder; Persian-period Yehud), set here under a 'Nebuchadnezzar' king of Assyria",
+"ambiguity": "The story places a recent return from captivity in the reign of Nebuchadnezzar; the text does not reconcile the chronology.",
+"keyTerms": [
+{
+"lemma": "ναός",
+"gloss": "temple"
+},
+{
+"lemma": "αἰχμαλωσία",
+"gloss": "captivity"
+},
+{
+"lemma": "βεβήλωσις",
+"gloss": "profanation"
+}
+]
+},
+{
+"id": "Jdt.4.4a",
+"ref": "Jdt.4.4",
+"end": "Jdt.4.5",
+"heb": "ἀπέστειλαν εἰς πᾶν ὅριον Σαμαρίας … προκατελάβοντο πάσας τὰς κορυφὰς τῶν ὀρέων τῶν ὑψηλῶν … ὅτι προσφάτως ἦν τὰ πεδία αὐτῶν τεθερισμένα",
+"gloss": "they sent into every district of Samaria ... they seized beforehand all the tops of the high mountains ... for their fields had recently been harvested",
+"claim": "The narrator states that the Judeans sent word through Samaria to Kona, Beth-horon, Belmain, Jericho, Choba, Aesora and the valley of Salem, occupied the mountain tops, fortified villages and stored provisions for war, their fields having just been harvested.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judea, on news of Holofernes' approach; the people recently returned from captivity.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι προσφάτως ἦν τὰ πεδία αὐτῶν τεθερισμένα",
+"gloss": "for their fields had recently been harvested",
+"class": "causal",
+"who": "the Judeans"
+}
+],
+"metaCandidate": "Toponyms Beth-horon, Jericho, Salem valley: historical geography of Samaria/Judea",
+"keyTerms": [
+{
+"lemma": "τειχίζω",
+"gloss": "fortify"
+},
+{
+"lemma": "ἐπισιτισμός",
+"gloss": "provisions"
+}
+]
+},
+{
+"id": "Jdt.4.6a",
+"ref": "Jdt.4.6",
+"end": "Jdt.4.8",
+"heb": "ἔγραψεν Ἰωακεὶμ ὁ ἱερεὺς ὁ μέγας … τοῖς κατοικοῦσι Βαιτουλουὰ καὶ Βαιτομαισθάιμ … ὅτι δι᾿ αὐτῶν ἦν ἡ εἴσοδος εἰς τὴν Ἰουδαίαν … ἐπ᾿ ἄνδρας τοὺς πάντας δύο",
+"gloss": "Joakim the great priest wrote ... to those dwelling in Bethulia and Betomesthaim ... for through them was the entrance into Judea ... for two men at most",
+"claim": "The narrator states that Joakim the high priest in Jerusalem wrote to Bethulia and Betomesthaim, facing Esdraelon near Dothan, ordering them to hold the mountain passes, since they were the entry into Judea and narrow enough for two men abreast; Israel did as Joakim and the senate of Israel in Jerusalem commanded.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judea, on news of Holofernes' approach; the people recently returned from captivity.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι δι᾿ αὐτῶν ἦν ἡ εἴσοδος εἰς τὴν Ἰουδαίαν",
+"gloss": "for through them was the entrance into Judea",
+"class": "causal",
+"who": "Joakim"
+}
+],
+"metaCandidate": "No high priest Joakim is attested under a Nebuchadnezzar; a Joiakim is high priest in Neh 12.10 (Persian period); Bethulia is unlocated",
+"flag": {
+"reason": "The phrase 'ἐπ᾿ ἄνδρας τοὺς πάντας δύο' is compressed; I read it as 'two men at most' abreast."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+},
+{
+"lemma": "γερουσία",
+"gloss": "council of elders"
+}
+]
+},
+{
+"id": "Jdt.4.9a",
+"ref": "Jdt.4.9",
+"end": "Jdt.4.12",
+"heb": "ἀνεβόησαν πᾶς ἀνὴρ Ἰσραὴλ πρὸς τὸν θεὸν ἐν ἐκτενείᾳ μεγάλῃ … ἐπέθεντο σάκκους … τὸ θυσιαστήριον σάκκῳ περιέβαλλον … τοῦ μὴ δοῦναι εἰς διαρπαγὴν τὰ νήπια αὐτῶν",
+"gloss": "every man of Israel cried out to God with great fervour ... they put sackcloth ... they wrapped the altar with sackcloth ... not to give their infants for plunder",
+"claim": "The narrator states that all Israel, with wives, children, cattle, sojourners, hired and bought servants, put on sackcloth, those in Jerusalem fell before the temple with ashes on their heads, wrapped the altar in sackcloth, and cried to the God of Israel not to give their infants, wives, cities and sanctuary to plunder and profanation, a gloating for the nations.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative of public lament",
+"criterion": "kai + aorist chain describing mourning rites and prayer"
+},
+"setting": "Judea, on news of Holofernes' approach; the people recently returned from captivity.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ μὴ δοῦναι εἰς διαρπαγὴν τὰ νήπια αὐτῶν",
+"gloss": "not to give their infants for plunder",
+"class": "content",
+"who": "the people of Israel (content of their cry)"
+}
+],
+"keyTerms": [
+{
+"lemma": "σάκκος",
+"gloss": "sackcloth"
+},
+{
+"lemma": "ταπεινόω",
+"gloss": "humble"
+},
+{
+"lemma": "ἐκτένεια",
+"gloss": "fervour"
+}
+]
+},
+{
+"id": "Jdt.4.13a",
+"ref": "Jdt.4.13",
+"end": "Jdt.4.13",
+"heb": "εὰτήκουσεν Κύριος τῆς φωνῆς αὐτῶν καὶ ἐσεῖδεν τὴν θλίψιν αὐτῶν … κατὰ πρόσωπον τῶν ἁγίων Κυρίου Παντοκράτορος",
+"gloss": "the Lord heard their voice and looked upon their affliction ... before the sanctuary of the Lord Almighty",
+"claim": "The narrator states that the Lord heard their voice and saw their affliction, while the people fasted many days throughout Judea and Jerusalem before the sanctuary of the Lord Almighty.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judea, on news of Holofernes' approach; the people recently returned from captivity.",
+"links": [
+{
+"ref": "Deut.26.7",
+"type": "formula",
+"note": "'heard our voice and saw our affliction', Heb וַיִּשְׁמַע יְהוָה אֶת־קֹלֵנוּ וַיַּרְא אֶת־עָנְיֵנוּ",
+"to": [
+"Deut.26.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "εἰσακούω",
+"gloss": "hear"
+},
+{
+"lemma": "θλῖψις",
+"gloss": "affliction"
+},
+{
+"lemma": "παντοκράτωρ",
+"gloss": "almighty"
+}
+]
+},
+{
+"id": "Jdt.4.14a",
+"ref": "Jdt.4.14",
+"end": "Jdt.4.15",
+"heb": "Ἰωακεὶμ ὁ ἱερεὺς ὁ μέγας … σάκκους περιεζωσμένοι … προσέφερον τὴν ὁλοκαύτωσιν τοῦ ἐνδελεχισμοῦ … εἰς ἀγαθὸν ἐπισκέψασθαι πᾶν οἶκον Ἰσραήλ",
+"gloss": "Joakim the great priest ... girded with sackcloth ... were offering the continual burnt offering ... to visit for good the whole house of Israel",
+"claim": "The narrator states that Joakim and the priests ministering before the Lord, girded in sackcloth with ashes on their turbans, offered the continual burnt offering, vows and freewill gifts, and cried with all their strength to the Lord to visit all Israel for good.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative of cultic action",
+"criterion": "imperfect verbs of continuing ritual"
+},
+"setting": "Jerusalem temple, during the crisis.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἀγαθὸν ἐπισκέψασθαι πᾶν οἶκον Ἰσραήλ",
+"gloss": "to visit for good the whole house of Israel",
+"class": "content",
+"who": "the priests (content of their cry)"
+}
+],
+"links": [
+{
+"ref": "Num.28.6",
+"type": "formula",
+"note": "'continual burnt offering', Heb עֹלַת תָּמִיד, Gk ὁλοκαύτωμα ἐνδελεχισμοῦ",
+"to": [
+"Num.28.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὁλοκαύτωσις",
+"gloss": "burnt offering"
+},
+{
+"lemma": "ἐνδελεχισμός",
+"gloss": "continuity"
+},
+{
+"lemma": "ἐπισκέπτομαι",
+"gloss": "visit"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.4.14a -> Num.28.6: ὁλοκαύτωμα ἐνδελεχισμοῦ"
+]
+},
+{
+"id": "Jdt.5.1a",
+"ref": "Jdt.5.1",
+"end": "Jdt.5.4",
+"heb": "οἱ υἱοὶ Ἰσραὴλ παρεσκευάσαντο εἰς πόλεμον … Ἀναγγείλατε δή μοι, υἱοὶ Χανάαν, τίς ὁ λαὸς οὗτος … διὰ τί κατενωτίσαντο τοῦ μὴ ἐλθεῖν εἰς ἀπάντησίν μοι",
+"gloss": "the sons of Israel had prepared for war ... Tell me now, sons of Canaan, who is this people ... why have they turned their backs so as not to come to meet me",
+"claim": "The narrator states that Holofernes, told that Israel had closed the passes and fortified the heights, was very angry and asked the rulers of Moab, generals of Ammon and coastal satraps who this people was, its cities, numbers, strength and king, and why alone of the west it refused to come to meet him.",
+"speaker": {
+"type": "human",
+"name": "Holofernes",
+"mediator": null
+},
+"addressee": "rulers of Moab, generals of Ammon, satraps of the coast",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct-speech inquiry",
+"criterion": "series of τίς questions"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"keyTerms": [
+{
+"lemma": "ὀργίζω",
+"gloss": "be angry"
+},
+{
+"lemma": "ἀπάντησις",
+"gloss": "meeting"
+}
+]
+},
+{
+"id": "Jdt.5.5a",
+"ref": "Jdt.5.5",
+"end": "Jdt.5.5",
+"heb": "Αχιὼρ ὁ ἡγούμενος πάντων υἱῶν Ἀμμών … ἀναγγελῶ σοι τὴν ἀλήθειαν περὶ τοῦ λαοῦ … καὶ οὐκ ἐξελεύσεται ψεῦδος ἐκ τοῦ στόματος τοῦ δούλου σου",
+"gloss": "Achior the leader of all the sons of Ammon ... I will tell you the truth about the people ... and no lie shall come out of the mouth of your servant",
+"claim": "Achior, leader of the Ammonites, tells Holofernes that he will report the truth about the people of the hill country and that no falsehood will come from his mouth.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"evaluations": [
+{
+"evaluator": "Achior",
+"of": "Achior",
+"ref": "Jdt.5.5",
+"note": "claims his account is truth without falsehood"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "speech introduction",
+"criterion": "direct speech with formula of hearing (ἀκουσάτω δή)"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"keyTerms": [
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "ψεῦδος",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Jdt.5.6a",
+"ref": "Jdt.5.6",
+"end": "Jdt.5.9",
+"heb": "ὁ λαὸς οὗτός εἰσιν ἀπόγονοι Χαλδαίων … ὅτι οὐκ ἐβουλήθησαν ἀκολουθῆσαι τοῖς θεοῖς τῶν πατέρων αὐτῶν … προσεκύνησαν τῷ θεῷ τοῦ οὐρανοῦ … εἶπεν ὁ θεὸς αὐτῶν ἐξελθεῖν ἐκ τῆς παροικίας αὐτῶν καὶ πορευθῆναι εἰς γῆν Χανάαν",
+"gloss": "this people are descendants of Chaldeans ... because they would not follow the gods of their fathers ... they worshipped the God of heaven ... their God told them to go out from their sojourning and go into the land of Canaan",
+"claim": "Achior states that Israel descends from Chaldeans who refused their fathers' gods, worshipped the God of heaven whom they had come to know, were expelled and fled to Mesopotamia, and at their God's command went to Canaan, where they grew rich in gold, silver and cattle.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical recital in speech",
+"criterion": "direct speech retelling ancestral history in aorist sequence"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἐβουλήθησαν ἀκολουθῆσαι τοῖς θεοῖς τῶν πατέρων αὐτῶν",
+"gloss": "because they would not follow the gods of their fathers",
+"class": "causal",
+"who": "the ancestors"
+}
+],
+"links": [
+{
+"ref": "Gen.11.31",
+"type": "back_reference",
+"note": "retells departure from 'Ur of the Chaldeans', Heb אוּר כַּשְׂדִּים, Gk Χαλδαίων",
+"to": [
+"Gen.11.31a"
+]
+},
+{
+"ref": "Gen.12.1",
+"type": "back_reference",
+"note": "God's command to go, cf. 'go into the land of Canaan' Heb אַרְצָה כְּנַעַן (Gen.12.5)",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"ambiguity": "5.7 says they first sojourned in Mesopotamia and 5.8 that they fled to Mesopotamia; the order is not clarified.",
+"keyTerms": [
+{
+"lemma": "ἀπόγονος",
+"gloss": "descendant"
+},
+{
+"lemma": "θεὸς τοῦ οὐρανοῦ",
+"gloss": "God of heaven"
+},
+{
+"lemma": "παροικία",
+"gloss": "sojourning"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jdt.5.6a -> Gen.12.1: אַרְצָה כְּנַעַן",
+"link_words_not_in_target: Jdt.5.6a -> Gen.11.31: Χαλδαίων"
+]
+},
+{
+"id": "Jdt.5.10a",
+"ref": "Jdt.5.10",
+"end": "Jdt.5.12",
+"heb": "κατέβησαν εἰς Αἴγυπτον, ἐκάλυψεν γὰρ τὸ πρόσωπον τῆς γῆς Χανάαν λιμός … κατεσοφίσαντο αὐτοὺς ἐν πόνῳ καὶ πλίνθῳ … ἐπάταξεν γῆν Αἰγύπτου πληγαῖς ἐν αἷς οὐκ ἦν ἴασις",
+"gloss": "they went down into Egypt, for famine covered the face of the land of Canaan ... they dealt craftily with them with toil and brick ... he struck the land of Egypt with plagues for which there was no healing",
+"claim": "Achior states that famine drove them to Egypt, where they multiplied beyond number; the king of Egypt enslaved them with toil and brick; they cried to their God, who struck Egypt with incurable plagues, and the Egyptians expelled them.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical recital in speech",
+"criterion": "aorist sequence in direct speech"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐκάλυψεν γὰρ τὸ πρόσωπον τῆς γῆς Χανάαν λιμός",
+"gloss": "for famine covered the face of the land of Canaan",
+"class": "causal",
+"who": "the ancestors"
+}
+],
+"links": [
+{
+"ref": "Gen.47.4",
+"type": "back_reference",
+"note": "famine in Canaan as reason for going to Egypt, Heb כִּי־כָבֵד הָרָעָב בְּאֶרֶץ כְּנָעַן",
+"to": [
+"Gen.47.1a"
+]
+},
+{
+"ref": "Exod.1.10",
+"type": "back_reference",
+"note": "'deal craftily', Heb נִתְחַכְּמָה, Gk κατασοφισώμεθα; Exod.1.14 'in brick' בִּלְבֵנִים",
+"to": [
+"Exod.1.9a"
+]
+},
+{
+"ref": "Exod.2.23",
+"type": "back_reference",
+"note": "'they cried out' to God, Heb וַיִּזְעָקוּ",
+"to": [
+"Exod.2.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "λιμός",
+"gloss": "famine"
+},
+{
+"lemma": "κατασοφίζομαι",
+"gloss": "deal craftily"
+},
+{
+"lemma": "πληγή",
+"gloss": "plague"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jdt.5.10a -> Exod.1.10: κατασοφισώμεθα",
+"link_words_in_neither: Jdt.5.10a -> Exod.1.10: בִּלְבֵנִים"
+]
+},
+{
+"id": "Jdt.5.13a",
+"ref": "Jdt.5.13",
+"end": "Jdt.5.16",
+"heb": "κατεξήρανεν ὁ θεὸς τὴν ἐρυθρὰν θάλασσαν ἔμπροσθεν αὐτῶν … ἤγαγεν αὐτοὺς εἰς ὁδὸν τοῦ Σεινὰ καὶ Καδὴς Βαρνή … διαβάντες τὸν Ἰορδάνην ἐκληρονόμησαν πᾶσαν τὴν ὀρινήν",
+"gloss": "God dried up the Red Sea before them ... he led them into the way of Sinai and Kadesh-barnea ... crossing the Jordan they inherited all the hill country",
+"claim": "Achior states that God dried up the Red Sea before them, led them by Sinai and Kadesh-barnea, that they drove out the desert dwellers, settled Amorite land, destroyed the people of Heshbon, crossed the Jordan, inherited the hill country, and drove out Canaanite, Perizzite, Jebusite, Shechem and Girgashites.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical recital in speech",
+"criterion": "aorist sequence in direct speech"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"links": [
+{
+"ref": "Exod.14.21",
+"type": "back_reference",
+"note": "sea made dry, Heb וַיָּשֶׂם אֶת־הַיָּם לֶחָרָבָה",
+"to": [
+"Exod.14.21a"
+]
+},
+{
+"ref": "Num.21.25",
+"type": "back_reference",
+"note": "Amorite cities and Heshbon, Heb חֶשְׁבּוֹן",
+"to": [
+"Num.21.21a"
+]
+},
+{
+"ref": "Josh.3.17",
+"type": "back_reference",
+"note": "crossing the Jordan, Heb הַיַּרְדֵּן",
+"to": [
+"Josh.3.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ξηραίνω",
+"gloss": "dry up"
+},
+{
+"lemma": "κληρονομέω",
+"gloss": "inherit"
+}
+]
+},
+{
+"id": "Jdt.5.17a",
+"ref": "Jdt.5.17",
+"end": "Jdt.5.19",
+"heb": "ἕως οὐχ ἥμαρτον ἐνώπιον τοῦ θεοῦ αὐτῶν, ἦν μετʼ αὐτῶν τὰ ἀγαθά, ὅτι θεὸς μισῶν ἀδικίαν μετʼ αὐτῶν ἐστίν … ὁ ναὸς τοῦ θεοῦ αὐτῶν ἐγενήθη εἰς ἔδαφος … ἐπιστρέψαντες ἐπὶ τὸν θεὸν αὐτῶν ἀνέβησαν ἐκ τῆς διασπορᾶς",
+"gloss": "as long as they did not sin before their God, good things were with them, for a God who hates injustice is with them ... the temple of their God was razed to the ground ... having turned back to their God they came up from the dispersion",
+"claim": "Achior states that while Israel did not sin they prospered because their God hates injustice; when they left the way he set for them they were destroyed in many wars, exiled, the temple razed and cities taken; now, having returned to their God, they came back from dispersion, hold Jerusalem and its sanctuary and settled the deserted hill country.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "historical recital with principle",
+"criterion": "ὅτι clause stating a rule within direct speech"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι θεὸς μισῶν ἀδικίαν μετʼ αὐτῶν ἐστίν",
+"gloss": "for a God who hates injustice is with them",
+"class": "causal",
+"who": "God"
+}
+],
+"metaCandidate": "Destruction of the Jerusalem temple and exile (Babylonian Chronicles; Lachish ostraca) and Persian-period return",
+"ambiguity": "The 'way which he appointed for them' (ἧς διέθετο) is not specified.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "injustice"
+},
+{
+"lemma": "διασπορά",
+"gloss": "dispersion"
+}
+]
+},
+{
+"id": "Jdt.5.20a",
+"ref": "Jdt.5.20",
+"end": "Jdt.5.21",
+"heb": "εἰ μέν ἐστιν ἀγνόημα ἐν τῷ λαῷ τούτῳ … ἀναβησόμεθα καὶ ἐκπολεμήσομεν αὐτούς· εἰ δ᾿ οὐκ ἔστιν ἀνομία ἐν τῷ ἔθνει αὐτῶν … μὴ ποτε ὑπερασπίσῃ ὁ κύριος αὐτῶν",
+"gloss": "if there is an error in this people ... we will go up and defeat them; but if there is no lawlessness in their nation ... lest their Lord shield them",
+"claim": "Achior advises that if the people are sinning against their God, Holofernes' forces will go up and defeat them, but if there is no lawlessness among them, he should pass by, lest their Lord and God defend them and the army become a reproach before all the earth.",
+"speaker": {
+"type": "human",
+"name": "Achior",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "conditional counsel",
+"criterion": "paired εἰ μέν / εἰ δέ conditionals in direct speech"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μὴ ποτε ὑπερασπίσῃ ὁ κύριος αὐτῶν",
+"gloss": "lest their Lord shield them",
+"class": "negative_purpose",
+"who": "Achior"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀγνόημα",
+"gloss": "error"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "ὑπερασπίζω",
+"gloss": "shield"
+}
+]
+},
+{
+"id": "Jdt.5.22a",
+"ref": "Jdt.5.22",
+"end": "Jdt.5.24",
+"heb": "ἐγόγγυσεν πᾶς ὁ λαὸς … συγκόψαι αὐτόν … Οὐ γὰρ φοβηθησόμεθα ἀπὸ υἱῶν Ἰσραήλ· ἰδοὺ γὰρ λαὸς ἐν ᾧ οὐκ ἔστιν δύναμις",
+"gloss": "all the people murmured ... to cut him down. For we will not be afraid of the sons of Israel; for behold, a people in whom there is no power",
+"claim": "The narrator states that the people around the tent murmured and Holofernes' nobles and the men of the coast and Moab called for Achior to be cut down, saying they would not fear Israel, a people without power for strong battle, who would be devoured by his army.",
+"speaker": {
+"type": "collective",
+"name": "Holofernes' nobles and the men of the coast and Moab",
+"mediator": null
+},
+"addressee": "Holofernes",
+"evaluations": [
+{
+"evaluator": "Holofernes' nobles",
+"of": "Achior",
+"ref": "Jdt.5.22",
+"note": "to be cut down for his speech"
+},
+{
+"evaluator": "Holofernes' nobles",
+"of": "the sons of Israel",
+"ref": "Jdt.5.23",
+"note": "a people without power or might"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with collective direct speech",
+"criterion": "γάρ-clauses justifying an assertion"
+},
+"setting": "Holofernes' war council before the hill country of Judea.",
+"keyTerms": [
+{
+"lemma": "γογγύζω",
+"gloss": "murmur"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+}
+]
+},
+{
+"id": "Jdt.6.1a",
+"ref": "Jdt.6.1",
+"end": "Jdt.6.4",
+"heb": "τίς εἶ σὺ Ἀχιὼρ … ὅτι ἐπροφήτευσας ἐν ἡμῖν … καὶ τίς ὁ θεὸς εἰ μὴ Ναβουχοδονοσόρ ; οὗτος ἀποστελεῖ τὸ κράτος αὐτοῦ … καὶ οὐ ῥύσεται αὐτοὺς ὁ θεὸς αὐτῶν",
+"gloss": "who are you, Achior ... that you have prophesied among us ... and who is god except Nebuchadnezzar? He will send his might ... and their God will not deliver them",
+"claim": "Holofernes rebukes Achior for having 'prophesied' that Israel's God would shield them, asks who is god but Nebuchadnezzar, and declares that Nebuchadnezzar will destroy them, their God will not save them, and his servants will strike them as one man, burning them and filling their plains with their dead, quoting this as the king's word.",
+"speaker": {
+"type": "human",
+"name": "Holofernes",
+"mediator": null
+},
+"addressee": "Achior and the assembly of foreigners",
+"evaluations": [
+{
+"evaluator": "Holofernes",
+"of": "Achior",
+"ref": "Jdt.6.2",
+"note": "his speech is called prophesying (ἐπροφήτευσας)"
+},
+{
+"evaluator": "Holofernes",
+"of": "the God of Israel",
+"ref": "Jdt.6.2",
+"note": "will not deliver them"
+},
+{
+"evaluator": "Holofernes",
+"of": "Nebuchadnezzar",
+"ref": "Jdt.6.2",
+"note": "the only god"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "rebuke speech",
+"criterion": "rhetorical questions and first-person future threats in direct speech"
+},
+"setting": "Holofernes' response to Achior before the assembly of foreigners.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι θεὸς αὐτῶν ὑπερασπιεῖ αὐτῶν",
+"gloss": "because their God will shield them",
+"class": "causal",
+"who": "Achior (as reported by Holofernes)"
+}
+],
+"links": [
+{
+"ref": "Ps.18.32",
+"type": "formula",
+"note": "'who is God except', Heb מִי אֱלוֹהַּ מִבַּלְעֲדֵי יְהוָה, here inverted to Nebuchadnezzar",
+"to": [
+"Ps.18.32a"
+]
+},
+{
+"ref": "Jdt.5.21",
+"type": "back_reference",
+"note": "ὑπερασπίσῃ / ὑπερασπιεῖ: Holofernes cites Achior's word",
+"to": [
+"Jdt.5.20a"
+]
+}
+],
+"divergence": "'οἱ μισθωτοὶ Ἐφράιμ' (hirelings of Ephraim): other Greek witnesses read 'of Ammon' (cf. 6.5 'μισθωτὲ τοῦ Ἀμμών'); unverified.",
+"ambiguity": "Whether 6.3-6.4 are Holofernes' own words or quoted words of Nebuchadnezzar (λέγει ὁ βασιλεὺς) is left open.",
+"flag": {
+"reason": "Text disturbed: 'καὶ πρὸς πάντας υἱοὺς Μωὰβ' in 6.2 looks displaced from 6.1; OCR 'ἐνανπίον', 'ἡμεῖςοἱ', '0οὕτων' (for αὐτῶν) and stray '(⁴ª)'."
+},
+"keyTerms": [
+{
+"lemma": "προφητεύω",
+"gloss": "prophesy"
+},
+{
+"lemma": "θεός",
+"gloss": "god"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "deliver"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.6.1a -> Jdt.5.21: ὑπερασπιεῖ"
+]
+},
+{
+"id": "Jdt.6.5a",
+"ref": "Jdt.6.5",
+"end": "Jdt.6.9",
+"heb": "σὺ δὲ Ἀχιώρ, μισθωτὲ τοῦ Ἀμμών. ὃς ἐλάλησας τοὺς λόγους τούτους ἐν ἡμέρᾳ ἀδικίας σου … ἕως οὗ ἐκδικήσω τὸ γένος τῶν ἐξ Αἰγύπτου … ἐλάλησα, καὶ οὐδέν διαπεσεῖται τῶν ῥημάτων μου",
+"gloss": "but you, Achior, hireling of Ammon, who spoke these words on the day of your iniquity ... until I take vengeance on the race of those from Egypt ... I have spoken, and none of my words will fail",
+"claim": "Holofernes tells Achior he will not see his face again until he has punished 'the race from Egypt', that he will be handed over to a hill town and die with them when they fall, and that if he hopes they will not be taken he should not be downcast, for none of Holofernes' words will fail.",
+"speaker": {
+"type": "human",
+"name": "Holofernes",
+"mediator": null
+},
+"addressee": "Achior",
+"evaluations": [
+{
+"evaluator": "Holofernes",
+"of": "Achior",
+"ref": "Jdt.6.5",
+"note": "'hireling of Ammon', speaking 'on the day of your iniquity'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "threat speech",
+"criterion": "second-person future sentences in direct speech"
+},
+"setting": "Holofernes' response to Achior before the assembly of foreigners.",
+"links": [
+{
+"ref": "Josh.21.45",
+"type": "formula",
+"note": "'not a word fell', Heb לֹא־נָפַל דָּבָר, Gk οὐ διέπεσεν ἀπὸ πάντων τῶν ῥημάτων; here claimed by Holofernes for his own words",
+"to": [
+"Josh.21.43a"
+]
+}
+],
+"ambiguity": "'καὶ οὐκ ἀπολῇ ἕως οὗ ἐξολεθρευθῇς μετʼ αὐτῶν' is paradoxical as stated (you will not perish until you are destroyed with them).",
+"keyTerms": [
+{
+"lemma": "μισθωτός",
+"gloss": "hireling"
+},
+{
+"lemma": "ἐκδικέω",
+"gloss": "avenge"
+},
+{
+"lemma": "διαπίπτω",
+"gloss": "fail"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.6.5a -> Josh.21.45: οὐ διέπεσεν ἀπὸ πάντων τῶν ῥημάτων"
+]
+},
+{
+"id": "Jdt.6.10a",
+"ref": "Jdt.6.10",
+"end": "Jdt.6.13",
+"heb": "προσἐταξεν Ὀλοφέρνης τοῖς δούλοις αὐτοῦ … παραδοῦναι εἰς χεῖρας υἱῶν Ἰσραήλ … ἔδησαν τὸν Ἀχιὼρ καὶ ἀφῆκαν ἐρριμμένον ὑπὸ τὴν ῥίζαν τοῦ ὄρους",
+"gloss": "Holofernes commanded his slaves ... to hand him over into the hands of the sons of Israel ... they bound Achior and left him thrown down at the foot of the mountain",
+"claim": "The narrator states that Holofernes' slaves took Achior to the springs below Bethulia; the townsmen came out with slings and pelted them; the slaves bound Achior, left him at the foot of the mountain, and returned to their lord.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Below Bethulia, at the springs.",
+"purposes": [
+{
+"marker": "other",
+"heb": "συλλαβεῖυ τὸν Ἀχιὼρ καὶ ἀποκαταστῆσαι οὐτὸν εἰς Βετυλουὰ",
+"gloss": "to seize Achior and bring him back to Bethulia",
+"class": "content",
+"who": "Holofernes"
+}
+],
+"keyTerms": [
+{
+"lemma": "δέω",
+"gloss": "bind"
+},
+{
+"lemma": "σφενδονήτης",
+"gloss": "slinger"
+}
+]
+},
+{
+"id": "Jdt.6.14a",
+"ref": "Jdt.6.14",
+"end": "Jdt.6.17",
+"heb": "λύσαντες αὐτὸν ἀπήγαγον εἰς τὴν Βετυλουά … Ὀζείας ὁ τοῦ Μειχὰ ἐκ τῆς φυλῆς Συμεὼν καὶ Χαβρεὶς ὁ τοῦ Γοθονιὴλ καὶ Χαρμεὶς υἱὸς Μελχειήλ … ὅσα ἐμεγαλορημόνησεν λοφέρνης εἰς τὸν οἶκον Ἰσραήλ",
+"gloss": "loosing him they led him into Bethulia ... Ozias son of Micah of the tribe of Simeon, and Chabris son of Gothoniel, and Charmis son of Melchiel ... all the boasts Holofernes made against the house of Israel",
+"claim": "The narrator states that the Israelites freed Achior and brought him to the rulers of Bethulia, Ozias son of Micah of Simeon, Chabris son of Gothoniel and Charmis son of Melchiel; before the assembled elders, youths and women, Achior reported Holofernes' council and his boastful words against Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Holofernes",
+"ref": "Jdt.6.17",
+"note": "spoke boastfully (ἐμεγαλορημόνησεν) against the house of Israel"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Bethulia, assembly of the town.",
+"keyTerms": [
+{
+"lemma": "ἐκκλησία",
+"gloss": "assembly"
+},
+{
+"lemma": "μεγαλορρημονέω",
+"gloss": "boast"
+}
+]
+},
+{
+"id": "Jdt.6.18a",
+"ref": "Jdt.6.18",
+"end": "Jdt.6.21",
+"heb": "Κύριε ὁ θεὸς τοῦ οὐρανοῦ, κάτιδε ἐπὶ τὰς ὑπερηφανίας αὐτῶν, καὶ ἐλέησον τὴν ταπείνωσιν τοῦ γένους ἡμῶν … ἐπήνεσαν αὐτὸν σφόδρα",
+"gloss": "Lord God of heaven, look down upon their arrogance, and pity the humiliation of our race ... they praised him greatly",
+"claim": "The people fall down and pray to the Lord God of heaven to look on the Assyrians' arrogance and pity Israel's humiliation; the narrator states that they encouraged and greatly praised Achior, and that Ozias held a feast for the elders while all night they called on the God of Israel for help.",
+"speaker": {
+"type": "collective",
+"name": "the people of Bethulia",
+"mediator": null
+},
+"addressee": "the Lord God of heaven",
+"evaluations": [
+{
+"evaluator": "the people of Bethulia",
+"of": "the Assyrians",
+"ref": "Jdt.6.19",
+"note": "arrogance (ὑπερηφανίας)"
+},
+{
+"evaluator": "the people of Bethulia",
+"of": "Achior",
+"ref": "Jdt.6.20",
+"note": "praised him greatly"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "communal prayer within narrative",
+"criterion": "vocative address with imperatives"
+},
+"setting": "Bethulia, assembly and Ozias' house.",
+"keyTerms": [
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+},
+{
+"lemma": "ταπείνωσις",
+"gloss": "humiliation"
+},
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+}
+]
+},
+{
+"id": "Jdt.7.1a",
+"ref": "Jdt.7.1",
+"end": "Jdt.7.3",
+"heb": "παρήγγειλεν Ὀλοφέρνης πάσῃ τῇ στρατείᾳ αὐτοῦ … ἀναζευγνύειν ἐπὶ Βαιτυλουὰ … πεζῶν ἑκατὸν ἑβδομήκοντα καὶ ἱππέων χιλιάδες δέκα δύο",
+"gloss": "Holofernes ordered all his army ... to break camp against Bethulia ... one hundred and seventy (thousand) foot and twelve thousand horse",
+"claim": "The narrator states that next day Holofernes ordered his army and allies to move against Bethulia, seize the ascents and make war on Israel; his force of 170,000 foot and 12,000 horse, besides baggage, camped in the valley near Bethulia by the spring, stretching from Dothan to Belbaim and from Bethulia to Cyamon facing Esdraelon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀναζευγνύειν ἐπὶ Βαιτυλουὰ … ποιεῖν πόλεμον πρὸς τοὺς υἱοὺς Ἰσραήλ",
+"gloss": "to break camp against Bethulia ... to make war against the sons of Israel",
+"class": "content",
+"who": "Holofernes"
+}
+],
+"ambiguity": "The 170,000 foot here exceed the 120,000 of 2.15; the text does not explain the difference (allies may be included).",
+"keyTerms": [
+{
+"lemma": "ἀναζεύγνυμι",
+"gloss": "break camp"
+},
+{
+"lemma": "παρεμβάλλω",
+"gloss": "encamp"
+}
+]
+},
+{
+"id": "Jdt.7.4a",
+"ref": "Jdt.7.4",
+"end": "Jdt.7.5",
+"heb": "ὡς ἴδον αὐτῶν τὸ πλῆθος, ἐταράχθησαν σφόδρα … Νῦν ἐκλίξουσιν οὗτοι τὸ πρόσωπον τῆς γῆς πάσης",
+"gloss": "when they saw their multitude they were greatly troubled ... Now these will lick up the face of the whole earth",
+"claim": "The narrator states that the Israelites, seeing the multitude, were deeply troubled and said to one another that these would lick up the whole land and no mountain, ravine or hill could bear their weight; they took their weapons, lit fires on their towers and kept watch all night.",
+"speaker": {
+"type": "collective",
+"name": "the sons of Israel in Bethulia",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with collective direct speech",
+"criterion": "kai + aorist chain with quoted speech"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"links": [
+{
+"ref": "Num.22.4",
+"type": "callback",
+"note": "'lick up', Heb יְלַחֲכוּ ... כִּלְחֹךְ הַשּׁוֹר, Gk ἐκλείξει: a horde licking up the land",
+"to": [
+"Num.22.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐκλείχω",
+"gloss": "lick up"
+},
+{
+"lemma": "βάρος",
+"gloss": "weight"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jdt.7.4a -> Num.22.4: ἐκλείξει"
+]
+},
+{
+"id": "Jdt.7.6a",
+"ref": "Jdt.7.6",
+"end": "Jdt.7.7",
+"heb": "ἐπεσκέψατο τὰς ἀναβάσεις τῆς πόλεως αὐτῶν, καὶ τὰς πηγὰς τῶν ὑδάτων ἐφώδευσεν καὶ προκατελάβετο αὐτάς",
+"gloss": "he inspected the ascents of their city, and he reconnoitred the springs of water and seized them beforehand",
+"claim": "The narrator states that on the second day Holofernes led out his cavalry, inspected the ascents to Bethulia, reconnoitred and seized the springs, set garrisons over them and returned to his army.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"keyTerms": [
+{
+"lemma": "πηγή",
+"gloss": "spring"
+},
+{
+"lemma": "προκαταλαμβάνω",
+"gloss": "seize beforehand"
+}
+]
+},
+{
+"id": "Jdt.7.8a",
+"ref": "Jdt.7.8",
+"end": "Jdt.7.9",
+"heb": "πάντες ἄρχοντες υἱῶν Ἠσαὺ καὶ πάντες οἱ ἡγούμενοι τοῦ λαοῦ Μωὰβ … Ἀκουσάτω δὴ λόγον ὁ δεσπότης ἡμῶν, ἵνα μὴ γένηται θραῦσμα ἐν τῇ δυνάμει σου",
+"gloss": "all the rulers of the sons of Esau and all the leaders of the people of Moab ... Let our master hear a word, so that there may be no breaking in your force",
+"claim": "The rulers of Esau, the leaders of Moab and the coastal generals ask Holofernes to hear their counsel so that his army may suffer no loss.",
+"speaker": {
+"type": "collective",
+"name": "rulers of Esau, leaders of Moab and generals of the coast",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "counsel speech opening",
+"criterion": "formula of hearing (ἀκουσάτω δή) with ἵνα clause"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ γένηται θραῦσμα ἐν τῇ δυνάμει σου",
+"gloss": "so that there may be no breaking in your force",
+"class": "negative_purpose",
+"who": "the allied rulers"
+}
+],
+"keyTerms": [
+{
+"lemma": "θραῦσμα",
+"gloss": "breaking, loss"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+}
+]
+},
+{
+"id": "Jdt.7.10a",
+"ref": "Jdt.7.10",
+"end": "Jdt.7.11",
+"heb": "ὁ γὰρ λαὸς οὗτος τῶν υἱῶν Ἰσραὴλ οὐ πέποιθαν ἐπὶ τοῖς δόρασιν αὐτῶν ἀλλʼ ἐπὶ τοῖς ὕψεσι τῶν ὀρέων αὐτῶν … μὴ πολέμει πρὸς αὐτοὺς καθὼς γίνεται πόλεμος παρατάξεως",
+"gloss": "for this people of the sons of Israel do not trust in their spears but in the heights of their mountains ... do not fight against them as a pitched battle is fought",
+"claim": "The allied rulers state that Israel trusts not in its spears but in its mountain heights, which are hard to climb, and advise Holofernes not to fight a pitched battle, so that not one of his men will fall.",
+"speaker": {
+"type": "collective",
+"name": "rulers of Esau, leaders of Moab and generals of the coast",
+"mediator": null
+},
+"addressee": "Holofernes",
+"evaluations": [
+{
+"evaluator": "allied rulers",
+"of": "the sons of Israel",
+"ref": "Jdt.7.10",
+"note": "they trust not in spears but in mountain heights"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "counsel speech",
+"criterion": "γάρ-clause reasoning and prohibitive"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"keyTerms": [
+{
+"lemma": "πείθω",
+"gloss": "trust"
+},
+{
+"lemma": "παράταξις",
+"gloss": "battle line"
+}
+]
+},
+{
+"id": "Jdt.7.12a",
+"ref": "Jdt.7.12",
+"end": "Jdt.7.15",
+"heb": "ἐπικρατησάτωσαν οἱ παῖδές σου τῆς πηγῆς τοῦ ὕδατος … διότι ἐκεῖθεν ὑδρεύονται πάντες οἱ κατοικοῦντες Βαιτυλουά, καὶ ἀνελεῖ αὐτοὺς ἡ δίψα … ἀνθʼ ὧν ἐστασίασαν καὶ οὐκ ἀπήντησαν τῷ προκώπῳ σου ἐν εἰρήνῃ",
+"gloss": "let your servants take control of the spring of water ... for from there all who dwell in Bethulia draw water, and thirst will destroy them ... because they rebelled and did not meet your face in peace",
+"claim": "The allied rulers advise holding the camp, seizing the spring at the mountain's foot from which Bethulia draws water so that thirst will force surrender, and occupying the nearby summits to prevent any escape; famine will waste the people before the sword comes, and Holofernes will repay them for rebelling and not meeting him in peace.",
+"speaker": {
+"type": "collective",
+"name": "rulers of Esau, leaders of Moab and generals of the coast",
+"mediator": null
+},
+"addressee": "Holofernes",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "counsel speech",
+"criterion": "imperatives followed by predicted outcomes"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ἐκεῖθεν ὑδρεύονται πάντες οἱ κατοικοῦντες Βαιτυλουά",
+"gloss": "for from there all who dwell in Bethulia draw water",
+"class": "causal",
+"who": "the allied rulers"
+},
+{
+"marker": "other",
+"heb": "εἰς προφυλακὴν τοῦ μὴ ἐξελθεῖν ἐκ τῆς πόλεως ἄνδρα ἕνα",
+"gloss": "as an outpost so that not one man goes out of the city",
+"class": "negative_purpose",
+"who": "the allied rulers"
+},
+{
+"marker": "other",
+"heb": "ἀνθʼ ὧν ἐστασίασαν",
+"gloss": "because they rebelled",
+"class": "causal",
+"who": "Holofernes"
+}
+],
+"keyTerms": [
+{
+"lemma": "δίψα",
+"gloss": "thirst"
+},
+{
+"lemma": "λιμός",
+"gloss": "famine"
+},
+{
+"lemma": "ἀνταπόδομα",
+"gloss": "repayment"
+}
+]
+},
+{
+"id": "Jdt.7.16a",
+"ref": "Jdt.7.16",
+"end": "Jdt.7.18",
+"heb": "ἤρεσαν οἱ λόγοι αὐτῶν ἐνώπιον Ὀλοφέρνου … προκατελάβοντο τὰ ὕδατα καὶ τὰς πηγὰς τῶν ὑδάτων τῶν υἱῶν Ἰσραήλ … ἐκάλυψαν πᾶν τὸ πρόσωπον τῆς γῆς",
+"gloss": "their words pleased Holofernes ... they seized the waters and the springs of waters of the sons of Israel ... they covered the whole face of the land",
+"claim": "The narrator states that the plan pleased Holofernes; the Ammonites with five thousand Assyrians seized Israel's waters and springs, the Edomites and Ammonites camped in the hill country opposite Dothan and toward Egrebel near Chus on the brook Mochmur, and the rest of the Assyrians filled the plain.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"links": [
+{
+"ref": "Jdt.7.12",
+"type": "repetition",
+"note": "execution of the counsel: πηγῆς τοῦ ὕδατος / τὰς πηγὰς τῶν ὑδάτων",
+"to": [
+"Jdt.7.12a"
+]
+}
+],
+"metaCandidate": "Toponyms Egrebel (Acraba?), Chus, Mochmur: historical geography of Samaria",
+"keyTerms": [
+{
+"lemma": "ὕδωρ",
+"gloss": "water"
+},
+{
+"lemma": "προκαταλαμβάνω",
+"gloss": "seize beforehand"
+}
+]
+},
+{
+"id": "Jdt.7.19a",
+"ref": "Jdt.7.19",
+"end": "Jdt.7.22",
+"heb": "ἀνεβόησαν πρὸς Κύριον θεὸν αὐτῶν, ὅτι ὠλιγοψύχησεν τὸ πνεῦμα οὐτῶν … ἡμέρας τριάκοντα τέσσαρες … ἐξέλιπον ἀπὸ τῆς δίψης",
+"gloss": "they cried out to the Lord their God, for their spirit fainted ... thirty-four days ... they failed from thirst",
+"claim": "The narrator states that the Israelites cried to the Lord, disheartened and surrounded; the Assyrian camp encircled Bethulia thirty-four days, water vessels and cisterns ran dry, water was rationed, and infants, women and youths collapsed from thirst in the streets and gateways.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ὠλιγοψύχησεν τὸ πνεῦμα οὐτῶν, ὅτι ἐκύκλωσαν πάντες οἱ ἐχθροὶ αὐτῶν",
+"gloss": "for their spirit fainted, for all their enemies surrounded them",
+"class": "causal",
+"who": "the Israelites"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὀλιγοψυχέω",
+"gloss": "be faint-hearted"
+},
+{
+"lemma": "λάκκος",
+"gloss": "cistern"
+}
+]
+},
+{
+"id": "Jdt.7.23a",
+"ref": "Jdt.7.23",
+"end": "Jdt.7.25",
+"heb": "Κρίναι ὁ θεὸς ἀνὰ μέσον ὑμῶν καὶ ἡμών, ὅτι ἐποιήσατε ἐν ἡμῖν ἀδικίαν μεγάλην … πέπρακεν ἡμᾶς ὁ θεὸς εἰς τὰς χεῖρας αὐτῶν",
+"gloss": "May God judge between you and us, because you have done great injustice to us ... God has sold us into their hands",
+"claim": "The people gather against Ozias and the rulers and say that God should judge between them because the rulers wronged them by not making peace with the Assyrians; now they have no helper, for God has sold them into the enemy's hands to perish by thirst.",
+"speaker": {
+"type": "collective",
+"name": "the people of Bethulia",
+"mediator": null
+},
+"addressee": "Ozias and the rulers of the city",
+"evaluations": [
+{
+"evaluator": "the people of Bethulia",
+"of": "Ozias and the rulers",
+"ref": "Jdt.7.24",
+"note": "did great injustice by not speaking peace with the Assyrians"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "complaint speech",
+"criterion": "imprecatory optative with ὅτι justification"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐποιήσατε ἐν ἡμῖν ἀδικίαν μεγάλην",
+"gloss": "because you did great injustice to us",
+"class": "causal",
+"who": "the people"
+}
+],
+"links": [
+{
+"ref": "Gen.16.5",
+"type": "formula",
+"note": "'may YHWH judge between me and you', Heb יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶיךָ",
+"to": [
+"Gen.16.4a"
+]
+},
+{
+"ref": "Judg.2.14",
+"type": "formula",
+"note": "'he sold them into the hand of', Heb וַיִּמְכְּרֵם בְּיַד",
+"to": [
+"Judg.2.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "injustice"
+},
+{
+"lemma": "πιπράσκω",
+"gloss": "sell"
+}
+]
+},
+{
+"id": "Jdt.7.26a",
+"ref": "Jdt.7.26",
+"end": "Jdt.7.27",
+"heb": "ἔκδοσθε τὴν πόλιν πᾶσαν εἰς προνομὴν … κρεῖσσον γὰρ ἡμῖν γενηθῆναι αὐτοῖς εἰς διαρπαγήν· ἐσόμεθα γὰρ εἰς δούλους καὶ ζήσεται ἡ ψυχὴ ἡμῶν",
+"gloss": "hand over the whole city for plunder ... for it is better for us to become spoil for them; for we shall be slaves and our soul shall live",
+"claim": "The people urge surrender of the city, stating that it is better to become plunder and slaves and live than to watch their infants, wives and children die.",
+"speaker": {
+"type": "collective",
+"name": "the people of Bethulia",
+"mediator": null
+},
+"addressee": "Ozias and the rulers of the city",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "complaint speech",
+"criterion": "imperatives with comparative γάρ-clause"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖσσον γὰρ ἡμῖν γενηθῆναι αὐτοῖς εἰς διαρπαγήν",
+"note": "the people rank becoming spoil and slaves while living above seeing their children die"
+},
+"keyTerms": [
+{
+"lemma": "κρείσσων",
+"gloss": "better"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "Jdt.7.28a",
+"ref": "Jdt.7.28",
+"end": "Jdt.7.28",
+"heb": "μαρτυρόμεθα ὑμῖν τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὸν θεὸν ἡμῶν … ὃς ἐκδικεῖ ἡμᾶς κατὰ τὰς ἁμαρτίας ἡμῶν … ἵνα μὴ ποιήσῃ κατὰ τὰ ῥήματα ταῦτα ἐν τῇ ἡμέρᾳ τῇ σήμερον",
+"gloss": "we call to witness against you heaven and earth and our God ... who punishes us according to our sins ... that he not do according to these words this very day",
+"claim": "The people call heaven, earth and their God, the Lord of their fathers, to witness against the rulers, stating that God punishes them for their own and their fathers' sins, and adjure that he not act according to these words today.",
+"speaker": {
+"type": "collective",
+"name": "the people of Bethulia",
+"mediator": null
+},
+"addressee": "Ozias and the rulers of the city",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "adjuration",
+"criterion": "μαρτύρομαι with witnesses and ἵνα clause"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ποιήσῃ κατὰ τὰ ῥήματα ταῦτα ἐν τῇ ἡμέρᾳ τῇ σήμερον",
+"gloss": "that he not do according to these words today",
+"class": "content",
+"who": "the people (content of the adjuration)"
+}
+],
+"links": [
+{
+"ref": "Deut.4.26",
+"type": "formula",
+"note": "calling heaven and earth to witness, Heb הַעִידֹתִי בָכֶם הַיּוֹם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Deut.4.25a"
+]
+}
+],
+"ambiguity": "The subject of ποιήσῃ is unstated: God (that he not bring the threatened fate) or each ruler (that he not act as he has spoken); 'these words' is also open.",
+"flag": {
+"reason": "Classification of the ἵνα clause uncertain: content of the adjuration (urging) or negative purpose; the elliptical sense is not secure."
+},
+"keyTerms": [
+{
+"lemma": "μαρτύρομαι",
+"gloss": "call to witness"
+},
+{
+"lemma": "ἐκδικέω",
+"gloss": "punish"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Jdt.7.29a",
+"ref": "Jdt.7.29",
+"end": "Jdt.7.32",
+"heb": "Θαρσεῖτε, ἀδελφοί, διακαρτερήσωμεν ἔτι πέντε ἡμέρας ἐν αἷς ἐπιστρέψει Κύριος ὁ θεὸς ἡμῶν τὸ ἔλεος αὐτοῦ ἐφʼ ἡμᾶς, οὐ γὰρ ἔγκαταλείψει ἡμᾶς εἰς τέλος … ποιήσω κατὰ τὰ ῥήματα ὑμῶν",
+"gloss": "Take courage, brothers, let us hold out five more days, in which the Lord our God will turn his mercy toward us, for he will not forsake us utterly ... I will do according to your words",
+"claim": "After great weeping and outcry, Ozias tells the people to endure five more days, in which he expects the Lord to turn his mercy toward them since he will not utterly forsake them, and promises that if no help comes he will do as they say; the people disperse in great humiliation.",
+"speaker": {
+"type": "human",
+"name": "Ozias",
+"mediator": null
+},
+"addressee": "the people of Bethulia",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "speech of encouragement within narrative",
+"criterion": "hortatory subjunctive with conditional promise"
+},
+"setting": "Siege of Bethulia by Holofernes' army.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐὸν δὲ διέλθωσιν αὗται καὶ μὴ ἔλθῃ ἐφʼ ἡμᾶς βοήθεια",
+"gloss": "but if these pass and help does not come upon us",
+"class": "condition",
+"who": "Ozias"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "ἐγκαταλείπω",
+"gloss": "forsake"
+},
+{
+"lemma": "διακαρτερέω",
+"gloss": "endure"
+}
+]
+},
+{
+"id": "Jdt.8.1a",
+"ref": "Jdt.8.1",
+"end": "Jdt.8.3",
+"heb": "Ἰουδεὶθ θυγάτηρ Μεραρεὶ … υἱοῦ Σαλαμιὴλ υἱοῦ Σαρασαδαὶ υἱοῦ Ἰσραήλ … ὁ ἀνὴρ αὐτῆς Μανασσῆς τῆς φυλῆς αὐτῆς … ἀπέθανεν ἐν ἡμέραις θερισμοῦ κριθῶν",
+"gloss": "Judith daughter of Merari ... son of Salamiel son of Sarasadai son of Israel ... her husband Manasseh of her tribe ... died in the days of barley harvest",
+"claim": "The narrator introduces Judith daughter of Merari with a genealogy back to Israel, and states that her husband Manasseh, of her tribe and clan, died of heat-stroke while overseeing the binders at barley harvest and was buried with his fathers between Dothan and Balamon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy and narrative",
+"criterion": "υἱοῦ chain followed by kai + aorist narrative"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"links": [
+{
+"ref": "Num.1.6",
+"type": "callback",
+"note": "the name pair Salamiel son of Sarasadai, Heb שְׁלֻמִיאֵל בֶּן־צוּרִישַׁדָּי, leader of Simeon",
+"to": [
+"Num.1.5a"
+]
+}
+],
+"flag": {
+"reason": "OCR: '*Ωξ' (asterisk) in the genealogy; 'τῶν, πατέρων'."
+},
+"keyTerms": [
+{
+"lemma": "θυγάτηρ",
+"gloss": "daughter"
+},
+{
+"lemma": "φυλή",
+"gloss": "tribe"
+},
+{
+"lemma": "καύσων",
+"gloss": "heat"
+}
+]
+},
+{
+"id": "Jdt.8.4a",
+"ref": "Jdt.8.4",
+"end": "Jdt.8.6",
+"heb": "Ἰουδεὶθ … χηρεύουσα ἔτη τρία καὶ μῆνας τέσσαρες … ἐνήστευε πάσας τὰς ἡμέρας τῆς χηρεύσεως αὐτῆς χωρὶς προσαββάτων καὶ σαββάτων καὶ προνουμηνιῶν καὶ ἑορτῶν",
+"gloss": "Judith ... being a widow three years and four months ... she fasted all the days of her widowhood except the eves of sabbaths and sabbaths and eves of new moons and feasts",
+"claim": "The narrator states that Judith had been a widow three years and four months, lived in a tent on her roof wearing sackcloth and widow's garments, and fasted every day of her widowhood except sabbath eves, sabbaths, new-moon eves, new moons, feasts and joyful days of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative description",
+"criterion": "imperfects of habitual action"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"keyTerms": [
+{
+"lemma": "χηρεύω",
+"gloss": "be a widow"
+},
+{
+"lemma": "νηστεύω",
+"gloss": "fast"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "Jdt.8.7a",
+"ref": "Jdt.8.7",
+"end": "Jdt.8.8",
+"heb": "ἦν καλὴ τῷ εἴδει καὶ ὡραία τῇ ὄψει σφόδρα … καὶ οὐκ ἦν ὃς ἐπήνεγκεν αὐτῇ ῥῆμα πονηρόν, ὅτι ἐφοβεῖτο τὸν θεὸν σφόδρα",
+"gloss": "she was beautiful in form and very lovely in appearance ... and there was none who brought an evil word against her, for she feared God greatly",
+"claim": "The narrator states that Judith was very beautiful, that Manasseh left her gold, silver, servants, cattle and fields which she managed, and that no one spoke ill of her because she greatly feared God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judith",
+"ref": "Jdt.8.8",
+"note": "beautiful, blameless in repute, fearing God greatly"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative description",
+"criterion": "nominal clauses with ὅτι justification"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐφοβεῖτο τὸν θεὸν σφόδρα",
+"gloss": "for she feared God greatly",
+"class": "causal",
+"who": "narrator's explanation"
+}
+],
+"keyTerms": [
+{
+"lemma": "καλός",
+"gloss": "beautiful"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Jdt.8.9a",
+"ref": "Jdt.8.9",
+"end": "Jdt.8.10",
+"heb": "ἤκουσεν ῥήματα τοῦ λαοῦ τὰ πονηρὰ ἐπὶ τὸν ἄρχοντα … ὃς ὥμοσεν αὐτοῖς παραδώσειν τὴν πόλιν μετὰ ἡμέρας πέντε τοῖς Ἀσσυρίοις",
+"gloss": "she heard the evil words of the people against the ruler ... who swore to them to hand over the city after five days to the Assyrians",
+"claim": "The narrator states that Judith heard of the people's bitter words against their ruler and of Ozias' oath to surrender the city after five days, and sent her maid, who managed her property, to summon the elders Chabris and Charmis.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"links": [
+{
+"ref": "Jdt.7.30",
+"type": "back_reference",
+"note": "the five days of Ozias' promise, πέντε ἡμέρας",
+"to": [
+"Jdt.7.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὄμνυμι",
+"gloss": "swear"
+},
+{
+"lemma": "ἄβρα",
+"gloss": "maid"
+}
+]
+},
+{
+"id": "Jdt.8.11a",
+"ref": "Jdt.8.11",
+"end": "Jdt.8.13",
+"heb": "οὐκ εὐθὴς ὁ λόγος ὑμῶν … καὶ νῦν τίνες ἐστὲ ὑμεῖς οἳ ἐπειράσατε τὸν θεὸν ἐν τῇ ἡμέρᾳ τῇ σήμερον, καὶ ἵστατε ὑπέρ τοῦ θεοῦ ἐν μέσῳ υἱῶν ἀνθρώπων",
+"gloss": "your word is not right ... and now who are you who have tested God this day and set yourselves above God among the sons of men",
+"claim": "Judith tells the rulers that their word and their oath to surrender unless the Lord helps within five days were not right, that by it they have tested God and set themselves in God's place among men, and that in examining the Lord Almighty they will never come to know anything.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia (Chabris and Charmis)",
+"evaluations": [
+{
+"evaluator": "Judith",
+"of": "the rulers of Bethulia",
+"ref": "Jdt.8.11",
+"note": "their word was not right; they tested God"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "rebuke speech",
+"criterion": "rhetorical question and second-person indictment"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"keyTerms": [
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "εὐθής",
+"gloss": "right"
+},
+{
+"lemma": "ἐξετάζω",
+"gloss": "examine"
+}
+]
+},
+{
+"id": "Jdt.8.14a",
+"ref": "Jdt.8.14",
+"end": "Jdt.8.14",
+"heb": "βάθος καρδίας ἀνθρώπου οὐχ εὑρήσετε … καὶ πῶς τὸν θεὸν ὃς ἐποίησεν τὰ πάντα ταῦτα ἐρευνήσετε … μὴ παροργίζετε Κύριον θεὸν ἡμῶν",
+"gloss": "you will not find the depth of a man's heart ... and how will you search out God, who made all these things ... do not provoke the Lord our God",
+"claim": "Judith argues that since they cannot fathom a human heart, they cannot search out God who made all things or comprehend his mind, and warns them not to provoke the Lord.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "argument a minori ad maius",
+"criterion": "πῶς rhetorical question after a premise"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"keyTerms": [
+{
+"lemma": "βάθος",
+"gloss": "depth"
+},
+{
+"lemma": "ἐρευνάω",
+"gloss": "search out"
+},
+{
+"lemma": "παροργίζω",
+"gloss": "provoke"
+}
+]
+},
+{
+"id": "Jdt.8.15a",
+"ref": "Jdt.8.15",
+"end": "Jdt.8.17",
+"heb": "αὐτὸς ἔχει τὴν ἐξουσίαν ἐν αἷς θέλει σκεπάσαι ἡμέραις … ὅτι οὐχ ὡς ἄνθρωπος ὁ θεὸς ἀπειληθῆναι οὐδʼ ὡς υἱὸς ἀνθρώπου διαιτηθῆναι … ἐπικαλεσώμεθα αὐτὸν εἰς βοήθειαν ἡμῶν",
+"gloss": "he has the authority to shelter on whatever days he wishes ... for God is not like a man to be threatened, nor like a son of man to be cajoled ... let us call on him for our help",
+"claim": "Judith states that God has authority to protect them on any days he chooses or to destroy them, that his counsels may not be bound by pledge since God is not like a man to be threatened or swayed, and that they should await his salvation and call on him, who will hear if it pleases him.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "exhortation",
+"criterion": "ὅτι reasoning followed by hortatory subjunctive"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐχ ὡς ἄνθρωπος ὁ θεὸς ἀπειληθῆναι",
+"gloss": "for God is not like a man to be threatened",
+"class": "causal",
+"who": "Judith"
+}
+],
+"links": [
+{
+"ref": "Num.23.19",
+"type": "formula",
+"note": "'God is not a man ... nor a son of man', Heb לֹא אִישׁ אֵל ... וּבֶן־אָדָם",
+"to": [
+"Num.23.18a"
+]
+}
+],
+"flag": {
+"reason": "'ἐνεχυράζετε' (take in pledge) is a rare figurative usage; the sense 'bind God's counsels by a pledge' is my reading."
+},
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ἀπειλέω",
+"gloss": "threaten"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Jdt.8.18a",
+"ref": "Jdt.8.18",
+"end": "Jdt.8.20",
+"heb": "οὐκ ἀνέστη ἐν ταῖς γενεαῖς ἡμῶν … οἳ προσκυνοῦσι θεοῖς χειροποιήτοις, καθάπερ ἐγένετο ἐν ταῖς πρότερον ἡμέραις … ἡμεῖς δὲ ἕτερον θεὸν οὐκ ἐπέγνωμεν πλὴν αὐτοῦ",
+"gloss": "there has not arisen in our generations ... any who worship gods made with hands, as happened in the former days ... but we have known no other god except him",
+"claim": "Judith states that in their generation no tribe, clan, district or city worships handmade gods as in former days, for which their fathers were given to the sword and plunder; they know no other god, and so hope he will not disregard them or their race.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical argument in speech",
+"criterion": "ὅτι clause with contrast of past and present"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὦν χάριν ἐδόθησαν εἰς ῥομφαίαν",
+"gloss": "on account of which they were given to the sword",
+"class": "causal",
+"who": "God (implied agent)"
+}
+],
+"links": [
+{
+"ref": "Jdt.5.18",
+"type": "callback",
+"note": "both speeches tie past disaster to departure from God: ἐξωλεθρεύθησαν / ἐδόθησαν εἰς ῥομφαίαν",
+"to": [
+"Jdt.5.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χειροποίητος",
+"gloss": "made with hands"
+},
+{
+"lemma": "ἐπιγινώσκω",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Jdt.8.21a",
+"ref": "Jdt.8.21",
+"end": "Jdt.8.23",
+"heb": "ἐν τῷ λημφθῆναι ἡμᾶς οὕτως καθήσεται πᾶσα ἡ Ἰουδαία, καὶ προνομευθήσεται τὰ ἅγια ἡμῶν, καὶ ζητήσει τὴν βεβήλωσιν αὐτῶν ἐκ τοῦ αἵματος ἡμῶν … εἰς ἀτιμίαν θήσει αὐτὴν Κύριος ὁ θεὸς ἡμῶν",
+"gloss": "when we are taken, so will all Judea be taken, and our sanctuary will be plundered, and he will require its profanation from our blood ... the Lord our God will turn it into dishonour",
+"claim": "Judith states that if Bethulia is taken all Judea will fall and the sanctuary be plundered, that God will require its profanation at their hands, bring the slaughter and captivity on their heads among the nations, and make their slavery a dishonour, not a favour.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "argument in speech",
+"criterion": "conditional consequences in future tense"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"ambiguity": "The subject of ζητήσει and ἐπιστρέψει is unstated; 8.23 names 'the Lord our God' as the one who will dishonour their slavery.",
+"flag": {
+"reason": "'καθήσεται' (will sit) is odd for Judea's fall and may be a textual or OCR fault; the sense 'be taken/laid low' is inferred."
+},
+"keyTerms": [
+{
+"lemma": "βεβήλωσις",
+"gloss": "profanation"
+},
+{
+"lemma": "ἀτιμία",
+"gloss": "dishonour"
+},
+{
+"lemma": "δουλεία",
+"gloss": "slavery"
+}
+]
+},
+{
+"id": "Jdt.8.24a",
+"ref": "Jdt.8.24",
+"end": "Jdt.8.25",
+"heb": "ἐπιδειξώμεθα τοῖς ἀδελφοῖς ἡμῶν, ὅτι ἐξ ἡμῶν κρέμαται ἡ ψυχὴ αὐτῶν … εὐχαριστήσωμεν Κυρίῳ τῷ θεῷ ἡμῶν, ὃς πειράζει ἡμᾶς καθὰ καὶ τοὺς πατέρας ἡμῶν",
+"gloss": "let us show our brothers that their life hangs on us ... let us give thanks to the Lord our God, who tests us as he did our fathers",
+"claim": "Judith urges the rulers to show their kinsmen that their lives, the sanctuary, house and altar depend on them, and beyond all this to give thanks to the Lord who tests them as he tested their fathers.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "hortatory subjunctives"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"ambiguity": "'παρὰ ταῦτα πάντα' may mean 'besides all this' or 'in spite of all this'.",
+"keyTerms": [
+{
+"lemma": "κρέμαμαι",
+"gloss": "hang"
+},
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+},
+{
+"lemma": "πειράζω",
+"gloss": "test"
+}
+]
+},
+{
+"id": "Jdt.8.26a",
+"ref": "Jdt.8.26",
+"end": "Jdt.8.27",
+"heb": "μνήσθητε ὅσα ἐποίησεν μετὰ Ἀβραάμ, καὶ ὅσα ἐπείρασεν τὸν Ἰσαάκ … ποιμαίνοντι τὰ πρόβατα Λαβὰν τοῦ ἀδελφοῦ τῆς μητρὸς αὐτοῦ … ἀλλ εἰς νουθέτησιν μαστιγοῖ Κύριος τοὺς ἐγγίζοντας αὐτῷ",
+"gloss": "remember what he did with Abraham, and how he tested Isaac ... as he shepherded the sheep of Laban his mother's brother ... but for admonition the Lord scourges those who draw near to him",
+"claim": "Judith tells them to remember God's dealings with Abraham, his testing of Isaac, and Jacob's service with Laban in Syrian Mesopotamia, and states that as God refined them to examine their hearts, so he has not punished us, but the Lord scourges those near him for admonition.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "the rulers of Bethulia",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical exhortation",
+"criterion": "imperative of remembrance with ὅτι explanation"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἐτασμὸν τῆς καρδίας αὐτῶν",
+"gloss": "for the examination of their heart",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "εἰς νουθέτησιν μαστιγοῖ Κύριος",
+"gloss": "for admonition the Lord scourges",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.22.1",
+"type": "back_reference",
+"note": "God tested (נִסָּה) Abraham; Judith names Isaac as tested",
+"to": [
+"Gen.22.1a"
+]
+},
+{
+"ref": "Gen.29.10",
+"type": "back_reference",
+"note": "'the sheep of Laban his mother's brother', Heb צֹאן לָבָן אֲחִי אִמּוֹ",
+"to": [
+"Gen.29.9a"
+]
+},
+{
+"ref": "Gen.28.2",
+"type": "back_reference",
+"note": "Paddan-aram, Gk Μεσοποταμία Συρίας",
+"to": [
+"Gen.27.46a"
+]
+}
+],
+"ambiguity": "The text says God 'tested Isaac', whereas Genesis has God test Abraham; who is tested in Gen 22 is presented differently.",
+"keyTerms": [
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "νουθέτησις",
+"gloss": "admonition"
+},
+{
+"lemma": "μαστιγόω",
+"gloss": "scourge"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jdt.8.26a -> Gen.28.2: Μεσοποταμία Συρίας"
+]
+},
+{
+"id": "Jdt.8.28a",
+"ref": "Jdt.8.28",
+"end": "Jdt.8.31",
+"heb": "Πάντα ὅσα εἶπας ἀγαθῇ καρδίᾳ ἐλάλησας … ἀπʼ ἀρχῆς ἡμερῶν σου ἔγνω πᾶς ὁ λαὸς τὴν σύνεσίν σου … δεήθητι περὶ ἡμῶν, ὅτι γυνὴ εὐσεβὴς εἶ, καὶ ἀποστελεῖ Κύριος τὸν ὑετὸν",
+"gloss": "All that you said you spoke with a good heart ... from the beginning of your days all the people have known your understanding ... pray for us, for you are a pious woman, and the Lord will send rain",
+"claim": "Ozias tells Judith that she spoke with a good heart and none can oppose her words, that her wisdom and understanding have long been known, but that the thirsting people compelled the rulers to the oath they cannot break; he asks her, as a devout woman, to pray for rain to fill their cisterns.",
+"speaker": {
+"type": "human",
+"name": "Ozias",
+"mediator": null
+},
+"addressee": "Judith",
+"evaluations": [
+{
+"evaluator": "Ozias",
+"of": "Judith",
+"ref": "Jdt.8.29",
+"note": "wise, understanding, good of heart"
+},
+{
+"evaluator": "Ozias",
+"of": "Judith",
+"ref": "Jdt.8.31",
+"note": "a pious woman (γυνὴ εὐσεβής)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "reply speech",
+"criterion": "praise followed by ἀλλά and imperative request"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι γυνὴ εὐσεβὴς εἶ",
+"gloss": "for you are a pious woman",
+"class": "causal",
+"who": "Ozias"
+}
+],
+"keyTerms": [
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "εὐσεβής",
+"gloss": "pious"
+},
+{
+"lemma": "ὑετός",
+"gloss": "rain"
+}
+]
+},
+{
+"id": "Jdt.8.32a",
+"ref": "Jdt.8.32",
+"end": "Jdt.8.34",
+"heb": "ποιήσω πρᾶγμα ὃ ἀφίξεται εἰς γενεὰς γενεῶν υἱοῖς τοῦ γένους ἡμῶν … ἐπισκέψεται Κύριος τὸν Ἰσραὴλ ἐν χειρί μου … οὐ γὰρ ἐρῶ ὑμῖν ἕως τοῦ τελεσθῆναι ἃ ἐγὼ ποιῶ",
+"gloss": "I will do a deed that will reach to generations of generations of the sons of our race ... the Lord will visit Israel by my hand ... for I will not tell you until what I am doing is accomplished",
+"claim": "Judith declares that she will do a deed remembered for generations, tells the rulers to stand at the gate that night while she goes out with her maid, states that before the deadline the Lord will visit Israel by her hand, and forbids them to inquire until it is done.",
+"speaker": {
+"type": "human",
+"name": "Judith",
+"mediator": null
+},
+"addressee": "Ozias and the rulers",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "speech of announcement",
+"criterion": "first-person futures with instructions"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"keyTerms": [
+{
+"lemma": "πρᾶγμα",
+"gloss": "deed"
+},
+{
+"lemma": "ἐπισκέπτομαι",
+"gloss": "visit"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Jdt.8.35a",
+"ref": "Jdt.8.35",
+"end": "Jdt.8.36",
+"heb": "Πορεύου εἰς εἰρήνην, καὶ Κύριος ὁ θεὸς ἔμπροσθέν σου εἰς ἐκδίκησιν τῶν ἐχθρῶν ἡμῶν",
+"gloss": "Go in peace, and the Lord God be before you for vengeance on our enemies",
+"claim": "Ozias and the rulers bless Judith, saying 'go in peace' and wishing the Lord God to go before her to take vengeance on their enemies; they then return to their posts.",
+"speaker": {
+"type": "human",
+"name": "Ozias and the rulers",
+"mediator": null
+},
+"addressee": "Judith",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "blessing formula",
+"criterion": "imperative with nominal wish clause"
+},
+"setting": "Judith in Bethulia during the siege, after Ozias' five-day oath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἐκδίκησιν τῶν ἐχθρῶν ἡμῶν",
+"gloss": "for vengeance on our enemies",
+"class": "purpose",
+"who": "the Lord (as wished by the rulers)"
+}
+],
+"links": [
+{
+"ref": "1Sam.1.17",
+"type": "formula",
+"note": "'go in peace', Heb לְכִי לְשָׁלוֹם",
+"to": [
+"1Sam.1.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+}
+]
+},
+{
+"id": "Jdt.9.1a",
+"ref": "Jdt.9.1",
+"end": "Jdt.9.1",
+"heb": "Ἰουδεὶθ δὲ ἔπεσεν ἐπὶ πρόσωπον, καὶ ἐπέθετο σποδὸν ἐπὶ τὴν κεφαλὴν αὐτῆς … ἦν ἄρτι προσφερόμενον ἐν Ἰερουσαλὴμ εἰς τὸν οἶκον τοῦ θεοῦ τὸ θυμίαμα τῆς ἑσπέρας ἐκείνης",
+"gloss": "Judith fell on her face and put ash on her head ... the incense of that evening was just being offered in Jerusalem at the house of God",
+"claim": "The narrator states that Judith fell prostrate, put ash on her head, uncovered her sackcloth, and at the very time the evening incense was being offered in the house of God in Jerusalem cried aloud to the Lord.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol-type kai + aorist narrative chain"
+},
+"setting": "Judith's prayer in Bethulia at the hour of the evening incense in Jerusalem.",
+"links": [
+{
+"ref": "Exod.30.8",
+"type": "callback",
+"note": "evening incense, Heb בֵּין הָעַרְבַּיִם יַקְטִירֶנָּה",
+"to": [
+"Exod.30.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θυμίαμα",
+"gloss": "incense"
+},
+{
+"lemma": "σποδός",
+"gloss": "ash"
+}
+]
+}
+]

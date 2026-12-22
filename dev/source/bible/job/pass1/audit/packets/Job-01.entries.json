@@ -1,0 +1,3679 @@
+[
+{
+"id": "Job.1.1a",
+"ref": "Job.1.1",
+"end": "Job.1.1",
+"heb": "אִישׁ הָיָה בְאֶרֶץ־עוּץ אִיּוֹב שְׁמוֹ וְהָיָה הָאִישׁ הַהוּא תָּם וְיָשָׁר וִירֵא אֱלֹהִים וְסָר מֵרָע",
+"gloss": "A man there was in the land of Uz, Job his name; and that man was blameless and upright, and fearing God and turning from evil",
+"claim": "The narrator states that a man named Job lived in the land of Uz and was blameless, upright, God-fearing and turning from evil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Job",
+"ref": "Job.1.1",
+"note": "blameless, upright, fearing God, turning from evil"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Prose frame: the land of Uz, before Job's affliction",
+"links": [
+{
+"ref": "Job.1.8",
+"type": "repetition",
+"note": "תָּם וְיָשָׁר יְרֵא אֱלֹהִים וְסָר מֵרָע repeated by YHWH",
+"to": [
+"Job.1.6a"
+]
+},
+{
+"ref": "Ezek.14.14",
+"type": "callback",
+"note": "names אִיּוֹב with Noah and Daniel as righteous",
+"to": [
+"Ezek.14.12a"
+]
+}
+],
+"metaCandidate": "Location of the land of Uz (Edom/Aram region)",
+"keyTerms": [
+{
+"lemma": "תָּם",
+"gloss": "blameless"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fearing"
+}
+]
+},
+{
+"id": "Job.1.2a",
+"ref": "Job.1.2",
+"end": "Job.1.3",
+"heb": "וַיִּוָּלְדוּ לוֹ שִׁבְעָה בָנִים וְשָׁלוֹשׁ בָּנוֹת … וַיְהִי הָאִישׁ הַהוּא גָּדוֹל מִכָּל־בְּנֵי־קֶדֶם",
+"gloss": "And there were born to him seven sons and three daughters … and that man was greater than all the sons of the east",
+"claim": "The narrator lists Job's seven sons and three daughters and his livestock (7000 sheep, 3000 camels, 500 yoke of oxen, 500 she-asses) and many servants, and states that he was the greatest of all the people of the east.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Prose frame: the land of Uz, before Job's affliction",
+"priority": {
+"kind": "ranking",
+"heb": "וַיְהִי הָאִישׁ הַהוּא גָּדוֹל מִכָּל־בְּנֵי־קֶדֶם",
+"note": "Comparative/superlative: Job is ranked greater than all the sons of the east (in possessions and household)."
+},
+"links": [
+{
+"ref": "Job.42.12",
+"type": "repetition",
+"note": "livestock numbers צֹאן, גְמַלִּים, צֶמֶד־בָּקָר, אֲתוֹנוֹת restated doubled",
+"to": [
+"Job.42.12a"
+]
+}
+],
+"metaCandidate": "'Sons of the east' (bene qedem) as a population east of Canaan",
+"keyTerms": [
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "גָּדוֹל",
+"gloss": "great"
+}
+]
+},
+{
+"id": "Job.1.4a",
+"ref": "Job.1.4",
+"end": "Job.1.5",
+"heb": "וַיְקַדְּשֵׁם … וְהֶעֱלָה עֹלוֹת מִסְפַּר כֻּלָּם כִּי אָמַר אִיּוֹב אוּלַי חָטְאוּ בָנַי וּבֵרֲכוּ אֱלֹהִים בִּלְבָבָם",
+"gloss": "and he consecrated them … and offered burnt offerings by the number of them all, for Job said, Perhaps my sons have sinned and blessed [=cursed] God in their heart",
+"claim": "The narrator states that Job's sons held feasts in turn with their sisters, and that after each cycle Job consecrated them and offered burnt offerings for each, because he reasoned they might have sinned and 'blessed' (cursed) God in their hearts; he did so continually.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Prose frame: the land of Uz, before Job's affliction",
+"divergence": "1.4 ketiv אחיתיהם / qere אַחְיוֹתֵיהֶם; בֵּרֲכוּ אֱלֹהִים is widely regarded as a euphemism for cursing God; unverified.",
+"ambiguity": "Whether Job's offering is an act of priestly mediation by a non-Israelite head of household is not stated.",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless (euphemism for curse)"
+}
+]
+},
+{
+"id": "Job.1.6a",
+"ref": "Job.1.6",
+"end": "Job.1.8",
+"heb": "וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים לְהִתְיַצֵּב עַל־יְהוָה וַיָּבוֹא גַם־הַשָּׂטָן … הֲשַׂמְתָּ לִבְּךָ עַל־עַבְדִּי אִיּוֹב כִּי אֵין כָּמֹהוּ בָּאָרֶץ",
+"gloss": "and the sons of God came to present themselves before YHWH, and the satan also came … Have you set your heart on my servant Job, that there is none like him on the earth",
+"claim": "The narrator reports that the sons of God presented themselves before YHWH and the satan came among them, reporting he had roamed the earth; YHWH calls Job 'my servant' and declares there is none like him on earth, blameless, upright, God-fearing and turning from evil.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the satan",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Job",
+"ref": "Job.1.8",
+"note": "my servant; none like him on earth; blameless, upright, fearing God, turning from evil"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol frame with direct speech"
+},
+"setting": "Prose frame: an assembly of the sons of God before YHWH, unseen by Job",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי אֵין כָּמֹהוּ בָּאָרֶץ",
+"note": "YHWH ranks Job as without equal on the earth in integrity and fear of God."
+},
+"links": [
+{
+"ref": "Job.1.1",
+"type": "repetition",
+"note": "תָּם וְיָשָׁר יְרֵא אֱלֹהִים וְסָר מֵרָע",
+"to": [
+"Job.1.1a"
+]
+},
+{
+"ref": "Job.2.1",
+"type": "repetition",
+"note": "וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים לְהִתְיַצֵּב עַל־יְהוָה",
+"to": [
+"Job.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּנֵי הָאֱלֹהִים",
+"gloss": "sons of God"
+},
+{
+"lemma": "שָׂטָן",
+"gloss": "adversary"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+}
+]
+},
+{
+"id": "Job.1.9a",
+"ref": "Job.1.9",
+"end": "Job.1.11",
+"heb": "הַחִנָּם יָרֵא אִיּוֹב אֱלֹהִים … וְאוּלָם שְׁלַח־נָא יָדְךָ וְגַע בְּכָל־אֲשֶׁר־לוֹ אִם־לֹא עַל־פָּנֶיךָ יְבָרֲכֶךָּ",
+"gloss": "Is it for nothing that Job fears God? … But stretch out your hand and touch all that is his; surely he will bless [=curse] you to your face",
+"claim": "The satan asserts that Job fears God because YHWH has hedged him about and blessed his work, and claims that if YHWH strikes all he has, Job will curse him to his face.",
+"speaker": {
+"type": "other_being",
+"name": "the satan",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "the satan",
+"of": "Job",
+"ref": "Job.1.9",
+"note": "questions that Job fears God for nothing"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech within narrative frame"
+},
+"setting": "Prose frame: an assembly of the sons of God before YHWH, unseen by Job",
+"divergence": "1.10 ketiv את / qere אַתָּה; 1.11 יְבָרֲכֶךָּ regarded as euphemism for cursing; unverified.",
+"keyTerms": [
+{
+"lemma": "חִנָּם",
+"gloss": "for nothing"
+},
+{
+"lemma": "שׂוּךְ",
+"gloss": "hedge"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless (euphemism for curse)"
+}
+]
+},
+{
+"id": "Job.1.12a",
+"ref": "Job.1.12",
+"end": "Job.1.12",
+"heb": "הִנֵּה כָל־אֲשֶׁר־לוֹ בְּיָדֶךָ רַק אֵלָיו אַל־תִּשְׁלַח יָדֶךָ",
+"gloss": "Behold, all that is his is in your hand; only against him do not stretch out your hand",
+"claim": "YHWH places all Job's possessions in the satan's power but forbids him to touch Job himself; the satan goes out from YHWH's presence.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the satan",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech within narrative frame"
+},
+"setting": "Prose frame: an assembly of the sons of God before YHWH, unseen by Job",
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "שָׁלַח",
+"gloss": "stretch out"
+}
+]
+},
+{
+"id": "Job.1.13a",
+"ref": "Job.1.13",
+"end": "Job.1.15",
+"heb": "וּמַלְאָךְ בָּא אֶל־אִיּוֹב … וַתִּפֹּל שְׁבָא וַתִּקָּחֵם וְאֶת־הַנְּעָרִים הִכּוּ לְפִי־חָרֶב וָאִמָּלְטָה רַק־אֲנִי לְבַדִּי לְהַגִּיד לָךְ",
+"gloss": "and a messenger came to Job … and Sheba fell and took them, and the servants they struck with the edge of the sword, and I alone escaped to tell you",
+"claim": "The narrator reports that, on a day the children feasted at the eldest brother's house, a messenger told Job that Sabeans took the oxen and asses and killed the servants, he alone escaping.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Land of Uz; a feast day at the eldest son's house",
+"metaCandidate": "Sabaean raiders (Sheba) in north Arabian trade routes",
+"keyTerms": [
+{
+"lemma": "שְׁבָא",
+"gloss": "Sheba"
+},
+{
+"lemma": "מָלַט",
+"gloss": "escape"
+}
+]
+},
+{
+"id": "Job.1.16a",
+"ref": "Job.1.16",
+"end": "Job.1.17",
+"heb": "אֵשׁ אֱלֹהִים נָפְלָה מִן־הַשָּׁמַיִם … כַּשְׂדִּים שָׂמוּ שְׁלֹשָׁה רָאשִׁים וַיִּפְשְׁטוּ עַל־הַגְּמַלִּים",
+"gloss": "Fire of God fell from the heavens … Chaldeans set three bands and raided the camels",
+"claim": "Successive messengers report to Job that 'fire of God' fell from heaven and consumed the sheep and servants, and that Chaldeans in three bands took the camels and killed the servants.",
+"speaker": {
+"type": "human",
+"name": "messenger",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with reported speech",
+"criterion": "messengers' direct speech with refrain וָאִמָּלְטָה"
+},
+"setting": "Land of Uz, same day",
+"metaCandidate": "Chaldean raiding bands (Kaldu) as nomadic raiders",
+"ambiguity": "Whether 'fire of God' denotes lightning or is the messenger's interpretation is left open.",
+"keyTerms": [
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "כַּשְׂדִּים",
+"gloss": "Chaldeans"
+}
+]
+},
+{
+"id": "Job.1.18a",
+"ref": "Job.1.18",
+"end": "Job.1.19",
+"heb": "וְהִנֵּה רוּחַ גְּדוֹלָה בָּאָה מֵעֵבֶר הַמִּדְבָּר וַיִּגַּע בְּאַרְבַּע פִּנּוֹת הַבַּיִת וַיִּפֹּל עַל־הַנְּעָרִים וַיָּמוּתוּ",
+"gloss": "and behold, a great wind came from across the wilderness and struck the four corners of the house, and it fell on the young people and they died",
+"claim": "A fourth messenger reports that while Job's children feasted, a great wind from the wilderness struck the house and it fell on them and they died.",
+"speaker": {
+"type": "human",
+"name": "messenger",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with reported speech",
+"criterion": "messenger's direct speech"
+},
+"setting": "Land of Uz, same day",
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "נַעַר",
+"gloss": "young one"
+}
+]
+},
+{
+"id": "Job.1.20a",
+"ref": "Job.1.20",
+"end": "Job.1.21",
+"heb": "עָרֹם יצתי מִבֶּטֶן אִמִּי וְעָרֹם אָשׁוּב שָׁמָה יְהוָה נָתַן וַיהוָה לָקָח יְהִי שֵׁם יְהוָה מְבֹרָךְ",
+"gloss": "Naked I came out of my mother's womb and naked I shall return there; YHWH gave and YHWH took; may the name of YHWH be blessed",
+"claim": "Job tears his robe, shaves his head, falls to the ground and bows, declaring that he came naked and will return naked, that YHWH gave and YHWH took, and blessing YHWH's name.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "YHWH / those present",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "mourning acts in wayyiqtol followed by poetic saying"
+},
+"setting": "Land of Uz, after the four reports",
+"links": [
+{
+"ref": "Eccl.5.14",
+"type": "repetition",
+"note": "יָצָא מִבֶּטֶן אִמּוֹ עָרוֹם יָשׁוּב",
+"to": [
+"Eccl.5.12a"
+]
+}
+],
+"divergence": "1.21 ketiv יצתי / qere יָצָאתִי",
+"keyTerms": [
+{
+"lemma": "עָרֹם",
+"gloss": "naked"
+},
+{
+"lemma": "נָתַן",
+"gloss": "give"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+}
+]
+},
+{
+"id": "Job.1.22a",
+"ref": "Job.1.22",
+"end": "Job.1.22",
+"heb": "בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב וְלֹא־נָתַן תִּפְלָה לֵאלֹהִים",
+"gloss": "In all this Job did not sin nor ascribe wrong to God",
+"claim": "The narrator states that in all this Job did not sin nor charge God with wrong.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Job",
+"ref": "Job.1.22",
+"note": "did not sin nor charge God with wrong"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrator's verdict",
+"criterion": "summary statement closing episode"
+},
+"setting": "Prose frame: the land of Uz, before Job's affliction",
+"links": [
+{
+"ref": "Job.2.10",
+"type": "repetition",
+"note": "בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב",
+"to": [
+"Job.2.9a"
+]
+}
+],
+"flag": {
+"reason": "תִּפְלָה rare; sense 'unseemliness/folly' attributed to God is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "תִּפְלָה",
+"gloss": "unseemliness"
+}
+]
+},
+{
+"id": "Job.2.1a",
+"ref": "Job.2.1",
+"end": "Job.2.3",
+"heb": "וְעֹדֶנּוּ מַחֲזִיק בְּתֻמָּתוֹ וַתְּסִיתֵנִי בוֹ לְבַלְּעוֹ חִנָּם",
+"gloss": "and he still holds fast his integrity, and you incited me against him to swallow him up for nothing",
+"claim": "At a second assembly YHWH repeats his commendation of Job and states that Job still holds his integrity, although the satan incited YHWH against him to ruin him without cause.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the satan",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Job",
+"ref": "Job.2.3",
+"note": "my servant, none like him, still holding fast his integrity"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech within narrative frame"
+},
+"setting": "Prose frame: an assembly of the sons of God before YHWH, unseen by Job",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי אֵין כָּמֹהוּ בָּאָרֶץ",
+"note": "YHWH again ranks Job as without equal on the earth."
+},
+"links": [
+{
+"ref": "Job.1.8",
+"type": "repetition",
+"note": "הֲשַׂמְתָּ לִבְּךָ ... כִּי אֵין כָּמֹהוּ בָּאָרֶץ",
+"to": [
+"Job.1.6a"
+]
+},
+{
+"ref": "Job.1.9",
+"type": "callback",
+"note": "חִנָּם answers the satan's הַחִנָּם",
+"to": [
+"Job.1.9a"
+]
+}
+],
+"ambiguity": "YHWH's statement that he was incited 'for nothing' states the satan's role; whether YHWH concedes the harm was without cause or that Job's piety was not for gain is left open.",
+"keyTerms": [
+{
+"lemma": "תֻּמָּה",
+"gloss": "integrity"
+},
+{
+"lemma": "סוּת",
+"gloss": "incite"
+},
+{
+"lemma": "חִנָּם",
+"gloss": "for nothing"
+}
+]
+},
+{
+"id": "Job.2.4a",
+"ref": "Job.2.4",
+"end": "Job.2.6",
+"heb": "עוֹר בְּעַד־עוֹר וְכֹל אֲשֶׁר לָאִישׁ יִתֵּן בְּעַד נַפְשׁוֹ … הִנּוֹ בְיָדֶךָ אַךְ אֶת־נַפְשׁוֹ שְׁמֹר",
+"gloss": "Skin for skin, and all that a man has he will give for his life … Behold, he is in your hand; only preserve his life",
+"claim": "The satan asserts that a man will give everything for his life and that if YHWH touches Job's bone and flesh he will curse him; YHWH gives Job into his hand but orders him to spare his life.",
+"speaker": {
+"type": "other_being",
+"name": "the satan",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech within narrative frame"
+},
+"setting": "Prose frame: an assembly of the sons of God before YHWH, unseen by Job",
+"priority": {
+"kind": "ranking",
+"heb": "וְכֹל אֲשֶׁר לָאִישׁ יִתֵּן בְּעַד נַפְשׁוֹ",
+"note": "The satan claims a man values his own life above all he possesses."
+},
+"links": [
+{
+"ref": "Job.1.11",
+"type": "repetition",
+"note": "שְׁלַח־נָא יָדְךָ וְגַע ... אִם־לֹא ... פָּנֶיךָ יְבָרֲכֶךָּ",
+"to": [
+"Job.1.9a"
+]
+},
+{
+"ref": "Job.1.12",
+"type": "repetition",
+"note": "בְּיָדֶךָ … limitation clause",
+"to": [
+"Job.1.12a"
+]
+}
+],
+"flag": {
+"reason": "עוֹר בְּעַד־עוֹר is proverbial and its exact sense is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "עוֹר",
+"gloss": "skin"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "preserve"
+}
+]
+},
+{
+"id": "Job.2.7a",
+"ref": "Job.2.7",
+"end": "Job.2.8",
+"heb": "וַיַּךְ אֶת־אִיּוֹב בִּשְׁחִין רָע מִכַּף רַגְלוֹ עד קָדְקֳדוֹ",
+"gloss": "and he struck Job with evil boils from the sole of his foot to his crown",
+"claim": "The narrator states that the satan went out and struck Job with severe boils from sole to crown, and Job took a potsherd to scrape himself and sat among the ashes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Land of Uz, after the second assembly",
+"links": [
+{
+"ref": "Deut.28.35",
+"type": "repetition",
+"note": "בִּשְׁחִין רָע ... מִכַּף רַגְלְךָ וְעַד קָדְקֳדֶךָ",
+"to": [
+"Deut.28.35a"
+]
+}
+],
+"divergence": "2.7 ketiv עד / qere וְעַד",
+"keyTerms": [
+{
+"lemma": "שְׁחִין",
+"gloss": "boil"
+},
+{
+"lemma": "אֵפֶר",
+"gloss": "ash"
+}
+]
+},
+{
+"id": "Job.2.9a",
+"ref": "Job.2.9",
+"end": "Job.2.10",
+"heb": "עֹדְךָ מַחֲזִיק בְּתֻמָּתֶךָ בָּרֵךְ אֱלֹהִים וָמֻת … גַּם אֶת־הַטּוֹב נְקַבֵּל מֵאֵת הָאֱלֹהִים וְאֶת־הָרָע לֹא נְקַבֵּל בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב בִּשְׂפָתָיו",
+"gloss": "Do you still hold fast your integrity? Bless [=curse] God and die … Shall we receive the good from God and not receive the evil? In all this Job did not sin with his lips",
+"claim": "Job's wife urges him to curse God and die; Job says she speaks as one of the foolish women and asks whether they should receive good from God and not evil; the narrator states Job did not sin with his lips.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "Job's wife",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "Job's wife",
+"ref": "Job.2.10",
+"note": "speaks like one of the foolish women"
+},
+{
+"evaluator": "narrator",
+"of": "Job",
+"ref": "Job.2.10",
+"note": "did not sin with his lips"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue with narrator's verdict",
+"criterion": "direct speech exchange closed by summary"
+},
+"setting": "Job among the ashes",
+"links": [
+{
+"ref": "Job.2.3",
+"type": "repetition",
+"note": "מַחֲזִיק בְּתֻמָּת־",
+"to": [
+"Job.2.1a"
+]
+},
+{
+"ref": "Job.1.22",
+"type": "repetition",
+"note": "בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב",
+"to": [
+"Job.1.22a"
+]
+}
+],
+"divergence": "LXX greatly expands the wife's speech in 2.9; unverified.",
+"keyTerms": [
+{
+"lemma": "תֻּמָּה",
+"gloss": "integrity"
+},
+{
+"lemma": "נָבָל",
+"gloss": "fool"
+},
+{
+"lemma": "קִבֵּל",
+"gloss": "receive"
+}
+]
+},
+{
+"id": "Job.2.11a",
+"ref": "Job.2.11",
+"end": "Job.2.13",
+"heb": "וַיִּשְׁמְעוּ שְׁלֹשֶׁת רֵעֵי אִיּוֹב … אֱלִיפַז הַתֵּימָנִי וּבִלְדַּד הַשּׁוּחִי וְצוֹפַר הַנַּעֲמָתִי … וַיֵּשְׁבוּ אִתּוֹ לָאָרֶץ שִׁבְעַת יָמִים וְשִׁבְעַת לֵילוֹת וְאֵין־דֹּבֵר אֵלָיו דָּבָר",
+"gloss": "And Job's three friends heard … Eliphaz the Temanite and Bildad the Shuhite and Zophar the Naamathite … and they sat with him on the ground seven days and seven nights and none spoke a word to him",
+"claim": "The narrator states that Job's three friends, Eliphaz the Temanite, Bildad the Shuhite and Zophar the Naamathite, came by agreement to console him, did not recognize him, wept, tore their robes, threw dust, and sat silent with him seven days and nights because his pain was very great.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with narrator's description"
+},
+"setting": "Job among the ashes in Uz",
+"metaCandidate": "Teman (Edom), Shuah and Naamah as regional names",
+"keyTerms": [
+{
+"lemma": "רֵעַ",
+"gloss": "friend"
+},
+{
+"lemma": "נוּד",
+"gloss": "console"
+},
+{
+"lemma": "נָחַם",
+"gloss": "comfort"
+}
+]
+},
+{
+"id": "Job.3.1a",
+"ref": "Job.3.1",
+"end": "Job.3.2",
+"heb": "אַחֲרֵי־כֵן פָּתַח אִיּוֹב אֶת־פִּיהוּ וַיְקַלֵּל אֶת־יוֹמוֹ",
+"gloss": "After this Job opened his mouth and cursed his day",
+"claim": "The narrator states that after the seven days Job opened his mouth and cursed his day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the reader",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "speech introduction",
+"criterion": "prose transition to poetic speech"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "קָלַל",
+"gloss": "curse"
+},
+{
+"lemma": "יוֹם",
+"gloss": "day"
+}
+]
+},
+{
+"id": "Job.3.3a",
+"ref": "Job.3.3",
+"end": "Job.3.7",
+"heb": "יֹאבַד יוֹם אִוָּלֶד בּוֹ וְהַלַּיְלָה אָמַר הֹרָה גָבֶר הַיּוֹם הַהוּא יְהִי חֹשֶׁךְ",
+"gloss": "Let the day perish in which I was born, and the night that said, A man is conceived; that day, let it be darkness",
+"claim": "Job curses the day of his birth and the night of his conception, wishing that God above not seek that day, that darkness and deep shadow claim it, and that the night be barren and excluded from the days of the year.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament (curse)",
+"criterion": "jussive curses in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Jer.20.14",
+"type": "repetition",
+"note": "cursing הַיּוֹם אֲשֶׁר יֻלַּדְתִּי בּוֹ",
+"to": [
+"Jer.20.14a"
+]
+},
+{
+"ref": "Gen.1.3",
+"type": "callback",
+"note": "יְהִי אוֹר reversed as יְהִי חֹשֶׁךְ",
+"to": [
+"Gen.1.3a"
+]
+}
+],
+"flag": {
+"reason": "3.5 כִּמְרִירֵי יוֹם rare (eclipses? bitterness of day)"
+},
+"keyTerms": [
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+},
+{
+"lemma": "חֹשֶׁךְ",
+"gloss": "darkness"
+},
+{
+"lemma": "צַלְמָוֶת",
+"gloss": "deep shadow"
+}
+]
+},
+{
+"id": "Job.3.8a",
+"ref": "Job.3.8",
+"end": "Job.3.10",
+"heb": "יִקְּבֻהוּ אֹרְרֵי־יוֹם הָעֲתִידִים עֹרֵר לִוְיָתָן … כִּי לֹא סָגַר דַּלְתֵי בִטְנִי וַיַּסְתֵּר עָמָל מֵעֵינָי",
+"gloss": "Let those who curse the day curse it, those ready to rouse Leviathan … because it did not shut the doors of my womb nor hide trouble from my eyes",
+"claim": "Job calls on those who curse the day and are skilled to rouse Leviathan to curse that night, wishing its stars darkened and dawn withheld, because it did not close the womb and hide trouble from him.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "lament (curse)",
+"criterion": "jussive curses with causal כִּי clause"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.40.25",
+"type": "callback",
+"note": "rare name לִוְיָתָן",
+"to": [
+"Job.40.25a"
+]
+}
+],
+"flag": {
+"reason": "3.8 יוֹם may be read יָם 'sea' in parallel with Leviathan"
+},
+"keyTerms": [
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "לִוְיָתָן",
+"gloss": "Leviathan"
+},
+{
+"lemma": "עָמָל",
+"gloss": "trouble"
+}
+]
+},
+{
+"id": "Job.3.11a",
+"ref": "Job.3.11",
+"end": "Job.3.16",
+"heb": "לָמָּה לֹּא מֵרֶחֶם אָמוּת מִבֶּטֶן יָצָאתִי וְאֶגְוָע … כִּי־עַתָּה שָׁכַבְתִּי וְאֶשְׁקוֹט … עִם־מְלָכִים וְיֹעֲצֵי אָרֶץ",
+"gloss": "Why did I not die from the womb, come forth from the belly and expire? … for now I would have lain down and been quiet … with kings and counsellors of the earth",
+"claim": "Job asks why he did not die at birth or why he was received and nursed, saying he would now lie at rest with kings, counsellors and princes who built ruins and filled houses with silver, or be like a hidden stillborn that never saw light.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "rhetorical questions and parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"flag": {
+"reason": "3.14 חֳרָבוֹת 'ruins' (or 'pyramids') uncertain"
+},
+"keyTerms": [
+{
+"lemma": "גָּוַע",
+"gloss": "expire"
+},
+{
+"lemma": "שָׁקַט",
+"gloss": "be quiet"
+},
+{
+"lemma": "נֵפֶל",
+"gloss": "stillborn"
+}
+]
+},
+{
+"id": "Job.3.17a",
+"ref": "Job.3.17",
+"end": "Job.3.19",
+"heb": "שָׁם רְשָׁעִים חָדְלוּ רֹגֶז וְשָׁם יָנוּחוּ יְגִיעֵי כֹחַ … קָטֹן וְגָדוֹל שָׁם הוּא וְעֶבֶד חָפְשִׁי מֵאֲדֹנָיו",
+"gloss": "There the wicked cease from raging, and there the weary of strength rest … small and great are there, and the slave is free from his master",
+"claim": "Job declares that in death the wicked cease troubling, the weary rest, prisoners are at ease and hear no taskmaster, small and great are together, and the slave is free from his master.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "lament",
+"criterion": "descriptive parallel cola with anaphoric שָׁם"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"ambiguity": "קָטֹן וְגָדוֹל is a merism (all people), not a ranking.",
+"keyTerms": [
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+},
+{
+"lemma": "אָסִיר",
+"gloss": "prisoner"
+},
+{
+"lemma": "חָפְשִׁי",
+"gloss": "free"
+}
+]
+},
+{
+"id": "Job.3.20a",
+"ref": "Job.3.20",
+"end": "Job.3.23",
+"heb": "לָמָּה יִתֵּן לְעָמֵל אוֹר וְחַיִּים לְמָרֵי נָפֶשׁ … לְגֶבֶר אֲשֶׁר־דַּרְכּוֹ נִסְתָּרָה וַיָּסֶךְ אֱלוֹהַּ בַּעֲדוֹ",
+"gloss": "Why does he give light to the toiling and life to the bitter of soul … to a man whose way is hidden and whom God has hedged in",
+"claim": "Job asks why God gives light and life to the miserable who long for death and rejoice to find a grave, to a man whose way is hidden and whom God has hedged in.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "rhetorical question with participial description"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.1.10",
+"type": "callback",
+"note": "סוּךְ/שׂוּךְ בַּעַד hedge: the satan said God hedged Job for protection",
+"to": [
+"Job.1.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַר נֶפֶשׁ",
+"gloss": "bitter of soul"
+},
+{
+"lemma": "סָכַךְ",
+"gloss": "hedge in"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Job.3.20a -> Job.1.10: סוּךְ"
+]
+},
+{
+"id": "Job.3.24a",
+"ref": "Job.3.24",
+"end": "Job.3.26",
+"heb": "כִּי פַחַד פָּחַדְתִּי וַיֶּאֱתָיֵנִי … לֹא שָׁלַוְתִּי וְלֹא שָׁקַטְתִּי וְלֹא־נָחְתִּי וַיָּבֹא רֹגֶז",
+"gloss": "For the thing I feared has come upon me … I am not at ease, nor quiet, nor at rest, and turmoil comes",
+"claim": "Job states that sighing comes as his bread, his groans pour out like water, what he dreaded has come upon him, and he has no ease, quiet or rest.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "none (soliloquy)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "first-person parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "פַּחַד",
+"gloss": "dread"
+},
+{
+"lemma": "רֹגֶז",
+"gloss": "turmoil"
+}
+]
+},
+{
+"id": "Job.4.1a",
+"ref": "Job.4.1",
+"end": "Job.4.6",
+"heb": "הִנֵּה יִסַּרְתָּ רַבִּים וְיָדַיִם רָפוֹת תְּחַזֵּק … הֲלֹא יִרְאָתְךָ כִּסְלָתֶךָ תִּקְוָתְךָ וְתֹם דְּרָכֶיךָ",
+"gloss": "Behold, you have instructed many and strengthened weak hands … Is not your fear your confidence, your hope the integrity of your ways?",
+"claim": "Eliphaz reminds Job that he has instructed and upheld many, but now that trouble touches him he is dismayed, and asks whether his fear of God and integrity are not his confidence and hope.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"evaluations": [
+{
+"evaluator": "Eliphaz",
+"of": "Job",
+"ref": "Job.4.3",
+"note": "one who instructed many and upheld the stumbling; now dismayed"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "יָסַר",
+"gloss": "instruct"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "תֹּם",
+"gloss": "integrity"
+}
+]
+},
+{
+"id": "Job.4.7a",
+"ref": "Job.4.7",
+"end": "Job.4.11",
+"heb": "זְכָר־נָא מִי הוּא נָקִי אָבָד וְאֵיפֹה יְשָׁרִים נִכְחָדוּ … מִנִּשְׁמַת אֱלוֹהַ יֹאבֵדוּ",
+"gloss": "Remember: who that was innocent ever perished, and where were the upright cut off? … by the breath of God they perish",
+"claim": "Eliphaz asserts that the innocent do not perish, that from what he has seen those who plough iniquity and sow trouble reap it and perish by the breath of God's anger, as even strong lions are broken and scattered.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "נָקִי",
+"gloss": "innocent"
+},
+{
+"lemma": "אָוֶן",
+"gloss": "iniquity"
+},
+{
+"lemma": "נְשָׁמָה",
+"gloss": "breath"
+}
+]
+},
+{
+"id": "Job.4.12a",
+"ref": "Job.4.12",
+"end": "Job.4.16",
+"heb": "וְאֵלַי דָּבָר יְגֻנָּב וַתִּקַּח אָזְנִי שֵׁמֶץ מֶנְהוּ בִּשְׂעִפִּים מֵחֶזְיֹנוֹת לָיְלָה … וְרוּחַ עַל־פָּנַי יַחֲלֹף … דְּמָמָה וָקוֹל אֶשְׁמָע",
+"gloss": "And to me a word came stealthily, and my ear took a whisper of it, in disquieting thoughts from visions of the night … and a spirit passed over my face … a silence, and a voice I heard",
+"claim": "Eliphaz reports that a word came to him secretly in night visions: dread seized him, a spirit (or wind) passed before his face, a form he could not discern stood before his eyes, and he heard a still voice.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"the_text",
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person account of nocturnal revelation"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"ambiguity": "The source of the 'word' and the identity of the רוּחַ and the form are not stated.",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "חִזָּיוֹן",
+"gloss": "vision"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit/wind"
+},
+{
+"lemma": "דְּמָמָה",
+"gloss": "silence"
+}
+]
+},
+{
+"id": "Job.4.17a",
+"ref": "Job.4.17",
+"end": "Job.4.21",
+"heb": "הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק אִם מֵעֹשֵׂהוּ יִטְהַר־גָּבֶר הֵן בַּעֲבָדָיו לֹא יַאֲמִין וּבְמַלְאָכָיו יָשִׂים תָּהֳלָה אַף שֹׁכְנֵי בָתֵּי־חֹמֶר",
+"gloss": "Shall a mortal be more righteous than God, or a man purer than his Maker? Behold, in his servants he puts no trust, and his messengers he charges with error; how much more those dwelling in houses of clay",
+"claim": "Eliphaz reports the voice as asking whether a mortal can be righteous over against God or pure before his Maker, since God does not trust his servants and charges his messengers with error, much less humans of clay who are crushed and perish without understanding.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "vision report (oracle content)",
+"criterion": "quoted speech of the voice with a fortiori"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק אִם מֵעֹשֵׂהוּ יִטְהַר־גָּבֶר … אַף שֹׁכְנֵי בָתֵּי־חֹמֶר",
+"note": "Comparative with מִן: a mortal cannot be more righteous or pure than God his Maker; a fortiori (אַף) humans of clay rank below the messengers whom God does not trust."
+},
+"links": [
+{
+"ref": "Job.15.14",
+"type": "repetition",
+"note": "מָה־אֱנוֹשׁ ... וְכִי־יִצְדַּק",
+"to": [
+"Job.15.14a"
+]
+},
+{
+"ref": "Job.25.4",
+"type": "repetition",
+"note": "וּמַה־יִּצְדַּק אֱנוֹשׁ עִם־אֵל",
+"to": [
+"Job.25.1a"
+]
+}
+],
+"ambiguity": "Whether מֵאֱלוֹהַ means 'more than God' or 'before/in the sight of God' is open; also whether 4.18-21 continue the voice or are Eliphaz's comment.",
+"flag": {
+"reason": "4.17 מִן comparative vs. 'before'; 4.18 תָּהֳלָה rare (error)"
+},
+"keyTerms": [
+{
+"lemma": "צָדַק",
+"gloss": "be righteous"
+},
+{
+"lemma": "טָהֵר",
+"gloss": "be pure"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "חֹמֶר",
+"gloss": "clay"
+}
+]
+},
+{
+"id": "Job.5.1a",
+"ref": "Job.5.1",
+"end": "Job.5.7",
+"heb": "קְרָא־נָא הֲיֵשׁ עוֹנֶךָּ … כִּי־לֶאֱוִיל יַהֲרָג־כָּעַשׂ … כִּי־אָדָם לְעָמָל יוּלָּד וּבְנֵי־רֶשֶׁף יַגְבִּיהוּ עוּף",
+"gloss": "Call now, is there any who will answer you? … for vexation kills the fool … for man is born to trouble as the sons of Resheph fly high",
+"claim": "Eliphaz challenges Job to call on any of the holy ones, asserts that vexation kills the fool, recounts seeing a rooted fool suddenly cursed and his children crushed, and states that trouble does not sprout from the ground but man is born to trouble.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"ambiguity": "Who the 'holy ones' are is not stated.",
+"flag": {
+"reason": "5.5 obscure (מִצִּנִּים, צַמִּים); 5.7 בְּנֵי־רֶשֶׁף sparks or Resheph"
+},
+"keyTerms": [
+{
+"lemma": "קְדֹשִׁים",
+"gloss": "holy ones"
+},
+{
+"lemma": "אֱוִיל",
+"gloss": "fool"
+},
+{
+"lemma": "עָמָל",
+"gloss": "trouble"
+},
+{
+"lemma": "רֶשֶׁף",
+"gloss": "Resheph/flame"
+}
+]
+},
+{
+"id": "Job.5.8a",
+"ref": "Job.5.8",
+"end": "Job.5.11",
+"heb": "אוּלָם אֲנִי אֶדְרֹשׁ אֶל־אֵל … עֹשֶׂה גְדֹלוֹת וְאֵין חֵקֶר … לָשׂוּם שְׁפָלִים לְמָרוֹם",
+"gloss": "But as for me, I would seek God … who does great things without searching out … to set the lowly on high",
+"claim": "Eliphaz says he would seek God and commit his cause to him, who does unsearchable and countless wonders, gives rain on the earth and sends water on the fields, setting the lowly on high and lifting mourners to safety.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.9.10",
+"type": "repetition",
+"note": "עֹשֶׂה גְדֹלוֹת עַד־אֵין חֵקֶר וְנִפְלָאוֹת עַד־אֵין מִסְפָּר",
+"to": [
+"Job.9.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּרַשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "שָׁפָל",
+"gloss": "lowly"
+}
+]
+},
+{
+"id": "Job.5.12a",
+"ref": "Job.5.12",
+"end": "Job.5.16",
+"heb": "מֵפֵר מַחְשְׁבוֹת עֲרוּמִים … לֹכֵד חֲכָמִים בְּעָרְמָם … וַתְּהִי לַדַּל תִּקְוָה וְעֹלָתָה קָפְצָה פִּיהָ",
+"gloss": "Who frustrates the plans of the crafty … who catches the wise in their craftiness … so the poor have hope, and injustice shuts her mouth",
+"claim": "Eliphaz declares that God frustrates the schemes of the crafty, catches the wise in their cunning so they grope at noon as in the night, and saves the needy from the sword of their mouth and the hand of the strong, so that the poor have hope and injustice is silenced.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "1Cor.3.19",
+"type": "quotation",
+"note": "Paul writes γέγραπται γάρ· ὁ δρασσόμενος τοὺς σοφοὺς ἐν τῇ πανουργίᾳ αὐτῶν, of לֹכֵד חֲכָמִים בְּעָרְמָם",
+"to": [
+"1Cor.3.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָרְמָה",
+"gloss": "craftiness"
+},
+{
+"lemma": "חָכָם",
+"gloss": "wise"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "דַּל",
+"gloss": "poor"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Job.5.12a -> 1Cor.3.19: לֹכֵד חֲכָמִים בְּעָרְמָם"
+]
+},
+{
+"id": "Job.5.17a",
+"ref": "Job.5.17",
+"end": "Job.5.18",
+"heb": "הִנֵּה אַשְׁרֵי אֱנוֹשׁ יוֹכִחֶנּוּ אֱלוֹהַּ וּמוּסַר שַׁדַּי אַל־תִּמְאָס כִּי הוּא יַכְאִיב וְיֶחְבָּשׁ",
+"gloss": "Behold, happy the mortal whom God reproves; so do not reject the discipline of Shaddai, for he wounds and binds up",
+"claim": "Eliphaz declares happy the man whom God reproves, urges Job not to reject Shaddai's discipline, and states that God wounds and binds up, strikes and his hands heal.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Prov.3.11",
+"type": "repetition",
+"note": "מוּסַר ... אַל־תִּמְאָס",
+"to": [
+"Prov.3.11a"
+]
+},
+{
+"ref": "Hos.6.1",
+"type": "repetition",
+"note": "יַךְ וְיַחְבְּשֵׁנוּ",
+"to": [
+"Hos.6.1a"
+]
+},
+{
+"ref": "Deut.32.39",
+"type": "repetition",
+"note": "מָחַצְתִּי וַאֲנִי אֶרְפָּא",
+"to": [
+"Deut.32.39a"
+]
+}
+],
+"divergence": "5.18 ketiv וידו / qere וְיָדָיו",
+"keyTerms": [
+{
+"lemma": "אַשְׁרֵי",
+"gloss": "happy"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "יָכַח",
+"gloss": "reprove"
+},
+{
+"lemma": "שַׁדַּי",
+"gloss": "Shaddai"
+}
+]
+},
+{
+"id": "Job.5.19a",
+"ref": "Job.5.19",
+"end": "Job.5.26",
+"heb": "בְּשֵׁשׁ צָרוֹת יַצִּילֶךָּ וּבְשֶׁבַע לֹא־יִגַּע בְּךָ רָע … כִּי עִם־אַבְנֵי הַשָּׂדֶה בְרִיתֶךָ … תָּבוֹא בְכֶלַח אֱלֵי־קָבֶר",
+"gloss": "In six troubles he will deliver you, and in seven no evil will touch you … for you will have a covenant with the stones of the field … you will come to the grave in full vigour",
+"claim": "Eliphaz promises that God will deliver Job from repeated troubles, ransom him from death in famine and from the sword in war, hide him from the tongue, give him a covenant with the stones and peace with wild beasts, a secure tent, many offspring, and death in ripe age like a sheaf in its season.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "graded numerical saying and promise",
+"criterion": "x / x+1 numerical pattern (six ... seven) in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Prov.6.16",
+"type": "formula",
+"note": "numerical pattern שֵׁשׁ … וְשֶׁבַע",
+"to": [
+"Prov.6.16a"
+]
+},
+{
+"ref": "Job.1.11",
+"type": "callback",
+"note": "לֹא־יִגַּע בְּךָ רָע echoes the satan's וְגַע",
+"to": [
+"Job.1.9a"
+]
+}
+],
+"ambiguity": "'Six ... seven' is a graded numerical idiom for totality, not a ranking.",
+"keyTerms": [
+{
+"lemma": "צָרָה",
+"gloss": "trouble"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "כֶּלַח",
+"gloss": "full vigour"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Job.5.19a -> Job.1.11: לֹא־יִגַּע בְּךָ רָע"
+]
+},
+{
+"id": "Job.5.27a",
+"ref": "Job.5.27",
+"end": "Job.5.27",
+"heb": "הִנֵּה־זֹאת חֲקַרְנוּהָ כֶּן־הִיא שְׁמָעֶנָּה וְאַתָּה דַע־לָךְ",
+"gloss": "Behold this: we have searched it out; so it is. Hear it, and know it for yourself",
+"claim": "Eliphaz states that he and his companions have investigated this teaching, that it is true, and tells Job to hear it and know it for himself.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "concluding attestation",
+"criterion": "first-person plural attestation formula closing the speech"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.8.8",
+"type": "callback",
+"note": "appeal to searched-out (חֵקֶר) tradition",
+"to": [
+"Job.8.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָקַר",
+"gloss": "search out"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "Job.6.1a",
+"ref": "Job.6.1",
+"end": "Job.6.7",
+"heb": "לוּ שָׁקוֹל יִשָּׁקֵל כַּעְשִׂי … כִּי־עַתָּה מֵחוֹל יַמִּים יִכְבָּד … כִּי חִצֵּי שַׁדַּי עִמָּדִי",
+"gloss": "O that my vexation were weighed … for now it would be heavier than the sand of the seas … for the arrows of Shaddai are in me",
+"claim": "Job wishes his anguish weighed, saying it is heavier than the sand of the seas, which is why his words were rash, for Shaddai's arrows are in him and God's terrors are arrayed against him; he asks whether a beast brays without cause and says he refuses tasteless food.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "Eliphaz and the friends",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "מֵחוֹל יַמִּים יִכְבָּד",
+"note": "Comparative: Job's calamity is heavier than the sand of the seas."
+},
+"divergence": "6.2 ketiv והיתי / qere וְהַוָּתִי",
+"flag": {
+"reason": "6.6-7 חַלָּמוּת and כִּדְוֵי לַחְמִי obscure"
+},
+"keyTerms": [
+{
+"lemma": "כַּעַשׂ",
+"gloss": "vexation"
+},
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "be heavy"
+}
+]
+},
+{
+"id": "Job.6.8a",
+"ref": "Job.6.8",
+"end": "Job.6.13",
+"heb": "מִי־יִתֵּן תָּבוֹא שֶׁאֱלָתִי … וְיֹאֵל אֱלוֹהַּ וִידַכְּאֵנִי … כִּי־לֹא כִחַדְתִּי אִמְרֵי קָדוֹשׁ",
+"gloss": "O that my request might come … that God would be pleased to crush me … for I have not denied the words of the Holy One",
+"claim": "Job wishes God would crush and cut him off, saying his consolation would be that he has not denied the words of the Holy One; he says he lacks the strength of stone or bronze to endure.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "אֵמֶר",
+"gloss": "word"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "Holy One"
+},
+{
+"lemma": "כִּחֵד",
+"gloss": "deny/hide"
+}
+]
+},
+{
+"id": "Job.6.14a",
+"ref": "Job.6.14",
+"end": "Job.6.23",
+"heb": "לַמָּס מֵרֵעֵהוּ חָסֶד וְיִרְאַת שַׁדַּי יַעֲזוֹב אַחַי בָּגְדוּ כְמוֹ־נָחַל … הִבִּיטוּ אָרְחוֹת תֵּמָא הֲלִיכֹת שְׁבָא",
+"gloss": "To the fainting one kindness is due from his friend, else he forsakes the fear of Shaddai; my brothers have dealt treacherously like a wadi … the caravans of Tema looked, the travellers of Sheba hoped",
+"claim": "Job states that loyal kindness is owed the despairing by his friend and charges his friends with being treacherous like seasonal wadis that fail caravans of Tema and Sheba; he says they saw his calamity and were afraid, though he asked no gift or ransom.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "the friends",
+"ref": "Job.6.15",
+"note": "treacherous like a wadi; afraid at his calamity"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"divergence": "6.21 ketiv לא / qere לוֹ",
+"metaCandidate": "Caravan routes of Tema and Sheba in Arabia",
+"flag": {
+"reason": "6.14 לַמָּס rare; syntax of the verse uncertain"
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness"
+},
+{
+"lemma": "בָּגַד",
+"gloss": "deal treacherously"
+},
+{
+"lemma": "נַחַל",
+"gloss": "wadi"
+}
+]
+},
+{
+"id": "Job.6.24a",
+"ref": "Job.6.24",
+"end": "Job.6.30",
+"heb": "הוֹרוּנִי וַאֲנִי אַחֲרִישׁ וּמַה־שָּׁגִיתִי הָבִינוּ לִי … הֲיֵשׁ־בִּלְשׁוֹנִי עַוְלָה",
+"gloss": "Teach me and I will be silent; make me understand how I have erred … Is there injustice on my tongue?",
+"claim": "Job asks the friends to show him his error, says their reproofs prove nothing, accuses them of casting lots over the orphan, and asks them to turn and see that his righteousness stands and his tongue speaks no injustice.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "the friends",
+"ref": "Job.6.27",
+"note": "would cast lots over the orphan and bargain over a friend"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"divergence": "6.29 ketiv ושבי / qere וְשׁוּבוּ",
+"keyTerms": [
+{
+"lemma": "שָׁגָה",
+"gloss": "err"
+},
+{
+"lemma": "עַוְלָה",
+"gloss": "injustice"
+},
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Job.7.1a",
+"ref": "Job.7.1",
+"end": "Job.7.6",
+"heb": "הֲלֹא־צָבָא לֶאֱנוֹשׁ על־אָרֶץ וְכִימֵי שָׂכִיר יָמָיו … יָמַי קַלּוּ מִנִּי־אָרֶג וַיִּכְלוּ בְּאֶפֶס תִּקְוָה",
+"gloss": "Has not a mortal hard service on earth, and are not his days like the days of a hireling? … My days are swifter than a weaver's shuttle and come to an end without hope",
+"claim": "Job says human life on earth is forced service like a hireling's, that he has been allotted months of emptiness and nights of misery, that his flesh is clothed with worms and his skin breaks, and that his days are swifter than a weaver's shuttle and end without hope.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends / God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "יָמַי קַלּוּ מִנִּי־אָרֶג",
+"note": "Comparative: Job's days pass more swiftly than a weaver's shuttle."
+},
+"divergence": "7.1 ketiv על / qere עֲלֵי; 7.5 ketiv וגיש / qere וְגוּשׁ",
+"keyTerms": [
+{
+"lemma": "צָבָא",
+"gloss": "hard service"
+},
+{
+"lemma": "שָׂכִיר",
+"gloss": "hireling"
+},
+{
+"lemma": "אֶרֶג",
+"gloss": "shuttle"
+}
+]
+},
+{
+"id": "Job.7.7a",
+"ref": "Job.7.7",
+"end": "Job.7.10",
+"heb": "זְכֹר כִּי־רוּחַ חַיָּי … כֵּן יוֹרֵד שְׁאוֹל לֹא יַעֲלֶה",
+"gloss": "Remember that my life is a breath … so one who goes down to Sheol does not come up",
+"claim": "Job asks God to remember that his life is a breath, that God's eyes will look for him and he will be gone, and that as a cloud vanishes so one who goes down to Sheol does not come up or return to his house.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "second-person address to God in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "breath"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+}
+]
+},
+{
+"id": "Job.7.11a",
+"ref": "Job.7.11",
+"end": "Job.7.16",
+"heb": "גַּם־אֲנִי לֹא אֶחֱשָׂךְ פִּי … הֲיָם־אָנִי אִם־תַּנִּין … וַתִּבְחַר מַחֲנָק נַפְשִׁי מָוֶת מֵעַצְמוֹתָי",
+"gloss": "I too will not restrain my mouth … Am I the sea or the sea-monster, that you set a guard over me? … so that my soul chooses strangling, death rather than my bones",
+"claim": "Job resolves to speak in his anguish and asks God whether he is the sea or a sea-monster that God sets a watch over him, terrifying him with dreams, so that he would choose strangling and death rather than his body; he loathes life and asks to be let alone.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "מָוֶת מֵעַצְמוֹתָי",
+"note": "Comparative of preference: Job would choose death rather than (continued life in) his bones."
+},
+"keyTerms": [
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "תַּנִּין",
+"gloss": "sea-monster"
+},
+{
+"lemma": "מִשְׁמָר",
+"gloss": "guard"
+},
+{
+"lemma": "הֶבֶל",
+"gloss": "breath/vapour"
+}
+]
+},
+{
+"id": "Job.7.17a",
+"ref": "Job.7.17",
+"end": "Job.7.21",
+"heb": "מָה־אֱנוֹשׁ כִּי תְגַדְּלֶנּוּ וְכִי־תָשִׁית אֵלָיו לִבֶּךָ … חָטָאתִי מָה אֶפְעַל לָךְ נֹצֵר הָאָדָם",
+"gloss": "What is a mortal that you make him great and set your heart upon him … If I sinned, what do I do to you, watcher of mankind?",
+"claim": "Job asks what a mortal is that God magnifies him, visits him every morning and tests him every moment, and why God will not look away; he asks what his sin, if he sinned, does to God, why God has made him a target, and why God does not pardon him before he lies in the dust.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "rhetorical questions to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Ps.8.5",
+"type": "repetition",
+"note": "מָה־אֱנוֹשׁ כִּי־",
+"to": [
+"Ps.8.4a"
+]
+},
+{
+"ref": "Ps.144.3",
+"type": "repetition",
+"note": "מָה־אָדָם ... בֶּן־אֱנוֹשׁ",
+"to": [
+"Ps.144.3a"
+]
+}
+],
+"divergence": "7.20 עָלַי listed among scribal corrections (tiqqune soferim) for עָלֶיךָ; LXX ἐπὶ σοί; unverified.",
+"keyTerms": [
+{
+"lemma": "אֱנוֹשׁ",
+"gloss": "mortal"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+},
+{
+"lemma": "נֹצֵר",
+"gloss": "watcher"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+}
+]
+},
+{
+"id": "Job.8.1a",
+"ref": "Job.8.1",
+"end": "Job.8.7",
+"heb": "הַאֵל יְעַוֵּת מִשְׁפָּט … אִם־בָּנֶיךָ חָטְאוּ־לוֹ וַיְשַׁלְּחֵם בְּיַד־פִּשְׁעָם … וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד",
+"gloss": "Does God pervert justice? … If your sons sinned against him, he sent them into the hand of their transgression … and your beginning will be small and your latter end will grow very great",
+"claim": "Bildad calls Job's words a mighty wind, asserts that God does not pervert justice, that Job's sons were given over to their transgression if they sinned, and that if Job seeks God and is pure and upright God will restore him so that his end will far exceed his beginning.",
+"speaker": {
+"type": "human",
+"name": "Bildad the Shuhite",
+"mediator": null
+},
+"addressee": "Job",
+"evaluations": [
+{
+"evaluator": "Bildad",
+"of": "Job",
+"ref": "Job.8.2",
+"note": "the words of his mouth are a mighty wind"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד",
+"note": "Comparison of degree: Job's latter end would greatly exceed his small beginning."
+},
+"links": [
+{
+"ref": "Job.42.12",
+"type": "callback",
+"note": "אַחֲרִית ... מֵרֵאשִׁתוֹ: YHWH blessed Job's latter end more than his beginning",
+"to": [
+"Job.42.12a"
+]
+}
+],
+"ambiguity": "The conditional 'if your sons sinned' leaves open whether Bildad asserts their sin.",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "עִוֵּת",
+"gloss": "pervert"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "אַחֲרִית",
+"gloss": "latter end"
+}
+]
+},
+{
+"id": "Job.8.8a",
+"ref": "Job.8.8",
+"end": "Job.8.10",
+"heb": "כִּי־שְׁאַל־נָא לְדֹר רִישׁוֹן … כִּי־תְמוֹל אֲנַחְנוּ וְלֹא נֵדָע",
+"gloss": "For ask now the former generation … for we are of yesterday and do not know",
+"claim": "Bildad tells Job to inquire of the former generation and the findings of their fathers, since the present are of yesterday and know nothing, while the ancients will teach from their heart.",
+"speaker": {
+"type": "human",
+"name": "Bildad the Shuhite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+},
+{
+"lemma": "חֵקֶר",
+"gloss": "searching"
+},
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "Job.8.11a",
+"ref": "Job.8.11",
+"end": "Job.8.15",
+"heb": "הֲיִגְאֶה־גֹּמֶא בְּלֹא בִצָּה … וְלִפְנֵי כָל־חָצִיר יִיבָשׁ כֵּן אָרְחוֹת כָּל־שֹׁכְחֵי אֵל וְתִקְוַת חָנֵף תֹּאבֵד",
+"gloss": "Can papyrus grow tall without marsh? … and before any grass it withers; so are the paths of all who forget God, and the hope of the godless perishes",
+"claim": "Bildad compares those who forget God to papyrus without water, which withers before any other grass, and says the godless one's confidence is a spider's house that will not stand when he leans on it.",
+"speaker": {
+"type": "human",
+"name": "Bildad the Shuhite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "וְלִפְנֵי כָל־חָצִיר יִיבָשׁ",
+"note": "Comparison: the plant without water withers before (sooner than) any other grass."
+},
+"flag": {
+"reason": "8.14 יָקוֹט hapax"
+},
+"keyTerms": [
+{
+"lemma": "גֹּמֶא",
+"gloss": "papyrus"
+},
+{
+"lemma": "חָנֵף",
+"gloss": "godless"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+},
+{
+"lemma": "עַכָּבִישׁ",
+"gloss": "spider"
+}
+]
+},
+{
+"id": "Job.8.16a",
+"ref": "Job.8.16",
+"end": "Job.8.19",
+"heb": "רָטֹב הוּא לִפְנֵי־שָׁמֶשׁ … אִם־יְבַלְּעֶנּוּ מִמְּקוֹמוֹ וְכִחֶשׁ בּוֹ לֹא רְאִיתִיךָ",
+"gloss": "He is moist before the sun … if he is destroyed from his place, then it will deny him: I have not seen you",
+"claim": "Bildad describes a flourishing plant spreading its roots over stones which, once uprooted, is disowned by its place, so that others sprout from the dust in its stead.",
+"speaker": {
+"type": "human",
+"name": "Bildad the Shuhite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"ambiguity": "Whether the flourishing plant is the wicked man or the righteous is not stated.",
+"flag": {
+"reason": "8.17 בֵּית אֲבָנִים יֶחֱזֶה uncertain; 8.19 מְשׂוֹשׂ דַּרְכּוֹ likely ironic"
+},
+"keyTerms": [
+{
+"lemma": "שֹׁרֶשׁ",
+"gloss": "root"
+},
+{
+"lemma": "כִּחֵשׁ",
+"gloss": "deny"
+},
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+}
+]
+},
+{
+"id": "Job.8.20a",
+"ref": "Job.8.20",
+"end": "Job.8.22",
+"heb": "הֶן־אֵל לֹא יִמְאַס־תָּם וְלֹא־יַחֲזִיק בְּיַד־מְרֵעִים",
+"gloss": "Behold, God will not reject a blameless man nor take the hand of evildoers",
+"claim": "Bildad asserts that God does not reject the blameless nor uphold evildoers, and that he will yet fill Job's mouth with laughter while his haters are clothed with shame and the tent of the wicked is no more.",
+"speaker": {
+"type": "human",
+"name": "Bildad the Shuhite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.1.1",
+"type": "callback",
+"note": "תָּם used of Job by the narrator",
+"to": [
+"Job.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תָּם",
+"gloss": "blameless"
+},
+{
+"lemma": "מָאַס",
+"gloss": "reject"
+},
+{
+"lemma": "בֹּשֶׁת",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "Job.9.1a",
+"ref": "Job.9.1",
+"end": "Job.9.4",
+"heb": "אָמְנָם יָדַעְתִּי כִי־כֵן וּמַה־יִּצְדַּק אֱנוֹשׁ עִם־אֵל אִם־יַחְפֹּץ לָרִיב עִמּוֹ לֹא־יַעֲנֶנּוּ אַחַת מִנִּי־אָלֶף",
+"gloss": "Truly I know it is so; but how can a mortal be in the right with God? If he wished to contend with him, he could not answer him one in a thousand",
+"claim": "Job agrees and asks how a mortal can be in the right with God, saying one who contends with him could not answer one question in a thousand, for God is wise and mighty and none has resisted him unharmed.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.4.17",
+"type": "callback",
+"note": "answers הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק",
+"to": [
+"Job.4.17a"
+]
+}
+],
+"ambiguity": "Who wishes to contend (man or God) in 9.3 is not specified.",
+"keyTerms": [
+{
+"lemma": "צָדַק",
+"gloss": "be in the right"
+},
+{
+"lemma": "רִיב",
+"gloss": "contend"
+},
+{
+"lemma": "חָכָם",
+"gloss": "wise"
+}
+]
+},
+{
+"id": "Job.9.5a",
+"ref": "Job.9.5",
+"end": "Job.9.10",
+"heb": "הַמַּעְתִּיק הָרִים … נֹטֶה שָׁמַיִם לְבַדּוֹ וְדוֹרֵךְ עַל־בָּמֳתֵי יָם עֹשֶׂה־עָשׁ כְּסִיל וְכִימָה",
+"gloss": "Who removes mountains … who alone stretches out the heavens and treads on the heights of the sea, who made the Bear, Orion and the Pleiades",
+"claim": "Job describes God as moving mountains, shaking the earth, commanding the sun not to rise, sealing the stars, alone stretching out the heavens and treading the sea, making the constellations and doing unsearchable wonders.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymnic description",
+"criterion": "participial predications of God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.5.9",
+"type": "repetition",
+"note": "עֹשֶׂה גְדֹלוֹת ... אֵין חֵקֶר ... נִפְלָאוֹת ... אֵין מִסְפָּר",
+"to": [
+"Job.5.8a"
+]
+},
+{
+"ref": "Amos.5.8",
+"type": "repetition",
+"note": "עֹשֵׂה כִימָה וּכְסִיל",
+"to": [
+"Amos.5.7a"
+]
+},
+{
+"ref": "Job.38.31",
+"type": "repetition",
+"note": "כִּימָה … כְסִיל",
+"to": [
+"Job.38.31a"
+]
+}
+],
+"flag": {
+"reason": "9.9 identification of עָשׁ, כְּסִיל, כִּימָה and חַדְרֵי תֵמָן with specific constellations uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נָטָה",
+"gloss": "stretch out"
+},
+{
+"lemma": "עָשׁ",
+"gloss": "Bear (constellation)"
+},
+{
+"lemma": "כְּסִיל",
+"gloss": "Orion"
+},
+{
+"lemma": "כִּימָה",
+"gloss": "Pleiades"
+}
+]
+},
+{
+"id": "Job.9.11a",
+"ref": "Job.9.11",
+"end": "Job.9.13",
+"heb": "הֵן יַעֲבֹר עָלַי וְלֹא אֶרְאֶה … מִי־יֹאמַר אֵלָיו מַה־תַּעֲשֶׂה אֱלוֹהַּ לֹא־יָשִׁיב אַפּוֹ תחתו שָׁחֲחוּ עֹזְרֵי רָהַב",
+"gloss": "Behold, he passes by me and I do not see … who will say to him, What are you doing? God will not turn back his anger; beneath him bowed the helpers of Rahab",
+"claim": "Job says God passes by unseen, seizes and none can stop him or question him, and does not turn back his anger, under which the helpers of Rahab bowed.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.26.12",
+"type": "callback",
+"note": "rare name רַהַב",
+"to": [
+"Job.26.11a"
+]
+},
+{
+"ref": "Isa.45.9",
+"type": "repetition",
+"note": "מַה־תַּעֲשֶׂה said to the maker",
+"to": [
+"Isa.45.9a"
+]
+}
+],
+"divergence": "9.13 ketiv/qere form תחתו (qere תַּחְתָּיו)",
+"keyTerms": [
+{
+"lemma": "רַהַב",
+"gloss": "Rahab"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "חָתַף",
+"gloss": "seize"
+}
+]
+},
+{
+"id": "Job.9.14a",
+"ref": "Job.9.14",
+"end": "Job.9.20",
+"heb": "אַף כִּי־אָנֹכִי אֶעֱנֶנּוּ … אֲשֶׁר־בִּשְׂעָרָה יְשׁוּפֵנִי וְהִרְבָּה פְצָעַי חִנָּם … אִם־אֶצְדָּק פִּי יַרְשִׁיעֵנִי תָּם־אָנִי וַיַּעְקְשֵׁנִי",
+"gloss": "How much less could I answer him … who crushes me with a tempest and multiplies my wounds for nothing … though I were in the right, my own mouth would condemn me; I am blameless, yet he would make me crooked",
+"claim": "Job says he could not answer God even if righteous but only plead for mercy, would not believe God heard him, since God crushes him with a tempest and multiplies his wounds without cause; in strength or in judgment none can summon God, and his own mouth would condemn him though he is blameless.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "Job",
+"ref": "Job.9.20",
+"note": "declares himself blameless"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "אַף כִּי־אָנֹכִי אֶעֱנֶנּוּ",
+"note": "A fortiori: if helpers of Rahab bowed, how much less could Job answer God."
+},
+"links": [
+{
+"ref": "Job.2.3",
+"type": "callback",
+"note": "חִנָּם: YHWH said Job was ruined for nothing",
+"to": [
+"Job.2.1a"
+]
+}
+],
+"flag": {
+"reason": "9.17 בִּשְׂעָרָה 'with a tempest' or 'for a hair' (trifle)"
+},
+"keyTerms": [
+{
+"lemma": "חִנָּם",
+"gloss": "for nothing"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "תָּם",
+"gloss": "blameless"
+},
+{
+"lemma": "שְׂעָרָה",
+"gloss": "tempest"
+}
+]
+},
+{
+"id": "Job.9.21a",
+"ref": "Job.9.21",
+"end": "Job.9.24",
+"heb": "תָּם־אָנִי לֹא־אֵדַע נַפְשִׁי … תָּם וְרָשָׁע הוּא מְכַלֶּה … אֶרֶץ נִתְּנָה בְיַד־רָשָׁע",
+"gloss": "I am blameless; I do not regard myself … the blameless and the wicked he destroys … the earth is given into the hand of the wicked",
+"claim": "Job declares himself blameless and loathes his life, and asserts that God destroys blameless and wicked alike, mocks the despair of the innocent when the scourge kills, and has given the earth into the hand of the wicked, covering its judges' faces; if not he, then who?",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "God",
+"ref": "Job.9.22",
+"note": "destroys the blameless and the wicked alike"
+},
+{
+"evaluator": "Job",
+"of": "Job",
+"ref": "Job.9.21",
+"note": "blameless"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+},
+{
+"lemma": "נָקִי",
+"gloss": "innocent"
+},
+{
+"lemma": "כִּלָּה",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Job.9.25a",
+"ref": "Job.9.25",
+"end": "Job.9.31",
+"heb": "וְיָמַי קַלּוּ מִנִּי־רָץ … יָדַעְתִּי כִּי־לֹא תְנַקֵּנִי אָנֹכִי אֶרְשָׁע",
+"gloss": "And my days are swifter than a runner … I know that you will not hold me innocent; I shall be condemned",
+"claim": "Job says his days are swifter than a runner and pass like reed-boats and a swooping eagle; he says that if he forgot his complaint he would still dread his pains, knowing God will not acquit him, and that even if he washed in snow God would plunge him into the pit.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God / the friends",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "וְיָמַי קַלּוּ מִנִּי־רָץ",
+"note": "Comparative: Job's days pass more swiftly than a runner."
+},
+"links": [
+{
+"ref": "Job.7.6",
+"type": "repetition",
+"note": "יָמַי קַלּוּ מִנִּי־",
+"to": [
+"Job.7.1a"
+]
+}
+],
+"divergence": "9.30 ketiv במו / qere בְמֵי",
+"flag": {
+"reason": "9.26 אֳנִיּוֹת אֵבֶה rare (reed-boats)"
+},
+"keyTerms": [
+{
+"lemma": "קַל",
+"gloss": "swift"
+},
+{
+"lemma": "נִקָּה",
+"gloss": "acquit"
+},
+{
+"lemma": "שַׁחַת",
+"gloss": "pit"
+}
+]
+},
+{
+"id": "Job.9.32a",
+"ref": "Job.9.32",
+"end": "Job.9.35",
+"heb": "כִּי־לֹא־אִישׁ כָּמֹנִי אֶעֱנֶנּוּ … לֹא יֵשׁ־בֵּינֵינוּ מוֹכִיחַ יָשֵׁת יָדוֹ עַל־שְׁנֵינוּ",
+"gloss": "For he is not a man like me that I might answer him … there is no arbiter between us who might lay his hand on us both",
+"claim": "Job states that God is not a man like him that they could go to trial together, that there is no arbiter between them to lay a hand on both, and asks that God remove his rod so that he could speak without fear.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends / God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"divergence": "9.33 some witnesses (LXX) read לוּ 'would that there were' for לֹא; unverified.",
+"keyTerms": [
+{
+"lemma": "מוֹכִיחַ",
+"gloss": "arbiter"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "trial"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "rod"
+}
+]
+},
+{
+"id": "Job.10.1a",
+"ref": "Job.10.1",
+"end": "Job.10.7",
+"heb": "אֹמַר אֶל־אֱלוֹהַּ אַל־תַּרְשִׁיעֵנִי הוֹדִיעֵנִי עַל מַה־תְּרִיבֵנִי … הַעֵינֵי בָשָׂר לָךְ … עַל־דַּעְתְּךָ כִּי־לֹא אֶרְשָׁע",
+"gloss": "I will say to God: Do not condemn me; make known to me why you contend with me … Have you eyes of flesh? … although you know that I am not guilty",
+"claim": "Job, loathing his life, asks God not to condemn him but to tell him why he contends with him, asking whether it is good for God to oppress the work of his hands, whether God sees as a mortal sees or has a mortal's days, that he searches for Job's iniquity though knowing he is not guilty.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "Job",
+"ref": "Job.10.7",
+"note": "not guilty, as God knows"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "רָשַׁע",
+"gloss": "be guilty"
+},
+{
+"lemma": "רִיב",
+"gloss": "contend"
+},
+{
+"lemma": "עָשַׁק",
+"gloss": "oppress"
+}
+]
+},
+{
+"id": "Job.10.8a",
+"ref": "Job.10.8",
+"end": "Job.10.12",
+"heb": "יָדֶיךָ עִצְּבוּנִי וַיַּעֲשׂוּנִי … זְכָר־נָא כִּי־כַחֹמֶר עֲשִׂיתָנִי וְאֶל־עָפָר תְּשִׁיבֵנִי … חַיִּים וָחֶסֶד עָשִׂיתָ עִמָּדִי",
+"gloss": "Your hands shaped me and made me … Remember that you made me like clay, and to dust will you return me? … Life and kindness you granted me",
+"claim": "Job reminds God that his hands fashioned him like clay, poured him out like milk, curdled him like cheese, clothed him with skin and flesh, knit him with bones and sinews, and granted him life and kindness, yet now would swallow him and return him to dust.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Gen.3.19",
+"type": "callback",
+"note": "אֶל־עָפָר תָּשׁוּב",
+"to": [
+"Gen.3.17a"
+]
+},
+{
+"ref": "Ps.139.13",
+"type": "repetition",
+"note": "תְּסֻכֵּנִי … knit together in the womb",
+"to": [
+"Ps.139.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָצַב",
+"gloss": "shape"
+},
+{
+"lemma": "חֹמֶר",
+"gloss": "clay"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness"
+}
+]
+},
+{
+"id": "Job.10.13a",
+"ref": "Job.10.13",
+"end": "Job.10.17",
+"heb": "וְאֵלֶּה צָפַנְתָּ בִלְבָבֶךָ … אִם־חָטָאתִי וּשְׁמַרְתָּנִי … אִם־רָשַׁעְתִּי אַלְלַי לִי וְצָדַקְתִּי לֹא־אֶשָּׂא רֹאשִׁי",
+"gloss": "And these things you hid in your heart … if I sinned, you would watch me … if I am guilty, woe to me; and if I am righteous, I may not lift my head",
+"claim": "Job says God concealed in his heart the purpose of watching him to punish any sin; guilty or righteous he cannot lift his head, and God hunts him like a lion and renews witnesses and forces against him.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"flag": {
+"reason": "10.15 וּרְאֵה עָנְיִי (impv. 'see') possibly to be read רְוֵה 'saturated'"
+},
+"keyTerms": [
+{
+"lemma": "צָפַן",
+"gloss": "hide"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "watch"
+},
+{
+"lemma": "שַׁחַל",
+"gloss": "lion"
+}
+]
+},
+{
+"id": "Job.10.18a",
+"ref": "Job.10.18",
+"end": "Job.10.22",
+"heb": "וְלָמָּה מֵרֶחֶם הֹצֵאתָנִי … הֲלֹא־מְעַט יָמַי … אֶל־אֶרֶץ חֹשֶׁךְ וְצַלְמָוֶת",
+"gloss": "Why then did you bring me out of the womb? … Are not my days few? … to the land of darkness and deep shadow",
+"claim": "Job asks why God brought him from the womb rather than let him die unseen, and asks God to leave him alone for a little comfort before he goes, never to return, to the land of darkness and deep shadow without order.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.3.11",
+"type": "repetition",
+"note": "מֵרֶחֶם ... אֶגְוָע",
+"to": [
+"Job.3.11a"
+]
+}
+],
+"divergence": "10.20 ketiv יחדל ישית / qere וַחֲדָל וְשִׁית",
+"keyTerms": [
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "צַלְמָוֶת",
+"gloss": "deep shadow"
+},
+{
+"lemma": "אֹפֶל",
+"gloss": "gloom"
+}
+]
+},
+{
+"id": "Job.11.1a",
+"ref": "Job.11.1",
+"end": "Job.11.6",
+"heb": "וַתֹּאמֶר זַךְ לִקְחִי וּבַר הָיִיתִי בְעֵינֶיךָ … וְדַע כִּי־יַשֶּׁה לְךָ אֱלוֹהַ מֵעֲוֺנֶךָ",
+"gloss": "And you say, My teaching is pure and I am clean in your eyes … and know that God exacts of you less than your iniquity",
+"claim": "Zophar rebukes Job's many words and mockery, quotes Job as claiming pure teaching and cleanness, wishes God would speak and reveal the secrets of wisdom, and tells Job that God exacts less from him than his iniquity deserves.",
+"speaker": {
+"type": "human",
+"name": "Zophar the Naamathite",
+"mediator": null
+},
+"addressee": "Job",
+"evaluations": [
+{
+"evaluator": "Zophar",
+"of": "Job",
+"ref": "Job.11.3",
+"note": "a man of lips whose babble mocks; his punishment is less than his iniquity"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי־יַשֶּׁה לְךָ אֱלוֹהַ מֵעֲוֺנֶךָ",
+"note": "Comparative with מִן: what God exacts from Job is less than his iniquity merits."
+},
+"flag": {
+"reason": "11.6 כִּי־כִפְלַיִם לְתוּשִׁיָּה obscure; יַשֶּׁה ... מֵעֲוֺנֶךָ may mean 'causes to be forgotten some of your iniquity'"
+},
+"keyTerms": [
+{
+"lemma": "לֶקַח",
+"gloss": "teaching"
+},
+{
+"lemma": "תַּעֲלֻמָה",
+"gloss": "secret"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "נָשָׁה",
+"gloss": "exact / forget"
+}
+]
+},
+{
+"id": "Job.11.7a",
+"ref": "Job.11.7",
+"end": "Job.11.12",
+"heb": "הַחֵקֶר אֱלוֹהַ תִּמְצָא … גָּבְהֵי שָׁמַיִם מַה־תִּפְעָל עֲמֻקָּה מִשְּׁאוֹל מַה־תֵּדָע אֲרֻכָּה מֵאֶרֶץ מִדָּהּ וּרְחָבָה מִנִּי־יָם",
+"gloss": "Can you find out the depth of God? … Heights of heaven: what can you do? Deeper than Sheol: what can you know? Longer than the earth is its measure and broader than the sea",
+"claim": "Zophar asks whether Job can find the limit of Shaddai, stating that it is higher than heaven, deeper than Sheol, longer than earth and broader than the sea; God knows worthless men and sees iniquity, and an empty man will get understanding when a wild ass is born a man.",
+"speaker": {
+"type": "human",
+"name": "Zophar the Naamathite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "עֲמֻקָּה מִשְּׁאוֹל … אֲרֻכָּה מֵאֶרֶץ מִדָּהּ וּרְחָבָה מִנִּי־יָם",
+"note": "Comparatives: the measure of God('s wisdom) is deeper than Sheol, longer than the earth and broader than the sea."
+},
+"flag": {
+"reason": "11.12 proverb obscure (נָבוּב יִלָּבֵב; עַיִר פֶּרֶא)"
+},
+"keyTerms": [
+{
+"lemma": "חֵקֶר",
+"gloss": "searching/depth"
+},
+{
+"lemma": "תַּכְלִית",
+"gloss": "limit"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+}
+]
+},
+{
+"id": "Job.11.13a",
+"ref": "Job.11.13",
+"end": "Job.11.20",
+"heb": "אִם־אַתָּה הֲכִינוֹתָ לִבֶּךָ וּפָרַשְׂתָּ אֵלָיו כַּפֶּךָ … וּמִצָּהֳרַיִם יָקוּם חָלֶד … וְעֵינֵי רְשָׁעִים תִּכְלֶינָה",
+"gloss": "If you set your heart aright and spread out your hands toward him … your life will rise brighter than noon … but the eyes of the wicked will fail",
+"claim": "Zophar tells Job that if he directs his heart, spreads his hands to God and puts iniquity away, he will lift his face without blemish, forget his trouble, have a life brighter than noon, rest secure and be sought by many, whereas the eyes of the wicked will fail.",
+"speaker": {
+"type": "human",
+"name": "Zophar the Naamathite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "וּמִצָּהֳרַיִם יָקוּם חָלֶד",
+"note": "Comparative with מִן: Job's life would rise brighter than noonday."
+},
+"keyTerms": [
+{
+"lemma": "כּוּן לֵב",
+"gloss": "set heart"
+},
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+},
+{
+"lemma": "חֶלֶד",
+"gloss": "lifetime"
+}
+]
+},
+{
+"id": "Job.12.1a",
+"ref": "Job.12.1",
+"end": "Job.12.6",
+"heb": "אָמְנָם כִּי אַתֶּם־עָם וְעִמָּכֶם תָּמוּת חָכְמָה גַּם־לִי לֵבָב כְּמוֹכֶם לֹא־נֹפֵל אָנֹכִי מִכֶּם … שְׂחוֹק צַדִּיק תָּמִים … יִשְׁלָיוּ אֹהָלִים לְשֹׁדְדִים",
+"gloss": "Truly you are the people and with you wisdom will die; I too have a heart like you; I am not inferior to you … a laughingstock, the righteous, blameless man … the tents of robbers are at peace",
+"claim": "Job mocks the friends as if wisdom would die with them, claims he is not inferior to them, says he, a righteous and blameless man who called on God, has become a laughingstock, while robbers' tents prosper and those who provoke God are secure.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "Job",
+"ref": "Job.12.4",
+"note": "righteous and blameless"
+},
+{
+"evaluator": "Job",
+"of": "the friends",
+"ref": "Job.12.2",
+"note": "ironically: wisdom will die with them"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "לֹא־נֹפֵל אָנֹכִי מִכֶּם",
+"note": "Comparative: Job denies being inferior to the friends in understanding."
+},
+"flag": {
+"reason": "12.5-6 syntax obscure (לַפִּיד בּוּז; לַאֲשֶׁר הֵבִיא אֱלוֹהַּ בְּיָדוֹ)"
+},
+"keyTerms": [
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "נָפַל",
+"gloss": "be inferior"
+},
+{
+"lemma": "שְׂחוֹק",
+"gloss": "laughingstock"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Job.12.7a",
+"ref": "Job.12.7",
+"end": "Job.12.12",
+"heb": "שְׁאַל־נָא בְהֵמוֹת וְתֹרֶךָּ … מִי לֹא־יָדַע בְּכָל־אֵלֶּה כִּי יַד־יְהוָה עָשְׂתָה זֹּאת אֲשֶׁר בְּיָדוֹ נֶפֶשׁ כָּל־חָי",
+"gloss": "Ask the beasts and they will teach you … Who among all these does not know that the hand of YHWH has done this, in whose hand is the life of every living thing",
+"claim": "Job tells the friends that beasts, birds, earth and fish would teach that YHWH's hand has done this and that the life and breath of every living thing is in his hand; he asks whether the ear does not test words, and grants that wisdom is with the aged.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Isa.41.20",
+"type": "repetition",
+"note": "כִּי יַד־יְהוָה עָשְׂתָה זֹּאת",
+"to": [
+"Isa.41.17a"
+]
+},
+{
+"ref": "Job.34.3",
+"type": "repetition",
+"note": "כִּי־אֹזֶן מִלִּין תִּבְחָן וְחֵךְ יִטְעַם לֶאֱכֹל",
+"to": [
+"Job.34.1a"
+]
+}
+],
+"ambiguity": "Only use of the name יְהוָה in the poetic dialogue; 12.12 may be Job's concession or ironic quotation.",
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "breath"
+},
+{
+"lemma": "יָשִׁישׁ",
+"gloss": "aged"
+}
+]
+},
+{
+"id": "Job.12.13a",
+"ref": "Job.12.13",
+"end": "Job.12.16",
+"heb": "עִמּוֹ חָכְמָה וּגְבוּרָה לוֹ עֵצָה וּתְבוּנָה … עִמּוֹ עֹז וְתוּשִׁיָּה לוֹ שֹׁגֵג וּמַשְׁגֶּה",
+"gloss": "With him are wisdom and might; his are counsel and understanding … with him are strength and sound wisdom; his are the deceived and the deceiver",
+"claim": "Job states that wisdom, might, counsel and understanding belong to God, that what he tears down is not rebuilt, whom he shuts in is not released, he withholds the waters and they dry up or sends them and they overturn the land, and both the misled and the misleader are his.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymnic description",
+"criterion": "nominal predications and participles of God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+},
+{
+"lemma": "תּוּשִׁיָּה",
+"gloss": "sound wisdom"
+},
+{
+"lemma": "שָׁגַג",
+"gloss": "err"
+}
+]
+},
+{
+"id": "Job.12.17a",
+"ref": "Job.12.17",
+"end": "Job.12.21",
+"heb": "מוֹלִיךְ יוֹעֲצִים שׁוֹלָל וְשֹׁפְטִים יְהוֹלֵל … מוֹלִיךְ כֹּהֲנִים שׁוֹלָל … שׁוֹפֵךְ בּוּז עַל־נְדִיבִים",
+"gloss": "He leads counsellors away stripped and makes fools of judges … he leads priests away stripped … he pours contempt upon nobles",
+"claim": "Job states that God leads counsellors away stripped and makes judges fools, loosens the bonds of kings, overthrows priests and the long-established, deprives the trusted of speech and elders of discernment, and pours contempt on nobles.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymnic description",
+"criterion": "participial predications of God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Ps.107.40",
+"type": "repetition",
+"note": "שֹׁפֵךְ בּוּז עַל־נְדִיבִים",
+"to": [
+"Ps.107.39a"
+]
+}
+],
+"flag": {
+"reason": "12.21 מְזִיחַ אֲפִיקִים רִפָּה obscure"
+},
+"keyTerms": [
+{
+"lemma": "שׁוֹלָל",
+"gloss": "stripped"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "נָדִיב",
+"gloss": "noble"
+}
+]
+},
+{
+"id": "Job.12.22a",
+"ref": "Job.12.22",
+"end": "Job.12.25",
+"heb": "מְגַלֶּה עֲמֻקוֹת מִנִּי־חֹשֶׁךְ … מַשְׂגִּיא לַגּוֹיִם וַיְאַבְּדֵם … וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ",
+"gloss": "He uncovers deep things out of darkness … he makes nations great and destroys them … and makes them wander in a trackless waste",
+"claim": "Job states that God reveals deep things from darkness, makes nations great and destroys them, enlarges nations and leads them away, and removes understanding from the chiefs of the people so they wander in a pathless waste and grope like drunkards.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymnic description",
+"criterion": "participial predications of God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Ps.107.40",
+"type": "repetition",
+"note": "וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ",
+"to": [
+"Ps.107.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּלָה",
+"gloss": "uncover"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "תֹּהוּ",
+"gloss": "waste"
+}
+]
+},
+{
+"id": "Job.13.1a",
+"ref": "Job.13.1",
+"end": "Job.13.5",
+"heb": "כְּדַעְתְּכֶם יָדַעְתִּי גַם־אָנִי לֹא־נֹפֵל אָנֹכִי מִכֶּם אוּלָם אֲנִי אֶל־שַׁדַּי אֲדַבֵּר … וְאוּלָם אַתֶּם טֹפְלֵי־שָׁקֶר רֹפְאֵי אֱלִל כֻּלְּכֶם",
+"gloss": "What you know I also know; I am not inferior to you. But I would speak to Shaddai … but you are plasterers of lies, worthless physicians all of you",
+"claim": "Job asserts his knowledge equals theirs and he is not inferior to them, wishes to argue his case with Shaddai, calls the friends smearers of lies and worthless physicians, and says their silence would be their wisdom.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "the friends",
+"ref": "Job.13.4",
+"note": "plasterers of lies, worthless physicians"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "לֹא־נֹפֵל אָנֹכִי מִכֶּם",
+"note": "Comparative: Job again denies being inferior to the friends."
+},
+"links": [
+{
+"ref": "Job.12.3",
+"type": "repetition",
+"note": "לֹא־נֹפֵל אָנֹכִי מִכֶּם",
+"to": [
+"Job.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֶׁקֶר",
+"gloss": "lie"
+},
+{
+"lemma": "אֱלִיל",
+"gloss": "worthless"
+},
+{
+"lemma": "יָכַח",
+"gloss": "argue"
+}
+]
+},
+{
+"id": "Job.13.6a",
+"ref": "Job.13.6",
+"end": "Job.13.12",
+"heb": "הַלְאֵל תְּדַבְּרוּ עַוְלָה וְלוֹ תְּדַבְּרוּ רְמִיָּה … הוֹכֵחַ יוֹכִיחַ אֶתְכֶם אִם־בַּסֵּתֶר פָּנִים תִּשָּׂאוּן",
+"gloss": "Will you speak injustice for God and speak deceit for him? … He will surely rebuke you if in secret you show partiality",
+"claim": "Job asks the friends whether they will speak falsehood on God's behalf and show him partiality, warning that God will search them out and rebuke them for it, and calls their maxims proverbs of ash.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"evaluations": [
+{
+"evaluator": "Job",
+"of": "the friends",
+"ref": "Job.13.7",
+"note": "speak falsehood and deceit for God"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.42.7",
+"type": "callback",
+"note": "YHWH says the friends did not speak to him נְכוֹנָה; same issue of speaking about God",
+"to": [
+"Job.42.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עַוְלָה",
+"gloss": "injustice"
+},
+{
+"lemma": "רְמִיָּה",
+"gloss": "deceit"
+},
+{
+"lemma": "נָשָׂא פָנִים",
+"gloss": "show partiality"
+}
+]
+},
+{
+"id": "Job.13.13a",
+"ref": "Job.13.13",
+"end": "Job.13.19",
+"heb": "הֵן יִקְטְלֵנִי לא אֲיַחֵל אַךְ־דְּרָכַי אֶל־פָּנָיו אוֹכִיחַ … הִנֵּה־נָא עָרַכְתִּי מִשְׁפָּט יָדַעְתִּי כִּי־אֲנִי אֶצְדָּק",
+"gloss": "Behold, he will slay me; I have no hope [qere: for him I wait]; yet I will argue my ways to his face … Behold, I have set out my case; I know that I shall be in the right",
+"claim": "Job resolves to speak whatever comes, taking his life in his hand, says that though God slay him he will argue his ways before him, that this will be his salvation because a godless man would not come before him, and declares he has prepared his case and knows he will be vindicated.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "the friends",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"divergence": "13.15 ketiv לא 'not' / qere לוֹ 'for him'",
+"flag": {
+"reason": "13.15 ketiv/qere reverses sense (no hope vs. hope in him)"
+},
+"keyTerms": [
+{
+"lemma": "קָטַל",
+"gloss": "slay"
+},
+{
+"lemma": "יָחַל",
+"gloss": "hope/wait"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "חָנֵף",
+"gloss": "godless"
+}
+]
+},
+{
+"id": "Job.13.20a",
+"ref": "Job.13.20",
+"end": "Job.13.28",
+"heb": "אַךְ־שְׁתַּיִם אַל־תַּעַשׂ עִמָּדִי … כַּמָּה לִי עֲוֺנוֹת וְחַטָּאוֹת … כִּי־תִכְתֹּב עָלַי מְרֹרוֹת וְתוֹרִישֵׁנִי עֲוֺנוֹת נְעוּרָי",
+"gloss": "Only two things do not do to me … How many are my iniquities and sins? … For you write bitter things against me and make me inherit the iniquities of my youth",
+"claim": "Job asks God to remove his hand and terror and then call him to answer, demands to know his iniquities and sins, asks why God hides his face and counts him an enemy, and says God writes bitter things against him, makes him inherit his youthful iniquities and sets his feet in stocks.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "סַד",
+"gloss": "stocks"
+}
+]
+},
+{
+"id": "Job.14.1a",
+"ref": "Job.14.1",
+"end": "Job.14.6",
+"heb": "אָדָם יְלוּד אִשָּׁה קְצַר יָמִים וּשְׂבַע־רֹגֶז … מִי־יִתֵּן טָהוֹר מִטָּמֵא לֹא אֶחָד … חקו עָשִׂיתָ וְלֹא יַעֲבוֹר",
+"gloss": "Man born of woman is short of days and full of turmoil … Who can bring a clean thing out of an unclean? Not one … you have set his limit, and he cannot pass it",
+"claim": "Job states that man born of woman is short-lived and full of trouble, fleeting like a flower and shadow; he asks why God brings such a one into judgment, says none can bring clean from unclean, that God has fixed man's days, and asks God to look away so man can enjoy his day like a hireling.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"links": [
+{
+"ref": "Job.15.14",
+"type": "repetition",
+"note": "יְלוּד אִשָּׁה",
+"to": [
+"Job.15.14a"
+]
+},
+{
+"ref": "Job.25.4",
+"type": "repetition",
+"note": "יְלוּד אִשָּׁה",
+"to": [
+"Job.25.1a"
+]
+}
+],
+"divergence": "14.5 ketiv חקו / qere חֻקָּיו",
+"keyTerms": [
+{
+"lemma": "יְלוּד אִשָּׁה",
+"gloss": "born of woman"
+},
+{
+"lemma": "טָהוֹר",
+"gloss": "clean"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+},
+{
+"lemma": "חֹק",
+"gloss": "limit"
+}
+]
+},
+{
+"id": "Job.14.7a",
+"ref": "Job.14.7",
+"end": "Job.14.12",
+"heb": "כִּי יֵשׁ לָעֵץ תִּקְוָה … וְגֶבֶר יָמוּת וַיֶּחֱלָשׁ … וְאִישׁ שָׁכַב וְלֹא־יָקוּם עַד־בִּלְתִּי שָׁמַיִם לֹא יָקִיצוּ",
+"gloss": "For there is hope for a tree … but a man dies and lies prostrate … and a man lies down and does not rise; until the heavens are no more they will not awake",
+"claim": "Job contrasts a tree, which sprouts again when cut, with man, who dies and is gone, and states that man lies down and does not rise until the heavens are no more, nor wake from his sleep.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "עַד־בִּלְתִּי שָׁמַיִם",
+"gloss": "until there be no heavens",
+"class": "result",
+"who": "none (temporal limit: until the heavens cease)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "כִּי יֵשׁ לָעֵץ תִּקְוָה … וְגֶבֶר יָמוּת",
+"note": "Implicit comparison: a cut tree has more hope of renewal than a man who dies."
+},
+"keyTerms": [
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+},
+{
+"lemma": "עֵץ",
+"gloss": "tree"
+},
+{
+"lemma": "קוּם",
+"gloss": "rise"
+},
+{
+"lemma": "קִיץ",
+"gloss": "awake"
+}
+]
+},
+{
+"id": "Job.14.13a",
+"ref": "Job.14.13",
+"end": "Job.14.17",
+"heb": "מִי יִתֵּן בִּשְׁאוֹל תַּצְפִּנֵנִי … אִם־יָמוּת גֶּבֶר הֲיִחְיֶה … תִּקְרָא וְאָנֹכִי אֶעֱנֶךָּ לְמַעֲשֵׂה יָדֶיךָ תִכְסֹף",
+"gloss": "O that you would hide me in Sheol … If a man dies, will he live? … You would call and I would answer you; you would long for the work of your hands",
+"claim": "Job wishes God would hide him in Sheol until his anger passed and then remember him, asks whether a man who dies will live again, says he would wait all his service for his release, and imagines God calling and longing for the work of his hands, no longer watching his sin but sealing his transgression in a bag.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "optative wish and rhetorical question to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"flag": {
+"reason": "14.16 לֹא־תִשְׁמוֹר עַל־חַטָּאתִי: negative statement or question uncertain"
+},
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "חֲלִיפָה",
+"gloss": "relief/change"
+},
+{
+"lemma": "צְרוֹר",
+"gloss": "bag"
+}
+]
+},
+{
+"id": "Job.14.18a",
+"ref": "Job.14.18",
+"end": "Job.14.22",
+"heb": "וְאוּלָם הַר־נוֹפֵל יִבּוֹל … וְתִקְוַת אֱנוֹשׁ הֶאֱבַדְתָּ",
+"gloss": "But a falling mountain crumbles … so you destroy the hope of a mortal",
+"claim": "Job states that as mountains crumble and waters wear away stones, so God destroys mortal hope, overpowers man and sends him away, so that he does not know whether his sons are honoured or brought low, feeling only his own pain.",
+"speaker": {
+"type": "human",
+"name": "Job",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer (complaint)",
+"criterion": "second-person address to God"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+},
+{
+"lemma": "אָבַד",
+"gloss": "destroy"
+},
+{
+"lemma": "כָּאַב",
+"gloss": "ache"
+}
+]
+},
+{
+"id": "Job.15.1a",
+"ref": "Job.15.1",
+"end": "Job.15.6",
+"heb": "הֶחָכָם יַעֲנֶה דַעַת־רוּחַ … אַף־אַתָּה תָּפֵר יִרְאָה … יַרְשִׁיעֲךָ פִיךָ וְלֹא־אָנִי",
+"gloss": "Should a wise man answer with windy knowledge? … You even do away with fear … your own mouth condemns you, and not I",
+"claim": "Eliphaz asks whether a wise man answers with wind and useless words, charges Job with undermining the fear of God and diminishing devotion, says his iniquity teaches his mouth crafty speech, and that Job's own mouth condemns him.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"evaluations": [
+{
+"evaluator": "Eliphaz",
+"of": "Job",
+"ref": "Job.15.4",
+"note": "does away with the fear of God; his iniquity teaches his mouth; his mouth condemns him"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "שִׂיחָה",
+"gloss": "devotion/meditation"
+},
+{
+"lemma": "רָשַׁע",
+"gloss": "condemn"
+}
+]
+},
+{
+"id": "Job.15.7a",
+"ref": "Job.15.7",
+"end": "Job.15.13",
+"heb": "הֲרִאישׁוֹן אָדָם תִּוָּלֵד וְלִפְנֵי גְבָעוֹת חוֹלָלְתָּ הַבְסוֹד אֱלוֹהַ תִּשְׁמָע … גַּם־שָׂב גַּם־יָשִׁישׁ בָּנוּ כַּבִּיר מֵאָבִיךָ יָמִים",
+"gloss": "Were you born the first man, and brought forth before the hills? Do you listen in the council of God? … Both grey-haired and aged are among us, older in days than your father",
+"claim": "Eliphaz asks whether Job was the first man born, brought forth before the hills, or listened in God's council to monopolize wisdom, says the aged among them are older than Job's father, and asks whether God's consolations are too small for him, that he turns his spirit against God.",
+"speaker": {
+"type": "human",
+"name": "Eliphaz the Temanite",
+"mediator": null
+},
+"addressee": "Job",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "poetic speech",
+"criterion": "direct speech in parallel cola"
+},
+"setting": "Dialogue in the land of Uz after the friends' seven days of silence beside the afflicted Job (Job.2.11-13)",
+"priority": {
+"kind": "ranking",
+"heb": "הֲרִאישׁוֹן אָדָם תִּוָּלֵד … כַּבִּיר מֵאָבִיךָ יָמִים",
+"note": "Ranking by age and precedence: Eliphaz denies Job is the first-born man and claims the aged among the friends are older than Job's father, as a ground of superior wisdom."
+},
+"links": [
+{
+"ref": "Prov.8.25",
+"type": "repetition",
+"note": "לִפְנֵי גְבָעוֹת חוֹלָלְתִּי (wisdom speaking)",
+"to": [
+"Prov.8.22a"
+]
+}
+],
+"flag": {
+"reason": "15.12 יִרְזְמוּן hapax (flash/wink)"
+},
+"keyTerms": [
+{
+"lemma": "סוֹד",
+"gloss": "council"
+},
+{
+"lemma": "רִאשׁוֹן",
+"gloss": "first"
+},
+{
+"lemma": "יָשִׁישׁ",
+"gloss": "aged"
+},
+{
+"lemma": "תַּנְחוּמוֹת",
+"gloss": "consolations"
+}
+]
+}
+]

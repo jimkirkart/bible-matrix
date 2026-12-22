@@ -1,0 +1,129 @@
+{
+ "unit": "1Kgs-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Kgs.11.26a",
+   "field": "claim",
+   "value": "The narrator states that Jeroboam son of Nebat, an Ephraimite from Zeredah whose mother Zeruah was a widow, was Solomon's servant who lifted a hand against the king, and gives as the account of that rebellion Solomon's building of the Millo and closing of the breach of the city of David; Jeroboam was a mighty man of valour, and Solomon, seeing that the young man was industrious, appointed him over all the labour of the house of Joseph.",
+   "reason": "1Kgs 11:27 introduces the Millo and the breach with 'וְזֶה הַדָּבָר אֲשֶׁר־הֵרִים יָד בַּמֶּלֶךְ', presenting them as the account of the rebellion. The former claim reduced the Millo to the occasion on which Solomon noticed Jeroboam and omitted that framing."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.12.8a",
+   "finding": "comparative 'קָטָנִּי עָבָה מִמָּתְנֵי אָבִי' not recorded as priority ranking",
+   "reason": "The comparative 'עָבָה מִמָּתְנֵי' sets the size of a little finger against the size of loins. The governing rule excludes size contrasts from priority rankings, so the priority field correctly remains empty."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.12.18a",
+   "ref": "1Kgs.11.13",
+   "note": "'שֵׁבֶט אֶחָד אֶתֵּן לִבְנֶךָ' (11:13) / 'זוּלָתִי שֵׁבֶט־יְהוּדָה לְבַדּוֹ' (12:20); shared word 'שֵׁבֶט'. The text marks the division as the fulfilment of YHWH's word through Ahijah at 12:15.",
+   "reason": "Only the noun 'שֵׁבֶט' is shared, and the former note quoted only the wording of 12:20. The note now quotes both passages and names the fulfilment notice of 12:15 on which the fulfilment type rests."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.13.3a",
+   "ref": "1Kgs.13.3",
+   "reason": "The link points to 13:3, which lies inside the entry's own range (13:3-5), and has no target entry. The fulfilment of the sign within 13:5 is already recorded in the form field, so the self-link is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.13.15a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "old prophet of Bethel",
+    "mediator": null
+   },
+   "reason": "The text calls the speaker 'נָבִיא' (13:11, 13:18), and the entries 13:26a and 13:29a type the same man 'prophet'. The type 'human' was inconsistent with both."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.14.5a",
+   "ref": "1Kgs.14.2",
+   "reason": "The two passages use different verbs for the disguise ('וְהִשְׁתַּנִּית' at 14:2, 'מִתְנַכֵּרָה' at 14:5-6) and share no wording, and the text draws no explicit connection between them. A link resting on theme alone is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.14.5a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Ahijah"
+   },
+   "reason": "14:5 opens with YHWH's own speech to Ahijah ('וַיהוָה אָמַר אֶל־אֲחִיָּהוּ'), and in 14:6 Ahijah speaks as one sent ('שָׁלוּחַ'). The speech is therefore divine speech with Ahijah as mediator, matching the typing of the continuation at 14:7a."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.15.29a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Jeroboam",
+     "ref": "1Kgs.15.30",
+     "note": "'חַטֹּאות יָרָבְעָם אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל' and 'בְּכַעְסוֹ אֲשֶׁר הִכְעִיס אֶת־יְהוָה'"
+    }
+   ],
+   "reason": "In 15:30 the narrator states the sins of Jeroboam, his causing Israel to sin, and his provocation of YHWH. This is an explicit evaluation, which the empty field omitted."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.16.7a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Baasha",
+     "ref": "1Kgs.16.7",
+     "note": "'כָּל־הָרָעָה אֲשֶׁר־עָשָׂה בְּעֵינֵי יְהוָה לְהַכְעִיסוֹ בְּמַעֲשֵׂה יָדָיו'"
+    }
+   ],
+   "reason": "In 16:7 the narrator judges Baasha's deeds as evil in YHWH's eyes and as provoking him. The empty evaluations field omitted this."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.16.11a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Baasha and Elah",
+     "ref": "1Kgs.16.13",
+     "note": "'כָּל־חַטֹּאות בַּעְשָׁא וְחַטֹּאות אֵלָה בְנוֹ אֲשֶׁר חָטְאוּ וַאֲשֶׁר הֶחֱטִיאוּ אֶת־יִשְׂרָאֵל' ... 'לְהַכְעִיס אֶת־יְהוָה אֱלֹהֵי יִשְׂרָאֵל בְּהַבְלֵיהֶם'"
+    }
+   ],
+   "reason": "In 16:13 the narrator states the sins of Baasha and Elah, their causing Israel to sin, and their provoking YHWH with their vanities. The empty evaluations field omitted this."
+  },
+  {
+   "op": "retarget",
+   "id": "1Kgs.13.29a",
+   "ref": "2Kgs.23.18",
+   "new": "2Kgs.23.16",
+   "note": "'הַדָּבָר אֲשֶׁר קָרָא בִּדְבַר יְהוָה עַל־הַמִּזְבֵּחַ' (1Kgs 13:32) / 'כִּדְבַר יְהוָה אֲשֶׁר קָרָא אִישׁ הָאֱלֹהִים' (2Kgs 23:16)",
+   "reason": "The former note paraphrased 2Kgs 23:18 and quoted no shared original wording. The text marks the fulfilment of the word cried against the Bethel altar at 2Kgs 23:16 with 'כִּדְבַר יְהוָה אֲשֶׁר קָרָא', so the link now points there and quotes the wording both passages share."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.13.6a",
+   "field": "ambiguity",
+   "value": null,
+   "reason": "Jeroboam's calling YHWH 'אֱלֹהֶיךָ' (your God) is a plain feature of the wording that admits no competing reading. It is an observation, not an ambiguity, so the field is cleared."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.12.21a",
+   "finding": "1Kgs.12.21 (verse): ENG reads 'be assembled' for 'he assembled'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.14.17a",
+   "finding": "Mechanical candidate 1Kgs.14.17a -> 14.12 ('וְהַנַּעַר מֵת') is acceptable; not counted",
+   "reason": "The audit itself judges the link acceptable and records no fault."
+  }
+ ],
+ "unitemised": []
+}

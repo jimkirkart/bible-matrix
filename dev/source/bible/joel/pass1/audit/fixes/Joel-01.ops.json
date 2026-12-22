@@ -1,0 +1,140 @@
+{
+ "unit": "Joel-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Joel.1.8a",
+   "field": "claim",
+   "value": "An unnamed addressee (feminine singular) is told to wail like a young woman in sackcloth for the husband of her youth, because grain and drink offerings are cut off from YHWH's house, priests mourn, and field, grain, wine and oil are ruined.",
+   "reason": "The imperative אֱלִי is feminine singular and its addressee is not named in the text; the old claim supplied 'the land'."
+  },
+  {
+   "op": "set",
+   "id": "Joel.1.8a",
+   "field": "addressee",
+   "value": "unnamed (feminine singular imperative אֱלִי)",
+   "reason": "The text does not name the addressee of אֱלִי; 'the land / Judah' was an inference."
+  },
+  {
+   "op": "set",
+   "id": "Joel.1.8a",
+   "field": "ambiguity",
+   "value": "The feminine-singular addressee of אֱלִי is not named; the land, Zion or the community are possible referents.",
+   "reason": "Records the unresolved addressee, which the old entry resolved silently."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.1.15a",
+   "ref": "Ezek.30.2",
+   "note": "Ezek 30.2 הֵילִילוּ הָהּ לַיּוֹם; Joel 1.15 אֲהָהּ לַיּוֹם; in both the cry is followed by the nearness of the day (Ezek 30.3, Joel 1.15)",
+   "reason": "כִּי־קָרוֹב יוֹם stands in Ezek 30.3, not 30.2; the note now quotes only the wording of 30.2, beside Joel's form."
+  },
+  {
+   "op": "set",
+   "id": "Joel.2.3a",
+   "field": "claim",
+   "value": "Joel describes the advancing host: fire before it, flame behind, the land like the garden of Eden before and a desolate wilderness after, none escaping; its appearance is like horses, it runs like horsemen, and it sounds like chariots and crackling fire, like a mighty people arrayed for battle.",
+   "reason": "Joel 2.5 reads כְּעַם עָצוּם עֱרוּךְ מִלְחָמָה, a simile ('like a mighty people'); the old claim made it a plain identification."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.2.3a",
+   "ref": "Gen.2.8",
+   "note": "Gen 2.8 גַּן־בְעֵדֶן; Joel 2.3 כְּגַן־עֵדֶן: the land before the host compared to the garden of Eden",
+   "reason": "The old note quoted גַּן־בְּעֵדֶן, which is not the pointing of Gen 2.8 (גַּן־בְעֵדֶן); the link is kept because Joel names the garden of Eden, and the note now quotes both forms."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.2.10a",
+   "ref": "Mal.3.2",
+   "note": "Mal 3.2 וּמִי מְכַלְכֵּל אֶת־יוֹם בּוֹאוֹ; Joel 2.11 וּמִי יְכִילֶנּוּ of יוֹם־יְהוָה (shared root כול: who can endure the day)",
+   "reason": "The verbs differ in form (מְכַלְכֵּל, יְכִילֶנּוּ) but share the root כול in the same question about enduring the day; the note now quotes both forms and states the shared root."
+  },
+  {
+   "op": "retype",
+   "id": "Joel.2.10a",
+   "ref": "Mal.3.2",
+   "type": "callback",
+   "reason": "The passages share a root and a question, not a repeated phrase, so 'repetition' overstated the relation."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.3.1a",
+   "ref": "Num.11.29",
+   "note": "Num 11.29 כָּל־עַם יְהוָה נְבִיאִים כִּי־יִתֵּן יְהוָה אֶת־רוּחוֹ עֲלֵיהֶם; Joel 3.1 אֶשְׁפּוֹךְ אֶת־רוּחִי … וְנִבְּאוּ (shared root נבא and רוּחַ of YHWH given to the people)",
+   "reason": "The link shares the collocation of YHWH's spirit given to the whole people with the root נבא, not only a theme; it is kept, and the note now quotes the actual forms in both passages and states the shared roots."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.3.5a",
+   "ref": "Obad.1.17",
+   "note": "Obad 1.17 וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה; Joel 3.5 בְּהַר־צִיּוֹן וּבִירוּשָׁלִַם תִּהְיֶה פְלֵיטָה; the text does not say whether כַּאֲשֶׁר אָמַר יְהוָה refers to this saying",
+   "reason": "The old note said Joel cites Obadiah 'as YHWH said', identifying the prior saying, while the entry's ambiguity field correctly states that the text does not identify it; the shared wording is real and is kept."
+  },
+  {
+   "op": "retype",
+   "id": "Joel.3.5a",
+   "ref": "Obad.1.17",
+   "type": "repetition",
+   "reason": "Since the text does not identify the saying referred to by כַּאֲשֶׁר אָמַר יְהוָה, the link rests on shared wording and is typed repetition, not back_reference."
+  },
+  {
+   "op": "set",
+   "id": "Joel.4.1a",
+   "field": "flag",
+   "value": {
+    "reason": "ketiv אשוב with qere אָשִׁיב in 4.1 (the ketiv is confirmed in the printed text); the two readings differ in sense ('return' / 'restore')"
+   },
+   "reason": "The divergence field records a ketiv/qere difference but no flag was set; a recorded divergence must carry a flag."
+  },
+  {
+   "op": "retype",
+   "id": "Joel.4.13a",
+   "ref": "Rev.14.15",
+   "type": "callback",
+   "reason": "Rev 14.15 has no quotation formula and does not reproduce Joel's wording as a citation; the parallel command to send the sickle because the harvest is ripe is a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.4.13a",
+   "ref": "Rev.14.15",
+   "note": "Rev 14.15 Πέμψον τὸ δρέπανόν σου … ὅτι ἐξηράνθη ὁ θερισμὸς; Joel 4.13 שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר",
+   "reason": "The old note's Greek did not match the printed casing and accent (Πέμψον, θερισμὸς); the note now quotes Rev 14.15 as printed and gives Joel's wording."
+  },
+  {
+   "op": "renote",
+   "id": "Joel.4.18a",
+   "ref": "Joel.1.5",
+   "note": "1.5 עַל־עָסִיס כִּי נִכְרַת מִפִּיכֶם; 4.18 יִטְּפוּ הֶהָרִים עָסִיס",
+   "reason": "The old note ('cut off now restored') was the analyst's interpretation; the note now quotes the shared word עָסִיס in both verses without comment."
+  },
+  {
+   "op": "retype",
+   "id": "Joel.4.18a",
+   "ref": "Joel.1.5",
+   "type": "repetition",
+   "reason": "Joel 4.18 does not refer back to 1.5; the link rests on the repeated word עָסִיס, so back_reference is replaced by repetition."
+  },
+  {
+   "op": "set",
+   "id": "Joel.4.19a",
+   "field": "claim",
+   "value": "It is declared that Egypt and Edom will become desolate because of the violence done to the sons of Judah, in that they shed innocent blood בְּאַרְצָם ('in their land', whose land is not specified); Judah and Jerusalem will be inhabited forever; YHWH will treat their blood (as unavenged / acquit it) and YHWH dwells in Zion.",
+   "reason": "בְּאַרְצָם may refer to Judah's land or to the land of Egypt and Edom; the old claim resolved it as Judah's without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Joel.4.19a",
+   "field": "ambiguity",
+   "value": "The suffix of בְּאַרְצָם in 4.19 may refer to the sons of Judah or to Egypt and Edom.",
+   "reason": "Records the open referent of בְּאַרְצָם."
+  },
+  {
+   "op": "nochange",
+   "id": "Joel.2.15a",
+   "finding": "Joel.2.17 (verse): the ENG line reads 'Spare thy people, O LORD' with a lower-case divine pronoun.",
+   "reason": "The entry's own fields are unaffected; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the capitalisation in the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  }
+ ],
+ "unitemised": []
+}

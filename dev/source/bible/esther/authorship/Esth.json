@@ -1,0 +1,873 @@
+{
+ "book": "Esth",
+ "name": "Esther",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Esth 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+1%3A1&version=NASB",
+   "states": "\"Now it took place in the days of Ahasuerus, the Ahasuerus who reigned from India to Cush over 127 provinces\"",
+   "bearing": "The opening identifies the king for the hearer and speaks of 'the days of Ahasuerus' as a defined period. Whether this implies that the reign had ended at the time of writing is inference, not statement."
+  },
+  {
+   "ref": "Esth 1:3; 2:16; 3:7",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+3%3A7&version=NASB",
+   "states": "Events dated to the third, seventh and twelfth years of Ahasuerus.",
+   "bearing": "The text's own chronology for the setting (relative regnal years, no absolute date)."
+  },
+  {
+   "ref": "Esth 2:23; 6:1",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+6%3A1&version=NASB",
+   "states": "Mordecai's report 'was written in the Book of the Chronicles in the king's presence'; the king has 'the book of records, the chronicles' read to him.",
+   "bearing": "The narrative knows of Persian court records; it does not say that the book was drawn from them."
+  },
+  {
+   "ref": "Esth 9:20-22",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+9%3A20-22&version=NASB",
+   "states": "\"Then Mordecai recorded these events, and he sent letters to all the Jews who were in all the provinces of King Ahasuerus, both near and far\", obliging them to celebrate the 14th and 15th of Adar.",
+   "bearing": "The only statement of writing by a character. Whether 'recorded these events' refers to the book as we have it, to a narrative source, or to the content of the letters is not stated; Pass 1 records the ambiguity and does not resolve it."
+  },
+  {
+   "ref": "Esth 9:26-28",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+9%3A26-28&version=NASB",
+   "states": "The days are called Purim 'because of all the instructions in this letter'; they are to be 'remembered and celebrated throughout every generation, every family, every province and every city'.",
+   "bearing": "Stated purpose clause: perpetual remembrance and observance."
+  },
+  {
+   "ref": "Esth 9:29-32",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+9%3A29-32&version=NASB",
+   "states": "\"Then Queen Esther ... with Mordecai the Jew, wrote with full authority to confirm this second letter about Purim\"; letters were sent to 'all the Jews, to the 127 provinces'; 'The command of Esther established these customs for Purim, and it was written in the book.'",
+   "bearing": "Names Esther and Mordecai as writers of the Purim letters and says the command 'was written in the book'. Which book is meant is not identified."
+  },
+  {
+   "ref": "Esth 10:2",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+10%3A2&version=NASB",
+   "states": "\"And all the accomplishments of his authority and strength, and the full account of the greatness of Mordecai ... are they not written in the Book of the Chronicles of the Kings of Media and Persia?\"",
+   "bearing": "Appeals to an external royal record (the formula of Kings and Chronicles). It names a source for further detail, not the author of Esther."
+  },
+  {
+   "ref": "Esth (Hebrew text, whole)",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+1&version=NASB",
+   "states": "The Hebrew text does not use the divine name or any term for God.",
+   "bearing": "A feature of the text relevant to purpose and reception (contrast the Greek Additions); stated as an observation, not interpreted here."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Greek Esther 11:1 (Addition F 11, colophon)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+11%3A1&version=NRSVUE",
+   "states": "In the fourth year of the reign of Ptolemy and Cleopatra, Dositheus, who said he was a priest and Levite, and his son Ptolemy brought the preceding letter of Purim, which they said was genuine and had been translated by Lysimachus son of Ptolemy, one of the residents of Jerusalem.",
+   "bearing": "Attests a Greek translation made in Jerusalem and brought to Egypt in a Ptolemaic fourth year; the USCCB note (fetched) places this between 116 and 48 BC because several Ptolemies had wives named Cleopatra. A terminus for the Greek form; the Hebrew must precede it. Text checked through the USCCB NABRE page (fetched)."
+  },
+  {
+   "ref": "2 Macc 15:36",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+15%3A36&version=NRSVUE",
+   "states": "The day of Nicanor's defeat is fixed on the thirteenth of Adar, 'the day before Mordecai's day'.",
+   "bearing": "The earliest attestation in the canon of the festival associated with Mordecai (date of 2 Maccabees not established in this pass)."
+  },
+  {
+   "ref": "Sir 44-49",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+49&version=NRSVUE",
+   "states": "The 'Praise of the Fathers' names Zerubbabel, Jeshua and Nehemiah (49:11-13) but not Esther or Mordecai.",
+   "bearing": "Silence only; it cannot by itself establish that Sirach did not know the book."
+  },
+  {
+   "ref": "New Testament",
+   "link": null,
+   "states": "No New Testament text cites or names Esther or Mordecai (analyst's search of the canon in this pass).",
+   "bearing": "No canonical attribution outside the book itself apart from the Greek Additions and 2 Macc 15:36."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "\"The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.\"",
+   "direct_or_inference": "Direct (tradition)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles.",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.38-41",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets since then.",
+   "direct_or_inference": "Direct (for the principle); which books he counts among the thirteen is not stated and is inference",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 11.184-296",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "'After the death of Xerxes, the kingdom came to be transferred to his son Cyrus, whom the Greeks called Artaxerxes' (11.184); the Esther narrative follows in this reign. The opening section, as fetched, does not name Esther; the identification of the narrative that follows is from the range 11.184-296.",
+   "direct_or_inference": "Direct (the king is Artaxerxes, Xerxes' son)",
+   "link": "https://lexundria.com/j_aj/11.184-11.186/wst",
+   "verified": "fetched (11.184-186 only)"
+  },
+  {
+   "witness": "Melito of Sardis, list preserved in Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170",
+   "states": "Melito's list (fetched): the five books of Moses; Jesus Nave, Judges, Ruth; four books of Kingdoms, two of Chronicles; the Psalms of David; Solomon's Proverbs (also called Wisdom); Ecclesiastes, Song of Songs, Job; Isaiah, Jeremiah; the Twelve in one book; Daniel, Ezekiel, Esdras. Esther is not named.",
+   "direct_or_inference": "Direct (to be verified by opening the text)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Dead Sea Scrolls (absence)",
+   "tier": 2,
+   "date": "Qumran deposit c. 3rd c. BC - AD 68",
+   "states": "No copy of Esther has been identified among the Qumran manuscripts. The linked blog (opened) lists five explanations given by S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance of preservation; the community's lack of interest in a book with a heroine; objection to a Jewish woman marrying a Gentile king; the book being unknown in the land of Israel; composition too late for inclusion.",
+   "direct_or_inference": "Direct (absence); the reason is inference",
+   "link": "https://www.bibleplaces.com/blog/2012/05/why-no-esther-in-dead-sea-scrolls/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "Includes 'Esther, Esther' among the twenty-two books of the Hebrews.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Megillah 7a",
+   "tier": 5,
+   "date": "amoraic discussion of tannaitic opinions, compiled c. AD 500",
+   "states": "Rab Judah in Samuel's name: '[The scroll] of Esther does not make the hands unclean'; the Gemara asks whether Samuel thereby holds that Esther was not composed under the holy spirit, and answers that it was composed to be recited, not to be written. Tannaim prove its inspiration from verses: R. Eleazar ('And Haman said in his heart'), R. Akiba, R. Meir ('the thing became known to Mordecai'), R. Jose b. Durmaskith ('on the spoil they laid not their hands') and Samuel ('they confirmed and took upon them', 9:27); Raba holds only Samuel's proof irrefutable.",
+   "direct_or_inference": "Direct (as a record of a debate over the book's inspiration and status)",
+   "link": "https://www.halakhah.com/pdf/moed/Megilah.pdf",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 4,
+   "date": "AD 367 (after the AD 300 limit of the early Christian writers category; recorded as later reception)",
+   "states": "Reported by the auditor to place Esther outside the canon, among books to be read. Text not yet opened.",
+   "direct_or_inference": "Direct (if verified)",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched; NPNF translation of Athanasius, Festal Letter 39"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The book is a crafted court narrative whose genre is debated (historical account vs. festive or comic story); composition in the late Persian or early Hellenistic period.",
+   "holders": "Michael V. Fox, Character and Ideology in the Book of Esther (review returned by search); Adele Berlin, 'The Book of Esther and Ancient Storytelling', JBL 120 (2001)",
+   "basis": "Literary features (banquets, reversals, Persian court colour), the Purim aetiology, absence of God; Persian loanwords and absence of Greek influence in the Hebrew are commonly cited for a pre-Hellenistic or early Hellenistic date. Position recorded from the works named; the pages were not opened in this pass.",
+   "tier": 6,
+   "link": "https://www.sbl-site.org/assets/pdfs/presidentialaddresses/JBL120_1_1Berlin2000.pdf",
+   "verified": "fetched; full text of Berlin's article (JBL 120/1 [2001] 3-14); Fox's book not opened"
+  },
+  {
+   "position": "Ahasuerus is Xerxes I (486-465 BC); the account is historical and was written in the Persian period, possibly by a contemporary.",
+   "holders": "Conservative commentators (e.g. Joyce Baldwin, Tyndale OT Commentaries); no page opened in this pass",
+   "basis": "Equation of Hebrew 'Ahashwerosh' with Old Persian Khshayarsha (Xerxes); knowledge of Susa and Persian administration. Not linked in this pass.",
+   "tier": 6,
+   "link": "https://mail.biblicalstudies.org.uk/pdf/evangel/03-4_017.pdf",
+   "verified": "fetched; review page: A. R. Millard, review of Joyce G. Baldwin, Esther (Tyndale Old Testament Commentaries, Inter-Varsity Press, 1984), Evangel 3.4 (1985), 17; bibliographic details also confirmed by the Logos product page https://www.logos.com/product/48765/esther"
+  },
+  {
+   "position": "Review (Shofar, 2003) of M. V. Fox, Character and Ideology in the Book of Esther: Fox remains sceptical of the historicity of the Esther story; the review gives no date of composition.",
+   "holders": "Review of Fox in the University of Pennsylvania repository",
+   "basis": "Returned by search for Fox's position; not opened.",
+   "tier": 6,
+   "link": "https://repository.upenn.edu/handle/20.500.14332/37780",
+   "verified": "fetched; University of Pennsylvania repository record of a review in Shofar (2003)"
+  }
+ ],
+ "conflicts": [
+  "Identity of the king: the Hebrew text names Ahasuerus (commonly equated with Xerxes I); the Greek Esther and Josephus (Antiquities 11.184: 'his son Cyrus, whom the Greeks called Artaxerxes') name Artaxerxes. The 'then' date differs by about two decades depending on which is followed.",
+  "Authorship: the book names Mordecai (9:20) and Esther with Mordecai (9:29) as writers of letters and records, but nowhere names the author of the book; Baba Bathra 15a assigns the writing of the Scroll of Esther to the Men of the Great Assembly.",
+  "Canonical reception: Baba Bathra 14b places Esther in the Hagiographa; Melito's list omits it (fetched); no copy is known from Qumran; the New Testament does not cite it. These are recorded side by side without harmonization.",
+  "The Hebrew text contains no reference to God; the Greek Additions (EsthGk) contain prayers and explicit references to God. The two forms of the book are received differently in different canons.",
+  "Origen lists Esther among the twenty-two books (EH 6.25); Melito's list omits it (EH 4.26); b. Megillah 7a records a debate over whether it was composed under the holy spirit, with Samuel holding that it does not make the hands unclean; Athanasius (Festal Letter 39, reported by the auditor, unverified) places it outside the canon. Recorded side by side."
+ ],
+ "author": {
+  "summary": "Not named in the book. Mordecai and Esther write the Purim letters (9:20, 29); Baba Bathra 15a: the Men of the Great Assembly.",
+  "detail": "The book does not state who composed it. Esth 9:20 says that Mordecai 'recorded these events' and sent letters; 9:29-32 has Esther and Mordecai write with full authority to confirm the second letter, and says Esther's command 'was written in the book'. These statements establish that the narrative claims written records by its principal characters; they do not identify the author of the narrative itself, and the referent of 'these events' is ambiguous. Esth 10:2 refers the hearer to the Chronicles of the Kings of Media and Persia for more. Baba Bathra 15a (Jewish tradition) assigns the writing of the Scroll of Esther to the Men of the Great Assembly. The Greek colophon names the translator (Lysimachus son of Ptolemy, of Jerusalem), not the author. Critical scholarship regards the author as an anonymous Jewish writer of the Persian or early Hellenistic diaspora (modern critical scholarship, inference from features). Unknown stays unknown: the author is not established by direct evidence."
+ },
+ "composition_date": {
+  "summary": "Not established. After the events (12th year of Ahasuerus or later); before the Greek translation reached Egypt (colophon: between 116 and 48 BC).",
+  "detail": "The text gives no date of writing. The earliest possible point is after the latest event narrated (the twelfth year of Ahasuerus, 3:7, and the following Adar). If Ahasuerus is Xerxes I, that is c. 473 BC; if Artaxerxes I (Greek Esther, Josephus), c. 453 BC. Baba Bathra 15a's attribution to the Men of the Great Assembly carries no absolute date. The Greek colophon dates the arrival of the Greek version in Egypt to a 'fourth year of Ptolemy and Cleopatra', placed between 116 and 48 BC by the USCCB note (fetched); the Hebrew book existed before that. Scholarship commonly assigns composition to the late Persian or early Hellenistic period (modern critical scholarship; holders named above). No narrower range is established by direct evidence."
+ },
+ "original_audience": {
+  "summary": "The Jews in the provinces of the Persian king, 'near and far' (9:20, 30), obliged to keep Purim.",
+  "detail": "The Purim letters within the book are addressed to 'all the Jews who were in all the provinces of King Ahasuerus, both near and far' (9:20) and 'to all the Jews, to the 127 provinces' (9:30). That the book itself was addressed to the same diaspora communities is inference from its content and purpose clauses; the book does not name its own addressee. The Greek colophon shows that a Greek form was brought from Jerusalem to the Jews of Ptolemaic Egypt (a later audience).",
+  "basis": "direct for the letters (Esth 9:20, 9:30); inference for the book as a whole; Greek reception direct (Greek Esther 11:1)"
+ },
+ "purpose_then": {
+  "summary": "To establish and authorize the annual observance of Purim on 14-15 Adar and to record its occasion.",
+  "detail": "The book's own purpose clauses: the days are to be 'remembered and celebrated throughout every generation, every family, every province and every city' (9:28), named Purim 'because of all the instructions in this letter' (9:26), confirmed by Esther's and Mordecai's second letter (9:29), and the customs 'written in the book' (9:32). The book closes by commending Mordecai, who 'sought the good of his people and spoke for the welfare of his whole nation' (10:3). Any further purpose (e.g. a theology of hidden providence, or a model for diaspora life) is interpretation and is not stated by the text."
+ },
+ "function_in_corpus": {
+  "summary": "Positioned among the Writings (Baba Bathra 14b); not cited in the NT; expanded in the Greek canon; Mordecai's day noted in 2 Macc 15:36.",
+  "detail": "The canon gives no explicit statement of the book's function beyond its own Purim clauses. Positioning: Baba Bathra 14b lists it in the Hagiographa between Daniel and Ezra. Use: 2 Macc 15:36 dates Nicanor's day as 'the day before Mordecai's day', showing the festival known as a fixed calendar point. The Greek form (EsthGk) adds prayers, dreams, royal letters and a colophon, and so becomes a distinct canonical text in the Greek tradition. The New Testament does not cite or name the book."
+ },
+ "certainty": [
+  {
+   "claim": "The book does not name its author.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Mordecai and Esther wrote the Purim letters described in ch. 9.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (the text's own claim)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Mordecai wrote the book.",
+   "tiers": "scripture (9:20, ambiguous)",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  },
+  {
+   "claim": "The Men of the Great Assembly wrote it.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Direct (tradition)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "A Greek form existed and reached Egypt between 116 and 48 BC.",
+   "tiers": "scripture (EsthGk colophon), modern critical scholarship",
+   "direct_or_inference": "Direct for the arrival; the year depends on which Ptolemy is meant",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Ahasuerus is Xerxes I.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference (philological)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Composition date.",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Referent of 'these events' in Esth 9:20 and of 'the book' in 9:32.",
+  "Josephus, Antiquities 11.184 opened on 2026-12-11 (Artaxerxes, son of Xerxes); the rest of 11.184-296 not opened.",
+  "Melito's list (EH 4.26) and Origen's list (EH 6.25) opened on 2026-12-11 and recorded (resolved). Athanasius, Festal Letter 39, remains to be opened and quoted.",
+  "Which Ptolemy and Cleopatra the colophon means (proposals include 114/113, 78/77, 49/48 BC; E. Bickerman's article on the colophon is known to the analyst but was not located by search in this pass).",
+  "Open Fox, Berlin and a conservative commentary to confirm the positions attributed to them.",
+  "Relation of the Hebrew text to the Greek Alpha-text and the LXX (carried to the EsthGk file).",
+  "Whether Mishnah Megillah or other early Jewish sources state anything about authorship."
+ ],
+ "timeline": {
+  "then": {
+   "from": -483,
+   "to": -452,
+   "basis": "Third to twelfth year of Ahasuerus (1:3; 3:7) and the following Adar; absolute years depend on the identity of the king.",
+   "positions": [
+    {
+     "label": "Ahasuerus = Xerxes I (486-465 BC): years 3-12 plus following Adar; identification and years: modern scholarship and the analyst's reckoning",
+     "from": -483,
+     "to": -473,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "King = Artaxerxes (Greek Esther; Josephus AJ 11.184, fetched), if Artaxerxes I (465-424 BC); regnal years: analyst's reckoning (conventional)",
+     "from": -462,
+     "to": -452,
+     "tiers": "scripture (EsthGk), first-century writers"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": null,
+   "basis": "Not established. Positions: after the events (inference from 9:20), with the upper bound closed by the earliest attestation (the Greek colophon, by 48 BC at the latest); the Men of the Great Assembly (no date given); late Persian or early Hellenistic composition (Fox, Berlin and others; no limits given). The undated positions leave the lane open on both sides. The Greek translation is a delivery to a later audience, recorded in the read lane, not a composition position.",
+   "positions": [
+    {
+     "label": "After the events; Mordecai's record (9:20), if it is the book (inference). Upper bound: earliest attestation, the Greek Esther colophon (Greek translation brought to Egypt, 116-48 BC; the later year taken), c. 48 BC",
+     "from": -473,
+     "to": -48,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Men of the Great Assembly (Baba Bathra 15a); no absolute date given",
+     "from": null,
+     "to": null,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Late Persian or early Hellenistic composition (Fox, Berlin and others)",
+     "from": null,
+     "to": null,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": null,
+   "basis": "Not established for the Hebrew book. The read lane mirrors the written positions; the Greek colophon states a delivery of the Greek form to the Jews of Egypt between 116 and 48 BC.",
+   "positions": [
+    {
+     "label": "Jews of the Persian provinces receive the Purim letters (9:20, 30) (letters within the narrative; reception of the book is inference); upper bound as for the written position (c. 48 BC)",
+     "from": -473,
+     "to": -48,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Greek Esther delivered to the Jews of Ptolemaic Egypt (colophon, Greek Esther 11:1; years per the USCCB note): a stated delivery of the Greek form",
+     "from": -116,
+     "to": -48,
+     "tiers": "scripture (EsthGk), modern critical scholarship"
+    },
+    {
+     "label": "Readers of the book written by the Men of the Great Assembly (Baba Bathra 15a); no date given",
+     "from": null,
+     "to": null,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Readers of a late Persian or early Hellenistic composition (Fox, Berlin and others); no limits given",
+     "from": null,
+     "to": null,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": -48,
+   "witness": "Greek Esther colophon (Addition F 11): Greek form brought to Egypt in a fourth year of Ptolemy and Cleopatra, 116-48 BC (USCCB note); 2 Macc 15:36 attests 'Mordecai's day' (date of 2 Maccabees not established)."
+  }
+ },
+ "books_json": {
+  "author": "Not named; Mordecai and Esther write the Purim letters (9:20, 29); Baba Bathra 15a: Men of the Great Assembly",
+  "certainty": "Author unknown; date not established (after Ahasuerus' 12th year; before Greek colophon, 116-48 BC)",
+  "basis": "Esth 9:20-32 (Mordecai's and Esther's letters; 'written in the book'); 10:2 (Chronicles of Media and Persia); Greek Esther 11:1 colophon (Lysimachus, Ptolemy and Cleopatra); Baba Bathra 15a; b. Megillah 7a (inspiration debated); Josephus AJ 11.184 (Artaxerxes); Origen lists it, Melito omits it; absent from Qumran; not cited in the NT.",
+  "audience": "The Jews in all the provinces of the Persian king, 'near and far' (9:20, 30), bound to keep Purim; the Greek form later reached the Jews of Egypt.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. \"The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.\" Evidence: Direct (tradition).",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles. Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets … Evidence: Direct (for the principle); which books he counts among the thirteen is not stated and is inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.184-296 (c. AD 93-94). Source type: first-century writers. 'After the death of Xerxes, the kingdom came to be transferred to his son Cyrus, whom the Greeks called Artaxerxes' (11.184); the Esther narrative follows in this reign. The opening section, as fetched, does not name Esther; the identification of the … Evidence: Direct (the king is Artaxerxes, Xerxes' son).",
+    "link": "https://lexundria.com/j_aj/11.184-11.186/wst",
+    "verified": "fetched (11.184-186 only)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list preserved in Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Melito's list (fetched): the five books of Moses; Jesus Nave, Judges, Ruth; four books of Kingdoms, two of Chronicles; the Psalms of David; Solomon's Proverbs (also called Wisdom); Ecclesiastes, Song of Songs, Job; Isaiah, Jeremiah; the Twelve in one book; … Evidence: Direct (to be verified by opening the text).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dead Sea Scrolls (absence) (Qumran deposit c. 3rd c. BC - AD 68). Source type: material evidence. No copy of Esther has been identified among the Qumran manuscripts. The linked blog (opened) lists five explanations given by S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance of preservation; the community's lack of interest in a book with a … Evidence: Direct (absence); the reason is inference.",
+    "link": "https://www.bibleplaces.com/blog/2012/05/why-no-esther-in-dead-sea-scrolls/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Includes 'Esther, Esther' among the twenty-two books of the Hebrews. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Megillah 7a (amoraic discussion of tannaitic opinions, compiled c. AD 500). Source type: early versions and Jewish tradition. Rab Judah in Samuel's name: '[The scroll] of Esther does not make the hands unclean'; the Gemara asks whether Samuel thereby holds that Esther was not composed under the holy spirit, and answers that it was composed to be recited, not to be written. Tannaim … Evidence: Direct (as a record of a debate over the book's inspiration and status).",
+    "link": "https://www.halakhah.com/pdf/moed/Megilah.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (after the AD 300 limit of the early Christian writers category; recorded as later reception)). Source type: early Christian writers to c. AD 300. Reported by the auditor to place Esther outside the canon, among books to be read. Text not yet opened. Evidence: Direct (if verified).",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched; NPNF translation of Athanasius, Festal Letter 39"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: The book is a crafted court narrative whose genre is debated (historical account vs. festive or comic story); composition in the late Persian or early Hellenistic period. Held by: Michael V. Fox, Character and Ideology in the Book of Esther (review returned by search); Adele Berlin, 'The Book of Esther and Ancient …. Basis: Literary features (banquets, reversals, Persian court colour), the Purim aetiology, absence of God; Persian loanwords and absence of Greek influence in the Hebrew are commonly cited for a …",
+    "link": "https://www.sbl-site.org/assets/pdfs/presidentialaddresses/JBL120_1_1Berlin2000.pdf",
+    "verified": "fetched; full text of Berlin's article (JBL 120/1 [2001] 3-14); Fox's book not opened"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Ahasuerus is Xerxes I (486-465 BC); the account is historical and was written in the Persian period, possibly by a contemporary. Held by: Conservative commentators (e.g. Joyce Baldwin, Tyndale OT Commentaries); no page opened in this pass. Basis: Equation of Hebrew 'Ahashwerosh' with Old Persian Khshayarsha (Xerxes); knowledge of Susa and Persian administration. Not linked in this pass.",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/evangel/03-4_017.pdf",
+    "verified": "fetched; review page: A. R. Millard, review of Joyce G. Baldwin, Esther (Tyndale Old Testament Commentaries, Inter-Varsity Press, 1984), Evangel 3.4 (1985), 17; bibliographic details also confirmed by the Logos product page https://www.logos.com/product/48765/esther"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Review (Shofar, 2003) of M. V. Fox, Character and Ideology in the Book of Esther: Fox remains sceptical of the historicity of the Esther story; the review gives no date of composition. Held by: Review of Fox in the University of Pennsylvania repository. Basis: Returned by search for Fox's position; not opened.",
+    "link": "https://repository.upenn.edu/handle/20.500.14332/37780",
+    "verified": "fetched; University of Pennsylvania repository record of a review in Shofar (2003)"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The book does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Mordecai and Esther wrote the Purim letters described in ch. 9.: confidence High; Direct (the text's own claim); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Mordecai wrote the book.: confidence Low; Inference; supported by scripture (9:20, ambiguous).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The Men of the Great Assembly wrote it.: confidence Contested; Direct (tradition); supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "A Greek form existed and reached Egypt between 116 and 48 BC.: confidence Moderate; Direct for the arrival; the year depends on which Ptolemy is meant; supported by scripture (EsthGk colophon), modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Ahasuerus is Xerxes I.: confidence Contested; Inference (philological); supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Composition date.: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Third to twelfth year of Ahasuerus (1:3; 3:7) and the following Adar; absolute years depend on the identity of the king. Positions: Ahasuerus = Xerxes I (486-465 BC): years 3-12 plus following Adar; identification and years: modern scholarship and the analyst's reckoning (483–473 BC; scripture; modern critical scholarship); King = Artaxerxes (Greek Esther; Josephus AJ 11.184, fetched), if Artaxerxes I (465-424 BC); regnal years: analyst's reckoning (conventional) (462–452 BC; scripture (EsthGk), first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: after the events (inference from 9:20), with the upper bound closed by the earliest attestation (the Greek colophon, by 48 BC at the latest); the Men of the Great Assembly (no date given); late Persian or early Hellenistic composition (Fox, Berlin and others; no limits given). The undated positions leave the lane open on both sides. The Greek translation is a delivery to a later audience, recorded in the read lane, not a composition position. Positions: After the events; Mordecai's record (9:20), if it is the book (inference). Upper bound: earliest attestation, the Greek Esther colophon (Greek translation brought to Egypt, 116-48 BC; the later year taken), c. 48 BC (473–48 BC; scripture); Men of the Great Assembly (Baba Bathra 15a); no absolute date given (not established; early versions and Jewish tradition); Late Persian or early Hellenistic composition (Fox, Berlin and others) (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: Not established for the Hebrew book. The read lane mirrors the written positions; the Greek colophon states a delivery of the Greek form to the Jews of Egypt between 116 and 48 BC. Positions: Jews of the Persian provinces receive the Purim letters (9:20, 30) (letters within the narrative; reception of the book is inference); upper bound as for the written position (c. 48 BC) (473–48 BC; scripture); Greek Esther delivered to the Jews of Ptolemaic Egypt (colophon, Greek Esther 11:1; years per the USCCB note): a stated delivery of the Greek form (116–48 BC; scripture (EsthGk), modern critical scholarship); Readers of the book written by the Men of the Great Assembly (Baba Bathra 15a); no date given (not established; early versions and Jewish tradition); Readers of a late Persian or early Hellenistic composition (Fox, Berlin and others); no limits given (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for the letters (Esth 9:20, 9:30); inference for the book as a whole; Greek reception direct (Greek Esther 11:1)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 483–452 BC. Written: not established. First received: not established."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (Soncino)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "USCCB NABRE, Esther 10 with Addition F and note on the colophon",
+   "link": "https://bible.usccb.org/bible/est/10",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito's canon (bible-researcher.com)",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "search"
+  },
+  {
+   "title": "Why no Esther in the Dead Sea Scrolls (BiblePlaces blog)",
+   "link": "https://www.bibleplaces.com/blog/2012/05/why-no-esther-in-dead-sea-scrolls/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Adele Berlin, The Book of Esther and Ancient Storytelling, JBL 120 (2001)",
+   "link": "https://www.sbl-site.org/assets/pdfs/presidentialaddresses/JBL120_1_1Berlin2000.pdf",
+   "verified": "search"
+  },
+  {
+   "title": "Review of Michael V. Fox, Character and Ideology in the Book of Esther",
+   "link": "https://repository.upenn.edu/handle/20.500.14332/37780",
+   "verified": "search"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Megillah (Soncino, halakhah.com PDF)",
+   "link": "https://www.halakhah.com/pdf/moed/Megilah.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 11.184-186 (Whiston), lexundria",
+   "link": "https://lexundria.com/j_aj/11.184-11.186/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; conflicts; unresolved[2]",
+   "change": "Added Origen's list (fetched), b. Megillah 7a (fetched, Soncino PDF), and Athanasius' Festal Letter 39 (verified 'none: reported by auditor, to be verified'); added the reception conflict.",
+   "reason": "Recording Melito's omission without Origen's inclusion left the reception evidence one-sided."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[3]; conflicts[0]; unresolved[1]",
+   "change": "Josephus, Ant. 11.184 fetched and quoted with link.",
+   "reason": "The witness had no link and was unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[4]",
+   "change": "Melito's list quoted (in paraphrase of the fetched NPNF page) and verified set to 'fetched'; link changed to the NPNF page opened in this correction.",
+   "reason": "The list had been recorded from search results only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "scholarship[0].verified",
+   "change": "Appended 'position from the analyst's prior knowledge, unverified'.",
+   "reason": "The works were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor); corpus-wide dating rule 3a, 3b, 3c",
+   "field": "timeline (then, written, read)",
+   "change": "Read position[0] relabelled (letters within the narrative); the Greek translation removed from written (a delivery, kept in read); the open upper bound of the post-events position closed by the earliest attestation (Greek colophon, c. 48 BC); read gains mirrors of the undated written positions; lanes recomputed; attestation recorded under timeline.attested.",
+   "reason": "The Purim letters are not the book; attestation and delivery are not composition; open positions leave the lane open."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "author.detail; composition_date.detail; tiers fields",
+   "change": "Bare tier numbers replaced by tier names (three prose phrases and 16 tiers fields).",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.written.from/to",
+   "change": "-473..-48 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.read.from/to",
+   "change": "-473..-48 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5]",
+   "change": "verified 'search' -> 'fetched'; states corrected from the opened page",
+   "reason": "Opened (BiblePlaces blog, 2012). It reports that 'a portion of every Old Testament book was discovered in the nearby caves with the exception of Esther' and lists five explanations from S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance; disinterest in a heroine; objection to marriage with a Gentile king; the book being unknown in the land; late composition. Statement aligned to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[5]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (BiblePlaces blog, 2012). It reports that 'a portion of every Old Testament book was discovered in the nearby caves with the exception of Esther' and lists five explanations from S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance; disinterest in a heroine; objection to marriage with a Gentile king; the book being unknown in the land; late composition. Statement aligned to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; position from the analyst's prior knowledge, unverified\" -> \"fetched; full text of Berlin's article (JBL 120/1 [2001] 3-14); Fox's book not opened\"",
+   "reason": "Berlin argues the author 'was not writing history; he was imitating the writing of history', calls Esther 'very comic', and writes 'I date the book to the Persian period'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/2806039.htm\"",
+   "reason": "Paragraph 7 places Esther with Wisdom, Sirach, Judith and Tobit among books 'not indeed included in the Canon, but appointed by the Fathers to be read', distinguishing them from 'the former' books that 'are included in the Canon'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; NPNF translation of Athanasius, Festal Letter 39\"",
+   "reason": "Paragraph 7 places Esther with Wisdom, Sirach, Judith and Tobit among books 'not indeed included in the Canon, but appointed by the Fathers to be read', distinguishing them from 'the former' books that 'are included in the Canon'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; University of Pennsylvania repository record of a review in Shofar (2003)\"",
+   "reason": "The record confirms a review of Fox's Character and Ideology in the Book of Esther bearing on the book's character, not on its date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].position",
+   "change": "\"Fox's book reviewed (bearing on date and character).\" -> \"Review (Shofar, 2003) of M. V. Fox, Character and Ideology in the Book of Esther: Fox remains sceptical of the historicity of the Esther story; the review gives no date of composition.\"",
+   "reason": "The page describes Fox as 'remaining skeptical about the historicity of the Esther story' and does not say when Esther was written."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "null -> \"https://mail.biblicalstudies.org.uk/pdf/evangel/03-4_017.pdf\"",
+   "reason": "The review reports that in Baldwin's commentary 'Ahasuerus is identified with Xerxes of the Greek historians beyond doubt' and that she does not accept the fiction or historical-novel readings, adding 'Where points can be checked it stands up well'; it does not address the date of composition or a contemporary author, so that clause of the position remains unconfirmed by this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "null -> \"fetched; review page: A. R. Millard, review of Joyce G. Baldwin, Esther (Tyndale Old Testament Commentaries, Inter-Varsity Press, 1984), Evangel 3.4 (1985), 17; bibliographic details also confirmed by the Logos product page https://www.logos.com/product/48765/esther\"",
+   "reason": "The review reports that in Baldwin's commentary 'Ahasuerus is identified with Xerxes of the Greek historians beyond doubt' and that she does not accept the fiction or historical-novel readings, adding 'Where points can be checked it stands up well'; it does not address the date of composition or a contemporary author, so that clause of the position remains unconfirmed by this page."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book. Mordecai and Esther write the Purim letters (9:20, 29); Baba Bathra 15a: the Men of the Great Assembly.",
+  "audience": "The Jews in the provinces of the Persian king, 'near and far' (9:20, 30), obliged to keep Purim.",
+  "purpose": "To establish and authorize the annual observance of Purim on 14-15 Adar and to record its occasion.",
+  "function": "Positioned among the Writings (Baba Bathra 14b); not cited in the NT; expanded in the Greek canon; Mordecai's day noted in 2 Macc 15:36.",
+  "dates": "Events: 483–452 BC. Written: not established. First received: not established.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. \"The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.\" Evidence: Direct (tradition).",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel and the Scroll of Esther, Ezra and Chronicles. Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books are credited; the prophets after Moses wrote thirteen books covering events down to Artaxerxes, who reigned after Xerxes; histories written since Artaxerxes are not given equal credit because there has been no exact succession of prophets … Evidence: Direct (for the principle); which books he counts among the thirteen is not stated and is inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.184-296 (c. AD 93-94). Source type: first-century writers. 'After the death of Xerxes, the kingdom came to be transferred to his son Cyrus, whom the Greeks called Artaxerxes' (11.184); the Esther narrative follows in this reign. The opening section, as fetched, does not name Esther; the identification of the … Evidence: Direct (the king is Artaxerxes, Xerxes' son).",
+    "link": "https://lexundria.com/j_aj/11.184-11.186/wst",
+    "verified": "fetched (11.184-186 only)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list preserved in Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Melito's list (fetched): the five books of Moses; Jesus Nave, Judges, Ruth; four books of Kingdoms, two of Chronicles; the Psalms of David; Solomon's Proverbs (also called Wisdom); Ecclesiastes, Song of Songs, Job; Isaiah, Jeremiah; the Twelve in one book; … Evidence: Direct (to be verified by opening the text).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dead Sea Scrolls (absence) (Qumran deposit c. 3rd c. BC - AD 68). Source type: material evidence. No copy of Esther has been identified among the Qumran manuscripts. The linked blog (opened) lists five explanations given by S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance of preservation; the community's lack of interest in a book with a … Evidence: Direct (absence); the reason is inference.",
+    "link": "https://www.bibleplaces.com/blog/2012/05/why-no-esther-in-dead-sea-scrolls/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Includes 'Esther, Esther' among the twenty-two books of the Hebrews. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Megillah 7a (amoraic discussion of tannaitic opinions, compiled c. AD 500). Source type: early versions and Jewish tradition. Rab Judah in Samuel's name: '[The scroll] of Esther does not make the hands unclean'; the Gemara asks whether Samuel thereby holds that Esther was not composed under the holy spirit, and answers that it was composed to be recited, not to be written. Tannaim … Evidence: Direct (as a record of a debate over the book's inspiration and status).",
+    "link": "https://www.halakhah.com/pdf/moed/Megilah.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (after the AD 300 limit of the early Christian writers category; recorded as later reception)). Source type: early Christian writers to c. AD 300. Reported by the auditor to place Esther outside the canon, among books to be read. Text not yet opened. Evidence: Direct (if verified).",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched; NPNF translation of Athanasius, Festal Letter 39"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: The book is a crafted court narrative whose genre is debated (historical account vs. festive or comic story); composition in the late Persian or early Hellenistic period. Held by: Michael V. Fox, Character and Ideology in the Book of Esther (review returned by search); Adele Berlin, 'The Book of Esther and Ancient …. Basis: Literary features (banquets, reversals, Persian court colour), the Purim aetiology, absence of God; Persian loanwords and absence of Greek influence in the Hebrew are commonly cited for a …",
+    "link": "https://www.sbl-site.org/assets/pdfs/presidentialaddresses/JBL120_1_1Berlin2000.pdf",
+    "verified": "fetched; full text of Berlin's article (JBL 120/1 [2001] 3-14); Fox's book not opened"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Ahasuerus is Xerxes I (486-465 BC); the account is historical and was written in the Persian period, possibly by a contemporary. Held by: Conservative commentators (e.g. Joyce Baldwin, Tyndale OT Commentaries); no page opened in this pass. Basis: Equation of Hebrew 'Ahashwerosh' with Old Persian Khshayarsha (Xerxes); knowledge of Susa and Persian administration. Not linked in this pass.",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/evangel/03-4_017.pdf",
+    "verified": "fetched; review page: A. R. Millard, review of Joyce G. Baldwin, Esther (Tyndale Old Testament Commentaries, Inter-Varsity Press, 1984), Evangel 3.4 (1985), 17; bibliographic details also confirmed by the Logos product page https://www.logos.com/product/48765/esther"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Review (Shofar, 2003) of M. V. Fox, Character and Ideology in the Book of Esther: Fox remains sceptical of the historicity of the Esther story; the review gives no date of composition. Held by: Review of Fox in the University of Pennsylvania repository. Basis: Returned by search for Fox's position; not opened.",
+    "link": "https://repository.upenn.edu/handle/20.500.14332/37780",
+    "verified": "fetched; University of Pennsylvania repository record of a review in Shofar (2003)"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The book does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Mordecai and Esther wrote the Purim letters described in ch. 9.: confidence High; Direct (the text's own claim); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Mordecai wrote the book.: confidence Low; Inference; supported by scripture (9:20, ambiguous).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The Men of the Great Assembly wrote it.: confidence Contested; Direct (tradition); supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "A Greek form existed and reached Egypt between 116 and 48 BC.: confidence Moderate; Direct for the arrival; the year depends on which Ptolemy is meant; supported by scripture (EsthGk colophon), modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Ahasuerus is Xerxes I.: confidence Contested; Inference (philological); supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Composition date.: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Third to twelfth year of Ahasuerus (1:3; 3:7) and the following Adar; absolute years depend on the identity of the king. Positions: Ahasuerus = Xerxes I (486-465 BC): years 3-12 plus following Adar; identification and years: modern scholarship and the analyst's reckoning (483–473 BC; scripture; modern critical scholarship); King = Artaxerxes (Greek Esther; Josephus AJ 11.184, fetched), if Artaxerxes I (465-424 BC); regnal years: analyst's reckoning (conventional) (462–452 BC; scripture (EsthGk), first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: after the events (inference from 9:20), with the upper bound closed by the earliest attestation (the Greek colophon, by 48 BC at the latest); the Men of the Great Assembly (no date given); late Persian or early Hellenistic composition (Fox, Berlin and others; no limits given). The undated positions leave the lane open on both sides. The Greek translation is a delivery to a later audience, recorded in the read lane, not a composition position. Positions: After the events; Mordecai's record (9:20), if it is the book (inference). Upper bound: earliest attestation, the Greek Esther colophon (Greek translation brought to Egypt, 116-48 BC; the later year taken), c. 48 BC (473–48 BC; scripture); Men of the Great Assembly (Baba Bathra 15a); no absolute date given (not established; early versions and Jewish tradition); Late Persian or early Hellenistic composition (Fox, Berlin and others) (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: Not established for the Hebrew book. The read lane mirrors the written positions; the Greek colophon states a delivery of the Greek form to the Jews of Egypt between 116 and 48 BC. Positions: Jews of the Persian provinces receive the Purim letters (9:20, 30) (letters within the narrative; reception of the book is inference); upper bound as for the written position (c. 48 BC) (473–48 BC; scripture); Greek Esther delivered to the Jews of Ptolemaic Egypt (colophon, Greek Esther 11:1; years per the USCCB note): a stated delivery of the Greek form (116–48 BC; scripture (EsthGk), modern critical scholarship); Readers of the book written by the Men of the Great Assembly (Baba Bathra 15a); no date given (not established; early versions and Jewish tradition); Readers of a late Persian or early Hellenistic composition (Fox, Berlin and others); no limits given (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for the letters (Esth 9:20, 9:30); inference for the book as a whole; Greek reception direct (Greek Esther 11:1)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,708 @@
+{
+ "book": "2Thess",
+ "name": "2 Thessalonians",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "2 Thess 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+1%3A1&version=NASB",
+   "states": "'Paul and Silvanus and Timothy, to the church of the Thessalonians'",
+   "bearing": "Same three senders as 1 Thess 1:1."
+  },
+  {
+   "ref": "2 Thess 1:4",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+1%3A4&version=NASB",
+   "states": "'your perseverance and faith in the midst of all your persecutions and afflictions'",
+   "bearing": "Continuing persecution."
+  },
+  {
+   "ref": "2 Thess 2:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+2%3A1-2&version=NASB",
+   "states": "'that you not be quickly shaken ... either by a spirit or a message or a letter as if from us, to the effect that the day of the Lord has come'",
+   "bearing": "Warns against a letter falsely attributed to the senders, or a misreading of a genuine one; the wording does not decide which."
+  },
+  {
+   "ref": "2 Thess 2:15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+2%3A15&version=NASB",
+   "states": "'hold to the traditions which you were taught, whether by word of mouth or by letter from us'",
+   "bearing": "Refers to a previous letter to the same church."
+  },
+  {
+   "ref": "2 Thess 3:14",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+3%3A14&version=NASB",
+   "states": "'If anyone does not obey our instruction in this letter'",
+   "bearing": "The letter as authoritative instruction."
+  },
+  {
+   "ref": "2 Thess 3:17",
+   "link": "https://www.biblegateway.com/passage/?search=2+Thessalonians+3%3A17&version=NASB",
+   "states": "'I, Paul, write this greeting with my own hand, and this is a distinguishing mark in every letter; this is the way I write'",
+   "bearing": "Autograph close presented as an authenticating sign in every letter."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1 Thess 4:13-5:11",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A13-5%3A11&version=NASB",
+   "states": "Teaching on the Lord's coming 'like a thief in the night'",
+   "bearing": "Relation to the eschatology of 2 Thess 2:1-12 is a central question in the authorship debate."
+  },
+  {
+   "ref": "Acts 18:5",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+18%3A5&version=NASB",
+   "states": "Silas and Timothy with Paul at Corinth",
+   "bearing": "Same three persons together at Corinth (if Pauline)."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Polycarp, To the Philippians 11",
+   "tier": 4,
+   "date": "first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship",
+   "states": "Contains wording matching 2 Thess 3:15, as identified in the fetched annotation.",
+   "direct_or_inference": "Inference (allusion)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 46 (extent of the codex)",
+   "tier": 2,
+   "date": "c. AD 200 in much current literature (range discussed)",
+   "states": "The leaves after 1 Thessalonians are lost; the University of Michigan reconstruction judges that pages 192-195 likely held 2 Thessalonians.",
+   "direct_or_inference": "Inference (lost leaves)",
+   "link": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Names the Thessalonians among the seven churches; the fragment refers to Paul writing to the Thessalonians 'once more' for correction (wording not verified verbatim in this pass).",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5",
+   "tier": 4,
+   "date": "Marcion fl. c. AD 140; Tertullian writing c. AD 207-208",
+   "states": "Tertullian works through Marcion's edited Pauline letters one by one in book 5; 2 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, and that Marcion rejected the two epistles to Timothy and the one to Titus (5.21).",
+   "direct_or_inference": "Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched",
+   "link_note": "Link (Against Marcion 5.21, CCEL) attached in the verification pass on 2026-12-11 after the former Wikisource link proved dead. It confirms the Philemon and Timothy-Titus statements; the chapter of book 5 that treats this letter was not opened."
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 5",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, two to Timothy, one to Titus and one to Philemon; Hebrews is not considered his because of its style and language; a letter to the Laodiceans is rejected by all.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Polycarp, To the Philippians 11.3",
+   "tier": 4,
+   "date": "first half of 2nd century",
+   "states": "'For he boasts of you in all those Churches which alone then knew the Lord' (11.3), a parallel to 2 Thess 1:4 (allusion; inference). Polycarp addresses the Philippians here, not the Thessalonians.",
+   "direct_or_inference": "Inference (allusion)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.7.2",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus cites 2 Thess 2:8 as Paul's: 'And again, in the Second to the Thessalonians, speaking of Antichrist, he says'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103307.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "2 Thessalonians is pseudonymous.",
+   "holders": "W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903) (not confirmed by the linked page); B. D. Ehrman (blog post placing 2 Thessalonians among the Deutero-Pauline letters; his arguments are behind the members' paywall)",
+   "basis": "Close literary dependence on 1 Thessalonians combined with a different eschatology (signs before the Day, 2:3-12 vs 1 Thess 5:2); the insistence on the autograph sign (3:17) read as a forger's device.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/pauline-forgeries-2-thessalonians-as-a-test-case/",
+   "verified": "fetched; public portion of a members-only blog post"
+  },
+  {
+   "position": "2 Thessalonians is by Paul, written shortly after 1 Thessalonians.",
+   "holders": "Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass). The linked page is J. A. Bailey, 'Who Wrote II Thessalonians?', New Testament Studies 25.2 (1979) 131-145, which weighs the case for and against Pauline authorship; its conclusion is not shown on the abstract page, so it does not document the Pauline position.",
+   "basis": "Same senders and situation; 2:2 as a response to misunderstanding; early attestation.",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377",
+   "verified": "fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)"
+  }
+ ],
+ "conflicts": [
+  "Authorship: self-claim with autograph sign (3:17) and early attestation versus the critical argument from dependence and eschatological difference. Both positions are recorded.",
+  "2 Thess 2:2 warns against a letter 'as if from us'; under the Pauline position this indicates that forged or misattributed letters already circulated in Paul's lifetime; under the pseudonymous position the warning is itself part of a later writing. The text does not decide between them."
+ ],
+ "author": {
+  "summary": "Claims Paul, Silvanus and Timothy (1:1), with Paul's autograph sign (3:17); early witnesses: Paul; authorship contested in modern scholarship.",
+  "detail": "The letter repeats the sender formula of 1 Thessalonians and closes with an emphatic autograph claim (3:17). Early witnesses consulted (Polycarp's allusion, Marcion via Tertullian, the Muratorian Fragment, Eusebius) treat it as Paul's. Since Wrede (1903) many critical scholars have regarded it as pseudonymous; others defend Pauline authorship."
+ },
+ "composition_date": {
+  "summary": "If Pauline, shortly after 1 Thessalonians (c. AD 50-52, from Corinth by inference). If pseudonymous, after Paul's death (Jerome: AD 67/68) and before Marcion's collection (c. 140).",
+  "detail": "The letter names no place or date. It refers to a previous letter (2:15) and presupposes the same senders together, which Acts 18:5 places at Corinth. Under the pseudonymous position, it postdates Paul; its upper bound is Polycarp's allusion, if accepted, or Marcion's collection (c. AD 140)."
+ },
+ "original_audience": {
+  "summary": "The church of the Thessalonians (1:1), under persecution (1:4), unsettled by claims that the Day of the Lord has come (2:2).",
+  "detail": "The addressees are named as in 1 Thessalonians. Under the pseudonymous position, the real first audience would be a later readership; this is inference.",
+  "basis": "direct: 2 Thess 1:1, 1:4, 2:2; inference: real audience under the pseudonymous view"
+ },
+ "purpose_then": {
+  "summary": "From its own statements: to encourage under persecution (1:3-12), to correct the claim that the Day of the Lord has come (2:1-12), and to discipline the disorderly (3:6-15).",
+  "detail": "The letter states its aim 'that you not be quickly shaken ... to the effect that the day of the Lord has come' (2:2) and commands to keep away from brethren who lead an unruly life (3:6)."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name elsewhere in the canon; it supplies the canon's own explicit concern with letters falsely attributed to Paul (2:2) and with the autograph sign (3:17); 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "detail": "The canon gives no explicit indication of 2 Thessalonians' function within the whole beyond these internal statements and the collective reference of 2 Pet 3:15-16."
+ },
+ "certainty": [
+  {
+   "claim": "Senders as named; autograph sign",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct (self-claim) vs inference (literary)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Read Wrede and Malherbe directly; identify the author of the NTS article 'Who wrote II Thessalonians?'.",
+  "Irenaeus' explicit citation of 2 Thess 2 (Against Heresies 3.7.2, reportedly) to be verified.",
+  "Verify the Muratorian Fragment's wording on a second letter to the Thessalonians.",
+  "Verify the auditor's report of Polycarp, To the Philippians 11.3: 'He boasts of you in all the churches', a parallel to 2 Thess 1:4 (allusion; inference)",
+  "Verify the auditor's report of Irenaeus, Against Heresies 3.7.2: Irenaeus cites 2 Thess 2:8 as from Paul's second Epistle to the Thessalonians"
+ ],
+ "books_json": {
+  "author": "Claims Paul, Silvanus, Timothy (1:1); autograph sign 3:17; authorship contested (Wrede onward)",
+  "certainty": "Contested (authorship and date)",
+  "basis": "Self-claim 1:1; warns of a letter 'as if from us' (2:2); autograph sign 3:17. If Pauline, c. AD 50-52 after 1 Thess. Wrede (1903), Ehrman: pseudonymous; Malherbe and others: Pauline. Polycarp allusion; Marcion; Muratorian Fragment; Eusebius.",
+  "audience": "The church of the Thessalonians (1:1), persecuted (1:4), unsettled by claims the Day of the Lord had come (2:2)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains wording matching 2 Thess 3:15, as identified in the fetched annotation. Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Papyrus 46 (extent of the codex) (c. AD 200 in much current literature (range discussed)). Source type: material evidence. The leaves after 1 Thessalonians are lost; the University of Michigan reconstruction judges that pages 192-195 likely held 2 Thessalonians. Evidence: Inference (lost leaves).",
+    "link": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Thessalonians among the seven churches; the fragment refers to Paul writing to the Thessalonians 'once more' for correction (wording not verified verbatim in this pass). Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; 2 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11.3 (first half of 2nd century). Source type: early Christian writers to c. AD 300. 'For he boasts of you in all those Churches which alone then knew the Lord' (11.3), a parallel to 2 Thess 1:4 (allusion; inference). Polycarp addresses the Philippians here, not the Thessalonians. Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.7.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus cites 2 Thess 2:8 as Paul's: 'And again, in the Second to the Thessalonians, speaking of Antichrist, he says'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103307.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 2 Thessalonians is pseudonymous. Held by: W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903) (not confirmed by the linked page); B. D. Ehrman (blog post placing 2 Thessalonians …. Basis: Close literary dependence on 1 Thessalonians combined with a different eschatology (signs before the Day, 2:3-12 vs 1 Thess 5:2); the insistence on the autograph sign (3:17) read as a forger's device.",
+    "link": "https://ehrmanblog.org/pauline-forgeries-2-thessalonians-as-a-test-case/",
+    "verified": "fetched; public portion of a members-only blog post"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: 2 Thessalonians is by Paul, written shortly after 1 Thessalonians. Held by: Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass). The linked page is J. A. …. Basis: Same senders and situation; 2:2 as a response to misunderstanding; early attestation.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377",
+    "verified": "fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Senders as named; autograph sign: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim) vs inference (literary); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter itself names (Pauline era); whether it is the real setting depends on the authorship question. Positions: situation named: persecution and the Day-of-the-Lord claim at Thessalonica, on the Pauline position; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 50–52; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline position (shortly after 1 Thessalonians) and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140). Positions: Pauline (A. J. Malherbe and others): shortly after 1 Thessalonians, Corinth; years: analyst's reckoning from Acts 18:5 with the Gallio anchor (AD 50–52; scripture; material evidence; modern critical scholarship); pseudonymous (W. Wrede; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions. Positions: Pauline: received at Thessalonica; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 50–52; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 2 Thess 1:1, 1:4, 2:2; inference: real audience under the pseudonymous view",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 50–52. Written: AD 50–140. First received: AD 50–140."
+ },
+ "timeline": {
+  "then": {
+   "from": 50,
+   "to": 52,
+   "basis": "The setting the letter itself names (Pauline era); whether it is the real setting depends on the authorship question.",
+   "positions": [
+    {
+     "label": "situation named: persecution and the Day-of-the-Lord claim at Thessalonica, on the Pauline position; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 50,
+     "to": 52,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 50,
+   "to": 140,
+   "basis": "Not stated. Envelope of the Pauline position (shortly after 1 Thessalonians) and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140).",
+   "positions": [
+    {
+     "label": "Pauline (A. J. Malherbe and others): shortly after 1 Thessalonians, Corinth; years: analyst's reckoning from Acts 18:5 with the Gallio anchor",
+     "from": 50,
+     "to": 52,
+     "tiers": "scripture; material evidence; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous (W. Wrede; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  },
+  "read": {
+   "from": 50,
+   "to": 140,
+   "basis": "Follows the composition positions.",
+   "positions": [
+    {
+     "label": "Pauline: received at Thessalonica; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 50,
+     "to": 52,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier); analyst's reckoning, no interval stated",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Polycarp, Epistle to the Philippians (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "University of Michigan Papyrology Collection, 'P46 contains the Epistles of Paul, in the following order'",
+   "link": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tertullian, Against Marcion book 5 (ANF 3, Wikisource index)",
+   "link": null,
+   "verified": "none",
+   "link_note": "The former Wikisource link was tried in the verification pass on 2026-12-11 and returned 'not found' (no such page). The statement is unverified; Tertullian, Against Marcion book 5 is available in ANF 3 at ccel.org (work page https://ccel.org/ccel/tertullian/against_marcion/anf03.v.iv.html, opened as a table-of-contents page only; the Book 5 chapters were not reached)."
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "B. D. Ehrman, 'Pauline Forgeries: 2 Thessalonians as a Test Case' (Ehrman Blog)",
+   "link": "https://ehrmanblog.org/pauline-forgeries-2-thessalonians-as-a-test-case/",
+   "verified": "search"
+  },
+  {
+   "title": "'Who Wrote II Thessalonians?', New Testament Studies (author not confirmed in this pass)",
+   "link": "https://resolve.cambridge.org/core/journals/new-testament-studies/article/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377",
+   "verified": "search"
+  },
+  {
+   "title": "W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903), bookseller listing",
+   "link": "https://www.abebooks.co.uk/Authenticity-Second-Letter-Thessalonians-Wrede-Wilhelm/32050888404/bd",
+   "verified": "search"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Gallio inscription' (Delphi letter of Claudius naming L. Junius Gallio as proconsul)",
+   "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[5]",
+   "change": "added witness: Jerome, De viris illustribus 5",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor); brief rule 3b; coordinator's instruction on pseudonymity bounds",
+   "field": "timeline.written/read pseudonymous positions",
+   "change": "lower bound null -> 67 (Paul's death, Jerome, De vir. ill. 5, fetched); upper bound 140 (earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier)",
+   "reason": "The position's own logic (written after Paul's death) fixes a lower bound once a source for the date of Paul's death is cited; the upper bound is the earliest direct attestation recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "witnesses[6]",
+   "change": "added witness: Polycarp, To the Philippians 11.3",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "witnesses[7]",
+   "change": "added witness: Irenaeus, Against Heresies 3.7.2",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "composition_date.summary; positions[0].label",
+   "change": "bounds of the pseudonymous position stated; Pauline position labelled with holders and reckoning",
+   "reason": "Kept consistent with the timeline."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "6 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..140 -> 50..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..140 -> 50..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "2 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6]",
+   "change": "verified 'none' -> 'fetched'; direct_or_inference, note (removed), states corrected from the opened page",
+   "reason": "Polycarp opened: 11.3 reads 'For he boasts of you in all those Churches which alone then knew the Lord', not 'in all the churches'. Quotation corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[3]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[3]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[3].link",
+   "change": "link attached: https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html; verified 'none' -> 'fetched'",
+   "reason": "Opened (Tertullian, Against Marcion 5.21, 'The Epistle to Philemon', ANF 3, CCEL): 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion'; Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Attached in place of the dead Wikisource link. It supports the Philemon and Timothy-Titus statements; the treatment of each other letter lies in the earlier chapters of book 5 (5.2-5.20), which were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[7].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103307.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 3.7, New Advent): 'And again, in the Second to the Thessalonians, speaking of Antichrist, he says', followed by 2 Thess 2:8."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; public portion of a members-only blog post\"",
+   "reason": "The page supports Ehrman's classification only in general terms; the stated basis is not visible on it."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].holders",
+   "change": "\"W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903); B. D. Ehrman (treats it as a test case of Pauline forgery).\" -> \"W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903) (not confirmed by the linked page); B. D. Ehrman (blog post placing 2 Thessalonians among the Deutero-Pauline letters; his arguments are behind the members' paywall)\"",
+   "reason": "The visible text places 2 Thessalonians among the Deutero-Pauline letters to be judged 'on a case by case basis'; it does not mention Wrede, dependence on 1 Thessalonians, the eschatology or 3:17; a linked next post is titled 'The Inauthenticity of 2 Thessalonians: The Simple Reason'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "\"https://resolve.cambridge.org/core/journals/new-testament-studies/article/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377\" -> \"https://www.cambridge.org/core/journals/new-testament-studies/article/abs/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377\"",
+   "reason": "The linked article is not shown to support Pauline authorship; a page for Malherbe's commentary would serve this entry better."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)\"",
+   "reason": "The linked article is not shown to support Pauline authorship; a page for Malherbe's commentary would serve this entry better."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass).\" -> \"Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass). The linked page is J. A. Bailey, 'Who Wrote II Thessalonians?', New Testament Studies 25.2 (1979) 131-145, which weighs the case for and against Pauline authorship; its conclusion is not shown on the abstract page, so it does not document the Pauline position.\"",
+   "reason": "The extract says the article weighs the evidence for both Pauline and non-Pauline authorship and ends with a discussion of pseudonymity; the full text is paywalled."
+  }
+ ],
+ "display": {
+  "author": "Claims Paul, Silvanus and Timothy (1:1), with Paul's autograph sign (3:17); early witnesses: Paul; authorship contested in modern scholarship.",
+  "audience": "The church of the Thessalonians (1:1), under persecution (1:4), unsettled by claims that the Day of the Lord has come (2:2).",
+  "purpose": "From its own statements: to encourage under persecution (1:3-12), to correct the claim that the Day of the Lord has come (2:1-12), and to discipline the disorderly (3:6-15).",
+  "function": "Not cited by name elsewhere in the canon; it supplies the canon's own explicit concern with letters falsely attributed to Paul (2:2) and with the autograph sign (3:17); 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "dates": "Events: AD 50–52. Written: AD 50–140. First received: AD 50–140.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains wording matching 2 Thess 3:15, as identified in the fetched annotation. Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Papyrus 46 (extent of the codex) (c. AD 200 in much current literature (range discussed)). Source type: material evidence. The leaves after 1 Thessalonians are lost; the University of Michigan reconstruction judges that pages 192-195 likely held 2 Thessalonians. Evidence: Inference (lost leaves).",
+    "link": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Thessalonians among the seven churches; the fragment refers to Paul writing to the Thessalonians 'once more' for correction (wording not verified verbatim in this pass). Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; 2 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11.3 (first half of 2nd century). Source type: early Christian writers to c. AD 300. 'For he boasts of you in all those Churches which alone then knew the Lord' (11.3), a parallel to 2 Thess 1:4 (allusion; inference). Polycarp addresses the Philippians here, not the Thessalonians. Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.7.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus cites 2 Thess 2:8 as Paul's: 'And again, in the Second to the Thessalonians, speaking of Antichrist, he says'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103307.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 2 Thessalonians is pseudonymous. Held by: W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903) (not confirmed by the linked page); B. D. Ehrman (blog post placing 2 Thessalonians …. Basis: Close literary dependence on 1 Thessalonians combined with a different eschatology (signs before the Day, 2:3-12 vs 1 Thess 5:2); the insistence on the autograph sign (3:17) read as a forger's device.",
+    "link": "https://ehrmanblog.org/pauline-forgeries-2-thessalonians-as-a-test-case/",
+    "verified": "fetched; public portion of a members-only blog post"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: 2 Thessalonians is by Paul, written shortly after 1 Thessalonians. Held by: Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass). The linked page is J. A. …. Basis: Same senders and situation; 2:2 as a response to misunderstanding; early attestation.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377",
+    "verified": "fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Senders as named; autograph sign: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim) vs inference (literary); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter itself names (Pauline era); whether it is the real setting depends on the authorship question. Positions: situation named: persecution and the Day-of-the-Lord claim at Thessalonica, on the Pauline position; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 50–52; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline position (shortly after 1 Thessalonians) and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140). Positions: Pauline (A. J. Malherbe and others): shortly after 1 Thessalonians, Corinth; years: analyst's reckoning from Acts 18:5 with the Gallio anchor (AD 50–52; scripture; material evidence; modern critical scholarship); pseudonymous (W. Wrede; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions. Positions: Pauline: received at Thessalonica; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 50–52; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140); Polycarp's allusion, if accepted, would be earlier); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 2 Thess 1:1, 1:4, 2:2; inference: real audience under the pseudonymous view",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

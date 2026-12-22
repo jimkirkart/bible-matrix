@@ -1,0 +1,806 @@
+{
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "The book is the word of the LORD that came to Zephaniah, whose descent is traced four generations to Hezekiah, in the days of Josiah king of Judah.",
+   "boundaryWording": "[Zeph 1.2] «אָסֹף אָסֵף כֹּל»",
+   "pass1": [
+    "Zeph.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": "The heading is its own unit; the LORD's speech begins at 1.2.",
+   "id": "Zeph.1.1a"
+  },
+  {
+   "range": "1.2-1.3",
+   "point": "The LORD declares that He will sweep away everything, man and beast, bird and fish, from the face of the ground.",
+   "boundaryWording": "[Zeph 1.4] «וְנָטִיתִי יָדִי עַל־יְהוּדָה»",
+   "pass1": [
+    "Zeph.1.2a"
+   ],
+   "change": "unchanged",
+   "reason": "Both verses close with [Zeph 1.3] «מֵעַל פְּנֵי הָאֲדָמָה נְאֻם־יְהוָה»; 1.4 narrows to Judah.",
+   "id": "Zeph.1.2a"
+  },
+  {
+   "range": "1.4-1.6",
+   "point": "The LORD will stretch out His hand on Judah and Jerusalem and cut off the worship of Baal and the host of heaven and those who have turned back from Him.",
+   "boundaryWording": "[Zeph 1.7] «הַס מִפְּנֵי אֲדֹנָי יְהוִה»",
+   "pass1": [
+    "Zeph.1.4a"
+   ],
+   "change": "unchanged",
+   "reason": "The objects of [Zeph 1.4] «וְהִכְרַתִּי» run to the end of 1.6; 1.7 turns to a call for silence.",
+   "id": "Zeph.1.4a"
+  },
+  {
+   "range": "1.7-1.9",
+   "point": "Silence before the Lord GOD, for His day is near: He has prepared a sacrifice and will punish the officials, the king's sons and those who wear foreign dress and fill their master's house with violence.",
+   "boundaryWording": "[Zeph 1.10] «וְהָיָה בַיּוֹם הַהוּא נְאֻם־יְהוָה קוֹל צְעָקָה»",
+   "pass1": [
+    "Zeph.1.7a"
+   ],
+   "change": "unchanged",
+   "reason": "Held together by [Zeph 1.7] «הֵכִין יְהוָה זֶבַח» and [Zeph 1.8] «בְּיוֹם זֶבַח יְהוָה»; setumah after 1.9.",
+   "id": "Zeph.1.7a"
+  },
+  {
+   "range": "1.10-1.11",
+   "point": "On that day a cry will rise from the quarters of Jerusalem, for its traders are cut off.",
+   "boundaryWording": "[Zeph 1.12] «וְהָיָה בָּעֵת הַהִיא אֲחַפֵּשׂ»",
+   "pass1": [
+    "Zeph.1.10a"
+   ],
+   "change": "unchanged",
+   "reason": "A new time-phrase opens 1.12 and a new object of judgement.",
+   "id": "Zeph.1.10a"
+  },
+  {
+   "range": "1.12-1.13",
+   "point": "The LORD will search Jerusalem with lamps and punish the complacent who say He does neither good nor ill; their wealth and houses will be lost.",
+   "boundaryWording": "[Zeph 1.14] «קָרוֹב יוֹם־יְהוָה הַגָּדוֹל»",
+   "pass1": [
+    "Zeph.1.12a"
+   ],
+   "change": "unchanged",
+   "reason": "1.14 turns from the punished to the day itself.",
+   "id": "Zeph.1.12a"
+  },
+  {
+   "range": "1.14-1.18",
+   "point": "The great day of the LORD is near and swift, a day of wrath on which He brings distress on mankind because they sinned, and no silver or gold will save them, for the whole earth will be consumed.",
+   "boundaryWording": "[Zeph 2.1] «הִתְקוֹשְׁשׁוּ וָקוֹשּׁוּ»",
+   "pass1": [
+    "Zeph.1.14a",
+    "Zeph.1.17a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 divided one point. 1.17 continues the day of 1.15: [Zeph 1.15] «יוֹם צָרָה» is taken up by [Zeph 1.17] «וַהֲצֵרֹתִי לָאָדָם», and [Zeph 1.15] «יוֹם עֶבְרָה» by [Zeph 1.18] «בְּיוֹם עֶבְרַת יְהוָה». The setumah stands after 1.18, not after 1.16. Description (1.14-16) and effect (1.17-18) make one statement of the day.",
+   "id": "Zeph.1.14b"
+  },
+  {
+   "range": "2.1-2.3",
+   "point": "The nation is called to gather and the humble of the land to seek the LORD, righteousness and humility before the day of the LORD's anger comes, that they may perhaps be hidden.",
+   "boundaryWording": "[Zeph 2.4] «כִּי עַזָּה עֲזוּבָה תִהְיֶה»",
+   "pass1": [
+    "Zeph.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": "The call ends with [Zeph 2.3] «אוּלַי תִּסָּתְרוּ בְּיוֹם אַף־יְהוָה»; 2.4 gives a ground and turns to the Philistine cities.",
+   "id": "Zeph.2.1a"
+  },
+  {
+   "range": "2.4-2.7",
+   "point": "The Philistine cities and the coast of the Cherethites will be desolated and their land given as pasture to the remnant of the house of Judah, whom the LORD will visit.",
+   "boundaryWording": "[Zeph 2.8] «שָׁמַעְתִּי חֶרְפַּת מוֹאָב»",
+   "pass1": [
+    "Zeph.2.4a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 2.4 opens with [Zeph 2.4] «כִּי» and is followed by a setumah, which bind it to 2.1-3 as the ground of the call; its subject binds it to 2.5-7. Left as Pass 1 has it (Part 5: where unsure, leave the passage).",
+   "id": "Zeph.2.4a"
+  },
+  {
+   "range": "2.8-2.11",
+   "point": "Because Moab and Ammon reviled the LORD's people and boasted against their border, the LORD swears they will become like Sodom and Gomorrah and the possession of His remnant; He will be feared and all the coastlands will bow to Him.",
+   "boundaryWording": "[Zeph 2.12] «גַּם־אַתֶּם כּוּשִׁים»",
+   "pass1": [
+    "Zeph.2.8a"
+   ],
+   "change": "unchanged",
+   "reason": "2.10 sums up the cause and 2.11 [Zeph 2.11] «נוֹרָא יְהוָה עֲלֵיהֶם» still refers to them; 2.12 turns to Cush.",
+   "id": "Zeph.2.8a"
+  },
+  {
+   "range": "2.12-2.12",
+   "point": "The Cushites too will be slain by the LORD's sword.",
+   "boundaryWording": "[Zeph 2.13] «וְיֵט יָדוֹ עַל־צָפוֹן»",
+   "pass1": [
+    "Zeph.2.12a"
+   ],
+   "change": "split",
+   "reason": "Pass 1 joined two points: the one-verse saying on Cush and the oracle on Assyria and Nineveh (2.13-15). A saying that makes its own point is its own passage. 2.13 names a new people and direction.",
+   "id": "Zeph.2.12b"
+  },
+  {
+   "range": "2.13-2.15",
+   "point": "The LORD will destroy Assyria and make Nineveh, the exultant city that said 'I am, and there is none besides me', a desolation and a lair for beasts.",
+   "boundaryWording": "[Zeph 3.1] «הוֹי מֹרְאָה וְנִגְאָלָה»",
+   "pass1": [
+    "Zeph.2.12a"
+   ],
+   "change": "split",
+   "reason": "See 2.12. Closed by setumah after 2.15.",
+   "id": "Zeph.2.13a"
+  },
+  {
+   "range": "3.1-3.4",
+   "point": "Woe to the rebellious and defiled city, which did not listen or trust the LORD, whose officials, judges, prophets and priests are corrupt.",
+   "boundaryWording": "[Zeph 3.5] «יְהוָה צַדִּיק בְּקִרְבָּהּ»",
+   "pass1": [
+    "Zeph.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 3.5 may close 3.1-4 (contrast [Zeph 3.3] «שָׂרֶיהָ בְקִרְבָּהּ» / [Zeph 3.5] «יְהוָה צַדִּיק בְּקִרְבָּהּ») or open 3.5-7 (morning: [Zeph 3.5] «בַּבֹּקֶר בַּבֹּקֶר» / [Zeph 3.7] «הִשְׁכִּימוּ»). Left as Pass 1 has it.",
+   "id": "Zeph.3.1a"
+  },
+  {
+   "range": "3.5-3.7",
+   "point": "The LORD in the city is righteous and gives His justice every morning; He cut off nations so that she would fear Him and accept correction, yet they were eager to corrupt all their deeds.",
+   "boundaryWording": "[Zeph 3.8] «לָכֵן חַכּוּ־לִי»",
+   "pass1": [
+    "Zeph.3.5a"
+   ],
+   "change": "unchanged",
+   "reason": "3.8 draws the consequence with [Zeph 3.8] «לָכֵן».",
+   "id": "Zeph.3.5a"
+  },
+  {
+   "range": "3.8-3.8",
+   "point": "Therefore wait for the LORD for the day He rises up: His decision is to gather nations and pour out His anger, and all the earth will be consumed by the fire of His jealousy.",
+   "boundaryWording": "[Zeph 3.9] «כִּי־אָז אֶהְפֹּךְ אֶל־עַמִּים»",
+   "pass1": [
+    "Zeph.3.8a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 3.8 is the consequence of 3.7 and the ground of 3.9; it makes its own point (the decision) and Pass 1 holds it alone.",
+   "id": "Zeph.3.8a"
+  },
+  {
+   "range": "3.9-3.10",
+   "point": "Then the LORD will give the peoples a pure lip, so that all call on His name and serve Him together, and His worshippers will bring His offering from beyond the rivers of Cush.",
+   "boundaryWording": "[Zeph 3.11] «בַּיּוֹם הַהוּא לֹא תֵבוֹשִׁי»",
+   "pass1": [
+    "Zeph.3.9a"
+   ],
+   "change": "unchanged",
+   "reason": "3.11 turns to the city in second person feminine.",
+   "id": "Zeph.3.9a"
+  },
+  {
+   "range": "3.11-3.13",
+   "point": "On that day the city will not be ashamed: the LORD will remove the proud from her and leave a humble, poor people who take refuge in His name and do no wrong.",
+   "boundaryWording": "[Zeph 3.14] «רָנִּי בַּת־צִיּוֹן»",
+   "pass1": [
+    "Zeph.3.11a"
+   ],
+   "change": "unchanged",
+   "reason": "Setumah after 3.13; 3.14 is a call to rejoice.",
+   "id": "Zeph.3.11a"
+  },
+  {
+   "range": "3.14-3.17",
+   "point": "Daughter Zion is called to rejoice because the LORD has removed her judgments and is king and mighty saviour in her midst, rejoicing over her.",
+   "boundaryWording": "[Zeph 3.18] «נוּגֵי מִמּוֹעֵד אָסַפְתִּי»",
+   "pass1": [
+    "Zeph.3.14a"
+   ],
+   "change": "unchanged",
+   "reason": "3.18 returns to first-person divine speech and the theme of gathering.",
+   "id": "Zeph.3.14a"
+  },
+  {
+   "range": "3.18-3.20",
+   "point": "The LORD will gather the grieving and the scattered, deal with the oppressors, save the lame, and make His people a name and a praise among all the peoples when He restores their fortunes.",
+   "boundaryWording": "[Zeph 3.20] «אָמַר יְהוָה»",
+   "pass1": [
+    "Zeph.3.18a"
+   ],
+   "change": "unchanged",
+   "reason": "The book ends with the closing formula.",
+   "id": "Zeph.3.18a"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Zeph.S1",
+   "range": "1.1-1.1",
+   "parent": null,
+   "boundaryWording": "[Zeph 1.1] «דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־צְפַנְיָה»",
+   "speakers": "Narrator (heading) about Zephaniah.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To identify the book as the LORD's word to a named prophet in a named reign.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.1] «דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־צְפַנְיָה»"
+    },
+    "towardFirstAudience": {
+     "statement": "Readers are told whose word this is and when it came: under Josiah.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.1] «בִּימֵי יֹאשִׁיָּהוּ בֶן־אָמוֹן»"
+    },
+    "withinWhole": {
+     "statement": "The heading follows the form of other prophetic headings (Hos 1.1) and dates the word to the reign narrated in 2 Kgs 22-23 and named in Jer 1.2.",
+     "basis": "inferred",
+     "evidence": "[Hos 1.1] «דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־הוֹשֵׁעַ»; [Jer 1.2] «בִּימֵי יֹאשִׁיָּהוּ בֶן־אָמוֹן מֶלֶךְ יְהוּדָה»"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S2",
+   "range": "1.2-1.18",
+   "parent": null,
+   "boundaryWording": "Opens [Zeph 1.2] «אָסֹף אָסֵף כֹּל מֵעַל פְּנֵי הָאֲדָמָה»; closes [Zeph 1.18] «תֵּאָכֵל כָּל־הָאָרֶץ» with setumah; 2.1 turns to imperatives.",
+   "speakers": "The LORD (first person) and the prophet (third person of the LORD), to Judah and Jerusalem; quoted speech of the complacent (1.12).",
+   "intent": {
+    "withinPassage": {
+     "statement": "To announce that the day of the LORD is near: a sweeping judgement on all the earth that falls especially on Judah and Jerusalem for idolatry, violence and complacency.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.14] «קָרוֹב יוֹם־יְהוָה הַגָּדוֹל»; [Zeph 1.17] «כִּי לַיהוָה חָטָאוּ»"
+    },
+    "towardFirstAudience": {
+     "statement": "Judah under Josiah hears that its worship of other gods and its officials' violence bring the day of the LORD on it, and that wealth will not save.",
+     "basis": "inferred",
+     "evidence": "Heading [Zeph 1.1] «בִּימֵי יֹאשִׁיָּהוּ»; [Zeph 1.4] «עַל־יְהוּדָה וְעַל כָּל־יוֹשְׁבֵי יְרוּשָׁלִָם»"
+    },
+    "withinWhole": {
+     "statement": "Takes up the expression of the near day of the LORD shared with Joel, Isaiah, Obadiah and Ezekiel, and the futility curses of Deut 28 (1.13, 1.17).",
+     "basis": "inferred",
+     "evidence": "See passage records Zeph.1.2a, Zeph.1.7a, Zeph.1.12a, Zeph.1.14b."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S2a",
+   "range": "1.2-1.6",
+   "parent": "Zeph.S2",
+   "boundaryWording": "[Zeph 1.3] «וְהִכְרַתִּי» / [Zeph 1.4] «וְהִכְרַתִּי»; ends before [Zeph 1.7] «הַס»",
+   "speakers": "The LORD, first person.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To announce the LORD's ending of all things and His cutting off of Judah's false worship.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.4] «וְהִכְרַתִּי מִן־הַמָּקוֹם הַזֶּה»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S2."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S2b",
+   "range": "1.7-1.13",
+   "parent": "Zeph.S2",
+   "boundaryWording": "Opens [Zeph 1.7] «כִּי קָרוֹב יוֹם יְהוָה»; held by [Zeph 1.8] «וּפָקַדְתִּי», [Zeph 1.9] «וּפָקַדְתִּי», [Zeph 1.12] «וּפָקַדְתִּי»; ends before [Zeph 1.14] «קָרוֹב יוֹם־יְהוָה הַגָּדוֹל»",
+   "speakers": "Prophet (1.7), then the LORD (1.8-13).",
+   "intent": {
+    "withinPassage": {
+     "statement": "To declare the near day as the LORD's sacrifice and visitation on Jerusalem's leaders, traders and complacent.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.12] «וּפָקַדְתִּי עַל־הָאֲנָשִׁים»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S2."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S2c",
+   "range": "1.14-1.18",
+   "parent": "Zeph.S2",
+   "boundaryWording": "[Zeph 1.14] «קָרוֹב יוֹם־יְהוָה הַגָּדוֹל» to setumah after 1.18",
+   "speakers": "Prophet, with the LORD in first person at 1.17.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To describe the great day and give its reason: sin against the LORD.",
+     "basis": "stated",
+     "evidence": "[Zeph 1.17] «כִּי לַיהוָה חָטָאוּ»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S2."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S3",
+   "range": "2.1-2.15",
+   "parent": null,
+   "boundaryWording": "Opens [Zeph 2.1] «הִתְקוֹשְׁשׁוּ וָקוֹשּׁוּ»; closes with setumah after 2.15; 3.1 opens a new woe [Zeph 3.1] «הוֹי».",
+   "speakers": "Prophet calling (2.1-3); the LORD and the prophet alternating in oracles on the nations (2.4-15); quoted speech of Nineveh (2.15).",
+   "intent": {
+    "withinPassage": {
+     "statement": "To call the humble to seek the LORD before the day of His anger, grounding the call in the coming desolation of the nations on every side, whose land will pass to the remnant of Judah.",
+     "basis": "stated",
+     "evidence": "[Zeph 2.3] «בַּקְּשׁוּ אֶת־יְהוָה»; [Zeph 2.4] «כִּי עַזָּה עֲזוּבָה תִהְיֶה»; [Zeph 2.7] «לִשְׁאֵרִית בֵּית יְהוּדָה»"
+    },
+    "towardFirstAudience": {
+     "statement": "Judah is urged to humility and told that neighbours who reviled it, and Assyria itself, will fall.",
+     "basis": "inferred",
+     "evidence": "[Zeph 2.8] «אֲשֶׁר חֵרְפוּ אֶת־עַמִּי»; [Zeph 2.13] «וִיאַבֵּד אֶת־אַשּׁוּר»"
+    },
+    "withinWhole": {
+     "statement": "Names Sodom and Gomorrah (Gen 19) as the pattern of Moab's and Ammon's end, and shares the self-boast of the secure city with Isa 47.8.",
+     "basis": "stated",
+     "evidence": "[Zeph 2.9] «כִּי־מוֹאָב כִּסְדֹם תִּהְיֶה»; [Zeph 2.15] «אֲנִי וְאַפְסִי עוֹד»"
+    }
+   },
+   "relations": [
+    {
+     "to": "Zeph.S4",
+     "note": "«חֶרְפָּה» against the LORD's people (2.8, 2.10) is answered by its removal from Zion (3.18); «עַלִּיזָה» of Nineveh (2.15) by Zion's «וְעָלְזִי» (3.14).",
+     "quotes": {
+      "here": "[Zeph 2.8] «חֶרְפַּת מוֹאָב»",
+      "there": "[Zeph 3.18] «חֶרְפָּה»"
+     }
+    }
+   ]
+  },
+  {
+   "id": "Zeph.S3a",
+   "range": "2.1-2.3",
+   "parent": "Zeph.S3",
+   "boundaryWording": "[Zeph 2.1] «הִתְקוֹשְׁשׁוּ» to [Zeph 2.3] «אוּלַי תִּסָּתְרוּ»",
+   "speakers": "Prophet.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To call the humble to seek the LORD before the day.",
+     "basis": "stated",
+     "evidence": "[Zeph 2.3] «בַּקְּשׁוּ אֶת־יְהוָה»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S3."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S3b",
+   "range": "2.4-2.15",
+   "parent": "Zeph.S3",
+   "boundaryWording": "Opens [Zeph 2.4] «כִּי עַזָּה»; closes with setumah after 2.15.",
+   "speakers": "The LORD and the prophet.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To ground the call in the coming desolation of the nations round about, whose lands pass to Judah's remnant.",
+     "basis": "stated",
+     "evidence": "[Zeph 2.7] «לִשְׁאֵרִית בֵּית יְהוּדָה»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S3."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S4",
+   "range": "3.1-3.20",
+   "parent": null,
+   "boundaryWording": "Opens [Zeph 3.1] «הוֹי מֹרְאָה וְנִגְאָלָה הָעִיר הַיּוֹנָה»; closes [Zeph 3.20] «אָמַר יְהוָה».",
+   "speakers": "Prophet (3.1-5, 3.14-17) and the LORD (3.6-13, 3.18-20), to the city (second person feminine), daughter Zion, and finally plural 'you'.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To indict the city that would not accept correction, announce the LORD's decision to gather the nations for judgement, and promise that through it He will purify the peoples, leave a humble remnant in Zion, dwell in her midst as king, and gather and restore His scattered people.",
+     "basis": "stated",
+     "evidence": "[Zeph 3.2] «לֹא לָקְחָה מוּסָר»; [Zeph 3.8] «לָכֵן חַכּוּ־לִי»; [Zeph 3.12] «וְהִשְׁאַרְתִּי בְקִרְבֵּךְ עַם עָנִי וָדָל»; [Zeph 3.20] «בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם»"
+    },
+    "towardFirstAudience": {
+     "statement": "Jerusalem's leaders hear their corruption named; the humble hear that the LORD will remove the proud and rejoice over a restored Zion.",
+     "basis": "inferred",
+     "evidence": "[Zeph 3.3] «שָׂרֶיהָ בְקִרְבָּהּ אֲרָיוֹת שֹׁאֲגִים»; [Zeph 3.11] «אָסִיר מִקִּרְבֵּךְ עַלִּיזֵי גַּאֲוָתֵךְ»"
+    },
+    "withinWhole": {
+     "statement": "Shares the indictment of princes, prophets and priests with Ezek 22.25-28, the gathering of the lame and scattered with Mic 4.6, and the call to daughter Zion with Zech 2.14 and 9.9.",
+     "basis": "inferred",
+     "evidence": "See passage records Zeph.3.1a, Zeph.3.14a, Zeph.3.18a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S4a",
+   "range": "3.1-3.8",
+   "parent": "Zeph.S4",
+   "boundaryWording": "[Zeph 3.1] «הוֹי» to [Zeph 3.8] «תֵּאָכֵל כָּל־הָאָרֶץ»",
+   "speakers": "Prophet, then the LORD.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To indict the city that refused correction and announce the LORD's decision against the nations.",
+     "basis": "stated",
+     "evidence": "[Zeph 3.7] «אָכֵן הִשְׁכִּימוּ הִשְׁחִיתוּ»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S4."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S4b",
+   "range": "3.9-3.13",
+   "parent": "Zeph.S4",
+   "boundaryWording": "[Zeph 3.9] «כִּי־אָז» to setumah after 3.13",
+   "speakers": "The LORD.",
+   "intent": {
+    "withinPassage": {
+     "statement": "To promise purified peoples and a humble remnant in Zion.",
+     "basis": "stated",
+     "evidence": "[Zeph 3.12] «וְהִשְׁאַרְתִּי בְקִרְבֵּךְ עַם עָנִי וָדָל»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S4."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Zeph.S4c",
+   "range": "3.14-3.20",
+   "parent": "Zeph.S4",
+   "boundaryWording": "[Zeph 3.14] «רָנִּי בַּת־צִיּוֹן» to [Zeph 3.20] «אָמַר יְהוָה»",
+   "speakers": "Prophet (3.14-17), the LORD (3.18-20).",
+   "intent": {
+    "withinPassage": {
+     "statement": "To call Zion to rejoice in the LORD's presence and promise the gathering of the scattered.",
+     "basis": "stated",
+     "evidence": "[Zeph 3.17] «יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּך גִּבּוֹר»"
+    },
+    "towardFirstAudience": {
+     "statement": "As for the parent section.",
+     "basis": "inferred",
+     "evidence": "See Zeph.S4."
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See passage records."
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Zeph.1.2a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.2",
+     "wording": "[Zeph 1.2] «מֵעַל פְּנֵי הָאֲדָמָה נְאֻם־יְהוָה»"
+    },
+    {
+     "ref": "Zeph 1.3",
+     "wording": "[Zeph 1.3] «מֵעַל פְּנֵי הָאֲדָמָה נְאֻם־יְהוָה»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Zeph.1.14b",
+    "Zeph.3.8a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.18",
+     "wording": "[Zeph 1.18] «וּבְאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»"
+    },
+    {
+     "ref": "Zeph 3.8",
+     "wording": "[Zeph 3.8] «כִּי בְּאֵשׁ קִנְאָתִי תֵּאָכֵל כָּל־הָאָרֶץ»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "Key word: seeking the LORD, denied then commanded",
+   "passages": [
+    "Zeph.1.4a",
+    "Zeph.2.1a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.6",
+     "wording": "[Zeph 1.6] «וַאֲשֶׁר לֹא־בִקְשׁוּ אֶת־יְהוָה»"
+    },
+    {
+     "ref": "Zeph 2.3",
+     "wording": "[Zeph 2.3] «בַּקְּשׁוּ אֶת־יְהוָה»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "Key phrase 'in her/your midst' through chapter 3: corrupt officials, the righteous LORD, the proud removed, the humble left, the LORD king and mighty",
+   "passages": [
+    "Zeph.3.1a",
+    "Zeph.3.5a",
+    "Zeph.3.11a",
+    "Zeph.3.14a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 3.3",
+     "wording": "[Zeph 3.3] «שָׂרֶיהָ בְקִרְבָּהּ»"
+    },
+    {
+     "ref": "Zeph 3.5",
+     "wording": "[Zeph 3.5] «יְהוָה צַדִּיק בְּקִרְבָּהּ»"
+    },
+    {
+     "ref": "Zeph 3.11",
+     "wording": "[Zeph 3.11] «אָסִיר מִקִּרְבֵּךְ»"
+    },
+    {
+     "ref": "Zeph 3.12",
+     "wording": "[Zeph 3.12] «וְהִשְׁאַרְתִּי בְקִרְבֵּךְ»"
+    },
+    {
+     "ref": "Zeph 3.15",
+     "wording": "[Zeph 3.15] «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»"
+    },
+    {
+     "ref": "Zeph 3.17",
+     "wording": "[Zeph 3.17] «יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּך גִּבּוֹר»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "Key word 'exultant': the exultant city and the exultant proud are removed, and Zion is called to exult",
+   "passages": [
+    "Zeph.2.13a",
+    "Zeph.3.11a",
+    "Zeph.3.14a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 2.15",
+     "wording": "[Zeph 2.15] «הָעִיר הָעַלִּיזָה»"
+    },
+    {
+     "ref": "Zeph 3.11",
+     "wording": "[Zeph 3.11] «עַלִּיזֵי גַּאֲוָתֵךְ»"
+    },
+    {
+     "ref": "Zeph 3.14",
+     "wording": "[Zeph 3.14] «וְעָלְזִי בְּכָל־לֵב»"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "note": "Key word אסף: the infinitive «אָסֹף» (1.2) set before a finite verb of סוף (make an end), gathering nations for judgement (3.8), gathering the grieving (3.18). Only the infinitive in 1.2 is of אסף; the finite «אָסֵף» of 1.2-3 belongs to סוף.",
+   "passages": [
+    "Zeph.1.2a",
+    "Zeph.3.8a",
+    "Zeph.3.18a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.2",
+     "wording": "[Zeph 1.2] «אָסֹף»"
+    },
+    {
+     "ref": "Zeph 3.8",
+     "wording": "[Zeph 3.8] «לֶאֱסֹף גּוֹיִם»"
+    },
+    {
+     "ref": "Zeph 3.18",
+     "wording": "[Zeph 3.18] «אָסַפְתִּי»"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "note": "Remnant: the remnant of Baal cut off (1.4); the remnant of Judah/my people inherits (2.7, 2.9); the LORD leaves a humble people, the remnant of Israel (3.12-13)",
+   "passages": [
+    "Zeph.1.4a",
+    "Zeph.2.4a",
+    "Zeph.2.8a",
+    "Zeph.3.11a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.4",
+     "wording": "[Zeph 1.4] «שְׁאָר הַבַּעַל»"
+    },
+    {
+     "ref": "Zeph 2.7",
+     "wording": "[Zeph 2.7] «לִשְׁאֵרִית בֵּית יְהוּדָה»"
+    },
+    {
+     "ref": "Zeph 2.9",
+     "wording": "[Zeph 2.9] «שְׁאֵרִית עַמִּי»"
+    },
+    {
+     "ref": "Zeph 3.13",
+     "wording": "[Zeph 3.13] «שְׁאֵרִית יִשְׂרָאֵל»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "note": "Nations on four sides of Judah in chapter 2: west (Philistia), east (Moab, Ammon), south (Cush), north (Assyria). Only the north is named in the wording; the rest is geography.",
+   "passages": [
+    "Zeph.2.4a",
+    "Zeph.2.8a",
+    "Zeph.2.12b",
+    "Zeph.2.13a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 2.5",
+     "wording": "[Zeph 2.5] «יֹשְׁבֵי חֶבֶל הַיָּם»"
+    },
+    {
+     "ref": "Zeph 2.8",
+     "wording": "[Zeph 2.8] «חֶרְפַּת מוֹאָב»"
+    },
+    {
+     "ref": "Zeph 2.12",
+     "wording": "[Zeph 2.12] «כּוּשִׁים»"
+    },
+    {
+     "ref": "Zeph 2.13",
+     "wording": "[Zeph 2.13] «וְיֵט יָדוֹ עַל־צָפוֹן»"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "inclusio",
+   "note": "«עֶבְרָה» opens the day's chain and returns at its end",
+   "passages": [
+    "Zeph.1.14b"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.15",
+     "wording": "[Zeph 1.15] «יוֹם עֶבְרָה הַיּוֹם הַהוּא»"
+    },
+    {
+     "ref": "Zeph 1.18",
+     "wording": "[Zeph 1.18] «בְּיוֹם עֶבְרַת יְהוָה»"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "Morning: the LORD's justice every morning set against the leaders who leave nothing till morning and the people who rise early to corrupt",
+   "passages": [
+    "Zeph.3.1a",
+    "Zeph.3.5a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 3.3",
+     "wording": "[Zeph 3.3] «לֹא גָרְמוּ לַבֹּקֶר»"
+    },
+    {
+     "ref": "Zeph 3.5",
+     "wording": "[Zeph 3.5] «בַּבֹּקֶר בַּבֹּקֶר»"
+    },
+    {
+     "ref": "Zeph 3.7",
+     "wording": "[Zeph 3.7] «הִשְׁכִּימוּ הִשְׁחִיתוּ»"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "note": "«פקד»: visiting in punishment (1.8, 1.9, 1.12) turned to visiting for good (2.7)",
+   "passages": [
+    "Zeph.1.7a",
+    "Zeph.1.12a",
+    "Zeph.2.4a"
+   ],
+   "points": [
+    {
+     "ref": "Zeph 1.8",
+     "wording": "[Zeph 1.8] «וּפָקַדְתִּי עַל־הַשָּׂרִים»"
+    },
+    {
+     "ref": "Zeph 1.12",
+     "wording": "[Zeph 1.12] «וּפָקַדְתִּי עַל־הָאֲנָשִׁים»"
+    },
+    {
+     "ref": "Zeph 2.7",
+     "wording": "[Zeph 2.7] «כִּי יִפְקְדֵם יְהוָה אֱלֹהֵיהֶם»"
+    }
+   ],
+   "status": "finding"
+  }
+ ],
+ "revisions": [
+  {
+   "date": "2026-12-16",
+   "change": "Added 'id' to each passage (Pass 1 id, or new id for the join and the split).",
+   "reason": "So that units match entries.jsonl."
+  },
+  {
+   "date": "2026-12-16",
+   "change": "Key-word structure for אסף narrowed.",
+   "reason": "Word index at 1.2 shows the finite «אָסֵף» belongs to סוּף (5486); only the infinitive «אָסֹף» is of אסף. Found while verifying key terms in step 5."
+  },
+  {
+   "date": "2026-12-16",
+   "change": "Intents of the subsections filled; three structures added (inclusio of «עֶבְרָה», morning contrast, «פקד»).",
+   "reason": "Completed in step 5 from the reading notes."
+  }
+ ]
+}

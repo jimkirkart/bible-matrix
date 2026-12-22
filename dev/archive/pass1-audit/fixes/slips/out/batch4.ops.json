@@ -1,0 +1,218 @@
+[
+ {
+  "unit": "S082",
+  "op": "settext",
+  "book": "Esth",
+  "key": "2.12",
+  "english": "Now when the turn of every maiden was come to go in to king Ahasuerus, after that it had been done to her according to the law for the women, twelve months — for so were the days of their anointing accomplished, to wit, six months with oil of myrrh, and six months with sweet odours, and with other ointments of the women — [wording corrected; the digital source text reads \"six month with sweet odours\"]",
+  "reason": "The Hebrew has the plural שִׁשָּׁה חֳדָשִׁים, and the parallel phrase in the same sentence reads 'six months'; the singular 'six month' is an evident dropped letter in the digital text, which the printed edition cannot have intended."
+ },
+ {
+  "unit": "S083",
+  "op": "settext",
+  "book": "Esth",
+  "key": "8.15",
+  "english": "And Mordecai went forth from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a robe of fine linen and purple; and the city of Shushan shouted and was glad. [wording corrected; the digital source text reads \"a rob of fine linen\"]",
+  "reason": "'Rob' is a broken word for 'robe' (Hebrew תַּכְרִיךְ, a wrap or mantle); the printed edition cannot have read so."
+ },
+ {
+  "unit": "S084",
+  "op": "nochange",
+  "id": "Exod.6.2a",
+  "finding": "Exod.6.3 (verse): ENG shows 'by My name \"LORD\"' where JPS 1917 is believed to print YHWH; low confidence, from memory.",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English of Exod 6:3 already prints the Tetragrammaton in Hebrew characters with the printed footnote, which is the JPS 1917 page's own presentation; the digital source's 'Jehovah' is not displayed, so no slip remains."
+ },
+ {
+  "unit": "S085",
+  "op": "settext",
+  "book": "Exod",
+  "key": "16.29",
+  "english": "See that the LORD hath given you the sabbath; therefore He giveth you on the sixth day the bread of two days; abide ye every man in his place, let no man go out of his place on the seventh day.'",
+  "reason": "The Hebrew reads בַּיּוֹם הַשְּׁבִיעִי ('on the seventh day'); 'clay' is a one-letter corruption. The digital source (jps.tsv EXO 16:29) already reads 'seventh day', so the slip arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+ },
+ {
+  "unit": "S086",
+  "op": "nochange",
+  "id": "Ezek.21.13a",
+  "finding": "The English line of Ezek 21:14 reads 'Thus saith the LORD' where the Hebrew has 'כֹּה אָמַר אֲדֹנָי'.",
+  "status": "kept: printed edition's wording",
+  "reason": "The digital source (jps.tsv EZK 21:9 [21:14]) reads 'Thus saith the LORD', and the rendering is a translation choice rather than a typographic or digitisation slip: JPS 1917 followed a Hebrew base in which this formula is often printed with the Tetragrammaton, and no broken word or dropped letter is involved. Whether the edition's Hebrew base read יהוה here is a question of the original-language text, not of the English display."
+ },
+ {
+  "unit": "S087",
+  "op": "nochange",
+  "id": "Ezek.25.12a",
+  "finding": "The English line of Ezek 25:14 has 'my vengeance' with a lowercase divine pronoun.",
+  "status": "left uncertain, reason stated",
+  "reason": "The same verse prints 'My vengeance' with the capital, so the lower-case 'my vengeance' may be a slip; but JPS 1917 is not wholly uniform in capitalising divine pronouns, and the digital source (jps.tsv EZK 25:14) reads 'my'. Inspection of the printed JPS 1917 page at Ezek 25:14 would settle whether the edition prints 'My' or 'my'."
+ },
+ {
+  "unit": "S088",
+  "op": "settext",
+  "book": "Ezek",
+  "key": "37.19",
+  "english": "say unto them: Thus saith the Lord GOD: Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel his companions; and I will put them unto him together with the stick of Judah, and make them one stick, and they shall be one in My hand. [wording corrected; the digital source text reads \"say into them\"]",
+  "reason": "The Hebrew דַּבֵּר אֲלֵהֶם and the edition's uniform idiom 'say unto them' require 'unto'; 'into' is a one-letter slip which the printed edition cannot have read."
+ },
+ {
+  "unit": "S089",
+  "op": "nochange",
+  "id": "Ezek.40.44a",
+  "finding": "Ezek.40.44 (verse, ENG): the English reads 'chambers for the guard' for לִשְׁכוֹת שָׁרִים ('singers').",
+  "status": "kept: printed edition's wording",
+  "reason": "'Chambers for the guard' differs from a literal rendering of לִשְׁכוֹת שָׁרִים ('chambers of singers') by a whole word, which no typographic or digitisation process produces; it is plausibly the edition's own interpretive rendering, and the digital source (jps.tsv EZK 40:44) reads the same. Should the matter be pressed, the printed JPS 1917 page at Ezek 40:44 would confirm it."
+ },
+ {
+  "unit": "S090",
+  "op": "nochange",
+  "id": "Ezra.5.11a",
+  "finding": "metaCandidate says the Babylonian Chronicle covers 586 BC, but the surviving chronicle breaks off before then.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the historical statement in the entry's metaCandidate field about the extent of the Babylonian Chronicle, not the English display text of the matrix; it belongs to the matrix thread's entry-content corrections, where the statement should be corrected or marked unverified."
+ },
+ {
+  "unit": "S091",
+  "op": "nochange",
+  "id": "Ezra.10.3",
+  "finding": "The English 'the counsel of the LORD' renders אֲדֹנָי with the form used for YHWH.",
+  "status": "left uncertain, reason stated",
+  "reason": "The capitalised 'LORD' for אֲדֹנָי may be a digitisation of 'Lord' or the edition's own reading; the difference is one of capitals only and the digital source (jps.tsv EZR 10:3) reads 'LORD'. Inspection of the printed JPS 1917 page at Ezra 10:3 would settle whether it prints 'LORD' or 'Lord'."
+ },
+ {
+  "unit": "S092",
+  "op": "nochange",
+  "id": "Ezra.5.4",
+  "finding": "The English line has a missing space and an inserted gloss ('manner,wrote they').",
+  "status": "left uncertain, reason stated",
+  "reason": "The matrix line has the space ('manner, wrote they'), so the missing-space part of the finding is mistaken. The words 'wrote they' stand in the digital source (jps.tsv EZR 5:4) and are not a broken word or dropped letter; they may be the edition's own supplement, a marginal note absorbed into the text, or an insertion of the digitiser. Inspection of the printed JPS 1917 page at Ezra 5:4 would settle whether they belong to the printed text."
+ },
+ {
+  "unit": "S093",
+  "op": "settext",
+  "book": "Ezra",
+  "key": "8.27",
+  "english": "and twenty bowls of gold, of a thousand darics; and two vessels of fine bright brass, precious as gold. [wording corrected; the digital source text reads \"twenty bowels of gold\"]",
+  "reason": "The Hebrew כְפֹרֵי זָהָב denotes bowls; 'bowels' is an evident digitisation slip which the printed edition cannot have read."
+ },
+ {
+  "unit": "S094",
+  "op": "nochange",
+  "id": "Gal.2.19a",
+  "finding": "Gal.2.19/2.20 (ENG): ENG 2.20 begins with 'I have been crucified with Christ', which ORIG places at the end of 2.19.",
+  "status": "kept: printed edition's wording",
+  "reason": "The ASV, the English base of the NT, itself begins Gal 2:20 with 'I have been crucified with Christ', following the versification of the English Bible, whereas the Greek edition closes 2:19 with Χριστῷ συνεσταύρωμαι. The English is therefore the printed edition's own wording and verse division; any alignment of the two columns is a versification matter for the matrix thread's text alignment, not a wording slip."
+ },
+ {
+  "unit": "S095",
+  "op": "settext",
+  "book": "Gen",
+  "key": "16.14",
+  "english": "Wherefore the well was called Beer-lahai-roi; behold, it is between Kadesh and Bered. [wording corrected; the digital source text reads \"Wherefore the well was called 'Beer-lahai-roi;\"]",
+  "reason": "The opening quotation mark has no closing mark and stands where JPS 1917 places a footnote reference on the name; it is a residue of digitisation, not a quotation, and the printed text cannot have read so."
+ },
+ {
+  "unit": "S096",
+  "op": "settext",
+  "book": "Gen",
+  "key": "19.25",
+  "english": "and He overthrew those cities, and all the Plain, and all the inhabitants of the cities, and that which grew upon the ground. [wording corrected; the digital source text reads \"He overthrow those cities\"]",
+  "reason": "The Hebrew וַיַּהֲפֹךְ is a past narrative form and the sentence requires 'overthrew'; 'overthrow' is an evident one-letter slip."
+ },
+ {
+  "unit": "S097",
+  "op": "nochange",
+  "id": "Gen.25.29a",
+  "finding": "Gen.25.31 (verse): ENG reads 'thy birth right' (JPS: 'birthright').",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English of Gen 25:31 already reads 'thy birthright', which is the edition's wording; the reported slip no longer stands."
+ },
+ {
+  "unit": "S098",
+  "op": "nochange",
+  "id": "Gen.17.19a",
+  "finding": "Gen.17.19 (verse): ENG opens with a doubled quotation mark (\"And God said: ''Nay\").",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English of Gen 17:19 already opens with a single quotation mark ('Nay, but Sarah …'), which is the edition's punctuation; the reported doubled mark no longer stands."
+ },
+ {
+  "unit": "S099",
+  "op": "settext",
+  "book": "Gen",
+  "key": "29.35",
+  "english": "And she conceived again, and bore a son; and she said: 'This time will I praise the LORD.' Therefore she called his name Judah; and she left off bearing.",
+  "reason": "'Heb.' is the opening of the printed footnote on the name Judah, absorbed into the line without a following space. The digital source (jps.tsv GEN 29:35) already reads 'Judah; and she left off bearing', so the fragment arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+ },
+ {
+  "unit": "S100",
+  "op": "settext",
+  "book": "Gen",
+  "key": "36.9",
+  "english": "And these are the generations of Esau the father of the Edomites in the mountain-land of Seir. [wording corrected; the digital source text reads \"the father of a the Edomites\"]",
+  "reason": "The isolated 'a' before 'the Edomites' is a footnote reference letter carried into the running text (the printed footnote gives the Hebrew 'Edom'); the printed text cannot have read 'of a the'."
+ },
+ {
+  "unit": "S101",
+  "op": "settext",
+  "book": "Gen",
+  "key": "42.5",
+  "english": "And the sons of Israel came to buy among those that came; for the famine was in the land of Canaan. [wording corrected; the digital source text reads \"the land of Caanan\"]",
+  "reason": "The name is spelled 'Canaan' throughout the edition (for example Gen 49:30) and the Hebrew is כְּנָעַן; 'Caanan' is a transposition slip."
+ },
+ {
+  "unit": "S102",
+  "op": "settext",
+  "book": "Gen",
+  "key": "49.29",
+  "english": "And he charged them, and said unto them: 'I am to be gathered unto my people; bury me with my fathers in the cave that is in the field of Ephron the Hittite,",
+  "reason": "The Hebrew וַיְצַו אוֹתָם requires 'he charged'; 'be' is a one-letter slip. The digital source (jps.tsv GEN 49:29) already reads 'And he charged them', so the slip arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+ },
+ {
+  "unit": "S103",
+  "op": "nochange",
+  "id": "Hab.3.18a",
+  "finding": "Hab.3.19 (ENG): JPS 1917 prints 'GOD, the Lord'; the displayed line reads 'God, the Lord'.",
+  "status": "left uncertain, reason stated",
+  "reason": "The Hebrew יְהוִהּ אֲדֹנָי is the form which JPS 1917 conventionally renders 'GOD' in capitals, and the digital source elsewhere preserves that convention, so 'God' here may be the source's own lowering of capitals or the edition's reading; the difference is one of capitals only. Inspection of the printed JPS 1917 page at Hab 3:19 would settle whether it prints 'GOD, the Lord'."
+ },
+ {
+  "unit": "S104",
+  "op": "nochange",
+  "id": "Hag.2.14a",
+  "finding": "Hag.2.14 (ENG): 'before me' is lower-case where JPS 1917 capitalises divine pronouns.",
+  "status": "left uncertain, reason stated",
+  "reason": "JPS 1917 ordinarily capitalises the divine first-person pronoun, so 'before me' in a divine oracle may be a slip, but the edition is not wholly uniform and the digital source (jps.tsv HAG 2:14) reads 'me'. Inspection of the printed JPS 1917 page at Hag 2:14 would settle whether it prints 'Me' or 'me'."
+ },
+ {
+  "unit": "S105",
+  "op": "nochange",
+  "id": "Heb.7.20",
+  "finding": "ASV verse-boundary shift at 7:20-21.",
+  "status": "kept: printed edition's wording",
+  "reason": "The ASV itself places the parenthesis '(for they indeed have been made priests without an oath; …)' in verse 21, while the Greek edition opens the parenthesis within verse 20. The English is the printed edition's own wording and verse division; any alignment is a versification matter for the matrix thread's text alignment, not a wording slip."
+ },
+ {
+  "unit": "S106",
+  "op": "settext",
+  "book": "Isa",
+  "key": "12.1",
+  "english": "And in that day thou shalt say: 'I will give thanks unto Thee, O LORD; for though Thou wast angry with me, Thine anger is turned away, and Thou comfortest me. [wording corrected; the digital source text reads \"though Thou was angry\"]",
+  "reason": "The archaic second-person singular past of the edition is 'wast' (Hebrew אָנַפְתָּ); 'Thou was' is ungrammatical in the edition's idiom and is a dropped-letter slip."
+ },
+ {
+  "unit": "S107",
+  "op": "settext",
+  "book": "Isa",
+  "key": "22.18",
+  "english": "He will violently roll and toss thee like a ball into a large country; there shalt thou die, and there shall be the chariots of thy glory, thou shame of thy lord's house. [wording corrected; the digital source text reads \"thou shame of the lord's house\"]",
+  "reason": "The Hebrew בֵּית אֲדֹנֶיךָ carries the second-person suffix ('thy lord's house'), which the edition renders throughout, and the English versions on which JPS 1917 draws read 'thy lord's house'; 'the' for 'thy' is a one-letter slip in the digital text."
+ },
+ {
+  "unit": "S108",
+  "op": "settext",
+  "book": "Isa",
+  "key": "47.11",
+  "english": "Yet shall evil come upon thee; thou shalt not know how to charm it away; and calamity shall fall upon thee; thou shalt not be able to put it away; and ruin shall come upon thee suddenly, before thou knowest. [wording corrected; the digital source text reads \"Yet shall evil came upon thee\"]",
+  "reason": "After the auxiliary 'shall' the grammar requires the infinitive 'come', as in the parallel 'ruin shall come upon thee' in the same verse; 'came' is an evident slip."
+ }
+]

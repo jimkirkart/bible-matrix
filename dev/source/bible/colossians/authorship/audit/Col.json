@@ -1,0 +1,35 @@
+{
+ "book": "Col",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[3]; timeline.written.to; timeline.read",
+   "problem": "The pseudonymous position is None..None ('bounds not established'), although the record's own witness W2 places Colossians in Marcion's collection (c. AD 140). The same analyst uses exactly this terminus (Marcion, c. 140) for 2 Thessalonians and Polycarp/Marcion (140) for Ephesians. Similar evidence gives 140 in two records and null here, and the lane 'to' is null as a result.",
+   "evidence": "Col.json witnesses[2]; 2Thess.json timeline.written.positions[1] = None..140; Eph.json positions[3] = None..140.",
+   "proposed_fix": "Set positions[3].to = 140 (tiers '4, 6', label 'pseudonymous: after Paul; upper bound Marcion's collection c. AD 140'), likewise in the read lane, and recompute lane to = 140."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[3].link; scholarship[3].link",
+   "problem": "Tacitus, Annals 14.27 is linked to 'https://EN.wikipedia.com/wiki/AD_60', a year article on a non-canonical host, not to Tacitus. The analyst's claim (Laodicea destroyed by earthquake in AD 60; Colossae not named) agrees with the Annals, but the link does not point to the work.",
+   "evidence": "Link inspection.",
+   "proposed_fix": "Link a Tacitus Annals 14 text found by search (e.g. the penelope.uchicago.edu Thayer edition, whose book 15 page the project already uses); add Orosius, Histories 7.7.12 (which names Colossae with Laodicea and Hierapolis; to be verified) for the bearing on Colossae."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[2]",
+   "problem": "B. Reicke's argument is sourced to a personal blog ('scripturalmormonism.blogspot.com').",
+   "evidence": "scholarship[2].link.",
+   "proposed_fix": "Cite Reicke's own publication or a standard commentary; keep the blog out of the tier-6 sources."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Irenaeus, Against Heresies 3.14.1 (quoting Col 4:14) is flagged but not recorded.",
+   "evidence": "unresolved[2].",
+   "proposed_fix": "Open and add."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,2486 @@
+[
+{
+"id": "1Tim.1.1a",
+"ref": "1Tim.1.1",
+"end": "1Tim.1.2",
+"heb": "Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ κατ’ ἐπιταγὴν θεοῦ σωτῆρος ἡμῶν … Τιμοθέῳ γνησίῳ τέκνῳ ἐν πίστει",
+"gloss": "Paul, apostle of Christ Jesus according to the command of God our saviour ... to Timothy, genuine child in faith",
+"claim": "Paul identifies himself as an apostle of Christ Jesus by command of God, whom he calls 'our saviour', and Christ Jesus 'our hope'; he greets Timothy as his genuine child in faith with grace, mercy and peace from God the Father and Christ Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Timothy",
+"ref": "1Tim.1.2",
+"note": "called γνήσιον τέκνον ἐν πίστει, genuine child in faith"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula (Παῦλος ... Τιμοθέῳ ... χάρις)"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "ἐπιταγή",
+"gloss": "command"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+}
+]
+},
+{
+"id": "1Tim.1.3a",
+"ref": "1Tim.1.3",
+"end": "1Tim.1.4",
+"heb": "παρεκάλεσά σε προσμεῖναι ἐν Ἐφέσῳ, πορευόμενος εἰς Μακεδονίαν, ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν μηδὲ προσέχειν μύθοις καὶ γενεαλογίαις ἀπεράντοις",
+"gloss": "I urged you to remain in Ephesus, going into Macedonia, so that you might command certain ones not to teach other things nor to attend to myths and endless genealogies",
+"claim": "Paul states that he urged Timothy to stay in Ephesus while he went to Macedonia so that Timothy would command some not to teach differently nor heed myths and endless genealogies, which produce speculations rather than God's administration in faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "letter body: instruction",
+"criterion": "first-person narration of prior instruction with ἵνα clause and prohibitions"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν",
+"gloss": "so that you might command certain ones not to teach otherwise",
+"class": "purpose",
+"who": "Paul (in urging Timothy to remain)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐκζητήσεις παρέχουσι μᾶλλον ἢ οἰκονομίαν θεοῦ",
+"note": "myths and genealogies are said to furnish speculations rather than God's administration in faith"
+},
+"divergence": "SBL marks variants: 1.4 ἐκζητήσεις (other manuscripts ζητήσεις); some manuscripts read οἰκοδομήν ('building up') for οἰκονομίαν. Unverified.",
+"metaCandidate": "Ephesus and Macedonia: Roman provincial geography (Ephesus as Asian port city)",
+"ambiguity": "The 'certain ones' (τισίν) are not named.",
+"flag": {
+"reason": "Text-critical variants in 1.4 noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἑτεροδιδασκαλέω",
+"gloss": "teach otherwise"
+},
+{
+"lemma": "μῦθος",
+"gloss": "myth"
+},
+{
+"lemma": "γενεαλογία",
+"gloss": "genealogy"
+},
+{
+"lemma": "οἰκονομία",
+"gloss": "administration"
+}
+]
+},
+{
+"id": "1Tim.1.5a",
+"ref": "1Tim.1.5",
+"end": "1Tim.1.7",
+"heb": "τὸ δὲ τέλος τῆς παραγγελίας ἐστὶν ἀγάπη ἐκ καθαρᾶς καρδίας καὶ συνειδήσεως ἀγαθῆς καὶ πίστεως ἀνυποκρίτου",
+"gloss": "but the goal of the command is love out of a pure heart and good conscience and unhypocritical faith",
+"claim": "Paul states that the aim of the command is love from a pure heart, good conscience and sincere faith; some, having missed these, turned aside to empty talk, wishing to be law-teachers without understanding what they say or affirm.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "certain ones (τινες)",
+"ref": "1Tim.1.7",
+"note": "said to have turned to ματαιολογία and to understand neither what they say nor what they affirm"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter body: assertion",
+"criterion": "declarative statement with relative-clause description of opponents"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "τέλος",
+"gloss": "goal"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "συνείδησις",
+"gloss": "conscience"
+},
+{
+"lemma": "νομοδιδάσκαλος",
+"gloss": "teacher of law"
+}
+]
+},
+{
+"id": "1Tim.1.8a",
+"ref": "1Tim.1.8",
+"end": "1Tim.1.11",
+"heb": "καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται … δικαίῳ νόμος οὐ κεῖται, ἀνόμοις δὲ καὶ ἀνυποτάκτοις",
+"gloss": "the law is good if one uses it lawfully ... law is not laid down for a righteous person, but for the lawless and insubordinate",
+"claim": "Paul states that the law is good if used lawfully, knowing that it is not laid down for the righteous but for the lawless and a listed range of wrongdoers (including killers of fathers and mothers, murderers, the sexually immoral, men who lie with males, kidnappers, liars, perjurers) and whatever else opposes sound teaching according to the gospel of the glory of the blessed God entrusted to him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter body: assertion with vice list",
+"criterion": "declarative statement followed by an asyndetic list of dative nouns (vice catalogue)"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "νομίμως",
+"gloss": "lawfully"
+},
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be sound"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+}
+]
+},
+{
+"id": "1Tim.1.12a",
+"ref": "1Tim.1.12",
+"end": "1Tim.1.14",
+"heb": "Χάριν ἔχω τῷ ἐνδυναμώσαντί με Χριστῷ Ἰησοῦ … τὸ πρότερον ὄντα βλάσφημον καὶ διώκτην καὶ ὑβριστήν· ἀλλὰ ἠλεήθην, ὅτι ἀγνοῶν ἐποίησα ἐν ἀπιστίᾳ",
+"gloss": "I have thanks to the one who strengthened me, Christ Jesus ... formerly being a blasphemer and persecutor and insolent man; but I was shown mercy, because I acted ignorantly in unbelief",
+"claim": "Paul thanks Christ Jesus for considering him faithful and appointing him to service, though he was formerly a blasphemer, persecutor and insolent man; he says he received mercy because he acted ignorantly in unbelief, and that the Lord's grace overflowed with faith and love.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Christ Jesus",
+"of": "Paul",
+"ref": "1Tim.1.12",
+"note": "considered him πιστός (faithful)"
+},
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "1Tim.1.13",
+"note": "describes his former self as blasphemer, persecutor and insolent"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "thanksgiving",
+"criterion": "first-person χάριν ἔχω formula with autobiographical narration"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπερεπλεόνασεν δὲ ἡ χάρις",
+"note": "grace is said to have super-abounded (intensified compound), set against his former state"
+},
+"keyTerms": [
+{
+"lemma": "ἐλεέω",
+"gloss": "show mercy"
+},
+{
+"lemma": "διώκτης",
+"gloss": "persecutor"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+},
+{
+"id": "1Tim.1.15a",
+"ref": "1Tim.1.15",
+"end": "1Tim.1.16",
+"heb": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος, ὅτι Χριστὸς Ἰησοῦς ἦλθεν εἰς τὸν κόσμον ἁμαρτωλοὺς σῶσαι· ὧν πρῶτός εἰμι ἐγώ",
+"gloss": "faithful is the word and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am first",
+"claim": "Paul cites a trustworthy saying that Christ Jesus came into the world to save sinners, calls himself the first of them, and says he received mercy so that in him first Christ Jesus might display all patience as a pattern for those who would believe on him for eternal life.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "1Tim.1.15",
+"note": "first (πρῶτος) of sinners"
+}
+],
+"subject": [
+"god_purposes",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "faithful saying",
+"criterion": "Faithful-saying formula πιστὸς ὁ λόγος introducing a ὅτι clause"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐν ἐμοὶ πρώτῳ ἐνδείξηται ⸂Χριστὸς Ἰησοῦς⸃ τὴν ⸀ἅπασαν μακροθυμίαν",
+"gloss": "so that in me first Christ Jesus might display the whole of his patience",
+"class": "purpose",
+"who": "Christ Jesus (reason Paul was shown mercy)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ὧν πρῶτός εἰμι ἐγώ",
+"note": "Paul ranks himself first among sinners"
+},
+"links": [
+{
+"ref": "1Tim.3.1",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"1Tim.3.1a"
+]
+},
+{
+"ref": "1Tim.4.9",
+"type": "repetition",
+"note": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος",
+"to": [
+"1Tim.4.9a"
+]
+},
+{
+"ref": "2Tim.2.11",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"2Tim.2.11a"
+]
+},
+{
+"ref": "Titus.3.8",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"Titus.3.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "ὑποτύπωσις",
+"gloss": "pattern"
+}
+]
+},
+{
+"id": "1Tim.1.17a",
+"ref": "1Tim.1.17",
+"end": "1Tim.1.17",
+"heb": "τῷ δὲ βασιλεῖ τῶν αἰώνων, ἀφθάρτῳ, ἀοράτῳ, ⸀μόνῳ θεῷ, τιμὴ καὶ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν",
+"gloss": "to the king of the ages, incorruptible, invisible, only God, honour and glory to the ages of the ages; amen",
+"claim": "Paul ascribes honour and glory forever to the King of the ages, incorruptible, invisible, the only God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "doxology",
+"criterion": "τιμὴ καὶ δόξα ... ἀμήν formula"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "εἰς τοὺς αἰῶνας τῶν αἰώνων",
+"note": "'ages of the ages' as an intensive genitive formula [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"divergence": "SBL marks a variant at μόνῳ θεῷ (some manuscripts add σοφῷ, 'only wise God'). Unverified.",
+"flag": {
+"reason": "Variant noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεύς",
+"gloss": "king"
+},
+{
+"lemma": "ἄφθαρτος",
+"gloss": "incorruptible"
+},
+{
+"lemma": "ἀόρατος",
+"gloss": "invisible"
+},
+{
+"lemma": "μόνος",
+"gloss": "only"
+}
+]
+},
+{
+"id": "1Tim.1.18a",
+"ref": "1Tim.1.18",
+"end": "1Tim.1.20",
+"heb": "κατὰ τὰς προαγούσας ἐπὶ σὲ προφητείας, ἵνα ⸀στρατεύῃ ἐν αὐταῖς τὴν καλὴν στρατείαν … ὧν ἐστιν Ὑμέναιος καὶ Ἀλέξανδρος, οὓς παρέδωκα τῷ Σατανᾷ ἵνα παιδευθῶσι μὴ βλασφημεῖν",
+"gloss": "according to the prophecies going before upon you, so that by them you may wage the good warfare ... of whom are Hymenaeus and Alexander, whom I handed over to Satan so that they may be trained not to blaspheme",
+"claim": "Paul entrusts this charge to Timothy in accordance with earlier prophecies about him, so that he may fight the good fight holding faith and good conscience; some rejected conscience and shipwrecked their faith, among them Hymenaeus and Alexander, whom Paul says he handed over to Satan to be taught not to blaspheme.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Hymenaeus and Alexander",
+"ref": "1Tim.1.20",
+"note": "among those who shipwrecked faith; handed over to Satan"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter body: charge",
+"criterion": "first-person παρατίθεμαι with vocative and ἵνα clauses; report of disciplinary act"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀στρατεύῃ ἐν αὐταῖς τὴν καλὴν στρατείαν",
+"gloss": "so that you may wage the good warfare by them",
+"class": "purpose",
+"who": "Paul (in entrusting the charge)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα παιδευθῶσι μὴ βλασφημεῖν",
+"gloss": "so that they may be trained not to blaspheme",
+"class": "purpose",
+"who": "Paul (in handing them over)"
+}
+],
+"links": [
+{
+"ref": "2Tim.2.17",
+"type": "callback",
+"note": "the name Ὑμέναιος recurs among those who erred",
+"to": [
+"2Tim.2.16a"
+]
+},
+{
+"ref": "2Tim.4.14",
+"type": "callback",
+"note": "the name Ἀλέξανδρος recurs; identity not stated",
+"to": [
+"2Tim.4.14a"
+]
+}
+],
+"ambiguity": "The prophecies about Timothy are not quoted or attributed; whether the Alexander of 2Tim.4.14 is the same man is not stated.",
+"keyTerms": [
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "στρατεία",
+"gloss": "warfare"
+},
+{
+"lemma": "ναυαγέω",
+"gloss": "make shipwreck"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+}
+]
+},
+{
+"id": "1Tim.2.1a",
+"ref": "1Tim.2.1",
+"end": "1Tim.2.2",
+"heb": "Παρακαλῶ οὖν πρῶτον πάντων ποιεῖσθαι δεήσεις, προσευχάς, ἐντεύξεις, εὐχαριστίας, ὑπὲρ πάντων ἀνθρώπων, ὑπὲρ βασιλέων",
+"gloss": "I urge then first of all that petitions, prayers, intercessions, thanksgivings be made for all people, for kings",
+"claim": "Paul urges, first of all, that petitions, prayers, intercessions and thanksgivings be made for all people, for kings and all in authority, so that believers may lead a quiet and tranquil life in all godliness and dignity.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "first-person παρακαλῶ with infinitive and ἵνα clause"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἤρεμον καὶ ἡσύχιον βίον διάγωμεν ἐν πάσῃ εὐσεβείᾳ καὶ σεμνότητι",
+"gloss": "so that we may lead a calm and quiet life in all godliness and dignity",
+"class": "purpose",
+"who": "the praying community (Paul's stated aim)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον πάντων",
+"note": "prayer for all people placed first of all"
+},
+"keyTerms": [
+{
+"lemma": "δέησις",
+"gloss": "petition"
+},
+{
+"lemma": "προσευχή",
+"gloss": "prayer"
+},
+{
+"lemma": "εὐσέβεια",
+"gloss": "godliness"
+},
+{
+"lemma": "βασιλεύς",
+"gloss": "king"
+}
+]
+},
+{
+"id": "1Tim.2.3a",
+"ref": "1Tim.2.3",
+"end": "1Tim.2.4",
+"heb": "τοῦτο καλὸν καὶ ἀπόδεκτον ἐνώπιον τοῦ σωτῆρος ἡμῶν θεοῦ, ὃς πάντας ἀνθρώπους θέλει σωθῆναι καὶ εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν",
+"gloss": "this is good and acceptable before God our saviour, who wills all people to be saved and to come to knowledge of truth",
+"claim": "Paul states that such prayer is good and acceptable before God our saviour, who wills that all people be saved and come to the knowledge of the truth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter body: assertion",
+"criterion": "declarative evaluation with relative clause on God's will"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "θέλω",
+"gloss": "will"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "1Tim.2.5a",
+"ref": "1Tim.2.5",
+"end": "1Tim.2.6",
+"heb": "εἷς γὰρ θεός, εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων ἄνθρωπος Χριστὸς Ἰησοῦς, ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων",
+"gloss": "for one is God, one also mediator of God and people, a man Christ Jesus, who gave himself a ransom for all",
+"claim": "Paul states that there is one God and one mediator between God and people, the man Christ Jesus, who gave himself as a ransom for all, the testimony at its proper times.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "letter body: confessional assertion",
+"criterion": "verbless εἷς ... εἷς clauses with participial description"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "Mark.10.45",
+"type": "callback",
+"note": "δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν; 1Tim: δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων (shared δίδωμι + λυτρ- / ἀντι-)",
+"to": [
+"Mark.10.41a"
+]
+}
+],
+"flag": {
+"reason": "Link to Mark.10.45 rests on near-verbal reuse, not on an explicit citation; provisional."
+},
+"keyTerms": [
+{
+"lemma": "μεσίτης",
+"gloss": "mediator"
+},
+{
+"lemma": "ἀντίλυτρον",
+"gloss": "ransom"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Tim.2.5a -> Mark.10.45: δίδωμι"
+]
+},
+{
+"id": "1Tim.2.7a",
+"ref": "1Tim.2.7",
+"end": "1Tim.2.7",
+"heb": "εἰς ὃ ἐτέθην ἐγὼ κῆρυξ καὶ ἀπόστολος— ἀλήθειαν ⸀λέγω, οὐ ψεύδομαι— διδάσκαλος ἐθνῶν ἐν πίστει καὶ ἀληθείᾳ",
+"gloss": "for which I was appointed herald and apostle — I speak truth, I do not lie — teacher of nations in faith and truth",
+"claim": "Paul affirms, with an oath-like assertion that he speaks truth and does not lie, that he was appointed herald, apostle and teacher of the nations for this testimony.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "letter body: self-attestation",
+"criterion": "first-person passive of appointment with parenthetical truth-oath"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "2Tim.1.11",
+"type": "repetition",
+"note": "εἰς ὃ ἐτέθην ἐγὼ κῆρυξ καὶ ἀπόστολος",
+"to": [
+"2Tim.1.11a"
+]
+},
+{
+"ref": "Rom.9.1",
+"type": "formula",
+"note": "ἀλήθειαν λέγω ... οὐ ψεύδομαι",
+"to": [
+"Rom.9.1a"
+]
+}
+],
+"divergence": "SBL marks a variant at λέγω (some manuscripts add ἐν Χριστῷ). Unverified.",
+"keyTerms": [
+{
+"lemma": "κῆρυξ",
+"gloss": "herald"
+},
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "ψεύδομαι",
+"gloss": "lie"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "1Tim.2.8a",
+"ref": "1Tim.2.8",
+"end": "1Tim.2.10",
+"heb": "Βούλομαι οὖν προσεύχεσθαι τοὺς ἄνδρας ἐν παντὶ τόπῳ … ὡσαύτως ⸀καὶ γυναῖκας ἐν καταστολῇ κοσμίῳ … κοσμεῖν ἑαυτάς",
+"gloss": "I wish then the men to pray in every place ... likewise also women to adorn themselves in orderly apparel",
+"claim": "Paul states his wish that men pray everywhere lifting holy hands without anger or dispute, and that women adorn themselves modestly, not with braids, gold, pearls or costly clothing, but with good works, as befits women professing godliness.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "first-person βούλομαι with accusative-infinitive constructions"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ ἐν πλέγμασιν … ἀλλ’ ὃ πρέπει γυναιξὶν ἐπαγγελλομέναις θεοσέβειαν, δι’ ἔργων ἀγαθῶν",
+"note": "good works preferred over braids, gold, pearls and costly clothing as adornment"
+},
+"keyTerms": [
+{
+"lemma": "βούλομαι",
+"gloss": "wish"
+},
+{
+"lemma": "καταστολή",
+"gloss": "apparel"
+},
+{
+"lemma": "θεοσέβεια",
+"gloss": "godliness"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+}
+]
+},
+{
+"id": "1Tim.2.11a",
+"ref": "1Tim.2.11",
+"end": "1Tim.2.12",
+"heb": "γυνὴ ἐν ἡσυχίᾳ μανθανέτω ἐν πάσῃ ὑποταγῇ· ⸂διδάσκειν δὲ γυναικὶ⸃ οὐκ ἐπιτρέπω, οὐδὲ αὐθεντεῖν ἀνδρός",
+"gloss": "let a woman learn in quietness in all submission; but to teach I do not permit a woman, nor to domineer over a man",
+"claim": "Paul directs that a woman learn in quiet with full submission and states that he does not permit a woman to teach or to exercise authority over a man, but to be in quietness.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "third-person imperative and first-person οὐκ ἐπιτρέπω"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"ambiguity": "Whether γυνή/ἀνήρ means woman/man generally or wife/husband is not specified.",
+"flag": {
+"reason": "αὐθεντέω is rare (hapax in NT); its exact sense ('have authority' or 'domineer') is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἡσυχία",
+"gloss": "quietness"
+},
+{
+"lemma": "ὑποταγή",
+"gloss": "submission"
+},
+{
+"lemma": "αὐθεντέω",
+"gloss": "domineer, have authority"
+}
+]
+},
+{
+"id": "1Tim.2.13a",
+"ref": "1Tim.2.13",
+"end": "1Tim.2.15",
+"heb": "Ἀδὰμ γὰρ πρῶτος ἐπλάσθη, εἶτα Εὕα· καὶ Ἀδὰμ οὐκ ἠπατήθη, ἡ δὲ γυνὴ ⸀ἐξαπατηθεῖσα ἐν παραβάσει γέγονεν. σωθήσεται δὲ διὰ τῆς τεκνογονίας",
+"gloss": "for Adam was formed first, then Eve; and Adam was not deceived, but the woman, having been deceived, came to be in transgression; but she will be saved through childbearing",
+"claim": "Paul grounds the preceding instruction in the order of creation (Adam formed first, then Eve) and in the woman's being deceived into transgression, and states that she will be saved through childbearing if they remain in faith, love, holiness and self-control.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter body: grounding argument",
+"criterion": "γάρ-clause citing the creation narrative, followed by conditional promise"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "Ἀδὰμ γὰρ πρῶτος ἐπλάσθη, εἶτα Εὕα",
+"note": "temporal precedence of Adam over Eve in being formed, offered as ground"
+},
+"links": [
+{
+"ref": "Gen.2.7",
+"type": "callback",
+"note": "ἐπλάσθη echoes the forming (יָּצֶר; LXX ἔπλασεν) of the man",
+"to": [
+"Gen.2.7a"
+]
+},
+{
+"ref": "Gen.3.13",
+"type": "callback",
+"note": "ἠπατήθη / ἐξαπατηθεῖσα echoes the woman's words הַנָּחָשׁ הִשִּׁיאַנִי (LXX ὁ ὄφις ἠπάτησέν με); wording closer to the Greek OT; unverified",
+"to": [
+"Gen.3.13a"
+]
+}
+],
+"ambiguity": "The subject of σωθήσεται (the woman/Eve or women generally) and of μείνωσιν (women, or children) is left open.",
+"flag": {
+"reason": "Agreement of ἠπατήθη with LXX Gen 3.13 noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "πλάσσω",
+"gloss": "form"
+},
+{
+"lemma": "ἐξαπατάω",
+"gloss": "deceive"
+},
+{
+"lemma": "παράβασις",
+"gloss": "transgression"
+},
+{
+"lemma": "τεκνογονία",
+"gloss": "childbearing"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Tim.2.13a -> Gen.2.7: ἔπλασεν",
+"link_words_in_neither: 1Tim.2.13a -> Gen.3.13: ὁ ὄφις ἠπάτησέν με",
+"link_words_not_in_target: 1Tim.2.13a -> Gen.2.7: ἐπλάσθη",
+"link_words_not_in_target: 1Tim.2.13a -> Gen.3.13: ἠπατήθη",
+"link_words_not_in_target: 1Tim.2.13a -> Gen.3.13: ἐξαπατηθεῖσα"
+]
+},
+{
+"id": "1Tim.3.1a",
+"ref": "1Tim.3.1",
+"end": "1Tim.3.1",
+"heb": "Πιστὸς ὁ λόγος· εἴ τις ἐπισκοπῆς ὀρέγεται, καλοῦ ἔργου ἐπιθυμεῖ",
+"gloss": "faithful is the word: if anyone aspires to oversight, he desires a good work",
+"claim": "Paul states as a trustworthy saying that whoever aspires to the office of overseer desires a good work.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "faithful saying",
+"criterion": "Faithful-saying formula πιστὸς ὁ λόγος with conditional sentence"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "1Tim.1.15",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"1Tim.1.15a"
+]
+}
+],
+"ambiguity": "Whether πιστὸς ὁ λόγος refers back to 2.15 or forward to 3.1b is not marked.",
+"keyTerms": [
+{
+"lemma": "ἐπισκοπή",
+"gloss": "oversight"
+},
+{
+"lemma": "ὀρέγομαι",
+"gloss": "aspire"
+}
+]
+},
+{
+"id": "1Tim.3.2a",
+"ref": "1Tim.3.2",
+"end": "1Tim.3.5",
+"heb": "δεῖ οὖν τὸν ἐπίσκοπον ἀνεπίλημπτον εἶναι, μιᾶς γυναικὸς ἄνδρα … εἰ δέ τις τοῦ ἰδίου οἴκου προστῆναι οὐκ οἶδεν, πῶς ἐκκλησίας θεοῦ ἐπιμελήσεται",
+"gloss": "the overseer must then be irreproachable, husband of one wife ... but if someone does not know how to manage his own house, how will he care for the church of God?",
+"claim": "Paul lists the requirements for an overseer: irreproachable, husband of one wife, sober, self-controlled, orderly, hospitable, able to teach, not a drunkard or violent, gentle, not quarrelsome, not money-loving, managing his household well with obedient children; he argues that one who cannot manage his own house cannot care for God's church.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "δεῖ + list of predicate adjectives; parenthetical rhetorical question"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "εἰ δέ τις τοῦ ἰδίου οἴκου προστῆναι οὐκ οἶδεν, πῶς ἐκκλησίας θεοῦ ἐπιμελήσεται",
+"note": "argument from lesser (own household) to greater (church of God)"
+},
+"links": [
+{
+"ref": "Titus.1.6",
+"type": "repetition",
+"note": "μιᾶς γυναικὸς ἀνήρ",
+"to": [
+"Titus.1.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπίσκοπος",
+"gloss": "overseer"
+},
+{
+"lemma": "ἀνεπίλημπτος",
+"gloss": "irreproachable"
+},
+{
+"lemma": "προΐστημι",
+"gloss": "manage"
+}
+]
+},
+{
+"id": "1Tim.3.6a",
+"ref": "1Tim.3.6",
+"end": "1Tim.3.7",
+"heb": "μὴ νεόφυτον, ἵνα μὴ τυφωθεὶς εἰς κρίμα ἐμπέσῃ τοῦ διαβόλου … ἵνα μὴ εἰς ὀνειδισμὸν ἐμπέσῃ καὶ παγίδα τοῦ διαβόλου",
+"gloss": "not a new convert, lest being puffed up he fall into the judgment of the devil ... lest he fall into reproach and the snare of the devil",
+"claim": "Paul adds that an overseer must not be a recent convert, lest he become conceited and fall into the devil's judgment, and must have a good reputation with outsiders, lest he fall into reproach and the devil's snare.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "qualification list",
+"criterion": "continuation of δεῖ list with negative ἵνα μή clauses"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ τυφωθεὶς εἰς κρίμα ἐμπέσῃ τοῦ διαβόλου",
+"gloss": "lest, puffed up, he fall into the judgment of the devil",
+"class": "negative_purpose",
+"who": "Paul (reason for the requirement)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ εἰς ὀνειδισμὸν ἐμπέσῃ",
+"gloss": "lest he fall into reproach",
+"class": "negative_purpose",
+"who": "Paul (reason for the requirement)"
+}
+],
+"ambiguity": "κρίμα τοῦ διαβόλου may mean the judgment the devil incurred or judgment by the devil.",
+"keyTerms": [
+{
+"lemma": "νεόφυτος",
+"gloss": "new convert"
+},
+{
+"lemma": "τυφόω",
+"gloss": "be puffed up"
+},
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+},
+{
+"lemma": "παγίς",
+"gloss": "snare"
+}
+]
+},
+{
+"id": "1Tim.3.8a",
+"ref": "1Tim.3.8",
+"end": "1Tim.3.10",
+"heb": "Διακόνους ὡσαύτως σεμνούς, μὴ διλόγους … δοκιμαζέσθωσαν πρῶτον, εἶτα διακονείτωσαν ἀνέγκλητοι ὄντες",
+"gloss": "deacons likewise dignified, not double-tongued ... let them be tested first, then let them serve being blameless",
+"claim": "Paul lists requirements for deacons (dignified, not double-tongued, not given to much wine or shameful gain, holding the mystery of the faith with a clean conscience) and directs that they first be tested and then serve if blameless.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "ὡσαύτως + accusative adjectives; third-person imperatives"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "δοκιμαζέσθωσαν πρῶτον, εἶτα διακονείτωσαν",
+"note": "testing must precede serving"
+},
+"keyTerms": [
+{
+"lemma": "διάκονος",
+"gloss": "servant, deacon"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "δοκιμάζω",
+"gloss": "test"
+}
+]
+},
+{
+"id": "1Tim.3.11a",
+"ref": "1Tim.3.11",
+"end": "1Tim.3.11",
+"heb": "γυναῖκας ὡσαύτως σεμνάς, μὴ διαβόλους, νηφαλίους, πιστὰς ἐν πᾶσιν",
+"gloss": "women likewise dignified, not slanderers, sober, faithful in all things",
+"claim": "Paul states that women likewise must be dignified, not slanderous, sober and faithful in all things.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "ὡσαύτως + accusative adjectives"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"ambiguity": "Whether γυναῖκας refers to deacons' wives or to women serving as deacons is left open.",
+"keyTerms": [
+{
+"lemma": "γυνή",
+"gloss": "woman, wife"
+},
+{
+"lemma": "διάβολος",
+"gloss": "slanderer"
+}
+]
+},
+{
+"id": "1Tim.3.12a",
+"ref": "1Tim.3.12",
+"end": "1Tim.3.13",
+"heb": "διάκονοι ἔστωσαν μιᾶς γυναικὸς ἄνδρες … οἱ γὰρ καλῶς διακονήσαντες βαθμὸν ἑαυτοῖς καλὸν περιποιοῦνται",
+"gloss": "let deacons be husbands of one wife ... for those who served well acquire for themselves a good standing",
+"claim": "Paul directs that deacons be husbands of one wife managing children and households well, and states that those who serve well gain a good standing and great boldness in faith in Christ Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "third-person imperative with γάρ-ground"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "βαθμός",
+"gloss": "standing, step"
+},
+{
+"lemma": "παρρησία",
+"gloss": "boldness"
+}
+]
+},
+{
+"id": "1Tim.3.14a",
+"ref": "1Tim.3.14",
+"end": "1Tim.3.15",
+"heb": "Ταῦτά σοι γράφω, ἐλπίζων ἐλθεῖν πρὸς σὲ ⸂ἐν τάχει … ἵνα εἰδῇς πῶς δεῖ ἐν οἴκῳ θεοῦ ἀναστρέφεσθαι, ἥτις ἐστὶν ἐκκλησία θεοῦ ζῶντος, στῦλος καὶ ἑδραίωμα τῆς ἀληθείας",
+"gloss": "these things I write to you, hoping to come to you soon ... so that you may know how one must conduct oneself in God's house, which is the church of the living God, pillar and foundation of the truth",
+"claim": "Paul states that he writes these things, hoping to come soon, so that if he is delayed Timothy may know how to behave in God's house, which he identifies as the church of the living God, pillar and support of the truth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "letter body: purpose statement",
+"criterion": "first-person statement about the letter with ἵνα clause"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εἰδῇς πῶς δεῖ ἐν οἴκῳ θεοῦ ἀναστρέφεσθαι",
+"gloss": "so that you may know how one must behave in the house of God",
+"class": "purpose",
+"who": "Paul (purpose of writing)"
+}
+],
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "οἶκος",
+"gloss": "house"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+},
+{
+"lemma": "στῦλος",
+"gloss": "pillar"
+}
+]
+},
+{
+"id": "1Tim.3.16a",
+"ref": "1Tim.3.16",
+"end": "1Tim.3.16",
+"heb": "ὁμολογουμένως μέγα ἐστὶν τὸ τῆς εὐσεβείας μυστήριον· ⸀Ὃς ἐφανερώθη ἐν σαρκί, ἐδικαιώθη ἐν πνεύματι, ὤφθη ἀγγέλοις, ἐκηρύχθη ἐν ἔθνεσιν, ἐπιστεύθη ἐν κόσμῳ, ἀνελήμφθη ἐν δόξῃ",
+"gloss": "confessedly great is the mystery of godliness: who was manifested in flesh, vindicated in spirit, seen by angels, proclaimed among nations, believed in the world, taken up in glory",
+"claim": "Paul states that the mystery of godliness is confessedly great and quotes or composes a six-line affirmation of one who was manifested in flesh, vindicated in spirit, seen by angels, proclaimed among the nations, believed in the world, and taken up in glory.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "six parallel aorist passive clauses with ἐν + dative, introduced by relative Ὅς"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"divergence": "SBL marks a variant at Ὅς: later manuscripts read θεός ('God was manifested'), some ὅ ('which'). Unverified.",
+"ambiguity": "The antecedent of Ὅς is not expressed in the clause; the content points to Christ Jesus but he is not named.",
+"flag": {
+"reason": "Whether the six lines are a quotation is inferred from form only; variant noted from memory and unverified."
+},
+"keyTerms": [
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "φανερόω",
+"gloss": "manifest"
+},
+{
+"lemma": "δικαιόω",
+"gloss": "vindicate"
+},
+{
+"lemma": "ἀναλαμβάνω",
+"gloss": "take up"
+}
+]
+},
+{
+"id": "1Tim.4.1a",
+"ref": "1Tim.4.1",
+"end": "1Tim.4.3",
+"heb": "Τὸ δὲ πνεῦμα ῥητῶς λέγει ὅτι ἐν ὑστέροις καιροῖς ἀποστήσονταί τινες τῆς πίστεως, προσέχοντες πνεύμασι πλάνοις καὶ διδασκαλίαις δαιμονίων",
+"gloss": "but the Spirit expressly says that in later times some will depart from the faith, attending to deceiving spirits and teachings of demons",
+"claim": "Paul reports that the Spirit expressly says that in later times some will depart from the faith, heeding deceiving spirits and demonic teachings through hypocritical liars with seared consciences who forbid marriage and require abstinence from foods God created to be received with thanksgiving by believers.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those who forbid marriage",
+"ref": "1Tim.4.2",
+"note": "called hypocritical liars with seared consciences"
+}
+],
+"subject": [
+"the_text",
+"reality",
+"humanity"
+],
+"form": {
+"label": "prophetic report",
+"criterion": "report of the Spirit's speech with ὅτι and future indicative"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"ambiguity": "Where or through whom the Spirit 'says' this is not stated.",
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "Spirit"
+},
+{
+"lemma": "ῥητῶς",
+"gloss": "expressly"
+},
+{
+"lemma": "ἀφίστημι",
+"gloss": "depart"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+}
+]
+},
+{
+"id": "1Tim.4.4a",
+"ref": "1Tim.4.4",
+"end": "1Tim.4.5",
+"heb": "πᾶν κτίσμα θεοῦ καλόν, καὶ οὐδὲν ἀπόβλητον μετὰ εὐχαριστίας λαμβανόμενον, ἁγιάζεται γὰρ διὰ λόγου θεοῦ καὶ ἐντεύξεως",
+"gloss": "every creature of God is good, and nothing is to be rejected being received with thanksgiving, for it is sanctified through the word of God and prayer",
+"claim": "Paul states that everything God created is good and nothing received with thanksgiving is to be rejected, because it is sanctified by the word of God and prayer.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "letter body: assertion",
+"criterion": "ὅτι-ground with γάρ explanation"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "Gen.1.31",
+"type": "callback",
+"note": "πᾶν κτίσμα θεοῦ καλόν echoes כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד (LXX πάντα ὅσα ἐποίησεν καὶ ἰδοὺ καλὰ λίαν); near-verbal, unverified",
+"to": [
+"Gen.1.31a"
+]
+}
+],
+"flag": {
+"reason": "Gen 1.31 link is a near-verbal echo, not a marked quotation; provisional."
+},
+"keyTerms": [
+{
+"lemma": "κτίσμα",
+"gloss": "creature"
+},
+{
+"lemma": "καλός",
+"gloss": "good"
+},
+{
+"lemma": "εὐχαριστία",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "ἁγιάζω",
+"gloss": "sanctify"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Tim.4.4a -> Gen.1.31: πᾶν κτίσμα θεοῦ καλόν",
+"link_words_not_in_target: 1Tim.4.4a -> Gen.1.31: πάντα ὅσα ἐποίησεν καὶ ἰδοὺ καλὰ λίαν"
+]
+},
+{
+"id": "1Tim.4.6a",
+"ref": "1Tim.4.6",
+"end": "1Tim.4.8",
+"heb": "καλὸς ἔσῃ διάκονος ⸂Χριστοῦ Ἰησοῦ … ἡ γὰρ σωματικὴ γυμνασία πρὸς ὀλίγον ἐστὶν ὠφέλιμος, ἡ δὲ εὐσέβεια πρὸς πάντα ὠφέλιμός ἐστιν",
+"gloss": "you will be a good servant of Christ Jesus ... for bodily training is profitable for little, but godliness is profitable for all things",
+"claim": "Paul tells Timothy he will be a good servant of Christ Jesus by laying these things before the brothers, to reject profane old-wives' myths and to train himself for godliness, because bodily training profits little while godliness profits in all things, holding promise of the present and coming life.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with γάρ-ground"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "ἡ γὰρ σωματικὴ γυμνασία πρὸς ὀλίγον ἐστὶν ὠφέλιμος, ἡ δὲ εὐσέβεια πρὸς πάντα ὠφέλιμός ἐστιν",
+"note": "godliness outweighs bodily training (profitable for all vs for little)"
+},
+"keyTerms": [
+{
+"lemma": "γυμνασία",
+"gloss": "training"
+},
+{
+"lemma": "εὐσέβεια",
+"gloss": "godliness"
+},
+{
+"lemma": "ὠφέλιμος",
+"gloss": "profitable"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+}
+]
+},
+{
+"id": "1Tim.4.9a",
+"ref": "1Tim.4.9",
+"end": "1Tim.4.10",
+"heb": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος … ἠλπίκαμεν ἐπὶ θεῷ ζῶντι, ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων, μάλιστα πιστῶν",
+"gloss": "faithful is the word and worthy of all acceptance ... we have hoped on the living God, who is saviour of all people, especially of believers",
+"claim": "Paul affirms a trustworthy saying and states that for this he and others labour and are reproached, because they have set their hope on the living God, saviour of all people, especially of believers.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "faithful saying",
+"criterion": "Faithful-saying formula πιστὸς ὁ λόγος"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "σωτὴρ πάντων ἀνθρώπων, μάλιστα πιστῶν",
+"note": "believers singled out 'especially' within all people"
+},
+"links": [
+{
+"ref": "1Tim.1.15",
+"type": "repetition",
+"note": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος",
+"to": [
+"1Tim.1.15a"
+]
+}
+],
+"divergence": "SBL marks variants in 4.10: γάρ (some omit καί/read differently) and ὀνειδιζόμεθα (others ἀγωνιζόμεθα, 'we strive'). Unverified.",
+"ambiguity": "Whether the saying is 4.8 or 4.10 is not marked.",
+"flag": {
+"reason": "Variants noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "ἐλπίζω",
+"gloss": "hope"
+},
+{
+"lemma": "κοπιάω",
+"gloss": "labour"
+}
+]
+},
+{
+"id": "1Tim.4.11a",
+"ref": "1Tim.4.11",
+"end": "1Tim.4.13",
+"heb": "Παράγγελλε ταῦτα καὶ δίδασκε. μηδείς σου τῆς νεότητος καταφρονείτω … πρόσεχε τῇ ἀναγνώσει, τῇ παρακλήσει, τῇ διδασκαλίᾳ",
+"gloss": "command these things and teach. Let no one despise your youth ... attend to the reading, the exhortation, the teaching",
+"claim": "Paul commands Timothy to command and teach these things, to let no one despise his youth but be an example to believers in speech, conduct, love, faith and purity, and until Paul comes to devote himself to public reading, exhortation and teaching.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"divergence": "SBL marks a variant after ἀγάπῃ (some manuscripts add ἐν πνεύματι). Unverified.",
+"ambiguity": "The text read in ἀνάγνωσις is not specified.",
+"keyTerms": [
+{
+"lemma": "ἀνάγνωσις",
+"gloss": "reading"
+},
+{
+"lemma": "νεότης",
+"gloss": "youth"
+},
+{
+"lemma": "τύπος",
+"gloss": "example"
+}
+]
+},
+{
+"id": "1Tim.4.14a",
+"ref": "1Tim.4.14",
+"end": "1Tim.4.16",
+"heb": "μὴ ἀμέλει τοῦ ἐν σοὶ χαρίσματος, ὃ ἐδόθη σοι διὰ προφητείας μετὰ ἐπιθέσεως τῶν χειρῶν τοῦ πρεσβυτερίου … ἵνα σου ἡ προκοπὴ φανερὰ ⸀ᾖ πᾶσιν",
+"gloss": "do not neglect the gift in you, which was given to you through prophecy with the laying on of the hands of the eldership ... so that your progress may be evident to all",
+"claim": "Paul tells Timothy not to neglect the gift given him through prophecy with the laying on of the elders' hands, to practise these things so that his progress may be evident to all, and to persist in watching himself and the teaching, for so he will save himself and his hearers.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with ἵνα and γάρ clauses"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα σου ἡ προκοπὴ φανερὰ ⸀ᾖ πᾶσιν",
+"gloss": "so that your progress may be evident to all",
+"class": "purpose",
+"who": "Timothy (Paul's aim in commanding him)"
+}
+],
+"links": [
+{
+"ref": "1Tim.1.18",
+"type": "callback",
+"note": "προφητεία concerning Timothy",
+"to": [
+"1Tim.1.18a"
+]
+},
+{
+"ref": "2Tim.1.6",
+"type": "callback",
+"note": "χάρισμα ... διὰ τῆς ἐπιθέσεως τῶν χειρῶν",
+"to": [
+"2Tim.1.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χάρισμα",
+"gloss": "gift"
+},
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "πρεσβυτέριον",
+"gloss": "eldership"
+},
+{
+"lemma": "προκοπή",
+"gloss": "progress"
+}
+]
+},
+{
+"id": "1Tim.5.1a",
+"ref": "1Tim.5.1",
+"end": "1Tim.5.2",
+"heb": "Πρεσβυτέρῳ μὴ ἐπιπλήξῃς, ἀλλὰ παρακάλει ὡς πατέρα, νεωτέρους ὡς ἀδελφούς",
+"gloss": "do not rebuke an older man, but exhort him as a father, younger men as brothers",
+"claim": "Paul directs Timothy to exhort an older man as a father rather than rebuke him, younger men as brothers, older women as mothers, and younger women as sisters in all purity.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "πρεσβύτερος",
+"gloss": "older man"
+},
+{
+"lemma": "παρακαλέω",
+"gloss": "exhort"
+},
+{
+"lemma": "ἁγνεία",
+"gloss": "purity"
+}
+]
+},
+{
+"id": "1Tim.5.3a",
+"ref": "1Tim.5.3",
+"end": "1Tim.5.6",
+"heb": "Χήρας τίμα τὰς ὄντως χήρας … μανθανέτωσαν πρῶτον τὸν ἴδιον οἶκον εὐσεβεῖν … ἡ δὲ σπαταλῶσα ζῶσα τέθνηκεν",
+"gloss": "honour widows who are truly widows ... let them learn first to show piety to their own house ... but she who lives luxuriously is dead while living",
+"claim": "Paul directs that real widows be honoured; children or grandchildren of a widow should first learn to show piety at home and repay their forebears, which is acceptable before God; the true widow hopes in God and persists in prayer night and day, while the self-indulgent widow is dead while alive.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the self-indulgent widow",
+"ref": "1Tim.5.6",
+"note": "ζῶσα τέθνηκεν, dead while living"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "imperatives and third-person imperatives on widows"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "μανθανέτωσαν πρῶτον τὸν ἴδιον οἶκον εὐσεβεῖν",
+"note": "duty to one's own household placed first"
+},
+"keyTerms": [
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "τιμάω",
+"gloss": "honour"
+},
+{
+"lemma": "εὐσεβέω",
+"gloss": "show piety"
+},
+{
+"lemma": "σπαταλάω",
+"gloss": "live luxuriously"
+}
+]
+},
+{
+"id": "1Tim.5.7a",
+"ref": "1Tim.5.7",
+"end": "1Tim.5.8",
+"heb": "καὶ ταῦτα παράγγελλε, ἵνα ἀνεπίλημπτοι ὦσιν … τὴν πίστιν ἤρνηται καὶ ἔστιν ἀπίστου χείρων",
+"gloss": "and command these things, so that they may be irreproachable ... he has denied the faith and is worse than an unbeliever",
+"claim": "Paul tells Timothy to command these things so that they may be irreproachable, and states that anyone who does not provide for his own, especially his household, has denied the faith and is worse than an unbeliever.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "one who does not provide for his own",
+"ref": "1Tim.5.8",
+"note": "has denied the faith, worse than an unbeliever"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "imperative with ἵνα, followed by conditional judgment"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀνεπίλημπτοι ὦσιν",
+"gloss": "so that they may be irreproachable",
+"class": "purpose",
+"who": "Paul (aim of the command)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔστιν ἀπίστου χείρων",
+"note": "one who neglects his household is ranked worse than an unbeliever; also μάλιστα οἰκείων singles out household"
+},
+"keyTerms": [
+{
+"lemma": "προνοέω",
+"gloss": "provide"
+},
+{
+"lemma": "ἀρνέομαι",
+"gloss": "deny"
+},
+{
+"lemma": "ἄπιστος",
+"gloss": "unbeliever"
+}
+]
+},
+{
+"id": "1Tim.5.9a",
+"ref": "1Tim.5.9",
+"end": "1Tim.5.10",
+"heb": "Χήρα καταλεγέσθω μὴ ἔλαττον ἐτῶν ἑξήκοντα γεγονυῖα, ἑνὸς ἀνδρὸς γυνή",
+"gloss": "let a widow be enrolled having become not less than sixty years, wife of one husband",
+"claim": "Paul sets conditions for enrolling a widow: at least sixty years old, wife of one husband, attested for good works such as raising children, hospitality, washing the saints' feet, and relieving the afflicted.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "third-person imperative with list of conditions (εἰ ...)"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ ἔλαττον ἐτῶν ἑξήκοντα",
+"note": "minimum age threshold (not less than sixty) [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"keyTerms": [
+{
+"lemma": "καταλέγω",
+"gloss": "enroll"
+},
+{
+"lemma": "ξενοδοχέω",
+"gloss": "show hospitality"
+}
+]
+},
+{
+"id": "1Tim.5.11a",
+"ref": "1Tim.5.11",
+"end": "1Tim.5.15",
+"heb": "νεωτέρας δὲ χήρας παραιτοῦ … βούλομαι οὖν νεωτέρας γαμεῖν, τεκνογονεῖν, οἰκοδεσποτεῖν … ἤδη γάρ τινες ἐξετράπησαν ὀπίσω τοῦ Σατανᾶ",
+"gloss": "but refuse younger widows ... I wish then younger ones to marry, bear children, manage a house ... for already some have turned aside after Satan",
+"claim": "Paul tells Timothy to refuse younger widows for enrolment, since when their desires draw them from Christ they wish to marry and incur judgment for setting aside their first pledge, and learn idleness and gossip; he wishes younger women to marry, bear children and manage households, giving the adversary no occasion, for some have already turned after Satan.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "some younger widows",
+"ref": "1Tim.5.13",
+"note": "idle, gossips, busybodies"
+},
+{
+"evaluator": "Paul",
+"of": "certain ones",
+"ref": "1Tim.5.15",
+"note": "turned aside after Satan"
+}
+],
+"subject": [
+"law",
+"humanity",
+"reality"
+],
+"form": {
+"label": "instruction",
+"criterion": "imperative with γάρ-grounds and first-person βούλομαι"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"ambiguity": "τὴν πρώτην πίστιν may mean first faith or first pledge; τῷ ἀντικειμένῳ (the adversary) may be a human opponent or Satan.",
+"keyTerms": [
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith, pledge"
+},
+{
+"lemma": "οἰκοδεσποτέω",
+"gloss": "manage a household"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+}
+]
+},
+{
+"id": "1Tim.5.16a",
+"ref": "1Tim.5.16",
+"end": "1Tim.5.16",
+"heb": "εἴ ⸀τις πιστὴ ἔχει χήρας, ⸀ἐπαρκείτω αὐταῖς, καὶ μὴ βαρείσθω ἡ ἐκκλησία, ἵνα ταῖς ὄντως χήραις ἐπαρκέσῃ",
+"gloss": "if any believing woman has widows, let her assist them, and let the church not be burdened, so that it may assist those who are truly widows",
+"claim": "Paul directs that a believing woman with widows in her family support them so that the church is not burdened and can assist real widows.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "conditional with third-person imperatives and ἵνα"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ταῖς ὄντως χήραις ἐπαρκέσῃ",
+"gloss": "so that it may assist the true widows",
+"class": "purpose",
+"who": "Paul (aim of the instruction), for the church"
+}
+],
+"divergence": "SBL marks variants: some manuscripts read πιστὸς ἢ πιστή and ἐπαρκείσθω. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐπαρκέω",
+"gloss": "assist"
+},
+{
+"lemma": "βαρέω",
+"gloss": "burden"
+}
+]
+},
+{
+"id": "1Tim.5.17a",
+"ref": "1Tim.5.17",
+"end": "1Tim.5.18",
+"heb": "Οἱ καλῶς προεστῶτες πρεσβύτεροι διπλῆς τιμῆς ἀξιούσθωσαν … λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ",
+"gloss": "let the elders who lead well be counted worthy of double honour ... for the scripture says: an ox threshing you shall not muzzle, and: worthy is the worker of his wage",
+"claim": "Paul states that elders who lead well deserve double honour, especially those labouring in word and teaching, and grounds this in what 'the scripture says': not muzzling a threshing ox, and that the worker deserves his wage.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "instruction with scripture citation",
+"criterion": "third-person imperative grounded by λέγει γὰρ ἡ γραφή and two quotations"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα οἱ κοπιῶντες ἐν λόγῳ καὶ διδασκαλίᾳ",
+"note": "those labouring in word and teaching singled out 'especially'; διπλῆς τιμῆς grades the honour"
+},
+"links": [
+{
+"ref": "Deut.25.4",
+"type": "quotation",
+"note": "לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ; Greek wording matches the Greek OT (οὐ φιμώσεις βοῦν ἀλοῶντα) with words reordered; unverified",
+"to": [
+"Deut.25.4a"
+]
+},
+{
+"ref": "Luke.10.7",
+"type": "quotation",
+"note": "ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ: verbatim apart from γάρ; not an OT text",
+"to": [
+"Luke.10.3a"
+]
+}
+],
+"ambiguity": "Whether ἡ γραφή governs the second quotation as well as the first is not stated explicitly.",
+"flag": {
+"reason": "Agreement with Greek OT and the Luke parallel noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "τιμή",
+"gloss": "honour"
+},
+{
+"lemma": "μισθός",
+"gloss": "wage"
+},
+{
+"lemma": "ἐργάτης",
+"gloss": "worker"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Tim.5.17a -> Deut.25.4: οὐ φιμώσεις βοῦν ἀλοῶντα"
+]
+},
+{
+"id": "1Tim.5.19a",
+"ref": "1Tim.5.19",
+"end": "1Tim.5.21",
+"heb": "κατὰ πρεσβυτέρου κατηγορίαν μὴ παραδέχου, ἐκτὸς εἰ μὴ ἐπὶ δύο ἢ τριῶν μαρτύρων … διαμαρτύρομαι ἐνώπιον τοῦ θεοῦ καὶ ⸂Χριστοῦ Ἰησοῦ⸃ καὶ τῶν ἐκλεκτῶν ἀγγέλων, ἵνα ταῦτα φυλάξῃς χωρὶς προκρίματος",
+"gloss": "against an elder do not receive an accusation except upon two or three witnesses ... I solemnly charge before God and Christ Jesus and the elect angels, that you keep these things without prejudgment",
+"claim": "Paul instructs Timothy not to accept an accusation against an elder except on two or three witnesses, to rebuke those who sin before all so that the rest may fear, and solemnly charges him before God, Christ Jesus and the elect angels to keep these instructions without prejudice or partiality.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "instruction; solemn charge",
+"criterion": "imperatives; διαμαρτύρομαι ἐνώπιον oath-formula with ἵνα"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ οἱ λοιποὶ φόβον ἔχωσιν",
+"gloss": "so that the rest also may have fear",
+"class": "purpose",
+"who": "Paul (aim of public rebuke)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ταῦτα φυλάξῃς χωρὶς προκρίματος",
+"gloss": "that you keep these things without prejudgment",
+"class": "content",
+"who": "Paul (content of the charge)"
+}
+],
+"links": [
+{
+"ref": "Deut.19.15",
+"type": "callback",
+"note": "ἐπὶ δύο ἢ τριῶν μαρτύρων recalls עַל־פִּי שְׁנֵי עֵדִים אוֹ עַל־פִּי שְׁלֹשָׁה־עֵדִים; abbreviated, closer to neither exactly; unverified",
+"to": [
+"Deut.19.15a"
+]
+}
+],
+"divergence": "SBL marks a variant at 5.20 (some manuscripts add δέ). Unverified.",
+"flag": {
+"reason": "Deut 19.15 echo not marked as quotation; wording comparison unverified."
+},
+"keyTerms": [
+{
+"lemma": "κατηγορία",
+"gloss": "accusation"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "διαμαρτύρομαι",
+"gloss": "solemnly charge"
+},
+{
+"lemma": "πρόκριμα",
+"gloss": "prejudgment"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Tim.5.19a -> Deut.19.15: ἐπὶ δύο ἢ τριῶν μαρτύρων"
+]
+},
+{
+"id": "1Tim.5.22a",
+"ref": "1Tim.5.22",
+"end": "1Tim.5.23",
+"heb": "χεῖρας ταχέως μηδενὶ ἐπιτίθει … σεαυτὸν ἁγνὸν τήρει. μηκέτι ὑδροπότει, ἀλλὰ οἴνῳ ὀλίγῳ χρῶ διὰ τὸν ⸀στόμαχον",
+"gloss": "lay hands quickly on no one ... keep yourself pure. No longer drink water only, but use a little wine because of the stomach",
+"claim": "Paul tells Timothy not to lay hands hastily on anyone nor share in others' sins, to keep himself pure, and to stop drinking only water but use a little wine for his stomach and frequent illnesses.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "ἐπιτίθημι",
+"gloss": "lay on"
+},
+{
+"lemma": "ἁγνός",
+"gloss": "pure"
+},
+{
+"lemma": "οἶνος",
+"gloss": "wine"
+},
+{
+"lemma": "ἀσθένεια",
+"gloss": "illness"
+}
+]
+},
+{
+"id": "1Tim.5.24a",
+"ref": "1Tim.5.24",
+"end": "1Tim.5.25",
+"heb": "Τινῶν ἀνθρώπων αἱ ἁμαρτίαι πρόδηλοί εἰσιν, προάγουσαι εἰς κρίσιν, τισὶν δὲ καὶ ἐπακολουθοῦσιν",
+"gloss": "of some people the sins are evident, going before into judgment, but for some they also follow after",
+"claim": "Paul states that some people's sins are evident beforehand and precede them to judgment while others' follow later; likewise good works are evident and those otherwise cannot remain hidden.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "aphorism",
+"criterion": "parallel antithetical declarative clauses (τινῶν ... τισὶν δέ)"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"keyTerms": [
+{
+"lemma": "πρόδηλος",
+"gloss": "evident"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "1Tim.6.1a",
+"ref": "1Tim.6.1",
+"end": "1Tim.6.2",
+"heb": "Ὅσοι εἰσὶν ὑπὸ ζυγὸν δοῦλοι, τοὺς ἰδίους δεσπότας πάσης τιμῆς ἀξίους ἡγείσθωσαν, ἵνα μὴ τὸ ὄνομα τοῦ θεοῦ καὶ ἡ διδασκαλία βλασφημῆται",
+"gloss": "as many as are slaves under a yoke, let them consider their own masters worthy of all honour, so that the name of God and the teaching may not be blasphemed",
+"claim": "Paul directs slaves to regard their masters as worthy of all honour so that God's name and the teaching are not reviled, and those with believing masters not to despise them as brothers but to serve them all the more because they are believers and beloved; Timothy is to teach and urge these things.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household instruction",
+"criterion": "third-person imperatives addressed to a social group with ἵνα μή and ὅτι grounds"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ τὸ ὄνομα τοῦ θεοῦ καὶ ἡ διδασκαλία βλασφημῆται",
+"gloss": "so that the name of God and the teaching not be blasphemed",
+"class": "negative_purpose",
+"who": "Paul (aim of the instruction)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον δουλευέτωσαν",
+"note": "slaves of believing masters to serve 'more', not less"
+},
+"metaCandidate": "Roman household slavery practice (1st century)",
+"keyTerms": [
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+},
+{
+"lemma": "ζυγός",
+"gloss": "yoke"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+}
+]
+},
+{
+"id": "1Tim.6.3a",
+"ref": "1Tim.6.3",
+"end": "1Tim.6.5",
+"heb": "εἴ τις ἑτεροδιδασκαλεῖ καὶ μὴ προσέρχεται ὑγιαίνουσι λόγοις, τοῖς τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ … τετύφωται, μηδὲν ἐπιστάμενος",
+"gloss": "if anyone teaches otherwise and does not come to sound words, those of our Lord Jesus Christ ... he is puffed up, understanding nothing",
+"claim": "Paul states that whoever teaches otherwise and does not agree with the sound words of the Lord Jesus Christ and godly teaching is conceited and understands nothing, sick with disputes that breed envy, strife, slander, suspicion and friction among people corrupted in mind who think godliness a means of gain.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "anyone who teaches otherwise",
+"ref": "1Tim.6.4",
+"note": "puffed up, knowing nothing, sick about disputes; corrupt in mind, deprived of truth"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter body: assertion with vice list",
+"criterion": "conditional sentence followed by a catalogue of results"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "1Tim.1.3",
+"type": "repetition",
+"note": "ἑτεροδιδασκαλεῖν / ἑτεροδιδασκαλεῖ",
+"to": [
+"1Tim.1.3a"
+]
+}
+],
+"ambiguity": "'Words of our Lord Jesus Christ' may mean words spoken by him or words about him.",
+"keyTerms": [
+{
+"lemma": "ἑτεροδιδασκαλέω",
+"gloss": "teach otherwise"
+},
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be sound"
+},
+{
+"lemma": "τυφόω",
+"gloss": "be puffed up"
+},
+{
+"lemma": "πορισμός",
+"gloss": "means of gain"
+}
+]
+},
+{
+"id": "1Tim.6.6a",
+"ref": "1Tim.6.6",
+"end": "1Tim.6.8",
+"heb": "ἔστιν δὲ πορισμὸς μέγας ἡ εὐσέβεια μετὰ αὐταρκείας· οὐδὲν γὰρ εἰσηνέγκαμεν εἰς τὸν κόσμον, ⸀ὅτι οὐδὲ ἐξενεγκεῖν τι δυνάμεθα",
+"gloss": "but godliness with contentment is great gain; for we brought nothing into the world, because neither can we carry anything out",
+"claim": "Paul states that godliness with contentment is great gain, since people brought nothing into the world and can take nothing out; having food and covering they will be content.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "aphorism",
+"criterion": "declarative statement with γάρ-ground and future resolution"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "πορισμὸς μέγας ἡ εὐσέβεια μετὰ αὐταρκείας",
+"note": "godliness with contentment named 'great gain', set against the view of godliness as gain in 6.5"
+},
+"divergence": "SBL marks a variant at ὅτι (some manuscripts read δῆλον ὅτι, 'it is clear that'). Unverified.",
+"flag": {
+"reason": "Logical force of ὅτι in 6.7 is difficult; variant noted from memory."
+},
+"keyTerms": [
+{
+"lemma": "αὐτάρκεια",
+"gloss": "contentment"
+},
+{
+"lemma": "πορισμός",
+"gloss": "gain"
+},
+{
+"lemma": "κόσμος",
+"gloss": "world"
+}
+]
+},
+{
+"id": "1Tim.6.9a",
+"ref": "1Tim.6.9",
+"end": "1Tim.6.10",
+"heb": "ῥίζα γὰρ πάντων τῶν κακῶν ἐστιν ἡ φιλαργυρία, ἧς τινες ὀρεγόμενοι ἀπεπλανήθησαν ἀπὸ τῆς πίστεως",
+"gloss": "for a root of all the evils is the love of money, which some, reaching for it, were led astray from the faith",
+"claim": "Paul states that those wanting to be rich fall into temptation, a snare and many foolish harmful desires that plunge people into ruin, for love of money is a root of all evils; some, craving it, wandered from the faith and pierced themselves with many pains.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those who desire to be rich",
+"ref": "1Tim.6.9",
+"note": "fall into temptation and snare"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "aphorism",
+"criterion": "general declaratives with γάρ-ground"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "ῥίζα γὰρ πάντων τῶν κακῶν",
+"note": "love of money named root of all evils"
+},
+"ambiguity": "ῥίζα without article: 'a root' or 'the root'.",
+"keyTerms": [
+{
+"lemma": "φιλαργυρία",
+"gloss": "love of money"
+},
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "πλουτέω",
+"gloss": "be rich"
+},
+{
+"lemma": "ὄλεθρος",
+"gloss": "ruin"
+}
+]
+},
+{
+"id": "1Tim.6.11a",
+"ref": "1Tim.6.11",
+"end": "1Tim.6.12",
+"heb": "Σὺ δέ, ὦ ἄνθρωπε ⸀θεοῦ, ταῦτα φεῦγε· δίωκε δὲ δικαιοσύνην, εὐσέβειαν, πίστιν, ἀγάπην, ὑπομονήν, ⸀πραϋπαθίαν",
+"gloss": "but you, O man of God, flee these things; pursue righteousness, godliness, faith, love, endurance, gentleness",
+"claim": "Paul calls Timothy 'man of God' and tells him to flee these things and pursue righteousness, godliness, faith, love, endurance and gentleness, to fight the good fight of faith and take hold of eternal life to which he was called when he confessed the good confession before many witnesses.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Timothy",
+"ref": "1Tim.6.11",
+"note": "addressed as ἄνθρωπε θεοῦ, man of God"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with vocative"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "2Tim.2.22",
+"type": "repetition",
+"note": "φεῦγε, δίωκε δὲ δικαιοσύνην ... πίστιν, ἀγάπην",
+"to": [
+"2Tim.2.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "φεύγω",
+"gloss": "flee"
+},
+{
+"lemma": "διώκω",
+"gloss": "pursue"
+},
+{
+"lemma": "ἀγών",
+"gloss": "contest"
+},
+{
+"lemma": "ὁμολογία",
+"gloss": "confession"
+}
+]
+},
+{
+"id": "1Tim.6.13a",
+"ref": "1Tim.6.13",
+"end": "1Tim.6.16",
+"heb": "Χριστοῦ Ἰησοῦ τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν … ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων, ὁ μόνος ἔχων ἀθανασίαν",
+"gloss": "Christ Jesus, who testified before Pontius Pilate the good confession ... the king of those who reign and lord of those who rule, the only one having immortality",
+"claim": "Paul charges Timothy before God who gives life to all things and Christ Jesus who made the good confession before Pontius Pilate to keep the command spotless until the appearing of the Lord Jesus Christ, which the blessed and only Sovereign, King of kings and Lord of lords, who alone has immortality and dwells in unapproachable light, whom no one has seen or can see, will show at the proper times; to him be honour and eternal might.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "solemn charge with doxology",
+"criterion": "παραγγέλλω ἐνώπιον oath-formula; predicative titles; ᾧ ... ἀμήν"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων",
+"note": "God ranked above all who reign and rule"
+},
+"links": [
+{
+"ref": "John.18.37",
+"type": "callback",
+"note": "Jesus' testimony before Pilate (μαρτυρήσω τῇ ἀληθείᾳ); explicit reference to Πόντιος Πιλᾶτος",
+"to": [
+"John.18.36a"
+]
+}
+],
+"metaCandidate": "Pontius Pilate, prefect of Judaea (Pilate inscription from Caesarea; Tacitus Annals 15.44; Josephus)",
+"ambiguity": "The 'command' (ἐντολήν) to be kept is not specified.",
+"keyTerms": [
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "appearing"
+},
+{
+"lemma": "δυνάστης",
+"gloss": "sovereign"
+},
+{
+"lemma": "ἀθανασία",
+"gloss": "immortality"
+},
+{
+"lemma": "ἀπρόσιτος",
+"gloss": "unapproachable"
+}
+]
+},
+{
+"id": "1Tim.6.17a",
+"ref": "1Tim.6.17",
+"end": "1Tim.6.19",
+"heb": "Τοῖς πλουσίοις ἐν τῷ νῦν αἰῶνι παράγγελλε μὴ ὑψηλοφρονεῖν μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι … ἵνα ἐπιλάβωνται τῆς ⸀ὄντως ζωῆς",
+"gloss": "command the rich in the present age not to be high-minded nor to have hoped on the uncertainty of riches ... so that they may take hold of the real life",
+"claim": "Paul tells Timothy to command the rich not to be arrogant or hope in uncertain riches but in God who richly provides all things for enjoyment, to do good, be rich in good works, generous and sharing, storing up a good foundation for the future so that they may take hold of real life.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with ἵνα"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιλάβωνται τῆς ⸀ὄντως ζωῆς",
+"gloss": "so that they may take hold of the real life",
+"class": "purpose",
+"who": "the rich (aim of their storing up)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι, ἀλλ’ ⸀ἐπὶ ⸀θεῷ",
+"note": "hope in God set over hope in riches; τῆς ὄντως ζωῆς (real life) over present wealth"
+},
+"divergence": "SBL marks variants in 6.17 (ἐπὶ τῷ θεῷ / ζῶντι added) and 6.19 (ὄντως vs αἰωνίου). Unverified.",
+"keyTerms": [
+{
+"lemma": "πλούσιος",
+"gloss": "rich"
+},
+{
+"lemma": "ἐλπίζω",
+"gloss": "hope"
+},
+{
+"lemma": "ἀγαθοεργέω",
+"gloss": "do good"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+}
+]
+},
+{
+"id": "1Tim.6.20a",
+"ref": "1Tim.6.20",
+"end": "1Tim.6.21",
+"heb": "Ὦ Τιμόθεε, τὴν παραθήκην φύλαξον, ἐκτρεπόμενος τὰς βεβήλους κενοφωνίας καὶ ἀντιθέσεις τῆς ψευδωνύμου γνώσεως … Ἡ χάρις ⸂μεθ’ ὑμῶν",
+"gloss": "O Timothy, guard the deposit, turning away from profane empty talk and contradictions of falsely named knowledge ... grace be with you",
+"claim": "Paul exhorts Timothy to guard what was entrusted, avoiding profane chatter and the contradictions of what is falsely called knowledge, which some professed and missed the mark concerning the faith; he closes with a grace wish to 'you' (plural).",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those professing false knowledge",
+"ref": "1Tim.6.21",
+"note": "missed the mark concerning the faith"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter closing",
+"criterion": "vocative exhortation and closing grace formula"
+},
+"setting": "Letter of Paul to Timothy, whom Paul urged to remain in Ephesus while he travelled to Macedonia (1Tim.1.3); concerns teaching and order in the church there.",
+"links": [
+{
+"ref": "2Tim.1.14",
+"type": "repetition",
+"note": "τὴν (καλὴν) παραθήκην φύλαξον",
+"to": [
+"2Tim.1.13a"
+]
+}
+],
+"divergence": "SBL marks variant μεθ’ ὑμῶν (others μετὰ σοῦ). Unverified.",
+"ambiguity": "The plural ὑμῶν implies hearers beyond Timothy, not named.",
+"keyTerms": [
+{
+"lemma": "παραθήκη",
+"gloss": "deposit"
+},
+{
+"lemma": "γνῶσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "ψευδώνυμος",
+"gloss": "falsely named"
+}
+]
+}
+]

@@ -1,0 +1,533 @@
+{
+ "unit": "Jub-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jub.2.8a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held a content comparison with Gen 1:14 (the sun alone as sign against the lights together), which is not a textual divergence within Jubilees."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.21a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The printed lacuna in 2.22 is not a textual divergence; it is recorded in the flag instead."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.21a",
+   "field": "flag",
+   "value": {
+    "reason": "2.22 ends in a lacuna in the printed text ('all the days . . .')."
+   },
+   "reason": "The lacuna, moved from the divergence field, is recorded as a flag."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.23a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The printed lacuna in 3.23 is not a textual divergence; it is recorded in the flag instead."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.23a",
+   "field": "flag",
+   "value": {
+    "reason": "3.23 ends in a lacuna in the printed text ('was wroth with it for ever . . .')."
+   },
+   "reason": "The lacuna, moved from the divergence field, is recorded as a flag."
+  },
+  {
+   "op": "set",
+   "id": "Jub.6.32a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The file only brackets a repeated clause in 6.33; it does not label it a doublet, and a bracketed repetition is not a recorded textual divergence."
+  },
+  {
+   "op": "set",
+   "id": "Jub.6.32a",
+   "field": "flag",
+   "value": {
+    "reason": "6.33 repeats a clause in square brackets ('[and they will disturb the seasons and the years will be dislodged]'); the brackets are the translator's."
+   },
+   "reason": "The bracketed repetition is recorded as a flag, without the unsupported description of it as a doublet."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.1a",
+   "field": "claim",
+   "value": "The angel states that Eve bore Cain, Abel and a daughter Âwân; in the third jubilee Cain killed Abel because '(God)', the translator's supplied subject, accepted Abel's sacrifice and not Cain's offering; Abel's blood cried to heaven, and the Lord reproved Cain, made him a fugitive and cursed him.",
+   "reason": "4.2 reads 'because (God) accepted'; the bracketed subject is Charles's insertion and is now marked as such in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.26a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "so that they could no longer speak",
+     "gloss": "",
+     "class": "result",
+     "who": "unnamed (3.28 is passive: 'was closed')"
+    }
+   ],
+   "reason": "3.28 is passive ('on that day was closed the mouth of all beasts') and names no agent; the purpose had been assigned to God."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.9a",
+   "field": "claim",
+   "value": "The angel states that Cain married his sister Âwân and fathered Enoch; houses were built on the earth and Cain built a city named Enoch; Adam had nine more sons; Seth married his sister Azûrâ and fathered Enos, who began to call on the Lord's name.",
+   "reason": "4.9 says only that in that year 'houses were built on the earth'; 'first' was added."
+  },
+  {
+   "op": "retarget",
+   "id": "Jub.5.6a",
+   "ref": "1En.10.4",
+   "new": "1En.10.12",
+   "note": "binding of the angels in the earth: 'bind them in the depths of the earth' (Jub 5.6) ~ 'bind them fast for seventy generations in the valleys of the earth' (1 En 10.12)",
+   "reason": "1 En 10.4 binds Azazel and casts him into darkness in the desert; the binding of the angels 'in the valleys of the earth' stands in 1 En 10.12, so the link is moved there and quotes both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Jub.4.17a",
+   "ref": "1En.72.1",
+   "note": "Enoch's book of the heavenly order: 'wrote down the signs of heaven according to the order of their months in a book' (Jub 4.17) ~ 'The book of the courses of the luminaries of the heaven ... according to their months' (1 En 72.1)",
+   "reason": "The note quoted no wording and called the correspondence unverified; the shared wording ('book', 'according to ... their months') is now quoted from both passages."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jub.4.17a",
+   "ref": "1En.83.1",
+   "reason": "'he saw in a vision of his sleep' (Jub 4.19) and 'all my visions which I have seen' (1 En 83.1) share only the theme of Enoch's visions; the link was thematic."
+  },
+  {
+   "op": "retarget",
+   "id": "Jub.2.29a",
+   "ref": "Exod.16.23",
+   "new": "Exod.16.5",
+   "note": "preparing on the sixth day: 'which they had not prepared for themselves on the sixth day' (Jub 2.29) ~ 'בַּיּוֹם הַשִּׁשִּׁי וְהֵכִינוּ' (Exod 16:5)",
+   "reason": "The shared wording of preparing on the sixth day stands in Exod 16:5, not 16:23, which speaks of baking and boiling for the morrow."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.4a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "the Lord",
+    "mediator": "angel of the presence"
+   },
+   "reason": "3.4 quotes the Lord's speech ('It is not good that the man should be alone'), and comparable quoted divine speech in the angel's narration is typed god with the angel as mediator at Jub.2.19a, 3.23a, 5.8a and 6.5a."
+  },
+  {
+   "op": "set",
+   "id": "Jub.1.11a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Israel",
+     "ref": "Jub.1.11",
+     "note": "they will abrogate and change everything so as to work evil before My eyes"
+    }
+   ],
+   "reason": "God's evaluation of Israel in 1.11 was not recorded, whereas comparable divine evaluations are recorded at Jub.1.7a and 1.21a."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.25a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "through it will the earth be sanctified from all (its) guilt",
+     "gloss": "",
+     "class": "result",
+     "who": "the Lord"
+    }
+   ],
+   "reason": "'through it will the earth be sanctified' (4.26) is a statement of means and result, not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.2a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.5a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.2.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.20a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.26a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.3.32a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.9a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.17a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.20a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.27a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.29a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.31a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.4.33a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.3a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.6a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.9a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.20a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.5.28a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.6.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.6.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.6.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.7.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "This range is the angel's narrative report (creation and primeval history), which is typed narrator, named 'angel of the presence', as the same narrating voice is typed in the other Jubilees units; the angel's commentary and ordinances addressed to Moses remain typed other_being."
+  }
+ ],
+ "unitemised": []
+}

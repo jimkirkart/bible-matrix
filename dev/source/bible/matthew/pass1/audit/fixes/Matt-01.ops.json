@@ -1,0 +1,127 @@
+{
+ "unit": "Matt-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Matt.5.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον … καὶ τότε orders two actions in time ('first … and then'); a sequence word is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.7.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον … καὶ τότε orders two actions in time ('first … and then'); a sequence word is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.8.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "The disciple's πρῶτον ('let me first') is a sequence word, and Jesus' reply Ἀκολούθει μοι contains no comparative; the note's 'places following him ahead of it' supplied a ranking the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Matt.6.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "τὸ σκότος πόσον is an exclamation of degree ('how great the darkness'); an intensifier compares nothing and is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.5.38a",
+   "field": "gloss",
+   "value": "Eye for eye and tooth for tooth … but I say to you not to resist the evil (τῷ πονηρῷ) … give to the one who asks you",
+   "reason": "τῷ πονηρῷ may be personal or neuter, as the entry's ambiguity field states; 'the evil one' chose the personal reading and differed from the claim."
+  },
+  {
+   "op": "set",
+   "id": "Matt.5.38a",
+   "field": "claim",
+   "value": "Jesus cites 'eye for eye and tooth for tooth' and commands not to resist the evil (τῷ πονηρῷ, a person or evil itself): to turn the other cheek, give up the cloak, go two miles when compelled to go one, give to whoever asks and not turn from the borrower.",
+   "reason": "The claim and gloss now render τῷ πονηρῷ alike and leave open the two readings recorded in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "Matt.8.1a",
+   "field": "claim",
+   "value": "The narrator reports that a leper prostrated himself before Jesus (προσεκύνει) saying he could cleanse him if he willed; Jesus touched him, said 'I will; be cleansed', and he was cleansed at once; Jesus told him to tell no one but to show himself to the priest and offer the gift Moses commanded as a testimony to them.",
+   "reason": "προσεκύνει denotes prostration or homage; 'knelt' narrowed it and differed from the treatment of the same verb elsewhere in Matthew, so the claim now renders it neutrally and shows the Greek."
+  },
+  {
+   "op": "set",
+   "id": "Matt.9.18a",
+   "field": "claim",
+   "value": "The narrator reports that a ruler prostrated himself before Jesus (προσεκύνει) asking him to lay his hand on his just-dead daughter that she might live; on the way a woman bleeding twelve years touched his garment's fringe, thinking she would be saved; Jesus told her that her faith had saved her, and she was saved from that hour.",
+   "reason": "προσεκύνει denotes prostration or homage; the claim now renders it neutrally, consistently with Matt.8.1a, and shows the Greek."
+  },
+  {
+   "op": "set",
+   "id": "Matt.7.7a",
+   "field": "claim",
+   "value": "Jesus commands asking, seeking and knocking with the promise that every asker receives, and argues that if the hearers themselves, being evil (ὑμεῖς πονηροὶ ὄντες), know how to give good gifts to their children, much more will the Father in the heavens give good things to those who ask him.",
+   "reason": "Matt 7:11 addresses the hearers (εἰ οὖν ὑμεῖς πονηροὶ ὄντες οἴδατε); the claim had shifted the predicate 'being evil' to 'human fathers' in general."
+  },
+  {
+   "op": "set",
+   "id": "Matt.2.16a",
+   "field": "flag",
+   "value": {
+    "reason": "The variant at 2:18 is unverified, and the metaCandidate's statement that Josephus records no massacre of the Bethlehem infants is a historical assertion from memory that has not been checked against Josephus."
+   },
+   "reason": "The metaCandidate field cannot be edited in this pass; its unverified historical assertion is now disclosed in the flag. The quotation wording has been checked against the Septuagint of Swete (see the Jer 31:15 link), so that part of the former flag is dropped."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.2.16a",
+   "ref": "Jer.31.15",
+   "note": "Hebrew 'קוֹל בְּרָמָה נִשְׁמָע' … 'רָחֵל מְבַכָּה עַל־בָּנֶיהָ מֵאֲנָה לְהִנָּחֵם'; the Greek OT (Swete) (Jer 38:15) 'Φωνὴ ἐν Ῥαμὰ ἠκούσθη θρήνου καὶ κλαυθμοῦ καὶ ὀδυρμοῦ· Ῥαχὴλ ἀποκλαιομένη οὐκ ἤθελεν παύσασθαι'. Matthew 'κλαυθμὸς καὶ ὀδυρμὸς πολύς· Ῥαχὴλ κλαίουσα τὰ τέκνα αὐτῆς' is close to both and identical to neither.",
+   "reason": "The note's comparison was marked as made from memory; the Greek wording has now been checked in the Septuagint of Swete and is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.1.2a",
+   "ref": "Ruth.4.18",
+   "note": "Ruth 4:18-22 gives the same line from Perez to David: 'פֶּרֶץ הוֹלִיד אֶת־חֶצְרוֹן' (4:18), as Matthew 'Φαρὲς δὲ ἐγέννησεν τὸν Ἑσρώμ'; Ram, Amminadab, Nahshon, Salmah/Salmon, Boaz, Obed and Jesse follow in 4:19-22.",
+   "reason": "The note quoted names (שַׂלְמוֹן, בֹעַז and others) that stand in Ruth 4:19-22, not in the cited 4:18, with 'בֹעַז' unpointed against the printed בֹּעַז; the note now quotes 4:18 verbatim and lists the later names in English."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.1.7a",
+   "ref": "1Chr.3.10",
+   "note": "1 Chr 3:10-16 lists the Davidic kings: 'רְחַבְעָם אֲבִיָּה בְנוֹ אָסָא בְנוֹ יְהוֹשָׁפָט בְּנוֹ' (3:10), as Matthew 'Ῥοβοάμ … Ἀβιά … Ἀσάφ … Ἰωσαφάτ'; 3:11-16 continue through Joram, Ahaziah, Joash, Amaziah … Josiah, Jehoiakim and Jeconiah. Matthew list omits Ahaziah, Joash, Amaziah and Jehoiakim.",
+   "reason": "The note quoted names (יֹאשִׁיָּהוּ, יְכָנְיָה) that stand in 1Chr 3:14-16, not in the cited 3:10; the note now quotes 3:10 verbatim and describes the later verses in English."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.1.22a",
+   "ref": "Isa.7.14",
+   "note": "Matthew 'ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν, καὶ καλέσουσιν'; the Greek OT (Swete) reads 'ἡ παρθένος ἐν γαστρὶ λήμψεται καὶ τέξεται υἱόν, καὶ καλέσεις' (the apparatus gives ἕξει for Sinaiticus, Alexandrinus and Marchalianus); Hebrew 'הָעַלְמָה הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת'. Matthew καλέσουσιν agrees with neither the Hebrew nor the text of Swete.",
+   "reason": "The note's comparison was marked as made from memory and said that ἕξει agrees with the Greek OT; the text of Swete has λήμψεται, with ἕξει only in other manuscripts, and καλέσεις is confirmed. The note now quotes the checked wording."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.2.15a",
+   "ref": "Hos.11.1",
+   "note": "'Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου' agrees with the Hebrew 'וּמִמִּצְרַיִם קָרָאתִי לִבְנִי' ('my son'); the Greek OT (Swete) reads 'ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ' ('his children').",
+   "reason": "The Greek wording, formerly compared from memory, has been checked in the Septuagint of Swete and is quoted in full."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.4.8a",
+   "ref": "Deut.6.13",
+   "note": "Hebrew 'אֶת־יְהוָה אֱלֹהֶיךָ תִּירָא וְאֹתוֹ תַעֲבֹד' ('fear … serve'); the Greek OT (Swete) 'Κύριον τὸν θεόν σου φοβηθήσῃ καὶ αὐτῷ λατρεύσεις', with Codex Alexandrinus reading προσκυνήσεις and adding μόνῳ according to the apparatus of Swete. Matthew 'προσκυνήσεις καὶ αὐτῷ μόνῳ λατρεύσεις' agrees with the Alexandrinus reading.",
+   "reason": "The note's statement about Greek OT manuscripts was marked as made from memory; the text of Swete and apparatus have now been checked and are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.7.21a",
+   "ref": "Ps.6.9",
+   "note": "Hebrew 'סוּרוּ מִמֶּנִּי כָּל־פֹּעֲלֵי אָוֶן'; the Greek OT (Swete) 'ἀπόστητε ἀπʼ ἐμοῦ πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν', near-verbatim with Matthew 'ἀποχωρεῖτε ἀπ’ ἐμοῦ οἱ ἐργαζόμενοι τὴν ἀνομίαν'.",
+   "reason": "The Greek wording, formerly compared from memory, has been checked in the Septuagint of Swete and is quoted as printed there."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,21 @@
+{
+ "book": "Gal",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[0]",
+   "problem": "The South Galatian position is given as 48-50 while the stated holder (Hemer) is cited at c. 49-50; the lower figure 48 has no source in the record.",
+   "evidence": "composition_date.detail ('Hemer ... dates it c. AD 49-50').",
+   "proposed_fix": "Source 48 to a named holder or use 49-50."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Marcion's placing of Galatians first is cited (conflicts[2]) from a Google Sites page; Tertullian, Against Marcion 5.2 and Epiphanius, Panarion 42 are not opened (flagged). Irenaeus' citations by name (Against Heresies 3.6.5; 3.16.3) are not recorded.",
+   "evidence": "sources[]: sites.google.com/site/inglisonmarcion; unresolved[4].",
+   "proposed_fix": "Replace the secondary page with Tertullian 5.2 (ccel or wikisource) and add Irenaeus."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

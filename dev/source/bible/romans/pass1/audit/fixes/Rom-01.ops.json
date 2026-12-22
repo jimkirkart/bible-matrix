@@ -1,0 +1,117 @@
+{
+ "unit": "Rom-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Rom.1.32a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ μόνον αὐτὰ ποιοῦσιν ἀλλὰ καὶ συνευδοκοῦσιν is an additive escalation ('not only … but also') with no comparative or superlative wording; the note's 'going beyond' supplied a ranking the text does not state, and the same construction is not recorded elsewhere in the unit."
+  },
+  {
+   "op": "set",
+   "id": "Rom.2.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ γὰρ οἱ ἀκροαταὶ νόμου … ἀλλ’ οἱ ποιηταὶ νόμου is a plain 'not X but Y' correction with no comparative wording; under the project's rule it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.2.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐκ ἐξ ἀνθρώπων ἀλλ’ ἐκ τοῦ θεοῦ is a plain 'not X but Y' correction with no comparative wording, and the note's 'inward over outward' built a hierarchy the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Rom.3.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον μέν introduces the first item of an enumeration ('first, that …'); sequence is not a ranking under the project's rule, and the same πρῶτον μέν at 1:8 is not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Rom.4.6a",
+   "field": "divergence",
+   "value": "4.8: SBLGNT reads οὗ; some manuscripts read ᾧ. Which reading agrees with the Greek psalm is unverified.",
+   "reason": "The divergence said that ᾧ is the reading of the Greek psalm, while the link note said that Paul's οὗ agrees with it; the two statements contradicted each other, and neither can be verified here, so the divergence now states only the reading and its variant."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.4.6a",
+   "ref": "Ps.32.2",
+   "note": "Rom 4:8 μακάριος ἀνὴρ οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν; Ps 32:2 אַשְׁרֵי אָדָם לֹא יַחְשֹׁב יְהוָה לוֹ עָוֺן. The wording corresponds clause by clause. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note asserted agreement with the Greek Old Testament, which conflicted with the entry's divergence and cannot be verified here; the note now compares Rom 4:8 with the Hebrew of Ps 32:2, and Paul marks the citation (Δαυὶδ λέγει)."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.4.6a",
+   "ref": "Ps.32.1",
+   "note": "Rom 4:7 Μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι; Ps 32:1 אַשְׁרֵי נְשׂוּי־פֶּשַׁע כְּסוּי חֲטָאָה. The wording corresponds clause by clause. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note asserted verbatim agreement with the Greek Old Testament, which cannot be verified here; the note now compares Rom 4:7 with the Hebrew of Ps 32:1, consistent with the companion link."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.4.9a",
+   "ref": "Gen.17.24",
+   "note": "Rom 4:10 πῶς οὖν ἐλογίσθη; ἐν περιτομῇ ὄντι ἢ ἐν ἀκροβυστίᾳ; Gen 17:24 וְאַבְרָהָם … בְּהִמֹּלוֹ בְּשַׂר עָרְלָתוֹ, the circumcision of Abraham, which Paul's question places after the reckoning of Gen 15:6.",
+   "reason": "The audit judged the link thematic; Paul's question, however, turns explicitly on whether Abraham was circumcised when faith was reckoned to him, which is the event narrated in Gen 17:24. The link is kept, the note now quotes the actual forms in both passages, and the entry's flag continues to record that Paul does not name the verse."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.5.12a",
+   "ref": "Gen.3.6",
+   "note": "Rom 5:14 τῆς παραβάσεως Ἀδάμ; Gen 3:6 וַתִּתֵּן גַּם־לְאִישָׁהּ עִמָּהּ וַיֹּאכַל, the eating by the man that Paul names as Adam's transgression. Gen 3:6 does not use the name Adam.",
+   "reason": "Paul names Adam's transgression explicitly, which is the act narrated in Gen 3:6, so the link rests on a connection the text draws and is kept; the note quoted the lemma παράβασις, which does not stand as printed, and now quotes the actual forms and states that Gen 3:6 does not name Adam."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.5.12a",
+   "ref": "Gen.2.17",
+   "note": "Rom 5:12 διὰ τῆς ἁμαρτίας ὁ θάνατος; Gen 2:17 כִּי בְּיוֹם אֲכָלְךָ מִמֶּנּוּ מוֹת תָּמוּת, death as the consequence of the eating forbidden to the man whose transgression Paul names (5:14). The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament θανάτῳ ἀποθανεῖσθε, which stands in neither passage as held and was not verified; the link rests on Paul's explicit reference to Adam's transgression and its consequence of death, and the note now quotes the actual forms in Rom 5:12 and the Hebrew of Gen 2:17."
+  },
+  {
+   "op": "set",
+   "id": "Rom.6.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐφάπαξ ('once for all') is an adverb of occurrence and compares nothing; the note itself records only that the death is not repeated."
+  },
+  {
+   "op": "set",
+   "id": "Rom.7.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐν καινότητι πνεύματος καὶ οὐ παλαιότητι γράμματος is a plain 'X and not Y' correction with no comparative wording; the note's 'set over' supplied a ranking the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Rom.7.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "καθ’ ὑπερβολήν ('beyond measure') is an intensifier and compares nothing; intensifiers are not rankings under the project's rule."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.2.28a",
+   "ref": "Deut.30.6",
+   "note": "Rom 2:29 περιτομὴ καρδίας; Deut 30:6 וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ, 'the LORD your God will circumcise your heart'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted unpointed Hebrew and Greek Old Testament forms (περικαθαριεῖ … τὴν καρδίαν) that do not stand as printed in either passage; the note now quotes Rom 2:29 and the Hebrew of Deut 30:6 as printed, which share the circumcision of the heart."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.2.28a",
+   "ref": "Jer.4.4",
+   "note": "Rom 2:29 περιτομὴ καρδίας; Jer 4:4 הִמֹּלוּ לַיהֹוָה וְהָסִרוּ עָרְלוֹת לְבַבְכֶם, 'circumcise yourselves to the LORD and remove the foreskins of your heart'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (περιτέμεσθε … τὴν σκληροκαρδίαν ὑμῶν) that stands in neither passage as held and was not verified; the note now quotes Rom 2:29 and the Hebrew of Jer 4:4."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rom.4.22a",
+   "ref": "Isa.53.12",
+   "reason": "The link rested on the Greek Old Testament reading παρεδόθη διὰ τὰς ἁμαρτίας αὐτῶν, which stands in neither passage as held and cannot be verified here; the Hebrew of Isa 53:12 (וְהוּא חֵטְא־רַבִּים נָשָׂא) shares no wording with Rom 4:25 beyond the general notion of sins, and Paul does not cite Isaiah here. The link may be restored if the Greek Old Testament reading is verified."
+  }
+ ],
+ "unitemised": []
+}

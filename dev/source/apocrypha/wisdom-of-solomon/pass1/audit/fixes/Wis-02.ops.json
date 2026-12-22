@@ -1,0 +1,310 @@
+{
+ "unit": "Wis-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Wis.12.8a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα αὐτοὺς κατὰ βραχὺ ἐξολεθρεύσωσιν",
+     "gloss": "so that they might destroy them little by little",
+     "class": "purpose",
+     "who": "God"
+    }
+   ],
+   "reason": "'κρίνων δὲ κατὰ βραχὺ ἐδίδους τόπον μετανοίας' is a main clause with a circumstantial participle and no purpose marker; it states what God did, not a purpose, so it is removed from the purposes."
+  },
+  {
+   "op": "set",
+   "id": "Wis.12.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the sage",
+     "of": "the former inhabitants of the land (unnamed)",
+     "ref": "Wis.12.11",
+     "note": "'σπέρμα γὰρ ἦν κατηραμένον ἀπʼ ἀρχῆς': a seed cursed from the beginning"
+    }
+   ],
+   "reason": "12.11 states the sage's verdict on these people, 'σπέρμα γὰρ ἦν κατηραμένον ἀπʼ ἀρχῆς', which was not entered in evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Wis.12.23a",
+   "field": "claim",
+   "value": "The sage tells God that he tormented those who lived foolishly and unjustly through their own abominations, since they strayed farther than the ways of error, taking as gods those animals that were held without honour even among their enemies' creatures, deceived like senseless infants; therefore he sent them a judgment as a mockery; those not corrected by such mocking rebukes will experience a judgment worthy of God; punished through those they thought gods, they recognised as true God the one they had long denied knowing, and the final condemnation came on them.",
+   "reason": "12.24 reads 'τὰ καὶ ἐν ζῴοις τῶν ἐχθρῶν ἄτιμα' ('those dishonoured even among the enemies' animals'), with no superlative, and 12.26 has the future 'πειράσουσιν' ('will experience')."
+  },
+  {
+   "op": "retarget",
+   "id": "Wis.13.11a",
+   "ref": "Isa.44.15",
+   "new": "Isa.44.13",
+   "note": "'ἀπείκασεν αὐτὸ εἰκόνι ἀνθρώπου' (13.13), the woodworker shaping wood into a human likeness, corresponds to 'וַיַּעֲשֵׂהוּ כְּתַבְנִית אִישׁ' (Isa 44:13; LXX 'ἐποίησεν αὐτὸ ὡς μορφὴν ἀνδρὸς', Brenton's Septuagint). Shared wording: the likeness of a man.",
+   "reason": "The note quoted 'וַיַּעַשׂ כְּתַבְנִית אִישׁ', which the MT does not read (it has 'וַיַּעֲשֵׂהוּ'), and attributed it to 44:13 while the link pointed to 44:15; the only shared wording, the likeness of a man, stands in 44:13, so the link moves there with the MT form corrected."
+  },
+  {
+   "op": "set",
+   "id": "Wis.14.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the sage",
+     "of": "the handmade idol and its maker",
+     "ref": "Wis.14.8",
+     "note": "'ἐπικατάρατον αὐτὸ καὶ ὁ ποιήσας αὐτό': cursed, the idol and the one who made it"
+    }
+   ],
+   "reason": "14.8 pronounces 'ἐπικατάρατον αὐτὸ καὶ ὁ ποιήσας αὐτό', an explicit verdict on the idol and its maker, which was not entered in evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Wis.14.22a",
+   "field": "claim",
+   "value": "The sage states that besides erring about the knowledge of God, people living in a great war of ignorance call such evils peace: performing child-murdering rites, secret mysteries and frenzied revels, they keep neither lives nor marriages pure, and one either kills another by ambush or grieves him by adultery; everything is a confusion of blood, murder, theft, deceit, corruption, faithlessness, tumult, perjury, disturbance of the good, forgetfulness of favours, defilement of souls, sexual perversion, disorder in marriage, adultery and licentiousness.",
+   "reason": "14.24 sets two alternatives, 'ἢ λοχῶν ἀναιρεῖ, ἢ νοθεύαων ὀδυνᾷ' (kills by ambush, or grieves by adultery); the claim had merged them into killing or grieving by adultery."
+  },
+  {
+   "op": "set",
+   "id": "Wis.14.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "'παντὸς ἀρχὴ κακοῦ καὶ αἰτία καὶ πέρας' names idol worship as beginning, cause and end of every evil; it has no comparative or superlative and sets nothing over anything else, and the same kind of ἀρχή statement is unranked at Wis.14.12a and Wis.12.15a."
+  },
+  {
+   "op": "set",
+   "id": "Wis.16.8a",
+   "field": "claim",
+   "value": "The sage tells God that by this (the deliverance from the serpents, 16.5-7) he persuaded 'our enemies' that he is the one who delivers from every evil; for those enemies were killed by the bites of locusts and flies and no remedy was found for their life, because they deserved to be punished by such things, while not even the teeth of venomous serpents overcame God's sons, for his mercy came to meet them and healed them.",
+   "reason": "In 16.8 'ἐν τούτῳ' points back to the deliverance from the serpents (16.5-7); the claim had made the enemies' own deaths the means of persuasion. The text says 'τοὺς ἐχθροὺς ἡμῶν' and does not name the Egyptians."
+  },
+  {
+   "op": "set",
+   "id": "Wis.19.13a",
+   "field": "claim",
+   "value": "The sage states that the Egyptians suffered justly for their own wickedness, having practised a harsher hatred of strangers than those who did not receive strangers: those others received strangers with hostility and some visitation will come upon them, but these, having welcomed with festivities those who already shared the same rights, afflicted them with terrible toils and enslaved guests who were their benefactors; and they were struck with blindness like those at the righteous man's door.",
+   "reason": "The claim left out 19.15 ('ἦ τις ἐπισκοπὴ ἔσται αὐτῶν', a visitation on the others) and 19.16 (they afflicted those who already shared the same rights), which the text states."
+  },
+  {
+   "op": "set",
+   "id": "Wis.19.13a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: an internal '(¹³)' numeral in 19.13 and ξενους unaccented in 19.14."
+   },
+   "reason": "The claim now states 19.15-16, so the note that the contrast was compressed no longer applies; the OCR notes are kept."
+  },
+  {
+   "op": "set",
+   "id": "Wis.16.11a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἴνα μὴ εἰς βαθεῖαν ἐμπεσόντες λήθην ἀπερίσπαστοι γέναωνται τῆς σῆς εὐεργεσίας",
+     "gloss": "so that, not falling into deep forgetfulness, they might not become unmindful of your benefaction",
+     "class": "negative_purpose",
+     "who": "God's"
+    }
+   ],
+   "reason": "The clause is introduced by ἵνα, printed with an OCR acute as 'ἴνα'; the marker is 'hina', as for the same form in Wis.13.6a and Wis.14.1a."
+  },
+  {
+   "op": "set",
+   "id": "Wis.16.16a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἴνα μὴ καταφλέξῃ τὰ ἐπʼ ἀσεβεῖς ἀπεσταλμένα ζῷα, ἀλλʼ αὐτοὶ βλέποντες εἰδῶσιν ὅτι θεοῦ κρίσει ἐλαύνονται",
+     "gloss": "so that it might not burn up the creatures ... but that they, seeing, might know that they are driven by God's judgement",
+     "class": "negative_purpose",
+     "who": "God's"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἴνα ἀδίκου γῆς γενήματα διαφθείρῃ",
+     "gloss": "so that it might destroy the produce of an unjust land",
+     "class": "purpose",
+     "who": "God's"
+    }
+   ],
+   "reason": "The clause is introduced by ἵνα, printed with an OCR acute as 'ἴνα'; the marker is 'hina', as for the same form in Wis.13.6a and Wis.14.1a."
+  },
+  {
+   "op": "set",
+   "id": "Wis.16.22a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα γνῶσιν ὅτι τοὺς τῶν ἐχθρῶν καρποὺς κατέφθειρε πῦρ φλεγόμενον ἐν τῇ χαλάζρῃ καὶ ἐν τοῖς ὑετοῖς διαστράπτον",
+     "gloss": "so that they might know that a blazing fire ... destroyed the fruits of the enemies",
+     "class": "purpose",
+     "who": "God's"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἴνα τραφῶσιν δίκαιοι",
+     "gloss": "so that the righteous might be fed",
+     "class": "purpose",
+     "who": "God's"
+    }
+   ],
+   "reason": "The clause is introduced by ἵνα, printed with an OCR acute as 'ἴνα'; the marker is 'hina', as for the same form in Wis.13.6a and Wis.14.1a."
+  },
+  {
+   "op": "set",
+   "id": "Wis.16.24a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἴνα μάθωσιν οἱ υἱοί σου, οὓς ἠγάπησας, Κύριε, ὅτι οὐχ αἱ γενέσεις τῶν καρπῶν τρέφουσιν ἄνθρωπον, ἀλλὰ τὸ ῥῆμά σου τοὺς σοὶ πιστεύοντας διατηρεῖ",
+     "gloss": "so that your sons ... might learn that ... your word preserves those who believe you",
+     "class": "purpose",
+     "who": "God's"
+    }
+   ],
+   "reason": "The clause is introduced by ἵνα, printed with an OCR acute as 'ἴνα'; the marker is 'hina', as for the same form in Wis.13.6a and Wis.14.1a."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.11.9a",
+   "finding": "English clause placement at 11.9/11.14, 12.3-12.6, 13.17/13.18 and 17.17/17.18 differs from the Greek.",
+   "reason": "The English column follows the verse division of the KJV Apocrypha, which differs from Swete's; these are not typing slips, so settext (confined to printed wording) does not apply. The entries render the Greek, not the English, so no entry field needs correction; the clause placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.12.3a",
+   "finding": "Wis.12.3-12.6 ENG redistributes content across verses relative to the Greek.",
+   "reason": "The redistribution follows the KJV Apocrypha's own verse division; it is not a typing slip and no entry misstates the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.13.17a",
+   "finding": "Wis.13.17/13.18 ENG: 'For health he calleth upon that which is weak' shown at 13.18.",
+   "reason": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.17.14a",
+   "finding": "Wis.17.17/17.18 ENG: 'for they were all bound with one chain of darkness' shown at 17.17.",
+   "reason": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+  },
+  {
+   "op": "settext",
+   "book": "Wis",
+   "key": "12.12",
+   "english": "For who shall say, What hast thou done? or who shall withstand thy judgment? or who shall accuse thee for the nations that perish, whom thou hast made? or who shall come to stand against thee, to be revenged for the unrighteous men? [wording corrected; the digital source text reads \"whom thou made\"]",
+   "reason": "A word is dropped in the digital text; the printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'whom thou hast made' (Greek ἃ σὺ ἐποίησας)."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.13.1a",
+   "finding": "ORIG OCR defects throughout (16.4, 17.11, 18.22, 15.19, 12.10, 14.19, 18.24, 19.13, 16.28; unflagged 'ἀνθρώπωον' 13.10, 'ὁραωμένων' 13.1).",
+   "reason": "These are defects of the digital source text; the audit found that no entry builds on a misread word, and the excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.13.1a",
+   "ref": "Exod.3.14",
+   "note": "'εἰδέναι τὸν ὄντα' (13.1) shares the participle of εἰμί with LXX Exod 3:14 'ἐγώ εἰμι ὁ Ὤν' (Brenton's Septuagint), shared root; MT reads 'אֶהְיֶה אֲשֶׁר אֶהְיֶה'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes Brenton's printed form and the MT and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.14.5a",
+   "ref": "Gen.6.4",
+   "note": "'ἀπολλυμένων ὑπερηφάνων γιγάντων' (14.6) shares the noun of LXX Gen 6:4 'Οἱ δὲ γίγαντες ἦσαν ἐπὶ τῆς γῆς' (Brenton's Septuagint), shared root; MT reads 'הַנְּפִלִים הָיוּ בָאָרֶץ'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes both passages' printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.14.8a",
+   "ref": "Deut.27.15",
+   "note": "'ἐπικατάρατον αὐτὸ καὶ ὁ ποιήσας αὐτό' shares roots with LXX Deut 27:15 'ἐπικατάρατος ἄνθρωπος ὅστις ποιήσει γλυπτὸν' (Brenton's Septuagint), shared root; MT reads 'אָרוּר הָאִישׁ אֲשֶׁר יַעֲשֶׂה פֶסֶל'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes Brenton's printed form and the MT and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.15.7a",
+   "ref": "Gen.3.19",
+   "note": "'πορεύεται ἐξ ἧς ἐλήμφθη' (15.8) ~ LXX Gen 3:19 'εἰς τὴν γῆν ἐξ ἧς ἐλήμφθης' (Brenton's Septuagint), shared root (third against second person); MT reads 'כִּי מִמֶּנָּה לֻקָּחְתָּ'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes both printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.15.11a",
+   "ref": "Gen.2.7",
+   "note": "'τὸν πλάσαντα αὐτὸν … ἐμφυσήσαντα πνεῦμα ζωτικόν' shares roots with LXX Gen 2:7 'ἔπλασεν ὁ Θεὸς τὸν ἄνθρωπον … ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς' (Brenton's Septuagint), shared root; MT reads 'וַיִּיצֶר … וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים'.",
+   "reason": "The quoted forms 'ἐνεφύσησεν' and 'πνοὴν ζωῆς' stand in the Septuagint, not in the Hebrew verse the matrix displays, and neither stands in Wis 15:11; the note now quotes both passages' printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.16.5a",
+   "ref": "Num.21.6",
+   "note": "'δήγμασίν τε σκολιῶν διεφθείροντο ὄφεων' shares roots with LXX Num 21:6 'τοὺς ὄφεις τοὺς θανατοῦντας, καὶ ἔδακνον τὸν λαόν' (Brenton's Septuagint), shared root; MT reads 'הַנְּחָשִׁים הַשְּׂרָפִים וַיְנַשְּׁכוּ אֶת־הָעָם'.",
+   "reason": "The quoted 'ὄφεις' stands in the Septuagint, not in the Hebrew verse the matrix displays, and Wis 16:5 reads 'ὄφεων'; the note now quotes both printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.16.8a",
+   "ref": "Exod.10.4",
+   "note": "'ἀκρίδων … δήγματα' (16.9) shares the noun of LXX Exod 10:4 'ἀκρίδα πολλὴν' (Brenton's Septuagint), shared root; MT reads 'אַרְבֶּה'.",
+   "reason": "The quoted 'ἀκρίς' stands in neither passage as printed (Wis 16:9 'ἀκρίδων', LXX 'ἀκρίδα'); the note now quotes the printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.16.20a",
+   "ref": "Exod.16.4",
+   "note": "'ἕτοιμον ἄρτον αὐτοῖς ἀπʼ οὐρανοῦ ἔπεμψας' shares wording with LXX Exod 16:4 'ὕω ὑμῖν ἄρτους ἐκ τοῦ οὐρανοῦ' (Brenton's Septuagint), shared root; MT reads 'מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם'.",
+   "reason": "The quoted 'ἄρτους' stands in the Septuagint, not in the Hebrew verse the matrix displays, and Wis 16:20 reads 'ἄρτον'; the note now quotes both printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.16.24a",
+   "ref": "Deut.8.3",
+   "note": "'οὐχ αἱ γενέσεις τῶν καρπῶν τρέφουσιν ἄνθρωπον, ἀλλὰ τὸ ῥῆμά σου' (16.26) ~ LXX Deut 8:3 'οὐκ ἐπʼ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος, ἀλλʼ ἐπὶ παντὶ ῥήματι' (Brenton's Septuagint), shared root; MT reads 'לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה'.",
+   "reason": "The quoted 'ῥήματι' stands in the Septuagint, not in the Hebrew verse the matrix displays, and Wis 16:26 reads 'ῥῆμά'; the note now quotes both printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.18.3a",
+   "ref": "Exod.13.21",
+   "note": "'πυριφλεγῆ στύλον, ὁδηγὸν' shares roots with LXX Exod 13:21 'ἐν στύλῳ πυρός' (Brenton's Septuagint), shared root; MT reads 'בְּעַמּוּד אֵשׁ'.",
+   "reason": "The quoted 'στῦλος πυρός' stands in neither passage as printed; the note now quotes the printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.18.10a",
+   "ref": "Exod.4.22",
+   "note": "'ἐπὶ τῷ τῶν πρωτοτόκων ὀλέθρῳ ὡμολόγησαν θεοῦ υἱὸν λαὸν εἶναι' (18.13) shares the nouns of LXX Exod 4:22 'υἱὸς πρωτότοκός μου Ἰσραήλ' (Brenton's Septuagint), shared root; MT reads 'בְּנִי בְכֹרִי יִשְׂרָאֵל'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes the Wisdom forms and the MT and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.18.24a",
+   "ref": "Exod.28.17",
+   "note": "'ἐπὶ τετραστίχου λίθου γλυφῆς' shares the adjective of LXX Exod 28:17 'ὕφασμα κατάλιθον τετράστιχον' (Brenton's Septuagint), shared root; MT reads 'אַרְבָּעָה טוּרִים אָבֶן'.",
+   "reason": "The quoted 'τετράστιχος' stands in neither passage as printed; the note now quotes the printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.18.24a",
+   "ref": "Exod.12.23",
+   "note": "'τούτοις εἶξεν ὁ ὀλοθρεύων' (18.25) ~ LXX Exod 12:23 'οὐκ ἀφήσει τὸν ὀλοθρεύοντα εἰσελθεῖν' (Brenton's Septuagint), shared root; MT reads 'וְלֹא יִתֵּן הַמַּשְׁחִית לָבֹא'.",
+   "reason": "The quoted 'ὀλεθρεύων' stands in neither passage: Wis 18:25 reads 'ὁ ὀλοθρεύων' and Brenton's Exod 12:23 'τὸν ὀλοθρεύοντα'; the note now quotes the printed forms and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.19.10a",
+   "ref": "Exod.8.13",
+   "note": "'ἐξήγαγεν ἡ γῆ σκνῖπα' ~ LXX Exod 8:13 'ἐγένοντο οἱ σκνίφες … ἐν παντὶ χώματι τῆς γῆς' (Brenton's Septuagint), shared root; MT reads 'וַתְּהִי הַכִּנָּם … כָּל־עֲפַר הָאָרֶץ הָיָה כִנִּים'.",
+   "reason": "The quoted 'σκνῖφες' stands in neither passage as printed (Wis 19:10 'σκνῖπα', Brenton 'σκνίφες'); the note now quotes the printed forms and states the shared-root basis."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,288 @@
+{
+ "unit": "Mark-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Mark.1.2a",
+   "field": "claim",
+   "value": "The narrator states that the beginning is as it is written in Isaiah the prophet: 'Behold, I send my messenger before your face, who will prepare your way', a voice crying in the wilderness to prepare the way of the Lord and make his paths straight; the citation names neither the sender nor the one addressed.",
+   "reason": "Mark 1:2 leaves the quoted 'I' unnamed (Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου), as the entry's ambiguity field states; 'God sends' supplied an identification the text does not make."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.1.2a",
+   "ref": "Mal.3.1",
+   "note": "'Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου'; Greek OT (Swete) 'Ἰδοὺ ἐξαποστέλλω τὸν ἄγγελόν μου, καὶ ἐπιβλέψεται ὁδὸν πρὸ προσώπου μου'; Hebrew 'הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי'. Mark's 'before your face … your way' agrees with neither exactly.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.1.2a",
+   "ref": "Exod.23.20",
+   "note": "'Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου' agrees with the Greek OT (Swete) 'ἰδοὺ ἐγὼ ἀποστέλλω' … 'μου πρὸ προσώπου σου' except for ἐγώ; Hebrew 'הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ'.",
+   "reason": "The agreement, formerly marked unverified, has been checked in the Septuagint of Swete (whose digital text misprints the noun by OCR, so only the surrounding words are quoted); the former note's 'verbatim' passed over Mark's lack of ἐγώ."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.1.2a",
+   "ref": "Isa.40.3",
+   "note": "'φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου, εὐθείας ποιεῖτε τὰς τρίβους αὐτοῦ' agrees with the Greek OT (Swete) 'Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ Ἑτοιμάσατε τὴν ὁδὸν Κυρίου, εὐθείας ποιεῖτε τὰς τρίβους τοῦ θεοῦ ἡμῶν' except αὐτοῦ for τοῦ θεοῦ ἡμῶν; Hebrew 'קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Mark.1.2a",
+   "field": "flag",
+   "value": {
+    "reason": "Composite quotation attributed to Isaiah, though its first line matches Mal 3:1 and Exod 23:20; the variant ἐν τοῖς προφήταις is unverified."
+   },
+   "reason": "The Old Testament wording has now been checked in the Hebrew and in the Septuagint of Swete; the attribution and the textual variant remain."
+  },
+  {
+   "op": "set",
+   "id": "Mark.1.7a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ὁ ἰσχυρότερός μου",
+    "note": "Comparative: John says the one coming after him is stronger than he."
+   },
+   "reason": "The comparative ἰσχυρότερός μου stands, but the note also ranked water baptism below spirit baptism, which the text states as an antithesis (ἐγὼ … αὐτὸς δέ) without comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Mark.1.23a",
+   "field": "claim",
+   "value": "The narrator states that a man with an unclean spirit cried out asking whether Jesus had come to destroy them, and said that he knew him as the holy one of God; Jesus rebuked it, ordering silence and departure, and the spirit convulsed the man and came out; all were amazed, calling it a new teaching with authority, since even unclean spirits obey him, and his fame spread through all Galilee.",
+   "reason": "Mark 1:24 has ἦλθες ἀπολέσαι ἡμᾶς; as a question, as the entry's gloss renders it; the claim had turned it into an assertion."
+  },
+  {
+   "op": "set",
+   "id": "Mark.3.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Mark.4.26a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον χόρτον, εἶτα στάχυν, εἶτα … gives the sequence of growth; sequence words are not comparative wording."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.4.26a",
+   "ref": "Joel.4.13",
+   "note": "Mark 'ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός'; Greek OT (Swete, Joel 3:13) 'ἐξαποστείλατε δρέπανα, ὅτι παρέστηκεν τρυγητός'; Hebrew 'שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר'. Unmarked.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 3:13 in Swete."
+  },
+  {
+   "op": "set",
+   "id": "Mark.4.26a",
+   "field": "flag",
+   "value": {
+    "reason": "Unmarked echo of Joel 4:13."
+   },
+   "reason": "The wording has now been checked in the Hebrew and in the Septuagint of Swete; the echo remains unmarked by the text."
+  },
+  {
+   "op": "set",
+   "id": "Mark.7.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Mark.9.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.9.11a",
+   "ref": "Mal.3.24",
+   "note": "Mark 'ἀποκαθιστάνει πάντα'; Greek OT (Swete, Mal 4:5) 'ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱὸν'; Hebrew 'וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים'. Mark's verb is closer to the Greek.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 4:5 in Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.9.11a",
+   "ref": "Mal.3.23",
+   "note": "Elijah to be sent before the day of YHWH ('הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא'); Mark cites what the scribes say ('Ἠλίαν δεῖ ἐλθεῖν πρῶτον').",
+   "reason": "The Hebrew quotation has been checked and is now extended to the printed words; the note no longer marks it unverified."
+  },
+  {
+   "op": "set",
+   "id": "Mark.9.11a",
+   "field": "flag",
+   "value": {
+    "reason": "The scriptures intended by γέγραπται in 9:12-13 are not identified; the syntax of 9:12 (statement or question) is uncertain."
+   },
+   "reason": "The Malachi wording has now been checked in the Hebrew and in the Septuagint of Swete; the remaining uncertainties stand."
+  },
+  {
+   "op": "set",
+   "id": "Mark.5.25a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "μᾶλλον εἰς τὸ χεῖρον ἐλθοῦσα",
+    "note": "Comparative: instead of being helped, the woman grew worse."
+   },
+   "reason": "μᾶλλον εἰς τὸ χεῖρον is comparative wording, recorded as a ranking in the same way as χεῖρον in Mark.2.21a."
+  },
+  {
+   "op": "set",
+   "id": "Mark.5.35a",
+   "field": "claim",
+   "value": "Messengers from Jairus' house report the daughter dead; Jesus, overhearing (or disregarding) the word spoken, tells Jairus not to fear but only to believe, and the narrator states that he let none follow except Peter, James and John.",
+   "reason": "παρακούσας may mean 'overhearing' or 'ignoring'; the claim chose one sense without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Mark.5.35a",
+   "field": "ambiguity",
+   "value": "παρακούσας (5:36) may mean 'overhearing' or 'ignoring' the message.",
+   "reason": "The two senses were not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Mark.6.7a",
+   "field": "claim",
+   "value": "The narrator states that Jesus sent out the twelve in pairs with authority over unclean spirits and instructed them to take nothing but a staff, wear sandals, not two tunics, stay in one house, and, where not received or heard, shake off the dust of their feet as a testimony to them (εἰς μαρτύριον αὐτοῖς).",
+   "reason": "Mark 6:11 has the plain dative αὐτοῖς ('to them'), rendered so in Mark.1.40a; 'against' was an interpretation."
+  },
+  {
+   "op": "set",
+   "id": "Mark.7.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse sets two things against each other in a plain antithesis without comparative wording; the note's ranking was an inference."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.7.6a",
+   "ref": "Isa.29.13",
+   "note": "Mark 'Οὗτος ὁ λαὸς τοῖς χείλεσίν με τιμᾷ, ἡ δὲ καρδία αὐτῶν πόρρω ἀπέχει ἀπ’ ἐμοῦ' and 'μάτην δὲ σέβονταί με'; Greek OT (Swete) 'ἐν τοῖς χείλεσιν αὐτῶν τιμῶσίν με' and 'μάτην δὲ σέβονταί με διδάσκοντες ἐντάλματα'; Hebrew 'וַתְּהִי יִרְאָתָם אֹתִי מִצְוַת אֲנָשִׁים מְלֻמָּדָה'. Mark agrees closely with the Greek, not the Hebrew.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Mark.7.6a",
+   "field": "flag",
+   "value": null,
+   "reason": "The quotation agreement, the only matter flagged, has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "set",
+   "id": "Mark.7.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse sets two things against each other in a plain antithesis without comparative wording; the note's ranking was an inference."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.7.9a",
+   "ref": "Exod.20.12",
+   "note": "Mark 'Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου'; Greek OT (Swete) 'Τίμα τὸν πατέρα σου καὶ τὴν μητέρα' (without the second σου); Hebrew 'כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ'.",
+   "reason": "The note said Mark agrees with the Greek OT, but the Septuagint of Swete lacks the second σου; the checked wording is now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.7.9a",
+   "ref": "Exod.21.17",
+   "note": "Mark 'Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω'; Greek OT (Swete, Exod 21:16) 'Ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ τελευτήσει θανάτῳ'; Hebrew 'וּמְקַלֵּל אָבִיו וְאִמּוֹ מוֹת יוּמָת'. Mark is close to the Greek but not identical.",
+   "reason": "The note said Mark agrees with the Greek OT, but the Septuagint of Swete has αὐτοῦ twice and τελευτήσει θανάτῳ; the checked wording is now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Mark.7.9a",
+   "field": "flag",
+   "value": {
+    "reason": "The syntax of the Korban clause (anacoluthon) is uncertain."
+   },
+   "reason": "The quotation wording has now been checked in the Hebrew and in the Septuagint of Swete; the syntactic uncertainty remains."
+  },
+  {
+   "op": "set",
+   "id": "Mark.8.31a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse sets two things against each other in a plain antithesis without comparative wording; the note's ranking was an inference."
+  },
+  {
+   "op": "set",
+   "id": "Mark.9.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "λίαν is an intensifier and οἷα γναφεὺς … οὐ δύναται οὕτως λευκᾶναι describes the degree of whiteness without comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Mark.9.5a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The voice from the cloud is not a relayer of divine speech; the same voice in Mark.1.11a is typed god with no mediator, and the typing is made consistent."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.9.5a",
+   "ref": "Deut.18.15",
+   "note": "'ἀκούετε αὐτοῦ'; Greek OT (Swete) 'αὐτοῦ ἀκούσεσθε'; Hebrew 'אֵלָיו תִּשְׁמָעוּן'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Mark.9.5a",
+   "field": "flag",
+   "value": {
+    "reason": "The Deuteronomy link rests on a short shared phrase that the text does not mark as a citation."
+   },
+   "reason": "The wording has now been checked in the Hebrew and in the Septuagint of Swete; the brevity of the shared phrase remains."
+  },
+  {
+   "op": "nochange",
+   "id": "Mark.3.19-3.20",
+   "finding": "ENG line for 3.19 ends with 'And he cometh into a house.', the opening of SBL 3.20",
+   "reason": "The ASV 1901 divides Mark 3:19-20 differently from the SBLGNT; this is the known base-text and versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.1.40a",
+   "ref": "Lev.14.2",
+   "note": "Shared root: 'περὶ τοῦ καθαρισμοῦ σου ἃ προσέταξεν Μωϋσῆς' (Mark 1:44) refers to the law of the leper's cleansing, 'זֹאת תִּהְיֶה תּוֹרַת הַמְּצֹרָע בְּיוֹם טָהֳרָתוֹ'; Greek OT (Swete) 'Οὗτος ὁ νόμος τοῦ λεπροῦ' with 'καθαρισθῇ'.",
+   "reason": "The note gave the noun in lexical form (καθαρισμός); the link rests on the shared root and the text's own reference to what Moses commanded, and the forms of both passages are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.4.10a",
+   "ref": "Isa.6.9",
+   "note": "Mark 'βλέποντες βλέπωσι … ἀκούοντες ἀκούωσι … μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ αὐτοῖς'; Hebrew 'שִׁמְעוּ שָׁמוֹעַ' and 'וּרְאוּ רָאוֹ'; Greek OT (Swete) 'Ἀκοῇ ἀκούσετε' and 'βλέποντες βλέψετε', and at 6:10 'καὶ ἐπιστρέψωσιν, καὶ ἰάσομαι αὐτούς', where the Hebrew has 'and he be healed'. Mark's 'ἀφεθῇ αὐτοῖς' agrees with neither. Unmarked.",
+   "reason": "The note quoted the Greek and Hebrew of Isa 6:10 under a link to 6:9 and marked the comparison unverified; the Septuagint of Swete has been checked, 6:9 is quoted verbatim, and 6:10 is identified as such."
+  },
+  {
+   "op": "set",
+   "id": "Mark.4.10a",
+   "field": "flag",
+   "value": {
+    "reason": "Whether ἵνα here expresses purpose or result is not settled by the syntax; classified as purpose."
+   },
+   "reason": "The Isaiah wording has now been checked in the Hebrew and in the Septuagint of Swete; the syntactic uncertainty remains."
+  },
+  {
+   "op": "renote",
+   "id": "Mark.6.51a",
+   "ref": "Mark.8.17",
+   "note": "Shared lemma: 'ἡ καρδία πεπωρωμένη' (6:52) and 'πεπωρωμένην ἔχετε τὴν καρδίαν' (8:17).",
+   "reason": "The note cited the verb in lexical form (πωρόω); the forms in both verses are now quoted."
+  }
+ ],
+ "unitemised": []
+}

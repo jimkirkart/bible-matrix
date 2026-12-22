@@ -1,0 +1,57 @@
+from rv import *
+J=[]
+J.append(R("Deut.14.1a","You are sons to YHWH your God: do not gash yourselves or shave your forehead for the dead; for you are a holy people to YHWH your God, and YHWH chose you to be his treasured people out of all the peoples on the face of the ground.",
+ [("meta","Ugaritic mourning rites (Baal cycle: El gashes himself for Baal): a cultural parallel to the practice forbidden; 'corroborates' → cultural parallel."),
+  ("priority","'מִכֹּל הָעַמִּים' — election out of all peoples; a choice, not a statement of greater importance. None."),
+  ("kind","law + command; the grounds are exposition (sonship, holiness, election).")],
+ [("Deut.7.6","cites","7:6","repetition: 'כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ בְּךָ בָּחַר ... לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים' nearly verbatim. Visible.","Deut.14.2","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","Deut.7.6","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","agrees",""),
+  ("Exod.19.5","cites","Exod 19:5","repetition: 'סְגֻלָּה מִכָּל־הָעַמִּים'. Pass 1 has two links (formula, repetition) for the pair; merge into one repetition.","Deut.14.2","לְעַם סְגֻלָּה מִכֹּל הָעַמִּים","Exod.19.5","סְגֻלָּה מִכָּל־הָעַמִּים","agrees","Merge duplicates."),
+  ("Lev.21.5","cites","Lev 21:5; 19:28","callback: 'קָרְחָה' and gashing for the dead are forbidden to priests in Lev 21:5 ('לֹא־יִקְרְחוּ קָרְחָה בְּרֹאשָׁם ... לֹא יִשְׂרְטוּ שָׂרָטֶת'); Lev 19:28 forbids 'שֶׂרֶט לָנֶפֶשׁ' to all. Deut extends the priestly rule to all Israel as a holy people. Visible.","Deut.14.1","וְלֹא־תָשִׂימוּ קָרְחָה בֵּין עֵינֵיכֶם לָמֵת","Lev.21.5","קָרְחָה בְּרֹאשָׁם","agrees","Add Lev 19:28 as co-source (observation)."),
+  ("Deut.14.21a","cited by","14:21","internal repetition: 'כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ' frames the food laws (14:2 / 14:21). Structural.","Deut.14.2","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","Deut.14.21","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","agrees","Re-type structural (inclusio)."),
+  ("Deut.26.18a","cited by","26:18","repetition: 'לִהְיוֹת לוֹ לְעַם סְגֻלָּה'. Visible.","Deut.14.2","לִהְיוֹת לוֹ לְעַם סְגֻלָּה","Deut.26.18","לִהְיוֹת לוֹ לְעַם סְגֻלָּה","agrees",""),
+  ("Titus.2.11a","cited by","Titus 2:14","'λαὸν περιούσιον' = Swete 14:2 'λαὸν περιούσιον' (also 7:6; 26:18; Exod 19:5). Verified; doubt lifted as to wording; the source is the shared phrase, not 14:2 alone. Allusion.","LXX.Deut.14.2","λαὸν περιούσιον","Titus.2.14","λαὸν περιούσιον","agrees","'unverified' removed; co-sources 7:6, Exod 19:5."),
+  ("Jub.2.21a","cited by","Jub 2:21","'a peculiar people above all peoples' (English). Allusion to the 'סְגֻלָּה מִכֹּל הָעַמִּים' phrase family; doubt lifted as wording, but the source could be Exod 19:5 equally.","Deut.14.2","לְעַם סְגֻלָּה מִכֹּל הָעַמִּים","Jub.2.21","a peculiar people above all peoples","agrees","Co-source Exod 19:5.")],
+ []))
+J.append(R("Deut.14.3a","Do not eat any abomination. These are the animals you may eat: ox, sheep, goat; deer, gazelle, roebuck, wild goat, ibex, antelope, mountain sheep; any animal that parts the hoof, cleft in two, and chews the cud. But of these do not eat: camel, hare, rock-badger (they chew the cud but do not part the hoof), and the pig (it parts the hoof but does not chew the cud) — unclean; do not eat their flesh or touch their carcasses.",
+ [("flag","Identification of rare animal names: confirmed uncertain. The hare and rock-badger counted as cud-chewers: recorded as the text's own classification, no comment beyond that."),
+  ("form","law (list)."),("kind","command.")],
+ [("Lev.11.7","cites","Lev 11:3-8","parallel account of the land-animal law: criterion 'מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע' (Lev 11:3) and the pig clause (11:7). Deut adds a list of permitted species. Visible.","Deut.14.8","וְאֶת־הַחֲזִיר כִּי־מַפְרִיס פַּרְסָה הוּא","Lev.11.7","וְאֶת־הַחֲזִיר כִּי־מַפְרִיס פַּרְסָה","agrees","repetition → parallel account; extend to Lev 11:2-8.")],
+ []))
+J.append(R("Deut.14.9a","Of all that is in the waters you may eat whatever has fins and scales; whatever lacks them you may not eat: it is unclean for you.",
+ [("kind","command."),("boundary","Kept.")],
+ [("Lev.11.9","cites","Lev 11:9-12","parallel account: 'כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת'. Visible.","Deut.14.9","כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת","Lev.11.9","כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת","agrees","repetition → parallel account.")],
+ []))
+J.append(R("Deut.14.11a","Every clean bird you may eat. These you may not eat: the eagle, vulture, black vulture, the kite, falcon and buzzard of every kind, every raven, ostrich, nighthawk, sea-gull, hawk, little owl, great owl, white owl, pelican, carrion vulture, cormorant, stork, heron, hoopoe and bat; every winged swarming thing is unclean; every clean flying thing you may eat.",
+ [("divergence","Three raptor names in 14:13 (ra'ah, ayyah, dayyah) where Lev 11:14 has two (da'ah, ayyah): confirmed; recorded."),
+  ("flag","Bird identifications uncertain: confirmed. Glosses in my reading are conventional, not claims."),
+  ("kind","command.")],
+ [("Lev.11.13","cites","Lev 11:13-19","parallel account of the bird list: 'הַנֶּשֶׁר וְאֶת־הַפֶּרֶס וְאֵת הָעָזְנִיָּה'. Visible.","Deut.14.12","הַנֶּשֶׁר וְהַפֶּרֶס וְהָעָזְנִיָּה","Lev.11.13","הַנֶּשֶׁר וְאֶת־הַפֶּרֶס וְאֵת הָעָזְנִיָּה","agrees","repetition → parallel account."),
+  ("Lev.11.20","cites","Lev 11:20","'כֹּל שֶׁרֶץ הָעוֹף' — same category; Lev calls it 'שֶׁקֶץ', Deut 'טָמֵא'. Part of the same parallel account; merge into the Lev 11 link.","Deut.14.19","וְכֹל שֶׁרֶץ הָעוֹף טָמֵא הוּא לָכֶם","Lev.11.20","כֹּל שֶׁרֶץ הָעוֹף","agrees","Merge into the parallel account.")],
+ []))
+J.append(R("Deut.14.21a","Do not eat anything that died of itself; give it to the sojourner in your gates to eat, or sell it to a foreigner; for you are a holy people to YHWH your God.",
+ [("kind","command; ground: holiness."),("topics","'carcass', 'sojourner', 'foreigner', 'holiness': confirmed.")],
+ [("Deut.14.2","cites","14:2","structural inclusio (see Deut.14.1a).","Deut.14.21","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","Deut.14.2","כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ","agrees","Merged with reverse link.")],
+ []))
+J.append(R("Deut.14.21b","Do not boil a kid in its mother's milk.",
+ [("boundary","Pass 1 splits 14:21 into a and b; the edition has no paragraph mark inside the verse, but the two laws are distinct. In units the kid law stays with 14:21a in one passage (Deut.14.21a covers 14:21) — see units.json."),("kind","command.")],
+ [("Exod.23.19","cites","Exod 23:19","repetition: 'לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ' verbatim. Visible. In Exodus it follows firstfruits; in Deut, food laws.","Deut.14.21","לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ","Exod.23.19","לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ","agrees",""),
+  ("Exod.34.26","cites","Exod 34:26","repetition: verbatim. Visible.","Deut.14.21","לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ","Exod.34.26","לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ","agrees","")],
+ []))
+J.append(R("Deut.14.22a","Tithe all the yield of your seed from the field year by year, and eat before YHWH your God at the place he chooses to make his name dwell the tithe of your grain, wine and oil and the firstlings of herd and flock, so that you may learn to fear YHWH your God always.",
+ [("purposes","'לְמַעַן תִּלְמַד לְיִרְאָה' confirmed purpose."),("kind","command.")],
+ [("Deut.17.18a","cited by","17:19","repetition: 'לְמַעַן יִלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהָיו' — the king's reading. Distinctive phrase (also 31:12-13): formula → repetition.","Deut.14.23","לְמַעַן תִּלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהֶיךָ","Deut.17.19","לְמַעַן יִלְמַד לְיִרְאָה אֶת־יְהוָה אֱלֹהָיו","agrees",""),
+  ("Tob.1.6a","cited by","Tob 1:6-7","back-reference: 'καθὼς γέγραπται παντὶ τῷ Ἰσραὴλ' (1:6) and 'τὴν δευτέραν δεκάτην ἀπεπρατιζόμην, καὶ ἐπορευόμην καὶ ἐδαπάνων αὐτὰ ἐν Ἰεροσολύμοις' (1:7) — the tithe sold and spent at Jerusalem, which is 14:24-26. Citation formula present.","Deut.14.25","וְנָתַתָּה בַּכָּסֶף","Tob.1.7","τὴν δευτέραν δεκάτην ἀπεπρατιζόμην","agrees","Link better to 14:24-26 (sale) than 14:22; foundBy citation formula."),
+  ("Jdt.11.12a","cited by","Jdt 11:13","'τὰς δεκάτας τοῦ οἴνου καὶ τοῦ ἐλαίου' — tithes of wine and oil reserved for priests. The triad is common (also 12:17; 18:4; Neh 10:38). Observation, doubt kept.","Deut.14.23","מַעְשַׂר דְּגָנְךָ תִּירֹשְׁךָ וְיִצְהָרֶךָ","Jdt.11.13","τὰς δεκάτας τοῦ οἴνου καὶ τοῦ ἐλαίου","agrees","Observation."),
+  ("Jub.13.25a","cited by","Jub 13:25-26","Jub 13:26 'the tenth of everything, of the seed and of the wine and of the oil and of the cattle and of the sheep' given to the Lord (13:25: to the priests). Tithe of the triad, but the priestly destination differs from Deut's eating before YHWH. Observation; ref to 13:26.","Deut.14.23","מַעְשַׂר דְּגָנְךָ תִּירֹשְׁךָ וְיִצְהָרֶךָ","Jub.13.26","of the seed and of the wine and of the oil","disagrees","Ref 13:25 → 13:26; observation."),
+  ("Jub.32.10a","cited by","Jub 32:10","allusion: 'to eat before the Lord from year to year, in the place where it is chosen that His name should dwell' — 14:22-23's 'שָׁנָה שָׁנָה', 'לִפְנֵי יְהוָה', 'לְשַׁכֵּן שְׁמוֹ שָׁם'. Visible in English.","Deut.14.23","בַּמָּקוֹם אֲשֶׁר־יִבְחַר לְשַׁכֵּן שְׁמוֹ שָׁם","Jub.32.10","in the place where it is chosen that His name should dwell","agrees","")],
+ []))
+J.append(R("Deut.14.24a","If the way is too long for you to carry it, because the place YHWH chooses to set his name is far, turn it into silver, bind the silver in your hand and go to the place; spend it on whatever you desire — cattle, sheep, wine, strong drink — and eat there before YHWH and rejoice, you and your household; and do not forsake the Levite in your gates, for he has no portion or inheritance with you.",
+ [("kind","law (casuistic) + command.")],
+ [("Num.18.21","cites","Num 18:20-24","Pass 1 quotes 'כִּי אֵין לוֹ חֵלֶק וְנַחֲלָה' as if in Num 18:21; that verse gives the tithe to the Levites 'לְנַחֲלָה'. The 'no inheritance' wording is Num 18:20 and 18:24 ('בְּתוֹךְ בְּנֵי יִשְׂרָאֵל לֹא יִנְחֲלוּ נַחֲלָה'). Relation real (Levite, tithe, no inheritance); anchor at 18:24.","Deut.14.27","כִּי אֵין לוֹ חֵלֶק וְנַחֲלָה עִמָּךְ","Num.18.24","כִּי אֶת־מַעְשַׂר בְּנֵי־יִשְׂרָאֵל","disagrees","Anchor 18:21 → 18:24; the tithe systems differ (Num: to Levites; Deut: eaten by the giver, Levite included).")],
+ []))
+J.append(R("Deut.14.28a","At the end of every three years bring out the whole tithe of your yield of that year and lay it up in your towns; the Levite, who has no portion with you, the sojourner, orphan and widow in your gates shall come and eat and be satisfied, so that YHWH your God may bless you in all the work of your hands.",
+ [("purposes","'לְמַעַן יְבָרֶכְךָ' confirmed."),("kind","command + promise.")],
+ [("Deut.26.12a","cited by","26:12","repetition: the third-year tithe given 'לַלֵּוִי לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה' that they may eat and be satisfied. Visible.","Deut.14.29","וְהַגֵּר וְהַיָּתוֹם וְהָאַלְמָנָה","Deut.26.12","לַלֵּוִי לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה","agrees",""),
+  ("Tob.1.6a","cited by","Tob 1:7 (Swete's 1:7 contains the verse-8 marker)","'καὶ τὴν τρίτην ἐδίδουν οἷς καθήκει' — Tobit's third tithe given to those due it. Allusion; doubt reduced (the 'third' and the giving to the needy match).","Deut.14.28","מִקְצֵה שָׁלֹשׁ שָׁנִים","Tob.1.7","καὶ τὴν τρίτην ἐδίδουν οἷς καθήκει","agrees","")],
+ []))
+write(J)

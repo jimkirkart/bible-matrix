@@ -1,0 +1,218 @@
+[
+ {
+  "unit": "S055",
+  "op": "nochange",
+  "id": "Acts.9.26a",
+  "finding": "Acts.9.28-29 (ENG): the ASV places 'preaching boldly in the name of the Lord' at the start of 9:29, whereas SBLGNT has it in 9:28.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the printed ASV, whose own verse division places 'preaching boldly in the name of the Lord' in Acts 9:29; this is a versification difference between the ASV and SBLGNT, not a typographic or digitisation slip, and it belongs to the matrix text-alignment layer (cf. the ASV realignments recorded in matrix/tooling/textfix/README.txt, item 2)."
+ },
+ {
+  "unit": "S056",
+  "op": "nochange",
+  "id": "Acts.13.16a",
+  "finding": "Acts.13.19-20 (ENG): the ASV ends 13:19 with 'for about four hundred and fifty years', which SBLGNT has in 13:20.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the printed ASV, whose own verse division places 'for about four hundred and fifty years' in Acts 13:19; this is a versification difference between the ASV and SBLGNT, not a typographic or digitisation slip, and it belongs to the matrix text-alignment layer (cf. the ASV realignments recorded in matrix/tooling/textfix/README.txt, item 2)."
+ },
+ {
+  "unit": "S057",
+  "op": "nochange",
+  "id": "Acts.13.38a",
+  "finding": "Acts.13.38-39 (ENG): the ASV moves 'from all things, from which ye could not be justified by the law of Moses' into 13:39, whereas SBLGNT has it in 13:38.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the printed ASV, whose own verse division places 'from all things, from which ye could not be justified by the law of Moses' in Acts 13:39; this is a versification difference between the ASV and SBLGNT, not a typographic or digitisation slip, and it belongs to the matrix text-alignment layer (cf. the ASV realignments recorded in matrix/tooling/textfix/README.txt, item 2)."
+ },
+ {
+  "unit": "S058",
+  "op": "nochange",
+  "id": "Acts.15.15a",
+  "finding": "Acts.15.17-18 (ENG): ASV verse boundary differs; ENG 15.17 lacks 'saith the Lord, who maketh these things', which ENG 15.18 carries.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the printed ASV, whose own verse division places 'Saith the Lord, who maketh these things' in Acts 15:18; this is a versification difference between the ASV and SBLGNT, not a typographic or digitisation slip, and it belongs to the matrix text-alignment layer (cf. the ASV realignments recorded in matrix/tooling/textfix/README.txt, item 2)."
+ },
+ {
+  "unit": "S059",
+  "op": "nochange",
+  "id": "Acts.21.4a",
+  "finding": "Acts.21.5-6 (ENG): ENG 21.5 includes 'and bade each other farewell', which ORIG places at 21.6.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the printed ASV, whose own verse division places 'and bade each other farewell' in Acts 21:5; this is a versification difference between the ASV and SBLGNT, not a typographic or digitisation slip, and it belongs to the matrix text-alignment layer (cf. the ASV realignments recorded in matrix/tooling/textfix/README.txt, item 2)."
+ },
+ {
+  "unit": "S060",
+  "op": "nochange",
+  "id": "Bel.1.23a",
+  "finding": "Bel.1.24 ENG adds 'Wilt thou also say that this is of brass? lo, he liveth…', absent from Swete's Theodotion.",
+  "status": "kept: printed edition's wording",
+  "reason": "The English line for Bel 1:24 is the KJV Apocrypha's own wording ('Wilt thou also say that this is of brass? lo, he liveth, he eateth and drinketh'), translated from a Greek text that differs from Swete's Theodotion; it is a difference of base text, not a typographic slip, and the display reproduces the printed KJV correctly."
+ },
+ {
+  "unit": "S061",
+  "op": "nochange",
+  "id": "Bel.1.10a",
+  "finding": "Bel.1.3-29 OCR slips in ORIG (ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν, οἰ, ψευδόμένος, θὑραν, ὤρθρίσεν, δι ὅν, οὺ, ΙΙαράδος, ἴδεν).",
+  "status": "outside scope, reason stated",
+  "reason": "The listed forms (ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν and others) are digitisation defects of the Greek (Swete) source text in the original-language column, not of the English display line; they belong to the original-language source-text layer, and excerpts reproduce the file as it stands."
+ },
+ {
+  "unit": "S062",
+  "op": "nochange",
+  "id": "Dan.6.1a",
+  "finding": "metaCandidate asserts as fact that no extra-biblical 'Darius the Mede' is attested.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the entry's metaCandidate field (an unverified assertion about extra-biblical attestation of Darius the Mede), not the English display text; it belongs to the matrix thread, which may mark the statement unverified."
+ },
+ {
+  "unit": "S063",
+  "op": "nochange",
+  "id": "Dan.3.15",
+  "finding": "The English reads 'which I have made,well' without a space.",
+  "status": "kept: printed edition's wording",
+  "reason": "The matrix display line for Dan 3:15 reads 'which I have made, well;' with the space, as does the JPS source (matrix/src/jps.tsv, DAN 3:15); the slip alleged in the finding is not present in the data, and the line stands as the printed edition reads."
+ },
+ {
+  "unit": "S064",
+  "op": "settext",
+  "book": "Dan",
+  "key": "7.26",
+  "english": "But the judgment shall sit, and his dominion shall be taken away, to be consumed and to be destroyed unto the end. [wording corrected; the digital source text reads \"But the judgment shall sit, and his dominions shall be taken away, to be consumed and to be destroy unto the end.\"]",
+  "reason": "'to be destroy' is a broken participle that the printed JPS 1917 cannot have read (parallel 'to be consumed'); 'dominions' is corrected to 'dominion' because the Aramaic שָׁלְטָנֵהּ is singular and the JPS 1917 reading is 'his dominion'."
+ },
+ {
+  "unit": "S065",
+  "op": "nochange",
+  "id": "Dan.12.8",
+  "finding": "The English gives 'O my Lord' (capitalised) for אֲדֹנִי addressed to the man in linen.",
+  "status": "left uncertain, reason stated",
+  "reason": "The JPS source (matrix/src/jps.tsv, DAN 12:8) reads 'O my Lord'; the same edition writes 'O my lord' and 'my lord' in lower case when Daniel addresses the angelic figure at Dan 10:16, 10:17 and 10:19, which suggests a digitisation slip, but capitalisation of 'Lord' can reflect the translators' interpretation and is not an evident typographic slip. A view of the printed JPS 1917 page for Dan 12:8 would settle the matter."
+ },
+ {
+  "unit": "S066",
+  "op": "nochange",
+  "id": "Dan.11.40a",
+  "finding": "metaCandidate states as fact, from memory, that the campaign is unattested.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the entry's metaCandidate field (an unverified assertion that the campaign is unattested), not the English display text; it belongs to the matrix thread, which may mark the statement unverified."
+ },
+ {
+  "unit": "S067",
+  "op": "settext",
+  "book": "Deut",
+  "key": "4.35",
+  "english": "Unto thee it was shown, that thou mightest know that the LORD, He is God; there is none else beside Him. [wording corrected; the digital source text reads \"Unto thee it was shown, that thou mightiest know that the LORD, He is God; there is none else beside Him.\"]",
+  "reason": "'mightiest' is not a verb form; the printed JPS 1917 reads 'that thou mightest know' (Hebrew לָדַעַת), so the digital line carries a typographic slip."
+ },
+ {
+  "unit": "S068",
+  "op": "settext",
+  "book": "Deut",
+  "key": "5.15",
+  "english": "And thou shalt remember that thou wast a servant in the land of Egypt, and the LORD thy God brought thee out thence by a mighty hand and by an outstretched arm; therefore the LORD thy God commanded thee to keep the sabbath day. [wording corrected; the digital source text reads \"And thou shalt remember that thou was a servant in the land of Egypt, and the LORD thy God brought thee out thence by a mighty hand and by an outstretched arm; therefore the LORD thy God commanded thee to keep the sabbath day.\"]",
+  "reason": "'thou was' is ungrammatical in the archaic second person singular used throughout the edition; the printed JPS 1917 reads 'thou wast a servant' (Hebrew הָיִיתָ)."
+ },
+ {
+  "unit": "S069",
+  "op": "settext",
+  "book": "Deut",
+  "key": "6.11",
+  "english": "and houses full of all good things, which thou didst not fill, and cisterns hewn out, which thou didst not hew, vineyards and olive-trees, which thou didst not plant, and thou shalt eat and be satisfied — [wording corrected; the digital source text reads \"and houses full of all good things, which thou didst not fill, and cisterns hewn out, which thou the didst not hew, vineyards and olive-trees, which thou didst not plant, and thou shalt eat and be satisfied —\"]",
+  "reason": "The stray article in 'which thou the didst not hew' breaks the clause, which parallels 'which thou didst not fill' and 'which thou didst not plant'; the printed edition cannot have read so."
+ },
+ {
+  "unit": "S070",
+  "op": "settext",
+  "book": "Deut",
+  "key": "12.9",
+  "english": "for ye are not as yet come to the rest and to the inheritance, which the LORD thy God giveth thee. [wording corrected; the digital source text reads \"for ye are not as yet come to the rest and to the inheritance, which the LORD your God giveth thee.\"]",
+  "reason": "The Hebrew אֱלֹהֶיךָ and the following 'giveth thee' are singular; the mixed 'your God giveth thee' occurs nowhere else in the JPS source, whereas 'the LORD thy God giveth thee' is the edition's constant rendering, so the digital line carries a slip for the printed 'thy God'."
+ },
+ {
+  "unit": "S071",
+  "op": "settext",
+  "book": "Deut",
+  "key": "16.4",
+  "english": "And there shall be no leaven seen with thee in all thy borders seven days; neither shall any of the flesh, which thou sacrificest the first day at even, remain all night until the morning. [wording corrected; the digital source text reads \"And there shall be no leaven seen with thee in all they borders seven days; neither shall any of the flesh, which thou sacrificest the first day at even, remain all night until the morning.\"]",
+  "reason": "'they borders' is a typographic slip for 'thy borders' (Hebrew בְּכָל־גְּבֻלְךָ); the printed edition cannot have read so."
+ },
+ {
+  "unit": "S072",
+  "op": "settext",
+  "book": "Deut",
+  "key": "16.11",
+  "english": "And thou shalt rejoice before the LORD thy God, thou, and thy son, and thy daughter, and thy man-servant, and thy maid-servant, and the Levite that is within thy gates, and the stranger, and the fatherless, and the widow, that are in the midst of thee, in the place which the LORD thy God shall choose to cause His name to dwell there. [wording corrected; the digital source text reads \"And thou shalt rejoice before the LORD thy God, thou, and thy son, and thy daughter, and thy man-servant, and thy maid-servant, and the Levite that is within they gates, and the stranger, and the fatherless, and the widow, that are in the midst of thee, in the place which the LORD thy God shall choose to cause His name to dwell there.\"]",
+  "reason": "'they gates' is a typographic slip for 'thy gates' (Hebrew בִּשְׁעָרֶיךָ); the printed edition cannot have read so."
+ },
+ {
+  "unit": "S073",
+  "op": "settext",
+  "book": "Deut",
+  "key": "17.9",
+  "english": "And thou shalt come unto the priests the Levites, and unto the judge that shall be in those days; and thou shalt inquire; and they shall declare unto thee the sentence of judgment. [wording corrected; the digital source text reads \"And thou shall come unto the priests the Levites, and unto the judge that shall be in those days; and thou shalt inquire; and they shall declare unto thee the sentence of judgment.\"]",
+  "reason": "'thou shall' is ungrammatical in the edition's archaic second person singular (the same verse has 'thou shalt inquire'); the printed JPS 1917 reads 'thou shalt come'."
+ },
+ {
+  "unit": "S074",
+  "op": "settext",
+  "book": "Deut",
+  "key": "19.2",
+  "english": "thou shalt separate three cities for thee in the midst of thy land, which the LORD thy God giveth thee to possess it. [wording corrected; the digital source text reads \"thou shalt separate three cities for thee in the midst of thy land, which the LORD thy GOD giveth thee to possess it.\"]",
+  "reason": "JPS 1917 prints 'GOD' in capitals only for the Tetragrammaton after 'Lord'; here the Hebrew is אֱלֹהֶיךָ, which the edition renders 'thy God', so the capitals are a digitisation slip."
+ },
+ {
+  "unit": "S075",
+  "op": "settext",
+  "book": "Deut",
+  "key": "19.15",
+  "english": "One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established. [wording corrected; the digital source text reads \"One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be establishment\"]",
+  "reason": "'be establishment' is a broken word for 'be established' (Hebrew יָקוּם), and the verse lacks its closing full stop; the printed JPS 1917 reads 'shall a matter be established.'"
+ },
+ {
+  "unit": "S076",
+  "op": "settext",
+  "book": "Deut",
+  "key": "28.33",
+  "english": "The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway: [wording corrected; the digital source text reads \"The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed away:\"]",
+  "reason": "The Hebrew כָּל־הַיָּמִים ('all the days') requires 'alway', which the printed JPS 1917 reads (as does the KJV); 'away' is a dropped-letter digitisation slip."
+ },
+ {
+  "unit": "S077",
+  "op": "settext",
+  "book": "Deut",
+  "key": "28.68",
+  "english": "And the LORD shall bring thee back into Egypt in ships, by the way whereof I said unto thee: 'Thou shalt see it no more again'; and there ye shall sell yourselves unto your enemies for bondmen and for bondwomen, and no man shall buy you. [wording corrected; the digital source text reads \"And the LORD shall bring thee back into Egypt in ships, by the way whereof I said unto thee: 'Thou shalt see it no more again'; and there ye shall sell yourselves unto your enemies for bondmen and for bondwoman, and no man shall buy you.\"]",
+  "reason": "The Hebrew וְלִשְׁפָחוֹת is plural and parallels 'bondmen'; the printed JPS 1917 reads 'bondwomen', so 'bondwoman' is a typographic slip."
+ },
+ {
+  "unit": "S078",
+  "op": "settext",
+  "book": "Eccl",
+  "key": "1.1",
+  "english": "THE WORDS OF Koheleth, the son of David, king in Jerusalem. [wording corrected; the digital source text reads \"THE WORDS OF the Koheleth, the son of David, king in Jerusalem.\"]",
+  "reason": "The Hebrew דִּבְרֵי קֹהֶלֶת has no article and the edition writes 'saith Koheleth' without one at 1:2; 'the Koheleth' is a digitisation slip (of the kind produced by article restoration in the source tooling), and the printed JPS 1917 reads 'of Koheleth'."
+ },
+ {
+  "unit": "S079",
+  "op": "nochange",
+  "id": "Eccl.11.8",
+  "finding": "The English has a lower-case sentence start 'all that cometh is vanity'.",
+  "status": "kept: printed edition's wording",
+  "reason": "The matrix display line for Eccl 11:8 reads 'All that cometh is vanity.' with a capital, as does the JPS source (matrix/src/jps.tsv, ECC 11:8); the slip alleged in the finding is not present in the data, and the line stands as the printed edition reads."
+ },
+ {
+  "unit": "S080",
+  "op": "nochange",
+  "id": "EpJer.1.3a",
+  "finding": "EpJer.1.4-1.5, 1.25-1.26, 1.46-1.47, 1.53-1.54, 1.55-1.56 (ENG): clauses of one Greek verse are shown with the neighbouring English line.",
+  "status": "outside scope, reason stated",
+  "reason": "The English column reproduces the KJV Apocrypha (Baruch 6), whose own verse division places these clauses at the neighbouring verse; the wording is printed text, not a typographic slip, and the clause placement belongs to the matrix text-alignment layer."
+ },
+ {
+  "unit": "S081",
+  "op": "nochange",
+  "id": "EpJer.1.33a",
+  "finding": "Pervasive OCR defects in the Swete text (e.g. 'ἁχόησομένους' 1.0, 'Μνθρωπον τυφλὸυ' 1.36, 'ζώστε' 1.58, 'χ ό τε' 1.62, 'φελῆσαι' 1.67).",
+  "status": "outside scope, reason stated",
+  "reason": "The listed forms are digitisation defects of the Greek (Swete) source text in the original-language column, not of the English display line; they belong to the original-language source-text layer, and excerpts reproduce the file as it stands."
+ }
+]

@@ -1,0 +1,4732 @@
+[
+{
+"id": "Exod.24.15a",
+"ref": "Exod.24.15",
+"end": "Exod.24.17",
+"heb": "וַיְכַס הֶעָנָן אֶת־הָהָר וַיִּשְׁכֹּן כְּבוֹד־יְהוָה עַל־הַר סִינַי … וּמַרְאֵה כְּבוֹד יְהוָה כְּאֵשׁ אֹכֶלֶת בְּרֹאשׁ הָהָר לְעֵינֵי בְּנֵי יִשְׂרָאֵל",
+"gloss": "And the cloud covered the mountain, and the glory of YHWH dwelt on Mount Sinai … and the appearance of the glory of YHWH was like a devouring fire on the top of the mountain in the eyes of the sons of Israel",
+"claim": "The narrator states that the cloud covered the mountain, the glory of YHWH dwelt on Mount Sinai and the cloud covered it six days, YHWH called Moses on the seventh day from the cloud, and the glory looked to Israel like consuming fire on the summit.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Exod.40.34",
+"type": "callback",
+"note": "וַיְכַס הֶעָנָן … וּכְבוֹד יְהוָה מָלֵא אֶת־הַמִּשְׁכָּן",
+"to": [
+"Exod.40.34a"
+]
+},
+{
+"ref": "Deut.4.24",
+"type": "repetition",
+"note": "אֵשׁ אֹכְלָה",
+"to": [
+"Deut.4.23a"
+]
+}
+],
+"flag": {
+"reason": "The subject of 'וַיְכַסֵּהוּ' (it/him) and of 'וַיִּקְרָא' in 24:16 is not named."
+},
+"keyTerms": [
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "שָׁכַן",
+"gloss": "dwell"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Exod.24.18a",
+"ref": "Exod.24.18",
+"end": "Exod.24.18",
+"heb": "וַיָּבֹא מֹשֶׁה בְּתוֹךְ הֶעָנָן … וַיְהִי מֹשֶׁה בָּהָר אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה",
+"gloss": "And Moses entered into the midst of the cloud … and Moses was on the mountain forty days and forty nights",
+"claim": "The narrator states that Moses entered the cloud, went up the mountain and remained there forty days and forty nights.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.9.9",
+"type": "repetition",
+"note": "וָאֵשֵׁב בָּהָר אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה",
+"to": [
+"Deut.9.9a"
+]
+},
+{
+"ref": "Exod.34.28",
+"type": "repetition",
+"note": "אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה",
+"to": [
+"Exod.34.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "אַרְבָּעִים",
+"gloss": "forty"
+}
+]
+},
+{
+"id": "Exod.25.1a",
+"ref": "Exod.25.1",
+"end": "Exod.25.7",
+"heb": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְיִקְחוּ־לִי תְּרוּמָה מֵאֵת כָּל־אִישׁ אֲשֶׁר יִדְּבֶנּוּ לִבּוֹ … זָהָב וָכֶסֶף וּנְחֹשֶׁת",
+"gloss": "Speak to the sons of Israel that they take for me a contribution; from every man whose heart moves him you shall take my contribution … gold and silver and bronze",
+"claim": "YHWH tells Moses to collect a contribution for Him from everyone whose heart is willing, listing gold, silver, bronze, blue, purple and scarlet yarn, fine linen, goat hair, ram skins dyed red, taḥash skins, acacia wood, lamp oil, spices, and onyx and setting stones for the ephod and breastpiece.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "enumeration of items joined by we- without verbal chain"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.35.5",
+"type": "repetition",
+"note": "נְדִיב לִבּוֹ … זָהָב וָכֶסֶף וּנְחֹשֶׁת (execution list)",
+"to": [
+"Exod.35.4a"
+]
+}
+],
+"metaCandidate": "Murex-derived blue/purple dyes in Levantine dye production; acacia (shittim) native to Sinai/Arabah",
+"flag": {
+"reason": "'תְּחָשִׁים' is a rare word of uncertain meaning (an animal or a type of leather/colour)."
+},
+"keyTerms": [
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+},
+{
+"lemma": "נָדַב",
+"gloss": "be willing"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.25.8a",
+"ref": "Exod.25.8",
+"end": "Exod.25.9",
+"heb": "וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם כְּכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתְךָ אֵת תַּבְנִית הַמִּשְׁכָּן",
+"gloss": "And they shall make for me a sanctuary, and I will dwell in their midst; according to all that I am showing you, the pattern of the dwelling and the pattern of all its vessels, so you shall make it",
+"claim": "YHWH commands that Israel make Him a sanctuary so that He may dwell among them, built exactly according to the pattern of the tabernacle and its vessels that He shows Moses.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"god_purposes",
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine command with purpose",
+"criterion": "weqatal command followed by first-person weqatal"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְשָׁכַנְתִּי בְּתוֹכָם",
+"gloss": "and I will dwell in their midst",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.29.45",
+"type": "repetition",
+"note": "וְשָׁכַנְתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Exod.29.43a"
+]
+},
+{
+"ref": "Exod.25.40",
+"type": "repetition",
+"note": "תַּבְנִית … מָרְאֶה",
+"to": [
+"Exod.25.40a"
+]
+},
+{
+"ref": "Exod.39.42",
+"type": "fulfillment",
+"note": "כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ",
+"to": [
+"Exod.39.42a"
+]
+}
+],
+"metaCandidate": "Divinely revealed temple plans in ANE royal inscriptions (Gudea Cylinder A)",
+"keyTerms": [
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "שָׁכַן",
+"gloss": "dwell"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "תַּבְנִית",
+"gloss": "pattern"
+}
+]
+},
+{
+"id": "Exod.25.10a",
+"ref": "Exod.25.10",
+"end": "Exod.25.16",
+"heb": "וְעָשׂוּ אֲרוֹן עֲצֵי שִׁטִּים אַמָּתַיִם וָחֵצִי אָרְכּוֹ … וְנָתַתָּ אֶל־הָאָרֹן אֵת הָעֵדֻת אֲשֶׁר אֶתֵּן אֵלֶיךָ",
+"gloss": "And they shall make an ark of acacia wood, two and a half cubits its length … and you shall put into the ark the testimony which I will give to you",
+"claim": "YHWH prescribes an ark of acacia wood 2.5 x 1.5 x 1.5 cubits, overlaid with pure gold inside and out with a gold moulding, four cast gold rings and gold-overlaid poles that are never to be removed, into which Moses is to put the testimony YHWH will give.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.37.1",
+"type": "fulfillment",
+"note": "וַיַּעַשׂ בְּצַלְאֵל אֶת־הָאָרֹן עֲצֵי שִׁטִּים אַמָּתַיִם וָחֵצִי אָרְכּוֹ",
+"to": [
+"Exod.37.1a"
+]
+},
+{
+"ref": "Exod.40.20",
+"type": "fulfillment",
+"note": "וַיִּתֵּן אֶת־הָעֵדֻת אֶל־הָאָרֹן",
+"to": [
+"Exod.40.20a"
+]
+},
+{
+"ref": "Exod.31.18",
+"type": "callback",
+"note": "לֻחֹת הָעֵדֻת",
+"to": [
+"Exod.31.18a"
+]
+}
+],
+"metaCandidate": "Egyptian portable chests and shrines carried on poles (Tutankhamun's Anubis shrine; barque shrines)",
+"meta": [
+{
+"key": "tutankhamun",
+"relation": "corroborates",
+"note": "The Anubis shrine (Carter 261) and other chests from Tutankhamun's tomb are gilded wooden boxes carried on poles, corroborating the form of a portable gilded chest with carrying poles in 14th-century Egypt; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tomb of Tutankhamun (trumpets, Anubis shrine, carrying-pole furniture)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "שִׁטִּים",
+"gloss": "acacia"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+}
+]
+},
+{
+"id": "Exod.25.17a",
+"ref": "Exod.25.17",
+"end": "Exod.25.20",
+"heb": "וְעָשִׂיתָ כַפֹּרֶת זָהָב טָהוֹר … וְעָשִׂיתָ שְׁנַיִם כְּרֻבִים זָהָב מִקְשָׁה … פֹּרְשֵׂי כְנָפַיִם לְמַעְלָה סֹכְכִים בְּכַנְפֵיהֶם עַל־הַכַּפֹּרֶת",
+"gloss": "And you shall make a cover of pure gold … and you shall make two cherubim of gold, of hammered work … spreading wings upward, screening the cover with their wings",
+"claim": "YHWH prescribes a pure-gold kapporet 2.5 x 1.5 cubits with two hammered gold cherubim of one piece with it at its ends, wings spread upward over it and faces toward each other and the kapporet.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.37.6",
+"type": "fulfillment",
+"note": "near-verbatim construction report",
+"to": [
+"Exod.37.6a"
+]
+},
+{
+"ref": "Gen.3.24",
+"type": "callback",
+"note": "הַכְּרֻבִים",
+"to": [
+"Gen.3.23a"
+]
+}
+],
+"metaCandidate": "Winged guardian figures and cherub thrones in Levantine/Phoenician iconography (Megiddo ivories, Ahiram sarcophagus)",
+"flag": {
+"reason": "'כַפֹּרֶת' is a technical term of uncertain etymology (cover / place of atonement)."
+},
+"meta": [
+{
+"key": "megiddo_ivories_ahiram",
+"relation": "corroborates",
+"note": "The Megiddo ivories and the Ahiram sarcophagus depict thrones flanked by winged sphinxes, corroborating winged composite figures associated with a divine or royal seat. In those depictions the creatures form the sides of the throne rather than facing each other over a cover.",
+"basis": "inference",
+"uncertain": false,
+"name": "Megiddo ivories and Ahiram sarcophagus (cherub-throne iconography)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כַּפֹּרֶת",
+"gloss": "mercy seat"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.25.21a",
+"ref": "Exod.25.21",
+"end": "Exod.25.22",
+"heb": "וְנוֹעַדְתִּי לְךָ שָׁם וְדִבַּרְתִּי אִתְּךָ מֵעַל הַכַּפֹּרֶת מִבֵּין שְׁנֵי הַכְּרֻבִים … אֵת כָּל־אֲשֶׁר אֲצַוֶּה אוֹתְךָ אֶל־בְּנֵי יִשְׂרָאֵל",
+"gloss": "And I will meet with you there, and I will speak with you from above the cover, from between the two cherubim … all that I will command you for the sons of Israel",
+"claim": "YHWH prescribes placing the kapporet on the ark with the testimony inside and declares that He will meet Moses there and speak with him from above the kapporet between the cherubim all that He commands for Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "divine promise",
+"criterion": "first-person divine weqatal/yiqtol statements of future action"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְנוֹעַדְתִּי לְךָ שָׁם וְדִבַּרְתִּי אִתְּךָ",
+"gloss": "and I will meet you there and speak with you",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.7.89",
+"type": "fulfillment",
+"note": "וַיִּשְׁמַע אֶת־הַקּוֹל מִדַּבֵּר אֵלָיו מֵעַל הַכַּפֹּרֶת … מִבֵּין שְׁנֵי הַכְּרֻבִים",
+"to": [
+"Num.7.89a"
+]
+},
+{
+"ref": "Exod.29.42",
+"type": "formula",
+"note": "אֲשֶׁר אִוָּעֵד לָכֶם שָׁמָּה",
+"to": [
+"Exod.29.38a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כַּפֹּרֶת",
+"gloss": "mercy seat"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "יָעַד",
+"gloss": "meet"
+}
+]
+},
+{
+"id": "Exod.25.23a",
+"ref": "Exod.25.23",
+"end": "Exod.25.30",
+"heb": "וְעָשִׂיתָ שֻׁלְחָן עֲצֵי שִׁטִּים … וְנָתַתָּ עַל־הַשֻּׁלְחָן לֶחֶם פָּנִים לְפָנַי תָּמִיד",
+"gloss": "And you shall make a table of acacia wood … and you shall put on the table bread of the presence before me continually",
+"claim": "YHWH prescribes an acacia table 2 x 1 x 1.5 cubits overlaid with gold, with rim, moulding, rings and poles, gold dishes, ladles, jars and bowls for libations, and bread of the presence set before Him continually.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.37.10",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.37.10a"
+]
+},
+{
+"ref": "Lev.24.8",
+"type": "repetition",
+"note": "לִפְנֵי יְהוָה תָּמִיד (bread arranged continually)",
+"to": [
+"Lev.24.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֻׁלְחָן",
+"gloss": "table"
+},
+{
+"lemma": "לֶחֶם פָּנִים",
+"gloss": "bread of the presence"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.25.31a",
+"ref": "Exod.25.31",
+"end": "Exod.25.39",
+"heb": "וְעָשִׂיתָ מְנֹרַת זָהָב טָהוֹר מִקְשָׁה … וְשִׁשָּׁה קָנִים יֹצְאִים מִצִּדֶּיהָ … כִּכָּר זָהָב טָהוֹר יַעֲשֶׂה אֹתָהּ",
+"gloss": "And you shall make a lampstand of pure gold, of hammered work … and six branches going out from its sides … of a talent of pure gold shall it be made",
+"claim": "YHWH prescribes a lampstand of hammered pure gold with six branches, almond-shaped cups, knobs and blossoms, seven lamps lighting its front, gold tongs and trays, all from one talent of pure gold.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.37.17",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.37.17a"
+]
+}
+],
+"metaCandidate": "Branched lampstands in ANE and Levantine archaeology; talent weight standards",
+"flag": {
+"reason": "25:39 'יַעֲשֶׂה' (he/one shall make) shifts to third person within second-person instructions."
+},
+"keyTerms": [
+{
+"lemma": "מְנוֹרָה",
+"gloss": "lampstand"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "שָׁקֵד",
+"gloss": "almond"
+}
+]
+},
+{
+"id": "Exod.25.40a",
+"ref": "Exod.25.40",
+"end": "Exod.25.40",
+"heb": "וּרְאֵה וַעֲשֵׂה בְּתַבְנִיתָם אֲשֶׁר־אַתָּה מָרְאֶה בָּהָר",
+"gloss": "And see and make according to their pattern which you are being shown on the mountain",
+"claim": "YHWH tells Moses to see and make these things according to the pattern shown him on the mountain.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "imperative command",
+"criterion": "paired imperatives reʾeh waʿaśeh with relative clause"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.25.9",
+"type": "repetition",
+"note": "תַּבְנִית … מַרְאֶה",
+"to": [
+"Exod.25.8a"
+]
+},
+{
+"ref": "Exod.26.30",
+"type": "repetition",
+"note": "אֲשֶׁר הָרְאֵיתָ בָּהָר",
+"to": [
+"Exod.26.26a"
+]
+},
+{
+"ref": "Exod.27.8",
+"type": "repetition",
+"note": "כַּאֲשֶׁר הֶרְאָה אֹתְךָ בָּהָר",
+"to": [
+"Exod.27.1a"
+]
+},
+{
+"ref": "Num.8.4",
+"type": "fulfillment",
+"note": "כַּמַּרְאֶה אֲשֶׁר הֶרְאָה יְהוָה אֶת־מֹשֶׁה כֵּן עָשָׂה אֶת־הַמְּנֹרָה",
+"to": [
+"Num.8.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תַּבְנִית",
+"gloss": "pattern"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+}
+]
+},
+{
+"id": "Exod.26.1a",
+"ref": "Exod.26.1",
+"end": "Exod.26.6",
+"heb": "וְאֶת־הַמִּשְׁכָּן תַּעֲשֶׂה עֶשֶׂר יְרִיעֹת שֵׁשׁ מָשְׁזָר … כְּרֻבִים מַעֲשֵׂה חֹשֵׁב … וְהָיָה הַמִּשְׁכָּן אֶחָד",
+"gloss": "And the dwelling you shall make of ten curtains of twisted fine linen … cherubim, work of a designer … and the dwelling shall be one",
+"claim": "YHWH prescribes ten curtains of twisted linen and coloured yarn with cherubim, each 28 x 4 cubits, joined in two sets of five by fifty blue loops and fifty gold clasps, so that the tabernacle is one whole.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.36.8",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.36.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "יְרִיעָה",
+"gloss": "curtain"
+},
+{
+"lemma": "שֵׁשׁ",
+"gloss": "fine linen"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+}
+]
+},
+{
+"id": "Exod.26.7a",
+"ref": "Exod.26.7",
+"end": "Exod.26.14",
+"heb": "וְעָשִׂיתָ יְרִיעֹת עִזִּים לְאֹהֶל עַל־הַמִּשְׁכָּן עַשְׁתֵּי־עֶשְׂרֵה יְרִיעֹת … וְעָשִׂיתָ מִכְסֶה לָאֹהֶל עֹרֹת אֵילִם מְאָדָּמִים",
+"gloss": "And you shall make curtains of goats' hair for a tent over the dwelling, eleven curtains … and you shall make a covering for the tent of rams' skins dyed red",
+"claim": "YHWH prescribes eleven goat-hair curtains of 30 x 4 cubits as a tent over the tabernacle, joined by bronze clasps, with the surplus hanging over the back and sides, and coverings of red-dyed ram skins and taḥash skins above.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.36.14",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.36.14a"
+]
+}
+],
+"metaCandidate": "Goat-hair tent construction; Egyptian royal/military tents (Ramesses II Qadesh reliefs)",
+"meta": [
+{
+"key": "kadesh_reliefs_ramesses",
+"relation": "silent",
+"note": "The Qadesh reliefs depict Ramesses II's tent within a rectangular camp, which Homan (2002) compares with the tabernacle, but they do not show materials or curtains. The witness neither attests nor conflicts with the goat-hair covering.",
+"basis": "inference",
+"uncertain": true,
+"name": "Kadesh (Qadesh) battle reliefs and inscriptions of Ramesses II",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יְרִיעָה",
+"gloss": "curtain"
+},
+{
+"lemma": "עֵז",
+"gloss": "goat"
+},
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+}
+]
+},
+{
+"id": "Exod.26.15a",
+"ref": "Exod.26.15",
+"end": "Exod.26.25",
+"heb": "וְעָשִׂיתָ אֶת־הַקְּרָשִׁים לַמִּשְׁכָּן עֲצֵי שִׁטִּים עֹמְדִים … וְאַרְבָּעִים אַדְנֵי־כֶסֶף",
+"gloss": "And you shall make the frames for the dwelling of acacia wood, standing … and forty bases of silver",
+"claim": "YHWH prescribes upright acacia frames of 10 x 1.5 cubits with two tenons each: twenty on the south, twenty on the north, six on the west and two corner frames, each on two silver bases (forty, forty and sixteen).",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.36.20",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.36.20a"
+]
+}
+],
+"flag": {
+"reason": "'קְרָשִׁים' (boards or open frames) and the corner arrangement in 26:23-24 ('תֹאֲמִים … תַמִּים') are technically obscure."
+},
+"keyTerms": [
+{
+"lemma": "קֶרֶשׁ",
+"gloss": "frame"
+},
+{
+"lemma": "אֶדֶן",
+"gloss": "base"
+},
+{
+"lemma": "שִׁטִּים",
+"gloss": "acacia"
+}
+]
+},
+{
+"id": "Exod.26.26a",
+"ref": "Exod.26.26",
+"end": "Exod.26.30",
+"heb": "וְעָשִׂיתָ בְרִיחִם עֲצֵי שִׁטִּים … וַהֲקֵמֹתָ אֶת־הַמִּשְׁכָּן כְּמִשְׁפָּטוֹ אֲשֶׁר הָרְאֵיתָ בָּהָר",
+"gloss": "And you shall make bars of acacia wood … and you shall erect the dwelling according to its ordinance which you were shown on the mountain",
+"claim": "YHWH prescribes five bars per side with a middle bar running end to end, frames and bars overlaid with gold with gold rings, and commands Moses to erect the tabernacle according to the plan shown him on the mountain.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.25.40",
+"type": "repetition",
+"note": "הָרְאֵיתָ בָּהָר",
+"to": [
+"Exod.25.40a"
+]
+},
+{
+"ref": "Exod.40.18",
+"type": "fulfillment",
+"note": "וַיָּקֶם מֹשֶׁה אֶת־הַמִּשְׁכָּן",
+"to": [
+"Exod.40.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִיחַ",
+"gloss": "bar"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "prescribed manner"
+}
+]
+},
+{
+"id": "Exod.26.31a",
+"ref": "Exod.26.31",
+"end": "Exod.26.35",
+"heb": "וְעָשִׂיתָ פָרֹכֶת … וְהֵבֵאתָ שָׁמָּה מִבֵּית לַפָּרֹכֶת אֵת אֲרוֹן הָעֵדוּת וְהִבְדִּילָה הַפָּרֹכֶת לָכֶם בֵּין הַקֹּדֶשׁ וּבֵין קֹדֶשׁ הַקֳּדָשִׁים",
+"gloss": "And you shall make a veil … and you shall bring there inside the veil the ark of the testimony, and the veil shall divide for you between the holy and the holy of holies",
+"claim": "YHWH prescribes a woven veil with cherubim hung on four gold-overlaid acacia pillars on silver bases beneath the clasps, with the ark of the testimony behind it; the veil separates the holy place from the holy of holies, where the kapporet is placed; the table goes on the north and the lampstand on the south outside the veil.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"priority": {
+"heb": "קֹדֶשׁ הַקֳּדָשִׁים",
+"note": "The text ranks the inner space as 'holy of holies' (superlative construct) over 'the holy'.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.36.35",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.36.35a"
+]
+},
+{
+"ref": "Exod.40.21",
+"type": "fulfillment",
+"note": "וַיָּבֵא אֶת־הָאָרֹן אֶל־הַמִּשְׁכָּן וַיָּשֶׂם אֵת פָּרֹכֶת הַמָּסָךְ",
+"to": [
+"Exod.40.20a"
+]
+}
+],
+"divergence": "SP places 30:1-10 (incense altar) after 26:35 (unverified).",
+"keyTerms": [
+{
+"lemma": "פָּרֹכֶת",
+"gloss": "veil"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "קֹדֶשׁ הַקֳּדָשִׁים",
+"gloss": "most holy place"
+}
+]
+},
+{
+"id": "Exod.26.36a",
+"ref": "Exod.26.36",
+"end": "Exod.26.37",
+"heb": "וְעָשִׂיתָ מָסָךְ לְפֶתַח הָאֹהֶל … וְיָצַקְתָּ לָהֶם חֲמִשָּׁה אַדְנֵי נְחֹשֶׁת",
+"gloss": "And you shall make a screen for the entrance of the tent … and you shall cast for them five bases of bronze",
+"claim": "YHWH prescribes an embroidered screen for the tent entrance hung on five gold-overlaid acacia pillars with gold hooks and five cast bronze bases.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.36.37",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.36.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָסָךְ",
+"gloss": "screen"
+},
+{
+"lemma": "פֶּתַח",
+"gloss": "entrance"
+},
+{
+"lemma": "אֶדֶן",
+"gloss": "base"
+},
+{
+"lemma": "נְחֹשֶׁת",
+"gloss": "bronze"
+}
+]
+},
+{
+"id": "Exod.27.1a",
+"ref": "Exod.27.1",
+"end": "Exod.27.8",
+"heb": "וְעָשִׂיתָ אֶת־הַמִּזְבֵּחַ עֲצֵי שִׁטִּים חָמֵשׁ אַמּוֹת אֹרֶךְ … וְעָשִׂיתָ קַרְנֹתָיו … נְבוּב לֻחֹת תַּעֲשֶׂה אֹתוֹ כַּאֲשֶׁר הֶרְאָה אֹתְךָ בָּהָר",
+"gloss": "And you shall make the altar of acacia wood, five cubits long … and you shall make its horns … hollow, of boards, you shall make it, as he showed you on the mountain",
+"claim": "YHWH prescribes a square bronze-overlaid acacia altar of 5 x 5 x 3 cubits with horns of one piece, bronze utensils, a bronze grating with rings, and bronze-overlaid poles, made hollow of boards as shown on the mountain.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.38.1",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.38.1a"
+]
+},
+{
+"ref": "Exod.25.40",
+"type": "repetition",
+"note": "הֶרְאָה … בָּהָר",
+"to": [
+"Exod.25.40a"
+]
+}
+],
+"metaCandidate": "Horned altars in Iron Age Israel (Tel Beersheba, Tel Dan, Megiddo)",
+"flag": {
+"reason": "27:8 'כַּאֲשֶׁר הֶרְאָה' uses third person ('he showed') within YHWH's first-person speech; 'כַּרְכֹּב' (27:5) is a rare term."
+},
+"meta": [
+{
+"key": "tel_beersheba",
+"relation": "corroborates",
+"note": "The reconstructed Beersheba altar is a square horned altar about three cubits high, corroborating a square horned altar of similar height. It is of stone rather than bronze-overlaid wood and is smaller than five cubits square.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "קֶרֶן",
+"gloss": "horn"
+},
+{
+"lemma": "נְחֹשֶׁת",
+"gloss": "bronze"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.27.1a -> Exod.25.40: הֶרְאָה"
+]
+},
+{
+"id": "Exod.27.9a",
+"ref": "Exod.27.9",
+"end": "Exod.27.19",
+"heb": "וְעָשִׂיתָ אֵת חֲצַר הַמִּשְׁכָּן … אֹרֶךְ הֶחָצֵר מֵאָה בָאַמָּה וְרֹחַב חֲמִשִּׁים בַּחֲמִשִּׁים וְקֹמָה חָמֵשׁ אַמּוֹת",
+"gloss": "And you shall make the court of the dwelling … the length of the court a hundred cubits and the breadth fifty by fifty and the height five cubits",
+"claim": "YHWH prescribes a linen-hung court of 100 x 50 cubits and 5 cubits high: twenty pillars each on south and north, ten on the west, an east side with two 15-cubit hangings on three pillars each and a 20-cubit embroidered gate-screen on four pillars, silver hooks and bands, bronze bases, and all tent pegs and utensils of bronze.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and cubit measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.38.9",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.38.9a"
+]
+}
+],
+"metaCandidate": "Rectangular sacred enclosures; Egyptian military camp layout (Ramesses II at Qadesh)",
+"flag": {
+"reason": "Ketiv 'ועמדו' / qere 'וְעַמֻּדָיו' (27:11)."
+},
+"meta": [
+{
+"key": "kadesh_reliefs_ramesses",
+"relation": "corroborates",
+"note": "The Qadesh reliefs show Ramesses II's camp as a rectangular enclosure in a ratio of about 2:1 with the royal tent placed within it, comparable to the 100x50-cubit court (Homan 2002). The comparison is inferential and debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Kadesh (Qadesh) battle reliefs and inscriptions of Ramesses II",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָצֵר",
+"gloss": "court"
+},
+{
+"lemma": "קֶלַע",
+"gloss": "hanging"
+},
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+}
+]
+},
+{
+"id": "Exod.27.20a",
+"ref": "Exod.27.20",
+"end": "Exod.27.21",
+"heb": "וְיִקְחוּ אֵלֶיךָ שֶׁמֶן זַיִת זָךְ כָּתִית לַמָּאוֹר לְהַעֲלֹת נֵר תָּמִיד … חֻקַּת עוֹלָם לְדֹרֹתָם",
+"gloss": "And they shall take to you pure oil of beaten olives for the light, to make a lamp go up continually … a perpetual statute for their generations",
+"claim": "YHWH commands that Israel bring pure beaten olive oil so a lamp burns continually in the tent of meeting outside the veil, tended by Aaron and his sons from evening to morning before YHWH as a perpetual statute.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.24.2",
+"type": "repetition",
+"note": "שֶׁמֶן זַיִת זָךְ כָּתִית לַמָּאוֹר לְהַעֲלֹת נֵר תָּמִיד",
+"to": [
+"Lev.24.1a"
+]
+}
+],
+"metaCandidate": "Olive oil production (crushed-olive oil, beam presses) in the Iron Age Levant",
+"flag": {
+"reason": "'אֹהֶל מוֹעֵד' and Aaron's sons as lamp-tenders appear here before their institution is described (28:1)."
+},
+"keyTerms": [
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "זַיִת",
+"gloss": "olive"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "תָּמִיד",
+"gloss": "continually"
+}
+]
+},
+{
+"id": "Exod.28.1a",
+"ref": "Exod.28.1",
+"end": "Exod.28.5",
+"heb": "וְאַתָּה הַקְרֵב אֵלֶיךָ אֶת־אַהֲרֹן אָחִיךָ וְאֶת־בָּנָיו … לְכַהֲנוֹ־לִי … וְאַתָּה תְּדַבֵּר אֶל־כָּל־חַכְמֵי־לֵב אֲשֶׁר מִלֵּאתִיו רוּחַ חָכְמָה",
+"gloss": "And you, bring near to you Aaron your brother and his sons with him … to serve as priest to me … and you shall speak to all the wise of heart whom I have filled with a spirit of wisdom",
+"claim": "YHWH commands Moses to bring near Aaron and his sons Nadab, Abihu, Eleazar and Ithamar to serve Him as priests, and to have holy garments made for glory and beauty by the skilled whom YHWH has filled with a spirit of wisdom: breastpiece, ephod, robe, checkered tunic, turban and sash.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְכַהֲנוֹ־לִי … לְכָבוֹד וּלְתִפְאָרֶת",
+"gloss": "for him to serve as priest to me … for glory and for beauty",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.31.3",
+"type": "repetition",
+"note": "וָאֲמַלֵּא אֹתוֹ רוּחַ … בְּחָכְמָה",
+"to": [
+"Exod.31.1a"
+]
+},
+{
+"ref": "Exod.39.1",
+"type": "fulfillment",
+"note": "וַיַּעֲשׂוּ אֶת־בִּגְדֵי הַקֹּדֶשׁ אֲשֶׁר לְאַהֲרֹן",
+"to": [
+"Exod.39.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּהַן",
+"gloss": "serve as priest"
+},
+{
+"lemma": "בֶּגֶד",
+"gloss": "garment"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Exod.28.6a",
+"ref": "Exod.28.6",
+"end": "Exod.28.14",
+"heb": "וְעָשׂוּ אֶת־הָאֵפֹד … וּפִתַּחְתָּ עֲלֵיהֶם שְׁמוֹת בְּנֵי יִשְׂרָאֵל … אַבְנֵי זִכָּרֹן לִבְנֵי יִשְׂרָאֵל וְנָשָׂא אַהֲרֹן אֶת־שְׁמוֹתָם לִפְנֵי יְהוָה",
+"gloss": "And they shall make the ephod … and you shall engrave on them the names of the sons of Israel … stones of remembrance for the sons of Israel, and Aaron shall carry their names before YHWH",
+"claim": "YHWH prescribes an ephod of gold and coloured linen with shoulder-pieces and band, and two onyx stones engraved like seals with the names of Israel's sons, six on each in birth order, set in gold on the shoulders as stones of remembrance which Aaron carries before YHWH; with gold settings and twisted chains.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְזִכָּרֹן",
+"gloss": "for remembrance",
+"class": "purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Exod.39.6",
+"type": "fulfillment",
+"note": "מְפֻתָּחֹת פִּתּוּחֵי חוֹתָם עַל־שְׁמוֹת בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Exod.39.2a"
+]
+}
+],
+"metaCandidate": "Seal-engraving technique (pittuḥe ḥotam) on Iron Age Hebrew and Phoenician seals",
+"flag": {
+"reason": "'אֵפֹד' is not described as to its shape; 'כְּתוֹלְדֹתָם' (according to their birth/genealogy) does not specify the order."
+},
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "שֹׁהַם",
+"gloss": "onyx"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "זִכָּרוֹן",
+"gloss": "memorial"
+}
+]
+},
+{
+"id": "Exod.28.15a",
+"ref": "Exod.28.15",
+"end": "Exod.28.21",
+"heb": "וְעָשִׂיתָ חֹשֶׁן מִשְׁפָּט … וּמִלֵּאתָ בוֹ מִלֻּאַת אֶבֶן אַרְבָּעָה טוּרִים … וְהָאֲבָנִים תִּהְיֶיןָ עַל־שְׁמֹת בְּנֵי־יִשְׂרָאֵל שְׁתֵּים עֶשְׂרֵה",
+"gloss": "And you shall make a breastpiece of judgment … and you shall fill in it settings of stone, four rows … and the stones shall be according to the names of the sons of Israel, twelve",
+"claim": "YHWH prescribes a square, doubled breastpiece of judgment a span each way, set with twelve named stones in four rows of three, each engraved like a seal with the name of one of the twelve tribes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "list",
+"criterion": "enumeration of items joined by we- without verbal chain"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.39.8",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.39.8a"
+]
+},
+{
+"ref": "Ezek.28.13",
+"type": "callback",
+"note": "shared stone names (אֹדֶם פִּטְדָה … יָהֲלֹם … יָשְׁפֵה)",
+"to": [
+"Ezek.28.11a"
+]
+}
+],
+"metaCandidate": "Identification of the twelve gemstones against ancient mineral terms; Egyptian pectorals",
+"flag": {
+"reason": "Most of the stone names (e.g. 'לֶשֶׁם', 'שְׁבוֹ', 'תַּרְשִׁישׁ', 'יָהֲלֹם') are of uncertain identification."
+},
+"keyTerms": [
+{
+"lemma": "חֹשֶׁן",
+"gloss": "breastpiece"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Exod.28.22a",
+"ref": "Exod.28.22",
+"end": "Exod.28.28",
+"heb": "וְעָשִׂיתָ עַל־הַחֹשֶׁן שַׁרְשֹׁת … וְיִרְכְּסוּ אֶת־הַחֹשֶׁן … וְלֹא־יִזַּח הַחֹשֶׁן מֵעַל הָאֵפוֹד",
+"gloss": "And you shall make on the breastpiece chains … and they shall bind the breastpiece … and the breastpiece shall not slip from upon the ephod",
+"claim": "YHWH prescribes gold chains and rings attaching the breastpiece to the ephod's shoulder-pieces and band with blue cord so that it does not come loose from the ephod.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.39.15",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.39.8a"
+]
+}
+],
+"flag": {
+"reason": "Ketiv 'מטבעתו' / qere 'מִטַּבְּעֹתָיו' (28:28)."
+},
+"keyTerms": [
+{
+"lemma": "שַׁרְשְׁרָה",
+"gloss": "chain"
+},
+{
+"lemma": "טַבַּעַת",
+"gloss": "ring"
+},
+{
+"lemma": "תְּכֵלֶת",
+"gloss": "blue"
+}
+]
+},
+{
+"id": "Exod.28.29a",
+"ref": "Exod.28.29",
+"end": "Exod.28.30",
+"heb": "וְנָשָׂא אַהֲרֹן אֶת־שְׁמוֹת בְּנֵי־יִשְׂרָאֵל בְּחֹשֶׁן הַמִּשְׁפָּט עַל־לִבּוֹ … וְנָתַתָּ אֶל־חֹשֶׁן הַמִּשְׁפָּט אֶת־הָאוּרִים וְאֶת־הַתֻּמִּים",
+"gloss": "And Aaron shall carry the names of the sons of Israel in the breastpiece of judgment upon his heart … and you shall put into the breastpiece of judgment the Urim and the Thummim",
+"claim": "YHWH declares that Aaron carries Israel's names on his heart in the breastpiece as a continual remembrance before YHWH, and that the Urim and Thummim are put in it so that Aaron carries the judgment of Israel on his heart before YHWH continually.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְזִכָּרֹן לִפְנֵי־יְהוָה תָּמִיד",
+"gloss": "for remembrance before YHWH continually",
+"class": "purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Num.27.21",
+"type": "callback",
+"note": "בְּמִשְׁפַּט הָאוּרִים לִפְנֵי יְהוָה",
+"to": [
+"Num.27.21a"
+]
+},
+{
+"ref": "Lev.8.8",
+"type": "fulfillment",
+"note": "וַיִּתֵּן אֶל־הַחֹשֶׁן אֶת־הָאוּרִים וְאֶת־הַתֻּמִּים",
+"to": [
+"Lev.8.6a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern lot and oracle devices",
+"flag": {
+"reason": "The nature of 'הָאוּרִים וְהַתֻּמִּים' is not described; they are introduced with the article as if known."
+},
+"keyTerms": [
+{
+"lemma": "חֹשֶׁן",
+"gloss": "breastpiece"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "זִכָּרוֹן",
+"gloss": "memorial"
+},
+{
+"lemma": "אוּרִים",
+"gloss": "Urim"
+}
+]
+},
+{
+"id": "Exod.28.31a",
+"ref": "Exod.28.31",
+"end": "Exod.28.35",
+"heb": "וְעָשִׂיתָ אֶת־מְעִיל הָאֵפוֹד כְּלִיל תְּכֵלֶת … פַּעֲמֹן זָהָב וְרִמּוֹן … וְנִשְׁמַע קוֹלוֹ בְּבֹאוֹ אֶל־הַקֹּדֶשׁ … וְלֹא יָמוּת",
+"gloss": "And you shall make the robe of the ephod all of blue … a gold bell and a pomegranate … and its sound shall be heard when he comes into the holy place … and he shall not die",
+"claim": "YHWH prescribes an all-blue robe with a woven reinforced neck opening and alternating gold bells and yarn pomegranates on the hem, so that its sound is heard when Aaron enters and leaves the holy place before YHWH and he does not die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְנִשְׁמַע קוֹלוֹ … וְלֹא יָמוּת",
+"gloss": "and its sound will be heard … and he will not die",
+"class": "purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Exod.39.22",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.39.22a"
+]
+}
+],
+"flag": {
+"reason": "'תַחְרָא' (28:32) is a rare word of uncertain meaning (coat of mail?)."
+},
+"keyTerms": [
+{
+"lemma": "מְעִיל",
+"gloss": "robe"
+},
+{
+"lemma": "פַּעֲמֹן",
+"gloss": "bell"
+},
+{
+"lemma": "רִמּוֹן",
+"gloss": "pomegranate"
+}
+]
+},
+{
+"id": "Exod.28.36a",
+"ref": "Exod.28.36",
+"end": "Exod.28.38",
+"heb": "וְעָשִׂיתָ צִּיץ זָהָב טָהוֹר וּפִתַּחְתָּ עָלָיו פִּתּוּחֵי חֹתָם קֹדֶשׁ לַיהוָה … וְנָשָׂא אַהֲרֹן אֶת־עֲוֺן הַקֳּדָשִׁים … לְרָצוֹן לָהֶם לִפְנֵי יְהוָה",
+"gloss": "And you shall make a plate of pure gold and engrave on it with seal-engraving: Holy to YHWH … and Aaron shall carry the iniquity of the holy things … for acceptance for them before YHWH",
+"claim": "YHWH prescribes a pure-gold plate engraved 'Holy to YHWH' fixed on the front of the turban on Aaron's forehead, so that Aaron bears the guilt of Israel's holy gifts and they are accepted before YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְרָצוֹן לָהֶם לִפְנֵי יְהוָה",
+"gloss": "for acceptance for them before YHWH",
+"class": "purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Exod.39.30",
+"type": "fulfillment",
+"note": "וַיִּכְתְּבוּ עָלָיו מִכְתַּב פִּתּוּחֵי חוֹתָם קֹדֶשׁ לַיהוָה",
+"to": [
+"Exod.39.30a"
+]
+},
+{
+"ref": "Zech.14.20",
+"type": "repetition",
+"note": "קֹדֶשׁ לַיהוָה inscription",
+"to": [
+"Zech.14.20a"
+]
+}
+],
+"metaCandidate": "Inscribed objects bearing 'qdš' / 'lyhwh' formulae in Iron Age epigraphy",
+"keyTerms": [
+{
+"lemma": "צִיץ",
+"gloss": "plate"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "guilt"
+},
+{
+"lemma": "מִצְנֶפֶת",
+"gloss": "turban"
+}
+]
+},
+{
+"id": "Exod.28.39a",
+"ref": "Exod.28.39",
+"end": "Exod.28.43",
+"heb": "וְהִלְבַּשְׁתָּ אֹתָם … וּמָשַׁחְתָּ אֹתָם וּמִלֵּאתָ אֶת־יָדָם וְקִדַּשְׁתָּ אֹתָם וְכִהֲנוּ לִי … מִכְנְסֵי־בָד … וְלֹא־יִשְׂאוּ עָוֺן וָמֵתוּ חֻקַּת עוֹלָם",
+"gloss": "And you shall clothe them … and anoint them and fill their hand and consecrate them, and they shall serve as priests to me … linen breeches … lest they bear iniquity and die; a perpetual statute",
+"claim": "YHWH prescribes a checkered linen tunic, turban and embroidered sash for Aaron, tunics, sashes and caps for his sons, their anointing, ordination and consecration as His priests, and linen breeches to cover nakedness, worn when entering the tent or approaching the altar lest they incur guilt and die, as a perpetual statute.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא־יִשְׂאוּ עָוֺן וָמֵתוּ",
+"gloss": "so that they do not bear iniquity and die",
+"class": "negative_purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Exod.20.26",
+"type": "callback",
+"note": "exposure of עֶרְוָה at the altar",
+"to": [
+"Exod.20.25a"
+]
+},
+{
+"ref": "Lev.8.13",
+"type": "fulfillment",
+"note": "clothing of Aaron's sons",
+"to": [
+"Lev.8.10a"
+]
+}
+],
+"flag": {
+"reason": "'מִלֵּאתָ אֶת־יָדָם' (fill their hand) is an idiom for installation whose literal sense is not explained."
+},
+"keyTerms": [
+{
+"lemma": "כֻּתֹּנֶת",
+"gloss": "tunic"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "ordain"
+},
+{
+"lemma": "מִכְנָסַיִם",
+"gloss": "breeches"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.28.39a -> Exod.20.26: עֶרְוָה"
+]
+},
+{
+"id": "Exod.29.1a",
+"ref": "Exod.29.1",
+"end": "Exod.29.3",
+"heb": "וְזֶה הַדָּבָר אֲשֶׁר־תַּעֲשֶׂה לָהֶם לְקַדֵּשׁ אֹתָם לְכַהֵן לִי לְקַח פַּר אֶחָד בֶּן־בָּקָר וְאֵילִם שְׁנַיִם תְּמִימִם",
+"gloss": "And this is the thing which you shall do to them to consecrate them to serve as priests to me: take one young bull and two unblemished rams",
+"claim": "YHWH prescribes for the priests' consecration one young bull, two unblemished rams, and unleavened bread, cakes and wafers of wheat flour with oil, brought in one basket.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְקַדֵּשׁ אֹתָם לְכַהֵן לִי",
+"gloss": "to consecrate them to serve as priests to me",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.8.2",
+"type": "fulfillment",
+"note": "פַּר הַחַטָּאת וְאֵת שְׁנֵי הָאֵילִים וְאֵת סַל הַמַּצּוֹת",
+"to": [
+"Lev.8.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "פַּר",
+"gloss": "bull"
+},
+{
+"lemma": "אַיִל",
+"gloss": "ram"
+},
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+}
+]
+},
+{
+"id": "Exod.29.4a",
+"ref": "Exod.29.4",
+"end": "Exod.29.9",
+"heb": "וְרָחַצְתָּ אֹתָם בַּמָּיִם … וְלָקַחְתָּ אֶת־שֶׁמֶן הַמִּשְׁחָה וְיָצַקְתָּ עַל־רֹאשׁוֹ … וְהָיְתָה לָהֶם כְּהֻנָּה לְחֻקַּת עוֹלָם",
+"gloss": "And you shall wash them with water … and take the anointing oil and pour it on his head … and the priesthood shall be theirs as a perpetual statute",
+"claim": "YHWH prescribes washing Aaron and his sons at the tent entrance, clothing Aaron in tunic, robe, ephod, breastpiece, turban and holy crown, anointing his head with oil, clothing his sons, and declares the priesthood theirs by perpetual statute.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.8.6",
+"type": "fulfillment",
+"note": "וַיִּרְחַץ אֹתָם בַּמָּיִם",
+"to": [
+"Lev.8.6a"
+]
+},
+{
+"ref": "Lev.8.12",
+"type": "fulfillment",
+"note": "וַיִּצֹק מִשֶּׁמֶן הַמִּשְׁחָה עַל רֹאשׁ אַהֲרֹן",
+"to": [
+"Lev.8.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָחַץ",
+"gloss": "wash"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "מִשְׁחָה",
+"gloss": "anointing"
+},
+{
+"lemma": "כְּהֻנָּה",
+"gloss": "priesthood"
+}
+]
+},
+{
+"id": "Exod.29.10a",
+"ref": "Exod.29.10",
+"end": "Exod.29.14",
+"heb": "וְסָמַךְ אַהֲרֹן וּבָנָיו אֶת־יְדֵיהֶם עַל־רֹאשׁ הַפָּר … וְאֶת־בְּשַׂר הַפָּר … תִּשְׂרֹף בָּאֵשׁ מִחוּץ לַמַּחֲנֶה חַטָּאת הוּא",
+"gloss": "And Aaron and his sons shall lay their hands on the head of the bull … and the flesh of the bull … you shall burn with fire outside the camp; it is a sin offering",
+"claim": "YHWH prescribes that Aaron and his sons lay hands on the bull, which is slaughtered before YHWH, its blood put on the altar's horns and poured at its base, its fat parts burned on the altar and its flesh, skin and dung burned outside the camp as a sin offering.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.8.14",
+"type": "fulfillment",
+"note": "sin-offering bull of ordination",
+"to": [
+"Lev.8.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סָמַךְ",
+"gloss": "lay hands"
+},
+{
+"lemma": "פַּר",
+"gloss": "bull"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin offering"
+}
+]
+},
+{
+"id": "Exod.29.15a",
+"ref": "Exod.29.15",
+"end": "Exod.29.18",
+"heb": "וְאֶת־הָאַיִל הָאֶחָד תִּקָּח … וְהִקְטַרְתָּ אֶת־כָּל־הָאַיִל הַמִּזְבֵּחָה עֹלָה הוּא לַיהוָה רֵיחַ נִיחוֹחַ אִשֶּׁה לַיהוָה הוּא",
+"gloss": "And the one ram you shall take … and you shall burn the whole ram on the altar; it is a burnt offering to YHWH, a soothing aroma, a fire offering to YHWH it is",
+"claim": "YHWH prescribes that the first ram, after hand-laying and slaughter with its blood thrown around the altar, be cut up, washed and burned whole as a burnt offering, a soothing aroma to YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Gen.8.21",
+"type": "formula",
+"note": "רֵיחַ הַנִּיחֹחַ",
+"to": [
+"Gen.8.21a"
+]
+},
+{
+"ref": "Lev.8.18",
+"type": "fulfillment",
+"note": "ram of burnt offering",
+"to": [
+"Lev.8.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אַיִל",
+"gloss": "ram"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "קָטַר",
+"gloss": "burn"
+}
+]
+},
+{
+"id": "Exod.29.19a",
+"ref": "Exod.29.19",
+"end": "Exod.29.21",
+"heb": "וְנָתַתָּה עַל־תְּנוּךְ אֹזֶן אַהֲרֹן … וְעַל־בֹּהֶן יָדָם הַיְמָנִית וְעַל־בֹּהֶן רַגְלָם הַיְמָנִית … וְקָדַשׁ הוּא וּבְגָדָיו",
+"gloss": "And you shall put it on the lobe of Aaron's ear … and on the thumb of their right hand and on the big toe of their right foot … and he and his garments shall be holy",
+"claim": "YHWH prescribes that blood of the second ram be put on the right ear lobe, thumb and big toe of Aaron and his sons and thrown on the altar, and that blood from the altar with anointing oil be sprinkled on them and their garments, making them and their garments holy.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.8.23",
+"type": "fulfillment",
+"note": "עַל־תְּנוּךְ אֹזֶן־אַהֲרֹן הַיְמָנִית וְעַל־בֹּהֶן יָדוֹ",
+"to": [
+"Lev.8.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "תְּנוּךְ",
+"gloss": "ear lobe"
+},
+{
+"lemma": "בֹּהֶן",
+"gloss": "thumb"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Exod.29.22a",
+"ref": "Exod.29.22",
+"end": "Exod.29.25",
+"heb": "כִּי אֵיל מִלֻּאִים הוּא … וְהֵנַפְתָּ אֹתָם תְּנוּפָה לִפְנֵי יְהוָה … לְרֵיחַ נִיחוֹחַ לִפְנֵי יְהוָה אִשֶּׁה הוּא לַיהוָה",
+"gloss": "For it is a ram of filling … and you shall wave them as a wave offering before YHWH … for a soothing aroma before YHWH; it is a fire offering to YHWH",
+"claim": "YHWH prescribes that the fat, fat tail, organs and right thigh of the ordination ram with one loaf, cake and wafer be placed on the priests' palms, waved before YHWH, and burned on the altar as a soothing aroma, giving as reason that it is the ram of ordination.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אֵיל מִלֻּאִים הוּא",
+"gloss": "for it is a ram of filling (ordination)",
+"class": "causal",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Lev.8.25",
+"type": "fulfillment",
+"note": "ordination ram portions waved and burned",
+"to": [
+"Lev.8.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִלֻּאִים",
+"gloss": "ordination"
+},
+{
+"lemma": "חֵלֶב",
+"gloss": "fat"
+},
+{
+"lemma": "תְּנוּפָה",
+"gloss": "wave offering"
+},
+{
+"lemma": "שׁוֹק",
+"gloss": "thigh"
+}
+]
+},
+{
+"id": "Exod.29.26a",
+"ref": "Exod.29.26",
+"end": "Exod.29.28",
+"heb": "וְלָקַחְתָּ אֶת־הֶחָזֶה מֵאֵיל הַמִּלֻּאִים … וְהָיָה לְךָ לְמָנָה … וְהָיָה לְאַהֲרֹן וּלְבָנָיו לְחָק־עוֹלָם מֵאֵת בְּנֵי יִשְׂרָאֵל כִּי תְרוּמָה הוּא",
+"gloss": "And you shall take the breast of the ram of filling … and it shall be your portion … and it shall be for Aaron and his sons as a perpetual due from the sons of Israel, for it is a contribution",
+"claim": "YHWH prescribes that the breast of the ordination ram be waved and be Moses' portion, and that the breast of waving and thigh of contribution be Aaron's and his sons' perpetual due from Israel's peace offerings, because it is a contribution to YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.7.34",
+"type": "repetition",
+"note": "חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה … לְחָק־עוֹלָם מֵאֵת בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Lev.7.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזֶה",
+"gloss": "breast"
+},
+{
+"lemma": "מָנָה",
+"gloss": "portion"
+},
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+}
+]
+},
+{
+"id": "Exod.29.29a",
+"ref": "Exod.29.29",
+"end": "Exod.29.30",
+"heb": "וּבִגְדֵי הַקֹּדֶשׁ אֲשֶׁר לְאַהֲרֹן יִהְיוּ לְבָנָיו אַחֲרָיו … שִׁבְעַת יָמִים יִלְבָּשָׁם הַכֹּהֵן תַּחְתָּיו",
+"gloss": "And the holy garments which are Aaron's shall be for his sons after him … seven days the priest in his place from his sons shall wear them",
+"claim": "YHWH prescribes that Aaron's holy garments pass to his successors for their anointing and ordination, the son who succeeds him wearing them seven days when he enters the tent of meeting.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Num.20.28",
+"type": "fulfillment",
+"note": "וַיַּלְבֵּשׁ אֹתָם אֶת־אֶלְעָזָר בְּנוֹ",
+"to": [
+"Num.20.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בֶּגֶד",
+"gloss": "garment"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "ordain"
+}
+]
+},
+{
+"id": "Exod.29.31a",
+"ref": "Exod.29.31",
+"end": "Exod.29.34",
+"heb": "וְאָכְלוּ אֹתָם אֲשֶׁר כֻּפַּר בָּהֶם … וְזָר לֹא־יֹאכַל כִּי־קֹדֶשׁ הֵם … לֹא יֵאָכֵל כִּי־קֹדֶשׁ הוּא",
+"gloss": "And they shall eat those things by which atonement was made … and an outsider shall not eat, for they are holy … it shall not be eaten, for it is holy",
+"claim": "YHWH prescribes that Aaron and his sons boil and eat the ordination ram's flesh and the basket bread at the tent entrance, that no outsider eat it because it is holy, and that leftovers be burned by morning.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־קֹדֶשׁ הֵם",
+"gloss": "for they are holy",
+"class": "causal",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Lev.8.31",
+"type": "fulfillment",
+"note": "בַּשְּׁלוּ אֶת־הַבָּשָׂר פֶּתַח אֹהֶל מוֹעֵד",
+"to": [
+"Lev.8.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "make atonement"
+},
+{
+"lemma": "זָר",
+"gloss": "outsider"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+}
+]
+},
+{
+"id": "Exod.29.35a",
+"ref": "Exod.29.35",
+"end": "Exod.29.37",
+"heb": "שִׁבְעַת יָמִים תְּמַלֵּא יָדָם … וְהָיָה הַמִּזְבֵּחַ קֹדֶשׁ קָדָשִׁים כָּל־הַנֹּגֵעַ בַּמִּזְבֵּחַ יִקְדָּשׁ",
+"gloss": "Seven days you shall fill their hand … and the altar shall be most holy; whatever touches the altar shall become holy",
+"claim": "YHWH prescribes a seven-day ordination with a daily sin-offering bull to purge and anoint the altar, after which the altar is most holy and whatever touches it becomes holy.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"priority": {
+"heb": "קֹדֶשׁ קָדָשִׁים",
+"note": "The altar is rated 'holy of holies' (superlative).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Lev.8.33",
+"type": "fulfillment",
+"note": "כִּי שִׁבְעַת יָמִים יְמַלֵּא אֶת־יֶדְכֶם",
+"to": [
+"Lev.8.31a"
+]
+},
+{
+"ref": "Exod.30.29",
+"type": "repetition",
+"note": "כָּל־הַנֹּגֵעַ בָּהֶם יִקְדָּשׁ",
+"to": [
+"Exod.30.22a"
+]
+}
+],
+"flag": {
+"reason": "'כָּל־הַנֹּגֵעַ … יִקְדָּשׁ' may mean 'becomes holy' or 'must be holy (to touch it)'."
+},
+"keyTerms": [
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "ordain"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin offering"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "make atonement"
+},
+{
+"lemma": "קֹדֶשׁ קָדָשִׁים",
+"gloss": "most holy"
+}
+]
+},
+{
+"id": "Exod.29.38a",
+"ref": "Exod.29.38",
+"end": "Exod.29.42",
+"heb": "כְּבָשִׂים בְּנֵי־שָׁנָה שְׁנַיִם לַיּוֹם תָּמִיד … עֹלַת תָּמִיד לְדֹרֹתֵיכֶם פֶּתַח אֹהֶל־מוֹעֵד לִפְנֵי יְהוָה אֲשֶׁר אִוָּעֵד לָכֶם שָׁמָּה לְדַבֵּר אֵלֶיךָ שָׁם",
+"gloss": "Two yearling lambs daily, continually … a continual burnt offering for your generations at the entrance of the tent of meeting before YHWH, where I will meet with you to speak to you there",
+"claim": "YHWH prescribes two yearling lambs daily, one in the morning and one at twilight, each with a tenth of flour mixed with a quarter-hin of oil and a quarter-hin wine libation, as a perpetual burnt offering at the tent entrance, where He will meet Israel and speak with Moses.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Num.28.3",
+"type": "repetition",
+"note": "כְּבָשִׂים בְּנֵי־שָׁנָה תְמִימִם שְׁנַיִם לַיּוֹם עֹלָה תָמִיד",
+"to": [
+"Num.28.3a"
+]
+},
+{
+"ref": "Exod.25.22",
+"type": "formula",
+"note": "וְנוֹעַדְתִּי לְךָ שָׁם",
+"to": [
+"Exod.25.21a"
+]
+}
+],
+"metaCandidate": "Daily offering schedules in Mesopotamian and Ugaritic temple ritual texts",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Ugaritic ritual texts (e.g. KTU 1.41, 1.109) prescribe scheduled offerings of sheep, using the terms srp (burnt offering) and slmm (peace offerings), corroborating regular calendrical animal offerings. A twice-daily perpetual offering is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כֶּבֶשׂ",
+"gloss": "lamb"
+},
+{
+"lemma": "תָּמִיד",
+"gloss": "continual"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "נֶסֶךְ",
+"gloss": "drink offering"
+}
+]
+},
+{
+"id": "Exod.29.43a",
+"ref": "Exod.29.43",
+"end": "Exod.29.46",
+"heb": "וְנֹעַדְתִּי שָׁמָּה לִבְנֵי יִשְׂרָאֵל וְנִקְדַּשׁ בִּכְבֹדִי … וְשָׁכַנְתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל וְהָיִיתִי לָהֶם לֵאלֹהִים וְיָדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרַיִם לְשָׁכְנִי בְתוֹכָם אֲנִי יְהוָה אֱלֹהֵיהֶם",
+"gloss": "And I will meet there with the sons of Israel, and it shall be sanctified by my glory … and I will dwell in the midst of the sons of Israel and be their God, and they shall know that I am YHWH their God who brought them out of the land of Egypt to dwell in their midst; I am YHWH their God",
+"claim": "YHWH declares that He will meet Israel at the tent, sanctify it by His glory, consecrate tent, altar, Aaron and his sons, dwell among Israel and be their God, so that they will know He is YHWH their God who brought them out of Egypt in order to dwell among them; He closes with 'I am YHWH their God'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine promise with self-identification formula",
+"criterion": "first-person weqatal chain + recognition formula weyadʿu ki ʾani YHWH"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְשָׁכְנִי בְתוֹכָם",
+"gloss": "in order that I may dwell in their midst",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.6.7",
+"type": "formula",
+"note": "וְהָיִיתִי לָכֶם לֵאלֹהִים וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם הַמּוֹצִיא אֶתְכֶם",
+"to": [
+"Exod.6.6a"
+]
+},
+{
+"ref": "Exod.25.8",
+"type": "repetition",
+"note": "וְשָׁכַנְתִּי בְּתוֹכָם",
+"to": [
+"Exod.25.8a"
+]
+},
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "אֲשֶׁר הוֹצֵאתִי … מֵאֶרֶץ מִצְרַיִם",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Lev.26.12",
+"type": "repetition",
+"note": "וְהָיִיתִי לָכֶם לֵאלֹהִים",
+"to": [
+"Lev.26.9a"
+]
+},
+{
+"ref": "Exod.40.34",
+"type": "fulfillment",
+"note": "וּכְבוֹד יְהוָה מָלֵא אֶת־הַמִּשְׁכָּן",
+"to": [
+"Exod.40.34a"
+]
+}
+],
+"flag": {
+"reason": "The subject of 'וְנִקְדַּשׁ' (29:43) is unstated: the place, the tent, or Israel."
+},
+"keyTerms": [
+{
+"lemma": "יָעַד",
+"gloss": "meet"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "שָׁכַן",
+"gloss": "dwell"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Exod.30.1a",
+"ref": "Exod.30.1",
+"end": "Exod.30.6",
+"heb": "וְעָשִׂיתָ מִזְבֵּחַ מִקְטַר קְטֹרֶת עֲצֵי שִׁטִּים … וְנָתַתָּה אֹתוֹ לִפְנֵי הַפָּרֹכֶת … אֲשֶׁר אִוָּעֵד לְךָ שָׁמָּה",
+"gloss": "And you shall make an altar for burning incense, of acacia wood … and you shall put it before the veil … where I will meet with you",
+"claim": "YHWH prescribes a square incense altar of acacia 1 x 1 x 2 cubits with horns, overlaid with pure gold with a moulding, rings and poles, placed before the veil over the ark of the testimony where He meets Moses.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "construction prescription",
+"criterion": "weʿasita / weqatal chain specifying materials and measurements"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.37.25",
+"type": "fulfillment",
+"note": "construction report",
+"to": [
+"Exod.37.25a"
+]
+},
+{
+"ref": "Exod.25.22",
+"type": "formula",
+"note": "אִוָּעֵד / וְנוֹעַדְתִּי לְךָ שָׁם",
+"to": [
+"Exod.25.21a"
+]
+}
+],
+"divergence": "SP places 30:1-10 after 26:35 (unverified).",
+"metaCandidate": "Horned incense altars from Iron Age sites (Arad, Megiddo, Tel Miqne-Ekron)",
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "Two limestone incense altars stood at the entrance to the Arad cella, with organic residue on their tops, corroborating incense altars in a Judahite sanctuary. They are of stone, not gold-overlaid wood, and lack horns.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.30.1a -> Exod.25.22: אִוָּעֵד"
+]
+},
+{
+"id": "Exod.30.7a",
+"ref": "Exod.30.7",
+"end": "Exod.30.10",
+"heb": "וְהִקְטִיר עָלָיו אַהֲרֹן קְטֹרֶת סַמִּים בַּבֹּקֶר בַּבֹּקֶר … לֹא־תַעֲלוּ עָלָיו קְטֹרֶת זָרָה … אַחַת בַּשָּׁנָה יְכַפֵּר עָלָיו לְדֹרֹתֵיכֶם קֹדֶשׁ־קָדָשִׁים הוּא לַיהוָה",
+"gloss": "And Aaron shall burn on it fragrant incense every morning … you shall not offer on it strange incense … once in the year he shall make atonement on it for your generations; it is most holy to YHWH",
+"claim": "YHWH prescribes that Aaron burn incense on this altar every morning and at twilight when tending the lamps, prohibits strange incense or other offerings on it, and requires atonement on its horns once a year with blood of the sin offering, declaring it most holy to YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"priority": {
+"heb": "קֹדֶשׁ־קָדָשִׁים הוּא לַיהוָה",
+"note": "The incense altar is rated 'holy of holies' to YHWH (superlative).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Lev.16.18",
+"type": "repetition",
+"note": "וְכִפֶּר עָלָיו … וְנָתַן עַל־קַרְנוֹת הַמִּזְבֵּחַ",
+"to": [
+"Lev.16.15a"
+]
+},
+{
+"ref": "Lev.10.1",
+"type": "callback",
+"note": "זָרָה used of an unauthorised offering before YHWH",
+"to": [
+"Lev.10.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "make atonement"
+}
+]
+},
+{
+"id": "Exod.30.11a",
+"ref": "Exod.30.11",
+"end": "Exod.30.16",
+"heb": "כִּי תִשָּׂא אֶת־רֹאשׁ בְּנֵי־יִשְׂרָאֵל … וְנָתְנוּ אִישׁ כֹּפֶר נַפְשׁוֹ לַיהוָה … וְלֹא־יִהְיֶה בָהֶם נֶגֶף … מַחֲצִית הַשֶּׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ עֶשְׂרִים גֵּרָה הַשֶּׁקֶל … הֶעָשִׁיר לֹא־יַרְבֶּה וְהַדַּל לֹא יַמְעִיט",
+"gloss": "When you lift the head of the sons of Israel for their numbering, each shall give a ransom for his life to YHWH … and there shall be no plague among them … half a shekel by the shekel of the holy place, twenty gerahs the shekel … the rich shall not give more and the poor shall not give less",
+"claim": "YHWH prescribes that at a census every man aged twenty and over give a half-shekel (by the sanctuary shekel of twenty gerahs) as ransom for his life, so that no plague strikes them; rich and poor give the same; the atonement silver is for the service of the tent and a memorial before YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "casuistic ritual law",
+"criterion": "ki protasis + weqatal prescription with motive and purpose clauses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא־יִהְיֶה בָהֶם נֶגֶף בִּפְקֹד אֹתָם",
+"gloss": "so that there will be no plague among them when they are counted",
+"class": "negative_purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"priority": {
+"heb": "הֶעָשִׁיר לֹא־יַרְבֶּה וְהַדַּל לֹא יַמְעִיט",
+"note": "The text explicitly excludes ranking: rich and poor pay the same amount.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.38.26",
+"type": "fulfillment",
+"note": "בֶּקַע לַגֻּלְגֹּלֶת מַחֲצִית הַשֶּׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ",
+"to": [
+"Exod.38.24a"
+]
+},
+{
+"ref": "2Sam.24.15",
+"type": "callback",
+"note": "census followed by plague",
+"to": [
+"2Sam.24.15a"
+]
+},
+{
+"ref": "Num.3.47",
+"type": "repetition",
+"note": "עֶשְׂרִים גֵּרָה הַשָּׁקֶל",
+"to": [
+"Num.3.46a"
+]
+}
+],
+"metaCandidate": "Inscribed Iron Age weights (beqaʿ half-shekel, gerah) and the shekel standard",
+"meta": [
+{
+"key": "judahite_weights",
+"relation": "corroborates",
+"note": "Inscribed Judahite weights attest the beqa' (half-shekel) and gerah units, corroborating the denominations. The weights suggest a common shekel of about 24 gerahs, which some see as distinct from the 20-gerah sanctuary shekel; interpretations differ (e.g. Kletter).",
+"basis": "direct",
+"uncertain": true,
+"name": "Inscribed Judahite weights (shekel, beqa', gerah, nesef)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כֹּפֶר",
+"gloss": "ransom"
+},
+{
+"lemma": "שֶׁקֶל",
+"gloss": "shekel"
+},
+{
+"lemma": "נֶגֶף",
+"gloss": "plague"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+}
+]
+},
+{
+"id": "Exod.30.17a",
+"ref": "Exod.30.17",
+"end": "Exod.30.21",
+"heb": "וְעָשִׂיתָ כִּיּוֹר נְחֹשֶׁת … וְרָחֲצוּ אַהֲרֹן וּבָנָיו … וְלֹא יָמֻתוּ … וְהָיְתָה לָהֶם חָק־עוֹלָם",
+"gloss": "And you shall make a basin of bronze … and Aaron and his sons shall wash … and they shall not die … and it shall be for them a perpetual statute",
+"claim": "YHWH prescribes a bronze basin and stand between the tent and the altar, from which Aaron and his sons must wash hands and feet before entering the tent or approaching the altar, so that they do not die, as a perpetual statute.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא יָמֻתוּ",
+"gloss": "and they will not die",
+"class": "negative_purpose",
+"who": "YHWH (as prescriber)"
+}
+],
+"links": [
+{
+"ref": "Exod.38.8",
+"type": "fulfillment",
+"note": "וַיַּעַשׂ אֵת הַכִּיּוֹר נְחֹשֶׁת",
+"to": [
+"Exod.38.8a"
+]
+},
+{
+"ref": "Exod.40.31",
+"type": "fulfillment",
+"note": "וְרָחֲצוּ מִמֶּנּוּ מֹשֶׁה וְאַהֲרֹן וּבָנָיו אֶת־יְדֵיהֶם וְאֶת־רַגְלֵיהֶם",
+"to": [
+"Exod.40.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כִּיּוֹר",
+"gloss": "basin"
+},
+{
+"lemma": "רָחַץ",
+"gloss": "wash"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Exod.30.22a",
+"ref": "Exod.30.22",
+"end": "Exod.30.29",
+"heb": "וְאַתָּה קַח־לְךָ בְּשָׂמִים רֹאשׁ מָר־דְּרוֹר חֲמֵשׁ מֵאוֹת … וְקִדַּשְׁתָּ אֹתָם וְהָיוּ קֹדֶשׁ קָדָשִׁים כָּל־הַנֹּגֵעַ בָּהֶם יִקְדָּשׁ",
+"gloss": "And you, take for yourself choice spices: flowing myrrh five hundred … and you shall consecrate them and they shall be most holy; whatever touches them shall become holy",
+"claim": "YHWH prescribes a holy anointing oil of 500 shekels myrrh, 250 cinnamon, 250 aromatic cane, 500 cassia and a hin of olive oil, with which Moses anoints the tent, ark, table, lampstand, altars, basin and their vessels, making them most holy so that whatever touches them becomes holy.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"priority": {
+"heb": "בְּשָׂמִים רֹאשׁ … קֹדֶשׁ קָדָשִׁים",
+"note": "'Head/choice' spices and 'holy of holies' status: the text ranks these as foremost and most holy.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.37.29",
+"type": "fulfillment",
+"note": "שֶׁמֶן הַמִּשְׁחָה קֹדֶשׁ",
+"to": [
+"Exod.37.29a"
+]
+},
+{
+"ref": "Exod.40.9",
+"type": "fulfillment",
+"note": "וּמָשַׁחְתָּ אֶת־הַמִּשְׁכָּן",
+"to": [
+"Exod.40.9a"
+]
+},
+{
+"ref": "Exod.29.37",
+"type": "repetition",
+"note": "כָּל־הַנֹּגֵעַ … יִקְדָּשׁ",
+"to": [
+"Exod.29.35a"
+]
+}
+],
+"metaCandidate": "Ancient spice trade (myrrh, cinnamon, cassia, calamus) via South Arabia; Middle Assyrian perfume-making texts",
+"flag": {
+"reason": "'קִדָּה' and 'קְנֵה־בֹשֶׂם' are of uncertain botanical identification."
+},
+"keyTerms": [
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "מִשְׁחָה",
+"gloss": "anointing"
+},
+{
+"lemma": "בֹּשֶׂם",
+"gloss": "spice"
+},
+{
+"lemma": "מֹר",
+"gloss": "myrrh"
+}
+]
+},
+{
+"id": "Exod.30.30a",
+"ref": "Exod.30.30",
+"end": "Exod.30.33",
+"heb": "וְאֶת־אַהֲרֹן וְאֶת־בָּנָיו תִּמְשָׁח … שֶׁמֶן מִשְׁחַת־קֹדֶשׁ יִהְיֶה זֶה לִי לְדֹרֹתֵיכֶם עַל־בְּשַׂר אָדָם לֹא יִיסָךְ … וְנִכְרַת מֵעַמָּיו",
+"gloss": "And Aaron and his sons you shall anoint … this shall be a holy anointing oil to me for your generations; on the flesh of a man it shall not be poured … he shall be cut off from his people",
+"claim": "YHWH prescribes anointing Aaron and his sons to serve Him and declares the oil holy to Him for all generations; it must not be poured on ordinary human flesh or copied, and anyone who compounds it or puts it on an outsider is to be cut off.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law with sanction",
+"criterion": "loʾ + yiqtol prohibitions + karet formula"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Lev.8.12",
+"type": "fulfillment",
+"note": "וַיִּמְשַׁח אֹתוֹ לְקַדְּשׁוֹ",
+"to": [
+"Lev.8.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Exod.30.34a",
+"ref": "Exod.30.34",
+"end": "Exod.30.38",
+"heb": "קַח־לְךָ סַמִּים נָטָף וּשְׁחֵלֶת וְחֶלְבְּנָה סַמִּים וּלְבֹנָה זַכָּה … קֹדֶשׁ קָדָשִׁים תִּהְיֶה לָכֶם … אִישׁ אֲשֶׁר־יַעֲשֶׂה כָמוֹהָ לְהָרִיחַ בָּהּ וְנִכְרַת מֵעַמָּיו",
+"gloss": "Take for yourself spices: stacte and onycha and galbanum, spices and pure frankincense … it shall be most holy to you … a man who makes its like to smell it shall be cut off from his people",
+"claim": "YHWH prescribes an incense of stacte, onycha, galbanum and pure frankincense in equal parts, salted and pure, part ground and placed before the testimony where He meets Moses; it is most holy, may not be made for private use, and whoever makes it to enjoy its scent is cut off.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"priority": {
+"heb": "קֹדֶשׁ קָדָשִׁים תִּהְיֶה לָכֶם",
+"note": "The incense is rated 'holy of holies' (superlative).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.37.29",
+"type": "fulfillment",
+"note": "קְטֹרֶת הַסַּמִּים טָהוֹר מַעֲשֵׂה רֹקֵחַ",
+"to": [
+"Exod.37.29a"
+]
+}
+],
+"metaCandidate": "Frankincense and galbanum trade (South Arabian incense route); incense residues on the Tel Arad altars",
+"flag": {
+"reason": "'נָטָף', 'שְׁחֵלֶת' and 'חֶלְבְּנָה' are rare terms of uncertain identification; 'מְמֻלָּח' (salted / mixed) is uncertain."
+},
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "Residue analysis of the larger Arad incense altar (Arie, Rosen and Namdar 2020) identified frankincense mixed with animal fat, corroborating the use of frankincense in Judahite cult in the 8th century BCE. Stacte, onycha and galbanum were not identified.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+},
+{
+"lemma": "לְבֹנָה",
+"gloss": "frankincense"
+},
+{
+"lemma": "מֶלַח",
+"gloss": "salt"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+}
+]
+},
+{
+"id": "Exod.31.1a",
+"ref": "Exod.31.1",
+"end": "Exod.31.5",
+"heb": "רְאֵה קָרָאתִי בְשֵׁם בְּצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת",
+"gloss": "See, I have called by name Bezalel son of Uri son of Hur of the tribe of Judah, and I have filled him with the spirit of God in wisdom and understanding and knowledge",
+"claim": "YHWH tells Moses that He has called Bezalel son of Uri son of Hur of Judah by name and filled him with the spirit of God in wisdom, understanding, knowledge and every craft, to design and work in gold, silver, bronze, stone and wood.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech (divine announcement)",
+"criterion": "reʾeh + first-person qatal/wayyiqtol"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לַחְשֹׁב מַחֲשָׁבֹת לַעֲשׂוֹת בַּזָּהָב",
+"gloss": "to devise designs, to work in gold",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.35.30",
+"type": "fulfillment",
+"note": "רְאוּ קָרָא יְהוָה בְּשֵׁם בְּצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה",
+"to": [
+"Exod.35.30a"
+]
+},
+{
+"ref": "Exod.28.3",
+"type": "repetition",
+"note": "מִלֵּאתִיו רוּחַ חָכְמָה",
+"to": [
+"Exod.28.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "craft"
+}
+]
+},
+{
+"id": "Exod.31.6a",
+"ref": "Exod.31.6",
+"end": "Exod.31.11",
+"heb": "וַאֲנִי הִנֵּה נָתַתִּי אִתּוֹ אֵת אָהֳלִיאָב … וּבְלֵב כָּל־חֲכַם־לֵב נָתַתִּי חָכְמָה וְעָשׂוּ אֵת כָּל־אֲשֶׁר צִוִּיתִךָ",
+"gloss": "And I, behold, I have given with him Oholiab son of Ahisamach of the tribe of Dan, and in the heart of every wise of heart I have put wisdom, and they shall make all that I have commanded you",
+"claim": "YHWH states that He has appointed Oholiab of Dan with Bezalel and put wisdom in every skilled person, so that they make everything He commanded: tent, ark, kapporet, furnishings, table, lampstand, altars, basin, garments, anointing oil and incense.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"humanity",
+"law"
+],
+"form": {
+"label": "list",
+"criterion": "enumeration of items joined by we- without verbal chain"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"links": [
+{
+"ref": "Exod.35.34",
+"type": "fulfillment",
+"note": "הוּא וְאָהֳלִיאָב בֶּן־אֲחִיסָמָךְ לְמַטֵּה־דָן",
+"to": [
+"Exod.35.34a"
+]
+},
+{
+"ref": "Exod.39.42",
+"type": "fulfillment",
+"note": "כְּכֹל אֲשֶׁר־צִוָּה יְהוָה … כֵּן עָשׂוּ",
+"to": [
+"Exod.39.42a"
+]
+}
+],
+"flag": {
+"reason": "'בִּגְדֵי הַשְּׂרָד' (31:10) is a rare term of uncertain meaning."
+},
+"keyTerms": [
+{
+"lemma": "חָכָם",
+"gloss": "skilled"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "אֹהֶל מוֹעֵד",
+"gloss": "tent of meeting"
+}
+]
+},
+{
+"id": "Exod.31.12a",
+"ref": "Exod.31.12",
+"end": "Exod.31.14",
+"heb": "אַךְ אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם … מְחַלְלֶיהָ מוֹת יוּמָת",
+"gloss": "Surely my sabbaths you shall keep, for it is a sign between me and you for your generations, to know that I am YHWH who sanctifies you … those who profane it shall surely be put to death",
+"claim": "YHWH commands Israel to keep His sabbaths as a sign between Him and them for all generations, so that they know that He is YHWH who sanctifies them; the sabbath is holy, and whoever profanes it by doing work is to be put to death and cut off.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law with sign and recognition formula",
+"criterion": "ʾakh + yiqtol command, ki ʾot clause, ladaʿat ki ʾani YHWH"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם",
+"gloss": "to know that I am YHWH who sanctifies you",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Ezek.20.12",
+"type": "repetition",
+"note": "שַׁבְּתוֹתַי … לְאוֹת בֵּינִי וּבֵינֵיהֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדְּשָׁם",
+"to": [
+"Ezek.20.11a"
+]
+},
+{
+"ref": "Lev.20.8",
+"type": "formula",
+"note": "אֲנִי יְהוָה מְקַדִּשְׁכֶם",
+"to": [
+"Lev.20.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "sanctify"
+}
+]
+},
+{
+"id": "Exod.31.15a",
+"ref": "Exod.31.15",
+"end": "Exod.31.17",
+"heb": "וּבַיּוֹם הַשְּׁבִיעִי שַׁבַּת שַׁבָּתוֹן קֹדֶשׁ לַיהוָה … בְּרִית עוֹלָם בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ",
+"gloss": "And on the seventh day is a sabbath of complete rest, holy to YHWH … an eternal covenant; between me and the sons of Israel it is a sign forever, for in six days YHWH made the heavens and the earth, and on the seventh day he ceased and was refreshed",
+"claim": "YHWH declares that work is done six days and the seventh is a sabbath of complete rest holy to Him, with death for anyone working on it; Israel is to keep it as an eternal covenant and perpetual sign, because in six days YHWH made heaven and earth and on the seventh He ceased and refreshed Himself.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "apodictic law with covenant/sign formula and motive clause",
+"criterion": "yiqtol + mot yumat, berit ʿolam, ki clause"
+},
+"setting": "Mount Sinai; YHWH speaking to Moses on the mountain during the forty days (24:18)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה",
+"gloss": "for in six days YHWH made",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "שַׁבַּת שַׁבָּתוֹן",
+"note": "Superlative construction: the seventh day is a 'sabbath of sabbath-rest'.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.20.11",
+"type": "repetition",
+"note": "כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Exod.20.11a"
+]
+},
+{
+"ref": "Gen.2.2",
+"type": "repetition",
+"note": "וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי",
+"to": [
+"Gen.2.1a"
+]
+},
+{
+"ref": "Exod.23.12",
+"type": "callback",
+"note": "rare verb נפשׁ niphal: וְיִנָּפֵשׁ / וַיִּנָּפַשׁ",
+"to": [
+"Exod.23.12a"
+]
+},
+{
+"ref": "Gen.9.12",
+"type": "formula",
+"note": "אוֹת … בֵּינִי וּבֵין … לְדֹרֹת עוֹלָם",
+"to": [
+"Gen.9.12a"
+]
+}
+],
+"flag": {
+"reason": "'וַיִּנָּפַשׁ' (was refreshed / took breath) attributed to YHWH is a rare verb; recorded literally."
+},
+"keyTerms": [
+{
+"lemma": "שַׁבָּתוֹן",
+"gloss": "complete rest"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "נָפַשׁ",
+"gloss": "refresh"
+}
+]
+},
+{
+"id": "Exod.31.18a",
+"ref": "Exod.31.18",
+"end": "Exod.31.18",
+"heb": "וַיִּתֵּן אֶל־מֹשֶׁה כְּכַלֹּתוֹ לְדַבֵּר אִתּוֹ בְּהַר סִינַי שְׁנֵי לֻחֹת הָעֵדֻת לֻחֹת אֶבֶן כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"gloss": "And he gave to Moses, when he finished speaking with him on Mount Sinai, the two tablets of the testimony, tablets of stone written with the finger of God",
+"claim": "The narrator states that when YHWH finished speaking with Moses on Mount Sinai He gave him the two tablets of the testimony, stone tablets written with the finger of God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Exod.24.12",
+"type": "fulfillment",
+"note": "לֻחֹת הָאֶבֶן … אֲשֶׁר כָּתַבְתִּי",
+"to": [
+"Exod.24.12a"
+]
+},
+{
+"ref": "Deut.9.10",
+"type": "repetition",
+"note": "שְׁנֵי לוּחֹת הָאֲבָנִים כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"to": [
+"Deut.9.9a"
+]
+},
+{
+"ref": "Exod.8.15",
+"type": "callback",
+"note": "rare phrase אֶצְבַּע אֱלֹהִים",
+"to": [
+"Exod.8.14a"
+]
+},
+{
+"ref": "Exod.32.15",
+"type": "repetition",
+"note": "שְׁנֵי לֻחֹת הָעֵדֻת",
+"to": [
+"Exod.32.15a"
+]
+}
+],
+"metaCandidate": "Inscribed stone law/treaty steles and duplicate treaty tablets (Hittite treaties; Hammurabi stele)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "The Hammurabi stele (Louvre Sb 8) is a stone monument bearing a law collection, with the king receiving authority from Shamash in the relief, corroborating the inscription of laws on stone; that is the extent of it. Hammurabi, not the god, is the author.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties were written on tablets (e.g. the bronze tablet of Tudhaliya IV with Kurunta) and copies were deposited before the gods, which Kline compared to the two tablets as duplicate copies. The comparison is inferential and debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "אֶצְבַּע",
+"gloss": "finger"
+}
+]
+},
+{
+"id": "Exod.32.1a",
+"ref": "Exod.32.1",
+"end": "Exod.32.1",
+"heb": "וַיַּרְא הָעָם כִּי־בֹשֵׁשׁ מֹשֶׁה … קוּם עֲשֵׂה־לָנוּ אֱלֹהִים אֲשֶׁר יֵלְכוּ לְפָנֵינוּ כִּי־זֶה מֹשֶׁה הָאִישׁ … לֹא יָדַעְנוּ מֶה־הָיָה לוֹ",
+"gloss": "And the people saw that Moses delayed to come down from the mountain … Arise, make for us gods who will go before us, for this Moses, the man who brought us up from the land of Egypt, we do not know what has become of him",
+"claim": "The narrator states that when Moses delayed on the mountain the people assembled against Aaron; the people demand that Aaron make them gods (elohim) to go before them, giving as their reason that they do not know what has become of Moses who brought them up from Egypt.",
+"speaker": {
+"type": "human",
+"name": "the people",
+"mediator": null
+},
+"addressee": "Aaron",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "wayyiqtol chain (וַיַּרְא … וַיִּקָּהֵל … וַיֹּאמְרוּ) with direct speech"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־זֶה מֹשֶׁה … לֹא יָדַעְנוּ מֶה־הָיָה לוֹ",
+"gloss": "for this Moses … we do not know what became of him",
+"class": "causal",
+"who": "the people"
+}
+],
+"flag": {
+"reason": "אֱלֹהִים with plural verb יֵלְכוּ: 'gods' (plural) or 'a god' is grammatically open."
+},
+"keyTerms": [
+{
+"lemma": "בּוֹשֵׁשׁ",
+"gloss": "delay"
+},
+{
+"lemma": "קָהַל",
+"gloss": "assemble"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+}
+]
+},
+{
+"id": "Exod.32.2a",
+"ref": "Exod.32.2",
+"end": "Exod.32.3",
+"heb": "פָּרְקוּ נִזְמֵי הַזָּהָב אֲשֶׁר בְּאָזְנֵי נְשֵׁיכֶם בְּנֵיכֶם וּבְנֹתֵיכֶם וְהָבִיאוּ אֵלָי … וַיָּבִיאוּ אֶל־אַהֲרֹן",
+"gloss": "Tear off the rings of gold that are in the ears of your wives, your sons and your daughters and bring to me … and they brought to Aaron",
+"claim": "Aaron tells the people to remove the gold earrings of their wives, sons and daughters and bring them; the narrator states that all the people did so.",
+"speaker": {
+"type": "human",
+"name": "Aaron",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "direct speech (imperatives) followed by wayyiqtol execution"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"keyTerms": [
+{
+"lemma": "נֶזֶם",
+"gloss": "earring"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.32.4a",
+"ref": "Exod.32.4",
+"end": "Exod.32.4",
+"heb": "וַיִּקַּח מִיָּדָם וַיָּצַר אֹתוֹ בַּחֶרֶט וַיַּעֲשֵׂהוּ עֵגֶל מַסֵּכָה וַיֹּאמְרוּ אֵלֶּה אֱלֹהֶיךָ יִשְׂרָאֵל אֲשֶׁר הֶעֱלוּךָ מֵאֶרֶץ מִצְרָיִם",
+"gloss": "And he took from their hand and fashioned it with the tool and made it a molten calf, and they said: These are your gods, Israel, who brought you up from the land of Egypt",
+"claim": "The narrator states that Aaron took the gold, shaped it with a tool and made a molten calf; the people declare that these are Israel's gods who brought Israel up from Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "wayyiqtol chain with acclamation in direct speech"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"links": [
+{
+"ref": "1Kgs.12.28",
+"type": "repetition",
+"note": "near-verbatim: הִנֵּה אֱלֹהֶיךָ יִשְׂרָאֵל אֲשֶׁר הֶעֱלוּךָ מֵאֶרֶץ מִצְרָיִם, with calves",
+"to": [
+"1Kgs.12.28a"
+]
+},
+{
+"ref": "Exod.20.2",
+"type": "callback",
+"note": "אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם formula of YHWH's self-presentation transferred to the calf",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Exod.20.4",
+"type": "callback",
+"note": "prohibition of made images; cf. אֱלֹהֵי … לֹא תַעֲשׂוּ Exod.20.23",
+"to": [
+"Exod.20.4a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern bull/calf iconography (e.g., bronze bull figurines, Levantine cult objects)",
+"flag": {
+"reason": "וַיָּצַר אֹתוֹ בַּחֶרֶט: חֶרֶט may mean an engraving tool or a bag (cf. 2Kgs.5.23 חֲרִטִים); also plural הֶעֱלוּךָ with a single calf."
+},
+"keyTerms": [
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "molten image"
+},
+{
+"lemma": "חֶרֶט",
+"gloss": "engraving tool"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Exod.32.4a -> Exod.20.4: לֹא תַעֲשׂוּ"
+]
+},
+{
+"id": "Exod.32.5a",
+"ref": "Exod.32.5",
+"end": "Exod.32.6",
+"heb": "וַיִּבֶן מִזְבֵּחַ לְפָנָיו וַיִּקְרָא אַהֲרֹן וַיֹּאמַר חַג לַיהוָה מָחָר … וַיֵּשֶׁב הָעָם לֶאֱכֹל וְשָׁתוֹ וַיָּקֻמוּ לְצַחֵק",
+"gloss": "And he built an altar before it, and Aaron called and said: A feast to YHWH tomorrow … and the people sat to eat and drink and rose up to play",
+"claim": "The narrator states that Aaron built an altar before the calf and proclaimed a feast to YHWH for the next day, and that the people offered burnt offerings and peace offerings, ate, drank and rose up to play (letsaheq).",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain closing with petucha"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"flag": {
+"reason": "לְצַחֵק (piel) is semantically open (play, revel, jest, sport); also the referent of 'before it' (לְפָנָיו) is the calf by context."
+},
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "צָחַק",
+"gloss": "play"
+}
+]
+},
+{
+"id": "Exod.32.7a",
+"ref": "Exod.32.7",
+"end": "Exod.32.8",
+"heb": "לֶךְ־רֵד כִּי שִׁחֵת עַמְּךָ אֲשֶׁר הֶעֱלֵיתָ מֵאֶרֶץ מִצְרָיִם סָרוּ מַהֵר מִן־הַדֶּרֶךְ אֲשֶׁר צִוִּיתִם עָשׂוּ לָהֶם עֵגֶל מַסֵּכָה",
+"gloss": "Go, descend, for your people whom you brought up from the land of Egypt has acted corruptly; they have turned aside quickly from the way that I commanded them; they made for themselves a molten calf",
+"claim": "YHWH tells Moses to descend because 'your people' whom Moses brought up from Egypt have acted corruptly, turned quickly from the commanded way, made a molten calf, bowed and sacrificed to it, and declared it their gods.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech introduced by וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה; imperatives with כִּי clause"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי שִׁחֵת עַמְּךָ",
+"gloss": "for your people has acted corruptly",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.32.4",
+"type": "repetition",
+"note": "verbatim quotation אֵלֶּה אֱלֹהֶיךָ יִשְׂרָאֵל אֲשֶׁר הֶעֱלוּךָ",
+"to": [
+"Exod.32.4a"
+]
+},
+{
+"ref": "Deut.9.12",
+"type": "repetition",
+"note": "near-verbatim סָרוּ מַהֵר מִן־הַדֶּרֶךְ אֲשֶׁר צִוִּיתִם עָשׂוּ לָהֶם מַסֵּכָה; שִׁחֵת עַמְּךָ",
+"to": [
+"Deut.9.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁחֵת",
+"gloss": "act corruptly"
+},
+{
+"lemma": "סוּר",
+"gloss": "turn aside"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+}
+]
+},
+{
+"id": "Exod.32.9a",
+"ref": "Exod.32.9",
+"end": "Exod.32.10",
+"heb": "רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא וְעַתָּה הַנִּיחָה לִּי וְיִחַר־אַפִּי בָהֶם וַאֲכַלֵּם וְאֶעֱשֶׂה אוֹתְךָ לְגוֹי גָּדוֹל",
+"gloss": "I have seen this people and behold, it is a stiff-necked people; and now leave me alone, that my anger may burn against them and I consume them, and I will make you into a great nation",
+"claim": "YHWH declares that He has seen that this people is stiff-necked, asks Moses to leave Him so that His anger may burn and He may consume them, and states He will make Moses a great nation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; perfect of perception followed by וְעַתָּה + imperative + cohortative/jussive chain"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "הַנִּיחָה לִּי וְיִחַר־אַפִּי בָהֶם וַאֲכַלֵּם",
+"gloss": "leave me, that my anger may burn … and I consume them",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.12.2",
+"type": "callback",
+"note": "וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל (promise to Abram) reused for Moses",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Deut.9.13",
+"type": "repetition",
+"note": "near-verbatim רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא",
+"to": [
+"Deut.9.12a"
+]
+},
+{
+"ref": "Exod.33.3",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"divergence": "SP (and 4QpaleoExod-m) are known to add after 32.10 a plus drawn from Deut.9.20 on YHWH's anger with Aaron and Moses' prayer for him (unverified).",
+"flag": {
+"reason": "Textual plus in SP/DSS after this verse (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "קְשֵׁה־עֹרֶף",
+"gloss": "stiff-necked"
+},
+{
+"lemma": "חָרָה",
+"gloss": "burn"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "consume"
+}
+]
+},
+{
+"id": "Exod.32.11a",
+"ref": "Exod.32.11",
+"end": "Exod.32.13",
+"heb": "לָמָה יְהוָה יֶחֱרֶה אַפְּךָ בְּעַמֶּךָ … לָמָּה יֹאמְרוּ מִצְרַיִם לֵאמֹר בְּרָעָה הוֹצִיאָם … זְכֹר לְאַבְרָהָם לְיִצְחָק וּלְיִשְׂרָאֵל עֲבָדֶיךָ אֲשֶׁר נִשְׁבַּעְתָּ לָהֶם בָּךְ",
+"gloss": "Why, YHWH, should your anger burn against your people … Why should Egypt say: With evil intent he brought them out … Remember Abraham, Isaac and Israel your servants to whom you swore by yourself",
+"claim": "Moses entreats YHWH, calling Israel YHWH's people brought out with great power, argues that Egypt would say YHWH brought them out with evil intent to kill them in the mountains, asks YHWH to turn from wrath and relent, and appeals to YHWH's oath by Himself to Abraham, Isaac and Israel to multiply their seed as the stars and give them this land forever.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "intercessory speech",
+"criterion": "direct speech after וַיְחַל … וַיֹּאמֶר; rhetorical questions (לָמָה) and imperatives"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָמָּה יֹאמְרוּ מִצְרַיִם",
+"gloss": "why should Egypt say",
+"class": "negative_purpose",
+"who": "Moses (urging YHWH to avoid a result)"
+}
+],
+"links": [
+{
+"ref": "Gen.22.16",
+"type": "back_reference",
+"note": "בִּי נִשְׁבַּעְתִּי … הַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.15.5",
+"type": "back_reference",
+"note": "כּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ",
+"to": [
+"Gen.15.4a"
+]
+},
+{
+"ref": "Gen.12.7",
+"type": "back_reference",
+"note": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Deut.9.26",
+"type": "repetition",
+"note": "Moses' prayer recalled: עַמְּךָ … אֲשֶׁר הוֹצֵאתָ … בְּיָד חֲזָקָה",
+"to": [
+"Deut.9.25a"
+]
+}
+],
+"flag": {
+"reason": "The quoted promise in 32.13 shifts to first person (אָמַרְתִּי) inside Moses' speech: a quotation of YHWH's own words."
+},
+"keyTerms": [
+{
+"lemma": "חָלָה",
+"gloss": "entreat"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Exod.32.14a",
+"ref": "Exod.32.14",
+"end": "Exod.32.14",
+"heb": "וַיִּנָּחֶם יְהוָה עַל־הָרָעָה אֲשֶׁר דִּבֶּר לַעֲשׂוֹת לְעַמּוֹ",
+"gloss": "And YHWH relented concerning the evil which he had spoken to do to his people",
+"claim": "The narrator states that YHWH relented of the harm He had spoken of doing to His people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "single wayyiqtol clause closing a petucha unit"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"links": [
+{
+"ref": "Exod.32.12",
+"type": "fulfillment",
+"note": "verbatim response to וְהִנָּחֵם עַל־הָרָעָה",
+"to": [
+"Exod.32.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָחַם",
+"gloss": "relent"
+},
+{
+"lemma": "רָעָה",
+"gloss": "harm"
+}
+]
+},
+{
+"id": "Exod.32.15a",
+"ref": "Exod.32.15",
+"end": "Exod.32.16",
+"heb": "וּשְׁנֵי לֻחֹת הָעֵדֻת בְּיָדוֹ לֻחֹת כְּתֻבִים מִשְּׁנֵי עֶבְרֵיהֶם … וְהַלֻּחֹת מַעֲשֵׂה אֱלֹהִים הֵמָּה וְהַמִּכְתָּב מִכְתַּב אֱלֹהִים הוּא חָרוּת עַל־הַלֻּחֹת",
+"gloss": "and the two tablets of the testimony in his hand, tablets written on both their sides … and the tablets were the work of God, and the writing was the writing of God, engraved on the tablets",
+"claim": "The narrator states that Moses descended with the two tablets of the testimony, written on both sides, and that the tablets were God's work and the writing God's writing, engraved on them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "narrative with descriptive nominal clauses",
+"criterion": "wayyiqtol (וַיִּפֶן וַיֵּרֶד) followed by verbless circumstantial clauses"
+},
+"setting": "descent from the mountain",
+"links": [
+{
+"ref": "Exod.31.18",
+"type": "back_reference",
+"note": "לֻחֹת הָעֵדֻת … כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"to": [
+"Exod.31.18a"
+]
+},
+{
+"ref": "Exod.34.1",
+"type": "callback",
+"note": "the tablets and their writing recur when they are replaced",
+"to": [
+"Exod.34.1a"
+]
+}
+],
+"flag": {
+"reason": "חָרוּת is a hapax legomenon (engraved), meaning from context."
+},
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "מִכְתָּב",
+"gloss": "writing"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+}
+]
+},
+{
+"id": "Exod.32.17a",
+"ref": "Exod.32.17",
+"end": "Exod.32.18",
+"heb": "קוֹל מִלְחָמָה בַּמַּחֲנֶה … אֵין קוֹל עֲנוֹת גְּבוּרָה וְאֵין קוֹל עֲנוֹת חֲלוּשָׁה קוֹל עַנּוֹת אָנֹכִי שֹׁמֵעַ",
+"gloss": "A sound of war is in the camp … It is not the sound of the answering of might, nor the sound of the answering of defeat; the sound of singing I hear",
+"claim": "Joshua tells Moses he hears the sound of war in the camp; the reply (by implication Moses) is that it is neither a cry of victory nor of defeat but a sound of singing.",
+"speaker": {
+"type": "human",
+"name": "Joshua; then Moses (implied)",
+"mediator": null
+},
+"addressee": "Moses; Joshua",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative dialogue",
+"criterion": "wayyiqtol with two direct speeches; 32.18 in parallel tricolon"
+},
+"setting": "descent from the mountain, approaching the camp",
+"flag": {
+"reason": "Speaker of 32.18 unnamed (וַיֹּאמֶר); the sense of עֲנוֹת / עַנּוֹת (answer, chant, sing; piel in the third) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "sound"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "עָנָה",
+"gloss": "sing"
+}
+]
+},
+{
+"id": "Exod.32.19a",
+"ref": "Exod.32.19",
+"end": "Exod.32.20",
+"heb": "וַיַּרְא אֶת־הָעֵגֶל וּמְחֹלֹת וַיִּחַר־אַף מֹשֶׁה וַיַּשְׁלֵךְ מידו אֶת־הַלֻּחֹת וַיְשַׁבֵּר אֹתָם … וַיִּשְׂרֹף בָּאֵשׁ וַיִּטְחַן עַד אֲשֶׁר־דָּק … וַיַּשְׁקְ אֶת־בְּנֵי יִשְׂרָאֵל",
+"gloss": "And he saw the calf and dancing, and Moses' anger burned, and he threw the tablets from his hand and broke them … and burned it in fire and ground it until it was fine … and made the sons of Israel drink",
+"claim": "The narrator states that Moses, seeing the calf and the dancing, burned with anger, threw down and broke the tablets beneath the mountain, burned the calf, ground it fine, scattered it on the water and made Israel drink it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"links": [
+{
+"ref": "Deut.9.17",
+"type": "repetition",
+"note": "וָאַשְׁלִכֵם … וָאֲשַׁבְּרֵם (tablets)",
+"to": [
+"Deut.9.15a"
+]
+},
+{
+"ref": "Deut.9.21",
+"type": "repetition",
+"note": "וָאֶשְׂרֹף אֹתוֹ בָּאֵשׁ … אֲשֶׁר־דַּק (calf)",
+"to": [
+"Deut.9.21a"
+]
+},
+{
+"ref": "Exod.34.1",
+"type": "back_reference",
+"note": "אֲשֶׁר שִׁבַּרְתָּ",
+"to": [
+"Exod.34.1a"
+]
+}
+],
+"flag": {
+"reason": "Ketiv מידו (qere מִיָּדָיו, 'from his hands')."
+},
+"keyTerms": [
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "מְחֹלָה",
+"gloss": "dance"
+},
+{
+"lemma": "חָרָה",
+"gloss": "burn"
+},
+{
+"lemma": "שָׁבַר",
+"gloss": "break"
+}
+]
+},
+{
+"id": "Exod.32.21a",
+"ref": "Exod.32.21",
+"end": "Exod.32.24",
+"heb": "מֶה־עָשָׂה לְךָ הָעָם הַזֶּה כִּי־הֵבֵאתָ עָלָיו חֲטָאָה גְדֹלָה … אַתָּה יָדַעְתָּ אֶת־הָעָם כִּי בְרָע הוּא … וָאַשְׁלִכֵהוּ בָאֵשׁ וַיֵּצֵא הָעֵגֶל הַזֶּה",
+"gloss": "What did this people do to you that you brought upon it a great sin? … You know the people, that it is in evil … and I threw it into the fire and out came this calf",
+"claim": "Moses asks Aaron what the people did to him that he brought a great sin upon them; Aaron answers that the people are set on evil, repeats their demand, and says he threw the gold into the fire and this calf came out.",
+"speaker": {
+"type": "human",
+"name": "Aaron (answering Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Aaron (answering Moses)",
+"ref": "Exod.32.35",
+"note": "The narrator states at 32.4 (וַיָּצַר אֹתוֹ בַּחֶרֶט וַיַּעֲשֵׂהוּ) and 32.35 (הָעֵגֶל אֲשֶׁר עָשָׂה אַהֲרֹן) that Aaron made the calf, and at 32.25 that Aaron had let the people loose (פְרָעֹה אַהֲרֹן); this stands against Aaron's 'out came this calf', without an explicit verdict word."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative dialogue",
+"criterion": "alternating direct speeches introduced by וַיֹּאמֶר"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"links": [
+{
+"ref": "Exod.32.1",
+"type": "repetition",
+"note": "Aaron quotes verbatim עֲשֵׂה־לָנוּ אֱלֹהִים אֲשֶׁר יֵלְכוּ לְפָנֵינוּ … לֹא יָדַעְנוּ מֶה־הָיָה לוֹ",
+"to": [
+"Exod.32.1a"
+]
+},
+{
+"ref": "Exod.32.4",
+"type": "callback",
+"note": "narrator's וַיָּצַר … וַיַּעֲשֵׂהוּ against Aaron's וַיֵּצֵא",
+"to": [
+"Exod.32.4a"
+]
+}
+],
+"flag": {
+"reason": "The speakerEval is inferred from narrator statements contrasting with Aaron's account, not from an explicit evaluative formula."
+},
+"keyTerms": [
+{
+"lemma": "חֲטָאָה",
+"gloss": "sin"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.32.21a -> Exod.32.4: וַיֵּצֵא"
+]
+},
+{
+"id": "Exod.32.25a",
+"ref": "Exod.32.25",
+"end": "Exod.32.25",
+"heb": "וַיַּרְא מֹשֶׁה אֶת־הָעָם כִּי פָרֻעַ הוּא כִּי־פְרָעֹה אַהֲרֹן לְשִׁמְצָה בְּקָמֵיהֶם",
+"gloss": "And Moses saw the people, that it was let loose, for Aaron had let it loose, for a derision among those rising against them",
+"claim": "The narrator states that Moses saw the people were unrestrained because Aaron had let them loose, to their derision among their adversaries.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol with כִּי object and causal clauses"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־פְרָעֹה אַהֲרֹן לְשִׁמְצָה בְּקָמֵיהֶם",
+"gloss": "for Aaron had let them loose, to a derision among their foes",
+"class": "causal",
+"who": "narrator explaining the people's state"
+}
+],
+"flag": {
+"reason": "שִׁמְצָה is a hapax (derision/whisper); פָרֻעַ / פְרָעֹה 'let loose, unbound' is uncertain in sense; לְ- may mark result."
+},
+"keyTerms": [
+{
+"lemma": "פָּרַע",
+"gloss": "let loose"
+},
+{
+"lemma": "שִׁמְצָה",
+"gloss": "derision"
+}
+]
+},
+{
+"id": "Exod.32.26a",
+"ref": "Exod.32.26",
+"end": "Exod.32.28",
+"heb": "מִי לַיהוָה אֵלָי … כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל שִׂימוּ אִישׁ־חַרְבּוֹ עַל־יְרֵכוֹ … וְהִרְגוּ אִישׁ־אֶת־אָחִיו … וַיִּפֹּל מִן־הָעָם בַּיּוֹם הַהוּא כִּשְׁלֹשֶׁת אַלְפֵי אִישׁ",
+"gloss": "Whoever is for YHWH, to me … Thus says YHWH God of Israel: Put each man his sword on his thigh … and kill each man his brother … and there fell of the people that day about three thousand men",
+"claim": "Moses calls those who are for YHWH; all the Levites gather; Moses relays as YHWH's word a command to pass through the camp and kill brother, companion and relative; the narrator states the Levites did as Moses said and about three thousand men fell that day.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the sons of Levi",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with messenger speech",
+"criterion": "messenger formula כֹּה־אָמַר יְהוָה within wayyiqtol chain; execution notice כִּדְבַר מֹשֶׁה"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"divergence": "The Latin Vulgate is known to read 23,000 here (unverified); not a SP/LXX/DSS divergence as far as known.",
+"flag": {
+"reason": "Moses' report of a divine command has no prior narrated divine speech to that effect; recorded as Moses' messenger claim."
+},
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "Exod.32.29a",
+"ref": "Exod.32.29",
+"end": "Exod.32.29",
+"heb": "מִלְאוּ יֶדְכֶם הַיּוֹם לַיהוָה כִּי אִישׁ בִּבְנוֹ וּבְאָחִיו וְלָתֵת עֲלֵיכֶם הַיּוֹם בְּרָכָה",
+"gloss": "Fill your hand today for YHWH, for each man against his son and against his brother, and to bestow upon you today a blessing",
+"claim": "Moses tells the Levites that today they are to fill (or have filled) their hand for YHWH, since each acted against son and brother, so that a blessing be given them today.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the sons of Levi",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "speech",
+"criterion": "direct speech with imperative (or perfect) + כִּי clause + infinitive"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלָתֵת עֲלֵיכֶם הַיּוֹם בְּרָכָה",
+"gloss": "and to give upon you today a blessing",
+"class": "purpose",
+"who": "Moses (for the Levites)"
+}
+],
+"links": [
+{
+"ref": "Exod.28.41",
+"type": "formula",
+"note": "מִלֵּא יָד (ordination idiom) וּמִלֵּאתָ אֶת־יָדָם",
+"to": [
+"Exod.28.39a"
+]
+}
+],
+"divergence": "LXX is known to read a past tense ('you have filled') here (unverified).",
+"flag": {
+"reason": "מִלְאוּ may be imperative or qal perfect; syntax of כִּי … וְלָתֵת is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "ordain"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Exod.32.30a",
+"ref": "Exod.32.30",
+"end": "Exod.32.30",
+"heb": "אַתֶּם חֲטָאתֶם חֲטָאָה גְדֹלָה וְעַתָּה אֶעֱלֶה אֶל־יְהוָה אוּלַי אֲכַפְּרָה בְּעַד חַטַּאתְכֶם",
+"gloss": "You have sinned a great sin; and now I will go up to YHWH; perhaps I can make atonement for your sin",
+"claim": "Moses tells the people on the next day that they have sinned a great sin and that he will go up to YHWH in the hope of making atonement for their sin.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "speech",
+"criterion": "direct speech with וְעַתָּה + cohortative"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "אוּלַי אֲכַפְּרָה בְּעַד חַטַּאתְכֶם",
+"gloss": "perhaps I may atone for your sin",
+"class": "purpose",
+"who": "Moses"
+}
+],
+"keyTerms": [
+{
+"lemma": "חֲטָאָה",
+"gloss": "sin"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "make atonement"
+}
+]
+},
+{
+"id": "Exod.32.31a",
+"ref": "Exod.32.31",
+"end": "Exod.32.32",
+"heb": "אָנָּא חָטָא הָעָם הַזֶּה חֲטָאָה גְדֹלָה … וְעַתָּה אִם־תִּשָּׂא חַטָּאתָם וְאִם־אַיִן מְחֵנִי נָא מִסִּפְרְךָ אֲשֶׁר כָּתָבְתָּ",
+"gloss": "Alas, this people has sinned a great sin and made for themselves gods of gold; and now, if you will bear their sin — and if not, blot me, please, out of your book which you have written",
+"claim": "Moses confesses to YHWH that the people sinned greatly by making gods of gold, and asks YHWH to bear their sin, or else to blot him out of the book YHWH has written.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"the_text",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "intercessory speech",
+"criterion": "direct speech; conditional with aposiopesis (אִם … וְאִם־אַיִן)"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"flag": {
+"reason": "Conditional protasis אִם־תִּשָּׂא lacks an apodosis (aposiopesis); 'your book' is not otherwise defined here."
+},
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "bear"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+}
+]
+},
+{
+"id": "Exod.32.33a",
+"ref": "Exod.32.33",
+"end": "Exod.32.33",
+"heb": "מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי",
+"gloss": "Whoever has sinned against me, him I will blot out of my book",
+"claim": "YHWH declares that He will blot out of His book whoever has sinned against Him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; casus pendens relative clause + yiqtol"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"links": [
+{
+"ref": "Exod.32.32",
+"type": "repetition",
+"note": "מחה + סֵפֶר: מְחֵנִי … מִסִּפְרְךָ / אֶמְחֶנּוּ מִסִּפְרִי",
+"to": [
+"Exod.32.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "מָחָה",
+"gloss": "blot out"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Exod.32.33a -> Exod.32.32: מחה"
+]
+},
+{
+"id": "Exod.32.34a",
+"ref": "Exod.32.34",
+"end": "Exod.32.34",
+"heb": "לֵךְ נְחֵה אֶת־הָעָם … הִנֵּה מַלְאָכִי יֵלֵךְ לְפָנֶיךָ וּבְיוֹם פָּקְדִי וּפָקַדְתִּי עֲלֵיהֶם חַטָּאתָם",
+"gloss": "Go, lead the people to where I spoke to you; behold my messenger will go before you; and in the day of my visiting I will visit upon them their sin",
+"claim": "YHWH tells Moses to lead the people to the place He spoke of, says His messenger will go before Moses, and declares that on the day He visits He will visit their sin upon them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; imperatives, הִנֵּה clause, weqatal of future"
+},
+"setting": "on the mountain (Sinai), between YHWH and Moses",
+"links": [
+{
+"ref": "Exod.23.20",
+"type": "back_reference",
+"note": "הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ",
+"to": [
+"Exod.23.20a"
+]
+},
+{
+"ref": "Exod.20.5",
+"type": "formula",
+"note": "פֹּקֵד עֲוֺן (visit iniquity) with root פקד",
+"to": [
+"Exod.20.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָחָה",
+"gloss": "lead"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "punish"
+}
+]
+},
+{
+"id": "Exod.32.35a",
+"ref": "Exod.32.35",
+"end": "Exod.32.35",
+"heb": "וַיִּגֹּף יְהוָה אֶת־הָעָם עַל אֲשֶׁר עָשׂוּ אֶת־הָעֵגֶל אֲשֶׁר עָשָׂה אַהֲרֹן",
+"gloss": "And YHWH struck the people because they made the calf which Aaron made",
+"claim": "The narrator states that YHWH struck the people because they made the calf that Aaron made.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol + causal עַל אֲשֶׁר clause; closes setuma"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל אֲשֶׁר עָשׂוּ אֶת־הָעֵגֶל",
+"gloss": "because they made the calf",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "The calf is attributed both to the people (עָשׂוּ) and to Aaron (עָשָׂה) in one verse."
+},
+"keyTerms": [
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+}
+]
+},
+{
+"id": "Exod.33.1a",
+"ref": "Exod.33.1",
+"end": "Exod.33.3",
+"heb": "אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם … וְשָׁלַחְתִּי לְפָנֶיךָ מַלְאָךְ … כִּי לֹא אֶעֱלֶה בְּקִרְבְּךָ כִּי עַם־קְשֵׁה־עֹרֶף אַתָּה פֶּן־אֲכֶלְךָ בַּדָּרֶךְ",
+"gloss": "to the land which I swore to Abraham … and I will send before you a messenger … for I will not go up in your midst, for you are a stiff-necked people, lest I consume you on the way",
+"claim": "YHWH tells Moses to go up with the people to the land sworn to Abraham, Isaac and Jacob, promises to send a messenger and drive out the Canaanite, Amorite, Hittite, Perizzite, Hivite and Jebusite, to a land flowing with milk and honey, but states He will not go up in their midst because they are stiff-necked, lest He consume them on the way.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech introduced by וַיְדַבֵּר יְהוָה; imperatives, weqatal promises, כִּי and פֶּן clauses"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־אֲכֶלְךָ בַּדָּרֶךְ",
+"gloss": "lest I consume you on the way",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.12.7",
+"type": "back_reference",
+"note": "לְזַרְעֲךָ אֶתְּנֶנָּה / לְזַרְעֲךָ אֶתֵּן",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "list of peoples and אֶרֶץ זָבַת חָלָב וּדְבָשׁ",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Exod.32.9",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף",
+"to": [
+"Exod.32.9a"
+]
+},
+{
+"ref": "Exod.23.20",
+"type": "repetition",
+"note": "sending a מַלְאָךְ לְפָנֶיךָ",
+"to": [
+"Exod.23.20a"
+]
+}
+],
+"metaCandidate": "Names of Levantine peoples (Canaanites, Amorites, Hittites, Perizzites, Hivites, Jebusites) in Egyptian and Mesopotamian sources",
+"flag": {
+"reason": "Syntax of 33.3 (אֶל־אֶרֶץ) resumes 33.1 across 33.2; the list in 33.2 lacks the Girgashite and orders differently from 34.11."
+},
+"keyTerms": [
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+}
+]
+},
+{
+"id": "Exod.33.4a",
+"ref": "Exod.33.4",
+"end": "Exod.33.4",
+"heb": "וַיִּשְׁמַע הָעָם אֶת־הַדָּבָר הָרָע הַזֶּה וַיִּתְאַבָּלוּ וְלֹא־שָׁתוּ אִישׁ עֶדְיוֹ עָלָיו",
+"gloss": "And the people heard this evil word and mourned, and no man put his ornament on him",
+"claim": "The narrator states that the people heard this evil word, mourned, and no one put on his ornaments.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"keyTerms": [
+{
+"lemma": "אָבַל",
+"gloss": "mourn"
+},
+{
+"lemma": "עֲדִי",
+"gloss": "ornament"
+}
+]
+},
+{
+"id": "Exod.33.5a",
+"ref": "Exod.33.5",
+"end": "Exod.33.6",
+"heb": "אַתֶּם עַם־קְשֵׁה־עֹרֶף רֶגַע אֶחָד אֶעֱלֶה בְקִרְבְּךָ וְכִלִּיתִיךָ וְעַתָּה הוֹרֵד עֶדְיְךָ מֵעָלֶיךָ וְאֵדְעָה מָה אֶעֱשֶׂה־לָּךְ … וַיִּתְנַצְּלוּ … מֵהַר חוֹרֵב",
+"gloss": "You are a stiff-necked people; one moment I would go up in your midst and I would finish you; and now take off your ornament from upon you, that I may know what I will do to you … and they stripped themselves … from Mount Horeb",
+"claim": "YHWH tells Moses to say to Israel that they are stiff-necked, that if He went up in their midst one moment He would destroy them, and that they should remove their ornaments so that He may know what to do with them; the narrator states that Israel stripped off their ornaments from Mount Horeb onward.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, to relay to the sons of Israel",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine speech with narrative execution",
+"criterion": "direct speech (imperative + cohortative) followed by wayyiqtol"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְאֵדְעָה מָה אֶעֱשֶׂה־לָּךְ",
+"gloss": "that I may know what I will do to you",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.33.3",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף … בְּקִרְבְּךָ",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"flag": {
+"reason": "רֶגַע אֶחָד אֶעֱלֶה … וְכִלִּיתִיךָ is conditional without particle; מֵהַר חוֹרֵב may mean 'at' or 'from (onward)'."
+},
+"keyTerms": [
+{
+"lemma": "קְשֵׁה־עֹרֶף",
+"gloss": "stiff-necked"
+},
+{
+"lemma": "עֲדִי",
+"gloss": "ornament"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Exod.33.7a",
+"ref": "Exod.33.7",
+"end": "Exod.33.7",
+"heb": "וּמֹשֶׁה יִקַּח אֶת־הָאֹהֶל וְנָטָה־לוֹ מִחוּץ לַמַּחֲנֶה … וְקָרָא לוֹ אֹהֶל מוֹעֵד וְהָיָה כָּל־מְבַקֵּשׁ יְהוָה יֵצֵא אֶל־אֹהֶל מוֹעֵד",
+"gloss": "And Moses would take the tent and pitch it for himself outside the camp, far from the camp, and he called it Tent of Meeting; and everyone seeking YHWH would go out to the Tent of Meeting",
+"claim": "The narrator states that Moses customarily pitched the tent outside the camp at a distance, called it the Tent of Meeting, and that anyone seeking YHWH went out to it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "customary narrative",
+"criterion": "yiqtol/weqatal of repeated action (frequentative) instead of wayyiqtol"
+},
+"setting": "outside the camp",
+"flag": {
+"reason": "Frequentative verb forms; the identity of הָאֹהֶל (the tent) is not specified; the tabernacle itself is not yet built in the narrative."
+},
+"keyTerms": [
+{
+"lemma": "אֹהֶל מוֹעֵד",
+"gloss": "tent of meeting"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "בָּקַשׁ",
+"gloss": "seek"
+}
+]
+},
+{
+"id": "Exod.33.8a",
+"ref": "Exod.33.8",
+"end": "Exod.33.10",
+"heb": "יָקוּמוּ כָּל־הָעָם … יֵרֵד עַמּוּד הֶעָנָן וְעָמַד פֶּתַח הָאֹהֶל וְדִבֶּר עִם־מֹשֶׁה … וְהִשְׁתַּחֲוּוּ אִישׁ פֶּתַח אָהֳלוֹ",
+"gloss": "all the people would rise … the pillar of cloud would descend and stand at the entrance of the tent and speak with Moses … and they would bow, each at the entrance of his tent",
+"claim": "The narrator states that whenever Moses went to the tent the people rose and watched; the pillar of cloud descended to the tent entrance and spoke with Moses, and the people bowed at their own tent entrances.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "customary narrative",
+"criterion": "וְהָיָה כְּ + infinitive with yiqtol/weqatal frequentative"
+},
+"setting": "camp at the foot of the mountain (Sinai/Horeb)",
+"links": [
+{
+"ref": "Exod.13.21",
+"type": "formula",
+"note": "עַמּוּד הֶעָנָן",
+"to": [
+"Exod.13.20a"
+]
+}
+],
+"flag": {
+"reason": "Subject of וְדִבֶּר (the cloud or YHWH) is grammatically ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+}
+]
+},
+{
+"id": "Exod.33.11a",
+"ref": "Exod.33.11",
+"end": "Exod.33.11",
+"heb": "וְדִבֶּר יְהוָה אֶל־מֹשֶׁה פָּנִים אֶל־פָּנִים כַּאֲשֶׁר יְדַבֵּר אִישׁ אֶל־רֵעֵהוּ … וּמְשָׁרְתוֹ יְהוֹשֻׁעַ בִּן־נוּן נַעַר לֹא יָמִישׁ מִתּוֹךְ הָאֹהֶל",
+"gloss": "And YHWH would speak to Moses face to face, as a man speaks to his friend … and his attendant Joshua son of Nun, a young man, would not depart from within the tent",
+"claim": "The narrator states that YHWH spoke with Moses face to face as a man speaks with his friend, and that Moses' attendant Joshua son of Nun did not leave the tent.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "customary narrative",
+"criterion": "weqatal/yiqtol frequentative; comparative כַּאֲשֶׁר clause"
+},
+"setting": "the Tent of Meeting outside the camp",
+"links": [
+{
+"ref": "Deut.34.10",
+"type": "repetition",
+"note": "אֲשֶׁר יְדָעוֹ יְהוָה פָּנִים אֶל־פָּנִים",
+"to": [
+"Deut.34.10a"
+]
+},
+{
+"ref": "Exod.33.20",
+"type": "callback",
+"note": "פָּנִים / פָּנַי within the same chapter",
+"to": [
+"Exod.33.20a"
+]
+}
+],
+"flag": {
+"reason": "Relation to 33.20 ('you cannot see my face') is a verbal tension in the text; recorded, not resolved."
+},
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "friend"
+},
+{
+"lemma": "נַעַר",
+"gloss": "young man"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.33.11a -> Exod.33.20: פָּנִים"
+]
+},
+{
+"id": "Exod.33.12a",
+"ref": "Exod.33.12",
+"end": "Exod.33.13",
+"heb": "אַתָּה אָמַרְתָּ יְדַעְתִּיךָ בְשֵׁם … הוֹדִעֵנִי נָא אֶת־דְּרָכֶךָ וְאֵדָעֲךָ לְמַעַן אֶמְצָא־חֵן בְּעֵינֶיךָ וּרְאֵה כִּי עַמְּךָ הַגּוֹי הַזֶּה",
+"gloss": "You have said: I know you by name … make me know, please, your ways, and I will know you, in order that I may find favor in your eyes; and see that this nation is your people",
+"claim": "Moses tells YHWH that He has not made known whom He will send with him, cites YHWH's statement that He knows Moses by name and that Moses found favor, and asks to be shown YHWH's ways so that he may know Him and find favor, reminding YHWH that this nation is His people.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue speech",
+"criterion": "direct speech; וְעַתָּה + conditional + imperative + cohortative + לְמַעַן clause"
+},
+"setting": "the Tent of Meeting (by context)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֶמְצָא־חֵן בְּעֵינֶיךָ",
+"gloss": "in order that I may find favor in your eyes",
+"class": "purpose",
+"who": "Moses"
+}
+],
+"links": [
+{
+"ref": "Exod.33.17",
+"type": "repetition",
+"note": "מָצָאתָ חֵן בְּעֵינַי וָאֵדָעֲךָ בְּשֵׁם",
+"to": [
+"Exod.33.17a"
+]
+}
+],
+"flag": {
+"reason": "Moses cites a divine statement (יְדַעְתִּיךָ בְשֵׁם) not previously narrated; recorded as Moses' claim."
+},
+"keyTerms": [
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "חֵן",
+"gloss": "favor"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Exod.33.14a",
+"ref": "Exod.33.14",
+"end": "Exod.33.14",
+"heb": "פָּנַי יֵלֵכוּ וַהֲנִחֹתִי לָךְ",
+"gloss": "My face will go, and I will give you rest",
+"claim": "YHWH answers that His face (presence) will go and He will give Moses rest.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; yiqtol + weqatal"
+},
+"setting": "the Tent of Meeting (by context)",
+"flag": {
+"reason": "Speaker unnamed (וַיֹּאמַר) but by alternation YHWH; the clause could be read as a question."
+},
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+}
+]
+}
+]

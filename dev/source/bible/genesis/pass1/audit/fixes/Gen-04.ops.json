@@ -1,0 +1,260 @@
+{
+ "unit": "Gen-04",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Gen.29.31a",
+   "finding": "Gen.29.35 (verse): ENG carries a stray footnote fragment 'Therefore she called his name Judah;Heb. and she left off bearing.'",
+   "reason": "The displayed English of Gen 29:35 still carries the footnote fragment 'Judah;Heb.' The settext operation is confined to the deuterocanon, so the matrix thread must remove the fragment from the Torah English display so that it reads 'Therefore she called his name Judah; and she left off bearing.'"
+  },
+  {
+   "op": "set",
+   "id": "Gen.26.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Abimelech",
+     "of": "Isaac",
+     "ref": "Gen.26.9",
+     "note": "Abimelech reproaches Isaac for saying she was his sister: 'וְאֵיךְ אָמַרְתָּ אֲחֹתִי הִוא' (26:9) and 'מַה־זֹּאת עָשִׂיתָ לָּנוּ' (26:10)."
+    }
+   ],
+   "reason": "The note concerns Isaac's statement that Rebekah was his sister, and it is Abimelech who reproaches him; the evaluation had Abimelech as the one evaluated and 'text' as evaluator."
+  },
+  {
+   "op": "set",
+   "id": "Gen.27.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Isaac",
+     "of": "Jacob",
+     "ref": "Gen.27.35",
+     "note": "Isaac later names Jacob's conduct deceit: 'בָּא אָחִיךָ בְּמִרְמָה' (27:35)."
+    }
+   ],
+   "reason": "The note concerns Jacob's answer אָנִי and Isaac's later verdict on it, so the one evaluated is Jacob and the evaluator Isaac; the entry had Isaac as the one evaluated."
+  },
+  {
+   "op": "set",
+   "id": "Gen.27.30a",
+   "field": "priority",
+   "value": null,
+   "reason": "חֲרָדָה גְּדֹלָה עַד־מְאֹד intensifies Isaac's trembling and compares it with nothing; an intensifier is not a ranking, and the identical construction in 27.34a carries no priority."
+  },
+  {
+   "op": "set",
+   "id": "Gen.28.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "מַה־נּוֹרָא הַמָּקוֹם הַזֶּה is an exclamation of the place's fearsomeness and sets it over nothing; an exclamatory intensifier is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gen.30.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "מְאֹד מְאֹד intensifies Jacob's increase and compares it with nothing; an intensifier is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.26.2a",
+   "ref": "Gen.12.3",
+   "note": "shared root: וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה (12:3) / וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ (26:4)",
+   "reason": "The note gave only a theme; the two promises share the root ברך with כֹּל and a collective of the earth's peoples, and the note now quotes the actual forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.30.25a",
+   "ref": "Gen.12.3",
+   "reason": "Laban's 'וַיְבָרֲכֵנִי יְהוָה בִּגְלָלֶךָ' (30:27) and Gen 12:3 share only the common root ברך; the passages share no wording and the text itself draws no connection, so the link rests on theme alone."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.29.1a",
+   "ref": "Gen.24.11",
+   "reason": "The link rested on the motif of a meeting at a well; Gen 24:11 and Gen 29:1-8 share only the common noun בְּאֵר, and the passages share no wording and the text itself draws no connection, so the link rests on theme alone."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.33.18a",
+   "ref": "Gen.23.16",
+   "reason": "The link rested on the motif of a patriarchal land purchase; Gen 23:16 (וַיִּשְׁקֹל … אַרְבַּע מֵאוֹת שֶׁקֶל כֶּסֶף) and Gen 33:19 (וַיִּקֶן … בְּמֵאָה קְשִׂיטָה) differ in wording, and the passages share no wording and the text itself draws no connection, so the link rests on theme alone."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.35.2a",
+   "ref": "Gen.12.6",
+   "reason": "Gen 12:6 names אֵלוֹן מוֹרֶה and Gen 35:4 הָאֵלָה אֲשֶׁר עִם־שְׁכֶם; the tree-words differ, the place-name alone is shared, and the text does not identify the two trees, so the link rests on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.32.31a",
+   "ref": "Exod.33.20",
+   "note": "shared root: לֹא תוּכַל לִרְאֹת אֶת־פָּנָי כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי (Exod 33:20) / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי (Gen 32:31)",
+   "reason": "The note quoted only the target's clause and described the theme; the two passages share the verb ראה with פָּנִים of seeing God and surviving, and the note now quotes the actual forms of both."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.32.4a",
+   "ref": "Gen.27.29",
+   "reason": "Gen 27:29 contains neither אֲדֹנִי nor עַבְדְּךָ, and 'inverting' the blessing is the analyst's interpretation; the passages share no wording and the text itself draws no connection, so the link rests on theme alone."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.26.18a",
+   "ref": "Gen.1.28",
+   "reason": "וּפָרִינוּ בָאָרֶץ (26:22) shares with Gen 1:28 only the common root פרה; the passages share no wording and the text itself draws no connection, so the link rests on theme alone."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.26.34a",
+   "ref": "Gen.36.2",
+   "note": "בַּת־אֵילֹן הַחִתִּי (26:34) / בַּת־אֵילוֹן הַחִתִּי (36:2); the daughter of Elon the Hittite is named Basemath in 26:34 and Adah in 36:2",
+   "reason": "The note quoted בָּשְׂמַת בַּת־יִשְׁמָעֵאל, which stands in Gen 36:3, not in the cited 36:2; it now quotes the wording 36:2 shares with 26:34."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.28.15a",
+   "ref": "Gen.28.20",
+   "type": "callback",
+   "reason": "Jacob's וּשְׁמָרַנִי (28:20) takes up God's וּשְׁמַרְתִּיךָ (28:15) in a different form and person; it is a callback, not a quotation."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.28.20a",
+   "ref": "Gen.28.15",
+   "type": "callback",
+   "reason": "Jacob's עִמָּדִי וּשְׁמָרַנִי (28:20) takes up God's עִמָּךְ וּשְׁמַרְתִּיךָ (28:15) in different forms; it is a callback, not a quotation."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.29.31a",
+   "ref": "Gen.35.23",
+   "type": "repetition",
+   "reason": "Gen 35:23 comes later than Gen 29:31-35, so the link is not a back reference; the later list repeats the names."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.29.31a",
+   "ref": "Gen.35.23",
+   "note": "רְאוּבֵן … שִׁמְעוֹן … לֵוִי … יְהוּדָה",
+   "reason": "The note gave only a paraphrase; it now quotes the four names that both passages share."
+  },
+  {
+   "op": "retype",
+   "id": "Gen.34.25a",
+   "ref": "Gen.49.5",
+   "type": "repetition",
+   "reason": "Gen 49:5 comes later than Gen 34:25, so the link is not a back reference; the later passage repeats the pair of names."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.34.25a",
+   "ref": "Gen.49.5",
+   "note": "שִׁמְעוֹן וְלֵוִי אֲחֵי דִינָה (34:25) / שִׁמְעוֹן וְלֵוִי אַחִים (49:5)",
+   "reason": "The note now quotes the shared wording of both passages rather than describing Jacob's later word."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.34.30a",
+   "ref": "Gen.49.6",
+   "reason": "Gen 34:30 (עֲכַרְתֶּם אֹתִי לְהַבְאִישֵׁנִי) and Gen 49:6 (כִּי בְאַפָּם הָרְגוּ אִישׁ) share no wording; the note only described Jacob's later evaluation, so the link was thematic and also mistyped as a back reference to a later passage."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.30.22a",
+   "ref": "Gen.35.17",
+   "reason": "Gen 30:24 (יֹסֵף יְהוָה לִי בֵּן אַחֵר) and Gen 35:17 (כִּי־גַם־זֶה לָךְ בֵּן) share only the common noun בֵּן, and the text does not mark the birth in 35:17 as the fulfilment of Rachel's wish; the fulfilment link has no textual basis."
+  },
+  {
+   "op": "set",
+   "id": "Gen.31.43a",
+   "field": "claim",
+   "value": "Laban claims the daughters, children and flocks as his but proposes a covenant with Jacob to serve as witness between them; Jacob sets up a standing stone, his kinsmen heap stones and eat on the heap; Laban names it Yegar-sahadutha and Jacob names it Galeed, Laban declaring the heap a witness between them.",
+   "reason": "The text gives the two names (יְגַר שָׂהֲדוּתָא / גַּלְעֵד, 31:47) without naming the languages; the labels 'in Aramaic' and 'in Hebrew' were the analyst's addition."
+  },
+  {
+   "op": "set",
+   "id": "Gen.31.54a",
+   "field": "claim",
+   "value": "The narrator states that Jacob offered a sacrifice on the mountain and ate bread with his kinsmen; in the morning Laban kissed his sons and his daughters (לְבָנָיו וְלִבְנוֹתָיו), blessed them, and returned home.",
+   "reason": "Gen 32:1 reads לְבָנָיו ('his sons'); the claim's 'his grandchildren' resolved the text's wording without disclosure."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.32.23a",
+   "ref": "Gen.32.29",
+   "reason": "Gen 32:29 contains neither וַיֵּאָבֵק nor יַבֹּק; the sound-play the note describes lies within 32:23-25 itself, so the link to 32:29 has no shared wording."
+  },
+  {
+   "op": "set",
+   "id": "Gen.33.1a",
+   "field": "flag",
+   "value": {
+    "reason": "Masoretic puncta extraordinaria (dots) over 'וַיִּשָּׁקֵהוּ' in 33.4 mark the word as doubtful in the tradition; the plural 'אַחֲרֹנִים' is used both for Leah's group and for Rachel's group."
+   },
+   "reason": "The flag called אַחֲרֹנִים singular; it is a masculine plural form."
+  },
+  {
+   "op": "set",
+   "id": "Gen.33.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "רִאשֹׁנָה … אַחֲרֹנִים give the order of the procession; sequence words are not a ranking, and the text states no comparison of importance."
+  },
+  {
+   "op": "set",
+   "id": "Gen.34.30a",
+   "field": "form",
+   "value": {
+    "label": "dialogue",
+    "criterion": "direct speech exchange closing the episode"
+   },
+   "reason": "The criterion asserted '(petucha follows)', but the text in the packet carries no paragraph markers; the statement was not verified and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Gen.34.25a",
+   "field": "claim",
+   "value": "The narrator states that on the third day, while the men were in pain, Simeon and Levi killed every male of the city including Hamor and Shechem and took Dinah; Jacob's sons plundered the city, flocks, herds, donkeys, wealth, little ones and wives, because they had defiled their sister (אֲשֶׁר טִמְּאוּ אֲחוֹתָם).",
+   "reason": "Gen 34:27 states the cause actively (אֲשֶׁר טִמְּאוּ אֲחוֹתָם, 'because they had defiled their sister'); the claim's passive 'because their sister had been defiled' dropped the agent the text names."
+  },
+  {
+   "op": "set",
+   "id": "Gen.32.8a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וְהָיָה הַמַּחֲנֶה הַנִּשְׁאָר לִפְלֵיטָה",
+     "gloss": "and the remaining camp will be for escape",
+     "class": "result",
+     "who": "Jacob"
+    }
+   ],
+   "reason": "וְהָיָה הַמַּחֲנֶה הַנִּשְׁאָר לִפְלֵיטָה is the apodosis of Jacob's conditional (אִם־יָבוֹא עֵשָׂו … וְהָיָה), stating the expected outcome, not a purpose clause; the class is corrected to result."
+  },
+  {
+   "op": "set",
+   "id": "Gen.32.8a",
+   "field": "addressee",
+   "value": "unspecified (no addressee named)",
+   "reason": "Gen 32:9 introduces Jacob's words with וַיֹּאמֶר and names no addressee; 'himself' was the analyst's inference."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.35.11a",
+   "ref": "Gen.36.31",
+   "reason": "Gen 35:11 (וּמְלָכִים מֵחֲלָצֶיךָ יֵצֵאוּ) and Gen 36:31 (לִפְנֵי מְלָךְ־מֶלֶךְ לִבְנֵי יִשְׂרָאֵל) share only the common word 'king'; the text draws no connection between the promise and the Edomite king list, so the link rests on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.35.11a",
+   "ref": "Gen.1.28",
+   "note": "shared root: פְּרוּ וּרְבוּ (1:28) / פְּרֵה וּרְבֵה (35:11)",
+   "reason": "The note quoted only the plural imperatives of 1:28; 35:11 has the singular פְּרֵה וּרְבֵה, so the note now quotes both forms and states the shared root."
+  }
+ ],
+ "unitemised": []
+}

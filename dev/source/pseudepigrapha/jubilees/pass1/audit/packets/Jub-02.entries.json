@@ -1,0 +1,4697 @@
+[
+{
+"id": "Jub.7.7a",
+"ref": "Jub.7.7",
+"end": "Jub.7.9",
+"heb": "being drunken he lay down and slept, and was uncovered in his tent … Ham saw Noah his father naked … covered the shame of their father",
+"claim": "The angel states that Noah, drunk, lay uncovered in his tent; Ham saw him and told his brothers, and Shem and Japheth walked backward with a garment and covered him.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Shem and Japheth",
+"ref": "Jub.7.9",
+"note": "covered their father's shame"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood",
+"links": [
+{
+"ref": "Gen.9.21-23",
+"type": "back_reference",
+"note": "drunk and uncovered in his tent; Ham saw; Shem and Japheth went backward and covered",
+"to": [
+"Gen.9.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "uncovered",
+"gloss": "English (translation)"
+},
+{
+"lemma": "shame",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.10a",
+"ref": "Jub.7.10",
+"end": "Jub.7.12",
+"heb": "Cursed be Canaan; an enslaved servant shall he be unto his brethren … Blessed be the Lord God of Shem … God shall enlarge Japheth, and God shall dwell in the dwelling of Shem",
+"claim": "Noah, waking and knowing what his younger son had done, curses Canaan to be a servant to his brothers, blesses the Lord God of Shem, and says God will enlarge Japheth and dwell in Shem's dwelling.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": "angel of the presence"
+},
+"addressee": "his sons",
+"evaluations": [
+{
+"evaluator": "Noah",
+"of": "Canaan",
+"ref": "Jub.7.10",
+"note": "cursed, to be servant"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "curse and blessing oracle",
+"criterion": "formulas 'Cursed be ...' / 'Blessed be ...' in direct speech"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood",
+"links": [
+{
+"ref": "Gen.9.24-27",
+"type": "quotation",
+"note": "cursed be Canaan, servant of servants; blessed be YHWH God of Shem; God enlarge Japheth, dwell in the tents of Shem",
+"to": [
+"Gen.9.24a"
+]
+}
+],
+"ambiguity": "'his younger son' is Ham by the narrative, yet the curse falls on Canaan; the text does not explain the transfer",
+"flag": {
+"reason": "'God shall dwell in the dwelling of Shem' makes God the subject where Gen 9.27 is ambiguous; dependent on translation (cf. 8.18)"
+},
+"keyTerms": [
+{
+"lemma": "cursed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blessed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "servant",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.13a",
+"ref": "Jub.7.13",
+"end": "Jub.7.17",
+"heb": "he was displeased that he had cursed his son … Japheth saw it, and became envious of his brother … these three cities are near Mount Lubar",
+"claim": "The angel states that Ham, displeased at the curse, left his father with his sons Cush, Mizraim, Put and Canaan and built a city named after his wife; Japheth, envious, built one too; Shem built one beside his father; the three cities lie near Mount Lubar to the east, south and west.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Ham",
+"ref": "Jub.7.13",
+"note": "displeased; parted from his father"
+},
+{
+"evaluator": "angel of the presence",
+"of": "Japheth",
+"ref": "Jub.7.15",
+"note": "envious of his brother"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood",
+"links": [
+{
+"ref": "Gen.10.6",
+"type": "back_reference",
+"note": "sons of Ham: Cush, Mizraim, Put, Canaan",
+"to": [
+"Gen.10.6a"
+]
+}
+],
+"flag": {
+"reason": "city names (Ne'elatama'uk, 'Adataneses, Sedeqetelebab) are transliterated and spelled inconsistently in the file (7.14/7.17)"
+},
+"keyTerms": [
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "envious",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.18a",
+"ref": "Jub.7.18",
+"end": "Jub.7.19",
+"heb": "these are the sons of Shem: Elam, and Asshur, and Arpachshad … The sons of Japheth: Gomer and Magog and Madai and Javan, Tubal and Meshech and Tiras",
+"claim": "The angel lists the sons of Shem (Elam, Asshur, Arpachshad, born two years after the flood, Lud, Aram) and of Japheth (Gomer, Magog, Madai, Javan, Tubal, Meshech, Tiras).",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy (list)",
+"criterion": "'these are the sons of' list formula"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood",
+"links": [
+{
+"ref": "Gen.10.2",
+"type": "back_reference",
+"note": "sons of Japheth list",
+"to": [
+"Gen.10.2a"
+]
+},
+{
+"ref": "Gen.10.22",
+"type": "back_reference",
+"note": "sons of Shem list",
+"to": [
+"Gen.10.22a"
+]
+},
+{
+"ref": "Gen.11.10",
+"type": "back_reference",
+"note": "Arpachshad two years after the flood",
+"to": [
+"Gen.11.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sons of Shem",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sons of Japheth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.20a",
+"ref": "Jub.7.20",
+"end": "Jub.7.25",
+"heb": "Noah began to enjoin upon his sons' sons the ordinances and commandments … For owing to these three things came the flood upon the earth … the Watchers against the law of their ordinances went a whoring after the daughters of men",
+"claim": "The angel states that Noah instructed his grandsons in ordinances: righteousness, covering their nakedness, blessing the Creator, honouring parents, loving the neighbour, avoiding fornication, uncleanness and iniquity; for the flood came because of the Watchers' fornication with women, the giants' mutual slaughter and bloodshed, and evil continually, for which the Lord destroyed all.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "the Watchers",
+"ref": "Jub.7.21",
+"note": "fornicated against the law of their ordinances; beginning of uncleanness"
+}
+],
+"subject": [
+"law",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative introducing testament",
+"criterion": "angel's narration, narrative chain with list of commands and causes"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood; Noah's testament to his grandsons in the twenty-eighth jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "owing to these three things came the flood upon the earth",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "because of the wickedness of their deeds, and because of the blood which they had shed",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.6.4-7",
+"type": "back_reference",
+"note": "Nephilim; imagination evil continually; YHWH will blot out",
+"to": [
+"Gen.6.4a"
+]
+},
+{
+"ref": "1En.7.2-5",
+"type": "callback",
+"note": "giants devouring and slaying, blood shed",
+"to": [
+"1En.7.1a"
+]
+}
+],
+"flag": {
+"reason": "names Naphidim, Naphil, Eljo are Charles's transliterations; the sequence of slaughter is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "fornication",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Watchers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Naphidim",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.26a",
+"ref": "Jub.7.26",
+"end": "Jub.7.27",
+"heb": "I see your works before me that ye do not walk in righteousness … the demons have begun (their) seductions against you … I fear on your behalf, that after my death ye will shed the blood of men",
+"claim": "Noah tells his sons that he sees they do not walk in righteousness but in the path of destruction, separating and envying one another; the demons have begun seducing them, and he fears that after his death they will shed human blood and be destroyed.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": "angel of the presence"
+},
+"addressee": "his sons and grandsons",
+"evaluations": [
+{
+"evaluator": "Noah",
+"of": "his sons",
+"ref": "Jub.7.26",
+"note": "not walking in righteousness; envious; not in harmony"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "testament (exhortation)",
+"criterion": "direct speech of Noah to his sons (testament), quoted by the angel"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood; Noah's testament to his grandsons in the twenty-eighth jubilee",
+"keyTerms": [
+{
+"lemma": "demons",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteousness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.28a",
+"ref": "Jub.7.28",
+"end": "Jub.7.33",
+"heb": "whoso sheddeth man's blood, and whoso eateth the blood of any flesh, shall all be destroyed from the earth … for thus have I been commanded to testify to you … through the blood of him that shed it will the earth be purified",
+"claim": "Noah declares that all who shed human blood or eat blood will be destroyed, leaving no seed, and go down into Sheol; he commands them to cover shed blood and not eat blood, as he was commanded to testify, since the earth is purified only by the blood of the one who shed blood.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": "angel of the presence"
+},
+"addressee": "his sons and grandsons",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "testament (apodictic law with sanctions)",
+"criterion": "direct speech of Noah to his sons (testament), quoted by the angel"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood; Noah's testament to his grandsons in the twenty-eighth jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "that your blood, which is your life, may not be required",
+"gloss": "",
+"class": "negative_purpose",
+"who": "Noah"
+},
+{
+"marker": "other",
+"heb": "for thus have I been commanded to testify to you",
+"gloss": "",
+"class": "causal",
+"who": "Noah"
+}
+],
+"links": [
+{
+"ref": "Num.35.33",
+"type": "callback",
+"note": "the land is not atoned for the blood shed in it except by the blood of him who shed it",
+"to": [
+"Num.35.33a"
+]
+},
+{
+"ref": "Lev.17.13",
+"type": "callback",
+"note": "pour out its blood and cover it with dust",
+"to": [
+"Lev.17.13a"
+]
+},
+{
+"ref": "Jub.6.7-8",
+"type": "repetition",
+"note": "whoso sheddeth man's blood; not eating flesh with its blood",
+"to": [
+"Jub.6.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "blood",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sheol",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cover",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.34a",
+"ref": "Jub.7.34",
+"end": "Jub.7.37",
+"heb": "work judgment and righteousness that ye may be planted in righteousness … in the fourth year its fruit will be accounted holy … acceptable before the Most High God … in the fifth year make ye the release",
+"claim": "Noah urges his sons to do justice and righteousness so they may be planted in righteousness and honoured before his God, who saved him from the flood; when they plant, the fruit of three years is not gathered, in the fourth it is holy and offered as first-fruits to the Most High God, partly eaten by the servants of the Lord's house, and in the fifth year they make the release.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": "angel of the presence"
+},
+"addressee": "his sons and grandsons",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "testament (instruction)",
+"criterion": "direct speech of Noah to his sons (testament), quoted by the angel"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood; Noah's testament to his grandsons in the twenty-eighth jubilee",
+"purposes": [
+{
+"marker": "other",
+"heb": "that ye may be planted in righteousness over the face of the whole earth",
+"gloss": "",
+"class": "purpose",
+"who": "Noah"
+},
+{
+"marker": "other",
+"heb": "so that ye release it in righteousness and uprightness",
+"gloss": "",
+"class": "purpose",
+"who": "Noah"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "the Most High God",
+"note": "God is designated by the superlative 'Most High'"
+},
+"links": [
+{
+"ref": "Lev.19.23-25",
+"type": "callback",
+"note": "three years uncircumcised fruit, fourth year holy for praise, fifth year eat",
+"to": [
+"Lev.19.23a"
+]
+},
+{
+"ref": "Gen.14.19",
+"type": "callback",
+"note": "God Most High, maker of heaven and earth (אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ)",
+"to": [
+"Gen.14.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "first-fruits",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Most High God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "release",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.7.38a",
+"ref": "Jub.7.38",
+"end": "Jub.7.39",
+"heb": "thus did Enoch, the father of your father command Methuselah, his son, and Methuselah his son Lamech … the seventh in his generation, he commanded and testified to his son",
+"claim": "Noah states that Enoch commanded Methuselah, Methuselah Lamech, and Lamech Noah all that their fathers commanded, and that he gives his sons commandment as Enoch, the seventh in his generation, testified to his son and grandsons until his death.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": "angel of the presence"
+},
+"addressee": "his sons and grandsons",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "testament (chain of tradition)",
+"criterion": "direct speech of Noah to his sons (testament), quoted by the angel"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah and his sons after the flood; Noah's testament to his grandsons in the twenty-eighth jubilee",
+"links": [
+{
+"ref": "Jub.4.18-19",
+"type": "back_reference",
+"note": "Enoch's testimony to the sons of men",
+"to": [
+"Jub.4.17a"
+]
+},
+{
+"ref": "Jude.1.14",
+"type": "callback",
+"note": "Enoch the seventh from Adam (ἕβδομος ἀπὸ Ἀδάμ); later text, not a quotation of Jubilees",
+"to": [
+"Jude.1.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "commanded",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testified",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seventh",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.1a",
+"ref": "Jub.8.1",
+"end": "Jub.8.4",
+"heb": "he found a writing which former (generations) had carved on the rock … transcribed it and sinned owing to it; for it contained the teaching of the Watchers … he was afraid to speak to Noah about it",
+"claim": "The angel states that Arpachshad married Rasu'eja and fathered Kainam, whom he taught writing; Kainam found an inscription on a rock containing the Watchers' teaching of omens from sun, moon and stars, copied it and sinned by it, and concealed it from Noah for fear of his anger.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Kainam",
+"ref": "Jub.8.3",
+"note": "sinned owing to the Watchers' teaching"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"purposes": [
+{
+"marker": "other",
+"heb": "for he was afraid to speak to Noah about it",
+"gloss": "",
+"class": "causal",
+"who": "Kainam"
+},
+{
+"marker": "other",
+"heb": "lest he should be angry with him",
+"gloss": "",
+"class": "negative_purpose",
+"who": "Kainam"
+}
+],
+"links": [
+{
+"ref": "Jub.4.15",
+"type": "callback",
+"note": "the Watchers",
+"to": [
+"Jub.4.15a"
+]
+},
+{
+"ref": "1En.8.2",
+"type": "callback",
+"note": "the Watchers' teaching of signs of sun, moon and stars (the Charles text used here prints 8:3 within 8:2)",
+"to": [
+"1En.8.1a"
+]
+}
+],
+"divergence": "Kainam son of Arpachshad is absent from the Masoretic Gen 11.12 but present in the LXX of Gen 11.13 (Καϊναν) and in Luke 3.36",
+"keyTerms": [
+{
+"lemma": "writing",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Watchers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "omens",
+"gloss": "English (translation)"
+}
+],
+"_mechanical_candidates": [
+"link_target_missing: Jub.8.1a -> 1En.8.3"
+]
+},
+{
+"id": "Jub.8.5a",
+"ref": "Jub.8.5",
+"end": "Jub.8.9",
+"heb": "called his name Shelah; for he said: 'Truly I have been sent … he called his name Peleg; for in the days when he was born the children of Noah began to divide the earth",
+"claim": "The angel states that Kainam fathered Shelah (named because 'I have been sent'), Shelah fathered Eber, and Eber fathered Peleg, named because in his days Noah's descendants began to divide the earth, which they did secretly and reported to Noah.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy with name-explanations",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"purposes": [
+{
+"marker": "other",
+"heb": "for in the days when he was born the children of Noah began to divide the earth",
+"gloss": "",
+"class": "causal",
+"who": "Eber"
+}
+],
+"links": [
+{
+"ref": "Gen.10.24-25",
+"type": "back_reference",
+"note": "Shelah, Eber, Peleg, for in his days the earth was divided (נִפְלְגָה)",
+"to": [
+"Gen.10.22a"
+]
+}
+],
+"flag": {
+"reason": "the name-explanations depend on Hebrew roots (shlḥ 'send', plg 'divide') not visible in the English"
+},
+"keyTerms": [
+{
+"lemma": "Shelah",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Peleg",
+"gloss": "English (translation)"
+},
+{
+"lemma": "divide",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.10a",
+"ref": "Jub.8.10",
+"end": "Jub.8.11",
+"heb": "they divided the earth into three parts, for Shem and Ham and Japheth … when one of us who had been sent, was with them … took the writing out of the bosom of Noah",
+"claim": "The angel states that at the start of the thirty-third jubilee, with one of the angels present, the earth was divided by lot into three parts for Shem, Ham and Japheth; Noah called his sons and they took the written lots from his bosom.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "angel's narration, narrative chain"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"links": [
+{
+"ref": "Gen.10.32",
+"type": "back_reference",
+"note": "the nations divided on the earth after the flood",
+"to": [
+"Gen.10.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "lots",
+"gloss": "English (translation)"
+},
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "writing",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.12a",
+"ref": "Jub.8.12",
+"end": "Jub.8.17",
+"heb": "there came forth on the writing as Shem's lot the middle of the earth … from the middle of the mountain range of Rafa, from the mouth of the water from the river Tina … This portion came forth by lot for Shem and his sons",
+"claim": "The angel states that Shem's lot was the middle of the earth, bounded by the Rafa mountains, the river Tina, the sea Me'at, the great sea, Karaso, the Egyptian Sea, 'Afra, the Gihon and the Garden of Eden, to be possessed by his descendants for ever.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "boundary list",
+"criterion": "geographical boundary description (sequence of 'it extends ... till it reaches')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"metaCandidate": "Ionian world-map tradition (river Tanais as Europe-Asia boundary; Rhipaean mountains)",
+"flag": {
+"reason": "8.16 contains an OCR/print fault '[o the south' with an unclosed bracket; the boundary sequence there is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "lot",
+"gloss": "English (translation)"
+},
+{
+"lemma": "river Tina",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Gihon",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.18a",
+"ref": "Jub.8.18",
+"end": "Jub.8.21",
+"heb": "he remembered all that he had spoken with his mouth in prophecy … the Garden of Eden is the holy of holies, and the dwelling of the Lord, and Mount Sinai the centre of the desert, and Mount Zion -the centre of the navel of the earth … he blessed the God of gods",
+"claim": "The angel states that Noah rejoiced at Shem's portion, remembering the blessing he had spoken in prophecy; he knew Eden to be the holy of holies and the Lord's dwelling, Sinai the centre of the desert and Zion the navel of the earth, three holy places facing each other; he blessed the God of gods who put the word in his mouth, and knew that Shem's land, listed from Eden to India, Lebanon, Elam, Asshur and Babel, was blessed and very good.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "Noah",
+"ref": "Jub.8.18",
+"note": "his words were spoken in prophecy, the word of the Lord put in his mouth"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with fulfilment notice",
+"criterion": "angel's narration, narrative chain recalling an earlier spoken word"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"priority": {
+"kind": "ranking",
+"heb": "the Garden of Eden is the holy of holies … the God of gods",
+"note": "Eden is the 'holy of holies' (superlative of holiness among the three holy places) and God is 'God of gods'"
+},
+"links": [
+{
+"ref": "Jub.7.11-12",
+"type": "repetition",
+"note": "Blessed be the Lord God of Shem; God shall dwell in the dwelling of Shem",
+"to": [
+"Jub.7.10a"
+]
+},
+{
+"ref": "Gen.9.26-27",
+"type": "back_reference",
+"note": "blessed be YHWH God of Shem; dwell in the tents of Shem",
+"to": [
+"Gen.9.24a"
+]
+},
+{
+"ref": "Ezek.38.12",
+"type": "callback",
+"note": "navel of the earth (טַבּוּר הָאָרֶץ)",
+"to": [
+"Ezek.38.10a"
+]
+},
+{
+"ref": "Deut.10.17",
+"type": "callback",
+"note": "God of gods (אֱלֹהֵי הָאֱלֹהִים)",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "prophecy",
+"gloss": "English (translation)"
+},
+{
+"lemma": "holy of holies",
+"gloss": "English (translation)"
+},
+{
+"lemma": "navel of the earth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.22a",
+"ref": "Jub.8.22",
+"end": "Jub.8.24",
+"heb": "for Ham came forth the second portion, beyond the Gihon towards the south … to all the mountains of fire … the sea of Ma'uk - that (sea) into which everything which is not destroyed descends",
+"claim": "The angel states that Ham's portion lay south beyond the Gihon, reaching the mountains of fire, the sea of 'Atel, the sea of Ma'uk, Gadir and the great sea, to be his and his sons' for ever.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "boundary list",
+"criterion": "geographical boundary description (sequence of 'it extends ... till it reaches')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"metaCandidate": "Gadir = Gades/Cadiz (Phoenician colony)",
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Gihon",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Gadir",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.8.25a",
+"ref": "Jub.8.25",
+"end": "Jub.8.30",
+"heb": "for Japheth came forth the third portion beyond the river Tina to the north … to the whole region of Gog … five great islands, and a great land in the north … But it is cold, and the land of Ham is hot",
+"claim": "The angel states that Japheth's portion lay north of the river Tina, including the region of Gog, the mountains of Qelt and five great islands and a great land in the north; it is cold, Ham's land hot, and Shem's land of mixed cold and heat.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "boundary list",
+"criterion": "geographical boundary description (sequence of 'it extends ... till it reaches')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: Noah's descendants and the division of the earth",
+"metaCandidate": "Greek ethnographic climate-zone theory (cold north, hot south, temperate middle)",
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Gog",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cold",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.9.1a",
+"ref": "Jub.9.1",
+"end": "Jub.9.1",
+"heb": "Ham divided amongst his sons, and the first portion came forth for Cush towards the east, and to the west of him for Mizraim",
+"claim": "The angel states that Ham divided his land among his sons: Cush in the east, then westward Mizraim, Put and Canaan by the sea.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "allotment list",
+"criterion": "angel's narration; allotment list ('for X came forth the n-th portion')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the sub-division among Noah's grandsons",
+"links": [
+{
+"ref": "Gen.10.6",
+"type": "back_reference",
+"note": "Cush, Mizraim, Put, Canaan",
+"to": [
+"Gen.10.6a"
+]
+}
+],
+"flag": {
+"reason": "the verse ends 'for Canaa' (truncated in the file)"
+},
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.9.2a",
+"ref": "Jub.9.2",
+"end": "Jub.9.6",
+"heb": "Shem also divided amongst his sons, and the first portion came forth for Ham and his sons, to the east of the river Tigris … for Asshur came forth the second Portion, all the land of Asshur and Nineveh and Shinar",
+"claim": "The angel states that Shem divided his land among his sons: the first portion east of the Tigris to India, the second to Asshur (Asshur, Nineveh, Shinar), the third to Arpachshad (the Chaldees, Lebanon, Sanir, 'Amana), the fourth to Aram (Mesopotamia), the fifth to Lud (the mountains of Asshur to the Great Sea).",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "allotment list",
+"criterion": "angel's narration; allotment list ('for X came forth the n-th portion')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the sub-division among Noah's grandsons",
+"metaCandidate": "Assyria, Nineveh, Chaldea, Elam/Susa in Mesopotamian records",
+"flag": {
+"reason": "9.2 reads 'the first portion came forth for Ham and his sons' within Shem's division; Elam is expected (first son of Shem, 7.18; Susan in the region); probable error in the file"
+},
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Asshur",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Chaldees",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.9.7a",
+"ref": "Jub.9.7",
+"end": "Jub.9.13",
+"heb": "Japheth also divided the land of his inheritance amongst his sons … for Magog all the inner portions of the north … for Javan came forth the fourth portion every island … the islands of Kamaturi came out by lot for the sons of Arpachshad",
+"claim": "The angel states that Japheth divided his land among his seven sons: Gomer, Magog in the inner north, Madai, Javan the islands, Tubal and Meshech beyond the 'tongues' toward Gadir, and Tiras four great islands; the islands of Kamaturi fell by lot to the sons of Arpachshad.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "allotment list",
+"criterion": "angel's narration; allotment list ('for X came forth the n-th portion')"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the sub-division among Noah's grandsons",
+"links": [
+{
+"ref": "Gen.10.2-5",
+"type": "back_reference",
+"note": "sons of Japheth; the islands of the nations",
+"to": [
+"Gen.10.2a"
+]
+}
+],
+"metaCandidate": "Greek, Median and Anatolian peoples (Javan = Ionians; Madai = Medes)",
+"flag": {
+"reason": "assignment of the islands of Kamaturi to Arpachshad's sons in Japheth's list is unexplained; text possibly disordered"
+},
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "islands",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Magog",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.9.14a",
+"ref": "Jub.9.14",
+"end": "Jub.9.15",
+"heb": "he bound them all by an oath, imprecating a curse on every one that sought to seize the portion which had not fallen (to him) by his lot … So be it; so be it … the Lord God shall judge them with a sword and with fire",
+"claim": "The angel states that the sons of Noah divided to their sons before Noah, who bound them by oath under a curse on anyone seizing another's lot; all answered 'So be it' for themselves and their descendants until the day of judgment, when the Lord God will judge with sword and fire for the uncleanness and sin with which they filled the earth.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "narrative with oath and collective response",
+"criterion": "narrative + collective direct speech 'So be it'"
+},
+"setting": "Mount Sinai, first year of the exodus, third month (Jub 1.1); the angel of the presence recounts to Moses, by the word of the Lord, the history written from the heavenly tablets; narrated time: the sub-division among Noah's grandsons",
+"links": [
+{
+"ref": "Jub.4.5",
+"type": "formula",
+"note": "'So be it' as response to a curse",
+"to": [
+"Jub.4.5a"
+]
+},
+{
+"ref": "Deut.27.15",
+"type": "formula",
+"note": "all the people answer Amen to the curse",
+"to": [
+"Deut.27.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "oath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "curse",
+"gloss": "English (translation)"
+},
+{
+"lemma": "day of judgment",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.1a",
+"ref": "Jub.10.1",
+"end": "Jub.10.2",
+"heb": "the unclean demons began to lead astray the children of the sons of Noah … they told him concerning the demons which were leading astray and blinding and slaying his sons' sons",
+"gloss": "the unclean demons began to lead astray the children of the sons of Noah … they told him concerning the demons which were leading astray and blinding and slaying his sons' sons",
+"claim": "The narrator states that in the third week of this jubilee unclean demons began to lead astray, blind and slay Noah's grandchildren, and that Noah's sons reported this to him.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the demons",
+"ref": "Jub.10.1",
+"note": "called 'unclean demons' that lead astray and destroy"
+}
+],
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "After the flood, in Noah's lifetime; the third week of the jubilee.",
+"keyTerms": [
+{
+"lemma": "demons",
+"gloss": "English (translation)"
+},
+{
+"lemma": "lead astray",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.3a",
+"ref": "Jub.10.3",
+"end": "Jub.10.6",
+"heb": "God of the spirits of all flesh, who hast shown mercy unto me and hast saved me and my sons from the waters of the flood … let not wicked spirits rule over them … that we may increase and multiply and replenish the earth … Thy Watchers, the fathers of these spirits … imprison them and hold them fast in the place of condemnation … for these are malignant, and created in order to destroy … for Thou alone canst exercise dominion over them",
+"gloss": "God of the spirits of all flesh, who hast shown mercy unto me and hast saved me and my sons from the waters of the flood … let not wicked spirits rule over them … that we may increase and multiply and replenish the earth … Thy Watchers, the fathers of these spirits … imprison them and hold them fast in the place of condemnation … for these are malignant, and created in order to destroy … for Thou alone canst exercise dominion over them",
+"claim": "Noah prays that God, who saved him from the flood, keep the spirits fathered by the Watchers from ruling over his sons and imprison them in the place of condemnation, stating that they are malignant, created to destroy, and that God alone can rule them.",
+"speaker": {
+"type": "human",
+"name": "Noah",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Noah",
+"of": "the spirits",
+"ref": "Jub.10.5",
+"note": "'malignant, and created in order to destroy'"
+},
+{
+"evaluator": "Noah",
+"of": "the Watchers",
+"ref": "Jub.10.5",
+"note": "fathers of these spirits; how they 'acted in my day'"
+}
+],
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer",
+"criterion": "direct speech addressed to God in the second person with petitions ('let not', 'imprison them')"
+},
+"setting": "Noah's response to his sons' report.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that we may increase and multiply and replenish the earth",
+"gloss": "that we may increase and multiply and replenish the earth",
+"class": "purpose",
+"who": "Noah (petition for God's blessing)"
+},
+{
+"marker": "other",
+"heb": "created in order to destroy",
+"gloss": "created in order to destroy",
+"class": "purpose",
+"who": "the spirits' creation, as Noah states it"
+}
+],
+"links": [
+{
+"ref": "Num.16.22",
+"type": "callback",
+"note": "'God of the spirits of all flesh' = אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר",
+"to": [
+"Num.16.20a"
+]
+},
+{
+"ref": "Gen.9.1",
+"type": "callback",
+"note": "'increase and multiply and replenish the earth' = פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ",
+"to": [
+"Gen.9.1a"
+]
+},
+{
+"ref": "1En.15.8",
+"type": "callback",
+"note": "spirits issuing from the Watchers/giants (within this wave)",
+"to": [
+"1En.15.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "spirits",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Watchers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "place of condemnation",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.7a",
+"ref": "Jub.10.7",
+"end": "Jub.10.9",
+"heb": "the Lord our God bade us to bind all … the chief of the spirits, Mastêmâ … let some of them remain before me … for great is the wickedness of the sons of men … Let the tenth part of them remain before him, and let nine parts descend into the place of condemnation",
+"gloss": "the Lord our God bade us to bind all … the chief of the spirits, Mastêmâ … let some of them remain before me … for great is the wickedness of the sons of men … Let the tenth part of them remain before him, and let nine parts descend into the place of condemnation",
+"claim": "The narrator states that God ordered the angels to bind all the spirits; Mastema, chief of the spirits, asked that some remain under him to execute his will on humankind because of their great wickedness, and God allowed a tenth to remain and sent nine parts to the place of condemnation.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "Mastema",
+"of": "the sons of men",
+"ref": "Jub.10.8",
+"note": "'great is the wickedness of the sons of men'"
+}
+],
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain with embedded direct speech of Mastema and of God"
+},
+"setting": "The angels ('us') receive the command; Mastema speaks before God.",
+"flag": {
+"reason": "Mastêmâ's clause 'for these are for corruption and leading astray before my judgment' is syntactically unclear in the English; reading of 'my judgment' depends on Charles's rendering"
+},
+"keyTerms": [
+{
+"lemma": "Mastêmâ",
+"gloss": "English (translation)"
+},
+{
+"lemma": "bind",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tenth part",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.10a",
+"ref": "Jub.10.10",
+"end": "Jub.10.11",
+"heb": "one of us He commanded that we should teach Noah all their medicines; for He knew that they would not walk in uprightness, nor strive in righteousness … a tenth part of them we left that they might be subject before Satan on the earth",
+"gloss": "one of us He commanded that we should teach Noah all their medicines; for He knew that they would not walk in uprightness, nor strive in righteousness … a tenth part of them we left that they might be subject before Satan on the earth",
+"claim": "The narrator states that God commanded the angels to teach Noah the remedies, because He knew that humans would not walk in uprightness; the angels bound the evil ones and left a tenth subject to Satan on earth.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "humankind",
+"ref": "Jub.10.10",
+"note": "He knew 'they would not walk in uprightness, nor strive in righteousness'"
+}
+],
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Continuation of the binding of the spirits.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for He knew that they would not walk in uprightness",
+"gloss": "for He knew that they would not walk in uprightness",
+"class": "causal",
+"who": "God (reason for teaching medicines)"
+},
+{
+"marker": "other",
+"heb": "that they might be subject before Satan on the earth",
+"gloss": "that they might be subject before Satan on the earth",
+"class": "purpose",
+"who": "the angels/God (leaving the tenth)"
+}
+],
+"keyTerms": [
+{
+"lemma": "medicines",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Satan",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.12a",
+"ref": "Jub.10.12",
+"end": "Jub.10.14",
+"heb": "we explained to Noah all the medicines of their diseases … how he might heal them with herbs of the earth … Noah wrote down all things in a book as we instructed him concerning every kind of medicine … he gave all that he had written to Shem, his eldest son; for he loved him exceedingly above all his sons",
+"gloss": "we explained to Noah all the medicines of their diseases … how he might heal them with herbs of the earth … Noah wrote down all things in a book as we instructed him concerning every kind of medicine … he gave all that he had written to Shem, his eldest son; for he loved him exceedingly above all his sons",
+"claim": "The narrator states that the angels taught Noah remedies with herbs, that Noah wrote everything in a book as instructed, by which the evil spirits were held back from his sons, and that he gave the writing to Shem, whom he loved above all his sons.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Transmission of Noah's book to Shem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "how he might heal them with herbs of the earth",
+"gloss": "how he might heal them with herbs of the earth",
+"class": "purpose",
+"who": "the angels (teaching)"
+},
+{
+"marker": "other",
+"heb": "for he loved him exceedingly above all his sons",
+"gloss": "for he loved him exceedingly above all his sons",
+"class": "causal",
+"who": "Noah (giving the book to Shem)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "he loved him exceedingly above all his sons",
+"note": "Noah's love for Shem is ranked above that for his other sons"
+},
+"links": [
+{
+"ref": "Jub.21.10",
+"type": "callback",
+"note": "the 'words of Noah' cited by Abraham as written source",
+"to": [
+"Jub.21.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "book",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wrote",
+"gloss": "English (translation)"
+},
+{
+"lemma": "medicines",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.15a",
+"ref": "Jub.10.15",
+"end": "Jub.10.17",
+"heb": "Noah slept with his fathers, and was buried on Mount Lubar in the land of Ararat … Nine hundred and fifty years he completed in his life … he excelled the children of men save Enoch because of the righteousness, wherein he was perfect … Enoch's office was ordained for a testimony to the generations of the world, so that he should recount all the deeds of generation unto generation, till the day of judgment",
+"gloss": "Noah slept with his fathers, and was buried on Mount Lubar in the land of Ararat … Nine hundred and fifty years he completed in his life … he excelled the children of men save Enoch because of the righteousness, wherein he was perfect … Enoch's office was ordained for a testimony to the generations of the world, so that he should recount all the deeds of generation unto generation, till the day of judgment",
+"claim": "The narrator states that Noah died aged 950 years, was buried on Mount Lubar in Ararat, and surpassed all humans except Enoch in righteousness; Enoch's office was ordained as a testimony, to recount all deeds of every generation until the day of judgment.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Noah",
+"ref": "Jub.10.17",
+"note": "excelled the children of men in righteousness, 'wherein he was perfect'"
+},
+{
+"evaluator": "narrator",
+"of": "Enoch",
+"ref": "Jub.10.17",
+"note": "ranked above Noah; office ordained for testimony"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "death notice with age reckoned in jubilees, then evaluative comment"
+},
+"setting": "Death of Noah.",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that he should recount all the deeds of generation unto generation, till the day of judgment",
+"gloss": "so that he should recount all the deeds of generation unto generation, till the day of judgment",
+"class": "purpose",
+"who": "God (ordaining Enoch's office)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "he excelled the children of men save Enoch",
+"note": "Noah's righteousness is ranked above all humans except Enoch"
+},
+"links": [
+{
+"ref": "Gen.9.29",
+"type": "back_reference",
+"note": "Noah's total of 950 years = תְּשַׁע מֵאוֹת שָׁנָה וַחֲמִשִּׁים שָׁנָה",
+"to": [
+"Gen.9.28a"
+]
+},
+{
+"ref": "Gen.6.9",
+"type": "callback",
+"note": "Noah 'perfect' = תָּמִים",
+"to": [
+"Gen.6.9a"
+]
+},
+{
+"ref": "Jub.4.19",
+"type": "callback",
+"note": "Enoch's testimony (earlier in the book)",
+"to": [
+"Jub.4.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "righteousness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimony",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Lubar",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.18a",
+"ref": "Jub.10.18",
+"end": "Jub.10.21",
+"heb": "Peleg took to himself a wife, whose name was Lomna the daughter of Sina'ar … he called his name Reu; for he said: 'Behold the children of men have become evil through the wicked purpose of building for themselves a city and a tower in the land of Shinar.' … Go to, let us ascend thereby into heaven … they made brick with fire … asphalt which comes out of the sea … forty and three years were they building it … its height amounted to 5433 cubits and 2 palms",
+"gloss": "Peleg took to himself a wife, whose name was Lomna the daughter of Sina'ar … he called his name Reu; for he said: 'Behold the children of men have become evil through the wicked purpose of building for themselves a city and a tower in the land of Shinar.' … Go to, let us ascend thereby into heaven … they made brick with fire … asphalt which comes out of the sea … forty and three years were they building it … its height amounted to 5433 cubits and 2 palms",
+"claim": "The narrator states that Peleg named his son Reu because humans had become evil in building a city and tower in Shinar to ascend to heaven, and gives the building's materials (fired brick, asphalt), duration (43 years) and dimensions.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "Peleg",
+"of": "the children of men",
+"ref": "Jub.10.18",
+"note": "'have become evil through the wicked purpose of building'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with genealogical notice, name etiology and measurement list"
+},
+"setting": "Thirty-third jubilee; land of Shinar.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for he said: 'Behold the children of men have become evil",
+"gloss": "for he said: 'Behold the children of men have become evil",
+"class": "causal",
+"who": "Peleg (naming Reu)"
+}
+],
+"links": [
+{
+"ref": "Gen.11.3",
+"type": "back_reference",
+"note": "bricks burnt with fire and bitumen: לְבֵנִים … וַנִּשְׂרְפָה לִשְׂרֵפָה … הַחֵמָר",
+"to": [
+"Gen.11.2a"
+]
+},
+{
+"ref": "Gen.11.4",
+"type": "back_reference",
+"note": "'let us build ... a city and a tower' עִיר וּמִגְדָּל, 'its top in the heavens'",
+"to": [
+"Gen.11.2a"
+]
+}
+],
+"divergence": "Ethiopic manuscripts and editions differ on the tower's dimensions (unverified)",
+"metaCandidate": "Mesopotamian ziggurats (e.g. Etemenanki, Babylon); bitumen use in Mesopotamian brick construction",
+"flag": {
+"reason": "Measurements in 10.21 contain Charles's bracketed insertions ('of a brick', 'the extent of one wall was'); the figures and their reference are translator-dependent"
+},
+"keyTerms": [
+{
+"lemma": "tower",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Shinar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "asphalt",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.22a",
+"ref": "Jub.10.22",
+"end": "Jub.10.24",
+"heb": "Behold, they are one people, and (this) they begin to do, and now nothing will be withholden from them … let us go down and confound their language, that they may not understand one another's speech … one purpose will no longer abide with them till the day of judgment … the Lord descended, and we descended with him",
+"gloss": "Behold, they are one people, and (this) they begin to do, and now nothing will be withholden from them … let us go down and confound their language, that they may not understand one another's speech … one purpose will no longer abide with them till the day of judgment … the Lord descended, and we descended with him",
+"claim": "God tells the angels that the united people will be restrained in nothing and resolves to confound their language so that they cannot understand each other and be dispersed; the narrator states that the Lord and the angels descended, confounded their language, and building ceased.",
+"speaker": {
+"type": "god",
+"name": "the Lord God",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "the angels ('us')",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech in narrative",
+"criterion": "direct speech of God introduced by 'said unto us', followed by narrative fulfilment"
+},
+"setting": "Shinar; the angels as addressees.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they may not understand one another's speech",
+"gloss": "that they may not understand one another's speech",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.11.6",
+"type": "quotation",
+"note": "'one people … nothing will be withholden' = עַם אֶחָד … לֹא־יִבָּצֵר מֵהֶם",
+"to": [
+"Gen.11.6a"
+]
+},
+{
+"ref": "Gen.11.7",
+"type": "quotation",
+"note": "'let us go down and confound their language' = הָבָה נֵרְדָה וְנָבְלָה שָׁם שְׂפָתָם",
+"to": [
+"Gen.11.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "confound",
+"gloss": "English (translation)"
+},
+{
+"lemma": "language",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.25a",
+"ref": "Jub.10.25",
+"end": "Jub.10.27",
+"heb": "For this reason the whole land of Shinar is called Babel, because the Lord did there confound all the language of the children of men … the Lord sent a mighty wind against the tower and overthrew it upon the earth … between Asshur and Babylon in the land of Shinar … they called its name 'Overthrow'",
+"gloss": "For this reason the whole land of Shinar is called Babel, because the Lord did there confound all the language of the children of men … the Lord sent a mighty wind against the tower and overthrew it upon the earth … between Asshur and Babylon in the land of Shinar … they called its name 'Overthrow'",
+"claim": "The narrator states that Shinar is called Babel because the Lord confounded language there, that the Lord overthrew the tower with a wind, that it lay between Asshur and Babylon, and that the dispersion occurred in the 34th jubilee.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "etiology in narrative",
+"criterion": "name etiology formula 'for this reason ... is called'"
+},
+"setting": "Shinar; 34th jubilee.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because the Lord did there confound all the language of the children of men",
+"gloss": "because the Lord did there confound all the language of the children of men",
+"class": "causal",
+"who": "name etiology"
+}
+],
+"links": [
+{
+"ref": "Gen.11.9",
+"type": "back_reference",
+"note": "'therefore its name is called Babel, because there YHWH confounded' עַל־כֵּן קָרָא שְׁמָהּ בָּבֶל כִּי־שָׁם בָּלַל",
+"to": [
+"Gen.11.8a"
+]
+}
+],
+"metaCandidate": "Location of Babel between Asshur and Babylon; Mesopotamian temple-tower remains",
+"keyTerms": [
+{
+"lemma": "Babel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Overthrow",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.28a",
+"ref": "Jub.10.28",
+"end": "Jub.10.34",
+"heb": "Canaan saw the land of Lebanon to the river of Egypt, that it was very good, and he went not into the land of his inheritance … Thou hast settled in a land which is not thine, and which did not fall to us by lot … by sedition ye have settled, and by sedition will thy children fall … Dwell not in the dwelling of Shem … Cursed art thou, and cursed shalt thou be beyond all the sons of Noah … he did not hearken unto them … for this reason that land is named Canaan",
+"gloss": "Canaan saw the land of Lebanon to the river of Egypt, that it was very good, and he went not into the land of his inheritance … Thou hast settled in a land which is not thine, and which did not fall to us by lot … by sedition ye have settled, and by sedition will thy children fall … Dwell not in the dwelling of Shem … Cursed art thou, and cursed shalt thou be beyond all the sons of Noah … he did not hearken unto them … for this reason that land is named Canaan",
+"claim": "The narrator states that Canaan seized the land of Lebanon allotted to Shem instead of his own western lot; Ham, Cush and Mizraim warned and cursed him under the oath sworn before Noah, but he settled there, which is why the land is called Canaan.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "Ham, Cush and Mizraim",
+"of": "Canaan",
+"ref": "Jub.10.30",
+"note": "settled 'by sedition' in a land 'not thine'; cursed"
+},
+{
+"evaluator": "narrator",
+"of": "Canaan",
+"ref": "Jub.10.33",
+"note": "'he did not hearken unto them'"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with embedded speech of Ham and brothers containing curse formula"
+},
+"setting": "Post-Babel dispersion; land allotments among Noah's sons.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for this reason that land is named Canaan",
+"gloss": "for this reason that land is named Canaan",
+"class": "causal",
+"who": "name etiology"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "cursed shalt thou be beyond all the sons of Noah",
+"note": "Canaan's curse ranked above that of all Noah's sons"
+},
+"links": [
+{
+"ref": "Jub.8.10",
+"type": "back_reference",
+"note": "the division by lot and oath before Noah (earlier in the book)",
+"to": [
+"Jub.8.10a"
+]
+},
+{
+"ref": "Gen.9.25",
+"type": "callback",
+"note": "curse of Canaan אָרוּר כְּנָעַן",
+"to": [
+"Gen.9.24a"
+]
+}
+],
+"metaCandidate": "Levantine/Canaanite geography (Lebanon, Hamath, 'entering of Egypt')",
+"keyTerms": [
+{
+"lemma": "lot",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sedition",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cursed",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.10.35a",
+"ref": "Jub.10.35",
+"end": "Jub.10.36",
+"heb": "Madai saw the land of the sea and it did not please him … he dwelt in the land of Media, near to his wife's brother until this day … Media, after the name of their father Madai",
+"gloss": "Madai saw the land of the sea and it did not please him … he dwelt in the land of Media, near to his wife's brother until this day … Media, after the name of their father Madai",
+"claim": "The narrator states that Japheth's son Madai, displeased with his sea lot, obtained a portion from Ham, Asshur and Arpachshad and settled in Media, named after him.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "etiology in narrative",
+"criterion": "settlement notice with naming etiology"
+},
+"setting": "Dispersion of Japheth's line.",
+"links": [
+{
+"ref": "Gen.10.2",
+"type": "callback",
+"note": "Madai among sons of Japheth: מָדַי",
+"to": [
+"Gen.10.2a"
+]
+}
+],
+"metaCandidate": "Media/Medes in Assyrian and Persian records",
+"keyTerms": [
+{
+"lemma": "Media",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Madai",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.1a",
+"ref": "Jub.11.1",
+"end": "Jub.11.1",
+"heb": "Reu took to himself a wife, and her name was 'Ôrâ, the daughter of 'Ûr, the son of Kesed … he called his name Sêrôh",
+"gloss": "Reu took to himself a wife, and her name was 'Ôrâ, the daughter of 'Ûr, the son of Kesed … he called his name Sêrôh",
+"claim": "The narrator records Reu's marriage to 'Ora daughter of 'Ur son of Kesed and the birth of Seroh in the 35th jubilee.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "marriage-birth-naming notice with jubilee dating"
+},
+"setting": "35th jubilee.",
+"links": [
+{
+"ref": "Gen.11.20",
+"type": "back_reference",
+"note": "Reu begets Serug: רְעוּ … אֶת־שְׂרוּג",
+"to": [
+"Gen.11.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Reu",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sêrôh",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.2a",
+"ref": "Jub.11.2",
+"end": "Jub.11.2",
+"heb": "the sons of Noah began to war on each other … to eat blood … to found the beginnings of kingdoms … to teach their sons war … to sell male and female slaves",
+"gloss": "the sons of Noah began to war on each other … to eat blood … to found the beginnings of kingdoms … to teach their sons war … to sell male and female slaves",
+"claim": "The narrator states that Noah's descendants began warfare, bloodshed, eating blood, fortified cities, kingdoms, arms and the sale of slaves, and all began to do evil.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Noah",
+"ref": "Jub.11.2",
+"note": "'all (began) to do evil'"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "catalogue of infinitives governed by 'began'"
+},
+"setting": "Generation of Reu.",
+"keyTerms": [
+{
+"lemma": "war",
+"gloss": "English (translation)"
+},
+{
+"lemma": "kingdoms",
+"gloss": "English (translation)"
+},
+{
+"lemma": "slaves",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.3a",
+"ref": "Jub.11.3",
+"end": "Jub.11.5",
+"heb": "'Ûr, the son of Kesed, built the city of 'Ara of the Chaldees … they made for themselves molten images … malignant spirits assisted and seduced (them) into committing transgression and uncleanness … the prince Mastêmâ exerted himself to do all this … For this reason he called the name of Sêrôh, Serug",
+"gloss": "'Ûr, the son of Kesed, built the city of 'Ara of the Chaldees … they made for themselves molten images … malignant spirits assisted and seduced (them) into committing transgression and uncleanness … the prince Mastêmâ exerted himself to do all this … For this reason he called the name of Sêrôh, Serug",
+"claim": "The narrator states that 'Ur son of Kesed built Ur of the Chaldees, that people made molten and graven images, that spirits sent by Mastema seduced them into sin and bloodshed, and that for this reason Seroh was called Serug.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the people of Ur",
+"ref": "Jub.11.3",
+"note": "idolatry; 'transgression and uncleanness'"
+},
+{
+"evaluator": "narrator",
+"of": "Mastema",
+"ref": "Jub.11.4",
+"note": "sends spirits 'to corrupt and destroy'"
+}
+],
+"subject": [
+"humanity",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with name etiology"
+},
+"setting": "Ur of the Chaldees.",
+"purposes": [
+{
+"marker": "other",
+"heb": "For this reason he called the name of Sêrôh, Serug, for every one turned to do all manner of sin",
+"gloss": "For this reason he called the name of Sêrôh, Serug, for every one turned to do all manner of sin",
+"class": "causal",
+"who": "name etiology"
+}
+],
+"metaCandidate": "Ur of the Chaldees (Tell el-Muqayyar); Mesopotamian cult images",
+"keyTerms": [
+{
+"lemma": "molten images",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Mastêmâ",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Serug",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.6a",
+"ref": "Jub.11.6",
+"end": "Jub.11.9",
+"heb": "he worshipped idols … her name was Melka, the daughter of Kaber … his father taught him the researches of the Chaldees to divine and augur, according to the signs of heaven … she bare him Terah",
+"gloss": "he worshipped idols … her name was Melka, the daughter of Kaber … his father taught him the researches of the Chaldees to divine and augur, according to the signs of heaven … she bare him Terah",
+"claim": "The narrator states that Serug worshipped idols and married Melka; his son Nahor was taught Chaldean divination by heavenly signs, married 'Ijaska and fathered Terah.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Serug",
+"ref": "Jub.11.6",
+"note": "'he worshipped idols'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "marriage-birth notices with jubilee dating"
+},
+"setting": "Ur of the Chaldees, 36th-37th jubilees.",
+"links": [
+{
+"ref": "Gen.11.22",
+"type": "back_reference",
+"note": "Serug begets Nahor, Nahor begets Terah: שְׂרוּג … נָחוֹר … תָּרַח",
+"to": [
+"Gen.11.12a"
+]
+}
+],
+"metaCandidate": "Babylonian celestial divination (Enuma Anu Enlil omen series)",
+"keyTerms": [
+{
+"lemma": "divine",
+"gloss": "English (translation)"
+},
+{
+"lemma": "augur",
+"gloss": "English (translation)"
+},
+{
+"lemma": "signs of heaven",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.10a",
+"ref": "Jub.11.10",
+"end": "Jub.11.12",
+"heb": "the prince Mastêmâ sent ravens and birds to devour the seed which was sown in the land, in order to destroy the land, and rob the children of men of their labours … for this reason he called his name Terah because the ravens and the birds reduced them to destitution … the years began to be barren, owing to the birds",
+"gloss": "the prince Mastêmâ sent ravens and birds to devour the seed which was sown in the land, in order to destroy the land, and rob the children of men of their labours … for this reason he called his name Terah because the ravens and the birds reduced them to destitution … the years began to be barren, owing to the birds",
+"claim": "The narrator states that Mastema sent ravens and birds to devour sown seed in order to destroy the land, that Terah was named for this destitution, and that years became barren.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Mastema",
+"ref": "Jub.11.10",
+"note": "sends birds to destroy the land"
+}
+],
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with name etiology"
+},
+"setting": "Generation of Nahor.",
+"purposes": [
+{
+"marker": "other",
+"heb": "in order to destroy the land, and rob the children of men of their labours",
+"gloss": "in order to destroy the land, and rob the children of men of their labours",
+"class": "purpose",
+"who": "Mastema"
+},
+{
+"marker": "other",
+"heb": "for this reason he called his name Terah because the ravens and the birds reduced them to destitution",
+"gloss": "for this reason he called his name Terah because the ravens and the birds reduced them to destitution",
+"class": "causal",
+"who": "name etiology"
+}
+],
+"keyTerms": [
+{
+"lemma": "ravens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Terah",
+"gloss": "English (translation)"
+},
+{
+"lemma": "barren",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.13a",
+"ref": "Jub.11.13",
+"end": "Jub.11.14",
+"heb": "Terah took to himself a wife, and her name was 'Edna, the daughter of 'Abram … he called his name Abram, by the name of the father of his mother … for he had died before his daughter had conceived a son",
+"gloss": "Terah took to himself a wife, and her name was 'Edna, the daughter of 'Abram … he called his name Abram, by the name of the father of his mother … for he had died before his daughter had conceived a son",
+"claim": "The narrator states that Terah married 'Edna daughter of 'Abram and named their son Abram after his maternal grandfather, who had died before the conception.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "marriage-birth-naming notice"
+},
+"setting": "39th jubilee.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for he had died before his daughter had conceived a son",
+"gloss": "for he had died before his daughter had conceived a son",
+"class": "causal",
+"who": "naming of Abram"
+}
+],
+"links": [
+{
+"ref": "Gen.11.26",
+"type": "back_reference",
+"note": "Terah begets Abram: תֶּרַח … אֶת־אַבְרָם",
+"to": [
+"Gen.11.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Abram",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.15a",
+"ref": "Jub.11.15",
+"end": "Jub.11.16",
+"heb": "the child began to understand the errors of the earth that all went astray after graven images … his father taught him writing … he separated himself from his father, that he might not worship idols with him … he began to pray to the Creator of all things that He might save him from the errors of the children of men",
+"gloss": "the child began to understand the errors of the earth that all went astray after graven images … his father taught him writing … he separated himself from his father, that he might not worship idols with him … he began to pray to the Creator of all things that He might save him from the errors of the children of men",
+"claim": "The narrator states that the young Abram recognized the world's error of idolatry, was taught writing by his father, separated from him so as not to worship idols, and prayed to the Creator to be saved from error.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Abram",
+"ref": "Jub.11.15",
+"note": "understood the errors of the earth"
+},
+{
+"evaluator": "narrator",
+"of": "the earth's inhabitants",
+"ref": "Jub.11.15",
+"note": "'all went astray after graven images'"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Abram at fourteen.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that he might not worship idols with him",
+"gloss": "that he might not worship idols with him",
+"class": "negative_purpose",
+"who": "Abram"
+},
+{
+"marker": "other",
+"heb": "that He might save him from the errors of the children of men",
+"gloss": "that He might save him from the errors of the children of men",
+"class": "purpose",
+"who": "Abram (prayer)"
+}
+],
+"keyTerms": [
+{
+"lemma": "errors",
+"gloss": "English (translation)"
+},
+{
+"lemma": "graven images",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Creator",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.17a",
+"ref": "Jub.11.17",
+"end": "Jub.11.21",
+"heb": "Abram ran to meet them before they settled on the ground … Descend not: return to the place whence ye came … he caused the clouds of ravens to turn back that day seventy times … his name became great in all the land of the Chaldees … that year they brought enough grain home and eat and were satisfied",
+"gloss": "Abram ran to meet them before they settled on the ground … Descend not: return to the place whence ye came … he caused the clouds of ravens to turn back that day seventy times … his name became great in all the land of the Chaldees … that year they brought enough grain home and eat and were satisfied",
+"claim": "The narrator states that the fourteen-year-old Abram turned back the ravens seventy times in one day by command, so that none settled on the land, his name became great among the Chaldeans, and that year the sowers harvested enough.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "all who were with him",
+"of": "Abram",
+"ref": "Jub.11.20",
+"note": "his name became great in all the land of the Chaldees"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain with brief direct command"
+},
+"setting": "Sowing season in Chaldea.",
+"links": [
+{
+"ref": "Gen.12.2",
+"type": "callback",
+"note": "'make thy name great' וַאֲגַדְּלָה שְׁמֶךָ (cf. Jub.12.23)",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ravens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seventy times",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.11.22a",
+"ref": "Jub.11.22",
+"end": "Jub.11.23",
+"heb": "Abram taught those who made implements for oxen … they made a vessel above the ground, facing the frame of the plough, in order to put the seed thereon … they no longer feared the ravens",
+"gloss": "Abram taught those who made implements for oxen … they made a vessel above the ground, facing the frame of the plough, in order to put the seed thereon … they no longer feared the ravens",
+"claim": "The narrator states that Abram taught wood-workers to fit a seed vessel above the plough so that seed fell onto the share and was buried, after which they no longer feared the birds.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Chaldea, first year of the fifth week.",
+"purposes": [
+{
+"marker": "other",
+"heb": "in order to put the seed thereon",
+"gloss": "in order to put the seed thereon",
+"class": "purpose",
+"who": "the artificers, as Abram taught"
+}
+],
+"metaCandidate": "Mesopotamian seeder-plough (depicted on Kassite-period seals; Old Babylonian 'Farmer's Instructions')",
+"keyTerms": [
+{
+"lemma": "plough",
+"gloss": "English (translation)"
+},
+{
+"lemma": "vessel",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.1a",
+"ref": "Jub.12.1",
+"end": "Jub.12.5",
+"heb": "What help and profit have we from those idols which thou dost worship … For there is no spirit in them, For they are dumb forms, and a misleading of the heart … Worship the God of heaven, Who causes the rain and the dew to descend on the earth … has created everything by His word, and all life is from before His face … they are the work of (men's) hands, and on your shoulders do ye bear them",
+"gloss": "What help and profit have we from those idols which thou dost worship … For there is no spirit in them, For they are dumb forms, and a misleading of the heart … Worship the God of heaven, Who causes the rain and the dew to descend on the earth … has created everything by His word, and all life is from before His face … they are the work of (men's) hands, and on your shoulders do ye bear them",
+"claim": "Abram tells Terah that idols have no spirit, are the work of hands and a shame and deception to their makers, and urges him to worship the God of heaven, who sends rain and dew and created everything by His word.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "Terah",
+"evaluations": [
+{
+"evaluator": "Abram",
+"of": "idols",
+"ref": "Jub.12.3",
+"note": "'no spirit in them', 'dumb forms', 'a great cause of shame'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech with rhetorical questions and prohibitions ('Worship them not')"
+},
+"setting": "Sixth week, seventh year; Ur of the Chaldees.",
+"links": [
+{
+"ref": "Jer.10.5",
+"type": "callback",
+"note": "idols carried on shoulders, unable to help: נָשׂוֹא יִנָּשׂוּא … לֹא יוּכְלוּ",
+"to": [
+"Jer.10.1a"
+]
+},
+{
+"ref": "Ps.115.4",
+"type": "callback",
+"note": "'the work of men's hands' מַעֲשֵׂה יְדֵי אָדָם",
+"to": [
+"Ps.115.4a"
+]
+},
+{
+"ref": "Jer.10.14",
+"type": "callback",
+"note": "'no spirit in them' וְלֹא־רוּחַ בָּם",
+"to": [
+"Jer.10.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "idols",
+"gloss": "English (translation)"
+},
+{
+"lemma": "spirit",
+"gloss": "English (translation)"
+},
+{
+"lemma": "word",
+"gloss": "English (translation)"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jub.12.1a -> Jer.10.5: לֹא יוּכְלוּ"
+]
+},
+{
+"id": "Jub.12.6a",
+"ref": "Jub.12.6",
+"end": "Jub.12.8",
+"heb": "I also know it, my son, but what shall I do with a people who have made me to serve before them … if I tell them the truth, they will slay me … Keep silent, my son, lest they slay thee … his two brothers, and they were angry with him",
+"gloss": "I also know it, my son, but what shall I do with a people who have made me to serve before them … if I tell them the truth, they will slay me … Keep silent, my son, lest they slay thee … his two brothers, and they were angry with him",
+"claim": "Terah replies that he knows the idols are worthless but fears being killed if he speaks, and tells Abram to keep silent; Abram's brothers were angry when he spoke to them, and he kept silent.",
+"speaker": {
+"type": "human",
+"name": "Terah",
+"mediator": null
+},
+"addressee": "Abram",
+"evaluations": [
+{
+"evaluator": "Terah",
+"of": "the people",
+"ref": "Jub.12.7",
+"note": "'their soul cleaves to them' (idols)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech reply in dialogue, then narrative"
+},
+"setting": "Ur of the Chaldees.",
+"purposes": [
+{
+"marker": "other",
+"heb": "lest they slay thee",
+"gloss": "lest they slay thee",
+"class": "negative_purpose",
+"who": "Terah (counsel of silence)"
+}
+],
+"keyTerms": [
+{
+"lemma": "truth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "keep silent",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.9a",
+"ref": "Jub.12.9",
+"end": "Jub.12.11",
+"heb": "Abram took to himself a wife, and her name was Sarai, the daughter of his father … he called his name Lot … Nahor, his brother, took to himself a wife",
+"gloss": "Abram took to himself a wife, and her name was Sarai, the daughter of his father … he called his name Lot … Nahor, his brother, took to himself a wife",
+"claim": "The narrator records that Abram married Sarai, his father's daughter, that Haran fathered Lot, and that Nahor married.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "marriage-birth notices with dating"
+},
+"setting": "40th jubilee.",
+"links": [
+{
+"ref": "Gen.20.12",
+"type": "callback",
+"note": "Sarai 'daughter of my father' בַּת־אָבִי",
+"to": [
+"Gen.20.11a"
+]
+},
+{
+"ref": "Gen.11.27",
+"type": "back_reference",
+"note": "Haran begot Lot וְהָרָן הוֹלִיד אֶת־לוֹט",
+"to": [
+"Gen.11.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Sarai",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Lot",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.12a",
+"ref": "Jub.12.12",
+"end": "Jub.12.14",
+"heb": "Abram arose by night, and burned the house of the idols … Haran hasted to save them, but the fire flamed over him, and he was burnt in the fire … he died in Ur of the Chaldees before Terah his father",
+"gloss": "Abram arose by night, and burned the house of the idols … Haran hasted to save them, but the fire flamed over him, and he was burnt in the fire … he died in Ur of the Chaldees before Terah his father",
+"claim": "The narrator states that at sixty Abram secretly burned the house of idols by night, and that Haran, trying to rescue the gods, was burned and died in Ur before his father.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Abram's sixtieth year, Ur.",
+"links": [
+{
+"ref": "Gen.11.28",
+"type": "back_reference",
+"note": "Haran died before Terah his father in Ur of the Chaldees: עַל־פְּנֵי תֶּרַח אָבִיו … בְּאוּר כַּשְׂדִּים",
+"to": [
+"Gen.11.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "house of the idols",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fire",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.15a",
+"ref": "Jub.12.15",
+"end": "Jub.12.15",
+"heb": "Terah went forth from Ur of the Chaldees, he and his sons, to go into the land of Lebanon and into the land of Canaan, and he dwelt in the land of Haran",
+"gloss": "Terah went forth from Ur of the Chaldees, he and his sons, to go into the land of Lebanon and into the land of Canaan, and he dwelt in the land of Haran",
+"claim": "The narrator states that Terah left Ur with his sons for Lebanon and Canaan but settled in Haran, where Abram lived with him two weeks of years.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "itinerary notice"
+},
+"setting": "Departure from Ur.",
+"links": [
+{
+"ref": "Gen.11.31",
+"type": "back_reference",
+"note": "Terah goes from Ur toward Canaan and settles in Haran: וַיָּבֹאוּ עַד־חָרָן וַיֵּשְׁבוּ שָׁם",
+"to": [
+"Gen.11.31a"
+]
+}
+],
+"metaCandidate": "Harran (Upper Mesopotamia) in cuneiform records",
+"keyTerms": [
+{
+"lemma": "Haran",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.16a",
+"ref": "Jub.12.16",
+"end": "Jub.12.18",
+"heb": "Abram sat up throughout the night on the new moon of the seventh month to observe the stars … in order to see what would be the character of the year with regard to the rains … All the signs of the stars, and the signs of the moon and of the sun are all in the hand of the Lord. Why do I search (them) out? … If He desires, He causes it to rain",
+"gloss": "Abram sat up throughout the night on the new moon of the seventh month to observe the stars … in order to see what would be the character of the year with regard to the rains … All the signs of the stars, and the signs of the moon and of the sun are all in the hand of the Lord. Why do I search (them) out? … If He desires, He causes it to rain",
+"claim": "The narrator states that Abram watched the stars to forecast the year's rain, then concluded that all heavenly signs are in the Lord's hand, who sends or withholds rain at will, and questioned his own search.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with first-person soliloquy"
+},
+"setting": "Haran, new moon of the seventh month.",
+"purposes": [
+{
+"marker": "other",
+"heb": "in order to see what would be the character of the year with regard to the rains",
+"gloss": "in order to see what would be the character of the year with regard to the rains",
+"class": "purpose",
+"who": "Abram"
+}
+],
+"metaCandidate": "Mesopotamian astrometeorology (weather omens from the new moon)",
+"keyTerms": [
+{
+"lemma": "signs",
+"gloss": "English (translation)"
+},
+{
+"lemma": "stars",
+"gloss": "English (translation)"
+},
+{
+"lemma": "rain",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.19a",
+"ref": "Jub.12.19",
+"end": "Jub.12.21",
+"heb": "My God, God Most High, Thou alone art my God, and Thee and Thy dominion have I chosen … Deliver me from the hands of evil spirits who have dominion over the thoughts of men's hearts … That we go not astray from henceforth and for evermore … that I may not walk in the deceitfulness of my heart",
+"gloss": "My God, God Most High, Thou alone art my God, and Thee and Thy dominion have I chosen … Deliver me from the hands of evil spirits who have dominion over the thoughts of men's hearts … That we go not astray from henceforth and for evermore … that I may not walk in the deceitfulness of my heart",
+"claim": "Abram prays to God Most High as his only God, whom he has chosen and who created all things, asking deliverance from evil spirits ruling human thoughts, permanence for himself and his seed, and guidance whether to return to Ur.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address to God with petitions"
+},
+"setting": "Night in Haran.",
+"purposes": [
+{
+"marker": "other",
+"heb": "That we go not astray from henceforth and for evermore",
+"gloss": "That we go not astray from henceforth and for evermore",
+"class": "negative_purpose",
+"who": "Abram (petition)"
+},
+{
+"marker": "other",
+"heb": "that I may not walk in the deceitfulness of my heart",
+"gloss": "that I may not walk in the deceitfulness of my heart",
+"class": "negative_purpose",
+"who": "Abram (petition)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "God Most High",
+"note": "superlative divine title 'Most High'"
+},
+"links": [
+{
+"ref": "Gen.14.19",
+"type": "callback",
+"note": "'God Most High' אֵל עֶלְיוֹן",
+"to": [
+"Gen.14.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "God Most High",
+"gloss": "English (translation)"
+},
+{
+"lemma": "evil spirits",
+"gloss": "English (translation)"
+},
+{
+"lemma": "dominion",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.22a",
+"ref": "Jub.12.22",
+"end": "Jub.12.24",
+"heb": "the word of the Lord was sent to him through me … Get thee up from thy country, and from thy kindred and from the house of thy father unto a land which I will show thee … in Thee shall all families of the earth be blessed … I will be a God to thee and thy son … I am thy God",
+"gloss": "the word of the Lord was sent to him through me … Get thee up from thy country, and from thy kindred and from the house of thy father unto a land which I will show thee … in Thee shall all families of the earth be blessed … I will be a God to thee and thy son … I am thy God",
+"claim": "The narrator (the angel) states that the word of the Lord came to Abram through him: God commands Abram to leave for a land He will show, promises a great nation, a great name and blessing for all families of the earth, and declares 'I am thy God' to him and his seed.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence"
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine speech through angelic mediator",
+"criterion": "messenger formula 'the word of the Lord was sent ... through me, saying' with first-person divine promises"
+},
+"setting": "Haran, after Abram's prayer.",
+"links": [
+{
+"ref": "Gen.12.1",
+"type": "quotation",
+"note": "לֶךְ־לְךָ מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ אֶל־הָאָרֶץ אֲשֶׁר אַרְאֶךָּ",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "quotation",
+"note": "וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה; blessing those who bless",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "callback",
+"note": "'to be a God to thee and thy seed' לִהְיוֹת לְךָ לֵאלֹהִים",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "word of the Lord",
+"gloss": "English (translation)"
+},
+{
+"lemma": "bless",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seed",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.25a",
+"ref": "Jub.12.25",
+"end": "Jub.12.27",
+"heb": "Open his mouth and his ears, that he may hear and speak with his mouth, with the language which has been revealed … for it had ceased from the mouths of all the children of men from the day of the overthrow … I began to speak with him in Hebrew in the tongue of the creation … he took the books of his fathers, and these were written in Hebrew, and he transcribed them … I made known to him that which he could not (understand)",
+"gloss": "Open his mouth and his ears, that he may hear and speak with his mouth, with the language which has been revealed … for it had ceased from the mouths of all the children of men from the day of the overthrow … I began to speak with him in Hebrew in the tongue of the creation … he took the books of his fathers, and these were written in Hebrew, and he transcribed them … I made known to him that which he could not (understand)",
+"claim": "The narrator states that the Lord God ordered the angel to open Abram's mouth and ears for the revealed language, lost to humankind since Babel; the angel spoke with him in Hebrew, 'the tongue of the creation', and Abram copied and studied his fathers' books, written in Hebrew, with the angel's help.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"the_text",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with embedded divine command and first-person angelic report"
+},
+"setting": "Haran; six rainy months of study.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that he may hear and speak with his mouth",
+"gloss": "that he may hear and speak with his mouth",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "for it had ceased from the mouths of all the children of men from the day of the overthrow",
+"gloss": "for it had ceased from the mouths of all the children of men from the day of the overthrow",
+"class": "causal",
+"who": "God (reason for opening Abram's mouth)"
+}
+],
+"links": [
+{
+"ref": "Jub.10.26",
+"type": "back_reference",
+"note": "'the overthrow (of Babel)'",
+"to": [
+"Jub.10.25a"
+]
+},
+{
+"ref": "Jub.10.13",
+"type": "callback",
+"note": "books of the fathers, cf. Noah's book given to Shem",
+"to": [
+"Jub.10.12a"
+]
+}
+],
+"flag": {
+"reason": "'the language which has been revealed' and the bracketed '(of Babel)', '(understand)' are Charles's renderings/insertions; the identification of the language as Hebrew is explicit in 12.26"
+},
+"keyTerms": [
+{
+"lemma": "Hebrew",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tongue of the creation",
+"gloss": "English (translation)"
+},
+{
+"lemma": "books of his fathers",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.12.28a",
+"ref": "Jub.12.28",
+"end": "Jub.12.31",
+"heb": "he would leave Haran to go into the land of Canaan to see it and return to him … May the eternal God make thy path straight … take Lot with thee, the son of Haran thy brother as thine own son … Nahor thy brother leave with me",
+"gloss": "he would leave Haran to go into the land of Canaan to see it and return to him … May the eternal God make thy path straight … take Lot with thee, the son of Haran thy brother as thine own son … Nahor thy brother leave with me",
+"claim": "Terah blesses Abram's journey to Canaan, praying the eternal God make his way straight and protect him, tells him to take Lot as his own son and, if the land pleases him, to come back for Terah; Nahor stays with Terah.",
+"speaker": {
+"type": "human",
+"name": "Terah",
+"mediator": null
+},
+"addressee": "Abram",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "blessing speech",
+"criterion": "optative blessing formulas ('May the eternal God ...', 'Go in peace') framing instructions"
+},
+"setting": "Haran, seventh year of the sixth week.",
+"keyTerms": [
+{
+"lemma": "eternal God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "peace",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.1a",
+"ref": "Jub.13.1",
+"end": "Jub.13.4",
+"heb": "Abram journeyed from Haran, and he took Sarai, his wife, and Lot … proceeded to Shechem, and dwelt near a lofty oak … To thee and to thy seed will I give this land … he built an altar there, and he offered thereon a burnt sacrifice to the Lord, who had appeared to him",
+"gloss": "Abram journeyed from Haran, and he took Sarai, his wife, and Lot … proceeded to Shechem, and dwelt near a lofty oak … To thee and to thy seed will I give this land … he built an altar there, and he offered thereon a burnt sacrifice to the Lord, who had appeared to him",
+"claim": "The narrator states that Abram went from Haran with Sarai and Lot by way of Asshur to Shechem by a lofty oak, where the Lord promised the land to him and his seed and Abram built an altar and offered a burnt sacrifice.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "itinerary narrative with embedded divine promise"
+},
+"setting": "Shechem.",
+"links": [
+{
+"ref": "Gen.12.6",
+"type": "back_reference",
+"note": "Shechem, the oak אֵלוֹן מוֹרֶה",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Gen.12.7",
+"type": "quotation",
+"note": "'to thy seed will I give this land' לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת",
+"to": [
+"Gen.12.6a"
+]
+}
+],
+"metaCandidate": "Shechem (Tell Balata)",
+"keyTerms": [
+{
+"lemma": "seed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "land",
+"gloss": "English (translation)"
+},
+{
+"lemma": "altar",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.5a",
+"ref": "Jub.13.5",
+"end": "Jub.13.9",
+"heb": "Bethel on the west and Ai on the east … the land was very wide and good, and everything grew thereon … he blessed the Lord who had led him out of Ur of the Chaldees … Thou, the eternal God, art my God … a burnt sacrifice unto the Lord that He should be with him and not forsake him all the days of his life",
+"gloss": "Bethel on the west and Ai on the east … the land was very wide and good, and everything grew thereon … he blessed the Lord who had led him out of Ur of the Chaldees … Thou, the eternal God, art my God … a burnt sacrifice unto the Lord that He should be with him and not forsake him all the days of his life",
+"claim": "The narrator states that Abram camped between Bethel and Ai, saw the land's abundance, blessed the Lord who had brought him from Ur, and on the new moon of the first month built an altar, confessed 'Thou, the eternal God, art my God' and sacrificed that God would be with him.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "itinerary narrative with first-person confession"
+},
+"setting": "Mountain between Bethel and Ai.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that He should be with him and not forsake him all the days of his life",
+"gloss": "that He should be with him and not forsake him all the days of his life",
+"class": "purpose",
+"who": "Abram (offering)"
+}
+],
+"links": [
+{
+"ref": "Gen.12.8",
+"type": "back_reference",
+"note": "Bethel on the west, Ai on the east: בֵּית־אֵל מִיָּם וְהָעַי מִקֶּדֶם",
+"to": [
+"Gen.12.8a"
+]
+}
+],
+"metaCandidate": "Bethel and Ai (et-Tell) sites",
+"flag": {
+"reason": "13.5 has a lacuna marked by dots in the file ('unto the mountain . . . Bethel'); the place description is incomplete"
+},
+"keyTerms": [
+{
+"lemma": "eternal God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "burnt sacrifice",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.10a",
+"ref": "Jub.13.10",
+"end": "Jub.13.12",
+"heb": "he came to Hebron and Hebron was built at that time … there was a famine in the land … Abram went into Egypt in the third year of the week … Tanais in Egypt was at that time built - seven years after Hebron",
+"gloss": "he came to Hebron and Hebron was built at that time … there was a famine in the land … Abram went into Egypt in the third year of the week … Tanais in Egypt was at that time built - seven years after Hebron",
+"claim": "The narrator states that Abram came to Hebron, then newly built, went to Bealoth, and because of famine entered Egypt, staying five years; Tanais in Egypt was built seven years after Hebron.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "itinerary narrative with chronological notice"
+},
+"setting": "Hebron, Negev, Egypt.",
+"links": [
+{
+"ref": "Num.13.22",
+"type": "callback",
+"note": "Hebron built seven years before Zoan of Egypt: וְחֶבְרוֹן שֶׁבַע שָׁנִים נִבְנְתָה לִפְנֵי צֹעַן מִצְרָיִם",
+"to": [
+"Num.13.21a"
+]
+},
+{
+"ref": "Gen.12.10",
+"type": "back_reference",
+"note": "famine and descent to Egypt: וַיְהִי רָעָב בָּאָרֶץ",
+"to": [
+"Gen.12.10a"
+]
+}
+],
+"metaCandidate": "Founding dates of Tanis (San el-Hagar) and Hebron; Egyptian records of Tanis",
+"ambiguity": "'Bealoth' is not identified by the text",
+"keyTerms": [
+{
+"lemma": "Hebron",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Tanais",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.13a",
+"ref": "Jub.13.13",
+"end": "Jub.13.15",
+"heb": "when Pharaoh seized Sarai, the wife of Abram that the Lord plagued Pharaoh and his house with great plagues because of Sarai … Abram was very glorious by reason of possessions … Pharaoh gave back Sarai … he blessed the Lord his God who had brought him back in peace",
+"gloss": "when Pharaoh seized Sarai, the wife of Abram that the Lord plagued Pharaoh and his house with great plagues because of Sarai … Abram was very glorious by reason of possessions … Pharaoh gave back Sarai … he blessed the Lord his God who had brought him back in peace",
+"claim": "The narrator states that when Pharaoh seized Sarai the Lord struck him and his house with great plagues; Abram became very wealthy, Pharaoh returned Sarai and sent him out, and Abram returned to his altar between Bethel and Ai and blessed God.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Egypt, after five years.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because of Sarai, Abram's wife",
+"gloss": "because of Sarai, Abram's wife",
+"class": "causal",
+"who": "the Lord (plagues)"
+}
+],
+"links": [
+{
+"ref": "Gen.12.17",
+"type": "back_reference",
+"note": "וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה נְגָעִים גְּדֹלִים … עַל־דְּבַר שָׂרַי אֵשֶׁת אַבְרָם",
+"to": [
+"Gen.12.17a"
+]
+},
+{
+"ref": "Gen.13.2",
+"type": "back_reference",
+"note": "Abram very rich in cattle, silver and gold",
+"to": [
+"Gen.13.1a"
+]
+}
+],
+"metaCandidate": "Genesis Apocryphon (1QapGen 19-20) retelling of Sarai in Egypt (Dead Sea Scrolls)",
+"keyTerms": [
+{
+"lemma": "plagues",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Pharaoh",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.16a",
+"ref": "Jub.13.16",
+"end": "Jub.13.18",
+"heb": "Thou, the most high God, art my God for ever and ever … Lot dwelt in Sodom, and the men of Sodom were sinners exceedingly … it grieved him in his heart that his brother's son had parted from him; for he had no children",
+"gloss": "Thou, the most high God, art my God for ever and ever … Lot dwelt in Sodom, and the men of Sodom were sinners exceedingly … it grieved him in his heart that his brother's son had parted from him; for he had no children",
+"claim": "The narrator states that Abram sacrificed again at the altar and confessed the most high God as his God for ever; Lot parted and settled in Sodom, whose men were great sinners, and Abram grieved because he was childless.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the men of Sodom",
+"ref": "Jub.13.17",
+"note": "'sinners exceedingly'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with first-person confession"
+},
+"setting": "41st jubilee.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for he had no children",
+"gloss": "for he had no children",
+"class": "causal",
+"who": "Abram's grief"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "the most high God",
+"note": "superlative title of God"
+},
+"links": [
+{
+"ref": "Gen.13.13",
+"type": "back_reference",
+"note": "men of Sodom wicked and sinners exceedingly: רָעִים וְחַטָּאִים לַיהוָה מְאֹד",
+"to": [
+"Gen.13.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "most high God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sinners",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.19a",
+"ref": "Jub.13.19",
+"end": "Jub.13.21",
+"heb": "Lift up thine eyes from the place where thou art dwelling, northward and southward, and westward and eastward … all the land which thou seest I will give to thee and to thy seed for ever … though a man may number the dust of the earth, yet thy seed shall not be numbered … for to thy seed will I give it",
+"gloss": "Lift up thine eyes from the place where thou art dwelling, northward and southward, and westward and eastward … all the land which thou seest I will give to thee and to thy seed for ever … though a man may number the dust of the earth, yet thy seed shall not be numbered … for to thy seed will I give it",
+"claim": "The Lord tells Abram, after Lot's departure, to look in all directions and walk through the land, promising all of it to him and his seed for ever and seed beyond number.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person divine promise introduced by 'the Lord said unto Abram'"
+},
+"setting": "Hebron; the year Lot was taken captive.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for to thy seed will I give it",
+"gloss": "for to thy seed will I give it",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.13.14",
+"type": "quotation",
+"note": "שָׂא נָא עֵינֶיךָ … צָפֹנָה וָנֶגְבָּה וָקֵדְמָה וָיָמָּה",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Gen.13.16",
+"type": "quotation",
+"note": "dust of the earth: אִם־יוּכַל אִישׁ לִמְנוֹת אֶת־עֲפַר הָאָרֶץ",
+"to": [
+"Gen.13.14a"
+]
+}
+],
+"flag": {
+"reason": "Jub.13.20 mixes 'sand of the sea' with Genesis's 'dust of the earth'; I record as given"
+},
+"keyTerms": [
+{
+"lemma": "land",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "dust",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.22a",
+"ref": "Jub.13.22",
+"end": "Jub.13.24",
+"heb": "came Chedorlaomer, king of Elam, and Amraphel, king of Shinar, and Arioch king of Sellasar, and Tergal, king of nations … they took captive Lot also … (Abram) armed his household servants",
+"gloss": "came Chedorlaomer, king of Elam, and Amraphel, king of Shinar, and Arioch king of Sellasar, and Tergal, king of nations … they took captive Lot also … (Abram) armed his household servants",
+"claim": "The narrator states that four eastern kings defeated Sodom and Gomorrah in the vale of Siddim, captured Lot and his goods, and that Abram, informed, armed his servants; the text then breaks off.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Vale of Siddim by the Salt Sea; Dan.",
+"links": [
+{
+"ref": "Gen.14.1",
+"type": "back_reference",
+"note": "list of kings: אַמְרָפֶל … אַרְיוֹךְ … כְּדָרְלָעֹמֶר … תִדְעָל",
+"to": [
+"Gen.14.1a"
+]
+},
+{
+"ref": "Gen.14.14",
+"type": "back_reference",
+"note": "Abram arms his trained servants",
+"to": [
+"Gen.14.13a"
+]
+}
+],
+"divergence": "Ethiopic text has a lacuna between 13.24 and 13.25 (Charles); content of the gap unknown",
+"metaCandidate": "Identification of Elamite and Mesopotamian kings (Chedorlaomer, Amraphel) with cuneiform names",
+"flag": {
+"reason": "Text breaks off at 13.24 (lacuna marked by dots); Abram's rescue of Lot and the Melchizedek episode are absent in the file"
+},
+"keyTerms": [
+{
+"lemma": "Chedorlaomer",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Siddim",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.25a",
+"ref": "Jub.13.25",
+"end": "Jub.13.27",
+"heb": "for Abram, and for his seed, a tenth of the first fruits to the Lord … the Lord ordained it as an ordinance for ever that they should give it to the priests who served before Him … to this law there is no limit of days … the tenth of everything, of the seed and of the wine and of the oil and of the cattle and of the sheep … He gave (it) unto His priests to eat and to drink with joy before Him",
+"gloss": "for Abram, and for his seed, a tenth of the first fruits to the Lord … the Lord ordained it as an ordinance for ever that they should give it to the priests who served before Him … to this law there is no limit of days … the tenth of everything, of the seed and of the wine and of the oil and of the cattle and of the sheep … He gave (it) unto His priests to eat and to drink with joy before Him",
+"claim": "The narrator states, after a gap, that a tenth of the first fruits belongs to the Lord, ordained as an eternal ordinance to be given to the priests who serve before Him, a law without limit of days covering seed, wine, oil, cattle and sheep.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "law in narrative",
+"criterion": "statutory formulas 'ordained it as an ordinance for ever', 'to this law there is no limit of days'"
+},
+"setting": "Following Abram's war (text broken).",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they should give it to the priests who served before Him",
+"gloss": "that they should give it to the priests who served before Him",
+"class": "content",
+"who": "the Lord's ordinance"
+},
+{
+"marker": "other",
+"heb": "that they should possess it for ever",
+"gloss": "that they should possess it for ever",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.14.20",
+"type": "callback",
+"note": "Abram gives a tenth of everything: מַעֲשֵׂר מִכֹּל",
+"to": [
+"Gen.14.17a"
+]
+},
+{
+"ref": "Num.18.21",
+"type": "callback",
+"note": "tithe given to Levites/priests for their service",
+"to": [
+"Num.18.21a"
+]
+},
+{
+"ref": "Deut.14.23",
+"type": "callback",
+"note": "eating the tithe of grain, wine, oil before the Lord: דְּגָנְךָ תִּירֹשְׁךָ וְיִצְהָרֶךָ",
+"to": [
+"Deut.14.22a"
+]
+}
+],
+"divergence": "Lacuna in the Ethiopic before 13.25 (Charles)",
+"flag": {
+"reason": "13.25 begins mid-sentence after a lacuna; the subject who gave the tenth (Abram to Melchizedek?) is lost"
+},
+"keyTerms": [
+{
+"lemma": "tenth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ordinance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "priests",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.13.28a",
+"ref": "Jub.13.28",
+"end": "Jub.13.29",
+"heb": "Our Lord Abram, give unto us the souls which thou hast rescued … I lift up my hands to the Most High God, that from a thread to a shoe-latchet I shall not take aught that is thine lest thou shouldst say, I have made Abram rich … Aner, Eschol, and Mamre. These shall take their portion",
+"gloss": "Our Lord Abram, give unto us the souls which thou hast rescued … I lift up my hands to the Most High God, that from a thread to a shoe-latchet I shall not take aught that is thine lest thou shouldst say, I have made Abram rich … Aner, Eschol, and Mamre. These shall take their portion",
+"claim": "The king of Sodom asks Abram for the rescued persons; Abram swears by the Most High God that he will take nothing of his, lest the king say he made Abram rich, except what the young men ate and the share of Aner, Eschol and Mamre.",
+"speaker": {
+"type": "human",
+"name": "Abram",
+"mediator": null
+},
+"addressee": "the king of Sodom",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue",
+"criterion": "direct speech with oath gesture formula 'I lift up my hands'"
+},
+"setting": "After the rescue of Lot.",
+"purposes": [
+{
+"marker": "other",
+"heb": "lest thou shouldst say, I have made Abram rich",
+"gloss": "lest thou shouldst say, I have made Abram rich",
+"class": "negative_purpose",
+"who": "Abram"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "the Most High God",
+"note": "superlative title of God in the oath"
+},
+"links": [
+{
+"ref": "Gen.14.22",
+"type": "quotation",
+"note": "הֲרִמֹתִי יָדִי אֶל־יְהוָה אֵל עֶלְיוֹן … אִם־מִחוּט וְעַד שְׂרוֹךְ־נַעַל … אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם",
+"to": [
+"Gen.14.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Most High God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "shoe-latchet",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.1a",
+"ref": "Jub.14.1",
+"end": "Jub.14.3",
+"heb": "the word of the Lord came to Abram in a dream, saying: 'Fear not, Abram; I am thy defender, and thy reward will be exceeding great.' … what wilt thou give me, seeing I go hence childless … one that will come out of thine own bowels; he will be thine heir",
+"gloss": "the word of the Lord came to Abram in a dream, saying: 'Fear not, Abram; I am thy defender, and thy reward will be exceeding great.' … what wilt thou give me, seeing I go hence childless … one that will come out of thine own bowels; he will be thine heir",
+"claim": "The narrator reports that the word of the Lord came to Abram in a dream, declaring 'I am thy defender' and promising great reward; Abram objects that he is childless with Eliezer as heir, and God answers that his own offspring will inherit.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "dialogue in dream",
+"criterion": "word-event formula 'the word of the Lord came to ... saying' with first-person self-description"
+},
+"setting": "New moon of the third month.",
+"links": [
+{
+"ref": "Gen.15.1",
+"type": "quotation",
+"note": "אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ שְׂכָרְךָ הַרְבֵּה מְאֹד",
+"to": [
+"Gen.15.1a"
+]
+},
+{
+"ref": "Gen.15.4",
+"type": "quotation",
+"note": "כִּי־אִם אֲשֶׁר יֵצֵא מִמֵּעֶיךָ הוּא יִירָשֶׁךָ",
+"to": [
+"Gen.15.4a"
+]
+}
+],
+"flag": {
+"reason": "'the son of Maseq ... is the Dammasek Eliezer' reproduces an obscure Hebrew phrase (Gen 15:2 בֶּן־מֶשֶׁק ... דַּמֶּשֶׂק אֱלִיעֶזֶר) in transliteration; meaning uncertain"
+},
+"keyTerms": [
+{
+"lemma": "defender",
+"gloss": "English (translation)"
+},
+{
+"lemma": "reward",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heir",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.4a",
+"ref": "Jub.14.4",
+"end": "Jub.14.6",
+"heb": "Look toward heaven and number the stars if thou art able to number them … So shall thy seed be … he believed in the Lord, and it was counted to him for righteousness",
+"gloss": "Look toward heaven and number the stars if thou art able to number them … So shall thy seed be … he believed in the Lord, and it was counted to him for righteousness",
+"claim": "God shows Abram the stars and promises seed as numerous; the narrator states that Abram believed the Lord and it was counted to him for righteousness.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Abram",
+"ref": "Jub.14.6",
+"note": "'it was counted to him for righteousness'"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with divine speech and narrator's evaluation"
+},
+"setting": "Night vision.",
+"links": [
+{
+"ref": "Gen.15.5",
+"type": "quotation",
+"note": "הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ",
+"to": [
+"Gen.15.4a"
+]
+},
+{
+"ref": "Gen.15.6",
+"type": "quotation",
+"note": "וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
+"to": [
+"Gen.15.6a"
+]
+},
+{
+"ref": "Rom.4.3",
+"type": "callback",
+"note": "later text cites the same Gen 15:6 wording",
+"to": [
+"Rom.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "believed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteousness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.7a",
+"ref": "Jub.14.7",
+"end": "Jub.14.8",
+"heb": "I am the Lord that brought thee out of Ur of the Chaldees, to give thee the land of the Canaanites to possess it for ever … I will be God unto thee and to thy seed after thee … whereby shall I know that I shall inherit (it)",
+"gloss": "I am the Lord that brought thee out of Ur of the Chaldees, to give thee the land of the Canaanites to possess it for ever … I will be God unto thee and to thy seed after thee … whereby shall I know that I shall inherit (it)",
+"claim": "God declares 'I am the Lord that brought thee out of Ur of the Chaldees', stating the purpose as giving Abram the land of the Canaanites for ever and being God to him and his seed; Abram asks for a sign.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine self-presentation",
+"criterion": "first-person self-identification formula 'I am the Lord that ...' with purpose infinitive"
+},
+"setting": "Continuation of the night vision.",
+"purposes": [
+{
+"marker": "other",
+"heb": "to give thee the land of the Canaanites to possess it for ever",
+"gloss": "to give thee the land of the Canaanites to possess it for ever",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Gen.15.7",
+"type": "quotation",
+"note": "אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים לָתֶת לְךָ",
+"to": [
+"Gen.15.7a"
+]
+},
+{
+"ref": "Gen.15.8",
+"type": "quotation",
+"note": "בַּמָּה אֵדַע כִּי אִירָשֶׁנָּה",
+"to": [
+"Gen.15.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "I am the Lord",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Ur",
+"gloss": "English (translation)"
+},
+{
+"lemma": "possess",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.9a",
+"ref": "Jub.14.9",
+"end": "Jub.14.12",
+"heb": "Take Me an heifer of three years, and a goat of three years, and a sheep of three years, and a turtle-dove, and a pigeon … he dwelt at the oak of Mamre, which is near Hebron … he poured their blood upon the altar, and divided them in the midst … Abram drove them away",
+"gloss": "Take Me an heifer of three years, and a goat of three years, and a sheep of three years, and a turtle-dove, and a pigeon … he dwelt at the oak of Mamre, which is near Hebron … he poured their blood upon the altar, and divided them in the midst … Abram drove them away",
+"claim": "God commands Abram to take a heifer, goat, sheep, turtle-dove and pigeon; the narrator states that at the oak of Mamre Abram built an altar, poured the blood on it, divided the animals but not the birds, and drove off birds of prey.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with divine command"
+},
+"setting": "Oak of Mamre near Hebron, mid-month.",
+"links": [
+{
+"ref": "Gen.15.9",
+"type": "quotation",
+"note": "עֶגְלָה מְשֻׁלֶּשֶׁת וְעֵז מְשֻׁלֶּשֶׁת וְאַיִל מְשֻׁלָּשׁ וְתֹר וְגוֹזָל",
+"to": [
+"Gen.15.9a"
+]
+},
+{
+"ref": "Gen.15.11",
+"type": "back_reference",
+"note": "birds of prey driven away: וַיַּשֵּׁב אֹתָם אַבְרָם",
+"to": [
+"Gen.15.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heifer",
+"gloss": "English (translation)"
+},
+{
+"lemma": "divided",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.13a",
+"ref": "Jub.14.13",
+"end": "Jub.14.16",
+"heb": "Know of a surety that thy seed shall be a stranger in a land (that is) not theirs, and they shall bring them into bondage, and afflict them four hundred years … the nation also to whom they will be in bondage will I judge … in the fourth generation they shall return hither; for the iniquity of the Amorites is not yet full",
+"gloss": "Know of a surety that thy seed shall be a stranger in a land (that is) not theirs, and they shall bring them into bondage, and afflict them four hundred years … the nation also to whom they will be in bondage will I judge … in the fourth generation they shall return hither; for the iniquity of the Amorites is not yet full",
+"claim": "In Abram's trance it is declared that his seed will be strangers and afflicted 400 years, that God will judge the oppressing nation, that they will leave with wealth, that Abram will die in peace, and that they will return in the fourth generation because the Amorites' iniquity is not yet full.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abram",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle in vision",
+"criterion": "prediction in second/third person after 'it was said unto Abram' during an ecstasy"
+},
+"setting": "Sunset; ecstasy and darkness fall on Abram.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for the iniquity of the Amorites is not yet full",
+"gloss": "for the iniquity of the Amorites is not yet full",
+"class": "causal",
+"who": "God (timing of the return)"
+}
+],
+"links": [
+{
+"ref": "Gen.15.13",
+"type": "quotation",
+"note": "יָדֹעַ תֵּדַע כִּי־גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם … אַרְבַּע מֵאוֹת שָׁנָה",
+"to": [
+"Gen.15.12a"
+]
+},
+{
+"ref": "Gen.15.16",
+"type": "quotation",
+"note": "כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה",
+"to": [
+"Gen.15.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "bondage",
+"gloss": "English (translation)"
+},
+{
+"lemma": "iniquity",
+"gloss": "English (translation)"
+},
+{
+"lemma": "four hundred years",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.17a",
+"ref": "Jub.14.17",
+"end": "Jub.14.20",
+"heb": "a furnace was smoking, and a flame of fire passed between the pieces … on that day the Lord made a covenant with Abram … from the river of Egypt unto the great river, the river Euphrates … we made a covenant with Abram, according as we had covenanted with Noah in this month … Abram renewed the festival and ordinance for himself for ever",
+"gloss": "a furnace was smoking, and a flame of fire passed between the pieces … on that day the Lord made a covenant with Abram … from the river of Egypt unto the great river, the river Euphrates … we made a covenant with Abram, according as we had covenanted with Noah in this month … Abram renewed the festival and ordinance for himself for ever",
+"claim": "The narrator states that a smoking furnace and flame passed between the pieces and the Lord covenanted the land from the river of Egypt to the Euphrates to Abram's seed; the angels made the covenant with Abram as with Noah in the same month, and Abram renewed the festival as an eternal ordinance.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"god_purposes",
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with embedded covenant grant listing peoples"
+},
+"setting": "Third month (cf. Jub.14.1).",
+"links": [
+{
+"ref": "Gen.15.17",
+"type": "back_reference",
+"note": "smoking furnace and torch passing between the pieces: תַנּוּר עָשָׁן וְלַפִּיד אֵשׁ",
+"to": [
+"Gen.15.17a"
+]
+},
+{
+"ref": "Gen.15.18",
+"type": "quotation",
+"note": "בַּיּוֹם הַהוּא כָּרַת יְהוָה אֶת־אַבְרָם בְּרִית … מִנְּהַר מִצְרַיִם עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת",
+"to": [
+"Gen.15.17a"
+]
+},
+{
+"ref": "Jub.6.17",
+"type": "back_reference",
+"note": "covenant with Noah in the third month (festival of weeks)",
+"to": [
+"Jub.6.17a"
+]
+}
+],
+"flag": {
+"reason": "File has an OCR artefact 'behold \\!' in 14.17; the list of peoples in 14.18 differs from Genesis (adds 'Phakorites', omits Hittites)"
+},
+"keyTerms": [
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Euphrates",
+"gloss": "English (translation)"
+},
+{
+"lemma": "festival",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.14.21a",
+"ref": "Jub.14.21",
+"end": "Jub.14.24",
+"heb": "he believed that he would have seed, but she did not bear … Go in unto Hagar, my Egyptian maid: it may be that I shall build up seed unto thee by her … he called his name Ishmael … this was the eighty-sixth year in the life of Abram",
+"gloss": "he believed that he would have seed, but she did not bear … Go in unto Hagar, my Egyptian maid: it may be that I shall build up seed unto thee by her … he called his name Ishmael … this was the eighty-sixth year in the life of Abram",
+"claim": "The narrator states that Abram told Sarai of the promise; Sarai, not bearing, gave Hagar her Egyptian maid to Abram as wife, and Hagar bore Ishmael in Abram's 86th year.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain with dialogue"
+},
+"setting": "Hebron.",
+"links": [
+{
+"ref": "Gen.16.2",
+"type": "quotation",
+"note": "בֹּא־נָא אֶל־שִׁפְחָתִי אוּלַי אִבָּנֶה מִמֶּנָּה",
+"to": [
+"Gen.16.1a"
+]
+},
+{
+"ref": "Gen.16.16",
+"type": "back_reference",
+"note": "Abram 86 years old at Ishmael's birth: בֶּן־שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים",
+"to": [
+"Gen.16.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Hagar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Ishmael",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.1a",
+"ref": "Jub.15.1",
+"end": "Jub.15.2",
+"heb": "Abram celebrated the feast of the first-fruits of the grain harvest … an heifer and a goat and a sheep on the altar as a burnt sacrifice unto the Lord",
+"gloss": "Abram celebrated the feast of the first-fruits of the grain harvest … an heifer and a goat and a sheep on the altar as a burnt sacrifice unto the Lord",
+"claim": "The narrator states that in the middle of the third month Abram celebrated the feast of first-fruits of the grain harvest with new offerings, burnt sacrifices, fruit and drink offerings and frankincense.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated narrative of ritual observance"
+},
+"setting": "Middle of the third month.",
+"links": [
+{
+"ref": "Jub.6.21",
+"type": "back_reference",
+"note": "feast of weeks/first-fruits ordained earlier in the book",
+"to": [
+"Jub.6.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "first-fruits",
+"gloss": "English (translation)"
+},
+{
+"lemma": "burnt sacrifice",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.3a",
+"ref": "Jub.15.3",
+"end": "Jub.15.10",
+"heb": "I am God Almighty; approve thyself before me and be thou perfect … thou shalt be the father of many nations … thy name from henceforth, even for ever, shall be Abraham. For the father of many nations have I made thee … for an eternal covenant, so that I may be a God unto thee, and to thy seed after thee … the land of Canaan, that thou mayst possess it for ever, and I will be their God",
+"gloss": "I am God Almighty; approve thyself before me and be thou perfect … thou shalt be the father of many nations … thy name from henceforth, even for ever, shall be Abraham. For the father of many nations have I made thee … for an eternal covenant, so that I may be a God unto thee, and to thy seed after thee … the land of Canaan, that thou mayst possess it for ever, and I will be their God",
+"claim": "God appears to Abram, declaring 'I am God Almighty', commanding him to be perfect, establishing an eternal covenant, renaming him Abraham because He has made him father of many nations, and promising the land of Canaan for ever and to be God to his seed.",
+"speaker": {
+"type": "god",
+"name": "God (the Lord)",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abram",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person divine self-identification and covenant formula"
+},
+"setting": "Same festival day (third month).",
+"purposes": [
+{
+"marker": "other",
+"heb": "For the father of many nations have I made thee",
+"gloss": "For the father of many nations have I made thee",
+"class": "causal",
+"who": "God (renaming)"
+},
+{
+"marker": "other",
+"heb": "so that I may be a God unto thee, and to thy seed after thee",
+"gloss": "so that I may be a God unto thee, and to thy seed after thee",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "that thou mayst possess it for ever",
+"gloss": "that thou mayst possess it for ever",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.17.1",
+"type": "quotation",
+"note": "אֲנִי־אֵל שַׁדַּי הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.17.5",
+"type": "quotation",
+"note": "כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "quotation",
+"note": "לִבְרִית עוֹלָם לִהְיוֹת לְךָ לֵאלֹהִים",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Gen.17.8",
+"type": "quotation",
+"note": "אֵת כָּל־אֶרֶץ כְּנַעַן לַאֲחֻזַּת עוֹלָם",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"flag": {
+"reason": "15.7 has a typo in the file ('buut'); 15.6 'my ordinance' renders what Genesis has as 'my covenant' (translator-dependent)"
+},
+"keyTerms": [
+{
+"lemma": "God Almighty",
+"gloss": "English (translation)"
+},
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Abraham",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.11a",
+"ref": "Jub.15.11",
+"end": "Jub.15.14",
+"heb": "circumcise ye every male among you … it shall be a token of an eternal covenant between Me and you … the child on the eighth day ye shall circumcise … that soul shall be cut off from his people, for he has broken My covenant",
+"gloss": "circumcise ye every male among you … it shall be a token of an eternal covenant between Me and you … the child on the eighth day ye shall circumcise … that soul shall be cut off from his people, for he has broken My covenant",
+"claim": "God commands Abraham and his seed to circumcise every male, house-born or bought, on the eighth day as the sign of an eternal covenant, and declares that the uncircumcised is cut off because he has broken the covenant.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abraham",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law in divine speech",
+"criterion": "second-person plural commands with casuistic penalty clause"
+},
+"setting": "Covenant speech continues.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for he has broken My covenant",
+"gloss": "for he has broken My covenant",
+"class": "causal",
+"who": "God (penalty)"
+}
+],
+"links": [
+{
+"ref": "Gen.17.10",
+"type": "quotation",
+"note": "הִמּוֹל לָכֶם כָּל־זָכָר",
+"to": [
+"Gen.17.9a"
+]
+},
+{
+"ref": "Gen.17.12",
+"type": "quotation",
+"note": "וּבֶן־שְׁמֹנַת יָמִים יִמּוֹל לָכֶם",
+"to": [
+"Gen.17.9a"
+]
+},
+{
+"ref": "Gen.17.14",
+"type": "quotation",
+"note": "וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ אֶת־בְּרִיתִי הֵפַר",
+"to": [
+"Gen.17.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "circumcise",
+"gloss": "English (translation)"
+},
+{
+"lemma": "token",
+"gloss": "English (translation)"
+},
+{
+"lemma": "eighth day",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.15a",
+"ref": "Jub.15.15",
+"end": "Jub.15.22",
+"heb": "Sarah shall be her name … Shall a son be born to him that is a hundred years old … O that Ishmael might live before thee … thou shalt call his name Isaac, and I will establish My covenant with him … as for Ishmael also have I heard thee … he shall beget twelve princes … God went up from Abraham",
+"gloss": "Sarah shall be her name … Shall a son be born to him that is a hundred years old … O that Ishmael might live before thee … thou shalt call his name Isaac, and I will establish My covenant with him … as for Ishmael also have I heard thee … he shall beget twelve princes … God went up from Abraham",
+"claim": "God renames Sarai as Sarah and promises Abraham a son by her; Abraham laughs inwardly at their ages and asks for Ishmael; God promises Isaac within the year, establishing the covenant with him, and blesses Ishmael with twelve princes and nationhood.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "angel of the presence (narrating)"
+},
+"addressee": "Abraham",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech of God and Abraham"
+},
+"setting": "Covenant scene.",
+"links": [
+{
+"ref": "Gen.17.15",
+"type": "quotation",
+"note": "לֹא־תִקְרָא אֶת־שְׁמָהּ שָׂרָי כִּי שָׂרָה שְׁמָהּ",
+"to": [
+"Gen.17.15a"
+]
+},
+{
+"ref": "Gen.17.18",
+"type": "quotation",
+"note": "לוּ יִשְׁמָעֵאל יִחְיֶה לְפָנֶיךָ",
+"to": [
+"Gen.17.17a"
+]
+},
+{
+"ref": "Gen.17.20",
+"type": "quotation",
+"note": "שְׁנֵים־עָשָׂר נְשִׂיאִם יוֹלִיד",
+"to": [
+"Gen.17.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Sarah",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Isaac",
+"gloss": "English (translation)"
+},
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.23a",
+"ref": "Jub.15.23",
+"end": "Jub.15.24",
+"heb": "Abraham did according as God had said unto him … on the selfsame day was Abraham circumcised",
+"gloss": "Abraham did according as God had said unto him … on the selfsame day was Abraham circumcised",
+"claim": "The narrator states that Abraham obeyed, circumcising Ishmael and every male of his house, and was himself circumcised on the same day.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Abraham",
+"ref": "Jub.15.23",
+"note": "did 'according as God had said'"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "execution report matching command"
+},
+"setting": "Same day.",
+"links": [
+{
+"ref": "Gen.17.26",
+"type": "quotation",
+"note": "בְּעֶצֶם הַיּוֹם הַזֶּה נִמּוֹל אַבְרָהָם",
+"to": [
+"Gen.17.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "circumcised",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.25a",
+"ref": "Jub.15.25",
+"end": "Jub.15.26",
+"heb": "This law is for all the generations for ever … for it is an eternal ordinance, ordained and written on the heavenly tablets … belongs not to the children of the covenant which the Lord made with Abraham, but to the children of destruction … he has broken the covenant of the Lord our God",
+"gloss": "This law is for all the generations for ever … for it is an eternal ordinance, ordained and written on the heavenly tablets … belongs not to the children of the covenant which the Lord made with Abraham, but to the children of destruction … he has broken the covenant of the Lord our God",
+"claim": "The narrator declares the eighth-day circumcision law eternal and written on the heavenly tablets, without omission of a day, and that every uncircumcised male belongs to the children of destruction, not of the covenant.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the uncircumcised",
+"ref": "Jub.15.26",
+"note": "'children of destruction'"
+}
+],
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "legal commentary",
+"criterion": "angelic legal ruling with 'written on the heavenly tablets' formula"
+},
+"setting": "Commentary to Moses on the circumcision episode.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for it is an eternal ordinance, ordained and written on the heavenly tablets",
+"gloss": "for it is an eternal ordinance, ordained and written on the heavenly tablets",
+"class": "causal",
+"who": "the law's permanence"
+},
+{
+"marker": "other",
+"heb": "for he has broken the covenant of the Lord our God",
+"gloss": "for he has broken the covenant of the Lord our God",
+"class": "causal",
+"who": "the penalty"
+}
+],
+"flag": {
+"reason": "'there is no circumcision of the days' is obscure in Charles's English (apparently 'no shortening of the days'); reading uncertain"
+},
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "eternal ordinance",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.27a",
+"ref": "Jub.15.27",
+"end": "Jub.15.29",
+"heb": "all the angels of the presence and all the angels of sanctification have been so created from the day of their creation … He hath sanctified Israel, that they should be with Him and with His holy angels … let them observe the sign of this covenant for their generations as an eternal ordinance, and they will not be rooted out of the land",
+"gloss": "all the angels of the presence and all the angels of sanctification have been so created from the day of their creation … He hath sanctified Israel, that they should be with Him and with His holy angels … let them observe the sign of this covenant for their generations as an eternal ordinance, and they will not be rooted out of the land",
+"claim": "The narrator states that the angels of the presence and of sanctification were created so (circumcised) from their creation, that God sanctified Israel to be with Him and the holy angels, and instructs Moses to command Israel to keep the sign so that they are not rooted out of the land.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"law",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "legal commentary",
+"criterion": "explanatory 'for' clause followed by second-person command to Moses"
+},
+"setting": "Angel to Moses.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they should be with Him and with His holy angels",
+"gloss": "that they should be with Him and with His holy angels",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "that they should observe it for ever among all the children of Israel",
+"gloss": "that they should observe it for ever among all the children of Israel",
+"class": "purpose",
+"who": "God (ordaining the command)"
+}
+],
+"flag": {
+"reason": "'so created' implies the angels' natural circumcision; the inference rests on Charles's rendering and context"
+},
+"keyTerms": [
+{
+"lemma": "angels of the presence",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sanctified",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sign",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.30a",
+"ref": "Jub.15.30",
+"end": "Jub.15.32",
+"heb": "Ishmael and his sons and his brothers and Esau, the Lord did not cause to approach Him … He chose Israel to be His people … over all hath He placed spirits in authority to lead them astray from Him … over Israel He did not appoint any angel or spirit, for He alone is their ruler … in order that He may preserve them and bless them, and that they may be His and He may be theirs",
+"gloss": "Ishmael and his sons and his brothers and Esau, the Lord did not cause to approach Him … He chose Israel to be His people … over all hath He placed spirits in authority to lead them astray from Him … over Israel He did not appoint any angel or spirit, for He alone is their ruler … in order that He may preserve them and bless them, and that they may be His and He may be theirs",
+"claim": "The narrator states that the Lord did not choose Ishmael, Keturah's sons or Esau, though Abraham's children, but chose and sanctified Israel; over all other nations He set spirits to lead them astray, but over Israel no angel or spirit, ruling them Himself so as to preserve and bless them.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "the Lord",
+"of": "Ishmael, his brothers and Esau",
+"ref": "Jub.15.30",
+"note": "not chosen 'because He knew them'"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "theological commentary",
+"criterion": "explanatory clauses introduced by 'for' with contrastive 'but'"
+},
+"setting": "Angel to Moses.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because He knew them",
+"gloss": "because He knew them",
+"class": "causal",
+"who": "the Lord (not choosing)"
+},
+{
+"marker": "other",
+"heb": "in order that He may preserve them and bless them",
+"gloss": "in order that He may preserve them and bless them",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "chose",
+"gloss": "English (translation)"
+},
+{
+"lemma": "spirits in authority",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ruler",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.15.33a",
+"ref": "Jub.15.33",
+"end": "Jub.15.34",
+"heb": "I announce unto thee that the children of Israel will not keep true to this ordinance … all of them, sons of Beliar, will leave their sons uncircumcised as they were born … there will be great wrath from the Lord against the children of Israel … so that they may be removed and rooted out of the land … there will no more be pardon or forgiveness unto them",
+"gloss": "I announce unto thee that the children of Israel will not keep true to this ordinance … all of them, sons of Beliar, will leave their sons uncircumcised as they were born … there will be great wrath from the Lord against the children of Israel … so that they may be removed and rooted out of the land … there will no more be pardon or forgiveness unto them",
+"claim": "The narrator announces to Moses that Israel will neglect circumcision, leaving sons uncircumcised as 'sons of Beliar', that great wrath from the Lord will follow because they forsake the covenant, so that they are rooted out of the land, with no pardon for this eternal error.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "angel of the presence",
+"of": "future Israelites who omit circumcision",
+"ref": "Jub.15.33",
+"note": "'sons of Beliar'; 'eternal error'"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prediction",
+"criterion": "first-person announcement 'I announce unto thee' with future-tense prediction"
+},
+"setting": "Angel to Moses at Sinai.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because they have forsaken His covenant and turned aside from His word",
+"gloss": "because they have forsaken His covenant and turned aside from His word",
+"class": "causal",
+"who": "the Lord (wrath)"
+},
+{
+"marker": "other",
+"heb": "so that they may be removed and rooted out of the land",
+"gloss": "so that they may be removed and rooted out of the land",
+"class": "result",
+"who": "consequence of the Lord's wrath"
+}
+],
+"metaCandidate": "Hellenistic-era neglect/epispasm of circumcision (cf. 1 Macc 1:15, 1:48)",
+"keyTerms": [
+{
+"lemma": "Beliar",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wrath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "forgiveness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.16.1a",
+"ref": "Jub.16.1",
+"end": "Jub.16.4",
+"heb": "we appeared unto Abraham, at the oak of Mamre … we announced to him that a son would be given to him by Sarah his wife … Sarah laughed … we told her the name of her son, as his name is ordained and written in the heavenly tablets, Isaac",
+"gloss": "we appeared unto Abraham, at the oak of Mamre … we announced to him that a son would be given to him by Sarah his wife … Sarah laughed … we told her the name of her son, as his name is ordained and written in the heavenly tablets, Isaac",
+"claim": "The narrator states that the angels appeared to Abraham at Mamre on the new moon of the fourth month and announced a son by Sarah; Sarah laughed, was admonished, denied it, and was told the son's name, Isaac, written in the heavenly tablets, and that she would conceive by their return.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "the angels",
+"of": "Sarah",
+"ref": "Jub.16.2",
+"note": "admonished; she denied that she had laughed"
+}
+],
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "first-person plural angelic narrative"
+},
+"setting": "Oak of Mamre, new moon of the fourth month.",
+"links": [
+{
+"ref": "Gen.18.10",
+"type": "back_reference",
+"note": "'a son to Sarah thy wife' וְהִנֵּה־בֵן לְשָׂרָה אִשְׁתֶּךָ",
+"to": [
+"Gen.18.9a"
+]
+},
+{
+"ref": "Gen.18.15",
+"type": "back_reference",
+"note": "Sarah denied, saying 'I did not laugh' וַתְּכַחֵשׁ שָׂרָה",
+"to": [
+"Gen.18.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Isaac",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.16.5a",
+"ref": "Jub.16.5",
+"end": "Jub.16.6",
+"heb": "the Lord executed his judgments on Sodom, and Gomorrah, and Zeboim, and all the region of the Jordan … He burned them with fire and brimstone, and destroyed them until this day … they are wicked and sinners exceedingly, and that they defile themselves and commit fornication in their flesh … God will execute judgment on the places where they have done according to the uncleanness of the Sodomites",
+"gloss": "the Lord executed his judgments on Sodom, and Gomorrah, and Zeboim, and all the region of the Jordan … He burned them with fire and brimstone, and destroyed them until this day … they are wicked and sinners exceedingly, and that they defile themselves and commit fornication in their flesh … God will execute judgment on the places where they have done according to the uncleanness of the Sodomites",
+"claim": "The narrator states that in this month the Lord judged Sodom, Gomorrah, Zeboim and the Jordan region with fire and brimstone because of their wickedness and sexual uncleanness, and that God will judge likewise any place that acts like Sodom.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the people of Sodom",
+"ref": "Jub.16.5",
+"note": "'wicked and sinners exceedingly'; fornication and uncleanness"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative with angel's aside to Moses ('as I have declared unto thee') and general prediction"
+},
+"setting": "Fourth month.",
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "back_reference",
+"note": "fire and brimstone on Sodom and Gomorrah: גָּפְרִית וָאֵשׁ",
+"to": [
+"Gen.19.23a"
+]
+}
+],
+"metaCandidate": "Dead Sea region destruction sites (e.g. Bab edh-Dhra, Tall el-Hammam proposals)",
+"keyTerms": [
+{
+"lemma": "judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "brimstone",
+"gloss": "English (translation)"
+},
+{
+"lemma": "uncleanness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.16.7a",
+"ref": "Jub.16.7",
+"end": "Jub.16.9",
+"heb": "Lot we saved; for God remembered Abraham … he and his daughters committed sin upon the earth, such as had not been on the earth since the days of Adam till his time … it was commanded and engraven concerning all his seed, on the heavenly tablets, to remove them and root them out",
+"gloss": "Lot we saved; for God remembered Abraham … he and his daughters committed sin upon the earth, such as had not been on the earth since the days of Adam till his time … it was commanded and engraven concerning all his seed, on the heavenly tablets, to remove them and root them out",
+"claim": "The narrator states that the angels saved Lot because God remembered Abraham; Lot and his daughters committed a sin unprecedented since Adam, and the uprooting of all his seed on the day of condemnation is engraved on the heavenly tablets.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Lot and his daughters",
+"ref": "Jub.16.8",
+"note": "committed sin unequalled since Adam"
+}
+],
+"subject": [
+"god_purposes",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "narrative chain ('And ... and ...') with dated jubilee/week/year notices"
+},
+"setting": "Aftermath of Sodom.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for God remembered Abraham",
+"gloss": "for God remembered Abraham",
+"class": "causal",
+"who": "God (saving Lot)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "such as had not been on the earth since the days of Adam till his time",
+"note": "Lot's sin is ranked as unequalled since Adam"
+},
+"links": [
+{
+"ref": "Gen.19.29",
+"type": "quotation",
+"note": "וַיִּזְכֹּר אֱלֹהִים אֶת־אַבְרָהָם וַיְשַׁלַּח אֶת־לוֹט מִתּוֹךְ הַהֲפֵכָה",
+"to": [
+"Gen.19.27a"
+]
+},
+{
+"ref": "Gen.19.36",
+"type": "back_reference",
+"note": "daughters of Lot conceived by their father",
+"to": [
+"Gen.19.36a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "heavenly tablets",
+"gloss": "English (translation)"
+},
+{
+"lemma": "remembered",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.16.10a",
+"ref": "Jub.16.10",
+"end": "Jub.16.14",
+"heb": "dwelt between Kadesh and Shur in the mountains of Gerar … dwelt at the Well of the Oath … the Lord visited Sarah and did unto her as He had spoken … on the festival of the first fruits of the harvest, Isaac was born … he was the first that was circumcised according to the covenant which is ordained for ever",
+"gloss": "dwelt between Kadesh and Shur in the mountains of Gerar … dwelt at the Well of the Oath … the Lord visited Sarah and did unto her as He had spoken … on the festival of the first fruits of the harvest, Isaac was born … he was the first that was circumcised according to the covenant which is ordained for ever",
+"claim": "The narrator states that Abraham moved to Gerar and to the Well of the Oath; the Lord visited Sarah as He had said, Isaac was born in the middle of the third month on the festival of first fruits, and was the first circumcised on the eighth day under the eternal covenant.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"history_geography",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated itinerary and birth notice"
+},
+"setting": "Gerar and Beersheba ('Well of the Oath').",
+"links": [
+{
+"ref": "Gen.21.1",
+"type": "quotation",
+"note": "וַיהוָה פָּקַד אֶת־שָׂרָה … וַיַּעַשׂ יְהוָה לְשָׂרָה כַּאֲשֶׁר דִּבֵּר",
+"to": [
+"Gen.21.1a"
+]
+},
+{
+"ref": "Gen.21.4",
+"type": "back_reference",
+"note": "Abraham circumcised Isaac at eight days: בֶּן־שְׁמֹנַת יָמִים",
+"to": [
+"Gen.21.1a"
+]
+}
+],
+"metaCandidate": "Beersheba (Tel Sheba) and Gerar",
+"keyTerms": [
+{
+"lemma": "Well of the Oath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "first fruits",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "Jub.16.15a",
+"ref": "Jub.16.15",
+"end": "Jub.16.19",
+"heb": "he should not die till he should beget six sons more … in Isaac should his name and seed be called … all the seed of his sons should be Gentiles … from the sons of Isaac one should become a holy seed … he should become the portion of the Most High … a people for (His) possession above all nations and that it should become a kingdom and priests and a holy nation",
+"gloss": "he should not die till he should beget six sons more … in Isaac should his name and seed be called … all the seed of his sons should be Gentiles … from the sons of Isaac one should become a holy seed … he should become the portion of the Most High … a people for (His) possession above all nations and that it should become a kingdom and priests and a holy nation",
+"claim": "The narrator states that the angels returned to Abraham and announced the decrees concerning him: six more sons, his name and seed called in Isaac, his other sons' seed reckoned with the Gentiles, and one of Isaac's sons to be a holy seed, the Most High's portion, a people for His possession above all nations, a kingdom and priests and a holy nation.",
+"speaker": {
+"type": "narrator",
+"name": "angel of the presence",
+"mediator": null
+},
+"addressee": "Moses (frame of the book: the angel of the presence dictates to Moses)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "angelic announcement reported in indirect speech"
+},
+"setting": "Well of the Oath, seventh month.",
+"priority": {
+"kind": "ranking",
+"heb": "a people for (His) possession above all nations",
+"note": "the holy seed is set above all nations; God titled 'the Most High'"
+},
+"links": [
+{
+"ref": "Exod.19.5",
+"type": "callback",
+"note": "סְגֻלָּה מִכָּל־הָעַמִּים 'possession above all peoples'",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Exod.19.6",
+"type": "quotation",
+"note": "מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Gen.21.12",
+"type": "quotation",
+"note": "כִּי בְיִצְחָק יִקָּרֵא לְךָ זָרַע",
+"to": [
+"Gen.21.12a"
+]
+}
+],
+"flag": {
+"reason": "16.18 'all his seed had fallen into the possession of God' has an odd tense in Charles; and the referent of 'he' in 'he should become the portion' (Jacob/the holy seed) is inferred"
+},
+"keyTerms": [
+{
+"lemma": "holy seed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "portion of the Most High",
+"gloss": "English (translation)"
+},
+{
+"lemma": "kingdom and priests",
+"gloss": "English (translation)"
+}
+]
+}
+]

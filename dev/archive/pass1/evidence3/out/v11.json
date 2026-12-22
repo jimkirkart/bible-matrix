@@ -1,0 +1,2286 @@
+{
+ "batch": "v11",
+ "complete": true,
+ "booksDone": [
+  "Prov",
+  "Ruth",
+  "Song"
+ ],
+ "passages": {
+  "Prov.1.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "Egyptian wisdom instructions open with a superscription naming the author and his rank, such as the vizier Ptahhotep, or a king instructing his son, as in the Teaching for Merikare. The attribution of Proverbs to a king therefore follows an established convention of the genre. No inscription or document outside the Bible names Solomon, so his authorship cannot be tested against external evidence.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "A title naming a royal or high-ranking author, followed by the stated purpose of imparting instruction, discipline and right conduct to a son or pupil.",
+     "differs": "Proverbs is attributed to an Israelite king and grounds wisdom in the fear of YHWH (Prov 1.7). The Egyptian instructions are set within Egyptian court life and the order of Maat.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.1.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.1.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.1.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.1.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.1.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.1.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.2.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.2.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.2.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.3.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.4.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.4.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.4.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.4.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.5.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.5.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.6.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.6.30a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "laws_hammurabi",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "A Babylonian law collection, the Laws of Hammurabi, also sets restitution for theft as a multiple of the value stolen. Under §8 a thief of livestock or a boat pays thirtyfold if it belonged to a god or the palace and tenfold if it belonged to a commoner, and dies if he cannot pay. Under §129 the wronged husband decides whether his adulterous wife lives, and the king may then spare the man. This attests both the principle of multiple restitution and the husband's decisive role in adultery cases. No ancient Near Eastern code has a sevenfold rate, which Proverbs may use as a round figure for full restitution.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "middle_assyrian_laws",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "An Assyrian law collection, the Middle Assyrian Laws (Tablet A §§14-16), puts the punishment of a man caught with another's wife in the husband's hands. The husband may kill both, or treat the man as he treats his wife. This parallels Proverbs' statement that the jealous husband will not spare and will accept no ransom.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "hittite_laws",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Hittite Laws set theft compensation as multiples of the animal or goods taken, and they allow a husband who catches his wife in adultery to kill both parties without liability (§§197-198). This is independent ancient Near Eastern evidence for multiple restitution for theft and for the injured husband's right of vengeance in adultery.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.7.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.7.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "wenamun",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "An Egyptian literary report, the Story of Wenamun (Papyrus Pushkin 120), is set around the end of the twentieth dynasty. Among the goods sent from Egypt to the ruler of Byblos in payment for cedar it lists garments and rolls of fine Egyptian linen. It shows that Egyptian linen was a prized export in the Levant, as the woman's 'striped cloths of the yarn of Egypt' presuppose. The rare Hebrew word 'etun' in Prov 7.16 is usually taken as linen yarn, but its exact sense is uncertain.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "phoenician_cinnamon_flasks",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Chemical residue analysis of small Phoenician flasks from sites in Israel, dated to the early Iron Age (c. 11th to mid-9th century BCE), found cinnamaldehyde, a main component of cinnamon, in ten of twenty-seven vessels. Cinnamon grew only in South and Southeast Asia, so the authors suggest that cinnamon was already reaching the Levant by long-distance trade. This supports the plausibility of cinnamon as a perfume in Prov 7.17. The authors note that the identification depends on the compound deriving from cinnamon bark.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.7.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.8.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.9.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.9.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.9.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.9.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.10.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.10.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "judahite_weights",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Inscribed dome-shaped stone weights of the Judahite system (8th-6th century BCE) attest a standardised set of weights in shekels, half-shekels (beqa') and gerahs. Actual specimens vary somewhat from their nominal values. The weights show that honest and dishonest weighing was a real concern in Judahite trade.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, has a chapter on honest weighing.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 16 forbids tampering with the scales, falsifying the weights or reducing the parts of the measure, and calls this hateful to the god. Proverbs likewise calls false balances and divergent weights an abomination to YHWH.",
+     "differs": "Amenemope places the balance under the Egyptian deity Thoth, depicted as the baboon seated beside it. Proverbs speaks of YHWH alone. The relationship between the two texts is not argued here.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.11.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.11.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.12.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.13.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.14.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, forbids moving the boundary markers of fields and 'encroaching on the boundaries of a widow' (ch. 6). Proverbs speaks of YHWH establishing the widow's boundary.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Both treat the boundary of a widow's land as specially protected against encroachment by the powerful.",
+     "differs": "Proverbs states that YHWH himself sets the widow's boundary and tears down the house of the proud. Amenemope warns that the offender will be caught by the power of the Moon and urges the reader to fear the Lord of All. The relationship between the two texts is not argued here.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.15.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.15.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "judahite_weights",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Inscribed dome-shaped stone weights of the Judahite system (8th-6th century BCE) attest a standardised set of weights in shekels, half-shekels (beqa') and gerahs. Actual specimens vary somewhat from their nominal values. The weights show that honest and dishonest weighing was a real concern in Judahite trade. Such weights were carried in a bag or pouch, which fits the phrase 'all the weights of the bag' (16.11).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, associates just weighing with a deity (ch. 16-17).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 16 forbids tampering with the scales, falsifying the weights or reducing the parts of the measure, and calls this hateful to the god. Proverbs likewise calls false balances and divergent weights an abomination to YHWH.",
+     "differs": "Amenemope places the balance under the Egyptian deity Thoth, depicted as the baboon seated beside it. Proverbs speaks of YHWH alone. The relationship between the two texts is not argued here.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.16.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.16.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.17.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.17.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.18.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.19.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "judahite_weights",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Inscribed dome-shaped stone weights of the Judahite system (8th-6th century BCE) attest a standardised set of weights in shekels, half-shekels (beqa') and gerahs. Actual specimens vary somewhat from their nominal values. The weights show that honest and dishonest weighing was a real concern in Judahite trade. The 'divers weights and divers measures' of Prov 20.10 describe the practice of keeping two sets of weights.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, forbids altering weights and diminishing the measure (ch. 16-17).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 16 forbids tampering with the scales, falsifying the weights or reducing the parts of the measure, and calls this hateful to the god. Proverbs likewise calls false balances and divergent weights an abomination to YHWH.",
+     "differs": "Amenemope places the balance under the Egyptian deity Thoth, depicted as the baboon seated beside it. Proverbs speaks of YHWH alone. The relationship between the two texts is not argued here.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.20.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mesad_hashavyahu",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "A Hebrew petition ostracon from Mesad Hashavyahu (c. 630 BCE) records a harvest labourer's complaint to an official that his garment was seized by a superior who accused him of failing in his work. It shows that taking a man's garment as a security or penalty was a real practice in late Judah. The case concerns a labour dispute, not suretyship for a stranger.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.20.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "judahite_weights",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Inscribed dome-shaped stone weights of the Judahite system (8th-6th century BCE) attest a standardised set of weights in shekels, half-shekels (beqa') and gerahs. Actual specimens vary somewhat from their nominal values. The weights show that honest and dishonest weighing was a real concern in Judahite trade.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, forbids tampering with scales and weights (ch. 16).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 16 forbids tampering with the scales, falsifying the weights or reducing the parts of the measure, and calls this hateful to the god. Proverbs likewise calls false balances and divergent weights an abomination to YHWH.",
+     "differs": "Amenemope places the balance under the Egyptian deity Thoth, depicted as the baboon seated beside it. Proverbs speaks of YHWH alone. The relationship between the two texts is not argued here.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.20.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.20.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.21.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "historical",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, has close verbal parallels with Prov 22.17-24.22, as scholars have recognised since its publication in 1923-1924. Amenemope opens by telling the pupil to 'give your ears, hear the sayings, give your heart to understand them' and to keep them in the belly as 'a mooring post on your tongue' (ch. 1). This corresponds to Prov 22.17-18. The prologue states that its purpose is to enable the pupil to answer one who speaks and to reply to one who sends him (cf. 22.21). Its final chapter says 'look to these thirty chapters' (ch. 30). Prov 22.20 reads 'shilshom' ('formerly') in the written text and 'shalishim' ('officers' or 'excellent things') in the reading tradition. Since Amenemope was published, many scholars have emended the word to 'thirty (sayings)'. That emendation, and the nature and direction of the literary relationship, remain debated. Further parallels: Prov 22.22 with ch. 2, 22.24 with ch. 9, 22.28 and 23.10 with ch. 6, 22.29 with ch. 30, 23.1-3 with ch. 23, 23.4-5 with ch. 7 (riches flying away like birds), 23.6-8 with ch. 11, and 23.9 with ch. 21.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "A call to incline the ear and keep the words within, a written collection of a stated number of counsels ('thirty' in Amenemope and on the emended reading of Prov 22.20), and the aim of enabling the pupil to give a true answer to those who send him.",
+     "differs": "Proverbs states that the teaching is given 'that thy trust may be in YHWH' (22.19). Amenemope is addressed by a named Egyptian official to his son, within Egyptian religious and administrative life. Proverbs presents the sayings as 'words of the wise' without a named author. The Proverbs section does not reproduce Amenemope's order or full content and includes material with no Egyptian counterpart.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.22.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, opens its first counsel with 'Beware of robbing a wretch, of attacking a cripple' (ch. 2).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "A prohibition on robbing or oppressing the weak and poor, placed at the head of the collection of counsels.",
+     "differs": "Proverbs adds that YHWH will plead the cause of the poor and take the life of those who rob them, and places the oppression 'in the gate', the place of judgment in an Israelite town.",
+     "polemic": ""
+    },
+    {
+     "key": "ugaritic_texts",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Ugaritic epic of Aqhat (KTU 1.17 V 6-8) shows King Danel sitting at the entrance of the city gate, judging the cause of the widow and the case of the orphan. Late Bronze Age Levantine evidence thus attests the gate as the place where the cases of the weak were heard, as in 'crush the poor in the gate'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.22.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.22.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.22.28a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, has a chapter on boundary markers (ch. 6).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 6 forbids moving the markers on the borders of fields and shifting the measuring cord, and warns against encroaching on 'the boundaries of a widow'. Prov 22.28 and 23.10 likewise forbid removing the ancient landmark, and Prov 23.10 adds the fields of the fatherless.",
+     "differs": "In Proverbs the boundary is one 'which thy fathers have set', and the defender of the orphan is a strong 'redeemer' (go'el, 23.11). Amenemope invokes Egyptian deities. The relationship between the texts is not argued here.",
+     "polemic": ""
+    },
+    {
+     "key": "kudurru",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Babylonian kudurru stones recorded land grants and ended in curses on anyone who moved the boundary or altered the record. They attest the ancient Near Eastern custom of fixed boundary markers protected by sanctions.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.22.29a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, ends by saying that the scribe who is skilled in his office is found worthy to be a courtier (ch. 30).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Skill in one's work leads to service in the presence of the king or court rather than among obscure men.",
+     "differs": "Amenemope speaks specifically of the scribe in Egyptian administration. Proverbs speaks of any man diligent in his work.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.23.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, has a chapter on conduct at an official's table (ch. 23). The Instruction of Ptahhotep (maxim 7) gives similar counsel about dining with a superior.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Advice to restrain one's appetite when eating with a ruler or official, to look at what is set before one, and not to covet his food.",
+     "differs": "Proverbs uses the image of putting 'a knife to thy throat' and calls the ruler's dainties 'deceitful food'. The Egyptian texts are framed by Egyptian court etiquette.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.23.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_instructions",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Amenemope (British Museum papyrus EA 10474), an Egyptian wisdom text of the Ramesside period, has a chapter on boundary markers (ch. 6).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "Amenemope ch. 6 forbids moving the markers on the borders of fields and shifting the measuring cord, and warns against encroaching on 'the boundaries of a widow'. Prov 22.28 and 23.10 likewise forbid removing the ancient landmark, and Prov 23.10 adds the fields of the fatherless.",
+     "differs": "In Proverbs the boundary is one 'which thy fathers have set', and the defender of the orphan is a strong 'redeemer' (go'el, 23.11). Amenemope invokes Egyptian deities. The relationship between the texts is not argued here.",
+     "polemic": ""
+    },
+    {
+     "key": "kudurru",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Babylonian kudurru stones recorded land grants and ended in curses on anyone who moved the boundary or altered the record. They attest the ancient Near Eastern custom of fixed boundary markers protected by sanctions.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.23.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.23.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.23a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.24.23b": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.24.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hezekiah_bulla",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A clay seal impression found in the Ophel excavations south of the Temple Mount in Jerusalem reads 'Belonging to Hezekiah [son of] Ahaz king of Judah'. It directly attests Hezekiah as king of Judah. It says nothing about literary or scribal activity at his court.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The annals of Sennacherib name Hezekiah of Judah in the account of the campaign of 701 BCE, which independently attests his reign. The superscription's claim that 'the men of Hezekiah' copied the collection has no direct external attestation. Some scholars point to the spread of writing in late eighth-century Judah as a plausible setting, but this is debated.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.25.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.25.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.26.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mesad_hashavyahu",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "A Hebrew petition ostracon from Mesad Hashavyahu (c. 630 BCE) records a harvest labourer's complaint to an official that his garment was seized by a superior who accused him of failing in his work. It shows that taking a man's garment as a security or penalty was a real practice in late Judah. The case concerns a labour dispute, not suretyship for a stranger. Prov 27.13 repeats the instruction of Prov 20.16.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.27.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.27.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.28.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.29.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Assyrian royal inscriptions of Tiglath-pileser III (8th century BCE) list Mas'a among the Arabian peoples that paid tribute, alongside Tema and Saba. This attests a north Arabian group of that name, matching Massa son of Ishmael (Gen 25.14). Whether 'massa' in this superscription is a place or people name or the noun 'oracle' is disputed. If it is a gentilic, the external evidence attests the people but not the named individual, who is otherwise unknown.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.30.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.30.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Assyrian royal inscriptions of Tiglath-pileser III (8th century BCE) list Mas'a among the Arabian peoples that paid tribute, alongside Tema and Saba. This attests a north Arabian group of that name, matching Massa son of Ishmael (Gen 25.14). Whether 'massa' in this superscription is a place or people name or the noun 'oracle' is disputed. If it is a gentilic, the external evidence attests the people but not King Lemuel, who is otherwise unknown.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.31.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.31.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.31.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Prov.31.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ugaritic_texts",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Ugaritic epic of Aqhat (KTU 1.17 V 6-8) shows Danel sitting at the entrance of the city gate among the notables and judging cases. It attests the gate as the seat of elders and judges in the Late Bronze Age Levant, as Prov 31.23 assumes.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Prov.31.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Prov.31.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Ruth.1.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_topographical_lists",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "A relief of Ramesses II (13th century BCE) at Luxor names Moab among the regions of his campaigns. This attests Moab as a known territory east of the Dead Sea before or early in the period the narrative calls 'the days when the judges judged'.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "mesha_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Mesha Stele (c. 840 BCE) attests Moab as a kingdom with long-standing relations, including conflict, with Israel. It is later than the setting of Ruth. Settlement on the Moabite plateau in Iron Age I is thinner than in Iron Age II, and the dating of the Ruth narrative is debated.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "papyrus_anastasi_vi",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "An Egyptian model letter in Papyrus Anastasi VI (c. 1200 BCE) reports that Shasu from Edom were let past the fortress of Tjeku to the pools of Pithom 'to keep them alive and to keep their flocks alive'. It attests the practice of crossing into a neighbouring land to survive hardship. This parallels, but does not attest, the family's move to Moab in famine.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.1.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.1.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gezer_calendar",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Gezer Calendar (10th century BCE) lists the farming year. A month of barley harvest is followed by a month of 'harvest and measuring' (or 'harvest and feasting'), commonly taken as the wheat harvest. It attests the agricultural sequence the narrative assumes, with the barley harvest in spring preceding the wheat harvest. The reading of the word after 'harvest' is debated.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.2.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mesad_hashavyahu",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Mesad Hashavyahu ostracon (c. 630 BCE) is a petition from a harvest labourer who worked with fellow reapers under the authority of a superior and an official. It attests organised reaping crews under supervision in Judah, comparable to Boaz's reapers and 'the servant that was set over the reapers'. It is several centuries later than the setting of Ruth.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.2.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.2.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gezer_calendar",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Gezer Calendar (10th century BCE) lists the farming year. A month of barley harvest is followed by a month of 'harvest and measuring' (or 'harvest and feasting'), commonly taken as the wheat harvest. It attests the agricultural sequence the narrative assumes, with the barley harvest in spring preceding the wheat harvest. The reading of the word after 'harvest' is debated.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.3.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.3.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "middle_assyrian_laws",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Middle Assyrian Laws (Tablet A §41) describe a man making a woman his wife by veiling her before witnesses and declaring 'she is my wife'. This attests a symbolic act of covering that constitutes marriage. Ruth's request 'spread thy skirt over thy handmaid' is widely read as a request for marriage, and Ezek 16.8 uses the same gesture. The Assyrian rite is a public veiling, not the spreading of a garment's corner, so the parallel concerns the symbolism and not an identical custom.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.3.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.3.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.3.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.3.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.4.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ugaritic_texts",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Ugaritic epic of Aqhat (KTU 1.17 V 6-8) shows Danel sitting at the entrance of the city gate, judging the cause of the widow and the orphan. It attests the city gate as the place of legal proceedings in the Late Bronze Age Levant, as when Boaz convenes the elders at the gate.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.4.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "laws_eshnunna",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Laws of Eshnunna §39 provide that a man who is impoverished and sells his house may redeem it when the buyer offers it for sale. This attests the ancient Near Eastern principle that family property sold under hardship could be redeemed. In Ruth, by contrast, the right of redemption lies with the nearest kinsman ('go'el'), and the order of kinsmen matters. This differs from the Eshnunna provision, which gives the right to the original owner.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.4.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hittite_laws",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Hittite Laws (§193) provide that when a married man dies, his brother takes the widow, then his father, then his brother's son. They attest a custom by which a widow was married within her late husband's family. Ruth differs: the kinsman is not a brother, and the marriage is tied to the purchase of the field 'to raise up the name of the dead upon his inheritance'.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "middle_assyrian_laws",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Middle Assyrian Laws (Tablet A §§30, 33 and 43) provide that a widow, or a betrothed woman whose intended husband has died, may be given to another son of the father-in-law. They attest marriage within the deceased man's family as an ancient Near Eastern custom. They do not link it to land redemption, as Ruth 4.5 does.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.4.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "nuzi_texts",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "In 1940 E. A. Speiser drew attention to Nuzi texts (15th-14th century BCE) in which shoes or sandals, or a small payment described in such terms, are given alongside a property or legal transaction to validate it. He compared this with the sandal ceremony of Ruth 4.7. The interpretation of the Nuzi passages and their bearing on Ruth are disputed. The narrator presents the sandal ceremony as a custom of 'former time', which itself implies a later date of narration.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.4.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.4.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.4.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Ruth.4.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_dan_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Tel Dan Stele (9th century BCE), an Aramaic royal inscription, refers to the 'house of David' (bytdwd) as the ruling house of Judah. It attests a dynasty named after David within about a century and a half of his traditional date. It does not attest David's ancestry or the persons of this genealogy, none of whom is known from external sources.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Ruth.4.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_dan_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Tel Dan Stele (9th century BCE), an Aramaic royal inscription, refers to the 'house of David' (bytdwd) as the ruling house of Judah. It attests a dynasty named after David within about a century and a half of his traditional date. It does not attest David's ancestry or the persons of this genealogy, none of whom is known from external sources.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Song.1.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "egyptian_love_songs",
+     "relation": "cultural_parallel",
+     "claimKind": "historical",
+     "note": "Egyptian love songs of the New Kingdom, preserved in Papyrus Harris 500 (British Museum EA 10060) and Papyrus Chester Beatty I, are the nearest ancient corpus of love poetry to the Song. No source outside the Bible attests Solomon or any Solomonic love poetry. The phrase 'which is Solomon's' may express authorship, dedication or association, and its sense is debated.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "Alternating voices of lovers who call each other 'sister' and 'brother'. Garden, flower, perfume and animal imagery. Descriptions of the beloved's body. Lovesickness, separation and the search for the beloved.",
+     "differs": "The Egyptian songs are anonymous or set in Egyptian life. The Song is attributed to an Israelite king and refers to Jerusalem, its daughters and Israelite places. Neither assertion is supported by the other corpus.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Song.1.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.1.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.1.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.1.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.1.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.1.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.2.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.3.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Song.3.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "wenamun",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Egyptian Story of Wenamun recounts an Egyptian envoy's mission to Byblos to obtain cedar timber from Lebanon for the sacred barque of Amun. It shows that 'wood of Lebanon' was a prestige material sought by neighbouring courts for royal and sacred objects. It does not bear on Solomon's palanquin as such.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Assyrian royal inscriptions repeatedly record the felling and transport of cedar from the Lebanon and Amanus ranges for royal palaces and temples. They attest Lebanon timber as a royal luxury material in the first millennium BCE. They do not attest the object described here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Song.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.4.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.4.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.4.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.4.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.5.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.5.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.5.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.6.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.6.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.6.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Song.6.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.7.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.7.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.7.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.8.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.8.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.8.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Song.8.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "samaria_ostraca",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Samaria ostraca (early 8th century BCE) record deliveries of wine and oil to the royal centre at Samaria from named estates and districts. They attest the administration of vineyard produce for the crown. They do not mention Baal-hamon, which remains unidentified, or the thousand pieces of silver.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Song.8.13a": {
+   "historical": false,
+   "records": []
+  }
+ },
+ "newSources": [
+  {
+   "key": "wenamun",
+   "name": "Story (Report) of Wenamun, Papyrus Pushkin 120 (Moscow)",
+   "date": "set in the late 20th Dynasty (c. 1070s BCE); papyrus copy probably somewhat later, c. 1000 BCE",
+   "what": "An Egyptian narrative of an envoy of the temple of Amun sent to Byblos to obtain cedar for the god's barque. It lists the Egyptian goods, including gold and silver vessels, fine linen garments and rolls of papyrus, sent to the ruler Zakar-Baal in payment.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Story_of_Wenamun",
+     "label": "Wikipedia: Story of Wenamun"
+    }
+   ]
+  },
+  {
+   "key": "hezekiah_bulla",
+   "name": "Seal impression (bulla) of King Hezekiah from the Ophel, Jerusalem",
+   "date": "late 8th-early 7th century BCE (published 2015)",
+   "what": "A clay seal impression from the Ophel excavations in Jerusalem, inscribed in Paleo-Hebrew 'Belonging to Hezekiah [son of] Ahaz king of Judah'.",
+   "urls": [
+    {
+     "url": "https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx",
+     "label": "Israel Ministry of Foreign Affairs: Impression of King Hezekiah's royal seal discovered"
+    }
+   ]
+  },
+  {
+   "key": "phoenician_cinnamon_flasks",
+   "name": "Cinnamaldehyde residues in early Iron Age Phoenician flasks (Namdar, Gilboa, Neumann, Finkelstein and Weiner 2013)",
+   "date": "flasks c. 11th-mid 9th century BCE; study published 2013",
+   "what": "A gas chromatography-mass spectrometry study of 27 small Phoenician flasks from five sites in Israel, published in Mediterranean Archaeology and Archaeometry 13/2. It found cinnamaldehyde in ten of them and raises the possibility of early trade in cinnamon from South or Southeast Asia.",
+   "urls": [
+    {
+     "url": "https://cris.huji.ac.il/en/publications/cinnamaldehyde-in-early-iron-age-phoenician-flasks-raises-the-pos/",
+     "label": "Hebrew University research portal: Cinnamaldehyde in early Iron Age Phoenician flasks"
+    }
+   ]
+  },
+  {
+   "key": "egyptian_love_songs",
+   "name": "Egyptian love songs (Papyrus Harris 500, British Museum EA 10060; Papyrus Chester Beatty I)",
+   "date": "New Kingdom, c. 1300-1100 BCE",
+   "what": "Cycles of New Kingdom love poems in which lovers address each other as 'sister' and 'brother', using garden, perfume and nature imagery. They are the closest ancient corpus to the Song of Songs.",
+   "urls": [
+    {
+     "url": "https://www.britishmuseum.org/collection/object/Y_EA10060",
+     "label": "British Museum: papyrus EA 10060 (Papyrus Harris 500)"
+    }
+   ]
+  }
+ ]
+}

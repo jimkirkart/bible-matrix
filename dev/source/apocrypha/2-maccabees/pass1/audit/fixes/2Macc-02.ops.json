@@ -1,0 +1,198 @@
+{
+ "unit": "2Macc-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Macc.11.22a",
+   "field": "claim",
+   "value": "King Antiochus' letter to Lysias states that, his father having passed to the gods, the wish is that those of the kingdom, being undisturbed, attend 'to the care of the Jews' (πρὸς τὴν τῶν Ἰουδαίων ἐπιμελίαν, as the file reads at 11.23), and that he has heard the Jews reject his father's change to Greek ways and ask to keep their own customs.",
+   "reason": "The file's 11.23 reads 'πρὸς τὴν τῶν Ἰουδαίων ἐπιμελίαν'; the claim had silently followed a reading about the subjects' own affairs, which the Greek printed in the matrix does not contain."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.11.22a",
+   "field": "flag",
+   "value": {
+    "reason": "11.23 the file reads 'πρὸς τὴν τῶν Ἰουδαίων ἐπιμελίαν'; the English column ('attend upon his own affairs') presupposes a different reading (τῶν ἰδίων). The file's reading is not verified against the printed edition."
+   },
+   "reason": "The difference between the file's Greek and the reading followed by the English column was neither flagged nor disclosed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.10.37a",
+   "field": "ambiguity",
+   "value": "Timothy is said to be killed here; a Timothy appears again later in the book (12.2, 12.10, 12.18-24) without explanation.",
+   "reason": "Timothy reappears within this unit at 12.2, 12.10 and 12.18-24, so the statement that he reappears outside it was wrong."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.22a",
+   "field": "claim",
+   "value": "Judas prays that as the Master sent his angel in Hezekiah's time and killed 185,000 of Sennacherib's camp, so now the Sovereign of the heavens should send a good angel before them for fear and trembling, so that by the greatness of his arm those who come with blasphemy against his holy people may be struck with terror.",
+   "reason": "15.24 reads 'καταπλαγείησαν' ('let them be struck with terror'), not a petition to strike the blasphemers down."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.25a",
+   "field": "gloss",
+   "value": "with their hearts praying to God they laid low no less than thirty-five thousand, greatly gladdened by the care of God … they recognised Nicanor fallen in his full armour … they blessed the Sovereign in the ancestral tongue",
+   "reason": "The file's 15.27 reads 'ἐπιμελείᾳ' ('care'), as the entry's own flag records; the gloss rendered the other editions' ἐπιφανείᾳ and contradicted the flag."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.25a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "ἐπιμέλεια",
+     "gloss": "care"
+    },
+    {
+     "lemma": "εὐλογέω",
+     "gloss": "bless"
+    },
+    {
+     "lemma": "πάτριος",
+     "gloss": "ancestral"
+    }
+   ],
+   "reason": "The file's 15.27 has ἐπιμελείᾳ, not ἐπιφάνεια; the key term now matches the printed Greek and the flag."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.25a",
+   "field": "claim",
+   "value": "The narrator states that Nicanor's men advanced with trumpets and war songs, Judas's with invocation and prayers; fighting with hands and praying with hearts they killed no fewer than 35,000, gladdened by God's care, then found Nicanor dead in his armour and blessed the Sovereign in their ancestral language.",
+   "reason": "Brought into line with the file's 'ἐπιμελείᾳ' ('care') at 15.27."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.14.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρῶτον μὲν ... δεύτερον δέ' enumerates Alcimus' two motives in sequence and compares nothing; sequence words are not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.13.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὑπεροχὴν' in 13.6 describes an excess of crimes and sets nothing above anything else; no comparison is made."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.30a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρωταγωνιστής' is a title for Judas ('chief champion'); the text compares him with no one, so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.9.13a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "καλλίστοις ἀναθήμασιν κοσμήσειν",
+    "note": "Superlative καλλίστοις ('finest') offerings: the temple is to be adorned with the finest votive gifts."
+   },
+   "reason": "The superlative καλλίστοις is a valid ranking, but πολυπλάσια ('many times over') is a multiplicative, not a comparison; the note no longer ranks the restitution above what was taken."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.13.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὁ βασιλεὺς τῶν βασιλέων' is a divine title (13.4 reads 'ὁ δὲ βασιλεὺς τῶν βασιλέων'); the text makes no comparison with Antiochus, so the ranking is removed (its excerpt was also not verbatim)."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Macc.14.31a",
+   "ref": "2Macc.15.6",
+   "reason": "2Macc.15.6 ('μετὰ πάσης ἀσφαλείας ὑψαυχενῶν') shares no wording with 14.31-33 and the text draws no connection between them; the link was thematic only."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Macc.15.14a",
+   "ref": "Jer.1.1",
+   "reason": "Jer 1:1 ('דִּבְרֵי יִרְמְיָהוּ') shares only the name with 2 Macc 15.14 and lacks נָבִיא; the text points to no passage of Jeremiah, and the same-book callback to 2Macc.2.1 already records the prophet's earlier mention."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.11.34a",
+   "field": "metaCandidate",
+   "value": "Roman legates in the East, 164 BCE (Quintus Memmius, Titus Manius); identification of the envoys with known Roman officials unverified",
+   "reason": "The previous value asserted from memory that the names are unattested in Roman records; the identification is disputed and was not checked against sources."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.15.3a",
+   "field": "gloss",
+   "value": "the thrice-accursed one asked whether there is a sovereign in heaven who has commanded to keep the day of the sabbaths … There is the Lord, living, himself sovereign in heaven, who ordered to observe the seventh day … And I, he says, am sovereign on earth, who order to take up arms and fulfil the king's business … nevertheless he did not succeed in carrying out his cruel plan",
+   "reason": "τρισαλιτήριος is glossed 'thrice-accursed' at 2Macc.8.34a; the same epithet now carries the same gloss."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "9.5",
+   "english": "But the Lord Almighty, the God of Israel, smote him with an incurable and invisible plague: or as soon as he had spoken these words, a pain of the bowels that was remediless came upon him, and sore torments of the inner parts; [wording corrected; the digital source text reads \"God of Isreal\"]",
+   "reason": "Digital typo 'Isreal'; the printed KJV and the Greek (Ἰσραήλ) read Israel."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "10.30",
+   "english": "And took Maccabeus betwixt them, and covered him on every side with their weapons, and kept him safe, but shot arrows and lightnings against the enemies: so that being confounded with blindness, and full of trouble, they were killed. [wording corrected; the digital source text reads \"on every side weapons\"]",
+   "reason": "A word is dropped in the digital text; the printed KJV reads 'covered him on every side with their weapons' (Greek ταῖς ἑαυτῶν πανοπλίαις)."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "10.32",
+   "english": "As for Timotheus himself, he fled into a very strong hold, called Gazara, where Chereas was governor. [wording corrected; the digital source text reads \"called Gawra\"]",
+   "reason": "Digital slip 'Gawra'; the printed KJV reads Gazara (Greek Γάζαρα)."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "11.1",
+   "english": "Not long after this, Lysias the king’s protector and cousin, who also managed the affairs, took sore displeasure for the things that were done. [wording corrected; the digital source text reads \"Not long after the,\"]",
+   "reason": "Digital slip 'after the,'; the printed KJV reads 'Not long after this'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "14.9",
+   "english": "Wherefore, O king, seeing thou knowest all these things, be careful for the country, and our nation, which is pressed on every side, according to the clemency that thou readily shewest unto all. [wording corrected; the digital source text reads \"seeing knowest\"]",
+   "reason": "A word is dropped in the digital text; the printed KJV reads 'seeing thou knowest' (Greek ἐπεγνωκὼς σύ)."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "14.22",
+   "english": "Judas placed armed men ready in convenient places, lest some treachery should be suddenly practised by the enemies: so they made a peaceable conference. [wording corrected; the digital source text reads \"Ludas placed\"]",
+   "reason": "Digital typo 'Ludas'; the printed KJV and the Greek (Ἰούδας) read Judas."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "14.24",
+   "english": "And he would not willingly have Judas out of his sight: for he loved the man from his heart [wording corrected; the digital source text reads \"for he love the man\"]",
+   "reason": "Digital slip 'he love'; the printed KJV reads 'he loved the man'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "15.36",
+   "english": "And they ordained all with a common decree in no case to let that day pass without solemnity, but to celebrate the thirteenth day of the twelfth month, which in the Syrian tongue is called Adar, the day before Mardocheus’ day. [wording corrected; the digital source text reads \"the thirtieth day of the twelfth month\"]",
+   "reason": "The digital text reads 'thirtieth'; the printed KJV reads 'thirteenth', matching the Greek τρισκαιδεκάτην."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "11.29",
+   "english": "Menelaus declared unto us, that your desire was to return home, and to follow your own business: Wherefore they that will depart shall have safe conduct till the thirtieth day of Xanthicus with security. [English 11:29, 11:30] [wording corrected; the digital source text reads \"Menelaus declared unto us, that your desire was to return home, and to follow your own business:\" and gives KJV 11:30 on no line]",
+   "reason": "The ORIG line for 11.29 includes the text of 11.30 after an inline '30', but the English line lacked KJV 11:30; the KJV 11:30 wording is appended so that the English covers the Greek shown. The ORIG versification defect is already flagged on 2Macc.11.27a."
+  }
+ ],
+ "unitemised": []
+}

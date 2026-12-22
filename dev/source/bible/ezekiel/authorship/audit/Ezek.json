@@ -1,0 +1,28 @@
+{
+ "book": "Ezek",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The read lane has no position for the critical later-editing positions and Baba Bathra's Great Assembly, although the written lane records it; first reception on that position is therefore not plotted.",
+   "evidence": "Comparison of timeline.written and timeline.read positions.",
+   "proposed_fix": "Add the corresponding read position(s) with the same range and tiers as the written position(s), marked as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[8]",
+   "problem": "Ezek 33:21 'twelfth year' is recorded without noting that some witnesses (LXX, Syriac, per standard commentaries; auditor's knowledge, unverified) read 'eleventh year', which bears on the then-lane date (-586..-585).",
+   "evidence": "Local MT 33.21 reads 'twelfth year'.",
+   "proposed_fix": "Add an unresolved item: versional variant at 33:21 to be checked (BHS apparatus; Zimmerli)."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Canon-list witnesses (Melito, Origen, Jerome) and the rabbinic report on Hananiah b. Hezekiah (b. Shabbat 13b), which the record itself lists as unresolved, are absent from the witness list.",
+   "evidence": "Witness list; unresolved list.",
+   "proposed_fix": "Add with links in Pass 2."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

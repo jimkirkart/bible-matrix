@@ -1,0 +1,55 @@
+{
+ "unit": "Jonah-01",
+ "entries_examined": 13,
+ "verses_examined": 48,
+ "verdicts": {
+  "Jonah.1.1a": "ok",
+  "Jonah.1.4a": "ok",
+  "Jonah.1.7a": "ok",
+  "Jonah.1.11a": "minor",
+  "Jonah.2.1a": "ok",
+  "Jonah.2.3a": "minor",
+  "Jonah.2.8a": "minor",
+  "Jonah.3.1a": "minor",
+  "Jonah.3.5a": "minor",
+  "Jonah.3.10a": "minor",
+  "Jonah.4.1a": "major",
+  "Jonah.4.5a": "major",
+  "Jonah.4.10a": "minor"
+ },
+ "issues": [
+  {
+   "id": "Jonah.4.1a",
+   "criterion": 2,
+   "severity": "major",
+   "what": "YHWH's question הַהֵיטֵב חָרָה לָךְ is rendered only as 'is it good that you are angry?', silently resolving a well-known ambiguity in which הֵיטֵב (Hiphil infinitive absolute) may be adverbial ('are you very angry?'), which changes whether God questions the rightness or the intensity of Jonah's anger; no flag or ambiguity note.",
+   "evidence": "ORIG 4.4 הַהֵיטֵב חָרָה לָךְ; MORPH tags the form as infinitive absolute used adverbially elsewhere; entry gloss 'is it good that you are angry?'; claim 'YHWH asks whether his anger is good'; ENG 4.4 'Art thou greatly angry?'",
+   "source": "Jonah-01.text.tsv Jonah.4.4; Jonah-01.entries.json Jonah.4.1a",
+   "confidence": "medium"
+  },
+  {
+   "id": "Jonah.4.5a",
+   "criterion": 2,
+   "severity": "major",
+   "what": "The same הֵיטֵב ambiguity is silently resolved in 4.9, and the entry is internally inconsistent: the gloss makes Jonah reply 'it is good that I am angry, to death' while the claim has God ask whether the anger 'was right' and Jonah answer that he 'was angry enough to die' (the intensity reading); the flag covers only קִיקָיוֹן and חֲרִישִׁית.",
+   "evidence": "ORIG 4.9 הַהֵיטֵב חָרָה־לְךָ עַל־הַקִּיקָיוֹן וַיֹּאמֶר הֵיטֵב חָרָה־לִי עַד־מָוֶת; gloss 'it is good that I am angry, to death'; claim 'Jonah answered that he was angry enough to die'; ENG 'I am greatly angry, even unto death'",
+   "source": "Jonah-01.text.tsv Jonah.4.9; Jonah-01.entries.json Jonah.4.5a",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 10,
+ "minor_examples": [
+  "Jonah.3.5a: priority kind 'ranking' recorded for the merism מִגְּדוֹלָם וְעַד־קְטַנָּם ('from their greatest to their least'), which expresses totality, not a ranking; the note builds nothing on it.",
+  "Jonah.3.5a: the king's characterisation of his people's conduct (דַּרְכּוֹ הָרָעָה ... הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם) is not recorded in evaluations; heb excerpt ends mid-clause at וְלֹא while the gloss continues.",
+  "Jonah.3.10a: evaluations empty although God sees that the Ninevites 'turned from their evil way' and relents (the content is fully stated in the claim, so only the structured field is missing).",
+  "Jonah.2.3a: a divergence (Theodotion reading אֵיךְ for אַךְ in 2.5) is recorded but the entry carries no flag, contrary to brief rule 2.",
+  "Jonah.2.3a: claim omits the 2.5 statement 'I am driven out from before your eyes; yet I will again look toward your holy temple', although it is glossed.",
+  "Jonah.3.1a: link to Gen.19.25 typed 'callback' rests only on the common root הפך and theme ('cf. Sodom'); no explicit callback or rare word.",
+  "Jonah.2.8a: gloss 'vain idols' for הַבְלֵי־שָׁוְא ('empty vanities') imports a specific referent; חַסְדָּם ('their loyalty' / the loyalty due them) left without an ambiguity note.",
+  "Jonah.1.11a: claim omits the sailors' plea 'let us not perish for this man's life' (אַל־נָא נֹאבְדָה בְּנֶפֶשׁ הָאִישׁ הַזֶּה) and their failed rowing is only alluded to.",
+  "Jonah.4.10a: evaluations empty although YHWH evaluates Jonah's pity for the plant and describes the Ninevites as not knowing their right hand from their left.",
+  "Jonah.4.1a/4.5a: YHWH's questioning of Jonah's anger is not recorded as an evaluation (minor, additional to the major gloss issue)."
+ ],
+ "unit_observations": "Excerpts are verbatim (checked after NFC normalisation), all 48 verses are covered, and the English column matches the original verse for verse with no defect beyond the already-reported dropped article before LORD. Every cross-reference link (2Kgs 14.25, Matt 12.40, Pss 42.8, 120.1, 31.23, 31.7, 3.9, Joel 2.13-14, Jer 18.8, Exod 32.14, 34.6, 1Kgs 19.4) quotes wording that genuinely occurs in the target, apart from the thematic Gen 19.25 link. The main weakness is silent resolution of the הֵיטֵב crux in 4.4 and 4.9, and sparse use of the evaluations field.",
+ "auditor_uncertainty": "I did not verify the Theodotion reading (πῶς = אֵיךְ at 2.5) online; I believe it is a real, commonly cited apparatus note, so it is not reported as fabrication. The severity of the הֵיטֵב issue is a judgement: both renderings are standard, and some reviewers would rate the silent choice minor. Typing Jonah as 'human' rather than 'prophet' is consistent across the unit and defensible, so it is not reported."
+}

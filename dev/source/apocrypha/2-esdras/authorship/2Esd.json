@@ -1,0 +1,687 @@
+{
+ "book": "2Esd",
+ "name": "2 Esdras (4 Ezra 3-14, with 5 Ezra 1-2 and 6 Ezra 15-16)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "2 Esd 1:1-3",
+   "link": "https://www.biblegateway.com/passage/?search=2+Esdras+1%3A1&version=NRSVUE",
+   "states": "The second book of the prophet Esdras, son of Saraias ... son of Aaron, of the tribe of Levi, who was captive in the land of the Medes in the reign of Artaxerxes king of the Persians (KJV).",
+   "bearing": "Superscription of 5 Ezra (chs. 1-2) naming Ezra as the prophet and setting him under Artaxerxes."
+  },
+  {
+   "ref": "2 Esd 3:1",
+   "link": "https://www.biblegateway.com/passage/?search=2+Esdras+3%3A1&version=NRSVUE",
+   "states": "KJV: 'In the thirtieth year after the ruin of the city I was in Babylon, and lay troubled upon my bed.' NRSVUE adds 'I, Salathiel, who am also called Ezra'.",
+   "bearing": "The seer of 4 Ezra dates his visions to the thirtieth year after the destruction of the city and places himself in Babylon. The KJV text in the analyst's source lacks the Salathiel phrase; the difference is a textual or translational variant to be verified."
+  },
+  {
+   "ref": "2 Esd 14:37-48",
+   "link": "https://www.biblegateway.com/passage/?search=2+Esdras+14%3A44&version=NRSVUE",
+   "states": "Ezra dictates for forty days to five men; KJV 14:44: 'they wrote two hundred and four books'; 14:45-47: the first are to be published openly for worthy and unworthy, the seventy last kept for the wise among the people. (NRSVUE reads ninety-four books, i.e. 24 public and 70 reserved.)",
+   "bearing": "Self-testimony of Ezra's restoration of the burned scriptures and of a set of reserved books; the number is a textual variant (204 in KJV; 94 in NRSVUE)."
+  },
+  {
+   "ref": "2 Esd 15:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=2+Esdras+15%3A1&version=NRSVUE",
+   "states": "Speak in the ears of my people the words of prophecy which I will put in your mouth, says the Lord, and cause them to be written on paper, for they are faithful and true.",
+   "bearing": "Opening of 6 Ezra (chs. 15-16); the addressee is not named in these verses."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Ezra 7:1-10",
+   "link": "https://www.biblegateway.com/passage/?search=Ezra+7%3A1&version=NASB",
+   "states": "Ezra son of Seraiah, descended from Aaron, a scribe skilled in the law, came up from Babylon in the seventh year of Artaxerxes.",
+   "bearing": "The figure to whom 2 Esdras is attributed; the canonical Ezra is set in the reign of Artaxerxes, not thirty years after the destruction."
+  },
+  {
+   "ref": "Ezra 3:2; Hag 1:1; 1 Chr 3:17",
+   "link": "https://www.biblegateway.com/passage/?search=Ezra+3%3A2&version=NASB",
+   "states": "Shealtiel (Salathiel) is father of Zerubbabel and son of Jeconiah.",
+   "bearing": "The canon knows a Shealtiel of the exile generation; 4 Ezra's (NRSVUE) identification 'Salathiel who is also called Ezra' has no canonical counterpart."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Clement of Alexandria, Stromata 3.16",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to quote 4 Ezra 5:35 as 'Esdras the prophet'. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": "https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362",
+   "verified": "fetched; EWTN text of Stromata Books III-V, Book III chapter 16 (read at offset 100000, as the page exceeds 100,000 characters)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Epistle of Barnabas 12:1",
+   "tier": 4,
+   "date": "c. AD 100-135 (date debated)",
+   "states": "Reported by the auditor as a parallel to 4 Ezra 4:33 and 5:5; does not name Ezra. Not verified in this pass.",
+   "direct_or_inference": "Inference (parallel without attribution), if verified",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/12.1-12.11",
+   "verified": "fetched; English translation of Barnabas 12 (the page does not display verse numbers)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Latin manuscripts (e.g. Codex Sangermanensis, AD 822) and the Syriac (Ambrosian codex)",
+   "tier": 2,
+   "date": "9th century AD and earlier (dates not verified)",
+   "states": "Reported by the auditor as the material basis of the versional statements the record makes (via Stone). Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/Codex_Sangermanensis_I",
+   "verified": "fetched; reference article (Wikipedia, Codex Sangermanensis I); the Ambrosian Syriac codex is not named on the page",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Jerome, preface to Ezra",
+   "tier": 5,
+   "date": "c. AD 394 (post-AD 300 reception; date not verified)",
+   "states": "Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Against Vigilantius 6",
+   "tier": 5,
+   "date": "c. AD 406 (post-AD 300 reception)",
+   "states": "Reported by the auditor as a further rejection of the fourth book of Esdras. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.newadvent.org/fathers/3010.htm",
+   "verified": "fetched; NPNF translation of Jerome, Against Vigilantius",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The eagle vision's heads are the Flavian emperors; the work was composed in the time of Domitian (81-96), most likely in the last decade of the 1st century AD. The original was probably Hebrew; all eight surviving versions (Latin, Syriac, Ethiopic, Georgian, Armenian, two Arabic, Sahidic Coptic fragment) derive from a lost Greek. Chapters 1-2 and 15-16 are early Christian compositions found only in the Latin tradition.",
+   "holders": "M. E. Stone, Fourth Ezra (Hermeneia, 1990), introduction",
+   "basis": "Scholarly inference from internal evidence (eagle vision, chs. 11-12) and textual comparison.",
+   "tier": 6,
+   "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "4 Ezra (chs. 3-14) is a Jewish apocalypse written after the destruction of the Second Temple (AD 70), c. AD 81-96; the 'thirtieth year after the ruin of the city' (3:1) typologically maps 586 BC onto AD 70; 5 Ezra and 6 Ezra are Christian additions.",
+   "holders": "M. E. Stone (Hermeneia, fetched); Britannica, 'Second Book of Esdras'",
+   "basis": "Eagle vision; post-70 themes; versional evidence",
+   "tier": 6,
+   "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Origin and text of 6 Ezra.",
+   "holders": "T. A. Bergren, Sixth Ezra: The Text and Origin (OUP)",
+   "basis": "Textual study",
+   "tier": 6,
+   "link": "https://academic.oup.com/book/49953",
+   "verified": "fetched; publisher's page"
+  },
+  {
+   "position": "Recensions of 5 Ezra.",
+   "holders": "Robert A. Kraft, 'Towards Assessing the Latin Text of \"5 Ezra\": The \"Christian\" Connection' (essay, lengthened form dated 1985; posted on the author's University of Pennsylvania site)",
+   "basis": "Textual study",
+   "tier": 6,
+   "link": "https://ccat.sas.upenn.edu/gopher/other/journals/kraftpub/Recensions%20of%205%20Ezra",
+   "verified": "fetched; author's own posted essay (no journal or publisher given)"
+  },
+  {
+   "position": "Reference summary.",
+   "holders": "Encyclopaedia Britannica, 'Second Book of Esdras'",
+   "basis": "Reference",
+   "tier": 6,
+   "link": "https://www.britannica.com/topic/Second-Book-of-Esdras",
+   "verified": "fetched; reference article"
+  }
+ ],
+ "conflicts": [
+  "Setting: 2 Esd 3:1 puts the seer in Babylon thirty years after the destruction (c. 556 BC if the first destruction is meant), while 2 Esd 1:3 and canonical Ezra 7:1-8 set Ezra under Artaxerxes (5th or 4th c. BC). Recorded without harmonizing.",
+  "Identification of the seer: NRSVUE 3:1 'Salathiel, who is also called Ezra'; KJV 3:1 (analyst's source) has no name; canonical Shealtiel is Zerubbabel's father. Recorded. The auditor reports (unverified) that the Clementine Vulgate appendix (4 Esdras 3:1) reads 'ego Salathiel, qui et Esdras', which would make the KJV's lack of the name a translation choice rather than a textual variant; to be verified.",
+  "Number of books in 14:44: 204 (KJV) vs 94 (NRSVUE); the versions differ. Recorded as textual variant; not resolved.",
+  "Three layers: Jewish 4 Ezra (3-14) and Christian 5 Ezra (1-2) and 6 Ezra (15-16) (Stone, fetched). The book is not a single composition."
+ ],
+ "author": {
+  "summary": "Presented as Ezra (1:1; 14) / 'Salathiel called Ezra' (3:1 NRSVUE); pseudonymous by scholarly consensus; actual authors unknown (Jewish for 3-14; Christian for 1-2, 15-16).",
+  "detail": "The book presents itself as the visions and words of the prophet Ezra (1:1-3; 3:1; 14:1-48). 4 Ezra (3-14) is ascribed by scholarship to an unknown Jewish author writing after AD 70; chapters 1-2 (5 Ezra) and 15-16 (6 Ezra) are Christian compositions preserved only in Latin (Stone, fetched). The self-attribution is recorded as the text's claim; the scholarly judgement is recorded as inference from the eagle vision and the versional history."
+ },
+ "composition_date": {
+  "summary": "4 Ezra: c. AD 81-96 (Stone, from the eagle vision); 5 and 6 Ezra: later Christian additions (2nd-3rd c. AD reported).",
+  "detail": "The text's own date (thirtieth year after the destruction) is a narrative setting. Stone dates 4 Ezra to Domitian's reign, most likely the 90s AD, by identifying the eagle's heads (chs. 11-12) with the Flavian emperors. 5 Ezra and 6 Ezra are dated later (commonly 2nd and 3rd c. AD; not verified this pass)."
+ },
+ "original_audience": {
+  "summary": "4 Ezra: Ezra's people after the destruction (narrative); 14:45-47 distinguishes the public and 'the wise among the people'. Actual audience: Jews after AD 70 (inference).",
+  "detail": "Within the narrative Ezra addresses the people (12:40-50; 14:27-36), and the reserved books are for 'the wise among the people' (14:46). 5 Ezra addresses 'my people' who have forsaken God and turns to another people (1-2); 6 Ezra addresses God's people under coming judgements (15:1). The actual first audiences are inferred: Jews after AD 70 for 4 Ezra; Christians for 5 and 6 Ezra.",
+  "basis": "direct: 14:45-47, 15:1; inference: post-70 setting"
+ },
+ "purpose_then": {
+  "summary": "4 Ezra: wrestles with the justice of God after Zion's destruction and gives consolation through visions (3:1-3; 14). 5/6 Ezra: prophetic exhortation and warning (1:4-6; 15:1-4).",
+  "detail": "The seer states his distress at the desolation of Zion and the prosperity of Babylon (3:1-3) and the dialogues seek understanding of God's ways. 14:45-47 states the purpose of the books: the first to be read by worthy and unworthy, the seventy to be given to the wise, 'for in them is the spring of understanding'. 5 Ezra states its commission: to show the people their sins so they may tell their children (1:4-6)."
+ },
+ "function_in_corpus": {
+  "summary": "No canonical book cites it; it positions itself after Ezra and claims to account for the restoration of scripture (14).",
+  "detail": "No canonical book cites 2 Esdras. Its own chapter 14 presents Ezra as restoring the scriptures and reserved books, a statement about the corpus from within this book. The canonical Ezra (Ezra 7) supplies the figure; the canon says nothing of this book."
+ },
+ "certainty": [
+  {
+   "claim": "The book has three layers (4, 5 and 6 Ezra).",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Scholarly analysis of versions",
+   "confidence": "High"
+  },
+  {
+   "claim": "4 Ezra composed c. AD 81-96.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference from eagle vision",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Ezra wrote it.",
+   "tiers": "scripture (self-claim) vs modern critical scholarship",
+   "direct_or_inference": "Self-attribution; rejected by scholarship",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Number of books in 14:44.",
+   "tiers": "scripture (versions)",
+   "direct_or_inference": "Textual variant",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "2 Esd 14:44: establish the readings of Latin, Syriac, Ethiopic and other versions for 94/204/904.",
+  "2 Esd 3:1: whether the Salathiel phrase is absent from the KJV's Latin base or omitted by the translators.",
+  "Dates of 5 Ezra and 6 Ezra (Bergren; Kraft) not verified.",
+  "Verify the auditor-reported witnesses: Clement of Alexandria Stromata 3.16 (4 Ezra 5:35 as 'Esdras the prophet'), Barnabas 12:1, the Latin and Syriac manuscripts, Jerome's preface to Ezra and Against Vigilantius 7. If Clement is confirmed, add a written position 'upper bound: earliest attestation, Clement of Alexandria, c. AD 200' for 4 Ezra.",
+  "Data defect for the text pipeline: v2/data/text/2Esd.json 1:2 reads 'the son of Marimoth, the son of And he spake unto the of Borith' (an intrusion in the genealogy); the auditor reports the KJV as '... the son of Marimoth, the son of Arna, the son of Ozias, the son of Borith ...' (to be verified against a KJV Apocrypha edition)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -557,
+   "to": -358,
+   "basis": "Narrative settings: 4 Ezra 'thirtieth year after the ruin of the city' (3:1), conventionally 586 BC + 30; 5 Ezra 'reign of Artaxerxes' (1:3), Artaxerxes I or II not specified.",
+   "positions": [
+    {
+     "label": "4 Ezra setting: 30th year after the destruction of Jerusalem (3:1)",
+     "from": -557,
+     "to": -556,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "5 Ezra setting: reign of Artaxerxes (1:3), I or II",
+     "from": -465,
+     "to": -358,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 81,
+   "to": 300,
+   "basis": "4 Ezra Domitianic (Stone); 5 and 6 Ezra later Christian (not verified).",
+   "positions": [
+    {
+     "label": "4 Ezra, reign of Domitian (Stone)",
+     "from": 81,
+     "to": 96,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "5 Ezra and 6 Ezra, Christian additions (reported range; Bergren; Kraft; not verified)",
+     "from": 100,
+     "to": 300,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": 81,
+   "to": 300,
+   "basis": "Not directly attested; inferred first readers.",
+   "positions": [
+    {
+     "label": "4 Ezra: Jewish readers after AD 70 (analyst's reckoning, mirroring Stone's composition date)",
+     "from": 81,
+     "to": 96,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "5/6 Ezra: Christian readers (analyst's reckoning, mirroring the reported composition range)",
+     "from": 100,
+     "to": 300,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Presented as Ezra; 4 Ezra (3-14) by unknown Jew post-70; 5/6 Ezra (1-2, 15-16) Christian",
+  "certainty": "Self-attribution contested; 4 Ezra c. AD 81-96 (Stone, moderate)",
+  "basis": "Seer in Babylon 'thirtieth year after the ruin of the city' (3:1). Stone (Hermeneia): eagle vision points to Domitian; Hebrew original, lost Greek, eight versions; chs. 1-2 and 15-16 Christian, Latin only. 14:44 reads 204 (KJV) / 94 (NRSVUE) books.",
+  "audience": "Narrative: Ezra's people and 'the wise' (14:46); actual: Jews after AD 70 (4 Ezra), Christians (5/6 Ezra), inferred",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 3.16 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported (by the analyst in Pass 1 and by the auditor) to quote 4 Ezra 5:35 as 'Esdras the prophet'. Not verified in this pass; no link established. Evidence: Not established (Direct if verified).",
+    "link": "https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362",
+    "verified": "fetched; EWTN text of Stromata Books III-V, Book III chapter 16 (read at offset 100000, as the page exceeds 100,000 characters)"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Epistle of Barnabas 12:1 (c. AD 100-135 (date debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor as a parallel to 4 Ezra 4:33 and 5:5; does not name Ezra. Not verified in this pass. Evidence: Inference (parallel without attribution), if verified.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/12.1-12.11",
+    "verified": "fetched; English translation of Barnabas 12 (the page does not display verse numbers)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Latin manuscripts (e.g. Codex Sangermanensis, AD 822) and the Syriac (Ambrosian codex) (9th century AD and earlier (dates not verified)). Source type: material evidence. Reported by the auditor as the material basis of the versional statements the record makes (via Stone). Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Codex_Sangermanensis_I",
+    "verified": "fetched; reference article (Wikipedia, Codex Sangermanensis I); the Ambrosian Syriac codex is not named on the page"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Jerome, preface to Ezra (c. AD 394 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Against Vigilantius 6 (c. AD 406 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor as a further rejection of the fourth book of Esdras. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/3010.htm",
+    "verified": "fetched; NPNF translation of Jerome, Against Vigilantius"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: The eagle vision's heads are the Flavian emperors; the work was composed in the time of Domitian (81-96), most likely in the last decade of the 1st century AD. The original was probably Hebrew; all … Held by: M. E. Stone, Fourth Ezra (Hermeneia, 1990), introduction. Basis: Scholarly inference from internal evidence (eagle vision, chs. 11-12) and textual comparison.",
+    "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: 4 Ezra (chs. 3-14) is a Jewish apocalypse written after the destruction of the Second Temple (AD 70), c. AD 81-96; the 'thirtieth year after the ruin of the city' (3:1) typologically maps 586 BC onto … Held by: M. E. Stone (Hermeneia, fetched); Britannica, 'Second Book of Esdras'. Basis: Eagle vision; post-70 themes; versional evidence",
+    "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Origin and text of 6 Ezra. Held by: T. A. Bergren, Sixth Ezra: The Text and Origin (OUP). Basis: Textual study",
+    "link": "https://academic.oup.com/book/49953",
+    "verified": "fetched; publisher's page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Recensions of 5 Ezra. Held by: Robert A. Kraft, 'Towards Assessing the Latin Text of \"5 Ezra\": The \"Christian\" Connection' (essay, lengthened form dated 1985; posted on the …. Basis: Textual study",
+    "link": "https://ccat.sas.upenn.edu/gopher/other/journals/kraftpub/Recensions%20of%205%20Ezra",
+    "verified": "fetched; author's own posted essay (no journal or publisher given)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Reference summary. Held by: Encyclopaedia Britannica, 'Second Book of Esdras'. Basis: Reference",
+    "link": "https://www.britannica.com/topic/Second-Book-of-Esdras",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book has three layers (4, 5 and 6 Ezra).: confidence High; Scholarly analysis of versions; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "4 Ezra composed c. AD 81-96.: confidence Moderate; Inference from eagle vision; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Ezra wrote it.: confidence Contested; Self-attribution; rejected by scholarship; supported by scripture (self-claim) vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Number of books in 14:44.: confidence Contested; Textual variant; supported by scripture (versions).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Narrative settings: 4 Ezra 'thirtieth year after the ruin of the city' (3:1), conventionally 586 BC + 30; 5 Ezra 'reign of Artaxerxes' (1:3), Artaxerxes I or II not specified. Positions: 4 Ezra setting: 30th year after the destruction of Jerusalem (3:1) (557–556 BC; scripture, modern critical scholarship); 5 Ezra setting: reign of Artaxerxes (1:3), I or II (465–358 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: 4 Ezra Domitianic (Stone); 5 and 6 Ezra later Christian (not verified). Positions: 4 Ezra, reign of Domitian (Stone) (AD 81–96; modern critical scholarship); 5 Ezra and 6 Ezra, Christian additions (reported range; Bergren; Kraft; not verified) (AD 100–300; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Not directly attested; inferred first readers. Positions: 4 Ezra: Jewish readers after AD 70 (analyst's reckoning, mirroring Stone's composition date) (AD 81–96; modern critical scholarship); 5/6 Ezra: Christian readers (analyst's reckoning, mirroring the reported composition range) (AD 100–300; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 14:45-47, 15:1; inference: post-70 setting",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 557–358 BC. Written: AD 81–300. First received: AD 81–300."
+ },
+ "sources": [
+  {
+   "title": "Stone, Fourth Ezra (Hermeneia) introduction PDF",
+   "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Bergren, Sixth Ezra (OUP)",
+   "link": "https://academic.oup.com/book/49953",
+   "verified": "search"
+  },
+  {
+   "title": "Kraft, Recensions of 5 Ezra",
+   "link": "https://ccat.sas.upenn.edu/gopher/other/journals/kraftpub/Recensions%20of%205%20Ezra",
+   "verified": "search"
+  },
+  {
+   "title": "Britannica, Second Book of Esdras",
+   "link": "https://www.britannica.com/topic/Second-Book-of-Esdras",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; scholarship",
+   "change": "Moved Stone's Hermeneia introduction from witnesses to scholarship; added Clement of Alexandria, Barnabas 12:1, the Latin and Syriac manuscripts and Jerome (preface to Ezra; Against Vigilantius 7) as unverified entries; the proposed Clement position is not entered until verified.",
+   "reason": "No ancient witness was recorded; a modern work stood among the witnesses."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "unresolved",
+   "change": "Recorded the corruption in the project text of 2 Esd 1:2 for the text pipeline.",
+   "reason": "The project text is the base for verse-level work."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "conflicts[1]",
+   "change": "Added the auditor's unverified report on the Vulgate reading; unresolved[1] retained.",
+   "reason": "The question whether the KJV reading is a variant or a translation choice remains open."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3c, 3e",
+   "field": "timeline.read.positions[0]",
+   "change": "The 4 Ezra read position now mirrors the composition position (81-96; formerly 81-120 without a source); holders named.",
+   "reason": "Read mirrors composition unless delivery is stated; the former upper bound had no source."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (10 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[3].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_ezra_e.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Preface to Ezra, tertullian.org; already cited and fetched in the Ezra record). Readers should not be 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not found among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Confirms the auditor's report."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; publisher's page\"",
+   "reason": "The OUP page confirms Theodore A. Bergren, Sixth Ezra: The Text and Origin (Oxford University Press, 1998), describing 6 Ezra as a short oracular text forming chapters 15-16 of 2 Esdras."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search\" -> \"fetched; author's own posted essay (no journal or publisher given)\"",
+   "reason": "The page is Robert A. Kraft, 'Towards Assessing the Latin Text of \"5 Ezra\": The \"Christian\" Connection' (lengthened form, dated 6/17/85), which discusses the two Latin text types (SA 'French', MEC 'Spanish') and tentatively regards MEC as closer to Jewish material."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].holders",
+   "change": "\"R. A. Kraft (publication page)\" -> \"Robert A. Kraft, 'Towards Assessing the Latin Text of \\\"5 Ezra\\\": The \\\"Christian\\\" Connection' (essay, lengthened form dated 1985; posted on the author's University of Pennsylvania site)\"",
+   "reason": "The page gives this title and date and no publication details; Kraft says he 'resists calling' the two Latin text types recensions, so 'Recensions of 5 Ezra' (the file name) should not be presented as the work's title or as his position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"search\" -> \"fetched; reference article\"",
+   "reason": "Britannica describes chs. 3-14 as a Jewish apocalypse written in Aramaic c. AD 100 after the fall of Jerusalem, chs. 1-2 as a mid-2nd-century Christian introduction and chs. 15-16 as a later Christian appendix, with the Greek edition the basis of all later translations."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/3010.htm\"",
+   "reason": "Jerome rejects an apocryphal book circulating under Esdras' name as not received by the Church, in section 6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; NPNF translation of Jerome, Against Vigilantius\"",
+   "reason": "Jerome rejects an apocryphal book circulating under Esdras' name as not received by the Church, in section 6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].witness",
+   "change": "\"Jerome, Against Vigilantius 7\" -> \"Jerome, Against Vigilantius 6\"",
+   "reason": "The passage is in section 6, not 7: Jerome calls it 'an apocryphal book which, under the name of Esdras, is read by you' and says 'I have never read the book: for what need is there to take up what the Church does not receive?'"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].link",
+   "change": "null -> \"https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/12.1-12.11\"",
+   "reason": "Barnabas 12 cites 'another Prophet': 'When the tree shall fall and rise, and when blood shall flow from the tree', without naming Ezra, matching the parallel to 4 Ezra 4:33 and 5:5."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].verified",
+   "change": "\"none\" -> \"fetched; English translation of Barnabas 12 (the page does not display verse numbers)\"",
+   "reason": "Barnabas 12 cites 'another Prophet': 'When the tree shall fall and rise, and when blood shall flow from the tree', without naming Ezra, matching the parallel to 4 Ezra 4:33 and 5:5."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].link",
+   "change": "null -> \"https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362\"",
+   "reason": "In Book III chapter 16 the page gives the question 'Why was not my mother's womb my grave, that I might not see the affliction of Jacob and the toil of Israel?' followed by 'ait Esdras propheta' ('says Esdras the prophet'), which corresponds to 4 Ezra 5:35."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].verified",
+   "change": "\"none\" -> \"fetched; EWTN text of Stromata Books III-V, Book III chapter 16 (read at offset 100000, as the page exceeds 100,000 characters)\"",
+   "reason": "In Book III chapter 16 the page gives the question 'Why was not my mother's womb my grave, that I might not see the affliction of Jacob and the toil of Israel?' followed by 'ait Esdras propheta' ('says Esdras the prophet'), which corresponds to 4 Ezra 5:35."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Codex_Sangermanensis_I\"",
+   "reason": "The article dates Codex Sangermanensis I to \"AD 822\" and calls it \"an important exemplar in the textual history of 2 Esdras\", recording the leaf cut out at 2 Esd 7:36 (Gildemeister 1865; Bensly 1875, 1895), and mentions confirming \"ancient versions in Syriac, Ethiopic, Arabic and Armenian\" without naming the Ambrosian codex, which remains unconfirmed by an opened page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Codex Sangermanensis I); the Ambrosian Syriac codex is not named on the page\"",
+   "reason": "The article dates Codex Sangermanensis I to \"AD 822\" and calls it \"an important exemplar in the textual history of 2 Esdras\", recording the leaf cut out at 2 Esd 7:36 (Gildemeister 1865; Bensly 1875, 1895), and mentions confirming \"ancient versions in Syriac, Ethiopic, Arabic and Armenian\" without naming the Ambrosian codex, which remains unconfirmed by an opened page."
+  }
+ ],
+ "display": {
+  "author": "Presented as Ezra (1:1; 14) / 'Salathiel called Ezra' (3:1 NRSVUE); pseudonymous by scholarly consensus; actual authors unknown (Jewish for 3-14; Christian for 1-2, 15-16).",
+  "audience": "4 Ezra: Ezra's people after the destruction (narrative); 14:45-47 distinguishes the public and 'the wise among the people'. Actual audience: Jews after AD 70 (inference).",
+  "purpose": "4 Ezra: wrestles with the justice of God after Zion's destruction and gives consolation through visions (3:1-3; 14). 5/6 Ezra: prophetic exhortation and warning (1:4-6; 15:1-4).",
+  "function": "No canonical book cites it; it positions itself after Ezra and claims to account for the restoration of scripture (14).",
+  "dates": "Events: 557–358 BC. Written: AD 81–300. First received: AD 81–300.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 3.16 (c. AD 200). Source type: early Christian writers to c. AD 300. Reported (by the analyst in Pass 1 and by the auditor) to quote 4 Ezra 5:35 as 'Esdras the prophet'. Not verified in this pass; no link established. Evidence: Not established (Direct if verified).",
+    "link": "https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362",
+    "verified": "fetched; EWTN text of Stromata Books III-V, Book III chapter 16 (read at offset 100000, as the page exceeds 100,000 characters)"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Epistle of Barnabas 12:1 (c. AD 100-135 (date debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor as a parallel to 4 Ezra 4:33 and 5:5; does not name Ezra. Not verified in this pass. Evidence: Inference (parallel without attribution), if verified.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/12.1-12.11",
+    "verified": "fetched; English translation of Barnabas 12 (the page does not display verse numbers)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Latin manuscripts (e.g. Codex Sangermanensis, AD 822) and the Syriac (Ambrosian codex) (9th century AD and earlier (dates not verified)). Source type: material evidence. Reported by the auditor as the material basis of the versional statements the record makes (via Stone). Not verified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Codex_Sangermanensis_I",
+    "verified": "fetched; reference article (Wikipedia, Codex Sangermanensis I); the Ambrosian Syriac codex is not named on the page"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Jerome, preface to Ezra (c. AD 394 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome warns against being 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Against Vigilantius 6 (c. AD 406 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor as a further rejection of the fourth book of Esdras. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/3010.htm",
+    "verified": "fetched; NPNF translation of Jerome, Against Vigilantius"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: The eagle vision's heads are the Flavian emperors; the work was composed in the time of Domitian (81-96), most likely in the last decade of the 1st century AD. The original was probably Hebrew; all … Held by: M. E. Stone, Fourth Ezra (Hermeneia, 1990), introduction. Basis: Scholarly inference from internal evidence (eagle vision, chs. 11-12) and textual comparison.",
+    "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Scholarly position: 4 Ezra (chs. 3-14) is a Jewish apocalypse written after the destruction of the Second Temple (AD 70), c. AD 81-96; the 'thirtieth year after the ruin of the city' (3:1) typologically maps 586 BC onto … Held by: M. E. Stone (Hermeneia, fetched); Britannica, 'Second Book of Esdras'. Basis: Eagle vision; post-70 themes; versional evidence",
+    "link": "https://ms.fortresspress.com/downloads/9780800699680Intro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Origin and text of 6 Ezra. Held by: T. A. Bergren, Sixth Ezra: The Text and Origin (OUP). Basis: Textual study",
+    "link": "https://academic.oup.com/book/49953",
+    "verified": "fetched; publisher's page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Recensions of 5 Ezra. Held by: Robert A. Kraft, 'Towards Assessing the Latin Text of \"5 Ezra\": The \"Christian\" Connection' (essay, lengthened form dated 1985; posted on the …. Basis: Textual study",
+    "link": "https://ccat.sas.upenn.edu/gopher/other/journals/kraftpub/Recensions%20of%205%20Ezra",
+    "verified": "fetched; author's own posted essay (no journal or publisher given)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Reference summary. Held by: Encyclopaedia Britannica, 'Second Book of Esdras'. Basis: Reference",
+    "link": "https://www.britannica.com/topic/Second-Book-of-Esdras",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book has three layers (4, 5 and 6 Ezra).: confidence High; Scholarly analysis of versions; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "4 Ezra composed c. AD 81-96.: confidence Moderate; Inference from eagle vision; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Ezra wrote it.: confidence Contested; Self-attribution; rejected by scholarship; supported by scripture (self-claim) vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Number of books in 14:44.: confidence Contested; Textual variant; supported by scripture (versions).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Narrative settings: 4 Ezra 'thirtieth year after the ruin of the city' (3:1), conventionally 586 BC + 30; 5 Ezra 'reign of Artaxerxes' (1:3), Artaxerxes I or II not specified. Positions: 4 Ezra setting: 30th year after the destruction of Jerusalem (3:1) (557–556 BC; scripture, modern critical scholarship); 5 Ezra setting: reign of Artaxerxes (1:3), I or II (465–358 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: 4 Ezra Domitianic (Stone); 5 and 6 Ezra later Christian (not verified). Positions: 4 Ezra, reign of Domitian (Stone) (AD 81–96; modern critical scholarship); 5 Ezra and 6 Ezra, Christian additions (reported range; Bergren; Kraft; not verified) (AD 100–300; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Not directly attested; inferred first readers. Positions: 4 Ezra: Jewish readers after AD 70 (analyst's reckoning, mirroring Stone's composition date) (AD 81–96; modern critical scholarship); 5/6 Ezra: Christian readers (analyst's reckoning, mirroring the reported composition range) (AD 100–300; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 14:45-47, 15:1; inference: post-70 setting",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

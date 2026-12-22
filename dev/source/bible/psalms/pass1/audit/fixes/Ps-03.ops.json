@@ -1,0 +1,109 @@
+{
+ "unit": "Ps-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ps.29.7a",
+   "field": "claim",
+   "value": "The psalmist declares that the voice of YHWH hews flames of fire, makes the wilderness and the wilderness of Kadesh writhe, makes אַיָּלוֹת writhe (hinds, perhaps in calving, or oaks) and strips forests, while in his temple all say \"Glory\".",
+   "reason": "The claim said 'strikes' for חֹצֵב (glossed 'hews') and 'calve' for יְחוֹלֵל (glossed 'writhe'); claim and gloss are now consistent, with the disclosed ambiguity kept."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.29.10a",
+   "ref": "Gen.6.17",
+   "note": "Gen 6.17 הִנְנִי מֵבִיא אֶת־הַמַּבּוּל מַיִם; Ps 29.10 יְהוָה לַמַּבּוּל יָשָׁב (shared noun מַבּוּל)",
+   "reason": "The link rests on the shared rare noun מַבּוּל, which is real wording, but the old note added an interpretive gloss; the note now quotes both forms. The psalm does not itself name Noah's flood, so the link remains a callback on shared wording only."
+  },
+  {
+   "op": "set",
+   "id": "Ps.30.1a",
+   "field": "ambiguity",
+   "value": "Which 'house' (הַבַּיִת) is meant is not stated.",
+   "reason": "An open referent belongs in the ambiguity field, not the flag."
+  },
+  {
+   "op": "set",
+   "id": "Ps.30.1a",
+   "field": "flag",
+   "value": null,
+   "reason": "The open referent of הַבַּיִת is moved to the ambiguity field; nothing in the entry is unverified."
+  },
+  {
+   "op": "set",
+   "id": "Ps.31.2a",
+   "field": "claim",
+   "value": "The psalmist declares his refuge in YHWH, asks to be rescued quickly and to have YHWH as his rock and fortress, and says that YHWH is his rock and fortress and for his name's sake תַּנְחֵנִי וּתְנַהֲלֵנִי ('you will lead me and guide me', or as a petition, 'lead me and guide me').",
+   "reason": "The imperfects תַּנְחֵנִי וּתְנַהֲלֵנִי may be a statement or, in the petition context, a request; the old claim stated a prediction as fact without disclosing this."
+  },
+  {
+   "op": "set",
+   "id": "Ps.31.2a",
+   "field": "ambiguity",
+   "value": "תַּנְחֵנִי וּתְנַהֲלֵנִי (31.4) are imperfects that may be read as statements ('you will lead me') or as requests ('lead me').",
+   "reason": "Records the open mood of the imperfects."
+  },
+  {
+   "op": "set",
+   "id": "Ps.31.5a",
+   "field": "claim",
+   "value": "The psalmist says תּוֹצִיאֵנִי ('you will bring me out', or as a petition, 'bring me out') from the net hidden for him, for YHWH is his stronghold; he commits his spirit into YHWH's hand and declares that YHWH, God of truth, has redeemed him.",
+   "reason": "The imperfect תּוֹצִיאֵנִי may be a statement or a petition; the old claim stated a prediction without disclosing the petition reading."
+  },
+  {
+   "op": "set",
+   "id": "Ps.31.5a",
+   "field": "ambiguity",
+   "value": "תּוֹצִיאֵנִי (31.5) is an imperfect that may be read as a statement ('you will bring me out') or as a request ('bring me out').",
+   "reason": "Records the open mood of the imperfect."
+  },
+  {
+   "op": "set",
+   "id": "Ps.31.7a",
+   "field": "claim",
+   "value": "The psalmist states that he hates those who keep empty vanities (הַבְלֵי־שָׁוְא) but trusts in YHWH, and rejoices because YHWH saw his affliction and did not hand him to the enemy.",
+   "reason": "The text and gloss have הַבְלֵי־שָׁוְא, 'empty vanities'; 'worthless idols' narrowed the meaning by interpretation."
+  },
+  {
+   "op": "set",
+   "id": "Ps.34.1a",
+   "field": "claim",
+   "value": "The superscription attributes the psalm to David and sets it at the time he changed his sense (בְּשַׁנּוֹתוֹ אֶת־טַעְמוֹ) before Abimelech, who drove him out, and he went.",
+   "reason": "The superscription says only בְּשַׁנּוֹתוֹ אֶת־טַעְמוֹ, 'changed his sense/demeanour'; 'feigned madness' is the wording of the narrative in 1 Samuel."
+  },
+  {
+   "op": "set",
+   "id": "Ps.35.4a",
+   "field": "gloss",
+   "value": "Let those who seek my life be ashamed and disgraced; let those who plan my harm turn back and be confounded. Let them be like chaff before the wind, with the messenger of YHWH driving them. … For without cause they hid for me the pit of their net; without cause they dug for my soul.",
+   "reason": "MT places שַׁחַת in the first colon of 35.7 (טָמְנוּ־לִי שַׁחַת רִשְׁתָּם); the gloss had moved it silently to the second colon ('dug a pit'), following an emendation."
+  },
+  {
+   "op": "set",
+   "id": "Ps.35.4a",
+   "field": "ambiguity",
+   "value": "In 35.7 MT reads טָמְנוּ־לִי שַׁחַת רִשְׁתָּם … חָפְרוּ לְנַפְשִׁי, with שַׁחַת in the first colon and no object for חָפְרוּ; transferring שַׁחַת to the second colon ('dug a pit') departs from MT word order.",
+   "reason": "Discloses the MT word order that the old gloss had silently altered."
+  },
+  {
+   "op": "set",
+   "id": "Ps.35.4a",
+   "field": "claim",
+   "value": "The psalmist asks that those who seek his life be shamed and driven like chaff by the messenger of YHWH, because without cause they hid for him the pit of their net and dug for his soul, and that their own net catch them.",
+   "reason": "The claim is brought into line with the MT word order of 35.7."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.37.30a",
+   "ref": "Deut.6.6",
+   "reason": "Deut 6.6 has עַל־לְבָבֶךָ and Ps 37.31 בְּלִבּוֹ; the verses share only the common noun 'heart', and the psalm does not refer to Deuteronomy, so the link rested on theme."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.37.23a",
+   "finding": "Ps.37.23 (ENG): 'He delighted in his way' renders an imperfect (יֶחְפָּץ).",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the audit's own mechanical check found no deviation from the digital JPS; the JPS 1917 print could not be checked here, so the line is referred to the matrix thread as unverified."
+  }
+ ],
+ "unitemised": []
+}

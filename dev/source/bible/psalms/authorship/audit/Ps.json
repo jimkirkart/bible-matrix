@@ -1,0 +1,70 @@
+{
+ "book": "Ps",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "canonical_testimony[7].states; composition_date.detail",
+   "problem": "Amos 6:5 is rendered 'like David have composed songs for themselves', and composition_date uses it as an 8th-century anchor that 'assumes David as a composer of songs'. The Hebrew reads kedavid hashevu lahem kelei-shir, 'like David they devise for themselves instruments of song'; the object is instruments, not compositions. The NASB rendering is one interpretation, and the record states it as what the verse says.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Amos.json 6.5: Hebrew 'כְּדָוִיד חָשְׁבוּ לָהֶם כְּלֵי־שִׁיר', English 'that devise for themselves instruments of music, like David'. https://www.biblegateway.com/passage/?search=Amos+6%3A5&version=NASB",
+   "proposed_fix": "canonical_testimony[7].states: \"'Like David they devise for themselves instruments of song (kelei-shir)' (NASB renders 'composed songs'); the Hebrew names instruments, not compositions.\" In composition_date.detail replace \"Amos 6:5 (8th century BC) assumes David as a composer of songs\" with \"Amos 6:5 (8th century BC) associates David with instruments of song (cf. 1 Chr 23:5; Neh 12:36); whether it presupposes David as a composer is inference.\""
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Josephus, Antiquities 7.305 (7.12.3), a tier-3 first-century witness, states directly that David, freed from wars, composed songs and hymns to God in several metres (trimeters and pentameters). It is the earliest non-canonical prose statement of Davidic composition and is absent; the record cites Josephus only for the unnamed 'four books' of Ap. 1.40.",
+   "evidence": "Josephus, Ant. 7.305 (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online). Host pattern lexundria.com/j_aj/<book>.<section>/wst is listed as verified in BRIEF.md.",
+   "proposed_fix": "Add witness: {\"witness\": \"Josephus, Antiquities 7.305\", \"tier\": 3, \"date\": \"c. AD 93-94\", \"states\": \"David composed songs and hymns to God of several sorts of metre (open and quote before recording)\", \"direct_or_inference\": \"Direct\", \"link\": \"https://lexundria.com/j_aj/7.305/wst\", \"verified\": to be set after fetching}."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "Several canonical statements that tie temple song and its instruments to David and his singers are not recorded: 2 Chr 7:6; 8:14; 23:18; 29:25-27; 35:15 ('Jeduthun the king's seer'); Ezra 3:10 ('according to the directions of King David'); Neh 12:24, 36 ('the musical instruments of David the man of God'); Matt 22:43-45; Acts 13:35-36. They support the record's statements about the origin of the singers and the attribution of psalms.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/2Chr.json 35.15; Neh.json 12.46; grep of the local corpus for 'Asaph' and 'psalm'.",
+   "proposed_fix": "Add the listed references to canonical_testimony with Bible Gateway links and a one-line 'bearing' for each."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[8].ref",
+   "problem": "The ref 'Pss 42-49, 84-88' includes Ps 43 (no heading) and Ps 86 ('A Prayer of David'), neither of which is Korahite. The states field gives the correct list.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Ps.json 43.1 (no title), 86.1 'A Prayer of David'.",
+   "proposed_fix": "ref: \"Pss 42, 44-49, 84-85, 87-88 (superscriptions)\"."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[12], [17]; canonical_testimony[2]",
+   "problem": "English verse numbers are used without the Hebrew numbering: Ps 41:13 = MT 41:14; Ps 102:18 = MT 102:19; 1 Kgs 4:31-32 = MT 5:11-12. The project's local text uses Masoretic numbering.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Ps.json 41.14 (doxology), 102.19; 1Kgs.json 5.11-12.",
+   "proposed_fix": "Append '(MT 41:14)', '(MT 102:19)', '(MT 1 Kgs 5:11-12)' to the respective refs."
+  },
+  {
+   "severity": "minor",
+   "field": "conflicts[3]",
+   "problem": "Heb 4:7 'en Dauid' can mean 'in David' (the book of psalms called David's) as well as 'through David' (the person). The record counts it as a personal attribution without noting the ambiguity.",
+   "evidence": "https://www.biblegateway.com/passage/?search=Hebrews+4%3A7&version=NASB; local text /mnt/project-files/matrix/v2/data/text/Heb.json 4.7 'saying in David'.",
+   "proposed_fix": "Add: \"(Greek en Dauid: 'in David' may denote the psalm collection rather than the person.)\""
+  },
+  {
+   "severity": "minor",
+   "field": "author.detail",
+   "problem": "'The colophon at 72:20 and the doxologies ... show that the book was assembled from earlier collections by editors' states an inference as fact; certainty[1] correctly labels the stages of compilation as inference.",
+   "evidence": "Record's own certainty[1].",
+   "proposed_fix": "Replace 'show that' with 'are read (inference) as showing that'."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline (all lanes)",
+   "problem": "Absolute years for Moses (-1446/-1406) and David are labelled tier '1', but the conversion of the canon's relative chronology (1 Kgs 6:1) to BC years depends on a modern anchor for Solomon's reign. The basis says 'conventional', but the position tiers do not.",
+   "evidence": "Timeline positions; basis fields.",
+   "proposed_fix": "Mark such positions tiers '1 (relative chronology), 6 (conventional absolute dates)'."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[5], witnesses[8]",
+   "problem": "The LXX Psalter description and 4QMMT C are correctly flagged as prior knowledge without links; as far as the auditor can establish, the content is accurate (MT 9-10 and 114-115 joined, MT 116 and 147 divided; Ps 151 'outside the number'). They are not load-bearing for a conclusion.",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "No change beyond the Pass 2 verification already listed under unresolved."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

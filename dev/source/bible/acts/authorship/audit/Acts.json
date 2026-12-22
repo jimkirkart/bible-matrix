@@ -1,0 +1,35 @@
+{
+ "book": "Acts",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "The attribution of Acts to Luke rests in the record on the Muratorian Fragment and the anti-Marcionite prologue, both of contested date, and on Clement's presupposition. The earliest explicit attribution, Irenaeus, Against Heresies 3.14.1 (Luke's presence in the 'we' passages; Acts by Luke), is flagged but not recorded. Eusebius EH 3.4.6, Jerome De viris illustribus 7 (Acts written at Rome, its history reaching to Paul's second year there) and Tertullian's citations are also missing.",
+   "evidence": "witnesses[3].direct_or_inference: 'Acts not named in the passage opened'; unresolved[1].",
+   "proposed_fix": "Open Irenaeus AH 3.14.1 and add it as the principal tier-4 witness; add Eusebius and Jerome; record Jerome's date as a tier-5 position on the timeline."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read",
+   "problem": "The 'read' lane extends to c. 170-180 by adding attestation termini (Papias, Muratorian Fragment, Irenaeus) as positions. These are latest dates by which the book existed or was named, not the first audience's reception, which the brief defines as the 'read' lane. The Pauline and Hebrews-Revelation analysts set 'read' equal to the composition positions. Across the three analysts the same kind of evidence is placed in different lanes, so the three-time band is not comparable from book to book.",
+   "evidence": "Acts.json timeline.read.positions contain 'None..130' (Papias) and/or 'None..170'/'None..180' (Muratorian, Irenaeus); compare Rom.json, Phil.json, Heb.json, Rev.json, where read = written positions.",
+   "proposed_fix": "Make timeline.read follow the composition positions only (first audience on receipt, by inference), as in the other two corpora. Move the attestation termini into timeline.written as explicit 'terminus ante quem' positions (from null, to = year) or into the basis text, and apply the same rule in all 27 New Testament records."
+  },
+  {
+   "severity": "minor",
+   "field": "certainty[1]",
+   "problem": "'That first account is the Gospel of Luke' is graded High though marked Inference; acceptable, but the record should state that the identification rests on the shared address to Theophilus (Luke 1:3; Acts 1:1).",
+   "evidence": "certainty[1].",
+   "proposed_fix": "Add the basis to the claim text."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[0].link; scholarship[9].link",
+   "problem": "Link host or path is malformed or non-canonical: https://wikipedia.com/wiki/Lukan_authorship; https://www.Wikipedia.com/wiki/Agrippa_I.",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

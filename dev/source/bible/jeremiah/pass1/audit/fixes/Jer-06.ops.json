@@ -1,0 +1,198 @@
+{
+ "unit": "Jer-06",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jer.48.26a",
+   "field": "claim",
+   "value": "The oracle calls for Moab to be made drunk and wallow in his vomit and become a laughingstock, because he magnified himself against YHWH; it asks whether Israel was not a laughingstock to Moab, and whether Israel was found among thieves, that whenever Moab spoke of him he shook his head; and it bids Moab's inhabitants leave the cities and dwell in the rock like a dove.",
+   "reason": "'אִם־בְּגַנָּבִים נמצאה' (48:27) is a rhetorical question implying that Israel was not found among thieves; the claim stated 'caught among thieves' as fact."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.26a",
+   "field": "divergence",
+   "value": "Ketiv נמצאה, qere נִמְצָא (48.27).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'Flagged as unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.26a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 48:27, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.31a",
+   "field": "claim",
+   "value": "The speaker wails and cries for all Moab and moans for the men of Kir-heres, weeps for the vine of Sibmah 'מִבְּכִי יַעְזֵר' (more than, or with, the weeping of Jazer), whose tendrils reached the sea, for the destroyer has fallen on its summer fruit and vintage; joy is taken from Moab and YHWH has stopped the wine from the presses, with no shout of treading.",
+   "reason": "The claim resolved 'מִבְּכִי יַעְזֵר' (48:32) as 'more than for Jazer', although the entry's own flag treats the comparative reading as uncertain."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.49.6a",
+   "ref": "Jer.46.26",
+   "reason": "The link rests on the single common word 'וְאַחֲרֵי־כֵן', which is not enough for a formula link; the restoration formula itself is already linked to Jer 48:47."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.9a",
+   "field": "claim",
+   "value": "YHWH declares that if grape gatherers came to Edom they would not leave gleanings, and if thieves came by night they would destroy what they wanted (the parallel Obad 1:5 asks 'הֲלוֹא יַשְׁאִירוּ עֹלֵלוֹת', while Jer 49:9 has no interrogative); He has stripped Esau bare and exposed his hiding places so he cannot hide, his offspring, kin and neighbours destroyed; yet He bids Edom leave its orphans, whom He will keep alive, and its widows may trust in Him.",
+   "reason": "'לֹא יַשְׁאִרוּ עוֹלֵלוֹת' (49:9) has no interrogative; the claim read it as a question ('unlike grape gatherers who leave gleanings') without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.9a",
+   "field": "ambiguity",
+   "value": "'לֹא יַשְׁאִרוּ עוֹלֵלוֹת' (49:9) may be a statement or an unmarked question; the parallel in Obad 1:5 has the interrogative 'הֲלוֹא'.",
+   "reason": "The ambiguity was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "The a fortiori argument of 49:12 has no comparative or superlative word, and 'how much more' in the note is not in the Hebrew."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'קָטֹן נְתַתִּיךָ בַּגּוֹיִם' (49:15) uses a plain adjective ('small among the nations'), not a comparative or superlative, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.19a",
+   "field": "claim",
+   "value": "YHWH declares that, as a lion comes up from the thicket of the Jordan against the enduring pasture, so He will suddenly make Edom run from it and appoint over it whom He chooses, for none is like Him, none can summon Him and no shepherd can stand before Him; therefore hear His counsel against Edom and Teman: the young of the flock will be dragged away, and the earth quakes at their fall, the cry heard at the Red Sea.",
+   "reason": "The lion is the subject of the third-person 'יַעֲלֶה' (49:19), while YHWH speaks in the first person ('אֲרִיצֶנּוּ'); the claim made YHWH the lion."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "'כִּי מִי כָמוֹנִי' (49:19) states incomparability without comparative or superlative wording, so it is not a ranking; the same formula is not recorded as a ranking in Jer.10.6a or in Isaiah."
+  },
+  {
+   "op": "set",
+   "id": "Jer.49.22a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "49:22 repeats the eagle oracle of 48:40-41, which Jer.48.40a types god; both stand inside oracles opened by 'כֹּה אָמַר יְהוָה' (48:1; 49:7), and relayed divine speech takes the god type with the prophet as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אַחֲרִית גּוֹיִם' (50:12) names a position ('the last of the nations'), not a comparative or superlative, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.11a",
+   "field": "divergence",
+   "value": "Ketiv forms תשמחי, תעלזי, תפושי, ותצהלי (fem. sing.) vs qere תִשְׂמְחוּ, תַעַלְזוּ, תָפוּשׁוּ, וְתִצְהֲלוּ (masc. plural) in 50.11.",
+   "reason": "All four pairs are confirmed by the OSHB WLC, so 'unverified' is removed and the qere forms are given."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.11a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 50:11, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.44a",
+   "field": "claim",
+   "value": "YHWH declares that, as a lion comes up from the thicket of the Jordan against the enduring pasture, so He will suddenly make them run from it and appoint over it whom He chooses, for none is like Him, none can summon Him, and no shepherd can stand before Him; hearers are told to hear His counsel against Babylon, at whose fall the earth will quake and an outcry be heard among the nations.",
+   "reason": "The lion is the subject of the third-person 'יַעֲלֶה' (50:44), while YHWH speaks in the first person ('אֶפְקֹד'); the claim made YHWH the lion."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.44a",
+   "field": "priority",
+   "value": null,
+   "reason": "'כִּי מִי כָמוֹנִי' (50:44) states incomparability without comparative or superlative wording, so it is not a ranking; the same formula is not recorded as a ranking in Jer.10.6a or in Isaiah."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.44a",
+   "field": "divergence",
+   "value": "Ketiv ארוצם (qere אֲרִיצֵם) in 50.44.",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.50.44a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 50:44, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.51.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "'תְּהִלַּת כָּל־הָאָרֶץ' (51:41) is an epithet, not a comparative or superlative, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.51.41a",
+   "field": "divergence",
+   "value": "LXX lacks Sheshach here; unverified.",
+   "reason": "The statement that Sheshach encodes Babel by letter substitution brings in a scribal device from outside the text; the text itself sets 'שֵׁשַׁךְ' in parallel with 'בָּבֶל' (51:41), which the links already record."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.17a",
+   "field": "claim",
+   "value": "The narrator lists the temple furnishings the Chaldeans broke up and carried to Babylon: bronze pillars, stands, the bronze sea, pots, shovels, snuffers, basins, ladles, firepans, lampstands, and vessels of gold and silver; the two pillars, the sea and twelve bronze oxen made by Solomon were beyond weighing; each pillar was eighteen cubits high, twelve in circumference, four fingers thick, hollow, with a five-cubit capital; the pomegranates were ninety-six 'רוּחָה' (sense uncertain), a hundred in all on the network.",
+   "reason": "The claim stated 'ninety-six pomegranates per side' as fact, though the entry's ambiguity marks 'רוּחָה' (52:23) as uncertain."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.17a",
+   "field": "divergence",
+   "value": "Ketiv קומה (qere קוֹמַת) in 52.21; 2Kgs 25.17 gives the capital height as three cubits versus five here.",
+   "reason": "The ketiv/qere is confirmed by the OSHB WLC, and 2Kgs 25:17 reads 'שָׁלֹשׁ אמה' in the source text, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.17a",
+   "field": "flag",
+   "value": null,
+   "reason": "Both items behind the flag are now verified: the ketiv/qere against the OSHB WLC and the three cubits of 2Kgs 25:17 against the source text."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "'כֹּהֵן הָרֹאשׁ' and 'כֹּהֵן הַמִּשְׁנֶה' (52:24) are office titles, not a comparative or superlative statement, so they are not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.24a",
+   "field": "divergence",
+   "value": "2Kgs 25.19 has 'five men' of the king's advisers versus 'seven' here.",
+   "reason": "2Kgs 25:19 reads 'וַחֲמִשָּׁה אֲנָשִׁים' in the source text, so the difference is verified and 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.52.24a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the difference from 2Kgs 25:19, is verified against the source text."
+  }
+ ],
+ "unitemised": []
+}

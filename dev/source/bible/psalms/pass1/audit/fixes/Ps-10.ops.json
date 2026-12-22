@@ -1,0 +1,54 @@
+{
+ "unit": "Ps-10",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Ps.119.100",
+   "finding": "English reads 'because I have keep Thy precepts' for 'have kept'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, PSA 119:100); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "set",
+   "id": "Ps.132.11a",
+   "field": "ambiguity",
+   "value": "132.11a (נִשְׁבַּע־יְהוָה לְדָוִד אֱמֶת לֹא־יָשׁוּב מִמֶּנָּה) is the psalmist's third-person report of the oath; YHWH's first-person speech begins at מִפְּרִי בִטְנְךָ.",
+   "reason": "The entry types vv.11-12 as divine speech, but v.11a is the psalmist's report; the neighbouring entry Ps.132.13a discloses the same split and this one did not."
+  },
+  {
+   "op": "set",
+   "id": "Ps.130.1b",
+   "field": "addressee",
+   "value": "YHWH",
+   "reason": "Within the entry's range (130.1-4) only YHWH is addressed; Israel is first addressed in 130.7, outside the range."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.126.1b",
+   "ref": "Ps.14.7",
+   "note": "בְּשׁוּב יְהוָה; Ps 14.7 has שְׁבוּת עַמּוֹ where Ps 126.1 has שִׁיבַת צִיּוֹן (shared root שׁוב); restoration formula",
+   "reason": "The note quoted שְׁבוּת as shared, but Ps 126.1 reads שִׁיבַת; the verbatim shared wording is בְּשׁוּב יְהוָה, and the nouns share a root only."
+  },
+  {
+   "op": "set",
+   "id": "Ps.125.1b",
+   "field": "claim",
+   "value": "The psalmist declares that those who trust in YHWH are as immovable as Mount Zion, that YHWH surrounds his people as mountains surround Jerusalem, and that the sceptre of wickedness will not rest on the lot of the righteous, lest the righteous stretch out their hands to iniquity.",
+   "reason": "גּוֹרַל means 'lot'; the claim had rendered it 'the land allotted to the righteous', a specific sense the verse does not state."
+  },
+  {
+   "op": "set",
+   "id": "Ps.122.3a",
+   "field": "claim",
+   "value": "The psalmist describes Jerusalem as a city bound firmly together, to which the tribes, the tribes of Yah, went up as a testimony for Israel, to give thanks to YHWH's name, and where thrones for judgment, the thrones of the house of David, were set.",
+   "reason": "עָלוּ and יָשְׁבוּ are perfects; the claim had put them in the present ('go up', 'are set') without noting the tense."
+  },
+  {
+   "op": "set",
+   "id": "Ps.122.3a",
+   "field": "ambiguity",
+   "value": "The perfects עָלוּ and יָשְׁבוּ may describe a past or a customary state ('went up' or 'go up', 'were set' or 'are set').",
+   "reason": "The tense of the perfects is open, and the choice is now disclosed."
+  }
+ ],
+ "unitemised": []
+}

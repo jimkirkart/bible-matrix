@@ -1,0 +1,3619 @@
+{
+ "batch": "r04",
+ "complete": true,
+ "passages": {
+  "2Sam.1.1a": {
+   "status": "verified with sources",
+   "divergence": "At 1:8 the Westminster Leningrad Codex prints the consonants ויאמר without vowels, the convention by which it marks a ketiv ('and he said', third person) with a qere; the qere is reported as וָאֹמַר ('and I said'), but the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ εἶπα ('and I said'), first person, agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ויאמר (1:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ εἶπα (1:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וָאֹמַר), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv ויאמר at 1:8 was confirmed in the Westminster Leningrad Codex and the first-person reading εἶπα was confirmed in Brenton's Septuagint; the qere form is not printed locally and is listed as not checked."
+  },
+  "2Sam.1.11a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints two unpointed ketiv forms in this passage: בבגדו at 1:11 ('his garment', singular, with a reported qere בִּבְגָדָיו, 'his garments') and דמיך at 1:16 ('your blood', plural form, with a reported qere דָּמְךָ); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τῶν ἱματίων αὐτοῦ ('his garments', plural) at 1:11 and τὸ αἷμά σου ('your blood', singular) at 1:16, agreeing in sense with the qere in both places; at 1:11 it also adds that the men with David 'rent their garments' (διέῤῥηξαν τὰ ἱμάτια αὐτῶν).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בבגדו (1:11); דמיך (1:16), both unpointed ketiv",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῶν ἱματίων αὐτοῦ (1:11); τὸ αἷμά σου (1:16)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בִּבְגָדָיו, דָּמְךָ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms were confirmed in the Westminster Leningrad Codex and Brenton's Septuagint was found to agree in sense with the reported qere at both points; the qere forms themselves are not printed locally."
+  },
+  "2Sam.1.17a": {
+   "status": "verified with sources",
+   "divergence": "At 1:18 the Masoretic Text reads לְלַמֵּד בְּנֵי־יְהוּדָה קָשֶׁת ('to teach the sons of Judah the bow'); the Septuagint (Brenton) reads τοῦ διδάξαι τοὺς υἱοὺς Ἰούδα ('to teach the sons of Judah') with no word for 'bow', so the note that the Septuagint lacks קֶשֶׁת is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְלַמֵּד בְּנֵי־יְהוּדָה קָשֶׁת (1:18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοῦ διδάξαι τοὺς υἱοὺς Ἰούδα (1:18), without \"bow\"",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of 1:18 were compared and the absence of 'bow' (קֶשֶׁת) from Brenton's Septuagint was confirmed."
+  },
+  "2Sam.2.8a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text names Saul's son אִישׁ בֹּשֶׁת ('man of shame') at 2:8 and 2:10, while 1 Chronicles 8:33 in the Masoretic Text names him אֶשְׁבָּעַל ('man of Baal'). The Septuagint (Brenton) uses Ἰεβοσθέ consistently for him throughout 2 Samuel 2-4 (2:8, 2:10, 2:12, 2:15, 3:7-15, 4:1-12); the form Μεμφιβοσθέ appears in Brenton only for Jonathan's son at 4:4, so the earlier statement that the Septuagint names Ishbosheth 'Iebosthe/Memphibosthe variously' is not borne out by Brenton's text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אִישׁ בֹּשֶׁת (2:8, 2:10); 1 Chr 8:33 אֶשְׁבָּעַל",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰεβοσθέ (2:8, 2:10 and throughout chs. 2-4)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The name was checked in the Masoretic Text of 2 Samuel 2 and 1 Chronicles 8:33 and in Brenton's Septuagint of 2 Samuel 2-4; the claim of variation between Iebosthe and Memphibosthe in the Septuagint was corrected, since Brenton reads Ἰεβοσθέ throughout."
+  },
+  "2Sam.2.18a": {
+   "status": "verified with sources",
+   "divergence": "At 2:23 the Westminster Leningrad Codex prints the unpointed ketiv תחתו ('in his place', singular suffix form), with a reported qere תַּחְתָּיו; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; the two forms do not differ in sense. The Septuagint (Brenton) renders ὑποκάτω αὐτοῦ ('under him / on the spot') and, at the start of 2:23, has a plus not in the Masoretic Text: Καὶ ποῦ ἐστι ταῦτα; ἐπίστρεφε πρὸς Ἰωὰβ τὸν ἀδελφόν σου ('And what does this mean? Return to Joab your brother').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיָּמָת תחתו (2:23, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀποθνήσκει ὑποκάτω αὐτοῦ (2:23), with an opening plus",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (תַּחְתָּיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 2:23 was confirmed in the Westminster Leningrad Codex, Brenton's rendering was recorded, and a Septuagint plus at the start of the verse, not in the original note, was added."
+  },
+  "2Sam.3.1a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints two unpointed ketiv forms: וילדו at 3:2 ('and they bore', with a reported qere וַיִּוָּלְדוּ, 'and there were born') and לאביגל at 3:3 ('to Abigal', with a reported qere for the usual spelling Abigail); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. David's second son is כִלְאָב (Chileab) at 3:3 in the Masoretic Text, דָּנִיֵּאל (Daniel) at 1 Chronicles 3:1; the Septuagint (Brenton) reads Δαλουΐα at 2 Samuel 3:3 and Δαμνιήλ at 1 Chronicles 3:1. At 3:2 the Septuagint has ἐτέχθησαν ('were born'), agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וילדו (3:2), לאביגל (3:3), כִלְאָב (3:3); 1 Chr 3:1 דָּנִיֵּאל",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐτέχθησαν (3:2); Δαλουΐα τῆς Ἀβιγαίας (3:3); 1 Chr 3:1 Δαμνιήλ",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַיִּוָּלְדוּ and the qere of לאביגל), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv forms at 3:2-3 and the name of the second son in 2 Samuel 3:3 and 1 Chronicles 3:1 were confirmed in the Masoretic Text, and Brenton's distinct name Δαλουΐα was added."
+  },
+  "2Sam.3.12a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints the unpointed ketiv תחתו at 3:12 ('in his place', reported qere תַּחְתָּיו) and לוש at 3:15 (Paltiel's father, reported qere לַיִשׁ, 'Laish'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads at 3:12 εἰς Θαιλὰμ οὗ ἦν, παραχρῆμα ('to Thailam where he was, immediately') and at 3:15 υἱοῦ Σελλῆς ('son of Selles'). The bride-price is 'a hundred foreskins' at 3:14 in both the Masoretic Text (בְּמֵאָה עָרְלוֹת) and the Septuagint (ἐν ἑκατὸν ἀκροβυστίαις); at 1 Samuel 18:27 the Masoretic Text reports two hundred men struck (מָאתַיִם אִישׁ), whereas the Septuagint there reads a hundred (ἑκατὸν ἄνδρας).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תחתו (3:12), לוש (3:15), בְּמֵאָה עָרְלוֹת (3:14); 1 Sam 18:27 מָאתַיִם",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς Θαιλὰμ οὗ ἦν (3:12); Σελλῆς (3:15); ἑκατὸν (3:14 and 1 Sam 18:27)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (תַּחְתָּיו, לַיִשׁ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv forms and the hundred/two hundred figures were confirmed in the Masoretic Text, and the Septuagint was found to read 'a hundred' also at 1 Samuel 18:27, a point added to the note."
+  },
+  "2Sam.3.17a": {
+   "status": "verified with sources",
+   "divergence": "At 3:18 the Masoretic Text reads בְּיַד דָּוִד עַבְדִּי הוֹשִׁיעַ אֶת־עַמִּי יִשְׂרָאֵל ('by the hand of David my servant to save / he saved my people Israel'), a form not in the first person. The Septuagint (Brenton) reads ἐν χειρὶ τοῦ δούλου μου Δαυὶδ σώσω τὸν Ἰσραήλ ('by the hand of my servant David I will save Israel'), which agrees with the first-person reading אוֹשִׁיעַ ('I will save'). The statement that many Hebrew manuscripts read אוֹשִׁיעַ cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הוֹשִׁיעַ (3:18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "σώσω (3:18)",
+     "checked": true
+    },
+    {
+     "witness": "Hebrew manuscripts reported to read אוֹשִׁיעַ",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic הוֹשִׁיעַ and the Septuagint first-person σώσω at 3:18 were confirmed; the claim about Hebrew manuscripts could not be checked here and is listed as not checked."
+  },
+  "2Sam.3.22a": {
+   "status": "verified with sources",
+   "divergence": "At 3:25 the Westminster Leningrad Codex prints the unpointed ketiv מבואך ('your coming in'), with a reported qere מוֹבָאֶךָ of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) renders τὴν εἴσοδόν σου ('your coming in'), and it opens the verse with a plus not in the Masoretic Text: Ἢ οὐκ οἶδας τὴν κακίαν ('Do you not know the wickedness of Abner').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מבואך (3:25, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὴν εἴσοδόν σου (3:25)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (מוֹבָאֶךָ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 3:25 was confirmed in the Westminster Leningrad Codex and Brenton's rendering, with its opening plus, was recorded."
+  },
+  "2Sam.4.1a": {
+   "status": "verified with sources",
+   "divergence": "Jonathan's son is named מְפִיבֹשֶׁת (Mephibosheth) at 4:4 in the Masoretic Text, and מְרִיב בַּעַל (Merib-baal) at 1 Chronicles 8:34 and מְרִי־בַעַל / מְרִיב בָּעַל at 1 Chronicles 9:40. The Septuagint (Brenton) follows the same distinction: Μεμφιβοσθέ at 2 Samuel 4:4 and Μεριβαάλ at 1 Chronicles 8:34 and 9:40.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מְפִיבֹשֶׁת (4:4); 1 Chr 8:34 מְרִיב בַּעַל; 1 Chr 9:40 מְרִי־בַעַל",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Μεμφιβοσθέ (4:4); Μεριβαάλ (1 Chr 8:34; 9:40)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The name was confirmed in the Masoretic Text and Brenton's Septuagint at 2 Samuel 4:4 and 1 Chronicles 8:34 and 9:40, and the second Chronicles reference was added."
+  },
+  "2Sam.4.5a": {
+   "status": "verified with sources",
+   "divergence": "At 4:6 the Masoretic Text reads וְהֵנָּה בָּאוּ עַד־תּוֹךְ הַבַּיִת לֹקְחֵי חִטִּים וַיַּכֻּהוּ אֶל־הַחֹמֶשׁ ('and they came into the midst of the house as though fetching wheat, and struck him in the belly'). The Septuagint (Brenton) reads instead Καὶ ἰδοὺ ἡ θυρωρὸς τοῦ οἴκου ἐκάθαιρε πυροὺς, καὶ ἐνύσταξε καὶ ἐκάθευδε ('and behold, the doorkeeper of the house was cleaning wheat, and she grew drowsy and slept'), after which Rechab and Baanah slipped in (διέλαθον). The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לֹקְחֵי חִטִּים וַיַּכֻּהוּ אֶל־הַחֹמֶשׁ (4:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἡ θυρωρὸς τοῦ οἴκου ἐκάθαιρε πυροὺς, καὶ ἐνύσταξε καὶ ἐκάθευδε (4:6)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of 4:6 were compared and the Septuagint's doorkeeper who was cleaning wheat and fell asleep was confirmed."
+  },
+  "2Sam.5.1a": {
+   "status": "verified with sources",
+   "divergence": "At 5:2 the Westminster Leningrad Codex prints the unpointed ketiv הייתה מוציא והמבי ('you were one leading out and the one bringing in', with defective and irregular spellings), with a reported qere הָיִיתָ הַמּוֹצִיא וְהַמֵּבִיא ('you were the one who led out and brought in'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads σὺ ἦσθα ὁ ἐξάγων καὶ εἰσάγων τὸν Ἰσραήλ ('you were the one leading out and bringing in Israel'), with the article as in the qere; it also reads at the end of the verse ἐπὶ τὸν λαόν μου Ἰσραήλ ('over my people Israel') for the Masoretic עַל־יִשְׂרָאֵל ('over Israel').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הייתה מוציא והמבי (5:2, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "σὺ ἦσθα ὁ ἐξάγων καὶ εἰσάγων (5:2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הָיִיתָ הַמּוֹצִיא וְהַמֵּבִיא), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 5:2 was confirmed in the Westminster Leningrad Codex and Brenton's reading was recorded, together with a small Septuagint plus at the end of the verse."
+  },
+  "2Sam.5.6a": {
+   "status": "verified with sources",
+   "divergence": "At 5:8 the Westminster Leningrad Codex prints the unpointed ketiv שנאו ('they hate [the soul of David]'), with a reported qere שְׂנֻאֵי ('hated by [the soul of David]'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τοὺς μισοῦντας τὴν ψυχὴν Δαυίδ ('those who hate the soul of David'), an active sense closer to the ketiv. The Septuagint also differs elsewhere in the verse: ἐν παραξιφίδι ('with the dagger') for בַּצִּנּוֹר ('the water shaft'), and εἰς οἶκον Κυρίου ('into the house of the Lord') for אֶל־הַבָּיִת ('into the house').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שנאו (5:8, unpointed ketiv); בַּצִּנּוֹר; אֶל־הַבָּיִת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοὺς μισοῦντας τὴν ψυχὴν Δαυίδ; ἐν παραξιφίδι; εἰς οἶκον Κυρίου (5:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (שְׂנֻאֵי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 5:8 was confirmed in the Westminster Leningrad Codex, Brenton's active rendering was recorded, and two further Septuagint differences in the same verse were added."
+  },
+  "2Sam.5.13a": {
+   "status": "verified with sources",
+   "divergence": "2 Samuel 5:14-16 in the Masoretic Text lists eleven sons born in Jerusalem, ending וֶאֱלִישָׁמָע וְאֶלְיָדָע וֶאֱלִיפָלֶט. 1 Chronicles 3:5-8 lists thirteen, adding אֱלִיפָלֶט (Eliphelet, 3:6) and נֹגַהּ (Nogah, 3:7) and reading שִׁמְעָא and אֱלִישָׁמָע for 2 Samuel's שַׁמּוּעַ and אֱלִישׁוּעַ; 1 Chronicles 14:4-7 also lists thirteen, adding אֶלְפָּלֶט (Elpelet, 14:5) and נֹגַהּ (Nogah, 14:6) and reading בְּעֶלְיָדָע (Beeliada) for אֶלְיָדָע. The Septuagint (Brenton) of 2 Samuel 5:16 adds a further list of names after Ἐλιφαλάθ: Σαμαέ, Ἰεσσιβάθ, Νάθαν, Γαλαμαάν, Ἰεβαάρ, Θεησοῦς, Ἐλιφαλάτ, Ναγέδ, Ναφέκ, Ἰανάθαν, Λεασαμύς, Βααλιμάθ, Ἐλιφαάθ.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "2 Sam 5:14-16 (eleven names); 1 Chr 3:5-8 and 14:4-7 (thirteen names, with Nogah and Eliphelet/Elpelet)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "2 Sam 5:16 adds Σαμαέ … Ἐλιφαάθ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The lists were compared in the Masoretic Text of 2 Samuel 5 and 1 Chronicles 3 and 14 and in Brenton's Septuagint; the additional Chronicles names were confirmed and the long Septuagint plus at 2 Samuel 5:16 was added."
+  },
+  "2Sam.5.22a": {
+   "status": "verified with sources",
+   "divergence": "At 5:24 the Westminster Leningrad Codex prints the unpointed ketiv בשמעך ('when you hear'), with a reported qere כְּשָׁמְעֲךָ; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; 1 Chronicles 14:15 reads כְּשָׁמְעֲךָ in the Masoretic Text. At 5:25 the Masoretic Text reads מִגֶּבַע ('from Geba'), whereas 1 Chronicles 14:16 reads מִגִּבְעוֹן ('from Gibeon'); the Septuagint (Brenton) reads ἀπὸ Γαβαών ('from Gibeon') in 2 Samuel 5:25 as well as in 1 Chronicles 14:16.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בשמעך (5:24, unpointed ketiv); מִגֶּבַע (5:25); 1 Chr 14:15 כְּשָׁמְעֲךָ; 1 Chr 14:16 מִגִּבְעוֹן",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπὸ Γαβαών (2 Sam 5:25 and 1 Chr 14:16)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere at 5:24, not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 5:24 and the Geba/Gibeon difference were confirmed in the Masoretic Text of 2 Samuel 5 and 1 Chronicles 14, and the Septuagint's agreement with Gibeon in 2 Samuel 5:25 was added."
+  },
+  "2Sam.6.1a": {
+   "status": "verified with sources",
+   "divergence": "At 6:2 the Masoretic Text reads אֲשֶׁר־נִקְרָא שֵׁם שֵׁם יְהוָה צְבָאוֹת ('which is called by the name, the name of YHWH of hosts'), with שֵׁם written twice; the Septuagint (Brenton) has the word once, ἐφʼ ἣν ἐπεκλήθη τὸ ὄνομα τοῦ Κυρίου τῶν δυνάμεων, and 1 Chronicles 13:6 has שֵׁם once, at the end of the clause (אֲשֶׁר־נִקְרָא שֵׁם). For the place, 2 Samuel 6:2 reads מִבַּעֲלֵי יְהוּדָה ('from Baale-judah'), 1 Chronicles 13:6 reads בַּעֲלָתָה אֶל־קִרְיַת יְעָרִים אֲשֶׁר לִיהוּדָה ('to Baalah, to Kiriath-jearim, which belongs to Judah'); the Septuagint of 2 Samuel 6:2 reads ἀπὸ τῶν ἀρχόντων Ἰούδα ἐν ἀναβάσει ('from the rulers of Judah, on a going up'), taking בעלי as 'lords'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שֵׁם שֵׁם; מִבַּעֲלֵי יְהוּדָה (6:2); 1 Chr 13:6 בַּעֲלָתָה … אֲשֶׁר־נִקְרָא שֵׁם",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸ ὄνομα (once); ἀπὸ τῶν ἀρχόντων Ἰούδα (6:2)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The doubled שֵׁם and the place name were confirmed in the Masoretic Text of 2 Samuel 6:2 and 1 Chronicles 13:6, and the Septuagint's single 'name' and its rendering 'rulers of Judah' were added."
+  },
+  "2Sam.6.3a": {
+   "status": "verified with sources",
+   "divergence": "In the Masoretic Text the clause וַיִּשָּׂאֻהוּ מִבֵּית אֲבִינָדָב אֲשֶׁר בַּגִּבְעָה ('and they carried it from the house of Abinadab which was on the hill') stands both in 6:3 and in 6:4; the Septuagint (Brenton) has it only in 6:3, and its 6:4 reads only Καὶ οἱ ἀδελφοὶ αὐτοῦ ἐπορεύοντο ἔμπροσθεν τῆς κιβωτοῦ ('and his brothers went before the ark'); that the repetition arose by dittography is a scholarly judgement, reported, not checked here. At 6:5 the Masoretic Text reads בְּכֹל עֲצֵי בְרוֹשִׁים ('with all kinds of cypress wood'), whereas 1 Chronicles 13:8 reads בְּכָל־עֹז וּבְשִׁירִים ('with all strength and with songs') and the Septuagint of 2 Samuel 6:5 reads ἐν ὀργάνοις ἡρμοσμένοις ἐν ἰσχύϊ, καὶ ἐν ᾠδαῖς ('on tuned instruments with strength and with songs'), agreeing with Chronicles. The reading of 4QSam(a) cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּשָּׂאֻהוּ מִבֵּית אֲבִינָדָב אֲשֶׁר בַּגִּבְעָה (6:3 and 6:4); בְּכֹל עֲצֵי בְרוֹשִׁים (6:5); 1 Chr 13:8 בְּכָל־עֹז וּבְשִׁירִים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "clause once only (6:3); ἐν ἰσχύϊ, καὶ ἐν ᾠδαῖς (6:5)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The repeated clause and the reading of 6:5 were confirmed in the Masoretic Text and compared with 1 Chronicles 13:8 and Brenton's Septuagint, which supports 'strength and songs'; the 4QSam(a) reading is listed as not checked."
+  },
+  "2Sam.6.6a": {
+   "status": "verified with sources",
+   "divergence": "At 6:7 the Masoretic Text reads וַיַּכֵּהוּ שָׁם הָאֱלֹהִים עַל־הַשַּׁל ('and God struck him there for the error(?)'); הַשַּׁל occurs nowhere else in the Hebrew Bible text held locally. 1 Chronicles 13:10 reads וַיַּכֵּהוּ עַל אֲשֶׁר־שָׁלַח יָדוֹ עַל־הָאָרוֹן ('and he struck him because he put out his hand to the ark'). The Septuagint (Brenton) of 2 Samuel 6:7 has no equivalent for עַל־הַשַּׁל and ends ἐνώπιον τοῦ Θεοῦ ('before God'); the Septuagint of 1 Chronicles 13:10 follows the Chronicles wording (διὰ τὸ ἐκτεῖναι τὴν χεῖρα αὑτοῦ ἐπὶ τὴν κιβωτόν).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עַל־הַשַּׁל (6:7); 1 Chr 13:10 עַל אֲשֶׁר־שָׁלַח יָדוֹ עַל־הָאָרוֹן",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "no equivalent of עַל־הַשַּׁל (6:7)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The isolated word הַשַּׁל and the different wording of 1 Chronicles 13:10 were confirmed in the Masoretic Text, and the Septuagint's omission of the word at 6:7 was added."
+  },
+  "2Sam.6.17a": {
+   "status": "verified with sources",
+   "divergence": "At 6:19 the Masoretic Text reads חַלַּת לֶחֶם אַחַת וְאֶשְׁפָּר אֶחָד וַאֲשִׁישָׁה אֶחָת ('one loaf of bread, one אֶשְׁפָּר and one raisin cake'); אֶשְׁפָּר recurs only in the parallel 1 Chronicles 16:3, and its meaning is uncertain. The Septuagint (Brenton) renders κολλυρίδα ἄρτου, καὶ ἐσχαρίτην, καὶ λάγανον ἀπὸ τηγάνου ('a cake of bread, a hearth-cake, and a pancake from the pan') and also adds ἀπὸ Δὰν ἕως Βηρσαβεέ ('from Dan to Beersheba'); at 1 Chronicles 16:3 it has ἄρτον ἕνα ἀρτοκοπικὸν, καὶ ἀμορείτην. The divergent Greek renderings confirm that the word was not understood uniformly.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאֶשְׁפָּר אֶחָד (6:19); 1 Chr 16:3 וְאֶשְׁפָּר",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐσχαρίτην (6:19); 1 Chr 16:3 ἀμορείτην",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The word אֶשְׁפָּר was confirmed in the Masoretic Text of 6:19 and 1 Chronicles 16:3, and the differing Septuagint renderings and the plus 'from Dan to Beersheba' were recorded."
+  },
+  "2Sam.7.4a": {
+   "status": "verified with sources",
+   "divergence": "At 7:5 the Masoretic Text reads הַאַתָּה תִּבְנֶה־לִּי בַיִת ('will you build me a house?'), a question, whereas 1 Chronicles 17:4 reads לֹא אַתָּה תִּבְנֶה־לִּי הַבַּיִת ('you shall not build me the house'); the Septuagint (Brenton) of 2 Samuel 7:5 also reads οὐ σὺ οἰκοδομήσεις ('you shall not build'), as in Chronicles. At 7:7 the Masoretic Text reads שִׁבְטֵי יִשְׂרָאֵל ('the tribes of Israel'), 1 Chronicles 17:6 שֹׁפְטֵי יִשְׂרָאֵל ('the judges of Israel'); the Septuagint reads μίαν φυλὴν ('one tribe') in both books.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַאַתָּה תִּבְנֶה (7:5); שִׁבְטֵי (7:7); 1 Chr 17:4 לֹא אַתָּה; 1 Chr 17:6 שֹׁפְטֵי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐ σὺ οἰκοδομήσεις (7:5); φυλήν (7:7 and 1 Chr 17:6)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both differences were confirmed in the Masoretic Text of 2 Samuel 7 and 1 Chronicles 17, and the Septuagint's agreement with Chronicles at 7:5 and with 'tribe' in both books at 7:7 was added."
+  },
+  "2Sam.7.14a": {
+   "status": "verified with sources",
+   "divergence": "At 7:16 the Masoretic Text reads וְנֶאְמַן בֵּיתְךָ וּמַמְלַכְתְּךָ עַד־עוֹלָם לְפָנֶיךָ ('your house and your kingdom shall be made sure for ever before you'). The Septuagint (Brenton) reads ὁ οἶκος αὐτοῦ, καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιόν μου ('his house and his kingdom for ever before me'), so it differs both in 'before me' and in the third-person 'his' for 'your'. The statement that some Hebrew manuscripts read 'before me' cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְפָנֶיךָ; בֵּיתְךָ וּמַמְלַכְתְּךָ (7:16)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐνώπιόν μου; ὁ οἶκος αὐτοῦ, ἡ βασιλεία αὐτοῦ (7:16)",
+     "checked": true
+    },
+    {
+     "witness": "Hebrew manuscripts reported to read לְפָנַי",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic לְפָנֶיךָ and the Septuagint ἐνώπιόν μου at 7:16 were confirmed, the Septuagint's third-person pronouns were added, and the claim about Hebrew manuscripts is listed as not checked."
+  },
+  "2Sam.7.18a": {
+   "status": "verified with sources",
+   "divergence": "At 7:19 the Masoretic Text reads וְזֹאת תּוֹרַת הָאָדָם ('and this is the instruction for mankind'), whereas 1 Chronicles 17:17 reads וּרְאִיתַנִי כְּתוֹר הָאָדָם הַמַּעֲלָה ('and you have regarded me according to the manner of a man of high degree'); the Septuagint (Brenton) of 2 Samuel 7:19 reads οὗτος δὲ ὁ νόμος τοῦ ἀνθρώπου ('and this is the law of man'), as in the Masoretic Text of Samuel. At 7:21 the Masoretic Text reads בַּעֲבוּר דְּבָרְךָ ('for the sake of your word'), 1 Chronicles 17:19 בַּעֲבוּר עַבְדְּךָ ('for the sake of your servant'); the Septuagint of 2 Samuel 7:21 reads διὰ τὸν δοῦλόν σου ('for your servant's sake'), agreeing with Chronicles.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְזֹאת תּוֹרַת הָאָדָם (7:19); בַּעֲבוּר דְּבָרְךָ (7:21); 1 Chr 17:17 כְּתוֹר הָאָדָם הַמַּעֲלָה; 1 Chr 17:19 בַּעֲבוּר עַבְדְּךָ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ νόμος τοῦ ἀνθρώπου (7:19); διὰ τὸν δοῦλόν σου (7:21)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both differences from 1 Chronicles 17 were confirmed in the Masoretic Text, and Brenton's Septuagint was found to follow Samuel at 7:19 and Chronicles at 7:21."
+  },
+  "2Sam.7.22a": {
+   "status": "verified with sources",
+   "divergence": "At 7:23 the Masoretic Text reads וְלַעֲשׂוֹת לָכֶם הַגְּדוּלָּה וְנֹרָאוֹת לְאַרְצֶךָ ('and to do for you [plural] great things and awesome things for your land'), whereas 1 Chronicles 17:21 reads גְּדֻלּוֹת וְנֹרָאוֹת לְגָרֵשׁ מִפְּנֵי עַמְּךָ ('great and awesome things, to drive out [nations] before your people'). The Septuagint (Brenton) of 2 Samuel 7:23 has neither לָכֶם nor לְאַרְצֶךָ and reads τοῦ ποιῆσαι μεγαλωσύνην καὶ ἐπιφάνειαν, τοῦ ἐκβαλεῖν σε ἐκ προσώπου τοῦ λαοῦ σου ('to do greatness and manifestation, that you should drive out from before your people'), agreeing with 'drive out' in Chronicles; it also reads ἔθνος ἄλλο ('another nation') for גּוֹי אֶחָד ('one nation') and ἔθνη καὶ σκηνώματα ('nations and tents') for גּוֹיִם וֵאלֹהָיו ('nations and its gods').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לָכֶם … לְאַרְצֶךָ (7:23); 1 Chr 17:21 לְגָרֵשׁ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοῦ ἐκβαλεῖν σε (7:23); ἔθνος ἄλλο; ἔθνη καὶ σκηνώματα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The wording of 7:23 was confirmed in the Masoretic Text and compared with 1 Chronicles 17:21, and the Septuagint's agreement with 'drive out' and its further differences were added."
+  },
+  "2Sam.8.3a": {
+   "status": "verified with sources",
+   "divergence": "At 8:3 the Westminster Leningrad Codex ends the verse בִּנְהַר־ ('at the river') with no following word; the word פְּרָת ('Euphrates') is reported as a qere without ketiv, and it is not printed in the local text. 1 Chronicles 18:3 reads בִּנְהַר־פְּרָת in the Masoretic Text, and the Septuagint (Brenton) reads ἐπὶ τὸν ποταμὸν Εὐφράτην ('to the river Euphrates'). At 8:4 the Masoretic Text reads אֶלֶף וּשְׁבַע־מֵאוֹת פָּרָשִׁים ('one thousand seven hundred horsemen'), whereas 1 Chronicles 18:4 reads אֶלֶף רֶכֶב וְשִׁבְעַת אֲלָפִים פָּרָשִׁים ('a thousand chariots and seven thousand horsemen'), and the Septuagint of 2 Samuel 8:4 reads χίλια ἅρματα, καὶ ἑπτὰ χιλιάδας ἱππέων ('a thousand chariots and seven thousand horsemen'), agreeing with Chronicles.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בִּנְהַר־ (8:3); אֶלֶף וּשְׁבַע־מֵאוֹת פָּרָשִׁים (8:4); 1 Chr 18:3-4 בִּנְהַר־פְּרָת … אֶלֶף רֶכֶב וְשִׁבְעַת אֲלָפִים פָּרָשִׁים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπὶ τὸν ποταμὸν Εὐφράτην (8:3); χίλια ἅρματα, καὶ ἑπτὰ χιλιάδας ἱππέων (8:4)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere פְּרָת, not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The truncated בִּנְהַר־ and the figures of 8:4 were confirmed in the Masoretic Text and compared with 1 Chronicles 18:3-4 and Brenton's Septuagint, which reads Euphrates and agrees with Chronicles on the figures."
+  },
+  "2Sam.8.9a": {
+   "status": "verified with sources",
+   "divergence": "At 8:10 the Masoretic Text names Toi's son יוֹרָם (Joram), 1 Chronicles 18:10 הֲדוֹרָם (Hadoram); the Septuagint (Brenton) reads Ἰεδδουράμ at 2 Samuel 8:10 and Ἀδουράμ at 1 Chronicles 18:10. At 8:12 the Masoretic Text reads מֵאֲרָם ('from Aram'), whereas the Septuagint reads ἐκ τῆς Ἰδουμαίας ('from Edom') and 1 Chronicles 18:11 reads מֵאֱדוֹם ('from Edom').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יוֹרָם (8:10); מֵאֲרָם (8:12); 1 Chr 18:10 הֲדוֹרָם; 1 Chr 18:11 מֵאֱדוֹם",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰεδδουράμ (8:10); ἐκ τῆς Ἰδουμαίας (8:12)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both differences were confirmed in the Masoretic Text of 2 Samuel 8 and 1 Chronicles 18 and in Brenton's Septuagint, and the Septuagint's form of the name was added."
+  },
+  "2Sam.8.13a": {
+   "status": "verified with sources",
+   "divergence": "At 8:13 the Masoretic Text reads מֵהַכּוֹתוֹ אֶת־אֲרָם בְּגֵיא־מֶלַח ('from his striking Aram in the Valley of Salt'), whereas the Septuagint (Brenton) reads ἐπάταξε τὴν Ἰδουμαίαν ἐν Γεβελέμ ('he struck Edom in Gebelem') and 1 Chronicles 18:12 reads הִכָּה אֶת־אֱדוֹם בְּגֵיא הַמֶּלַח ('struck Edom in the Valley of Salt'), where the victory is credited to אַבְשַׁי בֶּן־צְרוּיָה (Abishai son of Zeruiah). The figure of eighteen thousand is the same in all three.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶת־אֲרָם (8:13); 1 Chr 18:12 אֶת־אֱדוֹם, with Abishai as victor",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὴν Ἰδουμαίαν ἐν Γεβελέμ (8:13)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Aram/Edom difference at 8:13 was confirmed in the Masoretic Text, Brenton's Septuagint and 1 Chronicles 18:12, and the attribution to Abishai in Chronicles was added."
+  },
+  "2Sam.8.15a": {
+   "status": "verified with sources",
+   "divergence": "At 8:17 the Masoretic Text reads וַאֲחִימֶלֶךְ בֶּן־אֶבְיָתָר ('Ahimelech son of Abiathar'), the reverse of 1 Samuel 22:20, where Abiathar is the son of Ahimelech (בֵּן־אֶחָד לַאֲחִימֶלֶךְ … וּשְׁמוֹ אֶבְיָתָר); 1 Chronicles 18:16 reads וַאֲבִימֶלֶךְ בֶּן־אֶבְיָתָר ('Abimelech son of Abiathar'), and the Septuagint (Brenton) reads Ἀχιμέλεχ υἱὸς Ἀβιάθαρ in 2 Samuel 8:17. The scribe is וּשְׂרָיָה (Seraiah) at 8:17 and וְשַׁוְשָׁא (Shavsha) at 1 Chronicles 18:16; the Septuagint reads Σασά at 2 Samuel 8:17 and Σουσά at 1 Chronicles 18:16. At 8:18 the Masoretic Text reads וּבְנֵי דָוִד כֹּהֲנִים הָיוּ ('and David's sons were priests'), 1 Chronicles 18:17 וּבְנֵי־דָוִיד הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ ('and David's sons were first at the king's side'), and the Septuagint of 2 Samuel 8:18 αὐλάρχαι ('chiefs of the court').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲחִימֶלֶךְ בֶּן־אֶבְיָתָר, שְׂרָיָה (8:17); כֹּהֲנִים (8:18); 1 Chr 18:16-17 אֲבִימֶלֶךְ, שַׁוְשָׁא, הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ; 1 Sam 22:20",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἀχιμέλεχ υἱὸς Ἀβιάθαρ, Σασά (8:17); αὐλάρχαι (8:18)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "All three points were confirmed in the Masoretic Text of 2 Samuel 8, 1 Samuel 22:20 and 1 Chronicles 18, and the Septuagint readings Σασά and αὐλάρχαι and the form Abimelech in Chronicles were added."
+  },
+  "2Sam.9.9a": {
+   "status": "verified with sources",
+   "divergence": "At 9:11 the Masoretic Text reads וּמְפִיבֹשֶׁת אֹכֵל עַל־שֻׁלְחָנִי ('and Mephibosheth eats at my table'), words that in this form stand in Ziba's speech although the table is the king's; the Septuagint (Brenton) reads καὶ Μεμφιβοσθὲ ἤσθιεν ἐπὶ τῆς τραπέζης Δαυίδ ('and Mephibosheth ate at the table of David'), in narrative form. The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עַל־שֻׁלְחָנִי (9:11)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπὶ τῆς τραπέζης Δαυίδ (9:11)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic 'at my table' and the Septuagint 'at the table of David' at 9:11 were confirmed."
+  },
+  "2Sam.10.6a": {
+   "status": "verified with sources",
+   "divergence": "At 10:9 the Westminster Leningrad Codex prints the unpointed ketiv בישראל ('in Israel') after מִכֹּל בְּחוּרֵי ('from all the chosen of'), with a reported qere יִשְׂרָאֵל without the preposition; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐκ πάντων τῶν νεανιῶν Ἰσραήλ ('from all the young men of Israel'), without a preposition, agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּחוּרֵי בישראל (10:9, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῶν νεανιῶν Ἰσραήλ (10:9)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere יִשְׂרָאֵל, not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 10:9 was confirmed in the Westminster Leningrad Codex and Brenton's reading without a preposition was recorded."
+  },
+  "2Sam.10.13a": {
+   "status": "verified with sources",
+   "divergence": "At 10:18 the Masoretic Text reads שְׁבַע מֵאוֹת רֶכֶב וְאַרְבָּעִים אֶלֶף פָּרָשִׁים ('seven hundred chariots and forty thousand horsemen'), whereas 1 Chronicles 19:18 reads שִׁבְעַת אֲלָפִים רֶכֶב וְאַרְבָּעִים אֶלֶף אִישׁ רַגְלִי ('seven thousand chariots and forty thousand foot soldiers'). The Septuagint (Brenton) follows each book: ἑπτακόσια ἅρματα, καὶ τεσσαράκοντα χιλιάδας ἱππέων at 2 Samuel 10:18 and ἑπτὰ χιλιάδας ἁρμάτων καὶ τεσσεράκοντα χιλιάδας πεζῶν at 1 Chronicles 19:18. The commander is שׁוֹבַךְ (Shobach) in Samuel and שׁוֹפַךְ (Shophach) in Chronicles.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שְׁבַע מֵאוֹת רֶכֶב וְאַרְבָּעִים אֶלֶף פָּרָשִׁים (10:18); 1 Chr 19:18 שִׁבְעַת אֲלָפִים רֶכֶב וְאַרְבָּעִים אֶלֶף אִישׁ רַגְלִי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἑπτακόσια ἅρματα, τεσσαράκοντα χιλιάδας ἱππέων (10:18); 1 Chr 19:18 ἑπτὰ χιλιάδας ἁρμάτων, τεσσεράκοντα χιλιάδας πεζῶν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The figures were confirmed in the Masoretic Text and Brenton's Septuagint of 2 Samuel 10:18 and 1 Chronicles 19:18, and the note was completed with the Samuel figures and the commander's name."
+  },
+  "2Sam.11.1a": {
+   "status": "verified with sources",
+   "divergence": "At 11:1 the local Westminster Leningrad Codex text reads לְעֵת צֵאת הַמַּלְאֿכִים, with an aleph (carrying a raised stroke) in the word, so that the consonants are those of 'the messengers' (הַמַּלְאָכִים), whereas the setting ('at the turn of the year, at the time when … go out') calls for 'the kings' (הַמְּלָכִים); the word is not printed as an unpointed ketiv, so the local text shows no ketiv/qere pair here, and the edition's own annotation on the form is not held locally. The Septuagint (Brenton) reads τῆς ἐξοδίας τῶν βασιλέων ('the going out of the kings').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַמַּלְאֿכִים (11:1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῶν βασιλέων (11:1)",
+     "checked": true
+    },
+    {
+     "witness": "Westminster Leningrad Codex edition notes on this form",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The aleph-bearing form at 11:1 and the Septuagint 'kings' were confirmed; the edition's own annotation on the form is not held locally and is listed as not checked."
+  },
+  "2Sam.11.18a": {
+   "status": "verified with sources",
+   "divergence": "At 11:24 the Westminster Leningrad Codex prints the unpointed ketiv ויראו המוראים (spelt with aleph, as from 'to fear/see'), with a reported qere וַיֹּרוּ הַמּוֹרִים ('and the archers shot'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐτόξευσαν οἱ τοξεύοντες ('the archers shot'), agreeing in sense with the qere. At 11:21 the Masoretic Text reads אֲבִימֶלֶךְ בֶּן־יְרֻבֶּשֶׁת ('Abimelech son of Jerubbesheth'), whereas the Septuagint reads Ἀβιμέλεχ υἱὸν Ἱεροβάαλ υἱοῦ Νήρ ('Abimelech son of Jerubbaal son of Ner'). The Septuagint plus lies in 11:22: after the messenger's report it adds David's angry reply to the messenger, repeating Joab's anticipated words about drawing near the wall and about Abimelech at Thebez; 11:23-24 themselves follow the Masoretic Text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ויראו המוראים (11:24, unpointed ketiv); יְרֻבֶּשֶׁת (11:21)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐτόξευσαν οἱ τοξεύοντες (11:24); Ἱεροβάαλ υἱοῦ Νήρ (11:21); plus in 11:22",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַיֹּרוּ הַמּוֹרִים), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 11:24, the name Jerubbesheth and the Septuagint plus were checked; the plus was located in 11:22 rather than spread over 11:22-24, and the Septuagint's 'son of Ner' was added."
+  },
+  "2Sam.12.5a": {
+   "status": "verified with sources",
+   "divergence": "At 12:6 the Masoretic Text reads וְאֶת־הַכִּבְשָׂה יְשַׁלֵּם אַרְבַּעְתָּיִם ('and he shall restore the lamb fourfold'), whereas the Septuagint (Brenton) reads καὶ τὴν ἀμνάδα ἀποτίσει ἑπταπλασίονα ('and he shall restore the lamb sevenfold'). The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אַרְבַּעְתָּיִם (12:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἑπταπλασίονα (12:6)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic 'fourfold' and the Septuagint 'sevenfold' at 12:6 were confirmed."
+  },
+  "2Sam.12.7a": {
+   "status": "verified with sources",
+   "divergence": "At 12:9 the Westminster Leningrad Codex prints the unpointed ketiv בעינו ('in his eye', singular), with a reported qere בְּעֵינָיו ('in his eyes'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; the two forms do not differ in sense. The Septuagint (Brenton) reads ἐν ὀφθαλμοῖς αὐτοῦ ('in his eyes').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בעינו (12:9, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν ὀφθαλμοῖς αὐτοῦ (12:9)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְּעֵינָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 12:9 was confirmed in the Westminster Leningrad Codex and Brenton's plural rendering was recorded."
+  },
+  "2Sam.12.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At 12:14 the Masoretic Text reads כִּי־נִאֵץ נִאַצְתָּ אֶת־אֹיְבֵי יְהוָה ('because you have utterly scorned the enemies of YHWH'), and the Septuagint (Brenton) agrees, reading παροργίζων παρώργισας τοὺς ἐχθροὺς Κυρίου ('you have greatly provoked the enemies of the Lord'). The reading 'the word of YHWH' attributed to 4QSam(a) cannot be checked here, and the view that 'enemies of' is a scribal softening is a scholarly judgement, reported, not checked here. Neither witness held locally shows a variant.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶת־אֹיְבֵי יְהוָה (12:14)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοὺς ἐχθροὺς Κυρίου (12:14)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of 12:14 were found to agree on 'the enemies of YHWH'; the reported 4QSam(a) reading, on which the variant rests, could not be checked, so the point remains unresolved."
+  },
+  "2Sam.12.20a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints the unpointed ketiv שמלתו at 12:20 ('his garment', singular; reported qere שִׂמְלֹתָיו, 'his garments') and יחנני at 12:22 ('he will be gracious to me'; reported qere וְחַנַּנִי, 'and he will be gracious to me'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τὰ ἱμάτια αὐτοῦ ('his garments', plural) at 12:20 and τίς οἶδεν εἰ ἐλεήσει με Κύριος ('who knows whether the Lord will have pity on me') at 12:22. At 12:21 the Septuagint also adds καὶ ἠγρύπνεις ('and you kept watch') and καὶ πέπωκας ('and you have drunk').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שמלתו (12:20), יחנני (12:22), unpointed ketiv",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὰ ἱμάτια αὐτοῦ (12:20); ἐλεήσει με (12:22)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (שִׂמְלֹתָיו, וְחַנַּנִי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both unpointed ketiv forms were confirmed in the Westminster Leningrad Codex, Brenton's renderings were recorded, and two small Septuagint pluses in 12:21 were added."
+  },
+  "2Sam.12.24a": {
+   "status": "verified with sources",
+   "divergence": "At 12:24 the Westminster Leningrad Codex prints the unpointed ketiv ויקרא ('and he called'), with a reported qere וַתִּקְרָא ('and she called'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐκάλεσε ('called'), a third-person form that does not mark gender; Brenton's English renders 'he called'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ויקרא (12:24, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐκάλεσε (12:24), gender not marked",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַתִּקְרָא), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 12:24 was confirmed in the Westminster Leningrad Codex; the Septuagint form was found not to decide between 'he' and 'she'."
+  },
+  "2Sam.12.26a": {
+   "status": "verified with sources",
+   "divergence": "At 12:30 the Masoretic Text reads עֲטֶרֶת־מַלְכָּם ('the crown of their king', or of Milcom), and the Septuagint (Brenton) reads τὸν στέφανον Μολχὸμ τοῦ βασιλέως αὐτῶν ('the crown of Molchom their king'), giving both the name and 'their king'; it does not say 'god'. At 12:31 the Westminster Leningrad Codex prints the unpointed ketiv במלכן, with a reported qere בַּמַּלְבֵּן ('through the brick-mould'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint reads διὰ τοῦ πλινθίου ('through the brick-mould'), agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עֲטֶרֶת־מַלְכָּם (12:30); במלכן (12:31, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Μολχὸμ τοῦ βασιλέως αὐτῶν (12:30); διὰ τοῦ πλινθίου (12:31)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בַּמַּלְבֵּן), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The readings at 12:30-31 were confirmed; the Septuagint was found to read 'Molchom their king', not 'their god', and the note was corrected accordingly."
+  },
+  "2Sam.13.6a": {
+   "status": "verified with sources",
+   "divergence": "At 13:8 the Westminster Leningrad Codex prints the unpointed ketiv ותלוש ('and she kneaded', with a vowel letter), with a reported qere וַתָּלָשׁ of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἐφύρασε ('and she kneaded').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ותלוש (13:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐφύρασε (13:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַתָּלָשׁ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 13:8 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.13.14a": {
+   "status": "verified with sources",
+   "divergence": "At 13:16 the Masoretic Text reads וַתֹּאמֶר לוֹ אַל־אוֹדֹת הָרָעָה הַגְּדוֹלָה הַזֹּאת מֵאַחֶרֶת ('and she said to him, No, because this great wrong is worse than the other'), a difficult construction. The Septuagint (Brenton) reads καὶ εἶπεν αὐτῷ Θημὰρ περὶ τῆς κακίας τῆς μεγάλης ταύτης ὑπὲρ ἑτέραν ('and Tamar spoke to him about this great wrong, greater than the other'), with no negative corresponding to אַל and with the names Tamar and Amnon supplied. The reading of 4QSam(a) cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אַל־אוֹדֹת הָרָעָה הַגְּדוֹלָה הַזֹּאת (13:16)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "περὶ τῆς κακίας τῆς μεγάλης ταύτης (13:16)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic and Septuagint texts of 13:16 were compared and the Septuagint's different construction was recorded; the 4QSam(a) reading is listed as not checked."
+  },
+  "2Sam.13.21a": {
+   "status": "verified with sources",
+   "divergence": "At 13:21 the Masoretic Text ends וַיִּחַר לוֹ מְאֹד ('and he was very angry'). The Septuagint (Brenton) adds καὶ οὐκ ἐλύπησε τὸ πνεῦμα Ἀμνὼν τοῦ υἱοῦ αὐτοῦ, ὅτι ἠγάπα αὐτὸν, ὅτι πρωτότοκος αὐτοῦ ἦν ('but he did not grieve the spirit of Amnon his son, because he loved him, for he was his firstborn'). The plus is confirmed in the Septuagint; its presence in 4QSam(a) cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּחַר לוֹ מְאֹד (13:21), without the plus",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ οὐκ ἐλύπησε τὸ πνεῦμα Ἀμνὼν … ὅτι πρωτότοκος αὐτοῦ ἦν (13:21)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint plus at 13:21 was confirmed against the shorter Masoretic Text; the 4QSam(a) witness is listed as not checked."
+  },
+  "2Sam.13.23a": {
+   "status": "verified with sources",
+   "divergence": "At 13:27 the Masoretic Text ends with Absalom sending Amnon and all the king's sons. The Septuagint (Brenton) adds καὶ ἐποίησεν Ἀβεσσαλὼμ πότον κατὰ τὸν πότον τοῦ βασιλέως ('and Absalom made a banquet like the banquet of the king'). The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאֵת כָּל־בְּנֵי הַמֶּלֶךְ (13:27), without the plus",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐποίησεν Ἀβεσσαλὼμ πότον κατὰ τὸν πότον τοῦ βασιλέως (13:27)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint plus at the end of 13:27 was confirmed against the Masoretic Text."
+  },
+  "2Sam.13.30a": {
+   "status": "verified with sources",
+   "divergence": "At 13:34 the Westminster Leningrad Codex prints the unpointed ketiv עינו ('his eye'), with a reported qere עֵינָיו ('his eyes'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τοὺς ὀφθαλμοὺς αὐτοῦ ('his eyes') and adds, after 'from the side of the mountain', ἐν τῇ καταβάσει· καὶ παρεγένετο ὁ σκοπὸς καὶ ἀπήγγειλε τῷ βασιλεῖ, καὶ εἶπεν, ἄνδρας ἑώρακα ἐκ τῆς ὁδοῦ τῆς Ὠρωνῆν ἐκ μέρους τοῦ ὄρους ('on the descent; and the watchman came and told the king and said, I have seen men on the road of Horonen, on the side of the mountain').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עינו (13:34, unpointed ketiv), without the plus",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοὺς ὀφθαλμοὺς αὐτοῦ; plus ἐν τῇ καταβάσει … ἐκ μέρους τοῦ ὄρους (13:34)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (עֵינָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 13:34 was confirmed in the Westminster Leningrad Codex and the Septuagint's longer report of the watchman was confirmed and quoted."
+  },
+  "2Sam.13.37a": {
+   "status": "verified with sources",
+   "divergence": "At 13:37 the Westminster Leningrad Codex prints the unpointed ketiv עמיחור (Ammihur), with a reported qere עַמִּיהוּד (Ammihud); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads Ἐμιούδ, agreeing with the qere, and adds εἰς γῆν Χαμααχάδ ('to the land of Chamaachad') and ὁ βασιλεὺς Δαυίδ as subject of the mourning. At 13:39 the Masoretic Text reads וַתְּכַל דָּוִד הַמֶּלֶךְ ('and [she] longed, King David'), a feminine verb with David as apparent subject; Brenton's Septuagint reads καὶ ἐκόπασεν ὁ βασιλεὺς Δαυίδ ('and King David ceased'), with no word for 'spirit'. The earlier statement that the Septuagint reads 'the spirit of the king' is therefore not borne out by Brenton's text; whether 4QSam(a) or other Greek manuscripts read so cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עמיחור (13:37, unpointed ketiv); וַתְּכַל דָּוִד הַמֶּלֶךְ (13:39)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἐμιούδ (13:37); ἐκόπασεν ὁ βασιλεὺς Δαυίδ (13:39)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (עַמִּיהוּד), not printed in the local text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 13:37 and the feminine verb at 13:39 were confirmed; the claim that the Septuagint reads 'the spirit of the king' was corrected, since Brenton reads 'King David ceased', and 4QSam(a) is listed as not checked."
+  },
+  "2Sam.14.4a": {
+   "status": "verified with sources",
+   "divergence": "At 14:7 the Westminster Leningrad Codex prints the unpointed ketiv שום ('to set', with a vowel letter), with a reported qere שִׂים of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ὥστε μὴ θέσθαι ('so as not to set').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שום (14:7, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "θέσθαι (14:7)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (שִׂים), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 14:7 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.14.8a": {
+   "status": "verified with sources",
+   "divergence": "At 14:11 the Westminster Leningrad Codex prints the unpointed ketiv מהרבית, with a reported qere מֵהַרְבַּת ('from increasing', that is, so that the avenger of blood may not multiply destruction); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads πληθυνθῆναι ἀγχιστέα τοῦ αἵματος ('that the avenger of blood be multiplied'), from the same root, and reads Θεὸν αὐτοῦ ('his God') for the Masoretic אֱלֹהֶיךָ ('your God').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מהרבית (14:11, unpointed ketiv); אֱלֹהֶיךָ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πληθυνθῆναι (14:11); Θεὸν αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (מֵהַרְבַּת), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 14:11 was confirmed in the Westminster Leningrad Codex, Brenton's rendering was recorded, and the Septuagint's 'his God' was added."
+  },
+  "2Sam.14.21a": {
+   "status": "verified with sources",
+   "divergence": "At 14:22 the Westminster Leningrad Codex prints the unpointed ketiv עבדו ('his servant'), with a reported qere עַבְדֶּךָ ('your servant'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τὸν λόγον τοῦ δούλου αὐτοῦ ('the word of his servant'), agreeing with the ketiv, and reads ὁ κύριός μου ὁ βασιλεύς ('my lord the king') for הַמֶּלֶךְ.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עבדו (14:22, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοῦ δούλου αὐτοῦ (14:22)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (עַבְדֶּךָ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 14:22 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to agree with the ketiv 'his servant'."
+  },
+  "2Sam.14.25a": {
+   "status": "verified with sources",
+   "divergence": "At 14:27 the Masoretic Text ends with Tamar's beauty (הִיא הָיְתָה אִשָּׁה יְפַת מַרְאֶה). The Septuagint (Brenton) adds καὶ γίνεται γυνὴ Ῥοβοὰμ υἱῷ Σαλωμὼν, καὶ τίκτει αὐτῷ τὸν Ἀβιά ('and she becomes the wife of Rehoboam son of Solomon and bears him Abijah'). The note is confirmed; the plus stands in 14:27.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הִיא הָיְתָה אִשָּׁה יְפַת מַרְאֶה (14:27), without the plus",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ γίνεται γυνὴ Ῥοβοὰμ υἱῷ Σαλωμὼν, καὶ τίκτει αὐτῷ τὸν Ἀβιά (14:27)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint plus about Tamar, Rehoboam and Abijah was confirmed at 14:27."
+  },
+  "2Sam.14.28a": {
+   "status": "verified with sources",
+   "divergence": "At 14:30 the Westminster Leningrad Codex prints the unpointed ketiv והוצתיה ('and I will set it on fire'), with a reported qere וְהַצִּיתוּהָ ('and set it on fire', imperative plural); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐμπρήσατε αὐτὴν ('set it on fire', imperative plural), agreeing in sense with the qere, and adds at the end of the verse καὶ παραγίνονται οἱ δοῦλοι Ἰωὰβ πρὸς αὐτὸν διεῤῥηχότες τὰ ἱμάτια αὐτῶν, καὶ εἶπον, ἐνεπύρισαν οἱ δοῦλοι Ἀβεσσαλὼμ τὴν μερίδα ἐν πυρί ('and Joab's servants come to him with their garments torn, and said, Absalom's servants have set the field on fire').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "והוצתיה (14:30, unpointed ketiv), without the plus",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐμπρήσατε αὐτὴν; plus καὶ παραγίνονται οἱ δοῦλοι Ἰωὰβ … ἐν πυρί (14:30)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וְהַצִּיתוּהָ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 14:30 was confirmed in the Westminster Leningrad Codex and the Septuagint plus reporting Joab's servants was confirmed and quoted."
+  },
+  "2Sam.15.7a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At 15:7 the Masoretic Text reads מִקֵּץ אַרְבָּעִים שָׁנָה ('at the end of forty years'), and the Septuagint (Brenton) agrees, reading ἀπὸ τέλους τεσσαράκοντα ἐτῶν; Brenton also reads πρὸς τὸν πατέρα αὐτοῦ ('to his father') for אֶל־הַמֶּלֶךְ ('to the king'). The reading 'four years' attributed to some Septuagint manuscripts and the Syriac cannot be checked here. At 15:8 the Westminster Leningrad Codex prints the unpointed ketiv ישיב ('he will bring back'), with a reported qere יָשׁוֹב (an infinitive strengthening the following verb); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint reads ἐὰν ἐπιστρέφων ἐπιστρέψῃ με Κύριος ('if the Lord should indeed bring me back').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אַרְבָּעִים שָׁנָה (15:7); ישיב (15:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τεσσαράκοντα ἐτῶν (15:7); ἐπιστρέφων ἐπιστρέψῃ (15:8)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint manuscripts reported to read \"four years\"",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Peshitta (Syriac)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Masoretic qere (יָשׁוֹב), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 15:8 was confirmed and Brenton's Septuagint was found to agree with the Masoretic 'forty years'; the 'four years' reading, the main point of the note, rests on witnesses not available here and remains unresolved."
+  },
+  "2Sam.15.19a": {
+   "status": "verified with sources",
+   "divergence": "At 15:20 the Westminster Leningrad Codex prints the unpointed ketiv אנועך ('I will make you wander'), with a reported qere אֲנִיעֲךָ of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads κινήσω σε ('shall I move you') and renders the question twice in different words (a double translation: καὶ σήμερον κινήσω σε μεθʼ ἡμῶν … καὶ σήμερον μετακινήσω σε μεθʼ ἡμῶν). At the end of the verse, where the Masoretic Text has only עִמָּךְ חֶסֶד וֶאֱמֶת ('with you, steadfast love and faithfulness'), the Septuagint reads καὶ Κύριος ποιήσει μετὰ σοῦ ἔλεος καὶ ἀλήθειαν ('and the Lord will show you steadfast love and truth'), so the plus is 'the Lord will do' rather than 'will show you'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אנועך (15:20, unpointed ketiv); עִמָּךְ חֶסֶד וֶאֱמֶת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "κινήσω σε … μετακινήσω σε; καὶ Κύριος ποιήσει μετὰ σοῦ ἔλεος καὶ ἀλήθειαν (15:20)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (אֲנִיעֲךָ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 15:20 and the Septuagint plus before 'steadfast love and truth' were confirmed, the wording of the plus was stated exactly, and the Septuagint's double rendering was added."
+  },
+  "2Sam.15.23a": {
+   "status": "verified with sources",
+   "divergence": "At 15:24 the Masoretic Text reads וַיַּצִּקוּ אֶת־אֲרוֹן הָאֱלֹהִים וַיַּעַל אֶבְיָתָר עַד־תֹּם כָּל־הָעָם לַעֲבוֹר ('and they set down the ark of God, and Abiathar went up, until all the people had finished passing'), in which the purpose of Abiathar's going up is not stated. The Septuagint (Brenton) has the same clause, καὶ ἀνέβη Ἀβιάθαρ ('and Abiathar went up'), and adds ἀπὸ Βαιθάρ ('from Baithar') after 'the ark of the covenant of the Lord'. The local witnesses show no variant at וַיַּעַל אֶבְיָתָר itself; its obscurity is a matter of interpretation.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיַּעַל אֶבְיָתָר (15:24)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἀνέβη Ἀβιάθαρ; ἀπὸ Βαιθάρ (15:24)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The clause at 15:24 was found to stand in both the Masoretic Text and Brenton's Septuagint, which adds 'from Baithar'; no textual variant at the clause itself was found in the local witnesses."
+  },
+  "2Sam.15.27a": {
+   "status": "verified with sources",
+   "divergence": "At 15:28 the Westminster Leningrad Codex prints the unpointed ketiv בעברות ('at the fords'), with a reported qere בְּעַרְבוֹת ('in the plains'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐν Ἀραβὼθ τῆς ἐρήμου ('in Araboth of the wilderness'), agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בעברות (15:28, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν Ἀραβὼθ τῆς ἐρήμου (15:28)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְּעַרְבוֹת), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 15:28 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to agree with the qere 'Araboth'."
+  },
+  "2Sam.16.1a": {
+   "status": "verified with sources",
+   "divergence": "At 16:2 the Westminster Leningrad Codex prints the unpointed ketiv ולהלחם ('and to fight', or 'and for the bread' with the preposition), with a reported qere וְהַלֶּחֶם ('and the bread'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ οἱ ἄρτοι ('and the loaves'), agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ולהלחם (16:2, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ οἱ ἄρτοι (16:2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וְהַלֶּחֶם), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 16:2 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to agree with the qere 'and the bread'."
+  },
+  "2Sam.16.5a": {
+   "status": "verified with sources",
+   "divergence": "At 16:8 the Westminster Leningrad Codex prints the unpointed ketiv תחתו ('in his place', singular suffix form), with a reported qere תַּחְתָּיו of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἀντʼ αὐτοῦ ('in his stead').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תחתו (16:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀντʼ αὐτοῦ (16:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (תַּחְתָּיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 16:8 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.16.9a": {
+   "status": "verified with sources",
+   "divergence": "At 16:10 the Westminster Leningrad Codex prints the unpointed ketiv forms כי יְקַלֵּל וכי ('for he curses, and for'), for which a qere beginning כֹּה ('thus [let him curse]') is reported; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἄφετε αὐτὸν, καὶ οὕτως καταράσθω, ὅτι ('let him alone, and so let him curse, for'), whose οὕτως ('so') agrees with the qere כֹּה. At 16:12 the Westminster Leningrad Codex prints the unpointed ketiv בעוני ('on my iniquity'), with a reported qere בְּעֵינִי ('on my eye'); the Septuagint reads ἐν τῇ ταπεινώσει μου ('on my affliction'), which corresponds to neither form exactly but to a reading 'my affliction' (בְּעָנְיִי).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כי … וכי (16:10), בעוני (16:12), unpointed ketiv",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ οὕτως καταράσθω, ὅτι (16:10); ἐν τῇ ταπεινώσει μου (16:12)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (כֹּה; בְּעֵינִי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv points were confirmed in the Westminster Leningrad Codex; Brenton's Septuagint was found to agree with the qere at 16:10 and to read 'my affliction' at 16:12, which was added."
+  },
+  "2Sam.16.15a": {
+   "status": "verified with sources",
+   "divergence": "At 16:18 the Westminster Leningrad Codex prints the unpointed ketiv לא ('not'), with a reported qere לוֹ ('his'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads αὐτῷ ἔσομαι ('his I will be'), agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לא אֶהְיֶה (16:18, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "αὐτῷ ἔσομαι (16:18)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (לוֹ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 16:18 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to agree with the qere 'his'."
+  },
+  "2Sam.16.23a": {
+   "status": "verified with sources",
+   "divergence": "At 16:23 the local Westminster Leningrad Codex text reads כַּאֲשֶׁר יִשְׁאַל־בִּדְבַר הָאֱלֹהִים ('as [one] inquires of the word of God') with no expressed subject; the word אִישׁ ('a man'), reported as a qere without ketiv, is not printed in the local text. The Septuagint (Brenton) reads ὃν τρόπον ἐπερωτήσῃ τις ἐν λόγῳ τοῦ Θεοῦ ('as if one should inquire of the word of God'), supplying the subject τις ('someone'), and reads ἐν ταῖς ἡμέραις ταῖς πρώταις ('in the former days') for בַּיָּמִים הָהֵם ('in those days').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כַּאֲשֶׁר יִשְׁאַל־בִּדְבַר הָאֱלֹהִים (16:23), no subject",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν τρόπον ἐπερωτήσῃ τις (16:23)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere אִישׁ, not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The subjectless verb at 16:23 was confirmed in the local Masoretic text and the Septuagint's supplied subject τις was recorded; the qere אִישׁ is not printed locally and is listed as not checked."
+  },
+  "2Sam.17.1a": {
+   "status": "verified with sources",
+   "divergence": "At 17:3 the Masoretic Text reads כְּשׁוּב הַכֹּל הָאִישׁ אֲשֶׁר אַתָּה מְבַקֵּשׁ ('as the return of the whole [is] the man whom you seek'), an obscure construction. The Septuagint (Brenton) reads ὃν τρόπον ἐπιστρέφει ἡ νύμφη πρὸς τὸν ἄνδρα αὐτῆς· πλὴν ψυχὴν ἀνδρὸς ἑνὸς σὺ ζητεῖς ('as a bride returns to her husband; you seek only the life of one man'). The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כְּשׁוּב הַכֹּל הָאִישׁ אֲשֶׁר אַתָּה מְבַקֵּשׁ (17:3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν τρόπον ἐπιστρέφει ἡ νύμφη πρὸς τὸν ἄνδρα αὐτῆς· πλὴν ψυχὴν ἀνδρὸς ἑνὸς σὺ ζητεῖς (17:3)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic wording of 17:3 and the Septuagint's 'as a bride returns to her husband' were confirmed and quoted in full."
+  },
+  "2Sam.17.11a": {
+   "status": "verified with sources",
+   "divergence": "At 17:12 the Westminster Leningrad Codex prints the unpointed ketiv באחת ('in one', feminine) before the masculine-plural noun הַמְּקוֹמֹת, with a reported qere בְּאַחַד (masculine); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads εἰς ἕνα τῶν τόπων ('to one of the places'). At 17:11 the Masoretic Text reads וּפָנֶיךָ הֹלְכִים בַּקְרָב ('and you yourself going into battle'), whereas the Septuagint reads καὶ τὸ πρόσωπόν σου πορευόμενον ἐν μέσῳ αὐτῶν ('and your presence going in their midst'), which corresponds to בְּקִרְבָּם.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בַּקְרָב (17:11); באחת (17:12, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν μέσῳ αὐτῶν (17:11); εἰς ἕνα τῶν τόπων (17:12)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְּאַחַד), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 17:12 and the difference 'into battle' / 'in their midst' at 17:11 were confirmed in the Westminster Leningrad Codex and Brenton's Septuagint."
+  },
+  "2Sam.17.24a": {
+   "status": "verified with sources",
+   "divergence": "At 17:25 the Masoretic Text calls Amasa's father יִתְרָא הַיִּשְׂרְאֵלִי ('Ithra the Israelite') and his mother אֲבִיגַל בַּת־נָחָשׁ אֲחוֹת צְרוּיָה ('Abigal daughter of Nahash, sister of Zeruiah'). 1 Chronicles 2:17 reads וַאֲבִי עֲמָשָׂא יֶתֶר הַיִּשְׁמְעֵאלִי ('and Amasa's father was Jether the Ishmaelite'), and 1 Chronicles 2:16 names Zeruiah and Abigail as sisters of Jesse's sons, that is, of David (וְאַחְיֹתֵיהֶם צְרוּיָה וַאֲבִיגָיִל, written there with the ketiv ואחיתיהם). The Septuagint (Brenton) of 2 Samuel 17:25 reads Ἰεθὲρ ὁ Ἰεζραηλίτης ('Jether the Jezreelite') and θυγατέρα Νάας ('daughter of Nahash'), and at 1 Chronicles 2:17 Ἰοθὸρ ὁ Ἰσμαηλίτης ('Jothor the Ishmaelite').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יִתְרָא הַיִּשְׂרְאֵלִי; אֲבִיגַל בַּת־נָחָשׁ (17:25); 1 Chr 2:16-17 יֶתֶר הַיִּשְׁמְעֵאלִי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰεθὲρ ὁ Ἰεζραηλίτης; θυγατέρα Νάας (17:25); 1 Chr 2:17 Ἰοθὸρ ὁ Ἰσμαηλίτης",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both differences were confirmed in the Masoretic Text of 2 Samuel 17:25 and 1 Chronicles 2:16-17; the verse was located at 17:25 and the Septuagint's 'Jezreelite' was added."
+  },
+  "2Sam.17.27a": {
+   "status": "verified with sources",
+   "divergence": "At 17:28 the Masoretic Text lists וְקָלִי ('and roasted grain') twice: וְקֶמַח וְקָלִי וּפוֹל וַעֲדָשִׁים וְקָלִי ('and flour and roasted grain and beans and lentils and roasted grain'). The Septuagint (Brenton) has the item once (καὶ ἄλευρον, καὶ ἄλφιτον, καὶ κύαμον, καὶ φακόν, 'flour, meal, beans, lentils') and lacks the second, while it adds numbers to the first items: δέκα κοίτας ἀμφιτάπους, καὶ λέβητας δέκα ('ten beds with double coverings and ten basins'). That the second וְקָלִי is a dittography is a scholarly judgement, reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְקָלִי … וְקָלִי (17:28)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἄλφιτον once; δέκα κοίτας … λέβητας δέκα (17:28)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The repeated וְקָלִי was confirmed in the Masoretic Text of 17:28 and the Septuagint was found to have the item once and to add numbers to the beds and basins."
+  },
+  "2Sam.18.1a": {
+   "status": "verified with sources",
+   "divergence": "At 18:3 the Masoretic Text reads כִּי־עַתָּה כָמֹנוּ עֲשָׂרָה אֲלָפִים ('for now there are ten thousand like us'), whereas the Septuagint (Brenton) reads ὅτι σὺ ὡς ἡμεῖς δέκα χιλιάδες ('for you are as ten thousand of us'), reflecting אַתָּה ('you') for עַתָּה ('now'). In the same verse the Westminster Leningrad Codex prints the unpointed ketiv לעזיר, with a reported qere לַעְזוֹר ('to help'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint reads βοήθεια τοῦ βοηθεῖν ('a help to help'). The claim about Hebrew manuscripts reading אַתָּה cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי־עַתָּה כָמֹנוּ; לעזיר (18:3, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι σὺ ὡς ἡμεῖς δέκα χιλιάδες; βοήθεια τοῦ βοηθεῖν (18:3)",
+     "checked": true
+    },
+    {
+     "witness": "Hebrew manuscripts reported to read אַתָּה",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Masoretic qere (לַעְזוֹר), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic 'now' and the Septuagint 'you' at 18:3 and the ketiv לעזיר were confirmed; the claim about Hebrew manuscripts is listed as not checked."
+  },
+  "2Sam.18.6a": {
+   "status": "verified with sources",
+   "divergence": "At 18:8 the Westminster Leningrad Codex prints the unpointed ketiv נפצית ('scattered'), with a reported qere נְפוֹצֶת of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads διεσπαρμένος ('scattered').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נפצית (18:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "διεσπαρμένος (18:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (נְפוֹצֶת), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 18:8 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.18.9a": {
+   "status": "verified with sources",
+   "divergence": "At 18:12 the Westminster Leningrad Codex prints the unpointed ketiv ולא ('and not'), with a reported qere וְלוּ ('and if'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἐγώ εἰμι ἵστημι ('and [if] I were weighing'), which does not render a negative. In the same verse the Masoretic Text reads שִׁמְרוּ־מִי בַּנַּעַר ('guard, whoever [you are], the young man'), whereas the Septuagint reads φυλάξατέ μοι τὸ παιδάριον ('guard the young man for me'), corresponding to לִי. At 18:13 the Westminster Leningrad Codex prints the unpointed ketiv בנפשו ('against his life'), with a reported qere בְנַפְשִׁי ('against my life'); the Septuagint reads ἐν τῇ ψυχῇ αὐτοῦ ('against his life'), agreeing with the ketiv. The claim that many Hebrew manuscripts read לִי cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ולא (18:12, ketiv); שִׁמְרוּ־מִי (18:12); בנפשו (18:13, ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐγώ εἰμι ἵστημι; φυλάξατέ μοι (18:12); ἐν τῇ ψυχῇ αὐτοῦ (18:13)",
+     "checked": true
+    },
+    {
+     "witness": "Hebrew manuscripts reported to read לִי",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Masoretic qere (וְלוּ, בְנַפְשִׁי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The two ketiv forms and מִי at 18:12-13 were confirmed; the Septuagint was found to read 'for me' at 18:12 and to agree with the ketiv 'his life' at 18:13, which was added, and the Hebrew-manuscript claim is listed as not checked."
+  },
+  "2Sam.18.14a": {
+   "status": "verified with sources",
+   "divergence": "At 18:17 the Westminster Leningrad Codex prints the unpointed ketiv לאהלו ('to his tent'), with a reported qere לְאֹהָלָיו ('to his tents'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads εἰς τὸ σκήνωμα αὐτοῦ ('to his tent', singular), agreeing with the ketiv, and adds εἰς χάσμα μέγα ('into a great chasm') before 'into the great pit'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לאהלו (18:17, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς τὸ σκήνωμα αὐτοῦ (18:17)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (לְאֹהָלָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 18:17 was confirmed in the Westminster Leningrad Codex, and Brenton's singular rendering and the plus 'into a great chasm' were recorded."
+  },
+  "2Sam.18.18a": {
+   "status": "verified with sources",
+   "divergence": "At 18:18 the Westminster Leningrad Codex prints the unpointed ketiv בחיו ('in his life'), with a reported qere בְחַיָּיו of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἔτι ζῶν ('while still alive') and adds τὴν στήλην ἐν ᾗ ἐλήφθη ('the pillar near which he was taken').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בחיו (18:18, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἔτι ζῶν (18:18)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְחַיָּיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 18:18 was confirmed in the Westminster Leningrad Codex and Brenton's rendering, with a small plus, was recorded."
+  },
+  "2Sam.18.19a": {
+   "status": "verified with sources",
+   "divergence": "At 18:20 the Westminster Leningrad Codex prints כִּי־על, with על unpointed, the form by which it marks a ketiv; the reported qere reads כִּי־עַל־כֵּן ('because'), adding כֵּן, which is not printed in the local text. The Septuagint (Brenton) reads οὗ εἵνεκεν ὁ υἱὸς τοῦ βασιλέως ἀπέθανε ('because the king's son has died'), which gives the sense of the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי־על (18:20, unpointed)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὗ εἵνεκεν (18:20)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (כִּי־עַל־כֵּן), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed על at 18:20 was confirmed in the Westminster Leningrad Codex and Brenton's causal rendering was recorded; the qere wording is not printed locally."
+  },
+  "2Sam.19.6a": {
+   "status": "verified with sources",
+   "divergence": "At 19:7 the Westminster Leningrad Codex prints the unpointed ketiv לא ('not') in כִּי לא אַבְשָׁלוֹם חַי, with a reported qere לוּ ('if only'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ὅτι εἰ Ἀβεσσαλὼμ ἔζη ('that if Absalom were alive'), agreeing with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי לא אַבְשָׁלוֹם חַי (19:7, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι εἰ Ἀβεσσαλὼμ ἔζη (19:7)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (לוּ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 19:7 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to agree with the qere 'if'."
+  },
+  "2Sam.19.16a": {
+   "status": "verified with sources",
+   "divergence": "At 19:19 the Westminster Leningrad Codex prints the unpointed ketiv בעינו ('in his eye'), with a reported qere בְּעֵינָיו ('in his eyes'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐν ὀφθαλμοῖς αὐτοῦ ('in his eyes'). The Masoretic clause וְעָבְרָה הָעֲבָרָה ('and the crossing / the ferry crossed') is obscure; the Septuagint renders it twice, first as καὶ ἐλειτούργησαν τὴν λειτουργίαν τοῦ διαβιβάσαι τὸν βασιλέα ('and they performed the service of bringing the king across') and then as καὶ διέβη ἡ διάβασις ('and the crossing crossed', rendered by Brenton 'a ferryboat'), which shows that both senses were in view.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְעָבְרָה הָעֲבָרָה; בעינו (19:19, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐλειτούργησαν τὴν λειτουργίαν … καὶ διέβη ἡ διάβασις; ἐν ὀφθαλμοῖς αὐτοῦ (19:19)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְּעֵינָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv and the obscure clause at 19:19 were confirmed in the Westminster Leningrad Codex, and the Septuagint's double rendering of the clause was added."
+  },
+  "2Sam.19.20a": {
+   "status": "verified with sources",
+   "divergence": "At 19:20 the Westminster Leningrad Codex prints יָׄצָׄאׄ ('went out') with a dot above each of its three letters (the extraordinary points). The Septuagint (Brenton) renders the word normally, ἐξεπορεύετο ('went out'), and shows no omission. The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יָׄצָׄאׄ (19:20), with dots above the letters",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐξεπορεύετο (19:20)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The extraordinary points over יָצָא at 19:20 were confirmed in the Westminster Leningrad Codex, and the Septuagint was found to render the word without omission."
+  },
+  "2Sam.19.32a": {
+   "status": "verified with sources",
+   "divergence": "At 19:32 the Westminster Leningrad Codex prints the unpointed ketiv בירדן ('at the Jordan'), with a reported qere הַיַּרְדֵּן ('the Jordan'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐκπέμψαι αὐτὸν τὸν Ἰορδάνην ('to send him across the Jordan'), agreeing in form with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶת־בירדן (19:32, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸν Ἰορδάνην (19:32)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הַיַּרְדֵּן), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 19:32 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.19.41a": {
+   "status": "verified with sources",
+   "divergence": "At 19:41 the Westminster Leningrad Codex prints the unpointed ketiv ויעברו ('and they brought over'), with a reported qere הֶעֱבִירוּ ('they brought over'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads διαβαίνοντες μετὰ τοῦ βασιλέως ('crossing with the king'). At 19:44 the Masoretic Text reads וְגַם־בְּדָוִד אֲנִי מִמְּךָ ('and also in David I [have more] than you'); the Septuagint reads καὶ πρωτότοκος ἐγὼ ἢ σὺ, καί γε ἐν τῷ Δαυίδ εἰμι ὑπὲρ σέ ('and I am firstborn rather than you, and also in David I am above you'), so it has 'firstborn' (בְּכוֹר) in addition to 'in David', not in place of it.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ויעברו (19:41, unpointed ketiv); וְגַם־בְּדָוִד אֲנִי מִמְּךָ (19:44)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "διαβαίνοντες (19:41); καὶ πρωτότοκος ἐγὼ ἢ σὺ, καί γε ἐν τῷ Δαυίδ εἰμι ὑπὲρ σέ (19:44)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הֶעֱבִירוּ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 19:41 was confirmed, and the note on 19:44 was corrected: Brenton's Septuagint has 'firstborn' alongside 'in David', not in place of it."
+  },
+  "2Sam.20.4a": {
+   "status": "verified with sources",
+   "divergence": "At 20:5 the Westminster Leningrad Codex prints the unpointed ketiv וייחר ('and he delayed'), with a reported qere וַיּוֹחֶר of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἐχρόνισεν ('and he delayed') and adds Δαυίδ as the subject of 'appointed' (οὗ ἐτάξατο αὐτῷ Δαυίδ).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וייחר (20:5, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐχρόνισεν (20:5)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַיּוֹחֶר), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 20:5 was confirmed in the Westminster Leningrad Codex and Brenton's rendering, with the added subject 'David', was recorded."
+  },
+  "2Sam.20.8a": {
+   "status": "verified with sources",
+   "divergence": "At 20:8 the Westminster Leningrad Codex prints the unpointed ketiv ועלו ('and on him', defective spelling), with a reported qere וְעָלָיו of the same meaning; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἐπʼ αὐτῷ ('and on it/him') and renders the end of the verse twice: καὶ ἡ μάχαιρα ἐξῆλθε· καὶ αὐτὴ ἐξῆλθε καὶ ἔπεσε ('and the sword came out; and it came out and fell').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ועלו (20:8, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐπʼ αὐτῷ (20:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וְעָלָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 20:8 was confirmed in the Westminster Leningrad Codex and Brenton's rendering, with its doubled clause at the end of the verse, was recorded."
+  },
+  "2Sam.20.14a": {
+   "status": "verified with sources",
+   "divergence": "At 20:14 the Westminster Leningrad Codex prints the unpointed ketiv ויקלהו, with a reported qere וַיִּקָּהֲלוּ ('and they assembled'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads καὶ ἐξεκκλησιάσθησαν ('and they were assembled'), agreeing with the qere. For וְכָל־הַבֵּרִים ('and all the Berites') Brenton's Septuagint reads καὶ πάντες ἐν Χαῤῥί ('and all in Charri'); it does not read 'Bichrites', so the earlier report of that reading for the Greek is not borne out by Brenton, and other Greek witnesses cannot be checked here. The Septuagint also reads εἰς Βαθμαχά for וּבֵית מַעֲכָה.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְכָל־הַבֵּרִים ויקלהו (20:14, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ πάντες ἐν Χαῤῥὶ καὶ ἐξεκκλησιάσθησαν (20:14)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַיִּקָּהֲלוּ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Other Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 20:14 was confirmed and Brenton's Septuagint was found to agree with the qere; the report of a Greek reading 'Bichrites' was corrected, since Brenton reads 'in Charri'."
+  },
+  "2Sam.20.16a": {
+   "status": "verified with sources",
+   "divergence": "At 20:18 the Masoretic Text reads שָׁאֹל יְשָׁאֲלוּ בְּאָבֵל וְכֵן הֵתַמּוּ ('let them surely ask in Abel, and so they settled the matter'). The Septuagint (Brenton) reads a longer saying: ἠρωτημένος ἠρωτήθη ἐν τῇ Ἀβὲλ καὶ ἐν Δὰν εἰ ἐξέλιπον ἃ ἔθεντο οἱ πιστοὶ τοῦ Ἰσραήλ· ἐρωτῶντες ἐπερωτήσουσιν ἐν Ἀβὲλ, καὶ οὕτως εἰ ἐξέλιπον ('one surely asked in Abel and in Dan whether what the faithful of Israel had established had ceased; they will surely ask in Abel, and so whether they had ceased'). At 20:19 the Septuagint reads εἰρηνικὰ τῶν στηριγμάτων Ἰσραήλ ('the peaceable of the supports of Israel') for שְׁלֻמֵי אֱמוּנֵי יִשְׂרָאֵל ('the peaceable and faithful of Israel'). The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שָׁאֹל יְשָׁאֲלוּ בְּאָבֵל וְכֵן הֵתַמּוּ (20:18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν τῇ Ἀβὲλ καὶ ἐν Δὰν εἰ ἐξέλιπον ἃ ἔθεντο οἱ πιστοὶ τοῦ Ἰσραήλ (20:18)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The longer Septuagint saying at 20:18 was confirmed against the Masoretic Text and quoted in full."
+  },
+  "2Sam.20.23a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints the unpointed ketiv הכרי at 20:23 ('the Carites'), with a reported qere הַכְּרֵתִי ('the Cherethites'), and ושיא at 20:25, with a reported qere שְׁוָא (Sheva); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τοῦ Χερεθί at 20:23, agreeing with the qere, and Σουσά at 20:25. The scribe's name is וּשְׂרָיָה (Seraiah) at 8:17, where the Septuagint reads Σασά. The Septuagint also reads Ἀδωνιράμ for וַאֲדֹרָם at 20:24.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הכרי (20:23), ושיא (20:25), unpointed ketiv; 8:17 שְׂרָיָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Χερεθί (20:23); Σουσά (20:25); Σασά (8:17)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הַכְּרֵתִי, שְׁוָא), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms and the name Seraiah at 8:17 were confirmed in the Westminster Leningrad Codex, and the Septuagint name forms were added."
+  },
+  "2Sam.21.2a": {
+   "status": "verified with sources",
+   "divergence": "The Westminster Leningrad Codex prints the unpointed ketiv לי at 21:4 (אֵין־לי כֶּסֶף, 'I have no silver'), with a reported qere לָנוּ ('we have'), and ינתן at 21:6 ('let him give'), with a reported qere יֻתַּן ('let there be given'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads οὐκ ἔστιν ἡμῖν ('we have no') at 21:4, agreeing with the qere, and Δότω ἡμῖν ('let him give us') at 21:6, an active form closer to the ketiv. For בְּגִבְעַת שָׁאוּל בְּחִיר יְהוָה ('in Gibeah of Saul, the chosen of YHWH') at 21:6, Brenton's Septuagint reads ἐν τῷ Γαβαὼν Σαοὺλ ἐκλεκτοὺς Κυρίου ('in Gibeon of Saul, as chosen ones of the Lord'); it does not read 'on the mountain of the Lord' there, so that earlier statement is not borne out by Brenton (the phrase ἐν τῷ ὄρει ἔναντι Κυρίου, 'on the mountain before the Lord', stands at 21:9, matching the Masoretic בָּהָר לִפְנֵי יְהוָה). Other Greek witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֵין־לי (21:4), ינתן (21:6), unpointed ketiv; בְּגִבְעַת שָׁאוּל בְּחִיר יְהוָה (21:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐκ ἔστιν ἡμῖν (21:4); Δότω ἡμῖν; ἐν τῷ Γαβαὼν Σαοὺλ ἐκλεκτοὺς Κυρίου (21:6)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (לָנוּ, יֻתַּן), not printed in the local text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Other Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms were confirmed; the statement that the Septuagint reads 'on the mountain of YHWH' at 21:6 was corrected, since Brenton reads 'in Gibeon of Saul, chosen ones of the Lord'."
+  },
+  "2Sam.21.7a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At 21:8 the Masoretic Text reads חֲמֵשֶׁת בְּנֵי מִיכַל בַּת־שָׁאוּל אֲשֶׁר יָלְדָה לְעַדְרִיאֵל ('the five sons of Michal daughter of Saul whom she bore to Adriel'), and the Septuagint (Brenton) likewise reads τῆς Μιχόλ; 1 Samuel 18:19 in the Masoretic Text gives מֵרַב בַּת־שָׁאוּל ('Merab daughter of Saul') as Adriel's wife, a verse that Brenton's Septuagint does not contain. The reading 'Merab' at 21:8, attributed to some Hebrew manuscripts and Septuagint witnesses, cannot be checked here. At 21:9 the Westminster Leningrad Codex prints three unpointed ketiv forms, שבעתים ('sevenfold'; reported qere שְׁבַעְתָּם, 'the seven of them'), והם ('and they'; reported qere וְהֵמָּה) and תחלת ('beginning'; reported qere בִּתְחִלַּת, 'at the beginning'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint reads οἱ ἑπτὰ αὐτοί ('the seven of them'), καὶ αὐτοί ('and they') and ἐν ἀρχῇ ('at the beginning'), agreeing in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִיכַל (21:8); שבעתים, והם, תחלת (21:9, unpointed ketiv); 1 Sam 18:19 מֵרַב",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῆς Μιχόλ (21:8); οἱ ἑπτὰ αὐτοί, καὶ αὐτοί, ἐν ἀρχῇ (21:9)",
+     "checked": true
+    },
+    {
+     "witness": "Hebrew manuscripts and Septuagint witnesses reported to read \"Merab\"",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Masoretic qere (שְׁבַעְתָּם, וְהֵמָּה, בִּתְחִלַּת), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The three ketiv forms at 21:9 and the name Michal at 21:8 were confirmed in the Masoretic Text and Brenton's Septuagint, but the reading 'Merab', the main point of the note, rests on witnesses not available here and remains unresolved."
+  },
+  "2Sam.21.10a": {
+   "status": "verified with sources",
+   "divergence": "At 21:12 the Westminster Leningrad Codex prints the unpointed ketiv תלום שם הפלשתים ('[where] the Philistines hung them'), with a reported qere תְּלָאוּם שָׁם פְּלִשְׁתִּים (a different spelling of the verb and no article on 'Philistines'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ὅτι ἔστησαν αὐτοὺς ἐκεῖ οἱ ἀλλόφυλοι ('for the Philistines set them up there').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תלום שם הפלשתים (21:12, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἔστησαν αὐτοὺς ἐκεῖ οἱ ἀλλόφυλοι (21:12)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (תְּלָאוּם שָׁם פְּלִשְׁתִּים), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 21:12 was confirmed in the Westminster Leningrad Codex and Brenton's rendering was recorded."
+  },
+  "2Sam.21.15a": {
+   "status": "verified with sources",
+   "divergence": "At 21:16 the Westminster Leningrad Codex prints the unpointed ketiv וישבו ('and they dwelt'), with a reported qere וְיִשְׁבִּי (the name Ishbi); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads Καὶ Ἰεσβί ('and Ishbi'), agreeing with the qere, and renders חֲדָשָׁה ('a new [weapon]') as κορύνην ('a club').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וישבו בְּנֹב (21:16, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ Ἰεσβί (21:16)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וְיִשְׁבִּי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 21:16 was confirmed in the Westminster Leningrad Codex, and Brenton's Septuagint was found to read the name Ishbi, as the qere does."
+  },
+  "2Sam.21.18a": {
+   "status": "verified with sources",
+   "divergence": "At 21:19 the Masoretic Text reads וַיַּךְ אֶלְחָנָן בֶּן־יַעְרֵי אֹרְגִים בֵּית הַלַּחְמִי אֵת גָּלְיָת הַגִּתִּי ('and Elhanan son of Jaare-oregim the Bethlehemite struck Goliath the Gittite'), and ends כִּמְנוֹר אֹרְגִים ('like a weavers' beam'), so that אֹרְגִים stands twice in the verse. 1 Chronicles 20:5 reads וַיַּךְ אֶלְחָנָן בֶּן־יעור אֶת־לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי ('and Elhanan son of Jair struck Lahmi the brother of Goliath the Gittite'). The Septuagint (Brenton) follows each book: Ἐλεανὰν υἱὸς Ἀριωργὶμ ὁ Βαιθλεεμίτης τὸν Γολιάθ at 2 Samuel 21:19 (with the second element of the name taken into the patronymic) and τὸν Ἐλεμεὲ ἀδελφὸν Γολιάθ at 1 Chronicles 20:5. That the first אֹרְגִים arose by dittography is a scholarly judgement, reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶלְחָנָן בֶּן־יַעְרֵי אֹרְגִים … אֵת גָּלְיָת … כִּמְנוֹר אֹרְגִים (21:19); 1 Chr 20:5 אֶת־לַחְמִי אֲחִי גָּלְיָת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἐλεανὰν υἱὸς Ἀριωργὶμ … τὸν Γολιάθ (21:19); 1 Chr 20:5 τὸν Ἐλεμεὲ ἀδελφὸν Γολιάθ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Elhanan's killing of Goliath, the double אֹרְגִים and the Lahmi reading of 1 Chronicles 20:5 were confirmed in the Masoretic Text and Brenton's Septuagint."
+  },
+  "2Sam.21.20a": {
+   "status": "verified with sources",
+   "divergence": "At 21:20 the Westminster Leningrad Codex prints the unpointed ketiv מדין, with a reported qere מָדוֹן ('[a man of] stature' or 'strife'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) transliterates ἀνὴρ μαδών, matching the qere's vowels, and 1 Chronicles 20:6 reads אִישׁ מִדָּה ('a man of stature'). At 21:21 the Westminster Leningrad Codex prints the unpointed ketiv שמעי (Shimei), with a reported qere שִׁמְעָא (Shimea); the Septuagint reads Σεμεΐ ('Shimei'), agreeing with the ketiv, while 1 Chronicles 20:7 reads שִׁמְעָא in the Masoretic Text and Σαμαά in the Septuagint.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מדין (21:20), שמעי (21:21), unpointed ketiv; 1 Chr 20:6-7 מִדָּה, שִׁמְעָא",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "μαδών (21:20); Σεμεΐ (21:21); 1 Chr 20:7 Σαμαά",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (מָדוֹן, שִׁמְעָא), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms were confirmed in the Westminster Leningrad Codex; Brenton's Septuagint was found to transliterate μαδών and to agree with the ketiv 'Shimei', and the parallel in 1 Chronicles 20:6-7 was added."
+  },
+  "2Sam.22.8a": {
+   "status": "verified with sources",
+   "divergence": "At 22:8 the Westminster Leningrad Codex prints the unpointed ketiv ותגעש ('and it shook'), with a reported qere וַיִּתְגָּעַשׁ; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; Psalm 18:8 reads וַתִּגְעַשׁ. In the same verse 2 Samuel has מוֹסְדוֹת הַשָּׁמַיִם ('the foundations of the heavens') where Psalm 18:8 has וּמוֹסְדֵי הָרִים ('the foundations of the mountains'). At 22:11 the Masoretic Text reads וַיֵּרָא ('and he was seen') where Psalm 18:11 reads וַיֵּדֶא ('and he swooped'); the Septuagint (Brenton) reads ὤφθη ('was seen') in 2 Samuel and ἐπετάσθη ('flew') in Psalm 17:11. At 22:12 2 Samuel reads סְבִיבֹתָיו סֻכּוֹת ('around him booths'), Psalm 18:12 סִתְרוֹ סְבִיבוֹתָיו סֻכָּתוֹ ('his hiding place, around him his booth'); the Septuagint of 2 Samuel 22:12 reads ἀποκρυφὴν αὐτοῦ· κύκλῳ αὐτοῦ ἡ σκηνὴ αὐτοῦ ('his hiding place; around him his tent'), agreeing with the Psalm.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ותגעש (22:8, unpointed ketiv); מוֹסְדוֹת הַשָּׁמַיִם; וַיֵּרָא (22:11); סֻכּוֹת (22:12); Ps 18:8, 11-12 וַתִּגְעַשׁ, מוֹסְדֵי הָרִים, וַיֵּדֶא, סִתְרוֹ … סֻכָּתוֹ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὤφθη (22:11); ἀποκρυφὴν αὐτοῦ … ἡ σκηνὴ αὐτοῦ (22:12); Ps 17:11 ἐπετάσθη",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere at 22:8, not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 22:8 and the differences from Psalm 18 at 22:11-12 were confirmed in the Masoretic Text, and the Septuagint readings and the further difference 'heavens'/'mountains' at 22:8 were added."
+  },
+  "2Sam.22.14a": {
+   "status": "verified with sources",
+   "divergence": "At 22:15 the Westminster Leningrad Codex prints the unpointed ketiv ויהמם ('and he routed them'), with a reported qere וַיָּהֹם; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The line reads in 2 Samuel בָּרָק ויהמם ('lightning, and he routed them'), whereas Psalm 18:15 reads וּבְרָקִים רָב וַיְהֻמֵּם ('and lightnings in abundance, and he routed them'); Psalm 18:14 also has the additional words בָּרָד וְגַחֲלֵי־אֵשׁ ('hail and coals of fire'), absent from 2 Samuel 22:14. The Septuagint (Brenton) of 2 Samuel 22:15 reads καὶ ἤστραψεν ἀστραπὴν, καὶ ἐξέστησεν αὐτούς ('and he flashed lightning and confounded them'), and of Psalm 17:15 καὶ ἀστραπὰς ἐπλήθυνε ('and he multiplied lightnings'), following each Hebrew text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בָּרָק ויהמם (22:15, unpointed ketiv); Ps 18:14-15 בָּרָד וְגַחֲלֵי־אֵשׁ … וּבְרָקִים רָב וַיְהֻמֵּם",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἤστραψεν ἀστραπὴν, καὶ ἐξέστησεν αὐτούς (22:15); Ps 17:15 ἀστραπὰς ἐπλήθυνε",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וַיָּהֹם), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 22:15 and the Psalm 18 wording were confirmed in the Masoretic Text, Brenton's Greek of both books was recorded, and the further plus of Psalm 18:14 was added."
+  },
+  "2Sam.22.21a": {
+   "status": "verified with sources",
+   "divergence": "At 22:23 the Westminster Leningrad Codex prints the unpointed ketiv משפטו ('his judgement'), with a reported qere מִשְׁפָּטָיו ('his judgements'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; Psalm 18:23 reads מִשְׁפָּטָיו. The Septuagint (Brenton) of 2 Samuel 22:23 reads τὰ κρίματα αὐτοῦ ('his judgements'). The note's reference for the second point is corrected: it is 2 Samuel 22:25 that reads כְּבֹרִי ('according to my cleanness') where Psalm 18:25 reads כְּבֹר יָדַי ('according to the cleanness of my hands'), while 2 Samuel 22:21 itself reads כְּבֹר יָדַי. The Septuagint of 2 Samuel 22:25 reads κατὰ τὴν καθαριότητα τῶν χειρῶν μου ('according to the cleanness of my hands'), agreeing with the Psalm (Brenton's Greek of Psalm 17 [Hebrew 18] breaks off after verse 15 in the local file, so the Greek Psalm cannot be compared for this verse).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "משפטו (22:23, unpointed ketiv); כְּבֹרִי (22:25); Ps 18:23, 25 מִשְׁפָּטָיו, כְּבֹר יָדַי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὰ κρίματα αὐτοῦ (22:23); τὴν καθαριότητα τῶν χειρῶν μου (22:25)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (מִשְׁפָּטָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 22:23 and the כְּבֹרִי/כְּבֹר יָדַי difference at 22:25 were confirmed against Psalm 18 in the Masoretic Text, and the Septuagint's agreement with the Psalm at 22:25 was added."
+  },
+  "2Sam.22.32a": {
+   "status": "verified with sources",
+   "divergence": "At 22:33 the Masoretic Text reads הָאֵל מָעוּזִּי חָיִל ('God is my strong refuge'), Psalm 18:33 הָאֵל הַמְאַזְּרֵנִי חָיִל ('the God who girds me with strength'); the Septuagint (Brenton) of 2 Samuel reads ὁ κραταιῶν με δυνάμει ('who strengthens me with might'), closer to the Psalm. In the same verse the Westminster Leningrad Codex prints the unpointed ketiv דרכו ('his way'), with a reported qere דַּרְכִּי ('my way'), which is what Psalm 18:33 reads; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants; the Septuagint reads τὴν ὁδόν μου ('my way'). At 22:34 it prints the unpointed ketiv רגליו ('his feet'), with a reported qere רַגְלַי ('my feet'), as in Psalm 18:34; the Septuagint reads τοὺς πόδας μου ('my feet'). At 22:36 2 Samuel reads וַעֲנֹתְךָ ('your answering'), Psalm 18:36 וְעַנְוַתְךָ ('your humility/condescension'), and the Psalm has the further line וִימִינְךָ תִסְעָדֵנִי ('and your right hand supports me'); the Septuagint of 2 Samuel reads ἡ ὑπακοή σου ('your hearing/answering') (Brenton's Greek of Psalm 17 [Hebrew 18] breaks off after verse 15 in the local file, so the Greek Psalm cannot be compared for this verse).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מָעוּזִּי חָיִל; דרכו (22:33); רגליו (22:34); וַעֲנֹתְךָ (22:36); Ps 18:33-36",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ κραταιῶν με δυνάμει; τὴν ὁδόν μου (22:33); τοὺς πόδας μου (22:34); ἡ ὑπακοή σου (22:36)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (דַּרְכִּי, רַגְלַי), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "All four points were confirmed in the Masoretic Text of 2 Samuel 22 and Psalm 18, Brenton's Septuagint was found to read 'my way' and 'my feet', and the additional line of Psalm 18:36 was added."
+  },
+  "2Sam.22.44a": {
+   "status": "verified with sources",
+   "divergence": "At 22:44 the Masoretic Text reads תִּשְׁמְרֵנִי לְרֹאשׁ גּוֹיִם ('you keep me as head of the nations'), Psalm 18:44 תְּשִׂימֵנִי ('you make me'); the Septuagint (Brenton) of 2 Samuel reads φυλάξεις με ('you will keep me'), as in Samuel. At 22:46 2 Samuel reads וְיַחְגְּרוּ ('and they come limping / gird themselves'), Psalm 18:46 וְיַחְרְגוּ ('and they come trembling'); the Septuagint of 2 Samuel reads καὶ σφαλοῦσιν ('and they will stumble'). 2 Samuel also reads מֵרִיבֵי עַמִּי ('from the strivings of my people') at 22:44 where the Psalm has מֵרִיבֵי עָם, and the two lines of 22:45 stand in reverse order in Psalm 18:45 (Brenton's Greek of Psalm 17 [Hebrew 18] breaks off after verse 15 in the local file, so the Greek Psalm cannot be compared for this verse).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תִּשְׁמְרֵנִי (22:44); וְיַחְגְּרוּ (22:46); Ps 18:44, 46 תְּשִׂימֵנִי, וְיַחְרְגוּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "φυλάξεις με (22:44); σφαλοῦσιν (22:46)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both differences from Psalm 18 were confirmed in the Masoretic Text, Brenton's Septuagint renderings of 2 Samuel were recorded, and two further differences at 22:44-45 were added."
+  },
+  "2Sam.22.47a": {
+   "status": "verified with sources",
+   "divergence": "At 22:51 the Westminster Leningrad Codex prints the unpointed ketiv מגדיל ('he magnifies'), with a reported qere מִגְדּוֹל ('a tower [of salvation]'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. Psalm 18:51 is also printed unpointed in the local text, as מגדל, so the Psalm too carries a ketiv there rather than the pointed מַגְדִּל given in the earlier note. The Septuagint (Brenton) of 2 Samuel reads Μεγαλύνων ('magnifying'), agreeing with the ketiv, and it closes the verse with the opening words of 23:1, Καὶ οὗτοι οἱ λόγοι Δαυὶδ οἱ ἔσχατοι ('and these are the last words of David').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מגדיל (22:51, unpointed ketiv); Ps 18:51 מגדל (unpointed)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Μεγαλύνων (22:51)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (מִגְדּוֹל), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 22:51 was confirmed and the Septuagint found to agree with it; the note was corrected to show that Psalm 18:51 is also unpointed (a ketiv) in the local text."
+  },
+  "2Sam.23.1a": {
+   "status": "verified with sources",
+   "divergence": "At 23:1 the Masoretic Text reads נְאֻם הַגֶּבֶר הֻקַם עָל ('the oracle of the man who was raised on high'). The Septuagint (Brenton) reads καὶ πιστὸς ἀνὴρ ὃν ἀνέστησε Κύριος ('and faithful is the man whom the Lord raised up'), which names God as the one who raised him, in agreement in substance with the reading אֵל ('God raised up') reported for 4QSam(a); the Septuagint also reads πιστός ('faithful') for נְאֻם ('oracle') and places the clause 'these are the last words of David' at the end of 22:51. The 4QSam(a) reading itself cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הֻקַם עָל (23:1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν ἀνέστησε Κύριος (23:1)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QSam-a)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic עָל was confirmed and Brenton's Septuagint was found to read 'whom the Lord raised up', supporting the substance of the reported variant; 4QSam(a) is listed as not checked."
+  },
+  "2Sam.23.8a": {
+   "status": "verified with sources",
+   "divergence": "At 23:8 the Masoretic Text reads יֹשֵׁב בַּשֶּׁבֶת תַּחְכְּמֹנִי רֹאשׁ הַשָּׁלִשִׁי הוּא עֲדִינוֹ העצנו עַל־שְׁמֹנֶה מֵאוֹת חָלָל בְּפַעַם אחד ('Josheb-basshebeth the Tahchemonite, chief of the officers [or of the three]; he was Adino the Eznite, over eight hundred slain at one time'); the Westminster Leningrad Codex prints העצנו and the closing אחד unpointed as ketiv forms, the first with a reported qere הָעֶצְנִי; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. 1 Chronicles 11:11 reads יָשָׁבְעָם בֶּן־חַכְמוֹנִי רֹאשׁ השלושים הוּא־עוֹרֵר אֶת־חֲנִיתוֹ עַל־שְׁלֹשׁ־מֵאוֹת חָלָל ('Jashobeam son of Hachmoni, chief of the thirty; he wielded his spear against three hundred slain'). The Septuagint (Brenton) of 2 Samuel 23:8 reads Ἰεβοσθὲ ὁ Χαναναῖος ἄρχων τοῦ τρίτου … Ἀδινὼν ὁ Ἀσωναῖος, οὗτος ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ ἐπὶ ὀκτακοσίους ('Iebosthe the Canaanite, chief of the third … Adinon the Asonite; he drew his sword against eight hundred'), keeping eight hundred but with a verb like that of Chronicles.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יֹשֵׁב בַּשֶּׁבֶת … רֹאשׁ הַשָּׁלִשִׁי … העצנו … שְׁמֹנֶה מֵאוֹת … אחד (23:8); 1 Chr 11:11 יָשָׁבְעָם … שְׁלֹשׁ־מֵאוֹת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰεβοσθὲ ὁ Χαναναῖος ἄρχων τοῦ τρίτου … ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ ἐπὶ ὀκτακοσίους (23:8)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הָעֶצְנִי and the qere of אחד), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The names, the figures eight hundred and three hundred and the ketiv העצנו were confirmed in the Masoretic Text of 2 Samuel 23:8 and 1 Chronicles 11:11, and the Septuagint's reading and a second unpointed form (אחד) were added."
+  },
+  "2Sam.23.9a": {
+   "status": "verified with sources",
+   "divergence": "At 23:9 the Westminster Leningrad Codex prints three unpointed ketiv forms: ואחרו ('and after him'; reported qere וְאַחֲרָיו), דדי ('Dodai'; reported qere דֹּדוֹ, 'Dodo') and גברים ('mighty men'; reported qere הַגִּבֹּרִים, 'the mighty men'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. 1 Chronicles 11:12 reads אֶלְעָזָר בֶּן־דּוֹדוֹ … בִּשְׁלוֹשָׁה הַגִּבֹּרִים, in agreement with the qere forms. The Septuagint (Brenton) of 2 Samuel 23:9 names this hero Ἐλεανὰν υἱὸς πατραδέλφου αὐτοῦ υἱὸς Δουδί ('Elhanan son of his uncle, son of Dudi') rather than Eleazar. In 2 Samuel 23:11-12 the stand in the field full of lentils (עֲדָשִׁים) is Shammah's; 1 Chronicles 11:13-14 tells of a stand in a field full of barley (שְׂעוֹרִים) at Pas-dammim within the account of Eleazar, with no separate exploit of Shammah.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ואחרו, דדי, גברים (23:9, unpointed ketiv); עֲדָשִׁים (23:11); 1 Chr 11:12-14 דּוֹדוֹ, הַגִּבֹּרִים, שְׂעוֹרִים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἐλεανὰν … υἱὸς Δουδί (23:9); φακοῦ (23:11)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (וְאַחֲרָיו, דֹּדוֹ, הַגִּבֹּרִים), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The three ketiv forms at 23:9 and the lentil/barley difference with 1 Chronicles 11:12-14 were confirmed in the Masoretic Text, and the Septuagint's naming of the hero as Elhanan was added."
+  },
+  "2Sam.23.13a": {
+   "status": "verified with sources",
+   "divergence": "At 23:13 the Westminster Leningrad Codex prints the unpointed ketiv שלשים ('thirty'), with a reported qere שְׁלֹשָׁה ('three'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads τρεῖς ἀπὸ τῶν τριάκοντα ('three of the thirty'), agreeing with the qere, and 1 Chronicles 11:15 reads שְׁלוֹשָׁה מִן־הַשְּׁלוֹשִׁים.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שלשים (23:13, unpointed ketiv); 1 Chr 11:15 שְׁלוֹשָׁה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τρεῖς ἀπὸ τῶν τριάκοντα (23:13)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (שְׁלֹשָׁה), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 23:13 was confirmed in the Westminster Leningrad Codex, and the Septuagint and 1 Chronicles 11:15 were found to read 'three'."
+  },
+  "2Sam.23.18a": {
+   "status": "verified with sources",
+   "divergence": "At 23:18 the Westminster Leningrad Codex prints the unpointed ketiv השלשי, with a reported qere הַשְּׁלֹשָׁה ('the three'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἄρχων ἐν τοῖς τρισί ('chief among the three'), agreeing with the qere, and 1 Chronicles 11:20 reads רֹאשׁ הַשְּׁלוֹשָׁה. The reading 'thirty' attributed to the Syriac and some Hebrew manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "השלשי (23:18, unpointed ketiv); 1 Chr 11:20 הַשְּׁלוֹשָׁה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἄρχων ἐν τοῖς τρισί (23:18)",
+     "checked": true
+    },
+    {
+     "witness": "Peshitta (Syriac) and Hebrew manuscripts reported to read \"thirty\"",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Masoretic qere (הַשְּׁלֹשָׁה), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 23:18 was confirmed, the Septuagint and 1 Chronicles 11:20 were found to read 'three', and the reported 'thirty' reading is listed as not checked."
+  },
+  "2Sam.23.20a": {
+   "status": "verified with sources",
+   "divergence": "At 23:20 the Westminster Leningrad Codex prints the unpointed ketiv חי (in בֶּן־אִישׁ־חי, 'son of a living man'; reported qere חַיִל, 'a valiant man') and האריה ('the lion'; reported qere הָאֲרִי); at 23:21 it prints the unpointed ketiv אשר ('who'; reported qere אִישׁ, 'a man'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. 1 Chronicles 11:22-23 reads בֶּן־אִישׁ־חַיִל, הָאֲרִי and אִישׁ מִדָּה, in agreement with the qere forms. The Septuagint (Brenton) reads τὸν λέοντα ('the lion') at 23:20 and ἄνδρα ὁρατόν ('a man of [striking] appearance') at 23:21, the latter agreeing with the qere אִישׁ; at 23:20 it has no clear equivalent of אִישׁ־חַיִל, and at 23:21 it adds ὡς ξύλον διαβάθρας ('like a ladder's beam') after 'spear'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חי, האריה (23:20), אשר (23:21), unpointed ketiv; 1 Chr 11:22-23 חַיִל, הָאֲרִי, אִישׁ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸν λέοντα (23:20); ἄνδρα ὁρατόν (23:21)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (חַיִל, הָאֲרִי, אִישׁ), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The three ketiv forms at 23:20-21 were confirmed in the Westminster Leningrad Codex, the parallel in 1 Chronicles 11:22-23 was found to agree with the qere, and the Septuagint readings were recorded."
+  },
+  "2Sam.23.24a": {
+   "status": "verified with sources",
+   "divergence": "The list in 2 Samuel 23:24-39 differs in many names from 1 Chronicles 11:26-47 in the Masoretic Text; examples are שַׁמָּה הַחֲרֹדִי (23:25) and שַׁמּוֹת הַהֲרוֹרִי (11:27), מְבֻנַּי (23:27) and סִבְּכַי (11:29), צַלְמוֹן (23:28) and עִילַי (11:29), הִדַּי (23:30) and חוּרַי (11:32), and פַּעֲרַי הָאַרְבִּי (23:35) and נַעֲרַי בֶּן־אֶזְבָּי (11:37); the Chronicles list continues after Uriah the Hittite with further names (11:41b-47), while 2 Samuel closes with the total כֹּל שְׁלֹשִׁים וְשִׁבְעָה ('thirty-seven in all'). At 23:32 2 Samuel reads בְּנֵי יָשֵׁן יְהוֹנָתָן ('the sons of Jashen, Jonathan'), 1 Chronicles 11:34 בְּנֵי הָשֵׁם הַגִּזוֹנִי; that בְּנֵי arose by dittography from the end of the preceding הַשַּׁעַלְבֹנִי is a scholarly judgement, reported, not checked here; the Septuagint (Brenton) reads υἱοὶ Ἀσάν, Ἰωνάθαν. The Westminster Leningrad Codex prints the unpointed ketiv חצרו at 23:35 (reported qere חֶצְרַי), which is also the form 1 Chronicles 11:37 has (חֶצְרוֹ), and נשאי at 23:37 (reported qere נֹשֵׂא, 'bearer', singular), where 1 Chronicles 11:39 reads נֹשֵׂא; the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint of 23:37 reads αἴρων τὰ σκεύη ('bearing the armour'), singular.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "2 Sam 23:24-39 (חצרו 23:35 and נשאי 23:37 unpointed); 1 Chr 11:26-47",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "υἱοὶ Ἀσάν, Ἰωνάθαν (23:32); αἴρων τὰ σκεύη (23:37)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (חֶצְרַי, נֹשֵׂא), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The two lists were compared in the Masoretic Text, examples of the name differences and the two ketiv forms were confirmed, and the agreement of 1 Chronicles 11:37 with the ketiv חצרו was added."
+  },
+  "2Sam.24.5a": {
+   "status": "verified with sources",
+   "divergence": "At 24:9 the Masoretic Text gives Israel שְׁמֹנֶה מֵאוֹת אֶלֶף ('eight hundred thousand') and Judah חֲמֵשׁ־מֵאוֹת אֶלֶף ('five hundred thousand'), whereas 1 Chronicles 21:5 gives all Israel אֶלֶף אֲלָפִים וּמֵאָה אֶלֶף ('one million one hundred thousand') and Judah אַרְבַּע מֵאוֹת וְשִׁבְעִים אֶלֶף ('four hundred and seventy thousand'); the Septuagint (Brenton) follows each book. At 24:6 the Masoretic Text reads אֶרֶץ תַּחְתִּים חָדְשִׁי ('the land of Tahtim-hodshi') and דָּנָה יַּעַן ('to Dan-jaan'), both obscure; Brenton's Septuagint reads εἰς γῆν Θαβασών, ἥ ἐστιν Ἀδασαί ('to the land of Thabason, which is Adasai') and εἰς Δανιδὰν καὶ Οὐδάν ('to Danidan and Udan'). It does not read 'Kadesh of the Hittites'; that reading, if found in other Greek witnesses, cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שְׁמֹנֶה מֵאוֹת אֶלֶף … חֲמֵשׁ־מֵאוֹת אֶלֶף (24:9); תַּחְתִּים חָדְשִׁי, דָּנָה יַּעַן (24:6); 1 Chr 21:5",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς γῆν Θαβασών, ἥ ἐστιν Ἀδασαί; εἰς Δανιδὰν καὶ Οὐδάν (24:6); ὀκτακόσιαι … πεντακόσιαι χιλιάδες (24:9)",
+     "checked": true
+    },
+    {
+     "witness": "Other Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The census figures were confirmed against 1 Chronicles 21:5, and the claim that the Septuagint reflects 'Kadesh of the Hittites' at 24:6 was corrected, since Brenton reads 'Thabason, which is Adasai' and 'Danidan and Udan'."
+  },
+  "2Sam.24.11a": {
+   "status": "verified with sources",
+   "divergence": "At 24:13 the Masoretic Text reads שֶׁבַע שָׁנִים רָעָב ('seven years of famine'), whereas 1 Chronicles 21:12 reads שָׁלוֹשׁ שָׁנִים רָעָב ('three years of famine') and the Septuagint (Brenton) of 2 Samuel 24:13 reads τρία ἔτη λιμός ('three years of famine'), agreeing with Chronicles. At 24:14 the Westminster Leningrad Codex prints the unpointed ketiv רחמו ('his mercy'), with a reported qere רַחֲמָיו ('his mercies'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint reads οἱ οἰκτιρμοὶ αὐτοῦ ('his mercies').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שֶׁבַע שָׁנִים (24:13); רחמו (24:14, unpointed ketiv); 1 Chr 21:12 שָׁלוֹשׁ שָׁנִים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τρία ἔτη (24:13); οἱ οἰκτιρμοὶ αὐτοῦ (24:14)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (רַחֲמָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The seven/three years difference was confirmed in the Masoretic Text of 2 Samuel 24:13 and 1 Chronicles 21:12 and in Brenton's Septuagint, which reads three, and the ketiv at 24:14 was confirmed."
+  },
+  "2Sam.24.15a": {
+   "status": "verified with sources",
+   "divergence": "At 24:16 the Westminster Leningrad Codex prints the unpointed ketiv האורנה ('the Avarnah'), with a reported qere הָאֲרַוְנָה (Araunah); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. 1 Chronicles 21:15 reads אָרְנָן (Ornan), and the Septuagint (Brenton) reads Ὀρνά. At 24:15 the Septuagint is longer than the Masoretic Text: it opens Καὶ ἐξελέξατο ἑαυτῷ Δαυὶδ τὸν θάνατον· καὶ ἡμέραι θερισμοῦ πυρῶν ('and David chose the pestilence for himself; and it was the days of wheat harvest'), reads ἕως ὥρας ἀρίστου ('until the hour of the midday meal') for עַד־עֵת מוֹעֵד ('until the appointed time'), and adds καὶ ἤρξατο ἡ θραῦσις ἐν τῷ λαῷ ('and the plague began among the people').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "האורנה (24:16, unpointed ketiv); עַד־עֵת מוֹעֵד (24:15); 1 Chr 21:15 אָרְנָן",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ὀρνά (24:16); pluses in 24:15",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (הָאֲרַוְנָה), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 24:16 and the name Ornan in 1 Chronicles 21:15 were confirmed, and the reported Septuagint expansion of 24:15 was confirmed and quoted."
+  },
+  "2Sam.24.18a": {
+   "status": "verified with sources",
+   "divergence": "At 24:18 the Westminster Leningrad Codex prints the unpointed ketiv ארניה (Araniah), with a reported qere אֲרַוְנָה (Araunah); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads Ὀρνά.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ארניה (24:18, unpointed ketiv)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ὀρνά (24:18)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (אֲרַוְנָה), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The unpointed ketiv at 24:18 was confirmed in the Westminster Leningrad Codex and Brenton's name form was recorded."
+  },
+  "2Sam.24.20a": {
+   "status": "verified with sources",
+   "divergence": "At 24:22 the Westminster Leningrad Codex prints the unpointed ketiv בעינו ('in his eye'), with a reported qere בְּעֵינָיו ('in his eyes'); the qere vocalisation itself is not printed in the local Westminster Leningrad Codex text, which gives the ketiv as unpointed consonants. The Septuagint (Brenton) reads ἐν ὀφθαλμοῖς αὐτοῦ ('in his eyes') and adds τῷ Κυρίῳ ('to the Lord'). At 24:23 the Masoretic Text reads הַכֹּל נָתַן אֲרַוְנָה הַמֶּלֶךְ לַמֶּלֶךְ ('all this Araunah the king gave to the king', or 'O king'); Brenton's Septuagint reads Τὰ πάντα ἔδωκεν Ὀρνὰ τῷ βασιλεῖ ('Orna gave all to the king'), without a second 'king'. Whether הַמֶּלֶךְ is a title or a vocative is a matter of interpretation.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בעינו (24:22, unpointed ketiv); אֲרַוְנָה הַמֶּלֶךְ לַמֶּלֶךְ (24:23)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν ὀφθαλμοῖς αὐτοῦ (24:22); Ὀρνὰ τῷ βασιλεῖ (24:23)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (בְּעֵינָיו), not printed in the local text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv at 24:22 and the wording 'Araunah the king' at 24:23 were confirmed, and the Septuagint's shorter text without the second 'king' was added."
+  },
+  "2Sam.24.24a": {
+   "status": "verified with sources",
+   "divergence": "At 24:24 the Masoretic Text reads וַיִּקֶן דָּוִד אֶת־הַגֹּרֶן וְאֶת־הַבָּקָר בְּכֶסֶף שְׁקָלִים חֲמִשִּׁים ('and David bought the threshing floor and the oxen for fifty shekels of silver'), and the Septuagint (Brenton) agrees (ἐν ἀργυρίῳ σίκλων πεντήκοντα). 1 Chronicles 21:25 reads וַיִּתֵּן דָּוִיד לְאָרְנָן בַּמָּקוֹם שִׁקְלֵי זָהָב מִשְׁקָל שֵׁשׁ מֵאוֹת ('and David gave Ornan for the site six hundred shekels of gold by weight'), and the Septuagint there reads σίκλους χρυσίου ὁλκῆς ἑξακοσίους. The note is confirmed.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּכֶסֶף שְׁקָלִים חֲמִשִּׁים (24:24); 1 Chr 21:25 שִׁקְלֵי זָהָב מִשְׁקָל שֵׁשׁ מֵאוֹת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "σίκλων πεντήκοντα (24:24); 1 Chr 21:25 σίκλους χρυσίου … ἑξακοσίους",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The fifty shekels of silver in 2 Samuel 24:24 and the six hundred shekels of gold in 1 Chronicles 21:25 were confirmed in both the Masoretic Text and Brenton's Septuagint."
+  }
+ }
+}

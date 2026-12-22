@@ -1,0 +1,4560 @@
+[
+{
+"id": "Tob.1.1a",
+"ref": "Tob.1.1",
+"end": "Tob.1.1",
+"heb": "BΙBΛΟΣ λόγων Τωβεὶτ τοῦ Τωβιὴλ τοῦ Ἁνανιὴλ τοῦ Ἀδουὴλ τοῦ Γαβαήλ, ἐκ τοῦ σπέρματος Ἀσιήλ, ἐκ τῆς φυλῆς Νεφθαλείμ",
+"gloss": "Book of the words of Tobit son of Tobiel son of Ananiel son of Aduel son of Gabael, of the seed of Asiel, of the tribe of Naphtali",
+"claim": "The book designates itself as 'the book of the words of Tobit' and gives his five-generation genealogy and his tribe, Naphtali.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription with genealogy",
+"criterion": "incipit 'Βίβλος λόγων' followed by chain of genitive patronymics"
+},
+"setting": "Opening title of the book",
+"links": [
+{
+"ref": "Tob.12.20",
+"type": "callback",
+"note": "the book's title (βίβλος) and the angel's command γράψατε ... εἰς βιβλίον",
+"to": [
+"Tob.12.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βίβλος",
+"gloss": "book"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "φυλή",
+"gloss": "tribe"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Tob.1.1a -> Tob.12.20: βίβλος"
+]
+},
+{
+"id": "Tob.1.2a",
+"ref": "Tob.1.2",
+"end": "Tob.1.2",
+"heb": "ὃς ᾐχμαλωτεύθη ἐν ἡμέραις Ἐνεμεσσάρου τοῦ βασιλέως Ἀσσυρίων ἐκ Θίσβης, ἥ ἐστιν ἐκ δεξιῶν Κυδιὼς τῆς Νεφθαλεὶμ ἐν τῇ Γαλειλαίᾳ ὑπεράνω Ἀσήρ.",
+"gloss": "who was taken captive in the days of Enemessar king of the Assyrians from Thisbe, which is to the right of Kydios of Naphtali in Galilee above Asher",
+"claim": "The narrator states that Tobit was deported in the days of Enemessar king of Assyria from Thisbe in Naphtali, in Galilee above Asher.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative superscription",
+"criterion": "relative clause attached to the title giving date and place"
+},
+"setting": "Northern Israel (Naphtali, Galilee), Assyrian period",
+"divergence": "Swete's B/A text names the king Enemessar; the Sinaiticus (longer) recension also reads Enemessar here, but its geographic detail of Thisbe differs (Kedesh Naphtali, Hazor, Phogor). Unverified.",
+"metaCandidate": "Assyrian annals on deportations from Galilee/Naphtali (Tiglath-pileser III; Shalmaneser V)",
+"ambiguity": "Identity of 'Enemessar' with a known Assyrian king is not stated by the text",
+"keyTerms": [
+{
+"lemma": "αἰχμαλωτεύω",
+"gloss": "take captive"
+},
+{
+"lemma": "Ἐνεμεσσάρος",
+"gloss": "Enemessar"
+}
+]
+},
+{
+"id": "Tob.1.3a",
+"ref": "Tob.1.3",
+"end": "Tob.1.3",
+"heb": "Ἐγὼ Τωβεὶτ ὁδοῖς ἀληθείας ἐπορευόμην καὶ δικαιοσύνῃ πάσας τὰς ἡμέρας τῆς ζωῆς μου. καὶ ἐλεημοσύνας πολλὰς ἐποίησα τοῖς ἀδελφοῖς μου καὶ τῷ ἔθνει τοῖς προπορευθεῖσιν μετ᾿ ἐμοῦ εἰς χώραν Ἀσσυρίων εἰς Νινευή.",
+"gloss": "I Tobit walked in ways of truth and righteousness all the days of my life, and I did many alms to my brothers and to the nation who went with me into the land of the Assyrians, into Nineveh",
+"claim": "Tobit declares of himself that he walked in truth and righteousness all his life and gave many alms to his kin who were deported with him to Nineveh.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Tobit",
+"ref": "Tob.1.3",
+"note": "self-evaluation: walked in ways of truth and righteousness all his life"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Assyrian exile at Nineveh; Tobit's first-person account of his life",
+"keyTerms": [
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+}
+]
+},
+{
+"id": "Tob.1.4a",
+"ref": "Tob.1.4",
+"end": "Tob.1.4",
+"heb": "πᾶσα φυλὴ τοῦ Νεφθαλεὶμ τοῦ πατρός μου ἀπέστη ἀπὸ τοῦ οἴκου Ἰεροσολύμων, τῆς ἐκλεγείσης ἀπὸ πασῶν τῶν φυλῶν Ἰσραὴλ εἰς τὸ θυσιάζειν πάσας τὰς φυλάς· καὶ ἡγιάσθη ὁ ναὸς τῆς κατασκηνώσεως τοῦ ὑψίστου καὶ ᾠκοδομήθη εἰς πάσας τὰς γενεὰς τοῦ αἰῶνος·",
+"gloss": "all the tribe of Naphtali my father departed from the house of Jerusalem, which was chosen out of all the tribes of Israel for all the tribes to sacrifice; and the temple of the dwelling of the Most High was sanctified and built for all the generations of the age",
+"claim": "Tobit states that in his youth the whole tribe of Naphtali departed from the house of Jerusalem, which was chosen from all the tribes as the place of sacrifice, and that the temple of the Most High was sanctified and built for all generations.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "tribe of Naphtali",
+"ref": "Tob.1.4",
+"note": "presented as having departed (ἀπέστη) from the chosen house"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Land of Israel, Tobit's youth",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ ὑψίστου",
+"note": "superlative divine title 'the Most High'; also Jerusalem chosen ἀπὸ πασῶν τῶν φυλῶν (out of all tribes)"
+},
+"links": [
+{
+"ref": "1Kgs.11.32",
+"type": "callback",
+"note": "the city chosen 'from all the tribes of Israel' (מִכֹּל שִׁבְטֵי יִשְׂרָאֵל / ἀπὸ πασῶν τῶν φυλῶν Ἰσραήλ)",
+"to": [
+"1Kgs.11.32a"
+]
+},
+{
+"ref": "Deut.12.5",
+"type": "callback",
+"note": "the place chosen 'from all your tribes' for sacrifice",
+"to": [
+"Deut.12.4a"
+]
+}
+],
+"ambiguity": "Sequence: the temple's sanctification is mentioned after the secession though narrated as background",
+"keyTerms": [
+{
+"lemma": "ἀφίστημι",
+"gloss": "depart"
+},
+{
+"lemma": "ἐκλέγομαι",
+"gloss": "choose"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+},
+{
+"lemma": "ὕψιστος",
+"gloss": "Most High"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.1.4a -> 1Kgs.11.32: ἀπὸ πασῶν τῶν φυλῶν Ἰσραήλ"
+]
+},
+{
+"id": "Tob.1.5a",
+"ref": "Tob.1.5",
+"end": "Tob.1.5",
+"heb": "καὶ πᾶσαι αἱ φυλαὶ αἱ συναποστᾶσαι ἔθυον τῇ Βάαλ τῇ δαμάλει, καὶ ὁ οἶκος Νεφθαλεὶμ τοῦ πατρός μου.",
+"gloss": "and all the tribes that departed together sacrificed to Baal the heifer, and the house of Naphtali my father",
+"claim": "Tobit states that all the seceding tribes, including his father's house of Naphtali, sacrificed to 'Baal the heifer'.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "the seceding tribes",
+"ref": "Tob.1.5",
+"note": "reported as sacrificing to Baal the heifer"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Northern Israel before the exile",
+"links": [
+{
+"ref": "1Kgs.12.28",
+"type": "callback",
+"note": "LXX δαμάλεις χρυσᾶς (golden heifers) of the secession; here τῇ Βάαλ τῇ δαμάλει",
+"to": [
+"1Kgs.12.28a"
+]
+}
+],
+"flag": {
+"reason": "feminine article with Baal (τῇ Βάαλ) and the referent of 'heifer' are unusual; reading kept literal"
+},
+"keyTerms": [
+{
+"lemma": "Βάαλ",
+"gloss": "Baal"
+},
+{
+"lemma": "δάμαλις",
+"gloss": "heifer"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Tob.1.5a -> 1Kgs.12.28: δαμάλεις χρυσᾶς",
+"link_words_not_in_target: Tob.1.5a -> 1Kgs.12.28: τῇ Βάαλ τῇ δαμάλει"
+]
+},
+{
+"id": "Tob.1.6a",
+"ref": "Tob.1.6",
+"end": "Tob.1.7",
+"heb": "κἀγὼ μόνος (⁶)ἐπορευόμην πλεονάκις ἐν Ἰεροσολύμοις ταῖς ἑορταῖς, καθὼς γέγραπται παντὶ τῷ Ἰσραὴλ ἐν προστάγματι αἰωνίῳ, τὰς ἀπαρχὰς καὶ τὰς δεκάτας τῶν γενημάτων καὶ τὰς προκουρίας ἔχων· … τὴν δευτέραν δεκάτην ἀπεπρατιζόμην, καὶ ἐπορευόμην καὶ ἐδαπάνων αὐτὰ ἐν Ἰεροσολύμοις καθʼ ἕκαστον ἐνιαυτόν· … καὶ τὴν τρίτην ἐδίδουν οἷς καθήκει, καθὼς ἐνετείλατο Δεββώρα ἡ μήτηρ τοῦ πατρός μου, διότι ὀρφανὸς κατελείφθην ὑπὸ τοῦ πατρός μου.",
+"gloss": "and I alone went often to Jerusalem at the feasts, as it is written for all Israel in an everlasting ordinance, having the firstfruits and the tithes of the produce and the first-shearings … the second tithe I sold and went and spent it in Jerusalem each year … and the third I gave to those to whom it was due, as Deborah my father's mother commanded, because I was left an orphan by my father",
+"claim": "Tobit states that he alone went to Jerusalem for the feasts with firstfruits and tithes 'as it is written for all Israel in an everlasting ordinance', giving to priests and Levites, spending the second tithe in Jerusalem, and giving the third as his grandmother Deborah commanded, since he was orphaned.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Tobit",
+"ref": "Tob.1.6",
+"note": "self-presentation as the only one (μόνος) of his tribe faithful to Jerusalem pilgrimage"
+}
+],
+"subject": [
+"law",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Pre-exilic Israel; pilgrimage to Jerusalem",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ὀρφανὸς κατελείφθην",
+"gloss": "because I was left an orphan",
+"class": "causal",
+"who": "Tobit (reason for following Deborah's command)"
+}
+],
+"links": [
+{
+"ref": "Deut.14.22",
+"type": "back_reference",
+"note": "'as it is written' (καθὼς γέγραπται) for tithes of produce eaten at the chosen place",
+"to": [
+"Deut.14.22a"
+]
+},
+{
+"ref": "Deut.14.28",
+"type": "back_reference",
+"note": "third-year tithe given to those due it",
+"to": [
+"Deut.14.28a"
+]
+},
+{
+"ref": "Num.18.21",
+"type": "back_reference",
+"note": "tithe given to the sons of Levi",
+"to": [
+"Num.18.21a"
+]
+}
+],
+"divergence": "The file has no separate Tob.1.8: verse 8 is printed inside Tob.1.7 after the marker '⁸'. Sinaiticus has a fuller list of tithes. Unverified.",
+"flag": {
+"reason": "versification: verse 8 merged into 1.7 in the file; 'προκουρίας' (first-shearings?) is a rare word, gloss uncertain"
+},
+"keyTerms": [
+{
+"lemma": "δεκάτη",
+"gloss": "tithe"
+},
+{
+"lemma": "ἀπαρχή",
+"gloss": "firstfruit"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "ordinance"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.1.6a -> Deut.14.22: καθὼς γέγραπται"
+]
+},
+{
+"id": "Tob.1.9a",
+"ref": "Tob.1.9",
+"end": "Tob.1.9",
+"heb": "καὶ ὅτε ἐγενόμην ἀνήρ, ἔλαβον Ἄνναν γυναῖκα ἐκ τοῦ σπέρματος τῆς πατριᾶς ἡμῶν, καὶ ἐγέννησα ἐξ αὐτῆς Τωβίαν.",
+"gloss": "and when I became a man, I took Anna as wife from the seed of our paternal house, and I begot from her Tobias",
+"claim": "Tobit states that as an adult he married Anna from his own clan and fathered Tobias.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Before the exile",
+"links": [
+{
+"ref": "Tob.4.12",
+"type": "callback",
+"note": "marriage ἐκ τοῦ σπέρματος, later commanded to Tobias",
+"to": [
+"Tob.4.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γυνή",
+"gloss": "wife"
+},
+{
+"lemma": "πατριά",
+"gloss": "paternal house"
+}
+]
+},
+{
+"id": "Tob.1.10a",
+"ref": "Tob.1.10",
+"end": "Tob.1.12",
+"heb": "πάντες οἱ ἀδελφοί μου καὶ οἱ ἐκ τοῦ γένους ἤσθιον ἐκ τῶν ἄρτων τῶν ἐθνῶν· … ἐγὼ δὲ συνετήρησα τὴν ψυχήν μου μὴ φαγεῖν, … καθότι ἐμεμνήμην τοῦ θεοῦ ἐν ὅλῃ τῇ ψυχῇ μου.",
+"gloss": "all my brothers and those of the kin ate of the bread of the nations; but I kept my soul from eating, because I remembered God with all my soul",
+"claim": "Tobit states that in Nineveh his kin ate gentile bread but he abstained, because he remembered God with his whole soul.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "his kinsmen in Nineveh",
+"ref": "Tob.1.10",
+"note": "contrasted with Tobit as eating the nations' bread"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh after the deportation",
+"purposes": [
+{
+"marker": "other",
+"heb": "καθότι ἐμεμνήμην τοῦ θεοῦ",
+"gloss": "because I remembered God",
+"class": "causal",
+"who": "Tobit"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+},
+{
+"lemma": "μιμνῄσκομαι",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "Tob.1.13a",
+"ref": "Tob.1.13",
+"end": "Tob.1.15",
+"heb": "καὶ ἔδωκεν ὁ ὕψιστος χάριν καὶ μορφὴν ἐνώπιον Ἐνεμεσσάρου, καὶ ἤμην αὐτοῦ ἀγοραστής. … παρεθέμην Γαβαήλῳ τῷ ἀδελφῷ Γαβρία ἐν Ῥάγοις τῆς Μηδίας ἀργυρίρυ τάλαντα δέκα. … ἐβασίλευσεν Ἀχηρεὶλ ὁ υἱὸς αὐτοῦ ἀντʼ αὐτοῦ, καὶ αἱ ὁδοὶ αὐτοῦ ἠκαταστάτησαν καὶ οὐκέτι ἠδυνάσθην πορευθῆναι εἰς τὴν Μηδείαν.",
+"gloss": "and the Most High gave grace and form before Enemessar, and I was his purchaser … I deposited with Gabael the brother of Gabrias in Rages of Media ten talents of silver … Acherel his son reigned in his place, and his roads became unsettled and I could no longer go into Media",
+"claim": "Tobit states that the Most High gave him favour before Enemessar, whose purchasing agent he became; he deposited ten talents with Gabael in Rages; after Enemessar's death his son Acherel reigned and travel to Media became impossible.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh and Media under Assyrian kings",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ ὕψιστος",
+"note": "superlative divine title"
+},
+"divergence": "Sinaiticus names the successor Sennacherib (Σενναχηρείμ); Swete's text reads Ἀχηρεὶλ. Unverified.",
+"metaCandidate": "Assyrian succession (Shalmaneser V, Sargon II, Sennacherib); Rages (Rhagae) in Media",
+"flag": {
+"reason": "OCR: 'ἀργυρίρυ' for ἀργυρίου in 1.14; the king's name Acherel is a textual form, not a known Assyrian name"
+},
+"keyTerms": [
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "ἀγοραστής",
+"gloss": "purchaser"
+},
+{
+"lemma": "τάλαντον",
+"gloss": "talent"
+}
+]
+},
+{
+"id": "Tob.1.16a",
+"ref": "Tob.1.16",
+"end": "Tob.1.18",
+"heb": "ἐλεημοσύνας πολλὰς ἐποίουν … τοὺς ἄρτους μου ἐδίδουν τοῖς πεινῶσιν καὶ ἱμάτια τοῖς γυμνοῖς, καὶ εἵ τινα ἐκ τοῦ γένους μου ἐθεώρουν τεθνηκότα καὶ ῥεριμμένον ὀπίσω τοῦ τείχους Νινευή, ἔθαπτον αὐτόν. … καὶ εἵ τινα ἀπέκτεινεν Ἀχηρεὶλ ὁ βασιλεύς, ὅτε ἦλθεν φεύγων ἐκ τῆς Ἰουδαίας, ἔθαψα αὐτοὺς κλέπτων· πολλοὺς γὰρ ἀπέκτεινεν ἐν τῷ θυμῷ αὐτοῦ· καὶ ἐζητήθη ὑπὸ τοῦ βασιλέως τὰ σώματα, καὶ οὐχ εὑρέθη.",
+"gloss": "I did many alms … my bread I gave to the hungry and garments to the naked, and if I saw any of my kin dead and thrown behind the wall of Nineveh, I buried him … and if Acherel the king killed any, when he came fleeing from Judea, I buried them by stealth; for he killed many in his anger; and the bodies were sought by the king and not found",
+"claim": "Tobit states that he fed the hungry, clothed the naked and buried his dead kin thrown behind Nineveh's wall, including secretly those whom King Acherel killed in his anger after fleeing from Judea.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "King Acherel",
+"ref": "Tob.1.18",
+"note": "killed many in his anger"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh under Enemessar and Acherel",
+"links": [
+{
+"ref": "2Kgs.19.36",
+"type": "callback",
+"note": "the king's return from Judah to Nineveh (ἦλθεν φεύγων ἐκ τῆς Ἰουδαίας)",
+"to": [
+"2Kgs.19.35a"
+]
+}
+],
+"metaCandidate": "Sennacherib's 701 BCE campaign in Judah (Sennacherib Prism)",
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "θάπτω",
+"gloss": "bury"
+},
+{
+"lemma": "θυμός",
+"gloss": "anger"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.1.16a -> 2Kgs.19.36: ἦλθεν φεύγων ἐκ τῆς Ἰουδαίας"
+]
+},
+{
+"id": "Tob.1.19a",
+"ref": "Tob.1.19",
+"end": "Tob.1.20",
+"heb": "ὑπέδειξε τῷ βασιλεῖ περὶ ἐμοῦ ὅτι θάπτω αὐτούς, καὶ ἐκρύβην· ἐπιγνοὺς δὲ ὅτι ζητοῦμαι ἀποθανεῖν, φοβηθεὶς ἀνεχώρησα. … καὶ διηρπάγη πάντα τὰ ὑπάρχοντά μου, (23) καὶ οὐ κατελείφθη μοι οὐδὲν πλὴν Ἅννας τῆς γυναικός μου καὶ Τωβεὶτ τοῦ υἱοῦ μου.",
+"gloss": "he showed the king about me that I bury them, and I hid; and knowing that I was sought to be put to death, being afraid I withdrew; and all my possessions were plundered, and nothing was left me except Anna my wife and Tob[ias] my son",
+"claim": "Tobit states that a Ninevite denounced him to the king for burying the dead, that he fled for fear of death, and that all his property was seized except his wife and son.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh",
+"flag": {
+"reason": "the son is called Τωβεὶτ in 1.20 (elsewhere Tobias); likely scribal/OCR; also '(23)' stray number in the text"
+},
+"keyTerms": [
+{
+"lemma": "θάπτω",
+"gloss": "bury"
+},
+{
+"lemma": "διαρπάζω",
+"gloss": "plunder"
+}
+]
+},
+{
+"id": "Tob.1.21a",
+"ref": "Tob.1.21",
+"end": "Tob.1.22",
+"heb": "καὶ οὐ διῆλθον ἡμέραι πεντήκοντα ἕως οὗ ἀπέκτειναν αὐτὸυ οἱ δύο υἱοὶ αὐτοῦ, καὶ ἔφυγον εἰς τὰ ὄρη Ἀραράθ· καὶ ἐβασίλευσεν Σαχερδονὸς ὁ υἱὸς αὐτοῦ ἀντʼ αὐτοῦ, καὶ ἔταξεν Ἀχιάχαρον τὸν Ἀναὴλ υἱὸν τοῦ ἀδελφοῦ μου ἐπὶ πᾶσαυ τὴν ἐκλογιστείαν τῆς βασιλείας αὐτοῦ καὶ ἐπὶ πᾶσαν τὴν διοίκησιν. … καὶ ἠξίωσεν Ἀχιάχαρος περὶ ἐμοῦ, καὶ ἦλθον εἰς Νινευή. Ἀχιάχαρος δὲ ἦν ὁ οἰνοχόος καὶ ἐπὶ τοῦ δακτυλίου καὶ διοικητὴς καὶ ἐκλογιστής, καὶ κατέστησεν αὐτὸν ὁ Σαχερδονός, υἱὸς ἐκ δευτέρας· ἦν δὲ ἐξάδελφός μου.",
+"gloss": "and fifty days had not passed before his two sons killed him, and they fled to the mountains of Ararat; and Sacherdonos his son reigned in his place, and he set Achiacharus son of Anael, my brother's son, over all the accounts of his kingdom and over all the administration … and Achiacharus interceded for me, and I came to Nineveh. Achiacharus was cupbearer and over the signet and administrator and accountant … he was my cousin",
+"claim": "Tobit states that within fifty days the king was killed by his two sons, who fled to Ararat; Sacherdonos succeeded and appointed Tobit's nephew Achiacharus over the royal finances, who interceded so that Tobit returned to Nineveh.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Assyrian court at Nineveh",
+"links": [
+{
+"ref": "2Kgs.19.37",
+"type": "callback",
+"note": "two sons kill the king, flee to the land of Ararat (אֲרָרָט / Ἀραράθ), his son Esarhaddon reigns in his place",
+"to": [
+"2Kgs.19.35a"
+]
+},
+{
+"ref": "Isa.37.38",
+"type": "callback",
+"note": "same report of the sons fleeing to Ararat",
+"to": [
+"Isa.37.36a"
+]
+}
+],
+"metaCandidate": "Assassination of Sennacherib 681 BCE (Babylonian Chronicle; Esarhaddon inscriptions); Ahiqar tradition (Elephantine Aramaic Ahiqar papyrus; Uruk list of sages)",
+"ambiguity": "Achiacharus is called both 'son of my brother' (1.21) and 'my cousin' (ἐξάδελφος, 1.22)",
+"flag": {
+"reason": "OCR: 'αὐτὸυ', 'πᾶσαυ'; 'υἱὸς ἐκ δευτέρας' in 1.22 obscure (second in rank? from a second wife?)"
+},
+"keyTerms": [
+{
+"lemma": "βασιλεύω",
+"gloss": "reign"
+},
+{
+"lemma": "οἰνοχόος",
+"gloss": "cupbearer"
+},
+{
+"lemma": "Ἀχιάχαρος",
+"gloss": "Achiacharus"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.1.21a -> 2Kgs.19.37: Ἀραράθ"
+]
+},
+{
+"id": "Tob.2.1a",
+"ref": "Tob.2.1",
+"end": "Tob.2.2",
+"heb": "ἐν τῇ πεντηκοστῇ ἑορτῇ ἥ ἐστιν ἁγία ἑπτὰ ἑβδομάδων, ἐγενήθη ἄριστον καλόν μοι· ἀνέπεσα τοῦ φαγεῖν. … εἶπα τῷ υἱῷ μου Βάδισον καὶ ἄγαγε ὃν ἐὰν εὕρῃς τῶν ἀδελφῶν ἡμῶν ἐνδεῆ ὃς μέμνηται τοῦ κυρίου, καὶ ἰδοὺ μένω σε.",
+"gloss": "at the feast of Pentecost, which is holy of seven weeks, a good meal was made for me; I reclined to eat … I said to my son, Go and bring whomever you find of our brothers in need who remembers the Lord, and behold I wait for you",
+"claim": "Tobit states that at the feast of Pentecost, after his family was restored to him, he sent his son to bring a needy kinsman 'who remembers the Lord' to share his meal.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh under Sacherdonos, feast of Weeks",
+"links": [
+{
+"ref": "Deut.16.9",
+"type": "callback",
+"note": "feast counted by seven weeks (שִׁבְעָה שָׁבֻעֹת / ἑπτὰ ἑβδομάδων)",
+"to": [
+"Deut.16.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πεντηκοστή",
+"gloss": "Pentecost"
+},
+{
+"lemma": "ἑορτή",
+"gloss": "feast"
+},
+{
+"lemma": "ἐνδεής",
+"gloss": "needy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.2.1a -> Deut.16.9: ἑπτὰ ἑβδομάδων"
+]
+},
+{
+"id": "Tob.2.3a",
+"ref": "Tob.2.3",
+"end": "Tob.2.5",
+"heb": "Πάτερ, εἰς ἐκ τοῦ γένους ἡμῶν ἐστραγγαλωμένος ἔρριπται ἐν τῇ ἀγορῷ. … κἀγὼ πρὶν ἢ γεύσασθαί με ἀναπηδήσας (4)ἀνειλόμην αὐτὸν εἰς τι οἴκημα ἕως οὗ ἔδυ ὁ ἥλιος. … καὶ ἐπιστρέψας ἐλουσάμην, καὶ ἤσθιον τὸν ἄρτον μου ἐν λύπῃ·",
+"gloss": "Father, one of our kin has been strangled and thrown in the marketplace … and I, before tasting, leapt up and took him into a room until the sun set … and returning I washed and ate my bread in grief",
+"claim": "Tobit states that, told of a strangled kinsman in the marketplace, he left his food untasted, took the body into a room until sunset, washed, and ate in grief.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "first-person narrative with direct speech",
+"criterion": "first-person aorists with embedded quoted report"
+},
+"setting": "Nineveh, Pentecost",
+"keyTerms": [
+{
+"lemma": "στραγγαλόω",
+"gloss": "strangle"
+},
+{
+"lemma": "λούω",
+"gloss": "wash"
+},
+{
+"lemma": "λύπη",
+"gloss": "grief"
+}
+]
+},
+{
+"id": "Tob.2.6a",
+"ref": "Tob.2.6",
+"end": "Tob.2.6",
+"heb": "καὶ ἐμνήσθην τῆς προφητείας Ἀμώς, καθὼς εἶπεν Στραφήσονται αἱ ἑορταὶ ὑμῶν εἰς πένθος, καὶ πᾶσαι αἱ εὐφροσύναι ὑμῶν εἰς θρῆνον.",
+"gloss": "and I remembered the prophecy of Amos, as he said, Your feasts shall be turned into mourning, and all your merriments into lamentation",
+"claim": "Tobit states that he remembered the prophecy of Amos, which he quotes: your feasts will be turned to mourning and your joys to lament.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "first-person narrative with scripture citation",
+"criterion": "named prophet + καθὼς εἶπεν + quotation"
+},
+"setting": "Nineveh, Pentecost",
+"links": [
+{
+"ref": "Amos.8.10",
+"type": "quotation",
+"note": "וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל וְכָל־שִׁירֵיכֶם לְקִינָה = Στραφήσονται αἱ ἑορταὶ ὑμῶν εἰς πένθος",
+"to": [
+"Amos.8.9a"
+]
+}
+],
+"divergence": "The wording differs from LXX Amos 8:10 (μεταστρέψω τὰς ἑορτὰς ὑμῶν εἰς πένθος καὶ πάσας τὰς ᾠδὰς ὑμῶν εἰς θρῆνον): passive verb and εὐφροσύναι for ᾠδαί. Unverified.",
+"keyTerms": [
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "πένθος",
+"gloss": "mourning"
+},
+{
+"lemma": "θρῆνος",
+"gloss": "lament"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.2.6a -> Amos.8.10: Στραφήσονται αἱ ἑορταὶ ὑμῶν εἰς πένθος"
+]
+},
+{
+"id": "Tob.2.7a",
+"ref": "Tob.2.7",
+"end": "Tob.2.8",
+"heb": "καὶ ἔκλαυσα. (7)καὶ ὅτε ἔδυ ὁ ἥλιος. ᾠχόμην καὶ ὀρύξας ἔθαψα αὐτόν. … καὶ οἱ πλησίον ἐπεγέλων λέγοντες Οὐκέτι φοβεῖται φονευθῆναι περὶ τοῦ πράγματος τούτου· καὶ ἀπέδρα, καὶ ἰδοὺ πάλιν θάπτει τοὺς νεκρούς.",
+"gloss": "and I wept. And when the sun set, I went and digging I buried him. And the neighbours mocked, saying, He no longer fears to be killed for this matter; he ran away, and behold again he buries the dead",
+"claim": "Tobit states that he wept, buried the man after sunset, and that his neighbours mocked him for again burying the dead after once fleeing for it.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "the neighbours",
+"of": "Tobit",
+"ref": "Tob.2.8",
+"note": "mock him as one who no longer fears death and keeps burying the dead"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative with direct speech",
+"criterion": "first-person aorists; neighbours' quoted speech"
+},
+"setting": "Nineveh",
+"keyTerms": [
+{
+"lemma": "θάπτω",
+"gloss": "bury"
+},
+{
+"lemma": "ἐπιγελάω",
+"gloss": "mock"
+}
+]
+},
+{
+"id": "Tob.2.9a",
+"ref": "Tob.2.9",
+"end": "Tob.2.10",
+"heb": "ἐκοιμήθην μεμιαμμένος παρὰ τὸν τοῖχον τῆς αὐλῆς, καὶ τὸ πρόσωπόν μου ἀκάλυπτον ἦν. … ἀφώδευσαν τὰ στρουθία θερμὸν εἰς τοὺς ὀφθαλμούς μου, καὶ ἐγενήθη λευκώματα εἰς τοὺς ὀφθαλμούς μου· καὶ ἐπορεύθην πρὸς ἰατρούς, καὶ οὐκ ὠφέλησάν με· Ἀχιάχαρος δὲ ἔτρεφέν με ἕως οὗ ἐπορεύθην εἰς τὴν Ἐλλυμαίδα.",
+"gloss": "I slept defiled by the wall of the courtyard, and my face was uncovered … the sparrows dropped warm [dung] into my eyes, and white films came into my eyes; and I went to physicians, and they did not help me; and Achiacharus fed me until he went into Elymais",
+"claim": "Tobit states that sleeping defiled by the courtyard wall, sparrow droppings fell into his open eyes and caused white films; physicians could not help, and Achiacharus supported him until he went to Elymais.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense first-person narration (ἐγώ ... ἐπορευόμην, ἐποίησα) by Tobit as character-narrator"
+},
+"setting": "Nineveh",
+"metaCandidate": "Elymais (Elam) as a place name in the Persian/Hellenistic period",
+"ambiguity": "Subject of ἐπορεύθην in 2.10 (I went? he went?) to Elymais is formally first person, but context suggests Achiacharus",
+"keyTerms": [
+{
+"lemma": "λεύκωμα",
+"gloss": "white film"
+},
+{
+"lemma": "μιαίνω",
+"gloss": "defile"
+},
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+}
+]
+},
+{
+"id": "Tob.2.11a",
+"ref": "Tob.2.11",
+"end": "Tob.2.14",
+"heb": "Καὶ ἡ γυνή μου Ἅννα ἠριθεύετο ἐν τοῖς γυναικείοις· … Πόθεν τὸ ἐρίφιον; μὴ κλεψιμαῖόν ἐστιν; ἀπόδος αὐτὸ τοῖς κυρίοις· οὐ γὰρ θεμιτόν ἐστιν φαγεῖν κλεψιμαῖον. … ἡ δὲ εἶπεν Δῶρον δέδοταί μοι ἐπὶ τῷ μισθῷ. … Ποῦ εἰσιν αἱ ἐλεημοσύναι σου καὶ αἱ δικαιοσύναι σου; ἰδοὺ γνωστὰ πάντα μετὰ σοῦ.",
+"gloss": "and my wife Anna did hired work in women's work … Where is the kid from? Is it not stolen? Give it back to its owners; for it is not lawful to eat anything stolen … she said, It was given me as a gift on top of the wage … Where are your alms and your righteous deeds? Behold, all is known with you",
+"claim": "Tobit states that Anna earned wages by women's work and was given a kid; he suspected theft and declared it unlawful to eat stolen goods; Anna replied that it was a gift and retorted, 'Where are your alms and your righteous deeds?'",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Anna",
+"ref": "Tob.2.14",
+"note": "he did not believe her (οὐκ ἐπίστευον αὐτῇ)"
+},
+{
+"evaluator": "Anna",
+"of": "Tobit",
+"ref": "Tob.2.14",
+"note": "challenges his alms and righteousness: 'all is known with you'"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "first-person narrative with dialogue",
+"criterion": "quoted exchange between Tobit and Anna"
+},
+"setting": "Tobit's household in Nineveh during his blindness",
+"ambiguity": "Sense of 'ἰδοὺ γνωστὰ πάντα μετὰ σοῦ' (your true state is evident? everything is known about you?) is left open",
+"flag": {
+"reason": "ἠριθεύετο (worked for hire) is a rare word; stray '(²²)' in 2.14 is an OCR artefact"
+},
+"keyTerms": [
+{
+"lemma": "κλεψιμαῖος",
+"gloss": "stolen"
+},
+{
+"lemma": "θεμιτός",
+"gloss": "lawful"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+}
+]
+},
+{
+"id": "Tob.3.1a",
+"ref": "Tob.3.1",
+"end": "Tob.3.2",
+"heb": "Καὶ λυπηθεὶς ἔκλαυσα, καὶ προσευξάμην μετʼ ὀδύνης … Δίκαιος εἶ, Κύριε, καὶ πάντα τὰ ἔργα σου καὶ πᾶσαι αἱ ὁδοί σου ἐλεημοσύναι καὶ ἀλήθεια, καὶ κρίσιν ἀληθινὴν καὶ δικαίαν σὺ κρίνεις εἰς τὸν αἰῶνα.",
+"gloss": "and grieved I wept, and I prayed with pain … You are righteous, Lord, and all your works and all your ways are mercies and truth, and true and righteous judgement you judge for ever",
+"claim": "Tobit prays in grief, declaring that the Lord is righteous, that all his works and ways are mercy and truth, and that he judges with true and righteous judgement for ever.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "God",
+"ref": "Tob.3.2",
+"note": "righteous; his works mercy and truth"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "vocative Κύριε with second-person predications introduced by λέγων"
+},
+"setting": "Nineveh, after the quarrel with Anna",
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgement"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "Tob.3.3a",
+"ref": "Tob.3.3",
+"end": "Tob.3.5",
+"heb": "μνήσθητί μου καὶ ἐπίβλεψον ἐπʼ ἐμέ· μὴ ἐκδικῇς ταῖς ἁμαρτίαις μου καὶ τοῖς ἀγνοήμασίν μου καὶ τῶν πατέρων μου, ἃ ἥμαρτον ἐνώπιόν σου. … παρήκουσαν γὰρ τῶν ἐντολῶν σου· ἔδωκας ἡμᾶς εἰς διαρπαγὴν καὶ αἰχμαλωσίαν καὶ θάνατον καὶ παραβολὴν ὀνειδισμοῦ πᾶσιν τοῖς ἔθνεσιν ἐν οἷς ἐσκορπίσμεθα. … ὅτι οὐκ ἐποιήσαμεν τὰς ἐντολάς σου· οὐ γὰρ ἐπορεύθημεν ἐν ἀληθεία ἐνώπιόν σου.",
+"gloss": "remember me and look upon me; do not punish me for my sins and my ignorances and those of my fathers, which they sinned before you; for they disobeyed your commandments; you gave us over to plunder and captivity and death and a byword of reproach to all the nations among whom we are scattered … because we did not do your commandments; for we did not walk in truth before you",
+"claim": "Tobit asks God not to punish him for his and his fathers' sins, and states that because they disobeyed God's commandments God gave Israel to plunder, captivity, death and reproach among the nations where they are scattered.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "his fathers and Israel",
+"ref": "Tob.3.4",
+"note": "disobeyed the commandments and did not walk in truth"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prayer (confession)",
+"criterion": "imperatives to God with γάρ/ὅτι clauses of confession"
+},
+"setting": "Nineveh",
+"purposes": [
+{
+"marker": "other",
+"heb": "παρήκουσαν γὰρ τῶν ἐντολῶν σου",
+"gloss": "for they disobeyed your commandments",
+"class": "causal",
+"who": "God (reason for the exile, as Tobit states it)"
+},
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἐποιήσαμεν τὰς ἐντολάς σου",
+"gloss": "because we did not do your commandments",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.28.37",
+"type": "callback",
+"note": "becoming a byword (לִמְשָׁל / παραβολή) among all the peoples",
+"to": [
+"Deut.28.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "αἰχμαλωσία",
+"gloss": "captivity"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.3.3a -> Deut.28.37: παραβολή"
+]
+},
+{
+"id": "Tob.3.6a",
+"ref": "Tob.3.6",
+"end": "Tob.3.6",
+"heb": "καὶ νῦν κατὰ τὸ ἀρεστόν σου ποίησον μετʼ ἐμοῦ· ἐπίταξον ἀναλαβεῖν τὸ πνεῦμά μου, ὅπως ἀπολυθῶ καὶ γένωμαι γῆ· διότι λυσιτελεῖ μοι ἀποθανεῖν ἡ ζῆν, ὅτι ὀνειδισμοὺς ψευδεῖς ἤκουσα, λύπη ἐστὶν πολλὴ ἐν ἐμοί ἐπίταξον ἀπολυθῆναί με τῆς ἀνάγκης δή εἰς τὸν αἰώνιον τόπον, μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἀπʼ ἐμοῦ.",
+"gloss": "and now, according to your pleasure, do with me; command my spirit to be taken up, that I may be released and become earth; for it profits me to die rather than to live, because I have heard false reproaches, much grief is in me; command me to be released from the distress into the everlasting place; do not turn your face from me",
+"claim": "Tobit asks God to take his spirit so that he may be released and become earth, stating that death profits him more than life because of false reproaches and great grief.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "aorist imperatives addressed to God"
+},
+"setting": "Nineveh",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἀπολυθῶ καὶ γένωμαι γῆ",
+"gloss": "that I may be released and become earth",
+"class": "purpose",
+"who": "Tobit"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "λυσιτελεῖ μοι ἀποθανεῖν ἡ ζῆν",
+"note": "Tobit ranks death above life for himself"
+},
+"links": [
+{
+"ref": "Jonah.4.3",
+"type": "callback",
+"note": "prayer to die: 'better my death than my life' (טוֹב מוֹתִי מֵחַיָּי)",
+"to": [
+"Jonah.4.1a"
+]
+}
+],
+"flag": {
+"reason": "'ἡ ζῆν' is evidently ἢ ζῆν (OCR/accent); missing punctuation before second ἐπίταξον"
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἀπολύω",
+"gloss": "release"
+},
+{
+"lemma": "αἰώνιος τόπος",
+"gloss": "everlasting place"
+}
+]
+},
+{
+"id": "Tob.3.7a",
+"ref": "Tob.3.7",
+"end": "Tob.3.9",
+"heb": "Ἐν τῇ αὐτῇ ἡμέρᾳ συνέβη τῇ θυγατρὶ Ῥαγουὴλ Σάρρᾳ ἐν Ἐκβατάνοις τῆς Μηδείας, καὶ ταύτην ὀνειδισθῆναι ὑπὸ παιδισκῶν πατρὸς αὐτῆς, … ὅτι ἦν δεδομένη ἀνδράσιν ἑπτά, καὶ Ἀσμόδαυς τὸ πονηρὸν δαιμόνιον ἀπέκτεινεν αὐτοὺς πρὶν ἢ γενέσθαι αὐτοὺς μετʼ αὐτῆς ὡς ἐν γυναιξίν· … Οὐ συνίεις ἀποπνίγουσά σου τοὺς ἄνδρας; ἤδη ἑπτὰ ἔσχες. καὶ ἑνὸς αὐτῶν οὐκ ὠνάσθης. … τί ἡμᾶς μαστιγοῖς; εἰ ἀπέθανον, βάδιζε μετʼ αὐτῶν· μὴ ἴδοιμέν σου υἱὸν ἡ θυγατέρα εἰς τὸν αἰῶνα.",
+"gloss": "On the same day it happened to Sarah daughter of Raguel in Ecbatana of Media that she too was reproached by her father's maidservants, because she had been given to seven men, and Asmodeus the evil demon killed them before they had been with her as with wives … Do you not understand that you strangle your husbands? Already you have had seven, and you have had no benefit of one of them … Why do you beat us? If they died, go with them; may we never see son or daughter of yours",
+"claim": "The narrator states that on the same day Sarah in Ecbatana was reproached by her father's maids, because Asmodeus the evil demon had killed her seven husbands before consummation; the maids accuse her of strangling them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Asmodeus",
+"ref": "Tob.3.8",
+"note": "called τὸ πονηρὸν δαιμόνιον (the evil demon)"
+},
+{
+"evaluator": "the maidservants",
+"of": "Sarah",
+"ref": "Tob.3.8",
+"note": "accuse her of strangling her husbands"
+}
+],
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Ecbatana in Media, same day as Tobit's prayer",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἦν δεδομένη ἀνδράσιν ἑπτά",
+"gloss": "because she had been given to seven men",
+"class": "causal",
+"who": "the maidservants (ground of their reproach)"
+}
+],
+"metaCandidate": "Ecbatana (Hamadan), capital of Media",
+"keyTerms": [
+{
+"lemma": "Ἀσμόδαυς",
+"gloss": "Asmodeus"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "ὀνειδίζω",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Tob.3.10a",
+"ref": "Tob.3.10",
+"end": "Tob.3.10",
+"heb": "ταῦτα ἀκούσασα ἐλυπήθη σφόδρα ὥστε ἀπάγξασθαι· καὶ εἶπεν Μία μέν εἰμι τῷ πατρί μου· ἐὰν ποιήσω τοῦτο, ὄνειδος αὐτῷ ἔσται, καὶ τὸ γῆρας αὐτοῦ κατάξω μετʼ ὀδύνης εἰς ἄδου.",
+"gloss": "hearing these things she grieved greatly so as to hang herself; and she said, I am my father's only one; if I do this, it will be a reproach to him, and I shall bring his old age down with pain to Hades",
+"claim": "The narrator states that Sarah grieved to the point of wishing to hang herself, but she reasons that as her father's only child this would disgrace him and bring his old age down to Hades.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana",
+"links": [
+{
+"ref": "Gen.42.38",
+"type": "callback",
+"note": "bringing a father's grey hair/old age down in grief to Sheol (לְשְׁאוֹל / εἰς ᾅδου)",
+"to": [
+"Gen.42.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀπάγχω",
+"gloss": "hang"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Tob.3.10a -> Gen.42.38: לְשְׁאוֹל",
+"link_words_not_in_target: Tob.3.10a -> Gen.42.38: εἰς ᾅδου"
+]
+},
+{
+"id": "Tob.3.11a",
+"ref": "Tob.3.11",
+"end": "Tob.3.13",
+"heb": "Εὐλογητὸς εἶ, Κύριε ὁ θεός μου, καὶ εὐλογητὸν τὸ ὄνομά σου τὸ ἅγιον καὶ ἔντιμον εἰς τοὺς αἰῶνας· εὐλογήσαισάν σε πάντα τὰ ἔργα σου εἰς τὸν αἰῶνα. … τοὺς ὀφθαλμούς μου καὶ τὸ πρόσωπόν μου εἰς σὲ δέδωκα. … εἰπὸν ἀπολῦσαί με ἀπὸ τῆς γῆς καὶ μὴ ἀκοῦσαί με μηκέτι ὀνειδισμόν.",
+"gloss": "Blessed are you, Lord my God, and blessed is your holy and honoured name for ever; may all your works bless you for ever … my eyes and my face I have set toward you … command that I be released from the earth and no longer hear reproach",
+"claim": "Sarah, praying at the window, blesses God and his holy name and asks to be released from the earth so as no longer to hear reproach.",
+"speaker": {
+"type": "human",
+"name": "Sarah",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer (blessing and petition)",
+"criterion": "εὐλογητὸς εἶ formula followed by imperative petition"
+},
+"setting": "Ecbatana, at the window",
+"keyTerms": [
+{
+"lemma": "εὐλογητός",
+"gloss": "blessed"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "ὀνειδισμός",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Tob.3.14a",
+"ref": "Tob.3.14",
+"end": "Tob.3.15",
+"heb": "σὺ γινώσκεις, Κύριε, ὅτι καθαρά εἰμι ἀπὸ πάσης ἁμαρτίας καὶ ἀνδρός, … μονογενής εἰμι τῷ πατρί μου, καὶ οὐχ ὑπάρχει αὐτῷ παιδίον ὃ κληρονομήσει αὐτόν, οὐδὲ ἀδελφὸς ἐγγὺς οὐδὲ ὑπάρχων αὐτῷ υἱὸς ἵνα συντηρήσω ἐμαυτὴν αὐτῷ γυναῖκα. ἤδη ἀπώλοντό μοι ἑπτά· ἵνα τί μοι ζῆν; καὶ εἰ μὴ δοκεῖ σοι ἀποκτεῖναί με, ἐπίταξον ἐπιβλέψαι ἐπʼ ἐμὲ καὶ ἐλεῆσαί με,",
+"gloss": "You know, Lord, that I am pure from all sin of a man … I am an only child to my father, and he has no child to inherit him, nor near brother nor son of his for whom I should keep myself as wife. Already seven have perished for me; why should I live? And if it does not seem good to you to kill me, command [someone] to look upon me and have mercy on me",
+"claim": "Sarah declares before God that she is pure from all sin with a man, that she is her father's only child with no near kinsman to whom she might keep herself as wife, and asks either death or God's merciful regard.",
+"speaker": {
+"type": "human",
+"name": "Sarah",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "Sarah",
+"of": "Sarah",
+"ref": "Tob.3.14",
+"note": "self-declared pure from all sin with a man and not having defiled her or her father's name"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "second-person address to God with conditional petition"
+},
+"setting": "Ecbatana",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα συντηρήσω ἐμαυτὴν αὐτῷ γυναῖκα",
+"gloss": "that I should keep myself for him as wife",
+"class": "epexegetical",
+"who": "Sarah (describing the kinsman she lacks)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα τί μοι ζῆν;",
+"gloss": "to what end [is it] for me to live?",
+"class": "purpose",
+"who": "Sarah (interrogative ἵνα τί: why should I live)"
+}
+],
+"links": [
+{
+"ref": "Num.36.8",
+"type": "callback",
+"note": "heiress marrying within her father's kin (κληρονομήσει)",
+"to": [
+"Num.36.8a"
+]
+}
+],
+"flag": {
+"reason": "first ἵνα clause is syntactically loose (relative-like 'a son ... that I should keep myself for him'); classification epexegetical is a judgement"
+},
+"keyTerms": [
+{
+"lemma": "καθαρός",
+"gloss": "pure"
+},
+{
+"lemma": "μονογενής",
+"gloss": "only child"
+},
+{
+"lemma": "κληρονομέω",
+"gloss": "inherit"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.3.14a -> Num.36.8: κληρονομήσει"
+]
+},
+{
+"id": "Tob.3.16a",
+"ref": "Tob.3.16",
+"end": "Tob.3.17",
+"heb": "Καὶ εἰσηκούσθη προσευχὴ ἀμφοτέρων ἐνώπιον τῆς δόξης τοῦ μεγάλου Ῥαφαήλ, … καὶ ἀπεστάλη ἰάσασθαι τοὺς δύο, τοῦ Τωβεὶτ λεπίσαι τὰ λευκώματα, καὶ Σάρραν τὴν τοῦ Ῥαγουὴλ δοῦναι Τωβίᾳ τῷ υἱῷ Τωβεὶτ γυναῖκα, καὶ δῆσαι Ἀσμόδαυν τὸ πονηρὸν δαιμόνιον, διότι Τωβίᾳ ἐπιβάλλει κληρονομῆσαι αὐτήν.",
+"gloss": "and the prayer of both was heard before the glory of the great Raphael, and he was sent to heal the two: to scale away the white films of Tobit, and to give Sarah daughter of Raguel to Tobias son of Tobit as wife, and to bind Asmodeus the evil demon, because it falls to Tobias to inherit her",
+"claim": "The narrator states that both prayers were heard before the glory of 'the great' and that Raphael was sent to heal both: to remove Tobit's films, to give Sarah to Tobias as wife and to bind Asmodeus, because the right to inherit her belonged to Tobias.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Heaven; simultaneous return of Tobit and Sarah to their houses",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι Τωβίᾳ ἐπιβάλλει κληρονομῆσαι αὐτήν",
+"gloss": "because it falls to Tobias to inherit her",
+"class": "causal",
+"who": "the sender (God, implied) in giving Sarah to Tobias"
+}
+],
+"links": [
+{
+"ref": "Tob.12.14",
+"type": "back_reference",
+"note": "ἀπέστειλέν με ὁ θεὸς ἰάσασθαί σε: the angel names the sender",
+"to": [
+"Tob.12.11a"
+]
+}
+],
+"ambiguity": "With the file's punctuation 'the glory of the great Raphael' makes Raphael the one in glory; read 'the glory of the great [one]. And Raphael was sent' it refers to God. The sender of Raphael is unnamed (passive ἀπεστάλη)",
+"keyTerms": [
+{
+"lemma": "εἰσακούω",
+"gloss": "hear"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+},
+{
+"lemma": "Ῥαφαήλ",
+"gloss": "Raphael"
+}
+]
+},
+{
+"id": "Tob.4.1a",
+"ref": "Tob.4.1",
+"end": "Tob.4.2",
+"heb": "ἐμνήσθη Τωβεὶτ περὶ τοῦ ἀργυρίου οὗ παρέθετο Ταβαὴλ ἐν Ῥάγοις τῆς Μηδίας. … Ἐγὼ ᾐτησάμην θάνατον, τί οὐ καλῶ Τωβίαν τὸν υἱόν μου ἴνα αὐτῷ ὑποδείξω πρὶν ἀποθανεῖν με",
+"gloss": "Tobit remembered about the silver which he had deposited with Gabael in Rages of Media … I have asked for death; why do I not call Tobias my son, that I may show him before I die",
+"claim": "The narrator states that Tobit remembered the silver deposited in Rages and resolved, since he had asked for death, to call Tobias and inform him before dying.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα αὐτῷ ὑποδείξω",
+"gloss": "that I may show him",
+"class": "purpose",
+"who": "Tobit"
+}
+],
+"flag": {
+"reason": "deposit-holder named Ταβαὴλ in 4.1 but Gabael elsewhere; ἴνα printed with acute accent (OCR), hence not in the markers file"
+},
+"keyTerms": [
+{
+"lemma": "ἀργύριον",
+"gloss": "silver"
+},
+{
+"lemma": "παρατίθημι",
+"gloss": "deposit"
+}
+]
+},
+{
+"id": "Tob.4.3a",
+"ref": "Tob.4.3",
+"end": "Tob.4.4",
+"heb": "ἐὰν ἀποθάνω θάψον με, καὶ μὴ ὑπερίδῃς τὴν μητέρα σου· τίμα αὐτὴν πάσας τὰς ἡμέρας τῆς ζωῆς σου, καὶ ποίει τὸ ἀρεστὸν αὐτῇ καὶ μὴ λυπήσῃς αὐτήν. … μνήσθητι, παιδίον, ὅτι πολλοὺς κινδύνους ἑόρακεν ἐπὶ σοὶ ἐν τῇ κοιλίᾳ· (¹⁵)ὅταν ἀποθάνῃ, θάψον αὐτὴν παρʼ ἐμοὶ ἐν ἑνὶ τάφῳ.",
+"gloss": "if I die, bury me, and do not neglect your mother; honour her all the days of your life, and do what pleases her and do not grieve her … remember, child, that she saw many dangers for you in the womb; when she dies, bury her beside me in one grave",
+"claim": "Tobit instructs Tobias to bury him, to honour his mother all his life because of the dangers she bore for him in pregnancy, and to bury her beside him in one grave.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"links": [
+{
+"ref": "Exod.20.12",
+"type": "callback",
+"note": "command to honour (כַּבֵּד / τίμα) one's mother",
+"to": [
+"Exod.20.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "τιμάω",
+"gloss": "honour"
+},
+{
+"lemma": "θάπτω",
+"gloss": "bury"
+},
+{
+"lemma": "μήτηρ",
+"gloss": "mother"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.4.3a -> Exod.20.12: τίμα"
+]
+},
+{
+"id": "Tob.4.5a",
+"ref": "Tob.4.5",
+"end": "Tob.4.6",
+"heb": "Κυρίου τοῦ θεοῦ ἡμῶν μνημόνευε· μὴ θελήσῃς παραβῆναι τὰς ἐντολὰς αὐτοῦ. δικαιοσύνην ποίει πάσας τὰς ἡμέρας τῆς ζωῆς σου, καὶ μὴ πορευθῇς ταῖς ὁδοῖς τῆς ἀδικίας. … διότι ποιοῦντός σου τὴν ἀλήθειαν εὐοδίαι ἔσονται ἐν τοῖς ἔργοις σου καὶ πᾶσι τοῖς ποιοῦσι τὴν δικαιοσύνην.",
+"gloss": "remember the Lord our God; do not will to transgress his commandments. Do righteousness all the days of your life, and do not walk in the ways of unrighteousness; for if you do the truth there will be prosperings in your works and for all who do righteousness",
+"claim": "Tobit commands Tobias to remember the Lord, keep his commandments and do righteousness, stating that those who do truth and righteousness will prosper in their works.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ποιοῦντός σου τὴν ἀλήθειαν",
+"gloss": "for when you do the truth",
+"class": "causal",
+"who": "Tobit (ground of the command)"
+}
+],
+"divergence": "Sinaiticus lacks Tob 4:7-19 in large part (a lacuna); Swete's B/A text is the main witness here. Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "εὐοδία",
+"gloss": "prospering"
+}
+]
+},
+{
+"id": "Tob.4.7a",
+"ref": "Tob.4.7",
+"end": "Tob.4.11",
+"heb": "ἐκ τῶν ὑπαρχόντων σοι ποίει ἐλεημοσύνην, καὶ μὴ φθονεσάτω σου ὁ ὀφθαλμὸς ἐν τῷ ποιεῖν σε ἐλεημοσύνην· καὶ μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἀπὸ παντὸς πτωχοῦ, καὶ ἀπὸ σοῦ οὐ μὴ ἀποστραφῇ τὸ πρόσωπον τοῦ θεοῦ. … θέμα γὰρ ἀγαθὸν θησαυρίζεις σεαυτῷ εἰς ἡμέραν ἀνάγκης. … διότι ἐλεημοσύνη ἐκ θανάτου ῥύεται, καὶ οὐκ ἐάσει ἐλθεῖν εἰς τὸ σκότος. … δῶρον γὰρ ἀγαθόν ἐστιν ἐλεημοσύνη πᾶσι τοῖς ποιοῦσιν αὐτὴν ἐνώπιον τοῦ ὑψίστου.",
+"gloss": "from your possessions do alms … do not turn your face from any poor man, and the face of God will not be turned from you … for you store up a good deposit for yourself for a day of need; for alms delivers from death and does not allow one to come into the darkness; for alms is a good gift for all who do it before the Most High",
+"claim": "Tobit commands Tobias to give alms in proportion to his means without grudging, stating that God will not turn his face from one who does not turn from the poor, that alms is a treasure for the day of need, delivers from death and darkness, and is a good offering before the Most High.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ἐλεημοσύνη ἐκ θανάτου ῥύεται",
+"gloss": "because alms delivers from death",
+"class": "causal",
+"who": "Tobit (ground of the command)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ ὑψίστου",
+"note": "superlative divine title"
+},
+"links": [
+{
+"ref": "Tob.12.9",
+"type": "repetition",
+"note": "ἐλεημοσύνη ἐκ θανάτου ῥύεται repeated by Raphael",
+"to": [
+"Tob.12.8a"
+]
+},
+{
+"ref": "Prov.10.2",
+"type": "callback",
+"note": "righteousness (צְדָקָה) delivers from death (תַּצִּיל מִמָּוֶת)",
+"to": [
+"Prov.10.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "θησαυρίζω",
+"gloss": "store up"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "deliver"
+},
+{
+"lemma": "ὕψιστος",
+"gloss": "Most High"
+}
+]
+},
+{
+"id": "Tob.4.12a",
+"ref": "Tob.4.12",
+"end": "Tob.4.13",
+"heb": "πρόσεχε σεαυτῷ, παιδίον, ἀπὸ πάσης πορνείας, καὶ γυναῖκα πρῶτον λάβε ἀπὸ τοῦ σπέρματος τῶν πατέρων σου· μὴ λάβῃς γυναῖκα ἀλλοτρίαν ἣ οὐκ ἔστιν ἐκ τῆς φυλῆς τοῦ πατρός σου, διότι υἱοὶ προφητῶν ἐσμεν. Νῶε, Ἀβραάμ, Ἰσαάκ, Ἰακώβ, οἱ πατέρες ἡμῶν ἀπὸ τοῦ αἰῶνος, μνήσθητι, παιδίον, ὅτι αὐτοὶ πάντες ἔλαβον γυναῖκας ἐκ τῶν ἀδελφῶν αὐτῶν, καὶ εὐλογήθησαν ἐν τοῖς τέκνοις αὐτῶν, καὶ τὸ σπέρμα αὐτῶν κληρονομήσει γῆν. … καὶ μὴ ὑπερηφανεύου τῇ καρδίᾳ σου ἀπὸ τῶν ἀδελφῶν σου καὶ τῶν υἱῶν καὶ θυγατέρων τοῦ λαοῦ σου, λαβεῖν σεαυτῷ ἐξ αὐτῶν γυναῖκα. διότι ἐν τῇ ὑπερηφανίᾳ ἀπωλία καὶ ἀκαταστασία πολλή, καὶ ἐν τῇ ἀχρεότητι ἐλάττωσις καὶ ἔνδεια μεγάλη· ἡ γὰρ ἀχρεότης μήτηρ ἐστὶν τοῦ λιμοῦ.",
+"gloss": "guard yourself, child, from all fornication, and first take a wife from the seed of your fathers; do not take a foreign wife who is not of the tribe of your father, for we are sons of prophets. Noah, Abraham, Isaac, Jacob, our fathers from of old: remember, child, that they all took wives from their brothers, and were blessed in their children, and their seed will inherit the land … and do not be arrogant in your heart toward your brothers … to take for yourself a wife from them; for in arrogance is ruin and much disorder, and in idleness diminishment and great want; for idleness is the mother of famine",
+"claim": "Tobit commands Tobias to avoid fornication and to marry from his father's tribe, not a foreign woman, because 'we are sons of prophets', citing Noah, Abraham, Isaac and Jacob, who married kinswomen and were blessed; he warns against arrogance and idleness.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Noah, Abraham, Isaac, Jacob",
+"ref": "Tob.4.12",
+"note": "called prophets and fathers who were blessed in their children"
+}
+],
+"subject": [
+"law",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι υἱοὶ προφητῶν ἐσμεν",
+"gloss": "because we are sons of prophets",
+"class": "causal",
+"who": "Tobit (ground of the command)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "γυναῖκα πρῶτον λάβε",
+"note": "marriage within the fathers' seed is to come first (πρῶτον)"
+},
+"links": [
+{
+"ref": "Gen.24.4",
+"type": "back_reference",
+"note": "Abraham sends for a wife from his kindred (מוֹלַדְתִּי)",
+"to": [
+"Gen.24.2a"
+]
+},
+{
+"ref": "Gen.28.2",
+"type": "back_reference",
+"note": "Jacob to take a wife from his mother's brother's house",
+"to": [
+"Gen.27.46a"
+]
+},
+{
+"ref": "Tob.6.16",
+"type": "back_reference",
+"note": "the angel recalls these words of the father on taking a wife ἐκ τοῦ γένους σου",
+"to": [
+"Tob.6.16a"
+]
+}
+],
+"flag": {
+"reason": "Noah's wife is not named as a kinswoman in Genesis; the text asserts it of 'all'; stray '(14)' inside 4.13"
+},
+"keyTerms": [
+{
+"lemma": "πορνεία",
+"gloss": "fornication"
+},
+{
+"lemma": "ἀλλότριος",
+"gloss": "foreign"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+}
+]
+},
+{
+"id": "Tob.4.14a",
+"ref": "Tob.4.14",
+"end": "Tob.4.15",
+"heb": "μισθὸς παντὸς ἀνθρώπου ὃς ἐὰν ἐργάσηται παρὰ σοὶ μὴ αὐλισθήτω, ἀλλὰ ἀπόδος αὐτῷ παραυτίκα· ἐὰν δουλεύσῃς τῷ θεῷ, ἀποδοθήσεταί σοι. … καὶ ὁ μισεῖς μηδενὶ ποιήσῃς. οἶνον εἰς μέθην μὴ πίῃς. καὶ μὴ πορευθήτω μετὰ σοῦ μέθη ἐν τῇ ὁδῷ σου.",
+"gloss": "the wage of any man who works for you, let it not stay overnight, but pay him at once; if you serve God, it will be repaid you … and what you hate, do to no one. Do not drink wine to drunkenness, and let drunkenness not go with you on your way",
+"claim": "Tobit commands Tobias to pay a worker's wage the same day, stating that service of God will be repaid; to do to no one what he hates; and to avoid drunkenness.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"links": [
+{
+"ref": "Lev.19.13",
+"type": "callback",
+"note": "the hired man's wage must not stay overnight (לֹא־תָלִין / οὐ μὴ κοιμηθήσεται)",
+"to": [
+"Lev.19.13a"
+]
+},
+{
+"ref": "Deut.24.15",
+"type": "callback",
+"note": "pay the wage on the same day",
+"to": [
+"Deut.24.14a"
+]
+}
+],
+"flag": {
+"reason": "'ὁ μισεῖς' read as ὃ μισεῖς (relative); accent/breathing OCR"
+},
+"keyTerms": [
+{
+"lemma": "μισθός",
+"gloss": "wage"
+},
+{
+"lemma": "μισέω",
+"gloss": "hate"
+},
+{
+"lemma": "μέθη",
+"gloss": "drunkenness"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Tob.4.14a -> Lev.19.13: οὐ μὴ κοιμηθήσεται"
+]
+},
+{
+"id": "Tob.4.16a",
+"ref": "Tob.4.16",
+"end": "Tob.4.17",
+"heb": "ἐκ τοῦ ἄρτου σου δίδου πεινῶντι, καὶ ἐκ τῶν ἱματίων σου τοῖς γυμνοῖς· … ἔκχεον τοὺς ἄρτους σου ἐπὶ τὸν τάφον τῶν δικαίων, καὶ μὴ δῷς τοῖς ἁμαρτωλοῖς.",
+"gloss": "from your bread give to the hungry, and from your garments to the naked … pour out your bread on the grave of the righteous, and do not give to sinners",
+"claim": "Tobit commands Tobias to give bread to the hungry and clothing to the naked, to give from all his surplus, and to pour out bread on the tomb of the righteous but not give to sinners.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "the righteous and sinners",
+"ref": "Tob.4.17",
+"note": "distinguishes the righteous dead, who receive bread, from sinners, who do not"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"ambiguity": "Whether 'pour out bread on the grave' refers to funeral meals or offerings for the dead is not stated",
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "τάφος",
+"gloss": "grave"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Tob.4.18a",
+"ref": "Tob.4.18",
+"end": "Tob.4.19",
+"heb": "συμβουλίαν παρὰ παντὸς φρονίμου ζήτησον, καὶ μὴ καταφρονήσῃς ἐπὶ πάσης συμβουλίας χρησίμης. … καὶ ἐν παντὶ καιρῷ εὐλόγει Κύριον τὸν θεόν, καὶ παρʼ αὐτοῦ αἴτησον ὅπως αἱ ὁδοί σου εὐθεῖαι γένωνται καὶ πᾶσαι αἱ τρίβοι καὶ βουλαὶ εὐοδωθῶσιν. διότι πᾶν ἔθνος οὐκ ἔχει βουλήν, ἀλλὰ αὐτὸς ὁ κύριος δίδωσιν πάντα τὰ ἀγαθὰ καὶ ὃ ἐὰν θέλῃ ταπεινοῖ, καθὼς βούλονται. καὶ νῦν, παιδίον, μνημόνευε τῶν ἐντολῶν μου, καὶ μὴ ἐξαλειφθήτωσαν ἐκ τῆς καρδίας σου.",
+"gloss": "seek counsel from every prudent man … and at every time bless the Lord God, and ask from him that your ways may become straight and all your paths and counsels prosper; for no nation has counsel, but the Lord himself gives all good things, and whom he wills he humbles, as they wish. And now, child, remember my commandments, and let them not be blotted out of your heart",
+"claim": "Tobit tells Tobias to seek counsel from the wise and to bless God and ask him for straight ways, stating that no nation has counsel but the Lord gives all good things and humbles whom he wills; he asks Tobias to remember his commands.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως αἱ ὁδοί σου εὐθεῖαι γένωνται",
+"gloss": "that your ways may become straight",
+"class": "content",
+"who": "Tobias (content of the request to God)"
+},
+{
+"marker": "other",
+"heb": "διότι πᾶν ἔθνος οὐκ ἔχει βουλήν",
+"gloss": "for no nation has counsel",
+"class": "causal",
+"who": "Tobit"
+}
+],
+"links": [
+{
+"ref": "1Sam.2.7",
+"type": "callback",
+"note": "the Lord humbles (מַשְׁפִּיל / ταπεινοῖ)",
+"to": [
+"1Sam.2.6a"
+]
+}
+],
+"flag": {
+"reason": "'καθὼς βούλονται' (as they wish) is syntactically obscure; read literally"
+},
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "ταπεινόω",
+"gloss": "humble"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.4.18a -> 1Sam.2.7: ταπεινοῖ"
+]
+},
+{
+"id": "Tob.4.20a",
+"ref": "Tob.4.20",
+"end": "Tob.4.21",
+"heb": "καὶ νῦν ἐπιδεικνύω σοι τὰ δέκα τάλαντα τοῦ ἀργυρίου ἃ παρεθέμην Γαβαήλῳ τῷ τοῦ Γαβρεία ἐν Ῥάγοις τῆς Μηδείας. … καὶ μὴ φοβοῦ, παιδίον, ὅτι ἐπτωχεύσαμεν· ὑπάρχει σοι πολλά, ἐὰν φοβηθῇς τὸν θεὸν καὶ ἀποστῇς ἀπὸ πάσης ἁμαρτίας καὶ ποιήσῃς τὸ ἀρεστὸν ἐνώπιον αὐτοῦ.",
+"gloss": "and now I show you the ten talents of silver which I deposited with Gabael son of Gabrias in Rages of Media; and do not fear, child, that we have become poor; you have much if you fear God and depart from all sin and do what is pleasing before him",
+"claim": "Tobit tells Tobias of the ten talents deposited with Gabael and states that he has much wealth if he fears God, avoids sin and does what pleases him.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "father's address to son (παιδίον) with series of imperatives and prohibitions grounded by γάρ/διότι"
+},
+"setting": "Nineveh; Tobit, having asked for death, instructs his son before sending him to Media",
+"links": [
+{
+"ref": "Tob.1.14",
+"type": "repetition",
+"note": "ten talents with Gabael in Rages of Media (Γαβαήλῳ ... ἐν Ῥάγοις τῆς Μηδείας)",
+"to": [
+"Tob.1.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "τάλαντον",
+"gloss": "talent"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "πτωχεύω",
+"gloss": "become poor"
+}
+]
+},
+{
+"id": "Tob.5.1a",
+"ref": "Tob.5.1",
+"end": "Tob.5.3",
+"heb": "Πάτερ, ποιήσω πάντα ὅσα ἐντέταλσαί μοι. … ἀλλὰ πῶς δυνήσομαι λαβεῖν τὸ ἀργύριον, καὶ οὐ γινώσκω αὐτόν … καὶ ἔδωκεν αὐτῷ τὸ χειρόγραφον, καὶ εἶπεν αὐτῷ (⁴)Zήτησον σεαυτῷ ἄνθρωπον ὃς συμπορεύσεταί σοι, καὶ δώσω αὐτῷ μισθὸν ἕως ζῶ, καὶ λάβε πορευθεὶς τὸ ἀργύριον.",
+"gloss": "Father, I will do all that you have commanded me; but how shall I be able to receive the silver, and I do not know him? And he gave him the handwritten bond, and said to him, Seek for yourself a man who will go with you, and I will give him a wage while I live, and go and take the silver",
+"claim": "Tobias promises obedience but asks how he can obtain the silver from a stranger; Tobit gives him the written bond and tells him to find a paid companion.",
+"speaker": {
+"type": "human",
+"name": "Tobias",
+"mediator": null
+},
+"addressee": "Tobit",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Nineveh, preparing the journey",
+"keyTerms": [
+{
+"lemma": "χειρόγραφον",
+"gloss": "handwritten bond"
+},
+{
+"lemma": "μισθός",
+"gloss": "wage"
+}
+]
+},
+{
+"id": "Tob.5.4a",
+"ref": "Tob.5.4",
+"end": "Tob.5.8",
+"heb": "καὶ ἐπορεύθη ζητῆσαι ἄνθρωπον, καὶ εὗρεν Ῥαφαὴλ ὃς ἦν ἄγγελος, καὶ οὐκ ἤδει· … Πορεύσομαι μετὰ σοῦ, καὶ τῆς ὁδοῦ ἐμπειρῶ, καὶ παρὰ Γαβαὴλ τὸν ἀδελφὸν ἡμῶν ηὐλίσθην.",
+"gloss": "and he went to seek a man, and found Raphael, who was an angel, and he did not know … I will go with you, and I am experienced in the road, and I lodged with Gabael our brother",
+"claim": "The narrator states that Tobias found Raphael, who was an angel, without knowing it; the angel says he will go with him, knows the road and has lodged with Gabael.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Raphael",
+"ref": "Tob.5.4",
+"note": "identified to the reader as an angel unknown to Tobias"
+}
+],
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Nineveh",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "Ῥαφαήλ",
+"gloss": "Raphael"
+},
+{
+"lemma": "ἔμπειρος",
+"gloss": "experienced"
+}
+]
+},
+{
+"id": "Tob.5.9a",
+"ref": "Tob.5.9",
+"end": "Tob.5.12",
+"heb": "Φώνησον αὐτὸν πρὸς μέ, ἵνα ἐπιγνῶ ποίας φυλῆς ἐστιν, καὶ εἰ πιστὸς τοῦ πορευθῆναι μετὰ σοῦ. … Φυλὴν καὶ πατριὰν σὺ ζητεῖς, ἢ μίσθιον ὃς συμπορεύσεται μετὰ τοῦ υἱοῦ σου; καὶ εἶπεν αὐτῷ Τωβείτ Βούλομαι, ἀδελφέ, ἐπιγνῶναι τὸ γένος σου καὶ τὸ ὄνομα.",
+"gloss": "Call him to me, that I may learn of what tribe he is, and whether he is trustworthy to go with you … Do you seek tribe and family, or a hired man who will go with your son? … I wish, brother, to know your kin and your name",
+"claim": "Tobit asks to see the man to learn his tribe and reliability; the angel asks whether he seeks a lineage or a hired guide; Tobit insists on knowing his kin and name.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias; the angel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Tobit's house in Nineveh",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιγνῶ ποίας φυλῆς ἐστιν",
+"gloss": "that I may learn of what tribe he is",
+"class": "purpose",
+"who": "Tobit"
+}
+],
+"keyTerms": [
+{
+"lemma": "φυλή",
+"gloss": "tribe"
+},
+{
+"lemma": "πιστός",
+"gloss": "trustworthy"
+},
+{
+"lemma": "γένος",
+"gloss": "kin"
+}
+]
+},
+{
+"id": "Tob.5.13a",
+"ref": "Tob.5.13",
+"end": "Tob.5.14",
+"heb": "Ἐγὼ Ἀζαρίας Ἀνανίου τοῦ μεγάλου, τῶν ἀδελφῶν σου. … καὶ σὺ τυγχάνεις ἀδελφός μου ἐκ τῆς καλῆς καὶ ἀγαθῆς γενεᾶς· ἐπεγίνωσκον γὰρ ἐγὼ Ἀνανίαν καὶ Ἰαθὰν τοὺς υἱοὺς Σεμεοῦ τοῦ μεγάλου, ὡς ἐπορευόμεθα κοινῶς εἰς Ἰεροσόλυμα προσκυνεῖν, ἀναφέροντες τὰ πρωτότοκα καὶ τὰς δεκάτας τῶν γενημάτων, καὶ οὐκ ἐπλανήθησαν ἐν τῇ πλάνῃ τῶν ἀδελφῶν ἡμῶν· ἐκ ῥίζης καλῆς εἶ.",
+"gloss": "I am Azarias son of Ananias the great, of your brothers … and you happen to be my brother of the good and noble lineage; for I knew Ananias and Iathan the sons of Semeias the great, when we went together to Jerusalem to worship, bringing the firstborn and the tithes of the produce, and they did not go astray in the error of our brothers; you are of a good root",
+"claim": "The angel names himself 'Azarias son of Ananias the great'; Tobit welcomes him as of a good lineage, stating that he knew Ananias and Iathan, who went with him to Jerusalem with firstborn and tithes and did not join their brothers' error.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Azarias' family (Ananias, Iathan)",
+"ref": "Tob.5.14",
+"note": "of good and noble lineage; did not stray in the brothers' error"
+},
+{
+"evaluator": "Tobit",
+"of": "the brothers (northern tribes)",
+"ref": "Tob.5.14",
+"note": "in error (πλάνη)"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Tobit's house in Nineveh",
+"links": [
+{
+"ref": "Tob.1.6",
+"type": "back_reference",
+"note": "pilgrimage to Jerusalem with tithes of produce (τὰς δεκάτας τῶν γενημάτων)",
+"to": [
+"Tob.1.6a"
+]
+},
+{
+"ref": "Tob.12.15",
+"type": "callback",
+"note": "the angel's later self-identification ἐγὼ εἰμι Ῥαφαήλ",
+"to": [
+"Tob.12.15a"
+]
+}
+],
+"ambiguity": "The text has the angel give a human name and lineage; it does not comment on this. The 5.14 speech is Tobit's",
+"flag": {
+"reason": "two speakers (angel 5.13, Tobit 5.14) in one entry; speaker field records the first"
+},
+"keyTerms": [
+{
+"lemma": "Ἀζαρίας",
+"gloss": "Azarias"
+},
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "πλάνη",
+"gloss": "error"
+}
+]
+},
+{
+"id": "Tob.5.15a",
+"ref": "Tob.5.15",
+"end": "Tob.5.17",
+"heb": "δραχμὴν τῆς ἡμέρας καὶ τὰ δέοντά σοι ὡς καὶ τῷ υἱῷ μου; … ὁ δὲ ἐν τῷ οὐρανῷ οἰκῶν θεὸς εὐοδώσει τὴν ὁδὸν ὑμῶν, καὶ ὁ ἄγγελος αὐτοῦ συνπορευθήτω ὑμῖν. καὶ ἐξῆλθαν ἀμφότεροι ἀπελθεῖν, καὶ ὁ κύων τοῦ παιδαρίου μετʼ αὐτῶν.",
+"gloss": "a drachma a day and your needs as for my son? … and God who dwells in heaven will prosper your way, and may his angel go with you. And both went out to depart, and the boy's dog with them",
+"claim": "Tobit agrees a wage of a drachma a day with a bonus on safe return, and sends them off with the blessing that God in heaven will prosper their way and his angel accompany them; they depart with the dog.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Azarias and Tobias",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Departure from Nineveh",
+"metaCandidate": "Drachma as a wage unit (Persian/Hellenistic economic records)",
+"ambiguity": "Tobit's wish for 'his angel' unknowingly describes the companion, whom the narrator has identified as an angel",
+"keyTerms": [
+{
+"lemma": "δραχμή",
+"gloss": "drachma"
+},
+{
+"lemma": "εὐοδόω",
+"gloss": "prosper"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+}
+]
+},
+{
+"id": "Tob.5.18a",
+"ref": "Tob.5.18",
+"end": "Tob.5.20",
+"heb": "Τί ἐξαπέστειλας τὸ παιδίον ἡμῶν ; ἤ οὐχὶ ἡ ῥάβδος τῆς χειρὸς ἡμῶν ἐστιν ἐν τῷ εἰσπορεύεσθαι αὐτὸν καὶ ἐκπορεύεσθαι ἐνώπιον ἡμῶν; … ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι, ἀλλὰ περίψημα τοῦ παιδίου ἡμῶν γένοιτο. … ὡς γὰρ δέδοται ἡμῖν ζῆν παρὰ τοῦ κυρίου, τοῦτο ἱκανὸν ἡμῖν ὑπάρχει.",
+"gloss": "Why have you sent away our child? Is he not the staff of our hand in going in and out before us? … let not silver be added to silver, but let it be as refuse in exchange for our child; for as it has been given us to live by the Lord, this is enough for us",
+"claim": "Anna weeps and reproaches Tobit for sending their son, stating that silver is worthless compared with the child and that the life given them by the Lord is enough.",
+"speaker": {
+"type": "human",
+"name": "Anna",
+"mediator": null
+},
+"addressee": "Tobit",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Tobit's house after the departure",
+"priority": {
+"kind": "ranking",
+"heb": "ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι",
+"note": "Anna ranks the child above silver, which is to be as refuse"
+},
+"flag": {
+"reason": "'Γωβείτ' (5.18) is OCR for Τωβείτ; 'μὴ φθάσαι' (let it not come first/add) has uncertain sense"
+},
+"keyTerms": [
+{
+"lemma": "ῥάβδος",
+"gloss": "staff"
+},
+{
+"lemma": "περίψημα",
+"gloss": "refuse"
+},
+{
+"lemma": "ἀργύριον",
+"gloss": "silver"
+}
+]
+},
+{
+"id": "Tob.5.21a",
+"ref": "Tob.5.21",
+"end": "Tob.6.1",
+"heb": "Μὴ λόγον ἔχε, ἀδελφή· ὑγιαίνων ἐλεύσεται, καὶ οἱ ὀφθαλμοί σου ὄψονται αὐτόν. … ἄγγελος γὰρ ἀγαθὸς συνπορεύσεται αὐτῷ, καὶ εὐοδωθήσεται ἡ ὁδὸς αὐτοῦ, καὶ ὑποστρέψει ὑγιαίνων. … καὶ ἐπαύσατο κλαίουσα.",
+"gloss": "Have no concern, sister; he will come in health, and your eyes will see him; for a good angel will go with him, and his way will prosper, and he will return in health … and she stopped weeping",
+"claim": "Tobit reassures Anna that their son will return safely, because a good angel will accompany him; she stops weeping.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Anna",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Tobit's house",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἄγγελος γὰρ ἀγαθὸς συνπορεύσεται αὐτῷ",
+"gloss": "for a good angel will go with him",
+"class": "causal",
+"who": "Tobit"
+}
+],
+"links": [
+{
+"ref": "Gen.24.40",
+"type": "callback",
+"note": "the Lord will send his angel with you and prosper your way (יִשְׁלַח מַלְאָכוֹ אִתָּךְ וְהִצְלִיחַ דַּרְכֶּךָ)",
+"to": [
+"Gen.24.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be healthy"
+}
+]
+},
+{
+"id": "Tob.6.2a",
+"ref": "Tob.6.2",
+"end": "Tob.6.6",
+"heb": "ἦλθον ἑσπέρας ἐπὶ τὸν Τίγριν ποταμόν … ἀνεπήδησεν ἰχθὺς ἀπὸ τοῦ ποταμοῦ καὶ ἐβουλήθη καταπεῖν τὸ παιδάριον. … Ἀνάτεμε τὸν ἰχθύν, καὶ λαβὼν τὴν καρδίαν καὶ τὸ ἧπαρ καὶ τὴν χολὴν θὲς ἀσφαλῶς. … καὶ ὥδευον ἀμφότεροι ἕως ἤγγισαν ἐν Ἐκβατάνοις.",
+"gloss": "they came in the evening to the river Tigris … a fish leapt up from the river and wished to swallow the boy … Cut open the fish, and taking the heart and the liver and the gall put them away safely … and both travelled until they came near Ecbatana",
+"claim": "The narrator states that at the Tigris a fish leapt at Tobias; at the angel's command he seized it, kept its heart, liver and gall, and they ate the rest and journeyed toward Ecbatana.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Banks of the Tigris on the way to Media",
+"ambiguity": "Geography: the text has them near Ecbatana in 6.6 but approaching Rages in 6.10",
+"keyTerms": [
+{
+"lemma": "ἰχθύς",
+"gloss": "fish"
+},
+{
+"lemma": "Τίγρις",
+"gloss": "Tigris"
+},
+{
+"lemma": "χολή",
+"gloss": "gall"
+}
+]
+},
+{
+"id": "Tob.6.7a",
+"ref": "Tob.6.7",
+"end": "Tob.6.9",
+"heb": "τί ἐστιν τὸ ἧπαρ καὶ ἡ καρδία καὶ ἡ χολὴ τοῦ ἰχθύος; … Ἡ καρδία καὶ τὸ ἧπαρ, ἐάν τινα ὀχλῇ δαιμόνιον ἢ πνεῦμα πονηρόν· ταῦτα δὲ καπνίσαι ἐνώπιον ἀνθρώπου ἢ γυναικός, καὶ οὐ μηκέτι ὀχληθῇ. … ἡ δὲ χολὴ ἐνχρῖσαι ἄνθρωπον ὃς ἔχει λευκώματα ἐν τοῖς ὀφθαλμοῖς, καὶ ἰαθήσεται.",
+"gloss": "what is the liver and the heart and the gall of the fish? … The heart and the liver: if a demon or an evil spirit troubles anyone, these are to be smoked before the man or woman, and he will no longer be troubled; and the gall is to anoint a man who has white films in his eyes, and he will be healed",
+"claim": "The angel tells Tobias that smoke from the fish's heart and liver will free a man or woman from a troubling demon or evil spirit, and that the gall anointed on eyes with white films will heal them.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "On the road to Media",
+"links": [
+{
+"ref": "Tob.8.2",
+"type": "fulfillment",
+"note": "the heart and liver are smoked (ἐκάπνισεν)",
+"to": [
+"Tob.8.1a"
+]
+},
+{
+"ref": "Tob.11.11",
+"type": "fulfillment",
+"note": "the gall is applied to Tobit's eyes",
+"to": [
+"Tob.11.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "πνεῦμα πονηρόν",
+"gloss": "evil spirit"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Tob.6.10a",
+"ref": "Tob.6.10",
+"end": "Tob.6.13",
+"heb": "σήμερον αὐλισθησόμεθα παρὰ Ῥαγουηλῷ· καὶ αὐτὸς συγγενής σού ἐστιν, καὶ ἔστιν αὐτῷ θυγάτηρ ὀνόματι Σάρρα. … ὅτι σοὶ ἐπιβάλλει ἡ κληρονομία αὐτῆς, καὶ σὺ μόνος εἶ ἐκ τοῦ γένους αὐτῆς· καὶ τὸ κοράσιον καλὸν καὶ φρόνιμόν ἐστιν. … διότι ἐπίσταμαι Ῥαγουὴλ ὅτι οὐ μὴ δῷ αὐτὴν. ἀνδρὶ ἑτέρῳ κατὰ τὸν νόμον Μωυσῆ, ἢ ὀφειλέσει θάνατον, ὅτι τὴν κληρονομίαν σοὶ καθήκει λαβεῖν ἢ πάντα ἄνθρωπον.",
+"gloss": "today we shall lodge with Raguel; and he is your kinsman, and he has a daughter named Sarah … for her inheritance falls to you, and you alone are of her kin; and the girl is beautiful and sensible … for I know that Raguel will certainly not give her to another man according to the law of Moses, or he will owe death, for it belongs to you to take the inheritance rather than any man",
+"claim": "The angel tells Tobias that Raguel is his kinsman, that Sarah's inheritance falls to him as her only kinsman, that she is beautiful and sensible, and that by the law of Moses Raguel cannot give her to another without incurring death.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobias",
+"evaluations": [
+{
+"evaluator": "Raphael",
+"of": "Sarah",
+"ref": "Tob.6.12",
+"note": "beautiful and sensible (καλὸν καὶ φρόνιμον)"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Approaching Rages/Ecbatana",
+"priority": {
+"kind": "ranking",
+"heb": "σοὶ καθήκει λαβεῖν ἢ πάντα ἄνθρωπον",
+"note": "Tobias' claim to the inheritance ranks before that of any other man"
+},
+"links": [
+{
+"ref": "Num.36.8",
+"type": "back_reference",
+"note": "'according to the law of Moses' on the heiress marrying within her father's tribe",
+"to": [
+"Num.36.8a"
+]
+},
+{
+"ref": "Num.27.8",
+"type": "back_reference",
+"note": "inheritance passing to a daughter and kin",
+"to": [
+"Num.27.8a"
+]
+}
+],
+"flag": {
+"reason": "the death penalty for Raguel is not stated in the Pentateuchal law cited; the text asserts it; also place named Ῥάγη though they are near Ecbatana"
+},
+"keyTerms": [
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "Μωυσῆς",
+"gloss": "Moses"
+}
+]
+},
+{
+"id": "Tob.6.14a",
+"ref": "Tob.6.14",
+"end": "Tob.6.15",
+"heb": "ἀκήκοα ἐγὼ τὸ κοράσιον δεδόσθαι ἑπτὰ ἀνδράσιν, καὶ πάντας ἐν τῷ νυμφῶνι ἀπολωλότας. … ὅτι δαιμόνιον φιλεῖ αὐτὴν ὃ οὐκ ἀδικεῖ οὐδένα πλὴν τῶν προσαγόντων αὐτῇ. καὶ νῦν ἐγὼ φοβοῦμαι μὴ ἀποθάνω, καὶ κατάξω τὴν ζωὴν τοῦ πατρός μου καὶ τῆς μητρός μου μετʼ ὀδύνης ἐπʼ ἐμοὶ εἰς τὸν τάφον αὐτῶν· καὶ υἱὸς ἕτερος οὐχ ὑπάρχει αὐτοῖς ὃς θάψει αὐτούς.",
+"gloss": "I have heard that the girl has been given to seven men, and all perished in the bridal chamber … because a demon loves her, which harms no one except those who approach her … and they have no other son who will bury them",
+"claim": "Tobias tells the angel he fears to die like Sarah's seven husbands, because a demon who loves her harms those who approach her, and his parents have no other son to bury them.",
+"speaker": {
+"type": "human",
+"name": "Tobias",
+"mediator": null
+},
+"addressee": "Raphael (as Azarias)",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "On the road",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι δαιμόνιον φιλεῖ αὐτὴν",
+"gloss": "because a demon loves her",
+"class": "causal",
+"who": "Tobias (ground of his fear)"
+}
+],
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "φιλέω",
+"gloss": "love"
+},
+{
+"lemma": "νυμφών",
+"gloss": "bridal chamber"
+}
+]
+},
+{
+"id": "Tob.6.16a",
+"ref": "Tob.6.16",
+"end": "Tob.6.18",
+"heb": "Οὐ μέμνησαι τῶν λόγων ὧν ἐνετείλατό σοι ὁ πατήρ σου ὑπέρ τοῦ λαβεῖν σε γυναῖκα ἐκ τοῦ γένους σου; … λήμψῃ τέφραν θυμιαμάτων καὶ ἐπιθήσεις ἀπὸ τῆς καρδίας καὶ τοῦ ἥπατος τοῦ ἰχθύος· καὶ καπνίσεις, … καὶ ὀσφρανθήσεται τὸ δαιμόνιον καὶ φεύξεται, καὶ οὐκ ἐπανελεύσεται τὸν αἰῶνα τοῦ αἰῶνος. … βοήσατε πρὸς τὸν ἐλεήμονα θεόν, καὶ σώσει ὑμᾶς καὶ ἐλεήσει. μὴ φοβοῦ, ὅτι σοὶ αὕτη ἡτοιμασμένη ἦν ἀπὸ τοῦ αἰῶνος,",
+"gloss": "Do you not remember the words which your father commanded you, that you take a wife from your kin? … you will take ash of incense and put on it some of the heart and the liver of the fish, and you will smoke it, and the demon will smell and flee, and will not come back for ever and ever … cry out to the merciful God, and he will save you and have mercy. Do not fear, for she was prepared for you from eternity",
+"claim": "The angel reminds Tobias of his father's command to marry from his kin, instructs him to smoke the heart and liver on incense ash so the demon will flee for ever, to pray with Sarah to the merciful God, and declares that Sarah was prepared for him from eternity.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"god_purposes",
+"reality",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "On the road",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι σοὶ αὕτη ἡτοιμασμένη ἦν ἀπὸ τοῦ αἰῶνος",
+"gloss": "for she was prepared for you from eternity",
+"class": "causal",
+"who": "the angel (ground for not fearing; implied divine preparation)"
+}
+],
+"links": [
+{
+"ref": "Tob.4.12",
+"type": "back_reference",
+"note": "the father's command on taking a wife (τῶν λόγων ὧν ἐνετείλατό σοι ὁ πατήρ σου)",
+"to": [
+"Tob.4.12a"
+]
+}
+],
+"ambiguity": "Agent of the preparation 'from eternity' is unnamed (passive)",
+"keyTerms": [
+{
+"lemma": "ἑτοιμάζω",
+"gloss": "prepare"
+},
+{
+"lemma": "ἐλεήμων",
+"gloss": "merciful"
+},
+{
+"lemma": "θυμίαμα",
+"gloss": "incense"
+}
+]
+},
+{
+"id": "Tob.7.1a",
+"ref": "Tob.7.1",
+"end": "Tob.7.8",
+"heb": "Καὶ ἦλθεν εἰς Ἐκβάτανα *καὶ παρεγένετο εἰς τὴν οἰκίαν Ῥαγουήλ, … Ὡς ὅμοιος ὁ νεανίσκος Τωβεὶτ τῷ ἀνεψιῷ μου. … Πατήρ μού ἐστιν. … Ὁ τοῦ καλοῦ καὶ ἀγαθοῦ ἀνθρώπου· καὶ ἀκούσας ὅτι Τωβεὶτ ἀπώλεσεν τοὺς ὀφθαλμοὺς ἑαυτοῦ, ἐλυπήθη καὶ ἔκλαυσεν.",
+"gloss": "and he came to Ecbatana and arrived at the house of Raguel … How like is the young man to Tobit my cousin! … He is my father … [Son] of the good and noble man; and hearing that Tobit had lost his eyes, he grieved and wept",
+"claim": "The narrator states that Tobias came to Raguel's house in Ecbatana; Raguel noted his likeness to Tobit, learned he was Tobit's son, blessed him, called Tobit a good and noble man, and wept over his blindness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Raguel",
+"of": "Tobit",
+"ref": "Tob.7.7",
+"note": "a good and noble man"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana, Raguel's house",
+"keyTerms": [
+{
+"lemma": "ἀνεψιός",
+"gloss": "cousin"
+},
+{
+"lemma": "καλὸς κἀγαθός",
+"gloss": "good and noble"
+}
+]
+},
+{
+"id": "Tob.7.9a",
+"ref": "Tob.7.9",
+"end": "Tob.7.12",
+"heb": "Ἀζαρία ἀδελφέ, λάλησου ὑπὲρ ὧν ἔλεγες ἐν τῇ πορεία, καὶ τελεσθήτω τὸ πρᾶδγμα. … σοὶ γὰρ καθήκει τὸ παιδίον μου λαβεῖν· πλὴν ὑποδείξω τὴν ἀλήθειαν. … ἔδωκα τὸ παιδίον μου ἑπτὰ ἀνδράσιν, καὶ ὁπότε ἐὰν εἰσεπορεύοντο πρὸς αὐτήν, ἀπέθνησκον ὑπὸ νύκτα. … Κομίζου αὐτὴν ἀπὸ τοῦ νῦν κατὰ τὴν κρίσιν· οὺ δὲ ἀδελφὸς εἶ αὐτῆς, καὶ αὐτή σού ἐστιν· ὁ δὲ ἐλεήμων θεὸς εὐοδώσει ὑμῖν τὰ κάλλιστα. … Ἰδοὺ κατὰ τὸν νόμον Μωυσέως κομίζου αὐτὴν καὶ ἄπαγε πρὸς τὸν πατέρα σου·",
+"gloss": "Azarias brother, speak about what you were saying on the way, and let the matter be accomplished … for it belongs to you to take my child; but I will show you the truth: I gave my child to seven men, and whenever they went in to her they died in the night … Take her from now according to the judgement; you are her brother and she is yours; and the merciful God will prosper for you the best things … Behold, according to the law of Moses take her and lead her away to your father",
+"claim": "Tobias asks Azarias to raise the marriage; Raguel affirms Tobias' right to Sarah, discloses the seven deaths, and gives her to him 'according to the law of Moses', wishing that the merciful God prosper them with the best.",
+"speaker": {
+"type": "human",
+"name": "Raguel",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana, at the meal",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ κάλλιστα",
+"note": "superlative: the best things God will grant"
+},
+"links": [
+{
+"ref": "Tob.6.13",
+"type": "repetition",
+"note": "κατὰ τὸν νόμον Μωυσῆ and καθήκει λαβεῖν",
+"to": [
+"Tob.6.10a"
+]
+},
+{
+"ref": "Num.36.8",
+"type": "back_reference",
+"note": "'according to the law of Moses' on the heiress",
+"to": [
+"Num.36.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgement"
+},
+{
+"lemma": "καθήκω",
+"gloss": "belong"
+}
+]
+},
+{
+"id": "Tob.7.13a",
+"ref": "Tob.7.13",
+"end": "Tob.7.17",
+"heb": "καὶ λαβὼν βιβλίον ἔγραψεν συνγραφὴν καὶ ἐσφραγίσαντο. … Θάρσει, τέκνον, ὁ κύριος τοῦ οὐρανοῦ καὶ τῆς γῆς δώῃ σοι χάριν ἀντὶ τῆς λύπης σου ταύτης· θάρσει, θύγατερ.",
+"gloss": "and taking a scroll he wrote a contract and they sealed it … Take courage, child; may the Lord of heaven and earth give you joy in place of this grief of yours; take courage, daughter",
+"claim": "The narrator states that Raguel wrote and sealed a marriage contract, and that Edna prepared the chamber and, as Sarah wept, prayed that the Lord of heaven and earth give her joy instead of grief.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana, wedding night",
+"metaCandidate": "Aramaic marriage contracts (Elephantine papyri)",
+"ambiguity": "Subject of 'took a scroll and wrote' is not named; context implies Raguel. Speaker of 7.17 implied as Edna",
+"flag": {
+"reason": "7.17 χάριν may be read 'joy' (Sinaiticus χαράν) or 'favour'; stray '(1⁶)' and '(20)' in text"
+},
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "scroll"
+},
+{
+"lemma": "συγγραφή",
+"gloss": "contract"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "Tob.8.1a",
+"ref": "Tob.8.1",
+"end": "Tob.8.3",
+"heb": "ἐμνήσθη τῶν λόγων Ῥαφαήλ, καὶ ἔλαβεν τὴν τέφραν τῶν θυμιαμάτων καὶ ἐπέθηκεν τὴν καρδίαν τοῦ ἰχθύος καὶ τὸ ἦπαρ, καὶ ἐκάπνισεν. … ὅτε δὲ ὠσφράνθη τὸ δαιμόνιον τῆς ὀσμῆς, ἔφυγεν εἰς τὰ ἀνώτατα Αἰγύπτου, καὶ ἔδησεν αὐτὸ ὁ ἄγγελος.",
+"gloss": "he remembered the words of Raphael, and took the ash of the incense and put on it the heart of the fish and the liver, and smoked; and when the demon smelled the odour, it fled to the uppermost parts of Egypt, and the angel bound it",
+"claim": "The narrator states that Tobias did as Raphael had said, and the demon, smelling the smoke, fled to the uppermost parts of Egypt, where the angel bound it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Ecbatana, bridal chamber",
+"priority": {
+"kind": "ranking",
+"heb": "εἰς τὰ ἀνώτατα Αἰγύπτου",
+"note": "superlative of place: the uppermost (farthest) parts of Egypt"
+},
+"links": [
+{
+"ref": "Tob.6.17",
+"type": "fulfillment",
+"note": "the instructed smoking of heart and liver",
+"to": [
+"Tob.6.16a"
+]
+},
+{
+"ref": "Tob.3.17",
+"type": "fulfillment",
+"note": "δῆσαι Ἀσμόδαυν: the demon is bound (ἔδησεν)",
+"to": [
+"Tob.3.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "δέω",
+"gloss": "bind"
+},
+{
+"lemma": "Αἴγυπτος",
+"gloss": "Egypt"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.8.1a -> Tob.3.17: ἔδησεν"
+]
+},
+{
+"id": "Tob.8.4a",
+"ref": "Tob.8.4",
+"end": "Tob.8.8",
+"heb": "Ἀνάστηθι, ἀδελφή, καὶ προσευξώμεθα ἴνα ἡμᾶς ἐλεήσῃ ὁ κύριος. … Εὐλογητὸς εἶ ὁ θεὸς τῶν πατέρων ἡμῶν, καὶ εὐλογητὸν τὸ ὄνομά σου τὸ ἅγιον καὶ ἔνδοξον εἰς τοὺς αἰῶνας· εὐλογησάτωσάν σε οἱ οὐρανοὶ καὶ πᾶσαι αἱ κτίσεις σου. … σὺ ἐποίησας Ἀδάμ, καὶ ἔδωκας αὐτῷ βοηθὸν Εὕαν στήριγμα τὴν γυναῖκα αὐτοῦ· ἐκ τούτων ἐγενήθη τὸ ἀνθρώπων, σπέρμα. σὺ εἶπας Οὐ καλὸν εἶναι τὸν ἄνθρωπον μόνον, ποιήσωμεν αὐτῷ βοηθὸν ὅμοιον αὐτῷ. … καὶ νῦν, Κύριε, οὐ διὰ πορνείαν ἐγὼ λαμβάνω τὴν ἀδελφὴν μου ταύτην, ἀλλ᾿ ἐπ᾿ ἀληθείας· ἐπίταξον ἐλεῆσαί με καὶ αὐτῇ συνκαταγηρᾶσαι. … Ἀμήν.",
+"gloss": "Rise, sister, and let us pray, that the Lord may have mercy on us … Blessed are you, God of our fathers … may the heavens and all your creatures bless you. You made Adam, and gave him Eve his wife as helper and support; from these came the seed of men. You said, It is not good for the man to be alone; let us make him a helper like him. And now, Lord, not because of fornication do I take this sister of mine, but in truth; command that I find mercy and grow old together with her … Amen",
+"claim": "Tobias and Sarah pray; Tobias blesses the God of their fathers, recalls that God made Adam and gave him Eve, quoting God's word that it is not good for man to be alone, and declares that he takes Sarah not for lust but in truth, asking to grow old with her; she answers Amen.",
+"speaker": {
+"type": "human",
+"name": "Tobias",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "prayer (blessing and petition)",
+"criterion": "εὐλογητὸς εἶ formula, recital of God's acts with σύ, petition with imperative"
+},
+"setting": "Ecbatana, wedding night",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα ἡμᾶς ἐλεήσῃ ὁ κύριος",
+"gloss": "that the Lord may have mercy on us",
+"class": "purpose",
+"who": "Tobias and Sarah"
+}
+],
+"links": [
+{
+"ref": "Gen.2.18",
+"type": "quotation",
+"note": "לֹא־טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ אֶעֱשֶׂה־לּוֹ עֵזֶר כְּנֶגְדּוֹ = Οὐ καλὸν εἶναι τὸν ἄνθρωπον μόνον, ποιήσωμεν αὐτῷ βοηθὸν",
+"to": [
+"Gen.2.18a"
+]
+},
+{
+"ref": "Tob.6.18",
+"type": "fulfillment",
+"note": "instruction ἐγέρθητε ἀμφότεροι καὶ βοήσατε carried out",
+"to": [
+"Tob.6.16a"
+]
+}
+],
+"divergence": "Wording 'ποιήσωμεν ... ὅμοιον αὐτῷ' differs from LXX Gen 2:18 (ποιήσωμεν αὐτῷ βοηθὸν κατ᾿ αὐτόν; cf. 2:20 ὅμοιος αὐτῷ). Unverified.",
+"flag": {
+"reason": "ἴνα with acute accent (OCR) in 8.4, not in the markers file; 'τὸ ἀνθρώπων, σπέρμα' misplaced comma"
+},
+"keyTerms": [
+{
+"lemma": "βοηθός",
+"gloss": "helper"
+},
+{
+"lemma": "πορνεία",
+"gloss": "fornication"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+},
+{
+"lemma": "κτίσις",
+"gloss": "creature"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.8.4a -> Gen.2.18: Οὐ καλὸν εἶναι τὸν ἄνθρωπον μόνον",
+"link_words_not_in_target: Tob.8.4a -> Gen.2.18: ποιήσωμεν αὐτῷ βοηθὸν"
+]
+},
+{
+"id": "Tob.8.9a",
+"ref": "Tob.8.9",
+"end": "Tob.8.14",
+"heb": "Καὶ ἀναστὰς Ῥαγουὴλ ἐπορεύθη καὶ ὤρυξεν τάφον, … Μὴ καὶ οὗτος ἀποθάνῃ. … Ἀπόστειλον μίαν τῶν παιδισκῶν, καὶ εἰδέτωσαν εἰ ζῇ· εἰ δὲ μή, ἵνα θάψωμεν αὐτὸν καὶ μηδεὶς γνῷ. … ἀπήγγειλεν αὐτοῖς ὅτι ζῇ.",
+"gloss": "and Raguel rose and went and dug a grave, saying, Lest this one too die … Send one of the maids, and let them see whether he lives; and if not, that we may bury him and no one know … she reported to them that he lives",
+"claim": "The narrator states that Raguel dug a grave in fear that Tobias too had died, sent a maid to check so that, if dead, they could bury him unknown, and was told that he lived.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana, the wedding night",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα θάψωμεν αὐτὸν καὶ μηδεὶς γνῷ",
+"gloss": "that we may bury him and no one know",
+"class": "purpose",
+"who": "Raguel"
+}
+],
+"flag": {
+"reason": "ἵνα clause after 'εἰ δὲ μή' is elliptical (possibly hortatory); stray '(¹¹)' and '(¹⁴)'"
+},
+"keyTerms": [
+{
+"lemma": "τάφος",
+"gloss": "grave"
+},
+{
+"lemma": "ὀρύσσω",
+"gloss": "dig"
+}
+]
+},
+{
+"id": "Tob.8.15a",
+"ref": "Tob.8.15",
+"end": "Tob.8.17",
+"heb": "Εὐλογητὸς εἶ σὺ ὁ θεὸς ἐν πάσῃ εὐλογίᾳ· καὶ εὐλογείτωσάν σε οἱ ἅγιοί σου καὶ πᾶσαι αἱ κτίσεις σου, πάντες οἱ ἄγγελοί σου καὶ οἱ ἐκλεκτοί σου εὐλογείτωσάν σε εἰς τοὺς αἰῶνας. … εὐλογητὸς εἶ ὅτι ηὔφρανάς με, καὶ οὐκ ἐγένετό μοι καθὼς ὑπενόουν, (18)ἀλλὰ κατὰ τὸ πολὺ ἔλεός σου ἐποίησας μεθʼ ἡμῶν. … εὐλογητὸς εἶ ὅτι ἠλέησας δύο μονογενεῖς· ποίησον αὐτοῖς, δέσποτα, ἔλεος, συντέλεσον τὴν ζωὴν αὐτῶν ἐν ὑγείᾳ μετὰ εὐφροσύνης καὶ ἐλέους.",
+"gloss": "Blessed are you, O God, with all blessing; and let your holy ones and all your creatures, all your angels and your elect, bless you for ever; blessed are you because you have gladdened me, and it did not happen to me as I suspected, but according to your great mercy you have dealt with us; blessed are you because you had mercy on two only children; show them mercy, Master, complete their life in health with gladness and mercy",
+"claim": "Raguel blesses God, calling on the holy ones, angels and elect to bless him, because God has shown mercy to two only children contrary to his fear, and asks God to complete their life in health and joy.",
+"speaker": {
+"type": "human",
+"name": "Raguel",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer (blessing)",
+"criterion": "repeated εὐλογητὸς εἶ ὅτι formula"
+},
+"setting": "Ecbatana, morning after the wedding",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ηὔφρανάς με",
+"gloss": "because you have gladdened me",
+"class": "causal",
+"who": "Raguel (ground of blessing)"
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐλογητός",
+"gloss": "blessed"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "Master"
+}
+]
+},
+{
+"id": "Tob.8.18a",
+"ref": "Tob.8.18",
+"end": "Tob.8.21",
+"heb": "ἐκελευσεν δὲ τοῖς οἰκέταις χῶσαι τὸν τάφον. … Καὶ ἐποίησεν αὐτοῖς γάμον ἡμερῶν δέκα τεσσάρων. … καὶ τότε λαβόντα τὸ ἥμισυ τῶν ὑπαρχόντων αὐτοῦ πορεύεσθαι μετὰ ὑγείας πρὸς τὸν πατέρα· καὶ τὰ λοιπὰ ὅταν ἀποθάνω καὶ ἡ γυνή μου.",
+"gloss": "and he ordered the servants to fill in the grave; and he made for them a wedding of fourteen days … and then, taking half of his property, to go in health to his father; and the rest when I die and my wife",
+"claim": "The narrator states that Raguel had the grave filled, held a fourteen-day wedding feast, bound Tobias by oath to stay for it, and promised him half his property then and the rest at his and his wife's death.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Ecbatana",
+"keyTerms": [
+{
+"lemma": "γάμος",
+"gloss": "wedding"
+},
+{
+"lemma": "ἐνόρκως",
+"gloss": "under oath"
+},
+{
+"lemma": "ἥμισυς",
+"gloss": "half"
+}
+]
+},
+{
+"id": "Tob.9.1a",
+"ref": "Tob.9.1",
+"end": "Tob.9.6",
+"heb": "λάβε μετὰ σεαυτοῦ παῖδα καὶ δύο καμήλους. καὶ πορεύθητι ἐν Ῥάγοις τῆς Μηδείας παρὰ Γαβαήλ, καὶ κόμισαί μοι τὸ ἀργύριον καὶ αὐτὸν ἄγε μοι εἰς τὸν γάμον. … διότι ὀμώμοχεν Ῥαγουὴλ μὴ ἐξελθεῖν με· … καὶ ἐπορεύθη Ῥαφαήλ, καὶ ηὐλίσθη παρὰ Γαβαήλ, καὶ ἔδωκεν αὐτῷ τὸ χειρόγραφον· ὃς δὲ προήνεγκεν τὰ θυλάκια ἐν ταῖς σφραγῖσιν καὶ ἔδωκεν αὐτῷ. … καὶ εὐλόγησεν Γωβείας τὴν γυναῖκα αὐτοῦ.",
+"gloss": "take with you a servant and two camels, and go to Rages of Media to Gabael, and bring me the silver and bring him to the wedding; for Raguel has sworn that I am not to leave … and Raphael went and lodged with Gabael and gave him the handwritten bond; and he brought out the bags with their seals and gave them to him … and [Gabael] blessed his wife",
+"claim": "Tobias asks Raphael to fetch the silver from Gabael because Raguel's oath keeps him at the feast and his father is counting the days; Raphael goes, presents the bond, receives the sealed bags, and returns with Gabael to the wedding.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Ecbatana and Rages",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ὀμώμοχεν Ῥαγουὴλ",
+"gloss": "because Raguel has sworn",
+"class": "causal",
+"who": "Tobias"
+}
+],
+"links": [
+{
+"ref": "Tob.5.3",
+"type": "back_reference",
+"note": "the χειρόγραφον given by Tobit is presented",
+"to": [
+"Tob.5.1a"
+]
+}
+],
+"ambiguity": "Who blessed whose wife in 9.6 ('Γωβείας' = Tobias? blessed by Gabael?) is unclear",
+"keyTerms": [
+{
+"lemma": "χειρόγραφον",
+"gloss": "handwritten bond"
+},
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+},
+{
+"lemma": "ἀργύριον",
+"gloss": "silver"
+}
+]
+},
+{
+"id": "Tob.10.1a",
+"ref": "Tob.10.1",
+"end": "Tob.10.7",
+"heb": "Μή ποτε κατήσχυνται; (²)ἢ μή ποτε ἀπέθανεν Γαβαήλ, καὶ οὐδεὶς δίδωσιν αὐτῷ τὸ ἀργύριον … Ἀπώλετο τὸ παιδίον, διότι κεχρόνικεν· … Σίγα, μὴ λόγον ἔχε, ὑγιαίνει. … Ἐξαπόστειλόν με, ὅτι ὁ πατήρ μου καὶ ἡ μήτηρ μου οὐκέτι ἐλπίζουσιν ὄψεσθαί με.",
+"gloss": "Perhaps they have been put to shame? Or perhaps Gabael has died and no one gives him the silver … The child has perished, because he has delayed … Be quiet, have no concern, he is well … Send me away, for my father and my mother no longer hope to see me",
+"claim": "The narrator states that Tobit counted the days and feared for his son; Anna lamented him as dead and watched the road daily; Tobit insisted he was well; at the end of the fourteen days Tobias asked Raguel to send him home because his parents had lost hope.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "Anna",
+"of": "Tobit",
+"ref": "Tob.10.7",
+"note": "'do not deceive me' (μὴ πλάνα με)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Nineveh and Ecbatana",
+"links": [
+{
+"ref": "Tob.9.4",
+"type": "fulfillment",
+"note": "Tobias' fear that his father counts the days (ἀριθμεῖ τὰς ἡμέρας) realized: ἐλογίσατο ἑκάστης ἡμέρας",
+"to": [
+"Tob.9.1a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 'οἴας' (10.7) for ὁδοῦ/ᾗ?, 'Γωβείαν', stray '(²)'"
+},
+"keyTerms": [
+{
+"lemma": "θρηνέω",
+"gloss": "lament"
+},
+{
+"lemma": "ἐλπίζω",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Tob.10.8a",
+"ref": "Tob.10.8",
+"end": "Tob.10.12",
+"heb": "ἔδωκεν αὐτῷ Σάρραν τὴν γυναῖκα αὐτοῦ καὶ τὰ ἥμισυ τῶν ὑπαρχόντων, σώματα καὶ κτήνη, ἀργύριον· … Εὐοδώσει ὑμᾶς, τέκνα, ὁ θεὸς τοῦ οὐρανοῦ πρὸ τοῦ μὲ ἀποθανεῖν. … Τίμα τοὺς πενθερούς σου, αὐτοὶ νῦν γονεῖς σού εἰσιν· ἀκούσαιμί σου ἀκοὴν καλήν. … ἀποκαταστήσει σε ὁ κύριος τοῦ οὐρανοῦ, καὶ δῴη μοι ἰδεῖν σου παιδία ἐκ Σάρρας τῆς θυγατρός μου, ἵνα εὐφρανθῶ ἐνώπιον τοῦ κυρίου· καὶ ἰδοὺ παρατίθεμαί σοι τὴν θυγατέρα μου ἐν παρακαταθήκῃ, μὴ λυπήσῃς αὐτήν.",
+"gloss": "he gave him Sarah his wife and half of the property, slaves and cattle, silver … God of heaven will prosper you, children, before I die … Honour your parents-in-law; they are now your parents; may I hear a good report of you … the Lord of heaven will restore you, and grant me to see your children from Sarah my daughter, that I may rejoice before the Lord; and behold I entrust my daughter to you as a deposit; do not grieve her",
+"claim": "The narrator states that Raguel sent Tobias off with Sarah and half his property, blessing them; he told Sarah to honour her parents-in-law, and Edna prayed to see their children and entrusted Sarah to Tobias as a deposit.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Departure from Ecbatana",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εὐφρανθῶ ἐνώπιον τοῦ κυρίου",
+"gloss": "that I may rejoice before the Lord",
+"class": "purpose",
+"who": "Edna"
+}
+],
+"links": [
+{
+"ref": "Tob.8.21",
+"type": "fulfillment",
+"note": "half of the property (τὰ ἥμισυ τῶν ὑπαρχόντων) given as promised",
+"to": [
+"Tob.8.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐοδόω",
+"gloss": "prosper"
+},
+{
+"lemma": "παρακαταθήκη",
+"gloss": "deposit"
+},
+{
+"lemma": "τιμάω",
+"gloss": "honour"
+}
+]
+},
+{
+"id": "Tob.11.1a",
+"ref": "Tob.11.1",
+"end": "Tob.11.8",
+"heb": "εὐλογῶν τὸν θεὸν ὅτι εὐόδωσεν τὴν ὁδὸν αὐτοῦ, … προδράμωμεν ἔμπροσθεν τῆς γυναικός σου καὶ ἑτοιμάσωμεν τὴν οἰκίαν, … λάβε δὲ παρὰ χεῖρα τὴν χολὴν τοῦ ἰχθύος. καὶ ἐπορεύθησαν, καὶ συνῆλθεν ὁ κύων ὄπισθεν αὐτῶν. … Ἐπίσταμαι ἐγὼ ὅτι ἀνοίξει τοὺς ὀφθαλμοὺς ὁ πατήρ σου· … σὺ ἔγχρισον τὴν χολὴν εἰς τοὺς ὀφθαλμοὺς αὐτοῦ, καὶ δηχθεὶς διατρίψει καὶ ἀποβαλεῖται τὰ λευκώματα καὶ ὄψεταί σε.",
+"gloss": "blessing God that he had prospered his way … let us run ahead of your wife and prepare the house; and take in hand the gall of the fish. And they went, and the dog came along behind them … I know that your father will open his eyes; anoint the gall on his eyes, and being stung he will rub and will throw off the white films and will see you",
+"claim": "The narrator states that Tobias went home blessing God for prospering his way; near Nineveh Raphael told him to go ahead with the gall, declaring that his father would see again once it was applied.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Approaching Nineveh; Anna watching the road",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι εὐόδωσεν τὴν ὁδὸν αὐτοῦ",
+"gloss": "because he had prospered his way",
+"class": "causal",
+"who": "Tobias (ground of blessing)"
+}
+],
+"links": [
+{
+"ref": "Tob.6.9",
+"type": "back_reference",
+"note": "gall for white films (χολή ... λευκώματα)",
+"to": [
+"Tob.6.7a"
+]
+}
+],
+"flag": {
+"reason": "entry opens with narrator (11.1, 11.5-6) but main assertion is Raphael's; speaker set to Raphael"
+},
+"keyTerms": [
+{
+"lemma": "χολή",
+"gloss": "gall"
+},
+{
+"lemma": "λεύκωμα",
+"gloss": "white film"
+},
+{
+"lemma": "ἐγχρίω",
+"gloss": "anoint"
+}
+]
+},
+{
+"id": "Tob.11.9a",
+"ref": "Tob.11.9",
+"end": "Tob.11.13",
+"heb": "Εἶδόν σε, παιδίον, ἀπὸ τοῦ νῦν ἀποθανοῦμαι. … προσέπασεν τὴν χολὴν ἐπὶ τοὺς ὀφθαλμοὺς τοῦ πατρὸς αὐτοῦ λέγων Θάρσει, πάτερ. … καὶ ἐλεπίσθη ἀπὸ τῶν κανθῶν τῶν ὀφθαλμῶν αὐτοῦ τὰ λευκώματα.",
+"gloss": "I have seen you, child; from now I shall die … he sprinkled the gall on his father's eyes, saying, Take courage, father … and the white films scaled off from the corners of his eyes",
+"claim": "The narrator states that Anna embraced her son, saying she could now die; Tobias applied the gall to his father's eyes, and the white films peeled away so that Tobit saw his son.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Nineveh, at the door of Tobit's house",
+"links": [
+{
+"ref": "Tob.3.17",
+"type": "fulfillment",
+"note": "τοῦ Τωβεὶτ λεπίσαι τὰ λευκώματα realized: ἐλεπίσθη ... τὰ λευκώματα",
+"to": [
+"Tob.3.16a"
+]
+},
+{
+"ref": "Gen.46.30",
+"type": "callback",
+"note": "'now let me die, since I have seen your face' (אָמוּתָה הַפָּעַם אַחֲרֵי רְאוֹתִי אֶת־פָּנֶיךָ)",
+"to": [
+"Gen.46.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χολή",
+"gloss": "gall"
+},
+{
+"lemma": "λεπίζω",
+"gloss": "scale off"
+},
+{
+"lemma": "λεύκωμα",
+"gloss": "white film"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.11.9a -> Tob.3.17: ἐλεπίσθη"
+]
+},
+{
+"id": "Tob.11.14a",
+"ref": "Tob.11.14",
+"end": "Tob.11.15",
+"heb": "Εὐλογητὸς εἶ ὁ θεός, καὶ εὐλογητὸν τὸ ὄνομά σου εἰς τοὺς αἰῶνας, καὶ εὐλογημένοι πάντες οἱ ἅγιοι ἄγγελοί σου, … ὅτι ἐμαστίγωσας καὶ ἠλέησάς με· ἰδοὺ βλέπω Γωβείαν τὸν υἱόν μου.",
+"gloss": "Blessed are you, O God, and blessed is your name for ever, and blessed are all your holy angels, because you scourged and had mercy on me; behold I see Tobias my son",
+"claim": "Tobit blesses God, his name and his holy angels, because God scourged him and showed him mercy, and he now sees his son.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prayer (blessing)",
+"criterion": "εὐλογητὸς εἶ formula with ὅτι clause"
+},
+"setting": "Nineveh, after the healing",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐμαστίγωσας καὶ ἠλέησάς με",
+"gloss": "because you scourged and had mercy on me",
+"class": "causal",
+"who": "Tobit (ground of blessing; God's acts)"
+}
+],
+"links": [
+{
+"ref": "Tob.13.2",
+"type": "repetition",
+"note": "μαστιγοῖ καὶ ἐλεῷ",
+"to": [
+"Tob.13.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μαστιγόω",
+"gloss": "scourge"
+},
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+}
+]
+},
+{
+"id": "Tob.11.16a",
+"ref": "Tob.11.16",
+"end": "Tob.11.19",
+"heb": "καὶ ἐθαύμαζον οἱ θεωροῦντες αὐτὸν πορευόμενον, ὅτι ἔβλεψεν· … εὐλογητὸς ὁ θεός, ὃς ἤγαγέν σε πρὸς ἡμᾶς, καὶ ὁ πατήρ σου καὶ ἡ μήτηρ σου. … καὶ ἐγένετο χαρὰ πᾶσι τοῖς ἐν Νινευὴ ἀδελφοῖς αὐτοῦ. … καὶ παρεγένετο Ἀχιάχαρος καὶ Νασβᾶς ὁ ἐξάδελφος αὐτοῦ, … καὶ ἤχθη ὁ γάμος Τωβεία μετʼ εὐφροσύνης ἑπτὰ ἡμέρας.",
+"gloss": "and those who saw him going marvelled that he saw … blessed is God, who has brought you to us, and your father and your mother … and there was joy for all his brothers in Nineveh … and Achiacharus and Nasbas his cousin came, and Tobias' wedding was held with gladness seven days",
+"claim": "The narrator states that Tobit went to meet Sarah at the gate of Nineveh, to the wonder of onlookers that he could see; he confessed God's mercy and welcomed her; there was joy among his kin, Achiacharus and Nasbas came, and a seven-day wedding feast was held.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Gate of Nineveh",
+"links": [
+{
+"ref": "Tob.14.10",
+"type": "callback",
+"note": "Achiacharus named again",
+"to": [
+"Tob.14.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θαυμάζω",
+"gloss": "marvel"
+},
+{
+"lemma": "ἐξομολογέομαι",
+"gloss": "confess"
+},
+{
+"lemma": "γάμος",
+"gloss": "wedding"
+}
+]
+},
+{
+"id": "Tob.12.1a",
+"ref": "Tob.12.1",
+"end": "Tob.12.5",
+"heb": "Ὅρα, τέκνον, μισθὸν τῷ ἀνθρώπῳ τῷ συνελθόντι σοι, καὶ προσθεῖναι αὐτῷ δεῖ … Πάτερ, οὐ βλάπτομαι δοὺς αὐτῷ τὸ ἥμισυ ὧν ἐνήνοχα, … ὅτι με ἀγίοχέν σοι ὑγιῆ, καὶ τὴν γυναῖκά μου ἐθεράπευσεν καὶ τὸ ἀργύριόν μου ἤνεγκεν, καὶ σέ ὁμοίως ἐθεράπευσεν. … Δικαιοῦται αὐτῷ. … Λάβε τὸ ἥμισυ πάντων ὧν ἐνηνόχατε.",
+"gloss": "See, child, to the wage for the man who went with you, and one must add to it … Father, I am not harmed giving him half of what I have brought, because he has brought me back to you in health, and healed my wife and brought my silver, and likewise healed you … It is due to him … Take half of all that you have brought",
+"claim": "Tobit and Tobias resolve to pay the companion; Tobias proposes half of everything brought, because he brought him back safe, healed his wife, fetched the silver and healed Tobit; Tobit agrees it is his due, and they offer him half.",
+"speaker": {
+"type": "human",
+"name": "Tobias",
+"mediator": null
+},
+"addressee": "Tobit; the angel",
+"evaluations": [
+{
+"evaluator": "Tobias",
+"of": "the companion",
+"ref": "Tob.12.3",
+"note": "deserving: brought him back, healed Sarah and Tobit"
+},
+{
+"evaluator": "Tobit",
+"of": "the companion",
+"ref": "Tob.12.4",
+"note": "it is due to him (δικαιοῦται)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "εἶπεν introducing quoted speech within narrative chain"
+},
+"setting": "Nineveh, after the wedding feast",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι με ἀγίοχέν σοι ὑγιῆ",
+"gloss": "because he brought me back to you in health",
+"class": "causal",
+"who": "Tobias"
+}
+],
+"links": [
+{
+"ref": "Tob.5.16",
+"type": "back_reference",
+"note": "promise to add to the wage (προσθήσω σοι ἐπὶ τὸν μισθόν)",
+"to": [
+"Tob.5.15a"
+]
+}
+],
+"flag": {
+"reason": "'ἀγίοχέν' (12.3) is OCR for ἀγήοχεν; 'δικαιοῦται αὐτῷ' sense (it is right for him) uncertain"
+},
+"keyTerms": [
+{
+"lemma": "μισθός",
+"gloss": "wage"
+},
+{
+"lemma": "θεραπεύω",
+"gloss": "heal"
+},
+{
+"lemma": "ἥμισυς",
+"gloss": "half"
+}
+]
+},
+{
+"id": "Tob.12.6a",
+"ref": "Tob.12.6",
+"end": "Tob.12.7",
+"heb": "Εὐλογεῖτε τὸν θεὸν καὶ αὐτῷ ἐξομολογεῖσθε, μεγαλωσύνην δίδοτε αὐτῷ, καὶ ἐξομολογεῖσθε αὐτῷ ἐνώπιον πάντων τῶν ζώντων περὶ ὧν ἐποίησεν μεθʼ ὑμῶν. … ἀγαθὸν τὸ εὐλογεῖν τὸν θεὸν καὶ ὑψοῖν τὸ ὄνομα αὐτοῦ, τοὺς λόγους τῶν ἔργων τοῦ θεοῦ ἐντίμως ὑποδεικνύοντες· καὶ μὴ ὀκνεῖτε ἐξομολογεῖσθαι αὐτῷ. … μυστήριον βασιλέως καλὸν κρύψαι, τὰ δὲ ἔργα τοῦ θεοῦ ἀνακαλύπτειν ἐνδόξως. ἀγαθὸν ποιήσατε, καὶ κακὸν οὐχ εὑρήσει ὑμᾶς.",
+"gloss": "Bless God and confess to him, give greatness to him, and confess to him before all the living concerning what he has done with you. It is good to bless God and exalt his name, showing forth with honour the words of the works of God; and do not hesitate to confess to him. It is good to hide a king's secret, but to reveal the works of God gloriously. Do good, and evil will not find you",
+"claim": "The angel, speaking privately to the two, commands them to bless and publicly confess God for what he has done, contrasting a king's secret, which is good to hide, with God's works, which are to be revealed.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "angelic exhortation with proverb",
+"criterion": "plural imperatives followed by gnomic sayings (ἀγαθόν ... καλόν)"
+},
+"setting": "Nineveh, private disclosure",
+"links": [
+{
+"ref": "Tob.12.11",
+"type": "repetition",
+"note": "μυστήριον βασιλέως ... ἀνακαλύπτειν ἐνδόξως repeated",
+"to": [
+"Tob.12.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐξομολογέομαι",
+"gloss": "confess"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "secret"
+},
+{
+"lemma": "ἀνακαλύπτω",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "Tob.12.8a",
+"ref": "Tob.12.8",
+"end": "Tob.12.10",
+"heb": "ἀγαθὸν προσευχὴ μετὰ νηστείας καὶ ἐλεημοσύνης καὶ δικαιοσύνης· ἀγαθὸν τὸ ὀλίγον μετὰ δικαιοσύνης ἢ πολὺ μετὰ ἀδικίας· καλὸν ποιῆσαι ἐλεημοσύνην ἢ θησαυρίσαι χρυσίον. … ἐλεημοσύνη ἐκ θανάτου ῥύεται, καὶ αὕτη ἀποκαθαριεῖ πᾶσαν ἁμαρτίαν· οἱ ποιοῦντες ἐλεημοσύνας καὶ δικαιοσύνας πλησθήσονται ζωῆς· … οἱ δὲ ἁμαρτάνοντες πολέμιοί εἰσιν τῆς ἑαυτῶν ζωῆς.",
+"gloss": "Good is prayer with fasting and alms and righteousness; better is a little with righteousness than much with unrighteousness; better to do alms than to store up gold. Alms delivers from death, and it will purge away every sin; those who do alms and righteous deeds will be filled with life; but those who sin are enemies of their own life",
+"claim": "The angel declares that prayer with fasting, alms and righteousness is good, that a little with righteousness is better than much with injustice and almsgiving better than hoarding gold, that alms delivers from death and purges all sin, and that sinners are enemies of their own life.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"evaluations": [
+{
+"evaluator": "Raphael",
+"of": "those who sin",
+"ref": "Tob.12.10",
+"note": "enemies of their own life"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "wisdom sayings",
+"criterion": "series of ἀγαθόν/καλόν ... ἤ comparative proverbs"
+},
+"setting": "Nineveh, private disclosure",
+"priority": {
+"kind": "ranking",
+"heb": "ἀγαθὸν τὸ ὀλίγον μετὰ δικαιοσύνης ἢ πολὺ μετὰ ἀδικίας· καλὸν ποιῆσαι ἐλεημοσύνην ἢ θησαυρίσαι χρυσίον.",
+"note": "a little with righteousness over much with injustice; almsgiving over storing up gold"
+},
+"links": [
+{
+"ref": "Tob.4.10",
+"type": "repetition",
+"note": "ἐλεημοσύνη ἐκ θανάτου ῥύεται",
+"to": [
+"Tob.4.7a"
+]
+},
+{
+"ref": "Prov.16.8",
+"type": "callback",
+"note": "better a little with righteousness (טוֹב־מְעַט בִּצְדָקָה) than great revenues without justice",
+"to": [
+"Prov.16.8a"
+]
+},
+{
+"ref": "Ps.37.16",
+"type": "callback",
+"note": "better the little of the righteous than the wealth of many wicked",
+"to": [
+"Ps.37.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "νηστεία",
+"gloss": "fasting"
+},
+{
+"lemma": "ἀποκαθαρίζω",
+"gloss": "purge"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Tob.12.11a",
+"ref": "Tob.12.11",
+"end": "Tob.12.14",
+"heb": "οὐ μὴ κρύψω ἀφʼ ὑμῶν πᾶν ῥῆμα· εἴρηκα δὴ μυστήριον βασιλέως κρύψαι καλόν, τὰ δὲ ἔργα τοῦ θεοῦ ἀνακαλύπτειν ἐνδόξως. … καὶ νῦν ὅτε προσηύξω σὺ καὶ ἡ νύμφη σου Σάρρα, ἐγὼ προσήγαγον τὸ μνημόσυνον τῆς προσευχῆς ὑμῶν ἐνώπιον τοῦ ἁγίου· καὶ ὅτε ἔθαπτες τοὺς νεκρούς, ὡσαύτως συμπαρήμην σοι· … καὶ ὅτε οὐκ ὤκνησας ἀναστῆναι καὶ καταλιπεῖν τὸ ἄριστόν σου ὅπως ἀπελθὼν περιστείλῃς τὸν νεκρόν, οὐκ ἔλαθές με ἀγαθοποιῶν, ἀλλὰ σὺν σοὶ ἤμην. … καὶ νῦν ἀπέστειλέν με ὁ θεὸς ἰάσασθαί σε καὶ τὴν νύμφην σου Σάρραν.",
+"gloss": "I will not hide from you any word … when you prayed, you and your daughter-in-law Sarah, I brought the memorial of your prayer before the Holy One; and when you buried the dead, likewise I was with you; and when you did not hesitate to rise and leave your meal that you might go and lay out the dead, your good deed did not escape me, but I was with you; and now God sent me to heal you and your daughter-in-law Sarah",
+"claim": "The angel declares that he will hide nothing: he brought the memorial of Tobit's and Sarah's prayers before the Holy One, was present when Tobit buried the dead, and has now been sent by God to heal Tobit and Sarah.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "angelic self-disclosure",
+"criterion": "first-person speech with ὅτε clauses recalling past events"
+},
+"setting": "Nineveh, private disclosure",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἀπελθὼν περιστείλῃς τὸν νεκρόν",
+"gloss": "that you might go and lay out the dead",
+"class": "purpose",
+"who": "Tobit"
+}
+],
+"links": [
+{
+"ref": "Tob.12.7",
+"type": "repetition",
+"note": "μυστήριον βασιλέως ... ἀνακαλύπτειν ἐνδόξως",
+"to": [
+"Tob.12.6a"
+]
+},
+{
+"ref": "Tob.3.16",
+"type": "back_reference",
+"note": "the prayers heard; ἀπεστάλη ἰάσασθαι",
+"to": [
+"Tob.3.16a"
+]
+},
+{
+"ref": "Tob.2.4",
+"type": "back_reference",
+"note": "Tobit leaving his meal to take up the dead",
+"to": [
+"Tob.2.3a"
+]
+}
+],
+"ambiguity": "'σὺ καὶ ἡ νύμφη σου Σάρρα' addresses Tobit with Sarah as daughter-in-law; the prayers were separate (3.1-15)",
+"keyTerms": [
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Tob.12.15a",
+"ref": "Tob.12.15",
+"end": "Tob.12.15",
+"heb": "ἐγὼ εἰμι Ῥαφαήλ, εἰς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων καὶ εἰσπορεύονται ἐνώπιον τῆς δόξης τοῦ ἁγίου.",
+"gloss": "I am Raphael, one of the seven holy angels who bring up the prayers of the saints and go in before the glory of the Holy One",
+"claim": "The angel identifies himself: 'I am Raphael, one of the seven holy angels' who present the prayers of the saints and enter before the glory of the Holy One.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "self-identification (ἐγώ εἰμι)",
+"criterion": "first-person ἐγώ εἰμι + name and apposition"
+},
+"setting": "Nineveh, private disclosure",
+"links": [
+{
+"ref": "Tob.5.13",
+"type": "callback",
+"note": "contrast with the earlier 'Ἐγὼ Ἀζαρίας'",
+"to": [
+"Tob.5.13a"
+]
+}
+],
+"flag": {
+"reason": "ἐγὼ εἰμι printed with grave on εἰμι; not detected by the self_id marker list, recorded here as mandatory self-identification"
+},
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "προσαναφέρω",
+"gloss": "bring up"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Tob.12.16a",
+"ref": "Tob.12.16",
+"end": "Tob.12.19",
+"heb": "Καὶ ἐταράχθησαν οἱ δύο καὶ ἔπεσον ἐπὶ πρόσωπον, ὅτι ἐφοβήθησαν. … Μὴ φοβεῖσθε, εἰρήνη ὑμῖν ἔσται· τὸν δὲ θεὸν εὐλογεῖτε εἰς τὸν αἰῶνα, … ὅτι οὐ τῇ ἐμαυτοῦ χάριτι ἀλλὰ τῆ θελήσει τοῦ θεοῦ ὑμῶν· ὅθεν εὐλογεῖτε αὐτὸν εἰς τὸν αἰῶνα. … πάσας τὰς ἡμέρας ὠπτανόμην ὑμῖν, καὶ οὐκ ἔφαγον οὐδὲ ἔπιον, ἀλλὰ ὅρασιν ὑμεῖς ἐθεωρεῖτε.",
+"gloss": "and the two were troubled and fell on their faces, because they were afraid … Do not fear, peace will be to you; but bless God for ever, because not by my own favour but by the will of your God [I came]; therefore bless him for ever. All the days I appeared to you, and I did not eat or drink, but you were seeing a vision",
+"claim": "The angel tells the terrified pair not to fear, to bless God because he came by God's will and not his own favour, and states that he did not eat or drink but they saw a vision.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "angelic speech",
+"criterion": "imperatives with ὅτι/ὅθεν grounds and first-person statement"
+},
+"setting": "Nineveh",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐ τῇ ἐμαυτοῦ χάριτι",
+"gloss": "because not by my own favour",
+"class": "causal",
+"who": "the angel (ground of the command to bless God)"
+}
+],
+"links": [
+{
+"ref": "Tob.6.6",
+"type": "callback",
+"note": "they had eaten the fish together (ἔφαγον); the angel says he did not eat",
+"to": [
+"Tob.6.2a"
+]
+},
+{
+"ref": "Judg.13.16",
+"type": "callback",
+"note": "the messenger who will not eat the food offered",
+"to": [
+"Judg.13.15a"
+]
+}
+],
+"flag": {
+"reason": "12.18 lacks a main verb ('by the will of your God' [I came]); ellipsis supplied in gloss"
+},
+"keyTerms": [
+{
+"lemma": "θέλησις",
+"gloss": "will"
+},
+{
+"lemma": "ὅρασις",
+"gloss": "vision"
+},
+{
+"lemma": "ὀπτάνομαι",
+"gloss": "appear"
+}
+]
+},
+{
+"id": "Tob.12.20a",
+"ref": "Tob.12.20",
+"end": "Tob.12.22",
+"heb": "καὶ νῦν ἐξομολογεῖσθε τῷ θεῷ, διότι ἀναβαίνω πρὸς τὸν ἀποστείλανταά με, καὶ γράψατε πάντα τὰ συντελεσθέντα εἰς βιβλίον. … καὶ ἀνέστησαν, καὶ οὐκ εἶδον αὐτόν. … καὶ ἐξομολογοῦντο τὰ ἔργα τὰ μεγάλα καὶ θαυμαστὰ αὐτοῦ, ὡς ὤφθη αὐτοῖς ἄγγελος Κυρίου.",
+"gloss": "and now confess to God, for I am going up to him who sent me, and write all the things that have been accomplished in a book. And they rose, and did not see him. And they confessed his great and wonderful works, how an angel of the Lord had appeared to them",
+"claim": "The angel commands them to confess God and to write all that has happened in a book, since he is ascending to the one who sent him; they no longer see him and confess God's works and the appearance of an angel of the Lord.",
+"speaker": {
+"type": "other_being",
+"name": "Raphael",
+"mediator": null
+},
+"addressee": "Tobit and Tobias",
+"subject": [
+"the_text",
+"reality"
+],
+"form": {
+"label": "angelic commission and departure",
+"criterion": "imperatives γράψατε followed by narrative of disappearance"
+},
+"setting": "Nineveh",
+"purposes": [
+{
+"marker": "other",
+"heb": "διότι ἀναβαίνω πρὸς τὸν ἀποστείλανταά με,",
+"gloss": "for I am going up to the one who sent me",
+"class": "causal",
+"who": "the angel"
+}
+],
+"links": [
+{
+"ref": "Tob.13.1",
+"type": "fulfillment",
+"note": "Tobit writes (ἔγραψεν) a prayer",
+"to": [
+"Tob.13.1a"
+]
+},
+{
+"ref": "Tob.1.1",
+"type": "callback",
+"note": "Βίβλος λόγων Τωβείτ: the book as the written record",
+"to": [
+"Tob.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+},
+{
+"lemma": "ἀναβαίνω",
+"gloss": "go up"
+},
+{
+"lemma": "ἄγγελος Κυρίου",
+"gloss": "angel of the Lord"
+}
+]
+},
+{
+"id": "Tob.13.1a",
+"ref": "Tob.13.1",
+"end": "Tob.13.2",
+"heb": "Καὶ Τωβεὶτ ἔγραψεν προσευχὴν εἰς ἀγαλλίασιν καὶ εἶπεν Εὐλογητὸς ὁ θεὸς ὁ ζῶν εἰς τοὺς αἰῶνας καὶ ἡ βασιλεία αὐτοῦ, … ὅτι αὐτὸς μαστιγοῖ καὶ ἐλεῷ, κατάγει εἰς ᾃδην καὶ ἀνάγει, καὶ οὐκ ἔστιν ὃς ἐκφεύξεται τὴν χεῖρα αὐτοῦ.",
+"gloss": "And Tobit wrote a prayer for rejoicing and said, Blessed is God who lives for ever, and his kingdom; for he scourges and has mercy, he leads down to Hades and leads up, and there is none who will escape his hand",
+"claim": "The narrator states that Tobit wrote a prayer of rejoicing; in it Tobit blesses the ever-living God and his kingdom, because he scourges and shows mercy, brings down to Hades and brings up, and none escapes his hand.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "God; Israel",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "εὐλογητός formula with ὅτι clauses in parallel cola"
+},
+"setting": "Nineveh, after the angel's ascent",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι αὐτὸς μαστιγοῖ καὶ ἐλεῷ",
+"gloss": "for he scourges and has mercy",
+"class": "causal",
+"who": "Tobit (ground of praise; God's acts)"
+}
+],
+"links": [
+{
+"ref": "1Sam.2.6",
+"type": "callback",
+"note": "brings down to Sheol and brings up (מוֹרִיד שְׁאוֹל וַיָּעַל / κατάγει εἰς ᾅδην καὶ ἀνάγει)",
+"to": [
+"1Sam.2.6a"
+]
+},
+{
+"ref": "Deut.32.39",
+"type": "callback",
+"note": "none delivers from my hand (וְאֵין מִיָּדִי מַצִּיל)",
+"to": [
+"Deut.32.39a"
+]
+},
+{
+"ref": "Tob.11.15",
+"type": "repetition",
+"note": "ἐμαστίγωσας καὶ ἠλέησας",
+"to": [
+"Tob.11.14a"
+]
+},
+{
+"ref": "Tob.12.20",
+"type": "fulfillment",
+"note": "the command to write",
+"to": [
+"Tob.12.20a"
+]
+}
+],
+"divergence": "Swete's B/A text of Tob 13 is shorter than Sinaiticus (B lacks much of 13:6b-10a and 13:14-18 in some witnesses). Unverified.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "μαστιγόω",
+"gloss": "scourge"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.13.1a -> 1Sam.2.6: κατάγει εἰς ᾅδην καὶ ἀνάγει"
+]
+},
+{
+"id": "Tob.13.3a",
+"ref": "Tob.13.3",
+"end": "Tob.13.5",
+"heb": "ἐξομολογεῖσθε αὐτῷ, οἱ υἱοὶ Ἰσραήλ, ἐνώπιον τῶν ἐθνῶν, (4)ὅτι αὐτὸς διέσπειρεν ἡμᾶς ἐν αὐτοῖς. … ἐκεῖ ὑποδείξατε τὴν μεγαλωσύνην αὐτοῦ, ὑψοῦτε αὐτὸν ἐνώπιον παντὸς ζῶντος· καθότι αὐτὸς κύριος ἡμῶν, καὶ θεὸς αὐτὸς πατὴρ ἡμῶν εἰς πάντας τοὺς αἰῶνας. … καὶ μαστιγώσει ἡμᾶς ἐν ταῖς ἀδικίαις ἡμῶν, καὶ πάλιν ἐλεήσει καὶ συνάξει ἡμᾶς ἐκ πάντων τῶν ἐθνῶν, οὗ ἐὰν σκορπισθῆτε ἐν αὐτοῖς.",
+"gloss": "Confess to him, sons of Israel, before the nations, for he has scattered us among them; there show his greatness, exalt him before every living one, for he is our Lord, and God himself is our Father for all ages; and he will scourge us for our iniquities, and will again have mercy and gather us from all the nations wherever you are scattered among them",
+"claim": "Tobit calls Israel to confess God among the nations, stating that God himself scattered them there, that he is their Lord and Father for ever, and that he will scourge them for their iniquities and again have mercy and gather them from all nations.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "plural imperatives to Israel with ὅτι/καθότι grounds"
+},
+"setting": "Exile among the nations",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι αὐτὸς διέσπειρεν ἡμᾶς ἐν αὐτοῖς",
+"gloss": "for he scattered us among them",
+"class": "causal",
+"who": "Tobit (God as agent of the scattering)"
+},
+{
+"marker": "other",
+"heb": "μαστιγώσει ἡμᾶς ἐν ταῖς ἀδικίαις ἡμῶν",
+"gloss": "he will scourge us for our iniquities",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Deut.30.3",
+"type": "callback",
+"note": "God will have mercy and gather (וְרִחֲמֶךָ וְשָׁב וְקִבֶּצְךָ) from all the peoples where he scattered you",
+"to": [
+"Deut.30.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "διασπείρω",
+"gloss": "scatter"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+},
+{
+"lemma": "συνάγω",
+"gloss": "gather"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "iniquity"
+}
+]
+},
+{
+"id": "Tob.13.6a",
+"ref": "Tob.13.6",
+"end": "Tob.13.6",
+"heb": "ἐὰν ἐπιστρέψητε πρὸς αὐτὸν ἐν ὅλη καρδίᾳ ὑμῶν καὶ ἐν ὅλῃ τῆ ψυχῇ ποιῆσαι ἐνώπιον αὐτοῦ ἀλήθειαν, τότε ἐπιστρέψει πρὸς ὑμᾶς καὶ οὐ μὴ κρύψῃ τὸ πρόσωπον αὐτοῦ ἀφʼ ὑμῶν. … ἐγὼ ἐν τῇ γῇ τῆς αἰχμαλωσίας μου ἐξομολογοῦμαι αὐτῷ, καὶ δεικνύω τὴν ἰσχὺν καὶ τὴν μεγαλωσύνην αὐτοῦ ἔθνη ἁμαρτωλῶν. … ἐπιστρέψατε, ἁμαρτωλοί, καὶ ποιήσατε δικαιοσύνην ἐνώπιον αὐτοῦ· τίς γινώσκει εἰ θελήσει ὑμᾶς καὶ ποιήσει ἐλεημοσύνην ὑμῖν;",
+"gloss": "if you return to him with your whole heart and your whole soul to do truth before him, then he will return to you and will not hide his face from you … I in the land of my captivity confess to him, and show his strength and greatness to a nation of sinners. Return, sinners, and do righteousness before him; who knows whether he will want you and show you mercy?",
+"claim": "Tobit declares that if Israel returns to God wholeheartedly he will return to them and not hide his face; he states that he confesses God in the land of captivity before a sinful nation and calls sinners to return, saying 'who knows' whether God will show them mercy.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Israel; sinners",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "the nation of his captivity",
+"ref": "Tob.13.6",
+"note": "a nation of sinners"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "conditional promise and imperatives (ἐπιστρέψατε) in parallel cola"
+},
+"setting": "Land of captivity",
+"links": [
+{
+"ref": "Deut.30.2",
+"type": "callback",
+"note": "return with all your heart and all your soul (בְּכָל־לְבָבְךָ וּבְכָל־נַפְשֶׁךָ)",
+"to": [
+"Deut.30.1a"
+]
+},
+{
+"ref": "Joel.2.14",
+"type": "callback",
+"note": "'who knows' whether he will turn (מִי יוֹדֵעַ / τίς οἶδεν)",
+"to": [
+"Joel.2.12a"
+]
+}
+],
+"flag": {
+"reason": "the file places 13.6-13.8 of other editions inside Tob.13.6 (internal '(6)', '(7)', '(8)'); 'ἔθνη ἁμαρτωλῶν' read as dative/singular sense uncertain"
+},
+"keyTerms": [
+{
+"lemma": "ἐπιστρέφω",
+"gloss": "return"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "πρόσωπον",
+"gloss": "face"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.13.6a -> Joel.2.14: τίς οἶδεν"
+]
+},
+{
+"id": "Tob.13.7a",
+"ref": "Tob.13.7",
+"end": "Tob.13.10",
+"heb": "τὸν θεόν μου ὑψῶ, καὶ ἡ ψυχῇ μου τῷ βασιλεῖ τοῦ οὐρανοῦ, καὶ ἀγαλλιάσεται τὴν μεγαλωσύνην αὐτοῦ. … λεγέτωσαν πάντες καὶ ἐξομολογείσθωσαν αὐτῷ ἐν Ἰεροσολύμοις. … Ἰεροσόλυμα πόλις ἁγίου· μαστιγώσει ἐπὶ τὰ ἔργα τῶν υἱῶν σου, καὶ πάλιν ἐλεήσει τοὺς υἱοὺς τῶν δικαίων. … ἐξομολογοῦ τῷ κυρίῳ ἀγαθῶς, καὶ εὐλόγει τὸν βασιλέα τῶν αἰώνων, ἵνα πάλιν ἡ σκηνὴ αὐτοῦ οἰκοδομηθῇ σοι μετὰ χαρᾶς καὶ εὐφράναι ἐν σοὶ τοὺς αἰχμαλώτους καὶ ἀγαπήσαι ἐν σοὶ τοὺς ταλαιπώρους εἰς πάσας τὰς γενεὰς τοῦ αἰῶνος.",
+"gloss": "I exalt my God, and my soul the King of heaven, and it will rejoice in his greatness. Let all speak and confess him in Jerusalem. Jerusalem, city of the Holy One: he will scourge [you] for the works of your sons, and again have mercy on the sons of the righteous. Confess to the Lord well, and bless the King of the ages, that his tent may again be built in you with joy, and may he gladden in you the captives and love in you the wretched for all generations of the age",
+"claim": "Tobit exalts the King of heaven and addresses Jerusalem as the city of the Holy One, which God will scourge for its sons' works and again show mercy to the righteous; he calls her to confess and bless the King of the ages so that his tent may be rebuilt in her.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Jerusalem",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion address)",
+"criterion": "second-person address to Jerusalem with imperatives and future predictions"
+},
+"setting": "Exile; addressed to Jerusalem",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πάλιν ἡ σκηνὴ αὐτοῦ οἰκοδομηθῇ σοι μετὰ χαρᾶς",
+"gloss": "that his tent may again be built in you with joy",
+"class": "purpose",
+"who": "Tobit / Jerusalem (purpose of confessing and blessing)"
+}
+],
+"flag": {
+"reason": "'ἡ ψυχῇ μου' (13.7) has mismatched case (OCR?); stray numerals '7','8','9','10'"
+},
+"keyTerms": [
+{
+"lemma": "Ἰεροσόλυμα",
+"gloss": "Jerusalem"
+},
+{
+"lemma": "σκηνή",
+"gloss": "tent"
+},
+{
+"lemma": "βασιλεὺς τῶν αἰώνων",
+"gloss": "King of the ages"
+}
+]
+},
+{
+"id": "Tob.13.11a",
+"ref": "Tob.13.11",
+"end": "Tob.13.14",
+"heb": "ἔθνη πολλὰ μακρόθεν ἥξει πρὸς τὸ ὄνομα Κυρίου τοῦ θεοῦ, δῶρα ἐν χερσὶν ἔχοντες καὶ δῶρα τῷ βασιλεῖ τοῦ οὐρανοῦ· γενεαὶ γενεῶν δώσουσίν σοι ἀγαλλίαμα. … ἐπικατάρατοι πάντες οἱ μισοῦντές σε, εὐλογημένοι ἔσονται πάντες οἵ ἀγαπῶντές σε εἰς τὸν αἰῶνα. … χάρηθι καὶ ἀγαλλίασαι ἐπὶ τοῖς υἱοῖς τῶν δικαίων, ὅτι συναχθήσονται καὶ εὐλογήσουσιν τὸν κύριον τῶν δικαίων. … ὢ μακάριοι οἱ ἀγαπῶντές σε· χαρήσονται ἐπὶ τῇ εἰρήνῃ σου. μακάριοι ὅσοι ἐλυπήθησαν ἐπὶ ταῖς μάστιξίν σου, ὅτι ἐπὶ σοὶ χαρήσονται θεασάμενοι πᾶσαν τὴν δόξαν σου· καὶ εὐφρανθήσεται εἰς τὸν αἰῶνα ἡ ψυχὴ μου.",
+"gloss": "many nations will come from afar to the name of the Lord God, having gifts in hands and gifts for the King of heaven; generations of generations will give you exultation. Cursed are all who hate you; blessed will be all who love you for ever. Rejoice and exult over the sons of the righteous, for they will be gathered and will bless the Lord of the righteous. O blessed are those who love you; they will rejoice over your peace. Blessed are all who grieved over your scourges, for they will rejoice over you, seeing all your glory; and my soul will be glad for ever",
+"claim": "Tobit foretells that many nations will come from afar with gifts to the name of the Lord, pronounces curses on those who hate Jerusalem and blessings on those who love her, and states that the righteous will be gathered and those who grieved over her scourges will rejoice to see her glory.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Jerusalem",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion address)",
+"criterion": "beatitudes and curses (ἐπικατάρατοι/μακάριοι) with future predictions"
+},
+"setting": "Exile; addressed to Jerusalem",
+"links": [
+{
+"ref": "Isa.60.3",
+"type": "callback",
+"note": "nations coming (וְהָלְכוּ גוֹיִם) with wealth to Zion",
+"to": [
+"Isa.60.1a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "callback",
+"note": "blessing on those who bless and curse on those who curse",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+},
+{
+"lemma": "ἐπικατάρατος",
+"gloss": "cursed"
+},
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+}
+]
+},
+{
+"id": "Tob.13.15a",
+"ref": "Tob.13.15",
+"end": "Tob.13.18",
+"heb": "εὐλόγει τὸν θεὸν τὸν βασιλέα τὸν μέγαν, … ἔτι οἰκοδομηθήσεται Ἰερουσαλὴμ σαπφείρῳ καὶ σμαράγδῳ, καὶ λίθῳ ἐντίμῳ τὰ τείχη σου, καὶ οἱ πύργοι καὶ οἱ προμαχῶνες χρυσίῳ καθαρῷ, … καὶ αἱ πλατεῖαι Ἰερουσαλὴμ βηρύλλῳ καὶ ἄνθρακι καὶ λίθῳ ἐκ Σουφεὶρ ψηφολογηθήσονται. … καὶ ἐροῦσιν πᾶσαι αἱ ῥῦμαι αὐτῆς ἁλληλουιὰ καὶ αἴνεσιν, λέγοντες (23)Εὐλογητὸς ὁ θεὸς ὃς ὕψωσεν πάντας τοὺς αἰῶνας.",
+"gloss": "bless God the great King; Jerusalem will yet be built with sapphire and emerald, and your walls with precious stone, and the towers and the battlements with pure gold; and the streets of Jerusalem will be paved with beryl and carbuncle and stone from Ophir; and all her lanes will say Hallelujah and praise, saying, Blessed is God who has exalted all the ages",
+"claim": "Tobit foretells that Jerusalem will be rebuilt with sapphire, emerald, precious stones and pure gold, its streets paved with beryl and stones from Ophir, and that her lanes will cry Hallelujah and bless God.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Jerusalem",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion address)",
+"criterion": "future passives describing the city, closing doxology"
+},
+"setting": "Exile; addressed to Jerusalem",
+"links": [
+{
+"ref": "Isa.54.11",
+"type": "callback",
+"note": "Jerusalem founded with sapphires (בַּסַּפִּירִים / σάπφειρον) and precious stones",
+"to": [
+"Isa.54.11a"
+]
+},
+{
+"ref": "Isa.54.12",
+"type": "callback",
+"note": "gates and walls of precious stones (אַבְנֵי־חֵפֶץ)",
+"to": [
+"Isa.54.11a"
+]
+}
+],
+"metaCandidate": "Ophir (Σουφείρ) as source of gold/stones",
+"flag": {
+"reason": "verse numerals and '(23)' in 13.18 are OCR; 'ὃς ὕψωσεν πάντας τοὺς αἰῶνας' sense (exalted for all ages?) uncertain"
+},
+"keyTerms": [
+{
+"lemma": "οἰκοδομέω",
+"gloss": "build"
+},
+{
+"lemma": "σάπφειρος",
+"gloss": "sapphire"
+},
+{
+"lemma": "ἁλληλουιά",
+"gloss": "hallelujah"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Tob.13.15a -> Isa.54.11: σάπφειρον"
+]
+},
+{
+"id": "Tob.14.1a",
+"ref": "Tob.14.1",
+"end": "Tob.14.2",
+"heb": "Καὶ ἐπαύσατο ἐξομολογούμενος … καὶ ἦν ἐτῶν πεντήκοντα ὀκτὼ ὅτε ἀπώλεσεν τὰς ὄψεις, καὶ μετὰ ἔτη ὀκτὼ ἀνέβλεψεν· καὶ ἐποίει ἐλεημοσύνας, (4)καὶ προσέθετο φοβεῖσθαι Κύριον τὸν θεὸν καὶ ἐξωμολογεῖτο αὐτῷ.",
+"gloss": "And Tobit ceased confessing. And he was fifty-eight years old when he lost his sight, and after eight years he saw again; and he did alms, and continued to fear the Lord God and confessed him",
+"claim": "The narrator states that Tobit ended his confession; he lost his sight at fifty-eight, recovered it after eight years, and continued giving alms and fearing and confessing God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Nineveh",
+"divergence": "Ages differ between recensions (Sinaiticus: 62 at blindness). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀναβλέπω",
+"gloss": "see again"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+}
+]
+},
+{
+"id": "Tob.14.3a",
+"ref": "Tob.14.3",
+"end": "Tob.14.4",
+"heb": "Τέκνον, λάβε τοὺς υἱούς σου· ἰδοὺ γεγήρακα, καὶ πρὸς τὸ ἀποτρέχειν ἐκ τοῦ ζῆν εἰμί. … ἄπελθε εἰς τὴν Μηδείαν, τέκνον, ὅτι πέπεισμαι ὅσα ἐλάλησεν Ἰωνᾶς ὁ προφήτης περὶ Νινευὴ ὅτι καταστραφήσεται, ἐν δὲ τῇ Μηδείᾳ ἔσται εἰρήνη μᾶλλον ἕως καιροῦ· καὶ ὅτι οἱ ἀδελφοὶ ἡμῶν ἐν τῇ γῇ σκορπισθήσονται ἀπὸ τῆς ἀγαθῆς γῆς, καὶ Ἰεροσόλυμα ἔσται ἔρημος καὶ ὁ οἶκος τοῦ θεοῦ ἐν αὐτῇ κατακαήσεται, καὶ ἔρημος ἔσται μέχρι χρόνου.",
+"gloss": "Child, take your sons; behold I have grown old, and I am about to depart from life. Go away into Media, child, for I am persuaded of all that Jonah the prophet spoke about Nineveh, that it will be overthrown; but in Media there will be peace rather, for a time; and that our brothers in the land will be scattered from the good land, and Jerusalem will be desolate and the house of God in it will be burned, and it will be desolate for a time",
+"claim": "The aged Tobit tells Tobias to go to Media, because he trusts Jonah's prophecy that Nineveh will be overthrown, and foretells that Israel will be scattered from the land, Jerusalem made desolate and God's house burned for a time.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias and his sons",
+"subject": [
+"the_text",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "testament with prediction",
+"criterion": "deathbed address with ὅτι-clauses of future events and appeal to a prophet"
+},
+"setting": "Nineveh, Tobit's old age",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι πέπεισμαι ὅσα ἐλάλησεν Ἰωνᾶς ὁ προφήτης περὶ Νινευὴ ὅτι καταστραφήσεται,",
+"gloss": "for I am persuaded of what Jonah the prophet said about Nineveh, that it will be overthrown",
+"class": "causal",
+"who": "Tobit"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔσται εἰρήνη μᾶλλον",
+"note": "comparative: Media will have peace rather than Nineveh"
+},
+"links": [
+{
+"ref": "Jonah.3.4",
+"type": "back_reference",
+"note": "Jonah's word: Nineveh will be overthrown (וְנִינְוֵה נֶהְפָּכֶת / LXX Νινευη καταστραφήσεται)",
+"to": [
+"Jonah.3.1a"
+]
+},
+{
+"ref": "Tob.14.15",
+"type": "fulfillment",
+"note": "Tobias hears of the destruction of Nineveh",
+"to": [
+"Tob.14.12a"
+]
+},
+{
+"ref": "2Kgs.25.9",
+"type": "callback",
+"note": "house of God burned (וַיִּשְׂרֹף אֶת־בֵּית־יְהוָה)",
+"to": [
+"2Kgs.25.8a"
+]
+}
+],
+"divergence": "Sinaiticus attributes the prophecy to Nahum rather than Jonah. Unverified.",
+"metaCandidate": "Fall of Nineveh 612 BCE (Babylonian Chronicle); destruction of Jerusalem's temple 587/586 BCE",
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "καταστρέφω",
+"gloss": "overthrow"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "desolate"
+},
+{
+"lemma": "οἶκος τοῦ θεοῦ",
+"gloss": "house of God"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Tob.14.3a -> Jonah.3.4: Νινευη καταστραφήσεται"
+]
+},
+{
+"id": "Tob.14.5a",
+"ref": "Tob.14.5",
+"end": "Tob.14.7",
+"heb": "καὶ πάλιν ἐλεήσει αὐτοὺς ὁ θεὸς καὶ ἐπιστρέψει αὐτοὺς εἰς τὴν γῆν, καὶ οἰκοδομήσουσιν τὸν οἶκον, οὐχ οἷος ὁ πρότερος, ἕως πληρωθῶσιν καιροὶ τοῦ αἰῶνος. καὶ μετὰ ταῦτα ἐπιστρέψουσιν ἐκ τῶν αἰχμαλωσιῶν καὶ οἰκοδομήσουσιν Ἰερουσαλὴμ ἐντίμως, καὶ ὁ οἶκος τοῦ θεοῦ ἐν αὐτῇ οἰκοδομηθήσεται ἐνδόξως, καθὼς ἐλάλησαν περὶ αὐτῆς οἱ προφῆται. … καὶ πάντα τὰ ἔθνη ἐπιστρέψουσιν ἀληθινῶς φοβεῖσθαι Κύριον τὸν θεόν· κατορύξουσιν τὰ εἴδωλα αὐτῶν· … καὶ ὑψώσει Κύριος τὸν λαὸν αὐτοῦ· καὶ χαρήσονται πάντες οἱ ἀγαπῶντες Κύριον τὸν θεὸν ἐν ἀληθείᾳ καὶ δικαιοσύνῃ, ποιοῦντες ἔλεος τοῖς ἀδελφοῖς ἡμῶν.",
+"gloss": "and again God will have mercy on them and bring them back to the land, and they will build the house, not like the former one, until the times of the age are fulfilled; and after these things they will return from the captivities and build Jerusalem with honour, and the house of God in it will be built gloriously, as the prophets spoke concerning it. And all the nations will turn truly to fear the Lord God; they will bury their idols … and the Lord will exalt his people; and all who love the Lord God in truth and righteousness will rejoice, doing mercy to our brothers",
+"claim": "Tobit foretells that God will again have mercy and bring Israel back; they will build a house not like the former until the times of the age are fulfilled, then rebuild Jerusalem and God's house gloriously 'as the prophets spoke'; all nations will turn to fear God and bury their idols.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias and his sons",
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "testament with prediction",
+"criterion": "future-tense sequence (καὶ μετὰ ταῦτα) closing with appeal to prophets"
+},
+"setting": "Nineveh, Tobit's old age",
+"priority": {
+"kind": "ranking",
+"heb": "οὐχ οἷος ὁ πρότερος",
+"note": "comparison: the rebuilt house is not like the former"
+},
+"links": [
+{
+"ref": "Hag.2.3",
+"type": "callback",
+"note": "the second house compared with the former (הַבַּיִת הַזֶּה בִּכְבוֹדוֹ הָרִאשׁוֹן)",
+"to": [
+"Hag.2.1a"
+]
+}
+],
+"ambiguity": "'καθὼς ἐλάλησαν περὶ αὐτῆς οἱ προφῆται' names no specific prophet or passage",
+"keyTerms": [
+{
+"lemma": "οἰκοδομέω",
+"gloss": "build"
+},
+{
+"lemma": "καιρός",
+"gloss": "time"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Tob.14.8a",
+"ref": "Tob.14.8",
+"end": "Tob.14.9",
+"heb": "καὶ νῦν, τέκνον, ἄπελθε ἀπὸ Νινευή, ὅτι πάντως ἔσται ἃ ἐλάλησεν ὁ προφήτης Ἰωνᾶς. … σὺ δὲ τήρησον τὸν νόμον καὶ τὰ προστάγματα, καὶ γενοῦ φιλελεήμων καὶ δίκαιος, ἵνα σοι καλῶς ἦν.",
+"gloss": "and now, child, depart from Nineveh, for what the prophet Jonah spoke will certainly be. But you, keep the law and the ordinances, and become merciful and righteous, that it may be well with you",
+"claim": "Tobit commands Tobias to leave Nineveh because Jonah's word will surely come to pass, and to keep the law and ordinances and be merciful and righteous so that it may go well with him.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "testament instruction",
+"criterion": "imperatives to son with ὅτι ground and ἵνα clause"
+},
+"setting": "Nineveh",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα σοι καλῶς ἦν",
+"gloss": "that it may be well with you",
+"class": "purpose",
+"who": "Tobias (benefit of keeping the law)"
+},
+{
+"marker": "other",
+"heb": "ὅτι πάντως ἔσται ἃ ἐλάλησεν ὁ προφήτης Ἰωνᾶς",
+"gloss": "for what the prophet Jonah spoke will certainly be",
+"class": "causal",
+"who": "Tobit"
+}
+],
+"links": [
+{
+"ref": "Tob.14.4",
+"type": "repetition",
+"note": "Jonah's word about Nineveh",
+"to": [
+"Tob.14.3a"
+]
+},
+{
+"ref": "Deut.6.18",
+"type": "callback",
+"note": "formula 'that it may be well with you' (לְמַעַן יִיטַב לָךְ)",
+"to": [
+"Deut.6.16a"
+]
+}
+],
+"flag": {
+"reason": "'ἦν' after ἵνα is odd (expected subjunctive ᾖ); possibly OCR or a vernacular form"
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "ordinance"
+},
+{
+"lemma": "φιλελεήμων",
+"gloss": "merciful"
+}
+]
+},
+{
+"id": "Tob.14.10a",
+"ref": "Tob.14.10",
+"end": "Tob.14.11",
+"heb": "καὶ θάψον με καλῶς, καὶ τὴν μητέρα σου μετʼ ἐμοῦ, καὶ μηκέτι αὐλισθῆτε εἰς Νινευή. … τέκνον, ἴδε τί ἐποίησεν Ἀδὰμ Ἀχιαχάρῳ τῷ θρέψαντι αὐτόν, ὡς ἐκ τοῦ φωτὸς ἤγαγεν αὐτὸν εἰς τὸ σκότος καὶ ὅσα ἀνταπέδωκεν αὐτῷ· καὶ Ἀχιάχαρον μὲν ἔσωσεν, ἐκείνῳ δὲ τὸ ἀνταπόδομα ἀπεδόθη, καὶ αὐτὸς κατέβη εἰς τὸ σκότος. Μανασσῆς ἐποίησεν ἐλεημοσύνην, καὶ ἐσώθη ἐκ παγίδος θανάτου ἧς ἔπηξεν αὐτῷ, Ἀδὰμ δὲ ἐνέπεσεν εἰς τὴν παγίδα καὶ ἀπώλετο. … καὶ νῦν, παιδία, ἴδετε τί ἐλεημοσύνη ποιεῖ καὶ δικαιοσύνη ῥύεται. καὶ ταῦτα αὐτοῦ λέγοντος ἐξέλιπεν αὐτοῦ ἡ ψυχὴ ἐπὶ τῆς κλίνης· ἦν δὲ ἐτῶν ἑκατὸν πεντήκοντα ὀκτώ· καὶ ἔθαψεν αὐτὸν ἐνδόξως.",
+"gloss": "and bury me well, and your mother with me, and lodge no longer in Nineveh. Child, see what Adam did to Achiacharus who reared him, how from the light he brought him into darkness and how much he repaid him; and Achiacharus he saved, but to that one the recompense was repaid, and he went down into the darkness. Manasses did alms and was saved from the snare of death which he set for him, but Adam fell into the snare and perished. And now, children, see what alms does and [how] righteousness delivers. And as he said these things his soul failed upon the bed; and he was a hundred and fifty-eight years old; and he buried him gloriously",
+"claim": "Tobit tells Tobias to bury him and his wife and leave Nineveh, citing how Adam (Aman) betrayed Achiacharus who reared him and was repaid with darkness while Achiacharus (Manasses), who did alms, was saved; he dies at 158 and is buried with honour.",
+"speaker": {
+"type": "human",
+"name": "Tobit",
+"mediator": null
+},
+"addressee": "Tobias and his sons",
+"evaluations": [
+{
+"evaluator": "Tobit",
+"of": "Adam (Aman)",
+"ref": "Tob.14.10",
+"note": "betrayed his benefactor and was repaid, perishing in the snare"
+},
+{
+"evaluator": "Tobit",
+"of": "Manasses (Achiacharus)",
+"ref": "Tob.14.10",
+"note": "did alms and was saved from the snare of death"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "testament with exemplum",
+"criterion": "deathbed address with ἴδε τί ἐποίησεν + narrative example, followed by death notice"
+},
+"setting": "Nineveh, Tobit's death",
+"links": [
+{
+"ref": "Tob.4.10",
+"type": "repetition",
+"note": "alms delivers (ῥύεται)",
+"to": [
+"Tob.4.7a"
+]
+},
+{
+"ref": "Tob.1.21",
+"type": "callback",
+"note": "Achiacharus",
+"to": [
+"Tob.1.21a"
+]
+}
+],
+"divergence": "Sinaiticus names the betrayer Nadab and Tobit's age 112; Swete's text has Ἀδάμ and 158. Unverified.",
+"metaCandidate": "Story of Ahiqar and Nadin (Elephantine Aramaic Ahiqar papyri, 5th c. BCE)",
+"ambiguity": "'Manasses' in 14.10 appears to refer to Achiacharus; the text does not explain the name",
+"flag": {
+"reason": "names 'Ἀδάμ' and 'Μανασσῆς' are textually corrupt or variant forms in this recension; interpretation of identities uncertain"
+},
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "ἀνταπόδομα",
+"gloss": "recompense"
+},
+{
+"lemma": "παγίς",
+"gloss": "snare"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "Tob.14.12a",
+"ref": "Tob.14.12",
+"end": "Tob.14.15",
+"heb": "Καὶ ὅτε ἀπέθανεν Ἅννα, ἔθαψεν αὐτὴν μετὰ τοῦ πατρὸς αὐτοῦ· ἀπῆλθεν δὲ Τωβίας μετὰ τῆς γυναικὸς αὐτοῦ καὶ τῶν υἱῶν αὐτοῦ εἰς Ἐκβάτανα πρὸς Ῥαγουὴλ τὸν πενθερὸν αὐτοῦ. … καὶ ἐγήρασεν ἐντίμαως, καὶ ἔθαψεν τοὺς πενθεροὺς αὐτοῦ ἐνδόξως, καὶ ἐκληρονόμησεν τὴν οὐσίαν αὐτῶν καὶ Τωβεὶτ τοῦ πατρὸς αὐτοῦ. … καὶ ἀπέθανεν ἐτῶν ἑκατὸν ἑπτὰ ἐν Ἐκβατάνοις τῆς Μηδείας. … καὶ ἤκουσεν πρὶν ἢ ἀποθανεῖν αὐτὸν τὴν ἀπωλίαν Νινευὴ ἣν ᾐχμαλώτισεν Ναβουχοδονοσὸρ καὶ Ἀσύηρος· ἐχάρη πρὸ τοῦ ἀποθανεῖν ἐπὶ Νινευή. ἀμήν.",
+"gloss": "And when Anna died, he buried her with his father; and Tobias departed with his wife and his sons to Ecbatana to Raguel his father-in-law; and he grew old with honour, and buried his parents-in-law gloriously, and inherited their substance and that of Tobit his father; and he died aged a hundred and seven years in Ecbatana of Media; and before he died he heard of the destruction of Nineveh, which Nebuchadnezzar and Asuerus took captive; he rejoiced before he died over Nineveh. Amen",
+"claim": "The narrator states that Tobias buried Anna beside Tobit, moved to Ecbatana, buried his parents-in-law and inherited from them and from Tobit, died aged 107 in Ecbatana, and before his death heard of Nineveh's destruction by Nebuchadnezzar and Asuerus and rejoiced over it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "third-person narrative",
+"criterion": "aorist narrative chain with καί and third-person verbs"
+},
+"setting": "Ecbatana in Media, after Tobit's death",
+"links": [
+{
+"ref": "Tob.14.4",
+"type": "fulfillment",
+"note": "Nineveh's overthrow foretold, now heard of (τὴν ἀπωλίαν Νινευή)",
+"to": [
+"Tob.14.3a"
+]
+},
+{
+"ref": "Tob.4.4",
+"type": "fulfillment",
+"note": "mother buried with the father",
+"to": [
+"Tob.4.3a"
+]
+}
+],
+"divergence": "Witnesses and editions differ on Tobias' age at death (figures such as 107, 117, 127 occur) and Sinaiticus names the destroyer of Nineveh differently (Ahikar/Cyaxares-type reading) from Swete's 'Nebuchadnezzar and Asuerus'. Unverified.",
+"metaCandidate": "Fall of Nineveh 612 BCE to Nabopolassar and Cyaxares (Babylonian Chronicle, Fall of Nineveh Chronicle)",
+"flag": {
+"reason": "age reads ἑκατὸν ἑπτὰ (107) in the file; possible OCR omission of a numeral; 'ἐντίμαως' is OCR for ἐντίμως"
+},
+"keyTerms": [
+{
+"lemma": "κληρονομέω",
+"gloss": "inherit"
+},
+{
+"lemma": "ἀπώλεια",
+"gloss": "destruction"
+},
+{
+"lemma": "Ναβουχοδονοσόρ",
+"gloss": "Nebuchadnezzar"
+}
+]
+}
+]

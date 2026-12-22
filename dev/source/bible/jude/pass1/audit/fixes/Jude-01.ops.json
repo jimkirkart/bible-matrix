@@ -1,0 +1,110 @@
+{
+ "unit": "Jude-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jude.1.1a",
+   "field": "ambiguity",
+   "value": "The dative Ἰησοῦ Χριστῷ τετηρημένοις may mean 'kept for', 'kept by' or 'kept in' Jesus Christ.",
+   "reason": "The gloss and claim render 'kept for Jesus Christ' without disclosing the other readings of the dative."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.5a",
+   "field": "claim",
+   "value": "Jude reminds the readers that Jesus (so the edition; other witnesses read 'the Lord' or 'God'), having saved a people out of Egypt, afterwards destroyed those who did not believe, that angels who left their own domain are kept in eternal bonds under darkness for the great day's judgment, and that Sodom, Gomorrah and the surrounding cities, having in like manner to these committed sexual immorality and gone after other flesh, are set forth as an example of eternal fire.",
+   "reason": "The claim dropped τὸν ὅμοιον τρόπον τούτοις (v7), which ties Sodom's conduct to the angels of v6."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jude",
+     "of": "those who did not believe",
+     "ref": "Jude.1.5",
+     "note": "τοὺς μὴ πιστεύσαντας ἀπώλεσεν: destroyed"
+    },
+    {
+     "evaluator": "Jude",
+     "of": "the angels who did not keep their own domain",
+     "ref": "Jude.1.6",
+     "note": "kept in eternal bonds under gloom for the judgment of the great day"
+    },
+    {
+     "evaluator": "Jude",
+     "of": "Sodom, Gomorrah and the surrounding cities",
+     "ref": "Jude.1.7",
+     "note": "committed sexual immorality and went after other flesh; set forth as an example, undergoing a penalty of eternal fire"
+    }
+   ],
+   "reason": "The passage gives explicit verdicts on the unbelievers, the angels and Sodom and Gomorrah, none of which was recorded."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.11a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "οὐαί",
+     "gloss": "woe"
+    },
+    {
+     "lemma": "πλάνη",
+     "gloss": "error"
+    },
+    {
+     "lemma": "ἀντιλογία",
+     "gloss": "dispute, contradiction"
+    }
+   ],
+   "reason": "ἀντιλογία means 'dispute, contradiction'; 'rebellion' was an interpretive gloss."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.11a",
+   "field": "claim",
+   "value": "Jude pronounces woe on the intruders because they went in Cain's way, poured themselves into Balaam's error for pay, and perished in Korah's dispute (ἀντιλογία).",
+   "reason": "ἀντιλογία means 'dispute' or 'contradiction'; the claim's 'rebellion' was interpretive."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.11a",
+   "field": "gloss",
+   "value": "Woe to them, for they went in the way of Cain, and poured out into the error of Balaam for wages, and perished in the dispute of Korah.",
+   "reason": "ἀντιλογία means 'dispute' or 'contradiction'; the gloss's 'rebellion' was interpretive."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.12a",
+   "field": "ambiguity",
+   "value": "σπιλάδες (v12) may mean 'reefs' (hidden rocks) or 'spots, blemishes'.",
+   "reason": "σπιλάδες is rendered 'reefs' without disclosing the alternative 'spots/blemishes'."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.14a",
+   "field": "claim",
+   "value": "Jude states that Enoch, seventh from Adam, prophesied concerning these men that the Lord came (ἦλθεν) with his holy myriads to execute judgment on all and to convict the ungodly of their ungodly deeds and harsh words spoken against him.",
+   "reason": "The quotation has the aorist ἦλθεν ('came'), as the gloss renders it; the claim shifted it to the present without note."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.14a",
+   "field": "divergence",
+   "value": "Jude.1.15: πάντας τοὺς ἀσεβεῖς (SBLGNT, within variant marks) vs πᾶσαν ψυχήν in some manuscripts. Unverified.",
+   "reason": "The variant marked in the printed text at v15 was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Jude.1.14a",
+   "field": "flag",
+   "value": {
+    "reason": "Agreement of the quotation with Aramaic, Greek or Ethiopic Enoch unverified; textual divergence at v15 recorded from memory, unverified."
+   },
+   "reason": "The newly recorded variant is unverified and is added to the existing flag."
+  }
+ ],
+ "unitemised": []
+}

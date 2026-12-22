@@ -1,0 +1,4458 @@
+[
+ {
+  "id": "John.16.1a",
+  "ref": "John.16.1",
+  "end": "John.16.4",
+  "heb": "Ταῦτα λελάληκα ὑμῖν ἵνα μὴ σκανδαλισθῆτε. ἀποσυναγώγους ποιήσουσιν ὑμᾶς· ἀλλ’ ἔρχεται ὥρα ἵνα πᾶς ὁ ἀποκτείνας ὑμᾶς δόξῃ λατρείαν προσφέρειν τῷ θεῷ … ὅτι οὐκ ἔγνωσαν τὸν πατέρα οὐδὲ ἐμέ",
+  "gloss": "These things I have spoken to you so that you may not be made to stumble. They will make you put-out-of-synagogue; but an hour is coming when everyone who kills you will think he is offering worship to God … because they did not know the Father nor me",
+  "claim": "Jesus tells the disciples that he has spoken in advance so that they will not stumble and will remember his words when the hour comes: they will be expelled from synagogues and killed by people who think they serve God, because those people have not known the Father or him; he had not said this from the beginning because he was with them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the persecutors",
+    "ref": "John.16.3",
+    "note": "they have not known the Father nor Jesus (οὐκ ἔγνωσαν τὸν πατέρα οὐδὲ ἐμέ)"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "persecution",
+   "synagogue",
+   "worship",
+   "prediction"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκανδαλίζω",
+    "gloss": "cause to stumble"
+   },
+   {
+    "lemma": "ἀποσυνάγωγος",
+    "gloss": "expelled from the synagogue"
+   },
+   {
+    "lemma": "λατρεία",
+    "gloss": "worship"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ σκανδαλισθῆτε",
+    "gloss": "so that you may not stumble",
+    "class": "negative_purpose",
+    "who": "Jesus"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἔρχεται ὥρα ἵνα πᾶς ὁ ἀποκτείνας ὑμᾶς δόξῃ",
+    "gloss": "an hour comes when everyone who kills you will think",
+    "class": "epexegetical",
+    "who": "defines the coming hour"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὅταν ἔλθῃ ἡ ὥρα ⸀αὐτῶν μνημονεύητε",
+    "gloss": "so that when their hour comes you may remember",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.9.22",
+    "type": "callback",
+    "note": "ἀποσυνάγωγος, rare word used earlier of those confessing Jesus"
+   },
+   {
+    "ref": "John.12.42",
+    "type": "callback",
+    "note": "ἀποσυνάγωγοι γένωνται"
+   }
+  ],
+  "divergence": "Marked variants at 16.4 (αὐτῶν omitted / placed differently in some manuscripts); unverified.",
+  "metaCandidate": "Exclusion of Jesus-followers from synagogues (aposynagōgos); later Jewish and Roman references to synagogue exclusion",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.5a",
+  "ref": "John.16.5",
+  "end": "John.16.7",
+  "heb": "νῦν δὲ ὑπάγω πρὸς τὸν πέμψαντά με … ἀλλ’ ἐγὼ τὴν ἀλήθειαν λέγω ὑμῖν, συμφέρει ὑμῖν ἵνα ἐγὼ ἀπέλθω. ἐὰν ⸀γὰρ μὴ ἀπέλθω, ὁ παράκλητος ⸂οὐ μὴ ἔλθῃ⸃ πρὸς ὑμᾶς",
+  "gloss": "But now I go to the one who sent me … but I tell you the truth: it is advantageous for you that I go away. For if I do not go away, the Paraclete will not come to you",
+  "claim": "Jesus tells the disciples that he is going to the one who sent him, that grief has filled their hearts, and that his departure is to their advantage because otherwise the Paraclete will not come; if he goes he will send him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "departure",
+   "paraclete",
+   "sorrow",
+   "sending"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παράκλητος",
+    "gloss": "advocate, helper"
+   },
+   {
+    "lemma": "συμφέρω",
+    "gloss": "be advantageous"
+   },
+   {
+    "lemma": "ἀπέρχομαι",
+    "gloss": "go away"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "συμφέρει ὑμῖν ἵνα ἐγὼ ἀπέλθω",
+    "gloss": "it is advantageous for you that I go away",
+    "class": "content",
+    "who": "subject clause of συμφέρει"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.15.26",
+    "type": "repetition",
+    "note": "ὁ παράκλητος ὃν ἐγὼ πέμψω"
+   },
+   {
+    "ref": "John.13.36",
+    "type": "back_reference",
+    "note": "Peter had asked Κύριε, ποῦ ὑπάγεις; Jesus now says οὐδεὶς ἐξ ὑμῶν ἐρωτᾷ με· Ποῦ ὑπάγεις;"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Jesus' statement that no one asks 'Where are you going?' stands beside Peter's earlier question (13.36); the text does not resolve the relation.",
+  "flag": null
+ },
+ {
+  "id": "John.16.8a",
+  "ref": "John.16.8",
+  "end": "John.16.11",
+  "heb": "καὶ ἐλθὼν ἐκεῖνος ἐλέγξει τὸν κόσμον περὶ ἁμαρτίας καὶ περὶ δικαιοσύνης καὶ περὶ κρίσεως … ὅτι ὁ ἄρχων τοῦ κόσμου τούτου κέκριται",
+  "gloss": "And having come, that one will convict the world concerning sin and concerning righteousness and concerning judgment … because the ruler of this world has been judged",
+  "claim": "Jesus declares that the Paraclete will convict the world about sin, because they do not believe in him; about righteousness, because he goes to the Father and they see him no longer; and about judgment, because the ruler of this world has been judged.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the world",
+    "ref": "John.16.9",
+    "note": "its sin is that they do not believe in him (οὐ πιστεύουσιν εἰς ἐμέ)"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the ruler of this world",
+    "ref": "John.16.11",
+    "note": "has been judged (κέκριται)"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "reality",
+   "humanity"
+  ],
+  "topics": [
+   "sin",
+   "righteousness",
+   "judgment",
+   "world"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐλέγχω",
+    "gloss": "convict, expose"
+   },
+   {
+    "lemma": "κρίσις",
+    "gloss": "judgment"
+   },
+   {
+    "lemma": "ἄρχων",
+    "gloss": "ruler"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.12.31",
+    "type": "repetition",
+    "note": "ὁ ἄρχων τοῦ κόσμου τούτου"
+   },
+   {
+    "ref": "John.14.30",
+    "type": "repetition",
+    "note": "ὁ τοῦ κόσμου ἄρχων"
+   }
+  ],
+  "divergence": "16.10 marked variant (πατέρα with or without μου); unverified.",
+  "metaCandidate": null,
+  "ambiguity": "The ruler of this world is not named in the passage.",
+  "flag": {
+   "reason": "The sense of ἐλέγξει περί (convict / expose / prove wrong) and how each ὅτι clause relates to its noun (causal or explanatory) is uncertain."
+  }
+ },
+ {
+  "id": "John.16.12a",
+  "ref": "John.16.12",
+  "end": "John.16.15",
+  "heb": "ὅταν δὲ ἔλθῃ ἐκεῖνος, τὸ πνεῦμα τῆς ἀληθείας, ὁδηγήσει ὑμᾶς ⸂ἐν τῇ ἀληθείᾳ πάσῃ⸃, οὐ γὰρ λαλήσει ἀφ’ ἑαυτοῦ … πάντα ὅσα ἔχει ὁ πατὴρ ἐμά ἐστιν",
+  "gloss": "But when that one comes, the Spirit of truth, he will guide you in all the truth, for he will not speak from himself … all things that the Father has are mine",
+  "claim": "Jesus tells the disciples that he has many more things to say that they cannot bear now; the Spirit of truth will guide them in all truth, speaking not from himself but what he hears, declaring what is coming, and glorifying Jesus by taking from what is his, since all the Father has is his.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "spirit",
+   "truth",
+   "revelation",
+   "glory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "spirit"
+   },
+   {
+    "lemma": "ἀλήθεια",
+    "gloss": "truth"
+   },
+   {
+    "lemma": "ὁδηγέω",
+    "gloss": "guide"
+   },
+   {
+    "lemma": "ἀναγγέλλω",
+    "gloss": "declare"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.14.17",
+    "type": "repetition",
+    "note": "τὸ πνεῦμα τῆς ἀληθείας"
+   },
+   {
+    "ref": "John.15.26",
+    "type": "repetition",
+    "note": "τὸ πνεῦμα τῆς ἀληθείας"
+   }
+  ],
+  "divergence": "16.13 variants: ἐν τῇ ἀληθείᾳ πάσῃ / εἰς τὴν ἀλήθειαν πᾶσαν; ἀκούσει / ἀκούει; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.16a",
+  "ref": "John.16.16",
+  "end": "John.16.19",
+  "heb": "Μικρὸν καὶ ⸀οὐκέτι θεωρεῖτέ με, καὶ πάλιν μικρὸν καὶ ὄψεσθέ ⸀με … οὐκ οἴδαμεν τί λαλεῖ",
+  "gloss": "A little while and you no longer see me, and again a little while and you will see me … we do not know what he is saying",
+  "claim": "Jesus says that in a little while they will not see him and again in a little while they will see him; the narrator reports that some disciples debated among themselves what this and 'I go to the Father' meant, and that Jesus knew they wanted to ask him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jesus",
+    "ref": "John.16.19",
+    "note": "knew (ἔγνω) that they wanted to ask him"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "departure",
+   "seeing",
+   "perplexity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μικρόν",
+    "gloss": "a little while"
+   },
+   {
+    "lemma": "θεωρέω",
+    "gloss": "see"
+   },
+   {
+    "lemma": "ὁράω",
+    "gloss": "see"
+   }
+  ],
+  "form": {
+   "label": "discourse with narrative frame",
+   "criterion": "Jesus' saying followed by εἶπαν οὖν reporting the disciples' discussion and narrator's ἔγνω Ἰησοῦς"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.14.19",
+    "type": "repetition",
+    "note": "ἔτι μικρὸν καὶ ὁ κόσμος με οὐκέτι θεωρεῖ"
+   },
+   {
+    "ref": "John.16.10",
+    "type": "repetition",
+    "note": "ὑπάγω ... οὐκέτι θεωρεῖτέ με"
+   }
+  ],
+  "divergence": "16.16 variant adds ὅτι ὑπάγω πρὸς τὸν πατέρα in many manuscripts; 16.17 Ὅτι marked; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.20a",
+  "ref": "John.16.20",
+  "end": "John.16.22",
+  "heb": "ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι κλαύσετε καὶ θρηνήσετε ὑμεῖς, ὁ δὲ κόσμος χαρήσεται … ἀλλ’ ἡ λύπη ὑμῶν εἰς χαρὰν γενήσεται … καὶ τὴν χαρὰν ὑμῶν οὐδεὶς ⸀αἴρει ἀφ’ ὑμῶν",
+  "gloss": "Amen amen I say to you that you will weep and lament, but the world will rejoice … but your grief will become joy … and your joy no one takes from you",
+  "claim": "Jesus solemnly tells the disciples that they will weep while the world rejoices, but their grief will become joy, like a woman whose pain in giving birth is forgotten for joy that a human being is born into the world; he will see them again and no one will take their joy away.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "sorrow",
+   "joy",
+   "childbirth",
+   "world"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λύπη",
+    "gloss": "grief"
+   },
+   {
+    "lemma": "χαρά",
+    "gloss": "joy"
+   },
+   {
+    "lemma": "τίκτω",
+    "gloss": "give birth"
+   }
+  ],
+  "form": {
+   "label": "discourse with simile",
+   "criterion": "ἀμὴν ἀμὴν λέγω ὑμῖν formula followed by an illustrative case (ἡ γυνὴ ὅταν τίκτῃ) and application (καὶ ὑμεῖς οὖν)"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "16.22 variants: νῦν μὲν λύπην / λύπην μὲν νῦν; αἴρει / ἀρεῖ; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.23a",
+  "ref": "John.16.23",
+  "end": "John.16.24",
+  "heb": "ἀμὴν ἀμὴν λέγω ὑμῖν, ⸂ἄν τι⸃ αἰτήσητε τὸν πατέρα ⸂δώσει ὑμῖν ἐν τῷ ὀνόματί μου … αἰτεῖτε καὶ λήμψεσθε, ἵνα ἡ χαρὰ ὑμῶν ᾖ πεπληρωμένη",
+  "gloss": "Amen amen I say to you, whatever you ask the Father he will give you in my name … ask and you will receive, so that your joy may be made full",
+  "claim": "Jesus tells the disciples that in that day they will not ask him anything, that the Father will give whatever they ask in his name, and that until now they have asked nothing in his name; they are to ask and receive so that their joy may be full.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "name",
+   "joy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "αἰτέω",
+    "gloss": "ask"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   },
+   {
+    "lemma": "πληρόω",
+    "gloss": "fill"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "ἀμὴν ἀμὴν λέγω ὑμῖν formula with promise and imperative"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἡ χαρὰ ὑμῶν ᾖ πεπληρωμένη",
+    "gloss": "so that your joy may be made full",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.15.11",
+    "type": "repetition",
+    "note": "ἡ χαρὰ ὑμῶν πληρωθῇ"
+   },
+   {
+    "ref": "John.14.13",
+    "type": "repetition",
+    "note": "αἰτήσητε ἐν τῷ ὀνόματί μου"
+   }
+  ],
+  "divergence": "16.23 word order variant: ἐν τῷ ὀνόματί μου attached to δώσει or to αἰτήσητε; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.25a",
+  "ref": "John.16.25",
+  "end": "John.16.28",
+  "heb": "ἔρχεται ὥρα ὅτε οὐκέτι ἐν παροιμίαις λαλήσω ὑμῖν … αὐτὸς γὰρ ὁ πατὴρ φιλεῖ ὑμᾶς … ἐξῆλθον ⸀ἐκ τοῦ πατρὸς καὶ ἐλήλυθα εἰς τὸν κόσμον· πάλιν ἀφίημι τὸν κόσμον καὶ πορεύομαι πρὸς τὸν πατέρα",
+  "gloss": "An hour comes when I will no longer speak to you in figures … for the Father himself loves you … I came out from the Father and have come into the world; again I leave the world and go to the Father",
+  "claim": "Jesus says he has spoken in figures but will speak plainly about the Father; in that day they will ask in his name, and he does not say he will ask the Father for them, because the Father himself loves them since they have loved him and believed he came from God; he came from the Father into the world and is leaving it to go to the Father.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the disciples",
+    "ref": "John.16.27",
+    "note": "they have loved him and believed that he came from God (πεφιλήκατε καὶ πεπιστεύκατε)"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "love",
+   "origin",
+   "prayer",
+   "figure"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παροιμία",
+    "gloss": "figure, veiled saying"
+   },
+   {
+    "lemma": "παρρησία",
+    "gloss": "plainness"
+   },
+   {
+    "lemma": "φιλέω",
+    "gloss": "love"
+   },
+   {
+    "lemma": "ἐξέρχομαι",
+    "gloss": "come out"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.10.6",
+    "type": "callback",
+    "note": "παροιμία, used of Jesus' figurative speech"
+   }
+  ],
+  "divergence": "16.27 θεοῦ / πατρός; 16.28 ἐκ / παρά; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.29a",
+  "ref": "John.16.29",
+  "end": "John.16.30",
+  "heb": "Ἴδε νῦν ⸀ἐν παρρησίᾳ λαλεῖς … νῦν οἴδαμεν ὅτι οἶδας πάντα καὶ οὐ χρείαν ἔχεις ἵνα τίς σε ἐρωτᾷ· ἐν τούτῳ πιστεύομεν ὅτι ἀπὸ θεοῦ ἐξῆλθες",
+  "gloss": "Look, now you speak plainly … now we know that you know all things and have no need that anyone ask you; by this we believe that you came out from God",
+  "claim": "The disciples say that Jesus now speaks plainly, that they know he knows all things and needs no one to question him, and that by this they believe he came from God.",
+  "speaker": {
+   "type": "collective",
+   "name": "the disciples",
+   "mediator": null
+  },
+  "addressee": "Jesus",
+  "evaluations": [
+   {
+    "evaluator": "the disciples",
+    "of": "Jesus",
+    "ref": "John.16.30",
+    "note": "he knows all things (οἶδας πάντα) and came from God"
+   }
+  ],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "belief",
+   "knowledge",
+   "origin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "οἶδα",
+    "gloss": "know"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   }
+  ],
+  "form": {
+   "label": "confession in dialogue",
+   "criterion": "λέγουσιν οἱ μαθηταί introducing first-person plural statement"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "οὐ χρείαν ἔχεις ἵνα τίς σε ἐρωτᾷ",
+    "gloss": "you have no need that anyone ask you",
+    "class": "epexegetical",
+    "who": "defines the need"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.16.31a",
+  "ref": "John.16.31",
+  "end": "John.16.32",
+  "heb": "Ἄρτι πιστεύετε; ἰδοὺ ἔρχεται ὥρα ⸀καὶ ἐλήλυθεν ἵνα σκορπισθῆτε ἕκαστος εἰς τὰ ἴδια κἀμὲ μόνον ἀφῆτε· καὶ οὐκ εἰμὶ μόνος, ὅτι ὁ πατὴρ μετ’ ἐμοῦ ἐστιν",
+  "gloss": "Do you now believe? Look, an hour is coming and has come when you will be scattered each to his own and leave me alone; and I am not alone, because the Father is with me",
+  "claim": "Jesus questions their present belief and tells them that the hour has come when they will be scattered and leave him alone; he says he is not alone because the Father is with him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "scattering",
+   "abandonment",
+   "presence"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκορπίζω",
+    "gloss": "scatter"
+   },
+   {
+    "lemma": "μόνος",
+    "gloss": "alone"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "question and ἰδού-prediction in Jesus' direct speech"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἔρχεται ὥρα ⸀καὶ ἐλήλυθεν ἵνα σκορπισθῆτε",
+    "gloss": "an hour comes ... when you will be scattered",
+    "class": "epexegetical",
+    "who": "defines the hour"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.8.29",
+    "type": "repetition",
+    "note": "οὐκ ἀφῆκέν με μόνον ... μετ’ ἐμοῦ ἐστιν"
+   }
+  ],
+  "divergence": "16.32 νῦν added before ἐλήλυθεν in some manuscripts; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "Ἄρτι πιστεύετε may be a question or a statement.",
+  "flag": null
+ },
+ {
+  "id": "John.16.33a",
+  "ref": "John.16.33",
+  "end": "John.16.33",
+  "heb": "ταῦτα λελάληκα ὑμῖν ἵνα ἐν ἐμοὶ εἰρήνην ἔχητε· ἐν τῷ κόσμῳ θλῖψιν ἔχετε, ἀλλὰ θαρσεῖτε, ἐγὼ νενίκηκα τὸν κόσμον",
+  "gloss": "These things I have spoken to you so that in me you may have peace; in the world you have affliction, but take courage, I have conquered the world",
+  "claim": "Jesus says he has spoken so that they may have peace in him; in the world they have affliction, but they are to take courage because he has conquered the world.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "peace",
+   "affliction",
+   "victory",
+   "world"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εἰρήνη",
+    "gloss": "peace"
+   },
+   {
+    "lemma": "θλῖψις",
+    "gloss": "affliction"
+   },
+   {
+    "lemma": "νικάω",
+    "gloss": "conquer"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "first-person direct speech of Jesus to the disciples, second-person plural address, no narrative chain"
+  },
+  "setting": "Jesus' farewell discourse to his disciples on the night before his arrest, before he goes out across the Kidron (18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἐν ἐμοὶ εἰρήνην ἔχητε",
+    "gloss": "so that in me you may have peace",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.14.27",
+    "type": "repetition",
+    "note": "εἰρήνην ... ὑμῖν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.1a",
+  "ref": "John.17.1",
+  "end": "John.17.3",
+  "heb": "Πάτερ, ἐλήλυθεν ἡ ὥρα· δόξασόν σου τὸν υἱόν, ⸀ἵνα ὁ ⸀υἱὸς δοξάσῃ σέ … αὕτη δέ ἐστιν ἡ αἰώνιος ζωὴ ἵνα γινώσκωσι σὲ τὸν μόνον ἀληθινὸν θεὸν καὶ ὃν ἀπέστειλας Ἰησοῦν Χριστόν",
+  "gloss": "Father, the hour has come; glorify your Son so that the Son may glorify you … and this is eternal life, that they know you the only true God and the one you sent, Jesus Christ",
+  "claim": "The narrator states that Jesus lifted his eyes to heaven and prayed; Jesus asks the Father to glorify the Son so that the Son may glorify him, since the Father gave him authority over all flesh to give eternal life, and defines eternal life as knowing the only true God and Jesus Christ whom he sent.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the Father",
+    "ref": "John.17.3",
+    "note": "the only true God (τὸν μόνον ἀληθινὸν θεὸν)"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "glory",
+   "eternal life",
+   "knowledge",
+   "authority"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δοξάζω",
+    "gloss": "glorify"
+   },
+   {
+    "lemma": "ζωή",
+    "gloss": "life"
+   },
+   {
+    "lemma": "ἀληθινός",
+    "gloss": "true"
+   },
+   {
+    "lemma": "ἐξουσία",
+    "gloss": "authority"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὁ ⸀υἱὸς δοξάσῃ σέ",
+    "gloss": "so that the Son may glorify you",
+    "class": "purpose",
+    "who": "Jesus (petition)"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα πᾶν ὃ δέδωκας αὐτῷ ⸀δώσῃ αὐτοῖς ζωὴν αἰώνιον",
+    "gloss": "so that to all you have given him he may give eternal life",
+    "class": "purpose",
+    "who": "the Father (in giving authority)"
+   },
+   {
+    "marker": "hina",
+    "heb": "αὕτη δέ ἐστιν ἡ αἰώνιος ζωὴ ἵνα γινώσκωσι σὲ",
+    "gloss": "this is eternal life, that they know you",
+    "class": "epexegetical",
+    "who": "defines eternal life"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.12.23",
+    "type": "repetition",
+    "note": "ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς"
+   },
+   {
+    "ref": "John.13.1",
+    "type": "callback",
+    "note": "ἦλθεν αὐτοῦ ἡ ὥρα"
+   }
+  ],
+  "divergence": "17.1 variants: ἵνα καὶ ὁ υἱός; υἱός / υἱός σου; 17.2 δώσῃ / δώσει; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "The third-person self-reference 'Jesus Christ' within Jesus' own prayer is left without comment by the text.",
+  "flag": null
+ },
+ {
+  "id": "John.17.4a",
+  "ref": "John.17.4",
+  "end": "John.17.5",
+  "heb": "ἐγώ σε ἐδόξασα ἐπὶ τῆς γῆς, τὸ ἔργον ⸀τελειώσας ὃ δέδωκάς μοι ἵνα ποιήσω· καὶ νῦν δόξασόν με σύ, πάτερ, παρὰ σεαυτῷ τῇ δόξῃ ᾗ εἶχον πρὸ τοῦ τὸν κόσμον εἶναι παρὰ σοί",
+  "gloss": "I glorified you on the earth, having completed the work which you gave me to do; and now glorify me, Father, with yourself, with the glory which I had with you before the world was",
+  "claim": "Jesus tells the Father that he has glorified him on earth by completing the work given him, and asks to be glorified with the Father with the glory he had with him before the world existed.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "glory",
+   "work",
+   "preexistence"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "τελειόω",
+    "gloss": "complete"
+   },
+   {
+    "lemma": "ἔργον",
+    "gloss": "work"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ὃ δέδωκάς μοι ἵνα ποιήσω",
+    "gloss": "which you gave me to do",
+    "class": "content",
+    "who": "content of the assigned work"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.4.34",
+    "type": "repetition",
+    "note": "τελειώσω αὐτοῦ τὸ ἔργον"
+   },
+   {
+    "ref": "John.1.1",
+    "type": "callback",
+    "note": "Jesus' existence with God before the world (πρὸς τὸν θεόν / παρὰ σοί)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.6a",
+  "ref": "John.17.6",
+  "end": "John.17.8",
+  "heb": "Ἐφανέρωσά σου τὸ ὄνομα τοῖς ἀνθρώποις οὓς ⸀ἔδωκάς μοι ἐκ τοῦ κόσμου … καὶ τὸν λόγον σου τετήρηκαν … ὅτι τὰ ῥήματα ἃ ⸀ἔδωκάς μοι δέδωκα αὐτοῖς",
+  "gloss": "I manifested your name to the people whom you gave me out of the world … and they have kept your word … for the words which you gave me I have given to them",
+  "claim": "Jesus tells the Father that he has revealed his name to those given him out of the world, who were the Father's and have kept his word; they now know that all he has is from the Father, because he gave them the words the Father gave him, and they received them and believed the Father sent him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the disciples",
+    "ref": "John.17.6",
+    "note": "they have kept the Father's word (τὸν λόγον σου τετήρηκαν) and truly knew and believed (17.8)"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "name",
+   "word",
+   "revelation",
+   "belief"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φανερόω",
+    "gloss": "manifest"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   },
+   {
+    "lemma": "ῥῆμα",
+    "gloss": "word"
+   },
+   {
+    "lemma": "λόγος",
+    "gloss": "word"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "17.6 ἔδωκας / δέδωκας; 17.7 εἰσιν / ἐστιν; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.9a",
+  "ref": "John.17.9",
+  "end": "John.17.10",
+  "heb": "ἐγὼ περὶ αὐτῶν ἐρωτῶ· οὐ περὶ τοῦ κόσμου ἐρωτῶ ἀλλὰ περὶ ὧν δέδωκάς μοι, ὅτι σοί εἰσιν, καὶ τὰ ἐμὰ πάντα σά ἐστιν καὶ τὰ σὰ ἐμά",
+  "gloss": "I ask concerning them; I do not ask concerning the world but concerning those you have given me, because they are yours, and all things mine are yours and yours are mine",
+  "claim": "Jesus says he prays for those given him and not for the world, because they belong to the Father; all that is his is the Father's and the Father's is his, and he has been glorified in them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "ownership",
+   "glory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐρωτάω",
+    "gloss": "ask"
+   },
+   {
+    "lemma": "δοξάζω",
+    "gloss": "glorify"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.16.15",
+    "type": "repetition",
+    "note": "πάντα ὅσα ἔχει ὁ πατὴρ ἐμά ἐστιν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.11a",
+  "ref": "John.17.11",
+  "end": "John.17.12",
+  "heb": "πάτερ ἅγιε, τήρησον αὐτοὺς ἐν τῷ ὀνόματί σου ᾧ δέδωκάς μοι, ἵνα ὦσιν ἓν ⸀καθὼς ἡμεῖς … καὶ οὐδεὶς ἐξ αὐτῶν ἀπώλετο εἰ μὴ ὁ υἱὸς τῆς ἀπωλείας, ἵνα ἡ γραφὴ πληρωθῇ",
+  "gloss": "Holy Father, keep them in your name which you have given me, so that they may be one as we are … and none of them perished except the son of destruction, so that the scripture might be fulfilled",
+  "claim": "Jesus says he is no longer in the world but they are, and asks the holy Father to keep them in his name so that they may be one; while with them he kept and guarded them and none perished except the son of destruction, in order that scripture be fulfilled.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the Father",
+    "ref": "John.17.11",
+    "note": "addressed as holy Father (πάτερ ἅγιε)"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the son of destruction",
+    "ref": "John.17.12",
+    "note": "called ὁ υἱὸς τῆς ἀπωλείας"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "the_text"
+  ],
+  "topics": [
+   "protection",
+   "unity",
+   "name",
+   "scripture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τηρέω",
+    "gloss": "keep"
+   },
+   {
+    "lemma": "ἀπώλεια",
+    "gloss": "destruction"
+   },
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "πληρόω",
+    "gloss": "fulfil"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὦσιν ἓν ⸀καθὼς ἡμεῖς",
+    "gloss": "so that they may be one as we are",
+    "class": "purpose",
+    "who": "Jesus (petition)"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἡ γραφὴ πληρωθῇ",
+    "gloss": "so that the scripture might be fulfilled",
+    "class": "purpose",
+    "who": "the scripture's fulfilment"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.13.18",
+    "type": "formula",
+    "note": "ἵνα ἡ γραφὴ πληρωθῇ, there with a quotation about the one eating bread"
+   },
+   {
+    "ref": "John.18.9",
+    "type": "back_reference",
+    "note": "18.9 cites οὐκ ἀπώλεσα ἐξ αὐτῶν οὐδένα"
+   }
+  ],
+  "divergence": "17.11 καθώς / καθὼς καί; 17.12 ᾧ / οὕς, καί added; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "The son of destruction is not named here; which scripture is meant is not stated.",
+  "flag": null
+ },
+ {
+  "id": "John.17.13a",
+  "ref": "John.17.13",
+  "end": "John.17.16",
+  "heb": "ταῦτα λαλῶ ἐν τῷ κόσμῳ ἵνα ἔχωσιν τὴν χαρὰν τὴν ἐμὴν πεπληρωμένην … οὐκ ἐρωτῶ ἵνα ἄρῃς αὐτοὺς ἐκ τοῦ κόσμου ἀλλ’ ἵνα τηρήσῃς αὐτοὺς ἐκ τοῦ πονηροῦ",
+  "gloss": "These things I speak in the world so that they may have my joy made full … I do not ask that you take them out of the world but that you keep them from the evil one",
+  "claim": "Jesus says he speaks these things so they may have his joy fulfilled; he gave them the Father's word and the world hated them because they are not of the world as he is not; he asks not that they be taken from the world but that they be kept from the evil one.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the world",
+    "ref": "John.17.14",
+    "note": "the world hated them (ὁ κόσμος ἐμίσησεν αὐτούς)"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity",
+   "reality"
+  ],
+  "topics": [
+   "joy",
+   "hatred",
+   "world",
+   "protection"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μισέω",
+    "gloss": "hate"
+   },
+   {
+    "lemma": "κόσμος",
+    "gloss": "world"
+   },
+   {
+    "lemma": "πονηρός",
+    "gloss": "evil, evil one"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἔχωσιν τὴν χαρὰν τὴν ἐμὴν πεπληρωμένην",
+    "gloss": "so that they may have my joy made full",
+    "class": "purpose",
+    "who": "Jesus"
+   },
+   {
+    "marker": "hina",
+    "heb": "οὐκ ἐρωτῶ ἵνα ἄρῃς αὐτοὺς ἐκ τοῦ κόσμου",
+    "gloss": "I do not ask that you take them out of the world",
+    "class": "content",
+    "who": "content of the request"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἀλλ’ ἵνα τηρήσῃς αὐτοὺς ἐκ τοῦ πονηροῦ",
+    "gloss": "but that you keep them from the evil one",
+    "class": "content",
+    "who": "content of the request"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.15.19",
+    "type": "repetition",
+    "note": "ἐκ τοῦ κόσμου οὐκ ἐστέ ... μισεῖ ὑμᾶς ὁ κόσμος"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "τοῦ πονηροῦ may be masculine (the evil one) or neuter (evil).",
+  "flag": null
+ },
+ {
+  "id": "John.17.17a",
+  "ref": "John.17.17",
+  "end": "John.17.19",
+  "heb": "ἁγίασον αὐτοὺς ἐν τῇ ⸀ἀληθείᾳ· ὁ λόγος ὁ σὸς ἀλήθειά ἐστιν … καὶ ὑπὲρ αὐτῶν ἐγὼ ἁγιάζω ἐμαυτόν, ἵνα ⸂ὦσιν καὶ αὐτοὶ⸃ ἡγιασμένοι ἐν ἀληθείᾳ",
+  "gloss": "Sanctify them in the truth; your word is truth … and for them I sanctify myself, so that they also may be sanctified in truth",
+  "claim": "Jesus asks the Father to sanctify them in the truth and states that the Father's word is truth; as the Father sent him into the world he sent them, and he sanctifies himself for them so that they also may be sanctified in truth.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "holiness",
+   "truth",
+   "word",
+   "sending"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἁγιάζω",
+    "gloss": "sanctify"
+   },
+   {
+    "lemma": "ἀλήθεια",
+    "gloss": "truth"
+   },
+   {
+    "lemma": "ἀποστέλλω",
+    "gloss": "send"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ⸂ὦσιν καὶ αὐτοὶ⸃ ἡγιασμένοι ἐν ἀληθείᾳ",
+    "gloss": "so that they also may be sanctified in truth",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.20.21",
+    "type": "repetition",
+    "note": "καθὼς ἀπέσταλκέν με ὁ πατήρ, κἀγὼ πέμπω ὑμᾶς"
+   }
+  ],
+  "divergence": "17.17 ἀληθείᾳ σου in some manuscripts; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.20a",
+  "ref": "John.17.20",
+  "end": "John.17.21",
+  "heb": "Οὐ περὶ τούτων δὲ ἐρωτῶ μόνον, ἀλλὰ καὶ περὶ τῶν πιστευόντων διὰ τοῦ λόγου αὐτῶν εἰς ἐμέ, ἵνα πάντες ἓν ὦσιν, καθὼς σύ, ⸀πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί … ἵνα ὁ κόσμος ⸀πιστεύῃ ὅτι σύ με ἀπέστειλας",
+  "gloss": "Not for these only do I ask, but also for those who believe in me through their word, that all may be one, as you, Father, in me and I in you … so that the world may believe that you sent me",
+  "claim": "Jesus prays also for those who will believe through the disciples' word, that all may be one as the Father is in him and he in the Father, that they may be in them, so that the world may believe the Father sent him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "unity",
+   "belief",
+   "word",
+   "world"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εἷς",
+    "gloss": "one"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   },
+   {
+    "lemma": "λόγος",
+    "gloss": "word"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα πάντες ἓν ὦσιν",
+    "gloss": "that all may be one",
+    "class": "content",
+    "who": "content of the request"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα καὶ αὐτοὶ ἐν ⸀ἡμῖν ὦσιν",
+    "gloss": "that they also may be in us",
+    "class": "content",
+    "who": "content of the request"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὁ κόσμος ⸀πιστεύῃ ὅτι σύ με ἀπέστειλας",
+    "gloss": "so that the world may believe that you sent me",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.10.38",
+    "type": "repetition",
+    "note": "ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί"
+   },
+   {
+    "ref": "John.14.10",
+    "type": "repetition",
+    "note": "ἐγὼ ἐν τῷ πατρὶ καὶ ὁ πατὴρ ἐν ἐμοί"
+   }
+  ],
+  "divergence": "17.21 πάτερ / πατήρ; ἡμῖν / ἡμῖν ἕν; πιστεύῃ / πιστεύσῃ; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.22a",
+  "ref": "John.17.22",
+  "end": "John.17.23",
+  "heb": "κἀγὼ τὴν δόξαν ἣν δέδωκάς μοι δέδωκα αὐτοῖς, ἵνα ὦσιν ἓν καθὼς ἡμεῖς ⸀ἕν … ἵνα γινώσκῃ ὁ κόσμος ὅτι σύ με ἀπέστειλας καὶ ἠγάπησας αὐτοὺς καθὼς ἐμὲ ἠγάπησας",
+  "gloss": "And the glory which you have given me I have given them, so that they may be one as we are one … so that the world may know that you sent me and loved them as you loved me",
+  "claim": "Jesus says he has given them the glory the Father gave him so that they may be one and perfected into one, so that the world may know the Father sent him and loved them as he loved him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "glory",
+   "unity",
+   "love",
+   "world"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "τελειόω",
+    "gloss": "perfect"
+   },
+   {
+    "lemma": "ἀγαπάω",
+    "gloss": "love"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὦσιν ἓν καθὼς ἡμεῖς ⸀ἕν",
+    "gloss": "so that they may be one as we are one",
+    "class": "purpose",
+    "who": "Jesus"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὦσιν τετελειωμένοι εἰς ἕν",
+    "gloss": "so that they may be perfected into one",
+    "class": "purpose",
+    "who": "Jesus"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα γινώσκῃ ὁ κόσμος",
+    "gloss": "so that the world may know",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.17.24a",
+  "ref": "John.17.24",
+  "end": "John.17.26",
+  "heb": "πάτερ, ⸀ὃ δέδωκάς μοι, θέλω ἵνα ὅπου εἰμὶ ἐγὼ κἀκεῖνοι ὦσιν μετ’ ἐμοῦ, ἵνα θεωρῶσιν τὴν δόξαν τὴν ἐμὴν … ὅτι ἠγάπησάς με πρὸ καταβολῆς κόσμου. ⸀Πάτερ δίκαιε, καὶ ὁ κόσμος σε οὐκ ἔγνω",
+  "gloss": "Father, what you have given me, I will that where I am they also may be with me, so that they may behold my glory … because you loved me before the foundation of the world. Righteous Father, the world did not know you",
+  "claim": "Jesus wills that those given him be with him where he is, to behold his glory given because the Father loved him before the foundation of the world; he tells the righteous Father that the world did not know him but he did and these knew the Father sent him, and that he made and will make known the Father's name so that the Father's love and he himself may be in them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the Father",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the Father",
+    "ref": "John.17.25",
+    "note": "addressed as righteous Father (Πάτερ δίκαιε)"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the world",
+    "ref": "John.17.25",
+    "note": "the world did not know the Father (ὁ κόσμος σε οὐκ ἔγνω)"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "the disciples",
+    "ref": "John.17.25",
+    "note": "these knew that the Father sent him"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "glory",
+   "love",
+   "knowledge",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θέλω",
+    "gloss": "will"
+   },
+   {
+    "lemma": "καταβολή",
+    "gloss": "foundation"
+   },
+   {
+    "lemma": "γνωρίζω",
+    "gloss": "make known"
+   },
+   {
+    "lemma": "ἀγάπη",
+    "gloss": "love"
+   }
+  ],
+  "form": {
+   "label": "prayer",
+   "criterion": "vocative address Πάτερ with imperatives and first-person report directed to the Father"
+  },
+  "setting": "Jesus' prayer to the Father in the presence of the disciples, after the discourse and before going out to the garden (17.1; 18.1).",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "θέλω ἵνα ὅπου εἰμὶ ἐγὼ κἀκεῖνοι ὦσιν μετ’ ἐμοῦ",
+    "gloss": "I will that where I am they also may be with me",
+    "class": "content",
+    "who": "content of Jesus' will"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα θεωρῶσιν τὴν δόξαν τὴν ἐμὴν",
+    "gloss": "so that they may behold my glory",
+    "class": "purpose",
+    "who": "Jesus"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἡ ἀγάπη ἣν ἠγάπησάς με ἐν αὐτοῖς ᾖ",
+    "gloss": "so that the love with which you loved me may be in them",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.14.3",
+    "type": "repetition",
+    "note": "ὅπου εἰμὶ ἐγὼ καὶ ὑμεῖς ἦτε"
+   }
+  ],
+  "divergence": "17.24 πάτερ / πατήρ; ὅ / οὕς; δέδωκας / ἔδωκας; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.1a",
+  "ref": "John.18.1",
+  "end": "John.18.3",
+  "heb": "ἐξῆλθεν σὺν τοῖς μαθηταῖς αὐτοῦ πέραν τοῦ χειμάρρου ⸀τοῦ Κεδρὼν ὅπου ἦν κῆπος … ὁ οὖν Ἰούδας λαβὼν τὴν σπεῖραν καὶ ἐκ τῶν ἀρχιερέων καὶ ⸂ἐκ τῶν⸃ Φαρισαίων ὑπηρέτας ἔρχεται ἐκεῖ μετὰ φανῶν καὶ λαμπάδων καὶ ὅπλων",
+  "gloss": "He went out with his disciples across the winter-torrent Kidron where there was a garden … so Judas, having taken the cohort and attendants from the chief priests and from the Pharisees, comes there with lanterns and torches and weapons",
+  "claim": "The narrator states that Jesus went with his disciples across the Kidron to a garden where he often gathered with them; Judas, who knew the place, came there with the cohort and attendants of the chief priests and Pharisees, bearing lanterns, torches and weapons.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Judas",
+    "ref": "John.18.2",
+    "note": "designated ὁ παραδιδοὺς αὐτόν, the one handing him over"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "garden",
+   "betrayal",
+   "arrest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χείμαρρος",
+    "gloss": "winter torrent"
+   },
+   {
+    "lemma": "κῆπος",
+    "gloss": "garden"
+   },
+   {
+    "lemma": "σπεῖρα",
+    "gloss": "cohort"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist and historic-present narrative chain"
+  },
+  "setting": "The garden across the Kidron, at night, at Jesus' arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "18.1 τοῦ Κεδρών / τῶν Κέδρων / τοῦ Κέδρου; unverified.",
+  "metaCandidate": "Kidron valley east of Jerusalem; Roman auxiliary cohort (speira) stationed in Jerusalem (Josephus)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.4a",
+  "ref": "John.18.4",
+  "end": "John.18.6",
+  "heb": "Ἰησοῦς ⸀οὖν εἰδὼς πάντα τὰ ἐρχόμενα ἐπ’ αὐτὸν ⸂ἐξῆλθεν … λέγει ⸀αὐτοῖς· Ἐγώ εἰμι … ὡς οὖν εἶπεν ⸀αὐτοῖς· Ἐγώ εἰμι, ἀπῆλθον εἰς τὰ ὀπίσω καὶ ἔπεσαν χαμαί",
+  "gloss": "So Jesus, knowing all the things coming upon him, went out … he says to them, I am … so when he said to them, I am, they went backward and fell to the ground",
+  "claim": "The narrator states that Jesus, knowing all that was coming on him, went out and asked whom they sought; when they answered 'Jesus the Nazarene' he said 'I am', and at that word they drew back and fell to the ground, Judas standing with them.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the arresting party",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Jesus",
+    "ref": "John.18.4",
+    "note": "knew all things coming upon him (εἰδὼς πάντα τὰ ἐρχόμενα)"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "arrest",
+   "self-identification",
+   "knowledge"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εἰμί",
+    "gloss": "be (ἐγώ εἰμι)"
+   },
+   {
+    "lemma": "πίπτω",
+    "gloss": "fall"
+   },
+   {
+    "lemma": "οἶδα",
+    "gloss": "know"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The garden across the Kidron, at night, at Jesus' arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.8.58",
+    "type": "formula",
+    "note": "ἐγώ εἰμι"
+   },
+   {
+    "ref": "John.13.19",
+    "type": "formula",
+    "note": "ἵνα πιστεύσητε ... ὅτι ἐγώ εἰμι"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Ἐγώ εἰμι answers 'Jesus the Nazarene' ('I am he'); the text records the falling back without explaining it.",
+  "flag": null
+ },
+ {
+  "id": "John.18.7a",
+  "ref": "John.18.7",
+  "end": "John.18.9",
+  "heb": "Εἶπον ὑμῖν ὅτι ἐγώ εἰμι· εἰ οὖν ἐμὲ ζητεῖτε, ἄφετε τούτους ὑπάγειν· ἵνα πληρωθῇ ὁ λόγος ὃν εἶπεν ὅτι Οὓς δέδωκάς μοι οὐκ ἀπώλεσα ἐξ αὐτῶν οὐδένα",
+  "gloss": "I told you that I am; so if you seek me, let these go; so that the word might be fulfilled which he spoke, Of those whom you have given me I lost not one",
+  "claim": "Jesus asks again whom they seek, repeats 'I am', and tells them to let the disciples go; the narrator states this was so that Jesus' own earlier word would be fulfilled, that he lost none of those given him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the arresting party",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "fulfilment",
+   "protection",
+   "self-identification"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πληρόω",
+    "gloss": "fulfil"
+   },
+   {
+    "lemma": "ἀπόλλυμι",
+    "gloss": "lose, destroy"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech; narrator's ἵνα πληρωθῇ comment"
+  },
+  "setting": "The garden across the Kidron, at night, at Jesus' arrest.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα πληρωθῇ ὁ λόγος ὃν εἶπεν",
+    "gloss": "so that the word which he spoke might be fulfilled",
+    "class": "purpose",
+    "who": "narrator's statement of the purpose of the event"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.17.12",
+    "type": "fulfillment",
+    "note": "οὐδεὶς ἐξ αὐτῶν ἀπώλετο; Jesus' own word treated as fulfilled like scripture"
+   },
+   {
+    "ref": "John.6.39",
+    "type": "back_reference",
+    "note": "πᾶν ὃ δέδωκέν μοι μὴ ἀπολέσω ἐξ αὐτοῦ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.10a",
+  "ref": "John.18.10",
+  "end": "John.18.11",
+  "heb": "Σίμων οὖν Πέτρος ἔχων μάχαιραν εἵλκυσεν αὐτὴν καὶ ἔπαισεν τὸν τοῦ ἀρχιερέως δοῦλον … ἦν δὲ ὄνομα τῷ δούλῳ Μάλχος … τὸ ποτήριον ὃ δέδωκέν μοι ὁ πατὴρ οὐ μὴ πίω αὐτό;",
+  "gloss": "So Simon Peter, having a sword, drew it and struck the high priest's slave … and the slave's name was Malchus … the cup which the Father has given me, shall I not drink it?",
+  "claim": "The narrator states that Simon Peter struck the high priest's slave Malchus with a sword, cutting off his right ear; Jesus tells Peter to sheathe the sword, asking whether he should not drink the cup the Father has given him.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Peter",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "sword",
+   "cup",
+   "violence"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μάχαιρα",
+    "gloss": "sword"
+   },
+   {
+    "lemma": "ποτήριον",
+    "gloss": "cup"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The garden across the Kidron, at night, at Jesus' arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.12a",
+  "ref": "John.18.12",
+  "end": "John.18.14",
+  "heb": "συνέλαβον τὸν Ἰησοῦν καὶ ἔδησαν αὐτὸν καὶ ⸀ἤγαγον πρὸς Ἅνναν πρῶτον· ἦν γὰρ πενθερὸς τοῦ Καϊάφα, ὃς ἦν ἀρχιερεὺς τοῦ ἐνιαυτοῦ ἐκείνου … ὅτι συμφέρει ἕνα ἄνθρωπον ⸀ἀποθανεῖν ὑπὲρ τοῦ λαοῦ",
+  "gloss": "They seized Jesus and bound him and led him to Annas first; for he was father-in-law of Caiaphas, who was high priest that year … that it is advantageous that one man die for the people",
+  "claim": "The narrator states that the cohort, its chiliarch and the Jewish attendants arrested and bound Jesus and led him first to Annas, father-in-law of Caiaphas the high priest of that year, the one who had advised that it was expedient for one man to die for the people.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "arrest",
+   "priesthood",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρχιερεύς",
+    "gloss": "high priest"
+   },
+   {
+    "lemma": "συμφέρω",
+    "gloss": "be advantageous"
+   },
+   {
+    "lemma": "χιλίαρχος",
+    "gloss": "commander of a thousand"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with explanatory γάρ and δέ clauses"
+  },
+  "setting": "The garden across the Kidron, at night, at Jesus' arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.11.50",
+    "type": "back_reference",
+    "note": "συμφέρει ὑμῖν ἵνα εἷς ἄνθρωπος ἀποθάνῃ ὑπὲρ τοῦ λαοῦ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Annas and Caiaphas as high priests (Josephus, Antiquities 18); Caiaphas family ossuary, Jerusalem",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.15a",
+  "ref": "John.18.15",
+  "end": "John.18.18",
+  "heb": "ὁ δὲ μαθητὴς ἐκεῖνος ἦν γνωστὸς τῷ ἀρχιερεῖ … Μὴ καὶ σὺ ἐκ τῶν μαθητῶν εἶ τοῦ ἀνθρώπου τούτου; λέγει ἐκεῖνος· Οὐκ εἰμί",
+  "gloss": "And that disciple was known to the high priest … Are you also not one of this man's disciples? He says, I am not",
+  "claim": "The narrator states that Peter and another disciple known to the high priest followed Jesus; the other disciple brought Peter into the court, where the doorkeeper girl asked if he was one of Jesus' disciples and Peter said 'I am not'; he stood warming himself with the slaves and attendants by a charcoal fire.",
+  "speaker": {
+   "type": "human",
+   "name": "Peter",
+   "mediator": null
+  },
+  "addressee": "the doorkeeper",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "denial",
+   "discipleship",
+   "fire"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρνέομαι",
+    "gloss": "deny"
+   },
+   {
+    "lemma": "γνωστός",
+    "gloss": "known"
+   },
+   {
+    "lemma": "ἀνθρακιά",
+    "gloss": "charcoal fire"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The house/court of the high priest in Jerusalem during the night after the arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.13.38",
+    "type": "callback",
+    "note": "Jesus had foretold ἕως οὗ ἀρνήσῃ με τρίς"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The other disciple known to the high priest is not named.",
+  "flag": null
+ },
+ {
+  "id": "John.18.19a",
+  "ref": "John.18.19",
+  "end": "John.18.24",
+  "heb": "Ἐγὼ παρρησίᾳ ⸀λελάληκα τῷ κόσμῳ· ἐγὼ πάντοτε ἐδίδαξα ἐν συναγωγῇ καὶ ἐν τῷ ἱερῷ … καὶ ἐν κρυπτῷ ἐλάλησα οὐδέν … Εἰ κακῶς ἐλάλησα, μαρτύρησον περὶ τοῦ κακοῦ· εἰ δὲ καλῶς, τί με δέρεις;",
+  "gloss": "I have spoken openly to the world; I always taught in synagogue and in the temple … and in secret I spoke nothing … If I spoke wrongly, testify about the wrong; but if rightly, why do you strike me?",
+  "claim": "When questioned by the high priest about his disciples and teaching, Jesus says he spoke openly in synagogue and temple and nothing in secret, and tells him to ask the hearers; struck by an attendant, he asks for testimony if he spoke wrongly; Annas then sent him bound to Caiaphas.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the high priest; an attendant",
+  "evaluations": [
+   {
+    "evaluator": "attendant",
+    "of": "Jesus",
+    "ref": "John.18.22",
+    "note": "rebukes his answer to the high priest (Οὕτως ἀποκρίνῃ τῷ ἀρχιερεῖ;)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "teaching",
+   "testimony",
+   "temple",
+   "synagogue"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παρρησία",
+    "gloss": "openness"
+   },
+   {
+    "lemma": "διδάσκω",
+    "gloss": "teach"
+   },
+   {
+    "lemma": "μαρτυρέω",
+    "gloss": "testify"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The house/court of the high priest in Jerusalem during the night after the arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The high priest questioning Jesus in 18.19 is not named; Annas sends him to Caiaphas in 18.24.",
+  "flag": null
+ },
+ {
+  "id": "John.18.25a",
+  "ref": "John.18.25",
+  "end": "John.18.27",
+  "heb": "Μὴ καὶ σὺ ἐκ τῶν μαθητῶν αὐτοῦ εἶ; ⸀ἠρνήσατο ἐκεῖνος καὶ εἶπεν· Οὐκ εἰμί … πάλιν οὖν ⸀ἠρνήσατο Πέτρος· καὶ εὐθέως ἀλέκτωρ ἐφώνησεν",
+  "gloss": "Are you also not one of his disciples? He denied and said, I am not … So Peter again denied; and immediately a rooster crowed",
+  "claim": "The narrator states that Peter, warming himself, denied being a disciple when asked, and denied again when a relative of the slave whose ear he cut off said he had seen him in the garden; immediately a rooster crowed.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Peter",
+    "ref": "John.18.25",
+    "note": "ἠρνήσατο, he denied (twice in this passage)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "denial",
+   "rooster"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρνέομαι",
+    "gloss": "deny"
+   },
+   {
+    "lemma": "ἀλέκτωρ",
+    "gloss": "rooster"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The house/court of the high priest in Jerusalem during the night after the arrest.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.13.38",
+    "type": "callback",
+    "note": "οὐ μὴ ἀλέκτωρ φωνήσῃ ἕως οὗ ἀρνήσῃ με τρίς; the narrator does not mark it as fulfilment"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.28a",
+  "ref": "John.18.28",
+  "end": "John.18.30",
+  "heb": "Ἄγουσιν οὖν τὸν Ἰησοῦν ἀπὸ τοῦ Καϊάφα εἰς τὸ πραιτώριον· ἦν δὲ πρωΐ· καὶ αὐτοὶ οὐκ εἰσῆλθον εἰς τὸ πραιτώριον, ἵνα μὴ μιανθῶσιν ⸀ἀλλὰ φάγωσιν τὸ πάσχα",
+  "gloss": "So they lead Jesus from Caiaphas to the praetorium; and it was early; and they did not enter the praetorium, so that they might not be defiled but might eat the Passover",
+  "claim": "The narrator states that Jesus was led from Caiaphas to the praetorium early in the morning, and that his accusers did not enter it so as not to be defiled and be able to eat the Passover; Pilate came out asking their charge, and they answered that they would not have handed him over if he were not doing evil.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "the accusers",
+    "of": "Jesus",
+    "ref": "John.18.30",
+    "note": "called an evildoer (κακὸν ποιῶν)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "purity",
+   "passover",
+   "trial",
+   "accusation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πραιτώριον",
+    "gloss": "praetorium"
+   },
+   {
+    "lemma": "μιαίνω",
+    "gloss": "defile"
+   },
+   {
+    "lemma": "πάσχα",
+    "gloss": "Passover"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ μιανθῶσιν ⸀ἀλλὰ φάγωσιν τὸ πάσχα",
+    "gloss": "so that they might not be defiled but might eat the Passover",
+    "class": "negative_purpose",
+    "who": "the accusers"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Pontius Pilate (Caesarea Pilate inscription); praetorium in Jerusalem; Passover calendar and purity practice",
+  "ambiguity": "The subject 'they' who lead Jesus is not specified.",
+  "flag": null
+ },
+ {
+  "id": "John.18.31a",
+  "ref": "John.18.31",
+  "end": "John.18.32",
+  "heb": "Λάβετε αὐτὸν ὑμεῖς, καὶ κατὰ τὸν νόμον ὑμῶν κρίνατε αὐτόν … Ἡμῖν οὐκ ἔξεστιν ἀποκτεῖναι οὐδένα· ἵνα ὁ λόγος τοῦ Ἰησοῦ πληρωθῇ ὃν εἶπεν σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν",
+  "gloss": "Take him yourselves and judge him according to your law … It is not permitted to us to kill anyone; so that the word of Jesus might be fulfilled which he spoke signifying by what kind of death he was about to die",
+  "claim": "Pilate tells the Jews to judge Jesus by their own law; they reply that they are not permitted to put anyone to death; the narrator states this was so that Jesus' word indicating the manner of his death would be fulfilled.",
+  "speaker": {
+   "type": "collective",
+   "name": "the Jews",
+   "mediator": null
+  },
+  "addressee": "Pilate",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "law",
+   "execution",
+   "fulfilment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔξεστι",
+    "gloss": "it is lawful"
+   },
+   {
+    "lemma": "πληρόω",
+    "gloss": "fulfil"
+   },
+   {
+    "lemma": "σημαίνω",
+    "gloss": "signify"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech; narrator's ἵνα πληρωθῇ comment"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὁ λόγος τοῦ Ἰησοῦ πληρωθῇ",
+    "gloss": "so that the word of Jesus might be fulfilled",
+    "class": "purpose",
+    "who": "narrator's statement of the purpose of the event"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.12.33",
+    "type": "fulfillment",
+    "note": "τοῦτο δὲ ἔλεγεν σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν, verbatim"
+   },
+   {
+    "ref": "John.3.14",
+    "type": "back_reference",
+    "note": "ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Roman restriction of capital jurisdiction in Judea (Josephus, War 2.117; Antiquities 20.200-203)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.33a",
+  "ref": "John.18.33",
+  "end": "John.18.35",
+  "heb": "Σὺ εἶ ὁ βασιλεὺς τῶν Ἰουδαίων; … Μήτι ἐγὼ Ἰουδαῖός εἰμι; τὸ ἔθνος τὸ σὸν καὶ οἱ ἀρχιερεῖς παρέδωκάν σε ἐμοί· τί ἐποίησας;",
+  "gloss": "Are you the king of the Jews? … Am I a Jew? Your nation and the chief priests handed you over to me; what have you done?",
+  "claim": "Pilate asks Jesus whether he is the king of the Jews; Jesus asks whether he says this of himself or others told him; Pilate replies that he is not a Jew, that Jesus' own nation and chief priests handed him over, and asks what he has done.",
+  "speaker": {
+   "type": "human",
+   "name": "Pilate",
+   "mediator": null
+  },
+  "addressee": "Jesus",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "trial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βασιλεύς",
+    "gloss": "king"
+   },
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.18.36a",
+  "ref": "John.18.36",
+  "end": "John.18.37",
+  "heb": "Ἡ βασιλεία ἡ ἐμὴ οὐκ ἔστιν ἐκ τοῦ κόσμου τούτου … ἵνα μὴ παραδοθῶ τοῖς Ἰουδαίοις … ἐγὼ εἰς τοῦτο γεγέννημαι καὶ εἰς τοῦτο ἐλήλυθα εἰς τὸν κόσμον ἵνα μαρτυρήσω τῇ ἀληθείᾳ",
+  "gloss": "My kingdom is not from this world … so that I might not be handed over to the Jews … I for this have been born and for this have come into the world, so that I might testify to the truth",
+  "claim": "Jesus tells Pilate that his kingdom is not from this world, otherwise his attendants would fight to prevent his being handed over; asked if he is then a king, he says 'You say that I am a king', and states that he was born and came into the world to testify to the truth, and everyone who is of the truth hears his voice.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pilate",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "kingdom",
+   "truth",
+   "testimony",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βασιλεία",
+    "gloss": "kingdom"
+   },
+   {
+    "lemma": "ἀλήθεια",
+    "gloss": "truth"
+   },
+   {
+    "lemma": "μαρτυρέω",
+    "gloss": "testify"
+   },
+   {
+    "lemma": "γεννάω",
+    "gloss": "be born"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ παραδοθῶ τοῖς Ἰουδαίοις",
+    "gloss": "so that I might not be handed over to the Jews",
+    "class": "negative_purpose",
+    "who": "Jesus' attendants (hypothetical)"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα μαρτυρήσω τῇ ἀληθείᾳ",
+    "gloss": "so that I might testify to the truth",
+    "class": "purpose",
+    "who": "Jesus"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.10.27",
+    "type": "repetition",
+    "note": "τῆς φωνῆς μου ἀκούουσιν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Σὺ λέγεις ὅτι βασιλεύς εἰμι may be read as assent or as distancing.",
+  "flag": null
+ },
+ {
+  "id": "John.18.38a",
+  "ref": "John.18.38",
+  "end": "John.18.40",
+  "heb": "Τί ἐστιν ἀλήθεια; … Ἐγὼ οὐδεμίαν ⸂εὑρίσκω ἐν αὐτῷ αἰτίαν⸃· ἔστιν δὲ συνήθεια ὑμῖν ἵνα ἕνα ⸂ἀπολύσω ὑμῖν⸃ ἐν τῷ πάσχα … ἦν δὲ ὁ Βαραββᾶς λῃστής",
+  "gloss": "What is truth? … I find no charge in him; but you have a custom that I release one to you at the Passover … and Barabbas was a bandit",
+  "claim": "Pilate asks 'What is truth?', goes out and tells the Jews he finds no case against Jesus, and offers by their Passover custom to release the king of the Jews; they cry out for Barabbas instead, whom the narrator calls a bandit.",
+  "speaker": {
+   "type": "human",
+   "name": "Pilate",
+   "mediator": null
+  },
+  "addressee": "the Jews",
+  "evaluations": [
+   {
+    "evaluator": "Pilate",
+    "of": "Jesus",
+    "ref": "John.18.38",
+    "note": "finds no charge in him (οὐδεμίαν εὑρίσκω ἐν αὐτῷ αἰτίαν)"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Barabbas",
+    "ref": "John.18.40",
+    "note": "ὁ Βαραββᾶς λῃστής, a bandit"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "truth",
+   "release",
+   "passover",
+   "custom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "αἰτία",
+    "gloss": "charge, cause"
+   },
+   {
+    "lemma": "συνήθεια",
+    "gloss": "custom"
+   },
+   {
+    "lemma": "λῃστής",
+    "gloss": "bandit"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἔστιν δὲ συνήθεια ὑμῖν ἵνα ἕνα ⸂ἀπολύσω ὑμῖν",
+    "gloss": "you have a custom that I release one to you",
+    "class": "epexegetical",
+    "who": "defines the custom"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Passover amnesty custom (no external attestation known to the analyst; unverified)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.1a",
+  "ref": "John.19.1",
+  "end": "John.19.3",
+  "heb": "ἔλαβεν ὁ Πιλᾶτος τὸν Ἰησοῦν καὶ ἐμαστίγωσεν. καὶ οἱ στρατιῶται πλέξαντες στέφανον ἐξ ἀκανθῶν … Χαῖρε, ὁ βασιλεὺς τῶν Ἰουδαίων",
+  "gloss": "Pilate took Jesus and flogged him. And the soldiers, having woven a crown out of thorns … Hail, the king of the Jews",
+  "claim": "The narrator states that Pilate had Jesus flogged and that the soldiers put a thorn crown and purple robe on him, hailed him mockingly as king of the Jews, and struck him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "flogging",
+   "mockery",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μαστιγόω",
+    "gloss": "flog"
+   },
+   {
+    "lemma": "στέφανος",
+    "gloss": "crown"
+   },
+   {
+    "lemma": "ἄκανθα",
+    "gloss": "thorn"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist and imperfect narrative chain"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman flogging before crucifixion (Roman and Josephan accounts)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.4a",
+  "ref": "John.19.4",
+  "end": "John.19.5",
+  "heb": "Ἴδε ἄγω ὑμῖν αὐτὸν ἔξω, ἵνα γνῶτε ὅτι ⸂οὐδεμίαν αἰτίαν εὑρίσκω ἐν αὐτῷ … Ἰδοὺ ὁ ἄνθρωπος",
+  "gloss": "Look, I bring him out to you, so that you may know that I find no charge in him … Behold the man",
+  "claim": "Pilate brings Jesus out to the crowd so that they may know he finds no charge in him; Jesus comes out wearing the thorn crown and purple robe and Pilate says 'Behold the man'.",
+  "speaker": {
+   "type": "human",
+   "name": "Pilate",
+   "mediator": null
+  },
+  "addressee": "the Jews",
+  "evaluations": [
+   {
+    "evaluator": "Pilate",
+    "of": "Jesus",
+    "ref": "John.19.4",
+    "note": "finds no charge in him"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "innocence",
+   "mockery"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "αἰτία",
+    "gloss": "charge"
+   },
+   {
+    "lemma": "ἄνθρωπος",
+    "gloss": "man"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα γνῶτε ὅτι ⸂οὐδεμίαν αἰτίαν εὑρίσκω ἐν αὐτῷ",
+    "gloss": "so that you may know that I find no charge in him",
+    "class": "purpose",
+    "who": "Pilate"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The speaker of Ἰδοὺ ὁ ἄνθρωπος is presumably Pilate; the subject of λέγει is not named.",
+  "flag": null
+ },
+ {
+  "id": "John.19.6a",
+  "ref": "John.19.6",
+  "end": "John.19.7",
+  "heb": "Σταύρωσον ⸀σταύρωσον … ἐγὼ γὰρ οὐχ εὑρίσκω ἐν αὐτῷ αἰτίαν … Ἡμεῖς νόμον ἔχομεν, καὶ κατὰ τὸν ⸀νόμον ὀφείλει ἀποθανεῖν, ὅτι ⸂υἱὸν θεοῦ ἑαυτὸν⸃ ἐποίησεν",
+  "gloss": "Crucify, crucify … for I find no charge in him … We have a law, and according to the law he ought to die, because he made himself Son of God",
+  "claim": "The chief priests and attendants cry for crucifixion; Pilate tells them to crucify him themselves since he finds no charge; the Jews reply that by their law he ought to die because he made himself Son of God.",
+  "speaker": {
+   "type": "collective",
+   "name": "the Jews",
+   "mediator": null
+  },
+  "addressee": "Pilate",
+  "evaluations": [
+   {
+    "evaluator": "the Jews",
+    "of": "Jesus",
+    "ref": "John.19.7",
+    "note": "he made himself Son of God and ought to die (ὀφείλει ἀποθανεῖν)"
+   },
+   {
+    "evaluator": "Pilate",
+    "of": "Jesus",
+    "ref": "John.19.6",
+    "note": "finds no charge in him"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "crucifixion",
+   "law",
+   "sonship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σταυρόω",
+    "gloss": "crucify"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "υἱός",
+    "gloss": "son"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.5.18",
+    "type": "callback",
+    "note": "ἴσον ἑαυτὸν ποιῶν τῷ θεῷ"
+   },
+   {
+    "ref": "John.10.33",
+    "type": "callback",
+    "note": "ποιεῖς σεαυτὸν θεόν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The law referred to is not specified by the speakers.",
+  "flag": null
+ },
+ {
+  "id": "John.19.8a",
+  "ref": "John.19.8",
+  "end": "John.19.11",
+  "heb": "Πόθεν εἶ σύ; … οὐκ οἶδας ὅτι ἐξουσίαν ἔχω ⸂ἀπολῦσαί σε … Οὐκ εἶχες ἐξουσίαν ⸂κατ’ ἐμοῦ οὐδεμίαν⸃ εἰ μὴ ἦν ⸂δεδομένον σοι⸃ ἄνωθεν· διὰ τοῦτο ὁ ⸀παραδούς μέ σοι μείζονα ἁμαρτίαν ἔχει",
+  "gloss": "Where are you from? … do you not know that I have authority to release you … You would have no authority against me at all unless it had been given to you from above; therefore the one who handed me over to you has greater sin",
+  "claim": "The narrator states that Pilate grew more afraid and asked Jesus where he was from; Jesus gave no answer; when Pilate claimed authority to release or crucify him, Jesus replied that Pilate's authority was given from above and that the one who handed him over has the greater sin.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Pilate",
+  "evaluations": [
+   {
+    "evaluator": "Jesus",
+    "of": "the one who handed him over",
+    "ref": "John.19.11",
+    "note": "has greater sin (μείζονα ἁμαρτίαν)"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Pilate",
+    "ref": "John.19.8",
+    "note": "was more afraid (μᾶλλον ἐφοβήθη)"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "authority",
+   "sin",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξουσία",
+    "gloss": "authority"
+   },
+   {
+    "lemma": "ἄνωθεν",
+    "gloss": "from above"
+   },
+   {
+    "lemma": "ἁμαρτία",
+    "gloss": "sin"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "μείζονα ἁμαρτίαν ἔχει",
+   "note": "the sin of the one who handed Jesus over is greater (than Pilate's)"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The one who handed Jesus over is not named (Judas, Caiaphas, or the Jews).",
+  "flag": null
+ },
+ {
+  "id": "John.19.12a",
+  "ref": "John.19.12",
+  "end": "John.19.12",
+  "heb": "Ἐὰν τοῦτον ἀπολύσῃς, οὐκ εἶ φίλος τοῦ Καίσαρος· πᾶς ὁ βασιλέα ἑαυτὸν ποιῶν ἀντιλέγει τῷ Καίσαρι",
+  "gloss": "If you release this man, you are not Caesar's friend; everyone who makes himself a king opposes Caesar",
+  "claim": "The narrator states that from this Pilate sought to release Jesus; the Jews cry that if he does he is not Caesar's friend, since anyone making himself king opposes Caesar.",
+  "speaker": {
+   "type": "collective",
+   "name": "the Jews",
+   "mediator": null
+  },
+  "addressee": "Pilate",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "caesar",
+   "kingship",
+   "loyalty"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Καῖσαρ",
+    "gloss": "Caesar"
+   },
+   {
+    "lemma": "φίλος",
+    "gloss": "friend"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "'Friend of Caesar' (amicus Caesaris) as Roman title; Tiberius' treason law",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.13a",
+  "ref": "John.19.13",
+  "end": "John.19.16",
+  "heb": "ἐκάθισεν ⸀ἐπὶ βήματος εἰς τόπον λεγόμενον Λιθόστρωτον, Ἑβραϊστὶ δὲ Γαββαθα. ἦν δὲ παρασκευὴ τοῦ πάσχα, ὥρα ⸂ἦν ὡς⸃ ἕκτη … Οὐκ ἔχομεν βασιλέα εἰ μὴ Καίσαρα. τότε οὖν παρέδωκεν αὐτὸν αὐτοῖς ἵνα σταυρωθῇ",
+  "gloss": "He sat on the judgment seat at a place called Lithostrotos, in Hebrew Gabbatha. And it was the preparation of the Passover, about the sixth hour … We have no king but Caesar. Then he handed him over to them to be crucified",
+  "claim": "The narrator states that Pilate sat on the judgment seat at the Stone Pavement (Gabbatha) at about the sixth hour on the preparation of the Passover and said 'Behold your king'; the chief priests declared they had no king but Caesar, and Pilate handed Jesus over to be crucified.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "the chief priests",
+    "of": "themselves",
+    "ref": "John.19.15",
+    "note": "declare Οὐκ ἔχομεν βασιλέα εἰ μὴ Καίσαρα"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "caesar",
+   "judgment seat",
+   "passover"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βῆμα",
+    "gloss": "judgment seat"
+   },
+   {
+    "lemma": "παρασκευή",
+    "gloss": "preparation"
+   },
+   {
+    "lemma": "Καῖσαρ",
+    "gloss": "Caesar"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Pilate's praetorium in Jerusalem, early morning on the day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "παρέδωκεν αὐτὸν αὐτοῖς ἵνα σταυρωθῇ",
+    "gloss": "he handed him over to them to be crucified",
+    "class": "purpose",
+    "who": "Pilate"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Lithostrotos/Gabbatha pavement in Jerusalem; Passover chronology (sixth hour of preparation)",
+  "ambiguity": "ἐκάθισεν could be read transitively (seated Jesus) or intransitively (Pilate sat).",
+  "flag": null
+ },
+ {
+  "id": "John.19.17a",
+  "ref": "John.19.17",
+  "end": "John.19.18",
+  "heb": "καὶ βαστάζων ⸂αὑτῷ τὸν σταυρὸν⸃ ἐξῆλθεν εἰς ⸀τὸν λεγόμενον Κρανίου Τόπον, ⸀ὃ λέγεται Ἑβραϊστὶ Γολγοθα, ὅπου αὐτὸν ἐσταύρωσαν",
+  "gloss": "And carrying the cross for himself he went out to what is called Place of a Skull, which is called in Hebrew Golgotha, where they crucified him",
+  "claim": "The narrator states that Jesus carried his own cross to the Place of the Skull, Golgotha, where he was crucified with two others, one on each side and Jesus in the middle.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "crucifixion",
+   "cross",
+   "golgotha"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σταυρός",
+    "gloss": "cross"
+   },
+   {
+    "lemma": "Γολγοθα",
+    "gloss": "Golgotha"
+   },
+   {
+    "lemma": "κρανίον",
+    "gloss": "skull"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative with place-name glosses"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Location of Golgotha outside Jerusalem's walls; Roman crucifixion practice (Giv'at ha-Mivtar heel bone)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.19a",
+  "ref": "John.19.19",
+  "end": "John.19.22",
+  "heb": "ἔγραψεν δὲ καὶ τίτλον ὁ Πιλᾶτος … Ἰησοῦς ὁ Ναζωραῖος ὁ βασιλεὺς τῶν Ἰουδαίων … καὶ ἦν γεγραμμένον Ἑβραϊστί, ⸂Ῥωμαϊστί, Ἑλληνιστί … Ὃ γέγραφα γέγραφα",
+  "gloss": "And Pilate also wrote a title … Jesus the Nazarene the king of the Jews … and it was written in Hebrew, Latin, Greek … What I have written I have written",
+  "claim": "The narrator states that Pilate wrote a title on the cross, 'Jesus the Nazarene the King of the Jews', in Hebrew, Latin and Greek, read by many because the place was near the city; when the chief priests asked him to change it to a claim made by Jesus, Pilate answered 'What I have written I have written'.",
+  "speaker": {
+   "type": "human",
+   "name": "Pilate",
+   "mediator": null
+  },
+  "addressee": "the chief priests",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "writing",
+   "kingship",
+   "inscription",
+   "language"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τίτλος",
+    "gloss": "inscription"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "βασιλεύς",
+    "gloss": "king"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.18.33",
+    "type": "callback",
+    "note": "ὁ βασιλεὺς τῶν Ἰουδαίων repeated through the trial"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Trilingual public inscriptions and the titulus of Roman executions",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.23a",
+  "ref": "John.19.23",
+  "end": "John.19.24",
+  "heb": "ἦν δὲ ὁ χιτὼν ἄραφος … ἵνα ἡ γραφὴ πληρωθῇ ⸂ἡ λέγουσα⸃· Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον",
+  "gloss": "And the tunic was seamless … so that the scripture might be fulfilled which says, They divided my garments among themselves and for my clothing they cast a lot",
+  "claim": "The narrator states that the soldiers divided Jesus' garments into four parts and cast lots for the seamless tunic rather than tear it, so that scripture saying 'They divided my garments ... and cast lots for my clothing' would be fulfilled.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "garment",
+   "lot",
+   "fulfilment",
+   "scripture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "πληρόω",
+    "gloss": "fulfil"
+   },
+   {
+    "lemma": "χιτών",
+    "gloss": "tunic"
+   },
+   {
+    "lemma": "κλῆρος",
+    "gloss": "lot"
+   }
+  ],
+  "form": {
+   "label": "narrative with scripture citation",
+   "criterion": "narrative chain followed by ἵνα ἡ γραφὴ πληρωθῇ ἡ λέγουσα and quotation"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἡ γραφὴ πληρωθῇ",
+    "gloss": "so that the scripture might be fulfilled",
+    "class": "purpose",
+    "who": "narrator's statement of the purpose of the event"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.22.19",
+    "type": "quotation",
+    "note": "Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον; appears to agree verbatim with the Greek OT (LXX Ps 21.19); Hebrew יְחַלְּקוּ בְגָדַי לָהֶם וְעַל־לְבוּשִׁי יַפִּילוּ גוֹרָל; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Agreement of the quotation with the Greek OT rather than the Hebrew is the analyst's recollection; unverified."
+  }
+ },
+ {
+  "id": "John.19.25a",
+  "ref": "John.19.25",
+  "end": "John.19.27",
+  "heb": "Εἱστήκεισαν δὲ παρὰ τῷ σταυρῷ τοῦ Ἰησοῦ ἡ μήτηρ αὐτοῦ … Γύναι, ⸀ἴδε ὁ υἱός σου … Ἴδε ἡ μήτηρ σου. καὶ ἀπ’ ἐκείνης τῆς ὥρας ἔλαβεν ὁ μαθητὴς αὐτὴν εἰς τὰ ἴδια",
+  "gloss": "And there stood by the cross of Jesus his mother … Woman, behold your son … Behold your mother. And from that hour the disciple took her into his own",
+  "claim": "The narrator lists the women standing at the cross; Jesus, seeing his mother and the disciple he loved, commits them to one another, and from that hour the disciple took her into his home.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "his mother; the beloved disciple",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the disciple",
+    "ref": "John.19.26",
+    "note": "the disciple whom Jesus loved (ὃν ἠγάπα)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "mother",
+   "family",
+   "discipleship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μήτηρ",
+    "gloss": "mother"
+   },
+   {
+    "lemma": "μαθητής",
+    "gloss": "disciple"
+   },
+   {
+    "lemma": "ἀγαπάω",
+    "gloss": "love"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether 19.25 names three or four women is not clear from the syntax; the beloved disciple is not named.",
+  "flag": null
+ },
+ {
+  "id": "John.19.28a",
+  "ref": "John.19.28",
+  "end": "John.19.30",
+  "heb": "εἰδὼς ὁ Ἰησοῦς ὅτι ⸂ἤδη πάντα⸃ τετέλεσται ἵνα τελειωθῇ ἡ γραφὴ λέγει· Διψῶ … Τετέλεσται, καὶ κλίνας τὴν κεφαλὴν παρέδωκεν τὸ πνεῦμα",
+  "gloss": "Jesus, knowing that already all things had been completed, so that the scripture might be brought to completion, says, I thirst … It is completed, and bowing his head he handed over the spirit",
+  "claim": "The narrator states that Jesus, knowing all was completed, said 'I thirst' so that the scripture would be fulfilled; given sour wine on hyssop, he said 'It is finished', bowed his head and gave up his spirit.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "those at the cross",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "thirst",
+   "death",
+   "fulfilment",
+   "scripture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τελέω",
+    "gloss": "complete"
+   },
+   {
+    "lemma": "τελειόω",
+    "gloss": "bring to completion"
+   },
+   {
+    "lemma": "διψάω",
+    "gloss": "thirst"
+   },
+   {
+    "lemma": "ὄξος",
+    "gloss": "sour wine"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα τελειωθῇ ἡ γραφὴ",
+    "gloss": "so that the scripture might be brought to completion",
+    "class": "purpose",
+    "who": "Jesus (or the narrator's statement of purpose)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.19.24",
+    "type": "formula",
+    "note": "ἵνα ἡ γραφὴ πληρωθῇ; here τελειωθῇ"
+   },
+   {
+    "ref": "John.4.34",
+    "type": "callback",
+    "note": "τελειώσω αὐτοῦ τὸ ἔργον"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "No scripture is quoted; the text does not name which scripture is completed. The ἵνα clause may attach to τετέλεσται or to λέγει.",
+  "flag": {
+   "reason": "Attachment of the ἵνα clause is syntactically uncertain."
+  }
+ },
+ {
+  "id": "John.19.31a",
+  "ref": "John.19.31",
+  "end": "John.19.34",
+  "heb": "ἦν γὰρ μεγάλη ἡ ἡμέρα ἐκείνου τοῦ σαββάτου, ἠρώτησαν τὸν Πιλᾶτον ἵνα κατεαγῶσιν αὐτῶν τὰ σκέλη … ὡς εἶδον ⸂ἤδη αὐτὸν⸃ τεθνηκότα, οὐ κατέαξαν αὐτοῦ τὰ σκέλη … καὶ ⸂ἐξῆλθεν εὐθὺς⸃ αἷμα καὶ ὕδωρ",
+  "gloss": "for that sabbath day was great, they asked Pilate that their legs be broken … when they saw him already dead, they did not break his legs … and at once blood and water came out",
+  "claim": "The narrator states that because it was preparation, so that bodies not remain on the cross on the great sabbath, the Jews asked Pilate to have the legs broken and the bodies removed; the soldiers broke the legs of the two others, but finding Jesus already dead did not, and one pierced his side with a spear, and blood and water came out.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "sabbath",
+   "death",
+   "body",
+   "blood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκέλος",
+    "gloss": "leg"
+   },
+   {
+    "lemma": "λόγχη",
+    "gloss": "spear"
+   },
+   {
+    "lemma": "αἷμα",
+    "gloss": "blood"
+   },
+   {
+    "lemma": "ὕδωρ",
+    "gloss": "water"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain with causal and purpose clauses"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα μὴ μείνῃ ἐπὶ τοῦ σταυροῦ τὰ σώματα ἐν τῷ σαββάτῳ",
+    "gloss": "so that the bodies might not remain on the cross on the sabbath",
+    "class": "negative_purpose",
+    "who": "the Jews"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἠρώτησαν τὸν Πιλᾶτον ἵνα κατεαγῶσιν αὐτῶν τὰ σκέλη",
+    "gloss": "they asked Pilate that their legs be broken",
+    "class": "content",
+    "who": "content of the request"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Crurifragium (leg-breaking) in Roman crucifixion; Giv'at ha-Mivtar crucified man",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.35a",
+  "ref": "John.19.35",
+  "end": "John.19.35",
+  "heb": "καὶ ὁ ἑωρακὼς μεμαρτύρηκεν, καὶ ἀληθινὴ ⸂αὐτοῦ ἐστιν⸃ ἡ μαρτυρία … ἵνα ⸀καὶ ὑμεῖς ⸀πιστεύητε",
+  "gloss": "And the one who has seen has testified, and his testimony is true … so that you also may believe",
+  "claim": "The narrator states that the eyewitness has testified, that his testimony is true and he knows he speaks truly, so that the readers also may believe.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "the readers",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the eyewitness",
+    "ref": "John.19.35",
+    "note": "his testimony is true (ἀληθινὴ αὐτοῦ ἐστιν ἡ μαρτυρία)"
+   }
+  ],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "testimony",
+   "truth",
+   "belief"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μαρτυρία",
+    "gloss": "testimony"
+   },
+   {
+    "lemma": "ἀληθινός",
+    "gloss": "true"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   }
+  ],
+  "form": {
+   "label": "narrator's aside to the readers",
+   "criterion": "second-person plural ὑμεῖς addressed by the narrator outside the narrative chain"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ⸀καὶ ὑμεῖς ⸀πιστεύητε",
+    "gloss": "so that you also may believe",
+    "class": "purpose",
+    "who": "the witness / narrator"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.21.24",
+    "type": "repetition",
+    "note": "ἀληθὴς αὐτοῦ ἡ μαρτυρία"
+   },
+   {
+    "ref": "John.20.31",
+    "type": "repetition",
+    "note": "ἵνα πιστεύητε"
+   }
+  ],
+  "divergence": "πιστεύητε / πιστεύσητε; καί omitted in some manuscripts; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "ἐκεῖνος (who knows he speaks truly) may be the witness himself or another.",
+  "flag": null
+ },
+ {
+  "id": "John.19.36a",
+  "ref": "John.19.36",
+  "end": "John.19.37",
+  "heb": "ἐγένετο γὰρ ταῦτα ἵνα ἡ γραφὴ πληρωθῇ· Ὀστοῦν οὐ συντριβήσεται ⸀αὐτοῦ. καὶ πάλιν ἑτέρα γραφὴ λέγει· Ὄψονται εἰς ὃν ἐξεκέντησαν",
+  "gloss": "For these things happened so that the scripture might be fulfilled, A bone of him shall not be broken. And again another scripture says, They will look on him whom they pierced",
+  "claim": "The narrator states that these things happened to fulfil the scripture 'not a bone of him shall be broken', and that another scripture says 'they will look on the one they pierced'.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "the readers",
+  "evaluations": [],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "scripture",
+   "fulfilment",
+   "bone",
+   "piercing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "ὀστέον",
+    "gloss": "bone"
+   },
+   {
+    "lemma": "ἐκκεντέω",
+    "gloss": "pierce"
+   }
+  ],
+  "form": {
+   "label": "narrator's scripture citation",
+   "criterion": "γάρ comment with ἵνα ἡ γραφὴ πληρωθῇ and quotations introduced by ἑτέρα γραφὴ λέγει"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἡ γραφὴ πληρωθῇ",
+    "gloss": "so that the scripture might be fulfilled",
+    "class": "purpose",
+    "who": "narrator's statement of the purpose of the events"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.12.46",
+    "type": "quotation",
+    "note": "Passover lamb: וְעֶצֶם לֹא תִשְׁבְּרוּ־בוֹ; John's passive ὀστοῦν οὐ συντριβήσεται agrees with neither Hebrew nor Greek OT exactly; unverified"
+   },
+   {
+    "ref": "Num.9.12",
+    "type": "quotation",
+    "note": "וְעֶצֶם לֹא יִשְׁבְּרוּ־בוֹ; similar partial agreement; unverified"
+   },
+   {
+    "ref": "Ps.34.21",
+    "type": "quotation",
+    "note": "אַחַת מֵהֵנָּה לֹא נִשְׁבָּרָה; LXX οὐ συντριβήσεται has the same future passive; unverified"
+   },
+   {
+    "ref": "Zech.12.10",
+    "type": "quotation",
+    "note": "וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ; ἐξεκέντησαν agrees with Hebrew דָּקָרוּ rather than the Greek OT κατωρχήσαντο; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The text does not identify which passage is cited for the bone quotation.",
+  "flag": {
+   "reason": "Source of the bone quotation (Exodus/Numbers Passover lamb or Psalm 34) and textual agreement are unverified."
+  }
+ },
+ {
+  "id": "John.19.38a",
+  "ref": "John.19.38",
+  "end": "John.19.40",
+  "heb": "ἠρώτησεν τὸν Πιλᾶτον Ἰωσὴφ ⸀ἀπὸ Ἁριμαθαίας, ὢν μαθητὴς τοῦ Ἰησοῦ κεκρυμμένος δὲ διὰ τὸν φόβον τῶν Ἰουδαίων, ἵνα ἄρῃ τὸ σῶμα τοῦ Ἰησοῦ … φέρων ⸀μίγμα σμύρνης καὶ ἀλόης ὡς λίτρας ἑκατόν",
+  "gloss": "Joseph from Arimathea, being a disciple of Jesus but hidden through fear of the Jews, asked Pilate that he might take the body of Jesus … bringing a mixture of myrrh and aloes, about a hundred litras",
+  "claim": "The narrator states that Joseph of Arimathea, a secret disciple for fear of the Jews, obtained Pilate's permission to take Jesus' body; Nicodemus, who first came by night, brought about a hundred litras of myrrh and aloes, and they bound the body in linen with the spices according to Jewish burial custom.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joseph of Arimathea",
+    "ref": "John.19.38",
+    "note": "a disciple of Jesus, but hidden for fear of the Jews"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "burial",
+   "body",
+   "spice",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σῶμα",
+    "gloss": "body"
+   },
+   {
+    "lemma": "σμύρνα",
+    "gloss": "myrrh"
+   },
+   {
+    "lemma": "ἐνταφιάζω",
+    "gloss": "prepare for burial"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative chain"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἄρῃ τὸ σῶμα τοῦ Ἰησοῦ",
+    "gloss": "that he might take the body of Jesus",
+    "class": "content",
+    "who": "content of Joseph's request"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.3.2",
+    "type": "callback",
+    "note": "Nicodemus οὗτος ἦλθεν πρὸς αὐτὸν νυκτός; here ὁ ἐλθὼν πρὸς αὐτὸν νυκτὸς τὸ πρῶτον"
+   },
+   {
+    "ref": "John.7.13",
+    "type": "repetition",
+    "note": "διὰ τὸν φόβον τῶν Ἰουδαίων"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Jewish burial customs (spices, linen wrappings); Roman litra (about 327 g)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.19.41a",
+  "ref": "John.19.41",
+  "end": "John.19.42",
+  "heb": "ἦν δὲ ἐν τῷ τόπῳ ὅπου ἐσταυρώθη κῆπος, καὶ ἐν τῷ κήπῳ μνημεῖον καινόν, ἐν ᾧ οὐδέπω οὐδεὶς ⸂ἦν τεθειμένος",
+  "gloss": "And there was in the place where he was crucified a garden, and in the garden a new tomb, in which no one had yet been laid",
+  "claim": "The narrator states that near the place of crucifixion there was a garden with a new tomb, unused, and because of the Jewish preparation and its nearness they laid Jesus there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "tomb",
+   "garden",
+   "burial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μνημεῖον",
+    "gloss": "tomb"
+   },
+   {
+    "lemma": "κῆπος",
+    "gloss": "garden"
+   },
+   {
+    "lemma": "καινός",
+    "gloss": "new"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "descriptive ἦν clauses and aorist"
+  },
+  "setting": "Golgotha outside Jerusalem near the city, day of preparation of the Passover.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "First-century rock-cut tombs near Jerusalem",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.1a",
+  "ref": "John.20.1",
+  "end": "John.20.2",
+  "heb": "Τῇ δὲ μιᾷ τῶν σαββάτων Μαρία ἡ Μαγδαληνὴ ἔρχεται πρωῒ σκοτίας ἔτι οὔσης εἰς τὸ μνημεῖον, καὶ βλέπει τὸν λίθον ἠρμένον … Ἦραν τὸν κύριον ἐκ τοῦ μνημείου, καὶ οὐκ οἴδαμεν ποῦ ἔθηκαν αὐτόν",
+  "gloss": "On the first day of the week Mary the Magdalene comes early, while it was still dark, to the tomb, and sees the stone taken away … They have taken the Lord out of the tomb, and we do not know where they have laid him",
+  "claim": "The narrator states that Mary Magdalene came to the tomb early on the first day of the week while it was dark, saw the stone removed, and ran to tell Simon Peter and the disciple Jesus loved that the Lord had been taken and they did not know where he was laid.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the other disciple",
+    "ref": "John.20.2",
+    "note": "the other disciple whom Jesus loved (ὃν ἐφίλει ὁ Ἰησοῦς)"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "tomb",
+   "stone",
+   "first day"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μνημεῖον",
+    "gloss": "tomb"
+   },
+   {
+    "lemma": "λίθος",
+    "gloss": "stone"
+   },
+   {
+    "lemma": "σάββατον",
+    "gloss": "sabbath, week"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The plural οἴδαμεν implies others with Mary, who are not named.",
+  "flag": null
+ },
+ {
+  "id": "John.20.3a",
+  "ref": "John.20.3",
+  "end": "John.20.7",
+  "heb": "καὶ ὁ ἄλλος μαθητὴς προέδραμεν τάχιον τοῦ Πέτρου καὶ ἦλθεν πρῶτος εἰς τὸ μνημεῖον … καὶ τὸ σουδάριον, ὃ ἦν ἐπὶ τῆς κεφαλῆς αὐτοῦ, οὐ μετὰ τῶν ὀθονίων κείμενον ἀλλὰ χωρὶς ἐντετυλιγμένον εἰς ἕνα τόπον",
+  "gloss": "And the other disciple ran ahead faster than Peter and came first to the tomb … and the face-cloth, which had been on his head, not lying with the linen cloths but rolled up separately in one place",
+  "claim": "The narrator states that Peter and the other disciple ran to the tomb; the other disciple, arriving first, looked in and saw the linen cloths but did not enter; Peter entered and saw the linen cloths lying and the face-cloth rolled up apart in one place.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "tomb",
+   "linen",
+   "face-cloth"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὀθόνιον",
+    "gloss": "linen cloth"
+   },
+   {
+    "lemma": "σουδάριον",
+    "gloss": "face-cloth"
+   },
+   {
+    "lemma": "τρέχω",
+    "gloss": "run"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "historic-present and aorist narrative chain"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "προέδραμεν τάχιον τοῦ Πέτρου καὶ ἦλθεν πρῶτος",
+   "note": "comparative: the other disciple ran faster than Peter and arrived first"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.8a",
+  "ref": "John.20.8",
+  "end": "John.20.10",
+  "heb": "καὶ εἶδεν καὶ ἐπίστευσεν· οὐδέπω γὰρ ᾔδεισαν τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι",
+  "gloss": "and he saw and believed; for they did not yet know the scripture, that he must rise from the dead",
+  "claim": "The narrator states that the other disciple entered, saw and believed, for they did not yet know the scripture that he must rise from the dead; the disciples then went back home.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the other disciple",
+    "ref": "John.20.8",
+    "note": "saw and believed (εἶδεν καὶ ἐπίστευσεν)"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the disciples",
+    "ref": "John.20.9",
+    "note": "did not yet know the scripture"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "belief",
+   "resurrection",
+   "scripture"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "δεῖ",
+    "gloss": "it is necessary"
+   },
+   {
+    "lemma": "ἀνίστημι",
+    "gloss": "rise"
+   }
+  ],
+  "form": {
+   "label": "narrative with narrator's comment",
+   "criterion": "aorist narrative with explanatory γάρ clause"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.2.22",
+    "type": "back_reference",
+    "note": "ἐπίστευσαν τῇ γραφῇ after he was raised (ἠγέρθη ἐκ νεκρῶν)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "What he believed is not stated; the scripture meant is not named.",
+  "flag": null
+ },
+ {
+  "id": "John.20.11a",
+  "ref": "John.20.11",
+  "end": "John.20.13",
+  "heb": "καὶ θεωρεῖ δύο ἀγγέλους ἐν λευκοῖς καθεζομένους, ἕνα πρὸς τῇ κεφαλῇ καὶ ἕνα πρὸς τοῖς ποσίν … Γύναι, τί κλαίεις;",
+  "gloss": "and she sees two angels in white sitting, one at the head and one at the feet … Woman, why are you weeping?",
+  "claim": "The narrator states that Mary, weeping outside the tomb, looked in and saw two angels in white where Jesus' body had lain; they asked why she wept and she said they had taken her Lord and she did not know where he was laid.",
+  "speaker": {
+   "type": "other_being",
+   "name": "two angels",
+   "mediator": null
+  },
+  "addressee": "Mary Magdalene",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "reality"
+  ],
+  "topics": [
+   "angel",
+   "tomb",
+   "weeping"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄγγελος",
+    "gloss": "angel, messenger"
+   },
+   {
+    "lemma": "κλαίω",
+    "gloss": "weep"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.14a",
+  "ref": "John.20.14",
+  "end": "John.20.16",
+  "heb": "θεωρεῖ τὸν Ἰησοῦν ἑστῶτα, καὶ οὐκ ᾔδει ὅτι Ἰησοῦς ἐστιν … Μαριάμ. στραφεῖσα ἐκείνη λέγει αὐτῷ ⸀Ἑβραϊστί· Ραββουνι (ὃ λέγεται Διδάσκαλε)",
+  "gloss": "she sees Jesus standing, and did not know that it is Jesus … Mariam. Turning, she says to him in Hebrew, Rabbouni (which is translated Teacher)",
+  "claim": "The narrator states that Mary turned and saw Jesus standing but did not recognise him, supposing him to be the gardener; when he called her by name she turned and said 'Rabbouni', which the narrator translates as Teacher.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Mary Magdalene",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "recognition",
+   "appearance",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θεωρέω",
+    "gloss": "see"
+   },
+   {
+    "lemma": "ῥαββουνι",
+    "gloss": "my teacher"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.10.3",
+    "type": "callback",
+    "note": "τὰ ἴδια πρόβατα φωνεῖ κατ’ ὄνομα"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.17a",
+  "ref": "John.20.17",
+  "end": "John.20.18",
+  "heb": "Μή μου ἅπτου, οὔπω γὰρ ἀναβέβηκα πρὸς τὸν ⸀πατέρα … Ἀναβαίνω πρὸς τὸν πατέρα μου καὶ πατέρα ὑμῶν καὶ θεόν μου καὶ θεὸν ὑμῶν … Ἑώρακα τὸν κύριον",
+  "gloss": "Do not keep touching me, for I have not yet ascended to the Father … I ascend to my Father and your Father and my God and your God … I have seen the Lord",
+  "claim": "Jesus tells Mary not to hold him, since he has not yet ascended to the Father, and to tell his brothers that he is ascending to his Father and their Father, his God and their God; Mary goes and announces to the disciples that she has seen the Lord and what he said.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Mary Magdalene",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "ascension",
+   "father",
+   "brother",
+   "announcement"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀναβαίνω",
+    "gloss": "ascend"
+   },
+   {
+    "lemma": "πατήρ",
+    "gloss": "father"
+   },
+   {
+    "lemma": "ἀδελφός",
+    "gloss": "brother"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The tomb in the garden near Jerusalem, early on the first day of the week.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "20.17 πατέρα / πατέρα μου; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "Μή μου ἅπτου (present imperative) may mean 'stop clinging' or 'do not touch'.",
+  "flag": null
+ },
+ {
+  "id": "John.20.19a",
+  "ref": "John.20.19",
+  "end": "John.20.20",
+  "heb": "τῶν θυρῶν κεκλεισμένων ὅπου ἦσαν οἱ ⸀μαθηταὶ διὰ τὸν φόβον τῶν Ἰουδαίων, ἦλθεν ὁ Ἰησοῦς καὶ ἔστη εἰς τὸ μέσον, καὶ λέγει αὐτοῖς· Εἰρήνη ὑμῖν",
+  "gloss": "the doors having been shut where the disciples were for fear of the Jews, Jesus came and stood in the middle, and says to them, Peace to you",
+  "claim": "The narrator states that on the evening of the first day, with doors shut for fear of the Jews, Jesus came, stood among the disciples, said 'Peace to you', and showed them his hands and side; the disciples rejoiced at seeing the Lord.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "reality"
+  ],
+  "topics": [
+   "appearance",
+   "peace",
+   "fear",
+   "joy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εἰρήνη",
+    "gloss": "peace"
+   },
+   {
+    "lemma": "πλευρά",
+    "gloss": "side"
+   },
+   {
+    "lemma": "χαίρω",
+    "gloss": "rejoice"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "A room in Jerusalem with doors shut, evening of the first day of the week and eight days later.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.16.22",
+    "type": "callback",
+    "note": "πάλιν δὲ ὄψομαι ὑμᾶς, καὶ χαρήσεται ὑμῶν ἡ καρδία; here ἐχάρησαν ... ἰδόντες τὸν κύριον (not marked as fulfilment by the text)"
+   },
+   {
+    "ref": "John.14.27",
+    "type": "repetition",
+    "note": "Εἰρήνην ... ὑμῖν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.21a",
+  "ref": "John.20.21",
+  "end": "John.20.23",
+  "heb": "καθὼς ἀπέσταλκέν με ὁ πατήρ, κἀγὼ πέμπω ὑμᾶς … ἐνεφύσησεν καὶ λέγει αὐτοῖς· Λάβετε πνεῦμα ἅγιον· ἄν τινων ἀφῆτε τὰς ἁμαρτίας ⸀ἀφέωνται αὐτοῖς· ἄν τινων κρατῆτε κεκράτηνται",
+  "gloss": "As the Father has sent me, I also send you … he breathed in and says to them, Receive Holy Spirit; whosever sins you forgive, they have been forgiven them; whosever you retain, they have been retained",
+  "claim": "Jesus tells the disciples that as the Father sent him he sends them; he breathes on them, tells them to receive the Holy Spirit, and states that sins they forgive are forgiven and those they retain are retained.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "sending",
+   "spirit",
+   "forgiveness",
+   "sin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀποστέλλω",
+    "gloss": "send"
+   },
+   {
+    "lemma": "ἐμφυσάω",
+    "gloss": "breathe into"
+   },
+   {
+    "lemma": "ἀφίημι",
+    "gloss": "forgive"
+   },
+   {
+    "lemma": "κρατέω",
+    "gloss": "retain"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "A room in Jerusalem with doors shut, evening of the first day of the week and eight days later.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.17.18",
+    "type": "repetition",
+    "note": "καθὼς ἐμὲ ἀπέστειλας εἰς τὸν κόσμον, κἀγὼ ἀπέστειλα αὐτούς"
+   },
+   {
+    "ref": "Gen.2.7",
+    "type": "callback",
+    "note": "ἐνεφύσησεν, the Greek OT verb of Gen 2.7 (וַיִּפַּח); rare word; unverified"
+   }
+  ],
+  "divergence": "20.23 ἀφέωνται / ἀφίενται / ἀφεθήσεται; unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "The Gen 2.7 link rests on the rare verb ἐμφυσάω as found in the Greek OT; the agreement is unverified."
+  }
+ },
+ {
+  "id": "John.20.24a",
+  "ref": "John.20.24",
+  "end": "John.20.25",
+  "heb": "Θωμᾶς δὲ εἷς ἐκ τῶν δώδεκα, ὁ λεγόμενος Δίδυμος … Ἐὰν μὴ ἴδω ἐν ταῖς χερσὶν αὐτοῦ τὸν τύπον τῶν ἥλων … οὐ μὴ πιστεύσω",
+  "gloss": "But Thomas, one of the twelve, called Didymus … Unless I see in his hands the mark of the nails … I will certainly not believe",
+  "claim": "The narrator states that Thomas, one of the twelve, was absent; when the disciples told him they had seen the Lord, Thomas said he would not believe unless he saw and touched the nail marks and put his hand in his side.",
+  "speaker": {
+   "type": "human",
+   "name": "Thomas",
+   "mediator": null
+  },
+  "addressee": "the other disciples",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "unbelief",
+   "wound",
+   "appearance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "τύπος",
+    "gloss": "mark"
+   },
+   {
+    "lemma": "ἧλος",
+    "gloss": "nail"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "A room in Jerusalem with doors shut, evening of the first day of the week and eight days later.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman use of nails in crucifixion (Giv'at ha-Mivtar heel bone)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.26a",
+  "ref": "John.20.26",
+  "end": "John.20.29",
+  "heb": "Φέρε τὸν δάκτυλόν σου ὧδε … καὶ μὴ γίνου ἄπιστος ἀλλὰ πιστός … Ὁ κύριός μου καὶ ὁ θεός μου … μακάριοι οἱ μὴ ἰδόντες καὶ πιστεύσαντες",
+  "gloss": "Bring your finger here … and do not become faithless but faithful … My Lord and my God … blessed are those who did not see and believed",
+  "claim": "The narrator states that eight days later Jesus came through shut doors and invited Thomas to touch his hands and side and not be unbelieving; Thomas answered 'My Lord and my God'; Jesus asked whether he believed because he had seen and declared blessed those who believe without seeing.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Thomas",
+  "evaluations": [
+   {
+    "evaluator": "Thomas",
+    "of": "Jesus",
+    "ref": "John.20.28",
+    "note": "addresses him as Ὁ κύριός μου καὶ ὁ θεός μου"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "those who believe without seeing",
+    "ref": "John.20.29",
+    "note": "declared blessed (μακάριοι)"
+   },
+   {
+    "evaluator": "Jesus",
+    "of": "Thomas",
+    "ref": "John.20.27",
+    "note": "warned not to become ἄπιστος"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "belief",
+   "confession",
+   "blessing",
+   "wound"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄπιστος",
+    "gloss": "unbelieving"
+   },
+   {
+    "lemma": "πιστός",
+    "gloss": "believing"
+   },
+   {
+    "lemma": "μακάριος",
+    "gloss": "blessed"
+   },
+   {
+    "lemma": "θεός",
+    "gloss": "God"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "A room in Jerusalem with doors shut, evening of the first day of the week and eight days later.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.1.1",
+    "type": "callback",
+    "note": "θεός used of the Word / of Jesus (καὶ θεὸς ἦν ὁ λόγος)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.20.30a",
+  "ref": "John.20.30",
+  "end": "John.20.31",
+  "heb": "Πολλὰ μὲν οὖν καὶ ἄλλα σημεῖα ἐποίησεν ὁ Ἰησοῦς … ἃ οὐκ ἔστιν γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ· ταῦτα δὲ γέγραπται ἵνα ⸀πιστεύητε ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ, καὶ ἵνα πιστεύοντες ζωὴν ἔχητε ἐν τῷ ὀνόματι αὐτοῦ",
+  "gloss": "Many other signs then Jesus did … which are not written in this book; but these have been written so that you may believe that Jesus is the Christ the Son of God, and so that believing you may have life in his name",
+  "claim": "The narrator states that Jesus did many other signs before the disciples not written in this book, and that these have been written so that the readers may believe Jesus is the Christ, the Son of God, and have life in his name by believing.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "the readers",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "book",
+   "sign",
+   "belief",
+   "life"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σημεῖον",
+    "gloss": "sign"
+   },
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "ζωή",
+    "gloss": "life"
+   }
+  ],
+  "form": {
+   "label": "statement of purpose of the book",
+   "criterion": "narrator's direct address to readers (πιστεύητε) concerning τῷ βιβλίῳ τούτῳ"
+  },
+  "setting": "Close of the narrative of the appearances; addressed to the book's readers.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ⸀πιστεύητε ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς",
+    "gloss": "so that you may believe that Jesus is the Christ",
+    "class": "purpose",
+    "who": "the writer"
+   },
+   {
+    "marker": "hina",
+    "heb": "ἵνα πιστεύοντες ζωὴν ἔχητε",
+    "gloss": "so that believing you may have life",
+    "class": "purpose",
+    "who": "the writer"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.21.25",
+    "type": "repetition",
+    "note": "ἄλλα πολλὰ ἃ ἐποίησεν ὁ Ἰησοῦς ... γράφηται"
+   },
+   {
+    "ref": "John.19.35",
+    "type": "repetition",
+    "note": "ἵνα ... πιστεύητε"
+   }
+  ],
+  "divergence": "20.31 πιστεύητε (continue believing) / πιστεύσητε (come to believe); unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.1a",
+  "ref": "John.21.1",
+  "end": "John.21.3",
+  "heb": "ἐφανέρωσεν ἑαυτὸν πάλιν ⸀ὁ Ἰησοῦς τοῖς μαθηταῖς ἐπὶ τῆς θαλάσσης τῆς Τιβεριάδος … Ὑπάγω ἁλιεύειν … καὶ ἐν ἐκείνῃ τῇ νυκτὶ ἐπίασαν οὐδέν",
+  "gloss": "Jesus manifested himself again to the disciples at the sea of Tiberias … I am going fishing … and in that night they caught nothing",
+  "claim": "The narrator states that Jesus again showed himself to the disciples at the sea of Tiberias; Simon Peter, Thomas, Nathanael of Cana, the sons of Zebedee and two others were together; Peter went fishing, the others went with him, and they caught nothing that night.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "fishing",
+   "appearance",
+   "sea"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φανερόω",
+    "gloss": "manifest"
+   },
+   {
+    "lemma": "ἁλιεύω",
+    "gloss": "fish"
+   },
+   {
+    "lemma": "θάλασσα",
+    "gloss": "sea"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "aorist narrative introduced by Μετὰ ταῦτα with a list of participants"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Sea of Tiberias (Sea of Galilee); Cana in Galilee; first-century Galilean fishing (Galilee boat)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.4a",
+  "ref": "John.21.4",
+  "end": "John.21.8",
+  "heb": "Βάλετε εἰς τὰ δεξιὰ μέρη τοῦ πλοίου τὸ δίκτυον, καὶ εὑρήσετε … Ὁ κύριός ἐστιν … ὡς ἀπὸ πηχῶν διακοσίων",
+  "gloss": "Cast the net on the right side of the boat, and you will find … It is the Lord … about two hundred cubits away",
+  "claim": "The narrator states that at dawn Jesus stood on the shore unrecognised, told them to cast the net to the right, and they could not haul it for the number of fish; the disciple Jesus loved said to Peter 'It is the Lord', and Peter threw himself into the sea while the others came by boat from about two hundred cubits.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "the disciples",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the disciple",
+    "ref": "John.21.7",
+    "note": "the disciple whom Jesus loved (ὃν ἠγάπα ὁ Ἰησοῦς)"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "fishing",
+   "net",
+   "recognition"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δίκτυον",
+    "gloss": "net"
+   },
+   {
+    "lemma": "ἰχθύς",
+    "gloss": "fish"
+   },
+   {
+    "lemma": "κύριος",
+    "gloss": "lord"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.9a",
+  "ref": "John.21.9",
+  "end": "John.21.14",
+  "heb": "μεστὸν ἰχθύων μεγάλων ἑκατὸν πεντήκοντα τριῶν· καὶ τοσούτων ὄντων οὐκ ἐσχίσθη τὸ δίκτυον … τοῦτο ἤδη τρίτον ἐφανερώθη ⸀ὁ Ἰησοῦς τοῖς ⸀μαθηταῖς ἐγερθεὶς ἐκ νεκρῶν",
+  "gloss": "full of large fish, a hundred fifty-three; and though there were so many the net was not torn … this was already the third time Jesus was manifested to the disciples, having been raised from the dead",
+  "claim": "The narrator states that on land they found a charcoal fire with fish and bread; Peter hauled in the net with 153 large fish without it tearing; Jesus invited them to eat, none dared ask who he was knowing he was the Lord, he gave them bread and fish, and this was his third appearance to the disciples after being raised.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "fish",
+   "meal",
+   "appearance",
+   "resurrection"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἰχθύς",
+    "gloss": "fish"
+   },
+   {
+    "lemma": "ἄρτος",
+    "gloss": "bread"
+   },
+   {
+    "lemma": "ἐγείρω",
+    "gloss": "raise"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.6.11",
+    "type": "callback",
+    "note": "ἔλαβεν ... τοὺς ἄρτους ... ὁμοίως καὶ ἐκ τῶν ὀψαρίων"
+   },
+   {
+    "ref": "John.18.18",
+    "type": "callback",
+    "note": "ἀνθρακιά, rare word, also the fire of Peter's denials"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.15a",
+  "ref": "John.21.15",
+  "end": "John.21.17",
+  "heb": "Σίμων ⸀Ἰωάννου, ἀγαπᾷς με πλέον τούτων; λέγει αὐτῷ· Ναί, κύριε, σὺ οἶδας ὅτι φιλῶ σε. λέγει αὐτῷ· Βόσκε τὰ ἀρνία μου … ἐλυπήθη ὁ Πέτρος ὅτι εἶπεν αὐτῷ τὸ τρίτον",
+  "gloss": "Simon son of John, do you love me more than these? He says to him, Yes, Lord, you know that I love you. He says to him, Feed my lambs … Peter was grieved because he said to him the third time",
+  "claim": "Jesus three times asks Simon Peter whether he loves him, the first time 'more than these'; Peter each time affirms his love and is grieved at the third asking; Jesus each time commands him to feed or shepherd his lambs and sheep.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Simon Peter",
+  "evaluations": [
+   {
+    "evaluator": "Peter",
+    "of": "Jesus",
+    "ref": "John.21.17",
+    "note": "Κύριε, πάντα σὺ οἶδας"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "love",
+   "shepherd",
+   "sheep",
+   "commission"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀγαπάω",
+    "gloss": "love"
+   },
+   {
+    "lemma": "φιλέω",
+    "gloss": "love"
+   },
+   {
+    "lemma": "βόσκω",
+    "gloss": "feed"
+   },
+   {
+    "lemma": "ποιμαίνω",
+    "gloss": "shepherd"
+   }
+  ],
+  "form": {
+   "label": "dialogue",
+   "criterion": "threefold question-answer-command pattern in historic present"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἀγαπᾷς με πλέον τούτων",
+   "note": "comparative: whether Peter loves Jesus more than these"
+  },
+  "links": [
+   {
+    "ref": "John.10.11",
+    "type": "callback",
+    "note": "sheep and shepherd language (πρόβατα, ποιμήν)"
+   },
+   {
+    "ref": "John.13.38",
+    "type": "callback",
+    "note": "threefold denial foretold (ἀρνήσῃ με τρίς); threefold question here"
+   }
+  ],
+  "divergence": "Ἰωάννου / Ἰωνᾶ; 21.17 πρόβατα / προβάτια; unverified.",
+  "metaCandidate": null,
+  "ambiguity": "πλέον τούτων may mean 'more than these (disciples) love me' or 'more than (you love) these'.",
+  "flag": null
+ },
+ {
+  "id": "John.21.18a",
+  "ref": "John.21.18",
+  "end": "John.21.19",
+  "heb": "ὅταν δὲ γηράσῃς, ἐκτενεῖς τὰς χεῖράς σου, καὶ ἄλλος ⸂σε ζώσει⸃ καὶ οἴσει ὅπου οὐ θέλεις. τοῦτο δὲ εἶπεν σημαίνων ποίῳ θανάτῳ δοξάσει τὸν θεόν … Ἀκολούθει μοι",
+  "gloss": "but when you grow old, you will stretch out your hands, and another will gird you and carry you where you do not wish. And this he said signifying by what kind of death he would glorify God … Follow me",
+  "claim": "Jesus solemnly tells Peter that when young he girded himself and went where he wished, but when old he will stretch out his hands and another will gird him and carry him where he does not wish; the narrator explains this signified the death by which Peter would glorify God; Jesus tells him 'Follow me'.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Simon Peter",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "death",
+   "prediction",
+   "discipleship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γηράσκω",
+    "gloss": "grow old"
+   },
+   {
+    "lemma": "σημαίνω",
+    "gloss": "signify"
+   },
+   {
+    "lemma": "ἀκολουθέω",
+    "gloss": "follow"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "ἀμὴν ἀμὴν λέγω σοι prediction followed by narrator's τοῦτο δὲ εἶπεν σημαίνων comment"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.12.33",
+    "type": "formula",
+    "note": "σημαίνων ποίῳ θανάτῳ"
+   },
+   {
+    "ref": "John.18.32",
+    "type": "formula",
+    "note": "σημαίνων ποίῳ θανάτῳ"
+   },
+   {
+    "ref": "John.13.36",
+    "type": "back_reference",
+    "note": "ἀκολουθήσεις δὲ ὕστερον"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Tradition of Peter's death in Rome (1 Clement 5; later sources)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.20a",
+  "ref": "John.21.20",
+  "end": "John.21.23",
+  "heb": "βλέπει τὸν μαθητὴν ὃν ἠγάπα ὁ Ἰησοῦς ἀκολουθοῦντα, ὃς καὶ ἀνέπεσεν ἐν τῷ δείπνῳ ἐπὶ τὸ στῆθος αὐτοῦ … Ἐὰν αὐτὸν θέλω μένειν ἕως ἔρχομαι, τί πρὸς σέ; … οὐκ εἶπεν δὲ⸃ αὐτῷ ὁ Ἰησοῦς ὅτι οὐκ ἀποθνῄσκει",
+  "gloss": "he sees the disciple whom Jesus loved following, who also reclined at the supper on his breast … If I wish him to remain until I come, what is that to you? … but Jesus did not say to him that he does not die",
+  "claim": "Peter, seeing the beloved disciple who had leaned on Jesus' breast at supper, asks what of him; Jesus answers that if he wills him to remain until he comes, it is not Peter's concern, and Peter is to follow; the narrator corrects a saying spread among the brothers that this disciple would not die, quoting Jesus' exact words.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": null
+  },
+  "addressee": "Simon Peter",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the report among the brothers",
+    "ref": "John.21.23",
+    "note": "corrected: Jesus did not say the disciple would not die"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "rumor",
+   "discipleship",
+   "coming",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μένω",
+    "gloss": "remain"
+   },
+   {
+    "lemma": "ἔρχομαι",
+    "gloss": "come"
+   },
+   {
+    "lemma": "ἀδελφός",
+    "gloss": "brother"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "aorist/historic-present narrative chain linked by οὖν/δέ with embedded direct speech; narrator's correction of a report"
+  },
+  "setting": "The shore of the sea of Tiberias, at dawn, after a night of fishing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.13.25",
+    "type": "back_reference",
+    "note": "ἀναπεσὼν ... ἐπὶ τὸ στῆθος τοῦ Ἰησοῦ λέγει αὐτῷ· Κύριε, τίς ἐστιν"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "John.21.24a",
+  "ref": "John.21.24",
+  "end": "John.21.25",
+  "heb": "Οὗτός ἐστιν ὁ μαθητὴς ὁ μαρτυρῶν περὶ τούτων καὶ ⸀ὁ γράψας ταῦτα, καὶ οἴδαμεν ὅτι ἀληθὴς ⸂αὐτοῦ ἡ μαρτυρία ἐστίν … οὐδ’ αὐτὸν οἶμαι τὸν κόσμον ⸀χωρήσειν τὰ γραφόμενα ⸀βιβλία",
+  "gloss": "This is the disciple who testifies about these things and who wrote these things, and we know that his testimony is true … I suppose not even the world itself would contain the books being written",
+  "claim": "The narrator identifies the beloved disciple as the one testifying about these things and who wrote them, and 'we' state that his testimony is true; the writer adds that Jesus did many other things, which if written one by one the world itself could not contain the books.",
+  "speaker": {
+   "type": "collective",
+   "name": "the 'we' of 21.24 and the 'I' of 21.25",
+   "mediator": null
+  },
+  "addressee": "the readers",
+  "evaluations": [
+   {
+    "evaluator": "the 'we'",
+    "of": "the beloved disciple",
+    "ref": "John.21.24",
+    "note": "his testimony is true (ἀληθὴς αὐτοῦ ἡ μαρτυρία)"
+   }
+  ],
+  "subject": [
+   "the_text"
+  ],
+  "topics": [
+   "testimony",
+   "authorship",
+   "book",
+   "writing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μαρτυρία",
+    "gloss": "testimony"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "ἀληθής",
+    "gloss": "true"
+   }
+  ],
+  "form": {
+   "label": "colophon / attestation",
+   "criterion": "third-person identification of the author with first-person plural (οἴδαμεν) and singular (οἶμαι) attestation"
+  },
+  "setting": "Close of the book; addressed to its readers.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "John.19.35",
+    "type": "repetition",
+    "note": "ἀληθινὴ αὐτοῦ ἐστιν ἡ μαρτυρία"
+   },
+   {
+    "ref": "John.20.30",
+    "type": "repetition",
+    "note": "πολλὰ ... ἄλλα ... ὁ Ἰησοῦς ... γεγραμμένα"
+   }
+  ],
+  "divergence": "Marked variants at 21.24 (ὁ before γράψας; word order of the final clause) and 21.25 (ἅ, χωρήσειν, βιβλία); unverified.",
+  "metaCandidate": null,
+  "ambiguity": "The identity of the 'we' who attest and the 'I' of 21.25 is not stated.",
+  "flag": null
+ }
+]

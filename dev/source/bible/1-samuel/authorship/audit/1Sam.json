@@ -1,0 +1,21 @@
+{
+ "book": "1Sam",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.then.from (1Sam)",
+   "problem": "1 Samuel's events begin with Samuel's birth in Eli's time, before Saul's accession by an unstated span (the record's own basis says so), yet then.from is set to -1050 (Saul's accession). This narrows the lane by convention.",
+   "evidence": "Record timeline.then.basis and positions[0] (from null).",
+   "proposed_fix": "Set then.from to null (open), with the basis as written; or plot Eli's forty years (1 Sam 4:18) as a separate text-reckoning position."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[*].link; witnesses (Melito, Origen, Jerome, LXX, Qumran, inscriptions).link",
+   "problem": "All scholarship entries and the tier-2/4/5 list witnesses carry link null with verified 'none'. The record acknowledges this (unresolved: budgets exhausted), so it is not a fabrication, but the brief requires a checkable link for each source.",
+   "evidence": "Record fields; unresolved list.",
+   "proposed_fix": "Attach links in Pass 2 (Eusebius EH via newadvent.org/fathers/250104.htm and 250106.htm once found by search; Prologus Galeatus; DJD editions); until then keep verified 'none' as is."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,160 @@
+{
+ "unit": "Job-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Job.1.4a",
+   "field": "ambiguity",
+   "value": "בֵּרֲכוּ אֱלֹהִים reads 'blessed God'; the gloss and claim render it 'cursed God', a sense the verb does not state on its face.",
+   "reason": "The former note brought in a framework the text does not have ('priestly mediation by a non-Israelite head of household'); it is replaced by the one real interpretive question in the verse."
+  },
+  {
+   "op": "set",
+   "id": "Job.1.4a",
+   "field": "divergence",
+   "value": "1.4 ketiv אחיתיהם / qere אַחְיוֹתֵיהֶם (OSHB WLC).",
+   "reason": "The divergence asserted from memory that the euphemism is 'widely regarded', which is a claim about scholarship, not a textual divergence; the ketiv/qere has been checked against OSHB WLC and the euphemism is now disclosed under ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Job.1.13a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "messenger",
+    "mediator": null
+   },
+   "reason": "The messenger's report (1.14-15) is direct speech, typed human 'messenger' in the parallel reports Job.1.16a and Job.1.18a; the narrator speaks only the frame in 1.13-14a."
+  },
+  {
+   "op": "set",
+   "id": "Job.1.13a",
+   "field": "addressee",
+   "value": "Job",
+   "reason": "The messenger addresses Job ('to tell you', לְהַגִּיד לָךְ), as in Job.1.16a and Job.1.18a."
+  },
+  {
+   "op": "set",
+   "id": "Job.1.13a",
+   "field": "claim",
+   "value": "A messenger reports to Job, on a day when his sons and daughters were feasting in their eldest brother's house, that while the oxen were ploughing and the asses grazing the Sabeans fell on them, took them and killed the servants, he alone escaping to tell him.",
+   "reason": "The claim is restated as the messenger's report to match the corrected speaker typing."
+  },
+  {
+   "op": "set",
+   "id": "Job.1.22a",
+   "field": "setting",
+   "value": "Prose frame: the land of Uz, after the four disasters reported in Job 1.13-19",
+   "reason": "The verse closes the account of the four disasters; the setting 'before Job's affliction' was wrong."
+  },
+  {
+   "op": "set",
+   "id": "Job.2.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'All that a man has he will give for his life' contains no comparative or superlative wording; a ranking was inferred, not stated."
+  },
+  {
+   "op": "set",
+   "id": "Job.2.4a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the satan (2.4-5); YHWH answers in 2.6",
+    "mediator": null
+   },
+   "reason": "The range includes YHWH's ruling in 2.6; the speaker name now records the change of speaker, consistent with the claim."
+  },
+  {
+   "op": "set",
+   "id": "Job.2.9a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX expansion of the wife's speech in 2.9 is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Job.7.17a",
+   "field": "flag",
+   "value": {
+    "reason": "The listing of 7.20 עָלַי among the tiqqune soferim and the LXX reading ἐπὶ σοί are stated from recall and have not been checked against a Masoretic list or an edition of the Greek text."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Job.9.32a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading לוּ for לֹא at 9.33 attributed to the LXX and other witnesses is stated from recall and has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.3.3a",
+   "ref": "Gen.1.3",
+   "reason": "Gen 1.3 shares only the common jussive יְהִי with Job 3.4; the note read a creation-reversal motif into the text, which the text does not draw."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.5.19a",
+   "ref": "Job.1.11",
+   "reason": "The link rests only on the common verb נגע (יִגַּע / וְגַע); the text draws no connection to the satan's words, so the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.8.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד is a contrast with the intensifier מְאֹד and no comparative wording; it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Job.8.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְלִפְנֵי כָל־חָצִיר יִיבָשׁ is temporal ('before any grass, it withers'); sequence is not ranking."
+  },
+  {
+   "op": "set",
+   "id": "Job.11.7a",
+   "field": "claim",
+   "value": "Zophar asks whether Job can find out the depth of God or reach the limit of Shaddai, saying it is the heights of heaven, deeper than Sheol, its measure longer than the earth and broader than the sea; God knows worthless men and sees iniquity, and an empty man will get understanding when a wild ass is born a man.",
+   "reason": "גָּבְהֵי שָׁמַיִם is nominal ('heights of heaven'), not a comparative; the claim had rendered it 'higher than heaven', although the gloss was correct."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.13.6a",
+   "ref": "Job.42.7",
+   "reason": "Job 42.7 shares no wording with Job 13.6-12; the note itself concedes only the 'same issue', so the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.15.7a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "כַּבִּיר מֵאָבִיךָ יָמִים",
+    "note": "The grey-haired and aged among the friends are stated to be older in days than (comparative מִן) Job's father."
+   },
+   "reason": "הֲרִאישׁוֹן אָדָם ('the first man') is a sequence word, not a comparison, and the note added 'as a ground of superior wisdom', which the text does not say; only the comparative of 15.10 is kept."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.3.20",
+   "finding": "The English begins 'Wherewith is light given' where JPS 1917 reads 'Wherefore'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, JOB 3:20); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "renote",
+   "id": "Job.3.20a",
+   "ref": "Job.1.10",
+   "note": "שַׂכְתָּ בַעֲדוֹ (1.10, 'you have hedged about him') and וַיָּסֶךְ אֱלוֹהַּ בַּעֲדוֹ (3.23, 'God has hedged him in'): בַּעֲדוֹ with related verbs of hedging (MORPH lemmas שׂוך 7753 and סכך 5526)",
+   "reason": "The note quoted סוּךְ/שׂוּךְ, forms that stand in neither verse. The passages share בַּעֲדוֹ and use related verbs of hedging, so the link is kept with the actual forms quoted."
+  }
+ ],
+ "unitemised": []
+}

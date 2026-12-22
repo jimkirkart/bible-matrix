@@ -1,0 +1,3834 @@
+[
+{
+"id": "Ps.16.1b",
+"ref": "Ps.16.1",
+"end": "Ps.16.2",
+"heb": "שָׁמְרֵנִי אֵל כִּי־חָסִיתִי בָךְ … אָמַרְתְּ לַיהוָה אֲדֹנָי אָתָּה טוֹבָתִי בַּל־עָלֶיךָ",
+"gloss": "Keep me, God, for I have taken refuge in you. You said to YHWH: You are my Lord; my good is not beyond you.",
+"claim": "The psalmist asks God to keep him because he has taken refuge in him, and declares to YHWH that he is his Lord and that he has no good apart from him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "psalm of trust (confession)",
+"criterion": "imperative with כִּי ground; quoted confession"
+},
+"setting": "Opening of Ps 16.",
+"priority": {
+"kind": "ranking",
+"heb": "טוֹבָתִי בַּל־עָלֶיךָ",
+"note": "The psalmist's good is not \"beyond/above\" YHWH (בַּל־עָלֶיךָ): nothing good of his ranks apart from or over YHWH."
+},
+"divergence": "Ketiv אָמַרְתְּ (2nd fem., \"you said\", addressed to the soul?) vs. a widely read 1st person \"I said\"; unverified.",
+"flag": {
+"reason": "The construction בַּל־עָלֶיךָ is terse and its comparative force uncertain."
+},
+"keyTerms": [
+{
+"lemma": "חָסָה",
+"gloss": "take refuge"
+},
+{
+"lemma": "אֲדֹנָי",
+"gloss": "Lord"
+},
+{
+"lemma": "טוֹבָה",
+"gloss": "good"
+}
+]
+},
+{
+"id": "Ps.16.3a",
+"ref": "Ps.16.3",
+"end": "Ps.16.4",
+"heb": "לִקְדוֹשִׁים אֲשֶׁר־בָּאָרֶץ הֵמָּה וְאַדִּירֵי כָּל־חֶפְצִי־בָם … יִרְבּוּ עַצְּבוֹתָם אַחֵר מָהָרוּ בַּל־אַסִּיךְ נִסְכֵּיהֶם מִדָּם וּבַל־אֶשָּׂא אֶת־שְׁמוֹתָם עַל־שְׂפָתָי",
+"gloss": "As for the holy ones who are in the land, they are the mighty ones in whom is all my delight. Their sorrows multiply who hasten after another; I will not pour out their drink offerings of blood, nor take their names upon my lips.",
+"claim": "The psalmist states his delight is in the holy ones in the land, and that those who hasten after another god multiply sorrows; he refuses to pour their blood libations or to speak their names.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "psalm of trust (confession and renunciation)",
+"criterion": "nominal clauses and negated cohortatives"
+},
+"setting": "Within Ps 16.",
+"ambiguity": "Whether the \"holy ones\" and \"mighty ones\" are faithful Israelites or other gods is not stated.",
+"flag": {
+"reason": "The syntax of v.3-4 is difficult and the referents uncertain."
+},
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy one"
+},
+{
+"lemma": "נֶסֶךְ",
+"gloss": "drink offering"
+},
+{
+"lemma": "עַצֶּבֶת",
+"gloss": "sorrow"
+}
+]
+},
+{
+"id": "Ps.16.5a",
+"ref": "Ps.16.5",
+"end": "Ps.16.6",
+"heb": "יְהוָה מְנָת־חֶלְקִי וְכוֹסִי אַתָּה תּוֹמִיךְ גּוֹרָלִי … חֲבָלִים נָפְלוּ־לִי בַּנְּעִמִים אַף־נַחֲלָת שָׁפְרָה עָלָי",
+"gloss": "YHWH is my allotted portion and my cup; you hold my lot. The lines have fallen for me in pleasant places; yes, the inheritance is beautiful to me.",
+"claim": "The psalmist declares that YHWH is his portion and cup and holds his lot, and that his inheritance is pleasant.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "psalm of trust (confession)",
+"criterion": "nominal clauses using land-allotment terms"
+},
+"setting": "Within Ps 16.",
+"links": [
+{
+"ref": "Num.18.20",
+"type": "callback",
+"note": "חֶלְקְךָ וְנַחֲלָתְךָ said of YHWH as portion of the Levites",
+"to": [
+"Num.18.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+},
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot"
+},
+{
+"lemma": "חֶבֶל",
+"gloss": "measuring line"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Ps.16.7a",
+"ref": "Ps.16.7",
+"end": "Ps.16.9",
+"heb": "אֲבָרֵךְ אֶת־יְהוָה אֲשֶׁר יְעָצָנִי אַף־לֵילוֹת יִסְּרוּנִי כִלְיוֹתָי … שִׁוִּיתִי יְהוָה לְנֶגְדִּי תָמִיד כִּי מִימִינִי בַּל־אֶמּוֹט … לָכֵן שָׂמַח לִבִּי וַיָּגֶל כְּבוֹדִי אַף־בְּשָׂרִי יִשְׁכֹּן לָבֶטַח",
+"gloss": "I will bless YHWH who has counselled me; even at night my kidneys instruct me. I have set YHWH before me always; because he is at my right hand I will not be moved. Therefore my heart rejoices and my glory exults; even my flesh dwells securely.",
+"claim": "The psalmist blesses YHWH who counsels him, states that he keeps YHWH always before him and will not be shaken because YHWH is at his right hand, and therefore rejoices and rests secure.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "psalm of trust (confession)",
+"criterion": "cohortative, perfect, כִּי and לָכֵן clauses"
+},
+"setting": "Within Ps 16.",
+"links": [
+{
+"ref": "Acts.2.25",
+"type": "quotation",
+"note": "Acts quotes Ps 16.8-11 (LXX)",
+"to": [
+"Acts.2.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָעַץ",
+"gloss": "counsel"
+},
+{
+"lemma": "כִּלְיָה",
+"gloss": "kidney"
+},
+{
+"lemma": "מוֹט",
+"gloss": "be moved"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+}
+]
+},
+{
+"id": "Ps.16.10a",
+"ref": "Ps.16.10",
+"end": "Ps.16.11",
+"heb": "כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת … תּוֹדִיעֵנִי אֹרַח חַיִּים שֹׂבַע שְׂמָחוֹת אֶת־פָּנֶיךָ נְעִמוֹת בִּימִינְךָ נֶצַח",
+"gloss": "For you will not abandon my soul to Sheol; you will not give your faithful one to see the pit. You make known to me the path of life; fullness of joys with your face, pleasures at your right hand forever.",
+"claim": "The psalmist states that YHWH will not abandon him to Sheol or let his faithful one see the pit, and that he makes known the path of life with fullness of joy in his presence.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "psalm of trust (confession)",
+"criterion": "כִּי clause with negated imperfects; nominal clauses"
+},
+"setting": "Close of Ps 16.",
+"links": [
+{
+"ref": "Acts.2.27",
+"type": "quotation",
+"note": "Acts quotes \"you will not abandon my soul to Hades\"",
+"to": [
+"Acts.2.25a"
+]
+},
+{
+"ref": "Acts.13.35",
+"type": "quotation",
+"note": "Acts quotes \"you will not give your holy one to see corruption\"",
+"to": [
+"Acts.13.34a"
+]
+}
+],
+"divergence": "Ketiv חסידיך (plural) vs. qere חֲסִידְךָ is reported in the tradition; LXX διαφθοράν (\"corruption\") for שַׁחַת; unverified.",
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "שַׁחַת",
+"gloss": "pit"
+},
+{
+"lemma": "חָסִיד",
+"gloss": "faithful one"
+},
+{
+"lemma": "אֹרַח",
+"gloss": "path"
+}
+]
+},
+{
+"id": "Ps.17.1a",
+"ref": "Ps.17.1",
+"end": "Ps.17.1",
+"heb": "תְּפִלָּה לְדָוִד",
+"gloss": "A prayer of David.",
+"claim": "The superscription calls the psalm a prayer and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "genre term + לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "תְּפִלָּה",
+"gloss": "prayer"
+}
+]
+},
+{
+"id": "Ps.17.1b",
+"ref": "Ps.17.1",
+"end": "Ps.17.2",
+"heb": "שִׁמְעָה יְהוָה צֶדֶק הַקְשִׁיבָה רִנָּתִי הַאֲזִינָה תְפִלָּתִי בְּלֹא שִׂפְתֵי מִרְמָה … מִלְּפָנֶיךָ מִשְׁפָּטִי יֵצֵא עֵינֶיךָ תֶּחֱזֶינָה מֵישָׁרִים",
+"gloss": "Hear, YHWH, righteousness; attend to my cry; give ear to my prayer, not from lips of deceit. From before you let my judgment go forth; let your eyes behold equity.",
+"claim": "The psalmist asks YHWH to hear his just cause and prayer, made without deceit, and to let his verdict come from YHWH's presence.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "imperatives of hearing with jussives"
+},
+"setting": "Opening of Ps 17.",
+"keyTerms": [
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+},
+{
+"lemma": "רִנָּה",
+"gloss": "cry"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "מֵישָׁרִים",
+"gloss": "equity"
+}
+]
+},
+{
+"id": "Ps.17.3a",
+"ref": "Ps.17.3",
+"end": "Ps.17.5",
+"heb": "בָּחַנְתָּ לִבִּי פָּקַדְתָּ לַּיְלָה צְרַפְתַּנִי בַל־תִּמְצָא זַמֹּתִי בַּל־יַעֲבָר־פִּי … לִפְעֻלּוֹת אָדָם בִּדְבַר שְׂפָתֶיךָ אֲנִי שָׁמַרְתִּי אָרְחוֹת פָּרִיץ … תָּמֹךְ אֲשֻׁרַי בְּמַעְגְּלוֹתֶיךָ בַּל־נָמוֹטּוּ פְעָמָי",
+"gloss": "You have tested my heart, visited by night, refined me; you will find nothing; my purpose does not pass my mouth. As for the deeds of man, by the word of your lips I have kept from the paths of the violent. My steps have held to your tracks; my feet have not slipped.",
+"claim": "The psalmist states that YHWH has tested and refined him and found nothing, that by YHWH's word he has kept from the paths of the violent, and that his steps have held fast.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "individual lament (protestation of innocence)",
+"criterion": "second-person perfects of testing; first-person claims"
+},
+"setting": "Within Ps 17.",
+"flag": {
+"reason": "Syntax of v.3b-4a (זַמֹּתִי בַּל־יַעֲבָר־פִּי; לִפְעֻלּוֹת אָדָם) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בָּחַן",
+"gloss": "test"
+},
+{
+"lemma": "צָרַף",
+"gloss": "refine"
+},
+{
+"lemma": "דְּבַר שְׂפָתֶיךָ",
+"gloss": "word of your lips"
+},
+{
+"lemma": "פָּרִיץ",
+"gloss": "violent man"
+}
+]
+},
+{
+"id": "Ps.17.6a",
+"ref": "Ps.17.6",
+"end": "Ps.17.9",
+"heb": "אֲנִי־קְרָאתִיךָ כִי־תַעֲנֵנִי אֵל הַט־אָזְנְךָ לִי שְׁמַע אִמְרָתִי … הַפְלֵה חֲסָדֶיךָ מוֹשִׁיעַ חוֹסִים מִמִּתְקוֹמְמִים בִּימִינֶךָ … שָׁמְרֵנִי כְּאִישׁוֹן בַּת־עָיִן בְּצֵל כְּנָפֶיךָ תַּסְתִּירֵנִי … מִפְּנֵי רְשָׁעִים זוּ שַׁדּוּנִי אֹיְבַי בְּנֶפֶשׁ יַקִּיפוּ עָלָי",
+"gloss": "I have called you, for you will answer me, God; incline your ear to me, hear my word. Show wondrously your steadfast loves, saviour of those who take refuge from those who rise up, by your right hand. Keep me as the pupil, the daughter of the eye; in the shadow of your wings hide me from the wicked who despoil me, my enemies who surround my soul.",
+"claim": "The psalmist calls on God, saviour of those who take refuge in him, to show his steadfast love and to keep him as the apple of the eye and hide him in the shadow of his wings from his enemies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "imperatives with similes and description of enemies"
+},
+"setting": "Within Ps 17.",
+"links": [
+{
+"ref": "Deut.32.10",
+"type": "repetition",
+"note": "כְּאִישׁוֹן עֵינוֹ / כְּאִישׁוֹן בַּת־עָיִן",
+"to": [
+"Deut.32.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אִישׁוֹן",
+"gloss": "pupil of the eye"
+},
+{
+"lemma": "כָּנָף",
+"gloss": "wing"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+}
+]
+},
+{
+"id": "Ps.17.10a",
+"ref": "Ps.17.10",
+"end": "Ps.17.12",
+"heb": "חֶלְבָּמוֹ סָּגְרוּ פִּימוֹ דִּבְּרוּ בְגֵאוּת … אַשֻּׁרֵינוּ עַתָּה סבבוני עֵינֵיהֶם יָשִׁיתוּ לִנְטוֹת בָּאָרֶץ … דִּמְיֹנוֹ כְּאַרְיֵה יִכְסוֹף לִטְרוֹף וְכִכְפִיר יֹשֵׁב בְּמִסְתָּרִים",
+"gloss": "Their fat they have closed; with their mouth they speak in pride. Our steps — now they surround us; their eyes they set to bend down to the earth. His likeness is as a lion longing to tear, and as a young lion sitting in hiding places.",
+"claim": "The psalmist describes his enemies as callous and proud, surrounding his steps and lying in wait like a lion.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "his enemies",
+"ref": "Ps.17.10",
+"note": "callous and proud; like a lion"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (description of enemies)",
+"criterion": "third-person description with simile"
+},
+"setting": "Within Ps 17.",
+"divergence": "Ketiv סבבוני (\"surround me\") vs. qere סְבָבוּנוּ (\"surround us\"); ketiv/qere also in אַשֻּׁרֵינוּ; unverified.",
+"keyTerms": [
+{
+"lemma": "חֵלֶב",
+"gloss": "fat"
+},
+{
+"lemma": "גֵּאוּת",
+"gloss": "pride"
+},
+{
+"lemma": "אַרְיֵה",
+"gloss": "lion"
+}
+]
+},
+{
+"id": "Ps.17.13a",
+"ref": "Ps.17.13",
+"end": "Ps.17.14",
+"heb": "קוּמָה יְהוָה קַדְּמָה פָנָיו הַכְרִיעֵהוּ פַּלְּטָה נַפְשִׁי מֵרָשָׁע חַרְבֶּךָ … מִמְתִים יָדְךָ יְהוָה מִמְתִים מֵחֶלֶד חֶלְקָם בַּחַיִּים",
+"gloss": "Arise, YHWH, confront him, make him bow; deliver my soul from the wicked by your sword, from men by your hand, YHWH, from men of the world, whose portion is in life …",
+"claim": "The psalmist asks YHWH to arise, confront and bring down the wicked, and deliver him by his sword and hand from men whose portion is in this life, whose bellies YHWH fills.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "imperatives קוּמָה ... פַּלְּטָה; descriptive clauses"
+},
+"setting": "Within Ps 17.",
+"divergence": "Ketiv וצפינך vs. qere וּצְפוּנְךָ (\"your treasure\"); unverified.",
+"flag": {
+"reason": "v.14 is textually and syntactically difficult (repeated מִמְתִים; whether \"filling their belly\" is blessing or punishment)."
+},
+"keyTerms": [
+{
+"lemma": "פָּלַט",
+"gloss": "deliver"
+},
+{
+"lemma": "חֶלֶד",
+"gloss": "world, lifespan"
+},
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+},
+{
+"lemma": "צָפוּן",
+"gloss": "treasure"
+}
+]
+},
+{
+"id": "Ps.17.15a",
+"ref": "Ps.17.15",
+"end": "Ps.17.15",
+"heb": "אֲנִי בְּצֶדֶק אֶחֱזֶה פָנֶיךָ אֶשְׂבְּעָה בְהָקִיץ תְּמוּנָתֶךָ",
+"gloss": "As for me, in righteousness I will behold your face; I will be satisfied, when I awake, with your form.",
+"claim": "The psalmist declares that in righteousness he will behold YHWH's face and be satisfied on waking with his likeness.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (confession of trust)",
+"criterion": "emphatic אֲנִי with cohortatives"
+},
+"setting": "Close of Ps 17.",
+"links": [
+{
+"ref": "Num.12.8",
+"type": "callback",
+"note": "תְּמוּנַת יְהוָה יַבִּיט said of Moses",
+"to": [
+"Num.12.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזָה",
+"gloss": "behold"
+},
+{
+"lemma": "תְּמוּנָה",
+"gloss": "form, likeness"
+},
+{
+"lemma": "קִיץ",
+"gloss": "awake"
+}
+]
+},
+{
+"id": "Ps.18.1a",
+"ref": "Ps.18.1",
+"end": "Ps.18.1",
+"heb": "לַמְנַצֵּחַ לְעֶבֶד יְהוָה לְדָוִד אֲשֶׁר דִּבֶּר לַיהוָה אֶת־דִּבְרֵי הַשִּׁירָה הַזֹּאת בְּיוֹם הִצִּיל־יְהוָה אוֹתוֹ מִכַּף כָּל־אֹיְבָיו וּמִיַּד שָׁאוּל",
+"gloss": "To the director; of the servant of YHWH, of David, who spoke to YHWH the words of this song on the day YHWH delivered him from the hand of all his enemies and from the hand of Saul.",
+"claim": "The superscription attributes the song to David, the servant of YHWH, and states that he spoke it to YHWH on the day YHWH delivered him from all his enemies and from Saul.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "superscription",
+"of": "David",
+"ref": "Ps.18.1",
+"note": "called \"servant of YHWH\" (עֶבֶד יְהוָה)"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription (historical)",
+"criterion": "לַמְנַצֵּחַ + attribution + אֲשֶׁר clause with בְּיוֹם occasion"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"links": [
+{
+"ref": "2Sam.22.1",
+"type": "repetition",
+"note": "וַיְדַבֵּר דָּוִד לַיהוָה אֶת־דִּבְרֵי הַשִּׁירָה הַזֹּאת בְּיוֹם הִצִּיל ... מִכַּף כָּל־אֹיְבָיו וּמִכַּף שָׁאוּל",
+"to": [
+"2Sam.22.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+},
+{
+"lemma": "שָׁאוּל",
+"gloss": "Saul"
+}
+]
+},
+{
+"id": "Ps.18.2a",
+"ref": "Ps.18.2",
+"end": "Ps.18.4",
+"heb": "וַיֹּאמַר אֶרְחָמְךָ יְהוָה חִזְקִי … יְהוָה סַלְעִי וּמְצוּדָתִי וּמְפַלְטִי אֵלִי צוּרִי אֶחֱסֶה־בּוֹ מָגִנִּי וְקֶרֶן־יִשְׁעִי מִשְׂגַּבִּי … מְהֻלָּל אֶקְרָא יְהוָה וּמִן־אֹיְבַי אִוָּשֵׁעַ",
+"gloss": "And he said: I love you, YHWH, my strength. YHWH is my rock and my fortress and my deliverer, my God, my rock in whom I take refuge, my shield and the horn of my salvation, my stronghold. Worthy of praise, I call on YHWH, and from my enemies I am saved.",
+"claim": "David declares that he loves YHWH his strength, names YHWH his rock, fortress, deliverer, shield, horn of salvation and stronghold, and says that he calls on YHWH and is saved from his enemies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "royal thanksgiving song (invocation)",
+"criterion": "וַיֹּאמַר introduction; string of appositional divine epithets"
+},
+"setting": "Opening of the song of Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.2",
+"type": "repetition",
+"note": "יְהוָה סַלְעִי וּמְצֻדָתִי וּמְפַלְטִי",
+"to": [
+"2Sam.22.2a"
+]
+},
+{
+"ref": "2Sam.22.4",
+"type": "repetition",
+"note": "מְהֻלָּל אֶקְרָא יְהוָה וּמֵאֹיְבַי אִוָּשֵׁעַ",
+"to": [
+"2Sam.22.2a"
+]
+}
+],
+"divergence": "אֶרְחָמְךָ יְהוָה חִזְקִי has no counterpart in 2Sam 22; unverified.",
+"keyTerms": [
+{
+"lemma": "רָחַם",
+"gloss": "love"
+},
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "מְצוּדָה",
+"gloss": "fortress"
+},
+{
+"lemma": "קֶרֶן",
+"gloss": "horn"
+}
+]
+},
+{
+"id": "Ps.18.5a",
+"ref": "Ps.18.5",
+"end": "Ps.18.7",
+"heb": "אֲפָפוּנִי חֶבְלֵי־מָוֶת וְנַחֲלֵי בְלִיַּעַל יְבַעֲתוּנִי … חֶבְלֵי שְׁאוֹל סְבָבוּנִי קִדְּמוּנִי מוֹקְשֵׁי מָוֶת … בַּצַּר־לִי אֶקְרָא יְהוָה וְאֶל־אֱלֹהַי אֲשַׁוֵּעַ יִשְׁמַע מֵהֵיכָלוֹ קוֹלִי וְשַׁוְעָתִי לְפָנָיו תָּבוֹא בְאָזְנָיו",
+"gloss": "The cords of death encompassed me, and torrents of Belial terrified me; the cords of Sheol surrounded me; the snares of death confronted me. In my distress I called YHWH, and to my God I cried for help; he heard from his temple my voice, and my cry before him came into his ears.",
+"claim": "David states that when death and Sheol encompassed him he called to YHWH, who heard his cry from his temple.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "royal thanksgiving song (report of distress)",
+"criterion": "perfects of distress followed by imperfects of calling and hearing"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.5",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.5a"
+]
+},
+{
+"ref": "2Sam.22.7",
+"type": "repetition",
+"note": "בַּצַּר־לִי אֶקְרָא יְהוָה ... וַיִּשְׁמַע מֵהֵיכָלוֹ קוֹלִי",
+"to": [
+"2Sam.22.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶבֶל",
+"gloss": "cord"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness, destruction"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+}
+]
+},
+{
+"id": "Ps.18.8a",
+"ref": "Ps.18.8",
+"end": "Ps.18.11",
+"heb": "וַתִּגְעַשׁ וַתִּרְעַשׁ הָאָרֶץ וּמוֹסְדֵי הָרִים יִרְגָּזוּ וַיִּתְגָּעֲשׁוּ כִּי־חָרָה לוֹ … עָלָה עָשָׁן בְּאַפּוֹ וְאֵשׁ־מִפִּיו תֹּאכֵל גֶּחָלִים בָּעֲרוּ מִמֶּנּוּ … וַיֵּט שָׁמַיִם וַיֵּרַד וַעֲרָפֶל תַּחַת רַגְלָיו … וַיִּרְכַּב עַל־כְּרוּב וַיָּעֹף וַיֵּדֶא עַל־כַּנְפֵי־רוּחַ",
+"gloss": "And the earth shook and quaked, and the foundations of the mountains trembled and shook, for he was angry. Smoke went up in his nostril and fire from his mouth devoured; coals burned from him. And he bent the heavens and came down, and thick darkness under his feet. And he rode on a cherub and flew, and swooped on the wings of the wind.",
+"claim": "David states that YHWH in anger shook the earth, breathed smoke and fire, bent the heavens and came down, riding on a cherub on the wings of the wind.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "theophany report",
+"criterion": "wayyiqtol chain describing cosmic upheaval"
+},
+"setting": "Within Ps 18: YHWH's answer to the cry of v.7.",
+"links": [
+{
+"ref": "2Sam.22.8",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.8a"
+]
+},
+{
+"ref": "2Sam.22.11",
+"type": "repetition",
+"note": "וַיִּרְכַּב עַל־כְּרוּב וַיָּעֹף וַיֵּרָא עַל־כַּנְפֵי־רוּחַ",
+"to": [
+"2Sam.22.8a"
+]
+}
+],
+"divergence": "2Sam 22.11 reads וַיֵּרָא (\"appeared\") for וַיֵּדֶא (\"swooped\"); unverified.",
+"keyTerms": [
+{
+"lemma": "רָעַשׁ",
+"gloss": "quake"
+},
+{
+"lemma": "עָשָׁן",
+"gloss": "smoke"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+},
+{
+"lemma": "עֲרָפֶל",
+"gloss": "thick darkness"
+}
+]
+},
+{
+"id": "Ps.18.12a",
+"ref": "Ps.18.12",
+"end": "Ps.18.16",
+"heb": "יָשֶׁת חֹשֶׁךְ סִתְרוֹ סְבִיבוֹתָיו סֻכָּתוֹ חֶשְׁכַת־מַיִם עָבֵי שְׁחָקִים … וַיַּרְעֵם בַּשָּׁמַיִם יְהוָה וְעֶלְיוֹן יִתֵּן קֹלוֹ בָּרָד וְגַחֲלֵי־אֵשׁ … וַיִּשְׁלַח חִצָּיו וַיְפִיצֵם וּבְרָקִים רָב וַיְהֻמֵּם … וַיֵּרָאוּ אֲפִיקֵי מַיִם וַיִּגָּלוּ מוֹסְדוֹת תֵּבֵל מִגַּעֲרָתְךָ יְהוָה מִנִּשְׁמַת רוּחַ אַפֶּךָ",
+"gloss": "He made darkness his covering, around him his booth, darkness of waters, clouds of the skies. … And YHWH thundered in the heavens, and the Most High gave his voice, hail and coals of fire. And he sent his arrows and scattered them, and lightnings many and routed them. And the channels of water were seen and the foundations of the world laid bare at your rebuke, YHWH, at the blast of the breath of your nostril.",
+"claim": "David states that YHWH, hidden in dark clouds, thundered with hail and fire, routed the enemy with arrows and lightning, and laid bare the sea channels and foundations of the world by his rebuke.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers / YHWH",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "theophany report",
+"criterion": "wayyiqtol chain; shift to second-person address in v.16"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.12",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.8a"
+]
+},
+{
+"ref": "2Sam.22.16",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.14a"
+]
+}
+],
+"divergence": "The repeated בָּרָד וְגַחֲלֵי־אֵשׁ in v.14 is absent from 2Sam 22.14 and from some witnesses; unverified.",
+"keyTerms": [
+{
+"lemma": "רָעַם",
+"gloss": "thunder"
+},
+{
+"lemma": "בָּרָק",
+"gloss": "lightning"
+},
+{
+"lemma": "תֵּבֵל",
+"gloss": "world"
+},
+{
+"lemma": "גְּעָרָה",
+"gloss": "rebuke"
+}
+]
+},
+{
+"id": "Ps.18.17a",
+"ref": "Ps.18.17",
+"end": "Ps.18.20",
+"heb": "יִשְׁלַח מִמָּרוֹם יִקָּחֵנִי יַמְשֵׁנִי מִמַּיִם רַבִּים … יַצִּילֵנִי מֵאֹיְבִי עָז וּמִשֹּׂנְאַי כִּי־אָמְצוּ מִמֶּנִּי … יְקַדְּמוּנִי בְיוֹם־אֵידִי וַיְהִי־יְהוָה לְמִשְׁעָן לִי … וַיּוֹצִיאֵנִי לַמֶּרְחָב יְחַלְּצֵנִי כִּי חָפֵץ בִּי",
+"gloss": "He sent from on high, he took me; he drew me out of many waters. He delivered me from my strong enemy and from those who hated me, for they were stronger than I. They confronted me on the day of my calamity, but YHWH became a support for me. And he brought me out into a broad place; he rescued me because he delighted in me.",
+"claim": "David states that YHWH reached down from on high and drew him from many waters, delivered him from enemies stronger than he, and rescued him because he delighted in him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "royal thanksgiving song (report of deliverance)",
+"criterion": "imperfects/wayyiqtol with כִּי grounds"
+},
+"setting": "Within Ps 18.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי חָפֵץ בִּי",
+"gloss": "because he delighted in me",
+"class": "causal",
+"who": "YHWH, as stated by David: ground of the rescue"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "וּמִשֹּׂנְאַי כִּי־אָמְצוּ מִמֶּנִּי",
+"note": "The enemies are stated to be stronger than David (comparative מִן: אָמְצוּ מִמֶּנִּי)."
+},
+"links": [
+{
+"ref": "2Sam.22.17",
+"type": "repetition",
+"note": "יַמְשֵׁנִי מִמַּיִם רַבִּים",
+"to": [
+"2Sam.22.17a"
+]
+},
+{
+"ref": "2Sam.22.20",
+"type": "repetition",
+"note": "יְחַלְּצֵנִי כִּי־חָפֵץ בִּי",
+"to": [
+"2Sam.22.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשָׁה",
+"gloss": "draw out"
+},
+{
+"lemma": "אָמֵץ",
+"gloss": "be strong"
+},
+{
+"lemma": "מֶרְחָב",
+"gloss": "broad place"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+}
+]
+},
+{
+"id": "Ps.18.21a",
+"ref": "Ps.18.21",
+"end": "Ps.18.25",
+"heb": "יִגְמְלֵנִי יְהוָה כְּצִדְקִי כְּבֹר יָדַי יָשִׁיב לִי … כִּי־שָׁמַרְתִּי דַּרְכֵי יְהוָה וְלֹא־רָשַׁעְתִּי מֵאֱלֹהָי … כִּי כָל־מִשְׁפָּטָיו לְנֶגְדִּי וְחֻקֹּתָיו לֹא־אָסִיר מֶנִּי … וַיָּשֶׁב־יְהוָה לִי כְצִדְקִי כְּבֹר יָדַי לְנֶגֶד עֵינָיו",
+"gloss": "YHWH rewarded me according to my righteousness; according to the cleanness of my hands he repaid me. For I have kept the ways of YHWH and have not wickedly departed from my God. For all his judgments are before me, and his statutes I do not put away from me. … And YHWH repaid me according to my righteousness, according to the cleanness of my hands before his eyes.",
+"claim": "David states that YHWH rewarded him according to his righteousness and clean hands, because he kept YHWH's ways and kept his judgments and statutes before him and was blameless.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "himself",
+"ref": "Ps.18.24",
+"note": "blameless (תָמִים) before YHWH, kept from iniquity"
+}
+],
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "royal thanksgiving song (protestation of righteousness)",
+"criterion": "framing repetition v.21/25 with כִּי grounds"
+},
+"setting": "Within Ps 18.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שָׁמַרְתִּי דַּרְכֵי יְהוָה",
+"gloss": "for I have kept the ways of YHWH",
+"class": "causal",
+"who": "David: ground he gives for YHWH's recompense"
+}
+],
+"links": [
+{
+"ref": "2Sam.22.21",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.21a"
+]
+},
+{
+"ref": "2Sam.22.25",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.21a"
+]
+},
+{
+"ref": "Ps.18.21",
+"type": "repetition",
+"note": "v.25 repeats v.21 כְּצִדְקִי כְּבֹר יָדַי",
+"to": []
+}
+],
+"keyTerms": [
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+},
+{
+"lemma": "גָּמַל",
+"gloss": "reward"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment, ordinance"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Ps.18.26a",
+"ref": "Ps.18.26",
+"end": "Ps.18.28",
+"heb": "עִם־חָסִיד תִּתְחַסָּד עִם־גְּבַר תָּמִים תִּתַּמָּם … עִם־נָבָר תִּתְבָּרָר וְעִם־עִקֵּשׁ תִּתְפַּתָּל … כִּי־אַתָּה עַם־עָנִי תוֹשִׁיעַ וְעֵינַיִם רָמוֹת תַּשְׁפִּיל",
+"gloss": "With the faithful you show yourself faithful; with the blameless man you show yourself blameless; with the pure you show yourself pure, and with the crooked you show yourself twisted. For you save an afflicted people, and haughty eyes you bring low.",
+"claim": "David declares that YHWH deals with each according to his character, faithful with the faithful and twisted with the crooked, saving the afflicted and humbling the proud.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "royal thanksgiving song (maxims on God's dealing)",
+"criterion": "four parallel עִם clauses with hithpael verbs; כִּי ground"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.26",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.26a"
+]
+},
+{
+"ref": "2Sam.22.28",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָסִיד",
+"gloss": "faithful"
+},
+{
+"lemma": "תָּמִים",
+"gloss": "blameless"
+},
+{
+"lemma": "עִקֵּשׁ",
+"gloss": "crooked"
+},
+{
+"lemma": "שָׁפֵל",
+"gloss": "bring low"
+}
+]
+},
+{
+"id": "Ps.18.29a",
+"ref": "Ps.18.29",
+"end": "Ps.18.31",
+"heb": "כִּי־אַתָּה תָּאִיר נֵרִי יְהוָה אֱלֹהַי יַגִּיהַּ חָשְׁכִּי … כִּי־בְךָ אָרֻץ גְּדוּד וּבֵאלֹהַי אֲדַלֶּג־שׁוּר … הָאֵל תָּמִים דַּרְכּוֹ אִמְרַת־יְהוָה צְרוּפָה מָגֵן הוּא לְכֹל הַחֹסִים בּוֹ",
+"gloss": "For you light my lamp; YHWH my God illumines my darkness. For by you I run against a troop, and by my God I leap a wall. God — his way is blameless; the word of YHWH is refined; a shield is he to all who take refuge in him.",
+"claim": "David states that YHWH lights his lamp and enables him in battle, and declares that God's way is blameless, the word of YHWH refined, and he a shield to all who take refuge in him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH / hearers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "royal thanksgiving song (confession)",
+"criterion": "כִּי clauses; nominal declaration about God and his word"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.31",
+"type": "repetition",
+"note": "הָאֵל תָּמִים דַּרְכּוֹ אִמְרַת יְהוָה צְרוּפָה",
+"to": [
+"2Sam.22.29a"
+]
+},
+{
+"ref": "Prov.30.5",
+"type": "repetition",
+"note": "אִמְרַת אֱלוֹהַּ צְרוּפָה מָגֵן הוּא לַחֹסִים בּוֹ",
+"to": [
+"Prov.30.5a"
+]
+},
+{
+"ref": "Ps.12.7",
+"type": "formula",
+"note": "refined word of YHWH",
+"to": [
+"Ps.12.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "אִמְרָה",
+"gloss": "word"
+},
+{
+"lemma": "צָרַף",
+"gloss": "refine"
+},
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+}
+]
+},
+{
+"id": "Ps.18.32a",
+"ref": "Ps.18.32",
+"end": "Ps.18.35",
+"heb": "כִּי מִי אֱלוֹהַּ מִבַּלְעֲדֵי יְהוָה וּמִי צוּר זוּלָתִי אֱלֹהֵינוּ … הָאֵל הַמְאַזְּרֵנִי חָיִל וַיִּתֵּן תָּמִים דַּרְכִּי … מְשַׁוֶּה רַגְלַי כָּאַיָּלוֹת וְעַל בָּמֹתַי יַעֲמִידֵנִי … מְלַמֵּד יָדַי לַמִּלְחָמָה וְנִחֲתָה קֶשֶׁת־נְחוּשָׁה זְרוֹעֹתָי",
+"gloss": "For who is God besides YHWH, and who is a rock except our God? The God who girds me with strength and made my way blameless, making my feet like hinds' and setting me on my heights, training my hands for war, so that my arms bend a bow of bronze.",
+"claim": "David asks who is God besides YHWH or a rock except our God, and states that this God girds him with strength, makes his feet sure and trains his hands for war.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "royal thanksgiving song (confession of incomparability)",
+"criterion": "rhetorical מִי questions; participial predications"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.32",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.32a"
+]
+},
+{
+"ref": "2Sam.22.35",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֱלוֹהַּ",
+"gloss": "God"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "חַיִל",
+"gloss": "strength"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Ps.18.36a",
+"ref": "Ps.18.36",
+"end": "Ps.18.43",
+"heb": "וַתִּתֶּן־לִי מָגֵן יִשְׁעֶךָ וִימִינְךָ תִסְעָדֵנִי וְעַנְוַתְךָ תַרְבֵּנִי … אֶרְדּוֹף אוֹיְבַי וְאַשִּׂיגֵם וְלֹא־אָשׁוּב עַד־כַּלּוֹתָם … יְשַׁוְּעוּ וְאֵין־מוֹשִׁיעַ עַל־יְהוָה וְלֹא עָנָם … וְאֶשְׁחָקֵם כְּעָפָר עַל־פְּנֵי־רוּחַ כְּטִיט חוּצוֹת אֲרִיקֵם",
+"gloss": "And you gave me the shield of your salvation, and your right hand supported me, and your humility made me great. … I pursued my enemies and overtook them, and did not turn back till they were consumed. … They cried for help and there was none to save; to YHWH, and he did not answer them. And I ground them like dust before the wind; like the mud of the streets I emptied them out.",
+"claim": "David states that YHWH gave him the shield of salvation, girded him for war and subdued his foes, so that he pursued and destroyed his enemies, who cried even to YHWH but were not answered.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH / hearers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "royal thanksgiving song (victory report)",
+"criterion": "second-person and first-person verbs narrating battle"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.36",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.32a"
+]
+},
+{
+"ref": "2Sam.22.42",
+"type": "repetition",
+"note": "יִשְׁעוּ וְאֵין מֹשִׁיעַ אֶל־יְהוָה וְלֹא עָנָם",
+"to": [
+"2Sam.22.38a"
+]
+}
+],
+"metaCandidate": "Wars of David against his enemies (internal; possible external bearing via Iron Age II royal victory inscriptions)",
+"keyTerms": [
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+},
+{
+"lemma": "צָמַת",
+"gloss": "destroy"
+},
+{
+"lemma": "עָנָוָה",
+"gloss": "humility, condescension"
+}
+]
+},
+{
+"id": "Ps.18.44a",
+"ref": "Ps.18.44",
+"end": "Ps.18.46",
+"heb": "תְּפַלְּטֵנִי מֵרִיבֵי עָם תְּשִׂימֵנִי לְרֹאשׁ גּוֹיִם עַם לֹא־יָדַעְתִּי יַעַבְדוּנִי … לְשֵׁמַע אֹזֶן יִשָּׁמְעוּ לִי בְּנֵי־נֵכָר יְכַחֲשׁוּ־לִי … בְּנֵי־נֵכָר יִבֹּלוּ וְיַחְרְגוּ מִמִּסְגְּרוֹתֵיהֶם",
+"gloss": "You delivered me from the strivings of the people; you set me as head of nations; a people I did not know serve me. At the hearing of the ear they obey me; foreigners cringe before me. Foreigners fade away and come trembling from their strongholds.",
+"claim": "David states that YHWH delivered him from strife and made him head of nations, so that unknown peoples serve him and foreigners submit.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "royal thanksgiving song (report of dominion)",
+"criterion": "second-person perfect/imperfects; third-person description of foreigners"
+},
+"setting": "Within Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.44",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.44a"
+]
+},
+{
+"ref": "2Sam.22.46",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.44a"
+]
+}
+],
+"metaCandidate": "Davidic hegemony over neighbouring peoples (cf. Iron Age II Levant; Tel Dan Stele \"house of David\")",
+"keyTerms": [
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "נֵכָר",
+"gloss": "foreignness"
+},
+{
+"lemma": "כָּחַשׁ",
+"gloss": "cringe"
+}
+]
+},
+{
+"id": "Ps.18.47a",
+"ref": "Ps.18.47",
+"end": "Ps.18.51",
+"heb": "חַי־יְהוָה וּבָרוּךְ צוּרִי וְיָרוּם אֱלוֹהֵי יִשְׁעִי … הָאֵל הַנּוֹתֵן נְקָמוֹת לִי וַיַּדְבֵּר עַמִּים תַּחְתָּי … עַל־כֵּן אוֹדְךָ בַגּוֹיִם יְהוָה וּלְשִׁמְךָ אֲזַמֵּרָה … מגדל יְשׁוּעוֹת מַלְכּוֹ וְעֹשֶׂה חֶסֶד לִמְשִׁיחוֹ לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם",
+"gloss": "YHWH lives, and blessed is my rock, and exalted be the God of my salvation, the God who gives vengeance to me and subdued peoples under me. … Therefore I will praise you among the nations, YHWH, and to your name I will sing, he who makes great the salvation of his king and does steadfast love to his anointed, to David and to his seed forever.",
+"claim": "David blesses the living YHWH who gave him vengeance and subdued peoples, vows to praise him among the nations, and declares that YHWH gives great salvation to his king and steadfast love to his anointed, David, and his seed forever.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH / hearers",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "royal thanksgiving song (doxology)",
+"criterion": "חַי־יְהוָה, בָּרוּךְ formula, עַל־כֵּן vow"
+},
+"setting": "Close of Ps 18.",
+"links": [
+{
+"ref": "2Sam.22.47",
+"type": "repetition",
+"note": "parallel wording",
+"to": [
+"2Sam.22.47a"
+]
+},
+{
+"ref": "2Sam.22.51",
+"type": "repetition",
+"note": "מגדיל/מִגְדּוֹל יְשׁוּעוֹת מַלְכּוֹ ... לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם",
+"to": [
+"2Sam.22.47a"
+]
+},
+{
+"ref": "2Sam.7.12",
+"type": "callback",
+"note": "זַרְעֲךָ ... עַד־עוֹלָם promised to David",
+"to": [
+"2Sam.7.12a"
+]
+},
+{
+"ref": "Rom.15.9",
+"type": "quotation",
+"note": "Romans cites \"I will praise you among the nations\"",
+"to": [
+"Rom.15.7a",
+"Rom.15.9a"
+]
+}
+],
+"divergence": "Ketiv מגדל vs. qere מַגְדִּיל; 2Sam 22.51 ketiv מגדיל, qere מִגְדּוֹל; unverified.",
+"keyTerms": [
+{
+"lemma": "חַי",
+"gloss": "living"
+},
+{
+"lemma": "נְקָמָה",
+"gloss": "vengeance"
+},
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+}
+]
+},
+{
+"id": "Ps.19.1a",
+"ref": "Ps.19.1",
+"end": "Ps.19.1",
+"heb": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+"gloss": "To the director; a psalm of David.",
+"claim": "The superscription assigns the psalm to the director and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.19.2a",
+"ref": "Ps.19.2",
+"end": "Ps.19.5",
+"heb": "הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד־אֵל וּמַעֲשֵׂה יָדָיו מַגִּיד הָרָקִיעַ … יוֹם לְיוֹם יַבִּיעַ אֹמֶר וְלַיְלָה לְּלַיְלָה יְחַוֶּה־דָּעַת … אֵין־אֹמֶר וְאֵין דְּבָרִים בְּלִי נִשְׁמָע קוֹלָם … בְּכָל־הָאָרֶץ יָצָא קַוָּם וּבִקְצֵה תֵבֵל מִלֵּיהֶם",
+"gloss": "The heavens recount the glory of God, and the work of his hands the firmament declares. Day to day pours forth speech, and night to night declares knowledge. There is no speech and there are no words; their voice is not heard. In all the earth their line has gone out, and to the end of the world their words.",
+"claim": "The psalmist declares that the heavens and the firmament recount God's glory and the work of his hands, a wordless speech passed from day to day and night to night that goes out to all the earth.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn (creation)",
+"criterion": "participles of speech predicated of the heavens; parallelism"
+},
+"setting": "Opening of Ps 19.",
+"links": [
+{
+"ref": "Rom.10.18",
+"type": "quotation",
+"note": "Romans cites \"their sound went out into all the earth\" (LXX φθόγγος)",
+"to": [
+"Rom.10.18a"
+]
+}
+],
+"divergence": "LXX ὁ φθόγγος αὐτῶν (\"their sound\") for קַוָּם (\"their line\"); unverified.",
+"ambiguity": "v.4 may be read \"there is no speech ... their voice is not heard\" or \"there is no speech ... where their voice is not heard\".",
+"keyTerms": [
+{
+"lemma": "רָקִיעַ",
+"gloss": "firmament"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "אֹמֶר",
+"gloss": "speech"
+},
+{
+"lemma": "קַו",
+"gloss": "line"
+}
+]
+},
+{
+"id": "Ps.19.5a",
+"ref": "Ps.19.5",
+"end": "Ps.19.7",
+"heb": "לַשֶּׁמֶשׁ שָׂם־אֹהֶל בָּהֶם … וְהוּא כְּחָתָן יֹצֵא מֵחֻפָּתוֹ יָשִׂישׂ כְּגִבּוֹר לָרוּץ אֹרַח … מִקְצֵה הַשָּׁמַיִם מוֹצָאוֹ וּתְקוּפָתוֹ עַל־קְצוֹתָם וְאֵין נִסְתָּר מֵחַמָּתוֹ",
+"gloss": "For the sun he has set a tent in them, and it is like a bridegroom coming out of his chamber; it rejoices like a mighty man to run a course. From the end of the heavens is its going forth, and its circuit to their ends, and nothing is hidden from its heat.",
+"claim": "The psalmist states that God has set a tent for the sun in the heavens, and that it runs its course from end to end like a bridegroom and a warrior, nothing hidden from its heat.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "hymn (creation)",
+"criterion": "similes כְּחָתָן, כְּגִבּוֹר; descriptive nominal clauses"
+},
+"setting": "Within Ps 19.",
+"keyTerms": [
+{
+"lemma": "שֶׁמֶשׁ",
+"gloss": "sun"
+},
+{
+"lemma": "חָתָן",
+"gloss": "bridegroom"
+},
+{
+"lemma": "תְּקוּפָה",
+"gloss": "circuit"
+},
+{
+"lemma": "חַמָּה",
+"gloss": "heat"
+}
+]
+},
+{
+"id": "Ps.19.8a",
+"ref": "Ps.19.8",
+"end": "Ps.19.10",
+"heb": "תּוֹרַת יְהוָה תְּמִימָה מְשִׁיבַת נָפֶשׁ עֵדוּת יְהוָה נֶאֱמָנָה מַחְכִּימַת פֶּתִי … פִּקּוּדֵי יְהוָה יְשָׁרִים מְשַׂמְּחֵי־לֵב מִצְוַת יְהוָה בָּרָה מְאִירַת עֵינָיִם … יִרְאַת יְהוָה טְהוֹרָה עוֹמֶדֶת לָעַד מִשְׁפְּטֵי־יְהוָה אֱמֶת צָדְקוּ יַחְדָּו",
+"gloss": "The torah of YHWH is perfect, restoring the soul; the testimony of YHWH is sure, making wise the simple; the precepts of YHWH are upright, gladdening the heart; the commandment of YHWH is pure, enlightening the eyes; the fear of YHWH is clean, standing forever; the judgments of YHWH are truth; they are righteous altogether.",
+"claim": "The psalmist declares that the torah, testimony, precepts, commandment, fear and judgments of YHWH are perfect, sure, upright, pure, clean and true, restoring the soul, making wise, gladdening and enlightening.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "hymn (torah)",
+"criterion": "six parallel nominal clauses each naming a term for YHWH's instruction with a predicate and participle"
+},
+"setting": "Within Ps 19.",
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "פִּקּוּדִים",
+"gloss": "precepts"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "Ps.19.11a",
+"ref": "Ps.19.11",
+"end": "Ps.19.12",
+"heb": "הַנֶּחֱמָדִים מִזָּהָב וּמִפַּז רָב וּמְתוּקִים מִדְּבַשׁ וְנֹפֶת צוּפִים … גַּם־עַבְדְּךָ נִזְהָר בָּהֶם בְּשָׁמְרָם עֵקֶב רָב",
+"gloss": "They are more desirable than gold, and than much fine gold, and sweeter than honey and the drippings of the honeycomb. Also your servant is warned by them; in keeping them is great reward.",
+"claim": "The psalmist declares the judgments of YHWH more desirable than gold and sweeter than honey, and states that by them YHWH's servant is warned and in keeping them there is great reward.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "hymn (torah)",
+"criterion": "comparative מִן clauses; first-person \"your servant\""
+},
+"setting": "Within Ps 19.",
+"priority": {
+"kind": "ranking",
+"heb": "הַנֶּחֱמָדִים מִזָּהָב וּמִפַּז רָב וּמְתוּקִים מִדְּבַשׁ וְנֹפֶת צוּפִים",
+"note": "The judgments of YHWH are ranked above gold and much fine gold in desirability, and above honey and honeycomb in sweetness (comparative מִן)."
+},
+"keyTerms": [
+{
+"lemma": "נֶחְמָד",
+"gloss": "desirable"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "דְּבַשׁ",
+"gloss": "honey"
+},
+{
+"lemma": "עֵקֶב",
+"gloss": "reward"
+}
+]
+},
+{
+"id": "Ps.19.13a",
+"ref": "Ps.19.13",
+"end": "Ps.19.14",
+"heb": "שְׁגִיאוֹת מִי־יָבִין מִנִּסְתָּרוֹת נַקֵּנִי … גַּם מִזֵּדִים חֲשֹׂךְ עַבְדֶּךָ אַל־יִמְשְׁלוּ־בִי אָז אֵיתָם וְנִקֵּיתִי מִפֶּשַׁע רָב",
+"gloss": "Errors, who can discern? From hidden faults clear me. Also from presumptuous ones restrain your servant; let them not rule over me; then I will be blameless and innocent of great transgression.",
+"claim": "The psalmist asks who can discern his errors, and asks YHWH to clear him of hidden faults and keep him from presumptuous sins so that he will be blameless.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "individual prayer (petition)",
+"criterion": "rhetorical question with imperatives and אָז consequence"
+},
+"setting": "Within Ps 19.",
+"ambiguity": "זֵדִים may mean presumptuous sins or presumptuous men.",
+"keyTerms": [
+{
+"lemma": "שְׁגִיאָה",
+"gloss": "error"
+},
+{
+"lemma": "נִסְתָּר",
+"gloss": "hidden"
+},
+{
+"lemma": "זֵד",
+"gloss": "presumptuous"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+}
+]
+},
+{
+"id": "Ps.19.15a",
+"ref": "Ps.19.15",
+"end": "Ps.19.15",
+"heb": "יִהְיוּ לְרָצוֹן אִמְרֵי־פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהוָה צוּרִי וְגֹאֲלִי",
+"gloss": "May the words of my mouth and the meditation of my heart be acceptable before you, YHWH, my rock and my redeemer.",
+"claim": "The psalmist asks that the words of his mouth and the meditation of his heart be acceptable to YHWH, his rock and redeemer.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "individual prayer (dedicatory wish)",
+"criterion": "jussive יִהְיוּ לְרָצוֹן"
+},
+"setting": "Close of Ps 19.",
+"keyTerms": [
+{
+"lemma": "רָצוֹן",
+"gloss": "acceptance"
+},
+{
+"lemma": "הִגָּיוֹן",
+"gloss": "meditation"
+},
+{
+"lemma": "גֹּאֵל",
+"gloss": "redeemer"
+}
+]
+},
+{
+"id": "Ps.20.1a",
+"ref": "Ps.20.1",
+"end": "Ps.20.1",
+"heb": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+"gloss": "To the director; a psalm of David.",
+"claim": "The superscription assigns the psalm to the director and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.20.2a",
+"ref": "Ps.20.2",
+"end": "Ps.20.6",
+"heb": "יַעַנְךָ יְהוָה בְּיוֹם צָרָה יְשַׂגֶּבְךָ שֵׁם אֱלֹהֵי יַעֲקֹב … יִשְׁלַח־עֶזְרְךָ מִקֹּדֶשׁ וּמִצִּיּוֹן יִסְעָדֶךָּ … יִזְכֹּר כָּל־מִנְחֹתֶךָ וְעוֹלָתְךָ יְדַשְּׁנֶה סֶלָה … נְרַנְּנָה בִּישׁוּעָתֶךָ וּבְשֵׁם־אֱלֹהֵינוּ נִדְגֹּל יְמַלֵּא יְהוָה כָּל־מִשְׁאֲלוֹתֶיךָ",
+"gloss": "May YHWH answer you in the day of distress; may the name of the God of Jacob set you on high. May he send your help from the sanctuary and from Zion support you. May he remember all your offerings and your burnt offering find fat. Selah. … Let us shout for joy in your salvation, and in the name of our God set up banners; may YHWH fulfil all your requests.",
+"claim": "The congregation wishes that YHWH answer the addressee in distress, send help from the sanctuary in Zion, remember his offerings and fulfil his requests, and vows to rejoice in his victory.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "the king (addressed in second person)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "royal psalm (blessing wishes)",
+"criterion": "series of jussives in second-person masculine singular; first-plural cohortatives"
+},
+"setting": "Prayer before battle, apparently with sacrifice.",
+"ambiguity": "The addressee is identified as the king only in v.7 and v.10.",
+"keyTerms": [
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "offering"
+},
+{
+"lemma": "עוֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "banner"
+}
+]
+},
+{
+"id": "Ps.20.7a",
+"ref": "Ps.20.7",
+"end": "Ps.20.7",
+"heb": "עַתָּה יָדַעְתִּי כִּי הוֹשִׁיעַ יְהוָה מְשִׁיחוֹ יַעֲנֵהוּ מִשְּׁמֵי קָדְשׁוֹ בִּגְבֻרוֹת יֵשַׁע יְמִינוֹ",
+"gloss": "Now I know that YHWH has saved his anointed; he will answer him from his holy heavens with the mighty deeds of the salvation of his right hand.",
+"claim": "A single voice declares that he now knows YHWH has saved his anointed and will answer him from heaven with the saving might of his right hand.",
+"speaker": {
+"type": "human",
+"name": "unnamed voice in the liturgy",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "royal psalm (declaration of certainty)",
+"criterion": "עַתָּה יָדַעְתִּי shift to first singular"
+},
+"setting": "Within Ps 20.",
+"ambiguity": "The speaker of v.7 (priest, prophet or king) is not named.",
+"keyTerms": [
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+},
+{
+"lemma": "יָמִין",
+"gloss": "right hand"
+}
+]
+},
+{
+"id": "Ps.20.8a",
+"ref": "Ps.20.8",
+"end": "Ps.20.10",
+"heb": "אֵלֶּה בָרֶכֶב וְאֵלֶּה בַסּוּסִים וַאֲנַחְנוּ בְּשֵׁם־יְהוָה אֱלֹהֵינוּ נַזְכִּיר … הֵמָּה כָּרְעוּ וְנָפָלוּ וַאֲנַחְנוּ קַּמְנוּ וַנִּתְעוֹדָד … יְהוָה הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם־קָרְאֵנוּ",
+"gloss": "These in chariots and these in horses, but we in the name of YHWH our God make mention. They have bowed down and fallen, but we have risen and stand upright. YHWH, save; may the King answer us in the day we call.",
+"claim": "The congregation contrasts others who trust in chariots and horses with their own invoking of the name of YHWH, states that the former fell while they stand, and asks YHWH to save.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "royal psalm (confession of trust and petition)",
+"criterion": "antithetic אֵלֶּה ... וַאֲנַחְנוּ; closing imperative"
+},
+"setting": "Close of Ps 20.",
+"divergence": "LXX divides v.10 as \"Lord, save the king, and answer us in the day we call\"; unverified.",
+"ambiguity": "Whether \"the King\" in v.10 is YHWH or the human king depends on the division.",
+"keyTerms": [
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+},
+{
+"lemma": "סוּס",
+"gloss": "horse"
+},
+{
+"lemma": "זָכַר",
+"gloss": "make mention (hiphil)"
+}
+]
+},
+{
+"id": "Ps.21.1a",
+"ref": "Ps.21.1",
+"end": "Ps.21.1",
+"heb": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+"gloss": "To the director; a psalm of David.",
+"claim": "The superscription assigns the psalm to the director and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.21.2a",
+"ref": "Ps.21.2",
+"end": "Ps.21.5",
+"heb": "יְהוָה בְּעָזְּךָ יִשְׂמַח־מֶלֶךְ וּבִישׁוּעָתְךָ מַה־יגיל מְאֹד … תַּאֲוַת לִבּוֹ נָתַתָּה לּוֹ וַאֲרֶשֶׁת שְׂפָתָיו בַּל־מָנַעְתָּ סֶּלָה … חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ אֹרֶךְ יָמִים עוֹלָם וָעֶד",
+"gloss": "YHWH, in your strength the king rejoices, and in your salvation how greatly he exults! The desire of his heart you have given him, and the request of his lips you have not withheld. Selah. … Life he asked of you; you gave it to him, length of days forever and ever.",
+"claim": "The congregation declares to YHWH that the king rejoices in his strength and salvation, that YHWH granted his heart's desire, set a crown of fine gold on his head and gave him the life he asked, length of days forever.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "royal psalm (thanksgiving)",
+"criterion": "second-person perfects addressed to YHWH about the king"
+},
+"setting": "Thanksgiving for the king.",
+"divergence": "Ketiv יגיל vs. qere יָּגֶל; unverified.",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "תַּאֲוָה",
+"gloss": "desire"
+},
+{
+"lemma": "עֲטֶרֶת",
+"gloss": "crown"
+},
+{
+"lemma": "אֹרֶךְ יָמִים",
+"gloss": "length of days"
+}
+]
+},
+{
+"id": "Ps.21.6a",
+"ref": "Ps.21.6",
+"end": "Ps.21.8",
+"heb": "גָּדוֹל כְּבוֹדוֹ בִּישׁוּעָתֶךָ הוֹד וְהָדָר תְּשַׁוֶּה עָלָיו … כִּי־תְשִׁיתֵהוּ בְרָכוֹת לָעַד תְּחַדֵּהוּ בְשִׂמְחָה אֶת־פָּנֶיךָ … כִּי־הַמֶּלֶךְ בֹּטֵחַ בַּיהוָה וּבְחֶסֶד עֶלְיוֹן בַּל־יִמּוֹט",
+"gloss": "Great is his glory in your salvation; splendour and majesty you lay upon him. For you make him blessings forever; you gladden him with joy in your presence. For the king trusts in YHWH, and in the steadfast love of the Most High he will not be moved.",
+"claim": "The congregation states that YHWH has given the king glory and blessing forever, and that because the king trusts in YHWH he will not be moved.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "YHWH / hearers",
+"evaluations": [
+{
+"evaluator": "congregation",
+"of": "the king",
+"ref": "Ps.21.8",
+"note": "trusts in YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "royal psalm (thanksgiving)",
+"criterion": "nominal clause; כִּי clauses"
+},
+"setting": "Within Ps 21.",
+"keyTerms": [
+{
+"lemma": "הוֹד",
+"gloss": "splendour"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+}
+]
+},
+{
+"id": "Ps.21.9a",
+"ref": "Ps.21.9",
+"end": "Ps.21.13",
+"heb": "תִּמְצָא יָדְךָ לְכָל־אֹיְבֶיךָ יְמִינְךָ תִּמְצָא שֹׂנְאֶיךָ … תְּשִׁיתֵמוֹ כְּתַנּוּר אֵשׁ לְעֵת פָּנֶיךָ יְהוָה בְּאַפּוֹ יְבַלְּעֵם וְתֹאכְלֵם אֵשׁ … פִּרְיָמוֹ מֵאֶרֶץ תְּאַבֵּד וְזַרְעָם מִבְּנֵי אָדָם … כִּי־נָטוּ עָלֶיךָ רָעָה חָשְׁבוּ מְזִמָּה בַּל־יוּכָלוּ",
+"gloss": "Your hand will find all your enemies; your right hand will find those who hate you. You will make them as a furnace of fire at the time of your presence; YHWH in his anger will swallow them, and fire will devour them. Their fruit from the earth you will destroy, and their seed from the sons of man. For they intended evil against you; they devised a scheme they cannot accomplish.",
+"claim": "The congregation declares that the addressee will find all his enemies, make them like a fiery furnace and destroy their offspring, because they plotted evil against him.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "the king (or YHWH)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "royal psalm (promise of victory)",
+"criterion": "second-person imperfects with כִּי grounds"
+},
+"setting": "Within Ps 21.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־נָטוּ עָלֶיךָ רָעָה",
+"gloss": "for they stretched out evil against you",
+"class": "causal",
+"who": "ground for the destruction of the enemies"
+}
+],
+"ambiguity": "The addressee of v.9-13 (the king or YHWH) is not marked; YHWH is spoken of in the third person in v.10.",
+"keyTerms": [
+{
+"lemma": "תַּנּוּר",
+"gloss": "furnace"
+},
+{
+"lemma": "בָּלַע",
+"gloss": "swallow"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+},
+{
+"lemma": "מְזִמָּה",
+"gloss": "scheme"
+}
+]
+},
+{
+"id": "Ps.21.14a",
+"ref": "Ps.21.14",
+"end": "Ps.21.14",
+"heb": "רוּמָה יְהוָה בְּעֻזֶּךָ נָשִׁירָה וּנְזַמְּרָה גְּבוּרָתֶךָ",
+"gloss": "Be exalted, YHWH, in your strength; we will sing and make music to your might.",
+"claim": "The congregation asks YHWH to be exalted in his strength and vows to sing of his might.",
+"speaker": {
+"type": "collective",
+"name": "the congregation",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "royal psalm (closing petition and vow)",
+"criterion": "imperative רוּמָה with first-plural cohortatives"
+},
+"setting": "Close of Ps 21.",
+"links": [
+{
+"ref": "Ps.21.2",
+"type": "repetition",
+"note": "בְּעָזְּךָ ... בְּעֻזֶּךָ inclusio",
+"to": [
+"Ps.21.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּם",
+"gloss": "be exalted"
+},
+{
+"lemma": "עֹז",
+"gloss": "strength"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+}
+]
+},
+{
+"id": "Ps.22.1a",
+"ref": "Ps.22.1",
+"end": "Ps.22.1",
+"heb": "לַמְנַצֵּחַ עַל־אַיֶּלֶת הַשַּׁחַר מִזְמוֹר לְדָוִד",
+"gloss": "To the director, upon \"the hind of the dawn\"; a psalm of David.",
+"claim": "The superscription assigns the psalm to the director \"upon the hind of the dawn\" and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ + performance note + מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"flag": {
+"reason": "אַיֶּלֶת הַשַּׁחַר is obscure (tune name?)."
+},
+"keyTerms": [
+{
+"lemma": "אַיֶּלֶת",
+"gloss": "hind"
+},
+{
+"lemma": "שַׁחַר",
+"gloss": "dawn"
+}
+]
+},
+{
+"id": "Ps.22.2a",
+"ref": "Ps.22.2",
+"end": "Ps.22.3",
+"heb": "אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי רָחוֹק מִישׁוּעָתִי דִּבְרֵי שַׁאֲגָתִי … אֱלֹהַי אֶקְרָא יוֹמָם וְלֹא תַעֲנֶה וְלַיְלָה וְלֹא־דוּמִיָּה לִי",
+"gloss": "My God, my God, why have you forsaken me, far from my salvation, the words of my roaring? My God, I call by day and you do not answer, and by night, and there is no silence for me.",
+"claim": "The psalmist asks his God why he has forsaken him and stays far from his salvation, though he cries day and night without answer.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (complaint)",
+"criterion": "repeated vocative אֵלִי with לָמָה question"
+},
+"setting": "Opening of Ps 22.",
+"links": [
+{
+"ref": "Matt.27.46",
+"type": "quotation",
+"note": "Jesus' cry ηλι ηλι λεμα σαβαχθανι quotes 22.2",
+"to": [
+"Matt.27.45a"
+]
+},
+{
+"ref": "Mark.15.34",
+"type": "quotation",
+"note": "ελωι ελωι λεμα σαβαχθανι",
+"to": [
+"Mark.15.33a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "שְׁאָגָה",
+"gloss": "roaring"
+},
+{
+"lemma": "דּוּמִיָּה",
+"gloss": "silence, rest"
+}
+]
+},
+{
+"id": "Ps.22.4a",
+"ref": "Ps.22.4",
+"end": "Ps.22.6",
+"heb": "וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל … בְּךָ בָּטְחוּ אֲבֹתֵינוּ בָּטְחוּ וַתְּפַלְּטֵמוֹ … אֵלֶיךָ זָעֲקוּ וְנִמְלָטוּ בְּךָ בָטְחוּ וְלֹא־בוֹשׁוּ",
+"gloss": "But you are holy, enthroned on the praises of Israel. In you our fathers trusted; they trusted and you delivered them. To you they cried and were rescued; in you they trusted and were not put to shame.",
+"claim": "The psalmist declares that God is holy, enthroned on Israel's praises, and that the fathers trusted in him, cried to him and were delivered and not shamed.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the fathers",
+"ref": "Ps.22.5",
+"note": "they trusted and were not shamed"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "individual lament (recollection of past salvation)",
+"criterion": "וְאַתָּה contrast; threefold בָּטְחוּ"
+},
+"setting": "Within Ps 22.",
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "תְּהִלָּה",
+"gloss": "praise"
+},
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "פָּלַט",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Ps.22.7a",
+"ref": "Ps.22.7",
+"end": "Ps.22.9",
+"heb": "וְאָנֹכִי תוֹלַעַת וְלֹא־אִישׁ חֶרְפַּת אָדָם וּבְזוּי עָם … כָּל־רֹאַי יַלְעִגוּ לִי יַפְטִירוּ בְשָׂפָה יָנִיעוּ רֹאשׁ … גֹּל אֶל־יְהוָה יְפַלְּטֵהוּ יַצִּילֵהוּ כִּי חָפֵץ בּוֹ",
+"gloss": "But I am a worm and not a man, a reproach of mankind and despised of people. All who see me mock me; they open wide with the lip, they shake the head: Roll it to YHWH; let him deliver him; let him rescue him, for he delights in him.",
+"claim": "The psalmist describes himself as a worm, scorned and mocked by all who see him, who taunt that he should commit himself to YHWH and let YHWH rescue him if he delights in him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "the mockers",
+"of": "the psalmist",
+"ref": "Ps.22.9",
+"note": "taunted as one who relies on YHWH"
+},
+{
+"evaluator": "psalmist",
+"of": "himself",
+"ref": "Ps.22.7",
+"note": "a worm and not a man"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (complaint with quoted mockery)",
+"criterion": "וְאָנֹכִי contrast; quoted speech of mockers"
+},
+"setting": "Within Ps 22.",
+"links": [
+{
+"ref": "Matt.27.43",
+"type": "quotation",
+"note": "mockers at the cross: πέποιθεν ἐπὶ τὸν θεόν, ῥυσάσθω",
+"to": [
+"Matt.27.39a"
+]
+}
+],
+"divergence": "LXX ἤλπισεν ἐπὶ κύριον (\"he hoped in the Lord\") for גֹּל אֶל־יְהוָה; unverified.",
+"keyTerms": [
+{
+"lemma": "תּוֹלַעַת",
+"gloss": "worm"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "לָעַג",
+"gloss": "mock"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+}
+]
+},
+{
+"id": "Ps.22.10a",
+"ref": "Ps.22.10",
+"end": "Ps.22.12",
+"heb": "כִּי־אַתָּה גֹחִי מִבָּטֶן מַבְטִיחִי עַל־שְׁדֵי אִמִּי … עָלֶיךָ הָשְׁלַכְתִּי מֵרָחֶם מִבֶּטֶן אִמִּי אֵלִי אָתָּה … אַל־תִּרְחַק מִמֶּנִּי כִּי־צָרָה קְרוֹבָה כִּי־אֵין עוֹזֵר",
+"gloss": "For you are the one who drew me from the womb, making me trust on my mother's breasts. On you I was cast from the womb; from my mother's belly you have been my God. Do not be far from me, for distress is near, for there is none to help.",
+"claim": "The psalmist states that God drew him from the womb and has been his God since birth, and asks him not to be far, since distress is near and there is no helper.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (confession and petition)",
+"criterion": "כִּי־אַתָּה confession; negated jussive with כִּי grounds"
+},
+"setting": "Within Ps 22.",
+"keyTerms": [
+{
+"lemma": "גֹּחִי",
+"gloss": "the one drawing me out"
+},
+{
+"lemma": "בֶּטֶן",
+"gloss": "belly, womb"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "עוֹזֵר",
+"gloss": "helper"
+}
+]
+},
+{
+"id": "Ps.22.13a",
+"ref": "Ps.22.13",
+"end": "Ps.22.16",
+"heb": "סְבָבוּנִי פָּרִים רַבִּים אַבִּירֵי בָשָׁן כִּתְּרוּנִי … פָּצוּ עָלַי פִּיהֶם אַרְיֵה טֹרֵף וְשֹׁאֵג … כַּמַּיִם נִשְׁפַּכְתִּי וְהִתְפָּרְדוּ כָּל־עַצְמוֹתָי הָיָה לִבִּי כַּדּוֹנָג נָמֵס בְּתוֹךְ מֵעָי … יָבֵשׁ כַּחֶרֶשׂ כֹּחִי וּלְשׁוֹנִי מֻדְבָּק מַלְקוֹחָי וְלַעֲפַר־מָוֶת תִּשְׁפְּתֵנִי",
+"gloss": "Many bulls surround me; mighty ones of Bashan encircle me. They open their mouth against me, a tearing and roaring lion. Like water I am poured out, and all my bones are disjointed; my heart is like wax, melted within my innards. My strength is dried like a potsherd, and my tongue sticks to my jaws; and to the dust of death you lay me.",
+"claim": "The psalmist describes his enemies as bulls of Bashan and a roaring lion, and his own body as poured out like water, his heart melted, his strength dried up, laid by God in the dust of death.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (complaint)",
+"criterion": "similes of animals and of bodily dissolution"
+},
+"setting": "Within Ps 22.",
+"keyTerms": [
+{
+"lemma": "פַּר",
+"gloss": "bull"
+},
+{
+"lemma": "בָּשָׁן",
+"gloss": "Bashan"
+},
+{
+"lemma": "דּוֹנַג",
+"gloss": "wax"
+},
+{
+"lemma": "עֲפַר־מָוֶת",
+"gloss": "dust of death"
+}
+]
+},
+{
+"id": "Ps.22.17a",
+"ref": "Ps.22.17",
+"end": "Ps.22.19",
+"heb": "כִּי סְבָבוּנִי כְּלָבִים עֲדַת מְרֵעִים הִקִּיפוּנִי כָּאֲרִי יָדַי וְרַגְלָי … אֲסַפֵּר כָּל־עַצְמוֹתָי הֵמָּה יַבִּיטוּ יִרְאוּ־בִי … יְחַלְּקוּ בְגָדַי לָהֶם וְעַל־לְבוּשִׁי יַפִּילוּ גוֹרָל",
+"gloss": "For dogs surround me; a company of evildoers encircles me; like a lion my hands and my feet. I count all my bones; they look, they stare at me. They divide my garments among them, and for my clothing they cast lots.",
+"claim": "The psalmist states that dogs and evildoers surround him, that his bones can be counted while they stare, and that they divide his garments and cast lots for his clothing.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (complaint)",
+"criterion": "perfects and imperfects describing the enemies' actions"
+},
+"setting": "Within Ps 22.",
+"links": [
+{
+"ref": "John.19.24",
+"type": "quotation",
+"note": "John cites \"they divided my garments ... for my clothing they cast lots\" as fulfilled",
+"to": [
+"John.19.23a"
+]
+},
+{
+"ref": "Matt.27.35",
+"type": "callback",
+"note": "dividing garments by casting lots",
+"to": [
+"Matt.27.35a"
+]
+}
+],
+"divergence": "MT כָּאֲרִי (\"like a lion\"); LXX ὤρυξαν (\"they dug/pierced\"), and some Hebrew witnesses כארו; unverified.",
+"flag": {
+"reason": "כָּאֲרִי יָדַי וְרַגְלָי lacks a verb in MT; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "כֶּלֶב",
+"gloss": "dog"
+},
+{
+"lemma": "עֵדָה",
+"gloss": "company"
+},
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot"
+},
+{
+"lemma": "לְבוּשׁ",
+"gloss": "clothing"
+}
+]
+},
+{
+"id": "Ps.22.20a",
+"ref": "Ps.22.20",
+"end": "Ps.22.22",
+"heb": "וְאַתָּה יְהוָה אַל־תִּרְחָק אֱיָלוּתִי לְעֶזְרָתִי חוּשָׁה … הַצִּילָה מֵחֶרֶב נַפְשִׁי מִיַּד־כֶּלֶב יְחִידָתִי … הוֹשִׁיעֵנִי מִפִּי אַרְיֵה וּמִקַּרְנֵי רֵמִים עֲנִיתָנִי",
+"gloss": "But you, YHWH, do not be far; my strength, hasten to my help. Deliver from the sword my soul, from the hand of the dog my only one. Save me from the mouth of the lion, and from the horns of wild oxen you have answered me.",
+"claim": "The psalmist asks YHWH not to be far but to hasten to help, deliver him from sword, dog and lion, and states that from the horns of wild oxen YHWH has answered him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "individual lament (petition and turn to certainty)",
+"criterion": "imperatives; final perfect עֲנִיתָנִי"
+},
+"setting": "Within Ps 22.",
+"divergence": "LXX τὴν ταπείνωσίν μου (\"my lowliness\", reading עֲנִיָּתִי) for עֲנִיתָנִי; unverified.",
+"keyTerms": [
+{
+"lemma": "אֱיָלוּת",
+"gloss": "strength, help"
+},
+{
+"lemma": "יְחִידָה",
+"gloss": "only one (life)"
+},
+{
+"lemma": "רְאֵם",
+"gloss": "wild ox"
+},
+{
+"lemma": "עָנָה",
+"gloss": "answer"
+}
+]
+},
+{
+"id": "Ps.22.23a",
+"ref": "Ps.22.23",
+"end": "Ps.22.25",
+"heb": "אֲסַפְּרָה שִׁמְךָ לְאֶחָי בְּתוֹךְ קָהָל אֲהַלְלֶךָּ … יִרְאֵי יְהוָה הַלְלוּהוּ כָּל־זֶרַע יַעֲקֹב כַּבְּדוּהוּ וְגוּרוּ מִמֶּנּוּ כָּל־זֶרַע יִשְׂרָאֵל … כִּי לֹא־בָזָה וְלֹא שִׁקַּץ עֱנוּת עָנִי וְלֹא־הִסְתִּיר פָּנָיו מִמֶּנּוּ וּבְשַׁוְּעוֹ אֵלָיו שָׁמֵעַ",
+"gloss": "I will recount your name to my brothers; in the midst of the assembly I will praise you. You who fear YHWH, praise him; all the seed of Jacob, glorify him; and stand in awe of him, all the seed of Israel. For he has not despised nor abhorred the affliction of the afflicted, and has not hidden his face from him, and when he cried to him he heard.",
+"claim": "The psalmist vows to declare God's name in the assembly and calls those who fear YHWH, the seed of Jacob and Israel, to praise him, because he did not despise the afflicted but heard his cry.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "the assembly; those who fear YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "thanksgiving (vow and call to praise)",
+"criterion": "cohortatives, plural imperatives and כִּי ground"
+},
+"setting": "Turn to praise in Ps 22.",
+"links": [
+{
+"ref": "Heb.2.12",
+"type": "quotation",
+"note": "Hebrews quotes \"I will proclaim your name to my brothers\"",
+"to": [
+"Heb.2.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+},
+{
+"lemma": "עֱנוּת",
+"gloss": "affliction"
+},
+{
+"lemma": "בָּזָה",
+"gloss": "despise"
+}
+]
+},
+{
+"id": "Ps.22.26a",
+"ref": "Ps.22.26",
+"end": "Ps.22.27",
+"heb": "מֵאִתְּךָ תְהִלָּתִי בְּקָהָל רָב נְדָרַי אֲשַׁלֵּם נֶגֶד יְרֵאָיו … יֹאכְלוּ עֲנָוִים וְיִשְׂבָּעוּ יְהַלְלוּ יְהוָה דֹּרְשָׁיו יְחִי לְבַבְכֶם לָעַד",
+"gloss": "From you is my praise in the great assembly; my vows I will pay before those who fear him. The humble will eat and be satisfied; those who seek him will praise YHWH; may your heart live forever.",
+"claim": "The psalmist states that his praise comes from YHWH, vows to pay his vows before those who fear him, and declares that the humble will eat and be satisfied.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "the assembly",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "thanksgiving (vow fulfilment)",
+"criterion": "first-person vow with jussives"
+},
+"setting": "Within Ps 22.",
+"links": [
+{
+"ref": "Lev.7.16",
+"type": "callback",
+"note": "נֶדֶר sacrifice eaten",
+"to": [
+"Lev.7.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "שִׁלֵּם",
+"gloss": "pay"
+},
+{
+"lemma": "עָנָו",
+"gloss": "humble"
+},
+{
+"lemma": "שָׂבַע",
+"gloss": "be satisfied"
+}
+]
+},
+{
+"id": "Ps.22.28a",
+"ref": "Ps.22.28",
+"end": "Ps.22.29",
+"heb": "יִזְכְּרוּ וְיָשֻׁבוּ אֶל־יְהוָה כָּל־אַפְסֵי־אָרֶץ וְיִשְׁתַּחֲווּ לְפָנֶיךָ כָּל־מִשְׁפְּחוֹת גּוֹיִם … כִּי לַיהוָה הַמְּלוּכָה וּמֹשֵׁל בַּגּוֹיִם",
+"gloss": "All the ends of the earth will remember and return to YHWH, and all the families of the nations will bow down before you. For the kingship is YHWH's, and he rules over the nations.",
+"claim": "The psalmist declares that all the ends of the earth and all families of the nations will turn to YHWH and worship, because kingship belongs to YHWH and he rules the nations.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH / hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "thanksgiving (universal horizon)",
+"criterion": "jussive/imperfects with כִּי ground"
+},
+"setting": "Within Ps 22.",
+"links": [
+{
+"ref": "Gen.12.3",
+"type": "callback",
+"note": "כֹּל מִשְׁפְּחֹת הָאֲדָמָה; cf. כָּל־מִשְׁפְּחוֹת גּוֹיִם",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְלוּכָה",
+"gloss": "kingship"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "family, clan"
+},
+{
+"lemma": "מָשַׁל",
+"gloss": "rule"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.22.28a -> Gen.12.3: כָּל־מִשְׁפְּחוֹת גּוֹיִם"
+]
+},
+{
+"id": "Ps.22.30a",
+"ref": "Ps.22.30",
+"end": "Ps.22.32",
+"heb": "אָכְלוּ וַיִּשְׁתַּחֲוּוּ כָּל־דִּשְׁנֵי־אֶרֶץ לְפָנָיו יִכְרְעוּ כָּל־יוֹרְדֵי עָפָר וְנַפְשׁוֹ לֹא חִיָּה … זֶרַע יַעַבְדֶנּוּ יְסֻפַּר לַאדֹנָי לַדּוֹר … יָבֹאוּ וְיַגִּידוּ צִדְקָתוֹ לְעַם נוֹלָד כִּי עָשָׂה",
+"gloss": "All the fat ones of the earth have eaten and bowed down; before him will kneel all who go down to the dust, and he who did not keep his soul alive. A seed will serve him; it will be recounted of the Lord to the generation. They will come and declare his righteousness to a people yet to be born, that he has done it.",
+"claim": "The psalmist states that the prosperous and those going down to the dust will bow before YHWH, that a coming seed will serve him, and that his righteousness will be told to a people yet unborn, that he has acted.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "thanksgiving (universal and future horizon)",
+"criterion": "imperfects of future generations; closing כִּי עָשָׂה"
+},
+"setting": "Close of Ps 22.",
+"flag": {
+"reason": "v.30 is textually difficult (אָכְלוּ, וְנַפְשׁוֹ לֹא חִיָּה); often emended."
+},
+"keyTerms": [
+{
+"lemma": "דֶּשֶׁן",
+"gloss": "fat"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Ps.23.1a",
+"ref": "Ps.23.1",
+"end": "Ps.23.1",
+"heb": "מִזְמוֹר לְדָוִד",
+"gloss": "A psalm of David.",
+"claim": "The superscription attributes the psalm to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.23.1b",
+"ref": "Ps.23.1",
+"end": "Ps.23.3",
+"heb": "יְהוָה רֹעִי לֹא אֶחְסָר … בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי … נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ",
+"gloss": "YHWH is my shepherd; I shall not lack. In pastures of grass he makes me lie down; by waters of rest he leads me. My soul he restores; he guides me in tracks of righteousness for the sake of his name.",
+"claim": "The psalmist declares that YHWH is his shepherd so that he lacks nothing, that YHWH gives him rest, restores his soul and leads him in right paths for the sake of his name.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "psalm of trust (shepherd metaphor)",
+"criterion": "nominal confession and imperfects with לְמַעַן phrase"
+},
+"setting": "Opening of Ps 23.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁמוֹ",
+"gloss": "for the sake of his name",
+"class": "causal",
+"who": "YHWH: the ground of his guiding, as the psalmist states it"
+}
+],
+"keyTerms": [
+{
+"lemma": "רֹעֶה",
+"gloss": "shepherd"
+},
+{
+"lemma": "חָסֵר",
+"gloss": "lack"
+},
+{
+"lemma": "נָחָה",
+"gloss": "lead"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Ps.23.4a",
+"ref": "Ps.23.4",
+"end": "Ps.23.4",
+"heb": "גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי שִׁבְטְךָ וּמִשְׁעַנְתֶּךָ הֵמָּה יְנַחֲמֻנִי",
+"gloss": "Even when I walk in the valley of deep shadow, I will not fear evil, for you are with me; your rod and your staff, they comfort me.",
+"claim": "The psalmist states that even in the valley of deep shadow he fears no evil because YHWH is with him and his rod and staff comfort him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "psalm of trust",
+"criterion": "shift to second-person address with כִּי ground"
+},
+"setting": "Within Ps 23.",
+"keyTerms": [
+{
+"lemma": "צַלְמָוֶת",
+"gloss": "deep shadow, death-shadow"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "rod"
+},
+{
+"lemma": "מִשְׁעֶנֶת",
+"gloss": "staff"
+},
+{
+"lemma": "נִחַם",
+"gloss": "comfort"
+}
+]
+},
+{
+"id": "Ps.23.5a",
+"ref": "Ps.23.5",
+"end": "Ps.23.6",
+"heb": "תַּעֲרֹךְ לְפָנַי שֻׁלְחָן נֶגֶד צֹרְרָי דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי כּוֹסִי רְוָיָה … אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי וְשַׁבְתִּי בְּבֵית־יְהוָה לְאֹרֶךְ יָמִים",
+"gloss": "You set before me a table in front of my foes; you anoint my head with oil; my cup overflows. Surely goodness and steadfast love will pursue me all the days of my life, and I will return to the house of YHWH for length of days.",
+"claim": "The psalmist states that YHWH prepares a table and anoints him before his foes, and that goodness and steadfast love will follow him all his days and he will dwell in YHWH's house.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "psalm of trust (host metaphor)",
+"criterion": "second-person verbs; closing אַךְ affirmation"
+},
+"setting": "Close of Ps 23.",
+"divergence": "MT וְשַׁבְתִּי (\"I will return\"); LXX κατοικεῖν (\"to dwell\", as וְיָשַׁבְתִּי); unverified.",
+"keyTerms": [
+{
+"lemma": "שֻׁלְחָן",
+"gloss": "table"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+}
+]
+},
+{
+"id": "Ps.24.1a",
+"ref": "Ps.24.1",
+"end": "Ps.24.1",
+"heb": "לְדָוִד מִזְמוֹר",
+"gloss": "Of David, a psalm.",
+"claim": "The superscription attributes the psalm to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לְדָוִד מִזְמוֹר"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.24.1b",
+"ref": "Ps.24.1",
+"end": "Ps.24.2",
+"heb": "לַיהוָה הָאָרֶץ וּמְלוֹאָהּ תֵּבֵל וְיֹשְׁבֵי בָהּ … כִּי־הוּא עַל־יַמִּים יְסָדָהּ וְעַל־נְהָרוֹת יְכוֹנְנֶהָ",
+"gloss": "To YHWH belongs the earth and its fullness, the world and those who dwell in it. For he founded it upon seas and upon rivers establishes it.",
+"claim": "The psalmist declares that the earth and all in it belong to YHWH because he founded it upon the seas and rivers.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn (creation)",
+"criterion": "nominal ownership clause with כִּי ground"
+},
+"setting": "Opening of Ps 24.",
+"links": [
+{
+"ref": "1Cor.10.26",
+"type": "quotation",
+"note": "Paul cites \"the earth is the Lord's and its fullness\"",
+"to": [
+"1Cor.10.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְלֹא",
+"gloss": "fullness"
+},
+{
+"lemma": "תֵּבֵל",
+"gloss": "world"
+},
+{
+"lemma": "יָסַד",
+"gloss": "found"
+},
+{
+"lemma": "נָהָר",
+"gloss": "river"
+}
+]
+},
+{
+"id": "Ps.24.3a",
+"ref": "Ps.24.3",
+"end": "Ps.24.6",
+"heb": "מִי־יַעֲלֶה בְהַר־יְהוָה וּמִי־יָקוּם בִּמְקוֹם קָדְשׁוֹ … נְקִי כַפַּיִם וּבַר־לֵבָב אֲשֶׁר לֹא־נָשָׂא לַשָּׁוְא נַפְשִׁי וְלֹא נִשְׁבַּע לְמִרְמָה … יִשָּׂא בְרָכָה מֵאֵת יְהוָה וּצְדָקָה מֵאֱלֹהֵי יִשְׁעוֹ … זֶה דּוֹר דרשו מְבַקְשֵׁי פָנֶיךָ יַעֲקֹב סֶלָה",
+"gloss": "Who may ascend the mountain of YHWH, and who may stand in his holy place? The clean of hands and pure of heart, who has not lifted my soul to emptiness and has not sworn to deceit. He will receive blessing from YHWH and righteousness from the God of his salvation. This is the generation of those who seek him, who seek your face, Jacob. Selah.",
+"claim": "The psalmist asks who may ascend YHWH's mountain and answers: the one with clean hands and pure heart who has not sworn falsely; he will receive blessing and righteousness from YHWH, and such is the generation that seeks him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers / worshippers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "entrance liturgy (question and answer)",
+"criterion": "question מִי־יַעֲלֶה with descriptive answer and promise"
+},
+"setting": "Within Ps 24.",
+"links": [
+{
+"ref": "Ps.15.1",
+"type": "formula",
+"note": "entrance question מִי־יָגוּר / מִי־יַעֲלֶה ... בְּהַר",
+"to": [
+"Ps.15.1a",
+"Ps.15.1b"
+]
+}
+],
+"divergence": "MT נַפְשִׁי (\"my soul\") with a ketiv/qere tradition נַפְשׁוֹ; ketiv דרשו vs. qere דֹּרְשָׁיו; LXX and Syriac read \"the face of the God of Jacob\"; unverified.",
+"ambiguity": "\"your face, Jacob\" leaves the addressee unclear.",
+"keyTerms": [
+{
+"lemma": "נָקִי",
+"gloss": "clean"
+},
+{
+"lemma": "בַּר",
+"gloss": "pure"
+},
+{
+"lemma": "שָׁוְא",
+"gloss": "emptiness, falsehood"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.24.3a -> Ps.15.1: מִי־יַעֲלֶה"
+]
+},
+{
+"id": "Ps.24.7a",
+"ref": "Ps.24.7",
+"end": "Ps.24.10",
+"heb": "שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וְהִנָּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבוֹא מֶלֶךְ הַכָּבוֹד … מִי זֶה מֶלֶךְ הַכָּבוֹד יְהוָה עִזּוּז וְגִבּוֹר יְהוָה גִּבּוֹר מִלְחָמָה … מִי הוּא זֶה מֶלֶךְ הַכָּבוֹד יְהוָה צְבָאוֹת הוּא מֶלֶךְ הַכָּבוֹד סֶלָה",
+"gloss": "Lift up, gates, your heads, and be lifted up, everlasting doors, that the King of glory may come in. Who is this King of glory? YHWH strong and mighty, YHWH mighty in battle. … Who is he, this King of glory? YHWH of hosts, he is the King of glory. Selah.",
+"claim": "The psalmist commands the ancient gates to lift up their heads so that the King of glory may enter, and answers the question who he is: YHWH strong and mighty in battle, YHWH of hosts.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "the gates (personified)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "entrance liturgy (antiphonal)",
+"criterion": "repeated imperative to gates with question and answer"
+},
+"setting": "Close of Ps 24; procession into the holy place.",
+"links": [
+{
+"ref": "Ps.24.7",
+"type": "repetition",
+"note": "v.9 repeats v.7; v.10 repeats the question of v.8",
+"to": []
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+},
+{
+"lemma": "מֶלֶךְ הַכָּבוֹד",
+"gloss": "King of glory"
+},
+{
+"lemma": "צְבָאוֹת",
+"gloss": "hosts"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "mighty"
+}
+]
+},
+{
+"id": "Ps.25.1a",
+"ref": "Ps.25.1",
+"end": "Ps.25.1",
+"heb": "לְדָוִד",
+"gloss": "Of David.",
+"claim": "The superscription attributes the psalm to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "דָּוִד",
+"gloss": "David"
+}
+]
+},
+{
+"id": "Ps.25.1b",
+"ref": "Ps.25.1",
+"end": "Ps.25.3",
+"heb": "אֵלֶיךָ יְהוָה נַפְשִׁי אֶשָּׂא … אֱלֹהַי בְּךָ בָטַחְתִּי אַל־אֵבוֹשָׁה אַל־יַעַלְצוּ אֹיְבַי לִי … גַּם כָּל־קֹוֶיךָ לֹא יֵבֹשׁוּ יֵבֹשׁוּ הַבּוֹגְדִים רֵיקָם",
+"gloss": "To you, YHWH, I lift my soul. My God, in you I have trusted; let me not be ashamed; let not my enemies exult over me. Indeed, none who wait for you will be ashamed; ashamed will be those who are treacherous without cause.",
+"claim": "The psalmist lifts his soul to YHWH, declares his trust and asks not to be put to shame, stating that those who wait for YHWH will not be shamed but the treacherous will.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the treacherous",
+"ref": "Ps.25.3",
+"note": "will be ashamed"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "acrostic prayer (petition)",
+"criterion": "alphabetic acrostic (irregular: no separate vav or qoph line); aleph-, bet-, gimel-lines; negated jussives"
+},
+"setting": "Opening of Ps 25.",
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "בּוֹשׁ",
+"gloss": "be ashamed"
+},
+{
+"lemma": "קָוָה",
+"gloss": "wait for"
+},
+{
+"lemma": "בָּגַד",
+"gloss": "act treacherously"
+}
+]
+},
+{
+"id": "Ps.25.4a",
+"ref": "Ps.25.4",
+"end": "Ps.25.7",
+"heb": "דְּרָכֶיךָ יְהוָה הוֹדִיעֵנִי אֹרְחוֹתֶיךָ לַמְּדֵנִי … הַדְרִיכֵנִי בַאֲמִתֶּךָ וְלַמְּדֵנִי כִּי־אַתָּה אֱלֹהֵי יִשְׁעִי אוֹתְךָ קִוִּיתִי כָּל־הַיּוֹם … זְכֹר־רַחֲמֶיךָ יְהוָה וַחֲסָדֶיךָ כִּי מֵעוֹלָם הֵמָּה … חַטֹּאות נְעוּרַי וּפְשָׁעַי אַל־תִּזְכֹּר כְּחַסְדְּךָ זְכָר־לִי־אַתָּה לְמַעַן טוּבְךָ יְהוָה",
+"gloss": "Your ways, YHWH, make me know; your paths teach me. Make me walk in your truth and teach me, for you are the God of my salvation; for you I wait all the day. Remember your compassions, YHWH, and your steadfast loves, for they are from of old. The sins of my youth and my transgressions do not remember; according to your steadfast love remember me, for the sake of your goodness, YHWH.",
+"claim": "The psalmist asks YHWH to teach him his ways, to remember his ancient compassion and steadfast love, and not to remember the sins of his youth but to remember him for the sake of his goodness.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "acrostic prayer (petition)",
+"criterion": "dalet- to het-lines; imperatives and negated jussive with לְמַעַן"
+},
+"setting": "Within Ps 25.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן טוּבְךָ",
+"gloss": "for the sake of your goodness",
+"class": "causal",
+"who": "the ground the psalmist appeals to for YHWH's remembering"
+}
+],
+"keyTerms": [
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+},
+{
+"lemma": "לָמַד",
+"gloss": "teach"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Ps.25.8a",
+"ref": "Ps.25.8",
+"end": "Ps.25.10",
+"heb": "טוֹב־וְיָשָׁר יְהוָה עַל־כֵּן יוֹרֶה חַטָּאִים בַּדָּרֶךְ … יַדְרֵךְ עֲנָוִים בַּמִּשְׁפָּט וִילַמֵּד עֲנָוִים דַּרְכּוֹ … כָּל־אָרְחוֹת יְהוָה חֶסֶד וֶאֱמֶת לְנֹצְרֵי בְרִיתוֹ וְעֵדֹתָיו",
+"gloss": "Good and upright is YHWH; therefore he instructs sinners in the way. He makes the humble walk in justice and teaches the humble his way. All the paths of YHWH are steadfast love and truth for those who keep his covenant and his testimonies.",
+"claim": "The psalmist declares that because YHWH is good and upright he instructs sinners and the humble in his way, and that all his paths are steadfast love and truth for those who keep his covenant and testimonies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "acrostic prayer (confession)",
+"criterion": "tet-, yod-, kaph-lines; עַל־כֵּן consequence"
+},
+"setting": "Within Ps 25.",
+"purposes": [
+{
+"marker": "other",
+"heb": "טוֹב־וְיָשָׁר יְהוָה עַל־כֵּן",
+"gloss": "good and upright is YHWH; therefore",
+"class": "causal",
+"who": "YHWH: his goodness stated as the ground of his instructing sinners (עַל־כֵּן)"
+}
+],
+"keyTerms": [
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "יָרָה",
+"gloss": "instruct"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "עֵדָה",
+"gloss": "testimony"
+}
+]
+},
+{
+"id": "Ps.25.11a",
+"ref": "Ps.25.11",
+"end": "Ps.25.11",
+"heb": "לְמַעַן־שִׁמְךָ יְהוָה וְסָלַחְתָּ לַעֲוֺנִי כִּי רַב־הוּא",
+"gloss": "For the sake of your name, YHWH, you will forgive my iniquity, for it is great.",
+"claim": "The psalmist asks YHWH to forgive his iniquity for the sake of his name, because it is great.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "acrostic prayer (petition)",
+"criterion": "lamed-line; לְמַעַן phrase with weqatal and כִּי ground"
+},
+"setting": "Within Ps 25.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן־שִׁמְךָ",
+"gloss": "for the sake of your name",
+"class": "causal",
+"who": "the ground the psalmist appeals to for YHWH's forgiving"
+}
+],
+"keyTerms": [
+{
+"lemma": "סָלַח",
+"gloss": "forgive"
+},
+{
+"lemma": "עָוֺן",
+"gloss": "iniquity"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Ps.25.12a",
+"ref": "Ps.25.12",
+"end": "Ps.25.14",
+"heb": "מִי־זֶה הָאִישׁ יְרֵא יְהוָה יוֹרֶנּוּ בְּדֶרֶךְ יִבְחָר … נַפְשׁוֹ בְּטוֹב תָּלִין וְזַרְעוֹ יִירַשׁ אָרֶץ … סוֹד יְהוָה לִירֵאָיו וּבְרִיתוֹ לְהוֹדִיעָם",
+"gloss": "Who is this man who fears YHWH? He will instruct him in the way he should choose. His soul will lodge in good, and his seed will possess the land. The counsel of YHWH is for those who fear him, and his covenant, to make them know it.",
+"claim": "The psalmist states that YHWH instructs the man who fears him, that such a man will dwell in good and his seed inherit the land, and that YHWH's counsel and covenant are for those who fear him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the man who fears YHWH",
+"ref": "Ps.25.12",
+"note": "instructed by YHWH; his seed will possess the land"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "acrostic wisdom (question and promise)",
+"criterion": "mem-, nun-, samekh-lines; rhetorical מִי question"
+},
+"setting": "Within Ps 25.",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "סוֹד",
+"gloss": "counsel, intimacy"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Ps.25.15a",
+"ref": "Ps.25.15",
+"end": "Ps.25.18",
+"heb": "עֵינַי תָּמִיד אֶל־יְהוָה כִּי הוּא־יוֹצִיא מֵרֶשֶׁת רַגְלָי … פְּנֵה־אֵלַי וְחָנֵּנִי כִּי־יָחִיד וְעָנִי אָנִי … צָרוֹת לְבָבִי הִרְחִיבוּ מִמְּצוּקוֹתַי הוֹצִיאֵנִי … רְאֵה עָנְיִי וַעֲמָלִי וְשָׂא לְכָל־חַטֹּאותָי",
+"gloss": "My eyes are always toward YHWH, for he will bring my feet out of the net. Turn to me and be gracious to me, for I am alone and afflicted. The distresses of my heart have widened; from my straits bring me out. See my affliction and my trouble, and bear all my sins.",
+"claim": "The psalmist states that his eyes are ever on YHWH who frees him from the net, and asks him to be gracious because he is alone and afflicted, to free him from distress and to forgive all his sins.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "acrostic prayer (petition)",
+"criterion": "ayin-, pe-, tsade-, resh-lines"
+},
+"setting": "Within Ps 25.",
+"keyTerms": [
+{
+"lemma": "רֶשֶׁת",
+"gloss": "net"
+},
+{
+"lemma": "יָחִיד",
+"gloss": "alone"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "bear, forgive"
+}
+]
+},
+{
+"id": "Ps.25.19a",
+"ref": "Ps.25.19",
+"end": "Ps.25.21",
+"heb": "רְאֵה־אוֹיְבַי כִּי־רָבּוּ וְשִׂנְאַת חָמָס שְׂנֵאוּנִי … שָׁמְרָה נַפְשִׁי וְהַצִּילֵנִי אַל־אֵבוֹשׁ כִּי־חָסִיתִי בָךְ … תֹּם־וָיֹשֶׁר יִצְּרוּנִי כִּי קִוִּיתִיךָ",
+"gloss": "See my enemies, for they are many, and with violent hatred they hate me. Guard my soul and deliver me; let me not be ashamed, for I have taken refuge in you. Integrity and uprightness will preserve me, for I have waited for you.",
+"claim": "The psalmist asks YHWH to see his many violent enemies, to guard and deliver him because he has taken refuge in him, and states that integrity and uprightness will preserve him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "acrostic prayer (petition)",
+"criterion": "resh-, shin-, tav-lines"
+},
+"setting": "Within Ps 25.",
+"keyTerms": [
+{
+"lemma": "שִׂנְאָה",
+"gloss": "hatred"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+},
+{
+"lemma": "תֹּם",
+"gloss": "integrity"
+},
+{
+"lemma": "נָצַר",
+"gloss": "preserve"
+}
+]
+},
+{
+"id": "Ps.25.22a",
+"ref": "Ps.25.22",
+"end": "Ps.25.22",
+"heb": "פְּדֵה אֱלֹהִים אֶת־יִשְׂרָאֵל מִכֹּל צָרוֹתָיו",
+"gloss": "Redeem, God, Israel from all its distresses.",
+"claim": "The psalmist asks God to redeem Israel from all its distresses.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "communal petition (appended)",
+"criterion": "line standing outside the alphabetic sequence; אֱלֹהִים for יְהוָה"
+},
+"setting": "Close of Ps 25.",
+"keyTerms": [
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "צָרָה",
+"gloss": "distress"
+}
+]
+},
+{
+"id": "Ps.26.1a",
+"ref": "Ps.26.1",
+"end": "Ps.26.1",
+"heb": "לְדָוִד",
+"gloss": "Of David.",
+"claim": "The superscription attributes the psalm to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "דָּוִד",
+"gloss": "David"
+}
+]
+},
+{
+"id": "Ps.26.1b",
+"ref": "Ps.26.1",
+"end": "Ps.26.3",
+"heb": "שָׁפְטֵנִי יְהוָה כִּי־אֲנִי בְּתֻמִּי הָלַכְתִּי וּבַיהוָה בָּטַחְתִּי לֹא אֶמְעָד … בְּחָנֵנִי יְהוָה וְנַסֵּנִי צרופה כִלְיוֹתַי וְלִבִּי … כִּי־חַסְדְּךָ לְנֶגֶד עֵינָי וְהִתְהַלַּכְתִּי בַּאֲמִתֶּךָ",
+"gloss": "Judge me, YHWH, for I have walked in my integrity, and in YHWH I have trusted; I will not slip. Test me, YHWH, and try me; refine my kidneys and my heart. For your steadfast love is before my eyes, and I have walked in your truth.",
+"claim": "The psalmist asks YHWH to judge and test him, claiming that he has walked in integrity and in YHWH's truth and trusted in him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "himself",
+"ref": "Ps.26.1",
+"note": "has walked in integrity"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "individual lament (protestation of innocence)",
+"criterion": "imperatives with כִּי grounds"
+},
+"setting": "Opening of Ps 26.",
+"divergence": "Ketiv צרופה vs. qere צָרְפָה; unverified.",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "תֹּם",
+"gloss": "integrity"
+},
+{
+"lemma": "בָּחַן",
+"gloss": "test"
+},
+{
+"lemma": "צָרַף",
+"gloss": "refine"
+}
+]
+},
+{
+"id": "Ps.26.4a",
+"ref": "Ps.26.4",
+"end": "Ps.26.5",
+"heb": "לֹא־יָשַׁבְתִּי עִם־מְתֵי־שָׁוְא וְעִם נַעֲלָמִים לֹא אָבוֹא … שָׂנֵאתִי קְהַל מְרֵעִים וְעִם־רְשָׁעִים לֹא אֵשֵׁב",
+"gloss": "I have not sat with men of emptiness, and with dissemblers I do not go. I have hated the assembly of evildoers, and with the wicked I will not sit.",
+"claim": "The psalmist states that he does not sit with worthless men or dissemblers and hates the assembly of evildoers.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (protestation of innocence)",
+"criterion": "negated perfects/imperfects"
+},
+"setting": "Within Ps 26.",
+"links": [
+{
+"ref": "Ps.1.1",
+"type": "callback",
+"note": "not sitting (יָשַׁב) with the wicked",
+"to": [
+"Ps.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְתֵי־שָׁוְא",
+"gloss": "men of emptiness"
+},
+{
+"lemma": "נַעֲלָמִים",
+"gloss": "dissemblers"
+},
+{
+"lemma": "קְהַל מְרֵעִים",
+"gloss": "assembly of evildoers"
+}
+]
+},
+{
+"id": "Ps.26.6a",
+"ref": "Ps.26.6",
+"end": "Ps.26.8",
+"heb": "אֶרְחַץ בְּנִקָּיוֹן כַּפָּי וַאֲסֹבְבָה אֶת־מִזְבַּחֲךָ יְהוָה … לַשְׁמִעַ בְּקוֹל תּוֹדָה וּלְסַפֵּר כָּל־נִפְלְאוֹתֶיךָ … יְהוָה אָהַבְתִּי מְעוֹן בֵּיתֶךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶךָ",
+"gloss": "I wash my hands in innocence and go around your altar, YHWH, to make heard the voice of thanksgiving and to recount all your wonders. YHWH, I love the dwelling of your house and the place of the tabernacle of your glory.",
+"claim": "The psalmist states that he washes his hands in innocence and goes around YHWH's altar to proclaim thanks and his wonders, and that he loves the place of YHWH's house where his glory dwells.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "individual lament (ritual declaration)",
+"criterion": "cohortative with infinitives of purpose; confession of love"
+},
+"setting": "Within Ps 26.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לַשְׁמִעַ בְּקוֹל תּוֹדָה וּלְסַפֵּר כָּל־נִפְלְאוֹתֶיךָ",
+"gloss": "to make heard the voice of thanksgiving and to recount all your wonders",
+"class": "purpose",
+"who": "the psalmist: aim of his circling the altar (לְ + infinitive)"
+}
+],
+"links": [
+{
+"ref": "Deut.21.6",
+"type": "callback",
+"note": "washing hands (רחץ ידים) as declaration of innocence",
+"to": [
+"Deut.21.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נִקָּיוֹן",
+"gloss": "innocence"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "תּוֹדָה",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "dwelling"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.26.6a -> Deut.21.6: רחץ ידים"
+]
+},
+{
+"id": "Ps.26.9a",
+"ref": "Ps.26.9",
+"end": "Ps.26.10",
+"heb": "אַל־תֶּאֱסֹף עִם־חַטָּאִים נַפְשִׁי וְעִם־אַנְשֵׁי דָמִים חַיָּי … אֲשֶׁר־בִּידֵיהֶם זִמָּה וִימִינָם מָלְאָה שֹּׁחַד",
+"gloss": "Do not gather my soul with sinners, nor my life with men of blood, in whose hands is wickedness, and their right hand is full of bribe.",
+"claim": "The psalmist asks YHWH not to gather him with sinners and men of bloodshed whose hands hold schemes and bribes.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "men of blood",
+"ref": "Ps.26.10",
+"note": "their hands full of schemes and bribes"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "negated jussive with relative description"
+},
+"setting": "Within Ps 26.",
+"keyTerms": [
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "זִמָּה",
+"gloss": "wicked scheme"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+}
+]
+},
+{
+"id": "Ps.26.11a",
+"ref": "Ps.26.11",
+"end": "Ps.26.12",
+"heb": "וַאֲנִי בְּתֻמִּי אֵלֵךְ פְּדֵנִי וְחָנֵּנִי … רַגְלִי עָמְדָה בְמִישׁוֹר בְּמַקְהֵלִים אֲבָרֵךְ יְהוָה",
+"gloss": "But I in my integrity will walk; redeem me and be gracious to me. My foot stands on level ground; in the assemblies I will bless YHWH.",
+"claim": "The psalmist resolves to walk in integrity, asks YHWH to redeem him, and vows to bless YHWH in the assemblies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (vow)",
+"criterion": "emphatic וַאֲנִי; imperatives; cohortative"
+},
+"setting": "Close of Ps 26.",
+"keyTerms": [
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "מִישׁוֹר",
+"gloss": "level ground"
+},
+{
+"lemma": "מַקְהֵל",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "Ps.27.1a",
+"ref": "Ps.27.1",
+"end": "Ps.27.1",
+"heb": "לְדָוִד",
+"gloss": "Of David.",
+"claim": "The superscription attributes the psalm to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "דָּוִד",
+"gloss": "David"
+}
+]
+},
+{
+"id": "Ps.27.1b",
+"ref": "Ps.27.1",
+"end": "Ps.27.3",
+"heb": "יְהוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהוָה מָעוֹז־חַיַּי מִמִּי אֶפְחָד … בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי צָרַי וְאֹיְבַי לִי הֵמָּה כָשְׁלוּ וְנָפָלוּ … אִם־תַּחֲנֶה עָלַי מַחֲנֶה לֹא־יִירָא לִבִּי אִם־תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵחַ",
+"gloss": "YHWH is my light and my salvation; whom shall I fear? YHWH is the stronghold of my life; of whom shall I be afraid? When evildoers drew near against me to eat my flesh, my foes and my enemies, they stumbled and fell. If a camp encamps against me, my heart will not fear; if war rises against me, in this I trust.",
+"claim": "The psalmist declares that YHWH is his light, salvation and stronghold so that he fears no one, recalling that evildoers who attacked him stumbled and fell, and that even war will not make his heart afraid.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "psalm of trust (confession)",
+"criterion": "nominal confessions with rhetorical מִמִּי questions; conditional אִם clauses"
+},
+"setting": "Opening of Ps 27.",
+"keyTerms": [
+{
+"lemma": "אוֹר",
+"gloss": "light"
+},
+{
+"lemma": "מָעוֹז",
+"gloss": "stronghold"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+}
+]
+},
+{
+"id": "Ps.27.4a",
+"ref": "Ps.27.4",
+"end": "Ps.27.6",
+"heb": "אַחַת שָׁאַלְתִּי מֵאֵת־יְהוָה אוֹתָהּ אֲבַקֵּשׁ שִׁבְתִּי בְּבֵית־יְהוָה כָּל־יְמֵי חַיַּי לַחֲזוֹת בְּנֹעַם־יְהוָה וּלְבַקֵּר בְּהֵיכָלוֹ … כִּי יִצְפְּנֵנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵנִי בְּסֵתֶר אָהֳלוֹ בְּצוּר יְרוֹמְמֵנִי … וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה",
+"gloss": "One thing I have asked of YHWH; that I will seek: that I may dwell in the house of YHWH all the days of my life, to behold the pleasantness of YHWH and to inquire in his temple. For he will hide me in his booth in the day of evil; he will conceal me in the covert of his tent; on a rock he will lift me up. And now my head will be lifted above my enemies around me, and I will sacrifice in his tent sacrifices of shouting …",
+"claim": "The psalmist states that the one thing he asks of YHWH is to dwell in YHWH's house all his life to behold his pleasantness, because YHWH will shelter him in the day of trouble, and he vows to offer sacrifices with shouts of joy.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "psalm of trust (request and confidence)",
+"criterion": "fronted אַחַת with following infinitives; כִּי ground; cohortatives"
+},
+"setting": "Within Ps 27.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לַחֲזוֹת בְּנֹעַם־יְהוָה",
+"gloss": "to behold the pleasantness of YHWH",
+"class": "purpose",
+"who": "the psalmist: aim of dwelling in YHWH's house (לְ + infinitive)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "אַחַת שָׁאַלְתִּי",
+"note": "The psalmist singles out one request (אַחַת) above any other: to dwell in the house of YHWH all his days."
+},
+"keyTerms": [
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "נֹעַם",
+"gloss": "pleasantness"
+},
+{
+"lemma": "סֻכָּה",
+"gloss": "booth"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Ps.27.7a",
+"ref": "Ps.27.7",
+"end": "Ps.27.10",
+"heb": "שְׁמַע־יְהוָה קוֹלִי אֶקְרָא וְחָנֵּנִי וַעֲנֵנִי … לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי אֶת־פָּנֶיךָ יְהוָה אֲבַקֵּשׁ … אַל־תַּסְתֵּר פָּנֶיךָ מִמֶּנִּי אַל־תַּט־בְּאַף עַבְדֶּךָ עֶזְרָתִי הָיִיתָ אַל־תִּטְּשֵׁנִי וְאַל־תַּעַזְבֵנִי אֱלֹהֵי יִשְׁעִי … כִּי־אָבִי וְאִמִּי עֲזָבוּנִי וַיהוָה יַאַסְפֵנִי",
+"gloss": "Hear, YHWH, my voice when I call, and be gracious to me and answer me. To you my heart has said: Seek my face. Your face, YHWH, I will seek. Do not hide your face from me; do not turn away your servant in anger; you have been my help; do not leave me and do not forsake me, God of my salvation. For my father and my mother have forsaken me, but YHWH will gather me in.",
+"claim": "The psalmist asks YHWH to hear and answer him, states that he seeks YHWH's face as bidden, asks not to be forsaken, and declares that though his father and mother forsake him YHWH will take him in.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "imperatives and negated jussives; quoted inner speech; כִּי clause"
+},
+"setting": "Within Ps 27.",
+"ambiguity": "The speaker of \"seek my face\" (YHWH's word recalled by the heart, or the heart's own word) is not explicit.",
+"flag": {
+"reason": "Syntax of v.8 (לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי) is difficult."
+},
+"keyTerms": [
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+}
+]
+},
+{
+"id": "Ps.27.11a",
+"ref": "Ps.27.11",
+"end": "Ps.27.12",
+"heb": "הוֹרֵנִי יְהוָה דַּרְכֶּךָ וּנְחֵנִי בְּאֹרַח מִישׁוֹר לְמַעַן שׁוֹרְרָי … אַל־תִּתְּנֵנִי בְּנֶפֶשׁ צָרָי כִּי קָמוּ־בִי עֵדֵי־שֶׁקֶר וִיפֵחַ חָמָס",
+"gloss": "Teach me, YHWH, your way, and lead me in a level path because of my watchers. Do not give me over to the desire of my foes, for false witnesses have risen against me, and one who breathes out violence.",
+"claim": "The psalmist asks YHWH to teach him his way and lead him on a level path because of those who watch him, and not to hand him over to his foes, since false witnesses have risen against him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "his foes",
+"ref": "Ps.27.12",
+"note": "false witnesses breathing violence"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "individual lament (petition)",
+"criterion": "imperatives with לְמַעַן phrase; negated jussive with כִּי ground"
+},
+"setting": "Within Ps 27.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שׁוֹרְרָי",
+"gloss": "because of my watchers",
+"class": "causal",
+"who": "the psalmist's ground for asking guidance"
+}
+],
+"links": [
+{
+"ref": "Ps.5.9",
+"type": "repetition",
+"note": "לְמַעַן שׁוֹרְרָי with request for guidance (נְחֵנִי)",
+"to": [
+"Ps.5.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+},
+{
+"lemma": "מִישׁוֹר",
+"gloss": "level ground"
+},
+{
+"lemma": "עֵד שֶׁקֶר",
+"gloss": "false witness"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+}
+]
+}
+]

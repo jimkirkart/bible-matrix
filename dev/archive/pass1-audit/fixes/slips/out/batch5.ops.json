@@ -1,0 +1,218 @@
+[
+ {
+  "unit": "S109",
+  "op": "settext",
+  "book": "Isa",
+  "key": "50.6",
+  "english": "I gave my back to the smiters, and my cheeks to them that plucked off the hair; I hid not my face from shame and spitting. [wording corrected; the digital source text reads \"my checks\"]",
+  "reason": "'Checks' is a one-letter digitisation slip; the Hebrew וּלְחָיַי ('and my cheeks') and the sense require 'cheeks', which the printed JPS 1917 evidently reads."
+ },
+ {
+  "unit": "S110",
+  "op": "settext",
+  "book": "Jdt",
+  "key": "2.23",
+  "english": "And destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Ismael, which were toward the wilderness at the south of the land of the Chellians. [wording corrected; the digital source text reads \"the children of Israel\"]",
+  "reason": "The Greek reads υἱοὺς Ἰσμαήλ and the printed KJV Apocrypha renders 'the children of Ismael'; 'Israel' is a digitisation substitution of a similar name, which also contradicts the context of a campaign against Israel's neighbours."
+ },
+ {
+  "unit": "S111",
+  "op": "settext",
+  "book": "Jdt",
+  "key": "7.14",
+  "english": "So they and their wives and their children shall be consumed with famine, and before the sword come against them, they shall be overthrown in the streets where they dwell. [wording corrected; the digital source text reads \"consumed with fire\"]",
+  "reason": "The Greek τακήσονται ἐν τῷ λιμῷ ('they shall waste away in the famine') stands in a siege context of cutting off water, and the printed KJV reads 'consumed with famine'; 'fire' is a digitisation substitution."
+ },
+ {
+  "unit": "S112",
+  "op": "nochange",
+  "id": "Jdt.6.9",
+  "finding": "ENG 'that they shall be taken' renders the opposite of ὅτι οὐ λημφθήσονται.",
+  "status": "kept: printed edition's wording",
+  "reason": "The display line already reads 'that they shall not be taken', with a note that the KJV wording was restored against the digital source; the current line is the printed edition's wording and no further operation is required."
+ },
+ {
+  "unit": "S113",
+  "op": "nochange",
+  "id": "Jdt.6.2",
+  "finding": "ENG verse division offset at 6.2-6.3.",
+  "status": "outside scope, reason stated",
+  "reason": "The English wording is complete and correct; the offset arises because the KJV begins 6:3 at 'He will send his power', whereas the Greek edition places οὗτος ἀποστελεῖ in 6.2. This is a versification alignment between two editions, not an English display slip, and belongs to the matrix thread's text alignment."
+ },
+ {
+  "unit": "S114",
+  "op": "nochange",
+  "id": "Jdt.1.7",
+  "finding": "ORIG text lost to OCR at 1.7, 1.16 and 6.4.",
+  "status": "outside scope, reason stated",
+  "reason": "The defects lie in the Greek line (the opening clauses of 1.7 and 1.16 are absent and 6.4 carries the OCR residue '0οὕτων'); they are defects of the original-language source text and belong to the Greek text layer of the matrix, not to the English display."
+ },
+ {
+  "unit": "S115",
+  "op": "nochange",
+  "id": "Jdt.9.7",
+  "finding": "ENG 9.7 ends with 'the Lord is thy name', which renders the opening of Greek 9.8.",
+  "status": "outside scope, reason stated",
+  "reason": "The KJV itself closes 9:7 with 'the Lord is thy name', so the English wording is the printed edition's; the mismatch is a versification difference between the KJV and the Greek edition and belongs to the matrix thread's text alignment."
+ },
+ {
+  "unit": "S116",
+  "op": "nochange",
+  "id": "Jdt.9.19",
+  "finding": "Source numbers the last verse of ch. 9 as 9.19 with no English shown.",
+  "status": "outside scope, reason stated",
+  "reason": "The key 9.19 now carries the KJV English of 9:14 with its bracketed KJV reference, so no English is missing from the display; the remaining defect is the Greek source's numbering of the verse as 9.19, which belongs to the source-text numbering layer."
+ },
+ {
+  "unit": "S117",
+  "op": "settext",
+  "book": "Jer",
+  "key": "3.7",
+  "english": "And I said: After she hath done all these things, she will return unto Me; but she returned not. And her treacherous sister Judah saw it. [wording corrected; the digital source text reads \"she will return unto me\"]",
+  "reason": "The speaker is God (אֵלַי), and JPS 1917 capitalises pronouns referring to God throughout; the lower-case 'me' is a digitisation slip. Only the pronoun is changed."
+ },
+ {
+  "unit": "S118",
+  "op": "settext",
+  "book": "Jer",
+  "key": "5.19",
+  "english": "And it shall come to pass, when ye shall say: 'Wherefore hath the LORD our God done all these things unto us?' then shalt thou say unto them: 'Like as ye have forsaken Me, and served strange gods in your land, so shall ye serve strangers in a land that is not yours.' [wording corrected; the digital source text reads \"then shalt Thou say unto them\"]",
+  "reason": "The verb וְאָמַרְתָּ addresses the prophet, and JPS 1917 capitalises only pronouns referring to God; the capital 'Thou' is a digitisation slip."
+ },
+ {
+  "unit": "S119",
+  "op": "settext",
+  "book": "Jer",
+  "key": "1.16",
+  "english": "And I will utter My judgments against them touching all their wickedness; in that they have forsaken Me, and have offered unto other gods, and worshipped the work of their own hands. [wording corrected; the digital source text reads \"they have forsaken me\"]",
+  "reason": "The pronoun (עֲזָבוּנִי) refers to God, and the same line already prints 'My judgments'; JPS 1917 capitalises divine pronouns, so the lower-case 'me' is a digitisation slip."
+ },
+ {
+  "unit": "S120",
+  "op": "settext",
+  "book": "Jer",
+  "key": "5.17",
+  "english": "And they shall eat up thy harvest, and thy bread, they shall eat up thy sons and thy daughters, they shall eat up thy flocks and thy herds, they shall eat up thy vines and thy fig-trees; they shall batter thy fortified cities, wherein thou trustest, with the sword. [wording corrected; the digital source text reads \"wherein thou trusteth\"]",
+  "reason": "'Thou trusteth' is ungrammatical in the edition's archaic English, which pairs 'thou' with the -est ending; the printed text evidently reads 'thou trustest'."
+ },
+ {
+  "unit": "S121",
+  "op": "settext",
+  "book": "Jer",
+  "key": "15.2",
+  "english": "And it shall come to pass, when they say unto thee: Whither shall we go forth? then thou shalt tell them: Thus saith the LORD: Such as are for death, to death; and such as are for the sword, to the sword; and such as are for the famine, to the famine; and such as are for captivity, to captivity. [wording corrected; the digital source text reads \"then thou shall tell them\"]",
+  "reason": "'Thou shall' is ungrammatical in the edition's archaic English, which uses 'thou shalt' throughout; the printed text evidently reads 'thou shalt'."
+ },
+ {
+  "unit": "S122",
+  "op": "nochange",
+  "id": "Jer.25.34a",
+  "finding": "speaker typed god for 25.34-38, in which YHWH is referred to in the third person, while 30.23-24 is typed prophet",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the speaker typing of an entry, not the English display text; it belongs to the entry corrections, where the referral records that the inconsistency is removed by retyping Jer.30.23a."
+ },
+ {
+  "unit": "S123",
+  "op": "settext",
+  "book": "Jer",
+  "key": "23.31",
+  "english": "Behold, I am against the prophets, saith the LORD, that use their tongues and say: 'He saith.' [wording corrected; the digital source text reads \"that use there tongues\"]",
+  "reason": "'There' for the possessive is a homophone slip; the Hebrew לְשׁוֹנָם ('their tongue') requires 'their', and the eBible JPS source file (src/jps.tsv, JER 23:31) itself reads 'their'."
+ },
+ {
+  "unit": "S124",
+  "op": "nochange",
+  "id": "Jer.32.9a",
+  "finding": "Jer.32.12 (ENG) reads 'Hanamel mine uncle 's son' where the Hebrew has 'חֲנַמְאֵל דֹּדִי'",
+  "status": "left uncertain, reason stated",
+  "reason": "The rendering 'mine uncle's son' follows the edition's harmonisation with 32:8-9 and is plausibly the printed wording, but the stray space before \"'s\" suggests that the printed page marks the supplied words typographically (for example in brackets); only the printed JPS 1917 page can settle whether and how the words are marked."
+ },
+ {
+  "unit": "S125",
+  "op": "settext",
+  "book": "Job",
+  "key": "3.20",
+  "english": "Wherefore is light given to him that is in misery, and life unto the bitter in soul — [wording corrected; the digital source text reads \"Wherewith is light given\"]",
+  "reason": "The Hebrew לָמָּה ('why') requires 'Wherefore', which the printed JPS 1917 reads; 'Wherewith' is a digitisation misreading that yields no sense in the clause."
+ },
+ {
+  "unit": "S126",
+  "op": "settext",
+  "book": "Job",
+  "key": "21.6",
+  "english": "Even when I remember I am affrighted, and horror hath taken hold on my flesh. [wording corrected; the digital source text reads \"hath taketh hold\"]",
+  "reason": "'Hath taketh' is ungrammatical; the perfect requires the participle, and the printed edition evidently reads 'hath taken hold'."
+ },
+ {
+  "unit": "S127",
+  "op": "nochange",
+  "id": "Job.42.10a",
+  "finding": "metaCandidate 'patriarchal-era exchange' imports a dating the text does not give.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the entry's metaCandidate field, not the English display text; it belongs to the matrix thread, which may remove the phrase 'patriarchal-era exchange'."
+ },
+ {
+  "unit": "S128",
+  "op": "settext",
+  "book": "Job",
+  "key": "37.11",
+  "english": "Yea, He ladeth the thick cloud with moisture, He spreadeth abroad the cloud of His lightning; [wording corrected; the digital source text reads \"with moister\"]",
+  "reason": "'Moister' is a comparative adjective and cannot stand as the object of 'with'; the Hebrew בְּרִי ('moisture') and the printed JPS 1917 read 'moisture'."
+ },
+ {
+  "unit": "S129",
+  "op": "settext",
+  "book": "Joel",
+  "key": "2.17",
+  "english": "Let the priests, the ministers of the LORD, weep between the porch and the altar, and let them say: 'Spare Thy people, O LORD, and give not Thy heritage to reproach, that the nations should make them a byword: wherefore should they say among the peoples: Where is their God?' [wording corrected; the digital source text reads \"Spare thy people\"]",
+  "reason": "The pronoun addresses God (עַל־עַמֶּךָ), and the same clause already prints 'Thy heritage'; JPS 1917 capitalises divine pronouns, so the lower-case 'thy' is a digitisation slip."
+ },
+ {
+  "unit": "S130",
+  "op": "nochange",
+  "id": "John.19.13a",
+  "finding": "John.19.16-17 and John.19.24-25 (verse lines): ENG follows ASV verse division, so 'They took Jesus therefore' appears under 19.17 although ORIG 19.16 holds Παρέλαβον οὖν τὸν Ἰησοῦν.",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV itself begins 19:17 with 'They took Jesus therefore', so the English line reproduces the printed edition; the mismatch is a versification difference from the Greek edition and belongs to the matrix thread's text alignment."
+ },
+ {
+  "unit": "S131",
+  "op": "nochange",
+  "id": "John.19.23a",
+  "finding": "John.19.24-25 (verse lines): 'These things therefore the soldiers did' appears under 19.25 although ORIG 19.24 ends Οἱ μὲν οὖν στρατιῶται ταῦτα ἐποίησαν.",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV itself begins 19:25 with 'These things therefore the soldiers did', so the English line reproduces the printed edition; the mismatch is a versification difference from the Greek edition and belongs to the matrix thread's text alignment."
+ },
+ {
+  "unit": "S132",
+  "op": "nochange",
+  "id": "Jonah.3.5a",
+  "finding": "Jonah.3.5a: heb excerpt ends mid-clause at וְלֹא while the gloss continues.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the entry's Hebrew excerpt field, not the English display text; it belongs to the matrix thread, which may extend the excerpt to וְלֹא נֹאבֵד."
+ },
+ {
+  "unit": "S133",
+  "op": "settext",
+  "book": "Josh",
+  "key": "1.13",
+  "english": "'Remember the word which Moses the servant of the LORD commanded you, saying: The LORD your God giveth you rest, and will give you this land. [wording corrected; the digital source text reads \"commanded, you, saying\"]",
+  "reason": "The comma between 'commanded' and its object 'you' is a stray punctuation mark that the printed edition cannot have; only that comma is removed."
+ },
+ {
+  "unit": "S134",
+  "op": "nochange",
+  "id": "Judg.1.30a",
+  "finding": "EX9: Judg 1:30 ENG stray colon \"nor the: inhabitants\".",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line and the source file (src/jps.tsv, JDG 1:30) read 'nor the inhabitants of Nahalol' without the colon; the line already gives the printed wording and no operation is required."
+ },
+ {
+  "unit": "S135",
+  "op": "nochange",
+  "id": "Judg.3.24a",
+  "finding": "EX10: Judg 3:24 ENG stray comma \"and they, said\".",
+  "status": "kept: printed edition's wording",
+  "reason": "The current display line and the source file (src/jps.tsv, JDG 3:24) read 'and they said' without the comma; the line already gives the printed wording and no operation is required."
+ }
+]

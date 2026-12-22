@@ -1,0 +1,3595 @@
+[
+{
+"id": "Ps.38.22a",
+"ref": "Ps.38.22",
+"end": "Ps.38.23",
+"heb": "אַל־תַּעַזְבֵנִי יְהוָה אֱלֹהַי אַל־תִּרְחַק מִמֶּנִּי … חוּשָׁה לְעֶזְרָתִי אֲדֹנָי תְּשׁוּעָתִי",
+"gloss": "Do not forsake me, YHWH; my God, do not be far from me. Hasten to my help, Lord, my salvation.",
+"claim": "The psalmist asks YHWH not to forsake him or be far, but to hasten to help him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "individual lament (closing petition)",
+"criterion": "negated jussives and imperative"
+},
+"setting": "Close of Ps 38.",
+"links": [
+{
+"ref": "Ps.22.20",
+"type": "repetition",
+"note": "אַל־תִּרְחַק ... לְעֶזְרָתִי חוּשָׁה",
+"to": [
+"Ps.22.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "חוּשׁ",
+"gloss": "hasten"
+},
+{
+"lemma": "עֶזְרָה",
+"gloss": "help"
+},
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Ps.39.1a",
+"ref": "Ps.39.1",
+"end": "Ps.39.1",
+"heb": "לַמְנַצֵּחַ לידיתון מִזְמוֹר לְדָוִד",
+"gloss": "To the director, to Jeduthun; a psalm of David.",
+"claim": "The superscription assigns the psalm to the director, \"to Jeduthun\", and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ + personal name + מִזְמוֹר לְדָוִד"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"links": [
+{
+"ref": "1Chr.16.41",
+"type": "callback",
+"note": "Jeduthun (יְדוּתוּן) named among the appointed singers",
+"to": [
+"1Chr.16.39a"
+]
+}
+],
+"divergence": "Ketiv לידיתון vs. qere לִידוּתוּן; unverified.",
+"keyTerms": [
+{
+"lemma": "יְדוּתוּן",
+"gloss": "Jeduthun"
+}
+]
+},
+{
+"id": "Ps.39.2a",
+"ref": "Ps.39.2",
+"end": "Ps.39.4",
+"heb": "אָמַרְתִּי אֶשְׁמְרָה דְרָכַי מֵחֲטוֹא בִלְשׁוֹנִי אֶשְׁמְרָה לְפִי מַחְסוֹם בְּעֹד רָשָׁע לְנֶגְדִּי … נֶאֱלַמְתִּי דוּמִיָּה הֶחֱשֵׁיתִי מִטּוֹב וּכְאֵבִי נֶעְכָּר … חַם־לִבִּי בְּקִרְבִּי בַּהֲגִיגִי תִבְעַר־אֵשׁ דִּבַּרְתִּי בִּלְשׁוֹנִי",
+"gloss": "I said: I will guard my ways from sinning with my tongue; I will keep a muzzle on my mouth while the wicked is before me. I was mute with silence; I kept still, away from good, and my pain was stirred. My heart grew hot within me; in my murmuring a fire burned; I spoke with my tongue.",
+"claim": "The psalmist recounts that he resolved to guard his tongue from sin in the presence of the wicked and kept silent, but his pain grew and his heart burned until he spoke.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament (recollection)",
+"criterion": "quoted resolution אָמַרְתִּי with first-person perfects"
+},
+"setting": "Opening of Ps 39.",
+"keyTerms": [
+{
+"lemma": "מַחְסוֹם",
+"gloss": "muzzle"
+},
+{
+"lemma": "דּוּמִיָּה",
+"gloss": "silence"
+},
+{
+"lemma": "הָגִיג",
+"gloss": "murmuring"
+},
+{
+"lemma": "כְּאֵב",
+"gloss": "pain"
+}
+]
+},
+{
+"id": "Ps.39.5a",
+"ref": "Ps.39.5",
+"end": "Ps.39.7",
+"heb": "הוֹדִיעֵנִי יְהוָה קִצִּי וּמִדַּת יָמַי מַה־הִיא אֵדְעָה מֶה־חָדֵל אָנִי … הִנֵּה טְפָחוֹת נָתַתָּה יָמַי וְחֶלְדִּי כְאַיִן נֶגְדֶּךָ אַךְ כָּל־הֶבֶל כָּל־אָדָם נִצָּב סֶלָה … אַךְ־בְּצֶלֶם יִתְהַלֶּךְ־אִישׁ אַךְ־הֶבֶל יֶהֱמָיוּן יִצְבֹּר וְלֹא־יֵדַע מִי־אֹסְפָם",
+"gloss": "Make me know, YHWH, my end and the measure of my days, what it is; let me know how fleeting I am. Behold, handbreadths you have made my days, and my lifetime is as nothing before you; surely every man standing is only a breath. Selah. Surely as a shadow a man walks about; surely for a breath they are in turmoil; he heaps up and does not know who will gather them.",
+"claim": "The psalmist asks YHWH to make him know his end and the measure of his days, declaring that YHWH has made his days handbreadths and every man is a mere breath, walking as a shadow and heaping up wealth without knowing who will gather it.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "individual lament (reflection on mortality)",
+"criterion": "imperative with הִנֵּה and repeated אַךְ assertions"
+},
+"setting": "Within Ps 39.",
+"keyTerms": [
+{
+"lemma": "קֵץ",
+"gloss": "end"
+},
+{
+"lemma": "טֶפַח",
+"gloss": "handbreadth"
+},
+{
+"lemma": "הֶבֶל",
+"gloss": "breath, vapour"
+},
+{
+"lemma": "צֶלֶם",
+"gloss": "shadow, image"
+}
+]
+},
+{
+"id": "Ps.39.8a",
+"ref": "Ps.39.8",
+"end": "Ps.39.10",
+"heb": "וְעַתָּה מַה־קִּוִּיתִי אֲדֹנָי תּוֹחַלְתִּי לְךָ הִיא … מִכָּל־פְּשָׁעַי הַצִּילֵנִי חֶרְפַּת נָבָל אַל־תְּשִׂימֵנִי … נֶאֱלַמְתִּי לֹא אֶפְתַּח־פִּי כִּי אַתָּה עָשִׂיתָ",
+"gloss": "And now what have I waited for, Lord? My hope, it is in you. From all my transgressions deliver me; do not make me the reproach of the fool. I am mute; I do not open my mouth, for you have done it.",
+"claim": "The psalmist declares that his hope is in the Lord, asks to be delivered from all his transgressions and not made the scorn of fools, and states that he is silent because the Lord has done it.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (confession and petition)",
+"criterion": "question with confession; imperative; כִּי ground"
+},
+"setting": "Within Ps 39.",
+"keyTerms": [
+{
+"lemma": "תּוֹחֶלֶת",
+"gloss": "hope"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "נָבָל",
+"gloss": "fool"
+},
+{
+"lemma": "אָלַם",
+"gloss": "be mute"
+}
+]
+},
+{
+"id": "Ps.39.11a",
+"ref": "Ps.39.11",
+"end": "Ps.39.12",
+"heb": "הָסֵר מֵעָלַי נִגְעֶךָ מִתִּגְרַת יָדְךָ אֲנִי כָלִיתִי … בְּתוֹכָחוֹת עַל־עָוֺן יִסַּרְתָּ אִישׁ וַתֶּמֶס כָּעָשׁ חֲמוּדוֹ אַךְ הֶבֶל כָּל־אָדָם סֶלָה",
+"gloss": "Remove your stroke from me; from the hostility of your hand I am consumed. With rebukes for iniquity you discipline a man, and you melt like a moth what is precious to him; surely every man is a breath. Selah.",
+"claim": "The psalmist asks YHWH to remove his blow, stating that he is consumed by YHWH's hand, that YHWH disciplines man for iniquity and consumes what he treasures like a moth, and that every man is a breath.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "individual lament (petition and reflection)",
+"criterion": "imperative; generalising statement with refrain אַךְ הֶבֶל"
+},
+"setting": "Within Ps 39.",
+"links": [
+{
+"ref": "Ps.39.6",
+"type": "repetition",
+"note": "אַךְ ... הֶבֶל כָּל־אָדָם",
+"to": [
+"Ps.39.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶגַע",
+"gloss": "stroke"
+},
+{
+"lemma": "תִּגְרָה",
+"gloss": "hostility, blow"
+},
+{
+"lemma": "יָסַר",
+"gloss": "discipline"
+},
+{
+"lemma": "עָשׁ",
+"gloss": "moth"
+}
+]
+},
+{
+"id": "Ps.39.13a",
+"ref": "Ps.39.13",
+"end": "Ps.39.14",
+"heb": "שִׁמְעָה־תְפִלָּתִי יְהוָה וְשַׁוְעָתִי הַאֲזִינָה אֶל־דִּמְעָתִי אַל־תֶּחֱרַשׁ כִּי גֵר אָנֹכִי עִמָּךְ תּוֹשָׁב כְּכָל־אֲבוֹתָי … הָשַׁע מִמֶּנִּי וְאַבְלִיגָה בְּטֶרֶם אֵלֵךְ וְאֵינֶנִּי",
+"gloss": "Hear my prayer, YHWH, and give ear to my cry; do not be silent at my tears, for I am a sojourner with you, a settler like all my fathers. Look away from me, that I may brighten up before I go and am no more.",
+"claim": "The psalmist asks YHWH to hear his prayer and not be silent at his tears, because he is a sojourner and settler with YHWH like all his fathers, and asks YHWH to look away so that he may recover before he dies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "individual lament (closing petition)",
+"criterion": "imperatives with כִּי ground and בְּטֶרֶם clause"
+},
+"setting": "Close of Ps 39.",
+"links": [
+{
+"ref": "1Chr.29.15",
+"type": "repetition",
+"note": "כִּי־גֵרִים אֲנַחְנוּ לְפָנֶיךָ וְתוֹשָׁבִים כְּכָל־אֲבֹתֵינוּ",
+"to": [
+"1Chr.29.13a"
+]
+},
+{
+"ref": "Lev.25.23",
+"type": "callback",
+"note": "גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי",
+"to": [
+"Lev.25.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "תּוֹשָׁב",
+"gloss": "settler"
+},
+{
+"lemma": "דִּמְעָה",
+"gloss": "tears"
+},
+{
+"lemma": "בָּלַג",
+"gloss": "brighten up"
+}
+]
+},
+{
+"id": "Ps.40.1a",
+"ref": "Ps.40.1",
+"end": "Ps.40.1",
+"heb": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר",
+"gloss": "To the director; of David, a psalm.",
+"claim": "The superscription assigns the psalm to the director and attributes it to David.",
+"speaker": {
+"type": "narrator",
+"name": "superscription",
+"mediator": null
+},
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר"
+},
+"setting": "Heading of the psalm, preceding its body.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.40.2a",
+"ref": "Ps.40.2",
+"end": "Ps.40.4",
+"heb": "קַוֺּה קִוִּיתִי יְהוָה וַיֵּט אֵלַי וַיִּשְׁמַע שַׁוְעָתִי … וַיַּעֲלֵנִי מִבּוֹר שָׁאוֹן מִטִּיט הַיָּוֵן וַיָּקֶם עַל־סֶלַע רַגְלַי כּוֹנֵן אֲשֻׁרָי … וַיִּתֵּן בְּפִי שִׁיר חָדָשׁ תְּהִלָּה לֵאלֹהֵינוּ יִרְאוּ רַבִּים וְיִירָאוּ וְיִבְטְחוּ בַּיהוָה",
+"gloss": "I waited and waited for YHWH, and he inclined to me and heard my cry. And he brought me up from the pit of tumult, from the miry clay, and set my feet upon a rock, establishing my steps. And he put in my mouth a new song, praise to our God; many will see and fear and trust in YHWH.",
+"claim": "The psalmist states that after he waited for YHWH, YHWH heard him, drew him up from the pit and the mire, set his feet on a rock and put a new song in his mouth, so that many will see and trust in YHWH.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "individual thanksgiving (report of deliverance)",
+"criterion": "infinitive absolute with perfect; wayyiqtol chain"
+},
+"setting": "Opening of Ps 40.",
+"keyTerms": [
+{
+"lemma": "קָוָה",
+"gloss": "wait"
+},
+{
+"lemma": "בּוֹר",
+"gloss": "pit"
+},
+{
+"lemma": "טִיט",
+"gloss": "mire"
+},
+{
+"lemma": "שִׁיר חָדָשׁ",
+"gloss": "new song"
+}
+]
+},
+{
+"id": "Ps.40.5a",
+"ref": "Ps.40.5",
+"end": "Ps.40.5",
+"heb": "אַשְׁרֵי הַגֶּבֶר אֲשֶׁר־שָׂם יְהֹוָה מִבְטַחוֹ וְלֹא־פָנָה אֶל־רְהָבִים וְשָׂטֵי כָזָב",
+"gloss": "Blessed is the man who makes YHWH his trust and does not turn to the proud and to those who go astray after falsehood.",
+"claim": "The psalmist declares blessed the man who makes YHWH his trust and does not turn to the arrogant or to those who stray into lies.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the man who trusts in YHWH",
+"ref": "Ps.40.5",
+"note": "declared אַשְׁרֵי (blessed)"
+},
+{
+"evaluator": "psalmist",
+"of": "the proud and those who go astray after falsehood",
+"ref": "Ps.40.5",
+"note": "not to be turned to"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom beatitude",
+"criterion": "אַשְׁרֵי with relative clause"
+},
+"setting": "Within Ps 40.",
+"keyTerms": [
+{
+"lemma": "מִבְטָח",
+"gloss": "trust"
+},
+{
+"lemma": "רַהַב",
+"gloss": "proud"
+},
+{
+"lemma": "כָּזָב",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Ps.40.6a",
+"ref": "Ps.40.6",
+"end": "Ps.40.6",
+"heb": "רַבּוֹת עָשִׂיתָ אַתָּה יְהוָה אֱלֹהַי נִפְלְאֹתֶיךָ וּמַחְשְׁבֹתֶיךָ אֵלֵינוּ אֵין עֲרֹךְ אֵלֶיךָ אַגִּידָה וַאֲדַבֵּרָה עָצְמוּ מִסַּפֵּר",
+"gloss": "Many things you have done, you, YHWH my God, your wonders and your thoughts toward us; there is none to compare with you; were I to declare and speak, they are more than can be numbered.",
+"claim": "The psalmist declares that YHWH has done many wonders and has many plans toward his people, that none compares with him, and that they are too many to recount.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "second-person address with comparative מִן and אֵין עֲרֹךְ"
+},
+"setting": "Within Ps 40.",
+"priority": {
+"kind": "ranking",
+"heb": "אֵין עֲרֹךְ אֵלֶיךָ … עָצְמוּ מִסַּפֵּר",
+"note": "YHWH is set beyond comparison (אֵין עֲרֹךְ אֵלֶיךָ), and his wonders and plans are stated to exceed what can be numbered (comparative מִן: עָצְמוּ מִסַּפֵּר)."
+},
+"ambiguity": "אֵין עֲרֹךְ אֵלֶיךָ may mean \"none can compare with you\" or \"none can set them out before you\".",
+"keyTerms": [
+{
+"lemma": "פֶּלֶא",
+"gloss": "wonder"
+},
+{
+"lemma": "מַחֲשָׁבָה",
+"gloss": "thought, plan"
+},
+{
+"lemma": "עָרַךְ",
+"gloss": "compare"
+},
+{
+"lemma": "סָפַר",
+"gloss": "count, recount"
+}
+]
+},
+{
+"id": "Ps.40.7a",
+"ref": "Ps.40.7",
+"end": "Ps.40.9",
+"heb": "זֶבַח וּמִנְחָה לֹא־חָפַצְתָּ אָזְנַיִם כָּרִיתָ לִּי עוֹלָה וַחֲטָאָה לֹא שָׁאָלְתָּ … אָז אָמַרְתִּי הִנֵּה־בָאתִי בִּמְגִלַּת־סֵפֶר כָּתוּב עָלָי … לַעֲשׂוֹת־רְצוֹנְךָ אֱלֹהַי חָפָצְתִּי וְתוֹרָתְךָ בְּתוֹךְ מֵעָי",
+"gloss": "Sacrifice and offering you have not desired; ears you have dug for me; burnt offering and sin offering you have not asked. Then I said: Behold, I have come; in the scroll of the book it is written of me. To do your will, my God, I have desired, and your torah is within my innards.",
+"claim": "The psalmist states that YHWH did not desire sacrifice, offering, burnt offering or sin offering but opened his ears, and that he then said he had come, as written of him in the scroll of the book, delighting to do YHWH's will with YHWH's torah within him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "individual thanksgiving (declaration of obedience)",
+"criterion": "negated perfects about sacrifice; quoted declaration with reference to written scroll"
+},
+"setting": "Within Ps 40.",
+"links": [
+{
+"ref": "Heb.10.5",
+"type": "quotation",
+"note": "Hebrews quotes Ps 40.7-9 (LXX: σῶμα δὲ κατηρτίσω μοι ... ἐν κεφαλίδι βιβλίου γέγραπται περὶ ἐμοῦ)",
+"to": [
+"Heb.10.5a"
+]
+},
+{
+"ref": "1Sam.15.22",
+"type": "callback",
+"note": "preference of obedience/hearing over זֶבַח: שְׁמֹעַ מִזֶּבַח טוֹב",
+"to": [
+"1Sam.15.22a"
+]
+}
+],
+"divergence": "LXX σῶμα δὲ κατηρτίσω μοι (\"a body you prepared for me\") for אָזְנַיִם כָּרִיתָ לִּי (\"ears you dug for me\"); unverified.",
+"ambiguity": "What the \"scroll of the book\" is, and whether כָּתוּב עָלַי means \"written about me\" or \"prescribed for me\", is not stated.",
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "מְגִלָּה",
+"gloss": "scroll"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book, writing"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+}
+]
+},
+{
+"id": "Ps.40.10a",
+"ref": "Ps.40.10",
+"end": "Ps.40.11",
+"heb": "בִּשַּׂרְתִּי צֶדֶק בְּקָהָל רָב הִנֵּה שְׂפָתַי לֹא אֶכְלָא יְהוָה אַתָּה יָדָעְתָּ … צִדְקָתְךָ לֹא־כִסִּיתִי בְּתוֹךְ לִבִּי אֱמוּנָתְךָ וּתְשׁוּעָתְךָ אָמָרְתִּי לֹא־כִחַדְתִּי חַסְדְּךָ וַאֲמִתְּךָ לְקָהָל רָב",
+"gloss": "I have proclaimed righteousness in the great assembly; behold, my lips I do not restrain; YHWH, you know. Your righteousness I have not hidden within my heart; your faithfulness and your salvation I have spoken; I have not concealed your steadfast love and your truth from the great assembly.",
+"claim": "The psalmist states that he has proclaimed YHWH's righteousness, faithfulness, salvation, steadfast love and truth in the great assembly and has not concealed them.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "individual thanksgiving (testimony of proclamation)",
+"criterion": "first-person perfects with negations"
+},
+"setting": "Within Ps 40.",
+"keyTerms": [
+{
+"lemma": "בִּשֵּׂר",
+"gloss": "proclaim good news"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "כִּחֵד",
+"gloss": "conceal"
+},
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+}
+]
+},
+{
+"id": "Ps.40.12a",
+"ref": "Ps.40.12",
+"end": "Ps.40.13",
+"heb": "אַתָּה יְהוָה לֹא־תִכְלָא רַחֲמֶיךָ מִמֶּנִּי חַסְדְּךָ וַאֲמִתְּךָ תָּמִיד יִצְּרוּנִי … כִּי אָפְפוּ־עָלַי רָעוֹת עַד־אֵין מִסְפָּר הִשִּׂיגוּנִי עֲוֺנֹתַי וְלֹא־יָכֹלְתִּי לִרְאוֹת עָצְמוּ מִשַּׂעֲרוֹת רֹאשִׁי וְלִבִּי עֲזָבָנִי",
+"gloss": "You, YHWH, do not withhold your compassion from me; your steadfast love and your truth continually guard me. For evils without number have surrounded me; my iniquities have overtaken me and I cannot see; they are more than the hairs of my head, and my heart has forsaken me.",
+"claim": "The psalmist asks YHWH not to withhold his compassion, for innumerable evils surround him and his iniquities, more than the hairs of his head, have overtaken him.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "individual lament (petition and complaint)",
+"criterion": "second-person address with כִּי ground; comparative מִן"
+},
+"setting": "Within Ps 40.",
+"priority": {
+"kind": "ranking",
+"heb": "עָצְמוּ מִשַּׂעֲרוֹת רֹאשִׁי",
+"note": "The psalmist's iniquities (or evils) are stated to be more numerous than the hairs of his head (comparative מִן: עָצְמוּ מִשַּׂעֲרוֹת רֹאשִׁי)."
+},
+"keyTerms": [
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+},
+{
+"lemma": "אָפַף",
+"gloss": "surround"
+},
+{
+"lemma": "עָוֺן",
+"gloss": "iniquity"
+},
+{
+"lemma": "שַׂעֲרָה",
+"gloss": "hair"
+}
+]
+},
+{
+"id": "Ps.40.14a",
+"ref": "Ps.40.14",
+"end": "Ps.40.16",
+"heb": "רְצֵה יְהוָה לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה … יֵבֹשׁוּ וְיַחְפְּרוּ יַחַד מְבַקְשֵׁי נַפְשִׁי לִסְפּוֹתָהּ יִסֹּגוּ אָחוֹר וְיִכָּלְמוּ חֲפֵצֵי רָעָתִי … יָשֹׁמּוּ עַל־עֵקֶב בָּשְׁתָּם הָאֹמְרִים לִי הֶאָח הֶאָח",
+"gloss": "Be pleased, YHWH, to deliver me; YHWH, hasten to my help. Let them be ashamed and confounded together who seek my soul to sweep it away; let them turn back and be disgraced who delight in my harm. Let them be appalled because of their shame, those who say to me: Aha, aha!",
+"claim": "The psalmist asks YHWH to hasten to deliver him and that those who seek his life and delight in his harm be shamed and appalled.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "individual lament (petition and imprecation)",
+"criterion": "imperatives and jussives"
+},
+"setting": "Within Ps 40.",
+"links": [
+{
+"ref": "Ps.70.2",
+"type": "repetition",
+"note": "Ps 70.2-4 near-verbatim (Ps 40.14-16)",
+"to": [
+"Ps.70.2a"
+]
+},
+{
+"ref": "Ps.35.4",
+"type": "repetition",
+"note": "יֵבֹשׁוּ ... מְבַקְשֵׁי נַפְשִׁי יִסֹּגוּ אָחוֹר",
+"to": [
+"Ps.35.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָצָה",
+"gloss": "be pleased"
+},
+{
+"lemma": "חוּשׁ",
+"gloss": "hasten"
+},
+{
+"lemma": "בּוֹשׁ",
+"gloss": "be ashamed"
+},
+{
+"lemma": "שָׁמֵם",
+"gloss": "be appalled"
+}
+]
+},
+{
+"id": "Ps.40.17a",
+"ref": "Ps.40.17",
+"end": "Ps.40.18",
+"heb": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ יֹאמְרוּ תָמִיד יִגְדַּל יְהוָה אֹהֲבֵי תְּשׁוּעָתֶךָ … וַאֲנִי עָנִי וְאֶבְיוֹן אֲדֹנָי יַחֲשָׁב לִי עֶזְרָתִי וּמְפַלְטִי אַתָּה אֱלֹהַי אַל־תְּאַחַר",
+"gloss": "Let all who seek you rejoice and be glad in you; let those who love your salvation say continually: YHWH be magnified. But I am afflicted and needy; the Lord thinks of me. You are my help and my deliverer; my God, do not delay.",
+"claim": "The psalmist wishes that all who seek YHWH rejoice and continually say \"YHWH be magnified\", and declares that though he is afflicted and needy the Lord thinks of him, asking his God not to delay.",
+"speaker": {
+"type": "human",
+"name": "David (per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament (closing wish and petition)",
+"criterion": "jussives; emphatic וַאֲנִי; negated jussive"
+},
+"setting": "Close of Ps 40.",
+"links": [
+{
+"ref": "Ps.70.5",
+"type": "repetition",
+"note": "Ps 70.5-6 near-verbatim (Ps 40.17-18)",
+"to": [
+"Ps.70.5a"
+]
+},
+{
+"ref": "Ps.35.27",
+"type": "repetition",
+"note": "וְיֹאמְרוּ תָמִיד יִגְדַּל יְהוָה",
+"to": [
+"Ps.35.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂשׂ",
+"gloss": "rejoice"
+},
+{
+"lemma": "עָנִי",
+"gloss": "afflicted"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "חָשַׁב",
+"gloss": "think, regard"
+}
+]
+},
+{
+"id": "Ps.41.1a",
+"ref": "Ps.41.1",
+"end": "Ps.41.1",
+"heb": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+"gloss": "For the director; a psalm; of/for David.",
+"claim": "The superscription assigns the psalm to the director and to David and calls it a mizmor.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 41; no occasion stated.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm, song with accompaniment"
+},
+{
+"lemma": "נָצַח",
+"gloss": "direct (piel participle)"
+}
+]
+},
+{
+"id": "Ps.41.2a",
+"ref": "Ps.41.2",
+"end": "Ps.41.4",
+"heb": "אַשְׁרֵי מַשְׂכִּיל אֶל־דָּל בְּיוֹם רָעָה יְמַלְּטֵהוּ יְהוָה … יְהוָה יִסְעָדֶנּוּ עַל־עֶרֶשׂ דְּוָי כָּל־מִשְׁכָּבוֹ הָפַכְתָּ בְחָלְיוֹ",
+"gloss": "Blessed is one who considers the poor; in the day of evil YHWH will deliver him … YHWH will sustain him on the couch of sickness; all his bed you have turned in his illness.",
+"claim": "The psalmist declares that the one who attends to the poor is blessed: YHWH will deliver, keep, preserve him and sustain him on his sickbed.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "hearers; then YHWH (second person in 41.4)",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "beatitude",
+"criterion": "opening אַשְׁרֵי with participle, followed by yiqtol promises in parallelism"
+},
+"setting": "Psalm 41; sickness and enemies.",
+"divergence": "Ketiv יאשר (yiqtol 'he will be called blessed') / qere וְאֻשַּׁר in 41.3; also the jussive-looking וְאַל־תִּתְּנֵהוּ shifts to address YHWH (reported; unverified).",
+"ambiguity": "41.4 shifts from third to second person ('you have turned'); whether 41.3 'do not give him' is a wish addressed to YHWH is left open.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "אַשְׁרֵי",
+"gloss": "blessed"
+},
+{
+"lemma": "שָׂכַל",
+"gloss": "consider, act wisely"
+},
+{
+"lemma": "דַּל",
+"gloss": "poor"
+},
+{
+"lemma": "חֳלִי",
+"gloss": "sickness"
+}
+]
+},
+{
+"id": "Ps.41.5a",
+"ref": "Ps.41.5",
+"end": "Ps.41.5",
+"heb": "אֲנִי־אָמַרְתִּי יְהוָה חָנֵּנִי רְפָאָה נַפְשִׁי כִּי־חָטָאתִי לָךְ",
+"gloss": "I said: YHWH, be gracious to me, heal my soul, for I have sinned against you.",
+"claim": "The psalmist recounts that he asked YHWH for grace and healing, confessing that he had sinned against Him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.41.5",
+"note": "self-confession: 'I have sinned against you' (חָטָאתִי לָךְ)"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "reported prayer",
+"criterion": "perfect אָמַרְתִּי introducing quoted imperatives"
+},
+"setting": "Sickbed prayer.",
+"keyTerms": [
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Ps.41.6a",
+"ref": "Ps.41.6",
+"end": "Ps.41.10",
+"heb": "אוֹיְבַי יֹאמְרוּ רַע לִי מָתַי יָמוּת וְאָבַד שְׁמוֹ … גַּם־אִישׁ שְׁלוֹמִי אֲשֶׁר־בָּטַחְתִּי בוֹ אוֹכֵל לַחְמִי הִגְדִּיל עָלַי עָקֵב",
+"gloss": "My enemies speak evil of me: When will he die and his name perish? … Even my man of peace, in whom I trusted, who ate my bread, has made great the heel against me.",
+"claim": "The psalmist states that enemies wish his death, a visitor speaks emptiness and spreads evil, all who hate him whisper that he will not rise again, and even his trusted friend who ate his bread has turned against him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "YHWH (complaint)",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "enemies",
+"ref": "Ps.41.6",
+"note": "say evil, plot harm (רַע, רָעָה)"
+},
+{
+"evaluator": "psalmist",
+"of": "trusted friend",
+"ref": "Ps.41.10",
+"note": "friend who ate his bread 'made great the heel against me'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "complaint",
+"criterion": "lament section describing foes' speech with quoted words and parallelism"
+},
+"setting": "Psalm 41; the speaker is ill.",
+"keyTerms": [
+{
+"lemma": "אִישׁ שָׁלוֹם",
+"gloss": "man of peace, friend"
+},
+{
+"lemma": "עָקֵב",
+"gloss": "heel"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+}
+]
+},
+{
+"id": "Ps.41.11a",
+"ref": "Ps.41.11",
+"end": "Ps.41.13",
+"heb": "וְאַתָּה יְהוָה חָנֵּנִי וַהֲקִימֵנִי וַאֲשַׁלְּמָה לָהֶם … בְּזֹאת יָדַעְתִּי כִּי־חָפַצְתָּ בִּי כִּי לֹא־יָרִיעַ אֹיְבִי עָלָי",
+"gloss": "And you, YHWH, be gracious to me and raise me up, and I will repay them … By this I know that you delight in me: that my enemy does not shout over me.",
+"claim": "The psalmist asks YHWH to raise him up so he may repay his foes, and states that YHWH's delight in him is known because his enemy does not triumph, and that YHWH upholds him in his integrity and sets him before His face forever.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.41.13",
+"note": "claims 'in my integrity' (בְּתֻמִּי) YHWH upholds him"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "plea and confidence",
+"criterion": "imperatives followed by perfects of assurance"
+},
+"setting": "Close of Psalm 41.",
+"keyTerms": [
+{
+"lemma": "קוּם",
+"gloss": "rise"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+},
+{
+"lemma": "תֹּם",
+"gloss": "integrity"
+}
+]
+},
+{
+"id": "Ps.41.14a",
+"ref": "Ps.41.14",
+"end": "Ps.41.14",
+"heb": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מֵהָעוֹלָם וְעַד הָעוֹלָם אָמֵן וְאָמֵן",
+"gloss": "Blessed be YHWH, God of Israel, from everlasting and to everlasting. Amen and amen.",
+"claim": "A doxology blesses YHWH, God of Israel, from everlasting to everlasting, with double amen.",
+"speaker": {
+"type": "collective",
+"name": "doxology (liturgical voice)",
+"mediator": null
+},
+"addressee": "worshippers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "doxology",
+"criterion": "בָּרוּךְ formula with double אָמֵן"
+},
+"setting": "End of Psalm 41 and of the first collection (no book heading in the text itself).",
+"links": [
+{
+"ref": "Ps.72.19",
+"type": "formula",
+"note": "doxology closing with אָמֵן וְאָמֵן; cf. בָּרוּךְ יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל in 72.18",
+"to": [
+"Ps.72.18a"
+]
+},
+{
+"ref": "Ps.106.48",
+"type": "repetition",
+"note": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מִן־הָעוֹלָם וְעַד הָעוֹלָם",
+"to": [
+"Ps.106.48a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "אָמֵן",
+"gloss": "amen"
+},
+{
+"lemma": "עוֹלָם",
+"gloss": "everlasting"
+}
+]
+},
+{
+"id": "Ps.42.1a",
+"ref": "Ps.42.1",
+"end": "Ps.42.1",
+"heb": "לַמְנַצֵּחַ מַשְׂכִּיל לִבְנֵי־קֹרַח",
+"gloss": "For the director; a maskil; for the sons of Korah.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah and calls it a maskil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 42.",
+"divergence": "Psalms 42 and 43 are joined as one psalm in a number of Hebrew manuscripts (reported; unverified); 43 has no superscription and shares the refrain.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "מַשְׂכִּיל",
+"gloss": "maskil (instructive/skilful song)"
+},
+{
+"lemma": "קֹרַח",
+"gloss": "Korah"
+}
+]
+},
+{
+"id": "Ps.42.2a",
+"ref": "Ps.42.2",
+"end": "Ps.42.4",
+"heb": "כְּאַיָּל תַּעֲרֹג עַל־אֲפִיקֵי־מָיִם כֵּן נַפְשִׁי תַעֲרֹג אֵלֶיךָ אֱלֹהִים … צָמְאָה נַפְשִׁי לֵאלֹהִים לְאֵל חָי מָתַי אָבוֹא וְאֵרָאֶה פְּנֵי אֱלֹהִים",
+"gloss": "As a deer longs for channels of water, so my soul longs for you, God. My soul thirsts for God, for the living God; when shall I come and appear before the face of God?",
+"claim": "The psalmist declares his longing and thirst for the living God and his desire to appear before Him, while tears are his bread and others ask daily 'Where is your God?'.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "simile with כְּ…כֵּן and first-person complaint in parallelism"
+},
+"setting": "Psalm 42; the speaker is away from the house of God.",
+"ambiguity": "וְאֵרָאֶה 'and appear' (niphal) is pointed as niphal; some take it as qal 'see the face of God'.",
+"keyTerms": [
+{
+"lemma": "עָרַג",
+"gloss": "long, pant"
+},
+{
+"lemma": "צָמֵא",
+"gloss": "thirst"
+},
+{
+"lemma": "אֵל חָי",
+"gloss": "living God"
+}
+]
+},
+{
+"id": "Ps.42.5a",
+"ref": "Ps.42.5",
+"end": "Ps.42.5",
+"heb": "אֵלֶּה אֶזְכְּרָה וְאֶשְׁפְּכָה עָלַי נַפְשִׁי כִּי אֶעֱבֹר בַּסָּךְ אֶדַּדֵּם עַד־בֵּית אֱלֹהִים בְּקוֹל־רִנָּה וְתוֹדָה הָמוֹן חוֹגֵג",
+"gloss": "These I remember and pour out my soul upon me: how I passed with the throng, I led them to the house of God with the voice of joy and thanksgiving, a festive multitude.",
+"claim": "The psalmist remembers leading a festive throng to the house of God with shouts of joy and thanksgiving.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "self/God",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament (remembrance)",
+"criterion": "cohortative אֶזְכְּרָה introducing recalled past"
+},
+"setting": "Recollection of pilgrimage to the house of God.",
+"flag": {
+"reason": "Rare words סָךְ (throng?) and אֶדַּדֵּם (hithpael of דדה?) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "בֵּית אֱלֹהִים",
+"gloss": "house of God"
+},
+{
+"lemma": "חָגַג",
+"gloss": "keep festival"
+}
+]
+},
+{
+"id": "Ps.42.6a",
+"ref": "Ps.42.6",
+"end": "Ps.42.6",
+"heb": "מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי וַתֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ יְשׁוּעוֹת פָּנָיו",
+"gloss": "Why are you bowed down, my soul, and moan upon me? Wait for God, for I shall yet thank him, the salvations of his face.",
+"claim": "The psalmist addresses his own soul, urging it to wait for God because he will yet thank Him for His saving presence.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "his own soul",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "refrain (self-address)",
+"criterion": "repeated refrain, cf. 42.12; 43.5"
+},
+"setting": "First refrain of Psalms 42-43.",
+"links": [
+{
+"ref": "Ps.42.12",
+"type": "repetition",
+"note": "refrain מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי … הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ",
+"to": [
+"Ps.42.12a"
+]
+},
+{
+"ref": "Ps.43.5",
+"type": "repetition",
+"note": "same refrain",
+"to": [
+"Ps.43.5a"
+]
+}
+],
+"divergence": "42.6 MT יְשׁוּעוֹת פָּנָיו; 42.12/43.5 read יְשׁוּעֹת פָּנַי וֵאלֹהָי; LXX and some Hebrew manuscripts reportedly read 42.6 as in 42.12, taking אֱלֹהַי from 42.7 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "שָׁחַח",
+"gloss": "be bowed down"
+},
+{
+"lemma": "יָחַל",
+"gloss": "wait, hope"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Ps.42.7a",
+"ref": "Ps.42.7",
+"end": "Ps.42.8",
+"heb": "אֱלֹהַי עָלַי נַפְשִׁי תִשְׁתּוֹחָח עַל־כֵּן אֶזְכָּרְךָ מֵאֶרֶץ יַרְדֵּן וְחֶרְמוֹנִים מֵהַר מִצְעָר … תְּהוֹם־אֶל־תְּהוֹם קוֹרֵא לְקוֹל צִנּוֹרֶיךָ כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ",
+"gloss": "My God, upon me my soul is bowed down; therefore I remember you from the land of Jordan and the Hermons, from Mount Mizar. Deep calls to deep at the voice of your channels; all your breakers and your waves have passed over me.",
+"claim": "The psalmist says that in his dejection he remembers God from the region of the Jordan, Hermon and Mount Mizar, and that God's breakers and waves have passed over him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "second-person address with water imagery in parallelism"
+},
+"setting": "The speaker locates himself in the Jordan/Hermon region.",
+"metaCandidate": "Location of Mount Mizar near Hermon and the Jordan sources (unidentified site)",
+"ambiguity": "Mount Mizar (מִצְעָר 'little') is not otherwise identified; whether it is a name or 'little mountain' is open.",
+"keyTerms": [
+{
+"lemma": "תְּהוֹם",
+"gloss": "deep"
+},
+{
+"lemma": "מִשְׁבָּר",
+"gloss": "breaker"
+},
+{
+"lemma": "חֶרְמוֹן",
+"gloss": "Hermon"
+}
+]
+},
+{
+"id": "Ps.42.9a",
+"ref": "Ps.42.9",
+"end": "Ps.42.9",
+"heb": "יוֹמָם יְצַוֶּה יְהוָה חַסְדּוֹ וּבַלַּיְלָה שירה עִמִּי תְּפִלָּה לְאֵל חַיָּי",
+"gloss": "By day YHWH commands his steadfast love, and in the night his song is with me, a prayer to the God of my life.",
+"claim": "The psalmist states that YHWH commands His steadfast love by day and that at night His song and prayer are with him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "confession of trust",
+"criterion": "third-person statement about YHWH within lament"
+},
+"setting": "Psalm 42.",
+"divergence": "Ketiv שירה / qere שִׁירוֹ 'his song' (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "צִוָּה",
+"gloss": "command"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+}
+]
+},
+{
+"id": "Ps.42.10a",
+"ref": "Ps.42.10",
+"end": "Ps.42.11",
+"heb": "אוֹמְרָה לְאֵל סַלְעִי לָמָה שְׁכַחְתָּנִי לָמָּה־קֹדֵר אֵלֵךְ בְּלַחַץ אוֹיֵב … בְּרֶצַח בְּעַצְמוֹתַי חֵרְפוּנִי צוֹרְרָי בְּאָמְרָם אֵלַי כָּל־הַיּוֹם אַיֵּה אֱלֹהֶיךָ",
+"gloss": "I will say to God my rock: Why have you forgotten me? Why do I go mourning under the oppression of the enemy? With a shattering in my bones my adversaries taunt me, when they say to me all the day: Where is your God?",
+"claim": "The psalmist asks God his rock why He has forgotten him while enemies oppress and taunt him daily with 'Where is your God?'.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "adversaries",
+"ref": "Ps.42.11",
+"note": "they taunt (חֵרְפוּנִי)"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "lament",
+"criterion": "questions לָמָה addressed to God; quoted taunt"
+},
+"setting": "Psalm 42.",
+"links": [
+{
+"ref": "Ps.42.4",
+"type": "repetition",
+"note": "אַיֵּה אֱלֹהֶיךָ; 'all the day'",
+"to": [
+"Ps.42.2a"
+]
+},
+{
+"ref": "Ps.43.2",
+"type": "repetition",
+"note": "לָמָּה־קֹדֵר … בְּלַחַץ אוֹיֵב",
+"to": [
+"Ps.43.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+},
+{
+"lemma": "חָרַף",
+"gloss": "taunt"
+}
+]
+},
+{
+"id": "Ps.42.12a",
+"ref": "Ps.42.12",
+"end": "Ps.42.12",
+"heb": "מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה־תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי",
+"gloss": "Why are you bowed down, my soul, and why do you moan upon me? Wait for God, for I shall yet thank him, the salvations of my face and my God.",
+"claim": "The psalmist again urges his soul to hope in God, his saving presence and his God.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "his own soul",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "refrain (self-address)",
+"criterion": "repeated refrain"
+},
+"setting": "Second refrain.",
+"links": [
+{
+"ref": "Ps.42.6",
+"type": "repetition",
+"note": "refrain",
+"to": [
+"Ps.42.6a"
+]
+},
+{
+"ref": "Ps.43.5",
+"type": "repetition",
+"note": "identical wording",
+"to": [
+"Ps.43.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָחַל",
+"gloss": "wait, hope"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Ps.43.1a",
+"ref": "Ps.43.1",
+"end": "Ps.43.2",
+"heb": "שָׁפְטֵנִי אֱלֹהִים וְרִיבָה רִיבִי מִגּוֹי לֹא־חָסִיד מֵאִישׁ־מִרְמָה וְעַוְלָה תְפַלְּטֵנִי … כִּי־אַתָּה אֱלֹהֵי מָעוּזִּי לָמָה זְנַחְתָּנִי לָמָּה־קֹדֵר אֶתְהַלֵּךְ בְּלַחַץ אוֹיֵב",
+"gloss": "Judge me, God, and plead my case against an unfaithful nation; from the man of deceit and injustice deliver me. For you are the God of my stronghold; why have you rejected me? why do I go about mourning under the oppression of the enemy?",
+"claim": "The psalmist asks God to vindicate him against an unfaithful nation and a deceitful man, and asks why God, his stronghold, has rejected him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the nation opposing him",
+"ref": "Ps.43.1",
+"note": "'a nation not faithful' (גּוֹי לֹא־חָסִיד); 'man of deceit and injustice'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "lament (plea)",
+"criterion": "imperatives addressed to God with לָמָה questions"
+},
+"setting": "Psalm 43, continuing the refrain-structure of Psalm 42 (no superscription).",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge, vindicate"
+},
+{
+"lemma": "רִיב",
+"gloss": "plead a case"
+},
+{
+"lemma": "זָנַח",
+"gloss": "reject"
+},
+{
+"lemma": "חָסִיד",
+"gloss": "faithful"
+}
+]
+},
+{
+"id": "Ps.43.3a",
+"ref": "Ps.43.3",
+"end": "Ps.43.4",
+"heb": "שְׁלַח־אוֹרְךָ וַאֲמִתְּךָ הֵמָּה יַנְחוּנִי יְבִיאוּנִי אֶל־הַר־קָדְשְׁךָ וְאֶל־מִשְׁכְּנוֹתֶיךָ … וְאָבוֹאָה אֶל־מִזְבַּח אֱלֹהִים אֶל־אֵל שִׂמְחַת גִּילִי וְאוֹדְךָ בְכִנּוֹר אֱלֹהִים אֱלֹהָי",
+"gloss": "Send your light and your truth; they shall lead me, they shall bring me to your holy mountain and to your dwellings. And I will come to the altar of God, to God the joy of my gladness, and I will thank you with the lyre, God, my God.",
+"claim": "The psalmist asks God to send His light and truth to lead him to His holy mountain and dwelling, and vows to come to God's altar and praise Him with the lyre.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "plea and vow",
+"criterion": "imperative שְׁלַח followed by cohortatives"
+},
+"setting": "Psalm 43.",
+"keyTerms": [
+{
+"lemma": "אוֹר",
+"gloss": "light"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "truth"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "dwelling"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Ps.43.5a",
+"ref": "Ps.43.5",
+"end": "Ps.43.5",
+"heb": "מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה־תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי",
+"gloss": "Why are you bowed down, my soul, and why do you moan upon me? Wait for God, for I shall yet thank him, the salvations of my face and my God.",
+"claim": "The psalmist repeats the refrain urging his soul to hope in God.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "his own soul",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "refrain (self-address)",
+"criterion": "verbatim repetition of 42.12"
+},
+"setting": "Third refrain; close of Psalm 43.",
+"links": [
+{
+"ref": "Ps.42.12",
+"type": "repetition",
+"note": "verbatim refrain",
+"to": [
+"Ps.42.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָחַל",
+"gloss": "wait, hope"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Ps.44.1a",
+"ref": "Ps.44.1",
+"end": "Ps.44.1",
+"heb": "לַמְנַצֵּחַ לִבְנֵי־קֹרַח מַשְׂכִּיל",
+"gloss": "For the director; for the sons of Korah; a maskil.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah and calls it a maskil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 44.",
+"keyTerms": [
+{
+"lemma": "מַשְׂכִּיל",
+"gloss": "maskil"
+}
+]
+},
+{
+"id": "Ps.44.2a",
+"ref": "Ps.44.2",
+"end": "Ps.44.4",
+"heb": "אֱלֹהִים בְּאָזְנֵינוּ שָׁמַעְנוּ אֲבוֹתֵינוּ סִפְּרוּ־לָנוּ פֹּעַל פָּעַלְתָּ בִימֵיהֶם בִּימֵי קֶדֶם … כִּי לֹא בְחַרְבָּם יָרְשׁוּ אָרֶץ וּזְרוֹעָם לֹא־הוֹשִׁיעָה לָּמוֹ כִּי־יְמִינְךָ וּזְרוֹעֲךָ וְאוֹר פָּנֶיךָ כִּי רְצִיתָם",
+"gloss": "God, with our ears we have heard, our fathers have recounted to us the deed you did in their days, in the days of old … For not by their sword did they possess the land, and their arm did not save them, but your right hand and your arm and the light of your face, because you favoured them.",
+"claim": "The community states that their fathers told them how God dispossessed nations and planted Israel, and that the land was taken not by their own sword but by God's hand, because He favoured them.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "communal lament (historical recital)",
+"criterion": "first-person plural with recital of past deeds"
+},
+"setting": "Opening of a communal lament; tradition received from the fathers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי רְצִיתָם",
+"gloss": "because you favoured them",
+"class": "causal",
+"who": "God's reason for giving the land, as the community states it"
+}
+],
+"metaCandidate": "Israelite settlement in Canaan (Late Bronze/Iron I transition archaeology)",
+"keyTerms": [
+{
+"lemma": "סִפֵּר",
+"gloss": "recount"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess, dispossess"
+},
+{
+"lemma": "רָצָה",
+"gloss": "favour, accept"
+}
+]
+},
+{
+"id": "Ps.44.5a",
+"ref": "Ps.44.5",
+"end": "Ps.44.9",
+"heb": "אַתָּה־הוּא מַלְכִּי אֱלֹהִים צַוֵּה יְשׁוּעוֹת יַעֲקֹב … כִּי לֹא בְקַשְׁתִּי אֶבְטָח וְחַרְבִּי לֹא תוֹשִׁיעֵנִי",
+"gloss": "You are he, my king, God; command the salvations of Jacob … For not in my bow do I trust, and my sword will not save me.",
+"claim": "The speakers confess God as king, declare that they push back foes through Him and not by bow or sword, that He saved them and shamed their haters, and that they praise Him all day.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "communal confession of trust",
+"criterion": "alternation of singular and plural first person with כִּי clauses"
+},
+"setting": "Psalm 44.",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "קֶשֶׁת",
+"gloss": "bow"
+}
+]
+},
+{
+"id": "Ps.44.10a",
+"ref": "Ps.44.10",
+"end": "Ps.44.17",
+"heb": "אַף־זָנַחְתָּ וַתַּכְלִימֵנוּ וְלֹא־תֵצֵא בְּצִבְאוֹתֵינוּ … תִּתְּנֵנוּ כְּצֹאן מַאֲכָל וּבַגּוֹיִם זֵרִיתָנוּ … תִּמְכֹּר־עַמְּךָ בְלֹא־הוֹן וְלֹא־רִבִּיתָ בִּמְחִירֵיהֶם",
+"gloss": "But you have rejected and humiliated us, and you do not go out with our armies … You give us like sheep for food, and among the nations you have scattered us. You sell your people for no wealth and have not profited by their price.",
+"claim": "The community complains that God has rejected them, not gone out with their armies, given them to plunder and slaughter, scattered them among the nations, sold them for nothing, and made them a taunt and byword to neighbours.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "communal lament (complaint)",
+"criterion": "second-person accusations to God in parallel cola"
+},
+"setting": "A defeat and dispersion, not otherwise identified.",
+"metaCandidate": "Unspecified military defeat and dispersion of Israel among nations",
+"ambiguity": "The occasion of the defeat and scattering is not named.",
+"keyTerms": [
+{
+"lemma": "זָנַח",
+"gloss": "reject"
+},
+{
+"lemma": "זָרָה",
+"gloss": "scatter"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Ps.44.18a",
+"ref": "Ps.44.18",
+"end": "Ps.44.23",
+"heb": "כָּל־זֹאת בָּאַתְנוּ וְלֹא שְׁכַחֲנוּךָ וְלֹא־שִׁקַּרְנוּ בִּבְרִיתֶךָ … אִם־שָׁכַחְנוּ שֵׁם אֱלֹהֵינוּ וַנִּפְרֹשׂ כַּפֵּינוּ לְאֵל זָר … הֲלֹא אֱלֹהִים יַחֲקָר־זֹאת כִּי־הוּא יֹדֵעַ תַּעֲלֻמוֹת לֵב … כִּי־עָלֶיךָ הֹרַגְנוּ כָל־הַיּוֹם נֶחְשַׁבְנוּ כְּצֹאן טִבְחָה",
+"gloss": "All this has come upon us, and we have not forgotten you nor dealt falsely with your covenant … If we had forgotten the name of our God and spread our hands to a strange god, would not God search this out? For he knows the secrets of the heart. For on your account we are killed all the day, reckoned as sheep for slaughter.",
+"claim": "The community protests that it has not forgotten God or betrayed His covenant nor turned to a strange god, appeals to God's knowledge of hearts, and states that it is killed for God's sake.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "community",
+"of": "community",
+"ref": "Ps.44.18",
+"note": "self-evaluation: 'we have not forgotten you, nor dealt falsely with your covenant'"
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"law"
+],
+"form": {
+"label": "communal lament (protest of innocence)",
+"criterion": "conditional oath-like אִם clause and rhetorical question"
+},
+"setting": "Psalm 44.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "אֵל זָר",
+"gloss": "strange god"
+},
+{
+"lemma": "תַּעֲלֻמָה",
+"gloss": "secret"
+},
+{
+"lemma": "טִבְחָה",
+"gloss": "slaughter"
+}
+]
+},
+{
+"id": "Ps.44.24a",
+"ref": "Ps.44.24",
+"end": "Ps.44.27",
+"heb": "עוּרָה לָמָּה תִישַׁן אֲדֹנָי הָקִיצָה אַל־תִּזְנַח לָנֶצַח … קוּמָה עֶזְרָתָה לָּנוּ וּפְדֵנוּ לְמַעַן חַסְדֶּךָ",
+"gloss": "Awake! Why do you sleep, Lord? Wake up! Do not reject forever … Arise, a help for us, and redeem us for the sake of your steadfast love.",
+"claim": "The community calls on the Lord to awake, not to hide His face or forget their affliction, and to arise and redeem them for the sake of His steadfast love.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "communal lament (plea)",
+"criterion": "imperatives עוּרָה, קוּמָה with לָמָּה questions"
+},
+"setting": "Close of Psalm 44.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן חַסְדֶּךָ",
+"gloss": "for the sake of your steadfast love",
+"class": "causal",
+"who": "God's; ground on which the community asks Him to act"
+}
+],
+"keyTerms": [
+{
+"lemma": "עוּר",
+"gloss": "awake"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+}
+]
+},
+{
+"id": "Ps.45.1a",
+"ref": "Ps.45.1",
+"end": "Ps.45.1",
+"heb": "לַמְנַצֵּחַ עַל־שֹׁשַׁנִּים לִבְנֵי־קֹרַח מַשְׂכִּיל שִׁיר יְדִידֹת",
+"gloss": "For the director; according to Lilies; for the sons of Korah; a maskil; a song of loves.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah, names a tune or setting 'Lilies', and calls it a maskil and a song of loves.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 45.",
+"keyTerms": [
+{
+"lemma": "שׁוֹשַׁנִּים",
+"gloss": "lilies (tune?)"
+},
+{
+"lemma": "יְדִידֹת",
+"gloss": "loves, beloved"
+}
+]
+},
+{
+"id": "Ps.45.2a",
+"ref": "Ps.45.2",
+"end": "Ps.45.2",
+"heb": "רָחַשׁ לִבִּי דָּבָר טוֹב אֹמֵר אָנִי מַעֲשַׂי לְמֶלֶךְ לְשׁוֹנִי עֵט סוֹפֵר מָהִיר",
+"gloss": "My heart overflows with a good word; I say my works to the king; my tongue is the pen of a quick scribe.",
+"claim": "The poet says his heart overflows with a good word, that he addresses his works to the king, and that his tongue is like the pen of a skilled scribe.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "poetic self-introduction",
+"criterion": "first-person statement about the composition"
+},
+"setting": "Royal wedding poem.",
+"keyTerms": [
+{
+"lemma": "רָחַשׁ",
+"gloss": "stir, overflow"
+},
+{
+"lemma": "עֵט",
+"gloss": "pen"
+},
+{
+"lemma": "סוֹפֵר",
+"gloss": "scribe"
+}
+]
+},
+{
+"id": "Ps.45.3a",
+"ref": "Ps.45.3",
+"end": "Ps.45.3",
+"heb": "יָפְיָפִיתָ מִבְּנֵי אָדָם הוּצַק חֵן בְּשְׂפְתוֹתֶיךָ עַל־כֵּן בֵּרַכְךָ אֱלֹהִים לְעוֹלָם",
+"gloss": "You are fairer than the sons of man; grace is poured on your lips; therefore God has blessed you forever.",
+"claim": "The poet tells the king he is fairer than other men and has gracious lips, and that therefore God has blessed him forever.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "poet",
+"of": "the king",
+"ref": "Ps.45.3",
+"note": "fairer than the sons of man; grace poured on his lips"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "royal praise",
+"criterion": "second-person address with comparative מִן"
+},
+"setting": "Royal wedding poem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן בֵּרַכְךָ אֱלֹהִים",
+"gloss": "therefore God has blessed you",
+"class": "causal",
+"who": "God's blessing grounded (or evidenced) in the king's grace"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "יָפְיָפִיתָ מִבְּנֵי אָדָם",
+"note": "comparative: the king is ranked as more beautiful than (other) sons of man"
+},
+"ambiguity": "עַל־כֵּן may give the ground of the king's beauty (God blessed him) or the consequence; left open.",
+"keyTerms": [
+{
+"lemma": "יָפָה",
+"gloss": "be beautiful"
+},
+{
+"lemma": "חֵן",
+"gloss": "grace"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Ps.45.4a",
+"ref": "Ps.45.4",
+"end": "Ps.45.6",
+"heb": "חֲגוֹר־חַרְבְּךָ עַל־יָרֵךְ גִּבּוֹר הוֹדְךָ וַהֲדָרֶךָ … וַהֲדָרְךָ צְלַח רְכַב עַל־דְּבַר־אֱמֶת וְעַנְוָה־צֶדֶק וְתוֹרְךָ נוֹרָאוֹת יְמִינֶךָ",
+"gloss": "Gird your sword on the thigh, mighty one, your splendour and your majesty. And your majesty, prosper, ride on behalf of truth and humility-righteousness, and your right hand will teach you awesome things.",
+"claim": "The poet urges the king to gird his sword and ride victoriously for truth, humility and righteousness, saying his sharp arrows will make peoples fall.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "royal address",
+"criterion": "imperatives to the king in parallelism"
+},
+"setting": "Royal wedding poem.",
+"flag": {
+"reason": "עַנְוָה־צֶדֶק is an unusual construct/asyndetic pair; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "גִּבּוֹר",
+"gloss": "mighty one"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "truth"
+},
+{
+"lemma": "עֲנָוָה",
+"gloss": "humility"
+},
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Ps.45.7a",
+"ref": "Ps.45.7",
+"end": "Ps.45.8",
+"heb": "כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד שֵׁבֶט מִישֹׁר שֵׁבֶט מַלְכוּתֶךָ … אָהַבְתָּ צֶּדֶק וַתִּשְׂנָא רֶשַׁע עַל־כֵּן מְשָׁחֲךָ אֱלֹהִים אֱלֹהֶיךָ שֶׁמֶן שָׂשׂוֹן מֵחֲבֵרֶיךָ",
+"gloss": "Your throne, God, is forever and ever; a sceptre of uprightness is the sceptre of your kingdom. You have loved righteousness and hated wickedness; therefore God, your God, has anointed you with the oil of gladness above your companions.",
+"claim": "The poet declares the king's throne everlasting and his sceptre upright, and states that because he loved righteousness and hated wickedness God has anointed him above his companions.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"evaluations": [
+{
+"evaluator": "poet",
+"of": "the king",
+"ref": "Ps.45.8",
+"note": "'you have loved righteousness and hated wickedness'"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "royal address",
+"criterion": "second-person nominal clauses and perfects with עַל־כֵּן"
+},
+"setting": "Royal wedding poem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן מְשָׁחֲךָ אֱלֹהִים אֱלֹהֶיךָ",
+"gloss": "therefore God your God has anointed you",
+"class": "causal",
+"who": "God's anointing grounded in the king's love of righteousness"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "מֵחֲבֵרֶיךָ",
+"note": "comparative: the king is anointed with gladness above (more than) his companions"
+},
+"divergence": "LXX reportedly renders 45.7 with a nominative-for-vocative ὁ θρόνος σου ὁ θεός (reported; unverified).",
+"flag": {
+"reason": "Syntax of כִּסְאֲךָ אֱלֹהִים uncertain: vocative 'your throne, O God', or 'your throne is (of) God'; the addressee in 45.3-10 is the king."
+},
+"keyTerms": [
+{
+"lemma": "כִּסֵּא",
+"gloss": "throne"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "sceptre"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "צֶדֶק",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Ps.45.9a",
+"ref": "Ps.45.9",
+"end": "Ps.45.10",
+"heb": "מֹר־וַאֲהָלוֹת קְצִיעוֹת כָּל־בִּגְדֹתֶיךָ מִן־הֵיכְלֵי שֵׁן מִנִּי שִׂמְּחוּךָ … בְּנוֹת מְלָכִים בְּיִקְּרוֹתֶיךָ נִצְּבָה שֵׁגַל לִימִינְךָ בְּכֶתֶם אוֹפִיר",
+"gloss": "Myrrh and aloes, cassia, all your garments; from ivory palaces strings have gladdened you. Daughters of kings are among your precious ones; the queen stands at your right hand in gold of Ophir.",
+"claim": "The poet describes the king's scented garments, music from ivory palaces, kings' daughters among his honoured women, and the queen at his right hand in gold of Ophir.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal description",
+"criterion": "nominal clauses describing the scene"
+},
+"setting": "Royal wedding.",
+"metaCandidate": "Ivory-panelled palaces (Samaria ivories); 'gold of Ophir' (Tell Qasile ostracon)",
+"flag": {
+"reason": "מִנִּי in 45.9 is obscure (strings? 'from me'?)."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁגַל",
+"gloss": "queen consort"
+},
+{
+"lemma": "אוֹפִיר",
+"gloss": "Ophir"
+},
+{
+"lemma": "שֵׁן",
+"gloss": "ivory"
+}
+]
+},
+{
+"id": "Ps.45.11a",
+"ref": "Ps.45.11",
+"end": "Ps.45.13",
+"heb": "שִׁמְעִי־בַת וּרְאִי וְהַטִּי אָזְנֵךְ וְשִׁכְחִי עַמֵּךְ וּבֵית אָבִיךְ … וְיִתְאָו הַמֶּלֶךְ יָפְיֵךְ כִּי־הוּא אֲדֹנַיִךְ וְהִשְׁתַּחֲוִי־לוֹ",
+"gloss": "Hear, daughter, and see, and incline your ear; forget your people and your father's house. And the king will desire your beauty, for he is your lord; bow down to him.",
+"claim": "The poet tells the bride to forget her people and father's house, because the king desires her beauty and is her lord; the daughter of Tyre and the rich will seek her favour with gifts.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the bride ('daughter')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "admonition to the bride",
+"criterion": "feminine imperatives in parallelism"
+},
+"setting": "Royal wedding; the bride appears to come from another people.",
+"metaCandidate": "Tyre's relations with the Israelite/Judahite court (Phoenician royal marriages)",
+"ambiguity": "Whether 'daughter of Tyre' (45.13) is the bride or a Tyrian delegation is left open.",
+"keyTerms": [
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+},
+{
+"lemma": "אָדוֹן",
+"gloss": "lord"
+},
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+}
+]
+},
+{
+"id": "Ps.45.14a",
+"ref": "Ps.45.14",
+"end": "Ps.45.16",
+"heb": "כָּל־כְּבוּדָּה בַת־מֶלֶךְ פְּנִימָה מִמִּשְׁבְּצוֹת זָהָב לְבוּשָׁהּ … תּוּבַלְנָה בִּשְׂמָחֹת וָגִיל תְּבֹאֶינָה בְּהֵיכַל מֶלֶךְ",
+"gloss": "All glorious is the king's daughter within; of gold settings is her clothing … They are brought with joy and gladness; they enter the palace of the king.",
+"claim": "The poet describes the princess richly clothed being led to the king with virgin companions, entering the king's palace with joy.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "royal description",
+"criterion": "third-person description of procession"
+},
+"setting": "Royal wedding procession.",
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "palace"
+},
+{
+"lemma": "בְּתוּלָה",
+"gloss": "virgin"
+}
+]
+},
+{
+"id": "Ps.45.17a",
+"ref": "Ps.45.17",
+"end": "Ps.45.18",
+"heb": "תַּחַת אֲבֹתֶיךָ יִהְיוּ בָנֶיךָ תְּשִׁיתֵמוֹ לְשָׂרִים בְּכָל־הָאָרֶץ … אַזְכִּירָה שִׁמְךָ בְּכָל־דֹּר וָדֹר עַל־כֵּן עַמִּים יְהוֹדֻךָ לְעֹלָם וָעֶד",
+"gloss": "In place of your fathers shall be your sons; you will set them as princes in all the earth. I will make your name remembered in every generation and generation; therefore peoples will praise you forever and ever.",
+"claim": "The poet promises the king sons who will be princes in all the land, and says he will make the king's name remembered in all generations so that peoples praise him forever.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the king",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "royal blessing",
+"criterion": "second-person promises and first-person vow"
+},
+"setting": "Close of Psalm 45.",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן עַמִּים יְהוֹדֻךָ",
+"gloss": "therefore peoples will praise you",
+"class": "result",
+"who": "the poet's; result of making the name remembered"
+}
+],
+"ambiguity": "The addressee shifts to masculine 'your fathers/your sons'; 'your name' refers to the king (masculine suffix).",
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "שַׂר",
+"gloss": "prince"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Ps.46.1a",
+"ref": "Ps.46.1",
+"end": "Ps.46.1",
+"heb": "לַמְנַצֵּחַ לִבְנֵי־קֹרַח עַל־עֲלָמוֹת שִׁיר",
+"gloss": "For the director; for the sons of Korah; according to Alamoth; a song.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah with the musical term Alamoth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 46.",
+"keyTerms": [
+{
+"lemma": "עֲלָמוֹת",
+"gloss": "alamoth (musical term)"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+}
+]
+},
+{
+"id": "Ps.46.2a",
+"ref": "Ps.46.2",
+"end": "Ps.46.4",
+"heb": "אֱלֹהִים לָנוּ מַחֲסֶה וָעֹז עֶזְרָה בְצָרוֹת נִמְצָא מְאֹד … עַל־כֵּן לֹא־נִירָא בְּהָמִיר אָרֶץ וּבְמוֹט הָרִים בְּלֵב יַמִּים",
+"gloss": "God is for us a refuge and strength, a help in troubles, found exceedingly. Therefore we will not fear when the earth changes and when mountains totter in the heart of the seas.",
+"claim": "The community declares that God is its refuge, strength and help, and therefore it will not fear even if earth and mountains shake and the seas roar.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn of trust (Zion song)",
+"criterion": "first-person plural confession with עַל־כֵּן"
+},
+"setting": "Psalm 46.",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן לֹא־נִירָא",
+"gloss": "therefore we will not fear",
+"class": "result",
+"who": "the community's; consequence of God being refuge"
+}
+],
+"keyTerms": [
+{
+"lemma": "מַחֲסֶה",
+"gloss": "refuge"
+},
+{
+"lemma": "עֹז",
+"gloss": "strength"
+},
+{
+"lemma": "עֶזְרָה",
+"gloss": "help"
+},
+{
+"lemma": "מוֹט",
+"gloss": "totter"
+}
+]
+},
+{
+"id": "Ps.46.5a",
+"ref": "Ps.46.5",
+"end": "Ps.46.6",
+"heb": "נָהָר פְּלָגָיו יְשַׂמְּחוּ עִיר־אֱלֹהִים קְדֹשׁ מִשְׁכְּנֵי עֶלְיוֹן … אֱלֹהִים בְּקִרְבָּהּ בַּל־תִּמּוֹט יַעְזְרֶהָ אֱלֹהִים לִפְנוֹת בֹּקֶר",
+"gloss": "A river whose streams gladden the city of God, the holy dwelling of the Most High. God is in her midst; she will not totter; God will help her at the turning of morning.",
+"claim": "The community states that a river gladdens the city of God, the Most High's holy dwelling, that God is within it so it will not be moved, and that He helps it at daybreak.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion song)",
+"criterion": "nominal clauses in parallelism"
+},
+"setting": "The city of God.",
+"metaCandidate": "Water supply of Jerusalem (Gihon spring; no river) bearing on 'river' imagery",
+"ambiguity": "The city is unnamed in the psalm.",
+"keyTerms": [
+{
+"lemma": "עִיר אֱלֹהִים",
+"gloss": "city of God"
+},
+{
+"lemma": "עֶלְיוֹן",
+"gloss": "Most High"
+},
+{
+"lemma": "נָהָר",
+"gloss": "river"
+}
+]
+},
+{
+"id": "Ps.46.7a",
+"ref": "Ps.46.7",
+"end": "Ps.46.8",
+"heb": "הָמוּ גוֹיִם מָטוּ מַמְלָכוֹת נָתַן בְּקוֹלוֹ תָּמוּג אָרֶץ … יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב־לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
+"gloss": "Nations roared, kingdoms tottered; he gave forth his voice, the earth melts. YHWH of hosts is with us; a high refuge for us is the God of Jacob. Selah.",
+"claim": "The community states that when nations raged God uttered His voice and the earth melted, and declares that YHWH of hosts, the God of Jacob, is with them as their refuge.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn with refrain",
+"criterion": "perfects of event followed by refrain"
+},
+"setting": "Psalm 46.",
+"links": [
+{
+"ref": "Ps.46.12",
+"type": "repetition",
+"note": "refrain יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב־לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
+"to": [
+"Ps.46.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יְהוָה צְבָאוֹת",
+"gloss": "YHWH of hosts"
+},
+{
+"lemma": "מִשְׂגָּב",
+"gloss": "high refuge"
+},
+{
+"lemma": "מוּג",
+"gloss": "melt"
+}
+]
+},
+{
+"id": "Ps.46.9a",
+"ref": "Ps.46.9",
+"end": "Ps.46.10",
+"heb": "לְכוּ־חֲזוּ מִפְעֲלוֹת יְהוָה אֲשֶׁר־שָׂם שַׁמּוֹת בָּאָרֶץ … מַשְׁבִּית מִלְחָמוֹת עַד־קְצֵה הָאָרֶץ קֶשֶׁת יְשַׁבֵּר וְקִצֵּץ חֲנִית עֲגָלוֹת יִשְׂרֹף בָּאֵשׁ",
+"gloss": "Come, see the works of YHWH, who has set desolations in the earth, making wars cease to the end of the earth; the bow he breaks and cuts the spear; chariots he burns in the fire.",
+"claim": "The psalmist invites hearers to see YHWH's works, who brings desolation and makes wars cease throughout the earth, breaking bow and spear and burning chariots.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn (summons)",
+"criterion": "imperatives לְכוּ־חֲזוּ with participial praise"
+},
+"setting": "Psalm 46.",
+"divergence": "עֲגָלוֹת 'carts/chariots'; LXX reportedly θυρεούς 'shields' (reading עֲגִלוֹת) (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "שַׁמָּה",
+"gloss": "desolation"
+},
+{
+"lemma": "שָׁבַת",
+"gloss": "cease"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Ps.46.11a",
+"ref": "Ps.46.11",
+"end": "Ps.46.11",
+"heb": "הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים אָרוּם בַּגּוֹיִם אָרוּם בָּאָרֶץ",
+"gloss": "Let go and know that I am God; I will be exalted among the nations, I will be exalted in the earth.",
+"claim": "God declares, in first person, that hearers are to cease and know that He is God, and that He will be exalted among the nations and in the earth.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "psalmist (sons of Korah per superscription)"
+},
+"addressee": "nations/hearers (plural imperative)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine oracle within hymn",
+"criterion": "first-person divine speech אָנֹכִי אֱלֹהִים without introduction"
+},
+"setting": "Psalm 46; unintroduced divine speech.",
+"ambiguity": "The addressees of 'let go' (plural) are not named: the warring nations or the community.",
+"keyTerms": [
+{
+"lemma": "רָפָה",
+"gloss": "let go, cease"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "רוּם",
+"gloss": "be exalted"
+}
+]
+},
+{
+"id": "Ps.46.12a",
+"ref": "Ps.46.12",
+"end": "Ps.46.12",
+"heb": "יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב־לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
+"gloss": "YHWH of hosts is with us; a high refuge for us is the God of Jacob. Selah.",
+"claim": "The community repeats that YHWH of hosts, the God of Jacob, is with them as their refuge.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "refrain",
+"criterion": "verbatim repetition of 46.8"
+},
+"setting": "Close of Psalm 46.",
+"links": [
+{
+"ref": "Ps.46.8",
+"type": "repetition",
+"note": "verbatim refrain",
+"to": [
+"Ps.46.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׂגָּב",
+"gloss": "high refuge"
+},
+{
+"lemma": "יַעֲקֹב",
+"gloss": "Jacob"
+}
+]
+},
+{
+"id": "Ps.47.1a",
+"ref": "Ps.47.1",
+"end": "Ps.47.1",
+"heb": "לַמְנַצֵּחַ לִבְנֵי־קֹרַח מִזְמוֹר",
+"gloss": "For the director; for the sons of Korah; a psalm.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 47.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.47.2a",
+"ref": "Ps.47.2",
+"end": "Ps.47.3",
+"heb": "כָּל־הָעַמִּים תִּקְעוּ־כָף הָרִיעוּ לֵאלֹהִים בְּקוֹל רִנָּה … כִּי־יְהוָה עֶלְיוֹן נוֹרָא מֶלֶךְ גָּדוֹל עַל־כָּל־הָאָרֶץ",
+"gloss": "All the peoples, clap the hand; shout to God with the voice of a ringing cry. For YHWH, the Most High, is awesome, a great king over all the earth.",
+"claim": "The psalmist summons all peoples to clap and shout to God because YHWH Most High is awesome, a great king over all the earth.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "all the peoples",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn (enthronement)",
+"criterion": "plural imperatives followed by כִּי clause"
+},
+"setting": "Psalm 47.",
+"keyTerms": [
+{
+"lemma": "עֶלְיוֹן",
+"gloss": "Most High"
+},
+{
+"lemma": "נוֹרָא",
+"gloss": "awesome"
+},
+{
+"lemma": "מֶלֶךְ גָּדוֹל",
+"gloss": "great king"
+}
+]
+},
+{
+"id": "Ps.47.4a",
+"ref": "Ps.47.4",
+"end": "Ps.47.5",
+"heb": "יַדְבֵּר עַמִּים תַּחְתֵּינוּ וּלְאֻמִּים תַּחַת רַגְלֵינוּ … יִבְחַר־לָנוּ אֶת־נַחֲלָתֵנוּ אֶת גְּאוֹן יַעֲקֹב אֲשֶׁר־אָהֵב סֶלָה",
+"gloss": "He subdues peoples under us and nations under our feet. He chooses for us our inheritance, the pride of Jacob whom he loves. Selah.",
+"claim": "The community declares that God subdues peoples under them and chose their inheritance, the pride of Jacob whom He loves.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "yiqtol statements of divine action in parallelism"
+},
+"setting": "Psalm 47.",
+"keyTerms": [
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "גָּאוֹן",
+"gloss": "pride"
+},
+{
+"lemma": "אָהֵב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Ps.47.6a",
+"ref": "Ps.47.6",
+"end": "Ps.47.8",
+"heb": "עָלָה אֱלֹהִים בִּתְרוּעָה יְהֹוָה בְּקוֹל שׁוֹפָר … כִּי מֶלֶךְ כָּל־הָאָרֶץ אֱלֹהִים זַמְּרוּ מַשְׂכִּיל",
+"gloss": "God has gone up with a shout, YHWH with the sound of the shofar … For the king of all the earth is God; sing a maskil.",
+"claim": "The psalmist states that God has gone up with shouting and the shofar, and summons repeated praise because God is king of all the earth.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn (enthronement)",
+"criterion": "perfect עָלָה and fourfold imperative זַמְּרוּ"
+},
+"setting": "A procession with shofar.",
+"ambiguity": "The place to which God 'went up' is not stated.",
+"keyTerms": [
+{
+"lemma": "עָלָה",
+"gloss": "go up"
+},
+{
+"lemma": "שׁוֹפָר",
+"gloss": "shofar"
+},
+{
+"lemma": "זָמַר",
+"gloss": "sing praise"
+}
+]
+},
+{
+"id": "Ps.47.9a",
+"ref": "Ps.47.9",
+"end": "Ps.47.10",
+"heb": "מָלַךְ אֱלֹהִים עַל־גּוֹיִם אֱלֹהִים יָשַׁב עַל־כִּסֵּא קָדְשׁוֹ … נְדִיבֵי עַמִּים נֶאֱסָפוּ עַם אֱלֹהֵי אַבְרָהָם כִּי לֵאלֹהִים מָגִנֵּי־אֶרֶץ מְאֹד נַעֲלָה",
+"gloss": "God reigns over the nations; God sits on his holy throne. The nobles of the peoples are gathered, a people of the God of Abraham; for to God belong the shields of the earth; he is greatly exalted.",
+"claim": "The psalmist declares that God reigns over the nations from His holy throne, that the nobles of the peoples gather as the people of the God of Abraham, and that the earth's shields belong to God.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn (enthronement)",
+"criterion": "perfect מָלַךְ and nominal clauses"
+},
+"setting": "Close of Psalm 47.",
+"links": [
+{
+"ref": "Gen.26.24",
+"type": "formula",
+"note": "אֱלֹהֵי אַבְרָהָם",
+"to": [
+"Gen.26.23a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'with the God of Abraham' (עִם for עַם) (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "כִּסֵּא",
+"gloss": "throne"
+},
+{
+"lemma": "נָדִיב",
+"gloss": "noble"
+},
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+}
+]
+},
+{
+"id": "Ps.48.1a",
+"ref": "Ps.48.1",
+"end": "Ps.48.1",
+"heb": "שִׁיר מִזְמוֹר לִבְנֵי־קֹרַח",
+"gloss": "A song; a psalm; for the sons of Korah.",
+"claim": "The superscription calls the psalm a song and assigns it to the sons of Korah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 48.",
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+},
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.48.2a",
+"ref": "Ps.48.2",
+"end": "Ps.48.4",
+"heb": "גָּדוֹל יְהוָה וּמְהֻלָּל מְאֹד בְּעִיר אֱלֹהֵינוּ הַר־קָדְשׁוֹ … יְפֵה נוֹף מְשׂוֹשׂ כָּל־הָאָרֶץ הַר־צִיּוֹן יַרְכְּתֵי צָפוֹן קִרְיַת מֶלֶךְ רָב",
+"gloss": "Great is YHWH and greatly to be praised in the city of our God, his holy mountain. Beautiful in elevation, the joy of all the earth, Mount Zion, the recesses of the north, the city of the great king.",
+"claim": "The psalmist declares YHWH great in the city of God, and describes Mount Zion as beautiful, the joy of all the earth, the city of the great king, where God is known as a high refuge.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion song)",
+"criterion": "nominal predications in parallelism"
+},
+"setting": "Psalm 48; Jerusalem.",
+"metaCandidate": "'Recesses of Zaphon' (Ugaritic texts naming Mount Zaphon as divine abode)",
+"ambiguity": "יַרְכְּתֵי צָפוֹן may be a geographical 'far north' or the mountain name Zaphon.",
+"keyTerms": [
+{
+"lemma": "צִיּוֹן",
+"gloss": "Zion"
+},
+{
+"lemma": "צָפוֹן",
+"gloss": "north, Zaphon"
+},
+{
+"lemma": "מִשְׂגָּב",
+"gloss": "high refuge"
+}
+]
+},
+{
+"id": "Ps.48.5a",
+"ref": "Ps.48.5",
+"end": "Ps.48.8",
+"heb": "כִּי־הִנֵּה הַמְּלָכִים נוֹעֲדוּ עָבְרוּ יַחְדָּו … הֵמָּה רָאוּ כֵּן תָּמָהוּ נִבְהֲלוּ נֶחְפָּזוּ … בְּרוּחַ קָדִים תְּשַׁבֵּר אֳנִיּוֹת תַּרְשִׁישׁ",
+"gloss": "For behold, the kings assembled; they passed by together. They saw; so they were astounded, terrified, they hurried away … With an east wind you shatter the ships of Tarshish.",
+"claim": "The psalmist states that kings who assembled against the city saw it, were struck with terror and fled, and that God shatters the ships of Tarshish with an east wind.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers/God",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "hymn (narrated deliverance)",
+"criterion": "perfects in rapid asyndetic sequence"
+},
+"setting": "An attack of kings on the city, not otherwise identified.",
+"metaCandidate": "Ships of Tarshish (Phoenician long-distance trade); unidentified coalition against Jerusalem",
+"ambiguity": "The kings and the occasion are not named.",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "תַּרְשִׁישׁ",
+"gloss": "Tarshish"
+},
+{
+"lemma": "רוּחַ קָדִים",
+"gloss": "east wind"
+}
+]
+},
+{
+"id": "Ps.48.9a",
+"ref": "Ps.48.9",
+"end": "Ps.48.9",
+"heb": "כַּאֲשֶׁר שָׁמַעְנוּ כֵּן רָאִינוּ בְּעִיר־יְהוָה צְבָאוֹת בְּעִיר אֱלֹהֵינוּ אֱלֹהִים יְכוֹנְנֶהָ עַד־עוֹלָם סֶלָה",
+"gloss": "As we have heard, so we have seen, in the city of YHWH of hosts, in the city of our God; God will establish her forever. Selah.",
+"claim": "The community declares that what it had heard it has seen in the city of YHWH of hosts, and that God will establish the city forever.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "hymn (testimony)",
+"criterion": "כַּאֲשֶׁר … כֵּן correlation"
+},
+"setting": "Psalm 48.",
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "כּוּן",
+"gloss": "establish"
+}
+]
+},
+{
+"id": "Ps.48.10a",
+"ref": "Ps.48.10",
+"end": "Ps.48.12",
+"heb": "דִּמִּינוּ אֱלֹהִים חַסְדֶּךָ בְּקֶרֶב הֵיכָלֶךָ … יִשְׂמַח הַר־צִיּוֹן תָּגֵלְנָה בְּנוֹת יְהוּדָה לְמַעַן מִשְׁפָּטֶיךָ",
+"gloss": "We have pondered, God, your steadfast love in the midst of your temple … Let Mount Zion rejoice, let the daughters of Judah exult, because of your judgments.",
+"claim": "The community says it has pondered God's steadfast love in His temple, that His praise reaches the ends of the earth and His right hand is full of righteousness, and calls Zion and Judah's towns to rejoice because of His judgments.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "second-person address with jussives"
+},
+"setting": "Temple setting.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן מִשְׁפָּטֶיךָ",
+"gloss": "because of your judgments",
+"class": "causal",
+"who": "ground of Zion's rejoicing (God's judgments)"
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "Ps.48.13a",
+"ref": "Ps.48.13",
+"end": "Ps.48.15",
+"heb": "סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ סִפְרוּ מִגְדָּלֶיהָ … שִׁיתוּ לִבְּכֶם לְחֵילָה פַּסְּגוּ אַרְמְנוֹתֶיהָ לְמַעַן תְּסַפְּרוּ לְדוֹר אַחֲרוֹן … כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵנוּ עַל־מוּת",
+"gloss": "Walk about Zion and go around her; count her towers. Set your heart to her rampart, pass through her citadels, so that you may recount to the generation after. For this is God, our God, forever and ever; he will guide us unto death.",
+"claim": "The psalmist commands hearers to walk around Zion and note its towers and citadels so that they may tell the next generation that this God is their God forever who will guide them.",
+"speaker": {
+"type": "collective",
+"name": "worshipping community (sons of Korah psalm)",
+"mediator": null
+},
+"addressee": "pilgrims/hearers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "hymn (instruction)",
+"criterion": "plural imperatives with לְמַעַן clause"
+},
+"setting": "Close of Psalm 48.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תְּסַפְּרוּ לְדוֹר אַחֲרוֹן",
+"gloss": "so that you may recount to the generation after",
+"class": "purpose",
+"who": "the hearers'; purpose of inspecting Zion"
+}
+],
+"divergence": "עַל־מוּת 'unto death'; LXX reportedly εἰς τοὺς αἰῶνας (reading עֹלָמוֹת), and some take it with the next psalm's heading (עַל־מוּת as musical term) (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "סָפַר",
+"gloss": "count, recount"
+},
+{
+"lemma": "דּוֹר אַחֲרוֹן",
+"gloss": "next generation"
+},
+{
+"lemma": "נָהַג",
+"gloss": "guide"
+}
+]
+},
+{
+"id": "Ps.49.1a",
+"ref": "Ps.49.1",
+"end": "Ps.49.1",
+"heb": "לַמְנַצֵּחַ לִבְנֵי־קֹרַח מִזְמוֹר",
+"gloss": "For the director; for the sons of Korah; a psalm.",
+"claim": "The superscription assigns the psalm to the director and the sons of Korah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 49.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.49.2a",
+"ref": "Ps.49.2",
+"end": "Ps.49.5",
+"heb": "שִׁמְעוּ־זֹאת כָּל־הָעַמִּים הַאֲזִינוּ כָּל־יֹשְׁבֵי חָלֶד … פִּי יְדַבֵּר חָכְמוֹת וְהָגוּת לִבִּי תְבוּנוֹת … אַטֶּה לְמָשָׁל אָזְנִי אֶפְתַּח בְּכִנּוֹר חִידָתִי",
+"gloss": "Hear this, all the peoples; give ear, all inhabitants of the world … My mouth will speak wisdom, and the meditation of my heart understanding. I will incline my ear to a proverb; I will open my riddle with the lyre.",
+"claim": "The psalmist summons all peoples, low and high, rich and poor, and states that his mouth will speak wisdom and that he will open his riddle with the lyre.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "all peoples",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "wisdom poem (summons)",
+"criterion": "call to hear with first-person announcement of teaching"
+},
+"setting": "Universal audience.",
+"keyTerms": [
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "מָשָׁל",
+"gloss": "proverb"
+},
+{
+"lemma": "חִידָה",
+"gloss": "riddle"
+}
+]
+},
+{
+"id": "Ps.49.6a",
+"ref": "Ps.49.6",
+"end": "Ps.49.10",
+"heb": "לָמָּה אִירָא בִּימֵי רָע עֲוֺן עֲקֵבַי יְסוּבֵּנִי … אָח לֹא־פָדֹה יִפְדֶּה אִישׁ לֹא־יִתֵּן לֵאלֹהִים כָּפְרוֹ … וְיֵקַר פִּדְיוֹן נַפְשָׁם וְחָדַל לְעוֹלָם",
+"gloss": "Why should I fear in days of evil, when the iniquity of my heels surrounds me? … A brother cannot at all redeem a man; he cannot give God his ransom. And costly is the redemption of their soul, and it ceases forever.",
+"claim": "The psalmist asks why he should fear those who trust in wealth, and states that no one can redeem another or pay God a ransom so that he lives forever and does not see the pit.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "wisdom poem",
+"criterion": "rhetorical question and negated infinitive absolute"
+},
+"setting": "Psalm 49.",
+"divergence": "אָח 'brother' in 49.8; some Hebrew manuscripts reportedly read אַךְ 'surely' (reported; unverified).",
+"ambiguity": "עֲוֺן עֲקֵבַי (49.6): 'iniquity of my heels' or 'of those who supplant me'.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "כֹּפֶר",
+"gloss": "ransom"
+},
+{
+"lemma": "שַׁחַת",
+"gloss": "pit"
+},
+{
+"lemma": "עֹשֶׁר",
+"gloss": "riches"
+}
+]
+},
+{
+"id": "Ps.49.11a",
+"ref": "Ps.49.11",
+"end": "Ps.49.13",
+"heb": "כִּי יִרְאֶה חֲכָמִים יָמוּתוּ יַחַד כְּסִיל וָבַעַר יֹאבֵדוּ וְעָזְבוּ לַאֲחֵרִים חֵילָם … וְאָדָם בִּיקָר בַּל־יָלִין נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ",
+"gloss": "For he sees: wise men die; together the fool and the brute perish and leave their wealth to others … But man in honour does not lodge; he is like the beasts that perish.",
+"claim": "The psalmist states that the wise die like fools and leave their wealth to others, that their graves are their homes, and that man in his pomp does not endure but is like perishing beasts.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "wisdom poem with refrain",
+"criterion": "refrain וְאָדָם בִּיקָר … נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ"
+},
+"setting": "Psalm 49.",
+"links": [
+{
+"ref": "Ps.49.21",
+"type": "repetition",
+"note": "refrain אָדָם בִּיקָר … נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ (בַּל־יָלִין / וְלֹא יָבִין)",
+"to": [
+"Ps.49.21a"
+]
+}
+],
+"divergence": "49.12 קִרְבָּם 'their inward (thought)'; LXX and Syriac reportedly read קִבְרָם 'their graves' (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "כְּסִיל",
+"gloss": "fool"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "beast"
+},
+{
+"lemma": "יְקָר",
+"gloss": "honour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.49.11a -> Ps.49.21: בַּל־יָלִין"
+]
+},
+{
+"id": "Ps.49.14a",
+"ref": "Ps.49.14",
+"end": "Ps.49.15",
+"heb": "זֶה דַרְכָּם כֵּסֶל לָמוֹ וְאַחֲרֵיהֶם בְּפִיהֶם יִרְצוּ סֶלָה … כַּצֹּאן לִשְׁאוֹל שַׁתּוּ מָוֶת יִרְעֵם וַיִּרְדּוּ בָם יְשָׁרִים לַבֹּקֶר וצירם לְבַלּוֹת שְׁאוֹל מִזְּבֻל לוֹ",
+"gloss": "This is their way, folly to them, and after them they delight in their mouth. Selah. Like sheep they are appointed to Sheol; death shepherds them …",
+"claim": "The psalmist states that the way of the self-confident is folly, and that like sheep they are appointed to Sheol with death as shepherd, while the upright rule over them in the morning.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "wisdom poem",
+"criterion": "nominal clause and similes"
+},
+"setting": "Psalm 49.",
+"divergence": "Ketiv וצירם / qere וְצוּרָם in 49.15 (reported; unverified).",
+"flag": {
+"reason": "49.15b (מִזְּבֻל לוֹ, לְבַלּוֹת) is syntactically obscure."
+},
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "כֶּסֶל",
+"gloss": "folly"
+},
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+}
+]
+},
+{
+"id": "Ps.49.16a",
+"ref": "Ps.49.16",
+"end": "Ps.49.16",
+"heb": "אַךְ־אֱלֹהִים יִפְדֶּה נַפְשִׁי מִיַּד־שְׁאוֹל כִּי יִקָּחֵנִי סֶלָה",
+"gloss": "But God will redeem my soul from the hand of Sheol, for he will take me. Selah.",
+"claim": "The psalmist declares that God will redeem his life from the power of Sheol and will take him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "wisdom poem (confession of trust)",
+"criterion": "אַךְ contrast with first-person object"
+},
+"setting": "Psalm 49.",
+"links": [
+{
+"ref": "Gen.5.24",
+"type": "callback",
+"note": "לָקַח 'take' used of God taking (כִּי־לָקַח אֹתוֹ אֱלֹהִים)",
+"to": [
+"Gen.5.21a"
+]
+}
+],
+"ambiguity": "What 'he will take me' entails (rescue or reception) is not specified.",
+"keyTerms": [
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+}
+]
+},
+{
+"id": "Ps.49.17a",
+"ref": "Ps.49.17",
+"end": "Ps.49.20",
+"heb": "אַל־תִּירָא כִּי־יַעֲשִׁר אִישׁ כִּי־יִרְבֶּה כְּבוֹד בֵּיתוֹ … כִּי לֹא בְמוֹתוֹ יִקַּח הַכֹּל לֹא־יֵרֵד אַחֲרָיו כְּבוֹדוֹ",
+"gloss": "Do not fear when a man grows rich, when the glory of his house increases. For in his death he will take nothing; his glory will not go down after him.",
+"claim": "The psalmist tells the hearer not to fear the rich, since at death they take nothing and their glory does not follow, and they go to their fathers' generation never to see light.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "the hearer (singular)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "wisdom admonition",
+"criterion": "prohibitive אַל־תִּירָא with כִּי grounds"
+},
+"setting": "Psalm 49.",
+"keyTerms": [
+{
+"lemma": "עָשַׁר",
+"gloss": "become rich"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "אוֹר",
+"gloss": "light"
+}
+]
+},
+{
+"id": "Ps.49.21a",
+"ref": "Ps.49.21",
+"end": "Ps.49.21",
+"heb": "אָדָם בִּיקָר וְלֹא יָבִין נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ",
+"gloss": "Man in honour, and does not understand, is like the beasts that perish.",
+"claim": "The psalmist concludes that man in his pomp who lacks understanding is like perishing beasts.",
+"speaker": {
+"type": "human",
+"name": "psalmist (sons of Korah per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "refrain",
+"criterion": "variant repetition of 49.13"
+},
+"setting": "Close of Psalm 49.",
+"links": [
+{
+"ref": "Ps.49.13",
+"type": "repetition",
+"note": "refrain with וְלֹא יָבִין for בַּל־יָלִין",
+"to": [
+"Ps.49.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בִּין",
+"gloss": "understand"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "beast"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.49.21a -> Ps.49.13: וְלֹא יָבִין"
+]
+},
+{
+"id": "Ps.50.1a",
+"ref": "Ps.50.1",
+"end": "Ps.50.1",
+"heb": "מִזְמוֹר לְאָסָף",
+"gloss": "A psalm of/for Asaph.",
+"claim": "The superscription assigns the psalm to Asaph.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 50.",
+"keyTerms": [
+{
+"lemma": "אָסָף",
+"gloss": "Asaph"
+},
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.50.1b",
+"ref": "Ps.50.1",
+"end": "Ps.50.3",
+"heb": "אֵל אֱלֹהִים יְהוָה דִּבֶּר וַיִּקְרָא־אָרֶץ מִמִּזְרַח־שֶׁמֶשׁ עַד־מְבֹאוֹ … מִצִּיּוֹן מִכְלַל־יֹפִי אֱלֹהִים הוֹפִיעַ … יָבֹא אֱלֹהֵינוּ וְאַל־יֶחֱרַשׁ אֵשׁ־לְפָנָיו תֹּאכֵל וּסְבִיבָיו נִשְׂעֲרָה מְאֹד",
+"gloss": "El, God, YHWH has spoken and called the earth from the rising of the sun to its going. From Zion, perfection of beauty, God has shone forth. Our God comes and does not keep silent; fire before him devours, and around him it storms greatly.",
+"claim": "The psalmist declares that El, God, YHWH has spoken and summoned the earth, has shone forth from Zion, and comes with devouring fire and storm, not keeping silent.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "theophany report",
+"criterion": "perfects and imperfects of divine coming"
+},
+"setting": "Opening of a divine lawsuit.",
+"links": [
+{
+"ref": "Deut.33.2",
+"type": "callback",
+"note": "הוֹפִיעַ 'shone forth' of God's coming",
+"to": [
+"Deut.33.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+},
+{
+"lemma": "הוֹפִיעַ",
+"gloss": "shine forth"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Ps.50.4a",
+"ref": "Ps.50.4",
+"end": "Ps.50.6",
+"heb": "יִקְרָא אֶל־הַשָּׁמַיִם מֵעָל וְאֶל־הָאָרֶץ לָדִין עַמּוֹ … אִסְפוּ־לִי חֲסִידָי כֹּרְתֵי בְרִיתִי עֲלֵי־זָבַח … וַיַּגִּידוּ שָׁמַיִם צִדְקוֹ כִּי־אֱלֹהִים שֹׁפֵט הוּא סֶלָה",
+"gloss": "He calls to the heavens above and to the earth to judge his people: Gather to me my faithful ones, cutters of my covenant over sacrifice. And the heavens declare his righteousness, for God, he is judge. Selah.",
+"claim": "The psalmist states that God summons heaven and earth to judge His people and calls for His faithful who made a covenant with Him by sacrifice to be gathered; the heavens declare His righteousness, for God is judge.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "heavens and earth",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "covenant lawsuit",
+"criterion": "summons of heaven and earth as witnesses; quoted divine command"
+},
+"setting": "Divine court scene.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדִין עַמּוֹ",
+"gloss": "to judge his people",
+"class": "purpose",
+"who": "God's; purpose of the summons"
+}
+],
+"links": [
+{
+"ref": "Deut.32.1",
+"type": "callback",
+"note": "heavens and earth summoned (הַשָּׁמַיִם … הָאָרֶץ) as witnesses",
+"to": [
+"Deut.32.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דִּין",
+"gloss": "judge"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "חָסִיד",
+"gloss": "faithful one"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Ps.50.7a",
+"ref": "Ps.50.7",
+"end": "Ps.50.7",
+"heb": "שִׁמְעָה עַמִּי וַאֲדַבֵּרָה יִשְׂרָאֵל וְאָעִידָה בָּךְ אֱלֹהִים אֱלֹהֶיךָ אָנֹכִי",
+"gloss": "Hear, my people, and I will speak; Israel, and I will testify against you: God, your God, am I.",
+"claim": "God declares to Israel that He will speak and testify against them, identifying Himself: 'God, your God, am I'.",
+"speaker": {
+"type": "god",
+"name": "God (אֵל אֱלֹהִים יְהוָה)",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "Israel ('my people')",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine speech (lawsuit)",
+"criterion": "first-person divine speech with self-identification formula"
+},
+"setting": "Divine lawsuit against Israel.",
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "self-identification אָנֹכִי … אֱלֹהֶיךָ",
+"to": [
+"Exod.20.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עוּד",
+"gloss": "testify"
+},
+{
+"lemma": "אָנֹכִי",
+"gloss": "I"
+},
+{
+"lemma": "עַם",
+"gloss": "people"
+}
+]
+},
+{
+"id": "Ps.50.8a",
+"ref": "Ps.50.8",
+"end": "Ps.50.13",
+"heb": "לֹא עַל־זְבָחֶיךָ אוֹכִיחֶךָ וְעוֹלֹתֶיךָ לְנֶגְדִּי תָמִיד … כִּי־לִי כָל־חַיְתוֹ־יָעַר בְּהֵמוֹת בְּהַרְרֵי־אָלֶף … אִם־אֶרְעַב לֹא־אֹמַר לָךְ כִּי־לִי תֵבֵל וּמְלֹאָהּ … הַאוֹכַל בְּשַׂר אַבִּירִים וְדַם עַתּוּדִים אֶשְׁתֶּה",
+"gloss": "Not for your sacrifices do I reprove you, and your burnt offerings are before me continually … For mine is every beast of the forest, the cattle on a thousand hills … If I were hungry I would not tell you, for mine is the world and its fullness. Do I eat the flesh of bulls or drink the blood of goats?",
+"claim": "God declares that He does not reprove Israel over sacrifices, that He will take no bull or goat because all animals and the world are His, and that He neither hungers nor eats flesh nor drinks blood.",
+"speaker": {
+"type": "god",
+"name": "God (אֵל אֱלֹהִים יְהוָה)",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine speech (lawsuit)",
+"criterion": "first-person divine speech with rhetorical question"
+},
+"setting": "Divine lawsuit.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־לִי כָל־חַיְתוֹ־יָעַר",
+"gloss": "for mine is every beast of the forest",
+"class": "causal",
+"who": "God's stated reason for not taking bulls"
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "עוֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "תֵּבֵל",
+"gloss": "world"
+},
+{
+"lemma": "רָעֵב",
+"gloss": "hunger"
+}
+]
+},
+{
+"id": "Ps.50.14a",
+"ref": "Ps.50.14",
+"end": "Ps.50.15",
+"heb": "זְבַח לֵאלֹהִים תּוֹדָה וְשַׁלֵּם לְעֶלְיוֹן נְדָרֶיךָ … וּקְרָאֵנִי בְּיוֹם צָרָה אֲחַלֶּצְךָ וּתְכַבְּדֵנִי",
+"gloss": "Sacrifice to God thanksgiving, and pay to the Most High your vows. And call me in the day of trouble; I will rescue you, and you will honour me.",
+"claim": "God commands Israel to offer thanksgiving and pay vows to the Most High, and to call on Him in trouble, promising rescue so that they may honour Him.",
+"speaker": {
+"type": "god",
+"name": "God (אֵל אֱלֹהִים יְהוָה)",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "divine instruction",
+"criterion": "imperatives followed by first-person promise"
+},
+"setting": "Divine lawsuit.",
+"keyTerms": [
+{
+"lemma": "תּוֹדָה",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "חָלַץ",
+"gloss": "rescue"
+},
+{
+"lemma": "כָּבַד",
+"gloss": "honour"
+}
+]
+},
+{
+"id": "Ps.50.16a",
+"ref": "Ps.50.16",
+"end": "Ps.50.21",
+"heb": "וְלָרָשָׁע אָמַר אֱלֹהִים מַה־לְּךָ לְסַפֵּר חֻקָּי וַתִּשָּׂא בְרִיתִי עֲלֵי־פִיךָ … וְאַתָּה שָׂנֵאתָ מוּסָר וַתַּשְׁלֵךְ דְּבָרַי אַחֲרֶיךָ … אִם־רָאִיתָ גַנָּב וַתִּרֶץ עִמּוֹ וְעִם מְנָאֲפִים חֶלְקֶךָ … אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת־אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ",
+"gloss": "And to the wicked God said: What is it to you to recount my statutes and take my covenant on your mouth? And you hate discipline and cast my words behind you. If you saw a thief, you ran with him, and with adulterers is your portion … These you have done and I kept silent; you thought I was altogether like you; I will reprove you and set it in order before your eyes.",
+"claim": "God tells the wicked that they have no right to recite His statutes or covenant since they hate discipline, discard His words, join thieves and adulterers, slander their brother, and mistook His silence for likeness to them; He will reprove them.",
+"speaker": {
+"type": "god",
+"name": "God (אֵל אֱלֹהִים יְהוָה)",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "the wicked",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the wicked",
+"ref": "Ps.50.16",
+"note": "hates discipline, casts God's words behind, keeps company with thieves and adulterers, slanders his brother"
+}
+],
+"subject": [
+"law",
+"god_nature",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "divine speech (indictment)",
+"criterion": "narrative introduction וְלָרָשָׁע אָמַר with second-person accusations"
+},
+"setting": "Divine lawsuit.",
+"links": [
+{
+"ref": "Exod.20.14",
+"type": "callback",
+"note": "roots גנב 'steal' and נאף 'commit adultery' (לֹא תִנְאָף, לֹא תִגְנֹב)",
+"to": [
+"Exod.20.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "יָכַח",
+"gloss": "reprove"
+}
+]
+}
+]

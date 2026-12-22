@@ -1,0 +1,198 @@
+{
+ "unit": "Matt-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Matt.23.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "καθάρισον πρῶτον τὸ ἐντός orders two actions in time ('first'); a sequence word is not comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Matt.23.25a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "scribes and Pharisees",
+     "ref": "Matt.23.25",
+     "note": "ὑποκριταί, hypocrites"
+    },
+    {
+     "evaluator": "Jesus",
+     "of": "the Pharisee",
+     "ref": "Matt.23.26",
+     "note": "Φαρισαῖε τυφλέ, blind Pharisee"
+    }
+   ],
+   "reason": "ὑποκριταί stands in the entry's own verse; the evaluation cited Matt 23:13, outside the entry's range."
+  },
+  {
+   "op": "set",
+   "id": "Matt.23.25a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα γένηται καὶ τὸ ἐκτὸς ⸀αὐτοῦ καθαρόν.",
+     "gloss": "so that the outside of it also may become clean",
+     "class": "purpose",
+     "who": "the addressee (Pharisee) commanded by Jesus"
+    }
+   ],
+   "reason": "The purposes excerpt dropped the edition's variant sign and so was not verbatim; it now reproduces 23:26 as printed."
+  },
+  {
+   "op": "set",
+   "id": "Matt.23.27a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "scribes and Pharisees",
+     "ref": "Matt.23.27",
+     "note": "ὑποκριταί, hypocrites"
+    }
+   ],
+   "reason": "ὑποκριταί stands in the entry's own verse; the evaluation cited Matt 23:13, outside the entry's range."
+  },
+  {
+   "op": "set",
+   "id": "Matt.23.29a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jesus",
+     "of": "scribes and Pharisees",
+     "ref": "Matt.23.29",
+     "note": "ὑποκριταί, hypocrites"
+    },
+    {
+     "evaluator": "Jesus",
+     "of": "scribes and Pharisees",
+     "ref": "Matt.23.33",
+     "note": "ὄφεις γεννήματα ἐχιδνῶν, snakes, offspring of vipers"
+    }
+   ],
+   "reason": "ὑποκριταί stands in the entry's own verse; the evaluation cited Matt 23:13, outside the entry's range."
+  },
+  {
+   "op": "rmlink",
+   "id": "Matt.24.6a",
+   "ref": "Isa.19.2",
+   "reason": "Matthew's ἔθνος ἐπὶ ἔθνος καὶ βασιλεία ἐπὶ βασιλείαν shares no word with the Greek OT of Isa 19:2 (πόλις ἐπὶ πόλιν καὶ νομὸς ἐπὶ νομόν); a parallel construction alone is not shared wording."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.24.6a",
+   "ref": "Dan.2.28",
+   "note": "'δεῖ γὰρ γενέσθαι'; the Greek OT of Dan 2:28 in Theodotion (Swete) has 'ἃ δεῖ γενέσθαι ἐπʼ ἐσχάτων τῶν ἡμερῶν'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Matt.24.6a",
+   "field": "flag",
+   "value": {
+    "reason": "The echo of Dan 2:28 rests on the two words δεῖ γενέσθαι and is not marked as a quotation."
+   },
+   "reason": "The Greek wording has now been checked, and the Isaiah link has been removed; the remaining uncertainty is stated."
+  },
+  {
+   "op": "set",
+   "id": "Matt.24.23a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "ὥστε ⸀πλανῆσαι εἰ δυνατὸν καὶ τοὺς ἐκλεκτούς·",
+     "gloss": "so as to mislead, if possible, even the elect",
+     "class": "purpose",
+     "who": "false christs and false prophets"
+    }
+   ],
+   "reason": "The purposes excerpt dropped the edition's variant sign and so was not verbatim; it now reproduces 24:24 as printed."
+  },
+  {
+   "op": "set",
+   "id": "Matt.24.23a",
+   "field": "ambiguity",
+   "value": "ὥστε πλανῆσαι (24:24) may express purpose or result. The saying on the corpse and eagles/vultures (24:28) is not applied explicitly.",
+   "reason": "The result reading of ὥστε with the infinitive was not disclosed beside the purpose classification."
+  },
+  {
+   "op": "set",
+   "id": "Matt.25.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐπὶ ὀλίγα … ἐπὶ πολλῶν contrasts few and many; a size contrast is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.26.39a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐχ ὡς ἐγὼ θέλω ἀλλ’ ὡς σύ is a plain 'not X but Y' antithesis; the note's 'places the Father's will above his own' supplied a ranking the wording does not state."
+  },
+  {
+   "op": "set",
+   "id": "Matt.27.9a",
+   "field": "claim",
+   "value": "The narrator states that the purchase fulfilled what was spoken through Jeremiah the prophet: 'They took the thirty silver pieces, the price of the one priced, whom they priced from the sons of Israel (ἀπὸ υἱῶν Ἰσραήλ), and gave them for the potter's field, as the Lord directed me.'",
+   "reason": "Matt 27:9 reads ὃν ἐτιμήσαντο ἀπὸ υἱῶν Ἰσραήλ, a partitive phrase that the claim had smoothed into an agent ('by the sons of Israel'); the entry's gloss already renders it literally."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.27.9a",
+   "ref": "Zech.11.13",
+   "note": "Matthew 'τὰ τριάκοντα ἀργύρια', 'τὴν τιμὴν τοῦ τετιμημένου' and 'εἰς τὸν ἀγρὸν τοῦ κεραμέως'; Hebrew 'הַיְקָר אֲשֶׁר יָקַרְתִּי', 'שְׁלֹשִׁים הַכֶּסֶף' and 'אֶל־הַיּוֹצֵר' (the potter); Greek OT (Swete) 'τοὺς τριάκοντα ἀργυροῦς' and 'εἰς τὸ χωνευτήριον' (the furnace). Matthew agrees with neither exactly and is nearer the Hebrew in 'potter'.",
+   "reason": "The note gave Greek nouns in lexical form (κεραμεύς, τιμή) and pointed the Hebrew as הַכָּסֶף where the verse has הַכֶּסֶף; the Hebrew and the Septuagint of Swete have now been checked and are quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "Matt.27.9a",
+   "field": "flag",
+   "value": {
+    "reason": "The quotation is attributed to Jeremiah but its wording is closest to Zechariah 11:12-13."
+   },
+   "reason": "The wording comparison has now been checked in the Hebrew and in the Septuagint of Swete; the attribution question remains."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.24.29a",
+   "ref": "Isa.34.4",
+   "note": "Stars falling and the powers of heaven: Matthew 'οἱ ἀστέρες πεσοῦνται' and 'αἱ δυνάμεις τῶν οὐρανῶν'; Greek OT (Swete) 'πᾶσαι αἱ δυνάμεις τῶν οὐρανῶν' and 'πάντα τὰ ἄστρα πεσεῖται'; Hebrew 'כָּל־צְבָא הַשָּׁמַיִם'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.24.29a",
+   "ref": "Zech.12.12",
+   "note": "Matthew 'κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς'; Greek OT (Swete) 'καὶ κόψεται ἡ γῆ κατὰ φυλὰς φυλάς' (printed under 12:11 in the digital text); Hebrew 'וְסָפְדָה הָאָרֶץ מִשְׁפָּחוֹת מִשְׁפָּחוֹת'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.26.31a",
+   "ref": "Zech.13.7",
+   "note": "Matthew 'Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα'; Hebrew 'הַךְ אֶת־הָרֹעֶה וּתְפוּצֶיןָ הַצֹּאן' (imperative 'strike'); Greek OT (Swete) 'πατάξατε τοὺς ποιμένας καὶ ἐκσπάσατε τὰ πρόβατα'. Matthew's first-person future agrees with neither the Hebrew imperative nor the Greek imperative.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Matt.26.31a",
+   "field": "flag",
+   "value": null,
+   "reason": "The Zechariah wording, the only matter flagged, has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.27.39a",
+   "ref": "Ps.22.8",
+   "note": "Matthew 'κινοῦντες τὰς κεφαλὰς αὐτῶν'; Hebrew 'יָנִיעוּ רֹאשׁ'; Greek OT (Swete, Ps 21:8) 'ἐκίνησαν κεφαλήν'; shared lemmas.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  }
+ ],
+ "unitemised": []
+}

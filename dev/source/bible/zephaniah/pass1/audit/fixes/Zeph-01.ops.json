@@ -1,0 +1,124 @@
+{
+ "unit": "Zeph-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Zeph.1.7a",
+   "ref": "Hab.2.20",
+   "note": "Hab 2.20 הַס מִפָּנָיו כָּל־הָאָרֶץ; Zeph 1.7 הַס מִפְּנֵי אֲדֹנָי יְהוִה (same call to silence before YHWH, מִפָּנָיו / מִפְּנֵי)",
+   "reason": "Hab 2.20 reads מִפָּנָיו, not מִפְּנֵי; the note now quotes the actual form in Habakkuk beside Zephaniah's."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.1.7a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "those who leap over the threshold",
+     "ref": "Zeph.1.9",
+     "note": "הַמְמַלְאִים בֵּית אֲדֹנֵיהֶם חָמָס וּמִרְמָה: they fill their masters' house with violence and deceit"
+    }
+   ],
+   "reason": "The text charges with filling their masters' house with violence and deceit only those who leap over the threshold (1.9); the officials and the king's sons of 1.8 are named for punishment without that charge, and the old evaluation lumped them together."
+  },
+  {
+   "op": "nochange",
+   "id": "Zeph.1.7a",
+   "finding": "Zeph.1.7a: typed speaker god although 1.7 is third-person prophetic speech.",
+   "reason": "The entry's ambiguity field already records that the speaker shifts from the prophet (1.7) to YHWH (1.8), and the claim separates the voices; the typing god follows the divine first-person speech that makes up most of the range (1.8-9), so no further change is made."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.1.17a",
+   "field": "claim",
+   "value": "YHWH declares he will bring distress on people so that they walk like the blind because they sinned against him, and their blood will be poured out like dust and their flesh like dung; the prophet adds that neither silver nor gold will save them in the day of YHWH's wrath, when the fire of his jealousy devours the whole earth and he makes an end, indeed a sudden (or terrifying) end, of all its inhabitants.",
+   "reason": "The claim left out 1.17b (וְשֻׁפַּךְ דָּמָם כֶּעָפָר וּלְחֻמָם כַּגְּלָלִים) and the qualifier אַךְ־נִבְהָלָה of 1.18."
+  },
+  {
+   "op": "nochange",
+   "id": "Zeph.1.17a",
+   "finding": "Zeph.1.18 (ENG): 'He will make and end' should read 'an end'; the same slip is in the source file.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.2.1a",
+   "field": "claim",
+   "value": "The prophet summons the nation לֹא נִכְסָף ('not longing' or 'unashamed') to gather before the decree takes effect and the day of YHWH's anger comes, and calls the humble of the land who do his justice to seek YHWH, righteousness and humility, that perhaps they may be hidden on that day.",
+   "reason": "The gloss renders לֹא נִכְסָף 'not longing' while the claim said 'unashamed'; the claim now gives both senses, as the flagged word allows."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.2.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "Moab and Ammon",
+     "ref": "Zeph.2.8",
+     "note": "אֲשֶׁר חֵרְפוּ אֶת־עַמִּי וַיַּגְדִּילוּ עַל־גְּבוּלָם: they reproached my people and boasted against their border"
+    }
+   ],
+   "reason": "The evaluation was credited to YHWH at 2.10, a verse the entry's own ambiguity note gives to a third-person voice; YHWH's own verdict stands in 2.8, where the evaluation is now placed."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.5a",
+   "field": "claim",
+   "value": "The prophet declares that YHWH in the city's midst is righteous, does no wrong and gives his justice every morning without fail, yet the unjust knows no shame; YHWH says he cut off nations and expected the city would fear him and accept discipline, but its people eagerly corrupted all their deeds.",
+   "reason": "The claim left out 3.5b, וְלֹא־יוֹדֵעַ עַוָּל בֹּשֶׁת."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.5a",
+   "field": "ambiguity",
+   "value": "3.5 speaks of YHWH in the third person (the prophet's voice); divine first-person speech begins at 3.6 (הִכְרַתִּי).",
+   "reason": "The entry is typed god although 3.5 speaks of YHWH in the third person; the shift of voice is now disclosed, as the entry's own evaluation already attributes 3.5 to Zephaniah."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.9a",
+   "field": "claim",
+   "value": "YHWH declares that he will give the peoples a pure speech so that all may call on his name and serve him together, and that from beyond the rivers of Cush עֲתָרַי בַּת־פוּצַי ('my suppliants, the daughter of my scattered ones') will bring his offering, or will be brought as his offering.",
+   "reason": "3.10 may make the suppliants the bringers or the thing brought (עֲתָרַי … יוֹבִלוּן מִנְחָתִי); the old claim settled it without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.9a",
+   "field": "ambiguity",
+   "value": "In 3.10 עֲתָרַי בַּת־פוּצַי may be the subject of יוֹבִלוּן ('my suppliants will bring my offering') or its object in apposition to מִנְחָתִי ('they will bring my suppliants as my offering').",
+   "reason": "Records the open syntax of 3.10."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.9a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה",
+     "gloss": "for all of them to call on the name of YHWH",
+     "class": "purpose",
+     "who": "YHWH (aim of purifying the peoples' lip)"
+    },
+    {
+     "marker": "other",
+     "heb": "לְעָבְדוֹ שְׁכֶם אֶחָד",
+     "gloss": "to serve him with one shoulder",
+     "class": "purpose",
+     "who": "YHWH (aim of purifying the peoples' lip)"
+    }
+   ],
+   "reason": "The form criterion names the purpose infinitives לִקְרֹא and לְעָבְדוֹ, but the purposes field was empty."
+  },
+  {
+   "op": "set",
+   "id": "Zeph.3.11a",
+   "field": "claim",
+   "value": "YHWH declares that on that day the city will not be shamed for all its deeds by which it transgressed against him, for he will remove its proud exulters from its midst and it will no more be haughty on his holy mountain; he will leave a humble and poor people who take refuge in his name; the remnant of Israel will do no wrong, speak no lies, and lie down with none to frighten them.",
+   "reason": "The claim left out אֲשֶׁר פָּשַׁעַתְּ בִּי and merged the removal of the proud from the city's midst with the separate clause וְלֹא־תוֹסִפִי לְגָבְהָה עוֹד בְּהַר קָדְשִׁי."
+  }
+ ],
+ "unitemised": []
+}

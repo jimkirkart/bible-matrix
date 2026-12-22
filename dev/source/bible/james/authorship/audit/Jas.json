@@ -1,0 +1,28 @@
+{
+ "book": "Jas",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Origen, the earliest writer reported to cite James by name as Scripture (e.g. Commentary on John 19.23: 'the epistle current under the name of James'), is missing although the brief lists Origen as a tier-4 witness and the record flags the point. The early papyri (P20, P23, third century) are also not recorded. Without them the record offers no terminus for the letter's existence before Eusebius.",
+   "evidence": "witnesses[] (Josephus, Eusebius 2.23 and 3.25, Muratorian silence, Jerome); unresolved[0] and [1].",
+   "proposed_fix": "Add Origen with exact references and link, and P20/P23 with their palaeographic dates."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[1]",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: the pseudonymity position (62..None) has no upper bound, although Origen (c. AD 230-250) and the third-century papyri would supply one once recorded. The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[1].link",
+   "problem": "Link contains a space: 'https://biblia.com/books/icc-james/p 28'.",
+   "evidence": "Link inspection.",
+   "proposed_fix": "Encode or replace with the URL as returned by search."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,840 @@
+{
+ "book": "Ruth",
+ "name": "Ruth",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Ruth 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+1%3A1&version=NASB",
+   "states": "'Now it came about in the days when the judges governed, that there was a famine in the land.'",
+   "bearing": "The setting named by the text: the period of the judges. The phrasing looks back on that period as past (inference)."
+  },
+  {
+   "ref": "Ruth 1:4",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+1%3A4&version=NASB",
+   "states": "Mahlon and Chilion 'took for themselves Moabite women as wives; the name of the one was Orpah and the name of the other Ruth'.",
+   "bearing": "Ruth's Moabite origin is stated repeatedly (1:22; 2:2, 6, 21; 4:5, 10)."
+  },
+  {
+   "ref": "Ruth 4:7",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+4%3A7&version=NASB",
+   "states": "'Now this was the custom in former times in Israel concerning the redemption and the exchange of land to confirm any matter: a man removed his sandal and gave it to another.'",
+   "bearing": "Direct internal evidence that the narrator writes for readers to whom the custom had to be explained, at a distance from the events."
+  },
+  {
+   "ref": "Ruth 4:12",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+4%3A12&version=NASB",
+   "states": "'May your house be like the house of Perez whom Tamar bore to Judah.'",
+   "bearing": "Links the story to Gen 38."
+  },
+  {
+   "ref": "Ruth 4:17",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+4%3A17&version=NASB",
+   "states": "The neighbour women 'named him Obed. He is the father of Jesse, the father of David.'",
+   "bearing": "Names David; the narrative cannot have been completed in this form before David was known (inference)."
+  },
+  {
+   "ref": "Ruth 4:18",
+   "link": "https://www.biblegateway.com/passage/?search=Ruth+4%3A18&version=NASB",
+   "states": "4:18-22: 'Now these are the generations of Perez: to Perez was born Hezron ... and to Jesse, David was born.'",
+   "bearing": "A ten-name genealogy ending with David; it does not name Solomon or any later king."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1Chr 2:5",
+   "link": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A5&version=NASB",
+   "states": "1 Chr 2:5-15 gives the line Perez - Hezron - Ram - Amminadab - Nahshon - Salma - Boaz - Obed - Jesse - David.",
+   "bearing": "Parallel genealogy agreeing with Ruth 4:18-22; does not mention Ruth."
+  },
+  {
+   "ref": "Matt 1:5",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+1%3A5&version=NASB",
+   "states": "'Salmon was the father of Boaz by Rahab, Boaz was the father of Obed by Ruth, and Obed the father of Jesse.'",
+   "bearing": "Names Ruth in the genealogy of Jesus; the canon's only explicit reference to Ruth outside her book."
+  },
+  {
+   "ref": "Luke 3:32",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+3%3A32&version=NASB",
+   "states": "'... the son of Jesse, the son of Obed, the son of Boaz, the son of Salmon, the son of Nahshon.'",
+   "bearing": "Agrees with the line of Ruth 4:18-22."
+  },
+  {
+   "ref": "Deut 23:3 (MT 23:4)",
+   "link": "https://www.biblegateway.com/passage/?search=Deuteronomy+23%3A3&version=NASB",
+   "states": "'No Ammonite or Moabite shall enter the assembly of the LORD; none of their descendants, even to the tenth generation.'",
+   "bearing": "The law concerning Moabites against which Ruth's inclusion is read; recorded as a tension, not resolved."
+  },
+  {
+   "ref": "Neh 13:1",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+13%3A1&version=NASB",
+   "states": "Neh 13:1-3, 23-27 and Ezra 9-10 apply the exclusion of Moabites and oppose marriages with foreign women.",
+   "bearing": "Post-exilic texts with which some scholars correlate Ruth (see scholarship); Ruth does not refer to them."
+  },
+  {
+   "ref": "Gen 38:29",
+   "link": "https://www.biblegateway.com/passage/?search=Genesis+38%3A29&version=NASB",
+   "states": "Perez born to Tamar and Judah (Gen 38:27-30).",
+   "bearing": "The genealogy of Ruth 4:18 begins from this birth."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "'Samuel wrote the book which bears his name and the Book of Judges and Ruth.'",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Hagiographa: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles (order as given in the COJS rendering; the halakhah.com Soncino page as fetched reads 'Prophets' in the slot where the other rendering has Proverbs, apparently a transcription error on that page). Job is not placed first, though earlier, because 'we do not begin with a record of suffering'; Ruth also records suffering, but 'a suffering with a sequel' of happiness.",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote Psalms; Moses wrote his book, the portion of Balaam and Job; Samuel wrote his book, Judges and Ruth; Hezekiah and his colleagues wrote Isaiah, Proverbs, Song of Songs and Ecclesiastes; Jeremiah wrote his book, Kings and Lamentations.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170",
+   "states": "Lists 'Joshua the son of Nun, Judges, Ruth, four of Kingdoms', i.e. Ruth after Judges. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately.",
+   "direct_or_inference": "Direct",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "'Judges and Ruth, among them in one book, Saphateim': Ruth counted with Judges as one book.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel-Kings), as summarised in the encyclopedia article",
+   "tier": 5,
+   "date": "c. AD 391",
+   "states": "Counts Judges as including Ruth among the Prophets, while noting that 'some include Ruth and Lamentations amongst the Hagiographa'.",
+   "direct_or_inference": "Direct (as summarised; Jerome's Latin not opened in Pass 1)",
+   "link": "https://en.wikipedia.org/wiki/Prologus_Galeatus",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 5.318-337",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "'Now after the death of Samson, Eli the high priest was governor of the Israelites. Under him, when the country was afflicted with a famine', Elimelech of Bethlehem went to Moab (5.318). Josephus closes: 'I was therefore obliged to relate this history of Ruth, because I had a mind to demonstrate the power of God', who can raise people of ordinary parentage to dignity, as he did David (5.337).",
+   "direct_or_inference": "Direct (setting under Eli; Josephus' stated reason for telling the story)",
+   "link": "https://lexundria.com/j_aj/5.318-5.337/wst",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Early post-exilic / early Persian (late 6th to early 5th century BC); purpose to counter an exclusivist view of outsiders by showing that 'a foreigner can reasonably measure up to the standard of a true Israelite'; the evidence is acknowledged inconclusive.",
+   "holders": "E. Allen Jones III (Bible and Interpretation, 2017)",
+   "basis": "Mixture of archaic and late linguistic forms (inconclusive); legal customs; contrast with Ezra 9:1-4 and Neh 13:1-3; intertextual echoes of Genesis.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Monarchic period: political apology for David (Gow, 1992); also Nielsen (1997); didactic text (E. F. Campbell, Anchor Bible, 1975).",
+   "holders": "M. D. Gow; K. Nielsen; E. F. Campbell (as surveyed by Jones)",
+   "basis": "David's ancestry and its political use; narrative features.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Exilic period.",
+   "holders": "C. Frevel (1992); T. Linafelt (1999) (as surveyed by Jones)",
+   "basis": "As surveyed; detail not given on the page.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Post-exilic period.",
+   "holders": "Y. Zakovitch (1990); T. C. Eskenazi and T. Frymer-Kensky (JPS, 2011) (as surveyed by Jones)",
+   "basis": "As surveyed; detail not given on the page.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Maccabean period.",
+   "holders": "E. Zenger (1992) (as surveyed by Jones)",
+   "basis": "As surveyed; detail not given on the page.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Date and purpose undetermined: 'no single piece of evidence definitively determines the date'.",
+   "holders": "J. Schipper (Anchor Yale Bible, 2016) (as quoted by Jones)",
+   "basis": "Assessment of all the dating arguments.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "position": "Authorship and date surveys from evangelical reference works (returned by search).",
+   "holders": "Asbury Bible Commentary; Zondervan Academic blog; Encyclopedia of the Bible",
+   "basis": "Surveys.",
+   "tier": 6,
+   "link": "https://www.biblegateway.com/resources/asbury-bible-commentary/i-authorship-and-date",
+   "verified": "fetched; reference-work page (Asbury Bible Commentary, Ruth, 'Authorship and Date')"
+  }
+ ],
+ "conflicts": [
+  "Baba Bathra 14b: Samuel wrote Ruth. Ruth 4:17-22 names David without the title king; Samuel anointed David (1 Sam 16:13) and died before David reigned (1 Sam 25:1). Whether the genealogy presupposes David's kingship or fame is not stated; no conflict is established by the text itself.",
+  "Position in the canon: Baba Bathra 14b places Ruth first among the Writings; Melito lists it after Judges; Origen counts Judges and Ruth as one book; Jerome counts it with Judges but notes that some place it among the Hagiographa.",
+  "Deut 23:3 (MT 23:4) excludes Moabites from the assembly 'to the tenth generation'; Ruth the Moabitess is received into Israel and becomes David's great-grandmother (4:13-17). The book does not cite Deut 23:3.",
+  "Scholarly dates range from the early monarchy (Gow, Nielsen, Campbell) through the exile (Frevel, Linafelt) and the post-exilic period (Zakovitch; Eskenazi and Frymer-Kensky; Jones) to the Maccabean era (Zenger); Schipper judges the date undetermined.",
+  "Ruth 1:1 sets the story 'in the days when the judges governed' without naming a judge; Josephus (Ant. 5.318) places it under Eli, after Samson's death. The specification is Josephus' own; recorded, not resolved."
+ ],
+ "author": {
+  "summary": "Not named in the book; Baba Bathra 14b: Samuel",
+  "detail": "Ruth names no author and contains no statement about its own writing. No other canonical text names its author. Baba Bathra 14b states that 'Samuel wrote the book which bears his name and the Book of Judges and Ruth'. The book names David without the title king (4:17, 22); on the canon's own account Samuel anointed David (1 Sam 16:13) and died before David reigned (1 Sam 25:1), so the naming of David falls within Samuel's lifetime. Whether the genealogy presupposes David's kingship is not stated, and no conflict with the tradition is established by the text. Finding: author Not established; Samuel is a rabbinic attribution (Jewish tradition) without support in scripture."
+ },
+ "composition_date": {
+  "summary": "Not established; no earlier than David's birth (4:17-22) and at a distance from the events (4:7); scholarly proposals from the early monarchy to the Maccabean period",
+  "detail": "The text's own indicators: it looks back on 'the days when the judges governed' (1:1); it explains an old custom 'in former times' (4:7); it names David as the end of the line (4:17, 22) and no later king. These set a lower limit no earlier than David's birth and imply distance from the events, without fixing a date. Baba Bathra's Samuel attribution would place it in Samuel's lifetime. Named scholarship spans the monarchy (Gow 1992; Nielsen 1997; Campbell 1975), the exile (Frevel 1992; Linafelt 1999), the post-exilic period (Zakovitch 1990; Eskenazi and Frymer-Kensky 2011; Jones 2017) and the Maccabean period (Zenger 1992); Schipper (2016) holds it undetermined. The envelope is the span of these positions."
+ },
+ "original_audience": {
+  "summary": "Not established: no addressee named; 4:7 shows readers who needed an old Israelite custom explained",
+  "detail": "Ruth addresses no reader. The explanation in 4:7 shows that its first readers were Israelites at a distance from the custom described, and the closing genealogy (4:17-22) presumes readers interested in David's ancestry. Who they were depends on the date, which is not established: a Davidic-monarchic audience (Gow, Campbell), an exilic audience, or a post-exilic community debating foreign marriage (Jones; Zakovitch) are proposals, not testimony. Later readers include the Matthean genealogy's audience (Matt 1:5), recorded separately.",
+  "basis": "direct (4:7; 4:17-22) for features of the audience; identification of the audience is inference"
+ },
+ "purpose_then": {
+  "summary": "No purpose clause; the narrative ends by tracing the line from Perez through Boaz and Ruth to David (4:17-22)",
+  "detail": "Ruth states no purpose. Its own emphases are: the LORD's dealing with Naomi (1:20-21; 4:14-15); Ruth's loyalty (1:16-17) and Boaz's blessing on one who sought refuge under the LORD's wings (2:12); the legal process of redemption at the gate (4:1-12); and the birth of Obed, ancestor of David (4:17-22). Proposals that it was written as an apology for David's Moabite ancestry, or as a counter to the exclusion of foreigners in Ezra-Nehemiah, are scholarly inferences recorded under scholarship."
+ },
+ "function_in_corpus": {
+  "summary": "Supplies David's ancestry (4:17-22; 1 Chr 2:5-15) and Ruth's place in the genealogy of Jesus (Matt 1:5); positioned after Judges (Melito, Origen, Jerome) or before Psalms (Baba Bathra)",
+  "detail": "The canon uses Ruth's line in the genealogies of David (1 Chr 2:5-15) and of Jesus (Matt 1:5, naming Ruth; Luke 3:32). Its arrangement is witnessed two ways: after Judges, fitting its opening 'in the days when the judges governed' (Melito; Origen counts Judges-Ruth as one book; Jerome), and at the head of the Writings before Psalms (Baba Bathra 14b), where the order is explained by the book's suffering 'with a sequel' of happiness. Beyond these uses the canon gives no explicit indication of the book's function."
+ },
+ "certainty": [
+  {
+   "claim": "The book names no author.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Samuel wrote Ruth.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Direct (Baba Bathra), no support in scripture",
+   "confidence": "Low"
+  },
+  {
+   "claim": "The narrator writes at a distance from the events.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (4:7) with inference",
+   "confidence": "High"
+  },
+  {
+   "claim": "The book was completed no earlier than David's birth.",
+   "tiers": "scripture",
+   "direct_or_inference": "Inference from 4:17-22",
+   "confidence": "High"
+  },
+  {
+   "claim": "Date of composition.",
+   "tiers": "scripture; early versions and Jewish tradition; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Josephus, Antiquities 5.318-337 opened and quoted on 2026-12-11 (see witnesses): he sets the story under Eli's governorship, a setting the book itself does not name; resolved as to the reading.",
+  "Frederic Bush (WBC 1996) on linguistic dating of Ruth, and Robert Hubbard (NICOT 1988): secure links and quote positions before attributing.",
+  "LXX placement of Ruth after Judges: confirm from codex evidence (Vaticanus, Alexandrinus) with links.",
+  "Reading of Ruth at Shavuot (tractate Soferim): locate and cite before recording.",
+  "Relation between Ruth 4:18-22 and 1 Chr 2:5-15 (direction of dependence).",
+  "Whether Ruth's genealogy (ten names) is original to the book or an appendix: named scholarship needed."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Setting named by the text: 'the days when the judges governed' (1:1), three generations before David (4:17). Josephus specifies Eli's governorship without years. Absolute years are the analyst's conventional reckoning; the dated positions span c. 1380 to 1050 BC. An undated position leaves the lane open.",
+   "positions": [
+    {
+     "label": "Period of the judges (1:1), conventional span; years: analyst's reckoning (conventional span)",
+     "from": -1380,
+     "to": -1050,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Three generations before David (Obed - Jesse - David, 4:17), inference from David's conventional birth c. 1040 BC; years: analyst's reckoning",
+     "from": -1150,
+     "to": -1100,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "Under Eli the high priest, after Samson's death (Josephus, Ant. 5.318); years not given by the source",
+     "from": null,
+     "to": null,
+     "tiers": "first-century writers"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": null,
+   "basis": "Not established. Positions: Samuel's lifetime (Baba Bathra) and the named scholarly proposals from the monarchy to the Maccabean period (Gow to Zenger); Schipper (2016) holds the date undetermined, which leaves the lane open on both sides. The dated positions alone span c. 1100 to 134 BC.",
+   "positions": [
+    {
+     "label": "Samuel wrote Ruth (Baba Bathra 14b); years: analyst's reckoning of Samuel's lifetime (conventional)",
+     "from": -1100,
+     "to": -1015,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Monarchic period (Gow 1992; Nielsen 1997; Campbell 1975)",
+     "from": -1010,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exilic period (Frevel 1992; Linafelt 1999)",
+     "from": -586,
+     "to": -538,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Post-exilic (Zakovitch 1990; Eskenazi and Frymer-Kensky 2011)",
+     "from": -538,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Early Persian, late 6th-early 5th c. (Jones 2017)",
+     "from": -530,
+     "to": -450,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Maccabean period (Zenger 1992)",
+     "from": -167,
+     "to": -134,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Undetermined (Schipper 2016)",
+     "from": null,
+     "to": null,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": null,
+   "basis": "Not established: the first readers follow the date of composition, which is Not established. The read lane mirrors the written positions.",
+   "positions": [
+    {
+     "label": "If Samuel's time (Baba Bathra 14b); years: analyst's reckoning",
+     "from": -1100,
+     "to": -1015,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Monarchic audience (Gow, Campbell)",
+     "from": -1010,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exilic or post-exilic community (Frevel, Linafelt, Zakovitch, Jones)",
+     "from": -586,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Maccabean audience (Zenger)",
+     "from": -167,
+     "to": -134,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Date undetermined (Schipper 2016): first audience not established",
+     "from": null,
+     "to": null,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named in the book; Baba Bathra 14b: Samuel; author Not established",
+  "certainty": "Author Unknown (Samuel: Jewish tradition only); date Contested (monarchic to Maccabean); written at a distance (4:7)",
+  "basis": "Ruth 1:1 (days of the judges), 4:7 (custom 'in former times'), 4:17-22 (genealogy to David, without the title king); 1 Chr 2:5-15; Matt 1:5; Baba Bathra 14b (Samuel wrote Ruth; Ruth first in the Writings); Melito and Origen (Ruth with Judges); Josephus Ant. 5.318-337 (under Eli); scholarship surveyed by Jones 2017.",
+  "audience": "Not established: no addressee; 4:7 implies Israelite readers distant from the custom; genealogy presumes interest in David",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Samuel wrote the book which bears his name and the Book of Judges and Ruth.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles (order as given in the COJS rendering; the halakhah.com Soncino page as fetched reads 'Prophets' in the slot where the other … Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Joshua the son of Nun, Judges, Ruth, four of Kingdoms', i.e. Ruth after Judges. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Judges and Ruth, among them in one book, Saphateim': Ruth counted with Judges as one book. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel-Kings), as summarised in the encyclopedia article (c. AD 391). Source type: early versions and Jewish tradition. Counts Judges as including Ruth among the Prophets, while noting that 'some include Ruth and Lamentations amongst the Hagiographa'. Evidence: Direct (as summarised; Jerome's Latin not opened in Pass 1).",
+    "link": "https://en.wikipedia.org/wiki/Prologus_Galeatus",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 5.318-337 (c. AD 93-94). Source type: first-century writers. 'Now after the death of Samson, Eli the high priest was governor of the Israelites. Under him, when the country was afflicted with a famine', Elimelech of Bethlehem went to Moab (5.318). Josephus closes: 'I was therefore obliged to relate this history of … Evidence: Direct (setting under Eli; Josephus' stated reason for telling the story).",
+    "link": "https://lexundria.com/j_aj/5.318-5.337/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Early post-exilic / early Persian (late 6th to early 5th century BC); purpose to counter an exclusivist view of outsiders by showing that 'a foreigner can reasonably measure up to the standard of a … Held by: E. Allen Jones III (Bible and Interpretation, 2017). Basis: Mixture of archaic and late linguistic forms (inconclusive); legal customs; contrast with Ezra 9:1-4 and Neh 13:1-3; intertextual echoes of Genesis.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Monarchic period: political apology for David (Gow, 1992); also Nielsen (1997); didactic text (E. F. Campbell, Anchor Bible, 1975). Held by: M. D. Gow; K. Nielsen; E. F. Campbell (as surveyed by Jones). Basis: David's ancestry and its political use; narrative features.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Exilic period. Held by: C. Frevel (1992); T. Linafelt (1999) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Post-exilic period. Held by: Y. Zakovitch (1990); T. C. Eskenazi and T. Frymer-Kensky (JPS, 2011) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Maccabean period. Held by: E. Zenger (1992) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Date and purpose undetermined: 'no single piece of evidence definitively determines the date'. Held by: J. Schipper (Anchor Yale Bible, 2016) (as quoted by Jones). Basis: Assessment of all the dating arguments.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Authorship and date surveys from evangelical reference works (returned by search). Held by: Asbury Bible Commentary; Zondervan Academic blog; Encyclopedia of the Bible. Basis: Surveys.",
+    "link": "https://www.biblegateway.com/resources/asbury-bible-commentary/i-authorship-and-date",
+    "verified": "fetched; reference-work page (Asbury Bible Commentary, Ruth, 'Authorship and Date')"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "The book names no author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Samuel wrote Ruth.: confidence Low; Direct (Baba Bathra), no support in scripture; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The narrator writes at a distance from the events.: confidence High; Direct (4:7) with inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "The book was completed no earlier than David's birth.: confidence High; Inference from 4:17-22; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Contested; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: 'the days when the judges governed' (1:1), three generations before David (4:17). Josephus specifies Eli's governorship without years. Absolute years are the analyst's conventional reckoning; the dated positions span c. 1380 to 1050 BC. An undated position leaves the lane open. Positions: Period of the judges (1:1), conventional span; years: analyst's reckoning (conventional span) (1380–1050 BC; scripture); Three generations before David (Obed - Jesse - David, 4:17), inference from David's conventional birth c. 1040 BC; years: analyst's reckoning (1150–1100 BC; scripture (inference)); Under Eli the high priest, after Samson's death (Josephus, Ant. 5.318); years not given by the source (not established; first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: Samuel's lifetime (Baba Bathra) and the named scholarly proposals from the monarchy to the Maccabean period (Gow to Zenger); Schipper (2016) holds the date undetermined, which leaves the lane open on both sides. The dated positions alone span c. 1100 to 134 BC. Positions: Samuel wrote Ruth (Baba Bathra 14b); years: analyst's reckoning of Samuel's lifetime (conventional) (1100–1015 BC; early versions and Jewish tradition); Monarchic period (Gow 1992; Nielsen 1997; Campbell 1975) (1010–586 BC; modern critical scholarship); Exilic period (Frevel 1992; Linafelt 1999) (586–538 BC; modern critical scholarship); Post-exilic (Zakovitch 1990; Eskenazi and Frymer-Kensky 2011) (538–332 BC; modern critical scholarship); Early Persian, late 6th-early 5th c. (Jones 2017) (530–450 BC; modern critical scholarship); Maccabean period (Zenger 1992) (167–134 BC; modern critical scholarship); Undetermined (Schipper 2016) (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: Not established: the first readers follow the date of composition, which is Not established. The read lane mirrors the written positions. Positions: If Samuel's time (Baba Bathra 14b); years: analyst's reckoning (1100–1015 BC; early versions and Jewish tradition); Monarchic audience (Gow, Campbell) (1010–586 BC; modern critical scholarship); Exilic or post-exilic community (Frevel, Linafelt, Zakovitch, Jones) (586–332 BC; modern critical scholarship); Maccabean audience (Zenger) (167–134 BC; modern critical scholarship); Date undetermined (Schipper 2016): first audience not established (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (4:7; 4:17-22) for features of the audience; identification of the audience is inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: not established. First received: not established."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (Soncino, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Baba Bathra 14b-15a, The Order of Scripture (COJS)",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito's list (Eusebius, EH 4.26), bible-researcher.com",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Prologus Galeatus (encyclopedia article)",
+   "link": "https://en.wikipedia.org/wiki/Prologus_Galeatus",
+   "verified": "fetched"
+  },
+  {
+   "title": "E. Allen Jones III, The Book of Ruth: Origin and Purpose (Bible and Interpretation)",
+   "link": "https://bibleinterp.arizona.edu/node/3446",
+   "verified": "fetched"
+  },
+  {
+   "title": "Asbury Bible Commentary, Ruth: Authorship and Date",
+   "link": "https://www.biblegateway.com/resources/asbury-bible-commentary/i-authorship-and-date",
+   "verified": "search"
+  },
+  {
+   "title": "Encyclopedia of the Bible, Book of Ruth",
+   "link": "https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Book-Ruth",
+   "verified": "search"
+  },
+  {
+   "title": "Josephus, Antiquities 5.318-337 (Whiston), lexundria",
+   "link": "https://lexundria.com/j_aj/5.318-5.337/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[0]; author.detail; certainty[1]",
+   "change": "The asserted tension between the Samuel attribution and the David genealogy withdrawn; conflicts[0] restated per the auditor; certainty[1] 'in tension with 4:17-22 and 1 Sam 25:1' -> 'no support in scripture'.",
+   "reason": "Ruth 4:17, 22 names David without the title king and Samuel anointed David (1 Sam 16:13); the tension existed only on an assumption the text does not state, and was constructed by the analyst."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "canonical_testimony[3].ref; conflicts[2]",
+   "change": "'Deut 23:3' -> 'Deut 23:3 (MT 23:4)'",
+   "reason": "English and Masoretic numbering differ."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[6]; unresolved[0]; conflicts",
+   "change": "Josephus, Ant. 5.318-337 fetched and quoted with link; Pass 2 item resolved; his placement under Eli added to conflicts.",
+   "reason": "The witness had no link and was unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3c, 3e",
+   "field": "timeline (then, written, read)",
+   "change": "Added Josephus' undated Eli setting to then; mirrored Schipper's undetermined position in read; labels mark conventional years as the analyst's reckoning; lanes recomputed with open bounds.",
+   "reason": "An open position leaves the lane open; read mirrors written."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "author.detail; tiers fields",
+   "change": "'rabbinic attribution (tier 5)' rewritten; bare tier numbers replaced by tier names in 20 tiers fields.",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.then.from/to",
+   "change": "-1380..-1050 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.written.from/to",
+   "change": "-1100..-134 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.read.from/to",
+   "change": "-1100..-134 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].verified",
+   "change": "\"search\" -> \"fetched; reference-work page (Asbury Bible Commentary, Ruth, 'Authorship and Date')\"",
+   "reason": "The page states that Jewish tradition credits Samuel but that the book is 'best to accept ... as anonymous', reports suggested dates 'ranging from 950 b.c. to late in the postexilic period', and judges the language to point to a pre-exilic date; it covers the Asbury Bible Commentary only, not the Zondervan Academic blog or the Encyclopedia of the Bible also named as holders."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; Baba Bathra 14b: Samuel",
+  "audience": "Not established: no addressee named; 4:7 shows readers who needed an old Israelite custom explained",
+  "purpose": "No purpose clause; the narrative ends by tracing the line from Perez through Boaz and Ruth to David (4:17-22)",
+  "function": "Supplies David's ancestry (4:17-22; 1 Chr 2:5-15) and Ruth's place in the genealogy of Jesus (Matt 1:5); positioned after Judges (Melito, Origen, Jerome) or before Psalms (Baba Bathra)",
+  "dates": "Events: not established. Written: not established. First received: not established.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Samuel wrote the book which bears his name and the Book of Judges and Ruth.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Hagiographa: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles (order as given in the COJS rendering; the halakhah.com Soncino page as fetched reads 'Prophets' in the slot where the other … Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Joshua the son of Nun, Judges, Ruth, four of Kingdoms', i.e. Ruth after Judges. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Judges and Ruth, among them in one book, Saphateim': Ruth counted with Judges as one book. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel-Kings), as summarised in the encyclopedia article (c. AD 391). Source type: early versions and Jewish tradition. Counts Judges as including Ruth among the Prophets, while noting that 'some include Ruth and Lamentations amongst the Hagiographa'. Evidence: Direct (as summarised; Jerome's Latin not opened in Pass 1).",
+    "link": "https://en.wikipedia.org/wiki/Prologus_Galeatus",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 5.318-337 (c. AD 93-94). Source type: first-century writers. 'Now after the death of Samson, Eli the high priest was governor of the Israelites. Under him, when the country was afflicted with a famine', Elimelech of Bethlehem went to Moab (5.318). Josephus closes: 'I was therefore obliged to relate this history of … Evidence: Direct (setting under Eli; Josephus' stated reason for telling the story).",
+    "link": "https://lexundria.com/j_aj/5.318-5.337/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Early post-exilic / early Persian (late 6th to early 5th century BC); purpose to counter an exclusivist view of outsiders by showing that 'a foreigner can reasonably measure up to the standard of a … Held by: E. Allen Jones III (Bible and Interpretation, 2017). Basis: Mixture of archaic and late linguistic forms (inconclusive); legal customs; contrast with Ezra 9:1-4 and Neh 13:1-3; intertextual echoes of Genesis.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Monarchic period: political apology for David (Gow, 1992); also Nielsen (1997); didactic text (E. F. Campbell, Anchor Bible, 1975). Held by: M. D. Gow; K. Nielsen; E. F. Campbell (as surveyed by Jones). Basis: David's ancestry and its political use; narrative features.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Exilic period. Held by: C. Frevel (1992); T. Linafelt (1999) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Post-exilic period. Held by: Y. Zakovitch (1990); T. C. Eskenazi and T. Frymer-Kensky (JPS, 2011) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Maccabean period. Held by: E. Zenger (1992) (as surveyed by Jones). Basis: As surveyed; detail not given on the page.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Date and purpose undetermined: 'no single piece of evidence definitively determines the date'. Held by: J. Schipper (Anchor Yale Bible, 2016) (as quoted by Jones). Basis: Assessment of all the dating arguments.",
+    "link": "https://bibleinterp.arizona.edu/node/3446",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Authorship and date surveys from evangelical reference works (returned by search). Held by: Asbury Bible Commentary; Zondervan Academic blog; Encyclopedia of the Bible. Basis: Surveys.",
+    "link": "https://www.biblegateway.com/resources/asbury-bible-commentary/i-authorship-and-date",
+    "verified": "fetched; reference-work page (Asbury Bible Commentary, Ruth, 'Authorship and Date')"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "The book names no author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Samuel wrote Ruth.: confidence Low; Direct (Baba Bathra), no support in scripture; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The narrator writes at a distance from the events.: confidence High; Direct (4:7) with inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "The book was completed no earlier than David's birth.: confidence High; Inference from 4:17-22; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Contested; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: 'the days when the judges governed' (1:1), three generations before David (4:17). Josephus specifies Eli's governorship without years. Absolute years are the analyst's conventional reckoning; the dated positions span c. 1380 to 1050 BC. An undated position leaves the lane open. Positions: Period of the judges (1:1), conventional span; years: analyst's reckoning (conventional span) (1380–1050 BC; scripture); Three generations before David (Obed - Jesse - David, 4:17), inference from David's conventional birth c. 1040 BC; years: analyst's reckoning (1150–1100 BC; scripture (inference)); Under Eli the high priest, after Samson's death (Josephus, Ant. 5.318); years not given by the source (not established; first-century writers)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Positions: Samuel's lifetime (Baba Bathra) and the named scholarly proposals from the monarchy to the Maccabean period (Gow to Zenger); Schipper (2016) holds the date undetermined, which leaves the lane open on both sides. The dated positions alone span c. 1100 to 134 BC. Positions: Samuel wrote Ruth (Baba Bathra 14b); years: analyst's reckoning of Samuel's lifetime (conventional) (1100–1015 BC; early versions and Jewish tradition); Monarchic period (Gow 1992; Nielsen 1997; Campbell 1975) (1010–586 BC; modern critical scholarship); Exilic period (Frevel 1992; Linafelt 1999) (586–538 BC; modern critical scholarship); Post-exilic (Zakovitch 1990; Eskenazi and Frymer-Kensky 2011) (538–332 BC; modern critical scholarship); Early Persian, late 6th-early 5th c. (Jones 2017) (530–450 BC; modern critical scholarship); Maccabean period (Zenger 1992) (167–134 BC; modern critical scholarship); Undetermined (Schipper 2016) (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: Not established: the first readers follow the date of composition, which is Not established. The read lane mirrors the written positions. Positions: If Samuel's time (Baba Bathra 14b); years: analyst's reckoning (1100–1015 BC; early versions and Jewish tradition); Monarchic audience (Gow, Campbell) (1010–586 BC; modern critical scholarship); Exilic or post-exilic community (Frevel, Linafelt, Zakovitch, Jones) (586–332 BC; modern critical scholarship); Maccabean audience (Zenger) (167–134 BC; modern critical scholarship); Date undetermined (Schipper 2016): first audience not established (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (4:7; 4:17-22) for features of the audience; identification of the audience is inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

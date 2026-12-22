@@ -1,0 +1,196 @@
+{
+ "unit": "2Kgs-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Kgs.2.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'פִּי־שְׁנַיִם בְּרוּחֲךָ' asks for a double share, a quantity; the text sets nothing over anything by comparative or superlative wording. The ranking and the bracketed note claiming normalization to a ranking of the text's own were unfounded."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.5.20a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field called 'חֲרִטִים' (5:23) a hapax, which is false: the same noun occurs at Isa 3:22 ('וְהָחֲרִיטִים'). The remark is lexical in any case, not a textual variant, so the field is cleared."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.2.19a",
+   "ref": "Exod.15.26",
+   "note": "'רִפִּאתִי' (2Kgs 2:21) and 'וַיֵּרָפוּ' (2Kgs 2:22) / 'רֹפְאֶךָ' (Exod 15:26); shared root רפא, YHWH as the one who heals",
+   "reason": "Exod 15:26 speaks of YHWH as 'רֹפְאֶךָ' (healer of you), not as healer of waters; the sweetening of the waters stands in 15:25 with a different verb. The note now quotes the actual forms and says shared root."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.1.5a",
+   "ref": "2Kgs.1.3",
+   "note": "'הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל' (2Kgs 1:3, repeated at 1:6); the death sentence that the messengers also repeat stands at 1:4",
+   "reason": "The words 'כִּי מוֹת תָּמוּת' quoted for 2Kgs 1:3 stand at 1:4 and 1:6, not in 1:3. The note now quotes only what 1:3 and 1:6 share."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.1.17a",
+   "ref": "2Kgs.3.1",
+   "reason": "The link rests on a conflict between the two synchronisms, with no shared wording and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.3.1a",
+   "ref": "2Kgs.1.17",
+   "reason": "The link rests on a conflict between the two synchronisms, with no shared wording and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.2.1a",
+   "ref": "Gen.5.24",
+   "reason": "The link rests on the common verb לקח alone ('לֹקֵחַ' / 'לָקַח') and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.4.1a",
+   "ref": "1Kgs.17.14",
+   "reason": "The link rests on the common noun 'שֶׁמֶן' alone and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.13.14a",
+   "ref": "1Kgs.20.26",
+   "reason": "The link rests on the place name Aphek alone and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.9.21a",
+   "ref": "1Kgs.21.29",
+   "reason": "The link rests on no shared wording at all and on theme; the text draws no connection to the cited passage. A link with no shared wording and no connection drawn by the text is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Kgs.8.16a",
+   "ref": "2Sam.7.15",
+   "reason": "2Sam 7:15 shares no wording with 2Kgs 8:19 and contains no promise of a lamp ('נִיר'). The back-reference made by 'כַּאֲשֶׁר אָמַר־לוֹ' is carried by the existing link to 1Kgs 11:36, which has the lamp wording."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.9.30a",
+   "ref": "1Kgs.16.31",
+   "note": "'כִּי בַת־מֶלֶךְ הִיא' (2Kgs 9:34) / 'אִיזֶבֶל בַּת־אֶתְבַּעַל מֶלֶךְ צִידֹנִים' (1Kgs 16:31)",
+   "reason": "1Kgs 16:31 reads 'בַּת־אֶתְבַּעַל מֶלֶךְ', not 'בַּת־מֶלֶךְ' as the note quoted. The note now quotes each verse as it stands."
+  },
+  {
+   "op": "renote",
+   "id": "2Kgs.10.28a",
+   "ref": "1Kgs.12.28",
+   "note": "'עֶגְלֵי הַזָּהָב' (2Kgs 10:29) / 'שְׁנֵי עֶגְלֵי זָהָב' (1Kgs 12:28); the placing at Bethel and Dan follows at 1Kgs 12:29",
+   "reason": "Bethel and Dan, cited for 1Kgs 12:28, stand in 12:29. The note now quotes the calves, which 12:28 contains, and names 12:29 for the places."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.3.4a",
+   "field": "claim",
+   "value": "The narrator states that Mesha king of Moab, a sheep-breeder, rendered to the king of Israel a hundred thousand lambs and a hundred thousand rams, wool; that he rebelled after Ahab's death; and that Jehoram mustered Israel and enlisted Jehoshaphat, choosing the route through the wilderness of Edom.",
+   "reason": "The former claim settled 'צָמֶר' as the wool of the rams only, whereas the Hebrew sets 'צָמֶר' after both numbers without a construct link. The claim now keeps the text's own order."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.3.4a",
+   "field": "ambiguity",
+   "value": "'צָמֶר' (3:4) stands after both numbers without a construct link; it may describe the whole tribute (wool of lambs and rams) or the rams only.",
+   "reason": "The ambiguity of the apposition was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.9.10a",
+   "field": "claim",
+   "value": "The narrator states that the young prophet fled; one of Jehu's fellow officers asked whether all was well and why this madman had come to him; when Jehu reported the oracle, they spread their garments beneath him, blew the shofar and proclaimed him king.",
+   "reason": "In 9:11 a single speaker asks ('וַיֹּאמֶר לוֹ'), not the officers together. The claim now follows the singular verb."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.9.10a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "one of Jehu's fellow officers",
+     "of": "the young prophet",
+     "ref": "2Kgs.9.11",
+     "note": "calls him הַמְשֻׁגָּע הַזֶּה, this madman"
+    }
+   ],
+   "reason": "The evaluation is spoken by one officer ('וַיֹּאמֶר לוֹ', 9:11), not by the officers together."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.7.9a",
+   "field": "flag",
+   "value": {
+    "reason": "7:13 contains a duplicated clause in MT (ketiv ההמון), making the sentence of the king's servant syntactically difficult."
+   },
+   "reason": "The speaker of 7:13 is 'אֶחָד מֵעֲבָדָיו', one of the king's servants, not an officer."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.10.28a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "יַעַן אֲשֶׁר־הֱטִיבֹתָ לַעֲשׂוֹת הַיָּשָׁר בְּעֵינַי",
+     "gloss": "because you have done well in doing what is right in my eyes",
+     "class": "causal",
+     "who": "YHWH's"
+    }
+   ],
+   "reason": "In 10:30 YHWH gives his reason with 'יַעַן אֲשֶׁר־הֱטִיבֹתָ'. The parallel יַעַן clause of 1:16 is recorded in purposes at 2Kgs.1.13a, so this one is entered too for consistency."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.5.5a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held observations, not textual variants: that the unit of the gold is unnamed and that the letter is cited from 'וְעַתָּה'. The unnamed unit is moved to the ambiguity field; the letter remark is not a variant and is dropped."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.5.5a",
+   "field": "ambiguity",
+   "value": "The king of Israel is unnamed in this episode; the unit of 'שֵׁשֶׁת אֲלָפִים זָהָב' (5:5) is not named.",
+   "reason": "The unnamed unit of the gold is an open point of the wording, so it belongs in the ambiguity field rather than in the divergence field."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.11.13a",
+   "field": "divergence",
+   "value": "11:15 ketiv 'המיאות', qere 'הַמֵּאוֹת' (as recorded in the OSHB WLC).",
+   "reason": "The form 'הָרָצִין' (11:13) is a morphological observation, not a textual variant, and is removed from the field; the qere of 11:15 is now stated."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.9.4a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held no variant: it observed the doubled noun of the transmitted text and added an unsourced, unflagged report that it is 'often read as dittography'. The observation is moved to the ambiguity field without the unsourced report."
+  },
+  {
+   "op": "set",
+   "id": "2Kgs.9.4a",
+   "field": "ambiguity",
+   "value": "'הַנַּעַר הַנַּעַר הַנָּבִיא' (9:4) repeats the noun; the text does not show whether the doubling is deliberate apposition or a slip.",
+   "reason": "The doubled noun is a feature of the transmitted wording whose sense is open; it is recorded here rather than as a variant."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.4.22a",
+   "finding": "ENG 2Kgs.4.27 'hath not told Me'; 2Kgs.12.19 'Jehoash king Judah'; 2Kgs.12.17 'it was the priests'",
+   "reason": "The English display lines belong to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entries' own fields do not repeat the slips, so no entry needs a change."
+  },
+  {
+   "op": "nochange",
+   "id": "2Kgs.1.13a",
+   "finding": "ENG 2Kgs.1.16 'whether thou art gone up'; 2Kgs.2.11 'assunder'",
+   "reason": "The English display lines belong to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entries' own fields do not repeat the slips, so no entry needs a change."
+  }
+ ],
+ "unitemised": []
+}

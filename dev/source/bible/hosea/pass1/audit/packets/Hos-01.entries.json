@@ -1,0 +1,4030 @@
+[
+{
+"id": "Hos.1.1a",
+"ref": "Hos.1.1",
+"end": "Hos.1.1",
+"heb": "דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־הוֹשֵׁעַ בֶּן־בְּאֵרִי בִּימֵי עֻזִּיָּה יוֹתָם אָחָז יְחִזְקִיָּה מַלְכֵי יְהוּדָה וּבִימֵי יָרָבְעָם בֶּן־יוֹאָשׁ מֶלֶךְ יִשְׂרָאֵל",
+"gloss": "The word of YHWH which came to Hosea son of Beeri in the days of Uzziah, Jotham, Ahaz, Hezekiah, kings of Judah, and in the days of Jeroboam son of Joash, king of Israel",
+"claim": "The superscription states that what follows is the word of YHWH that came to Hosea son of Beeri, dated by the reigns of Uzziah, Jotham, Ahaz and Hezekiah of Judah and Jeroboam son of Joash of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "titular word-event formula with regnal dating"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Isa.1.1",
+"type": "formula",
+"note": "same Judahite regnal sequence עֻזִּיָּהוּ יוֹתָם אָחָז יְחִזְקִיָּהוּ מַלְכֵי יְהוּדָה",
+"to": [
+"Isa.1.1a"
+]
+},
+{
+"ref": "Mic.1.1",
+"type": "formula",
+"note": "דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל ... בִּימֵי",
+"to": [
+"Mic.1.1a"
+]
+}
+],
+"metaCandidate": "Assyrian eponym chronology and inscriptions for Uzziah (Azariah), Ahaz (Tiglath-pileser III), Hezekiah (Sennacherib) and Jeroboam II (Samaria ostraca)",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "הוֹשֵׁעַ",
+"gloss": "Hosea"
+}
+]
+},
+{
+"id": "Hos.1.2a",
+"ref": "Hos.1.2",
+"end": "Hos.1.2",
+"heb": "תְּחִלַּת דִּבֶּר־יְהוָה בְּהוֹשֵׁעַ … לֵךְ קַח־לְךָ אֵשֶׁת זְנוּנִים וְיַלְדֵי זְנוּנִים כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה",
+"gloss": "The beginning of YHWH's speaking through Hosea ... Go, take for yourself a wife of whoredom and children of whoredom, for the land is utterly whoring away from following YHWH",
+"claim": "At the beginning of his speaking through Hosea, YHWH commands Hosea to take a wife of whoredom and children of whoredom, giving as reason that the land whores away from YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Hosea",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the land (Israel)",
+"ref": "Hos.1.2",
+"note": "whoring away from following YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol introduction of divine command with כִּי motive clause"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "זְנוּנִים",
+"gloss": "whoredom"
+},
+{
+"lemma": "זָנָה",
+"gloss": "to whore, be unfaithful"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife, woman"
+}
+]
+},
+{
+"id": "Hos.1.3a",
+"ref": "Hos.1.3",
+"end": "Hos.1.3",
+"heb": "וַיֵּלֶךְ וַיִּקַּח אֶת־גֹּמֶר בַּת־דִּבְלָיִם וַתַּהַר וַתֵּלֶד־לוֹ בֵּן",
+"gloss": "And he went and took Gomer daughter of Diblaim, and she conceived and bore him a son",
+"claim": "The narrator states that Hosea took Gomer daughter of Diblaim, who conceived and bore him a son.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "גֹּמֶר",
+"gloss": "Gomer"
+},
+{
+"lemma": "יָלַד",
+"gloss": "to bear"
+}
+]
+},
+{
+"id": "Hos.1.4a",
+"ref": "Hos.1.4",
+"end": "Hos.1.5",
+"heb": "קְרָא שְׁמוֹ יִזְרְעֶאל כִּי־עוֹד מְעַט וּפָקַדְתִּי אֶת־דְּמֵי יִזְרְעֶאל עַל־בֵּית יֵהוּא וְהִשְׁבַּתִּי מַמְלְכוּת בֵּית יִשְׂרָאֵל",
+"gloss": "Call his name Jezreel, for yet a little and I will visit the blood of Jezreel upon the house of Jehu and bring to an end the kingdom of the house of Israel",
+"claim": "YHWH commands the son be named Jezreel, because shortly he will punish the house of Jehu for the blood of Jezreel and end the kingdom of the house of Israel, breaking Israel's bow in the valley of Jezreel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Hosea",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "naming command with כִּי clause stating divine reason"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "2Kgs.10.11",
+"type": "callback",
+"note": "Jehu's killings בְּיִזְרְעֶאל of the house of Ahab; name Jezreel and house of Jehu",
+"to": [
+"2Kgs.10.10a"
+]
+}
+],
+"metaCandidate": "Assyrian records of the fall of the Jehu dynasty and Israel (Tiglath-pileser III; Jehu on the Black Obelisk of Shalmaneser III)",
+"keyTerms": [
+{
+"lemma": "יִזְרְעֶאל",
+"gloss": "Jezreel"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "to visit, punish"
+},
+{
+"lemma": "מַמְלָכוּת",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Hos.1.6a",
+"ref": "Hos.1.6",
+"end": "Hos.1.7",
+"heb": "קְרָא שְׁמָהּ לֹא רֻחָמָה כִּי לֹא אוֹסִיף עוֹד אֲרַחֵם אֶת־בֵּית יִשְׂרָאֵל … וְאֶת־בֵּית יְהוּדָה אֲרַחֵם וְהוֹשַׁעְתִּים בַּיהוָה אֱלֹהֵיהֶם וְלֹא אוֹשִׁיעֵם בְּקֶשֶׁת",
+"gloss": "Call her name Lo-Ruhamah, for I will no longer have compassion on the house of Israel ... but on the house of Judah I will have compassion and save them by YHWH their God, and not save them by bow",
+"claim": "YHWH names the daughter Lo-Ruhamah ('not pitied'), because he will no longer have compassion on Israel; but he will have compassion on Judah and save it by YHWH its God, not by bow, sword, war, horses or horsemen.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Hosea",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "naming command with כִּי clause"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "כִּי־נָשֹׂא אֶשָּׂא לָהֶם is uncertain: 'I will surely lift (forgive) them' sits oddly after the negation; 'take away' or an elliptical negation are possible readings."
+},
+"keyTerms": [
+{
+"lemma": "רָחַם",
+"gloss": "to have compassion"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "to save"
+}
+]
+},
+{
+"id": "Hos.1.8a",
+"ref": "Hos.1.8",
+"end": "Hos.1.9",
+"heb": "קְרָא שְׁמוֹ לֹא עַמִּי כִּי אַתֶּם לֹא עַמִּי וְאָנֹכִי לֹא־אֶהְיֶה לָכֶם",
+"gloss": "Call his name Lo-Ammi, for you are not my people and I am not 'I-will-be' to you",
+"claim": "After weaning Lo-Ruhamah Gomer bears a son; YHWH names him Lo-Ammi ('not my people'), because Israel is not his people and he is not 'ehyeh' to them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Hosea, for Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "naming command with כִּי clause; first-person divine self-statement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Exod.3.14",
+"type": "callback",
+"note": "אֶהְיֶה used as a divine self-designation",
+"to": [
+"Exod.3.13a"
+]
+}
+],
+"ambiguity": "Whether אֶהְיֶה here is a name ('I am not Ehyeh to you') or an ordinary verb ('I will not be yours') is left open by the syntax.",
+"keyTerms": [
+{
+"lemma": "עַם",
+"gloss": "people"
+},
+{
+"lemma": "הָיָה",
+"gloss": "to be"
+}
+]
+},
+{
+"id": "Hos.2.1a",
+"ref": "Hos.2.1",
+"end": "Hos.2.3",
+"heb": "וְהָיָה מִסְפַּר בְּנֵי־יִשְׂרָאֵל כְּחוֹל הַיָּם אֲשֶׁר לֹא־יִמַּד וְלֹא יִסָּפֵר … יֵאָמֵר לָהֶם בְּנֵי אֵל־חָי",
+"gloss": "And the number of the sons of Israel shall be like the sand of the sea, which cannot be measured or counted ... it shall be said to them, Sons of the living God",
+"claim": "It is declared that Israel will become numberless as the sand of the sea; where they were told 'not my people' they will be called 'sons of the living God'; Judah and Israel will gather under one head and go up from the land, for great is the day of Jezreel; they are to call their siblings 'my people' and 'pitied'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "promise reversing the sign-names; second-person plural imperative in 2.3"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Gen.32.13",
+"type": "repetition",
+"note": "כְּחוֹל הַיָּם אֲשֶׁר לֹא־יִסָּפֵר",
+"to": [
+"Gen.32.10a"
+]
+},
+{
+"ref": "Hos.1.9",
+"type": "back_reference",
+"note": "reverses לֹא עַמִּי",
+"to": [
+"Hos.1.8a"
+]
+},
+{
+"ref": "Rom.9.26",
+"type": "quotation",
+"note": "Paul quotes υἱοὶ θεοῦ ζῶντος",
+"to": [
+"Rom.9.25a"
+]
+}
+],
+"ambiguity": "The voice of 2.1-3 shifts between divine and prophetic; YHWH is spoken of in the third person (אֵל־חָי).",
+"keyTerms": [
+{
+"lemma": "חוֹל",
+"gloss": "sand"
+},
+{
+"lemma": "אֵל חַי",
+"gloss": "living God"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+}
+]
+},
+{
+"id": "Hos.2.4a",
+"ref": "Hos.2.4",
+"end": "Hos.2.7",
+"heb": "רִיבוּ בְאִמְּכֶם רִיבוּ כִּי־הִיא לֹא אִשְׁתִּי וְאָנֹכִי לֹא אִישָׁהּ … כִּי אָמְרָה אֵלְכָה אַחֲרֵי מְאַהֲבַי נֹתְנֵי לַחְמִי וּמֵימַי",
+"gloss": "Contend with your mother, contend, for she is not my wife and I am not her husband ... for she said, I will go after my lovers who give my bread and my water",
+"claim": "YHWH calls the children to contend with their mother, who is not his wife nor he her husband; she is to put away her whoredom or he will strip her and make her like a wilderness; he will not pity her children, for she whored, saying she would go after lovers who give her bread, water, wool, flax, oil and drink.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "the children (Israelites)",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the mother (Israel)",
+"ref": "Hos.2.7",
+"note": "she whored and acted shamefully"
+},
+{
+"evaluator": "God",
+"of": "her children",
+"ref": "Hos.2.6",
+"note": "children of whoredom"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "lawsuit speech (רִיבוּ) in marriage imagery with פֶּן threat"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"ambiguity": "The mother is not named; the speech applies marriage terms to Israel/the land.",
+"keyTerms": [
+{
+"lemma": "רִיב",
+"gloss": "to contend"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "מְאַהֵב",
+"gloss": "lover"
+}
+]
+},
+{
+"id": "Hos.2.8a",
+"ref": "Hos.2.8",
+"end": "Hos.2.9",
+"heb": "וְאָמְרָה אֵלְכָה וְאָשׁוּבָה אֶל־אִישִׁי הָרִאשׁוֹן כִּי טוֹב לִי אָז מֵעָתָּה",
+"gloss": "and she will say, I will go and return to my first husband, for it was better for me then than now",
+"claim": "YHWH declares he will hedge her way with thorns so that she cannot find her lovers; she will then say she will return to her first husband because it was better for her then than now.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "לָכֵן judgment announcement with quoted speech"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי טוֹב לִי אָז מֵעָתָּה",
+"note": "comparative: the woman judges her former state with her first husband better than her present"
+},
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "אִישׁ",
+"gloss": "husband"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good, better"
+}
+]
+},
+{
+"id": "Hos.2.10a",
+"ref": "Hos.2.10",
+"end": "Hos.2.11",
+"heb": "וְהִיא לֹא יָדְעָה כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר וְכֶסֶף הִרְבֵּיתִי לָהּ וְזָהָב עָשׂוּ לַבָּעַל",
+"gloss": "And she did not know that I gave her the grain and the new wine and the oil, and multiplied silver for her, and gold which they made for Baal",
+"claim": "YHWH states that she did not know it was he who gave her grain, wine and oil and silver and gold, which they used for Baal; therefore he will take back his grain, wine, wool and flax.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel (the wife)",
+"ref": "Hos.2.10",
+"note": "did not know that YHWH was the giver"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "accusation followed by לָכֵן announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "יָדַע",
+"gloss": "to know"
+},
+{
+"lemma": "דָּגָן",
+"gloss": "grain"
+},
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+}
+]
+},
+{
+"id": "Hos.2.12a",
+"ref": "Hos.2.12",
+"end": "Hos.2.15",
+"heb": "וְהִשְׁבַּתִּי כָּל־מְשׂוֹשָׂהּ חַגָּהּ חָדְשָׁהּ וְשַׁבַּתָּהּ … וְאֹתִי שָׁכְחָה נְאֻם־יְהוָה",
+"gloss": "and I will end all her joy, her feast, her new moon and her sabbath ... and me she forgot, declares YHWH",
+"claim": "YHWH declares he will expose her before her lovers, end her feasts, new moons, sabbaths and appointed times, lay waste her vines and figs, and punish her for the days of the Baals to whom she burned incense, because she went after her lovers and forgot him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel (the wife)",
+"ref": "Hos.2.15",
+"note": "went after her lovers and forgot YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "oracle",
+"criterion": "judgment announcement closed by נְאֻם־יְהוָה"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "to forget"
+}
+]
+},
+{
+"id": "Hos.2.16a",
+"ref": "Hos.2.16",
+"end": "Hos.2.17",
+"heb": "הִנֵּה אָנֹכִי מְפַתֶּיהָ וְהֹלַכְתִּיהָ הַמִּדְבָּר וְדִבַּרְתִּי עַל לִבָּהּ … וְאֶת־עֵמֶק עָכוֹר לְפֶתַח תִּקְוָה",
+"gloss": "Behold, I am alluring her and will lead her into the wilderness and speak to her heart ... and the valley of Achor as a door of hope",
+"claim": "YHWH declares he will allure her, lead her into the wilderness and speak tenderly to her, give back her vineyards and make the valley of Achor a door of hope; she will respond there as in her youth, the day she came up from Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "לָכֵן promise with hinneh-participle"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Josh.7.26",
+"type": "callback",
+"note": "עֵמֶק עָכוֹר named in the Achan account",
+"to": [
+"Josh.7.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּתָה",
+"gloss": "to allure"
+},
+{
+"lemma": "עָכוֹר",
+"gloss": "Achor"
+},
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Hos.2.18a",
+"ref": "Hos.2.18",
+"end": "Hos.2.20",
+"heb": "תִּקְרְאִי אִישִׁי וְלֹא־תִקְרְאִי־לִי עוֹד בַּעְלִי … וְכָרַתִּי לָהֶם בְּרִית בַּיּוֹם הַהוּא עִם־חַיַּת הַשָּׂדֶה",
+"gloss": "you will call me 'my husband' and no longer call me 'my Baal' ... and I will cut for them a covenant in that day with the beast of the field",
+"claim": "YHWH declares that in that day she will call him 'my husband' and not 'my Baal', the names of the Baals will be removed from her mouth, and he will make a covenant for them with beasts, birds and creeping things, break bow, sword and war from the land and make them lie down in safety.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "oracle",
+"criterion": "'in that day' eschatological promise with נְאֻם־יְהוָה"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "בַּעַל",
+"gloss": "Baal, master, husband"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+}
+]
+},
+{
+"id": "Hos.2.21a",
+"ref": "Hos.2.21",
+"end": "Hos.2.22",
+"heb": "וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים וְאֵרַשְׂתִּיךְ לִי בֶּאֱמוּנָה וְיָדַעַתְּ אֶת־יְהוָה",
+"gloss": "And I will betroth you to me forever, and betroth you to me in righteousness and justice and steadfast love and compassion, and betroth you to me in faithfulness, and you shall know YHWH",
+"claim": "YHWH declares he will betroth her to himself forever, in righteousness, justice, steadfast love, compassion and faithfulness, and she will know YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel (the wife)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "threefold repetition of וְאֵרַשְׂתִּיךְ"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "אָרַשׂ",
+"gloss": "to betroth"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+}
+]
+},
+{
+"id": "Hos.2.23a",
+"ref": "Hos.2.23",
+"end": "Hos.2.25",
+"heb": "אֶעֱנֶה אֶת־הַשָּׁמָיִם וְהֵם יַעֲנוּ אֶת־הָאָרֶץ … וְרִחַמְתִּי אֶת־לֹא רֻחָמָה וְאָמַרְתִּי לְלֹא־עַמִּי עַמִּי־אַתָּה וְהוּא יֹאמַר אֱלֹהָי",
+"gloss": "I will answer the heavens and they will answer the earth ... and I will have compassion on Lo-Ruhamah, and I will say to Lo-Ammi, You are my people, and he will say, My God",
+"claim": "YHWH declares that in that day he will answer the heavens, they the earth, the earth the grain, wine and oil, and these Jezreel; he will sow her for himself, pity Lo-Ruhamah and call Lo-Ammi 'my people', who will answer 'my God'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "oracle",
+"criterion": "chain of עָנָה clauses; reversal of names"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.1.6",
+"type": "back_reference",
+"note": "לֹא רֻחָמָה reversed",
+"to": [
+"Hos.1.6a"
+]
+},
+{
+"ref": "Hos.1.9",
+"type": "back_reference",
+"note": "לֹא עַמִּי reversed",
+"to": [
+"Hos.1.8a"
+]
+},
+{
+"ref": "Rom.9.25",
+"type": "quotation",
+"note": "Paul cites καλέσω τὸν οὐ λαόν μου λαόν μου",
+"to": [
+"Rom.9.25a"
+]
+},
+{
+"ref": "1Pet.2.10",
+"type": "quotation",
+"note": "οὐ λαὸς ... νῦν δὲ λαὸς θεοῦ",
+"to": [
+"1Pet.2.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָנָה",
+"gloss": "to answer"
+},
+{
+"lemma": "זָרַע",
+"gloss": "to sow"
+},
+{
+"lemma": "עַם",
+"gloss": "people"
+}
+]
+},
+{
+"id": "Hos.3.1a",
+"ref": "Hos.3.1",
+"end": "Hos.3.1",
+"heb": "לֵךְ אֱהַב־אִשָּׁה אֲהֻבַת רֵעַ וּמְנָאָפֶת כְּאַהֲבַת יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל וְהֵם פֹּנִים אֶל־אֱלֹהִים אֲחֵרִים",
+"gloss": "Go, love a woman loved by a companion and an adulteress, as YHWH loves the sons of Israel though they turn to other gods",
+"claim": "Hosea reports that YHWH told him again to love a woman who is loved by another and is an adulteress, just as YHWH loves Israel though they turn to other gods and love raisin cakes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea (first-person report)"
+},
+"addressee": "Hosea",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "sons of Israel",
+"ref": "Hos.3.1",
+"note": "turn to other gods and love raisin cakes"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "first-person report",
+"criterion": "prophet's own narration (אֵלַי) of a divine command"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"ambiguity": "Whether the woman is Gomer of ch. 1 is not stated.",
+"keyTerms": [
+{
+"lemma": "אָהֵב",
+"gloss": "to love"
+},
+{
+"lemma": "נָאַף",
+"gloss": "to commit adultery"
+}
+]
+},
+{
+"id": "Hos.3.2a",
+"ref": "Hos.3.2",
+"end": "Hos.3.3",
+"heb": "וָאֶכְּרֶהָ לִּי בַּחֲמִשָּׁה עָשָׂר כָּסֶף וְחֹמֶר שְׂעֹרִים וְלֵתֶךְ שְׂעֹרִים",
+"gloss": "So I bought her for myself for fifteen (pieces of) silver and a homer of barley and a lethech of barley",
+"claim": "Hosea reports that he acquired her for fifteen silver and a homer and a lethech of barley, and told her to remain with him many days without whoring or belonging to a man, and he likewise toward her.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person report",
+"criterion": "wayyiqtol first-person narration"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"divergence": "LXX is reported to read 'a homer of barley and a nebel of wine' for 'a homer of barley and a lethech of barley'; unverified.",
+"flag": {
+"reason": "LXX divergence unverified; the sense of כָּרָה (buy vs. bargain) and of the last clause וְגַם־אֲנִי אֵלָיִךְ is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "כָּרָה",
+"gloss": "to buy, acquire"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "שְׂעֹרָה",
+"gloss": "barley"
+}
+]
+},
+{
+"id": "Hos.3.4a",
+"ref": "Hos.3.4",
+"end": "Hos.3.5",
+"heb": "כִּי יָמִים רַבִּים יֵשְׁבוּ בְּנֵי יִשְׂרָאֵל אֵין מֶלֶךְ … אַחַר יָשֻׁבוּ בְּנֵי יִשְׂרָאֵל וּבִקְשׁוּ אֶת־יְהוָה אֱלֹהֵיהֶם וְאֵת דָּוִד מַלְכָּם … בְּאַחֲרִית הַיָּמִים",
+"gloss": "For many days the sons of Israel shall dwell without king ... afterward the sons of Israel shall return and seek YHWH their God and David their king ... in the latter days",
+"claim": "Hosea explains the sign: Israel will remain many days without king, prince, sacrifice, pillar, ephod or teraphim; afterward they will return and seek YHWH their God and David their king, and come trembling to YHWH and his goodness in the latter days.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic interpretation",
+"criterion": "כִּי clause interpreting the sign-act; future prediction"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "דָּוִד",
+"gloss": "David"
+},
+{
+"lemma": "אַחֲרִית",
+"gloss": "end, latter part"
+}
+]
+},
+{
+"id": "Hos.4.1a",
+"ref": "Hos.4.1",
+"end": "Hos.4.3",
+"heb": "כִּי רִיב לַיהוָה עִם־יוֹשְׁבֵי הָאָרֶץ כִּי אֵין־אֱמֶת וְאֵין־חֶסֶד וְאֵין־דַּעַת אֱלֹהִים בָּאָרֶץ אָלֹה וְכַחֵשׁ וְרָצֹחַ וְגָנֹב וְנָאֹף פָּרָצוּ",
+"gloss": "for YHWH has a dispute with the inhabitants of the land, for there is no truth and no steadfast love and no knowledge of God in the land; swearing and lying and murdering and stealing and committing adultery break out",
+"claim": "Hosea summons Israel to hear YHWH's lawsuit: there is no truth, steadfast love or knowledge of God in the land, but cursing, lying, murder, theft and adultery and bloodshed; therefore the land mourns and its inhabitants, beasts, birds and fish waste away.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "sons of Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "inhabitants of the land",
+"ref": "Hos.4.1",
+"note": "no truth, no steadfast love, no knowledge of God"
+}
+],
+"subject": [
+"law",
+"humanity",
+"reality"
+],
+"form": {
+"label": "lawsuit oracle",
+"criterion": "call to hear (שִׁמְעוּ) + רִיב + indictment + עַל־כֵּן consequence"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Exod.20.13",
+"type": "repetition",
+"note": "the verbs רצח, נאף, גנב of the Decalogue prohibitions",
+"to": [
+"Exod.20.13a"
+]
+},
+{
+"ref": "Exod.20.1",
+"type": "callback",
+"note": "sequence of Decalogue offences listed as infinitives",
+"to": [
+"Exod.20.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רִיב",
+"gloss": "dispute, lawsuit"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "דַּעַת",
+"gloss": "knowledge"
+}
+]
+},
+{
+"id": "Hos.4.4a",
+"ref": "Hos.4.4",
+"end": "Hos.4.6",
+"heb": "נִדְמוּ עַמִּי מִבְּלִי הַדָּעַת כִּי־אַתָּה הַדַּעַת מָאַסְתָּ וְאֶמְאָסְאךָ מִכַּהֵן לִי וַתִּשְׁכַּח תּוֹרַת אֱלֹהֶיךָ אֶשְׁכַּח בָּנֶיךָ גַּם־אָנִי",
+"gloss": "My people are destroyed for lack of knowledge; because you rejected knowledge, I reject you from being priest to me; and you forgot the torah of your God, I also will forget your children",
+"claim": "YHWH addresses a priest: his people are destroyed for lack of knowledge; because the priest rejected knowledge YHWH rejects him from priesthood, and because he forgot the torah of his God YHWH will forget his children; priest and prophet will stumble.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "a priest",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the priest",
+"ref": "Hos.4.6",
+"note": "rejected knowledge and forgot the torah of his God"
+},
+{
+"evaluator": "God",
+"of": "the prophet",
+"ref": "Hos.4.5",
+"note": "will stumble with the priest"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "כִּי accusation with talionic correspondence (מָאַסְתָּ / אֶמְאָסְאךָ; תִּשְׁכַּח / אֶשְׁכַּח)"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"divergence": "וְאֶמְאָסְאךָ has an anomalous written aleph; 4.4b 'your people are like those who contend with a priest' is often emended.",
+"flag": {
+"reason": "4.4b וְעַמְּךָ כִּמְרִיבֵי כֹהֵן and 4.5 וְדָמִיתִי אִמֶּךָ ('I will destroy your mother') are difficult; addressee shifts."
+},
+"keyTerms": [
+{
+"lemma": "דַּעַת",
+"gloss": "knowledge"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction, law"
+},
+{
+"lemma": "מָאַס",
+"gloss": "to reject"
+}
+]
+},
+{
+"id": "Hos.4.7a",
+"ref": "Hos.4.7",
+"end": "Hos.4.10",
+"heb": "כְּרֻבָּם כֵּן חָטְאוּ־לִי כְּבוֹדָם בְּקָלוֹן אָמִיר … וְהָיָה כָעָם כַּכֹּהֵן … כִּי־אֶת־יְהוָה עָזְבוּ לִשְׁמֹר",
+"gloss": "As they multiplied, so they sinned against me; their glory I will change into shame ... and it shall be: like people, like priest ... for they have abandoned YHWH to keep (his ways)",
+"claim": "YHWH states that the more the priests multiplied the more they sinned; he will change their glory to shame; they feed on the sin of his people; people and priest alike will be punished for their deeds, eat without satisfaction and whore without increase, because they forsook YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the priests",
+"ref": "Hos.4.8",
+"note": "they eat the sin of my people and lift their soul to its iniquity"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation and announcement with כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"divergence": "4.7: scribal tradition (tiqqun soferim) reports an original 'my glory they exchanged for shame' (כְּבוֹדִי ... הֵמִירוּ); unverified.",
+"flag": {
+"reason": "Tiqqun soferim report unverified."
+},
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "to sin"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "קָלוֹן",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "Hos.4.11a",
+"ref": "Hos.4.11",
+"end": "Hos.4.14",
+"heb": "עַמִּי בְּעֵצוֹ יִשְׁאָל וּמַקְלוֹ יַגִּיד לוֹ כִּי רוּחַ זְנוּנִים הִתְעָה … לֹא־אֶפְקוֹד עַל־בְּנוֹתֵיכֶם כִּי תִזְנֶינָה … כִּי־הֵם עִם־הַזֹּנוֹת יְפָרֵדוּ",
+"gloss": "My people inquire of their wood, and their staff declares to them, for a spirit of whoredom has led astray ... I will not punish your daughters when they whore ... for they themselves go aside with whores",
+"claim": "YHWH states that whoredom and wine take away the heart; his people consult wood and staff, led astray by a spirit of whoredom; they sacrifice on hilltops under trees whose shade is good, so their daughters whore; he will not punish the daughters, because the men themselves go with whores and consecrated women; a people without understanding is ruined.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the men of Israel",
+"ref": "Hos.4.14",
+"note": "they go aside with whores and sacrifice with consecrated women"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with כִּי and עַל־כֵּן clauses"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "זְנוּנִים",
+"gloss": "whoredom"
+},
+{
+"lemma": "קְדֵשָׁה",
+"gloss": "consecrated woman"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "Hos.4.15a",
+"ref": "Hos.4.15",
+"end": "Hos.4.19",
+"heb": "אַל־יֶאְשַׁם יְהוּדָה וְאַל־תָּבֹאוּ הַגִּלְגָּל וְאַל־תַּעֲלוּ בֵּית אָוֶן וְאַל־תִּשָּׁבְעוּ חַי־יְהוָה כִּי כְּפָרָה סֹרֵרָה סָרַר יִשְׂרָאֵל",
+"gloss": "let not Judah become guilty; and do not come to Gilgal, and do not go up to Beth-Aven, and do not swear 'As YHWH lives'; for like a stubborn heifer Israel is stubborn",
+"claim": "Hosea warns Judah not to share Israel's guilt, not to go to Gilgal or Beth-Aven or swear by YHWH's life there; Israel is a stubborn heifer, Ephraim is joined to idols and is to be left alone; a wind will wrap them up and they will be ashamed of their sacrifices.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Judah / Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Israel",
+"ref": "Hos.4.16",
+"note": "stubborn like a stubborn heifer"
+},
+{
+"evaluator": "Hosea",
+"of": "Ephraim",
+"ref": "Hos.4.17",
+"note": "joined to idols"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "prophetic warning",
+"criterion": "vetitives (אַל + jussive) with כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Amos.5.5",
+"type": "repetition",
+"note": "וְהַגִּלְגָּל לֹא תָבֹאוּ / וְאַל־תָּבֹאוּ הַגִּלְגָּל; Bethel called בֵית אָוֶן cf. Amos 5.5 וּבֵית־אֵל יִהְיֶה לְאָוֶן",
+"to": [
+"Amos.5.4a"
+]
+}
+],
+"ambiguity": "Whether 4.15-19 is in YHWH's or Hosea's voice is not marked; YHWH is in third person.",
+"flag": {
+"reason": "4.18-19 (סָר סָבְאָם ... אָהֲבוּ הֵבוּ קָלוֹן מָגִנֶּיהָ) is textually obscure; rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אָשַׁם",
+"gloss": "to be guilty"
+},
+{
+"lemma": "סָרַר",
+"gloss": "to be stubborn"
+},
+{
+"lemma": "עָצָב",
+"gloss": "idol"
+}
+]
+},
+{
+"id": "Hos.5.1a",
+"ref": "Hos.5.1",
+"end": "Hos.5.2",
+"heb": "שִׁמְעוּ־זֹאת הַכֹּהֲנִים … כִּי לָכֶם הַמִּשְׁפָּט כִּי־פַח הֱיִיתֶם לְמִצְפָּה וְרֶשֶׁת פְּרוּשָׂה עַל־תָּבוֹר … וַאֲנִי מוּסָר לְכֻלָּם",
+"gloss": "Hear this, priests ... for the judgment is for you, for you have been a snare at Mizpah and a net spread on Tabor ... and I am a chastisement to them all",
+"claim": "YHWH summons priests, house of Israel and royal house: the judgment concerns them, for they have been a snare at Mizpah and a net on Tabor; rebels have gone deep in slaughter, and he is chastisement for them all.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "priests, house of Israel, house of the king",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "triple summons (שִׁמְעוּ, הַקְשִׁיבוּ, הַאֲזִינוּ) with כִּי clauses"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "5.2a וְשַׁחֲטָה שֵׂטִים הֶעְמִיקוּ is obscure (possibly a place 'Shittim' or 'rebels'); rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "פַּח",
+"gloss": "snare"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Hos.5.3a",
+"ref": "Hos.5.3",
+"end": "Hos.5.4",
+"heb": "אֲנִי יָדַעְתִּי אֶפְרַיִם וְיִשְׂרָאֵל לֹא־נִכְחַד מִמֶּנִּי … לֹא יִתְּנוּ מַעַלְלֵיהֶם לָשׁוּב אֶל־אֱלֹהֵיהֶם כִּי רוּחַ זְנוּנִים בְּקִרְבָּם",
+"gloss": "I know Ephraim, and Israel is not hidden from me ... their deeds do not allow them to return to their God, for a spirit of whoredom is in their midst",
+"claim": "YHWH says he knows Ephraim and Israel is not hidden from him; Ephraim has whored and Israel is defiled; their deeds do not let them return to their God because a spirit of whoredom is within them and they do not know YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "first-person divine assertion with כִּי clauses"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "יָדַע",
+"gloss": "to know"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "to be unclean"
+}
+]
+},
+{
+"id": "Hos.5.5a",
+"ref": "Hos.5.5",
+"end": "Hos.5.7",
+"heb": "וְעָנָה גְאוֹן־יִשְׂרָאֵל בְּפָנָיו … בְּצֹאנָם וּבִבְקָרָם יֵלְכוּ לְבַקֵּשׁ אֶת־יְהוָה וְלֹא יִמְצָאוּ חָלַץ מֵהֶם בַּיהוָה בָּגָדוּ",
+"gloss": "and the pride of Israel testifies against him ... with their flocks and their herds they will go to seek YHWH and will not find; he has withdrawn from them; against YHWH they dealt treacherously",
+"claim": "Hosea states that Israel's pride testifies against it; Israel, Ephraim and Judah stumble in iniquity; they will go with flocks and herds to seek YHWH and not find him, for he has withdrawn; they betrayed YHWH, bearing strange children, and a new moon will devour them.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Israel, Ephraim and Judah",
+"ref": "Hos.5.7",
+"note": "dealt treacherously with YHWH, bore strange children"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "third-person description of YHWH; indictment and consequence"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "גָּאוֹן",
+"gloss": "pride"
+},
+{
+"lemma": "בָּגַד",
+"gloss": "to act treacherously"
+},
+{
+"lemma": "חָלַץ",
+"gloss": "to withdraw"
+}
+]
+},
+{
+"id": "Hos.5.8a",
+"ref": "Hos.5.8",
+"end": "Hos.5.9",
+"heb": "תִּקְעוּ שׁוֹפָר בַּגִּבְעָה … אֶפְרַיִם לְשַׁמָּה תִהְיֶה בְּיוֹם תּוֹכֵחָה בְּשִׁבְטֵי יִשְׂרָאֵל הוֹדַעְתִּי נֶאֱמָנָה",
+"gloss": "Blow the shofar in Gibeah ... Ephraim shall become a desolation in the day of rebuke; among the tribes of Israel I have made known what is sure",
+"claim": "YHWH orders alarms in Gibeah, Ramah and Beth-Aven; Ephraim will become a desolation on the day of rebuke, and he states that he has made known among Israel's tribes what is certain.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Benjamin and Ephraim",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "alarm oracle",
+"criterion": "imperatives to sound the alarm followed by announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Syro-Ephraimite war and Assyrian campaigns of 734-732 in Benjamin (Tiglath-pileser III annals)",
+"keyTerms": [
+{
+"lemma": "שׁוֹפָר",
+"gloss": "ram's horn"
+},
+{
+"lemma": "תּוֹכֵחָה",
+"gloss": "rebuke"
+},
+{
+"lemma": "נֶאֱמָן",
+"gloss": "sure, reliable"
+}
+]
+},
+{
+"id": "Hos.5.10a",
+"ref": "Hos.5.10",
+"end": "Hos.5.12",
+"heb": "הָיוּ שָׂרֵי יְהוּדָה כְּמַסִּיגֵי גְּבוּל עֲלֵיהֶם אֶשְׁפּוֹךְ כַּמַּיִם עֶבְרָתִי … וַאֲנִי כָעָשׁ לְאֶפְרָיִם וְכָרָקָב לְבֵית יְהוּדָה",
+"gloss": "The princes of Judah have become like movers of a boundary; upon them I will pour out my wrath like water ... and I am like a moth to Ephraim and like rot to the house of Judah",
+"claim": "YHWH declares that Judah's princes are like boundary-movers and he will pour his wrath on them; Ephraim is oppressed and crushed in judgment because it chose to follow 'tsav'; he describes himself as a moth to Ephraim and rot to Judah.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Judah and Ephraim",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "princes of Judah",
+"ref": "Hos.5.10",
+"note": "like those who move a boundary"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with simile and first-person divine self-description"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Deut.19.14",
+"type": "callback",
+"note": "לֹא תַסִּיג גְּבוּל רֵעֲךָ; shared סוג + גְּבוּל",
+"to": [
+"Deut.19.14a"
+]
+}
+],
+"flag": {
+"reason": "צָו in 5.11 is obscure ('command', 'filth', or a deity/idol name); LXX reportedly reads 'vanities'; unverified."
+},
+"keyTerms": [
+{
+"lemma": "גְּבוּל",
+"gloss": "boundary"
+},
+{
+"lemma": "עֶבְרָה",
+"gloss": "wrath"
+},
+{
+"lemma": "עָשׁ",
+"gloss": "moth"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Hos.5.10a -> Deut.19.14: סוג"
+]
+},
+{
+"id": "Hos.5.13a",
+"ref": "Hos.5.13",
+"end": "Hos.5.15",
+"heb": "וַיֵּלֶךְ אֶפְרַיִם אֶל־אַשּׁוּר וַיִּשְׁלַח אֶל־מֶלֶךְ יָרֵב … כִּי אָנֹכִי כַשַּׁחַל לְאֶפְרַיִם … אֵלֵךְ אָשׁוּבָה אֶל־מְקוֹמִי עַד אֲשֶׁר־יֶאְשְׁמוּ וּבִקְשׁוּ פָנָי",
+"gloss": "and Ephraim went to Assyria and sent to King Yareb ... for I am like a lion to Ephraim ... I will go, I will return to my place until they bear their guilt and seek my face",
+"claim": "YHWH states that when Ephraim and Judah saw their sickness, Ephraim went to Assyria and King Yareb, who cannot heal them; for YHWH is like a lion to them, tearing and carrying off with none to rescue; he will return to his place until they acknowledge guilt and seek his face in their distress.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Ephraim and Judah",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "narrative wayyiqtol accusation with first-person divine self-description and announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Assyrian annals of Tiglath-pileser III recording tribute from Menahem and Hoshea of Israel",
+"flag": {
+"reason": "מֶלֶךְ יָרֵב ('King Yareb' / 'contending king') may be a word-division of מַלְכִּי רָב 'great king'; uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אַשּׁוּר",
+"gloss": "Assyria"
+},
+{
+"lemma": "שַׁחַל",
+"gloss": "lion"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "to seek"
+}
+]
+},
+{
+"id": "Hos.6.1a",
+"ref": "Hos.6.1",
+"end": "Hos.6.3",
+"heb": "לְכוּ וְנָשׁוּבָה אֶל־יְהוָה כִּי הוּא טָרָף וְיִרְפָּאֵנוּ … יְחַיֵּנוּ מִיֹּמָיִם בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ וְנִחְיֶה לְפָנָיו",
+"gloss": "Come, let us return to YHWH, for he has torn and he will heal us ... he will revive us after two days; on the third day he will raise us up and we shall live before him",
+"claim": "An unintroduced first-person-plural voice urges return to YHWH, expressing confidence that he who tore will heal, revive them after two days and raise them on the third, and come to them as surely as dawn and spring rain.",
+"speaker": {
+"type": "collective",
+"name": "Israel (unintroduced speakers)",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "penitential song",
+"criterion": "cohortative 1st-plural exhortation with כִּי motive and parallelism"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.5.14",
+"type": "repetition",
+"note": "טָרַף: YHWH's אֶטְרֹף answered by כִּי הוּא טָרָף",
+"to": [
+"Hos.5.13a"
+]
+}
+],
+"ambiguity": "The speakers are not introduced; it is unclear whether this is Israel's actual or anticipated speech, or the prophet's model prayer.",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "רָפָא",
+"gloss": "to heal"
+},
+{
+"lemma": "קוּם",
+"gloss": "to rise"
+}
+]
+},
+{
+"id": "Hos.6.4a",
+"ref": "Hos.6.4",
+"end": "Hos.6.6",
+"heb": "מָה אֶעֱשֶׂה־לְּךָ אֶפְרַיִם … וְחַסְדְּכֶם כַּעֲנַן־בֹּקֶר … עַל־כֵּן חָצַבְתִּי בַּנְּבִיאִים הֲרַגְתִּים בְּאִמְרֵי־פִי … כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח וְדַעַת אֱלֹהִים מֵעֹלוֹת",
+"gloss": "What shall I do with you, Ephraim ... your steadfast love is like a morning cloud ... therefore I have hewn by the prophets, I have slain them by the words of my mouth ... for I desire steadfast love and not sacrifice, and knowledge of God more than burnt offerings",
+"claim": "YHWH asks what he shall do with Ephraim and Judah, whose steadfast love vanishes like morning cloud and dew; therefore he has hewn them by the prophets and slain them by the words of his mouth, because he desires steadfast love rather than sacrifice and knowledge of God more than burnt offerings.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Ephraim and Judah",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim and Judah",
+"ref": "Hos.6.4",
+"note": "their steadfast love is like a morning cloud and early dew that goes away"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text",
+"law"
+],
+"form": {
+"label": "divine lament and oracle",
+"criterion": "rhetorical question + עַל־כֵּן + כִּי motive clause"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח וְדַעַת אֱלֹהִים מֵעֹלוֹת",
+"note": "YHWH ranks steadfast love above sacrifice ('and not') and knowledge of God above burnt offerings (comparative מִן)"
+},
+"links": [
+{
+"ref": "Matt.9.13",
+"type": "quotation",
+"note": "Jesus quotes ἔλεος θέλω καὶ οὐ θυσίαν",
+"to": [
+"Matt.9.10a"
+]
+},
+{
+"ref": "Matt.12.7",
+"type": "quotation",
+"note": "ἔλεος θέλω καὶ οὐ θυσίαν",
+"to": [
+"Matt.12.7a"
+]
+},
+{
+"ref": "1Sam.15.22",
+"type": "repetition",
+"note": "comparative of obedience over זֶבַח",
+"to": [
+"1Sam.15.22a"
+]
+}
+],
+"divergence": "6.5b וּמִשְׁפָּטֶיךָ אוֹר יֵצֵא: LXX and other versions reportedly read 'and my judgment goes forth like light' (dividing וּמִשְׁפָּטִי כָאוֹר); unverified.",
+"flag": {
+"reason": "Word-division divergence in 6.5b unverified."
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "אֵמֶר",
+"gloss": "word, saying"
+}
+]
+},
+{
+"id": "Hos.6.7a",
+"ref": "Hos.6.7",
+"end": "Hos.6.10",
+"heb": "וְהֵמָּה כְּאָדָם עָבְרוּ בְרִית שָׁם בָּגְדוּ בִי … חֶבֶר כֹּהֲנִים דֶּרֶךְ יְרַצְּחוּ־שֶׁכְמָה … בְּבֵית יִשְׂרָאֵל רָאִיתִי שעריריה",
+"gloss": "But they, like Adam, transgressed the covenant; there they dealt treacherously with me ... a band of priests murders on the way to Shechem ... in the house of Israel I have seen a horrible thing",
+"claim": "YHWH declares that they transgressed the covenant and betrayed him there; Gilead is a city of evildoers tracked with blood; priests band together to murder on the road to Shechem; he has seen a horrible thing in Israel: Ephraim's whoredom and Israel's defilement.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Gilead",
+"ref": "Hos.6.8",
+"note": "a city of evildoers tracked with blood"
+},
+{
+"evaluator": "God",
+"of": "priests",
+"ref": "Hos.6.9",
+"note": "band together to murder on the way to Shechem"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "first-person divine indictment listing crimes by place"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"divergence": "Ketiv שעריריה (qere שַׁעֲרוּרִיָּה).",
+"ambiguity": "כְּאָדָם may mean 'like Adam', 'like humankind', or, with שָׁם 'there', the place Adam (Josh.3.16); the text does not decide.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "עָבַר",
+"gloss": "to transgress"
+},
+{
+"lemma": "רָצַח",
+"gloss": "to murder"
+}
+]
+},
+{
+"id": "Hos.6.11a",
+"ref": "Hos.6.11",
+"end": "Hos.7.2",
+"heb": "גַּם־יְהוּדָה שָׁת קָצִיר לָךְ … כְּרָפְאִי לְיִשְׂרָאֵל וְנִגְלָה עֲוֺן אֶפְרַיִם … וּבַל־יֹאמְרוּ לִלְבָבָם כָּל־רָעָתָם זָכָרְתִּי",
+"gloss": "Also, Judah, a harvest is set for you ... when I would heal Israel, the iniquity of Ephraim is uncovered ... and they do not say to their heart that I remember all their evil",
+"claim": "YHWH says a harvest is appointed also for Judah when he restores his people; whenever he would heal Israel, Ephraim's iniquity and Samaria's evils are exposed: falsehood, theft and raiding; they do not consider that he remembers all their evil, which now surrounds them before his face.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Judah / Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim / Samaria",
+"ref": "Hos.7.1",
+"note": "they practice falsehood; thieves enter, bands raid"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "temporal infinitive clause + first-person divine statements"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "רָפָא",
+"gloss": "to heal"
+},
+{
+"lemma": "זָכַר",
+"gloss": "to remember"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+}
+]
+},
+{
+"id": "Hos.7.3a",
+"ref": "Hos.7.3",
+"end": "Hos.7.7",
+"heb": "בְּרָעָתָם יְשַׂמְּחוּ־מֶלֶךְ … כֻּלָּם מְנָאֲפִים כְּמוֹ תַנּוּר … כָּל־מַלְכֵיהֶם נָפָלוּ אֵין־קֹרֵא בָהֶם אֵלָי",
+"gloss": "With their evil they make a king glad ... they are all adulterers, like an oven ... all their kings have fallen; none among them calls to me",
+"claim": "YHWH describes the court: with wickedness and lies they please king and princes; all are adulterers, burning like a baker's oven; on the king's day princes are sick with wine; they devour their judges; all their kings have fallen and none calls to him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel's courtiers",
+"ref": "Hos.7.4",
+"note": "all of them adulterers"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "extended simile of the oven"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Rapid succession of assassinated kings in Israel 752-732 (Assyrian records naming Menahem, Pekah, Hoshea)",
+"flag": {
+"reason": "7.4-6 contains several obscure phrases (מֵעִיר, מָשַׁךְ יָדוֹ אֶת־לֹצְצִים, אֹפֵהֶם); rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "תַּנּוּר",
+"gloss": "oven"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "נָאַף",
+"gloss": "to commit adultery"
+}
+]
+},
+{
+"id": "Hos.7.8a",
+"ref": "Hos.7.8",
+"end": "Hos.7.10",
+"heb": "אֶפְרַיִם בָּעַמִּים הוּא יִתְבּוֹלָל אֶפְרַיִם הָיָה עֻגָה בְּלִי הֲפוּכָה אָכְלוּ זָרִים כֹּחוֹ וְהוּא לֹא יָדָע",
+"gloss": "Ephraim mixes himself among the peoples; Ephraim has become a cake not turned; strangers have devoured his strength and he does not know",
+"claim": "Ephraim mixes with the nations and is a half-baked cake; foreigners consume his strength and grey hair is upon him without his knowing; Israel's pride testifies against him, yet they do not return to or seek YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Ephraim",
+"ref": "Hos.7.8",
+"note": "a cake not turned; does not know his decline"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "metaphor and third-person reference to YHWH"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.5.5",
+"type": "repetition",
+"note": "וְעָנָה גְאוֹן־יִשְׂרָאֵל בְּפָנָיו",
+"to": [
+"Hos.5.5a"
+]
+}
+],
+"ambiguity": "Divine first person (7.7) shifts to third-person reference to YHWH (7.10); speaker may be YHWH or Hosea.",
+"keyTerms": [
+{
+"lemma": "בָּלַל",
+"gloss": "to mix"
+},
+{
+"lemma": "עֻגָה",
+"gloss": "cake"
+},
+{
+"lemma": "זָר",
+"gloss": "stranger"
+}
+]
+},
+{
+"id": "Hos.7.11a",
+"ref": "Hos.7.11",
+"end": "Hos.7.12",
+"heb": "וַיְהִי אֶפְרַיִם כְּיוֹנָה פוֹתָה אֵין לֵב מִצְרַיִם קָרָאוּ אַשּׁוּר הָלָכוּ כַּאֲשֶׁר יֵלֵכוּ אֶפְרוֹשׂ עֲלֵיהֶם רִשְׁתִּי",
+"gloss": "And Ephraim has become like a silly dove without heart; they call to Egypt, they go to Assyria; as they go I will spread my net over them",
+"claim": "YHWH says Ephraim is like a senseless dove, calling to Egypt and going to Assyria; as they go he will spread his net over them, bring them down like birds and chastise them according to the report to their assembly.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "simile followed by first-person announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Israel's appeals to Egypt and Assyria under its last kings (Assyrian annals; cf. Hoshea and 'So' of Egypt)",
+"flag": {
+"reason": "כְּשֵׁמַע לַעֲדָתָם ('according to the report to their congregation') is obscure."
+},
+"keyTerms": [
+{
+"lemma": "יוֹנָה",
+"gloss": "dove"
+},
+{
+"lemma": "רֶשֶׁת",
+"gloss": "net"
+},
+{
+"lemma": "יָסַר",
+"gloss": "to discipline"
+}
+]
+},
+{
+"id": "Hos.7.13a",
+"ref": "Hos.7.13",
+"end": "Hos.7.16",
+"heb": "אוֹי לָהֶם כִּי־נָדְדוּ מִמֶּנִּי … וְאָנֹכִי אֶפְדֵּם וְהֵמָּה דִּבְּרוּ עָלַי כְּזָבִים … וַאֲנִי יִסַּרְתִּי חִזַּקְתִּי זְרוֹעֹתָם וְאֵלַי יְחַשְּׁבוּ־רָע",
+"gloss": "Woe to them, for they have strayed from me ... and I would redeem them, but they speak lies against me ... and I trained, I strengthened their arms, yet against me they devise evil",
+"claim": "YHWH pronounces woe and destruction on them for straying and rebelling; he would redeem them but they speak lies about him; they do not cry to him from the heart but wail on their beds for grain and wine; though he trained and strengthened them, they plot evil against him; their princes will fall by the sword, a derision in Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel",
+"ref": "Hos.7.16",
+"note": "like a deceitful bow"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "אוֹי לָהֶם + כִּי accusation"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "7.14 יִתְגּוֹרָרוּ and 7.16 לֹא עָל are obscure; LXX reportedly reads 'they cut themselves' (יתגודדו) in 7.14; unverified."
+},
+"keyTerms": [
+{
+"lemma": "אוֹי",
+"gloss": "woe"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "to redeem"
+},
+{
+"lemma": "כָּזָב",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Hos.8.1a",
+"ref": "Hos.8.1",
+"end": "Hos.8.3",
+"heb": "אֶל־חִכְּךָ שֹׁפָר כַּנֶּשֶׁר עַל־בֵּית יְהוָה יַעַן עָבְרוּ בְרִיתִי וְעַל־תּוֹרָתִי פָּשָׁעוּ לִי יִזְעָקוּ אֱלֹהַי יְדַעֲנוּךָ יִשְׂרָאֵל",
+"gloss": "To your mouth the shofar! Like an eagle over the house of YHWH, because they transgressed my covenant and rebelled against my torah; to me they cry, My God, we know you, Israel",
+"claim": "YHWH orders the alarm because an eagle hovers over his house, giving as reason that they transgressed his covenant and rebelled against his torah; they cry 'My God, we know you', but Israel has rejected good and an enemy will pursue it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "the prophet / Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel",
+"ref": "Hos.8.3",
+"note": "has rejected good"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "alarm oracle",
+"criterion": "imperative-like exclamation with יַעַן motive clause"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.6.7",
+"type": "repetition",
+"note": "עָבְרוּ בְרִית",
+"to": [
+"Hos.6.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction, law"
+},
+{
+"lemma": "פָּשַׁע",
+"gloss": "to rebel"
+}
+]
+},
+{
+"id": "Hos.8.4a",
+"ref": "Hos.8.4",
+"end": "Hos.8.6",
+"heb": "הֵם הִמְלִיכוּ וְלֹא מִמֶּנִּי הֵשִׂירוּ וְלֹא יָדָעְתִּי כַּסְפָּם וּזְהָבָם עָשׂוּ לָהֶם עֲצַבִּים לְמַעַן יִכָּרֵת … וְלֹא אֱלֹהִים הוּא כִּי־שְׁבָבִים יִהְיֶה עֵגֶל שֹׁמְרוֹן",
+"gloss": "They made kings, but not from me; they made princes, and I did not know; their silver and their gold they made into idols for themselves, so that it may be cut off ... and it is not God, for the calf of Samaria shall become splinters",
+"claim": "YHWH declares that Israel made kings and princes without him and made idols of silver and gold, with the result that it will be cut off; he has rejected Samaria's calf, his anger burns; a craftsman made it and it is not God, and it will be broken in pieces.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel / Samaria",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the calf of Samaria",
+"ref": "Hos.8.6",
+"note": "made by a craftsman; it is not God"
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with לְמַעַן clause and כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִכָּרֵת",
+"gloss": "so that it (he) be cut off",
+"class": "result",
+"who": "Israel's idol-making, viewed from its outcome (not their intention)"
+}
+],
+"links": [
+{
+"ref": "1Kgs.12.28",
+"type": "callback",
+"note": "Jeroboam's עֶגְלֵי זָהָב",
+"to": [
+"1Kgs.12.28a"
+]
+}
+],
+"metaCandidate": "Northern calf cult at Bethel and Dan (Tel Dan sanctuary excavations; Samaria finds)",
+"ambiguity": "The subject of יִכָּרֵת (Israel, the silver and gold, or each idol) is not specified.",
+"keyTerms": [
+{
+"lemma": "עָצָב",
+"gloss": "idol"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "חָרָשׁ",
+"gloss": "craftsman"
+}
+]
+},
+{
+"id": "Hos.8.7a",
+"ref": "Hos.8.7",
+"end": "Hos.8.10",
+"heb": "כִּי רוּחַ יִזְרָעוּ וְסוּפָתָה יִקְצֹרוּ … נִבְלַע יִשְׂרָאֵל עַתָּה הָיוּ בַגּוֹיִם כִּכְלִי אֵין־חֵפֶץ בּוֹ כִּי־הֵמָּה עָלוּ אַשּׁוּר",
+"gloss": "For they sow wind and they shall reap the storm ... Israel is swallowed; now they are among the nations like a vessel no one wants, for they went up to Assyria",
+"claim": "Israel sows wind and reaps storm; its standing grain yields no flour and strangers would swallow it; Israel is swallowed among the nations like an unwanted vessel, having gone up to Assyria like a lone wild ass and hired lovers; YHWH will gather them and they will writhe under the burden of the king of princes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "proverbial saying followed by accusation and announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "8.10b (וַיָּחֵלּוּ מְּעָט מִמַּשָּׂא מֶלֶךְ שָׂרִים) is uncertain in syntax and sense."
+},
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "סוּפָה",
+"gloss": "storm"
+},
+{
+"lemma": "בָּלַע",
+"gloss": "to swallow"
+}
+]
+},
+{
+"id": "Hos.8.11a",
+"ref": "Hos.8.11",
+"end": "Hos.8.13",
+"heb": "כִּי־הִרְבָּה אֶפְרַיִם מִזְבְּחֹת לַחֲטֹא … אכתוב־לוֹ רבו תּוֹרָתִי כְּמוֹ־זָר נֶחְשָׁבוּ … יְהוָה לֹא רָצָם עַתָּה יִזְכֹּר עֲוֺנָם וְיִפְקֹד חַטֹּאותָם הֵמָּה מִצְרַיִם יָשׁוּבוּ",
+"gloss": "For Ephraim multiplied altars for sinning ... I write for him the multitudes of my torah; they are regarded as a strange thing ... YHWH does not accept them; now he will remember their iniquity and punish their sins; they shall return to Egypt",
+"claim": "YHWH states that Ephraim multiplied altars that became occasions of sin; though he writes for him the many things of his torah, they are counted as foreign; they sacrifice and eat the flesh but YHWH does not accept them, will remember their iniquity, punish their sins, and they will return to Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim",
+"ref": "Hos.8.12",
+"note": "counts YHWH's written torah as a strange thing"
+}
+],
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with first-person statement about writing the torah"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.9.9",
+"type": "repetition",
+"note": "יִזְכּוֹר עֲוֺנָם יִפְקוֹד חַטֹּאותָם",
+"to": [
+"Hos.9.7a"
+]
+},
+{
+"ref": "Jer.14.10",
+"type": "repetition",
+"note": "עַתָּה יִזְכֹּר עֲוֺנָם וְיִפְקֹד חַטֹּאתָם",
+"to": [
+"Jer.14.10a"
+]
+}
+],
+"divergence": "Ketiv אכתוב (qere אֶכְתָּב-) and ketiv רבו (qere רֻבֵּי).",
+"flag": {
+"reason": "8.12 may be conditional/hypothetical ('were I to write for him myriads of my torah'); also זִבְחֵי הַבְהָבַי in 8.13 is obscure."
+},
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "to write"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction, law"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Hos.8.14a",
+"ref": "Hos.8.14",
+"end": "Hos.8.14",
+"heb": "וַיִּשְׁכַּח יִשְׂרָאֵל אֶת־עֹשֵׂהוּ וַיִּבֶן הֵיכָלוֹת וִיהוּדָה הִרְבָּה עָרִים בְּצֻרוֹת וְשִׁלַּחְתִּי־אֵשׁ בְּעָרָיו וְאָכְלָה אַרְמְנֹתֶיהָ",
+"gloss": "And Israel forgot his Maker and built palaces, and Judah multiplied fortified cities; and I will send fire upon his cities and it shall devour her strongholds",
+"claim": "YHWH states that Israel forgot its Maker and built palaces and Judah multiplied fortified cities, and he will send fire on its cities to devour its citadels.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel and Judah",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation (wayyiqtol) + weqatal announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Amos.2.5",
+"type": "formula",
+"note": "וְשִׁלַּחְתִּי אֵשׁ ... וְאָכְלָה אַרְמְנוֹת",
+"to": [
+"Amos.2.4a"
+]
+}
+],
+"metaCandidate": "Fortified cities of Judah in the 8th century (Lachish, Assyrian reliefs; fortifications under Uzziah/Hezekiah)",
+"keyTerms": [
+{
+"lemma": "עֹשֶׂה",
+"gloss": "maker"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "to forget"
+},
+{
+"lemma": "אַרְמוֹן",
+"gloss": "citadel"
+}
+]
+},
+{
+"id": "Hos.9.1a",
+"ref": "Hos.9.1",
+"end": "Hos.9.3",
+"heb": "אַל־תִּשְׂמַח יִשְׂרָאֵל אֶל־גִּיל כָּעַמִּים כִּי זָנִיתָ מֵעַל אֱלֹהֶיךָ … לֹא יֵשְׁבוּ בְּאֶרֶץ יְהוָה וְשָׁב אֶפְרַיִם מִצְרַיִם וּבְאַשּׁוּר טָמֵא יֹאכֵלוּ",
+"gloss": "Do not rejoice, Israel, with exultation like the peoples, for you have whored away from your God ... they shall not dwell in the land of YHWH; Ephraim shall return to Egypt and in Assyria they shall eat unclean food",
+"claim": "Hosea tells Israel not to rejoice like the nations, because it has whored from its God and loved a harlot's wage on every threshing floor; floor and winepress will not feed them; they will not remain in YHWH's land but Ephraim will return to Egypt and eat unclean food in Assyria.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Israel",
+"ref": "Hos.9.1",
+"note": "whored away from your God, loved a harlot's wage"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "vetitive with כִּי motive; announcement of exile"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "זָנָה",
+"gloss": "to whore"
+},
+{
+"lemma": "אֶתְנָן",
+"gloss": "harlot's wage"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+}
+]
+},
+{
+"id": "Hos.9.4a",
+"ref": "Hos.9.4",
+"end": "Hos.9.6",
+"heb": "לֹא־יִסְּכוּ לַיהוָה יַיִן … מַה־תַּעֲשׂוּ לְיוֹם מוֹעֵד וּלְיוֹם חַג־יְהוָה … מִצְרַיִם תְּקַבְּצֵם מֹף תְּקַבְּרֵם",
+"gloss": "They shall not pour out wine to YHWH ... What will you do on the day of appointed feast and on the day of YHWH's festival? ... Egypt will gather them, Memphis will bury them",
+"claim": "Hosea states that in exile they will pour no wine offerings to YHWH and their sacrifices will not please him, being like mourners' bread that defiles; he asks what they will do on YHWH's feast day; fleeing destruction, Egypt will gather them, Memphis bury them, and nettles take their treasures and tents.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement with rhetorical question"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Memphis (Moph) as a place of burial and of Israelite/Judahite refugees in Egypt (Egyptian records; Elephantine papyri)",
+"keyTerms": [
+{
+"lemma": "נָסַךְ",
+"gloss": "to pour a libation"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed feast"
+},
+{
+"lemma": "מֹף",
+"gloss": "Memphis"
+}
+]
+},
+{
+"id": "Hos.9.7a",
+"ref": "Hos.9.7",
+"end": "Hos.9.9",
+"heb": "בָּאוּ יְמֵי הַפְּקֻדָּה … אֱוִיל הַנָּבִיא מְשֻׁגָּע אִישׁ הָרוּחַ עַל רֹב עֲוֺנְךָ … צֹפֶה אֶפְרַיִם עִם־אֱלֹהָי נָבִיא פַּח יָקוֹשׁ עַל־כָּל־דְּרָכָיו",
+"gloss": "The days of visitation have come ... the prophet is a fool, the man of the spirit is mad, because of the greatness of your iniquity ... Ephraim is a watchman with my God; the prophet—a fowler's snare is on all his ways",
+"claim": "Hosea announces that the days of punishment and recompense have come; the prophet is called a fool and the man of the spirit mad because of Israel's great iniquity and hostility; the prophet, a watchman for Ephraim with his God, finds snares on all his ways and hostility in his God's house; they have corrupted themselves deeply as in the days of Gibeah, and God will remember and punish.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "Israel (as quoted or characterized)",
+"of": "the prophet / man of the spirit",
+"ref": "Hos.9.7",
+"note": "fool, mad"
+},
+{
+"evaluator": "Hosea",
+"of": "the prophet",
+"ref": "Hos.9.8",
+"note": "watchman of Ephraim with my God"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement (בָּאוּ ... בָּאוּ) with evaluation of the prophet"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.10.9",
+"type": "repetition",
+"note": "מִימֵי הַגִּבְעָה / כִּימֵי הַגִּבְעָה",
+"to": [
+"Hos.10.9a"
+]
+},
+{
+"ref": "Hos.8.13",
+"type": "repetition",
+"note": "יִזְכּוֹר עֲוֺנָם יִפְקוֹד חַטֹּאותָם",
+"to": [
+"Hos.8.11a"
+]
+}
+],
+"ambiguity": "Whether 'the prophet is a fool' is Israel's verdict quoted by Hosea or Hosea's own verdict on false prophets is not marked; the event called 'the days of Gibeah' is not specified.",
+"flag": {
+"reason": "9.8 syntax uncertain (whether Ephraim is the watchman or watches against the prophet)."
+},
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "אֱוִיל",
+"gloss": "fool"
+},
+{
+"lemma": "צֹפֶה",
+"gloss": "watchman"
+},
+{
+"lemma": "מַשְׂטֵמָה",
+"gloss": "hostility"
+}
+]
+},
+{
+"id": "Hos.9.10a",
+"ref": "Hos.9.10",
+"end": "Hos.9.10",
+"heb": "כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל … הֵמָּה בָּאוּ בַעַל־פְּעוֹר וַיִּנָּזְרוּ לַבֹּשֶׁת וַיִּהְיוּ שִׁקּוּצִים כְּאָהֳבָם",
+"gloss": "Like grapes in the wilderness I found Israel ... they came to Baal-Peor and consecrated themselves to shame and became detestable like what they loved",
+"claim": "YHWH recalls that he found Israel like grapes in the wilderness and saw their fathers as first figs, but they came to Baal-Peor, devoted themselves to the shameful thing and became as detestable as what they loved.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect oracle",
+"criterion": "first-person divine recollection with simile"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Num.25.3",
+"type": "callback",
+"note": "בַּעַל פְּעוֹר; וַיִּצָּמֶד / וַיִּנָּזְרוּ",
+"to": [
+"Num.25.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָצָא",
+"gloss": "to find"
+},
+{
+"lemma": "בַּעַל פְּעוֹר",
+"gloss": "Baal-Peor"
+},
+{
+"lemma": "שִׁקּוּץ",
+"gloss": "detestable thing"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Hos.9.10a -> Num.25.3: וַיִּנָּזְרוּ"
+]
+},
+{
+"id": "Hos.9.11a",
+"ref": "Hos.9.11",
+"end": "Hos.9.13",
+"heb": "אֶפְרַיִם כָּעוֹף יִתְעוֹפֵף כְּבוֹדָם מִלֵּדָה וּמִבֶּטֶן וּמֵהֵרָיוֹן … כִּי־גַם־אוֹי לָהֶם בְּשׂוּרִי מֵהֶם",
+"gloss": "Ephraim—like a bird their glory shall fly away: no birth, no womb, no conception ... for woe also to them when I turn away from them",
+"claim": "YHWH declares that Ephraim's glory will fly away: no birth, pregnancy or conception; even if they raise children he will bereave them; woe to them when he departs; Ephraim, once planted like Tyre, must bring out its children to the slayer.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "simile with woe-exclamation"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "9.13 (כַּאֲשֶׁר־רָאִיתִי לְצוֹר שְׁתוּלָה בְנָוֶה) is obscure; LXX reportedly differs ('for prey'); unverified."
+},
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "שָׁכַל",
+"gloss": "to bereave"
+},
+{
+"lemma": "אוֹי",
+"gloss": "woe"
+}
+]
+},
+{
+"id": "Hos.9.14a",
+"ref": "Hos.9.14",
+"end": "Hos.9.14",
+"heb": "תֵּן־לָהֶם יְהוָה מַה־תִּתֵּן תֵּן־לָהֶם רֶחֶם מַשְׁכִּיל וְשָׁדַיִם צֹמְקִים",
+"gloss": "Give them, YHWH—what will you give? Give them a miscarrying womb and dry breasts",
+"claim": "Hosea prays to YHWH, asking him to give Ephraim a miscarrying womb and dry breasts.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "prophetic prayer",
+"criterion": "vocative imperative addressed to YHWH with self-interrupting question"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "שָׁכַל",
+"gloss": "(Hiphil) to miscarry"
+}
+]
+},
+{
+"id": "Hos.9.15a",
+"ref": "Hos.9.15",
+"end": "Hos.9.16",
+"heb": "כָּל־רָעָתָם בַּגִּלְגָּל כִּי־שָׁם שְׂנֵאתִים עַל רֹעַ מַעַלְלֵיהֶם מִבֵּיתִי אֲגָרְשֵׁם לֹא אוֹסֵף אַהֲבָתָם",
+"gloss": "All their evil is in Gilgal, for there I hated them; for the evil of their deeds I will drive them from my house; I will love them no more",
+"claim": "YHWH declares that all their evil is at Gilgal, where he came to hate them; because of their evil deeds he will drive them from his house and love them no more, for all their princes are rebels; Ephraim is struck, its root dried, and he will kill the darlings of their womb.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Israel's princes",
+"ref": "Hos.9.15",
+"note": "all their princes are rebels"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with עַל and כִּי clauses, first-person verdict"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.4.15",
+"type": "repetition",
+"note": "הַגִּלְגָּל as site of guilt",
+"to": [
+"Hos.4.15a"
+]
+},
+{
+"ref": "Hos.12.12",
+"type": "repetition",
+"note": "בַּגִּלְגָּל",
+"to": [
+"Hos.12.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂנֵא",
+"gloss": "to hate"
+},
+{
+"lemma": "גֵּרַשׁ",
+"gloss": "to drive out"
+},
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Hos.9.17a",
+"ref": "Hos.9.17",
+"end": "Hos.9.17",
+"heb": "יִמְאָסֵם אֱלֹהַי כִּי לֹא שָׁמְעוּ לוֹ וְיִהְיוּ נֹדְדִים בַּגּוֹיִם",
+"gloss": "My God will reject them, for they did not listen to him, and they shall be wanderers among the nations",
+"claim": "Hosea declares that his God will reject them because they did not listen to him, and they will be wanderers among the nations.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic verdict",
+"criterion": "prophet's first-person 'my God' with כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "מָאַס",
+"gloss": "to reject"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "to listen"
+},
+{
+"lemma": "נָדַד",
+"gloss": "to wander"
+}
+]
+},
+{
+"id": "Hos.10.1a",
+"ref": "Hos.10.1",
+"end": "Hos.10.2",
+"heb": "גֶּפֶן בּוֹקֵק יִשְׂרָאֵל … כְּרֹב לְפִרְיוֹ הִרְבָּה לַמִּזְבְּחוֹת כְּטוֹב לְאַרְצוֹ הֵיטִיבוּ מַצֵּבוֹת חָלַק לִבָּם עַתָּה יֶאְשָׁמוּ",
+"gloss": "Israel is a luxuriant vine ... according to the abundance of his fruit he multiplied altars; according to the goodness of his land they made good pillars; their heart is divided; now they shall bear guilt",
+"claim": "Hosea states that Israel is a luxuriant vine whose altars and pillars increased with its prosperity; their heart is false, they will bear guilt, and he (YHWH) will break their altars and destroy their pillars.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Israel",
+"ref": "Hos.10.2",
+"note": "their heart is divided (false)"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "metaphor and proportional correlation (כְּ ... כְּ)"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+}
+]
+},
+{
+"id": "Hos.10.3a",
+"ref": "Hos.10.3",
+"end": "Hos.10.4",
+"heb": "כִּי עַתָּה יֹאמְרוּ אֵין מֶלֶךְ לָנוּ כִּי לֹא יָרֵאנוּ אֶת־יְהֹוָה וְהַמֶּלֶךְ מַה־יַּעֲשֶׂה־לָּנוּ דִּבְּרוּ דְבָרִים אָלוֹת שָׁוְא כָּרֹת בְּרִית",
+"gloss": "For now they will say, We have no king, for we did not fear YHWH; and the king, what would he do for us? They speak words, swearing falsely, cutting a covenant",
+"claim": "Hosea quotes Israel as saying they have no king because they did not fear YHWH and a king could do nothing for them; they speak empty words, swear falsely and make covenants, so judgment springs up like poisonous weeds in the furrows.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "quoted speech of the people + accusation"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "to fear"
+},
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+}
+]
+},
+{
+"id": "Hos.10.5a",
+"ref": "Hos.10.5",
+"end": "Hos.10.6",
+"heb": "לְעֶגְלוֹת בֵּית אָוֶן יָגוּרוּ שְׁכַן שֹׁמְרוֹן … גַּם־אוֹתוֹ לְאַשּׁוּר יוּבָל מִנְחָה לְמֶלֶךְ יָרֵב",
+"gloss": "For the calves of Beth-Aven the inhabitants of Samaria fear ... it also shall be carried to Assyria as tribute to King Yareb",
+"claim": "Hosea states that Samaria's inhabitants tremble for the calf of Beth-Aven; its people and idol-priests mourn over its glory, which has gone into exile; the calf itself will be carried to Assyria as tribute to King Yareb, and Ephraim will be ashamed of its counsel.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement of deportation"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.5.13",
+"type": "repetition",
+"note": "מֶלֶךְ יָרֵב",
+"to": [
+"Hos.5.13a"
+]
+},
+{
+"ref": "Hos.4.15",
+"type": "repetition",
+"note": "בֵּית אָוֶן",
+"to": [
+"Hos.4.15a"
+]
+}
+],
+"metaCandidate": "Assyrian records of booty and gods taken from Samaria (Sargon II inscriptions; Nimrud Prism)",
+"keyTerms": [
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "כֹּמֶר",
+"gloss": "idol-priest"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "tribute, gift"
+}
+]
+},
+{
+"id": "Hos.10.7a",
+"ref": "Hos.10.7",
+"end": "Hos.10.8",
+"heb": "נִדְמֶה שֹׁמְרוֹן מַלְכָּהּ כְּקֶצֶף עַל־פְּנֵי־מָיִם … וְאָמְרוּ לֶהָרִים כַּסּוּנוּ וְלַגְּבָעוֹת נִפְלוּ עָלֵינוּ",
+"gloss": "Samaria's king is cut off like a twig on the face of the waters ... and they will say to the mountains, Cover us, and to the hills, Fall on us",
+"claim": "Hosea announces that Samaria's king will be cut off like foam on water, the high places of Aven, Israel's sin, destroyed with thorns on their altars, and the people will call on mountains and hills to cover them.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement with quoted cry"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Luke.23.30",
+"type": "quotation",
+"note": "τοῖς ὄρεσιν· πέσετε ἐφ᾽ ἡμᾶς, καὶ τοῖς βουνοῖς· καλύψατε ἡμᾶς",
+"to": [
+"Luke.23.27a"
+]
+},
+{
+"ref": "Rev.6.16",
+"type": "quotation",
+"note": "λέγουσιν τοῖς ὄρεσιν ... πέσετε ἐφ᾽ ἡμᾶς",
+"to": [
+"Rev.6.15a"
+]
+}
+],
+"metaCandidate": "Fall of Samaria and end of its monarchy c. 722 (Assyrian records of Shalmaneser V and Sargon II)",
+"keyTerms": [
+{
+"lemma": "דָּמָה",
+"gloss": "to be cut off"
+},
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+}
+]
+},
+{
+"id": "Hos.10.9a",
+"ref": "Hos.10.9",
+"end": "Hos.10.10",
+"heb": "מִימֵי הַגִּבְעָה חָטָאתָ יִשְׂרָאֵל … בְּאַוָּתִי וְאֶסֳּרֵם וְאֻסְּפוּ עֲלֵיהֶם עַמִּים",
+"gloss": "From the days of Gibeah you have sinned, Israel ... when I desire, I will chastise them, and peoples shall be gathered against them",
+"claim": "YHWH declares that Israel has sinned since the days of Gibeah and persisted there; war will overtake them; at his desire he will discipline them and peoples will gather against them when they are bound for their double iniquity.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "historical retrospect + announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.9.9",
+"type": "repetition",
+"note": "כִּימֵי הַגִּבְעָה",
+"to": [
+"Hos.9.7a"
+]
+}
+],
+"divergence": "Ketiv עינתם (qere עוֹנֹתָם, 'their iniquities').",
+"flag": {
+"reason": "10.9b-10 syntax uncertain."
+},
+"keyTerms": [
+{
+"lemma": "גִּבְעָה",
+"gloss": "Gibeah"
+},
+{
+"lemma": "יָסַר",
+"gloss": "to discipline"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+}
+]
+},
+{
+"id": "Hos.10.11a",
+"ref": "Hos.10.11",
+"end": "Hos.10.12",
+"heb": "וְאֶפְרַיִם עֶגְלָה מְלֻמָּדָה אֹהַבְתִּי לָדוּשׁ … זִרְעוּ לָכֶם לִצְדָקָה קִצְרוּ לְפִי־חֶסֶד נִירוּ לָכֶם נִיר וְעֵת לִדְרוֹשׁ אֶת־יְהוָה עַד־יָבוֹא וְיֹרֶה צֶדֶק לָכֶם",
+"gloss": "And Ephraim is a trained heifer that loves to thresh ... Sow for yourselves for righteousness, reap according to steadfast love, break up for yourselves fallow ground; and it is time to seek YHWH until he comes and rains righteousness on you",
+"claim": "YHWH describes Ephraim as a trained heifer that loves threshing, on whose neck he will put a yoke so Ephraim, Judah and Jacob must plow and harrow; he exhorts them to sow righteousness, reap steadfast love, break fallow ground, and seek YHWH until he comes and rains righteousness on them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "exhortation",
+"criterion": "agricultural metaphor followed by plural imperatives"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Jer.4.3",
+"type": "repetition",
+"note": "נִירוּ לָכֶם נִיר",
+"to": [
+"Jer.4.3a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'light for yourselves a light of knowledge' in 10.12; unverified.",
+"flag": {
+"reason": "LXX divergence unverified; וְיֹרֶה may be 'teach' or 'rain'."
+},
+"keyTerms": [
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "to seek"
+}
+]
+},
+{
+"id": "Hos.10.13a",
+"ref": "Hos.10.13",
+"end": "Hos.10.15",
+"heb": "חֲרַשְׁתֶּם־רֶשַׁע עַוְלָתָה קְצַרְתֶּם … כִּי־בָטַחְתָּ בְדַרְכְּךָ בְּרֹב גִּבּוֹרֶיךָ … כְּשֹׁד שַׁלְמַן בֵּית אַרְבֵאל … בַּשַּׁחַר נִדְמֹה נִדְמָה מֶלֶךְ יִשְׂרָאֵל",
+"gloss": "You have plowed wickedness, you have reaped injustice ... because you trusted in your way, in the multitude of your warriors ... as Shalman destroyed Beth-Arbel ... at dawn the king of Israel shall be utterly cut off",
+"claim": "YHWH states that because Israel trusted in its way and its many warriors, tumult will rise and its fortresses be destroyed as Shalman destroyed Beth-Arbel, mothers dashed with children; so Bethel will do to them for their great evil, and at dawn Israel's king will be cut off.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation with כִּי + comparison to a past atrocity"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Identity of Shalman (Shalmaneser, or Salamanu of Moab named in Tiglath-pileser III's tribute list) and Beth-Arbel (Irbid)",
+"ambiguity": "Shalman and the destruction of Beth-Arbel are not otherwise identified in the text.",
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "to trust"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "warrior"
+},
+{
+"lemma": "שַׁלְמַן",
+"gloss": "Shalman"
+}
+]
+},
+{
+"id": "Hos.11.1a",
+"ref": "Hos.11.1",
+"end": "Hos.11.2",
+"heb": "כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ וּמִמִּצְרַיִם קָרָאתִי לִבְנִי קָרְאוּ לָהֶם כֵּן הָלְכוּ מִפְּנֵיהֶם לַבְּעָלִים יְזַבֵּחוּ",
+"gloss": "When Israel was a youth I loved him, and out of Egypt I called my son; they called to them, so they went from before them; to the Baals they sacrifice",
+"claim": "YHWH recalls that he loved Israel as a youth and called his son out of Egypt; but the more they were called, the more they went away, sacrificing to the Baals and burning incense to images.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect oracle",
+"criterion": "first-person divine recollection of the exodus"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Exod.4.22",
+"type": "callback",
+"note": "Israel as YHWH's son: בְּנִי בְכֹרִי יִשְׂרָאֵל",
+"to": [
+"Exod.4.22a"
+]
+},
+{
+"ref": "Matt.2.15",
+"type": "quotation",
+"note": "Matthew quotes ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου as fulfilled",
+"to": [
+"Matt.2.15a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'his children' (τὰ τέκνα αὐτοῦ) for 'my son' in 11.1 and 'as I called them' in 11.2; unverified.",
+"flag": {
+"reason": "LXX divergences unverified; 11.2 'they called to them' has an unexpressed subject."
+},
+"keyTerms": [
+{
+"lemma": "אָהֵב",
+"gloss": "to love"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "קָרָא",
+"gloss": "to call"
+}
+]
+},
+{
+"id": "Hos.11.3a",
+"ref": "Hos.11.3",
+"end": "Hos.11.4",
+"heb": "וְאָנֹכִי תִרְגַּלְתִּי לְאֶפְרַיִם קָחָם עַל־זְרוֹעֹתָיו וְלֹא יָדְעוּ כִּי רְפָאתִים בְּחַבְלֵי אָדָם אֶמְשְׁכֵם בַּעֲבֹתוֹת אַהֲבָה",
+"gloss": "And I taught Ephraim to walk, taking them on his arms, but they did not know that I healed them; with cords of a man I drew them, with ropes of love",
+"claim": "YHWH says he taught Ephraim to walk, took them in his arms and healed them though they did not know it; he drew them with human cords and bands of love, was to them like those who lift a yoke from the jaws, and bent down to feed them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim",
+"ref": "Hos.11.3",
+"note": "did not know that YHWH healed them"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "historical retrospect oracle",
+"criterion": "first-person divine recollection with parent imagery"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "רָפָא",
+"gloss": "to heal"
+},
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+},
+{
+"lemma": "חֶבֶל",
+"gloss": "cord"
+}
+]
+},
+{
+"id": "Hos.11.5a",
+"ref": "Hos.11.5",
+"end": "Hos.11.7",
+"heb": "לֹא יָשׁוּב אֶל־אֶרֶץ מִצְרַיִם וְאַשּׁוּר הוּא מַלְכּוֹ כִּי מֵאֲנוּ לָשׁוּב … וְעַמִּי תְלוּאִים לִמְשׁוּבָתִי",
+"gloss": "He shall not return to the land of Egypt, but Assyria shall be his king, because they refused to return ... and my people are bent on turning away from me",
+"claim": "YHWH declares that Israel will not return to Egypt but Assyria will be its king because they refused to return to him; the sword will rage in their cities because of their counsels; his people are bent on apostasy, and though called upward none rises.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement with כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"flag": {
+"reason": "11.5a לֹא may be read as לוֹ ('surely he shall return'); 11.7b is obscure."
+},
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "מֵאֵן",
+"gloss": "to refuse"
+},
+{
+"lemma": "מְשׁוּבָה",
+"gloss": "turning away, apostasy"
+}
+]
+},
+{
+"id": "Hos.11.8a",
+"ref": "Hos.11.8",
+"end": "Hos.11.9",
+"heb": "אֵיךְ אֶתֶּנְךָ אֶפְרַיִם … נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי לֹא אֶעֱשֶׂה חֲרוֹן אַפִּי … כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ",
+"gloss": "How can I give you up, Ephraim ... my heart is turned over within me, my compassions are kindled together; I will not execute the heat of my anger ... for I am God and not a man, the Holy One in your midst",
+"claim": "YHWH asks how he can give up Ephraim or make him like Admah and Zeboiim; his heart recoils and his compassion grows warm; he will not execute his fierce anger or destroy Ephraim again, giving as reason that he is God and not man, the Holy One in their midst, and will not come in wrath.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Ephraim / Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine soliloquy",
+"criterion": "rhetorical questions with first-person self-description and כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Deut.29.22",
+"type": "callback",
+"note": "אַדְמָה וּצְבוֹיִם overthrown with Sodom and Gomorrah",
+"to": [
+"Deut.29.21a"
+]
+},
+{
+"ref": "Num.23.19",
+"type": "repetition",
+"note": "לֹא אִישׁ אֵל / אֵל אָנֹכִי וְלֹא־אִישׁ",
+"to": [
+"Num.23.18a"
+]
+}
+],
+"flag": {
+"reason": "וְלֹא אָבוֹא בְּעִיר is uncertain ('I will not come into a city' or 'in wrath', reading עִיר as 'agitation')."
+},
+"keyTerms": [
+{
+"lemma": "אֵל",
+"gloss": "God"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "נִחוּמִים",
+"gloss": "compassion"
+}
+]
+},
+{
+"id": "Hos.11.10a",
+"ref": "Hos.11.10",
+"end": "Hos.11.11",
+"heb": "אַחֲרֵי יְהוָה יֵלְכוּ כְּאַרְיֵה יִשְׁאָג … יֶחֶרְדוּ כְצִפּוֹר מִמִּצְרַיִם וּכְיוֹנָה מֵאֶרֶץ אַשּׁוּר וְהוֹשַׁבְתִּים עַל־בָּתֵּיהֶם נְאֻם־יְהוָה",
+"gloss": "They shall walk after YHWH; he will roar like a lion ... they shall come trembling like a bird from Egypt and like a dove from the land of Assyria, and I will settle them in their houses, declares YHWH",
+"claim": "It is declared that they will follow YHWH, who will roar like a lion; his children will come trembling from the west, from Egypt and Assyria like birds and doves, and YHWH will settle them in their homes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "promise closed by נְאֻם־יְהוָה"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.7.11",
+"type": "callback",
+"note": "כְּיוֹנָה ... מִצְרַיִם ... אַשּׁוּר reversed",
+"to": [
+"Hos.7.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁאַג",
+"gloss": "to roar"
+},
+{
+"lemma": "חָרַד",
+"gloss": "to tremble"
+},
+{
+"lemma": "יָשַׁב",
+"gloss": "(Hiphil) to settle"
+}
+]
+},
+{
+"id": "Hos.12.1a",
+"ref": "Hos.12.1",
+"end": "Hos.12.2",
+"heb": "סְבָבֻנִי בְכַחַשׁ אֶפְרַיִם וּבְמִרְמָה בֵּית יִשְׂרָאֵל … וּבְרִית עִם־אַשּׁוּר יִכְרֹתוּ וְשֶׁמֶן לְמִצְרַיִם יוּבָל",
+"gloss": "Ephraim has surrounded me with lies and the house of Israel with deceit ... and they cut a covenant with Assyria and oil is carried to Egypt",
+"claim": "YHWH says Ephraim surrounds him with lies and deceit; Ephraim herds wind and chases the east wind, multiplying falsehood and violence, making a covenant with Assyria and carrying oil to Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim",
+"ref": "Hos.12.2",
+"note": "herds wind, multiplies lies and violence"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "first-person divine accusation"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Israel's treaty with Assyria and overtures to Egypt (Assyrian vassal treaties; tribute lists)",
+"ambiguity": "Whether 12.1b on Judah ('still roams with God / is faithful with the holy ones') is praise or censure is not clear; קְדוֹשִׁים may be 'holy ones' or 'the Holy One'.",
+"keyTerms": [
+{
+"lemma": "כַּחַשׁ",
+"gloss": "lie"
+},
+{
+"lemma": "מִרְמָה",
+"gloss": "deceit"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Hos.12.3a",
+"ref": "Hos.12.3",
+"end": "Hos.12.5",
+"heb": "וְרִיב לַיהוָה עִם־יְהוּדָה … בַּבֶּטֶן עָקַב אֶת־אָחִיו וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים וָיָּשַׂר אֶל־מַלְאָךְ וַיֻּכָל … בֵּית־אֵל יִמְצָאֶנּוּ וְשָׁם יְדַבֵּר עִמָּנוּ",
+"gloss": "And YHWH has a dispute with Judah ... in the womb he took his brother by the heel, and in his strength he strove with God; he strove with the messenger and prevailed ... at Bethel he found him and there he spoke with us",
+"claim": "Hosea states that YHWH has a dispute with Judah and will punish Jacob according to his ways; recalling that Jacob grasped his brother's heel in the womb, strove with God and with the messenger and prevailed, wept and sought favour, and that at Bethel God found him and spoke there with 'us'.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel / Judah",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "lawsuit oracle with historical retrospect",
+"criterion": "רִיב announcement followed by allusion to patriarchal narrative"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Gen.25.26",
+"type": "callback",
+"note": "Jacob's hand on Esau's heel (בַּעֲקֵב עֵשָׂו)",
+"to": [
+"Gen.25.24a"
+]
+},
+{
+"ref": "Gen.32.29",
+"type": "repetition",
+"note": "כִּי־שָׂרִיתָ עִם־אֱלֹהִים ... וַתּוּכָל",
+"to": [
+"Gen.32.26a"
+]
+},
+{
+"ref": "Gen.35.15",
+"type": "callback",
+"note": "God spoke with Jacob at בֵּית־אֵל",
+"to": [
+"Gen.35.13a"
+]
+}
+],
+"ambiguity": "The subjects of 'wept' and 'found him' in 12.5 are not specified (Jacob or the messenger; God or Jacob).",
+"keyTerms": [
+{
+"lemma": "עָקַב",
+"gloss": "to grasp the heel, supplant"
+},
+{
+"lemma": "שָׂרָה",
+"gloss": "to strive"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+}
+]
+},
+{
+"id": "Hos.12.6a",
+"ref": "Hos.12.6",
+"end": "Hos.12.7",
+"heb": "וַיהוָה אֱלֹהֵי הַצְּבָאוֹת יְהוָה זִכְרוֹ וְאַתָּה בֵּאלֹהֶיךָ תָשׁוּב חֶסֶד וּמִשְׁפָּט שְׁמֹר וְקַוֵּה אֶל־אֱלֹהֶיךָ תָּמִיד",
+"gloss": "And YHWH, God of hosts, YHWH is his memorial name; and you, by your God you shall return; keep steadfast love and justice, and wait for your God continually",
+"claim": "Hosea affirms that YHWH God of hosts, 'YHWH', is his name of remembrance, and exhorts Israel to return by its God, keep steadfast love and justice, and wait for its God continually.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "doxology and exhortation",
+"criterion": "hymnic name-declaration followed by imperatives"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Exod.3.15",
+"type": "callback",
+"note": "יְהוָה ... וְזֶה זִכְרִי לְדֹר דֹּר",
+"to": [
+"Exod.3.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זֵכֶר",
+"gloss": "memorial, name"
+},
+{
+"lemma": "צְבָאוֹת",
+"gloss": "hosts"
+},
+{
+"lemma": "קָוָה",
+"gloss": "to wait for"
+}
+]
+},
+{
+"id": "Hos.12.8a",
+"ref": "Hos.12.8",
+"end": "Hos.12.9",
+"heb": "כְּנַעַן בְּיָדוֹ מֹאזְנֵי מִרְמָה לַעֲשֹׁק אָהֵב וַיֹּאמֶר אֶפְרַיִם אַךְ עָשַׁרְתִּי מָצָאתִי אוֹן לִי",
+"gloss": "A trader—in his hand are false balances; he loves to oppress; and Ephraim said, Surely I have become rich, I have found wealth for myself",
+"claim": "Ephraim is likened to a merchant with false scales who loves to oppress; Ephraim claims he has become rich and that in all his labour no iniquity that is sin will be found in him.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"evaluations": [
+{
+"evaluator": "Hosea",
+"of": "Ephraim",
+"ref": "Hos.12.8",
+"note": "like a trader with false balances who loves to oppress"
+},
+{
+"evaluator": "Ephraim (self-assessment)",
+"of": "Ephraim",
+"ref": "Hos.12.9",
+"note": "claims no iniquity will be found in his gains"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "metaphor with quoted boast"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Amos.8.5",
+"type": "repetition",
+"note": "מֹאזְנֵי מִרְמָה",
+"to": [
+"Amos.8.4a"
+]
+},
+{
+"ref": "Prov.11.1",
+"type": "repetition",
+"note": "מֹאזְנֵי מִרְמָה תּוֹעֲבַת יְהוָה",
+"to": [
+"Prov.11.1a"
+]
+}
+],
+"ambiguity": "כְּנַעַן may be the name Canaan or the common noun 'trader'.",
+"keyTerms": [
+{
+"lemma": "מֹאזְנַיִם",
+"gloss": "scales"
+},
+{
+"lemma": "מִרְמָה",
+"gloss": "deceit"
+},
+{
+"lemma": "עָשַׁר",
+"gloss": "to be rich"
+}
+]
+},
+{
+"id": "Hos.12.10a",
+"ref": "Hos.12.10",
+"end": "Hos.12.11",
+"heb": "וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם עֹד אוֹשִׁיבְךָ בָאֳהָלִים כִּימֵי מוֹעֵד וְדִבַּרְתִּי עַל־הַנְּבִיאִים וְאָנֹכִי חָזוֹן הִרְבֵּיתִי וּבְיַד הַנְּבִיאִים אֲדַמֶּה",
+"gloss": "And I am YHWH your God from the land of Egypt; I will again make you dwell in tents as in the days of the appointed feast; and I spoke to the prophets, and I multiplied vision, and by the hand of the prophets I give likenesses",
+"claim": "YHWH identifies himself as Israel's God since the land of Egypt, says he will again make Israel dwell in tents as at the festival, and states that he spoke through the prophets, multiplied visions and gave parables by their hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "self-identification oracle",
+"criterion": "אָנֹכִי יְהוָה אֱלֹהֶיךָ formula with first-person statements"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "אָנֹכִי יְהוָה אֱלֹהֶיךָ ... מֵאֶרֶץ מִצְרַיִם",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Hos.13.4",
+"type": "repetition",
+"note": "וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם",
+"to": [
+"Hos.13.4a"
+]
+},
+{
+"ref": "Lev.23.42",
+"type": "callback",
+"note": "dwelling בַּסֻּכֹּת at the festival",
+"to": [
+"Lev.23.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזוֹן",
+"gloss": "vision"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "דָּמָה",
+"gloss": "(Piel) to liken, speak in parables"
+}
+]
+},
+{
+"id": "Hos.12.12a",
+"ref": "Hos.12.12",
+"end": "Hos.12.12",
+"heb": "אִם־גִּלְעָד אָוֶן אַךְ־שָׁוְא הָיוּ בַּגִּלְגָּל שְׁוָרִים זִבֵּחוּ גַּם מִזְבְּחוֹתָם כְּגַלִּים עַל תַּלְמֵי שָׂדָי",
+"gloss": "If Gilead is iniquity, surely they have become nothing; in Gilgal they sacrifice bulls; their altars also are like heaps on the furrows of the field",
+"claim": "It is declared that Gilead is iniquity and worthless, and in Gilgal they sacrifice bulls, so their altars will become like stone heaps in the furrows of the field.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "conditional assertion with wordplay Gilead/Gilgal/gallim"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.6.8",
+"type": "repetition",
+"note": "גִּלְעָד ... פֹּעֲלֵי אָוֶן",
+"to": [
+"Hos.6.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָוֶן",
+"gloss": "iniquity, nothingness"
+},
+{
+"lemma": "גַּל",
+"gloss": "heap"
+},
+{
+"lemma": "שׁוֹר",
+"gloss": "bull"
+}
+]
+},
+{
+"id": "Hos.12.13a",
+"ref": "Hos.12.13",
+"end": "Hos.12.14",
+"heb": "וַיִּבְרַח יַעֲקֹב שְׂדֵה אֲרָם וַיַּעֲבֹד יִשְׂרָאֵל בְּאִשָּׁה וּבְאִשָּׁה שָׁמָר וּבְנָבִיא הֶעֱלָה יְהוָה אֶת־יִשְׂרָאֵל מִמִּצְרָיִם וּבְנָבִיא נִשְׁמָר",
+"gloss": "And Jacob fled to the field of Aram, and Israel served for a wife, and for a wife he kept (sheep); and by a prophet YHWH brought Israel up from Egypt, and by a prophet he was kept",
+"claim": "Hosea recalls that Jacob fled to Aram and served and kept watch for a wife, and that by a prophet YHWH brought Israel up from Egypt and by a prophet Israel was kept.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "historical retrospect",
+"criterion": "wayyiqtol narrative allusion with parallel 'by a woman / by a prophet'"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Gen.29.20",
+"type": "callback",
+"note": "וַיַּעֲבֹד יַעֲקֹב בְּרָחֵל",
+"to": [
+"Gen.29.15a"
+]
+},
+{
+"ref": "Gen.28.5",
+"type": "callback",
+"note": "Jacob goes to פַּדֶּנָה אֲרָם",
+"to": [
+"Gen.27.46a"
+]
+}
+],
+"ambiguity": "The prophet through whom YHWH brought Israel from Egypt is not named.",
+"keyTerms": [
+{
+"lemma": "בָּרַח",
+"gloss": "to flee"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "to keep, guard"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Hos.12.15a",
+"ref": "Hos.12.15",
+"end": "Hos.12.15",
+"heb": "הִכְעִיס אֶפְרַיִם תַּמְרוּרִים וְדָמָיו עָלָיו יִטּוֹשׁ וְחֶרְפָּתוֹ יָשִׁיב לוֹ אֲדֹנָיו",
+"gloss": "Ephraim has provoked bitter anger; so his bloodguilt he will leave upon him, and his reproach his Lord will return to him",
+"claim": "Hosea states that Ephraim provoked bitter anger, so his Lord will leave his bloodguilt on him and repay his reproach.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "accusation + announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "כָּעַס",
+"gloss": "to provoke"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood, bloodguilt"
+},
+{
+"lemma": "אָדוֹן",
+"gloss": "lord"
+}
+]
+},
+{
+"id": "Hos.13.1a",
+"ref": "Hos.13.1",
+"end": "Hos.13.3",
+"heb": "כְּדַבֵּר אֶפְרַיִם רְתֵת נָשָׂא הוּא בְּיִשְׂרָאֵל וַיֶּאְשַׁם בַּבַּעַל וַיָּמֹת … זֹבְחֵי אָדָם עֲגָלִים יִשָּׁקוּן לָכֵן יִהְיוּ כַּעֲנַן־בֹּקֶר",
+"gloss": "When Ephraim spoke, there was trembling; he was exalted in Israel; but he became guilty through Baal and died ... sacrificers of men kiss calves; therefore they shall be like the morning cloud",
+"claim": "It is declared that Ephraim was once feared and exalted in Israel but incurred guilt through Baal and died; now they sin more, making molten images of silver, all craftsmen's work, and men who sacrifice kiss calves; therefore they will vanish like morning cloud, dew, chaff and smoke.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "historical retrospect + accusation + לָכֵן announcement"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.6.4",
+"type": "repetition",
+"note": "כַּעֲנַן־בֹּקֶר וְכַטַּל מַשְׁכִּים הֹלֵךְ",
+"to": [
+"Hos.6.4a"
+]
+}
+],
+"flag": {
+"reason": "זֹבְחֵי אָדָם may mean 'those who sacrifice humans' or 'sacrificers among men'; syntax uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אָשַׁם",
+"gloss": "to be guilty"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "molten image"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+}
+]
+},
+{
+"id": "Hos.13.4a",
+"ref": "Hos.13.4",
+"end": "Hos.13.6",
+"heb": "וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם וֵאלֹהִים זוּלָתִי לֹא תֵדָע וּמוֹשִׁיעַ אַיִן בִּלְתִּי אֲנִי יְדַעְתִּיךָ בַּמִּדְבָּר",
+"gloss": "And I am YHWH your God from the land of Egypt; and a god besides me you shall not know, and there is no savior except me; I knew you in the wilderness",
+"claim": "YHWH identifies himself as Israel's God from Egypt, besides whom Israel is to know no god and apart from whom there is no saviour; he knew them in the wilderness, but when they were fed and satisfied their heart was lifted up and they forgot him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "self-identification oracle",
+"criterion": "אָנֹכִי יְהוָה אֱלֹהֶיךָ formula with exclusivity clauses"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "וּמוֹשִׁיעַ אַיִן בִּלְתִּי",
+"gloss": "and there is no savior except me",
+"class": "exceptive",
+"who": "YHWH (exclusive claim)"
+}
+],
+"links": [
+{
+"ref": "Hos.12.10",
+"type": "repetition",
+"note": "וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם",
+"to": [
+"Hos.12.10a"
+]
+},
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "אָנֹכִי יְהוָה אֱלֹהֶיךָ ... מֵאֶרֶץ מִצְרַיִם",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Deut.8.14",
+"type": "repetition",
+"note": "וְשָׂבָעְתָּ ... וְרָם לְבָבֶךָ וְשָׁכַחְתָּ; cf. וַיִּשְׂבָּעוּ ... וַיָּרָם לִבָּם ... שְׁכֵחוּנִי",
+"to": [
+"Deut.8.11a"
+]
+}
+],
+"divergence": "LXX reportedly expands 13.4 with a creation clause; unverified.",
+"keyTerms": [
+{
+"lemma": "מוֹשִׁיעַ",
+"gloss": "savior"
+},
+{
+"lemma": "זוּלָה",
+"gloss": "besides"
+},
+{
+"lemma": "שָׂבַע",
+"gloss": "to be satisfied"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Hos.13.4a -> Deut.8.14: וַיִּשְׂבָּעוּ",
+"link_words_not_in_target: Hos.13.4a -> Deut.8.14: וַיָּרָם לִבָּם",
+"link_words_not_in_target: Hos.13.4a -> Deut.8.14: שְׁכֵחוּנִי"
+]
+},
+{
+"id": "Hos.13.7a",
+"ref": "Hos.13.7",
+"end": "Hos.13.8",
+"heb": "וָאֱהִי לָהֶם כְּמוֹ־שָׁחַל כְּנָמֵר עַל־דֶּרֶךְ אָשׁוּר אֶפְגְּשֵׁם כְּדֹב שַׁכּוּל וְאֶקְרַע סְגוֹר לִבָּם",
+"gloss": "So I have become to them like a lion; like a leopard I will lurk by the way; I will meet them like a bereaved bear and tear the enclosure of their heart",
+"claim": "YHWH describes himself as becoming to them like a lion, a leopard lying in wait, a bear robbed of her cubs, tearing and devouring them like a lioness and wild beast.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "first-person divine self-description by predator similes"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.5.14",
+"type": "repetition",
+"note": "כַשַּׁחַל / כְּמוֹ־שָׁחַל",
+"to": [
+"Hos.5.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁחַל",
+"gloss": "lion"
+},
+{
+"lemma": "נָמֵר",
+"gloss": "leopard"
+},
+{
+"lemma": "דֹּב",
+"gloss": "bear"
+}
+]
+},
+{
+"id": "Hos.13.9a",
+"ref": "Hos.13.9",
+"end": "Hos.13.11",
+"heb": "שִׁחֶתְךָ יִשְׂרָאֵל כִּי־בִי בְעֶזְרֶךָ אֱהִי מַלְכְּךָ אֵפוֹא … אֲשֶׁר אָמַרְתָּ תְּנָה־לִּי מֶלֶךְ וְשָׂרִים אֶתֶּן־לְךָ מֶלֶךְ בְּאַפִּי וְאֶקַּח בְּעֶבְרָתִי",
+"gloss": "It has destroyed you, Israel, that (you are) against me, your help; where now is your king ... of whom you said, Give me a king and princes; I give you a king in my anger and take him in my wrath",
+"claim": "YHWH tells Israel that its ruin is that it is against him, its help; he asks where its king and judges are to save it, of whom it said 'give me a king and princes'; he gives kings in his anger and takes them in his wrath.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "direct address with rhetorical question and quoted request"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "1Sam.8.6",
+"type": "repetition",
+"note": "תְּנָה־לָּנוּ מֶלֶךְ / תְּנָה־לִּי מֶלֶךְ",
+"to": [
+"1Sam.8.4a"
+]
+}
+],
+"divergence": "LXX reportedly reads 13.9 as 'In your destruction, Israel, who will help you?'; 13.10 אֱהִי often taken as 'where' (אַיֵּה).",
+"flag": {
+"reason": "13.9 syntax uncertain; LXX divergence unverified."
+},
+"keyTerms": [
+{
+"lemma": "עֵזֶר",
+"gloss": "help"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "עֶבְרָה",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Hos.13.12a",
+"ref": "Hos.13.12",
+"end": "Hos.13.13",
+"heb": "צָרוּר עֲוֺן אֶפְרָיִם צְפוּנָה חַטָּאתוֹ חֶבְלֵי יוֹלֵדָה יָבֹאוּ לוֹ הוּא־בֵן לֹא חָכָם",
+"gloss": "The iniquity of Ephraim is bound up; his sin is stored away; the pangs of a woman in labor come upon him; he is an unwise son",
+"claim": "It is declared that Ephraim's iniquity is bound up and his sin stored; labour pains come on him, but he is an unwise son who does not present himself at the opening of the womb.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Ephraim",
+"ref": "Hos.13.13",
+"note": "an unwise son"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "metaphor of birth"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"keyTerms": [
+{
+"lemma": "צָרַר",
+"gloss": "to bind up"
+},
+{
+"lemma": "צָפַן",
+"gloss": "to store"
+},
+{
+"lemma": "חָכָם",
+"gloss": "wise"
+}
+]
+},
+{
+"id": "Hos.13.14a",
+"ref": "Hos.13.14",
+"end": "Hos.13.14",
+"heb": "מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם אֱהִי דְבָרֶיךָ מָוֶת אֱהִי קָטָבְךָ שְׁאוֹל נֹחַם יִסָּתֵר מֵעֵינָי",
+"gloss": "From the hand of Sheol shall I ransom them? From death shall I redeem them? Where are your plagues, Death? Where is your sting, Sheol? Compassion is hidden from my eyes",
+"claim": "YHWH speaks of ransoming them from Sheol and redeeming them from death and summons Death's plagues and Sheol's destruction, declaring that compassion is hidden from his eyes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel / Death and Sheol",
+"subject": [
+"god_nature",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "rhetorical questions / apostrophe to Death and Sheol"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "1Cor.15.55",
+"type": "quotation",
+"note": "Paul quotes ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον;",
+"to": [
+"1Cor.15.54a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'where is your penalty, Death? where is your sting, Hades?'; unverified.",
+"ambiguity": "Whether 14a is a promise or a rhetorical question expecting 'no' is not marked; context (14b) favours judgment.",
+"flag": {
+"reason": "Mood of 13.14a (statement vs. question) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "מָוֶת",
+"gloss": "death"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "to ransom"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "to redeem"
+}
+]
+},
+{
+"id": "Hos.13.15a",
+"ref": "Hos.13.15",
+"end": "Hos.14.1",
+"heb": "יָבוֹא קָדִים רוּחַ יְהוָה מִמִּדְבָּר עֹלֶה וְיֵבוֹשׁ מְקוֹרוֹ … תֶּאְשַׁם שֹׁמְרוֹן כִּי מָרְתָה בֵּאלֹהֶיהָ בַּחֶרֶב יִפֹּלוּ",
+"gloss": "An east wind shall come, the wind of YHWH rising from the wilderness, and his spring shall dry up ... Samaria shall bear her guilt, for she rebelled against her God; they shall fall by the sword",
+"claim": "It is declared that though Ephraim flourishes among his brothers, an east wind, the wind of YHWH, will dry up his spring and plunder his treasures; Samaria will bear guilt for rebelling against its God, falling by the sword with infants dashed and pregnant women ripped open.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "readers / Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "announcement with כִּי motive"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"metaCandidate": "Assyrian siege and capture of Samaria (Assyrian chronicles, Sargon II inscriptions)",
+"keyTerms": [
+{
+"lemma": "קָדִים",
+"gloss": "east wind"
+},
+{
+"lemma": "מָרָה",
+"gloss": "to rebel"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Hos.14.2a",
+"ref": "Hos.14.2",
+"end": "Hos.14.4",
+"heb": "שׁוּבָה יִשְׂרָאֵל עַד יְהוָה אֱלֹהֶיךָ … אִמְרוּ אֵלָיו כָּל־תִּשָּׂא עָוֺן וְקַח־טוֹב וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ אַשּׁוּר לֹא יוֹשִׁיעֵנוּ",
+"gloss": "Return, Israel, to YHWH your God ... say to him, Take away all iniquity and accept good, and we will pay bulls, our lips; Assyria shall not save us",
+"claim": "Hosea calls Israel to return to YHWH, having stumbled in iniquity, and gives them words to say: asking him to take away all iniquity and accept good, offering their lips as bulls, renouncing Assyria, horses and calling the work of their hands 'our God', for in him the orphan finds mercy.",
+"speaker": {
+"type": "prophet",
+"name": "Hosea",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "call to repentance with liturgy",
+"criterion": "imperatives followed by a prescribed prayer"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.12.7",
+"type": "repetition",
+"note": "בֵּאלֹהֶיךָ תָשׁוּב / שׁוּבָה ... עַד יְהוָה אֱלֹהֶיךָ",
+"to": [
+"Hos.12.6a"
+]
+}
+],
+"divergence": "LXX reportedly reads 'fruit of our lips' (פְּרִי) for פָרִים 'bulls'; unverified.",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "to return"
+},
+{
+"lemma": "נָשָׂא עָוֹן",
+"gloss": "to bear/forgive iniquity"
+},
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Hos.14.2a -> Hos.12.7: שׁוּבָה"
+]
+},
+{
+"id": "Hos.14.5a",
+"ref": "Hos.14.5",
+"end": "Hos.14.8",
+"heb": "אֶרְפָּא מְשׁוּבָתָם אֹהֲבֵם נְדָבָה כִּי שָׁב אַפִּי מִמֶּנּוּ אֶהְיֶה כַטַּל לְיִשְׂרָאֵל יִפְרַח כַּשּׁוֹשַׁנָּה",
+"gloss": "I will heal their turning away; I will love them freely, for my anger has turned from him; I will be like the dew to Israel; he shall blossom like the lily",
+"claim": "YHWH declares he will heal their apostasy and love them freely, because his anger has turned away; he will be like dew to Israel, which will blossom like a lily, root like Lebanon, spread like an olive, and those dwelling in its shade will return and flourish.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "first-person promise with כִּי motive and plant similes"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"links": [
+{
+"ref": "Hos.11.7",
+"type": "back_reference",
+"note": "מְשׁוּבָה ('turning away') healed",
+"to": [
+"Hos.11.5a"
+]
+},
+{
+"ref": "Hos.6.4",
+"type": "callback",
+"note": "כַטַּל: Israel's love like dew reversed, YHWH himself as dew",
+"to": [
+"Hos.6.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָפָא",
+"gloss": "to heal"
+},
+{
+"lemma": "נְדָבָה",
+"gloss": "freewill, freely"
+},
+{
+"lemma": "טַל",
+"gloss": "dew"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Hos.14.5a -> Hos.11.7: מְשׁוּבָה"
+]
+},
+{
+"id": "Hos.14.9a",
+"ref": "Hos.14.9",
+"end": "Hos.14.9",
+"heb": "אֶפְרַיִם מַה־לִּי עוֹד לָעֲצַבִּים אֲנִי עָנִיתִי וַאֲשׁוּרֶנּוּ אֲנִי כִּבְרוֹשׁ רַעֲנָן מִמֶּנִּי פֶּרְיְךָ נִמְצָא",
+"gloss": "Ephraim—what have I to do any more with idols? I have answered and I will watch over him; I am like a luxuriant cypress; from me your fruit is found",
+"claim": "YHWH declares that Ephraim has nothing more to do with idols; he answers and watches over him, likens himself to a verdant cypress, and says Ephraim's fruit comes from him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Hosea"
+},
+"addressee": "Ephraim",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "first-person divine self-description with simile"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"ambiguity": "Whether 'what have I to do with idols' is Ephraim's or YHWH's statement is not marked.",
+"keyTerms": [
+{
+"lemma": "עָצָב",
+"gloss": "idol"
+},
+{
+"lemma": "בְּרוֹשׁ",
+"gloss": "cypress"
+},
+{
+"lemma": "פְּרִי",
+"gloss": "fruit"
+}
+]
+},
+{
+"id": "Hos.14.10a",
+"ref": "Hos.14.10",
+"end": "Hos.14.10",
+"heb": "מִי חָכָם וְיָבֵן אֵלֶּה נָבוֹן וְיֵדָעֵם כִּי־יְשָׁרִים דַּרְכֵי יְהוָה וְצַדִּקִים יֵלְכוּ בָם וּפֹשְׁעִים יִכָּשְׁלוּ בָם",
+"gloss": "Whoever is wise, let him understand these things; discerning, let him know them; for the ways of YHWH are upright, and the righteous walk in them, and transgressors stumble in them",
+"claim": "The book closes by inviting the wise and discerning to understand 'these things', stating that YHWH's ways are upright: the righteous walk in them and transgressors stumble in them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the righteous",
+"ref": "Hos.14.10",
+"note": "walk in YHWH's ways"
+},
+{
+"evaluator": "narrator",
+"of": "transgressors",
+"ref": "Hos.14.10",
+"note": "stumble in them"
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "wisdom colophon",
+"criterion": "sapiential question-imperative with כִּי motive appended to the book"
+},
+"setting": "Northern kingdom of Israel (Ephraim/Samaria), with Judah in view, in the days named in Hos.1.1; oracles addressed to Israel.",
+"ambiguity": "The speaker is not identified; the verse refers to the preceding words as 'these'.",
+"keyTerms": [
+{
+"lemma": "חָכָם",
+"gloss": "wise"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+}
+]
+}
+]

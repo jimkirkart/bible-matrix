@@ -1,0 +1,232 @@
+{
+ "unit": "Exod-01",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Exod.1.9a",
+   "finding": "Exod.1.9a: priority.kind 'ranking' assigned to the king's size comparison רַב וְעָצוּם מִמֶּנּוּ, which compares number and strength, not importance or precedence.",
+   "reason": "רַב וְעָצוּם מִמֶּנּוּ is explicit comparative wording ('more numerous and mightier than we') that sets one people over another in number and strength; the governing rules record a ranking wherever the text uses comparative wording of this kind, so the entry stands."
+  },
+  {
+   "op": "set",
+   "id": "Exod.1.20a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "the midwives",
+     "ref": "Exod.1.21",
+     "note": "The narrator states that the midwives feared God (כִּי־יָרְאוּ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים)."
+    },
+    {
+     "evaluator": "God",
+     "of": "the midwives",
+     "ref": "Exod.1.20",
+     "note": "The narrator reports that God dealt well with the midwives (וַיֵּיטֶב אֱלֹהִים לַמְיַלְּדֹת)."
+    }
+   ],
+   "reason": "The narrator characterises the midwives as fearing God and reports God's favourable dealing with them; neither verdict was recorded in the evaluations."
+  },
+  {
+   "op": "retarget",
+   "id": "Exod.2.23a",
+   "ref": "Gen.17.7",
+   "new": "Lev.26.42",
+   "note": "וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ אֶת־אַבְרָהָם אֶת־יִצְחָק וְאֶת־יַעֲקֹב (Exod 2:24) / וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב … יִצְחָק … אַבְרָהָם אֶזְכֹּר (Lev 26:42)",
+   "reason": "Gen 17:7 shares no wording with Exod 2:24 beyond בְּרִית and names only Abraham and his seed; the remembering of the covenant with Abraham, Isaac and Jacob stands in Lev 26:42 with the same verb זכר, so the link is moved there and quotes the shared wording."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.2.23a",
+   "ref": "Lev.26.42",
+   "type": "repetition",
+   "reason": "Lev 26:42 comes later than Exod 2:24, so the retargeted link is a repetition, not a back reference."
+  },
+  {
+   "op": "retarget",
+   "id": "Exod.3.7a",
+   "ref": "Gen.15.20",
+   "new": "Gen.15.21",
+   "note": "וְאֶת־הָאֱמֹרִי וְאֶת־הַכְּנַעֲנִי … וְאֶת־הַיְבוּסִי (Gen 15:21) / הַכְּנַעֲנִי … וְהָאֱמֹרִי … וְהַיְבוּסִי (Exod 3:8)",
+   "reason": "Gen 15:20 names only the Hittite, Perizzite and Rephaim; the Amorite, Canaanite and Jebusite of the note stand in Gen 15:21, which shares three of the peoples with Exod 3:8, so the link is moved there and quotes the forms."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.3.7a",
+   "ref": "Exod.2.24",
+   "note": "shared root: וַיִּשְׁמַע אֱלֹהִים אֶת־נַאֲקָתָם (2:24) / וְאֶת־צַעֲקָתָם שָׁמַעְתִּי (3:7)",
+   "reason": "The note described only a theme; God's hearing of the people's cry is expressed in both verses with the verb שׁמע, and the note now quotes the actual forms."
+  },
+  {
+   "op": "set",
+   "id": "Exod.3.12a",
+   "field": "claim",
+   "value": "God answers that he will be with Moses and says, 'this is the sign for you that I have sent you' (וְזֶה־לְּךָ הָאוֹת כִּי אָנֹכִי שְׁלַחְתִּיךָ), adding that when Moses has brought the people out of Egypt they will serve God on this mountain.",
+   "reason": "The claim took the future worship on the mountain as the sign, but the referent of וְזֶה־לְּךָ הָאוֹת is not stated; the claim now reports the words without resolving it."
+  },
+  {
+   "op": "set",
+   "id": "Exod.3.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The referent of וְזֶה־לְּךָ הָאוֹת is not stated: it may be the bush, the sending itself, or the future worship on the mountain."
+   },
+   "reason": "The entry resolved an open referent without disclosure; the uncertainty is now flagged."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.4.6a",
+   "ref": "Exod.7.19",
+   "type": "callback",
+   "reason": "The text does not present the plague of blood as fulfilling the sign given for Israel's belief in 4:9; the shared wording makes the link a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.4.6a",
+   "ref": "Exod.7.19",
+   "note": "shared root: וְהָיוּ לְדָם בַּיַּבָּשֶׁת (4:9) / וְיִהְיוּ־דָם (7:19)",
+   "reason": "The note quoted only the noun דם; it now quotes the actual forms in both verses."
+  },
+  {
+   "op": "set",
+   "id": "Exod.4.11a",
+   "field": "claim",
+   "value": "YHWH asks who gives humans a mouth and who makes them mute, deaf, seeing or blind, answering 'is it not I, YHWH?' (הֲלֹא אָנֹכִי יְהוָה), and promises to be with Moses' mouth and teach him what to speak.",
+   "reason": "הֲלֹא אָנֹכִי יְהוָה is a divine self-identification of the kind recorded in the claims of 6.2a, 6.6a, 6.8a, 6.28a and 7.3a; the claim paraphrased it away."
+  },
+  {
+   "op": "set",
+   "id": "Exod.4.22a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The speech is a כֹּה אָמַר יְהוָה message that Moses is to deliver to Pharaoh (4:22), as the addressee field states; the relaying prophet is recorded as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.1a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses and Aaron"
+   },
+   "reason": "Moses and Aaron deliver the כֹּה־אָמַר יְהוָה message to Pharaoh (5:1), as the addressee field states; the relaying speakers are recorded as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The Samaritan Pentateuch is reported to read in 5:5 that the people are now more numerous than the people of the land; the reading has not been checked against an edition."
+   },
+   "reason": "The entry records a textual divergence at 5:5 but carried no flag; a recorded divergence requires a flag stating its unverified status."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "the people",
+     "ref": "Exod.5.8",
+     "note": "Pharaoh calls the people idle (כִּי־נִרְפִּים הֵם)."
+    },
+    {
+     "evaluator": "Pharaoh",
+     "of": "the words of Moses and Aaron",
+     "ref": "Exod.5.9",
+     "note": "Pharaoh calls the words the people heed lying words (דִבְרֵי־שָׁקֶר)."
+    }
+   ],
+   "reason": "Pharaoh's verdicts on the people (נִרְפִּים) and on the words of Moses and Aaron (דִבְרֵי־שָׁקֶר) are evaluations by a character; they had been put in the flag instead of the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.6a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag held only Pharaoh's evaluation, now recorded in the evaluations field; it stated no uncertainty."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.5.6a",
+   "finding": "Exod.5.6a meta item is named 'Papyrus Anastasi VI ... (Shasu of Edom)' while its note relies on other documents.",
+   "reason": "The finding is correct: the item's note rests on the Louvre leather roll E 3226 and Papyrus Anastasi IV and states that Anastasi VI does not treat bricks. The meta field lies outside the fields these operations may set, so the matrix thread must rename the item to the documents its note actually cites."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "the officers of the sons of Israel",
+     "ref": "Exod.5.17",
+     "note": "Pharaoh tells the officers that they are idle (נִרְפִּים אַתֶּם נִרְפִּים)."
+    }
+   ],
+   "reason": "Pharaoh's verdict on the officers is explicit in the excerpt itself and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.5.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the officers of the sons of Israel",
+     "of": "Moses and Aaron",
+     "ref": "Exod.5.21",
+     "note": "The officers call on YHWH to see and judge Moses and Aaron for making them odious in Pharaoh's eyes (יֵרֶא יְהוָה עֲלֵיכֶם וְיִשְׁפֹּט אֲשֶׁר הִבְאַשְׁתֶּם אֶת־רֵיחֵנוּ)."
+    }
+   ],
+   "reason": "The officers' verdict on Moses and Aaron is explicit in 5:21 and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.6.6a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The speech is introduced by לָכֵן אֱמֹר לִבְנֵי־יִשְׂרָאֵל (6:6) and the claim says 'through Moses'; the relaying prophet is recorded as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Exod.6.8a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "Exod 6:8 continues the message Moses is told to speak to the sons of Israel (לָכֵן אֱמֹר לִבְנֵי־יִשְׂרָאֵל, 6:6); the relaying prophet is recorded as mediator, consistent with 6.6a."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.6.2a",
+   "finding": "Exod.6.3 (verse): ENG shows 'by My name \"LORD\"' where JPS 1917 is believed to print YHWH; low confidence, from memory.",
+   "reason": "Already resolved: the displayed English of Exod 6:3 now prints יהוה, with the printed footnote."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.6.4a",
+   "ref": "Exod.2.24",
+   "note": "shared root: אֶת־נַאֲקַת בְּנֵי יִשְׂרָאֵל … וָאֶזְכֹּר אֶת־בְּרִיתִי (6:5) / אֶת־נַאֲקָתָם וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ (2:24)",
+   "reason": "The note quoted the unpointed lexical forms נאקה and זכר … ברית, which stand in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.6.20a",
+   "finding": "Exod.6.20a -> Lev.18.12: דודתו",
+   "reason": "Already resolved: the link to Lev 18:12 was removed in the major-finding pass, because the passages share no wording."
+  }
+ ],
+ "unitemised": []
+}

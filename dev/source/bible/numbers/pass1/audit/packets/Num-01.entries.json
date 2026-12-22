@@ -1,0 +1,4365 @@
+[
+{
+"id": "Num.1.1a",
+"ref": "Num.1.1",
+"end": "Num.1.1",
+"heb": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה בְּמִדְבַּר סִינַי בְּאֹהֶל מוֹעֵד בְּאֶחָד לַחֹדֶשׁ הַשֵּׁנִי בַּשָּׁנָה הַשֵּׁנִית לְצֵאתָם מֵאֶרֶץ מִצְרַיִם",
+"gloss": "And YHWH spoke to Moses in the wilderness of Sinai in the tent of meeting on the first of the second month in the second year of their going out from the land of Egypt",
+"claim": "The narrator states that YHWH spoke to Moses in the tent of meeting in the wilderness of Sinai on the first day of the second month of the second year after Israel's exodus from Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol speech-introduction with dated setting formula"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.9.1",
+"type": "repetition",
+"note": "shares בְּמִדְבַּר סִינַי ... בַּשָּׁנָה הַשֵּׁנִית לְצֵאתָם מֵאֶרֶץ מִצְרַיִם",
+"to": [
+"Num.9.1a"
+]
+}
+],
+"metaCandidate": "Location of the wilderness of Sinai / Mount Sinai; archaeology of Sinai peninsula itineraries",
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "אֹהֶל מוֹעֵד",
+"gloss": "tent of meeting"
+},
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "month"
+}
+]
+},
+{
+"id": "Num.1.2a",
+"ref": "Num.1.2",
+"end": "Num.1.4",
+"heb": "שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל ... מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כָּל־יֹצֵא צָבָא בְּיִשְׂרָאֵל תִּפְקְדוּ אֹתָם ... אַתָּה וְאַהֲרֹן",
+"gloss": "Lift the head of all the congregation of the sons of Israel ... from a son of twenty years and upward, everyone going out to the host in Israel, you shall muster them ... you and Aaron",
+"claim": "YHWH commands Moses and Aaron to count the whole congregation by families and fathers' houses, by the number of names, head by head, every male twenty years and older able to go out to war, with one man per tribe, a head of his fathers' house, assisting them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (and Aaron)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "ritual/administrative prescription",
+"criterion": "plural imperative שְׂאוּ followed by yiqtol directives within divine speech"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"metaCandidate": "Ancient Near Eastern census and conscription records (e.g. Mari census texts)",
+"meta": [
+{
+"key": "mari_texts",
+"relation": "corroborates",
+"note": "Mari letters of Zimri-Lim's reign describe a census (tebibtum) of the tribal population, including the Haneans, for military levy, with registration of names and associated purification, corroborating the existence of conscription censuses of tribal groups in the second millennium BCE; it is a parallel of practice only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mari royal archives (Tell Hariri)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָשָׂא רֹאשׁ",
+"gloss": "take a count"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+},
+{
+"lemma": "צָבָא",
+"gloss": "army"
+},
+{
+"lemma": "גֻּלְגֹּלֶת",
+"gloss": "head"
+}
+]
+},
+{
+"id": "Num.1.5a",
+"ref": "Num.1.5",
+"end": "Num.1.16",
+"heb": "וְאֵלֶּה שְׁמוֹת הָאֲנָשִׁים אֲשֶׁר יַעַמְדוּ אִתְּכֶם לִרְאוּבֵן אֱלִיצוּר בֶּן־שְׁדֵיאוּר ... אֵלֶּה קריאי הָעֵדָה נְשִׂיאֵי מַטּוֹת אֲבוֹתָם רָאשֵׁי אַלְפֵי יִשְׂרָאֵל הֵם",
+"gloss": "And these are the names of the men who shall stand with you: for Reuben, Elizur son of Shedeur ... these are the called ones of the congregation, princes of the tribes of their fathers, heads of the thousands of Israel",
+"claim": "YHWH names twelve tribal assistants: Elizur son of Shedeur (Reuben), Shelumiel son of Zurishaddai (Simeon), Nahshon son of Amminadab (Judah), Nethanel son of Zuar (Issachar), Eliab son of Helon (Zebulun), Elishama son of Ammihud (Ephraim), Gamaliel son of Pedahzur (Manasseh), Abidan son of Gideoni (Benjamin), Ahiezer son of Ammishaddai (Dan), Pagiel son of Ochran (Asher), Eliasaph son of Deuel (Gad), Ahira son of Enan (Naphtali); they are the called ones of the congregation, princes of their fathers' tribes, heads of the thousands of Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "list",
+"criterion": "name list introduced by וְאֵלֶּה שְׁמוֹת with l- + tribe name per line, closed by summary אֵלֶּה ... הֵם"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.2.3",
+"type": "repetition",
+"note": "same prince names recur in the camp order, e.g. נַחְשׁוֹן בֶּן־עַמִּינָדָב",
+"to": [
+"Num.2.3a"
+]
+},
+{
+"ref": "Num.7.12",
+"type": "repetition",
+"note": "same princes bring the altar dedication offerings",
+"to": [
+"Num.7.12a"
+]
+},
+{
+"ref": "Num.10.14",
+"type": "repetition",
+"note": "same names lead the marching hosts",
+"to": [
+"Num.10.14a"
+]
+}
+],
+"divergence": "Ketiv קריאי, qere קְרוּאֵי in 1:16 (Masoretic ketiv/qere; versional readings unverified)",
+"metaCandidate": "Onomastics: theophoric names with -shaddai, -el, -tsur; comparison with second-millennium West Semitic name types",
+"flag": {
+"reason": "Ketiv/qere in 1:16 (קריאי/קרואי); and whether 1:16 continues the divine speech or is a narrator summary is not marked"
+},
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "tribe"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+}
+]
+},
+{
+"id": "Num.1.17a",
+"ref": "Num.1.17",
+"end": "Num.1.19",
+"heb": "וַיִּקַּח מֹשֶׁה וְאַהֲרֹן אֵת הָאֲנָשִׁים הָאֵלֶּה ... וַיִּתְיַלְדוּ עַל־מִשְׁפְּחֹתָם ... כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וַיִּפְקְדֵם בְּמִדְבַּר סִינָי",
+"gloss": "And Moses and Aaron took these men ... and they declared their descent by their families ... as YHWH commanded Moses, and he mustered them in the wilderness of Sinai",
+"claim": "The narrator states that Moses and Aaron took the designated men, assembled the whole congregation on the first of the second month, the people registered their descent by families and fathers' houses, and Moses mustered them in the wilderness of Sinai as YHWH had commanded.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.1.2",
+"type": "fulfillment",
+"note": "executes the command שְׂאוּ אֶת־רֹאשׁ; compliance formula כַּאֲשֶׁר צִוָּה יְהוָה",
+"to": [
+"Num.1.2a"
+]
+}
+],
+"flag": {
+"reason": "וַיִּתְיַלְדוּ is a rare hitpael of ילד; rendered 'declared their descent' tentatively"
+},
+"keyTerms": [
+{
+"lemma": "הִתְיַלֵּד",
+"gloss": "register descent"
+},
+{
+"lemma": "קָהַל",
+"gloss": "assemble"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Num.1.20a",
+"ref": "Num.1.20",
+"end": "Num.1.43",
+"heb": "וַיִּהְיוּ בְנֵי־רְאוּבֵן בְּכֹר יִשְׂרָאֵל תּוֹלְדֹתָם ... פְּקֻדֵיהֶם לְמַטֵּה רְאוּבֵן שִׁשָּׁה וְאַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאוֹת",
+"gloss": "And the sons of Reuben, firstborn of Israel, were, their generations ... their mustered ones for the tribe of Reuben: forty-six thousand and five hundred",
+"claim": "The narrator lists the mustered males twenty years and older of each tribe: Reuben 46,500; Simeon 59,300; Gad 45,650; Judah 74,600; Issachar 54,400; Zebulun 57,400; Ephraim 40,500; Manasseh 32,200; Benjamin 35,400; Dan 62,700; Asher 41,500; Naphtali 53,400; Reuben is called the firstborn of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census list",
+"criterion": "repeated formula לִבְנֵי X תּוֹלְדֹתָם ... פְּקֻדֵיהֶם לְמַטֵּה X + number, each unit closed by {P}"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"priority": {
+"heb": "בְּנֵי־רְאוּבֵן בְּכֹר יִשְׂרָאֵל",
+"note": "Reuben is designated firstborn of Israel and listed first",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Num.2.4",
+"type": "repetition",
+"note": "same tribal totals repeated in the camp arrangement",
+"to": [
+"Num.2.3a"
+]
+},
+{
+"ref": "Num.26.7",
+"type": "repetition",
+"note": "second census uses the same formula פְּקֻדֵיהֶם",
+"to": [
+"Num.26.5a"
+]
+}
+],
+"metaCandidate": "Large census figures: archaeological population estimates for Late Bronze/Iron I; ANE military muster lists",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+}
+]
+},
+{
+"id": "Num.1.44a",
+"ref": "Num.1.44",
+"end": "Num.1.46",
+"heb": "וַיִּהְיוּ כָּל־הַפְּקֻדִים שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים",
+"gloss": "And all the mustered ones were six hundred thousand and three thousand and five hundred and fifty",
+"claim": "The narrator states that the mustered men of Israel, counted by Moses, Aaron and the twelve princes, totalled 603,550.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census summary",
+"criterion": "demonstrative summary אֵלֶּה הַפְּקֻדִים with total"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Exod.38.26",
+"type": "repetition",
+"note": "identical total שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים",
+"to": [
+"Exod.38.24a"
+]
+},
+{
+"ref": "Num.2.32",
+"type": "repetition",
+"note": "identical total",
+"to": [
+"Num.2.32a"
+]
+}
+],
+"metaCandidate": "Demographic plausibility of 603,550 men; population estimates for the Sinai and Iron I highlands",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+}
+]
+},
+{
+"id": "Num.1.47a",
+"ref": "Num.1.47",
+"end": "Num.1.47",
+"heb": "וְהַלְוִיִּם לְמַטֵּה אֲבֹתָם לֹא הָתְפָּקְדוּ בְּתוֹכָם",
+"gloss": "And the Levites by the tribe of their fathers were not mustered among them",
+"claim": "The narrator states that the Levites were not counted with the other tribes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "disjunctive waw + subject + negated qatal (circumstantial note)"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.2.33",
+"type": "repetition",
+"note": "וְהַלְוִיִּם לֹא הָתְפָּקְדוּ בְּתוֹךְ",
+"to": [
+"Num.2.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+}
+]
+},
+{
+"id": "Num.1.48a",
+"ref": "Num.1.48",
+"end": "Num.1.51",
+"heb": "אַךְ אֶת־מַטֵּה לֵוִי לֹא תִפְקֹד ... וְאַתָּה הַפְקֵד אֶת־הַלְוִיִּם עַל־מִשְׁכַּן הָעֵדֻת ... וְהַזָּר הַקָּרֵב יוּמָת",
+"gloss": "Only the tribe of Levi you shall not muster ... and you, appoint the Levites over the tabernacle of the testimony ... and the stranger who comes near shall be put to death",
+"claim": "YHWH commands Moses not to count Levi among Israel, but to appoint the Levites over the tabernacle of the testimony and its vessels; they are to carry it, minister to it, camp around it, take it down and set it up, and any outsider who approaches is to be put to death.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "negated yiqtol prohibition לֹא תִפְקֹד followed by imperative and a môt yûmāt sanction"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.3.10",
+"type": "repetition",
+"note": "וְהַזָּר הַקָּרֵב יוּמָת",
+"to": [
+"Num.3.5a"
+]
+},
+{
+"ref": "Num.3.38",
+"type": "repetition",
+"note": "וְהַזָּר הַקָּרֵב יוּמָת",
+"to": [
+"Num.3.38a"
+]
+},
+{
+"ref": "Num.18.7",
+"type": "repetition",
+"note": "וְהַזָּר הַקָּרֵב יוּמָת",
+"to": [
+"Num.18.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "מִשְׁכַּן הָעֵדֻת",
+"gloss": "tabernacle of the testimony"
+},
+{
+"lemma": "זָר",
+"gloss": "outsider"
+}
+]
+},
+{
+"id": "Num.1.52a",
+"ref": "Num.1.52",
+"end": "Num.1.53",
+"heb": "וְהַלְוִיִּם יַחֲנוּ סָבִיב לְמִשְׁכַּן הָעֵדֻת וְלֹא־יִהְיֶה קֶצֶף עַל־עֲדַת בְּנֵי יִשְׂרָאֵל",
+"gloss": "And the Levites shall camp around the tabernacle of the testimony, and there shall not be wrath upon the congregation of the sons of Israel",
+"claim": "YHWH commands that Israel camp each by his camp and standard, and that the Levites camp around the tabernacle and keep its charge, stating that this is so that wrath not come upon the congregation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "yiqtol directives in divine speech with a negated purpose clause introduced by waw"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא־יִהְיֶה קֶצֶף עַל־עֲדַת בְּנֵי יִשְׂרָאֵל",
+"gloss": "and there shall not be wrath upon the congregation",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.18.5",
+"type": "repetition",
+"note": "וְלֹא־יִהְיֶה עוֹד קֶצֶף עַל־בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Num.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "קֶצֶף",
+"gloss": "wrath"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+}
+]
+},
+{
+"id": "Num.1.54a",
+"ref": "Num.1.54",
+"end": "Num.1.54",
+"heb": "וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ",
+"gloss": "And the sons of Israel did according to all that YHWH commanded Moses; so they did",
+"claim": "The narrator states that the Israelites did everything YHWH had commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "compliance formula כְּכֹל אֲשֶׁר צִוָּה יְהוָה ... כֵּן עָשׂוּ"
+},
+"setting": "wilderness of Sinai, tent of meeting, second year after the exodus",
+"links": [
+{
+"ref": "Num.2.34",
+"type": "repetition",
+"note": "וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"to": [
+"Num.2.34a"
+]
+},
+{
+"ref": "Exod.39.32",
+"type": "formula",
+"note": "כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ",
+"to": [
+"Exod.39.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Num.2.1a",
+"ref": "Num.2.1",
+"end": "Num.2.2",
+"heb": "אִישׁ עַל־דִּגְלוֹ בְאֹתֹת לְבֵית אֲבֹתָם יַחֲנוּ בְּנֵי יִשְׂרָאֵל מִנֶּגֶד סָבִיב לְאֹהֶל־מוֹעֵד יַחֲנוּ",
+"gloss": "Each man by his standard, with the signs of their fathers' house, the sons of Israel shall camp; at a distance around the tent of meeting they shall camp",
+"claim": "YHWH tells Moses and Aaron that the Israelites are to camp each by his standard with the signs of their fathers' houses, facing the tent of meeting at a distance all around.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual/administrative prescription",
+"criterion": "yiqtol directives in divine speech"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"metaCandidate": "Egyptian military camp layouts (e.g. Ramesses II Kadesh reliefs) and tribal standards",
+"meta": [
+{
+"key": "kadesh_reliefs_ramesses",
+"relation": "corroborates",
+"note": "The Kadesh reliefs (Abu Simbel, Luxor, Ramesseum) depict a rectangular Egyptian military camp with the royal tent in a central enclosure, and the army marched in divisions under divine standards (Amun, Re, Ptah, Seth); Homan and others infer a model for the Israelite camp around the tent of meeting, but the correspondence is one of form and its significance is debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Kadesh (Qadesh) battle reliefs and inscriptions of Ramesses II",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Num.2.3a",
+"ref": "Num.2.3",
+"end": "Num.2.9",
+"heb": "וְהַחֹנִים קֵדְמָה מִזְרָחָה דֶּגֶל מַחֲנֵה יְהוּדָה ... כָּל־הַפְּקֻדִים לְמַחֲנֵה יְהוּדָה מְאַת אֶלֶף וּשְׁמֹנִים אֶלֶף וְשֵׁשֶׁת־אֲלָפִים וְאַרְבַּע־מֵאוֹת ... רִאשֹׁנָה יִסָּעוּ",
+"gloss": "And those camping eastward toward sunrise: the standard of the camp of Judah ... all the mustered of the camp of Judah: 186,400 ... first they shall set out",
+"claim": "YHWH assigns the east side to the camp of Judah with Issachar and Zebulun, under Nahshon, Nethanel and Eliab, totalling 186,400, and states that this camp sets out first.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "camp list: דֶּגֶל מַחֲנֵה X + direction + prince + numbers, closed by total and marching order"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"priority": {
+"heb": "רִאשֹׁנָה יִסָּעוּ",
+"note": "Judah's camp is ordered to march first",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Num.10.14",
+"type": "fulfillment",
+"note": "Judah's standard sets out בָּרִאשֹׁנָה",
+"to": [
+"Num.10.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+}
+]
+},
+{
+"id": "Num.2.10a",
+"ref": "Num.2.10",
+"end": "Num.2.16",
+"heb": "דֶּגֶל מַחֲנֵה רְאוּבֵן תֵּימָנָה ... וְנָשִׂיא לִבְנֵי גָד אֶלְיָסָף בֶּן־רְעוּאֵל ... וּשְׁנִיִּם יִסָּעוּ",
+"gloss": "The standard of the camp of Reuben southward ... and the prince of the sons of Gad, Eliasaph son of Reuel ... and second they shall set out",
+"claim": "YHWH assigns the south side to the camp of Reuben with Simeon and Gad, under Elizur, Shelumiel and Eliasaph, totalling 151,450, and states that this camp sets out second.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "camp list formula as 2:3-9"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"priority": {
+"heb": "וּשְׁנִיִּם יִסָּעוּ",
+"note": "Reuben's camp marches second",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Num.1.14",
+"type": "repetition",
+"note": "same prince אֶלְיָסָף, there בֶּן־דְּעוּאֵל",
+"to": [
+"Num.1.5a"
+]
+}
+],
+"divergence": "MT reads רְעוּאֵל in 2:14 against דְּעוּאֵל in 1:14, 7:42, 10:20; some witnesses (reportedly SP, Vulgate) read Deuel here, LXX reportedly Ragouel throughout (unverified)",
+"flag": {
+"reason": "Internal name variation Reuel/Deuel (ר/ד) for Eliasaph's father"
+},
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "תֵּימָן",
+"gloss": "south"
+}
+]
+},
+{
+"id": "Num.2.17a",
+"ref": "Num.2.17",
+"end": "Num.2.17",
+"heb": "וְנָסַע אֹהֶל־מוֹעֵד מַחֲנֵה הַלְוִיִּם בְּתוֹךְ הַמַּחֲנֹת כַּאֲשֶׁר יַחֲנוּ כֵּן יִסָּעוּ",
+"gloss": "And the tent of meeting, the camp of the Levites, shall set out in the midst of the camps; as they camp so they shall set out",
+"claim": "YHWH states that the tent of meeting with the Levite camp is to march in the middle of the camps, and that each group marches in the order in which it camps.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual/administrative prescription",
+"criterion": "weqatal/yiqtol directive in divine speech"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"links": [
+{
+"ref": "Num.10.17",
+"type": "fulfillment",
+"note": "the tabernacle is taken down and carried in the march order",
+"to": [
+"Num.10.14a"
+]
+}
+],
+"flag": {
+"reason": "Placement of the tabernacle 'in the midst' here differs from the march order of 10:17-21; noted, not resolved"
+},
+"keyTerms": [
+{
+"lemma": "אֹהֶל מוֹעֵד",
+"gloss": "tent of meeting"
+},
+{
+"lemma": "נָסַע",
+"gloss": "set out"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Num.2.18a",
+"ref": "Num.2.18",
+"end": "Num.2.24",
+"heb": "דֶּגֶל מַחֲנֵה אֶפְרַיִם לְצִבְאֹתָם יָמָּה ... וּשְׁלִשִׁים יִסָּעוּ",
+"gloss": "The standard of the camp of Ephraim by their hosts westward ... and third they shall set out",
+"claim": "YHWH assigns the west side to the camp of Ephraim with Manasseh and Benjamin, under Elishama, Gamaliel and Abidan, totalling 108,100, and states that this camp sets out third.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "camp list formula as 2:3-9"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"priority": {
+"heb": "וּשְׁלִשִׁים יִסָּעוּ",
+"note": "Ephraim's camp marches third",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "יָם",
+"gloss": "west"
+}
+]
+},
+{
+"id": "Num.2.25a",
+"ref": "Num.2.25",
+"end": "Num.2.31",
+"heb": "דֶּגֶל מַחֲנֵה דָן צָפֹנָה ... לָאַחֲרֹנָה יִסְעוּ לְדִגְלֵיהֶם",
+"gloss": "The standard of the camp of Dan northward ... at the last they shall set out by their standards",
+"claim": "YHWH assigns the north side to the camp of Dan with Asher and Naphtali, under Ahiezer, Pagiel and Ahira, totalling 157,600, and states that this camp sets out last.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "camp list formula as 2:3-9"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"priority": {
+"heb": "לָאַחֲרֹנָה יִסְעוּ",
+"note": "Dan's camp marches last",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Num.10.25",
+"type": "fulfillment",
+"note": "Dan's camp מְאַסֵּף לְכָל־הַמַּחֲנֹת",
+"to": [
+"Num.10.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "צָפוֹן",
+"gloss": "north"
+}
+]
+},
+{
+"id": "Num.2.32a",
+"ref": "Num.2.32",
+"end": "Num.2.33",
+"heb": "אֵלֶּה פְּקוּדֵי בְנֵי־יִשְׂרָאֵל ... שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים וְהַלְוִיִּם לֹא הָתְפָּקְדוּ",
+"gloss": "These are the mustered of the sons of Israel ... 603,550, and the Levites were not mustered",
+"claim": "The narrator states that the total of the camps was 603,550 and that the Levites were not counted among Israel, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census summary",
+"criterion": "demonstrative summary אֵלֶּה פְּקוּדֵי with qatal note and compliance formula"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"links": [
+{
+"ref": "Num.1.46",
+"type": "repetition",
+"note": "identical total",
+"to": [
+"Num.1.44a"
+]
+},
+{
+"ref": "Num.1.47",
+"type": "repetition",
+"note": "הַלְוִיִּם לֹא הָתְפָּקְדוּ",
+"to": [
+"Num.1.47a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פְּקוּדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Num.2.34a",
+"ref": "Num.2.34",
+"end": "Num.2.34",
+"heb": "וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן־חָנוּ לְדִגְלֵיהֶם וְכֵן נָסָעוּ",
+"gloss": "And the sons of Israel did according to all that YHWH commanded Moses: so they camped by their standards and so they set out",
+"claim": "The narrator states that Israel camped and marched by standards, families and fathers' houses exactly as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol compliance formula"
+},
+"setting": "wilderness of Sinai; arrangement of the camp around the tent of meeting",
+"links": [
+{
+"ref": "Num.1.54",
+"type": "repetition",
+"note": "compliance formula",
+"to": [
+"Num.1.54a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דֶּגֶל",
+"gloss": "standard"
+},
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+},
+{
+"lemma": "נָסַע",
+"gloss": "set out"
+}
+]
+},
+{
+"id": "Num.3.1a",
+"ref": "Num.3.1",
+"end": "Num.3.3",
+"heb": "וְאֵלֶּה תּוֹלְדֹת אַהֲרֹן וּמֹשֶׁה בְּיוֹם דִּבֶּר יְהוָה אֶת־מֹשֶׁה בְּהַר סִינָי ... הַבְּכוֹר נָדָב וַאֲבִיהוּא אֶלְעָזָר וְאִיתָמָר ... הַכֹּהֲנִים הַמְּשֻׁחִים",
+"gloss": "And these are the generations of Aaron and Moses in the day YHWH spoke with Moses on Mount Sinai ... the firstborn Nadab, and Abihu, Eleazar and Ithamar ... the anointed priests",
+"claim": "The narrator states that the generations of Aaron and Moses at the time YHWH spoke with Moses on Mount Sinai are these: Aaron's sons Nadab the firstborn, Abihu, Eleazar and Ithamar, the anointed priests whose hand he filled to serve as priests.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "toledot formula וְאֵלֶּה תּוֹלְדֹת followed by name list"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"priority": {
+"heb": "הַבְּכוֹר נָדָב",
+"note": "Nadab is named as firstborn",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.2.4",
+"type": "formula",
+"note": "toledot heading אֵלֶּה תוֹלְדוֹת",
+"to": [
+"Gen.2.4a"
+]
+},
+{
+"ref": "Exod.6.23",
+"type": "repetition",
+"note": "same four sons נָדָב ... אֲבִיהוּא ... אֶלְעָזָר ... אִיתָמָר",
+"to": [
+"Exod.6.21a"
+]
+},
+{
+"ref": "Exod.28.41",
+"type": "back_reference",
+"note": "וּמִלֵּאתָ אֶת־יָדָם ... וְכִהֲנוּ",
+"to": [
+"Exod.28.39a"
+]
+}
+],
+"flag": {
+"reason": "Heading names Aaron and Moses but only Aaron's sons are listed"
+},
+"keyTerms": [
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "כָּהַן",
+"gloss": "serve as priest"
+}
+]
+},
+{
+"id": "Num.3.4a",
+"ref": "Num.3.4",
+"end": "Num.3.4",
+"heb": "וַיָּמָת נָדָב וַאֲבִיהוּא לִפְנֵי יְהוָה בְּהַקְרִבָם אֵשׁ זָרָה לִפְנֵי יְהוָה ... וּבָנִים לֹא־הָיוּ לָהֶם",
+"gloss": "And Nadab and Abihu died before YHWH when they offered strange fire before YHWH ... and they had no sons",
+"claim": "The narrator states that Nadab and Abihu died before YHWH in the wilderness of Sinai when they offered strange fire, that they had no sons, and that Eleazar and Ithamar served as priests in Aaron's presence.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol report"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Lev.10.1",
+"type": "back_reference",
+"note": "אֵשׁ זָרָה ... וַיָּמֻתוּ לִפְנֵי יְהוָה",
+"to": [
+"Lev.10.1a"
+]
+},
+{
+"ref": "Num.26.61",
+"type": "repetition",
+"note": "וַיָּמָת נָדָב וַאֲבִיהוּא בְּהַקְרִיבָם אֵשׁ־זָרָה",
+"to": [
+"Num.26.57a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "אֵשׁ זָרָה",
+"gloss": "strange fire"
+},
+{
+"lemma": "בָּנִים",
+"gloss": "sons"
+}
+]
+},
+{
+"id": "Num.3.5a",
+"ref": "Num.3.5",
+"end": "Num.3.10",
+"heb": "הַקְרֵב אֶת־מַטֵּה לֵוִי וְהַעֲמַדְתָּ אֹתוֹ לִפְנֵי אַהֲרֹן ... נְתוּנִם נְתוּנִם הֵמָּה לוֹ ... וְהַזָּר הַקָּרֵב יוּמָת",
+"gloss": "Bring near the tribe of Levi and set it before Aaron the priest ... given, given are they to him ... and the stranger who comes near shall be put to death",
+"claim": "YHWH commands Moses to present the tribe of Levi to Aaron to minister to him, keep his charge and the congregation's charge, and serve at the tabernacle, giving them wholly to Aaron from Israel; Aaron and his sons are to keep their priesthood, and any outsider approaching is to be put to death.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual/administrative prescription",
+"criterion": "imperative + weqatal chain in divine speech with môt yûmāt sanction"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.8.16",
+"type": "repetition",
+"note": "נְתֻנִים נְתֻנִים הֵמָּה",
+"to": [
+"Num.8.16a"
+]
+},
+{
+"ref": "Num.18.6",
+"type": "repetition",
+"note": "לָכֶם מַתָּנָה נְתֻנִים לַיהוָה",
+"to": [
+"Num.18.6a"
+]
+},
+{
+"ref": "Num.1.51",
+"type": "repetition",
+"note": "וְהַזָּר הַקָּרֵב יוּמָת",
+"to": [
+"Num.1.48a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַטֶּה",
+"gloss": "tribe"
+},
+{
+"lemma": "שָׁרַת",
+"gloss": "minister"
+},
+{
+"lemma": "נָתוּן",
+"gloss": "given"
+},
+{
+"lemma": "זָר",
+"gloss": "outsider"
+}
+]
+},
+{
+"id": "Num.3.11a",
+"ref": "Num.3.11",
+"end": "Num.3.13",
+"heb": "וַאֲנִי הִנֵּה לָקַחְתִּי אֶת־הַלְוִיִּם ... כִּי לִי כָּל־בְּכוֹר בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם הִקְדַּשְׁתִּי לִי ... אֲנִי יְהוָה",
+"gloss": "And I, behold, I have taken the Levites ... for mine is every firstborn; in the day I struck every firstborn in the land of Egypt I sanctified to myself every firstborn in Israel ... I am YHWH",
+"claim": "YHWH declares that he has taken the Levites in place of every firstborn of Israel and that they are his, because every firstborn is his: on the day he struck every firstborn in Egypt he consecrated to himself every firstborn in Israel, human and animal; he closes, 'I am YHWH'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography",
+"law"
+],
+"form": {
+"label": "divine declaration",
+"criterion": "first-person qatal with הִנֵּה, causal כִּי clause, closing self-identification אֲנִי יְהוָה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לִי כָּל־בְּכוֹר",
+"gloss": "for every firstborn is mine",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.13.2",
+"type": "back_reference",
+"note": "קַדֶּשׁ־לִי כָל־בְּכוֹר ... לִי הוּא",
+"to": [
+"Exod.13.1a"
+]
+},
+{
+"ref": "Exod.12.29",
+"type": "back_reference",
+"note": "וַיהוָה הִכָּה כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם",
+"to": [
+"Exod.12.29a"
+]
+},
+{
+"ref": "Num.8.17",
+"type": "repetition",
+"note": "כִּי לִי כָל־בְּכוֹר ... בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם הִקְדַּשְׁתִּי",
+"to": [
+"Num.8.16a"
+]
+},
+{
+"ref": "Lev.18.5",
+"type": "formula",
+"note": "אֲנִי יְהוָה",
+"to": [
+"Lev.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Num.3.14a",
+"ref": "Num.3.14",
+"end": "Num.3.16",
+"heb": "פְּקֹד אֶת־בְּנֵי לֵוִי ... כָּל־זָכָר מִבֶּן־חֹדֶשׁ וָמַעְלָה ... וַיִּפְקֹד אֹתָם מֹשֶׁה עַל־פִּי יְהוָה",
+"gloss": "Muster the sons of Levi ... every male from a son of a month and upward ... and Moses mustered them at the mouth of YHWH",
+"claim": "YHWH commands Moses in the wilderness of Sinai to count every Levite male from one month old by fathers' houses and families; the narrator states that Moses counted them at YHWH's word as commanded.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "command and compliance",
+"criterion": "imperative in divine speech followed by wayyiqtol compliance with עַל־פִּי יְהוָה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "month"
+}
+]
+},
+{
+"id": "Num.3.17a",
+"ref": "Num.3.17",
+"end": "Num.3.20",
+"heb": "וַיִּהְיוּ־אֵלֶּה בְנֵי־לֵוִי בִּשְׁמֹתָם גֵּרְשׁוֹן וּקְהָת וּמְרָרִי",
+"gloss": "And these were the sons of Levi by their names: Gershon and Kohath and Merari",
+"claim": "The narrator lists the sons of Levi, Gershon, Kohath and Merari, and their clans: Libni and Shimei; Amram, Izhar, Hebron and Uzziel; Mahli and Mushi.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "name list with וְאֵלֶּה שְׁמוֹת and closing summary אֵלֶּה הֵם מִשְׁפְּחֹת"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Exod.6.16",
+"type": "repetition",
+"note": "same names גֵּרְשׁוֹן וּקְהָת וּמְרָרִי and clans",
+"to": [
+"Exod.6.14a"
+]
+},
+{
+"ref": "1Chr.6.1",
+"type": "repetition",
+"note": "same Levite genealogy",
+"to": [
+"1Chr.6.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Num.3.21a",
+"ref": "Num.3.21",
+"end": "Num.3.26",
+"heb": "פְּקֻדֵיהֶם שִׁבְעַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת מִשְׁפְּחֹת הַגֵּרְשֻׁנִּי אַחֲרֵי הַמִּשְׁכָּן יַחֲנוּ יָמָּה",
+"gloss": "Their mustered ones: seven thousand five hundred; the families of the Gershonite shall camp behind the tabernacle westward",
+"claim": "The narrator records that the Gershonite clans numbered 7,500 males from a month old, camped west behind the tabernacle under Eliasaph son of Lael, and had charge of the tabernacle tent, its coverings, the entrance screen, the court hangings, the court gate screen and cords.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "census list with duty assignment",
+"criterion": "clan heading, number, camp location, prince, charge list (מִשְׁמֶרֶת)"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+}
+]
+},
+{
+"id": "Num.3.27a",
+"ref": "Num.3.27",
+"end": "Num.3.32",
+"heb": "שְׁמֹנַת אֲלָפִים וְשֵׁשׁ מֵאוֹת שֹׁמְרֵי מִשְׁמֶרֶת הַקֹּדֶשׁ ... וּנְשִׂיא נְשִׂיאֵי הַלֵּוִי אֶלְעָזָר בֶּן־אַהֲרֹן הַכֹּהֵן",
+"gloss": "Eight thousand and six hundred, keepers of the charge of the holy place ... and the prince of the princes of Levi, Eleazar son of Aaron the priest",
+"claim": "The narrator records that the Kohathite clans numbered 8,600, keepers of the charge of the sanctuary, camped on the south under Elizaphan son of Uzziel, and had charge of the ark, table, lampstand, altars, holy vessels and screen; Eleazar son of Aaron is chief over the chiefs of Levi.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "census list with duty assignment",
+"criterion": "same pattern as 3:21-26"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"priority": {
+"heb": "נְשִׂיא נְשִׂיאֵי הַלֵּוִי",
+"note": "Eleazar is ranked as prince over the princes of Levi",
+"kind": "ranking"
+},
+"divergence": "Some LXX witnesses reportedly read 8,300 for Kohath, which would make the clan totals agree with 3:39 (unverified)",
+"flag": {
+"reason": "8,600 with 7,500 and 6,200 sums to 22,300, not the 22,000 of 3:39"
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+}
+]
+},
+{
+"id": "Num.3.33a",
+"ref": "Num.3.33",
+"end": "Num.3.37",
+"heb": "וּפְקֻדֵיהֶם ... שֵׁשֶׁת אֲלָפִים וּמָאתָיִם ... עַל יֶרֶךְ הַמִּשְׁכָּן יַחֲנוּ צָפֹנָה",
+"gloss": "And their mustered ones ... six thousand and two hundred ... on the side of the tabernacle they shall camp northward",
+"claim": "The narrator records that the Merarite clans numbered 6,200, camped on the north under Zuriel son of Abihail, and had charge of the tabernacle's boards, bars, pillars, sockets and vessels, and the court pillars, sockets, pegs and cords.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "census list with duty assignment",
+"criterion": "same pattern as 3:21-26"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "קֶרֶשׁ",
+"gloss": "frame"
+},
+{
+"lemma": "בְּרִיחַ",
+"gloss": "bar"
+},
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+}
+]
+},
+{
+"id": "Num.3.38a",
+"ref": "Num.3.38",
+"end": "Num.3.38",
+"heb": "וְהַחֹנִים לִפְנֵי הַמִּשְׁכָּן קֵדְמָה ... מֹשֶׁה וְאַהֲרֹן וּבָנָיו שֹׁמְרִים מִשְׁמֶרֶת הַמִּקְדָּשׁ לְמִשְׁמֶרֶת בְּנֵי יִשְׂרָאֵל וְהַזָּר הַקָּרֵב יוּמָת",
+"gloss": "And those camping before the tabernacle eastward ... Moses and Aaron and his sons, keeping the charge of the sanctuary for the charge of the sons of Israel; and the stranger who comes near shall be put to death",
+"claim": "The narrator states that Moses, Aaron and Aaron's sons camped east before the tabernacle, keeping the charge of the sanctuary on behalf of Israel, and that an outsider who approached was to be put to death.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "camp list with sanction",
+"criterion": "participial description followed by môt yûmāt clause"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.1.51",
+"type": "repetition",
+"note": "וְהַזָּר הַקָּרֵב יוּמָת",
+"to": [
+"Num.1.48a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "זָר",
+"gloss": "outsider"
+}
+]
+},
+{
+"id": "Num.3.39a",
+"ref": "Num.3.39",
+"end": "Num.3.39",
+"heb": "כָּל־פְּקוּדֵי הַלְוִיִּם אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן עַל־פִּי יְהוָה ... שְׁנַיִם וְעֶשְׂרִים אָלֶף",
+"gloss": "All the mustered of the Levites whom Moses and Aaron mustered at the mouth of YHWH ... twenty-two thousand",
+"claim": "The narrator states that the Levite males from a month old counted by Moses and Aaron at YHWH's word totalled 22,000.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census summary",
+"criterion": "summary formula with total"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.3.43",
+"type": "callback",
+"note": "22,000 Levites set against 22,273 firstborn",
+"to": [
+"Num.3.42a"
+]
+}
+],
+"divergence": "MT places puncta extraordinaria over וְאַהֲרֹן; SP and Syriac reportedly lack 'and Aaron' (unverified)",
+"flag": {
+"reason": "Extraordinary dots over וְאַהֲרֹן; the stated total 22,000 differs from the sum of clan figures (22,300)"
+},
+"keyTerms": [
+{
+"lemma": "פְּקוּדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Num.3.40a",
+"ref": "Num.3.40",
+"end": "Num.3.41",
+"heb": "פְּקֹד כָּל־בְּכֹר זָכָר ... וְלָקַחְתָּ אֶת־הַלְוִיִּם לִי אֲנִי יְהוָה תַּחַת כָּל־בְּכֹר בִּבְנֵי יִשְׂרָאֵל",
+"gloss": "Muster every male firstborn ... and you shall take the Levites for me, I am YHWH, in place of every firstborn among the sons of Israel",
+"claim": "YHWH commands Moses to count every firstborn male of Israel from a month old and to take the Levites for YHWH in place of the firstborn, and the Levites' cattle in place of the firstborn of Israel's cattle, inserting 'I am YHWH'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "ritual/administrative prescription",
+"criterion": "imperative + weqatal in divine speech with embedded אֲנִי יְהוָה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.3.12",
+"type": "repetition",
+"note": "הַלְוִיִּם ... תַּחַת כָּל־בְּכוֹר",
+"to": [
+"Num.3.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Num.3.42a",
+"ref": "Num.3.42",
+"end": "Num.3.43",
+"heb": "וַיִּפְקֹד מֹשֶׁה ... שְׁנַיִם וְעֶשְׂרִים אֶלֶף שְׁלֹשָׁה וְשִׁבְעִים וּמָאתָיִם",
+"gloss": "And Moses mustered ... twenty-two thousand, two hundred and seventy-three",
+"claim": "The narrator states that Moses counted every firstborn of Israel as commanded and that the firstborn males from a month old numbered 22,273.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with census figure",
+"criterion": "wayyiqtol compliance + total"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"metaCandidate": "Ratio of firstborn (22,273) to adult males (603,550) as a demographic datum",
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "count"
+}
+]
+},
+{
+"id": "Num.3.44a",
+"ref": "Num.3.44",
+"end": "Num.3.45",
+"heb": "קַח אֶת־הַלְוִיִּם תַּחַת כָּל־בְּכוֹר ... וְהָיוּ־לִי הַלְוִיִּם אֲנִי יְהוָה",
+"gloss": "Take the Levites in place of every firstborn ... and the Levites shall be mine; I am YHWH",
+"claim": "YHWH commands Moses to take the Levites in place of Israel's firstborn and their cattle in place of Israel's cattle, declaring that the Levites shall be his: 'I am YHWH'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine declaration/prescription",
+"criterion": "imperative + weqatal with closing אֲנִי יְהוָה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.3.12",
+"type": "repetition",
+"note": "וְהָיוּ לִי הַלְוִיִּם",
+"to": [
+"Num.3.11a"
+]
+},
+{
+"ref": "Num.8.14",
+"type": "repetition",
+"note": "וְהָיוּ לִי הַלְוִיִּם",
+"to": [
+"Num.8.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "cattle"
+}
+]
+},
+{
+"id": "Num.3.46a",
+"ref": "Num.3.46",
+"end": "Num.3.48",
+"heb": "וְאֵת פְּדוּיֵי הַשְּׁלֹשָׁה וְהַשִּׁבְעִים וְהַמָּאתָיִם ... חֲמֵשֶׁת חֲמֵשֶׁת שְׁקָלִים לַגֻּלְגֹּלֶת בְּשֶׁקֶל הַקֹּדֶשׁ ... עֶשְׂרִים גֵּרָה הַשָּׁקֶל",
+"gloss": "And for the redemption of the two hundred seventy-three ... five, five shekels per head by the shekel of the holy place ... twenty gerah the shekel",
+"claim": "YHWH commands that the 273 firstborn exceeding the Levites be redeemed at five shekels each by the sanctuary shekel of twenty gerahs, and the silver given to Aaron and his sons.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal directives with monetary tariff"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Exod.30.13",
+"type": "repetition",
+"note": "עֶשְׂרִים גֵּרָה הַשֶּׁקֶל",
+"to": [
+"Exod.30.11a"
+]
+},
+{
+"ref": "Num.18.16",
+"type": "repetition",
+"note": "חֲמֵשֶׁת שְׁקָלִים בְּשֶׁקֶל הַקֹּדֶשׁ עֶשְׂרִים גֵּרָה הוּא",
+"to": [
+"Num.18.14a"
+]
+}
+],
+"metaCandidate": "Inscribed Judahite weights (shekel, gerah, beqa) and ANE weight standards",
+"meta": [
+{
+"key": "judahite_weights",
+"relation": "corroborates",
+"note": "Inscribed Judahite weights attest the shekel and gerah as real denominations of the eighth-seventh centuries BCE; the gerah numerals, however, imply a shekel of about twenty-four gerahs rather than the twenty stated for the sanctuary shekel, a discrepancy explained by some as a separate sanctuary standard.",
+"basis": "direct",
+"uncertain": true,
+"name": "Inscribed Judahite weights (shekel, beqa', gerah, nesef)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "שֶׁקֶל",
+"gloss": "shekel"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+}
+]
+},
+{
+"id": "Num.3.49a",
+"ref": "Num.3.49",
+"end": "Num.3.51",
+"heb": "וַיִּקַּח מֹשֶׁה אֵת כֶּסֶף הַפִּדְיוֹם ... חֲמִשָּׁה וְשִׁשִּׁים וּשְׁלֹשׁ מֵאוֹת וָאֶלֶף בְּשֶׁקֶל הַקֹּדֶשׁ",
+"gloss": "And Moses took the silver of the redemption ... one thousand three hundred sixty-five by the shekel of the holy place",
+"claim": "The narrator states that Moses collected 1,365 sanctuary shekels of redemption silver from the surplus firstborn and gave it to Aaron and his sons at YHWH's word.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol compliance with amount and compliance formula"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Num.3.47",
+"type": "fulfillment",
+"note": "כֶּסֶף ... בְּשֶׁקֶל הַקֹּדֶשׁ; 273 x 5 = 1,365",
+"to": [
+"Num.3.46a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "פִּדְיוֹם",
+"gloss": "redemption"
+},
+{
+"lemma": "שֶׁקֶל",
+"gloss": "shekel"
+}
+]
+},
+{
+"id": "Num.4.1a",
+"ref": "Num.4.1",
+"end": "Num.4.3",
+"heb": "נָשֹׂא אֶת־רֹאשׁ בְּנֵי קְהָת ... מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־בָּא לַצָּבָא",
+"gloss": "Lift the head of the sons of Kohath ... from a son of thirty years and upward and up to a son of fifty years, everyone entering the host",
+"claim": "YHWH commands Moses and Aaron to count the Kohathites aged thirty to fifty who enter service to do work in the tent of meeting.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "administrative prescription",
+"criterion": "infinitive absolute נָשֹׂא as command in divine speech"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"divergence": "LXX reportedly reads twenty-five years in 4:3 and parallels (unverified)",
+"flag": {
+"reason": "Service age thirty here differs from twenty-five in 8:24"
+},
+"keyTerms": [
+{
+"lemma": "נָשָׂא רֹאשׁ",
+"gloss": "take a count"
+},
+{
+"lemma": "צָבָא",
+"gloss": "service"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+}
+]
+},
+{
+"id": "Num.4.4a",
+"ref": "Num.4.4",
+"end": "Num.4.4",
+"heb": "זֹאת עֲבֹדַת בְּנֵי־קְהָת בְּאֹהֶל מוֹעֵד קֹדֶשׁ הַקֳּדָשִׁים",
+"gloss": "This is the service of the sons of Kohath in the tent of meeting: the holy of holies",
+"claim": "YHWH states that the Kohathites' service in the tent of meeting concerns the most holy things.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "prescription heading",
+"criterion": "demonstrative heading זֹאת עֲבֹדַת"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"priority": {
+"heb": "קֹדֶשׁ הַקֳּדָשִׁים",
+"note": "superlative construct: the most holy things",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+},
+{
+"lemma": "קֹדֶשׁ הַקֳּדָשִׁים",
+"gloss": "most holy things"
+}
+]
+},
+{
+"id": "Num.4.5a",
+"ref": "Num.4.5",
+"end": "Num.4.14",
+"heb": "וּבָא אַהֲרֹן וּבָנָיו בִּנְסֹעַ הַמַּחֲנֶה וְהוֹרִדוּ אֵת פָּרֹכֶת הַמָּסָךְ וְכִסּוּ־בָהּ אֵת אֲרֹן הָעֵדֻת",
+"gloss": "And Aaron and his sons shall come when the camp sets out, and take down the veil of the screen and cover with it the ark of the testimony",
+"claim": "YHWH prescribes that when the camp sets out, Aaron and his sons wrap the holy objects: the ark with the veil, tachash skin and blue cloth; the table of presence with blue, scarlet and tachash; the lampstand and its vessels in blue and tachash on a carrying frame; the golden altar and service vessels in blue and tachash; and the altar, cleared of ashes, in purple with its utensils and tachash, inserting the poles.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain of procedures, one formally parallel unit per object"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"links": [
+{
+"ref": "Exod.25.13",
+"type": "back_reference",
+"note": "בַּדִּים for carrying the ark",
+"to": [
+"Exod.25.10a"
+]
+}
+],
+"metaCandidate": "Portable shrines and carrying poles (e.g. Egyptian processional barques, Tutankhamun shrine furniture)",
+"flag": {
+"reason": "Meaning of תַּחַשׁ (a skin or leather type) is uncertain"
+},
+"meta": [
+{
+"key": "tutankhamun",
+"relation": "corroborates",
+"note": "The Anubis shrine of Tutankhamun (Carter no. 261), a gilded chest mounted on carrying poles and found draped in linen, together with other pole-borne chests, corroborates the use of portable cult furniture carried on poles and covered with cloth in the Late Bronze Age; the parallel is of form only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tomb of Tutankhamun (trumpets, Anubis shrine, carrying-pole furniture)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּרֹכֶת",
+"gloss": "veil"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "כָּסָה",
+"gloss": "cover"
+},
+{
+"lemma": "עוֹר תַּחַשׁ",
+"gloss": "fine leather"
+}
+]
+},
+{
+"id": "Num.4.15a",
+"ref": "Num.4.15",
+"end": "Num.4.15",
+"heb": "וְאַחֲרֵי־כֵן יָבֹאוּ בְנֵי־קְהָת לָשֵׂאת וְלֹא־יִגְּעוּ אֶל־הַקֹּדֶשׁ וָמֵתוּ",
+"gloss": "And afterward the sons of Kohath shall come to carry, and they shall not touch the holy thing and die",
+"claim": "YHWH states that after Aaron and his sons have covered the sanctuary, the Kohathites come to carry it but must not touch the holy things, lest they die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "apodictic prohibition with sanction",
+"criterion": "negated yiqtol + weqatal consequence וָמֵתוּ"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא־יִגְּעוּ אֶל־הַקֹּדֶשׁ וָמֵתוּ",
+"gloss": "and they shall not touch the holy and die",
+"class": "result",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "The weqatal וָמֵתוּ could be read as consequence (result) or as the thing to be avoided (negative purpose); classified as result"
+},
+"keyTerms": [
+{
+"lemma": "נָשָׂא",
+"gloss": "carry"
+},
+{
+"lemma": "נָגַע",
+"gloss": "touch"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holy thing"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Num.4.16a",
+"ref": "Num.4.16",
+"end": "Num.4.16",
+"heb": "וּפְקֻדַּת אֶלְעָזָר בֶּן־אַהֲרֹן הַכֹּהֵן שֶׁמֶן הַמָּאוֹר וּקְטֹרֶת הַסַּמִּים וּמִנְחַת הַתָּמִיד וְשֶׁמֶן הַמִּשְׁחָה",
+"gloss": "And the oversight of Eleazar son of Aaron the priest: the oil of the light and the incense of spices and the continual grain offering and the oil of anointing",
+"claim": "YHWH assigns Eleazar the oversight of the lamp oil, spice incense, continual grain offering and anointing oil, and of the whole tabernacle and its holy contents.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "administrative prescription",
+"criterion": "verbless clause assigning פְּקֻדָּה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פְּקֻדָּה",
+"gloss": "oversight"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+}
+]
+},
+{
+"id": "Num.4.17a",
+"ref": "Num.4.17",
+"end": "Num.4.20",
+"heb": "אַל־תַּכְרִיתוּ אֶת־שֵׁבֶט מִשְׁפְּחֹת הַקְּהָתִי ... וְזֹאת עֲשׂוּ לָהֶם וְחָיוּ וְלֹא יָמֻתוּ ... וְלֹא־יָבֹאוּ לִרְאוֹת כְּבַלַּע אֶת־הַקֹּדֶשׁ וָמֵתוּ",
+"gloss": "Do not cut off the tribe of the families of the Kohathite ... and do this for them, that they may live and not die ... and they shall not come in to see, as for a swallowing, the holy thing, and die",
+"claim": "YHWH warns Moses and Aaron not to let the Kohathite clans be cut off; Aaron and his sons must assign each Kohathite his task so that they live and do not die when approaching the most holy things, and the Kohathites must not go in to look at the holy things even momentarily, or they will die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apodictic command with purpose",
+"criterion": "prohibition אַל + jussive, imperative עֲשׂוּ with weqatal purpose וְחָיוּ"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְזֹאת עֲשׂוּ לָהֶם וְחָיוּ וְלֹא יָמֻתוּ",
+"gloss": "do this for them and they shall live and not die",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "קֹדֶשׁ הַקֳּדָשִׁים",
+"note": "superlative: the most holy things",
+"kind": "ranking"
+},
+"flag": {
+"reason": "כְּבַלַּע is obscure (as a swallowing / for an instant / while being covered); rendering tentative"
+},
+"keyTerms": [
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+},
+{
+"lemma": "קֹדֶשׁ הַקֳּדָשִׁים",
+"gloss": "most holy things"
+},
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden"
+}
+]
+},
+{
+"id": "Num.4.21a",
+"ref": "Num.4.21",
+"end": "Num.4.28",
+"heb": "זֹאת עֲבֹדַת מִשְׁפְּחֹת הַגֵּרְשֻׁנִּי לַעֲבֹד וּלְמַשָּׂא ... וּמִשְׁמַרְתָּם בְּיַד אִיתָמָר בֶּן־אַהֲרֹן הַכֹּהֵן",
+"gloss": "This is the service of the families of the Gershonite, to serve and to carry ... and their charge is under the hand of Ithamar son of Aaron the priest",
+"claim": "YHWH commands the counting of Gershonites aged thirty to fifty and assigns them to carry the tabernacle curtains, tent, coverings, entrance screen, court hangings and gate screen, cords and service vessels, under the direction of Aaron and his sons and the oversight of Ithamar.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "administrative prescription",
+"criterion": "imperative + demonstrative heading זֹאת עֲבֹדַת and charge list"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+},
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden"
+},
+{
+"lemma": "יְרִיעָה",
+"gloss": "curtain"
+}
+]
+},
+{
+"id": "Num.4.29a",
+"ref": "Num.4.29",
+"end": "Num.4.33",
+"heb": "וְזֹאת מִשְׁמֶרֶת מַשָּׂאָם ... קַרְשֵׁי הַמִּשְׁכָּן ... וּבְשֵׁמֹת תִּפְקְדוּ אֶת־כְּלֵי מִשְׁמֶרֶת מַשָּׂאָם",
+"gloss": "And this is the charge of their burden ... the boards of the tabernacle ... and by names you shall assign the vessels of the charge of their burden",
+"claim": "YHWH commands the counting of Merarites aged thirty to fifty and assigns them to carry the boards, bars, pillars, sockets, court pillars, pegs and cords, each item assigned by name, under Ithamar's oversight.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "administrative prescription",
+"criterion": "same pattern as 4:21-28"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden"
+},
+{
+"lemma": "קֶרֶשׁ",
+"gloss": "frame"
+}
+]
+},
+{
+"id": "Num.4.34a",
+"ref": "Num.4.34",
+"end": "Num.4.37",
+"heb": "וַיִּהְיוּ פְקֻדֵיהֶם לְמִשְׁפְּחֹתָם אַלְפַּיִם שְׁבַע מֵאוֹת וַחֲמִשִּׁים",
+"gloss": "And their mustered ones by their families were two thousand seven hundred and fifty",
+"claim": "The narrator states that Moses, Aaron and the princes counted the Kohathites aged thirty to fifty and found 2,750, as YHWH commanded through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census report",
+"criterion": "wayyiqtol + number + summary formula עַל־פִּי יְהוָה בְּיַד־מֹשֶׁה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+}
+]
+},
+{
+"id": "Num.4.38a",
+"ref": "Num.4.38",
+"end": "Num.4.41",
+"heb": "וַיִּהְיוּ פְּקֻדֵיהֶם ... אַלְפַּיִם וְשֵׁשׁ מֵאוֹת וּשְׁלֹשִׁים",
+"gloss": "And their mustered ones were ... two thousand six hundred and thirty",
+"claim": "The narrator states that the Gershonites aged thirty to fifty numbered 2,630, counted at YHWH's word.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census report",
+"criterion": "same pattern as 4:34-37"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+}
+]
+},
+{
+"id": "Num.4.42a",
+"ref": "Num.4.42",
+"end": "Num.4.45",
+"heb": "וַיִּהְיוּ פְקֻדֵיהֶם לְמִשְׁפְּחֹתָם שְׁלֹשֶׁת אֲלָפִים וּמָאתָיִם",
+"gloss": "And their mustered ones by their families were three thousand two hundred",
+"claim": "The narrator states that the Merarites aged thirty to fifty numbered 3,200, counted at YHWH's word through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census report",
+"criterion": "same pattern as 4:34-37"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+}
+]
+},
+{
+"id": "Num.4.46a",
+"ref": "Num.4.46",
+"end": "Num.4.49",
+"heb": "וַיִּהְיוּ פְּקֻדֵיהֶם שְׁמֹנַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וּשְׁמֹנִים עַל־פִּי יְהוָה פָּקַד אוֹתָם בְּיַד־מֹשֶׁה",
+"gloss": "And their mustered ones were eight thousand five hundred and eighty; at the mouth of YHWH he mustered them by the hand of Moses",
+"claim": "The narrator states that the Levites aged thirty to fifty fit for service and carrying totalled 8,580, each assigned to his service and burden at YHWH's word through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "census summary",
+"criterion": "total with עַל־פִּי יְהוָה ... בְּיַד־מֹשֶׁה"
+},
+"setting": "wilderness of Sinai; Levites and priests",
+"flag": {
+"reason": "Syntax of וּפְקֻדָיו אֲשֶׁר־צִוָּה at the end of 4:49 is elliptical"
+},
+"keyTerms": [
+{
+"lemma": "פְּקֻדִים",
+"gloss": "those counted"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+},
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden"
+}
+]
+},
+{
+"id": "Num.5.1a",
+"ref": "Num.5.1",
+"end": "Num.5.3",
+"heb": "וִישַׁלְּחוּ מִן־הַמַּחֲנֶה כָּל־צָרוּעַ וְכָל־זָב וְכֹל טָמֵא לָנָפֶשׁ ... וְלֹא יְטַמְּאוּ אֶת־מַחֲנֵיהֶם אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָם",
+"gloss": "And let them send out from the camp every leprous one and every one with a discharge and every one unclean for a soul ... and they shall not defile their camps in the midst of which I dwell",
+"claim": "YHWH commands that every person with skin disease, every one with a discharge and every one unclean through a corpse, male or female, be sent outside the camp, so that they do not defile the camps in whose midst YHWH says he dwells.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "apodictic command with purpose",
+"criterion": "imperative צַו + jussive/yiqtol with negated purpose clause and first-person participle"
+},
+"setting": "wilderness camp; laws given to Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא יְטַמְּאוּ אֶת־מַחֲנֵיהֶם אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָם",
+"gloss": "so that they do not defile their camps in whose midst I dwell",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.13.46",
+"type": "repetition",
+"note": "מִחוּץ לַמַּחֲנֶה for the unclean",
+"to": [
+"Lev.13.45a"
+]
+},
+{
+"ref": "Exod.29.45",
+"type": "repetition",
+"note": "וְשָׁכַנְתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Exod.29.43a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+},
+{
+"lemma": "צָרוּעַ",
+"gloss": "diseased"
+},
+{
+"lemma": "זָב",
+"gloss": "one with a discharge"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "dead body"
+}
+]
+},
+{
+"id": "Num.5.4a",
+"ref": "Num.5.4",
+"end": "Num.5.4",
+"heb": "וַיַּעֲשׂוּ־כֵן בְּנֵי יִשְׂרָאֵל וַיְשַׁלְּחוּ אוֹתָם אֶל־מִחוּץ לַמַּחֲנֶה",
+"gloss": "And the sons of Israel did so and sent them outside the camp",
+"claim": "The narrator states that Israel sent the unclean outside the camp as YHWH had spoken to Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol compliance formula"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Num.5.2",
+"type": "fulfillment",
+"note": "וִישַׁלְּחוּ ... וַיְשַׁלְּחוּ",
+"to": [
+"Num.5.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Num.5.5a",
+"ref": "Num.5.5",
+"end": "Num.5.8",
+"heb": "אִישׁ אוֹ־אִשָּׁה כִּי יַעֲשׂוּ מִכָּל־חַטֹּאת הָאָדָם לִמְעֹל מַעַל בַּיהוָה ... וְהִתְוַדּוּ ... וַחֲמִישִׁתוֹ יֹסֵף עָלָיו ... וְאִם־אֵין לָאִישׁ גֹּאֵל ... הָאָשָׁם הַמּוּשָׁב לַיהוָה לַכֹּהֵן",
+"gloss": "A man or woman, when they do any of the sins of humankind, to commit a trespass against YHWH ... they shall confess ... and add its fifth to it ... and if the man has no redeemer ... the restitution returned goes to YHWH, to the priest",
+"claim": "YHWH rules that a man or woman who commits any human wrong, thereby trespassing against YHWH, incurs guilt, must confess, repay the principal plus a fifth to the one wronged, and if that person has no kinsman-redeemer the restitution goes to YHWH for the priest, besides the ram of atonement.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "כִּי protasis with weqatal apodosis and וְאִם subcase"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Lev.5.21",
+"type": "repetition",
+"note": "לִמְעֹל מַעַל בַּיהוָה",
+"to": [
+"Lev.5.20a"
+]
+},
+{
+"ref": "Lev.5.24",
+"type": "repetition",
+"note": "וַחֲמִשִׁתָיו יֹסֵף עָלָיו",
+"to": [
+"Lev.5.20a"
+]
+},
+{
+"ref": "Lev.5.5",
+"type": "repetition",
+"note": "וְהִתְוַדָּה",
+"to": [
+"Lev.5.5a"
+]
+}
+],
+"metaCandidate": "ANE restitution laws (Laws of Hammurabi on multiple restitution; Hittite Laws)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH prescribes multiple restitution for theft (e.g. §8, thirtyfold or tenfold; §265, tenfold), so restitution law is attested, but LH has no counterpart to voluntary confession followed by repayment of the principal plus one-fifth; it is context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "silent",
+"note": "HL fixes compensation by multiples or set amounts for theft and damage (e.g. §57-70, §94), but contains no provision for confessed wrongdoing with principal plus a fifth or payment to a deity when no kinsman exists; it is context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מַעַל",
+"gloss": "trespass"
+},
+{
+"lemma": "יָדָה",
+"gloss": "confess"
+},
+{
+"lemma": "אָשָׁם",
+"gloss": "reparation"
+},
+{
+"lemma": "חֲמִישִׁית",
+"gloss": "fifth"
+}
+]
+},
+{
+"id": "Num.5.9a",
+"ref": "Num.5.9",
+"end": "Num.5.10",
+"heb": "וְכָל־תְּרוּמָה לְכָל־קָדְשֵׁי בְנֵי־יִשְׂרָאֵל אֲשֶׁר־יַקְרִיבוּ לַכֹּהֵן לוֹ יִהְיֶה",
+"gloss": "And every contribution of all the holy things of the sons of Israel which they bring to the priest shall be his",
+"claim": "YHWH rules that every contribution among Israel's holy gifts brought to a priest belongs to that priest, and each man's holy things are his own until he gives them to the priest.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "verbless/yiqtol declarative rule לוֹ יִהְיֶה"
+},
+"setting": "wilderness camp; laws given to Moses",
+"flag": {
+"reason": "Referents of לוֹ in 5:10 (owner or priest) are ambiguous"
+},
+"keyTerms": [
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holy thing"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "Num.5.11a",
+"ref": "Num.5.11",
+"end": "Num.5.15",
+"heb": "אִישׁ אִישׁ כִּי־תִשְׂטֶה אִשְׁתּוֹ וּמָעֲלָה בוֹ מָעַל ... וְעֵד אֵין בָּהּ ... כִּי־מִנְחַת קְנָאֹת הוּא מִנְחַת זִכָּרוֹן מַזְכֶּרֶת עָוֺן",
+"gloss": "Any man whose wife goes astray and commits a trespass against him ... and there is no witness against her ... for it is a grain offering of jealousies, a grain offering of remembrance, bringing iniquity to remembrance",
+"claim": "YHWH rules that if a husband suspects his wife of secret adultery without witness or arrest, or is seized by a spirit of jealousy whether or not she is defiled, he is to bring her to the priest with a tenth ephah of barley flour without oil or frankincense, because it is a jealousy offering that brings iniquity to remembrance.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "כִּי protasis with alternative conditions and weqatal apodosis; motive clause with כִּי"
+},
+"setting": "wilderness camp; laws given to Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־מִנְחַת קְנָאֹת הוּא",
+"gloss": "for it is a grain offering of jealousies",
+"class": "causal",
+"who": "YHWH (lawgiver)"
+}
+],
+"metaCandidate": "Laws of Hammurabi 131-132 (accused wife, oath or river ordeal); Middle Assyrian Laws on adultery",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §131 requires a wife accused by her husband but not caught to swear an oath by the god and return home, and §132 sends a wife accused by others to the river ordeal, corroborating a sacral procedure for a suspected wife without witnesses; the procedure itself differs from the jealousy offering and ordeal of Num 5.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §17 sends a case of rumoured adultery without witnesses to the river ordeal, and §22 also employs the river ordeal, corroborating recourse to divine judgement where proof is lacking; the form of the procedure differs from Num 5.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂטָה",
+"gloss": "go astray"
+},
+{
+"lemma": "מַעַל",
+"gloss": "unfaithfulness"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "defile"
+}
+]
+},
+{
+"id": "Num.5.16a",
+"ref": "Num.5.16",
+"end": "Num.5.18",
+"heb": "וְלָקַח הַכֹּהֵן מַיִם קְדֹשִׁים בִּכְלִי־חָרֶשׂ וּמִן־הֶעָפָר ... וּבְיַד הַכֹּהֵן יִהְיוּ מֵי הַמָּרִים הַמְאָרֲרִים",
+"gloss": "And the priest shall take holy water in an earthen vessel and from the dust ... and in the hand of the priest shall be the waters of bitterness that bring the curse",
+"claim": "YHWH prescribes that the priest stand the woman before YHWH, mix holy water in an earthen vessel with dust from the tabernacle floor, loosen her hair, place the jealousy offering in her hands, and hold the bitter, curse-bringing waters.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain of priestly actions"
+},
+"setting": "wilderness camp; laws given to Moses",
+"flag": {
+"reason": "מֵי הַמָּרִים הַמְאָרֲרִים: whether מָרִים means 'bitter' or relates to another root is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "מַיִם קְדֹשִׁים",
+"gloss": "holy water"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "כְּלִי חֶרֶשׂ",
+"gloss": "earthen vessel"
+},
+{
+"lemma": "מִנְחַת קְנָאֹת",
+"gloss": "grain offering of jealousy"
+}
+]
+},
+{
+"id": "Num.5.19a",
+"ref": "Num.5.19",
+"end": "Num.5.22",
+"heb": "הִנָּקִי מִמֵּי הַמָּרִים הַמְאָרֲרִים הָאֵלֶּה ... יִתֵּן יְהוָה אוֹתָךְ לְאָלָה וְלִשְׁבֻעָה בְּתוֹךְ עַמֵּךְ ... וְאָמְרָה הָאִשָּׁה אָמֵן אָמֵן",
+"gloss": "Be free from these waters of bitterness that bring the curse ... may YHWH make you a curse and an oath among your people ... and the woman shall say, Amen, amen",
+"claim": "YHWH prescribes the priest's adjuration: if she has not lain with another man she will be free of the waters; if she has, YHWH will make her a curse and oath among her people, making her thigh fall and her belly swell when the waters enter her; the woman answers 'Amen, amen'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "oath/curse formula within ritual prescription",
+"criterion": "conditional oath (אִם־לֹא / וְכִי) with jussive curse יִתֵּן יְהוָה and responsive אָמֵן"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Deut.27.15",
+"type": "formula",
+"note": "response וְאָמַר ... אָמֵן to a curse",
+"to": [
+"Deut.27.15a"
+]
+}
+],
+"flag": {
+"reason": "Physiological meaning of 'thigh falling' and 'belly swelling' is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נָקָה",
+"gloss": "be free"
+},
+{
+"lemma": "מַיִם הַמָּרִים",
+"gloss": "bitter water"
+},
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "שְׁבוּעָה",
+"gloss": "oath"
+}
+]
+},
+{
+"id": "Num.5.23a",
+"ref": "Num.5.23",
+"end": "Num.5.24",
+"heb": "וְכָתַב אֶת־הָאָלֹת הָאֵלֶּה הַכֹּהֵן בַּסֵּפֶר וּמָחָה אֶל־מֵי הַמָּרִים",
+"gloss": "And the priest shall write these curses in the scroll and blot them into the waters of bitterness",
+"claim": "YHWH prescribes that the priest write the curses in a scroll and wash the writing into the bitter water, which the woman then drinks.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Exod.32.33",
+"type": "callback",
+"note": "מחה + סֵפֶר (blotting from a book)",
+"to": [
+"Exod.32.33a"
+]
+}
+],
+"metaCandidate": "Ancient practices of dissolving written incantations in water (Egyptian magical texts and healing statues)",
+"keyTerms": [
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "scroll"
+},
+{
+"lemma": "מָחָה",
+"gloss": "wash off"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.5.23a -> Exod.32.33: מחה"
+]
+},
+{
+"id": "Num.5.25a",
+"ref": "Num.5.25",
+"end": "Num.5.26",
+"heb": "וְקָמַץ הַכֹּהֵן מִן־הַמִּנְחָה אֶת־אַזְכָּרָתָהּ וְהִקְטִיר הַמִּזְבֵּחָה וְאַחַר יַשְׁקֶה אֶת־הָאִשָּׁה אֶת־הַמָּיִם",
+"gloss": "And the priest shall take a handful from the grain offering, its memorial portion, and burn it on the altar, and afterward make the woman drink the water",
+"claim": "YHWH prescribes that the priest wave the jealousy offering before YHWH, burn a handful as its memorial portion on the altar, and then make the woman drink the water.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Lev.2.2",
+"type": "repetition",
+"note": "וְקָמַץ ... אֶת־אַזְכָּרָתָהּ",
+"to": [
+"Lev.2.1a"
+]
+}
+],
+"flag": {
+"reason": "Drinking is mentioned in both 5:24 and 5:26; the order of acts is unclear"
+},
+"keyTerms": [
+{
+"lemma": "קָמַץ",
+"gloss": "take a handful"
+},
+{
+"lemma": "אַזְכָּרָה",
+"gloss": "memorial portion"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "grain offering"
+}
+]
+},
+{
+"id": "Num.5.27a",
+"ref": "Num.5.27",
+"end": "Num.5.28",
+"heb": "וּבָאוּ בָהּ הַמַּיִם הַמְאָרֲרִים לְמָרִים וְצָבְתָה בִטְנָהּ וְנָפְלָה יְרֵכָהּ ... וְאִם־לֹא נִטְמְאָה ... וְנִקְּתָה וְנִזְרְעָה זָרַע",
+"gloss": "And the waters that bring the curse shall enter her as bitterness, and her belly shall swell and her thigh fall ... and if she has not been defiled ... she shall be free and shall conceive seed",
+"claim": "YHWH states that if the woman has been defiled the waters will enter her, her belly swell and thigh fall, and she will become a curse among her people; if she is pure she will be cleared and will conceive.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "casuistic outcome",
+"criterion": "אִם / וְאִם conditional apodoses"
+},
+"setting": "wilderness camp; laws given to Moses",
+"keyTerms": [
+{
+"lemma": "טָמֵא",
+"gloss": "defile"
+},
+{
+"lemma": "צָבָה",
+"gloss": "swell"
+},
+{
+"lemma": "בֶּטֶן",
+"gloss": "belly"
+},
+{
+"lemma": "יָרֵךְ",
+"gloss": "thigh"
+}
+]
+},
+{
+"id": "Num.5.29a",
+"ref": "Num.5.29",
+"end": "Num.5.31",
+"heb": "זֹאת תּוֹרַת הַקְּנָאֹת ... וְעָשָׂה לָהּ הַכֹּהֵן אֵת כָּל־הַתּוֹרָה הַזֹּאת וְנִקָּה הָאִישׁ מֵעָוֺן וְהָאִשָּׁה הַהִוא תִּשָּׂא אֶת־עֲוֺנָהּ",
+"gloss": "This is the torah of jealousies ... and the priest shall do to her all this torah, and the man shall be free from iniquity, and that woman shall bear her iniquity",
+"claim": "YHWH names this procedure 'the torah of jealousies', to be performed in full by the priest, and states that the husband is free of guilt while the woman bears her own iniquity.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "subscription to law",
+"criterion": "colophon formula זֹאת תּוֹרַת"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Lev.6.2",
+"type": "formula",
+"note": "זֹאת תּוֹרַת",
+"to": [
+"Lev.6.1a"
+]
+},
+{
+"ref": "Num.6.13",
+"type": "formula",
+"note": "וְזֹאת תּוֹרַת הַנָּזִיר",
+"to": [
+"Num.6.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "guilt"
+}
+]
+},
+{
+"id": "Num.6.1a",
+"ref": "Num.6.1",
+"end": "Num.6.2",
+"heb": "אִישׁ אוֹ־אִשָּׁה כִּי יַפְלִא לִנְדֹּר נֶדֶר נָזִיר לְהַזִּיר לַיהוָה",
+"gloss": "A man or woman, when he makes a special vow, a vow of a Nazirite, to separate himself to YHWH",
+"claim": "YHWH introduces the law for any man or woman who makes the special vow of a Nazirite, separating himself to YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law (protasis)",
+"criterion": "כִּי protasis introducing a law unit"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Lev.27.2",
+"type": "repetition",
+"note": "אִישׁ כִּי יַפְלִא נֶדֶר",
+"to": [
+"Lev.27.1a"
+]
+},
+{
+"ref": "Judg.13.5",
+"type": "callback",
+"note": "rare term נְזִיר",
+"to": [
+"Judg.13.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָזִיר",
+"gloss": "Nazirite"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "נָזַר",
+"gloss": "separate"
+}
+]
+},
+{
+"id": "Num.6.3a",
+"ref": "Num.6.3",
+"end": "Num.6.4",
+"heb": "מִיַּיִן וְשֵׁכָר יַזִּיר ... מֵחַרְצַנִּים וְעַד־זָג לֹא יֹאכֵל",
+"gloss": "From wine and strong drink he shall separate himself ... from seeds to skin he shall not eat",
+"claim": "YHWH rules that the Nazirite abstain from wine, strong drink, their vinegars, grape drinks, fresh and dried grapes, and anything from the vine, from seeds to skins, for all the days of his separation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition list",
+"criterion": "series of negated yiqtol prohibitions"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Judg.13.4",
+"type": "callback",
+"note": "יַיִן וְשֵׁכָר prohibited in a nazir context",
+"to": [
+"Judg.13.3a"
+]
+}
+],
+"flag": {
+"reason": "חַרְצַנִּים and זָג are hapax legomena; which is seed and which skin is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+},
+{
+"lemma": "שֵׁכָר",
+"gloss": "strong drink"
+},
+{
+"lemma": "עֵנָב",
+"gloss": "grape"
+}
+]
+},
+{
+"id": "Num.6.5a",
+"ref": "Num.6.5",
+"end": "Num.6.5",
+"heb": "תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ ... קָדֹשׁ יִהְיֶה גַּדֵּל פֶּרַע שְׂעַר רֹאשׁוֹ",
+"gloss": "A razor shall not pass over his head ... holy he shall be; he shall let the locks of the hair of his head grow",
+"claim": "YHWH rules that no razor touch the Nazirite's head during his vow; he is holy and lets his hair grow long until the days are complete.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "negated yiqtol with declarative קָדֹשׁ יִהְיֶה"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Judg.13.5",
+"type": "callback",
+"note": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ כִּי־נְזִיר",
+"to": [
+"Judg.13.3a"
+]
+},
+{
+"ref": "1Sam.1.11",
+"type": "callback",
+"note": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ",
+"to": [
+"1Sam.1.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תַּעַר",
+"gloss": "razor"
+},
+{
+"lemma": "פֶּרַע",
+"gloss": "long hair"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+}
+]
+},
+{
+"id": "Num.6.6a",
+"ref": "Num.6.6",
+"end": "Num.6.8",
+"heb": "עַל־נֶפֶשׁ מֵת לֹא יָבֹא ... כִּי נֵזֶר אֱלֹהָיו עַל־רֹאשׁוֹ כֹּל יְמֵי נִזְרוֹ קָדֹשׁ הוּא לַיהוָה",
+"gloss": "He shall not come near a dead soul ... for the consecration of his God is on his head; all the days of his separation he is holy to YHWH",
+"claim": "YHWH rules that the Nazirite must not approach a corpse or become unclean even for father, mother, brother or sister, because the consecration of his God is on his head; he is holy to YHWH all his days of separation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition with motive clause",
+"criterion": "negated yiqtol + causal כִּי"
+},
+"setting": "wilderness camp; laws given to Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי נֵזֶר אֱלֹהָיו עַל־רֹאשׁוֹ",
+"gloss": "for the consecration of his God is on his head",
+"class": "causal",
+"who": "YHWH (lawgiver)"
+}
+],
+"links": [
+{
+"ref": "Lev.21.11",
+"type": "repetition",
+"note": "לְאָבִיו וּלְאִמּוֹ לֹא יִטַּמָּא (high priest)",
+"to": [
+"Lev.21.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מֵת",
+"gloss": "dead"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "become unclean"
+},
+{
+"lemma": "נֵזֶר",
+"gloss": "consecration"
+}
+]
+},
+{
+"id": "Num.6.9a",
+"ref": "Num.6.9",
+"end": "Num.6.12",
+"heb": "וְכִי־יָמוּת מֵת עָלָיו בְּפֶתַע פִּתְאֹם ... וְכִפֶּר עָלָיו מֵאֲשֶׁר חָטָא עַל־הַנָּפֶשׁ ... וְהַיָּמִים הָרִאשֹׁנִים יִפְּלוּ כִּי טָמֵא נִזְרוֹ",
+"gloss": "And if someone dies beside him very suddenly ... and he shall make atonement for him for that he sinned concerning the soul ... and the former days shall fall, because his separation was defiled",
+"claim": "YHWH rules that if someone dies suddenly near a Nazirite, he shaves his head on the seventh day, brings two turtledoves or pigeons on the eighth for a sin and a burnt offering, is atoned for, reconsecrates his head, brings a yearling lamb as guilt offering and restarts his days, the former days being void because his separation was defiled.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "וְכִי protasis + weqatal apodosis with causal כִּי"
+},
+"setting": "wilderness camp; laws given to Moses",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי טָמֵא נִזְרוֹ",
+"gloss": "because his separation was defiled",
+"class": "causal",
+"who": "YHWH (lawgiver)"
+}
+],
+"keyTerms": [
+{
+"lemma": "גִּלַּח",
+"gloss": "shave"
+},
+{
+"lemma": "תֹּר",
+"gloss": "turtledove"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "make atonement"
+},
+{
+"lemma": "אָשָׁם",
+"gloss": "guilt offering"
+}
+]
+},
+{
+"id": "Num.6.13a",
+"ref": "Num.6.13",
+"end": "Num.6.17",
+"heb": "וְזֹאת תּוֹרַת הַנָּזִיר בְּיוֹם מְלֹאת יְמֵי נִזְרוֹ ... כֶּבֶשׂ בֶּן־שְׁנָתוֹ תָמִים אֶחָד לְעֹלָה וְכַבְשָׂה אַחַת ... לְחַטָּאת וְאַיִל־אֶחָד ... לִשְׁלָמִים",
+"gloss": "And this is the torah of the Nazirite: on the day the days of his separation are fulfilled ... one unblemished yearling lamb for a burnt offering, and one ewe ... for a sin offering, and one ram ... for peace offerings",
+"claim": "YHWH names 'the torah of the Nazirite' for the completion of the vow: at the tent door he offers a yearling male lamb as burnt offering, a yearling ewe as sin offering, a ram as peace offering, a basket of unleavened cakes and wafers with oil, and grain and drink offerings, which the priest presents.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "heading זֹאת תּוֹרַת + weqatal chain"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Num.5.29",
+"type": "formula",
+"note": "זֹאת תּוֹרַת",
+"to": [
+"Num.5.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+},
+{
+"lemma": "כֶּבֶשׂ",
+"gloss": "lamb"
+},
+{
+"lemma": "שְׁלָמִים",
+"gloss": "peace offering"
+}
+]
+},
+{
+"id": "Num.6.18a",
+"ref": "Num.6.18",
+"end": "Num.6.20",
+"heb": "וְגִלַּח הַנָּזִיר ... אֶת־רֹאשׁ נִזְרוֹ ... וְנָתַן עַל־הָאֵשׁ ... וְאַחַר יִשְׁתֶּה הַנָּזִיר יָיִן",
+"gloss": "And the Nazirite shall shave ... the head of his separation ... and put it on the fire ... and afterward the Nazirite may drink wine",
+"claim": "YHWH prescribes that the Nazirite shave his consecrated hair at the tent door and put it on the fire under the peace offering; the priest places the boiled shoulder, a cake and a wafer in his hands and waves them, these being holy to the priest with breast and thigh; afterward the Nazirite may drink wine.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain"
+},
+"setting": "wilderness camp; laws given to Moses",
+"metaCandidate": "ANE hair-offering and vow-completion practices (e.g. Phoenician/Syrian hair dedications)",
+"keyTerms": [
+{
+"lemma": "גִּלַּח",
+"gloss": "shave"
+},
+{
+"lemma": "נֵזֶר",
+"gloss": "consecrated hair"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+}
+]
+},
+{
+"id": "Num.6.21a",
+"ref": "Num.6.21",
+"end": "Num.6.21",
+"heb": "זֹאת תּוֹרַת הַנָּזִיר אֲשֶׁר יִדֹּר ... מִלְּבַד אֲשֶׁר־תַּשִּׂיג יָדוֹ כְּפִי נִדְרוֹ אֲשֶׁר יִדֹּר כֵּן יַעֲשֶׂה",
+"gloss": "This is the torah of the Nazirite who vows ... besides what his hand can reach; according to his vow which he vows so he shall do",
+"claim": "YHWH closes 'the torah of the Nazirite', adding that beyond the prescribed offering he must perform whatever further he vowed according to his means.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Israel)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "subscription to law",
+"criterion": "colophon זֹאת תּוֹרַת"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Num.6.13",
+"type": "formula",
+"note": "זֹאת תּוֹרַת הַנָּזִיר (inclusio)",
+"to": [
+"Num.6.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "נָשַׂג",
+"gloss": "afford"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+}
+]
+},
+{
+"id": "Num.6.22a",
+"ref": "Num.6.22",
+"end": "Num.6.23",
+"heb": "כֹּה תְבָרֲכוּ אֶת־בְּנֵי יִשְׂרָאֵל אָמוֹר לָהֶם",
+"gloss": "Thus you shall bless the sons of Israel, saying to them",
+"claim": "YHWH instructs Moses to tell Aaron and his sons that they are to bless Israel with the following fixed words.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Aaron and his sons)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "command introducing a fixed formula",
+"criterion": "כֹּה + yiqtol and infinitive absolute אָמוֹר introducing prescribed words"
+},
+"setting": "wilderness camp; laws given to Moses",
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "Num.6.24a",
+"ref": "Num.6.24",
+"end": "Num.6.26",
+"heb": "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם",
+"gloss": "May YHWH bless you and keep you; may YHWH make his face shine toward you and be gracious to you; may YHWH lift his face toward you and set peace for you",
+"claim": "YHWH gives the priestly blessing: may YHWH bless and keep, make his face shine and be gracious, lift his face and give peace to Israel (addressed in the singular).",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (singular), via the priests",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "blessing",
+"criterion": "three jussive lines of increasing length, each naming YHWH, each line closed by {S}"
+},
+"setting": "wilderness camp; laws given to Moses",
+"links": [
+{
+"ref": "Ps.67.2",
+"type": "quotation",
+"note": "אֱלֹהִים יְחָנֵּנוּ וִיבָרְכֵנוּ יָאֵר פָּנָיו אִתָּנוּ",
+"to": [
+"Ps.67.2a"
+]
+},
+{
+"ref": "Ps.4.7",
+"type": "callback",
+"note": "נְסָה־עָלֵינוּ אוֹר פָּנֶיךָ יְהוָה",
+"to": [
+"Ps.4.7a"
+]
+}
+],
+"metaCandidate": "Ketef Hinnom silver amulets (inscribed text close to Num 6:24-26)",
+"meta": [
+{
+"key": "ketef_hinnom_amulets",
+"relation": "corroborates",
+"note": "Amulets KH 1 and KH 2, dated palaeographically by most scholars to the late seventh or early sixth century BCE (Barkay et al. 2004), contain a shortened form of the blessing of Num 6:24-26, directly attesting the text in pre-exilic or exilic Judah; a minority has argued for a later date.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ketef Hinnom silver amulets",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Num.6.27a",
+"ref": "Num.6.27",
+"end": "Num.6.27",
+"heb": "וְשָׂמוּ אֶת־שְׁמִי עַל־בְּנֵי יִשְׂרָאֵל וַאֲנִי אֲבָרֲכֵם",
+"gloss": "And they shall put my name upon the sons of Israel, and I will bless them",
+"claim": "YHWH declares that the priests shall put his name on the Israelites and that he himself will bless them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine declaration",
+"criterion": "weqatal + first-person yiqtol with emphatic וַאֲנִי"
+},
+"setting": "wilderness camp; laws given to Moses",
+"flag": {
+"reason": "Referent of 'them' in אֲבָרֲכֵם (Israel or the priests) is not specified"
+},
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Num.7.1a",
+"ref": "Num.7.1",
+"end": "Num.7.3",
+"heb": "וַיְהִי בְּיוֹם כַּלּוֹת מֹשֶׁה לְהָקִים אֶת־הַמִּשְׁכָּן וַיִּמְשַׁח אֹתוֹ ... שֵׁשׁ־עֶגְלֹת צָב וּשְׁנֵי עָשָׂר בָּקָר",
+"gloss": "And it was in the day Moses finished setting up the tabernacle, and he anointed it ... six covered wagons and twelve oxen",
+"claim": "The narrator states that on the day Moses finished erecting, anointing and consecrating the tabernacle, altar and vessels, the twelve tribal princes who had overseen the census brought before YHWH six covered wagons and twelve oxen, a wagon for two princes and an ox for each.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי בְּיוֹם temporal clause + wayyiqtol chain"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"links": [
+{
+"ref": "Exod.40.9",
+"type": "fulfillment",
+"note": "וּמָשַׁחְתָּ אֶת־הַמִּשְׁכָּן ... וְקִדַּשְׁתָּ אֹתוֹ וְאֶת־כָּל־כֵּלָיו",
+"to": [
+"Exod.40.9a"
+]
+},
+{
+"ref": "Exod.40.17",
+"type": "back_reference",
+"note": "הוּקַם הַמִּשְׁכָּן",
+"to": [
+"Exod.40.17a"
+]
+}
+],
+"metaCandidate": "ANE ox-drawn wagons/carts (Late Bronze iconography)",
+"flag": {
+"reason": "Meaning of צָב in עֶגְלֹת צָב (covered? litter-type?) is uncertain; the day precedes the date of Num 1:1, so the narrative is not chronological"
+},
+"keyTerms": [
+{
+"lemma": "כָּלָה",
+"gloss": "finish"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Num.7.4a",
+"ref": "Num.7.4",
+"end": "Num.7.5",
+"heb": "קַח מֵאִתָּם וְהָיוּ לַעֲבֹד אֶת־עֲבֹדַת אֹהֶל מוֹעֵד וְנָתַתָּה אוֹתָם אֶל־הַלְוִיִּם אִישׁ כְּפִי עֲבֹדָתוֹ",
+"gloss": "Take from them, and they shall be for serving the service of the tent of meeting, and give them to the Levites, each according to his service",
+"claim": "YHWH tells Moses to accept the wagons and oxen for the work of the tent of meeting and give them to the Levites according to each group's service.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "command",
+"criterion": "imperative + weqatal in divine speech"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"keyTerms": [
+{
+"lemma": "עֲגָלָה",
+"gloss": "wagon"
+},
+{
+"lemma": "בָּקָר",
+"gloss": "ox"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+}
+]
+},
+{
+"id": "Num.7.6a",
+"ref": "Num.7.6",
+"end": "Num.7.9",
+"heb": "וְלִבְנֵי קְהָת לֹא נָתָן כִּי־עֲבֹדַת הַקֹּדֶשׁ עֲלֵהֶם בַּכָּתֵף יִשָּׂאוּ",
+"gloss": "And to the sons of Kohath he did not give, because the service of the holy things was upon them; on the shoulder they carry",
+"claim": "The narrator states that Moses gave two wagons and four oxen to the Gershonites and four wagons and eight oxen to the Merarites under Ithamar, but none to the Kohathites because their service was the holy things, carried on the shoulder.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with causal כִּי"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־עֲבֹדַת הַקֹּדֶשׁ עֲלֵהֶם",
+"gloss": "because the service of the holy things was upon them",
+"class": "causal",
+"who": "Moses (per YHWH's instruction)"
+}
+],
+"links": [
+{
+"ref": "Num.4.15",
+"type": "back_reference",
+"note": "Kohathites carry לָשֵׂאת the holy things",
+"to": [
+"Num.4.15a"
+]
+},
+{
+"ref": "1Chr.15.15",
+"type": "callback",
+"note": "בִּכְתֵפָם ... כַּאֲשֶׁר צִוָּה מֹשֶׁה",
+"to": [
+"1Chr.15.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֲגָלָה",
+"gloss": "wagon"
+},
+{
+"lemma": "כָּתֵף",
+"gloss": "shoulder"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "carry"
+}
+]
+},
+{
+"id": "Num.7.10a",
+"ref": "Num.7.10",
+"end": "Num.7.11",
+"heb": "וַיַּקְרִיבוּ הַנְּשִׂאִים אֵת חֲנֻכַּת הַמִּזְבֵּחַ ... נָשִׂיא אֶחָד לַיּוֹם נָשִׂיא אֶחָד לַיּוֹם יַקְרִיבוּ",
+"gloss": "And the princes brought the dedication of the altar ... one prince per day, one prince per day they shall bring",
+"claim": "The narrator states that the princes brought offerings for the dedication of the altar on the day it was anointed, and that YHWH told Moses each prince should present his offering on his own day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with embedded command",
+"criterion": "wayyiqtol + quoted divine instruction"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"keyTerms": [
+{
+"lemma": "חֲנֻכָּה",
+"gloss": "dedication"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+},
+{
+"lemma": "קָרְבָּן",
+"gloss": "offering"
+}
+]
+},
+{
+"id": "Num.7.12a",
+"ref": "Num.7.12",
+"end": "Num.7.17",
+"heb": "וְקָרְבָּנוֹ קַעֲרַת־כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ ... זֶה קָרְבַּן נַחְשׁוֹן בֶּן־עַמִּינָדָב",
+"gloss": "And his offering: one silver dish, its weight one hundred thirty, one silver bowl of seventy shekels by the shekel of the holy place ... this is the offering of Nahshon son of Amminadab",
+"claim": "The narrator records that on the first day Nahshon son of Amminadab of Judah offered a silver dish of 130 shekels and a silver bowl of 70 shekels full of flour mixed with oil, a gold ladle of 10 shekels full of incense, a bull, a ram and a yearling lamb as burnt offering, a male goat as sin offering, and two oxen, five rams, five male goats and five yearling lambs as peace offerings.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "offering list",
+"criterion": "fixed inventory formula opened by day and name, closed by זֶה קָרְבַּן X"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"priority": {
+"heb": "בַּיּוֹם הָרִאשׁוֹן",
+"note": "Judah's prince offers first, matching the camp order",
+"kind": "ranking"
+},
+"metaCandidate": "ANE temple dedication and offering inventories (Ugaritic and Mesopotamian offering lists); silver vessel weights",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Ugaritic ritual and offering texts (e.g. KTU 1.39, 1.41, 1.46) list sacrificial animals by species and number for specific days and recipients, corroborating the form of a day-by-day offering inventory; they do not attest Nahshon or the specific gifts.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קְעָרָה",
+"gloss": "dish"
+},
+{
+"lemma": "מִזְרָק",
+"gloss": "basin"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "קָרְבָּן",
+"gloss": "offering"
+}
+]
+},
+{
+"id": "Num.7.18a",
+"ref": "Num.7.18",
+"end": "Num.7.83",
+"heb": "בַּיּוֹם הַשֵּׁנִי הִקְרִיב נְתַנְאֵל בֶּן־צוּעָר ... בְּיוֹם שְׁנֵים עָשָׂר יוֹם נָשִׂיא לִבְנֵי נַפְתָּלִי אֲחִירַע בֶּן־עֵינָן",
+"gloss": "On the second day Nethanel son of Zuar offered ... on the twelfth day, the prince of the sons of Naphtali, Ahira son of Enan",
+"claim": "The narrator records that on days two to twelve the remaining princes brought offerings identical to Nahshon's, in this order: Nethanel (Issachar), Eliab (Zebulun), Elizur (Reuben), Shelumiel (Simeon), Eliasaph son of Deuel (Gad), Elishama (Ephraim), Gamaliel (Manasseh), Abidan (Benjamin), Ahiezer (Dan), Pagiel (Asher), Ahira (Naphtali).",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "offering list",
+"criterion": "eleven verbatim repetitions of the 7:12-17 inventory, each closed by {P}"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"links": [
+{
+"ref": "Num.7.12",
+"type": "repetition",
+"note": "identical inventory קַעֲרַת־כֶּסֶף אַחַת ... זֶה קָרְבַּן",
+"to": [
+"Num.7.12a"
+]
+},
+{
+"ref": "Num.2.3",
+"type": "repetition",
+"note": "order of princes follows the camp order of Num 2",
+"to": [
+"Num.2.3a"
+]
+},
+{
+"ref": "Num.1.14",
+"type": "repetition",
+"note": "אֶלְיָסָף בֶּן־דְּעוּאֵל in 7:42",
+"to": [
+"Num.1.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָרְבָּן",
+"gloss": "offering"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Num.7.18a -> Num.7.12: זֶה קָרְבַּן"
+]
+},
+{
+"id": "Num.7.84a",
+"ref": "Num.7.84",
+"end": "Num.7.88",
+"heb": "זֹאת חֲנֻכַּת הַמִּזְבֵּחַ בְּיוֹם הִמָּשַׁח אֹתוֹ ... כֹּל כֶּסֶף הַכֵּלִים אַלְפַּיִם וְאַרְבַּע־מֵאוֹת ... כָּל־זְהַב הַכַּפּוֹת עֶשְׂרִים וּמֵאָה",
+"gloss": "This is the dedication of the altar in the day it was anointed ... all the silver of the vessels two thousand four hundred ... all the gold of the ladles one hundred twenty",
+"claim": "The narrator totals the princes' dedication gifts: twelve silver dishes, twelve silver bowls and twelve gold ladles, 2,400 sanctuary shekels of silver and 120 of gold; 12 bulls, 12 rams and 12 lambs for burnt offering with grain offerings, 12 goats for sin offering, and 24 bulls, 60 rams, 60 goats and 60 lambs for peace offerings.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "offering summary",
+"criterion": "demonstrative frame זֹאת חֲנֻכַּת הַמִּזְבֵּחַ opening and closing a total list"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"links": [
+{
+"ref": "Num.7.10",
+"type": "repetition",
+"note": "חֲנֻכַּת הַמִּזְבֵּחַ בְּיוֹם הִמָּשַׁח אֹתוֹ",
+"to": [
+"Num.7.10a"
+]
+}
+],
+"flag": {
+"reason": "Frame reads בְּיוֹם הִמָּשַׁח in 7:84 but אַחֲרֵי הִמָּשַׁח in 7:88"
+},
+"keyTerms": [
+{
+"lemma": "חֲנֻכָּה",
+"gloss": "dedication"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "כַּף",
+"gloss": "ladle"
+}
+]
+},
+{
+"id": "Num.7.89a",
+"ref": "Num.7.89",
+"end": "Num.7.89",
+"heb": "וּבְבֹא מֹשֶׁה אֶל־אֹהֶל מוֹעֵד לְדַבֵּר אִתּוֹ וַיִּשְׁמַע אֶת־הַקּוֹל מִדַּבֵּר אֵלָיו מֵעַל הַכַּפֹּרֶת אֲשֶׁר עַל־אֲרֹן הָעֵדֻת מִבֵּין שְׁנֵי הַכְּרֻבִים וַיְדַבֵּר אֵלָיו",
+"gloss": "And when Moses came into the tent of meeting to speak with him, he heard the voice speaking to him from above the cover that is on the ark of the testimony, from between the two cherubim; and he spoke to him",
+"claim": "The narrator states that when Moses entered the tent of meeting to speak with him, he heard the voice speaking to him from above the cover on the ark of the testimony, between the two cherubim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "temporal infinitive clause + wayyiqtol"
+},
+"setting": "day the tabernacle was set up and anointed; dedication of the altar",
+"links": [
+{
+"ref": "Exod.25.22",
+"type": "fulfillment",
+"note": "וְדִבַּרְתִּי אִתְּךָ מֵעַל הַכַּפֹּרֶת מִבֵּין שְׁנֵי הַכְּרֻבִים אֲשֶׁר עַל־אֲרֹן הָעֵדֻת",
+"to": [
+"Exod.25.21a"
+]
+}
+],
+"metaCandidate": "Cherub-throne iconography (e.g. Megiddo ivories, Ahiram sarcophagus)",
+"flag": {
+"reason": "Unnamed referent of אִתּוֹ (YHWH implied); מִדַּבֵּר is a hitpael participle; the verse stands abruptly in its context"
+},
+"meta": [
+{
+"key": "megiddo_ivories_ahiram",
+"relation": "corroborates",
+"note": "The Megiddo ivory plaque and the Ahiram sarcophagus show a ruler enthroned on a seat flanked by winged sphinxes, corroborating cherub-throne iconography in the Late Bronze and early Iron Age Levant; the interpretation of the ark and its cover as an invisible deity's throne is an inference from this iconography.",
+"basis": "inference",
+"uncertain": false,
+"name": "Megiddo ivories and Ahiram sarcophagus (cherub-throne iconography)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "כַּפֹּרֶת",
+"gloss": "cover"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+}
+]
+},
+{
+"id": "Num.8.1a",
+"ref": "Num.8.1",
+"end": "Num.8.2",
+"heb": "בְּהַעֲלֹתְךָ אֶת־הַנֵּרֹת אֶל־מוּל פְּנֵי הַמְּנוֹרָה יָאִירוּ שִׁבְעַת הַנֵּרוֹת",
+"gloss": "When you raise up the lamps, toward the front of the lampstand the seven lamps shall give light",
+"claim": "YHWH tells Moses to instruct Aaron that when he sets up the lamps, the seven lamps are to give light toward the front of the lampstand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Aaron)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "temporal infinitive clause + yiqtol directive in divine speech"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Exod.25.37",
+"type": "repetition",
+"note": "וְהֶעֱלָה אֶת־נֵרֹתֶיהָ וְהֵאִיר עַל־עֵבֶר פָּנֶיהָ",
+"to": [
+"Exod.25.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "מְנוֹרָה",
+"gloss": "lampstand"
+},
+{
+"lemma": "אוֹר",
+"gloss": "give light"
+}
+]
+},
+{
+"id": "Num.8.3a",
+"ref": "Num.8.3",
+"end": "Num.8.4",
+"heb": "וַיַּעַשׂ כֵּן אַהֲרֹן ... וְזֶה מַעֲשֵׂה הַמְּנֹרָה מִקְשָׁה זָהָב ... כַּמַּרְאֶה אֲשֶׁר הֶרְאָה יְהוָה אֶת־מֹשֶׁה כֵּן עָשָׂה אֶת־הַמְּנֹרָה",
+"gloss": "And Aaron did so ... and this is the work of the lampstand: hammered gold ... according to the vision which YHWH showed Moses, so he made the lampstand",
+"claim": "The narrator states that Aaron set up the lamps as commanded, and that the lampstand was of hammered gold from base to flowers, made according to the pattern YHWH showed Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol compliance + descriptive verbless clause with back-reference"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Exod.25.31",
+"type": "repetition",
+"note": "מִקְשָׁה ... הַמְּנוֹרָה יְרֵכָהּ ... פְּרָחֶיהָ",
+"to": [
+"Exod.25.31a"
+]
+},
+{
+"ref": "Exod.25.40",
+"type": "back_reference",
+"note": "בְּתַבְנִיתָם אֲשֶׁר־אַתָּה מָרְאֶה בָּהָר",
+"to": [
+"Exod.25.40a"
+]
+}
+],
+"metaCandidate": "Lampstand iconography (Arch of Titus menorah; Iron Age lamp stands)",
+"flag": {
+"reason": "Subject of כֵּן עָשָׂה (Moses, Aaron, or an unnamed craftsman) is unstated"
+},
+"keyTerms": [
+{
+"lemma": "מְנוֹרָה",
+"gloss": "lampstand"
+},
+{
+"lemma": "מִקְשָׁה",
+"gloss": "hammered work"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "מַרְאֶה",
+"gloss": "pattern"
+}
+]
+},
+{
+"id": "Num.8.5a",
+"ref": "Num.8.5",
+"end": "Num.8.7",
+"heb": "קַח אֶת־הַלְוִיִּם ... וְטִהַרְתָּ אֹתָם ... הַזֵּה עֲלֵיהֶם מֵי חַטָּאת וְהֶעֱבִירוּ תַעַר עַל־כָּל־בְּשָׂרָם וְכִבְּסוּ בִגְדֵיהֶם",
+"gloss": "Take the Levites ... and purify them ... sprinkle on them water of sin-cleansing, and let them pass a razor over all their flesh and wash their garments",
+"claim": "YHWH commands Moses to take the Levites from Israel and purify them by sprinkling purification water on them, having them shave their whole bodies and wash their clothes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "imperatives + weqatal in divine speech"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְטַהֲרָם",
+"gloss": "to purify them",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "טָהֵר",
+"gloss": "purify"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "purification"
+},
+{
+"lemma": "תַּעַר",
+"gloss": "razor"
+}
+]
+},
+{
+"id": "Num.8.8a",
+"ref": "Num.8.8",
+"end": "Num.8.13",
+"heb": "וְהֵנִיף אַהֲרֹן אֶת־הַלְוִיִּם תְּנוּפָה לִפְנֵי יְהוָה מֵאֵת בְּנֵי יִשְׂרָאֵל וְהָיוּ לַעֲבֹד אֶת־עֲבֹדַת יְהוָה ... לְכַפֵּר עַל־הַלְוִיִּם",
+"gloss": "And Aaron shall wave the Levites as a wave offering before YHWH from the sons of Israel, and they shall be for serving the service of YHWH ... to make atonement for the Levites",
+"claim": "YHWH prescribes that the Levites bring two bulls with a grain offering, be presented before the tent with the whole congregation assembled, that Israel lay hands on them, that Aaron wave them before YHWH as Israel's offering so they serve YHWH, and that the Levites lay hands on the bulls for a sin and a burnt offering to atone for them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain with infinitival purpose clauses"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְכַפֵּר עַל־הַלְוִיִּם",
+"gloss": "to make atonement for the Levites",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.1.4",
+"type": "formula",
+"note": "סָמַךְ יָדוֹ on the offering's head for atonement",
+"to": [
+"Lev.1.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תְּנוּפָה",
+"gloss": "wave offering"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "service"
+},
+{
+"lemma": "כִּפֶּר",
+"gloss": "make atonement"
+}
+]
+},
+{
+"id": "Num.8.14a",
+"ref": "Num.8.14",
+"end": "Num.8.15",
+"heb": "וְהִבְדַּלְתָּ אֶת־הַלְוִיִּם מִתּוֹךְ בְּנֵי יִשְׂרָאֵל וְהָיוּ לִי הַלְוִיִּם",
+"gloss": "And you shall separate the Levites from among the sons of Israel, and the Levites shall be mine",
+"claim": "YHWH declares that Moses is to separate the Levites from Israel and they will be YHWH's, after which they enter to serve the tent of meeting.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "divine declaration/prescription",
+"criterion": "weqatal with first-person possessive לִי"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"links": [
+{
+"ref": "Num.3.45",
+"type": "repetition",
+"note": "וְהָיוּ־לִי הַלְוִיִּם",
+"to": [
+"Num.3.44a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּדַל",
+"gloss": "separate"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Num.8.16a",
+"ref": "Num.8.16",
+"end": "Num.8.18",
+"heb": "כִּי נְתֻנִים נְתֻנִים הֵמָּה לִי ... כִּי לִי כָל־בְּכוֹר ... בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם הִקְדַּשְׁתִּי אֹתָם לִי וָאֶקַּח אֶת־הַלְוִיִּם",
+"gloss": "For given, given are they to me ... for mine is every firstborn ... in the day I struck every firstborn in the land of Egypt I sanctified them to myself, and I took the Levites",
+"claim": "YHWH explains that the Levites are wholly given to him in place of every firstborn, because every firstborn of Israel, human and animal, is his since the day he struck Egypt's firstborn and consecrated Israel's, and that he took the Levites in their place.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine declaration",
+"criterion": "causal כִּי clauses with first-person qatal/wayyiqtol"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לִי כָל־בְּכוֹר",
+"gloss": "for every firstborn is mine",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.3.13",
+"type": "repetition",
+"note": "כִּי לִי כָּל־בְּכוֹר בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם הִקְדַּשְׁתִּי",
+"to": [
+"Num.3.11a"
+]
+},
+{
+"ref": "Num.3.9",
+"type": "repetition",
+"note": "נְתוּנִם נְתוּנִם",
+"to": [
+"Num.3.5a"
+]
+},
+{
+"ref": "Exod.12.29",
+"type": "back_reference",
+"note": "striking every firstborn in Egypt",
+"to": [
+"Exod.12.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָתוּן",
+"gloss": "given"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Num.8.19a",
+"ref": "Num.8.19",
+"end": "Num.8.19",
+"heb": "וָאֶתְּנָה אֶת־הַלְוִיִּם נְתֻנִים לְאַהֲרֹן ... לַעֲבֹד ... וּלְכַפֵּר עַל־בְּנֵי יִשְׂרָאֵל וְלֹא יִהְיֶה בִּבְנֵי יִשְׂרָאֵל נֶגֶף בְּגֶשֶׁת בְּנֵי־יִשְׂרָאֵל אֶל־הַקֹּדֶשׁ",
+"gloss": "And I gave the Levites as given ones to Aaron ... to serve ... and to make atonement for the sons of Israel, and there shall be no plague among the sons of Israel when the sons of Israel come near to the holy place",
+"claim": "YHWH states that he gave the Levites to Aaron and his sons to do Israel's service at the tent and to make atonement for Israel, so that no plague strikes Israel when they approach the sanctuary.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine declaration with purpose",
+"criterion": "first-person wayyiqtol + infinitival purpose + negated purpose clause"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא יִהְיֶה בִּבְנֵי יִשְׂרָאֵל נֶגֶף",
+"gloss": "and there shall be no plague among the sons of Israel",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.1.53",
+"type": "formula",
+"note": "parallel negated purpose וְלֹא־יִהְיֶה קֶצֶף עַל־עֲדַת בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Num.1.52a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָתוּן",
+"gloss": "given"
+},
+{
+"lemma": "כִּפֶּר",
+"gloss": "make atonement"
+},
+{
+"lemma": "נֶגֶף",
+"gloss": "plague"
+}
+]
+},
+{
+"id": "Num.8.20a",
+"ref": "Num.8.20",
+"end": "Num.8.22",
+"heb": "וַיַּעַשׂ מֹשֶׁה וְאַהֲרֹן וְכָל־עֲדַת בְּנֵי־יִשְׂרָאֵל לַלְוִיִּם כְּכֹל אֲשֶׁר־צִוָּה יְהוָה ... וַיִּתְחַטְּאוּ הַלְוִיִּם ... וַיְכַפֵּר עֲלֵיהֶם אַהֲרֹן לְטַהֲרָם",
+"gloss": "And Moses and Aaron and all the congregation of the sons of Israel did to the Levites according to all that YHWH commanded ... and the Levites purified themselves ... and Aaron made atonement for them to purify them",
+"claim": "The narrator states that Moses, Aaron and the congregation did to the Levites all YHWH had commanded: the Levites purified themselves and washed, Aaron waved them and atoned for them, and afterwards they began their service before Aaron and his sons.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with compliance formulae"
+},
+"setting": "tent of meeting; consecration of the Levites",
+"links": [
+{
+"ref": "Num.8.6",
+"type": "fulfillment",
+"note": "executes purification and waving commanded in 8:6-15",
+"to": [
+"Num.8.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "purify"
+},
+{
+"lemma": "כִּפֶּר",
+"gloss": "make atonement"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+}
+]
+},
+{
+"id": "Num.8.23a",
+"ref": "Num.8.23",
+"end": "Num.8.26",
+"heb": "מִבֶּן חָמֵשׁ וְעֶשְׂרִים שָׁנָה וָמַעְלָה יָבוֹא לִצְבֹא צָבָא ... וּמִבֶּן חֲמִשִּׁים שָׁנָה יָשׁוּב ... וְשֵׁרֵת אֶת־אֶחָיו ... וַעֲבֹדָה לֹא יַעֲבֹד",
+"gloss": "From a son of twenty-five years and upward he shall come to serve in the host ... and from a son of fifty years he shall return ... and he shall minister with his brothers ... but service he shall not serve",
+"claim": "YHWH rules that Levites enter service at the tent of meeting from age twenty-five, retire from the labour at fifty, and thereafter may assist their brothers in keeping guard but not do the work.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "demonstrative heading זֹאת אֲשֶׁר לַלְוִיִּם + yiqtol rules"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Num.4.3",
+"type": "callback",
+"note": "מִבֶּן ... שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה; age thirty there",
+"to": [
+"Num.4.1a"
+]
+}
+],
+"flag": {
+"reason": "Entry age twenty-five differs from thirty in Num 4:3,23,30,35"
+},
+"keyTerms": [
+{
+"lemma": "צָבָא",
+"gloss": "service"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "work"
+},
+{
+"lemma": "שֵׁרֵת",
+"gloss": "minister"
+}
+]
+},
+{
+"id": "Num.9.1a",
+"ref": "Num.9.1",
+"end": "Num.9.3",
+"heb": "וְיַעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הַפָּסַח בְּמוֹעֲדוֹ בְּאַרְבָּעָה עָשָׂר־יוֹם בַּחֹדֶשׁ הַזֶּה בֵּין הָעֲרְבַּיִם",
+"gloss": "And let the sons of Israel do the Passover at its appointed time: on the fourteenth day of this month between the evenings",
+"claim": "YHWH commands Moses in the wilderness of Sinai, in the first month of the second year, that Israel keep the Passover at its appointed time on the fourteenth day at twilight according to all its statutes and ordinances.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "jussive/yiqtol directives in dated divine speech"
+},
+"setting": "wilderness of Sinai, first month of the second year",
+"links": [
+{
+"ref": "Exod.12.6",
+"type": "repetition",
+"note": "בְּאַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ ... בֵּין הָעַרְבָּיִם",
+"to": [
+"Exod.12.3a"
+]
+},
+{
+"ref": "Num.1.1",
+"type": "callback",
+"note": "date formula בַּשָּׁנָה הַשֵּׁנִית לְצֵאתָם",
+"to": [
+"Num.1.1a"
+]
+}
+],
+"flag": {
+"reason": "This first-month date precedes the second-month date of Num 1:1; the narrative is not in chronological order"
+},
+"keyTerms": [
+{
+"lemma": "פֶּסַח",
+"gloss": "Passover"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed time"
+},
+{
+"lemma": "עֶרֶב",
+"gloss": "evening"
+}
+]
+}
+]

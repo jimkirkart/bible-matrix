@@ -1,0 +1,334 @@
+[
+ {
+  "id": "2Macc|witnesses|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "A search returned the New Advent text of Stromata Book 5 (https://www.newadvent.org/fathers/02105.htm), but the fetch was refused by the budget limit."
+ },
+ {
+  "id": "2Macc|witnesses|5",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/en/works/cpg-1482-1/versions/origen-de-principiis/divisions/80",
+  "verified": "fetched; English translation of De Principiis 2.1.5 (BKV, Fribourg)",
+  "correction": {
+   "field": "states",
+   "new": "Origen, De Principiis 2.1.5, cites the mother of the seven martyrs urging her son to 'look at the heaven and the earth' (2 Macc 7:28), naming the source as 'the book of Maccabees'. Exhortation to Martyrdom 22-27 not checked in this pass.",
+   "reason": "The translation names 'the book of Maccabees' and its footnote identifies the passage as 2 Mac. vii. 28."
+  },
+  "note": "De Principiis 2.1.5 is confirmed; the Exhortation to Martyrdom passages remain unchecked."
+ },
+ {
+  "id": "2Macc|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Macc|witnesses|7",
+  "outcome": "pending",
+  "link": "https://www.newadvent.org/fathers/120118.htm",
+  "verified": "none: page (search result) fetched twice but the returned text did not reach chapter 36; budget then exhausted",
+  "correction": null,
+  "note": "Candidate link is the New Advent translation of City of God Book 18; the chapter 36 statement on Maccabees remains unverified."
+ },
+ {
+  "id": "2Macc|scholarship|1",
+  "outcome": "verified",
+  "link": "https://bmcr.brynmawr.edu/?p=26793",
+  "verified": "fetched; BMCR review page",
+  "correction": null,
+  "note": "BMCR 2009.05.51, review by Frank Shaw of Daniel R. Schwartz, 2 Maccabees (Commentaries on Early Jewish Literature; Berlin/New York: Walter de Gruyter, 2008)."
+ },
+ {
+  "id": "2Pet|scholarship|0",
+  "outcome": "pending",
+  "link": "https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter",
+  "verified": "none: the URL redirects to a Faithlife sign-in page; no alternative fetched before the budget ran out",
+  "correction": null,
+  "note": "The Logos product page could not be opened (302 to auth.faithlife.com); a publisher or catalogue page for Bauckham, WBC 50, is still needed."
+ },
+ {
+  "id": "2Sam|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Sam|scholarship|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "2Thess|scholarship|0",
+  "outcome": "corrected",
+  "link": "https://ehrmanblog.org/pauline-forgeries-2-thessalonians-as-a-test-case/",
+  "verified": "fetched; public portion of a members-only blog post",
+  "correction": {
+   "field": "holders",
+   "new": "W. Wrede, Die Echtheit des zweiten Thessalonicherbriefs (1903) (not confirmed by the linked page); B. D. Ehrman (blog post placing 2 Thessalonians among the Deutero-Pauline letters; his arguments are behind the members' paywall)",
+   "reason": "The visible text places 2 Thessalonians among the Deutero-Pauline letters to be judged 'on a case by case basis'; it does not mention Wrede, dependence on 1 Thessalonians, the eschatology or 3:17; a linked next post is titled 'The Inauthenticity of 2 Thessalonians: The Simple Reason'."
+  },
+  "note": "The page supports Ehrman's classification only in general terms; the stated basis is not visible on it."
+ },
+ {
+  "id": "2Thess|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/who-wrote-ii-thessalonians/B01799225644E98E742A16898F98E377",
+  "verified": "fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)",
+  "correction": {
+   "field": "holders",
+   "new": "Defended in conservative and some critical commentaries (e.g. A. J. Malherbe, Anchor Bible 32B; not opened in this pass). The linked page is J. A. Bailey, 'Who Wrote II Thessalonians?', New Testament Studies 25.2 (1979) 131-145, which weighs the case for and against Pauline authorship; its conclusion is not shown on the abstract page, so it does not document the Pauline position.",
+   "reason": "The extract says the article weighs the evidence for both Pauline and non-Pauline authorship and ends with a discussion of pseudonymity; the full text is paywalled."
+  },
+  "note": "The linked article is not shown to support Pauline authorship; a page for Malherbe's commentary would serve this entry better."
+ },
+ {
+  "id": "2Tim|scholarship|2",
+  "outcome": "verified",
+  "link": "https://denverjournal.denverseminary.edu/?p=10325",
+  "verified": "fetched; book review (C. L. Blomberg, Denver Journal 4, 2001)",
+  "correction": null,
+  "note": "The review confirms Johnson, The First and Second Letters to Timothy (AB 35A, Doubleday 2001), as 'a robust defense of Pauline authorship' and his emphasis on each letter's distinctiveness; it does not mention secretaries."
+ },
+ {
+  "id": "2Tim|scholarship|3",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+  "verified": "fetched; Cambridge Core abstract page (resolve.cambridge.org redirects here)",
+  "correction": {
+   "field": "position",
+   "new": "P46 cannot be used as evidence for a Pauline corpus omitting the Pastorals; the scribe most likely intended to include them but miscalculated the space (Duff). Nongbri (2022) not confirmed by this page.",
+   "reason": "Abstract of J. Duff, 'P46 and the Pastorals: A Misleading Consensus?', NTS 44.4 (1998) 578-590: '46 cannot be used as evidence for a Pauline corpus omitting the Pastorals', and the scribe compresses writing by up to 50% in the final third."
+  },
+  "note": "Duff's article is confirmed, and it leans toward inclusion of the Pastorals rather than strict neutrality."
+ },
+ {
+  "id": "3Macc|witnesses|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "3Macc|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "3Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "3Macc|scholarship|1",
+  "outcome": "pending",
+  "link": "https://muse.jhu.edu/article/363498",
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "3Macc|scholarship|2",
+  "outcome": "pending",
+  "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-third-book-of",
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "3Macc|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "4Macc|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "4Macc|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "Acts|witnesses|13",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted before this item was reached",
+  "correction": null,
+  "note": "Not reached: the shared web-fetch budget was exhausted."
+ },
+ {
+  "id": "Acts|scholarship|4",
+  "outcome": "corrected",
+  "link": "https://bibleinterp.arizona.edu/opeds/actapo358006",
+  "verified": "fetched; Bible and Interpretation essay",
+  "correction": {
+   "field": "holders",
+   "new": "Joseph B. Tyson, 'When and Why Was the Acts of the Apostles Written?', The Bible and Interpretation (April 2011)",
+   "reason": "The page names Tyson (professor emeritus, SMU) as author; he surveys dates from c. 60 to 150, favours the intermediate or late dates, and reads Acts as a response to Marcion."
+  },
+  "note": "The author is identified; the essay argues for a later date and an anti-Marcionite purpose."
+ },
+ {
+  "id": "Acts|scholarship|5",
+  "outcome": "corrected",
+  "link": "https://ehrmanblog.org/so-was-luke-luke/",
+  "verified": "fetched; blog post",
+  "correction": {
+   "field": "holders",
+   "new": "B. D. Ehrman (blog post 'So Was Luke Luke?'); Vielhauer and Haenchen are not named on the linked page",
+   "reason": "Ehrman argues the author was probably not Paul's companion, citing differences from Paul's letters on atonement, the Law and pagans; the page does not mention Vielhauer, Haenchen or Galatians."
+  },
+  "note": "The page supports the position for Ehrman only."
+ },
+ {
+  "id": "Acts|scholarship|6",
+  "outcome": "corrected",
+  "link": "https://bibleinterp.arizona.edu/comment/3505",
+  "verified": "fetched; Bible and Interpretation essay",
+  "correction": {
+   "field": "position",
+   "new": "Luke did not use Paul's letters and was not Paul's constant companion; he drew on eyewitnesses in Paul's circle (chiefly Barnabas and Silas, perhaps Timothy) and was himself an eyewitness only in Paul's later years. Holder: Nathan Nadeau, 'Luke Used Sources for His Story of Paul, but Not the Ones You Think' (The Bible and Interpretation).",
+   "reason": "The page is Nadeau's essay and states these conclusions."
+  },
+  "note": "The author and specific position are now identified."
+ },
+ {
+  "id": "Acts|scholarship|12",
+  "outcome": "verified",
+  "link": "https://www.ministrymagazine.org/archive/1978/06/redating-the-new-testament",
+  "verified": "fetched; magazine review",
+  "correction": null,
+  "note": "Review by Walter R. L. Scragg, Ministry, June 1978, of J. A. T. Robinson, Redating the New Testament: it welcomes the early dates but says the book 'falls far short of what conservatives would wish'."
+ }
+]

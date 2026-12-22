@@ -1,0 +1,173 @@
+{
+ "unit": "1Macc-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Macc.12.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἱερεῖ μεγάλῳ' is a title with the positive adjective μέγας, not a comparative or superlative; the priority entry is removed (consistent with 15.2 'Σίμωνι ἱερεῖ μεγάλῳ', which is not ranked)."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.13.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀρχιερέως μεγάλου' is a title with the positive adjective μέγας, not a comparative or superlative; the priority entry is removed (consistent with 15.2 'Σίμωνι ἱερεῖ μεγάλῳ', which is not ranked)."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.14.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Σίμωνι ἱερεῖ μεγάλῳ' is a title with the positive adjective μέγας, not a comparative or superlative; the priority entry is removed (consistent with 15.2 'Σίμωνι ἱερεῖ μεγάλῳ', which is not ranked)."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.14.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "'συναγωγῆς μεγάλης' describes the size of the gathering, as the note itself says; a size term is not a ranking. The priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.16.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'τοὺς πρεσβυτέρους' names the elder sons by birth order; it is not a ranking expressed by the text. The priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.12.5a",
+   "field": "claim",
+   "value": "The narrator introduces a copy of Jonathan's letter, in which Jonathan, the council, priests and people greet the Spartans as brothers and recall that Areios, reigning among the Spartans, formerly sent letters to the high priest Onias declaring the two peoples brothers, and that Onias received the envoy with honour and took the letters, which spoke of alliance and friendship.",
+   "reason": "12.8 reads 'ἐπεδέξατο Ὀνίας τὸν ἄνδρα τὸν ἀπεσταλμένον ἐνδόξως, καὶ ἔλαβεν τὰς ἐπιστολάς': it was the envoy whom Onias received with honour; the letters he took."
+  },
+  {
+   "op": "retype",
+   "id": "1Macc.12.5a",
+   "ref": "1Macc.12.19",
+   "type": "repetition",
+   "reason": "12.19-23 stands after 12.5-8, so the link points forward and is not a back reference; the letter given there repeats the wording cited here ('ὅτι ἐστὲ ἀδελφοὶ ἡμῶν' 12.7 ~ 'ὅτι ἀδελφοὶ εἰσίν' 12.21), so it is typed repetition."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.12.27a",
+   "field": "claim",
+   "value": "The narrator states that Jonathan kept his men armed and ready through the night; the enemy, hearing that he was ready for battle, took fright and lit fires in their camp, so that Jonathan and his men did not know it until morning, for they saw the lights burning; then he pursued them but did not overtake them, for they had crossed the river Eleutherus.",
+   "reason": "12.28-30 does not state that the fires were a ruse or that the enemy withdrew as part of a plan; the claim now follows the text, which reports only the fires, the lights seen and the crossing of the Eleutherus."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.12.43a",
+   "field": "setting",
+   "value": "Bethsan (Βεθσά, 12.40-41), where Tryphon meets Jonathan, with the invitation to Ptolemais",
+   "reason": "The setting had been copied from the neighbouring diplomatic entries; 12.43-47 is Tryphon's meeting with Jonathan at Bethsan."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.13.20a",
+   "field": "gloss",
+   "value": "Tryphon came to invade the city and wipe it out … there was very much snow, and he did not come because of the snow … he killed Jonathan, and he was buried there",
+   "reason": "13.20 reads 'εἰς τὴν πόλιν' (the city); the gloss had rendered it 'the country', following the English rather than the Greek."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.13.20a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "τοῦ ἐμβατεῦσαι εἰς τὴν πόλιν",
+     "gloss": "to invade the city",
+     "class": "purpose",
+     "who": "Tryphon"
+    }
+   ],
+   "reason": "The purpose gloss rendered 'εἰς τὴν πόλιν' as 'the country'; it now follows the Greek."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.14.41a",
+   "ref": "1Macc.4.46",
+   "note": "'ἕως τοῦ ἀναστῆναι προφήτην πιστόν' (14.41) ~ 4.46 'μέχρι τοῦ παραγενηθῆναι προφήτην': a provisional decision awaiting a prophet, in the same 'until a prophet …' construction.",
+   "reason": "The note quoted 'ἕως τοῦ' as the shared wording; 4.46 reads 'μέχρι τοῦ'. The note now quotes both verses as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.14.41a",
+   "ref": "Deut.18.18",
+   "note": "'ἀναστῆναι προφήτην' (14.41) ~ 'נָבִיא אָקִים' (LXX 'Προφήτην ἀναστήσω', Brenton's Septuagint), shared root: the raising of a prophet.",
+   "reason": "The verb and noun stand together in both texts, so the link is kept, but the note now quotes the LXX and MT as printed and marks the relation as shared root."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.15.1a",
+   "ref": "1Macc.14.47",
+   "note": "'ἐθνάρχῃ τῶν Ἰουδαίων' (15.1) ~ 14.47 'ἐθνάρχης τῶν Ἰουδαίων': Simon's title from the decree recurs; the priestly title differs (14.47 'ἀρχιερατεῦσαι', 15.1 'ἱερεῖ').",
+   "reason": "The note quoted 'ἀρχιερεὺς', which is in neither verse; only the title ἐθνάρχης is shared, and the note now quotes that as printed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.16.4a",
+   "field": "claim",
+   "value": "The narrator states that John led 20,000 men and cavalry from Modein, crossed the torrent first when the people feared, divided his forces, routed Kendebaeus with trumpets and pursued to Kedron; those who fled to the towers in the fields of Azotus he pursued, and he burned it (ἐνεπύρισεν αὐτήν, most naturally Azotus), about a thousand of them falling, and he returned to Judea in peace, though his brother Judas was wounded.",
+   "reason": "16.10 reads 'ἐνεπύρισεν αὐτήν', feminine singular, which cannot refer to 'τοὺς πύργους'; the towers are where the enemy fled, and the claim no longer says John burned them."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.14.29a",
+   "finding": "Link to 1Macc.2.1 quotes 'Μαθαθιας' and wording not in 2.1",
+   "reason": "The note as it now stands quotes 'Ματταθίας … ἱερεὺς τῶν υἱῶν Ἰωαρείμ', which is verbatim in 2.1 ('ἀνέστη Ματταθίας Ἰωάννου τοῦ Συμεών, ἱερεὺς τῶν υἱῶν Ἰωαρείμ'), and records the spelling Ἰωαρίβ at 14.29; no change is needed."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "12.16",
+   "english": "For this cause we chose Numenius the son of Antiochus, and Antipater the son of Jason, and sent them unto the Romans, to renew the amity that we had with them, and the former league. [wording corrected; the digital source text reads \"Antipater he son\"]",
+   "reason": "Transcription slip; the KJV reads 'Antipater the son of Jason'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "12.24",
+   "english": "Now when Jonathan heard that Demetrius’ princes were come to fight against him with a greater host than afore, [wording corrected; the digital source text reads \"Demebius’\"]",
+   "reason": "Transcription slip; the KJV reads 'Demetrius' princes' (Greek 'οἱ ἄρχοντες Δημητρίου')."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "12.53",
+   "english": "Then all the heathen that were round about them sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men. [wording corrected; the digital source text reads \"round about then\"]",
+   "reason": "Transcription slip; the KJV reads 'round about them'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "13.40",
+   "english": "And look who are meet among you to be in our court, let them be enrolled, and let there be peace betwixt us. [wording corrected; the digital source text reads \"let then be enrolled\"]",
+   "reason": "Transcription slip; the KJV reads 'let them be enrolled'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "14.1",
+   "english": "Now in the hundred threescore and twelfth year king Demetrius gathered his forces together, and went into Media to get him help to fight against Tryphon. [wording corrected; the digital source text reads \"Tryphone\"]",
+   "reason": "Transcription slip; the name is spelled 'Tryphon' in every other verse of the English column (e.g. 13.20, 15.10)."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "15.41",
+   "english": "And when he had built up Cedron, he set horsemen there, and an host of footmen, to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him. [wording corrected; the digital source text reads \"Cedrou\"]",
+   "reason": "Transcription slip (u for n); the English column reads 'Cedron' at 15.39 and 16.9 (Greek 'Κεδρών')."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.14.27a",
+   "finding": "English 14.26/14.27: the bronze-tablet clause of Greek 14.26 is shown under 14.27",
+   "reason": "This follows the KJV verse division; the wording is not at fault, and the clause-boundary shift is referred to the display layer."
+  }
+ ],
+ "unitemised": []
+}

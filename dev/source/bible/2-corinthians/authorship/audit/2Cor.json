@@ -1,0 +1,28 @@
+{
+ "book": "2Cor",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions",
+   "problem": "Only one position (55..57) is recorded, described as a 'widely held reckoning' from the Acts sequence and the Gallio anchor, with no named holder. Alternative Pauline chronologies that set the letters' dates independently of, or against, the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles: Studies in Chronology, reported to date the founding visit to Corinth c. AD 41; to be verified) are not recorded. A single unattributed reckoning makes the envelope narrower than the scholarship and privileges one position, contrary to the timeline rule.",
+   "evidence": "2Cor.json scholarship lists one dating position linked to a reference-work page; no alternative chronology appears in scholarship, conflicts or timeline.",
+   "proposed_fix": "Name the holders of the Acts-based reckoning; add the 'letters-first' chronologies (Knox, Lüdemann, Jewett or others) as separate positions with their own ranges once verified from the works, and widen the lane envelope accordingly; or state in basis that alternatives were not examined."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "No witness earlier than Marcion is recorded; Polycarp, To the Philippians 2.2 and 6.1 contain wording parallel to 2 Cor 4:14 and 8:21 (allusions).",
+   "evidence": "witnesses[].",
+   "proposed_fix": "Add Polycarp as an inference-level witness after checking the newadvent text already used in other records."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[1].states",
+   "problem": "The Muratorian wording is paraphrased and marked 'not verified verbatim'; Metzger's translation reads 'he writes once more to the Corinthians and to the Thessalonians for the sake of admonition'.",
+   "evidence": "Muratorian Fragment, Metzger translation (earlychristianwritings link in record).",
+   "proposed_fix": "Replace with the exact translation wording."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

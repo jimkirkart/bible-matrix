@@ -1,0 +1,140 @@
+{
+ "unit": "Ps-01",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Ps.7.18a",
+   "finding": "Ps.7.18a: עֶלְיוֹן 'Most High' recorded with no priority.",
+   "reason": "The binding rule excludes divine titles from rankings unless the text compares; עֶלְיוֹן is used here as a title with no comparative wording, so no priority is recorded. The audit's appeal to a project decision on superlatives is superseded by the rule in the correction brief."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.9.2a",
+   "finding": "Ps.9.2a: עֶלְיוֹן (v.3) 'Most High' has no priority entry.",
+   "reason": "The binding rule excludes divine titles from rankings unless the text compares; עֶלְיוֹן is used here as a title with no comparative wording, so no priority is recorded. The audit's appeal to a project decision on superlatives is superseded by the rule in the correction brief."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.8.4a",
+   "ref": "Gen.1.26",
+   "reason": "The dominion verb and the animal classes stand in Ps 8.7-9, outside this entry's range (8.4-6), and that entry (Ps.8.7a) already carries a link to Gen 1.28; moreover Gen 1.26 has רדה (וְיִרְדּוּ) while Ps 8.7 has משל (תַּמְשִׁילֵהוּ), so neither quoted root stands in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.14.7a",
+   "ref": "Ps.53.7",
+   "note": "Ps 53.7 מִי יִתֵּן מִצִּיּוֹן יְשֻׁעוֹת יִשְׂרָאֵל בְּשׁוּב אֱלֹהִים שְׁבוּת עַמּוֹ יָגֵל יַעֲקֹב יִשְׂמַח יִשְׂרָאֵל; Ps 14.7 has יְשׁוּעַת for יְשֻׁעוֹת and יְהוָה for אֱלֹהִים",
+   "reason": "The verses are not identical: Ps 53.7 reads יְשֻׁעוֹת and אֱלֹהִים where Ps 14.7 has יְשׁוּעַת and יְהוָה; the note now quotes the target and states the differences."
+  },
+  {
+   "op": "set",
+   "id": "Ps.10.16a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "בַּל־יוֹסִיף עוֹד לַעֲרֹץ",
+     "gloss": "that he may no longer again terrify",
+     "class": "negative_purpose",
+     "who": "YHWH: aim of his judging for the fatherless (בַּל with the finite imperfect יוֹסִיף and the infinitive לַעֲרֹץ)"
+    }
+   ],
+   "reason": "The morphology parses יוֹסִיף as a finite hiphil imperfect; only לַעֲרֹץ is an infinitive, so the description 'בַּל + infinitive' was inaccurate."
+  },
+  {
+   "op": "set",
+   "id": "Ps.10.1a",
+   "field": "gloss",
+   "value": "Why, YHWH, do you stand far off, hide yourself in times of distress? In the pride of the wicked the afflicted is hotly pursued; they are caught (or: let them be caught) in the schemes which they have devised.",
+   "reason": "יִתָּפְשׂוּ is a niphal imperfect, which may be indicative or a wish; the gloss gave only the wish."
+  },
+  {
+   "op": "set",
+   "id": "Ps.10.1a",
+   "field": "claim",
+   "value": "The psalmist asks YHWH why he stands far off in times of distress while the wicked in his pride hotly pursues the afflicted, and says 'they are caught (or: let them be caught) in the schemes they devised', without stating whether the afflicted or the wicked are caught.",
+   "reason": "The claim assigned יִתָּפְשׂוּ to the wicked as a wish; the subject (the afflicted or the wicked) and the mood are both open."
+  },
+  {
+   "op": "set",
+   "id": "Ps.10.1a",
+   "field": "ambiguity",
+   "value": "The subject of יִתָּפְשׂוּ (10.2) may be the afflicted (caught in the schemes of the wicked) or the wicked (caught in their own schemes), and the imperfect may be indicative or a wish.",
+   "reason": "Records the open subject and mood of יִתָּפְשׂוּ."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.2.7a",
+   "ref": "Rev.2.27",
+   "note": "Rev 2.27 καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ ὡς τὰ σκεύη τὰ κεραμικὰ; Ps 2.9 תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל כִּכְלִי יוֹצֵר",
+   "reason": "The old note labelled ποιμανεῖ as the LXX form, but the Greek Psalm is reported to have the second person; since the LXX could not be checked here, the note now quotes Revelation as printed beside the Hebrew of Ps 2.9."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.2.7a",
+   "ref": "2Sam.7.14",
+   "note": "2Sam 7.14 וְהוּא יִהְיֶה־לִּי לְבֵן; Ps 2.7 בְּנִי אַתָּה (YHWH names the king his son; shared noun בֵּן)",
+   "reason": "The passages share the noun בֵּן in a divine declaration of sonship to a king, and also שֵׁבֶט in the following words; the link is kept, and the note now quotes both passages without the label 'Davidic king', which Ps 2 does not use."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.14.1a",
+   "ref": "Ps.53.1",
+   "reason": "The link sits on the superscription entry, but the superscriptions differ (Ps 53.1 adds עַל־מָחֲלַת מַשְׂכִּיל) and the quoted יְהוָה stands in neither; the body parallel is already linked from Ps.14.1b to Ps 53.2."
+  },
+  {
+   "op": "retarget",
+   "id": "Ps.14.1b",
+   "ref": "Rom.3.10",
+   "new": "Rom.3.12",
+   "note": "Rom 3.12 πάντες ἐξέκλιναν, ἅμα ἠχρεώθησαν … οὐκ ἔστιν ἕως ἑνός; Ps 14.3 הַכֹּל סָר יַחְדָּו נֶאֱלָחוּ … אֵין גַּם־אֶחָד; the citation formula of the catena stands in Rom 3.10",
+   "reason": "Rom 3.10 reads 'there is none righteous, not even one', wording not in Ps 14; the lines that correspond to Ps 14.3 stand in Rom 3.12, to which the link now points."
+  },
+  {
+   "op": "set",
+   "id": "Ps.9.16a",
+   "field": "gloss",
+   "value": "Nations have sunk into the pit they made; in the net which they hid their foot is caught. YHWH has made himself known; judgment he has done; in the work of his hands he is snaring the wicked. Higgaion. Selah.",
+   "reason": "נוֹקֵשׁ is pointed as an active qal participle ('snaring'); the gloss rendered it passive ('the wicked is ensnared') without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Ps.9.16a",
+   "field": "claim",
+   "value": "The psalmist states that the nations sank into their own pit and net, and that YHWH has made himself known by executing judgment, snaring the wicked in the work of 'his' hands.",
+   "reason": "As for the gloss: the active participle נוֹקֵשׁ makes the wicked the object of snaring; whose hands is left open, as the ambiguity field records."
+  },
+  {
+   "op": "set",
+   "id": "Ps.9.16a",
+   "field": "ambiguity",
+   "value": "Whose hands (כַּפָּיו) are meant, the wicked man's or YHWH's, is not stated. נוֹקֵשׁ is pointed as an active participle ('snaring the wicked'); a passive sense ('the wicked is snared') would require different pointing.",
+   "reason": "Discloses the pointing of נוֹקֵשׁ alongside the existing ambiguity."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.8.7a",
+   "finding": "Ps.8.7 (ENG): 'under His feet' is capitalised, making God the referent, while רַגְלָיו refers to man.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.9.10a",
+   "finding": "Ps.9.11 (ENG): the divine pronoun is lowercase ('for thou, LORD').",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.11.1a",
+   "finding": "Ps.11.1 and Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.14.1a",
+   "finding": "Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+   "reason": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  }
+ ],
+ "unitemised": []
+}

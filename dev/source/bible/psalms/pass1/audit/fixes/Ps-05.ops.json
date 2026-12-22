@@ -1,0 +1,68 @@
+{
+ "unit": "Ps-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ps.55.21a",
+   "field": "claim",
+   "value": "The psalmist states that his companion put forth his hands against those at peace with him and profaned his covenant; the butter-words of his mouth were smooth (חָלְקוּ מַחְמָאֹת פִּיו) while his heart was war, and his words were softer than oil yet were drawn swords.",
+   "reason": "MT חָלְקוּ מַחְמָאֹת פִּיו has no comparative; 'smoother than butter' followed the emended reading and the English, against the entry's own gloss. Only רַכּוּ … מִשֶּׁמֶן is comparative, as the priority field records."
+  },
+  {
+   "op": "set",
+   "id": "Ps.57.2a",
+   "field": "ambiguity",
+   "value": "The subject of חֵרֵף שֹׁאֲפִי (57.4) is not marked: either God 'has reproached the one trampling me' or 'the one trampling me has taunted'.",
+   "reason": "The gloss resolves the subject of חֵרֵף as God without disclosing the alternative reading in which the trampler is the subject."
+  },
+  {
+   "op": "set",
+   "id": "Ps.51.15a",
+   "field": "claim",
+   "value": "The psalmist vows to teach transgressors God's ways, and says that sinners will return to God; he asks deliverance from bloodguilt and says that his tongue will sing God's righteousness, and asks the Lord to open his lips, and his mouth will declare His praise.",
+   "reason": "The clause וְחַטָּאִים אֵלֶיךָ יָשׁוּבוּ is coordinated, not a purpose clause, and the requests are not grammatically subordinated to the praise; the claim now follows the coordination of the text."
+  },
+  {
+   "op": "set",
+   "id": "Ps.53.7a",
+   "field": "claim",
+   "value": "The psalmist wishes that Israel's salvation would come from Zion and, for the time when God restores His people's fortunes, calls for Jacob to exult and Israel to rejoice.",
+   "reason": "יָגֵל and יִשְׂמַח are glossed as jussives ('let Jacob exult'); the claim had turned them into a prediction, inconsistent with the gloss."
+  },
+  {
+   "op": "set",
+   "id": "Ps.60.6a",
+   "field": "claim",
+   "value": "The community states that God gave those who fear Him a banner לְהִתְנוֹסֵס (to rally to, or to flee to; see flag) because of קֹשֶׁט, and asks Him to save with His right hand and answer, so that His beloved may be rescued.",
+   "reason": "The claim silently chose 'flee to' while the gloss has 'rally' and the flag leaves the sense open; the claim now keeps the Hebrew with both senses."
+  },
+  {
+   "op": "retarget",
+   "id": "Ps.64.8a",
+   "ref": "Ps.64.4",
+   "new": "Ps.64.5",
+   "note": "Ps 64.5 פִּתְאֹם יֹרֻהוּ; Ps 64.8 וַיֹּרֵם אֱלֹהִים חֵץ פִּתְאוֹם (shared verb ירה and adverb פִּתְאֹם, with the wicked as subject in 64.5 and God in 64.8)",
+   "reason": "The note cited לִירוֹת, which stands in 64.5, not 64.4; 64.5 shares both the verb ירה and פִּתְאֹם with 64.8, so the link is retargeted there and the note quotes the forms in both verses."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.56.9a",
+   "ref": "Exod.32.32",
+   "reason": "Exod 32.32 מִסִּפְרְךָ and Ps 56.9 בְּסִפְרָתֶךָ share only the root ספר, in different forms, and the psalm gives no sign of referring to the Exodus episode; the link rested on the theme of a divine book."
+  },
+  {
+   "op": "set",
+   "id": "Ps.59.12a",
+   "field": "claim",
+   "value": "The psalmist asks God not to kill the enemies lest his people forget, but to make them wander and bring them down, for the sin of their mouth, and also asks Him to consume them in wrath so that they are no more and know that God rules in Jacob to the ends of the earth.",
+   "reason": "'At once' is not in the text (אַל־תַּהַרְגֵם), and 'then' imposed a sequence that the entry's ambiguity field says the text leaves unreconciled."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.56.9a",
+   "finding": "Ps.56.9 (ENG): 'Thou has counted my wanderings' (for 'hast'); likely a slip in the source JPS 1917 digital edition.",
+   "reason": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread for correction of the text file."
+  }
+ ],
+ "unitemised": []
+}

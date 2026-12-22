@@ -1,0 +1,170 @@
+{
+ "unit": "Prov-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Prov.8.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית דַּרְכּוֹ and קֶדֶם מִפְעָלָיו state precedence in time, as the entry's own note says; sequence words are not rankings."
+  },
+  {
+   "op": "rmlink",
+   "id": "Prov.8.22a",
+   "ref": "Gen.1.1",
+   "reason": "Gen 1.1 shares only the common word רֵאשִׁית (Gen 1.1 בְּרֵאשִׁית); the text draws no connection to the creation account, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.9.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "תְּחִלַּת ('beginning') is a sequence term; the note itself glosses it 'precedes wisdom'. No comparative wording stands in the verse."
+  },
+  {
+   "op": "set",
+   "id": "Prov.9.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְיֶחְכַּם־עוֹד ('and he will be wiser still') states an increase with no comparison between two things; it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Prov.4.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית חָכְמָה is a sequence word ('beginning of wisdom', JPS 'The beginning of wisdom is: Get wisdom'); reading it as 'supreme' adopted one sense without comparative wording in the text."
+  },
+  {
+   "op": "set",
+   "id": "Prov.4.5a",
+   "field": "claim",
+   "value": "The grandfather's quoted instruction (or the father's) urges the son to acquire wisdom and understanding and not forsake her, says that the beginning of wisdom is to acquire wisdom and with all one's acquiring to acquire understanding, and promises that wisdom will guard, exalt and honour the one who loves and embraces her and crown him with glory.",
+   "reason": "The claim said the instruction urges acquiring wisdom 'above all else', adopting the 'supreme' sense of רֵאשִׁית without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Prov.4.5a",
+   "field": "ambiguity",
+   "value": "Whether 4.5-9 continue the grandfather's quoted words from 4.4 or are the father's own is not marked. רֵאשִׁית חָכְמָה (4.7) may mean 'the beginning of wisdom' or 'the chief thing is wisdom'.",
+   "reason": "The first/chief reading of רֵאשִׁית was undisclosed, unlike in Prov.1.7a."
+  },
+  {
+   "op": "set",
+   "id": "Prov.6.6a",
+   "field": "claim",
+   "value": "The father tells the sluggard to go to the ant and learn from her ways, for without chief, officer or ruler she prepares her food in summer and gathers it at harvest, and warns that a little sleep and folding of the hands will bring his poverty like a vagabond and his want like a man with a shield.",
+   "reason": "The claim said 'like a robber', whereas the gloss renders כִמְהַלֵּךְ 'like a vagabond' (one who walks about); the claim now follows the word."
+  },
+  {
+   "op": "set",
+   "id": "Prov.6.16a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as stated by the father)",
+     "of": "haughty eyes, a lying tongue, hands that shed innocent blood, a heart devising wickedness, feet running to evil, a false witness breathing lies, and one who sends discord among brothers",
+     "ref": "Prov.6.16",
+     "note": "שָׂנֵא יְהוָה ... תועבות נַפְשׁוֹ: all seven are what YHWH hates, an abomination to his soul"
+    }
+   ],
+   "reason": "YHWH's hatred (6.16) covers all seven items listed in 6.17-19; the evaluation named only the last two."
+  },
+  {
+   "op": "set",
+   "id": "Prov.11.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "the crooked of heart",
+     "ref": "Prov.11.20",
+     "note": "abomination"
+    },
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "the blameless of way",
+     "ref": "Prov.11.20",
+     "note": "his delight"
+    }
+   ],
+   "reason": "The verdict תּוֹעֲבַת יְהוָה ... וּרְצוֹנוֹ stands in Prov 11.20, not 11.19."
+  },
+  {
+   "op": "set",
+   "id": "Prov.12.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "the good man",
+     "ref": "Prov.12.2",
+     "note": "obtains favor from YHWH"
+    },
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "the man of schemes",
+     "ref": "Prov.12.2",
+     "note": "YHWH condemns him (יַרְשִׁיעַ)"
+    }
+   ],
+   "reason": "YHWH's favour and condemnation (יָפִיק רָצוֹן מֵיְהוָה ... יַרְשִׁיעַ) stand in Prov 12.2, not 12.1."
+  },
+  {
+   "op": "set",
+   "id": "Prov.3.27a",
+   "field": "claim",
+   "value": "The father forbids withholding good from those to whom it is due when it is in one's power, telling a neighbour 'Go and come again, tomorrow I will give' when one has it, plotting harm against a neighbour who dwells trustingly nearby, and contending with a man without cause when he has done no harm.",
+   "reason": "3.28 says only 'tomorrow I will give'; the claim had narrowed it to 'delaying a neighbour's payment', which the text does not say."
+  },
+  {
+   "op": "set",
+   "id": "Prov.8.32a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לִי לִשְׁקֹד עַל־דַּלְתֹתַי",
+     "gloss": "to watch daily at my doors",
+     "class": "epexegetical",
+     "who": "the listener (describing what the one who hears Wisdom does)"
+    }
+   ],
+   "reason": "לִשְׁקֹד עַל־דַּלְתֹתַי describes what the one who listens to Wisdom does (watching daily at her doors); it is epexegetical, not a purpose clause."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.6.30a",
+   "ref": "Exod.21.37",
+   "note": "יְשַׁלֵּם (Prov 6.31; Exod 21.37): multiple restitution by the thief (Prov 6.30 יִגְנוֹב, Exod 21.37 יִגְנֹב)",
+   "reason": "The note named a theme ('theft restitution law') and the form שִׁלֵּם, which stands in neither verse; the shared forms are יְשַׁלֵּם and the verb of stealing."
+  },
+  {
+   "op": "set",
+   "id": "Prov.8.12a",
+   "field": "claim",
+   "value": "Wisdom describes herself: she dwells with prudence and finds knowledge of discretion; the fear of YHWH is hatred of evil, and she hates pride, arrogance, the evil way and the perverse mouth; counsel, sound wisdom, understanding and strength are hers, and by her kings reign, rulers decree justice and princes and nobles govern.",
+   "reason": "The claim left out 8.13a, יִרְאַת יְהוָה שְׂנֹאת רָע ('the fear of YHWH is hatred of evil')."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.3.18",
+   "finding": "The English reads 'every one that holdest her fast' for 'holdeth'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 3:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Prov.6.8",
+   "finding": "The English reads 'and gatherest her food' for 'gathereth'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 6:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.10.29a",
+   "ref": "Prov.2.21",
+   "note": "יִשְׁכְּנוּ־אָרֶץ (Prov 10.30, the wicked will not dwell in the land) and יִשְׁכְּנוּ אָרֶץ (Prov 2.21, the upright will dwell in the land)",
+   "reason": "The note quoted the dictionary form שָׁכַן, which stands in neither verse; the shared wording is יִשְׁכְּנוּ אָרֶץ, which stands in both."
+  }
+ ],
+ "unitemised": []
+}

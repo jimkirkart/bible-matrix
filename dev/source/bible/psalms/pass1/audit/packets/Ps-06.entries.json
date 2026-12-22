@@ -1,0 +1,3726 @@
+[
+{
+"id": "Ps.65.1a",
+"ref": "Ps.65.1",
+"end": "Ps.65.1",
+"heb": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד שִׁיר",
+"gloss": "For the director; a psalm of/for David; a song.",
+"claim": "The superscription assigns the psalm-song to the director and David.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 65.",
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+},
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.65.2a",
+"ref": "Ps.65.2",
+"end": "Ps.65.5",
+"heb": "לְךָ דֻמִיָּה תְהִלָּה אֱלֹהִים בְּצִיּוֹן וּלְךָ יְשֻׁלַּם־נֶדֶר … שֹׁמֵעַ תְּפִלָּה עָדֶיךָ כָּל־בָּשָׂר יָבֹאוּ … דִּבְרֵי עֲוֺנֹת גָּבְרוּ מֶנִּי פְּשָׁעֵינוּ אַתָּה תְכַפְּרֵם … אַשְׁרֵי תִּבְחַר וּתְקָרֵב יִשְׁכֹּן חֲצֵרֶיךָ נִשְׂבְּעָה בְּטוּב בֵּיתֶךָ קְדֹשׁ הֵיכָלֶךָ",
+"gloss": "To you silence is praise, God, in Zion, and to you the vow is paid. Hearer of prayer, to you all flesh comes. Matters of iniquities are too strong for me; our transgressions, you atone for them. Blessed is the one you choose and bring near; he dwells in your courts; we shall be satisfied with the goodness of your house, the holiness of your temple.",
+"claim": "The psalmist declares that praise and vows belong to God in Zion, the hearer of prayer to whom all flesh comes, that iniquities overpower him but God atones for transgressions, and that the one God chooses to dwell in His courts is blessed.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "second-person address with participles and beatitude"
+},
+"setting": "Zion.",
+"priority": {
+"kind": "ranking",
+"heb": "דִּבְרֵי עֲוֺנֹת גָּבְרוּ מֶנִּי",
+"note": "comparative: matters of iniquity are stronger than the speaker (prevail over him)"
+},
+"divergence": "דֻמִיָּה 'silence'; LXX reportedly πρέπει 'is fitting' (reading דֹּמִיָּה from דמה) (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "כִּפֶּר",
+"gloss": "atone"
+},
+{
+"lemma": "שֹׁמֵעַ תְּפִלָּה",
+"gloss": "hearer of prayer"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "חָצֵר",
+"gloss": "court"
+}
+]
+},
+{
+"id": "Ps.65.6a",
+"ref": "Ps.65.6",
+"end": "Ps.65.9",
+"heb": "נוֹרָאוֹת בְּצֶדֶק תַּעֲנֵנוּ אֱלֹהֵי יִשְׁעֵנוּ מִבְטָח כָּל־קַצְוֵי־אֶרֶץ וְיָם רְחֹקִים … מֵכִין הָרִים בְּכֹחוֹ נֶאְזָר בִּגְבוּרָה … מַשְׁבִּיחַ שְׁאוֹן יַמִּים שְׁאוֹן גַּלֵּיהֶם וַהֲמוֹן לְאֻמִּים",
+"gloss": "With awesome deeds in righteousness you answer us, God of our salvation, the trust of all the ends of the earth and of the far sea; who establishes mountains by his strength, girded with might; who stills the roar of seas, the roar of their waves, and the tumult of peoples.",
+"claim": "The psalmist declares that God answers with awesome righteous deeds, is the trust of all the ends of the earth, establishes mountains, stills the seas and the tumult of peoples, so that distant dwellers fear His signs.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn (creation)",
+"criterion": "participial predications of God"
+},
+"setting": "Psalm 65.",
+"keyTerms": [
+{
+"lemma": "נוֹרָא",
+"gloss": "awesome deed"
+},
+{
+"lemma": "מִבְטָח",
+"gloss": "trust"
+},
+{
+"lemma": "הֵכִין",
+"gloss": "establish"
+},
+{
+"lemma": "שָׁבַח",
+"gloss": "still"
+}
+]
+},
+{
+"id": "Ps.65.10a",
+"ref": "Ps.65.10",
+"end": "Ps.65.14",
+"heb": "פָּקַדְתָּ הָאָרֶץ וַתְּשֹׁקְקֶהָ רַבַּת תַּעְשְׁרֶנָּה פֶּלֶג אֱלֹהִים מָלֵא מָיִם תָּכִין דְּגָנָם כִּי־כֵן תְּכִינֶהָ … עִטַּרְתָּ שְׁנַת טוֹבָתֶךָ וּמַעְגָּלֶיךָ יִרְעֲפוּן דָּשֶׁן … לָבְשׁוּ כָרִים הַצֹּאן וַעֲמָקִים יַעַטְפוּ־בָר יִתְרוֹעֲעוּ אַף־יָשִׁירוּ",
+"gloss": "You have visited the earth and watered it; greatly you enrich it; the channel of God is full of water; you prepare their grain, for so you prepare it … You have crowned the year of your goodness, and your tracks drip with fatness … The pastures are clothed with flocks and the valleys covered with grain; they shout for joy, yes, they sing.",
+"claim": "The psalmist declares that God visits and waters the land, prepares grain, softens the soil with showers, crowns the year with bounty, and makes pastures and valleys rich with flocks and grain.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn (harvest)",
+"criterion": "second-person perfects and imperfects of provision"
+},
+"setting": "Close of Psalm 65.",
+"keyTerms": [
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+},
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "דָּגָן",
+"gloss": "grain"
+},
+{
+"lemma": "שָׁנָה",
+"gloss": "year"
+}
+]
+},
+{
+"id": "Ps.66.1a",
+"ref": "Ps.66.1",
+"end": "Ps.66.1",
+"heb": "לַמְנַצֵּחַ שִׁיר מִזְמוֹר",
+"gloss": "For the director; a song; a psalm.",
+"claim": "The superscription assigns the song-psalm to the director, with no personal attribution.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 66 (anonymous).",
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+},
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+}
+]
+},
+{
+"id": "Ps.66.1b",
+"ref": "Ps.66.1",
+"end": "Ps.66.4",
+"heb": "הָרִיעוּ לֵאלֹהִים כָּל־הָאָרֶץ … אִמְרוּ לֵאלֹהִים מַה־נּוֹרָא מַעֲשֶׂיךָ בְּרֹב עֻזְּךָ יְכַחֲשׁוּ לְךָ אֹיְבֶיךָ … כָּל־הָאָרֶץ יִשְׁתַּחֲווּ לְךָ וִיזַמְּרוּ־לָךְ יְזַמְּרוּ שִׁמְךָ סֶלָה",
+"gloss": "Shout to God, all the earth … Say to God: How awesome are your works! In the abundance of your strength your enemies cringe before you. All the earth shall bow down to you and sing to you; they shall sing your name. Selah.",
+"claim": "The psalmist summons all the earth to shout to God, praise His name, and confess the awesomeness of His works before which enemies cringe.",
+"speaker": {
+"type": "human",
+"name": "psalmist (anonymous)",
+"mediator": null
+},
+"addressee": "all the earth",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn (summons)",
+"criterion": "plural imperatives to all the earth"
+},
+"setting": "Psalm 66.",
+"keyTerms": [
+{
+"lemma": "הֵרִיעַ",
+"gloss": "shout"
+},
+{
+"lemma": "נוֹרָא",
+"gloss": "awesome"
+},
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Ps.66.5a",
+"ref": "Ps.66.5",
+"end": "Ps.66.7",
+"heb": "לְכוּ וּרְאוּ מִפְעֲלוֹת אֱלֹהִים נוֹרָא עֲלִילָה עַל־בְּנֵי אָדָם … הָפַךְ יָם לְיַבָּשָׁה בַּנָּהָר יַעַבְרוּ בְרָגֶל שָׁם נִשְׂמְחָה־בּוֹ … מֹשֵׁל בִּגְבוּרָתוֹ עוֹלָם עֵינָיו בַּגּוֹיִם תִּצְפֶּינָה הַסּוֹרְרִים אַל־ירימו לָמוֹ סֶלָה",
+"gloss": "Come and see the works of God, awesome in deed toward the sons of man. He turned the sea into dry land; through the river they passed on foot; there let us rejoice in him. He rules by his might forever; his eyes watch the nations; let the rebellious not exalt themselves. Selah.",
+"claim": "The psalmist invites all to see God's works: He turned the sea into dry land and the people crossed the river on foot; He rules forever by His might and watches the nations.",
+"speaker": {
+"type": "human",
+"name": "psalmist (anonymous)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn (historical recital)",
+"criterion": "perfects recalling past deeds"
+},
+"setting": "Psalm 66.",
+"links": [
+{
+"ref": "Exod.14.22",
+"type": "back_reference",
+"note": "the sea crossed בַּיַּבָּשָׁה 'on dry land'",
+"to": [
+"Exod.14.21a"
+]
+},
+{
+"ref": "Josh.3.17",
+"type": "back_reference",
+"note": "the river (Jordan) crossed on dry ground",
+"to": [
+"Josh.3.14a"
+]
+},
+{
+"ref": "Ps.46.9",
+"type": "repetition",
+"note": "לְכוּ … מִפְעֲלוֹת",
+"to": [
+"Ps.46.9a"
+]
+}
+],
+"divergence": "Ketiv ירימו / qere יָרוּמוּ in 66.7 (reported; unverified).",
+"ambiguity": "Whether 'the river' is a second event (Jordan) or parallel to 'the sea' is left open.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "יַבָּשָׁה",
+"gloss": "dry land"
+},
+{
+"lemma": "נָהָר",
+"gloss": "river"
+},
+{
+"lemma": "מָשַׁל",
+"gloss": "rule"
+},
+{
+"lemma": "סוֹרֵר",
+"gloss": "rebellious"
+}
+]
+},
+{
+"id": "Ps.66.8a",
+"ref": "Ps.66.8",
+"end": "Ps.66.12",
+"heb": "בָּרְכוּ עַמִּים אֱלֹהֵינוּ וְהַשְׁמִיעוּ קוֹל תְּהִלָּתוֹ … כִּי־בְחַנְתָּנוּ אֱלֹהִים צְרַפְתָּנוּ כִּצְרָף־כָּסֶף … הִרְכַּבְתָּ אֱנוֹשׁ לְרֹאשֵׁנוּ בָּאנוּ־בָאֵשׁ וּבַמַּיִם וַתּוֹצִיאֵנוּ לָרְוָיָה",
+"gloss": "Bless our God, peoples, and make the sound of his praise heard … For you have tested us, God; you have refined us as silver is refined … You let men ride over our heads; we went through fire and through water, and you brought us out to abundance.",
+"claim": "The community calls the peoples to bless God who kept them alive, and states that God tested and refined them like silver, brought them into the net and under oppressors, through fire and water, and out to abundance.",
+"speaker": {
+"type": "collective",
+"name": "community (anonymous psalm)",
+"mediator": null
+},
+"addressee": "the peoples; God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "communal thanksgiving",
+"criterion": "second-person perfects recounting trials"
+},
+"setting": "Psalm 66.",
+"keyTerms": [
+{
+"lemma": "בָּחַן",
+"gloss": "test"
+},
+{
+"lemma": "צָרַף",
+"gloss": "refine"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "רְוָיָה",
+"gloss": "abundance"
+}
+]
+},
+{
+"id": "Ps.66.13a",
+"ref": "Ps.66.13",
+"end": "Ps.66.15",
+"heb": "אָבוֹא בֵיתְךָ בְעוֹלוֹת אֲשַׁלֵּם לְךָ נְדָרָי … אֲשֶׁר־פָּצוּ שְׂפָתָי וְדִבֶּר־פִּי בַּצַּר־לִי … עֹלוֹת מֵחִים אַעֲלֶה־לָּךְ עִם־קְטֹרֶת אֵילִים אֶעֱשֶׂה בָקָר עִם־עַתּוּדִים סֶלָה",
+"gloss": "I will come into your house with burnt offerings; I will pay you my vows, which my lips uttered and my mouth spoke in my distress. Burnt offerings of fatlings I will offer to you, with the incense of rams; I will make cattle with goats. Selah.",
+"claim": "The psalmist vows to enter God's house with burnt offerings of fatlings, rams, cattle and goats to pay the vows he made in distress.",
+"speaker": {
+"type": "human",
+"name": "psalmist (anonymous)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"law"
+],
+"form": {
+"label": "individual thanksgiving (vow)",
+"criterion": "cohortative/first-person yiqtol vows"
+},
+"setting": "Temple.",
+"keyTerms": [
+{
+"lemma": "עוֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+}
+]
+},
+{
+"id": "Ps.66.16a",
+"ref": "Ps.66.16",
+"end": "Ps.66.20",
+"heb": "לְכוּ־שִׁמְעוּ וַאֲסַפְּרָה כָּל־יִרְאֵי אֱלֹהִים אֲשֶׁר עָשָׂה לְנַפְשִׁי … אָוֶן אִם־רָאִיתִי בְלִבִּי לֹא יִשְׁמַע אֲדֹנָי … אָכֵן שָׁמַע אֱלֹהִים הִקְשִׁיב בְּקוֹל תְּפִלָּתִי … בָּרוּךְ אֱלֹהִים אֲשֶׁר לֹא־הֵסִיר תְּפִלָּתִי וְחַסְדּוֹ מֵאִתִּי",
+"gloss": "Come, hear, and let me recount, all who fear God, what he has done for my soul … If I had regarded iniquity in my heart, the Lord would not hear. But truly God has heard; he has attended to the voice of my prayer. Blessed be God, who has not turned away my prayer or his steadfast love from me.",
+"claim": "The psalmist invites God-fearers to hear what God has done for him, states that if he had cherished iniquity the Lord would not have heard, but God has heard his prayer, and blesses God for not withdrawing His steadfast love.",
+"speaker": {
+"type": "human",
+"name": "psalmist (anonymous)",
+"mediator": null
+},
+"addressee": "all who fear God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual thanksgiving (testimony)",
+"criterion": "call to hear with conditional clause and בָּרוּךְ formula"
+},
+"setting": "Close of Psalm 66.",
+"keyTerms": [
+{
+"lemma": "סִפֵּר",
+"gloss": "recount"
+},
+{
+"lemma": "אָוֶן",
+"gloss": "iniquity"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+}
+]
+},
+{
+"id": "Ps.67.1a",
+"ref": "Ps.67.1",
+"end": "Ps.67.1",
+"heb": "לַמְנַצֵּח בִּנְגִינֹת מִזְמוֹר שִׁיר",
+"gloss": "For the director; with stringed instruments; a psalm; a song.",
+"claim": "The superscription assigns the psalm-song to the director with stringed instruments.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 67 (anonymous).",
+"keyTerms": [
+{
+"lemma": "נְגִינָה",
+"gloss": "stringed music"
+}
+]
+},
+{
+"id": "Ps.67.2a",
+"ref": "Ps.67.2",
+"end": "Ps.67.3",
+"heb": "אֱלֹהִים יְחָנֵּנוּ וִיבָרְכֵנוּ יָאֵר פָּנָיו אִתָּנוּ סֶלָה … לָדַעַת בָּאָרֶץ דַּרְכֶּךָ בְּכָל־גּוֹיִם יְשׁוּעָתֶךָ",
+"gloss": "May God be gracious to us and bless us; may he make his face shine with us. Selah. That your way may be known on earth, among all nations your salvation.",
+"claim": "The community asks God to be gracious, bless them and make His face shine on them so that His way and salvation may be known among all nations.",
+"speaker": {
+"type": "collective",
+"name": "community (anonymous psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "communal blessing-prayer",
+"criterion": "jussives followed by purpose infinitive"
+},
+"setting": "Psalm 67.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדַעַת בָּאָרֶץ דַּרְכֶּךָ",
+"gloss": "that your way may be known on earth",
+"class": "purpose",
+"who": "the community's request: purpose of God's blessing"
+}
+],
+"links": [
+{
+"ref": "Num.6.25",
+"type": "callback",
+"note": "יָאֵר יְהוָה פָּנָיו … וִיחֻנֶּךָּ; here יְחָנֵּנוּ … יָאֵר פָּנָיו",
+"to": [
+"Num.6.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "אוֹר",
+"gloss": "shine"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.67.2a -> Num.6.25: יְחָנֵּנוּ"
+]
+},
+{
+"id": "Ps.67.4a",
+"ref": "Ps.67.4",
+"end": "Ps.67.6",
+"heb": "יוֹדוּךָ עַמִּים אֱלֹהִים יוֹדוּךָ עַמִּים כֻּלָּם … יִשְׂמְחוּ וִירַנְּנוּ לְאֻמִּים כִּי־תִשְׁפֹּט עַמִּים מִישׁוֹר וּלְאֻמִּים בָּאָרֶץ תַּנְחֵם סֶלָה",
+"gloss": "Let peoples thank you, God; let all the peoples thank you. Let the nations rejoice and sing for joy, for you judge peoples with uprightness and guide the nations on earth. Selah.",
+"claim": "The community calls for all peoples to praise God and the nations to rejoice because He judges peoples uprightly and guides the nations.",
+"speaker": {
+"type": "collective",
+"name": "community (anonymous psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn with refrain",
+"criterion": "jussives and כִּי clause; refrain 67.4/67.6"
+},
+"setting": "Psalm 67.",
+"links": [
+{
+"ref": "Ps.67.6",
+"type": "repetition",
+"note": "refrain יוֹדוּךָ עַמִּים אֱלֹהִים יוֹדוּךָ עַמִּים כֻּלָּם",
+"to": []
+}
+],
+"keyTerms": [
+{
+"lemma": "יָדָה",
+"gloss": "thank"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "מִישׁוֹר",
+"gloss": "uprightness"
+},
+{
+"lemma": "נָחָה",
+"gloss": "guide"
+}
+]
+},
+{
+"id": "Ps.67.7a",
+"ref": "Ps.67.7",
+"end": "Ps.67.8",
+"heb": "אֶרֶץ נָתְנָה יְבוּלָהּ יְבָרְכֵנוּ אֱלֹהִים אֱלֹהֵינוּ … יְבָרְכֵנוּ אֱלֹהִים וְיִירְאוּ אֹתוֹ כָּל־אַפְסֵי־אָרֶץ",
+"gloss": "The earth has given its produce; God, our God, blesses us. May God bless us, and let all the ends of the earth fear him.",
+"claim": "The community states that the earth has yielded its produce and God blesses them, and wishes that all the ends of the earth fear God.",
+"speaker": {
+"type": "collective",
+"name": "community (anonymous psalm)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "communal blessing",
+"criterion": "perfect and jussives"
+},
+"setting": "Close of Psalm 67.",
+"keyTerms": [
+{
+"lemma": "יְבוּל",
+"gloss": "produce"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Ps.68.1a",
+"ref": "Ps.68.1",
+"end": "Ps.68.1",
+"heb": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר שִׁיר",
+"gloss": "For the director; of/for David; a psalm; a song.",
+"claim": "The superscription assigns the psalm-song to the director and David.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 68.",
+"keyTerms": [
+{
+"lemma": "מִזְמוֹר",
+"gloss": "psalm"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+}
+]
+},
+{
+"id": "Ps.68.2a",
+"ref": "Ps.68.2",
+"end": "Ps.68.4",
+"heb": "יָקוּם אֱלֹהִים יָפוּצוּ אוֹיְבָיו וְיָנוּסוּ מְשַׂנְאָיו מִפָּנָיו … כְּהִנְדֹּף עָשָׁן תִּנְדֹּף כְּהִמֵּס דּוֹנַג מִפְּנֵי־אֵשׁ יֹאבְדוּ רְשָׁעִים מִפְּנֵי אֱלֹהִים … וְצַדִּיקִים יִשְׂמְחוּ יַעַלְצוּ לִפְנֵי אֱלֹהִים וְיָשִׂישׂוּ בְשִׂמְחָה",
+"gloss": "Let God arise; let his enemies be scattered, and let those who hate him flee before him. As smoke is driven, drive them; as wax melts before fire, let the wicked perish before God. And let the righteous rejoice; let them exult before God and be glad with joy.",
+"claim": "The psalmist calls God to arise so that His enemies scatter and the wicked perish like smoke and melting wax, while the righteous rejoice before Him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "hearers/God",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "hymn (processional)",
+"criterion": "jussives with similes"
+},
+"setting": "Psalm 68.",
+"links": [
+{
+"ref": "Num.10.35",
+"type": "quotation",
+"note": "near-verbatim: קוּמָה יְהוָה וְיָפֻצוּ אֹיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ (ark formula), here in third person with אֱלֹהִים",
+"to": [
+"Num.10.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוּם",
+"gloss": "arise"
+},
+{
+"lemma": "פּוּץ",
+"gloss": "scatter"
+},
+{
+"lemma": "דּוֹנַג",
+"gloss": "wax"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.68.2a -> Num.10.35: אֱלֹהִים"
+]
+},
+{
+"id": "Ps.68.5a",
+"ref": "Ps.68.5",
+"end": "Ps.68.7",
+"heb": "שִׁירוּ לֵאלֹהִים זַמְּרוּ שְׁמוֹ סֹלּוּ לָרֹכֵב בָּעֲרָבוֹת בְּיָהּ שְׁמוֹ וְעִלְזוּ לְפָנָיו … אֲבִי יְתוֹמִים וְדַיַּן אַלְמָנוֹת אֱלֹהִים בִּמְעוֹן קָדְשׁוֹ … אֱלֹהִים מוֹשִׁיב יְחִידִים בַּיְתָה מוֹצִיא אֲסִירִים בַּכּוֹשָׁרוֹת אַךְ סוֹרֲרִים שָׁכְנוּ צְחִיחָה",
+"gloss": "Sing to God, make music to his name; lift up a way for the rider in the steppes; Yah is his name, and exult before him. Father of orphans and judge of widows is God in his holy dwelling. God settles the solitary in a house, brings out prisoners into prosperity; but the rebellious dwell in a parched land.",
+"claim": "The psalmist calls for praise of Yah, the rider through the deserts, and declares God in His holy dwelling to be father of orphans, defender of widows, who gives the lonely a home and frees prisoners, while rebels dwell in a parched land.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "imperatives followed by nominal and participial predications"
+},
+"setting": "Psalm 68.",
+"metaCandidate": "'Rider of the clouds' epithet (Ugaritic rkb ʿrpt of Baal), if עֲרָבוֹת is read so",
+"ambiguity": "רֹכֵב בָּעֲרָבוֹת: 'rider in the steppes' or 'rider on the clouds'.",
+"keyTerms": [
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+},
+{
+"lemma": "אַלְמָנָה",
+"gloss": "widow"
+},
+{
+"lemma": "יָחִיד",
+"gloss": "solitary"
+},
+{
+"lemma": "יָהּ",
+"gloss": "Yah"
+}
+]
+},
+{
+"id": "Ps.68.8a",
+"ref": "Ps.68.8",
+"end": "Ps.68.11",
+"heb": "אֱלֹהִים בְּצֵאתְךָ לִפְנֵי עַמֶּךָ בְּצַעְדְּךָ בִישִׁימוֹן סֶלָה … אֶרֶץ רָעָשָׁה אַף־שָׁמַיִם נָטְפוּ מִפְּנֵי אֱלֹהִים זֶה סִינַי מִפְּנֵי אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל … גֶּשֶׁם נְדָבוֹת תָּנִיף אֱלֹהִים נַחֲלָתְךָ וְנִלְאָה אַתָּה כוֹנַנְתָּהּ",
+"gloss": "God, when you went out before your people, when you marched through the wasteland, Selah, the earth shook, even the heavens dropped before God, this Sinai, before God, the God of Israel. Rain of generosity you shed, God; your inheritance, when it was weary, you established it.",
+"claim": "The psalmist recalls that when God marched before His people through the wilderness the earth shook and the heavens poured at the presence of the God of Sinai, and that God sent rain and established His weary inheritance, providing for the poor.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "hymn (historical recital)",
+"criterion": "second-person infinitive clauses with perfects"
+},
+"setting": "Wilderness march.",
+"links": [
+{
+"ref": "Judg.5.4",
+"type": "repetition",
+"note": "near-verbatim: בְּצֵאתְךָ … בְּצַעְדְּךָ … אֶרֶץ רָעָשָׁה גַּם־שָׁמַיִם נָטָפוּ",
+"to": [
+"Judg.5.4a"
+]
+},
+{
+"ref": "Judg.5.5",
+"type": "repetition",
+"note": "זֶה סִינַי מִפְּנֵי יְהוָה אֱלֹהֵי יִשְׂרָאֵל",
+"to": [
+"Judg.5.4a"
+]
+}
+],
+"metaCandidate": "Location of Sinai; wilderness itinerary",
+"keyTerms": [
+{
+"lemma": "סִינַי",
+"gloss": "Sinai"
+},
+{
+"lemma": "יְשִׁימוֹן",
+"gloss": "wasteland"
+},
+{
+"lemma": "גֶּשֶׁם",
+"gloss": "rain"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Ps.68.12a",
+"ref": "Ps.68.12",
+"end": "Ps.68.15",
+"heb": "אֲדֹנָי יִתֶּן־אֹמֶר הַמְבַשְּׂרוֹת צָבָא רָב … מַלְכֵי צְבָאוֹת יִדֹּדוּן יִדֹּדוּן וּנְוַת בַּיִת תְּחַלֵּק שָׁלָל … אִם־תִּשְׁכְּבוּן בֵּין שְׁפַתָּיִם כַּנְפֵי יוֹנָה נֶחְפָּה בַכֶּסֶף וְאֶבְרוֹתֶיהָ בִּירַקְרַק חָרוּץ",
+"gloss": "The Lord gives the word; the women bearing tidings are a great host. Kings of armies flee, they flee, and she who stays at home divides spoil. Though you lie among the sheepfolds, the wings of a dove are covered with silver and its pinions with yellow gold.",
+"claim": "The psalmist states that the Lord gives the word and a great company of women proclaim the news, that kings of armies flee and the women at home divide the spoil, and that when Shaddai scattered kings it snowed on Zalmon.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "hymn (victory)",
+"criterion": "staccato clauses with repetition"
+},
+"setting": "A victory over kings, unnamed.",
+"metaCandidate": "Mount Zalmon (cf. Judg.9.48) location",
+"ambiguity": "The kings and battle are unnamed.",
+"flag": {
+"reason": "68.14-15 (שְׁפַתָּיִם, dove imagery, Zalmon) are syntactically and lexically obscure."
+},
+"keyTerms": [
+{
+"lemma": "אֹמֶר",
+"gloss": "word"
+},
+{
+"lemma": "מְבַשֶּׂרֶת",
+"gloss": "female herald"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+},
+{
+"lemma": "שַׁדַּי",
+"gloss": "Shaddai"
+}
+]
+},
+{
+"id": "Ps.68.16a",
+"ref": "Ps.68.16",
+"end": "Ps.68.19",
+"heb": "הַר־אֱלֹהִים הַר־בָּשָׁן הַר גַּבְנֻנִּים הַר־בָּשָׁן … לָמָּה תְּרַצְּדוּן הָרִים גַּבְנֻנִּים הָהָר חָמַד אֱלֹהִים לְשִׁבְתּוֹ אַף־יְהוָה יִשְׁכֹּן לָנֶצַח … רֶכֶב אֱלֹהִים רִבֹּתַיִם אַלְפֵי שִׁנְאָן אֲדֹנָי בָם סִינַי בַּקֹּדֶשׁ … עָלִיתָ לַמָּרוֹם שָׁבִיתָ שֶּׁבִי לָקַחְתָּ מַתָּנוֹת בָּאָדָם וְאַף סוֹרְרִים לִשְׁכֹּן יָהּ אֱלֹהִים",
+"gloss": "A mountain of God is the mountain of Bashan; a mountain of peaks is the mountain of Bashan. Why do you look with envy, mountains of peaks, at the mountain God desired for his dwelling? Yes, YHWH will dwell forever. The chariots of God are twice ten thousand, thousands of repetition; the Lord is among them, Sinai in holiness. You went up to the height; you took captives; you received gifts among men, even the rebellious, for Yah God to dwell.",
+"claim": "The psalmist addresses the peaked mountains of Bashan, asking why they envy the mountain God chose to dwell on forever; he states that God's chariots are myriads with the Lord among them as at Sinai, and that God ascended on high, took captives and received gifts from men, even rebels, that He might dwell.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "the mountains of Bashan; God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "apostrophe to mountains with second-person perfects addressed to God"
+},
+"setting": "Psalm 68.",
+"purposes": [
+{
+"marker": "other",
+"heb": "הָהָר חָמַד אֱלֹהִים לְשִׁבְתּוֹ",
+"gloss": "the mountain God desired for his dwelling",
+"class": "purpose",
+"who": "God's; purpose of choosing the mountain"
+},
+{
+"marker": "other",
+"heb": "לִשְׁכֹּן יָהּ אֱלֹהִים",
+"gloss": "for Yah God to dwell",
+"class": "purpose",
+"who": "God's ascent and receiving gifts"
+}
+],
+"metaCandidate": "Mount Bashan (Golan/Hauran heights)",
+"ambiguity": "The mountain God desired is unnamed in these verses; the scene of the ascent is unstated.",
+"keyTerms": [
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "בָּשָׁן",
+"gloss": "Bashan"
+},
+{
+"lemma": "חָמַד",
+"gloss": "desire"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+}
+]
+},
+{
+"id": "Ps.68.20a",
+"ref": "Ps.68.20",
+"end": "Ps.68.24",
+"heb": "בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס־לָנוּ הָאֵל יְשׁוּעָתֵנוּ סֶלָה … הָאֵל לָנוּ אֵל לְמוֹשָׁעוֹת וְלֵיהוִה אֲדֹנָי לַמָּוֶת תּוֹצָאוֹת … אָמַר אֲדֹנָי מִבָּשָׁן אָשִׁיב אָשִׁיב מִמְּצֻלוֹת יָם … לְמַעַן תִּמְחַץ רַגְלְךָ בְּדָם לְשׁוֹן כְּלָבֶיךָ מֵאֹיְבִים מִנֵּהוּ",
+"gloss": "Blessed be the Lord; day by day he bears us; God is our salvation. Selah. God is to us a God of saving acts, and to YHWH the Lord belong the ways out from death … The Lord said: From Bashan I will bring back, I will bring back from the depths of the sea, so that your foot may crush in blood, the tongue of your dogs have its portion from the enemies.",
+"claim": "The psalmist blesses the Lord who daily bears His people and saves from death, declares that God will shatter the heads of His enemies, and reports the Lord's saying that He will bring back (the enemies) from Bashan and the sea's depths so that Israel may tread in their blood.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "hymn with quoted divine speech",
+"criterion": "בָּרוּךְ formula; אָמַר אֲדֹנָי introducing first-person divine words"
+},
+"setting": "Psalm 68.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּמְחַץ רַגְלְךָ בְּדָם",
+"gloss": "so that your foot may crush in blood",
+"class": "purpose",
+"who": "the Lord's; purpose of bringing back (the enemies)"
+}
+],
+"ambiguity": "The object of 'I will bring back' (enemies or God's people) is not stated.",
+"flag": {
+"reason": "תִּמְחַץ (68.24) and מִנֵּהוּ are difficult; the object of 'bring back' is unclear."
+},
+"keyTerms": [
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "תּוֹצָאוֹת",
+"gloss": "ways out"
+},
+{
+"lemma": "מָחַץ",
+"gloss": "crush"
+},
+{
+"lemma": "מְצֻלָה",
+"gloss": "depth"
+}
+]
+},
+{
+"id": "Ps.68.25a",
+"ref": "Ps.68.25",
+"end": "Ps.68.28",
+"heb": "רָאוּ הֲלִיכוֹתֶיךָ אֱלֹהִים הֲלִיכוֹת אֵלִי מַלְכִּי בַקֹּדֶשׁ … קִדְּמוּ שָׁרִים אַחַר נֹגְנִים בְּתוֹךְ עֲלָמוֹת תּוֹפֵפוֹת … שָׁם בִּנְיָמִן צָעִיר רֹדֵם שָׂרֵי יְהוּדָה רִגְמָתָם שָׂרֵי זְבֻלוּן שָׂרֵי נַפְתָּלִי",
+"gloss": "They have seen your processions, God, the processions of my God, my king, in holiness. Singers went before, musicians after, among maidens playing tambourines … There is Benjamin, the youngest, ruling them, the princes of Judah their throng, the princes of Zebulun, the princes of Naphtali.",
+"claim": "The psalmist describes God's procession into the sanctuary with singers, musicians and maidens with tambourines, the assembly blessing God, and the tribes led by little Benjamin, with princes of Judah, Zebulun and Naphtali.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "hymn (procession)",
+"criterion": "descriptive perfects listing participants"
+},
+"setting": "A procession 'in holiness'.",
+"priority": {
+"kind": "ranking",
+"heb": "בִּנְיָמִן צָעִיר",
+"note": "superlative-type adjective: Benjamin is called the youngest/smallest among the tribes listed (Judah, Zebulun, Naphtali), yet leading"
+},
+"flag": {
+"reason": "רֹדֵם and רִגְמָתָם are obscure; צָעִיר as 'youngest/smallest' is a contextual superlative."
+},
+"keyTerms": [
+{
+"lemma": "הֲלִיכָה",
+"gloss": "procession"
+},
+{
+"lemma": "עַלְמָה",
+"gloss": "maiden"
+},
+{
+"lemma": "תֹּף",
+"gloss": "tambourine"
+},
+{
+"lemma": "בִּנְיָמִן",
+"gloss": "Benjamin"
+}
+]
+},
+{
+"id": "Ps.68.29a",
+"ref": "Ps.68.29",
+"end": "Ps.68.32",
+"heb": "צִוָּה אֱלֹהֶיךָ עֻזֶּךָ עוּזָּה אֱלֹהִים זוּ פָּעַלְתָּ לָּנוּ … מֵהֵיכָלֶךָ עַל־יְרוּשָׁלִָם לְךָ יוֹבִילוּ מְלָכִים שָׁי … יֶאֱתָיוּ חַשְׁמַנִּים מִנִּי מִצְרָיִם כּוּשׁ תָּרִיץ יָדָיו לֵאלֹהִים",
+"gloss": "Your God has commanded your strength; be strong, God, you who have acted for us. Because of your temple at Jerusalem kings will bring you tribute … Envoys will come from Egypt; Cush will hasten to stretch out its hands to God.",
+"claim": "The psalmist asks God to show His strength as before, declares that kings will bring gifts to His temple at Jerusalem, asks Him to rebuke the beast of the reeds and scatter war-loving peoples, and states that envoys will come from Egypt and Cush will stretch out its hands to God.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn (prayer and expectation)",
+"criterion": "imperatives and yiqtol announcements"
+},
+"setting": "Temple at Jerusalem.",
+"metaCandidate": "Tribute to Jerusalem from Egypt and Cush (Egyptian/Kushite relations with Judah)",
+"flag": {
+"reason": "68.31 is obscure (חַיַּת קָנֶה, מִתְרַפֵּס בְּרַצֵּי־כָסֶף); חַשְׁמַנִּים is a hapax."
+},
+"keyTerms": [
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "שַׁי",
+"gloss": "tribute"
+},
+{
+"lemma": "חַשְׁמַן",
+"gloss": "envoy"
+},
+{
+"lemma": "כּוּשׁ",
+"gloss": "Cush"
+}
+]
+},
+{
+"id": "Ps.68.33a",
+"ref": "Ps.68.33",
+"end": "Ps.68.36",
+"heb": "מַמְלְכוֹת הָאָרֶץ שִׁירוּ לֵאלֹהִים זַמְּרוּ אֲדֹנָי סֶלָה … לָרֹכֵב בִּשְׁמֵי שְׁמֵי־קֶדֶם הֵן יִתֵּן בְּקוֹלוֹ קוֹל עֹז … נוֹרָא אֱלֹהִים מִמִּקְדָּשֶׁיךָ אֵל יִשְׂרָאֵל הוּא נֹתֵן עֹז וְתַעֲצֻמוֹת לָעָם בָּרוּךְ אֱלֹהִים",
+"gloss": "Kingdoms of the earth, sing to God; make music to the Lord. Selah. To the rider in the heavens, the heavens of old; behold, he gives forth his voice, a mighty voice … Awesome is God from your sanctuaries; the God of Israel, he gives strength and power to the people. Blessed be God.",
+"claim": "The psalmist summons the kingdoms of the earth to sing to God who rides the ancient heavens and thunders, and declares that the God of Israel, awesome from His sanctuary, gives strength to His people.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "kingdoms of the earth",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn (summons)",
+"criterion": "plural imperatives and participial predications; closing בָּרוּךְ"
+},
+"setting": "Close of Psalm 68.",
+"keyTerms": [
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+},
+{
+"lemma": "רֹכֵב",
+"gloss": "rider"
+},
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "עֹז",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Ps.69.1a",
+"ref": "Ps.69.1",
+"end": "Ps.69.1",
+"heb": "לַמְנַצֵּחַ עַל־שׁוֹשַׁנִּים לְדָוִד",
+"gloss": "For the director; according to Lilies; of/for David.",
+"claim": "The superscription assigns the psalm to the director and David, with 'Lilies'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 69.",
+"keyTerms": [
+{
+"lemma": "שׁוֹשַׁנִּים",
+"gloss": "lilies (tune?)"
+}
+]
+},
+{
+"id": "Ps.69.2a",
+"ref": "Ps.69.2",
+"end": "Ps.69.5",
+"heb": "הוֹשִׁיעֵנִי אֱלֹהִים כִּי בָאוּ מַיִם עַד־נָפֶשׁ … טָבַעְתִּי בִּיוֵן מְצוּלָה וְאֵין מָעֳמָד בָּאתִי בְמַעֲמַקֵּי־מַיִם וְשִׁבֹּלֶת שְׁטָפָתְנִי … רַבּוּ מִשַּׂעֲרוֹת רֹאשִׁי שֹׂנְאַי חִנָּם עָצְמוּ מַצְמִיתַי אֹיְבַי שֶׁקֶר אֲשֶׁר לֹא־גָזַלְתִּי אָז אָשִׁיב",
+"gloss": "Save me, God, for the waters have come up to my neck. I have sunk in deep mire and there is no footing; I have come into the depths of water and the flood sweeps over me … More than the hairs of my head are those who hate me without cause; mighty are my destroyers, my lying enemies; what I did not steal I must then restore.",
+"claim": "The psalmist asks God to save him as he sinks in deep waters, wearied with crying, and states that those who hate him without cause outnumber the hairs of his head and force him to restore what he did not steal.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "his enemies",
+"ref": "Ps.69.5",
+"note": "haters 'without cause' (חִנָּם), 'enemies of falsehood'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 69.",
+"priority": {
+"kind": "ranking",
+"heb": "רַבּוּ מִשַּׂעֲרוֹת רֹאשִׁי שֹׂנְאַי חִנָּם",
+"note": "comparative: those who hate him without cause are more than the hairs of his head"
+},
+"keyTerms": [
+{
+"lemma": "מְצוּלָה",
+"gloss": "depth"
+},
+{
+"lemma": "שִׂנְאָה חִנָּם",
+"gloss": "causeless hatred"
+},
+{
+"lemma": "גָּזַל",
+"gloss": "steal"
+}
+]
+},
+{
+"id": "Ps.69.6a",
+"ref": "Ps.69.6",
+"end": "Ps.69.13",
+"heb": "אֱלֹהִים אַתָּה יָדַעְתָּ לְאִוַּלְתִּי וְאַשְׁמוֹתַי מִמְּךָ לֹא־נִכְחָדוּ … כִּי־עָלֶיךָ נָשָׂאתִי חֶרְפָּה כִּסְּתָה כְלִמָּה פָנָי … מוּזָר הָיִיתִי לְאֶחָי וְנָכְרִי לִבְנֵי אִמִּי … כִּי־קִנְאַת בֵּיתְךָ אֲכָלָתְנִי וְחֶרְפּוֹת חוֹרְפֶיךָ נָפְלוּ עָלָי",
+"gloss": "God, you know my folly, and my guilt is not hidden from you … For on your account I have borne reproach; shame has covered my face. I have become a stranger to my brothers and a foreigner to my mother's sons. For zeal for your house has consumed me, and the reproaches of those reproaching you have fallen on me.",
+"claim": "The psalmist acknowledges that God knows his folly and guilt, asks that those who hope in God not be shamed through him, and states that he bears reproach for God's sake, is estranged from his kin, and that zeal for God's house consumes him so that he is mocked by those at the gate and the drinkers.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.69.6",
+"note": "acknowledges 'my folly' and 'my guilt'"
+},
+{
+"evaluator": "psalmist",
+"of": "mockers",
+"ref": "Ps.69.13",
+"note": "those sitting in the gate and drinkers mock him"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 69.",
+"keyTerms": [
+{
+"lemma": "אִוֶּלֶת",
+"gloss": "folly"
+},
+{
+"lemma": "אַשְׁמָה",
+"gloss": "guilt"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "zeal"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Ps.69.14a",
+"ref": "Ps.69.14",
+"end": "Ps.69.19",
+"heb": "וַאֲנִי תְפִלָּתִי־לְךָ יְהוָה עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּךָ עֲנֵנִי בֶּאֱמֶת יִשְׁעֶךָ … עֲנֵנִי יְהוָה כִּי־טוֹב חַסְדֶּךָ כְּרֹב רַחֲמֶיךָ פְּנֵה אֵלָי … קָרְבָה אֶל־נַפְשִׁי גְאָלָהּ לְמַעַן אֹיְבַי פְּדֵנִי",
+"gloss": "But as for me, my prayer is to you, YHWH, at a time of favour; God, in the abundance of your steadfast love, answer me in the truth of your salvation … Answer me, YHWH, for your steadfast love is good; according to the abundance of your compassions turn to me … Draw near to my soul, redeem it; because of my enemies ransom me.",
+"claim": "The psalmist prays to YHWH at a time of favour to rescue him from the mire and deep waters, appeals to His good steadfast love and compassion, and asks God to redeem him on account of his enemies.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 69.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֹיְבַי פְּדֵנִי",
+"gloss": "because of my enemies ransom me",
+"class": "causal",
+"who": "ground of the psalmist's plea (his enemies)"
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵת רָצוֹן",
+"gloss": "time of favour"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "ransom"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+}
+]
+},
+{
+"id": "Ps.69.20a",
+"ref": "Ps.69.20",
+"end": "Ps.69.22",
+"heb": "אַתָּה יָדַעְתָּ חֶרְפָּתִי וּבָשְׁתִּי וּכְלִמָּתִי נֶגְדְּךָ כָּל־צוֹרְרָי … חֶרְפָּה שָׁבְרָה לִבִּי וָאָנוּשָׁה וָאֲקַוֶּה לָנוּד וָאַיִן וְלַמְנַחֲמִים וְלֹא מָצָאתִי … וַיִּתְּנוּ בְּבָרוּתִי רֹאשׁ וְלִצְמָאִי יַשְׁקוּנִי חֹמֶץ",
+"gloss": "You know my reproach, my shame and my dishonour; before you are all my adversaries. Reproach has broken my heart and I am sick; I hoped for sympathy and there was none, and for comforters and I found none. And they gave poison in my food, and for my thirst they made me drink vinegar.",
+"claim": "The psalmist tells God that He knows his shame and his foes, that reproach has broken his heart, that he found no comforters, and that they gave him poison for food and vinegar for his thirst.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "adversaries",
+"ref": "Ps.69.22",
+"note": "gave poison for food and vinegar to drink"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament (complaint)",
+"criterion": "second-person and first-person perfects with wayyiqtol"
+},
+"setting": "Psalm 69.",
+"keyTerms": [
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "מְנַחֵם",
+"gloss": "comforter"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "poison"
+},
+{
+"lemma": "חֹמֶץ",
+"gloss": "vinegar"
+}
+]
+},
+{
+"id": "Ps.69.23a",
+"ref": "Ps.69.23",
+"end": "Ps.69.29",
+"heb": "יְהִי־שֻׁלְחָנָם לִפְנֵיהֶם לְפָח וְלִשְׁלוֹמִים לְמוֹקֵשׁ … שְׁפָךְ־עֲלֵיהֶם זַעְמֶךָ וַחֲרוֹן אַפְּךָ יַשִּׂיגֵם … תְּנָה־עָוֺן עַל־עֲוֺנָם וְאַל־יָבֹאוּ בְּצִדְקָתֶךָ … יִמָּחוּ מִסֵּפֶר חַיִּים וְעִם צַדִּיקִים אַל־יִכָּתֵבוּ",
+"gloss": "Let their table before them become a trap, and for the secure a snare … Pour out on them your indignation, and let the burning of your anger overtake them … Add iniquity to their iniquity, and let them not come into your righteousness. Let them be blotted out of the book of the living, and with the righteous let them not be written.",
+"claim": "The psalmist asks God to make his enemies' table a trap, darken their eyes, pour out wrath on them, desolate their dwellings because they persecute the one God struck, add iniquity to their iniquity, and blot them from the book of the living.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "imprecation",
+"criterion": "series of jussives and imperatives with כִּי ground"
+},
+"setting": "Psalm 69.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־אַתָּה אֲשֶׁר־הִכִּיתָ רָדָפוּ",
+"gloss": "for the one you struck they persecute",
+"class": "causal",
+"who": "ground of the imprecation"
+}
+],
+"links": [
+{
+"ref": "Exod.32.33",
+"type": "callback",
+"note": "blotting from God's book: מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי",
+"to": [
+"Exod.32.33a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סֵפֶר חַיִּים",
+"gloss": "book of the living"
+},
+{
+"lemma": "מָחָה",
+"gloss": "blot out"
+},
+{
+"lemma": "זַעַם",
+"gloss": "indignation"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+}
+]
+},
+{
+"id": "Ps.69.30a",
+"ref": "Ps.69.30",
+"end": "Ps.69.32",
+"heb": "וַאֲנִי עָנִי וְכוֹאֵב יְשׁוּעָתְךָ אֱלֹהִים תְּשַׂגְּבֵנִי … אֲהַלְלָה שֵׁם־אֱלֹהִים בְּשִׁיר וַאֲגַדְּלֶנּוּ בְתוֹדָה … וְתִיטַב לַיהוָה מִשּׁוֹר פָּר מַקְרִן מַפְרִיס",
+"gloss": "But I am afflicted and in pain; your salvation, God, will set me on high. I will praise the name of God with a song and magnify him with thanksgiving. And it will please YHWH more than an ox, a bull with horns and hooves.",
+"claim": "The psalmist, afflicted, trusts God's salvation to lift him up, vows to praise God with song and thanksgiving, and states that this will please YHWH more than a horned and hoofed bull.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God; hearers",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "vow of praise",
+"criterion": "cohortatives and comparative מִן"
+},
+"setting": "Psalm 69.",
+"priority": {
+"kind": "ranking",
+"heb": "וְתִיטַב לַיהוָה מִשּׁוֹר פָּר",
+"note": "comparative: praise with song and thanksgiving pleases YHWH more than an ox or bull"
+},
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "song"
+},
+{
+"lemma": "תּוֹדָה",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+},
+{
+"lemma": "פָּר",
+"gloss": "bull"
+}
+]
+},
+{
+"id": "Ps.69.33a",
+"ref": "Ps.69.33",
+"end": "Ps.69.37",
+"heb": "רָאוּ עֲנָוִים יִשְׂמָחוּ דֹּרְשֵׁי אֱלֹהִים וִיחִי לְבַבְכֶם … כִּי־שֹׁמֵעַ אֶל־אֶבְיוֹנִים יְהוָה וְאֶת־אֲסִירָיו לֹא בָזָה … כִּי אֱלֹהִים יוֹשִׁיעַ צִיּוֹן וְיִבְנֶה עָרֵי יְהוּדָה וְיָשְׁבוּ שָׁם וִירֵשׁוּהָ … וְזֶרַע עֲבָדָיו יִנְחָלוּהָ וְאֹהֲבֵי שְׁמוֹ יִשְׁכְּנוּ־בָהּ",
+"gloss": "The humble have seen; let them rejoice; you who seek God, let your heart live. For YHWH hears the needy and does not despise his prisoners … For God will save Zion and build the cities of Judah, and they will dwell there and possess it; and the offspring of his servants will inherit it, and those who love his name will dwell in it.",
+"claim": "The psalmist calls the humble to rejoice because YHWH hears the needy, summons heaven, earth and seas to praise, and declares that God will save Zion and build Judah's cities for His servants' offspring and those who love His name to inherit.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "the humble; creation",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymnic conclusion",
+"criterion": "jussives and כִּי grounds"
+},
+"setting": "Close of Psalm 69.",
+"metaCandidate": "Rebuilding of the cities of Judah (state of Judahite towns in Iron II/Persian periods)",
+"ambiguity": "The cities of Judah are spoken of as needing to be built; the occasion is not stated.",
+"keyTerms": [
+{
+"lemma": "עָנָו",
+"gloss": "humble"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "בָּנָה",
+"gloss": "build"
+},
+{
+"lemma": "נָחַל",
+"gloss": "inherit"
+}
+]
+},
+{
+"id": "Ps.70.1a",
+"ref": "Ps.70.1",
+"end": "Ps.70.1",
+"heb": "לַמְנַצֵּחַ לְדָוִד לְהַזְכִּיר",
+"gloss": "For the director; of/for David; to bring to remembrance.",
+"claim": "The superscription assigns the psalm to the director and David and states that it is 'to bring to remembrance'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 70.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַזְכִּיר",
+"gloss": "to bring to remembrance",
+"class": "purpose",
+"who": "purpose assigned to the psalm by its heading"
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember (hiphil: bring to remembrance)"
+}
+]
+},
+{
+"id": "Ps.70.2a",
+"ref": "Ps.70.2",
+"end": "Ps.70.4",
+"heb": "אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה … יֵבֹשׁוּ וְיַחְפְּרוּ מְבַקְשֵׁי נַפְשִׁי יִסֹּגוּ אָחוֹר וְיִכָּלְמוּ חֲפֵצֵי רָעָתִי … יָשׁוּבוּ עַל־עֵקֶב בָּשְׁתָּם הָאֹמְרִים הֶאָח הֶאָח",
+"gloss": "God, to deliver me; YHWH, to my help, hasten! Let them be ashamed and abashed who seek my soul; let them be turned back and humiliated who delight in my harm. Let them turn back on account of their shame who say: Aha, aha!",
+"claim": "The psalmist urges God to hasten to deliver him and asks that those who seek his life and delight in his harm be shamed and turned back.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 70.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַצִּילֵנִי",
+"gloss": "to deliver me",
+"class": "purpose",
+"who": "the psalmist's request: purpose of God's haste"
+}
+],
+"links": [
+{
+"ref": "Ps.40.14",
+"type": "repetition",
+"note": "Ps 70.2-6 recurs nearly verbatim in Ps 40.14-18 (רְצֵה יְהוָה לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה)",
+"to": [
+"Ps.40.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הִצִּיל",
+"gloss": "deliver"
+},
+{
+"lemma": "עֶזְרָה",
+"gloss": "help"
+},
+{
+"lemma": "בּוֹשׁ",
+"gloss": "be ashamed"
+},
+{
+"lemma": "חוּשׁ",
+"gloss": "hasten"
+}
+]
+},
+{
+"id": "Ps.70.5a",
+"ref": "Ps.70.5",
+"end": "Ps.70.6",
+"heb": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ וְיֹאמְרוּ תָמִיד יִגְדַּל אֱלֹהִים אֹהֲבֵי יְשׁוּעָתֶךָ … וַאֲנִי עָנִי וְאֶבְיוֹן אֱלֹהִים חוּשָׁה־לִּי עֶזְרִי וּמְפַלְטִי אַתָּה יְהוָה אַל־תְּאַחַר",
+"gloss": "Let all who seek you rejoice and be glad in you, and let those who love your salvation say continually: Let God be magnified. But I am afflicted and needy; God, hasten to me; my help and my deliverer are you; YHWH, do not delay.",
+"claim": "The psalmist wishes that those who seek God rejoice and say 'God is great', and, calling himself poor and needy, asks God, his help and deliverer, not to delay.",
+"speaker": {
+"type": "human",
+"name": "psalmist (David per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.70.6",
+"note": "'I am afflicted and needy'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Close of Psalm 70.",
+"links": [
+{
+"ref": "Ps.40.17",
+"type": "repetition",
+"note": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ … וַאֲנִי עָנִי וְאֶבְיוֹן",
+"to": [
+"Ps.40.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָנִי",
+"gloss": "afflicted"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "גָּדַל",
+"gloss": "be magnified"
+},
+{
+"lemma": "מְפַלֵּט",
+"gloss": "deliverer"
+}
+]
+},
+{
+"id": "Ps.71.1a",
+"ref": "Ps.71.1",
+"end": "Ps.71.3",
+"heb": "בְּךָ־יְהוָה חָסִיתִי אַל־אֵבוֹשָׁה לְעוֹלָם … בְּצִדְקָתְךָ תַּצִּילֵנִי וּתְפַלְּטֵנִי הַטֵּה־אֵלַי אָזְנְךָ וְהוֹשִׁיעֵנִי … הֱיֵה לִי לְצוּר מָעוֹן לָבוֹא תָּמִיד צִוִּיתָ לְהוֹשִׁיעֵנִי כִּי־סַלְעִי וּמְצוּדָתִי אָתָּה",
+"gloss": "In you, YHWH, I take refuge; let me never be ashamed. In your righteousness deliver me and rescue me; incline your ear to me and save me. Be to me a rock of dwelling to come to continually; you have commanded to save me, for my rock and my fortress are you.",
+"claim": "The psalmist, taking refuge in YHWH, asks to be delivered in His righteousness and that YHWH be his rock of refuge, since YHWH has commanded his salvation and is his rock and fortress.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 71 (no superscription).",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָבוֹא תָּמִיד",
+"gloss": "to come to continually",
+"class": "purpose",
+"who": "the psalmist's"
+},
+{
+"marker": "other",
+"heb": "צִוִּיתָ לְהוֹשִׁיעֵנִי",
+"gloss": "you have commanded to save me",
+"class": "purpose",
+"who": "God's command, purpose: saving the psalmist"
+}
+],
+"links": [
+{
+"ref": "Ps.31.2",
+"type": "repetition",
+"note": "בְּךָ יְהוָה חָסִיתִי אַל־אֵבוֹשָׁה לְעוֹלָם בְּצִדְקָתְךָ פַלְּטֵנִי",
+"to": [
+"Ps.31.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָסָה",
+"gloss": "take refuge"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "מְצוּדָה",
+"gloss": "fortress"
+}
+]
+},
+{
+"id": "Ps.71.4a",
+"ref": "Ps.71.4",
+"end": "Ps.71.6",
+"heb": "אֱלֹהַי פַּלְּטֵנִי מִיַּד רָשָׁע מִכַּף מְעַוֵּל וְחוֹמֵץ … כִּי־אַתָּה תִקְוָתִי אֲדֹנָי יְהוִה מִבְטַחִי מִנְּעוּרָי … עָלֶיךָ נִסְמַכְתִּי מִבֶּטֶן מִמְּעֵי אִמִּי אַתָּה גוֹזִי בְּךָ תְהִלָּתִי תָמִיד",
+"gloss": "My God, rescue me from the hand of the wicked, from the grasp of the unjust and ruthless. For you are my hope, Lord YHWH, my trust from my youth. Upon you I have leaned from the womb; from my mother's inward parts you are the one who took me out; in you is my praise continually.",
+"claim": "The psalmist asks God to rescue him from the wicked, declaring that God has been his hope and trust from youth and his support from birth, the one who took him from the womb.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "wicked",
+"ref": "Ps.71.4",
+"note": "'unjust and ruthless' (מְעַוֵּל וְחוֹמֵץ)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 71.",
+"flag": {
+"reason": "גּוֹזִי (71.6) is a hapax; 'who took me out' uncertain."
+},
+"keyTerms": [
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+},
+{
+"lemma": "מִבְטָח",
+"gloss": "trust"
+},
+{
+"lemma": "נְעוּרִים",
+"gloss": "youth"
+},
+{
+"lemma": "בֶּטֶן",
+"gloss": "womb"
+}
+]
+},
+{
+"id": "Ps.71.7a",
+"ref": "Ps.71.7",
+"end": "Ps.71.8",
+"heb": "כְּמוֹפֵת הָיִיתִי לְרַבִּים וְאַתָּה מַחֲסִי־עֹז … יִמָּלֵא פִי תְּהִלָּתֶךָ כָּל־הַיּוֹם תִּפְאַרְתֶּךָ",
+"gloss": "I have been like a portent to many, but you are my strong refuge. Let my mouth be filled with your praise, all the day with your splendour.",
+"claim": "The psalmist states that he has become a portent to many but God is his strong refuge, and wishes his mouth to be filled with God's praise all day.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "confession of trust",
+"criterion": "nominal clauses and jussive"
+},
+"setting": "Psalm 71.",
+"ambiguity": "Whether 'portent' means a warning example or a marvel is left open.",
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "portent, sign"
+},
+{
+"lemma": "מַחְסֶה",
+"gloss": "refuge"
+},
+{
+"lemma": "תִּפְאֶרֶת",
+"gloss": "splendour"
+}
+]
+},
+{
+"id": "Ps.71.9a",
+"ref": "Ps.71.9",
+"end": "Ps.71.13",
+"heb": "אַל־תַּשְׁלִיכֵנִי לְעֵת זִקְנָה כִּכְלוֹת כֹּחִי אַל־תַּעַזְבֵנִי … כִּי־אָמְרוּ אוֹיְבַי לִי וְשֹׁמְרֵי נַפְשִׁי נוֹעֲצוּ יַחְדָּו … לֵאמֹר אֱלֹהִים עֲזָבוֹ רִדְפוּ וְתִפְשׂוּהוּ כִּי־אֵין מַצִּיל … אֱלֹהִים אַל־תִּרְחַק מִמֶּנִּי אֱלֹהַי לְעֶזְרָתִי חישה",
+"gloss": "Do not cast me off in the time of old age; when my strength fails, do not forsake me. For my enemies speak about me, and those who watch my soul take counsel together, saying: God has forsaken him; pursue and seize him, for there is no deliverer. God, do not be far from me; my God, hasten to my help.",
+"claim": "The psalmist, in old age, asks God not to forsake him because enemies say God has abandoned him and plot to seize him, and asks that his accusers be shamed.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "enemies",
+"of": "psalmist",
+"ref": "Ps.71.11",
+"note": "they claim 'God has forsaken him'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 71; the speaker is old.",
+"divergence": "Ketiv חישה / qere חוּשָׁה in 71.12 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "זִקְנָה",
+"gloss": "old age"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "שָׂטָן",
+"gloss": "accuser"
+},
+{
+"lemma": "מַצִּיל",
+"gloss": "deliverer"
+}
+]
+},
+{
+"id": "Ps.71.14a",
+"ref": "Ps.71.14",
+"end": "Ps.71.16",
+"heb": "וַאֲנִי תָּמִיד אֲיַחֵל וְהוֹסַפְתִּי עַל־כָּל־תְּהִלָּתֶךָ … פִּי יְסַפֵּר צִדְקָתֶךָ כָּל־הַיּוֹם תְּשׁוּעָתֶךָ כִּי לֹא יָדַעְתִּי סְפֹרוֹת … אָבוֹא בִּגְבֻרוֹת אֲדֹנָי יְהוִה אַזְכִּיר צִדְקָתְךָ לְבַדֶּךָ",
+"gloss": "But I will hope continually and will add to all your praise. My mouth will recount your righteousness, all the day your salvation, for I do not know the numbers. I will come with the mighty deeds of the Lord YHWH; I will make mention of your righteousness, yours alone.",
+"claim": "The psalmist vows to hope continually, to add to God's praise, and to recount God's righteousness and salvation all day though he cannot number them, mentioning God's righteousness alone.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "vow of praise",
+"criterion": "first-person yiqtol vows"
+},
+"setting": "Psalm 71.",
+"flag": {
+"reason": "סְפֹרוֹת (71.15) uncertain: 'numbers' or 'writings/literacy'."
+},
+"keyTerms": [
+{
+"lemma": "יָחַל",
+"gloss": "hope"
+},
+{
+"lemma": "סִפֵּר",
+"gloss": "recount"
+},
+{
+"lemma": "סְפֹרוֹת",
+"gloss": "numbers"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Ps.71.17a",
+"ref": "Ps.71.17",
+"end": "Ps.71.18",
+"heb": "אֱלֹהִים לִמַּדְתַּנִי מִנְּעוּרָי וְעַד־הֵנָּה אַגִּיד נִפְלְאוֹתֶיךָ … וְגַם עַד־זִקְנָה וְשֵׂיבָה אֱלֹהִים אַל־תַּעַזְבֵנִי עַד־אַגִּיד זְרוֹעֲךָ לְדוֹר לְכָל־יָבוֹא גְּבוּרָתֶךָ",
+"gloss": "God, you have taught me from my youth, and until now I declare your wonders. And even to old age and grey hairs, God, do not forsake me, until I declare your arm to a generation, to all who are to come your might.",
+"claim": "The psalmist states that God has taught him from youth and he proclaims God's wonders, and asks not to be forsaken in old age until he declares God's power to the coming generation.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "prayer",
+"criterion": "perfect of past teaching with petition and עַד clause"
+},
+"setting": "Psalm 71.",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַד־אַגִּיד זְרוֹעֲךָ לְדוֹר",
+"gloss": "until I declare your arm to a generation",
+"class": "purpose",
+"who": "the psalmist's; purpose of being sustained in old age"
+}
+],
+"keyTerms": [
+{
+"lemma": "לִמֵּד",
+"gloss": "teach"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+},
+{
+"lemma": "זְרוֹעַ",
+"gloss": "arm"
+}
+]
+},
+{
+"id": "Ps.71.19a",
+"ref": "Ps.71.19",
+"end": "Ps.71.21",
+"heb": "וְצִדְקָתְךָ אֱלֹהִים עַד־מָרוֹם אֲשֶׁר־עָשִׂיתָ גְדֹלוֹת אֱלֹהִים מִי כָמוֹךָ … אֲשֶׁר הראיתנו צָרוֹת רַבּוֹת וְרָעוֹת תָּשׁוּב תחיינו וּמִתְּהֹמוֹת הָאָרֶץ תָּשׁוּב תַּעֲלֵנִי",
+"gloss": "And your righteousness, God, is to the height, you who have done great things; God, who is like you? You who have made us see many troubles and evils will revive us again, and from the depths of the earth will bring me up again.",
+"claim": "The psalmist declares that God's righteousness reaches the heights and asks who is like God, who did great things, and states that God, who showed him many troubles, will revive him and bring him up from the depths and comfort him again.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymnic confession",
+"criterion": "rhetorical question מִי כָמוֹךָ and yiqtol of confidence"
+},
+"setting": "Psalm 71.",
+"priority": {
+"kind": "ranking",
+"heb": "מִי כָמוֹךָ",
+"note": "incomparability formula: God is ranked above all others (none is like God)"
+},
+"links": [
+{
+"ref": "Exod.15.11",
+"type": "formula",
+"note": "מִי־כָמֹכָה",
+"to": [
+"Exod.15.11a"
+]
+},
+{
+"ref": "Ps.77.14",
+"type": "formula",
+"note": "incomparability question (מִי־אֵל גָּדוֹל כֵּאלֹהִים)",
+"to": [
+"Ps.77.12a"
+]
+}
+],
+"divergence": "Ketiv הראיתנו / qere הִרְאִיתַנִי and ketiv תחיינו / qere תְּחַיֵּנִי in 71.20 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "גְּדֹלוֹת",
+"gloss": "great things"
+},
+{
+"lemma": "חָיָה",
+"gloss": "revive"
+},
+{
+"lemma": "תְּהוֹם",
+"gloss": "depth"
+}
+]
+},
+{
+"id": "Ps.71.22a",
+"ref": "Ps.71.22",
+"end": "Ps.71.24",
+"heb": "גַּם־אֲנִי אוֹדְךָ בִכְלִי־נֶבֶל אֲמִתְּךָ אֱלֹהָי אֲזַמְּרָה לְךָ בְכִנּוֹר קְדוֹשׁ יִשְׂרָאֵל … תְּרַנֵּנָּה שְׂפָתַי כִּי אֲזַמְּרָה־לָּךְ וְנַפְשִׁי אֲשֶׁר פָּדִיתָ … גַּם־לְשׁוֹנִי כָּל־הַיּוֹם תֶּהְגֶּה צִדְקָתֶךָ כִּי־בֹשׁוּ כִי־חָפְרוּ מְבַקְשֵׁי רָעָתִי",
+"gloss": "I also will thank you with an instrument of harp, your truth, my God; I will make music to you with the lyre, Holy One of Israel. My lips will shout for joy when I make music to you, and my soul which you have redeemed. Also my tongue all the day will utter your righteousness, for they are ashamed, for they are abashed, who seek my harm.",
+"claim": "The psalmist vows to praise God's faithfulness with harp and lyre, calling Him the Holy One of Israel, because He redeemed him and shamed those who sought his harm.",
+"speaker": {
+"type": "human",
+"name": "psalmist (no superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "vow of praise",
+"criterion": "cohortatives with כִּי grounds"
+},
+"setting": "Close of Psalm 71.",
+"links": [
+{
+"ref": "Isa.1.4",
+"type": "formula",
+"note": "divine title קְדוֹשׁ יִשְׂרָאֵל",
+"to": [
+"Isa.1.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קְדוֹשׁ יִשְׂרָאֵל",
+"gloss": "Holy One of Israel"
+},
+{
+"lemma": "נֶבֶל",
+"gloss": "harp"
+},
+{
+"lemma": "כִּנּוֹר",
+"gloss": "lyre"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+}
+]
+},
+{
+"id": "Ps.72.1a",
+"ref": "Ps.72.1",
+"end": "Ps.72.1",
+"heb": "לִשְׁלֹמֹה",
+"gloss": "Of/for Solomon.",
+"claim": "The superscription assigns the psalm to (or for) Solomon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 72.",
+"ambiguity": "לִשְׁלֹמֹה may denote authorship or dedication; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "שְׁלֹמֹה",
+"gloss": "Solomon"
+}
+]
+},
+{
+"id": "Ps.72.1b",
+"ref": "Ps.72.1",
+"end": "Ps.72.4",
+"heb": "אֱלֹהִים מִשְׁפָּטֶיךָ לְמֶלֶךְ תֵּן וְצִדְקָתְךָ לְבֶן־מֶלֶךְ … יָדִין עַמְּךָ בְצֶדֶק וַעֲנִיֶּיךָ בְמִשְׁפָּט … יִשְׁפֹּט עֲנִיֵּי־עָם יוֹשִׁיעַ לִבְנֵי אֶבְיוֹן וִידַכֵּא עוֹשֵׁק",
+"gloss": "God, give your judgments to the king and your righteousness to the son of the king. May he judge your people with righteousness and your afflicted with justice … May he judge the afflicted of the people, save the sons of the needy, and crush the oppressor.",
+"claim": "The psalmist asks God to give His judgments and righteousness to the king, so that the king judges God's people rightly, brings peace, defends the afflicted, saves the needy and crushes the oppressor.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Solomon per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "royal intercession",
+"criterion": "imperative followed by jussives"
+},
+"setting": "Prayer for the king and the king's son.",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "עָנִי",
+"gloss": "afflicted"
+},
+{
+"lemma": "עוֹשֵׁק",
+"gloss": "oppressor"
+}
+]
+},
+{
+"id": "Ps.72.5a",
+"ref": "Ps.72.5",
+"end": "Ps.72.7",
+"heb": "יִירָאוּךָ עִם־שָׁמֶשׁ וְלִפְנֵי יָרֵחַ דּוֹר דּוֹרִים … יֵרֵד כְּמָטָר עַל־גֵּז כִּרְבִיבִים זַרְזִיף אָרֶץ … יִפְרַח־בְּיָמָיו צַדִּיק וְרֹב שָׁלוֹם עַד־בְּלִי יָרֵחַ",
+"gloss": "May they fear you with the sun and before the moon, generation of generations. May he come down like rain on mown grass, like showers watering the earth. In his days may the righteous flourish, and abundance of peace until the moon is no more.",
+"claim": "The psalmist wishes that the king be feared as long as sun and moon endure, be like rain on mown fields, and that the righteous flourish and peace abound in his days.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Solomon per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "royal intercession",
+"criterion": "jussives with similes"
+},
+"setting": "Psalm 72.",
+"divergence": "יִירָאוּךָ 'may they fear you'; LXX reportedly 'may he endure' (reading יַאֲרִיךְ) (reported; unverified).",
+"ambiguity": "'you' in 72.5 may be God or the king.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "שֶׁמֶשׁ",
+"gloss": "sun"
+},
+{
+"lemma": "יָרֵחַ",
+"gloss": "moon"
+},
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Ps.72.8a",
+"ref": "Ps.72.8",
+"end": "Ps.72.11",
+"heb": "וְיֵרְדְּ מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ … מַלְכֵי תַרְשִׁישׁ וְאִיִּים מִנְחָה יָשִׁיבוּ מַלְכֵי שְׁבָא וּסְבָא אֶשְׁכָּר יַקְרִיבוּ … וְיִשְׁתַּחֲווּ־לוֹ כָל־מְלָכִים כָּל־גּוֹיִם יַעַבְדוּהוּ",
+"gloss": "And may he rule from sea to sea and from the river to the ends of the earth … The kings of Tarshish and the islands will return tribute; the kings of Sheba and Seba will bring gifts. And all kings will bow down to him; all nations will serve him.",
+"claim": "The psalmist wishes that the king rule from sea to sea and from the River to the ends of the earth, that desert dwellers bow and enemies lick dust, and that the kings of Tarshish, the islands, Sheba and Seba bring tribute and all nations serve him.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Solomon per superscription)",
+"mediator": null
+},
+"addressee": "God/hearers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "royal intercession",
+"criterion": "jussives in parallelism listing nations"
+},
+"setting": "Psalm 72.",
+"links": [
+{
+"ref": "Zech.9.10",
+"type": "repetition",
+"note": "verbatim: מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ",
+"to": [
+"Zech.9.9a"
+]
+}
+],
+"metaCandidate": "Sheba (Sabaean inscriptions), Seba, Tarshish, 'the River' (Euphrates); extent of a Judahite king's rule",
+"keyTerms": [
+{
+"lemma": "רָדָה",
+"gloss": "rule"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "tribute"
+},
+{
+"lemma": "שְׁבָא",
+"gloss": "Sheba"
+},
+{
+"lemma": "תַּרְשִׁישׁ",
+"gloss": "Tarshish"
+}
+]
+},
+{
+"id": "Ps.72.12a",
+"ref": "Ps.72.12",
+"end": "Ps.72.14",
+"heb": "כִּי־יַצִּיל אֶבְיוֹן מְשַׁוֵּעַ וְעָנִי וְאֵין־עֹזֵר לוֹ … יָחֹס עַל־דַּל וְאֶבְיוֹן וְנַפְשׁוֹת אֶבְיוֹנִים יוֹשִׁיעַ … מִתּוֹךְ וּמֵחָמָס יִגְאַל נַפְשָׁם וְיֵיקַר דָּמָם בְּעֵינָיו",
+"gloss": "For he will deliver the needy who cries out, and the afflicted who has no helper. He will have pity on the poor and needy, and the souls of the needy he will save. From oppression and violence he will redeem their soul, and precious will be their blood in his eyes.",
+"claim": "The psalmist states that the nations will serve the king because he delivers the needy and afflicted, pities the poor, and redeems them from oppression, valuing their lives.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Solomon per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "royal intercession",
+"criterion": "כִּי clause giving grounds, yiqtol"
+},
+"setting": "Psalm 72.",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־יַצִּיל אֶבְיוֹן מְשַׁוֵּעַ",
+"gloss": "for he will deliver the needy who cries",
+"class": "causal",
+"who": "ground of the nations' homage (72.11), the king's conduct"
+}
+],
+"keyTerms": [
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "needy"
+},
+{
+"lemma": "דַּל",
+"gloss": "poor"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+}
+]
+},
+{
+"id": "Ps.72.15a",
+"ref": "Ps.72.15",
+"end": "Ps.72.17",
+"heb": "וִיחִי וְיִתֶּן־לוֹ מִזְּהַב שְׁבָא וְיִתְפַּלֵּל בַּעֲדוֹ תָמִיד כָּל־הַיּוֹם יְבָרֲכֶנְהוּ … יְהִי פִסַּת־בַּר בָּאָרֶץ בְּרֹאשׁ הָרִים יִרְעַשׁ כַּלְּבָנוֹן פִּרְיוֹ וְיָצִיצוּ מֵעִיר כְּעֵשֶׂב הָאָרֶץ … יְהִי שְׁמוֹ לְעוֹלָם לִפְנֵי־שֶׁמֶשׁ ינין שְׁמוֹ וְיִתְבָּרְכוּ בוֹ כָּל־גּוֹיִם יְאַשְּׁרוּהוּ",
+"gloss": "And may he live, and may there be given to him of the gold of Sheba, and may prayer be made for him continually, all the day may he be blessed … May his name be forever; before the sun may his name sprout; and may all nations bless themselves by him and call him blessed.",
+"claim": "The psalmist wishes the king long life, gold of Sheba, continual prayer and blessing, abundant grain on the hilltops, and an everlasting name by which all nations bless themselves.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Solomon per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "royal blessing",
+"criterion": "jussives"
+},
+"setting": "Psalm 72.",
+"links": [
+{
+"ref": "Gen.22.18",
+"type": "callback",
+"note": "וְהִתְבָּרְכוּ … כֹּל גּוֹיֵי הָאָרֶץ; here וְיִתְבָּרְכוּ בוֹ כָּל־גּוֹיִם",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "callback",
+"note": "וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"divergence": "Ketiv ינין / qere יִנּוֹן in 72.17 (reported; unverified).",
+"metaCandidate": "Gold of Sheba (South Arabian trade)",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "בַּר",
+"gloss": "grain"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.72.15a -> Gen.22.18: וְיִתְבָּרְכוּ בוֹ כָּל־גּוֹיִם"
+]
+},
+{
+"id": "Ps.72.18a",
+"ref": "Ps.72.18",
+"end": "Ps.72.19",
+"heb": "בָּרוּךְ יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ … וּבָרוּךְ שֵׁם כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ אֶת־כֹּל הָאָרֶץ אָמֵן וְאָמֵן",
+"gloss": "Blessed be YHWH God, the God of Israel, who alone does wonders. And blessed be the name of his glory forever, and may his glory fill all the earth. Amen and amen.",
+"claim": "A doxology blesses YHWH God, God of Israel, who alone does wonders, and wishes His glory to fill all the earth, with double amen.",
+"speaker": {
+"type": "collective",
+"name": "doxology (liturgical voice)",
+"mediator": null
+},
+"addressee": "worshippers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "doxology",
+"criterion": "בָּרוּךְ formula with double אָמֵן"
+},
+"setting": "End of Psalm 72 and of a collection.",
+"links": [
+{
+"ref": "Ps.41.14",
+"type": "formula",
+"note": "doxology closing אָמֵן וְאָמֵן",
+"to": [
+"Ps.41.14a"
+]
+},
+{
+"ref": "Num.14.21",
+"type": "callback",
+"note": "וְיִמָּלֵא כְבוֹד־יְהוָה אֶת־כָּל־הָאָרֶץ",
+"to": [
+"Num.14.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "אָמֵן",
+"gloss": "amen"
+}
+]
+},
+{
+"id": "Ps.72.20a",
+"ref": "Ps.72.20",
+"end": "Ps.72.20",
+"heb": "כָּלּוּ תְפִלּוֹת דָּוִד בֶּן־יִשָׁי",
+"gloss": "The prayers of David son of Jesse are ended.",
+"claim": "A colophon states that the prayers of David son of Jesse are ended.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "colophon",
+"criterion": "closing notice about a collection"
+},
+"setting": "After Psalm 72.",
+"divergence": "LXX reportedly 'the hymns of David' (reported; unverified).",
+"ambiguity": "The colophon does not state which psalms it closes; Davidic psalms occur later in the Psalter.",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "כָּלָה",
+"gloss": "be finished"
+},
+{
+"lemma": "תְּפִלָּה",
+"gloss": "prayer"
+},
+{
+"lemma": "יִשַׁי",
+"gloss": "Jesse"
+}
+]
+},
+{
+"id": "Ps.73.1a",
+"ref": "Ps.73.1",
+"end": "Ps.73.1",
+"heb": "מִזְמוֹר לְאָסָף",
+"gloss": "A psalm of/for Asaph.",
+"claim": "The superscription assigns the psalm to Asaph.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 73.",
+"keyTerms": [
+{
+"lemma": "אָסָף",
+"gloss": "Asaph"
+}
+]
+},
+{
+"id": "Ps.73.1b",
+"ref": "Ps.73.1",
+"end": "Ps.73.3",
+"heb": "אַךְ טוֹב לְיִשְׂרָאֵל אֱלֹהִים לְבָרֵי לֵבָב … וַאֲנִי כִּמְעַט נטוי רַגְלָי כְּאַיִן שפכה אֲשֻׁרָי … כִּי־קִנֵּאתִי בַּהוֹלְלִים שְׁלוֹם רְשָׁעִים אֶרְאֶה",
+"gloss": "Surely God is good to Israel, to the pure in heart. But as for me, my feet had almost turned aside; my steps had nearly slipped. For I was envious of the boastful when I saw the peace of the wicked.",
+"claim": "The psalmist affirms that God is good to Israel and the pure in heart, and confesses that he nearly stumbled because he envied the arrogant on seeing the prosperity of the wicked.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.73.3",
+"note": "confesses envy of the boastful"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "wisdom psalm",
+"criterion": "thesis אַךְ followed by first-person confession"
+},
+"setting": "Psalm 73.",
+"divergence": "Ketiv נטוי / qere נָטָיוּ and ketiv שפכה / qere שֻׁפְּכוּ in 73.2 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "בַּר לֵבָב",
+"gloss": "pure of heart"
+},
+{
+"lemma": "קִנֵּא",
+"gloss": "envy"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Ps.73.4a",
+"ref": "Ps.73.4",
+"end": "Ps.73.12",
+"heb": "כִּי אֵין חַרְצֻבּוֹת לְמוֹתָם וּבָרִיא אוּלָם … לָכֵן עֲנָקַתְמוֹ גַאֲוָה יַעֲטָף־שִׁית חָמָס לָמוֹ … שַׁתּוּ בַשָּׁמַיִם פִּיהֶם וּלְשׁוֹנָם תִּהֲלַךְ בָּאָרֶץ … וְאָמְרוּ אֵיכָה יָדַע־אֵל וְיֵשׁ דֵּעָה בְעֶלְיוֹן … הִנֵּה־אֵלֶּה רְשָׁעִים וְשַׁלְוֵי עוֹלָם הִשְׂגּוּ־חָיִל",
+"gloss": "For there are no pangs at their death, and fat is their belly … Therefore pride is their necklace; violence covers them as a garment … They set their mouth against the heavens, and their tongue walks through the earth … And they say: How does God know? And is there knowledge in the Most High? Behold, these are the wicked, and always at ease they increase wealth.",
+"claim": "The psalmist describes the wicked as healthy and untroubled, proud and violent, speaking arrogantly against heaven and earth, questioning whether God knows, and growing wealthy at ease.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "the wicked",
+"ref": "Ps.73.6",
+"note": "pride as necklace, violence as garment; mouths set against heaven"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom psalm (description of the wicked)",
+"criterion": "descriptive nominal clauses and quoted speech"
+},
+"setting": "Psalm 73.",
+"divergence": "Ketiv ישיב / qere יָשׁוּב in 73.10 (reported; unverified).",
+"flag": {
+"reason": "73.10 is obscure (who returns, and the 'waters of fullness')."
+},
+"keyTerms": [
+{
+"lemma": "גַּאֲוָה",
+"gloss": "pride"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+},
+{
+"lemma": "דֵּעָה",
+"gloss": "knowledge"
+},
+{
+"lemma": "שַׁלְוָה",
+"gloss": "ease"
+}
+]
+},
+{
+"id": "Ps.73.13a",
+"ref": "Ps.73.13",
+"end": "Ps.73.14",
+"heb": "אַךְ־רִיק זִכִּיתִי לְבָבִי וָאֶרְחַץ בְּנִקָּיוֹן כַּפָּי … וָאֱהִי נָגוּעַ כָּל־הַיּוֹם וְתוֹכַחְתִּי לַבְּקָרִים",
+"gloss": "Surely in vain have I kept my heart pure and washed my hands in innocence; and I have been stricken all the day, and my rebuke comes every morning.",
+"claim": "The psalmist says he thought it was in vain that he kept his heart pure and his hands innocent, since he was afflicted daily.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "self",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom psalm (complaint)",
+"criterion": "אַךְ־רִיק with first-person perfects"
+},
+"setting": "Psalm 73.",
+"keyTerms": [
+{
+"lemma": "זִכָּה",
+"gloss": "keep pure"
+},
+{
+"lemma": "נִקָּיוֹן",
+"gloss": "innocence"
+},
+{
+"lemma": "נָגוּעַ",
+"gloss": "stricken"
+}
+]
+},
+{
+"id": "Ps.73.15a",
+"ref": "Ps.73.15",
+"end": "Ps.73.17",
+"heb": "אִם־אָמַרְתִּי אֲסַפְּרָה כְמוֹ הִנֵּה דוֹר בָּנֶיךָ בָגָדְתִּי … וָאֲחַשְּׁבָה לָדַעַת זֹאת עָמָל היא בְעֵינָי … עַד־אָבוֹא אֶל־מִקְדְּשֵׁי־אֵל אָבִינָה לְאַחֲרִיתָם",
+"gloss": "If I had said, I will recount thus, behold, I would have betrayed the generation of your sons. And I thought to know this; it was trouble in my eyes, until I came into the sanctuaries of God; I discerned their end.",
+"claim": "The psalmist states that had he spoken that way he would have betrayed God's children, that the matter troubled him until he entered God's sanctuaries and understood the end of the wicked.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "wisdom psalm (turning point)",
+"criterion": "conditional clause and עַד temporal turn"
+},
+"setting": "Psalm 73; sanctuary.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדַעַת זֹאת",
+"gloss": "to know this",
+"class": "purpose",
+"who": "the psalmist's"
+}
+],
+"divergence": "Ketiv היא / qere הוּא in 73.16 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "בָּגַד",
+"gloss": "betray"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "בִּין",
+"gloss": "discern"
+},
+{
+"lemma": "אַחֲרִית",
+"gloss": "end"
+}
+]
+},
+{
+"id": "Ps.73.18a",
+"ref": "Ps.73.18",
+"end": "Ps.73.20",
+"heb": "אַךְ בַּחֲלָקוֹת תָּשִׁית לָמוֹ הִפַּלְתָּם לְמַשּׁוּאוֹת … אֵיךְ הָיוּ לְשַׁמָּה כְרָגַע סָפוּ תַמּוּ מִן־בַּלָּהוֹת … כַּחֲלוֹם מֵהָקִיץ אֲדֹנָי בָּעִיר צַלְמָם תִּבְזֶה",
+"gloss": "Surely in slippery places you set them; you cast them down to ruins. How they have become a desolation in a moment, ended, consumed by terrors! Like a dream on waking, Lord, when you rouse yourself you will despise their image.",
+"claim": "The psalmist tells God that He sets the wicked on slippery ground and casts them to ruin, so they are suddenly destroyed by terrors and despised like a dream on waking.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "wisdom psalm (resolution)",
+"criterion": "second-person perfects and exclamation אֵיךְ"
+},
+"setting": "Psalm 73.",
+"keyTerms": [
+{
+"lemma": "חֲלָקוֹת",
+"gloss": "slippery places"
+},
+{
+"lemma": "מַשּׁוּאוֹת",
+"gloss": "ruins"
+},
+{
+"lemma": "בַּלָּהָה",
+"gloss": "terror"
+},
+{
+"lemma": "חֲלוֹם",
+"gloss": "dream"
+}
+]
+},
+{
+"id": "Ps.73.21a",
+"ref": "Ps.73.21",
+"end": "Ps.73.22",
+"heb": "כִּי יִתְחַמֵּץ לְבָבִי וְכִלְיוֹתַי אֶשְׁתּוֹנָן … וַאֲנִי־בַעַר וְלֹא אֵדָע בְּהֵמוֹת הָיִיתִי עִמָּךְ",
+"gloss": "When my heart was embittered and in my kidneys I was pierced, I was brutish and did not know; a beast I was with you.",
+"claim": "The psalmist confesses that when he was embittered he was senseless and ignorant, like a beast before God.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "psalmist",
+"of": "psalmist",
+"ref": "Ps.73.22",
+"note": "self-evaluation: 'I was brutish and did not know; a beast I was with you'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "confession",
+"criterion": "first-person perfects with self-evaluation"
+},
+"setting": "Psalm 73.",
+"keyTerms": [
+{
+"lemma": "בַּעַר",
+"gloss": "brutish"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "beast"
+},
+{
+"lemma": "כִּלְיָה",
+"gloss": "kidney"
+}
+]
+},
+{
+"id": "Ps.73.23a",
+"ref": "Ps.73.23",
+"end": "Ps.73.26",
+"heb": "וַאֲנִי תָמִיד עִמָּךְ אָחַזְתָּ בְּיַד־יְמִינִי … בַּעֲצָתְךָ תַנְחֵנִי וְאַחַר כָּבוֹד תִּקָּחֵנִי … מִי־לִי בַשָּׁמָיִם וְעִמְּךָ לֹא־חָפַצְתִּי בָאָרֶץ … כָּלָה שְׁאֵרִי וּלְבָבִי צוּר־לְבָבִי וְחֶלְקִי אֱלֹהִים לְעוֹלָם",
+"gloss": "And I am continually with you; you have held my right hand. By your counsel you will guide me, and afterward to glory you will take me. Whom have I in heaven? And besides you I desire nothing on earth. My flesh and my heart fail; the rock of my heart and my portion is God forever.",
+"claim": "The psalmist declares that he is always with God who holds his hand and guides him by counsel and afterward will take him to glory, that he desires none but God in heaven or earth, and that God is his portion forever though flesh fails.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "confession of trust",
+"criterion": "nominal clauses and second-person yiqtol"
+},
+"setting": "Psalm 73.",
+"links": [
+{
+"ref": "Ps.49.16",
+"type": "callback",
+"note": "God 'will take me' (יִקָּחֵנִי / תִּקָּחֵנִי)",
+"to": [
+"Ps.49.16a"
+]
+}
+],
+"ambiguity": "אַחַר כָּבוֹד may be 'afterward (to) glory' or 'after glory'; the destination of 'take' is not specified.",
+"keyTerms": [
+{
+"lemma": "עֵצָה",
+"gloss": "counsel"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps.73.23a -> Ps.49.16: תִּקָּחֵנִי"
+]
+},
+{
+"id": "Ps.73.27a",
+"ref": "Ps.73.27",
+"end": "Ps.73.28",
+"heb": "כִּי־הִנֵּה רְחֵקֶיךָ יֹאבֵדוּ הִצְמַתָּה כָּל־זוֹנֶה מִמֶּךָּ … וַאֲנִי קִרֲבַת אֱלֹהִים לִי־טוֹב שַׁתִּי בַּאדֹנָי יְהֹוִה מַחְסִי לְסַפֵּר כָּל־מַלְאֲכוֹתֶיךָ",
+"gloss": "For behold, those far from you will perish; you destroy everyone who goes whoring away from you. But for me, the nearness of God is good to me; I have made the Lord YHWH my refuge, to recount all your works.",
+"claim": "The psalmist declares that those far from God perish and that God destroys the unfaithful, while for him nearness to God is good and the Lord YHWH is his refuge, so that he may tell all God's works.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "wisdom psalm (conclusion)",
+"criterion": "contrast הִנֵּה … וַאֲנִי with purpose infinitive"
+},
+"setting": "Close of Psalm 73.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְסַפֵּר כָּל־מַלְאֲכוֹתֶיךָ",
+"gloss": "to recount all your works",
+"class": "purpose",
+"who": "the psalmist's"
+}
+],
+"links": [
+{
+"ref": "Ps.73.1",
+"type": "repetition",
+"note": "טוֹב … אֱלֹהִים (inclusio: 'God is good to Israel' / 'nearness of God is good to me')",
+"to": [
+"Ps.73.1a",
+"Ps.73.1b"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קִרְבָה",
+"gloss": "nearness"
+},
+{
+"lemma": "זָנָה",
+"gloss": "go whoring"
+},
+{
+"lemma": "מַחְסֶה",
+"gloss": "refuge"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+}
+]
+},
+{
+"id": "Ps.74.1a",
+"ref": "Ps.74.1",
+"end": "Ps.74.1",
+"heb": "מַשְׂכִּיל לְאָסָף",
+"gloss": "A maskil of/for Asaph.",
+"claim": "The superscription assigns the maskil to Asaph.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 74.",
+"keyTerms": [
+{
+"lemma": "מַשְׂכִּיל",
+"gloss": "maskil"
+},
+{
+"lemma": "אָסָף",
+"gloss": "Asaph"
+}
+]
+},
+{
+"id": "Ps.74.1b",
+"ref": "Ps.74.1",
+"end": "Ps.74.3",
+"heb": "לָמָה אֱלֹהִים זָנַחְתָּ לָנֶצַח יֶעְשַׁן אַפְּךָ בְּצֹאן מַרְעִיתֶךָ … זְכֹר עֲדָתְךָ קָנִיתָ קֶּדֶם גָּאַלְתָּ שֵׁבֶט נַחֲלָתֶךָ הַר־צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ … הָרִימָה פְעָמֶיךָ לְמַשֻּׁאוֹת נֶצַח כָּל־הֵרַע אוֹיֵב בַּקֹּדֶשׁ",
+"gloss": "Why, God, have you rejected forever? Why does your anger smoke against the sheep of your pasture? Remember your congregation, which you acquired of old, which you redeemed as the tribe of your inheritance, Mount Zion where you dwelt. Lift up your steps to the perpetual ruins; the enemy has done all evil in the sanctuary.",
+"claim": "The community asks why God has rejected His flock forever, calls on Him to remember the congregation He acquired and redeemed and Mount Zion where He dwelt, and to come to the perpetual ruins, since the enemy has ravaged the sanctuary.",
+"speaker": {
+"type": "collective",
+"name": "community (Asaph psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "communal lament",
+"criterion": "לָמָה questions and imperatives"
+},
+"setting": "Aftermath of the sanctuary's devastation.",
+"links": [
+{
+"ref": "Exod.15.16",
+"type": "callback",
+"note": "עַם־זוּ קָנִיתָ (acquired people), cf. 74.2 עֲדָתְךָ קָנִיתָ",
+"to": [
+"Exod.15.14a"
+]
+},
+{
+"ref": "Exod.15.13",
+"type": "callback",
+"note": "גָּאָלְתָּ",
+"to": [
+"Exod.15.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָנַח",
+"gloss": "reject"
+},
+{
+"lemma": "קָנָה",
+"gloss": "acquire"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "מַשֻּׁאוֹת",
+"gloss": "ruins"
+}
+]
+},
+{
+"id": "Ps.74.4a",
+"ref": "Ps.74.4",
+"end": "Ps.74.8",
+"heb": "שָׁאֲגוּ צֹרְרֶיךָ בְּקֶרֶב מוֹעֲדֶךָ שָׂמוּ אוֹתֹתָם אֹתוֹת … שִׁלְחוּ בָאֵשׁ מִקְדָּשֶׁךָ לָאָרֶץ חִלְּלוּ מִשְׁכַּן־שְׁמֶךָ … אָמְרוּ בְלִבָּם נִינָם יָחַד שָׂרְפוּ כָל־מוֹעֲדֵי־אֵל בָּאָרֶץ",
+"gloss": "Your adversaries roared in the midst of your meeting place; they set up their signs as signs … They sent your sanctuary into the fire; to the ground they profaned the dwelling of your name. They said in their heart: Let us oppress them altogether; they burned all the meeting places of God in the land.",
+"claim": "The community states that adversaries roared in God's meeting place, set up their signs, hacked the carvings with axes, set the sanctuary on fire, profaned the dwelling of His name, and burned all God's meeting places in the land.",
+"speaker": {
+"type": "collective",
+"name": "community (Asaph psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "communal lament (description of destruction)",
+"criterion": "third-person perfects narrating events"
+},
+"setting": "The sanctuary burned; the enemy is unnamed.",
+"divergence": "Ketiv ועת / qere וְעַתָּה in 74.6 (reported; unverified).",
+"metaCandidate": "Burning of the Jerusalem temple (Babylonian Chronicles; destruction layers of 586 BCE) or other sanctuary destruction",
+"ambiguity": "The enemy and the date of the destruction are not named.",
+"flag": {
+"reason": "74.5-6 are obscure (axes in a thicket, carvings)."
+},
+"keyTerms": [
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "meeting place"
+},
+{
+"lemma": "חִלֵּל",
+"gloss": "profane"
+},
+{
+"lemma": "שָׂרַף",
+"gloss": "burn"
+}
+]
+},
+{
+"id": "Ps.74.9a",
+"ref": "Ps.74.9",
+"end": "Ps.74.11",
+"heb": "אוֹתֹתֵינוּ לֹא רָאִינוּ אֵין־עוֹד נָבִיא וְלֹא־אִתָּנוּ יֹדֵעַ עַד־מָה … עַד־מָתַי אֱלֹהִים יְחָרֶף צָר יְנָאֵץ אוֹיֵב שִׁמְךָ לָנֶצַח … לָמָּה תָשִׁיב יָדְךָ וִימִינֶךָ מִקֶּרֶב חוקך כַלֵּה",
+"gloss": "Our signs we have not seen; there is no longer a prophet, and there is none with us who knows how long. How long, God, will the adversary taunt? Will the enemy despise your name forever? Why do you hold back your hand, your right hand? From your bosom, consume!",
+"claim": "The community states that they see no signs, that there is no longer any prophet nor anyone who knows how long, and asks how long God will let the enemy revile His name and why He withholds His hand.",
+"speaker": {
+"type": "collective",
+"name": "community (Asaph psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "communal lament",
+"criterion": "negated statements and עַד־מָתַי questions"
+},
+"setting": "Psalm 74.",
+"divergence": "Ketiv חוקך / qere חֵיקְךָ in 74.11 (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "חֵרֵף",
+"gloss": "taunt"
+},
+{
+"lemma": "נִאֵץ",
+"gloss": "despise"
+}
+]
+},
+{
+"id": "Ps.74.12a",
+"ref": "Ps.74.12",
+"end": "Ps.74.17",
+"heb": "וֵאלֹהִים מַלְכִּי מִקֶּדֶם פֹּעֵל יְשׁוּעוֹת בְּקֶרֶב הָאָרֶץ … אַתָּה פוֹרַרְתָּ בְעָזְּךָ יָם שִׁבַּרְתָּ רָאשֵׁי תַנִּינִים עַל־הַמָּיִם … אַתָּה רִצַּצְתָּ רָאשֵׁי לִוְיָתָן תִּתְּנֶנּוּ מַאֲכָל לְעָם לְצִיִּים … לְךָ יוֹם אַף־לְךָ לָיְלָה אַתָּה הֲכִינוֹתָ מָאוֹר וָשָׁמֶשׁ … אַתָּה הִצַּבְתָּ כָּל־גְּבוּלוֹת אָרֶץ קַיִץ וָחֹרֶף אַתָּה יְצַרְתָּם",
+"gloss": "But God is my king from of old, working salvations in the midst of the earth. You split the sea by your strength; you broke the heads of the sea monsters on the waters. You crushed the heads of Leviathan; you gave him as food to the people of the desert … Yours is the day, yours also the night; you established the light and the sun. You fixed all the boundaries of the earth; summer and winter, you formed them.",
+"claim": "The psalmist declares God his king from of old, who split the sea, broke the heads of the sea monsters and Leviathan, opened springs and dried rivers, owns day and night, established light and sun, fixed earth's boundaries and formed summer and winter.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "hymn within lament",
+"criterion": "repeated אַתָּה with perfects"
+},
+"setting": "Psalm 74.",
+"metaCandidate": "Leviathan/Litan and the sea-dragon (Ugaritic Baal cycle)",
+"ambiguity": "Whether 'split the sea' refers to creation or to the exodus is left open.",
+"keyTerms": [
+{
+"lemma": "לִוְיָתָן",
+"gloss": "Leviathan"
+},
+{
+"lemma": "תַּנִּין",
+"gloss": "sea monster"
+},
+{
+"lemma": "פּוֹרֵר",
+"gloss": "split"
+},
+{
+"lemma": "יָצַר",
+"gloss": "form"
+}
+]
+},
+{
+"id": "Ps.74.18a",
+"ref": "Ps.74.18",
+"end": "Ps.74.23",
+"heb": "זְכָר־זֹאת אוֹיֵב חֵרֵף יְהוָה וְעַם נָבָל נִאֲצוּ שְׁמֶךָ … אַל־תִּתֵּן לְחַיַּת נֶפֶשׁ תּוֹרֶךָ חַיַּת עֲנִיֶּיךָ אַל־תִּשְׁכַּח לָנֶצַח … הַבֵּט לַבְּרִית כִּי מָלְאוּ מַחֲשַׁכֵּי־אֶרֶץ נְאוֹת חָמָס … קוּמָה אֱלֹהִים רִיבָה רִיבֶךָ זְכֹר חֶרְפָּתְךָ מִנִּי־נָבָל כָּל־הַיּוֹם",
+"gloss": "Remember this: the enemy has taunted YHWH, and a foolish people has despised your name. Do not give to the beast the soul of your turtledove; the life of your afflicted do not forget forever. Look to the covenant, for the dark places of the land are full of the haunts of violence … Arise, God, plead your case; remember your reproach from the fool all the day.",
+"claim": "The community asks God to remember that the enemy and a foolish people reviled His name, not to abandon His afflicted, to look to the covenant, and to arise and plead His own cause against the fool's continual taunting.",
+"speaker": {
+"type": "collective",
+"name": "community (Asaph psalm)",
+"mediator": null
+},
+"addressee": "God",
+"evaluations": [
+{
+"evaluator": "community",
+"of": "enemy",
+"ref": "Ps.74.18",
+"note": "'a foolish people' (עַם נָבָל) who despised God's name"
+}
+],
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "communal lament (plea)",
+"criterion": "imperatives זְכֹר, הַבֵּט, קוּמָה and prohibitives"
+},
+"setting": "Close of Psalm 74.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "תּוֹר",
+"gloss": "turtledove"
+},
+{
+"lemma": "נָבָל",
+"gloss": "fool"
+},
+{
+"lemma": "רִיב",
+"gloss": "plead"
+}
+]
+},
+{
+"id": "Ps.75.1a",
+"ref": "Ps.75.1",
+"end": "Ps.75.1",
+"heb": "לַמְנַצֵּחַ אַל־תַּשְׁחֵת מִזְמוֹר לְאָסָף שִׁיר",
+"gloss": "For the director; Do Not Destroy; a psalm of/for Asaph; a song.",
+"claim": "The superscription assigns the psalm-song to the director and Asaph with 'Do Not Destroy'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 75.",
+"keyTerms": [
+{
+"lemma": "אַל־תַּשְׁחֵת",
+"gloss": "Do not destroy"
+}
+]
+},
+{
+"id": "Ps.75.2a",
+"ref": "Ps.75.2",
+"end": "Ps.75.2",
+"heb": "הוֹדִינוּ לְּךָ אֱלֹהִים הוֹדִינוּ וְקָרוֹב שְׁמֶךָ סִפְּרוּ נִפְלְאוֹתֶיךָ",
+"gloss": "We thank you, God, we thank you, and near is your name; they have recounted your wonders.",
+"claim": "The community thanks God, saying His name is near and His wonders are recounted.",
+"speaker": {
+"type": "collective",
+"name": "community (Asaph psalm)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "communal thanksgiving",
+"criterion": "first-person plural perfects"
+},
+"setting": "Psalm 75.",
+"keyTerms": [
+{
+"lemma": "יָדָה",
+"gloss": "thank"
+},
+{
+"lemma": "קָרוֹב",
+"gloss": "near"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+}
+]
+},
+{
+"id": "Ps.75.3a",
+"ref": "Ps.75.3",
+"end": "Ps.75.4",
+"heb": "כִּי אֶקַּח מוֹעֵד אֲנִי מֵישָׁרִים אֶשְׁפֹּט … נְמֹגִים אֶרֶץ וְכָל־יֹשְׁבֶיהָ אָנֹכִי תִכַּנְתִּי עַמּוּדֶיהָ סֶּלָה",
+"gloss": "When I take the appointed time, I will judge with uprightness. The earth and all its inhabitants are melting; I have made firm its pillars. Selah.",
+"claim": "God declares in first person that at the time He appoints He will judge uprightly, and that when the earth and its inhabitants totter, He is the one who holds its pillars firm.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine oracle within psalm",
+"criterion": "unintroduced first-person divine speech with אֲנִי/אָנֹכִי"
+},
+"setting": "Psalm 75.",
+"ambiguity": "The speech is not introduced; the speaker is identified as God from its content.",
+"keyTerms": [
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed time"
+},
+{
+"lemma": "מֵישָׁרִים",
+"gloss": "uprightness"
+},
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "תִּכֵּן",
+"gloss": "make firm"
+}
+]
+},
+{
+"id": "Ps.75.5a",
+"ref": "Ps.75.5",
+"end": "Ps.75.6",
+"heb": "אָמַרְתִּי לַהוֹלְלִים אַל־תָּהֹלּוּ וְלָרְשָׁעִים אַל־תָּרִימוּ קָרֶן … אַל־תָּרִימוּ לַמָּרוֹם קַרְנְכֶם תְּדַבְּרוּ בְצַוָּאר עָתָק",
+"gloss": "I said to the boastful: Do not boast; and to the wicked: Do not lift up the horn. Do not lift up your horn on high; do not speak with arrogant neck.",
+"claim": "The speaker says he has told the boastful not to boast and the wicked not to raise their horn or speak arrogantly.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "psalmist (Asaph per superscription)"
+},
+"addressee": "the boastful and the wicked",
+"evaluations": [
+{
+"evaluator": "speaker (God or psalmist)",
+"of": "the boastful/wicked",
+"ref": "Ps.75.5",
+"note": "warned against boasting and lifting the horn"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "admonition",
+"criterion": "first-person report of prohibitions"
+},
+"setting": "Psalm 75.",
+"ambiguity": "Whether God continues speaking in 75.5-6 or the psalmist speaks is not marked.",
+"keyTerms": [
+{
+"lemma": "הוֹלֵל",
+"gloss": "boastful"
+},
+{
+"lemma": "קֶרֶן",
+"gloss": "horn"
+},
+{
+"lemma": "עָתָק",
+"gloss": "arrogant"
+}
+]
+},
+{
+"id": "Ps.75.7a",
+"ref": "Ps.75.7",
+"end": "Ps.75.9",
+"heb": "כִּי לֹא מִמּוֹצָא וּמִמַּעֲרָב וְלֹא מִמִּדְבַּר הָרִים … כִּי־אֱלֹהִים שֹׁפֵט זֶה יַשְׁפִּיל וְזֶה יָרִים … כִּי כוֹס בְּיַד־יְהוָה וְיַיִן חָמַר מָלֵא מֶסֶךְ וַיַּגֵּר מִזֶּה אַךְ־שְׁמָרֶיהָ יִמְצוּ יִשְׁתּוּ כֹּל רִשְׁעֵי־אָרֶץ",
+"gloss": "For not from the east or from the west, and not from the wilderness, is lifting up. For God is judge; this one he brings low and this one he lifts up. For a cup is in the hand of YHWH, and the wine foams, full of mixture, and he pours from it; surely its dregs they will drain and drink, all the wicked of the earth.",
+"claim": "The psalmist declares that exaltation does not come from any direction of the earth but from God the judge, who humbles one and exalts another, and that YHWH holds a cup of foaming wine whose dregs all the wicked of the earth will drink.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "wisdom/hymnic declaration",
+"criterion": "series of כִּי clauses"
+},
+"setting": "Psalm 75.",
+"flag": {
+"reason": "הָרִים (75.7) may be 'mountains' (wilderness of mountains) or the infinitive 'lifting up'."
+},
+"keyTerms": [
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "הִשְׁפִּיל",
+"gloss": "bring low"
+},
+{
+"lemma": "כּוֹס",
+"gloss": "cup"
+},
+{
+"lemma": "שְׁמָרִים",
+"gloss": "dregs"
+}
+]
+},
+{
+"id": "Ps.75.10a",
+"ref": "Ps.75.10",
+"end": "Ps.75.11",
+"heb": "וַאֲנִי אַגִּיד לְעֹלָם אֲזַמְּרָה לֵאלֹהֵי יַעֲקֹב … וְכָל־קַרְנֵי רְשָׁעִים אֲגַדֵּעַ תְּרוֹמַמְנָה קַרְנוֹת צַדִּיק",
+"gloss": "But I will declare forever; I will make music to the God of Jacob. And all the horns of the wicked I will cut off; the horns of the righteous will be lifted up.",
+"claim": "The speaker vows to proclaim and sing to the God of Jacob forever, and declares that he will cut off the horns of the wicked while the horns of the righteous are exalted.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "vow and declaration",
+"criterion": "first-person cohortatives and yiqtol"
+},
+"setting": "Close of Psalm 75.",
+"ambiguity": "The one who cuts off the horns of the wicked (75.11) may be the psalmist or God resuming speech.",
+"keyTerms": [
+{
+"lemma": "קֶרֶן",
+"gloss": "horn"
+},
+{
+"lemma": "גָּדַע",
+"gloss": "cut off"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Ps.76.1a",
+"ref": "Ps.76.1",
+"end": "Ps.76.1",
+"heb": "לַמְנַצֵּחַ בִּנְגִינֹת מִזְמוֹר לְאָסָף שִׁיר",
+"gloss": "For the director; with stringed instruments; a psalm of/for Asaph; a song.",
+"claim": "The superscription assigns the psalm-song to the director and Asaph with stringed instruments.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 76.",
+"keyTerms": [
+{
+"lemma": "נְגִינָה",
+"gloss": "stringed music"
+}
+]
+},
+{
+"id": "Ps.76.2a",
+"ref": "Ps.76.2",
+"end": "Ps.76.4",
+"heb": "נוֹדָע בִּיהוּדָה אֱלֹהִים בְּיִשְׂרָאֵל גָּדוֹל שְׁמוֹ … וַיְהִי בְשָׁלֵם סֻכּוֹ וּמְעוֹנָתוֹ בְצִיּוֹן … שָׁמָּה שִׁבַּר רִשְׁפֵי־קָשֶׁת מָגֵן וְחֶרֶב וּמִלְחָמָה סֶלָה",
+"gloss": "Known in Judah is God; in Israel his name is great. And his booth has been in Salem and his dwelling in Zion. There he broke the flames of the bow, shield and sword and war. Selah.",
+"claim": "The psalmist declares that God is known in Judah and great in Israel, that His abode is in Salem and Zion, and that there He broke the weapons of war.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn (Zion song)",
+"criterion": "nominal clauses and perfects"
+},
+"setting": "Psalm 76.",
+"metaCandidate": "Identification of Salem with Jerusalem; a defeat of an army near Jerusalem (unnamed)",
+"ambiguity": "Salem is set parallel to Zion; the battle is unnamed.",
+"keyTerms": [
+{
+"lemma": "שָׁלֵם",
+"gloss": "Salem"
+},
+{
+"lemma": "סֹךְ",
+"gloss": "booth"
+},
+{
+"lemma": "מְעוֹנָה",
+"gloss": "dwelling"
+},
+{
+"lemma": "רֶשֶׁף",
+"gloss": "flame, arrow"
+}
+]
+},
+{
+"id": "Ps.76.5a",
+"ref": "Ps.76.5",
+"end": "Ps.76.7",
+"heb": "נָאוֹר אַתָּה אַדִּיר מֵהַרְרֵי־טָרֶף … אֶשְׁתּוֹלְלוּ אַבִּירֵי לֵב נָמוּ שְׁנָתָם וְלֹא־מָצְאוּ כָל־אַנְשֵׁי־חַיִל יְדֵיהֶם … מִגַּעֲרָתְךָ אֱלֹהֵי יַעֲקֹב נִרְדָּם וְרֶכֶב וָסוּס",
+"gloss": "Resplendent are you, majestic more than the mountains of prey. The stout-hearted were plundered; they slept their sleep, and none of the men of might found their hands. At your rebuke, God of Jacob, both rider and horse fell into deep sleep.",
+"claim": "The psalmist declares God resplendent and more majestic than the mountains of prey, and states that at His rebuke the brave warriors were despoiled and horse and chariot fell into deep sleep.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "second-person nominal clause and narrative perfects"
+},
+"setting": "Psalm 76.",
+"priority": {
+"kind": "ranking",
+"heb": "אַדִּיר מֵהַרְרֵי־טָרֶף",
+"note": "comparative: God is more majestic than the mountains of prey"
+},
+"divergence": "מֵהַרְרֵי־טָרֶף 'mountains of prey'; LXX reportedly 'everlasting mountains' (reading עַד) (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "נָאוֹר",
+"gloss": "resplendent"
+},
+{
+"lemma": "אַדִּיר",
+"gloss": "majestic"
+},
+{
+"lemma": "גְּעָרָה",
+"gloss": "rebuke"
+},
+{
+"lemma": "נִרְדָּם",
+"gloss": "fall into deep sleep"
+}
+]
+},
+{
+"id": "Ps.76.8a",
+"ref": "Ps.76.8",
+"end": "Ps.76.10",
+"heb": "אַתָּה נוֹרָא אַתָּה וּמִי־יַעֲמֹד לְפָנֶיךָ מֵאָז אַפֶּךָ … מִשָּׁמַיִם הִשְׁמַעְתָּ דִּין אֶרֶץ יָרְאָה וְשָׁקָטָה … בְּקוּם־לַמִּשְׁפָּט אֱלֹהִים לְהוֹשִׁיעַ כָּל־עַנְוֵי־אֶרֶץ סֶלָה",
+"gloss": "You, you are awesome, and who can stand before you when once your anger is roused? From heaven you made judgment heard; the earth feared and was still, when God arose to judgment, to save all the humble of the earth. Selah.",
+"claim": "The psalmist declares that none can stand before God's anger, that He made judgment heard from heaven so the earth feared and was still when He rose to judge and save all the humble of the earth.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "rhetorical question and perfects with purpose infinitive"
+},
+"setting": "Psalm 76.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהוֹשִׁיעַ כָּל־עַנְוֵי־אֶרֶץ",
+"gloss": "to save all the humble of the earth",
+"class": "purpose",
+"who": "God's; purpose of rising to judgment"
+}
+],
+"keyTerms": [
+{
+"lemma": "נוֹרָא",
+"gloss": "awesome"
+},
+{
+"lemma": "דִּין",
+"gloss": "judgment"
+},
+{
+"lemma": "עָנָו",
+"gloss": "humble"
+},
+{
+"lemma": "הוֹשִׁיעַ",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Ps.76.11a",
+"ref": "Ps.76.11",
+"end": "Ps.76.13",
+"heb": "כִּי־חֲמַת אָדָם תּוֹדֶךָּ שְׁאֵרִית חֵמֹת תַּחְגֹּר … נִדֲרוּ וְשַׁלְּמוּ לַיהוָה אֱלֹהֵיכֶם כָּל־סְבִיבָיו יוֹבִילוּ שַׁי לַמּוֹרָא … יִבְצֹר רוּחַ נְגִידִים נוֹרָא לְמַלְכֵי־אָרֶץ",
+"gloss": "For the wrath of man will praise you; the remainder of wraths you will gird on. Vow and pay to YHWH your God; let all around him bring gifts to the Fearsome One. He cuts off the spirit of princes; he is fearsome to the kings of the earth.",
+"claim": "The psalmist declares that even human wrath will praise God, calls all to vow and pay vows to YHWH and bring gifts, and states that He cuts off the spirit of princes and is feared by the kings of the earth.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "the people and those around",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "hymn (summons)",
+"criterion": "כִּי clause, plural imperatives, participial predication"
+},
+"setting": "Close of Psalm 76.",
+"flag": {
+"reason": "76.11 is obscure (שְׁאֵרִית חֵמֹת תַּחְגֹּר)."
+},
+"keyTerms": [
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+},
+{
+"lemma": "נָדַר",
+"gloss": "vow"
+},
+{
+"lemma": "שַׁי",
+"gloss": "gift"
+},
+{
+"lemma": "נָגִיד",
+"gloss": "prince"
+}
+]
+},
+{
+"id": "Ps.77.1a",
+"ref": "Ps.77.1",
+"end": "Ps.77.1",
+"heb": "לַמְנַצֵּחַ עַל־ידיתון לְאָסָף מִזְמוֹר",
+"gloss": "For the director; according to Jeduthun; of/for Asaph; a psalm.",
+"claim": "The superscription assigns the psalm to the director and Asaph, with Jeduthun.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers/performers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading line before the poem body: lamed of attribution, musical/genre terms"
+},
+"setting": "Opening of Psalm 77.",
+"divergence": "Ketiv ידיתון / qere יְדוּתוּן (reported; unverified).",
+"flag": {
+"reason": "Textual divergence reported from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "יְדוּתוּן",
+"gloss": "Jeduthun"
+}
+]
+},
+{
+"id": "Ps.77.2a",
+"ref": "Ps.77.2",
+"end": "Ps.77.4",
+"heb": "קוֹלִי אֶל־אֱלֹהִים וְאֶצְעָקָה קוֹלִי אֶל־אֱלֹהִים וְהַאֲזִין אֵלָי … בְּיוֹם צָרָתִי אֲדֹנָי דָּרָשְׁתִּי יָדִי לַיְלָה נִגְּרָה וְלֹא תָפוּג מֵאֲנָה הִנָּחֵם נַפְשִׁי … אֶזְכְּרָה אֱלֹהִים וְאֶהֱמָיָה אָשִׂיחָה וְתִתְעַטֵּף רוּחִי סֶלָה",
+"gloss": "My voice is to God, and I cry out; my voice is to God, and he gives ear to me. In the day of my distress I sought the Lord; my hand was stretched out at night without growing slack; my soul refused to be comforted. I remember God and I moan; I muse and my spirit faints. Selah.",
+"claim": "The psalmist states that he cried to God in his distress, stretching out his hand at night, refusing comfort, and that remembering God made him moan and faint.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 77.",
+"keyTerms": [
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "נִחַם",
+"gloss": "be comforted"
+},
+{
+"lemma": "שִׂיחַ",
+"gloss": "muse"
+}
+]
+},
+{
+"id": "Ps.77.5a",
+"ref": "Ps.77.5",
+"end": "Ps.77.7",
+"heb": "אָחַזְתָּ שְׁמֻרוֹת עֵינָי נִפְעַמְתִּי וְלֹא אֲדַבֵּר … חִשַּׁבְתִּי יָמִים מִקֶּדֶם שְׁנוֹת עוֹלָמִים … אֶזְכְּרָה נְגִינָתִי בַּלָּיְלָה עִם־לְבָבִי אָשִׂיחָה וַיְחַפֵּשׂ רוּחִי",
+"gloss": "You held open the lids of my eyes; I was troubled and could not speak. I considered the days of old, the years of long ago. I remember my song in the night; with my heart I muse, and my spirit searches.",
+"claim": "The psalmist tells God that He kept him sleepless and speechless, and that he pondered former days and years and searched his heart at night.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "individual lament",
+"criterion": "first-person plea to God in parallel cola with complaint about enemies"
+},
+"setting": "Psalm 77.",
+"keyTerms": [
+{
+"lemma": "שְׁמֻרָה",
+"gloss": "eyelid"
+},
+{
+"lemma": "קֶדֶם",
+"gloss": "old time"
+},
+{
+"lemma": "חִפֵּשׂ",
+"gloss": "search"
+}
+]
+},
+{
+"id": "Ps.77.8a",
+"ref": "Ps.77.8",
+"end": "Ps.77.11",
+"heb": "הַלְעוֹלָמִים יִזְנַח אֲדֹנָי וְלֹא־יֹסִיף לִרְצוֹת עוֹד … הֶאָפֵס לָנֶצַח חַסְדּוֹ גָּמַר אֹמֶר לְדֹר וָדֹר … הֲשָׁכַח חַנּוֹת אֵל אִם־קָפַץ בְּאַף רַחֲמָיו סֶלָה … וָאֹמַר חַלּוֹתִי הִיא שְׁנוֹת יְמִין עֶלְיוֹן",
+"gloss": "Will the Lord reject forever and never again be favourable? Has his steadfast love ceased forever? Has the word come to an end for generation and generation? Has God forgotten to be gracious, or shut up in anger his compassions? Selah. And I said: This is my wounding, the changing of the right hand of the Most High.",
+"claim": "The psalmist asks whether the Lord has rejected forever, whether His steadfast love and His word have ended for all generations, and whether God has forgotten grace, and says that his grief is that the right hand of the Most High has changed.",
+"speaker": {
+"type": "human",
+"name": "psalmist (Asaph per superscription)",
+"mediator": null
+},
+"addressee": "self/hearers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "lament (questions)",
+"criterion": "series of interrogative הֲ clauses and וָאֹמַר"
+},
+"setting": "Psalm 77.",
+"flag": {
+"reason": "77.11 (חַלּוֹתִי, שְׁנוֹת) is ambiguous: 'my wounding' or 'my entreating'; 'changing' or 'years of' the right hand."
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "אֹמֶר",
+"gloss": "word"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+},
+{
+"lemma": "יָמִין",
+"gloss": "right hand"
+}
+]
+}
+]

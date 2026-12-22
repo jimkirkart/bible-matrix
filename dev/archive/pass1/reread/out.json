@@ -1,0 +1,723 @@
+{
+ "revisions": [
+  {
+   "id": "Jdt.9.19a",
+   "status": "revised",
+   "changes": {
+    "flag": null
+   },
+   "reasons": {
+    "flag": "The numbering fault the flag described has been repaired in the source text, which now holds the verse under 9.14 in agreement with the entry's ref, so no uncertainty remains; the id retains the legacy label 9.19 but ref and end correctly read Jdt.9.14."
+   }
+  },
+  {
+   "id": "EsthGk.4.1a1a",
+   "status": "revised",
+   "changes": {
+    "heb": "καὶ πᾶς Ἰσραὴλ ἐκέκραξαν ἐξ ἰσχύος αὐτῶν, ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς αὐτῶν.",
+    "divergence": "Verse 4.11a of Addition C reads καὶ πᾶς Ἰσραὴλ ἐκέκραξαν ἐξ ἰσχύος αὐτῶν, ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς αὐτῶν ('and all Israel cried out with their might, for their death was before their eyes'). The digitized Swete text labelled the verse '4.1a1' between 4.10a and 4.12a; the label was a numbering fault, now corrected to 4.11a, and not a textual difference. Brenton's Greek has the same sentence within ESG 4:18, with the singular verb ἐκέκραξεν where Swete has the plural ἐκέκραξαν. The Masoretic Text has no counterpart to Addition C (4:17 is followed directly by 5:1)."
+   },
+   "reasons": {
+    "heb": "The excerpt reproduced the misprint αὐτόῶν, which the repaired original now reads as αὐτῶν.",
+    "divergence": "The note described the verse as still labelled 4.1a1 in the text as held, whereas the source now carries it under 4.11a, so the statement is restated in the past tense while the genuine Swete/Brenton difference in verbal number is retained."
+   }
+  },
+  {
+   "id": "Wis.1.15a",
+   "status": "revised",
+   "changes": {
+    "flag": null,
+    "evaluations": [
+     {
+      "evaluator": "the sage",
+      "of": "the ungodly",
+      "ref": "Wis.1.16",
+      "note": "worthy of death's portion"
+     }
+    ],
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "ὅτι ἄξιοί εἰσιν τῆς ἐκείνου μερίδος εἶναι",
+      "gloss": "because they are worthy to be of that one's portion",
+      "class": "causal",
+      "who": "the ungodly"
+     }
+    ]
+   },
+   "reasons": {
+    "flag": "The joined verses and misprints the flag described have been repaired, 1.16 now standing separately with ἄξιοί and αὐτόν restored, and the range already covers 1.15-1.16, so no uncertainty remains.",
+    "evaluations": "The judgement that the ungodly are worthy of death's portion stands in the separated verse 1.16, not in 1.15.",
+    "purposes": "The repaired 1.16 now legibly carries a causal ὅτι clause giving the reason for the ungodly's compact with death, which the empty list omitted."
+   }
+  },
+  {
+   "id": "Wis.3.1a",
+   "status": "revised",
+   "changes": {
+    "heb": "Δικαίων δὲ ψυχαὶ ἐν χειρὶ θεοῦ … ἔδοξαν ἐν ὀφθαλμοῖς ἀφρόνων τεθνάναι … οἱ δέ εἰσιν ἐν εἰρήνῃ",
+    "claim": "The sage declares that the souls of the righteous are in God's hand and no torment will touch them; in the eyes of the foolish they seemed to die, their departure was reckoned an affliction and their going from us a ruin, but they are in peace.",
+    "flag": null
+   },
+   "reasons": {
+    "heb": "The excerpt reproduced the misprint εὰσιν, which the repaired original now reads as εἰσιν.",
+    "claim": "The summary omitted the clause of 3.3 that the departure of the righteous from us was reckoned a ruin, which belongs to the range.",
+    "flag": "The flag concerned only the misprint εὰσιν, which has been corrected in the source text, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "Wis.3.4a",
+   "status": "revised",
+   "changes": {
+    "heb": "Καὶ γὰρ ἐν ὄψει ἀνθρώπων ἐὰν κολασθῶσιν … ἐάν τε ὀξέως τελευτήσωσιν, οὐκ ἔχουσιν ἐλπίδα … γενεᾶς γὰρ ἀδίκου χαλεπὰ τὰ τέλη",
+    "claim": "The sage states that even if the righteous are punished in human sight, their hope is full of immortality; having been disciplined a little they will receive great good, for God tested them like gold in a furnace, found them worthy of himself and accepted them as a whole burnt offering; in the time of their visitation they will shine, judge nations and rule peoples, and the Lord will reign over them for ever, while those who trust in him will understand truth and the faithful will abide with him in love. The ungodly, who neglected the righteous and departed from the Lord, will be punished as they reasoned; whoever despises wisdom and instruction is wretched, their wives foolish, their children evil and their offspring accursed, whereas the undefiled barren woman and the eunuch who has done no lawlessness are blessed and will receive fruit and a favoured portion in the Lord's temple. The children of adulterers will not reach maturity, and whether they live long or die quickly they have no hope or comfort on the day of decision, for the ends of an unrighteous generation are harsh.",
+    "evaluations": [
+     {
+      "evaluator": "God",
+      "of": "the righteous",
+      "ref": "Wis.3.5",
+      "note": "tested and found worthy of himself"
+     },
+     {
+      "evaluator": "the sage",
+      "of": "the ungodly",
+      "ref": "Wis.3.10",
+      "note": "neglected the righteous and departed from the Lord; will be punished"
+     },
+     {
+      "evaluator": "the sage",
+      "of": "whoever despises wisdom and instruction",
+      "ref": "Wis.3.11",
+      "note": "wretched; hope empty, labours and works unprofitable"
+     },
+     {
+      "evaluator": "the sage",
+      "of": "the undefiled barren woman",
+      "ref": "Wis.3.13",
+      "note": "blessed"
+     },
+     {
+      "evaluator": "the sage",
+      "of": "the eunuch who has done no lawlessness",
+      "ref": "Wis.3.14",
+      "note": "to receive the chosen grace of faithfulness"
+     }
+    ],
+    "topics": [
+     "death",
+     "hope",
+     "judgment",
+     "immortality",
+     "testing",
+     "offspring"
+    ],
+    "keyTerms": [
+     {
+      "lemma": "κολάζω",
+      "gloss": "punish"
+     },
+     {
+      "lemma": "ἐλπίς",
+      "gloss": "hope"
+     },
+     {
+      "lemma": "ἀθανασία",
+      "gloss": "immortality"
+     },
+     {
+      "lemma": "ἐπισκοπή",
+      "gloss": "visitation"
+     },
+     {
+      "lemma": "γενεά",
+      "gloss": "generation"
+     }
+    ],
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "ὅτι ὁ Θεὸς ἐπείρασεν αὐτοὺς, καὶ εὗρεν αὐτοὺς ἀξίους ἑαυτοῦ",
+      "gloss": "because God tested them and found them worthy of himself",
+      "class": "causal",
+      "who": "the righteous"
+     },
+     {
+      "marker": "other",
+      "heb": "ὅτι χάρις καὶ ἔλεος τοῖς ἐκλεκτοῖς αὐτοῦ",
+      "gloss": "because grace and mercy [are] to his elect",
+      "class": "causal",
+      "who": "the faithful"
+     }
+    ],
+    "kind": {
+     "form": "poetry",
+     "content": "doctrine",
+     "also": "blessing_curse",
+     "fulfils": "",
+     "basis": "hope of immortality for the disciplined righteous; curse on the offspring of the ungodly and blessing on the undefiled barren woman and eunuch; hard end of the unjust",
+     "nofit": ""
+    },
+    "flag": null
+   },
+   "reasons": {
+    "heb": "The excerpt began with lower-case καὶ, whereas the current original of 3.4 prints Καὶ.",
+    "claim": "The summary omitted the content of the restored verses 3.6-3.7, 3.9 and 3.11-3.15 (testing as gold, the shining at the visitation, the understanding of the faithful, the wretchedness of despisers of wisdom, the curse on their offspring and the blessing of the barren woman and the eunuch), so it did not cover the whole range.",
+    "evaluations": "The restored verses contain explicit judgements by God on the righteous and by the sage on the ungodly, on despisers of wisdom, and on the undefiled barren woman and eunuch, none of which were recorded.",
+    "topics": "Immortality, divine testing and offspring are central themes of the restored verses 3.4-3.17 and were missing.",
+    "keyTerms": "ἀθανασία and ἐπισκοπή are thematic terms of the restored text (3.4, 3.7, 3.13) and were absent.",
+    "purposes": "The restored text contains causal ὅτι clauses in 3.5 and 3.9 that ground the promises to the righteous, which the empty list omitted.",
+    "kind": "The restored 3.13-3.14 pronounce a curse (ἐπικατάρατος) on the offspring of the ungodly and a blessing (μακαρία) on the barren woman and the eunuch, so blessing_curse is added as secondary content and the basis extended.",
+    "flag": "The gap described by the flag has been repaired, the claim is now re-read against the full text and the excerpt's capitalisation corrected, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "1Macc.4.6a",
+   "status": "revised",
+   "changes": {
+    "heb": "καὶ ἄμα ἡμέρᾳ ὤφθη Ἰούδας ἐν τῷ πεδίῳ ἐν τρισχιλίοις ἀνδράσιν· πλὴν καλύμματα καὶ μάχαιραν οὐκ εἶχον καθὼς ἠβούλοντο. … Μὴ φοβεῖσθε τὸ πλῆθος αὐτῶν, καὶ τὸ ὅρμημα αὐτῶν μὴ δειλωθῆτε.",
+    "claim": "The narrator states that at dawn Judas appeared in the plain with 3,000 men lacking the armour and swords they wished for, and that they saw a strong, armoured gentile camp surrounded by cavalry and trained for war; Judas tells his men not to fear their number or be cowed by their charge.",
+    "flag": null
+   },
+   "reasons": {
+    "heb": "The excerpt reproduced the misprints εἶχόν and ἠββούλοντο, which the repaired original now reads as εἶχον and ἠβούλοντο.",
+    "claim": "In 4.7 the plural ἴδον makes Judas' men jointly the subject who saw the camp, and the camp is described as armoured and encircled by cavalry, which the summary rendered imprecisely.",
+    "flag": "The joined verse 4.8 and the misprints named in the flag have been repaired in the source text and the range already ends at 4.8, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "1Macc.9.26a",
+   "status": "revised",
+   "changes": {
+    "ref": "1Macc.9.27",
+    "flag": null
+   },
+   "reasons": {
+    "ref": "In the restored verse division the sentence on the great affliction stands in 9.27 alone, while 9.26 now holds the search for Judas' friends, which is the content of the preceding passage 1Macc.9.25a, so the passage should run from 1Macc.9.27 to 1Macc.9.27.",
+    "flag": "The numbering shift the flag described has been repaired in the source text, the verse now standing under its conventional key 9.27, so no uncertainty remains once ref is corrected."
+   }
+  },
+  {
+   "id": "2Macc.11.27a",
+   "status": "revised",
+   "changes": {
+    "heb": "Βασιλεὺς Ἀντίοχος τῇ γερουσίᾳ τῶν Ἰουδαίων καὶ τοῖς ἄλλοις Ἰουδαίοις χαίρειν … ἐνεφάνισεν ἡμῖν Μενέλαος βουλόμενος κατελθόντας ὑμᾶς γίνεσθαι πρὸς τοῖς ἰδίοις. τοῖς οὖν καταπορευομένοις μέχρι τριακάδος Ξανθικοῦ ὑπάρξει δεξιὰ μετὰ τῆς ἀδείας",
+    "gloss": "King Antiochus to the senate of the Jews and to the other Jews, greeting … Menelaus has informed us that you wish to come down and be about your own affairs. To those therefore who go home until the thirtieth of Xanthicus there will be a pledge with immunity",
+    "flag": {
+     "reason": "In 11.28 the text as held reads 'ἔρρωσθε, εἴη ἂν ὡς βουλόμεθα' without the conditional εἰ that the sense and the English 'If ye fare well' require; whether this is an omission in the digitized source or the edition's reading has not been verified."
+    }
+   },
+   "reasons": {
+    "heb": "The excerpt carried the inline verse figure '30' of the formerly joined line, which no longer stands in the original now that 11.30 has its own key.",
+    "gloss": "The gloss carried the same inline verse figure '30', which is not part of the excerpt's wording.",
+    "flag": "The versification defect has been repaired and is dropped from the flag, but the missing conditional εἰ in 11.28, which the repair did not address, remains a genuine uncertainty and is restated."
+   }
+  },
+  {
+   "id": "4Macc.1.15a",
+   "status": "revised",
+   "changes": {
+    "heb": "λογισμὸς μέν δὴ τοίνυν ἐστὶν νοῦς μετὰ ὀρθοῦ βίου προτιμῶν τὸν σοφίας λόγον. … σοφία δὴ τοίνυν ἐστὶν γνῶσις θείων καὶ ἀνθρωπίνων πραγμάτων, καὶ τῶν τούτων αἰτιῶν. αὕτη δὴ τοίνυν ἐστὶν ἡ τοῦ νόμου παιδία, δι᾿ ἧς τὰ θεῖα σεμνῶς καὶ τὰ ἀνθρώπινα συμφερόντως μανθάνομεν.",
+    "gloss": "Reason is a mind that with right life prefers the word of wisdom. Wisdom is knowledge of divine and human matters and of their causes. This is the education of the law, through which we learn divine things reverently and human things profitably.",
+    "claim": "The author defines reason as a mind that with right living prefers the word of wisdom, and wisdom as knowledge of divine and human things and their causes, and identifies this wisdom with the education of the law, through which divine things are learned reverently and human things profitably.",
+    "flag": {
+     "reason": "In 1.17 the original as held still prints 'παιδία' (children), which the context and the English 'education' require to be read as παιδεία; the misprint was not corrected in the source repair."
+    }
+   },
+   "reasons": {
+    "heb": "The excerpt carried the superscript verse figure ¹⁷ of the formerly joined line, which no longer stands in the original now that 1.17 has its own key.",
+    "gloss": "The gloss carried the same superscript verse figure ¹⁷, which is not part of the excerpt's wording.",
+    "claim": "The summary omitted the statement of 1.17 that through the law's education divine things are learned reverently and human things profitably.",
+    "flag": "The joined-verse defect has been repaired and is dropped, but the reading παιδία for παιδεία remains uncorrected in the original and is restated as a genuine uncertainty."
+   }
+  },
+  {
+   "id": "4Macc.6.31a",
+   "status": "revised",
+   "changes": {
+    "flag": null
+   },
+   "reasons": {
+    "flag": "The mislabelled key 6.35s has been corrected to 6.35 in the source text, and 'ἐπεὶ καὶ γελοῖον' is the elliptical idiom 'since otherwise it would be absurd', complete as it stands and rendered so by the English, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "4Macc.7.16a",
+   "status": "revised",
+   "changes": {
+    "heb": "Εἰ δὲ τοίνυν γέρων τῶν μέχρι θανάτου βασάνων περιεφρόνησεν δι᾿ εὐσέβειαν, ὁμολογουμένως ἡγεμών ἐστιν τῶν παθῶν ὁ εὐσεβὴς λογισμός. … ἴσως δʼ ἂν εἴποιέν τινες, τῶν παθῶν οὐ πάντες περικρατοῦσιν· ὅτι οὐδὲ πάντες φρόνιμον ἔχουσιν τὸν λογισμόν.",
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "ὅτι οὐδὲ πάντες φρόνιμον ἔχουσιν τὸν λογισμόν",
+      "gloss": "because not all have a prudent reason",
+      "class": "causal",
+      "who": "hypothetical objectors (τινες)"
+     }
+    ],
+    "flag": null
+   },
+   "reasons": {
+    "heb": "The excerpt reproduced the misprints οὺδὴ and φρ όνιμον, which the repaired original now reads as οὐδὲ and φρόνιμον.",
+    "purposes": "The repaired 7.17 legibly gives the objection's ground in a causal ὅτι clause, which the empty list omitted.",
+    "flag": "The joined verse and misprints named in the flag have been repaired in the source text and the range already ends at 7.17, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "1En.5.5a",
+   "status": "revised",
+   "changes": {
+    "claim": "Enoch declares to the sinners that they will execrate their days, the years of their life will perish and their destruction be multiplied in eternal execration, and they will find no mercy; their names will become an eternal execration to the righteous and a formula of cursing for all who curse, and they will have no salvation but an abiding curse; meanwhile 'all the . . .' (a lacuna) shall rejoice, with forgiveness of sins, mercy, peace, forbearance and salvation, and for the elect there will be light, joy and peace, and they will inherit the earth.",
+    "evaluations": [
+     {
+      "evaluator": "Enoch",
+      "of": "sinners and godless",
+      "ref": "1En.5.6",
+      "note": "no salvation; a curse abides on them"
+     }
+    ],
+    "divergence": "Charles prints 5:6-7 interleaved in the order 6a-b, 7c, 6d-j, 7a-b; the digitized text formerly carried these lines under 5:5, and the matrix text now places them under 5.6 and 5.7 with his line letters kept, so that 5:7c ('And for you the godless there shall be a curse') stands at the end of 5.7. The claim that the Greek and the Ethiopic order these lines differently cannot be checked here, since neither text is available; the line letters show Charles's rearrangement but not the readings of the witnesses. It is reported, not checked here.",
+    "flag": {
+     "reason": "1 Enoch is known here only in R. H. Charles's English rendering of the Ge'ez; 5.6d contains a lacuna ('all the . . .') whose subject is lost, and the division of 5:6-7 into lines follows Charles's interleaved arrangement."
+    },
+    "variant": {
+     "status": "unresolved, stated openly",
+     "witnesses": [
+      {
+       "witness": "English text held in data/text (the file's translation)",
+       "reading": "5.6 a. In those days ye shall make your names an eternal execration … d. And all the . . . shall rejoice … j But on you all shall abide a curse; 5.7 a. But for the elect there shall be light and joy and peace … c. And for you the godless there shall be a curse. (Charles's printed order 6a-b, 7c, 6d-j, 7a-b)",
+       "checked": true
+      },
+      {
+       "witness": "Greek (Akhmim/Gizeh codex)",
+       "reading": "",
+       "checked": false
+      },
+      {
+       "witness": "Ge'ez (Ethiopic) text",
+       "reading": "",
+       "checked": false
+      }
+     ],
+     "sources": [],
+     "resolution": "The held file was read; 5:6-7, formerly within line 5.5, now stand under their own keys with Charles's line letters marking his interleaved order; the differing order in the Greek and Ethiopic witnesses remains unchecked."
+    }
+   },
+   "reasons": {
+    "claim": "The summary omitted the curses of 5.5 on the sinners' days and years and the use of their names as a cursing formula in 5.6b, which belong to the range now that 5.5-5.7 stand separately.",
+    "evaluations": "The judgement that the sinners have no salvation and that a curse abides on them stands in the separated verse 5.6 (lines i-j), not in 5.5.",
+    "divergence": "The note described the held file as lacking keys 5.6 and 5.7, which is no longer true after the repair, so it is restated for the current division while the unchecked claim about the Greek and Ethiopic order is kept.",
+    "flag": "The interior-marker defect has been repaired, but the lacuna in 5.6d and the translation-only basis of the text remain genuine uncertainties and are restated.",
+    "variant": "The witness reading and resolution described 5:6-7 as contained in line 5.5, which the repair has separated."
+   }
+  },
+  {
+   "id": "1En.10.11a",
+   "status": "revised",
+   "changes": {
+    "claim": "The Lord commands Michael to bind Semjaza and his associates, who defiled themselves with women, after they have seen their sons slay one another, for seventy generations in the valleys of the earth until the day of their judgement and consummation, when they will be led off to the abyss of fire, the torment and the prison for ever, and whoever is condemned will be bound with them to the end of all generations."
+   },
+   "reasons": {
+    "claim": "The summary placed the binding 'under the earth' where 10.12 reads 'in the valleys of the earth', and it compressed the statement of the restored 10.14 that all the condemned will be bound with them to the end of all generations."
+   }
+  },
+  {
+   "id": "1En.10.15a",
+   "status": "revised",
+   "changes": {
+    "claim": "The Lord commands Michael to destroy all the spirits of the reprobate and the Watchers' children because they wronged mankind, to destroy all wrong from the face of the earth and end every evil work, and to let the plant of righteousness and truth appear, which will prove a blessing as the works of righteousness and truth are planted in truth and joy for evermore.",
+    "flag": null
+   },
+   "reasons": {
+    "claim": "The summary omitted the closing statement of the separated verse 10.16 that the works of righteousness and truth will be planted in truth and joy for evermore.",
+    "flag": "The missing 10.14 and 10.16 lines named in the flag have been restored under their own keys, and the remaining note that the text is known only in Charles's English is a condition of the whole 1 Enoch corpus, not a passage-specific uncertainty, as in the unflagged neighbour 1En.10.11a."
+   }
+  },
+  {
+   "id": "1En.22.1a",
+   "status": "revised",
+   "changes": {
+    "divergence": "The digitized English of 1 Enoch 22 carried Charles's sigla in the text ('**E**' at the end of 22.1 and 22.4, '**Gg**' at the end of 22.2, and further sigla at 22.6, 22.7 and 22.14); the source repair removed these marks as stray markup. They showed where Charles's translation follows the Ethiopic (E) or the Gizeh Greek (Gg), but the readings of the other witness at those places are not given, so the extent of the difference cannot be stated from the held text. The note's claim that the Greek and Ge'ez differ in 22:1-4 is therefore reported, not checked here.",
+    "variant": {
+     "status": "unresolved, stated openly",
+     "witnesses": [
+      {
+       "witness": "English text held in data/text (the file's translation)",
+       "reading": "… another great and high mountain and of hard rock. (22.1, formerly followed by **E**); … dark to look at. (22.2, formerly followed by **Gg**); … till the great judgement (comes) upon them. (22.4, formerly followed by **E**)",
+       "checked": true
+      },
+      {
+       "witness": "Greek (Akhmim/Gizeh codex)",
+       "reading": "",
+       "checked": false
+      },
+      {
+       "witness": "Ge'ez (Ethiopic) text",
+       "reading": "",
+       "checked": false
+      }
+     ],
+     "sources": [],
+     "resolution": "The sigla were confirmed in the digitized file before the source repair removed them; the Greek and Ge'ez readings themselves are not available here and remain unchecked."
+    },
+    "flag": {
+     "reason": "1 Enoch is known here only in R. H. Charles's English rendering; 22.4 retains Charles's half-bracketed doublet '⌈till the period appointed⌉', which marks an alternative reading of the witnesses rather than a settled text."
+    }
+   },
+   "reasons": {
+    "divergence": "The note described the sigla as present in the held text and the file as lacking 22.4, neither of which is true after the repair, so it is restated in the past tense while the unchecked claim about the witnesses is kept.",
+    "variant": "The witness reading quoted the held English with sigla that the repair removed, and placed the final sigil at 22.3 although the line now stands in 22.4.",
+    "flag": "The sigla and the missing 22.4 line have been repaired, but the half-bracketed doublet in 22.4, formerly cited under 22.3, remains a genuine textual uncertainty and is restated."
+   }
+  },
+  {
+   "id": "1En.25.1a",
+   "status": "revised",
+   "changes": {
+    "claim": "Michael asks Enoch why he asks about the fragrance of the tree and wishes to learn the truth, and, after Enoch says he wishes to know everything, especially this tree, tells him the high mountain whose summit is like the throne of God is His throne, where the Holy Great One, the Lord of Glory, the Eternal King, will sit when He comes down to visit the earth with goodness.",
+    "flag": null
+   },
+   "reasons": {
+    "claim": "The summary omitted the title 'the Lord of Glory' and the reference to the tree's fragrance and the truth from the now separated verses 25.1 and 25.3.",
+    "flag": "The merged lines 25.2-3 named in the flag have been restored under their own keys, and the remaining note on Charles's English is a condition of the whole 1 Enoch corpus rather than a passage-specific uncertainty."
+   }
+  },
+  {
+   "id": "1En.39.3a",
+   "status": "revised",
+   "changes": {
+    "claim": "Enoch states that a whirlwind carried him off from the earth to the end of the heavens, where he saw the dwelling-places of the holy and the resting-places of the righteous with His righteous angels and with the holy, and 'they' petitioned, interceded and prayed for the children of men, with righteousness flowing before them as water and mercy like dew; there he saw the Elect One of righteousness and faith, in whose days righteousness shall prevail, dwelling under the wings of the Lord of Spirits, with the righteous and elect innumerable before Him, strong as fiery lights and extolling the name of the Lord of Spirits.",
+    "divergence": "Charles prints 39:6-7 interleaved in the order 6a, 7a, 6b, 7b, so that the half-verses alternate ('And in that place mine eyes saw the Elect One of righteousness and of faith, [7a] And I saw his dwelling-place under the wings of the Lord of Spirits. [6b] And righteousness shall prevail in his days …'). The digitized text formerly carried these lines under 39:5; the matrix text now places them under 39.6 and 39.7 with his line letters kept. The note names no other witness; the arrangement is Charles's editorial transposition, as the line letters show.",
+    "variant": {
+     "status": "verified with sources",
+     "witnesses": [
+      {
+       "witness": "English text held in data/text (the file's translation)",
+       "reading": "39.6 a. … the Elect One … b. … ; 39.7 a. … his dwelling-place under the wings of the Lord of Spirits. b. … (Charles's printed order 6a, 7a, 6b, 7b)",
+       "checked": true
+      }
+     ],
+     "sources": [],
+     "resolution": "The held file was read; 39:6-7, formerly within line 39.5, now stand under their own keys with Charles's line letters marking his interleaved order."
+    },
+    "flag": {
+     "reason": "Charles's printed order of the half-verses of 39:6-7 (6a, 7a, 6b, 7b) is his rearrangement and differs from the key order now held. The title 'Lord of Spirits' and the figure 'Elect One' are Charles's renderings of Ge'ez expressions; wording depends on the translator."
+    }
+   },
+   "reasons": {
+    "claim": "The summary omitted the content of 39.3b-39.7 on righteousness flowing like water and mercy like dew, righteousness prevailing in the Elect One's days, and the righteous as fiery lights extolling the name of the Lord of Spirits.",
+    "divergence": "The note described the held file as lacking keys 39.6 and 39.7, which is no longer true after the repair, so it is restated for the current division.",
+    "variant": "The witness reading and resolution described 39:6-7 as contained in line 39.5, which the repair has separated.",
+    "flag": "The flag located the half-verse rearrangement in line 39.5 and named figures ('Son of Man', 'Anointed') that do not occur in this range, so it is restated for 39.6-39.7 while the genuine dependence on the translator is retained."
+   }
+  },
+  {
+   "id": "1En.51.4a",
+   "status": "revised",
+   "changes": {
+    "heb": "in those days shall the mountains leap like rams, And the hills also shall skip like lambs satisfied with milk, And the faces of all the angels in heaven shall be lighted up with joy. a. For in those days the Elect One shall arise, b. And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon.",
+    "gloss": "in those days shall the mountains leap like rams, And the hills also shall skip like lambs satisfied with milk, And the faces of all the angels in heaven shall be lighted up with joy. a. For in those days the Elect One shall arise, b. And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon.",
+    "claim": "The text declares that in those days the mountains will leap like rams and the hills skip like lambs satisfied with milk, and the faces of all the angels in heaven will shine with joy, for in those days the Elect One will arise, and the earth will rejoice, the righteous dwelling and the elect walking on it.",
+    "topics": [
+     "joy",
+     "mountain",
+     "earth",
+     "Elect One"
+    ],
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "For in those days the Elect One shall arise",
+      "gloss": "For in those days the Elect One shall arise",
+      "class": "causal",
+      "who": "the Lord of Spirits (implied)"
+     }
+    ],
+    "divergence": "Charles prints line 51:5a ('For in those days the Elect One shall arise') after 51:1 and lines 51:5b-d after 51:4. The digitized text formerly carried 51:5a under 51.1 and 51:5b-d under 51.4 with no key 51.5; the matrix text now gathers all four lines under 51.5 with his line letters kept. The note names no other witness; the placement is Charles's transposition, as the line letters show.",
+    "variant": {
+     "status": "verified with sources",
+     "witnesses": [
+      {
+       "witness": "English text held in data/text (the file's translation)",
+       "reading": "51.5 a. For in those days the Elect One shall arise, b. And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon. (Charles prints 5a after 51:1 and 5b-d after 51:4)",
+       "checked": true
+      }
+     ],
+     "sources": [],
+     "resolution": "The held file was read; the half-verses 51:5a-d, formerly divided between lines 51.1 and 51.4, now stand together under 51.5 with Charles's line letters."
+    }
+   },
+   "reasons": {
+    "heb": "The excerpt contained the interior marker '[51:5b]', which no longer stands in the original, and omitted line 51:5a, which the repair has gathered into 51.5 within the range.",
+    "gloss": "The gloss repeated the obsolete marker and omitted line 51:5a in the same way as the excerpt.",
+    "claim": "The restored 51.5a ('For in those days the Elect One shall arise') now belongs to this passage and gives the ground of the rejoicing, which the summary omitted.",
+    "topics": "The arising of the Elect One in the restored 51.5a is a central topic of the range and was missing.",
+    "purposes": "The restored 51.5a is introduced by causal 'For', grounding the rejoicing of creation and angels, which the empty list omitted.",
+    "divergence": "The note described the held file as lacking key 51.5 and carrying 51:5b-d in line 51.4, which is no longer true after the repair, so it is restated for the current division.",
+    "variant": "The witness reading and resolution described 51:5b-d as contained in line 51.4, which the repair has separated and joined with 51:5a under 51.5."
+   }
+  },
+  {
+   "id": "1En.60.4a",
+   "status": "revised",
+   "changes": {
+    "gloss": "Michael sent another angel from among the holy ones and he raised me up … Until this day lasted the day of His mercy; and He hath been merciful and long-suffering towards those who dwell on the earth.",
+    "claim": "The seer reports that an angel sent by Michael raised him and his spirit returned, for he had not been able to endure the sight of the host and the quaking of heaven; Michael asks him why he is disquieted by such a vision and tells him that until this day the day of God's mercy has lasted and He has been merciful and long-suffering towards those who dwell on the earth.",
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "for I had not been able to endure the look of this host",
+      "gloss": "for I had not been able to endure the look of this host",
+      "class": "causal",
+      "who": "the seer (Noah)"
+     }
+    ]
+   },
+   "reasons": {
+    "gloss": "The gloss was empty; for 1 Enoch, held only in English, the gloss reproduces the English excerpt, as in the other 1 Enoch passages.",
+    "claim": "The summary omitted the seer's recovery and its stated cause in 60.4 and Michael's question in the separated verse 60.5.",
+    "purposes": "The causal clause of 60.4 explaining why the seer had to be raised was not recorded."
+   }
+  },
+  {
+   "id": "1En.76.5a",
+   "status": "revised",
+   "changes": {
+    "gloss": "the first wind from those portals, called the east wind … through the middle portal next to it there come forth fragrant smells … from the middle portal come in a direct direction health and rain and dew and prosperity … come forth drought and desolation, and burning and destruction."
+   },
+   "reasons": {
+    "gloss": "The gloss was empty; for 1 Enoch, held only in English, the gloss reproduces the English excerpt, as in the other 1 Enoch passages."
+   }
+  },
+  {
+   "id": "1En.90.39a",
+   "status": "revised",
+   "changes": {
+    "end": "1En.90.42",
+    "gloss": "This is the vision which I saw while I slept, and I awoke and blessed the Lord of righteousness … for everything shall come and be fulfilled, and all the deeds of men in their order were shown to me.",
+    "claim": "Enoch states that he slept in the midst of the white bulls and awoke and saw everything; that this is the vision he saw in sleep, and he awoke, blessed the Lord of righteousness and gave Him glory; that he wept greatly and without restraint because everything shall come and be fulfilled and all men's deeds in their order had been shown to him; and that on that night he remembered the first dream and wept and was troubled because he had seen that vision.",
+    "purposes": [
+     {
+      "marker": "other",
+      "heb": "for everything shall come and be fulfilled, and all the deeds of men in their order were shown to me.",
+      "gloss": "for everything shall come and be fulfilled, and all the deeds of men in their order were shown to me.",
+      "class": "causal",
+      "who": "Enoch"
+     },
+     {
+      "marker": "other",
+      "heb": "because of it I wept and was troubled--because I had seen that vision.'",
+      "gloss": "because of it I wept and was troubled--because I had seen that vision.'",
+      "class": "causal",
+      "who": "Enoch"
+     }
+    ]
+   },
+   "reasons": {
+    "end": "The repair inserted the restored key 91.14 at the head of the chapter 91 block, directly after 90.42, and the range was wrongly extended to it; 91.14 belongs to the Apocalypse of Weeks (the ninth week, following 91.13 in 1En.91.13a), so this passage should end at 1En.90.42, the close of the dream vision, and the text file's key 91.14 should be moved after 91.13.",
+    "gloss": "The gloss was empty; for 1 Enoch, held only in English, the gloss reproduces the English excerpt, as in the other 1 Enoch passages.",
+    "claim": "The summary omitted 90.39 (Enoch slept among the bulls and awoke), the glory given to God in 90.40 and the weeping and trouble over the first dream in 90.42, of which it gave only the remembrance.",
+    "purposes": "Both causal entries had empty glosses, which for 1 Enoch reproduce the English excerpt."
+   }
+  },
+  {
+   "id": "1En.93.1a",
+   "status": "revised",
+   "changes": {
+    "gloss": "Enoch both gave and began to recount from the books. And Enoch said: 'Concerning the children of righteousness and concerning the elect of the world, And concerning the plant of uprightness, I will speak these things, Yea, I Enoch will declare (them) unto you, my sons: According to that which appeared to me in the heavenly vision, And which I have known through the word of the holy angels, And have learnt from the heavenly tablets.",
+    "claim": "The narrator states that Enoch gave and began to recount from the books; Enoch says he will declare to his sons, concerning the children of righteousness, the elect of the world and the plant of uprightness, what appeared to him in the heavenly vision, what he knew through the word of the holy angels and what he learnt from the heavenly tablets.",
+    "flag": null
+   },
+   "reasons": {
+    "gloss": "The gloss was empty; for 1 Enoch, held only in English, the gloss reproduces the English excerpt, as in the other 1 Enoch passages.",
+    "claim": "The summary omitted 'the elect of the world' among the subjects Enoch announces in 93.2.",
+    "flag": "The merged 93.2 line named in the flag has been restored under its own key and the range already ends at 93.2, so no uncertainty remains."
+   }
+  },
+  {
+   "id": "Bel.1.33a",
+   "status": "revised",
+   "changes": {
+    "heb": "καὶ ἦν Ἁμβακοὺμ ὁ προφήτης ἐν τῇ Ἰουδαίᾳ…Ἀπένεγκε τὸ ἄριστον ὃ ἔχεις εἰς Βαβυλῶνα τῷ Δανιὴλ εἰς τὸν λάκκον τῶν λεόντων.…Κύριε, Βαβυλῶνα οὐχ ἑώρακα, καὶ τὸν λάκκον οὐ γινώσκω.",
+    "claim": "The narrator states that Habakkuk the prophet in Judea had cooked a meal for the reapers; the angel of the Lord told him to take it to Daniel in the lions' pit in Babylon, Habakkuk replied that he had never seen Babylon nor knew the pit, and the angel took him by the crown, carried him by the hair of his head and, with the rush of his breath, set him in Babylon above the pit.",
+    "flag": null
+   },
+   "reasons": {
+    "heb": "The excerpt reproduced the misprint ὁ ἔχεις, which the repaired original now reads as the relative ὃ ἔχεις.",
+    "claim": "Verse 1.36, now completed from Brenton's Greek, adds that the angel set Habakkuk over the pit by the rush of his breath (ἐν τῷ ῥοίζῳ τοῦ πνεύματος αὐτοῦ), which the summary omitted; the end remains Bel.1.36 because 1.36 closes the transport of Habakkuk and 1.37 opens a new speech at the pit.",
+    "flag": "The break-off of 1.36 and the lack of 1.37-42 have been repaired, and verses 1.37-42 are now analysed in the new passages Bel.1.37a and Bel.1.40a, so the flag no longer applies."
+   }
+  }
+ ],
+ "new": [
+  {
+   "id": "Bel.1.37a",
+   "ref": "Bel.1.37",
+   "end": "Bel.1.39",
+   "heb": "Δανιὴλ, Δανιὴλ, λάβε τὸ ἄριστον ὃ ἀπέστειλέ σοι ὁ Θεός. … ἐμνήσθης γάρ μου ὁ Θεὸς, καὶ οὐκ ἐγκατέλιπες τοὺς ἀγαπῶντάς σε.",
+   "gloss": "Daniel, Daniel, take the meal which God has sent you … for you have remembered me, O God, and you have not forsaken those who love you",
+   "claim": "The narrator states that Habakkuk cried out to Daniel to take the meal that God had sent him; Daniel says that God has remembered him and has not forsaken those who love him; Daniel rose and ate, and the angel at once restored Habakkuk to his own place.",
+   "speaker": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "addressee": "readers",
+   "evaluations": [
+    {
+     "evaluator": "Daniel",
+     "of": "God",
+     "ref": "Bel.1.38",
+     "note": "has remembered him and does not forsake those who love him"
+    }
+   ],
+   "subject": [
+    "god_purposes",
+    "history_geography"
+   ],
+   "topics": [
+    "food",
+    "remembrance",
+    "angel",
+    "transport"
+   ],
+   "keyTerms": [
+    {
+     "lemma": "ἄριστον",
+     "gloss": "meal"
+    },
+    {
+     "lemma": "μιμνῄσκομαι",
+     "gloss": "remember"
+    },
+    {
+     "lemma": "ἐγκαταλείπω",
+     "gloss": "forsake"
+    }
+   ],
+   "form": {
+    "label": "narrative with dialogue",
+    "criterion": "καί-chain with quoted call and reply"
+   },
+   "setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon). Daniel is in the lions' pit; Habakkuk has been carried there from Judea.",
+   "purposes": [],
+   "priority": null,
+   "links": [
+    {
+     "ref": "Bel.1.34",
+     "type": "back_reference",
+     "note": "τὸ ἄριστον ὃ ἀπέστειλέ σοι ὁ Θεός: the meal the angel ordered Habakkuk to carry to Daniel (Ἀπένεγκε τὸ ἄριστον ὃ ἔχεις … τῷ Δανιὴλ) is delivered",
+     "to": [
+      "Bel.1.33a"
+     ]
+    }
+   ],
+   "divergence": "In 1.38 the English held reads 'them that seek thee and love thee', with two verbs, where the Greek held has only τοὺς ἀγαπῶντάς σε ('those who love you').",
+   "metaCandidate": null,
+   "ambiguity": null,
+   "flag": {
+    "reason": "The Greek of 1.37-39 is supplied from Brenton's Septuagint, not Swete. In 1.39 'ὁ δὲ ἄγγελος τοῦ ἀπεκατέστησε' has an article without its noun (the English reads 'the angel of the Lord'), and 'δανιὴλ' is printed in lower case; both appear to be faults of the digitized text and have not been verified against a printed edition."
+   },
+   "wave": "dc",
+   "formFamily": "Narrative",
+   "book": "Bel",
+   "kind": {
+    "form": "narrative",
+    "content": "prayer",
+    "also": "",
+    "fulfils": "",
+    "basis": "Habakkuk delivers the meal; Daniel addresses God, who has remembered him; Habakkuk is returned",
+    "nofit": ""
+   },
+   "meta": []
+  },
+  {
+   "id": "Bel.1.40a",
+   "ref": "Bel.1.40",
+   "end": "Bel.1.42",
+   "heb": "μέγας εἶ, Κύριε ὁ Θεὸς τοῦ Δανιὴλ, καὶ οὐκ ἔστιν ἄλλος πλὴν σοῦ.",
+   "gloss": "Great are you, Lord, the God of Daniel, and there is no other besides you",
+   "claim": "The narrator states that on the seventh day the king came to mourn Daniel, looked into the pit and saw Daniel sitting there; the king cried out with a loud voice that the Lord God of Daniel is great and there is no other besides him, drew Daniel out, and threw into the pit those responsible for Daniel's intended destruction, who were devoured at once before him.",
+   "speaker": {
+    "type": "human",
+    "name": "the king (Cyrus)",
+    "mediator": null
+   },
+   "addressee": "the Lord God of Daniel",
+   "evaluations": [
+    {
+     "evaluator": "the king",
+     "of": "the Lord God of Daniel",
+     "ref": "Bel.1.41",
+     "note": "great; there is no other besides him"
+    }
+   ],
+   "subject": [
+    "god_nature",
+    "history_geography"
+   ],
+   "topics": [
+    "confession",
+    "lion",
+    "pit",
+    "retribution"
+   ],
+   "keyTerms": [
+    {
+     "lemma": "μέγας",
+     "gloss": "great"
+    },
+    {
+     "lemma": "ἄλλος",
+     "gloss": "other"
+    },
+    {
+     "lemma": "ἀπώλεια",
+     "gloss": "destruction"
+    }
+   ],
+   "form": {
+    "label": "narrative with direct speech",
+    "criterion": "quoted exclamation"
+   },
+   "setting": "Babylon under Cyrus the Persian; the temple of the idol Bel and later a dragon worshipped by the Babylonians (Theodotion Bel and the Dragon).",
+   "purposes": [],
+   "priority": null,
+   "links": [
+    {
+     "ref": "Bel.1.18",
+     "type": "back_reference",
+     "note": "the king's 'μέγας εἶ, Κύριε ὁ Θεὸς τοῦ Δανιὴλ, καὶ οὐκ ἔστιν ἄλλος' answers his earlier 'Μέγας εἶ, Βήλ, καὶ οὐκ ἔστιν παρὰ σοὶ δόλος'",
+     "to": [
+      "Bel.1.16a"
+     ]
+    },
+    {
+     "ref": "Dan.6.25",
+     "type": "callback",
+     "note": "the accusers are cast into the lions' pit and devoured (Dan 6:25 וּלְגֹב אַרְיָוָתָא רְמוֹ אִנּוּן; here ἐνέβαλεν εἰς τὸν λάκκον … κατεβρώθησαν)",
+     "to": [
+      "Dan.6.24a"
+     ]
+    }
+   ],
+   "divergence": null,
+   "metaCandidate": null,
+   "ambiguity": null,
+   "flag": {
+    "reason": "The Greek of 1.40-42 is supplied from Brenton's Septuagint, not Swete; the English held for 1.41 lacks the pronoun ('Great art Lord God of Daniel')."
+   },
+   "wave": "dc",
+   "formFamily": "Narrative",
+   "book": "Bel",
+   "kind": {
+    "form": "narrative",
+    "content": "confession",
+    "also": "",
+    "fulfils": "",
+    "basis": "the king finds Daniel alive, confesses the God of Daniel, and the accusers are devoured",
+    "nofit": ""
+   },
+   "meta": []
+  }
+ ]
+}

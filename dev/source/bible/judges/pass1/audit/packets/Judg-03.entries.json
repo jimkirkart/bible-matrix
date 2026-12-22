@@ -1,0 +1,3865 @@
+[
+{
+"id": "Judg.13.1a",
+"ref": "Judg.13.1",
+"end": "Judg.13.1",
+"heb": "וַיֹּסִפוּ בְּנֵי יִשְׂרָאֵל לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה וַיִּתְּנֵם יְהוָה בְּיַד־פְּלִשְׁתִּים אַרְבָּעִים שָׁנָה",
+"gloss": "And the sons of Israel again did the evil in the eyes of YHWH, and YHWH gave them into the hand of the Philistines forty years",
+"claim": "The narrator states that Israel again did evil in YHWH's eyes and YHWH gave them into the hand of the Philistines for forty years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.13.1",
+"note": "did the evil in the eyes of YHWH"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "framework formula",
+"criterion": "recurring wayyiqtol formula of apostasy and handing over"
+},
+"setting": "Israel, period of Philistine rule",
+"links": [
+{
+"ref": "Judg.10.6",
+"type": "formula",
+"note": "shares וַיֹּסִפוּ בְּנֵי יִשְׂרָאֵל לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה",
+"to": [
+"Judg.10.6a"
+]
+},
+{
+"ref": "Judg.4.1",
+"type": "formula",
+"note": "same formula",
+"to": [
+"Judg.4.1a"
+]
+}
+],
+"metaCandidate": "Philistine presence in southern Levant (Iron I; Medinet Habu Sea Peoples reliefs)",
+"keyTerms": [
+{
+"lemma": "רַע",
+"gloss": "evil"
+},
+{
+"lemma": "נָתַן בְּיַד",
+"gloss": "give into hand"
+}
+]
+},
+{
+"id": "Judg.13.2a",
+"ref": "Judg.13.2",
+"end": "Judg.13.2",
+"heb": "וּשְׁמוֹ מָנוֹחַ וְאִשְׁתּוֹ עֲקָרָה וְלֹא יָלָדָה",
+"gloss": "and his name was Manoah, and his wife was barren and had not borne",
+"claim": "The narrator introduces Manoah of Zorah, of the family of the Danites, whose wife was barren.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי אִישׁ introduction of a new figure with nominal clauses"
+},
+"setting": "Zorah in the territory of Dan, under Philistine domination",
+"keyTerms": [
+{
+"lemma": "עֲקָרָה",
+"gloss": "barren"
+}
+]
+},
+{
+"id": "Judg.13.3a",
+"ref": "Judg.13.3",
+"end": "Judg.13.5",
+"heb": "הִנֵּה־נָא אַתְּ־עֲקָרָה וְלֹא יָלַדְתְּ וְהָרִית וְיָלַדְתְּ בֵּן … וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ כִּי־נְזִיר אֱלֹהִים יִהְיֶה הַנַּעַר מִן־הַבָּטֶן וְהוּא יָחֵל לְהוֹשִׁיעַ אֶת־יִשְׂרָאֵל מִיַּד פְּלִשְׁתִּים",
+"gloss": "Behold now, you are barren and have not borne, but you will conceive and bear a son … and a razor shall not go up on his head, for a Nazirite of God the boy shall be from the womb, and he will begin to save Israel from the hand of the Philistines",
+"claim": "The messenger of YHWH tells the barren woman that she will conceive and bear a son, that she must avoid wine, strong drink and anything unclean, that no razor shall touch his head because he will be a Nazirite of God from the womb, and that he will begin to save Israel from the Philistines.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Manoah's wife",
+"subject": [
+"god_purposes",
+"law",
+"history_geography"
+],
+"form": {
+"label": "annunciation",
+"criterion": "appearance of a divine messenger with birth announcement (הִנֵּה ... וְהָרִית וְיָלַדְתְּ בֵּן) and prohibitions"
+},
+"setting": "Zorah in the territory of Dan, under Philistine domination",
+"links": [
+{
+"ref": "Num.6.3",
+"type": "repetition",
+"note": "abstention מִיַּיִן וְשֵׁכָר",
+"to": [
+"Num.6.3a"
+]
+},
+{
+"ref": "Num.6.5",
+"type": "repetition",
+"note": "no razor on the head (תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ), נְזִיר",
+"to": [
+"Num.6.5a"
+]
+},
+{
+"ref": "1Sam.1.11",
+"type": "repetition",
+"note": "shares וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ",
+"to": [
+"1Sam.1.9a"
+]
+},
+{
+"ref": "Gen.16.11",
+"type": "formula",
+"note": "annunciation הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן",
+"to": [
+"Gen.16.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָזִיר",
+"gloss": "Nazirite"
+},
+{
+"lemma": "מוֹרָה",
+"gloss": "razor"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "unclean"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Judg.13.3a -> Num.6.5: נְזִיר"
+]
+},
+{
+"id": "Judg.13.6a",
+"ref": "Judg.13.6",
+"end": "Judg.13.7",
+"heb": "אִישׁ הָאֱלֹהִים בָּא אֵלַי וּמַרְאֵהוּ כְּמַרְאֵה מַלְאַךְ הָאֱלֹהִים נוֹרָא מְאֹד … כִּי־נְזִיר אֱלֹהִים יִהְיֶה הַנַּעַר מִן־הַבֶּטֶן עַד־יוֹם מוֹתוֹ",
+"gloss": "A man of God came to me, and his appearance was like the appearance of the messenger of God, very fearsome … for a Nazirite of God the boy shall be from the womb to the day of his death",
+"claim": "Manoah's wife reports to him that a man of God whose appearance was like the messenger of God, very fearsome, told her she would bear a son who would be a Nazirite of God from the womb to the day of his death; she did not ask his origin or name.",
+"speaker": {
+"type": "human",
+"name": "Manoah's wife",
+"mediator": null
+},
+"addressee": "Manoah",
+"evaluations": [
+{
+"evaluator": "Manoah's wife",
+"of": "the visitor",
+"ref": "Judg.13.6",
+"note": "אִישׁ הָאֱלֹהִים ... נוֹרָא מְאֹד, a man of God, very fearsome"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "report speech",
+"criterion": "direct speech retelling an earlier speech with variation"
+},
+"setting": "Zorah in the territory of Dan, under Philistine domination",
+"links": [
+{
+"ref": "Judg.13.5",
+"type": "repetition",
+"note": "repeats הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן ... כִּי־נְזִיר אֱלֹהִים יִהְיֶה הַנַּעַר מִן־הַבֶּטֶן, adding עַד־יוֹם מוֹתוֹ and omitting the razor and deliverance",
+"to": [
+"Judg.13.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אִישׁ הָאֱלֹהִים",
+"gloss": "man of God"
+},
+{
+"lemma": "נוֹרָא",
+"gloss": "fearsome"
+},
+{
+"lemma": "נָזִיר",
+"gloss": "Nazirite"
+}
+]
+},
+{
+"id": "Judg.13.8a",
+"ref": "Judg.13.8",
+"end": "Judg.13.11",
+"heb": "בִּי אֲדוֹנָי אִישׁ הָאֱלֹהִים אֲשֶׁר שָׁלַחְתָּ יָבוֹא־נָא עוֹד אֵלֵינוּ וְיוֹרֵנוּ מַה־נַּעֲשֶׂה לַנַּעַר הַיּוּלָּד וַיִּשְׁמַע הָאֱלֹהִים בְּקוֹל מָנוֹחַ",
+"gloss": "Please, my Lord, the man of God whom you sent, let him come again to us and teach us what we shall do for the boy to be born; and God listened to the voice of Manoah",
+"claim": "Manoah prays that the man of God return to teach them what to do for the boy; the narrator states that God heard Manoah, the messenger came again to the woman in the field, and Manoah followed her and the man confirmed he was the one who had spoken.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain framing a prayer and dialogue"
+},
+"setting": "Zorah; a field",
+"keyTerms": [
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+},
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Judg.13.12a",
+"ref": "Judg.13.12",
+"end": "Judg.13.14",
+"heb": "מַה־יִּהְיֶה מִשְׁפַּט־הַנַּעַר וּמַעֲשֵׂהוּ … מִכֹּל אֲשֶׁר־אָמַרְתִּי אֶל־הָאִשָּׁה תִּשָּׁמֵר … כֹּל אֲשֶׁר־צִוִּיתִיהָ תִּשְׁמֹר",
+"gloss": "What will be the rule of the boy and his work? … 'Of all that I said to the woman let her beware … all that I commanded her let her keep'",
+"claim": "Manoah asks what the boy's manner of life and work will be; the messenger of YHWH answers that the woman must keep all he said: nothing from the vine, no wine or strong drink, nothing unclean.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Manoah",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question and answer with prohibitions (לֹא/אַל + yiqtol)"
+},
+"setting": "field near Zorah",
+"links": [
+{
+"ref": "Num.6.4",
+"type": "repetition",
+"note": "מִכֹּל אֲשֶׁר יֵעָשֶׂה מִגֶּפֶן הַיַּיִן ... לֹא יֹאכֵל",
+"to": [
+"Num.6.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "rule / custom"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+}
+]
+},
+{
+"id": "Judg.13.15a",
+"ref": "Judg.13.15",
+"end": "Judg.13.18",
+"heb": "נַעְצְרָה־נָּא אוֹתָךְ … אִם־תַּעֲשֶׂה עֹלָה לַיהוָה תַּעֲלֶנָּה כִּי לֹא־יָדַע מָנוֹחַ כִּי־מַלְאַךְ יְהוָה הוּא … לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי וְהוּא־פֶלִאי",
+"gloss": "Let us detain you … 'if you make a burnt offering, to YHWH offer it', for Manoah did not know that he was the messenger of YHWH … 'Why is this, that you ask for my name? And it is wonderful'",
+"claim": "Manoah offers to prepare a kid; the messenger refuses to eat but tells him to offer any burnt offering to YHWH (the narrator notes Manoah did not know he was the messenger of YHWH); asked his name so they may honour him, the messenger asks why he asks, saying his name is wonderful.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Manoah",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "dialogue",
+"criterion": "exchange of direct speech with narrator's כִּי parenthesis"
+},
+"setting": "field near Zorah",
+"links": [
+{
+"ref": "Gen.32.30",
+"type": "repetition",
+"note": "refusal of a name: לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי",
+"to": [
+"Gen.32.26a"
+]
+}
+],
+"divergence": "13.17 ketiv דבריך (plural 'your words'), qere דְבָרְךָ (singular).",
+"flag": {
+"reason": "Ketiv/qere in 13.17 unverified at this stage."
+},
+"keyTerms": [
+{
+"lemma": "פֶּלִאי",
+"gloss": "wonderful"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+}
+]
+},
+{
+"id": "Judg.13.19a",
+"ref": "Judg.13.19",
+"end": "Judg.13.21",
+"heb": "וּמַפְלִא לַעֲשׂוֹת וּמָנוֹחַ וְאִשְׁתּוֹ רֹאִים … וַיַּעַל מַלְאַךְ־יְהוָה בְּלַהַב הַמִּזְבֵּחַ … אָז יָדַע מָנוֹחַ כִּי־מַלְאַךְ יְהוָה הוּא",
+"gloss": "and one doing wonderfully, and Manoah and his wife were watching … and the messenger of YHWH went up in the flame of the altar … then Manoah knew that he was the messenger of YHWH",
+"claim": "The narrator states that Manoah offered the kid and grain offering on the rock to YHWH, that the messenger of YHWH ascended in the altar flame as Manoah and his wife watched and fell on their faces, and that he did not appear again, whereupon Manoah knew he was the messenger of YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "a rock near Zorah",
+"links": [
+{
+"ref": "Judg.6.21",
+"type": "callback",
+"note": "messenger and offering consumed on the rock (הַצּוּר) with Gideon",
+"to": [
+"Judg.6.20a"
+]
+},
+{
+"ref": "Judg.13.18",
+"type": "callback",
+"note": "וּמַפְלִא echoes פֶלִאי",
+"to": [
+"Judg.13.15a"
+]
+}
+],
+"flag": {
+"reason": "The subject of וּמַפְלִא לַעֲשׂוֹת is unstated (YHWH or the messenger); the clause is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "פָּלָא",
+"gloss": "do wonders"
+},
+{
+"lemma": "לַהַב",
+"gloss": "flame"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Judg.13.22a",
+"ref": "Judg.13.22",
+"end": "Judg.13.23",
+"heb": "מוֹת נָמוּת כִּי אֱלֹהִים רָאִינוּ … לוּ חָפֵץ יְהוָה לַהֲמִיתֵנוּ לֹא־לָקַח מִיָּדֵנוּ עֹלָה וּמִנְחָה",
+"gloss": "We shall surely die, for we have seen God … If YHWH had desired to kill us, he would not have taken from our hand burnt offering and grain offering",
+"claim": "Manoah says they will surely die because they have seen God; his wife reasons that if YHWH wished to kill them he would not have accepted their offerings, shown them these things, or announced this to them.",
+"speaker": {
+"type": "human",
+"name": "Manoah's wife",
+"mediator": null
+},
+"addressee": "Manoah",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "assertion with כִּי reason, answered by unreal conditional (לוּ)"
+},
+"setting": "near Zorah",
+"links": [
+{
+"ref": "Judg.6.22",
+"type": "callback",
+"note": "fear after seeing the messenger of YHWH (Gideon)",
+"to": [
+"Judg.6.20a"
+]
+}
+],
+"ambiguity": "Manoah calls the one seen אֱלֹהִים after the narrator has identified him as the messenger of YHWH.",
+"keyTerms": [
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "desire"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "grain offering"
+}
+]
+},
+{
+"id": "Judg.13.24a",
+"ref": "Judg.13.24",
+"end": "Judg.13.25",
+"heb": "וַתִּקְרָא אֶת־שְׁמוֹ שִׁמְשׁוֹן וַיִּגְדַּל הַנַּעַר וַיְבָרְכֵהוּ יְהוָה וַתָּחֶל רוּחַ יְהוָה לְפַעֲמוֹ בְּמַחֲנֵה־דָן",
+"gloss": "and she called his name Samson, and the boy grew and YHWH blessed him, and the spirit of YHWH began to impel him in Mahaneh-dan",
+"claim": "The narrator states that the woman bore a son named Samson, that YHWH blessed him as he grew, and that the spirit of YHWH began to stir him in Mahaneh-dan between Zorah and Eshtaol.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Mahaneh-dan between Zorah and Eshtaol",
+"links": [
+{
+"ref": "Judg.18.12",
+"type": "callback",
+"note": "place name מַחֲנֵה־דָן",
+"to": [
+"Judg.18.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "פָּעַם",
+"gloss": "impel"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Judg.14.1a",
+"ref": "Judg.14.1",
+"end": "Judg.14.3",
+"heb": "אִשָּׁה רָאִיתִי בְתִמְנָתָה מִבְּנוֹת פְּלִשְׁתִּים … הַאֵין בִּבְנוֹת אַחֶיךָ וּבְכָל־עַמִּי אִשָּׁה כִּי־אַתָּה הוֹלֵךְ לָקַחַת אִשָּׁה מִפְּלִשְׁתִּים הָעֲרֵלִים … כִּי־הִיא יָשְׁרָה בְעֵינָי",
+"gloss": "A woman I have seen in Timnah of the daughters of the Philistines … Is there no woman among the daughters of your brothers and in all my people, that you go to take a wife from the uncircumcised Philistines? … for she is right in my eyes",
+"claim": "Samson asks his parents to take for him a Philistine woman from Timnah; they object that he should marry among his own people rather than the uncircumcised Philistines; he insists because she is right in his eyes.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "his father and mother",
+"evaluations": [
+{
+"evaluator": "Samson's parents",
+"of": "the Philistines",
+"ref": "Judg.14.3",
+"note": "הָעֲרֵלִים, the uncircumcised"
+},
+{
+"evaluator": "Samson",
+"of": "the Timnite woman",
+"ref": "Judg.14.3",
+"note": "יָשְׁרָה בְעֵינָי, right in my eyes"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "Timnah and Samson's home",
+"links": [
+{
+"ref": "Judg.17.6",
+"type": "repetition",
+"note": "evaluation by one's own eyes: הַיָּשָׁר בְּעֵינָיו",
+"to": [
+"Judg.17.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "woman / wife"
+},
+{
+"lemma": "עָרֵל",
+"gloss": "uncircumcised"
+},
+{
+"lemma": "יָשַׁר",
+"gloss": "be right"
+}
+]
+},
+{
+"id": "Judg.14.4a",
+"ref": "Judg.14.4",
+"end": "Judg.14.4",
+"heb": "וְאָבִיו וְאִמּוֹ לֹא יָדְעוּ כִּי מֵיְהוָה הִיא כִּי־תֹאֲנָה הוּא־מְבַקֵּשׁ מִפְּלִשְׁתִּים וּבָעֵת הַהִיא פְּלִשְׁתִּים מֹשְׁלִים בְּיִשְׂרָאֵל",
+"gloss": "And his father and his mother did not know that it was from YHWH, for an occasion he was seeking from the Philistines; and at that time the Philistines were ruling over Israel",
+"claim": "The narrator states that Samson's parents did not know that the matter was from YHWH, who was seeking an occasion against the Philistines, at a time when the Philistines ruled Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrator's aside",
+"criterion": "disjunctive clause (waw + subject) with כִּי explanations"
+},
+"setting": "period of Philistine rule over Israel",
+"ambiguity": "The subject of הוּא־מְבַקֵּשׁ may be YHWH or Samson.",
+"keyTerms": [
+{
+"lemma": "תֹּאֲנָה",
+"gloss": "occasion / pretext"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "מָשַׁל",
+"gloss": "rule"
+}
+]
+},
+{
+"id": "Judg.14.5a",
+"ref": "Judg.14.5",
+"end": "Judg.14.7",
+"heb": "וְהִנֵּה כְּפִיר אֲרָיוֹת שֹׁאֵג לִקְרָאתוֹ וַתִּצְלַח עָלָיו רוּחַ יְהוָה וַיְשַׁסְּעֵהוּ כְּשַׁסַּע הַגְּדִי וּמְאוּמָה אֵין בְּיָדוֹ",
+"gloss": "and behold a young lion roaring to meet him; and the spirit of YHWH rushed upon him and he tore it as one tears a kid, and nothing was in his hand",
+"claim": "The narrator states that near the vineyards of Timnah a young lion roared at Samson, the spirit of YHWH rushed upon him and he tore it apart barehanded, telling his parents nothing, and he spoke with the woman, who pleased him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "vineyards of Timnah",
+"keyTerms": [
+{
+"lemma": "צָלַח",
+"gloss": "rush upon"
+},
+{
+"lemma": "שִׁסַּע",
+"gloss": "tear"
+},
+{
+"lemma": "כְּפִיר",
+"gloss": "young lion"
+}
+]
+},
+{
+"id": "Judg.14.8a",
+"ref": "Judg.14.8",
+"end": "Judg.14.9",
+"heb": "וְהִנֵּה עֲדַת דְּבוֹרִים בִּגְוִיַּת הָאַרְיֵה וּדְבָשׁ … וְלֹא־הִגִּיד לָהֶם כִּי מִגְּוִיַּת הָאַרְיֵה רָדָה הַדְּבָשׁ",
+"gloss": "and behold a swarm of bees in the carcass of the lion, and honey … and he did not tell them that from the carcass of the lion he had scraped the honey",
+"claim": "The narrator states that Samson later found bees and honey in the lion's carcass, scraped it out and ate, and gave some to his parents without telling them it came from the carcass.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "road to Timnah",
+"keyTerms": [
+{
+"lemma": "גְּוִיָּה",
+"gloss": "carcass"
+},
+{
+"lemma": "דְּבַשׁ",
+"gloss": "honey"
+},
+{
+"lemma": "רָדָה",
+"gloss": "scrape out"
+}
+]
+},
+{
+"id": "Judg.14.10a",
+"ref": "Judg.14.10",
+"end": "Judg.14.11",
+"heb": "וַיַּעַשׂ שָׁם שִׁמְשׁוֹן מִשְׁתֶּה כִּי כֵּן יַעֲשׂוּ הַבַּחוּרִים",
+"gloss": "and Samson made there a feast, for so the young men used to do",
+"claim": "The narrator states that Samson held a feast at Timnah as was the custom of young men, and thirty companions were brought to be with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with explanatory כִּי and customary yiqtol"
+},
+"setting": "Timnah, wedding feast",
+"keyTerms": [
+{
+"lemma": "מִשְׁתֶּה",
+"gloss": "feast"
+},
+{
+"lemma": "בָּחוּר",
+"gloss": "young man"
+},
+{
+"lemma": "מֵרֵעַ",
+"gloss": "companion"
+}
+]
+},
+{
+"id": "Judg.14.12a",
+"ref": "Judg.14.12",
+"end": "Judg.14.14",
+"heb": "אָחוּדָה־נָּא לָכֶם חִידָה … מֵהָאֹכֵל יָצָא מַאֲכָל וּמֵעַז יָצָא מָתוֹק",
+"gloss": "Let me propound to you a riddle … Out of the eater came forth food, and out of the strong came forth sweet",
+"claim": "Samson proposes a wager of thirty linen garments and thirty changes of clothes on a riddle to be solved within the seven feast days, and propounds: out of the eater came food, out of the strong came sweetness; they cannot solve it for three days.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "the thirty Philistine companions",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "riddle",
+"criterion": "bicolon with parallel מִן ... יָצָא clauses"
+},
+"setting": "Timnah, wedding feast",
+"keyTerms": [
+{
+"lemma": "חִידָה",
+"gloss": "riddle"
+},
+{
+"lemma": "עַז",
+"gloss": "strong"
+},
+{
+"lemma": "מָתוֹק",
+"gloss": "sweet"
+}
+]
+},
+{
+"id": "Judg.14.15a",
+"ref": "Judg.14.15",
+"end": "Judg.14.17",
+"heb": "פַּתִּי אֶת־אִישֵׁךְ וְיַגֶּד־לָנוּ אֶת־הַחִידָה פֶּן־נִשְׂרֹף אוֹתָךְ וְאֶת־בֵּית אָבִיךְ בָּאֵשׁ … רַק־שְׂנֵאתַנִי וְלֹא אֲהַבְתָּנִי",
+"gloss": "Entice your husband that he may tell us the riddle, lest we burn you and your father's house with fire … 'You only hate me and do not love me'",
+"claim": "The companions threaten Samson's wife with burning unless she entices him to reveal the riddle; she weeps, accusing him of hating her, and on the seventh day, pressed, he tells her and she tells her people.",
+"speaker": {
+"type": "human",
+"name": "the Philistine companions; Samson's wife",
+"mediator": null
+},
+"addressee": "Samson's wife; Samson",
+"evaluations": [
+{
+"evaluator": "Samson's wife",
+"of": "Samson",
+"ref": "Judg.14.16",
+"note": "רַק־שְׂנֵאתַנִי וְלֹא אֲהַבְתָּנִי, you only hate me and do not love me"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with threat speech and dialogue"
+},
+"setting": "Timnah, wedding feast",
+"divergence": "14.15 MT בַּיּוֹם הַשְּׁבִיעִי; LXX and Syriac read 'the fourth day'.",
+"flag": {
+"reason": "The seventh-day reading in 14.15 conflicts with 14.17's seven days of weeping; final הֲלֹא in 14.15 is syntactically obscure (possibly read הֲלֹם). Divergence unverified."
+},
+"keyTerms": [
+{
+"lemma": "פָּתָה",
+"gloss": "entice"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Judg.14.18a",
+"ref": "Judg.14.18",
+"end": "Judg.14.18",
+"heb": "מַה־מָּתוֹק מִדְּבַשׁ וּמֶה עַז מֵאֲרִי … לוּלֵא חֲרַשְׁתֶּם בְּעֶגְלָתִי לֹא מְצָאתֶם חִידָתִי",
+"gloss": "What is sweeter than honey, and what is stronger than a lion? … If you had not ploughed with my heifer, you would not have found my riddle",
+"claim": "The men of the city answer the riddle before sunset on the seventh day: honey and a lion; Samson replies that they would not have found it had they not ploughed with his heifer.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "the men of the city",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "comparative rhetorical questions answered by an unreal conditional (לוּלֵא) in parallel cola"
+},
+"setting": "Timnah, seventh day of the feast",
+"priority": {
+"kind": "ranking",
+"heb": "מַה־מָּתוֹק מִדְּבַשׁ וּמֶה עַז מֵאֲרִי",
+"note": "comparatives asking what is sweeter than honey and stronger than a lion"
+},
+"keyTerms": [
+{
+"lemma": "חָרַשׁ",
+"gloss": "plough"
+},
+{
+"lemma": "עֶגְלָה",
+"gloss": "heifer"
+},
+{
+"lemma": "מָתוֹק",
+"gloss": "sweet"
+}
+]
+},
+{
+"id": "Judg.14.19a",
+"ref": "Judg.14.19",
+"end": "Judg.14.20",
+"heb": "וַתִּצְלַח עָלָיו רוּחַ יְהוָה וַיֵּרֶד אַשְׁקְלוֹן וַיַּךְ מֵהֶם שְׁלֹשִׁים אִישׁ … וַתְּהִי אֵשֶׁת שִׁמְשׁוֹן לְמֵרֵעֵהוּ",
+"gloss": "and the spirit of YHWH rushed upon him and he went down to Ashkelon and struck of them thirty men … and Samson's wife became his companion's",
+"claim": "The narrator states that the spirit of YHWH rushed on Samson, he killed thirty men at Ashkelon to pay the wager, went home in anger, and his wife was given to his companion.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Ashkelon; Timnah",
+"metaCandidate": "Ashkelon (Philistine pentapolis; excavations)",
+"keyTerms": [
+{
+"lemma": "צָלַח",
+"gloss": "rush upon"
+},
+{
+"lemma": "חָרָה אַף",
+"gloss": "anger burned"
+}
+]
+},
+{
+"id": "Judg.15.1a",
+"ref": "Judg.15.1",
+"end": "Judg.15.3",
+"heb": "וְלֹא־נְתָנוֹ אָבִיהָ לָבוֹא … הֲלֹא אֲחֹתָהּ הַקְּטַנָּה טוֹבָה מִמֶּנָּה … נִקֵּיתִי הַפַּעַם מִפְּלִשְׁתִּים כִּי־עֹשֶׂה אֲנִי עִמָּם רָעָה",
+"gloss": "and her father did not let him come in … 'Is not her younger sister better than she?' … 'I am innocent this time of the Philistines when I do them harm'",
+"claim": "At wheat harvest Samson comes to his wife with a kid, but her father refuses him, saying he thought Samson hated her and gave her to his companion, offering instead her younger sister as better; Samson declares himself blameless toward the Philistines for the harm he will do them.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "the Philistines (her father's household)",
+"evaluations": [
+{
+"evaluator": "Samson",
+"of": "himself",
+"ref": "Judg.15.3",
+"note": "נִקֵּיתִי, I am innocent"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "Timnah at wheat harvest",
+"priority": {
+"kind": "ranking",
+"heb": "הֲלֹא אֲחֹתָהּ הַקְּטַנָּה טוֹבָה מִמֶּנָּה",
+"note": "the father ranks the younger sister as better than the elder"
+},
+"keyTerms": [
+{
+"lemma": "נָקָה",
+"gloss": "be innocent"
+},
+{
+"lemma": "רָעָה",
+"gloss": "harm"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+}
+]
+},
+{
+"id": "Judg.15.4a",
+"ref": "Judg.15.4",
+"end": "Judg.15.5",
+"heb": "וַיִּלְכֹּד שְׁלֹשׁ־מֵאוֹת שׁוּעָלִים … וַיְשַׁלַּח בְּקָמוֹת פְּלִשְׁתִּים וַיַּבְעֵר מִגָּדִישׁ וְעַד־קָמָה וְעַד־כֶּרֶם זָיִת",
+"gloss": "and he caught three hundred foxes … and he sent them into the standing grain of the Philistines and burned from shock to standing grain to vineyard and olive",
+"claim": "The narrator states that Samson tied three hundred foxes tail to tail with torches and burned the Philistines' sheaves, standing grain, vineyards and olive groves.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Philistine fields",
+"keyTerms": [
+{
+"lemma": "שׁוּעָל",
+"gloss": "fox / jackal"
+},
+{
+"lemma": "לַפִּיד",
+"gloss": "torch"
+}
+]
+},
+{
+"id": "Judg.15.6a",
+"ref": "Judg.15.6",
+"end": "Judg.15.8",
+"heb": "וַיִּשְׂרְפוּ אוֹתָהּ וְאֶת־אָבִיהָ בָּאֵשׁ … אִם־תַּעֲשׂוּן כָּזֹאת כִּי אִם־נִקַּמְתִּי בָכֶם וְאַחַר אֶחְדָּל",
+"gloss": "and they burned her and her father with fire … 'If you do like this, surely I will be avenged on you, and after that I will cease'",
+"claim": "The Philistines, learning Samson acted because his father-in-law gave his wife away, burn her and her father; Samson vows vengeance, strikes them hip and thigh, and goes to dwell in the cleft of the rock of Etam.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "the Philistines",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with oath-like conditional speech"
+},
+"setting": "Timnah; rock of Etam",
+"links": [
+{
+"ref": "Judg.14.15",
+"type": "callback",
+"note": "the threatened burning בָּאֵשׁ of her and her father's house is carried out",
+"to": [
+"Judg.14.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+},
+{
+"lemma": "שָׂרַף",
+"gloss": "burn"
+}
+]
+},
+{
+"id": "Judg.15.9a",
+"ref": "Judg.15.9",
+"end": "Judg.15.13",
+"heb": "הֲלֹא יָדַעְתָּ כִּי־מֹשְׁלִים בָּנוּ פְּלִשְׁתִּים … כַּאֲשֶׁר עָשׂוּ לִי כֵּן עָשִׂיתִי לָהֶם … וַיַּאַסְרֻהוּ בִּשְׁנַיִם עֲבֹתִים חֲדָשִׁים",
+"gloss": "Do you not know that the Philistines rule over us? … 'As they did to me, so I did to them' … and they bound him with two new ropes",
+"claim": "When the Philistines camp in Judah to bind Samson, three thousand men of Judah confront him, saying the Philistines rule over them; Samson answers that he did to them as they did to him, makes them swear not to attack him, and they bind him with two new ropes and bring him up.",
+"speaker": {
+"type": "collective",
+"name": "men of Judah",
+"mediator": null
+},
+"addressee": "Samson",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "Judah, Lehi and the rock of Etam",
+"links": [
+{
+"ref": "Judg.14.4",
+"type": "repetition",
+"note": "Philistines מֹשְׁלִים in Israel",
+"to": [
+"Judg.14.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשַׁל",
+"gloss": "rule"
+},
+{
+"lemma": "אָסַר",
+"gloss": "bind"
+},
+{
+"lemma": "עֲבֹת",
+"gloss": "rope"
+}
+]
+},
+{
+"id": "Judg.15.14a",
+"ref": "Judg.15.14",
+"end": "Judg.15.17",
+"heb": "וַתִּצְלַח עָלָיו רוּחַ יְהוָה … בִּלְחִי הַחֲמוֹר חֲמוֹר חֲמֹרָתָיִם בִּלְחִי הַחֲמוֹר הִכֵּיתִי אֶלֶף אִישׁ",
+"gloss": "and the spirit of YHWH rushed upon him … 'With the jawbone of the donkey, a heap, two heaps; with the jawbone of the donkey I struck a thousand men'",
+"claim": "The narrator states that at Lehi the spirit of YHWH rushed on Samson, his ropes melted like burnt flax, and he killed a thousand men with a fresh donkey jawbone; Samson's couplet celebrates it, and the place was called Ramath-lehi.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with victory couplet",
+"criterion": "wayyiqtol chain enclosing a poetic bicolon with wordplay (חֲמוֹר/חֲמֹרָתָיִם) and an aetiological naming"
+},
+"setting": "Lehi; Ramath-lehi",
+"keyTerms": [
+{
+"lemma": "לְחִי",
+"gloss": "jawbone"
+},
+{
+"lemma": "חֲמוֹר",
+"gloss": "donkey / heap"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "Judg.15.18a",
+"ref": "Judg.15.18",
+"end": "Judg.15.19",
+"heb": "אַתָּה נָתַתָּ בְיַד־עַבְדְּךָ אֶת־הַתְּשׁוּעָה הַגְּדֹלָה הַזֹּאת וְעַתָּה אָמוּת בַּצָּמָא … וַיִּבְקַע אֱלֹהִים אֶת־הַמַּכְתֵּשׁ … עֵין הַקּוֹרֵא אֲשֶׁר בַּלֶּחִי עַד הַיּוֹם הַזֶּה",
+"gloss": "You have given into the hand of your servant this great salvation, and now shall I die of thirst? … and God split the hollow … En-hakkore, which is in Lehi to this day",
+"claim": "Samson, very thirsty, calls on YHWH, acknowledging that YHWH gave this great salvation and asking whether he should now die of thirst; the narrator states that God split the hollow at Lehi, water came out, Samson revived, and the spring is called En-hakkore to this day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with aetiology",
+"criterion": "prayer in direct speech, wayyiqtol fulfilment and עַל־כֵּן naming formula with עַד הַיּוֹם הַזֶּה"
+},
+"setting": "Lehi",
+"links": [
+{
+"ref": "Exod.17.6",
+"type": "callback",
+"note": "water from rock/hollow for thirst",
+"to": [
+"Exod.17.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "צָמָא",
+"gloss": "thirst"
+},
+{
+"lemma": "בָּקַע",
+"gloss": "split"
+}
+]
+},
+{
+"id": "Judg.15.20a",
+"ref": "Judg.15.20",
+"end": "Judg.15.20",
+"heb": "וַיִּשְׁפֹּט אֶת־יִשְׂרָאֵל בִּימֵי פְלִשְׁתִּים עֶשְׂרִים שָׁנָה",
+"gloss": "And he judged Israel in the days of the Philistines twenty years",
+"claim": "The narrator states that Samson judged Israel twenty years in the days of the Philistines.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "judge notice",
+"criterion": "summary wayyiqtol tenure formula"
+},
+"setting": "days of the Philistines",
+"links": [
+{
+"ref": "Judg.16.31",
+"type": "repetition",
+"note": "שָׁפַט אֶת־יִשְׂרָאֵל עֶשְׂרִים שָׁנָה",
+"to": [
+"Judg.16.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Judg.16.1a",
+"ref": "Judg.16.1",
+"end": "Judg.16.3",
+"heb": "וַיַּרְא־שָׁם אִשָּׁה זוֹנָה וַיָּבֹא אֵלֶיהָ … וַיֶּאֱחֹז בְּדַלְתוֹת שַׁעַר־הָעִיר וּבִשְׁתֵּי הַמְּזוּזוֹת … וַיַּעֲלֵם אֶל־רֹאשׁ הָהָר אֲשֶׁר עַל־פְּנֵי חֶבְרוֹן",
+"gloss": "and he saw there a woman, a harlot, and went in to her … and he seized the doors of the city gate and the two posts … and brought them up to the top of the hill that is before Hebron",
+"claim": "The narrator states that Samson went to a harlot in Gaza; the Gazites lay in wait at the gate to kill him at dawn, but at midnight he pulled up the city gate with its posts and bar and carried them to the hilltop facing Hebron.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gaza; hill facing Hebron",
+"divergence": "16.2 begins לַעַזָּתִים לֵאמֹר without a verb; LXX supplies 'and it was reported'.",
+"metaCandidate": "Gaza (Philistine city); Iron Age city-gate architecture",
+"flag": {
+"reason": "Missing verb at the start of 16.2 in MT; the LXX supplement is unverified."
+},
+"keyTerms": [
+{
+"lemma": "זוֹנָה",
+"gloss": "harlot"
+},
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+},
+{
+"lemma": "בְּרִיחַ",
+"gloss": "bar"
+}
+]
+},
+{
+"id": "Judg.16.4a",
+"ref": "Judg.16.4",
+"end": "Judg.16.6",
+"heb": "וַיֶּאֱהַב אִשָּׁה בְּנַחַל שֹׂרֵק וּשְׁמָהּ דְּלִילָה … פַּתִּי אוֹתוֹ וּרְאִי בַּמֶּה כֹּחוֹ גָדוֹל … אִישׁ אֶלֶף וּמֵאָה כָּסֶף",
+"gloss": "and he loved a woman in the valley of Sorek, and her name was Delilah … 'Entice him and see in what his strength is great' … each man eleven hundred of silver",
+"claim": "The narrator states that Samson loved Delilah of the valley of Sorek; the Philistine lords offered her eleven hundred silver pieces each to entice him and learn the source of his strength, and she asked him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "valley of Sorek",
+"links": [
+{
+"ref": "Judg.17.2",
+"type": "repetition",
+"note": "the sum אֶלֶף וּמֵאָה כֶּסֶף",
+"to": [
+"Judg.17.1a"
+]
+},
+{
+"ref": "Judg.14.15",
+"type": "repetition",
+"note": "פַּתִּי ... entice",
+"to": [
+"Judg.14.15a"
+]
+}
+],
+"metaCandidate": "Philistine 'lords' (סְרָנִים, a non-Semitic title)",
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "פָּתָה",
+"gloss": "entice"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Judg.16.7a",
+"ref": "Judg.16.7",
+"end": "Judg.16.9",
+"heb": "אִם־יַאַסְרֻנִי בְּשִׁבְעָה יְתָרִים לַחִים אֲשֶׁר לֹא־חֹרָבוּ וְחָלִיתִי וְהָיִיתִי כְּאַחַד הָאָדָם … וְלֹא נוֹדַע כֹּחוֹ",
+"gloss": "If they bind me with seven fresh cords that have not been dried, I will become weak and be like any man … and his strength was not known",
+"claim": "Samson tells Delilah he would be weak if bound with seven fresh cords; she binds him with them, an ambush waiting, and he snaps them like tow near fire, and his strength remains unknown.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "Delilah",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "dialogue and wayyiqtol test sequence, first of a repeated pattern"
+},
+"setting": "Delilah's house",
+"keyTerms": [
+{
+"lemma": "יֶתֶר",
+"gloss": "cord"
+},
+{
+"lemma": "חָלָה",
+"gloss": "become weak"
+}
+]
+},
+{
+"id": "Judg.16.10a",
+"ref": "Judg.16.10",
+"end": "Judg.16.12",
+"heb": "הִנֵּה הֵתַלְתָּ בִּי וַתְּדַבֵּר אֵלַי כְּזָבִים … בַּעֲבֹתִים חֲדָשִׁים אֲשֶׁר לֹא־נַעֲשָׂה בָהֶם מְלָאכָה",
+"gloss": "Behold, you have mocked me and spoken lies to me … with new ropes with which no work has been done",
+"claim": "Delilah accuses Samson of mocking her with lies; he says new unused ropes would weaken him; she binds him with them and he snaps them like thread.",
+"speaker": {
+"type": "human",
+"name": "Delilah",
+"mediator": null
+},
+"addressee": "Samson",
+"evaluations": [
+{
+"evaluator": "Delilah",
+"of": "Samson",
+"ref": "Judg.16.10",
+"note": "הֵתַלְתָּ בִּי וַתְּדַבֵּר אֵלַי כְּזָבִים, you mocked me and spoke lies"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "repeated test pattern with dialogue"
+},
+"setting": "Delilah's house",
+"links": [
+{
+"ref": "Judg.15.13",
+"type": "repetition",
+"note": "עֲבֹתִים חֲדָשִׁים",
+"to": [
+"Judg.15.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הֵתֵל",
+"gloss": "mock"
+},
+{
+"lemma": "כָּזָב",
+"gloss": "lie"
+},
+{
+"lemma": "עֲבֹת",
+"gloss": "rope"
+}
+]
+},
+{
+"id": "Judg.16.13a",
+"ref": "Judg.16.13",
+"end": "Judg.16.14",
+"heb": "אִם־תַּאַרְגִי אֶת־שֶׁבַע מַחְלְפוֹת רֹאשִׁי עִם־הַמַּסָּכֶת … וַיִּסַּע אֶת־הַיְתַד הָאֶרֶג וְאֶת־הַמַּסָּכֶת",
+"gloss": "If you weave the seven locks of my head with the web … and he pulled out the pin of the loom and the web",
+"claim": "Samson tells Delilah to weave the seven locks of his head into the web; she fastens it with the pin, and he wakes and pulls out the pin, loom and web.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "Delilah",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third instance of the repeated test pattern"
+},
+"setting": "Delilah's house",
+"divergence": "LXX has a longer text in 16.13-14 supplying the completion of Samson's statement and Delilah's weaving, absent in MT.",
+"flag": {
+"reason": "MT 16.13-14 appears elliptical (the apodosis of Samson's condition is missing); LXX plus unverified."
+},
+"keyTerms": [
+{
+"lemma": "מַחְלָפָה",
+"gloss": "lock of hair"
+},
+{
+"lemma": "מַסֶּכֶת",
+"gloss": "web"
+},
+{
+"lemma": "יָתֵד",
+"gloss": "pin"
+}
+]
+},
+{
+"id": "Judg.16.15a",
+"ref": "Judg.16.15",
+"end": "Judg.16.17",
+"heb": "אֵיךְ תֹּאמַר אֲהַבְתִּיךְ וְלִבְּךָ אֵין אִתִּי … מוֹרָה לֹא־עָלָה עַל־רֹאשִׁי כִּי־נְזִיר אֱלֹהִים אֲנִי מִבֶּטֶן אִמִּי אִם־גֻּלַּחְתִּי וְסָר מִמֶּנִּי כֹחִי",
+"gloss": "How can you say 'I love you' when your heart is not with me? … A razor has not gone up on my head, for a Nazirite of God I am from my mother's womb; if I am shaved, my strength will depart from me",
+"claim": "Delilah presses Samson daily, saying he cannot love her if his heart is not with her; worn to death, he tells her all his heart: no razor has touched his head because he has been a Nazirite of God from the womb, and if shaved his strength would leave him.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "Delilah",
+"evaluations": [
+{
+"evaluator": "Delilah",
+"of": "Samson",
+"ref": "Judg.16.15",
+"note": "his heart is not with her; he has mocked her three times"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "dialogue with self-description and conditional clause"
+},
+"setting": "Delilah's house",
+"links": [
+{
+"ref": "Judg.13.5",
+"type": "repetition",
+"note": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ כִּי־נְזִיר אֱלֹהִים ... מִן־הַבֶּטֶן",
+"to": [
+"Judg.13.3a"
+]
+},
+{
+"ref": "Judg.14.16",
+"type": "callback",
+"note": "love accusation שְׂנֵאתַנִי וְלֹא אֲהַבְתָּנִי",
+"to": [
+"Judg.14.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָזִיר",
+"gloss": "Nazirite"
+},
+{
+"lemma": "מוֹרָה",
+"gloss": "razor"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Judg.16.18a",
+"ref": "Judg.16.18",
+"end": "Judg.16.20",
+"heb": "וַתְּגַלַּח אֶת־שֶׁבַע מַחְלְפוֹת רֹאשׁוֹ … וַיָּסַר כֹּחוֹ מֵעָלָיו … וְהוּא לֹא יָדַע כִּי יְהוָה סָר מֵעָלָיו",
+"gloss": "and she shaved the seven locks of his head … and his strength departed from him … and he did not know that YHWH had departed from him",
+"claim": "The narrator states that Delilah summoned the Philistine lords, who brought the silver, had Samson's seven locks shaved while he slept on her knees, and his strength left him; he thought to shake himself free as before, not knowing that YHWH had departed from him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Delilah's house",
+"links": [
+{
+"ref": "Judg.16.17",
+"type": "repetition",
+"note": "אִם־גֻּלַּחְתִּי וְסָר מִמֶּנִּי כֹחִי fulfilled in וַיָּסַר כֹּחוֹ",
+"to": [
+"Judg.16.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גִּלַּח",
+"gloss": "shave"
+},
+{
+"lemma": "סוּר",
+"gloss": "depart"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Judg.16.21a",
+"ref": "Judg.16.21",
+"end": "Judg.16.22",
+"heb": "וַיְנַקְּרוּ אֶת־עֵינָיו וַיּוֹרִידוּ אוֹתוֹ עַזָּתָה … וַיְהִי טוֹחֵן בְּבֵית האסירים וַיָּחֶל שְׂעַר־רֹאשׁוֹ לְצַמֵּחַ",
+"gloss": "and they gouged out his eyes and brought him down to Gaza … and he was grinding in the prison house; and the hair of his head began to grow",
+"claim": "The narrator states that the Philistines seized Samson, gouged out his eyes, bound him with bronze fetters at Gaza where he ground in the prison, and his hair began to grow again after being shaved.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gaza prison",
+"divergence": "Ketiv האסירים, qere הָאֲסוּרִים ('the prisoners').",
+"keyTerms": [
+{
+"lemma": "נִקֵּר",
+"gloss": "gouge"
+},
+{
+"lemma": "טָחַן",
+"gloss": "grind"
+},
+{
+"lemma": "שֵׂעָר",
+"gloss": "hair"
+}
+]
+},
+{
+"id": "Judg.16.23a",
+"ref": "Judg.16.23",
+"end": "Judg.16.24",
+"heb": "לִזְבֹּחַ זֶבַח־גָּדוֹל לְדָגוֹן אֱלֹהֵיהֶם … נָתַן אֱלֹהֵינוּ בְּיָדֵנוּ אֵת שִׁמְשׁוֹן אוֹיְבֵינוּ",
+"gloss": "to sacrifice a great sacrifice to Dagon their god … 'Our god has given into our hand Samson our enemy'",
+"claim": "The Philistine lords and people, gathered to sacrifice to Dagon and rejoice, praise their god, saying that he has given into their hand Samson their enemy, who devastated their land and multiplied their slain.",
+"speaker": {
+"type": "collective",
+"name": "the Philistine lords and people",
+"mediator": null
+},
+"addressee": "one another; their god",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with hymnic acclamation",
+"criterion": "direct speech in rhythmic, rhyming cola (-ēnû endings)"
+},
+"setting": "Gaza, temple festival of Dagon",
+"metaCandidate": "Dagon worship among Philistines (1Sam.5; Ebla, Mari and Ugarit Dagan texts)",
+"keyTerms": [
+{
+"lemma": "דָּגוֹן",
+"gloss": "Dagon"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "הִלֵּל",
+"gloss": "praise"
+}
+]
+},
+{
+"id": "Judg.16.25a",
+"ref": "Judg.16.25",
+"end": "Judg.16.27",
+"heb": "קִרְאוּ לְשִׁמְשׁוֹן וִישַׂחֶק־לָנוּ … וְעַל־הַגָּג כִּשְׁלֹשֶׁת אֲלָפִים אִישׁ וְאִשָּׁה הָרֹאִים בִּשְׂחוֹק שִׁמְשׁוֹן",
+"gloss": "Call Samson that he may entertain us … and on the roof about three thousand men and women watching Samson's entertaining",
+"claim": "The narrator states that, merry, the Philistines called Samson to entertain them, stood him between the pillars, and he asked the lad leading him to let him feel the pillars supporting the house; the house was full, with all the lords and about three thousand on the roof.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gaza, temple of Dagon",
+"divergence": "16.25 ketiv כי טוב, qere כְּטוֹב; 16.26 ketiv והימשני, qere וַהֲמִשֵׁנִי.",
+"flag": {
+"reason": "Two ketiv/qere differences in this span, unverified."
+},
+"keyTerms": [
+{
+"lemma": "שָׂחַק",
+"gloss": "entertain / make sport"
+},
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "גָּג",
+"gloss": "roof"
+}
+]
+},
+{
+"id": "Judg.16.28a",
+"ref": "Judg.16.28",
+"end": "Judg.16.28",
+"heb": "אֲדֹנָי יֱהֹוִה זָכְרֵנִי נָא וְחַזְּקֵנִי נָא אַךְ הַפַּעַם הַזֶּה הָאֱלֹהִים וְאִנָּקְמָה נְקַם־אַחַת מִשְּׁתֵי עֵינַי מִפְּלִשְׁתִּים",
+"gloss": "Lord YHWH, remember me please and strengthen me please only this time, O God, and let me be avenged with one vengeance for my two eyes on the Philistines",
+"claim": "Samson calls on YHWH to remember and strengthen him once more so that he may take vengeance on the Philistines for his two eyes.",
+"speaker": {
+"type": "human",
+"name": "Samson",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "vocative with imperatives and cohortative"
+},
+"setting": "Gaza, temple of Dagon",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְאִנָּקְמָה נְקַם־אַחַת",
+"gloss": "that I may be avenged one vengeance",
+"class": "purpose",
+"who": "Samson"
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "חִזֵּק",
+"gloss": "strengthen"
+},
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+}
+]
+},
+{
+"id": "Judg.16.29a",
+"ref": "Judg.16.29",
+"end": "Judg.16.30",
+"heb": "תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים … וַיִּהְיוּ הַמֵּתִים אֲשֶׁר הֵמִית בְּמוֹתוֹ רַבִּים מֵאֲשֶׁר הֵמִית בְּחַיָּיו",
+"gloss": "Let my soul die with the Philistines … and the dead whom he killed at his death were more than those he killed in his life",
+"claim": "The narrator states that Samson grasped the two middle pillars, said 'Let me die with the Philistines', pushed with strength, and the house fell on the lords and all the people, so that he killed more at his death than in his life.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gaza, temple of Dagon",
+"priority": {
+"kind": "ranking",
+"heb": "רַבִּים מֵאֲשֶׁר הֵמִית בְּחַיָּיו",
+"note": "numerical comparison: the dead at his death outnumber those killed in his life"
+},
+"metaCandidate": "Philistine temples with central pillars (Tell Qasile temple)",
+"keyTerms": [
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Judg.16.31a",
+"ref": "Judg.16.31",
+"end": "Judg.16.31",
+"heb": "וַיִּקְבְּרוּ אוֹתוֹ בֵּין צָרְעָה וּבֵין אֶשְׁתָּאֹל בְּקֶבֶר מָנוֹחַ אָבִיו וְהוּא שָׁפַט אֶת־יִשְׂרָאֵל עֶשְׂרִים שָׁנָה",
+"gloss": "and they buried him between Zorah and Eshtaol in the tomb of Manoah his father; and he had judged Israel twenty years",
+"claim": "The narrator states that Samson's kin brought him up and buried him between Zorah and Eshtaol in Manoah's tomb, and that he judged Israel twenty years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "judge notice",
+"criterion": "closing burial and tenure notice"
+},
+"setting": "between Zorah and Eshtaol",
+"links": [
+{
+"ref": "Judg.13.25",
+"type": "repetition",
+"note": "בֵּין צָרְעָה וּבֵין אֶשְׁתָּאֹל",
+"to": [
+"Judg.13.24a"
+]
+},
+{
+"ref": "Judg.15.20",
+"type": "repetition",
+"note": "tenure of twenty years",
+"to": [
+"Judg.15.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קֶבֶר",
+"gloss": "tomb"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Judg.17.1a",
+"ref": "Judg.17.1",
+"end": "Judg.17.4",
+"heb": "אֶלֶף וּמֵאָה הַכֶּסֶף אֲשֶׁר לֻקַּח־לָךְ ואתי אָלִית … בָּרוּךְ בְּנִי לַיהוָה … הַקְדֵּשׁ הִקְדַּשְׁתִּי אֶת־הַכֶּסֶף לַיהוָה מִיָּדִי לִבְנִי לַעֲשׂוֹת פֶּסֶל וּמַסֵּכָה",
+"gloss": "the eleven hundred of silver that was taken from you, and you uttered a curse … 'Blessed be my son to YHWH' … 'I have wholly consecrated the silver to YHWH from my hand for my son, to make a carved image and a cast image'",
+"claim": "Micah of the hill country of Ephraim confesses to his mother that he took the eleven hundred silver pieces over which she uttered a curse; she blesses him by YHWH, declares the silver consecrated to YHWH to make a carved and cast image, and gives two hundred pieces to a smith who makes them, and they are in Micah's house.",
+"speaker": {
+"type": "human",
+"name": "Micah's mother",
+"mediator": null
+},
+"addressee": "Micah",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי־אִישׁ introduction, then dialogue and wayyiqtol chain"
+},
+"setting": "hill country of Ephraim, Micah's house; 'in those days there was no king in Israel'",
+"links": [
+{
+"ref": "Deut.27.15",
+"type": "repetition",
+"note": "shares פֶסֶל וּמַסֵּכָה",
+"to": [
+"Deut.27.15a"
+]
+},
+{
+"ref": "Judg.16.5",
+"type": "repetition",
+"note": "sum אֶלֶף וּמֵאָה כֶּסֶף",
+"to": [
+"Judg.16.4a"
+]
+}
+],
+"divergence": "17.2 ketiv ואתי, qere וְאַתְּ ('and you').",
+"flag": {
+"reason": "Ketiv/qere in 17.2 unverified; the sequence of 17.3-4 (whole sum consecrated, then two hundred used) is syntactically awkward."
+},
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "cast image"
+},
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "הִקְדִּישׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Judg.17.5a",
+"ref": "Judg.17.5",
+"end": "Judg.17.5",
+"heb": "וְהָאִישׁ מִיכָה לוֹ בֵּית אֱלֹהִים וַיַּעַשׂ אֵפוֹד וּתְרָפִים וַיְמַלֵּא אֶת־יַד אַחַד מִבָּנָיו וַיְהִי־לוֹ לְכֹהֵן",
+"gloss": "And the man Micah had a house of God, and he made an ephod and teraphim and filled the hand of one of his sons, and he became his priest",
+"claim": "The narrator states that Micah had a house of gods/God, made an ephod and teraphim, and installed one of his sons as his priest.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "disjunctive nominal clause followed by wayyiqtol"
+},
+"setting": "hill country of Ephraim, Micah's house; 'in those days there was no king in Israel'",
+"links": [
+{
+"ref": "Judg.8.27",
+"type": "callback",
+"note": "an אֵפוֹד made by a private figure",
+"to": [
+"Judg.8.27a"
+]
+}
+],
+"ambiguity": "בֵּית אֱלֹהִים may mean 'house of God' or 'house of gods'.",
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "תְּרָפִים",
+"gloss": "teraphim"
+},
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "fill the hand / ordain"
+}
+]
+},
+{
+"id": "Judg.17.6a",
+"ref": "Judg.17.6",
+"end": "Judg.17.6",
+"heb": "בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל אִישׁ הַיָּשָׁר בְּעֵינָיו יַעֲשֶׂה",
+"gloss": "In those days there was no king in Israel; each man did what was right in his own eyes",
+"claim": "The narrator states that in those days there was no king in Israel and each did what was right in his own eyes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Israel in that period",
+"ref": "Judg.17.6",
+"note": "each did הַיָּשָׁר בְּעֵינָיו, the right in his own eyes"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrator's refrain",
+"criterion": "verbless clause plus frequentative yiqtol, recurring refrain"
+},
+"setting": "the period of the judges, as viewed by the narrator",
+"links": [
+{
+"ref": "Judg.21.25",
+"type": "repetition",
+"note": "verbatim refrain",
+"to": [
+"Judg.21.25a"
+]
+},
+{
+"ref": "Deut.12.8",
+"type": "repetition",
+"note": "אִישׁ כָּל־הַיָּשָׁר בְּעֵינָיו",
+"to": [
+"Deut.12.8a"
+]
+},
+{
+"ref": "Judg.18.1",
+"type": "formula",
+"note": "בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל",
+"to": [
+"Judg.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+}
+]
+},
+{
+"id": "Judg.17.7a",
+"ref": "Judg.17.7",
+"end": "Judg.17.10",
+"heb": "וְהוּא לֵוִי וְהוּא גָר־שָׁם … לֵוִי אָנֹכִי מִבֵּית לֶחֶם יְהוּדָה וְאָנֹכִי הֹלֵךְ לָגוּר בַּאֲשֶׁר אֶמְצָא … וֶהְיֵה־לִי לְאָב וּלְכֹהֵן וְאָנֹכִי אֶתֶּן־לְךָ עֲשֶׂרֶת כֶּסֶף לַיָּמִים",
+"gloss": "and he was a Levite and he was sojourning there … 'A Levite am I from Bethlehem of Judah, and I am going to sojourn wherever I find' … 'and be for me a father and a priest, and I will give you ten of silver per year'",
+"claim": "The narrator introduces a young Levite of the family of Judah sojourning in Bethlehem who wandered to Micah's house; he identifies himself as a Levite looking for a place, and Micah offers him ten silver pieces a year, clothing and food to be his father and priest.",
+"speaker": {
+"type": "human",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "the Levite",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי introduction and dialogue"
+},
+"setting": "hill country of Ephraim, Micah's house; 'in those days there was no king in Israel'",
+"ambiguity": "The Levite is described as מִמִּשְׁפַּחַת יְהוּדָה without explanation of how a Levite belongs to the family of Judah.",
+"flag": {
+"reason": "The final clause of 17.10 (וַיֵּלֶךְ הַלֵּוִי) is abrupt and its sense uncertain."
+},
+"keyTerms": [
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "Judg.17.11a",
+"ref": "Judg.17.11",
+"end": "Judg.17.13",
+"heb": "וַיְמַלֵּא מִיכָה אֶת־יַד הַלֵּוִי … עַתָּה יָדַעְתִּי כִּי־יֵיטִיב יְהוָה לִי כִּי הָיָה־לִי הַלֵּוִי לְכֹהֵן",
+"gloss": "and Micah filled the hand of the Levite … 'Now I know that YHWH will do good to me, for I have the Levite as priest'",
+"claim": "The narrator states that the Levite agreed, became like one of Micah's sons, and Micah installed him as priest; Micah declares he now knows YHWH will prosper him because he has a Levite as priest.",
+"speaker": {
+"type": "human",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "none stated (self-declaration)",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "his own situation",
+"ref": "Judg.17.13",
+"note": "expects YHWH's favour because he has a Levite priest"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain closing in direct speech with כִּי reason"
+},
+"setting": "hill country of Ephraim, Micah's house; 'in those days there was no king in Israel'",
+"keyTerms": [
+{
+"lemma": "הֵיטִיב",
+"gloss": "do good"
+},
+{
+"lemma": "מִלֵּא יָד",
+"gloss": "ordain"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Judg.18.1a",
+"ref": "Judg.18.1",
+"end": "Judg.18.1",
+"heb": "וּבַיָּמִים הָהֵם שֵׁבֶט הַדָּנִי מְבַקֶּשׁ־לוֹ נַחֲלָה לָשֶׁבֶת כִּי לֹא־נָפְלָה לּוֹ עַד־הַיּוֹם הַהוּא בְּתוֹךְ־שִׁבְטֵי יִשְׂרָאֵל בְּנַחֲלָה",
+"gloss": "and in those days the tribe of the Danite was seeking for itself an inheritance to dwell in, for until that day it had not fallen to it among the tribes of Israel as inheritance",
+"claim": "The narrator states that in those days, with no king in Israel, the tribe of Dan was seeking an inheritance because none had fallen to it among Israel's tribes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "participial background clauses with refrain"
+},
+"setting": "Dan at Zorah and Eshtaol",
+"links": [
+{
+"ref": "Judg.17.6",
+"type": "formula",
+"note": "בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל",
+"to": [
+"Judg.17.6a"
+]
+},
+{
+"ref": "Judg.1.34",
+"type": "callback",
+"note": "Amorites pressed the Danites into the hill country",
+"to": [
+"Judg.1.34a"
+]
+}
+],
+"metaCandidate": "Danite migration north (Tel Dan / Laish stratigraphy)",
+"keyTerms": [
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+}
+]
+},
+{
+"id": "Judg.18.2a",
+"ref": "Judg.18.2",
+"end": "Judg.18.6",
+"heb": "לְרַגֵּל אֶת־הָאָרֶץ וּלְחָקְרָהּ … מִי־הֱבִיאֲךָ הֲלֹם … שְׁאַל־נָא בֵאלֹהִים … לְכוּ לְשָׁלוֹם נֹכַח יְהוָה דַּרְכְּכֶם אֲשֶׁר תֵּלְכוּ־בָהּ",
+"gloss": "to spy out the land and to explore it … 'Who brought you here?' … 'Inquire please of God' … 'Go in peace; before YHWH is your way on which you go'",
+"claim": "Five Danite spies lodge at Micah's house, recognize the Levite's voice and learn of his hire; they ask him to inquire of God about their journey, and the priest answers that their way is before YHWH and they should go in peace.",
+"speaker": {
+"type": "human",
+"name": "the Levite priest",
+"mediator": null
+},
+"addressee": "the five Danite spies",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue and oracular reply"
+},
+"setting": "Micah's house in the hill country of Ephraim",
+"keyTerms": [
+{
+"lemma": "רִגֵּל",
+"gloss": "spy out"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "inquire"
+},
+{
+"lemma": "נֹכַח",
+"gloss": "before"
+}
+]
+},
+{
+"id": "Judg.18.7a",
+"ref": "Judg.18.7",
+"end": "Judg.18.10",
+"heb": "יוֹשֶׁבֶת־לָבֶטַח כְּמִשְׁפַּט צִדֹנִים שֹׁקֵט וּבֹטֵחַ … וְהִנֵּה טוֹבָה מְאֹד … כִּי־נְתָנָהּ אֱלֹהִים בְּיֶדְכֶם מָקוֹם אֲשֶׁר אֵין־שָׁם מַחְסוֹר כָּל־דָּבָר",
+"gloss": "dwelling in security after the manner of the Sidonians, quiet and secure … 'and behold it is very good' … 'for God has given it into your hand, a place where there is no lack of anything'",
+"claim": "The narrator states that the spies found Laish living securely like the Sidonians, quiet, unprotected and isolated from Sidon; the spies report that the land is very good and spacious, that God has given it into their hand, and urge the Danites to go up.",
+"speaker": {
+"type": "human",
+"name": "the five Danite spies",
+"mediator": null
+},
+"addressee": "their Danite kinsmen",
+"evaluations": [
+{
+"evaluator": "the Danite spies",
+"of": "the land of Laish",
+"ref": "Judg.18.9",
+"note": "טוֹבָה מְאֹד, very good"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol report with descriptive participles and exhortation speech"
+},
+"setting": "Laish; Zorah and Eshtaol",
+"metaCandidate": "Laish / Tel Dan (Middle Bronze and Iron I levels; Leshem in Josh.19.47; Laish in Egyptian Execration Texts and Mari)",
+"flag": {
+"reason": "18.7 contains obscure phrases (וְאֵין־מַכְלִים דָּבָר בָּאָרֶץ יוֹרֵשׁ עֶצֶר; וְדָבָר אֵין־לָהֶם עִם־אָדָם, possibly 'Aram') whose sense is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+},
+{
+"lemma": "שָׁקַט",
+"gloss": "be quiet"
+},
+{
+"lemma": "מַחְסוֹר",
+"gloss": "lack"
+}
+]
+},
+{
+"id": "Judg.18.11a",
+"ref": "Judg.18.11",
+"end": "Judg.18.13",
+"heb": "שֵׁשׁ־מֵאוֹת אִישׁ חָגוּר כְּלֵי מִלְחָמָה … עַל־כֵּן קָרְאוּ לַמָּקוֹם הַהוּא מַחֲנֵה־דָן עַד הַיּוֹם הַזֶּה",
+"gloss": "six hundred men girded with weapons of war … therefore they called that place Mahaneh-dan to this day",
+"claim": "The narrator states that six hundred armed Danites set out from Zorah and Eshtaol, camped at Kiriath-jearim in Judah, which is why the place is called Mahaneh-dan to this day, and passed on to Micah's house.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with aetiology",
+"criterion": "wayyiqtol itinerary with עַל־כֵּן naming formula and עַד הַיּוֹם הַזֶּה"
+},
+"setting": "Kiriath-jearim in Judah",
+"links": [
+{
+"ref": "Judg.13.25",
+"type": "callback",
+"note": "the place name מַחֲנֵה־דָן",
+"to": [
+"Judg.13.24a"
+]
+}
+],
+"metaCandidate": "Kiriath-jearim (Deir el-Azar excavations)",
+"keyTerms": [
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "חָגַר",
+"gloss": "gird"
+}
+]
+},
+{
+"id": "Judg.18.14a",
+"ref": "Judg.18.14",
+"end": "Judg.18.17",
+"heb": "הַיְדַעְתֶּם כִּי יֵשׁ בַּבָּתִּים הָאֵלֶּה אֵפוֹד וּתְרָפִים וּפֶסֶל וּמַסֵּכָה וְעַתָּה דְּעוּ מַה־תַּעֲשׂוּ",
+"gloss": "Do you know that there are in these houses an ephod and teraphim and a carved image and a cast image? And now know what you will do",
+"claim": "The five spies tell their kinsmen of the cult objects in Micah's houses; while the six hundred stand armed at the gate and the spies greet the Levite, the five enter and take the carved image, ephod, teraphim and cast image.",
+"speaker": {
+"type": "human",
+"name": "the five Danite spies",
+"mediator": null
+},
+"addressee": "the six hundred Danites",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with speech and simultaneous circumstantial clauses"
+},
+"setting": "Micah's house",
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "תְּרָפִים",
+"gloss": "teraphim"
+}
+]
+},
+{
+"id": "Judg.18.18a",
+"ref": "Judg.18.18",
+"end": "Judg.18.20",
+"heb": "הֲטוֹב הֱיוֹתְךָ כֹהֵן לְבֵית אִישׁ אֶחָד אוֹ הֱיוֹתְךָ כֹהֵן לְשֵׁבֶט וּלְמִשְׁפָּחָה בְּיִשְׂרָאֵל וַיִּיטַב לֵב הַכֹּהֵן",
+"gloss": "Is it better for you to be priest to the house of one man, or to be priest to a tribe and a clan in Israel? And the heart of the priest was glad",
+"claim": "The Danites silence the protesting priest and ask whether it is better to be priest to one man's house or to a tribe and clan in Israel; the priest is pleased, takes the ephod, teraphim and image, and goes with them.",
+"speaker": {
+"type": "collective",
+"name": "the Danites",
+"mediator": null
+},
+"addressee": "the Levite priest",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "rhetorical alternative question (הֲ ... אוֹ) in dialogue"
+},
+"setting": "gate of Micah's house",
+"priority": {
+"kind": "ranking",
+"heb": "הֲטוֹב הֱיוֹתְךָ כֹהֵן לְבֵית אִישׁ אֶחָד אוֹ הֱיוֹתְךָ כֹהֵן לְשֵׁבֶט",
+"note": "the Danites rank priesthood for a tribe over priesthood for one man's house"
+},
+"keyTerms": [
+{
+"lemma": "טוֹב",
+"gloss": "good / better"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+}
+]
+},
+{
+"id": "Judg.18.21a",
+"ref": "Judg.18.21",
+"end": "Judg.18.26",
+"heb": "אֶת־אֱלֹהַי אֲשֶׁר־עָשִׂיתִי לְקַחְתֶּם וְאֶת־הַכֹּהֵן וַתֵּלְכוּ וּמַה־לִּי עוֹד … פֶּן־יִפְגְּעוּ בָכֶם אֲנָשִׁים מָרֵי נֶפֶשׁ",
+"gloss": "My gods which I made you have taken, and the priest, and gone; and what more do I have? … lest men bitter of soul fall upon you",
+"claim": "Micah and his neighbours pursue the Danites; Micah protests that they have taken the gods he made and his priest, leaving him nothing; the Danites warn that bitter men may kill him and his household, and Micah, seeing they are stronger, returns home.",
+"speaker": {
+"type": "human",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "the Danites",
+"evaluations": [
+{
+"evaluator": "the Danites",
+"of": "their own men",
+"ref": "Judg.18.25",
+"note": "אֲנָשִׁים מָרֵי נֶפֶשׁ, men bitter of soul"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "the road from Micah's house",
+"keyTerms": [
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+},
+{
+"lemma": "מַר נֶפֶשׁ",
+"gloss": "bitter of soul"
+}
+]
+},
+{
+"id": "Judg.18.27a",
+"ref": "Judg.18.27",
+"end": "Judg.18.29",
+"heb": "וַיָּבֹאוּ עַל־לַיִשׁ עַל־עַם שֹׁקֵט וּבֹטֵחַ וַיַּכּוּ אוֹתָם לְפִי־חָרֶב … וַיִּקְרְאוּ שֵׁם־הָעִיר דָּן בְּשֵׁם דָּן אֲבִיהֶם … וְאוּלָם לַיִשׁ שֵׁם־הָעִיר לָרִאשֹׁנָה",
+"gloss": "and they came upon Laish, upon a people quiet and secure, and struck them with the edge of the sword … and they called the name of the city Dan after the name of Dan their father … but Laish was the name of the city formerly",
+"claim": "The narrator states that the Danites struck the quiet, secure people of Laish, burned the city, which had no deliverer being far from Sidon, rebuilt it in the valley of Beth-rehob and named it Dan after their ancestor, its former name being Laish.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with naming notice",
+"criterion": "wayyiqtol chain with renaming formula"
+},
+"setting": "Laish/Dan, valley of Beth-rehob",
+"links": [
+{
+"ref": "Judg.18.7",
+"type": "repetition",
+"note": "שֹׁקֵט וּבֹטֵחַ and רְחֹקִים ... מִצִּדֹנִים",
+"to": [
+"Judg.18.7a"
+]
+},
+{
+"ref": "Josh.19.47",
+"type": "callback",
+"note": "Danites take Leshem and name it Dan after their father",
+"to": [
+"Josh.19.47a"
+]
+}
+],
+"metaCandidate": "Tel Dan destruction and rebuilding (Iron I); Tel Dan Stele",
+"keyTerms": [
+{
+"lemma": "לַיִשׁ",
+"gloss": "Laish"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+},
+{
+"lemma": "מַצִּיל",
+"gloss": "deliverer"
+}
+]
+},
+{
+"id": "Judg.18.30a",
+"ref": "Judg.18.30",
+"end": "Judg.18.31",
+"heb": "וִיהוֹנָתָן בֶּן־גֵּרְשֹׁם בֶּן־מְנַשֶּׁה הוּא וּבָנָיו הָיוּ כֹהֲנִים לְשֵׁבֶט הַדָּנִי עַד־יוֹם גְּלוֹת הָאָרֶץ … כָּל־יְמֵי הֱיוֹת בֵּית־הָאֱלֹהִים בְּשִׁלֹה",
+"gloss": "and Jonathan son of Gershom son of Manasseh, he and his sons were priests to the tribe of the Danite until the day of the exile of the land … all the days the house of God was in Shiloh",
+"claim": "The narrator states that the Danites set up the carved image, that Jonathan son of Gershom son of Manasseh and his sons were priests to Dan until the exile of the land, and that Micah's image stood there all the days the house of God was at Shiloh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with editorial notice",
+"criterion": "notice extending to a later time (עַד־יוֹם גְּלוֹת הָאָרֶץ)"
+},
+"setting": "Dan; later period of exile; Shiloh",
+"divergence": "In MT the name מְנַשֶּׁה is written with a suspended nun (מ(נ)שה); some LXX manuscripts and Vulgate read 'Moses'.",
+"metaCandidate": "Assyrian deportations from northern Israel (Tiglath-pileser III, 733/732; 722); cult site at Tel Dan; Shiloh (Khirbet Seilun)",
+"ambiguity": "The text does not say which exile is meant by גְּלוֹת הָאָרֶץ.",
+"flag": {
+"reason": "Suspended nun in מְנַשֶּׁה is not represented in this text; the Manasseh/Moses reading is unverified."
+},
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "גָּלוּת",
+"gloss": "exile"
+},
+{
+"lemma": "שִׁלֹה",
+"gloss": "Shiloh"
+}
+]
+},
+{
+"id": "Judg.19.1a",
+"ref": "Judg.19.1",
+"end": "Judg.19.3",
+"heb": "וּמֶלֶךְ אֵין בְּיִשְׂרָאֵל וַיְהִי אִישׁ לֵוִי גָּר בְּיַרְכְּתֵי הַר־אֶפְרַיִם … וַתִּזְנֶה עָלָיו פִּילַגְשׁוֹ … לְדַבֵּר עַל־לִבָּהּ להשיבו",
+"gloss": "and there was no king in Israel; and there was a Levite man sojourning in the remote parts of the hill country of Ephraim … and his concubine played the harlot against him … to speak to her heart to bring her back",
+"claim": "The narrator states that, when there was no king in Israel, a Levite sojourning in the far hill country of Ephraim took a concubine from Bethlehem of Judah; she was unfaithful to him and went to her father's house for four months, and he went to speak to her heart and bring her back, and her father welcomed him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the concubine",
+"ref": "Judg.19.2",
+"note": "וַתִּזְנֶה עָלָיו, she played the harlot against him"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי introduction with refrain and wayyiqtol chain"
+},
+"setting": "hill country of Ephraim; Bethlehem of Judah",
+"links": [
+{
+"ref": "Judg.18.1",
+"type": "formula",
+"note": "refrain of no king in Israel",
+"to": [
+"Judg.18.1a"
+]
+},
+{
+"ref": "Judg.17.7",
+"type": "callback",
+"note": "a Levite connected with Bethlehem of Judah",
+"to": [
+"Judg.17.7a"
+]
+}
+],
+"divergence": "19.2 MT וַתִּזְנֶה ('played the harlot'); LXX (A) reads 'became angry with him'. 19.3 ketiv להשיבו, qere לַהֲשִׁיבָהּ.",
+"flag": {
+"reason": "MT/LXX difference in 19.2 and ketiv/qere in 19.3 unverified."
+},
+"keyTerms": [
+{
+"lemma": "פִּילֶגֶשׁ",
+"gloss": "concubine"
+},
+{
+"lemma": "זָנָה",
+"gloss": "play the harlot"
+},
+{
+"lemma": "דִּבֶּר עַל־לֵב",
+"gloss": "speak to the heart"
+}
+]
+},
+{
+"id": "Judg.19.4a",
+"ref": "Judg.19.4",
+"end": "Judg.19.9",
+"heb": "וַיֶּחֱזַק־בּוֹ חֹתְנוֹ אֲבִי הַנַּעֲרָה וַיֵּשֶׁב אִתּוֹ שְׁלֹשֶׁת יָמִים … סְעָד לִבְּךָ פַּת־לֶחֶם … לִין פֹּה וְיִיטַב לְבָבֶךָ",
+"gloss": "and his father-in-law, the girl's father, prevailed on him and he stayed with him three days … 'Sustain your heart with a morsel of bread' … 'Lodge here and let your heart be merry'",
+"claim": "The narrator states that the girl's father detained the Levite three days with food and drink and on the fourth and fifth days repeatedly urged him to stay, eat and lodge another night.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "repeated day-by-day wayyiqtol pattern with direct speech"
+},
+"setting": "Bethlehem of Judah, the father's house",
+"keyTerms": [
+{
+"lemma": "לִין",
+"gloss": "lodge"
+},
+{
+"lemma": "סָעַד",
+"gloss": "sustain"
+},
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+}
+]
+},
+{
+"id": "Judg.19.10a",
+"ref": "Judg.19.10",
+"end": "Judg.19.15",
+"heb": "יְבוּס הִיא יְרוּשָׁלִָם … לֹא נָסוּר אֶל־עִיר נָכְרִי אֲשֶׁר לֹא־מִבְּנֵי יִשְׂרָאֵל הֵנָּה … וְאֵין אִישׁ מְאַסֵּף־אוֹתָם הַבַּיְתָה לָלוּן",
+"gloss": "Jebus, that is Jerusalem … 'We will not turn aside to a city of a foreigner, which is not of the sons of Israel' … and there was no man taking them into the house to lodge",
+"claim": "The narrator states that the Levite refused to stay longer, reached Jebus, that is Jerusalem, but refused his servant's suggestion to lodge in a foreign city not of Israel, and went on to Gibeah of Benjamin, where at sunset no one took them in.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "the Levite",
+"of": "Jebus",
+"ref": "Judg.19.12",
+"note": "עִיר נָכְרִי, a foreigner's city not of Israel"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol itinerary with dialogue"
+},
+"setting": "Jebus/Jerusalem to Gibeah of Benjamin",
+"metaCandidate": "Jebus = Jerusalem (Amarna letters Urusalim; Late Bronze/Iron I Jerusalem)",
+"keyTerms": [
+{
+"lemma": "נָכְרִי",
+"gloss": "foreigner"
+},
+{
+"lemma": "יְבוּס",
+"gloss": "Jebus"
+},
+{
+"lemma": "אָסַף",
+"gloss": "take in"
+}
+]
+},
+{
+"id": "Judg.19.16a",
+"ref": "Judg.19.16",
+"end": "Judg.19.21",
+"heb": "וְהָאִישׁ מֵהַר אֶפְרַיִם וְהוּא־גָר בַּגִּבְעָה וְאַנְשֵׁי הַמָּקוֹם בְּנֵי יְמִינִי … וְאֶת־בֵּית יְהוָה אֲנִי הֹלֵךְ … שָׁלוֹם לָךְ רַק כָּל־מַחְסוֹרְךָ עָלָי רַק בָּרְחוֹב אַל־תָּלַן",
+"gloss": "and the man was from the hill country of Ephraim and he was sojourning in Gibeah, and the men of the place were Benjaminites … 'and to the house of YHWH I am going' … 'Peace to you; only all your lack be on me; only do not lodge in the square'",
+"claim": "The narrator states that an old man from Ephraim sojourning in Gibeah, whose inhabitants were Benjaminites, found the travellers; the Levite says he is going to the house of YHWH and has provisions; the old man takes responsibility for their needs and brings them home.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "הִנֵּה clause introducing a figure, dialogue, wayyiqtol chain"
+},
+"setting": "Gibeah of Benjamin; 'in those days there was no king in Israel'",
+"divergence": "19.18 MT וְאֶת־בֵּית יְהוָה אֲנִי הֹלֵךְ; LXX reads 'to my house'.",
+"flag": {
+"reason": "MT/LXX difference in 19.18 unverified."
+},
+"keyTerms": [
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "מַחְסוֹר",
+"gloss": "lack"
+},
+{
+"lemma": "לִין",
+"gloss": "lodge"
+}
+]
+},
+{
+"id": "Judg.19.22a",
+"ref": "Judg.19.22",
+"end": "Judg.19.24",
+"heb": "אַנְשֵׁי הָעִיר אַנְשֵׁי בְנֵי־בְלִיַּעַל … הוֹצֵא אֶת־הָאִישׁ אֲשֶׁר־בָּא אֶל־בֵּיתְךָ וְנֵדָעֶנּוּ … אַל־אַחַי אַל־תָּרֵעוּ נָא … אַל־תַּעֲשׂוּ אֶת־הַנְּבָלָה הַזֹּאת",
+"gloss": "the men of the city, men, sons of worthlessness … 'Bring out the man who came to your house that we may know him' … 'No, my brothers, do not do evil, please … do not do this outrage'",
+"claim": "The narrator states that worthless men of the city surrounded the house demanding the guest to 'know' him; the old man begs them not to commit this outrage against his guest and offers his virgin daughter and the concubine instead.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the men of Gibeah",
+"ref": "Judg.19.22",
+"note": "בְנֵי־בְלִיַּעַל, sons of worthlessness"
+},
+{
+"evaluator": "the old man",
+"of": "the men's intent",
+"ref": "Judg.19.23",
+"note": "הַנְּבָלָה הַזֹּאת, this outrage"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "הִנֵּה clause with dialogue"
+},
+"setting": "Gibeah of Benjamin; 'in those days there was no king in Israel'",
+"links": [
+{
+"ref": "Gen.19.5",
+"type": "repetition",
+"note": "הוֹצִיאֵם אֵלֵינוּ וְנֵדְעָה אֹתָם",
+"to": [
+"Gen.19.4a"
+]
+},
+{
+"ref": "Gen.19.7",
+"type": "repetition",
+"note": "אַל־נָא אַחַי תָּרֵעוּ",
+"to": [
+"Gen.19.4a"
+]
+},
+{
+"ref": "Gen.19.8",
+"type": "repetition",
+"note": "offer of daughters אוֹצִיאָה־נָּא אֶתְהֶן ... וַעֲשׂוּ לָהֶן כַּטּוֹב בְּעֵינֵיכֶם",
+"to": [
+"Gen.19.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "נְבָלָה",
+"gloss": "outrage / folly"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Judg.19.25a",
+"ref": "Judg.19.25",
+"end": "Judg.19.28",
+"heb": "וַיַּחֲזֵק הָאִישׁ בְּפִילַגְשׁוֹ וַיֹּצֵא אֲלֵיהֶם הַחוּץ וַיֵּדְעוּ אוֹתָהּ וַיִּתְעַלְּלוּ־בָהּ כָּל־הַלַּיְלָה … וְיָדֶיהָ עַל־הַסַּף … קוּמִי וְנֵלֵכָה וְאֵין עֹנֶה",
+"gloss": "and the man seized his concubine and brought her out to them outside, and they knew her and abused her all the night … and her hands on the threshold … 'Get up and let us go', and there was none answering",
+"claim": "The narrator states that the Levite put his concubine out to the men, who raped and abused her all night; at dawn she fell at the door of the house with her hands on the threshold, and in the morning he told her to get up, received no answer, and took her home on the donkey.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gibeah of Benjamin; 'in those days there was no king in Israel'",
+"divergence": "19.25 ketiv בעלות, qere כַּעֲלוֹת.",
+"ambiguity": "The text does not state whether she was dead when found.",
+"keyTerms": [
+{
+"lemma": "הִתְעַלֵּל",
+"gloss": "abuse"
+},
+{
+"lemma": "סַף",
+"gloss": "threshold"
+},
+{
+"lemma": "פִּילֶגֶשׁ",
+"gloss": "concubine"
+}
+]
+},
+{
+"id": "Judg.19.29a",
+"ref": "Judg.19.29",
+"end": "Judg.19.30",
+"heb": "וַיְנַתְּחֶהָ לַעֲצָמֶיהָ לִשְׁנֵים עָשָׂר נְתָחִים וַיְשַׁלְּחֶהָ בְּכֹל גְּבוּל יִשְׂרָאֵל … לֹא־נִהְיְתָה וְלֹא־נִרְאֲתָה כָּזֹאת לְמִיּוֹם עֲלוֹת בְּנֵי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם",
+"gloss": "and he cut her up by her bones into twelve pieces and sent her into all the territory of Israel … 'There has not happened nor been seen such a thing from the day the sons of Israel came up from the land of Egypt'",
+"claim": "The narrator states that the Levite cut his concubine into twelve pieces and sent them throughout Israel, and all who saw said nothing like it had happened since Israel came up from Egypt, calling for counsel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "all who saw",
+"of": "the deed",
+"ref": "Judg.19.30",
+"note": "unprecedented since the exodus"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain ending in frequentative weqatal and collective speech"
+},
+"setting": "the Levite's home; all Israel",
+"links": [
+{
+"ref": "1Sam.11.7",
+"type": "repetition",
+"note": "cutting up and sending וַיְנַתְּחֵהוּ וַיְשַׁלַּח בְּכָל־גְּבוּל יִשְׂרָאֵל",
+"to": [
+"1Sam.11.4a"
+]
+}
+],
+"divergence": "LXX 19.30 has a longer text in which the Levite commands the messengers what to say.",
+"flag": {
+"reason": "LXX plus in 19.30 unverified."
+},
+"keyTerms": [
+{
+"lemma": "נִתַּח",
+"gloss": "cut in pieces"
+},
+{
+"lemma": "נֵתַח",
+"gloss": "piece"
+}
+]
+},
+{
+"id": "Judg.20.1a",
+"ref": "Judg.20.1",
+"end": "Judg.20.2",
+"heb": "וַתִּקָּהֵל הָעֵדָה כְּאִישׁ אֶחָד לְמִדָּן וְעַד־בְּאֵר שֶׁבַע … בִּקְהַל עַם הָאֱלֹהִים אַרְבַּע מֵאוֹת אֶלֶף אִישׁ רַגְלִי שֹׁלֵף חָרֶב",
+"gloss": "and the congregation assembled as one man from Dan to Beersheba … in the assembly of the people of God, four hundred thousand footmen drawing sword",
+"claim": "The narrator states that all Israel, from Dan to Beersheba and Gilead, assembled as one man to YHWH at Mizpah, the chiefs of the tribes standing in the assembly of the people of God, four hundred thousand sword-bearing infantry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with numerical muster"
+},
+"setting": "Mizpah",
+"links": [
+{
+"ref": "1Sam.3.20",
+"type": "formula",
+"note": "מִדָּן וְעַד־בְּאֵר שָׁבַע",
+"to": [
+"1Sam.3.19a"
+]
+}
+],
+"metaCandidate": "Large army figures (400,000) bearing on Iron I demography",
+"keyTerms": [
+{
+"lemma": "עֵדָה",
+"gloss": "congregation"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "אִישׁ אֶחָד",
+"gloss": "one man"
+}
+]
+},
+{
+"id": "Judg.20.3a",
+"ref": "Judg.20.3",
+"end": "Judg.20.7",
+"heb": "אוֹתִי דִּמּוּ לַהֲרֹג וְאֶת־פִּילַגְשִׁי עִנּוּ וַתָּמֹת … כִּי עָשׂוּ זִמָּה וּנְבָלָה בְּיִשְׂרָאֵל",
+"gloss": "Me they intended to kill, and my concubine they abused and she died … for they did lewdness and outrage in Israel",
+"claim": "The Levite, husband of the murdered woman, tells the assembly that the lords of Gibeah surrounded the house intending to kill him, raped his concubine so that she died, and that he cut her up and sent her through Israel because they committed lewdness and outrage in Israel; he asks for counsel.",
+"speaker": {
+"type": "human",
+"name": "the Levite",
+"mediator": null
+},
+"addressee": "the assembly of Israel",
+"evaluations": [
+{
+"evaluator": "the Levite",
+"of": "the lords of Gibeah",
+"ref": "Judg.20.6",
+"note": "זִמָּה וּנְבָלָה בְּיִשְׂרָאֵל, lewdness and outrage in Israel"
+},
+{
+"evaluator": "narrator",
+"of": "the concubine",
+"ref": "Judg.20.4",
+"note": "הָאִשָּׁה הַנִּרְצָחָה, the murdered woman"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "testimony speech",
+"criterion": "first-person report in wayyiqtol (וָ-) with כִּי justification"
+},
+"setting": "Mizpah",
+"links": [
+{
+"ref": "Gen.34.7",
+"type": "formula",
+"note": "נְבָלָה עָשָׂה בְיִשְׂרָאֵל",
+"to": [
+"Gen.34.6a"
+]
+},
+{
+"ref": "Deut.22.21",
+"type": "formula",
+"note": "עָשְׂתָה נְבָלָה בְּיִשְׂרָאֵל",
+"to": [
+"Deut.22.20a"
+]
+}
+],
+"ambiguity": "His account (intent to kill him) differs from the narrator's (19.22, desire to 'know' him); the text leaves the difference unremarked.",
+"keyTerms": [
+{
+"lemma": "נְבָלָה",
+"gloss": "outrage"
+},
+{
+"lemma": "זִמָּה",
+"gloss": "lewdness"
+},
+{
+"lemma": "רָצַח",
+"gloss": "murder"
+}
+]
+},
+{
+"id": "Judg.20.8a",
+"ref": "Judg.20.8",
+"end": "Judg.20.11",
+"heb": "לֹא נֵלֵךְ אִישׁ לְאָהֳלוֹ … וְעַתָּה זֶה הַדָּבָר אֲשֶׁר נַעֲשֶׂה לַגִּבְעָה עָלֶיהָ בְּגוֹרָל … כְּכָל־הַנְּבָלָה אֲשֶׁר עָשָׂה בְּיִשְׂרָאֵל",
+"gloss": "We will not go each to his tent … and now this is the thing we will do to Gibeah: against it by lot … according to all the outrage which it did in Israel",
+"claim": "The people rise as one, resolving not to go home but to go against Gibeah by lot, taking a tenth of the men to provision the army, to repay Gibeah for all the outrage it did in Israel; all Israel gathers against the city united.",
+"speaker": {
+"type": "collective",
+"name": "all the people of Israel",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "collective resolution",
+"criterion": "first-person plural cohortative/yiqtol speech"
+},
+"setting": "Mizpah",
+"keyTerms": [
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot"
+},
+{
+"lemma": "נְבָלָה",
+"gloss": "outrage"
+},
+{
+"lemma": "חָבֵר",
+"gloss": "united"
+}
+]
+},
+{
+"id": "Judg.20.12a",
+"ref": "Judg.20.12",
+"end": "Judg.20.13",
+"heb": "מָה הָרָעָה הַזֹּאת אֲשֶׁר נִהְיְתָה בָּכֶם וְעַתָּה תְּנוּ אֶת־הָאֲנָשִׁים בְּנֵי־בְלִיַּעַל אֲשֶׁר בַּגִּבְעָה וּנְמִיתֵם וּנְבַעֲרָה רָעָה מִיִּשְׂרָאֵל",
+"gloss": "What is this evil that has happened among you? And now give the men, sons of worthlessness, who are in Gibeah, that we may put them to death and burn out evil from Israel",
+"claim": "The tribes of Israel demand that Benjamin hand over the worthless men of Gibeah so they may be executed and evil purged from Israel; Benjamin refuses to listen to their brothers.",
+"speaker": {
+"type": "collective",
+"name": "the tribes of Israel",
+"mediator": "messengers"
+},
+"addressee": "the tribes of Benjamin",
+"evaluations": [
+{
+"evaluator": "the tribes of Israel",
+"of": "the men of Gibeah",
+"ref": "Judg.20.13",
+"note": "בְּנֵי־בְלִיַּעַל, sons of worthlessness"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "diplomatic demand",
+"criterion": "messenger speech with imperative and cohortatives"
+},
+"setting": "the war of the tribes of Israel against Benjamin at Gibeah, Bethel and Mizpah",
+"purposes": [
+{
+"marker": "other",
+"heb": "וּנְמִיתֵם וּנְבַעֲרָה רָעָה מִיִּשְׂרָאֵל",
+"gloss": "that we may kill them and purge evil from Israel",
+"class": "purpose",
+"who": "the tribes of Israel"
+}
+],
+"links": [
+{
+"ref": "Deut.17.12",
+"type": "formula",
+"note": "וּבִעַרְתָּ הָרָע מִיִּשְׂרָאֵל",
+"to": [
+"Deut.17.12a"
+]
+},
+{
+"ref": "Deut.22.22",
+"type": "formula",
+"note": "וּבִעַרְתָּ הָרָע מִיִּשְׂרָאֵל",
+"to": [
+"Deut.22.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בִּעֵר",
+"gloss": "burn out / purge"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+}
+]
+},
+{
+"id": "Judg.20.14a",
+"ref": "Judg.20.14",
+"end": "Judg.20.17",
+"heb": "עֶשְׂרִים וְשִׁשָּׁה אֶלֶף אִישׁ שֹׁלֵף חָרֶב … שְׁבַע מֵאוֹת אִישׁ בָּחוּר אִטֵּר יַד־יְמִינוֹ כָּל־זֶה קֹלֵעַ בָּאֶבֶן אֶל־הַשַּׂעֲרָה וְלֹא יַחֲטִא … אַרְבַּע מֵאוֹת אֶלֶף אִישׁ שֹׁלֵף חָרֶב",
+"gloss": "twenty-six thousand men drawing sword … seven hundred chosen men bound in the right hand, every one slinging a stone at a hair and not missing … four hundred thousand men drawing sword",
+"claim": "The narrator states that Benjamin mustered twenty-six thousand swordsmen besides seven hundred chosen left-handed men of Gibeah who could sling a stone at a hair without missing, and that Israel apart from Benjamin mustered four hundred thousand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "muster list",
+"criterion": "numerical census formula (הִתְפָּקְדוּ) with descriptive clauses"
+},
+"setting": "the war of the tribes of Israel against Benjamin at Gibeah, Bethel and Mizpah",
+"links": [
+{
+"ref": "Judg.3.15",
+"type": "repetition",
+"note": "אִטֵּר יַד־יְמִינוֹ of the Benjaminite Ehud",
+"to": [
+"Judg.3.15a"
+]
+}
+],
+"divergence": "LXX has differing figures for Benjamin's muster (e.g. 25,000 in some witnesses).",
+"metaCandidate": "Slingers in ancient Near Eastern warfare (Lachish reliefs)",
+"flag": {
+"reason": "The Benjaminite totals (26,000 here; 25,100 and 25,000 in 20.35, 20.46) and LXX figures are unverified."
+},
+"keyTerms": [
+{
+"lemma": "אִטֵּר",
+"gloss": "bound / left-handed"
+},
+{
+"lemma": "קָלַע",
+"gloss": "sling"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "muster"
+}
+]
+},
+{
+"id": "Judg.20.18a",
+"ref": "Judg.20.18",
+"end": "Judg.20.21",
+"heb": "מִי יַעֲלֶה־לָּנוּ בַתְּחִלָּה לַמִּלְחָמָה עִם־בְּנֵי בִנְיָמִן וַיֹּאמֶר יְהוָה יְהוּדָה בַתְּחִלָּה",
+"gloss": "Who will go up for us first to the battle against the sons of Benjamin? And YHWH said, 'Judah first'",
+"claim": "The Israelites inquire of God at Bethel who should go up first against Benjamin, and YHWH answers 'Judah first'; the narrator states that Benjamin then destroyed twenty-two thousand of Israel that day.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracular inquiry",
+"criterion": "question to God with short divine answer, then wayyiqtol battle report"
+},
+"setting": "Bethel; Gibeah",
+"links": [
+{
+"ref": "Judg.1.1",
+"type": "repetition",
+"note": "מִי יַעֲלֶה־לָּנוּ ... בַּתְּחִלָּה",
+"to": [
+"Judg.1.1a"
+]
+},
+{
+"ref": "Judg.1.2",
+"type": "repetition",
+"note": "answer יְהוּדָה יַעֲלֶה",
+"to": [
+"Judg.1.1a"
+]
+}
+],
+"metaCandidate": "Bethel (Beitin) as cult site",
+"ambiguity": "בֵית־אֵל may be the place Bethel or 'the house of God'.",
+"keyTerms": [
+{
+"lemma": "שָׁאַל",
+"gloss": "inquire"
+},
+{
+"lemma": "תְּחִלָּה",
+"gloss": "first"
+},
+{
+"lemma": "יְהוּדָה",
+"gloss": "Judah"
+}
+]
+},
+{
+"id": "Judg.20.22a",
+"ref": "Judg.20.22",
+"end": "Judg.20.25",
+"heb": "הַאוֹסִיף לָגֶשֶׁת לַמִּלְחָמָה עִם־בְּנֵי בִנְיָמִן אָחִי וַיֹּאמֶר יְהוָה עֲלוּ אֵלָיו … עוֹד שְׁמֹנַת עָשָׂר אֶלֶף אִישׁ אָרְצָה",
+"gloss": "Shall I again draw near to battle with the sons of Benjamin my brother? And YHWH said, 'Go up against him' … another eighteen thousand men to the ground",
+"claim": "After weeping before YHWH until evening, Israel asks whether to fight Benjamin its brother again, and YHWH says 'Go up against him'; the narrator states that on the second day Benjamin destroyed eighteen thousand more of Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracular inquiry",
+"criterion": "question with הַ- interrogative and divine imperative, then battle report"
+},
+"setting": "Bethel; Gibeah",
+"keyTerms": [
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "אָח",
+"gloss": "brother"
+}
+]
+},
+{
+"id": "Judg.20.26a",
+"ref": "Judg.20.26",
+"end": "Judg.20.28",
+"heb": "וַיִּבְכּוּ וַיֵּשְׁבוּ שָׁם לִפְנֵי יְהוָה וַיָּצוּמוּ … וְשָׁם אֲרוֹן בְּרִית הָאֱלֹהִים בַּיָּמִים הָהֵם וּפִינְחָס בֶּן־אֶלְעָזָר בֶּן־אַהֲרֹן עֹמֵד לְפָנָיו … עֲלוּ כִּי מָחָר אֶתְּנֶנּוּ בְיָדֶךָ",
+"gloss": "and they wept and sat there before YHWH and fasted … and there was the ark of the covenant of God in those days, and Phinehas son of Eleazar son of Aaron was standing before it … 'Go up, for tomorrow I will give him into your hand'",
+"claim": "The narrator states that all Israel wept, fasted and offered burnt and peace offerings before YHWH at Bethel, where the ark of the covenant of God then was, with Phinehas son of Eleazar son of Aaron ministering; YHWH answers their inquiry: go up, for tomorrow he will give Benjamin into their hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_purposes",
+"history_geography",
+"law"
+],
+"form": {
+"label": "oracular inquiry",
+"criterion": "narrative of rites with parenthetical notice and divine reply with כִּי clause"
+},
+"setting": "Bethel, where the ark then stood",
+"links": [
+{
+"ref": "Num.25.7",
+"type": "repetition",
+"note": "פִּינְחָס בֶּן־אֶלְעָזָר בֶּן־אַהֲרֹן",
+"to": [
+"Num.25.6a"
+]
+}
+],
+"metaCandidate": "Chronological setting implied by Phinehas grandson of Aaron",
+"keyTerms": [
+{
+"lemma": "אֲרוֹן בְּרִית",
+"gloss": "ark of the covenant"
+},
+{
+"lemma": "צוּם",
+"gloss": "fast"
+},
+{
+"lemma": "נָתַן בְּיָד",
+"gloss": "give into hand"
+}
+]
+},
+{
+"id": "Judg.20.29a",
+"ref": "Judg.20.29",
+"end": "Judg.20.34",
+"heb": "נִגָּפִים הֵם לְפָנֵינוּ כְּבָרִאשֹׁנָה … נָנוּסָה וּנְתַקְּנֻהוּ מִן־הָעִיר אֶל־הַמְסִלּוֹת … וְהֵם לֹא יָדְעוּ כִּי־נֹגַעַת עֲלֵיהֶם הָרָעָה",
+"gloss": "'They are struck down before us as at the first' … 'Let us flee and draw them away from the city to the highways' … and they did not know that the evil was touching them",
+"claim": "The narrator states that Israel set an ambush around Gibeah, feigned the earlier pattern so Benjamin pursued onto the highways thinking Israel beaten as before, while ten thousand chosen men attacked from opposite Gibeah, and Benjamin did not know disaster was upon them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gibeah, Baal-tamar, roads to Bethel and Gibeah",
+"links": [
+{
+"ref": "Josh.8.6",
+"type": "repetition",
+"note": "feigned flight: נָסִים לְפָנֵינוּ כַּאֲשֶׁר בָּרִאשֹׁנָה",
+"to": [
+"Josh.8.3a"
+]
+}
+],
+"flag": {
+"reason": "מִמַּעֲרֵה־גָבַע (20.33) is obscure ('from the bare place/cave of Geba'); the reading is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אָרַב",
+"gloss": "ambush"
+},
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "מְסִלָּה",
+"gloss": "highway"
+}
+]
+},
+{
+"id": "Judg.20.35a",
+"ref": "Judg.20.35",
+"end": "Judg.20.35",
+"heb": "וַיִּגֹּף יְהוָה אֶת־בִּנְיָמִן לִפְנֵי יִשְׂרָאֵל וַיַּשְׁחִיתוּ בְנֵי יִשְׂרָאֵל בְּבִנְיָמִן בַּיּוֹם הַהוּא עֶשְׂרִים וַחֲמִשָּׁה אֶלֶף וּמֵאָה אִישׁ",
+"gloss": "And YHWH struck Benjamin before Israel, and the sons of Israel destroyed in Benjamin that day twenty-five thousand and one hundred men",
+"claim": "The narrator states that YHWH struck Benjamin before Israel and that Israel destroyed 25,100 Benjaminite swordsmen that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "wayyiqtol summary with divine subject and number"
+},
+"setting": "the war of the tribes of Israel against Benjamin at Gibeah, Bethel and Mizpah",
+"keyTerms": [
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "שִׁחֵת",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Judg.20.36a",
+"ref": "Judg.20.36",
+"end": "Judg.20.41",
+"heb": "וְהַמּוֹעֵד הָיָה לְאִישׁ יִשְׂרָאֵל עִם־הָאֹרֵב הֶרֶב לְהַעֲלוֹתָם מַשְׂאַת הֶעָשָׁן מִן־הָעִיר … וְהִנֵּה עָלָה כְלִיל־הָעִיר הַשָּׁמָיְמָה",
+"gloss": "and the appointed signal for the men of Israel with the ambush was … to make a great column of smoke go up from the city … and behold the whole city was going up to the heavens",
+"claim": "The narrator states in detail that Israel gave ground, trusting the ambush, which rushed Gibeah and struck it; at the agreed smoke signal Israel turned, and Benjamin, seeing the whole city going up in smoke, was terrified, knowing disaster had reached them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gibeah",
+"links": [
+{
+"ref": "Josh.8.20",
+"type": "repetition",
+"note": "עָלָה עֲשַׁן הָעִיר הַשָּׁמַיְמָה",
+"to": [
+"Josh.8.20a"
+]
+},
+{
+"ref": "Deut.13.17",
+"type": "repetition",
+"note": "burning a city כָּלִיל",
+"to": [
+"Deut.13.13a"
+]
+}
+],
+"flag": {
+"reason": "הֶרֶב in 20.38 is syntactically obscure (possibly 'make great' or a corruption of 'sword')."
+},
+"keyTerms": [
+{
+"lemma": "מַשְׂאֵת",
+"gloss": "signal / column"
+},
+{
+"lemma": "כָּלִיל",
+"gloss": "whole (offering)"
+},
+{
+"lemma": "אֹרֵב",
+"gloss": "ambush"
+}
+]
+},
+{
+"id": "Judg.20.42a",
+"ref": "Judg.20.42",
+"end": "Judg.20.46",
+"heb": "וַיִּפְּלוּ מִבִּנְיָמִן שְׁמֹנָה־עָשָׂר אֶלֶף אִישׁ … וַיְהִי כָל־הַנֹּפְלִים מִבִּנְיָמִן עֶשְׂרִים וַחֲמִשָּׁה אֶלֶף אִישׁ שֹׁלֵף חֶרֶב בַּיּוֹם הַהוּא",
+"gloss": "and there fell of Benjamin eighteen thousand men … and all who fell of Benjamin were twenty-five thousand men drawing sword that day",
+"claim": "The narrator states that Benjamin fled toward the wilderness, was surrounded and pursued, losing eighteen thousand, then five thousand on the highways and two thousand at Gidom, a total of twenty-five thousand men of valour that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the fallen Benjaminites",
+"ref": "Judg.20.44",
+"note": "אַנְשֵׁי־חָיִל, men of valour"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "wilderness road, rock of Rimmon, Gidom",
+"flag": {
+"reason": "מְנוּחָה הִדְרִיכֻהוּ (20.43) is obscure (perhaps a place name, LXX 'from Nouha'); the total 25,000 differs from 25,100 in 20.35."
+},
+"keyTerms": [
+{
+"lemma": "נָפַל",
+"gloss": "fall"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+}
+]
+},
+{
+"id": "Judg.20.47a",
+"ref": "Judg.20.47",
+"end": "Judg.20.48",
+"heb": "שֵׁשׁ מֵאוֹת אִישׁ וַיֵּשְׁבוּ בְּסֶלַע רִמּוֹן אַרְבָּעָה חֳדָשִׁים … וַיַּכּוּם לְפִי־חֶרֶב מֵעִיר מְתֹם עַד־בְּהֵמָה … שִׁלְּחוּ בָאֵשׁ",
+"gloss": "six hundred men, and they stayed at the rock of Rimmon four months … and they struck them with the edge of the sword, from the city, men, to beast … they set on fire",
+"claim": "The narrator states that six hundred Benjaminites fled to the rock of Rimmon and stayed four months, while Israel returned and put Benjamin's towns, people and cattle to the sword and burned all the towns.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "rock of Rimmon; towns of Benjamin",
+"links": [
+{
+"ref": "Judg.20.45",
+"type": "repetition",
+"note": "אֶל־סֶלַע הָרִמּוֹן",
+"to": [
+"Judg.20.42a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "מְתֹם",
+"gloss": "whole / men"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Judg.21.1a",
+"ref": "Judg.21.1",
+"end": "Judg.21.4",
+"heb": "אִישׁ מִמֶּנּוּ לֹא־יִתֵּן בִּתּוֹ לְבִנְיָמִן לְאִשָּׁה … לָמָה יְהוָה אֱלֹהֵי יִשְׂרָאֵל הָיְתָה זֹּאת בְּיִשְׂרָאֵל לְהִפָּקֵד הַיּוֹם מִיִּשְׂרָאֵל שֵׁבֶט אֶחָד",
+"gloss": "No man of us shall give his daughter to Benjamin as wife … Why, YHWH God of Israel, has this happened in Israel, that one tribe should today be missing from Israel?",
+"claim": "The narrator states that the men of Israel had sworn at Mizpah not to give their daughters to Benjamin; at Bethel the people wept bitterly before God, asking YHWH why one tribe should be missing from Israel, and the next day built an altar and offered sacrifices.",
+"speaker": {
+"type": "collective",
+"name": "the people of Israel",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with communal lament",
+"criterion": "oath report and לָמָה question addressed to YHWH, wayyiqtol rites"
+},
+"setting": "Mizpah (oath); Bethel",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהִפָּקֵד הַיּוֹם מִיִּשְׂרָאֵל שֵׁבֶט אֶחָד",
+"gloss": "so that one tribe is missing today from Israel",
+"class": "result",
+"who": "the situation (no agent named)"
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "be missing"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+}
+]
+},
+{
+"id": "Judg.21.5a",
+"ref": "Judg.21.5",
+"end": "Judg.21.7",
+"heb": "כִּי הַשְּׁבוּעָה הַגְּדוֹלָה הָיְתָה … מוֹת יוּמָת … נִגְדַּע הַיּוֹם שֵׁבֶט אֶחָד מִיִּשְׂרָאֵל … וַאֲנַחְנוּ נִשְׁבַּעְנוּ בַיהוָה לְבִלְתִּי תֵּת־לָהֶם מִבְּנוֹתֵינוּ לְנָשִׁים",
+"gloss": "for the great oath was … 'he shall surely be put to death' … 'one tribe is cut off today from Israel' … 'and we have sworn by YHWH not to give them of our daughters as wives'",
+"claim": "The Israelites ask who did not come up to YHWH at Mizpah, recalling the great oath that such should surely die; they relent toward Benjamin their brother, lamenting one tribe cut off, and ask how to provide wives for the survivors since they swore by YHWH not to give their daughters.",
+"speaker": {
+"type": "collective",
+"name": "the sons of Israel",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "deliberative speech",
+"criterion": "collective questions with oath citation"
+},
+"setting": "Bethel",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "נִשְׁבַּעְנוּ בַיהוָה לְבִלְתִּי תֵּת־לָהֶם מִבְּנוֹתֵינוּ",
+"gloss": "we swore by YHWH not to give them of our daughters",
+"class": "content",
+"who": "the sons of Israel"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "הַשְּׁבוּעָה הַגְּדוֹלָה",
+"note": "the oath is designated 'the great oath' [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"links": [
+{
+"ref": "Judg.21.1",
+"type": "back_reference",
+"note": "the oath at Mizpah not to give daughters to Benjamin",
+"to": [
+"Judg.21.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁבוּעָה",
+"gloss": "oath"
+},
+{
+"lemma": "נִחַם",
+"gloss": "relent"
+},
+{
+"lemma": "גָּדַע",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Judg.21.8a",
+"ref": "Judg.21.8",
+"end": "Judg.21.12",
+"heb": "לֹא בָא־אִישׁ אֶל־הַמַּחֲנֶה מִיָּבֵישׁ גִּלְעָד … כָּל־זָכָר וְכָל־אִשָּׁה יֹדַעַת מִשְׁכַּב־זָכָר תַּחֲרִימוּ … אַרְבַּע מֵאוֹת נַעֲרָה בְתוּלָה",
+"gloss": "no man came to the camp from Jabesh-gilead … 'every male and every woman knowing the lying of a male you shall devote to destruction' … four hundred young women, virgins",
+"claim": "The narrator states that no one from Jabesh-gilead had come to the assembly; the congregation sent twelve thousand warriors with orders to put its inhabitants to the sword, devoting every male and every non-virgin woman, and they brought four hundred virgins to the camp at Shiloh in the land of Canaan.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with embedded command speech"
+},
+"setting": "Jabesh-gilead; camp at Shiloh in the land of Canaan",
+"links": [
+{
+"ref": "Num.31.17",
+"type": "repetition",
+"note": "וְכָל־אִשָּׁה יֹדַעַת אִישׁ לְמִשְׁכַּב זָכָר",
+"to": [
+"Num.31.13a"
+]
+},
+{
+"ref": "Num.31.18",
+"type": "repetition",
+"note": "sparing women who have not known lying with a male",
+"to": [
+"Num.31.13a"
+]
+}
+],
+"metaCandidate": "Jabesh-gilead (Transjordan, Wadi Yabis)",
+"keyTerms": [
+{
+"lemma": "הֶחֱרִים",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "בְּתוּלָה",
+"gloss": "virgin"
+},
+{
+"lemma": "מִשְׁכָּב",
+"gloss": "lying"
+}
+]
+},
+{
+"id": "Judg.21.13a",
+"ref": "Judg.21.13",
+"end": "Judg.21.15",
+"heb": "וַיִּקְרְאוּ לָהֶם שָׁלוֹם … וְלֹא־מָצְאוּ לָהֶם כֵּן וְהָעָם נִחָם לְבִנְיָמִן כִּי־עָשָׂה יְהוָה פֶּרֶץ בְּשִׁבְטֵי יִשְׂרָאֵל",
+"gloss": "and they proclaimed peace to them … and they did not find enough for them; and the people relented for Benjamin, because YHWH had made a breach in the tribes of Israel",
+"claim": "The narrator states that the congregation proclaimed peace to the Benjaminites at the rock of Rimmon and gave them the women of Jabesh-gilead, which were not enough, and that the people grieved for Benjamin because YHWH had made a breach in Israel's tribes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "rock of Rimmon",
+"keyTerms": [
+{
+"lemma": "פֶּרֶץ",
+"gloss": "breach"
+},
+{
+"lemma": "נִחַם",
+"gloss": "relent / grieve"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Judg.21.16a",
+"ref": "Judg.21.16",
+"end": "Judg.21.18",
+"heb": "מַה־נַּעֲשֶׂה לַנּוֹתָרִים לְנָשִׁים … יְרֻשַּׁת פְּלֵיטָה לְבִנְיָמִן וְלֹא־יִמָּחֶה שֵׁבֶט מִיִּשְׂרָאֵל … אָרוּר נֹתֵן אִשָּׁה לְבִנְיָמִן",
+"gloss": "What shall we do for wives for those remaining? … 'an inheritance of escape for Benjamin, that a tribe not be wiped out from Israel' … 'cursed be he who gives a wife to Benjamin'",
+"claim": "The elders of the congregation ask how to provide wives for the remaining Benjaminites since the women of Benjamin are destroyed, affirm that Benjamin's survivors must keep an inheritance so no tribe is blotted out, but note they cannot give their daughters because of the oath cursing whoever gives a wife to Benjamin.",
+"speaker": {
+"type": "collective",
+"name": "the elders of the congregation",
+"mediator": null
+},
+"addressee": "the congregation",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "deliberative speech",
+"criterion": "questions and statements in collective direct speech citing an oath formula (אָרוּר)"
+},
+"setting": "the camp at Shiloh",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלֹא־יִמָּחֶה שֵׁבֶט מִיִּשְׂרָאֵל",
+"gloss": "and a tribe shall not be wiped out from Israel",
+"class": "purpose",
+"who": "the elders"
+}
+],
+"links": [
+{
+"ref": "Judg.21.1",
+"type": "back_reference",
+"note": "the oath against giving daughters to Benjamin",
+"to": [
+"Judg.21.1a"
+]
+}
+],
+"flag": {
+"reason": "The syntax of יְרֻשַּׁת פְּלֵיטָה לְבִנְיָמִן in 21.17 is compressed and its exact sense uncertain."
+},
+"keyTerms": [
+{
+"lemma": "יְרֻשָּׁה",
+"gloss": "inheritance"
+},
+{
+"lemma": "פְּלֵיטָה",
+"gloss": "escaped remnant"
+},
+{
+"lemma": "אָרוּר",
+"gloss": "cursed"
+},
+{
+"lemma": "מָחָה",
+"gloss": "wipe out"
+}
+]
+},
+{
+"id": "Judg.21.19a",
+"ref": "Judg.21.19",
+"end": "Judg.21.19",
+"heb": "הִנֵּה חַג־יְהוָה בְּשִׁלוֹ מִיָּמִים יָמִימָה אֲשֶׁר מִצְּפוֹנָה לְבֵית־אֵל מִזְרְחָה הַשֶּׁמֶשׁ לִמְסִלָּה הָעֹלָה מִבֵּית־אֵל שְׁכֶמָה וּמִנֶּגֶב לִלְבוֹנָה",
+"gloss": "Behold, the feast of YHWH in Shiloh from year to year, which is north of Bethel, east of the highway that goes up from Bethel to Shechem, and south of Lebonah",
+"claim": "The elders state that there is a yearly feast of YHWH at Shiloh, and the text locates Shiloh north of Bethel, east of the highway from Bethel to Shechem and south of Lebonah.",
+"speaker": {
+"type": "collective",
+"name": "the elders of the congregation",
+"mediator": null
+},
+"addressee": "the congregation",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "speech with geographical notice",
+"criterion": "הִנֵּה clause with directional descriptors"
+},
+"setting": "the camp at Shiloh",
+"metaCandidate": "Location of Shiloh (Khirbet Seilun), Lebonah (el-Lubban), Bethel-Shechem road",
+"keyTerms": [
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "שִׁלוֹ",
+"gloss": "Shiloh"
+}
+]
+},
+{
+"id": "Judg.21.20a",
+"ref": "Judg.21.20",
+"end": "Judg.21.22",
+"heb": "וַאֲרַבְתֶּם בַּכְּרָמִים … וַחֲטַפְתֶּם לָכֶם אִישׁ אִשְׁתּוֹ מִבְּנוֹת שִׁילוֹ … חָנּוּנוּ אוֹתָם … כִּי לֹא אַתֶּם נְתַתֶּם לָהֶם כָּעֵת תֶּאְשָׁמוּ",
+"gloss": "and lie in wait in the vineyards … and seize for yourselves each man his wife from the daughters of Shiloh … 'Be gracious to us for them … for you did not give to them; at this time you would be guilty'",
+"claim": "The elders instruct the Benjaminites to lie in wait in the vineyards and seize each a wife from the daughters of Shiloh as they come out to dance, and plan to answer protesting fathers and brothers that they should be gracious, since by not having given the women themselves they incur no guilt under the oath.",
+"speaker": {
+"type": "collective",
+"name": "the elders of the congregation",
+"mediator": null
+},
+"addressee": "the sons of Benjamin",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction speech",
+"criterion": "imperatives and weqatal sequence with anticipated dialogue"
+},
+"setting": "vineyards of Shiloh at the feast",
+"links": [
+{
+"ref": "Judg.11.34",
+"type": "repetition",
+"note": "women coming out בִּמְחֹלוֹת",
+"to": [
+"Judg.11.34a"
+]
+}
+],
+"divergence": "21.20 ketiv ויצו (singular), qere וַיְצַוּוּ; 21.22 ketiv לרוב, qere לָרִיב ('to contend').",
+"flag": {
+"reason": "21.22 is syntactically difficult (כִּי לֹא לָקַחְנוּ אִישׁ אִשְׁתּוֹ בַּמִּלְחָמָה and the closing clause); ketiv/qere unverified."
+},
+"keyTerms": [
+{
+"lemma": "חָטַף",
+"gloss": "seize"
+},
+{
+"lemma": "אָשַׁם",
+"gloss": "be guilty"
+},
+{
+"lemma": "מָחוֹל",
+"gloss": "dance"
+}
+]
+},
+{
+"id": "Judg.21.23a",
+"ref": "Judg.21.23",
+"end": "Judg.21.24",
+"heb": "וַיִּשְׂאוּ נָשִׁים לְמִסְפָּרָם מִן־הַמְּחֹלְלוֹת אֲשֶׁר גָּזָלוּ … וַיִּבְנוּ אֶת־הֶעָרִים וַיֵּשְׁבוּ בָּהֶם … וַיֵּצְאוּ מִשָּׁם אִישׁ לְנַחֲלָתוֹ",
+"gloss": "and they took wives according to their number from the dancers whom they seized … and they rebuilt the cities and dwelt in them … and they went out from there each to his inheritance",
+"claim": "The narrator states that the Benjaminites did so, took wives by their number from the dancers they seized, returned to their inheritance, rebuilt the towns and lived in them, and the Israelites dispersed each to his tribe, clan and inheritance.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Benjamin; all Israel",
+"keyTerms": [
+{
+"lemma": "גָּזַל",
+"gloss": "seize by force"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Judg.21.25a",
+"ref": "Judg.21.25",
+"end": "Judg.21.25",
+"heb": "בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל אִישׁ הַיָּשָׁר בְּעֵינָיו יַעֲשֶׂה",
+"gloss": "In those days there was no king in Israel; each man did what was right in his own eyes",
+"claim": "The narrator closes the book stating that in those days there was no king in Israel and each did what was right in his own eyes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Israel in that period",
+"ref": "Judg.21.25",
+"note": "each did הַיָּשָׁר בְּעֵינָיו"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrator's refrain",
+"criterion": "verbless clause plus frequentative yiqtol; book-closing refrain"
+},
+"setting": "the period of the judges, as viewed by the narrator",
+"links": [
+{
+"ref": "Judg.17.6",
+"type": "repetition",
+"note": "verbatim refrain",
+"to": [
+"Judg.17.6a"
+]
+},
+{
+"ref": "Deut.12.8",
+"type": "repetition",
+"note": "אִישׁ כָּל־הַיָּשָׁר בְּעֵינָיו",
+"to": [
+"Deut.12.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+}
+]
+}
+]

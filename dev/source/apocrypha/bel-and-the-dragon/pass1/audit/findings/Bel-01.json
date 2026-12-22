@@ -1,0 +1,46 @@
+{
+ "unit": "Bel-01",
+ "entries_examined": 15,
+ "verses_examined": 36,
+ "verdicts": {
+  "Bel.1.1a": "minor",
+  "Bel.1.2a": "ok",
+  "Bel.1.3a": "ok",
+  "Bel.1.5a": "major",
+  "Bel.1.8a": "ok",
+  "Bel.1.10a": "minor",
+  "Bel.1.13a": "minor",
+  "Bel.1.14a": "ok",
+  "Bel.1.16a": "ok",
+  "Bel.1.19a": "ok",
+  "Bel.1.23a": "ok",
+  "Bel.1.27a": "ok",
+  "Bel.1.28a": "ok",
+  "Bel.1.31a": "ok",
+  "Bel.1.33a": "ok"
+ },
+ "issues": [
+  {
+   "id": "Bel.1.5a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The callback link to Ps.115.4 quotes 'the work of human hands' wording that does not occur in the source verse; Bel 1:5 has only the single adjective χειροποίητα, so the link shares a theme and the root χειρ-, not the quoted wording.",
+   "evidence": "link note: 'idols the work of human hands (מעשה ידי אדם / ἔργα χειρῶν ἀνθρώπων)'; ORIG Bel.1.5: 'οὐ σέβομαι εἴδωλα χειροποίητα'; mechanical candidate: link_words_in_neither",
+   "source": "Bel-01.entries.json Bel.1.5a; Bel-01.text.tsv Bel.1.5 ORIG",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 8,
+ "minor_examples": [
+  "Bel.1.1a: the divergence on the Old Greek superscription (Habakkuk, Daniel as priest) is substantively accurate and marked 'unverified detail', but the entry carries no flag as the brief requires for divergences.",
+  "Bel.1.10a: speaker typed as the priests of Bel (human), but the claim opens 'The narrator states' and mixes narration (v.10) with the priests' proposal (vv.11-12).",
+  "Bel.1.13a: the evaluation 'deceivers' is the analyst's inference; the narrator states only that they were unconcerned and had made a hidden entrance.",
+  "Bel.1.18 (verse): the English reads 'opened the dour' for 'door'; this is probably a slip in the source edition.",
+  "Bel.1.24 (verse): the KJV English adds 'Wilt thou also say that this is of brass? lo, he liveth, he eateth and drinketh', which is absent from Swete's Theodotion. This reflects a different base text, not a different verse, and no entry builds on it.",
+  "Bel.1.36 (verse): ORIG breaks off mid-phrase at 'ἐν τῷ ῥοίζῳ τοῦ'; it belongs with the already reported Bel 37-42 gap, and the entry flags it correctly.",
+  "Bel.1.3-29 (verses): OCR slips in ORIG are source defects. They include ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν, οἰ, ψευδόμένος, θὑραν, ὤρθρίσεν, δι ὅν, οὺ, ΙΙαράδος and ἴδεν. Most are flagged in the entries, and no entry builds on a misread word.",
+  "Bel.1.1a: the setting 'Babylon under Cyrus' is repeated verbatim in every entry. It is defensible from v.3 'Βαβυλωνίοις', but the text never states it as a place in v.1."
+ ],
+ "unit_observations": "The excerpts are verbatim, the glosses are sound and the claims are faithful and neutrally attributed throughout this short narrative unit, and OCR faults are flagged conscientiously. The packet has no MORPH lines, so the glosses were checked against the Greek directly. The links to Gen.25.8 (LXX προσετέθη πρὸς τὸν λαὸν αὐτοῦ), 1Macc.2.69, Dan.6.17 (λάκκος τῶν λεόντων) and Hab.1.1 (LXX Αμβακουμ ὁ προφήτης) are genuine; their mechanical candidates arise only because the target is the Hebrew text.",
+ "auditor_uncertainty": "The Bel.1.5a severity rests on reading the calibration rule strictly, since 'handmade' and 'work of human hands' are close in sense; it could reasonably be minor. The wording of LXX Gen 25:8, 1 Macc 2:69 and LXX Hab 1:1 was confirmed from memory, not from the web."
+}

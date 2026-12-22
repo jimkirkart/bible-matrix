@@ -1,0 +1,194 @@
+{
+ "unit": "Lev-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Lev.14.1a",
+   "field": "addressee",
+   "value": "Moses",
+   "reason": "Lev 14:1 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר with no command to relay the speech; 'to relay to the Israelites' was invented."
+  },
+  {
+   "op": "set",
+   "id": "Lev.14.10a",
+   "field": "addressee",
+   "value": "Moses",
+   "reason": "Lev 14:1 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר with no command to relay the speech; 'to relay to the Israelites' was invented."
+  },
+  {
+   "op": "set",
+   "id": "Lev.14.14a",
+   "field": "addressee",
+   "value": "Moses",
+   "reason": "Lev 14:1 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר with no command to relay the speech; 'to relay to the Israelites' was invented."
+  },
+  {
+   "op": "set",
+   "id": "Lev.14.21a",
+   "field": "addressee",
+   "value": "Moses",
+   "reason": "Lev 14:1 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר with no command to relay the speech; 'to relay to the Israelites' was invented."
+  },
+  {
+   "op": "set",
+   "id": "Lev.14.30a",
+   "field": "addressee",
+   "value": "Moses",
+   "reason": "Lev 14:1 reads וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר with no command to relay the speech; 'to relay to the Israelites' was invented."
+  },
+  {
+   "op": "set",
+   "id": "Lev.16.1a",
+   "field": "claim",
+   "value": "The narrator dates this speech after the death of Aaron's two sons when they drew near before YHWH; YHWH tells Moses to tell Aaron that he is not to come at every time (בְכָל־עֵת) into the holy place inside the veil before the kapporet, so that he does not die, because YHWH appears in the cloud over the kapporet.",
+   "reason": "וְאַל־יָבֹא בְכָל־עֵת restricts entry to the occasion prescribed next (16:3 בְּזֹאת יָבֹא); 'not … at any time' read in English as an absolute ban."
+  },
+  {
+   "op": "set",
+   "id": "Lev.16.15a",
+   "field": "flag",
+   "value": {
+    "reason": "'The altar before YHWH' (16:18) is not further specified (incense altar or outer altar)."
+   },
+   "reason": "The flag's first clause restated what the text asserts (that Israel's uncleanness affects the sanctuary) and named no uncertainty; it is removed, and the genuine uncertainty about the altar is kept."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.16.23a",
+   "ref": "Lev.4.12",
+   "note": "אֶל־מִחוּץ לַמַּחֲנֶה … וְשָׂרַף אֹתוֹ … בָּאֵשׁ (4:12) / יוֹצִיא אֶל־מִחוּץ לַמַּחֲנֶה וְשָׂרְפוּ בָאֵשׁ (16:27)",
+   "reason": "The note quoted עוֹר, בָּשָׂר and פֶּרֶשׁ, which stand in Lev 4:11, not 4:12; it now quotes the wording 4:12 shares with 16:27."
+  },
+  {
+   "op": "retype",
+   "id": "Lev.15.19a",
+   "ref": "Lev.12.2",
+   "type": "callback",
+   "reason": "Lev 12:2 (כִּימֵי נִדַּת דְּוֺתָהּ) presupposes the rule stated in 15:19 rather than 15:19 referring back to it; the link is retyped as a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.15.19a",
+   "ref": "Lev.12.2",
+   "note": "שִׁבְעַת יָמִים … בְנִדָּתָהּ (15:19) / שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ (12:2)",
+   "reason": "The note now quotes the wording both verses share (seven days with נִדָּה) instead of describing a direction of dependence."
+  },
+  {
+   "op": "set",
+   "id": "Lev.17.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "the sons of Israel",
+     "ref": "Lev.17.7",
+     "note": "YHWH says that the Israelites whore after the se'irim to whom they sacrifice (לַשְּׂעִירִם אֲשֶׁר הֵם זֹנִים אַחֲרֵיהֶם)."
+    }
+   ],
+   "reason": "YHWH's verdict on Israel's practice is explicit in 17:7 and recorded in the claim, but was missing from the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Lev.20.4a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "all who whore after Molek",
+     "ref": "Lev.20.5",
+     "note": "YHWH calls those who follow the offerer 'all who whore after him, to whore after Molek' (כָּל־הַזֹּנִים אַחֲרָיו לִזְנוֹת אַחֲרֵי הַמֹּלֶךְ)."
+    }
+   ],
+   "reason": "YHWH's verdict on those who follow Molek is explicit in 20:5 and was not recorded in the evaluations."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.18.7a",
+   "finding": "Lev.18.14 (ENG): 'thy fathers brother' is missing its apostrophe; a typo in the English column.",
+   "reason": "The displayed English of Lev 18:14 still reads 'thy fathers brother'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the apostrophe ('thy father's brother') in the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.18.7a",
+   "finding": "Lev.18.15 (ENG): 'thy son' wife' drops the s of son's; a typo in the English column.",
+   "reason": "The displayed English of Lev 18:15 still reads 'thy son' wife'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'thy son's wife'."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.3a",
+   "field": "claim",
+   "value": "YHWH commands each person to revere mother and father and to keep His sabbaths, closing with 'I am YHWH your God' (אֲנִי יְהוָה אֱלֹהֵיכֶם).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.4a",
+   "field": "claim",
+   "value": "YHWH forbids turning to 'elilim' and making molten gods, closing with 'I am YHWH your God' (אֲנִי יְהוָה אֱלֹהֵיכֶם).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.9a",
+   "field": "claim",
+   "value": "YHWH commands that field corners, gleanings, vineyard remnants and fallen grapes be left for the poor and the sojourner, closing with 'I am YHWH your God' (אֲנִי יְהוָה אֱלֹהֵיכֶם).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.13a",
+   "field": "claim",
+   "value": "YHWH forbids oppression and robbery, withholding a hired worker's wage overnight, cursing the deaf and tripping the blind, and commands fear of God, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.15a",
+   "field": "claim",
+   "value": "YHWH commands impartial judgment, favoring neither poor nor great, and forbids slander and standing by (or against) a fellow's blood, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.17a",
+   "field": "claim",
+   "value": "YHWH forbids hating a brother inwardly, commands open reproof so as not to bear sin, forbids vengeance and grudge against one's people, and commands loving one's fellow as oneself, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.30a",
+   "field": "claim",
+   "value": "YHWH commands keeping His sabbaths and revering His sanctuary, and forbids turning to 'ovot and yidde'onim, which defiles, closing with 'I am YHWH' and 'I am YHWH your God' (אֲנִי יְהוָה … אֲנִי יְהוָה אֱלֹהֵיכֶם).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.32a",
+   "field": "claim",
+   "value": "YHWH commands rising before the aged, honoring the elder and fearing God, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Lev.19.37a",
+   "field": "claim",
+   "value": "YHWH commands keeping and doing all His statutes and judgments, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula, which the claim omitted; claims of the unit such as 18.6a, 18.21a, 18.29a, 19.35a and 20.7a record it, so it is recorded here for consistency."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.19.3a",
+   "finding": "Unit-wide (criterion 7): some claims record the closing self-identification 'I am YHWH' (18.6a, 18.21a, 18.29a, 19.35a, 20.7a) and others leave it out (19.3a, 19.4a, 19.9a, 19.13a, 19.15a, 19.17a, 19.30a, 19.32a, 19.37a), although the formula is in every heb excerpt.",
+   "reason": "Applied: the claims of 19.3a, 19.4a, 19.9a, 19.13a, 19.15a, 19.17a, 19.30a, 19.32a and 19.37a now record the closing self-identification, as the claims of 18.6a, 18.21a, 18.29a, 19.35a and 20.7a do."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.13.45a",
+   "ref": "Lev.10.6",
+   "note": "shared root: בְּגָדָיו יִהְיוּ פְרֻמִים וְרֹאשׁוֹ יִהְיֶה פָרוּעַ (13:45) / רָאשֵׁיכֶם אַל־תִּפְרָעוּ וּבִגְדֵיכֶם לֹא־תִפְרֹמוּ (10:6)",
+   "reason": "The note quoted the unpointed roots פרע ראש / פרם בגדים, which stand in neither verse, and called the acts 'mourning', which 13:45 does not say; it now quotes the actual forms of both verses."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,218 @@
+{
+ "unit": "2Cor-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Cor.2.9a",
+   "field": "claim",
+   "value": "Paul states that he wrote to test whether they are obedient in everything; whom they forgive he forgives, for their sake before Christ, so that 'we' may not be taken advantage of by Satan, for 'we' are not ignorant of his designs.",
+   "reason": "In 2.11 the verbs are first-person plural (πλεονεκτηθῶμεν, ἀγνοοῦμεν); the claim had shifted them to the third person."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.3.12a",
+   "field": "claim",
+   "value": "Paul states that with such hope they use great boldness, unlike Moses who veiled his face so Israel would not gaze at the end of what was being abolished; their minds were hardened, and to this day the same veil remains at the reading of the old covenant, lying on their heart whenever Moses is read, because in Christ it is removed.",
+   "reason": "'Only' is not in ὅτι ἐν Χριστῷ καταργεῖται; the claim now follows the wording, and the entry's ambiguity on the clause is unchanged."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.4.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἡ ὑπερβολὴ τῆς δυνάμεως ('the surpassing power') is an intensifier and compares nothing; intensifiers are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.4.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "καθ’ ὑπερβολὴν εἰς ὑπερβολήν is an intensifier, and the seen and unseen things are set in antithesis without comparative or superlative wording; neither is a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.6.1a",
+   "field": "claim",
+   "value": "Paul, working together (Συνεργοῦντες, with no partner expressed), urges them not to receive God's grace in vain, citing God's saying 'at an acceptable time I heard you and in a day of salvation I helped you', and declares that now is that acceptable time and day of salvation.",
+   "reason": "Συνεργοῦντες δὲ καί names no partner; the claim had supplied 'God'."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.6.1a",
+   "field": "ambiguity",
+   "value": "The subject of λέγει is unstated (God, from the quoted text). The partner of Συνεργοῦντες is not expressed.",
+   "reason": "The open question of whom Paul works together with was not disclosed; it is added to the existing ambiguity."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Cor.6.14a",
+   "ref": "Lev.19.19",
+   "reason": "The link rested on the Greek Old Testament form ἑτεροζύγῳ, which stands in neither passage as held and cannot be verified here; the Hebrew of Lev 19:19 (בְּהֶמְתְּךָ לֹא־תַרְבִּיעַ כִּלְאַיִם) shares no wording with 2 Cor 6:14 (ἑτεροζυγοῦντες), and Paul does not cite the law. The link may be restored if the Greek Old Testament reading is verified."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.6.14a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag recorded only the doubtful Lev 19:19 link, which has been removed."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.7.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "Grief according to God and the world's grief are set in antithesis by what each produces, without comparative or superlative wording; a contrast is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.8.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον in ἑαυτοὺς ἔδωκαν πρῶτον τῷ κυρίῳ καὶ ἡμῖν orders the giving (first to the Lord, then to us); sequence words are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.8.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ μόνον τὸ ποιῆσαι ἀλλὰ καὶ τὸ θέλειν is additive ('not only … but also') and has no comparative wording; it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.9.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ μόνον … ἀλλὰ καί is additive, and ὑπερβάλλουσαν ('surpassing') is an intensifier; neither compares one thing with another, so neither is a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.12.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "τῇ ὑπερβολῇ τῶν ἀποκαλύψεων ('the surpassing greatness of the revelations') is an intensifier and compares nothing; intensifiers are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.11.5a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "μηδὲν ὑστερηκέναι τῶν ὑπερλίαν ἀποστόλων",
+    "note": "ὑστερηκέναι with the genitive compares Paul with the 'super-apostles' and denies that he falls behind them."
+   },
+   "reason": "The note added that knowledge is set above skill in speech, but 11.6 (ἰδιώτης τῷ λόγῳ, ἀλλ’ οὐ τῇ γνώσει) only denies that Paul is unskilled in knowledge and ranks nothing; the note now records only the comparison of 11.5."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.12.8a",
+   "field": "addressee",
+   "value": "Paul",
+   "reason": "The entry's speaker is the Lord with Paul as mediator, and the Lord's words are addressed to Paul (εἴρηκέν μοι … Ἀρκεῖ σοι); the addressee is Paul, not the church in Corinth."
+  },
+  {
+   "op": "renote",
+   "id": "2Cor.9.8a",
+   "ref": "Ps.112.9",
+   "note": "2 Cor 9:9 Ἐσκόρπισεν, ἔδωκεν τοῖς πένησιν, ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα; Ps 112:9 פִּזַּר נָתַן לָאֶבְיוֹנִים צִדְקָתוֹ עֹמֶדֶת לָעַד. The clauses correspond in order. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note called the citation verbatim with the Greek Old Testament, which the audit disputes (εἰς τὸν αἰῶνα τοῦ αἰῶνος) and which cannot be verified here; the note now compares Paul's citation (καθὼς γέγραπται) with the Hebrew of Ps 112:9."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.1.12a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "περισσοτέρως δὲ πρὸς ὑμᾶς",
+    "note": "Comparative: Paul's conduct in holiness and sincerity was 'more abundantly' toward the Corinthians than in the world generally."
+   },
+   "reason": "περισσοτέρως is comparative wording; the unit records the same comparative in 7.13a and 12.14a, and the project records every comparative."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.2.3a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ἣν ἔχω περισσοτέρως εἰς ὑμᾶς",
+    "note": "Comparative 'more abundantly' of Paul's love for the Corinthians; the standard of comparison is not stated."
+   },
+   "reason": "περισσοτέρως in 2.4 is comparative wording and was not recorded; the project records every comparative."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.2.5a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ἡ ὑπὸ τῶν πλειόνων … ⸀μᾶλλον ὑμᾶς χαρίσασθαι καὶ παρακαλέσαι … τῇ περισσοτέρᾳ λύπῃ",
+    "note": "πλειόνων ('the majority') is a comparative of number only; forgiving and comforting are preferred ('rather', μᾶλλον) to the contrary course (τοὐναντίον); περισσοτέρᾳ ('excessive') is a comparative of degree and ranks nothing."
+   },
+   "reason": "The entry recorded only πλειόνων and left out the comparatives μᾶλλον and περισσοτέρᾳ in 2.7; the project records every comparative, and the note now covers all three."
+  },
+  {
+   "op": "set",
+   "id": "2Cor.9.3a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα μὴ τὸ καύχημα ἡμῶν τὸ ὑπὲρ ὑμῶν κενωθῇ",
+     "gloss": "so that our boast about you not be emptied",
+     "class": "negative_purpose",
+     "who": "Paul"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἵνα καθὼς ἔλεγον παρεσκευασμένοι ἦτε",
+     "gloss": "so that as I said you may be prepared",
+     "class": "purpose",
+     "who": "Paul"
+    },
+    {
+     "marker": "hina",
+     "heb": "ἵνα μὴ λέγωμεν ὑμεῖς",
+     "gloss": "so that we do not say 'you'",
+     "class": "negative_purpose",
+     "who": "Paul"
+    },
+    {
+     "marker": "hina",
+     "heb": "παρακαλέσαι τοὺς ἀδελφοὺς ἵνα προέλθωσιν",
+     "gloss": "to urge the brothers that they go ahead",
+     "class": "content",
+     "who": "Paul"
+    }
+   ],
+   "reason": "The purpose gloss 'so that we not say [anything of] you' supplied words the text lacks; ἵνα μὴ λέγωμεν ὑμεῖς means that Paul avoids saying 'you', as the entry's own gloss renders it."
+  },
+  {
+   "op": "renote",
+   "id": "2Cor.3.1a",
+   "ref": "Exod.31.18",
+   "note": "2 Cor 3:3 οὐκ ἐν πλαξὶν λιθίναις; Exod 31:18 לֻחֹת אֶבֶן, 'tablets of stone'.",
+   "reason": "The note quoted the Greek Old Testament form πλάκας λιθίνας, which stands in neither passage as held and was not verified; the note now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "2Cor.3.1a",
+   "ref": "Ezek.36.26",
+   "note": "2 Cor 3:3 ἐν πλαξὶν καρδίαις σαρκίναις; Ezek 36:26 לֵב בָּשָׂר, 'a heart of flesh', set against לֵב הָאֶבֶן, 'the heart of stone'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form καρδίαν σαρκίνην, which stands in neither passage as held and was not verified; the note now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "2Cor.3.4a",
+   "ref": "Jer.31.31",
+   "note": "2 Cor 3:6 διακόνους καινῆς διαθήκης; Jer 31:31 בְּרִית חֲדָשָׁה, 'a new covenant'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form διαθήκην καινήν, which stands in neither passage as held and was not verified; the note now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "2Cor.4.5a",
+   "ref": "Gen.1.3",
+   "note": "2 Cor 4:6 ὁ θεὸς ὁ εἰπών· Ἐκ σκότους φῶς λάμψει; Gen 1:3 וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר, God's speaking of light. The darkness is named in Gen 1:2, not in the target verse.",
+   "reason": "The note quoted σκότος, which does not stand in 2 Cor 4:6 as printed (σκότους), and placed the Hebrew for darkness in a verse that does not contain it; the note now quotes the actual forms and states where the darkness is named."
+  }
+ ],
+ "unitemised": []
+}

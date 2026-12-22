@@ -1,0 +1,1134 @@
+[
+{
+"id": "EpJer.1.0a",
+"ref": "EpJer.1.0",
+"end": "EpJer.1.0",
+"heb": "ANΤΙΓΡΑΦΟΝ ἐπιστολῆς ἧς ἀπέστειλεν Ἱερεμίας πρὸς τοὺς ἁχόησομένους αἰχμαλώτους εἰς Βαβυλῶνα ὑπὸ τοῦ βασιλέως τῶν Βαβυλωνίων, ἀναγγεῖλαι αὐτοῖς καθότι ἐπετάγη αὐτῷ ὑπὸ τοῦ θεοῦ",
+"gloss": "copy of a letter which Jeremiah sent to those about to be led captive to Babylon by the king of the Babylonians, to announce to them as it had been commanded him by God",
+"claim": "The superscription designates the text as a copy of a letter Jeremiah sent to those about to be taken captive to Babylon, to announce to them what God had commanded him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the letter",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "third-person heading naming document type, sender, recipients and commission"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Jer.29.1",
+"type": "callback",
+"note": "Jeremiah sending a letter to the exiles in Babylon: ואלה דברי הספר אשר שלח ירמיה הנביא ... אל ... הגולה",
+"to": [
+"Jer.29.1a"
+]
+}
+],
+"divergence": "In Latin and English Bibles this letter is Baruch chapter 6 and this heading is 6:1, so the file's verse numbers are one lower.",
+"flag": {
+"reason": "OCR 'ἁχόησομένους' (for ἀχθησομένους, 'about to be led')."
+},
+"keyTerms": [
+{
+"lemma": "ἀντίγραφον",
+"gloss": "copy"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "ἐπιτάσσω",
+"gloss": "command"
+}
+]
+},
+{
+"id": "EpJer.1.1a",
+"ref": "EpJer.1.1",
+"end": "EpJer.1.2",
+"heb": "Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων … ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης",
+"gloss": "because of your sins which you have sinned before God you will be led captive to Babylon by Nabouchodonosor king of the Babylonians ... you will be there many years and a long time, up to seven generations; and after this I will bring you out from there with peace",
+"claim": "The letter tells the exiles that because of their sins they will be taken captive to Babylon by Nebuchadnezzar and remain there many years, up to seven generations, after which 'I' will bring them out in peace.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Jeremiah (letter)"
+},
+"addressee": "those about to be exiled to Babylon",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter",
+"criterion": "second-person address with future predictions and first-person divine promise 'ἐξάξω'"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"purposes": [
+{
+"marker": "other",
+"heb": "Διὰ τὰς ἁμαρτίας ὑμῶν",
+"gloss": "because of your sins",
+"class": "causal",
+"who": "God (reason for the captivity)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔτη πλείονα",
+"note": "comparative 'more years' for the length of exile"
+},
+"links": [
+{
+"ref": "Jer.29.10",
+"type": "callback",
+"note": "promise to bring the exiles back after a set time: להשיב אתכם אל המקום הזה",
+"to": [
+"Jer.29.10a"
+]
+}
+],
+"divergence": "'Seven generations' differs from the seventy years of Jer 25:11 and 29:10 (noted; not a textual variant).",
+"ambiguity": "The first person of ἐξάξω may be God speaking through Jeremiah or Jeremiah; the letter does not mark a change of voice.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "αἰχμάλωτος",
+"gloss": "captive"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "EpJer.1.3a",
+"ref": "EpJer.1.3",
+"end": "EpJer.1.5",
+"heb": "ὄψεσθε ἐν Βαβυλῶνι θεοὺς ἀργυροῦς καὶ χρυσοῦς καὶ ξυλίνους ἐπʼ ὠμοις αἰρομένους, δεικνύντας φόβον τοῖς ἔθνεσιν … εὐλαβήθητε οὗν μὴ καὶ ὑμεῖς ἀφομοιωθέντες τοῖς ἀλλοφύλοις ἀφομοιωθῆτε … εἶπατε δὲ τῇ διανοίᾳ Σοὶ δεῖ προσκυνεῖν, Δἐσποτα",
+"gloss": "you will see in Babylon gods of silver and gold and wood carried on shoulders, showing fear to the nations; beware then lest you also become like the foreigners ... but say in your mind: to you, Master, one must bow down",
+"claim": "The letter warns that in Babylon they will see silver, gold and wooden gods carried on shoulders and feared by the nations, and tells them not to become like the foreigners or fear these gods when they see crowds worshipping them, but to say inwardly that worship is owed to the Master.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "those about to be exiled to Babylon",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter",
+"criterion": "imperatives of warning with predicted scene"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Isa.46.7",
+"type": "callback",
+"note": "idol carried on the shoulder: ישאהו על כתף יסבלהו",
+"to": [
+"Isa.46.5a"
+]
+},
+{
+"ref": "Jer.10.5",
+"type": "callback",
+"note": "idols that must be carried: נשוא ינשוא כי לא יצעדו",
+"to": [
+"Jer.10.1a"
+]
+}
+],
+"metaCandidate": "Babylonian processions of divine statues (e.g. Akitu festival texts)",
+"flag": {
+"reason": "OCR 'Δἐσποτα'."
+},
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "bow down"
+},
+{
+"lemma": "ἀφομοιόω",
+"gloss": "become like"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "Master"
+}
+]
+},
+{
+"id": "EpJer.1.6a",
+"ref": "EpJer.1.6",
+"end": "EpJer.1.6",
+"heb": "γὰρ ἄγγελός μου μεθʼ ὑμῶν ἐστίν, αὐτός τε ἐκζητῶν τὰς ψυχὰς ὑμῶν",
+"gloss": "for my angel is with you, and he is searching out your souls",
+"claim": "The letter states in the first person that 'my angel' is with the exiles and searches out (watches over or requires) their souls.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Jeremiah (letter)"
+},
+"addressee": "those about to be exiled to Babylon",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "letter",
+"criterion": "first-person declarative motive clause with γάρ"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Exod.23.20",
+"type": "callback",
+"note": "'I send my messenger before you to guard you': הנה אנכי שלח מלאך לפניך לשמרך",
+"to": [
+"Exod.23.20a"
+]
+}
+],
+"ambiguity": "The 'I' of 'my angel' is not named; it may be God or Jeremiah.",
+"flag": {
+"reason": "ἐκζητῶν τὰς ψυχὰς may mean 'caring for' or 'requiring (in judgment)'; OCR 'ό γὰρ' for ὁ γὰρ."
+},
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel, messenger"
+},
+{
+"lemma": "ἐκζητέω",
+"gloss": "seek out, require"
+},
+{
+"lemma": "ψυχή",
+"gloss": "soul, life"
+}
+]
+},
+{
+"id": "EpJer.1.7a",
+"ref": "EpJer.1.7",
+"end": "EpJer.1.10",
+"heb": "Γλῶσσα γὰρ αὐτῶν ἐστὶν κατεξυσμένη ὑπὸ τέκτονος, αὐτά τε περίχρυσα καὶ περιάργυρα, ψευδῆ δʼ ἐστὶν καὶ οὐ δύνανται λαλεῖν … ἔστι δέ καὶ ὅτε ὑφαιρούμενοι οἱ ἱερεῖς ἀπὸ τῶν θεῶν αὐτῶν χρυσίον καὶ ἀργύριον εἰς ἑαυτοὺς καταναλοῦσιν … δώσουσιν δὲ ἀπ αὐτῶν καὶ ταῖς ἐπὶ τοῦ στέγους πόρναις",
+"gloss": "for their tongue is polished by a craftsman, and they themselves are overlaid with gold and silver, but they are false and cannot speak ... and sometimes the priests, filching gold and silver from their gods, spend it on themselves, and will give some of it even to the prostitutes on the roof",
+"claim": "The letter states that the idols, made and gilded by craftsmen, are false and cannot speak; their priests make crowns for them as for a girl who loves ornament, take their gold and silver for themselves and give it even to prostitutes, and dress the idols like humans.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the Babylonian priests",
+"ref": "EpJer.1.9",
+"note": "steal from their gods' gold and silver and give it to prostitutes"
+},
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the idols",
+"ref": "EpJer.1.7",
+"note": "'ψευδῆ' — false, unable to speak"
+}
+],
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive present statements with comparisons (ὥσπερ)"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Ps.115.5",
+"type": "callback",
+"note": "mouths that do not speak: פה להם ולא ידברו",
+"to": [
+"Ps.115.4a"
+]
+},
+{
+"ref": "Jer.10.9",
+"type": "callback",
+"note": "silver and gold, work of craftsman: מעשה חרש וידי צורף",
+"to": [
+"Jer.10.6a"
+]
+}
+],
+"metaCandidate": "Neo-Babylonian temple records of clothing and adorning divine statues (lubuštu rites)",
+"flag": {
+"reason": "OCR 'κατασκευἀζουσιν', 'ἀπ αὐτῶν'."
+},
+"keyTerms": [
+{
+"lemma": "ψευδής",
+"gloss": "false"
+},
+{
+"lemma": "τέκτων",
+"gloss": "craftsman"
+},
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "EpJer.1.11a",
+"ref": "EpJer.1.11",
+"end": "EpJer.1.14",
+"heb": "οὗτοι δὲ οὐ διασώζονται ἀπὸ ἰοῦ καὶ βρωμάτων … καὶ σκῆπτρον ἔχει ὁὡς ἄνθρωπος κριτὴς χώρας, ὸς τὸν εἰς αὐτὸν ἁμαρτάνοντα οὐκ ἀνελεῖ … ὅθεν γνώριμοί εἰσιν οὐκ ὄντες θεοί μὴ οὗν φοβηθῆτε αὐτούς",
+"gloss": "but these are not kept safe from rust and moth (corrosion) ... and it holds a sceptre like a man judging a region, yet it will not destroy one who sins against it ... hence they are known not to be gods; therefore do not fear them",
+"claim": "The letter argues that the idols, though dressed in purple, are not protected from rust and decay, must have dust wiped from their faces, hold sceptre, dagger and axe yet cannot punish an offender or save themselves from war and robbers; hence they are known not to be gods and are not to be feared.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the idols",
+"ref": "EpJer.1.14",
+"note": "'οὐκ ὄντες θεοί' — not gods"
+}
+],
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive statements ending in refrain 'οὐκ ὄντες θεοί μὴ οὗν φοβηθῆτε'"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Jer.10.5",
+"type": "callback",
+"note": "'do not fear them, for they cannot do harm': אל תיראו מהם כי לא ירעו",
+"to": [
+"Jer.10.1a"
+]
+}
+],
+"flag": {
+"reason": "βρώματα (1.11) 'food' presumably means corrosion or moth; OCR 'ὁὡς'."
+},
+"keyTerms": [
+{
+"lemma": "θεός",
+"gloss": "god"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "σκῆπτρον",
+"gloss": "sceptre"
+}
+]
+},
+{
+"id": "EpJer.1.15a",
+"ref": "EpJer.1.15",
+"end": "EpJer.1.18",
+"heb": "Ὥσπερ γὰρ σκεῦος ἀνθρώπου συντριβὲν ἀχρεῖον γίνεται … οἱ ὀφθαλμοὶ αὐτῶν πλήρεις εἰσὶν κονιορτοῦ … τοὺς οἴκους αὐτῶν ὐχυροῦσιν οἱ ἱερεῖς θυρώμασίν τε καὶ κλείθροις καὶ μοχλοῖς, ὅπως ὑπὸ τῶν λῃστῶν μὴ συληθῶσι … λύχνους καίουσιν καὶ πλείους ἑαυτοῖς, ὧν οὐδένα δύνανται ἰδεῖν",
+"gloss": "for as a person's vessel when broken becomes useless ... their eyes are full of dust ... the priests secure their houses with doors and locks and bars, so that they may not be plundered by robbers; they light lamps, more than for themselves, of which they can see none",
+"claim": "The letter compares the enshrined gods to a broken, useless vessel: their eyes are full of dust from visitors' feet; priests fortify their temples like a prison for a man condemned to death so that robbers will not plunder them; and they light more lamps for them than for themselves, though the gods see none.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "polemic",
+"criterion": "comparison (ὥσπερ ... τοιοῦτοι) with descriptive present statements"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ὑπὸ τῶν λῃστῶν μὴ συληθῶσι",
+"gloss": "so that they may not be plundered by robbers",
+"class": "negative_purpose",
+"who": "the priests"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πλείους ἑαυτοῖς",
+"note": "the priests light more lamps for the idols than for themselves"
+},
+"flag": {
+"reason": "OCR 'ὐχυροῦσιν' for ὀχυροῦσιν; the ὥσπερ clause of 1.17 is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "ἀχρεῖος",
+"gloss": "useless"
+},
+{
+"lemma": "συλάω",
+"gloss": "plunder"
+},
+{
+"lemma": "λύχνος",
+"gloss": "lamp"
+}
+]
+},
+{
+"id": "EpJer.1.19a",
+"ref": "EpJer.1.19",
+"end": "EpJer.1.22",
+"heb": "ἔστιν μέν ὥσπερ δοκὸς τῶν ἐκ τῆς οἰκίας … μεμελανωμένοι τὸ πρόσωπον αὐτῶν ἀπὸ τοῦ καπνοῦ … ἐφίπτανται νυκτερίδες, χελιδόνες καὶ τὰ ὄρνεα, ὡσαύτως δὲ καὶ οἱ αἵλουροι … γνώσεσθε ὅτι οὐκ εἰσὶν θεοί μὴ οὗν φοβεῖσθε αὐτά",
+"gloss": "it is like one of the beams of the house ... their faces blackened by the smoke from the house ... bats, swallows and birds fly onto them, and likewise also cats ... you will know that they are not gods; therefore do not fear them",
+"claim": "The letter states that an idol is like a beam of the house, its inside said to be eaten away by creeping things it does not feel, its face blackened by smoke, and bats, swallows, birds and cats settle on it; from this they will know these are not gods and need not fear them.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the idols",
+"ref": "EpJer.1.22",
+"note": "not gods"
+}
+],
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive statements ending in refrain 'οὐκ εἰσὶν θεοί μὴ οὗν φοβεῖσθε'"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"flag": {
+"reason": "OCR 'ἐκλείχεσθαιʼ', 'ἐπ ὶ', 'ἰθεν' (for ὅθεν); 'their hearts' in 1.19 may be the interior of the wooden image."
+},
+"keyTerms": [
+{
+"lemma": "δοκός",
+"gloss": "beam"
+},
+{
+"lemma": "νυκτερίς",
+"gloss": "bat"
+},
+{
+"lemma": "αἴλουρος",
+"gloss": "cat"
+}
+]
+},
+{
+"id": "EpJer.1.23a",
+"ref": "EpJer.1.23",
+"end": "EpJer.1.26",
+"heb": "Τὸ γὰρ χρυσίον ὁ περίκεινται εἰς κάλλος, ἐὰν μή τις ἐκμάξῃ τὸν ἰόν, οὐ μὴ στίλψωσιν· οὐδὲ γὰρ ὅτε ἐχωνεύοντο ἠσθάνοντο … ἐκ πάσης τιμῆς ἠγορασμένα ἐστίν, ἐν οἷς οὐκ ἔστιν πνεῦμα … ἄνευ ποδῶν ἐπʼ ὀμοις φέρονται … ἀλλʼ ἶσπερ νεκροῖς τὰ δώρα αὐτοῖς παρατίθεται",
+"gloss": "for the gold which they wear for beauty will not shine unless someone wipes off the tarnish; not even when they were being cast did they feel it; they are bought at any price, and there is no breath in them; without feet they are carried on shoulders ... but gifts are set before them as before the dead",
+"claim": "The letter states that the idols' gold needs polishing to shine, they felt nothing when cast, were bought at great cost yet have no breath, are carried footless on shoulders displaying their dishonour, shame their servants by needing to be stood up when they fall, and receive gifts as the dead do.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive present statements with comparison"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Jer.10.14",
+"type": "callback",
+"note": "no breath in them: ולא רוח בם",
+"to": [
+"Jer.10.12a"
+]
+},
+{
+"ref": "Jer.10.5",
+"type": "callback",
+"note": "must be carried: נשוא ינשוא",
+"to": [
+"Jer.10.1a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'ὀμοις', 'ἶσπερ', 'δώρα'; 1.26 'διὰ τό, μὴ ποτε' punctuation garbled."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "breath, spirit"
+},
+{
+"lemma": "ἀτιμία",
+"gloss": "dishonour"
+},
+{
+"lemma": "νεκρός",
+"gloss": "dead"
+}
+]
+},
+{
+"id": "EpJer.1.27a",
+"ref": "EpJer.1.27",
+"end": "EpJer.1.28",
+"heb": "τὰς δὲ θυσίας αὐτῶν ἀποδόμενοι οἱ ἱερεῖς αὐτῶν καταχρῶνται … ἀποκαθημένη καὶ λεχὼς ἄπτονται. γνόντες οὗν ἀπὸ τούτων ὅτι οὐκ εἰσὶν θεοί, μὴ φοβηθῆτε αὐτοὺς",
+"gloss": "their priests sell their sacrifices and misuse the proceeds ... a menstruating woman and a woman after childbirth touch them; knowing then from these things that they are not gods, do not fear them",
+"claim": "The letter states that the priests sell the idols' sacrifices for their own use, their wives preserve portions without sharing them with the poor or helpless, and menstruating women and women after childbirth touch the sacrifices; from this the exiles are to know these are not gods and not fear them.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the priests and their wives",
+"ref": "EpJer.1.27",
+"note": "sell the sacrifices and give nothing to the poor"
+}
+],
+"subject": [
+"reality",
+"law",
+"humanity"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive statements ending in refrain"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Lev.12.4",
+"type": "callback",
+"note": "woman after childbirth not to touch holy things: בכל קדש לא תגע",
+"to": [
+"Lev.12.1a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'τῶυ', 'οὕτε', 'μεταδώσιν'."
+},
+"keyTerms": [
+{
+"lemma": "θυσία",
+"gloss": "sacrifice"
+},
+{
+"lemma": "ἀποκαθήμενος",
+"gloss": "menstruating woman"
+},
+{
+"lemma": "λεχώ",
+"gloss": "woman in childbed"
+}
+]
+},
+{
+"id": "EpJer.1.29a",
+"ref": "EpJer.1.29",
+"end": "EpJer.1.32",
+"heb": "Πόθεν γὰρ κληθείησαν θεοί; ὅτι γυναῖκες παρατιθέασιν θεοῖς ἀργυροῖς καὶ χρυσοῖς καὶ ξυλίνοις … οἱ ἱερεῖς διφρεύουσιν, ἔχοντες τοὺς χιτῶνας διερραωγότας καὶ τὰς κεφαλὰς καὶ τοὺς πώγωνας ἐξυρημένους … ὠρύονται δέ βοώντες ἐναντίον τῶν θεῶν αὐτῶν ώσπερ τινές ἐν περιδείπνῳ νεκροῦ … ἀπὸ τοῦ ἱματισμοῦ αὐτῶν ἀφελόμενοι οἱ ἱερεῖς ἐνδύσουσιν τὰς γυναίκας αὐτῶν καὶ τὰ παιδία",
+"gloss": "for how could they be called gods? for women set offerings before gods of silver and gold and wood; and in their houses the priests sit with torn tunics and heads and beards shaved ... they howl, crying out before their gods as some do at a funeral feast; the priests take clothing from them and put it on their wives and children",
+"claim": "The letter asks how these can be called gods, since women serve them, priests sit in the temples with torn tunics, shaven heads and beards and uncovered heads, howling before them as at a funeral meal, and take their clothing for their own wives and children.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the Babylonian priests",
+"ref": "EpJer.1.32",
+"note": "strip the gods' clothing for their own families"
+}
+],
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "polemic",
+"criterion": "rhetorical question followed by descriptive statements"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Lev.21.5",
+"type": "callback",
+"note": "priests not to shave head or beard: לא יקרחה קרחה בראשם ופאת זקנם לא יגלחו",
+"to": [
+"Lev.21.5a"
+]
+}
+],
+"metaCandidate": "Babylonian lamentation priests (kalû) and temple ritual texts",
+"flag": {
+"reason": "διφρεύουσιν (1.30) is a rare verb ('drive a chariot' or 'sit'); OCR 'διερραωγότας', 'ώσπερ'."
+},
+"keyTerms": [
+{
+"lemma": "διφρεύω",
+"gloss": "sit (in a seat)"
+},
+{
+"lemma": "ξυράω",
+"gloss": "shave"
+},
+{
+"lemma": "περίδειπνον",
+"gloss": "funeral meal"
+}
+]
+},
+{
+"id": "EpJer.1.33a",
+"ref": "EpJer.1.33",
+"end": "EpJer.1.39",
+"heb": "οδτε ἐὰν κακὸν πάθωσιν ὑπό τινος οὕτε ἐὰν ἀγαθόν, δυνήσονται ἀνταποδοῦναι· οὕτε καταστῆσαι βασιλέα δύνανται οὕτε ἀφελέσθαι … ἐκ θανάτου ἄνθρωπον οὐ μὴ όύσωνται … χήραν οὐ μὴ ἐλεήσωσιν, οὕτε ὀρφανὸν εὗ ποιήσουσιν … πώς οὗν νομιστέον ἤ κλητέον αὐτοὺς ὑπάρχειν θεούς",
+"gloss": "whether they suffer evil from anyone or good, they will not be able to repay; they can neither set up a king nor remove one ... they will not rescue a man from death ... they will not pity a widow nor do good to an orphan ... how then must one think or call them gods?",
+"claim": "The letter states that the idols cannot repay evil or good, appoint or depose kings, give wealth, require vows, rescue from death or from the strong, restore sight to the blind, help the distressed, pity widows or benefit orphans; they are like stones from the mountain and their worshippers will be shamed, so how can they be thought gods?",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "those who serve idols",
+"ref": "EpJer.1.38",
+"note": "will be put to shame"
+}
+],
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "polemic",
+"criterion": "series of negated future statements ending in rhetorical question"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Ps.146.9",
+"type": "callback",
+"note": "God who upholds widow and orphan, contrasted: יתום ואלמנה יעודד",
+"to": [
+"Ps.146.7a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'οδτε', 'όύσωνται', 'Μνθρωπον', 'τυφλὸυ', 'ὁὡσαύτως', 'δῆ'."
+},
+"keyTerms": [
+{
+"lemma": "ἀνταποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "ὀρφανός",
+"gloss": "orphan"
+}
+]
+},
+{
+"id": "EpJer.1.40a",
+"ref": "EpJer.1.40",
+"end": "EpJer.1.44",
+"heb": "Ἐτι δὲ καὶ αὐτῶν τῶν Χαλδαίων ἀτιμαζόντων αὐτά … προσενεγκάμενοι τὸν Βῆλον ἀξιοῦσιν φωνῆσαι … αἱ δὲ γυναῖκες περιθέμεναι σχοινία ἐν ταῖς οδοῖς ενκαθηνται, θυμιῶσαι τὰ πίτυρα … πάντα τὰ γενόμενα αὐτοῖς ἐστὶν ψευδῆ",
+"gloss": "moreover the Chaldeans themselves dishonour them ... bringing Bel they ask him to make (the mute man) speak ... and the women, with cords around them, sit in the streets burning bran as incense ... all things done for them are false",
+"claim": "The letter states that the Chaldeans themselves dishonour their gods, bringing Bel to a mute person and asking him to make him speak, yet cannot abandon them; that women sit in the streets girded with cords burning bran, and one taken by a passer-by mocks her neighbour as not chosen; and that everything done for these gods is false.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "the Chaldeans",
+"ref": "EpJer.1.41",
+"note": "lack perception, unable to abandon their idols"
+}
+],
+"subject": [
+"reality",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive statements ending in rhetorical question"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"metaCandidate": "Herodotus 1.199 (Babylonian women sitting with cords in the temple precinct)",
+"flag": {
+"reason": "OCR 'oζ' in 1.40, 'οδοῖς ενκαθηνται'; the syntax of 1.40 (who cannot speak, who is to 'perceive') is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "Βῆλος",
+"gloss": "Bel"
+},
+{
+"lemma": "σχοινίον",
+"gloss": "cord"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+}
+]
+},
+{
+"id": "EpJer.1.45a",
+"ref": "EpJer.1.45",
+"end": "EpJer.1.49",
+"heb": "Ὑπὸ τεκτόνων καὶ χρυσοχόων κατασκευασμένα εἰσίν … φὐτοί τε οἱ κατασκευάζοντες αὐτὰ οὐ μὴ γένωνται πολυχρόνιοι … βουλεύονται πρὸς ἑαυτοὺς οἱ ἱερεῖς ποῦ συναποκρυβῶσι μετʼ αὐτῶν … πῶς οὗν οὐκ ἔστιν αἰσθέσθαι ὅτι οὐκ εἰσὶν θεοί",
+"gloss": "they are made by craftsmen and goldsmiths ... those who make them will not be long-lived ... the priests deliberate among themselves where to hide together with them ... how then can one not perceive that they are not gods",
+"claim": "The letter states that the idols are made by craftsmen and goldsmiths and become only what the makers want; their makers do not live long and leave lies and reproach to later generations; in war the priests plan where to hide with them; so they are evidently not gods, since they cannot save themselves.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "descriptive statements ending in rhetorical question"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Isa.44.11",
+"type": "callback",
+"note": "the makers are only human: וחרשים המה מאדם",
+"to": [
+"Isa.44.9a"
+]
+},
+{
+"ref": "Jer.10.9",
+"type": "callback",
+"note": "work of craftsman and goldsmith: מעשה חרש וידי צורף",
+"to": [
+"Jer.10.6a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'φὐτοί' for αὐτοί; 1.47 syntax compressed."
+},
+"keyTerms": [
+{
+"lemma": "χρυσοχόος",
+"gloss": "goldsmith"
+},
+{
+"lemma": "τεχνίτης",
+"gloss": "artisan"
+},
+{
+"lemma": "ψεῦδος",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "EpJer.1.50a",
+"ref": "EpJer.1.50",
+"end": "EpJer.1.51",
+"heb": "ὑπάρχοντα γὰρ ξύλινα καὶ περίχρυσα καὶ περιάργυρα γνωσθήσεται μετὰ ταῦτα ὅτι ἐστὶν ψευδῆ … τοῖς ἔθνεσι πᾶσι τοῖς τε βασιλεῦσι φανερὸν ἔσται ὅτι οὐκ εἰσὶ θεοὶ ἀλλὰ ἔργα χειρῶν ἀνθρώπων, καὶ οὐδὲν θεοῦ ἔργον ἐν αὐτοῖς ἐστίν … Τίνι οὗν γνωστέον ἐστὶν ὅτι οὐκ εἰσὶν θεοί",
+"gloss": "for being wooden and overlaid with gold and silver, it will afterwards be known that they are false; to all the nations and the kings it will be plain that they are not gods but works of human hands, and there is no work of God in them",
+"claim": "The letter predicts that the wooden, gilded idols will later be recognised as false, and that it will be plain to all nations and kings that they are not gods but works of human hands with no work of God in them.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "polemic",
+"criterion": "future declarative prediction with rhetorical question"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Ps.115.4",
+"type": "callback",
+"note": "'the work of human hands': מעשה ידי אדם",
+"to": [
+"Ps.115.4a"
+]
+}
+],
+"ambiguity": "1.51 'Τίνι οὗν γνωστέον' is a rhetorical question whose sense ('to whom is it not known') is compressed.",
+"keyTerms": [
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "χείρ",
+"gloss": "hand"
+},
+{
+"lemma": "φανερός",
+"gloss": "plain"
+}
+]
+},
+{
+"id": "EpJer.1.52a",
+"ref": "EpJer.1.52",
+"end": "EpJer.1.56",
+"heb": "βασιλέα γὰρ χώρας οὐ μὴ ἀναστήσωσιν, οὕτε ὑετὸν ἀνθρώποις οὐ μὴ δώσιν … οἱ μέν ἱερεῖς αὐτῶν φεύξονται καὶ διασωθήσονται, αὐτοὶ δὲ ὥσπερ δοκοὶ μέσοι κατακαυθήσονται … πῶς οὗν ἐκδεκτέον ἤ νομιστέον ὅτι εἰσὶν θεοί",
+"gloss": "for they will not set up a king of a land, nor give rain to men ... their priests will flee and be saved, but they themselves will be burned up like beams in the middle ... how then must one accept or think that they are gods?",
+"claim": "The letter states that the idols cannot appoint kings, give rain, judge their own case or right a wrong, being like crows between heaven and earth; in a temple fire the priests escape while the idols burn like beams; they cannot withstand kings, enemies, thieves or robbers, so they cannot be thought gods.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "series of negated statements with similes, ending in rhetorical question"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Jer.14.22",
+"type": "callback",
+"note": "idols cannot give rain: היש בהבלי הגוים מגשמים",
+"to": [
+"Jer.14.19a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'όύσωνται', 'ἀντιστώσιν', 'Οδτε'; the crow simile of 1.54 is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "ὑετός",
+"gloss": "rain"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "κατακαίω",
+"gloss": "burn up"
+}
+]
+},
+{
+"id": "EpJer.1.57a",
+"ref": "EpJer.1.57",
+"end": "EpJer.1.58",
+"heb": "ὦν οἱ ἰσχύοντες περιελοῦνται τὸ χρυσίον καὶ τὸ ἀργύριον, καὶ τὸν ἱματισμὸν τὸν περικείμενον αὐτοῖς ἀπελεύσονται ἔχοντες, οὕτε ἑαυτοῖς οὐ μὴ βοηθήσωσιν … ζώστε κρεῖσσον εἶναι βασιλέα ἐπιδεικνύμενον τὴν ἑαυτοῦ ἀνδρείαν ἡ σκεῦος ἐν οἰκίᾳ χρήσιμον, ἐφ ᾧ κεχρήσεται ὁ κεκτημένος, ἤ οἱ ψευδεῖς θεοί",
+"gloss": "the strong will strip off their gold and silver ... nor will they help themselves; so that it is better to be a king displaying his own courage, or a useful vessel in a house ... than the false gods",
+"claim": "The letter states that the strong strip the idols of gold, silver and clothing and they cannot help themselves, so that a courageous king, a useful household vessel, a door that guards a house, or a wooden pillar in a palace is better than the false gods.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "result clause with comparative series 'κρεῖσσον ... ἤ'"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖσσον εἶναι βασιλέα ἐπιδεικνύμενον τὴν ἑαυτοῦ ἀνδρείαν ἡ σκεῦος ἐν οἰκίᾳ χρήσιμον",
+"note": "a brave king, a useful vessel, a door or a wooden pillar are each ranked better than the false gods"
+},
+"flag": {
+"reason": "OCR 'ζώστε' for ὥστε; the comparative series repeats 'ἤ οἱ ψευδεῖς θεοί' with 'ἡ' for 'ἤ'."
+},
+"keyTerms": [
+{
+"lemma": "κρείσσων",
+"gloss": "better"
+},
+{
+"lemma": "χρήσιμος",
+"gloss": "useful"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+}
+]
+},
+{
+"id": "EpJer.1.59a",
+"ref": "EpJer.1.59",
+"end": "EpJer.1.63",
+"heb": "ἥλιος μὲν γὰρ καὶ σελήνη καὶ ἄστρα ὄντα λαμπρὰ καὶ ἀποστελλόμενα ἐπὶ χρείας εὐήκοα εἰσιν … ὅταν ἐπιταγῇ ὑπὸ τοῦ θεοῦ ἐπιπορεύεσθαι ἐφʼ ὅλην τὴν οἰκουμένην, συντελοῦσι τὸ ταχθέν … ταῦτα δὲ oδτε ταῖς εἰδέαις οὕτε ταῖς δυνάμεσιν αὐτῶν ἀφωμοιωμένα ἐστίν … οὐ δυνατῶν ὄντων αὐτῶν οὕτε κρίσιν κρῖναι οὕτε εὗ ποιεῖν ἀυθρώποις",
+"gloss": "for sun and moon and stars, being bright and sent for service, are obedient ... the clouds, when commanded by God to pass over the whole world, accomplish what is ordered ... but these (idols) are not like them either in form or in powers ... being unable either to judge a case or to do good to men",
+"claim": "The letter contrasts sun, moon, stars, lightning, wind, clouds and fire, which obey and accomplish what God commands, with the idols, which resemble them neither in appearance nor power, cannot judge or benefit humans, and so are not to be considered or called gods.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "comparison of natural phenomena and idols, ending in conclusion with ὅθεν"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Bar.3.33",
+"type": "callback",
+"note": "light and stars obeying their maker: ὁ ἀποστέλλων τὸ φῶς ... ὑπήκουσεν αὐτῷ",
+"to": [
+"Bar.3.32a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'ῶὡσαύτως', 'χ ό τε', 'oδτε', 'ὅδεν', 'ἀυθρώποις'."
+},
+"keyTerms": [
+{
+"lemma": "εὐήκοος",
+"gloss": "obedient"
+},
+{
+"lemma": "ἐπιτάσσω",
+"gloss": "command"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+}
+]
+},
+{
+"id": "EpJer.1.64a",
+"ref": "EpJer.1.64",
+"end": "EpJer.1.68",
+"heb": "γνόντες οὗν ὅτι οὐκ εἰσὶν θεοί, μὴ φοβηθῆτε αὐτούς … Οὔτε γὰρ βασιλεῦσιν οὐ μὴ καταράσωνται οὕτε μὴ εὐλογήσωσι … τὰ θηρία ἐστὶν κρείττω αὐτῶν, ἄ δύνανται ἐκφυγόντα εἰς σκέπην αὐτὰ φελῆσαι … διὸ μὴ φοβηθῆτε αὐτούς",
+"gloss": "knowing then that they are not gods, do not fear them; for they will neither curse nor bless kings ... the wild beasts are better than they, for they can flee into shelter and help themselves ... therefore do not fear them",
+"claim": "The letter repeats that the idols are not gods and are not to be feared: they cannot curse or bless kings, show signs in the heavens or shine like sun and moon, and wild animals, which can flee to shelter, are better than they.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "refrain 'μὴ φοβηθῆτε αὐτούς' framing negated statements"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ θηρία ἐστὶν κρείττω αὐτῶν",
+"note": "wild beasts are ranked better than the idols"
+},
+"flag": {
+"reason": "OCR 'ἐυ', 'φελῆσαι' (for ὠφελῆσαι)."
+},
+"keyTerms": [
+{
+"lemma": "κρείσσων",
+"gloss": "better"
+},
+{
+"lemma": "θηρίον",
+"gloss": "wild beast"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "EpJer.1.69a",
+"ref": "EpJer.1.69",
+"end": "EpJer.1.71",
+"heb": "Ὥσπερ γὰρ ἐν σικυηράτῳ προβασκάνιον οὐδὲν φυλάσσον, οὕτως οἱ θεοὶ αὐτῶν εἰσὶν ξύλινοι καὶ περίχρυσοι καὶ περιάργυροι … νεκρῷ ἐρριμμένῳ ἐν σκότει … ἀπό τε τῆς πορφύρας καὶ τῆς μαρμάρου τῆς ἐπʼ αὐτοὺς σηπομένης γνωσθήσεται ὅτι οὐκ εἰσὶν θεοί",
+"gloss": "for like a scarecrow in a cucumber field that guards nothing, so are their gods of wood overlaid with gold and silver ... like a corpse thrown out in darkness ... from the purple and the marble rotting upon them it will be known that they are not gods",
+"claim": "The letter likens the idols to a scarecrow in a cucumber field, a thornbush in a garden on which every bird perches, and a corpse thrown in darkness; the rotting purple and 'marble' on them show they are not gods, and they will be eaten through and become a reproach in the land.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"subject": [
+"reality"
+],
+"form": {
+"label": "polemic",
+"criterion": "similes (ὥσπερ ... οὕτως) with concluding inference"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"links": [
+{
+"ref": "Jer.10.5",
+"type": "callback",
+"note": "'like a scarecrow in a cucumber field': כתמר מקשה המה",
+"to": [
+"Jer.10.1a"
+]
+}
+],
+"flag": {
+"reason": "μάρμαρος (1.71) 'marble' rotting is unclear (perhaps a glistening fabric); OCR 'όάμνῳ'."
+},
+"keyTerms": [
+{
+"lemma": "προβασκάνιον",
+"gloss": "scarecrow"
+},
+{
+"lemma": "σικυήρατον",
+"gloss": "cucumber field"
+},
+{
+"lemma": "ὄνειδος",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "EpJer.1.72a",
+"ref": "EpJer.1.72",
+"end": "EpJer.1.72",
+"heb": "κρείσσων οὖν ἄνθρωπος δίκαιος οὐκ ἔχων εἶδωλα, ἔσται γὰρ μακράν ἀπὸ ὀνειδισμοῦ",
+"gloss": "better then is a righteous man who has no idols, for he will be far from reproach",
+"claim": "The letter concludes that a righteous person who has no idols is better, for he will be far from reproach.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the exiles",
+"evaluations": [
+{
+"evaluator": "Jeremiah (letter)",
+"of": "a righteous man without idols",
+"ref": "EpJer.1.72",
+"note": "better, far from reproach"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter closing",
+"criterion": "concluding comparative maxim introduced by οὖν"
+},
+"setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+"priority": {
+"kind": "ranking",
+"heb": "κρείσσων οὖν ἄνθρωπος δίκαιος οὐκ ἔχων εἶδωλα",
+"note": "the righteous man without idols is ranked better (than the idols and their worshippers)"
+},
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "ὀνειδισμός",
+"gloss": "reproach"
+}
+]
+}
+]

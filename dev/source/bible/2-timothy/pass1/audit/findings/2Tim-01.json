@@ -1,0 +1,62 @@
+{
+ "unit": "2Tim-01",
+ "entries_examined": 31,
+ "verses_examined": 83,
+ "verdicts": {
+  "2Tim.1.1a": "ok",
+  "2Tim.1.3a": "minor",
+  "2Tim.1.6a": "ok",
+  "2Tim.1.8a": "minor",
+  "2Tim.1.11a": "ok",
+  "2Tim.1.13a": "ok",
+  "2Tim.1.15a": "minor",
+  "2Tim.2.1a": "ok",
+  "2Tim.2.3a": "minor",
+  "2Tim.2.8a": "ok",
+  "2Tim.2.11a": "ok",
+  "2Tim.2.14a": "ok",
+  "2Tim.2.16a": "ok",
+  "2Tim.2.19a": "minor",
+  "2Tim.2.20a": "minor",
+  "2Tim.2.22a": "ok",
+  "2Tim.2.24a": "ok",
+  "2Tim.3.1a": "minor",
+  "2Tim.3.6a": "ok",
+  "2Tim.3.10a": "major",
+  "2Tim.3.12a": "ok",
+  "2Tim.3.14a": "ok",
+  "2Tim.3.16a": "ok",
+  "2Tim.4.1a": "ok",
+  "2Tim.4.3a": "ok",
+  "2Tim.4.6a": "ok",
+  "2Tim.4.9a": "ok",
+  "2Tim.4.13a": "ok",
+  "2Tim.4.14a": "ok",
+  "2Tim.4.16a": "minor",
+  "2Tim.4.19a": "ok"
+ },
+ "issues": [
+  {
+   "id": "2Tim.3.10a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The link to Acts.14.19 claims the three place names Antioch, Iconium and Lystra as shared wording, but Λύστροις is not in the target verse (it occurs at Acts 14.8; 14.6 has Λύστραν), so one third of the quoted shared wording is absent from the cited target.",
+   "evidence": "link note: 'Ἀντιοχείας καὶ Ἰκονίου ... Λύστροις: same three place names in the persecution narrative'; Acts 14.19 SBLGNT: 'Ἐπῆλθαν δὲ ἀπὸ Ἀντιοχείας καὶ Ἰκονίου Ἰουδαῖοι' (no Λύστροις); mechanical candidate 'link_words_not_in_target: ... Λύστροις'",
+   "source": "2Tim-01.entries.json, entry 2Tim.3.10a links[0]",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 8,
+ "minor_examples": [
+  "2Tim.1.3a: priority 'ranking' on ἐνῴκησεν πρῶτον, which is temporal sequence ('first'), not a ranking (note itself says 'temporal precedence'); the Acts.16.1 link shares no wording (honestly flagged).",
+  "2Tim.2.3a: priority 'ranking' on δεῖ πρῶτον τῶν καρπῶν μεταλαμβάνειν: sequence 'first', not a comparative.",
+  "2Tim.1.8a: priority 'ranking' on the antithesis οὐ κατὰ τὰ ἔργα ... ἀλλὰ κατὰ ἰδίαν πρόθεσιν; an οὐ ... ἀλλά contrast with no comparative is not a ranking.",
+  "2Tim.2.20a: honour/dishonour contrast (ἃ μὲν εἰς τιμὴν ἃ δὲ εἰς ἀτιμίαν) normalized to 'ranking'; no comparative or gradation formula in the text.",
+  "2Tim.1.15a: βέλτιον is a comparative so 'ranking' is acceptable, but the note supplies an unstated comparand ('than Paul could tell'); the form may be elative ('very well').",
+  "2Tim.2.19a: claim renders aorist Ἔγνω as present 'knows' (gloss has 'knew'); Isa.52.11 typed callback on a single shared verb (ἀφίστημι), weak but flagged.",
+  "2Tim.3.1a: evaluations empty although Paul's vice list evaluates the people of the last days and orders Timothy to turn from them.",
+  "2Tim.4.16a: evaluations empty although Paul states all deserted him at his first defence (and the Lord as standing by him)."
+ ],
+ "unit_observations": "All 31 heb excerpts are verbatim from the SBLGNT (checked after NFC normalisation), every verse 2Tim 1.1-4.22 is covered, every ἵνα clause is recorded, and the ENG column matches each verse (the 'with me' in 2.3 reflects the ASV's base text). Textual divergences stated (ἐθνῶν at 1.11, κυρίου/θεοῦ at 2.14, δώῃ/δῷ, τίνων/τίνος, Γαλλίαν at 4.10, ἀποδῴη at 4.14, οὖν ἐγώ/κατά at 4.1) correspond to real variants and are marked unverified; OT link wording (Num 16.5 MT and LXX ἔγνω ὁ θεὸς τοὺς ὄντας αὐτοῦ, Ps 62.13 / LXX 61.13, Exod 7.11 חַרְטֻמֵּי מִצְרַיִם) is accurate, and the metaCandidate for Jannes and Jambres (CD 5.18-19, Pliny NH 30.11) is correct. The recurrent weakness is the priority field: 'first' (πρῶτον) and plain antitheses are logged as rankings.",
+ "auditor_uncertainty": "The severity of the 2Tim.3.10a issue is uncertain: the note says 'in the persecution narrative' and Λύστροις does occur in Acts 14.8, so it may be judged minor (wrong verse chosen) rather than major. Variant and LXX wordings were checked from memory, not the web; I am confident of them but did not verify the minor manuscript readings for σοῦ at 4.22."
+}

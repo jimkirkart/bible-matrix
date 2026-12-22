@@ -1,0 +1,178 @@
+[
+ {
+  "unit": "S190",
+  "op": "nochange",
+  "id": "Sir.17.6a",
+  "finding": "Sir.17.9/17.10: the packet prints 17.10 before 17.9; the English stays aligned with the Greek.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the order of verses in the packet, which follows the source; the English lines at Sir 17:9 and 17:10 are correctly worded and aligned by content, so there is no English display slip; any reordering belongs to the display layer."
+ },
+ {
+  "unit": "S191",
+  "op": "nochange",
+  "id": "Sir.16.7a",
+  "finding": "Many ORIG lines have OCR defects (e.g. υόησον, ἔητιν, πταχεία, δοῦ, τοὕτη ἐπείυασαν οὔτη, stray verse numbers).",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S192",
+  "op": "nochange",
+  "id": "Sir.38.34a",
+  "finding": "Sir.38.34/39.1: ENG 38.34 lacks the 'Πλὴν τοῦ ἐπιδόντος … ἐν νόμῳ Ὑψίστου' clause, which appears in ENG 39.1.",
+  "status": "outside scope, reason stated",
+  "reason": "The KJV Apocrypha prints the clause 'But he that giveth his mind to the law of the most High' at 39:1, and the matrix English reproduces it there correctly worded; the difference is one of verse division against Swete and belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S193",
+  "op": "nochange",
+  "id": "Sir.40.18a",
+  "finding": "Sir.40.25 ENG 'counsel is esteemed above them both' where Swete reads 'γυνὴ εὐδοκιμεῖται'.",
+  "status": "kept: printed edition's wording",
+  "reason": "The KJV Apocrypha prints 'but counsel is esteemed above them both' at Sir 40:25, translating a Greek reading (βουλή) different from Swete's γυνή; this is the edition's own rendering, not a digitisation slip, so the English is kept."
+ },
+ {
+  "unit": "S194",
+  "op": "nochange",
+  "id": "Sir.41.1a",
+  "finding": "ORIG OCR defects throughout (e.g. Sir.41.4 '4δοῦ', Sir.41.2 'καλ0ν', Sir.38.1 'ίμα 1Τἰατρὸν').",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S195",
+  "op": "nochange",
+  "id": "Sir.45.14a",
+  "finding": "ORIG OCR or source defects: 45.17 'φονῆσαι', 49.13 'νέμουσιν', 45.25 'υἱῷ' with Ἰεσσαί missing, 48.17 'τὸν Γώγ'.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S196",
+  "op": "nochange",
+  "id": "Sus.1.13a",
+  "finding": "Verse boundaries 1.13/14, 1.28/29, 1.40/41 and 1.61/62: clauses of the Greek verse are shown with the neighbouring English line.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the alignment of clauses across verse boundaries, not English wording: the English column reproduces the verse division printed in the KJV Apocrypha, which differs from Swete's, and no word of the English is misprinted; it belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S197",
+  "op": "nochange",
+  "id": "Sus.1.34a",
+  "finding": "Sus.1.35 ORIG line begins with a stray verse numeral '35'.",
+  "status": "outside scope, reason stated",
+  "reason": "The stray numeral '35' stands in the Greek (original-language) line of the digital source, not in the English, which reads correctly; it belongs to the original-language source correction."
+ },
+ {
+  "unit": "S198",
+  "op": "nochange",
+  "id": "Sus.1.28a",
+  "finding": "OCR slips in ORIG (v2 ᾖ, v9 διέ. στρεψαν, v11 ήσχύνοντο, v15/16, v27, v34, v49, v52 εἰς for εἷς, v54/58, v54/59, v62 οὐτούς, v63 Xελκίας and εἰρέθη).",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S199",
+  "op": "nochange",
+  "id": "Tob.1.7",
+  "finding": "ENG 1.7 stops at the second tithe while Greek 1.7 includes verse 8.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns verse alignment, not English wording, and is already resolved: the English display line for Tob 1:7 now carries English 1:7-1:8, including the third tithe and Deborah's command, and is marked '[English 1:7, 1:8]'."
+ },
+ {
+  "unit": "S200",
+  "op": "nochange",
+  "id": "Tob.4.20",
+  "finding": "ENG 4.20 'I signify this to they' and ENG 10.12 'where are do not entreat her evil' are garbled.",
+  "status": "kept: printed edition's wording",
+  "reason": "The display lines now read 'I signify this to thee' (4:20) and 'wherefore do not entreat her evil' (10:12, English 10:13), identical with the digital source src/lxxup.tsv; the garbled wording reported is no longer present, so no further change is required."
+ },
+ {
+  "unit": "S201",
+  "op": "nochange",
+  "id": "Tob.1.15",
+  "finding": "ENG at 1.15/1.18/1.21/11.17/13.8/14.14 follows a different recension from the Greek.",
+  "status": "kept: printed edition's wording",
+  "reason": "The English follows a different Greek recension from Swete's text (for example 'Sennacherib his son' at 1:15 against Ἀχηρεὶλ); this is the edition's own rendering of its recension, not a digitisation slip, so the English is kept."
+ },
+ {
+  "unit": "S202",
+  "op": "nochange",
+  "id": "Wis.1.15a",
+  "finding": "English verse-boundary shifts against the Greek at 1.15/16, 2.14/15, 4.14/15, 4.18/19, 4.21/5.1, 5.3/4, 6.17/18, 6.19/20, 9.18/19, 10.13/14, 11.7/8.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the alignment of clauses across verse boundaries, not English wording: the English column reproduces the verse division printed in the KJV Apocrypha, which differs from Swete's, and no word of the English is misprinted; it belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S203",
+  "op": "nochange",
+  "id": "Wis.4.10a",
+  "finding": "Unit-wide OCR damage in the Greek (e.g. 4.13 'ἐπλήρπνσεν χρόνοαος ωαρούς').",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S204",
+  "op": "nochange",
+  "id": "Wis.11.9a",
+  "finding": "English clause placement at 11.9/11.14, 12.3-12.6, 13.17/13.18 and 17.17/17.18 differs from the Greek.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the alignment of clauses across verse boundaries, not English wording: the English column reproduces the verse division printed in the KJV Apocrypha, which differs from Swete's, and no word of the English is misprinted; it belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S205",
+  "op": "nochange",
+  "id": "Wis.12.3a",
+  "finding": "Wis.12.3-12.6 ENG redistributes content across verses relative to the Greek.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the alignment of clauses across verse boundaries, not English wording: the English column reproduces the verse division printed in the KJV Apocrypha, which differs from Swete's, and no word of the English is misprinted; it belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S206",
+  "op": "nochange",
+  "id": "Wis.13.17a",
+  "finding": "Wis.13.17/13.18 ENG: 'For health he calleth upon that which is weak' shown at 13.18.",
+  "status": "outside scope, reason stated",
+  "reason": "The KJV Apocrypha prints 'For health he calleth upon that which is weak' at the head of 13:18, and the matrix reproduces it there correctly worded; the difference from Swete's verse division belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S207",
+  "op": "nochange",
+  "id": "Wis.17.14a",
+  "finding": "Wis.17.17/17.18 ENG: 'for they were all bound with one chain of darkness' shown at 17.17.",
+  "status": "outside scope, reason stated",
+  "reason": "The KJV Apocrypha prints 'for they were all bound with one chain of darkness' at the end of 17:17, and the matrix reproduces it there correctly worded; the difference from Swete's verse division belongs to the display layer (verse alignment), not to settext."
+ },
+ {
+  "unit": "S208",
+  "op": "nochange",
+  "id": "Wis.13.1a",
+  "finding": "ORIG OCR defects throughout (16.4, 17.11, 18.22, 15.19, 12.10, 14.19, 18.24, 19.13, 16.28; unflagged 'ἀνθρώπωον' 13.10, 'ὁραωμένων' 13.1).",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns OCR defects in the Greek (original-language) line of the digital Swete source, not the English display text; it belongs to the original-language source correction, and the English line is unaffected."
+ },
+ {
+  "unit": "S209",
+  "op": "settext",
+  "book": "Zech",
+  "key": "8.14",
+  "english": "For thus saith the LORD of hosts: As I purposed to do evil unto you, when your fathers provoked Me, saith the LORD of hosts, and I repented not; [wording corrected; the digital source text reads \"the LORD of host\"]",
+  "reason": "The digital source drops the final 's' of 'hosts' (צְבָאוֹת), a form the JPS 1917 never prints and which the same verse gives correctly later; corrected to 'LORD of hosts'."
+ },
+ {
+  "unit": "S210",
+  "op": "settext",
+  "book": "Zech",
+  "key": "14.4",
+  "english": "And His feet shall stand in that day upon the mount of Olives, which is before Jerusalem on the east, and the mount of Olives shall be cleft in the midst thereof toward the east and toward the west, so that there shall be a very great valley; and half of the mountain shall remove toward the north, and half of it toward the south. [wording corrected; the digital source text reads \"shall cleft\"]",
+  "reason": "The digital source drops 'be' before the participle 'cleft' (Hebrew niphal וְנִבְקַע), which grammar requires; corrected to 'shall be cleft', the JPS 1917 printed wording."
+ },
+ {
+  "unit": "S211",
+  "op": "settext",
+  "book": "Zeph",
+  "key": "1.18",
+  "english": "Neither their silver nor their gold shall be able to deliver them in the day of the LORD'S wrath; but the whole earth shall be devoured by the fire of His jealousy; for He will make an end, yea, a terrible end, of all them that dwell in the earth. [wording corrected; the digital source text reads \"make and end\"]",
+  "reason": "The digital source reads 'make and end' for 'make an end' (כָלָה), a broken phrase the printed edition cannot have read; corrected to 'make an end'."
+ }
+]

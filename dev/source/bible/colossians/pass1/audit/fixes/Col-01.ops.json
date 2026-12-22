@@ -1,0 +1,130 @@
+{
+ "unit": "Col-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Col.1.3a",
+   "field": "claim",
+   "value": "Paul writes that they constantly thank God, the Father of the Lord Jesus Christ, having heard of the Colossians' faith in Christ Jesus and their love for all the saints, which are linked to the hope stored up for them in the heavens, heard of before in the word of truth of the gospel.",
+   "reason": "The claim made the hope the ground of the thanksgiving; διὰ τὴν ἐλπίδα more naturally attaches to the faith and love of 1:4, and the attachment is now left as the text has it and disclosed in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "Col.1.3a",
+   "field": "ambiguity",
+   "value": "διὰ τὴν ἐλπίδα (1:5) may ground the faith and love of 1:4 or the thanksgiving of 1:3.",
+   "reason": "The attachment of διὰ τὴν ἐλπίδα was resolved without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Col.1.15a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "αὐτός ἐστιν πρὸ πάντων",
+    "note": "the text states that he is before all things (πρὸ πάντων, temporal or of rank)"
+   },
+   "reason": "πρωτότοκος is a birth-order term and not comparative wording; only πρὸ πάντων sets the Son before all things, so the ranking now rests on that phrase alone."
+  },
+  {
+   "op": "set",
+   "id": "Col.1.19a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "εὐδόκησεν … ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν",
+     "gloss": "was pleased … to reconcile all things to him",
+     "class": "content",
+     "who": "God / the fullness (stated good pleasure behind reconciliation)"
+    }
+   ],
+   "reason": "The infinitives after εὐδόκησεν state what was willed, the same construction as ἠθέλησεν ὁ θεὸς γνωρίσαι in 1:27, which is classed 'content'; the class is aligned."
+  },
+  {
+   "op": "set",
+   "id": "Col.1.21a",
+   "field": "divergence",
+   "value": "Col.1.22: ἀποκατηλλάγητε (SBL) vs ἀποκατήλλαξεν and other forms; Col.1.23: πάσῃ κτίσει (SBL) vs πάσῃ τῇ κτίσει (article added); unverified.",
+   "reason": "The variant at 1:23 adds the article (πάσῃ τῇ κτίσει) rather than replacing πάσῃ; the description is corrected and remains flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Col.1.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Paul",
+     "of": "the Colossian believers (former state)",
+     "ref": "Col.1.21",
+     "note": "once ἀπηλλοτριωμένους καὶ ἐχθροὺς τῇ διανοίᾳ ἐν τοῖς ἔργοις τοῖς πονηροῖς: alienated and hostile in mind in evil works"
+    }
+   ],
+   "reason": "The text passes an explicit verdict on the readers' former state in 1:21, which the entry did not record."
+  },
+  {
+   "op": "set",
+   "id": "Col.2.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἡ κεφαλὴ πάσης ἀρχῆς καὶ ἐξουσίας is a headship predication without comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Col.2.16a",
+   "field": "claim",
+   "value": "Paul instructs that no one should judge them over food, drink, feasts, new moons or sabbaths, which he calls a shadow of the things to come, while the body belongs to Christ.",
+   "reason": "σκιὰ τῶν μελλόντων is 'a shadow of the things to come' (present participle), not 'of what was to come'; σῶμα is rendered 'body' as in the gloss."
+  },
+  {
+   "op": "set",
+   "id": "Col.3.5a",
+   "field": "divergence",
+   "value": "Col.3.6: ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας is printed in SBL within variant marks ⸂ ⸃ and is absent in some early manuscripts; Col.3.5 ὑμῶν added after μέλη in some; unverified.",
+   "reason": "SBL prints the phrase unbracketed, enclosed in variant marks; the description of the edition is corrected while the variant itself remains flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Col.3.12a",
+   "field": "ambiguity",
+   "value": "ἐπὶ πᾶσιν δὲ τούτοις (3:14) may mean 'above all these' or 'in addition to all these'.",
+   "reason": "The ranking reading is kept, but the possible additive sense of ἐπὶ πᾶσιν was not disclosed."
+  },
+  {
+   "op": "retype",
+   "id": "Col.4.7a",
+   "ref": "Phlm.1.10",
+   "type": "repetition",
+   "reason": "Colossians makes no back-reference to the other letter; the passages share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "retype",
+   "id": "Col.4.14a",
+   "ref": "2Tim.4.10",
+   "type": "repetition",
+   "reason": "Colossians makes no back-reference to the other letter; the passages share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "retype",
+   "id": "Col.4.14a",
+   "ref": "2Tim.4.11",
+   "type": "repetition",
+   "reason": "Colossians makes no back-reference to the other letter; the passages share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "retype",
+   "id": "Col.4.17a",
+   "ref": "Phlm.1.2",
+   "type": "repetition",
+   "reason": "Colossians makes no back-reference to the other letter; the passages share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Col.3.8a",
+   "ref": "Gen.1.27",
+   "note": "κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν (Col 3:10) ~ בְּצַלְמוֹ … בָּרָא אֹתוֹ (Gen 1:27): image and creating. Allusive and unmarked; unverified.",
+   "reason": "The note quoted the Greek OT form ἐποίησεν, which stands in neither passage as held in the matrix; it now quotes only the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

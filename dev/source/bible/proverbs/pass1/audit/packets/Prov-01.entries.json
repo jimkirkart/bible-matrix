@@ -1,0 +1,4100 @@
+[
+{
+"id": "Prov.1.1a",
+"ref": "Prov.1.1",
+"end": "Prov.1.6",
+"heb": "מִשְׁלֵי שְׁלֹמֹה בֶן־דָּוִד מֶלֶךְ יִשְׂרָאֵל … לָדַעַת חָכְמָה וּמוּסָר לְהָבִין אִמְרֵי בִינָה … לְהָבִין מָשָׁל וּמְלִיצָה דִּבְרֵי חֲכָמִים וְחִידֹתָם",
+"gloss": "the proverbs of Solomon son of David king of Israel: to know wisdom and discipline, to understand words of insight … to understand a proverb and a figure, the words of the wise and their riddles",
+"claim": "The superscription attributes the proverbs to Solomon son of David, king of Israel, and states that they exist so that the reader may know wisdom and discipline, gain prudence and understand proverbs, sayings and riddles of the wise.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers (the simple, the young, the wise)",
+"subject": [
+"the_text",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "superscription and purpose prologue",
+"criterion": "title phrase with attribution followed by a chain of purpose infinitives (לָדַעַת, לְהָבִין, לָקַחַת, לָתֵת)"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדַעַת חָכְמָה",
+"gloss": "to know wisdom and discipline",
+"class": "purpose",
+"who": "the collection (stated aim of the proverbs)"
+},
+{
+"marker": "other",
+"heb": "לָתֵת לִפְתָאיִם עָרְמָה",
+"gloss": "to give prudence to the simple",
+"class": "purpose",
+"who": "the collection"
+},
+{
+"marker": "other",
+"heb": "לְהָבִין מָשָׁל וּמְלִיצָה",
+"gloss": "to understand a proverb and a figure",
+"class": "purpose",
+"who": "the collection"
+}
+],
+"links": [
+{
+"ref": "1Kgs.5.12",
+"type": "callback",
+"note": "Solomon and מָשָׁל (וַיְדַבֵּר שְׁלֹשֶׁת אֲלָפִים מָשָׁל)",
+"to": [
+"1Kgs.5.12a"
+]
+}
+],
+"metaCandidate": "Solomonic authorship/court wisdom; comparison with Egyptian instruction literature (e.g. Instruction of Amenemope).",
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "proverb"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Prov.1.7a",
+"ref": "Prov.1.7",
+"end": "Prov.1.7",
+"heb": "יִרְאַת יְהוָה רֵאשִׁית דָּעַת חָכְמָה וּמוּסָר אֱוִילִים בָּזוּ",
+"gloss": "the fear of YHWH is the beginning of knowledge; wisdom and discipline fools despise",
+"claim": "The prologue states that the fear of YHWH is the beginning of knowledge, while fools despise wisdom and discipline.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "antithetic bicolon"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"priority": {
+"kind": "ranking",
+"heb": "יִרְאַת יְהוָה רֵאשִׁית דָּעַת",
+"note": "The fear of YHWH is רֵאשִׁית, the beginning/chief part, of knowledge."
+},
+"links": [
+{
+"ref": "Prov.9.10",
+"type": "repetition",
+"note": "shares יִרְאַת יְהוָה … דַּעַת with תְּחִלַּת חָכְמָה",
+"to": [
+"Prov.9.10a"
+]
+},
+{
+"ref": "Job.28.28",
+"type": "callback",
+"note": "shares יִרְאַת אֲדֹנָי הִיא חָכְמָה",
+"to": [
+"Job.28.28a"
+]
+}
+],
+"ambiguity": "רֵאשִׁית may mean first in time (starting point) or chief part.",
+"keyTerms": [
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "beginning, chief"
+},
+{
+"lemma": "אֱוִיל",
+"gloss": "fool"
+}
+]
+},
+{
+"id": "Prov.1.8a",
+"ref": "Prov.1.8",
+"end": "Prov.1.9",
+"heb": "שְׁמַע בְּנִי מוּסַר אָבִיךָ וְאַל־תִּטֹּשׁ תּוֹרַת אִמֶּךָ … כִּי לִוְיַת חֵן הֵם לְרֹאשֶׁךָ וַעֲנָקִים לְגַרְגְּרֹתֶיךָ",
+"gloss": "hear, my son, the discipline of your father, and do not forsake the teaching of your mother; for they are a garland of grace for your head and necklaces for your neck",
+"claim": "The father tells his son to heed his father's discipline and his mother's teaching, which will adorn him like a garland and necklace.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "teaching"
+}
+]
+},
+{
+"id": "Prov.1.10a",
+"ref": "Prov.1.10",
+"end": "Prov.1.14",
+"heb": "בְּנִי אִם־יְפַתּוּךָ חַטָּאִים אַל־תֹּבֵא … אִם־יֹאמְרוּ לְכָה אִתָּנוּ נֶאֶרְבָה לְדָם … גּוֹרָלְךָ תַּפִּיל בְּתוֹכֵנוּ כִּיס אֶחָד יִהְיֶה לְכֻלָּנוּ",
+"gloss": "my son, if sinners entice you, do not consent; if they say, 'Come with us, let us lie in wait for blood' … 'cast your lot among us; one purse shall there be for all of us'",
+"claim": "The father warns his son not to consent if sinners entice him with plans to ambush the innocent, swallow them like Sheol and share plunder in a common purse.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the sinners",
+"ref": "Prov.1.10",
+"note": "The enticers are called חַטָּאִים, sinners."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction with quoted speech",
+"criterion": "conditional address 'my son, if' embedding the sinners' quoted cohortatives"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Num.16.33",
+"type": "callback",
+"note": "Sheol swallowing the living: שְׁאֹלָה חַיִּים / כִּשְׁאוֹל חַיִּים",
+"to": [
+"Num.16.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּתָה",
+"gloss": "entice"
+},
+{
+"lemma": "אָרַב",
+"gloss": "lie in wait"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "plunder"
+}
+]
+},
+{
+"id": "Prov.1.15a",
+"ref": "Prov.1.15",
+"end": "Prov.1.19",
+"heb": "בְּנִי אַל־תֵּלֵךְ בְּדֶרֶךְ אִתָּם מְנַע רַגְלְךָ מִנְּתִיבָתָם … כִּי רַגְלֵיהֶם לָרַע יָרוּצוּ וִימַהֲרוּ לִשְׁפָּךְ־דָּם … וְהֵם לְדָמָם יֶאֱרֹבוּ יִצְפְּנוּ לְנַפְשֹׁתָם … כֵּן אָרְחוֹת כָּל־בֹּצֵעַ בָּצַע אֶת־נֶפֶשׁ בְּעָלָיו יִקָּח",
+"gloss": "my son, do not walk in the way with them … for their feet run to evil … and they lie in wait for their own blood … so are the ways of every one greedy for gain; it takes the life of its owners",
+"claim": "The father tells his son to avoid the sinners' path, because they run to shed blood but in fact ambush their own lives; greed for unjust gain takes the life of those who possess it.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the sinners",
+"ref": "Prov.1.18",
+"note": "Their ambush is against their own blood."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "1.16 is reported to be absent in some Septuagint witnesses (unverified).",
+"keyTerms": [
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "רֶשֶׁת",
+"gloss": "net"
+}
+]
+},
+{
+"id": "Prov.1.20a",
+"ref": "Prov.1.20",
+"end": "Prov.1.23",
+"heb": "חָכְמוֹת בַּחוּץ תָּרֹנָּה בָּרְחֹבוֹת תִּתֵּן קוֹלָהּ … עַד־מָתַי פְּתָיִם תְּאֵהֲבוּ פֶתִי וְלֵצִים לָצוֹן חָמְדוּ לָהֶם וּכְסִילִים יִשְׂנְאוּ־דָעַת … תָּשׁוּבוּ לְתוֹכַחְתִּי הִנֵּה אַבִּיעָה לָכֶם רוּחִי אוֹדִיעָה דְבָרַי אֶתְכֶם",
+"gloss": "Wisdom cries aloud in the street; in the squares she gives her voice … how long, simple ones, will you love simplicity … turn at my reproof; behold, I will pour out my spirit to you; I will make my words known to you",
+"claim": "The text presents Wisdom crying in streets and gates; she asks how long the simple, scoffers and fools will love folly and hate knowledge, and promises to pour out her spirit and make her words known if they turn at her reproof.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "the simple, scoffers and fools",
+"evaluations": [
+{
+"evaluator": "Wisdom",
+"of": "the simple, scoffers and fools",
+"ref": "Prov.1.22",
+"note": "They love simplicity, delight in scoffing and hate knowledge."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom speech with narrative frame",
+"criterion": "third-person introduction (תָּרֹנָּה, תִּקְרָא) then first-person address"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"ambiguity": "Whether 1.23 is a conditional promise or a call is left open.",
+"keyTerms": [
+{
+"lemma": "חָכְמוֹת",
+"gloss": "Wisdom"
+},
+{
+"lemma": "פֶּתִי",
+"gloss": "simple"
+},
+{
+"lemma": "לֵץ",
+"gloss": "scoffer"
+},
+{
+"lemma": "תּוֹכַחַת",
+"gloss": "reproof"
+}
+]
+},
+{
+"id": "Prov.1.24a",
+"ref": "Prov.1.24",
+"end": "Prov.1.33",
+"heb": "יַעַן קָרָאתִי וַתְּמָאֵנוּ נָטִיתִי יָדִי וְאֵין מַקְשִׁיב … אָז יִקְרָאֻנְנִי וְלֹא אֶעֱנֶה יְשַׁחֲרֻנְנִי וְלֹא יִמְצָאֻנְנִי … תַּחַת כִּי־שָׂנְאוּ דָעַת וְיִרְאַת יְהֹוָה לֹא בָחָרוּ … וְשֹׁמֵעַ לִי יִשְׁכָּן־בֶּטַח וְשַׁאֲנַן מִפַּחַד רָעָה",
+"gloss": "because I called and you refused, I stretched out my hand and none paid attention … then they will call me and I will not answer … because they hated knowledge and did not choose the fear of YHWH … but whoever listens to me will dwell secure",
+"claim": "Wisdom declares that because the simple refused her call and counsel, she will laugh at their calamity and not answer when they seek her, since they hated knowledge and did not choose the fear of YHWH; their complacency will destroy them, but whoever listens to her will dwell safely.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "the simple, scoffers and fools",
+"evaluations": [
+{
+"evaluator": "Wisdom",
+"of": "the simple",
+"ref": "Prov.1.30",
+"note": "They would not accept her counsel and despised all her reproof."
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "wisdom speech",
+"criterion": "first-person speech of personified Wisdom with proclamation setting, in parallelism"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"purposes": [
+{
+"marker": "other",
+"heb": "תַּחַת כִּי־שָׂנְאוּ",
+"gloss": "because they hated knowledge",
+"class": "causal",
+"who": "the simple (reason for Wisdom's refusal)"
+}
+],
+"divergence": "1.27 ketiv כשאוה vs. qere כְּשׁוֹאָה (unverified).",
+"keyTerms": [
+{
+"lemma": "יַעַן",
+"gloss": "because"
+},
+{
+"lemma": "אֵיד",
+"gloss": "calamity"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+}
+]
+},
+{
+"id": "Prov.2.1a",
+"ref": "Prov.2.1",
+"end": "Prov.2.5",
+"heb": "בְּנִי אִם־תִּקַּח אֲמָרָי וּמִצְוֺתַי תִּצְפֹּן אִתָּךְ … אִם־תְּבַקְשֶׁנָּה כַכָּסֶף וְכַמַּטְמוֹנִים תַּחְפְּשֶׂנָּה … אָז תָּבִין יִרְאַת יְהוָה וְדַעַת אֱלֹהִים תִּמְצָא",
+"gloss": "my son, if you take my words and store up my commandments with you … if you seek her like silver and search for her as for hidden treasures, then you will understand the fear of YHWH and find the knowledge of God",
+"claim": "The father tells his son that if he receives his words, inclines to wisdom and seeks it like silver, he will understand the fear of YHWH and find the knowledge of God.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "instruction, conditional",
+"criterion": "'im-protases (2.1-4) with 'āz apodosis (2.5)"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַקְשִׁיב לַחָכְמָה אָזְנֶךָ",
+"gloss": "to make your ear attentive to wisdom",
+"class": "purpose",
+"who": "the son"
+}
+],
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "צָפַן",
+"gloss": "store up"
+},
+{
+"lemma": "מַטְמוֹן",
+"gloss": "hidden treasure"
+}
+]
+},
+{
+"id": "Prov.2.6a",
+"ref": "Prov.2.6",
+"end": "Prov.2.8",
+"heb": "כִּי־יְהוָה יִתֵּן חָכְמָה מִפִּיו דַּעַת וּתְבוּנָה … וצפן לַיְשָׁרִים תּוּשִׁיָּה מָגֵן לְהֹלְכֵי תֹם … לִנְצֹר אָרְחוֹת מִשְׁפָּט וְדֶרֶךְ חסידו יִשְׁמֹר",
+"gloss": "for YHWH gives wisdom; from his mouth are knowledge and understanding; he stores up sound wisdom for the upright, a shield for those who walk in integrity, guarding the paths of justice and keeping the way of his loyal ones",
+"claim": "The father states that YHWH gives wisdom, knowledge and understanding, stores up success for the upright, shields those who walk blamelessly, guards the paths of justice and protects his faithful ones.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִנְצֹר אָרְחוֹת מִשְׁפָּט",
+"gloss": "to guard the paths of justice",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"divergence": "2.7 ketiv וצפן vs. qere יִצְפֹּן; 2.8 ketiv חסידו vs. qere חֲסִידָיו (unverified).",
+"keyTerms": [
+{
+"lemma": "תּוּשִׁיָּה",
+"gloss": "sound wisdom, success"
+},
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+},
+{
+"lemma": "חָסִיד",
+"gloss": "loyal one"
+}
+]
+},
+{
+"id": "Prov.2.9a",
+"ref": "Prov.2.9",
+"end": "Prov.2.15",
+"heb": "אָז תָּבִין צֶדֶק וּמִשְׁפָּט וּמֵישָׁרִים כָּל־מַעְגַּל־טוֹב … מְזִמָּה תִּשְׁמֹר עָלֶיךָ תְּבוּנָה תִנְצְרֶכָּה … לְהַצִּילְךָ מִדֶּרֶךְ רָע מֵאִישׁ מְדַבֵּר תַּהְפֻּכוֹת … הַעֹזְבִים אָרְחוֹת יֹשֶׁר לָלֶכֶת בְּדַרְכֵי־חֹשֶׁךְ",
+"gloss": "then you will understand righteousness and justice and equity, every good track … discretion will watch over you … to deliver you from the way of evil, from the man who speaks perverse things, who forsake the paths of uprightness to walk in ways of darkness",
+"claim": "The father states that wisdom entering the son's heart will lead him to understand justice and will guard him, so as to deliver him from evil men who leave upright paths for dark and crooked ways.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the evil men",
+"ref": "Prov.2.15",
+"note": "Their paths are crooked and devious."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַצִּילְךָ מִדֶּרֶךְ רָע מֵאִישׁ מְדַבֵּר תַּהְפֻּכוֹת",
+"gloss": "to deliver you",
+"class": "purpose",
+"who": "wisdom/discretion (as protector)"
+}
+],
+"keyTerms": [
+{
+"lemma": "מְזִמָּה",
+"gloss": "discretion"
+},
+{
+"lemma": "תַּהְפֻּכוֹת",
+"gloss": "perversities"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Prov.2.16a",
+"ref": "Prov.2.16",
+"end": "Prov.2.19",
+"heb": "לְהַצִּילְךָ מֵאִשָּׁה זָרָה מִנָּכְרִיָּה אֲמָרֶיהָ הֶחֱלִיקָה … הַעֹזֶבֶת אַלּוּף נְעוּרֶיהָ וְאֶת־בְּרִית אֱלֹהֶיהָ שָׁכֵחָה … כִּי שָׁחָה אֶל־מָוֶת בֵּיתָהּ וְאֶל־רְפָאִים מַעְגְּלֹתֶיהָ … כָּל־בָּאֶיהָ לֹא יְשׁוּבוּן וְלֹא־יַשִּׂיגוּ אָרְחוֹת חַיִּים",
+"gloss": "to deliver you from the strange woman, from the foreign woman who makes her words smooth, who forsakes the companion of her youth and forgets the covenant of her God; for her house sinks to death … none who go to her return",
+"claim": "The father states that wisdom will deliver the son from the strange woman with smooth words, who has left the companion of her youth and forgotten the covenant of her God; her house leads down to death and the shades, and none who go to her return.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the strange woman",
+"ref": "Prov.2.17",
+"note": "She forsakes the companion of her youth and forgets the covenant of her God."
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַצִּילְךָ מֵאִשָּׁה זָרָה",
+"gloss": "to deliver you from the strange woman",
+"class": "purpose",
+"who": "wisdom/discretion"
+}
+],
+"ambiguity": "Whether 'covenant of her God' is the marriage covenant made before God or another covenant is not specified.",
+"keyTerms": [
+{
+"lemma": "זָר",
+"gloss": "strange"
+},
+{
+"lemma": "נָכְרִי",
+"gloss": "foreign"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "רְפָאִים",
+"gloss": "shades"
+}
+]
+},
+{
+"id": "Prov.2.20a",
+"ref": "Prov.2.20",
+"end": "Prov.2.22",
+"heb": "לְמַעַן תֵּלֵךְ בְּדֶרֶךְ טוֹבִים וְאָרְחוֹת צַדִּיקִים תִּשְׁמֹר … כִּי־יְשָׁרִים יִשְׁכְּנוּ אָרֶץ וּתְמִימִים יִוָּתְרוּ בָהּ … וּרְשָׁעִים מֵאֶרֶץ יִכָּרֵתוּ וּבוֹגְדִים יִסְּחוּ מִמֶּנָּה",
+"gloss": "so that you may walk in the way of good men and keep the paths of the righteous; for the upright will dwell in the land, and the blameless will remain in it, but the wicked will be cut off from the land",
+"claim": "The father states the goal that his son walk in the way of the good, because the upright will inhabit the land while the wicked and treacherous will be cut off and uprooted from it.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּלֵךְ בְּדֶרֶךְ טוֹבִים וְאָרְחוֹת צַדִּיקִים תִּשְׁמֹר",
+"gloss": "so that you may walk in the way of good men",
+"class": "purpose",
+"who": "the father (for his son)"
+}
+],
+"keyTerms": [
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Prov.3.1a",
+"ref": "Prov.3.1",
+"end": "Prov.3.4",
+"heb": "בְּנִי תּוֹרָתִי אַל־תִּשְׁכָּח וּמִצְוֺתַי יִצֹּר לִבֶּךָ … חֶסֶד וֶאֱמֶת אַל־יַעַזְבֻךָ קָשְׁרֵם עַל־גַּרְגְּרוֹתֶיךָ כָּתְבֵם עַל־לוּחַ לִבֶּךָ … וּמְצָא־חֵן וְשֵׂכֶל־טוֹב בְּעֵינֵי אֱלֹהִים וְאָדָם",
+"gloss": "my son, do not forget my teaching, and let your heart keep my commandments … let steadfast love and faithfulness not forsake you; bind them on your neck, write them on the tablet of your heart, and find favour and good insight in the eyes of God and man",
+"claim": "The father tells his son not to forget his teaching, promising long life and peace, and to bind love and faithfulness on his neck and write them on the tablet of his heart, so as to find favour with God and people.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Deut.6.8",
+"type": "callback",
+"note": "binding instruction: וּקְשַׁרְתָּם … / קָשְׁרֵם",
+"to": [
+"Deut.6.6a"
+]
+},
+{
+"ref": "Jer.17.1",
+"type": "callback",
+"note": "shares עַל־לוּחַ לִבָּם",
+"to": [
+"Jer.17.1a"
+]
+},
+{
+"ref": "Prov.7.3",
+"type": "repetition",
+"note": "verbatim כָּתְבֵם עַל־לוּחַ לִבֶּךָ",
+"to": [
+"Prov.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "teaching"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Prov.3.1a -> Deut.6.8: קָשְׁרֵם"
+]
+},
+{
+"id": "Prov.3.5a",
+"ref": "Prov.3.5",
+"end": "Prov.3.8",
+"heb": "בְּטַח אֶל־יְהוָה בְּכָל־לִבֶּךָ וְאֶל־בִּינָתְךָ אַל־תִּשָּׁעֵן … בְּכָל־דְּרָכֶיךָ דָעֵהוּ וְהוּא יְיַשֵּׁר אֹרְחֹתֶיךָ … אַל־תְּהִי חָכָם בְּעֵינֶיךָ יְרָא אֶת־יְהוָה וְסוּר מֵרָע",
+"gloss": "trust in YHWH with all your heart, and on your own understanding do not lean; in all your ways know him, and he will make straight your paths. Do not be wise in your own eyes; fear YHWH and turn from evil",
+"claim": "The father tells his son to trust YHWH wholeheartedly rather than his own understanding, acknowledge him in all his ways, fear YHWH and turn from evil, promising straight paths and healing.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Job.1.1",
+"type": "formula",
+"note": "shares יְרֵא … וְסָר מֵרָע",
+"to": [
+"Job.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "יָשַׁר",
+"gloss": "make straight"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Prov.3.9a",
+"ref": "Prov.3.9",
+"end": "Prov.3.10",
+"heb": "כַּבֵּד אֶת־יְהוָה מֵהוֹנֶךָ וּמֵרֵאשִׁית כָּל־תְּבוּאָתֶךָ … וְיִמָּלְאוּ אֲסָמֶיךָ שָׂבָע וְתִירוֹשׁ יְקָבֶיךָ יִפְרֹצוּ",
+"gloss": "honour YHWH from your wealth and from the first of all your produce; and your barns will be filled with plenty, and your vats will burst with new wine",
+"claim": "The father tells his son to honour YHWH with his wealth and the firstfruits of his produce, promising full barns and overflowing vats.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "כָּבַד",
+"gloss": "honour"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "first, firstfruits"
+},
+{
+"lemma": "תִּירוֹשׁ",
+"gloss": "new wine"
+}
+]
+},
+{
+"id": "Prov.3.11a",
+"ref": "Prov.3.11",
+"end": "Prov.3.12",
+"heb": "מוּסַר יְהוָה בְּנִי אַל־תִּמְאָס וְאַל־תָּקֹץ בְּתוֹכַחְתּוֹ … כִּי אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ וּכְאָב אֶת־בֵּן יִרְצֶה",
+"gloss": "the discipline of YHWH, my son, do not reject, and do not loathe his reproof; for whom YHWH loves he reproves, and as a father the son in whom he delights",
+"claim": "The father tells his son not to reject YHWH's discipline, because YHWH reproves the one he loves, as a father does a son he favours.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Job.5.17",
+"type": "callback",
+"note": "shares מוּסַר … אַל־תִּמְאָס",
+"to": [
+"Job.5.17a"
+]
+},
+{
+"ref": "Deut.8.5",
+"type": "callback",
+"note": "as a man disciplines his son, כַּאֲשֶׁר יְיַסֵּר אִישׁ אֶת־בְּנוֹ",
+"to": [
+"Deut.8.4a"
+]
+}
+],
+"divergence": "3.12b: the Septuagint is reported to read 'and scourges every son' (unverified).",
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "יָכַח",
+"gloss": "reprove"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Prov.3.13a",
+"ref": "Prov.3.13",
+"end": "Prov.3.18",
+"heb": "אַשְׁרֵי אָדָם מָצָא חָכְמָה וְאָדָם יָפִיק תְּבוּנָה … כִּי טוֹב סַחְרָהּ מִסְּחַר־כָּסֶף וּמֵחָרוּץ תְּבוּאָתָהּ … יְקָרָה הִיא מפניים … עֵץ־חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ וְתֹמְכֶיהָ מְאֻשָּׁר",
+"gloss": "blessed is the man who finds wisdom … for her profit is better than the profit of silver, and her yield than fine gold; she is more precious than corals … she is a tree of life to those who grasp her",
+"claim": "The father declares blessed the one who finds wisdom, because her gain exceeds silver and gold and she is more precious than corals; she holds long life, riches and honour and is a tree of life to those who hold her.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"priority": {
+"kind": "ranking",
+"heb": "טוֹב סַחְרָהּ מִסְּחַר־כָּסֶף וּמֵחָרוּץ תְּבוּאָתָהּ … יְקָרָה הִיא מפניים",
+"note": "Wisdom's profit is better than silver and fine gold; she is more precious than corals; nothing desired equals her."
+},
+"links": [
+{
+"ref": "Gen.2.9",
+"type": "callback",
+"note": "shares עֵץ הַחַיִּים",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"divergence": "3.15 ketiv מפניים vs. qere מִפְּנִינִים (unverified).",
+"keyTerms": [
+{
+"lemma": "אַשְׁרֵי",
+"gloss": "blessed"
+},
+{
+"lemma": "עֵץ־חַיִּים",
+"gloss": "tree of life"
+},
+{
+"lemma": "פְּנִינִים",
+"gloss": "corals, pearls"
+}
+]
+},
+{
+"id": "Prov.3.19a",
+"ref": "Prov.3.19",
+"end": "Prov.3.20",
+"heb": "יְהוָה בְּחָכְמָה יָסַד־אָרֶץ כּוֹנֵן שָׁמַיִם בִּתְבוּנָה … בְּדַעְתּוֹ תְּהוֹמוֹת נִבְקָעוּ וּשְׁחָקִים יִרְעֲפוּ־טָל",
+"gloss": "YHWH by wisdom founded the earth; he established the heavens by understanding; by his knowledge the deeps were split, and the skies drip dew",
+"claim": "The father states that YHWH founded the earth and established the heavens by wisdom and understanding, split the deeps by his knowledge and makes the skies drip dew.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymnic statement",
+"criterion": "third-person praise of YHWH's creative acts in parallelism"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Job.38.4",
+"type": "callback",
+"note": "shares יָסַד אָרֶץ",
+"to": [
+"Job.38.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָסַד",
+"gloss": "found"
+},
+{
+"lemma": "תְּהוֹם",
+"gloss": "deep"
+},
+{
+"lemma": "תְּבוּנָה",
+"gloss": "understanding"
+}
+]
+},
+{
+"id": "Prov.3.21a",
+"ref": "Prov.3.21",
+"end": "Prov.3.26",
+"heb": "בְּנִי אַל־יָלֻזוּ מֵעֵינֶיךָ נְצֹר תֻּשִׁיָּה וּמְזִמָּה … אָז תֵּלֵךְ לָבֶטַח דַּרְכֶּךָ וְרַגְלְךָ לֹא תִגּוֹף … כִּי־יְהוָה יִהְיֶה בְכִסְלֶךָ וְשָׁמַר רַגְלְךָ מִלָּכֶד",
+"gloss": "my son, let them not depart from your eyes; keep sound wisdom and discretion … then you will walk in your way securely … for YHWH will be your confidence and will keep your foot from being caught",
+"claim": "The father tells his son to keep sound wisdom and discretion, promising life, secure walking and sound sleep without fear of sudden disaster, since YHWH will be his confidence.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "תּוּשִׁיָּה",
+"gloss": "sound wisdom"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+},
+{
+"lemma": "כֶּסֶל",
+"gloss": "confidence"
+}
+]
+},
+{
+"id": "Prov.3.27a",
+"ref": "Prov.3.27",
+"end": "Prov.3.30",
+"heb": "אַל־תִּמְנַע־טוֹב מִבְּעָלָיו בִּהְיוֹת לְאֵל ידיך לַעֲשׂוֹת … אַל־תֹּאמַר לרעיך לֵךְ וָשׁוּב וּמָחָר אֶתֵּן וְיֵשׁ אִתָּךְ … אַל־תַּחֲרֹשׁ עַל־רֵעֲךָ רָעָה וְהוּא־יוֹשֵׁב לָבֶטַח אִתָּךְ … אַל־תרוב עִם־אָדָם חִנָּם אִם־לֹא גְמָלְךָ רָעָה",
+"gloss": "do not withhold good from its owners when it is in your hand to do it; do not say to your neighbour, 'Go and come again, tomorrow I will give,' when you have it with you; do not plot evil against your neighbour … do not contend with a man without cause",
+"claim": "The father forbids withholding good from those to whom it is due, delaying a neighbour's payment, plotting harm against a trusting neighbour, and quarrelling without cause.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction, prohibition series",
+"criterion": "sequence of 'al + jussive prohibitions"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "3.27 ketiv ידיך vs. qere יָדְךָ; 3.28 ketiv לרעיך vs. qere לְרֵעֲךָ; 3.30 ketiv תרוב vs. qere תָּרִיב (unverified).",
+"keyTerms": [
+{
+"lemma": "רֵעַ",
+"gloss": "neighbour"
+},
+{
+"lemma": "מָנַע",
+"gloss": "withhold"
+},
+{
+"lemma": "רִיב",
+"gloss": "contend"
+}
+]
+},
+{
+"id": "Prov.3.31a",
+"ref": "Prov.3.31",
+"end": "Prov.3.35",
+"heb": "אַל־תְּקַנֵּא בְּאִישׁ חָמָס וְאַל־תִּבְחַר בְּכָל־דְּרָכָיו … כִּי תוֹעֲבַת יְהוָה נָלוֹז וְאֶת־יְשָׁרִים סוֹדוֹ … מְאֵרַת יְהוָה בְּבֵית רָשָׁע וּנְוֵה צַדִּיקִים יְבָרֵךְ … אִם־לַלֵּצִים הוּא־יָלִיץ ולעניים יִתֶּן־חֵן",
+"gloss": "do not envy a man of violence, and choose none of his ways; for the devious is an abomination to YHWH, but with the upright is his counsel; the curse of YHWH is on the house of the wicked … to scoffers he scoffs, and to the humble he gives favour",
+"claim": "The father forbids envying violent men, because YHWH abhors the devious but confides in the upright, curses the house of the wicked and blesses the righteous, scorns scoffers and favours the humble; the wise inherit honour and fools disgrace.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "YHWH (as stated by the father)",
+"of": "the devious",
+"ref": "Prov.3.32",
+"note": "The devious is תוֹעֲבַת יְהוָה, an abomination to YHWH."
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "3.34 ketiv ולעניים vs. qere וְלַעֲנָוִים (unverified).",
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "סוֹד",
+"gloss": "counsel"
+},
+{
+"lemma": "מְאֵרָה",
+"gloss": "curse"
+},
+{
+"lemma": "עָנָו",
+"gloss": "humble"
+}
+]
+},
+{
+"id": "Prov.4.1a",
+"ref": "Prov.4.1",
+"end": "Prov.4.4",
+"heb": "שִׁמְעוּ בָנִים מוּסַר אָב וְהַקְשִׁיבוּ לָדַעַת בִּינָה … כִּי־בֵן הָיִיתִי לְאָבִי רַךְ וְיָחִיד לִפְנֵי אִמִּי … וַיֹּרֵנִי וַיֹּאמֶר לִי יִתְמָךְ־דְּבָרַי לִבֶּךָ שְׁמֹר מִצְוֺתַי וֶחְיֵה",
+"gloss": "hear, sons, the discipline of a father, and attend to know understanding … for I was a son to my father, tender and only one before my mother; and he taught me and said to me: let your heart hold fast my words; keep my commandments and live",
+"claim": "The father calls his sons to hear his instruction, recalling that when he was a tender only child his own father taught him to hold fast his words and keep his commandments and live.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "sons",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "instruction with autobiographical recollection",
+"criterion": "plural address 'sons' with first-person narrative of the father's own instruction"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "לֶקַח",
+"gloss": "teaching"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Prov.4.5a",
+"ref": "Prov.4.5",
+"end": "Prov.4.9",
+"heb": "קְנֵה חָכְמָה קְנֵה בִינָה אַל־תִּשְׁכַּח וְאַל־תֵּט מֵאִמְרֵי־פִי … רֵאשִׁית חָכְמָה קְנֵה חָכְמָה וּבְכָל־קִנְיָנְךָ קְנֵה בִינָה … סַלְסְלֶהָ וּתְרוֹמְמֶךָּ תְּכַבֵּדְךָ כִּי תְחַבְּקֶנָּה",
+"gloss": "acquire wisdom, acquire understanding; do not forget … the beginning of wisdom: acquire wisdom, and with all your acquiring acquire understanding; prize her and she will exalt you",
+"claim": "The grandfather's quoted instruction (or the father's) urges acquiring wisdom above all else, promising that wisdom will guard, exalt and honour the one who loves her and crown him with glory.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"priority": {
+"kind": "ranking",
+"heb": "רֵאשִׁית חָכְמָה קְנֵה חָכְמָה וּבְכָל־קִנְיָנְךָ קְנֵה בִינָה",
+"note": "רֵאשִׁית חָכְמָה: wisdom is the first/supreme thing to acquire, with all one's acquisitions."
+},
+"divergence": "4.7 is reported to be absent from the Septuagint (unverified).",
+"ambiguity": "Whether 4.5-9 continue the grandfather's quoted words from 4.4 or are the father's own is not marked.",
+"keyTerms": [
+{
+"lemma": "קָנָה",
+"gloss": "acquire"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "beginning, chief"
+},
+{
+"lemma": "עֲטֶרֶת",
+"gloss": "crown"
+}
+]
+},
+{
+"id": "Prov.4.10a",
+"ref": "Prov.4.10",
+"end": "Prov.4.13",
+"heb": "שְׁמַע בְּנִי וְקַח אֲמָרָי וְיִרְבּוּ לְךָ שְׁנוֹת חַיִּים … בְּדֶרֶךְ חָכְמָה הֹרֵתִיךָ הִדְרַכְתִּיךָ בְּמַעְגְּלֵי־יֹשֶׁר … הַחֲזֵק בַּמּוּסָר אַל־תֶּרֶף נִצְּרֶהָ כִּי־הִיא חַיֶּיךָ",
+"gloss": "hear, my son, and receive my sayings, and the years of your life will be many; in the way of wisdom I have taught you … hold fast to discipline, do not let go; guard her, for she is your life",
+"claim": "The father tells his son that receiving his words brings long life, that he has led him in upright paths so he will not stumble, and that discipline is his life.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "מַעְגָּל",
+"gloss": "track"
+},
+{
+"lemma": "כָּשַׁל",
+"gloss": "stumble"
+}
+]
+},
+{
+"id": "Prov.4.14a",
+"ref": "Prov.4.14",
+"end": "Prov.4.19",
+"heb": "בְּאֹרַח רְשָׁעִים אַל־תָּבֹא וְאַל־תְּאַשֵּׁר בְּדֶרֶךְ רָעִים … וְאֹרַח צַדִּיקִים כְּאוֹר נֹגַהּ הוֹלֵךְ וָאוֹר עַד־נְכוֹן הַיּוֹם … דֶּרֶךְ רְשָׁעִים כָּאֲפֵלָה לֹא יָדְעוּ בַּמֶּה יִכָּשֵׁלוּ",
+"gloss": "into the path of the wicked do not enter … but the path of the righteous is like the light of dawn, shining brighter until full day; the way of the wicked is like deep darkness",
+"claim": "The father forbids the path of the wicked, who cannot sleep unless they do evil and feed on wickedness and violence; he contrasts the righteous path, growing in light, with the darkness of the wicked's way.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the wicked",
+"ref": "Prov.4.16",
+"note": "They do not sleep unless they have done evil."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "4.16 ketiv יכשולו vs. qere יַכְשִׁילוּ (unverified).",
+"keyTerms": [
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+},
+{
+"lemma": "אוֹר",
+"gloss": "light"
+},
+{
+"lemma": "אֲפֵלָה",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "Prov.4.20a",
+"ref": "Prov.4.20",
+"end": "Prov.4.27",
+"heb": "בְּנִי לִדְבָרַי הַקְשִׁיבָה לַאֲמָרַי הַט־אָזְנֶךָ … כִּי־חַיִּים הֵם לְמֹצְאֵיהֶם וּלְכָל־בְּשָׂרוֹ מַרְפֵּא … מִכָּל־מִשְׁמָר נְצֹר לִבֶּךָ כִּי־מִמֶּנּוּ תּוֹצְאוֹת חַיִּים … אַל־תֵּט־יָמִין וּשְׂמֹאול הָסֵר רַגְלְךָ מֵרָע",
+"gloss": "my son, to my words attend … for they are life to those who find them … above all keeping guard your heart, for from it are the issues of life … do not turn to the right or the left; remove your foot from evil",
+"claim": "The father tells his son to keep his words, which are life and healing, to guard his heart above all, put away crooked speech, look straight ahead and not turn aside from the path.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"priority": {
+"kind": "ranking",
+"heb": "מִכָּל־מִשְׁמָר נְצֹר לִבֶּךָ",
+"note": "מִכָּל־מִשְׁמָר: guarding the heart is to be done above (more than) all other guarding."
+},
+"links": [
+{
+"ref": "Deut.5.32",
+"type": "callback",
+"note": "shares the idiom not turning יָמִין וּשְׂמֹאל",
+"to": [
+"Deut.5.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "נָצַר",
+"gloss": "guard"
+},
+{
+"lemma": "מַרְפֵּא",
+"gloss": "healing"
+}
+]
+},
+{
+"id": "Prov.5.1a",
+"ref": "Prov.5.1",
+"end": "Prov.5.6",
+"heb": "בְּנִי לְחָכְמָתִי הַקְשִׁיבָה לִתְבוּנָתִי הַט־אָזְנֶךָ … כִּי נֹפֶת תִּטֹּפְנָה שִׂפְתֵי זָרָה וְחָלָק מִשֶּׁמֶן חִכָּהּ … וְאַחֲרִיתָהּ מָרָה כַלַּעֲנָה חַדָּה כְּחֶרֶב פִּיּוֹת … רַגְלֶיהָ יֹרְדוֹת מָוֶת שְׁאוֹל צְעָדֶיהָ יִתְמֹכוּ",
+"gloss": "my son, to my wisdom attend … for the lips of the strange woman drip honey, and her palate is smoother than oil, but her end is bitter as wormwood … her feet go down to death; her steps hold to Sheol",
+"claim": "The father tells his son to attend to his wisdom so as to keep discretion, because the strange woman's speech is sweet and smoother than oil but ends bitter as wormwood, leading to death and Sheol.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the strange woman",
+"ref": "Prov.5.6",
+"note": "Her tracks wander and she does not know it; her end is bitter."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִשְׁמֹר מְזִמּוֹת",
+"gloss": "to keep discretion",
+"class": "purpose",
+"who": "the father (for his son)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "וְחָלָק מִשֶּׁמֶן חִכָּהּ",
+"note": "Comparative: the strange woman's palate (speech) is smoother than oil (וְחָלָק מִשֶּׁמֶן חִכָּהּ)."
+},
+"keyTerms": [
+{
+"lemma": "זָר",
+"gloss": "strange"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "לַעֲנָה",
+"gloss": "wormwood"
+}
+]
+},
+{
+"id": "Prov.5.7a",
+"ref": "Prov.5.7",
+"end": "Prov.5.14",
+"heb": "הַרְחֵק מֵעָלֶיהָ דַרְכֶּךָ וְאַל־תִּקְרַב אֶל־פֶּתַח בֵּיתָהּ … פֶּן־תִּתֵּן לַאֲחֵרִים הוֹדֶךָ וּשְׁנֹתֶיךָ לְאַכְזָרִי … וְאָמַרְתָּ אֵיךְ שָׂנֵאתִי מוּסָר וְתוֹכַחַת נָאַץ לִבִּי … כִּמְעַט הָיִיתִי בְכָל־רָע בְּתוֹךְ קָהָל וְעֵדָה",
+"gloss": "keep your way far from her, and do not draw near the door of her house, lest you give your splendour to others … and you say, 'How I hated discipline' … I was almost in all evil in the midst of the assembly and congregation",
+"claim": "The father tells his sons to keep far from the strange woman's house, lest strangers take his strength and wealth and he groan at the end, confessing he hated discipline and nearly came to utter ruin in the assembly.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "sons",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction with anticipated quotation",
+"criterion": "plural address with pen-clauses and quoted future lament"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+},
+{
+"lemma": "עֵדָה",
+"gloss": "congregation"
+}
+]
+},
+{
+"id": "Prov.5.15a",
+"ref": "Prov.5.15",
+"end": "Prov.5.20",
+"heb": "שְׁתֵה־מַיִם מִבּוֹרֶךָ וְנֹזְלִים מִתּוֹךְ בְּאֵרֶךָ … יְהִי־מְקוֹרְךָ בָרוּךְ וּשְׂמַח מֵאֵשֶׁת נְעוּרֶךָ … וְלָמָּה תִשְׁגֶּה בְנִי בְזָרָה וּתְחַבֵּק חֵק נָכְרִיָּה",
+"gloss": "drink water from your own cistern, and flowing water from your own well … let your fountain be blessed, and rejoice in the wife of your youth … why, my son, should you be intoxicated with a strange woman",
+"claim": "The father tells his son to find delight in his own wife, the wife of his youth, using the image of water from his own cistern, and asks why he should be captivated by a strange woman.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "בּוֹר",
+"gloss": "cistern"
+},
+{
+"lemma": "אֵשֶׁת נְעוּרִים",
+"gloss": "wife of youth"
+},
+{
+"lemma": "שָׁגָה",
+"gloss": "be intoxicated, go astray"
+}
+]
+},
+{
+"id": "Prov.5.21a",
+"ref": "Prov.5.21",
+"end": "Prov.5.23",
+"heb": "כִּי נֹכַח עֵינֵי יְהוָה דַּרְכֵי־אִישׁ וְכָל־מַעְגְּלֹתָיו מְפַלֵּס … עַווֹנוֹתָיו יִלְכְּדֻנוֹ אֶת־הָרָשָׁע וּבְחַבְלֵי חַטָּאתוֹ יִתָּמֵךְ … הוּא יָמוּת בְּאֵין מוּסָר וּבְרֹב אִוַּלְתּוֹ יִשְׁגֶּה",
+"gloss": "for before the eyes of YHWH are the ways of man, and he weighs all his tracks; his iniquities will capture the wicked … he will die for lack of discipline",
+"claim": "The father states that YHWH sees and weighs a person's ways, and that the wicked are caught in their own sins and die for lack of discipline.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "עָוֺן",
+"gloss": "iniquity"
+},
+{
+"lemma": "פִּלֵּס",
+"gloss": "weigh"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Prov.6.1a",
+"ref": "Prov.6.1",
+"end": "Prov.6.5",
+"heb": "בְּנִי אִם־עָרַבְתָּ לְרֵעֶךָ תָּקַעְתָּ לַזָּר כַּפֶּיךָ … עֲשֵׂה זֹאת אֵפוֹא בְּנִי וְהִנָּצֵל כִּי … הִנָּצֵל כִּצְבִי מִיָּד וּכְצִפּוֹר מִיַּד יָקוּשׁ",
+"gloss": "my son, if you have become surety for your neighbour, have struck your palms for a stranger … do this then, my son, and deliver yourself, for you have come into the palm of your neighbour … deliver yourself like a gazelle from the hand",
+"claim": "The father tells his son that if he has given pledge for a neighbour he is snared by his words, and must humble himself and press for release without delay, escaping like a gazelle or a bird.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"keyTerms": [
+{
+"lemma": "עָרַב",
+"gloss": "stand surety"
+},
+{
+"lemma": "תָּקַע כַּף",
+"gloss": "strike hands"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Prov.6.6a",
+"ref": "Prov.6.6",
+"end": "Prov.6.11",
+"heb": "לֵךְ־אֶל־נְמָלָה עָצֵל רְאֵה דְרָכֶיהָ וַחֲכָם … תָּכִין בַּקַּיִץ לַחְמָהּ אָגְרָה בַקָּצִיר מַאֲכָלָהּ … מְעַט שֵׁנוֹת מְעַט תְּנוּמוֹת מְעַט חִבֻּק יָדַיִם לִשְׁכָּב … וּבָא־כִמְהַלֵּךְ רֵאשֶׁךָ וּמַחְסֹרְךָ כְּאִישׁ מָגֵן",
+"gloss": "go to the ant, sluggard; see her ways and be wise … she prepares her bread in summer … a little sleep, a little slumber … and your poverty will come like a vagabond",
+"claim": "The father tells the sluggard to learn from the ant, which without a ruler gathers food in harvest, and warns that sleep brings poverty like a robber.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "the sluggard",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "instruction, example from nature",
+"criterion": "imperative address to the sluggard with observation of the ant"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Prov.24.33",
+"type": "repetition",
+"note": "verbatim מְעַט שֵׁנוֹת מְעַט תְּנוּמוֹת מְעַט חִבֻּק יָדַיִם לִשְׁכָּב",
+"to": [
+"Prov.24.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָצֵל",
+"gloss": "sluggard"
+},
+{
+"lemma": "נְמָלָה",
+"gloss": "ant"
+},
+{
+"lemma": "מַחְסוֹר",
+"gloss": "want"
+}
+]
+},
+{
+"id": "Prov.6.12a",
+"ref": "Prov.6.12",
+"end": "Prov.6.15",
+"heb": "אָדָם בְּלִיַּעַל אִישׁ אָוֶן הוֹלֵךְ עִקְּשׁוּת פֶּה … תַּהְפֻּכוֹת בְּלִבּוֹ חֹרֵשׁ רָע בְּכָל־עֵת מדנים יְשַׁלֵּחַ … עַל־כֵּן פִּתְאֹם יָבוֹא אֵידוֹ פֶּתַע יִשָּׁבֵר וְאֵין מַרְפֵּא",
+"gloss": "a worthless person, a man of iniquity, walks with crooked mouth … perversity is in his heart, he devises evil continually … therefore his calamity will come suddenly; in an instant he will be broken and there is no healing",
+"claim": "The father describes the worthless man who speaks crookedly, signals with eyes, feet and fingers and sows discord, and states that sudden ruin without remedy will come on him.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the worthless man",
+"ref": "Prov.6.12",
+"note": "He is אָדָם בְּלִיַּעַל אִישׁ אָוֶן."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverbial portrait",
+"criterion": "third-person character sketch with consequence clause עַל־כֵּן"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "6.14 ketiv מדנים vs. qere מִדְיָנִים (unverified).",
+"keyTerms": [
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "מְדָנִים",
+"gloss": "strife"
+},
+{
+"lemma": "אֵיד",
+"gloss": "calamity"
+}
+]
+},
+{
+"id": "Prov.6.16a",
+"ref": "Prov.6.16",
+"end": "Prov.6.19",
+"heb": "שֶׁשׁ־הֵנָּה שָׂנֵא יְהוָה וְשֶׁבַע תועבות נַפְשׁוֹ … עֵינַיִם רָמוֹת לְשׁוֹן שָׁקֶר וְיָדַיִם שֹׁפְכוֹת דָּם־נָקִי … יָפִיחַ כְּזָבִים עֵד שָׁקֶר וּמְשַׁלֵּחַ מְדָנִים בֵּין אַחִים",
+"gloss": "six things YHWH hates, and seven are an abomination to his soul: haughty eyes, a lying tongue, and hands that shed innocent blood … a false witness who breathes out lies, and one who sends discord among brothers",
+"claim": "The father lists six, indeed seven, things YHWH hates: haughty eyes, a lying tongue, hands shedding innocent blood, a heart devising wickedness, feet running to evil, a false witness, and one who sows discord among brothers.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "YHWH (as stated by the father)",
+"of": "the false witness and sower of discord",
+"ref": "Prov.6.19",
+"note": "They are among what YHWH hates."
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"law"
+],
+"form": {
+"label": "numerical saying",
+"criterion": "x / x+1 numerical formula followed by a list"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Exod.20.16",
+"type": "callback",
+"note": "shares עֵד שָׁקֶר",
+"to": [
+"Exod.20.16a"
+]
+}
+],
+"divergence": "6.16 ketiv תועבות vs. qere תּוֹעֲבַת (unverified).",
+"keyTerms": [
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "עֵד שֶׁקֶר",
+"gloss": "false witness"
+}
+]
+},
+{
+"id": "Prov.6.20a",
+"ref": "Prov.6.20",
+"end": "Prov.6.24",
+"heb": "נְצֹר בְּנִי מִצְוַת אָבִיךָ וְאַל־תִּטֹּשׁ תּוֹרַת אִמֶּךָ … קָשְׁרֵם עַל־לִבְּךָ תָמִיד עָנְדֵם עַל־גַּרְגְּרֹתֶךָ … כִּי נֵר מִצְוָה וְתוֹרָה אוֹר וְדֶרֶךְ חַיִּים תּוֹכְחוֹת מוּסָר … לִשְׁמָרְךָ מֵאֵשֶׁת רָע מֵחֶלְקַת לָשׁוֹן נָכְרִיָּה",
+"gloss": "keep, my son, the commandment of your father, and do not forsake the teaching of your mother; bind them on your heart continually … for the commandment is a lamp and teaching a light, and reproofs of discipline the way of life, to guard you from the evil woman",
+"claim": "The father tells his son to keep his father's command and mother's teaching, binding them on his heart, because commandment is a lamp, teaching a light, and reproof the way of life, guarding him from the evil woman.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִשְׁמָרְךָ מֵאֵשֶׁת רָע מֵחֶלְקַת לָשׁוֹן נָכְרִיָּה",
+"gloss": "to guard you",
+"class": "purpose",
+"who": "the commandment and teaching (protecting the son)"
+}
+],
+"links": [
+{
+"ref": "Prov.1.8",
+"type": "repetition",
+"note": "verbatim וְאַל־תִּטֹּשׁ תּוֹרַת אִמֶּךָ",
+"to": [
+"Prov.1.8a"
+]
+},
+{
+"ref": "Deut.6.7",
+"type": "callback",
+"note": "walking, lying down, rising: בְּלֶכְתְּךָ … וּבְשָׁכְבְּךָ וּבְקוּמֶךָ",
+"to": [
+"Deut.6.6a"
+]
+}
+],
+"divergence": "6.24 'evil woman' (אֵשֶׁת רָע) is reported to be read 'neighbour's wife' (אֵשֶׁת רֵעַ) in the Septuagint (unverified).",
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "teaching"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+}
+]
+},
+{
+"id": "Prov.6.25a",
+"ref": "Prov.6.25",
+"end": "Prov.6.29",
+"heb": "אַל־תַּחְמֹד יָפְיָהּ בִּלְבָבֶךָ וְאַל־תִּקָּחֲךָ בְּעַפְעַפֶּיהָ … כִּי בְעַד־אִשָּׁה זוֹנָה עַד־כִּכַּר לָחֶם וְאֵשֶׁת אִישׁ נֶפֶשׁ יְקָרָה תָצוּד … כֵּן הַבָּא אֶל־אֵשֶׁת רֵעֵהוּ לֹא יִנָּקֶה כָּל־הַנֹּגֵעַ בָּהּ",
+"gloss": "do not desire her beauty in your heart … for on account of a harlot one comes to a loaf of bread, but a man's wife hunts a precious life … so is he who goes in to his neighbour's wife; whoever touches her will not go unpunished",
+"claim": "The father forbids desiring the adulteress, stating that a prostitute costs a loaf but another man's wife hunts one's life, and that, as fire burns the one carrying it, whoever goes to his neighbour's wife will not be held innocent.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Exod.20.17",
+"type": "callback",
+"note": "shares לֹא תַחְמֹד with neighbour's wife אֵשֶׁת רֵעֶךָ",
+"to": [
+"Exod.20.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָמַד",
+"gloss": "desire"
+},
+{
+"lemma": "זוֹנָה",
+"gloss": "prostitute"
+},
+{
+"lemma": "נִקָּה",
+"gloss": "be held innocent"
+}
+]
+},
+{
+"id": "Prov.6.30a",
+"ref": "Prov.6.30",
+"end": "Prov.6.35",
+"heb": "לֹא־יָבוּזוּ לַגַּנָּב כִּי יִגְנוֹב לְמַלֵּא נַפְשׁוֹ כִּי יִרְעָב … וְנִמְצָא יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן … נֹאֵף אִשָּׁה חֲסַר־לֵב מַשְׁחִית נַפְשׁוֹ הוּא יַעֲשֶׂנָּה … כִּי־קִנְאָה חֲמַת־גָּבֶר וְלֹא־יַחְמוֹל בְּיוֹם נָקָם",
+"gloss": "they do not despise a thief if he steals to fill his appetite when hungry; but if found he must repay sevenfold … he who commits adultery with a woman lacks sense … for jealousy is the fury of a man, and he will not spare in the day of vengeance",
+"claim": "The father contrasts the thief, who is not despised when stealing from hunger but must repay sevenfold, with the adulterer, who lacks sense, destroys himself, gains lasting disgrace and faces a husband's jealous vengeance that no ransom will appease.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the adulterer",
+"ref": "Prov.6.32",
+"note": "He is חֲסַר־לֵב, lacking sense, destroying himself."
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"links": [
+{
+"ref": "Exod.21.37",
+"type": "callback",
+"note": "theft restitution law (multiple repayment, שִׁלֵּם)",
+"to": [
+"Exod.21.37a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גַּנָּב",
+"gloss": "thief"
+},
+{
+"lemma": "שִׁבְעָתַיִם",
+"gloss": "sevenfold"
+},
+{
+"lemma": "נָאַף",
+"gloss": "commit adultery"
+},
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+}
+]
+},
+{
+"id": "Prov.7.1a",
+"ref": "Prov.7.1",
+"end": "Prov.7.5",
+"heb": "בְּנִי שְׁמֹר אֲמָרָי וּמִצְוֺתַי תִּצְפֹּן אִתָּךְ … קָשְׁרֵם עַל־אֶצְבְּעֹתֶיךָ כָּתְבֵם עַל־לוּחַ לִבֶּךָ … אֱמֹר לַחָכְמָה אֲחֹתִי אָתְּ וּמֹדָע לַבִּינָה תִקְרָא … לִשְׁמָרְךָ מֵאִשָּׁה זָרָה מִנָּכְרִיָּה אֲמָרֶיהָ הֶחֱלִיקָה",
+"gloss": "my son, keep my sayings and store up my commandments with you … bind them on your fingers, write them on the tablet of your heart; say to wisdom, 'You are my sister' … to guard you from the strange woman",
+"claim": "The father tells his son to keep his commandments as the apple of his eye, bind them on his fingers and write them on his heart, and call wisdom sister, so as to guard him from the strange woman.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִשְׁמָרְךָ מֵאִשָּׁה זָרָה מִנָּכְרִיָּה אֲמָרֶיהָ הֶחֱלִיקָה",
+"gloss": "to guard you",
+"class": "purpose",
+"who": "wisdom and the father's commandments"
+}
+],
+"links": [
+{
+"ref": "Prov.3.3",
+"type": "repetition",
+"note": "verbatim כָּתְבֵם עַל־לוּחַ לִבֶּךָ",
+"to": [
+"Prov.3.1a"
+]
+},
+{
+"ref": "Prov.2.16",
+"type": "repetition",
+"note": "verbatim מֵאִשָּׁה זָרָה מִנָּכְרִיָּה אֲמָרֶיהָ הֶחֱלִיקָה",
+"to": [
+"Prov.2.16a"
+]
+},
+{
+"ref": "Prov.2.1",
+"type": "repetition",
+"note": "shares וּמִצְוֺתַי תִּצְפֹּן אִתָּךְ",
+"to": [
+"Prov.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "אָחוֹת",
+"gloss": "sister"
+}
+]
+},
+{
+"id": "Prov.7.6a",
+"ref": "Prov.7.6",
+"end": "Prov.7.13",
+"heb": "כִּי בְּחַלּוֹן בֵּיתִי בְּעַד אֶשְׁנַבִּי נִשְׁקָפְתִּי … וָאֵרֶא בַפְּתָאיִם אָבִינָה בַבָּנִים נַעַר חֲסַר־לֵב … וְהִנֵּה אִשָּׁה לִקְרָאתוֹ שִׁית זוֹנָה וּנְצֻרַת לֵב … וְהֶחֱזִיקָה בּוֹ וְנָשְׁקָה־לּוֹ הֵעֵזָה פָנֶיהָ וַתֹּאמַר לוֹ",
+"gloss": "for at the window of my house, through my lattice I looked down, and I saw among the simple, I discerned among the youths, a young man lacking sense … and behold, a woman met him, dressed as a harlot and guarded of heart … and she seized him and kissed him",
+"claim": "The father narrates that from his window he saw a senseless youth go at dusk toward a woman's house, and a woman dressed as a prostitute, loud and restless, met him, seized and kissed him and spoke boldly.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "my son",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the young man",
+"ref": "Prov.7.7",
+"note": "He is נַעַר חֲסַר־לֵב, a youth lacking sense."
+},
+{
+"evaluator": "father",
+"of": "the woman",
+"ref": "Prov.7.11",
+"note": "She is loud and rebellious, her feet do not stay at home."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative example",
+"criterion": "wayyiqtol/qatal first-person observation report within instruction"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"divergence": "7.6-23 is reported to be framed differently in the Septuagint (the woman looks out the window) (unverified).",
+"keyTerms": [
+{
+"lemma": "חֲסַר־לֵב",
+"gloss": "lacking sense"
+},
+{
+"lemma": "זוֹנָה",
+"gloss": "prostitute"
+},
+{
+"lemma": "נֶשֶׁף",
+"gloss": "twilight"
+}
+]
+},
+{
+"id": "Prov.7.14a",
+"ref": "Prov.7.14",
+"end": "Prov.7.20",
+"heb": "זִבְחֵי שְׁלָמִים עָלָי הַיּוֹם שִׁלַּמְתִּי נְדָרָי … עַל־כֵּן יָצָאתִי לִקְרָאתֶךָ לְשַׁחֵר פָּנֶיךָ … מַרְבַדִּים רָבַדְתִּי עַרְשִׂי חֲטֻבוֹת אֵטוּן מִצְרָיִם … כִּי אֵין הָאִישׁ בְּבֵיתוֹ הָלַךְ בְּדֶרֶךְ מֵרָחוֹק",
+"gloss": "peace-offering sacrifices are upon me; today I have paid my vows; therefore I came out to meet you, to seek your face … with coverings I have spread my couch, coloured linens of Egypt … for the man is not at home; he has gone on a far journey",
+"claim": "The father reports the woman's speech: she has paid her vows and peace offerings today, has come to seek him, has prepared her bed with Egyptian linen and spices, and her husband is away with money until the full moon.",
+"speaker": {
+"type": "human",
+"name": "the woman (in the father's narrative)",
+"mediator": "father"
+},
+"addressee": "the young man",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "quoted speech within narrative example",
+"criterion": "first-person speech of the woman introduced by וַתֹּאמַר לוֹ"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְשַׁחֵר פָּנֶיךָ",
+"gloss": "to seek your face",
+"class": "purpose",
+"who": "the woman"
+}
+],
+"metaCandidate": "Egyptian linen trade (אֵטוּן מִצְרָיִם); spices myrrh, aloes, cinnamon.",
+"ambiguity": "The speaker is the woman of 7.10, not named; recorded as quoted human speech within the father's narration.",
+"keyTerms": [
+{
+"lemma": "זֶבַח שְׁלָמִים",
+"gloss": "peace-offering sacrifice"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "אֵטוּן",
+"gloss": "linen"
+}
+]
+},
+{
+"id": "Prov.7.21a",
+"ref": "Prov.7.21",
+"end": "Prov.7.27",
+"heb": "הִטַּתּוּ בְּרֹב לִקְחָהּ בְּחֵלֶק שְׂפָתֶיהָ תַּדִּיחֶנּוּ … הוֹלֵךְ אַחֲרֶיהָ פִּתְאֹם כְּשׁוֹר אֶל־טָבַח … כִּי־רַבִּים חֲלָלִים הִפִּילָה וַעֲצֻמִים כָּל־הֲרֻגֶיהָ … דַּרְכֵי שְׁאוֹל בֵּיתָהּ יֹרְדוֹת אֶל־חַדְרֵי־מָוֶת",
+"gloss": "she turned him with her much persuasion … he goes after her suddenly, like an ox to the slaughter he comes … for many are the slain she has felled … her house is the way to Sheol, going down to the chambers of death",
+"claim": "The father narrates that the youth followed her like an ox to slaughter, not knowing it would cost his life, and tells his sons not to stray into her paths, for she has slain many and her house leads to Sheol and death.",
+"speaker": {
+"type": "human",
+"name": "the father (teacher)",
+"mediator": null
+},
+"addressee": "sons",
+"evaluations": [
+{
+"evaluator": "father",
+"of": "the woman",
+"ref": "Prov.7.26",
+"note": "Many slain she has felled."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "second-person address 'my son' with imperatives/prohibitions and motive clauses (kî) in parallel bicola"
+},
+"setting": "Opening collection of Proverbs (Prov 1-9), instruction presented under the superscription 'proverbs of Solomon son of David, king of Israel'; a father addresses 'my son'.",
+"flag": {
+"reason": "7.22b (וּכְעֶכֶס אֶל־מוּסַר אֱוִיל) is obscure."
+},
+"keyTerms": [
+{
+"lemma": "לֶקַח",
+"gloss": "persuasion"
+},
+{
+"lemma": "טֶבַח",
+"gloss": "slaughter"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+}
+]
+},
+{
+"id": "Prov.8.1a",
+"ref": "Prov.8.1",
+"end": "Prov.8.5",
+"heb": "הֲלֹא־חָכְמָה תִקְרָא וּתְבוּנָה תִּתֵּן קוֹלָהּ … לְיַד־שְׁעָרִים לְפִי־קָרֶת מְבוֹא פְתָחִים תָּרֹנָּה … אֲלֵיכֶם אִישִׁים אֶקְרָא וְקוֹלִי אֶל־בְּנֵי אָדָם … הָבִינוּ פְתָאיִם עָרְמָה וּכְסִילִים הָבִינוּ לֵב",
+"gloss": "does not Wisdom call, and Understanding give her voice? … beside the gates, at the entrance of the town … to you, O men, I call, and my voice is to the sons of man; understand, simple ones, prudence",
+"claim": "The text presents Wisdom standing on the heights, at crossroads and city gates, calling to all people and telling the simple and fools to gain prudence and understanding.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people, the simple and fools",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom speech with narrative frame",
+"criterion": "rhetorical question and third-person setting, then first-person address"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"keyTerms": [
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "עָרְמָה",
+"gloss": "prudence"
+},
+{
+"lemma": "פֶּתִי",
+"gloss": "simple"
+}
+]
+},
+{
+"id": "Prov.8.6a",
+"ref": "Prov.8.6",
+"end": "Prov.8.11",
+"heb": "שִׁמְעוּ כִּי־נְגִידִים אֲדַבֵּר וּמִפְתַּח שְׂפָתַי מֵישָׁרִים … כִּי־אֱמֶת יֶהְגֶּה חִכִּי וְתוֹעֲבַת שְׂפָתַי רֶשַׁע … קְחוּ־מוּסָרִי וְאַל־כָּסֶף וְדַעַת מֵחָרוּץ נִבְחָר … כִּי־טוֹבָה חָכְמָה מִפְּנִינִים וְכָל־חֲפָצִים לֹא יִשְׁווּ־בָהּ",
+"gloss": "hear, for noble things I speak … for my palate utters truth, and wickedness is an abomination to my lips … take my discipline and not silver, and knowledge rather than choice gold; for wisdom is better than corals, and all desirable things do not equal her",
+"claim": "Wisdom states that she speaks noble, right and true things with no crookedness, and tells hearers to take her discipline rather than silver and knowledge rather than gold, since wisdom is better than corals.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people",
+"evaluations": [
+{
+"evaluator": "Wisdom",
+"of": "Wisdom",
+"ref": "Prov.8.8",
+"note": "All the words of her mouth are in righteousness, none crooked."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom speech",
+"criterion": "first-person speech of personified Wisdom with proclamation setting, in parallelism"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"priority": {
+"kind": "ranking",
+"heb": "קְחוּ־מוּסָרִי וְאַל־כָּסֶף וְדַעַת מֵחָרוּץ נִבְחָר … כִּי־טוֹבָה חָכְמָה מִפְּנִינִים וְכָל־חֲפָצִים לֹא יִשְׁווּ־בָהּ",
+"note": "Wisdom's discipline is to be chosen rather than silver, knowledge rather than choice gold; wisdom is better than corals and nothing desired equals her."
+},
+"links": [
+{
+"ref": "Prov.3.15",
+"type": "repetition",
+"note": "shares מִפְּנִינִים … לֹא יִשְׁווּ־בָהּ",
+"to": [
+"Prov.3.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֱמֶת",
+"gloss": "truth"
+},
+{
+"lemma": "נָגִיד",
+"gloss": "noble thing"
+},
+{
+"lemma": "פְּנִינִים",
+"gloss": "corals"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Prov.8.6a -> Prov.3.15: מִפְּנִינִים"
+]
+},
+{
+"id": "Prov.8.12a",
+"ref": "Prov.8.12",
+"end": "Prov.8.16",
+"heb": "אֲנִי־חָכְמָה שָׁכַנְתִּי עָרְמָה וְדַעַת מְזִמּוֹת אֶמְצָא … לִי־עֵצָה וְתוּשִׁיָּה אֲנִי בִינָה לִי גְבוּרָה … בִּי מְלָכִים יִמְלֹכוּ",
+"gloss": "I, Wisdom, dwell with prudence, and I find knowledge of discretion; … counsel and sound wisdom are mine; I am understanding; strength is mine; by me kings reign",
+"claim": "Wisdom describes herself: she dwells with prudence, hates pride and evil, possesses counsel, understanding and strength, and by her kings reign, rulers decree justice and judges govern.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "wisdom speech, self-description",
+"criterion": "first-person predications אֲנִי … לִי"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"divergence": "8.16 'all judges of righteousness' (צֶדֶק) is reported to read 'judges of the earth' (אָרֶץ) in some manuscripts (unverified).",
+"keyTerms": [
+{
+"lemma": "עֵצָה",
+"gloss": "counsel"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Prov.8.17a",
+"ref": "Prov.8.17",
+"end": "Prov.8.21",
+"heb": "אֲנִי אהביה אֵהָב וּמְשַׁחֲרַי יִמְצָאֻנְנִי … טוֹב פִּרְיִי מֵחָרוּץ וּמִפָּז וּתְבוּאָתִי מִכֶּסֶף נִבְחָר … לְהַנְחִיל אֹהֲבַי יֵשׁ וְאֹצְרֹתֵיהֶם אֲמַלֵּא",
+"gloss": "I love those who love me, and those who seek me find me … my fruit is better than gold, even fine gold, and my yield than choice silver … to cause those who love me to inherit substance, and I will fill their treasuries",
+"claim": "Wisdom states that she loves those who love her and is found by those who seek her; riches, honour and righteousness are with her, her fruit is better than gold and silver, and she walks in justice to endow those who love her.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "wisdom speech",
+"criterion": "first-person speech of personified Wisdom with proclamation setting, in parallelism"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַנְחִיל אֹהֲבַי יֵשׁ",
+"gloss": "to cause those who love me to inherit substance",
+"class": "purpose",
+"who": "Wisdom"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "טוֹב פִּרְיִי מֵחָרוּץ וּמִפָּז וּתְבוּאָתִי מִכֶּסֶף נִבְחָר",
+"note": "Wisdom's fruit is better than gold and fine gold, and her yield than choice silver."
+},
+"divergence": "8.17 ketiv אהביה vs. qere אֹהֲבַי (unverified).",
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "עֹשֶׁר",
+"gloss": "riches"
+},
+{
+"lemma": "נָחַל",
+"gloss": "inherit"
+}
+]
+},
+{
+"id": "Prov.8.22a",
+"ref": "Prov.8.22",
+"end": "Prov.8.26",
+"heb": "יְהוָה קָנָנִי רֵאשִׁית דַּרְכּוֹ קֶדֶם מִפְעָלָיו מֵאָז … מֵעוֹלָם נִסַּכְתִּי מֵרֹאשׁ מִקַּדְמֵי־אָרֶץ … בְּטֶרֶם הָרִים הָטְבָּעוּ לִפְנֵי גְבָעוֹת חוֹלָלְתִּי",
+"gloss": "YHWH acquired me as the beginning of his way, before his works of old; from eternity I was set up, from the first, before the earth … before the mountains were sunk, before the hills I was brought forth",
+"claim": "Wisdom states that YHWH acquired (or created) her as the first of his way, before his ancient works, that she was installed from eternity and brought forth before the deeps, springs, mountains, hills and earth existed.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "wisdom speech, cosmogonic",
+"criterion": "first-person statements with temporal clauses בְּאֵין, בְּטֶרֶם, עַד־לֹא"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"priority": {
+"kind": "ranking",
+"heb": "יְהוָה קָנָנִי רֵאשִׁית דַּרְכּוֹ קֶדֶם מִפְעָלָיו",
+"note": "Precedence in time: Wisdom is רֵאשִׁית דַּרְכּוֹ, the first of YHWH's way, קֶדֶם, before his works."
+},
+"links": [
+{
+"ref": "Job.40.19",
+"type": "formula",
+"note": "shares רֵאשִׁית דַּרְכֵי־אֵל / רֵאשִׁית דַּרְכּוֹ",
+"to": [
+"Job.40.15a"
+]
+},
+{
+"ref": "Gen.1.1",
+"type": "callback",
+"note": "shares רֵאשִׁית with creation of earth",
+"to": [
+"Gen.1.1a"
+]
+}
+],
+"ambiguity": "קָנָנִי may mean 'acquired/possessed me' or 'created me'; נִסַּכְתִּי may mean 'I was installed' or 'woven'.",
+"flag": {
+"reason": "Meaning of קָנָנִי and נִסַּכְתִּי is disputed."
+},
+"keyTerms": [
+{
+"lemma": "קָנָה",
+"gloss": "acquire, create"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "beginning, first"
+},
+{
+"lemma": "חוּל",
+"gloss": "be brought forth"
+}
+]
+},
+{
+"id": "Prov.8.27a",
+"ref": "Prov.8.27",
+"end": "Prov.8.31",
+"heb": "בַּהֲכִינוֹ שָׁמַיִם שָׁם אָנִי בְּחוּקוֹ חוּג עַל־פְּנֵי תְהוֹם … בְּשׂוּמוֹ לַיָּם חֻקּוֹ וּמַיִם לֹא יַעַבְרוּ־פִיו בְּחוּקוֹ מוֹסְדֵי אָרֶץ … וָאֶהְיֶה אֶצְלוֹ אָמוֹן וָאֶהְיֶה שַׁעֲשֻׁעִים יוֹם יוֹם מְשַׂחֶקֶת לְפָנָיו בְּכָל־עֵת",
+"gloss": "when he established the heavens, there was I; when he inscribed a circle on the face of the deep … when he set for the sea its limit, that the waters should not pass his command … and I was beside him as an artisan/nursling, and I was delight day by day, playing before him at all times",
+"claim": "Wisdom states that she was present when YHWH established the heavens, marked the circle on the deep, set the sea's limit and the foundations of the earth, and that she was beside him as amon, delighting daily and rejoicing in his world and in humankind.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "all people",
+"subject": [
+"god_nature",
+"reality",
+"humanity"
+],
+"form": {
+"label": "wisdom speech, cosmogonic",
+"criterion": "first-person statements with בְּ + infinitive temporal clauses"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"links": [
+{
+"ref": "Job.38.10",
+"type": "callback",
+"note": "sea given a limit: חֻקִּי / חֻקּוֹ",
+"to": [
+"Job.38.8a"
+]
+}
+],
+"ambiguity": "אָמוֹן may mean 'master workman', 'nursling' or 'faithfully'.",
+"flag": {
+"reason": "Sense of אָמוֹן is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אָמוֹן",
+"gloss": "artisan or nursling"
+},
+{
+"lemma": "חֹק",
+"gloss": "limit, decree"
+},
+{
+"lemma": "שַׁעֲשֻׁעִים",
+"gloss": "delight"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Prov.8.27a -> Job.38.10: חֻקּוֹ"
+]
+},
+{
+"id": "Prov.8.32a",
+"ref": "Prov.8.32",
+"end": "Prov.8.36",
+"heb": "וְעַתָּה בָנִים שִׁמְעוּ־לִי וְאַשְׁרֵי דְּרָכַי יִשְׁמֹרוּ … כִּי מֹצְאִי מצאי חַיִּים וַיָּפֶק רָצוֹן מֵיְהוָה … וְחֹטְאִי חֹמֵס נַפְשׁוֹ כָּל־מְשַׂנְאַי אָהֲבוּ מָוֶת",
+"gloss": "and now, sons, listen to me; blessed are they who keep my ways … for whoever finds me finds life and obtains favour from YHWH; but whoever misses me wrongs himself; all who hate me love death",
+"claim": "Wisdom calls her hearers to listen and declares blessed those who keep her ways and wait at her doors, since whoever finds her finds life and favour from YHWH, while those who miss her harm themselves and all who hate her love death.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "sons",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "wisdom speech",
+"criterion": "first-person speech of personified Wisdom with proclamation setting, in parallelism"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִי לִשְׁקֹד עַל־דַּלְתֹתַי",
+"gloss": "to watch daily at my doors",
+"class": "purpose",
+"who": "the listener"
+}
+],
+"divergence": "8.35 ketiv מצאי vs. qere מָצָא (unverified).",
+"keyTerms": [
+{
+"lemma": "אַשְׁרֵי",
+"gloss": "blessed"
+},
+{
+"lemma": "רָצוֹן",
+"gloss": "favour"
+},
+{
+"lemma": "חָטָא",
+"gloss": "miss, sin"
+}
+]
+},
+{
+"id": "Prov.9.1a",
+"ref": "Prov.9.1",
+"end": "Prov.9.6",
+"heb": "חָכְמוֹת בָּנְתָה בֵיתָהּ חָצְבָה עַמּוּדֶיהָ שִׁבְעָה … מִי־פֶתִי יָסֻר הֵנָּה חֲסַר־לֵב אָמְרָה לּוֹ … לְכוּ לַחֲמוּ בְלַחֲמִי וּשְׁתוּ בְּיַיִן מָסָכְתִּי … עִזְבוּ פְתָאיִם וִחְיוּ וְאִשְׁרוּ בְּדֶרֶךְ בִּינָה",
+"gloss": "Wisdom has built her house; she has hewn her seven pillars … 'Whoever is simple, let him turn here'; to one lacking sense she says, 'Come, eat of my bread and drink of the wine I have mixed; leave simplicity and live'",
+"claim": "The text presents Wisdom building a house with seven pillars, preparing a feast and sending her maids to invite the simple and senseless to eat her bread, drink her wine, forsake simplicity and live.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "the simple and those lacking sense",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "allegorical narrative with invitation speech",
+"criterion": "perfect-tense narration of Wisdom's preparations followed by quoted imperatives"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"links": [
+{
+"ref": "Prov.9.16",
+"type": "repetition",
+"note": "verbatim מִי־פֶתִי יָסֻר הֵנָּה … חֲסַר־לֵב … אָמְרָה לּוֹ",
+"to": [
+"Prov.9.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+}
+]
+},
+{
+"id": "Prov.9.7a",
+"ref": "Prov.9.7",
+"end": "Prov.9.9",
+"heb": "יֹסֵר לֵץ לֹקֵחַ לוֹ קָלוֹן וּמוֹכִיחַ לְרָשָׁע מוּמוֹ … אַל־תּוֹכַח לֵץ פֶּן־יִשְׂנָאֶךָּ הוֹכַח לְחָכָם וְיֶאֱהָבֶךָּ … תֵּן לְחָכָם וְיֶחְכַּם־עוֹד הוֹדַע לְצַדִּיק וְיוֹסֶף לֶקַח",
+"gloss": "he who disciplines a scoffer takes disgrace for himself … do not reprove a scoffer lest he hate you; reprove a wise man and he will love you; give to a wise man and he will become wiser still",
+"claim": "The text states that correcting a scoffer brings abuse, while reproving the wise wins his love, and instructing the wise and righteous makes them wiser and increases learning.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "the hearer",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverbial instruction",
+"criterion": "antithetic bicola with imperatives"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"priority": {
+"kind": "ranking",
+"heb": "תֵּן לְחָכָם וְיֶחְכַּם־עוֹד",
+"note": "Comparative of degree: the wise, when instructed, becomes wiser still (וְיֶחְכַּם־עוֹד)."
+},
+"ambiguity": "The speaker of 9.7-12 is not marked: Wisdom continuing, or the father's voice.",
+"keyTerms": [
+{
+"lemma": "לֵץ",
+"gloss": "scoffer"
+},
+{
+"lemma": "יָכַח",
+"gloss": "reprove"
+},
+{
+"lemma": "לֶקַח",
+"gloss": "learning"
+}
+]
+},
+{
+"id": "Prov.9.10a",
+"ref": "Prov.9.10",
+"end": "Prov.9.12",
+"heb": "תְּחִלַּת חָכְמָה יִרְאַת יְהוָה וְדַעַת קְדֹשִׁים בִּינָה … כִּי־בִי יִרְבּוּ יָמֶיךָ וְיוֹסִיפוּ לְּךָ שְׁנוֹת חַיִּים … אִם־חָכַמְתָּ חָכַמְתָּ לָּךְ וְלַצְתָּ לְבַדְּךָ תִשָּׂא",
+"gloss": "the beginning of wisdom is the fear of YHWH, and knowledge of the Holy One is understanding; for by me your days will be many … if you are wise, you are wise for yourself; and if you scoff, you alone will bear it",
+"claim": "The text states that the fear of YHWH is the beginning of wisdom and knowledge of the Holy One is understanding; through the speaker one's days are multiplied, and wisdom or scoffing affects oneself.",
+"speaker": {
+"type": "other_being",
+"name": "Wisdom (personified)",
+"mediator": null
+},
+"addressee": "the hearer",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverbial instruction",
+"criterion": "bicola with first-person motive clause"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"priority": {
+"kind": "ranking",
+"heb": "תְּחִלַּת חָכְמָה יִרְאַת יְהוָה",
+"note": "The fear of YHWH is the תְּחִלַּת, beginning, of wisdom (precedes wisdom)."
+},
+"links": [
+{
+"ref": "Prov.1.7",
+"type": "repetition",
+"note": "shares יִרְאַת יְהוָה … רֵאשִׁית/תְּחִלַּת … דַּעַת",
+"to": [
+"Prov.1.7a"
+]
+}
+],
+"divergence": "The Septuagint is reported to add verses after 9.12 (unverified).",
+"ambiguity": "קְדֹשִׁים may mean 'the Holy One' (plural of majesty) or 'holy ones'.",
+"keyTerms": [
+{
+"lemma": "תְּחִלָּה",
+"gloss": "beginning"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy one"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Prov.9.10a -> Prov.1.7: תְּחִלַּת"
+]
+},
+{
+"id": "Prov.9.13a",
+"ref": "Prov.9.13",
+"end": "Prov.9.18",
+"heb": "אֵשֶׁת כְּסִילוּת הֹמִיָּה פְּתַיּוּת וּבַל־יָדְעָה מָּה … מִי־פֶתִי יָסֻר הֵנָּה וַחֲסַר־לֵב וְאָמְרָה לּוֹ … מַיִם־גְּנוּבִים יִמְתָּקוּ וְלֶחֶם סְתָרִים יִנְעָם … וְלֹא־יָדַע כִּי־רְפָאִים שָׁם בְּעִמְקֵי שְׁאוֹל קְרֻאֶיהָ",
+"gloss": "the woman Folly is loud, simplicity, and knows nothing … 'Whoever is simple, let him turn here' … 'stolen waters are sweet, and bread of secrecy is pleasant'; and he does not know that the shades are there, her guests in the depths of Sheol",
+"claim": "The text presents the woman Folly, loud and ignorant, sitting at her door on the town heights and calling passers-by with Wisdom's words, saying stolen water is sweet; but her guests are in the depths of Sheol.",
+"speaker": {
+"type": "other_being",
+"name": "Woman Folly (personified)",
+"mediator": null
+},
+"addressee": "the simple and those lacking sense",
+"evaluations": [
+{
+"evaluator": "the text",
+"of": "Woman Folly",
+"ref": "Prov.9.13",
+"note": "She is loud and knows nothing; her guests are in Sheol."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "allegorical portrait with invitation speech",
+"criterion": "third-person description of Woman Folly with quoted invitation"
+},
+"setting": "Personified Wisdom's public speech within the father's instruction (Prov 1-9).",
+"links": [
+{
+"ref": "Prov.9.4",
+"type": "repetition",
+"note": "verbatim מִי־פֶתִי יָסֻר הֵנָּה",
+"to": [
+"Prov.9.1a"
+]
+},
+{
+"ref": "Prov.2.18",
+"type": "repetition",
+"note": "shares רְפָאִים of the woman's house",
+"to": [
+"Prov.2.16a"
+]
+}
+],
+"ambiguity": "The narrating voice of 9.13-18 is not identified.",
+"keyTerms": [
+{
+"lemma": "כְּסִילוּת",
+"gloss": "folly"
+},
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "רְפָאִים",
+"gloss": "shades"
+}
+]
+},
+{
+"id": "Prov.10.1a",
+"ref": "Prov.10.1",
+"end": "Prov.10.1",
+"heb": "מִשְׁלֵי שְׁלֹמֹה … בֵּן חָכָם יְשַׂמַּח־אָב וּבֵן כְּסִיל תּוּגַת אִמּוֹ",
+"gloss": "proverbs of Solomon … a wise son makes a father glad, but a foolish son is the grief of his mother",
+"claim": "A heading attributes the following proverbs to Solomon; the first proverb states that a wise son gladdens his father and a foolish son grieves his mother.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "superscription and proverb",
+"criterion": "title phrase followed by antithetic bicolon (Masoretic {P} after the title)"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"links": [
+{
+"ref": "Prov.1.1",
+"type": "formula",
+"note": "shares מִשְׁלֵי שְׁלֹמֹה",
+"to": [
+"Prov.1.1a"
+]
+}
+],
+"metaCandidate": "Solomonic attribution of proverb collections.",
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "proverb"
+},
+{
+"lemma": "חָכָם",
+"gloss": "wise"
+},
+{
+"lemma": "כְּסִיל",
+"gloss": "fool"
+}
+]
+},
+{
+"id": "Prov.10.2a",
+"ref": "Prov.10.2",
+"end": "Prov.10.3",
+"heb": "לֹא־יוֹעִילוּ אוֹצְרוֹת רֶשַׁע וּצְדָקָה תַּצִּיל מִמָּוֶת … לֹא־יַרְעִיב יְהוָה נֶפֶשׁ צַדִּיק וְהַוַּת רְשָׁעִים יֶהְדֹּף",
+"gloss": "treasures of wickedness do not profit, but righteousness delivers from death; YHWH does not let the soul of the righteous hunger, but the craving of the wicked he thrusts away",
+"claim": "The proverbs state that ill-gotten treasure does not profit but righteousness delivers from death, and that YHWH does not let the righteous starve but rejects the craving of the wicked.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "אוֹצָר",
+"gloss": "treasure"
+},
+{
+"lemma": "רָעֵב",
+"gloss": "hunger"
+}
+]
+},
+{
+"id": "Prov.10.4a",
+"ref": "Prov.10.4",
+"end": "Prov.10.5",
+"heb": "רָאשׁ עֹשֶׂה כַף־רְמִיָּה וְיַד חָרוּצִים תַּעֲשִׁיר … אֹגֵר בַּקַּיִץ בֵּן מַשְׂכִּיל נִרְדָּם בַּקָּצִיר בֵּן מֵבִישׁ",
+"gloss": "a slack palm makes poor, but the hand of the diligent makes rich; he who gathers in summer is a prudent son; he who sleeps in harvest is a son who shames",
+"claim": "The proverbs state that slack work impoverishes and diligence enriches, and that the son who gathers in summer is prudent while one who sleeps at harvest brings shame.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "חָרוּץ",
+"gloss": "diligent"
+},
+{
+"lemma": "קָצִיר",
+"gloss": "harvest"
+},
+{
+"lemma": "רְמִיָּה",
+"gloss": "slackness"
+}
+]
+},
+{
+"id": "Prov.10.6a",
+"ref": "Prov.10.6",
+"end": "Prov.10.7",
+"heb": "בְּרָכוֹת לְרֹאשׁ צַדִּיק וּפִי רְשָׁעִים יְכַסֶּה חָמָס … זֵכֶר צַדִּיק לִבְרָכָה וְשֵׁם רְשָׁעִים יִרְקָב",
+"gloss": "blessings are on the head of the righteous, but the mouth of the wicked covers violence; the memory of the righteous is for a blessing, but the name of the wicked will rot",
+"claim": "The proverbs state that blessings rest on the righteous while the speech of the wicked conceals violence, and that the memory of the righteous is blessed while the name of the wicked rots.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"links": [
+{
+"ref": "Prov.10.11",
+"type": "repetition",
+"note": "10.6b and 10.11b verbatim וּפִי רְשָׁעִים יְכַסֶּה חָמָס",
+"to": [
+"Prov.10.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "זֵכֶר",
+"gloss": "memory"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Prov.10.8a",
+"ref": "Prov.10.8",
+"end": "Prov.10.11",
+"heb": "חֲכַם־לֵב יִקַּח מִצְוֺת וֶאֱוִיל שְׂפָתַיִם יִלָּבֵט … הוֹלֵךְ בַּתֹּם יֵלֶךְ בֶּטַח וּמְעַקֵּשׁ דְּרָכָיו יִוָּדֵעַ … מְקוֹר חַיִּים פִּי צַדִּיק וּפִי רְשָׁעִים יְכַסֶּה חָמָס",
+"gloss": "the wise of heart takes commands, but the fool of lips will be ruined; he who walks in integrity walks securely … a fountain of life is the mouth of the righteous, but the mouth of the wicked covers violence",
+"claim": "The proverbs state that the wise accept commands while the babbling fool comes to ruin, the blameless walk securely while the crooked are exposed, the winker causes grief, and the mouth of the righteous is a fountain of life.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"links": [
+{
+"ref": "Prov.10.10",
+"type": "repetition",
+"note": "10.8b and 10.10b verbatim וֶאֱוִיל שְׂפָתַיִם יִלָּבֵט",
+"to": []
+},
+{
+"ref": "Prov.6.13",
+"type": "callback",
+"note": "shares קֹרֵץ … עֵינ of the worthless man",
+"to": [
+"Prov.6.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "תֹּם",
+"gloss": "integrity"
+},
+{
+"lemma": "מָקוֹר",
+"gloss": "fountain"
+}
+]
+},
+{
+"id": "Prov.10.12a",
+"ref": "Prov.10.12",
+"end": "Prov.10.14",
+"heb": "שִׂנְאָה תְּעוֹרֵר מְדָנִים וְעַל כָּל־פְּשָׁעִים תְּכַסֶּה אַהֲבָה … בְּשִׂפְתֵי נָבוֹן תִּמָּצֵא חָכְמָה וְשֵׁבֶט לְגֵו חֲסַר־לֵב … חֲכָמִים יִצְפְּנוּ־דָעַת וּפִי־אֱוִיל מְחִתָּה קְרֹבָה",
+"gloss": "hatred stirs up strife, but love covers all transgressions; on the lips of the discerning wisdom is found, but a rod is for the back of one lacking sense; the wise store up knowledge, but the mouth of a fool is imminent ruin",
+"claim": "The proverbs state that hatred stirs strife while love covers all transgressions, that wisdom is on the lips of the discerning while the senseless need the rod, and that the wise store knowledge while a fool's mouth invites ruin.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "rod"
+}
+]
+},
+{
+"id": "Prov.10.15a",
+"ref": "Prov.10.15",
+"end": "Prov.10.17",
+"heb": "הוֹן עָשִׁיר קִרְיַת עֻזּוֹ מְחִתַּת דַּלִּים רֵישָׁם … פְּעֻלַּת צַדִּיק לְחַיִּים תְּבוּאַת רָשָׁע לְחַטָּאת … אֹרַח לְחַיִּים שׁוֹמֵר מוּסָר וְעוֹזֵב תּוֹכַחַת מַתְעֶה",
+"gloss": "the wealth of the rich is his strong city; the ruin of the poor is their poverty; the wage of the righteous is for life, the produce of the wicked for sin; a path to life is he who keeps discipline, but he who forsakes reproof leads astray",
+"claim": "The proverbs state that wealth is the rich man's fortress and poverty the ruin of the poor, that the earnings of the righteous lead to life and of the wicked to sin, and that keeping discipline is the way to life.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "הוֹן",
+"gloss": "wealth"
+},
+{
+"lemma": "רֵישׁ",
+"gloss": "poverty"
+},
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Prov.10.18a",
+"ref": "Prov.10.18",
+"end": "Prov.10.19",
+"heb": "מְכַסֶּה שִׂנְאָה שִׂפְתֵי־שָׁקֶר וּמוֹצִא דִבָּה הוּא כְסִיל … בְּרֹב דְּבָרִים לֹא יֶחְדַּל־פָּשַׁע וְחֹשֵׂךְ שְׂפָתָיו מַשְׂכִּיל",
+"gloss": "he who conceals hatred has lips of falsehood, and he who spreads slander is a fool; in many words transgression does not cease, but he who restrains his lips is prudent",
+"claim": "The proverbs state that concealing hatred is lying and spreading slander is folly, and that many words bring transgression while restraint of speech is prudent.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "דִּבָּה",
+"gloss": "slander"
+},
+{
+"lemma": "שָׂפָה",
+"gloss": "lip"
+},
+{
+"lemma": "מַשְׂכִּיל",
+"gloss": "prudent"
+}
+]
+},
+{
+"id": "Prov.10.20a",
+"ref": "Prov.10.20",
+"end": "Prov.10.21",
+"heb": "כֶּסֶף נִבְחָר לְשׁוֹן צַדִּיק לֵב רְשָׁעִים כִּמְעָט … שִׂפְתֵי צַדִּיק יִרְעוּ רַבִּים וֶאֱוִילִים בַּחֲסַר־לֵב יָמוּתוּ",
+"gloss": "choice silver is the tongue of the righteous; the heart of the wicked is as little; the lips of the righteous feed many, but fools die for lack of sense",
+"claim": "The proverbs state that the tongue of the righteous is choice silver while the heart of the wicked is worth little, and that the righteous feed many while fools die for lack of sense.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "רָעָה",
+"gloss": "feed, shepherd"
+},
+{
+"lemma": "חֲסַר־לֵב",
+"gloss": "lacking sense"
+}
+]
+},
+{
+"id": "Prov.10.22a",
+"ref": "Prov.10.22",
+"end": "Prov.10.23",
+"heb": "בִּרְכַּת יְהוָה הִיא תַעֲשִׁיר וְלֹא־יוֹסִף עֶצֶב עִמָּהּ … כִּשְׂחוֹק לִכְסִיל עֲשׂוֹת זִמָּה וְחָכְמָה לְאִישׁ תְּבוּנָה",
+"gloss": "the blessing of YHWH, it makes rich, and he adds no toil with it; like sport to the fool is doing lewdness, and wisdom to a man of understanding",
+"claim": "The proverbs state that YHWH's blessing makes rich without added toil, and that the fool takes pleasure in lewdness as the discerning do in wisdom.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"ambiguity": "10.22b may mean that YHWH adds no sorrow with the blessing, or that toil adds nothing to it.",
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "עֶצֶב",
+"gloss": "toil, pain"
+},
+{
+"lemma": "זִמָּה",
+"gloss": "lewdness"
+}
+]
+},
+{
+"id": "Prov.10.24a",
+"ref": "Prov.10.24",
+"end": "Prov.10.25",
+"heb": "מְגוֹרַת רָשָׁע הִיא תְבוֹאֶנּוּ וְתַאֲוַת צַדִּיקִים יִתֵּן … כַּעֲבוֹר סוּפָה וְאֵין רָשָׁע וְצַדִּיק יְסוֹד עוֹלָם",
+"gloss": "what the wicked dreads, it will come upon him, but the desire of the righteous he will grant; when the storm passes the wicked is no more, but the righteous is an everlasting foundation",
+"claim": "The proverbs state that the wicked meet what they dread while the desire of the righteous is granted, and that the wicked vanish like a passing storm while the righteous are an everlasting foundation.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"ambiguity": "The subject of יִתֵּן 'he will grant' (10.24) is unnamed.",
+"keyTerms": [
+{
+"lemma": "מְגוֹרָה",
+"gloss": "dread"
+},
+{
+"lemma": "סוּפָה",
+"gloss": "storm"
+},
+{
+"lemma": "יְסוֹד",
+"gloss": "foundation"
+}
+]
+},
+{
+"id": "Prov.10.26a",
+"ref": "Prov.10.26",
+"end": "Prov.10.28",
+"heb": "כַּחֹמֶץ לַשִּׁנַּיִם וְכֶעָשָׁן לָעֵינָיִם כֵּן הֶעָצֵל לְשֹׁלְחָיו … יִרְאַת יְהוָה תּוֹסִיף יָמִים וּשְׁנוֹת רְשָׁעִים תִּקְצֹרְנָה … תּוֹחֶלֶת צַדִּיקִים שִׂמְחָה וְתִקְוַת רְשָׁעִים תֹּאבֵד",
+"gloss": "like vinegar to the teeth and smoke to the eyes, so is the sluggard to those who send him; the fear of YHWH adds days, but the years of the wicked are shortened; the hope of the righteous is joy, but the expectation of the wicked perishes",
+"claim": "The proverbs compare the sluggard to vinegar and smoke for those who send him, and state that the fear of YHWH lengthens life while the years of the wicked are cut short, and the hope of the righteous ends in joy while that of the wicked perishes.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"keyTerms": [
+{
+"lemma": "עָצֵל",
+"gloss": "sluggard"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "תּוֹחֶלֶת",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Prov.10.29a",
+"ref": "Prov.10.29",
+"end": "Prov.10.32",
+"heb": "מָעוֹז לַתֹּם דֶּרֶךְ יְהוָה וּמְחִתָּה לְפֹעֲלֵי אָוֶן … צַדִּיק לְעוֹלָם בַּל־יִמּוֹט וּרְשָׁעִים לֹא יִשְׁכְּנוּ־אָרֶץ … פִּי־צַדִּיק יָנוּב חָכְמָה וּלְשׁוֹן תַּהְפֻּכוֹת תִּכָּרֵת … שִׂפְתֵי צַדִּיק יֵדְעוּן רָצוֹן וּפִי רְשָׁעִים תַּהְפֻּכוֹת",
+"gloss": "a stronghold to the blameless is the way of YHWH, but ruin to workers of iniquity; the righteous will never be moved, but the wicked will not dwell in the land; the mouth of the righteous brings forth wisdom, but the perverse tongue will be cut off; the lips of the righteous know what is acceptable",
+"claim": "The proverbs state that YHWH's way is a stronghold for the blameless and ruin for evildoers, that the righteous will never be shaken while the wicked will not inhabit the land, and that the righteous speak wisdom and what is acceptable while the perverse tongue is cut off.",
+"speaker": {
+"type": "human",
+"name": "Solomon (per superscription)",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "independent bicolon, mostly antithetic parallelism"
+},
+"setting": "Second collection headed 'proverbs of Solomon' (Prov 10.1-22.16): independent two-line sayings.",
+"links": [
+{
+"ref": "Prov.2.21",
+"type": "callback",
+"note": "the upright dwell (שָׁכַן) in the land; the wicked do not",
+"to": [
+"Prov.2.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָעוֹז",
+"gloss": "stronghold"
+},
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "תַּהְפֻּכוֹת",
+"gloss": "perversity"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Prov.10.29a -> Prov.2.21: שָׁכַן"
+]
+},
+{
+"id": "Prov.11.1a",
+"ref": "Prov.11.1",
+"end": "Prov.11.1",
+"heb": "מֹאזְנֵי מִרְמָה תּוֹעֲבַת יְהוָה וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ",
+"gloss": "Scales of deceit are an abomination of YHWH, and a whole (full) weight-stone is his delight.",
+"claim": "The proverb states that deceitful scales are an abomination to YHWH and an accurate weight is his delight.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"evaluations": [
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "one who uses deceitful scales",
+"ref": "Prov.11.1",
+"note": "abomination (תּוֹעֲבַת יְהוָה)"
+},
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "one who uses a full weight",
+"ref": "Prov.11.1",
+"note": "his delight (רְצוֹנוֹ)"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Deut.25.15",
+"type": "callback",
+"note": "shares 'אֶבֶן שְׁלֵמָה' (a full weight-stone)",
+"to": [
+"Deut.25.13a"
+]
+},
+{
+"ref": "Prov.20.23",
+"type": "repetition",
+"note": "shares 'תּוֹעֲבַת יְהוָה' and 'מֹאזְנֵי מִרְמָה'",
+"to": [
+"Prov.20.23a"
+]
+}
+],
+"metaCandidate": "Inscribed Iron Age Judahite shekel weight-stones (weight standards)",
+"keyTerms": [
+{
+"lemma": "מֹאזְנַיִם",
+"gloss": "scales"
+},
+{
+"lemma": "מִרְמָה",
+"gloss": "deceit"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "רָצוֹן",
+"gloss": "delight, favor"
+}
+]
+},
+{
+"id": "Prov.11.2a",
+"ref": "Prov.11.2",
+"end": "Prov.11.3",
+"heb": "בָּא־זָדוֹן וַיָּבֹא קָלוֹן וְאֶת־צְנוּעִים חָכְמָה",
+"gloss": "Insolence came, and disgrace came; but with the modest ones is wisdom.",
+"claim": "The proverb states that insolence brings disgrace while wisdom is with the modest, and that the integrity of the upright guides them while the crookedness of the treacherous destroys them.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"divergence": "Prov.11.3: ketiv ושדם, Masoretic qere יְשָׁדֵּם (unverified)",
+"flag": {
+"reason": "Textual divergence recorded and unverified at this stage."
+},
+"keyTerms": [
+{
+"lemma": "זָדוֹן",
+"gloss": "insolence"
+},
+{
+"lemma": "קָלוֹן",
+"gloss": "disgrace"
+},
+{
+"lemma": "צָנוּעַ",
+"gloss": "modest"
+},
+{
+"lemma": "תֻּמָּה",
+"gloss": "integrity"
+}
+]
+},
+{
+"id": "Prov.11.4a",
+"ref": "Prov.11.4",
+"end": "Prov.11.6",
+"heb": "לֹא־יוֹעִיל הוֹן בְּיוֹם עֶבְרָה וּצְדָקָה תַּצִּיל מִמָּוֶת",
+"gloss": "Wealth does not profit on the day of wrath, but righteousness delivers from death.",
+"claim": "The proverb states that wealth does not profit on the day of wrath but righteousness delivers from death; the righteousness of the blameless makes his way straight and of the upright delivers them, while the wicked fall by their own wickedness and the treacherous are caught by their craving.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.10.2",
+"type": "repetition",
+"note": "shares 'וּצְדָקָה תַּצִּיל מִמָּוֶת'",
+"to": [
+"Prov.10.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הוֹן",
+"gloss": "wealth"
+},
+{
+"lemma": "עֶבְרָה",
+"gloss": "wrath"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Prov.11.7a",
+"ref": "Prov.11.7",
+"end": "Prov.11.9",
+"heb": "צַדִּיק מִצָּרָה נֶחֱלָץ וַיָּבֹא רָשָׁע תַּחְתָּיו",
+"gloss": "The righteous is rescued from distress, and the wicked comes in his place.",
+"claim": "The proverb states that at the death of a wicked man his hope perishes; the righteous is rescued from distress and the wicked comes in his place; the godless destroys his neighbor by mouth, but by knowledge the righteous are rescued.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "תִּקְוָה",
+"gloss": "hope"
+},
+{
+"lemma": "חלץ",
+"gloss": "to rescue"
+},
+{
+"lemma": "חָנֵף",
+"gloss": "godless"
+}
+]
+},
+{
+"id": "Prov.11.10a",
+"ref": "Prov.11.10",
+"end": "Prov.11.11",
+"heb": "בְּבִרְכַּת יְשָׁרִים תָּרוּם קָרֶת וּבְפִי רְשָׁעִים תֵּהָרֵס",
+"gloss": "By the blessing of the upright a city is exalted, and by the mouth of the wicked it is torn down.",
+"claim": "The proverb states that a city exults in the good of the righteous and shouts at the destruction of the wicked, and is exalted by the blessing of the upright but torn down by the mouth of the wicked.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "קִרְיָה",
+"gloss": "city"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+}
+]
+},
+{
+"id": "Prov.11.12a",
+"ref": "Prov.11.12",
+"end": "Prov.11.13",
+"heb": "הוֹלֵךְ רָכִיל מְגַלֶּה־סּוֹד וְנֶאֱמַן־רוּחַ מְכַסֶּה דָבָר",
+"gloss": "One going about as a slanderer reveals a secret, but the faithful of spirit covers a matter.",
+"claim": "The proverb states that one lacking heart despises his neighbor while a man of understanding keeps silent; a slanderer reveals a secret while the trustworthy in spirit conceals a matter.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.20.19",
+"type": "repetition",
+"note": "shares 'סוֹד הוֹלֵךְ רָכִיל' (גּוֹלֶה/מְגַלֶּה סוֹד)",
+"to": [
+"Prov.20.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָכִיל",
+"gloss": "slanderer"
+},
+{
+"lemma": "סוֹד",
+"gloss": "secret, counsel"
+},
+{
+"lemma": "נֶאֱמָן",
+"gloss": "faithful"
+}
+]
+},
+{
+"id": "Prov.11.14a",
+"ref": "Prov.11.14",
+"end": "Prov.11.15",
+"heb": "בְּאֵין תַּחְבֻּלוֹת יִפָּל־עָם וּתְשׁוּעָה בְּרֹב יוֹעֵץ",
+"gloss": "Where there is no guidance a people falls, but salvation is in an abundance of counselors.",
+"claim": "The proverb states that without guidance a people falls and deliverance lies in many counselors; one who stands surety for a stranger suffers harm, while one who hates hand-striking is secure.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.24.6",
+"type": "repetition",
+"note": "shares 'וּתְשׁוּעָה בְּרֹב יוֹעֵץ'",
+"to": [
+"Prov.24.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תַּחְבֻּלוֹת",
+"gloss": "guidance"
+},
+{
+"lemma": "יוֹעֵץ",
+"gloss": "counselor"
+},
+{
+"lemma": "עָרַב",
+"gloss": "to stand surety"
+}
+]
+},
+{
+"id": "Prov.11.16a",
+"ref": "Prov.11.16",
+"end": "Prov.11.18",
+"heb": "גֹּמֵל נַפְשׁוֹ אִישׁ חָסֶד וְעֹכֵר שְׁאֵרוֹ אַכְזָרִי",
+"gloss": "A man of kindness does good to his own soul, but the cruel troubles his own flesh.",
+"claim": "The proverb states that a gracious woman grasps honor and the ruthless grasp wealth; the kind man benefits himself while the cruel harms his own flesh; the wicked earns deceptive wages while one who sows righteousness has a true reward.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness"
+},
+{
+"lemma": "אַכְזָרִי",
+"gloss": "cruel"
+},
+{
+"lemma": "שֶׂכֶר",
+"gloss": "wage"
+}
+]
+},
+{
+"id": "Prov.11.19a",
+"ref": "Prov.11.19",
+"end": "Prov.11.21",
+"heb": "תּוֹעֲבַת יְהוָה עִקְּשֵׁי־לֵב וּרְצוֹנוֹ תְּמִימֵי דָרֶךְ",
+"gloss": "An abomination of YHWH are the crooked of heart, and his delight are the blameless of way.",
+"claim": "The proverb states that righteousness leads to life and pursuing evil to death; the crooked of heart are an abomination to YHWH and the blameless in way his delight; hand to hand, the evil person will not go unpunished, but the seed of the righteous escapes.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"evaluations": [
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "the crooked of heart",
+"ref": "Prov.11.19",
+"note": "abomination"
+},
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "the blameless of way",
+"ref": "Prov.11.19",
+"note": "his delight"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.16.5",
+"type": "repetition",
+"note": "shares 'יָד לְיָד לֹא יִנָּקֶה'",
+"to": [
+"Prov.16.4a"
+]
+},
+{
+"ref": "Prov.11.1",
+"type": "formula",
+"note": "shares 'תּוֹעֲבַת יְהוָה ... רְצוֹנוֹ'",
+"to": [
+"Prov.11.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עִקֵּשׁ",
+"gloss": "crooked"
+},
+{
+"lemma": "תָּמִים",
+"gloss": "blameless"
+},
+{
+"lemma": "נָקָה",
+"gloss": "to be unpunished"
+}
+]
+},
+{
+"id": "Prov.11.22a",
+"ref": "Prov.11.22",
+"end": "Prov.11.23",
+"heb": "נֶזֶם זָהָב בְּאַף חֲזִיר אִשָּׁה יָפָה וְסָרַת טָעַם",
+"gloss": "A ring of gold in a pig's snout: a beautiful woman who turns aside from discernment.",
+"claim": "The proverb states that a beautiful woman without discretion is like a gold ring in a pig's snout, and that the desire of the righteous is only good while the expectation of the wicked is wrath.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"evaluations": [
+{
+"evaluator": "the proverb",
+"of": "a beautiful woman lacking discretion",
+"ref": "Prov.11.22",
+"note": "likened to a gold ring in a pig's snout"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "נֶזֶם",
+"gloss": "ring"
+},
+{
+"lemma": "חֲזִיר",
+"gloss": "pig"
+},
+{
+"lemma": "טַעַם",
+"gloss": "discretion"
+}
+]
+},
+{
+"id": "Prov.11.24a",
+"ref": "Prov.11.24",
+"end": "Prov.11.26",
+"heb": "יֵשׁ מְפַזֵּר וְנוֹסָף עוֹד וְחוֹשֵׂךְ מִיֹּשֶׁר אַךְ־לְמַחְסוֹר",
+"gloss": "There is one who scatters and is increased still more, and one who withholds beyond what is right, only to want.",
+"claim": "The proverb states that one who scatters gains more while one who withholds more than is right comes to want; the generous soul is enriched and the one who waters is watered; the people curse the one who withholds grain and blessing rests on the head of one who sells it.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"priority": {
+"kind": "ranking",
+"heb": "וְחוֹשֵׂךְ מִיֹּשֶׁר",
+"note": "Comparative with מִן: withholding 'more than what is right' (מִיֹּשֶׁר), i.e., beyond the measure of uprightness; the verse sets this against scattering that yields increase."
+},
+"keyTerms": [
+{
+"lemma": "פזר",
+"gloss": "to scatter"
+},
+{
+"lemma": "חָשַׂךְ",
+"gloss": "to withhold"
+},
+{
+"lemma": "בַּר",
+"gloss": "grain"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+}
+]
+},
+{
+"id": "Prov.11.27a",
+"ref": "Prov.11.27",
+"end": "Prov.11.29",
+"heb": "בּוֹטֵחַ בְּעָשְׁרוֹ הוּא יִפֹּל וְכֶעָלֶה צַדִּיקִים יִפְרָחוּ",
+"gloss": "One who trusts in his wealth, he will fall, but like foliage the righteous will flourish.",
+"claim": "The proverb states that one who seeks good seeks favor while evil comes to the one who pursues it; one who trusts in his wealth will fall while the righteous flourish like leaves; one who troubles his house inherits wind and the fool becomes servant to the wise of heart.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "to trust"
+},
+{
+"lemma": "עֹשֶׁר",
+"gloss": "riches"
+},
+{
+"lemma": "פרח",
+"gloss": "to flourish"
+}
+]
+},
+{
+"id": "Prov.11.30a",
+"ref": "Prov.11.30",
+"end": "Prov.11.31",
+"heb": "הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא",
+"gloss": "Behold, the righteous in the land is repaid; how much more the wicked and the sinner!",
+"claim": "The proverb states that the fruit of the righteous is a tree of life and the wise one takes souls; if the righteous is repaid in the land, how much more the wicked and the sinner.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"priority": {
+"kind": "ranking",
+"heb": "אַף כִּי־רָשָׁע וְחוֹטֵא",
+"note": "A fortiori (אַף כִּי): if the righteous is repaid in the land, all the more the wicked and the sinner."
+},
+"links": [
+{
+"ref": "Prov.3.18",
+"type": "formula",
+"note": "shares 'עֵץ חַיִּים'",
+"to": [
+"Prov.3.13a"
+]
+}
+],
+"ambiguity": "'וְלֹקֵחַ נְפָשׁוֹת חָכָם' may mean the wise wins souls (persons) or the wise takes lives; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "עֵץ חַיִּים",
+"gloss": "tree of life"
+},
+{
+"lemma": "שִׁלַּם",
+"gloss": "to repay"
+},
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+}
+]
+},
+{
+"id": "Prov.12.1a",
+"ref": "Prov.12.1",
+"end": "Prov.12.3",
+"heb": "טוֹב יָפִיק רָצוֹן מֵיְהוָה וְאִישׁ מְזִמּוֹת יַרְשִׁיעַ",
+"gloss": "A good man obtains favor from YHWH, but a man of schemes he condemns.",
+"claim": "The proverb states that whoever loves discipline loves knowledge and the hater of reproof is brutish; a good man obtains favor from YHWH while YHWH condemns the schemer; no one is established by wickedness while the root of the righteous does not totter.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"evaluations": [
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "the good man",
+"ref": "Prov.12.1",
+"note": "obtains favor from YHWH"
+},
+{
+"evaluator": "YHWH (as the proverb reports)",
+"of": "the man of schemes",
+"ref": "Prov.12.1",
+"note": "YHWH condemns him (יַרְשִׁיעַ)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.18.22",
+"type": "formula",
+"note": "shares 'יָפִיק רָצוֹן מֵיְהוָה'",
+"to": [
+"Prov.18.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "רָצוֹן",
+"gloss": "favor"
+},
+{
+"lemma": "מְזִמָּה",
+"gloss": "scheme"
+},
+{
+"lemma": "שֹׁרֶשׁ",
+"gloss": "root"
+}
+]
+},
+{
+"id": "Prov.12.4a",
+"ref": "Prov.12.4",
+"end": "Prov.12.4",
+"heb": "אֵשֶׁת־חַיִל עֲטֶרֶת בַּעְלָהּ וּכְרָקָב בְּעַצְמוֹתָיו מְבִישָׁה",
+"gloss": "A woman of valor is the crown of her husband, but like rot in his bones is one who brings shame.",
+"claim": "The proverb states that a capable wife is her husband's crown while a shameful wife is like rot in his bones.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"evaluations": [
+{
+"evaluator": "the proverb",
+"of": "the woman of valor",
+"ref": "Prov.12.4",
+"note": "crown of her husband"
+},
+{
+"evaluator": "the proverb",
+"of": "the wife who brings shame",
+"ref": "Prov.12.4",
+"note": "rot in his bones"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.31.10",
+"type": "formula",
+"note": "shares 'אֵשֶׁת חַיִל'",
+"to": [
+"Prov.31.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵשֶׁת חַיִל",
+"gloss": "woman of valor"
+},
+{
+"lemma": "עֲטָרָה",
+"gloss": "crown"
+},
+{
+"lemma": "רָקָב",
+"gloss": "rot"
+}
+]
+},
+{
+"id": "Prov.12.5a",
+"ref": "Prov.12.5",
+"end": "Prov.12.7",
+"heb": "הָפוֹךְ רְשָׁעִים וְאֵינָם וּבֵית צַדִּיקִים יַעֲמֹד",
+"gloss": "Overthrow the wicked and they are not, but the house of the righteous stands.",
+"claim": "The proverb states that the thoughts of the righteous are justice and the counsels of the wicked deceit; the words of the wicked lie in wait for blood while the mouth of the upright delivers them; the wicked are overthrown and are no more while the house of the righteous stands.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "מַחֲשָׁבָה",
+"gloss": "thought"
+},
+{
+"lemma": "אָרַב",
+"gloss": "to lie in wait"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+}
+]
+},
+{
+"id": "Prov.12.8a",
+"ref": "Prov.12.8",
+"end": "Prov.12.9",
+"heb": "טוֹב נִקְלֶה וְעֶבֶד לוֹ מִמְּתַכַּבֵּד וַחֲסַר־לָחֶם",
+"gloss": "Better is one lightly esteemed who has a servant than one who honors himself and lacks bread.",
+"claim": "The proverb states that a man is praised according to his insight while the perverse of heart is despised; better to be lightly esteemed and have a servant than to play the honored man and lack bread.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"priority": {
+"kind": "ranking",
+"heb": "טוֹב נִקְלֶה וְעֶבֶד לוֹ מִמְּתַכַּבֵּד וַחֲסַר־לָחֶם",
+"note": "Better-than saying (טוֹב ... מִן): being lightly esteemed yet having a servant ranks above self-importance while lacking bread."
+},
+"keyTerms": [
+{
+"lemma": "נִקְלֶה",
+"gloss": "lightly esteemed"
+},
+{
+"lemma": "כבד (hitpael)",
+"gloss": "to honor oneself"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Prov.12.10a",
+"ref": "Prov.12.10",
+"end": "Prov.12.12",
+"heb": "עֹבֵד אַדְמָתוֹ יִשְׂבַּע־לָחֶם וּמְרַדֵּף רֵיקִים חֲסַר־לֵב",
+"gloss": "One who works his ground will be satisfied with bread, but one who pursues empty things lacks heart.",
+"claim": "The proverb states that the righteous knows the life of his beast while the mercies of the wicked are cruel; one who works his land is satisfied with bread while one who pursues empty things lacks sense; the wicked covets the net of evil men while the root of the righteous gives.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.28.19",
+"type": "repetition",
+"note": "shares 'עֹבֵד אַדְמָתוֹ יִשְׂבַּע־לָחֶם וּמְרַדֵּף רֵיקִים'",
+"to": [
+"Prov.28.19a"
+]
+}
+],
+"ambiguity": "12:12 is terse ('מְצוֹד רָעִים' net/prey of evil ones; 'שֹׁרֶשׁ צַדִּיקִים יִתֵּן' root of the righteous gives); the object of 'gives' is unstated.",
+"keyTerms": [
+{
+"lemma": "אֲדָמָה",
+"gloss": "ground"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "beast"
+},
+{
+"lemma": "רֵיק",
+"gloss": "empty"
+}
+]
+},
+{
+"id": "Prov.12.13a",
+"ref": "Prov.12.13",
+"end": "Prov.12.14",
+"heb": "מִפְּרִי פִי־אִישׁ יִשְׂבַּע־טוֹב וּגְמוּל יְדֵי־אָדָם ישוב לוֹ",
+"gloss": "From the fruit of a man's mouth he is satisfied with good, and the recompense of a man's hands returns to him.",
+"claim": "The proverb states that an evil snare lies in the transgression of lips while the righteous escapes distress; a man is satisfied with good from the fruit of his mouth and the deed of his hands returns to him.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"links": [
+{
+"ref": "Prov.13.2",
+"type": "repetition",
+"note": "shares 'מִפְּרִי פִי־אִישׁ'",
+"to": [
+"Prov.13.1a"
+]
+},
+{
+"ref": "Prov.18.20",
+"type": "repetition",
+"note": "shares 'מִפְּרִי פִי־אִישׁ'",
+"to": [
+"Prov.18.20a"
+]
+}
+],
+"divergence": "Prov.12.14: ketiv ישוב, Masoretic qere יָשִׁיב (unverified)",
+"flag": {
+"reason": "Textual divergence recorded and unverified at this stage."
+},
+"keyTerms": [
+{
+"lemma": "פְּרִי",
+"gloss": "fruit"
+},
+{
+"lemma": "גְּמוּל",
+"gloss": "recompense"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+}
+]
+},
+{
+"id": "Prov.12.15a",
+"ref": "Prov.12.15",
+"end": "Prov.12.16",
+"heb": "דֶּרֶךְ אֱוִיל יָשָׁר בְּעֵינָיו וְשֹׁמֵעַ לְעֵצָה חָכָם",
+"gloss": "The way of a fool is right in his own eyes, but the one who listens to counsel is wise.",
+"claim": "The proverb states that the fool's way is right in his own eyes while the one who heeds counsel is wise; the fool's vexation is known at once while the prudent conceals disgrace.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "אֱוִיל",
+"gloss": "fool"
+},
+{
+"lemma": "עֵצָה",
+"gloss": "counsel"
+},
+{
+"lemma": "עָרוּם",
+"gloss": "prudent"
+}
+]
+},
+{
+"id": "Prov.12.17a",
+"ref": "Prov.12.17",
+"end": "Prov.12.19",
+"heb": "שְׂפַת־אֱמֶת תִּכּוֹן לָעַד וְעַד־אַרְגִּיעָה לְשׁוֹן שָׁקֶר",
+"gloss": "A lip of truth is established forever, but only for a moment a tongue of falsehood.",
+"claim": "The proverb states that one who breathes out faithfulness declares what is right while a false witness declares deceit; rash speech is like sword thrusts while the tongue of the wise heals; truthful lips endure forever while a lying tongue lasts a moment.",
+"speaker": {
+"type": "human",
+"name": "Solomon",
+"mediator": null
+},
+"addressee": "unspecified hearer of the proverbs",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb (sentence saying)",
+"criterion": "self-contained bicolon with antithetic or synonymous parallelism; no narrative chain or address"
+},
+"setting": "Collection headed 'מִשְׁלֵי שְׁלֹמֹה' (Prov.10.1); free-standing sentence proverbs with no narrative occasion stated.",
+"keyTerms": [
+{
+"lemma": "אֱמֶת",
+"gloss": "truth"
+},
+{
+"lemma": "שֶׁקֶר",
+"gloss": "falsehood"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "מַרְפֵּא",
+"gloss": "healing"
+}
+]
+}
+]

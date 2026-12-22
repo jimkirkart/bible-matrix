@@ -1,0 +1,671 @@
+{
+ "rechecked": [
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.5.9",
+   "original_finding": "Critical: English offset by one verse from 5.9 through 6.18; 6.18 lacked English.",
+   "status": "fixed",
+   "current_eng": "[Included in the English given at v. 5:8]",
+   "note": "English is now content-aligned with tags; 5.9 says \"Included in the English given at v. 5:8\"; 6.18 carries its English."
+  },
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.7.8",
+   "original_finding": "Critical: English offset by one verse from 7.8 through 7.17.",
+   "status": "changed",
+   "current_eng": "And likewise Edna his wife and Sarah his daughter wept. Moreover they entertained them cheerfully; and after that they had killed a ram of the flock, ",
+   "note": "7.8-7.16 are now aligned, but Greek 7.17 (\"Θάρσει, τέκνον...\") shows \"[No corresponding verse...]\" although KJV 7:18 (\"Be of good comfort, my daughter...\") exists; 7.16 ENG ends \"said unto her,\". See new issue."
+  },
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.1.7",
+   "original_finding": "English of v.7 lacks the v.8 material (third tithe, Deborah).",
+   "status": "fixed",
+   "current_eng": "The first tenth part of all increase I gave to the sons of Aaron, who ministered at Jerusalem: another tenth part I sold away, and went, and spent it ",
+   "note": "ENG 1.7 is tagged [English 1:7, 1:8] and includes the third tithe and Deborah."
+  },
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.4.20",
+   "original_finding": "English slip \"to they\".",
+   "status": "fixed",
+   "current_eng": "And now I signify this to thee, that I committed ten talents to Gabael the son of Gabri at Rages in Media.",
+   "note": "Now reads \"to thee\"."
+  },
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.10.12",
+   "original_finding": "Garbled English \"where are do not entreat\".",
+   "status": "fixed",
+   "current_eng": "And he said to his daughter, Honor thy father and thy mother-in-law, which are now thy parents, that I may hear good report of thee. And he kissed her",
+   "note": "Now reads \"...wherefore do not entreat her evil\"."
+  },
+  {
+   "unit": "Tob-01",
+   "ref": "Tob.1.15",
+   "original_finding": "Recension differences between Greek (S) and English at 1.15/1.18/1.21/11.17/13.8/14.14 (e.g. Sennacherib, \"for his righteousness\", \"a hundred and seven and twenty\").",
+   "status": "persists",
+   "current_eng": "Now when Shalmaneser was dead, Sennacherib his son reigned in his stead; whose estate was troubled, that I could not go into Media.",
+   "note": "Recension (text-type) mismatch, not an alignment error; still present."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.3.1",
+   "original_finding": "Greek 3.2 speech has no English; ENG 3.1 gives only the introductory clause.",
+   "status": "persists",
+   "current_eng": "So they sent ambassadors unto him to treat of peace, saying,",
+   "note": "ENG 3.1 is still only \"So they sent ambassadors unto him to treat of peace, saying,\"; the speech (KJV 3:2) is absent and no 3.2 line exists."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.2.23",
+   "original_finding": "English \"children of Israel\" for υἱοὺς Ἰσμαήλ.",
+   "status": "persists",
+   "current_eng": "And destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Israel, which were toward the wilderness at the south of the l",
+   "note": "Still reads \"children of Israel\"."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.7.14",
+   "original_finding": "English \"consumed with fire\" for λιμῷ (famine).",
+   "status": "persists",
+   "current_eng": "So they and their wives and their children shall be consumed with fire, and before the sword come against them, they shall be overthrown in the street",
+   "note": "Still reads \"consumed with fire\"."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.6.3",
+   "original_finding": "English 6.2/6.3 offset: ENG 6.3 carries the end of Greek 6.2.",
+   "status": "persists",
+   "current_eng": "He will send his power, and will destroy them from the face of the earth, and their God shall not deliver them: but we his servants will destroy them ",
+   "note": "ENG 6.3 still opens \"He will send his power... their God shall not deliver them\", which is in ORIG 6.2."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.6.9",
+   "original_finding": "English \"that they shall be taken\" reverses οὐ λημφθήσονται.",
+   "status": "persists",
+   "current_eng": "And if thou persuade thyself in thy mind that they shall be taken, let not thy countenance fall: I have spoken it, and none of my words shall be in va",
+   "note": "Reversal still displayed."
+  },
+  {
+   "unit": "Jdt-01",
+   "ref": "Jdt.1.7",
+   "original_finding": "OCR losses in the Greek at 1.7/1.16/6.4 leave English without Greek counterpart.",
+   "status": "persists",
+   "current_eng": "Then Nabuchodonosor king of the Assyrians sent unto all that dwelt in Persia, and to all that dwelt westward, and to those that dwelt in Cilicia, and ",
+   "note": "Source (OCR) defects in ORIG; English unchanged."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.15.14",
+   "original_finding": "Critical: 15.14 lacks English and 16.1-16.8 English is offset by one verse.",
+   "status": "fixed",
+   "current_eng": "Then Judith began to sing this thanksgiving in all Israel, and all the people sang after her this song of praise. [KJV 16:1]",
+   "note": "15.14 now carries [KJV 16:1]; 16.1-16.7 carry KJV 16:2-16:8; 16.8 marked \"Included\"; 16.9 onward aligned."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.9.7",
+   "original_finding": "Clause shift between 9.7 and 9.8 (\"the Lord is thy name\").",
+   "status": "persists",
+   "current_eng": "For, behold, the Assyrians are multiplied in their power; they are exalted with horse and man; they glory in the strength of their footmen; they trust",
+   "note": "ENG 9.7 still ends \"the Lord is thy name\"."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.9.19",
+   "original_finding": "Greek 9.19 had no English.",
+   "status": "fixed",
+   "current_eng": "And make every nation and tribe to acknowledge that thou art the God of all power and might, and that there is none other that protecteth the people o",
+   "note": "Now [KJV 9:14] \"And make every nation and tribe...\"."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.11.1",
+   "original_finding": "OCR-damaged Greek content at 11.1.",
+   "status": "persists",
+   "current_eng": "Then said Holofernes unto her, Woman, be of good comfort, fear not in thine heart: for I never hurt any that was willing to serve Nabuchodonosor, the ",
+   "note": "Source defect in ORIG."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.11.13",
+   "original_finding": "English slip \"the the tenths\".",
+   "status": "persists",
+   "current_eng": "And are resolved to spend the firstfruits of the the tenths of wine and oil, which they had sanctified, and reserved for the priests that serve in Jer",
+   "note": "Still reads \"the the tenths\"."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.12.6",
+   "original_finding": "English slip \"saving\" for saying.",
+   "status": "persists",
+   "current_eng": "And sent to Holofernes, saving, Let my lord now command that thine handmaid may go forth unto prayer.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.12.15",
+   "original_finding": "English slip \"far\" for for.",
+   "status": "persists",
+   "current_eng": "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on the ground for her over against",
+   "note": "Still \"of Bagoas far her daily use\"."
+  },
+  {
+   "unit": "Jdt-02",
+   "ref": "Jdt.13.2",
+   "original_finding": "English slip \"left along\" for alone.",
+   "status": "persists",
+   "current_eng": "And Judith was left along in the tent, and Holofernes lying along upon his bed: for he was filled with wine.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "EsthGk-01",
+   "ref": "EsthGk.0.1",
+   "original_finding": "Major: all 266 lines had no English.",
+   "status": "changed",
+   "current_eng": "In the second year of the reign of Artaxerxes the great king, on the first day of Nisan, Mordecai the son of Jair, the son of Shimei, the son of Kish,",
+   "note": "Updated Brenton English is now shown, but each Addition is merged into one ENG line at its head verse (0.1, 3.13, 4.17, 4.1b, 4.12b, 8.12, 10.3a) and about 103 Greek verses read \"[Included in the English given at v. X]\". See new issue."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.3.4",
+   "original_finding": "Greek 3.4 splice; Greek 3.5-3.17 missing so English has no counterpart.",
+   "status": "persists",
+   "current_eng": "For though they be punished in the sight of men, yet is their hope full of immortality.",
+   "note": "Source defect in ORIG."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.5.14",
+   "original_finding": "Major: English \"Godly\" for ἀσεβοῦς (ungodly).",
+   "status": "persists",
+   "current_eng": "For the hope of the Godly is like dust that is blown away with the wind; like a thin froth that is driven away with the storm; like as the smoke which",
+   "note": "Reversal still displayed."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.1.15",
+   "original_finding": "Boundary shift: ENG 1.15 only \"(For righteousness is immortal:)\"; English of 1.16 absent.",
+   "status": "persists",
+   "current_eng": "(For righteousness is immortal:)",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.2.14",
+   "original_finding": "Verse-boundary clause shift at 2.14/2.15.",
+   "status": "persists",
+   "current_eng": "He was made to reprove our thoughts.",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.4.14",
+   "original_finding": "Verse-boundary clause shift at 4.14/4.15.",
+   "status": "persists",
+   "current_eng": "For his soul pleased the Lord: therefore hasted he to take him away from among the wicked.",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.4.18",
+   "original_finding": "Verse-boundary clause shift at 4.18/4.19.",
+   "status": "persists",
+   "current_eng": "They shall see him, and despise him; but God shall laugh them to scorn: and they shall hereafter be a vile carcase, and a reproach among the dead for ",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.5.3",
+   "original_finding": "Verse-boundary clause shift at 5.3/5.4.",
+   "status": "persists",
+   "current_eng": "And they repenting and groaning for anguish of spirit shall say within themselves, This was he, whom we had sometimes in derision, and a proverb of re",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.6.17",
+   "original_finding": "Verse-boundary clause shift at 6.17/6.18.",
+   "status": "persists",
+   "current_eng": "For the very true beginning of her is the desire of discipline; and the care of discipline is love;",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.6.19",
+   "original_finding": "Verse-boundary clause shift at 6.19/6.20 (one word).",
+   "status": "persists",
+   "current_eng": "And incorruption maketh us near unto God:",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.10.13",
+   "original_finding": "Verse-boundary clause shift at 10.13/10.14.",
+   "status": "persists",
+   "current_eng": "When the righteous was sold, she forsook him not, but delivered him from sin: she went down with him into the pit,",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.11.7",
+   "original_finding": "Verse-boundary clause shift at 11.7/11.8.",
+   "status": "persists",
+   "current_eng": "For a manifest reproof of that commandment, whereby the infants were slain, thou gavest unto them abundance of water by a means which they hoped not f",
+   "note": "Clause still sits on the neighbouring verse."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.4.21",
+   "original_finding": "Verse-boundary shift at 4.21/5.1.",
+   "status": "fixed",
+   "current_eng": "Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours. [KJV 5:1]",
+   "note": "4.21 now carries [KJV 5:1]; 5.1 marked \"Included\"."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.9.18",
+   "original_finding": "Verse-boundary shift at 9.18/9.19.",
+   "status": "fixed",
+   "current_eng": "For so the ways of them which lived on the earth were reformed, and men were taught the things that are pleasing unto thee, and were saved through wis",
+   "note": "Resolved with \"Included\" handling."
+  },
+  {
+   "unit": "Wis-01",
+   "ref": "Wis.6.12",
+   "original_finding": "English has an extra clause (\"found of such as seek her\") absent from the Greek.",
+   "status": "persists",
+   "current_eng": "Wisdom is glorious, and never fadeth away: yea, she is easily seen of them that love her, and found of such as seek her.",
+   "note": "Greek OCR omission; English unchanged."
+  },
+  {
+   "unit": "Wis-02",
+   "ref": "Wis.11.9",
+   "original_finding": "Clause displacement 11.9/11.14 (\"thirsting in another manner than the just\" at 11.9).",
+   "status": "persists",
+   "current_eng": "For when they were tried albeit but in mercy chastised, they knew how the ungodly were judged in wrath and tormented, thirsting in another manner than",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Wis-02",
+   "ref": "Wis.12.3",
+   "original_finding": "English redistributed across 12.3-12.6 relative to the Greek.",
+   "status": "persists",
+   "current_eng": "For it was thy will to destroy by the hands of our fathers both those old inhabitants of thy holy land,",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Wis-02",
+   "ref": "Wis.13.18",
+   "original_finding": "Clause shift 13.17/13.18 (\"For health he calleth upon that which is weak\" at 13.18).",
+   "status": "persists",
+   "current_eng": "For health he calleth upon that which is weak: for life prayeth to that which is dead; for aid humbly beseecheth that which hath least means to help: ",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Wis-02",
+   "ref": "Wis.17.17",
+   "original_finding": "Clause shift 17.17/17.18 (\"bound with one chain of darkness\" at 17.17).",
+   "status": "persists",
+   "current_eng": "For whether he were husbandman, or shepherd, or a labourer in the field, he was overtaken, and endured that necessity, which could not be avoided: for",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Wis-02",
+   "ref": "Wis.12.12",
+   "original_finding": "English slip \"whom thou made\".",
+   "status": "persists",
+   "current_eng": "For who shall say, What hast thou done? or who shall withstand thy judgment? or who shall accuse thee for the nations that perish, whom thou made? or ",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.1.7",
+   "original_finding": "Critical: ENG 1.7 is a different verse from the Greek (εἷς ἐστὶν σοφός...).",
+   "status": "persists",
+   "current_eng": "Unto whom hath the knowledge of wisdom been made manifest? and who hath understood her great experience?",
+   "note": "ENG still \"Unto whom hath the knowledge of wisdom been made manifest?...\" beside \"εἷς ἐστὶν σοφός, φοβερὸς σφόδρα\"."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.3.25",
+   "original_finding": "ENG 3.25 was a different verse.",
+   "status": "fixed",
+   "current_eng": "For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment. [KJV 3:24]",
+   "note": "Now [KJV 3:24] \"For many are deceived by their own vain opinion...\"."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.5.1",
+   "original_finding": "English \"Set thy heart upon thy goods\" reverses μὴ ἔπεχε.",
+   "status": "persists",
+   "current_eng": "Set thy heart upon thy goods; and say not, I have enough for my life.",
+   "note": "Reversal still displayed."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.1.12",
+   "original_finding": "English of KJV 1:13 missing from 1.12.",
+   "status": "persists",
+   "current_eng": "The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life.",
+   "note": "ENG still ends \"and a long life.\""
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.7.6",
+   "original_finding": "English slip \"an stumblingblock\".",
+   "status": "persists",
+   "current_eng": "Seek not to be judge, being not able to take away iniquity; lest at any time thou fear the person of the mighty, an stumblingblock in the way of thy u",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.6.37",
+   "original_finding": "English slip \"owns\".",
+   "status": "persists",
+   "current_eng": "Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at ",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-01",
+   "ref": "Sir.3.5",
+   "original_finding": "Greek doublet at 3.5.",
+   "status": "persists",
+   "current_eng": "Whoso honoureth his father shall have joy of his own children; and when he maketh his prayer, he shall be heard.",
+   "note": "Source defect in ORIG."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.11.17",
+   "original_finding": "Major: English \"ungodly\" for εὐσεβέσιν (godly).",
+   "status": "persists",
+   "current_eng": "The gift of the Lord remaineth with the ungodly, and his favour bringeth prosperity for ever.",
+   "note": "Reversal still displayed."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.11.13",
+   "original_finding": "Garbled English (\"so that many that saw from him is peace over all the\").",
+   "status": "persists",
+   "current_eng": "And lifted up his head from misery; so that many that saw from him is peace over all the",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.16.24",
+   "original_finding": "English slip \"by son\".",
+   "status": "persists",
+   "current_eng": "by son, hearken unto me, and learn knowledge, and mark my words with thy heart.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.11.18",
+   "original_finding": "English slip \"this his the portion\".",
+   "status": "persists",
+   "current_eng": "There is that waxeth rich by his wariness and pinching, and this his the portion of his reward:",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.19.1",
+   "original_finding": "Stray \"A\" in English.",
+   "status": "persists",
+   "current_eng": "A labouring man that A is given to drunkenness shall not be rich: and he that contemneth small things shall fall by little and little.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-02",
+   "ref": "Sir.17.9",
+   "original_finding": "Greek order 17.9/17.10 differs; English order noted.",
+   "status": "persists",
+   "current_eng": "He gave them to glory in his marvellous acts for ever, that they might declare his works with understanding.",
+   "note": "English remains aligned by content; order difference is in the source."
+  },
+  {
+   "unit": "Sir-03",
+   "ref": "Sir.30.13b",
+   "original_finding": "Greek 30.13b had no English.",
+   "status": "fixed",
+   "current_eng": "A cheerful and good heart will have a care of his meat and diet. [KJV 30:25]",
+   "note": "Now [KJV 30:25] \"A cheerful and good heart...\"."
+  },
+  {
+   "unit": "Sir-03",
+   "ref": "Sir.23.14",
+   "original_finding": "English slip \"curse they day\".",
+   "status": "persists",
+   "current_eng": "Remember thy father and thy mother, when thou sittest among great men. Be not forgetful before them, and so thou by thy custom become a fool, and wish",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-03",
+   "ref": "Sir.29.16",
+   "original_finding": "Second half of the verse (KJV 29:17) has no English.",
+   "status": "persists",
+   "current_eng": "A sinner will overthrow the good estate of his surety:",
+   "note": "ENG still only \"A sinner will overthrow the good estate of his surety:\"."
+  },
+  {
+   "unit": "Sir-03",
+   "ref": "Sir.30.17",
+   "original_finding": "KJV 30:18 English missing.",
+   "status": "persists",
+   "current_eng": "Death is better than a bitter life or continual sickness.",
+   "note": "ENG still only \"Death is better than a bitter life or continual sickness.\""
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.33.25",
+   "original_finding": "Critical: English offset 33.25-33.31.",
+   "status": "fixed",
+   "current_eng": "[Included in the KJV English given at v. 33:16a]",
+   "note": "33.16a [KJV 33:16] covers 33.25 (\"Included\"); 33.26-33.40 carry KJV 33:17-31 by content."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.34.11",
+   "original_finding": "English offset 34.11-34.26.",
+   "status": "fixed",
+   "current_eng": "[Included in the KJV English given at v. 34:10]",
+   "note": "Content-aligned with tags and \"Included\" markers."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.35.2",
+   "original_finding": "English offset 35.2-35.20.",
+   "status": "fixed",
+   "current_eng": "[Included in the KJV English given at v. 35:1]",
+   "note": "35.1-35.26 aligned to KJV 35:1-20."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.36.7",
+   "original_finding": "English offset 36.7-36.12.",
+   "status": "fixed",
+   "current_eng": "[Included in the KJV English given at v. 36:6]",
+   "note": "Aligned by content."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.36.17",
+   "original_finding": "English offset 36.17-36.26.",
+   "status": "fixed",
+   "current_eng": "O Lord, have mercy upon the people that is called by thy name, and upon Israel, whom thou hast named thy firstborn. [KJV 36:12]",
+   "note": "36.17 [KJV 36:12] onward aligned (36.18 Jerusalem = KJV 36:13)."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.31.16",
+   "original_finding": "English slip \"devour note\".",
+   "status": "persists",
+   "current_eng": "Eat as it becometh a man, those things which are set before thee; and devour note, lest thou be hated.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.36.10",
+   "original_finding": "English slip \"Sake the time short\".",
+   "status": "persists",
+   "current_eng": "Sake the time short, remember the covenant, and let them declare thy wonderful works. [KJV 36:8]",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.39.1",
+   "original_finding": "Clause shift 38.34/39.1: \"But he that giveth his mind to the law of the most High\" sits at 39.1 though in Greek 38.34.",
+   "status": "persists",
+   "current_eng": "But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and b",
+   "note": "ENG 39.1 still opens with the 38.34 clause."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.40.25",
+   "original_finding": "English \"counsel is esteemed\" where Greek has γυνή (a wife).",
+   "status": "persists",
+   "current_eng": "Gold and silver make the foot stand sure: but counsel is esteemed above them both.",
+   "note": "Unchanged (KJV text-type reading)."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.38.20",
+   "original_finding": "English slip \"member\" for remember.",
+   "status": "persists",
+   "current_eng": "Take no heaviness to heart: drive it away, and member the last end.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-04",
+   "ref": "Sir.37.21",
+   "original_finding": "English slip \"given, him\".",
+   "status": "persists",
+   "current_eng": "For grace is not given, him from the Lord, because he is deprived of all wisdom.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.42.1",
+   "original_finding": "ENG gives only KJV 42:1; KJV 41:23-24 material in the Greek line has no English.",
+   "status": "persists",
+   "current_eng": "Of these things be not thou ashamed, and accept no person to sin thereby:",
+   "note": "ENG still only \"Of these things be not thou ashamed, and accept no person to sin thereby:\"."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.44.22",
+   "original_finding": "ENG 44.22 contains Greek 44.23a material.",
+   "status": "persists",
+   "current_eng": "With Isaac did he establish likewise for Abraham his father’s sake the blessing of all men, and the covenant, And made it rest upon the head of Jacob.",
+   "note": "ENG 44.22 still runs on with \"And made it rest upon the head of Jacob... twelve tribes\"."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.44.23",
+   "original_finding": "Greek 44.23 shows no English.",
+   "status": "persists",
+   "current_eng": "[No corresponding verse in the KJV Apocrypha]",
+   "note": "Still \"[No corresponding verse in the KJV Apocrypha]\" although its content appears in ENG 44.22 and 45.1."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.45.1",
+   "original_finding": "ENG 45.1 contains Greek 44.23b material.",
+   "status": "persists",
+   "current_eng": "And he brought out of him a merciful man, which found favour in the sight of all flesh, even Moses, beloved of God and men, whose memorial is blessed.",
+   "note": "ENG 45.1 still opens \"And he brought out of him a merciful man...\"."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.45.4",
+   "original_finding": "English slip \"faithfuless\".",
+   "status": "persists",
+   "current_eng": "He sanctified him in his faithfuless and meekness, and chose him out of all men.",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.51.3",
+   "original_finding": "English slip \"they mercies\".",
+   "status": "persists",
+   "current_eng": "And hast delivered me, according to the multitude of they mercies and greatness of thy name, from the teeth of them that were ready to devour me, and ",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.51.12",
+   "original_finding": "English slip \"they name\".",
+   "status": "persists",
+   "current_eng": "For thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless they name, O Lor",
+   "note": "Unchanged."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.49.12",
+   "original_finding": "(Finding Sir.49.11a) ENG reads \"temple\" (ναόν) where Greek has λαὸν ἅγιον.",
+   "status": "persists",
+   "current_eng": "So was Jesus the son of Josedec: who in their time builded the house, and set up an holy temple to the Lord, which was prepared for everlasting glory.",
+   "note": "Textual divergence still displayed; now at verse 49.12."
+  },
+  {
+   "unit": "Sir-05",
+   "ref": "Sir.49.15",
+   "original_finding": "(Finding Sir.49.14a) ENG \"Neither was there... like Joseph\" vs Greek ὁ δὲ Ἰωσήφ.",
+   "status": "persists",
+   "current_eng": "Neither was there a young man born like Joseph, a governor of his brethren, a stay of the people, whose bones were regarded of the Lord.",
+   "note": "Textual divergence still displayed; now at verse 49.15."
+  }
+ ],
+ "new_display_issues": [
+  {
+   "ref": "Tob.7.2-7.5",
+   "severity": "critical",
+   "what": "English runs one verse ahead: ENG 7.1 [English 7:1, 7:2] absorbs Greek 7.2; ENG 7.2, 7.3 and 7.4 carry the content of Greek 7.3, 7.4 and 7.5; Greek 7.5 is marked \"Included in the English given at v. 7:4\".",
+   "evidence": "ENG Tob.7.2 \"Raguel asked them, From whence are ye\" beside Greek 7.2 (\"How like is this young man to Tobit\"); ENG 7.3 \"Do ye know Tobit\" beside Greek 7.3 (whence are you); ENG 7.4 \"He is both alive... my father\" beside Greek 7.4 (do you know Tobit)."
+  },
+  {
+   "ref": "Tob.7.17",
+   "severity": "major",
+   "what": "Greek 7.17 (\"Θάρσει, τέκνον...\") shows \"[No corresponding verse in the Updated Brenton English]\" although the English exists (KJV 7:18 \"Be of good comfort, my daughter...\"); ENG 7.16 ends mid-sentence with \"said unto her,\".",
+   "evidence": "Packet Tob.7.16 ENG ends \"said unto her,\"; Tob.7.17 ENG is the placeholder tag."
+  },
+  {
+   "ref": "EsthGk Additions A-F (0.1, 3.13, 4.17, 4.1b, 4.12b, 8.12, 10.3a)",
+   "severity": "major",
+   "what": "The English of each Greek Addition is merged into one ENG line at its head verse; about 103 Addition verses show only \"[Included in the English given at v. X]\", so a reader cannot see verse-by-verse English for the Additions.",
+   "evidence": "ENG EsthGk.4.17 is about 4242 characters (covering Addition C, 4.1a-4.30a) beside a 58-character Greek line; ENG 8.12 about 4021 characters (Addition E); ENG 0.1 about 2194 characters (Addition A)."
+  },
+  {
+   "ref": "EsthGk.9.18",
+   "severity": "minor",
+   "what": "Greek 9.18 shows \"[No corresponding verse in the Updated Brenton English]\" while ENG 9.19 [English 9:18, 9:19] contains the 9.18 content.",
+   "evidence": "ENG 9.19 includes \"the Jews in the city Susa assembled also on the fourteenth...\"."
+  },
+  {
+   "ref": "EsthGk.9.1",
+   "severity": "minor",
+   "what": "Odd tag [English 8:41] on ENG 9.1; the content itself is aligned.",
+   "evidence": "Packet EsthGk.9.1 ENG tag."
+  },
+  {
+   "ref": "Tob.6.12-6.13",
+   "severity": "minor",
+   "what": "Clause shift: \"And the maid is fair and wise\" sits in ENG 6.13 although it belongs to Greek 6.12.",
+   "evidence": "Packet Tob.6.12/6.13 ENG."
+  },
+  {
+   "ref": "Sir.41.3-41.4",
+   "severity": "minor",
+   "what": "Clause shift: ENG 41.3 ends with \"...the sentence of the Lord over all flesh\", which is the opening of Greek 41.4 (τοῦτο τὸ κρίμα παρὰ Κυρίου πάσῃ σαρκί).",
+   "evidence": "Packet Sir.41.3/41.4."
+  },
+  {
+   "ref": "Sir.13.24",
+   "severity": "minor",
+   "what": "ENG \"in the mouth of the ungodly\" stands beside Greek εὐσεβοῦς (godly); Rahlfs reads ἀσεβοῦς, so the Greek line is probably the corrupt side, but the display shows an apparent reversal.",
+   "evidence": "Packet Sir.13.24 ORIG/ENG."
+  }
+ ],
+ "summary": "Of 77 English-column or display findings rechecked against the fresh packets, 15 are fixed, 60 persist and 2 have changed; the realignment repaired every large verse offset reported against the stale build (Tob 5-6, Jdt 16, Sir 33-36) and the empty English column of Greek Esther. The persisting problems are mostly word-level slips and clause-boundary shifts, but they include a different verse at Sir 1.7, missing English at Jdt 3.2, Sir 29.16b, Sir 30.17b and Sir 42.1/44.23, and meaning reversals at Wis 5.14, Sir 11.17, Sir 5.1 and Jdt 6.9. New issues introduced or exposed by the realignment are a one-verse English offset at Tob 7.2-7.5, missing English at Tob 7.17, block-merged English for the Additions to Esther, and several minor placeholder and clause-shift errors."
+}

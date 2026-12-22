@@ -1,0 +1,24 @@
+{
+ "unit": "Ps151-01",
+ "entries_examined": 6,
+ "verses_examined": 7,
+ "verdicts": {
+  "Ps151.1.6a": "minor",
+  "Ps151.1.6b": "ok",
+  "Ps151.1.1a": "minor",
+  "Ps151.1.3a": "minor",
+  "Ps151.1.5a": "ok",
+  "Ps151.1.7a": "ok"
+ },
+ "issues": [],
+ "minor_count": 5,
+ "minor_examples": [
+  "Ps151.1.6a: gloss renders 'ἰδιόγραφος εἰς Δαυεὶδ' as 'written by his own hand for David' while the claim states flatly 'David's autograph'; the sense of εἰς is not disclosed as ambiguous. The OCR form 'ἐμονομάκησεν' (for ἐμονομάχησεν) is a source defect and is not flagged, though the reading is unaffected.",
+  "Ps151.1.1a: 'νεώτερος' is a comparative ('younger'), glossed 'youngest' without comment and not recorded as a priority of kind 'ranking' as the owner's rule for comparatives requires.",
+  "Ps151.1.3a: the subject of 'ἤρέν με ... καὶ ἔχρισέν με' (the Lord, or the messenger just named) is silently resolved to the Lord in the claim; the ambiguity field covers 'my lord' and the identity of the messenger but not this point. The OCR accent 'ἤρέν' (for ἦρέν) is not flagged.",
+  "Ps151.1.7 (ORIG): OCR accent slip 'ἤρα' for ἦρα (source defect, reading unaffected).",
+  "Ps151.1.6 (ORIG order): the packet places verse 6 (superscription plus the line 'ἐξῆλθον εἰς συνάντησιν...') before verse 1; the entry flags this honestly, and the English column is absent for the whole psalm (already reported)."
+ ],
+ "unit_observations": "All six entries quote ORIG verbatim, attribute the psalm's lines to David and the superscription to the narrator consistently, and their links to 1 Samuel 16-17 and Psalm 78:70 name existing target entries whose Hebrew wording (גלית, ויקלל ... באלהיו, הקטן ... רעה בצאן, וימשח, ויקח את חרבו ... ויכרת ... ראשו, והסיר חרפה מעל ישראל, ויקחהו ממכלאת צאן) matches the notes; the mechanical candidates are cross-language Greek-to-Hebrew citations and are all acceptable. The 11QPs(a) divergence (Psalms 151A and 151B in the Qumran Psalms Scroll, with different content and order) is accurate and marked unverified. Defects are confined to unflagged OCR accent slips and small undisclosed grammatical choices.",
+ "auditor_uncertainty": "Whether the owner's comparative rule should apply to 'νεώτερος', which functions here as a superlative of birth order (the brief excludes birth order from rankings), is uncertain, so that point may not be an issue at all. No MORPH line was supplied for this Greek text, so the parsing was checked from the Greek alone."
+}

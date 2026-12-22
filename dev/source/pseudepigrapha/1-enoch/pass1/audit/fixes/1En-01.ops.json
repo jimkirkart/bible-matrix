@@ -1,0 +1,88 @@
+{
+ "unit": "1En-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1En.5.5a",
+   "field": "claim",
+   "value": "Enoch declares that the sinners' names will become an eternal curse and they will find no mercy or salvation, that 'all the . . .' (a lacuna) shall rejoice, with forgiveness of sins, mercy, peace and salvation, and that for the elect there will be light, joy and peace, and they will inherit the earth.",
+   "reason": "In 5:6d-e the subject of the rejoicing and of the forgiveness of sins is lost in a lacuna ('And all the . . . shall rejoice'); the claim had silently assigned it to the elect, who are named only at 5:7a."
+  },
+  {
+   "op": "set",
+   "id": "1En.10.1a",
+   "field": "claim",
+   "value": "The Most High, the Holy and Great One, sends Uriel to the son of Lamech and tells him to warn Noah to hide himself and to reveal that a deluge will destroy the whole earth, so that Noah may escape and his seed be preserved.",
+   "reason": "The entry is typed as divine speech (10.2-3 is God's command), while the claim opened as a narrator's statement; 10.1 also sends Uriel 'to the son of Lamech', with the message for Noah."
+  },
+  {
+   "op": "set",
+   "id": "1En.10.20a",
+   "field": "claim",
+   "value": "The Lord commands the earth to be cleansed of all sin and declares that all nations will become righteous and worship Him, that the earth will be cleansed from all defilement, sin, punishment and torment, and that He will never again send (them) upon it, and that He will open the heavenly store chambers of blessing.",
+   "reason": "In 10.21 the bracketed '(them)' refers to the whole list 'defilement ... sin ... punishment ... torment'; the claim had narrowed it to punishment."
+  },
+  {
+   "op": "set",
+   "id": "1En.13.7a",
+   "field": "claim",
+   "value": "Enoch states that he sat by the waters of Dan south-west of Hermon, read the petition till he slept, saw visions of chastisement with a voice bidding him reprimand the sons of heaven, and on waking recounted them to the Watchers gathered weeping at Abelsjail between Lebanon and Sênêsêr.",
+   "reason": "13.9 reads 'Sênêsêr'; the identification with Senir is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "1En.21.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'chief over them' (21.5) names Uriel's office and contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "1En.38.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'It had been good for them if they had not been born' uses the positive 'good' with no comparison stated; the note's 'ranked better' supplied a comparison the text does not make."
+  },
+  {
+   "op": "renote",
+   "id": "1En.37.1a",
+   "ref": "Gen.5.18",
+   "note": "Enoch the son of Jared: 'וַיְחִי־יֶרֶד ... וַיּוֹלֶד אֶת־חֲנוֹךְ' (Gen 5:18); the rest of the line (Mahalalel, Cainan, Enos, Seth, Adam) follows the genealogy of Gen 5:3-15",
+   "reason": "The note quoted 'אֱנוֹשׁ' and 'קֵינָן', which stand in Gen 5:6-14, not in the cited 5:18; the note now quotes only what 5:18 contains, Jared begetting Enoch, which 37.1 names first."
+  },
+  {
+   "op": "set",
+   "id": "1En.39.3a",
+   "field": "claim",
+   "value": "Enoch states that a whirlwind carried him to the end of the heavens, where he saw the dwellings of the holy with His righteous angels and their resting-places with the holy, and 'they' petitioned, interceded and prayed for the children of men, and the Elect One of righteousness and faith dwelling under the wings of the Lord of Spirits, with the righteous innumerable and shining before Him.",
+   "reason": "In 39.5 the subject of 'they petitioned and interceded' may be the angels or the holy and righteous whose dwellings are seen; the claim had resolved it to the angels."
+  },
+  {
+   "op": "set",
+   "id": "1En.39.3a",
+   "field": "ambiguity",
+   "value": "The subject of 'they petitioned and interceded and prayed for the children of men' (39.5) may be the righteous angels or the holy whose dwellings are seen.",
+   "reason": "The ambiguity of subject in 39.5 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "1En.38.3a",
+   "field": "claim",
+   "value": "Enoch declares that when the secrets of the righteous are revealed, those who possess the earth will lose power and be unable to behold the faces of the holy, on whom the Lord of Spirits has made His light appear, and the kings and mighty will perish, given into the hands of the righteous and holy, and that thenceforward none shall seek mercy for themselves from the Lord of Spirits, for their life is at an end.",
+   "reason": "The claim omitted 38.6, which lies within the entry's range."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.12.1a",
+   "ref": "Gen.5.24",
+   "reason": "'Enoch was hidden' (12.1) and Gen 5:24 ('וְאֵינֶנּוּ כִּי־לָקַח אֹתוֹ אֱלֹהִים') share no wording, and the text does not point to Genesis; the link was thematic only."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.22.1a",
+   "finding": "Source text: merged verses (no lines for 10.7, 10.14, 10.16, 14.10, 16.3, 18.6, 22.4, 25.2-3; 5.6-7 and 39.6-7 folded in), editorial sigla '**E**'/'**Gg**', slips '(me) I' (13.8) and a leading '.' (30.1).",
+   "reason": "Source-file defects, not entry errors; the covering entries (e.g. 1En.5.5a, 1En.13.7a, 1En.22.1a, 1En.30.1a) already disclose them in flags."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,1252 @@
+{
+ "description": "Ledger of URLs opened in the link-verification pass of the authorship records (books-research). One entry per URL; outcome: confirmed (page says what the record claims; marked fetched), corrected (record statement corrected from the page), removed (link set to null), attached (link newly attached after opening), failed (could not be opened; records unchanged). 'navigation' marks index or redirect pages opened only to find chapter links. 'partial' marks a page that was opened and identifies the cited work but does not itself state the position attributed; the records' verified field says so.",
+ "entries": [
+  {
+   "url": "https://tertullian.org/fathers/jerome_preface_prophets.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Page opened (Jerome, Prologue to the Twelve Prophets, tr. K. P. Edgecomb, 2006). It states 'the book of the Twelve Prophets to be one' and 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us'; it does not name the Septuagint. Of books 'in which the time is not set down in the title' it states that they prophesied after (and under the kings of) those which have titles. Statement corrected to the page.",
+   "records": [
+    "Amos",
+    "Hab",
+    "Hag",
+    "Hos",
+    "Joel",
+    "Jonah",
+    "Mal",
+    "Mic",
+    "Nah",
+    "Obad",
+    "Zech",
+    "Zeph"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page.",
+   "records": [
+    "1Chr",
+    "1Kgs",
+    "1Sam",
+    "2Chr",
+    "2Kgs",
+    "2Sam",
+    "Amos",
+    "Bar",
+    "Dan",
+    "Deut",
+    "Eccl",
+    "EpJer",
+    "Esth",
+    "EsthGk",
+    "Exod",
+    "Ezek",
+    "Ezra",
+    "Gen",
+    "Hab",
+    "Hag",
+    "Hos",
+    "Isa",
+    "Jdt",
+    "Jer",
+    "Joel",
+    "Jonah",
+    "Josh",
+    "Judg",
+    "Lev",
+    "Mal",
+    "Mic",
+    "Nah",
+    "Neh",
+    "Num",
+    "Obad",
+    "Prov",
+    "Ps",
+    "Sir",
+    "Song",
+    "Tob",
+    "Wis",
+    "Zech",
+    "Zeph"
+   ]
+  },
+  {
+   "url": "https://ccat.sas.upenn.edu/rak/courses/225/texts/4QMMT.htm",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Page opened (4QMMT translation, R. A. Kraft course page). Composite line {95}: 'to you we have wr[itten] that you must understand the book of Moses [... pro]phets and of David [...]'; line {107}: 'that are written in the b[ook of Mo]ses'. Supports the record; the words are partly restored in the manuscript (brackets).",
+   "records": [
+    "Deut",
+    "Exod",
+    "Gen",
+    "Lev",
+    "Num"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0136.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Polycarp, To the Philippians (ANF 1, New Advent) opened. 7.1: 'For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist.' Confirms the parallel to 1 John 4:2-3; caveat removed. | Polycarp opened: 1.3 'rejoice with joy unspeakable and full of glory' (cf. 1 Pet 1:8); 2.1 'Wherefore, girding up your loins' (cf. 1 Pet 1:13); 8.1 'who bore our sins in His own body on the tree' (cf. 1 Pet 2:24). The Polycarp parallels are confirmed; Eusebius 4.14.9 was not opened in this pass and remains to be verified. | Polycarp opened: 2.2 'But He who raised Him up from the dead will raise us up also' (cf. 2 Cor 4:14); 6.1 'providing for that which is becoming in the sight of God and man' (cf. 2 Cor 8:21). Confirmed with exact wording. | Polycarp opened: 11.3 reads 'For he boasts of you in all those Churches which alone then knew the Lord', not 'in all the churches'. Quotation corrected.",
+   "records": [
+    "1John",
+    "1Pet",
+    "2Cor",
+    "2Thess"
+   ]
+  },
+  {
+   "url": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/40/",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened: Eusebius, Church History II.23 (BKV). Contains 'who is said to be the author of the first of the so-called catholic epistles', 'it is disputed', 'not many of the ancients have mentioned it', 'as is the case likewise with the epistle that bears the name of Jude'. Supports the records.",
+   "records": [
+    "Jas",
+    "Jude"
+   ]
+  },
+  {
+   "url": "https://newadvent.org/fathers/250105.htm",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Eusebius EH book 5, New Advent). 5.8: Matthew 'published his Gospel among the Hebrews in their own language'; Mark wrote Peter's preaching after the departure of Peter and Paul; Luke recorded the Gospel Paul preached; John 'published his Gospel, while staying at Ephesus in Asia'. The tool did not reach chapter 26 (page longer than the readable window), so the Heb record citing EH 5.26 remains unverified.",
+   "records": [
+    "1John",
+    "1Pet",
+    "John",
+    "Matt"
+   ]
+  },
+  {
+   "url": "https://newadvent.org/fathers/250106.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Eusebius EH book 6, New Advent). 6.14: 'But now, as the blessed presbyter said, since the Lord being the apostle of the Almighty, was sent to the Hebrews', Paul through modesty did not subscribe himself an apostle of the Hebrews, 'through respect for the Lord', writing 'as a herald and apostle of the Gentiles'. Eusebius does not name the presbyter in 6.14; Pantaenus is named in 6.13 as Clement's teacher, so the identification with Pantaenus is an inference.",
+   "records": [
+    "Heb"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/i_clem/36/lk",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (1 Clement 36, Lake translation, Lexundria). Contains 'the brightness of his majesty is by so much greater than angels as he hath inherited a more excellent name', 'Thou art my son: to-day have I begotten thee', and 'Sit thou on my right hand until I make thine enemies a footstool of thy feet'. Hebrews is not named. Wording aligned to the page ('brightness', not 'radiance').",
+   "records": [
+    "Heb"
+   ]
+  },
+  {
+   "url": "https://bkv.unifr.ch/en/works/cpg-1040/versions/the-epistle-of-polycarp-to-the-philippians/divisions/11",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Polycarp, Philippians ch. X, BKV/ANF): 'When you can do good, defer it not, because \"alms delivers from death.\"' Polycarp does not name Tobit; the editor's footnote cites Tob 4:10 and 12:9.",
+   "records": [
+    "Tob"
+   ]
+  },
+  {
+   "url": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Tertullian, On the Apparel of Women 1.3, BKV/ANF): 'To these considerations is added the fact that Enoch possesses a testimony in the Apostle Jude' (footnote: Jude 14, 15). Confirms the Jude record; caveat removed.",
+   "records": [
+    "1En",
+    "Jude"
+   ]
+  },
+  {
+   "url": "https://www.ccel.org/ccel/schaff/anf03.v.iv.v.ii.html",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Tertullian, Against Marcion 4.2, ANF 3, CCEL; heading 'St. Luke's Gospel, Selected by Marcion as His Authority, and Mutilated by Him'): 'Marcion, on the other hand, you must know, ascribes no author to his Gospel'; 'Of the authors whom we possess, Marcion seems to have singled out Luke for his mutilating process.' Confirms the Luke record from 4.2; 4.3-4.6 not opened.",
+   "records": [
+    "Luke"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_bj/6.249-6.270/wst",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Josephus, Jewish War 6.249-270, Whiston, Lexundria). 6.266: 'And thus was the holy house burnt down, without Caesar's approbation'; 6.250 dates it to 'the tenth day of the month Lous, [Ab,]'. The year AD 70 is the standard reckoning of the siege, not a figure printed in the passage.",
+   "records": [
+    "Acts",
+    "Luke",
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_aj/18.116-18.119/wst",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Josephus, Antiquities 18.116-119, Whiston). 'John, that was called the Baptist' (116); 'Herod slew him' (117); sent prisoner to 'Macherus' (119).",
+   "records": [
+    "John",
+    "Luke"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_aj/19.343-19.351/wst",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Josephus, Antiquities 19.343-351, Whiston). At shows held at Caesarea flatterers cried that 'he was a god'; struck with pain, he was carried into the palace and 'departed this life, being in the fifty-fourth year of his age, and in the seventh year of his reign' (four under Gaius, three under Claudius).",
+   "records": [
+    "Acts"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_aj/20.200-20.203/wst",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Josephus, Antiquities 20.200-203, Whiston). Ananus 'assembled the sanhedrim of judges' and brought 'the brother of Jesus, who was called Christ, whose name was James' and others and 'delivered them to be stoned'. No year is given in the passage; 'c. AD 62' is a modern reckoning from the Festus-Albinus succession, now so labelled.",
+   "records": [
+    "Acts",
+    "Jas"
+   ]
+  },
+  {
+   "url": "https://lexundria.com/j_aj/18.1-18.10/wst",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Josephus, Antiquities 18.1-10, Whiston). 'Cyrenius came himself into Judea' 'to take an account of their substance, and to dispose of Archelaus's money'. The passage gives no year (no year after Actium appears in 18.1-10); AD 6 is a modern reckoning, commonly from Ant. 18.26 (not opened). Statement and direct/inference note corrected; the 'built on the pattern' note replaced because the page has now been opened.",
+   "records": [
+    "Luke"
+   ]
+  },
+  {
+   "url": "https://penelope.uchicago.edu/josephus/ant-5.html",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Josephus, Antiquities book 5, Whiston, penelope.uchicago.edu; first 100,000 characters read). It retells Joshua's conquest and the judges (Othniel, Ehud, Deborah and Barak, Gideon, Abimelech, Jephthah) as history. The visible text does not describe its source generally as 'the sacred books'; it says of the lengthened day at Beth Horon that this 'is expressed in the Books laid up in the temple'. Statements corrected accordingly.",
+   "records": [
+    "Josh",
+    "Judg"
+   ]
+  },
+  {
+   "url": "https://josephus.org/Esther.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (G. J. Goldberg, 'Esther: Her Point of View', Thematic Concordance to the Works of Josephus; extracts of Ant. 11.6 after Whiston). Josephus: 'his son Asueros, whom the Greeks call Artaxerxes'. Goldberg's commentary: the prayers of Mordecai and Esther 'appear only in the Greek version (Addition C)'; the audience follows 'extremely closely to Addition D'; the king's letter 'occurs in Addition E'. Addition B was not confirmed on the opened page. Statement corrected; the correspondences are Goldberg's identification (modern commentary on the Josephus text).",
+   "records": [
+    "EsthGk"
+   ]
+  },
+  {
+   "url": "https://www.halakhah.com/sanhedrin/sanhedrin_100.html",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Soncino translation, halakhah.com). 'R. AKIBA SAID: ALSO HE WHO READS UNCANONICAL BOOKS etc. A Tanna taught: [This means], the books of the Sadducees.' 'R. Joseph said: it is also forbidden to read the book of Ben Sira.' The Gemara then quotes sayings such as 'A daughter is a vain treasure to her father'. Statement corrected to the page.",
+   "records": [
+    "Sir"
+   ]
+  },
+  {
+   "url": "https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/35",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Constitutions of the Holy Apostles, Book II, section XXII, BKV/ANF 7). It narrates Manasseh's captivity, prayer, release and restoration, and includes the full prayer. The Didascalia was not opened; its inclusion of the prayer remains as reported in reference works.",
+   "records": [
+    "PrMan"
+   ]
+  },
+  {
+   "url": "https://cojs.org/?p=8331",
+   "checked": "2026-12-11",
+   "outcome": "removed",
+   "detail": "Opened (COJS, 'Tosefta Yadayim 2:14: The Biblical Canon and Divine Inspiration', after L. H. Schiffman, Texts and Traditions). It gives R. Simeon b. Menasya's view that the Song of Songs defiles the hands because it was divinely inspired, while Ecclesiastes does not, being 'only the wisdom of Solomon'. It does not mention Ben Sira, so the link was removed from the Sirach record and attached to the Ecclesiastes and Song records, which it supports. | Opened (COJS, Tosefta Yadayim 2:14, after L. H. Schiffman, Texts and Traditions): R. Simeon b. Menasya holds that the Song of Songs defiles the hands because it was said under divine inspiration, while Ecclesiastes does not, since it is 'only the wisdom of Solomon'. Supports the auditor's report; caveat removed.",
+   "records": [
+    "Eccl",
+    "Sir",
+    "Song"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Malachi",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Malachi'; a secondary page). It states that the Talmud and the Targum of Jonathan identify Malachi with Ezra and gives the Targum at Mal 1:1 as 'by the hand of my angel, whose name is called Ezra the scribe'. It does not mention Mordecai and does not set out the Megillah 15a opinions (footnote cites 'Yehoshua b. Karha (Megillah 15a)' only); the Megillah record is therefore left unverified. The Targum text itself was not opened.",
+   "records": [
+    "Mal"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Suetonius_on_Christians",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Suetonius on Christians'). Translation (C. Edwards): 'Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome.' The page states that 'most scholars agree that the expulsion ... happened around AD 49-50', a minority proposing dates a few years off, using Orosius 7.6.15-16, Cassius Dio 60.6.6-7 and Acts 18:2; it says the event 'may be' that of Acts 18:2. It does not present AD 41 and 49 as equal alternatives; statement corrected.",
+   "records": [
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://cojs.org/?p=5329",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (COJS, Cyrus Cylinder page). It quotes the line 'the gods, who resided in them, I brought back to their places, and caused them to dwell in a residence for all time' and paraphrases Marduk's reinstatement; it names no translator and does not mention Judah or Jerusalem in what was read. The record's 'states' field, which described only the link status, now states what the page contains.",
+   "records": [
+    "Ezra"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Papyrus 4'). Dates: infobox c. 150-300; Comfort and Barrett 150-175, Kenyon 4th century. Contents: portions of Luke 1-6. The page does not state Skeat's one-codex argument (his 1997 article is cited) nor describe Head's 2005 response (cited in references only); it reports that Comfort and Barrett argue P4 came from the same codex as P64+67, and that Charlesworth concludes they are by the same scribe but not from the same codex. It does not mention a flyleaf title 'euangelion kata Maththaion'. Statements aligned to the page.",
+   "records": [
+    "Luke",
+    "Matt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Papyrus_66",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Papyrus 66'). Dates: V. Martin c. AD 200; H. Hunger early to mid 2nd century (infobox 100-150); B. Nongbri early or middle 4th century. Contents: John 1:1-21:17 with gaps. The page does not mention a title 'euangelion kata Ioannen'. Date field and statement aligned to the page.",
+   "records": [
+    "John"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mark_16:8",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Mark 16:8'). Codex Sinaiticus and Codex Vaticanus (4th century) end at 16:8 and contain neither the longer (16:9-20) nor the shorter ending; Alexandrinus, Bezae, Ephraemi and the Byzantine majority carry the longer ending; the shorter ending stands alone in very few manuscripts and appears with the longer in six Greek manuscripts and many Ethiopic copies.",
+   "records": [
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Erastus_of_Corinth",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Erastus of Corinth'). Inscription 'ERASTVS. PRO. AED. S. P. STRAVIT', 'Erastus in return for his aedileship paved it at his own expense'; possibly mid-1st century; identification with the Erastus of Rom 16:23 accepted by some and disputed by others (S. Friesen, 'The Wrong Erastus').",
+   "records": [
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (archive.org item 'MILIK - The Book of Enoch Aramaic Fragments Qumran Cave 4', J. T. Milik, 1976; uploaded by a third party). The item description lists 'Astronomical Book, Book of Watchers, Book of Dreams'. It does not mention the Epistle or the absence of the Parables; those parts of the record, and Milik's AD 270 dating of the Parables (scholarship[1]), remain unverified from this page.",
+   "records": [
+    "1En"
+   ]
+  },
+  {
+   "url": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Cambridge University Library exhibition 'Discarded History'). It says the Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. It does not mention fragment T-S AS 118.78 or the year 1896; statement corrected. The scholarship entry citing the same page (two-thirds of the Hebrew recovered) is not supported by it and stays unverified.",
+   "records": [
+    "Sir"
+   ]
+  },
+  {
+   "url": "https://www.lib.cam.ac.uk/node/56552",
+   "checked": "2026-12-11",
+   "outcome": "removed",
+   "detail": "Redirects (302) to https://www.libraries.cam.ac.uk/ (home page); the cited page is gone. Link set to null; the fragment's existence remains as reported by search only.",
+   "records": [
+    "Sir"
+   ]
+  },
+  {
+   "url": "https://mfopen.mf.no/mf-xmlui/bitstream/handle/11250/2491963/Monger_4Q216Free.pdf?sequence=1",
+   "checked": "2026-12-11",
+   "outcome": "failed",
+   "detail": "Redirects (302) to https://nva.sikt.no/registration/0198cc57632d-91964e06-f161-438c-9aff-a0f3c0fdb43e, which was opened and shows only a JavaScript shell (no author, title or text). The PDF could not be read; records unchanged and remain 'search'.",
+   "records": []
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/scientists-find-evidence-8th-century-bc-earthquake-described-old-testament-180978385/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Smithsonian Magazine). It reports an earthquake destruction layer at Silwan, Jerusalem (J. Uziel and O. Kalaf, Israel Antiquities Authority), similar mid-8th-century layers at Megiddo, Hazor, Acre and Lachish, and Dead Sea sediment radiocarbon ranges of 861-705 and 824-667 BC; it quotes Amos 1:1 and Zechariah's reference to the earthquake. It does not mention Y. Yadin or Austin, Franz and Frost (2000). The page's content is added; the Yadin and Austin datings remain unverified.",
+   "records": [
+    "Amos"
+   ]
+  },
+  {
+   "url": "https://www.bibleplaces.com/blog/2012/05/why-no-esther-in-dead-sea-scrolls/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (BiblePlaces blog, 2012). It reports that 'a portion of every Old Testament book was discovered in the nearby caves with the exception of Esther' and lists five explanations from S. W. Crawford (Encyclopedia of the Dead Sea Scrolls): chance; disinterest in a heroine; objection to marriage with a Gentile king; the book being unknown in the land; late composition. Statement aligned to the page.",
+   "records": [
+    "Esth"
+   ]
+  },
+  {
+   "url": "https://www.rug.nl/about-ug/latest-news/news/archief2025/nieuwsberichten/dead-sea-scrolls-older-than-previously-thought?lang=en",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (University of Groningen press release, 2025). Radiocarbon dating of 24 samples combined with a machine-learning palaeographic model ('Enoch'); team led by M. Popovic; published in PLOS One. The release states that 4QDaniel-c (4Q114) is placed by new radiocarbon dating in the same period as the commonly assumed author of Daniel (early 160s BC); no more specific date is given. Statement written from the page.",
+   "records": [
+    "Dan"
+   ]
+  },
+  {
+   "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/papyrus-32-titus-as-a-multitext-codex-a-new-reconstruction/A323F29FD2839730ECB39B70801610AE",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (E. Gathergood, 'Papyrus 32 (Titus) as a Multitext Codex: A New Reconstruction', NTS 59.4 (2013) 588-606, abstract). Argues that 'Titus was not the first document in the codex: at least one other preceded', suggesting a Pauline letter collection. No date for P32 is given on the page; the record's date remains unverified.",
+   "records": [
+    "Titus"
+   ]
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Google Arts & Culture, Israel Museum). Title 'The Great Isaiah Scroll MS A (1QIsa), 1st century BCE'; the date field reads late 1st century BCE to early 1st century CE, while the description says c. 100 BCE (the page is internally inconsistent). 54 columns containing all 66 chapters; parchment, length 734 cm. Note: the page gives the origin as 'Qumran Cave 11', whereas 1QIsa-a is a Cave 1 scroll by its siglum; the discrepancy is recorded, not resolved here.",
+   "records": [
+    "Isa"
+   ]
+  },
+  {
+   "url": "https://orion-bibliography.huji.ac.il/node/60247",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Orion bibliography record: M. Bredin, 'The Significance of Jonah in Vaticanus (B) Tobit 14.4 and 8', in Studies in the Book of Tobit, LSTS 55, T&T Clark 2006, 43-58). The record has no abstract; its title supports that Vaticanus (the shorter Greek text) names Jonah at Tob 14:4, but the page does not state that the longer text names Nahum. That half of the statement is marked as unconfirmed by the linked page.",
+   "records": [
+    "Jonah"
+   ]
+  },
+  {
+   "url": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V",
+   "checked": "2026-12-11",
+   "outcome": "removed",
+   "detail": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget.",
+   "records": [
+    "1Cor",
+    "1Thess",
+    "2Cor",
+    "2Thess",
+    "Col",
+    "Gal",
+    "Phil",
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Tertullian, Against Marcion 5.21, 'The Epistle to Philemon', ANF 3, CCEL): 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion'; Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Attached in place of the dead Wikisource link. It supports the Philemon and Timothy-Titus statements; the treatment of each other letter lies in the earlier chapters of book 5 (5.2-5.20), which were not opened.",
+   "records": [
+    "1Cor",
+    "1Thess",
+    "2Cor",
+    "2Thess",
+    "Col",
+    "Gal",
+    "Phil",
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103314.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 3.14, ANF 1, New Advent; URL taken from the New Advent index of the work, also opened). Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', argued from the 'we' narratives (e.g. 'we came to Troas'), which Luke 'carefully noted ... down in writing'; 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'. The chapter does not use the title 'Acts of the Apostles'.",
+   "records": [
+    "Acts",
+    "Luke",
+    "Col"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103316.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 3.16, ANF 1, New Advent). 3.16.3: 'Paul, when writing to the Romans, has explained this very point'. 3.16.5: John, the Lord's disciple, 'has thus testified to us in his Epistle' (1 John quoted; not numbered). 3.16.8: 2 John 7-8 introduced as from 'His disciple, in his Epistle already mentioned', i.e. under the same 'Epistle' as 1 John. AH 1.16.3 was not opened.",
+   "records": [
+    "Rom",
+    "1John",
+    "2John"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103307.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 3.7, New Advent): 'And again, in the Second to the Thessalonians, speaking of Antichrist, he says', followed by 2 Thess 2:8.",
+   "records": [
+    "2Thess"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103506.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 5.6, New Advent): the apostle is 'saying thus in the first Epistle to the Thessalonians', followed by 1 Thess 5:23.",
+   "records": [
+    "1Thess"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103416.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 4.16, New Advent). 4.16.2: Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness'. 4.16.5: 'for this reason Peter says' with 1 Pet 2:16 ('not ... liberty as a cloak of maliciousness'). AH 4.9.2 and 5.7.2 were not opened (fetch budget refused).",
+   "records": [
+    "1En",
+    "1Pet"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103301.htm",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened as a navigation page to reach the New Advent index of Against Heresies (breadcrumb link to 0103.htm). Already cited in records; not re-assessed.",
+   "records": []
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103.htm",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (New Advent index of Irenaeus, Against Heresies); chapter URLs taken from it for 2.22, 3.3, 3.7, 3.14-16, 4.5, 4.9, 4.16, 5.2, 5.6, 5.7, 5.35. Not cited in records.",
+   "records": []
+  },
+  {
+   "url": "https://ccel.org/ccel/schaff/anf03/anf03.",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (CCEL table of contents of ANF 3) to find Against Marcion book 5; gave work-level links only. Not cited in records.",
+   "records": []
+  },
+  {
+   "url": "https://ccel.org/ccel/tertullian/against_marcion/anf03",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (CCEL work page, Against Marcion); work-level links only. Not cited.",
+   "records": []
+  },
+  {
+   "url": "https://ccel.org/ccel/tertullian/against_marcion/anf03.v.iv.html",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (CCEL Against Marcion contents page); chapter list for book 5 not shown. Cited in link_note only.",
+   "records": []
+  },
+  {
+   "url": "https://nva.sikt.no/registration/0198cc57632d-91964e06-f161-438c-9aff-a0f3c0fdb43e",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (redirect target of the Monger PDF link); JavaScript shell only, no content.",
+   "records": []
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103502.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 5.2, New Advent): 'even as the blessed Paul declares in his Epistle to the Ephesians, that \"we are members of His body, of His flesh, and of His bones\"' (Eph 5:30). 5.8.1 and 5.14.3 not opened.",
+   "records": [
+    "Eph"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103535.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 5.35, New Advent). The passage 'Look around Jerusalem towards the east' (Bar 4:36-5:9) is introduced with 'And Jeremiah the prophet has pointed out'; Baruch is not named. Confirms the auditor's report.",
+   "records": [
+    "Bar"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103405.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, Against Heresies 4.5, New Advent): 'Daniel the prophet, when Cyrus king of the Persians said to him, \"Why do you not worship Bel?\" did proclaim, saying ...'; 'Again did he say, \"I will adore the Lord my God, because He is the living God.\"' The wording of the quotation is corrected to the page (ANF translation).",
+   "records": [
+    "Bel"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103409.htm",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Irenaeus, AH 4.9): 'and Peter says in his Epistle' with 1 Pet 1:8. Cited in the 1 Peter record's statement (the entry's link field holds AH 4.16).",
+   "records": [
+    "1Pet"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103222.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Irenaeus, AH 2.22, New Advent): of John, 'And he remained among them up to the times of Trajan' (the elders in Asia). AH 3.3.4 also opened (https://www.newadvent.org/fathers/0103303.htm): 'the Church in Ephesus, founded by Paul, and having John remaining among them permanently until the times of Trajan'. The regnal years of Trajan (AD 98-117) are a standard date, not in the text.",
+   "records": [
+    "John"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/0103303.htm",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Irenaeus, AH 3.3): 3.3.4 'the Church in Ephesus, founded by Paul, and having John remaining among them permanently until the times of Trajan'. Used for the John record's AH 2.22.5/3.3.4 entry (quoted in its statement).",
+   "records": []
+  },
+  {
+   "url": "https://www.halakhah.com/sanhedrin/sanhedrin_93.html",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Soncino, Sanhedrin 93, halakhah.com). 93a tells of Ahab son of Kolaiah and Zedekiah son of Maaseiah (Jer 29:21-23): their approach to Nebuchadnezzar's daughter, their test in the furnace with Joshua the high priest, and their burning ('roasted', Jer 29:22). The page does not mention Susanna or the elders of Susanna; the identification reported by the auditor is not made in this passage. Statement corrected; the link is attached because the corrected statement is what the page supports.",
+   "records": [
+    "Sus"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/250102.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Eusebius, EH book 2, McGiffert, New Advent; URL from the New Advent index 2501.htm). 2.15: Clement's account is in 'the eighth book of his Hypotyposes' (not book 6); Peter, learning of Mark's work 'through a revelation of the Spirit', was pleased with the 'zeal' of the men and gave the writing 'the sanction of his authority' for reading in the churches. Book number corrected. | Same page. 2.16: 'they say that this Mark was the first that was sent to Egypt', where he proclaimed the Gospel he had written; 2.24: 'When Nero was in the eighth year of his reign, Annianus succeeded Mark the Evangelist in the administration of the parish of Alexandria.'",
+   "records": [
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://www.newadvent.org/fathers/2501.htm",
+   "checked": "2026-12-11",
+   "outcome": "navigation",
+   "detail": "Opened (New Advent index of Eusebius, Church History; named in the project brief). Gave the Book 2 URL 250102.htm.",
+   "records": []
+  },
+  {
+   "url": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Jerome, Prologus Galeatus, tr. K. P. Edgecomb, tertullian.org; already cited and fetched in other records). The second order, the Prophets, 'begins with Jesus son of Nave, which is called among them Joshua benNum'; 'Then they append Sopthim, that is the book of Judges; and they attach Ruth to the same'; 'Samuel follows third, which we call First and Second Kingdoms'; 'Fourth is Malachim, that is Kings, which book contains Third and Fourth Kingdoms'. Confirms the paraphrase; quotations added.",
+   "records": [
+    "1Kgs",
+    "1Sam",
+    "2Kgs",
+    "2Sam",
+    "Josh",
+    "Judg"
+   ]
+  },
+  {
+   "url": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Jerome, Preface to the Books of Solomon, tertullian.org; already cited and fetched in the Eccl and Prov records). Ben Sira found 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'. Wisdom 'was never among the Hebrews'; its style 'reeks of Greek eloquence' (not 'smells of'); 'some of the ancient scribes affirm this one is of Philo Judaeus'. Wording corrected.",
+   "records": [
+    "Sir",
+    "Wis"
+   ]
+  },
+  {
+   "url": "https://tertullian.org/fathers/jerome_preface_ezra_e.htm",
+   "checked": "2026-12-11",
+   "outcome": "attached",
+   "detail": "Opened (Jerome, Preface to Ezra, tertullian.org; already cited and fetched in the Ezra record). Readers should not be 'delighted by the dreams of the third and fourth books (which are) of the apocrypha'; what is not found among the Hebrews 'nor are of the twenty-four elders, are for throwing away'. Confirms the auditor's report.",
+   "records": [
+    "1Esd",
+    "2Esd"
+   ]
+  },
+  {
+   "url": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Cambridge Core listing of E. R. Hardy's review of J. A. T. Robinson, Redating the New Testament, Westminster 1976, in Church History 47.2, June 1978, p. 215). No abstract; the review text is paywalled. The page confirms the book but states none of the dating positions attributed to Robinson.",
+   "records": [
+    "Acts",
+    "John",
+    "Luke",
+    "Mark",
+    "Matt"
+   ]
+  },
+  {
+   "url": "https://archive.org/details/problemofpastora00harruoft",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Internet Archive item: P. N. Harrison, The Problem of the Pastoral Epistles, London: Oxford University Press, 1921, 224 pp.). The item is the cited work; its description does not summarise the vocabulary argument or the fragment hypothesis, which were not checked in the scan.",
+   "records": [
+    "1Tim",
+    "2Tim",
+    "Titus"
+   ]
+  },
+  {
+   "url": "https://www.halakhah.com/pdf/moed/Megilah.pdf",
+   "checked": "2026-12-11",
+   "outcome": "failed",
+   "detail": "Opened to check Megillah 15a (Malachi identified with Mordecai or Ezra) for the Malachi record; the readable window ends at folio 8a, so 15a could not be reached. Malachi record unchanged (Megillah 15a opinions remain unverified). Other records citing this PDF for earlier folios were not re-assessed.",
+   "records": []
+  },
+  {
+   "url": "https://orion-bibliography.huji.ac.il/node/61094",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Orion bibliography: P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXII a)', JHS 7, 2007). Abstract: many studies assume 4QXIIa shows Jonah at the end of the Twelve; Guillaume argues that the DJD XV reconstruction makes the Malachi-Jonah sequence 'highly hypothetical'. Supports the record's note that the position is contested by Guillaume; Fuller's and Jones' statements were not opened.",
+   "records": [
+    "Amos",
+    "Hab",
+    "Hag",
+    "Hos",
+    "Joel",
+    "Jonah",
+    "Mal",
+    "Mic",
+    "Nah",
+    "Obad",
+    "Zech",
+    "Zeph"
+   ]
+  },
+  {
+   "url": "https://orion-bibliography.huji.ac.il/node/52592",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge.",
+   "records": [
+    "Bar",
+    "Bel",
+    "EpJer",
+    "EsthGk",
+    "Jdt",
+    "PrAzar",
+    "Sir",
+    "Sus",
+    "Tob"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Muratorian_Canon",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Muratorian fragment'). Consensus: late 2nd century (c. 170-200), held by B. M. Metzger and C. E. Hill, from the remark that Hermas wrote 'most recently in our time' while Pius (bishop c. 140-155) was bishop; later dating 'as late as the 4th century' by A. C. Sundberg (1973) and C. Rothschild (4th century or later, as a backdated work), 'not the consensus opinion'. Hahneman appears only in a footnote. Positions refined to the page.",
+   "records": [
+    "Acts",
+    "John",
+    "Luke"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Anti-Marcionite_prologues",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Anti-Marcionite prologues'). 'All three were originally dated to the late 2nd century AD, but are now considered of uncertain date'; if dependent on Irenaeus and Hippolytus 'they must be no earlier than the 3rd century' (E. E. Ellis); F. F. Bruce held the Luke prologue to be 2nd-century; De Bruyne and Harnack argued they were the earliest surviving gospel prologues, a view 'no longer widely held'. The page does not mention a 4th-century date; positions corrected.",
+   "records": [
+    "Acts",
+    "John",
+    "Luke",
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://yalebooks.yale.edu/book/9780300140279/epistles-john",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Yale University Press page, R. E. Brown, The Epistles of John). The description refers to 'opposition figures' and to 'the community in which these works were formed' and says dating is discussed, but states no date (no 'c. AD 100'), does not place the letters after the Gospel, and does not mention a schism. The position attributed to Brown is not confirmed by the page.",
+   "records": [
+    "1John",
+    "2John",
+    "3John"
+   ]
+  },
+  {
+   "url": "https://www.cambridge.org/core/books/paul-the-apostle/appendix-2-reconstructing-pauls-corinthian-correspondence-a-puzzle/5807DDC4DAB825DCD825AE6F2820C553",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (J. A. Harrill, Paul the Apostle: His Life and Legacy in their Roman Context, Cambridge University Press 2012, Appendix 2). It lists 'Letter 2 (entire), our 1 Corinthians, ca. 53/54'; it does not name the place of writing in the visible text. Holders of the 1 Corinthians position updated; the Ephesus provenance rests on 1 Cor 16:8 (scripture), not on this page. The 2 Corinthians entry (Macedonia, c. AD 55-57) is not confirmed by the visible text.",
+   "records": [
+    "1Cor",
+    "2Cor"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Johannine_epistles",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Johannine epistles'). The letters are anonymous; since Irenaeus linked to John son of Zebedee; Eusebius held only the First Epistle to be the apostle's and the other two John the Elder's; most scholars date them AD 85-100 ('usually dated to 95-100'); congregations 'usually placed in Ephesus or its surroundings'. The page does not cite Jerome for the presbyter view; holders corrected to the page.",
+   "records": [
+    "1John",
+    "2John",
+    "3John"
+   ]
+  },
+  {
+   "url": "https://www.everand.com/book/352412631/Ezra-Nehemiah-Volume-16",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Everand listing: H. G. M. Williamson, Ezra-Nehemiah, WBC 16, Zondervan, ebook released 2018). The description says only that the Introduction covers context, date, authorship and composition; it does not state the memoir-compilation theory or a final edition c. 300 BC. The positions remain the analyst's knowledge of the commentary, as the records already say.",
+   "records": [
+    "Ezra",
+    "Neh"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Book_of_Jonah",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Book of Jonah'). Most scholars date the book to postexilic times on linguistic grounds ('words and motifs exclusive to postexilic Aramaic sources', seafaring terms, 'God of heaven'); a minority view (K. Dell, as cited) places it in the Hellenistic period (332-167 BC). The page names no Persian-period date specifically. The conservative 8th-century position (scholarship[1]) was not checked on this page.",
+   "records": [
+    "Jonah"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'First Epistle of Peter'). Most scholars consider it pseudonymous and postapostolic, expressing the Roman tradition associated with Peter; authorship 'remains contested' (R. Carrier among those allowing authenticity, dating to the 60s); 'Babylon' (5:13) generally read as Rome; G. Stanton ties it to Domitian, c. AD 81; T. Williams argues the persecution does not exclude an early date. 'Late first century' matches only in general; holders given from the page.",
+   "records": [
+    "1Pet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Epistle to the Romans'). 'Most probably written in Corinth', at Gaius' house, transcribed by Tertius; Phoebe of Cenchreae as probable bearer; the majority of scholars favour late 55/early 56 or late 56/early 57, with early 55 and early 58 also supported (G. Ludemann earlier: 51/52 or 54/55). Supports 'c. AD 55-58'.",
+   "records": [
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Book_of_Malachi",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Book of Malachi'). Oldest portions c. 500 BC; 'must have been written after 515 BCE'; most scholars place it close to the arrival of Ezra and Nehemiah (445 BC); most of the text Persian, with Hellenistic-period changes; Kessler (as cited) dates the final form to the 4th century. Position amended to the page.",
+   "records": [
+    "Mal"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Lucius Junius Gallio Annaeanus'). Gallio's tenure 'can be fairly accurately dated to between AD 51-52', 'towards the close of the reign of Claudius'; Claudius calls him 'my friend and proconsul' in the Delphi Inscription, 'around 52'. Supports the position; holders note updated.",
+   "records": [
+    "Acts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/AD_60",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'AD 60'). Lists 'The city of Laodicea on the Lycus is destroyed by an earthquake' under AD 60, without a citation; the Tacitus references on the page (Annals 14.30-31) belong to other entries. The page therefore does not itself cite Tacitus, Annals 14.27 for the earthquake; the record's attribution to Tacitus rests on the analyst's knowledge and is so marked.",
+   "records": [
+    "Col"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Agrippa_I",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Agrippa I'). 'Agrippa I died suddenly ... in 44'; he is 'traditionally identified as the king simply named Herod whose death is recounted in Acts 12'; Josephus' account of his death at the games in Caesarea is summarised.",
+   "records": [
+    "Acts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Before_Jerusalem_Fell",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Before Jerusalem Fell'). K. L. Gentry, first published 1989 (American Vision; from his dissertation); thesis: Revelation was written before AD 70, under Nero, Nero being the 'sixth king' of Rev 17:10 and the Beast.",
+   "records": [
+    "Rev"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Book_of_Obadiah",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Book of Obadiah'). 'The majority of scholars date the Book of Obadiah to shortly after the fall of Jerusalem in 587 BCE' (a 'near consensus' for the 6th century); others hold it was shaped in the 5th-4th centuries (Becking 2021; Ben Zvi 1996); a 9th-century context under Jehoram (853-841 BC) is described without named holder; Riding (2021) argues for 801 BC. The survey does not name Raabe, Wolff or Barton; note added to holders.",
+   "records": [
+    "Obad"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Book_of_Nahum",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Book of Nahum'). Majority: shortly after the fall of Thebes (663 BC); 'some scholars' place 'the book of the vision' around the fall of Nineveh (612 BC, possibly c. 615 BC); other settings listed without holders (c. 630 BC; after the fall of Assyria; exilic or postexilic; Maccabean); Josephus places Nahum under Jotham. The page does not mention a post-612 liturgical reshaping; the position is corrected to what the survey reports.",
+   "records": [
+    "Nah"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Prayer of Manasseh'). Most scholars: Greek, a minority a Semitic original; most date it to the 2nd or 1st century BC, possibly the first half of the 1st century AD, 'in any case before 70 AD'; the page notes 2 Chr 33:19 mentions a prayer but does not say the composition was made to supply it; it reports a Hebrew prayer of Manasseh at Qumran (4Q381). The purpose clause is marked as the analyst's inference.",
+   "records": [
+    "PrMan"
+   ]
+  },
+  {
+   "url": "https://bible.usccb.org/bible/1maccabees/0",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (USCCB, introduction to 1 Maccabees). The book 'was written about 100 B.C., in Hebrew, but the original has not come down to us'; the author was 'probably a Palestinian Jew'; it covers events 'from 175 to 134 B.C.' The introduction does not mention Hyrcanus' accession. Holders note updated with the USCCB's own date.",
+   "records": [
+    "1Macc"
+   ]
+  },
+  {
+   "url": "https://www.westarinstitute.org/store/dating-acts/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Westar Institute store page for R. I. Pervo, Dating Acts: Between the Evangelists and the Apologists). Pervo 'challenges the usual 80-85 C.E. date' and argues for a second-century date, citing familiarity with Josephus (c. 100) and parallels with the Pastoral Epistles and Polycarp (c. 125-130). The page gives no narrower range and no publication year; 'c. 110-120' is marked as the commonly reported figure, not stated on the page.",
+   "records": [
+    "Acts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Epistle_to_the_Hebrews",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Authorship of the Epistle to the Hebrews'). 'The consensus among most modern scholars is that the author is unknown'; Pauline authorship 'generally' rejected. Candidates: Apollos (Luther), Barnabas (Tertullian), Luke (Clement of Alexandria via Eusebius as translator of a Pauline original; Origen), Priscilla (Harnack 1900; R. Hoppin), Clement of Rome (Hippolytus, as reported, and mentioned by Origen and Clement of Alexandria). The page does not address a pre- or post-70 date, so the dating entries (scholarship[3], [4]) remain unverified.",
+   "records": [
+    "Heb"
+   ]
+  },
+  {
+   "url": "https://bible.usccb.org/bible/judith/0",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (USCCB, introduction to Judith, NABRE). Judith 'may have been written around 100 B.C.'; 'four Greek recensions'; 'no ancient Aramaic or Hebrew manuscripts have been found', despite Jerome's claim to have translated an Aramaic text. The introduction states no original language and does not give 'c. 135-78 BC'; holders note corrected.",
+   "records": [
+    "Jdt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Claudius%27_expulsion_of_Jews_from_Rome",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Wikipedia, 'Claudius' expulsion of Jews from Rome'). Window AD 41-53; Suetonius (Claudius 25.4) undated within the reign; Cassius Dio 60.6.6-7, c. AD 41, says 'he did not drive them out' (meetings banned), Slingerland treating it as a different event; Orosius gives AD 49 from a Josephus quotation not in extant manuscripts (doubted by Slingerland and Feldman); most scholars equate Acts 18:2 with Suetonius' expulsion; dating via Gallio (c. 51-52). Supports 'date and extent debated'.",
+   "records": [
+    "Acts",
+    "Rom"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Second Epistle of Peter'). Most critical scholars treat it as pseudepigraphical (R. E. Brown: pseudonymity 'more certain than that of any other NT work'); the secretary explanation goes back to Jerome and is defended by T. R. Schreiner; S. J. Kistemaker argues for one author of both letters ('very much in the minority'). Dates proposed range from c. 60 (Bigg) and the mid-60s (Green, Moo and others) to 130 (Brown) and 140-160 (J. Frey); Duff favours 80-90. Holders named from the page.",
+   "records": [
+    "2Pet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gospel_of_John",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Gospel of John'; first 100,000 characters). 'The scholarly consensus dates the writing of the gospel between AD 90-100' (not 90-110). The Johannine-community reading 'has been increasingly challenged in the 21st century' and 'the view of the gospel as a communal product of multiple editions is today in retreat'; current tendency to treat it 'as a coherent whole by a single author'; traditional attribution to John the Apostle, which 'most reject'. Positions corrected to the survey. The record's timeline was not changed by this pass.",
+   "records": [
+    "John"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lukan_authorship",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Wikipedia, 'Lukan authorship'). Luke and Acts are 'by the same author' ('both works derive from the same author'), though the page does not itself call this a consensus or name Cadbury; 'Most scholars date the composition of the combined work to around 80-90 AD', some 90-110; 'The traditional view is that the Gospel of Luke and Acts were written by the physician Luke', from Col 4:14; critical opinion 'roughly evenly divided' near the end of the 20th century. Holders amended.",
+   "records": [
+    "Acts",
+    "Luke"
+   ]
+  },
+  {
+   "url": "https://bigenc.ru/b/the-colophon-of-the-greek-book-of-esther-e18856",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (bibliographic record of E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4 (1944) 339-362). The page does not discuss the regnal year or the alternative dates; the position attributed remains the analyst's prior knowledge, as the record already states.",
+   "records": [
+    "EsthGk"
+   ]
+  },
+  {
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habakkuk",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopaedia Judaica, 2nd ed., 'Habakkuk', Y. M. Grintz and D. Briskin-Nadiv, via Encyclopedia.com). Places the prophet 'at the time of the [Chaldeans'] ascent to power' (the page's wording reads 'early seventh century b.c.e.', apparently in error for the late 7th century); 'Critical scholars now contend that he lived in the time of Jehoiakim (608-598 b.c.e.)'; Y. Kaufmann dates the prayer to Jehoiachin (597). Holders amended with the reference work actually linked.",
+   "records": [
+    "Hab"
+   ]
+  },
+  {
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hosea-book-0",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopaedia Judaica, 'Hosea, Book of', H. L. Ginsberg, via Encyclopedia.com). The book was 'produced in the kingdom of Israel and redacted, after the fall of that state, in Judah'; Judahite glosses (e.g. 1:7, 2:2a, 3:5) possibly in Hezekiah's age; the superscription is 'a late combination of the datings in Isaiah 1:1 and Amos 1:1'. Supports the position; Ginsberg added as a holder.",
+   "records": [
+    "Hos"
+   ]
+  },
+  {
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/micah",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopaedia Judaica, 'Micah', via Encyclopedia.com). It reports that 'The visions of consolation are generally attributed to the years following the Exile' (Renaud), but itself rejects that view, calling the composition history 'far from settled' and affirming 'a historical core in the eighth century'; it links 7:14-20 to the North's losses of 733 BC and gives no date for 4:1-5. The linked work does not support the position as a whole; this is now stated.",
+   "records": [
+    "Mic"
+   ]
+  },
+  {
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zechariah-2",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopaedia Judaica, 'Zechariah', via Encyclopedia.com). Chapters 1-8: dated prophecies of Darius' 2nd-4th years (520-518 BC), the prophet a younger contemporary of Haggai. Chapters 9-14: eschatological, without the prophet's name or period, with no apparent temporal connection to 1-8; the article does not date them or call them later. The first half of the position is supported; the dating of 9-14 rests on the named holders, not on this page.",
+   "records": [
+    "Zech"
+   ]
+  },
+  {
+   "url": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Book-Joel",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopedia of the Bible, 'Joel', Bible Gateway). Dates proposed range 'between the 9th cent. b.c. and the Maccabean period'; it notes that 'the majority of scholars have concluded that Joel is postexilic' but itself prefers an early date ('an earlier rather than a later date of composition is preferable'; c. 830 BC under Joash considered; 597-587 BC also mentioned). It gives no 500-350 BC window. The link supports the post-exilic majority only; noted in holders.",
+   "records": [
+    "Joel"
+   ]
+  },
+  {
+   "url": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Nahum",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Encyclopedia of the Bible, 'Nahum', Bible Gateway). 'The present writer prefers a date shortly after the fall of Thebes'; 'Perhaps it would be safe to date the prophecy before 654 b.c.'; Thebes' fall dated 668/7 BC (after W. Maier), not 663. Holders note amended.",
+   "records": [
+    "Nah"
+   ]
+  },
+  {
+   "url": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Zephaniah",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Encyclopedia of the Bible, 'Zephaniah', Bible Gateway). Josiah's reign '(640-609 b.c.)', the prophet's activity before 'the great reformation of 621 b.c.' (the article's date for the reform; the record's 622 is the other conventional figure); he 'prob. finished his course at about the same time that Jeremiah was called'.",
+   "records": [
+    "Zeph"
+   ]
+  },
+  {
+   "url": "https://new.biblegateway.com/resources/encyclopedia-of-the-bible/Book-Obadiah",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Redirects (302) to https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Book-Obadiah, which was opened: early date under Jehoram (c. 844 BC) favoured by 'most conservative scholars (Caspari, Nagelsbach, Delitzsch, Keil, Orelli, Kirkpatrick, Pusey, et al.)'; late date after 586 BC; the article does not decide. Link replaced by the redirect target; holders expanded.",
+   "records": [
+    "Obad"
+   ]
+  },
+  {
+   "url": "https://www.jewishvirtuallibrary.org/bagohi",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Jewish Virtual Library / Encyclopaedia Judaica, 'Bagohi'). The Elephantine letter to 'Bagohi, governor of Judah' is dated 408 BCE (not 407); a similar letter went to 'Delaiah and Shelemiah, sons of Sanballat, governor of Samaria'; an earlier appeal, about three years before, had gone to Johanan the high priest. The page does not itself draw the conclusion about Nehemiah's date; holders note corrected.",
+   "records": [
+    "Neh"
+   ]
+  },
+  {
+   "url": "https://yalebooks.yale.edu/9780300139754/haggai-zechariah-1-8",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (Yale University Press page, C. and E. Meyers, Haggai and Zechariah 1-8, Anchor Bible 25B). The description places the books in the return from exile and the temple's restoration but gives no compilation date (no 520 or 515 BC).",
+   "records": [
+    "Hag"
+   ]
+  },
+  {
+   "url": "https://michaelfbird.substack.com/p/dating-the-book-of-revelation-apocalypse",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (M. F. Bird, 'Word from the Bird' Substack, on dating Revelation). A date in the 90s 'remains most likely' (Irenaeus' tradition; Domitian's claims), but Bird treats 90-135 as possible (Nerva, Trajan, possibly Hadrian); the Neronian date 'has not caught on'. Holders note updated with the linked author's own view.",
+   "records": [
+    "Rev"
+   ]
+  },
+  {
+   "url": "https://www.patheos.com/blogs/euangelion/?p=12730",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (M. F. Bird, 'The Provenance of Paul's Letter to the Philippians', Euangelion, 24 April 2019). Discusses Rome ('the early 60s'), Caesarea ('the late 50s') and Ephesus ('the mid 50s CE'), Bird preferring Ephesus. The year ranges in the record (60-62, 57-59, 53-55) are not on the page; marked as the analyst's.",
+   "records": [
+    "Phil"
+   ]
+  },
+  {
+   "url": "https://bartehrman.com/?p=16962",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (M. Marina, 'When Was the Gospel of Matthew Written?', bartehrman.com, 25 Nov 2024; the site states the views are the author's, not necessarily Ehrman's). Anonymous Gospel ('Modern scholarship therefore has to leave the author anonymous', D. Burkett); after 70 because of dependence on Mark; ranges 80-90 / 80-95 (Davies and Allison: 'in all probability between A.D. 80 and 95'); no city named, Antioch mentioned as possible (Powell). Holders corrected: the page is by Marina, not Ehrman.",
+   "records": [
+    "Matt"
+   ]
+  },
+  {
+   "url": "https://ci.nii.ac.jp/ncid/BA32624178",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (CiNii catalogue record: M. Hengel, Studies in the Gospel of Mark, London: SCM, 1985, xiv+206 pp., ISBN 0334023432). Confirms the work cited; Hengel's dating (c. 69-70, Rome) and Brown's are not on the page.",
+   "records": [
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://bartehrman.com/?p=7856",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (J. Schachterle, 'Who Wrote the Gospel of Matthew: Exploring the Mystery', bartehrman.com, 15 July 2023). The Gospel 'was originally written anonymously'; 'the title was only added in the early 2nd century CE'; 'most scholars now discount' Papias' claim. The post is by Schachterle, not Ehrman; holders corrected.",
+   "records": [
+    "Matt"
+   ]
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/themelios/review/daniel-wbc-30/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (R. A. Taylor, review of J. E. Goldingay, Daniel (WBC 30), Themelios 17.2). Goldingay assumes 'a second-century date for the book', a Maccabean-period audience, and reads chs. 7-12 as pseudonymous 'quasi-prophecy'; for chs. 1-6 he sees midrash, court-tale, legend and aretalogy. The review does not mention an eastern-diaspora or Persian/early Hellenistic setting for the stories; that part is marked as unverified.",
+   "records": [
+    "Dan"
+   ]
+  },
+  {
+   "url": "https://www.jesuswalk.com/daniel/app3_early-date-of-daniel.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (R. F. Wilson, JesusWalk, 'Early date of Daniel'). Concludes that 'the Book of Daniel seems to have been written in Babylon by Daniel near the end of his life, about 530 BC', or compiled by his disciples shortly after; the last vision dated to 'the third year of Cyrus' (c. 536 BC). Holders amended to include the page's author; Steinmann and Archer are the analyst's attributions.",
+   "records": [
+    "Dan"
+   ]
+  },
+  {
+   "url": "https://themelios.thegospelcoalition.org/review/daniel-hermeneia/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Redirects (302) to https://www.thegospelcoalition.org/themelios/review/daniel-hermeneia/ (opened): D. Schibler's review of J. J. Collins, Daniel (Hermeneia), Themelios 21.1. Link replaced by the target; holders amended; the c. 167-164 BC date is not on the page.",
+   "records": [
+    "Dan"
+   ]
+  },
+  {
+   "url": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york-_1992-_vol-_3-_pp-_1030-1032/",
+   "checked": "2026-12-11",
+   "outcome": "failed",
+   "detail": "Malformed attempt by the verifying analyst (a URL not taken from the records); client error. Not cited in any record; listed for completeness.",
+   "records": []
+  },
+  {
+   "url": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-westminster-press-1976-369-pp-1595/",
+   "checked": "2026-12-11",
+   "outcome": "failed",
+   "detail": "Malformed attempt by the verifying analyst (a URL not taken from the records); client error. Not cited in any record; listed for completeness. The correct record URL was then opened.",
+   "records": []
+  },
+  {
+   "url": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york_1992/",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (J. C. VanderKam, 'Jubilees, Book of', Anchor Bible Dictionary 3, 1992, reproduced by COJS). Written in Hebrew (commonly accepted), probably by a priest, perhaps of the movement later called Essene; date 'probably between about 170 and 140 BCE', the Qumran evidence implying no later than c. 150-140 BCE; 'the entire text is preserved only in Ethiopic' (27 copies), a Latin palimpsest with over a quarter of the text, Greek lost except in citations. The record's 'c. 160-150 BC' is narrower than VanderKam's range in this article; corrected.",
+   "records": [
+    "Jub"
+   ]
+  },
+  {
+   "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/FriedEsdras.pdf",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (L. S. Fried (ed.), Was 1 Esdras First? An Investigation into the Priority and Nature of 1 Esdras, SBL, AIL 7, 2011; first 100,000 characters). Fulton and Knoppers: 1 Esdras 'contains a version of the material in 2 Chr 35-36, much of Ezra, and ch. 8 of Nehemiah in succession'; the guardsmen story (3:1-5:6) 'has no direct parallels anywhere else in the Scriptures'; one view a '(presumably) second-century translation'; Becking dates the story to the Hasmonean period; Harvey gives a terminus post quem under Ptolemy II (283-246 BC). Supports the overlap and debate; the 2nd-century date appears only as one view. Holders amended.",
+   "records": [
+    "1Esd"
+   ]
+  },
+  {
+   "url": "https://ms.fortresspress.com/downloads/9780800660505kIntro.pdf",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (introduction to R. Doran, 2 Maccabees, Hermeneia, Fortress; the author is identified from internal references). The narrative is an epitome of Jason of Cyrene, whose work 'cannot be reclaimed'; Bunge's suggestion of five volumes is called 'not convincing' (the five books are the epitomist's own statement at 2:23); written in Greek; two prefixed letters ('basic consensus', after Bickermann); Abel and Habicht date the first letter to 124 BC, D. R. Schwartz to 143 BC. Position amended accordingly.",
+   "records": [
+    "2Macc"
+   ]
+  },
+  {
+   "url": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/23-4makk-nets.pdf",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (NETS, 4 Maccabees, introduction, S. Westerholm). An 'original composition in Greek' in 'a highly rhetorical and affected Greek style'; the introduction does not discuss Josephan authorship, genre labels (diatribe, epideictic) or a date of composition. The position is not supported by this page beyond Greek composition; holders amended.",
+   "records": [
+    "4Macc"
+   ]
+  },
+  {
+   "url": "https://cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (B. Nongbri, 'The Use and Abuse of P52: Papyrological Pitfalls in the Dating of the Fourth Gospel', HTR 98.1, 2005, 23-48). Abstract: 'we as critical readers of the New Testament often use ... P52 ... in inappropriate ways, and we should stop doing so'. The specific terminus and range are not in the visible text.",
+   "records": [
+    "John"
+   ]
+  },
+  {
+   "url": "https://orion-bibliography.huji.ac.il/orion_editor/node/112178",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Orion bibliography: M. Orian, 'The Date of III Maccabees: Additional Support for the Roman Period', Scripta Classica Israelica 36, 2017, 45-54). Abstract: the date has long been debated between the Hellenistic period in Egypt and the Roman period; Orian argues for composition 'not too long after the inauguration of the Herodian Temple in Jerusalem'; calls it an 'Alexandrian composition'. Holders amended with the author's name.",
+   "records": [
+    "3Macc"
+   ]
+  },
+  {
+   "url": "https://ccel.org/ccel/schaff/encyc/encyc06/htm/iii.lvii.xxiv.htm",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (Schaff-Herzog Encyclopaedia, 'Joel', W. Volck, with a note by J. F. McCurdy). Volck places Joel 'in the reign of Joash between 875 and 845 B.C.'; McCurdy notes Joash reigned 836-797 BC and that 'recent critics almost unanimously place it in the fourth century B.C.'. Holders amended with the named holder on the page.",
+   "records": [
+    "Joel"
+   ]
+  },
+  {
+   "url": "https://www.galaxie.com/article/bsac54-216-02",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (W. R. Betteridge, 'A Sketch of the History of the Book of Zechariah', Bibliotheca Sacra 54:216, Oct 1897, 634ff.; visible portion). Reports J. Mede's view that chs. 9-14 were 'before the Captivity', linked to Matthew's citation of Zech 11:13 as Jeremiah's, followed by Hammond, Kidder, Whiston, Newcome and Flugge. An 8th-century prophet is not mentioned in the visible text; noted.",
+   "records": [
+    "Zech"
+   ]
+  },
+  {
+   "url": "https://search.worldcat.org/title/4835387",
+   "checked": "2026-12-11",
+   "outcome": "partial",
+   "detail": "Opened (WorldCat: D. Winston, The Wisdom of Solomon: A New Translation with Introduction and Commentary, Anchor Bible, Garden City: Doubleday, 1979). Confirms the work; the dating to Gaius Caligula remains the analyst's prior knowledge, as the record says.",
+   "records": [
+    "Wis"
+   ]
+  },
+  {
+   "url": "https://bestcommentaries.com/book/17794",
+   "checked": "2026-12-11",
+   "outcome": "corrected",
+   "detail": "Opened (BestCommentaries: J. G. Crossley, The Date of Mark's Gospel: Insight from the Law in Earliest Christianity, T&T Clark, LNTS, 2004). The description says Mark 'dates from sometime between the late 30s and early 40s CE' and 'could not have been later than the mid-40s'. The exact range is now confirmed and stated.",
+   "records": [
+    "Mark"
+   ]
+  },
+  {
+   "url": "https://biblia.com/books/icc-james/p%2028",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Biblia preview of the ICC commentary on James, by Allison per the blurb). The commentary 'adopts the thesis that James is a pseudepigraphon'; 'not all of the arguments ... have merit' but some 'taken together, tip the scale'; dating opinion 'remarkably diverse' (list truncated). Supports the position; the 2013 date is not on the page.",
+   "records": [
+    "Jas"
+   ]
+  },
+  {
+   "url": "https://search.biblegateway.com/resources/asbury-bible-commentary/i-author-date-and-composition-1",
+   "checked": "2026-12-11",
+   "outcome": "confirmed",
+   "detail": "Opened (Asbury Bible Commentary, Hosea, 'Author, Date, and Composition', Bible Gateway). Author Hosea son of Beeri ('most OT scholars are agreed'); northern kingdom, latter half of the 8th century, spoken c. 755-725 BC; oral delivery then transcription by the prophet or a disciple; bulk written before his death with only minor later editing. Supports the position.",
+   "records": [
+    "Hos"
+   ]
+  }
+ ]
+}

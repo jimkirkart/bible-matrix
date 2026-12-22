@@ -1,0 +1,888 @@
+[
+{
+"id": "Nah.1.1a",
+"ref": "Nah.1.1",
+"end": "Nah.1.1",
+"heb": "מַשָּׂא נִינְוֵה סֵפֶר חֲזוֹן נַחוּם הָאֶלְקֹשִׁי",
+"gloss": "Burden of Nineveh. Book of the vision of Nahum the Elkoshite.",
+"claim": "The superscription states that what follows is a burden (oracle) concerning Nineveh and the written book of the vision of Nahum the Elkoshite.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "verbless heading naming genre, subject and author"
+},
+"setting": "heading of the book; no date given",
+"metaCandidate": "Location of Elkosh (unidentified); Nineveh as Assyrian capital",
+"keyTerms": [
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden, oracle"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "חָזוֹן",
+"gloss": "vision"
+}
+]
+},
+{
+"id": "Nah.1.2a",
+"ref": "Nah.1.2",
+"end": "Nah.1.3",
+"heb": "אֵל קַנּוֹא וְנֹקֵם יְהוָה נֹקֵם יְהוָה וּבַעַל חֵמָה נֹקֵם יְהוָה … יְהֹוָה אֶרֶךְ אַפַּיִם וגדול־כֹּחַ וְנַקֵּה לֹא יְנַקֶּה",
+"gloss": "A jealous and avenging God is YHWH; avenging is YHWH and a master of wrath; avenging is YHWH to his adversaries … YHWH is long of anger and great of power, and clearing he will not clear",
+"claim": "The prophet declares that YHWH is a jealous and avenging God who keeps wrath for his enemies, is slow to anger and great in power, and will by no means leave the guilty unpunished.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "participial predications of YHWH in parallel cola; opening of an alphabetic acrostic (aleph, beth ...)"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"links": [
+{
+"ref": "Exod.34.7",
+"type": "formula",
+"note": "shares וְנַקֵּה לֹא יְנַקֶּה and אֶרֶךְ אַפַּיִם (Exod.34.6)",
+"to": [
+"Exod.34.6a"
+]
+},
+{
+"ref": "Josh.24.19",
+"type": "repetition",
+"note": "shares the spelling אֵל קַנּוֹא",
+"to": [
+"Josh.24.19a"
+]
+}
+],
+"flag": {
+"reason": "Acrostic in 1.2-8 is partial and broken; the strophe boundaries are uncertain"
+},
+"keyTerms": [
+{
+"lemma": "קַנּוֹא",
+"gloss": "jealous"
+},
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+},
+{
+"lemma": "אֶרֶךְ אַפַּיִם",
+"gloss": "long of anger"
+},
+{
+"lemma": "נָקָה",
+"gloss": "clear, acquit"
+}
+]
+},
+{
+"id": "Nah.1.3a",
+"ref": "Nah.1.3",
+"end": "Nah.1.6",
+"heb": "יְהוָה בְּסוּפָה וּבִשְׂעָרָה דַּרְכּוֹ וְעָנָן אֲבַק רַגְלָיו … גּוֹעֵר בַּיָּם וַיַּבְּשֵׁהוּ … לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד וּמִי יָקוּם בַּחֲרוֹן",
+"gloss": "YHWH: in whirlwind and storm is his way, and cloud is the dust of his feet … rebuking the sea and he dried it … Before his indignation who can stand, and who can rise in the burning of his anger?",
+"claim": "The prophet describes YHWH's way in storm and cloud, his rebuke that dries sea and rivers, withers Bashan, Carmel and Lebanon, makes mountains quake and the earth heave, and asks who can stand before his wrath, which pours out like fire.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "theophany description in parallel cola with rhetorical question"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"keyTerms": [
+{
+"lemma": "סוּפָה",
+"gloss": "storm-wind"
+},
+{
+"lemma": "גָּעַר",
+"gloss": "rebuke"
+},
+{
+"lemma": "זַעַם",
+"gloss": "indignation"
+},
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Nah.1.7a",
+"ref": "Nah.1.7",
+"end": "Nah.1.8",
+"heb": "טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ … וּבְשֶׁטֶף עֹבֵר כָּלָה יַעֲשֶׂה מְקוֹמָהּ וְאֹיְבָיו יְרַדֶּף־חֹשֶׁךְ",
+"gloss": "Good is YHWH, for a stronghold in the day of distress, and knowing those taking refuge in him … and with an overflowing flood he will make a full end of her place, and his enemies darkness will pursue",
+"claim": "The prophet declares that YHWH is good, a stronghold in the day of trouble, who knows those who take refuge in him, and that he will make a full end of 'her place' with a flood while darkness pursues his enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "participial predications and parallel cola within the acrostic"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"ambiguity": "'Her place' (מְקוֹמָהּ) has no antecedent in the immediate text; Nineveh of 1.1 is the nearest named feminine referent",
+"keyTerms": [
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "מָעוֹז",
+"gloss": "stronghold"
+},
+{
+"lemma": "חָסָה",
+"gloss": "take refuge"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "full end"
+}
+]
+},
+{
+"id": "Nah.1.9a",
+"ref": "Nah.1.9",
+"end": "Nah.1.11",
+"heb": "מַה־תְּחַשְּׁבוּן אֶל־יְהוָה כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה … מִמֵּךְ יָצָא חֹשֵׁב עַל־יְהוָה רָעָה יֹעֵץ בְּלִיָּעַל",
+"gloss": "What do you devise against YHWH? A full end he is making; distress will not rise twice … From you went out one devising evil against YHWH, a counsellor of worthlessness",
+"claim": "The prophet asks what is plotted against YHWH, declares that he makes a full end so that trouble will not arise twice, and says that from the addressed city came one who plotted evil against YHWH, a counsellor of belial.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "unnamed plural, then feminine-singular addressee",
+"evaluations": [
+{
+"evaluator": "Nahum",
+"of": "the one who went out from the city",
+"ref": "Nah.1.11",
+"note": "one devising evil against YHWH, counsellor of belial"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic disputation",
+"criterion": "rhetorical question addressed to second persons, followed by assertion"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"ambiguity": "The 2mp addressees of 1.9 and the 2fs city of 1.11 are not named",
+"flag": {
+"reason": "Nah.1.10 is syntactically obscure (thorns, drunkards, stubble); rendering uncertain"
+},
+"keyTerms": [
+{
+"lemma": "חָשַׁב",
+"gloss": "devise"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "full end"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+}
+]
+},
+{
+"id": "Nah.1.12a",
+"ref": "Nah.1.12",
+"end": "Nah.1.13",
+"heb": "כֹּה אָמַר יְהוָה אִם־שְׁלֵמִים וְכֵן רַבִּים וְכֵן נָגֹזּוּ וְעָבָר וְעִנִּתִךְ לֹא אֲעַנֵּךְ עוֹד … וְעַתָּה אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ וּמוֹסְרֹתַיִךְ אֲנַתֵּק",
+"gloss": "Thus said YHWH: Though they are whole and likewise many, likewise they will be cut down and pass away; and I afflicted you, I will not afflict you again. And now I will break his yoke from upon you, and your bonds I will tear off",
+"claim": "YHWH declares that, however strong and numerous the oppressors are, they will be cut off, and that he who afflicted the addressee will afflict her no more, but will break the oppressor's yoke and bonds from her.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Nahum"
+},
+"addressee": "a feminine-singular addressee (unnamed)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "כֹּה אָמַר יְהוָה followed by first-person divine speech"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"ambiguity": "The afflicted 2fs addressee is unnamed; context (Nah.2.1) points to Judah",
+"flag": {
+"reason": "אִם־שְׁלֵמִים וְכֵן רַבִּים is difficult; the rendering 'though whole and many' is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "מוֹט",
+"gloss": "yoke-bar"
+},
+{
+"lemma": "שָׁבַר",
+"gloss": "break"
+}
+]
+},
+{
+"id": "Nah.1.14a",
+"ref": "Nah.1.14",
+"end": "Nah.1.14",
+"heb": "וְצִוָּה עָלֶיךָ יְהוָה לֹא־יִזָּרַע מִשִּׁמְךָ עוֹד מִבֵּית אֱלֹהֶיךָ אַכְרִית פֶּסֶל וּמַסֵּכָה אָשִׂים קִבְרֶךָ כִּי קַלּוֹתָ",
+"gloss": "And YHWH has commanded concerning you: no more will any of your name be sown; from the house of your gods I will cut off carved image and cast image; I will make your grave, for you are worthless",
+"claim": "YHWH commands that the addressee's name will have no more descendants, that he will cut off images from the house of his gods and make his grave, giving as reason that he is contemptible.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Nahum"
+},
+"addressee": "a masculine-singular addressee (unnamed ruler)",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the addressee (ruler of Nineveh implied)",
+"ref": "Nah.1.14",
+"note": "קַלּוֹתָ: you are worthless/contemptible"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "third-person report of YHWH's command shifting to first-person verdict with כִּי reason clause"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"ambiguity": "The 2ms addressee is not named; the house of 'your gods' implies the Assyrian ruler",
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "cast image"
+},
+{
+"lemma": "קָלַל",
+"gloss": "be contemptible"
+},
+{
+"lemma": "קֶבֶר",
+"gloss": "grave"
+}
+]
+},
+{
+"id": "Nah.2.1a",
+"ref": "Nah.2.1",
+"end": "Nah.2.1",
+"heb": "הִנֵּה עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם חָגִּי יְהוּדָה חַגַּיִךְ שַׁלְּמִי נְדָרָיִךְ כִּי לֹא יוֹסִיף עוֹד לעבור־בָּךְ בְּלִיַּעַל כֻּלֹּה נִכְרָת",
+"gloss": "Behold, on the mountains the feet of one bringing good news, announcing peace! Celebrate, Judah, your feasts; fulfil your vows, for no more again will the worthless one pass through you; all of him is cut off",
+"claim": "The prophet announces a herald of peace on the mountains and calls Judah to keep its feasts and pay its vows, because belial will no longer pass through it, being wholly cut off.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "Judah",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "herald announcement",
+"criterion": "הִנֵּה with participles followed by imperatives to Judah"
+},
+"setting": "Nineveh oracle; Judah addressed as the party relieved by Nineveh's fall",
+"links": [
+{
+"ref": "Isa.52.7",
+"type": "repetition",
+"note": "shares עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם",
+"to": [
+"Isa.52.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּשַׂר",
+"gloss": "bring news"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+}
+]
+},
+{
+"id": "Nah.2.2a",
+"ref": "Nah.2.2",
+"end": "Nah.2.3",
+"heb": "עָלָה מֵפִיץ עַל־פָּנַיִךְ נָצוֹר … כִּי שָׁב יְהוָה אֶת־גְּאוֹן יַעֲקֹב כִּגְאוֹן",
+"gloss": "A scatterer has come up against your face; guard the rampart … For YHWH is restoring the majesty of Jacob as the majesty of Israel",
+"claim": "The prophet tells the city that a scatterer has come up against it and ironically bids it man its defences, because YHWH is restoring the pride of Jacob, which plunderers had laid waste.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "the besieged city (feminine singular)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "battle oracle",
+"criterion": "imperatives to defenders with כִּי reason clause"
+},
+"setting": "assault on Nineveh",
+"ambiguity": "The 2fs addressee of 2.2 is unnamed; Nineveh is named at 2.9",
+"keyTerms": [
+{
+"lemma": "מֵפִיץ",
+"gloss": "scatterer"
+},
+{
+"lemma": "גָּאוֹן",
+"gloss": "majesty"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "restore"
+}
+]
+},
+{
+"id": "Nah.2.4a",
+"ref": "Nah.2.4",
+"end": "Nah.2.6",
+"heb": "מָגֵן גִּבֹּרֵיהוּ מְאָדָּם אַנְשֵׁי־חַיִל … בַּחוּצוֹת יִתְהוֹלְלוּ הָרֶכֶב יִשְׁתַּקְשְׁקוּן … יִזְכֹּר אַדִּירָיו יִכָּשְׁלוּ בהלכותם",
+"gloss": "The shield of his warriors is reddened, men of valour clad in scarlet … in the streets the chariots rage, they rush to and fro in the squares … he remembers his nobles; they stumble in their going",
+"claim": "The prophet describes the attacking warriors with red shields and scarlet dress, chariots flashing like torches and lightning in the streets, and nobles stumbling as they hasten to the wall where the mantelet is set up.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "battle description",
+"criterion": "asyndetic participial and imperfect clauses depicting an assault"
+},
+"setting": "assault on Nineveh",
+"metaCandidate": "Neo-Babylonian/Median assault on Nineveh 612 BCE (Babylonian Chronicle)",
+"ambiguity": "Whose nobles (2.6) and whose warriors (2.4) is not stated: attacker or defender",
+"flag": {
+"reason": "Rare words פְּלָדוֹת and הָרְעָלוּ (2.4) and ketiv בהלכותם; rendering uncertain"
+},
+"keyTerms": [
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "warrior"
+},
+{
+"lemma": "חוֹמָה",
+"gloss": "wall"
+}
+]
+},
+{
+"id": "Nah.2.7a",
+"ref": "Nah.2.7",
+"end": "Nah.2.9",
+"heb": "שַׁעֲרֵי הַנְּהָרוֹת נִפְתָּחוּ וְהַהֵיכָל נָמוֹג … וְנִינְוֵה כִבְרֵכַת־מַיִם מִימֵי הִיא וְהֵמָּה נָסִים",
+"gloss": "The gates of the rivers are opened and the palace melts … and Nineveh is like a pool of water all her days, and they are fleeing",
+"claim": "The prophet describes the river gates opened, the palace dissolving, the city's deportation and her maids moaning, and Nineveh like a draining pool whose people flee though bidden to stand.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "hearers of the oracle",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "battle description",
+"criterion": "short asyndetic clauses with simile"
+},
+"setting": "fall of Nineveh",
+"metaCandidate": "Nineveh's river gates and waterworks (Khosr river; Sennacherib's canals); Babylonian Chronicle on 612",
+"flag": {
+"reason": "וְהֻצַּב (2.8) is obscure: verb ('it is decreed') or a name; rendering uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נָהָר",
+"gloss": "river"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "palace"
+},
+{
+"lemma": "נוּס",
+"gloss": "flee"
+}
+]
+},
+{
+"id": "Nah.2.10a",
+"ref": "Nah.2.10",
+"end": "Nah.2.11",
+"heb": "בֹּזּוּ כֶסֶף בֹּזּוּ זָהָב וְאֵין קֵצֶה לַתְּכוּנָה כָּבֹד מִכֹּל כְּלִי חֶמְדָּה … בּוּקָה וּמְבוּקָה וּמְבֻלָּקָה",
+"gloss": "Plunder silver, plunder gold, and there is no end to the store, wealth from every precious vessel … emptiness and voidness and desolation",
+"claim": "The prophet calls for the plunder of Nineveh's silver and gold, endless treasure, and describes the city emptied and its people with melting hearts and trembling knees.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "the plunderers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "battle oracle",
+"criterion": "imperatives followed by assonant triad בּוּקָה וּמְבוּקָה וּמְבֻלָּקָה"
+},
+"setting": "fall of Nineveh",
+"keyTerms": [
+{
+"lemma": "בָּזַז",
+"gloss": "plunder"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Nah.2.12a",
+"ref": "Nah.2.12",
+"end": "Nah.2.13",
+"heb": "אַיֵּה מְעוֹן אֲרָיוֹת וּמִרְעֶה הוּא לַכְּפִרִים … אַרְיֵה טֹרֵף בְּדֵי גֹרוֹתָיו",
+"gloss": "Where is the den of lions and the feeding place of the young lions … the lion tearing enough for his cubs and strangling for his lionesses",
+"claim": "The prophet taunts Nineveh as a lion's den that was filled with torn prey, asking where it now is.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "Nineveh (implied)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "taunt",
+"criterion": "rhetorical question with extended animal metaphor"
+},
+"setting": "fall of Nineveh",
+"keyTerms": [
+{
+"lemma": "אַרְיֵה",
+"gloss": "lion"
+},
+{
+"lemma": "טֶרֶף",
+"gloss": "prey"
+},
+{
+"lemma": "מְעוֹן",
+"gloss": "den"
+}
+]
+},
+{
+"id": "Nah.2.14a",
+"ref": "Nah.2.14",
+"end": "Nah.2.14",
+"heb": "הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת וְהִבְעַרְתִּי בֶעָשָׁן רִכְבָּהּ וּכְפִירַיִךְ תֹּאכַל חָרֶב וְהִכְרַתִּי מֵאֶרֶץ טַרְפֵּךְ וְלֹא־יִשָּׁמַע עוֹד קוֹל מַלְאָכֵכֵה",
+"gloss": "Behold I am against you, utterance of YHWH of hosts, and I will burn her chariots in smoke, and the sword will devour your young lions, and I will cut off from the land your prey, and no more will be heard the voice of your messengers",
+"claim": "YHWH of hosts declares that he is against the city, will burn her chariots, give her young lions to the sword, cut off her prey, and silence her messengers.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Nahum"
+},
+"addressee": "Nineveh (feminine singular)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "challenge formula הִנְנִי אֵלַיִךְ with נְאֻם יְהוָה צְבָאוֹת"
+},
+"setting": "against Nineveh",
+"links": [
+{
+"ref": "Nah.3.5",
+"type": "formula",
+"note": "shares הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת",
+"to": [
+"Nah.3.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הִנְנִי אֵלַיִךְ",
+"gloss": "behold I am against you"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+},
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+}
+]
+},
+{
+"id": "Nah.3.1a",
+"ref": "Nah.3.1",
+"end": "Nah.3.3",
+"heb": "הוֹי עִיר דָּמִים כֻּלָּהּ כַּחַשׁ פֶּרֶק מְלֵאָה לֹא יָמִישׁ טָרֶף … חֲנִית וְרֹב חָלָל וְכֹבֶד פָּגֶר",
+"gloss": "Woe, city of bloodshed, all of it deceit, full of plunder; prey does not depart … and a multitude of slain and a mass of corpses, and no end to the bodies",
+"claim": "The prophet pronounces woe on the city of blood, full of lies and plunder, and depicts the noise of whips, wheels, horses and chariots and the endless corpses of the battle.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "the city (Nineveh implied)",
+"evaluations": [
+{
+"evaluator": "Nahum",
+"of": "the city",
+"ref": "Nah.3.1",
+"note": "city of bloodshed, full of deceit and plunder"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "הוֹי with appositional description followed by battle catalogue"
+},
+"setting": "against Nineveh",
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "כַּחַשׁ",
+"gloss": "deceit"
+},
+{
+"lemma": "חָלָל",
+"gloss": "slain"
+}
+]
+},
+{
+"id": "Nah.3.4a",
+"ref": "Nah.3.4",
+"end": "Nah.3.7",
+"heb": "מֵרֹב זְנוּנֵי זוֹנָה טוֹבַת חֵן בַּעֲלַת כְּשָׁפִים הַמֹּכֶרֶת גּוֹיִם בִּזְנוּנֶיהָ וּמִשְׁפָּחוֹת בִּכְשָׁפֶיהָ … הִנְנִי אֵלַיִךְ נְאֻם יְהוָה … וְאָמַר שָׁדְּדָה נִינְוֵה מִי יָנוּד לָהּ",
+"gloss": "Because of the many harlotries of the harlot, good of grace, mistress of sorceries, who sells nations by her harlotries and clans by her sorceries … Behold I am against you, utterance of YHWH of hosts … Nineveh is devastated; who will grieve for her?",
+"claim": "YHWH of hosts declares that because of the city's harlotries and sorceries, by which she sold nations, he will expose her shame to the nations, cast filth on her and make her a spectacle, so that all who see her will say Nineveh is devastated, with none to mourn.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Nahum"
+},
+"addressee": "Nineveh",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Nineveh",
+"ref": "Nah.3.4",
+"note": "harlot, mistress of sorceries, selling nations"
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "מִן causal phrase followed by challenge formula and first-person verdicts"
+},
+"setting": "against Nineveh",
+"links": [
+{
+"ref": "Nah.2.14",
+"type": "formula",
+"note": "shares הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת",
+"to": [
+"Nah.2.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זְנוּנִים",
+"gloss": "harlotries"
+},
+{
+"lemma": "כֶּשֶׁף",
+"gloss": "sorcery"
+},
+{
+"lemma": "קָלוֹן",
+"gloss": "shame"
+},
+{
+"lemma": "שָׁדַד",
+"gloss": "devastate"
+}
+]
+},
+{
+"id": "Nah.3.8a",
+"ref": "Nah.3.8",
+"end": "Nah.3.11",
+"heb": "הֲתֵיטְבִי מִנֹּא אָמוֹן הַיֹּשְׁבָה בַּיְאֹרִים … גַּם־הִיא לַגֹּלָה הָלְכָה בַשֶּׁבִי … גַּם־אַתְּ תִּשְׁכְּרִי תְּהִי",
+"gloss": "Are you better than No-Amon, who sat by the Nile channels … She too went into exile, into captivity … You too will be drunk",
+"claim": "The prophet asks Nineveh whether she is better than No-Amon, which had water as its wall and Cush, Egypt, Put and Libya as help, yet went into exile with infants dashed and nobles chained, and declares that Nineveh too will become drunk and seek refuge.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "Nineveh",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "taunt",
+"criterion": "rhetorical comparison question with historical precedent and גַּם parallels"
+},
+"setting": "against Nineveh; recalls the fall of No-Amon",
+"priority": {
+"kind": "ranking",
+"heb": "הֲתֵיטְבִי מִנֹּא אָמוֹן",
+"note": "the text compares Nineveh with No-Amon and denies that she is better"
+},
+"metaCandidate": "Assyrian sack of Thebes (No-Amon) c. 663 BCE in Ashurbanipal's annals; Cush, Put and Libyans as Egyptian allies",
+"keyTerms": [
+{
+"lemma": "נֹא אָמוֹן",
+"gloss": "No-Amon (Thebes)"
+},
+{
+"lemma": "גּוֹלָה",
+"gloss": "exile"
+},
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+}
+]
+},
+{
+"id": "Nah.3.12a",
+"ref": "Nah.3.12",
+"end": "Nah.3.15",
+"heb": "כָּל־מִבְצָרַיִךְ תְּאֵנִים עִם־בִּכּוּרִים … הִנֵּה עַמֵּךְ נָשִׁים … מֵי מָצוֹר שַׁאֲבִי־לָךְ … שָׁם תֹּאכְלֵךְ אֵשׁ תַּכְרִיתֵךְ חֶרֶב",
+"gloss": "All your fortresses are fig trees with first-ripe figs … behold your people are women in your midst … draw water for the siege … there fire will devour you, sword will cut you off",
+"claim": "The prophet tells Nineveh that her fortresses will fall like ripe figs, her troops are like women, her gates open to enemies, and that though she prepares for siege, fire and sword will consume her.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "Nineveh",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "taunt",
+"criterion": "similes and ironic imperatives to prepare for siege"
+},
+"setting": "against Nineveh",
+"metaCandidate": "Burn layers and blocked gates at Nineveh (Halzi gate) from 612 BCE",
+"keyTerms": [
+{
+"lemma": "מִבְצָר",
+"gloss": "fortress"
+},
+{
+"lemma": "מָצוֹר",
+"gloss": "siege"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Nah.3.15a",
+"ref": "Nah.3.15",
+"end": "Nah.3.17",
+"heb": "הִתְכַּבֵּד כַּיֶּלֶק הִתְכַּבְּדִי כָּאַרְבֶּה … הִרְבֵּית רֹכְלַיִךְ מִכּוֹכְבֵי הַשָּׁמָיִם … מִנְּזָרַיִךְ כָּאַרְבֶּה וְטַפְסְרַיִךְ כְּגוֹב",
+"gloss": "multiply like the locust, multiply like the swarming locust … You increased your merchants more than the stars of the heavens … your guards are like the locust and your scribes like a swarm of locusts",
+"claim": "The prophet compares Nineveh's merchants, guards and officials to locusts that multiply beyond the stars but fly away when the sun rises, leaving no trace.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "Nineveh",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "taunt",
+"criterion": "extended locust simile with ironic imperatives"
+},
+"setting": "against Nineveh",
+"priority": {
+"kind": "ranking",
+"heb": "הִרְבֵּית רֹכְלַיִךְ מִכּוֹכְבֵי הַשָּׁמָיִם",
+"note": "merchants multiplied more than the stars of heaven"
+},
+"flag": {
+"reason": "מִנְּזָרַיִךְ and טַפְסְרַיִךְ are rare (the latter a loanword); rendering uncertain"
+},
+"keyTerms": [
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+},
+{
+"lemma": "רֹכֵל",
+"gloss": "merchant"
+},
+{
+"lemma": "טִפְסָר",
+"gloss": "official"
+}
+]
+},
+{
+"id": "Nah.3.18a",
+"ref": "Nah.3.18",
+"end": "Nah.3.19",
+"heb": "נָמוּ רֹעֶיךָ מֶלֶךְ אַשּׁוּר יִשְׁכְּנוּ … אֵין־כֵּהָה לְשִׁבְרֶךָ נַחְלָה מַכָּתֶךָ כֹּל שֹׁמְעֵי שִׁמְעֲךָ תָּקְעוּ כַף עָלֶיךָ כִּי עַל־מִי לֹא־עָבְרָה רָעָתְךָ תָּמִיד",
+"gloss": "Your shepherds slumber, king of Assyria … There is no relief for your fracture; your wound is grievous; all who hear the report of you clap the hand over you, for upon whom has your evil not passed continually?",
+"claim": "The prophet tells the king of Assyria that his shepherds sleep, his people are scattered on the mountains, his wound is incurable, and all who hear of it clap their hands, because all had suffered his continual evil.",
+"speaker": {
+"type": "prophet",
+"name": "Nahum",
+"mediator": null
+},
+"addressee": "the king of Assyria",
+"evaluations": [
+{
+"evaluator": "Nahum",
+"of": "the king of Assyria",
+"ref": "Nah.3.19",
+"note": "his evil passed continually over all"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "dirge-taunt",
+"criterion": "direct address to the king with כִּי reason clause"
+},
+"setting": "end of the Assyrian king and people",
+"metaCandidate": "End of the Assyrian empire 612-609 BCE (Babylonian Chronicle)",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ אַשּׁוּר",
+"gloss": "king of Assyria"
+},
+{
+"lemma": "שֶׁבֶר",
+"gloss": "fracture"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+}
+]
+}
+]

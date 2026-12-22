@@ -1,0 +1,82 @@
+{
+ "unit": "Phil-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Phil.1.1a",
+   "field": "claim",
+   "value": "Paul and Timothy, calling themselves slaves of Christ Jesus, greet all the saints in Philippi together with overseers and servants (διάκονοι), with grace and peace from God the Father and the Lord Jesus Christ.",
+   "reason": "The claim rendered διακόνοις as 'deacons' while the gloss and key terms render it 'servants'; the claim now uses the entry's own rendering and cites the Greek word."
+  },
+  {
+   "op": "set",
+   "id": "Phil.1.19a",
+   "field": "ambiguity",
+   "value": "σωτηρία (1:19) may denote Paul's deliverance from his present bonds or salvation in the wider sense; the same noun in 1:28 is rendered 'salvation'.",
+   "reason": "The text does not specify which sense of σωτηρία is meant, and the entry rendered it 'deliverance' without disclosing the alternative."
+  },
+  {
+   "op": "set",
+   "id": "Phil.1.27a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Paul",
+     "of": "the opponents",
+     "ref": "Phil.1.28",
+     "note": "ἥτις ἐστὶν αὐτοῖς ἔνδειξις ἀπωλείας: a sign of destruction to them (the antecedent of ἥτις is not specified)"
+    }
+   ],
+   "reason": "The note resolved the antecedent of ἥτις as the opponents' opposition, whereas the text leaves it unspecified and the entry's ambiguity field says so; the note now quotes the text and keeps the question open."
+  },
+  {
+   "op": "set",
+   "id": "Phil.2.12a",
+   "field": "gloss",
+   "value": "now much more in my absence, with fear and trembling work out your own salvation, for it is God who works in you both the willing and the working for the good pleasure",
+   "reason": "ὑπὲρ τῆς εὐδοκίας carries no possessive; the gloss supplied 'his'."
+  },
+  {
+   "op": "set",
+   "id": "Phil.2.12a",
+   "field": "claim",
+   "value": "Paul commands them, obedient as always and much more in his absence, to work out their own salvation with fear and trembling, because God is the one working in them both to will and to work for (his) good pleasure.",
+   "reason": "ὑπὲρ τῆς εὐδοκίας carries no possessive; the supplied 'his' is now marked as supplied."
+  },
+  {
+   "op": "set",
+   "id": "Phil.2.12a",
+   "field": "ambiguity",
+   "value": "ὑπὲρ τῆς εὐδοκίας (2:13) has no possessive: the good pleasure may be God's or the readers' goodwill.",
+   "reason": "The alternative reference of εὐδοκία was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Phil.2.14a",
+   "field": "ambiguity",
+   "value": "λόγον ζωῆς ἐπέχοντες (2:16) may mean 'holding fast' or 'holding forth' the word of life.",
+   "reason": "The claim renders ἐπέχοντες 'holding fast' without disclosing the alternative sense 'holding forth'."
+  },
+  {
+   "op": "nochange",
+   "id": "Phil.2.7",
+   "finding": "Verse-boundary difference between SBLGNT 2:7 and the ASV display line of 2:8.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "renote",
+   "id": "Phil.2.14a",
+   "ref": "Deut.32.5",
+   "note": "τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης (Phil 2:15) ~ MT מוּמָם דּוֹר עִקֵּשׁ וּפְתַלְתֹּל (Deut 32:5): blemish and a crooked, twisted generation; Philippians applies the phrase with ἄμωμα ('without blemish'). Unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form μωμητά, which stands in neither the Philippians text nor the Hebrew of Deut 32:5; it now quotes the actual forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Phil.4.1a",
+   "ref": "Ps.69.29",
+   "note": "ἐν βίβλῳ ζωῆς (Phil 4:3) ~ MT מִסֵּפֶר חַיִּים (Ps 69:29): the book of life (Hebrew 'of the living'). Unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form ἐκ βίβλου ζώντων, which stands in neither passage as held in the matrix; it now quotes only the forms printed in both."
+  }
+ ],
+ "unitemised": []
+}

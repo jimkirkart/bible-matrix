@@ -1,0 +1,6259 @@
+[
+ {
+  "id": "Josh.1.1a",
+  "ref": "Josh.1.1",
+  "end": "Josh.1.2",
+  "heb": "וַיְהִי אַחֲרֵי מוֹת מֹשֶׁה עֶבֶד יְהוָה וַיֹּאמֶר יְהוָה אֶל־יְהוֹשֻׁעַ בִּן־נוּן מְשָׁרֵת מֹשֶׁה … מֹשֶׁה עַבְדִּי מֵת וְעַתָּה קוּם עֲבֹר אֶת־הַיַּרְדֵּן הַזֶּה",
+  "gloss": "And it was after the death of Moses, servant of YHWH, and YHWH said to Joshua son of Nun, attendant of Moses … Moses my servant is dead; and now, arise, cross this Jordan",
+  "claim": "The narrator states that after Moses' death YHWH spoke to Joshua; YHWH declares Moses dead and commands Joshua and all the people to cross the Jordan to the land He is giving to the sons of Israel.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Moses",
+    "ref": "Josh.1.1",
+    "note": "called 'servant of YHWH' (עֶבֶד יְהוָה)"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.1.1",
+    "note": "called 'attendant of Moses' (מְשָׁרֵת מֹשֶׁה)"
+   },
+   {
+    "evaluator": "God",
+    "of": "Moses",
+    "ref": "Josh.1.2",
+    "note": "YHWH calls him 'my servant' (עַבְדִּי)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "succession",
+   "land",
+   "jordan"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עֶבֶד",
+    "gloss": "servant"
+   },
+   {
+    "lemma": "עָבַר",
+    "gloss": "cross"
+   },
+   {
+    "lemma": "נָתַן",
+    "gloss": "give"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "After the death of Moses, east of the Jordan; opening of the book.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.34.5",
+    "type": "back_reference",
+    "note": "Moses' death: מֹשֶׁה עֶבֶד־יְהוָה; Josh 1.1 opens אַחֲרֵי מוֹת מֹשֶׁה עֶבֶד יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.3a",
+  "ref": "Josh.1.3",
+  "end": "Josh.1.4",
+  "heb": "כָּל־מָקוֹם אֲשֶׁר תִּדְרֹךְ כַּף־רַגְלְכֶם בּוֹ לָכֶם נְתַתִּיו כַּאֲשֶׁר דִּבַּרְתִּי אֶל־מֹשֶׁה … מֵהַמִּדְבָּר וְהַלְּבָנוֹן הַזֶּה וְעַד־הַנָּהָר הַגָּדוֹל נְהַר־פְּרָת כֹּל אֶרֶץ הַחִתִּים",
+  "gloss": "Every place on which the sole of your foot treads, to you I have given it, as I spoke to Moses … from the wilderness and this Lebanon and to the great river, the river Euphrates, all the land of the Hittites",
+  "claim": "YHWH declares that He has given Israel every place their feet tread, as He spoke to Moses, and sets the border from the wilderness and Lebanon to the Euphrates and to the Great Sea westward.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua (with plural 'you' for the people)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "land",
+   "border",
+   "promise"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָתַן",
+    "gloss": "give"
+   },
+   {
+    "lemma": "גְּבוּל",
+    "gloss": "border"
+   },
+   {
+    "lemma": "דָּרַךְ",
+    "gloss": "tread"
+   }
+  ],
+  "form": {
+   "label": "divine speech (promise)",
+   "criterion": "first-person divine perfect נְתַתִּיו within direct speech"
+  },
+  "setting": "Continuation of YHWH's address to Joshua before the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.11.24",
+    "type": "repetition",
+    "note": "near-verbatim: כָּל־הַמָּקוֹם אֲשֶׁר תִּדְרֹךְ כַּף־רַגְלְכֶם בּוֹ ... מִן־הַמִּדְבָּר וְהַלְּבָנוֹן ... נְהַר־פְּרָת"
+   },
+   {
+    "ref": "Deut.11.24",
+    "type": "back_reference",
+    "note": "explicit כַּאֲשֶׁר דִּבַּרְתִּי אֶל־מֹשֶׁה"
+   }
+  ],
+  "divergence": "LXX lacks 'all the land of the Hittites' (כֹּל אֶרֶץ הַחִתִּים) and 'this' with Lebanon (reported; unverified).",
+  "metaCandidate": "Late Bronze/Iron Age usage of 'Hatti' / 'land of the Hittites' for Syria in Hittite and Neo-Assyrian records",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Textual divergence reported from memory (LXX shorter text in 1.4); unverified."
+  }
+ },
+ {
+  "id": "Josh.1.5a",
+  "ref": "Josh.1.5",
+  "end": "Josh.1.5",
+  "heb": "לֹא־יִתְיַצֵּב אִישׁ לְפָנֶיךָ כֹּל יְמֵי חַיֶּיךָ כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ",
+  "gloss": "No man shall stand before you all the days of your life; as I was with Moses I will be with you; I will not let you drop and I will not forsake you.",
+  "claim": "YHWH declares that no one will withstand Joshua and that He will be with Joshua as He was with Moses, neither failing nor forsaking him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "presence",
+   "promise",
+   "leadership"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "הָיָה עִם",
+    "gloss": "be with"
+   },
+   {
+    "lemma": "עָזַב",
+    "gloss": "forsake"
+   },
+   {
+    "lemma": "רָפָה",
+    "gloss": "let drop"
+   }
+  ],
+  "form": {
+   "label": "divine speech (promise)",
+   "criterion": "first-person divine imperfects אֶהְיֶה / לֹא אַרְפְּךָ in direct speech"
+  },
+  "setting": "YHWH's charge to Joshua.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.31.6",
+    "type": "repetition",
+    "note": "לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ"
+   },
+   {
+    "ref": "Deut.11.25",
+    "type": "formula",
+    "note": "לֹא־יִתְיַצֵּב אִישׁ בִּפְנֵיכֶם"
+   },
+   {
+    "ref": "Josh.3.7",
+    "type": "repetition",
+    "note": "כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.6a",
+  "ref": "Josh.1.6",
+  "end": "Josh.1.6",
+  "heb": "חֲזַק וֶאֱמָץ כִּי אַתָּה תַּנְחִיל אֶת־הָעָם הַזֶּה אֶת־הָאָרֶץ אֲשֶׁר־נִשְׁבַּעְתִּי לַאֲבוֹתָם לָתֵת לָהֶם",
+  "gloss": "Be strong and courageous, for you will cause this people to inherit the land which I swore to their fathers to give to them.",
+  "claim": "YHWH commands Joshua to be strong and courageous because he will cause the people to inherit the land YHWH swore to their fathers.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "inheritance",
+   "oath",
+   "courage"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָזַק",
+    "gloss": "be strong"
+   },
+   {
+    "lemma": "אָמֵץ",
+    "gloss": "be courageous"
+   },
+   {
+    "lemma": "נָחַל",
+    "gloss": "inherit (hiphil: cause to inherit)"
+   }
+  ],
+  "form": {
+   "label": "divine exhortation",
+   "criterion": "imperatives חֲזַק וֶאֱמָץ with כִּי-clause"
+  },
+  "setting": "YHWH's charge to Joshua.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.31.7",
+    "type": "repetition",
+    "note": "חֲזַק וֶאֱמָץ כִּי אַתָּה ... תַּנְחִילֶנָּה"
+   },
+   {
+    "ref": "Deut.31.23",
+    "type": "repetition",
+    "note": "חֲזַק וֶאֱמָץ"
+   },
+   {
+    "ref": "Deut.1.8",
+    "type": "formula",
+    "note": "הָאָרֶץ אֲשֶׁר נִשְׁבַּע ... לַאֲבֹתֵיכֶם ... לָתֵת לָהֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.7a",
+  "ref": "Josh.1.7",
+  "end": "Josh.1.8",
+  "heb": "לִשְׁמֹר לַעֲשׂוֹת כְּכָל־הַתּוֹרָה אֲשֶׁר צִוְּךָ מֹשֶׁה עַבְדִּי … לֹא־יָמוּשׁ סֵפֶר הַתּוֹרָה הַזֶּה מִפִּיךָ וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה",
+  "gloss": "to keep, to do according to all the torah which Moses my servant commanded you; do not turn from it … This book of the torah shall not depart from your mouth, and you shall murmur in it day and night",
+  "claim": "YHWH commands Joshua to keep and do all the torah Moses commanded, not turning right or left, and to keep 'this book of the torah' in his mouth, murmuring it day and night, so that he may act wisely and prosper.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [
+   {
+    "evaluator": "God",
+    "of": "Moses",
+    "ref": "Josh.1.7",
+    "note": "'Moses my servant' as the one who commanded the torah"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law",
+   "god_purposes"
+  ],
+  "topics": [
+   "torah",
+   "book",
+   "obedience",
+   "success"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "תּוֹרָה",
+    "gloss": "instruction, torah"
+   },
+   {
+    "lemma": "סֵפֶר",
+    "gloss": "book, scroll"
+   },
+   {
+    "lemma": "הָגָה",
+    "gloss": "murmur, meditate"
+   },
+   {
+    "lemma": "שָׂכַל",
+    "gloss": "act wisely, succeed"
+   }
+  ],
+  "form": {
+   "label": "divine exhortation",
+   "criterion": "imperatives and jussive prohibitions with לְמַעַן-clauses"
+  },
+  "setting": "YHWH's charge to Joshua; the torah is presented as a written book already existing.",
+  "purposes": [
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן תַּשְׂכִּיל בְּכֹל אֲשֶׁר תֵּלֵךְ",
+    "gloss": "so that you may act wisely in all that you go",
+    "class": "purpose",
+    "who": "YHWH's stated aim for Joshua (conditioned on keeping the torah)"
+   },
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן תִּשְׁמֹר לַעֲשׂוֹת כְּכָל־הַכָּתוּב בּוֹ",
+    "gloss": "so that you keep to do according to all that is written in it",
+    "class": "purpose",
+    "who": "YHWH's aim in commanding constant recitation"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.5.32",
+    "type": "formula",
+    "note": "לֹא תָסֻרוּ יָמִין וּשְׂמֹאל"
+   },
+   {
+    "ref": "Deut.29.8",
+    "type": "formula",
+    "note": "לְמַעַן תַּשְׂכִּילוּ"
+   },
+   {
+    "ref": "Deut.31.26",
+    "type": "callback",
+    "note": "סֵפֶר הַתּוֹרָה הַזֶּה"
+   },
+   {
+    "ref": "Ps.1.2",
+    "type": "repetition",
+    "note": "וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה shares הגה + יוֹמָם וָלַיְלָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.9a",
+  "ref": "Josh.1.9",
+  "end": "Josh.1.9",
+  "heb": "הֲלוֹא צִוִּיתִיךָ חֲזַק וֶאֱמָץ אַל־תַּעֲרֹץ וְאַל־תֵּחָת כִּי עִמְּךָ יְהוָה אֱלֹהֶיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ",
+  "gloss": "Have I not commanded you: be strong and courageous; do not tremble and do not be dismayed, for YHWH your God is with you in all that you go.",
+  "claim": "YHWH reminds Joshua that He has commanded him to be strong and not afraid, giving as reason that YHWH his God is with him wherever he goes.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "courage",
+   "presence",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צָוָה",
+    "gloss": "command"
+   },
+   {
+    "lemma": "עָרַץ",
+    "gloss": "tremble"
+   },
+   {
+    "lemma": "חָתַת",
+    "gloss": "be dismayed"
+   }
+  ],
+  "form": {
+   "label": "divine exhortation",
+   "criterion": "rhetorical question הֲלוֹא + imperatives + כִּי-clause; closed by {P}"
+  },
+  "setting": "Close of YHWH's charge to Joshua.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.31.6",
+    "type": "formula",
+    "note": "חִזְקוּ וְאִמְצוּ אַל־תִּירְאוּ וְאַל־תַּעַרְצוּ"
+   },
+   {
+    "ref": "Deut.31.8",
+    "type": "formula",
+    "note": "לֹא תִירָא וְלֹא תֵחָת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.10a",
+  "ref": "Josh.1.10",
+  "end": "Josh.1.11",
+  "heb": "הָכִינוּ לָכֶם צֵידָה כִּי בְּעוֹד שְׁלֹשֶׁת יָמִים אַתֶּם עֹבְרִים אֶת־הַיַּרְדֵּן הַזֶּה לָבוֹא לָרֶשֶׁת אֶת־הָאָרֶץ",
+  "gloss": "prepare provisions for yourselves, for in yet three days you are crossing this Jordan to come to possess the land",
+  "claim": "Joshua commands the officers to tell the people to prepare provisions, because within three days they will cross the Jordan to possess the land YHWH their God is giving them.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "officers of the people (to relay to the people)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "provisions",
+   "jordan",
+   "possession"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צֵידָה",
+    "gloss": "provisions"
+   },
+   {
+    "lemma": "יָרַשׁ",
+    "gloss": "possess"
+   },
+   {
+    "lemma": "שֹׁטֵר",
+    "gloss": "officer"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Camp east of the Jordan; three days before the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.12a",
+  "ref": "Josh.1.12",
+  "end": "Josh.1.15",
+  "heb": "זָכוֹר אֶת־הַדָּבָר אֲשֶׁר צִוָּה אֶתְכֶם מֹשֶׁה עֶבֶד־יְהוָה לֵאמֹר יְהוָה אֱלֹהֵיכֶם מֵנִיחַ לָכֶם וְנָתַן לָכֶם אֶת־הָאָרֶץ הַזֹּאת … וְאַתֶּם תַּעַבְרוּ חֲמֻשִׁים לִפְנֵי אֲחֵיכֶם",
+  "gloss": "Remember the word which Moses servant of YHWH commanded you, saying: YHWH your God gives you rest and has given you this land … and you shall cross over armed before your brothers",
+  "claim": "Joshua reminds the Reubenites, Gadites and half-Manasseh of Moses' command: their families and livestock stay east of the Jordan while their warriors cross armed before their brothers until YHWH gives them rest, after which they return to the land Moses gave them.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "Reubenites, Gadites, half-tribe of Manasseh",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Moses",
+    "ref": "Josh.1.13",
+    "note": "'servant of YHWH' (in Joshua's speech: עֶבֶד־יְהוָה)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "tribe",
+   "rest",
+   "inheritance",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "זָכַר",
+    "gloss": "remember"
+   },
+   {
+    "lemma": "נוּחַ",
+    "gloss": "give rest"
+   },
+   {
+    "lemma": "חֲמֻשִׁים",
+    "gloss": "armed, in battle array"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "East of the Jordan before the crossing; addressees are the two and a half tribes already allotted land by Moses.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.3.18",
+    "type": "back_reference",
+    "note": "זָכוֹר אֶת־הַדָּבָר אֲשֶׁר צִוָּה אֶתְכֶם מֹשֶׁה; Deut 3.18-20 חֲלוּצִים תַּעַבְרוּ לִפְנֵי אֲחֵיכֶם ... עַד אֲשֶׁר־יָנִיחַ יְהוָה לַאֲחֵיכֶם"
+   },
+   {
+    "ref": "Num.32.20",
+    "type": "back_reference",
+    "note": "Moses' terms to Gad and Reuben"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.1.16a",
+  "ref": "Josh.1.16",
+  "end": "Josh.1.18",
+  "heb": "כֹּל אֲשֶׁר־צִוִּיתָנוּ נַעֲשֶׂה וְאֶל־כָּל־אֲשֶׁר תִּשְׁלָחֵנוּ נֵלֵךְ … כְּכֹל אֲשֶׁר־שָׁמַעְנוּ אֶל־מֹשֶׁה כֵּן נִשְׁמַע … כָּל־אִישׁ אֲשֶׁר־יַמְרֶה אֶת־פִּיךָ … יוּמָת",
+  "gloss": "All that you have commanded us we will do, and to all where you send us we will go … As in all things we listened to Moses, so we will listen to you … Every man who rebels against your mouth … shall be put to death",
+  "claim": "The respondents tell Joshua that they will do all he commands, will obey him as they obeyed Moses, wish that YHWH be with him as with Moses, and declare that anyone who rebels against his word shall be put to death; they urge him to be strong and courageous.",
+  "speaker": {
+   "type": "collective",
+   "name": "respondents (the two and a half tribes or the people)",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [
+   {
+    "evaluator": "respondents",
+    "of": "Joshua",
+    "ref": "Josh.1.17",
+    "note": "they place Joshua in Moses' position of authority"
+   },
+   {
+    "evaluator": "respondents",
+    "of": "themselves",
+    "ref": "Josh.1.17",
+    "note": "claim to have listened to Moses in all things"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "obedience",
+   "leadership",
+   "death penalty"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שָׁמַע",
+    "gloss": "listen, obey"
+   },
+   {
+    "lemma": "מָרָה",
+    "gloss": "rebel"
+   },
+   {
+    "lemma": "מוּת",
+    "gloss": "die (hophal: be put to death)"
+   }
+  ],
+  "form": {
+   "label": "direct speech (pledge)",
+   "criterion": "וַיַּעֲנוּ ... לֵאמֹר introducing first-person plural pledge"
+  },
+  "setting": "Response to Joshua's address east of the Jordan.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.6",
+    "type": "repetition",
+    "note": "חֲזַק וֶאֱמָץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The subject of וַיַּעֲנוּ is unspecified: either the Transjordan tribes just addressed or the people as a whole.",
+  "flag": null
+ },
+ {
+  "id": "Josh.2.1a",
+  "ref": "Josh.2.1",
+  "end": "Josh.2.1",
+  "heb": "וַיִּשְׁלַח יְהוֹשֻׁעַ־בִּן־נוּן מִן־הַשִּׁטִּים שְׁנַיִם־אֲנָשִׁים מְרַגְּלִים חֶרֶשׁ לֵאמֹר לְכוּ רְאוּ אֶת־הָאָרֶץ וְאֶת־יְרִיחוֹ וַיֵּלְכוּ וַיָּבֹאוּ בֵּית־אִשָּׁה זוֹנָה וּשְׁמָהּ רָחָב וַיִּשְׁכְּבוּ־שָׁמָּה",
+  "gloss": "And Joshua son of Nun sent from Shittim two men, spies, secretly, saying: Go, see the land and Jericho. And they went and came to the house of a woman, a harlot, and her name was Rahab, and they lay there.",
+  "claim": "The narrator states that Joshua secretly sent two spies from Shittim to view the land and Jericho, and that they came to and lodged in the house of a prostitute named Rahab.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Rahab",
+    "ref": "Josh.2.1",
+    "note": "designated אִשָּׁה זוֹנָה"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "espionage",
+   "jericho",
+   "prostitution"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָגַל",
+    "gloss": "spy (piel)"
+   },
+   {
+    "lemma": "זוֹנָה",
+    "gloss": "prostitute"
+   },
+   {
+    "lemma": "שָׁכַב",
+    "gloss": "lie down, lodge"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Israel encamped at Shittim, east of the Jordan.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.25.1",
+    "type": "callback",
+    "note": "place name הַשִּׁטִּים"
+   },
+   {
+    "ref": "Num.13.17",
+    "type": "formula",
+    "note": "sending men to see the land: רְאוּ אֶת־הָאָרֶץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Jericho (Tell es-Sultan) excavations: Late Bronze occupation and fortification",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.2.2a",
+  "ref": "Josh.2.2",
+  "end": "Josh.2.3",
+  "heb": "וַיֵּאָמַר לְמֶלֶךְ יְרִיחוֹ לֵאמֹר הִנֵּה אֲנָשִׁים בָּאוּ הֵנָּה הַלַּיְלָה מִבְּנֵי יִשְׂרָאֵל לַחְפֹּר אֶת־הָאָרֶץ … הוֹצִיאִי הָאֲנָשִׁים",
+  "gloss": "And it was told to the king of Jericho, saying: Behold, men have come here tonight from the sons of Israel to search out the land … Bring out the men",
+  "claim": "The narrator states that the king of Jericho was told that Israelite men had come to search out the land, and that he ordered Rahab to bring them out.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "espionage",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָפַר",
+    "gloss": "search out"
+   },
+   {
+    "lemma": "מֶלֶךְ",
+    "gloss": "king"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Jericho, the night of the spies' arrival.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.2.4a",
+  "ref": "Josh.2.4",
+  "end": "Josh.2.7",
+  "heb": "וַתִּקַּח הָאִשָּׁה אֶת־שְׁנֵי הָאֲנָשִׁים וַתִּצְפְּנוֹ וַתֹּאמֶר כֵּן בָּאוּ אֵלַי הָאֲנָשִׁים וְלֹא יָדַעְתִּי מֵאַיִן הֵמָּה … וְהִיא הֶעֱלָתַם הַגָּגָה וַתִּטְמְנֵם בְּפִשְׁתֵּי הָעֵץ",
+  "gloss": "And the woman took the two men and hid him, and she said: Yes, the men came to me, and I did not know where they were from … And she had brought them up to the roof and hid them in the stalks of flax",
+  "claim": "The narrator states that Rahab hid the spies under flax on her roof and told the king's men that the men had left at dusk and she did not know where they went, so that the pursuers went toward the fords of the Jordan and the gate was shut.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Rahab",
+    "ref": "Josh.2.4",
+    "note": "reports her false statement to the king's men without comment"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "deception",
+   "hiding",
+   "hospitality"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צָפַן",
+    "gloss": "hide"
+   },
+   {
+    "lemma": "טָמַן",
+    "gloss": "conceal"
+   },
+   {
+    "lemma": "פֵּשֶׁת",
+    "gloss": "flax"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Rahab's house in Jericho; evening as the gate closes.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "2.4 וַתִּצְפְּנוֹ 'hid him' (singular suffix) with two men as object; reading as transmitted.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Singular suffix in וַתִּצְפְּנוֹ with plural antecedent; syntax uncertain."
+  }
+ },
+ {
+  "id": "Josh.2.8a",
+  "ref": "Josh.2.8",
+  "end": "Josh.2.11",
+  "heb": "יָדַעְתִּי כִּי־נָתַן יְהוָה לָכֶם אֶת־הָאָרֶץ … כִּי שָׁמַעְנוּ אֵת אֲשֶׁר־הוֹבִישׁ יְהוָה אֶת־מֵי יַם־סוּף … כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת",
+  "gloss": "I know that YHWH has given you the land … for we heard how YHWH dried up the waters of the Sea of Reeds … for YHWH your God, he is God in the heavens above and on the earth below",
+  "claim": "Rahab tells the spies that she knows YHWH has given them the land, that dread of them has fallen on the inhabitants because of the drying of the Sea of Reeds and the defeat of Sihon and Og, and she declares that YHWH their God is God in heaven above and on earth below.",
+  "speaker": {
+   "type": "human",
+   "name": "Rahab",
+   "mediator": null
+  },
+  "addressee": "the two spies",
+  "evaluations": [
+   {
+    "evaluator": "Rahab",
+    "of": "YHWH",
+    "ref": "Josh.2.11",
+    "note": "declares Him God in heaven above and on earth below"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "confession",
+   "fear",
+   "exodus",
+   "sea"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "יָדַע",
+    "gloss": "know"
+   },
+   {
+    "lemma": "אֵימָה",
+    "gloss": "terror"
+   },
+   {
+    "lemma": "מוּג",
+    "gloss": "melt"
+   },
+   {
+    "lemma": "יַם־סוּף",
+    "gloss": "Sea of Reeds"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Rahab's roof at night before the spies sleep; she speaks for 'all the inhabitants of the land'.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.4.39",
+    "type": "repetition",
+    "note": "כִּי יְהוָה הוּא הָאֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת"
+   },
+   {
+    "ref": "Exod.15.15",
+    "type": "repetition",
+    "note": "נָמֹגוּ כֹּל יֹשְׁבֵי כְנָעַן / אֵימָתָה (Exod 15.16)"
+   },
+   {
+    "ref": "Num.21.24",
+    "type": "back_reference",
+    "note": "defeat of Sihon"
+   },
+   {
+    "ref": "Num.21.35",
+    "type": "back_reference",
+    "note": "defeat of Og"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.2.12a",
+  "ref": "Josh.2.12",
+  "end": "Josh.2.14",
+  "heb": "וְעַתָּה הִשָּׁבְעוּ־נָא לִי בַּיהוָה כִּי־עָשִׂיתִי עִמָּכֶם חָסֶד וַעֲשִׂיתֶם גַּם־אַתֶּם עִם־בֵּית אָבִי חֶסֶד … נַפְשֵׁנוּ תַחְתֵּיכֶם לָמוּת",
+  "gloss": "And now, swear to me by YHWH, since I have done kindness with you, that you also will do kindness with my father's house … Our life in place of yours to die",
+  "claim": "Rahab asks the spies to swear by YHWH to show kindness to her father's house and give a true sign, sparing her family from death; the men pledge their lives for theirs if she does not disclose their business, promising kindness and faithfulness when YHWH gives the land.",
+  "speaker": {
+   "type": "human",
+   "name": "Rahab, then the spies",
+   "mediator": null
+  },
+  "addressee": "the spies; Rahab",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "oath",
+   "kindness",
+   "family"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שָׁבַע",
+    "gloss": "swear (niphal)"
+   },
+   {
+    "lemma": "חֶסֶד",
+    "gloss": "kindness, loyalty"
+   },
+   {
+    "lemma": "אוֹת",
+    "gloss": "sign"
+   },
+   {
+    "lemma": "אֱמֶת",
+    "gloss": "faithfulness, truth"
+   }
+  ],
+  "form": {
+   "label": "dialogue (oath negotiation)",
+   "criterion": "alternating direct speech with oath formula"
+  },
+  "setting": "Rahab's roof at night.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "2.13 ketiv אחותי (singular 'my sister'), qere אַחְיוֹתַי 'my sisters'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere divergence at 2.13; unverified."
+  }
+ },
+ {
+  "id": "Josh.2.15a",
+  "ref": "Josh.2.15",
+  "end": "Josh.2.16",
+  "heb": "וַתּוֹרִדֵם בַּחֶבֶל בְּעַד הַחַלּוֹן כִּי בֵיתָהּ בְּקִיר הַחוֹמָה וּבַחוֹמָה הִיא יוֹשָׁבֶת",
+  "gloss": "And she let them down by the rope through the window, for her house was in the side of the wall, and in the wall she was dwelling.",
+  "claim": "The narrator states that Rahab lowered the spies by a rope through her window because her house was in the city wall, and Rahab told them to hide in the hill country three days until the pursuers returned.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "escape",
+   "wall",
+   "jericho"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חוֹמָה",
+    "gloss": "wall"
+   },
+   {
+    "lemma": "חַלּוֹן",
+    "gloss": "window"
+   },
+   {
+    "lemma": "חֶבֶל",
+    "gloss": "rope"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Jericho's wall at night.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Jericho excavations: houses built against or into city fortifications (Garstang, Kenyon, Sellin-Watzinger)",
+  "ambiguity": "Sequence: the lowering (2.15) is narrated before the exchange in 2.16-21, which may be spoken from the window.",
+  "flag": null
+ },
+ {
+  "id": "Josh.2.17a",
+  "ref": "Josh.2.17",
+  "end": "Josh.2.21",
+  "heb": "נְקִיִּם אֲנַחְנוּ מִשְּׁבֻעָתֵךְ הַזֶּה … אֶת־תִּקְוַת חוּט הַשָּׁנִי הַזֶּה תִּקְשְׁרִי בַּחַלּוֹן … כֹּל אֲשֶׁר־יֵצֵא מִדַּלְתֵי בֵיתֵךְ הַחוּצָה דָּמוֹ בְרֹאשׁוֹ",
+  "gloss": "Clean are we from this oath of yours … this cord of scarlet thread you shall tie in the window … everyone who goes out of the doors of your house outside, his blood is on his head",
+  "claim": "The spies set terms: Rahab must tie the scarlet cord in the window and gather her family inside; whoever goes outside bears his own blood, whoever stays inside is under their responsibility, and if she discloses their business they are free of the oath; Rahab agrees and ties the cord.",
+  "speaker": {
+   "type": "human",
+   "name": "the two spies",
+   "mediator": null
+  },
+  "addressee": "Rahab",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "oath",
+   "sign",
+   "blood",
+   "family"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָקִי",
+    "gloss": "clean, free of obligation"
+   },
+   {
+    "lemma": "תִּקְוָה",
+    "gloss": "cord"
+   },
+   {
+    "lemma": "שָׁנִי",
+    "gloss": "scarlet"
+   },
+   {
+    "lemma": "דָּם",
+    "gloss": "blood"
+   }
+  ],
+  "form": {
+   "label": "dialogue (oath conditions)",
+   "criterion": "conditional clauses (וְהָיָה ... אִם) in direct speech"
+  },
+  "setting": "Rahab's window at night.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.22",
+    "type": "back_reference",
+    "note": "fulfilment of the oath כַּאֲשֶׁר נִשְׁבַּעְתֶּם לָהּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.2.22a",
+  "ref": "Josh.2.22",
+  "end": "Josh.2.24",
+  "heb": "כִּי־נָתַן יְהוָה בְּיָדֵנוּ אֶת־כָּל־הָאָרֶץ וְגַם־נָמֹגוּ כָּל־יֹשְׁבֵי הָאָרֶץ מִפָּנֵינוּ",
+  "gloss": "Truly YHWH has given into our hand all the land, and also all the inhabitants of the land have melted before us",
+  "claim": "The narrator states that the spies hid three days in the hills, returned to Joshua and told him all; they report that YHWH has given all the land into their hand and the inhabitants have melted before them.",
+  "speaker": {
+   "type": "human",
+   "name": "the two spies",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "report",
+   "fear",
+   "land"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָתַן בְּיָד",
+    "gloss": "give into hand"
+   },
+   {
+    "lemma": "מוּג",
+    "gloss": "melt"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Return to Joshua across the Jordan.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.2.9",
+    "type": "repetition",
+    "note": "נָמֹגוּ כָּל־יֹשְׁבֵי הָאָרֶץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.3.1a",
+  "ref": "Josh.3.1",
+  "end": "Josh.3.4",
+  "heb": "כִּרְאוֹתְכֶם אֵת אֲרוֹן בְּרִית־יְהוָה אֱלֹהֵיכֶם וְהַכֹּהֲנִים הַלְוִיִּם נֹשְׂאִים אֹתוֹ … אַךְ רָחוֹק יִהְיֶה בֵּינֵיכֶם ובינו כְּאַלְפַּיִם אַמָּה",
+  "gloss": "When you see the ark of the covenant of YHWH your God and the priests the Levites carrying it … Only let there be a distance between you and it, about two thousand cubits by measure",
+  "claim": "The narrator states that Israel came to the Jordan and after three days the officers commanded the people to follow the ark carried by the Levitical priests at a distance of about two thousand cubits, so that they would know the way, since they had not passed this way before.",
+  "speaker": {
+   "type": "human",
+   "name": "the officers",
+   "mediator": null
+  },
+  "addressee": "the people",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "ark",
+   "priest",
+   "distance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אָרוֹן",
+    "gloss": "ark"
+   },
+   {
+    "lemma": "בְּרִית",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "אַמָּה",
+    "gloss": "cubit"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Camp at the Jordan after leaving Shittim.",
+  "purposes": [
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן אֲשֶׁר־תֵּדְעוּ אֶת־הַדֶּרֶךְ אֲשֶׁר תֵּלְכוּ־בָהּ",
+    "gloss": "so that you may know the way in which you are to go",
+    "class": "purpose",
+    "who": "the officers' (relaying command) aim for the people"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "3.4 ketiv ובינו, qere וּבֵינָיו 'and between it'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 3.4; unverified."
+  }
+ },
+ {
+  "id": "Josh.3.5a",
+  "ref": "Josh.3.5",
+  "end": "Josh.3.6",
+  "heb": "הִתְקַדָּשׁוּ כִּי מָחָר יַעֲשֶׂה יְהוָה בְּקִרְבְּכֶם נִפְלָאוֹת",
+  "gloss": "Sanctify yourselves, for tomorrow YHWH will do wonders in your midst",
+  "claim": "Joshua tells the people to sanctify themselves because YHWH will do wonders among them tomorrow, and tells the priests to carry the ark before the people, which they do.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the people; the priests",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "holiness",
+   "wonder",
+   "ark"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "קָדַשׁ",
+    "gloss": "sanctify (hithpael)"
+   },
+   {
+    "lemma": "נִפְלָאוֹת",
+    "gloss": "wonders"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Eve of the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.34.10",
+    "type": "formula",
+    "note": "אֶעֱשֶׂה נִפְלָאֹת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.3.7a",
+  "ref": "Josh.3.7",
+  "end": "Josh.3.8",
+  "heb": "הַיּוֹם הַזֶּה אָחֵל גַּדֶּלְךָ בְּעֵינֵי כָּל־יִשְׂרָאֵל אֲשֶׁר יֵדְעוּן כִּי כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ",
+  "gloss": "This day I will begin to make you great in the eyes of all Israel, that they may know that as I was with Moses I will be with you",
+  "claim": "YHWH tells Joshua that He will begin that day to exalt him before all Israel so that they know He is with Joshua as He was with Moses, and commands that the priests stand in the Jordan.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "leadership",
+   "presence",
+   "ark"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גָּדַל",
+    "gloss": "make great (piel)"
+   },
+   {
+    "lemma": "יָדַע",
+    "gloss": "know"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Day of the crossing.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "אֲשֶׁר יֵדְעוּן כִּי כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ",
+    "gloss": "that they may know that ... I will be with you",
+    "class": "purpose",
+    "who": "YHWH's stated reason for exalting Joshua"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.5",
+    "type": "repetition",
+    "note": "כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ"
+   },
+   {
+    "ref": "Josh.4.14",
+    "type": "fulfillment",
+    "note": "גִּדַּל יְהוָה אֶת־יְהוֹשֻׁעַ בְּעֵינֵי כָּל־יִשְׂרָאֵל"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.3.9a",
+  "ref": "Josh.3.9",
+  "end": "Josh.3.11",
+  "heb": "בְּזֹאת תֵּדְעוּן כִּי אֵל חַי בְּקִרְבְּכֶם וְהוֹרֵשׁ יוֹרִישׁ מִפְּנֵיכֶם … הִנֵּה אֲרוֹן הַבְּרִית אֲדוֹן כָּל־הָאָרֶץ עֹבֵר לִפְנֵיכֶם בַּיַּרְדֵּן",
+  "gloss": "By this you shall know that a living God is in your midst, and he will surely dispossess before you … Behold, the ark of the covenant of the Lord of all the earth is crossing before you into the Jordan",
+  "claim": "Joshua tells Israel to hear the words of YHWH: by the crossing of the ark of the Lord of all the earth they will know that the living God is among them and will dispossess the seven named peoples.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the sons of Israel",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "ark",
+   "nations",
+   "living god"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֵל חַי",
+    "gloss": "living God"
+   },
+   {
+    "lemma": "יָרַשׁ",
+    "gloss": "dispossess (hiphil)"
+   },
+   {
+    "lemma": "אָדוֹן",
+    "gloss": "lord"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "At the Jordan before the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.7.1",
+    "type": "formula",
+    "note": "list הַחִתִּי ... הַגִּרְגָּשִׁי ... הָאֱמֹרִי ... הַכְּנַעֲנִי ... הַפְּרִזִּי ... הַחִוִּי ... הַיְבוּסִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.3.12a",
+  "ref": "Josh.3.12",
+  "end": "Josh.3.13",
+  "heb": "מֵי הַיַּרְדֵּן יִכָּרֵתוּן הַמַּיִם הַיֹּרְדִים מִלְמָעְלָה וְיַעַמְדוּ נֵד אֶחָד",
+  "gloss": "the waters of the Jordan will be cut off, the waters going down from above, and they will stand one heap",
+  "claim": "Joshua instructs that twelve men, one per tribe, be taken, and announces that when the priests' feet rest in the Jordan its waters coming from above will be cut off and stand in one heap.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the sons of Israel",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "water",
+   "jordan",
+   "tribe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כָּרַת",
+    "gloss": "cut off (niphal)"
+   },
+   {
+    "lemma": "נֵד",
+    "gloss": "heap"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "At the Jordan.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.15.8",
+    "type": "callback",
+    "note": "rare word נֵד: נִצְּבוּ כְמוֹ־נֵד נֹזְלִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.3.14a",
+  "ref": "Josh.3.14",
+  "end": "Josh.3.17",
+  "heb": "וְהַיַּרְדֵּן מָלֵא עַל־כָּל־גְּדוֹתָיו כֹּל יְמֵי קָצִיר … וַיַּעַמְדוּ הַמַּיִם הַיֹּרְדִים מִלְמַעְלָה קָמוּ נֵד־אֶחָד הַרְחֵק מְאֹד באדם הָעִיר אֲשֶׁר מִצַּד צָרְתָן",
+  "gloss": "and the Jordan is full over all its banks all the days of harvest … and the waters going down from above stood, they rose up one heap, very far off, at Adam, the city that is beside Zarethan",
+  "claim": "The narrator states that when the priests' feet touched the water of the Jordan, then in flood at harvest, the upstream waters stood in a heap far off at Adam beside Zarethan, those flowing to the Salt Sea were cut off, and the people crossed opposite Jericho while the priests stood on dry ground in the Jordan.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "jordan",
+   "water",
+   "crossing",
+   "harvest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָרָבָה",
+    "gloss": "dry ground"
+   },
+   {
+    "lemma": "נֵד",
+    "gloss": "heap"
+   },
+   {
+    "lemma": "קָצִיר",
+    "gloss": "harvest"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "The Jordan at flood stage at harvest time, opposite Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.14.22",
+    "type": "formula",
+    "note": "crossing בַּיַּבָּשָׁה / חָרָבָה with waters standing"
+   }
+  ],
+  "divergence": "3.16 ketiv באדם 'at Adam', qere מֵאָדָם 'from Adam'.",
+  "metaCandidate": "Identification of Adam with Tell ed-Damiyeh; recorded blockages of the Jordan near Damiya (e.g. 1267 CE, 1927 CE)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 3.16; unverified."
+  }
+ },
+ {
+  "id": "Josh.4.1a",
+  "ref": "Josh.4.1",
+  "end": "Josh.4.3",
+  "heb": "קְחוּ לָכֶם מִן־הָעָם שְׁנֵים עָשָׂר אֲנָשִׁים אִישׁ־אֶחָד אִישׁ־אֶחָד מִשָּׁבֶט … שְׂאוּ־לָכֶם מִזֶּה מִתּוֹךְ הַיַּרְדֵּן מִמַּצַּב רַגְלֵי הַכֹּהֲנִים הָכִין שְׁתֵּים־עֶשְׂרֵה אֲבָנִים",
+  "gloss": "Take for yourselves from the people twelve men, one man per tribe … Lift up for yourselves from here, from the midst of the Jordan, from the standing place of the priests' feet, firmly, twelve stones",
+  "claim": "The narrator states that when the nation finished crossing YHWH told Joshua to have twelve men, one per tribe, take twelve stones from where the priests stood in the Jordan and set them down at the night's lodging.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "stone",
+   "tribe",
+   "memorial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֶבֶן",
+    "gloss": "stone"
+   },
+   {
+    "lemma": "שֵׁבֶט",
+    "gloss": "tribe"
+   },
+   {
+    "lemma": "מָלוֹן",
+    "gloss": "lodging place"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "Immediately after the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.4.4a",
+  "ref": "Josh.4.4",
+  "end": "Josh.4.7",
+  "heb": "לְמַעַן תִּהְיֶה זֹאת אוֹת בְּקִרְבְּכֶם כִּי־יִשְׁאָלוּן בְּנֵיכֶם מָחָר לֵאמֹר מָה הָאֲבָנִים הָאֵלֶּה לָכֶם … וְהָיוּ הָאֲבָנִים הָאֵלֶּה לְזִכָּרוֹן לִבְנֵי יִשְׂרָאֵל עַד־עוֹלָם",
+  "gloss": "So that this may be a sign in your midst; when your sons ask tomorrow, saying: What are these stones to you? … and these stones shall be for a memorial to the sons of Israel forever",
+  "claim": "Joshua tells the twelve men to carry a stone each from before the ark so that the stones may be a sign, and to tell their children that the Jordan's waters were cut off before the ark of YHWH's covenant; the stones are to be a memorial for Israel forever.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the twelve men",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "memorial",
+   "sign",
+   "children",
+   "stone"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אוֹת",
+    "gloss": "sign"
+   },
+   {
+    "lemma": "זִכָּרוֹן",
+    "gloss": "memorial"
+   },
+   {
+    "lemma": "שָׁאַל",
+    "gloss": "ask"
+   }
+  ],
+  "form": {
+   "label": "direct speech (instruction with catechesis)",
+   "criterion": "command followed by child's question and prescribed answer"
+  },
+  "setting": "In the Jordan bed after the crossing.",
+  "purposes": [
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן תִּהְיֶה זֹאת אוֹת בְּקִרְבְּכֶם",
+    "gloss": "so that this may be a sign in your midst",
+    "class": "purpose",
+    "who": "Joshua's stated aim for the stones"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.13.14",
+    "type": "formula",
+    "note": "כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר מַה"
+   },
+   {
+    "ref": "Deut.6.20",
+    "type": "formula",
+    "note": "כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.4.8a",
+  "ref": "Josh.4.8",
+  "end": "Josh.4.9",
+  "heb": "וַיַּעֲשׂוּ־כֵן בְּנֵי־יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוֹשֻׁעַ … וּשְׁתֵּים עֶשְׂרֵה אֲבָנִים הֵקִים יְהוֹשֻׁעַ בְּתוֹךְ הַיַּרְדֵּן … וַיִּהְיוּ שָׁם עַד הַיּוֹם הַזֶּה",
+  "gloss": "And the sons of Israel did so, as Joshua commanded … And twelve stones Joshua set up in the midst of the Jordan … and they have been there to this day",
+  "claim": "The narrator states that the Israelites carried twelve stones to the lodging place as YHWH told Joshua, and that Joshua set up twelve stones in the midst of the Jordan where the priests stood, which are there to this day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "stone",
+   "memorial",
+   "obedience"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "קוּם",
+    "gloss": "set up (hiphil)"
+   },
+   {
+    "lemma": "עַד הַיּוֹם הַזֶּה",
+    "gloss": "to this day"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "The Jordan; narrator's present ('to this day').",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The text leaves open whether the stones in the Jordan (4.9) are the same as or distinct from those carried to the lodging place and set up at Gilgal (4.8, 4.20).",
+  "flag": null
+ },
+ {
+  "id": "Josh.4.10a",
+  "ref": "Josh.4.10",
+  "end": "Josh.4.13",
+  "heb": "עַד תֹּם כָּל־הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה אֶת־יְהוֹשֻׁעַ לְדַבֵּר אֶל־הָעָם כְּכֹל אֲשֶׁר־צִוָּה מֹשֶׁה אֶת־יְהוֹשֻׁעַ … כְּאַרְבָּעִים אֶלֶף חֲלוּצֵי הַצָּבָא",
+  "gloss": "until the completion of every word which YHWH commanded Joshua to speak to the people, according to all that Moses commanded Joshua … about forty thousand armed of the host",
+  "claim": "The narrator states that the priests stood in the Jordan until all YHWH's commands through Joshua were done, according to all Moses commanded Joshua; the people crossed in haste, then the ark; and the Reubenites, Gadites and half-Manasseh, about forty thousand armed, crossed before YHWH for war to the plains of Jericho as Moses spoke.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "obedience",
+   "army",
+   "ark",
+   "tribe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צָוָה",
+    "gloss": "command"
+   },
+   {
+    "lemma": "חָלוּץ",
+    "gloss": "armed"
+   },
+   {
+    "lemma": "צָבָא",
+    "gloss": "host, army"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "The crossing completed; arrival at the plains of Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.14",
+    "type": "repetition",
+    "note": "חֲמֻשִׁים לִפְנֵי"
+   },
+   {
+    "ref": "Num.32.27",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר דִּבֶּר אֲלֵיהֶם מֹשֶׁה; כָּל־חֲלוּץ צָבָא לִפְנֵי יְהוָה לַמִּלְחָמָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "'According to all that Moses commanded Joshua' does not specify which Mosaic command is meant.",
+  "flag": null
+ },
+ {
+  "id": "Josh.4.14a",
+  "ref": "Josh.4.14",
+  "end": "Josh.4.14",
+  "heb": "בַּיּוֹם הַהוּא גִּדַּל יְהוָה אֶת־יְהוֹשֻׁעַ בְּעֵינֵי כָּל־יִשְׂרָאֵל וַיִּרְאוּ אֹתוֹ כַּאֲשֶׁר יָרְאוּ אֶת־מֹשֶׁה כָּל־יְמֵי חַיָּיו",
+  "gloss": "On that day YHWH made Joshua great in the eyes of all Israel, and they feared him as they had feared Moses all the days of his life.",
+  "claim": "The narrator states that on that day YHWH exalted Joshua before all Israel and they revered him as they revered Moses throughout his life.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.4.14",
+    "note": "exalted by YHWH and revered as Moses was"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "leadership",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גָּדַל",
+    "gloss": "make great (piel)"
+   },
+   {
+    "lemma": "יָרֵא",
+    "gloss": "fear"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Day of the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.3.7",
+    "type": "fulfillment",
+    "note": "גַּדֶּלְךָ בְּעֵינֵי כָּל־יִשְׂרָאֵל → גִּדַּל יְהוָה אֶת־יְהוֹשֻׁעַ בְּעֵינֵי כָּל־יִשְׂרָאֵל"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.4.15a",
+  "ref": "Josh.4.15",
+  "end": "Josh.4.18",
+  "heb": "צַוֵּה אֶת־הַכֹּהֲנִים נֹשְׂאֵי אֲרוֹן הָעֵדוּת וְיַעֲלוּ מִן־הַיַּרְדֵּן … וַיָּשֻׁבוּ מֵי־הַיַּרְדֵּן לִמְקוֹמָם וַיֵּלְכוּ כִתְמוֹל־שִׁלְשׁוֹם עַל־כָּל־גְּדוֹתָיו",
+  "gloss": "Command the priests carrying the ark of the testimony that they come up from the Jordan … and the waters of the Jordan returned to their place and went as before over all its banks",
+  "claim": "YHWH commands Joshua to bring the priests up from the Jordan; Joshua does so, and as soon as the priests' feet reach dry ground the Jordan's waters return and flow over its banks as before.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "jordan",
+   "water",
+   "ark",
+   "priest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עֵדוּת",
+    "gloss": "testimony"
+   },
+   {
+    "lemma": "שׁוּב",
+    "gloss": "return"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech (wayyomer ... lemor)"
+  },
+  "setting": "End of the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.25.22",
+    "type": "formula",
+    "note": "אֲרוֹן הָעֵדֻת"
+   }
+  ],
+  "divergence": "4.18 ketiv בעלות 'in the coming up', qere כַּעֲלוֹת 'as (they) came up'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 4.18; unverified."
+  }
+ },
+ {
+  "id": "Josh.4.19a",
+  "ref": "Josh.4.19",
+  "end": "Josh.4.20",
+  "heb": "וְהָעָם עָלוּ מִן־הַיַּרְדֵּן בֶּעָשׂוֹר לַחֹדֶשׁ הָרִאשׁוֹן וַיַּחֲנוּ בַּגִּלְגָּל בִּקְצֵה מִזְרַח יְרִיחוֹ … וְאֵת שְׁתֵּים עֶשְׂרֵה הָאֲבָנִים הָאֵלֶּה אֲשֶׁר לָקְחוּ מִן־הַיַּרְדֵּן הֵקִים יְהוֹשֻׁעַ בַּגִּלְגָּל",
+  "gloss": "And the people came up from the Jordan on the tenth of the first month and encamped at Gilgal on the eastern edge of Jericho; and these twelve stones which they took from the Jordan Joshua set up at Gilgal",
+  "claim": "The narrator dates the crossing to the tenth day of the first month, locates the camp at Gilgal east of Jericho, and states that Joshua set up the twelve stones there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "calendar",
+   "gilgal",
+   "stone"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גִּלְגָּל",
+    "gloss": "Gilgal"
+   },
+   {
+    "lemma": "חֹדֶשׁ",
+    "gloss": "month"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Gilgal, tenth day of the first month.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Location of Gilgal near Jericho (various proposed sites)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.4.21a",
+  "ref": "Josh.4.21",
+  "end": "Josh.4.24",
+  "heb": "בַּיַּבָּשָׁה עָבַר יִשְׂרָאֵל אֶת־הַיַּרְדֵּן הַזֶּה … לְמַעַן דַּעַת כָּל־עַמֵּי הָאָרֶץ אֶת־יַד יְהוָה כִּי חֲזָקָה הִיא לְמַעַן יְרָאתֶם אֶת־יְהוָה אֱלֹהֵיכֶם כָּל־הַיָּמִים",
+  "gloss": "On dry ground Israel crossed this Jordan … so that all the peoples of the earth may know the hand of YHWH, that it is strong, so that you may fear YHWH your God all the days",
+  "claim": "Joshua instructs Israel to tell their children that Israel crossed the Jordan on dry ground because YHWH dried it as He dried the Sea of Reeds, so that all peoples of the earth know YHWH's hand is strong and so that Israel fear YHWH always.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the sons of Israel",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "memorial",
+   "children",
+   "sea",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "יַבָּשָׁה",
+    "gloss": "dry land"
+   },
+   {
+    "lemma": "יָד",
+    "gloss": "hand"
+   },
+   {
+    "lemma": "יָרֵא",
+    "gloss": "fear"
+   }
+  ],
+  "form": {
+   "label": "direct speech (instruction with catechesis)",
+   "criterion": "child's question and prescribed answer"
+  },
+  "setting": "Gilgal, at the erection of the stones.",
+  "purposes": [
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן דַּעַת כָּל־עַמֵּי הָאָרֶץ אֶת־יַד יְהוָה כִּי חֲזָקָה הִיא",
+    "gloss": "so that all the peoples of the earth may know the hand of YHWH, that it is strong",
+    "class": "purpose",
+    "who": "YHWH's purpose in drying the waters, as stated by Joshua"
+   },
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן יְרָאתֶם אֶת־יְהוָה אֱלֹהֵיכֶם כָּל־הַיָּמִים",
+    "gloss": "so that you may fear YHWH your God all the days",
+    "class": "purpose",
+    "who": "YHWH's purpose for Israel, as stated by Joshua"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.14.21",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר עָשָׂה יְהוָה ... לְיַם־סוּף; Exod 14.22 בַּיַּבָּשָׁה"
+   },
+   {
+    "ref": "Josh.4.6",
+    "type": "repetition",
+    "note": "יִשְׁאָלוּן בְּנֵיכֶם מָחָר ... מָה הָאֲבָנִים הָאֵלֶּה"
+   }
+  ],
+  "divergence": "4.24 MT vocalizes יְרָאתֶם as a perfect ('you have feared') after לְמַעַן; a reading יִרְאָתָם 'that they may fear' has been proposed.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Syntax of perfect יְרָאתֶם after לְמַעַן is unusual; vocalization uncertain."
+  }
+ },
+ {
+  "id": "Josh.5.1a",
+  "ref": "Josh.5.1",
+  "end": "Josh.5.1",
+  "heb": "כִשְׁמֹעַ כָּל־מַלְכֵי הָאֱמֹרִי … אֵת אֲשֶׁר־הוֹבִישׁ יְהוָה אֶת־מֵי הַיַּרְדֵּן מִפְּנֵי בְנֵי־יִשְׂרָאֵל עַד־עברנו וַיִּמַּס לְבָבָם וְלֹא־הָיָה בָם עוֹד רוּחַ מִפְּנֵי בְּנֵי־יִשְׂרָאֵל",
+  "gloss": "when all the kings of the Amorites heard … that YHWH had dried up the waters of the Jordan before the sons of Israel until we crossed, their heart melted and there was no longer spirit in them before the sons of Israel",
+  "claim": "The narrator states that when the Amorite kings west of the Jordan and the Canaanite kings by the sea heard that YHWH had dried the Jordan, their hearts melted and no spirit remained in them before Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "fear",
+   "kingship",
+   "jordan"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "יָבֵשׁ",
+    "gloss": "dry up (hiphil)"
+   },
+   {
+    "lemma": "מָסַס",
+    "gloss": "melt"
+   },
+   {
+    "lemma": "רוּחַ",
+    "gloss": "spirit"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "West of the Jordan after the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.2.11",
+    "type": "repetition",
+    "note": "וַיִּמַּס לְבָבֵנוּ וְלֹא־קָמָה עוֹד רוּחַ"
+   }
+  ],
+  "divergence": "Ketiv עברנו 'we crossed' (first person plural in the narrator's line); qere עָבְרָם 'they crossed'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 5.1 (first-person narrator voice in ketiv); unverified."
+  }
+ },
+ {
+  "id": "Josh.5.2a",
+  "ref": "Josh.5.2",
+  "end": "Josh.5.3",
+  "heb": "בָּעֵת הַהִיא אָמַר יְהוָה אֶל־יְהוֹשֻׁעַ עֲשֵׂה לְךָ חַרְבוֹת צֻרִים וְשׁוּב מֹל אֶת־בְּנֵי־יִשְׂרָאֵל שֵׁנִית",
+  "gloss": "At that time YHWH said to Joshua: Make for yourself flint knives and again circumcise the sons of Israel a second time.",
+  "claim": "YHWH commands Joshua to make flint knives and circumcise Israel a second time; the narrator states that Joshua did so at Gibeath-haaraloth.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "circumcision",
+   "knife"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מוּל",
+    "gloss": "circumcise"
+   },
+   {
+    "lemma": "צֹר",
+    "gloss": "flint"
+   },
+   {
+    "lemma": "שֵׁנִית",
+    "gloss": "second time"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Gilgal after the crossing.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.4.25",
+    "type": "callback",
+    "note": "צֹר (flint) used for circumcision"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.5.4a",
+  "ref": "Josh.5.4",
+  "end": "Josh.5.7",
+  "heb": "וְזֶה הַדָּבָר אֲשֶׁר־מָל יְהוֹשֻׁעַ … כִּי אַרְבָּעִים שָׁנָה הָלְכוּ בְנֵי־יִשְׂרָאֵל בַּמִּדְבָּר עַד־תֹּם כָּל־הַגּוֹי אַנְשֵׁי הַמִּלְחָמָה הַיֹּצְאִים מִמִּצְרַיִם אֲשֶׁר לֹא־שָׁמְעוּ בְּקוֹל יְהוָה אֲשֶׁר נִשְׁבַּע יְהוָה לָהֶם לְבִלְתִּי הַרְאוֹתָם",
+  "gloss": "And this is the matter for which Joshua circumcised … For forty years the sons of Israel walked in the wilderness until all the nation, the men of war who came out of Egypt, who did not listen to the voice of YHWH, was consumed, to whom YHWH swore not to let them see the land",
+  "claim": "The narrator explains that the men of war who left Egypt, all circumcised, died in the wilderness because they did not listen to YHWH, who swore not to let them see the land; those born in the wilderness were uncircumcised, so Joshua circumcised their sons raised up in their place.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the exodus generation",
+    "ref": "Josh.5.6",
+    "note": "they 'did not listen to the voice of YHWH'"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law",
+   "god_purposes"
+  ],
+  "topics": [
+   "circumcision",
+   "wilderness",
+   "oath",
+   "disobedience"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מוּל",
+    "gloss": "circumcise"
+   },
+   {
+    "lemma": "עָרֵל",
+    "gloss": "uncircumcised"
+   },
+   {
+    "lemma": "שָׁבַע",
+    "gloss": "swear"
+   },
+   {
+    "lemma": "שָׁמַע בְּקוֹל",
+    "gloss": "listen to the voice"
+   }
+  ],
+  "form": {
+   "label": "narrative explanation",
+   "criterion": "וְזֶה הַדָּבָר aetiological explanation with כִּי-clauses"
+  },
+  "setting": "Narrator's explanation of the circumcision at Gilgal.",
+  "purposes": [
+   {
+    "marker": "lebilti",
+    "heb": "לְבִלְתִּי הַרְאוֹתָם אֶת־הָאָרֶץ",
+    "gloss": "not to let them see the land",
+    "class": "content",
+    "who": "YHWH's oath (content of the oath)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.14.23",
+    "type": "back_reference",
+    "note": "oath that they will not see the land: אִם־יִרְאוּ אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לַאֲבֹתָם"
+   },
+   {
+    "ref": "Num.14.33",
+    "type": "back_reference",
+    "note": "forty years in the wilderness until their corpses are consumed (עַד־תֹּם)"
+   },
+   {
+    "ref": "Exod.3.8",
+    "type": "formula",
+    "note": "אֶרֶץ זָבַת חָלָב וּדְבָשׁ"
+   }
+  ],
+  "divergence": "LXX has a substantially different form of 5.4-6 (reported); 5.6 'to give to us' (לָנוּ) in narrator's voice.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported LXX divergence in 5.4-6 unverified; first-person 'to us' in narrator's line noted."
+  }
+ },
+ {
+  "id": "Josh.5.8a",
+  "ref": "Josh.5.8",
+  "end": "Josh.5.9",
+  "heb": "הַיּוֹם גַּלּוֹתִי אֶת־חֶרְפַּת מִצְרַיִם מֵעֲלֵיכֶם וַיִּקְרָא שֵׁם הַמָּקוֹם הַהוּא גִּלְגָּל עַד הַיּוֹם הַזֶּה",
+  "gloss": "Today I have rolled away the reproach of Egypt from upon you; and he called the name of that place Gilgal to this day",
+  "claim": "The narrator states that the circumcised remained in camp until healed; YHWH tells Joshua that today He has rolled away the reproach of Egypt from them, and the place is named Gilgal to this day.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua (plural 'you' for Israel)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "reproach",
+   "name",
+   "circumcision"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גָּלַל",
+    "gloss": "roll"
+   },
+   {
+    "lemma": "חֶרְפָּה",
+    "gloss": "reproach"
+   },
+   {
+    "lemma": "גִּלְגָּל",
+    "gloss": "Gilgal"
+   }
+  ],
+  "form": {
+   "label": "aetiology with divine speech",
+   "criterion": "naming formula וַיִּקְרָא שֵׁם ... עַד הַיּוֹם הַזֶּה with wordplay גַּלּוֹתִי / גִּלְגָּל"
+  },
+  "setting": "Gilgal; narrator's present.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The text does not specify what 'the reproach of Egypt' consists of; the subject of וַיִּקְרָא is unexpressed.",
+  "flag": null
+ },
+ {
+  "id": "Josh.5.10a",
+  "ref": "Josh.5.10",
+  "end": "Josh.5.12",
+  "heb": "וַיַּעֲשׂוּ אֶת־הַפֶּסַח בְּאַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ בָּעֶרֶב … וַיִּשְׁבֹּת הַמָּן מִמָּחֳרָת בְּאָכְלָם מֵעֲבוּר הָאָרֶץ וְלֹא־הָיָה עוֹד לִבְנֵי יִשְׂרָאֵל מָן",
+  "gloss": "and they kept the Passover on the fourteenth day of the month in the evening … And the manna ceased on the morrow when they ate of the produce of the land, and there was no longer manna for the sons of Israel",
+  "claim": "The narrator states that Israel kept the Passover at Gilgal on the fourteenth of the month in the evening, ate unleavened bread and parched grain from the land's produce the next day, and that the manna ceased and they ate the yield of Canaan that year.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "passover",
+   "manna",
+   "food"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "פֶּסַח",
+    "gloss": "Passover"
+   },
+   {
+    "lemma": "מָן",
+    "gloss": "manna"
+   },
+   {
+    "lemma": "מַצָּה",
+    "gloss": "unleavened bread"
+   },
+   {
+    "lemma": "עָבוּר",
+    "gloss": "produce"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Plains of Jericho at Gilgal, fourteenth of the first month.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.16.35",
+    "type": "callback",
+    "note": "manna eaten עַד־בֹּאָם אֶל־קְצֵה אֶרֶץ כְּנָעַן"
+   },
+   {
+    "ref": "Exod.12.6",
+    "type": "formula",
+    "note": "אַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ ... בֵּין הָעַרְבָּיִם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.5.13a",
+  "ref": "Josh.5.13",
+  "end": "Josh.5.15",
+  "heb": "הֲלָנוּ אַתָּה אִם־לְצָרֵינוּ … לֹא כִּי אֲנִי שַׂר־צְבָא־יְהוָה עַתָּה בָאתִי … שַׁל־נַעַלְךָ מֵעַל רַגְלֶךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עֹמֵד עָלָיו קֹדֶשׁ הוּא",
+  "gloss": "Are you for us or for our adversaries? … No, for I am the commander of the army of YHWH; now I have come … Take off your sandal from your foot, for the place on which you stand is holy",
+  "claim": "Near Jericho a man with drawn sword appears to Joshua and, asked whose side he is on, says 'No', identifies himself as commander of YHWH's army who has now come; Joshua prostrates himself, and the commander orders him to remove his sandal because the place is holy, which Joshua does.",
+  "speaker": {
+   "type": "other_being",
+   "name": "commander of the army of YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [
+   {
+    "evaluator": "commander of the army of YHWH",
+    "of": "the place",
+    "ref": "Josh.5.15",
+    "note": "declares it holy"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "reality"
+  ],
+  "topics": [
+   "holiness",
+   "army",
+   "worship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שַׂר",
+    "gloss": "commander"
+   },
+   {
+    "lemma": "צָבָא",
+    "gloss": "army, host"
+   },
+   {
+    "lemma": "קֹדֶשׁ",
+    "gloss": "holiness"
+   },
+   {
+    "lemma": "חֶרֶב",
+    "gloss": "sword"
+   }
+  ],
+  "form": {
+   "label": "encounter report with dialogue",
+   "criterion": "wayyiqtol vision introduction וַיִּשָּׂא עֵינָיו וַיַּרְא וְהִנֵּה + dialogue"
+  },
+  "setting": "Near (or 'in') Jericho before the siege.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.3.5",
+    "type": "repetition",
+    "note": "שַׁל־נְעָלֶיךָ מֵעַל רַגְלֶיךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת־קֹדֶשׁ הוּא"
+   },
+   {
+    "ref": "Num.22.31",
+    "type": "repetition",
+    "note": "וְחַרְבּוֹ שְׁלֻפָה בְּיָדוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The figure's commission after 'now I have come' is not stated; whether 'No' answers the either/or question or introduces a correction is left open; the episode has no narrated sequel before 6.1.",
+  "flag": null
+ },
+ {
+  "id": "Josh.6.1a",
+  "ref": "Josh.6.1",
+  "end": "Josh.6.1",
+  "heb": "וִירִיחוֹ סֹגֶרֶת וּמְסֻגֶּרֶת מִפְּנֵי בְּנֵי יִשְׂרָאֵל אֵין יוֹצֵא וְאֵין בָּא",
+  "gloss": "And Jericho was shut up and shut tight because of the sons of Israel; none going out and none coming in.",
+  "claim": "The narrator states that Jericho was tightly closed because of Israel, with no one going out or coming in.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "siege",
+   "jericho"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "סָגַר",
+    "gloss": "shut"
+   },
+   {
+    "lemma": "יְרִיחוֹ",
+    "gloss": "Jericho"
+   }
+  ],
+  "form": {
+   "label": "narrative background clause",
+   "criterion": "waw + noun + participle circumstantial clause"
+  },
+  "setting": "Jericho before the siege.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.6.2a",
+  "ref": "Josh.6.2",
+  "end": "Josh.6.5",
+  "heb": "רְאֵה נָתַתִּי בְיָדְךָ אֶת־יְרִיחוֹ וְאֶת־מַלְכָּהּ גִּבּוֹרֵי הֶחָיִל … יָרִיעוּ כָל־הָעָם תְּרוּעָה גְדוֹלָה וְנָפְלָה חוֹמַת הָעִיר תַּחְתֶּיהָ",
+  "gloss": "See, I have given into your hand Jericho and its king, mighty men of valour … all the people shall shout a great shout and the wall of the city will fall in its place",
+  "claim": "YHWH declares that He has given Jericho and its king into Joshua's hand and instructs that the warriors circle the city once daily for six days, seven priests bear seven ram's-horn trumpets before the ark, and on the seventh day they circle seven times, and at the trumpet blast the people shout and the wall falls.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "siege",
+   "trumpet",
+   "ark",
+   "wall"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שׁוֹפָר",
+    "gloss": "ram's horn"
+   },
+   {
+    "lemma": "יוֹבֵל",
+    "gloss": "ram's horn, jubilee horn"
+   },
+   {
+    "lemma": "תְּרוּעָה",
+    "gloss": "shout"
+   },
+   {
+    "lemma": "חוֹמָה",
+    "gloss": "wall"
+   }
+  ],
+  "form": {
+   "label": "divine speech (battle instruction)",
+   "criterion": "direct speech with sequence of weqatal instructions"
+  },
+  "setting": "Outside Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.8.1",
+    "type": "repetition",
+    "note": "רְאֵה נָתַתִּי בְיָדְךָ"
+   }
+  ],
+  "divergence": "6.5 ketiv בשמעכם, qere כְּשָׁמְעֲכֶם 'when you hear'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 6.5; unverified."
+  }
+ },
+ {
+  "id": "Josh.6.6a",
+  "ref": "Josh.6.6",
+  "end": "Josh.6.7",
+  "heb": "שְׂאוּ אֶת־אֲרוֹן הַבְּרִית … ויאמרו אֶל־הָעָם עִבְרוּ וְסֹבּוּ אֶת־הָעִיר וְהֶחָלוּץ יַעֲבֹר לִפְנֵי אֲרוֹן יְהוָה",
+  "gloss": "Lift up the ark of the covenant … and they said to the people: Pass on and go around the city, and let the armed one pass before the ark of YHWH",
+  "claim": "Joshua instructs the priests to carry the ark with seven priests bearing seven horns before it, and the people are told to march around the city with the armed vanguard before the ark.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the priests; the people",
+  "evaluations": [],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "ark",
+   "procession",
+   "priest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אָרוֹן",
+    "gloss": "ark"
+   },
+   {
+    "lemma": "סָבַב",
+    "gloss": "go around"
+   },
+   {
+    "lemma": "חָלוּץ",
+    "gloss": "armed man"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Outside Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "6.7 ketiv ויאמרו 'and they said', qere וַיֹּאמֶר 'and he said'.",
+  "metaCandidate": null,
+  "ambiguity": "The speaker of 6.7 is Joshua (qere) or unnamed plural speakers (ketiv).",
+  "flag": {
+   "reason": "Ketiv/qere at 6.7 (speaker of 6.7 plural vs singular); unverified."
+  }
+ },
+ {
+  "id": "Josh.6.8a",
+  "ref": "Josh.6.8",
+  "end": "Josh.6.11",
+  "heb": "לֹא תָרִיעוּ וְלֹא־תַשְׁמִיעוּ אֶת־קוֹלְכֶם וְלֹא־יֵצֵא מִפִּיכֶם דָּבָר … וַיַּסֵּב אֲרוֹן־יְהוָה אֶת־הָעִיר הַקֵּף פַּעַם אֶחָת",
+  "gloss": "You shall not shout and you shall not let your voice be heard, and no word shall go out of your mouth … And the ark of YHWH went around the city, circling once",
+  "claim": "The narrator describes the first day's procession of armed men, seven priests blowing horns, the ark and the rear guard; Joshua commands the people to keep silence until he tells them to shout; the ark circles the city once and they return to camp.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "procession",
+   "silence",
+   "ark",
+   "trumpet"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רוּעַ",
+    "gloss": "shout (hiphil)"
+   },
+   {
+    "lemma": "מְאַסֵּף",
+    "gloss": "rear guard"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "First day of the siege of Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "6.9 ketiv תקעו, qere תֹּקְעֵי 'blowing (participle)'.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 6.9; unverified."
+  }
+ },
+ {
+  "id": "Josh.6.12a",
+  "ref": "Josh.6.12",
+  "end": "Josh.6.14",
+  "heb": "וַיָּסֹבּוּ אֶת־הָעִיר בַּיּוֹם הַשֵּׁנִי פַּעַם אַחַת וַיָּשֻׁבוּ הַמַּחֲנֶה כֹּה עָשׂוּ שֵׁשֶׁת יָמִים",
+  "gloss": "And they went around the city on the second day once and returned to the camp; thus they did six days.",
+  "claim": "The narrator states that Joshua rose early, the priests carried the ark with the seven horns, armed men and rear guard, and they circled the city once on the second day and so for six days.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "procession",
+   "trumpet"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "סָבַב",
+    "gloss": "go around"
+   },
+   {
+    "lemma": "שֵׁשֶׁת יָמִים",
+    "gloss": "six days"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Days two to six of the siege.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.3",
+    "type": "fulfillment",
+    "note": "כֹּה תַעֲשֶׂה שֵׁשֶׁת יָמִים → כֹּה עָשׂוּ שֵׁשֶׁת יָמִים"
+   }
+  ],
+  "divergence": "6.13 ketiv הולך, qere הָלוֹךְ (infinitive).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 6.13; unverified."
+  }
+ },
+ {
+  "id": "Josh.6.15a",
+  "ref": "Josh.6.15",
+  "end": "Josh.6.16",
+  "heb": "רַק בַּיּוֹם הַהוּא סָבְבוּ אֶת־הָעִיר שֶׁבַע פְּעָמִים … הָרִיעוּ כִּי־נָתַן יְהוָה לָכֶם אֶת־הָעִיר",
+  "gloss": "only on that day they went around the city seven times … Shout, for YHWH has given you the city",
+  "claim": "The narrator states that on the seventh day they rose at dawn and circled seven times; at the seventh time, as the priests blew, Joshua told the people to shout because YHWH had given them the city.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the people",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "trumpet",
+   "shout",
+   "seven"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שֶׁבַע",
+    "gloss": "seven"
+   },
+   {
+    "lemma": "רוּעַ",
+    "gloss": "shout (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Seventh day of the siege.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.6.17a",
+  "ref": "Josh.6.17",
+  "end": "Josh.6.19",
+  "heb": "וְהָיְתָה הָעִיר חֵרֶם הִיא וְכָל־אֲשֶׁר־בָּהּ לַיהוָה רַק רָחָב הַזּוֹנָה תִּחְיֶה … וְרַק־אַתֶּם שִׁמְרוּ מִן־הַחֵרֶם פֶּן־תַּחֲרִימוּ … וְכֹל כֶּסֶף וְזָהָב וּכְלֵי נְחֹשֶׁת וּבַרְזֶל קֹדֶשׁ הוּא לַיהוָה",
+  "gloss": "And the city shall be devoted, it and all that is in it, to YHWH; only Rahab the harlot shall live … And you, only keep yourselves from the devoted thing lest you devote … And all silver and gold and vessels of bronze and iron are holy to YHWH",
+  "claim": "Joshua declares the city and everything in it devoted to YHWH, except Rahab and those with her, who shall live because she hid the messengers; he warns the people to keep from the devoted things lest they bring the camp of Israel under devotion and trouble it, and declares the metals holy to YHWH, to go into YHWH's treasury.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the people",
+  "evaluations": [
+   {
+    "evaluator": "Joshua",
+    "of": "Rahab",
+    "ref": "Josh.6.17",
+    "note": "she shall live 'because she hid the messengers'"
+   }
+  ],
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "topics": [
+   "devotion",
+   "holiness",
+   "treasury",
+   "rahab"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חֵרֶם",
+    "gloss": "devoted thing, ban"
+   },
+   {
+    "lemma": "קֹדֶשׁ",
+    "gloss": "holy"
+   },
+   {
+    "lemma": "אוֹצָר",
+    "gloss": "treasury"
+   },
+   {
+    "lemma": "עָכַר",
+    "gloss": "trouble"
+   }
+  ],
+  "form": {
+   "label": "direct speech (ban regulation)",
+   "criterion": "apodictic declarations and prohibition with פֶּן"
+  },
+  "setting": "Seventh day, before the wall falls.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.7.26",
+    "type": "formula",
+    "note": "חֵרֶם / devoted things to be kept from"
+   },
+   {
+    "ref": "Josh.7.25",
+    "type": "callback",
+    "note": "עָכַר: וַעֲכַרְתֶּם אוֹתוֹ → מֶה עֲכַרְתָּנוּ"
+   }
+  ],
+  "divergence": "6.18 MT פֶּן־תַּחֲרִימוּ 'lest you devote'; LXX is reported to reflect 'lest you covet' (תַּחְמְדוּ).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported LXX variant at 6.18 unverified; MT sense of תַּחֲרִימוּ here uncertain."
+  }
+ },
+ {
+  "id": "Josh.6.20a",
+  "ref": "Josh.6.20",
+  "end": "Josh.6.21",
+  "heb": "וַיָּרִיעוּ הָעָם תְּרוּעָה גְדוֹלָה וַתִּפֹּל הַחוֹמָה תַּחְתֶּיהָ וַיַּעַל הָעָם הָעִירָה אִישׁ נֶגְדּוֹ וַיִּלְכְּדוּ אֶת־הָעִיר … וַיַּחֲרִימוּ אֶת־כָּל־אֲשֶׁר בָּעִיר",
+  "gloss": "and the people shouted a great shout and the wall fell in its place, and the people went up into the city, each man straight before him, and they captured the city … and they devoted all that was in the city",
+  "claim": "The narrator states that at the trumpet sound the people shouted, the wall fell, the people went straight up into the city and took it, and they devoted to destruction all in it, man and woman, young and old, ox, sheep and donkey.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "wall",
+   "conquest",
+   "devotion",
+   "jericho"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חוֹמָה",
+    "gloss": "wall"
+   },
+   {
+    "lemma": "לָכַד",
+    "gloss": "capture"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote to destruction (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Fall of Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.5",
+    "type": "fulfillment",
+    "note": "וְנָפְלָה חוֹמַת הָעִיר תַּחְתֶּיהָ ... וְעָלוּ הָעָם אִישׁ נֶגְדּוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Jericho (Tell es-Sultan) excavations: dating of fallen fortifications and destruction layers (Garstang, Kenyon, Wood, Nigro)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.6.22a",
+  "ref": "Josh.6.22",
+  "end": "Josh.6.25",
+  "heb": "כַּאֲשֶׁר נִשְׁבַּעְתֶּם לָהּ … וְאֶת־רָחָב הַזּוֹנָה וְאֶת־בֵּית אָבִיהָ וְאֶת־כָּל־אֲשֶׁר־לָהּ הֶחֱיָה יְהוֹשֻׁעַ וַתֵּשֶׁב בְּקֶרֶב יִשְׂרָאֵל עַד הַיּוֹם הַזֶּה כִּי הֶחְבִּיאָה אֶת־הַמַּלְאָכִים",
+  "gloss": "as you swore to her … And Rahab the harlot and her father's house and all that was hers Joshua kept alive, and she dwelt in the midst of Israel to this day, because she hid the messengers",
+  "claim": "Joshua sends the two spies to bring out Rahab and her family as they swore; they place them outside the camp; the city is burned and the metals given to the treasury of YHWH's house; Joshua spares Rahab, who lives in Israel to this day because she hid the messengers.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Rahab",
+    "ref": "Josh.6.25",
+    "note": "spared 'because she hid the messengers'"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "oath",
+   "rahab",
+   "rescue",
+   "treasury"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָיָה",
+    "gloss": "keep alive (hiphil)"
+   },
+   {
+    "lemma": "שָׁבַע",
+    "gloss": "swear"
+   },
+   {
+    "lemma": "חָבָא",
+    "gloss": "hide (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Fall of Jericho; narrator's present ('to this day').",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.2.14",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר נִשְׁבַּעְתֶּם לָהּ; oath of 2.12-14"
+   },
+   {
+    "ref": "Josh.6.17",
+    "type": "repetition",
+    "note": "כִּי הֶחְבְּאַתָה אֶת־הַמַּלְאָכִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "'The house of YHWH' (בֵּית־יְהוָה, 6.24) is not identified with a structure.",
+  "flag": null
+ },
+ {
+  "id": "Josh.6.26a",
+  "ref": "Josh.6.26",
+  "end": "Josh.6.26",
+  "heb": "אָרוּר הָאִישׁ לִפְנֵי יְהוָה אֲשֶׁר יָקוּם וּבָנָה אֶת־הָעִיר הַזֹּאת אֶת־יְרִיחוֹ בִּבְכֹרוֹ יְיַסְּדֶנָּה וּבִצְעִירוֹ יַצִּיב דְּלָתֶיהָ",
+  "gloss": "Cursed before YHWH be the man who rises and builds this city, Jericho; with his firstborn he shall lay its foundation and with his youngest he shall set up its doors",
+  "claim": "Joshua swears an oath pronouncing cursed before YHWH any man who rebuilds Jericho, declaring that he will found it at the cost of his firstborn and set its gates at the cost of his youngest.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the people (oath)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "curse",
+   "oath",
+   "jericho"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אָרוּר",
+    "gloss": "cursed"
+   },
+   {
+    "lemma": "בָּנָה",
+    "gloss": "build"
+   },
+   {
+    "lemma": "בְּכוֹר",
+    "gloss": "firstborn"
+   }
+  ],
+  "form": {
+   "label": "curse formula",
+   "criterion": "אָרוּר + participle/relative clause; oath introduced by וַיַּשְׁבַּע"
+  },
+  "setting": "Immediately after the destruction of Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Kgs.16.34",
+    "type": "fulfillment",
+    "note": "בַּאֲבִירָם בְּכֹרוֹ יִסְּדָהּ וּבִשְׂגִיב צְעִירוֹ הִצִּיב דְּלָתֶיהָ כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר בְּיַד יְהוֹשֻׁעַ"
+   }
+  ],
+  "divergence": "LXX is reported to add a statement that Hiel of Bethel did so (cf. 1Kgs 16.34).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported LXX plus at 6.26 unverified."
+  }
+ },
+ {
+  "id": "Josh.6.27a",
+  "ref": "Josh.6.27",
+  "end": "Josh.6.27",
+  "heb": "וַיְהִי יְהוָה אֶת־יְהוֹשֻׁעַ וַיְהִי שָׁמְעוֹ בְּכָל־הָאָרֶץ",
+  "gloss": "And YHWH was with Joshua, and his fame was in all the land.",
+  "claim": "The narrator states that YHWH was with Joshua and his fame spread through all the land.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.6.27",
+    "note": "YHWH was with him; his fame filled the land"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "presence",
+   "fame",
+   "leadership"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "הָיָה אֶת",
+    "gloss": "be with"
+   },
+   {
+    "lemma": "שֹׁמַע",
+    "gloss": "report, fame"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "After Jericho.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.5",
+    "type": "fulfillment",
+    "note": "אֶהְיֶה עִמָּךְ → וַיְהִי יְהוָה אֶת־יְהוֹשֻׁעַ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.1a",
+  "ref": "Josh.7.1",
+  "end": "Josh.7.1",
+  "heb": "וַיִּמְעֲלוּ בְנֵי־יִשְׂרָאֵל מַעַל בַּחֵרֶם וַיִּקַּח עָכָן בֶּן־כַּרְמִי בֶן־זַבְדִּי בֶן־זֶרַח לְמַטֵּה יְהוּדָה מִן־הַחֵרֶם וַיִּחַר־אַף יְהוָה בִּבְנֵי יִשְׂרָאֵל",
+  "gloss": "And the sons of Israel acted unfaithfully in the devoted thing: Achan son of Carmi son of Zabdi son of Zerah, of the tribe of Judah, took from the devoted thing, and the anger of YHWH burned against the sons of Israel.",
+  "claim": "The narrator states that Israel committed a breach of faith regarding the devoted things, in that Achan of Judah took from them, and YHWH's anger burned against Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the sons of Israel",
+    "ref": "Josh.7.1",
+    "note": "'acted unfaithfully' (וַיִּמְעֲלוּ מַעַל) through Achan's act"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Achan",
+    "ref": "Josh.7.1",
+    "note": "took from the devoted things"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "sin",
+   "devotion",
+   "anger"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מַעַל",
+    "gloss": "unfaithful act"
+   },
+   {
+    "lemma": "חֵרֶם",
+    "gloss": "devoted thing"
+   },
+   {
+    "lemma": "אַף",
+    "gloss": "anger"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "After the fall of Jericho; the narrator discloses to the hearers what the characters do not yet know.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.18",
+    "type": "back_reference",
+    "note": "warning שִׁמְרוּ מִן־הַחֵרֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.2a",
+  "ref": "Josh.7.2",
+  "end": "Josh.7.5",
+  "heb": "אַל־יַעַל כָּל־הָעָם … כִּי מְעַט הֵמָּה … וַיַּכּוּ מֵהֶם אַנְשֵׁי הָעַי כִּשְׁלֹשִׁים וְשִׁשָּׁה אִישׁ … וַיִּמַּס לְבַב־הָעָם וַיְהִי לְמָיִם",
+  "gloss": "Let not all the people go up … for they are few … And the men of Ai struck of them about thirty-six men … and the heart of the people melted and became water",
+  "claim": "The narrator states that Joshua sent men to spy out Ai near Beth-aven east of Bethel; they advised sending only two or three thousand because Ai's people were few; about three thousand went up, fled before Ai, lost about thirty-six men, and the people's heart melted.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "defeat",
+   "espionage",
+   "ai",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עַי",
+    "gloss": "Ai"
+   },
+   {
+    "lemma": "נוּס",
+    "gloss": "flee"
+   },
+   {
+    "lemma": "מָסַס",
+    "gloss": "melt"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Ai, east of Bethel.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.5.1",
+    "type": "repetition",
+    "note": "וַיִּמַּס לְבָבָם, now of Israel: וַיִּמַּס לְבַב־הָעָם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Identification of Ai with et-Tell and its occupational history (Marquet-Krause, Callaway); alternative sites (Khirbet el-Maqatir)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.6a",
+  "ref": "Josh.7.6",
+  "end": "Josh.7.9",
+  "heb": "אֲהָהּ אֲדֹנָי יְהוִה לָמָה הֵעֲבַרְתָּ הַעֲבִיר אֶת־הָעָם הַזֶּה אֶת־הַיַּרְדֵּן לָתֵת אֹתָנוּ בְּיַד הָאֱמֹרִי לְהַאֲבִידֵנוּ … וּמַה־תַּעֲשֵׂה לְשִׁמְךָ הַגָּדוֹל",
+  "gloss": "Alas, Lord YHWH, why did you indeed bring this people over the Jordan to give us into the hand of the Amorite to destroy us … and what will you do for your great name?",
+  "claim": "The narrator states that Joshua and the elders tore their clothes and lay before the ark till evening; Joshua asks YHWH why He brought the people over the Jordan to have them destroyed, laments Israel's retreat, and asks what YHWH will do for His great name when the Canaanites cut off Israel's name.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "lament",
+   "name",
+   "defeat"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֲהָהּ",
+    "gloss": "alas"
+   },
+   {
+    "lemma": "אָבַד",
+    "gloss": "perish (hiphil: destroy)"
+   },
+   {
+    "lemma": "שֵׁם",
+    "gloss": "name"
+   }
+  ],
+  "form": {
+   "label": "lament (complaint prayer)",
+   "criterion": "exclamation אֲהָהּ + vocative + לָמָה question; mourning rites"
+  },
+  "setting": "Before the ark after the defeat at Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.32.12",
+    "type": "formula",
+    "note": "appeal to what the nations will say/do; לָמָה ... "
+   },
+   {
+    "ref": "Num.14.15",
+    "type": "formula",
+    "note": "concern for YHWH's reputation among the inhabitants"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.10a",
+  "ref": "Josh.7.10",
+  "end": "Josh.7.12",
+  "heb": "חָטָא יִשְׂרָאֵל וְגַם עָבְרוּ אֶת־בְּרִיתִי אֲשֶׁר צִוִּיתִי אוֹתָם וְגַם לָקְחוּ מִן־הַחֵרֶם וְגַם גָּנְבוּ וְגַם כִּחֲשׁוּ וְגַם שָׂמוּ בִכְלֵיהֶם … לֹא אוֹסִיף לִהְיוֹת עִמָּכֶם אִם־לֹא תַשְׁמִידוּ הַחֵרֶם מִקִּרְבְּכֶם",
+  "gloss": "Israel has sinned, and also they have transgressed my covenant which I commanded them, and also they have taken from the devoted thing, and also stolen, and also deceived, and also put it among their vessels … I will no longer be with you unless you destroy the devoted thing from your midst",
+  "claim": "YHWH tells Joshua to rise, declares that Israel has sinned, transgressed His covenant, taken, stolen, deceived and hidden devoted things, and that therefore they cannot stand before their enemies, having become devoted themselves; He will not be with them unless they destroy the devoted thing from among them.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [
+   {
+    "evaluator": "God",
+    "of": "Israel",
+    "ref": "Josh.7.11",
+    "note": "'Israel has sinned' and transgressed His covenant"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "law",
+   "god_nature"
+  ],
+  "topics": [
+   "sin",
+   "covenant",
+   "devotion",
+   "theft"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָטָא",
+    "gloss": "sin"
+   },
+   {
+    "lemma": "בְּרִית",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "גָּנַב",
+    "gloss": "steal"
+   },
+   {
+    "lemma": "כָּחַשׁ",
+    "gloss": "deceive"
+   }
+  ],
+  "form": {
+   "label": "divine speech (accusation)",
+   "criterion": "series of perfects joined by וְגַם; conditional אִם־לֹא"
+  },
+  "setting": "Before the ark after the defeat at Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.18",
+    "type": "callback",
+    "note": "לְחֵרֶם: וְשַׂמְתֶּם אֶת־מַחֲנֵה יִשְׂרָאֵל לְחֵרֶם → כִּי הָיוּ לְחֵרֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.13a",
+  "ref": "Josh.7.13",
+  "end": "Josh.7.15",
+  "heb": "כִּי כֹה אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל חֵרֶם בְּקִרְבְּךָ יִשְׂרָאֵל … וְהָיָה הַנִּלְכָּד בַּחֵרֶם יִשָּׂרֵף בָּאֵשׁ אֹתוֹ וְאֶת־כָּל־אֲשֶׁר־לוֹ כִּי עָבַר אֶת־בְּרִית יְהוָה וְכִי־עָשָׂה נְבָלָה בְּיִשְׂרָאֵל",
+  "gloss": "for thus says YHWH, God of Israel: A devoted thing is in your midst, Israel … And the one taken with the devoted thing shall be burned with fire, he and all that is his, because he transgressed the covenant of YHWH and because he did a disgraceful thing in Israel",
+  "claim": "YHWH commands Joshua to sanctify the people and announce, in His name, that a devoted thing is among them; in the morning they are to come near by tribe, clan, household and man as YHWH takes them, and the one taken is to be burned with all he has because he transgressed YHWH's covenant and did a disgraceful thing in Israel.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua (to relay to the people)",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "topics": [
+   "lot",
+   "devotion",
+   "covenant",
+   "penalty"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "לָכַד",
+    "gloss": "take (by lot)"
+   },
+   {
+    "lemma": "נְבָלָה",
+    "gloss": "disgraceful thing"
+   },
+   {
+    "lemma": "שָׂרַף",
+    "gloss": "burn"
+   }
+  ],
+  "form": {
+   "label": "divine speech with messenger formula and casuistic ruling",
+   "criterion": "כֹּה אָמַר יְהוָה; וְהָיָה + participle + penalty"
+  },
+  "setting": "Eve of the inquiry.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.34.7",
+    "type": "formula",
+    "note": "נְבָלָה עָשָׂה בְיִשְׂרָאֵל"
+   },
+   {
+    "ref": "Deut.22.21",
+    "type": "formula",
+    "note": "כִּי־עָשְׂתָה נְבָלָה בְּיִשְׂרָאֵל"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.16a",
+  "ref": "Josh.7.16",
+  "end": "Josh.7.18",
+  "heb": "וַיִּלָּכֵד שֵׁבֶט יְהוּדָה … וַיַּקְרֵב אֶת־בֵּיתוֹ לַגְּבָרִים וַיִּלָּכֵד עָכָן בֶּן־כַּרְמִי בֶן־זַבְדִּי בֶּן־זֶרַח לְמַטֵּה יְהוּדָה",
+  "gloss": "and the tribe of Judah was taken … And he brought near his household man by man, and Achan son of Carmi son of Zabdi son of Zerah, of the tribe of Judah, was taken",
+  "claim": "The narrator states that Joshua brought Israel near by tribes and Judah was taken, then the clan of the Zerahites, then Zabdi, then Achan.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "lot",
+   "tribe",
+   "genealogy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "לָכַד",
+    "gloss": "take (niphal: be taken)"
+   },
+   {
+    "lemma": "קָרַב",
+    "gloss": "bring near"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Morning of the inquiry.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "7.17 'the clan of Judah' and 'by men' (לַגְּבָרִים) where 'by households' might be expected; some witnesses are reported to read differently.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported versional variants in 7.17 unverified."
+  }
+ },
+ {
+  "id": "Josh.7.19a",
+  "ref": "Josh.7.19",
+  "end": "Josh.7.21",
+  "heb": "בְּנִי שִׂים־נָא כָבוֹד לַיהוָה אֱלֹהֵי יִשְׂרָאֵל … אָמְנָה אָנֹכִי חָטָאתִי … ואראה בַשָּׁלָל אַדֶּרֶת שִׁנְעָר אַחַת טוֹבָה וּמָאתַיִם שְׁקָלִים כֶּסֶף וּלְשׁוֹן זָהָב אֶחָד חֲמִשִּׁים שְׁקָלִים מִשְׁקָלוֹ וָאֶחְמְדֵם וָאֶקָּחֵם",
+  "gloss": "My son, give glory to YHWH God of Israel … Truly I have sinned … And I saw among the spoil a fine mantle of Shinar, and two hundred shekels of silver, and one tongue of gold, fifty shekels its weight, and I coveted them and took them",
+  "claim": "Joshua urges Achan to give glory to YHWH and confess; Achan confesses that he sinned against YHWH, coveted and took a mantle of Shinar, two hundred shekels of silver and a gold bar of fifty shekels, hidden in the ground in his tent.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua; Achan",
+   "mediator": null
+  },
+  "addressee": "Achan; Joshua",
+  "evaluations": [
+   {
+    "evaluator": "Achan",
+    "of": "himself",
+    "ref": "Josh.7.20",
+    "note": "'I have sinned against YHWH'"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "confession",
+   "covetousness",
+   "theft",
+   "silver"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כָּבוֹד",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "תּוֹדָה",
+    "gloss": "confession, praise"
+   },
+   {
+    "lemma": "חָמַד",
+    "gloss": "covet"
+   },
+   {
+    "lemma": "שֶׁקֶל",
+    "gloss": "shekel"
+   }
+  ],
+  "form": {
+   "label": "dialogue (confession)",
+   "criterion": "direct speech exchange; first-person confession חָטָאתִי"
+  },
+  "setting": "Before Joshua after the lot.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.20.17",
+    "type": "formula",
+    "note": "לֹא תַחְמֹד (root חמד)"
+   }
+  ],
+  "divergence": "7.21 ketiv ואראה, qere וָאֵרֶא; ketiv הָאָהֳלִי (article with suffix).",
+  "metaCandidate": "'Mantle of Shinar' (Babylonian garment) and weight-standard shekels and gold bars in Late Bronze/Iron Age records",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 7.21; unverified."
+  }
+ },
+ {
+  "id": "Josh.7.22a",
+  "ref": "Josh.7.22",
+  "end": "Josh.7.23",
+  "heb": "וַיִּשְׁלַח יְהוֹשֻׁעַ מַלְאָכִים וַיָּרֻצוּ הָאֹהֱלָה וְהִנֵּה טְמוּנָה בְּאָהֳלוֹ וְהַכֶּסֶף תַּחְתֶּיהָ",
+  "gloss": "And Joshua sent messengers and they ran to the tent, and behold, it was hidden in his tent, and the silver under it.",
+  "claim": "The narrator states that messengers found the items hidden in Achan's tent with the silver underneath and laid them out before YHWH before Joshua and all Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "evidence",
+   "tent"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "טָמַן",
+    "gloss": "hide"
+   },
+   {
+    "lemma": "יָצַק",
+    "gloss": "pour out, lay out"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Israelite camp.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.7.21",
+    "type": "repetition",
+    "note": "טְמוּנִים ... בְּתוֹךְ הָאָהֳלִי וְהַכֶּסֶף תַּחְתֶּיהָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.7.24a",
+  "ref": "Josh.7.24",
+  "end": "Josh.7.26",
+  "heb": "מֶה עֲכַרְתָּנוּ יַעְכֳּרְךָ יְהוָה בַּיּוֹם הַזֶּה … וַיָּשָׁב יְהוָה מֵחֲרוֹן אַפּוֹ עַל־כֵּן קָרָא שֵׁם הַמָּקוֹם הַהוּא עֵמֶק עָכוֹר עַד הַיּוֹם הַזֶּה",
+  "gloss": "Why have you troubled us? YHWH will trouble you this day … and YHWH turned from the heat of his anger; therefore the name of that place is called the Valley of Achor to this day",
+  "claim": "The narrator states that Joshua and all Israel took Achan, the goods, his sons and daughters, animals and tent to the Valley of Achor; Joshua declares that YHWH will trouble him as he troubled Israel; all Israel stoned and burned them, raised a heap of stones that remains to this day, YHWH turned from His anger, and the place was named Valley of Achor.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "Joshua",
+    "of": "Achan",
+    "ref": "Josh.7.25",
+    "note": "'you have troubled us' (עֲכַרְתָּנוּ)"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography",
+   "god_nature"
+  ],
+  "topics": [
+   "penalty",
+   "stoning",
+   "name",
+   "anger"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָכַר",
+    "gloss": "trouble"
+   },
+   {
+    "lemma": "רָגַם",
+    "gloss": "stone"
+   },
+   {
+    "lemma": "חָרוֹן",
+    "gloss": "burning (of anger)"
+   },
+   {
+    "lemma": "גַּל",
+    "gloss": "heap"
+   }
+  ],
+  "form": {
+   "label": "aetiology with execution narrative",
+   "criterion": "wayyiqtol chain with naming formula עַל־כֵּן קָרָא שֵׁם ... עַד הַיּוֹם הַזֶּה"
+  },
+  "setting": "Valley of Achor; narrator's present.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.18",
+    "type": "callback",
+    "note": "וַעֲכַרְתֶּם אוֹתוֹ"
+   },
+   {
+    "ref": "1Chr.2.7",
+    "type": "callback",
+    "note": "עָכָר עוֹכֵר יִשְׂרָאֵל"
+   },
+   {
+    "ref": "Hos.2.17",
+    "type": "callback",
+    "note": "עֵמֶק עָכוֹר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The plural 'them' (אֹתָם) in 7.25 leaves open whether the sons and daughters were stoned and burned with Achan.",
+  "flag": null
+ },
+ {
+  "id": "Josh.8.1a",
+  "ref": "Josh.8.1",
+  "end": "Josh.8.2",
+  "heb": "אַל־תִּירָא וְאַל־תֵּחָת קַח עִמְּךָ אֵת כָּל־עַם הַמִּלְחָמָה וְקוּם עֲלֵה הָעָי רְאֵה נָתַתִּי בְיָדְךָ אֶת־מֶלֶךְ הָעַי … רַק־שְׁלָלָהּ וּבְהֶמְתָּהּ תָּבֹזּוּ לָכֶם",
+  "gloss": "Do not fear and do not be dismayed; take with you all the people of war and arise, go up to Ai; see, I have given into your hand the king of Ai … only its spoil and its cattle you may plunder for yourselves",
+  "claim": "YHWH tells Joshua not to fear, to take all the fighting men against Ai, declares that He has given Ai's king, people, city and land into his hand, commands that Ai be treated as Jericho except that its spoil and cattle may be taken, and orders an ambush behind the city.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "war",
+   "spoil",
+   "ambush",
+   "ai"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָתַן בְּיָד",
+    "gloss": "give into hand"
+   },
+   {
+    "lemma": "בָּזַז",
+    "gloss": "plunder"
+   },
+   {
+    "lemma": "אֹרֵב",
+    "gloss": "ambush"
+   }
+  ],
+  "form": {
+   "label": "divine speech (battle oracle)",
+   "criterion": "prohibitions אַל־תִּירָא + imperatives + perfect of assurance נָתַתִּי"
+  },
+  "setting": "After the execution of Achan.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.1.21",
+    "type": "formula",
+    "note": "אַל־תִּירָא וְאַל־תֵּחָת"
+   },
+   {
+    "ref": "Josh.6.2",
+    "type": "repetition",
+    "note": "רְאֵה נָתַתִּי בְיָדְךָ"
+   },
+   {
+    "ref": "Deut.20.14",
+    "type": "formula",
+    "note": "spoil and cattle תָּבֹז לָךְ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.3a",
+  "ref": "Josh.8.3",
+  "end": "Josh.8.8",
+  "heb": "וַיִּבְחַר יְהוֹשֻׁעַ שְׁלֹשִׁים אֶלֶף אִישׁ … וּנְתָנָהּ יְהוָה אֱלֹהֵיכֶם בְּיֶדְכֶם … וְהָיָה כְּתָפְשְׂכֶם אֶת־הָעִיר תַּצִּיתוּ אֶת־הָעִיר בָּאֵשׁ כִּדְבַר יְהוָה תַּעֲשׂוּ רְאוּ צִוִּיתִי אֶתְכֶם",
+  "gloss": "And Joshua chose thirty thousand men … and YHWH your God will give it into your hand … And when you seize the city you shall set the city on fire; according to the word of YHWH you shall do; see, I have commanded you",
+  "claim": "The narrator states that Joshua chose thirty thousand warriors and sent them by night, instructing them to lie in ambush behind the city while he and the people feigned flight to draw Ai's men out, then to seize and burn the city as YHWH commanded, since YHWH would give it into their hand.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the ambush force",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "ambush",
+   "war",
+   "fire",
+   "ai"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אָרַב",
+    "gloss": "lie in ambush"
+   },
+   {
+    "lemma": "נוּס",
+    "gloss": "flee"
+   },
+   {
+    "lemma": "יָצַת",
+    "gloss": "set on fire"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Night before the battle of Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The relation of the thirty thousand sent (8.3) to the five thousand placed in ambush (8.12) is not stated.",
+  "flag": null
+ },
+ {
+  "id": "Josh.8.9a",
+  "ref": "Josh.8.9",
+  "end": "Josh.8.13",
+  "heb": "וַיִּשְׁלָחֵם יְהוֹשֻׁעַ וַיֵּלְכוּ אֶל־הַמַּאְרָב … וַיִּקַּח כַּחֲמֵשֶׁת אֲלָפִים אִישׁ וַיָּשֶׂם אוֹתָם אֹרֵב בֵּין בֵּית־אֵל וּבֵין הָעַי מִיָּם לָעִיר",
+  "gloss": "And Joshua sent them and they went to the ambush … And he took about five thousand men and set them as an ambush between Bethel and Ai, west of the city",
+  "claim": "The narrator states that the ambush took position between Bethel and Ai west of the city, Joshua lodged with the people, then went up with the elders and the army, camped north of Ai with a valley between, and set about five thousand in ambush to the west.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "ambush",
+   "army",
+   "topography"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מַאְרָב",
+    "gloss": "ambush place"
+   },
+   {
+    "lemma": "גַּי",
+    "gloss": "valley"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Around Ai, between Bethel and Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "8.11 ketiv בינו, qere בֵּינָיו; LXX is reported to lack 8.11b-13.",
+  "metaCandidate": "Topography of Bethel (Beitin) and Ai (et-Tell)",
+  "ambiguity": "The text gives thirty thousand (8.3) and five thousand (8.12) without stating their relation.",
+  "flag": {
+   "reason": "Ketiv/qere at 8.11 and reported LXX minus at 8.11b-13 unverified."
+  }
+ },
+ {
+  "id": "Josh.8.14a",
+  "ref": "Josh.8.14",
+  "end": "Josh.8.17",
+  "heb": "וְהוּא לֹא יָדַע כִּי־אֹרֵב לוֹ מֵאַחֲרֵי הָעִיר … וְלֹא־נִשְׁאַר אִישׁ בָּעַי וּבֵית אֵל אֲשֶׁר לֹא־יָצְאוּ אַחֲרֵי יִשְׂרָאֵל וַיַּעַזְבוּ אֶת־הָעִיר פְּתוּחָה",
+  "gloss": "and he did not know that an ambush was against him behind the city … And not a man remained in Ai and Bethel who did not go out after Israel, and they left the city open",
+  "claim": "The narrator states that the king of Ai and his people hurried out to battle toward the Arabah, unaware of the ambush; Joshua and Israel feigned defeat and fled toward the wilderness; all the men of Ai and Bethel pursued, leaving the city open.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "battle",
+   "pursuit",
+   "ai"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָדַף",
+    "gloss": "pursue"
+   },
+   {
+    "lemma": "נָתַק",
+    "gloss": "draw away (niphal)"
+   },
+   {
+    "lemma": "פָּתוּחַ",
+    "gloss": "open"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Battle of Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "LXX is reported to lack 'and Bethel' in 8.17.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported LXX minus in 8.17 unverified."
+  }
+ },
+ {
+  "id": "Josh.8.18a",
+  "ref": "Josh.8.18",
+  "end": "Josh.8.19",
+  "heb": "נְטֵה בַּכִּידוֹן אֲשֶׁר־בְּיָדְךָ אֶל־הָעַי כִּי בְיָדְךָ אֶתְּנֶנָּה … וְהָאוֹרֵב קָם מְהֵרָה מִמְּקוֹמוֹ",
+  "gloss": "Stretch out the javelin that is in your hand toward Ai, for into your hand I will give it … And the ambush rose quickly from its place",
+  "claim": "YHWH tells Joshua to stretch out the javelin in his hand toward Ai because He will give it into his hand; Joshua does so, and the ambush rises, enters, captures and burns the city.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "javelin",
+   "ambush",
+   "fire"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כִּידוֹן",
+    "gloss": "javelin"
+   },
+   {
+    "lemma": "נָטָה",
+    "gloss": "stretch out"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Battle of Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.20a",
+  "ref": "Josh.8.20",
+  "end": "Josh.8.23",
+  "heb": "וְהִנֵּה עָלָה עֲשַׁן הָעִיר הַשָּׁמַיְמָה … וַיִּהְיוּ לְיִשְׂרָאֵל בַּתָּוֶךְ אֵלֶּה מִזֶּה וְאֵלֶּה מִזֶּה וַיַּכּוּ אוֹתָם עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד וּפָלִיט",
+  "gloss": "and behold, the smoke of the city went up to the heavens … and they were to Israel in the middle, these on this side and those on that, and they struck them until there was not left to him a survivor or escapee",
+  "claim": "The narrator states that the men of Ai saw their city's smoke and could not flee; the fleeing Israelites turned on them, the ambush came out of the city, Ai's men were caught between, and all were struck down until none survived, while the king of Ai was taken alive to Joshua.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "battle",
+   "fire",
+   "survivor",
+   "ai"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָשָׁן",
+    "gloss": "smoke"
+   },
+   {
+    "lemma": "שָׂרִיד",
+    "gloss": "survivor"
+   },
+   {
+    "lemma": "פָּלִיט",
+    "gloss": "escapee"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Battle of Ai.",
+  "purposes": [
+   {
+    "marker": "lebilti",
+    "heb": "עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד וּפָלִיט",
+    "gloss": "until there was not left to him a survivor or escapee",
+    "class": "result",
+    "who": "Israel's action (result of the striking)"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.24a",
+  "ref": "Josh.8.24",
+  "end": "Josh.8.26",
+  "heb": "וַיְהִי כָל־הַנֹּפְלִים בַּיּוֹם הַהוּא מֵאִישׁ וְעַד־אִשָּׁה שְׁנֵים עָשָׂר אָלֶף כֹּל אַנְשֵׁי הָעָי … וִיהוֹשֻׁעַ לֹא־הֵשִׁיב יָדוֹ אֲשֶׁר נָטָה בַּכִּידוֹן עַד אֲשֶׁר הֶחֱרִים אֵת כָּל־יֹשְׁבֵי הָעָי",
+  "gloss": "And all who fell on that day, from man to woman, were twelve thousand, all the men of Ai. And Joshua did not draw back his hand with which he stretched out the javelin until he had devoted all the inhabitants of Ai.",
+  "claim": "The narrator states that Israel killed all the inhabitants of Ai in field and wilderness, that twelve thousand men and women fell that day, and that Joshua kept his javelin outstretched until all Ai's inhabitants were devoted to destruction.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "devotion",
+   "census",
+   "javelin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote to destruction (hiphil)"
+   },
+   {
+    "lemma": "כִּידוֹן",
+    "gloss": "javelin"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Battle of Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.27a",
+  "ref": "Josh.8.27",
+  "end": "Josh.8.28",
+  "heb": "רַק הַבְּהֵמָה וּשְׁלַל הָעִיר הַהִיא בָּזְזוּ לָהֶם יִשְׂרָאֵל כִּדְבַר יְהוָה אֲשֶׁר צִוָּה אֶת־יְהוֹשֻׁעַ … וַיִּשְׂרֹף יְהוֹשֻׁעַ אֶת־הָעָי וַיְשִׂימֶהָ תֵּל־עוֹלָם שְׁמָמָה עַד הַיּוֹם הַזֶּה",
+  "gloss": "Only the cattle and the spoil of that city Israel plundered for themselves, according to the word of YHWH which he commanded Joshua. And Joshua burned Ai and made it a mound forever, a desolation, to this day.",
+  "claim": "The narrator states that Israel took Ai's cattle and spoil as YHWH commanded Joshua, and that Joshua burned Ai and made it a perpetual ruin-mound, desolate to this day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Israel",
+    "ref": "Josh.8.27",
+    "note": "acted 'according to the word of YHWH'"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "spoil",
+   "ruin",
+   "obedience"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "תֵּל",
+    "gloss": "mound"
+   },
+   {
+    "lemma": "שְׁמָמָה",
+    "gloss": "desolation"
+   },
+   {
+    "lemma": "עוֹלָם",
+    "gloss": "perpetuity"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "After the battle; narrator's present.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.8.2",
+    "type": "fulfillment",
+    "note": "רַק־שְׁלָלָהּ וּבְהֶמְתָּהּ תָּבֹזּוּ → רַק הַבְּהֵמָה וּשְׁלַל הָעִיר ... בָּזְזוּ"
+   },
+   {
+    "ref": "Deut.13.17",
+    "type": "formula",
+    "note": "תֵּל עוֹלָם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Et-Tell (name 'the mound/ruin') and the Late Bronze occupational gap at the proposed site of Ai",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.29a",
+  "ref": "Josh.8.29",
+  "end": "Josh.8.29",
+  "heb": "וְאֶת־מֶלֶךְ הָעַי תָּלָה עַל־הָעֵץ עַד־עֵת הָעָרֶב וּכְבוֹא הַשֶּׁמֶשׁ צִוָּה יְהוֹשֻׁעַ וַיֹּרִידוּ אֶת־נִבְלָתוֹ מִן־הָעֵץ",
+  "gloss": "And the king of Ai he hanged on the tree until evening time; and at sunset Joshua commanded and they took his corpse down from the tree",
+  "claim": "The narrator states that Joshua hanged the king of Ai on a tree until evening, at sunset had the body taken down and thrown at the city gate, and raised over it a great heap of stones that remains to this day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "execution",
+   "burial",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "תָּלָה",
+    "gloss": "hang"
+   },
+   {
+    "lemma": "עֵץ",
+    "gloss": "tree"
+   },
+   {
+    "lemma": "נְבֵלָה",
+    "gloss": "corpse"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Gate of Ai; narrator's present.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.21.22",
+    "type": "repetition",
+    "note": "וְתָלִיתָ אֹתוֹ עַל־עֵץ לֹא־תָלִין נִבְלָתוֹ עַל־הָעֵץ"
+   },
+   {
+    "ref": "Josh.7.26",
+    "type": "formula",
+    "note": "וַיָּקִימוּ עָלָיו גַּל־אֲבָנִים גָּדוֹל עַד הַיּוֹם הַזֶּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.8.30a",
+  "ref": "Josh.8.30",
+  "end": "Josh.8.32",
+  "heb": "אָז יִבְנֶה יְהוֹשֻׁעַ מִזְבֵּחַ לַיהוָה אֱלֹהֵי יִשְׂרָאֵל בְּהַר עֵיבָל … כַּכָּתוּב בְּסֵפֶר תּוֹרַת מֹשֶׁה מִזְבַּח אֲבָנִים שְׁלֵמוֹת … וַיִּכְתָּב־שָׁם עַל־הָאֲבָנִים אֵת מִשְׁנֵה תּוֹרַת מֹשֶׁה אֲשֶׁר כָּתַב לִפְנֵי בְּנֵי יִשְׂרָאֵל",
+  "gloss": "Then Joshua built an altar to YHWH God of Israel on Mount Ebal … as it is written in the book of the torah of Moses, an altar of whole stones … And he wrote there on the stones a copy of the torah of Moses which he wrote before the sons of Israel",
+  "claim": "The narrator states that Joshua built an altar to YHWH on Mount Ebal of uncut stones, as Moses commanded and as written in the book of the torah of Moses; burnt offerings and peace offerings were made, and he wrote on the stones a copy of the torah of Moses before Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "altar",
+   "writing",
+   "torah",
+   "sacrifice"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מִזְבֵּחַ",
+    "gloss": "altar"
+   },
+   {
+    "lemma": "כָּתַב",
+    "gloss": "write"
+   },
+   {
+    "lemma": "מִשְׁנֶה",
+    "gloss": "copy"
+   },
+   {
+    "lemma": "סֵפֶר",
+    "gloss": "book"
+   }
+  ],
+  "form": {
+   "label": "narrative with citation formula",
+   "criterion": "אָז + yiqtol; כַּכָּתוּב בְּסֵפֶר תּוֹרַת מֹשֶׁה"
+  },
+  "setting": "Mount Ebal.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.27.4",
+    "type": "back_reference",
+    "note": "altar on Mount Ebal; Deut 27.5-6 מִזְבַּח אֲבָנִים לֹא־תָנִיף עֲלֵיהֶם בַּרְזֶל ... אֲבָנִים שְׁלֵמוֹת"
+   },
+   {
+    "ref": "Deut.27.8",
+    "type": "back_reference",
+    "note": "וְכָתַבְתָּ עַל־הָאֲבָנִים אֶת־כָּל־דִּבְרֵי הַתּוֹרָה"
+   },
+   {
+    "ref": "Exod.20.25",
+    "type": "formula",
+    "note": "no iron tool on altar stones"
+   },
+   {
+    "ref": "Deut.17.18",
+    "type": "callback",
+    "note": "מִשְׁנֵה הַתּוֹרָה"
+   }
+  ],
+  "divergence": "LXX is reported to place 8.30-35 after 9.2; 4QJosh(a) is reported to place it before 5.2.",
+  "metaCandidate": "Mount Ebal installation excavated by A. Zertal; Mount Ebal inscribed tablet claim",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported placement differences of 8.30-35 in LXX and Qumran unverified."
+  }
+ },
+ {
+  "id": "Josh.8.33a",
+  "ref": "Josh.8.33",
+  "end": "Josh.8.35",
+  "heb": "וְאַחֲרֵי־כֵן קָרָא אֶת־כָּל־דִּבְרֵי הַתּוֹרָה הַבְּרָכָה וְהַקְּלָלָה כְּכָל־הַכָּתוּב בְּסֵפֶר הַתּוֹרָה … לֹא־הָיָה דָבָר מִכֹּל אֲשֶׁר־צִוָּה מֹשֶׁה אֲשֶׁר לֹא־קָרָא יְהוֹשֻׁעַ נֶגֶד כָּל־קְהַל יִשְׂרָאֵל וְהַנָּשִׁים וְהַטַּף וְהַגֵּר",
+  "gloss": "And afterwards he read all the words of the torah, the blessing and the curse, according to all that is written in the book of the torah. There was not a word of all that Moses commanded that Joshua did not read before all the assembly of Israel, and the women and the little ones and the sojourner",
+  "claim": "The narrator states that all Israel, sojourner and native, with elders, officers and judges, stood on both sides of the ark facing Gerizim and Ebal as Moses commanded, and that Joshua read every word of the torah, blessing and curse, as written in the book of the torah, before the whole assembly including women, children and sojourners.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.8.35",
+    "note": "omitted no word of what Moses commanded"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "topics": [
+   "torah",
+   "reading",
+   "blessing",
+   "curse",
+   "sojourner"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "קָרָא",
+    "gloss": "read aloud"
+   },
+   {
+    "lemma": "בְּרָכָה",
+    "gloss": "blessing"
+   },
+   {
+    "lemma": "קְלָלָה",
+    "gloss": "curse"
+   },
+   {
+    "lemma": "גֵּר",
+    "gloss": "sojourner"
+   }
+  ],
+  "form": {
+   "label": "narrative with citation formula",
+   "criterion": "wayyiqtol/qatal chain; כְּכָל־הַכָּתוּב בְּסֵפֶר הַתּוֹרָה"
+  },
+  "setting": "Between Mount Gerizim and Mount Ebal.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.11.29",
+    "type": "back_reference",
+    "note": "blessing on Gerizim, curse on Ebal"
+   },
+   {
+    "ref": "Deut.27.12",
+    "type": "back_reference",
+    "note": "tribes standing on Gerizim and Ebal"
+   },
+   {
+    "ref": "Deut.31.11",
+    "type": "back_reference",
+    "note": "reading the torah before all Israel; Deut 31.12 הָאֲנָשִׁים וְהַנָּשִׁים וְהַטַּף וְגֵרְךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.9.1a",
+  "ref": "Josh.9.1",
+  "end": "Josh.9.2",
+  "heb": "וַיְהִי כִשְׁמֹעַ כָּל־הַמְּלָכִים … וַיִּתְקַבְּצוּ יַחְדָּו לְהִלָּחֵם עִם־יְהוֹשֻׁעַ וְעִם־יִשְׂרָאֵל פֶּה אֶחָד",
+  "gloss": "And when all the kings heard … they gathered together to fight with Joshua and with Israel with one mouth",
+  "claim": "The narrator states that the kings west of the Jordan, in hill country, Shephelah and coast, Hittite, Amorite, Canaanite, Perizzite, Hivite and Jebusite, heard and gathered together to fight Joshua and Israel with one accord.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "alliance",
+   "kingship",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "קָבַץ",
+    "gloss": "gather (hithpael)"
+   },
+   {
+    "lemma": "פֶּה אֶחָד",
+    "gloss": "one mouth, one accord"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Canaan west of the Jordan after Ai.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.3.10",
+    "type": "formula",
+    "note": "list of peoples הַחִתִּי ... הַיְבוּסִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.9.3a",
+  "ref": "Josh.9.3",
+  "end": "Josh.9.6",
+  "heb": "וְיֹשְׁבֵי גִבְעוֹן שָׁמְעוּ אֵת אֲשֶׁר עָשָׂה יְהוֹשֻׁעַ לִירִיחוֹ וְלָעָי … וַיַּעֲשׂוּ גַם־הֵמָּה בְּעָרְמָה וַיֵּלְכוּ וַיִּצְטַיָּרוּ … מֵאֶרֶץ רְחוֹקָה בָּאנוּ וְעַתָּה כִּרְתוּ־לָנוּ בְרִית",
+  "gloss": "And the inhabitants of Gibeon heard what Joshua had done to Jericho and to Ai, and they also acted with cunning and went and disguised themselves as envoys … From a far land we have come, and now cut a covenant with us",
+  "claim": "The narrator states that the Gibeonites, hearing of Jericho and Ai, acted with cunning, equipping themselves with worn sacks, wineskins, sandals, clothes and dry crumbled bread, and came to Joshua at Gilgal claiming to come from a far land and asking for a covenant.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the Gibeonites",
+    "ref": "Josh.9.4",
+    "note": "acted 'with cunning' (בְּעָרְמָה)"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "deception",
+   "covenant",
+   "gibeon"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָרְמָה",
+    "gloss": "cunning"
+   },
+   {
+    "lemma": "בְּרִית",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "רָחוֹק",
+    "gloss": "far"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Camp at Gilgal.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "9.4 MT וַיִּצְטַיָּרוּ 'made themselves envoys(?)'; many manuscripts and versions are reported to read וַיִּצְטַיָּדוּ 'provisioned themselves' (cf. 9.12).",
+  "metaCandidate": "Gibeon (el-Jib) excavations (Pritchard), inscribed jar handles reading gb'n",
+  "ambiguity": null,
+  "flag": {
+   "reason": "Rare form וַיִּצְטַיָּרוּ and reported variant unverified."
+  }
+ },
+ {
+  "id": "Josh.9.7a",
+  "ref": "Josh.9.7",
+  "end": "Josh.9.8",
+  "heb": "ויאמרו אִישׁ־יִשְׂרָאֵל אֶל־הַחִוִּי אוּלַי בְּקִרְבִּי אַתָּה יוֹשֵׁב וְאֵיךְ אכרות־לְךָ בְרִית … וַיֹּאמְרוּ אֶל־יְהוֹשֻׁעַ עֲבָדֶיךָ אֲנָחְנוּ וַיֹּאמֶר אֲלֵהֶם יְהוֹשֻׁעַ מִי אַתֶּם וּמֵאַיִן תָּבֹאוּ",
+  "gloss": "And the man of Israel said to the Hivite: Perhaps in my midst you are dwelling, and how shall I cut a covenant with you? And they said to Joshua: We are your servants. And Joshua said to them: Who are you and from where do you come?",
+  "claim": "The men of Israel object to the Hivites that they may live nearby, in which case no covenant could be made; the Gibeonites declare themselves Joshua's servants, and Joshua asks who they are and where they come from.",
+  "speaker": {
+   "type": "collective",
+   "name": "the men of Israel; the Gibeonites; Joshua",
+   "mediator": null
+  },
+  "addressee": "the Hivites (Gibeonites); Joshua",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "covenant",
+   "servant",
+   "identity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כָּרַת בְּרִית",
+    "gloss": "cut a covenant"
+   },
+   {
+    "lemma": "עֶבֶד",
+    "gloss": "servant"
+   },
+   {
+    "lemma": "חִוִּי",
+    "gloss": "Hivite"
+   }
+  ],
+  "form": {
+   "label": "dialogue",
+   "criterion": "alternating direct speech"
+  },
+  "setting": "Camp at Gilgal.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.23.32",
+    "type": "formula",
+    "note": "prohibition לֹא־תִכְרֹת לָהֶם ... בְּרִית"
+   },
+   {
+    "ref": "Deut.7.2",
+    "type": "formula",
+    "note": "לֹא־תִכְרֹת לָהֶם בְּרִית"
+   }
+  ],
+  "divergence": "9.7 ketiv ויאמרו, qere וַיֹּאמֶר; ketiv אכרות, qere אֶכְרָת־.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Ketiv/qere at 9.7; unverified."
+  }
+ },
+ {
+  "id": "Josh.9.9a",
+  "ref": "Josh.9.9",
+  "end": "Josh.9.13",
+  "heb": "מֵאֶרֶץ רְחוֹקָה מְאֹד בָּאוּ עֲבָדֶיךָ לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ … זֶה לַחְמֵנוּ חָם הִצְטַיַּדְנוּ אֹתוֹ מִבָּתֵּינוּ … וְעַתָּה הִנֵּה יָבֵשׁ וְהָיָה נִקֻּדִים",
+  "gloss": "From a very far land your servants have come for the name of YHWH your God, for we have heard his fame … This our bread, warm we took it as provision from our houses … and now, behold, it is dry and has become crumbs",
+  "claim": "The Gibeonites tell Joshua they came from a very distant land because of the name of YHWH, having heard of all He did in Egypt and to Sihon and Og; their elders sent them to seek a covenant as servants, and they point to their dry bread, split wineskins and worn clothes as evidence of the long journey.",
+  "speaker": {
+   "type": "collective",
+   "name": "the Gibeonites",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "deception",
+   "fame",
+   "exodus",
+   "provisions"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שֵׁם",
+    "gloss": "name"
+   },
+   {
+    "lemma": "שֵׁמַע",
+    "gloss": "fame, report"
+   },
+   {
+    "lemma": "צֵידָה",
+    "gloss": "provisions"
+   },
+   {
+    "lemma": "נִקֻּדִים",
+    "gloss": "crumbs"
+   }
+  ],
+  "form": {
+   "label": "direct speech (petition)",
+   "criterion": "first-person plural speech with demonstratives זֶה / אֵלֶּה presenting evidence"
+  },
+  "setting": "Camp at Gilgal.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.2.10",
+    "type": "repetition",
+    "note": "שְׁנֵי מַלְכֵי הָאֱמֹרִי אֲשֶׁר בְּעֵבֶר הַיַּרְדֵּן לְסִיחוֹן וּלְעוֹג"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The narrator has already disclosed (9.4) that the claims of distance are a ruse; the speech itself is presented without comment.",
+  "flag": null
+ },
+ {
+  "id": "Josh.9.14a",
+  "ref": "Josh.9.14",
+  "end": "Josh.9.15",
+  "heb": "וַיִּקְחוּ הָאֲנָשִׁים מִצֵּידָם וְאֶת־פִּי יְהוָה לֹא שָׁאָלוּ … וַיַּעַשׂ לָהֶם יְהוֹשֻׁעַ שָׁלוֹם וַיִּכְרֹת לָהֶם בְּרִית לְחַיּוֹתָם וַיִּשָּׁבְעוּ לָהֶם נְשִׂיאֵי הָעֵדָה",
+  "gloss": "And the men took of their provisions, and the mouth of YHWH they did not ask. And Joshua made peace with them and cut a covenant with them to let them live, and the leaders of the congregation swore to them.",
+  "claim": "The narrator states that the Israelite men accepted the Gibeonites' provisions without inquiring of YHWH, and that Joshua made peace and a covenant to let them live, confirmed by the oath of the congregation's leaders.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the men of Israel",
+    "ref": "Josh.9.14",
+    "note": "'did not ask the mouth of YHWH'"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "covenant",
+   "oath",
+   "inquiry",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שָׁאַל",
+    "gloss": "ask, inquire"
+   },
+   {
+    "lemma": "שָׁלוֹם",
+    "gloss": "peace"
+   },
+   {
+    "lemma": "נָשִׂיא",
+    "gloss": "leader"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Camp at Gilgal.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.27.21",
+    "type": "formula",
+    "note": "inquiry עַל־פִּיו ... וְשָׁאַל לוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.9.16a",
+  "ref": "Josh.9.16",
+  "end": "Josh.9.21",
+  "heb": "וַיִּשְׁמְעוּ כִּי־קְרֹבִים הֵם אֵלָיו וּבְקִרְבּוֹ הֵם יֹשְׁבִים … אֲנַחְנוּ נִשְׁבַּעְנוּ לָהֶם בַּיהוָה אֱלֹהֵי יִשְׂרָאֵל וְעַתָּה לֹא נוּכַל לִנְגֹּעַ בָּהֶם … וְהַחֲיֵה אוֹתָם וְלֹא־יִהְיֶה עָלֵינוּ קֶצֶף",
+  "gloss": "and they heard that they were near to them and in their midst they were dwelling … We have sworn to them by YHWH God of Israel, and now we cannot touch them … and let them live, and there will not be wrath upon us",
+  "claim": "The narrator states that after three days Israel learned the Gibeonites were neighbours, reached their cities Gibeon, Kephirah, Beeroth and Kiriath-jearim, but did not strike them because of the leaders' oath by YHWH; the congregation murmured, and the leaders declared the oath binding lest wrath come, appointing them woodcutters and water-drawers for the congregation.",
+  "speaker": {
+   "type": "human",
+   "name": "the leaders of the congregation",
+   "mediator": null
+  },
+  "addressee": "the congregation",
+  "evaluations": [
+   {
+    "evaluator": "the leaders",
+    "of": "the oath",
+    "ref": "Josh.9.19",
+    "note": "binding because sworn 'by YHWH God of Israel'"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "oath",
+   "wrath",
+   "servitude",
+   "gibeon"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שְׁבוּעָה",
+    "gloss": "oath"
+   },
+   {
+    "lemma": "קֶצֶף",
+    "gloss": "wrath"
+   },
+   {
+    "lemma": "חֹטֵב עֵצִים",
+    "gloss": "woodcutter"
+   },
+   {
+    "lemma": "שֹׁאֵב מַיִם",
+    "gloss": "water-drawer"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Gibeonite cities, three days after the covenant.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.29.10",
+    "type": "formula",
+    "note": "מֵחֹטֵב עֵצֶיךָ עַד שֹׁאֵב מֵימֶיךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Gibeon (el-Jib), Kephirah (Khirbet el-Kefireh), Kiriath-jearim (Deir el-Azar) excavations",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.9.22a",
+  "ref": "Josh.9.22",
+  "end": "Josh.9.25",
+  "heb": "לָמָּה רִמִּיתֶם אֹתָנוּ … אֲרוּרִים אַתֶּם … הֻגֵּד הֻגַּד לַעֲבָדֶיךָ אֵת אֲשֶׁר צִוָּה יְהוָה אֱלֹהֶיךָ אֶת־מֹשֶׁה עַבְדּוֹ לָתֵת לָכֶם אֶת־כָּל־הָאָרֶץ וּלְהַשְׁמִיד אֶת־כָּל־יֹשְׁבֵי הָאָרֶץ",
+  "gloss": "Why did you deceive us … cursed are you … it was surely told to your servants what YHWH your God commanded Moses his servant, to give you all the land and to destroy all the inhabitants of the land",
+  "claim": "Joshua asks the Gibeonites why they deceived Israel and declares them cursed to be perpetual slaves, woodcutters and water-drawers for the house of his God; they answer that they had been told YHWH commanded Moses to give Israel the land and destroy its inhabitants, that they feared for their lives, and that they place themselves in Joshua's hand.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua; the Gibeonites",
+   "mediator": null
+  },
+  "addressee": "the Gibeonites; Joshua",
+  "evaluations": [
+   {
+    "evaluator": "the Gibeonites",
+    "of": "Moses",
+    "ref": "Josh.9.24",
+    "note": "'his servant' (עַבְדּוֹ)"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "deception",
+   "curse",
+   "servitude",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָמָה",
+    "gloss": "deceive (piel)"
+   },
+   {
+    "lemma": "אָרוּר",
+    "gloss": "cursed"
+   },
+   {
+    "lemma": "שָׁמַד",
+    "gloss": "destroy (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "dialogue",
+   "criterion": "direct speech exchange with curse formula אֲרוּרִים אַתֶּם"
+  },
+  "setting": "Camp at Gilgal after the discovery.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.7.1",
+    "type": "back_reference",
+    "note": "command to dispossess and destroy the inhabitants"
+   },
+   {
+    "ref": "Deut.20.17",
+    "type": "back_reference",
+    "note": "כִּי־הַחֲרֵם תַּחֲרִימֵם ... כַּאֲשֶׁר צִוְּךָ יְהוָה"
+   },
+   {
+    "ref": "Gen.9.25",
+    "type": "formula",
+    "note": "curse of servitude אָרוּר ... עֶבֶד"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.9.26a",
+  "ref": "Josh.9.26",
+  "end": "Josh.9.27",
+  "heb": "וַיַּעַשׂ לָהֶם כֵּן וַיַּצֵּל אוֹתָם מִיַּד בְּנֵי־יִשְׂרָאֵל וְלֹא הֲרָגוּם … וַיִּתְּנֵם יְהוֹשֻׁעַ בַּיּוֹם הַהוּא חֹטְבֵי עֵצִים וְשֹׁאֲבֵי מַיִם לָעֵדָה וּלְמִזְבַּח יְהוָה עַד־הַיּוֹם הַזֶּה אֶל־הַמָּקוֹם אֲשֶׁר יִבְחָר",
+  "gloss": "And he did so to them and delivered them from the hand of the sons of Israel and they did not kill them. And Joshua gave them that day as woodcutters and water-drawers for the congregation and for the altar of YHWH to this day, at the place which he will choose.",
+  "claim": "The narrator states that Joshua delivered the Gibeonites from Israel and made them woodcutters and water-drawers for the congregation and the altar of YHWH to this day, at the place YHWH would choose.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "servitude",
+   "altar",
+   "place"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָצַל",
+    "gloss": "deliver (hiphil)"
+   },
+   {
+    "lemma": "מִזְבֵּחַ",
+    "gloss": "altar"
+   },
+   {
+    "lemma": "בָּחַר",
+    "gloss": "choose"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Narrator's present ('to this day').",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.12.5",
+    "type": "formula",
+    "note": "הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The place 'which he will choose' is not named; the subject of יִבְחָר is unexpressed (presumably YHWH by the Deuteronomic formula).",
+  "flag": null
+ },
+ {
+  "id": "Josh.10.1a",
+  "ref": "Josh.10.1",
+  "end": "Josh.10.5",
+  "heb": "כִשְׁמֹעַ אֲדֹנִי־צֶדֶק מֶלֶךְ יְרוּשָׁלִַם … וַיִּירְאוּ מְאֹד כִּי עִיר גְּדוֹלָה גִּבְעוֹן כְּאַחַת עָרֵי הַמַּמְלָכָה וְכִי הִיא גְדוֹלָה מִן־הָעַי וְכָל־אֲנָשֶׁיהָ גִּבֹּרִים … עֲלוּ־אֵלַי וְעִזְרֻנִי וְנַכֶּה אֶת־גִּבְעוֹן",
+  "gloss": "When Adoni-zedek king of Jerusalem heard … and they feared greatly, for Gibeon was a great city, like one of the royal cities, and for it was greater than Ai, and all its men were warriors … Come up to me and help me and let us strike Gibeon",
+  "claim": "The narrator states that Adoni-zedek king of Jerusalem, hearing of Ai and of Gibeon's peace with Israel, feared because Gibeon was a great royal-class city greater than Ai with mighty men, and summoned the kings of Hebron, Jarmuth, Lachish and Eglon; the five Amorite kings encamped against Gibeon.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "alliance",
+   "kingship",
+   "jerusalem",
+   "gibeon"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מֶלֶךְ",
+    "gloss": "king"
+   },
+   {
+    "lemma": "שָׁלַם",
+    "gloss": "make peace (hiphil)"
+   },
+   {
+    "lemma": "מַמְלָכָה",
+    "gloss": "kingdom, royal"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Southern Canaan after the Gibeonite treaty.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "וְכִי הִיא גְדוֹלָה מִן־הָעַי",
+   "note": "The text ranks Gibeon as greater than Ai (size/strength)."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Amarna letters (rulers of Jerusalem, Lachish, Gezer in the 14th c. BCE); excavations at Lachish, Hebron, Jarmuth (Khirbet Yarmuk), Eglon",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.6a",
+  "ref": "Josh.10.6",
+  "end": "Josh.10.8",
+  "heb": "אַל־תֶּרֶף יָדֶיךָ מֵעֲבָדֶיךָ … אַל־תִּירָא מֵהֶם כִּי בְיָדְךָ נְתַתִּים לֹא־יַעֲמֹד אִישׁ מֵהֶם בְּפָנֶיךָ",
+  "gloss": "Do not let your hands drop from your servants … Do not fear them, for into your hand I have given them; not a man of them shall stand before you",
+  "claim": "The Gibeonites urgently ask Joshua to save them from the Amorite kings of the hill country; Joshua goes up from Gilgal with all the army, and YHWH tells him not to fear because He has given them into his hand and none will stand before him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "alliance",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָפָה",
+    "gloss": "let drop (hiphil)"
+   },
+   {
+    "lemma": "יָשַׁע",
+    "gloss": "save (hiphil)"
+   },
+   {
+    "lemma": "נָתַן בְּיָד",
+    "gloss": "give into hand"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Gilgal; appeal from besieged Gibeon.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.5",
+    "type": "repetition",
+    "note": "לֹא־יִתְיַצֵּב אִישׁ לְפָנֶיךָ ~ לֹא־יַעֲמֹד אִישׁ מֵהֶם בְּפָנֶיךָ"
+   },
+   {
+    "ref": "Josh.8.1",
+    "type": "formula",
+    "note": "אַל־תִּירָא ... נָתַתִּי בְיָדְךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.9a",
+  "ref": "Josh.10.9",
+  "end": "Josh.10.11",
+  "heb": "וַיְהֻמֵּם יְהוָה לִפְנֵי יִשְׂרָאֵל … וַיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן־הַשָּׁמַיִם עַד־עֲזֵקָה וַיָּמֻתוּ רַבִּים אֲשֶׁר־מֵתוּ בְּאַבְנֵי הַבָּרָד מֵאֲשֶׁר הָרְגוּ בְּנֵי יִשְׂרָאֵל בֶּחָרֶב",
+  "gloss": "And YHWH threw them into panic before Israel … and YHWH cast upon them great stones from the heavens as far as Azekah, and they died; more were those who died by the hailstones than those whom the sons of Israel killed with the sword",
+  "claim": "The narrator states that after an all-night march from Gilgal Joshua came on the coalition suddenly; YHWH threw them into confusion, they were struck at Gibeon and pursued by the ascent of Beth-horon to Azekah and Makkedah, and YHWH cast great hailstones from heaven so that more died by hail than by the sword.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography",
+   "reality"
+  ],
+  "topics": [
+   "war",
+   "hail",
+   "pursuit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "הָמַם",
+    "gloss": "throw into panic"
+   },
+   {
+    "lemma": "בָּרָד",
+    "gloss": "hail"
+   },
+   {
+    "lemma": "שָׁלַךְ",
+    "gloss": "cast (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "From Gibeon down the descent of Beth-horon to Azekah.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "רַבִּים אֲשֶׁר־מֵתוּ בְּאַבְנֵי הַבָּרָד מֵאֲשֶׁר הָרְגוּ בְּנֵי יִשְׂרָאֵל בֶּחָרֶב",
+   "note": "The text states more died by hailstones than by Israel's sword."
+  },
+  "links": [
+   {
+    "ref": "Exod.14.24",
+    "type": "formula",
+    "note": "וַיָּהָם (root המם) of YHWH routing an army"
+   },
+   {
+    "ref": "Exod.9.23",
+    "type": "callback",
+    "note": "בָּרָד sent by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Beth-horon ascent, Azekah (Tel Azekah) and Makkedah locations",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.12a",
+  "ref": "Josh.10.12",
+  "end": "Josh.10.14",
+  "heb": "שֶׁמֶשׁ בְּגִבְעוֹן דּוֹם וְיָרֵחַ בְּעֵמֶק אַיָּלוֹן … וַיִּדֹּם הַשֶּׁמֶשׁ וְיָרֵחַ עָמָד עַד־יִקֹּם גּוֹי אֹיְבָיו הֲלֹא־הִיא כְתוּבָה עַל־סֵפֶר הַיָּשָׁר … וְלֹא הָיָה כַּיּוֹם הַהוּא לְפָנָיו וְאַחֲרָיו",
+  "gloss": "Sun, at Gibeon be still, and moon, in the valley of Aijalon … And the sun was still and the moon stood until a nation took vengeance on its enemies; is it not written on the Book of Jashar? … And there was no day like that before it or after it",
+  "claim": "The narrator states that Joshua spoke to YHWH on the day YHWH gave the Amorites over and said before Israel 'Sun, be still at Gibeon, moon in the valley of Aijalon'; the sun stood still and the moon stayed until the nation avenged itself, as written in the Book of Jashar; no day before or after was like it, when YHWH listened to a man's voice, for YHWH fought for Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "reality",
+   "god_nature"
+  ],
+  "topics": [
+   "sun",
+   "moon",
+   "book",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "דָּמַם",
+    "gloss": "be still"
+   },
+   {
+    "lemma": "סֵפֶר הַיָּשָׁר",
+    "gloss": "Book of Jashar"
+   },
+   {
+    "lemma": "שָׁמַע בְּקוֹל",
+    "gloss": "listen to the voice"
+   },
+   {
+    "lemma": "לָחַם",
+    "gloss": "fight (niphal)"
+   }
+  ],
+  "form": {
+   "label": "poetic citation within narrative",
+   "criterion": "bicolon in parallelism (שֶׁמֶשׁ ... / וְיָרֵחַ ...) with citation formula הֲלֹא־הִיא כְתוּבָה עַל־סֵפֶר"
+  },
+  "setting": "Day of the battle at Gibeon; the narrator cites a written source.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "וְלֹא הָיָה כַּיּוֹם הַהוּא לְפָנָיו וְאַחֲרָיו לִשְׁמֹעַ יְהוָה בְּקוֹל אִישׁ",
+   "note": "The text declares that day unequalled before or after, in that YHWH listened to a man's voice."
+  },
+  "links": [
+   {
+    "ref": "2Sam.1.18",
+    "type": "formula",
+    "note": "הִנֵּה כְתוּבָה עַל־סֵפֶר הַיָּשָׁר"
+   },
+   {
+    "ref": "Exod.14.14",
+    "type": "formula",
+    "note": "יְהוָה יִלָּחֵם לָכֶם"
+   },
+   {
+    "ref": "Josh.10.42",
+    "type": "repetition",
+    "note": "כִּי יְהוָה ... נִלְחָם לְיִשְׂרָאֵל"
+   }
+  ],
+  "divergence": "LXX is reported to lack the citation of the Book of Jashar in 10.13.",
+  "metaCandidate": "Proposals of ancient eclipse or astronomical records relating to the Aijalon/Gibeon event; ancient Near Eastern omen texts on sun and moon 'standing'",
+  "ambiguity": "The speaker of the poetic couplet is Joshua by the frame (וַיֹּאמֶר after יְדַבֵּר יְהוֹשֻׁעַ), but the extent of the cited Book of Jashar text is not marked.",
+  "flag": {
+   "reason": "Reported LXX minus in 10.13 unverified."
+  }
+ },
+ {
+  "id": "Josh.10.15a",
+  "ref": "Josh.10.15",
+  "end": "Josh.10.19",
+  "heb": "וַיָּשָׁב יְהוֹשֻׁעַ וְכָל־יִשְׂרָאֵל עִמּוֹ אֶל־הַמַּחֲנֶה הַגִּלְגָּלָה … וַיָּנֻסוּ חֲמֵשֶׁת הַמְּלָכִים הָאֵלֶּה וַיֵּחָבְאוּ בַמְּעָרָה בְּמַקֵּדָה … וְאַתֶּם אַל־תַּעֲמֹדוּ רִדְפוּ אַחֲרֵי אֹיְבֵיכֶם … כִּי נְתָנָם יְהוָה אֱלֹהֵיכֶם בְּיֶדְכֶם",
+  "gloss": "And Joshua returned, and all Israel with him, to the camp at Gilgal. And these five kings fled and hid in the cave at Makkedah … And you, do not stand still, pursue after your enemies … for YHWH your God has given them into your hand",
+  "claim": "The narrator states that Joshua and Israel returned to Gilgal, that the five kings hid in the cave at Makkedah, and that Joshua, informed, ordered great stones rolled over its mouth and guards set, while commanding the army to pursue the enemy and keep them from their cities because YHWH had given them into their hand.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the army",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "cave",
+   "pursuit",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מְעָרָה",
+    "gloss": "cave"
+   },
+   {
+    "lemma": "רָדַף",
+    "gloss": "pursue"
+   },
+   {
+    "lemma": "זָנַב",
+    "gloss": "attack the rear (piel)"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Makkedah.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "LXX is reported to lack 10.15 (and 10.43).",
+  "metaCandidate": null,
+  "ambiguity": "10.15 places Israel's return at Gilgal before the episode at Makkedah (cf. 10.21 'the camp ... at Makkedah'); the text does not harmonize the sequence.",
+  "flag": {
+   "reason": "Reported LXX minus at 10.15 unverified."
+  }
+ },
+ {
+  "id": "Josh.10.20a",
+  "ref": "Josh.10.20",
+  "end": "Josh.10.21",
+  "heb": "וְהַשְּׂרִידִים שָׂרְדוּ מֵהֶם וַיָּבֹאוּ אֶל־עָרֵי הַמִּבְצָר … וַיָּשֻׁבוּ כָל־הָעָם אֶל־הַמַּחֲנֶה אֶל־יְהוֹשֻׁעַ מַקֵּדָה בְּשָׁלוֹם לֹא־חָרַץ לִבְנֵי יִשְׂרָאֵל לְאִישׁ אֶת־לְשֹׁנוֹ",
+  "gloss": "and the survivors escaped from them and entered the fortified cities … And all the people returned to the camp, to Joshua at Makkedah, in peace; no one sharpened his tongue against the sons of Israel",
+  "claim": "The narrator states that Joshua and Israel struck the enemy almost to the end, some survivors entering fortified cities, and that all the people returned safely to Joshua at Makkedah with no one daring to speak against Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "victory",
+   "survivor",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שָׂרִיד",
+    "gloss": "survivor"
+   },
+   {
+    "lemma": "מִבְצָר",
+    "gloss": "fortification"
+   },
+   {
+    "lemma": "חָרַץ לָשׁוֹן",
+    "gloss": "sharpen the tongue"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Camp at Makkedah.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.11.7",
+    "type": "formula",
+    "note": "לֹא יֶחֱרַץ־כֶּלֶב לְשֹׁנוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.22a",
+  "ref": "Josh.10.22",
+  "end": "Josh.10.25",
+  "heb": "הֶהָלְכוּא אִתּוֹ קִרְבוּ שִׂימוּ אֶת־רַגְלֵיכֶם עַל־צַוְּארֵי הַמְּלָכִים הָאֵלֶּה … אַל־תִּירְאוּ וְאַל־תֵּחָתּוּ חִזְקוּ וְאִמְצוּ כִּי כָכָה יַעֲשֶׂה יְהוָה לְכָל־אֹיְבֵיכֶם",
+  "gloss": "who went with him: Come near, put your feet on the necks of these kings … Do not fear and do not be dismayed; be strong and courageous, for thus YHWH will do to all your enemies",
+  "claim": "Joshua has the five kings brought from the cave, tells the commanders to put their feet on the kings' necks, and tells them not to fear but be strong, because YHWH will do so to all their enemies.",
+  "speaker": {
+   "type": "human",
+   "name": "Joshua",
+   "mediator": null
+  },
+  "addressee": "the commanders of the men of war",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "courage",
+   "enemy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צַוָּאר",
+    "gloss": "neck"
+   },
+   {
+    "lemma": "קָצִין",
+    "gloss": "commander"
+   },
+   {
+    "lemma": "אָמֵץ",
+    "gloss": "be courageous"
+   }
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame introducing direct speech"
+  },
+  "setting": "Makkedah, at the cave.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.9",
+    "type": "repetition",
+    "note": "חֲזַק וֶאֱמָץ אַל־תַּעֲרֹץ וְאַל־תֵּחָת ~ אַל־תִּירְאוּ וְאַל־תֵּחָתּוּ חִזְקוּ וְאִמְצוּ"
+   },
+   {
+    "ref": "Josh.10.23",
+    "type": "repetition",
+    "note": "five kings named again: Jerusalem, Hebron, Jarmuth, Lachish, Eglon"
+   }
+  ],
+  "divergence": "10.24 הֶהָלְכוּא with anomalous final aleph.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Anomalous orthography הֶהָלְכוּא (article on finite verb plus aleph) at 10.24."
+  }
+ },
+ {
+  "id": "Josh.10.26a",
+  "ref": "Josh.10.26",
+  "end": "Josh.10.27",
+  "heb": "וַיַּכֵּם יְהוֹשֻׁעַ אַחֲרֵי־כֵן וַיְמִיתֵם וַיִּתְלֵם עַל חֲמִשָּׁה עֵצִים וַיִּהְיוּ תְּלוּיִם עַל־הָעֵצִים עַד־הָעָרֶב … עַד־עֶצֶם הַיּוֹם הַזֶּה",
+  "gloss": "And Joshua struck them afterwards and put them to death and hanged them on five trees, and they were hanging on the trees until evening … to this very day",
+  "claim": "The narrator states that Joshua killed the five kings and hanged them on five trees until evening, then at sunset had them taken down and thrown into the cave, with great stones placed on its mouth that remain to this very day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "execution",
+   "cave",
+   "kingship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "תָּלָה",
+    "gloss": "hang"
+   },
+   {
+    "lemma": "עֵץ",
+    "gloss": "tree"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Makkedah; narrator's present.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.8.29",
+    "type": "repetition",
+    "note": "hanging until evening and taking down at sunset (וּכְבוֹא הַשֶּׁמֶשׁ צִוָּה יְהוֹשֻׁעַ וַיֹּרִידוּ)"
+   },
+   {
+    "ref": "Deut.21.23",
+    "type": "formula",
+    "note": "removal of a hanged body before night"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.28a",
+  "ref": "Josh.10.28",
+  "end": "Josh.10.28",
+  "heb": "וְאֶת־מַקֵּדָה לָכַד יְהוֹשֻׁעַ בַּיּוֹם הַהוּא וַיַּכֶּהָ לְפִי־חֶרֶב וְאֶת־מַלְכָּהּ הֶחֱרִם אוֹתָם וְאֶת־כָּל־הַנֶּפֶשׁ אֲשֶׁר־בָּהּ לֹא הִשְׁאִיר שָׂרִיד וַיַּעַשׂ לְמֶלֶךְ מַקֵּדָה כַּאֲשֶׁר עָשָׂה לְמֶלֶךְ יְרִיחוֹ",
+  "gloss": "And Makkedah Joshua captured on that day and struck it with the edge of the sword, and its king he devoted, them and every soul in it; he left no survivor; and he did to the king of Makkedah as he did to the king of Jericho.",
+  "claim": "The narrator states that Joshua captured Makkedah that day, struck it, devoted its king and all its inhabitants, left no survivor, and did to its king as to Jericho's king.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "devotion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "לָכַד",
+    "gloss": "capture"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote"
+   },
+   {
+    "lemma": "שָׂרִיד",
+    "gloss": "survivor"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Makkedah.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.6.21",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר עָשָׂה לְמֶלֶךְ יְרִיחוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.29a",
+  "ref": "Josh.10.29",
+  "end": "Josh.10.30",
+  "heb": "וַיַּעֲבֹר יְהוֹשֻׁעַ וְכָל־יִשְׂרָאֵל עִמּוֹ מִמַּקֵּדָה לִבְנָה וַיִּלָּחֶם עִם־לִבְנָה … וַיִּתֵּן יְהוָה גַּם־אוֹתָהּ בְּיַד יִשְׂרָאֵל וְאֶת־מַלְכָּהּ",
+  "gloss": "And Joshua and all Israel with him passed from Makkedah to Libnah and fought with Libnah, and YHWH gave it too into the hand of Israel, and its king",
+  "claim": "The narrator states that Joshua and Israel went on to Libnah, YHWH gave it and its king into Israel's hand, and they struck all in it, leaving no survivor, as at Jericho.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "conquest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָתַן בְּיָד",
+    "gloss": "give into hand"
+   },
+   {
+    "lemma": "לִבְנָה",
+    "gloss": "Libnah"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Libnah.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.10.28",
+    "type": "formula",
+    "note": "conquest formula repeated"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.31a",
+  "ref": "Josh.10.31",
+  "end": "Josh.10.33",
+  "heb": "וַיִּתֵּן יְהוָה אֶת־לָכִישׁ בְּיַד יִשְׂרָאֵל וַיִּלְכְּדָהּ בַּיּוֹם הַשֵּׁנִי … אָז עָלָה הֹרָם מֶלֶךְ גֶּזֶר לַעְזֹר אֶת־לָכִישׁ וַיַּכֵּהוּ יְהוֹשֻׁעַ וְאֶת־עַמּוֹ עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+  "gloss": "And YHWH gave Lachish into the hand of Israel and he captured it on the second day … Then Horam king of Gezer came up to help Lachish, and Joshua struck him and his people until he did not leave him a survivor",
+  "claim": "The narrator states that Israel besieged Lachish, YHWH gave it into their hand on the second day and all in it were struck; Horam king of Gezer came to help Lachish and Joshua struck him and his people, leaving no survivor.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "conquest",
+   "alliance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "לָכִישׁ",
+    "gloss": "Lachish"
+   },
+   {
+    "lemma": "גֶּזֶר",
+    "gloss": "Gezer"
+   },
+   {
+    "lemma": "עָזַר",
+    "gloss": "help"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Lachish.",
+  "purposes": [
+   {
+    "marker": "lebilti",
+    "heb": "עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+    "gloss": "until he did not leave him a survivor",
+    "class": "result",
+    "who": "Joshua's action (result of the striking)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.10.30",
+    "type": "formula",
+    "note": "כְּכֹל אֲשֶׁר־עָשָׂה לְלִבְנָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Lachish (Tel Lachish) Late Bronze destruction (Level VI); Gezer in the Amarna letters and Merneptah Stele",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.34a",
+  "ref": "Josh.10.34",
+  "end": "Josh.10.35",
+  "heb": "וַיִּלְכְּדוּהָ בַּיּוֹם הַהוּא וַיַּכּוּהָ לְפִי־חֶרֶב וְאֵת כָּל־הַנֶּפֶשׁ אֲשֶׁר־בָּהּ בַּיּוֹם הַהוּא הֶחֱרִים כְּכֹל אֲשֶׁר־עָשָׂה לְלָכִישׁ",
+  "gloss": "And they captured it on that day and struck it with the edge of the sword, and every soul that was in it on that day he devoted, according to all that he did to Lachish.",
+  "claim": "The narrator states that Joshua and Israel went from Lachish to Eglon, besieged and captured it the same day, and devoted all its inhabitants as at Lachish.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "devotion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עֶגְלוֹן",
+    "gloss": "Eglon"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Eglon.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.36a",
+  "ref": "Josh.10.36",
+  "end": "Josh.10.37",
+  "heb": "וַיִּלְכְּדוּהָ וַיַּכּוּהָ־לְפִי־חֶרֶב וְאֶת־מַלְכָּהּ וְאֶת־כָּל־עָרֶיהָ וְאֶת־כָּל־הַנֶּפֶשׁ אֲשֶׁר־בָּהּ לֹא־הִשְׁאִיר שָׂרִיד כְּכֹל אֲשֶׁר־עָשָׂה לְעֶגְלוֹן וַיַּחֲרֵם אוֹתָהּ וְאֶת־כָּל־הַנֶּפֶשׁ אֲשֶׁר־בָּהּ",
+  "gloss": "And they captured it and struck it with the edge of the sword, and its king and all its cities and every soul in it; he left no survivor, according to all that he did to Eglon, and he devoted it and every soul in it.",
+  "claim": "The narrator states that Joshua and Israel went up to Hebron, captured it, struck its king, its towns and all inhabitants, leaving no survivor, as at Eglon.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "devotion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חֶבְרוֹן",
+    "gloss": "Hebron"
+   },
+   {
+    "lemma": "שָׂרִיד",
+    "gloss": "survivor"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Hebron.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "A king of Hebron is struck here although the king of Hebron was executed at Makkedah (10.23-26); the text does not explain.",
+  "flag": null
+ },
+ {
+  "id": "Josh.10.38a",
+  "ref": "Josh.10.38",
+  "end": "Josh.10.39",
+  "heb": "וַיִּלְכְּדָהּ וְאֶת־מַלְכָּהּ וְאֶת־כָּל־עָרֶיהָ וַיַּכּוּם לְפִי־חֶרֶב וַיַּחֲרִימוּ אֶת־כָּל־נֶפֶשׁ אֲשֶׁר־בָּהּ לֹא הִשְׁאִיר שָׂרִיד",
+  "gloss": "And he captured it and its king and all its cities, and they struck them with the edge of the sword and devoted every soul that was in it; he left no survivor",
+  "claim": "The narrator states that Joshua and Israel turned to Debir, captured it with its king and towns, devoted every soul, and did to Debir as to Hebron and Libnah.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "devotion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "דְּבִר",
+    "gloss": "Debir"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote"
+   }
+  ],
+  "form": {
+   "label": "conquest report (formulaic)",
+   "criterion": "repeated formula: וַיַּעֲבֹר ... וַיִּלָּחֶם ... וַיִּלְכְּדָהּ ... לְפִי־חֶרֶב ... לֹא הִשְׁאִיר שָׂרִיד ... כַּאֲשֶׁר עָשָׂה"
+  },
+  "setting": "Debir.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.10.40a",
+  "ref": "Josh.10.40",
+  "end": "Josh.10.43",
+  "heb": "וַיַּכֶּה יְהוֹשֻׁעַ אֶת־כָּל־הָאָרֶץ … וְאֵת כָּל־הַנְּשָׁמָה הֶחֱרִים כַּאֲשֶׁר צִוָּה יְהוָה אֱלֹהֵי יִשְׂרָאֵל … וְאֵת כָּל־הַמְּלָכִים הָאֵלֶּה וְאֶת־אַרְצָם לָכַד יְהוֹשֻׁעַ פַּעַם אֶחָת כִּי יְהוָה אֱלֹהֵי יִשְׂרָאֵל נִלְחָם לְיִשְׂרָאֵל",
+  "gloss": "And Joshua struck all the land … and every breathing thing he devoted, as YHWH God of Israel commanded … And all these kings and their land Joshua captured at one time, for YHWH God of Israel fought for Israel",
+  "claim": "The narrator summarizes that Joshua struck the whole land, hill country, Negev, Shephelah and slopes, and all their kings, leaving no survivor and devoting every breathing thing as YHWH commanded, from Kadesh-barnea to Gaza and Goshen to Gibeon, capturing them at one time because YHWH fought for Israel; then they returned to Gilgal.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.10.40",
+    "note": "acted 'as YHWH God of Israel commanded'"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "conquest",
+   "devotion",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נְשָׁמָה",
+    "gloss": "breath, breathing thing"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote"
+   },
+   {
+    "lemma": "לָחַם",
+    "gloss": "fight (niphal)"
+   }
+  ],
+  "form": {
+   "label": "summary report",
+   "criterion": "generalizing summary with כָּל and כַּאֲשֶׁר צִוָּה formula"
+  },
+  "setting": "Southern Canaan; campaign summary.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.20.16",
+    "type": "back_reference",
+    "note": "לֹא תְחַיֶּה כָּל־נְשָׁמָה"
+   },
+   {
+    "ref": "Josh.10.14",
+    "type": "repetition",
+    "note": "כִּי יְהוָה נִלְחָם לְיִשְׂרָאֵל"
+   }
+  ],
+  "divergence": "LXX is reported to lack 10.43.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Reported LXX minus at 10.43 unverified."
+  }
+ },
+ {
+  "id": "Josh.11.1a",
+  "ref": "Josh.11.1",
+  "end": "Josh.11.5",
+  "heb": "כִּשְׁמֹעַ יָבִין מֶלֶךְ־חָצוֹר … וַיֵּצְאוּ הֵם וְכָל־מַחֲנֵיהֶם עִמָּם עַם־רָב כַּחוֹל אֲשֶׁר עַל־שְׂפַת־הַיָּם לָרֹב וְסוּס וָרֶכֶב רַב־מְאֹד … וַיַּחֲנוּ יַחְדָּו אֶל־מֵי מֵרוֹם",
+  "gloss": "when Jabin king of Hazor heard … And they went out, they and all their camps with them, a people many as the sand on the shore of the sea in multitude, and horse and chariot very many … and they encamped together at the waters of Merom",
+  "claim": "The narrator states that Jabin king of Hazor summoned the kings of Madon, Shimron, Achshaph, the northern hill country, Arabah, Shephelah and Naphoth-dor, and the Canaanites, Amorites, Hittites, Perizzites, Jebusites and Hivites below Hermon; they came out with an army as numerous as sand, with many horses and chariots, and encamped at the waters of Merom to fight Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "alliance",
+   "chariot",
+   "kingship",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָצוֹר",
+    "gloss": "Hazor"
+   },
+   {
+    "lemma": "רֶכֶב",
+    "gloss": "chariotry"
+   },
+   {
+    "lemma": "סוּס",
+    "gloss": "horse"
+   },
+   {
+    "lemma": "חוֹל",
+    "gloss": "sand"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Northern Canaan; waters of Merom.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.17",
+    "type": "formula",
+    "note": "כַּחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Hazor excavations (Yadin, Ben-Tor) Late Bronze destruction; Hazor and its king named in Mari texts (Ibni-Addu) and Amarna letters; Achshaph, Shimron, Madon in Egyptian topographical lists",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.6a",
+  "ref": "Josh.11.6",
+  "end": "Josh.11.6",
+  "heb": "אַל־תִּירָא מִפְּנֵיהֶם כִּי־מָחָר כָּעֵת הַזֹּאת אָנֹכִי נֹתֵן אֶת־כֻּלָּם חֲלָלִים לִפְנֵי יִשְׂרָאֵל אֶת־סוּסֵיהֶם תְּעַקֵּר וְאֶת־מַרְכְּבֹתֵיהֶם תִּשְׂרֹף בָּאֵשׁ",
+  "gloss": "Do not fear before them, for tomorrow at this time I am giving all of them slain before Israel; their horses you shall hamstring and their chariots you shall burn with fire",
+  "claim": "YHWH tells Joshua not to fear the northern coalition because by this time tomorrow He will give them all slain before Israel, and commands him to hamstring their horses and burn their chariots.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "Joshua",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "war",
+   "horse",
+   "chariot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָקַר",
+    "gloss": "hamstring (piel)"
+   },
+   {
+    "lemma": "חָלָל",
+    "gloss": "slain"
+   },
+   {
+    "lemma": "מֶרְכָּבָה",
+    "gloss": "chariot"
+   }
+  ],
+  "form": {
+   "label": "divine speech (battle oracle)",
+   "criterion": "prohibition אַל־תִּירָא + כִּי + participle of imminent action + commands"
+  },
+  "setting": "Before the battle at the waters of Merom.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.10.8",
+    "type": "formula",
+    "note": "אַל־תִּירָא ... כִּי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.7a",
+  "ref": "Josh.11.7",
+  "end": "Josh.11.9",
+  "heb": "וַיִּתְּנֵם יְהוָה בְּיַד־יִשְׂרָאֵל וַיַּכּוּם וַיִּרְדְּפוּם עַד־צִידוֹן רַבָּה … וַיַּכֻּם עַד־בִּלְתִּי הִשְׁאִיר־לָהֶם שָׂרִיד … וַיַּעַשׂ לָהֶם יְהוֹשֻׁעַ כַּאֲשֶׁר אָמַר־לוֹ יְהוָה",
+  "gloss": "And YHWH gave them into the hand of Israel and they struck them and pursued them as far as Great Sidon … and they struck them until he did not leave them a survivor … And Joshua did to them as YHWH told him",
+  "claim": "The narrator states that Joshua attacked suddenly at the waters of Merom; YHWH gave the coalition into Israel's hand, they pursued them to Great Sidon, Misrephoth-maim and the valley of Mizpeh, struck them without survivor, and Joshua hamstrung their horses and burned their chariots as YHWH told him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.11.9",
+    "note": "did 'as YHWH told him'"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "war",
+   "pursuit",
+   "obedience",
+   "chariot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָתַן בְּיָד",
+    "gloss": "give into hand"
+   },
+   {
+    "lemma": "רָדַף",
+    "gloss": "pursue"
+   },
+   {
+    "lemma": "צִידוֹן",
+    "gloss": "Sidon"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Waters of Merom to Sidon.",
+  "purposes": [
+   {
+    "marker": "lebilti",
+    "heb": "עַד־בִּלְתִּי הִשְׁאִיר־לָהֶם שָׂרִיד",
+    "gloss": "until he did not leave them a survivor",
+    "class": "result",
+    "who": "Israel's action (result of the striking)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.11.6",
+    "type": "fulfillment",
+    "note": "אֶת־סוּסֵיהֶם תְּעַקֵּר וְאֶת־מַרְכְּבֹתֵיהֶם תִּשְׂרֹף בָּאֵשׁ → עִקֵּר ... שָׂרַף בָּאֵשׁ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.10a",
+  "ref": "Josh.11.10",
+  "end": "Josh.11.11",
+  "heb": "וַיִּלְכֹּד אֶת־חָצוֹר וְאֶת־מַלְכָּהּ הִכָּה בֶחָרֶב כִּי־חָצוֹר לְפָנִים הִיא רֹאשׁ כָּל־הַמַּמְלָכוֹת הָאֵלֶּה … וְאֶת־חָצוֹר שָׂרַף בָּאֵשׁ",
+  "gloss": "and he captured Hazor and its king he struck with the sword, for Hazor formerly was the head of all these kingdoms … and Hazor he burned with fire",
+  "claim": "The narrator states that Joshua turned back and captured Hazor, struck its king, devoted every soul with no breath remaining, and burned Hazor, noting that Hazor had formerly been head of all those kingdoms.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "fire",
+   "kingdom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רֹאשׁ",
+    "gloss": "head"
+   },
+   {
+    "lemma": "מַמְלָכָה",
+    "gloss": "kingdom"
+   },
+   {
+    "lemma": "שָׂרַף",
+    "gloss": "burn"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Hazor.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "כִּי־חָצוֹר לְפָנִים הִיא רֹאשׁ כָּל־הַמַּמְלָכוֹת הָאֵלֶּה",
+   "note": "The text states Hazor was formerly head over all these kingdoms."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Hazor (Tel Hazor) Late Bronze destruction by fire; Hazor's prominence in Mari and Amarna texts",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.12a",
+  "ref": "Josh.11.12",
+  "end": "Josh.11.15",
+  "heb": "רַק כָּל־הֶעָרִים הָעֹמְדוֹת עַל־תִּלָּם לֹא שְׂרָפָם … כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה עַבְדּוֹ כֵּן־צִוָּה מֹשֶׁה אֶת־יְהוֹשֻׁעַ וְכֵן עָשָׂה יְהוֹשֻׁעַ לֹא־הֵסִיר דָּבָר מִכֹּל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "Only all the cities standing on their mounds Israel did not burn … As YHWH commanded Moses his servant, so Moses commanded Joshua, and so Joshua did; he did not turn aside a word from all that YHWH commanded Moses",
+  "claim": "The narrator states that Joshua captured and devoted all the royal cities and their kings as Moses commanded, that Israel did not burn the cities standing on their mounds except Hazor, took the spoil and cattle but killed every person, and that Joshua left undone nothing of what YHWH commanded Moses and Moses commanded Joshua.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Joshua",
+    "ref": "Josh.11.15",
+    "note": "'did not turn aside a word' from what YHWH commanded Moses"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Moses",
+    "ref": "Josh.11.15",
+    "note": "'his servant' (עַבְדּוֹ)"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "obedience",
+   "devotion",
+   "spoil",
+   "mound"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צָוָה",
+    "gloss": "command"
+   },
+   {
+    "lemma": "תֵּל",
+    "gloss": "mound"
+   },
+   {
+    "lemma": "סוּר",
+    "gloss": "turn aside (hiphil)"
+   }
+  ],
+  "form": {
+   "label": "summary report",
+   "criterion": "chain of commands כַּאֲשֶׁר צִוָּה ... כֵּן צִוָּה ... וְכֵן עָשָׂה"
+  },
+  "setting": "Northern campaign summary.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.20.16",
+    "type": "back_reference",
+    "note": "לֹא תְחַיֶּה כָּל־נְשָׁמָה ~ לֹא הִשְׁאִירוּ כָּל־נְשָׁמָה"
+   },
+   {
+    "ref": "Deut.7.2",
+    "type": "back_reference",
+    "note": "הַחֲרֵם תַּחֲרִים אֹתָם"
+   },
+   {
+    "ref": "Josh.1.7",
+    "type": "callback",
+    "note": "Mosaic command not to turn aside: אַל־תָּסוּר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Tell formation; archaeological question of burned vs unburned Late Bronze cities",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.16a",
+  "ref": "Josh.11.16",
+  "end": "Josh.11.18",
+  "heb": "וַיִּקַּח יְהוֹשֻׁעַ אֶת־כָּל־הָאָרֶץ הַזֹּאת … מִן־הָהָר הֶחָלָק הָעוֹלֶה שֵׂעִיר וְעַד־בַּעַל גָּד בְּבִקְעַת הַלְּבָנוֹן … יָמִים רַבִּים עָשָׂה יְהוֹשֻׁעַ אֶת־כָּל־הַמְּלָכִים הָאֵלֶּה מִלְחָמָה",
+  "gloss": "And Joshua took all this land … from Mount Halak that goes up to Seir and as far as Baal-gad in the valley of Lebanon under Mount Hermon … Many days Joshua made war with all these kings",
+  "claim": "The narrator states that Joshua took the whole land, hill country, Negev, Goshen, Shephelah, Arabah and the hill country of Israel, from Mount Halak toward Seir to Baal-gad below Hermon, captured and killed all their kings, and waged war with them for many days.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "conquest",
+   "border",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חֶרְמוֹן",
+    "gloss": "Hermon"
+   },
+   {
+    "lemma": "שֵׂעִיר",
+    "gloss": "Seir"
+   },
+   {
+    "lemma": "יָמִים רַבִּים",
+    "gloss": "many days"
+   }
+  ],
+  "form": {
+   "label": "summary report",
+   "criterion": "territorial summary with מִן ... וְעַד boundary formula"
+  },
+  "setting": "Summary of the conquest.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Geography of Seir and Baal-gad / Hermon",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.19a",
+  "ref": "Josh.11.19",
+  "end": "Josh.11.20",
+  "heb": "לֹא־הָיְתָה עִיר אֲשֶׁר הִשְׁלִימָה אֶל־בְּנֵי יִשְׂרָאֵל … כִּי מֵאֵת יְהוָה הָיְתָה לְחַזֵּק אֶת־לִבָּם לִקְרַאת הַמִּלְחָמָה אֶת־יִשְׂרָאֵל לְמַעַן הַחֲרִימָם לְבִלְתִּי הֱיוֹת־לָהֶם תְּחִנָּה כִּי לְמַעַן הַשְׁמִידָם כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "There was not a city that made peace with the sons of Israel … For it was from YHWH to strengthen their heart to meet Israel in battle, so that he might devote them, so that there be no favour for them, but so that he might destroy them, as YHWH commanded Moses",
+  "claim": "The narrator states that no city made peace with Israel except the Hivites of Gibeon, all being taken in battle, because it was from YHWH to harden their hearts to battle Israel so that they would be devoted and destroyed without receiving favour, as YHWH commanded Moses.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "heart",
+   "war",
+   "devotion",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָזַק לֵב",
+    "gloss": "strengthen the heart (piel)"
+   },
+   {
+    "lemma": "תְּחִנָּה",
+    "gloss": "favour, supplication"
+   },
+   {
+    "lemma": "שָׁמַד",
+    "gloss": "destroy (hiphil)"
+   },
+   {
+    "lemma": "חָרַם",
+    "gloss": "devote"
+   }
+  ],
+  "form": {
+   "label": "narrative explanation",
+   "criterion": "כִּי-clause giving divine cause with chained לְמַעַן / לְבִלְתִּי clauses"
+  },
+  "setting": "Narrator's explanation of the conquest's character.",
+  "purposes": [
+   {
+    "marker": "lebilti",
+    "heb": "בִּלְתִּי הַחִוִּי יֹשְׁבֵי גִבְעוֹן",
+    "gloss": "except the Hivites, inhabitants of Gibeon",
+    "class": "exceptive",
+    "who": "narrator's restriction of the statement"
+   },
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן הַחֲרִימָם",
+    "gloss": "so that he might devote them",
+    "class": "purpose",
+    "who": "YHWH's"
+   },
+   {
+    "marker": "lebilti",
+    "heb": "לְבִלְתִּי הֱיוֹת־לָהֶם תְּחִנָּה",
+    "gloss": "so that there might be no favour for them",
+    "class": "negative_purpose",
+    "who": "YHWH's"
+   },
+   {
+    "marker": "lemaan",
+    "heb": "לְמַעַן הַשְׁמִידָם",
+    "gloss": "so that he might destroy them",
+    "class": "purpose",
+    "who": "YHWH's"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.14.17",
+    "type": "formula",
+    "note": "מְחַזֵּק אֶת־לֵב ... (hardening formula with חזק לב)"
+   },
+   {
+    "ref": "Deut.2.30",
+    "type": "formula",
+    "note": "כִּי־הִקְשָׁה יְהוָה ... אֶת־לְבָבוֹ לְמַעַן תִּתּוֹ בְיָדְךָ"
+   },
+   {
+    "ref": "Josh.9.15",
+    "type": "back_reference",
+    "note": "the Gibeonite treaty"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The subject of the infinitives הַחֲרִימָם / הַשְׁמִידָם (YHWH or Israel) is not expressed.",
+  "flag": null
+ },
+ {
+  "id": "Josh.11.21a",
+  "ref": "Josh.11.21",
+  "end": "Josh.11.22",
+  "heb": "וַיַּכְרֵת אֶת־הָעֲנָקִים מִן־הָהָר מִן־חֶבְרוֹן … לֹא־נוֹתַר עֲנָקִים בְּאֶרֶץ בְּנֵי יִשְׂרָאֵל רַק בְּעַזָּה בְּגַת וּבְאַשְׁדּוֹד נִשְׁאָרוּ",
+  "gloss": "and he cut off the Anakim from the hill country, from Hebron … No Anakim were left in the land of the sons of Israel; only in Gaza, in Gath and in Ashdod they remained.",
+  "claim": "The narrator states that Joshua cut off the Anakim from the hill country of Hebron, Debir, Anab, Judah and Israel and devoted their cities, so that none remained in Israel's land except in Gaza, Gath and Ashdod.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "anakim",
+   "conquest",
+   "remnant"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עֲנָקִים",
+    "gloss": "Anakim"
+   },
+   {
+    "lemma": "כָּרַת",
+    "gloss": "cut off (hiphil)"
+   },
+   {
+    "lemma": "שָׁאַר",
+    "gloss": "remain (niphal)"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Hill country of Judah and Israel; coastal cities.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.13.33",
+    "type": "callback",
+    "note": "name עֲנָק / בְּנֵי עֲנָק"
+   },
+   {
+    "ref": "Deut.9.2",
+    "type": "callback",
+    "note": "בְּנֵי עֲנָקִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Gaza, Gath (Tell es-Safi), Ashdod excavations; Egyptian Execration Texts (possible 'Iy-'anaq)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.11.23a",
+  "ref": "Josh.11.23",
+  "end": "Josh.11.23",
+  "heb": "וַיִּקַּח יְהוֹשֻׁעַ אֶת־כָּל־הָאָרֶץ כְּכֹל אֲשֶׁר דִּבֶּר יְהוָה אֶל־מֹשֶׁה וַיִּתְּנָהּ יְהוֹשֻׁעַ לְנַחֲלָה לְיִשְׂרָאֵל כְּמַחְלְקֹתָם לְשִׁבְטֵיהֶם וְהָאָרֶץ שָׁקְטָה מִמִּלְחָמָה",
+  "gloss": "And Joshua took all the land according to all that YHWH spoke to Moses, and Joshua gave it as an inheritance to Israel according to their divisions by their tribes; and the land had rest from war.",
+  "claim": "The narrator states that Joshua took the whole land as YHWH spoke to Moses and gave it to Israel as an inheritance by tribal divisions, and the land rested from war.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "inheritance",
+   "rest",
+   "land",
+   "tribe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נַחֲלָה",
+    "gloss": "inheritance"
+   },
+   {
+    "lemma": "מַחְלֹקֶת",
+    "gloss": "division"
+   },
+   {
+    "lemma": "שָׁקַט",
+    "gloss": "be at rest"
+   }
+  ],
+  "form": {
+   "label": "summary report",
+   "criterion": "closing summary with כְּכֹל אֲשֶׁר דִּבֶּר formula; {P}"
+  },
+  "setting": "Close of the conquest narrative.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.1.3",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר דִּבַּרְתִּי אֶל־מֹשֶׁה"
+   },
+   {
+    "ref": "Josh.14.15",
+    "type": "repetition",
+    "note": "וְהָאָרֶץ שָׁקְטָה מִמִּלְחָמָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.12.1a",
+  "ref": "Josh.12.1",
+  "end": "Josh.12.6",
+  "heb": "וְאֵלֶּה מַלְכֵי הָאָרֶץ אֲשֶׁר הִכּוּ בְנֵי־יִשְׂרָאֵל וַיִּרְשׁוּ אֶת־אַרְצָם בְּעֵבֶר הַיַּרְדֵּן מִזְרְחָה הַשָּׁמֶשׁ … מֹשֶׁה עֶבֶד־יְהוָה וּבְנֵי יִשְׂרָאֵל הִכּוּם וַיִּתְּנָהּ מֹשֶׁה עֶבֶד־יְהוָה יְרֻשָּׁה לָרֻאוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט הַמְנַשֶּׁה",
+  "gloss": "And these are the kings of the land whom the sons of Israel struck and possessed their land beyond the Jordan toward the sunrise … Moses servant of YHWH and the sons of Israel struck them, and Moses servant of YHWH gave it as a possession to the Reubenites and to the Gadites and to half the tribe of Manasseh",
+  "claim": "The narrator lists the kings east of the Jordan struck by Moses and Israel, Sihon of Heshbon ruling from Aroer on the Arnon to the Jabbok and the Arabah, and Og of Bashan, of the remnant of the Rephaim, ruling at Ashtaroth and Edrei over Hermon, Salecah and Bashan, and states that Moses gave their land to Reuben, Gad and half-Manasseh.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Moses",
+    "ref": "Josh.12.6",
+    "note": "'servant of YHWH' (עֶבֶד־יְהוָה), twice"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "border",
+   "inheritance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מֶלֶךְ",
+    "gloss": "king"
+   },
+   {
+    "lemma": "יְרֻשָּׁה",
+    "gloss": "possession"
+   },
+   {
+    "lemma": "רְפָאִים",
+    "gloss": "Rephaim"
+   },
+   {
+    "lemma": "גְּבוּל",
+    "gloss": "border"
+   }
+  ],
+  "form": {
+   "label": "list (territorial)",
+   "criterion": "heading וְאֵלֶּה מַלְכֵי הָאָרֶץ followed by boundary descriptions"
+  },
+  "setting": "Retrospective list of Transjordan conquests.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.21.24",
+    "type": "back_reference",
+    "note": "Sihon's land מֵאַרְנֹן עַד־יַבֹּק"
+   },
+   {
+    "ref": "Deut.3.8",
+    "type": "back_reference",
+    "note": "מִנַּחַל אַרְנֹן עַד־הַר חֶרְמוֹן"
+   },
+   {
+    "ref": "Deut.3.11",
+    "type": "callback",
+    "note": "Og מִיֶּתֶר הָרְפָאִים"
+   },
+   {
+    "ref": "Num.32.33",
+    "type": "back_reference",
+    "note": "Moses' grant to Gad, Reuben, half-Manasseh"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Heshbon (Tell Hesban), Aroer (Khirbet Arair) and the Arnon in the Mesha Stele; Ashtaroth in Amarna letters and Assyrian reliefs; Edrei (Dera'a)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.12.7a",
+  "ref": "Josh.12.7",
+  "end": "Josh.12.8",
+  "heb": "וְאֵלֶּה מַלְכֵי הָאָרֶץ אֲשֶׁר הִכָּה יְהוֹשֻׁעַ וּבְנֵי יִשְׂרָאֵל בְּעֵבֶר הַיַּרְדֵּן יָמָּה … בָּהָר וּבַשְּׁפֵלָה וּבָעֲרָבָה וּבָאֲשֵׁדוֹת וּבַמִּדְבָּר וּבַנֶּגֶב",
+  "gloss": "And these are the kings of the land whom Joshua and the sons of Israel struck beyond the Jordan westward … in the hill country and in the Shephelah and in the Arabah and on the slopes and in the wilderness and in the Negev",
+  "claim": "The narrator introduces the kings west of the Jordan struck by Joshua and Israel, from Baal-gad to Mount Halak, whose land Joshua gave to the tribes, spanning hill country, Shephelah, Arabah, slopes, wilderness and Negev, of the Hittites, Amorites, Canaanites, Perizzites, Hivites and Jebusites.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "land",
+   "inheritance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "יְרֻשָּׁה",
+    "gloss": "possession"
+   },
+   {
+    "lemma": "שְׁפֵלָה",
+    "gloss": "lowland"
+   }
+  ],
+  "form": {
+   "label": "list heading",
+   "criterion": "וְאֵלֶּה מַלְכֵי הָאָרֶץ heading with regional and ethnic enumeration"
+  },
+  "setting": "Retrospective list of Cisjordan conquests.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.11.17",
+    "type": "repetition",
+    "note": "מִבַּעַל גָּד בְּבִקְעַת הַלְּבָנוֹן וְעַד־הָהָר הֶחָלָק הָעֹלֶה שֵׂעִירָה"
+   },
+   {
+    "ref": "Josh.9.1",
+    "type": "formula",
+    "note": "peoples list"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Josh.12.9a",
+  "ref": "Josh.12.9",
+  "end": "Josh.12.24",
+  "heb": "מֶלֶךְ יְרִיחוֹ אֶחָד מֶלֶךְ הָעַי אֲשֶׁר־מִצַּד בֵּית־אֵל אֶחָד … מֶלֶךְ תִּרְצָה אֶחָד כָּל־מְלָכִים שְׁלֹשִׁים וְאֶחָד",
+  "gloss": "The king of Jericho, one; the king of Ai which is beside Bethel, one … the king of Tirzah, one; all the kings, thirty and one",
+  "claim": "The narrator lists thirty-one kings west of the Jordan, one each of Jericho, Ai, Jerusalem, Hebron, Jarmuth, Lachish, Eglon, Gezer, Debir, Geder, Hormah, Arad, Libnah, Adullam, Makkedah, Bethel, Tappuah, Hepher, Aphek, Lasharon, Madon, Hazor, Shimron-meron, Achshaph, Taanach, Megiddo, Kedesh, Jokneam of Carmel, Dor of Naphath-dor, Goiim of Gilgal and Tirzah, totalling thirty-one.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "list",
+   "city"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מֶלֶךְ",
+    "gloss": "king"
+   },
+   {
+    "lemma": "אֶחָד",
+    "gloss": "one"
+   },
+   {
+    "lemma": "שְׁלֹשִׁים",
+    "gloss": "thirty"
+   }
+  ],
+  "form": {
+   "label": "list (enumerated)",
+   "criterion": "repeated pattern מֶלֶךְ X אֶחָד with closing total"
+  },
+  "setting": "Catalogue of defeated city-kings.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "LXX is reported to differ in the list (e.g. 'Aphek of Sharon' for 12.18, 'Goiim of Galilee' for 12.23, and a different count); 12.20 שִׁמְרוֹן מְראוֹן read as one or two names.",
+  "metaCandidate": "Amarna letters (Megiddo, Taanach, Gezer, Lachish, Jerusalem, Hazor); Thutmose III and Shoshenq I topographical lists; excavations at Arad, Megiddo, Taanach, Aphek, Tirzah (Tell el-Far'ah North)",
+  "ambiguity": "Several kings listed (Arad, Hormah, Geder, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo, Kedesh, Jokneam, Tirzah, Bethel) have no conquest narrated in Josh 1-11.",
+  "flag": {
+   "reason": "Reported LXX differences in the king list and the construal of 12.18, 12.20, 12.23 unverified; MT items yield 31 only if Shimron-meron is one name and Lasharon a separate king."
+  }
+ }
+]

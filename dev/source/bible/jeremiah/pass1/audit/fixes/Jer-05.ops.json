@@ -1,0 +1,210 @@
+{
+ "unit": "Jer-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jer.39.4a",
+   "field": "claim",
+   "value": "The narrator states that Zedekiah and the soldiers fled by night by the king's garden toward the Arabah, were overtaken in the plains of Jericho, and brought to Nebuchadrezzar at Riblah in Hamath, who passed sentence; the king of Babylon slaughtered Zedekiah's sons at Riblah before his eyes and slaughtered all the nobles of Judah, blinded Zedekiah and bound him to be taken to Babylon.",
+   "reason": "39:6 attaches 'לְעֵינָיו' only to the slaughter of Zedekiah's sons; the claim extended it to the nobles."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.39.1a",
+   "ref": "2Kgs.25.1",
+   "note": "'בַּשָּׁנָה הַתְּשִׁעִית ... בַּחֹדֶשׁ הָעֲשִׂרִי' (Jer 39:1) / 'בִשְׁנַת הַתְּשִׁיעִית ... בַּחֹדֶשׁ הָעֲשִׂירִי' (2Kgs 25:1)",
+   "reason": "The note quoted the Jeremiah wording as if it stood in 2Kgs 25:1, which reads 'בִשְׁנַת הַתְּשִׁיעִית'; both forms are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Jer.39.8a",
+   "field": "claim",
+   "value": "The narrator states that the Chaldeans burned the king's house and 'בֵּית הָעָם' (the house of the people) and broke down Jerusalem's walls, that Nebuzaradan the chief of the guard exiled the rest of the people and the deserters to Babylon, and left the poorest in Judah, giving them vineyards and fields that day.",
+   "reason": "The singular 'בֵּית הָעָם' (39:8) was rendered 'the people's houses' without disclosing that it may name a single building."
+  },
+  {
+   "op": "set",
+   "id": "Jer.39.8a",
+   "field": "ambiguity",
+   "value": "'בֵּית הָעָם' (39:8) is singular and may name one building or stand collectively for the people's houses.",
+   "reason": "The ambiguity was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.40.1a",
+   "ref": "Jer.39.16",
+   "note": "shared roots: 'מבי' and 'לְרָעָה' (Jer 39:16) / 'וַיָּבֵא' and 'הָרָעָה' (Jer 40:2-3); the fulfilment is marked by 'וַיַּעַשׂ יְהוָה כַּאֲשֶׁר דִּבֵּר' (40:3), which names no particular oracle",
+   "reason": "The note quoted 'עָשָׂה', which stands in neither verse; it now quotes the forms each verse has and states that the choice of 39:16 as the word fulfilled is not made by the text."
+  },
+  {
+   "op": "set",
+   "id": "Jer.40.1a",
+   "field": "divergence",
+   "value": "Ketiv דבר, qere הַדָּבָר (40.3).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'Flagged as unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.40.4a",
+   "field": "ambiguity",
+   "value": "'וְעוֹדֶנּוּ לֹא־יָשׁוּב' (40:5) is obscure: neither the subject of 'יָשׁוּב' nor the sense of the clause is clear.",
+   "reason": "The obscure clause was passed over without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.40.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The syntax and sense of 'וְעוֹדֶנּוּ לֹא־יָשׁוּב' (40:5) are uncertain."
+   },
+   "reason": "The uncertain clause was not flagged."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.41.11a",
+   "ref": "2Sam.2.13",
+   "reason": "The link shares only the place name Gibeon; the quoted 'בְּרֵכַת' stands in 2 Sam 2:13 but not in Jer 41:12, which has 'מַיִם רַבִּים', so the link rests on theme."
+  },
+  {
+   "op": "set",
+   "id": "Jer.42.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'מְעַט מֵהַרְבֵּה' (42:2) is partitive ('few out of many'), not a comparison of worth, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.42.19a",
+   "field": "gloss",
+   "value": "for you have led yourselves astray (qere; the ketiv reads 'I have led them astray') at the cost of your lives … and I told you today and you have not listened to the voice of YHWH your God",
+   "reason": "The hiphil 'הִתְעֵיתֶם' (42:20) was glossed with a qal sense ('you have erred'), and the different sense of the ketiv 'התעתים' was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.42.19a",
+   "field": "divergence",
+   "value": "Ketiv התעתים (hiphil 1cs with 3mp suffix), qere הִתְעֵיתֶם (hiphil 2mp) (42.20).",
+   "reason": "The pair is confirmed by the OSHB WLC; the parsing of each form is now given."
+  },
+  {
+   "op": "set",
+   "id": "Jer.42.19a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 42:20, is confirmed by the OSHB WLC; its difference of sense is disclosed in the gloss and divergence."
+  },
+  {
+   "op": "set",
+   "id": "Jer.44.17a",
+   "field": "claim",
+   "value": "The people declare they will surely do every word that went out of their mouth, burning incense and pouring libations to the queen of heaven as they, their fathers, kings and officials did in Judah, when they had plenty of bread and saw no evil; since they stopped, they have lacked everything and been consumed by sword and famine.",
+   "reason": "44:17 has 'כָּל־הַדָּבָר אֲשֶׁר־יָצָא מִפִּינוּ'; the vow language of the claim belongs to 44:25."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.44.19a",
+   "finding": "link to Num.30.7 quotes 'נְדָרֵינוּ' (doubtful link)",
+   "reason": "The entry no longer carries a link to Num 30:7, so no link op can apply; the quoted 'נְדָרֵינוּ' stands in neither Jer 44:19 nor Num 30:7, which has 'וּנְדָרֶיהָ', and the link should not be restored."
+  },
+  {
+   "op": "set",
+   "id": "Jer.46.14a",
+   "field": "claim",
+   "value": "The poem calls for proclamation in Egypt, Migdol, Noph and Tahpanhes to stand ready, since the sword devours around them; it asks why Egypt's mighty one is swept away and answers that YHWH thrust him down; many stumble and fall, one to another, and they say 'arise, let us return to our people' before the oppressing sword, and there they call Pharaoh 'a noise that let the appointed time pass'.",
+   "reason": "46:16 does not name the speakers; the claim called them 'the mercenaries'. It also rendered 'נֹף' as Memphis, which the text does not do."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.3a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "The Moab oracle is opened by 'כֹּה־אָמַר יְהוָה צְבָאוֹת' (48:1) and 48.1a, 48.11a and 48.14a are typed god; relayed divine speech takes the god type with the prophet as mediator, so this entry is aligned with the rest of the oracle."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.7a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "The Moab oracle is opened by 'כֹּה־אָמַר יְהוָה צְבָאוֹת' (48:1) and 48.1a, 48.11a and 48.14a are typed god; relayed divine speech takes the god type with the prophet as mediator, so this entry is aligned with the rest of the oracle. Its causal clause already names YHWH as the 'who'."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.8a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "The Moab oracle is opened by 'כֹּה־אָמַר יְהוָה צְבָאוֹת' (48:1) and 48.1a, 48.11a and 48.14a are typed god; relayed divine speech takes the god type with the prophet as mediator, so this entry is aligned with the rest of the oracle."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.8a",
+   "field": "ambiguity",
+   "value": "48:8 speaks of YHWH in the third person ('כַּאֲשֶׁר אָמַר יְהוָה') within the divine oracle opened at 48:1; the voice is not marked.",
+   "reason": "With the speaker typed god, the third-person reference needs disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.10a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "The Moab oracle is opened by 'כֹּה־אָמַר יְהוָה צְבָאוֹת' (48:1) and 48.1a, 48.11a and 48.14a are typed god; relayed divine speech takes the god type with the prophet as mediator, so this entry is aligned with the rest of the oracle."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.10a",
+   "field": "ambiguity",
+   "value": "48:10 speaks of 'מְלֶאכֶת יְהוָה' in the third person within the divine oracle opened at 48:1; the voice is not marked.",
+   "reason": "With the speaker typed god, the third-person reference needs disclosure."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.48.11a",
+   "ref": "Amos.5.5",
+   "reason": "Amos 5:5 shares with Jer 48:13 only the name Bethel ('בֵּית־אֵל' / 'מִבֵּית אֵל'); the link rests on theme."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.11a",
+   "field": "ambiguity",
+   "value": null,
+   "reason": "The note that 'בֵּית אֵל' may name a deity brings in a reading from outside the text; within the text 'בֵּית אֵל' stands in parallel with Chemosh as Israel's 'מִבְטֶחָם' and needs no further note."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.14a",
+   "field": "claim",
+   "value": "The King, whose name is YHWH of hosts, asks how Moab can claim to be warriors, and declares Moab devastated, 'וְעָרֶיהָ עָלָה' (her cities, or one has gone up against her cities; the sense is unclear) and the choice of its young men gone down to the slaughter.",
+   "reason": "The claim rendered 'וְעָרֶיהָ עָלָה' (48:15) as 'gone up in smoke', supplying a word the text lacks and resolving an obscure clause silently."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.14a",
+   "field": "ambiguity",
+   "value": "'וְעָרֶיהָ עָלָה' (48:15) has a singular verb with a plural subject or an unexpressed subject; whether the cities 'went up' (in smoke or away) or someone went up against them is not stated.",
+   "reason": "The obscure clause was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.48.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וּמִבְחַר בַּחוּרָיו' (48:15) is a construct phrase ('the choice of his young men') without comparative or superlative wording; its superlative sense is the analyst's reading."
+  }
+ ],
+ "unitemised": []
+}

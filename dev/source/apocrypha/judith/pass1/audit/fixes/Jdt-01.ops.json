@@ -1,0 +1,156 @@
+{
+ "unit": "Jdt-01",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Jdt.2.23",
+   "finding": "ENG 'children of Israel' where the Greek has υἱοὺς Ἰσμαήλ.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.7.14",
+   "finding": "ENG 'consumed with fire' where the Greek has τακήσονται ἐν τῷ λιμῷ.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.6.9",
+   "finding": "ENG 'that they shall be taken' renders the opposite of ὅτι οὐ λημφθήσονται.",
+   "reason": "The finding concerns the English display (KJV), whose wording here matches the digital source edition; display corrections are permitted only for digital typos against the printed edition, which cannot be verified here, and no entry relies on the English wording (the entries follow the Greek)."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.6.2",
+   "finding": "ENG verse division offset at 6.2-6.3.",
+   "reason": "The finding concerns the versification of the English display, not an entry; no entry misstates the text, and display versification is outside the correction ops."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.1.7",
+   "finding": "ORIG text lost to OCR at 1.7, 1.16 and 6.4.",
+   "reason": "These are defects of the source text; the finding itself records that the entries flag them, and supplying the missing Greek from memory would be invented data."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.1.5a",
+   "field": "claim",
+   "value": "The narrator states that Nebuchadnezzar made war on Arphaxad in the great plain at the borders of Ragau, and that the hill-dwellers, those of the Euphrates, Tigris and Hydaspes, and Arioch king of the Elymaeans gathered, many nations joining the battle line of the sons of Cheleoul (Χελεούλ).",
+   "reason": "The Greek reads υἱῶν Χελεούλ; 'Chelod' is the English display form."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.1.11a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the peoples (as reported by the narrator)",
+     "of": "Nebuchadnezzar",
+     "ref": "Jdt.1.11",
+     "note": "the peoples regard him as 'ἀνὴρ ἴσος', an equal man, not to be feared"
+    }
+   ],
+   "reason": "The verdict ἀνὴρ ἴσος is the peoples' view of Nebuchadnezzar as the narrator reports it, not the narrator's own evaluation."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.2.1a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "ἐκδικῆσαι πᾶσαν τὴν γῆν",
+     "gloss": "to avenge the whole earth",
+     "class": "content",
+     "who": "Nebuchadnezzar (content of the plan)"
+    }
+   ],
+   "reason": "ἐκδικῆσαι after ἐγένετο λόγος gives the content of the plan, not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.2.10a",
+   "field": "purposes",
+   "value": [],
+   "reason": "Re-examined (verdict minor without example): εἰς ἡμέραν ἐλεγμοῦ αὐτῶν is a temporal phrase ('for/until the day of their reproof'), not a purpose clause, and was the entry's only purposes record."
+  },
+  {
+   "op": "retarget",
+   "id": "Jdt.5.6a",
+   "ref": "Gen.12.1",
+   "new": "Gen.12.5",
+   "note": "πορευθῆναι εἰς γῆν Χανάαν (Jdt 5:9) ~ לָלֶכֶת אַרְצָה כְּנַעַן (Gen 12:5): going to the land of Canaan.",
+   "reason": "The quoted wording אַרְצָה כְּנַעַן stands in Gen 12:5, not the cited Gen 12:1; the link is moved to the verse that holds it."
+  },
+  {
+   "op": "renote",
+   "id": "Jdt.5.10a",
+   "ref": "Exod.1.10",
+   "note": "κατεσοφίσαντο αὐτούς (Jdt 5:11) ~ הָבָה נִתְחַכְּמָה לוֹ (Exod 1:10): dealing craftily with Israel. The labour in brick has its counterpart at Exod 1:14.",
+   "reason": "The note quoted the Greek OT form κατασοφισώμεθα and the word בִּלְבֵנִים, neither of which stands in Exod 1:10 as held in the matrix; it now quotes only the printed forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Jdt.5.13a",
+   "ref": "Josh.3.17",
+   "note": "διαβάντες τὸν Ἰορδάνην (Jdt 5:15) ~ לַעֲבֹר אֶת־הַיַּרְדֵּן (Josh 3:17): the crossing of the Jordan.",
+   "reason": "The note rested on the name 'Jordan' alone; the passages share the act of crossing the Jordan, and the note now quotes the printed forms in both."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.7.29a",
+   "field": "claim",
+   "value": "After great weeping and outcry, Ozias tells the people to endure five more days, in which, he says, the Lord will turn his mercy toward them since he will not utterly forsake them, and promises that if no help comes he will do as they say; the people disperse in great humiliation.",
+   "reason": "The future indicative ἐπιστρέψει asserts that the Lord will turn his mercy; 'expects' weakened the assertion."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.8.4a",
+   "field": "claim",
+   "value": "The narrator states that Judith had been a widow three years and four months, lived in a tent on her roof wearing sackcloth and widow's garments, and fasted every day of her widowhood except sabbath eves, sabbaths, new-moon eves, feasts and joyful days of the house of Israel.",
+   "reason": "The Greek of 8:6 lists προνουμηνιῶν (new-moon eves) but not new moons; 'new moons' was supplied from the English."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.8.11a",
+   "field": "gloss",
+   "value": "your word is not right ... and now who are you who have tested God this day and set yourselves in place of God among the sons of men",
+   "reason": "ἵστατε ὑπὲρ τοῦ θεοῦ (ὑπέρ with the genitive) means 'in place of / on behalf of God', as the claim renders it, not 'above God'."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.8.26a",
+   "field": "claim",
+   "value": "Judith tells them to remember God's dealings with Abraham, his testing of Isaac, and Jacob's service with Laban in Syrian Mesopotamia, and states that God has not tried them by fire as he did those fathers for the examination of their hearts, nor taken vengeance on them, but the Lord scourges those who draw near to him for admonition.",
+   "reason": "8:27 denies that God has tried 'us' by fire as he did the fathers (οὐ καθὼς ἐκείνους ἐπύρωσεν … καὶ ἡμᾶς οὐκ ἐξεδίκησεν); the claim garbled the comparison."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jdt.8.18a",
+   "ref": "Jdt.5.18",
+   "reason": "The two passages share no wording (ἐξωλεθρεύθησαν / ἐδόθησαν εἰς ῥομφαίαν), as the note itself admits, and the text draws no connection between the speeches; the link rested on theme only."
+  },
+  {
+   "op": "renote",
+   "id": "Jdt.9.1a",
+   "ref": "Exod.30.8",
+   "note": "τὸ θυμίαμα τῆς ἑσπέρας (Jdt 9:1) ~ בֵּין הָעֲרְבַּיִם יַקְטִירֶנָּה קְטֹרֶת (Exod 30:8): the evening incense. Judith refers to the incense being offered in the house of God; the shared wording is across languages only.",
+   "reason": "Re-examined (verdict minor without example): the note gave הָעַרְבַּיִם, which is not the form printed in Exod 30:8 (הָעֲרְבַּיִם), and quoted no Greek; it now quotes the printed forms in both and states how slight the overlap is."
+  },
+  {
+   "op": "renote",
+   "id": "Jdt.2.28a",
+   "ref": "Exod.15.16",
+   "note": "ἐπέπεσεν φόβος καὶ τρόμος αὐτοῦ ἐπὶ τοὺς κατοικοῦντας (Jdt 2:28) ~ תִּפֹּל עֲלֵיהֶם אֵימָתָה וָפַחַד (Exod 15:16): fear and dread fall upon them.",
+   "reason": "The note quoted the Greek OT form ἐπιπέσοι ἐπ’ αὐτούς, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Jdt.7.4a",
+   "ref": "Num.22.4",
+   "note": "Νῦν ἐκλίξουσιν οὗτοι τὸ πρόσωπον τῆς γῆς πάσης (Jdt 7:4) ~ עַתָּה יְלַחֲכוּ הַקָּהָל אֶת־כָּל־סְבִיבֹתֵינוּ (Num 22:4): a horde licking up the land.",
+   "reason": "The note quoted the form ἐκλείξει, which stands in neither passage (Judith prints ἐκλίξουσιν); it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

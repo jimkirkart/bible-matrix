@@ -1,0 +1,83 @@
+{
+ "unit": "1Pet-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "1Pet.1.6a",
+   "ref": "Jas.1.3",
+   "note": "τὸ δοκίμιον ὑμῶν τῆς πίστεως (1 Pet 1:7) = τὸ δοκίμιον ὑμῶν τῆς πίστεως (Jas 1:3). The trials wording (ἐν ποικίλοις πειρασμοῖς, 1 Pet 1:6) has its counterpart in the preceding verse, Jas 1:2.",
+   "reason": "The note quoted ποικίλοις πειρασμοῖς, which stands in Jas 1:2 (as πειρασμοῖς … ποικίλοις), not in the cited Jas 1:3; the note now quotes only the wording that stands in Jas 1:3."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.1.17a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ φθαρτοῖς … ἀλλὰ τιμίῳ αἵματι is a plain 'not X but Y' contrast with no comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "1Pet.1.22a",
+   "ref": "Jas.1.10",
+   "note": "ὡς ἄνθος χόρτου (1 Pet 1:24) = ὡς ἄνθος χόρτου (Jas 1:10).",
+   "reason": "The note quoted ἐξέπεσεν, which stands in Jas 1:11, not in the cited Jas 1:10; only ὡς ἄνθος χόρτου is shared with the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.2.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "ποῖον γὰρ κλέος … ἀλλ’ … τοῦτο χάρις παρὰ θεῷ is a contrast with no comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.3.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πολυτελές is an intensifying adjective ('of great price') within an οὐχ … ἀλλά contrast, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.3.1a",
+   "field": "claim",
+   "value": "Peter instructs wives to submit to their husbands so that disobedient husbands may be won without a word by their pure conduct, to adorn themselves not outwardly but with the hidden person of a gentle and quiet spirit, precious before God, as the holy women of old did, like Sarah who obeyed Abraham calling him lord; they have become her children if they do good and do not fear any terror.",
+   "reason": "The claim omitted 3:6b, ἧς ἐγενήθητε τέκνα ἀγαθοποιοῦσαι καὶ μὴ φοβούμεναι μηδεμίαν πτόησιν."
+  },
+  {
+   "op": "renote",
+   "id": "1Pet.3.18a",
+   "ref": "Ps.110.1",
+   "note": "ἐν δεξιᾷ θεοῦ … ὑποταγέντων αὐτῷ ἀγγέλων (1 Pet 3:22) ~ שֵׁב לִימִינִי (Ps 110:1): seated at the right hand. The shared wording is only 'right hand'; the allusion is unmarked and unverified.",
+   "reason": "The note did not state how slight the shared wording is; it now quotes the printed forms in both passages and says that only 'right hand' is shared."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.4.17a",
+   "field": "priority",
+   "value": null,
+   "reason": "εἰ δὲ πρῶτον ἀφ’ ἡμῶν uses 'first' of sequence, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Pet.4.17a",
+   "field": "claim",
+   "value": "Peter states that it is time for judgment to begin with God's household; if it begins first with them, he asks what the end will be of those disobeying God's gospel, and if the righteous is scarcely saved, where the ungodly and sinner will appear; so those suffering by God's will should entrust their souls to a faithful Creator in doing good.",
+   "reason": "The text poses rhetorical questions (τί τὸ τέλος; ποῦ φανεῖται;); the claim had turned the second into the assertion 'the ungodly will not stand'."
+  },
+  {
+   "op": "renote",
+   "id": "1Pet.5.1a",
+   "ref": "Jas.1.12",
+   "note": "κομιεῖσθε τὸν ἀμαράντινον τῆς δόξης στέφανον (1 Pet 5:4) ~ λήμψεται τὸν στέφανον τῆς ζωῆς (Jas 1:12): a promised crown; the shared word is στέφανον, and the verbs differ.",
+   "reason": "The note asserted a shared formula 'receive the crown of', but the verbs differ (κομιεῖσθε / λήμψεται); it now quotes both passages and states that only στέφανον is shared."
+  },
+  {
+   "op": "renote",
+   "id": "1Pet.5.5a",
+   "ref": "Prov.3.34",
+   "note": "Ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν (1 Pet 5:5) ~ אִם־לַלֵּצִים הוּא־יָלִיץ ולעניים יִתֶּן־חֵן (Prov 3:34): the Hebrew speaks of scoffers and differs in wording; the reported agreement with the Greek OT is not held in the matrix text and is unverified.",
+   "reason": "The note referred to the Greek OT form κύριος, which does not stand in either cited verse; it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

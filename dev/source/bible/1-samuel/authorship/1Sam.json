@@ -1,0 +1,1353 @@
+{
+ "book": "1Sam",
+ "name": "1 Samuel",
+ "corpus": "fp",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "note": "1-2 Samuel are one book in the Hebrew reckoning (Baba Bathra 14b-15a; Origen at EH 6.25). Authorship, composition and audience findings are shared with 2Sam; the 'then' lane differs.",
+ "internal_testimony": [
+  {
+   "ref": "1Sam 10:25",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A25&version=NASB",
+   "states": "'Then Samuel told the people the manner of the kingdom, and wrote it in a book, and laid it up before the LORD.'",
+   "bearing": "The only statement in Samuel that Samuel wrote anything. It concerns the rules of kingship, not this book."
+  },
+  {
+   "ref": "1Sam 9:9",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+9%3A9&version=NASB",
+   "states": "'Beforetime in Israel, when a man went to inquire of God, thus he said: Come and let us go to the seer; for he that is now called a prophet was beforetime called a seer.'",
+   "bearing": "Explanatory note to readers for whom 'seer' was old usage: the writer and audience are later than the events."
+  },
+  {
+   "ref": "1Sam 27:6",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+27%3A6&version=NASB",
+   "states": "'Ziklag belongeth unto the kings of Judah unto this day.'",
+   "bearing": "Presupposes 'kings of Judah' as a distinct line, i.e. the divided monarchy (after c. 931 BC on the conventional chronology), unless a later note."
+  },
+  {
+   "ref": "1Sam 25:1; 28:3",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+25%3A1&version=NASB",
+   "states": "'And Samuel died; and all Israel ... lamented him'; 'Now Samuel was dead.'",
+   "bearing": "Material after Samuel's death; the point raised in Baba Bathra 15a."
+  },
+  {
+   "ref": "1Sam 5:5; 6:18; 30:25",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+5%3A5&version=NASB",
+   "states": "Narrator's 'unto this day' notes (Dagon's threshold at Ashdod; the great stone at Beth-shemesh; David's statute on sharing spoil). (8:8; 12:2; 29:3, 6, 8 are in speech and excluded.)",
+   "bearing": "Writer at a distance from the events; customs and landmarks still observable."
+  },
+  {
+   "ref": "1Sam 13:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=NASB",
+   "states": "MT: 'Saul was [-] years old when he began to reign; and two years he reigned over Israel.'",
+   "bearing": "Defective in MT (the age is missing); omitted in the Old Greek (Vaticanus tradition). A known textual problem affecting the book's chronology."
+  },
+  {
+   "ref": "1Sam 2:27-36",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+2%3A27-36&version=NASB",
+   "states": "A man of God foretells the fall of Eli's house and the raising of a faithful priest.",
+   "bearing": "1 Kgs 2:27 cites this as fulfilled in Abiathar's removal: the two books are joined by prophecy and fulfilment."
+  },
+  {
+   "ref": "1Sam 8:7-22; 12:13-25",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+8%3A7-22&version=NASB",
+   "states": "The LORD grants a king at the people's request; Samuel sets king and people under obligation to fear and serve the LORD.",
+   "bearing": "Programmatic passages on kingship."
+  },
+  {
+   "ref": "1Sam 22:5",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+22%3A5&version=NASB",
+   "states": "'And the prophet Gad said unto David ...'",
+   "bearing": "Gad, named in 1 Chr 29:29 and Baba Bathra 15a, appears as a prophet with David."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1Chr 29:29",
+   "link": "https://www.biblegateway.com/passage/?search=1+Chronicles+29%3A29&version=NASB",
+   "states": "'Now the acts of David the king, first and last, behold, they are written in the words of Samuel the seer, and in the words of Nathan the prophet, and in the words of Gad the seer.'",
+   "bearing": "The canon's only statement naming writers of David's history. It names prophetic records as sources; it does not identify them with 1-2 Samuel."
+  },
+  {
+   "ref": "Sir 46:13-20",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+46%3A13-20&version=NRSVUE",
+   "states": "Samuel, prophet of the Lord, established a kingdom and anointed rulers; judged by the law; was faithful in vision; after his death he prophesied and showed the king his end.",
+   "bearing": "c. 190-180 BC. Summarizes 1 Sam 7; 12; 28 (the last as Samuel's own prophecy after death). No authorship statement."
+  },
+  {
+   "ref": "Sir 47:1-11",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+47%3A1-11&version=NRSVUE",
+   "states": "After him Nathan rose to prophesy in the time of David; David slew the giant, was honoured with ten thousands, set singers before the altar; the Lord gave him a covenant of kings.",
+   "bearing": "Summarizes 1 Sam 17-18; 2 Sam 7; 12 and Chronicles' account of the singers."
+  },
+  {
+   "ref": "Acts 13:20-22",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+13%3A20-22&version=NASB",
+   "states": "He gave them judges until Samuel the prophet; they asked for a king and God gave them Saul for forty years; then He raised up David, 'a man after My heart' (cf. 1 Sam 13:14).",
+   "bearing": "Paul's recapitulation of 1 Samuel; the forty years for Saul are not in MT 1 Sam (13:1 is defective)."
+  },
+  {
+   "ref": "Acts 3:24",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+3%3A24&version=NASB",
+   "states": "'All the prophets who have spoken, from Samuel and his successors onward, also announced these days.'",
+   "bearing": "Places Samuel at the head of the prophetic succession."
+  },
+  {
+   "ref": "Heb 11:32",
+   "link": "https://www.biblegateway.com/passage/?search=Hebrews+11%3A32&version=NASB",
+   "states": "'... of David and Samuel and the prophets.'",
+   "bearing": "Names David and Samuel among exemplars of faith."
+  },
+  {
+   "ref": "1Kgs 2:27",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A27&version=NASB",
+   "states": "'So Solomon thrust out Abiathar ... that the word of the LORD might be fulfilled, which He spoke concerning the house of Eli in Shiloh.'",
+   "bearing": "Kings cites 1 Sam 2:27-36 and 3:11-14 as prophecy fulfilled."
+  },
+  {
+   "ref": "Jer 7:12",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A12&version=NASB",
+   "states": "'Go ye now unto My place which was in Shiloh ... and see what I did to it.'",
+   "bearing": "Recalls the end of the Shiloh sanctuary (cf. 1 Sam 4)."
+  },
+  {
+   "ref": "Jer 15:1",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+15%3A1&version=NASB",
+   "states": "'Though Moses and Samuel stood before Me ...'",
+   "bearing": "Samuel as intercessor (cf. 1 Sam 7:5-9; 12:19-23)."
+  },
+  {
+   "ref": "Ps 99:6",
+   "link": "https://www.biblegateway.com/passage/?search=Psalm+99%3A6&version=NASB",
+   "states": "'Moses and Aaron among His priests, and Samuel among them that call upon His name.'",
+   "bearing": "Samuel as one who called on the LORD."
+  },
+  {
+   "ref": "Ps 34 superscription (MT 34:1)",
+   "link": "https://www.biblegateway.com/passage/?search=Psalm+34%3A1&version=NASB",
+   "states": "Superscription: David 'when he changed his demeanour before Abimelech'.",
+   "bearing": "Refers to the episode of 1 Sam 21:10-15 (MT 21:11-16), where the king is named Achish."
+  },
+  {
+   "ref": "Matt 12:3-4",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+12%3A3-4&version=NASB",
+   "states": "'Have ye not read what David did, when he was an hungred ... how he entered into the house of God, and did eat the shewbread?'",
+   "bearing": "Jesus cites 1 Sam 21:1-6 (MT 21:2-7) as Scripture the hearers should have read. Mark 2:26 adds 'in the days of Abiathar the high priest'; 1 Sam 21:1 (MT 21:2) names Ahimelech."
+  },
+  {
+   "ref": "Mark 2:25-26",
+   "link": "https://www.biblegateway.com/passage/?search=Mark+2%3A25-26&version=NASB",
+   "states": "'... in the days of Abiathar the high priest ...'",
+   "bearing": "See conflicts."
+  },
+  {
+   "ref": "Luke 6:3-4",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+6%3A3-4&version=NASB",
+   "states": "Parallel to Matt 12:3-4, without the priest's name.",
+   "bearing": "Synoptic parallel."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita)",
+   "tier": 5,
+   "date": "baraita (Tannaitic attribution), compiled c. AD 500",
+   "states": "'Samuel wrote the book which bears his name and the Book of Judges and Ruth.'",
+   "direct_or_inference": "Direct (attribution)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a",
+   "tier": 5,
+   "date": "Amoraic discussion, compiled c. AD 500",
+   "states": "To the objection that the book says 'Now Samuel was dead' (1 Sam 25:1; 28:3): 'It was completed by Gad the seer and Nathan the prophet.'",
+   "direct_or_inference": "Direct (tradition); the completion clause is reasoned from the death notice and corresponds to 1 Chr 29:29.",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name.",
+   "direct_or_inference": "Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita)",
+   "tier": 5,
+   "date": "baraita (Tannaitic attribution), compiled c. AD 500",
+   "states": "'The order of the Prophets is, Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah', followed by the Twelve.",
+   "direct_or_inference": "Direct (canonical order)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170, quoted c. AD 325",
+   "states": "Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also', then Ecclesiastes, the Song of Songs and Job; of the prophets, Isaiah and Jeremiah; the twelve prophets in one book; Daniel, Ezekiel, Esdras.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "c. AD 230-250, quoted c. AD 325",
+   "states": "Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, that is, \"The kingdom of David\"'; it continues with Chronicles, Esdras, Psalms, Proverbs, Ecclesiastes, the Song of Songs, 'Isaiah, Jessia; Jeremiah, with Lamentations and the epistle in one, Jeremia; Daniel, Daniel; Ezekiel, Jezekiel; Job, Job; Esther, Esther', and places 'the Maccabees' outside these. No book of the Twelve Prophets is named.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391",
+   "states": "Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called among them Joshua benNum'; 'Then they append Sopthim, that is the book of Judges; and they attach Ruth to the same'; 'Samuel follows third, which we call First and Second Kingdoms'; 'Fourth is Malachim, that is Kings, which book contains Third and Fourth Kingdoms'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings (Brenton: \"Kings I\"). The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Vaticanus lacks 1 Sam 17:12-31 (the second introduction of David), 17:41, 17:50 and 17:55-58; Brenton's printed translation supplies 17:12-31 from Codex Alexandrinus with a note that they are absent from Vaticanus, and omits 41, 50 and 55-58 with notes. The statement about 13:1 was not checked on this page.",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": "https://ebible.org/eng-Brenton/1SA17.htm",
+   "verified": "fetched; Brenton Septuagint translation, 1 Kingdoms (\"Kings I\") 17, ebible.org",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Qumran manuscripts of Samuel (4QSam-a, 4QSam-b, 4QSam-c; 1QSam)",
+   "tier": 2,
+   "date": "4QSam-b reported by F. M. Cross as c. 3rd century BC; 4QSam-a 1st century BC (editors' dates, not verified in this pass)",
+   "states": "4QSam-a is reported to agree often with the Old Greek against MT and to contain a paragraph on Nahash the Ammonite's gouging of right eyes before 1 Sam 11, absent from MT (also reflected, per the editors, in Josephus' Antiquities book 6).",
+   "direct_or_inference": "Direct for the manuscripts; priority of readings is inference",
+   "link": "https://en.wikipedia.org/wiki/The_Samuel_Scroll",
+   "verified": "fetched; reference article (Wikipedia, The Samuel Scroll)",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Tel Dan Stele",
+   "tier": 2,
+   "date": "9th century BC (editors' dating)",
+   "states": "Aramaic royal inscription mentioning 'the house of David' (bytdwd).",
+   "direct_or_inference": "Direct for a Judahite dynasty named after David by the 9th century BC; it does not bear on the authorship of Samuel.",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The book was completed after the division of the kingdom (c. 931 BC) by an author using records of Samuel, Nathan and Gad.",
+   "holders": "C. F. Keil (Keil & Delitzsch, Commentary on Samuel); Gleason L. Archer, A Survey of Old Testament Introduction",
+   "basis": "1 Sam 27:6 ('kings of Judah', plural, presupposing the separate southern kingdom); 1 Chr 29:29; the absence of any reference to the fall of Samaria. INFERENCE.",
+   "tier": 6,
+   "link": "https://archive.org/details/surveyofoldtesta0000arch",
+   "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Samuel incorporates earlier connected sources: an Ark Narrative (1 Sam 4-6; 2 Sam 6), a History of David's Rise (1 Sam 16 - 2 Sam 5), and a Succession Narrative or Court History (2 Sam 9-20; 1 Kgs 1-2) composed close to the events, perhaps under Solomon.",
+   "holders": "Leonhard Rost, Die Überlieferung von der Thronnachfolge Davids (1926); Gerhard von Rad (1944) on the Succession Narrative as early history-writing",
+   "basis": "Distinct styles, themes and closures of these blocks. INFERENCE.",
+   "tier": 6,
+   "link": "https://www.die-bibel.de/stichwort/12051",
+   "verified": "fetched; reference article (WiBiLex, 'Thronfolgegeschichte', Stefan Seiler, 2006)",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "A prophetic history of the late 8th century BC, shaping the story of Samuel, Saul and David around prophetic designation and rejection, preceded the Deuteronomistic edition; the David material functions as a royal apology.",
+   "holders": "P. Kyle McCarter Jr., I Samuel (Anchor Bible, 1980) and II Samuel (1984); Baruch Halpern, David's Secret Demons (2001)",
+   "basis": "Prophetic-designation scenes (1 Sam 9-10; 15; 16); defensive treatment of David's innocence in the deaths of Saul, Abner, Ishbosheth and Absalom. INFERENCE.",
+   "tier": 6,
+   "link": "https://yalebooks.yale.edu/9780300139501/i-samuel",
+   "verified": "fetched; publisher's page confirming McCarter's I Samuel; the prophetic-history position and Halpern's book are not confirmed there",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "4QSam-a and the Old Greek preserve, in many places, a text of Samuel superior to MT; MT Samuel has suffered unusually heavy scribal damage.",
+   "holders": "Frank Moore Cross; Eugene Ulrich, The Qumran Text of Samuel and Josephus (1978); Emanuel Tov",
+   "basis": "Comparison of MT, LXX and 4QSam-a; adoption of the Nahash paragraph in the NRSV. DIRECT for the variants; INFERENCE for priority.",
+   "tier": 6,
+   "link": "https://4enoch.org/wiki5/index.php/The_Qumran_Text_of_Samuel_and_Josephus_(1978_Ulrich),_book",
+   "verified": "fetched; reference-bibliography entry confirming the work (Scholars Press, Missoula, 1978); the thesis is not summarised there",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to explain the fall of Israel and Judah as the just outcome of disobedience to the law of Deuteronomy.",
+   "holders": "Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981)",
+   "basis": "Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; the ending in exile. INFERENCE from literary features; no source names the author.",
+   "tier": 6,
+   "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of Jehoiachin.",
+   "holders": "Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History (1981)",
+   "basis": "Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and kingdom. INFERENCE.",
+   "tier": 6,
+   "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+   "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN).",
+   "holders": "Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school')",
+   "basis": "Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+   "tier": 6,
+   "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+   "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff).",
+   "holders": "Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks')",
+   "basis": "2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+   "tier": 6,
+   "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+   "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book.",
+   "holders": "Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard G. Kratz, The Composition of the Narrative Books of the Old Testament (2000; Eng. 2005); Ernst Axel Knauf",
+   "basis": "Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+   "tier": 6,
+   "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+   "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions.",
+   "holders": "Thomas Römer, The So-Called Deuteronomistic History (2005)",
+   "basis": "Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+   "tier": 6,
+   "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+   "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles.",
+   "holders": "A. Graeme Auld, Kings Without Privilege (1994)",
+   "basis": "Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+   "tier": 6,
+   "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+   "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from the Masoretic Text.",
+   "holders": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999)",
+   "basis": "Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+   "tier": 6,
+   "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+   "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ ],
+ "conflicts": [
+  "Authorship: Baba Bathra 14b-15a (early versions and Jewish tradition) attributes the book to Samuel, completed by Gad and Nathan; 1 Chr 29:29 (scripture) says the acts of David are written 'in the words of Samuel the seer, and in the words of Nathan the prophet, and in the words of Gad the seer', which names sources for David's history but does not say they are this book. The book itself names Samuel as a writer only once (1 Sam 10:25, 'the manner of the kingdom'). Critical scholarship (modern critical scholarship) assigns the present form to later compilation and Deuteronomistic editing. Recorded without reconciliation.",
+  "1 Sam 27:6 ('Ziklag belongeth unto the kings of Judah unto this day') presupposes the separate kingdom of Judah (after c. 931 BC), which is later than Gad and Nathan on the text's chronology; this conflicts with completion by Gad and Nathan unless the note is a later addition.",
+  "1 Sam 13:1: MT lacks Saul's age and gives 'two years' for his reign; Acts 13:21 gives forty years for Saul; the Old Greek (Vaticanus tradition) omits the verse.",
+  "Goliath: 1 Sam 17 (David kills Goliath) vs. 2 Sam 21:19 MT (Elhanan the Bethlehemite killed Goliath the Gittite) vs. 1 Chr 20:5 (Elhanan killed Lahmi the brother of Goliath).",
+  "Two introductions of David to Saul (1 Sam 16:14-23 and 17:55-58); the Old Greek of 1 Sam 17-18 is substantially shorter than MT.",
+  "2 Sam 24:1 (the LORD incited David to number Israel) vs. 1 Chr 21:1 (Satan incited David); 2 Sam 24:9 and 1 Chr 21:5 give different census totals; 2 Sam 24:13 MT 'seven years' of famine vs. 1 Chr 21:12 'three years'.",
+  "Matt 12:3-4 and Luke 6:3-4 cite 1 Sam 21:1-6 (MT 21:2-7) without naming the priest; Mark 2:26 says 'in the days of Abiathar the high priest', while 1 Sam 21:1 (MT 21:2) names Ahimelech (Abiathar's father, 1 Sam 22:20).",
+  "Ps 34 superscription names Abimelech as the king before whom David feigned madness; 1 Sam 21:10-15 (MT 21:11-16) names Achish king of Gath."
+ ],
+ "author": {
+  "summary": "Not named in the book; Baba Bathra: Samuel, completed by Gad and Nathan (cf. 1 Chr 29:29); critical: later compilation of sources with Deuteronomistic editing",
+  "detail": "1-2 Samuel (one book in Baba Bathra and in Origen's report of the Hebrew reckoning) does not name its author. It records Samuel writing 'the manner of the kingdom' in a book laid up before the LORD (1 Sam 10:25), and it records Samuel's death (1 Sam 25:1; 28:3) and events long after it. It names Nathan (2 Sam 7; 12) and Gad (1 Sam 22:5; 2 Sam 24:11-19) as prophets active under David. 1 Chr 29:29 states that David's acts are written in the words of Samuel the seer, Nathan the prophet and Gad the seer - a canonical statement that prophetic records of David existed, not that 1-2 Samuel is those records. Baba Bathra 14b-15a (early versions and Jewish tradition) holds that Samuel wrote the book and that Gad and Nathan completed it, reasoning from the death notice. The note in 1 Sam 27:6 ('the kings of Judah') and the explanatory gloss in 1 Sam 9:9 indicate a writer later than the events; conservative scholars (Keil, Archer) date the completion after the division of the kingdom, and critical scholars assign the present form to compilers and Deuteronomistic editors using earlier sources (Rost; McCarter; Noth; Cross)."
+ },
+ "composition_date": {
+  "summary": "Not established. Tradition: Samuel, Gad and Nathan (c. 1050-970 BC on the text's chronology); conservative: after the division (c. 931 BC); critical: sources from the 10th-8th c., final form 7th-6th c. BC. Latest possible: before Sirach (c. 180 BC); 4QSam-b reported c. 3rd c. BC.",
+  "detail": "Internal limits: after Samuel's death (1 Sam 25:1); after 'seer' had become an archaic word (1 Sam 9:9); after the separate kingdom of Judah existed (1 Sam 27:6, if not a later note). No event after David's last days is narrated (David's death is in 1 Kgs 2). The book shows no awareness of the fall of Samaria or Jerusalem, a point used by conservative scholars for a pre-722 date and answered by critical scholars as a feature of the sources. External latest dates: Sirach 46:13-47:11 (c. 190-180 BC); 4QSam-b (reported 3rd century BC). The analysts do not choose a position in Pass 1."
+ },
+ "original_audience": {
+  "summary": "Not named. Inferred: Israelites (on 27:6, Judahites under the divided monarchy) for whom the old term 'seer' required explanation (9:9).",
+  "detail": "The book addresses no reader. 1 Sam 9:9 explains to its audience that 'he that is now called a prophet was beforetime called a seer', which shows that the first readers lived after that change of usage. 1 Sam 27:6 assumes readers who know of 'the kings of Judah'. 'Unto this day' notes (1 Sam 5:5; 6:18; 27:6; 30:25; 2 Sam 6:8; 18:18) assume readers able to verify customs and landmarks. The audience's exact generation depends on the unresolved date.",
+  "basis": "Inference from 1 Sam 9:9; 27:6; 'unto this day' notes."
+ },
+ "purpose_then": {
+  "summary": "From its own statements: to record how kingship arose in Israel (1 Sam 8-12) and how the LORD rejected Saul and chose David and his house (1 Sam 13:14; 15:28; 16:1; 2 Sam 7:12-16).",
+  "detail": "Samuel gives no purpose clause for itself. Its programmatic statements are the people's request for a king and the LORD's response (1 Sam 8:7-22), Samuel's farewell setting kingship under covenant obligation (1 Sam 12:14-25), the rejection of Saul and choice of a man 'after His own heart' (1 Sam 13:14; 15:28; 16:1-13), and the dynastic promise to David (2 Sam 7:8-16), followed by David's song (2 Sam 22) and 'last words' (2 Sam 23:1-7). The book's own indications concern kingship and the house of David; the analysts do not supply a further purpose."
+ },
+ "function_in_corpus": {
+  "summary": "Third of the Prophets (Baba Bathra 14b); the canon uses it as the source of the Davidic covenant (Ps 89; 132; 1 Kgs 2:4; 8:25; Luke 1:32-33; Heb 1:5) and of David's life as precedent (Matt 12:3-4).",
+  "detail": "Canonical arrangement: Baba Bathra 14b places Samuel after Judges and before Kings; Origen (EH 6.25, checked: 'the First and Second of Kings, among them one, Samouel') and Jerome (reported in paraphrase, link pending) report it as one book among the Hebrews; the Greek tradition titles it 1-2 Kingdoms, continuous with Kings. Canonical use: 1 Kgs 2:27 states that Abiathar's removal fulfilled the word spoken concerning the house of Eli (1 Sam 2:27-36); 1 Kgs 2:4 and 8:25 recall the promise of 2 Sam 7; Ps 89:3-4 (MT 89:4-5), 19-37 and Ps 132:11-12 restate it; 2 Sam 22 recurs as Ps 18; thirteen Psalm superscriptions (Ps 3; 7; 18; 34; 51; 52; 54; 56; 57; 59; 60; 63; 142) set psalms in episodes of David's life, most of which are narrated in Samuel (the 'Cush, a Benjamite' of Ps 7 is not); 1 Chr 10-21 parallels much of the book; Jer 15:1 and Ps 99:6 name Samuel with Moses as an intercessor; Sir 46:13-47:11 praises Samuel, Nathan and David; Acts 3:24 counts 'all the prophets from Samuel'; Acts 13:20-22 recounts Samuel, Saul (forty years) and David; Heb 1:5 and 2 Cor 6:18 apply 2 Sam 7:14; Matt 12:3-4 (and parallels) cites David at Nob; Heb 11:32 names David and Samuel."
+ },
+ "certainty": [
+  {
+   "claim": "1 Samuel does not name its author.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Samuel wrote 'the manner of the kingdom' in a book.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (1 Sam 10:25)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Samuel wrote the book, completed by Gad and Nathan.",
+   "tiers": "early versions and Jewish tradition (with 1 Chr 29:29 as scriptural support for prophetic records)",
+   "direct_or_inference": "Direct statement of tradition; the link to 1 Chr 29:29 is inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "The writer is later than the events (9:9) and knew the kings of Judah (27:6).",
+   "tiers": "scripture",
+   "direct_or_inference": "Inference from explicit notes",
+   "confidence": "High"
+  },
+  {
+   "claim": "The present form is Deuteronomistic (7th-6th c. BC).",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Length of Saul's reign.",
+   "tiers": "scripture; material evidence; modern critical scholarship",
+   "direct_or_inference": "MT defective; Acts 13:21 gives 40 years",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Whether 1 Chr 29:29's 'words of Samuel ... Nathan ... Gad' refers to the present book of Samuel, to its sources, or to separate works now lost.",
+  "Whether 1 Sam 27:6 and 9:9 belong to the original composition or to later notes (decides between Gad/Nathan completion and a post-931 date).",
+  "Textual history: relative priority of MT, Old Greek and 4QSam-a in 1 Sam 1-2, 10-11 (Nahash), 17-18, and in the numbers of 1 Sam 13:1. DJD XVII (Cross, Parry, Saley, Ulrich, 2005) to be consulted with links.",
+  "Mark 2:26 'Abiathar' vs. 1 Sam 21:1 (MT 21:2) 'Ahimelech': scholarship to be documented.",
+  "Links for Jerome, LXX/4QSam editions, the Tel Dan Stele and all scholarship entries were not obtained (Melito and Origen were attached and checked on 2026-12-11)."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": -1010,
+   "basis": "From Samuel's birth in Eli's judgeship to Saul's death. Saul's death c. 1010 BC on a reckoning of David's 40 years (2 Sam 5:4-5) back from Solomon (c. 970, Thiele). The start is not established: the text gives Eli 40 years (4:18) and the ark 20 years at Kiriath-jearim (7:2) but no total before Saul, so the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "Samuel's birth to Saul's accession: before Saul by an unstated span (1 Sam 1-12); not dated by the text",
+     "from": null,
+     "to": -1050,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Saul's reign on Acts 13:21 (forty years), ending with his death c. 1010 (analyst's reckoning from Acts 13:21 and 2 Sam 5:4-5 on Thiele's date for Solomon)",
+     "from": -1050,
+     "to": -1010,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Saul's reign on MT 1 Sam 13:1 ('two years'; verse defective) (analyst's reckoning from MT 1 Sam 13:1)",
+     "from": -1012,
+     "to": -1010,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": -1050,
+   "to": null,
+   "basis": "Not established; positions from tradition to critical redaction. Open at the upper end, because the post-931 position (1 Sam 27:6; Keil; Archer) fixes no end. 4QSam-b (reported by F. M. Cross as 3rd century BC, not verified) and Sirach 46:13-47:11 (c. 190-180 BC) presuppose the book; the manuscript date would close the open bound once verified.",
+   "positions": [
+    {
+     "label": "Baba Bathra 14b-15a: Samuel, completed by Gad and Nathan; on the text's chronology from Samuel's writing at Saul's accession (1 Sam 10:25) to Nathan's last appearance at Solomon's accession (1 Kgs 1) (dates: analyst's reckoning on the text's chronology)",
+     "from": -1050,
+     "to": -970,
+     "tiers": "scripture; early versions and Jewish tradition"
+    },
+    {
+     "label": "Succession Narrative composed under Solomon (Rost) - a source, not the whole book",
+     "from": -970,
+     "to": -931,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Completion after the division of the kingdom, on 1 Sam 27:6 (Keil; Archer); upper end not fixed",
+     "from": -931,
+     "to": null,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Prophetic history, late 8th century BC (McCarter)",
+     "from": -722,
+     "to": -700,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Josianic first edition (Cross)",
+     "from": -622,
+     "to": -609,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exilic Deuteronomistic History (Noth)",
+     "from": -561,
+     "to": -538,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Persian-period revision (Römer; Kratz)",
+     "from": -539,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -1050,
+   "to": null,
+   "basis": "Not established. Inferred from 1 Sam 9:9 and 27:6: an audience later than the events, aware of the kings of Judah. Open at the upper end, following the post-931 composition position.",
+   "positions": [
+    {
+     "label": "Contemporaries of Samuel, Gad and Nathan, mirroring the Baba Bathra position (dates: analyst's reckoning)",
+     "from": -1050,
+     "to": -970,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Judah under the divided monarchy (1 Sam 27:6; Keil; Archer)",
+     "from": -931,
+     "to": null,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Judah under Josiah (Cross)",
+     "from": -622,
+     "to": -609,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exiles (Noth)",
+     "from": -561,
+     "to": -538,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Persian-period Yehud (Römer)",
+     "from": -539,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named. Baba Bathra: Samuel, finished by Gad and Nathan (cf. 1 Chr 29:29). Critical: compiled sources, Dtr edit",
+  "certainty": "Contested: 1 Sam 9:9 and 27:6 show a writer later than the events; who and when is unresolved",
+  "basis": "1 Sam 10:25 (Samuel wrote the manner of the kingdom); 9:9 seer gloss; 27:6 'kings of Judah'; 25:1 Samuel's death; 1 Chr 29:29; Baba Bathra 14b-15a; Rost 1926; McCarter 1980; Noth 1943; Cross 1973; MT/LXX/4QSam-a differences.",
+  "audience": "Not named. Inferred: Israelites later than the events (9:9), aware of the kings of Judah (27:6); exact generation depends on the unresolved date.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'Samuel wrote the book which bears his name and the Book of Judges and Ruth.' Evidence: Direct (attribution).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (Amoraic discussion, compiled c. AD 500). Source type: early versions and Jewish tradition. To the objection that the book says 'Now Samuel was dead' (1 Sam 25:1; 28:3): 'It was completed by Gad the seer and Nathan the prophet.' Evidence: Direct (tradition); the completion clause is reasoned from the death notice and corresponds to 1 Chr 29:29..",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name. Evidence: Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'The order of the Prophets is, Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah', followed by the Twelve. Evidence: Direct (canonical order).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391). Source type: early versions and Jewish tradition. Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel) (translation, date not verified in this pass). Source type: material evidence. Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings (Brenton: \"Kings I\"). The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Vaticanus lacks 1 Sam 17:12-31 (the second introduction of … Evidence: Direct (different textual form).",
+    "link": "https://ebible.org/eng-Brenton/1SA17.htm",
+    "verified": "fetched; Brenton Septuagint translation, 1 Kingdoms (\"Kings I\") 17, ebible.org"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Qumran manuscripts of Samuel (4QSam-a, 4QSam-b, 4QSam-c; 1QSam) (4QSam-b reported by F. M. Cross as c. 3rd century BC; 4QSam-a 1st century BC (editors' dates, not verified in this pass)). Source type: material evidence. 4QSam-a is reported to agree often with the Old Greek against MT and to contain a paragraph on Nahash the Ammonite's gouging of right eyes before 1 Sam 11, absent from MT (also reflected, per the editors, in Josephus' Antiquities book 6). Evidence: Direct for the manuscripts; priority of readings is inference.",
+    "link": "https://en.wikipedia.org/wiki/The_Samuel_Scroll",
+    "verified": "fetched; reference article (Wikipedia, The Samuel Scroll)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Tel Dan Stele (9th century BC (editors' dating)). Source type: material evidence. Aramaic royal inscription mentioning 'the house of David' (bytdwd). Evidence: Direct for a Judahite dynasty named after David by the 9th century BC; it does not bear on the authorship of Samuel..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: The book was completed after the division of the kingdom (c. 931 BC) by an author using records of Samuel, Nathan and Gad. Held by: C. F. Keil (Keil & Delitzsch, Commentary on Samuel); Gleason L. Archer, A Survey of Old Testament Introduction. Basis: 1 Sam 27:6 ('kings of Judah', plural, presupposing the separate southern kingdom); 1 Chr 29:29; the absence of any reference to the fall of Samaria. INFERENCE.",
+    "link": "https://archive.org/details/surveyofoldtesta0000arch",
+    "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Samuel incorporates earlier connected sources: an Ark Narrative (1 Sam 4-6; 2 Sam 6), a History of David's Rise (1 Sam 16 - 2 Sam 5), and a Succession Narrative or Court History (2 Sam 9-20; 1 Kgs … Held by: Leonhard Rost, Die Überlieferung von der Thronnachfolge Davids (1926); Gerhard von Rad (1944) on the Succession Narrative as early history-writing. Basis: Distinct styles, themes and closures of these blocks. INFERENCE.",
+    "link": "https://www.die-bibel.de/stichwort/12051",
+    "verified": "fetched; reference article (WiBiLex, 'Thronfolgegeschichte', Stefan Seiler, 2006)"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: A prophetic history of the late 8th century BC, shaping the story of Samuel, Saul and David around prophetic designation and rejection, preceded the Deuteronomistic edition; the David material … Held by: P. Kyle McCarter Jr., I Samuel (Anchor Bible, 1980) and II Samuel (1984); Baruch Halpern, David's Secret Demons (2001). Basis: Prophetic-designation scenes (1 Sam 9-10; 15; 16); defensive treatment of David's innocence in the deaths of Saul, Abner, Ishbosheth and Absalom. INFERENCE.",
+    "link": "https://yalebooks.yale.edu/9780300139501/i-samuel",
+    "verified": "fetched; publisher's page confirming McCarter's I Samuel; the prophetic-history position and Halpern's book are not confirmed there"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: 4QSam-a and the Old Greek preserve, in many places, a text of Samuel superior to MT; MT Samuel has suffered unusually heavy scribal damage. Held by: Frank Moore Cross; Eugene Ulrich, The Qumran Text of Samuel and Josephus (1978); Emanuel Tov. Basis: Comparison of MT, LXX and 4QSam-a; adoption of the Nahash paragraph in the NRSV. DIRECT for the variants; INFERENCE for priority.",
+    "link": "https://4enoch.org/wiki5/index.php/The_Qumran_Text_of_Samuel_and_Josephus_(1978_Ulrich),_book",
+    "verified": "fetched; reference-bibliography entry confirming the work (Scholars Press, Missoula, 1978); the thesis is not summarised there"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to … Held by: Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981). Basis: Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; …",
+    "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+    "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of … Held by: Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History …. Basis: Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and …",
+    "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+    "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN). Held by: Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school'). Basis: Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff). Held by: Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks'). Basis: 2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book. Held by: Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard …. Basis: Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+    "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+    "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions. Held by: Thomas Römer, The So-Called Deuteronomistic History (2005). Basis: Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+    "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+    "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles. Held by: A. Graeme Auld, Kings Without Privilege (1994). Basis: Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+    "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+    "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from … Held by: Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999). Basis: Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+    "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+    "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened"
+   },
+   {
+    "n": 23,
+    "attach": "certainty",
+    "text": "1 Samuel does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "certainty",
+    "text": "Samuel wrote 'the manner of the kingdom' in a book.: confidence High; Direct (1 Sam 10:25); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "certainty",
+    "text": "Samuel wrote the book, completed by Gad and Nathan.: confidence Contested; Direct statement of tradition; the link to 1 Chr 29:29 is inference; supported by early versions and Jewish tradition (with 1 Chr 29:29 as scriptural support for prophetic records).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "certainty",
+    "text": "The writer is later than the events (9:9) and knew the kings of Judah (27:6).: confidence High; Inference from explicit notes; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "certainty",
+    "text": "The present form is Deuteronomistic (7th-6th c. BC).: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Length of Saul's reign.: confidence Contested; MT defective; Acts 13:21 gives 40 years; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "date",
+    "text": "Dates of events: From Samuel's birth in Eli's judgeship to Saul's death. Saul's death c. 1010 BC on a reckoning of David's 40 years (2 Sam 5:4-5) back from Solomon (c. 970, Thiele). The start is not established: the text gives Eli 40 years (4:18) and the ark 20 years at Kiriath-jearim (7:2) but no total before Saul, so the lane's lower bound is open. Positions: Samuel's birth to Saul's accession: before Saul by an unstated span (1 Sam 1-12); not dated by the text (by 1050 BC (earlier limit not established); scripture); Saul's reign on Acts 13:21 (forty years), ending with his death c. 1010 (analyst's reckoning from Acts 13:21 and 2 Sam 5:4-5 on Thiele's date for Solomon) (1050–1010 BC; scripture; modern critical scholarship); Saul's reign on MT 1 Sam 13:1 ('two years'; verse defective) (analyst's reckoning from MT 1 Sam 13:1) (1012–1010 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "date",
+    "text": "Dates of composition: Not established; positions from tradition to critical redaction. Open at the upper end, because the post-931 position (1 Sam 27:6; Keil; Archer) fixes no end. 4QSam-b (reported by F. M. Cross as 3rd century BC, not verified) and Sirach 46:13-47:11 (c. 190-180 BC) presuppose the book; the manuscript date would close the open bound once verified. Positions: Baba Bathra 14b-15a: Samuel, completed by Gad and Nathan; on the text's chronology from Samuel's writing at Saul's accession (1 Sam 10:25) to Nathan's last appearance at Solomon's accession (1 Kgs 1) (dates: analyst's reckoning on the text's chronology) (1050–970 BC; scripture; early versions and Jewish tradition); Succession Narrative composed under Solomon (Rost) - a source, not the whole book (970–931 BC; modern critical scholarship); Completion after the division of the kingdom, on 1 Sam 27:6 (Keil; Archer); upper end not fixed (from 931 BC (later limit not established); scripture; modern critical scholarship); Prophetic history, late 8th century BC (McCarter) (722–700 BC; modern critical scholarship); Josianic first edition (Cross) (622–609 BC; modern critical scholarship); Exilic Deuteronomistic History (Noth) (561–538 BC; modern critical scholarship); Persian-period revision (Römer; Kratz) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Inferred from 1 Sam 9:9 and 27:6: an audience later than the events, aware of the kings of Judah. Open at the upper end, following the post-931 composition position. Positions: Contemporaries of Samuel, Gad and Nathan, mirroring the Baba Bathra position (dates: analyst's reckoning) (1050–970 BC; early versions and Jewish tradition); Judah under the divided monarchy (1 Sam 27:6; Keil; Archer) (from 931 BC (later limit not established); scripture; modern critical scholarship); Judah under Josiah (Cross) (622–609 BC; modern critical scholarship); Exiles (Noth) (561–538 BC; modern critical scholarship); Persian-period Yehud (Römer) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "audience",
+    "text": "Basis for the first audience: Inference from 1 Sam 9:9; 27:6; 'unto this day' notes.",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: by 1010 BC (earlier limit not established). Written: from 1050 BC (later limit not established). First received: from 1050 BC (later limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (Soncino translation), halakhah.com",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino translation), halakhah.com",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston), lexundria.com",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "canonical_testimony[10].bearing; conflicts[7]",
+   "change": "'1 Sam 21:10-15' marked as '1 Sam 21:10-15 (MT 21:11-16)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "canonical_testimony[11].bearing; conflicts[6]",
+   "change": "'1 Sam 21:1-6' marked as '1 Sam 21:1-6 (MT 21:2-7)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "canonical_testimony[11].bearing; conflicts[6]; unresolved[3]",
+   "change": "'1 Sam 21:1' marked as '1 Sam 21:1 (MT 21:2)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "function_in_corpus.detail",
+   "change": "'Ps 89:3-4' marked as 'Ps 89:3-4 (MT 89:4-5)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "timeline.then.from",
+   "change": "then.from set to null (open); basis rewritten accordingly.",
+   "reason": "The first position (Samuel's birth to Saul's accession) has no lower bound in the text; the lane is not narrowed by convention."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3e)",
+   "field": "timeline.*.positions",
+   "change": "Analyst-computed ranges labelled as the analyst's reckoning.",
+   "reason": "Dates computed by the analyst must not be attributed to an ancient witness that does not give them."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.then.from/to",
+   "change": "-1050..-1010 -> None..-1010",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.written.from/to",
+   "change": "-1050..-332 -> -1050..None",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.read.from/to",
+   "change": "-1050..-332 -> -1050..None",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[4]",
+   "change": "Paraphrase replaced by the wording of the fetched NPNF translation; link attached; verified set to fetched.",
+   "reason": "The page was opened and checked in this correction pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[5]",
+   "change": "Paraphrase replaced by the wording of the fetched NPNF translation (corrects the transliteration 'Sophtim' to 'Saphateim' as printed there); link attached; verified set to fetched.",
+   "reason": "The page was opened and checked in this correction pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "unresolved[4]; function_in_corpus.detail",
+   "change": "Melito and Origen removed from the list of missing links; Origen cited from the fetched page.",
+   "reason": "Links attached."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief 7 (tier names)",
+   "field": "all human-readable strings",
+   "change": "Bare tier numbers replaced by the names of the source classes (scripture; material evidence; first-century writers; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship).",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "canonical_testimony[10].ref",
+   "change": "'Ps 34:1' -> 'Ps 34 superscription (MT 34:1)'",
+   "reason": "English versions leave the superscription unnumbered; the Masoretic text numbers it as verse 1."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_kings.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Prologus Galeatus, tr. K. P. Edgecomb, tertullian.org; already cited and fetched in other records). The second order, the Prophets, 'begins with Jesus son of Nave, which is called among them Joshua benNum'; 'Then they append Sopthim, that is the book of Judges; and they attach Ruth to the same'; 'Samuel follows third, which we call First and Second Kingdoms'; 'Fourth is Malachim, that is Kings, which book contains Third and Fourth Kingdoms'. Confirms the paraphrase; quotations added."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].link",
+   "change": "null -> \"https://archive.org/details/surveyofoldtesta0000arch\"",
+   "reason": "The record confirms Archer, A Survey of Old Testament Introduction (Moody, 1985), with a chapter on 1 and 2 Samuel and 1 and 2 Kings, but no text on date or authorship was visible."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"none\" -> \"fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page\"",
+   "reason": "The record confirms Archer, A Survey of Old Testament Introduction (Moody, 1985), with a chapter on 1 and 2 Samuel and 1 and 2 Kings, but no text on date or authorship was visible."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "null -> \"https://www.die-bibel.de/stichwort/12051\"",
+   "reason": "The article states that Rost (1926) treated the Succession Narrative (2 Sam 9-20; 1 Kgs 1-2, with a start in 2 Sam 6-7) as a unified complex joined to the existing Ark Narrative, and that von Rad called it a theological historical work ('Der Anfang der Geschichtsschreibung im alten Israel'); the History of David's Rise is not named there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"none\" -> \"fetched; reference article (WiBiLex, 'Thronfolgegeschichte', Stefan Seiler, 2006)\"",
+   "reason": "The article states that Rost (1926) treated the Succession Narrative (2 Sam 9-20; 1 Kgs 1-2, with a start in 2 Sam 6-7) as a unified complex joined to the existing Ark Narrative, and that von Rad called it a theological historical work ('Der Anfang der Geschichtsschreibung im alten Israel'); the History of David's Rise is not named there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "null -> \"https://yalebooks.yale.edu/9780300139501/i-samuel\"",
+   "reason": "Yale's page confirms McCarter's I Samuel with its Qumran-based translation and a discussion of composition, but does not state his view."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"none\" -> \"fetched; publisher's page confirming McCarter's I Samuel; the prophetic-history position and Halpern's book are not confirmed there\"",
+   "reason": "Yale's page confirms McCarter's I Samuel with its Qumran-based translation and a discussion of composition, but does not state his view."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].link",
+   "change": "null -> \"https://4enoch.org/wiki5/index.php/The_Qumran_Text_of_Samuel_and_Josephus_(1978_Ulrich),_book\"",
+   "reason": "The entry confirms Ulrich, The Qumran Text of Samuel and Josephus (Scholars Press, 1978); the page's abstract is empty."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"none\" -> \"fetched; reference-bibliography entry confirming the work (Scholars Press, Missoula, 1978); the thesis is not summarised there\"",
+   "reason": "The entry confirms Ulrich, The Qumran Text of Samuel and Josephus (Scholars Press, 1978); the page's abstract is empty."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].link",
+   "change": "null -> \"https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "Gordon's review describes Noth's history (Joshua-2 Kings with Deuteronomy as preface) as written by 'a single Deuteronomistic author who remained in Judah during the exilic period', c. 550 BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"none\" -> \"fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis\"",
+   "reason": "Gordon's review describes Noth's history (Joshua-2 Kings with Deuteronomy as preface) as written by 'a single Deuteronomistic author who remained in Judah during the exilic period', c. 550 BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].link",
+   "change": "null -> \"https://catalog.lib.msu.edu/Record/folio.in00000789840/Description\"",
+   "reason": "The catalogue confirms Nelson's book bibliographically, and Gordon's Themelios review states that Cross argued for a pre-exilic first edition under Josiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].verified",
+   "change": "\"none\" -> \"fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "The catalogue confirms Nelson's book bibliographically, and Gordon's Themelios review states that Cross argued for a pre-exilic first edition under Josiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].link",
+   "change": "null -> \"https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth\"",
+   "reason": "The page attributes the three-redaction model to Smend, 'Das Gesetz und die Völker' (1971), with DtrG/DtrH as the basic history, DtrP credited to Dietrich, Prophetie und Geschichte (1972), DtrN as a nomistic layer, and discusses Veijola's work on the monarchy."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].verified",
+   "change": "\"none\" -> \"fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page\"",
+   "reason": "The page attributes the three-redaction model to Smend, 'Das Gesetz und die Völker' (1971), with DtrG/DtrH as the basic history, DtrP credited to Dietrich, Prophetie und Geschichte (1972), DtrN as a nomistic layer, and discusses Veijola's work on the monarchy."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[7].link",
+   "change": "null -> \"https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth\"",
+   "reason": "The page states that von Rad stressed the promise to David (2 Sam 7) and read Jehoiachin's release as leaving history open, and that Wolff (1961) read the work as a call to repentance; both disputed Noth's wholly negative reading."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[7].verified",
+   "change": "\"none\" -> \"fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "The page states that von Rad stressed the promise to David (2 Sam 7) and read Jehoiachin's release as leaving history open, and that Wolff (1961) read the work as a call to repentance; both disputed Noth's wholly negative reading."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[8].link",
+   "change": "null -> \"https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205\"",
+   "reason": "Blackwell's confirms Kratz, The Composition of the Narrative Books of the Old Testament (T&T Clark, 2005), whose synopsis speaks of a 'Deuteronomistic revision of Joshua-2 Kings'; the study wiki cites Knauf, 'Does \"Deuteronomistic Historiography\" (DtrH) Exist?' (1996)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[8].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened\"",
+   "reason": "Blackwell's confirms Kratz, The Composition of the Narrative Books of the Old Testament (T&T Clark, 2005), whose synopsis speaks of a 'Deuteronomistic revision of Joshua-2 Kings'; the study wiki cites Knauf, 'Does \"Deuteronomistic Historiography\" (DtrH) Exist?' (1996)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[9].link",
+   "change": "null -> \"https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345\"",
+   "reason": "The table of contents lists chapters on Deuteronomistic editing in the Assyrian period, the constitution of the history in the Neo-Babylonian period, and its editing in the Persian period."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[9].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model\"",
+   "reason": "The table of contents lists chapters on Deuteronomistic editing in the Assyrian period, the constitution of the history in the Neo-Babylonian period, and its editing in the Persian period."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[10].link",
+   "change": "null -> \"https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/\"",
+   "reason": "The page confirms Auld, Kings Without Privilege: David and Moses in the Story of the Bible's Kings (T&T Clark, 1994), described as 'a major study exploring the sources of Samuel, Kings and Chronicles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[10].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there\"",
+   "reason": "The page confirms Auld, Kings Without Privilege: David and Moses in the Story of the Bible's Kings (T&T Clark, 1994), described as 'a major study exploring the sources of Samuel, Kings and Chronicles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[11].link",
+   "change": "null -> \"https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112\"",
+   "reason": "The page states that several essays present Ulrich's theory of 'multiple literary editions' and that the Scrolls show a period of pluriformity in the biblical text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[11].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened\"",
+   "reason": "The page states that several essays present Ulrich's theory of 'multiple literary editions' and that the Scrolls show a period of pluriformity in the biblical text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list describes the Tel Dan Stele (c. 800 BC, Old Aramaic, found 1993, Israel Museum), whose lines 8 and 9 mention a 'king of Israel' and a 'house of David'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text\"",
+   "reason": "The list describes the Tel Dan Stele (c. 800 BC, Old Aramaic, found 1993, Israel Museum), whose lines 8 and 9 mention a 'king of Israel' and a 'house of David'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/The_Samuel_Scroll\"",
+   "reason": "The page dates 4QSam-a to 50-25 BCE and 4QSam-b to the end of the third or beginning of the second century BCE, says 4QSam-a has many readings closely resembling the Septuagint against MT, places the Nahash passage in column 10 and says Josephus included it in the Antiquities, and mentions 4QSam-c and 1QSam (1Q7); it does not name F. M. Cross."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, The Samuel Scroll)\"",
+   "reason": "The page dates 4QSam-a to 50-25 BCE and 4QSam-b to the end of the third or beginning of the second century BCE, says 4QSam-a has many readings closely resembling the Septuagint against MT, places the Nahash passage in column 10 and says Josephus included it in the Antiquities, and mentions 4QSam-c and 1QSam (1Q7); it does not name F. M. Cross."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://ebible.org/eng-Brenton/1SA17.htm\"",
+   "reason": "Brenton's 1 Kingdoms 17 confirms the Kingdoms titling and the shorter Vaticanus text of the Goliath story, but shows 17:12-31 supplied from Alexandrinus rather than absent, so the claim about the project copy of Brenton should be restated in terms of the Vatican codex."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; Brenton Septuagint translation, 1 Kingdoms (\\\"Kings I\\\") 17, ebible.org\"",
+   "reason": "Brenton's 1 Kingdoms 17 confirms the Kingdoms titling and the shorter Vaticanus text of the Goliath story, but shows 17:12-31 supplied from Alexandrinus rather than absent, so the claim about the project copy of Brenton should be restated in terms of the Vatican codex."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].states",
+   "change": "\"Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings. The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Brenton's translation in the project (src/lxxup.tsv) has no text at 1 Sam 17:12 (the second introduction of David) and none at 13:1 (the defective regnal formula).\" -> \"Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings (Brenton: \\\"Kings I\\\"). The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Vaticanus lacks 1 Sam 17:12-31 (the second introduction of David), 17:41, 17:50 and 17:55-58; Brenton's printed translation supplies 17:12-31 from Codex Alexandrinus with a note that they are absent from Vaticanus, and omits 41, 50 and 55-58 with notes. The statement about 13:1 was not checked on this page.\"",
+   "reason": "The page prints 17:12 (\"And David son of an Ephrathite said...\") with a footnote that verses 12-31 come from the Alexandrine codex and are not in the Vatican codex, and gives only notes for 41, 50 and 55-58; so Brenton itself is not blank at 17:12, though the Vaticanus text is."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; Baba Bathra: Samuel, completed by Gad and Nathan (cf. 1 Chr 29:29); critical: later compilation of sources with Deuteronomistic editing",
+  "audience": "Not named. Inferred: Israelites (on 27:6, Judahites under the divided monarchy) for whom the old term 'seer' required explanation (9:9).",
+  "purpose": "From its own statements: to record how kingship arose in Israel (1 Sam 8-12) and how the LORD rejected Saul and chose David and his house (1 Sam 13:14; 15:28; 16:1; 2 Sam 7:12-16).",
+  "function": "Third of the Prophets (Baba Bathra 14b); the canon uses it as the source of the Davidic covenant (Ps 89; 132; 1 Kgs 2:4; 8:25; Luke 1:32-33; Heb 1:5) and of David's life as precedent (Matt 12:3-4).",
+  "dates": "Events: by 1010 BC (earlier limit not established). Written: from 1050 BC (later limit not established). First received: from 1050 BC (later limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'Samuel wrote the book which bears his name and the Book of Judges and Ruth.' Evidence: Direct (attribution).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (Amoraic discussion, compiled c. AD 500). Source type: early versions and Jewish tradition. To the objection that the book says 'Now Samuel was dead' (1 Sam 25:1; 28:3): 'It was completed by Gad the seer and Nathan the prophet.' Evidence: Direct (tradition); the completion clause is reasoned from the death notice and corresponds to 1 Chr 29:29..",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name. Evidence: Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'The order of the Prophets is, Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah', followed by the Twelve. Evidence: Direct (canonical order).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391). Source type: early versions and Jewish tradition. Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel) (translation, date not verified in this pass). Source type: material evidence. Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings (Brenton: \"Kings I\"). The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Vaticanus lacks 1 Sam 17:12-31 (the second introduction of … Evidence: Direct (different textual form).",
+    "link": "https://ebible.org/eng-Brenton/1SA17.htm",
+    "verified": "fetched; Brenton Septuagint translation, 1 Kingdoms (\"Kings I\") 17, ebible.org"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Qumran manuscripts of Samuel (4QSam-a, 4QSam-b, 4QSam-c; 1QSam) (4QSam-b reported by F. M. Cross as c. 3rd century BC; 4QSam-a 1st century BC (editors' dates, not verified in this pass)). Source type: material evidence. 4QSam-a is reported to agree often with the Old Greek against MT and to contain a paragraph on Nahash the Ammonite's gouging of right eyes before 1 Sam 11, absent from MT (also reflected, per the editors, in Josephus' Antiquities book 6). Evidence: Direct for the manuscripts; priority of readings is inference.",
+    "link": "https://en.wikipedia.org/wiki/The_Samuel_Scroll",
+    "verified": "fetched; reference article (Wikipedia, The Samuel Scroll)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Tel Dan Stele (9th century BC (editors' dating)). Source type: material evidence. Aramaic royal inscription mentioning 'the house of David' (bytdwd). Evidence: Direct for a Judahite dynasty named after David by the 9th century BC; it does not bear on the authorship of Samuel..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: The book was completed after the division of the kingdom (c. 931 BC) by an author using records of Samuel, Nathan and Gad. Held by: C. F. Keil (Keil & Delitzsch, Commentary on Samuel); Gleason L. Archer, A Survey of Old Testament Introduction. Basis: 1 Sam 27:6 ('kings of Judah', plural, presupposing the separate southern kingdom); 1 Chr 29:29; the absence of any reference to the fall of Samaria. INFERENCE.",
+    "link": "https://archive.org/details/surveyofoldtesta0000arch",
+    "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Samuel incorporates earlier connected sources: an Ark Narrative (1 Sam 4-6; 2 Sam 6), a History of David's Rise (1 Sam 16 - 2 Sam 5), and a Succession Narrative or Court History (2 Sam 9-20; 1 Kgs … Held by: Leonhard Rost, Die Überlieferung von der Thronnachfolge Davids (1926); Gerhard von Rad (1944) on the Succession Narrative as early history-writing. Basis: Distinct styles, themes and closures of these blocks. INFERENCE.",
+    "link": "https://www.die-bibel.de/stichwort/12051",
+    "verified": "fetched; reference article (WiBiLex, 'Thronfolgegeschichte', Stefan Seiler, 2006)"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: A prophetic history of the late 8th century BC, shaping the story of Samuel, Saul and David around prophetic designation and rejection, preceded the Deuteronomistic edition; the David material … Held by: P. Kyle McCarter Jr., I Samuel (Anchor Bible, 1980) and II Samuel (1984); Baruch Halpern, David's Secret Demons (2001). Basis: Prophetic-designation scenes (1 Sam 9-10; 15; 16); defensive treatment of David's innocence in the deaths of Saul, Abner, Ishbosheth and Absalom. INFERENCE.",
+    "link": "https://yalebooks.yale.edu/9780300139501/i-samuel",
+    "verified": "fetched; publisher's page confirming McCarter's I Samuel; the prophetic-history position and Halpern's book are not confirmed there"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: 4QSam-a and the Old Greek preserve, in many places, a text of Samuel superior to MT; MT Samuel has suffered unusually heavy scribal damage. Held by: Frank Moore Cross; Eugene Ulrich, The Qumran Text of Samuel and Josephus (1978); Emanuel Tov. Basis: Comparison of MT, LXX and 4QSam-a; adoption of the Nahash paragraph in the NRSV. DIRECT for the variants; INFERENCE for priority.",
+    "link": "https://4enoch.org/wiki5/index.php/The_Qumran_Text_of_Samuel_and_Josephus_(1978_Ulrich),_book",
+    "verified": "fetched; reference-bibliography entry confirming the work (Scholars Press, Missoula, 1978); the thesis is not summarised there"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to … Held by: Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981). Basis: Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; …",
+    "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+    "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of … Held by: Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History …. Basis: Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and …",
+    "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+    "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN). Held by: Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school'). Basis: Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff). Held by: Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks'). Basis: 2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book. Held by: Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard …. Basis: Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+    "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+    "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions. Held by: Thomas Römer, The So-Called Deuteronomistic History (2005). Basis: Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+    "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+    "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles. Held by: A. Graeme Auld, Kings Without Privilege (1994). Basis: Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+    "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+    "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from … Held by: Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999). Basis: Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+    "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+    "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened"
+   },
+   {
+    "n": 23,
+    "attach": "certainty",
+    "text": "1 Samuel does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "certainty",
+    "text": "Samuel wrote 'the manner of the kingdom' in a book.: confidence High; Direct (1 Sam 10:25); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "certainty",
+    "text": "Samuel wrote the book, completed by Gad and Nathan.: confidence Contested; Direct statement of tradition; the link to 1 Chr 29:29 is inference; supported by early versions and Jewish tradition (with 1 Chr 29:29 as scriptural support for prophetic records).",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "certainty",
+    "text": "The writer is later than the events (9:9) and knew the kings of Judah (27:6).: confidence High; Inference from explicit notes; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "certainty",
+    "text": "The present form is Deuteronomistic (7th-6th c. BC).: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Length of Saul's reign.: confidence Contested; MT defective; Acts 13:21 gives 40 years; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "date",
+    "text": "Dates of events: From Samuel's birth in Eli's judgeship to Saul's death. Saul's death c. 1010 BC on a reckoning of David's 40 years (2 Sam 5:4-5) back from Solomon (c. 970, Thiele). The start is not established: the text gives Eli 40 years (4:18) and the ark 20 years at Kiriath-jearim (7:2) but no total before Saul, so the lane's lower bound is open. Positions: Samuel's birth to Saul's accession: before Saul by an unstated span (1 Sam 1-12); not dated by the text (by 1050 BC (earlier limit not established); scripture); Saul's reign on Acts 13:21 (forty years), ending with his death c. 1010 (analyst's reckoning from Acts 13:21 and 2 Sam 5:4-5 on Thiele's date for Solomon) (1050–1010 BC; scripture; modern critical scholarship); Saul's reign on MT 1 Sam 13:1 ('two years'; verse defective) (analyst's reckoning from MT 1 Sam 13:1) (1012–1010 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "date",
+    "text": "Dates of composition: Not established; positions from tradition to critical redaction. Open at the upper end, because the post-931 position (1 Sam 27:6; Keil; Archer) fixes no end. 4QSam-b (reported by F. M. Cross as 3rd century BC, not verified) and Sirach 46:13-47:11 (c. 190-180 BC) presuppose the book; the manuscript date would close the open bound once verified. Positions: Baba Bathra 14b-15a: Samuel, completed by Gad and Nathan; on the text's chronology from Samuel's writing at Saul's accession (1 Sam 10:25) to Nathan's last appearance at Solomon's accession (1 Kgs 1) (dates: analyst's reckoning on the text's chronology) (1050–970 BC; scripture; early versions and Jewish tradition); Succession Narrative composed under Solomon (Rost) - a source, not the whole book (970–931 BC; modern critical scholarship); Completion after the division of the kingdom, on 1 Sam 27:6 (Keil; Archer); upper end not fixed (from 931 BC (later limit not established); scripture; modern critical scholarship); Prophetic history, late 8th century BC (McCarter) (722–700 BC; modern critical scholarship); Josianic first edition (Cross) (622–609 BC; modern critical scholarship); Exilic Deuteronomistic History (Noth) (561–538 BC; modern critical scholarship); Persian-period revision (Römer; Kratz) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Inferred from 1 Sam 9:9 and 27:6: an audience later than the events, aware of the kings of Judah. Open at the upper end, following the post-931 composition position. Positions: Contemporaries of Samuel, Gad and Nathan, mirroring the Baba Bathra position (dates: analyst's reckoning) (1050–970 BC; early versions and Jewish tradition); Judah under the divided monarchy (1 Sam 27:6; Keil; Archer) (from 931 BC (later limit not established); scripture; modern critical scholarship); Judah under Josiah (Cross) (622–609 BC; modern critical scholarship); Exiles (Noth) (561–538 BC; modern critical scholarship); Persian-period Yehud (Römer) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "audience",
+    "text": "Basis for the first audience: Inference from 1 Sam 9:9; 27:6; 'unto this day' notes.",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

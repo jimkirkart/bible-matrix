@@ -1,0 +1,118 @@
+{
+ "unit": "Gal-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Gal.1.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἀνθρώπους πείθω ἢ τὸν θεόν is a disjunctive question with no comparative or superlative wording; the note's 'set against' supplied a ranking the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Gal.5.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὔτε … οὔτε … ἀλλά negates two things and states a third, without comparative wording; under the project's rule a 'not X but Y' correction is not a ranking, and the note's 'set above' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "Gal.6.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "μὴ γένοιτο καυχᾶσθαι εἰ μή is an exceptive ('except in the cross') and οὔτε … ἀλλὰ καινὴ κτίσις is a 'not X but Y' correction; neither uses comparative or superlative wording, so neither is a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gal.5.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐν ἑνὶ λόγῳ πεπλήρωται states that the whole law is fulfilled in one word; summation is not comparative wording and sets nothing over another, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Gal.5.13a",
+   "field": "claim",
+   "value": "Paul writes that the Galatians were called to freedom, but are not to use it as an opportunity for the flesh, but through love serve one another, since the whole law is fulfilled in one word, 'You shall love your neighbour as yourself'; if they bite and devour one another, they are to watch out lest they be consumed by one another.",
+   "reason": "5.15 is a warning (βλέπετε μὴ … ἀναλωθῆτε), not a prediction; the claim now records it as a warning."
+  },
+  {
+   "op": "set",
+   "id": "Gal.3.1a",
+   "field": "claim",
+   "value": "Paul calls the Galatians foolish, asks who has bewitched them though Jesus Christ was publicly portrayed before their eyes as crucified, and asks whether they received the Spirit by works of law or by the hearing of faith, whether having begun by the Spirit they are now finishing by the flesh, whether they suffered so much in vain, and whether the one who supplies the Spirit and works powers among them does so by works of law or by hearing of faith.",
+   "reason": "The claim named God as ὁ ἐπιχορηγῶν, whom the text leaves unnamed, as the entry's own ambiguity states; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "Gal.3.15a",
+   "field": "claim",
+   "value": "Paul argues from human practice that no one annuls or adds to a ratified covenant, and that the promises were spoken to Abraham and to his seed; it says not 'seeds', as of many, but 'and to your seed', as of one, who is Christ.",
+   "reason": "The subject of οὐ λέγει in 3.16 is unexpressed; the claim had supplied 'scripture' without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Gal.3.15a",
+   "field": "ambiguity",
+   "value": "The subject of οὐ λέγει in 3.16 ('he' or 'it' says) is not expressed.",
+   "reason": "The unexpressed subject of λέγει was resolved silently in the claim; the open question is now recorded."
+  },
+  {
+   "op": "set",
+   "id": "Gal.4.28a",
+   "field": "claim",
+   "value": "Paul tells the Galatians that they are children of promise like Isaac; as then the one born by the flesh persecuted the one born by the Spirit, so it is now; scripture says to cast out the slave woman and her son, since the slave's son will not inherit with the free woman's son; therefore 'we' are not children of a slave woman but of the free woman.",
+   "reason": "The conclusion of 4.31 is in the first-person plural (οὐκ ἐσμὲν παιδίσκης τέκνα ἀλλὰ τῆς ἐλευθέρας), including Paul; the claim had shifted it to the third person and dropped the negative half."
+  },
+  {
+   "op": "set",
+   "id": "Gal.5.11a",
+   "field": "claim",
+   "value": "Paul asks why he is still persecuted if he still preaches circumcision, for then the offence of the cross would be removed, and wishes that those unsettling the Galatians would cut themselves off (ἀποκόψονται).",
+   "reason": "The claim resolved ἀποκόψονται to castration without disclosure, while the gloss renders 'cut themselves off'; the claim now follows the gloss and the ambiguity records the question."
+  },
+  {
+   "op": "set",
+   "id": "Gal.5.11a",
+   "field": "ambiguity",
+   "value": "ἔτι may imply that someone claims Paul still preaches circumcision; the text does not say who. What ἀποκόψονται ('cut themselves off') refers to is not stated by the text.",
+   "reason": "The sense of ἀποκόψονται was resolved silently in the claim; the open question is added to the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Gal.3.23a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα ἐκ πίστεως δικαιωθῶμεν",
+     "gloss": "so that we might be justified from faith",
+     "class": "purpose",
+     "who": "the law's custodial role"
+    }
+   ],
+   "reason": "The 'who' value added 'implicitly God's design', an inference the text does not state; it now names only the law's custodial role."
+  },
+  {
+   "op": "renote",
+   "id": "Gal.3.10a",
+   "ref": "Deut.27.26",
+   "note": "Gal 3:10 Ἐπικατάρατος πᾶς ὃς οὐκ ἐμμένει πᾶσιν τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου τοῦ ποιῆσαι αὐτά; Deut 27:26 אָרוּר אֲשֶׁר לֹא־יָקִים אֶת־דִּבְרֵי הַתּוֹרָה־הַזֹּאת לַעֲשׂוֹת אוֹתָם. Paul has 'all that is written in the book of the law' where the Hebrew has 'the words of this law'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted a Greek Old Testament wording whose relative pronoun the audit disputes (ὅστις for ὃς) and which cannot be verified here; the note now compares Paul's citation (γέγραπται) with the Hebrew of Deut 27:26."
+  },
+  {
+   "op": "renote",
+   "id": "Gal.3.11a",
+   "ref": "Lev.18.5",
+   "note": "Gal 3:12 Ὁ ποιήσας αὐτὰ ζήσεται ἐν αὐτοῖς; Lev 18:5 אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם. Paul has no word for הָאָדָם ('the man'). The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament wording with ἄνθρωπος, which stands in neither passage as held and was not verified; the note now compares Gal 3:12 with the Hebrew of Lev 18:5."
+  },
+  {
+   "op": "nochange",
+   "id": "Gal.2.19a",
+   "finding": "Gal.2.19/2.20 (ENG): ENG 2.20 begins with 'I have been crucified with Christ', which ORIG places at the end of 2.19.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,954 @@
+[
+ {
+  "id": "L2:αβραμιαιοσ",
+  "lemma": "Ἀβραμιαῖος",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The adjective occurs three times in 4 Maccabees (Swete 4Macc 9.21, 18.1, 18.23), so it is not a single occurrence in the Greek Old Testament."
+ },
+ {
+  "id": "L2:αγνοσ",
+  "lemma": "ἁγνός",
+  "status": "not rare",
+  "count": 11,
+  "reason": "The adjective occurs in 2 Maccabees, 4 Maccabees, Psalms and Proverbs (e.g. Ps 11.7, Ps 18.10, Prov 20.9, 4Macc 18.7), well beyond a single occurrence."
+ },
+ {
+  "id": "L2:αζαριασ",
+  "lemma": "Ἀζαρίας",
+  "status": "not rare",
+  "count": 60,
+  "reason": "The personal name is borne by many individuals in Kings, Chronicles, Ezra-Nehemiah, Daniel, 1 Esdras, 1 Maccabees and Tobit, with over sixty token occurrences in Swete."
+ },
+ {
+  "id": "L2:αιρετοσ",
+  "lemma": "αἱρετός",
+  "status": "not rare",
+  "count": 6,
+  "reason": "The adjective occurs at 2Macc 7.14, Prov 16.16 and 22.1, Sir 11.31 and 20.25 and Sus 23 (Theodotion), so it is not a single occurrence."
+ },
+ {
+  "id": "L2:ακλινησ",
+  "lemma": "ἀκλινής",
+  "transliteration": "aklinēs",
+  "pos": "adjective",
+  "occurrences": [
+   {
+    "ref": "4Macc.6.7",
+    "swete": "26.Machabaeorum_iv 26.6.7"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "4Macc.6.5a"
+  ],
+  "meaning": "Unbending, not inclined to either side. Formed from privative alpha and κλίνω, 'to bend, incline', the word describes Eleazar's reasoning (λογισμός), which he kept 'upright and unbending' (ὀρθὸν ... καὶ ἀκλινῆ) while his body collapsed under torture; the sense is moral steadfastness that does not yield under pressure.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament",
+    "entry": "ἀκλινής",
+    "quotation": "ἀκλινής, -ές (< κλίνω), [in LXX: IV Mac 6:7 17:3 *;] unbending, firm: metaph. (MM, VGT, s.v.). He 10:23.†",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "nt": {
+   "occurs": true,
+   "refs": [
+    "Heb.10.23"
+   ]
+  },
+  "hebrew": null,
+  "uncertainty": "The cognate adverb ἀκλινῶς occurs at 4Macc 17.3 (Swete). Counted as a separate lemma, the adjective is a single occurrence; Abbott-Smith, however, lists 4Macc 17.3 under ἀκλινής, and on that reckoning the word occurs twice.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:αλλογλωσσοσ",
+  "lemma": "ἀλλόγλωσσος",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The adjective occurs at Bar 4.15 and Ezek 3.6, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:αμην",
+  "lemma": "ἀμήν",
+  "status": "not rare",
+  "count": 11,
+  "reason": "The liturgical response occurs in eleven verses, including 1 Chr 16.36, 1 Esd 9.47, Neh 5.13 and 8.6, Tob 8.8 and 14.15, 3Macc 7.23 and 4Macc 18.24."
+ },
+ {
+  "id": "L2:αναζευγνυμι",
+  "lemma": "ἀναζεύγνυμι",
+  "status": "not rare",
+  "count": 17,
+  "reason": "The verb occurs in seventeen verses, among them Exod 14.15, Exod 40.36-37, 1 Esd 2.25, Jdt 7.1-2 and 16.21, and 1-4 Maccabees."
+ },
+ {
+  "id": "L2:ανδροφονοσ",
+  "lemma": "ἀνδροφόνος",
+  "transliteration": "androphonos",
+  "pos": "noun, masculine",
+  "occurrences": [
+   {
+    "ref": "2Macc.9.28",
+    "swete": "24.Machabaeorum_ii 24.9.28"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "2Macc.9.28a"
+  ],
+  "meaning": "Murderer, man-slayer. A compound of ἀνήρ 'man' and the root of φόνος 'slaughter', it is applied in the narrator's closing verdict to Antiochus IV, 'the murderer and blasphemer', who died miserably in the mountains after suffering what he had inflicted on others.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament",
+    "entry": "ἀνδροφόνος",
+    "quotation": "ἀνδρο-φόνος, -ου, ὁ, [in LXX: II Mac 9:28 *;] a man-slayer: I Ti 1:9 (cf. φονεύς, and v. MM, VGT, s.v.).†",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "nt": {
+   "occurs": true,
+   "refs": [
+    "1Tim.1.9"
+   ]
+  },
+  "hebrew": null,
+  "uncertainty": "The cognate verb ἀνδροφονέω occurs at 4Macc 9.15 (Swete); it is a separate lemma and is not counted here.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:ανορθοω",
+  "lemma": "ἀνορθόω",
+  "status": "not rare",
+  "count": 15,
+  "reason": "The verb occurs in fifteen verses, including 2 Kgdms 7.13, 1 Chr 17.12, Ps 17.36, 144.14 and 145.8, Prov 24.3, Jer 10.12 and Sir 11.12."
+ },
+ {
+  "id": "L2:απαγχω",
+  "lemma": "ἀπάγχω",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The verb occurs at 2 Kgdms 17.23 (Ahithophel hangs himself) as well as Tob 3.10, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:απλοτησ",
+  "lemma": "ἁπλότης",
+  "status": "not rare",
+  "count": 7,
+  "reason": "The noun occurs at 2 Kgdms 15.11, 1 Chr 29.17, 1Macc 2.37 and 2.60, 3Macc 3.21, Wis 1.1 and Sus 62a (Old Greek)."
+ },
+ {
+  "id": "L2:απολλυμι",
+  "lemma": "ἀπόλλυμι",
+  "status": "not rare",
+  "count": 448,
+  "reason": "The verb is one of the commonest in the Septuagint, with forms in about 448 verses across the corpus."
+ },
+ {
+  "id": "L2:αργυριον",
+  "lemma": "ἀργύριον",
+  "status": "not rare",
+  "count": 342,
+  "reason": "The noun occurs in some 342 verses throughout the Septuagint."
+ },
+ {
+  "id": "L2:αρχιερωσυνη",
+  "lemma": "ἀρχιερωσύνη",
+  "status": "not rare",
+  "count": 13,
+  "reason": "The noun occurs in thirteen verses of 1, 2 and 4 Maccabees (e.g. 1Macc 7.21, 11.27, 2Macc 4.7, 4Macc 4.1)."
+ },
+ {
+  "id": "L2:ασυνετοσ",
+  "lemma": "ἀσύνετος",
+  "status": "not rare",
+  "count": 12,
+  "reason": "The adjective occurs in Deut 32.21 (repeated in Odes 2.21), Ps 75.6 and 91.7, Job 13.2, Wis 1.5 and 11.15, and six verses of Sirach."
+ },
+ {
+  "id": "L2:αφαιρεμα",
+  "lemma": "ἀφαίρεμα",
+  "status": "not rare",
+  "count": 34,
+  "reason": "The noun is a frequent cultic term in Exodus, Leviticus, Numbers and Ezekiel and also occurs at 1Macc 11.34 and 15.5."
+ },
+ {
+  "id": "L2:αχρειοσ",
+  "lemma": "ἀχρεῖος",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The adjective occurs at 2 Kgdms 6.22 as well as EpJer 15, so it is not a single occurrence (Dan 4.11 OG has the cognate verb ἀχρειόω)."
+ },
+ {
+  "id": "L2:βασιλισσα",
+  "lemma": "βασίλισσα",
+  "status": "not rare",
+  "count": 39,
+  "reason": "The noun occurs in thirty-nine verses, chiefly in Kingdoms, Esther and Daniel."
+ },
+ {
+  "id": "L2:βοαω",
+  "lemma": "βοάω",
+  "status": "not rare",
+  "count": 440,
+  "reason": "The verb and its forms are frequent throughout the Septuagint, in several hundred verses."
+ },
+ {
+  "id": "L2:γαμεω",
+  "lemma": "γαμέω",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The verb occurs at Esth 10.3 (Addition F), 2Macc 14.25 and 4Macc 16.9, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:γλυκυτησ",
+  "lemma": "γλυκύτης",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The noun occurs at Judg 9.11 as well as Wis 16.21, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:γρυζω",
+  "lemma": "γρύζω",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The verb occurs at Exod 11.7, Josh 10.21 and Jdt 11.19, always of a dog or person not uttering a sound against Israel."
+ },
+ {
+  "id": "L2:δειλοψυχοσ",
+  "lemma": "δειλόψυχος",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The adjective occurs twice in 4 Maccabees, at 8.16 and 16.5."
+ },
+ {
+  "id": "L2:διαβαινω",
+  "lemma": "διαβαίνω",
+  "status": "not rare",
+  "count": 124,
+  "reason": "The verb occurs in over a hundred verses, frequently of crossing the Jordan or a wadi."
+ },
+ {
+  "id": "L2:διαπειραζω",
+  "lemma": "διαπειράζω",
+  "transliteration": "diapeirazō",
+  "pos": "verb",
+  "occurrences": [
+   {
+    "ref": "3Macc.5.40",
+    "swete": "25.Machabaeorum_iii 25.5.40"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "3Macc.5.36a"
+  ],
+  "meaning": "To make trial of, test thoroughly or repeatedly. The compound of διά with πειράζω 'to test' carries an intensive or iterative force; Hermon uses it in reproach of Ptolemy, who has three times ordered the Jews' destruction and then reversed himself: 'how long will you keep testing us?' The sense is of being trifled with by repeated, inconsistent orders.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": []
+  },
+  "hebrew": null,
+  "uncertainty": "Abbott-Smith has no entry, so the meaning rests on context and formation. The English rendering held with the matrix text ('as of men bereft of reason') presupposes a word such as ἀλόγους that is absent from the Swete token stream ('ὣς ἡμᾶς'); whether this reflects a textual variant or an OCR loss is not verified here.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:διερμηνευω",
+  "lemma": "διερμηνεύω",
+  "transliteration": "diermēneuō",
+  "pos": "verb",
+  "occurrences": [
+   {
+    "ref": "2Macc.1.36",
+    "swete": "24.Machabaeorum_ii 24.1.36"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "2Macc.1.33a"
+  ],
+  "meaning": "To interpret, translate. The intensive compound of ἑρμηνεύω introduces the gloss of a foreign name: Nehemiah's people called the substance 'Nephthar, which is interpreted Purification (Καθαρισμός)'. It thus marks an explicit act of translation within the text.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament",
+    "entry": "διερμηνεύω",
+    "quotation": "† δι-ερμηνεύω [in LXX: II Mac 1:36 *;] intensive of ἑρμηνεύω, to interpret; to explain, expound: c. acc, Lk 24:27; absol., I Co 12:30 14:5, 13, 27; to translate: Ac 9:36.†",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "nt": {
+   "occurs": true,
+   "refs": [
+    "Luke.24.27",
+    "Acts.9.36",
+    "1Cor.12.30",
+    "1Cor.14.5",
+    "1Cor.14.13",
+    "1Cor.14.27"
+   ]
+  },
+  "hebrew": null,
+  "uncertainty": null,
+  "status": "entered"
+ },
+ {
+  "id": "L2:δοκιμαζω",
+  "lemma": "δοκιμάζω",
+  "status": "not rare",
+  "count": 28,
+  "reason": "The verb occurs in nearly thirty verses, including Ps 16.3, Prov 8.10, Zech 13.9, Jer 11.20, Wis 11.10 and Sir 2.5."
+ },
+ {
+  "id": "L2:δυναστησ",
+  "lemma": "δυνάστης",
+  "status": "not rare",
+  "count": 69,
+  "reason": "The noun occurs in about sixty-nine verses, among them Gen 50.4, Job 12.19, Sirach and 2-3 Maccabees."
+ },
+ {
+  "id": "L2:εγγυαω",
+  "lemma": "ἐγγυάω",
+  "status": "not rare",
+  "count": 7,
+  "reason": "The verb occurs at Prov 6.1, 6.3, 17.18, 19.25 and 28.17 and Sir 8.13 and 29.14, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:ειρηνευω",
+  "lemma": "εἰρηνεύω",
+  "status": "not rare",
+  "count": 19,
+  "reason": "The verb occurs in nineteen verses, including 3 Kgdms 22.45, 2 Chr 14.5, Job 5.23, Sir 6.6 and 4Macc 18.4."
+ },
+ {
+  "id": "L2:εκκλινω",
+  "lemma": "ἐκκλίνω",
+  "status": "not rare",
+  "count": 137,
+  "reason": "The verb is frequent throughout the Septuagint, in about 137 verses from Genesis to Daniel."
+ },
+ {
+  "id": "L2:ελεεω",
+  "lemma": "ἐλεέω",
+  "status": "not rare",
+  "count": 286,
+  "reason": "The verb is among the commonest in the Septuagint, with forms in nearly three hundred verses."
+ },
+ {
+  "id": "L2:εμπιπτω",
+  "lemma": "ἐμπίπτω",
+  "status": "not rare",
+  "count": 53,
+  "reason": "The verb occurs in about fifty verses, including Prov 17.20, Sir 8.1 and 13.8, and Sus 23."
+ },
+ {
+  "id": "L2:εντιμοσ",
+  "lemma": "ἔντιμος",
+  "status": "not rare",
+  "count": 30,
+  "reason": "The adjective occurs in some thirty verses, including Deut 28.58, 1 Kgdms 26.21, Isa 3.5, Tob 3.11, Sir 10.19-20 and 4Macc 17.5."
+ },
+ {
+  "id": "L2:εξετασισ",
+  "lemma": "ἐξέτασις",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The noun occurs at 3Macc 7.5 as well as Wis 1.9, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:επαιτησισ",
+  "lemma": "ἐπαίτησις",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The noun occurs twice in Sirach, at 40.28 and 40.31 (Swete numbering), so it is not a single occurrence."
+ },
+ {
+  "id": "L2:επικαταρατοσ",
+  "lemma": "ἐπικατάρατος",
+  "status": "not rare",
+  "count": 34,
+  "reason": "The adjective is frequent, notably in the curses of Deut 27-28, and occurs in about thirty-four verses."
+ },
+ {
+  "id": "L2:επιστρεφω",
+  "lemma": "ἐπιστρέφω",
+  "status": "not rare",
+  "count": 454,
+  "reason": "The verb is among the commonest in the Septuagint, with forms in about 450 verses."
+ },
+ {
+  "id": "L2:εποπτησ",
+  "lemma": "ἐπόπτης",
+  "status": "not rare",
+  "count": 4,
+  "reason": "The noun occurs at Esth 4.2b (Addition D), 2Macc 3.39 and 7.35, and 3Macc 2.21, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:εσχατα",
+  "lemma": "ἔσχατος (τὰ ἔσχατα)",
+  "status": "not rare",
+  "count": 144,
+  "reason": "The headword is properly the adjective ἔσχατος, here as the neuter plural substantive; the plural τὰ ἔσχατα alone recurs at Sir 7.36, Ps 72.17, Job 8.7 and 42.12 and Wis 2.16, and the adjective occurs in about 144 verses."
+ },
+ {
+  "id": "L2:ευθησ",
+  "lemma": "εὐθής",
+  "status": "not rare",
+  "count": 10,
+  "reason": "The adjective occurs in ten verses, including 1 Kgdms 29.6, 2 Kgdms 17.4, Ps 24.8, 32.4 and 118.137, and Jdt 8.11."
+ },
+ {
+  "id": "L2:ευπρεπησ",
+  "lemma": "εὐπρεπής",
+  "status": "not rare",
+  "count": 5,
+  "reason": "The adjective occurs at 2 Kgdms 23.1, Job 18.15, Wis 7.29, Sir 24.14 and Zech 10.3, besides the cognate noun εὐπρέπεια elsewhere."
+ },
+ {
+  "id": "L2:εφημερια",
+  "lemma": "ἐφημερία",
+  "status": "not rare",
+  "count": 20,
+  "reason": "The noun occurs in twenty verses, mostly in Chronicles and Nehemiah, as well as 1 Esd 1.2 and 1.15."
+ },
+ {
+  "id": "L2:ηγουμενοσ",
+  "lemma": "ἡγούμενος",
+  "status": "not rare",
+  "count": 127,
+  "reason": "The participle of ἡγέομαι used as 'leader, ruler' and its other forms occur in about 127 verses, including Sirach, 1 Maccabees, Ezekiel and Chronicles."
+ },
+ {
+  "id": "L2:θαυμασιοσ",
+  "lemma": "θαυμάσιος",
+  "status": "not rare",
+  "count": 58,
+  "reason": "The adjective occurs in some fifty-eight verses, very often as τὰ θαυμάσια in the Psalms and Sirach."
+ },
+ {
+  "id": "L2:θεσμοσ",
+  "lemma": "θεσμός",
+  "status": "not rare",
+  "count": 5,
+  "reason": "The noun occurs at Prov 1.8 and 6.20, Wis 14.23, 3Macc 6.36 and 4Macc 8.7, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:θυμοσ",
+  "lemma": "θυμός",
+  "status": "not rare",
+  "count": 297,
+  "reason": "The noun is among the commonest in the Septuagint, in nearly three hundred verses."
+ },
+ {
+  "id": "L2:ιδουμαιοσ",
+  "lemma": "Ἰδουμαῖος",
+  "status": "not rare",
+  "count": 12,
+  "reason": "The ethnic occurs in about a dozen verses, including Deut 23.7, 3 Kgdms 11.14, 2 Chr 28.17, 1 Esd 8.66, Ps 51.2 and 82.7, and 2Macc 10.15-16."
+ },
+ {
+  "id": "L2:ικετεια",
+  "lemma": "ἱκετεία",
+  "status": "not rare",
+  "count": 5,
+  "reason": "The noun (spelled ἱκετία in Swete) occurs at 2Macc 3.18 and 8.29, 3Macc 5.25, and Sir 35.17 and 51.9 (Swete numbering), so it is not a single occurrence."
+ },
+ {
+  "id": "L2:ιστορεω",
+  "lemma": "ἱστορέω",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The verb occurs twice in 1 Esd 1.31 (ἱστορουμένων, ἱστόρηται) and again at 1 Esd 1.40 (ἱστορηθέντα), so it is not a single occurrence."
+ },
+ {
+  "id": "L2:καιροσ",
+  "lemma": "καιρός",
+  "status": "not rare",
+  "count": 377,
+  "reason": "The noun is among the commonest in the Septuagint, in nearly four hundred verses."
+ },
+ {
+  "id": "L2:καρπωσισ",
+  "lemma": "κάρπωσις",
+  "status": "not rare",
+  "count": 6,
+  "reason": "The noun occurs at Lev 4.10, 4.18 and 22.22, Job 42.8, and Sir 30.19 and 45.16, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:καταπαυμα",
+  "lemma": "κατάπαυμα",
+  "transliteration": "katapauma",
+  "pos": "noun, neuter",
+  "occurrences": [
+   {
+    "ref": "Sir.36.18",
+    "swete": "34.Ecclesiasticus 34.36.18"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "Sir.36.17a"
+  ],
+  "meaning": "Resting-place, place of rest. Formed from καταπαύω 'to bring to rest' with the suffix -μα, which denotes the result or locus of an action, the word stands in the prayer for Israel: 'have mercy on the city of your sanctuary, Jerusalem, the city of your rest (πόλιν καταπαύματός σου)'. Jerusalem is thus named as the place where God takes up his rest, parallel to 'city of your sanctuary'.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": [],
+   "note": "The cognate κατάπαυσις occurs at Acts 7.49 and Heb 3.11-4.11."
+  },
+  "hebrew": "A Hebrew text of this verse is extant in the Cairo Geniza manuscript B, where the phrase is commonly reported as מכון שבתך ('the place of your dwelling'); this is not verified here against a held source.",
+  "uncertainty": "Abbott-Smith has no entry for κατάπαυμα, so the meaning rests on context and formation. Verse numbering differs: the matrix passage is Sir.36.17a and the matrix text places the word at Sir 36.18 (KJV 36.13; Rahlfs 36.12).",
+  "status": "entered"
+ },
+ {
+  "id": "L2:κατευθυνω",
+  "lemma": "κατευθύνω",
+  "status": "not rare",
+  "count": 65,
+  "reason": "The verb occurs in about sixty-five verses, including Judg 12.6, 1 Chr 29.18, the Psalms, Proverbs, Jdt 12.8 and 3Macc 7.2."
+ },
+ {
+  "id": "L2:κηρυξ",
+  "lemma": "κῆρυξ",
+  "status": "not rare",
+  "count": 4,
+  "reason": "The noun occurs at Gen 41.43, Sir 20.15, Dan 3.4 (both recensions, counted once) and 4Macc 6.4, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:κομιζω",
+  "lemma": "κομίζω",
+  "status": "not rare",
+  "count": 25,
+  "reason": "The verb occurs in about twenty-five verses, including Gen 38.20, Lev 20.17, Tob 7.11, 2Macc 7.11 and 7.29, and Ezek 16.52."
+ },
+ {
+  "id": "L2:κρισισ",
+  "lemma": "κρίσις",
+  "status": "not rare",
+  "count": 248,
+  "reason": "The noun is very frequent in the Septuagint, in about 250 verses."
+ },
+ {
+  "id": "L2:λακκοσ",
+  "lemma": "λάκκος",
+  "status": "not rare",
+  "count": 79,
+  "reason": "The noun occurs in about seventy-nine verses, including Gen 37, Jeremiah, the Psalms, Daniel 6 and Bel."
+ },
+ {
+  "id": "L2:λιτανεια",
+  "lemma": "λιτανεία",
+  "status": "not rare",
+  "count": 4,
+  "reason": "The noun occurs at 2Macc 3.20 and 10.16 and 3Macc 2.21 and 5.9, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:μακεδων",
+  "lemma": "Μακεδών",
+  "status": "not rare",
+  "count": 5,
+  "reason": "The ethnic occurs at Esth 8.12k (Addition E, Swete 8.10a) and 9.24, 1Macc 1.1 and 6.2, and 2Macc 8.20, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:μεγαλειοσ",
+  "lemma": "μεγαλεῖος",
+  "status": "not rare",
+  "count": 14,
+  "reason": "The adjective, chiefly as the substantive τὰ μεγαλεῖα, occurs in about fourteen verses, including Deut 11.2, Ps 70.19, Tob 11.15, Sirach and 2-3 Maccabees."
+ },
+ {
+  "id": "L2:μεμφομαι",
+  "lemma": "μέμφομαι",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The verb occurs at 2Macc 2.7, Sir 11.7 and Sir 41.7, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:μητηρ",
+  "lemma": "μήτηρ",
+  "status": "not rare",
+  "count": 242,
+  "reason": "The noun is very frequent throughout the Septuagint, in some 240 verses."
+ },
+ {
+  "id": "L2:μισοπονηροσ",
+  "lemma": "μισοπόνηρος",
+  "transliteration": "misoponēros",
+  "pos": "adjective",
+  "occurrences": [
+   {
+    "ref": "EsthGk.8.4a",
+    "swete": "19.Esther 19.8.4a"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "EsthGk.8.1aa"
+  ],
+  "meaning": "Hating evil, hostile to wickedness. A compound of μισέω 'to hate' and πονηρός 'evil', the adjective qualifies divine justice (δίκη) in the royal decree of Addition E: the wicked suppose they will escape 'the evil-hating justice of God, who always sees all things'. It presents God's justice as actively opposed to wrongdoing.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": []
+  },
+  "hebrew": null,
+  "uncertainty": "Abbott-Smith has no entry, so the meaning rests on context and formation. The cognate noun μισοπονηρία (2Macc 3.1) and verb μισοπονηρέω (2Macc 4.49, 8.4) are separate lemmas and are not counted. The verse is Addition E 4 (Rahlfs Esth 8.12d); the matrix text numbers it 8.4a.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:μυστηριον",
+  "lemma": "μυστήριον",
+  "status": "not rare",
+  "count": 21,
+  "reason": "The noun occurs in about twenty-one verses, including Jdt 2.2, Tob 12.7 and 12.11, Wis 2.22, 6.22 and 14.15, Sirach, 2Macc 13.21 and Dan 2 (both recensions)."
+ },
+ {
+  "id": "L2:νεωτεροσ",
+  "lemma": "νεώτερος",
+  "status": "not rare",
+  "count": 68,
+  "reason": "The comparative occurs in about sixty-eight verses throughout the Septuagint."
+ },
+ {
+  "id": "L2:νουθεσια",
+  "lemma": "νουθεσία",
+  "transliteration": "nouthesia",
+  "pos": "noun, feminine",
+  "occurrences": [
+   {
+    "ref": "Wis.16.6",
+    "swete": "33.Sapientia_Salomonis 33.17.6"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "Wis.16.5a"
+  ],
+  "meaning": "Admonition, warning. Derived from νουθετέω 'to put in mind, admonish', the noun describes the purpose of the brief plague of serpents in the wilderness: the Israelites 'were troubled for a little while as a warning (εἰς νουθεσίαν)', holding the bronze serpent as a symbol of salvation. The suffering is presented as corrective instruction rather than punishment.",
+  "lexicons": [
+   {
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament",
+    "entry": "νουθεσία",
+    "quotation": "νουθεσία, -ας ἡ (< νουθετέω), = cl. νουθέτησις; [in LXX: Wi 16:6 *;] admonition: I Co 10:11, Eph 6:4, Tit 3:10 (Aristoph., Diod., al.).†",
+    "url": "https://raw.githubusercontent.com/translatable-exegetical-tools/Abbott-Smith/master/abbott-smith.tei.xml"
+   }
+  ],
+  "nt": {
+   "occurs": true,
+   "refs": [
+    "1Cor.10.11",
+    "Eph.6.4",
+    "Titus.3.10"
+   ]
+  },
+  "hebrew": null,
+  "uncertainty": "The related nouns νουθέτησις (Jdt 8.27, Prov 2.2) and νουθέτημα (Job 5.17) are separate lemmas and are not counted. The Swete file numbers this verse 17.6 because its chapter labels for Wisdom 15-19 run one ahead (16-20).",
+  "status": "entered"
+ },
+ {
+  "id": "L2:οικοδομεω",
+  "lemma": "οἰκοδομέω",
+  "status": "not rare",
+  "count": 400,
+  "reason": "The verb is among the commonest in the Septuagint, with forms in several hundred verses."
+ },
+ {
+  "id": "L2:ολισθανω",
+  "lemma": "ὀλισθάνω",
+  "status": "not rare",
+  "count": 9,
+  "reason": "The verb occurs in about nine verses, including Prov 14.19 and Sir 3.24, 9.9, 14.1, 19.16, 21.7 and 28.26."
+ },
+ {
+  "id": "L2:ονειροσ",
+  "lemma": "ὄνειρος",
+  "status": "not rare",
+  "count": 4,
+  "reason": "The noun occurs at Wis 18.17 and 18.19, 2Macc 15.11 and 4Macc 6.5, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:ορκοσ",
+  "lemma": "ὅρκος",
+  "status": "not rare",
+  "count": 50,
+  "reason": "The noun occurs in about fifty verses, from Genesis to Daniel, including Wis 12.21 and 18.22 and Sir 23.9 and 44.21."
+ },
+ {
+  "id": "L2:παθοσ",
+  "lemma": "πάθος",
+  "status": "not rare",
+  "count": 55,
+  "reason": "The noun is pervasive in 4 Maccabees (some sixty tokens) and also occurs at Prov 25.20 and Job 30.31."
+ },
+ {
+  "id": "L2:παραδειγματισμοσ",
+  "lemma": "παραδειγματισμός",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The noun, spelled παραδιγματισμός in Swete, occurs twice in 3 Maccabees, at 4.11 and 7.14, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:παροργιζω",
+  "lemma": "παροργίζω",
+  "status": "not rare",
+  "count": 56,
+  "reason": "The verb occurs in about fifty-six verses, frequent in Deuteronomy, Kingdoms, Jeremiah and the Psalms, and also at Jdt 8.14 and 11.11 and Bar 4.7."
+ },
+ {
+  "id": "L2:πενθεω",
+  "lemma": "πενθέω",
+  "status": "not rare",
+  "count": 98,
+  "reason": "The verb and its cognates occur in about a hundred verses; the verb alone is frequent from Genesis to the Prophets and occurs at Jdt 16.24 and 1 Esd 9.2."
+ },
+ {
+  "id": "L2:πιστευω",
+  "lemma": "πιστεύω",
+  "status": "not rare",
+  "count": 79,
+  "reason": "The verb occurs in about seventy-nine verses throughout the Septuagint."
+ },
+ {
+  "id": "L2:πλουτιζω",
+  "lemma": "πλουτίζω",
+  "status": "not rare",
+  "count": 11,
+  "reason": "The verb occurs at Gen 14.23, 1 Kgdms 2.7 (Odes 3.7), Ps 64.10, Prov 10.4, 10.22 and 13.7, Job 15.29, Wis 10.11, Sir 19.1, Ezek 27.33 and 2Macc 7.24 (future πλουτιεῖν)."
+ },
+ {
+  "id": "L2:πολυπειροσ",
+  "lemma": "πολύπειρος",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The adjective occurs three times in Sirach, at 21.22, 34.9 and 36.25 (Swete numbering)."
+ },
+ {
+  "id": "L2:πρεσβυτησ",
+  "lemma": "πρεσβύτης",
+  "status": "not rare",
+  "count": 40,
+  "reason": "The noun, distinct from πρεσβύτερος, occurs in some forty verses, including Gen 25.8, Judg 19.16-22, 1 Kgdms 2.31, Bar 4.15, 2Macc 11.34 and 4Macc 5.6."
+ },
+ {
+  "id": "L2:προσαναφερω",
+  "lemma": "προσαναφέρω",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The verb occurs at Jdt 11.18 (future προσανοίσω) as well as Tob 12.15, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:προφητεια",
+  "lemma": "προφητεία",
+  "status": "not rare",
+  "count": 14,
+  "reason": "The noun occurs in about fourteen verses, including 2 Chr 15.8, Ezra 5.1 and 6.14, Neh 6.12, Tob 2.6, Sirach (24.33, 36.20, 39.1, 44.3, 46.1, 46.20), Dan 11.14 and Bel 1."
+ },
+ {
+  "id": "L2:πυραμισ",
+  "lemma": "πυραμίς",
+  "transliteration": "pyramis",
+  "pos": "noun, feminine",
+  "occurrences": [
+   {
+    "ref": "1Macc.13.28",
+    "swete": "23.Machabaeorum_i 23.13.28"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "1Macc.13.25a"
+  ],
+  "meaning": "Pyramid, a pyramidal funerary monument. In the account of the family tomb at Modein, Simon 'set up seven pyramids, one facing another, for his father and mother and four brothers'. The word, a loan from the Egyptian architectural vocabulary of Hellenistic Greek, denotes monumental grave-markers set over the sepulchre and visible from afar.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": []
+  },
+  "hebrew": null,
+  "uncertainty": "Abbott-Smith has no entry, so the meaning rests on the context and the ordinary sense of the word; the exact shape of the Modein monuments is not described beyond the term itself.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:σαλπιγξ",
+  "lemma": "σάλπιγξ",
+  "status": "not rare",
+  "count": 100,
+  "reason": "The noun occurs in about a hundred verses, from Exodus to Daniel, including Sir 50.16, 1Macc 3.54 and 1 Esd 5.57-63."
+ },
+ {
+  "id": "L2:σιδηροδεσμοσ",
+  "lemma": "σιδηρόδεσμος",
+  "transliteration": "sidērodesmos",
+  "pos": "adjective",
+  "occurrences": [
+   {
+    "ref": "3Macc.4.9",
+    "swete": "25.Machabaeorum_iii 25.4.9"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "3Macc.4.9a"
+  ],
+  "meaning": "Bound with iron, consisting of iron bonds. A compound of σίδηρος 'iron' and δεσμός 'bond', the adjective qualifies ἀνάγκαις: the deported Jews 'were brought down like wild beasts, led in iron-bound constraints', some with their necks fastened to the rowing benches and others with their feet in fetters. The phrase denotes iron chains or shackles.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": []
+  },
+  "hebrew": null,
+  "uncertainty": "Abbott-Smith has no entry, so the meaning rests on context and formation.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:σκοποσ",
+  "lemma": "σκοπός",
+  "status": "not rare",
+  "count": 24,
+  "reason": "The noun occurs in about twenty-four verses, including 2 Kgdms 18.24-27, 4 Kgdms 9.17-20, Hos 9.8, Ezek 3.17 and 33.2-7, and Sir 37.14."
+ },
+ {
+  "id": "L2:σπονδη",
+  "lemma": "σπονδή",
+  "status": "not rare",
+  "count": 60,
+  "reason": "The noun is frequent in the cultic legislation of Exodus to Numbers and occurs in about sixty verses, including Esth 4.17x (Swete 4.28a) and 1 Esd 6.30."
+ },
+ {
+  "id": "L2:στρατιωτησ",
+  "lemma": "στρατιώτης",
+  "status": "not rare",
+  "count": 8,
+  "reason": "The noun occurs at 2 Kgdms 23.8, 2Macc 5.12 and 14.39, 3Macc 3.12 and 4Macc 3.7, 3.12, 16.14 and 17.23."
+ },
+ {
+  "id": "L2:συμβολον",
+  "lemma": "σύμβολον",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The noun occurs at Wis 2.9 and 16.6 and Hos 4.12 (ἐν συμβόλοις), so it is not a single occurrence."
+ },
+ {
+  "id": "L2:συνευδοκεω",
+  "lemma": "συνευδοκέω",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The verb occurs at 1Macc 1.57 and 2Macc 11.24 and 11.35, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:σχιζω",
+  "lemma": "σχίζω",
+  "status": "not rare",
+  "count": 10,
+  "reason": "The verb occurs in about ten verses, including Gen 22.3, Exod 14.21, Zech 14.4, Isa 37.1 and 48.21, 1Macc 6.45 and Sus 55 (both recensions, counted once)."
+ },
+ {
+  "id": "L2:ταπεινωσισ",
+  "lemma": "ταπείνωσις",
+  "status": "not rare",
+  "count": 50,
+  "reason": "The noun occurs in about fifty verses, including the Psalms, Isaiah, Judith, Esther, Sirach and Dan 3.39."
+ },
+ {
+  "id": "L2:τεχνιτησ",
+  "lemma": "τεχνίτης",
+  "status": "not rare",
+  "count": 10,
+  "reason": "The noun occurs in about ten verses, including Deut 27.15, 1 Chr 22.15, Song 7.1, Wis 13.1 and 14.18, Sir 45.11, Jer 10.9 and EpJer 45, besides the feminine τεχνῖτις in Wisdom."
+ },
+ {
+  "id": "L2:τριβοσ",
+  "lemma": "τρίβος",
+  "status": "not rare",
+  "count": 65,
+  "reason": "The noun occurs in about sixty-five verses, frequent in the Psalms, Proverbs, Isaiah and Baruch."
+ },
+ {
+  "id": "L2:υειοσ",
+  "lemma": "ὕειος",
+  "status": "not rare",
+  "count": 7,
+  "reason": "The adjective occurs at 1Macc 1.47, 2Macc 6.18 and 7.1, and 4Macc 5.2, 5.6 and 6.15, and Swete also prints ὑείων at Ps 16.14."
+ },
+ {
+  "id": "L2:υπερηφανωσ",
+  "lemma": "ὑπερηφάνως",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The adverb occurs at 1Macc 7.34 and 7.47 and 2Macc 9.4, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:υψαυχενεω",
+  "lemma": "ὑψαυχενέω",
+  "status": "not rare",
+  "count": 2,
+  "reason": "The verb occurs at 2Macc 15.6 and 3Macc 3.19, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:φιλαδελφια",
+  "lemma": "φιλαδελφία",
+  "status": "not rare",
+  "count": 3,
+  "reason": "The noun occurs three times in 4 Maccabees, at 13.23, 13.26 and 14.1."
+ },
+ {
+  "id": "L2:φιλοψυχοσ",
+  "lemma": "φιλόψυχος",
+  "transliteration": "philopsychos",
+  "pos": "adjective (here as substantive, vocative)",
+  "occurrences": [
+   {
+    "ref": "Wis.11.26",
+    "swete": "33.Sapientia_Salomonis 33.11.26"
+   }
+  ],
+  "count": 1,
+  "passages": [
+   "Wis.11.23a"
+  ],
+  "meaning": "Lover of souls, lover of life. A compound of φίλος 'loving' and ψυχή 'soul, life', the word is used as a vocative title of God at the close of the prayer on divine mercy: 'you spare all things, for they are yours, Master, lover of souls (Δέσποτα φιλόψυχε)'. Since the context concerns God's love for all that exists (11.24) and his sparing of all, ψυχή may be taken either as 'soul' (God loves human souls) or as 'life, living being' (God loves whatever lives); both readings fit the verse.",
+  "lexicons": [],
+  "nt": {
+   "occurs": false,
+   "refs": []
+  },
+  "hebrew": null,
+  "uncertainty": "Abbott-Smith has no entry, so the meaning rests on context and formation. In ordinary Greek the compound is often used of a person who clings to his own life, in a pejorative sense of faint-heartedness; that usage is not checked here against a held lexicon, and the positive application to God in Wisdom differs from it. Whether ψυχή here means 'soul' or 'life' is open.",
+  "status": "entered"
+ },
+ {
+  "id": "L2:φυγαδευτηριον",
+  "lemma": "φυγαδευτήριον",
+  "status": "not rare",
+  "count": 17,
+  "reason": "The noun occurs in about seventeen verses, chiefly of the cities of refuge in Numbers 35, Joshua 20-21 and 1 Chr 6, and also at 1Macc 1.53 and 10.14."
+ },
+ {
+  "id": "L2:χασελευ:1033",
+  "lemma": "Χασελευ",
+  "status": "not rare",
+  "count": 6,
+  "reason": "The month name occurs at 1Macc 1.54, 4.52 and 4.59, 2Macc 1.9 and 10.5, and Zech 7.1, so it is not a single occurrence."
+ },
+ {
+  "id": "L2:χοροσ",
+  "lemma": "χορός",
+  "status": "not rare",
+  "count": 23,
+  "reason": "The noun occurs in twenty-three verses, including Exod 15.20 and 32.19, Judg 11.34, Jdt 3.7 and 15.12, Ps 149.3 and 150.4, and 3-4 Maccabees."
+ },
+ {
+  "id": "L2:ψαλτωδοσ",
+  "lemma": "ψαλτῳδός",
+  "status": "not rare",
+  "count": 11,
+  "reason": "The noun is frequent in Chronicles (e.g. 1 Chr 15.16, 2 Chr 5.12) and also occurs at 1 Esd 5.41 and Sir 47.9."
+ },
+ {
+  "id": "L2:ωφελεια",
+  "lemma": "ὠφέλεια",
+  "status": "not rare",
+  "count": 6,
+  "reason": "The noun occurs at 2Macc 2.25 and 8.20, Sir 20.30, Isa 30.5, and Jer 23.32 and 26.11 (Swete numbering)."
+ }
+]

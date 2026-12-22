@@ -1,0 +1,1018 @@
+[
+{
+"id": "Titus.1.1a",
+"ref": "Titus.1.1",
+"end": "Titus.1.4",
+"heb": "ἐπ’ ἐλπίδι ζωῆς αἰωνίου, ἣν ἐπηγγείλατο ὁ ἀψευδὴς θεὸς πρὸ χρόνων αἰωνίων ἐφανέρωσεν δὲ καιροῖς ἰδίοις, τὸν λόγον αὐτοῦ ἐν κηρύγματι ὃ ἐπιστεύθην ἐγὼ",
+"gloss": "in hope of eternal life, which the unlying God promised before eternal times, and manifested at his own times his word in proclamation, with which I was entrusted",
+"claim": "Paul identifies himself as slave of God and apostle of Jesus Christ for the faith of God's elect and knowledge of truth according to godliness, in hope of eternal life which God, who does not lie, promised before eternal times and revealed at the proper times in the proclamation entrusted to Paul by God's command; he greets Titus, his genuine child in a common faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "God",
+"ref": "Titus.1.2",
+"note": "ἀψευδής, who does not lie"
+},
+{
+"evaluator": "Paul",
+"of": "Titus",
+"ref": "Titus.1.4",
+"note": "γνήσιον τέκνον, genuine child"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula with extended self-description"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"keyTerms": [
+{
+"lemma": "ἀψευδής",
+"gloss": "unlying"
+},
+{
+"lemma": "ἐπαγγέλλομαι",
+"gloss": "promise"
+},
+{
+"lemma": "κήρυγμα",
+"gloss": "proclamation"
+},
+{
+"lemma": "ἐκλεκτός",
+"gloss": "elect"
+}
+]
+},
+{
+"id": "Titus.1.5a",
+"ref": "Titus.1.5",
+"end": "Titus.1.6",
+"heb": "Τούτου χάριν ⸀ἀπέλιπόν σε ἐν Κρήτῃ ἵνα τὰ λείποντα ἐπιδιορθώσῃ, καὶ καταστήσῃς κατὰ πόλιν πρεσβυτέρους",
+"gloss": "for this reason I left you in Crete, so that you might set right what is lacking and appoint elders city by city",
+"claim": "Paul states that he left Titus in Crete to set in order what remained and appoint elders in each city as directed, if a man is blameless, husband of one wife, with believing children not accused of debauchery or insubordination.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "first-person narration with ἵνα and conditional qualifications"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὰ λείποντα ἐπιδιορθώσῃ, καὶ καταστήσῃς κατὰ πόλιν πρεσβυτέρους",
+"gloss": "so that you may set right what is lacking and appoint elders in each city",
+"class": "purpose",
+"who": "Paul (reason for leaving Titus in Crete)"
+}
+],
+"links": [
+{
+"ref": "1Tim.3.2",
+"type": "repetition",
+"note": "μιᾶς γυναικὸς ἀνήρ",
+"to": [
+"1Tim.3.2a"
+]
+}
+],
+"metaCandidate": "Crete: Roman province (with Cyrene), city organization",
+"keyTerms": [
+{
+"lemma": "πρεσβύτερος",
+"gloss": "elder"
+},
+{
+"lemma": "καθίστημι",
+"gloss": "appoint"
+},
+{
+"lemma": "ἀνέγκλητος",
+"gloss": "blameless"
+}
+]
+},
+{
+"id": "Titus.1.7a",
+"ref": "Titus.1.7",
+"end": "Titus.1.9",
+"heb": "δεῖ γὰρ τὸν ἐπίσκοπον ἀνέγκλητον εἶναι ὡς θεοῦ οἰκονόμον … ἵνα δυνατὸς ᾖ καὶ παρακαλεῖν ἐν τῇ διδασκαλίᾳ τῇ ὑγιαινούσῃ καὶ τοὺς ἀντιλέγοντας ἐλέγχειν",
+"gloss": "for the overseer must be blameless as God's steward ... so that he may be able both to exhort in sound teaching and to refute those who contradict",
+"claim": "Paul states that the overseer, as God's steward, must be blameless, not arrogant, quick-tempered, a drunkard, violent or greedy, but hospitable, lover of good, self-controlled, just, devout, disciplined, holding to the trustworthy word so that he can exhort in sound teaching and refute opponents.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law"
+],
+"form": {
+"label": "qualification list",
+"criterion": "δεῖ + list of adjectives with ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δυνατὸς ᾖ καὶ παρακαλεῖν ἐν τῇ διδασκαλίᾳ τῇ ὑγιαινούσῃ",
+"gloss": "so that he may be able to exhort in sound teaching",
+"class": "purpose",
+"who": "Paul (aim of the requirement)"
+}
+],
+"links": [
+{
+"ref": "1Tim.3.2",
+"type": "repetition",
+"note": "δεῖ ... τὸν ἐπίσκοπον ... εἶναι; μὴ πάροινον, μὴ πλήκτην",
+"to": [
+"1Tim.3.2a"
+]
+}
+],
+"ambiguity": "Whether ἐπίσκοπος here is the same office as the πρεσβύτεροι of 1.5 is implied by γάρ but not stated.",
+"keyTerms": [
+{
+"lemma": "ἐπίσκοπος",
+"gloss": "overseer"
+},
+{
+"lemma": "οἰκονόμος",
+"gloss": "steward"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "refute"
+}
+]
+},
+{
+"id": "Titus.1.10a",
+"ref": "Titus.1.10",
+"end": "Titus.1.11",
+"heb": "Εἰσὶν γὰρ πολλοὶ ⸀καὶ ἀνυπότακτοι, ματαιολόγοι καὶ φρεναπάται, μάλιστα οἱ ἐκ ⸀τῆς περιτομῆς, οὓς δεῖ ἐπιστομίζειν",
+"gloss": "for there are many also insubordinate, empty talkers and deceivers, especially those of the circumcision, whom it is necessary to silence",
+"claim": "Paul states that there are many insubordinate empty talkers and deceivers, especially those of the circumcision, who must be silenced because they upset whole households by teaching what they should not for shameful gain.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "many, especially those of the circumcision",
+"ref": "Titus.1.10",
+"note": "insubordinate, empty talkers, deceivers, teaching for shameful gain"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter body: assertion",
+"criterion": "γάρ-ground with descriptive list"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα οἱ ἐκ ⸀τῆς περιτομῆς",
+"note": "those of the circumcision singled out 'especially'"
+},
+"keyTerms": [
+{
+"lemma": "ἀνυπότακτος",
+"gloss": "insubordinate"
+},
+{
+"lemma": "φρεναπάτης",
+"gloss": "deceiver"
+},
+{
+"lemma": "περιτομή",
+"gloss": "circumcision"
+},
+{
+"lemma": "ἐπιστομίζω",
+"gloss": "silence"
+}
+]
+},
+{
+"id": "Titus.1.12a",
+"ref": "Titus.1.12",
+"end": "Titus.1.14",
+"heb": "εἶπέν τις ἐξ αὐτῶν, ἴδιος αὐτῶν προφήτης, Κρῆτες ἀεὶ ψεῦσται, κακὰ θηρία, γαστέρες ἀργαί· ἡ μαρτυρία αὕτη ἐστὶν ἀληθής",
+"gloss": "one of them, their own prophet, said: Cretans always liars, evil beasts, idle bellies; this testimony is true",
+"claim": "Paul quotes one of the Cretans' own prophets saying Cretans are always liars, evil beasts and lazy gluttons, affirms that this testimony is true, and tells Titus to rebuke them sharply so that they may be sound in the faith, not heeding Jewish myths and commands of people who turn from the truth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "a Cretan prophet",
+"of": "Cretans",
+"ref": "Titus.1.12",
+"note": "always liars, evil beasts, idle bellies"
+},
+{
+"evaluator": "Paul",
+"of": "the Cretan prophet's testimony",
+"ref": "Titus.1.13",
+"note": "declared true (ἀληθής)"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "quotation with evaluation and exhortation",
+"criterion": "quoted line introduced by εἶπέν τις; ἡ μαρτυρία ... ἀληθής; imperative with ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑγιαίνωσιν ἐν τῇ πίστει",
+"gloss": "so that they may be sound in the faith",
+"class": "purpose",
+"who": "Paul (aim of the rebuke)"
+}
+],
+"metaCandidate": "Line attributed in antiquity to Epimenides of Crete; 'Κρῆτες ἀεὶ ψεῦσται' also in Callimachus, Hymn to Zeus 8",
+"ambiguity": "The 'prophet' is not named; αὐτούς in 1.13 may be the Cretan believers or the opponents of 1.10.",
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ψεύστης",
+"gloss": "liar"
+},
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "rebuke"
+}
+]
+},
+{
+"id": "Titus.1.15a",
+"ref": "Titus.1.15",
+"end": "Titus.1.16",
+"heb": "πάντα καθαρὰ τοῖς καθαροῖς· τοῖς δὲ μεμιαμμένοις καὶ ἀπίστοις οὐδὲν καθαρόν … θεὸν ὁμολογοῦσιν εἰδέναι, τοῖς δὲ ἔργοις ἀρνοῦνται",
+"gloss": "all things are pure to the pure; but to the defiled and unbelieving nothing is pure ... they profess to know God, but by works they deny",
+"claim": "Paul states that all things are pure to the pure, but to the defiled and unbelieving nothing is pure, since their mind and conscience are defiled; they profess to know God but deny him by their deeds, being detestable, disobedient and unfit for any good work.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the defiled and unbelieving",
+"ref": "Titus.1.16",
+"note": "detestable, disobedient, unfit for every good work; deny God by works"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "aphorism with evaluation",
+"criterion": "antithetical verbless clauses and descriptive predication"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"keyTerms": [
+{
+"lemma": "καθαρός",
+"gloss": "pure"
+},
+{
+"lemma": "μιαίνω",
+"gloss": "defile"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "profess"
+},
+{
+"lemma": "ἀδόκιμος",
+"gloss": "unfit"
+}
+]
+},
+{
+"id": "Titus.2.1a",
+"ref": "Titus.2.1",
+"end": "Titus.2.2",
+"heb": "Σὺ δὲ λάλει ἃ πρέπει τῇ ὑγιαινούσῃ διδασκαλίᾳ. πρεσβύτας νηφαλίους εἶναι, σεμνούς, σώφρονας",
+"gloss": "but you, speak what befits sound teaching: older men to be sober, dignified, self-controlled",
+"claim": "Paul tells Titus to speak what fits sound teaching: older men are to be sober, dignified, self-controlled and sound in faith, love and endurance.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household instruction",
+"criterion": "imperative followed by accusative-infinitive instructions by age group"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"keyTerms": [
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be sound"
+},
+{
+"lemma": "πρεσβύτης",
+"gloss": "old man"
+},
+{
+"lemma": "σώφρων",
+"gloss": "self-controlled"
+}
+]
+},
+{
+"id": "Titus.2.3a",
+"ref": "Titus.2.3",
+"end": "Titus.2.5",
+"heb": "Πρεσβύτιδας ὡσαύτως ἐν καταστήματι ἱεροπρεπεῖς … ἵνα ⸀σωφρονίζωσι τὰς νέας φιλάνδρους εἶναι … ἵνα μὴ ὁ λόγος τοῦ θεοῦ βλασφημῆται",
+"gloss": "older women likewise reverent in demeanour ... so that they may train the young women to be husband-loving ... so that the word of God may not be blasphemed",
+"claim": "Paul directs older women to be reverent, not slanderers or enslaved to much wine, teachers of good, so that they may train young women to love their husbands and children, be self-controlled, pure, working at home, kind and submissive to their husbands, so that the word of God is not reviled.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household instruction",
+"criterion": "accusative-infinitive instructions with ἵνα clauses"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀σωφρονίζωσι τὰς νέας",
+"gloss": "so that they may train the young women",
+"class": "purpose",
+"who": "older women (aim of their conduct)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ὁ λόγος τοῦ θεοῦ βλασφημῆται",
+"gloss": "so that the word of God may not be blasphemed",
+"class": "negative_purpose",
+"who": "Paul (aim of the instruction)"
+}
+],
+"divergence": "SBL marks variants at σωφρονίζωσι (others σωφρονίζουσι) and οἰκουργούς (others οἰκουρούς, 'keepers at home'). Unverified.",
+"keyTerms": [
+{
+"lemma": "πρεσβῦτις",
+"gloss": "old woman"
+},
+{
+"lemma": "σωφρονίζω",
+"gloss": "train"
+},
+{
+"lemma": "ὑποτάσσω",
+"gloss": "submit"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+}
+]
+},
+{
+"id": "Titus.2.6a",
+"ref": "Titus.2.6",
+"end": "Titus.2.8",
+"heb": "Τοὺς νεωτέρους ὡσαύτως παρακάλει σωφρονεῖν· περὶ πάντα σεαυτὸν παρεχόμενος τύπον καλῶν ἔργων … ἵνα ὁ ἐξ ἐναντίας ἐντραπῇ μηδὲν ἔχων ⸂λέγειν περὶ ἡμῶν⸃ φαῦλον",
+"gloss": "exhort the younger men likewise to be self-controlled, in all things presenting yourself a pattern of good works ... so that the opponent may be put to shame, having nothing bad to say about us",
+"claim": "Paul tells Titus to urge younger men to self-control and to make himself a model of good works, with integrity, dignity and sound, irreproachable speech in teaching, so that an opponent may be ashamed, having nothing bad to say about them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household instruction",
+"criterion": "imperative with participial and ἵνα clauses"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁ ἐξ ἐναντίας ἐντραπῇ",
+"gloss": "so that the opponent may be put to shame",
+"class": "purpose",
+"who": "Paul (aim of Titus's example)"
+}
+],
+"ambiguity": "ὁ ἐξ ἐναντίας ('the one from the opposite side') is not identified.",
+"keyTerms": [
+{
+"lemma": "νεώτερος",
+"gloss": "younger"
+},
+{
+"lemma": "τύπος",
+"gloss": "pattern"
+},
+{
+"lemma": "ἀκατάγνωστος",
+"gloss": "irreproachable"
+}
+]
+},
+{
+"id": "Titus.2.9a",
+"ref": "Titus.2.9",
+"end": "Titus.2.10",
+"heb": "Δούλους ἰδίοις δεσπόταις ὑποτάσσεσθαι ἐν πᾶσιν … ἵνα τὴν διδασκαλίαν ⸀τὴν τοῦ σωτῆρος ἡμῶν θεοῦ κοσμῶσιν ἐν πᾶσιν",
+"gloss": "slaves to be subject to their own masters in all things ... so that they may adorn the teaching of God our saviour in all things",
+"claim": "Paul directs that slaves submit to their masters in everything, be pleasing, not talk back or pilfer, but show complete good faith, so that they may adorn the teaching of God our saviour in every way.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "household instruction",
+"criterion": "accusative-infinitive instruction with ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὴν διδασκαλίαν ⸀τὴν τοῦ σωτῆρος ἡμῶν θεοῦ κοσμῶσιν ἐν πᾶσιν",
+"gloss": "so that they may adorn the teaching of God our saviour in all things",
+"class": "purpose",
+"who": "Paul (aim of the instruction), for the slaves"
+}
+],
+"links": [
+{
+"ref": "1Tim.6.1",
+"type": "callback",
+"note": "δοῦλοι / ἰδίους δεσπότας ... ἡ διδασκαλία",
+"to": [
+"1Tim.6.1a"
+]
+}
+],
+"metaCandidate": "Roman household slavery practice (1st century)",
+"keyTerms": [
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+},
+{
+"lemma": "νοσφίζω",
+"gloss": "pilfer"
+},
+{
+"lemma": "κοσμέω",
+"gloss": "adorn"
+}
+]
+},
+{
+"id": "Titus.2.11a",
+"ref": "Titus.2.11",
+"end": "Titus.2.14",
+"heb": "Ἐπεφάνη γὰρ ἡ χάρις τοῦ ⸀θεοῦ σωτήριος πᾶσιν ἀνθρώποις … ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν ⸂Ἰησοῦ Χριστοῦ⸃, ὃς ἔδωκεν ἑαυτὸν ὑπὲρ ἡμῶν ἵνα λυτρώσηται ἡμᾶς ἀπὸ πάσης ἀνομίας",
+"gloss": "for the grace of God appeared, saving for all people ... the appearing of the glory of the great God and our saviour Jesus Christ, who gave himself for us so that he might redeem us from all lawlessness",
+"claim": "Paul states that the grace of God has appeared bringing salvation to all people, training believers to renounce ungodliness and worldly desires and live soberly, justly and godly now while awaiting the blessed hope and the appearing of the glory of the great God and saviour Jesus Christ, who gave himself to redeem them from all lawlessness and purify for himself a special people zealous for good works.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter body: theological ground",
+"criterion": "γάρ-clause with participles and relative clause containing ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀρνησάμενοι τὴν ἀσέβειαν καὶ τὰς κοσμικὰς ἐπιθυμίας σωφρόνως καὶ δικαίως καὶ εὐσεβῶς ζήσωμεν",
+"gloss": "that, having denied ungodliness and worldly desires, we might live soberly, justly and godly",
+"class": "purpose",
+"who": "the grace of God (aim of its training)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα λυτρώσηται ἡμᾶς ἀπὸ πάσης ἀνομίας καὶ καθαρίσῃ ἑαυτῷ λαὸν περιούσιον",
+"gloss": "so that he might redeem us from all lawlessness and cleanse for himself a special people",
+"class": "purpose",
+"who": "Jesus Christ (why he gave himself)"
+}
+],
+"links": [
+{
+"ref": "Ps.130.8",
+"type": "callback",
+"note": "λυτρώσηται ... ἀπὸ πάσης ἀνομίας recalls יִפְדֶּה ... מִכֹּל עֲוֺנֹתָיו (Greek OT λυτρώσεται ... ἐκ πασῶν τῶν ἀνομιῶν); closer to Greek OT; unverified",
+"to": [
+"Ps.130.5a"
+]
+},
+{
+"ref": "Deut.14.2",
+"type": "callback",
+"note": "λαὸν περιούσιον = Greek OT rendering of עַם סְגֻלָּה; unverified",
+"to": [
+"Deut.14.1a"
+]
+}
+],
+"ambiguity": "Whether 'the great God and our saviour Jesus Christ' names one figure or two is not resolved by the syntax.",
+"flag": {
+"reason": "OT echoes identified from memory of Greek OT wording; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιφαίνω",
+"gloss": "appear"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "λυτρόω",
+"gloss": "redeem"
+},
+{
+"lemma": "περιούσιος",
+"gloss": "special, treasured"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Titus.2.11a -> Ps.130.8: λυτρώσεται",
+"link_words_in_neither: Titus.2.11a -> Ps.130.8: ἐκ πασῶν τῶν ἀνομιῶν",
+"link_words_not_in_target: Titus.2.11a -> Ps.130.8: λυτρώσηται",
+"link_words_not_in_target: Titus.2.11a -> Ps.130.8: ἀπὸ πάσης ἀνομίας",
+"link_words_not_in_target: Titus.2.11a -> Deut.14.2: λαὸν περιούσιον"
+]
+},
+{
+"id": "Titus.2.15a",
+"ref": "Titus.2.15",
+"end": "Titus.2.15",
+"heb": "Ταῦτα λάλει καὶ παρακάλει καὶ ἔλεγχε μετὰ πάσης ἐπιταγῆς· μηδείς σου περιφρονείτω",
+"gloss": "speak these things and exhort and reprove with all authority; let no one disregard you",
+"claim": "Paul tells Titus to speak, exhort and reprove with full authority and let no one disregard him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"links": [
+{
+"ref": "1Tim.4.12",
+"type": "formula",
+"note": "μηδείς σου ... καταφρονείτω / περιφρονείτω",
+"to": [
+"1Tim.4.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπιταγή",
+"gloss": "command, authority"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "reprove"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Titus.2.15a -> 1Tim.4.12: περιφρονείτω"
+]
+},
+{
+"id": "Titus.3.1a",
+"ref": "Titus.3.1",
+"end": "Titus.3.2",
+"heb": "Ὑπομίμνῃσκε αὐτοὺς ⸀ἀρχαῖς ἐξουσίαις ὑποτάσσεσθαι πειθαρχεῖν, πρὸς πᾶν ἔργον ἀγαθὸν ἑτοίμους εἶναι",
+"gloss": "remind them to be subject to rulers, authorities, to obey, to be ready for every good work",
+"claim": "Paul tells Titus to remind believers to submit to rulers and authorities, obey, be ready for every good work, slander no one, avoid quarrelling, be gentle and show all meekness toward all people.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative with series of infinitives"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"divergence": "SBL marks variant ἀρχαῖς ἐξουσίαις (others add καί). Unverified.",
+"metaCandidate": "Roman provincial administration of Crete",
+"keyTerms": [
+{
+"lemma": "ἀρχή",
+"gloss": "ruler"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ὑποτάσσω",
+"gloss": "submit"
+},
+{
+"lemma": "πραΰτης",
+"gloss": "meekness"
+}
+]
+},
+{
+"id": "Titus.3.3a",
+"ref": "Titus.3.3",
+"end": "Titus.3.7",
+"heb": "ἦμεν γάρ ποτε καὶ ἡμεῖς ἀνόητοι … οὐκ ἐξ ἔργων τῶν ἐν δικαιοσύνῃ ⸀ἃ ἐποιήσαμεν ἡμεῖς ἀλλὰ κατὰ ⸂τὸ αὐτοῦ ἔλεος⸃ ἔσωσεν ἡμᾶς διὰ λουτροῦ παλιγγενεσίας καὶ ἀνακαινώσεως πνεύματος ἁγίου",
+"gloss": "for we too were once foolish ... not from works in righteousness which we did but according to his mercy he saved us through a washing of rebirth and renewal of the Holy Spirit",
+"claim": "Paul states that he and the believers were once foolish, disobedient, deceived, enslaved to desires, living in malice and envy, hateful and hating, but when the kindness and love for humanity of God our saviour appeared, he saved them not by righteous works but by his mercy, through the washing of rebirth and renewal of the Holy Spirit, poured out richly through Jesus Christ, so that, justified by his grace, they might become heirs according to the hope of eternal life.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul and the believers (former state)",
+"ref": "Titus.3.3",
+"note": "foolish, disobedient, deceived, hateful"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter body: theological ground",
+"criterion": "γάρ-clause contrasting ποτε with ὅτε δέ, ending in ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δικαιωθέντες τῇ ἐκείνου χάριτι κληρονόμοι ⸀γενηθῶμεν κατ’ ἐλπίδα ζωῆς αἰωνίου",
+"gloss": "so that, having been justified by his grace, we might become heirs according to hope of eternal life",
+"class": "purpose",
+"who": "God our saviour (why he saved and poured out the Spirit)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "οὐκ ἐξ ἔργων τῶν ἐν δικαιοσύνῃ ⸀ἃ ἐποιήσαμεν ἡμεῖς ἀλλὰ κατὰ ⸂τὸ αὐτοῦ ἔλεος",
+"note": "God's mercy, not human righteous works, stated as the basis of salvation"
+},
+"ambiguity": "Whether ἀνακαινώσεως depends on λουτροῦ or on διά is left open.",
+"keyTerms": [
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "παλιγγενεσία",
+"gloss": "rebirth"
+},
+{
+"lemma": "λουτρόν",
+"gloss": "washing"
+},
+{
+"lemma": "κληρονόμος",
+"gloss": "heir"
+}
+]
+},
+{
+"id": "Titus.3.8a",
+"ref": "Titus.3.8",
+"end": "Titus.3.8",
+"heb": "Πιστὸς ὁ λόγος, καὶ περὶ τούτων βούλομαί σε διαβεβαιοῦσθαι, ἵνα φροντίζωσιν καλῶν ἔργων προΐστασθαι οἱ πεπιστευκότες θεῷ",
+"gloss": "faithful is the word, and concerning these things I wish you to insist, so that those who have believed God may take care to devote themselves to good works",
+"claim": "Paul affirms the saying as trustworthy and wants Titus to insist on these things so that those who have believed God take care to devote themselves to good works, which are good and profitable for people.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "faithful saying",
+"criterion": "Faithful-saying formula πιστὸς ὁ λόγος with βούλομαι and ἵνα"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα φροντίζωσιν καλῶν ἔργων προΐστασθαι οἱ πεπιστευκότες θεῷ",
+"gloss": "so that those who have believed God may take care to devote themselves to good works",
+"class": "purpose",
+"who": "Paul (aim of Titus's insisting)"
+}
+],
+"links": [
+{
+"ref": "1Tim.1.15",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"1Tim.1.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "διαβεβαιόομαι",
+"gloss": "insist"
+},
+{
+"lemma": "προΐστημι",
+"gloss": "devote oneself"
+},
+{
+"lemma": "ὠφέλιμος",
+"gloss": "profitable"
+}
+]
+},
+{
+"id": "Titus.3.9a",
+"ref": "Titus.3.9",
+"end": "Titus.3.11",
+"heb": "μωρὰς δὲ ζητήσεις καὶ γενεαλογίας καὶ ⸀ἔρεις καὶ μάχας νομικὰς περιΐστασο … αἱρετικὸν ἄνθρωπον μετὰ μίαν καὶ δευτέραν νουθεσίαν παραιτοῦ",
+"gloss": "avoid foolish disputes and genealogies and strifes and quarrels about the law ... a factious person after one and a second warning refuse",
+"claim": "Paul tells Titus to avoid foolish disputes, genealogies, strife and quarrels about the law as unprofitable and futile, and to reject a divisive person after a first and second warning, knowing such a one is perverted and sins, being self-condemned.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the factious person",
+"ref": "Titus.3.11",
+"note": "perverted, sinning, self-condemned"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with γάρ-ground"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"priority": {
+"kind": "ranking",
+"heb": "μετὰ μίαν καὶ δευτέραν νουθεσίαν",
+"note": "sequence of first and second warning before rejection [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"links": [
+{
+"ref": "1Tim.1.4",
+"type": "callback",
+"note": "γενεαλογίαις / γενεαλογίας and ζητήσεις",
+"to": [
+"1Tim.1.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γενεαλογία",
+"gloss": "genealogy"
+},
+{
+"lemma": "αἱρετικός",
+"gloss": "factious"
+},
+{
+"lemma": "νουθεσία",
+"gloss": "warning"
+},
+{
+"lemma": "αὐτοκατάκριτος",
+"gloss": "self-condemned"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Titus.3.9a -> 1Tim.1.4: γενεαλογίας"
+]
+},
+{
+"id": "Titus.3.12a",
+"ref": "Titus.3.12",
+"end": "Titus.3.14",
+"heb": "Ὅταν πέμψω Ἀρτεμᾶν πρὸς σὲ ἢ Τυχικόν, σπούδασον ἐλθεῖν πρός με εἰς Νικόπολιν … ἵνα μηδὲν αὐτοῖς λείπῃ … ἵνα μὴ ὦσιν ἄκαρποι",
+"gloss": "when I send Artemas to you or Tychicus, hasten to come to me to Nicopolis ... so that nothing may be lacking to them ... so that they may not be unfruitful",
+"claim": "Paul tells Titus to come to him at Nicopolis, where he has decided to winter, once he sends Artemas or Tychicus; to send Zenas the lawyer and Apollos on their way diligently so that they lack nothing; and says that 'our people' should learn to devote themselves to good works for pressing needs so as not to be unfruitful.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "personal notes",
+"criterion": "temporal clause with imperatives and ἵνα clauses"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδὲν αὐτοῖς λείπῃ",
+"gloss": "so that nothing may be lacking to them",
+"class": "purpose",
+"who": "Paul (aim of sending them on)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ὦσιν ἄκαρποι",
+"gloss": "so that they may not be unfruitful",
+"class": "negative_purpose",
+"who": "Paul (aim of the learning)"
+}
+],
+"links": [
+{
+"ref": "2Tim.4.12",
+"type": "callback",
+"note": "Τυχικόν named as envoy",
+"to": [
+"2Tim.4.9a"
+]
+},
+{
+"ref": "Acts.18.24",
+"type": "callback",
+"note": "Ἀπολλῶς named",
+"to": [
+"Acts.18.24a"
+]
+}
+],
+"metaCandidate": "Nicopolis (likely Actium/Epirus; which Nicopolis is unstated)",
+"ambiguity": "Which Nicopolis is meant is not stated.",
+"keyTerms": [
+{
+"lemma": "παραχειμάζω",
+"gloss": "winter"
+},
+{
+"lemma": "προπέμπω",
+"gloss": "send on"
+},
+{
+"lemma": "νομικός",
+"gloss": "lawyer"
+},
+{
+"lemma": "ἄκαρπος",
+"gloss": "unfruitful"
+}
+]
+},
+{
+"id": "Titus.3.15a",
+"ref": "Titus.3.15",
+"end": "Titus.3.15",
+"heb": "Ἀσπάζονταί σε οἱ μετ’ ἐμοῦ πάντες. ἄσπασαι τοὺς φιλοῦντας ἡμᾶς ἐν πίστει. ἡ χάρις μετὰ πάντων ⸀ὑμῶν",
+"gloss": "all those with me greet you. Greet those who love us in faith. Grace be with you all",
+"claim": "Paul conveys greetings from all with him, asks Titus to greet those who love them in faith, and closes with a grace wish to all of them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Titus",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing",
+"criterion": "greeting and grace formula"
+},
+"setting": "Letter of Paul to Titus, whom Paul left in Crete to set things in order and appoint elders in each city (Titus.1.5).",
+"divergence": "SBL marks a variant at ὑμῶν (some add ἀμήν). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀσπάζομαι",
+"gloss": "greet"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+}
+]

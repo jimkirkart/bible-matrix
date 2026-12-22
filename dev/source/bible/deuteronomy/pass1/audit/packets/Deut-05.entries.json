@@ -1,0 +1,5426 @@
+[
+{
+"id": "Deut.28.30a",
+"ref": "Deut.28.30",
+"end": "Deut.28.34",
+"heb": "אִשָּׁה תְאָרֵשׂ וְאִישׁ אַחֵר ישגלנה בַּיִת תִּבְנֶה וְלֹא־תֵשֵׁב בּוֹ כֶּרֶם תִּטַּע וְלֹא תְחַלְּלֶּנּוּ",
+"gloss": "A woman you will betroth and another man will lie with her; a house you will build and not dwell in it; a vineyard you will plant and not use its fruit",
+"claim": "Moses states that under the curse Israel's betrothed, house, vineyard, livestock and children will be taken by others before their eyes, a people they do not know will eat their produce, and they will be driven mad by what they see.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "curse, futility formula",
+"criterion": "paired clauses 'you will X and not Y'"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.20.5",
+"type": "callback",
+"note": "house built / vineyard planted / woman betrothed triad of exemptions (20.5-7)",
+"to": [
+"Deut.20.5a"
+]
+}
+],
+"divergence": "Ketiv ישגלנה, qere יִשְׁכָּבֶנָּה (Masoretic note).",
+"metaCandidate": "Neo-Assyrian Succession Treaty (Vassal Treaties) of Esarhaddon curse sections; Sefire treaty curses (futility curses on wife, house, vineyard)",
+"flag": {
+"reason": "Ketiv/qere at 28.30."
+},
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 §42 (lines 428-430) curses that the violator's wife lie in the lap of his enemy and a foreign enemy divide his goods, closely corroborating the futility curses of Deut 28:30-33.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 21-24 contain futility curses (seven mares suckling a colt that is not sated, seven women baking in one oven that is not filled), corroborating the futility-curse form; the specific betrothed-house-vineyard sequence is not in Sefire.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵרַשׂ",
+"gloss": "betroth"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "גָּזַל",
+"gloss": "rob"
+}
+]
+},
+{
+"id": "Deut.28.35a",
+"ref": "Deut.28.35",
+"end": "Deut.28.37",
+"heb": "יוֹלֵךְ יְהוָה אֹתְךָ וְאֶת־מַלְכְּךָ אֲשֶׁר תָּקִים עָלֶיךָ אֶל־גּוֹי אֲשֶׁר לֹא־יָדַעְתָּ … וְעָבַדְתָּ שָּׁם אֱלֹהִים אֲחֵרִים עֵץ וָאָבֶן",
+"gloss": "YHWH will lead you and your king whom you set over you to a nation you have not known … and there you will serve other gods, wood and stone",
+"claim": "Moses states that YHWH will strike Israel with incurable boils from sole to crown, and will lead Israel with the king they set over themselves to an unknown nation, where they will serve gods of wood and stone and become a horror, proverb and byword.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.17.14",
+"type": "callback",
+"note": "king whom you set over you: שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ / מַלְכְּךָ אֲשֶׁר תָּקִים עָלֶיךָ",
+"to": [
+"Deut.17.14a"
+]
+},
+{
+"ref": "Deut.4.28",
+"type": "repetition",
+"note": "וַעֲבַדְתֶּם־שָׁם אֱלֹהִים … עֵץ וָאֶבֶן",
+"to": [
+"Deut.4.25a"
+]
+}
+],
+"metaCandidate": "Neo-Babylonian records of deported Judean king (Jehoiachin ration tablets); Assyrian deportation records",
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian annals record the deportation of defeated kings with their families and peoples, e.g. Sidqa of Ashkelon in Sennacherib's annals, corroborating the practice of carrying a king into exile; the Jehoiachin ration tablets are Babylonian and not part of this witness.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁחִין",
+"gloss": "boil"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "עֵץ",
+"gloss": "wood"
+}
+]
+},
+{
+"id": "Deut.28.38a",
+"ref": "Deut.28.38",
+"end": "Deut.28.44",
+"heb": "זֶרַע רַב תּוֹצִיא הַשָּׂדֶה וּמְעַט תֶּאֱסֹף כִּי יַחְסְלֶנּוּ הָאַרְבֶּה … הַגֵּר אֲשֶׁר בְּקִרְבְּךָ יַעֲלֶה עָלֶיךָ מַעְלָה מָּעְלָה",
+"gloss": "Much seed you will bring out to the field and little you will gather, for the locust will consume it … the sojourner in your midst will rise above you higher and higher",
+"claim": "Moses states that locust, worm, olive drop and cricket will devour Israel's harvests, their children will go into captivity, and the sojourner among them will rise ever higher while they sink, becoming head while they become tail.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"reality",
+"humanity"
+],
+"form": {
+"label": "curse, futility formula",
+"criterion": "paired clauses with כִּי reason clauses naming agents"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"priority": {
+"heb": "הוּא יִהְיֶה לְרֹאשׁ וְאַתָּה תִּהְיֶה לְזָנָב",
+"note": "The text ranks the sojourner above disobedient Israel, inverting 28.13.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.28.13",
+"type": "repetition",
+"note": "inverse לְרֹאשׁ … לְזָנָב; lend/borrow inverse of 28.12",
+"to": [
+"Deut.28.12a"
+]
+}
+],
+"metaCandidate": "Locust plagues in ANE texts; Neo-Assyrian Succession Treaty (Vassal Treaties) of Esarhaddon curse sections; Sefire treaty curses",
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 includes curses of crop failure, famine and loss of produce and children to enemies, corroborating the treaty-curse form; the locust and the reversal of sojourner and native as head and tail are not closely paralleled.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 27-28 curse that for seven years the locust and the worm devour the land, directly corroborating locust and worm as treaty-curse motifs in the eighth century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+},
+{
+"lemma": "שְׁבִי",
+"gloss": "captivity"
+},
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+}
+]
+},
+{
+"id": "Deut.28.45a",
+"ref": "Deut.28.45",
+"end": "Deut.28.48",
+"heb": "כִּי־לֹא שָׁמַעְתָּ בְּקוֹל יְהוָה … וְהָיוּ בְךָ לְאוֹת וּלְמוֹפֵת … תַּחַת אֲשֶׁר לֹא־עָבַדְתָּ אֶת־יְהוָה אֱלֹהֶיךָ בְּשִׂמְחָה וּבְטוּב לֵבָב מֵרֹב כֹּל",
+"gloss": "Because you did not listen to the voice of YHWH … they will be in you a sign and wonder … because you did not serve YHWH your God with joy and gladness of heart from abundance of everything",
+"claim": "Moses states that the curses will pursue Israel until destroyed because they did not obey, will be a sign and wonder on them and their seed for ever, and that because they did not serve YHWH with joy in abundance they will serve their enemies in hunger and nakedness under an iron yoke.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "other",
+"heb": "תַּחַת אֲשֶׁר לֹא־עָבַדְתָּ … בְּשִׂמְחָה",
+"gloss": "because you did not serve … with joy",
+"class": "causal",
+"who": "YHWH (reason given for the curses)"
+}
+],
+"links": [
+{
+"ref": "Deut.28.15",
+"type": "repetition",
+"note": "וּבָאוּ עָלֶיךָ כָּל־הַקְּלָלוֹת הָאֵלֶּה וְהִשִּׂיגוּךָ",
+"to": [
+"Deut.28.15a"
+]
+},
+{
+"ref": "Jer.28.14",
+"type": "repetition",
+"note": "עֹל בַּרְזֶל נָתַתִּי עַל־צַוַּאר",
+"to": [
+"Jer.28.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "שִׂמְחָה",
+"gloss": "joy"
+}
+]
+},
+{
+"id": "Deut.28.49a",
+"ref": "Deut.28.49",
+"end": "Deut.28.52",
+"heb": "יִשָּׂא יְהוָה עָלֶיךָ גּוֹי מֵרָחוֹק מִקְצֵה הָאָרֶץ כַּאֲשֶׁר יִדְאֶה הַנָּשֶׁר גּוֹי אֲשֶׁר לֹא־תִשְׁמַע לְשֹׁנוֹ",
+"gloss": "YHWH will raise against you a nation from far, from the end of the earth, as the eagle swoops, a nation whose tongue you do not understand",
+"claim": "Moses states that YHWH will bring a fierce nation of unknown language from far away, sparing neither old nor young, which will eat Israel's produce and besiege all their cities until their high fortified walls fall.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Jer.5.15",
+"type": "repetition",
+"note": "גּוֹי מִמֶּרְחָק … גּוֹי לֹא־תֵדַע לְשֹׁנוֹ",
+"to": [
+"Jer.5.14a"
+]
+}
+],
+"metaCandidate": "Assyrian and Babylonian siege records and reliefs (e.g. Lachish reliefs)",
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Sennacherib's annals (siege of forty-six fortified Judahite cities, 701 BCE) and the Lachish reliefs depict a foreign imperial army besieging and breaching walled cities, corroborating the practice described; the witness does not establish the text's date or reference.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "נֶשֶׁר",
+"gloss": "eagle"
+},
+{
+"lemma": "לָשׁוֹן",
+"gloss": "language"
+},
+{
+"lemma": "מָצוֹר",
+"gloss": "siege"
+}
+]
+},
+{
+"id": "Deut.28.53a",
+"ref": "Deut.28.53",
+"end": "Deut.28.57",
+"heb": "וְאָכַלְתָּ פְרִי־בִטְנְךָ בְּשַׂר בָּנֶיךָ וּבְנֹתֶיךָ … בְּמָצוֹר וּבְמָצוֹק אֲשֶׁר־יָצִיק לְךָ אֹיְבֶךָ",
+"gloss": "And you will eat the fruit of your womb, the flesh of your sons and daughters … in the siege and distress with which your enemy will distress you",
+"claim": "Moses states that in the siege Israel will eat their own children, and that the most tender man and the most delicate woman will begrudge family members a share of the flesh, the woman eating her afterbirth and children in secret.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Lev.26.29",
+"type": "repetition",
+"note": "וַאֲכַלְתֶּם בְּשַׂר בְּנֵיכֶם",
+"to": [
+"Lev.26.27a"
+]
+},
+{
+"ref": "2Kgs.6.28",
+"type": "fulfillment",
+"note": "siege of Samaria, mothers eating sons (narrated without explicit citation)",
+"to": [
+"2Kgs.6.24a"
+]
+},
+{
+"ref": "Lam.4.10",
+"type": "callback",
+"note": "רַחֲמָנִיּוֹת … בִּשְּׁלוּ יַלְדֵיהֶן",
+"to": [
+"Lam.4.9a"
+]
+}
+],
+"metaCandidate": "Neo-Assyrian Succession Treaty (Vassal Treaties) of Esarhaddon curse sections; Sefire treaty curses (siege cannibalism curses, VTE §§47, 69-71); Ashurbanipal annals on famine in sieges",
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 curses that in famine the violator eat the flesh of his sons and daughters (e.g. §47, with related famine curses later in the text), directly corroborating siege cannibalism as a treaty-curse motif in the seventh century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "silent",
+"note": "The extant Sefire curses include famine and futility curses but no clear siege-cannibalism curse; the closest Aramaic-Assyrian parallels are in Assyrian treaties (SAA 2 2, SAA 2 6); context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+},
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Ashurbanipal's annals (Rassam Cylinder) report that the besieged in Babylon and the starving Arabs ate the flesh of their children, corroborating siege-famine cannibalism as an event reported in seventh-century sources.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פְּרִי בֶטֶן",
+"gloss": "offspring"
+},
+{
+"lemma": "מָצוֹר",
+"gloss": "siege"
+},
+{
+"lemma": "רַךְ",
+"gloss": "tender"
+}
+]
+},
+{
+"id": "Deut.28.58a",
+"ref": "Deut.28.58",
+"end": "Deut.28.61",
+"heb": "אִם־לֹא תִשְׁמֹר לַעֲשׂוֹת אֶת־כָּל־דִּבְרֵי הַתּוֹרָה הַזֹּאת הַכְּתוּבִים בַּסֵּפֶר הַזֶּה לְיִרְאָה אֶת־הַשֵּׁם הַנִּכְבָּד וְהַנּוֹרָא … גַּם כָּל־חֳלִי … אֲשֶׁר לֹא כָתוּב בְּסֵפֶר הַתּוֹרָה הַזֹּאת",
+"gloss": "If you do not keep to do all the words of this torah written in this book, to fear this glorious and fearful name … also every sickness … which is not written in the book of this torah",
+"claim": "Moses states that if Israel does not do all the words of this torah written in this book, fearing the glorious and awesome name YHWH, YHWH will bring extraordinary lasting plagues, all the diseases of Egypt, and even sicknesses not written in the book of this torah.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.7.15",
+"type": "repetition",
+"note": "מַדְוֵי מִצְרַיִם",
+"to": [
+"Deut.7.12a"
+]
+},
+{
+"ref": "Deut.29.20",
+"type": "repetition",
+"note": "הַכְּתוּבָה בְּסֵפֶר הַתּוֹרָה הַזֶּה",
+"to": [
+"Deut.29.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "מַכָּה",
+"gloss": "plague"
+}
+]
+},
+{
+"id": "Deut.28.62a",
+"ref": "Deut.28.62",
+"end": "Deut.28.63",
+"heb": "וְנִשְׁאַרְתֶּם בִּמְתֵי מְעָט תַּחַת אֲשֶׁר הֱיִיתֶם כְּכוֹכְבֵי הַשָּׁמַיִם … כַּאֲשֶׁר־שָׂשׂ יְהוָה עֲלֵיכֶם לְהֵיטִיב … כֵּן יָשִׂישׂ יְהוָה עֲלֵיכֶם לְהַאֲבִיד",
+"gloss": "And you will be left few in number instead of being as the stars of heaven … as YHWH rejoiced over you to do good … so YHWH will rejoice over you to destroy",
+"claim": "Moses states that Israel, once as numerous as the stars, will be left few because they did not obey, and that as YHWH rejoiced to do them good and multiply them, so he will rejoice to destroy them and they will be plucked from the land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־לֹא שָׁמַעְתָּ בְּקוֹל יְהוָה אֱלֹהֶיךָ",
+"gloss": "because you did not listen to the voice of YHWH your God",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.10.22",
+"type": "repetition",
+"note": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב",
+"to": [
+"Deut.10.20a"
+]
+},
+{
+"ref": "Deut.30.9",
+"type": "repetition",
+"note": "inverse: יָשׁוּב יְהוָה לָשׂוּשׂ עָלֶיךָ לְטוֹב",
+"to": [
+"Deut.30.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְעַט",
+"gloss": "few"
+},
+{
+"lemma": "כּוֹכָב",
+"gloss": "star"
+},
+{
+"lemma": "שָׂשׂ",
+"gloss": "rejoice"
+},
+{
+"lemma": "נָסַח",
+"gloss": "tear away"
+}
+]
+},
+{
+"id": "Deut.28.64a",
+"ref": "Deut.28.64",
+"end": "Deut.28.67",
+"heb": "וֶהֱפִיצְךָ יְהוָה בְּכָל־הָעַמִּים מִקְצֵה הָאָרֶץ וְעַד־קְצֵה הָאָרֶץ … בַּבֹּקֶר תֹּאמַר מִי־יִתֵּן עֶרֶב",
+"gloss": "YHWH will scatter you among all peoples from end of the earth to end of the earth … in the morning you will say: would it were evening",
+"claim": "Moses states that YHWH will scatter Israel to the ends of the earth to serve gods of wood and stone, without rest, with a trembling heart and fear day and night, longing for evening at morning and for morning at evening.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.4.27",
+"type": "repetition",
+"note": "וְהֵפִיץ יְהוָה אֶתְכֶם בָּעַמִּים",
+"to": [
+"Deut.4.25a"
+]
+},
+{
+"ref": "Deut.30.3",
+"type": "repetition",
+"note": "inverse: וְקִבֶּצְךָ מִכָּל־הָעַמִּים אֲשֶׁר הֱפִיצְךָ",
+"to": [
+"Deut.30.1a"
+]
+}
+],
+"metaCandidate": "Assyrian and Babylonian deportation policies and records",
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Neo-Assyrian annals document systematic mass deportation and resettlement of conquered populations to distant provinces, corroborating dispersal among the nations as imperial practice; the witness does not bear on the conditional prediction itself.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הֵפִיץ",
+"gloss": "scatter"
+},
+{
+"lemma": "עֵץ",
+"gloss": "wood"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+},
+{
+"lemma": "מָנוֹחַ",
+"gloss": "rest"
+}
+]
+},
+{
+"id": "Deut.28.68a",
+"ref": "Deut.28.68",
+"end": "Deut.28.68",
+"heb": "וֶהֱשִׁיבְךָ יְהוָה מִצְרַיִם בָּאֳנִיּוֹת בַּדֶּרֶךְ אֲשֶׁר אָמַרְתִּי לְךָ לֹא־תֹסִיף עוֹד לִרְאֹתָהּ",
+"gloss": "YHWH will bring you back to Egypt in ships, by the way of which I said to you: you shall not see it again",
+"claim": "Moses states that YHWH will return Israel to Egypt in ships by the way he had said they would never see again, where they will offer themselves as slaves and no one will buy.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "blessing/curse",
+"criterion": "conditional sanctions in second person singular attached to obedience/disobedience"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.17.16",
+"type": "back_reference",
+"note": "לֹא תֹסִפוּן לָשׁוּב בַּדֶּרֶךְ הַזֶּה עוֹד",
+"to": [
+"Deut.17.16a"
+]
+},
+{
+"ref": "Exod.14.13",
+"type": "callback",
+"note": "לֹא תֹסִפוּ לִרְאֹתָם עוֹד",
+"to": [
+"Exod.14.13a"
+]
+}
+],
+"metaCandidate": "Egyptian and Phoenician maritime slave trade; Judean communities in Egypt (Elephantine papyri)",
+"flag": {
+"reason": "Speaker of אָמַרְתִּי ambiguous (Moses or YHWH); 'in ships' with 'by the way' is syntactically odd."
+},
+"meta": [
+{
+"key": "elephantine_papyri",
+"relation": "silent",
+"note": "The Elephantine papyri attest a Judean military colony in Egypt from before Cambyses' conquest (TAD A4.7), showing Judean resettlement in Egypt, but as garrison soldiers rather than as slaves offered for sale; context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Elephantine papyri",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִצְרַיִם",
+"gloss": "Egypt"
+},
+{
+"lemma": "אֳנִיָּה",
+"gloss": "ship"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "Deut.28.69a",
+"ref": "Deut.28.69",
+"end": "Deut.28.69",
+"heb": "אֵלֶּה דִבְרֵי הַבְּרִית אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה לִכְרֹת אֶת־בְּנֵי יִשְׂרָאֵל בְּאֶרֶץ מוֹאָב מִלְּבַד הַבְּרִית אֲשֶׁר־כָּרַת אִתָּם בְּחֹרֵב",
+"gloss": "These are the words of the covenant which YHWH commanded Moses to cut with the sons of Israel in the land of Moab, besides the covenant which he cut with them at Horeb",
+"claim": "The narrator states that these are the words of the covenant YHWH commanded Moses to make with Israel in Moab, in addition to the covenant he made with them at Horeb.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "colophon/heading",
+"criterion": "verbless demonstrative clause אֵלֶּה דִבְרֵי"
+},
+"setting": "land of Moab",
+"links": [
+{
+"ref": "Deut.5.2",
+"type": "back_reference",
+"note": "יְהוָה אֱלֹהֵינוּ כָּרַת עִמָּנוּ בְּרִית בְּחֹרֵב",
+"to": [
+"Deut.5.2a"
+]
+},
+{
+"ref": "Deut.1.1",
+"type": "formula",
+"note": "אֵלֶּה הַדְּבָרִים heading formula",
+"to": [
+"Deut.1.1a"
+]
+}
+],
+"metaCandidate": "Hittite and Neo-Assyrian treaty colophons/headings",
+"flag": {
+"reason": "Whether this verse closes 28 or heads 29 is formally ambiguous (versification differs: English 29.1)."
+},
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties carry titles and colophons identifying the tablet as the treaty concluded by a named king with a named partner, corroborating the form of a heading or colophon designating covenant words; the parallel is of form.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 opens with a heading identifying it as the adê of Esarhaddon concluded with a named ruler and his people concerning Ashurbanipal, corroborating the form of a covenant title.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Deut.29.1a",
+"ref": "Deut.29.1",
+"end": "Deut.29.3",
+"heb": "אַתֶּם רְאִיתֶם אֵת כָּל־אֲשֶׁר עָשָׂה יְהוָה לְעֵינֵיכֶם בְּאֶרֶץ מִצְרַיִם … וְלֹא־נָתַן יְהוָה לָכֶם לֵב לָדַעַת … עַד הַיּוֹם הַזֶּה",
+"gloss": "You have seen all that YHWH did before your eyes in the land of Egypt … yet YHWH did not give you a heart to know … until this day",
+"claim": "Moses tells all Israel that they saw the great trials, signs and wonders YHWH did in Egypt to Pharaoh, his servants and land, yet YHWH had not given them a heart to know, eyes to see or ears to hear until this day.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech, parenesis",
+"criterion": "second-person address inside a speech introduced by a wayyiqtol speech verb"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.34.11",
+"type": "repetition",
+"note": "הָאֹתוֹת וְהַמּוֹפְתִים … לְפַרְעֹה וּלְכָל־עֲבָדָיו וּלְכָל־אַרְצוֹ",
+"to": [
+"Deut.34.10a"
+]
+},
+{
+"ref": "Deut.4.34",
+"type": "repetition",
+"note": "מַסֹּת בְּאֹתֹת וּבְמוֹפְתִים",
+"to": [
+"Deut.4.32a"
+]
+}
+],
+"metaCandidate": "Egyptian records relevant to Israel in Egypt / exodus",
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Deut.29.4a",
+"ref": "Deut.29.4",
+"end": "Deut.29.5",
+"heb": "וָאוֹלֵךְ אֶתְכֶם אַרְבָּעִים שָׁנָה בַּמִּדְבָּר … לֶחֶם לֹא אֲכַלְתֶּם … לְמַעַן תֵּדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "And I led you forty years in the wilderness … bread you did not eat … so that you would know that I am YHWH your God",
+"claim": "Within Moses' speech a first-person voice says 'I led you forty years in the wilderness': clothes and sandals did not wear out, and they ate no bread and drank no wine or strong drink, so that they would know 'I am YHWH your God'.",
+"speaker": {
+"type": "god",
+"name": "YHWH (first person within Moses' speech)",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "YHWH (first person within Moses' speech)",
+"ref": "Deut.34.10",
+"note": "Spoken through Moses, whom the narrator ranks as a prophet without equal."
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "direct speech, parenesis",
+"criterion": "second-person address inside a speech introduced by a wayyiqtol speech verb"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "so that you may know that I am YHWH your God",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.8.4",
+"type": "repetition",
+"note": "שִׂמְלָתְךָ לֹא בָלְתָה מֵעָלֶיךָ",
+"to": [
+"Deut.8.4a"
+]
+},
+{
+"ref": "Exod.6.7",
+"type": "formula",
+"note": "וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"to": [
+"Exod.6.6a"
+]
+}
+],
+"divergence": "Some LXX witnesses read 'he led' (third person) rather than first person (unverified).",
+"flag": {
+"reason": "Speaker shift: first-person 'I led you' and 'I am YHWH' inside Moses' speech with no quotation formula; the speaker could be YHWH speaking through Moses or Moses quoting."
+},
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "שַׂלְמָה",
+"gloss": "garment"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Deut.29.6a",
+"ref": "Deut.29.6",
+"end": "Deut.29.7",
+"heb": "וַיֵּצֵא סִיחֹן מֶלֶךְ־חֶשְׁבּוֹן וְעוֹג מֶלֶךְ־הַבָּשָׁן לִקְרָאתֵנוּ לַמִּלְחָמָה וַנַּכֵּם וַנִּקַּח אֶת־אַרְצָם",
+"gloss": "And Sihon king of Heshbon and Og king of Bashan came out to meet us for war, and we struck them and took their land",
+"claim": "Moses recounts that on reaching this place Sihon of Heshbon and Og of Bashan came out to battle, Israel struck them, took their land and gave it as inheritance to Reuben, Gad and half Manasseh.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical retrospect",
+"criterion": "wayyiqtol chain in first-person plural within speech"
+},
+"setting": "Transjordan",
+"links": [
+{
+"ref": "Deut.2.32",
+"type": "back_reference",
+"note": "וַיֵּצֵא סִיחֹן … לַמִּלְחָמָה",
+"to": [
+"Deut.2.32a"
+]
+},
+{
+"ref": "Deut.3.1",
+"type": "back_reference",
+"note": "וַיֵּצֵא עוֹג מֶלֶךְ־הַבָּשָׁן",
+"to": [
+"Deut.3.1a"
+]
+},
+{
+"ref": "Deut.3.12",
+"type": "back_reference",
+"note": "land given to Reubenite, Gadite and half Manasseh",
+"to": [
+"Deut.3.12a"
+]
+}
+],
+"metaCandidate": "Archaeology of Heshbon (Tell Hesban) and Bashan in Late Bronze/Iron I",
+"meta": [
+{
+"key": "tell_hesban",
+"relation": "complicates",
+"note": "Tell Hesban yielded no Late Bronze occupation (earliest remains Iron I), an absence where Sihon's royal city would be expected; some scholars locate earlier Heshbon elsewhere (e.g. Tall Jalul), and the significance of the absence is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tell Hesban (Heshbon)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Deut.29.8a",
+"ref": "Deut.29.8",
+"end": "Deut.29.8",
+"heb": "וּשְׁמַרְתֶּם אֶת־דִּבְרֵי הַבְּרִית הַזֹּאת וַעֲשִׂיתֶם אֹתָם לְמַעַן תַּשְׂכִּילוּ אֵת כָּל־אֲשֶׁר תַּעֲשׂוּן",
+"gloss": "And keep the words of this covenant and do them, so that you may prosper in all that you do",
+"claim": "Moses commands Israel to keep and do the words of this covenant so that they may act wisely/prosper in all they do.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "direct speech, parenesis",
+"criterion": "second-person address inside a speech introduced by a wayyiqtol speech verb"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תַּשְׂכִּילוּ אֵת כָּל־אֲשֶׁר תַּעֲשׂוּן",
+"gloss": "so that you may succeed in all that you do",
+"class": "purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Josh.1.7",
+"type": "repetition",
+"note": "לְמַעַן תַּשְׂכִּיל בְּכֹל אֲשֶׁר תֵּלֵךְ",
+"to": [
+"Josh.1.7a"
+]
+},
+{
+"ref": "1Kgs.2.3",
+"type": "repetition",
+"note": "לְמַעַן תַּשְׂכִּיל אֵת כָּל־אֲשֶׁר תַּעֲשֶׂה",
+"to": [
+"1Kgs.2.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "הִשְׂכִּיל",
+"gloss": "prosper"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Deut.29.9a",
+"ref": "Deut.29.9",
+"end": "Deut.29.12",
+"heb": "אַתֶּם נִצָּבִים הַיּוֹם כֻּלְּכֶם לִפְנֵי יְהוָה … לְעָבְרְךָ בִּבְרִית יְהוָה … לְמַעַן הָקִים־אֹתְךָ הַיּוֹם לוֹ לְעָם וְהוּא יִהְיֶה־לְּךָ לֵאלֹהִים",
+"gloss": "You are standing today all of you before YHWH … for you to pass into the covenant of YHWH … in order to establish you today as his people and he will be your God",
+"claim": "Moses tells Israel that all of them, from leaders to children, women, sojourners, woodcutters and water-drawers, stand before YHWH to enter his covenant and oath, so that he may establish them as his people and be their God, as he spoke and swore to Abraham, Isaac and Jacob.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"law",
+"humanity"
+],
+"form": {
+"label": "covenant formula",
+"criterion": "covenant terminology (בְּרִית, אָלָה, כרת) in direct address"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הָקִים־אֹתְךָ הַיּוֹם לוֹ לְעָם",
+"gloss": "in order to establish you today as a people for himself",
+"class": "purpose",
+"who": "YHWH (purpose of the covenant-making)"
+}
+],
+"links": [
+{
+"ref": "Gen.17.7",
+"type": "formula",
+"note": "לִהְיוֹת לְךָ לֵאלֹהִים",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Deut.28.9",
+"type": "repetition",
+"note": "יְקִימְךָ יְהוָה לוֹ לְעַם",
+"to": [
+"Deut.28.7a"
+]
+},
+{
+"ref": "Josh.9.21",
+"type": "callback",
+"note": "חֹטְבֵי עֵצִים וְשֹׁאֲבֵי מַיִם",
+"to": [
+"Josh.9.16a"
+]
+}
+],
+"metaCandidate": "Hittite and Neo-Assyrian loyalty oaths (adê) sworn by whole populations",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite texts include oaths and agreements sworn by collective groups, such as the men of Ishmerika (CTH 133) and military oaths for troops, corroborating covenants binding whole populations in the Late Bronze Age.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 binds the vassal ruler together with his sons, officials and 'all the people, great and small', and the Zakutu treaty binds the whole land, corroborating a covenant oath imposed on an entire population in the seventh century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+},
+{
+"lemma": "נִצָּב",
+"gloss": "stand"
+},
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+}
+]
+},
+{
+"id": "Deut.29.13a",
+"ref": "Deut.29.13",
+"end": "Deut.29.14",
+"heb": "וְלֹא אִתְּכֶם לְבַדְּכֶם אָנֹכִי כֹּרֵת אֶת־הַבְּרִית הַזֹּאת … וְאֵת אֲשֶׁר אֵינֶנּוּ פֹּה עִמָּנוּ הַיּוֹם",
+"gloss": "And not with you alone am I cutting this covenant … but also with whoever is not here with us today",
+"claim": "Moses declares that he is making this covenant and oath not only with those present but also with those not present that day.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "covenant formula",
+"criterion": "covenant terminology (בְּרִית, אָלָה, כרת) in direct address"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"metaCandidate": "Treaty clauses binding future descendants (VTE; Sefire I A 1-5)",
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 extends the oath to the vassals' sons and grandsons 'who will be born after the adê' (§1, §25), directly corroborating covenant obligations binding future generations.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 1-5 records the treaty of Bar-Ga'yah with Mati'el, his sons, his grandsons and his offspring, directly corroborating the extension of a treaty to descendants not present.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּרַת",
+"gloss": "cut"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+}
+]
+},
+{
+"id": "Deut.29.15a",
+"ref": "Deut.29.15",
+"end": "Deut.29.17",
+"heb": "כִּי־אַתֶּם יְדַעְתֶּם … וַתִּרְאוּ אֶת־שִׁקּוּצֵיהֶם וְאֵת גִּלֻּלֵיהֶם עֵץ וָאֶבֶן … פֶּן־יֵשׁ בָּכֶם שֹׁרֶשׁ פֹּרֶה רֹאשׁ וְלַעֲנָה",
+"gloss": "For you know … and you saw their detestable things and their idols, wood and stone … lest there be among you a root bearing poison and wormwood",
+"claim": "Moses reminds Israel that they lived in Egypt and passed through nations and saw their idols of wood, stone, silver and gold, and warns lest any man, woman, family or tribe turn its heart from YHWH to serve those gods, a root bearing poison and wormwood.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "direct speech, parenesis",
+"criterion": "second-person address inside a speech introduced by a wayyiqtol speech verb"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יֵשׁ בָּכֶם … פֶּן־יֵשׁ בָּכֶם שֹׁרֶשׁ",
+"gloss": "lest there be among you … lest there be among you a root",
+"class": "negative_purpose",
+"who": "Moses (motive of the covenant warning)"
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁקּוּץ",
+"gloss": "detested thing"
+},
+{
+"lemma": "גִּלּוּלִים",
+"gloss": "idols"
+},
+{
+"lemma": "שֹׁרֶשׁ",
+"gloss": "root"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "poison"
+}
+]
+},
+{
+"id": "Deut.29.18a",
+"ref": "Deut.29.18",
+"end": "Deut.29.20",
+"heb": "וְהִתְבָּרֵךְ בִּלְבָבוֹ לֵאמֹר שָׁלוֹם יִהְיֶה־לִּי … לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה לֹא־יֹאבֶה יְהוָה סְלֹחַ לוֹ … כָּל־הָאָלָה הַכְּתוּבָה בַּסֵּפֶר הַזֶּה",
+"gloss": "And he blesses himself in his heart saying: I shall have peace … to sweep away the watered with the thirsty; YHWH will not be willing to forgive him … all the oath written in this book",
+"claim": "Moses warns that if one hearing the curse blesses himself, saying he will have peace though he walks in the stubbornness of his heart, YHWH will not forgive him; YHWH's anger will smoke against him, every curse written in this book will rest on him, and YHWH will blot out his name and single him out for evil according to the covenant curses written in this book of the torah.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "direct speech, parenesis",
+"criterion": "second-person address inside a speech introduced by a wayyiqtol speech verb"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה",
+"gloss": "with the result of sweeping away the watered together with the dry",
+"class": "result",
+"who": "the self-blessing man (consequence of his attitude, not his intention)"
+}
+],
+"links": [
+{
+"ref": "Deut.28.61",
+"type": "repetition",
+"note": "כָּתוּב בְּסֵפֶר הַתּוֹרָה הַזֹּאת",
+"to": [
+"Deut.28.58a"
+]
+},
+{
+"ref": "Deut.9.14",
+"type": "repetition",
+"note": "וְאֶמְחֶה אֶת־שְׁמָם מִתַּחַת הַשָּׁמָיִם",
+"to": [
+"Deut.9.12a"
+]
+}
+],
+"flag": {
+"reason": "לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה is an obscure idiom; classification as result (rather than purpose of the speaker) and the referents of 'watered' and 'thirsty' are uncertain. Also הַכְּתוּבָה (fem.) with סֵפֶר הַתּוֹרָה הַזֶּה at 29.20 shows gender discord."
+},
+"keyTerms": [
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "שְׁרִירוּת",
+"gloss": "stubbornness"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "סָלַח",
+"gloss": "forgive"
+}
+]
+},
+{
+"id": "Deut.29.21a",
+"ref": "Deut.29.21",
+"end": "Deut.29.27",
+"heb": "וְאָמְרוּ כָּל־הַגּוֹיִם עַל־מֶה עָשָׂה יְהוָה כָּכָה לָאָרֶץ הַזֹּאת … וְאָמְרוּ עַל אֲשֶׁר עָזְבוּ אֶת־בְּרִית יְהוָה … וַיִּתְּשֵׁם יְהוָה מֵעַל אַדְמָתָם … כַּיּוֹם הַזֶּה",
+"gloss": "And all the nations will say: For what has YHWH done thus to this land? … and they will say: Because they forsook the covenant of YHWH … and YHWH uprooted them from their land … as at this day",
+"claim": "Moses foretells that a later generation and foreigners will see the land burned with brimstone and salt like Sodom, Gomorrah, Admah and Zeboiim, will ask why YHWH did this, and will answer that it was because they forsook YHWH's covenant made at the exodus and served other gods, so YHWH brought on the land all the curse written in this book and uprooted them to another land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "predictive dialogue",
+"criterion": "weqatal future with embedded question-and-answer"
+},
+"setting": "future devastated land",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל אֲשֶׁר עָזְבוּ אֶת־בְּרִית יְהוָה",
+"gloss": "because they forsook the covenant of YHWH",
+"class": "causal",
+"who": "YHWH (reason for devastation as stated by the nations in Moses' forecast)"
+}
+],
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "גָּפְרִית … סְדֹם וַעֲמֹרָה; וַיַּהֲפֹךְ",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "1Kgs.9.8",
+"type": "repetition",
+"note": "עַל־מֶה עָשָׂה יְהוָה כָּכָה לָאָרֶץ הַזֹּאת … עַל אֲשֶׁר עָזְבוּ",
+"to": [
+"1Kgs.9.8a"
+]
+},
+{
+"ref": "Jer.22.8",
+"type": "repetition",
+"note": "עַל־מֶה עָשָׂה יְהוָה כָּכָה … עַל אֲשֶׁר עָזְבוּ אֶת־בְּרִית יְהוָה",
+"to": [
+"Jer.22.6a"
+]
+}
+],
+"divergence": "Qere צְבוֹיִם for ketiv וצביים (Masoretic note).",
+"metaCandidate": "Assyrian annals' formula of nations asking why a land was destroyed (Ashurbanipal, Rassam Cylinder IX 68-72); salt-sowing of conquered cities; Dead Sea region geology",
+"flag": {
+"reason": "כַּיּוֹם הַזֶּה at 29.27 places the speaker's vantage after the exile; the boundary between the nations' quoted answer and Moses' voice is unclear."
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "corroborates",
+"note": "Ashurbanipal's Rassam Cylinder (ix 68-72) reports that the Arabs asked one another why such evil had befallen Arabia and answered that it was because they had not kept the great oaths of Ashur, and Ashurbanipal claims to have sown salt over the fields of Elam, closely corroborating both the question-and-answer formula and salt-sowing as a punishment; Sodom and Gomorrah are not involved.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּפְרִית",
+"gloss": "brimstone"
+},
+{
+"lemma": "מֶלַח",
+"gloss": "salt"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Deut.29.28a",
+"ref": "Deut.29.28",
+"end": "Deut.29.28",
+"heb": "הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ עַד־עוֹלָם לַעֲשׂוֹת אֶת־כָּל־דִּבְרֵי הַתּוֹרָה הַזֹּאת",
+"gloss": "The hidden things belong to YHWH our God and the revealed things to us and to our sons for ever, to do all the words of this torah",
+"claim": "Moses states that the hidden things belong to YHWH and the revealed things belong to Israel and their descendants for ever, in order to do all the words of this torah.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "aphorism",
+"criterion": "verbless antithetical bicolon"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"divergence": "Puncta extraordinaria over לנו ולבנינו and the ע of עד in the Masoretic text.",
+"flag": {
+"reason": "Masoretic extraordinary dots over לָנוּ וּלְבָנֵינוּ; purpose of the dots unknown."
+},
+"keyTerms": [
+{
+"lemma": "נִסְתָּר",
+"gloss": "hidden thing"
+},
+{
+"lemma": "נִגְלָה",
+"gloss": "revealed thing"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Deut.30.1a",
+"ref": "Deut.30.1",
+"end": "Deut.30.5",
+"heb": "וַהֲשֵׁבֹתָ אֶל־לְבָבֶךָ … וְשַׁבְתָּ עַד־יְהוָה … וְשָׁב יְהוָה אֱלֹהֶיךָ אֶת־שְׁבוּתְךָ וְרִחֲמֶךָ וְשָׁב וְקִבֶּצְךָ … וְהֵיטִבְךָ וְהִרְבְּךָ מֵאֲבֹתֶיךָ",
+"gloss": "And you will bring it back to your heart … and return to YHWH … and YHWH your God will restore your fortunes and have compassion on you and gather you … and do you good and multiply you more than your fathers",
+"claim": "Moses states that when blessing and curse have come and Israel, among the nations, takes it to heart and returns to YHWH with all heart and soul, YHWH will restore their fortunes, have compassion, gather them even from the end of the heavens, bring them into the land, and make them more prosperous and numerous than their fathers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "conditional promise",
+"criterion": "וְהָיָה כִי temporal protasis followed by weqatal apodosis"
+},
+"setting": "future dispersion",
+"priority": {
+"heb": "וְהִרְבְּךָ מֵאֲבֹתֶיךָ",
+"note": "The text says restored Israel will be multiplied more than their fathers.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.4.29",
+"type": "repetition",
+"note": "return and seeking בְּכָל־לְבָבְךָ וּבְכָל־נַפְשֶׁךָ",
+"to": [
+"Deut.4.29a"
+]
+},
+{
+"ref": "Neh.1.9",
+"type": "quotation",
+"note": "אִם־יִהְיֶה נִדַּחֲכֶם בִּקְצֵה הַשָּׁמַיִם מִשָּׁם אֲקַבְּצֵם",
+"to": [
+"Neh.1.8a"
+]
+},
+{
+"ref": "Deut.28.64",
+"type": "repetition",
+"note": "inverse of הֱפִיצְךָ",
+"to": [
+"Deut.28.64a"
+]
+}
+],
+"metaCandidate": "Persian-period return documents (Cyrus Cylinder) as bearing on restoration",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "שְׁבוּת",
+"gloss": "captivity"
+},
+{
+"lemma": "רִחַם",
+"gloss": "have compassion"
+}
+]
+},
+{
+"id": "Deut.30.6a",
+"ref": "Deut.30.6",
+"end": "Deut.30.6",
+"heb": "וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ וְאֶת־לְבַב זַרְעֶךָ לְאַהֲבָה אֶת־יְהוָה … לְמַעַן חַיֶּיךָ",
+"gloss": "And YHWH your God will circumcise your heart and the heart of your seed to love YHWH … for the sake of your life",
+"claim": "Moses states that YHWH will circumcise the heart of Israel and their descendants to love him with all heart and soul, for the sake of their life.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "conditional promise",
+"criterion": "weqatal apodosis continuing 30.1-5"
+},
+"setting": "future restoration",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן חַיֶּיךָ",
+"gloss": "for the sake of your life / so that you may live",
+"class": "purpose",
+"who": "YHWH (aim of his act for Israel)"
+}
+],
+"links": [
+{
+"ref": "Deut.10.16",
+"type": "repetition",
+"note": "וּמַלְתֶּם אֵת עָרְלַת לְבַבְכֶם (there commanded of Israel, here done by YHWH)",
+"to": [
+"Deut.10.16a"
+]
+},
+{
+"ref": "Deut.6.5",
+"type": "repetition",
+"note": "לְאַהֲבָה … בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ",
+"to": [
+"Deut.6.5a"
+]
+}
+],
+"flag": {
+"reason": "לְמַעַן חַיֶּיךָ with a noun (not a finite verb): may be 'for the sake of your life' (causal-benefactive) or 'so that you live' (purpose)."
+},
+"keyTerms": [
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "חַיִּים",
+"gloss": "life"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.30.6a -> Deut.6.5: לְאַהֲבָה"
+]
+},
+{
+"id": "Deut.30.7a",
+"ref": "Deut.30.7",
+"end": "Deut.30.10",
+"heb": "וְנָתַן יְהוָה … אֵת כָּל־הָאָלוֹת הָאֵלֶּה עַל־אֹיְבֶיךָ … כִּי יָשׁוּב יְהוָה לָשׂוּשׂ עָלֶיךָ לְטוֹב … הַכְּתוּבָה בְּסֵפֶר הַתּוֹרָה הַזֶּה",
+"gloss": "And YHWH will put all these curses on your enemies … for YHWH will again rejoice over you for good … written in the book of this torah",
+"claim": "Moses states that YHWH will turn the curses onto Israel's enemies, and Israel will obey again; YHWH will make them abound, for he will again rejoice over them for good as over their fathers, when they obey the commandments written in the book of this torah and return with all heart and soul.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "conditional promise",
+"criterion": "weqatal apodosis with כִּי conditional clauses"
+},
+"setting": "future restoration",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי יָשׁוּב יְהוָה לָשׂוּשׂ עָלֶיךָ לְטוֹב",
+"gloss": "for YHWH will again rejoice over you for good",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.28.63",
+"type": "repetition",
+"note": "inverse: כַּאֲשֶׁר־שָׂשׂ … כֵּן יָשִׂישׂ",
+"to": [
+"Deut.28.62a"
+]
+},
+{
+"ref": "Deut.28.11",
+"type": "repetition",
+"note": "וְהוֹתִרְךָ יְהוָה לְטוֹבָה בִּפְרִי בִטְנְךָ",
+"to": [
+"Deut.28.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "אֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "שׂוּשׂ",
+"gloss": "rejoice"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+}
+]
+},
+{
+"id": "Deut.30.11a",
+"ref": "Deut.30.11",
+"end": "Deut.30.14",
+"heb": "כִּי הַמִּצְוָה הַזֹּאת … לֹא־נִפְלֵאת הִוא מִמְּךָ וְלֹא רְחֹקָה הִוא לֹא בַשָּׁמַיִם הִוא … כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ",
+"gloss": "For this commandment … is not too wondrous for you nor far; it is not in the heavens … for the word is very near you, in your mouth and in your heart, to do it",
+"claim": "Moses states that this commandment is not too hard or far away, not in the heavens nor beyond the sea requiring someone to fetch it, but the word is very near, in their mouth and heart, to do it.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"law",
+"humanity"
+],
+"form": {
+"label": "direct speech, argument",
+"criterion": "verbless predications with negated alternatives and quoted hypothetical questions"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "נִפְלָא",
+"gloss": "too hard"
+},
+{
+"lemma": "קָרוֹב",
+"gloss": "near"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+}
+]
+},
+{
+"id": "Deut.30.15a",
+"ref": "Deut.30.15",
+"end": "Deut.30.18",
+"heb": "רְאֵה נָתַתִּי לְפָנֶיךָ הַיּוֹם אֶת־הַחַיִּים וְאֶת־הַטּוֹב וְאֶת־הַמָּוֶת וְאֶת־הָרָע … הִגַּדְתִּי לָכֶם הַיּוֹם כִּי אָבֹד תֹּאבֵדוּן",
+"gloss": "See, I have set before you today life and good, death and evil … I declare to you today that you will surely perish",
+"claim": "Moses states that he has set before Israel life and good, death and evil: loving YHWH and keeping his commandments brings life, increase and blessing in the land; turning to worship other gods brings certain destruction and short days in the land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "covenant alternatives",
+"criterion": "perfect of declaration נָתַתִּי / הִגַּדְתִּי with conditional sequences"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.11.26",
+"type": "repetition",
+"note": "רְאֵה אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה",
+"to": [
+"Deut.11.26a"
+]
+},
+{
+"ref": "Deut.4.26",
+"type": "repetition",
+"note": "כִּי־אָבֹד תֹּאבֵדוּן … לֹא־תַאֲרִיכֻן יָמִים",
+"to": [
+"Deut.4.25a"
+]
+}
+],
+"divergence": "LXX reportedly has a longer text in 30.16 opening with 'If you hear the commandments of YHWH your God' (unverified).",
+"flag": {
+"reason": "30.16 begins with relative אֲשֶׁר without an expressed conditional protasis; a protasis may be lost (cf. LXX)."
+},
+"keyTerms": [
+{
+"lemma": "חַיִּים",
+"gloss": "life"
+},
+{
+"lemma": "מָוֶת",
+"gloss": "death"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Deut.30.19a",
+"ref": "Deut.30.19",
+"end": "Deut.30.20",
+"heb": "הַעִידֹתִי בָכֶם הַיּוֹם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ … וּבָחַרְתָּ בַּחַיִּים לְמַעַן תִּחְיֶה אַתָּה וְזַרְעֶךָ … כִּי הוּא חַיֶּיךָ וְאֹרֶךְ יָמֶיךָ",
+"gloss": "I call heaven and earth to witness against you today … and choose life so that you and your seed may live … for he is your life and the length of your days",
+"claim": "Moses calls heaven and earth as witnesses that he has set life and death, blessing and curse before Israel, and urges them to choose life so that they and their descendants may live, loving and cleaving to YHWH, for he is their life and length of days in the land sworn to Abraham, Isaac and Jacob.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_nature",
+"law",
+"the_text"
+],
+"form": {
+"label": "covenant witness formula",
+"criterion": "הַעִידֹתִי + heaven and earth, imperative-like weqatal"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּחְיֶה אַתָּה וְזַרְעֶךָ",
+"gloss": "so that you may live, you and your seed",
+"class": "purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Deut.4.26",
+"type": "repetition",
+"note": "הַעִידֹתִי בָכֶם הַיּוֹם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Deut.4.25a"
+]
+},
+{
+"ref": "Deut.31.28",
+"type": "repetition",
+"note": "וְאָעִידָה בָּם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Deut.31.27a"
+]
+}
+],
+"metaCandidate": "Hittite and Aramaic treaty witness lists including heaven and earth (e.g. Sefire I A 11-12)",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaty witness lists (e.g. CTH 51, CTH 62) close with heaven and earth among the divine witnesses, corroborating the invocation of heaven and earth as treaty witnesses.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "sefire_treaties",
+"relation": "corroborates",
+"note": "Sefire I A 11-12 names heaven and earth among the treaty witnesses, directly corroborating the form in an eighth-century Aramaic treaty.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sefire treaty stelae",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הֵעִיד",
+"gloss": "call to witness"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "חַיִּים",
+"gloss": "life"
+},
+{
+"lemma": "קְלָלָה",
+"gloss": "curse"
+}
+]
+},
+{
+"id": "Deut.31.1a",
+"ref": "Deut.31.1",
+"end": "Deut.31.2",
+"heb": "וַיֵּלֶךְ מֹשֶׁה וַיְדַבֵּר … בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה אָנֹכִי הַיּוֹם לֹא־אוּכַל עוֹד לָצֵאת וְלָבוֹא וַיהוָה אָמַר אֵלַי לֹא תַעֲבֹר אֶת־הַיַּרְדֵּן הַזֶּה",
+"gloss": "And Moses went and spoke … I am a hundred and twenty years old today; I can no longer go out and come in, and YHWH said to me: You shall not cross this Jordan",
+"claim": "The narrator states that Moses spoke these words to all Israel; Moses says he is 120 years old, can no longer go out and come in, and that YHWH told him he would not cross the Jordan.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol introduction followed by first-person verbless clause"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.3.27",
+"type": "back_reference",
+"note": "כִּי־לֹא תַעֲבֹר אֶת־הַיַּרְדֵּן הַזֶּה",
+"to": [
+"Deut.3.26a"
+]
+},
+{
+"ref": "Deut.34.7",
+"type": "repetition",
+"note": "בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה",
+"to": [
+"Deut.34.7a"
+]
+}
+],
+"divergence": "4QDeut(b) and LXX reportedly read וַיְכַל מֹשֶׁה לְדַבֵּר ('Moses finished speaking') for וַיֵּלֶךְ מֹשֶׁה וַיְדַבֵּר (unverified).",
+"flag": {
+"reason": "Textual divergence at 31.1; MT 'went' lacks a stated destination."
+},
+"keyTerms": [
+{
+"lemma": "שָׁנָה",
+"gloss": "year"
+},
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "עָבַר",
+"gloss": "cross"
+}
+]
+},
+{
+"id": "Deut.31.3a",
+"ref": "Deut.31.3",
+"end": "Deut.31.6",
+"heb": "יְהוָה אֱלֹהֶיךָ הוּא עֹבֵר לְפָנֶיךָ … יְהוֹשֻׁעַ הוּא עֹבֵר לְפָנֶיךָ כַּאֲשֶׁר דִּבֶּר יְהוָה … חִזְקוּ וְאִמְצוּ … כִּי יְהוָה אֱלֹהֶיךָ הוּא הַהֹלֵךְ עִמָּךְ לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ",
+"gloss": "YHWH your God, he crosses before you … Joshua, he crosses before you, as YHWH spoke … Be strong and courageous … for YHWH your God is the one going with you; he will not fail you nor forsake you",
+"claim": "Moses tells Israel that YHWH will cross before them and destroy the nations as he did Sihon and Og, that Joshua will cross before them as YHWH said, and that they must be strong and not fear, because YHWH goes with them and will not fail or forsake them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "direct speech, encouragement",
+"criterion": "participial predications, imperatives with כִּי motive clause"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי יְהוָה אֱלֹהֶיךָ הוּא הַהֹלֵךְ עִמָּךְ",
+"gloss": "because YHWH your God is the one who goes with you",
+"class": "causal",
+"who": "Moses (ground for the exhortation)"
+}
+],
+"links": [
+{
+"ref": "Deut.3.28",
+"type": "back_reference",
+"note": "וְהוּא יַעֲבֹר לִפְנֵי הָעָם הַזֶּה (Joshua)",
+"to": [
+"Deut.3.26a"
+]
+},
+{
+"ref": "Deut.9.3",
+"type": "repetition",
+"note": "הוּא־הָעֹבֵר לְפָנֶיךָ … הוּא יַשְׁמִידֵם",
+"to": [
+"Deut.9.1a"
+]
+},
+{
+"ref": "Josh.1.5",
+"type": "repetition",
+"note": "לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ",
+"to": [
+"Josh.1.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָבַר",
+"gloss": "cross"
+},
+{
+"lemma": "הִשְׁמִיד",
+"gloss": "destroy"
+},
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+}
+]
+},
+{
+"id": "Deut.31.7a",
+"ref": "Deut.31.7",
+"end": "Deut.31.8",
+"heb": "וַיִּקְרָא מֹשֶׁה לִיהוֹשֻׁעַ … חֲזַק וֶאֱמָץ כִּי אַתָּה תָּבוֹא אֶת־הָעָם הַזֶּה אֶל־הָאָרֶץ … וַיהוָה הוּא הַהֹלֵךְ לְפָנֶיךָ",
+"gloss": "And Moses called Joshua … Be strong and courageous, for you will go with this people into the land … and YHWH is the one going before you",
+"claim": "The narrator states that Moses called Joshua before all Israel and told him to be strong, for he would bring the people into the sworn land and apportion it, and that YHWH would go before him and be with him and not forsake him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Joshua, before all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with commissioning speech",
+"criterion": "wayyiqtol + imperative encouragement formula חֲזַק וֶאֱמָץ"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Josh.1.6",
+"type": "repetition",
+"note": "חֲזַק וֶאֱמָץ כִּי אַתָּה תַּנְחִיל אֶת־הָעָם הַזֶּה",
+"to": [
+"Josh.1.6a"
+]
+},
+{
+"ref": "Deut.1.38",
+"type": "back_reference",
+"note": "הוּא יַנְחִלֶנָּה אֶת־יִשְׂרָאֵל",
+"to": [
+"Deut.1.37a"
+]
+}
+],
+"divergence": "SP and some witnesses read תָּבִיא ('you will bring') for תָּבוֹא (unverified); cf. 31.23.",
+"keyTerms": [
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+},
+{
+"lemma": "אָמֵץ",
+"gloss": "be bold"
+},
+{
+"lemma": "נָחַל",
+"gloss": "cause to inherit"
+}
+]
+},
+{
+"id": "Deut.31.9a",
+"ref": "Deut.31.9",
+"end": "Deut.31.9",
+"heb": "וַיִּכְתֹּב מֹשֶׁה אֶת־הַתּוֹרָה הַזֹּאת וַיִּתְּנָהּ אֶל־הַכֹּהֲנִים בְּנֵי לֵוִי … וְאֶל־כָּל־זִקְנֵי יִשְׂרָאֵל",
+"gloss": "And Moses wrote this torah and gave it to the priests the sons of Levi … and to all the elders of Israel",
+"claim": "The narrator states that Moses wrote this torah and gave it to the Levitical priests who carry the ark of YHWH's covenant and to all the elders of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.31.24",
+"type": "repetition",
+"note": "Moses writing the torah",
+"to": [
+"Deut.31.24a"
+]
+},
+{
+"ref": "Deut.17.18",
+"type": "callback",
+"note": "כָּתַב … אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת … מִלִּפְנֵי הַכֹּהֲנִים הַלְוִיִּם",
+"to": [
+"Deut.17.18a"
+]
+}
+],
+"metaCandidate": "ANE practice of writing and depositing treaty texts",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+}
+]
+},
+{
+"id": "Deut.31.10a",
+"ref": "Deut.31.10",
+"end": "Deut.31.13",
+"heb": "מִקֵּץ שֶׁבַע שָׁנִים … בְּחַג הַסֻּכּוֹת … תִּקְרָא אֶת־הַתּוֹרָה הַזֹּאת נֶגֶד כָּל־יִשְׂרָאֵל … לְמַעַן יִשְׁמְעוּ וּלְמַעַן יִלְמְדוּ וְיָרְאוּ אֶת־יְהוָה",
+"gloss": "At the end of seven years … at the feast of booths … you shall read this torah before all Israel … so that they may hear and so that they may learn and fear YHWH",
+"claim": "Moses commands the priests and elders that every seventh year, in the release year at the feast of booths, they read this torah before all Israel at the chosen place, assembling men, women, children and sojourners, so that they hear, learn, fear YHWH and do all its words, and so that their children who have not known may learn to fear YHWH all their days in the land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the priests and elders",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "temporal setting + yiqtol/imperative commands with purpose clauses"
+},
+"setting": "future land, the place YHWH chooses",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִשְׁמְעוּ וּלְמַעַן יִלְמְדוּ וְיָרְאוּ אֶת־יְהוָה … וְשָׁמְרוּ לַעֲשׂוֹת",
+"gloss": "so that they may hear and so that they may learn, and fear YHWH … and keep to do",
+"class": "purpose",
+"who": "Moses / the community (aim of the public reading); two lema'an clauses in 31.12"
+}
+],
+"links": [
+{
+"ref": "Deut.15.1",
+"type": "back_reference",
+"note": "שְׁמִטָּה at the end of seven years: מִקֵּץ שֶׁבַע־שָׁנִים",
+"to": [
+"Deut.15.1a"
+]
+},
+{
+"ref": "Neh.8.18",
+"type": "fulfillment",
+"note": "reading the torah during סֻכּוֹת",
+"to": [
+"Neh.8.16a"
+]
+},
+{
+"ref": "Deut.4.10",
+"type": "repetition",
+"note": "יִלְמְדוּן לְיִרְאָה אֹתִי כָּל־הַיָּמִים",
+"to": [
+"Deut.4.9a"
+]
+}
+],
+"metaCandidate": "Hittite treaty clauses requiring periodic public reading of the treaty (e.g. Suppiluliuma–Shattiwaza)",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Several Hittite treaties require periodic public reading, e.g. the treaties with Kupanta-Kurunta (CTH 68) and Alaksandu of Wilusa (CTH 76) prescribe reading three times a year, and the Suppiluliuma-Shattiwaza treaty (CTH 51) requires repeated reading before the vassal and his land, directly corroborating the practice of periodic public recitation of a treaty text.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁמִטָּה",
+"gloss": "release"
+},
+{
+"lemma": "סֻכָּה",
+"gloss": "booth"
+},
+{
+"lemma": "קָרָא",
+"gloss": "read"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Deut.31.14a",
+"ref": "Deut.31.14",
+"end": "Deut.31.15",
+"heb": "הֵן קָרְבוּ יָמֶיךָ לָמוּת קְרָא אֶת־יְהוֹשֻׁעַ … וַיֵּרָא יְהוָה בָּאֹהֶל בְּעַמּוּד עָנָן",
+"gloss": "Behold, your days approach to die; call Joshua … and YHWH appeared in the tent in a pillar of cloud",
+"claim": "YHWH tells Moses his death is near and to bring Joshua to the tent of meeting to be commissioned; the narrator states that they went and YHWH appeared in the tent in a pillar of cloud standing at its entrance.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with divine speech",
+"criterion": "wayyiqtol chain with embedded imperatives; theophany report"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Exod.33.9",
+"type": "repetition",
+"note": "עַמּוּד הֶעָנָן … פֶּתַח הָאֹהֶל",
+"to": [
+"Exod.33.8a"
+]
+},
+{
+"ref": "Num.12.5",
+"type": "repetition",
+"note": "בְּעַמּוּד עָנָן … פֶּתַח הָאֹהֶל",
+"to": [
+"Num.12.4a"
+]
+}
+],
+"flag": {
+"reason": "Speaker field covers divine speech and narrator's report of the theophany in one entry."
+},
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "צָוָה",
+"gloss": "commission"
+},
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+}
+]
+},
+{
+"id": "Deut.31.16a",
+"ref": "Deut.31.16",
+"end": "Deut.31.18",
+"heb": "הִנְּךָ שֹׁכֵב עִם־אֲבֹתֶיךָ וְקָם הָעָם הַזֶּה וְזָנָה … וַעֲזָבַנִי וְהֵפֵר אֶת־בְּרִיתִי … וְאָנֹכִי הַסְתֵּר אַסְתִּיר פָּנַי … עַל כָּל־הָרָעָה אֲשֶׁר עָשָׂה",
+"gloss": "Behold, you are lying with your fathers, and this people will rise and whore … and forsake me and break my covenant … and I will surely hide my face … because of all the evil which it did",
+"claim": "YHWH tells Moses that after his death the people will go after foreign gods, forsake him and break his covenant; his anger will burn, he will forsake them and hide his face, and they will say these evils came because their God is not among them; YHWH says he will hide his face because of all the evil they did in turning to other gods.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine oracle (prediction)",
+"criterion": "participle הִנְּךָ שֹׁכֵב + weqatal future sequence in first-person divine speech"
+},
+"setting": "tent of meeting",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל כָּל־הָרָעָה אֲשֶׁר עָשָׂה כִּי פָנָה אֶל־אֱלֹהִים אֲחֵרִים",
+"gloss": "because of all the evil it did, for it turned to other gods",
+"class": "causal",
+"who": "YHWH (reason for hiding his face)"
+}
+],
+"links": [
+{
+"ref": "Deut.32.20",
+"type": "repetition",
+"note": "אַסְתִּירָה פָנַי מֵהֶם",
+"to": [
+"Deut.32.19a"
+]
+},
+{
+"ref": "Judg.2.12",
+"type": "fulfillment",
+"note": "וַיַּעַזְבוּ אֶת־יְהוָה … וַיֵּלְכוּ אַחֲרֵי אֱלֹהִים אֲחֵרִים (no explicit citation)",
+"to": [
+"Judg.2.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָנָה",
+"gloss": "whore"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "הִסְתִּיר פָּנִים",
+"gloss": "hide face"
+}
+]
+},
+{
+"id": "Deut.31.19a",
+"ref": "Deut.31.19",
+"end": "Deut.31.21",
+"heb": "כִּתְבוּ לָכֶם אֶת־הַשִּׁירָה הַזֹּאת … לְמַעַן תִּהְיֶה־לִּי הַשִּׁירָה הַזֹּאת לְעֵד בִּבְנֵי יִשְׂרָאֵל … כִּי לֹא תִשָּׁכַח מִפִּי זַרְעוֹ כִּי יָדַעְתִּי אֶת־יִצְרוֹ",
+"gloss": "Write for yourselves this song … so that this song may be for me a witness against the sons of Israel … for it will not be forgotten from the mouth of his seed, for I know his inclination",
+"claim": "YHWH commands Moses and Joshua to write this song and teach it to Israel so that it will be his witness against them; when, after being brought into the land and growing fat, they turn to other gods and evils befall them, the song will testify, for it will not be forgotten from their descendants' mouths, since YHWH knows their inclination already now.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (and Joshua; plural imperative)",
+"subject": [
+"the_text",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine command and prediction",
+"criterion": "plural imperatives with lema'an clause, then כִּי-motivated future sequence"
+},
+"setting": "tent of meeting",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּהְיֶה־לִּי הַשִּׁירָה הַזֹּאת לְעֵד בִּבְנֵי יִשְׂרָאֵל",
+"gloss": "so that this song may be for me a witness against the sons of Israel",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.31.26",
+"type": "repetition",
+"note": "לְעֵד: the book also a witness",
+"to": [
+"Deut.31.24a"
+]
+},
+{
+"ref": "Deut.32.15",
+"type": "fulfillment",
+"note": "וַיִּשְׁמַן … שָׁמַנְתָּ within the song echoes וְאָכַל וְשָׂבַע וְדָשֵׁן",
+"to": [
+"Deut.32.15a"
+]
+},
+{
+"ref": "Gen.6.5",
+"type": "callback",
+"note": "יֵצֶר of humans known to God",
+"to": [
+"Gen.6.5a"
+]
+}
+],
+"flag": {
+"reason": "Plural imperative כִּתְבוּ addresses more than Moses, presumably Moses and Joshua (cf. 31.14, 32.44), but the addressees are not named."
+},
+"keyTerms": [
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "לִמֵּד",
+"gloss": "teach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.31.19a -> Deut.32.15: וְאָכַל וְשָׂבַע וְדָשֵׁן"
+]
+},
+{
+"id": "Deut.31.22a",
+"ref": "Deut.31.22",
+"end": "Deut.31.22",
+"heb": "וַיִּכְתֹּב מֹשֶׁה אֶת־הַשִּׁירָה הַזֹּאת בַּיּוֹם הַהוּא וַיְלַמְּדָהּ אֶת־בְּנֵי יִשְׂרָאֵל",
+"gloss": "And Moses wrote this song on that day and taught it to the sons of Israel",
+"claim": "The narrator states that Moses wrote the song that day and taught it to Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.31.19",
+"type": "fulfillment",
+"note": "כִּתְבוּ … וְלַמְּדָהּ → וַיִּכְתֹּב … וַיְלַמְּדָהּ",
+"to": [
+"Deut.31.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "לִמֵּד",
+"gloss": "teach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.31.22a -> Deut.31.19: וַיִּכְתֹּב",
+"link_words_not_in_target: Deut.31.22a -> Deut.31.19: וַיְלַמְּדָהּ"
+]
+},
+{
+"id": "Deut.31.23a",
+"ref": "Deut.31.23",
+"end": "Deut.31.23",
+"heb": "וַיְצַו אֶת־יְהוֹשֻׁעַ בִּן־נוּן וַיֹּאמֶר חֲזַק וֶאֱמָץ כִּי אַתָּה תָּבִיא אֶת־בְּנֵי יִשְׂרָאֵל אֶל־הָאָרֶץ אֲשֶׁר־נִשְׁבַּעְתִּי לָהֶם וְאָנֹכִי אֶהְיֶה עִמָּךְ",
+"gloss": "And he commanded Joshua son of Nun and said: Be strong and courageous, for you will bring the sons of Israel into the land which I swore to them, and I will be with you",
+"claim": "The narrator states that he (by the first-person 'I swore', YHWH) commissioned Joshua, telling him to be strong because he will bring Israel into the land sworn to them, and 'I will be with you'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Joshua",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "commissioning",
+"criterion": "wayyiqtol + חֲזַק וֶאֱמָץ formula with כִּי motive"
+},
+"setting": "tent of meeting",
+"links": [
+{
+"ref": "Deut.31.7",
+"type": "repetition",
+"note": "חֲזַק וֶאֱמָץ כִּי אַתָּה",
+"to": [
+"Deut.31.7a"
+]
+},
+{
+"ref": "Josh.1.6",
+"type": "repetition",
+"note": "חֲזַק וֶאֱמָץ … אֲשֶׁר־נִשְׁבַּעְתִּי",
+"to": [
+"Josh.1.6a"
+]
+},
+{
+"ref": "Exod.3.12",
+"type": "formula",
+"note": "כִּי־אֶהְיֶה עִמָּךְ",
+"to": [
+"Exod.3.12a"
+]
+}
+],
+"divergence": "LXX reportedly makes Moses the subject and reads 'which the Lord swore' (unverified).",
+"flag": {
+"reason": "Grammatical subject of וַיְצַו is unexpressed; nearest named subject is Moses (31.22) but 'I swore' and 'I will be with you' indicate YHWH."
+},
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "commission"
+},
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Deut.31.24a",
+"ref": "Deut.31.24",
+"end": "Deut.31.26",
+"heb": "כְּכַלּוֹת מֹשֶׁה לִכְתֹּב אֶת־דִּבְרֵי הַתּוֹרָה־הַזֹּאת עַל־סֵפֶר עַד תֻּמָּם … לָקֹחַ אֵת סֵפֶר הַתּוֹרָה הַזֶּה וְשַׂמְתֶּם אֹתוֹ מִצַּד אֲרוֹן … וְהָיָה־שָׁם בְּךָ לְעֵד",
+"gloss": "When Moses finished writing the words of this torah on a book until their completion … Take this book of the torah and put it beside the ark … and it will be there as a witness against you",
+"claim": "The narrator states that when Moses had finished writing the words of this torah in a book to the end, he commanded the Levites carrying the ark to take the book of the torah and place it beside the ark of YHWH's covenant as a witness against Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the Levites (within the narrative); unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative with command",
+"criterion": "וַיְהִי + infinitive temporal clause, wayyiqtol, infinitive absolute command"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.31.9",
+"type": "repetition",
+"note": "Moses writing this torah",
+"to": [
+"Deut.31.9a"
+]
+},
+{
+"ref": "Deut.31.19",
+"type": "repetition",
+"note": "לְעֵד",
+"to": [
+"Deut.31.19a"
+]
+},
+{
+"ref": "2Kgs.22.8",
+"type": "callback",
+"note": "סֵפֶר הַתּוֹרָה found in the house of YHWH",
+"to": [
+"2Kgs.22.8a"
+]
+}
+],
+"metaCandidate": "Hittite treaty deposit clauses placing tablets before the deity",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties prescribe depositing the treaty tablet before deities in their temples (e.g. CTH 51, before the Sun-goddess of Arinna and Teshub of Kahat), corroborating the practice of placing a covenant document in a sanctuary; the parallel is of practice.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+}
+]
+},
+{
+"id": "Deut.31.27a",
+"ref": "Deut.31.27",
+"end": "Deut.31.29",
+"heb": "כִּי אָנֹכִי יָדַעְתִּי אֶת־מֶרְיְךָ וְאֶת־עָרְפְּךָ הַקָּשֶׁה … וְאַף כִּי־אַחֲרֵי מוֹתִי … וְאָעִידָה בָּם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ … כִּי־הַשְׁחֵת תַּשְׁחִתוּן",
+"gloss": "For I know your rebellion and your hard neck … how much more after my death … and I will call heaven and earth to witness against them … that you will surely act corruptly",
+"claim": "Moses tells the Levites that he knows Israel's rebellion and stiff neck: rebellious while he lives, how much more after his death; he asks them to assemble the elders and officers so he can speak these words and call heaven and earth to witness, because he knows that after his death they will act corruptly and evil will befall them in the latter days.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the Levites; Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "direct speech, prediction",
+"criterion": "כִּי motive clauses with first-person יָדַעְתִּי and infinitive absolute intensives"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"priority": {
+"heb": "וְאַף כִּי־אַחֲרֵי מוֹתִי",
+"note": "A fortiori: rebellion after Moses' death will exceed rebellion in his lifetime.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.9.6",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף",
+"to": [
+"Deut.9.4a"
+]
+},
+{
+"ref": "Deut.30.19",
+"type": "repetition",
+"note": "heaven and earth as witnesses",
+"to": [
+"Deut.30.19a"
+]
+},
+{
+"ref": "Deut.4.30",
+"type": "repetition",
+"note": "בְּאַחֲרִית הַיָּמִים",
+"to": [
+"Deut.4.29a"
+]
+},
+{
+"ref": "Deut.32.1",
+"type": "fulfillment",
+"note": "הַאֲזִינוּ הַשָּׁמַיִם … וְתִשְׁמַע הָאָרֶץ",
+"to": [
+"Deut.32.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְרִי",
+"gloss": "rebellion"
+},
+{
+"lemma": "עֹרֶף",
+"gloss": "neck"
+},
+{
+"lemma": "הֵעִיד",
+"gloss": "call to witness"
+},
+{
+"lemma": "מָוֶת",
+"gloss": "death"
+}
+]
+},
+{
+"id": "Deut.31.30a",
+"ref": "Deut.31.30",
+"end": "Deut.31.30",
+"heb": "וַיְדַבֵּר מֹשֶׁה בְּאָזְנֵי כָּל־קְהַל יִשְׂרָאֵל אֶת־דִּבְרֵי הַשִּׁירָה הַזֹּאת עַד תֻּמָּם",
+"gloss": "And Moses spoke in the ears of all the assembly of Israel the words of this song until their completion",
+"claim": "The narrator states that Moses spoke the words of this song to the whole assembly of Israel to the end.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"links": [
+{
+"ref": "Deut.32.44",
+"type": "repetition",
+"note": "וַיְדַבֵּר אֶת־כָּל־דִּבְרֵי הַשִּׁירָה־הַזֹּאת בְּאָזְנֵי הָעָם",
+"to": [
+"Deut.32.44a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "קָהָל",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "Deut.32.1a",
+"ref": "Deut.32.1",
+"end": "Deut.32.3",
+"heb": "הַאֲזִינוּ הַשָּׁמַיִם וַאֲדַבֵּרָה … יַעֲרֹף כַּמָּטָר לִקְחִי … כִּי שֵׁם יְהוָה אֶקְרָא הָבוּ גֹדֶל לֵאלֹהֵינוּ",
+"gloss": "Give ear, heavens, and let me speak … let my teaching drop like rain … for the name of YHWH I proclaim; ascribe greatness to our God",
+"claim": "Moses summons heaven and earth to listen, wishes his teaching to fall like rain and dew, and states that he proclaims the name of YHWH, calling for greatness to be ascribed to God.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "heavens and earth; Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "song, exordium",
+"criterion": "imperative summons to witnesses in parallel bicola"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Deut.31.28",
+"type": "fulfillment",
+"note": "וְאָעִידָה בָּם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Deut.31.27a"
+]
+},
+{
+"ref": "Isa.1.2",
+"type": "repetition",
+"note": "שִׁמְעוּ שָׁמַיִם וְהַאֲזִינִי אֶרֶץ",
+"to": [
+"Isa.1.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הֶאֱזִין",
+"gloss": "give ear"
+},
+{
+"lemma": "לֶקַח",
+"gloss": "teaching"
+},
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Deut.32.4a",
+"ref": "Deut.32.4",
+"end": "Deut.32.4",
+"heb": "הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט אֵל אֱמוּנָה וְאֵין עָוֶל צַדִּיק וְיָשָׁר הוּא",
+"gloss": "The Rock, perfect is his work, for all his ways are justice; a God of faithfulness and without iniquity, righteous and upright is he",
+"claim": "Moses' song declares that YHWH, the Rock, is perfect in his work, all his ways are justice, a faithful God without iniquity, righteous and upright.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Deut.32.15",
+"type": "repetition",
+"note": "צוּר as divine title",
+"to": [
+"Deut.32.15a"
+]
+},
+{
+"ref": "Deut.32.31",
+"type": "repetition",
+"note": "צוּרָם / צוּרֵנוּ",
+"to": [
+"Deut.32.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Deut.32.5a",
+"ref": "Deut.32.5",
+"end": "Deut.32.6",
+"heb": "שִׁחֵת לוֹ לֹא בָּנָיו מוּמָם דּוֹר עִקֵּשׁ וּפְתַלְתֹּל … עַם נָבָל וְלֹא חָכָם הֲלוֹא־הוּא אָבִיךָ קָּנֶךָ",
+"gloss": "He has acted corruptly toward him, not his sons, their blemish, a crooked and twisted generation … a foolish people and not wise; is he not your father who acquired you?",
+"claim": "The song accuses Israel of acting corruptly toward YHWH as a crooked generation, calls them a foolish and unwise people, and asks whether YHWH is not their father who acquired, made and established them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Deut.31.29",
+"type": "repetition",
+"note": "הַשְׁחֵת תַּשְׁחִתוּן / שִׁחֵת",
+"to": [
+"Deut.31.27a"
+]
+}
+],
+"divergence": "SP and LXX reportedly differ in 32.5 wording (unverified).",
+"flag": {
+"reason": "32.5 syntax is obscure (שִׁחֵת לוֹ לֹא בָּנָיו מוּמָם); subject and the force of לֹא בָּנָיו uncertain. 32.6 begins with a separated ה in the MT."
+},
+"keyTerms": [
+{
+"lemma": "שִׁחֵת",
+"gloss": "act corruptly"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+},
+{
+"lemma": "נָבָל",
+"gloss": "foolish"
+},
+{
+"lemma": "אָב",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Deut.32.7a",
+"ref": "Deut.32.7",
+"end": "Deut.32.9",
+"heb": "זְכֹר יְמוֹת עוֹלָם … בְּהַנְחֵל עֶלְיוֹן גּוֹיִם … יַצֵּב גְּבֻלֹת עַמִּים לְמִסְפַּר בְּנֵי יִשְׂרָאֵל כִּי חֵלֶק יְהֹוָה עַמּוֹ",
+"gloss": "Remember the days of old … when Elyon gave the nations inheritance … he set the bounds of peoples according to the number of the sons of Israel, for YHWH's portion is his people",
+"claim": "The song calls Israel to remember the days of old and ask their elders: when Elyon apportioned the nations and divided humankind, he fixed the boundaries of peoples according to the number of the sons of Israel, for YHWH's portion is his people, Jacob his allotted inheritance.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Gen.10.32",
+"type": "callback",
+"note": "נִפְרְדוּ הַגּוֹיִם; division of humanity into nations",
+"to": [
+"Gen.10.31a"
+]
+},
+{
+"ref": "Gen.11.8",
+"type": "callback",
+"note": "dispersion of humanity",
+"to": [
+"Gen.11.8a"
+]
+}
+],
+"divergence": "4QDeut(j) reportedly reads בני אלוהים and LXX 'angels/sons of God' for MT בְּנֵי יִשְׂרָאֵל (unverified).",
+"metaCandidate": "Ugaritic texts on El/Elyon and the seventy sons of El (KTU 1.4 VI 46)",
+"flag": {
+"reason": "Major textual divergence in 32.8 (sons of Israel vs sons of God); relationship of עֶלְיוֹן and יְהוָה in 32.8-9 is syntactically open."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "complicates",
+"note": "The Ugaritic texts name the seventy sons of Athirat (KTU 1.4 VI 46) in El's divine council, and many scholars hold that Deut 32:8 originally read 'sons of God' (attested in 4QDeut-j and the Septuagint) rather than MT 'sons of Israel', with the nations allotted to divine beings; this complicates the MT wording used in the claim, though the textual and religio-historical reconstruction is debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "עֶלְיוֹן",
+"gloss": "Most High"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "חֵלֶק",
+"gloss": "portion"
+}
+]
+},
+{
+"id": "Deut.32.10a",
+"ref": "Deut.32.10",
+"end": "Deut.32.14",
+"heb": "יִמְצָאֵהוּ בְּאֶרֶץ מִדְבָּר … יִצְּרֶנְהוּ כְּאִישׁוֹן עֵינוֹ כְּנֶשֶׁר יָעִיר קִנּוֹ … יְהוָה בָּדָד יַנְחֶנּוּ וְאֵין עִמּוֹ אֵל נֵכָר",
+"gloss": "He found him in a desert land … he guarded him as the pupil of his eye; as an eagle stirs its nest … YHWH alone led him and there was no foreign god with him",
+"claim": "The song states that YHWH found Jacob in a desert, surrounded, cared for and guarded him like the pupil of his eye, carried him like an eagle its young, led him alone with no foreign god, and fed him with produce, honey from rock, oil from flint, curds, milk, fat of lambs and rams of Bashan, wheat and wine.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Exod.19.4",
+"type": "callback",
+"note": "עַל־כַּנְפֵי נְשָׁרִים / כְּנֶשֶׁר … כְּנָפָיו",
+"to": [
+"Exod.19.3a"
+]
+},
+{
+"ref": "Gen.1.2",
+"type": "callback",
+"note": "rare word pair תֹהוּ … יְרַחֵף / מְרַחֶפֶת",
+"to": [
+"Gen.1.2a"
+]
+}
+],
+"divergence": "Ketiv במותי, qere בָּמֳתֵי in 32.13 (Masoretic note).",
+"flag": {
+"reason": "Yiqtol forms with past reference in poetry (32.10-13); ketiv/qere at 32.13."
+},
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "אִישׁוֹן",
+"gloss": "pupil"
+},
+{
+"lemma": "נֶשֶׁר",
+"gloss": "eagle"
+},
+{
+"lemma": "נָחָה",
+"gloss": "lead"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.32.10a -> Exod.19.4: כְּנֶשֶׁר",
+"link_words_not_in_target: Deut.32.10a -> Exod.19.4: כְּנָפָיו",
+"link_words_not_in_target: Deut.32.10a -> Gen.1.2: יְרַחֵף"
+]
+},
+{
+"id": "Deut.32.15a",
+"ref": "Deut.32.15",
+"end": "Deut.32.18",
+"heb": "וַיִּשְׁמַן יְשֻׁרוּן וַיִּבְעָט … וַיִּטֹּשׁ אֱלוֹהַ עָשָׂהוּ … יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ … צוּר יְלָדְךָ תֶּשִׁי וַתִּשְׁכַּח אֵל מְחֹלְלֶךָ",
+"gloss": "And Jeshurun grew fat and kicked … and forsook God who made him … they sacrificed to demons, not God … the Rock who bore you you neglected and forgot God who birthed you",
+"claim": "The song states that Jeshurun grew fat and kicked, abandoned the God who made him, provoked him with strange gods and abominations, sacrificed to demons that are not God, new gods their fathers did not know, and forgot the Rock who bore them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Deut.31.20",
+"type": "fulfillment",
+"note": "וְאָכַל וְשָׂבַע וְדָשֵׁן וּפָנָה אֶל־אֱלֹהִים אֲחֵרִים",
+"to": [
+"Deut.31.19a"
+]
+},
+{
+"ref": "Deut.33.5",
+"type": "repetition",
+"note": "rare name יְשֻׁרוּן",
+"to": [
+"Deut.33.2a"
+]
+}
+],
+"divergence": "SP and LXX reportedly add 'and Jacob ate and was satisfied' before וַיִּשְׁמַן (unverified).",
+"metaCandidate": "Akkadian šēdu (protective spirit) as cognate of שֵׁדִים",
+"flag": {
+"reason": "Rare word תֶּשִׁי uncertain; shift to second person in 32.15b and 32.18."
+},
+"keyTerms": [
+{
+"lemma": "שָׁמֵן",
+"gloss": "grow fat"
+},
+{
+"lemma": "נָטַשׁ",
+"gloss": "abandon"
+},
+{
+"lemma": "שֵׁד",
+"gloss": "demon"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+]
+},
+{
+"id": "Deut.32.19a",
+"ref": "Deut.32.19",
+"end": "Deut.32.21",
+"heb": "וַיַּרְא יְהוָה וַיִּנְאָץ … וַיֹּאמֶר אַסְתִּירָה פָנַי מֵהֶם … כִּי דוֹר תַּהְפֻּכֹת הֵמָּה … הֵם קִנְאוּנִי בְלֹא־אֵל … וַאֲנִי אַקְנִיאֵם בְּלֹא־עָם",
+"gloss": "And YHWH saw and spurned … and he said: I will hide my face from them … for they are a generation of perversities … they made me jealous with no-god … and I will make them jealous with no-people",
+"claim": "The song states that YHWH saw and spurned his sons and daughters for the provocation, and quotes YHWH saying he will hide his face to see their end, because they are a perverse, faithless generation; as they made him jealous with a no-god, he will make them jealous with a no-people, a foolish nation.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "Israel (reported speech within the song)",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "song with embedded divine speech",
+"criterion": "וַיֹּאמֶר introducing first-person cohortatives in parallel bicola"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי דוֹר תַּהְפֻּכֹת הֵמָּה",
+"gloss": "because they are a generation of perversities",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.31.17",
+"type": "repetition",
+"note": "וְהִסְתַּרְתִּי פָנַי מֵהֶם",
+"to": [
+"Deut.31.16a"
+]
+},
+{
+"ref": "Deut.32.6",
+"type": "repetition",
+"note": "נָבָל: עַם נָבָל / גּוֹי נָבָל",
+"to": [
+"Deut.32.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָאַץ",
+"gloss": "spurn"
+},
+{
+"lemma": "הִסְתִּיר פָּנִים",
+"gloss": "hide face"
+},
+{
+"lemma": "קִנֵּא",
+"gloss": "make jealous"
+},
+{
+"lemma": "כַּעַס",
+"gloss": "provocation"
+}
+]
+},
+{
+"id": "Deut.32.22a",
+"ref": "Deut.32.22",
+"end": "Deut.32.25",
+"heb": "כִּי־אֵשׁ קָדְחָה בְאַפִּי וַתִּיקַד עַד־שְׁאוֹל תַּחְתִּית … חִצַּי אֲכַלֶּה־בָּם … מִחוּץ תְּשַׁכֶּל־חֶרֶב",
+"gloss": "For a fire is kindled in my anger and burns to the lowest Sheol … my arrows I will spend on them … outside the sword will bereave",
+"claim": "YHWH, within the song, declares that a fire kindled by his anger burns to the depths of Sheol and consumes the earth and the foundations of mountains, and that he will heap evils on them: hunger, plague, beasts, serpents, sword and terror for young and old.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "Israel (reported speech within the song)",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "song, divine speech",
+"criterion": "first-person divine yiqtol in parallel bicola"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Jer.15.14",
+"type": "repetition",
+"note": "כִּי־אֵשׁ קָדְחָה בְאַפִּי",
+"to": [
+"Jer.15.10a"
+]
+}
+],
+"metaCandidate": "Ugaritic and Phoenician deity Resheph (רֶשֶׁף) and Qeteb in Canaanite texts",
+"flag": {
+"reason": "רֶשֶׁף and קֶטֶב may be names of plague deities or common nouns."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Ugaritic texts know Resheph (rsp) as a god of plague and pestilence (e.g. KTU 1.14 I 18-19), corroborating that resheph in Deut 32:24 was a Canaanite divine name for plague, here used as a common noun; the Ugaritic attestation of Qeteb is less secure.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+}
+]
+},
+{
+"id": "Deut.32.26a",
+"ref": "Deut.32.26",
+"end": "Deut.32.27",
+"heb": "אָמַרְתִּי אַפְאֵיהֶם אַשְׁבִּיתָה מֵאֱנוֹשׁ זִכְרָם לוּלֵי כַּעַס אוֹיֵב אָגוּר פֶּן־יְנַכְּרוּ צָרֵימוֹ פֶּן־יֹאמְרוּ יָדֵינוּ רָמָה וְלֹא יְהוָה פָּעַל כָּל־זֹאת",
+"gloss": "I said: I will scatter them, I will make their memory cease from mankind, were it not that I feared the enemy's provocation, lest their adversaries misjudge, lest they say: our hand is high and YHWH did not do all this",
+"claim": "YHWH states within the song that he would have wiped out Israel's memory, but he refrains because he fears the enemy's provocation, lest the adversaries say their own hand prevailed and YHWH did not do all this.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "Israel (reported speech within the song)",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "song, divine speech",
+"criterion": "first-person divine with counterfactual לוּלֵי and פֶּן clauses"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יְנַכְּרוּ צָרֵימוֹ פֶּן־יֹאמְרוּ יָדֵינוּ רָמָה",
+"gloss": "lest their adversaries misconstrue, lest they say: our hand is high",
+"class": "negative_purpose",
+"who": "YHWH (stated reason for restraint)"
+}
+],
+"links": [
+{
+"ref": "Deut.9.28",
+"type": "repetition",
+"note": "פֶּן־יֹאמְרוּ … concern for what the nations will say",
+"to": [
+"Deut.9.25a"
+]
+},
+{
+"ref": "Exod.32.12",
+"type": "callback",
+"note": "לָמָּה יֹאמְרוּ מִצְרַיִם",
+"to": [
+"Exod.32.11a"
+]
+}
+],
+"flag": {
+"reason": "Hapax אַפְאֵיהֶם; meaning 'scatter/blow away' uncertain."
+},
+"keyTerms": [
+{
+"lemma": "זֵכֶר",
+"gloss": "memory"
+},
+{
+"lemma": "כַּעַס",
+"gloss": "provocation"
+},
+{
+"lemma": "צָר",
+"gloss": "adversary"
+}
+]
+},
+{
+"id": "Deut.32.28a",
+"ref": "Deut.32.28",
+"end": "Deut.32.31",
+"heb": "כִּי־גוֹי אֹבַד עֵצוֹת הֵמָּה … אֵיכָה יִרְדֹּף אֶחָד אֶלֶף … אִם־לֹא כִּי־צוּרָם מְכָרָם … כִּי לֹא כְצוּרֵנוּ צוּרָם וְאֹיְבֵינוּ פְּלִילִים",
+"gloss": "For they are a nation lost of counsel … how could one chase a thousand … unless their Rock had sold them … for not like our Rock is their Rock, and our enemies are judges",
+"claim": "The song states that they are a nation without counsel or understanding, wishes they were wise to discern their end, and asks how one could chase a thousand unless their Rock had sold them and YHWH handed them over, for their rock is not like our Rock, as even our enemies judge.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"priority": {
+"heb": "כִּי לֹא כְצוּרֵנוּ צוּרָם",
+"note": "The song ranks 'our Rock' (YHWH) as unlike and superior to the enemies' rock.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Lev.26.8",
+"type": "callback",
+"note": "inverse: וְרָדְפוּ מִכֶּם חֲמִשָּׁה מֵאָה … וּמֵאָה מִכֶּם רְבָבָה",
+"to": [
+"Lev.26.3a"
+]
+},
+{
+"ref": "Josh.23.10",
+"type": "repetition",
+"note": "אִישׁ־אֶחָד מִכֶּם יִרְדָּף־אָלֶף",
+"to": [
+"Josh.23.9a"
+]
+}
+],
+"flag": {
+"reason": "Referent of 'they' in 32.28-30 (Israel or the enemy) and the sense of פְּלִילִים are uncertain; speaker may shift between YHWH and the poet."
+},
+"keyTerms": [
+{
+"lemma": "עֵצָה",
+"gloss": "counsel"
+},
+{
+"lemma": "תְּבוּנָה",
+"gloss": "understanding"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+}
+]
+},
+{
+"id": "Deut.32.32a",
+"ref": "Deut.32.32",
+"end": "Deut.32.35",
+"heb": "כִּי־מִגֶּפֶן סְדֹם גַּפְנָם … הֲלֹא־הוּא כָּמֻס עִמָּדִי חָתֻם בְּאוֹצְרֹתָי לִי נָקָם וְשִׁלֵּם לְעֵת תָּמוּט רַגְלָם",
+"gloss": "For from the vine of Sodom is their vine … is it not stored up with me, sealed in my treasuries? Mine is vengeance and recompense for the time their foot slips",
+"claim": "The song states that their vine is from Sodom and Gomorrah, with poisonous grapes and venom of serpents; YHWH says this is stored and sealed in his treasuries, that vengeance and recompense are his, and that their day of calamity is near.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "Israel (reported speech within the song)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "song with divine speech",
+"criterion": "parallel bicola; first-person suffixes עִמָּדִי, אוֹצְרֹתָי, לִי"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Deut.29.22",
+"type": "repetition",
+"note": "סְדֹם וַעֲמֹרָה",
+"to": [
+"Deut.29.21a"
+]
+},
+{
+"ref": "Deut.29.17",
+"type": "repetition",
+"note": "רֹאשׁ as poison: שֹׁרֶשׁ פֹּרֶה רֹאשׁ",
+"to": [
+"Deut.29.15a"
+]
+}
+],
+"divergence": "SP and LXX reportedly read 'on the day of vengeance I will repay' (לְיוֹם נָקָם וְשִׁלֵּם) in 32.35 (unverified).",
+"flag": {
+"reason": "Transition from the poet's voice to first-person divine speech at 32.34 is unmarked; referent of 'their vine' (enemies or Israel) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "רוֹשׁ",
+"gloss": "poison"
+},
+{
+"lemma": "נָקָם",
+"gloss": "vengeance"
+},
+{
+"lemma": "אֵיד",
+"gloss": "calamity"
+}
+]
+},
+{
+"id": "Deut.32.36a",
+"ref": "Deut.32.36",
+"end": "Deut.32.38",
+"heb": "כִּי־יָדִין יְהוָה עַמּוֹ וְעַל־עֲבָדָיו יִתְנֶחָם כִּי יִרְאֶה כִּי־אָזְלַת יָד … וְאָמַר אֵי אֱלֹהֵימוֹ צוּר חָסָיוּ בוֹ",
+"gloss": "For YHWH will judge his people and have compassion on his servants when he sees that strength is gone … and he will say: where are their gods, the rock in which they took refuge?",
+"claim": "The song states that YHWH will vindicate his people and relent over his servants when he sees their strength gone, and he will ask where their gods are, who ate the fat of their sacrifices, and bid them rise and help.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Ps.135.14",
+"type": "quotation",
+"note": "כִּי־יָדִין יְהוָה עַמּוֹ וְעַל־עֲבָדָיו יִתְנֶחָם",
+"to": [
+"Ps.135.13a"
+]
+}
+],
+"flag": {
+"reason": "Speaker of 32.37-38 (וְאָמַר) is YHWH or the enemy; 'their gods' may refer to Israel's idols."
+},
+"keyTerms": [
+{
+"lemma": "דִּין",
+"gloss": "vindicate"
+},
+{
+"lemma": "נִחַם",
+"gloss": "relent"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+}
+]
+},
+{
+"id": "Deut.32.39a",
+"ref": "Deut.32.39",
+"end": "Deut.32.39",
+"heb": "רְאוּ עַתָּה כִּי אֲנִי אֲנִי הוּא וְאֵין אֱלֹהִים עִמָּדִי אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא וְאֵין מִיָּדִי מַצִּיל",
+"gloss": "See now that I, I am he, and there is no god with me; I kill and I make alive, I wounded and I heal, and there is none who delivers from my hand",
+"claim": "YHWH declares within the song that he alone is he, there is no god beside him; he kills and makes alive, wounds and heals, and none can deliver from his hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "Israel (and the hearers of the song)",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "song, divine self-declaration",
+"criterion": "first-person verbless אֲנִי אֲנִי הוּא with antithetic yiqtol pairs"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"priority": {
+"heb": "וְאֵין אֱלֹהִים עִמָּדִי",
+"note": "YHWH declares that no god exists alongside him (exclusive claim).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Isa.43.13",
+"type": "repetition",
+"note": "אֲנִי הוּא וְאֵין מִיָּדִי מַצִּיל",
+"to": [
+"Isa.43.10a"
+]
+},
+{
+"ref": "1Sam.2.6",
+"type": "repetition",
+"note": "יְהוָה מֵמִית וּמְחַיֶּה",
+"to": [
+"1Sam.2.6a"
+]
+},
+{
+"ref": "Deut.4.35",
+"type": "repetition",
+"note": "אֵין עוֹד מִלְבַדּוֹ",
+"to": [
+"Deut.4.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵין אֱלֹהִים",
+"gloss": "no god"
+},
+{
+"lemma": "הֵמִית",
+"gloss": "kill"
+},
+{
+"lemma": "הֶחֱיָה",
+"gloss": "make alive"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Deut.32.40a",
+"ref": "Deut.32.40",
+"end": "Deut.32.42",
+"heb": "כִּי־אֶשָּׂא אֶל־שָׁמַיִם יָדִי וְאָמַרְתִּי חַי אָנֹכִי לְעֹלָם אִם־שַׁנּוֹתִי בְּרַק חַרְבִּי … אָשִׁיב נָקָם לְצָרָי",
+"gloss": "For I lift my hand to the heavens and say: As I live for ever, when I whet my flashing sword … I will return vengeance to my adversaries",
+"claim": "YHWH swears by his own eternal life, lifting his hand to heaven, that when he sharpens his sword and takes hold of judgment he will repay vengeance to his adversaries and those who hate him, making his arrows drunk with blood.",
+"speaker": {
+"type": "god",
+"name": "YHWH (speaking within Moses' song)",
+"mediator": null
+},
+"addressee": "the hearers of the song",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "song, divine oath",
+"criterion": "oath gesture אֶשָּׂא … יָדִי + oath formula חַי אָנֹכִי with אִם clause"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"links": [
+{
+"ref": "Num.14.21",
+"type": "formula",
+"note": "חַי־אָנִי oath formula",
+"to": [
+"Num.14.20a"
+]
+},
+{
+"ref": "Exod.6.8",
+"type": "formula",
+"note": "נָשָׂאתִי אֶת־יָדִי oath gesture",
+"to": [
+"Exod.6.8a"
+]
+}
+],
+"metaCandidate": "ANE divine oath formulas",
+"keyTerms": [
+{
+"lemma": "חַי",
+"gloss": "living"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "נָקָם",
+"gloss": "vengeance"
+}
+]
+},
+{
+"id": "Deut.32.43a",
+"ref": "Deut.32.43",
+"end": "Deut.32.43",
+"heb": "הַרְנִינוּ גוֹיִם עַמּוֹ כִּי דַם־עֲבָדָיו יִקּוֹם וְנָקָם יָשִׁיב לְצָרָיו וְכִפֶּר אַדְמָתוֹ עַמּוֹ",
+"gloss": "Shout for joy, nations, his people, for he will avenge the blood of his servants and return vengeance to his adversaries and atone his land, his people",
+"claim": "The song calls on the nations to rejoice over his people, for YHWH will avenge the blood of his servants, repay his adversaries and make atonement for his land and people.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the nations",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The song is delivered by Moses, whom the narrator ranks as unequalled among prophets; YHWH designates the song his witness (31.19)."
+}
+],
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola; text calls it הַשִּׁירָה הַזֹּאת (31.30)"
+},
+"setting": "song recited by Moses to the assembly, plains of Moab",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי דַם־עֲבָדָיו יִקּוֹם",
+"gloss": "for he will avenge the blood of his servants",
+"class": "causal",
+"who": "YHWH (ground of the call to rejoice)"
+}
+],
+"links": [
+{
+"ref": "Deut.32.41",
+"type": "repetition",
+"note": "נָקָם … לְצָרָי / לְצָרָיו",
+"to": [
+"Deut.32.40a"
+]
+}
+],
+"divergence": "4QDeut(q) and LXX reportedly have a longer verse including a call to the heavens/gods to bow down (unverified).",
+"flag": {
+"reason": "Significant textual divergence; MT syntax of אַדְמָתוֹ עַמּוֹ is asyndetic and uncertain."
+},
+"keyTerms": [
+{
+"lemma": "הִרְנִין",
+"gloss": "rejoice"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "נָקָם",
+"gloss": "vengeance"
+},
+{
+"lemma": "כִּפֶּר",
+"gloss": "make atonement"
+}
+]
+},
+{
+"id": "Deut.32.44a",
+"ref": "Deut.32.44",
+"end": "Deut.32.47",
+"heb": "וַיָּבֹא מֹשֶׁה וַיְדַבֵּר … הוּא וְהוֹשֵׁעַ בִּן־נוּן … כִּי לֹא־דָבָר רֵק הוּא מִכֶּם כִּי־הוּא חַיֵּיכֶם וּבַדָּבָר הַזֶּה תַּאֲרִיכוּ יָמִים",
+"gloss": "And Moses came and spoke … he and Hoshea son of Nun … for it is not an empty word for you, for it is your life, and by this word you will prolong days",
+"claim": "The narrator states that Moses with Hoshea son of Nun spoke all the words of the song to the people; Moses then tells Israel to set their heart on all these words, command their children to do all the words of this torah, for it is no empty word but their life, by which they will prolong their days in the land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain followed by imperative and כִּי motive clauses"
+},
+"setting": "plains of Moab, before crossing the Jordan",
+"priority": {
+"heb": "כִּי לֹא־דָבָר רֵק הוּא מִכֶּם כִּי־הוּא חַיֵּיכֶם",
+"note": "The text says the torah-word is not empty but is Israel's very life.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.31.30",
+"type": "repetition",
+"note": "דִּבְרֵי הַשִּׁירָה הַזֹּאת … בְּאָזְנֵי",
+"to": [
+"Deut.31.30a"
+]
+},
+{
+"ref": "Num.13.16",
+"type": "callback",
+"note": "name הוֹשֵׁעַ for Joshua",
+"to": [
+"Num.13.4a"
+]
+},
+{
+"ref": "Deut.30.20",
+"type": "repetition",
+"note": "כִּי הוּא חַיֶּיךָ וְאֹרֶךְ יָמֶיךָ",
+"to": [
+"Deut.30.19a"
+]
+}
+],
+"divergence": "SP/LXX reportedly read Joshua for הוֹשֵׁעַ (unverified).",
+"flag": {
+"reason": "Name form הוֹשֵׁעַ (not יְהוֹשֻׁעַ) here."
+},
+"keyTerms": [
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "רֵק",
+"gloss": "empty"
+},
+{
+"lemma": "חַיִּים",
+"gloss": "life"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Deut.32.48a",
+"ref": "Deut.32.48",
+"end": "Deut.32.52",
+"heb": "עֲלֵה אֶל־הַר הָעֲבָרִים הַזֶּה הַר־נְבוֹ … וּמֻת בָּהָר … עַל אֲשֶׁר מְעַלְתֶּם בִּי … בְּמֵי־מְרִיבַת קָדֵשׁ … עַל אֲשֶׁר לֹא־קִדַּשְׁתֶּם אוֹתִי … וְשָׁמָּה לֹא תָבוֹא",
+"gloss": "Go up to this mountain of the Abarim, Mount Nebo … and die on the mountain … because you broke faith with me … at the waters of Meribath-Kadesh … because you did not sanctify me … and there you shall not enter",
+"claim": "The narrator states that on that very day YHWH told Moses to climb Mount Nebo opposite Jericho, view the land of Canaan he is giving Israel, and die there as Aaron died on Mount Hor; YHWH evaluates Moses and Aaron as having broken faith with him and not treated him as holy at Meribath-Kadesh, so Moses will see the land from afar but not enter.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with divine command",
+"criterion": "wayyiqtol introduction + imperatives with עַל אֲשֶׁר causal clauses"
+},
+"setting": "Mount Nebo, land of Moab, opposite Jericho",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל אֲשֶׁר מְעַלְתֶּם בִּי … עַל אֲשֶׁר לֹא־קִדַּשְׁתֶּם אוֹתִי",
+"gloss": "because you broke faith with me … because you did not sanctify me",
+"class": "causal",
+"who": "YHWH (reason Moses dies outside the land)"
+}
+],
+"links": [
+{
+"ref": "Num.27.12",
+"type": "repetition",
+"note": "עֲלֵה אֶל־הַר הָעֲבָרִים הַזֶּה וּרְאֵה אֶת־הָאָרֶץ",
+"to": [
+"Num.27.12a"
+]
+},
+{
+"ref": "Num.20.12",
+"type": "back_reference",
+"note": "לֹא־הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי … מֵי מְרִיבָה",
+"to": [
+"Num.20.12a"
+]
+},
+{
+"ref": "Num.20.28",
+"type": "back_reference",
+"note": "Aaron's death בְּרֹאשׁ הָהָר at Hor",
+"to": [
+"Num.20.27a"
+]
+},
+{
+"ref": "Num.27.14",
+"type": "repetition",
+"note": "בְּמֵי מְרִיבַת קָדֵשׁ מִדְבַּר־צִן",
+"to": [
+"Num.27.12a"
+]
+}
+],
+"metaCandidate": "Identification of Mount Nebo (Ras Siyagha) and line of sight to Jericho",
+"keyTerms": [
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "מָעַל",
+"gloss": "trespass"
+},
+{
+"lemma": "קִדֵּשׁ",
+"gloss": "sanctify"
+}
+]
+},
+{
+"id": "Deut.33.1a",
+"ref": "Deut.33.1",
+"end": "Deut.33.1",
+"heb": "וְזֹאת הַבְּרָכָה אֲשֶׁר בֵּרַךְ מֹשֶׁה אִישׁ הָאֱלֹהִים אֶת־בְּנֵי יִשְׂרָאֵל לִפְנֵי מוֹתוֹ",
+"gloss": "And this is the blessing with which Moses the man of God blessed the sons of Israel before his death",
+"claim": "The narrator introduces the blessing that Moses, whom he calls the man of God, pronounced over Israel before his death.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "heading",
+"criterion": "verbless demonstrative clause וְזֹאת הַבְּרָכָה"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.28",
+"type": "formula",
+"note": "וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם וַיְבָרֶךְ אוֹתָם … אִישׁ אֲשֶׁר כְּבִרְכָתוֹ",
+"to": [
+"Gen.49.28a"
+]
+},
+{
+"ref": "Josh.14.6",
+"type": "repetition",
+"note": "מֹשֶׁה אִישׁ־הָאֱלֹהִים",
+"to": [
+"Josh.14.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "אִישׁ הָאֱלֹהִים",
+"gloss": "man of God"
+},
+{
+"lemma": "מָוֶת",
+"gloss": "death"
+}
+]
+},
+{
+"id": "Deut.33.2a",
+"ref": "Deut.33.2",
+"end": "Deut.33.5",
+"heb": "יְהוָה מִסִּינַי בָּא וְזָרַח מִשֵּׂעִיר לָמוֹ הוֹפִיעַ מֵהַר פָּארָן … תּוֹרָה צִוָּה־לָנוּ מֹשֶׁה מוֹרָשָׁה קְהִלַּת יַעֲקֹב וַיְהִי בִישֻׁרוּן מֶלֶךְ",
+"gloss": "YHWH came from Sinai and dawned from Seir upon them, shone forth from Mount Paran … a torah Moses commanded us, a possession of the assembly of Jacob; and there was a king in Jeshurun",
+"claim": "Moses' blessing states that YHWH came from Sinai, dawned from Seir and shone from Mount Paran with holy myriads and fire at his right hand, that he loves the peoples, that Moses commanded a torah as the inheritance of Jacob's assembly, and that there was a king in Jeshurun when the heads of the people gathered.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"god_nature",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "hymnic theophany",
+"criterion": "qatal/wayyiqtol in poetic parallelism describing divine coming"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Judg.5.4",
+"type": "repetition",
+"note": "יְהוָה בְּצֵאתְךָ מִשֵּׂעִיר … זֶה סִינַי",
+"to": [
+"Judg.5.4a"
+]
+},
+{
+"ref": "Hab.3.3",
+"type": "repetition",
+"note": "וְקָדוֹשׁ מֵהַר־פָּארָן",
+"to": [
+"Hab.3.3a"
+]
+},
+{
+"ref": "Deut.32.15",
+"type": "repetition",
+"note": "rare name יְשֻׁרוּן",
+"to": [
+"Deut.32.15a"
+]
+}
+],
+"divergence": "Ketiv אשדת (one word), qere אֵשׁ דָּת 'fire of law' (Masoretic note); LXX reportedly reads 'angels with him' (unverified).",
+"metaCandidate": "Kuntillet Ajrud inscriptions naming 'YHWH of Teman'; southern origin traditions; location of Seir and Paran",
+"flag": {
+"reason": "Ketiv/qere אשדת; 33.3 (subject and sense of חֹבֵב עַמִּים, תֻּכּוּ) obscure; 33.4 refers to Moses in the third person within Moses' speech; the king in Jeshurun (33.5) is unidentified (YHWH or a human king)."
+},
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "corroborates",
+"note": "Kuntillet 'Ajrud inscriptions (c. 800 BCE) name 'YHWH of Teman' (the southern region, associated with Edom) and include a plaster text describing a theophany in which El shines forth and mountains melt, corroborating an association of YHWH with the south and southern theophany language comparable to Seir and Paran; this concerns cultic geography, not the events described.",
+"basis": "direct",
+"uncertain": false,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זָרַח",
+"gloss": "dawn"
+},
+{
+"lemma": "הוֹפִיעַ",
+"gloss": "shine forth"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "מוֹרָשָׁה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Deut.33.6a",
+"ref": "Deut.33.6",
+"end": "Deut.33.6",
+"heb": "יְחִי רְאוּבֵן וְאַל־יָמֹת וִיהִי מְתָיו מִסְפָּר",
+"gloss": "Let Reuben live and not die, and let his men be a number",
+"claim": "Moses' blessing wishes that Reuben live and not die, and that his men be few (or: be numbered).",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Reuben",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "jussive wishes without heading formula"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.3",
+"type": "formula",
+"note": "Reuben first in the tribal sayings",
+"to": [
+"Gen.49.3a"
+]
+}
+],
+"flag": {
+"reason": "וִיהִי מְתָיו מִסְפָּר can mean 'few' or 'numerous'; ambiguous. Simeon is absent from the list."
+},
+"keyTerms": [
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "מִסְפָּר",
+"gloss": "number"
+}
+]
+},
+{
+"id": "Deut.33.7a",
+"ref": "Deut.33.7",
+"end": "Deut.33.7",
+"heb": "וְזֹאת לִיהוּדָה וַיֹּאמַר שְׁמַע יְהוָה קוֹל יְהוּדָה וְאֶל־עַמּוֹ תְּבִיאֶנּוּ … וְעֵזֶר מִצָּרָיו תִּהְיֶה",
+"gloss": "And this for Judah, and he said: Hear, YHWH, the voice of Judah and bring him to his people … and be a help against his adversaries",
+"claim": "Moses' blessing asks YHWH to hear Judah's voice, bring him to his people and help him against his adversaries.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH (prayer for Judah)",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.8",
+"type": "formula",
+"note": "Judah saying in the tribal blessings",
+"to": [
+"Gen.49.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "voice"
+},
+{
+"lemma": "עֵזֶר",
+"gloss": "help"
+},
+{
+"lemma": "צָר",
+"gloss": "adversary"
+}
+]
+},
+{
+"id": "Deut.33.8a",
+"ref": "Deut.33.8",
+"end": "Deut.33.11",
+"heb": "תֻּמֶּיךָ וְאוּרֶיךָ לְאִישׁ חֲסִידֶךָ אֲשֶׁר נִסִּיתוֹ בְּמַסָּה … כִּי שָׁמְרוּ אִמְרָתֶךָ … יוֹרוּ מִשְׁפָּטֶיךָ לְיַעֲקֹב וְתוֹרָתְךָ לְיִשְׂרָאֵל",
+"gloss": "Your Thummim and your Urim to your faithful man whom you tested at Massah … for they kept your word … they teach your judgments to Jacob and your torah to Israel",
+"claim": "Moses' blessing assigns Thummim and Urim to Levi, YHWH's faithful one tested at Massah and Meribah, who disregarded father, mother, brothers and sons because they kept YHWH's word and covenant; Levi teaches YHWH's judgments and torah to Israel and offers incense and whole offerings; YHWH is asked to bless his strength and crush his enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH (concerning Levi)",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"law",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Exod.17.7",
+"type": "back_reference",
+"note": "מַסָּה וּמְרִיבָה",
+"to": [
+"Exod.17.7a"
+]
+},
+{
+"ref": "Exod.32.26",
+"type": "callback",
+"note": "Levites rallying against brothers/sons (32.27-29)",
+"to": [
+"Exod.32.26a"
+]
+},
+{
+"ref": "Exod.28.30",
+"type": "repetition",
+"note": "הָאוּרִים וְהַתֻּמִּים",
+"to": [
+"Exod.28.29a"
+]
+}
+],
+"divergence": "4QTestimonia and LXX reportedly add 'Give to Levi' at the opening of 33.8 (unverified); ketiv בנו / qere בָּנָיו in 33.9.",
+"metaCandidate": "Priestly lot-oracle practice (Urim and Thummim) and ANE divination",
+"flag": {
+"reason": "Antecedent of 'whom you tested' (Levi or the faithful man) and the event at Massah involving Levi are not narrated elsewhere in the same terms; ketiv/qere at 33.9."
+},
+"keyTerms": [
+{
+"lemma": "תֻּמִּים",
+"gloss": "Thummim"
+},
+{
+"lemma": "אוּרִים",
+"gloss": "Urim"
+},
+{
+"lemma": "חָסִיד",
+"gloss": "faithful one"
+},
+{
+"lemma": "הוֹרָה",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "Deut.33.12a",
+"ref": "Deut.33.12",
+"end": "Deut.33.12",
+"heb": "לְבִנְיָמִן אָמַר יְדִיד יְהֹוָה יִשְׁכֹּן לָבֶטַח עָלָיו חֹפֵף עָלָיו כָּל־הַיּוֹם וּבֵין כְּתֵיפָיו שָׁכֵן",
+"gloss": "To Benjamin he said: The beloved of YHWH dwells securely beside him; he shields him all the day and dwells between his shoulders",
+"claim": "Moses' blessing calls Benjamin beloved of YHWH, dwelling securely, shielded all day, with YHWH (or Benjamin) dwelling between his shoulders.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Benjamin",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.27",
+"type": "formula",
+"note": "Benjamin saying in the tribal blessings",
+"to": [
+"Gen.49.27a"
+]
+}
+],
+"flag": {
+"reason": "Referents of the pronouns (who dwells between whose shoulders) are ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "יְדִיד",
+"gloss": "beloved"
+},
+{
+"lemma": "בֶּטַח",
+"gloss": "security"
+},
+{
+"lemma": "שָׁכַן",
+"gloss": "dwell"
+}
+]
+},
+{
+"id": "Deut.33.13a",
+"ref": "Deut.33.13",
+"end": "Deut.33.17",
+"heb": "מְבֹרֶכֶת יְהֹוָה אַרְצוֹ מִמֶּגֶד שָׁמַיִם מִטָּל וּמִתְּהוֹם רֹבֶצֶת תָּחַת … וּרְצוֹן שֹׁכְנִי סְנֶה תָּבוֹאתָה לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו",
+"gloss": "Blessed of YHWH is his land, with the choicest of heaven, with dew, and with the deep crouching beneath … and the favor of the one dwelling in the bush, let it come on the head of Joseph and on the crown of the one set apart among his brothers",
+"claim": "Moses' blessing declares Joseph's land blessed by YHWH with dew, deep waters, sun and moon produce, ancient mountains and the favor of the one dwelling in the bush; Joseph has the majesty of a firstborn bull with wild-ox horns to gore peoples to the ends of the earth, the myriads of Ephraim and thousands of Manasseh.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Joseph",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"reality",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"priority": {
+"heb": "נְזִיר אֶחָיו … בְּכוֹר שׁוֹרוֹ",
+"note": "Joseph is designated set apart among his brothers and as firstborn bull; Ephraim's myriads set against Manasseh's thousands.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.49.25",
+"type": "repetition",
+"note": "בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת",
+"to": [
+"Gen.49.25a"
+]
+},
+{
+"ref": "Gen.49.26",
+"type": "repetition",
+"note": "לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו",
+"to": [
+"Gen.49.25a"
+]
+},
+{
+"ref": "Exod.3.2",
+"type": "callback",
+"note": "rare word סְנֶה (the bush) of YHWH's appearance",
+"to": [
+"Exod.3.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְבֹרֶכֶת",
+"gloss": "blessed"
+},
+{
+"lemma": "טַל",
+"gloss": "dew"
+},
+{
+"lemma": "מֶגֶד",
+"gloss": "choice gift"
+},
+{
+"lemma": "תְּהוֹם",
+"gloss": "deep"
+}
+]
+},
+{
+"id": "Deut.33.18a",
+"ref": "Deut.33.18",
+"end": "Deut.33.19",
+"heb": "שְׂמַח זְבוּלֻן בְּצֵאתֶךָ וְיִשָּׂשכָר בְּאֹהָלֶיךָ עַמִּים הַר־יִקְרָאוּ … כִּי שֶׁפַע יַמִּים יִינָקוּ",
+"gloss": "Rejoice, Zebulun, in your going out, and Issachar in your tents; peoples they call to the mountain … for they suck the abundance of the seas",
+"claim": "Moses' blessing bids Zebulun rejoice in going out and Issachar in their tents; they summon peoples to the mountain to offer right sacrifices, for they draw on the abundance of the seas and the hidden treasures of the sand.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Zebulun and Issachar",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.13",
+"type": "formula",
+"note": "Zebulun and the sea (לְחוֹף יַמִּים)",
+"to": [
+"Gen.49.13a"
+]
+}
+],
+"metaCandidate": "Coastal trade and glass/murex resources of the northern coast",
+"keyTerms": [
+{
+"lemma": "שָׂמַח",
+"gloss": "rejoice"
+},
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "יָם",
+"gloss": "sea"
+}
+]
+},
+{
+"id": "Deut.33.20a",
+"ref": "Deut.33.20",
+"end": "Deut.33.21",
+"heb": "בָּרוּךְ מַרְחִיב גָּד כְּלָבִיא שָׁכֵן … כִּי־שָׁם חֶלְקַת מְחֹקֵק סָפוּן … צִדְקַת יְהוָה עָשָׂה וּמִשְׁפָּטָיו עִם־יִשְׂרָאֵל",
+"gloss": "Blessed is he who enlarges Gad; like a lioness he dwells … for there the portion of a commander is reserved … he did the righteousness of YHWH and his judgments with Israel",
+"claim": "Moses' blessing calls blessed the one who enlarges Gad, who dwells like a lioness tearing arm and scalp, chose the first portion where a commander's share was reserved, came with the heads of the people, and executed YHWH's righteousness and judgments with Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Gad",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"law"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Num.32.1",
+"type": "back_reference",
+"note": "Gad's choice of Transjordan land",
+"to": [
+"Num.32.1a"
+]
+},
+{
+"ref": "Gen.49.19",
+"type": "formula",
+"note": "Gad saying in the tribal blessings",
+"to": [
+"Gen.49.19a"
+]
+}
+],
+"flag": {
+"reason": "33.21 is syntactically difficult (וַיֵּתֵא, סָפוּן, מְחֹקֵק)."
+},
+"keyTerms": [
+{
+"lemma": "רָחַב",
+"gloss": "enlarge"
+},
+{
+"lemma": "לָבִיא",
+"gloss": "lioness"
+},
+{
+"lemma": "חֶלְקָה",
+"gloss": "portion"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Deut.33.22a",
+"ref": "Deut.33.22",
+"end": "Deut.33.23",
+"heb": "דָּן גּוּר אַרְיֵה יְזַנֵּק מִן־הַבָּשָׁן … נַפְתָּלִי שְׂבַע רָצוֹן וּמָלֵא בִּרְכַּת יְהוָה יָם וְדָרוֹם יְרָשָׁה",
+"gloss": "Dan is a lion's whelp; he leaps from Bashan … Naphtali, sated with favor and full of the blessing of YHWH, take possession of sea and south",
+"claim": "Moses' blessing calls Dan a lion's cub leaping from Bashan, and Naphtali sated with favor and full of YHWH's blessing, to possess the sea and the south.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Dan; Naphtali",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"links": [
+{
+"ref": "Gen.49.9",
+"type": "repetition",
+"note": "גּוּר אַרְיֵה (there of Judah)",
+"to": [
+"Gen.49.8a"
+]
+},
+{
+"ref": "Judg.18.29",
+"type": "callback",
+"note": "Dan's northern location",
+"to": [
+"Judg.18.27a"
+]
+}
+],
+"metaCandidate": "Geography of Dan, Bashan and Naphtali (Lake Kinneret region)",
+"flag": {
+"reason": "יָם וְדָרוֹם ('sea and south') for northern Naphtali is geographically unclear; may be 'west and south'."
+},
+"keyTerms": [
+{
+"lemma": "גּוּר",
+"gloss": "cub"
+},
+{
+"lemma": "אַרְיֵה",
+"gloss": "lion"
+},
+{
+"lemma": "רָצוֹן",
+"gloss": "favor"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+}
+]
+},
+{
+"id": "Deut.33.24a",
+"ref": "Deut.33.24",
+"end": "Deut.33.25",
+"heb": "בָּרוּךְ מִבָּנִים אָשֵׁר יְהִי רְצוּי אֶחָיו וְטֹבֵל בַּשֶּׁמֶן רַגְלוֹ בַּרְזֶל וּנְחֹשֶׁת מִנְעָלֶיךָ",
+"gloss": "Blessed above sons is Asher; let him be favored by his brothers and dip his foot in oil; iron and bronze your bolts",
+"claim": "Moses' blessing calls Asher most blessed of sons, favored by his brothers, dipping his foot in oil, with bolts of iron and bronze and strength lasting as his days.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Asher",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.34.10",
+"note": "The narrator states that no prophet arose again in Israel like Moses, whom YHWH knew face to face; cf. Deut.32.51, where YHWH says Moses and Aaron broke faith with him at Meribath-Kadesh."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "tribal blessing",
+"criterion": "לְ + tribe name + אָמַר heading, followed by poetic bicola of wish/prediction"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"priority": {
+"heb": "בָּרוּךְ מִבָּנִים אָשֵׁר",
+"note": "Asher is called blessed above (or: from among) sons.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.49.20",
+"type": "formula",
+"note": "Asher saying in the tribal blessings",
+"to": [
+"Gen.49.20a"
+]
+}
+],
+"metaCandidate": "Olive oil production in western Galilee",
+"flag": {
+"reason": "מִבָּנִים may be comparative ('more than sons') or partitive; hapax דָּבְאֶךָ uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "בַּרְזֶל",
+"gloss": "iron"
+},
+{
+"lemma": "דֹּבֶא",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Deut.33.26a",
+"ref": "Deut.33.26",
+"end": "Deut.33.29",
+"heb": "אֵין כָּאֵל יְשֻׁרוּן רֹכֵב שָׁמַיִם בְעֶזְרֶךָ … אַשְׁרֶיךָ יִשְׂרָאֵל מִי כָמוֹךָ עַם נוֹשַׁע בַּיהוָה",
+"gloss": "There is none like God, Jeshurun, riding the heavens to your help … Happy are you, Israel; who is like you, a people saved by YHWH",
+"claim": "Moses' blessing declares that none is like the God of Jeshurun who rides the heavens to help, the ancient God is a dwelling with everlasting arms beneath, who drove out the enemy; Israel dwells securely in a land of grain and wine, and is happy and incomparable as a people saved by YHWH, its shield and sword.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.33.1",
+"note": "The narrator calls Moses אִישׁ הָאֱלֹהִים, 'the man of God', in introducing the blessing; cf. Deut.34.10."
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "hymnic conclusion",
+"criterion": "incomparability formula אֵין כָּ… and beatitude אַשְׁרֶיךָ in parallel bicola"
+},
+"setting": "Moses' blessing before his death, plains of Moab",
+"priority": {
+"heb": "אֵין כָּאֵל … מִי כָמוֹךָ",
+"note": "God is incomparable; Israel is incomparable among peoples as saved by YHWH.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.15.11",
+"type": "formula",
+"note": "מִי־כָמֹכָה incomparability",
+"to": [
+"Exod.15.11a"
+]
+},
+{
+"ref": "Ps.68.5",
+"type": "repetition",
+"note": "לָרֹכֵב בָּעֲרָבוֹת / רֹכֵב שָׁמַיִם",
+"to": [
+"Ps.68.5a"
+]
+},
+{
+"ref": "Deut.4.7",
+"type": "repetition",
+"note": "כִּי מִי־גוֹי גָּדוֹל … כַּיהוָה אֱלֹהֵינוּ",
+"to": [
+"Deut.4.7a"
+]
+}
+],
+"metaCandidate": "Ugaritic Baal epithet rkb ʿrpt ('rider of the clouds')",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "The Ugaritic epithet of Baal, rkb 'rpt ('rider of the clouds', e.g. KTU 1.2 IV 8, 29; 1.3 II 40), corroborates the motif of a deity riding the heavens to act for his people; here applied to YHWH, so the parallel is of motif.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵזֶר",
+"gloss": "help"
+},
+{
+"lemma": "מְעוֹנָה",
+"gloss": "dwelling"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+},
+{
+"lemma": "אַשְׁרֵי",
+"gloss": "happy"
+}
+]
+},
+{
+"id": "Deut.34.1a",
+"ref": "Deut.34.1",
+"end": "Deut.34.4",
+"heb": "וַיַּעַל מֹשֶׁה … אֶל־הַר נְבוֹ רֹאשׁ הַפִּסְגָּה … וַיַּרְאֵהוּ יְהוָה אֶת־כָּל־הָאָרֶץ … זֹאת הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב לֵאמֹר לְזַרְעֲךָ אֶתְּנֶנָּה",
+"gloss": "And Moses went up … to Mount Nebo, the top of Pisgah … and YHWH showed him all the land … This is the land which I swore to Abraham, Isaac and Jacob, saying: To your seed I will give it",
+"claim": "The narrator states that Moses climbed Mount Nebo to the top of Pisgah opposite Jericho and YHWH showed him the whole land: Gilead to Dan, Naphtali, Ephraim and Manasseh, Judah to the western sea, the Negev and the Jericho plain to Zoar; YHWH tells him this is the land sworn to Abraham, Isaac and Jacob, which he has let him see but which he will not enter.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative itinerary/list with divine speech",
+"criterion": "wayyiqtol chain with list of regions (אֶת … עַד) and quoted divine speech"
+},
+"setting": "Mount Nebo, top of Pisgah",
+"links": [
+{
+"ref": "Deut.32.49",
+"type": "fulfillment",
+"note": "עֲלֵה אֶל־הַר … נְבוֹ … וּרְאֵה → וַיַּעַל … וַיַּרְאֵהוּ",
+"to": [
+"Deut.32.48a"
+]
+},
+{
+"ref": "Gen.12.7",
+"type": "quotation",
+"note": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת",
+"to": [
+"Gen.12.6a"
+]
+},
+{
+"ref": "Deut.3.27",
+"type": "back_reference",
+"note": "עֲלֵה רֹאשׁ הַפִּסְגָּה … כִּי־לֹא תַעֲבֹר",
+"to": [
+"Deut.3.26a"
+]
+},
+{
+"ref": "Gen.50.24",
+"type": "repetition",
+"note": "אֲשֶׁר נִשְׁבַּע לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב",
+"to": [
+"Gen.50.24a"
+]
+}
+],
+"metaCandidate": "Visibility of the named regions from Mount Nebo; location of Zoar and the Jericho oasis ('city of palms')",
+"flag": {
+"reason": "Entry combines narrator report and YHWH's speech; speaker set to YHWH for the claim in 34.4. 'Dan' in 34.1 is a later tribal territory name within a pre-conquest setting."
+},
+"keyTerms": [
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.34.1a -> Deut.32.49: וַיַּעַל",
+"link_words_not_in_target: Deut.34.1a -> Deut.32.49: וַיַּרְאֵהוּ"
+]
+},
+{
+"id": "Deut.34.5a",
+"ref": "Deut.34.5",
+"end": "Deut.34.6",
+"heb": "וַיָּמָת שָׁם מֹשֶׁה עֶבֶד־יְהוָה בְּאֶרֶץ מוֹאָב עַל־פִּי יְהוָה וַיִּקְבֹּר אֹתוֹ בַגַּיְ … וְלֹא־יָדַע אִישׁ אֶת־קְבֻרָתוֹ עַד הַיּוֹם הַזֶּה",
+"gloss": "And Moses the servant of YHWH died there in the land of Moab at the mouth of YHWH, and he buried him in the valley … and no man knows his grave until this day",
+"claim": "The narrator states that Moses, the servant of YHWH, died in Moab according to YHWH's word, was buried in the valley opposite Beth-Peor, and that no one knows his burial place to this day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with עַד הַיּוֹם הַזֶּה notice"
+},
+"setting": "land of Moab, valley opposite Beth-Peor",
+"links": [
+{
+"ref": "Josh.1.1",
+"type": "repetition",
+"note": "מוֹת מֹשֶׁה עֶבֶד יְהוָה",
+"to": [
+"Josh.1.1a"
+]
+},
+{
+"ref": "Deut.32.50",
+"type": "fulfillment",
+"note": "וּמֻת בָּהָר → וַיָּמָת שָׁם מֹשֶׁה",
+"to": [
+"Deut.32.48a"
+]
+},
+{
+"ref": "Deut.3.29",
+"type": "repetition",
+"note": "בַּגַּיְא מוּל בֵּית פְּעוֹר",
+"to": [
+"Deut.3.26a"
+]
+}
+],
+"divergence": "SP and LXX reportedly read 'they buried him' for וַיִּקְבֹּר (unverified).",
+"metaCandidate": "Location of Beth-Peor in Moab",
+"flag": {
+"reason": "Subject of וַיִּקְבֹּר is unexpressed (YHWH or indefinite); עַד הַיּוֹם הַזֶּה places the narrator's vantage after the event."
+},
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "קְבוּרָה",
+"gloss": "grave"
+}
+]
+},
+{
+"id": "Deut.34.7a",
+"ref": "Deut.34.7",
+"end": "Deut.34.8",
+"heb": "וּמֹשֶׁה בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה בְּמֹתוֹ לֹא־כָהֲתָה עֵינוֹ וְלֹא־נָס לֵחֹה … וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת־מֹשֶׁה … שְׁלֹשִׁים יוֹם",
+"gloss": "And Moses was a hundred and twenty years old at his death; his eye was not dim and his vigor had not fled … and the sons of Israel wept for Moses … thirty days",
+"claim": "The narrator states that Moses was 120 at death, his eye undimmed and vigor unabated, and that Israel wept for him thirty days in the plains of Moab until the mourning was complete.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "verbless circumstantial clause then wayyiqtol"
+},
+"setting": "plains of Moab",
+"links": [
+{
+"ref": "Deut.31.2",
+"type": "repetition",
+"note": "בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה",
+"to": [
+"Deut.31.1a"
+]
+},
+{
+"ref": "Num.20.29",
+"type": "repetition",
+"note": "וַיִּבְכּוּ אֶת־אַהֲרֹן שְׁלֹשִׁים יוֹם",
+"to": [
+"Num.20.27a"
+]
+}
+],
+"flag": {
+"reason": "Narrator's report of undiminished vigor stands beside Moses' own statement in 31.2 that he can no longer go out and come in; recorded as both stand."
+},
+"keyTerms": [
+{
+"lemma": "כָּהָה",
+"gloss": "dim"
+},
+{
+"lemma": "לֵחַ",
+"gloss": "vigor"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "אֵבֶל",
+"gloss": "mourning"
+}
+]
+},
+{
+"id": "Deut.34.9a",
+"ref": "Deut.34.9",
+"end": "Deut.34.9",
+"heb": "וִיהוֹשֻׁעַ בִּן־נוּן מָלֵא רוּחַ חָכְמָה כִּי־סָמַךְ מֹשֶׁה אֶת־יָדָיו עָלָיו וַיִּשְׁמְעוּ אֵלָיו בְּנֵי־יִשְׂרָאֵל",
+"gloss": "And Joshua son of Nun was full of the spirit of wisdom, for Moses had laid his hands on him, and the sons of Israel listened to him",
+"claim": "The narrator states that Joshua was full of the spirit of wisdom because Moses had laid his hands on him, and that Israel obeyed him and did as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "verbless clause with כִּי causal clause then wayyiqtol"
+},
+"setting": "plains of Moab",
+"links": [
+{
+"ref": "Num.27.18",
+"type": "fulfillment",
+"note": "וְסָמַכְתָּ אֶת־יָדְךָ עָלָיו … אִישׁ אֲשֶׁר־רוּחַ בּוֹ",
+"to": [
+"Num.27.18a"
+]
+},
+{
+"ref": "Num.27.23",
+"type": "repetition",
+"note": "וַיִּסְמֹךְ אֶת־יָדָיו עָלָיו … כַּאֲשֶׁר דִּבֶּר יְהוָה",
+"to": [
+"Num.27.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "סָמַךְ",
+"gloss": "lay hand"
+}
+]
+},
+{
+"id": "Deut.34.10a",
+"ref": "Deut.34.10",
+"end": "Deut.34.12",
+"heb": "וְלֹא־קָם נָבִיא עוֹד בְּיִשְׂרָאֵל כְּמֹשֶׁה אֲשֶׁר יְדָעוֹ יְהוָה פָּנִים אֶל־פָּנִים לְכָל־הָאֹתוֹת וְהַמּוֹפְתִים … וּלְכֹל הַיָּד הַחֲזָקָה … אֲשֶׁר עָשָׂה מֹשֶׁה לְעֵינֵי כָּל־יִשְׂרָאֵל",
+"gloss": "And there has not arisen again a prophet in Israel like Moses, whom YHWH knew face to face, in all the signs and wonders … and in all the strong hand … which Moses did before the eyes of all Israel",
+"claim": "The narrator states that no prophet has since arisen in Israel like Moses, whom YHWH knew face to face, in all the signs and wonders YHWH sent him to do in Egypt against Pharaoh, his servants and land, and in all the mighty hand and great terror Moses performed before all Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative evaluation/epitaph",
+"criterion": "negated qatal with comparative כְּ and relative clauses"
+},
+"setting": "narrator's retrospective vantage",
+"priority": {
+"heb": "וְלֹא־קָם נָבִיא עוֹד בְּיִשְׂרָאֵל כְּמֹשֶׁה",
+"note": "The text ranks Moses above every subsequent prophet in Israel.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.18.15",
+"type": "callback",
+"note": "נָבִיא … כָּמֹנִי יָקִים לְךָ (a prophet like Moses promised; here none like him arose)",
+"to": [
+"Deut.18.15a"
+]
+},
+{
+"ref": "Exod.33.11",
+"type": "repetition",
+"note": "פָּנִים אֶל־פָּנִים",
+"to": [
+"Exod.33.11a"
+]
+},
+{
+"ref": "Num.12.8",
+"type": "repetition",
+"note": "פֶּה אֶל־פֶּה … unique intimacy of Moses",
+"to": [
+"Num.12.4a"
+]
+},
+{
+"ref": "Deut.29.1",
+"type": "repetition",
+"note": "הָאֹתֹת וְהַמֹּפְתִים … לְפַרְעֹה וּלְכָל־עֲבָדָיו וּלְכָל־אַרְצוֹ",
+"to": [
+"Deut.29.1a"
+]
+}
+],
+"flag": {
+"reason": "This is a direct evaluation of a speaker (Moses) by the narrator; עוֹד implies a narrator's vantage well after Moses' death."
+},
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+}
+]
+}
+]

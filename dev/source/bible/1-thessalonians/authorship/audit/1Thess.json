@@ -1,0 +1,21 @@
+{
+ "book": "1Thess",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions",
+   "problem": "Only one position (50..51) is recorded, described as a 'widely held reckoning' from the Acts sequence and the Gallio anchor, with no named holder. Alternative Pauline chronologies that set the letters' dates independently of, or against, the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles: Studies in Chronology, reported to date the founding visit to Corinth c. AD 41; to be verified) are not recorded. A single unattributed reckoning makes the envelope narrower than the scholarship and privileges one position, contrary to the timeline rule.",
+   "evidence": "1Thess.json scholarship lists one dating position linked to a reference-work page; no alternative chronology appears in scholarship, conflicts or timeline.",
+   "proposed_fix": "Name the holders of the Acts-based reckoning; add the 'letters-first' chronologies (Knox, Lüdemann, Jewett or others) as separate positions with their own ranges once verified from the works, and widen the lane envelope accordingly; or state in basis that alternatives were not examined."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Irenaeus, Against Heresies 5.6.1 cites 1 Thess 5:23 as Paul's 'first Epistle to the Thessalonians'; not recorded.",
+   "evidence": "witnesses[].",
+   "proposed_fix": "Add as tier-4 witness with link."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

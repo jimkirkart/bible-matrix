@@ -1,0 +1,62 @@
+{
+ "unit": "Joel-01",
+ "entries_examined": 28,
+ "verses_examined": 73,
+ "verdicts": {
+  "Joel.1.1a": "ok",
+  "Joel.1.2a": "ok",
+  "Joel.1.5a": "ok",
+  "Joel.1.8a": "minor",
+  "Joel.1.11a": "ok",
+  "Joel.1.13a": "ok",
+  "Joel.1.15a": "minor",
+  "Joel.1.19a": "ok",
+  "Joel.2.1a": "ok",
+  "Joel.2.3a": "minor",
+  "Joel.2.6a": "ok",
+  "Joel.2.10a": "minor",
+  "Joel.2.12a": "major",
+  "Joel.2.15a": "ok",
+  "Joel.2.18a": "ok",
+  "Joel.2.21a": "ok",
+  "Joel.2.25a": "ok",
+  "Joel.3.1a": "minor",
+  "Joel.3.3a": "ok",
+  "Joel.3.5a": "minor",
+  "Joel.4.1a": "minor",
+  "Joel.4.4a": "ok",
+  "Joel.4.9a": "ok",
+  "Joel.4.13a": "minor",
+  "Joel.4.16a": "ok",
+  "Joel.4.17a": "ok",
+  "Joel.4.18a": "minor",
+  "Joel.4.19a": "minor"
+ },
+ "issues": [
+  {
+   "id": "Joel.2.12a",
+   "criterion": 5,
+   "severity": "major",
+   "what": "A priority of kind 'ranking' is recorded for a simple antithesis (do X and not Y); the text states no comparison, and the note builds an interpretation that heart-rending is 'set over' garment-rending.",
+   "evidence": "ORIG 2.13 וְקִרְעוּ לְבַבְכֶם וְאַל־בִּגְדֵיכֶם (MORPH: Vqv2mp + Tn negation, no comparative); entry priority: {\"kind\":\"ranking\",\"note\":\"antithesis: tearing the heart is set over tearing garments\"}",
+   "source": "Joel-01.text.tsv Joel.2.13 ORIG/MORPH; Joel-01.entries.json Joel.2.12a",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 11,
+ "minor_examples": [
+  "Joel.1.8a: the feminine-singular addressee of אֱלִי is unnamed in the text; addressee and claim silently resolve it as 'the land / Judah' without an ambiguity note.",
+  "Joel.1.15a: Ezek.30.2 link note quotes כִּי־קָרוֹב יוֹם, which stands in Ezek 30.3, not 30.2 (the target entry Ezek.30.1a probably covers it).",
+  "Joel.2.3a: claim turns the simile כְּעַם עָצוּם ('like a mighty people') into a plain statement 'a mighty people arrayed for battle'; the Gen.2.8 'callback' shares only the name (Gen 2.8 גַּן־בְּעֵדֶן vs Joel גַן־עֵדֶן) with no explicit callback.",
+  "Joel.2.10a: Mal.3.2 link shares only וּמִי and יוֹם (different verb, מְכַלְכֵּל vs יְכִילֶנּוּ); a thematic link typed 'repetition'.",
+  "Joel.3.1a: Num.11.29 'callback' shares only the common words רוּחַ and the root נבא; thematic.",
+  "Joel.3.5a: the Obad.1.17 back_reference note says 'Joel cites as YHWH said', identifying the prior saying, while the entry's own ambiguity says the text does not identify it (shared wording וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה is real).",
+  "Joel.4.1a: divergence records the ketiv/qere אשוב / אָשִׁיב (real) but no flag is set, contrary to the brief's rule to flag recorded divergences.",
+  "Joel.4.13a: Rev.14.15 link is typed 'quotation' although Revelation has no quotation formula; the parallel (send the sickle, for the harvest is ripe) is real, so 'callback' or 'repetition' would fit better.",
+  "Joel.4.18a: Joel.1.5 back_reference rests on the single word עָסִיס, and its note ('cut off now restored') is the analyst's interpretation.",
+  "Joel.4.19a: claim reads בְּאַרְצָם ('in their land') as Judah's land without noting that it could refer to Egypt's and Edom's land.",
+  "Joel.2.17 (verse): the ENG line reads 'Spare thy people, O LORD' with a lower-case divine pronoun; JPS 1917 elsewhere capitalises (Thy heritage in the same verse); the slip may come from the source edition."
+ ],
+ "unit_observations": "Excerpts are all verbatim (checked after NFC normalisation), coverage is complete across the 73 verses, and nearly all intertextual links (Hos/Mic 1.1, Isa 13.6, Zeph 1.15, Exod 10.14, Exod 34.6, Jonah 3.9/4.2, Ps 79.10, Isa 45.5, Mal 3.23, Obad 17-18, Amos 1.2/9.13, Isa 2.4/Mic 4.3, Acts 2, Rom 10.13) share the stated wording. Speaker handling is careful: shifts between divine first person and prophetic third person are recorded as ambiguities, and the claims keep the attribution neutral. The weaknesses are a few thin or over-typed links and one ranking built from an antithesis.",
+ "auditor_uncertainty": "Whether 'X and not Y' (2.13) should count as a textual ranking is a judgement call; I rated it major because the note interprets it as precedence, but the project owner may accept it. I accepted the 2.2 incomparability formula (כָּמֹהוּ לֹא נִהְיָה) as a superlative-type ranking under the calibration note, and I rated the Rev 14.15 'quotation' typing minor because the clause-level parallel is real; both could reasonably be rated otherwise. The LXX reading at 4.21 (ἐκδικήσω, 'I will avenge') was confirmed from memory, not from a source, and is correctly flagged in the entry."
+}

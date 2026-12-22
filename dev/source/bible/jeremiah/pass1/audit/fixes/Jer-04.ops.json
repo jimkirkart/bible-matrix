@@ -1,0 +1,154 @@
+{
+ "unit": "Jer-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jer.31.33a",
+   "field": "priority",
+   "value": null,
+   "reason": "'לְמִקְטַנָּם וְעַד־גְּדוֹלָם' (31:34) is a merism for all, not a comparative or superlative setting one thing above another, so it is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.31.35a",
+   "ref": "Jer.33.25",
+   "note": "'חֻקֹּת' and 'הַחֻקִּים' (Jer 31:35-36) / 'חֻקּוֹת שָׁמַיִם וָאָרֶץ' (Jer 33:25), the fixed order of creation as pledge for Israel's seed",
+   "reason": "The note quoted 'אֶמְאַס', which stands in Jer 33:26, not in the target verse 33:25; the note now quotes only what 33:25 contains."
+  },
+  {
+   "op": "set",
+   "id": "Jer.32.1a",
+   "field": "divergence",
+   "value": "32:1 ketiv בשנת vs qere בַּשָּׁנָה.",
+   "reason": "The ketiv 'בשנת' stands in 32:1 and was not recorded; the qere 'בַּשָּׁנָה' is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.32.6a",
+   "ref": "Lev.25.25",
+   "note": "shared root: 'הַגְּאֻלָּה' (Jer 32:7) / 'גֹאֲלוֹ' and 'וְגָאַל' (Lev 25:25), redemption of a kinsman's land",
+   "reason": "The note quoted 'גָּאַל … מִמְכַּר אָחִיו', which does not stand in Jer 32:6-8; the link now rests explicitly on the shared root, quoted in both forms."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.32.9a",
+   "finding": "Jer.32.12 (ENG) reads 'Hanamel mine uncle 's son' where the Hebrew has 'חֲנַמְאֵל דֹּדִי'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.32.42a",
+   "ref": "Jer.32.15",
+   "type": "repetition",
+   "reason": "32:43-44 restate the promise of 32:15 ('וְנִקְנָה הַשָּׂדֶה בָּאָרֶץ הַזֹּאת') and do not narrate its fulfilment, so the link is a repetition, not a fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "Jer.34.4a",
+   "field": "form",
+   "value": {
+    "label": "promise oracle",
+    "criterion": "אַךְ שְׁמַע דְּבַר־יְהוָה with messenger formula and closing כִּי־דָבָר אֲנִי־דִבַּרְתִּי"
+   },
+   "reason": "The label 'conditional promise oracle' imposed a condition; 34:4-5 state the promise without any conditional clause."
+  },
+  {
+   "op": "set",
+   "id": "Jer.35.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jeremiah",
+     "of": "Hanan son of Igdaliah",
+     "ref": "Jer.35.4",
+     "note": "called אִישׁ הָאֱלֹהִים, man of God"
+    }
+   ],
+   "reason": "35:3-5 are Jeremiah's first-person report ('וָאָבִא'), and the entry's speaker is typed prophet; the evaluator was given as the narrator."
+  },
+  {
+   "op": "set",
+   "id": "Jer.35.8a",
+   "field": "claim",
+   "value": "The Rechabites state that they have obeyed Jonadab in everything, drinking no wine, building no houses, owning no vineyard, field or seed, and living in tents, and that when Nebuchadrezzar came up against the land they came into Jerusalem from before the Chaldean and Aramean armies.",
+   "reason": "The claim said they came 'only' because of the armies; no restrictive word stands in 35:11."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.35.12a",
+   "ref": "Jer.7.25",
+   "note": "'עֲבָדַי הַנְּבִאִים הַשְׁכֵּים וְשָׁלֹחַ' (Jer 35:15) / 'עֲבָדַי הַנְּבִיאִים יוֹם הַשְׁכֵּם וְשָׁלֹחַ' (Jer 7:25)",
+   "reason": "The source text of Jer 7:25 reads 'הַשְׁכֵּם', so the former note stood in the target verse, contrary to the finding; Jer 35:15 spells 'הַשְׁכֵּים', and the note now quotes each verse in its own spelling."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.37.1a",
+   "ref": "2Kgs.24.17",
+   "type": "callback",
+   "reason": "Jer 37:1 makes no explicit reference to the Kings account, so 'back_reference' overstates the relation; the two verses share wording, quoted in the revised note."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.37.1a",
+   "ref": "2Kgs.24.17",
+   "note": "shared root: 'הִמְלִיךְ' (Jer 37:1) / 'וַיַּמְלֵךְ' (2Kgs 24:17), with 'צִדְקִיָּהוּ' in both, the king of Babylon making Zedekiah king",
+   "reason": "The note quoted no Hebrew from 2Kgs 24:17 and cited Jer 22:24 instead; it now quotes the forms that stand in both verses."
+  },
+  {
+   "op": "set",
+   "id": "Jer.37.1a",
+   "field": "claim",
+   "value": "The narrator states that King Zedekiah son of Josiah reigned in place of Coniah son of Jehoiakim, with the clause 'אֲשֶׁר הִמְלִיךְ נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל בְּאֶרֶץ יְהוּדָה' following.",
+   "reason": "The antecedent of 'אֲשֶׁר הִמְלִיךְ' (Zedekiah or Coniah) was silently resolved to Zedekiah."
+  },
+  {
+   "op": "set",
+   "id": "Jer.37.1a",
+   "field": "ambiguity",
+   "value": "The antecedent of 'אֲשֶׁר הִמְלִיךְ נְבוּכַדְרֶאצַּר' (37:1) may be Zedekiah or Coniah; the verse does not mark it.",
+   "reason": "The open antecedent was not disclosed."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.37.6a",
+   "ref": "Jer.39.8",
+   "type": "repetition",
+   "reason": "Jer 39:8 narrates the burning with shared wording but does not mark it as the fulfilment of 37:8, so the link is a repetition under the rule that 'fulfillment' requires textual marking."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.38.1a",
+   "finding": "metaCandidate names a Gemaryahu bulla, but no Gemariah appears in 38.1-3",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  },
+  {
+   "op": "set",
+   "id": "Jer.38.1a",
+   "field": "divergence",
+   "value": "Ketiv יחיה, qere וְחָיָה (38.2).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'Flagged as unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.38.1a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 38:2, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.38.7a",
+   "field": "claim",
+   "value": "Ebed-melech the Cushite, a eunuch in the king's house, having heard that Jeremiah was put into the cistern, goes out and tells the king, sitting in the Benjamin Gate, that these men have done evil in all they did to Jeremiah the prophet, casting him into the cistern, 'וַיָּמָת תַּחְתָּיו מִפְּנֵי הָרָעָב' (and he has died, or is as good as dead, there of hunger), for there is no more bread in the city.",
+   "reason": "The claim was framed as the narrator's while the speaker is typed Ebed-melech, and it rendered the wayyiqtol 'וַיָּמָת' (38:9) as 'would die' without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.38.7a",
+   "field": "ambiguity",
+   "value": "'וַיָּמָת' (38:9) is a wayyiqtol ('and he died'), yet Jeremiah is alive in 38:10-13; the form is read as a hyperbole or an imminent death, and the text does not resolve it.",
+   "reason": "The difficulty of the form was not disclosed."
+  }
+ ],
+ "unitemised": []
+}

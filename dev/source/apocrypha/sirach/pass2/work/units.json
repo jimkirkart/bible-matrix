@@ -1,0 +1,5317 @@
+{
+ "book": "Sir",
+ "date": "2026-12-15",
+ "note": "Passage boundaries decided in the step 1 reading (see notes.md); Pass 1 ids mapped from the list of Pass 1 ranges only. Range '30.21-30.13b' follows the edition's verse order, in which the verse keyed 30.13b stands after 30.24. Sections' intent fields give the level and basis in brief; sections with an empty towardFirstAudience or withinWhole record nothing clearly found at that level.",
+ "passages": [
+  {
+   "id": "Sir.0.1a",
+   "range": "0.1-0.1",
+   "point": "The translator commends Israel's instruction and wisdom given through the law, the prophets and the other books, and the duty of learners to help outsiders.",
+   "boundaryWording": "(same verse; next unit begins within 0.1)",
+   "pass1": [
+    "Sir.0.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.0.1b",
+   "range": "0.1-0.1",
+   "point": "The translator's grandfather Jesus, steeped in those books, wrote on instruction and wisdom so that learners might advance by living according to the law.",
+   "boundaryWording": "(same verse; next unit begins within 0.1)",
+   "pass1": [
+    "Sir.0.1b"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.0.1c",
+   "range": "0.1-0.1",
+   "point": "The translator asks indulgence, since what is said in Hebrew does not have the same force when translated, as is true also of the law, the prophets and the other books.",
+   "boundaryWording": "(same verse; next unit begins within 0.1)",
+   "pass1": [
+    "Sir.0.1c"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.0.1d",
+   "range": "0.1-0.1",
+   "point": "The translator tells how, in Egypt in the thirty-eighth year of Euergetes, he translated the book for those abroad who wish to learn and to live by the law.",
+   "boundaryWording": "ΠΑΣA σοφία παρὰ Κυρίου, καὶ μετʼ (1.1)",
+   "pass1": [
+    "Sir.0.1d"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.1a",
+   "range": "1.1-1.4",
+   "point": "All wisdom is from the Lord and is beyond human reckoning, for it was created before all things.",
+   "boundaryWording": "ῥίζα σοφίας τίνι ἀπεκαλύφθη; καὶ τὰ (1.6)",
+   "pass1": [
+    "Sir.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.6a",
+   "range": "1.6-1.10",
+   "point": "Only the Lord, the one wise and fearful, knows wisdom's root; he created her and poured her out on his works and supplied her to those who love him.",
+   "boundaryWording": "φόβος Κυρίου δόξα καὶ καύχημα καὶ (1.11)",
+   "pass1": [
+    "Sir.1.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.11a",
+   "range": "1.11-1.12",
+   "point": "The fear of the Lord is glory and gladness, and brings long life and favour at death.",
+   "boundaryWording": "ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν, καὶ (1.14)",
+   "pass1": [
+    "Sir.1.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.14b",
+   "range": "1.14-1.20",
+   "point": "To fear the Lord is the beginning, fullness, crown and root of wisdom.",
+   "boundaryWording": "Οὐ δυνήσεται θυμὸς ἄδικος δικαιωθῆναι· ἡ (1.22)",
+   "pass1": [
+    "Sir.1.14a",
+    "Sir.1.18a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 divided at 1.18 the single series 'ἀρχὴ σοφίας ... πλησμονὴ σοφίας ... στέφανος σοφίας ... ῥίζα σοφίας' (1.14, 16, 18, 20): one point, four headings of the fear of the Lord."
+  },
+  {
+   "id": "Sir.1.22a",
+   "range": "1.22-1.24",
+   "point": "Unjust anger brings a fall, while the patient man holds out until the time and gains joy.",
+   "boundaryWording": "ἐν θησαυροῖς σοφίας παραβολὴ ἐπιστήμης, βδέλυγμα (1.25)",
+   "pass1": [
+    "Sir.1.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.25a",
+   "range": "1.25-1.27",
+   "point": "Whoever desires wisdom must keep the commandments, for the Lord gives her, and wisdom and instruction are the fear of the Lord.",
+   "boundaryWording": "μὴ ἀπειθήσῃς φόβῳ Κυρίου, καὶ μὴ (1.28)",
+   "pass1": [
+    "Sir.1.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.1.28a",
+   "range": "1.28-1.30",
+   "point": "Do not approach the fear of the Lord with a double heart, hypocrisy or self-exaltation, lest the Lord expose and cast you down.",
+   "boundaryWording": "Τέκνον, εἰ προσέρχῃ δουλεύειν Κυρίῳ θεῷ, (2.1)",
+   "pass1": [
+    "Sir.1.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.2.1b",
+   "range": "2.1-2.6",
+   "point": "Whoever comes to serve the Lord must prepare for testing, hold fast and accept humiliation, since gold and men are proved in the furnace, and must trust him.",
+   "boundaryWording": "οἱ φοβούμενοι τὸν κύριον, ἀναμείνατε τὸ (2.7)",
+   "pass1": [
+    "Sir.2.1a",
+    "Sir.2.4a"
+   ],
+   "change": "join",
+   "reason": "2.4-6 continues the instruction begun at 2.1 ('ἑτοίμασον τὴν ψυχήν σου εἰς πειρασμόν'): accepting what comes (2.4) and the reason 'ἐν πυρὶ δοκιμάζεται χρυσός' (2.5) belong to the same point; the new address 'οἱ φοβούμενοι τὸν κύριον' begins 2.7."
+  },
+  {
+   "id": "Sir.2.7b",
+   "range": "2.7-2.11",
+   "point": "Those who fear the Lord are to wait for his mercy, trust and hope, for no one who trusted him was forsaken, since the Lord is compassionate and saves.",
+   "boundaryWording": "οὐαὶ καρδίαις δειλαῖς καὶ χερσὶν παρειμέναις, (2.12)",
+   "pass1": [
+    "Sir.2.7a",
+    "Sir.2.10a"
+   ],
+   "change": "join",
+   "reason": "2.10-11 gives the grounds ('ἐμβλέψατε εἰς ἀρχαίας γενεάς ... διότι οἰκτείρμων καὶ ἐλεήμων ὁ κύριος') for the exhortations of 2.7-9; the woes begin a new point at 2.12."
+  },
+  {
+   "id": "Sir.2.12a",
+   "range": "2.12-2.14",
+   "point": "Woe to the faint-hearted, the double-pathed and those who have lost endurance, for they will not stand when the Lord visits.",
+   "boundaryWording": "οἱ φοβούμενοι Κύριον οὐκ ἀπειθήσουσιν ῥημάτων (2.15)",
+   "pass1": [
+    "Sir.2.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.2.15a",
+   "range": "2.15-2.17",
+   "point": "Those who fear and love the Lord obey his words, keep his ways, seek his pleasure, are filled with the law and humble themselves before him.",
+   "boundaryWording": "ἐμπεσούμεθα εἰς χεῖρας Κυρίου καὶ οὐκ (2.18)",
+   "pass1": [
+    "Sir.2.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.2.18a",
+   "range": "2.18-2.18",
+   "point": "Let us fall into the Lord's hands rather than men's, for his mercy is as great as his majesty.",
+   "boundaryWording": "Ἐμοῦ τοῦ πατρὸς ἀκούσατε, τέκνα, καὶ (3.1)",
+   "pass1": [
+    "Sir.2.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.1a",
+   "range": "3.1-3.2",
+   "point": "Children are to heed their father, for the Lord has given the father honour and the mother authority over the children.",
+   "boundaryWording": "ὁ τιμῶν πατέρα ἐξιλάσεται ἁμαρτίας· (3.3)",
+   "pass1": [
+    "Sir.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.3a",
+   "range": "3.3-3.7",
+   "point": "Honouring father and mother atones for sins, stores up treasure, brings joy in children, answered prayer and long life.",
+   "boundaryWording": "ἐν ἔργῳ καὶ λόγῳ τίμα τὸν (3.8)",
+   "pass1": [
+    "Sir.3.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.8a",
+   "range": "3.8-3.11",
+   "point": "Honour your father in deed and word to receive his blessing, for a parent's blessing establishes a house and a man's glory comes from his father's honour.",
+   "boundaryWording": "τέκνον, ἀντιλαβοῦ ἐν γήρᾳ πατρός σου, (3.12)",
+   "pass1": [
+    "Sir.3.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.12a",
+   "range": "3.12-3.16",
+   "point": "Support your father in old age and bear with his failing mind; such kindness atones, while forsaking a parent is blasphemy and cursed by the Lord.",
+   "boundaryWording": "Τέκνον, ἐν πρᾳύτητι τὰ ἔργα σου (3.17)",
+   "pass1": [
+    "Sir.3.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.17a",
+   "range": "3.17-3.20",
+   "point": "The greater you are, the more humble yourself, and you will find favour with the Lord, who is glorified by the humble.",
+   "boundaryWording": "χαλεπώτερά σου μὴ ζήτει. καὶ ἰσχυρότερά (3.21)",
+   "pass1": [
+    "Sir.3.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.21a",
+   "range": "3.21-3.25",
+   "point": "Do not search out things too hard for you, but ponder what is commanded, for conjecture has led many astray.",
+   "boundaryWording": "καὶ ὁ ἀγαπῶν κίνδυνον ἐν αὐτῷ (3.26)",
+   "pass1": [
+    "Sir.3.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.26a",
+   "range": "3.26-3.28",
+   "point": "A hard heart ends in evil and the proud man's affliction has no cure, for wickedness has taken root in him.",
+   "boundaryWording": "καρδία συνετοῦ διανοηθήσεται παραβολήν, καὶ οὖς (3.29)",
+   "pass1": [
+    "Sir.3.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.3.29a",
+   "range": "3.29-3.29",
+   "point": "The understanding heart ponders a proverb and the attentive ear is the wise man's desire.",
+   "boundaryWording": "πῦρ φλογιζόμενον ἀποσβέσει ὕδωρ, καὶ ἐλεημοσύνη (3.30)",
+   "pass1": [
+    "Sir.3.29a"
+   ],
+   "change": "split",
+   "reason": "3.29 ('καρδία συνετοῦ διανοηθήσεται παραβολήν') is a saying with its own point, distinct from almsgiving in 3.30-31 ('ἐλεημοσύνη ἐξιλάσεται ἁμαρτίας')."
+  },
+  {
+   "id": "Sir.3.30a",
+   "range": "3.30-3.31",
+   "point": "As water quenches fire, almsgiving atones for sins, and the one who repays kindness finds support when he falls.",
+   "boundaryWording": "Τέκνον, τὴν ζωὴν τοῦ πτωχοῦ μὴ (4.1)",
+   "pass1": [
+    "Sir.3.29a"
+   ],
+   "change": "split",
+   "reason": "Split from Pass 1 3.29a: 3.30-31 make their own point on almsgiving and repaying kindness."
+  },
+  {
+   "id": "Sir.4.1a",
+   "range": "4.1-4.6",
+   "point": "Do not deprive or turn away the poor and needy, for their Maker hears the bitter man's curse.",
+   "boundaryWording": "προσφιλῆ συναγωγῇ σεαυτὸν ποίει, καὶ μεγιστᾶνι (4.7)",
+   "pass1": [
+    "Sir.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.4.7a",
+   "range": "4.7-4.10",
+   "point": "Be gracious, listen to the poor, rescue the wronged and be a father to orphans, and you will be like a son of the Most High.",
+   "boundaryWording": "Ἡ σοφία υἱοὺς ἑαυτῇ ἀνύψωσεν, καὶ (4.11)",
+   "pass1": [
+    "Sir.4.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.4.11a",
+   "range": "4.11-4.16",
+   "point": "Wisdom exalts her sons: those who love, serve and obey her gain life, glory and the Lord's love.",
+   "boundaryWording": "ὅτι διεστραμμένως πορεύεται μετʼ αὐτοῦ ἐν (4.17)",
+   "pass1": [
+    "Sir.4.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.4.17a",
+   "range": "4.17-4.19",
+   "point": "Wisdom first tests her disciple with discipline until she can trust him, then reveals her secrets, but abandons him if he strays.",
+   "boundaryWording": "Συντήρησον καιρὸν καὶ φύλαξαι ἀπὸ πονηροῦ, (4.20)",
+   "pass1": [
+    "Sir.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.4.20b",
+   "range": "4.20-4.28",
+   "point": "Feel shame rightly: do not hold back a word in its season, confess your sins, and fight for the truth to death, and the Lord will fight for you.",
+   "boundaryWording": "μὴ γίνου τραχὺς ἐν γλώσσῃ σου, (4.29)",
+   "pass1": [
+    "Sir.4.20a",
+    "Sir.4.24a"
+   ],
+   "change": "join",
+   "reason": "Pass 1's boundary at 4.24 separated the reason 'ἐν γὰρ λόγῳ γνωσθήσεται σοφία' (4.24) from the command it grounds 'μὴ κωλύσῃς λόγον ἐν καιρῷ σωτηρίας' (4.23); 4.20-28 is one point on right and wrong shame and boldness for the truth."
+  },
+  {
+   "id": "Sir.4.29a",
+   "range": "4.29-4.31",
+   "point": "Do not be harsh in speech or at home, nor quick to take and slow to give.",
+   "boundaryWording": "μὴ ἔπεχε ἐπὶ τοῖς χρήμασίν σου, (5.1)",
+   "pass1": [
+    "Sir.4.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.5.1b",
+   "range": "5.1-5.8",
+   "point": "Do not presume on wealth, strength or the Lord's patience to sin, for mercy and wrath are both with him and his wrath comes suddenly.",
+   "boundaryWording": "μὴ λίκμα ἐν παντὶ ἀνέμῳ, καὶ (5.9)",
+   "pass1": [
+    "Sir.5.1a",
+    "Sir.5.4a",
+    "Sir.5.8a"
+   ],
+   "change": "join",
+   "reason": "'μὴ ἔπεχε ἐπὶ τοῖς χρήμασίν σου' (5.1) and 'μὴ ἔπεχε ἐπὶ χρήμασιν ἀδίκοις' (5.8) frame one point (inclusio), with the 'μὴ εἴπῃς' series (5.1, 3, 4, 6) on presumption; Pass 1 split it in three."
+  },
+  {
+   "id": "Sir.5.9b",
+   "range": "5.9-6.1",
+   "point": "Be steady and single in word, quick to hear and slow to answer, and not a double-tongued whisperer, for shame falls on the double-tongued.",
+   "boundaryWording": "μὴ ἐπάρῃς σεαυτὸν ἐν βουλῇ ψυχῆς (6.2)",
+   "pass1": [
+    "Sir.5.9a",
+    "Sir.5.14a"
+   ],
+   "change": "join",
+   "reason": "'οὕτως ὁ ἁμαρτωλὸς ὁ δίγλωσσος' stands at 5.9 and 6.1, framing one point on steadfast and single speech; Pass 1 divided it at 5.14."
+  },
+  {
+   "id": "Sir.6.2a",
+   "range": "6.2-6.4",
+   "point": "Do not exalt yourself in your passion, for an evil soul destroys its owner like a bull goring.",
+   "boundaryWording": "λάρυγξ γλυκὺς πληθυνεῖ φίλους αὐτοῦ, καὶ (6.5)",
+   "pass1": [
+    "Sir.6.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.6.5b",
+   "range": "6.5-6.13",
+   "point": "Pleasant speech wins many friends, but take one counsellor in a thousand and test a friend before trusting him, for many friends fail in trouble.",
+   "boundaryWording": "φίλος πιστὸς σκέπη κραταιά· ὁ δὲ (6.14)",
+   "pass1": [
+    "Sir.6.5a",
+    "Sir.6.7a"
+   ],
+   "change": "join",
+   "reason": "6.6 'οἱ δὲ σύμβουλοί σου εἷς ἀπὸ χιλίων' leads directly to 6.7 'εἰ κτᾶσαι φίλον, ἐν πειρασμῷ κτῆσαι αὐτόν'; one point on choosing friends with care; the faithful friend begins 6.14."
+  },
+  {
+   "id": "Sir.6.14a",
+   "range": "6.14-6.17",
+   "point": "A faithful friend is a strong shelter and beyond price, and those who fear the Lord will find such a friend.",
+   "boundaryWording": "Τέκνον, ἐκ νεότητός σου ἐπίλεξαι παιδίαν, (6.18)",
+   "pass1": [
+    "Sir.6.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.6.18a",
+   "range": "6.18-6.22",
+   "point": "Seek instruction from youth and work for wisdom like a farmer; she is harsh to the undisciplined and not plain to many.",
+   "boundaryWording": "ἄκουσον, τέκνον, καὶ δέξαι γνώμην μου, (6.23)",
+   "pass1": [
+    "Sir.6.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.6.23a",
+   "range": "6.23-6.31",
+   "point": "Put on wisdom's fetters and yoke wholeheartedly, and in the end they will become protection, rest and a robe of glory.",
+   "boundaryWording": "ἐὰν θέλῃς, τέκνον, παιδευθήσῃ, καὶ ἐὰν (6.32)",
+   "pass1": [
+    "Sir.6.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.6.32a",
+   "range": "6.32-6.37",
+   "point": "You become wise by willing to listen, attaching yourself to the wise and meditating on the Lord's commandments, and he will give you wisdom.",
+   "boundaryWording": "Μὴ ποίει κακά, καὶ οὐ μή (7.1)",
+   "pass1": [
+    "Sir.6.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.1a",
+   "range": "7.1-7.3",
+   "point": "Do no evil and keep from injustice, for what one sows one reaps sevenfold.",
+   "boundaryWording": "μὴ ζήτει παρὰ Κυρίου ἡγεμονίαν, μηδὲ (7.4)",
+   "pass1": [
+    "Sir.7.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.4a",
+   "range": "7.4-7.7",
+   "point": "Do not seek high office or a judgeship, lest you be unable to remove injustice and stumble before the powerful.",
+   "boundaryWording": "μὴ καταδεσμεύσῃς δὶς ἁμαρτίαν, ἐν γὰρ (7.8)",
+   "pass1": [
+    "Sir.7.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.8a",
+   "range": "7.8-7.10",
+   "point": "Do not repeat sin or think many gifts will buy God's acceptance; be not faint-hearted in prayer or neglect almsgiving.",
+   "boundaryWording": "μὴ καταγέλα ἄνθρωπον ὄντα ἐν πικρίᾳ (7.11)",
+   "pass1": [
+    "Sir.7.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.11a",
+   "range": "7.11-7.14",
+   "point": "Do not mock the embittered, lie, or babble before elders and in prayer, for God humbles and exalts.",
+   "boundaryWording": "μὴ μισήσῃς ἐπίπονον ἐργασίαν καὶ γεωργίαν (7.15)",
+   "pass1": [
+    "Sir.7.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.15a",
+   "range": "7.15-7.17b",
+   "point": "Do not hate the toil the Most High created, nor count yourself among sinners; humble yourself, for the punishment of the ungodly is fire and worm.",
+   "boundaryWording": "μὴ ἀλλάξῃς φίλον ἕνεκεν ἀδιαφόρου, μηδὲ (7.18)",
+   "pass1": [
+    "Sir.7.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.18a",
+   "range": "7.18-7.21",
+   "point": "Value a friend, brother, wise wife and faithful servant above wealth and do not deny a good servant his freedom.",
+   "boundaryWording": "Κτήνη σοί ἐστιν ; ἐπισκέπτου αὐτά, (7.22)",
+   "pass1": [
+    "Sir.7.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.22a",
+   "range": "7.22-7.26",
+   "point": "Care for what is yours: livestock, sons to be disciplined, daughters to be guarded and married, and a wife to be kept.",
+   "boundaryWording": "ἐν ὅλῃ καρδίᾳ δόξασον τὸν πατέρα (7.27)",
+   "pass1": [
+    "Sir.7.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.27a",
+   "range": "7.27-7.28",
+   "point": "Honour father and mother with your whole heart, remembering that you were born through them and cannot repay them.",
+   "boundaryWording": "ἐν ὅλῃ ψυχῇ σου εὐλαβοῦ τὸν (7.29)",
+   "pass1": [
+    "Sir.7.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.29a",
+   "range": "7.29-7.31",
+   "point": "Fear and love the Lord with all your soul and strength and honour his priests by giving their portion as commanded.",
+   "boundaryWording": "καὶ πτωχῷ ἔκτεινον τὴν χεῖρά σου, (7.32)",
+   "pass1": [
+    "Sir.7.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.7.32a",
+   "range": "7.32-7.36",
+   "point": "Stretch out your hand to the poor, the dead, the mourning and the sick, and remember your end, so that you will not sin.",
+   "boundaryWording": "Μὴ διαμάχου μετὰ ἀνθρώπου δυνάστου, μὴ (8.1)",
+   "pass1": [
+    "Sir.7.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.1a",
+   "range": "8.1-8.3",
+   "point": "Do not quarrel with the powerful, the rich or the loud-tongued, lest you fall into their hands.",
+   "boundaryWording": "μὴ πρόσπαιζε ἀπαιδεύτῳ, ἵνα μὴ ἀτιμάζωνται (8.4)",
+   "pass1": [
+    "Sir.8.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.4a",
+   "range": "8.4-8.7",
+   "point": "Do not jest with the uneducated or reproach the penitent, the old or the dead, remembering that all share these states.",
+   "boundaryWording": "μὴ παρίδῃς διήγημα σοφῶν, καὶ ἐν (8.8)",
+   "pass1": [
+    "Sir.8.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.8a",
+   "range": "8.8-8.9",
+   "point": "Do not neglect the discourse of the wise and the old, for from them you learn instruction and how to answer.",
+   "boundaryWording": "μὴ ἔκκαιε ἄνθρακας ἁμαρτωλοῦ, μὴ ἐμπυρισθῇς (8.10)",
+   "pass1": [
+    "Sir.8.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.10a",
+   "range": "8.10-8.11",
+   "point": "Do not kindle a sinner's coals or give way to an insolent man, lest you be burned or ensnared.",
+   "boundaryWording": "μὴ δανίσῃς ἀνθρώπῳ ἰσχυροτέρῳ σου, καὶ (8.12)",
+   "pass1": [
+    "Sir.8.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.12a",
+   "range": "8.12-8.14",
+   "point": "Do not lend, stand surety or go to law beyond your strength or against a judge.",
+   "boundaryWording": "μετὰ τολμηροῦ μὴ πορεύου ἐν ὁδῷ, (8.15)",
+   "pass1": [
+    "Sir.8.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.8.15a",
+   "range": "8.15-8.19",
+   "point": "Do not travel with the reckless, fight the hot-tempered, consult the fool or open your heart to strangers.",
+   "boundaryWording": "Μὴ ζήλου γυναῖκα τοῦ κόλπου σου, (9.1)",
+   "pass1": [
+    "Sir.8.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.9.1b",
+   "range": "9.1-9.9",
+   "point": "Do not give your soul to any woman, whether your own wife, a harlot, a singer, a virgin or another man's wife, lest you fall and lose your inheritance.",
+   "boundaryWording": "Μὴ ἐγκαταλίπῃς φίλον ἀρχαῖον, ὁ γὰρ (9.10)",
+   "pass1": [
+    "Sir.9.1a",
+    "Sir.9.6a"
+   ],
+   "change": "join",
+   "reason": "9.1-9 is one point (do not give your soul to a woman), stated at 9.2 'μὴ δῷς γυναικὶ τὴν ψυχήν σου' and repeated at 9.6 'μὴ δῷς πόρναις τὴν ψυχήν σου'; Pass 1 split it at 9.6."
+  },
+  {
+   "id": "Sir.9.10a",
+   "range": "9.10-9.12",
+   "point": "Keep an old friend and do not envy the sinner's glory, for his overthrow is coming.",
+   "boundaryWording": "μακρὰν ἄπεχε ἀπὸ ἀνθρώπου ὃς ἔχει (9.13)",
+   "pass1": [
+    "Sir.9.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.9.13a",
+   "range": "9.13-9.13",
+   "point": "Keep far from one who has power to kill, for near him you walk among snares.",
+   "boundaryWording": "κατὰ τὴν ἰσχύν σου στόχασαι τοὺς (9.14)",
+   "pass1": [
+    "Sir.9.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.9.14a",
+   "range": "9.14-9.16",
+   "point": "Take counsel with the wise, talk of the law of the Most High, eat with the righteous and boast in the fear of the Lord.",
+   "boundaryWording": "ἐν χειρὶ τεχνικῶν ἔργον ἐπαινεσθήσεται, καὶ (9.17)",
+   "pass1": [
+    "Sir.9.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.9.17a",
+   "range": "9.17-9.18",
+   "point": "Work is praised by the craftsman's hand and a leader by his word, but the loud-tongued and rash man is hated.",
+   "boundaryWording": "Κριτὴς σοφὸς παιδεύσει τὸν λαὸν αὐτοῦ, (10.1)",
+   "pass1": [
+    "Sir.9.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.1a",
+   "range": "10.1-10.3",
+   "point": "A wise judge disciplines his people and the people become like their ruler, so an undisciplined king destroys his people.",
+   "boundaryWording": "ἐν χειρὶ Κυρίου ἐξουσία τῆς γῆς. (10.4)",
+   "pass1": [
+    "Sir.10.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.4a",
+   "range": "10.4-10.5",
+   "point": "Authority over the earth and a man's success are in the Lord's hand, who raises up the right ruler in season.",
+   "boundaryWording": "Ἐπὶ παντὶ ἀδικήματι μὴ μηνιάσῃς τῷ (10.6)",
+   "pass1": [
+    "Sir.10.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.6a",
+   "range": "10.6-10.8",
+   "point": "Do not act in insolence, for pride is hateful to God and men, and kingdoms pass from nation to nation through injustice.",
+   "boundaryWording": "τί ὑπερηφανεύεται γῆ καὶ σποδός; ὅτι (10.9)",
+   "pass1": [
+    "Sir.10.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.9a",
+   "range": "10.9-10.11",
+   "point": "Why is dust and ashes proud, when even a king dies and is inherited by worms?",
+   "boundaryWording": "ἀρχὴ ὑπερηφανίας ἀνθρώπου ἀφισταμένου ἀπὸ Κυρίου, (10.12)",
+   "pass1": [
+    "Sir.10.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.12a",
+   "range": "10.12-10.13",
+   "point": "Pride begins when a man departs from the Lord, and sin is pride's beginning, so the Lord brings calamity on the proud.",
+   "boundaryWording": "θρόνους ἀρχόντων καθεῖλεν ὁ κύριος. καὶ (10.14)",
+   "pass1": [
+    "Sir.10.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.14b",
+   "range": "10.14-10.18",
+   "point": "The Lord has overthrown the thrones and roots of the proud nations and put the humble in their place, for pride was not created for men.",
+   "boundaryWording": "σπέρμα ἔντιμον ποῖον; σπέρμα ἀνθρώπου· σπέρμα (10.19)",
+   "pass1": [
+    "Sir.10.14a",
+    "Sir.10.18a"
+   ],
+   "change": "split+join",
+   "reason": "10.18 'οὐκ ἔκτισται ἀνθρώποις ὑπερηφανία' concludes the pride unit (inclusio with 10.7 'μισητὴ ... ὑπερηφανία'); Pass 1 joined it to 10.19-20, which begins the new point on true honour ('σπέρμα ἔντιμον ποῖον;')."
+  },
+  {
+   "id": "Sir.10.19a",
+   "range": "10.19-10.25",
+   "point": "The honoured are those who fear the Lord, whether rich or poor, and none is greater than the one who fears the Lord.",
+   "boundaryWording": "Μὴ σοφίζου ποιῆσαι τὸ ἔργον σου, (10.26)",
+   "pass1": [
+    "Sir.10.18a",
+    "Sir.10.22a"
+   ],
+   "change": "split+join",
+   "reason": "10.19-20 (from Pass 1 10.18a) and 10.22-25 (Pass 1 10.22a) are one point on who is honoured, culminating in 'οὐκ ἔστιν αὐτῶν τις μείζων τοῦ φοβουμένου τὸν κύριον' (10.24)."
+  },
+  {
+   "id": "Sir.10.26a",
+   "range": "10.26-10.27",
+   "point": "Do not show off when in need; better a worker with plenty than a boaster without bread.",
+   "boundaryWording": "τέκνον, ἐν πρᾳύτητι δόξασον τὴν ψυχήν (10.28)",
+   "pass1": [
+    "Sir.10.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.10.28a",
+   "range": "10.28-10.31",
+   "point": "Honour your own soul in meekness, for the poor man is honoured for his knowledge as the rich for his wealth.",
+   "boundaryWording": "σοφία ταπεινοῦ ἀνύψωσεν κεφαλήν, καὶ ἐν (11.1)",
+   "pass1": [
+    "Sir.10.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.1a",
+   "range": "11.1-11.3",
+   "point": "Wisdom lifts the head of the lowly, so do not praise or despise a man for his looks, as the small bee yields the sweetest fruit.",
+   "boundaryWording": "ἐν περιβολῇ ἱματίων μὴ καυχήσῃ, καὶ (11.4)",
+   "pass1": [
+    "Sir.11.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.4a",
+   "range": "11.4-11.6",
+   "point": "Do not boast in clothing or glory, for the Lord's works are hidden and he has seated the unknown on thrones and dishonoured the mighty.",
+   "boundaryWording": "πρὶν ἐξετάσῃς μὴ μέμψῃ, νόησον πρῶτον (11.7)",
+   "pass1": [
+    "Sir.11.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.7a",
+   "range": "11.7-11.9",
+   "point": "Examine before you blame and listen before you answer, and do not meddle in disputes that are not yours.",
+   "boundaryWording": "τέκνον, μὴ περὶ πολλὰ ἔστωσαν αἱ (11.10)",
+   "pass1": [
+    "Sir.11.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.10a",
+   "range": "11.10-11.13",
+   "point": "Much striving does not secure success, while the Lord may look on the weak man for good and lift him up.",
+   "boundaryWording": "ἀγαθὰ καὶ κακά, ζωὴ καὶ θάνατος, (11.14)",
+   "pass1": [
+    "Sir.11.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.14a",
+   "range": "11.14-11.17",
+   "point": "Good and evil, life and death, poverty and wealth come from the Lord, and his gift remains with the godly.",
+   "boundaryWording": "ἔστιν πλουτῶν ἀπὸ προσοχῆς καὶ σφιγγίας (11.18)",
+   "pass1": [
+    "Sir.11.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.18a",
+   "range": "11.18-11.19",
+   "point": "The man who grows rich by stinting and says he now has rest does not know when he will die and leave all to others.",
+   "boundaryWording": "στῆθι ἐν διαθήκῃ σου καὶ ὁμίλει (11.20)",
+   "pass1": [
+    "Sir.11.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.20a",
+   "range": "11.20-11.22",
+   "point": "Stand by your task and trust the Lord rather than envy sinners, for he can suddenly make the poor rich and blesses the godly.",
+   "boundaryWording": "μὴ εἴπῃς Τίς ἐστίν μου χρεία, (11.23)",
+   "pass1": [
+    "Sir.11.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.11.23b",
+   "range": "11.23-11.28",
+   "point": "Do not say you lack nothing or fear nothing, for the Lord repays at the day of death and a man's deeds are revealed at his end; call no one happy before death.",
+   "boundaryWording": "Μὴ πάντα ἄνθρωπον εἴσαγε εἰς τὸν (11.29)",
+   "pass1": [
+    "Sir.11.23a",
+    "Sir.11.27a"
+   ],
+   "change": "join",
+   "reason": "11.26 'ἐν ἡμέρᾳ τελευτῆς ἀποδοῦναι' and 11.27-28 'ἐν συντελείᾳ ἀνθρώπου ἀποκάλυψις ἔργων αὐτοῦ ... πρὸ τελευτῆς μὴ μακάριζε μηδένα' develop one point; 11.25 and 11.27 are parallel lines."
+  },
+  {
+   "id": "Sir.11.29a",
+   "range": "11.29-11.34",
+   "point": "Do not bring every man into your house, for the crafty proud man lies in wait like a decoy and the stranger will estrange you from your own.",
+   "boundaryWording": "ἐὰν εὖ ποιῇς, γνῶθι τίνι ποιεῖς, (12.1)",
+   "pass1": [
+    "Sir.11.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.12.1b",
+   "range": "12.1-12.7",
+   "point": "When you do good, know to whom: give to the godly and good, not to the sinner, for the Most High hates sinners and repays the godly.",
+   "boundaryWording": "Οὐκ ἐκδικηθήσεται ἐν ἀγαθοῖς ὁ φίλος, (12.8)",
+   "pass1": [
+    "Sir.12.1a",
+    "Sir.12.5a"
+   ],
+   "change": "join",
+   "reason": "'δὸς τῷ εὐσεβεῖ, καὶ μὴ ἀντιλάβῃ τοῦ ἁμαρτωλοῦ' (12.4) and 'δὸς τῷ ἀγαθῷ, καὶ μὴ ἀντιλάβῃ τοῦ ἁμαρτωλοῦ' (12.7) frame one point; Pass 1's boundary at 12.5 cut through the frame."
+  },
+  {
+   "id": "Sir.12.8a",
+   "range": "12.8-12.9",
+   "point": "A friend is not known in prosperity nor is an enemy hidden in adversity.",
+   "boundaryWording": "μὴ πιστεύσῃς τῷ ἐχθρῷ σου εἰς (12.10)",
+   "pass1": [
+    "Sir.12.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.12.10a",
+   "range": "12.10-12.12",
+   "point": "Never trust an enemy, even when he humbles himself, and do not set him beside you lest he take your place.",
+   "boundaryWording": "τίς ἐλεήσει ἐπαοιδὸν ὀφιόδηκτον καὶ πάντας (12.13)",
+   "pass1": [
+    "Sir.12.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.12.13a",
+   "range": "12.13-12.15",
+   "point": "No one pities a charmer bitten by a snake, nor the man who keeps company with a sinner and shares his sins.",
+   "boundaryWording": "καὶ ἐν τοῖς χείλεσιν αὐτοῦ γλυκανεῖ (12.16)",
+   "pass1": [
+    "Sir.12.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.12.16a",
+   "range": "12.16-12.18",
+   "point": "The enemy is sweet with his lips and weeps, but plots your overthrow and will rejoice at your fall.",
+   "boundaryWording": "Ὁ ἁπτόμενος πίσσης μολυνθήσεται, καὶ ὁ (13.1)",
+   "pass1": [
+    "Sir.12.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.13.1b",
+   "range": "13.1-13.7",
+   "point": "Do not associate with one stronger or richer than you, for like pitch he defiles and he uses, exhausts and mocks the poorer man.",
+   "boundaryWording": "πρόσεχε μὴ ἀποπλανηθῇς, καὶ μὴ ταπεινωθῇς (13.8)",
+   "pass1": [
+    "Sir.13.1a",
+    "Sir.13.3a"
+   ],
+   "change": "join",
+   "reason": "13.3-7 gives the reason for the command of 13.1-2 ('ἰσχυροτέρῳ σου καὶ πλουσιωτέρῳ μὴ κοινώνει'): the rich man exploits the poorer; one point."
+  },
+  {
+   "id": "Sir.13.8a",
+   "range": "13.8-13.13",
+   "point": "When a powerful man invites you, keep a careful distance and guard your words, for he tests you.",
+   "boundaryWording": "πᾶν ζῷον ἀγαπᾷ τὸ ὅμοιον αὐτῷ, (13.15)",
+   "pass1": [
+    "Sir.13.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.13.15a",
+   "range": "13.15-13.20",
+   "point": "Every creature loves its like, so the sinner has no fellowship with the godly nor the rich with the poor.",
+   "boundaryWording": "πλούσιος σαλευόμενος στηρίζεται ὑπὸ φίλων, ταπεινὸς (13.21)",
+   "pass1": [
+    "Sir.13.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.13.21b",
+   "range": "13.21-13.24",
+   "point": "The rich man is supported and applauded when he errs or speaks, while the poor man is rebuffed, though wealth without sin is good.",
+   "boundaryWording": "καρδία ἀνθρώπου ἀλλοιοῖ τὸ πρόσωπον αὐτοῦ, (13.25)",
+   "pass1": [
+    "Sir.13.21a",
+    "Sir.13.24a"
+   ],
+   "change": "split+join",
+   "reason": "13.24 'ἀγαθὸς ὁ πλοῦτος ᾧ μή ἐστιν ἁμαρτία, καὶ πονηρὰ ἡ πτωχεία ἐν στόμασιν ἀσεβοῦς' concludes the rich/poor contrasts of 13.21-23; Pass 1 joined it to 13.25-26 (heart and face), a different point."
+  },
+  {
+   "id": "Sir.13.25a",
+   "range": "13.25-13.26",
+   "point": "A man's heart changes his face, and a cheerful face shows a heart that is well.",
+   "boundaryWording": "Μακάριος ἀνὴρ ὃς οὐκ ὠλίσθησεν ἐν (14.1)",
+   "pass1": [
+    "Sir.13.24a"
+   ],
+   "change": "split",
+   "reason": "Split from Pass 1 13.24a: 13.25-26 ('καρδία ἀνθρώπου ἀλλοιοῖ τὸ πρόσωπον αὐτοῦ') is its own point."
+  },
+  {
+   "id": "Sir.14.1a",
+   "range": "14.1-14.2",
+   "point": "Happy is the man whose mouth has not slipped and whose conscience does not condemn him.",
+   "boundaryWording": "ἀνδρὶ μικρολόγῳ οὐ καλὸς ὁ πλοῦτος, (14.3)",
+   "pass1": [
+    "Sir.14.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.14.3a",
+   "range": "14.3-14.10",
+   "point": "Wealth does no good to the miser and the envious eye, who is evil to himself and starves at his own table.",
+   "boundaryWording": "Τέκνον, καθὼς ἐὰν ἔχῃς εὖ ποίει (14.11)",
+   "pass1": [
+    "Sir.14.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.14.11b",
+   "range": "14.11-14.19",
+   "point": "Use your goods well for yourself, for offerings and for friends before death, for death does not delay and all flesh wears out.",
+   "boundaryWording": "Μακάριος ἀνὴρ ὃς ἐν σοφίᾳ τελευτήσει, (14.20)",
+   "pass1": [
+    "Sir.14.11a",
+    "Sir.14.17a"
+   ],
+   "change": "join",
+   "reason": "14.17 'ἡ γὰρ διαθήκη ἀπʼ αἰῶνος Θανάτῳ ἀποθανῇ' grounds (γάρ) the exhortation of 14.11-16; the new macarism begins 14.20."
+  },
+  {
+   "id": "Sir.14.20a",
+   "range": "14.20-14.27",
+   "point": "Happy is the man who meditates on wisdom and pursues her, lodging by her house and sheltering under her.",
+   "boundaryWording": "ὁ φοβούμενος Κύριον ποιήσει αὐτό, καὶ (15.1)",
+   "pass1": [
+    "Sir.14.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.15.1a",
+   "range": "15.1-15.6",
+   "point": "The one who fears the Lord and holds to the law obtains wisdom, who meets him like a mother and bride, feeds him and exalts him.",
+   "boundaryWording": "οὐ μὴ καταλήμψονται αὐτὴν ἄνθρωποι ἀσύνετοι, (15.7)",
+   "pass1": [
+    "Sir.15.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.15.7a",
+   "range": "15.7-15.10",
+   "point": "Fools, sinners, the proud and liars will not obtain wisdom, and praise is unfit in a sinner's mouth.",
+   "boundaryWording": "μὴ εἴπῃς ὅτι Διὰ Κύριον ἀπέστην· (15.11)",
+   "pass1": [
+    "Sir.15.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.15.11b",
+   "range": "15.11-15.20",
+   "point": "Do not blame the Lord for your sin, for he made man free to choose between keeping the commandments or not, between life and death, and commanded no one to sin.",
+   "boundaryWording": "Μὴ ἐπιθύμει τέκνων πλῆθος ἀχρήστων, μηδὲ (16.1)",
+   "pass1": [
+    "Sir.15.11a",
+    "Sir.15.14a",
+    "Sir.15.18a"
+   ],
+   "change": "join",
+   "reason": "15.14-17 (man left 'ἐν χειρὶ διαβουλίου αὐτοῦ') and 15.18-20 ('οὐκ ἐνετείλατο οὐδενὶ ἀσεβεῖν') are the grounds of the refusal in 15.11-12 'μὴ εἴπῃς ὅτι Διὰ Κύριον ἀπέστην'; one point, closed by 15.20 returning to 15.11-12."
+  },
+  {
+   "id": "Sir.16.1a",
+   "range": "16.1-16.4",
+   "point": "Do not desire many ungodly children; better one or none than ungodly ones.",
+   "boundaryWording": "πολλὰ τοιαῦτα ἑόρακα ἐν ὀφθαλμοῖς μου, (16.5)",
+   "pass1": [
+    "Sir.16.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.16.5b",
+   "range": "16.5-16.10",
+   "point": "As the author has seen and heard, wrath burned against sinners: the giants, Lot's neighbours, a doomed nation and the six hundred thousand.",
+   "boundaryWording": "κἂν ᾖ εἷς σκληροτράχηλος, θαυμαστὸν τοῦτο (16.11)",
+   "pass1": [
+    "Sir.16.5a",
+    "Sir.16.7a"
+   ],
+   "change": "join",
+   "reason": "16.5 'πολλὰ τοιαῦτα ἑόρακα' introduces the examples of 16.7-10 (giants, Lot, the nation, the six hundred thousand); Pass 1 separated the introduction from its examples."
+  },
+  {
+   "id": "Sir.16.11a",
+   "range": "16.11-16.14",
+   "point": "Mercy and wrath are both with the Lord, and he judges each according to his works.",
+   "boundaryWording": "μὴ εἴπῃς ὅτι Ἀπὸ Κυρίου κρυβήσομαι· (16.17)",
+   "pass1": [
+    "Sir.16.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.16.17a",
+   "range": "16.17-16.23",
+   "point": "Do not say you can hide from the Lord in the multitude, for heaven, deep and mountains tremble at his visitation; only a fool thinks so.",
+   "boundaryWording": "Ἄκουσόν μου, τέκνον, καὶ μάθε ἐπιστήμην, (16.24)",
+   "pass1": [
+    "Sir.16.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.16.24a",
+   "range": "16.24-16.25",
+   "point": "The teacher calls his son to hear the knowledge he sets out with care.",
+   "boundaryWording": "ἐν κρίσει Κυρίου τὰ ἔργα αὐτοῦ (16.26)",
+   "pass1": [
+    "Sir.16.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.16.26b",
+   "range": "16.26-16.30",
+   "point": "The Lord ordered his works from the beginning so that they never fail or disobey, and filled the earth with good and living creatures.",
+   "boundaryWording": "Κύριος ἔκτισεν ἐκ γῆς ἄνθρωπον, καὶ (17.1)",
+   "pass1": [
+    "Sir.16.26a",
+    "Sir.16.29a"
+   ],
+   "change": "join",
+   "reason": "16.26-28 (heavenly works ordered) and 16.29-30 ('καὶ μετὰ ταῦτα Κύριος εἰς τὴν γῆν ἐπέβλεψεν') are one point on the Lord's ordering of his works; man begins 17.1."
+  },
+  {
+   "id": "Sir.17.1a",
+   "range": "17.1-17.4",
+   "point": "The Lord created man from earth and returns him to it, gave him limited days, authority over creatures and made him in his image.",
+   "boundaryWording": "διαβούλιον καὶ γλῶσσαν καὶ ὀφθαλμούς, ὦτα (17.6)",
+   "pass1": [
+    "Sir.17.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.17.6a",
+   "range": "17.6-17.9",
+   "point": "The Lord gave men senses and understanding and showed them good and evil, so that they might recount his great works and praise his holy name.",
+   "boundaryWording": "προσέθηκεν αὐτοῖς ἐπιστήμην, καὶ νόμον ζωῆς (17.11)",
+   "pass1": [
+    "Sir.17.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.17.11a",
+   "range": "17.11-17.14",
+   "point": "The Lord gave them the law of life and an eternal covenant, showed them his glory and voice, and commanded them to avoid wrong toward their neighbour.",
+   "boundaryWording": "αἱ ὁδοὶ αὐτῶν ἐναντίον αὐτοῦ διὰ (17.15)",
+   "pass1": [
+    "Sir.17.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.17.15a",
+   "range": "17.15-17.20",
+   "point": "The ways and sins of men are never hidden from the Lord, who set a ruler over every nation but made Israel his own portion.",
+   "boundaryWording": "ἐλεημοσύνη ἀνδρὸς ὡς σφραγὶς μετʼ αὐτοῦ, (17.22)",
+   "pass1": [
+    "Sir.17.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.17.22a",
+   "range": "17.22-17.24",
+   "point": "The Lord keeps a man's almsgiving like a seal and will repay, yet grants a way back to those who repent.",
+   "boundaryWording": "Ἐπίστρεφε ἐπὶ Κύριον καὶ ἀπόλειπε ἁμαρτίας, (17.25)",
+   "pass1": [
+    "Sir.17.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.17.25b",
+   "range": "17.25-17.29",
+   "point": "Return to the Lord and forsake sin now, for the dead cannot praise him, and great is his mercy to those who return.",
+   "boundaryWording": "οὐ γὰρ δύναται πάντα εἶναι ἐν (17.30)",
+   "pass1": [
+    "Sir.17.25a",
+    "Sir.17.27a",
+    "Sir.17.29a"
+   ],
+   "change": "split+join",
+   "reason": "17.25-26 (the call 'Ἐπίστρεφε ἐπὶ Κύριον'), 17.27-28 (its reason: no praise in Hades) and 17.29 ('ὡς μεγάλη ἡ ἐλεημοσύνη τοῦ κυρίου, καὶ ἐξιλασμὸς τοῖς ἐπιστρέφουσιν') form one point; 17.30 begins the point on mortality."
+  },
+  {
+   "id": "Sir.17.30a",
+   "range": "17.30-17.32",
+   "point": "Man cannot have everything because he is mortal; even the sun fails, and all men are earth and ashes.",
+   "boundaryWording": "Ὁ ζῶν εἰς τὸν αἰῶνα ἔκτισεν (18.1)",
+   "pass1": [
+    "Sir.17.29a"
+   ],
+   "change": "split",
+   "reason": "Split from Pass 1 17.29a: 17.30-32 ('οὐ γὰρ δύναται πάντα εἶναι ἐν ἀνθρώποις, ὅτι οὐκ ἀθάνατος υἱὸς ἀνθρώπου') makes a distinct point."
+  },
+  {
+   "id": "Sir.18.1a",
+   "range": "18.1-18.7",
+   "point": "The Eternal created all things and alone is righteous; no one can tell or trace his mighty works.",
+   "boundaryWording": "τί ἄνθρωπος καὶ τί ἡ χρῆσις (18.8)",
+   "pass1": [
+    "Sir.18.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.8b",
+   "range": "18.8-18.14",
+   "point": "Because man is short-lived and his end evil, the Lord is patient and pours out his mercy on all flesh, correcting them as a shepherd his flock.",
+   "boundaryWording": "Τέκνον, ἐν ἀγαθοῖς μὴ δῷς μῶμον. (18.15)",
+   "pass1": [
+    "Sir.18.8a",
+    "Sir.18.11a"
+   ],
+   "change": "join",
+   "reason": "18.11 'διὰ τοῦτο ἐμακροθύμησεν Κύριος ἐπʼ αὐτοῖς' draws the conclusion from 18.8-10 ('τί ἄνθρωπος ... ὀλίγα ἔτη'); one point."
+  },
+  {
+   "id": "Sir.18.15a",
+   "range": "18.15-18.18",
+   "point": "Do not spoil a gift with harsh words, for a kind word is better than a gift.",
+   "boundaryWording": "πρὶν ἢ λαλῆσαι μάνθανε, καὶ πρὸ (18.19)",
+   "pass1": [
+    "Sir.18.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.19a",
+   "range": "18.19-18.23",
+   "point": "Prepare beforehand: learn before speaking, examine yourself before judgement, repent before sickness, and prepare before vowing.",
+   "boundaryWording": "μνήσθητι θυμοῦ ἐν ἡμέραις τελευτῆς, καὶ (18.24)",
+   "pass1": [
+    "Sir.18.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.24a",
+   "range": "18.24-18.27",
+   "point": "Remember wrath at death and want in plenty, for times change swiftly, and the wise man is cautious in all things.",
+   "boundaryWording": "πᾶς συνετὸς ἔγνω σοφίαν, καὶ τῷ (18.28)",
+   "pass1": [
+    "Sir.18.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.28a",
+   "range": "18.28-18.29",
+   "point": "The understanding man knows wisdom and acknowledges her, and the wise pour out exact proverbs.",
+   "boundaryWording": "συνετοὶ ἐν λόγοις καὶ αὐτοὶ ἐσοφίσαντο, (18.29)",
+   "pass1": [
+    "Sir.18.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.29a",
+   "range": "18.29-18.29",
+   "point": "Heading: self-control (Ἐγκράτεια ψυχῆς).",
+   "boundaryWording": "Ὀπίσω τῶν ἐπιθυμιῶν σου μὴ πορεύου, (18.30)",
+   "pass1": [
+    "Sir.18.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.18.30b",
+   "range": "18.30-19.3",
+   "point": "Do not follow your desires or indulge in luxury on borrowed money, for drunkenness, wine and harlots ruin a man.",
+   "boundaryWording": "ὁ ταχὺ ἐνπιστεύων κοῦφος καρδίᾳ, καὶ (19.4)",
+   "pass1": [
+    "Sir.18.30a",
+    "Sir.19.1a"
+   ],
+   "change": "join",
+   "reason": "19.1-3 (drunkard, wine and harlots) continues the self-control instruction headed 'Ἐγκράτεια ψυχῆς' and begun at 18.30 'Ὀπίσω τῶν ἐπιθυμιῶν σου μὴ πορεύου'."
+  },
+  {
+   "id": "Sir.19.4a",
+   "range": "19.4-19.6",
+   "point": "The one who trusts quickly is light-minded and the one who sins wrongs himself.",
+   "boundaryWording": "μηδέποτε δευτερώσῃς λόγον, καὶ οὐθέν σοι (19.7)",
+   "pass1": [
+    "Sir.19.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.19.7a",
+   "range": "19.7-19.12",
+   "point": "Never repeat what you hear, but let it die with you, for the fool is in labour with a word.",
+   "boundaryWording": "Ἔλεγξον φίλον, μή ποτε οὐκ ἐποίησεν, (19.13)",
+   "pass1": [
+    "Sir.19.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.19.13a",
+   "range": "19.13-19.17",
+   "point": "Question a friend or neighbour before believing a report against him, and give place to the law of the Most High.",
+   "boundaryWording": "Πᾶσα σοφία φόβος Κυρίου, καὶ ἐν (19.20)",
+   "pass1": [
+    "Sir.19.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.19.20a",
+   "range": "19.20-19.24",
+   "point": "All wisdom is the fear of the Lord and the doing of the law; cleverness in wickedness is not wisdom.",
+   "boundaryWording": "ἔστιν πανουργία ἀκριβὴς καὶ αὕτη ἄδικος, (19.25)",
+   "pass1": [
+    "Sir.19.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.19.25a",
+   "range": "19.25-19.28",
+   "point": "There is an exact but unjust cleverness and a feigned humility that waits for its chance to do harm.",
+   "boundaryWording": "ἀπὸ ὁράσεως ἐπιγνωσθήσεται ἀνήρ, καὶ ἀπὸ (19.29)",
+   "pass1": [
+    "Sir.19.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.19.29a",
+   "range": "19.29-19.30",
+   "point": "A man is known by his appearance, dress, laugh and gait.",
+   "boundaryWording": "ἔστιν ἔλεγχος ὃς οὐκ ἔστιν ὡραῖος, (20.1)",
+   "pass1": [
+    "Sir.19.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.1b",
+   "range": "20.1-20.8",
+   "point": "There is reproof out of season and silence that is wise; the wise man keeps silent until the right time, while the talker is hated.",
+   "boundaryWording": "Ἔστιν εὐοδία ἐν κακοῖς ἀνδρί, καὶ (20.9)",
+   "pass1": [
+    "Sir.20.1a",
+    "Sir.20.5a"
+   ],
+   "change": "join",
+   "reason": "'ἔστιν σιωπῶν' (20.1, 5, 6) and 'σιγήσει ἕως καιροῦ' (20.7) develop one point on timely silence across Pass 1's boundary at 20.5."
+  },
+  {
+   "id": "Sir.20.9a",
+   "range": "20.9-20.12",
+   "point": "There is gain that is loss and loss that is gain.",
+   "boundaryWording": "ὁ σοφὸς ἐν λόγῳ ἑαυτὸν προσφιλῆ (20.13)",
+   "pass1": [
+    "Sir.20.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.13a",
+   "range": "20.13-20.17",
+   "point": "The wise wins favour by his words, but the fool's gifts and graces are wasted and he complains of having no friends.",
+   "boundaryWording": "Ὀλίσθημα ἀπὸ ἐδάφους μᾶλλον ἢ ἀπὸ (20.18)",
+   "pass1": [
+    "Sir.20.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.18a",
+   "range": "20.18-20.20",
+   "point": "A slip of the tongue is worse than a slip on the pavement, and a proverb from a fool's mouth is rejected because untimely.",
+   "boundaryWording": "ἔστιν κωλυόμενος ἁμαρτάνειν ἀπὸ ἐνδείας, καὶ (20.21)",
+   "pass1": [
+    "Sir.20.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.21a",
+   "range": "20.21-20.23",
+   "point": "Some are kept from sin by poverty, and some destroy themselves or lose a friend through false shame.",
+   "boundaryWording": "μῶμος πονηρὸς ἐν ἀνθρώπῳ ψεῦδος, ἐν (20.24)",
+   "pass1": [
+    "Sir.20.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.24a",
+   "range": "20.24-20.26",
+   "point": "Lying is a foul blot, worse than theft, and its shame stays with the liar.",
+   "boundaryWording": "ἦθος ἀνθρώπου ψευδοῦς ἀτιμία, καὶ ἡ (20.26)",
+   "pass1": [
+    "Sir.20.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.26a",
+   "range": "20.26-20.26",
+   "point": "Heading: words of proverbs (Λόγοι παραβολῶν).",
+   "boundaryWording": "Ὁ σοφὸς ἐν λόγοις προάξει ἑαυτόν, (20.27)",
+   "pass1": [
+    "Sir.20.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.27a",
+   "range": "20.27-20.28",
+   "point": "The wise man advances himself by his words and pleases the great, as the tiller raises his heap.",
+   "boundaryWording": "ξένια καὶ δῶρα ἀποτυφλοῖ ὀφθαλμοὺς σοφῶν, (20.29)",
+   "pass1": [
+    "Sir.20.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.20.29a",
+   "range": "20.29-20.31",
+   "point": "Gifts blind the eyes of the wise, and hidden wisdom profits no one.",
+   "boundaryWording": "Τέκνον, ἥμαρτες μὴ προσθῇς μηκέτι, καὶ (21.1)",
+   "pass1": [
+    "Sir.20.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.1a",
+   "range": "21.1-21.3",
+   "point": "Having sinned, sin no more but pray, and flee sin as from a serpent, for its wound is incurable.",
+   "boundaryWording": "καταπληγμὸς καὶ ὕβρις ἐρημώσουσιν πλοῦτον, οὕτως (21.4)",
+   "pass1": [
+    "Sir.21.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.4a",
+   "range": "21.4-21.6",
+   "point": "The proud man's house is laid waste, the poor man's prayer is heard quickly, and whoever hates reproof walks in the sinner's track.",
+   "boundaryWording": "γνωστὸς μακρόθεν ὁ δυνατὸς ἐν γλώσσῃ, (21.7)",
+   "pass1": [
+    "Sir.21.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.7a",
+   "range": "21.7-21.10",
+   "point": "The sinners' smooth road and ill-gotten house end in fire and the pit of Hades.",
+   "boundaryWording": "ὁ φυλάσσων νόμον κατακρατεῖ τοῦ ἐννοήματος (21.11)",
+   "pass1": [
+    "Sir.21.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.11a",
+   "range": "21.11-21.14",
+   "point": "The one who keeps the law masters his thoughts and the fear of the Lord ends in wisdom, while the fool holds no knowledge.",
+   "boundaryWording": "λόγον σοφὸν ἐὰν ἀκούσῃ ἐπιστήμων, αἰνέσει (21.15)",
+   "pass1": [
+    "Sir.21.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.15a",
+   "range": "21.15-21.17",
+   "point": "The wise welcome a wise word and the assembly seeks the prudent man's mouth, while the fool rejects it.",
+   "boundaryWording": "ὡς οἶκος ἠφανισμένος οὕτως μωρῷ σοφία, (21.18)",
+   "pass1": [
+    "Sir.21.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.18a",
+   "range": "21.18-21.21",
+   "point": "To the fool wisdom is a ruined house and instruction fetters, but to the prudent instruction is a golden ornament.",
+   "boundaryWording": "ποὺς μωροῦ ταχὺς εἰς οἰκίαν, ἄνθρωπος (21.22)",
+   "pass1": [
+    "Sir.21.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.22a",
+   "range": "21.22-21.26",
+   "point": "The fool intrudes and eavesdrops, while the prudent man stands back, for the fool's heart is in his mouth and the wise man's mouth in his heart.",
+   "boundaryWording": "ἐν τῷ καταρᾶσθαι ἀσεβῆ τὸν σατανᾶν (21.27)",
+   "pass1": [
+    "Sir.21.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.21.27a",
+   "range": "21.27-21.28",
+   "point": "When the ungodly curses the adversary he curses himself, and the whisperer defiles himself.",
+   "boundaryWording": "Λίθῳ ἠρδαλωμένῳ συνεβλήθη ὀκνηρός. καὶ πᾶς (22.1)",
+   "pass1": [
+    "Sir.21.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.1a",
+   "range": "22.1-22.2",
+   "point": "The sluggard is like a filthy stone and dung that everyone shakes off.",
+   "boundaryWording": "αἰσχύνη πατρὸς ἐν γεννήσει ἀπαιδεύτου, θυγάτηρ (22.3)",
+   "pass1": [
+    "Sir.22.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.3a",
+   "range": "22.3-22.5",
+   "point": "An undisciplined son and a bold daughter bring shame to father and husband.",
+   "boundaryWording": "μουσικὰ ἐν πένθει ἄκαιρος διήγησις. μάστιγες (22.6)",
+   "pass1": [
+    "Sir.22.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.6a",
+   "range": "22.6-22.8",
+   "point": "Untimely talk is like music in mourning, and teaching a fool is like gluing potsherds or waking a sleeper.",
+   "boundaryWording": "ἐπὶ νεκρῷ κλαῦσον, ἐξέλιπεν γὰρ φῶς· (22.11)",
+   "pass1": [
+    "Sir.22.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.11a",
+   "range": "22.11-22.12",
+   "point": "Weep for the fool more than for the dead, for his life is worse than death and his mourning lasts all his days.",
+   "boundaryWording": "μετὰ ἄφρονος μὴ πληθύνῃς λόγον, καὶ (22.13)",
+   "pass1": [
+    "Sir.22.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.13a",
+   "range": "22.13-22.15",
+   "point": "Avoid the senseless man, for he is heavier to bear than sand, salt or iron.",
+   "boundaryWording": "ἱμάντωσις ξυλίνη ἐνδεδεμένη εἰς οἰκοδομὴν ἐν (22.16)",
+   "pass1": [
+    "Sir.22.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.16a",
+   "range": "22.16-22.18",
+   "point": "A heart fixed on sound counsel stands firm in a crisis, while a fool's timid heart cannot stand.",
+   "boundaryWording": "ὁ νύσσων ὀφθαλμὸν κατάξει δάκρυα, καὶ (22.19)",
+   "pass1": [
+    "Sir.22.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.19a",
+   "range": "22.19-22.22",
+   "point": "Reproach, pride, betrayed secrets and treachery drive a friend away, though a quarrel can be mended.",
+   "boundaryWording": "πίστιν κτῆσαι ἐν πτωχείᾳ μετὰ τοῦ (22.23)",
+   "pass1": [
+    "Sir.22.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.23a",
+   "range": "22.23-22.26",
+   "point": "Keep faith with a neighbour in his poverty and trouble, and the author will not be ashamed to shelter a friend.",
+   "boundaryWording": "Τίς δώσει μοι ἐπὶ στόμα μου (22.27)",
+   "pass1": [
+    "Sir.22.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.22.27b",
+   "range": "22.27-23.3",
+   "point": "The author prays the Lord, Father and Master of his life, to set a guard on his mouth and discipline on his thoughts, lest he fall before his enemies.",
+   "boundaryWording": "Κύριε, πάτερ καὶ θεὲ ζωῆς μου, (23.4)",
+   "pass1": [
+    "Sir.22.27a",
+    "Sir.23.1a"
+   ],
+   "change": "join",
+   "reason": "22.27 'Τίς δώσει μοι ἐπὶ στόμα μου φυλακήν' and 23.1 'Κύριε, πάτερ ... μὴ ἀφῇς με πεσεῖν ἐν αὐτοῖς' (αὐτοῖς = the lips) are one petition; the second invocation 'Κύριε, πάτερ καὶ θεὲ ζωῆς μου' begins 23.4."
+  },
+  {
+   "id": "Sir.23.4a",
+   "range": "23.4-23.6",
+   "point": "The author prays the Lord, Father and God of his life, to keep him from haughty eyes, gluttony and lust.",
+   "boundaryWording": "κοιλίας ὄρεξις καὶ συνουσιασμὸς μὴ καταλαβέτωσάν (23.6)",
+   "pass1": [
+    "Sir.23.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.6a",
+   "range": "23.6-23.6",
+   "point": "Heading: discipline of the mouth (Παιδεία στόματος).",
+   "boundaryWording": "Παιδείαν στόματος ἀκούσατε, τέκνα, καὶ ὁ (23.7)",
+   "pass1": [
+    "Sir.23.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.7a",
+   "range": "23.7-23.8",
+   "point": "Children are to hear the discipline of the mouth, for the one who keeps it will not be caught by his lips.",
+   "boundaryWording": "ὅρκῳ μὴ ἐθίσῃς τὸ στόμα σου, (23.9)",
+   "pass1": [
+    "Sir.23.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.9a",
+   "range": "23.9-23.11",
+   "point": "Do not accustom your mouth to oaths and the holy name, for the one who swears constantly is not cleansed of sin.",
+   "boundaryWording": "ἔστιν λέξις ἀντιπεριβεβλημένη θανάτῳ, μὴ εὑρεθήτω (23.12)",
+   "pass1": [
+    "Sir.23.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.12a",
+   "range": "23.12-23.15",
+   "point": "Keep deadly and coarse speech out of your mouth, remembering your parents, for the one accustomed to abusive words will never be instructed.",
+   "boundaryWording": "Δύο εἴδη πληθύνουσιν ἁμαρτίας. καὶ τὸ (23.16)",
+   "pass1": [
+    "Sir.23.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.16b",
+   "range": "23.16-23.21",
+   "point": "The fornicator and the adulterer who thinks no one sees him will be punished, for the Lord's eyes, brighter than the sun, see all.",
+   "boundaryWording": "οὕτως καὶ γυνὴ καταλιποῦσα τὸν ἄνδρα (23.22)",
+   "pass1": [
+    "Sir.23.16a",
+    "Sir.23.18a"
+   ],
+   "change": "join",
+   "reason": "23.16-17 (the 'ἄνθρωπος πόρνος') and 23.18-21 (the adulterer 'παραβαίνων ἀπὸ τῆς κλίνης αὐτοῦ') are one point on the sexual sinner who will be punished; the adulteress begins 23.22 'οὕτως καὶ γυνή'."
+  },
+  {
+   "id": "Sir.23.22a",
+   "range": "23.22-23.26",
+   "point": "The adulterous wife who bears an heir by another man sins three times and will be judged, her children rootless and her memory cursed.",
+   "boundaryWording": "καὶ ἐπιγνώσονται οἱ καταλειφθέντες ὅτι οὐθὲν (23.27)",
+   "pass1": [
+    "Sir.23.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.27a",
+   "range": "23.27-23.27",
+   "point": "Those left behind will know that nothing is better than the fear of the Lord and nothing sweeter than heeding his commandments.",
+   "boundaryWording": "(same verse; next unit begins within 23.27)",
+   "pass1": [
+    "Sir.23.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.23.27b",
+   "range": "23.27-23.27",
+   "point": "Heading: the praise of wisdom (Αἵνεσις σοφίας).",
+   "boundaryWording": "Ἡ σοφία αἰνέσει ψυχὴν αὐτῆς, καὶ (24.1)",
+   "pass1": [
+    "Sir.23.27b"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.1a",
+   "range": "24.1-24.2",
+   "point": "Wisdom praises herself among her people in the assembly of the Most High.",
+   "boundaryWording": "Ἐγὼ ἀπὸ στόματος Ὑψίστου ἐξῆλθον, (6)καὶ (24.3)",
+   "pass1": [
+    "Sir.24.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.3a",
+   "range": "24.3-24.7",
+   "point": "Wisdom came from the mouth of the Most High, dwelt on high, ranged through heaven, deep, sea and every nation, and sought a resting place.",
+   "boundaryWording": "τότε ἐνετείλατό μοι ὁ κτίστης ἁπάντων, (24.8)",
+   "pass1": [
+    "Sir.24.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.8a",
+   "range": "24.8-24.12",
+   "point": "The Creator commanded wisdom to dwell in Jacob; she ministered in the holy tent and was established in Zion, Jerusalem and the Lord's portion.",
+   "boundaryWording": "ὡς κέδρος ἀνυψώθην ἐν τῷ Λιβάνῳ, (24.13)",
+   "pass1": [
+    "Sir.24.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.13a",
+   "range": "24.13-24.17",
+   "point": "Wisdom grew tall like cedar, palm, rose and olive and gave fragrance like the sanctuary spices, bearing fruit of glory.",
+   "boundaryWording": "προσέλθετε πρὸς μέ, οἱ ἐπιθυμοῦντές μου, (24.19)",
+   "pass1": [
+    "Sir.24.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.19a",
+   "range": "24.19-24.22",
+   "point": "Wisdom invites those who desire her to eat their fill, promising that those who obey her will not be ashamed or sin.",
+   "boundaryWording": "ταῦτα πάντα βίβλος διαθήκης θεοῦ Ὑψίστου, (24.23)",
+   "pass1": [
+    "Sir.24.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.23a",
+   "range": "24.23-24.23",
+   "point": "All this is the book of the covenant of God Most High, the law which Moses commanded as an inheritance for the congregations of Jacob.",
+   "boundaryWording": "ὁ πιμπλῶν ὡς Φισὼν σοφίαν, καὶ (24.25)",
+   "pass1": [
+    "Sir.24.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.25a",
+   "range": "24.25-24.29",
+   "point": "The law overflows with wisdom like the rivers of Eden and the Jordan, and no one first or last has fathomed her.",
+   "boundaryWording": "κἀγὼ ὡς διῶρυξ ἀπὸ ποταμοῦ, καὶ (24.30)",
+   "pass1": [
+    "Sir.24.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.24.30a",
+   "range": "24.30-24.34",
+   "point": "The author is a channel from wisdom's river that became a sea; he pours out teaching like prophecy for all who seek her.",
+   "boundaryWording": "Ἐν τρισὶν ὡραίσθην καὶ ἀνέστην ὡραία (25.1)",
+   "pass1": [
+    "Sir.24.30a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.1a",
+   "range": "25.1-25.2",
+   "point": "Three things are beautiful before God and men (concord of brothers, love of neighbours, a harmonious couple) and three are hateful (a proud poor man, a lying rich man, an adulterous old fool).",
+   "boundaryWording": "ἐν νεότητι οὐ συναγήοχας, καὶ πῶς (25.3)",
+   "pass1": [
+    "Sir.25.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.3a",
+   "range": "25.3-25.6",
+   "point": "Judgement and counsel become the aged, whose crown is experience and whose boast is the fear of the Lord.",
+   "boundaryWording": "Ἐννέα ὑπονοήματα ἐμακάρισα ἐν καρδίᾳ, καὶ (25.7)",
+   "pass1": [
+    "Sir.25.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.7a",
+   "range": "25.7-25.11",
+   "point": "Of ten things the author counts happy, the greatest is the fear of the Lord, which surpasses even finding wisdom.",
+   "boundaryWording": "πᾶσαν πληγήν, καὶ μὴ πληγὴν καρδίας· (25.13)",
+   "pass1": [
+    "Sir.25.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.13a",
+   "range": "25.13-25.15",
+   "point": "No wound is like a wound of the heart, no wickedness like a woman's, no wrath like an enemy's.",
+   "boundaryWording": "συνοικῆσαι λέοντι καὶ δράκοντι εὐδοκήσω ἤ (25.16)",
+   "pass1": [
+    "Sir.25.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.16a",
+   "range": "25.16-25.20",
+   "point": "It is better to live with a lion than with a wicked wife, whose malice darkens her face and makes her husband groan.",
+   "boundaryWording": "μὴ προσπέσῃς ἐπὶ κάλλος γυναικός, καὶ (25.21)",
+   "pass1": [
+    "Sir.25.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.21a",
+   "range": "25.21-25.23",
+   "point": "Do not be captured by a woman's beauty, for a wife who supports her husband brings shame and a wicked wife saps his strength.",
+   "boundaryWording": "ἀπὸ γυναικὸς ἀρχὴ ἁμαρτίας. καὶ δι᾿ (25.24)",
+   "pass1": [
+    "Sir.25.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.24a",
+   "range": "25.24-25.24",
+   "point": "Sin began from a woman, and because of her we all die.",
+   "boundaryWording": "μὴ δῷς ὕδατι διέξοδον, μηδέ γυναικὶ (25.25)",
+   "pass1": [
+    "Sir.25.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.25.25a",
+   "range": "25.25-25.26",
+   "point": "Give a wicked wife no free rein, and if she will not walk with you, cut her off.",
+   "boundaryWording": "Γυναικὸς ἀγαθῆς μακάριος ὁ ἀνήρ, καὶ (26.1)",
+   "pass1": [
+    "Sir.25.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.1a",
+   "range": "26.1-26.4",
+   "point": "A good wife makes her husband happy and long-lived; she is a good portion given to those who fear the Lord.",
+   "boundaryWording": "ἀπὸ τριῶν εὐλαβήθη ἡ καρδία μου, (26.5)",
+   "pass1": [
+    "Sir.26.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.5a",
+   "range": "26.5-26.6",
+   "point": "The author fears slander, a mob and false accusation, worse than death, and a jealous rival wife is heartache.",
+   "boundaryWording": "βοοζύγιον σαλευόμενον γυνὴ πονηρά, ὁ κρατῶν (26.7)",
+   "pass1": [
+    "Sir.26.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.7a",
+   "range": "26.7-26.9",
+   "point": "A wicked, drunken or wanton wife is like a chafing yoke or a scorpion.",
+   "boundaryWording": "ἐπὶ θυγατρὶ ἀδιατρέπτως στερέωσον φυλακήν, ἵνα (26.10)",
+   "pass1": [
+    "Sir.26.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.10a",
+   "range": "26.10-26.12",
+   "point": "Keep strict watch on a headstrong daughter, lest she abuse her freedom.",
+   "boundaryWording": "χάρις γυναικὸς τέρψει τὸν ἄνδρα αὐτῆς, (26.13)",
+   "pass1": [
+    "Sir.26.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.13a",
+   "range": "26.13-26.15",
+   "point": "A gracious, silent and modest wife is the Lord's gift and beyond all price.",
+   "boundaryWording": "ἥλιος ἀνατέλλων ἐν ὑψίστοις Κυρίου, καὶ (26.16)",
+   "pass1": [
+    "Sir.26.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.16a",
+   "range": "26.16-26.18",
+   "point": "The beauty of a good wife in her home is like the sun rising and the lamp on the holy lampstand.",
+   "boundaryWording": "Ἐπὶ δυσὶ λελύπηται ἡ καρδία μου, (26.28)",
+   "pass1": [
+    "Sir.26.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.28a",
+   "range": "26.28-26.28",
+   "point": "Two things grieve the author and a third angers him: a warrior in want, wise men despised, and one who turns from righteousness to sin, whom the Lord will destine for the sword.",
+   "boundaryWording": "Μόλις ἐξελεῖται ἔμπορος ἀπὸ πλημμελείας. καὶ (26.29)",
+   "pass1": [
+    "Sir.26.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.26.29a",
+   "range": "26.29-27.3",
+   "point": "A merchant hardly escapes sin, for sin wedges between buying and selling, and a house not held in the fear of the Lord falls.",
+   "boundaryWording": "ἐν σείσματι κοσκίνου διαμένει κοπρία, οὕτως (27.4)",
+   "pass1": [
+    "Sir.26.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.4a",
+   "range": "27.4-27.7",
+   "point": "A man's speech reveals his mind as the sieve shows refuse and the fruit the tree; do not praise him before he speaks.",
+   "boundaryWording": "ἐὰν διώκῃς τὸ δίκαιον, καταλήμψῃ, καὶ (27.8)",
+   "pass1": [
+    "Sir.27.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.8a",
+   "range": "27.8-27.10",
+   "point": "Pursue justice and you will attain it, for truth returns to those who practise it, as sin lies in wait for evildoers.",
+   "boundaryWording": "διήγησις εὐσεβοῦς διὰ παντὸς σοφία, ὁ (27.11)",
+   "pass1": [
+    "Sir.27.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.11a",
+   "range": "27.11-27.15",
+   "point": "The godly man's talk is always wisdom, while the fool's talk, oaths and quarrels are offensive.",
+   "boundaryWording": "Ὁ ἀποκαλύπτων μυστήρια ἀπώλεσεν πίστιν, καὶ (27.16)",
+   "pass1": [
+    "Sir.27.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.16a",
+   "range": "27.16-27.21",
+   "point": "Whoever betrays secrets destroys trust and loses his friend beyond recovery.",
+   "boundaryWording": "διανεύων ὀφθαλμῷ τεκταίνει κακά, καὶ οὐδεὶς (27.22)",
+   "pass1": [
+    "Sir.27.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.22a",
+   "range": "27.22-27.24",
+   "point": "The winking flatterer plots evil and twists your words; the Lord hates him.",
+   "boundaryWording": "ὁ βάλλων λίθον εἰς ὕψος ἐπὶ (27.25)",
+   "pass1": [
+    "Sir.27.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.25a",
+   "range": "27.25-27.29",
+   "point": "The schemer's evil falls back on himself, as the pit-digger falls into his pit.",
+   "boundaryWording": "Μῆνις καὶ ὀργή, καὶ ταῦτά ἐστιν (27.30)",
+   "pass1": [
+    "Sir.27.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.27.30b",
+   "range": "27.30-28.7",
+   "point": "Anger is an abomination: the vengeful will meet the Lord's vengeance, so forgive your neighbour and your sins will be forgiven, remembering your end and the commandments.",
+   "boundaryWording": "Ἀπόσχου ἀπὸ μάχης. καὶ ἐλαττώσεις ἁμαρτίας· (28.8)",
+   "pass1": [
+    "Sir.27.30a",
+    "Sir.28.2a",
+    "Sir.28.6a"
+   ],
+   "change": "join",
+   "reason": "27.30-28.1 (anger and vengeance), 28.2-5 ('ἄφες ἀδίκημα τῷ πλησίον σου') and 28.6-7 ('μνήσθητι τὰ ἔσχατα ... μνήσθητι ἐντολῶν') are one point: renounce wrath and forgive; strife begins 28.8 'Ἀπόσχου ἀπὸ μάχης'."
+  },
+  {
+   "id": "Sir.28.8a",
+   "range": "28.8-28.12",
+   "point": "Avoid strife, for the hot-tempered kindle quarrels like fire, and your mouth can either fan or quench the spark.",
+   "boundaryWording": "ψίθυρον καὶ δίγλωσσον καταρᾶσθε, πολλοὺς γὰρ (28.13)",
+   "pass1": [
+    "Sir.28.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.28.13a",
+   "range": "28.13-28.16",
+   "point": "Curse the whisperer and double-tongued, for a slanderous tongue has ruined many, cities and households.",
+   "boundaryWording": "πληγὴ μάστιγος ποιεῖ μώλωπας, πληγὴ δέ (28.17)",
+   "pass1": [
+    "Sir.28.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.28.17a",
+   "range": "28.17-28.23",
+   "point": "The tongue's blow breaks bones and kills more than the sword; blessed is the one sheltered from it, for its yoke is iron and its death evil.",
+   "boundaryWording": "ἴδε περίφραξον τὸ κτῆμά σου ἀκάνθαις, (28.24)",
+   "pass1": [
+    "Sir.28.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.28.24a",
+   "range": "28.24-28.26",
+   "point": "As you fence your property and bind your silver, weigh your words and put a door and bar on your mouth.",
+   "boundaryWording": "Ὁ ποιῶν ἔλεος δανιεῖ τῷ πλησίον, (29.1)",
+   "pass1": [
+    "Sir.28.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.29.1a",
+   "range": "29.1-29.3",
+   "point": "Lend to your neighbour in his need as an act of mercy and keeping the commandments, and repay on time.",
+   "boundaryWording": "πολλοὶ ὡς εὕρεμα ἐνόμισαν δάνος, καὶ (29.4)",
+   "pass1": [
+    "Sir.29.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.29.4a",
+   "range": "29.4-29.7",
+   "point": "Many treat a loan as a windfall and repay with curses, so that many refuse to lend.",
+   "boundaryWording": "πλὴν ἐπὶ ταπεινῷ μακροθύμησον, καὶ ἐπʼ (29.8)",
+   "pass1": [
+    "Sir.29.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.29.8a",
+   "range": "29.8-29.13",
+   "point": "Be patient with the poor and help him for the commandment's sake; store up almsgiving, which will rescue you better than gold or a shield.",
+   "boundaryWording": "ἀνήρ ἀγαθὸς ἐγγυήσεται τὸν πλησίον, καὶ (29.14)",
+   "pass1": [
+    "Sir.29.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.29.14a",
+   "range": "29.14-29.20",
+   "point": "A good man stands surety for his neighbour and the debtor must not forget it, yet surety has ruined many; help according to your means.",
+   "boundaryWording": "Ἀρχὴ ζωῆς ὕδωρ καὶ ἄρτος καὶ (29.21)",
+   "pass1": [
+    "Sir.29.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.29.21b",
+   "range": "29.21-29.28",
+   "point": "Better to live poor under your own roof than as a guest at another's table, who is taunted and sent away.",
+   "boundaryWording": "Ὁ ἀγαπῶν τὸν υἱὸν αὐτοῦ ἐνδελεχήσει (30.1)",
+   "pass1": [
+    "Sir.29.21a",
+    "Sir.29.24a"
+   ],
+   "change": "join",
+   "reason": "29.24-28 (the dependent guest's humiliation) illustrates 29.22 'κρείσσων βίος πτωχοῦ ὑπὸ σκέπην δοκῶν ἢ ἐδέσματα λαμπρὰ ἐν ἀλλοτρίοις'; one point."
+  },
+  {
+   "id": "Sir.30.1a",
+   "range": "30.1-30.6",
+   "point": "A father who disciplines and teaches his son will rejoice in him and live on in him after death.",
+   "boundaryWording": "περιψύχων υἱὸν καταδεσμεύσει τραύματα αὐτοῦ, καὶ (30.7)",
+   "pass1": [
+    "Sir.30.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.30.7a",
+   "range": "30.7-30.13",
+   "point": "A pampered son grows wild like an unbroken horse, so discipline him while young lest he disgrace you.",
+   "boundaryWording": "κρείσσων πτωχὸς ὑγιὴς καὶ ἰσχύων τῇ (30.14)",
+   "pass1": [
+    "Sir.30.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.30.14a",
+   "range": "30.14-30.17",
+   "point": "Health is better than wealth, and death better than a bitter life or lingering sickness.",
+   "boundaryWording": "τί συμφέρει κάρπωσις εἰδώλῳ; οὔτε γὰρ (30.19)",
+   "pass1": [
+    "Sir.30.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.30.19a",
+   "range": "30.19-30.20",
+   "point": "Food set before one who cannot eat is like an offering to an idol, and so is the one afflicted by the Lord.",
+   "boundaryWording": "μὴ δῷς εἰς λύπην τὴν ψυχὴν (30.21)",
+   "pass1": [
+    "Sir.30.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.30.21b",
+   "range": "30.21-30.13b",
+   "point": "Do not give yourself to grief, for gladness of heart is a man's life and grief and anxiety shorten his days, while a cheerful heart enjoys its food.",
+   "boundaryWording": "ἀγρυπνία πλούτου ἐκτήκει σάρκας, καὶ ἡ (31.1)",
+   "pass1": [
+    "Sir.30.21a",
+    "Sir.30.13ba"
+   ],
+   "change": "join",
+   "reason": "The verse keyed 30.13b (placed after 30.24 in the edition) continues the point of 30.21-24 on gladness of heart ('λαμπρὰ καρδία καὶ ἀγαθὴ ἐπὶ ἐδέσμασιν'); Pass 1 left it as a passage of one verse."
+  },
+  {
+   "id": "Sir.31.1a",
+   "range": "31.1-31.4",
+   "point": "Anxiety over wealth wastes sleep, and both rich and poor toil, with different rest.",
+   "boundaryWording": "ὁ ἀγαπῶν χρυσίον οὐ δικαιωθήσεται, καὶ (31.5)",
+   "pass1": [
+    "Sir.31.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.5a",
+   "range": "31.5-31.7",
+   "point": "The lover of gold will not be justified, for gold has ruined many and is a stumbling block to the foolish.",
+   "boundaryWording": "μακάριος πλούσιος ὅς εὑρέθη ἄμωμος, καὶ (31.8)",
+   "pass1": [
+    "Sir.31.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.8a",
+   "range": "31.8-31.11",
+   "point": "Happy is the rich man found blameless, who could have sinned and did not; the assembly will praise his alms.",
+   "boundaryWording": "Ἐπὶ τραπέζης μεγάλης ἐκάθισας· μὴ ἀνοίξῃς (31.12)",
+   "pass1": [
+    "Sir.31.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.12a",
+   "range": "31.12-31.15",
+   "point": "At a great table do not be greedy or grasp first, but judge your neighbour's feelings by your own.",
+   "boundaryWording": "φάγε ὡς ἄνθρωπος τὰ παρακείμενά σοι. (31.16)",
+   "pass1": [
+    "Sir.31.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.16a",
+   "range": "31.16-31.21",
+   "point": "Eat moderately like a man of instruction, and you will sleep in health, unlike the glutton.",
+   "boundaryWording": "ἄκουσόν μου, τέκνον, καὶ μὴ ἐξουδενήσῃς (31.22)",
+   "pass1": [
+    "Sir.31.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.22a",
+   "range": "31.22-31.24",
+   "point": "Heed the teacher and be diligent; the generous host is praised and the stingy host decried.",
+   "boundaryWording": "Ἐν οἴνῳ μὴ ἀνδρίζου. πολλοὺς γὰρ (31.25)",
+   "pass1": [
+    "Sir.31.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.31.25b",
+   "range": "31.25-31.31",
+   "point": "Do not show your strength in wine, for wine taken in measure is life and gladness, but in excess it brings bitterness and strife.",
+   "boundaryWording": "Ἡγούμενόν σε κατέστησαν ; μὴ ἐπαίρου· (32.1)",
+   "pass1": [
+    "Sir.31.25a",
+    "Sir.31.28a"
+   ],
+   "change": "join",
+   "reason": "31.28-31 continues the point on wine begun 31.25 'Ἐν οἴνῳ μὴ ἀνδρίζου' (measure gladdens, excess embitters)."
+  },
+  {
+   "id": "Sir.32.1a",
+   "range": "32.1-32.2",
+   "point": "If you are made master of the feast, be as one of the guests and care for them first.",
+   "boundaryWording": "Λάλησον, πρεσβύτερε, πρέπει γάρ σοι, (5)ἐν (32.3)",
+   "pass1": [
+    "Sir.32.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.32.3a",
+   "range": "32.3-32.6",
+   "point": "Let the elder speak with knowledge but not interrupt the music, which is like a jewel in gold at a banquet.",
+   "boundaryWording": "λάλησον, νεανίσκε, εἰ χρεία σου, (¹¹)μόλις (32.7)",
+   "pass1": [
+    "Sir.32.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.32.7a",
+   "range": "32.7-32.10",
+   "point": "Let the young man speak briefly if asked and be modest among the great.",
+   "boundaryWording": "ἐν ὥρᾳ ἐξεγείρου καὶ μὴ οὐράγει. (32.11)",
+   "pass1": [
+    "Sir.32.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.32.11a",
+   "range": "32.11-32.13",
+   "point": "Leave in good time, enjoy yourself at home without sin, and bless the Maker who fills you with good things.",
+   "boundaryWording": "Ὁ φοβούμενος Κύριον ἐκδέξεται παιδίαν, καὶ (32.14)",
+   "pass1": [
+    "Sir.32.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.32.14a",
+   "range": "32.14-32.17",
+   "point": "The one who fears the Lord and seeks the law finds instruction and justice, while the hypocrite and the sinner stumble and evade reproof.",
+   "boundaryWording": "ἀνὴρ βουλῆς οὐ μὴ παρίδῃ διανόημα. (32.18)",
+   "pass1": [
+    "Sir.32.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.32.18a",
+   "range": "32.18-32.24",
+   "point": "Do nothing without counsel, be careful on every road, and trust the law and the Lord.",
+   "boundaryWording": "τῷ φοβουμένῳ Κύριον οὐκ ἀπαντήσει κακόν, (33.1)",
+   "pass1": [
+    "Sir.32.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.33.1a",
+   "range": "33.1-33.3",
+   "point": "No evil befalls the one who fears the Lord, and the wise man trusts the law as faithful, unlike the hypocrite tossed like a ship.",
+   "boundaryWording": "ἑτοίμασον λόγον καὶ οὕτως ἀκουσθήσῃ, σύνδησον (33.4)",
+   "pass1": [
+    "Sir.33.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.33.4a",
+   "range": "33.4-33.6",
+   "point": "Prepare your words before speaking, for the fool's mind turns like a wheel and the mocking friend neighs like a stallion.",
+   "boundaryWording": "διὰ τί ἡμέρα ἡμέρας ὑπερέχει, καὶ (33.7)",
+   "pass1": [
+    "Sir.33.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.33.7b",
+   "range": "33.7-33.15",
+   "point": "The Lord in his knowledge distinguished days and men alike, exalting some and lowering others like clay in the potter's hand, and made all his works in opposed pairs.",
+   "boundaryWording": "κἀγὼ ἔσχατος ἠγρύπνησα, (33.16a)",
+   "pass1": [
+    "Sir.33.7a",
+    "Sir.33.10a",
+    "Sir.33.14a"
+   ],
+   "change": "join",
+   "reason": "33.7-9 (days distinguished), 33.10-13 (men distinguished) and 33.14-15 (pairs) are one point stated in parallel panels ('ἐν γνώσει Κυρίου διεχωρίσθησαν' / 'ἐν πλήθει ἐπιστήμης Κύριος διεχώρισεν αὐτούς') and summed up in 33.15 'δύο δύο, ἓν κατέναντι τοῦ ἑνός'."
+  },
+  {
+   "id": "Sir.33.16ab",
+   "range": "33.16a-33.27",
+   "point": "The author, last to wake like a gleaner, filled the winepress by the Lord's blessing and laboured for all who seek instruction; leaders are to hear him.",
+   "boundaryWording": "υἱῷ καὶ γυναικί, ἀδελφῷ καὶ φίλῳ (33.28)",
+   "pass1": [
+    "Sir.33.16aa",
+    "Sir.33.27a"
+   ],
+   "change": "join",
+   "reason": "33.27 'ἀκούσατέ μου, μεγιστᾶνες λαοῦ' completes the author's self-presentation of 33.16a-26 ('κατανοήσατε ὅτι οὐκ ἐμοὶ μόνῳ ἐκοπίασα'); one point."
+  },
+  {
+   "id": "Sir.33.28a",
+   "range": "33.28-33.32",
+   "point": "Do not give anyone power over you or your property while you live, but distribute your inheritance at your death.",
+   "boundaryWording": "χορτάσματα καὶ ῥάβδος καὶ φορτία ὄνῳ, (33.33)",
+   "pass1": [
+    "Sir.33.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.33.33a",
+   "range": "33.33-33.38",
+   "point": "A servant needs bread, discipline and work, but do nothing excessive or without justice.",
+   "boundaryWording": "εἰ ἔστιν σοι οἰκέτης, ἔστω ὡς (33.39)",
+   "pass1": [
+    "Sir.33.33a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.33.39a",
+   "range": "33.39-33.40",
+   "point": "If you have a servant, treat him as yourself, for you bought him with blood, and if you ill-treat him he will run away.",
+   "boundaryWording": "Κεναὶ ἐλπίδες καὶ ψευδεῖς ἀσυνέτῳ ἀνδρί, (34.1)",
+   "pass1": [
+    "Sir.33.39a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.34.1b",
+   "range": "34.1-34.8",
+   "point": "Dreams, divination and omens are empty and deceive the foolish, unless sent from the Most High; the law is fulfilled without such falsehood.",
+   "boundaryWording": "Ἀνήρ πεπαιδευμένος ἔγνω πολλά, καὶ ὁ (34.9)",
+   "pass1": [
+    "Sir.34.1a",
+    "Sir.34.6a"
+   ],
+   "change": "join",
+   "reason": "34.6 'ἐὰν μὴ παρὰ Ὑψίστου ἀποσταλῇ' is the exception to the claim of 34.1-5 that dreams are vain; 34.7-8 conclude it; one point."
+  },
+  {
+   "id": "Sir.34.9b",
+   "range": "34.9-34.13",
+   "point": "The travelled man knows much, as the author has seen much and escaped death many times by these means.",
+   "boundaryWording": "πνεῦμα φοβουμένων Κύριον ζήσεται, (34.14)",
+   "pass1": [
+    "Sir.34.9a",
+    "Sir.34.12a"
+   ],
+   "change": "join",
+   "reason": "34.12-13 'πολλὰ ἑώρακα ἐν τῇ ἀποπλανήσει μου' gives the author's own case for the claim of 34.9 'Ἀνὴρ πεπαιδευμένος ἔγνω πολλά'; one point."
+  },
+  {
+   "id": "Sir.34.14a",
+   "range": "34.14-34.20",
+   "point": "The spirit of those who fear the Lord will live, for he is their hope, shield and support.",
+   "boundaryWording": "θυσιάζων ἐξ ἀδίκου, προσφορὰ μεμωκημένη. (34.21)",
+   "pass1": [
+    "Sir.34.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.34.21b",
+   "range": "34.21-34.27",
+   "point": "The Most High rejects offerings from unjust gain, like killing a son before his father, for depriving the poor of bread or a worker of wages is shedding blood.",
+   "boundaryWording": "εἷς οἰκοδομῶν καὶ εἶς καθαιρῶν, τί (34.28)",
+   "pass1": [
+    "Sir.34.21a",
+    "Sir.34.25a"
+   ],
+   "change": "join",
+   "reason": "34.25-27 (depriving the poor of bread is shedding blood) grounds 34.24 'θύων υἱὸν ἔναντι τοῦ πατρὸς αὐτοῦ ὁ προσάγων θυσίαν ἐκ χρημάτων πενήτων'; one point on offerings from unjust gain."
+  },
+  {
+   "id": "Sir.34.28a",
+   "range": "34.28-34.31",
+   "point": "Washing after touching a corpse and touching it again profits nothing, nor does fasting for sins and then repeating them.",
+   "boundaryWording": "Ὁ συντηρῶν νόμον πλεονάζει συμφοράς, (35.1)",
+   "pass1": [
+    "Sir.34.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.35.1a",
+   "range": "35.1-35.5",
+   "point": "Keeping the law, heeding the commandments, repaying kindness and giving alms are offerings, and turning from evil is atonement.",
+   "boundaryWording": "μὴ ὀφθῇς ἐν προσώπῳ Κυρίου κενός, (35.6)",
+   "pass1": [
+    "Sir.35.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.35.6a",
+   "range": "35.6-35.9",
+   "point": "Do not appear before the Lord empty-handed, for these offerings are commanded, and the righteous man's sacrifice is accepted and remembered.",
+   "boundaryWording": "ἐν ἀγαθῷ ὀφθαλμῷ δόξασον τὸν κύριον, (35.10)",
+   "pass1": [
+    "Sir.35.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.35.10a",
+   "range": "35.10-35.13",
+   "point": "Give to the Most High generously and cheerfully as he has given, for the Lord repays sevenfold.",
+   "boundaryWording": "μὴ δωροκόπει, οὐ γὰρ προσδέξεται (35.14)",
+   "pass1": [
+    "Sir.35.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.35.14b",
+   "range": "35.14-35.21",
+   "point": "Do not bribe or offer unjust sacrifice, for the Lord is an impartial judge who hears the oppressed, the orphan and the widow, and the prayer of the humble pierces the clouds.",
+   "boundaryWording": "καὶ κρινεῖ δικαίως καὶ ποιήσει κρίσιν. (35.22)",
+   "pass1": [
+    "Sir.35.14a",
+    "Sir.35.18a"
+   ],
+   "change": "join",
+   "reason": "35.18-19 (the widow's tears) continues 35.17 'χήραν ἐὰν ἐκχέῃ λαλιάν', and 35.20-21 ('προσευχὴ ταπεινοῦ νεφέλας διῆλθεν') completes the point that the impartial Judge hears the oppressed."
+  },
+  {
+   "id": "Sir.35.22a",
+   "range": "35.22-35.26",
+   "point": "The Lord will not delay but will crush the merciless, repay the nations and judge his people with mercy.",
+   "boundaryWording": "Ἐλέησον ἡμᾶς, δέσποτα ὁ θεὸς πάντων, (36.1)",
+   "pass1": [
+    "Sir.35.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.1a",
+   "range": "36.1-36.5",
+   "point": "The author prays the God of all to show mercy and put his fear on the nations, so that they may know there is no God but him.",
+   "boundaryWording": "ἐγκαίνισον σημεῖα καὶ ἀλλοίωσον θαυμάσια, (36.6)",
+   "pass1": [
+    "Sir.36.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.6a",
+   "range": "36.6-36.12",
+   "point": "The author prays God to renew his signs, hasten the time and crush the enemy rulers who say there is none but themselves.",
+   "boundaryWording": "σύναγε πάσας φυλὰς Ἰακώβ, (36.13a)",
+   "pass1": [
+    "Sir.36.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.13aa",
+   "range": "36.13a-36.16b",
+   "point": "The author prays God to gather all the tribes of Jacob and give them their inheritance as at the beginning.",
+   "boundaryWording": "ἐλέησον λαόν, Κύριε, κεκλημένον ἐπʼ ὀνόματί (36.17)",
+   "pass1": [
+    "Sir.36.13aa"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.17a",
+   "range": "36.17-36.19",
+   "point": "The author prays for mercy on Israel, likened to a firstborn, and on Jerusalem and Zion.",
+   "boundaryWording": "δὸς μαρτύριον τοῖς ἐν ἀρχῇ κτίσμασίν (36.20)",
+   "pass1": [
+    "Sir.36.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.20a",
+   "range": "36.20-36.22",
+   "point": "The author prays God to bear witness to his first creatures, fulfil the prophecies in his name and hear his people, so that all may know he is the eternal God.",
+   "boundaryWording": "Πᾶν βρῶμα φάγεται κοιλία, ἔστιν δὲ (36.23)",
+   "pass1": [
+    "Sir.36.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.23a",
+   "range": "36.23-36.25",
+   "point": "As the palate tells foods apart, the discerning heart detects lies.",
+   "boundaryWording": "πάντα ἄρρενα ἐπιδέξεται γυνή, ἔστιν δὲ (36.26)",
+   "pass1": [
+    "Sir.36.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.36.26a",
+   "range": "36.26-36.31",
+   "point": "A good and kind wife is the best of possessions, a helper fit for her husband, and without her a man wanders homeless.",
+   "boundaryWording": "Πᾶς φίλος ἐρεῖ Ἐφιλίασα αὐτῷ κἀγώ (37.1)",
+   "pass1": [
+    "Sir.36.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.37.1a",
+   "range": "37.1-37.6",
+   "point": "Some friends are friends in name only and turn against you in trouble, but do not forget a true friend.",
+   "boundaryWording": "πᾶς σύμβουλος ἐξαίρει βουλήν, ἀλλʼ ἔστιν (37.7)",
+   "pass1": [
+    "Sir.37.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.37.7b",
+   "range": "37.7-37.15",
+   "point": "Beware of counsellors who serve themselves, consult only the godly man who keeps the commandments, trust your own heart, and above all pray to the Most High.",
+   "boundaryWording": "ἀρχὴ παντὸς ἔργου λόγος. καὶ πρὸ (37.16)",
+   "pass1": [
+    "Sir.37.7a",
+    "Sir.37.12a"
+   ],
+   "change": "join",
+   "reason": "37.12 opens 'ἀλλʼ ἢ μετὰ ἀνδρὸς εὐσεβοῦς', the positive side of the warnings about counsellors in 37.7-11; one point, ending at 37.15 'ἐπὶ πᾶσι τούτοις δεήθητι Ὑψίστου'."
+  },
+  {
+   "id": "Sir.37.16a",
+   "range": "37.16-37.18",
+   "point": "Speech and counsel precede every deed, and the tongue rules good and evil, life and death.",
+   "boundaryWording": "ἔστιν ἀνὴρ πανοῦργος καὶ πολλῶν παιδευτής, (37.19)",
+   "pass1": [
+    "Sir.37.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.37.19b",
+   "range": "37.19-37.26",
+   "point": "Some are clever but useless to themselves, some wise for themselves, but the man wise for his people is blessed and his name lives for ever.",
+   "boundaryWording": "τέκνον, ἐν τῇ ζωῇ σου πείρασον (37.27)",
+   "pass1": [
+    "Sir.37.19a",
+    "Sir.37.23a"
+   ],
+   "change": "join",
+   "reason": "'ἔστιν ... σοφός' (37.19, 20, 22) and 'ἀνὴρ σοφός' (37.23, 24, 26) form one comparison of kinds of wise men; Pass 1 divided it at 37.23."
+  },
+  {
+   "id": "Sir.37.27a",
+   "range": "37.27-37.31",
+   "point": "Test what suits you and avoid excess in food, for gluttony kills many.",
+   "boundaryWording": "Τίμα ἰατρὸν πρὸς τὰς χρείας τιμαῖς (38.1)",
+   "pass1": [
+    "Sir.37.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.1a",
+   "range": "38.1-38.3",
+   "point": "Honour the physician, for the Lord created him and healing comes from the Most High.",
+   "boundaryWording": "Κύριος ἔκτισεν ἐκ γῆς φάρμακα. καὶ (38.4)",
+   "pass1": [
+    "Sir.38.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.4a",
+   "range": "38.4-38.8",
+   "point": "The Lord created medicines from the earth, as the wood that sweetened water showed, and gave men skill so that he might be glorified in his marvels.",
+   "boundaryWording": "τέκνον, ἐν ἀρρωστήματί σου μὴ παράβλεπε, (38.9)",
+   "pass1": [
+    "Sir.38.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.9b",
+   "range": "38.9-38.15",
+   "point": "In sickness pray to the Lord, turn from sin and make an offering, then give place to the physician, who also prays for success.",
+   "boundaryWording": "τέκνον, ἐπὶ νεκρῷ κατάγαγε δάκρυα, καὶ (38.16)",
+   "pass1": [
+    "Sir.38.9a",
+    "Sir.38.12a"
+   ],
+   "change": "join",
+   "reason": "38.12 'καὶ ἰατρῷ δὸς τόπον' continues the instructions for sickness begun 38.9 'τέκνον, ἐν ἀρρωστήματί σου'; one point."
+  },
+  {
+   "id": "Sir.38.16b",
+   "range": "38.16-38.23",
+   "point": "Mourn the dead fittingly for a day or two and then be comforted, for grief kills and the dead does not return; his lot today will be yours tomorrow.",
+   "boundaryWording": "Σοφία γραμματέως ἐν εὐκαιρίᾳ σχολῆς, καὶ (38.24)",
+   "pass1": [
+    "Sir.38.16a",
+    "Sir.38.18a"
+   ],
+   "change": "join",
+   "reason": "38.18 'ἀπὸ λύπης γὰρ ἐκβαίνει θάνατος' grounds (γάρ) 38.17 'παρακλήθητι λύπης ἕνεκα'; mourning and its limit are one point."
+  },
+  {
+   "id": "Sir.38.24a",
+   "range": "38.24-38.26",
+   "point": "The scribe's wisdom needs leisure; the ploughman absorbed in oxen cannot become wise.",
+   "boundaryWording": "οὕτως πᾶς τέκτων καὶ ἀρχιτέκτων, ὅστις (38.27)",
+   "pass1": [
+    "Sir.38.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.27a",
+   "range": "38.27-38.30",
+   "point": "So too the engraver, smith and potter give heart and sleepless care to their work.",
+   "boundaryWording": "πάντες οὗτοι εἰς χεῖρας αὐτῶν ἐνεπίστευσαν, (38.31)",
+   "pass1": [
+    "Sir.38.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.31a",
+   "range": "38.31-38.34",
+   "point": "All craftsmen are wise in their work and the city depends on them, but they do not sit in council or expound justice; they maintain the fabric of the world.",
+   "boundaryWording": "ἀλλὰ κτίσμα αἰῶνος τηρήσουσιν, καὶ ἡ (38.34)",
+   "pass1": [
+    "Sir.38.31a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.38.34a",
+   "range": "38.34-39.3",
+   "point": "The one who devotes himself to the law of the Most High seeks the wisdom of the ancients, prophecies, sayings and riddles.",
+   "boundaryWording": "ἀνὰ μέσον μεγιστάνων ὑπηρετήσει, καὶ ἔναντι (39.4)",
+   "pass1": [
+    "Sir.38.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.4a",
+   "range": "39.4-39.5",
+   "point": "The scribe serves among the great, travels among nations, and rises early to pray to his Maker for his sins.",
+   "boundaryWording": "ἐὰν Κύριος ὁ μέγας θελήσῃ, πνεύματι (39.6)",
+   "pass1": [
+    "Sir.39.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.6a",
+   "range": "39.6-39.8",
+   "point": "If the great Lord wills, the scribe is filled with a spirit of understanding, pours out wise words and glories in the law of the Lord's covenant.",
+   "boundaryWording": "αἰνέσουσιν τὴν σύνεσιν αὐτοῦ πολλοί, ἕως (39.9)",
+   "pass1": [
+    "Sir.39.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.9a",
+   "range": "39.9-39.11",
+   "point": "Many praise the scribe's understanding, and his name and memory live for generations.",
+   "boundaryWording": "Ἔτι διανοηθεὶς ἐκδιηγήσομαι, καὶ ὡς διχομηνία (39.12)",
+   "pass1": [
+    "Sir.39.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.12a",
+   "range": "39.12-39.15",
+   "point": "The author, full like the moon, calls holy sons to blossom and bless the Lord for all his works.",
+   "boundaryWording": "Τὰ ἔργα Κυρίου πάντα ὅτι καλὰ (39.16)",
+   "pass1": [
+    "Sir.39.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.16b",
+   "range": "39.16-39.21",
+   "point": "All the Lord's works are very good and each has its time and purpose, so no one may ask \"what is this?\", for nothing is hidden from him.",
+   "boundaryWording": "ἡ εὐλογία αὐτοῦ ὡς ποταμὸς ἐπεκάλυψεν, (39.22)",
+   "pass1": [
+    "Sir.39.16a",
+    "Sir.39.19a"
+   ],
+   "change": "join",
+   "reason": "'οὐκ ἔστιν εἰπεῖν Τί τοῦτο; εἰς τί τοῦτο;' stands at 39.17 and 39.21, framing one point on the goodness and timeliness of all the Lord's works."
+  },
+  {
+   "id": "Sir.39.22b",
+   "range": "39.22-39.27",
+   "point": "The Lord's blessing and wrath alike flow from him: good things were created for the good, and the same necessities turn to evil for sinners.",
+   "boundaryWording": "ἔστιν πνεύματα ἃ εἰς ἐκδίκησιν ἔκτισται, (39.28)",
+   "pass1": [
+    "Sir.39.22a",
+    "Sir.39.26a"
+   ],
+   "change": "join",
+   "reason": "'οὕτως τοῖς ἁμαρτωλοῖς κακά' (39.25) and 'οὕτως τοῖς ἁμαρτωλοῖς τραπήσεται εἰς κακά' (39.27) frame one point: the same works are good to the good and evil to sinners."
+  },
+  {
+   "id": "Sir.39.28a",
+   "range": "39.28-39.31",
+   "point": "Some winds, fire, hail, famine, beasts and sword were created for vengeance and obey his command in their time.",
+   "boundaryWording": "διὰ τοῦτο ἐξ ἀρχῆς ἐστηρίχθην καὶ (39.32)",
+   "pass1": [
+    "Sir.39.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.39.32a",
+   "range": "39.32-39.35",
+   "point": "The author has written this conviction: the Lord's works are all good in their time, so bless his name.",
+   "boundaryWording": "Ἀσχολία μεγάλη ἔκτισται παντὶ ἀνθρώπῳ, καὶ (40.1)",
+   "pass1": [
+    "Sir.39.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.40.1a",
+   "range": "40.1-40.7",
+   "point": "Hard toil and anxiety are laid on every son of Adam from birth to burial, king and beggar alike, even in sleep.",
+   "boundaryWording": "μετὰ πάσης σαρκὸς ἀπὸ ἀνθρώπου ἕως (40.8)",
+   "pass1": [
+    "Sir.40.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.40.8a",
+   "range": "40.8-40.11",
+   "point": "These afflictions come on all flesh and sevenfold on sinners, for whom the flood came, and all from earth returns to earth.",
+   "boundaryWording": "πᾶν δῶρον καὶ ἀδικία ἐξαλειφθήσεται, καὶ (40.12)",
+   "pass1": [
+    "Sir.40.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.40.12a",
+   "range": "40.12-40.17",
+   "point": "Bribery and injustice will be blotted out and unjust wealth dry up, but faithfulness and almsgiving endure for ever.",
+   "boundaryWording": "ζωὴ αὐτάρκους ἐργάτου γλυκανθήσεται, καὶ ὑπέρ (40.18)",
+   "pass1": [
+    "Sir.40.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.40.18b",
+   "range": "40.18-40.27",
+   "point": "Many good things are surpassed by better ones, but above all is the fear of the Lord, which lacks nothing.",
+   "boundaryWording": "τέκνον, ζωὴν ἐπαιτήσεως μὴ βιώσῃς· κρεῖσσον (40.28)",
+   "pass1": [
+    "Sir.40.18a",
+    "Sir.40.26a"
+   ],
+   "change": "join",
+   "reason": "40.26-27 is the climax of the 'ὑπὲρ ἀμφότερα' series that runs from 40.18; Pass 1 separated the series from its climax ('ὑπὲρ ἀμφότερα φόβος Κυρίου')."
+  },
+  {
+   "id": "Sir.40.28a",
+   "range": "40.28-40.31",
+   "point": "Do not live by begging; it is better to die than to beg, and the beggar's sweet morsel burns within him.",
+   "boundaryWording": "Ὦ θάνατε, ὡς πικρόν σου τὸ (41.1)",
+   "pass1": [
+    "Sir.40.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.41.1a",
+   "range": "41.1-41.4",
+   "point": "Death is bitter to the prosperous but welcome to the destitute; do not fear it, for it is the Lord's decree for all flesh.",
+   "boundaryWording": "τέκνα βδελυκτὰ γίνεται τέκνα ἁμαρτωλῶν, καὶ (41.5)",
+   "pass1": [
+    "Sir.41.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.41.5a",
+   "range": "41.5-41.10",
+   "point": "The children of sinners inherit reproach, and woe to the ungodly who forsake the law of the Most High, for they go from curse to destruction.",
+   "boundaryWording": "πένθος ἀνθρώπων ἐν σώμασιν αὐτῶν, ὄνομα (41.11)",
+   "pass1": [
+    "Sir.41.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.41.11a",
+   "range": "41.11-41.13",
+   "point": "Care for your name, for a good name outlasts life and great treasures.",
+   "boundaryWording": "παιδείαν ἐν εἰρήνῃ συντηρήσατε, τέκνα· σοφία (41.14)",
+   "pass1": [
+    "Sir.41.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.41.14a",
+   "range": "41.14-41.15",
+   "point": "Children, keep instruction, for hidden wisdom profits no one and it is better to hide folly than wisdom.",
+   "boundaryWording": "τοιγαροῦν ἐντράπητε ἐπὶ τῷ ῥήματί μου· (41.16)",
+   "pass1": [
+    "Sir.41.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.41.16a",
+   "range": "41.16-42.1",
+   "point": "Feel shame rightly: be ashamed of fornication, lying, lawlessness, theft and the like, and you will be truly modest.",
+   "boundaryWording": "ἀπὸ δευτερώσεως καὶ λόγου ἀκοῆς, καὶ (42.1)",
+   "pass1": [
+    "Sir.41.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.1a",
+   "range": "42.1-42.8",
+   "point": "Do not be ashamed of the law and covenant, of just judgement, honest dealings or strict discipline, and you will be truly instructed.",
+   "boundaryWording": "θυγάτηρ πατρὶ ἀπόκρυφος ἀγρυπνία, καὶ ἡ (42.9)",
+   "pass1": [
+    "Sir.42.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.9a",
+   "range": "42.9-42.11",
+   "point": "A daughter is a hidden cause of sleeplessness to her father, who must guard her closely.",
+   "boundaryWording": "παντὶ ἀνθρώπῳ μὴ ἔμβλεπε ἐν κάλλει, (42.12)",
+   "pass1": [
+    "Sir.42.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.12a",
+   "range": "42.12-42.14",
+   "point": "Do not sit among women, for from a woman comes a woman's wickedness.",
+   "boundaryWording": "Μνησθήσομαι δὲ τὰ ἔργα Κυρίου, καὶ (42.15)",
+   "pass1": [
+    "Sir.42.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.15a",
+   "range": "42.15-42.17",
+   "point": "The author will recount the Lord's works, made by his word and full of his glory, which not even the holy ones can fully tell.",
+   "boundaryWording": "ἄβυσσον καὶ καρδίαν ἐξίχνευσεν, καὶ ἐν (42.18)",
+   "pass1": [
+    "Sir.42.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.18a",
+   "range": "42.18-42.21",
+   "point": "The Lord searches the deep and the heart, knows past and future, and needs no counsellor.",
+   "boundaryWording": "ὡς πάντα τὰ ἔργα αὐτοῦ ἐπιθυμητά, (42.22)",
+   "pass1": [
+    "Sir.42.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.42.22a",
+   "range": "42.22-42.25",
+   "point": "All his works are desirable, endure and obey, made in pairs with nothing lacking.",
+   "boundaryWording": "γαυρίαμα ὕψους στερέωμα καθαριότητος, εἶδος οὐρανοῦ (43.1)",
+   "pass1": [
+    "Sir.42.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.1a",
+   "range": "43.1-43.5",
+   "point": "The sky and the blazing sun are marvellous works of the Most High, whose word speeds the sun's course.",
+   "boundaryWording": "καὶ ἡ σελήνη ἐν πᾶσιν εἰς (43.6)",
+   "pass1": [
+    "Sir.43.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.6a",
+   "range": "43.6-43.10",
+   "point": "The moon marks seasons and feasts, and the stars keep their watches at his word.",
+   "boundaryWording": "ἴδε τόξον, καὶ εὐλόγησον τὸν ποιήσαντα (43.11)",
+   "pass1": [
+    "Sir.43.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.11a",
+   "range": "43.11-43.12",
+   "point": "Look at the rainbow and bless its Maker, whose hands stretched it.",
+   "boundaryWording": "προστάγματι αὐτοῦ κατέπαυσεν χιόνα, καὶ ταχύνει (43.13)",
+   "pass1": [
+    "Sir.43.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.13a",
+   "range": "43.13-43.22",
+   "point": "By his command come snow, lightning, clouds, hail, winds, frost and dew.",
+   "boundaryWording": "λογισμῷ αὐτοῦ ἐκόπασεν ἄβυσσον, καὶ ἐφύτευσεν (43.23)",
+   "pass1": [
+    "Sir.43.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.23a",
+   "range": "43.23-43.26",
+   "point": "By his counsel he stilled the deep, whose perils and creatures sailors recount, and by his word all things hold together.",
+   "boundaryWording": "πολλὰ ἐροῦμεν καὶ οὐ μὴ ἀφικώμεθα, (43.27)",
+   "pass1": [
+    "Sir.43.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.27a",
+   "range": "43.27-43.29",
+   "point": "Say what we may, he is the all and greater than all his works.",
+   "boundaryWording": "δοξάζοντες Κύριον ὑψώσατε καθʼ ὅσον ἂν (43.30)",
+   "pass1": [
+    "Sir.43.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.30a",
+   "range": "43.30-43.33",
+   "point": "Exalt the Lord with all your strength, for you cannot reach his greatness; few of his works are seen, and he gives wisdom to the godly.",
+   "boundaryWording": "πάντα γὰρ ἐποίησεν ὁ κύριος, καὶ (43.33)",
+   "pass1": [
+    "Sir.43.30a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.43.33b",
+   "range": "43.33-43.33",
+   "point": "Heading: hymn of the fathers (Πατέρων ὕμνος).",
+   "boundaryWording": "Αἰνέσωμεν δὴ ἄνδρας ἐνδόξους καὶ τοὺς (44.1)",
+   "pass1": [
+    "Sir.43.33b"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.1a",
+   "range": "44.1-44.6",
+   "point": "Let us praise famous men and our fathers, rulers, counsellors, prophets, sages, poets and the rich.",
+   "boundaryWording": "πάντες οὗτοι ἐν γενεαῖς ἐδοξάσθησαν, καὶ (44.7)",
+   "pass1": [
+    "Sir.44.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.7a",
+   "range": "44.7-44.9",
+   "point": "All these were honoured in their time; some left a name and others are forgotten as though they had never been.",
+   "boundaryWording": "ἀλλ᾿ ἢ οὗτοι ἄνδρες ἐλέους, ὧν (44.10)",
+   "pass1": [
+    "Sir.44.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.10a",
+   "range": "44.10-44.15",
+   "point": "These men of mercy are not forgotten: their goodness and seed endure, and their name lives for generations.",
+   "boundaryWording": "Ἑνὼχ εὐηρέστησεν Κυρίῳ καὶ μετετέθη, ὑπόδειγμα (44.16)",
+   "pass1": [
+    "Sir.44.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.16a",
+   "range": "44.16-44.16",
+   "point": "Enoch pleased the Lord and was taken up, an example of repentance to the generations.",
+   "boundaryWording": "Νῶε εὑρέθη τέλειος δίκαιος, ἐν καιρῷ (44.17)",
+   "pass1": [
+    "Sir.44.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.17a",
+   "range": "44.17-44.18",
+   "point": "Noah was found perfect and righteous, a remnant in the time of wrath, and eternal covenants were made with him.",
+   "boundaryWording": "Ἀβραὰμ μέγας πατὴρ πλήθους ἐθνῶν, καὶ (44.19)",
+   "pass1": [
+    "Sir.44.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.19a",
+   "range": "44.19-44.21",
+   "point": "Abraham kept the law, was faithful when tested and received the covenant and the oath that the nations would be blessed in his seed.",
+   "boundaryWording": "καὶ ἐν τῷ Ἰσαὰκ ἔστησεν οὕτως (44.22)",
+   "pass1": [
+    "Sir.44.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.22a",
+   "range": "44.22-44.23",
+   "point": "The Lord gave the blessing and covenant to Isaac and Jacob and divided Jacob's inheritance among twelve tribes.",
+   "boundaryWording": "καὶ κατέπαυσεν ἐπὶ κεφαλὴν Ἰακώβ· ἐπέγνω (44.23)",
+   "pass1": [
+    "Sir.44.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.44.23b",
+   "range": "44.23-45.5",
+   "point": "The Lord brought forth Moses, beloved of God and men, glorified him with signs, brought him into the cloud and gave him the commandments face to face.",
+   "boundaryWording": "Ἀαρὼν ὕψωσεν ἅγιον ὅμοιον αὐτῷ ἀδελφὸν (45.6)",
+   "pass1": [
+    "Sir.44.23b"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.45.6a",
+   "range": "45.6-45.13",
+   "point": "The Lord exalted Aaron with an eternal covenant of priesthood and clothed him in glorious vestments such as no stranger may wear.",
+   "boundaryWording": "θυσίαι αὐτοῦ ὁλοκαρπωθήσονται καθʼ ἡμέραν ἐνδελεχῶς (45.14)",
+   "pass1": [
+    "Sir.45.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.45.14a",
+   "range": "45.14-45.17",
+   "point": "Aaron and his seed were anointed to offer the daily sacrifices, make atonement, bless the people and teach the law.",
+   "boundaryWording": "ἐπισυνέστησαν αὐτῷ ἀλλότριοι καὶ ἐζήλωσαν αὐτὸν (45.18)",
+   "pass1": [
+    "Sir.45.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.45.18a",
+   "range": "45.18-45.22",
+   "point": "When Korah, Dathan and Abiram rose against him the Lord destroyed them, and gave Aaron the firstfruits since the Lord is his portion.",
+   "boundaryWording": "καὶ Φινεὲς υἱὸς Ἐλεαζὰρ τρίτος εἰς (45.23)",
+   "pass1": [
+    "Sir.45.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.45.23a",
+   "range": "45.23-45.24",
+   "point": "Phinehas, third in glory, was zealous and made atonement for Israel, so he received a covenant of peace and the high priesthood for ever.",
+   "boundaryWording": "καὶ διαθήκην τῷ Δαυεὶδ υἱῷ ἐκ (45.25)",
+   "pass1": [
+    "Sir.45.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.45.25a",
+   "range": "45.25-45.26",
+   "point": "As David's royal covenant passes from son to son, so Aaron's to his seed; may God give you wisdom to judge his people.",
+   "boundaryWording": "κραταιὸς ἐν πολέμοις Ἰησοῦς Ναυῆ, καὶ (46.1)",
+   "pass1": [
+    "Sir.45.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.46.1b",
+   "range": "46.1-46.6",
+   "point": "Joshua, Moses' successor, true to his name, saved the chosen, avenged them on their enemies and fought the Lord's war, the sun standing still and hail falling.",
+   "boundaryWording": "καὶ ἐν ἡμέραις Μωυσέως ἐποίησεν ἔλεος, (46.7)",
+   "pass1": [
+    "Sir.46.1a",
+    "Sir.46.4a"
+   ],
+   "change": "join",
+   "reason": "46.4-6 (the sun standing still, hail) continues the account of Joshua begun 46.1; one point."
+  },
+  {
+   "id": "Sir.46.7a",
+   "range": "46.7-46.10",
+   "point": "Joshua and Caleb stood firm against the murmuring people, alone of the six hundred thousand entered the land, and Caleb kept his strength, to show that following the Lord is good.",
+   "boundaryWording": "καὶ οἱ κριταί, ἕκαστος τῷ αὐτοῦ (46.11)",
+   "pass1": [
+    "Sir.46.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.46.11a",
+   "range": "46.11-46.12",
+   "point": "May the judges who did not turn from the Lord be remembered with blessing and their bones flourish.",
+   "boundaryWording": "ἠγαπημένος ὑπὸ κυρίου αὐτοῦ προφήτης Κυρίου (46.13)",
+   "pass1": [
+    "Sir.46.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.46.13a",
+   "range": "46.13-46.15",
+   "point": "Samuel, beloved of the Lord, established the kingdom, anointed rulers and judged by the law, proved a faithful seer.",
+   "boundaryWording": "καὶ ἐπεκαλέσατο τὸν κύριον δυνάστην, ἐν (46.16)",
+   "pass1": [
+    "Sir.46.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.46.16a",
+   "range": "46.16-46.18",
+   "point": "Samuel called on the Lord with a suckling lamb and the Lord thundered and crushed the enemy.",
+   "boundaryWording": "καὶ πρὸ καιροῦ κοιμήσεως αἰῶνος ἐπεμαρτύρατο (46.19)",
+   "pass1": [
+    "Sir.46.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.46.19a",
+   "range": "46.19-46.20",
+   "point": "Samuel testified that he had taken nothing from anyone, and even after death he prophesied to the king.",
+   "boundaryWording": "καὶ μετὰ τοῦτον ἀνέστη Ναθὰν προφητεύειν (47.1)",
+   "pass1": [
+    "Sir.46.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.1a",
+   "range": "47.1-47.1",
+   "point": "After Samuel, Nathan arose to prophesy in David's days.",
+   "boundaryWording": "ὥσπερ στέαρ ἀφωρισμένον ἀπὸ σωτηρίου, οὕτως (47.2)",
+   "pass1": [
+    "Sir.47.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.2a",
+   "range": "47.2-47.7",
+   "point": "David, set apart like the fat of the peace offering, killed lions, bears and Goliath and subdued the Philistines by calling on the Lord.",
+   "boundaryWording": "ἐν παντὶ ἔργῳ αὐτοῦ ἔδωκεν ἐξομολόγησιν (47.8)",
+   "pass1": [
+    "Sir.47.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.8a",
+   "range": "47.8-47.11",
+   "point": "David praised the Lord with all his heart, appointed singers and feasts, and the Lord forgave him and gave him the covenant of kings.",
+   "boundaryWording": "μετὰ τοῦτον ἀνέστη υἱὸς ἐπιστήμων, καὶ (47.12)",
+   "pass1": [
+    "Sir.47.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.12a",
+   "range": "47.12-47.13",
+   "point": "Solomon, a wise son, reigned in peace and built a house for the Lord's name.",
+   "boundaryWording": "ὡς ἐσοφίσθης ἐν νεότητί σου, καὶ (47.14)",
+   "pass1": [
+    "Sir.47.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.14a",
+   "range": "47.14-47.18",
+   "point": "Solomon was famed for wisdom, songs and proverbs and heaped up gold and silver.",
+   "boundaryWording": "παρανέκλινας τὰς λαγόνας σου γυναιξίν, καὶ (47.19)",
+   "pass1": [
+    "Sir.47.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.19a",
+   "range": "47.19-47.21",
+   "point": "Solomon gave himself to women, stained his glory and brought wrath and division on his descendants.",
+   "boundaryWording": "ὁ δὲ Κύριος οὐ μὴ καταλίπῃ (47.22)",
+   "pass1": [
+    "Sir.47.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.22a",
+   "range": "47.22-47.22",
+   "point": "Yet the Lord did not abandon his mercy but left a remnant to Jacob and a root to David.",
+   "boundaryWording": "καὶ ἀνεπαύσατο Σαλωμὼν μετὰ τῶν πατέρων, (47.23)",
+   "pass1": [
+    "Sir.47.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.47.23a",
+   "range": "47.23-47.25",
+   "point": "Rehoboam's folly and Jeroboam's sin led Israel into sin until they were removed from their land.",
+   "boundaryWording": "καὶ ἀνέστη Ἠλίας προφήτης ὡς πῦρ, (48.1)",
+   "pass1": [
+    "Sir.47.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.1a",
+   "range": "48.1-48.3",
+   "point": "Elijah arose like fire, brought famine, shut the heavens and brought down fire three times by the Lord's word.",
+   "boundaryWording": "ὡς ἐδοξάσθης, Ἠλεία, ἐν τοῖς θαυμασίοις (48.4)",
+   "pass1": [
+    "Sir.48.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.4a",
+   "range": "48.4-48.9",
+   "point": "Elijah was glorious in his wonders: he raised the dead, brought down kings, heard rebuke at Sinai, anointed kings and a prophet, and was taken up in fire.",
+   "boundaryWording": "ὁ καταγραφεὶς ἐν ἐλεγμοῖς εἰς καιρούς, (48.10)",
+   "pass1": [
+    "Sir.48.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.10a",
+   "range": "48.10-48.11",
+   "point": "Elijah is the one written of, ready at the appointed time to calm wrath, turn the father's heart to the son and restore the tribes of Jacob.",
+   "boundaryWording": "Ἠλείας ὃς ἐν λαίλαπι ἐσκεπάσθη· καὶ (48.12)",
+   "pass1": [
+    "Sir.48.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.12a",
+   "range": "48.12-48.14",
+   "point": "Elisha, filled with Elijah's spirit, feared no ruler and worked wonders in life and in death.",
+   "boundaryWording": "ἐν πᾶσιν τούτοις οὐ μετενόησεν ὁ (48.15)",
+   "pass1": [
+    "Sir.48.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.15a",
+   "range": "48.15-48.16",
+   "point": "Despite all this the people did not repent until they were scattered, leaving a small people and a ruler of David's house.",
+   "boundaryWording": "Ἑζεκίας ὠχύρωσεν τὴν πόλιν αὐτοῦ, καὶ (48.17)",
+   "pass1": [
+    "Sir.48.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.17a",
+   "range": "48.17-48.21",
+   "point": "Hezekiah fortified the city and brought water in; when Sennacherib came the people prayed and the Lord saved them by Isaiah and his angel.",
+   "boundaryWording": "ἐποίησεν γὰρ Ἑζεκίας τὸ ἀρεστὸν Κυρίῳ, (48.22)",
+   "pass1": [
+    "Sir.48.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.22a",
+   "range": "48.22-48.23",
+   "point": "Hezekiah did what pleased the Lord as Isaiah commanded, and the sun went back and the king's life was lengthened.",
+   "boundaryWording": "πνεύματι μεγάλῳ ἴδεν τὰ ἔσχατα, καὶ (48.24)",
+   "pass1": [
+    "Sir.48.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.48.24a",
+   "range": "48.24-48.25",
+   "point": "Isaiah by a great spirit saw the last things, comforted the mourners of Zion and revealed hidden things before they came.",
+   "boundaryWording": "μνημόσυνον Ἰωσείου εἰς σύνθεσιν θυμιάματος, ἐσκευασμένον (49.1)",
+   "pass1": [
+    "Sir.48.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.49.1a",
+   "range": "49.1-49.3",
+   "point": "Josiah's memory is sweet like incense; he turned the people back, removed abominations and set his heart on the Lord.",
+   "boundaryWording": "παρέξ Δαυεὶδ καὶ Ἐζεκίου καὶ Ἰωσείου (49.4)",
+   "pass1": [
+    "Sir.49.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.49.4b",
+   "range": "49.4-49.7",
+   "point": "Except David, Hezekiah and Josiah, the kings of Judah forsook the law, so the holy city was burned, as Jeremiah, sanctified in the womb, had foretold.",
+   "boundaryWording": "Ἰεζεκιήλ, ὃς εἶδεν ὅρασιν δόξης ἣν (49.8)",
+   "pass1": [
+    "Sir.49.4a",
+    "Sir.49.7a"
+   ],
+   "change": "join",
+   "reason": "Pass 1's boundary at 49.7 fell inside one sentence: 'ἠρήμωσαν τὰς ὁδοὺς αὐτῆς (49.6) ἐν χειρὶ Ἰερεμίου' (49.7)."
+  },
+  {
+   "id": "Sir.49.8a",
+   "range": "49.8-49.10",
+   "point": "Ezekiel saw the vision of glory on the chariot of cherubim, and the twelve prophets comforted Jacob.",
+   "boundaryWording": "πῶς μεγαλύνωμεν τὸν Ζοροβαβέλ ; καὶ (49.11)",
+   "pass1": [
+    "Sir.49.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.49.11a",
+   "range": "49.11-49.13",
+   "point": "Zerubbabel, Jeshua and Nehemiah rebuilt the house and the walls of Jerusalem.",
+   "boundaryWording": "οὐδὲ εἷς ἐκτίσθη οἷος Ἑνὼχ τοιοῦτος (49.14)",
+   "pass1": [
+    "Sir.49.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.49.14a",
+   "range": "49.14-49.16",
+   "point": "No one on earth was like Enoch, taken up; Joseph's bones were cared for; Shem and Seth were honoured, and Adam above every living thing.",
+   "boundaryWording": "Σίμων Ὀνίου υἱὸς ἱερεὺς ὁ μέγας, (50.1)",
+   "pass1": [
+    "Sir.49.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.1a",
+   "range": "50.1-50.4",
+   "point": "Simon son of Onias, the high priest, repaired and fortified the temple and the city.",
+   "boundaryWording": "ὡς ἐδοξάσθη ἐν περιστροφῇ λαοῦ, ἐν (50.5)",
+   "pass1": [
+    "Sir.50.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.5a",
+   "range": "50.5-50.10",
+   "point": "Simon was glorious as he came out from the sanctuary, like the morning star, moon, sun, rainbow and the trees of the sanctuary.",
+   "boundaryWording": "ἐν τῷ ἀναλαμβάνειν αὐτὸν στολὴν καὶ (50.11)",
+   "pass1": [
+    "Sir.50.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.11b",
+   "range": "50.11-50.21",
+   "point": "Simon ministered at the altar surrounded by the priests; the trumpets sounded, the people bowed and prayed, and he blessed them in the Lord's name.",
+   "boundaryWording": "καὶ νῦν εὐλογήσατε τῷ θεῷ πάντες (50.22)",
+   "pass1": [
+    "Sir.50.11a",
+    "Sir.50.16a",
+    "Sir.50.20a"
+   ],
+   "change": "join",
+   "reason": "50.11-21 is one continuous account of Simon's service, marked by 'τότε' (50.16, 17, 20); Pass 1 divided it in three."
+  },
+  {
+   "id": "Sir.50.22a",
+   "range": "50.22-50.24",
+   "point": "Bless the God who does great things everywhere; may he give you gladness, peace and redemption.",
+   "boundaryWording": "ἐν δυσὶν ἔθνεσιν προσώχθισεν ἡ ψυχή (50.25)",
+   "pass1": [
+    "Sir.50.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.25a",
+   "range": "50.25-50.26",
+   "point": "The author loathes two nations and a third that is no nation: those of Seir/Samaria, the Philistines and the foolish people of Shechem.",
+   "boundaryWording": "Παιδείαν συνέσεως καὶ ἐπιστήμης ἐχάραξα ἐν (50.27)",
+   "pass1": [
+    "Sir.50.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.27a",
+   "range": "50.27-50.29",
+   "point": "Jesus son of Sirach of Jerusalem wrote this instruction; happy is he who practises it, for the fear of the Lord is light.",
+   "boundaryWording": "ἐὰν γὰρ αὐτὰ ποιήσῃ, πρὸς πάντα (50.29)",
+   "pass1": [
+    "Sir.50.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.50.29b",
+   "range": "50.29-50.29",
+   "point": "Heading: prayer of Jesus son of Sirach.",
+   "boundaryWording": "Ἐξομολογήσομαί σοι, Κύριε βασιλεῦ, καὶ αἰνέσω (51.1)",
+   "pass1": [
+    "Sir.50.29b"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Sir.51.1b",
+   "range": "51.1-51.12",
+   "point": "The author thanks the Lord who saved him from slander, fire and death when he called on him.",
+   "boundaryWording": "Ἔτι ὢν νεώτερος πρὶν ἢ πλατηθῆναί (51.13)",
+   "pass1": [
+    "Sir.51.1a",
+    "Sir.51.8a"
+   ],
+   "change": "join",
+   "reason": "'Ἐξομολογήσομαί σοι' (51.1) and 'διὰ τοῦτο ἐξομολογήσομαι' (51.12) frame one thanksgiving; Pass 1 divided it at 51.8."
+  },
+  {
+   "id": "Sir.51.13b",
+   "range": "51.13-51.22",
+   "point": "From youth the author sought wisdom in prayer and practice, gained her and received a tongue to praise the Lord.",
+   "boundaryWording": "Ἐγγίσατε πρὸς μέ, ἀπαίδευτοι, καὶ αὐλίσθητε (51.23)",
+   "pass1": [
+    "Sir.51.13a",
+    "Sir.51.18a"
+   ],
+   "change": "join",
+   "reason": "51.18-22 continues the author's account of seeking wisdom begun at 51.13 'Ἔτι ὢν νεώτερος'; one point."
+  },
+  {
+   "id": "Sir.51.23b",
+   "range": "51.23-51.30",
+   "point": "Come to the house of instruction, take wisdom's yoke without cost, and you will find rest and reward in due time.",
+   "boundaryWording": "(end of book)",
+   "pass1": [
+    "Sir.51.23a",
+    "Sir.51.28a"
+   ],
+   "change": "join",
+   "reason": "51.28-30 continues the invitation of 51.23 'Ἐγγίσατε πρὸς μέ, ἀπαίδευτοι' (51.28 'μετάσχετε παιδείαν'); one point."
+  }
+ ],
+ "sections": [
+  {
+   "id": "Sir.S1",
+   "range": "0.1-0.1",
+   "parent": null,
+   "boundaryWording": "Prologue ends before 'ΠΑΣA σοφία παρὰ Κυρίου' (1.1)",
+   "speakers": "The grandson-translator (first person) to readers of the translation",
+   "intent": {
+    "withinPassage": "To explain the origin and purpose of the book and to excuse the translation: 'ὅπως οἱ φιλομαθεῖς ... ἐπιπροσθῶσιν διὰ τῆς ἐννόμου βιώσεως' (stated)",
+    "towardFirstAudience": "To Greek-speaking Jews abroad who wish to learn, 'τοῖς ἐν τῇ παροικίᾳ βουλομένοις φιλομαθεῖν ... ἐν νόμῳ βιοτεύειν' (stated)",
+    "withinWhole": "Names 'ὁ νόμος καὶ αἱ προφητεῖαι καὶ τὰ λοιπὰ τῶν βιβλίων' as the source of the grandfather's learning (stated): the book presents itself as derived from those writings"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2",
+   "range": "1.1-23.27",
+   "parent": null,
+   "boundaryWording": "Opens 'ΠΑΣA σοφία παρὰ Κυρίου' (1.1); closes with the heading 'Αἵνεσις σοφίας' (23.27) before Wisdom's self-praise",
+   "speakers": "The teacher to his son ('τέκνον') and to hearers",
+   "intent": {
+    "withinPassage": "Instruction in wisdom grounded in the fear of the Lord and the keeping of the commandments (1.26-27 stated)",
+    "towardFirstAudience": "To the author's pupils: how to live by wisdom, which is the fear of the Lord and the doing of the law (19.20 stated)",
+    "withinWhole": "Opens by echoing Prov 8.22 and Prov 1.7 on wisdom's origin and the fear of the Lord (inferred from shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.1",
+   "range": "1.1-1.30",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'ΠΑΣA σοφία παρὰ Κυρίου'; ends 'ὅτι οὐ προσῆλθες φόβῳ Κυρίου' (1.30) before 'Τέκνον' (2.1)",
+   "speakers": "Teacher to hearers",
+   "intent": {
+    "withinPassage": "To establish that wisdom is from the Lord and is given to those who fear and love him and keep the commandments (1.10, 1.26 stated)",
+    "towardFirstAudience": "To ground all following instruction in the fear of the Lord (inferred from the book's opening position)",
+    "withinWhole": "Wisdom created before all things (1.4) and 'ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν' (1.14) take up Prov 8.22 and Prov 1.7/Ps 110(111).10 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.2",
+   "range": "2.1-2.18",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Τέκνον, εἰ προσέρχῃ δουλεύειν Κυρίῳ θεῷ' (2.1); ends 'ἐμπεσούμεθα εἰς χεῖρας Κυρίου' (2.18) before 'Ἐμοῦ τοῦ πατρὸς ἀκούσατε' (3.1)",
+   "speakers": "Teacher to 'τέκνον', then to 'οἱ φοβούμενοι τὸν κύριον'",
+   "intent": {
+    "withinPassage": "To prepare the one who serves the Lord to endure testing in trust (2.1, 2.6 stated)",
+    "towardFirstAudience": "To pupils facing trial: the Lord is merciful and saves (2.11 stated)",
+    "withinWhole": "Grounds trust in Exod 34.6 ('οἰκτίρμων καὶ ἐλεήμων') and closes with David's choice in 2 Sam 24.14 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.3",
+   "range": "3.1-3.16",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Ἐμοῦ τοῦ πατρὸς ἀκούσατε, τέκνα' (3.1); ends with the curse on one who angers his mother (3.16) before 'Τέκνον, ἐν πρᾳύτητι' (3.17)",
+   "speakers": "Teacher as father to 'τέκνα'",
+   "intent": {
+    "withinPassage": "To urge honour of father and mother 'ἵνα σωθῆτε' (3.1 stated)",
+    "towardFirstAudience": "To sons in the author's school: duties to parents with their rewards (stated)",
+    "withinWhole": "Expounds the commandment of Exod 20.12/Deut 5.16, whose promise of long life is echoed in 'μακροημερεύσει' (3.6) (shared sense)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.4",
+   "range": "3.17-3.31",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Τέκνον, ἐν πρᾳύτητι τὰ ἔργα σου διέξαγε' (3.17); ends before 'Τέκνον, τὴν ζωὴν τοῦ πτωχοῦ' (4.1)",
+   "speakers": "Teacher to 'τέκνον'",
+   "intent": {
+    "withinPassage": "Humility, limits of inquiry, the danger of the hard heart, and almsgiving (stated in each passage)",
+    "towardFirstAudience": "To pupils: humility before the Lord (3.18 stated)",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.5",
+   "range": "4.1-4.10",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Τέκνον, τὴν ζωὴν τοῦ πτωχοῦ μὴ ἀποστερήσῃς'; ends 'ἀγαπήσει σε μᾶλλον ἢ μήτηρ σου' (4.10) before 'Ἡ σοφία υἱοὺς ἑαυτῇ ἀνύψωσεν' (4.11)",
+   "speakers": "Teacher to 'τέκνον'",
+   "intent": {
+    "withinPassage": "Duties to the poor, the wronged and orphans (stated)",
+    "towardFirstAudience": "To pupils with means and standing in the assembly (4.7 inferred)",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.6",
+   "range": "4.11-4.19",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Ἡ σοφία υἱοὺς ἑαυτῇ ἀνύψωσεν'; ends 'παραδώσει αὐτὸν εἰς χεῖρας πτώσεως αὐτοῦ' (4.19) before 'Συντήρησον καιρόν' (4.20)",
+   "speakers": "Teacher about wisdom",
+   "intent": {
+    "withinPassage": "Wisdom rewards and tests those who seek her (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Echoes Prov 8.17, 35 on wisdom loving those who love her (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.7",
+   "range": "4.20-6.4",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Συντήρησον καιρὸν καὶ φύλαξαι ἀπὸ πονηροῦ' (4.20); ends 'ἐπίχαρμα ἐχθρῶν ποιήσει αὐτόν' (6.4) before the friendship sayings (6.5)",
+   "speakers": "Teacher to 'you'",
+   "intent": {
+    "withinPassage": "Prohibitions on false shame, harshness, presumption, double speech and passion (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.8",
+   "range": "6.5-6.17",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'λάρυγξ γλυκὺς πληθυνεῖ φίλους αὐτοῦ' (6.5); ends 'ὅτι κατʼ αὐτὸν οὕτως καὶ ὁ πλησίον αὐτοῦ' (6.17) before 'Τέκνον' (6.18)",
+   "speakers": "Teacher to 'you'",
+   "intent": {
+    "withinPassage": "To teach caution in friendship and the worth of a faithful friend (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.9",
+   "range": "6.18-6.37",
+   "parent": "Sir.S2",
+   "boundaryWording": "Three units each opening with 'τέκνον' (6.18, 6.23, 6.32); ends 'ἡ ἐπιθυμία τῆς σοφίας σου δοθήσεταί σοι' (6.37) before 'Μὴ ποίει κακά' (7.1)",
+   "speakers": "Teacher to 'τέκνον'",
+   "intent": {
+    "withinPassage": "To urge the long pursuit of wisdom, whose yoke becomes glory (6.28-31 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "6.37 'ἐν ταῖς ἐντολαῖς αὐτοῦ μελέτα διὰ παντός' takes up the language of Ps 1.2/Josh 1.8 (observation)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.10",
+   "range": "7.1-7.36",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μὴ ποίει κακά' (7.1); ends 'καὶ εἰς τὸν αἰῶνα οὐχ ἁμαρτήσεις' (7.36) before 'Μὴ διαμάχου' (8.1)",
+   "speakers": "Teacher to 'υἱέ' (7.3) and 'you'",
+   "intent": {
+    "withinPassage": "Prohibitions (7.1-17) and duties to household, parents, the Lord, priests and the needy (7.18-36) (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "7.29-31 takes up Deut 6.5 and the priestly portions 'καθὼς ἐντέταλταί σοι' (citation of a command)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.11",
+   "range": "8.1-8.19",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μὴ διαμάχου μετὰ ἀνθρώπου δυνάστου'; ends 'μὴ ἀναφερέτω σοι χάριν' (8.19) before 'Μὴ ζήλου γυναῖκα' (9.1)",
+   "speakers": "Teacher to 'you'",
+   "intent": {
+    "withinPassage": "Caution in dealing with various kinds of people (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.12",
+   "range": "9.1-9.16",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μὴ ζήλου γυναῖκα τοῦ κόλπου σου'; ends 'ἐν φόβῳ Κυρίου ἔστω τὸ καύχημά σου' (9.16)",
+   "speakers": "Teacher to 'you'",
+   "intent": {
+    "withinPassage": "Guarding the soul from women, and choosing friends and companions (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.13",
+   "range": "9.17-10.5",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'ἐν χειρὶ τεχνικῶν ἔργον ἐπαινεσθήσεται' (9.17); ends 'προσώπῳ γραμματέως ἐπιθήσει δόξαν αὐτοῦ' (10.5) before 'Ἐπὶ παντὶ ἀδικήματι' (10.6)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Rulers and their wisdom; authority is in the Lord's hand (10.4-5 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.14",
+   "range": "10.6-10.18",
+   "parent": "Sir.S2",
+   "boundaryWording": "Inclusio 'μισητὴ ... ὑπερηφανία' (10.7) / 'οὐκ ἔκτισται ἀνθρώποις ὑπερηφανία' (10.18)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Pride is hateful and the Lord overthrows the proud (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "10.9 'γῆ καὶ σποδός' takes up Gen 18.27; 10.14 echoes 1 Sam 2.7-8 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.15",
+   "range": "10.19-11.6",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'σπέρμα ἔντιμον ποῖον;' (10.19); ends 'ἔνδοξοι παρεδόθησαν εἰς χεῖρας ἑταίρων' (11.6) before 'πρὶν ἐξετάσῃς' (11.7)",
+   "speakers": "Teacher, 'τέκνον' (10.28)",
+   "intent": {
+    "withinPassage": "True honour belongs to those who fear the Lord and to wisdom, not to wealth or appearance (10.24 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.16",
+   "range": "11.7-11.28",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'πρὶν ἐξετάσῃς μὴ μέμψῃ' (11.7); ends 'ἐν τέκνοις αὐτοῦ γνωσθήσεται ἀνήρ' (11.28) before 'Μὴ πάντα ἄνθρωπον εἴσαγε' (11.29)",
+   "speakers": "Teacher, 'τέκνον' (11.10)",
+   "intent": {
+    "withinPassage": "Success, poverty and wealth are from the Lord, who repays at death (11.14, 11.26 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.17",
+   "range": "11.29-13.26",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μὴ πάντα ἄνθρωπον εἴσαγε εἰς τὸν οἶκόν σου' (11.29); ends before 'Μακάριος ἀνήρ' (14.1)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Discernment in whom to admit, benefit, trust and associate with (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.18",
+   "range": "14.1-14.19",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μακάριος ἀνὴρ ὃς οὐκ ὠλίσθησεν' (14.1); ends before 'Μακάριος ἀνὴρ ὃς ἐν σοφίᾳ τελευτήσει' (14.20)",
+   "speakers": "Teacher, 'τέκνον' (14.11)",
+   "intent": {
+    "withinPassage": "Right use of wealth before death (14.11-12 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "14.17 'Θανάτῳ ἀποθανῇ' takes up Gen 2.17 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.19",
+   "range": "14.20-15.10",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Μακάριος ἀνὴρ ὃς ἐν σοφίᾳ τελευτήσει'; ends 'ὁ κύριος εὐοδώσει αὐτόν' (15.10) before 'μὴ εἴπῃς' (15.11)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "The seeker of wisdom, who fears the Lord and holds to the law, obtains her (15.1 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.20",
+   "range": "15.11-16.23",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'μὴ εἴπῃς ὅτι Διὰ Κύριον ἀπέστην' (15.11); ends 'ἀνὴρ ἄφρων καὶ πλανώμενος διανοεῖται μωρά' (16.23) before 'Ἄκουσόν μου, τέκνον' (16.24)",
+   "speakers": "Teacher; hypothetical speakers refuted (15.11-12; 16.17)",
+   "intent": {
+    "withinPassage": "Man is responsible for his sin and cannot escape the Lord's judgement (15.14-20; 16.11-14 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "15.14-17 takes up Deut 30.15, 19; 16.7-10 retells Gen 6.4, Gen 19, Num 14 (shared wording/names)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.21",
+   "range": "16.24-18.14",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Ἄκουσόν μου, τέκνον, καὶ μάθε ἐπιστήμην' (16.24); ends 'τοὺς κατασπεύδοντας ἐπὶ τὰ κρίματα αὐτοῦ' (18.14) before 'Τέκνον, ἐν ἀγαθοῖς' (18.15)",
+   "speakers": "Teacher to 'τέκνον'",
+   "intent": {
+    "withinPassage": "The Creator's order, his gifts to man of understanding, law and covenant, his oversight and his mercy to mortals (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Retells Gen 1-3 (17.1-7) and Sinai (17.11-14) and Deut 32.8-9 (17.17) (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.22",
+   "range": "18.15-18.29",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Τέκνον, ἐν ἀγαθοῖς μὴ δῷς μῶμον' (18.15); ends with the heading 'Ἐγκράτεια ψυχῆς' (18.29)",
+   "speakers": "Teacher to 'τέκνον'",
+   "intent": {
+    "withinPassage": "Kind words with gifts and forethought before judgement and need (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.23",
+   "range": "18.30-19.3",
+   "parent": "Sir.S2",
+   "boundaryWording": "Under the heading 'Ἐγκράτεια ψυχῆς'; begins 'Ὀπίσω τῶν ἐπιθυμιῶν σου μὴ πορεύου'",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Self-control (heading stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.24",
+   "range": "19.4-20.26",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'ὁ ταχὺ ἐνπιστεύων κοῦφος καρδίᾳ' (19.4); ends with the heading 'Λόγοι παραβολῶν' (20.26)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Speech, reproof, true and false wisdom, silence and lying (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "19.17 'δὸς τόπον νόμῳ Ὑψίστου' refers to the law of reproof (Lev 19.17) (inferred from shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.25",
+   "range": "20.27-22.26",
+   "parent": "Sir.S2",
+   "boundaryWording": "Under the heading 'Λόγοι παραβολῶν'; begins 'Ὁ σοφὸς ἐν λόγοις προάξει ἑαυτόν' (20.27); ends before the prayer 'Τίς δώσει μοι' (22.27)",
+   "speakers": "Teacher, 'τέκνον' (21.1)",
+   "intent": {
+    "withinPassage": "Proverbs contrasting the wise and the fool, sin and friendship (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.26",
+   "range": "22.27-23.6",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Τίς δώσει μοι ἐπὶ στόμα μου φυλακήν'; invocations 'Κύριε, πάτερ' (23.1, 23.4); ends with the heading 'Παιδεία στόματος' (23.6)",
+   "speakers": "The author praying to the Lord as Father",
+   "intent": {
+    "withinPassage": "To ask God to guard his mouth, thoughts and desires 'ἵνα μὴ πέσω' (22.27 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "22.27 takes up Ps 140(141).3 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.27",
+   "range": "23.7-23.15",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Παιδείαν στόματος ἀκούσατε, τέκνα' (23.7), taking up the heading; ends before 'Δύο εἴδη' (23.16)",
+   "speakers": "Teacher to 'τέκνα'",
+   "intent": {
+    "withinPassage": "Discipline of speech: oaths, the Name, coarse words (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S2.28",
+   "range": "23.16-23.27",
+   "parent": "Sir.S2",
+   "boundaryWording": "Begins 'Δύο εἴδη πληθύνουσιν ἁμαρτίας' (23.16); ends 'οὐθὲν κρεῖττον φόβου Κυρίου' (23.27) and the heading 'Αἵνεσις σοφίας'",
+   "speakers": "Teacher; the adulterer quoted (23.18)",
+   "intent": {
+    "withinPassage": "Sexual sin is seen and punished; nothing is better than the fear of the Lord (23.19, 23.27 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3",
+   "range": "24.1-43.33",
+   "parent": null,
+   "boundaryWording": "Opens 'Ἡ σοφία αἰνέσει ψυχὴν αὐτῆς' (24.1) under the heading 'Αἵνεσις σοφίας'; ends 'τοῖς εὐσεβέσιν ἔδωκεν σοφίαν' (43.33) and the heading 'Πατέρων ὕμνος'",
+   "speakers": "Wisdom (24.3-22), the teacher, and the author in prayer and hymn",
+   "intent": {
+    "withinPassage": "Wisdom dwelling in Israel as the law (24.23), the teacher's instruction, and praise of the Creator (stated)",
+    "towardFirstAudience": "To pupils and leaders (33.27 stated)",
+    "withinWhole": "24.23 quotes Deut 33.4; 42.15-43.33 takes up Gen 1, Ps 103(104), Ps 148 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.1",
+   "range": "24.1-24.34",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἡ σοφία αἰνέσει ψυχὴν αὐτῆς'; ends 'ἀλλʼ ἅπασιν τοῖς ἐκζητοῦσιν αὐτήν' (24.34) before 'Ἐν τρισὶν ὡραίσθην' (25.1)",
+   "speakers": "Narrator (24.1-2); Wisdom (24.3-22); narrator (24.23-29); the author (24.30-34)",
+   "intent": {
+    "withinPassage": "Wisdom's origin from the Most High, her dwelling in Jacob and her identity with the law of Moses (24.8, 24.23 stated)",
+    "towardFirstAudience": "To pupils: the law given to Israel is the dwelling of wisdom (stated)",
+    "withinWhole": "Prov 8.22-31 (wisdom created before the age); Exod 13.21 (pillar of cloud); Exod 30 (spices); Deut 33.4 (quoted 24.23); Gen 2.10-14 (rivers) (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.2",
+   "range": "25.1-26.18",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἐν τρισὶν ὡραίσθην' (25.1); ends with the good wife's beauty (26.18) before 'Ἐπὶ δυσὶ λελύπηται' (26.28)",
+   "speakers": "Teacher (first person 25.1-2, 25.7, 26.5)",
+   "intent": {
+    "withinPassage": "Numerical sayings, the aged, the ten beatitudes culminating in the fear of the Lord, and the wicked and good wife (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "26.2 'γυνὴ ἀνδρεία' takes up Prov 31.10 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.3",
+   "range": "26.28-27.29",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἐπὶ δυσὶ λελύπηται ἡ καρδία μου' (26.28); ends before 'Μῆνις καὶ ὀργή' (27.30)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Sin in trade, speech as test, betrayal of secrets, retribution on schemers (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "27.26 takes up Prov 26.27 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.4",
+   "range": "27.30-28.26",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Μῆνις καὶ ὀργή' (27.30); ends 'μὴ πέσῃς κατέναντι ἐνεδρεύοντος' (28.26) before 'Ὁ ποιῶν ἔλεος' (29.1)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Forgiveness instead of wrath, avoiding strife, the destructive tongue (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "28.1-7 takes up Lev 19.17-18 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.5",
+   "range": "29.1-29.28",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ὁ ποιῶν ἔλεος δανιεῖ τῷ πλησίον' (29.1); ends with the heading 'Περὶ τέκνων' (29.28)",
+   "speakers": "Teacher; the host's words quoted (29.26-27)",
+   "intent": {
+    "withinPassage": "Lending, almsgiving, surety and living at one's own table, as keeping the commandments (29.1, 9, 11 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.6",
+   "range": "30.1-30.13",
+   "parent": "Sir.S3",
+   "boundaryWording": "Under the heading 'Περὶ τέκνων'; begins 'Ὁ ἀγαπῶν τὸν υἱὸν αὐτοῦ'; ends before 'κρείσσων πτωχὸς ὑγιής' (30.14)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Discipline of sons (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Takes up Prov 13.24 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.7",
+   "range": "30.14-31.11",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'κρείσσων πτωχὸς ὑγιής' (30.14), with the heading 'Περὶ βρωμάτων' (30.15); ends before 'Ἐπὶ τραπέζης μεγάλης' (31.12)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Health, gladness and the dangers of wealth (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.8",
+   "range": "31.12-32.13",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἐπὶ τραπέζης μεγάλης ἐκάθισας' (31.12); ends 'εὐλόγησον τὸν ποιήσαντά σε' (32.13) before 'Ὁ φοβούμενος Κύριον' (32.14)",
+   "speakers": "Teacher, 'τέκνον' (31.22); addresses to 'πρεσβύτερε' and 'νεανίσκε'",
+   "intent": {
+    "withinPassage": "Conduct at banquets, wine, and leaving with thanks to the Maker (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "31.27 takes up Ps 103(104).15 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.9",
+   "range": "32.14-33.6",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ὁ φοβούμενος Κύριον ἐκδέξεται παιδίαν' (32.14); ends before 'διὰ τί ἡμέρα ἡμέρας ὑπερέχει;' (33.7)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Seeking the law, acting with counsel and trusting the law (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.10",
+   "range": "33.7-33.27",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'διὰ τί ἡμέρα ἡμέρας ὑπερέχει;' (33.7); ends 'ἀκούσατέ μου, μεγιστᾶνες λαοῦ' (33.27)",
+   "speakers": "Teacher; the author in first person (33.16a-27)",
+   "intent": {
+    "withinPassage": "The Lord's distinctions in days and men, and the author's labour for all who seek instruction (stated)",
+    "towardFirstAudience": "To 'μεγιστᾶνες λαοῦ καὶ οἱ ἡγούμενοι ἐκκλησίας' (33.27 stated)",
+    "withinWhole": "33.13 takes up Jer 18.6 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.11",
+   "range": "33.28-33.40",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'υἱῷ καὶ γυναικί ... μὴ δῷς ἐξουσίαν' (33.28); ends before 'Κεναὶ ἐλπίδες' (34.1)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Keeping control of one's property and treating servants (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.12",
+   "range": "34.1-34.20",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Κεναὶ ἐλπίδες καὶ ψευδεῖς' (34.1); ends before 'θυσιάζων ἐξ ἀδίκου' (34.21)",
+   "speakers": "Teacher (first person 34.12-13)",
+   "intent": {
+    "withinPassage": "Vain dreams versus experience and the fear of the Lord as true hope (34.15-16 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "34.19 takes up Ps 32(33).18 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.13",
+   "range": "34.21-35.26",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'θυσιάζων ἐξ ἀδίκου' (34.21); ends 'ὡς νεφέλαι ὑετοῦ ἐν καιρῷ ἀβροχίας' (35.26) before the prayer 'Ἐλέησον ἡμᾶς' (36.1)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "Which offerings the Most High accepts, and his justice for the oppressed (34.23; 35.5, 15 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "35.6 takes up Exod 23.15/Deut 16.16; 35.15-17 takes up Deut 10.17-18 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.14",
+   "range": "36.1-36.22",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἐλέησον ἡμᾶς, δέσποτα ὁ θεὸς πάντων' (36.1); ends 'ὅτι Κύριος εἶ, ὁ θεὸς τῶν αἰώνων' (36.22) before 'Πᾶν βρῶμα' (36.23)",
+   "speakers": "The author praying for Israel (first person plural)",
+   "intent": {
+    "withinPassage": "To ask God to act against the nations and for Israel and Jerusalem 'καὶ γνώσονται πάντες ... ὅτι Κύριος εἶ' (36.22 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Takes up Exod 4.22, Ezek 36.23, Num 6.23-27 and the prophecies 'ἐπʼ ὀνόματί σου' (36.20) (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.15",
+   "range": "36.23-37.31",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Πᾶν βρῶμα φάγεται κοιλία' (36.23); ends 'ὁ δὲ προσέχων προσθήσει ζωήν' (37.31) before 'Τίμα ἰατρόν' (38.1)",
+   "speakers": "Teacher, 'τέκνον' (37.27)",
+   "intent": {
+    "withinPassage": "Discernment in choosing a wife, friends and counsellors, true wisdom and moderation (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "36.29 quotes Gen 2.18 'βοηθὸν κατ᾿ αὐτόν' (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.16",
+   "range": "38.1-38.23",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Τίμα ἰατρόν' (38.1); ends 'ἐν ἐξόδῳ πνεύματος αὐτοῦ' (38.23) before 'Σοφία γραμματέως' (38.24)",
+   "speakers": "Teacher, 'τέκνον' (38.9, 38.16)",
+   "intent": {
+    "withinPassage": "Sickness and death: physician, prayer and mourning (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "38.5 retells Exod 15.23-25 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.17",
+   "range": "38.24-39.11",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Σοφία γραμματέως ἐν εὐκαιρίᾳ σχολῆς' (38.24); turning point 'Πλὴν τοῦ ἐπιδόντος τὴν ψυχὴν αὐτοῦ ... ἐν νόμῳ Ὑψίστου' (38.34); ends before 'Ἔτι διανοηθεὶς ἐκδιηγήσομαι' (39.12)",
+   "speakers": "Teacher",
+   "intent": {
+    "withinPassage": "The craftsmen sustain the city but the scribe devoted to the law gains wisdom and an enduring name (stated)",
+    "towardFirstAudience": "To pupils: the calling of the scribe (inferred from 38.24 and 39.1-11)",
+    "withinWhole": "39.1-3 takes up Prov 1.6 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.18",
+   "range": "39.12-39.35",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἔτι διανοηθεὶς ἐκδιηγήσομαι' (39.12); inclusio 'Τὰ ἔργα Κυρίου πάντα ὅτι καλὰ σφόδρα' (39.16) / 'τὰ ἔργα Κυρίου πάντα ἀγαθά' (39.33); ends 'εὐλογήσατε τὸ ὄνομα Κυρίου' (39.35)",
+   "speakers": "The author to 'υἱοὶ ὅσιοι', giving them words to say",
+   "intent": {
+    "withinPassage": "To lead the hearers to praise: all the Lord's works are good in their time (39.16, 33 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Takes up Gen 1.31 and Eccl 3.1, 11 (shared wording); Deut 32.24 (39.30)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.19",
+   "range": "40.1-41.13",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Ἀσχολία μεγάλη ἔκτισται παντὶ ἀνθρώπῳ' (40.1); ends 'ἀγαθὸν ὄνομα εἰς αἰῶνα διαμενεῖ' (41.13) before 'παιδείαν ἐν εἰρήνῃ συντηρήσατε, τέκνα' (41.14)",
+   "speakers": "Teacher; apostrophe to death (41.1-2); woe to the ungodly (41.8)",
+   "intent": {
+    "withinPassage": "Man's lot of toil and death, what endures, and the fear of the Lord above all (40.26-27 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "40.1, 11; 41.10 take up Gen 3.19 (shared sense); 40.10 names the flood (Gen 6-7)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.20",
+   "range": "41.14-42.14",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'παιδείαν ἐν εἰρήνῃ συντηρήσατε, τέκνα' (41.14); ends before 'Μνησθήσομαι δὲ τὰ ἔργα Κυρίου' (42.15)",
+   "speakers": "Teacher to 'τέκνα'",
+   "intent": {
+    "withinPassage": "True and false shame, and the care of daughters (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S3.21",
+   "range": "42.15-43.33",
+   "parent": "Sir.S3",
+   "boundaryWording": "Begins 'Μνησθήσομαι δὲ τὰ ἔργα Κυρίου' (42.15); ends 'πάντα γὰρ ἐποίησεν ὁ κύριος, καὶ τοῖς εὐσεβέσιν ἔδωκεν σοφίαν' (43.33) and the heading 'Πατέρων ὕμνος'",
+   "speakers": "The author (first singular 42.15; first plural 43.24-32)",
+   "intent": {
+    "withinPassage": "To recount the Lord's works in creation and move hearers to praise beyond their power (43.30 stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Takes up Gen 1, Gen 9.13, Ps 18(19), Ps 103(104), Ps 146(147), Ps 148, Job 37-38, Ps 106(107).23-24, Isa 40.13 (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4",
+   "range": "44.1-50.24",
+   "parent": null,
+   "boundaryWording": "Under the heading 'Πατέρων ὕμνος'; begins 'Αἰνέσωμεν δὴ ἄνδρας ἐνδόξους' (44.1); ends with the blessing 'λυτρωσάσθω ἡμᾶς' (50.24)",
+   "speakers": "The author leading the praise (first plural), with apostrophes to Solomon and Elijah",
+   "intent": {
+    "withinPassage": "To praise the fathers whose name lives (44.1, 44.14 stated) and to bless the God who acts with mercy (50.22-24 stated)",
+    "towardFirstAudience": "To pupils and the congregation: the covenants and faithful men of Israel's history (inferred from 44.1, 50.22)",
+    "withinWhole": "Retells Genesis to Nehemiah in order (parallel accounts named by persons)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.1",
+   "range": "44.1-44.15",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'Αἰνέσωμεν δὴ ἄνδρας ἐνδόξους'; ends 'τὸν ἔπαινον ἐξαγγέλλει ἐκκλησία' (44.15) before 'Ἑνὼχ' (44.16)",
+   "speakers": "The author",
+   "intent": {
+    "withinPassage": "Introduction: praise of famous men whose name lives (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.2",
+   "range": "44.16-45.26",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'Ἑνὼχ εὐηρέστησεν Κυρίῳ' (44.16); ends with the wish 'δῴη ὑμῖν σοφίαν' (45.26) before 'κραταιὸς ἐν πολέμοις Ἰησοῦς Ναυῆ' (46.1)",
+   "speakers": "The author",
+   "intent": {
+    "withinPassage": "Enoch to Phinehas: the covenants given to Noah, Abraham, Isaac, Jacob, Moses, Aaron and Phinehas (stated by 'διαθήκη' throughout)",
+    "towardFirstAudience": "",
+    "withinWhole": "Retells Genesis-Numbers (parallel accounts)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.3",
+   "range": "46.1-47.25",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'κραταιὸς ἐν πολέμοις Ἰησοῦς Ναυῆ' (46.1); ends 'ἕως ἐκδίκησις ἔλθῃ ἐπʼ αὐτούς' (47.25) before 'ἀνέστη Ἠλίας' (48.1)",
+   "speakers": "The author; apostrophe to Solomon (47.14-21)",
+   "intent": {
+    "withinPassage": "Joshua to the division of the kingdom (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Retells Joshua-1 Kings (parallel accounts)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.4",
+   "range": "48.1-49.13",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'καὶ ἀνέστη Ἠλίας προφήτης ὡς πῦρ' (48.1); ends with Nehemiah's walls (49.13) before 'οὐδὲ εἷς ἐκτίσθη οἷος Ἑνώχ' (49.14)",
+   "speakers": "The author; apostrophe to Elijah (48.4-11)",
+   "intent": {
+    "withinPassage": "Prophets and kings from Elijah to the restoration (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Retells 1 Kings 17-2 Kings 25, cites Mal 3.23-24 (48.10), Jer 1.5, 10 (49.7), Hag 2.23 (49.11) (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.5",
+   "range": "49.14-49.16",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'οὐδὲ εἷς ἐκτίσθη οἷος Ἑνὼχ τοιοῦτος'; ends 'ὑπὲρ πᾶν ζῷον ἐν τῇ κτίσει Ἀδάμ' (49.16) before 'Σίμων Ὀνίου υἱός' (50.1)",
+   "speakers": "The author",
+   "intent": {
+    "withinPassage": "Return to the first fathers, closing the survey at Adam (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Inclusio with 44.16 (Enoch)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S4.6",
+   "range": "50.1-50.24",
+   "parent": "Sir.S4",
+   "boundaryWording": "Begins 'Σίμων Ὀνίου υἱὸς ἱερεὺς ὁ μέγας' (50.1); ends 'λυτρωσάσθω ἡμᾶς' (50.24) before 'ἐν δυσὶν ἔθνεσιν' (50.25)",
+   "speakers": "The author; blessing addressed to 'ὑμῖν' (50.23)",
+   "intent": {
+    "withinPassage": "Simon's works and glorious service, and a closing blessing (stated)",
+    "towardFirstAudience": "",
+    "withinWhole": "Num 10.10 (trumpets 'εἰς μνημόσυνον'), Lev 9.22 and Num 6.23-27 (blessing) (shared wording)"
+   },
+   "relations": []
+  },
+  {
+   "id": "Sir.S5",
+   "range": "50.25-51.30",
+   "parent": null,
+   "boundaryWording": "Begins 'ἐν δυσὶν ἔθνεσιν προσώχθισεν ἡ ψυχή μου' (50.25); colophon 50.27; heading 'Προσευχὴ Ἰησοῦ υἱοῦ Σειράχ' (50.29); ends 'δώσει τὸν μισθὸν ὑμῶν ἐν καιρῷ αὐτοῦ' (51.30)",
+   "speakers": "The author in first person",
+   "intent": {
+    "withinPassage": "Closing: a numerical saying, the author's signature and macarism, his thanksgiving and his invitation to learn (stated)",
+    "towardFirstAudience": "To the uninstructed invited into the 'οἶκος παιδείας' (51.23 stated)",
+    "withinWhole": "51.25 'ἄνευ ἀργυρίου' takes up Isa 55.1 (shared wording)"
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.1.11a",
+    "Sir.1.14b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.1.14",
+     "wording": "ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν"
+    },
+    {
+     "ref": "Sir.1.16",
+     "wording": "πλησμονὴ σοφίας φοβεῖσθαι τὸν κύριον"
+    },
+    {
+     "ref": "Sir.1.18",
+     "wording": "στέφανος σοφίας φόβος Κυρίου"
+    },
+    {
+     "ref": "Sir.1.20",
+     "wording": "ῥίζα σοφίας φοβεῖσθαι τὸν κύριον"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.2.7b",
+    "Sir.2.15a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.2.7",
+     "wording": "οἱ φοβούμενοι τὸν κύριον"
+    },
+    {
+     "ref": "Sir.2.8",
+     "wording": "οἱ φοβούμενοι Κύριον"
+    },
+    {
+     "ref": "Sir.2.9",
+     "wording": "οἱ φοβούμενοι Κύριον"
+    },
+    {
+     "ref": "Sir.2.15",
+     "wording": "οἱ φοβούμενοι Κύριον"
+    },
+    {
+     "ref": "Sir.2.16",
+     "wording": "οἱ φοβούμενοι Κύριον"
+    },
+    {
+     "ref": "Sir.2.17",
+     "wording": "οἱ φοβούμενοι Κύριον"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Sir.2.7b",
+    "Sir.2.12a",
+    "Sir.2.15a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.2.7",
+     "wording": "οἱ φοβούμενοι τὸν κύριον, ἀναμείνατε"
+    },
+    {
+     "ref": "Sir.2.12",
+     "wording": "οὐαὶ καρδίαις δειλαῖς"
+    },
+    {
+     "ref": "Sir.2.15",
+     "wording": "οἱ φοβούμενοι Κύριον οὐκ ἀπειθήσουσιν"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.5.1b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.5.1",
+     "wording": "μὴ ἔπεχε ἐπὶ τοῖς χρήμασίν σου"
+    },
+    {
+     "ref": "Sir.5.8",
+     "wording": "μὴ ἔπεχε ἐπὶ χρήμασιν ἀδίκοις"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.5.9b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.5.9",
+     "wording": "οὕτως ὁ ἁμαρτωλὸς ὁ δίγλωσσος"
+    },
+    {
+     "ref": "Sir.6.1",
+     "wording": "οὕτως ὁ ἁμαρτωλὸς ὁ δίγλωσσος"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.6.5b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.6.8",
+     "wording": "ἔστιν γὰρ φίλος"
+    },
+    {
+     "ref": "Sir.6.9",
+     "wording": "καὶ ἔστιν φίλος"
+    },
+    {
+     "ref": "Sir.6.10",
+     "wording": "καὶ ἔστιν φίλος"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.6.14a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.6.14",
+     "wording": "φίλος πιστὸς σκέπη κραταιά"
+    },
+    {
+     "ref": "Sir.6.15",
+     "wording": "φίλου πιστοῦ οὐκ ἔστιν ἀντάλλαγμα"
+    },
+    {
+     "ref": "Sir.6.16",
+     "wording": "φίλος πιστὸς φάρμακον ζωῆς"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.6.18a",
+    "Sir.6.23a",
+    "Sir.6.32a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.6.18",
+     "wording": "Τέκνον"
+    },
+    {
+     "ref": "Sir.6.23",
+     "wording": "ἄκουσον, τέκνον"
+    },
+    {
+     "ref": "Sir.6.32",
+     "wording": "ἐὰν θέλῃς, τέκνον"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.10.6a",
+    "Sir.10.9a",
+    "Sir.10.12a",
+    "Sir.10.14b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.10.7",
+     "wording": "μισητὴ ἔναντι Κυρίου καὶ ἀνθρώπων ὑπερηφανία"
+    },
+    {
+     "ref": "Sir.10.18",
+     "wording": "οὐκ ἔκτισται ἀνθρώποις ὑπερηφανία"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.10.14b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.10.14",
+     "wording": "θρόνους ἀρχόντων καθεῖλεν ὁ κύριος"
+    },
+    {
+     "ref": "Sir.10.15",
+     "wording": "ῥίζας ἐθνῶν ἐξέτιλεν ὁ κύριος"
+    },
+    {
+     "ref": "Sir.10.16",
+     "wording": "χώρας ἐθνῶν κατέστρεψεν ὁ κύριος"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.12.1b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.12.4",
+     "wording": "δὸς τῷ εὐσεβεῖ, καὶ μὴ ἀντιλάβῃ τοῦ ἁμαρτωλοῦ"
+    },
+    {
+     "ref": "Sir.12.7",
+     "wording": "δὸς τῷ ἀγαθῷ, καὶ μὴ ἀντιλάβῃ τοῦ ἁμαρτωλοῦ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.19.13a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.19.13",
+     "wording": "Ἔλεγξον φίλον"
+    },
+    {
+     "ref": "Sir.19.14",
+     "wording": "ἔλεγξον τὸν φίλον"
+    },
+    {
+     "ref": "Sir.19.15",
+     "wording": "ἔλεγξον φίλον"
+    },
+    {
+     "ref": "Sir.19.17",
+     "wording": "ἔλεγξον τὸν πλησίον σου"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.22.27b",
+    "Sir.23.4a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.23.1",
+     "wording": "Κύριε, πάτερ καὶ δέσποτα ζωῆς μου"
+    },
+    {
+     "ref": "Sir.23.4",
+     "wording": "Κύριε, πάτερ καὶ θεὲ ζωῆς μου"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.18.29a",
+    "Sir.20.26a",
+    "Sir.23.6a",
+    "Sir.23.27b",
+    "Sir.43.33b",
+    "Sir.50.29b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.18.29",
+     "wording": "Ἐγκράτεια ψυχῆς"
+    },
+    {
+     "ref": "Sir.20.26",
+     "wording": "Λόγοι παραβολῶν"
+    },
+    {
+     "ref": "Sir.23.6",
+     "wording": "Παιδεία στόματος"
+    },
+    {
+     "ref": "Sir.23.27",
+     "wording": "Αἵνεσις σοφίας"
+    },
+    {
+     "ref": "Sir.43.33",
+     "wording": "Πατέρων ὕμνος"
+    },
+    {
+     "ref": "Sir.50.29",
+     "wording": "Προσευχὴ Ἰησοῦ υἱοῦ Σειράχ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.27.16a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.27.16",
+     "wording": "Ὁ ἀποκαλύπτων μυστήρια ἀπώλεσεν πίστιν"
+    },
+    {
+     "ref": "Sir.27.21",
+     "wording": "ὁ δὲ ἀποκαλύψας μυστήρια ἀφήλπισεν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Sir.33.7b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.33.8",
+     "wording": "ἐν γνώσει Κυρίου διεχωρίσθησαν, καὶ ἠλλοίωσεν καιροὺς καὶ ἑορτάς"
+    },
+    {
+     "ref": "Sir.33.9",
+     "wording": "ἀπʼ αὐτῶν ἀνύψωσεν καὶ ἡγίασεν"
+    },
+    {
+     "ref": "Sir.33.11",
+     "wording": "ἐν πλήθει ἐπιστήμης Κύριος διεχώρισεν αὐτούς, καὶ ἠλλοίωσεν τὰς ὁδοὺς αὐτῶν"
+    },
+    {
+     "ref": "Sir.33.12",
+     "wording": "ἐξ αὐτῶν εὐλόγησεν καὶ ἀνύψωσεν, καὶ ἐξ αὐτῶν ἡγίασεν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.24.30a",
+    "Sir.33.16ab"
+   ],
+   "points": [
+    {
+     "ref": "Sir.24.34",
+     "wording": "ἴδετε ὅτι οὐκ ἐμοὶ μόνῳ ἐκοπίασα, ἀλλʼ ἅπασιν τοῖς ἐκζητοῦσιν αὐτήν"
+    },
+    {
+     "ref": "Sir.33.26",
+     "wording": "κατανοήσατε ὅτι οὐκ ἐμοὶ μόνῳ ἐκοπίασα, ἀλλὰ πᾶσιν τοῖς ζητοῦσιν παιδείαν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.20.29a",
+    "Sir.41.14a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.20.30",
+     "wording": "σοφία κεκρυμμένη καὶ θησαυρὸς ἀφανής, τίς ὠφέλεια ἐν ἀμφοτέροις"
+    },
+    {
+     "ref": "Sir.41.14",
+     "wording": "σοφία δὲ κεκρυμμένη καὶ θησαυρὸς ἀφανής, τίς ὠφελία ἐν ἀμφοτέροις"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.38.1a",
+    "Sir.38.9b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.38.1",
+     "wording": "καὶ γὰρ αὐτὸν ἔκτισεν Κύριος"
+    },
+    {
+     "ref": "Sir.38.12",
+     "wording": "καὶ γὰρ αὐτὸν ἔκτισεν Κύριος"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.38.24a",
+    "Sir.38.27a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.38.26",
+     "wording": "καρδίαν αὐτοῦ δώσει ἐκδοῦναι αὔλακας, καὶ ἡ ἀγρυπνία αὐτοῦ"
+    },
+    {
+     "ref": "Sir.38.27",
+     "wording": "καρδίαν αὐτοῦ δώσει εἰς ὁμοιῶσαι ζωγραφίαν, καὶ ἡ ἀγρυπνία αὐτοῦ"
+    },
+    {
+     "ref": "Sir.38.28",
+     "wording": "καρδίαν αὐτοῦ δώσει εἰς συντέλειαν ἔργων, καὶ ἡ ἀγρυπνία αὐτοῦ"
+    },
+    {
+     "ref": "Sir.38.30",
+     "wording": "καρδίαν ἐπιδώσει συντελέσαι τὸ χάρισμα, καὶ ἡ ἀγρυπνία αὐτοῦ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.39.16b",
+    "Sir.39.22b",
+    "Sir.39.28a",
+    "Sir.39.32a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.39.16",
+     "wording": "Τὰ ἔργα Κυρίου πάντα ὅτι καλὰ σφόδρα"
+    },
+    {
+     "ref": "Sir.39.33",
+     "wording": "τὰ ἔργα Κυρίου πάντα ἀγαθά"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.39.16b",
+    "Sir.39.32a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.39.17",
+     "wording": "οὐκ ἔστιν εἰπεῖν Τί τοῦτο; εἰς τί τοῦτο;"
+    },
+    {
+     "ref": "Sir.39.21",
+     "wording": "οὐκ ἔστιν εἰπεῖν Τί τοῦτο; εἰς τί τοῦτο;"
+    },
+    {
+     "ref": "Sir.39.34",
+     "wording": "οὐκ ἔστιν εἰπεῖν Τοῦτο τούτου πονηρότερον"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.40.18b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.40.18",
+     "wording": "ὑπέρ ἀμφότερα ὁ εὑρίσκων θησαυρόν"
+    },
+    {
+     "ref": "Sir.40.20",
+     "wording": "ὑπέρ ἀμφότερα ἀγάπησις σοφίας"
+    },
+    {
+     "ref": "Sir.40.24",
+     "wording": "ὑπέρ ἀμφότερα ἐλεημοσύνη ῥύσεται"
+    },
+    {
+     "ref": "Sir.40.26",
+     "wording": "ὑπέρ ἀμφότερα φόβος Κυρίου"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Sir.41.1a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.41.1",
+     "wording": "Ὦ θάνατε, ὡς πικρόν σου τὸ μνημόσυνόν ἐστιν"
+    },
+    {
+     "ref": "Sir.41.2",
+     "wording": "ὦ θάνατε, καλόν σου τὸ κρίμα ἐστίν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Sir.41.16a",
+    "Sir.42.1a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.41.17",
+     "wording": "αἰσχύνεσθε ἀπὸ πατρὸς καὶ μητρὸς περὶ πορνείας"
+    },
+    {
+     "ref": "Sir.42.1",
+     "wording": "Μὴ περὶ τούτων αἰσχυνθῇς"
+    },
+    {
+     "ref": "Sir.42.2",
+     "wording": "περὶ νόμου Ὑψίστου καὶ διαθήκης"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.40.8a",
+    "Sir.41.5a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.40.11",
+     "wording": "πάντα ὅσα ἀπὸ γῆς εἰς γῆν ἀναστρέφει"
+    },
+    {
+     "ref": "Sir.41.10",
+     "wording": "πάντα ὅσα ἐκ γῆς εἰς γῆν ἀπελεύσεται"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.44.16a",
+    "Sir.49.14a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.44.16",
+     "wording": "Ἑνὼχ εὐηρέστησεν Κυρίῳ καὶ μετετέθη"
+    },
+    {
+     "ref": "Sir.49.14",
+     "wording": "οὐδὲ εἷς ἐκτίσθη οἷος Ἑνὼχ τοιοῦτος ἐπὶ τῆς γῆς. καὶ γὰρ αὐτὸς ἀνελήμφθη"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.46.1b",
+    "Sir.46.16a",
+    "Sir.47.2a",
+    "Sir.48.17a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.46.5",
+     "wording": "ἐπεκαλέσατο τὸν ὕψιστον δυνάστην"
+    },
+    {
+     "ref": "Sir.46.16",
+     "wording": "καὶ ἐπεκαλέσατο τὸν κύριον δυνάστην"
+    },
+    {
+     "ref": "Sir.47.5",
+     "wording": "ἐπεκαλέσατο γὰρ Κύριον τὸν ὕψιστον"
+    },
+    {
+     "ref": "Sir.48.20",
+     "wording": "καὶ ἐπεκαλέσαντο τὸν κύριον τὸν ἐλεήμονα"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.46.11a",
+    "Sir.49.8a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.46.12",
+     "wording": "τὰ ὀστᾶ αὐτῶν ἀναθάλοι ἐκ τοῦ τόπου αὐτῶν"
+    },
+    {
+     "ref": "Sir.49.10",
+     "wording": "τὰ ὀστᾶ ἀναθάλοι ἐκ τοῦ τόπου αὐτῶν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.50.5a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.50.6",
+     "wording": "ὡς ἀστὴρ ἑωθινὸς ἐν μέσῳ νεφέλης"
+    },
+    {
+     "ref": "Sir.50.7",
+     "wording": "ὡς ἥλιος ἐκλάμπων"
+    },
+    {
+     "ref": "Sir.50.8",
+     "wording": "ὡς ἄνθος ῥόδων"
+    },
+    {
+     "ref": "Sir.50.10",
+     "wording": "ὡς ἐλαία ἀναθάλλουσα καρπούς"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Sir.50.11b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.50.16",
+     "wording": "τότε ἀνέκραγον υἱοὶ Ἀαρών"
+    },
+    {
+     "ref": "Sir.50.17",
+     "wording": "τότε πᾶς ὁ λαὸς κοινῇ κατέσπευσεν"
+    },
+    {
+     "ref": "Sir.50.20",
+     "wording": "τότε καταβὰς ἐπῆρεν χεῖρας αὐτοῦ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Sir.51.1b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.51.1",
+     "wording": "Ἐξομολογήσομαί σοι, Κύριε βασιλεῦ"
+    },
+    {
+     "ref": "Sir.51.12",
+     "wording": "διὰ τοῦτο ἐξομολογήσομαι καὶ αἰνέσω σοι"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.6.23a",
+    "Sir.51.23b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.6.24",
+     "wording": "εἰς τὸν κλοιὸν αὐτῆς τὸν τράχηλόν σου"
+    },
+    {
+     "ref": "Sir.6.28",
+     "wording": "ἐπ᾿ ἐσχάτων γὰρ εὑρήσεις τὴν ἀνάπαυσιν αὐτῆς"
+    },
+    {
+     "ref": "Sir.51.26",
+     "wording": "τὸν τράχηλον ὑμῶν ὑπόθετε ὑπὸ ζυγόν"
+    },
+    {
+     "ref": "Sir.51.27",
+     "wording": "ὀλίγον ἐκοπίασα, καὶ εὗρον ἐμαυτῷ πολλὴν ἀνάπαυσιν"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.24.13a",
+    "Sir.50.5a",
+    "Sir.50.11b"
+   ],
+   "points": [
+    {
+     "ref": "Sir.24.13",
+     "wording": "ὡς κέδρος ἀνυψώθην ἐν τῷ Λιβάνῳ"
+    },
+    {
+     "ref": "Sir.24.14",
+     "wording": "ὡς ἐλαία εὐπρεπὴς ἐν πεδίῳ"
+    },
+    {
+     "ref": "Sir.24.15",
+     "wording": "ὡς λιβάνου ἀτμὶς ἐν σκηνῇ"
+    },
+    {
+     "ref": "Sir.50.8",
+     "wording": "ὡς ἄνθος ῥόδων ... ὡς βλαστὸς λιβάνου"
+    },
+    {
+     "ref": "Sir.50.10",
+     "wording": "ὡς ἐλαία ἀναθάλλουσα καρπούς"
+    },
+    {
+     "ref": "Sir.50.12",
+     "wording": "ὡς βλάστημα κέδρου ἐν τῷ Λιβάνῳ"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.1.1a",
+    "Sir.18.1a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.1.3",
+     "wording": "τίς ἐξιχνιάσει"
+    },
+    {
+     "ref": "Sir.1.2",
+     "wording": "τίς ἐξαριθμήσει"
+    },
+    {
+     "ref": "Sir.18.4",
+     "wording": "τίς ἐξιχνιάσει τὰ μεγαλεῖα αὐτοῦ"
+    },
+    {
+     "ref": "Sir.18.5",
+     "wording": "τίς ἐξαριθμήσεται"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Sir.33.7b",
+    "Sir.42.22a"
+   ],
+   "points": [
+    {
+     "ref": "Sir.33.15",
+     "wording": "δύο δύο, ἕν κατέναντι τοῦ ἑνός"
+    },
+    {
+     "ref": "Sir.42.24",
+     "wording": "πάντα δισσὰ ἕν κατέναντι τοῦ ἑνός"
+    }
+   ],
+   "status": "finding"
+  }
+ ]
+}

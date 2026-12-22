@@ -1,0 +1,3714 @@
+[
+{
+"id": "Jer.38.21a",
+"ref": "Jer.38.21",
+"end": "Jer.38.23",
+"heb": "זֶה הַדָּבָר אֲשֶׁר הִרְאַנִי יְהוָה וְהִנֵּה כָל־הַנָּשִׁים אֲשֶׁר נִשְׁאֲרוּ בְּבֵית מֶלֶךְ־יְהוּדָה מוּצָאוֹת",
+"gloss": "This is the word that YHWH showed me: behold, all the women who remain in the house of the king of Judah are being brought out",
+"claim": "Jeremiah tells Zedekiah that if he refuses to surrender YHWH has shown him the women of the palace being led out to Babylon's officers, taunting that his friends misled him and left him sunk in mud; his wives and sons will be brought out, he will be seized, and the city burned.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Zedekiah",
+"evaluations": [
+{
+"evaluator": "the palace women (in the vision)",
+"of": "Zedekiah's friends",
+"ref": "Jer.38.22",
+"note": "'אַנְשֵׁי שְׁלֹמֶךָ' misled and overcame him"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "vision report",
+"criterion": "'the word that YHWH showed me' with הִנֵּה and a quoted lament"
+},
+"setting": "secret audience at the temple entrance",
+"links": [
+{
+"ref": "Jer.38.6",
+"type": "callback",
+"note": "'טִיט'/'בֹּץ' sinking imagery reverses Jeremiah's 'וַיִּטְבַּע ... בַּטִּיט' to the king 'הָטְבְּעוּ בַבֹּץ רַגְלֶךָ'",
+"to": [
+"Jer.38.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָאָה",
+"gloss": "show (hiphil)"
+},
+{
+"lemma": "סוּת",
+"gloss": "incite, mislead"
+},
+{
+"lemma": "בֹּץ",
+"gloss": "mire"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jer.38.21a -> Jer.38.6: הָטְבְּעוּ בַבֹּץ רַגְלֶךָ"
+]
+},
+{
+"id": "Jer.38.24a",
+"ref": "Jer.38.24",
+"end": "Jer.38.27",
+"heb": "מַפִּיל־אֲנִי תְחִנָּתִי לִפְנֵי הַמֶּלֶךְ לְבִלְתִּי הֲשִׁיבֵנִי בֵּית יְהוֹנָתָן לָמוּת שָׁם",
+"gloss": "I was presenting my supplication before the king not to return me to the house of Jonathan to die there",
+"claim": "Zedekiah tells Jeremiah to let no one know their words and, if questioned by the officials, to say he petitioned not to be returned to Jonathan's house; the officials questioned him, he answered as the king commanded, and they left him since the matter was not overheard.",
+"speaker": {
+"type": "human",
+"name": "Zedekiah",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with instruction speech and report of compliance"
+},
+"setting": "secret audience and later interrogation by officials",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הֲשִׁיבֵנִי בֵּית יְהוֹנָתָן",
+"gloss": "not to return me to the house of Jonathan",
+"class": "negative_purpose",
+"who": "Jeremiah (as the stated purpose of his petition, scripted by Zedekiah)"
+}
+],
+"links": [
+{
+"ref": "Jer.37.20",
+"type": "back_reference",
+"note": "'תִּפָּל־נָא תְחִנָּתִי ... וְאַל־תְּשִׁבֵנִי בֵּית יְהוֹנָתָן הַסֹּפֵר וְלֹא אָמוּת שָׁם'",
+"to": [
+"Jer.37.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תְּחִנָּה",
+"gloss": "supplication"
+},
+{
+"lemma": "כָּחַד",
+"gloss": "hide"
+}
+]
+},
+{
+"id": "Jer.38.28a",
+"ref": "Jer.38.28",
+"end": "Jer.38.28",
+"heb": "וַיֵּשֶׁב יִרְמְיָהוּ בַּחֲצַר הַמַּטָּרָה עַד־יוֹם אֲשֶׁר־נִלְכְּדָה יְרוּשָׁלִָם",
+"gloss": "And Jeremiah remained in the court of the guard until the day that Jerusalem was captured",
+"claim": "The narrator states that Jeremiah remained in the court of the guard until the day Jerusalem was captured.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol with temporal clause; final clause introduces the capture narrative"
+},
+"setting": "Jerusalem until its capture",
+"keyTerms": [
+{
+"lemma": "לָכַד",
+"gloss": "capture"
+}
+]
+},
+{
+"id": "Jer.39.1a",
+"ref": "Jer.39.1",
+"end": "Jer.39.2",
+"heb": "בַּשָּׁנָה הַתְּשִׁעִית לְצִדְקִיָּהוּ מֶלֶךְ־יְהוּדָה בַּחֹדֶשׁ הָעֲשִׂרִי … הָבְקְעָה הָעִיר",
+"gloss": "In the ninth year of Zedekiah king of Judah, in the tenth month … the city was breached",
+"claim": "The narrator states that Nebuchadrezzar and his whole army came against Jerusalem and besieged it in Zedekiah's ninth year, tenth month, and that the city was breached in his eleventh year, fourth month, on the ninth day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "dated chronicle notice"
+},
+"setting": "Jerusalem, 9th to 11th year of Zedekiah",
+"links": [
+{
+"ref": "2Kgs.25.1",
+"type": "repetition",
+"note": "'בַּשָּׁנָה הַתְּשִׁעִית ... בַּחֹדֶשׁ הָעֲשִׂירִי'",
+"to": [
+"2Kgs.25.1a"
+]
+},
+{
+"ref": "Jer.52.4",
+"type": "repetition",
+"note": "parallel siege notice",
+"to": [
+"Jer.52.4a"
+]
+},
+{
+"ref": "2Kgs.25.3",
+"type": "repetition",
+"note": "'בְּתִשְׁעָה לַחֹדֶשׁ'",
+"to": [
+"2Kgs.25.1a"
+]
+}
+],
+"metaCandidate": "Babylonian Chronicle (gap for 594-557) and Lachish ostraca (siege period)",
+"keyTerms": [
+{
+"lemma": "צוּר",
+"gloss": "besiege"
+},
+{
+"lemma": "בָּקַע",
+"gloss": "breach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jer.39.1a -> 2Kgs.25.1: בַּשָּׁנָה הַתְּשִׁעִית"
+]
+},
+{
+"id": "Jer.39.3a",
+"ref": "Jer.39.3",
+"end": "Jer.39.3",
+"heb": "וַיֵּשְׁבוּ בְּשַׁעַר הַתָּוֶךְ נֵרְגַל שַׂר־אֶצֶר סַמְגַּר־נְבוּ שַׂר־סְכִים רַב־סָרִיס",
+"gloss": "and they sat in the Middle Gate: Nergal-sar-ezer, Samgar-nebu, Sar-sekim the Rab-saris",
+"claim": "The narrator states that all the officials of the king of Babylon came and sat in the Middle Gate, naming Nergal-sharezer, Samgar-nebo, Sarsekim the Rab-saris, Nergal-sharezer the Rab-mag and the rest.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "list of names and titles in a narrative frame"
+},
+"setting": "Jerusalem after the breach",
+"metaCandidate": "Nabu-sharrussu-ukin tablet (BM 114789) naming a rab ša-rēši; Babylonian court lists naming Nergal-šarra-uṣur",
+"flag": {
+"reason": "Division of the names and titles is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "שַׂר",
+"gloss": "official"
+},
+{
+"lemma": "רַב־סָרִיס",
+"gloss": "chief official (title)"
+}
+]
+},
+{
+"id": "Jer.39.4a",
+"ref": "Jer.39.4",
+"end": "Jer.39.7",
+"heb": "וַיִּשְׁחַט מֶלֶךְ בָּבֶל אֶת־בְּנֵי צִדְקִיָּהוּ בְּרִבְלָה לְעֵינָיו … וְאֶת־עֵינֵי צִדְקִיָּהוּ עִוֵּר",
+"gloss": "And the king of Babylon slaughtered the sons of Zedekiah at Riblah before his eyes … and the eyes of Zedekiah he blinded",
+"claim": "The narrator states that Zedekiah and the soldiers fled by night by the king's garden toward the Arabah, were overtaken in the plains of Jericho, and brought to Nebuchadrezzar at Riblah in Hamath, who passed sentence, slaughtered Zedekiah's sons and the nobles of Judah before his eyes, blinded him and bound him to be taken to Babylon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "flight from Jerusalem to Riblah",
+"links": [
+{
+"ref": "2Kgs.25.4",
+"type": "repetition",
+"note": "flight 'דֶּרֶךְ ... גַּן הַמֶּלֶךְ' and capture 'בְּעַרְבוֹת יְרֵחוֹ'",
+"to": [
+"2Kgs.25.1a"
+]
+},
+{
+"ref": "Jer.52.7",
+"type": "repetition",
+"note": "parallel account",
+"to": [
+"Jer.52.4a"
+]
+},
+{
+"ref": "Jer.37.17",
+"type": "fulfillment",
+"note": "'בְּיַד מֶלֶךְ־בָּבֶל תִּנָּתֵן'",
+"to": [
+"Jer.37.17a"
+]
+}
+],
+"divergence": "Jer.39.4-13 is absent from the LXX. Flagged as unverified.",
+"metaCandidate": "Riblah on the Orontes; Babylonian administrative records of Judean captives",
+"flag": {
+"reason": "LXX minus at 39.4-13 unverified"
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment, sentence"
+},
+{
+"lemma": "עִוֵּר",
+"gloss": "blind"
+}
+]
+},
+{
+"id": "Jer.39.8a",
+"ref": "Jer.39.8",
+"end": "Jer.39.10",
+"heb": "וְאֶת־בֵּית הַמֶּלֶךְ וְאֶת־בֵּית הָעָם שָׂרְפוּ הַכַּשְׂדִּים בָּאֵשׁ וְאֶת־חֹמוֹת יְרוּשָׁלִַם נָתָצוּ",
+"gloss": "And the house of the king and the house of the people the Chaldeans burned with fire, and the walls of Jerusalem they broke down",
+"claim": "The narrator states that the Chaldeans burned the king's house and the people's houses and broke down Jerusalem's walls, that Nebuzaradan the chief of the guard exiled the rest of the people and the deserters to Babylon, and left the poorest in Judah, giving them vineyards and fields that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "x-qatal chronicle clauses"
+},
+"setting": "Jerusalem after its capture",
+"links": [
+{
+"ref": "2Kgs.25.9",
+"type": "repetition",
+"note": "burning of 'בֵּית הַמֶּלֶךְ' and walls broken",
+"to": [
+"2Kgs.25.8a"
+]
+},
+{
+"ref": "2Kgs.25.11",
+"type": "repetition",
+"note": "'יֶתֶר הָעָם הַנִּשְׁאָרִים בָּעִיר ... הֶגְלָה נְבוּזַרְאֲדָן'",
+"to": [
+"2Kgs.25.8a"
+]
+},
+{
+"ref": "Jer.52.15",
+"type": "repetition",
+"note": "parallel account",
+"to": [
+"Jer.52.12a"
+]
+}
+],
+"metaCandidate": "Destruction layers in the City of David (Burnt Room, House of Bullae); Nabuzeriddinam as rab nuhatimmu in Babylonian court list",
+"keyTerms": [
+{
+"lemma": "נְבוּזַרְאֲדָן",
+"gloss": "Nebuzaradan"
+},
+{
+"lemma": "גָּלָה",
+"gloss": "exile (hiphil)"
+},
+{
+"lemma": "דַּל",
+"gloss": "poor"
+}
+]
+},
+{
+"id": "Jer.39.11a",
+"ref": "Jer.39.11",
+"end": "Jer.39.14",
+"heb": "קָחֶנּוּ וְעֵינֶיךָ שִׂים עָלָיו וְאַל־תַּעַשׂ לוֹ מְאוּמָה רָּע",
+"gloss": "Take him and set your eyes on him and do nothing evil to him",
+"claim": "The narrator states that Nebuchadrezzar ordered Nebuzaradan to look after Jeremiah and do as he asked, and that the Babylonian officers took Jeremiah from the court of the guard and gave him to Gedaliah son of Ahikam son of Shaphan to bring him home, and he dwelt among the people.",
+"speaker": {
+"type": "human",
+"name": "Nebuchadrezzar",
+"mediator": null
+},
+"addressee": "Nebuzaradan",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with royal command"
+},
+"setting": "Jerusalem after its capture",
+"divergence": "39.12 ketiv אם not read by qere. Flagged as unverified.",
+"metaCandidate": "Lachish seal impression 'Gedaliah who is over the house'; Shaphan family bullae",
+"flag": {
+"reason": "Ketiv/qere at 39.12 unverified"
+},
+"keyTerms": [
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Jer.39.15a",
+"ref": "Jer.39.15",
+"end": "Jer.39.18",
+"heb": "הִנְנִי מבי אֶת־דְּבָרַי אֶל־הָעִיר הַזֹּאת לְרָעָה וְלֹא לְטוֹבָה … כִּי־בָטַחְתָּ בִּי נְאֻם־יְהוָה",
+"gloss": "Behold, I am bringing my words upon this city for evil and not for good … because you trusted in me, declares YHWH",
+"claim": "YHWH tells Jeremiah, while confined in the court of the guard, to tell Ebed-melech the Cushite that YHWH is bringing His words upon the city for harm, but will deliver Ebed-melech on that day, he will not fall by the sword, and his life will be his spoil, because he trusted in YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Ebed-melech the Cushite",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Ebed-melech",
+"ref": "Jer.39.18",
+"note": "'כִּי־בָטַחְתָּ בִּי' — he trusted in YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "oracle",
+"criterion": "word-event formula, messenger formula, 'נְאֻם־יְהוָה'"
+},
+"setting": "court of the guard, before the city's fall",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־בָטַחְתָּ בִּי",
+"gloss": "because you trusted in me",
+"class": "causal",
+"who": "YHWH (reason for delivering Ebed-melech)"
+}
+],
+"links": [
+{
+"ref": "Jer.38.2",
+"type": "repetition",
+"note": "'וְהָיְתָה־לּוֹ נַפְשׁוֹ לְשָׁלָל'",
+"to": [
+"Jer.38.1a"
+]
+},
+{
+"ref": "Jer.21.10",
+"type": "formula",
+"note": "'לְרָעָה וְלֹא לְטוֹבָה'",
+"to": [
+"Jer.21.8a"
+]
+},
+{
+"ref": "Jer.45.5",
+"type": "repetition",
+"note": "'נַפְשְׁךָ לְשָׁלָל'",
+"to": [
+"Jer.45.4a"
+]
+}
+],
+"divergence": "Ketiv מבי, qere מֵבִיא (39.16). Flagged as unverified.",
+"flag": {
+"reason": "Ketiv/qere at 39.16 unverified"
+},
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver (hiphil)"
+},
+{
+"lemma": "מָלַט",
+"gloss": "rescue (piel)"
+}
+]
+},
+{
+"id": "Jer.40.1a",
+"ref": "Jer.40.1",
+"end": "Jer.40.3",
+"heb": "יְהוָה אֱלֹהֶיךָ דִּבֶּר אֶת־הָרָעָה הַזֹּאת אֶל־הַמָּקוֹם הַזֶּה וַיָּבֵא וַיַּעַשׂ יְהוָה כַּאֲשֶׁר דִּבֵּר כִּי־חֲטָאתֶם לַיהוָה",
+"gloss": "YHWH your God spoke this evil against this place, and He brought it and YHWH did as He spoke, because you sinned against YHWH",
+"claim": "The narrator introduces 'the word that came to Jeremiah from YHWH' after Nebuzaradan released him at Ramah, bound in chains among the captives; Nebuzaradan tells Jeremiah that YHWH his God spoke this disaster against the place and has done as He spoke, because they sinned against YHWH and did not obey His voice.",
+"speaker": {
+"type": "human",
+"name": "Nebuzaradan",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"evaluations": [
+{
+"evaluator": "Nebuzaradan",
+"of": "the people of Judah (and Jeremiah addressed with them)",
+"ref": "Jer.40.3",
+"note": "'חֲטָאתֶם לַיהוָה וְלֹא־שְׁמַעְתֶּם בְּקוֹלוֹ'"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "superscription 'הַדָּבָר אֲשֶׁר־הָיָה' followed by wayyiqtol chain and direct speech"
+},
+"setting": "Ramah, among the captives bound for Babylon",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־חֲטָאתֶם לַיהוָה",
+"gloss": "because you sinned against YHWH",
+"class": "causal",
+"who": "YHWH (reason for the disaster, as stated by Nebuzaradan)"
+}
+],
+"links": [
+{
+"ref": "Jer.39.16",
+"type": "fulfillment",
+"note": "Nebuzaradan affirms that YHWH 'עָשָׂה ... כַּאֲשֶׁר דִּבֵּר'",
+"to": [
+"Jer.39.15a"
+]
+}
+],
+"divergence": "Ketiv דבר, qere הַדָּבָר (40.3). Flagged as unverified.",
+"ambiguity": "The superscription 'the word that came to Jeremiah from YHWH' (40.1) is not followed by an explicit oracle; the referent of the word is left open.",
+"flag": {
+"reason": "Relation of the 40.1 superscription to the following narrative is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil, disaster"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jer.40.1a -> Jer.39.16: עָשָׂה"
+]
+},
+{
+"id": "Jer.40.4a",
+"ref": "Jer.40.4",
+"end": "Jer.40.6",
+"heb": "הִנֵּה פִתַּחְתִּיךָ הַיּוֹם מִן־הָאזִקִּים … רְאֵה כָּל־הָאָרֶץ לְפָנֶיךָ",
+"gloss": "Behold, I have loosed you today from the chains … See, the whole land is before you",
+"claim": "Nebuzaradan releases Jeremiah from his chains and offers him to come to Babylon under his care or to go wherever he wishes, or to return to Gedaliah, appointed by the king of Babylon over Judah's cities; he gives him provisions and a gift, and Jeremiah goes to Gedaliah at Mizpah and dwells among the people left in the land.",
+"speaker": {
+"type": "human",
+"name": "Nebuzaradan",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "direct speech followed by wayyiqtol chain"
+},
+"setting": "Ramah, then Mizpah",
+"metaCandidate": "Tell en-Nasbeh (Mizpah) Babylonian-period stratum",
+"keyTerms": [
+{
+"lemma": "פָּתַח",
+"gloss": "loosen"
+},
+{
+"lemma": "אֲזִקִּים",
+"gloss": "chains"
+},
+{
+"lemma": "מַשְׂאֵת",
+"gloss": "gift"
+}
+]
+},
+{
+"id": "Jer.40.7a",
+"ref": "Jer.40.7",
+"end": "Jer.40.8",
+"heb": "כִּי־הִפְקִיד מֶלֶךְ־בָּבֶל אֶת־גְּדַלְיָהוּ בֶן־אֲחִיקָם בָּאָרֶץ",
+"gloss": "that the king of Babylon had appointed Gedaliah son of Ahikam in the land",
+"claim": "The narrator states that the commanders of the forces in the field heard the king of Babylon had appointed Gedaliah over the land and over those not exiled, and came to Mizpah: Ishmael son of Nethaniah, Johanan and Jonathan sons of Kareah, Seraiah, the sons of Ephai the Netophathite, and Jezaniah son of the Maacathite.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with name list"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"links": [
+{
+"ref": "2Kgs.25.23",
+"type": "repetition",
+"note": "'כִּי־הִפְקִיד מֶלֶךְ־בָּבֶל אֶת־גְּדַלְיָהוּ' with near-identical name list",
+"to": [
+"2Kgs.25.22a"
+]
+}
+],
+"divergence": "Ketiv עופי, qere עֵיפַי (40.8); 2Kgs.25.23 lacks 'Jonathan'. Flagged as unverified.",
+"metaCandidate": "Tell en-Nasbeh seal 'Jaazaniah servant of the king'; Lachish seal impression of Gedaliah",
+"flag": {
+"reason": "Ketiv/qere at 40.8 unverified"
+},
+"keyTerms": [
+{
+"lemma": "פָּקַד",
+"gloss": "appoint (hiphil)"
+},
+{
+"lemma": "שַׂר",
+"gloss": "commander"
+}
+]
+},
+{
+"id": "Jer.40.9a",
+"ref": "Jer.40.9",
+"end": "Jer.40.10",
+"heb": "אַל־תִּירְאוּ מֵעֲבוֹד הַכַּשְׂדִּים שְׁבוּ בָאָרֶץ וְעִבְדוּ אֶת־מֶלֶךְ בָּבֶל וְיִיטַב לָכֶם",
+"gloss": "Do not fear to serve the Chaldeans; dwell in the land and serve the king of Babylon, and it will be well with you",
+"claim": "Gedaliah swears to the commanders and their men not to fear serving the Chaldeans, to dwell in the land and serve the king of Babylon, promising to stand before the Chaldeans at Mizpah, and bids them gather wine, summer fruit and oil and live in the towns they have taken.",
+"speaker": {
+"type": "human",
+"name": "Gedaliah son of Ahikam",
+"mediator": null
+},
+"addressee": "the commanders of the forces and their men",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "oath speech with imperatives in a narrative frame"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"links": [
+{
+"ref": "2Kgs.25.24",
+"type": "repetition",
+"note": "'אַל־תִּירְאוּ מֵעַבְדֵי הַכַּשְׂדִּים שְׁבוּ בָאָרֶץ וְעִבְדוּ אֶת־מֶלֶךְ בָּבֶל וְיִטַב לָכֶם'",
+"to": [
+"2Kgs.25.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Jer.40.11a",
+"ref": "Jer.40.11",
+"end": "Jer.40.12",
+"heb": "וַיָּשֻׁבוּ כָל־הַיְּהוּדִים מִכָּל־הַמְּקֹמוֹת אֲשֶׁר נִדְּחוּ־שָׁם … וַיַּאַסְפוּ יַיִן וָקַיִץ הַרְבֵּה מְאֹד",
+"gloss": "And all the Judeans returned from all the places to which they had been driven … and they gathered wine and summer fruit very much",
+"claim": "The narrator states that Judeans in Moab, Ammon, Edom and all the lands heard that the king of Babylon had left a remnant under Gedaliah, returned to Judah to Gedaliah at Mizpah, and gathered a very large harvest of wine and summer fruit.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"keyTerms": [
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "נָדַח",
+"gloss": "be driven out"
+}
+]
+},
+{
+"id": "Jer.40.13a",
+"ref": "Jer.40.13",
+"end": "Jer.40.16",
+"heb": "כִּי בַּעֲלִיס מֶלֶךְ בְּנֵי־עַמּוֹן שָׁלַח אֶת־יִשְׁמָעֵאל בֶּן־נְתַנְיָה לְהַכֹּתְךָ נָפֶשׁ וְלֹא־הֶאֱמִין לָהֶם גְּדַלְיָהוּ",
+"gloss": "that Baalis king of the Ammonites has sent Ishmael son of Nethaniah to strike you dead? But Gedaliah did not believe them",
+"claim": "The narrator states that Johanan and the commanders warned Gedaliah that Baalis king of Ammon had sent Ishmael to kill him; Gedaliah did not believe them; Johanan secretly offered to kill Ishmael so that the remnant of Judah would not perish, but Gedaliah forbade it, saying Johanan spoke falsely about Ishmael.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "Gedaliah",
+"of": "Johanan son of Kareah",
+"ref": "Jer.40.16",
+"note": "'שֶׁקֶר אַתָּה דֹבֵר אֶל־יִשְׁמָעֵאל'"
+},
+{
+"evaluator": "narrator",
+"of": "Gedaliah",
+"ref": "Jer.40.14",
+"note": "did not believe the warning"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with dialogue"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"divergence": "Ketiv תעש, qere תַּעֲשֵׂה (40.16). Flagged as unverified.",
+"metaCandidate": "Tell el-Umeiri seal impression of 'Milkom'or servant of Baalyasha' (Baalis king of Ammon)",
+"flag": {
+"reason": "Ketiv/qere at 40.16 unverified"
+},
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "believe (hiphil)"
+},
+{
+"lemma": "שֶׁקֶר",
+"gloss": "falsehood"
+}
+]
+},
+{
+"id": "Jer.41.1a",
+"ref": "Jer.41.1",
+"end": "Jer.41.3",
+"heb": "וַיַּכּוּ אֶת־גְּדַלְיָהוּ בֶן־אֲחִיקָם בֶּן־שָׁפָן בַּחֶרֶב וַיָּמֶת אֹתוֹ אֲשֶׁר־הִפְקִיד מֶלֶךְ־בָּבֶל בָּאָרֶץ",
+"gloss": "and they struck Gedaliah son of Ahikam son of Shaphan with the sword and killed him whom the king of Babylon had appointed in the land",
+"claim": "The narrator states that in the seventh month Ishmael son of Nethaniah, of royal descent, with ten men ate bread with Gedaliah at Mizpah, then rose and killed him with the sword, together with the Judeans and the Chaldean soldiers with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem, seventh month",
+"links": [
+{
+"ref": "2Kgs.25.25",
+"type": "repetition",
+"note": "'בַּחֹדֶשׁ הַשְּׁבִיעִי בָּא יִשְׁמָעֵאל בֶּן־נְתַנְיָה בֶּן־אֱלִישָׁמָע מִזֶּרַע הַמְּלוּכָה' and the killing of Gedaliah",
+"to": [
+"2Kgs.25.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָכָה",
+"gloss": "strike (hiphil)"
+},
+{
+"lemma": "מְלוּכָה",
+"gloss": "kingship, royalty"
+}
+]
+},
+{
+"id": "Jer.41.4a",
+"ref": "Jer.41.4",
+"end": "Jer.41.7",
+"heb": "שְׁמֹנִים אִישׁ מְגֻלְּחֵי זָקָן וּקְרֻעֵי בְגָדִים וּמִתְגֹּדְדִים וּמִנְחָה וּלְבוֹנָה בְּיָדָם לְהָבִיא בֵּית יְהוָה",
+"gloss": "eighty men with shaved beards and torn garments and gashed, with grain offering and frankincense in their hand to bring to the house of YHWH",
+"claim": "The narrator states that the day after the killing, before anyone knew, eighty men from Shechem, Shiloh and Samaria came in mourning with offerings for the house of YHWH; Ishmael went out weeping to meet them, invited them to Gedaliah, and slaughtered them inside the city, throwing them into the cistern.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Ishmael son of Nethaniah",
+"ref": "Jer.41.6",
+"note": "feigned weeping to deceive the pilgrims before slaughtering them"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"keyTerms": [
+{
+"lemma": "מִנְחָה",
+"gloss": "grain offering"
+},
+{
+"lemma": "לְבוֹנָה",
+"gloss": "frankincense"
+},
+{
+"lemma": "גָּדַד",
+"gloss": "gash oneself"
+}
+]
+},
+{
+"id": "Jer.41.8a",
+"ref": "Jer.41.8",
+"end": "Jer.41.9",
+"heb": "כִּי־יֶשׁ־לָנוּ מַטְמֹנִים בַּשָּׂדֶה … הוּא אֲשֶׁר עָשָׂה הַמֶּלֶךְ אָסָא מִפְּנֵי בַּעְשָׁא מֶלֶךְ־יִשְׂרָאֵל",
+"gloss": "for we have hidden stores in the field … it is the one that King Asa made because of Baasha king of Israel",
+"claim": "The narrator states that ten of the men saved themselves by telling Ishmael of hidden stores of wheat, barley, oil and honey, and that the cistern into which Ishmael threw the corpses was the one King Asa made because of Baasha king of Israel, which Ishmael filled with the slain.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol and explanatory nominal clause"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"links": [
+{
+"ref": "1Kgs.15.22",
+"type": "back_reference",
+"note": "King 'אָסָא' fortified Mizpah against 'בַּעְשָׁא'",
+"to": [
+"1Kgs.15.20a"
+]
+}
+],
+"divergence": "LXX at 41.9 reads 'a great cistern' for 'בְּיַד־גְּדַלְיָהוּ'. Flagged as unverified.",
+"metaCandidate": "Tell en-Nasbeh fortifications and cisterns",
+"flag": {
+"reason": "Phrase 'בְּיַד־גְּדַלְיָהוּ' (41.9) uncertain in sense"
+},
+"keyTerms": [
+{
+"lemma": "מַטְמֹן",
+"gloss": "hidden store"
+},
+{
+"lemma": "בּוֹר",
+"gloss": "cistern"
+}
+]
+},
+{
+"id": "Jer.41.10a",
+"ref": "Jer.41.10",
+"end": "Jer.41.10",
+"heb": "וַיִּשְׁבֵּם יִשְׁמָעֵאל בֶּן־נְתַנְיָה וַיֵּלֶךְ לַעֲבֹר אֶל־בְּנֵי עַמּוֹן",
+"gloss": "and Ishmael son of Nethaniah took them captive and went to cross over to the Ammonites",
+"claim": "The narrator states that Ishmael took captive the remnant at Mizpah, including the king's daughters entrusted by Nebuzaradan to Gedaliah, and set out to cross over to the Ammonites.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Mizpah under Gedaliah, after the fall of Jerusalem",
+"keyTerms": [
+{
+"lemma": "שָׁבָה",
+"gloss": "take captive"
+}
+]
+},
+{
+"id": "Jer.41.11a",
+"ref": "Jer.41.11",
+"end": "Jer.41.15",
+"heb": "וַיִּשְׁמַע יוֹחָנָן בֶּן־קָרֵחַ … אֵת כָּל־הָרָעָה אֲשֶׁר עָשָׂה יִשְׁמָעֵאל בֶּן־נְתַנְיָה",
+"gloss": "And Johanan son of Kareah heard … all the evil that Ishmael son of Nethaniah had done",
+"claim": "The narrator states that Johanan and the commanders heard of Ishmael's evil, pursued him and found him at the great waters of Gibeon; the captives rejoiced, turned and went to Johanan, and Ishmael escaped with eight men to the Ammonites.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Ishmael son of Nethaniah",
+"ref": "Jer.41.11",
+"note": "'כָּל־הָרָעָה אֲשֶׁר עָשָׂה'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Gibeon",
+"links": [
+{
+"ref": "2Sam.2.13",
+"type": "callback",
+"note": "'בְּרֵכַת גִּבְעוֹן' — the waters of Gibeon as a site of conflict",
+"to": [
+"2Sam.2.12a"
+]
+}
+],
+"metaCandidate": "el-Jib (Gibeon) pool and jar-handle inscriptions",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "מָלַט",
+"gloss": "escape"
+}
+]
+},
+{
+"id": "Jer.41.16a",
+"ref": "Jer.41.16",
+"end": "Jer.41.18",
+"heb": "וַיֵּלְכוּ וַיֵּשְׁבוּ בְּגֵרוּת כמוהם … לָלֶכֶת לָבוֹא מִצְרָיִם מִפְּנֵי הַכַּשְׂדִּים כִּי יָרְאוּ מִפְּנֵיהֶם",
+"gloss": "and they went and stayed at Geruth Chimham … to go to enter Egypt, because of the Chaldeans, for they feared them",
+"claim": "The narrator states that Johanan and the commanders took the recovered remnant — soldiers, women, children and eunuchs — and stayed at Geruth Chimham near Bethlehem, intending to go to Egypt because they feared the Chaldeans after Gedaliah's murder.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with causal clauses"
+},
+"setting": "near Bethlehem",
+"links": [
+{
+"ref": "2Kgs.25.26",
+"type": "repetition",
+"note": "'וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים'",
+"to": [
+"2Kgs.25.25a"
+]
+},
+{
+"ref": "2Sam.19.38",
+"type": "callback",
+"note": "the name 'כִמְהָם' (Chimham)",
+"to": [
+"2Sam.19.34a"
+]
+}
+],
+"divergence": "Ketiv כמוהם, qere כִּמְהָם (41.17). Flagged as unverified.",
+"flag": {
+"reason": "Ketiv/qere at 41.17 unverified"
+},
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "גֵּרוּת",
+"gloss": "lodging place"
+}
+]
+},
+{
+"id": "Jer.42.1a",
+"ref": "Jer.42.1",
+"end": "Jer.42.3",
+"heb": "וְהִתְפַּלֵּל בַּעֲדֵנוּ אֶל־יְהוָה אֱלֹהֶיךָ … כִּי־נִשְׁאַרְנוּ מְעַט מֵהַרְבֵּה",
+"gloss": "and pray for us to YHWH your God … for we are left few out of many",
+"claim": "The commanders, Johanan, Jezaniah and all the people from least to greatest ask Jeremiah to pray for the remnant, since they are left few out of many, so that YHWH his God may tell them the way to walk and the thing to do.",
+"speaker": {
+"type": "collective",
+"name": "the commanders and all the people",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with petition speech"
+},
+"setting": "near Bethlehem, before departing to Egypt",
+"priority": {
+"kind": "ranking",
+"heb": "מְעַט מֵהַרְבֵּה",
+"note": "Comparative: the remnant describes itself as few compared with the many they had been."
+},
+"keyTerms": [
+{
+"lemma": "פָּלַל",
+"gloss": "pray"
+},
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Jer.42.4a",
+"ref": "Jer.42.4",
+"end": "Jer.42.6",
+"heb": "אִם־טוֹב וְאִם־רָע בְּקוֹל יְהוָה אֱלֹהֵינוּ … נִשְׁמָע לְמַעַן אֲשֶׁר יִיטַב־לָנוּ",
+"gloss": "Whether good or bad, the voice of YHWH our God … we will obey, so that it may be well with us",
+"claim": "Jeremiah agrees to pray and to tell them every word YHWH answers, withholding nothing; the people call YHWH to be a true and faithful witness against them if they do not do all that He sends, swearing to obey YHWH's voice whether good or bad, so that it may go well with them.",
+"speaker": {
+"type": "collective",
+"name": "the remnant led by Johanan",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech with oath formula"
+},
+"setting": "near Bethlehem",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֲשֶׁר יִיטַב־לָנוּ",
+"gloss": "so that it may be well with us",
+"class": "purpose",
+"who": "the remnant"
+}
+],
+"links": [
+{
+"ref": "Jer.42.20",
+"type": "back_reference",
+"note": "Jeremiah later quotes their request 'הִתְפַּלֵּל בַּעֲדֵנוּ ... וְעָשִׂינוּ'",
+"to": [
+"Jer.42.19a"
+]
+}
+],
+"divergence": "Ketiv אנו, qere אֲנַחְנוּ (42.6). Flagged as unverified.",
+"flag": {
+"reason": "Ketiv/qere at 42.6 unverified"
+},
+"keyTerms": [
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "truth"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Jer.42.7a",
+"ref": "Jer.42.7",
+"end": "Jer.42.9",
+"heb": "וַיְהִי מִקֵּץ עֲשֶׂרֶת יָמִים וַיְהִי דְבַר־יְהוָה אֶל־יִרְמְיָהוּ",
+"gloss": "And at the end of ten days the word of YHWH came to Jeremiah",
+"claim": "The narrator states that after ten days the word of YHWH came to Jeremiah, who summoned Johanan, the commanders and all the people and introduced the message of YHWH God of Israel to whom they had sent him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "word-event formula and wayyiqtol chain"
+},
+"setting": "near Bethlehem",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "קֵץ",
+"gloss": "end"
+}
+]
+},
+{
+"id": "Jer.42.10a",
+"ref": "Jer.42.10",
+"end": "Jer.42.12",
+"heb": "וּבָנִיתִי אֶתְכֶם וְלֹא אֶהֱרֹס וְנָטַעְתִּי אֶתְכֶם וְלֹא אֶתּוֹשׁ כִּי נִחַמְתִּי אֶל־הָרָעָה אֲשֶׁר עָשִׂיתִי לָכֶם",
+"gloss": "then I will build you and not tear down, and plant you and not uproot, for I relent concerning the evil I have done to you",
+"claim": "YHWH declares that if they stay in the land He will build and plant them and not tear down or uproot, for He relents of the disaster He did to them; they need not fear the king of Babylon, for He is with them to save and deliver, and He will grant them mercy so that he shows mercy and returns them to their land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "the remnant of Judah",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "conditional oracle within messenger frame, 'נְאֻם־יְהוָה'"
+},
+"setting": "near Bethlehem",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי נִחַמְתִּי אֶל־הָרָעָה",
+"gloss": "for I relent concerning the evil",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "כִּי־אִתְּכֶם אָנִי לְהוֹשִׁיעַ אֶתְכֶם",
+"gloss": "for I am with you to save you",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Jer.1.10",
+"type": "formula",
+"note": "'לִבְנוֹת וְלִנְטוֹעַ' / 'לַהֲרוֹס ... לִנְתוֹשׁ'",
+"to": [
+"Jer.1.9a"
+]
+},
+{
+"ref": "Jer.24.6",
+"type": "formula",
+"note": "'וּבְנִיתִים וְלֹא אֶהֱרֹס וּנְטַעְתִּים וְלֹא אֶתּוֹשׁ'",
+"to": [
+"Jer.24.4a"
+]
+}
+],
+"divergence": "LXX reads first person 'and I will have mercy … and I will return' at 42.12. Flagged as unverified.",
+"ambiguity": "Subject of 'וְרִחַם' (42.12) is the king of Babylon in MT; LXX has first person.",
+"flag": {
+"reason": "Person of the verbs in 42.12 uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נָחַם",
+"gloss": "relent"
+},
+{
+"lemma": "בָּנָה",
+"gloss": "build"
+},
+{
+"lemma": "נָטַע",
+"gloss": "plant"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "mercy"
+}
+]
+},
+{
+"id": "Jer.42.13a",
+"ref": "Jer.42.13",
+"end": "Jer.42.14",
+"heb": "לֹא נֵשֵׁב בָּאָרֶץ הַזֹּאת לְבִלְתִּי שְׁמֹעַ בְּקוֹל יְהוָה אֱלֹהֵיכֶם … כִּי אֶרֶץ מִצְרַיִם נָבוֹא",
+"gloss": "We will not dwell in this land — so not listening to the voice of YHWH your God … for we will go to the land of Egypt",
+"claim": "YHWH, through Jeremiah, sets out the case in which they say they will not stay in the land, thereby not listening to His voice, and will go to Egypt where they will see no war, hear no trumpet and not hunger for bread.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "the remnant of Judah",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "protasis of conditional oracle quoting anticipated speech"
+},
+"setting": "near Bethlehem",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי שְׁמֹעַ בְּקוֹל יְהוָה אֱלֹהֵיכֶם",
+"gloss": "so not listening to the voice of YHWH your God",
+"class": "epexegetical",
+"who": "the remnant (characterizing their refusal)"
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "שׁוֹפָר",
+"gloss": "horn, trumpet"
+}
+]
+},
+{
+"id": "Jer.42.15a",
+"ref": "Jer.42.15",
+"end": "Jer.42.17",
+"heb": "וְהָיְתָה הַחֶרֶב אֲשֶׁר אַתֶּם יְרֵאִים מִמֶּנָּה שָׁם תַּשִּׂיג אֶתְכֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "then the sword which you fear will overtake you there in the land of Egypt",
+"claim": "YHWH of hosts declares that if the remnant set their faces to go to Egypt to sojourn, the sword and famine they fear will overtake them there and they will die by sword, famine and pestilence with no survivor or escapee from the disaster He brings.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "the remnant of Judah",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with conditional sentence"
+},
+"setting": "near Bethlehem",
+"keyTerms": [
+{
+"lemma": "נָשַׂג",
+"gloss": "overtake (hiphil)"
+},
+{
+"lemma": "שָׂרִיד",
+"gloss": "survivor"
+},
+{
+"lemma": "פָּלִיט",
+"gloss": "fugitive"
+}
+]
+},
+{
+"id": "Jer.42.18a",
+"ref": "Jer.42.18",
+"end": "Jer.42.18",
+"heb": "כַּאֲשֶׁר נִתַּךְ אַפִּי וַחֲמָתִי עַל־יֹשְׁבֵי יְרוּשָׁלִַם כֵּן תִּתַּךְ חֲמָתִי עֲלֵיכֶם בְּבֹאֲכֶם מִצְרָיִם",
+"gloss": "As my anger and my wrath were poured out on the inhabitants of Jerusalem, so my wrath will be poured out on you when you enter Egypt",
+"claim": "YHWH declares that as His anger and wrath were poured on Jerusalem, so His wrath will be poured on them in Egypt, and they will become a curse, horror, imprecation and reproach and never see this place again.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "the remnant of Judah",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with כַּאֲשֶׁר ... כֵּן comparison"
+},
+"setting": "near Bethlehem",
+"links": [
+{
+"ref": "Jer.44.12",
+"type": "repetition",
+"note": "'לְאָלָה לְשַׁמָּה וְלִקְלָלָה וּלְחֶרְפָּה'",
+"to": [
+"Jer.44.11a"
+]
+},
+{
+"ref": "Jer.7.20",
+"type": "formula",
+"note": "'אַפִּי וַחֲמָתִי נִתֶּכֶת'",
+"to": [
+"Jer.7.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָתַךְ",
+"gloss": "be poured out"
+},
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+},
+{
+"lemma": "אָלָה",
+"gloss": "curse"
+}
+]
+},
+{
+"id": "Jer.42.19a",
+"ref": "Jer.42.19",
+"end": "Jer.42.22",
+"heb": "כִּי התעתים בְּנַפְשׁוֹתֵיכֶם … וָאַגִּד לָכֶם הַיּוֹם וְלֹא שְׁמַעְתֶּם בְּקוֹל יְהוָה אֱלֹהֵיכֶם",
+"gloss": "for you have erred at the cost of your lives … and I told you today and you have not listened to the voice of YHWH your God",
+"claim": "Jeremiah declares that YHWH has spoken to them not to go to Egypt, that he has warned them, that they deceived themselves when they sent him to pray promising to obey, that he has told them and they have not obeyed, and that they will die by sword, famine and pestilence in the place they wish to go.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the remnant of Judah",
+"evaluations": [
+{
+"evaluator": "Jeremiah",
+"of": "the remnant of Judah",
+"ref": "Jer.42.20",
+"note": "they erred against their own lives and did not obey the voice of YHWH"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "prophetic disputation in second person"
+},
+"setting": "near Bethlehem",
+"links": [
+{
+"ref": "Jer.42.5",
+"type": "back_reference",
+"note": "their oath 'כְּכָל־הַדָּבָר ... כֵּן נַעֲשֶׂה' recalled as 'וּכְכֹל אֲשֶׁר יֹאמַר ... וְעָשִׂינוּ'",
+"to": [
+"Jer.42.4a"
+]
+}
+],
+"divergence": "Ketiv התעתים, qere הִתְעֵיתֶם (42.20). Flagged as unverified.",
+"ambiguity": "Jeremiah declares their disobedience (42.21) before the narrative records their refusal (43.4).",
+"flag": {
+"reason": "Ketiv/qere at 42.20 unverified"
+},
+"keyTerms": [
+{
+"lemma": "עוּד",
+"gloss": "warn (hiphil)"
+},
+{
+"lemma": "תָּעָה",
+"gloss": "err (hiphil)"
+},
+{
+"lemma": "נָגַד",
+"gloss": "tell (hiphil)"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jer.42.19a -> Jer.42.5: וְעָשִׂינוּ"
+]
+},
+{
+"id": "Jer.43.1a",
+"ref": "Jer.43.1",
+"end": "Jer.43.3",
+"heb": "וְכָל־הָאֲנָשִׁים הַזֵּדִים אֹמְרִים אֶל־יִרְמְיָהוּ שֶׁקֶר אַתָּה מְדַבֵּר … לְמַעַן תֵּת אֹתָנוּ בְיַד־הַכַּשְׂדִּים",
+"gloss": "and all the insolent men saying to Jeremiah, A lie you are speaking … in order to give us into the hand of the Chaldeans",
+"claim": "The narrator states that when Jeremiah finished speaking all YHWH's words, Azariah, Johanan and all the insolent men told him he was lying, that YHWH had not sent him to forbid Egypt, and that Baruch son of Neriah was inciting him so as to hand them to the Chaldeans to be killed or exiled.",
+"speaker": {
+"type": "human",
+"name": "Azariah son of Hoshaiah, Johanan son of Kareah and the insolent men",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Azariah, Johanan and their men",
+"ref": "Jer.43.2",
+"note": "'הָאֲנָשִׁים הַזֵּדִים' (the insolent men)"
+},
+{
+"evaluator": "Azariah and Johanan",
+"of": "Jeremiah",
+"ref": "Jer.43.2",
+"note": "'שֶׁקֶר אַתָּה מְדַבֵּר'"
+},
+{
+"evaluator": "Azariah and Johanan",
+"of": "Baruch son of Neriah",
+"ref": "Jer.43.3",
+"note": "accused of inciting Jeremiah against them"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with direct speech"
+},
+"setting": "near Bethlehem",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּת אֹתָנוּ בְיַד־הַכַּשְׂדִּים",
+"gloss": "in order to give us into the hand of the Chaldeans",
+"class": "purpose",
+"who": "Baruch (purpose alleged by his accusers)"
+}
+],
+"metaCandidate": "Bullae reading 'Berekyahu son of Neriyahu the scribe' (provenance disputed)",
+"keyTerms": [
+{
+"lemma": "זֵד",
+"gloss": "insolent"
+},
+{
+"lemma": "שֶׁקֶר",
+"gloss": "lie"
+},
+{
+"lemma": "סוּת",
+"gloss": "incite"
+}
+]
+},
+{
+"id": "Jer.43.4a",
+"ref": "Jer.43.4",
+"end": "Jer.43.7",
+"heb": "וְלֹא־שָׁמַע יוֹחָנָן … בְּקוֹל יְהוָה לָשֶׁבֶת בְּאֶרֶץ יְהוּדָה … וַיָּבֹאוּ אֶרֶץ מִצְרַיִם כִּי לֹא שָׁמְעוּ בְּקוֹל יְהוָה",
+"gloss": "And Johanan did not listen … to the voice of YHWH, to dwell in the land of Judah … and they came to the land of Egypt, for they did not listen to the voice of YHWH",
+"claim": "The narrator states that Johanan, the commanders and all the people did not obey YHWH's voice to stay in Judah, but took the whole remnant, including the king's daughters, Jeremiah the prophet and Baruch, and came to Egypt as far as Tahpanhes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Johanan, the commanders and all the people",
+"ref": "Jer.43.7",
+"note": "'לֹא שָׁמְעוּ בְּקוֹל יְהוָה'"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with causal clause"
+},
+"setting": "journey from Judah to Tahpanhes in Egypt",
+"metaCandidate": "Tell Defenneh (Daphnae/Tahpanhes) excavations, Greek and Judean presence in the 26th Dynasty",
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+},
+{
+"lemma": "תַּחְפַּנְחֵס",
+"gloss": "Tahpanhes"
+}
+]
+},
+{
+"id": "Jer.43.8a",
+"ref": "Jer.43.8",
+"end": "Jer.43.10",
+"heb": "הִנְנִי שֹׁלֵחַ וְלָקַחְתִּי אֶת־נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי וְשַׂמְתִּי כִסְאוֹ מִמַּעַל לָאֲבָנִים הָאֵלֶּה",
+"gloss": "Behold, I am sending and will take Nebuchadrezzar king of Babylon my servant, and I will set his throne above these stones",
+"claim": "YHWH tells Jeremiah in Tahpanhes to hide large stones in the mortar of the brick terrace at the entrance of Pharaoh's house before Judean witnesses, and to declare that YHWH will bring Nebuchadrezzar, His servant, and set his throne over these stones and he will spread his canopy over them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judean men in Tahpanhes",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Nebuchadrezzar",
+"ref": "Jer.43.10",
+"note": "'עַבְדִּי' (my servant)"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "sign-act report",
+"criterion": "word-event formula, command to perform a symbolic act, messenger formula"
+},
+"setting": "Tahpanhes, at the entrance of Pharaoh's house",
+"links": [
+{
+"ref": "Jer.25.9",
+"type": "formula",
+"note": "'נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי'",
+"to": [
+"Jer.25.8a"
+]
+},
+{
+"ref": "Jer.27.6",
+"type": "formula",
+"note": "'נְבוּכַדְנֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי'",
+"to": [
+"Jer.27.5a"
+]
+}
+],
+"divergence": "Ketiv שפרורו, qere שַׁפְרִירוֹ 'his canopy' (43.10); LXX lacks 'my servant'. Flagged as unverified.",
+"metaCandidate": "Petrie's brick pavement at Tell Defenneh; Babylonian fragment BM 33041 on Nebuchadnezzar's campaign against Egypt (568/7)",
+"flag": {
+"reason": "Meaning of מֶלֶט and מַלְבֵּן (43.9) and of שַׁפְרִיר uncertain"
+},
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "כִּסֵּא",
+"gloss": "throne"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Jer.43.11a",
+"ref": "Jer.43.11",
+"end": "Jer.43.13",
+"heb": "וְהִכָּה אֶת־אֶרֶץ מִצְרָיִם אֲשֶׁר לַמָּוֶת לַמָּוֶת … וְהִצַּתִּי אֵשׁ בְּבָתֵּי אֱלֹהֵי מִצְרַיִם",
+"gloss": "and he will strike the land of Egypt: whoever is for death, to death … and I will kindle fire in the houses of the gods of Egypt",
+"claim": "YHWH declares that Nebuchadrezzar will strike Egypt, assigning some to death, captivity and sword, that YHWH will set fire to the temples of Egypt's gods, that he will wrap himself in Egypt as a shepherd in his garment and leave in peace, and break the pillars of Beth-shemesh and burn the gods' houses.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judean men in Tahpanhes",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "continuation of messenger speech with weqatal sequence"
+},
+"setting": "Tahpanhes",
+"links": [
+{
+"ref": "Jer.15.2",
+"type": "formula",
+"note": "'אֲשֶׁר לַמָּוֶת לַמָּוֶת ... וַאֲשֶׁר לַשֶּׁבִי לַשֶּׁבִי'",
+"to": [
+"Jer.15.1a"
+]
+}
+],
+"divergence": "Ketiv ובאה, qere וּבָא (43.11). LXX 43.13 reads 'pillars of Heliopolis which are in On'. Flagged as unverified.",
+"metaCandidate": "Heliopolis obelisks; BM 33041 (Nebuchadnezzar vs. Amasis)",
+"flag": {
+"reason": "Ketiv/qere at 43.11 unverified"
+},
+"keyTerms": [
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone, pillar"
+},
+{
+"lemma": "בֵּית שֶׁמֶשׁ",
+"gloss": "Beth-shemesh (Heliopolis)"
+},
+{
+"lemma": "עָטָה",
+"gloss": "wrap"
+}
+]
+},
+{
+"id": "Jer.44.1a",
+"ref": "Jer.44.1",
+"end": "Jer.44.1",
+"heb": "הַדָּבָר אֲשֶׁר הָיָה אֶל־יִרְמְיָהוּ אֶל כָּל־הַיְּהוּדִים הַיֹּשְׁבִים בְּאֶרֶץ מִצְרָיִם",
+"gloss": "The word that came to Jeremiah concerning all the Judeans dwelling in the land of Egypt",
+"claim": "The narrator introduces a word that came to Jeremiah for all the Judeans living in Egypt at Migdol, Tahpanhes, Memphis and the land of Pathros.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "'הַדָּבָר אֲשֶׁר הָיָה אֶל' heading"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"metaCandidate": "Elephantine papyri (Judean community in Upper Egypt); Migdol and Daphnae sites",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "פַּתְרוֹס",
+"gloss": "Pathros (Upper Egypt)"
+}
+]
+},
+{
+"id": "Jer.44.2a",
+"ref": "Jer.44.2",
+"end": "Jer.44.3",
+"heb": "אַתֶּם רְאִיתֶם אֵת כָּל־הָרָעָה אֲשֶׁר הֵבֵאתִי עַל־יְרוּשָׁלִַם … מִפְּנֵי רָעָתָם אֲשֶׁר עָשׂוּ לְהַכְעִסֵנִי",
+"gloss": "You have seen all the evil that I brought upon Jerusalem … because of their evil which they did to provoke me",
+"claim": "YHWH of hosts declares that the Judeans in Egypt have seen the disaster He brought on Jerusalem and Judah's cities, now ruins without inhabitant, because of their evil in provoking Him by burning incense and serving other gods they had not known.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the inhabitants of Jerusalem and Judah",
+"ref": "Jer.44.3",
+"note": "did evil to provoke Him by serving other gods"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with historical retrospect"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"purposes": [
+{
+"marker": "other",
+"heb": "מִפְּנֵי רָעָתָם אֲשֶׁר עָשׂוּ לְהַכְעִסֵנִי",
+"gloss": "because of their evil which they did to provoke me",
+"class": "causal",
+"who": "YHWH (reason for the disaster)"
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּעַס",
+"gloss": "provoke (hiphil)"
+},
+{
+"lemma": "קָטַר",
+"gloss": "burn incense (piel)"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+}
+]
+},
+{
+"id": "Jer.44.4a",
+"ref": "Jer.44.4",
+"end": "Jer.44.6",
+"heb": "אַל־נָא תַעֲשׂוּ אֵת דְּבַר־הַתֹּעֵבָה הַזֹּאת אֲשֶׁר שָׂנֵאתִי וְלֹא שָׁמְעוּ … לְבִלְתִּי קַטֵּר לֵאלֹהִים אֲחֵרִים",
+"gloss": "Do not do this abominable thing which I hate. But they did not listen … not to burn incense to other gods",
+"claim": "YHWH declares that He persistently sent all His servants the prophets saying not to do the abomination He hates, but they did not listen or incline their ear to turn from evil and stop burning incense to other gods, so His wrath was poured out and burned in Judah and Jerusalem, now desolate.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the prophets",
+"ref": "Jer.44.4",
+"note": "'עֲבָדַי הַנְּבִיאִים' (my servants the prophets)"
+},
+{
+"evaluator": "YHWH",
+"of": "the people of Judah and Jerusalem",
+"ref": "Jer.44.5",
+"note": "did not listen or turn from evil"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "oracle",
+"criterion": "first-person divine retrospect in wayyiqtol"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי קַטֵּר לֵאלֹהִים אֲחֵרִים",
+"gloss": "not to burn incense to other gods",
+"class": "epexegetical",
+"who": "the people (content of the turning they refused)"
+}
+],
+"links": [
+{
+"ref": "Jer.7.25",
+"type": "formula",
+"note": "'וָאֶשְׁלַח אֲלֵיכֶם אֶת־כָּל־עֲבָדַי הַנְּבִיאִים ... הַשְׁכֵּים וְשָׁלֹחַ'",
+"to": [
+"Jer.7.24a"
+]
+},
+{
+"ref": "Jer.42.18",
+"type": "repetition",
+"note": "'וַתִּתַּךְ חֲמָתִי וְאַפִּי'",
+"to": [
+"Jer.42.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Jer.44.7a",
+"ref": "Jer.44.7",
+"end": "Jer.44.8",
+"heb": "לָמָה אַתֶּם עֹשִׂים רָעָה גְדוֹלָה אֶל־נַפְשֹׁתֵכֶם … לְמַעַן הַכְרִית לָכֶם וּלְמַעַן הֱיוֹתְכֶם לִקְלָלָה",
+"gloss": "Why are you doing great evil to yourselves … so as to cut yourselves off and so that you become a curse",
+"claim": "YHWH asks why they do great harm to themselves, cutting off man, woman, child and infant from Judah so as to leave no remnant, by provoking Him with incense to other gods in Egypt, with the result that they are cut off and become a curse and reproach among all nations.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with rhetorical question"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הוֹתִיר לָכֶם שְׁאֵרִית",
+"gloss": "so as to leave you no remnant",
+"class": "result",
+"who": "the Judeans (outcome of their deeds)"
+},
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הַכְרִית לָכֶם",
+"gloss": "so as to cut yourselves off",
+"class": "result",
+"who": "the Judeans (outcome of their deeds)"
+},
+{
+"marker": "lemaan",
+"heb": "וּלְמַעַן הֱיוֹתְכֶם לִקְלָלָה וּלְחֶרְפָּה",
+"gloss": "and so that you become a curse and a reproach",
+"class": "result",
+"who": "the Judeans (outcome of their deeds)"
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּרַת",
+"gloss": "cut off (hiphil)"
+},
+{
+"lemma": "קְלָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Jer.44.9a",
+"ref": "Jer.44.9",
+"end": "Jer.44.10",
+"heb": "הַשְׁכַחְתֶּם אֶת־רָעוֹת אֲבוֹתֵיכֶם … וְלֹא־הָלְכוּ בְתוֹרָתִי וּבְחֻקֹּתַי אֲשֶׁר־נָתַתִּי לִפְנֵיכֶם",
+"gloss": "Have you forgotten the evils of your fathers … and they have not walked in my law and in my statutes which I set before you",
+"claim": "YHWH asks whether they have forgotten the evils of their fathers, of Judah's kings and their wives, and their own and their wives' in Judah and Jerusalem, and says they have not humbled themselves, feared, or walked in His law and statutes set before them and their fathers.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the fathers, the kings of Judah, their wives, and the present Judeans and their wives",
+"ref": "Jer.44.9",
+"note": "evils committed in Judah and Jerusalem; not walking in His law"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "rhetorical question and indictment"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "law, instruction"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+}
+]
+},
+{
+"id": "Jer.44.11a",
+"ref": "Jer.44.11",
+"end": "Jer.44.12",
+"heb": "הִנְנִי שָׂם פָּנַי בָּכֶם לְרָעָה וּלְהַכְרִית אֶת־כָּל־יְהוּדָה",
+"gloss": "Behold, I am setting my face against you for evil and to cut off all Judah",
+"claim": "YHWH declares that He sets His face against them for disaster and will take the remnant who set their faces to go to Egypt, and they will all perish by sword and famine, from least to greatest, becoming a curse, horror, imprecation and reproach.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "'לָכֵן' with messenger formula and announcement"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"links": [
+{
+"ref": "Jer.42.18",
+"type": "repetition",
+"note": "'לְאָלָה ... וְלִקְלָלָה וּלְחֶרְפָּה'",
+"to": [
+"Jer.42.18a"
+]
+},
+{
+"ref": "Jer.42.17",
+"type": "repetition",
+"note": "'אֲשֶׁר־שָׂמוּ פְנֵיהֶם לָבוֹא ... מִצְרַיִם לָגוּר שָׁם'",
+"to": [
+"Jer.42.15a"
+]
+}
+],
+"divergence": "LXX lacks 'to cut off all Judah' and parts of 44.12. Flagged as unverified.",
+"flag": {
+"reason": "LXX minuses unverified"
+},
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "תָּמַם",
+"gloss": "be consumed"
+}
+]
+},
+{
+"id": "Jer.44.13a",
+"ref": "Jer.44.13",
+"end": "Jer.44.14",
+"heb": "וּפָקַדְתִּי עַל הַיּוֹשְׁבִים בְּאֶרֶץ מִצְרַיִם כַּאֲשֶׁר פָּקַדְתִּי עַל־יְרוּשָׁלִָם … כִּי לֹא־יָשׁוּבוּ כִּי אִם־פְּלֵטִים",
+"gloss": "And I will punish those dwelling in the land of Egypt as I punished Jerusalem … for they will not return except fugitives",
+"claim": "YHWH declares He will punish those in Egypt as He punished Jerusalem, by sword, famine and pestilence, and none of the remnant who came to sojourn will survive to return to Judah, which they long for, except some fugitives.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Judeans in Egypt",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "weqatal announcement with comparison"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"keyTerms": [
+{
+"lemma": "פָּקַד",
+"gloss": "visit, punish"
+},
+{
+"lemma": "פָּלִיט",
+"gloss": "fugitive"
+}
+]
+},
+{
+"id": "Jer.44.15a",
+"ref": "Jer.44.15",
+"end": "Jer.44.16",
+"heb": "הַדָּבָר אֲשֶׁר־דִּבַּרְתָּ אֵלֵינוּ בְּשֵׁם יְהוָה אֵינֶנּוּ שֹׁמְעִים אֵלֶיךָ",
+"gloss": "The word which you have spoken to us in the name of YHWH, we are not listening to you",
+"claim": "The narrator states that all the men who knew their wives burned incense to other gods, all the women standing in a great assembly, and all the people in Pathros answered Jeremiah that they would not listen to the word he spoke in YHWH's name.",
+"speaker": {
+"type": "collective",
+"name": "the men, women and people in Egypt",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"evaluations": [
+{
+"evaluator": "the people in Egypt",
+"of": "Jeremiah's word",
+"ref": "Jer.44.16",
+"note": "refuse to listen to the word spoken 'בְּשֵׁם יְהוָה'"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol introduction to direct speech"
+},
+"setting": "Pathros, Egypt, a great assembly",
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Jer.44.17a",
+"ref": "Jer.44.17",
+"end": "Jer.44.18",
+"heb": "לְקַטֵּר לִמְלֶכֶת הַשָּׁמַיִם … וַנִּשְׂבַּע־לֶחֶם וַנִּהְיֶה טוֹבִים וְרָעָה לֹא רָאִינוּ",
+"gloss": "to burn incense to the queen of heaven … and we were filled with bread and were well and saw no evil",
+"claim": "The people declare they will do all they vowed, burning incense and pouring libations to the queen of heaven as they, their fathers, kings and officials did in Judah, when they had plenty and saw no evil; since they stopped, they have lacked everything and been consumed by sword and famine.",
+"speaker": {
+"type": "collective",
+"name": "the men, women and people in Egypt",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "counter-argument from experience in first-person plural"
+},
+"setting": "Pathros, Egypt",
+"links": [
+{
+"ref": "Jer.7.18",
+"type": "repetition",
+"note": "'לִמְלֶכֶת הַשָּׁמַיִם ... וְהַסֵּךְ נְסָכִים'",
+"to": [
+"Jer.7.16a"
+]
+}
+],
+"metaCandidate": "Elephantine papyri (Anat-Yahu, Queen of Heaven at Syene/Hermopolis); Ishtar cult evidence",
+"keyTerms": [
+{
+"lemma": "מְלֶכֶת הַשָּׁמַיִם",
+"gloss": "queen of heaven"
+},
+{
+"lemma": "נֶסֶךְ",
+"gloss": "libation"
+}
+]
+},
+{
+"id": "Jer.44.19a",
+"ref": "Jer.44.19",
+"end": "Jer.44.19",
+"heb": "הֲמִבַּלְעֲדֵי אֲנָשֵׁינוּ עָשִׂינוּ לָהּ כַּוָּנִים לְהַעֲצִבָה",
+"gloss": "Was it without our husbands that we made for her cakes to portray her",
+"claim": "The women state that when they burned incense and poured libations to the queen of heaven and made cakes in her image, it was not without their husbands' consent.",
+"speaker": {
+"type": "collective",
+"name": "the women",
+"mediator": null
+},
+"addressee": "Jeremiah",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "rhetorical question in first-person plural feminine context"
+},
+"setting": "Pathros, Egypt",
+"links": [
+{
+"ref": "Num.30.7",
+"type": "callback",
+"note": "husband's sanction of a wife's vows; cf. 'נְדָרֵינוּ' in Jer.44.25",
+"to": [
+"Num.30.7a"
+]
+},
+{
+"ref": "Jer.7.18",
+"type": "repetition",
+"note": "'לַעֲשׂוֹת כַּוָּנִים לִמְלֶכֶת הַשָּׁמַיִם'",
+"to": [
+"Jer.7.16a"
+]
+}
+],
+"divergence": "LXX and Syriac add an introduction attributing 44.19 to the women. Flagged as unverified.",
+"ambiguity": "The speaker shifts to the women without a new introduction; the LXX adds 'and the women said'.",
+"flag": {
+"reason": "Speaker attribution of 44.19 not marked in MT"
+},
+"keyTerms": [
+{
+"lemma": "כַּוָּן",
+"gloss": "cake"
+},
+{
+"lemma": "עָצַב",
+"gloss": "shape, portray (hiphil)"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Jer.44.19a -> Num.30.7: נְדָרֵינוּ"
+]
+},
+{
+"id": "Jer.44.20a",
+"ref": "Jer.44.20",
+"end": "Jer.44.23",
+"heb": "אֹתָם זָכַר יְהוָה וַתַּעֲלֶה עַל־לִבּוֹ … עַל־כֵּן קָרָאת אֶתְכֶם הָרָעָה הַזֹּאת כַּיּוֹם הַזֶּה",
+"gloss": "Them YHWH remembered and it came up upon His heart … therefore this evil has befallen you, as at this day",
+"claim": "Jeremiah answers all the people that the incense they, their fathers, kings and officials offered in Judah is what YHWH remembered; YHWH could no longer bear their deeds, so their land became a ruin, and this disaster befell them because they burned incense, sinned and did not walk in His law, statutes and testimonies.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "all the people, men and women, in Egypt",
+"evaluations": [
+{
+"evaluator": "Jeremiah",
+"of": "the people and their fathers",
+"ref": "Jer.44.23",
+"note": "burned incense, sinned against YHWH and did not obey His law"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "prophetic disputation answering a quoted argument"
+},
+"setting": "Pathros, Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "מִפְּנֵי אֲשֶׁר קִטַּרְתֶּם וַאֲשֶׁר חֲטָאתֶם לַיהוָה",
+"gloss": "because you burned incense and because you sinned against YHWH",
+"class": "causal",
+"who": "YHWH (reason for the disaster, as Jeremiah states)"
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "bear"
+},
+{
+"lemma": "עֵדוֹת",
+"gloss": "testimonies"
+}
+]
+},
+{
+"id": "Jer.44.24a",
+"ref": "Jer.44.24",
+"end": "Jer.44.25",
+"heb": "עָשֹׂה נַעֲשֶׂה אֶת־נְדָרֵינוּ … הָקֵים תָּקִימְנָה אֶת־נִדְרֵיכֶם וְעָשֹׂה תַעֲשֶׂינָה אֶת־נִדְרֵיכֶם",
+"gloss": "We will surely perform our vows … Surely fulfil your vows and surely perform your vows",
+"claim": "Jeremiah tells all the people and women that YHWH of hosts says they and their wives have spoken and acted to fulfil their vows to the queen of heaven, and ironically bids them keep and perform their vows.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "all Judah in Egypt, especially the women",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula quoting the people with ironic imperative"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"flag": {
+"reason": "Ironic sense of the imperatives in 44.25 is a reading of tone"
+},
+"keyTerms": [
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "קוּם",
+"gloss": "fulfil (hiphil)"
+}
+]
+},
+{
+"id": "Jer.44.26a",
+"ref": "Jer.44.26",
+"end": "Jer.44.27",
+"heb": "הִנְנִי נִשְׁבַּעְתִּי בִּשְׁמִי הַגָּדוֹל … אִם־יִהְיֶה עוֹד שְׁמִי נִקְרָא בְּפִי כָּל־אִישׁ יְהוּדָה",
+"gloss": "Behold, I have sworn by my great name … my name will no longer be called in the mouth of any man of Judah",
+"claim": "YHWH swears by His great name that His name will no longer be invoked by any Judean in Egypt saying 'as the Lord YHWH lives', for He watches over them for evil and not for good, and they will be consumed by sword and famine until they are ended.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "all Judah living in Egypt",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "divine oath formula with אִם negative oath"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"links": [
+{
+"ref": "Jer.1.12",
+"type": "formula",
+"note": "'שֹׁקֵד אֲנִי' — YHWH watching over His word",
+"to": [
+"Jer.1.11a"
+]
+},
+{
+"ref": "Jer.39.16",
+"type": "formula",
+"note": "'לְרָעָה וְלֹא לְטוֹבָה'",
+"to": [
+"Jer.39.15a"
+]
+},
+{
+"ref": "Jer.31.28",
+"type": "formula",
+"note": "'אֶשְׁקֹד עֲלֵיהֶם'",
+"to": [
+"Jer.31.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "שָׁקַד",
+"gloss": "watch"
+}
+]
+},
+{
+"id": "Jer.44.28a",
+"ref": "Jer.44.28",
+"end": "Jer.44.28",
+"heb": "וְיָדְעוּ כָּל־שְׁאֵרִית יְהוּדָה … דְּבַר־מִי יָקוּם מִמֶּנִּי וּמֵהֶם",
+"gloss": "and all the remnant of Judah … will know whose word will stand, mine or theirs",
+"claim": "YHWH declares that a small number escaping the sword will return from Egypt to Judah, and the whole remnant in Egypt will know whose word stands, His or theirs.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "all Judah living in Egypt",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "announcement with recognition formula"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "קוּם",
+"gloss": "stand"
+}
+]
+},
+{
+"id": "Jer.44.29a",
+"ref": "Jer.44.29",
+"end": "Jer.44.29",
+"heb": "וְזֹאת־לָכֶם הָאוֹת … לְמַעַן תֵּדְעוּ כִּי קוֹם יָקוּמוּ דְבָרַי עֲלֵיכֶם לְרָעָה",
+"gloss": "And this is the sign for you … so that you may know that my words will surely stand against you for evil",
+"claim": "YHWH declares that He gives them a sign that He will punish them in this place, so that they will know His words against them will surely stand for disaster.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "all Judah living in Egypt",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "sign announcement with 'נְאֻם־יְהוָה' and purpose clause"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדְעוּ כִּי קוֹם יָקוּמוּ דְבָרַי",
+"gloss": "so that you may know that my words will surely stand",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "קוּם",
+"gloss": "stand, be fulfilled"
+}
+]
+},
+{
+"id": "Jer.44.30a",
+"ref": "Jer.44.30",
+"end": "Jer.44.30",
+"heb": "הִנְנִי נֹתֵן אֶת־פַּרְעֹה חָפְרַע מֶלֶךְ־מִצְרַיִם בְּיַד אֹיְבָיו … כַּאֲשֶׁר נָתַתִּי אֶת־צִדְקִיָּהוּ",
+"gloss": "Behold, I am giving Pharaoh Hophra king of Egypt into the hand of his enemies … as I gave Zedekiah",
+"claim": "YHWH declares that He will give Pharaoh Hophra king of Egypt into the hand of his enemies who seek his life, as He gave Zedekiah king of Judah into the hand of Nebuchadrezzar.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "all Judah living in Egypt",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with comparative כַּאֲשֶׁר clause"
+},
+"setting": "Judeans living in Egypt (Migdol, Tahpanhes, Memphis, Pathros)",
+"links": [
+{
+"ref": "Jer.39.5",
+"type": "back_reference",
+"note": "Zedekiah given into the hand of Nebuchadrezzar",
+"to": [
+"Jer.39.4a"
+]
+}
+],
+"metaCandidate": "Herodotus 2.161-169 and the Elephantine stela of Amasis on the fall of Apries (Hophra)",
+"keyTerms": [
+{
+"lemma": "חָפְרַע",
+"gloss": "Hophra"
+},
+{
+"lemma": "נָתַן",
+"gloss": "give"
+}
+]
+},
+{
+"id": "Jer.45.1a",
+"ref": "Jer.45.1",
+"end": "Jer.45.1",
+"heb": "בְּכָתְבוֹ אֶת־הַדְּבָרִים הָאֵלֶּה עַל־סֵפֶר מִפִּי יִרְמְיָהוּ בַּשָּׁנָה הָרְבִעִית לִיהוֹיָקִים",
+"gloss": "when he wrote these words on a scroll from the mouth of Jeremiah in the fourth year of Jehoiakim",
+"claim": "The narrator introduces the word Jeremiah spoke to Baruch son of Neriah when Baruch wrote these words in a scroll at Jeremiah's dictation in the fourth year of Jehoiakim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "dated heading with infinitive construct clause"
+},
+"setting": "fourth year of Jehoiakim",
+"links": [
+{
+"ref": "Jer.36.1",
+"type": "back_reference",
+"note": "'בַּשָּׁנָה הָרְבִעִית לִיהוֹיָקִים'",
+"to": [
+"Jer.36.1a"
+]
+},
+{
+"ref": "Jer.36.4",
+"type": "back_reference",
+"note": "'וַיִּכְתֹּב בָּרוּךְ מִפִּי יִרְמְיָהוּ ... עַל־מְגִלַּת־סֵפֶר'",
+"to": [
+"Jer.36.4a"
+]
+}
+],
+"metaCandidate": "Bullae of 'Berekyahu son of Neriyahu the scribe' (provenance disputed)",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "scroll"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+}
+]
+},
+{
+"id": "Jer.45.2a",
+"ref": "Jer.45.2",
+"end": "Jer.45.3",
+"heb": "אָמַרְתָּ אוֹי־נָא לִי כִּי־יָסַף יְהוָה יָגוֹן עַל־מַכְאֹבִי",
+"gloss": "You said, Woe is me, for YHWH has added grief to my pain",
+"claim": "YHWH God of Israel addresses Baruch, quoting Baruch's complaint that YHWH has added sorrow to his pain and that he is weary with groaning and finds no rest.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Baruch",
+"evaluations": [
+{
+"evaluator": "Baruch",
+"of": "YHWH",
+"ref": "Jer.45.3",
+"note": "complains that YHWH has added grief to his pain"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula quoting the addressee's lament"
+},
+"setting": "fourth year of Jehoiakim",
+"keyTerms": [
+{
+"lemma": "יָגוֹן",
+"gloss": "grief"
+},
+{
+"lemma": "מַכְאֹב",
+"gloss": "pain"
+},
+{
+"lemma": "מְנוּחָה",
+"gloss": "rest"
+}
+]
+},
+{
+"id": "Jer.45.4a",
+"ref": "Jer.45.4",
+"end": "Jer.45.5",
+"heb": "הִנֵּה אֲשֶׁר־בָּנִיתִי אֲנִי הֹרֵס … וְאַתָּה תְּבַקֶּשׁ־לְךָ גְדֹלוֹת אַל־תְּבַקֵּשׁ",
+"gloss": "Behold, what I have built I am tearing down … and you, are you seeking great things for yourself? Do not seek them",
+"claim": "YHWH declares that He is tearing down what He built and uprooting what He planted, the whole land; Baruch should not seek great things for himself, for YHWH is bringing disaster on all flesh, but He will give Baruch his life as spoil in every place he goes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Baruch",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula, prohibition and promise with 'נְאֻם־יְהוָה'"
+},
+"setting": "fourth year of Jehoiakim",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי הִנְנִי מֵבִיא רָעָה עַל־כָּל־בָּשָׂר",
+"gloss": "for I am bringing evil on all flesh",
+"class": "causal",
+"who": "YHWH (reason Baruch should not seek great things)"
+}
+],
+"links": [
+{
+"ref": "Jer.1.10",
+"type": "formula",
+"note": "'לִנְתוֹשׁ ... וּלְהַאֲבִיד וְלַהֲרוֹס ... לִבְנוֹת וְלִנְטוֹעַ'",
+"to": [
+"Jer.1.9a"
+]
+},
+{
+"ref": "Jer.39.18",
+"type": "repetition",
+"note": "'וְהָיְתָה לְךָ נַפְשְׁךָ לְשָׁלָל'",
+"to": [
+"Jer.39.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הָרַס",
+"gloss": "tear down"
+},
+{
+"lemma": "נָתַשׁ",
+"gloss": "uproot"
+},
+{
+"lemma": "גְּדֹלוֹת",
+"gloss": "great things"
+}
+]
+},
+{
+"id": "Jer.46.1a",
+"ref": "Jer.46.1",
+"end": "Jer.46.1",
+"heb": "אֲשֶׁר הָיָה דְבַר־יְהוָה אֶל־יִרְמְיָהוּ הַנָּבִיא עַל־הַגּוֹיִם",
+"gloss": "That which came as the word of YHWH to Jeremiah the prophet concerning the nations",
+"claim": "The narrator introduces the collection of YHWH's words to Jeremiah the prophet concerning the nations.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "relative-clause heading 'אֲשֶׁר הָיָה דְבַר־יְהוָה'"
+},
+"setting": "oracles concerning the nations",
+"links": [
+{
+"ref": "Jer.1.5",
+"type": "callback",
+"note": "Jeremiah appointed 'נָבִיא לַגּוֹיִם'",
+"to": [
+"Jer.1.4a"
+]
+},
+{
+"ref": "Jer.25.13",
+"type": "back_reference",
+"note": "'אֲשֶׁר־נִבָּא יִרְמְיָהוּ עַל־כָּל־הַגּוֹיִם'",
+"to": [
+"Jer.25.12a"
+]
+}
+],
+"divergence": "In the LXX the oracles against the nations (MT 46-51) stand after 25.13 and in a different order. Flagged as unverified.",
+"flag": {
+"reason": "Placement and order differ in LXX"
+},
+"keyTerms": [
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Jer.46.2a",
+"ref": "Jer.46.2",
+"end": "Jer.46.2",
+"heb": "עַל־חֵיל פַּרְעֹה נְכוֹ מֶלֶךְ מִצְרַיִם אֲשֶׁר־הָיָה עַל־נְהַר־פְּרָת בְּכַרְכְּמִשׁ אֲשֶׁר הִכָּה נְבוּכַדְרֶאצַּר",
+"gloss": "concerning the army of Pharaoh Neco king of Egypt which was by the river Euphrates at Carchemish, which Nebuchadrezzar struck",
+"claim": "The narrator states that the oracle concerns Egypt, namely the army of Pharaoh Neco at Carchemish on the Euphrates, which Nebuchadrezzar king of Babylon defeated in the fourth year of Jehoiakim son of Josiah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "dated heading with relative clauses"
+},
+"setting": "Egypt's army at Carchemish on the Euphrates, fourth year of Jehoiakim",
+"metaCandidate": "Babylonian Chronicle ABC 5 (Battle of Carchemish 605); Carchemish excavations (Woolley)",
+"keyTerms": [
+{
+"lemma": "כַּרְכְּמִשׁ",
+"gloss": "Carchemish"
+},
+{
+"lemma": "נְכוֹ",
+"gloss": "Neco"
+}
+]
+},
+{
+"id": "Jer.46.3a",
+"ref": "Jer.46.3",
+"end": "Jer.46.6",
+"heb": "מַדּוּעַ רָאִיתִי הֵמָּה חַתִּים נְסֹגִים אָחוֹר … צָפוֹנָה עַל־יַד נְהַר־פְּרָת כָּשְׁלוּ וְנָפָלוּ",
+"gloss": "Why have I seen them terrified, turning back … in the north by the river Euphrates they stumbled and fell",
+"claim": "The poem summons Egypt's army to arm for battle, then YHWH declares He sees them dismayed and retreating, their warriors beaten and fleeing in terror, the swift and mighty unable to escape, stumbling and falling in the north by the Euphrates.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Egypt's army",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic parallelism; imperatives then question with 'נְאֻם־יְהוָה'"
+},
+"setting": "Egypt's army at Carchemish on the Euphrates, fourth year of Jehoiakim",
+"links": [
+{
+"ref": "Jer.6.25",
+"type": "formula",
+"note": "'מָגוֹר מִסָּבִיב'",
+"to": [
+"Jer.6.22a"
+]
+}
+],
+"ambiguity": "The voice of the imperatives in 46.3-4 is not identified.",
+"keyTerms": [
+{
+"lemma": "חַת",
+"gloss": "terrified"
+},
+{
+"lemma": "כָּשַׁל",
+"gloss": "stumble"
+},
+{
+"lemma": "מָגוֹר",
+"gloss": "terror"
+}
+]
+},
+{
+"id": "Jer.46.7a",
+"ref": "Jer.46.7",
+"end": "Jer.46.9",
+"heb": "מִי־זֶה כַּיְאֹר יַעֲלֶה … מִצְרַיִם כַּיְאֹר יַעֲלֶה … וַיֹּאמֶר אַעֲלֶה אֲכַסֶּה־אֶרֶץ",
+"gloss": "Who is this who rises like the Nile … Egypt rises like the Nile … and he said, I will rise, I will cover the earth",
+"claim": "The poem asks who rises like the Nile and answers that Egypt, rising like its flood, boasted it would cover the earth and destroy cities, and summons its horses, chariots and warriors of Cush, Put and Lud.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Egypt",
+"evaluations": [
+{
+"evaluator": "the poem",
+"of": "Egypt",
+"ref": "Jer.46.8",
+"note": "quotes Egypt's boast to cover the earth"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic question and answer with simile"
+},
+"setting": "Egypt's army at Carchemish on the Euphrates, fourth year of Jehoiakim",
+"metaCandidate": "Herodotus on Egyptian use of Carian and Ionian mercenaries; Libyan (Put) and Nubian (Cush) contingents",
+"keyTerms": [
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+},
+{
+"lemma": "כָּסָה",
+"gloss": "cover"
+}
+]
+},
+{
+"id": "Jer.46.10a",
+"ref": "Jer.46.10",
+"end": "Jer.46.10",
+"heb": "וְהַיּוֹם הַהוּא לַאדֹנָי יְהוִה צְבָאוֹת יוֹם נְקָמָה לְהִנָּקֵם מִצָּרָיו … כִּי זֶבַח לַאדֹנָי יְהוִה צְבָאוֹת",
+"gloss": "And that day belongs to the Lord YHWH of hosts, a day of vengeance to avenge Himself on His adversaries … for a sacrifice belongs to the Lord YHWH of hosts",
+"claim": "The poem declares that the day belongs to the Lord YHWH of hosts as a day of vengeance on His adversaries, when the sword will devour and drink its fill of their blood, for He holds a sacrifice in the north country by the Euphrates.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Egypt",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic nominal clauses with 'יוֹם' formula"
+},
+"setting": "Egypt's army at Carchemish on the Euphrates, fourth year of Jehoiakim",
+"purposes": [
+{
+"marker": "other",
+"heb": "יוֹם נְקָמָה לְהִנָּקֵם מִצָּרָיו",
+"gloss": "a day of vengeance to avenge Himself on His adversaries",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Isa.34.6",
+"type": "formula",
+"note": "'כִּי זֶבַח לַיהוָה' and the sword sated with blood",
+"to": [
+"Isa.34.5a"
+]
+},
+{
+"ref": "Zeph.1.7",
+"type": "formula",
+"note": "'כִּי־הֵכִין יְהוָה זֶבַח'",
+"to": [
+"Zeph.1.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נְקָמָה",
+"gloss": "vengeance"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "צַר",
+"gloss": "adversary"
+}
+]
+},
+{
+"id": "Jer.46.11a",
+"ref": "Jer.46.11",
+"end": "Jer.46.12",
+"heb": "עֲלִי גִלְעָד וּקְחִי צֳרִי בְּתוּלַת בַּת־מִצְרָיִם לַשָּׁוְא הרביתי רְפֻאוֹת",
+"gloss": "Go up to Gilead and take balm, virgin daughter of Egypt; in vain you have multiplied remedies",
+"claim": "The poem tells virgin daughter Egypt to seek balm in Gilead in vain, for there is no healing; the nations have heard her shame and her cry fills the earth, as warrior stumbled over warrior and both fell.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "daughter Egypt",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic imperatives with personification"
+},
+"setting": "Egypt's army at Carchemish on the Euphrates, fourth year of Jehoiakim",
+"links": [
+{
+"ref": "Jer.8.22",
+"type": "callback",
+"note": "'הַצֳרִי אֵין בְּגִלְעָד'",
+"to": [
+"Jer.8.21a"
+]
+}
+],
+"divergence": "Ketiv הרביתי, qere הִרְבֵּית (46.11). Flagged as unverified.",
+"flag": {
+"reason": "Ketiv/qere at 46.11 unverified"
+},
+"keyTerms": [
+{
+"lemma": "צֳרִי",
+"gloss": "balm"
+},
+{
+"lemma": "רְפֻאָה",
+"gloss": "remedy"
+},
+{
+"lemma": "קָלוֹן",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "Jer.46.13a",
+"ref": "Jer.46.13",
+"end": "Jer.46.13",
+"heb": "הַדָּבָר אֲשֶׁר דִּבֶּר יְהוָה אֶל־יִרְמְיָהוּ הַנָּבִיא לָבוֹא נְבוּכַדְרֶאצַּר מֶלֶךְ בָּבֶל לְהַכּוֹת אֶת־אֶרֶץ מִצְרָיִם",
+"gloss": "The word which YHWH spoke to Jeremiah the prophet about the coming of Nebuchadrezzar king of Babylon to strike the land of Egypt",
+"claim": "The narrator introduces YHWH's word to Jeremiah concerning Nebuchadrezzar's coming to strike the land of Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "'הַדָּבָר אֲשֶׁר דִּבֶּר יְהוָה' heading"
+},
+"setting": "Babylonian invasion of Egypt",
+"metaCandidate": "BM 33041 (Nebuchadnezzar's 37th year campaign against Egypt)",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Jer.46.14a",
+"ref": "Jer.46.14",
+"end": "Jer.46.17",
+"heb": "מַדּוּעַ נִסְחַף אַבִּירֶיךָ לֹא עָמַד כִּי יְהוָה הֲדָפוֹ … קָרְאוּ שָׁם פַּרְעֹה מֶלֶךְ־מִצְרַיִם שָׁאוֹן הֶעֱבִיר הַמּוֹעֵד",
+"gloss": "Why is your mighty one swept away? He did not stand, for YHWH thrust him down … They called there: Pharaoh king of Egypt is a noise; he let the appointed time pass",
+"claim": "The poem calls for proclamation in Migdol, Memphis and Tahpanhes to stand ready, since the sword devours around them; it asks why Egypt's mighty one is swept away and answers that YHWH thrust him down; the mercenaries say to return home before the oppressing sword, and name Pharaoh 'a noise that let the appointed time pass'.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Egypt",
+"evaluations": [
+{
+"evaluator": "the fleeing troops",
+"of": "Pharaoh king of Egypt",
+"ref": "Jer.46.17",
+"note": "'שָׁאוֹן הֶעֱבִיר הַמּוֹעֵד' (a noise who let the appointed time pass)"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic imperatives and question-answer"
+},
+"setting": "Babylonian invasion of Egypt",
+"divergence": "LXX 46.15 reads 'Why has Apis fled? Your chosen calf did not stand' (dividing נסחף as נס חף). Flagged as unverified.",
+"metaCandidate": "Apis bull cult at Memphis",
+"flag": {
+"reason": "Sense of נִסְחַף אַבִּירֶיךָ and of 46.17 uncertain"
+},
+"keyTerms": [
+{
+"lemma": "אַבִּיר",
+"gloss": "mighty one, bull"
+},
+{
+"lemma": "הָדַף",
+"gloss": "thrust"
+},
+{
+"lemma": "שָׁאוֹן",
+"gloss": "noise, tumult"
+}
+]
+},
+{
+"id": "Jer.46.18a",
+"ref": "Jer.46.18",
+"end": "Jer.46.19",
+"heb": "חַי־אָנִי נְאֻם־הַמֶּלֶךְ יְהוָה צְבָאוֹת שְׁמוֹ כִּי כְּתָבוֹר בֶּהָרִים וּכְכַרְמֶל בַּיָּם יָבוֹא",
+"gloss": "As I live, declares the King, YHWH of hosts is His name, as Tabor among the mountains and as Carmel by the sea he will come",
+"claim": "The King, whose name is YHWH of hosts, swears by His own life that one will come like Tabor among the mountains and Carmel by the sea, and tells daughter Egypt to prepare baggage for exile, for Memphis will become a desolation without inhabitant.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "daughter Egypt",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "divine oath formula 'חַי־אָנִי' with royal title"
+},
+"setting": "Babylonian invasion of Egypt",
+"links": [
+{
+"ref": "Jer.48.15",
+"type": "formula",
+"note": "'נְאֻם־הַמֶּלֶךְ יְהוָה צְבָאוֹת שְׁמוֹ'",
+"to": [
+"Jer.48.14a"
+]
+},
+{
+"ref": "Jer.51.57",
+"type": "formula",
+"note": "'נְאֻם־הַמֶּלֶךְ יְהוָה צְבָאוֹת שְׁמוֹ'",
+"to": [
+"Jer.51.54a"
+]
+}
+],
+"ambiguity": "The subject of 'יָבוֹא' (46.18) is not named.",
+"keyTerms": [
+{
+"lemma": "חַי",
+"gloss": "living"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "גּוֹלָה",
+"gloss": "exile"
+}
+]
+},
+{
+"id": "Jer.46.20a",
+"ref": "Jer.46.20",
+"end": "Jer.46.24",
+"heb": "כָּרְתוּ יַעְרָהּ נְאֻם־יְהוָה כִּי לֹא יֵחָקֵר כִּי רַבּוּ מֵאַרְבֶּה וְאֵין לָהֶם מִסְפָּר",
+"gloss": "They have cut down her forest, declares YHWH, though it be unsearchable, for they are more numerous than locusts and have no number",
+"claim": "The poem depicts Egypt as a beautiful heifer stung from the north, her mercenaries like fattened calves fleeing on their day of calamity, her voice like a serpent's as invaders come with axes like woodcutters; YHWH declares they cut her forest, being more than locusts, and daughter Egypt is shamed and handed to a people of the north.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Egypt",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic metaphor sequence with 'נְאֻם־יְהוָה'"
+},
+"setting": "Babylonian invasion of Egypt",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי רַבּוּ מֵאַרְבֶּה",
+"note": "Comparative: the invaders are said to be more numerous than locusts."
+},
+"flag": {
+"reason": "Meaning of the hapax קֶרֶץ (46.20) uncertain"
+},
+"keyTerms": [
+{
+"lemma": "עֶגְלָה",
+"gloss": "heifer"
+},
+{
+"lemma": "קֶרֶץ",
+"gloss": "gadfly, nipper"
+},
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+}
+]
+},
+{
+"id": "Jer.46.25a",
+"ref": "Jer.46.25",
+"end": "Jer.46.26",
+"heb": "הִנְנִי פוֹקֵד אֶל־אָמוֹן מִנֹּא וְעַל־פַּרְעֹה וְעַל־מִצְרַיִם וְעַל־אֱלֹהֶיהָ … וְאַחֲרֵי־כֵן תִּשְׁכֹּן כִּימֵי־קֶדֶם",
+"gloss": "Behold, I am punishing Amon of No, and Pharaoh and Egypt and her gods … and afterwards she will dwell as in days of old",
+"claim": "YHWH of hosts declares He will punish Amon of Thebes, Pharaoh, Egypt, her gods and kings, and those who trust in him, giving them to Nebuchadrezzar and his servants, and afterward Egypt will be inhabited as in former days.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Egypt",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula and announcement"
+},
+"setting": "Babylonian invasion of Egypt",
+"links": [
+{
+"ref": "Nah.3.8",
+"type": "callback",
+"note": "'נֹא אָמוֹן' (Thebes of Amon)",
+"to": [
+"Nah.3.8a"
+]
+}
+],
+"divergence": "46.26 is absent from the LXX. Flagged as unverified.",
+"metaCandidate": "Karnak temple of Amun at Thebes",
+"flag": {
+"reason": "LXX minus at 46.26 unverified"
+},
+"keyTerms": [
+{
+"lemma": "אָמוֹן",
+"gloss": "Amon"
+},
+{
+"lemma": "נֹא",
+"gloss": "No (Thebes)"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "punish"
+}
+]
+},
+{
+"id": "Jer.46.27a",
+"ref": "Jer.46.27",
+"end": "Jer.46.28",
+"heb": "וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב … כִּי אִתְּךָ אָנִי … וְאֹתְךָ לֹא־אֶעֱשֶׂה כָלָה וְיִסַּרְתִּיךָ לַמִּשְׁפָּט",
+"gloss": "But you, do not fear, my servant Jacob … for I am with you … but you I will not make an end of; I will discipline you justly",
+"claim": "YHWH tells His servant Jacob not to fear, for He will save him and his offspring from afar and the land of captivity, Jacob will return to rest undisturbed; YHWH is with him, will make an end of the nations to which He drove him but not of Jacob, whom He will discipline in measure and not leave unpunished.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Jacob/Israel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jacob",
+"ref": "Jer.46.27",
+"note": "'עַבְדִּי יַעֲקֹב' (my servant Jacob)"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "salvation oracle with 'אַל־תִּירָא' formula"
+},
+"setting": "Israel in exile, among the nations",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אִתְּךָ אָנִי",
+"gloss": "for I am with you",
+"class": "causal",
+"who": "YHWH (ground of the command not to fear)"
+}
+],
+"links": [
+{
+"ref": "Jer.30.10",
+"type": "repetition",
+"note": "'וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב ... וְאַל־תֵּחַת יִשְׂרָאֵל'",
+"to": [
+"Jer.30.10a"
+]
+},
+{
+"ref": "Jer.30.11",
+"type": "repetition",
+"note": "'כִּי אֶעֱשֶׂה כָלָה בְּכָל־הַגּוֹיִם ... וְיִסַּרְתִּיךָ לַמִּשְׁפָּט וְנַקֵּה לֹא אֲנַקֶּךָּ'",
+"to": [
+"Jer.30.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+},
+{
+"lemma": "יָסַר",
+"gloss": "discipline"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "full end"
+},
+{
+"lemma": "נָקָה",
+"gloss": "leave unpunished"
+}
+]
+},
+{
+"id": "Jer.47.1a",
+"ref": "Jer.47.1",
+"end": "Jer.47.1",
+"heb": "אֲשֶׁר הָיָה דְבַר־יְהוָה אֶל־יִרְמְיָהוּ הַנָּבִיא אֶל־פְּלִשְׁתִּים בְּטֶרֶם יַכֶּה פַרְעֹה אֶת־עַזָּה",
+"gloss": "That which came as the word of YHWH to Jeremiah the prophet concerning the Philistines before Pharaoh struck Gaza",
+"claim": "The narrator introduces YHWH's word to Jeremiah concerning the Philistines, dated before Pharaoh struck Gaza.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "dated heading"
+},
+"setting": "before Pharaoh's attack on Gaza",
+"metaCandidate": "Herodotus 2.159 (Necho took Kadytis); Babylonian Chronicle on Ashkelon 604; Adon papyrus",
+"keyTerms": [
+{
+"lemma": "פְּלִשְׁתִּים",
+"gloss": "Philistines"
+},
+{
+"lemma": "עַזָּה",
+"gloss": "Gaza"
+}
+]
+},
+{
+"id": "Jer.47.2a",
+"ref": "Jer.47.2",
+"end": "Jer.47.4",
+"heb": "הִנֵּה־מַיִם עֹלִים מִצָּפוֹן … כִּי־שֹׁדֵד יְהוָה אֶת־פְּלִשְׁתִּים שְׁאֵרִית אִי כַפְתּוֹר",
+"gloss": "Behold, waters are rising from the north … for YHWH is destroying the Philistines, the remnant of the coastland of Caphtor",
+"claim": "YHWH declares that waters rising from the north will become an overflowing torrent sweeping the land and cities; at the thunder of horses and chariots fathers will not turn to their children for weak hands, for the day has come to destroy the Philistines and cut off every helper from Tyre and Sidon, since YHWH is destroying the Philistines, the remnant of Caphtor.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "the Philistines",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with poetic imagery"
+},
+"setting": "Philistia",
+"links": [
+{
+"ref": "Amos.9.7",
+"type": "callback",
+"note": "'וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר'",
+"to": [
+"Amos.9.7a"
+]
+}
+],
+"metaCandidate": "Ashkelon destruction layer (604); Tyre and Sidon under Babylonian siege",
+"keyTerms": [
+{
+"lemma": "שָׁטַף",
+"gloss": "overflow"
+},
+{
+"lemma": "שָׁדַד",
+"gloss": "destroy"
+},
+{
+"lemma": "כַּפְתּוֹר",
+"gloss": "Caphtor"
+}
+]
+},
+{
+"id": "Jer.47.5a",
+"ref": "Jer.47.5",
+"end": "Jer.47.7",
+"heb": "הוֹי חֶרֶב לַיהוָה עַד־אָנָה לֹא תִשְׁקֹטִי … וַיהוָה צִוָּה־לָהּ אֶל־אַשְׁקְלוֹן",
+"gloss": "Ah, sword of YHWH, how long will you not be quiet … when YHWH has commanded it against Ashkelon",
+"claim": "The poem says baldness has come on Gaza and Ashkelon is silenced; it asks the sword of YHWH how long it will not rest, and answers that it cannot be quiet since YHWH has commanded it against Ashkelon and the seacoast.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the sword of YHWH; Philistine cities",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "lament",
+"criterion": "apostrophe to the sword with rhetorical questions"
+},
+"setting": "Philistia (Gaza, Ashkelon)",
+"divergence": "LXX 47.5 reads 'remnant of the Anakim' for 'שְׁאֵרִית עִמְקָם'. Flagged as unverified.",
+"flag": {
+"reason": "Reading 'עִמְקָם' (47.5) uncertain"
+},
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "שָׁקַט",
+"gloss": "be quiet"
+},
+{
+"lemma": "קָרְחָה",
+"gloss": "baldness"
+}
+]
+},
+{
+"id": "Jer.48.1a",
+"ref": "Jer.48.1",
+"end": "Jer.48.2",
+"heb": "הוֹי אֶל־נְבוֹ כִּי שֻׁדָּדָה הֹבִישָׁה נִלְכְּדָה קִרְיָתָיִם … בְּחֶשְׁבּוֹן חָשְׁבוּ עָלֶיהָ רָעָה",
+"gloss": "Woe to Nebo, for it is devastated; Kiriathaim is shamed, captured … in Heshbon they devised evil against her",
+"claim": "YHWH of hosts declares woe to Nebo, devastated, and to Kiriathaim, shamed and captured; Moab's praise is no more, in Heshbon they plotted to cut her off from being a nation, and Madmen will be silenced with the sword pursuing.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Moab",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "'הוֹי' with messenger formula; wordplay חֶשְׁבּוֹן/חָשְׁבוּ, מַדְמֵן/תִּדֹּמִּי"
+},
+"setting": "oracle concerning Moab",
+"metaCandidate": "Mesha Stele (Nebo, Kiriathaim, Heshbon region place names)",
+"keyTerms": [
+{
+"lemma": "שָׁדַד",
+"gloss": "devastate"
+},
+{
+"lemma": "בּוֹשׁ",
+"gloss": "be shamed"
+},
+{
+"lemma": "חָשַׁב",
+"gloss": "devise"
+}
+]
+},
+{
+"id": "Jer.48.3a",
+"ref": "Jer.48.3",
+"end": "Jer.48.6",
+"heb": "קוֹל צְעָקָה מֵחֹרוֹנָיִם שֹׁד וָשֶׁבֶר גָּדוֹל נִשְׁבְּרָה מוֹאָב",
+"gloss": "A sound of crying from Horonaim: devastation and great breaking; Moab is broken",
+"claim": "The poem reports a cry from Horonaim of devastation and great destruction, Moab broken, weeping on the ascent of Luhith and cries of destruction on the descent of Horonaim, and bids the people flee and save their lives like a juniper in the wilderness.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Moab",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "lament",
+"criterion": "poetic parallelism with cries and imperatives"
+},
+"setting": "oracle concerning Moab",
+"links": [
+{
+"ref": "Isa.15.5",
+"type": "repetition",
+"note": "'מַעֲלֵה הַלּוּחִית בִּבְכִי יַעֲלֶה ... דֶּרֶךְ חוֹרֹנַיִם זַעֲקַת־שֶׁבֶר'",
+"to": [
+"Isa.15.5a"
+]
+}
+],
+"divergence": "Ketiv צעוריה, qere צְעִירֶיהָ (48.4); ketiv הלחות, qere הַלּוּחִית (48.5). Flagged as unverified.",
+"metaCandidate": "Mesha Stele (Horonen)",
+"flag": {
+"reason": "Ketiv/qere at 48.4-5 unverified; sense of עֲרוֹעֵר (48.6) uncertain"
+},
+"keyTerms": [
+{
+"lemma": "צְעָקָה",
+"gloss": "cry"
+},
+{
+"lemma": "שֶׁבֶר",
+"gloss": "breaking"
+},
+{
+"lemma": "עֲרוֹעֵר",
+"gloss": "juniper / Aroer"
+}
+]
+},
+{
+"id": "Jer.48.7a",
+"ref": "Jer.48.7",
+"end": "Jer.48.7",
+"heb": "כִּי יַעַן בִּטְחֵךְ בְּמַעֲשַׂיִךְ וּבְאוֹצְרוֹתַיִךְ גַּם־אַתְּ תִּלָּכֵדִי וְיָצָא כמיש בַּגּוֹלָה",
+"gloss": "For because you trusted in your works and in your treasures, you too will be captured, and Chemosh will go out into exile",
+"claim": "The poem declares that because Moab trusted in its works and treasures it too will be captured, and Chemosh will go into exile with his priests and officials.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Moab",
+"evaluations": [
+{
+"evaluator": "the oracle",
+"of": "Moab",
+"ref": "Jer.48.7",
+"note": "trusted in its works and treasures"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "causal יַעַן clause with announcement"
+},
+"setting": "oracle concerning Moab",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן בִּטְחֵךְ בְּמַעֲשַׂיִךְ וּבְאוֹצְרוֹתַיִךְ",
+"gloss": "because you trusted in your works and treasures",
+"class": "causal",
+"who": "YHWH (ground of Moab's capture)"
+}
+],
+"links": [
+{
+"ref": "Jer.49.3",
+"type": "repetition",
+"note": "'בַּגּוֹלָה יֵלֵךְ כֹּהֲנָיו וְשָׂרָיו יַחְדָּיו'",
+"to": [
+"Jer.49.3a"
+]
+},
+{
+"ref": "Amos.1.15",
+"type": "formula",
+"note": "'וְהָלַךְ מַלְכָּם בַּגּוֹלָה הוּא וְשָׂרָיו יַחְדָּו'",
+"to": [
+"Amos.1.13a"
+]
+}
+],
+"divergence": "Ketiv כמיש, qere כְּמוֹשׁ; ketiv יחד, qere יַחְדָּו (48.7). LXX 'works' as 'strongholds'. Flagged as unverified.",
+"metaCandidate": "Mesha Stele (Chemosh as Moab's god)",
+"flag": {
+"reason": "Ketiv/qere at 48.7 unverified"
+},
+"keyTerms": [
+{
+"lemma": "בָּטַח",
+"gloss": "trust"
+},
+{
+"lemma": "אוֹצָר",
+"gloss": "treasure"
+},
+{
+"lemma": "כְּמוֹשׁ",
+"gloss": "Chemosh"
+}
+]
+},
+{
+"id": "Jer.48.8a",
+"ref": "Jer.48.8",
+"end": "Jer.48.9",
+"heb": "וְיָבֹא שֹׁדֵד אֶל־כָּל־עִיר וְעִיר לֹא תִמָּלֵט … אֲשֶׁר אָמַר יְהוָה",
+"gloss": "And the destroyer will come to every city, and no city will escape … as YHWH has said",
+"claim": "The poem declares that the destroyer will come to every city, the valley will perish and the plain be destroyed, as YHWH has said, and calls for wings for Moab, whose cities will become desolate without inhabitant.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "Moab",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "oracle",
+"criterion": "poetic announcement with citation formula 'אֲשֶׁר אָמַר יְהוָה'"
+},
+"setting": "oracle concerning Moab",
+"flag": {
+"reason": "Meaning of צִיץ (48.9) uncertain (wings, salt, or grave marker)"
+},
+"keyTerms": [
+{
+"lemma": "שֹׁדֵד",
+"gloss": "destroyer"
+},
+{
+"lemma": "צִיץ",
+"gloss": "wing / salt?"
+},
+{
+"lemma": "שַׁמָּה",
+"gloss": "desolation"
+}
+]
+},
+{
+"id": "Jer.48.10a",
+"ref": "Jer.48.10",
+"end": "Jer.48.10",
+"heb": "אָרוּר עֹשֶׂה מְלֶאכֶת יְהוָה רְמִיָּה וְאָרוּר מֹנֵעַ חַרְבּוֹ מִדָּם",
+"gloss": "Cursed is the one who does the work of YHWH deceitfully, and cursed is the one who withholds his sword from blood",
+"claim": "The oracle pronounces cursed whoever does YHWH's work negligently and whoever keeps his sword from blood.",
+"speaker": {
+"type": "prophet",
+"name": "Jeremiah",
+"mediator": null
+},
+"addressee": "the agents of judgment on Moab",
+"evaluations": [
+{
+"evaluator": "the oracle",
+"of": "whoever does YHWH's work deceitfully",
+"ref": "Jer.48.10",
+"note": "'אָרוּר'"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "curse formula",
+"criterion": "paired 'אָרוּר' participial curses"
+},
+"setting": "oracle concerning Moab",
+"keyTerms": [
+{
+"lemma": "אָרוּר",
+"gloss": "cursed"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+},
+{
+"lemma": "רְמִיָּה",
+"gloss": "slackness, deceit"
+}
+]
+},
+{
+"id": "Jer.48.11a",
+"ref": "Jer.48.11",
+"end": "Jer.48.13",
+"heb": "שַׁאֲנַן מוֹאָב מִנְּעוּרָיו וְשֹׁקֵט הוּא אֶל־שְׁמָרָיו … וּבֹשׁ מוֹאָב מִכְּמוֹשׁ כַּאֲשֶׁר־בֹּשׁוּ בֵּית יִשְׂרָאֵל מִבֵּית אֵל מִבְטֶחָם",
+"gloss": "Moab has been at ease from his youth and settled on his lees … and Moab will be ashamed of Chemosh as the house of Israel was ashamed of Bethel their trust",
+"claim": "YHWH declares that Moab, at ease since youth like wine settled on its lees and never poured from vessel to vessel nor gone into exile, keeps its taste; therefore He will send pourers who will empty and smash his vessels, and Moab will be ashamed of Chemosh as Israel was ashamed of Bethel, its trust.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Moab",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Moab",
+"ref": "Jer.48.11",
+"note": "'שַׁאֲנַן ... מִנְּעוּרָיו' — complacent since youth"
+},
+{
+"evaluator": "YHWH",
+"of": "the house of Israel",
+"ref": "Jer.48.13",
+"note": "was put to shame by Bethel, its trust"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "extended wine metaphor; 'לָכֵן הִנֵּה־יָמִים בָּאִים נְאֻם־יְהוָה'"
+},
+"setting": "oracle concerning Moab",
+"links": [
+{
+"ref": "Zeph.1.12",
+"type": "formula",
+"note": "'הַקֹּפְאִים עַל־שִׁמְרֵיהֶם'",
+"to": [
+"Zeph.1.12a"
+]
+},
+{
+"ref": "Amos.5.5",
+"type": "callback",
+"note": "'וּבֵית־אֵל יִהְיֶה לְאָוֶן'",
+"to": [
+"Amos.5.4a"
+]
+}
+],
+"ambiguity": "'בֵּית אֵל' may name the place Bethel or a deity Bethel.",
+"keyTerms": [
+{
+"lemma": "שְׁמָרִים",
+"gloss": "lees"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "vessel"
+},
+{
+"lemma": "מִבְטָח",
+"gloss": "object of trust"
+}
+]
+},
+{
+"id": "Jer.48.14a",
+"ref": "Jer.48.14",
+"end": "Jer.48.15",
+"heb": "אֵיךְ תֹּאמְרוּ גִּבּוֹרִים אֲנָחְנוּ … וּמִבְחַר בַּחוּרָיו יָרְדוּ לַטָּבַח נְאֻם־הַמֶּלֶךְ יְהוָה צְבָאוֹת שְׁמוֹ",
+"gloss": "How can you say, We are warriors … and the choicest of his young men have gone down to the slaughter, declares the King, YHWH of hosts is His name",
+"claim": "The King, whose name is YHWH of hosts, asks how Moab can claim to be warriors, and declares Moab devastated, its cities gone up in smoke and the choicest of its young men gone down to the slaughter.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Jeremiah"
+},
+"addressee": "Moab",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "rhetorical question with royal 'נְאֻם' formula"
+},
+"setting": "oracle concerning Moab",
+"priority": {
+"kind": "ranking",
+"heb": "וּמִבְחַר בַּחוּרָיו",
+"note": "Superlative construct: the choicest of Moab's young men."
+},
+"links": [
+{
+"ref": "Jer.46.18",
+"type": "formula",
+"note": "'נְאֻם־הַמֶּלֶךְ יְהוָה צְבָאוֹת שְׁמוֹ'",
+"to": [
+"Jer.46.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גִּבּוֹר",
+"gloss": "warrior"
+},
+{
+"lemma": "מִבְחָר",
+"gloss": "choicest"
+},
+{
+"lemma": "טֶבַח",
+"gloss": "slaughter"
+}
+]
+}
+]

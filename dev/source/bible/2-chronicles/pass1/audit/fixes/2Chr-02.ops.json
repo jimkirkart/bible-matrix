@@ -1,0 +1,135 @@
+{
+ "unit": "2Chr-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Chr.21.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "כִּי־הוּא הַבְּכוֹר states birth order as the reason for the gift of the kingdom; birth order is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.21.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "קְטֹן בָּנָיו ('the youngest of his sons') states birth order; it is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.22.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "בְנוֹ הַקָּטֹן and הָרִאשֹׁנִים state birth order (youngest, elder sons); birth order is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.15.8a",
+   "field": "divergence",
+   "value": "The Hebrew reads וְהַנְּבוּאָה עֹדֵד הַנָּבִיא ('the prophecy, Oded the prophet'), though the speaker in 15:1 is Azariah son of Oded. The Septuagint in Swete's edition likewise names only the prophet ('τὴν προφητείαν Ἀδὰδ τοῦ προφήτου'); readings of other versions are not checked here.",
+   "reason": "Swete's Septuagint at 2Chr 15:8 reads τὴν προφητείαν Ἀδὰδ τοῦ προφήτου and does not add 'Azariah son of Oded'; the former statement that the LXX reads Azariah was not borne out, and the Vulgate claim was unverified recall."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.25.23a",
+   "ref": "2Kgs.14.13",
+   "note": "Parallels 2Kgs 14:13 ('וַיִּפְרֹץ בְּחוֹמַת יְרוּשָׁלִַם בְּשַׁעַר אֶפְרַיִם עַד־שַׁעַר הַפִּנָּה אַרְבַּע מֵאוֹת אַמָּה'), where Chronicles has 'מִשַּׁעַר אֶפְרַיִם עַד־שַׁעַר הַפּוֹנֶה'.",
+   "reason": "The note presented the Chronicles wording (מִשַּׁעַר … הַפִּנָּה) as shared, but 2Kgs 14:13 reads בְּשַׁעַר אֶפְרַיִם … שַׁעַר הַפִּנָּה and Chronicles שַׁעַר הַפּוֹנֶה; the note now quotes Kings verbatim and records the Chronicles forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.21.5a",
+   "ref": "1Chr.17.12",
+   "reason": "2Chr 21:7 speaks of הַבְּרִית and נִיר; 1Chr 17:12 shares neither word, and the link rested on theme; the textually visible parallels (2Kgs 8:19, 1Kgs 11:36) remain."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.23.18a",
+   "ref": "Num.28.2",
+   "reason": "2Chr 23:18 cites 'the torah of Moses' without naming a passage, and Num 28:2 shares no wording with it; the choice of Num 28 was the analyst's, as the entry's ambiguity field concedes."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.23.18a",
+   "ref": "1Chr.24.3",
+   "note": "David's division of the priests: shared root, 'וַיֶּחָלְקֵם דָּוִיד' (1Chr 24:3) and 'אֲשֶׁר חָלַק דָּוִיד' (2Chr 23:18).",
+   "reason": "The note quoted only the target form; the link rests on a shared root, so both forms are now quoted and the basis stated."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.23.18a",
+   "ref": "2Kgs.11.19",
+   "note": "Parallels 2Kgs 11:19 ('וַיִּקַּח אֶת־שָׂרֵי הַמֵּאוֹת … וְאֵת כָּל־עַם הָאָרֶץ … אֶת־הַמֶּלֶךְ מִבֵּית יְהוָה'); Kings seats him 'עַל־כִּסֵּא הַמְּלָכִים', Chronicles 'עַל כִּסֵּא הַמַּמְלָכָה' (23:20).",
+   "reason": "The note quoted no shared wording; it now quotes the shared wording verbatim and the differing throne formula."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.24.21a",
+   "ref": "Matt.23.35",
+   "reason": "Matt 23:35 names Ζαχαρίου υἱοῦ Βαραχίου, killed between the sanctuary and the altar, while 2Chr 24:20-22 has Zechariah son of Jehoiada stoned in the court; the Gospel's own wording gives a different father, so the identification is an assumption the texts do not draw."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.24.21a",
+   "ref": "Luke.11.51",
+   "note": "Luke names 'Ζαχαρίου τοῦ ἀπολομένου μεταξὺ τοῦ θυσιαστηρίου καὶ τοῦ οἴκου' and says 'ἐκζητηθήσεται'; Chronicles has Zechariah killed 'בַּחֲצַר בֵּית יְהוָה' saying 'יֵרֶא יְהוָה וְיִדְרֹשׁ'. Luke gives no patronymic, so the identification is not stated by either text.",
+   "reason": "The former note did not state the basis of the link; it now quotes the shared name, place and the call for requital in both passages and discloses that the identification is not stated."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.24.21a",
+   "field": "flag",
+   "value": {
+    "reason": "The identification of Luke's Zechariah (Luke 11:51) with Zechariah son of Jehoiada is not stated in either text."
+   },
+   "reason": "The remaining link rests on a name and a place of death, so the uncertainty of the identification is flagged."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.24.12a",
+   "ref": "2Kgs.12.14",
+   "note": "Kings states that no vessels were made from the money ('לֹא יֵעָשֶׂה בֵּית יְהוָה … כָּל־כְּלִי זָהָב וּכְלִי־כָסֶף'); Chronicles states that vessels were made ('וּכְלֵי זָהָב וָכָסֶף', 24:14).",
+   "reason": "The note quoted כְּלֵי זָהָב וּכְלֵי־כָסֶף, which stands in neither passage (2Kgs 12:14 has כָּל־כְּלִי זָהָב וּכְלִי־כָסֶף; 2Chr 24:14 has וּכְלֵי זָהָב וָכָסֶף); both are now quoted verbatim."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.24.6",
+   "finding": "ENG 'and unto him' omits 'said'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.18.23",
+   "finding": "ENG 'check' for 'cheek'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.18.28",
+   "finding": "ENG 'the kind of Judah' for 'the king of Judah'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.25.1a",
+   "ref": "2Kgs.14.2",
+   "note": "Shares 'בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה' and 'וְעֶשְׂרִים וָתֵשַׁע שָׁנָה מָלַךְ בִּירוּשָׁלִָם'; the mother's name stands in Kings as the ketiv 'יהועדין', in Chronicles as 'יְהוֹעַדָּן' (25:1).",
+   "reason": "The note quoted יְהוֹעַדָּן as Kings' wording, but 2Kgs 14:2 has the consonantal ketiv יהועדין; the note now quotes each passage as printed."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.18.28a",
+   "ref": "2Chr.18.2",
+   "note": "Shared root: 'וַיְסִיתֵהוּ' (Ahab incited Jehoshaphat, 18:2) and 'וַיְסִיתֵם אֱלֹהִים' (God drew the attackers away from him, 18:31).",
+   "reason": "The note cited the bare root letters, which stand in neither verse as a word; it now quotes the actual forms in both verses and states that the link rests on the shared root."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.20.20a",
+   "ref": "Isa.7.9",
+   "note": "Shared root in the same wordplay: 'הַאֲמִינוּ בַּיהוָה אֱלֹהֵיכֶם וְתֵאָמֵנוּ' (2Chr 20:20) and 'אִם לֹא תַאֲמִינוּ כִּי לֹא תֵאָמֵנוּ' (Isa 7:9).",
+   "reason": "The note cited the bare root letters; it now quotes the forms in both passages, which share the root and the identical form תֵאָמֵנוּ."
+  }
+ ],
+ "unitemised": []
+}

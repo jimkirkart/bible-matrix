@@ -1,0 +1,148 @@
+{
+ "unit": "Ezra-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Ezra.1.1a",
+   "ref": "Jer.29.10",
+   "note": "the text names a fulfilled 'דְּבַר־יְהוָה מִפִּי יִרְמְיָה'; Jer 29:10 ('אֶפְקֹד אֶתְכֶם ... לְהָשִׁיב אֶתְכֶם') is one such word; the specific verse is not named",
+   "reason": "The note quoted לִפְקֹד, but Jer 29.10 reads אֶפְקֹד; the quotation now matches the target verse."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezra.2.43a",
+   "ref": "1Kgs.9.21",
+   "reason": "1 Kgs 9.21 has לְמַס־עֹבֵד, not עַבְדֵי שְׁלֹמֹה; the link rests on the root עבד and a historical inference that the levy lies behind the designation, which the text does not draw, and is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Ezra.3.7a",
+   "ref": "1Kgs.5.20",
+   "note": "cedars from Lebanon cut with Sidonian skill for the house: 'אֲרָזִים מִן־הַלְּבָנוֹן ... כַּצִּדֹנִים' (1 Kgs 5:20) and 'עֲצֵי אֲרָזִים מִן־הַלְּבָנוֹן ... לַצִּדֹנִים' (Ezra 3:7)",
+   "reason": "The note quoted עֲצֵי אֲרָזִים, which stands in 1 Kgs 5.22 rather than 5.20, and payment in provisions, which 1 Kgs 5.20 does not mention; the note now quotes wording found in the cited verse."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezra.4.1a",
+   "ref": "2Kgs.17.24",
+   "reason": "2 Kgs 17.24 names neither Esarhaddon nor sacrifice, and the quoted אֶת־יְהוָה הָיוּ יְרֵאִים stands in 17.33; the link rests on the theme of Assyrian resettlement and is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Ezra.5.11a",
+   "ref": "2Kgs.25.9",
+   "note": "the destruction of the house: 'וַיִּשְׂרֹף אֶת־בֵּית־יְהוָה' (2 Kgs 25:9), carried out by Nebuzaradan in Nebuchadnezzar's nineteenth year (25:8); Ezra 5:12 attributes it to Nebuchadnezzar ('וּבַיְתָה דְנָה סַתְרֵהּ')",
+   "reason": "The note said Nebuchadnezzar burned the house, but 2 Kgs 25.8-9 names Nebuzaradan as the agent; the note now states what each text says."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.5.11a",
+   "finding": "metaCandidate says the Babylonian Chronicle covers 586 BC, but the surviving chronicle breaks off before then.",
+   "reason": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread to be corrected or marked unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.6.3a",
+   "finding": "Doubtful link Ezra.6.3a -> 1Kgs.6.2 quoting 'שְׁלֹשָׁה טוּרֵי גָזִית וְטוּר כְּרֻתֹת'.",
+   "reason": "The link has already been removed by the major-finding correction recorded on the entry; no further change is needed."
+  },
+  {
+   "op": "renote",
+   "id": "Ezra.6.16a",
+   "ref": "1Kgs.8.63",
+   "note": "dedication of the house with sacrifices: Aramaic 'חֲנֻכַּת בֵּית־אֱלָהָא' (Ezra 6:16) and Hebrew 'וַיַּחְנְכוּ אֶת־בֵּית יְהוָה' (1 Kgs 8:63), shared root חנך",
+   "reason": "The note quoted the noun חֲנֻכַּת, which does not stand in 1 Kgs 8.63; the target has the verb וַיַּחְנְכוּ, so the note now quotes both forms and names the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.7.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַכֹּהֵן הָרֹאשׁ is a title of Aaron and states no comparison; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.8.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "אִדּוֹ הָרֹאשׁ is a title of Iddo and states no comparison; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.8.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "אַחֲרֹנִים is a sequence word, as the entry's own note says, and states no ranking of worth; no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.8.1a",
+   "field": "divergence",
+   "value": "Masoretic ketiv/qere: 8:14 וזבוד (K) / וְזַכּוּר (Q). In 8:3 1 Esdras 8:29 attaches 'of the sons of Shecaniah' to Hattush of the preceding verse; in 8:5 the LXX and 1 Esdras 8:32 read a family name (Zattu) before Shecaniah, which the MT lacks.",
+   "reason": "The divergence placed 'מִבְּנֵי זַתּוּא' in Ezra 8.5, where the MT does not have it, and did not say which witness reads what; the wording now distinguishes the MT from the versions."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.8.1a",
+   "field": "flag",
+   "value": {
+    "reason": "8:3 and 8:5 appear to lack a family name or have one displaced. The readings of 1 Esdras and the LXX are recorded from the analyst's knowledge and are unverified at this stage."
+   },
+   "reason": "The flag now names the versional readings as unverified, since they were restated without access to an edition."
+  },
+  {
+   "op": "set",
+   "id": "Ezra.7.7a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי בְּאֶחָד לַחֹדֶשׁ הָרִאשׁוֹן הוּא יְסֻד הַמַּעֲלָה",
+     "gloss": "for on the first of the first month was the beginning of the ascent",
+     "class": "causal",
+     "who": "Ezra"
+    }
+   ],
+   "reason": "The gloss rendered יְסֻד as a finite verb; as pointed it is a noun ('beginning, foundation'), so the gloss now follows the pointed text."
+  },
+  {
+   "op": "renote",
+   "id": "Ezra.9.11a",
+   "ref": "Deut.23.7",
+   "note": "near-verbatim: Ezra 9:12 'וְלֹא־תִדְרְשׁוּ שְׁלֹמָם וְטוֹבָתָם עַד־עוֹלָם' against Deut 23:7 'לֹא־תִדְרֹשׁ שְׁלֹמָם וְטֹבָתָם כָּל־יָמֶיךָ לְעוֹלָם'",
+   "reason": "The note called the quotation verbatim, but Ezra has the plural וְלֹא־תִדְרְשׁוּ and עַד־עוֹלָם against the singular and כָּל־יָמֶיךָ לְעוֹלָם of Deut 23.7."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezra.10.7a",
+   "ref": "Ezra.7.26",
+   "reason": "Ezra 10.8 (יָחֳרַם כָּל־רְכוּשׁוֹ) and 7.26 (עֲנָשׁ נִכְסִין) share no wording, and the text does not refer the penalty to Artaxerxes' letter; the link rests on theme and is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Ezra.10.2a",
+   "ref": "Deut.7.3",
+   "note": "'וְכַתּוֹרָה יֵעָשֶׂה' appeals to the law without naming a passage; Deut 7:3 ('בִּתְּךָ לֹא־תִתֵּן לִבְנוֹ') forbids such marriages but does not order the sending away of wives, so the choice of verse is the analyst's",
+   "reason": "The note presented Deut 7.3 as the law appealed to, although the text names no passage and the verse does not order expulsion; the note now says so."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.10.3",
+   "finding": "The English 'the counsel of the LORD' renders אֲדֹנָי with the form used for YHWH.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 10:3); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.5.4",
+   "finding": "The English line has a missing space and an inserted gloss ('manner,wrote they').",
+   "reason": "The matrix line has the space ('manner, wrote they'), so that part of the finding is mistaken; the words 'wrote they' stand in the JPS source text (matrix/src/jps.tsv, EZR 5:4), and settext is confined to deuterocanonical typing slips, so the line is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezra.8.27",
+   "finding": "The English reads 'bowels of gold' for 'bowls'.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 8:27); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

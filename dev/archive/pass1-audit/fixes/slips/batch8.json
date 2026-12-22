@@ -1,0 +1,134 @@
+[
+ {
+  "unit": "S190",
+  "entry": "Sir.17.6a",
+  "finding": "Sir.17.9/17.10: the packet prints 17.10 before 17.9; the English stays aligned with the Greek.",
+  "referral": "The order is that of the source text, and the English is aligned by content; no entry misreads the verses, so nothing needs correction."
+ },
+ {
+  "unit": "S191",
+  "entry": "Sir.16.7a",
+  "finding": "Many ORIG lines have OCR defects (e.g. υόησον, ἔητιν, πταχεία, δοῦ, τοὕτη ἐπείυασαν οὔτη, stray verse numbers).",
+  "referral": "These are defects of the digital source text, and the entries flag them consistently; excerpts must reproduce the file as printed, so no entry field needs correction."
+ },
+ {
+  "unit": "S192",
+  "entry": "Sir.38.34a",
+  "finding": "Sir.38.34/39.1: ENG 38.34 lacks the 'Πλὴν τοῦ ἐπιδόντος … ἐν νόμῳ Ὑψίστου' clause, which appears in ENG 39.1.",
+  "referral": "The KJV Apocrypha prints this clause at 39:1; the placement follows its verse division and is not a typing slip, so settext does not apply and the entries render the Greek. The clause placement is referred to the display layer."
+ },
+ {
+  "unit": "S193",
+  "entry": "Sir.40.18a",
+  "finding": "Sir.40.25 ENG 'counsel is esteemed above them both' where Swete reads 'γυνὴ εὐδοκιμεῖται'.",
+  "referral": "The English is the KJV's own wording, translated from a different Greek reading; it is not a typing slip, so settext does not apply, and the entry renders the Greek printed. The difference is referred to the display layer."
+ },
+ {
+  "unit": "S194",
+  "entry": "Sir.41.1a",
+  "finding": "ORIG OCR defects throughout (e.g. Sir.41.4 '4δοῦ', Sir.41.2 'καλ0ν', Sir.38.1 'ίμα 1Τἰατρὸν').",
+  "referral": "These are defects of the digital source text, consistently flagged by the entries; excerpts must reproduce the file as printed, so no entry field needs correction."
+ },
+ {
+  "unit": "S195",
+  "entry": "Sir.45.14a",
+  "finding": "ORIG OCR or source defects: 45.17 'φονῆσαι', 49.13 'νέμουσιν', 45.25 'υἱῷ' with Ἰεσσαί missing, 48.17 'τὸν Γώγ'.",
+  "referral": "These are defects of the digital source text, and the audit found them appropriately flagged by the entries; excerpts must reproduce the file as printed, so no entry field needs correction."
+ },
+ {
+  "unit": "S196",
+  "entry": "Sus.1.13a",
+  "finding": "Verse boundaries 1.13/14, 1.28/29, 1.40/41 and 1.61/62: clauses of the Greek verse are shown with the neighbouring English line.",
+  "referral": "The English column follows the KJV's verse division of Susanna; this is not a typing slip, so settext (confined to printed wording) does not apply, and the entries render the Greek. The placement is referred to the display layer."
+ },
+ {
+  "unit": "S197",
+  "entry": "Sus.1.34a",
+  "finding": "Sus.1.35 ORIG line begins with a stray verse numeral '35'.",
+  "referral": "The numeral is an artefact of the digital source text; excerpts must reproduce the file as printed, and no entry builds on it."
+ },
+ {
+  "unit": "S198",
+  "entry": "Sus.1.28a",
+  "finding": "OCR slips in ORIG (v2 ᾖ, v9 διέ. στρεψαν, v11 ήσχύνοντο, v15/16, v27, v34, v49, v52 εἰς for εἷς, v54/58, v54/59, v62 οὐτούς, v63 Xελκίας and εἰρέθη).",
+  "referral": "These are defects of the digital source text; the entries flag most of them and none builds on a misread word (εἰρέθη at 1.63 is now flagged in Sus.1.63a). Excerpts must reproduce the file as printed, so no further field needs correction."
+ },
+ {
+  "unit": "S199",
+  "entry": "Tob.1.7",
+  "finding": "ENG 1.7 stops at the second tithe while Greek 1.7 includes verse 8.",
+  "referral": "The English display line for 1.7 now carries the third tithe and Deborah's command and is marked '[English 1:7, 1:8]'; the finding is already resolved."
+ },
+ {
+  "unit": "S200",
+  "entry": "Tob.4.20",
+  "finding": "ENG 4.20 'I signify this to they' and ENG 10.12 'where are do not entreat her evil' are garbled.",
+  "referral": "The English display lines now read 'I signify this to thee' (4:20) and 'wherefore do not entreat her evil' (10:12), the printed KJV wording; the finding is already resolved."
+ },
+ {
+  "unit": "S201",
+  "entry": "Tob.1.15",
+  "finding": "ENG at 1.15/1.18/1.21/11.17/13.8/14.14 follows a different recension from the Greek.",
+  "referral": "The KJV English follows a different Greek recension from the printed text; this is the known recension difference of the display, not a digital typo, and no entry relies on the English wording."
+ },
+ {
+  "unit": "S202",
+  "entry": "Wis.1.15a",
+  "finding": "English verse-boundary shifts against the Greek at 1.15/16, 2.14/15, 4.14/15, 4.18/19, 4.21/5.1, 5.3/4, 6.17/18, 6.19/20, 9.18/19, 10.13/14, 11.7/8.",
+  "referral": "The clause placement follows the verse division printed in the KJV Apocrypha, which differs from Swete's; it is not a typing slip, so settext (confined to printed wording) does not apply, and 4.21/5.1 and 9.18/19 are already marked in the display. No entry misstates the Greek, and the remaining boundary differences are referred to the display layer."
+ },
+ {
+  "unit": "S203",
+  "entry": "Wis.4.10a",
+  "finding": "Unit-wide OCR damage in the Greek (e.g. 4.13 'ἐπλήρπνσεν χρόνοαος ωαρούς').",
+  "referral": "The OCR damage is a defect of the digital source text, and the entries covering the damaged verses, this one included, already disclose it in their flags; no entry field needs correction."
+ },
+ {
+  "unit": "S204",
+  "entry": "Wis.11.9a",
+  "finding": "English clause placement at 11.9/11.14, 12.3-12.6, 13.17/13.18 and 17.17/17.18 differs from the Greek.",
+  "referral": "The English column follows the verse division of the KJV Apocrypha, which differs from Swete's; these are not typing slips, so settext (confined to printed wording) does not apply. The entries render the Greek, not the English, so no entry field needs correction; the clause placement is referred to the display layer."
+ },
+ {
+  "unit": "S205",
+  "entry": "Wis.12.3a",
+  "finding": "Wis.12.3-12.6 ENG redistributes content across verses relative to the Greek.",
+  "referral": "The redistribution follows the KJV Apocrypha's own verse division; it is not a typing slip and no entry misstates the Greek, so it is referred to the display layer."
+ },
+ {
+  "unit": "S206",
+  "entry": "Wis.13.17a",
+  "finding": "Wis.13.17/13.18 ENG: 'For health he calleth upon that which is weak' shown at 13.18.",
+  "referral": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+ },
+ {
+  "unit": "S207",
+  "entry": "Wis.17.14a",
+  "finding": "Wis.17.17/17.18 ENG: 'for they were all bound with one chain of darkness' shown at 17.17.",
+  "referral": "The placement follows the KJV Apocrypha's verse division; it is not a typing slip and the entry renders the Greek, so it is referred to the display layer."
+ },
+ {
+  "unit": "S208",
+  "entry": "Wis.13.1a",
+  "finding": "ORIG OCR defects throughout (16.4, 17.11, 18.22, 15.19, 12.10, 14.19, 18.24, 19.13, 16.28; unflagged 'ἀνθρώπωον' 13.10, 'ὁραωμένων' 13.1).",
+  "referral": "These are defects of the digital source text; the audit found that no entry builds on a misread word, and the excerpts must reproduce the file as printed, so no entry field needs correction."
+ },
+ {
+  "unit": "S209",
+  "entry": "Zech.8.14a",
+  "finding": "Zech.8.14 (ENG): English reads 'LORD of host' for 'LORD of hosts'.",
+  "referral": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+ },
+ {
+  "unit": "S210",
+  "entry": "Zech.14.3a",
+  "finding": "Zech.14.4 (ENG): English reads 'shall cleft' with 'be' missing.",
+  "referral": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+ },
+ {
+  "unit": "S211",
+  "entry": "Zeph.1.17a",
+  "finding": "Zeph.1.18 (ENG): 'He will make and end' should read 'an end'; the same slip is in the source file.",
+  "referral": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+ }
+]

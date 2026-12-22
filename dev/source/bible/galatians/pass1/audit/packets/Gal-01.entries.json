@@ -1,0 +1,3278 @@
+[
+{
+"id": "Gal.1.1a",
+"ref": "Gal.1.1",
+"end": "Gal.1.2",
+"heb": "Παῦλος ἀπόστολος, οὐκ ἀπ’ ἀνθρώπων οὐδὲ δι’ ἀνθρώπου ἀλλὰ διὰ Ἰησοῦ Χριστοῦ καὶ θεοῦ πατρὸς τοῦ ἐγείραντος αὐτὸν ἐκ νεκρῶν … ταῖς ἐκκλησίαις τῆς Γαλατίας",
+"gloss": "Paul, apostle, not from men nor through a man but through Jesus Christ and God the Father who raised him from the dead … to the churches of Galatia",
+"claim": "Paul names himself an apostle not from or through human beings but through Jesus Christ and God the Father, who raised Jesus from the dead, and writes with all the brothers with him to the churches of Galatia.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_nature",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter opening (prescript)",
+"criterion": "sender-addressee formula 'Παῦλος ... ταῖς ἐκκλησίαις'"
+},
+"setting": "Letter opening; the first hearers are the churches of Galatia.",
+"metaCandidate": "Roman province of Galatia / ethnic Galatian territory (inscriptions, geography)",
+"ambiguity": "Whether 'Galatia' denotes the Roman province or the ethnic region is not stated.",
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+},
+{
+"lemma": "Γαλατία",
+"gloss": "Galatia"
+}
+]
+},
+{
+"id": "Gal.1.3a",
+"ref": "Gal.1.3",
+"end": "Gal.1.5",
+"heb": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς … τοῦ δόντος ἑαυτὸν ⸀ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν ὅπως ἐξέληται ἡμᾶς ἐκ τοῦ ⸂αἰῶνος τοῦ ἐνεστῶτος⸃ πονηροῦ κατὰ τὸ θέλημα τοῦ θεοῦ καὶ πατρὸς ἡμῶν … ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν",
+"gloss": "grace to you and peace from God the Father … who gave himself for our sins so that he might rescue us out of the present evil age according to the will of our God and Father … to whom be the glory to the ages of the ages; amen",
+"claim": "Paul greets them with grace and peace from God the Father and the Lord Jesus Christ, who gave himself for our sins to rescue us from the present evil age according to the will of God the Father, and ascribes glory to God forever.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter opening (greeting and doxology)",
+"criterion": "greeting formula χάρις ὑμῖν καὶ εἰρήνη followed by relative clause and doxology ending ἀμήν"
+},
+"setting": "Letter opening; the first hearers are the churches of Galatia.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἐξέληται ἡμᾶς ἐκ τοῦ αἰῶνος τοῦ ἐνεστῶτος πονηροῦ",
+"gloss": "so that he might rescue us out of the present evil age",
+"class": "purpose",
+"who": "the Lord Jesus Christ, according to the will of God the Father"
+}
+],
+"links": [
+{
+"ref": "2Cor.1.2",
+"type": "formula",
+"note": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ",
+"to": [
+"2Cor.1.1a"
+]
+}
+],
+"divergence": "Edition marks variants at 1.3 (position of ἡμῶν), 1.4 (ὑπέρ / περί; word order of αἰῶνος τοῦ ἐνεστῶτος); unverified.",
+"keyTerms": [
+{
+"lemma": "ἐξαιρέω",
+"gloss": "rescue"
+},
+{
+"lemma": "αἰών",
+"gloss": "age"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "Gal.1.6a",
+"ref": "Gal.1.6",
+"end": "Gal.1.7",
+"heb": "Θαυμάζω ὅτι οὕτως ταχέως μετατίθεσθε ἀπὸ τοῦ καλέσαντος ὑμᾶς ἐν χάριτι Χριστοῦ εἰς ἕτερον εὐαγγέλιον … ὃ οὐκ ἔστιν ἄλλο· εἰ μή τινές εἰσιν οἱ ταράσσοντες ὑμᾶς καὶ θέλοντες μεταστρέψαι τὸ εὐαγγέλιον τοῦ Χριστοῦ",
+"gloss": "I marvel that so quickly you are deserting from the one who called you in the grace of Christ to a different gospel, which is not another; except that there are some who are troubling you and wanting to distort the gospel of the Christ",
+"claim": "Paul expresses astonishment that the Galatians are so quickly turning from the one who called them in Christ's grace to a different gospel, which is no other gospel; there are only some who trouble them and want to distort the gospel of Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the troublers (τινές)",
+"ref": "Gal.1.7",
+"note": "they trouble the Galatians and want to distort the gospel of Christ"
+},
+{
+"evaluator": "Paul",
+"of": "the Galatians",
+"ref": "Gal.1.6",
+"note": "deserting 'so quickly'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"ambiguity": "'The one who called you' is not named; it may be God or Paul.",
+"keyTerms": [
+{
+"lemma": "μετατίθημι",
+"gloss": "desert, change over"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+},
+{
+"lemma": "ταράσσω",
+"gloss": "trouble"
+}
+]
+},
+{
+"id": "Gal.1.8a",
+"ref": "Gal.1.8",
+"end": "Gal.1.9",
+"heb": "ἀλλὰ καὶ ἐὰν ἡμεῖς ἢ ἄγγελος ἐξ οὐρανοῦ ⸀εὐαγγελίζηται ⸀ὑμῖν παρ’ ὃ εὐηγγελισάμεθα ὑμῖν, ἀνάθεμα ἔστω … ὡς προειρήκαμεν, καὶ ἄρτι πάλιν λέγω",
+"gloss": "but even if we or an angel from heaven should preach to you contrary to what we preached to you, let him be accursed … as we have said before, so now again I say",
+"claim": "Paul declares that if he himself or an angel from heaven should preach a gospel contrary to the one he preached, that one is to be accursed, and repeats that anyone preaching to them contrary to what they received is to be accursed.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "any preacher of a contrary gospel, human or angelic",
+"ref": "Gal.1.8",
+"note": "ἀνάθεμα ἔστω, 'let him be accursed'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "letter discourse (curse formula)",
+"criterion": "conditional sentence with third-person imperative ἀνάθεμα ἔστω, repeated"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gal.1.8",
+"type": "back_reference",
+"note": "1.9 ὡς προειρήκαμεν repeats the curse formula ἀνάθεμα ἔστω of 1.8",
+"to": []
+}
+],
+"divergence": "Edition marks variants at 1.8 (εὐαγγελίζηται / -σηται; ὑμῖν); unverified.",
+"keyTerms": [
+{
+"lemma": "ἀνάθεμα",
+"gloss": "accursed thing"
+},
+{
+"lemma": "εὐαγγελίζομαι",
+"gloss": "preach the gospel"
+},
+{
+"lemma": "παραλαμβάνω",
+"gloss": "receive"
+}
+]
+},
+{
+"id": "Gal.1.10a",
+"ref": "Gal.1.10",
+"end": "Gal.1.10",
+"heb": "Ἄρτι γὰρ ἀνθρώπους πείθω ἢ τὸν θεόν; ἢ ζητῶ ἀνθρώποις ἀρέσκειν; ⸀εἰ ἔτι ἀνθρώποις ἤρεσκον, Χριστοῦ δοῦλος οὐκ ἂν ἤμην",
+"gloss": "for now am I persuading men or God? or am I seeking to please men? if I were still pleasing men, I would not be a slave of Christ",
+"claim": "Paul asks whether he now seeks to win over men or God, or to please men, and states that if he were still pleasing men he would not be Christ's slave.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "ἀνθρώπους πείθω ἢ τὸν θεόν",
+"note": "pleasing God set against pleasing men; pleasing men excludes being Christ's slave"
+},
+"keyTerms": [
+{
+"lemma": "ἀρέσκω",
+"gloss": "please"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "πείθω",
+"gloss": "persuade"
+}
+]
+},
+{
+"id": "Gal.1.11a",
+"ref": "Gal.1.11",
+"end": "Gal.1.12",
+"heb": "τὸ εὐαγγέλιον τὸ εὐαγγελισθὲν ὑπ’ ἐμοῦ ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον … οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό, ⸀οὔτε ἐδιδάχθην, ἀλλὰ δι’ ἀποκαλύψεως Ἰησοῦ Χριστοῦ",
+"gloss": "the gospel preached by me, that it is not according to man; for neither did I receive it from a man, nor was I taught it, but through a revelation of Jesus Christ",
+"claim": "Paul declares that the gospel he preached is not of human origin: he did not receive it from a human being nor was he taught it, but it came through a revelation of Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks γάρ (1.11, δέ in some witnesses) and οὔτε (οὐδέ) as variant points; unverified.",
+"ambiguity": "Ἰησοῦ Χριστοῦ may be the revealer or the one revealed.",
+"keyTerms": [
+{
+"lemma": "ἀποκάλυψις",
+"gloss": "revelation"
+},
+{
+"lemma": "παραλαμβάνω",
+"gloss": "receive"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+}
+]
+},
+{
+"id": "Gal.1.13a",
+"ref": "Gal.1.13",
+"end": "Gal.1.14",
+"heb": "καθ’ ὑπερβολὴν ἐδίωκον τὴν ἐκκλησίαν τοῦ θεοῦ καὶ ἐπόρθουν αὐτήν … καὶ προέκοπτον ἐν τῷ Ἰουδαϊσμῷ ὑπὲρ πολλοὺς συνηλικιώτας ἐν τῷ γένει μου, περισσοτέρως ζηλωτὴς ὑπάρχων τῶν πατρικῶν μου παραδόσεων",
+"gloss": "beyond measure I was persecuting the church of God and ravaging it, and I was advancing in Judaism beyond many contemporaries in my race, being more exceedingly a zealot for the traditions of my fathers",
+"claim": "Paul reminds the Galatians that they heard of his former conduct in Judaism: he persecuted the church of God beyond measure and tried to destroy it, and advanced in Judaism beyond many of his age among his people, being exceedingly zealous for his ancestral traditions.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "his former self",
+"ref": "Gal.1.13",
+"note": "persecutor and ravager of the church of God; surpassing zealot for ancestral traditions"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "προέκοπτον … ὑπὲρ πολλοὺς συνηλικιώτας … περισσοτέρως ζηλωτὴς",
+"note": "Paul ranks his former advance in Judaism above many contemporaries and his zeal as 'more exceedingly'"
+},
+"keyTerms": [
+{
+"lemma": "Ἰουδαϊσμός",
+"gloss": "Judaism"
+},
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+},
+{
+"lemma": "ζηλωτής",
+"gloss": "zealot"
+},
+{
+"lemma": "παράδοσις",
+"gloss": "tradition"
+}
+]
+},
+{
+"id": "Gal.1.15a",
+"ref": "Gal.1.15",
+"end": "Gal.1.17",
+"heb": "ὅτε δὲ ⸀εὐδόκησεν ὁ ἀφορίσας με ἐκ κοιλίας μητρός μου καὶ καλέσας διὰ τῆς χάριτος αὐτοῦ … ἀποκαλύψαι τὸν υἱὸν αὐτοῦ ἐν ἐμοὶ ἵνα εὐαγγελίζωμαι αὐτὸν ἐν τοῖς ἔθνεσιν … ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν",
+"gloss": "but when the one who set me apart from my mother's womb and called me through his grace was pleased to reveal his son in me so that I might preach him among the gentiles … I went away into Arabia, and again returned to Damascus",
+"claim": "Paul states that when the one who set him apart from his mother's womb and called him by his grace was pleased to reveal his Son in him so that he might preach him among the gentiles, he did not consult flesh and blood or go up to the apostles before him in Jerusalem, but went to Arabia and returned to Damascus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εὐαγγελίζωμαι αὐτὸν ἐν τοῖς ἔθνεσιν",
+"gloss": "so that I might preach him among the gentiles",
+"class": "purpose",
+"who": "the one who set Paul apart and called him (God)"
+}
+],
+"links": [
+{
+"ref": "Isa.49.1",
+"type": "callback",
+"note": "calling from the womb: Hebrew מִבֶּטֶן ... מִמְּעֵי אִמִּי; Greek OT ἐκ κοιλίας μητρός μου ἐκάλεσεν; here ἐκ κοιλίας μητρός μου καὶ καλέσας; unverified",
+"to": [
+"Isa.49.1a"
+]
+},
+{
+"ref": "Jer.1.5",
+"type": "callback",
+"note": "set apart before birth: Hebrew בְּטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ ... לַגּוֹיִם; here ἀφορίσας ... ἐκ κοιλίας ... ἐν τοῖς ἔθνεσιν; unverified",
+"to": [
+"Jer.1.4a"
+]
+}
+],
+"divergence": "Edition marks εὐδόκησεν as variant point (ὁ θεός added as subject in some witnesses); unverified.",
+"metaCandidate": "Arabia (Nabataean kingdom) and Damascus in the 30s AD",
+"ambiguity": "The subject 'the one who set me apart' is not named in the edition's text.",
+"flag": {
+"reason": "Links to Isa 49:1 and Jer 1:5 rest on shared wording without explicit citation formula; wording comparison unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀφορίζω",
+"gloss": "set apart"
+},
+{
+"lemma": "κοιλία",
+"gloss": "womb"
+},
+{
+"lemma": "ἀποκαλύπτω",
+"gloss": "reveal"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation, gentile"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.1.15a -> Isa.49.1: ἐκ κοιλίας μητρός μου ἐκάλεσεν",
+"link_words_not_in_target: Gal.1.15a -> Isa.49.1: ἐκ κοιλίας μητρός μου καὶ καλέσας",
+"link_words_not_in_target: Gal.1.15a -> Jer.1.5: ἀφορίσας",
+"link_words_not_in_target: Gal.1.15a -> Jer.1.5: ἐκ κοιλίας",
+"link_words_not_in_target: Gal.1.15a -> Jer.1.5: ἐν τοῖς ἔθνεσιν"
+]
+},
+{
+"id": "Gal.1.18a",
+"ref": "Gal.1.18",
+"end": "Gal.1.20",
+"heb": "μετὰ ⸂ἔτη τρία⸃ ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι ⸀Κηφᾶν, καὶ ἐπέμεινα πρὸς αὐτὸν ἡμέρας δεκαπέντε … ἕτερον δὲ τῶν ἀποστόλων οὐκ εἶδον, εἰ μὴ Ἰάκωβον τὸν ἀδελφὸν τοῦ κυρίου … ἃ δὲ γράφω ὑμῖν, ἰδοὺ ἐνώπιον τοῦ θεοῦ ὅτι οὐ ψεύδομαι",
+"gloss": "after three years I went up to Jerusalem to visit Cephas, and stayed with him fifteen days; another of the apostles I did not see, except James the brother of the Lord; what I write to you, behold, before God, I am not lying",
+"claim": "Paul states that after three years he went up to Jerusalem to get acquainted with Cephas, stayed fifteen days, saw no other apostle except James the Lord's brother, and swears before God that what he writes is not a lie.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "2Cor.11.31",
+"type": "formula",
+"note": "oath ὅτι οὐ ψεύδομαι before God",
+"to": [
+"2Cor.11.30a"
+]
+}
+],
+"divergence": "Edition marks variants at 1.18 (word order of ἔτη τρία; Κηφᾶν / Πέτρον); unverified.",
+"metaCandidate": "James the brother of Jesus (Josephus, Antiquities 20.200)",
+"ambiguity": "Whether εἰ μὴ Ἰάκωβον counts James among the apostles is left open by the syntax.",
+"keyTerms": [
+{
+"lemma": "ἱστορέω",
+"gloss": "visit, get to know"
+},
+{
+"lemma": "Κηφᾶς",
+"gloss": "Cephas"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ψεύδομαι",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Gal.1.21a",
+"ref": "Gal.1.21",
+"end": "Gal.1.24",
+"heb": "ἔπειτα ἦλθον εἰς τὰ κλίματα τῆς Συρίας καὶ τῆς Κιλικίας … ἤμην δὲ ἀγνοούμενος τῷ προσώπῳ ταῖς ἐκκλησίαις τῆς Ἰουδαίας … Ὁ διώκων ἡμᾶς ποτε νῦν εὐαγγελίζεται τὴν πίστιν ἥν ποτε ἐπόρθει … καὶ ἐδόξαζον ἐν ἐμοὶ τὸν θεόν",
+"gloss": "then I came into the regions of Syria and Cilicia; and I was unknown by face to the churches of Judea … the one who once persecuted us now preaches the faith which he once ravaged; and they glorified God in me",
+"claim": "Paul states that he then went to the regions of Syria and Cilicia, remaining unknown by face to the churches of Judea, who only heard that their former persecutor now preached the faith he once tried to destroy, and they glorified God because of him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "the churches of Judea",
+"of": "Paul",
+"ref": "Gal.1.23",
+"note": "former persecutor who now preaches the faith; they glorify God in him"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"metaCandidate": "Roman Syria and Cilicia (provincial geography)",
+"keyTerms": [
+{
+"lemma": "κλίμα",
+"gloss": "region"
+},
+{
+"lemma": "πορθέω",
+"gloss": "ravage"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "Gal.2.1a",
+"ref": "Gal.2.1",
+"end": "Gal.2.2",
+"heb": "Ἔπειτα διὰ δεκατεσσάρων ἐτῶν πάλιν ἀνέβην εἰς Ἱεροσόλυμα μετὰ Βαρναβᾶ συμπαραλαβὼν καὶ Τίτον … ἀνέβην δὲ κατὰ ἀποκάλυψιν· καὶ ἀνεθέμην αὐτοῖς τὸ εὐαγγέλιον ὃ κηρύσσω ἐν τοῖς ἔθνεσιν … μή πως εἰς κενὸν τρέχω ἢ ἔδραμον",
+"gloss": "then after fourteen years I again went up to Jerusalem with Barnabas, taking Titus along also; and I went up according to a revelation; and I laid before them the gospel which I proclaim among the gentiles … lest somehow I am running or had run in vain",
+"claim": "Paul states that fourteen years later he went up again to Jerusalem with Barnabas and Titus, by revelation, and privately set before those of reputation the gospel he preaches among the gentiles, lest he be running or have run in vain.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Jerusalem leaders",
+"ref": "Gal.2.2",
+"note": "οἱ δοκοῦντες, 'those of reputation'"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μή πως εἰς κενὸν τρέχω ἢ ἔδραμον",
+"gloss": "lest somehow I run or had run in vain",
+"class": "negative_purpose",
+"who": "Paul"
+}
+],
+"ambiguity": "The fourteen years may count from the call or from the first visit; the text does not say.",
+"keyTerms": [
+{
+"lemma": "ἀποκάλυψις",
+"gloss": "revelation"
+},
+{
+"lemma": "ἀνατίθημι",
+"gloss": "lay before"
+},
+{
+"lemma": "κενός",
+"gloss": "empty, vain"
+}
+]
+},
+{
+"id": "Gal.2.3a",
+"ref": "Gal.2.3",
+"end": "Gal.2.5",
+"heb": "ἀλλ’ οὐδὲ Τίτος ὁ σὺν ἐμοί, Ἕλλην ὤν, ἠναγκάσθη περιτμηθῆναι … διὰ δὲ τοὺς παρεισάκτους ψευδαδέλφους, οἵτινες παρεισῆλθον κατασκοπῆσαι τὴν ἐλευθερίαν ἡμῶν … ἵνα ἡμᾶς ⸀καταδουλώσουσιν … ἵνα ἡ ἀλήθεια τοῦ εὐαγγελίου διαμείνῃ πρὸς ὑμᾶς",
+"gloss": "but not even Titus who was with me, being a Greek, was compelled to be circumcised; and because of the smuggled-in false brothers, who slipped in to spy out our freedom … so that they might enslave us … so that the truth of the gospel might remain with you",
+"claim": "Paul states that Titus, a Greek, was not compelled to be circumcised; false brothers secretly brought in had slipped in to spy on the freedom believers have in Christ Jesus in order to enslave them, but Paul and his companions did not yield to them even for an hour, so that the truth of the gospel would remain for the Galatians.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the false brothers",
+"ref": "Gal.2.4",
+"note": "παρείσακτοι ψευδάδελφοι who spied in order to enslave"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἡμᾶς καταδουλώσουσιν",
+"gloss": "so that they might enslave us",
+"class": "purpose",
+"who": "the false brothers"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἡ ἀλήθεια τοῦ εὐαγγελίου διαμείνῃ πρὸς ὑμᾶς",
+"gloss": "so that the truth of the gospel might remain with you",
+"class": "purpose",
+"who": "Paul and his companions"
+}
+],
+"divergence": "Edition marks καταδουλώσουσιν (future; subjunctive -σωνται in some witnesses); some Western witnesses lack οἷς οὐδέ in 2.5, reversing the sense; unverified.",
+"ambiguity": "The sentence of 2.4 is broken off (anacoluthon); its relation to 2.3 is not completed.",
+"flag": {
+"reason": "Anacoluthon in 2.4-5 and the known variant omitting οἷς οὐδέ make the construal uncertain."
+},
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "ψευδάδελφος",
+"gloss": "false brother"
+},
+{
+"lemma": "ἐλευθερία",
+"gloss": "freedom"
+}
+]
+},
+{
+"id": "Gal.2.6a",
+"ref": "Gal.2.6",
+"end": "Gal.2.8",
+"heb": "ὁποῖοί ποτε ἦσαν οὐδέν μοι διαφέρει· πρόσωπον ⸀θεὸς ἀνθρώπου οὐ λαμβάνει … πεπίστευμαι τὸ εὐαγγέλιον τῆς ἀκροβυστίας καθὼς Πέτρος τῆς περιτομῆς … ὁ γὰρ ἐνεργήσας Πέτρῳ εἰς ἀποστολὴν τῆς περιτομῆς ἐνήργησεν καὶ ἐμοὶ εἰς τὰ ἔθνη",
+"gloss": "whatever they once were makes no difference to me; God does not receive the face of a man … I have been entrusted with the gospel of the uncircumcision just as Peter of the circumcision; for he who worked in Peter for apostleship of the circumcision worked also in me for the gentiles",
+"claim": "Paul states that the reputed leaders added nothing to him, whatever their status, since God does not show partiality; instead they saw that he had been entrusted with the gospel to the uncircumcised as Peter with that to the circumcised, the same one having worked in Peter for the apostleship to the circumcision and in Paul for the gentiles.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the reputed leaders (οἱ δοκοῦντες)",
+"ref": "Gal.2.6",
+"note": "'whatever they once were makes no difference to me'; they added nothing"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Deut.10.17",
+"type": "formula",
+"note": "God not showing partiality: Hebrew לֹא־יִשָּׂא פָנִים ('does not lift face'); Greek OT οὐ θαυμάζει πρόσωπον; here πρόσωπον ... οὐ λαμβάνει; unverified",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"divergence": "Edition marks θεός (ὁ θεός in some witnesses); unverified.",
+"ambiguity": "The subject of ἐνεργήσας ('he who worked') is unnamed.",
+"keyTerms": [
+{
+"lemma": "πρόσωπον λαμβάνω",
+"gloss": "show partiality"
+},
+{
+"lemma": "ἀκροβυστία",
+"gloss": "uncircumcision"
+},
+{
+"lemma": "ἐνεργέω",
+"gloss": "work"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.2.6a -> Deut.10.17: οὐ θαυμάζει πρόσωπον",
+"link_words_not_in_target: Gal.2.6a -> Deut.10.17: πρόσωπον",
+"link_words_not_in_target: Gal.2.6a -> Deut.10.17: οὐ λαμβάνει"
+]
+},
+{
+"id": "Gal.2.9a",
+"ref": "Gal.2.9",
+"end": "Gal.2.10",
+"heb": "Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάννης, οἱ δοκοῦντες στῦλοι εἶναι, δεξιὰς ἔδωκαν ἐμοὶ καὶ Βαρναβᾷ κοινωνίας, ἵνα ⸀ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν … μόνον τῶν πτωχῶν ἵνα μνημονεύωμεν",
+"gloss": "James and Cephas and John, those reputed to be pillars, gave right hands of fellowship to me and Barnabas, that we should go to the gentiles and they to the circumcision; only that we should remember the poor",
+"claim": "Paul states that James, Cephas and John, reputed to be pillars, recognising the grace given to him, gave him and Barnabas the right hand of fellowship, agreeing that they go to the gentiles and the others to the circumcised, asking only that they remember the poor, which Paul was eager to do.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul (reporting reputation)",
+"of": "James, Cephas and John",
+"ref": "Gal.2.9",
+"note": "οἱ δοκοῦντες στῦλοι εἶναι, 'reputed to be pillars'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν",
+"gloss": "that we [go] to the gentiles, and they to the circumcision",
+"class": "content",
+"who": "the agreement between Paul/Barnabas and the pillars"
+},
+{
+"marker": "hina",
+"heb": "τῶν πτωχῶν ἵνα μνημονεύωμεν",
+"gloss": "that we should remember the poor",
+"class": "content",
+"who": "the pillars' request"
+}
+],
+"divergence": "Edition marks ἡμεῖς (2.9) as variant point (μέν added in some witnesses); some witnesses give the order Πέτρος καὶ Ἰάκωβος; unverified.",
+"ambiguity": "'The poor' are not further identified.",
+"keyTerms": [
+{
+"lemma": "στῦλος",
+"gloss": "pillar"
+},
+{
+"lemma": "κοινωνία",
+"gloss": "fellowship"
+},
+{
+"lemma": "πτωχός",
+"gloss": "poor"
+}
+]
+},
+{
+"id": "Gal.2.11a",
+"ref": "Gal.2.11",
+"end": "Gal.2.13",
+"heb": "Ὅτε δὲ ἦλθεν ⸀Κηφᾶς εἰς Ἀντιόχειαν, κατὰ πρόσωπον αὐτῷ ἀντέστην, ὅτι κατεγνωσμένος ἦν … ὑπέστελλεν καὶ ἀφώριζεν ἑαυτόν, φοβούμενος τοὺς ἐκ περιτομῆς … ὥστε καὶ Βαρναβᾶς συναπήχθη αὐτῶν τῇ ὑποκρίσει",
+"gloss": "but when Cephas came to Antioch, I opposed him to his face, because he stood condemned … he drew back and separated himself, fearing those of the circumcision … so that even Barnabas was carried away with their hypocrisy",
+"claim": "Paul states that when Cephas came to Antioch Paul opposed him to his face because he stood condemned: before some came from James he ate with gentiles, but afterwards he withdrew and separated himself for fear of the circumcision party, and the other Jews joined his hypocrisy, so that even Barnabas was carried along.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Cephas",
+"ref": "Gal.2.11",
+"note": "κατεγνωσμένος ἦν, 'he stood condemned'; acted from fear"
+},
+{
+"evaluator": "Paul",
+"of": "the other Jews and Barnabas",
+"ref": "Gal.2.13",
+"note": "joined in ὑπόκρισις, 'hypocrisy'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter discourse (autobiographical narrative)",
+"criterion": "first-person aorist narrative sequence marked by ἔπειτα / ὅτε, embedded in letter argument"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks Κηφᾶς (Πέτρος) and ἦλθον (ἦλθεν, singular) as variant points; unverified.",
+"metaCandidate": "Antioch on the Orontes, Jewish and gentile community (Josephus on Antioch's Jews)",
+"keyTerms": [
+{
+"lemma": "ἀνθίστημι",
+"gloss": "oppose"
+},
+{
+"lemma": "συνεσθίω",
+"gloss": "eat with"
+},
+{
+"lemma": "ὑπόκρισις",
+"gloss": "hypocrisy"
+}
+]
+},
+{
+"id": "Gal.2.14a",
+"ref": "Gal.2.14",
+"end": "Gal.2.14",
+"heb": "ἀλλ’ ὅτε εἶδον ὅτι οὐκ ὀρθοποδοῦσιν πρὸς τὴν ἀλήθειαν τοῦ εὐαγγελίου, εἶπον τῷ ⸀Κηφᾷ ἔμπροσθεν πάντων· Εἰ σὺ Ἰουδαῖος ὑπάρχων ἐθνικῶς ⸂καὶ ⸀οὐκ Ἰουδαϊκῶς ζῇς⸃, ⸀πῶς τὰ ἔθνη ἀναγκάζεις Ἰουδαΐζειν",
+"gloss": "but when I saw that they were not walking straight toward the truth of the gospel, I said to Cephas before all: If you, being a Jew, live like a gentile and not like a Jew, how do you compel the gentiles to judaize?",
+"claim": "Paul reports that, seeing they were not acting in line with the truth of the gospel, he asked Cephas before everyone how he, a Jew living like a gentile, could compel gentiles to live like Jews.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Cephas, before all (reported to the Galatians)",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Cephas and those with him",
+"ref": "Gal.2.14",
+"note": "οὐκ ὀρθοποδοῦσιν, 'not walking straight', toward the truth of the gospel"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "reported speech within autobiographical narrative",
+"criterion": "εἶπον τῷ Κηφᾷ introducing direct address"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks Κηφᾷ (Πέτρῳ) and καὶ οὐκ Ἰουδαϊκῶς / πῶς (τί) as variant points; unverified.",
+"keyTerms": [
+{
+"lemma": "ὀρθοποδέω",
+"gloss": "walk straight"
+},
+{
+"lemma": "Ἰουδαΐζω",
+"gloss": "live as a Jew"
+},
+{
+"lemma": "ἐθνικῶς",
+"gloss": "like a gentile"
+}
+]
+},
+{
+"id": "Gal.2.15a",
+"ref": "Gal.2.15",
+"end": "Gal.2.16",
+"heb": "Ἡμεῖς φύσει Ἰουδαῖοι καὶ οὐκ ἐξ ἐθνῶν ἁμαρτωλοί … οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως ⸂Ἰησοῦ Χριστοῦ … ἵνα δικαιωθῶμεν ἐκ πίστεως Χριστοῦ καὶ οὐκ ἐξ ἔργων νόμου, ⸂ὅτι ἐξ ἔργων νόμου οὐ δικαιωθήσεται⸃ πᾶσα σάρξ",
+"gloss": "we by nature Jews and not sinners from the gentiles … a man is not justified from works of law except through faith of Jesus Christ … so that we might be justified from faith of Christ and not from works of law, because from works of law no flesh will be justified",
+"claim": "Paul states that he and Cephas, Jews by birth and not gentile sinners, know that a person is not justified by works of law but through faith of/in Jesus Christ, and so they believed in Christ Jesus in order to be justified by faith and not by works of law, because by works of law no flesh will be justified.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Cephas (continuing) and the Galatians",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δικαιωθῶμεν ἐκ πίστεως Χριστοῦ",
+"gloss": "so that we might be justified from faith of Christ",
+"class": "purpose",
+"who": "Paul and Cephas (as Jews who believed)"
+}
+],
+"links": [
+{
+"ref": "Ps.143.2",
+"type": "callback",
+"note": "Hebrew כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי; Greek OT οὐ δικαιωθήσεται ἐνώπιόν σου πᾶς ζῶν; here οὐ δικαιωθήσεται πᾶσα σάρξ, with ἐξ ἔργων νόμου added; agrees with neither verbatim; unverified",
+"to": [
+"Ps.143.1b"
+]
+}
+],
+"divergence": "Edition marks δέ (2.16, absent in some witnesses) and word orders Ἰησοῦ Χριστοῦ / Χριστοῦ Ἰησοῦ and διότι; unverified.",
+"ambiguity": "Πίστεως Ἰησοῦ Χριστοῦ may be faith in Christ or Christ's faithfulness; where the speech to Cephas ends is not marked.",
+"flag": {
+"reason": "Callback to Ps 143:2 is unmarked and the wording comparison is unverified."
+},
+"keyTerms": [
+{
+"lemma": "δικαιόω",
+"gloss": "justify"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.2.15a -> Ps.143.2: οὐ δικαιωθήσεται ἐνώπιόν σου πᾶς ζῶν",
+"link_words_not_in_target: Gal.2.15a -> Ps.143.2: οὐ δικαιωθήσεται πᾶσα σάρξ",
+"link_words_not_in_target: Gal.2.15a -> Ps.143.2: ἐξ ἔργων νόμου"
+]
+},
+{
+"id": "Gal.2.17a",
+"ref": "Gal.2.17",
+"end": "Gal.2.18",
+"heb": "ἆρα Χριστὸς ἁμαρτίας διάκονος; μὴ γένοιτο … εἰ γὰρ ἃ κατέλυσα ταῦτα πάλιν οἰκοδομῶ, παραβάτην ἐμαυτὸν ⸀συνιστάνω",
+"gloss": "is Christ then a servant of sin? may it not be; for if what I tore down, these things I build again, I show myself a transgressor",
+"claim": "Paul rejects the inference that, if those seeking justification in Christ are found to be sinners, Christ is a servant of sin, and states that rebuilding what he tore down would prove him a transgressor.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Cephas (continuing) and the Galatians",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter discourse (diatribe)",
+"criterion": "rhetorical question answered by μὴ γένοιτο"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "παραβάτης",
+"gloss": "transgressor"
+},
+{
+"lemma": "καταλύω",
+"gloss": "tear down"
+}
+]
+},
+{
+"id": "Gal.2.19a",
+"ref": "Gal.2.19",
+"end": "Gal.2.20",
+"heb": "ἐγὼ γὰρ διὰ νόμου νόμῳ ἀπέθανον ἵνα θεῷ ζήσω· Χριστῷ συνεσταύρωμαι … ζῶ δὲ οὐκέτι ἐγώ, ζῇ δὲ ἐν ἐμοὶ Χριστός … τοῦ ἀγαπήσαντός με καὶ παραδόντος ἑαυτὸν ὑπὲρ ἐμοῦ",
+"gloss": "for I through law died to law so that I might live to God; I have been crucified with Christ; and I no longer live, but Christ lives in me … who loved me and gave himself up for me",
+"claim": "Paul states that through the law he died to the law in order to live to God; he has been crucified with Christ, so that it is no longer he who lives but Christ in him, and the life he now lives in the flesh he lives by faith in the Son of God who loved him and gave himself for him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Cephas (continuing) and the Galatians",
+"subject": [
+"god_purposes",
+"humanity",
+"law"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα θεῷ ζήσω",
+"gloss": "so that I might live to God",
+"class": "purpose",
+"who": "Paul"
+}
+],
+"divergence": "Edition marks τοῦ υἱοῦ τοῦ θεοῦ (2.20) as variant point; some witnesses read θεοῦ καὶ Χριστοῦ; unverified.",
+"keyTerms": [
+{
+"lemma": "ἀποθνῄσκω",
+"gloss": "die"
+},
+{
+"lemma": "συσταυρόω",
+"gloss": "crucify with"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+}
+]
+},
+{
+"id": "Gal.2.21a",
+"ref": "Gal.2.21",
+"end": "Gal.2.21",
+"heb": "οὐκ ἀθετῶ τὴν χάριν τοῦ θεοῦ· εἰ γὰρ διὰ νόμου δικαιοσύνη, ἄρα Χριστὸς δωρεὰν ἀπέθανεν",
+"gloss": "I do not set aside the grace of God; for if righteousness is through law, then Christ died for nothing",
+"claim": "Paul states that he does not nullify God's grace, for if righteousness came through the law Christ died for nothing.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Cephas (continuing) and the Galatians",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "ἀθετέω",
+"gloss": "set aside"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "δωρεάν",
+"gloss": "for nothing"
+}
+]
+},
+{
+"id": "Gal.3.1a",
+"ref": "Gal.3.1",
+"end": "Gal.3.5",
+"heb": "Ὦ ἀνόητοι Γαλάται, τίς ὑμᾶς ⸀ἐβάσκανεν, οἷς κατ’ ὀφθαλμοὺς Ἰησοῦς Χριστὸς ⸀προεγράφη ἐσταυρωμένος … ἐξ ἔργων νόμου τὸ πνεῦμα ἐλάβετε ἢ ἐξ ἀκοῆς πίστεως … ἐναρξάμενοι πνεύματι νῦν σαρκὶ ἐπιτελεῖσθε",
+"gloss": "O foolish Galatians, who bewitched you, before whose eyes Jesus Christ was publicly portrayed as crucified … did you receive the Spirit from works of law or from hearing of faith … having begun by the Spirit, are you now being completed by the flesh?",
+"claim": "Paul calls the Galatians foolish, asks who has bewitched them though Jesus Christ was publicly portrayed before their eyes as crucified, and asks whether they received the Spirit by works of law or by the hearing of faith, whether having begun by the Spirit they are now finishing by the flesh, whether they suffered so much in vain, and whether God supplies the Spirit and works powers among them by works of law or by hearing of faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Galatians",
+"ref": "Gal.3.1",
+"note": "ἀνόητοι, 'foolish'; as if bewitched"
+}
+],
+"subject": [
+"humanity",
+"law",
+"reality"
+],
+"form": {
+"label": "letter discourse (rhetorical interrogation)",
+"criterion": "series of direct questions addressed by vocative Ὦ ἀνόητοι Γαλάται"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks ἐβάσκανεν (with 'not to obey the truth' added in some witnesses) and προεγράφη (with ἐν ὑμῖν added); unverified.",
+"ambiguity": "προεγράφη may mean 'was publicly placarded' or 'was written beforehand'; the one 'supplying the Spirit' in 3.5 is unnamed.",
+"keyTerms": [
+{
+"lemma": "ἀνόητος",
+"gloss": "foolish"
+},
+{
+"lemma": "βασκαίνω",
+"gloss": "bewitch"
+},
+{
+"lemma": "προγράφω",
+"gloss": "portray publicly / write beforehand"
+},
+{
+"lemma": "ἀκοή",
+"gloss": "hearing"
+}
+]
+},
+{
+"id": "Gal.3.6a",
+"ref": "Gal.3.6",
+"end": "Gal.3.9",
+"heb": "καθὼς Ἀβραὰμ ἐπίστευσεν τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην … προϊδοῦσα δὲ ἡ γραφὴ ὅτι ἐκ πίστεως δικαιοῖ τὰ ἔθνη ὁ θεὸς προευηγγελίσατο τῷ Ἀβραὰμ ὅτι Ἐνευλογηθήσονται ἐν σοὶ πάντα τὰ ἔθνη … ὥστε οἱ ἐκ πίστεως εὐλογοῦνται σὺν τῷ πιστῷ Ἀβραάμ",
+"gloss": "just as Abraham believed God, and it was reckoned to him as righteousness … and the scripture, foreseeing that God justifies the gentiles from faith, preached the gospel beforehand to Abraham: In you all the nations will be blessed … so that those from faith are blessed with faithful Abraham",
+"claim": "Paul writes that as Abraham believed God and it was counted to him as righteousness, so those of faith are Abraham's sons; scripture, foreseeing that God would justify the gentiles by faith, announced the gospel beforehand to Abraham, 'In you all the nations will be blessed', so that those of faith are blessed with believing Abraham.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Abraham",
+"ref": "Gal.3.9",
+"note": "τῷ πιστῷ Ἀβραάμ, 'faithful/believing Abraham'"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "citations introduced by καθώς and ἡ γραφή ... ὅτι, followed by inference ἄρα / ὥστε"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gen.15.6",
+"type": "quotation",
+"note": "Hebrew וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה; Greek OT ἐπίστευσεν Αβραμ τῷ θεῷ καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην; Paul's wording agrees with the Greek OT (with Ἀβραάμ); unverified",
+"to": [
+"Gen.15.6a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "quotation",
+"note": "Hebrew וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה; Greek OT ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς; Paul has πάντα τὰ ἔθνη; unverified",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Gen.18.18",
+"type": "quotation",
+"note": "Greek OT ἐνευλογηθήσονται ἐν αὐτῷ πάντα τὰ ἔθνη τῆς γῆς; Hebrew כֹּל גּוֹיֵי הָאָרֶץ; Paul's 'all the nations' matches this verse; unverified",
+"to": [
+"Gen.18.17a"
+]
+}
+],
+"flag": {
+"reason": "Citations' agreement with MT/LXX not verified."
+},
+"keyTerms": [
+{
+"lemma": "λογίζομαι",
+"gloss": "reckon"
+},
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "προευαγγελίζομαι",
+"gloss": "preach the gospel beforehand"
+},
+{
+"lemma": "ἐνευλογέω",
+"gloss": "bless"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.6a -> Gen.15.6: ἐπίστευσεν Αβραμ τῷ θεῷ καὶ ἐλογίσθη αὐτ",
+"link_words_not_in_target: Gal.3.6a -> Gen.15.6: Ἀβραάμ",
+"link_words_not_in_target: Gal.3.6a -> Gen.12.3: ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τ",
+"link_words_not_in_target: Gal.3.6a -> Gen.12.3: πάντα τὰ ἔθνη",
+"link_words_not_in_target: Gal.3.6a -> Gen.18.18: ἐνευλογηθήσονται ἐν αὐτῷ πάντα τὰ ἔθνη τ"
+]
+},
+{
+"id": "Gal.3.10a",
+"ref": "Gal.3.10",
+"end": "Gal.3.10",
+"heb": "Ὅσοι γὰρ ἐξ ἔργων νόμου εἰσὶν ὑπὸ κατάραν εἰσίν, γέγραπται γὰρ ⸀ὅτι Ἐπικατάρατος πᾶς ὃς οὐκ ⸀ἐμμένει πᾶσιν τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου τοῦ ποιῆσαι αὐτά",
+"gloss": "for as many as are from works of law are under a curse, for it is written: Cursed is everyone who does not remain in all the things written in the book of the law to do them",
+"claim": "Paul writes that all who rely on works of the law are under a curse, citing what is written: cursed is everyone who does not abide by all things written in the book of the law to do them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "thesis supported by citation introduced by γέγραπται"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Deut.27.26",
+"type": "quotation",
+"note": "Hebrew אָרוּר אֲשֶׁר לֹא־יָקִים אֶת־דִּבְרֵי הַתּוֹרָה־הַזֹּאת לַעֲשׂוֹת אוֹתָם; Greek OT ἐπικατάρατος πᾶς ἄνθρωπος ὃς οὐκ ἐμμενεῖ ἐν πᾶσιν τοῖς λόγοις τοῦ νόμου τούτου τοῦ ποιῆσαι αὐτούς; Paul is closer to the Greek OT but agrees with neither verbatim ('written in the book of the law'); unverified",
+"to": [
+"Deut.27.26a"
+]
+}
+],
+"divergence": "Edition marks ὅτι and ἐμμένει as variant points; unverified.",
+"flag": {
+"reason": "Citation wording relative to MT/LXX unverified."
+},
+"keyTerms": [
+{
+"lemma": "κατάρα",
+"gloss": "curse"
+},
+{
+"lemma": "ἐπικατάρατος",
+"gloss": "cursed"
+},
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.10a -> Deut.27.26: ἐπικατάρατος πᾶς ἄνθρωπος ὃς οὐκ ἐμμενεῖ"
+]
+},
+{
+"id": "Gal.3.11a",
+"ref": "Gal.3.11",
+"end": "Gal.3.12",
+"heb": "ὅτι δὲ ἐν νόμῳ οὐδεὶς δικαιοῦται παρὰ τῷ θεῷ δῆλον, ὅτι Ὁ δίκαιος ἐκ πίστεως ζήσεται … ὁ δὲ νόμος οὐκ ἔστιν ἐκ πίστεως, ἀλλ’· Ὁ ποιήσας ⸀αὐτὰ ζήσεται ἐν αὐτοῖς",
+"gloss": "and that by law no one is justified before God is evident, because: The righteous one from faith will live; but the law is not from faith, but: The one who did them will live by them",
+"claim": "Paul writes that it is evident no one is justified before God by the law, since 'the righteous one will live by faith', whereas the law is not of faith but says 'the one who does them will live by them'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "two contrasted citations without formula"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Hab.2.4",
+"type": "quotation",
+"note": "Hebrew וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה ('by his faithfulness'); Greek OT ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται; Paul has neither pronoun, agreeing with neither verbatim; unverified",
+"to": [
+"Hab.2.4a"
+]
+},
+{
+"ref": "Lev.18.5",
+"type": "quotation",
+"note": "Hebrew אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם; Greek OT ἃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς; Paul is close to the Greek OT without ἄνθρωπος; unverified",
+"to": [
+"Lev.18.1a"
+]
+},
+{
+"ref": "Rom.1.17",
+"type": "repetition",
+"note": "ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται",
+"to": [
+"Rom.1.16a"
+]
+}
+],
+"divergence": "Edition marks αὐτά (with ἄνθρωπος added in some witnesses); unverified.",
+"ambiguity": "ἐκ πίστεως may modify ὁ δίκαιος or ζήσεται.",
+"flag": {
+"reason": "Citation wording relative to MT/LXX unverified."
+},
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+},
+{
+"lemma": "ποιέω",
+"gloss": "do"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gal.3.11a -> Lev.18.5: ἄνθρωπος",
+"link_words_not_in_target: Gal.3.11a -> Hab.2.4: ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται",
+"link_words_not_in_target: Gal.3.11a -> Lev.18.5: ἃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς"
+]
+},
+{
+"id": "Gal.3.13a",
+"ref": "Gal.3.13",
+"end": "Gal.3.14",
+"heb": "Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα … Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου … ἵνα εἰς τὰ ἔθνη ἡ εὐλογία τοῦ Ἀβραὰμ γένηται ἐν ⸂Χριστῷ Ἰησοῦ⸃, ἵνα τὴν ἐπαγγελίαν τοῦ πνεύματος λάβωμεν διὰ τῆς πίστεως",
+"gloss": "Christ redeemed us out of the curse of the law, becoming a curse for us … Cursed is everyone hanging on a tree … so that to the gentiles the blessing of Abraham might come in Christ Jesus, so that we might receive the promise of the Spirit through faith",
+"claim": "Paul writes that Christ redeemed us from the curse of the law by becoming a curse for us, as it is written 'cursed is everyone who hangs on a tree', so that the blessing of Abraham might come to the gentiles in Christ Jesus and we might receive the promised Spirit through faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"the_text",
+"law"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "thesis with citation introduced by ὅτι γέγραπται, followed by double ἵνα clause"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εἰς τὰ ἔθνη ἡ εὐλογία τοῦ Ἀβραὰμ γένηται",
+"gloss": "so that the blessing of Abraham might come to the gentiles",
+"class": "purpose",
+"who": "Christ (in redeeming)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα τὴν ἐπαγγελίαν τοῦ πνεύματος λάβωμεν",
+"gloss": "so that we might receive the promise of the Spirit",
+"class": "purpose",
+"who": "Christ (in redeeming)"
+}
+],
+"links": [
+{
+"ref": "Deut.21.23",
+"type": "quotation",
+"note": "Hebrew כִּי־קִלְלַת אֱלֹהִים תָּלוּי; Greek OT κεκατηραμένος ὑπὸ θεοῦ πᾶς κρεμάμενος ἐπὶ ξύλου; Paul has ἐπικατάρατος and omits 'by God', agreeing with neither verbatim; unverified",
+"to": [
+"Deut.21.22a"
+]
+},
+{
+"ref": "Gal.3.10",
+"type": "repetition",
+"note": "Ἐπικατάρατος πᾶς",
+"to": [
+"Gal.3.10a"
+]
+}
+],
+"flag": {
+"reason": "Citation wording relative to MT/LXX unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐξαγοράζω",
+"gloss": "redeem"
+},
+{
+"lemma": "κατάρα",
+"gloss": "curse"
+},
+{
+"lemma": "ξύλον",
+"gloss": "tree"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.13a -> Deut.21.23: κεκατηραμένος ὑπὸ θεοῦ πᾶς κρεμάμενος ἐπ",
+"link_words_not_in_target: Gal.3.13a -> Deut.21.23: ἐπικατάρατος"
+]
+},
+{
+"id": "Gal.3.15a",
+"ref": "Gal.3.15",
+"end": "Gal.3.16",
+"heb": "ἀνθρώπου κεκυρωμένην διαθήκην οὐδεὶς ἀθετεῖ ἢ ἐπιδιατάσσεται … οὐ λέγει· Καὶ τοῖς σπέρμασιν, ὡς ἐπὶ πολλῶν, ἀλλ’ ὡς ἐφ’ ἑνός· Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός",
+"gloss": "even a man's ratified covenant no one sets aside or adds to … it does not say: And to the seeds, as of many, but as of one: And to your seed, who is Christ",
+"claim": "Paul argues from human practice that no one annuls or adds to a ratified covenant, and that the promises were spoken to Abraham and to his seed; scripture says not 'seeds', as of many, but 'and to your seed', as of one, who is Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "analogy κατὰ ἄνθρωπον λέγω and exegesis of the singular of a cited phrase (οὐ λέγει ... ἀλλ’)"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gen.13.15",
+"type": "quotation",
+"note": "Hebrew וּלְזַרְעֲךָ; Greek OT καὶ τῷ σπέρματί σου; agrees with both; unverified",
+"to": [
+"Gen.13.14a"
+]
+},
+{
+"ref": "Gen.17.8",
+"type": "quotation",
+"note": "Hebrew וּלְזַרְעֲךָ; Greek OT καὶ τῷ σπέρματί σου; unverified",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Gen.22.18",
+"type": "callback",
+"note": "seed in which nations are blessed: Greek OT ἐν τῷ σπέρματί σου πάντα τὰ ἔθνη; unverified",
+"to": [
+"Gen.22.15a"
+]
+}
+],
+"metaCandidate": "Greco-Roman testamentary law (irrevocability of a ratified διαθήκη)",
+"flag": {
+"reason": "Which Genesis verse is cited is not specified by the text; links unverified."
+},
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant, testament"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.15a -> Gen.13.15: καὶ τῷ σπέρματί σου",
+"link_words_not_in_target: Gal.3.15a -> Gen.17.8: καὶ τῷ σπέρματί σου",
+"link_words_not_in_target: Gal.3.15a -> Gen.22.18: ἐν τῷ σπέρματί σου πάντα τὰ ἔθνη"
+]
+},
+{
+"id": "Gal.3.17a",
+"ref": "Gal.3.17",
+"end": "Gal.3.18",
+"heb": "διαθήκην προκεκυρωμένην ὑπὸ τοῦ ⸀θεοῦ ὁ μετὰ ⸂τετρακόσια καὶ τριάκοντα ἔτη⸃ γεγονὼς νόμος οὐκ ἀκυροῖ, εἰς τὸ καταργῆσαι τὴν ἐπαγγελίαν … τῷ δὲ Ἀβραὰμ δι’ ἐπαγγελίας κεχάρισται ὁ θεός",
+"gloss": "a covenant previously ratified by God the law which came four hundred and thirty years after does not annul, so as to make the promise void … but to Abraham God has given it freely through promise",
+"claim": "Paul states that the law, which came 430 years later, does not annul a covenant previously ratified by God so as to cancel the promise; if the inheritance came by law it would no longer come by promise, but God granted it to Abraham through promise.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"history_geography",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ καταργῆσαι τὴν ἐπαγγελίαν",
+"gloss": "so as to make the promise void",
+"class": "result",
+"who": "the law (hypothetical effect denied)"
+}
+],
+"links": [
+{
+"ref": "Exod.12.40",
+"type": "callback",
+"note": "430 years: Hebrew שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה (dwelling in Egypt); Greek OT (and Samaritan) include the sojourn in Canaan, matching Paul's span from Abraham; unverified",
+"to": [
+"Exod.12.40a"
+]
+}
+],
+"divergence": "Edition marks θεοῦ (with εἰς Χριστόν added in some witnesses) and word order of the number; Exod 12:40 differs between MT and LXX/SP on what the 430 years cover; unverified.",
+"flag": {
+"reason": "Chronological basis of the 430 years relative to Exod 12:40 versions unverified."
+},
+"keyTerms": [
+{
+"lemma": "προκυρόω",
+"gloss": "ratify beforehand"
+},
+{
+"lemma": "ἀκυρόω",
+"gloss": "annul"
+},
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Gal.3.19a",
+"ref": "Gal.3.19",
+"end": "Gal.3.20",
+"heb": "Τί οὖν ὁ νόμος; τῶν παραβάσεων χάριν προσετέθη, ἄχρις ⸀οὗ ἔλθῃ τὸ σπέρμα ᾧ ἐπήγγελται, διαταγεὶς δι’ ἀγγέλων ἐν χειρὶ μεσίτου … ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ θεὸς εἷς ἐστιν",
+"gloss": "Why then the law? For the sake of transgressions it was added, until the seed should come to whom it had been promised, ordained through angels by the hand of a mediator; now the mediator is not of one, but God is one",
+"claim": "Paul writes that the law was added because of transgressions until the promised seed should come, ordained through angels by the hand of a mediator; a mediator is not of one party, but God is one.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"law",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τῶν παραβάσεων χάριν",
+"gloss": "for the sake of transgressions",
+"class": "causal",
+"who": "the giver of the law (unnamed; passive προσετέθη)"
+}
+],
+"links": [
+{
+"ref": "Deut.6.4",
+"type": "formula",
+"note": "oneness of God: Hebrew יְהוָה אֶחָד; Greek OT κύριος εἷς ἐστιν; here ὁ θεὸς εἷς ἐστιν",
+"to": [
+"Deut.6.4a"
+]
+}
+],
+"divergence": "Edition marks οὗ (ἄχρις οὗ / ἄχρις ἄν) as a variant point; unverified.",
+"ambiguity": "The mediator is not named; χάριν may mean 'because of' or 'in order to produce/expose' transgressions; the giver of the law is expressed only by the passive.",
+"flag": {
+"reason": "The sense of 3.20 and of τῶν παραβάσεων χάριν (causal vs purpose) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "παράβασις",
+"gloss": "transgression"
+},
+{
+"lemma": "μεσίτης",
+"gloss": "mediator"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "εἷς",
+"gloss": "one"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.19a -> Deut.6.4: κύριος εἷς ἐστιν",
+"link_words_not_in_target: Gal.3.19a -> Deut.6.4: ὁ θεὸς εἷς ἐστιν"
+]
+},
+{
+"id": "Gal.3.21a",
+"ref": "Gal.3.21",
+"end": "Gal.3.22",
+"heb": "Ὁ οὖν νόμος κατὰ τῶν ἐπαγγελιῶν τοῦ θεοῦ; μὴ γένοιτο … ἀλλὰ συνέκλεισεν ἡ γραφὴ τὰ πάντα ὑπὸ ἁμαρτίαν ἵνα ἡ ἐπαγγελία ἐκ πίστεως Ἰησοῦ Χριστοῦ δοθῇ τοῖς πιστεύουσιν",
+"gloss": "Is the law then against the promises of God? May it not be … but the scripture shut up all things under sin so that the promise from faith of Jesus Christ might be given to those who believe",
+"claim": "Paul denies that the law is against God's promises: had a law been given able to give life, righteousness would have been by law; but scripture confined all things under sin so that the promise by faith of Jesus Christ might be given to those who believe.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse (diatribe)",
+"criterion": "rhetorical question answered by μὴ γένοιτο with γάρ and ἀλλά explanation"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἡ ἐπαγγελία ἐκ πίστεως Ἰησοῦ Χριστοῦ δοθῇ τοῖς πιστεύουσιν",
+"gloss": "so that the promise from faith of Jesus Christ might be given to those believing",
+"class": "purpose",
+"who": "scripture (personified) / the giver of the promise"
+}
+],
+"divergence": "Edition marks the word order ἐκ νόμου ἄν (3.21); unverified.",
+"ambiguity": "πίστεως Ἰησοῦ Χριστοῦ: faith in or faithfulness of Jesus Christ.",
+"keyTerms": [
+{
+"lemma": "συγκλείω",
+"gloss": "shut up together"
+},
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "ζῳοποιέω",
+"gloss": "make alive"
+}
+]
+},
+{
+"id": "Gal.3.23a",
+"ref": "Gal.3.23",
+"end": "Gal.3.25",
+"heb": "Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν ὑπὸ νόμον ἐφρουρούμεθα ⸀συγκλειόμενοι εἰς τὴν μέλλουσαν πίστιν ἀποκαλυφθῆναι … ὥστε ὁ νόμος παιδαγωγὸς ἡμῶν γέγονεν εἰς Χριστόν, ἵνα ἐκ πίστεως δικαιωθῶμεν … ἐλθούσης δὲ τῆς πίστεως οὐκέτι ὑπὸ παιδαγωγόν ἐσμεν",
+"gloss": "before faith came we were guarded under law, shut up for the faith about to be revealed; so the law has become our custodian unto Christ, so that we might be justified from faith; but faith having come, we are no longer under a custodian",
+"claim": "Paul writes that before faith came we were held in custody under the law until faith should be revealed, so that the law became our custodian until/for Christ in order that we be justified by faith; now that faith has come we are no longer under a custodian.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"law",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐκ πίστεως δικαιωθῶμεν",
+"gloss": "so that we might be justified from faith",
+"class": "purpose",
+"who": "the law's custodial role (implicitly God's design)"
+}
+],
+"divergence": "Edition marks συγκλειόμενοι (συγκεκλεισμένοι in some witnesses); unverified.",
+"metaCandidate": "Greco-Roman household παιδαγωγός (slave child-minder)",
+"ambiguity": "εἰς Χριστόν may be temporal ('until Christ') or telic ('toward Christ').",
+"keyTerms": [
+{
+"lemma": "παιδαγωγός",
+"gloss": "custodian, child-guide"
+},
+{
+"lemma": "φρουρέω",
+"gloss": "guard"
+},
+{
+"lemma": "δικαιόω",
+"gloss": "justify"
+}
+]
+},
+{
+"id": "Gal.3.26a",
+"ref": "Gal.3.26",
+"end": "Gal.3.29",
+"heb": "πάντες γὰρ υἱοὶ θεοῦ ἐστε διὰ τῆς πίστεως ἐν Χριστῷ Ἰησοῦ … ὅσοι γὰρ εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε … οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ … ἄρα τοῦ Ἀβραὰμ σπέρμα ἐστέ, ⸀κατ’ ἐπαγγελίαν κληρονόμοι",
+"gloss": "for you are all sons of God through faith in Christ Jesus; for as many as were baptized into Christ have put on Christ; there is not Jew nor Greek, there is not slave nor free, there is not male and female … then you are Abraham's seed, heirs according to promise",
+"claim": "Paul writes that all the Galatians are sons of God through faith in Christ Jesus; those baptized into Christ have put on Christ; in him there is neither Jew nor Greek, slave nor free, male and female, for all are one in Christ Jesus; and if they are Christ's, they are Abraham's seed and heirs according to the promise.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gen.1.27",
+"type": "callback",
+"note": "pair 'male and female': Hebrew זָכָר וּנְקֵבָה; Greek OT ἄρσεν καὶ θῆλυ, the same words here; unverified",
+"to": [
+"Gen.1.27a"
+]
+},
+{
+"ref": "1Cor.12.13",
+"type": "repetition",
+"note": "εἴτε Ἰουδαῖοι εἴτε Ἕλληνες εἴτε δοῦλοι εἴτε ἐλεύθεροι with baptism",
+"to": [
+"1Cor.12.12a"
+]
+},
+{
+"ref": "Gal.3.16",
+"type": "back_reference",
+"note": "σπέρμα of Abraham identified with Christ",
+"to": [
+"Gal.3.15a"
+]
+}
+],
+"divergence": "Edition marks πάντες (3.28) and κατ’ (καὶ κατ’) as variant points; unverified.",
+"keyTerms": [
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "ἐνδύω",
+"gloss": "put on, clothe"
+},
+{
+"lemma": "κληρονόμος",
+"gloss": "heir"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.3.26a -> Gen.1.27: ἄρσεν καὶ θῆλυ"
+]
+},
+{
+"id": "Gal.4.1a",
+"ref": "Gal.4.1",
+"end": "Gal.4.3",
+"heb": "ἐφ’ ὅσον χρόνον ὁ κληρονόμος νήπιός ἐστιν, οὐδὲν διαφέρει δούλου κύριος πάντων ὤν … ὑπὸ ἐπιτρόπους ἐστὶ καὶ οἰκονόμους ἄχρι τῆς προθεσμίας τοῦ πατρός … ὑπὸ τὰ στοιχεῖα τοῦ κόσμου ⸀ἤμεθα δεδουλωμένοι",
+"gloss": "as long a time as the heir is a child, he differs nothing from a slave though being lord of all, but is under guardians and stewards until the date set by the father … under the elements of the world we were enslaved",
+"claim": "Paul writes that an heir while a minor is no different from a slave though owner of everything, being under guardians and managers until the time set by his father; so we too, when minors, were enslaved under the elements of the world.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter discourse (analogy)",
+"criterion": "legal illustration (λέγω δέ) applied by οὕτως καὶ ἡμεῖς"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks ἤμεθα (ἦμεν) as variant point; unverified.",
+"metaCandidate": "Greco-Roman guardianship law (ἐπίτροπος / tutela; father-appointed date of majority)",
+"ambiguity": "The meaning of τὰ στοιχεῖα τοῦ κόσμου is not defined in the text.",
+"keyTerms": [
+{
+"lemma": "νήπιος",
+"gloss": "infant, minor"
+},
+{
+"lemma": "ἐπίτροπος",
+"gloss": "guardian"
+},
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+}
+]
+},
+{
+"id": "Gal.4.4a",
+"ref": "Gal.4.4",
+"end": "Gal.4.5",
+"heb": "ὅτε δὲ ἦλθεν τὸ πλήρωμα τοῦ χρόνου, ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ, γενόμενον ἐκ γυναικός, γενόμενον ὑπὸ νόμον … ἵνα τοὺς ὑπὸ νόμον ἐξαγοράσῃ, ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν",
+"gloss": "but when the fullness of the time came, God sent forth his son, born of a woman, born under law, so that he might redeem those under law, so that we might receive the adoption",
+"claim": "Paul writes that when the fullness of time came God sent his Son, born of a woman and born under the law, to redeem those under the law so that we might receive adoption as sons.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τοὺς ὑπὸ νόμον ἐξαγοράσῃ",
+"gloss": "so that he might redeem those under law",
+"class": "purpose",
+"who": "God (in sending the Son)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν",
+"gloss": "so that we might receive the adoption",
+"class": "purpose",
+"who": "God (in sending the Son)"
+}
+],
+"keyTerms": [
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+},
+{
+"lemma": "ἐξαποστέλλω",
+"gloss": "send forth"
+},
+{
+"lemma": "υἱοθεσία",
+"gloss": "adoption"
+}
+]
+},
+{
+"id": "Gal.4.6a",
+"ref": "Gal.4.6",
+"end": "Gal.4.7",
+"heb": "ὅτι δέ ἐστε υἱοί, ἐξαπέστειλεν ὁ θεὸς τὸ πνεῦμα τοῦ υἱοῦ αὐτοῦ εἰς τὰς καρδίας ⸀ἡμῶν, κρᾶζον· Αββα ὁ πατήρ … ὥστε οὐκέτι εἶ δοῦλος ἀλλὰ υἱός· εἰ δὲ υἱός, καὶ κληρονόμος ⸂διὰ θεοῦ",
+"gloss": "and because you are sons, God sent forth the Spirit of his son into our hearts, crying: Abba, Father; so you are no longer a slave but a son; and if a son, also an heir through God",
+"claim": "Paul writes that because the Galatians are sons, God sent the Spirit of his Son into our hearts crying 'Abba, Father', so that each is no longer a slave but a son, and if a son then an heir through God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι δέ ἐστε υἱοί",
+"gloss": "because you are sons",
+"class": "causal",
+"who": "God (in sending the Spirit)"
+}
+],
+"links": [
+{
+"ref": "Rom.8.15",
+"type": "repetition",
+"note": "πνεῦμα ... ἐν ᾧ κράζομεν· Αββα ὁ πατήρ",
+"to": [
+"Rom.8.14a"
+]
+},
+{
+"ref": "Mark.14.36",
+"type": "repetition",
+"note": "Αββα ὁ πατήρ",
+"to": [
+"Mark.14.35a"
+]
+}
+],
+"divergence": "Edition marks ἡμῶν (ὑμῶν in some witnesses) and διὰ θεοῦ (with variants such as θεοῦ διὰ Χριστοῦ); unverified.",
+"ambiguity": "ὅτι may be causal ('because') or declarative ('as proof that').",
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "Αββα",
+"gloss": "Abba, father"
+},
+{
+"lemma": "κληρονόμος",
+"gloss": "heir"
+}
+]
+},
+{
+"id": "Gal.4.8a",
+"ref": "Gal.4.8",
+"end": "Gal.4.11",
+"heb": "τότε μὲν οὐκ εἰδότες θεὸν ἐδουλεύσατε τοῖς ⸂φύσει μὴ⸃ οὖσι θεοῖς … νῦν δὲ γνόντες θεόν, μᾶλλον δὲ γνωσθέντες ὑπὸ θεοῦ, πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα … ἡμέρας παρατηρεῖσθε καὶ μῆνας καὶ καιροὺς καὶ ἐνιαυτούς … φοβοῦμαι ὑμᾶς μή πως εἰκῇ κεκοπίακα εἰς ὑμᾶς",
+"gloss": "then, not knowing God, you served those who by nature are not gods; but now having known God, or rather having been known by God, how do you turn back again to the weak and poor elements … you observe days and months and seasons and years … I fear for you lest somehow I have laboured over you in vain",
+"claim": "Paul writes that formerly, not knowing God, the Galatians served beings that by nature are not gods; now that they know God, or rather are known by God, he asks how they can turn back to the weak and poor elements to be enslaved again, observing days, months, seasons and years, and says he fears his labour for them was in vain.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the gods the Galatians formerly served",
+"ref": "Gal.4.8",
+"note": "τοῖς φύσει μὴ οὖσι θεοῖς, 'by nature not gods'"
+},
+{
+"evaluator": "Paul",
+"of": "the elements",
+"ref": "Gal.4.9",
+"note": "ἀσθενῆ καὶ πτωχὰ, 'weak and poor'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "γνόντες θεόν, μᾶλλον δὲ γνωσθέντες ὑπὸ θεοῦ",
+"note": "'rather' (μᾶλλον): being known by God is put above knowing God"
+},
+"divergence": "Edition marks word order φύσει μή and δουλεύειν (-σαι) as variant points; unverified.",
+"keyTerms": [
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+},
+{
+"lemma": "στοιχεῖον",
+"gloss": "element"
+},
+{
+"lemma": "παρατηρέω",
+"gloss": "observe"
+}
+]
+},
+{
+"id": "Gal.4.12a",
+"ref": "Gal.4.12",
+"end": "Gal.4.16",
+"heb": "Γίνεσθε ὡς ἐγώ, ὅτι κἀγὼ ὡς ὑμεῖς … δι’ ἀσθένειαν τῆς σαρκὸς εὐηγγελισάμην ὑμῖν τὸ πρότερον … ἀλλὰ ὡς ἄγγελον θεοῦ ἐδέξασθέ με, ὡς Χριστὸν Ἰησοῦν … ὥστε ἐχθρὸς ὑμῶν γέγονα ἀληθεύων ὑμῖν",
+"gloss": "become as I am, because I also as you … through a weakness of the flesh I preached the gospel to you the first time … but as an angel of God you received me, as Christ Jesus … so have I become your enemy by telling you the truth?",
+"claim": "Paul urges the Galatians to become as he is since he became as they are; he recalls that he first preached to them because of a bodily weakness, which was a trial to them that they did not despise but received him as an angel of God, as Christ Jesus, and would have torn out their eyes for him; he asks whether he has become their enemy by telling the truth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "the Galatians (as recalled by Paul)",
+"of": "Paul",
+"ref": "Gal.4.14",
+"note": "received ὡς ἄγγελον θεοῦ ... ὡς Χριστὸν Ἰησοῦν"
+},
+{
+"evaluator": "Paul",
+"of": "the Galatians",
+"ref": "Gal.4.15",
+"note": "they bore him such goodwill they would have given him their eyes"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks ὑμῶν (4.14; μου in some witnesses) and ποῦ οὖν (τίς οὖν) as variant points; unverified.",
+"ambiguity": "The nature of the 'weakness of the flesh' is not specified.",
+"keyTerms": [
+{
+"lemma": "ἀσθένεια",
+"gloss": "weakness"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel, messenger"
+},
+{
+"lemma": "ἐχθρός",
+"gloss": "enemy"
+}
+]
+},
+{
+"id": "Gal.4.17a",
+"ref": "Gal.4.17",
+"end": "Gal.4.20",
+"heb": "ζηλοῦσιν ὑμᾶς οὐ καλῶς, ἀλλὰ ἐκκλεῖσαι ὑμᾶς θέλουσιν, ἵνα αὐτοὺς ζηλοῦτε … τέκνα μου, οὓς πάλιν ὠδίνω ⸀μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν … ὅτι ἀποροῦμαι ἐν ὑμῖν",
+"gloss": "they court you not well, but they want to shut you out, so that you may court them … my children, for whom I am again in labour until Christ is formed in you … because I am perplexed about you",
+"claim": "Paul writes that the rivals court the Galatians with bad intent, wanting to exclude them so that the Galatians will court them; it is good to be courted in a good cause always, not only when he is present; he calls them his children for whom he again suffers birth pains until Christ is formed in them, and wishes he could be present and change his tone, being perplexed about them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the rivals",
+"ref": "Gal.4.17",
+"note": "ζηλοῦσιν ... οὐ καλῶς, 'court you not well', seeking to exclude"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτοὺς ζηλοῦτε",
+"gloss": "so that you may court them",
+"class": "purpose",
+"who": "the rivals"
+}
+],
+"divergence": "Edition marks δέ (4.18), τέκνα (τεκνία), μέχρις (ἄχρις) as variant points; unverified.",
+"keyTerms": [
+{
+"lemma": "ζηλόω",
+"gloss": "be zealous for, court"
+},
+{
+"lemma": "ὠδίνω",
+"gloss": "be in labour"
+},
+{
+"lemma": "μορφόω",
+"gloss": "form"
+}
+]
+},
+{
+"id": "Gal.4.21a",
+"ref": "Gal.4.21",
+"end": "Gal.4.23",
+"heb": "οἱ ὑπὸ νόμον θέλοντες εἶναι, τὸν νόμον οὐκ ἀκούετε … γέγραπται γὰρ ὅτι Ἀβραὰμ δύο υἱοὺς ἔσχεν, ἕνα ἐκ τῆς παιδίσκης καὶ ἕνα ἐκ τῆς ἐλευθέρας … ὁ μὲν ἐκ τῆς παιδίσκης κατὰ σάρκα γεγέννηται, ὁ δὲ ἐκ τῆς ἐλευθέρας ⸀δι’ ἐπαγγελίας",
+"gloss": "you who want to be under law, do you not hear the law? for it is written that Abraham had two sons, one from the slave girl and one from the free woman; but the one from the slave girl was born according to flesh, the one from the free woman through promise",
+"claim": "Paul asks those wanting to be under the law whether they hear the law, citing what is written: Abraham had two sons, one by the slave woman and one by the free woman, the one born according to the flesh, the other through promise.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "question followed by summary of narrative introduced by γέγραπται"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gen.16.15",
+"type": "back_reference",
+"note": "Hagar bears Abram a son (Hebrew וַתֵּלֶד הָגָר לְאַבְרָם בֵּן)",
+"to": [
+"Gen.16.15a"
+]
+},
+{
+"ref": "Gen.21.2",
+"type": "back_reference",
+"note": "Sarah bears Abraham a son (Hebrew וַתֵּלֶד שָׂרָה לְאַבְרָהָם בֵּן)",
+"to": [
+"Gen.21.1a"
+]
+}
+],
+"divergence": "Edition marks δι’ (διά τῆς) as variant point; unverified.",
+"ambiguity": "The law (ὁ νόμος) here designates the written Genesis narrative; neither woman is named in 4.22-23.",
+"keyTerms": [
+{
+"lemma": "παιδίσκη",
+"gloss": "slave girl"
+},
+{
+"lemma": "ἐλεύθερος",
+"gloss": "free"
+},
+{
+"lemma": "γέγραπται",
+"gloss": "it is written"
+}
+]
+},
+{
+"id": "Gal.4.24a",
+"ref": "Gal.4.24",
+"end": "Gal.4.27",
+"heb": "ἅτινά ἐστιν ἀλληγορούμενα· αὗται γάρ εἰσιν δύο διαθῆκαι, μία μὲν ἀπὸ ὄρους Σινᾶ, εἰς δουλείαν γεννῶσα, ἥτις ἐστὶν Ἁγάρ … Σινᾶ ὄρος ἐστὶν ἐν τῇ Ἀραβίᾳ, συστοιχεῖ δὲ τῇ νῦν Ἰερουσαλήμ … ἡ δὲ ἄνω Ἰερουσαλὴμ ἐλευθέρα ἐστίν, ἥτις ἐστὶν ⸀μήτηρ ἡμῶν … Εὐφράνθητι, στεῖρα ἡ οὐ τίκτουσα, ῥῆξον καὶ βόησον, ἡ οὐκ ὠδίνουσα· ὅτι πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τῆς ἐχούσης τὸν ἄνδρα",
+"gloss": "which things are spoken allegorically; for these are two covenants, one from Mount Sinai, bearing to slavery, which is Hagar … Sinai is a mountain in Arabia, and corresponds to the present Jerusalem … but the Jerusalem above is free, which is our mother … Rejoice, barren one who does not bear; break forth and shout, you who are not in labour; for many are the children of the desolate one, more than of her who has the husband",
+"claim": "Paul states that these things are spoken allegorically: the two women are two covenants, one from Mount Sinai bearing children into slavery, which is Hagar; Hagar/Sinai is a mountain in Arabia and corresponds to the present Jerusalem, which is in slavery with her children, while the Jerusalem above is free and is our mother; he cites the written word calling the barren woman to rejoice, since the desolate one's children outnumber those of the married woman.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse (allegorical interpretation)",
+"criterion": "explicit label ἀλληγορούμενα with identifications ἥτις ἐστίν and citation introduced by γέγραπται"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τῆς ἐχούσης τὸν ἄνδρα",
+"note": "the desolate woman's children are 'more than' those of the woman with a husband"
+},
+"links": [
+{
+"ref": "Isa.54.1",
+"type": "quotation",
+"note": "Hebrew רָנִּי עֲקָרָה לֹא יָלָדָה ... כִּי־רַבִּים בְּנֵי־שׁוֹמֵמָה מִבְּנֵי בְעוּלָה; Greek OT εὐφράνθητι στεῖρα ἡ οὐ τίκτουσα ... ὅτι πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τῆς ἐχούσης τὸν ἄνδρα; Paul's wording appears to agree with the Greek OT; unverified",
+"to": [
+"Isa.54.1a"
+]
+},
+{
+"ref": "Gal.4.22",
+"type": "back_reference",
+"note": "the two women παιδίσκη / ἐλευθέρα",
+"to": [
+"Gal.4.21a"
+]
+}
+],
+"divergence": "Edition marks τὸ δὲ Ἁγάρ (4.25; γάρ, and omission of Ἁγάρ, in some witnesses), δουλεύει γάρ, and μήτηρ (πάντων added); unverified.",
+"metaCandidate": "Location of Mount Sinai in Arabia (Nabataean territory); Arabic place-name hagar",
+"ambiguity": "Which covenant the second woman represents is not stated explicitly; the free woman is not named.",
+"flag": {
+"reason": "Text and sense of 4.25a (τὸ δὲ Ἁγὰρ Σινᾶ ὄρος) are uncertain; citation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀλληγορέω",
+"gloss": "speak allegorically"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "Σινᾶ",
+"gloss": "Sinai"
+},
+{
+"lemma": "στεῖρα",
+"gloss": "barren woman"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.4.24a -> Isa.54.1: εὐφράνθητι στεῖρα ἡ οὐ τίκτουσα",
+"link_words_not_in_target: Gal.4.24a -> Isa.54.1: ὅτι πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τ"
+]
+},
+{
+"id": "Gal.4.28a",
+"ref": "Gal.4.28",
+"end": "Gal.4.31",
+"heb": "ὑμεῖς δέ, ἀδελφοί, κατὰ Ἰσαὰκ ἐπαγγελίας τέκνα ἐστέ … ὥσπερ τότε ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκε τὸν κατὰ πνεῦμα, οὕτως καὶ νῦν … ἀλλὰ τί λέγει ἡ γραφή; Ἔκβαλε τὴν παιδίσκην καὶ τὸν υἱὸν αὐτῆς, οὐ γὰρ μὴ ⸀κληρονομήσει ὁ υἱὸς τῆς παιδίσκης μετὰ τοῦ υἱοῦ τῆς ἐλευθέρας … οὐκ ἐσμὲν παιδίσκης τέκνα ἀλλὰ τῆς ἐλευθέρας",
+"gloss": "but you, brothers, are children of promise like Isaac … just as then the one born according to flesh persecuted the one according to Spirit, so also now … but what does the scripture say? Cast out the slave girl and her son, for the son of the slave girl shall certainly not inherit with the son of the free woman … we are not children of a slave girl but of the free woman",
+"claim": "Paul tells the Galatians that they are children of promise like Isaac; as then the one born by the flesh persecuted the one born by the Spirit, so it is now; scripture says to cast out the slave woman and her son, since the slave's son will not inherit with the free woman's son; therefore they are children of the free woman.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "letter discourse (scriptural argument)",
+"criterion": "application followed by citation introduced by τί λέγει ἡ γραφή and conclusion διό"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Gen.21.10",
+"type": "quotation",
+"note": "Hebrew גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת־בְּנָהּ כִּי לֹא יִירַשׁ בֶּן־הָאָמָה הַזֹּאת עִם־בְּנִי עִם־יִצְחָק; Greek OT similar with 'with my son Isaac'; Paul has 'with the son of the free woman', agreeing with neither verbatim; unverified",
+"to": [
+"Gen.21.8a"
+]
+},
+{
+"ref": "Gen.21.9",
+"type": "back_reference",
+"note": "Ishmael's conduct toward Isaac: Hebrew מְצַחֵק ('laughing/playing'); Paul describes it as ἐδίωκε, 'persecuted'; unverified",
+"to": [
+"Gen.21.8a"
+]
+}
+],
+"divergence": "Edition marks 4.28 wording (ἡμεῖς ... ἐσμέν in some witnesses), κληρονομήσει (-ῃ), διό (ἄρα) as variant points; unverified.",
+"flag": {
+"reason": "Paul's 'persecuted' has no verbatim basis in Gen 21:9 (MT מְצַחֵק); citation wording unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "ἐκβάλλω",
+"gloss": "cast out"
+},
+{
+"lemma": "κληρονομέω",
+"gloss": "inherit"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.4.28a -> Gen.21.9: ἐδίωκε"
+]
+},
+{
+"id": "Gal.5.1a",
+"ref": "Gal.5.1",
+"end": "Gal.5.1",
+"heb": "τῇ ἐλευθερίᾳ ⸂ἡμᾶς Χριστὸς ἠλευθέρωσεν· στήκετε οὖν⸃ καὶ μὴ πάλιν ζυγῷ δουλείας ἐνέχεσθε",
+"gloss": "for freedom Christ set us free; stand firm therefore and do not again be held in a yoke of slavery",
+"claim": "Paul states that Christ set believers free for freedom, and commands the Galatians to stand firm and not submit again to a yoke of slavery.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τῇ ἐλευθερίᾳ",
+"gloss": "for freedom",
+"class": "purpose",
+"who": "Christ"
+}
+],
+"divergence": "Edition marks word order and position of οὖν; unverified.",
+"ambiguity": "τῇ ἐλευθερίᾳ may be dative of purpose ('for freedom') or instrument ('with freedom').",
+"keyTerms": [
+{
+"lemma": "ἐλευθερόω",
+"gloss": "set free"
+},
+{
+"lemma": "ζυγός",
+"gloss": "yoke"
+},
+{
+"lemma": "δουλεία",
+"gloss": "slavery"
+}
+]
+},
+{
+"id": "Gal.5.2a",
+"ref": "Gal.5.2",
+"end": "Gal.5.4",
+"heb": "Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν ὅτι ἐὰν περιτέμνησθε Χριστὸς ὑμᾶς οὐδὲν ὠφελήσει … ὀφειλέτης ἐστὶν ὅλον τὸν νόμον ποιῆσαι … κατηργήθητε ⸀ἀπὸ Χριστοῦ οἵτινες ἐν νόμῳ δικαιοῦσθε, τῆς χάριτος ἐξεπέσατε",
+"gloss": "see, I Paul say to you that if you get circumcised Christ will profit you nothing … he is a debtor to do the whole law … you were severed from Christ, you who are being justified by law; you fell from grace",
+"claim": "Paul declares that if the Galatians are circumcised Christ will be of no benefit to them; every man who is circumcised is obliged to do the whole law; those seeking justification by law are cut off from Christ and have fallen from grace.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter discourse (solemn declaration)",
+"criterion": "first-person asseveration Ἴδε ἐγὼ Παῦλος λέγω / μαρτύρομαι"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks ἀπό (τοῦ added) at 5.4; unverified.",
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "ὀφειλέτης",
+"gloss": "debtor"
+},
+{
+"lemma": "καταργέω",
+"gloss": "sever, nullify"
+},
+{
+"lemma": "ἐκπίπτω",
+"gloss": "fall away"
+}
+]
+},
+{
+"id": "Gal.5.5a",
+"ref": "Gal.5.5",
+"end": "Gal.5.6",
+"heb": "ἡμεῖς γὰρ πνεύματι ἐκ πίστεως ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα … ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις δι’ ἀγάπης ἐνεργουμένη",
+"gloss": "for we by the Spirit from faith eagerly await the hope of righteousness; for in Christ Jesus neither circumcision avails anything nor uncircumcision, but faith working through love",
+"claim": "Paul writes that by the Spirit and from faith believers await the hope of righteousness, since in Christ Jesus neither circumcision nor uncircumcision has any force, but faith working through love.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις δι’ ἀγάπης ἐνεργουμένη",
+"note": "faith working through love is set above both circumcision and uncircumcision, which count for nothing"
+},
+"links": [
+{
+"ref": "Gal.6.15",
+"type": "repetition",
+"note": "οὔτε ... περιτομή τι ... οὔτε ἀκροβυστία, ἀλλὰ ...",
+"to": [
+"Gal.6.14a"
+]
+},
+{
+"ref": "1Cor.7.19",
+"type": "repetition",
+"note": "ἡ περιτομὴ οὐδέν ἐστιν καὶ ἡ ἀκροβυστία οὐδέν ἐστιν, ἀλλὰ ...",
+"to": [
+"1Cor.7.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀπεκδέχομαι",
+"gloss": "eagerly await"
+},
+{
+"lemma": "ἰσχύω",
+"gloss": "have force"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Gal.5.7a",
+"ref": "Gal.5.7",
+"end": "Gal.5.10",
+"heb": "Ἐτρέχετε καλῶς· τίς ὑμᾶς ἐνέκοψεν ⸀τῇ ἀληθείᾳ μὴ πείθεσθαι … μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ … ὁ δὲ ταράσσων ὑμᾶς βαστάσει τὸ κρίμα, ὅστις ⸀ἐὰν ᾖ",
+"gloss": "you were running well; who hindered you from obeying the truth? … a little leaven leavens the whole lump … but the one troubling you will bear the judgment, whoever he may be",
+"claim": "Paul tells the Galatians they were running well and asks who hindered them from obeying the truth; this persuasion is not from the one who calls them; a little leaven leavens the whole lump; he is confident in the Lord that they will think no differently, and the one troubling them will bear the judgment, whoever he is.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the Galatians",
+"ref": "Gal.5.7",
+"note": "Ἐτρέχετε καλῶς, 'you were running well'"
+},
+{
+"evaluator": "Paul",
+"of": "the troubler",
+"ref": "Gal.5.10",
+"note": "βαστάσει τὸ κρίμα, 'will bear the judgment'"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "1Cor.5.6",
+"type": "repetition",
+"note": "μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ (verbatim)",
+"to": [
+"1Cor.5.6a"
+]
+}
+],
+"divergence": "Edition marks τῇ (5.7) and ἐάν (5.10) as variant points; unverified.",
+"ambiguity": "The troubler is not named; 'the one calling you' (5.8) is not named.",
+"keyTerms": [
+{
+"lemma": "ἐγκόπτω",
+"gloss": "hinder"
+},
+{
+"lemma": "ζύμη",
+"gloss": "leaven"
+},
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "Gal.5.11a",
+"ref": "Gal.5.11",
+"end": "Gal.5.12",
+"heb": "ἐγὼ δέ, ἀδελφοί, εἰ περιτομὴν ἔτι κηρύσσω, τί ἔτι διώκομαι; ἄρα κατήργηται τὸ σκάνδαλον τοῦ σταυροῦ … ὄφελον καὶ ἀποκόψονται οἱ ἀναστατοῦντες ὑμᾶς",
+"gloss": "but I, brothers, if I still proclaim circumcision, why am I still persecuted? then the offence of the cross has been abolished; would that those upsetting you would even cut themselves off",
+"claim": "Paul asks why he is still persecuted if he still preaches circumcision, for then the offence of the cross would be removed, and wishes that those unsettling the Galatians would castrate themselves.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those unsettling the Galatians",
+"ref": "Gal.5.12",
+"note": "wish that they would 'cut themselves off' (ἀποκόψονται)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"ambiguity": "ἔτι may imply that someone claims Paul still preaches circumcision; the text does not say who.",
+"keyTerms": [
+{
+"lemma": "σκάνδαλον",
+"gloss": "offence, stumbling block"
+},
+{
+"lemma": "σταυρός",
+"gloss": "cross"
+},
+{
+"lemma": "ἀποκόπτω",
+"gloss": "cut off, castrate"
+}
+]
+},
+{
+"id": "Gal.5.13a",
+"ref": "Gal.5.13",
+"end": "Gal.5.15",
+"heb": "Ὑμεῖς γὰρ ἐπ’ ἐλευθερίᾳ ἐκλήθητε, ἀδελφοί· μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί, ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις … ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ ⸀πεπλήρωται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς ⸀σεαυτόν … βλέπετε μὴ ὑπ’ ἀλλήλων ἀναλωθῆτε",
+"gloss": "for you were called for freedom, brothers; only not the freedom as an opportunity for the flesh, but through love serve one another; for the whole law has been fulfilled in one word, in this: You shall love your neighbour as yourself … watch out lest you be consumed by one another",
+"claim": "Paul writes that the Galatians were called to freedom, but are not to use it as an opportunity for the flesh, but through love serve one another, since the whole law is fulfilled in one word, 'You shall love your neighbour as yourself'; if they bite and devour one another they will be consumed by one another.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"law",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter discourse (exhortation)",
+"criterion": "imperatives grounded by γάρ and a cited commandment"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται",
+"note": "one commandment (love of neighbour) is said to fulfil the whole law"
+},
+"links": [
+{
+"ref": "Lev.19.18",
+"type": "quotation",
+"note": "Hebrew וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ; Greek OT ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν; Paul's wording agrees with the Greek OT; unverified",
+"to": [
+"Lev.19.17a"
+]
+},
+{
+"ref": "Rom.13.9",
+"type": "repetition",
+"note": "ἐν τῷ λόγῳ τούτῳ ἀνακεφαλαιοῦται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν",
+"to": [
+"Rom.13.8a"
+]
+}
+],
+"divergence": "Edition marks πεπλήρωται (πληροῦται) and σεαυτόν (ἑαυτόν) as variant points; unverified.",
+"flag": {
+"reason": "Citation wording relative to MT/LXX unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐλευθερία",
+"gloss": "freedom"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+},
+{
+"lemma": "πλησίον",
+"gloss": "neighbour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.5.13a -> Lev.19.18: ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν"
+]
+},
+{
+"id": "Gal.5.16a",
+"ref": "Gal.5.16",
+"end": "Gal.5.18",
+"heb": "πνεύματι περιπατεῖτε καὶ ἐπιθυμίαν σαρκὸς οὐ μὴ τελέσητε … ἡ γὰρ σὰρξ ἐπιθυμεῖ κατὰ τοῦ πνεύματος, τὸ δὲ πνεῦμα κατὰ τῆς σαρκός … ἵνα μὴ ἃ ⸀ἐὰν θέλητε ταῦτα ποιῆτε … εἰ δὲ πνεύματι ἄγεσθε, οὐκ ἐστὲ ὑπὸ νόμον",
+"gloss": "walk by the Spirit and you will certainly not complete the desire of flesh; for the flesh desires against the Spirit, and the Spirit against the flesh … so that you may not do the things that you wish … but if you are led by the Spirit, you are not under law",
+"claim": "Paul commands the Galatians to walk by the Spirit, saying they will then not carry out the desire of the flesh; flesh and Spirit desire against each other and are opposed, so that they do not do whatever they wish; if led by the Spirit they are not under law.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"law",
+"reality"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα ποιῆτε",
+"gloss": "so that you do not do the things you wish",
+"class": "result",
+"who": "the mutual opposition of flesh and Spirit"
+}
+],
+"divergence": "Edition marks γάρ (δέ) and word order ἀλλήλοις ἀντίκειται, ἐάν (ἄν) as variant points; unverified.",
+"flag": {
+"reason": "Whether the ἵνα clause of 5.17 is result or purpose, and whose wish is thwarted, is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "ἀντίκειμαι",
+"gloss": "be opposed"
+}
+]
+},
+{
+"id": "Gal.5.19a",
+"ref": "Gal.5.19",
+"end": "Gal.5.21",
+"heb": "φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός, ἅτινά ⸀ἐστιν πορνεία, ἀκαθαρσία, ἀσέλγεια … εἰδωλολατρία, φαρμακεία … ἃ προλέγω ὑμῖν ⸀καθὼς προεῖπον ὅτι οἱ τὰ τοιαῦτα πράσσοντες βασιλείαν θεοῦ οὐ κληρονομήσουσιν",
+"gloss": "and the works of the flesh are evident, which are sexual immorality, impurity, licentiousness, idolatry, sorcery … which I tell you beforehand, just as I said before, that those who practise such things will not inherit the kingdom of God",
+"claim": "Paul lists the works of the flesh as evident: sexual immorality, impurity, licentiousness, idolatry, sorcery, enmities, strife, jealousy, outbursts of anger, rivalries, dissensions, factions, envies, drunkenness, revelries and the like, and repeats his earlier warning that those who practise such things will not inherit the kingdom of God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "vice list",
+"criterion": "asyndetic catalogue of nouns followed by warning"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "1Cor.6.10",
+"type": "repetition",
+"note": "βασιλείαν θεοῦ ... οὐ κληρονομήσουσιν after a vice list",
+"to": [
+"1Cor.6.9a"
+]
+}
+],
+"divergence": "Edition marks ἐστιν (5.19; μοιχεία added in some witnesses), ἔρις ζῆλος (plural), φθόνοι (φόνοι added), καθώς (καί) as variant points; unverified.",
+"ambiguity": "προεῖπον refers back to Paul's earlier oral teaching, which is not recorded here.",
+"keyTerms": [
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Gal.5.22a",
+"ref": "Gal.5.22",
+"end": "Gal.5.23",
+"heb": "Ὁ δὲ καρπὸς τοῦ πνεύματός ἐστιν ἀγάπη, χαρά, εἰρήνη, μακροθυμία, χρηστότης, ἀγαθωσύνη, πίστις … πραΰτης, ἐγκράτεια· κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος",
+"gloss": "but the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law",
+"claim": "Paul writes that the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control, and that there is no law against such things.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "virtue list",
+"criterion": "asyndetic catalogue of nouns with singular καρπός"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "καρπός",
+"gloss": "fruit"
+},
+{
+"lemma": "μακροθυμία",
+"gloss": "patience"
+},
+{
+"lemma": "ἐγκράτεια",
+"gloss": "self-control"
+}
+]
+},
+{
+"id": "Gal.5.24a",
+"ref": "Gal.5.24",
+"end": "Gal.5.26",
+"heb": "οἱ δὲ τοῦ ⸀Χριστοῦ τὴν σάρκα ἐσταύρωσαν σὺν τοῖς παθήμασιν καὶ ταῖς ἐπιθυμίαις … εἰ ζῶμεν πνεύματι, πνεύματι καὶ στοιχῶμεν … μὴ γινώμεθα κενόδοξοι",
+"gloss": "and those of the Christ have crucified the flesh with its passions and desires; if we live by the Spirit, by the Spirit let us also keep in step … let us not become conceited",
+"claim": "Paul states that those who belong to Christ have crucified the flesh with its passions and desires, and exhorts that, living by the Spirit, they also walk in line with the Spirit, not becoming conceited, provoking or envying one another.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks Χριστοῦ (5.24; Χριστοῦ Ἰησοῦ in some witnesses); unverified.",
+"keyTerms": [
+{
+"lemma": "σταυρόω",
+"gloss": "crucify"
+},
+{
+"lemma": "στοιχέω",
+"gloss": "keep in line"
+},
+{
+"lemma": "κενόδοξος",
+"gloss": "conceited"
+}
+]
+},
+{
+"id": "Gal.6.1a",
+"ref": "Gal.6.1",
+"end": "Gal.6.2",
+"heb": "ὑμεῖς οἱ πνευματικοὶ καταρτίζετε τὸν τοιοῦτον ἐν πνεύματι πραΰτητος, σκοπῶν σεαυτόν, μὴ καὶ σὺ πειρασθῇς … ἀλλήλων τὰ βάρη βαστάζετε, καὶ οὕτως ⸀ἀναπληρώσετε τὸν νόμον τοῦ Χριστοῦ",
+"gloss": "you who are spiritual restore such a one in a spirit of gentleness, watching yourself lest you also be tempted; bear one another's burdens, and so you will fulfil the law of the Christ",
+"claim": "Paul instructs the spiritual among the Galatians to restore gently anyone caught in a trespass, watching themselves lest they too be tempted, and to bear one another's burdens, so fulfilling the law of Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter exhortation (instruction)",
+"criterion": "conditional case followed by imperatives"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μὴ καὶ σὺ πειρασθῇς",
+"gloss": "lest you also be tempted",
+"class": "negative_purpose",
+"who": "the restorer"
+}
+],
+"divergence": "Edition marks ἀναπληρώσετε (ἀναπληρώσατε) as variant point; unverified.",
+"keyTerms": [
+{
+"lemma": "καταρτίζω",
+"gloss": "restore"
+},
+{
+"lemma": "βάρος",
+"gloss": "burden"
+},
+{
+"lemma": "νόμος τοῦ Χριστοῦ",
+"gloss": "law of Christ"
+}
+]
+},
+{
+"id": "Gal.6.3a",
+"ref": "Gal.6.3",
+"end": "Gal.6.5",
+"heb": "εἰ γὰρ δοκεῖ τις εἶναί τι μηδὲν ὤν, ⸂φρεναπατᾷ ἑαυτόν … τὸ δὲ ἔργον ἑαυτοῦ δοκιμαζέτω ἕκαστος … ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει",
+"gloss": "for if anyone thinks he is something, being nothing, he deceives himself … let each test his own work … for each will bear his own load",
+"claim": "Paul writes that whoever thinks himself something when he is nothing deceives himself; each should test his own work and then have grounds for boasting in himself alone and not in comparison with another, for each will carry his own load.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter exhortation (maxims)",
+"criterion": "third-person imperatives and gnomic future"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "φρεναπατάω",
+"gloss": "deceive"
+},
+{
+"lemma": "δοκιμάζω",
+"gloss": "test"
+},
+{
+"lemma": "φορτίον",
+"gloss": "load"
+}
+]
+},
+{
+"id": "Gal.6.6a",
+"ref": "Gal.6.6",
+"end": "Gal.6.6",
+"heb": "Κοινωνείτω δὲ ὁ κατηχούμενος τὸν λόγον τῷ κατηχοῦντι ἐν πᾶσιν ἀγαθοῖς",
+"gloss": "let the one taught the word share with the one teaching in all good things",
+"claim": "Paul instructs that the one who is taught the word share all good things with the one who teaches.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter exhortation (instruction)",
+"criterion": "third-person imperative"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "κατηχέω",
+"gloss": "instruct"
+},
+{
+"lemma": "κοινωνέω",
+"gloss": "share"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Gal.6.7a",
+"ref": "Gal.6.7",
+"end": "Gal.6.8",
+"heb": "μὴ πλανᾶσθε, θεὸς οὐ μυκτηρίζεται· ὃ γὰρ ⸀ἐὰν σπείρῃ ἄνθρωπος, τοῦτο καὶ θερίσει … ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ ἐκ τῆς σαρκὸς θερίσει φθοράν, ὁ δὲ σπείρων εἰς τὸ πνεῦμα ἐκ τοῦ πνεύματος θερίσει ζωὴν αἰώνιον",
+"gloss": "do not be deceived, God is not mocked; for whatever a man sows, this he will also reap; for the one sowing to his own flesh will from the flesh reap corruption, but the one sowing to the Spirit will from the Spirit reap eternal life",
+"claim": "Paul warns that God is not mocked: whatever a person sows he will reap; sowing to one's flesh reaps corruption from the flesh, sowing to the Spirit reaps eternal life from the Spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "letter exhortation (proverb with application)",
+"criterion": "agricultural maxim followed by antithetical parallel clauses"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"keyTerms": [
+{
+"lemma": "μυκτηρίζω",
+"gloss": "mock"
+},
+{
+"lemma": "θερίζω",
+"gloss": "reap"
+},
+{
+"lemma": "φθορά",
+"gloss": "corruption"
+},
+{
+"lemma": "ζωὴ αἰώνιος",
+"gloss": "eternal life"
+}
+]
+},
+{
+"id": "Gal.6.9a",
+"ref": "Gal.6.9",
+"end": "Gal.6.10",
+"heb": "τὸ δὲ καλὸν ποιοῦντες μὴ ⸀ἐγκακῶμεν, καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι … ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως",
+"gloss": "let us not grow weary doing good, for in its own time we will reap if we do not give up … let us work the good toward all, but especially toward those of the household of the faith",
+"claim": "Paul exhorts that they not tire of doing good, for they will reap in due time if they do not give up, and that while they have opportunity they do good to all, especially to members of the household of faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter exhortation",
+"criterion": "hortatory subjunctives"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως",
+"note": "superlative 'especially': the household of faith ranked first among all to whom good is done"
+},
+"divergence": "Edition marks ἐγκακῶμεν (ἐκκακῶμεν) and ἔχομεν (ἔχωμεν) as variant points; unverified.",
+"keyTerms": [
+{
+"lemma": "ἐγκακέω",
+"gloss": "grow weary"
+},
+{
+"lemma": "καιρός",
+"gloss": "time, season"
+},
+{
+"lemma": "οἰκεῖος",
+"gloss": "member of household"
+}
+]
+},
+{
+"id": "Gal.6.11a",
+"ref": "Gal.6.11",
+"end": "Gal.6.11",
+"heb": "Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί",
+"gloss": "see with what large letters I have written to you with my own hand",
+"claim": "Paul draws attention to the large letters in which he writes to them with his own hand.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "letter closing (autograph)",
+"criterion": "first-person notice of handwriting"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "1Cor.16.21",
+"type": "formula",
+"note": "autograph notice τῇ ἐμῇ χειρί",
+"to": [
+"1Cor.16.19a"
+]
+}
+],
+"ambiguity": "Whether ἔγραψα refers to the closing lines or the whole letter is not stated.",
+"keyTerms": [
+{
+"lemma": "γράμμα",
+"gloss": "letter (of the alphabet)"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "χείρ",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "Gal.6.12a",
+"ref": "Gal.6.12",
+"end": "Gal.6.13",
+"heb": "ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ⸀ἵνα τῷ σταυρῷ τοῦ ⸀Χριστοῦ ⸀μὴ διώκωνται … οὐδὲ γὰρ οἱ ⸀περιτεμνόμενοι αὐτοὶ νόμον φυλάσσουσιν, ἀλλὰ θέλουσιν ὑμᾶς περιτέμνεσθαι ἵνα ἐν τῇ ὑμετέρᾳ σαρκὶ καυχήσωνται",
+"gloss": "as many as wish to make a good showing in the flesh, these compel you to be circumcised, only so that they may not be persecuted for the cross of the Christ; for not even those being circumcised themselves keep the law, but they want you to be circumcised so that they may boast in your flesh",
+"claim": "Paul writes that those who want to make a good showing in the flesh compel the Galatians to be circumcised only to avoid persecution for the cross of Christ; even the circumcised do not keep the law themselves, but want the Galatians circumcised in order to boast in their flesh.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those compelling circumcision",
+"ref": "Gal.6.12",
+"note": "they seek a good showing in the flesh, avoid persecution, do not keep the law, and want to boast in the Galatians' flesh"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "μόνον ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται",
+"gloss": "only so that they may not be persecuted for the cross of the Christ",
+"class": "negative_purpose",
+"who": "those compelling circumcision"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἐν τῇ ὑμετέρᾳ σαρκὶ καυχήσωνται",
+"gloss": "so that they may boast in your flesh",
+"class": "purpose",
+"who": "those compelling circumcision"
+}
+],
+"divergence": "Edition marks ἵνα, Χριστοῦ (Ἰησοῦ added), μή, περιτεμνόμενοι (περιτετμημένοι) as variant points; unverified.",
+"ambiguity": "οἱ περιτεμνόμενοι may denote the agitators or those being circumcised among the Galatians.",
+"keyTerms": [
+{
+"lemma": "εὐπροσωπέω",
+"gloss": "make a good showing"
+},
+{
+"lemma": "ἀναγκάζω",
+"gloss": "compel"
+},
+{
+"lemma": "φυλάσσω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Gal.6.14a",
+"ref": "Gal.6.14",
+"end": "Gal.6.16",
+"heb": "ἐμοὶ δὲ μὴ γένοιτο καυχᾶσθαι εἰ μὴ ἐν τῷ σταυρῷ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, δι’ οὗ ἐμοὶ κόσμος ἐσταύρωται ⸀κἀγὼ κόσμῳ … περιτομή τί ⸀ἐστιν οὔτε ἀκροβυστία, ἀλλὰ καινὴ κτίσις … εἰρήνη ἐπ’ αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ θεοῦ",
+"gloss": "but for me may it not be to boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me and I to the world … neither is circumcision anything nor uncircumcision, but a new creation … peace upon them and mercy, and upon the Israel of God",
+"claim": "Paul states that he will boast only in the cross of the Lord Jesus Christ, through which the world is crucified to him and he to the world; neither circumcision nor uncircumcision is anything, but new creation; and he pronounces peace and mercy on all who walk by this rule, and on the Israel of God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person argument and appeal addressed to 'you' (plural) in the body of a letter"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ γένοιτο καυχᾶσθαι εἰ μὴ ἐν τῷ σταυρῷ … οὔτε … περιτομή τί ἐστιν οὔτε ἀκροβυστία, ἀλλὰ καινὴ κτίσις",
+"note": "the cross is the sole ground of boasting; new creation is set above circumcision and uncircumcision, which are nothing"
+},
+"links": [
+{
+"ref": "Gal.5.6",
+"type": "repetition",
+"note": "οὔτε περιτομή τι ... οὔτε ἀκροβυστία, ἀλλὰ ...",
+"to": [
+"Gal.5.5a"
+]
+},
+{
+"ref": "Ps.125.5",
+"type": "formula",
+"note": "Hebrew שָׁלוֹם עַל־יִשְׂרָאֵל; Greek OT εἰρήνη ἐπὶ τὸν Ἰσραήλ; here εἰρήνη ἐπ’ ... ἐπὶ τὸν Ἰσραὴλ τοῦ θεοῦ; unverified",
+"to": [
+"Ps.125.4a"
+]
+},
+{
+"ref": "Ps.128.6",
+"type": "formula",
+"note": "Hebrew שָׁלוֹם עַל־יִשְׂרָאֵל; unverified",
+"to": [
+"Ps.128.5a"
+]
+}
+],
+"divergence": "Edition marks κἀγώ (κἀγὼ τῷ), οὔτε γάρ (ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε in some witnesses), ἐστιν (ἰσχύει) as variant points; unverified.",
+"ambiguity": "Whether 'the Israel of God' is the same group as 'those who walk by this rule' or a further group is left open by καί.",
+"keyTerms": [
+{
+"lemma": "σταυρός",
+"gloss": "cross"
+},
+{
+"lemma": "καινὴ κτίσις",
+"gloss": "new creation"
+},
+{
+"lemma": "κανών",
+"gloss": "rule"
+},
+{
+"lemma": "Ἰσραήλ",
+"gloss": "Israel"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gal.6.14a -> Ps.125.5: εἰρήνη ἐπὶ τὸν Ἰσραήλ",
+"link_words_not_in_target: Gal.6.14a -> Ps.125.5: εἰρήνη ἐπ",
+"link_words_not_in_target: Gal.6.14a -> Ps.125.5: ἐπὶ τὸν Ἰσραὴλ τοῦ θεοῦ"
+]
+},
+{
+"id": "Gal.6.17a",
+"ref": "Gal.6.17",
+"end": "Gal.6.17",
+"heb": "Τοῦ λοιποῦ κόπους μοι μηδεὶς παρεχέτω, ἐγὼ γὰρ τὰ στίγματα ⸀τοῦ Ἰησοῦ ἐν τῷ σώματί μου βαστάζω",
+"gloss": "from now on let no one cause me troubles, for I bear the marks of Jesus in my body",
+"claim": "Paul asks that no one trouble him further, since he bears the marks of Jesus on his body.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter closing",
+"criterion": "final third-person imperative with γάρ ground"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"divergence": "Edition marks τοῦ Ἰησοῦ (κυρίου added in some witnesses); unverified.",
+"ambiguity": "The nature of the στίγματα (scars, brands) is not specified.",
+"keyTerms": [
+{
+"lemma": "στίγμα",
+"gloss": "mark, brand"
+},
+{
+"lemma": "σῶμα",
+"gloss": "body"
+},
+{
+"lemma": "βαστάζω",
+"gloss": "bear"
+}
+]
+},
+{
+"id": "Gal.6.18a",
+"ref": "Gal.6.18",
+"end": "Gal.6.18",
+"heb": "Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν",
+"gloss": "the grace of our Lord Jesus Christ be with your spirit, brothers; amen",
+"claim": "Paul closes with a wish that the grace of the Lord Jesus Christ be with their spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the churches of Galatia",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "letter closing (benediction)",
+"criterion": "wish formula ἡ χάρις ... μετὰ ... ἀμήν"
+},
+"setting": "Paul's letter to the churches of Galatia, written because some are urging circumcision and the works of the law on gentile believers whom Paul had evangelised.",
+"links": [
+{
+"ref": "Phil.4.23",
+"type": "formula",
+"note": "ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν",
+"to": [
+"Phil.4.21a"
+]
+},
+{
+"ref": "Phlm.1.25",
+"type": "formula",
+"note": "ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν",
+"to": [
+"Phlm.1.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+}
+]
+}
+]

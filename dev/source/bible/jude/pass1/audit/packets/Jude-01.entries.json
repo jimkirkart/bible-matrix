@@ -1,0 +1,699 @@
+[
+{
+"id": "Jude.1.1a",
+"ref": "Jude.1.1",
+"end": "Jude.1.2",
+"heb": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ⸀ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς· ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη",
+"gloss": "Jude, slave of Jesus Christ, brother of James, to the called, beloved in God the Father and kept for Jesus Christ: may mercy to you and peace and love be multiplied.",
+"claim": "Jude identifies himself as slave of Jesus Christ and brother of James, addresses those called, beloved in God the Father and kept for Jesus Christ, and wishes them multiplied mercy, peace and love.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the called",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting prescript"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"divergence": "Jude.1.1: ἠγαπημένοις (beloved) in SBLGNT; later manuscripts read ἡγιασμένοις (sanctified).",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "κλητός",
+"gloss": "called"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Jude.1.3a",
+"ref": "Jude.1.3",
+"end": "Jude.1.3",
+"heb": "ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει",
+"gloss": "I had necessity to write to you, exhorting you to contend for the faith once for all handed down to the saints.",
+"claim": "Jude states that, though eager to write about their common salvation, he found it necessary to write urging them to contend for the faith delivered once for all to the saints.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter body-opening",
+"criterion": "statement of occasion for writing"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"keyTerms": [
+{
+"lemma": "ἐπαγωνίζομαι",
+"gloss": "contend"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand down"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+}
+]
+},
+{
+"id": "Jude.1.4a",
+"ref": "Jude.1.4",
+"end": "Jude.1.4",
+"heb": "παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν",
+"gloss": "For certain men slipped in, those long ago written beforehand for this judgment, ungodly, changing the grace of our God into licentiousness.",
+"claim": "Jude states that certain ungodly men, written beforehand long ago for this judgment, have slipped in, turning God's grace into licentiousness and denying the only Master and Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "certain men who slipped in",
+"ref": "Jude.1.4",
+"note": "ungodly, turn grace into licentiousness, deny the only Master and Lord"
+}
+],
+"subject": [
+"humanity",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "letter body",
+"criterion": "causal γάρ clause giving reason for writing"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"ambiguity": "The writing in which they were 'written beforehand' is not named.",
+"keyTerms": [
+{
+"lemma": "παρεισδύω",
+"gloss": "slip in"
+},
+{
+"lemma": "προγράφω",
+"gloss": "write beforehand"
+},
+{
+"lemma": "ἀσέλγεια",
+"gloss": "licentiousness"
+}
+]
+},
+{
+"id": "Jude.1.5a",
+"ref": "Jude.1.5",
+"end": "Jude.1.7",
+"heb": "ὅτι ⸀Ἰησοῦς λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν … Σόδομα καὶ Γόμορρα … πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι",
+"gloss": "That Jesus, having saved a people out of the land of Egypt, the second time destroyed those who did not believe … Sodom and Gomorrah … lie before as an example, undergoing a penalty of eternal fire.",
+"claim": "Jude reminds the readers that the one who saved a people out of Egypt afterwards destroyed those who did not believe, that angels who left their own domain are kept in eternal bonds under darkness for the great day's judgment, and that Sodom, Gomorrah and the surrounding cities, having committed sexual immorality and gone after other flesh, are set forth as an example of eternal fire.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical example series",
+"criterion": "reminder (ὑπομνῆσαι) with three past cases"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "names Σόδομα καὶ Γόμορρα and fire (אֵשׁ) as in Gen 19.24",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "Num.14.11",
+"type": "callback",
+"note": "those who 'did not believe' (לֹא־יַאֲמִינוּ) after the exodus",
+"to": [
+"Num.14.11a"
+]
+}
+],
+"divergence": "Jude.1.5: SBLGNT reads Ἰησοῦς; other manuscripts read κύριος, ὁ κύριος, or θεός. Word order of ὑμᾶς ἅπαξ and πάντα also varies.",
+"flag": {
+"reason": "Major textual variant on the subject of 'saved a people' (Ἰησοῦς / κύριος / θεός); recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "destroy"
+},
+{
+"lemma": "δεῖγμα",
+"gloss": "example"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jude.1.5a -> Gen.19.24: Σόδομα καὶ Γόμορρα"
+]
+},
+{
+"id": "Jude.1.8a",
+"ref": "Jude.1.8",
+"end": "Jude.1.8",
+"heb": "οὗτοι ἐνυπνιαζόμενοι σάρκα μὲν μιαίνουσιν, κυριότητα δὲ ἀθετοῦσιν, δόξας δὲ βλασφημοῦσιν",
+"gloss": "These dreamers defile flesh, set aside lordship, and blaspheme glories.",
+"claim": "Jude states that the intruders likewise, as dreamers, defile the flesh, reject lordship and blaspheme glorious beings.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.8",
+"note": "defile flesh, reject lordship, blaspheme glories"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter body",
+"criterion": "second-person address with first-person writer's statements"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"ambiguity": "Whether δόξας are angelic beings or human dignitaries is not stated.",
+"keyTerms": [
+{
+"lemma": "ἐνυπνιάζομαι",
+"gloss": "dream"
+},
+{
+"lemma": "κυριότης",
+"gloss": "lordship"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Jude.1.9a",
+"ref": "Jude.1.9",
+"end": "Jude.1.10",
+"heb": "ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· Ἐπιτιμήσαι σοι κύριος",
+"gloss": "But Michael the archangel, when disputing with the devil he argued about the body of Moses, did not dare bring a judgment of blasphemy, but said: May the Lord rebuke you.",
+"claim": "Jude states that Michael the archangel, disputing with the devil about Moses' body, did not dare pronounce a blasphemous judgment but said 'May the Lord rebuke you', whereas the intruders blaspheme what they do not know and are destroyed by what they know instinctively like irrational animals.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "Michael",
+"ref": "Jude.1.9",
+"note": "refrained from a judgment of blasphemy"
+},
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.10",
+"note": "blaspheme what they do not know; like irrational animals"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "illustrative narrative",
+"criterion": "past-tense anecdote with quoted saying, contrasted with present conduct"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "Zech.3.2",
+"type": "quotation",
+"note": "Ἐπιτιμήσαι σοι κύριος matches יִגְעַר יְהוָה בְּךָ (LXX ἐπιτιμήσαι κύριος ἐν σοί); wording agrees closely with both, unverified",
+"to": [
+"Zech.3.1a"
+]
+}
+],
+"metaCandidate": "Lost ending of the Testament/Assumption of Moses (tradition of the dispute over Moses' body)",
+"flag": {
+"reason": "Source of the Michael episode is not named in the text; link agreement with Hebrew/Greek Zech 3.2 unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχάγγελος",
+"gloss": "archangel"
+},
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jude.1.9a -> Zech.3.2: Ἐπιτιμήσαι σοι κύριος",
+"link_words_not_in_target: Jude.1.9a -> Zech.3.2: ἐπιτιμήσαι κύριος ἐν σοί"
+]
+},
+{
+"id": "Jude.1.11a",
+"ref": "Jude.1.11",
+"end": "Jude.1.11",
+"heb": "οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν, καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν, καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο",
+"gloss": "Woe to them, for they went in the way of Cain, and poured out into the error of Balaam for wages, and perished in the rebellion of Korah.",
+"claim": "Jude pronounces woe on the intruders because they went in Cain's way, rushed into Balaam's error for pay, and perished in Korah's rebellion.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.11",
+"note": "compared to Cain, Balaam and Korah"
+},
+{
+"evaluator": "Jude",
+"of": "Cain, Balaam, Korah",
+"ref": "Jude.1.11",
+"note": "models of error and rebellion"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "οὐαί + dative + ὅτι clause"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "Gen.4.8",
+"type": "callback",
+"note": "name Κάϊν (קַיִן)",
+"to": [
+"Gen.4.8a"
+]
+},
+{
+"ref": "Num.22.7",
+"type": "callback",
+"note": "Balaam and payment (קְסָמִים)",
+"to": [
+"Num.22.7a"
+]
+},
+{
+"ref": "Num.16.1",
+"type": "callback",
+"note": "name Κόρε (קֹרַח)",
+"to": [
+"Num.16.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "οὐαί",
+"gloss": "woe"
+},
+{
+"lemma": "πλάνη",
+"gloss": "error"
+},
+{
+"lemma": "ἀντιλογία",
+"gloss": "rebellion"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jude.1.11a -> Gen.4.8: Κάϊν",
+"link_words_not_in_target: Jude.1.11a -> Num.16.1: Κόρε"
+]
+},
+{
+"id": "Jude.1.12a",
+"ref": "Jude.1.12",
+"end": "Jude.1.13",
+"heb": "οὗτοί εἰσιν ⸀οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες συνευωχούμενοι, ἀφόβως ἑαυτοὺς ποιμαίνοντες, νεφέλαι ἄνυδροι … ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται",
+"gloss": "These are the reefs in your love-feasts feasting together, fearlessly shepherding themselves, waterless clouds … wandering stars for whom the gloom of darkness has been kept forever.",
+"claim": "Jude describes the intruders with a series of images: reefs at the love-feasts, self-shepherding, waterless clouds, fruitless twice-dead uprooted trees, wild waves foaming up their shame, wandering stars for whom eternal darkness is reserved.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.12",
+"note": "reefs, waterless clouds, fruitless trees, wild waves, wandering stars"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "invective",
+"criterion": "οὗτοί εἰσιν with metaphor chain"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "Ezek.34.2",
+"type": "callback",
+"note": "shepherds 'shepherding themselves' (רֹעִים אוֹתָם; ἑαυτοὺς ποιμαίνοντες)",
+"to": [
+"Ezek.34.1a"
+]
+}
+],
+"flag": {
+"reason": "Link to Ezek 34.2 rests on a verbal echo only; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀγάπη",
+"gloss": "love-feast"
+},
+{
+"lemma": "σπιλάς",
+"gloss": "reef"
+},
+{
+"lemma": "ζόφος",
+"gloss": "gloom"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Jude.1.12a -> Ezek.34.2: ἑαυτοὺς ποιμαίνοντες"
+]
+},
+{
+"id": "Jude.1.14a",
+"ref": "Jude.1.14",
+"end": "Jude.1.15",
+"heb": "Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ λέγων· Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ, ποιῆσαι κρίσιν κατὰ πάντων",
+"gloss": "And Enoch, seventh from Adam, prophesied also to these, saying: Behold, the Lord came with his holy myriads, to do judgment against all.",
+"claim": "Jude states that Enoch, seventh from Adam, prophesied concerning these men that the Lord comes with his holy myriads to execute judgment on all and to convict the ungodly of their ungodly deeds and harsh words spoken against him.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "Enoch",
+"ref": "Jude.1.14",
+"note": "a prophet, 'seventh from Adam'"
+},
+{
+"evaluator": "Enoch (as quoted)",
+"of": "the ungodly",
+"ref": "Jude.1.15",
+"note": "ungodly sinners who spoke harsh things"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic citation",
+"criterion": "introduced quotation with λέγων"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "1En.1.9",
+"type": "quotation",
+"note": "Enoch's oracle of the Lord coming with myriads of holy ones to judge all and convict the ungodly",
+"to": [
+"1En.1.9a"
+]
+},
+{
+"ref": "Gen.5.18",
+"type": "callback",
+"note": "Enoch (חֲנוֹךְ) seventh in the line from Adam",
+"to": [
+"Gen.5.6a"
+]
+}
+],
+"metaCandidate": "Aramaic Enoch fragments from Qumran (4QEn), Greek and Ethiopic 1 Enoch 1.9",
+"flag": {
+"reason": "Agreement of the quotation with Aramaic, Greek or Ethiopic Enoch unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφητεύω",
+"gloss": "prophesy"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "ἀσεβής",
+"gloss": "ungodly"
+}
+]
+},
+{
+"id": "Jude.1.16a",
+"ref": "Jude.1.16",
+"end": "Jude.1.16",
+"heb": "οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, κατὰ τὰς ἐπιθυμίας ⸀αὐτῶν πορευόμενοι, καὶ τὸ στόμα αὐτῶν λαλεῖ ὑπέρογκα",
+"gloss": "These are grumblers, complainers, going according to their desires, and their mouth speaks swollen things.",
+"claim": "Jude characterises the intruders as grumblers and complainers following their desires, boastful in speech and flattering for advantage.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.16",
+"note": "grumblers, complainers, boastful, flatterers"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "invective",
+"criterion": "οὗτοί εἰσιν with descriptive list"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"keyTerms": [
+{
+"lemma": "γογγυστής",
+"gloss": "grumbler"
+},
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+}
+]
+},
+{
+"id": "Jude.1.17a",
+"ref": "Jude.1.17",
+"end": "Jude.1.19",
+"heb": "μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ· ὅτι ἔλεγον ⸀ὑμῖν· ⸂Ἐπ’ ἐσχάτου χρόνου⸃ ἔσονται ἐμπαῖκται",
+"gloss": "Remember the words spoken beforehand by the apostles of our Lord Jesus Christ, that they said to you: At the last time there will be mockers.",
+"claim": "Jude tells the readers to remember the words the apostles of the Lord Jesus Christ spoke beforehand, that in the last time there would be mockers following ungodly desires, and identifies the intruders as the divisive, natural men not having the Spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"evaluations": [
+{
+"evaluator": "Jude",
+"of": "the intruders",
+"ref": "Jude.1.19",
+"note": "divisive, 'natural' (ψυχικοί), not having the Spirit"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "exhortation with citation",
+"criterion": "imperative μνήσθητε with reported saying"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"links": [
+{
+"ref": "2Pet.3.3",
+"type": "repetition",
+"note": "ἐπ’ ἐσχάτων τῶν ἡμερῶν … ἐμπαῖκται … κατὰ τὰς ἰδίας ἐπιθυμίας αὐτῶν πορευόμενοι",
+"to": [
+"2Pet.3.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "προλέγω",
+"gloss": "say beforehand"
+},
+{
+"lemma": "ἐμπαίκτης",
+"gloss": "mocker"
+}
+]
+},
+{
+"id": "Jude.1.20a",
+"ref": "Jude.1.20",
+"end": "Jude.1.23",
+"heb": "⸂ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει … ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον",
+"gloss": "Building yourselves up on your most holy faith … keep yourselves in the love of God, awaiting the mercy of our Lord Jesus Christ to eternal life.",
+"claim": "Jude exhorts the readers to build themselves on their most holy faith, pray in the Holy Spirit, keep themselves in God's love awaiting Christ's mercy to eternal life, show mercy to those who doubt, save others by snatching them from fire, and show mercy with fear while hating the garment stained by the flesh.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperatives with participles"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"priority": {
+"kind": "ranking",
+"heb": "ἁγιωτάτῃ",
+"note": "superlative 'most holy' applied to the readers' faith"
+},
+"divergence": "Jude.1.22-23: manuscripts differ between two and three clauses and between ἐλεᾶτε and ἐλέγχετε ('convict'); SBLGNT prints three clauses with ἐλεᾶτε.",
+"flag": {
+"reason": "Textual uncertainty in 1.22-23 recorded from memory, unverified; superlative recorded as ranking per instruction."
+},
+"keyTerms": [
+{
+"lemma": "ἐποικοδομέω",
+"gloss": "build up"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+}
+]
+},
+{
+"id": "Jude.1.24a",
+"ref": "Jude.1.24",
+"end": "Jude.1.25",
+"heb": "Τῷ δὲ δυναμένῳ φυλάξαι ⸀ὑμᾶς ἀπταίστους … ⸀μόνῳ θεῷ σωτῆρι ἡμῶν … ⸀δόξα μεγαλωσύνη κράτος καὶ ἐξουσία ⸂πρὸ παντὸς τοῦ αἰῶνος⸃ καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν",
+"gloss": "To the one able to guard you from stumbling … to the only God our Saviour … glory, majesty, might and authority before all the age, and now, and to all the ages. Amen.",
+"claim": "Jude ascribes to the only God, the Saviour, through Jesus Christ, who is able to keep them from stumbling and present them blameless with joy before his glory, glory, majesty, might and authority before all time, now and forever.",
+"speaker": {
+"type": "apostle",
+"name": "Jude",
+"mediator": null
+},
+"addressee": "the beloved",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "doxology",
+"criterion": "dative of recipient + attributes of glory + ἀμήν"
+},
+"setting": "Letter of Jude to 'the called, beloved in God the Father and kept for Jesus Christ', concerning men who have slipped in among them.",
+"divergence": "Jude.1.25: later manuscripts add σοφῷ after μόνῳ and omit διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν and πρὸ παντὸς τοῦ αἰῶνος.",
+"flag": {
+"reason": "Variants recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "φυλάσσω",
+"gloss": "guard"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "μεγαλωσύνη",
+"gloss": "majesty"
+}
+]
+}
+]

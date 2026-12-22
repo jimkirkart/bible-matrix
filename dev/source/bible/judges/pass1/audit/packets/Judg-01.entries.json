@@ -1,0 +1,4076 @@
+[
+{
+"id": "Judg.1.1a",
+"ref": "Judg.1.1",
+"end": "Judg.1.2",
+"heb": "וַיְהִי אַחֲרֵי מוֹת יְהוֹשֻׁעַ וַיִּשְׁאֲלוּ בְּנֵי יִשְׂרָאֵל בַּיהוָה … יְהוּדָה יַעֲלֶה הִנֵּה נָתַתִּי אֶת־הָאָרֶץ בְּיָדוֹ",
+"gloss": "And it was after the death of Joshua, and the sons of Israel asked of YHWH ... Judah shall go up; behold, I have given the land into his hand",
+"claim": "The narrator states that after Joshua's death the Israelites inquired of YHWH who should go up first against the Canaanite; YHWH answers that Judah shall go up and declares that He has given the land into Judah's hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel (inquirers)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "after the death of Joshua; Israel inquiring of YHWH before war with the Canaanites",
+"links": [
+{
+"ref": "Josh.1.1",
+"type": "formula",
+"note": "opening formula וַיְהִי אַחֲרֵי מוֹת + name of the dead leader (מֹשֶׁה there, יְהוֹשֻׁעַ here)",
+"to": [
+"Josh.1.1a"
+]
+},
+{
+"ref": "Judg.20.18",
+"type": "repetition",
+"note": "near-verbatim inquiry: מִי יַעֲלֶה־לָּנוּ בַתְּחִלָּה ... יְהוּדָה בַתְּחִלָּה",
+"to": [
+"Judg.20.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁאַל",
+"gloss": "ask, inquire"
+},
+{
+"lemma": "עָלָה",
+"gloss": "go up"
+},
+{
+"lemma": "נָתַן",
+"gloss": "give"
+}
+]
+},
+{
+"id": "Judg.1.3a",
+"ref": "Judg.1.3",
+"end": "Judg.1.3",
+"heb": "עֲלֵה אִתִּי בְגוֹרָלִי וְנִלָּחֲמָה בַּכְּנַעֲנִי וְהָלַכְתִּי גַם־אֲנִי אִתְּךָ בְּגוֹרָלֶךָ",
+"gloss": "Go up with me into my lot and let us fight against the Canaanite, and I also will go with you into your lot",
+"claim": "Judah proposes to his brother Simeon a mutual alliance, each helping in the other's allotted territory; the narrator states that Simeon went with him.",
+"speaker": {
+"type": "human",
+"name": "Judah",
+"mediator": null
+},
+"addressee": "Simeon",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "tribal allotments after Joshua's death",
+"ambiguity": "Judah and Simeon are tribal eponyms speaking as individuals; the text does not distinguish the tribe from the person.",
+"keyTerms": [
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot, allotment"
+},
+{
+"lemma": "לָחַם",
+"gloss": "fight"
+}
+]
+},
+{
+"id": "Judg.1.4a",
+"ref": "Judg.1.4",
+"end": "Judg.1.5",
+"heb": "וַיִּתֵּן יְהוָה אֶת־הַכְּנַעֲנִי וְהַפְּרִזִּי בְּיָדָם וַיַּכּוּם בְּבֶזֶק עֲשֶׂרֶת אֲלָפִים אִישׁ",
+"gloss": "And YHWH gave the Canaanite and the Perizzite into their hand, and they struck them at Bezek, ten thousand men",
+"claim": "The narrator states that YHWH gave the Canaanites and Perizzites into Judah's hand and that they struck ten thousand men at Bezek and fought Adoni-bezek there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Bezek",
+"metaCandidate": "Location of Bezek (Khirbet Ibziq region); no external record of the battle expected",
+"keyTerms": [
+{
+"lemma": "נָתַן בְּיַד",
+"gloss": "give into the hand"
+},
+{
+"lemma": "בֶּזֶק",
+"gloss": "Bezek"
+}
+]
+},
+{
+"id": "Judg.1.6a",
+"ref": "Judg.1.6",
+"end": "Judg.1.7",
+"heb": "כַּאֲשֶׁר עָשִׂיתִי כֵּן שִׁלַּם־לִי אֱלֹהִים",
+"gloss": "As I have done, so God has repaid me",
+"claim": "The narrator states that Adoni-bezek's thumbs and big toes were cut off; Adoni-bezek declares that he had done the same to seventy kings who gathered food under his table and that God has repaid him in kind; he died in Jerusalem.",
+"speaker": {
+"type": "human",
+"name": "Adoni-bezek",
+"mediator": null
+},
+"addressee": "his captors (Judah)",
+"evaluations": [
+{
+"evaluator": "Adoni-bezek",
+"of": "Adoni-bezek",
+"ref": "Judg.1.7",
+"note": "he judges his own mutilation a fitting repayment by God (אֱלֹהִים) for what he did to seventy kings"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "after the battle at Bezek; Adoni-bezek brought to Jerusalem",
+"ambiguity": "Adoni-bezek uses אֱלֹהִים without naming which deity he means.",
+"keyTerms": [
+{
+"lemma": "שָׁלַם",
+"gloss": "repay"
+},
+{
+"lemma": "בֹּהֶן",
+"gloss": "thumb, big toe"
+},
+{
+"lemma": "קָצַץ",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Judg.1.8a",
+"ref": "Judg.1.8",
+"end": "Judg.1.8",
+"heb": "וַיִּלָּחֲמוּ בְנֵי־יְהוּדָה בִּירוּשָׁלִַם וַיִּלְכְּדוּ אוֹתָהּ וַיַּכּוּהָ לְפִי־חָרֶב וְאֶת־הָעִיר שִׁלְּחוּ בָאֵשׁ",
+"gloss": "And the sons of Judah fought against Jerusalem and captured it and struck it with the edge of the sword, and the city they set on fire",
+"claim": "The narrator states that the Judahites captured Jerusalem, struck it with the sword and burned the city.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jerusalem",
+"metaCandidate": "Archaeology of Late Bronze/Iron I Jerusalem; Amarna letters of Abdi-Heba of Urusalim",
+"ambiguity": "Judg.1.21 states that the Jebusites continued to dwell in Jerusalem with Benjamin; the text does not reconcile the two statements.",
+"keyTerms": [
+{
+"lemma": "לָכַד",
+"gloss": "capture"
+},
+{
+"lemma": "יְרוּשָׁלַםִ",
+"gloss": "Jerusalem"
+}
+]
+},
+{
+"id": "Judg.1.9a",
+"ref": "Judg.1.9",
+"end": "Judg.1.10",
+"heb": "וְשֵׁם־חֶבְרוֹן לְפָנִים קִרְיַת אַרְבַּע וַיַּכּוּ אֶת־שֵׁשַׁי וְאֶת־אֲחִימַן וְאֶת־תַּלְמָי",
+"gloss": "and the name of Hebron formerly was Kiriath-arba; and they struck Sheshai and Ahiman and Talmai",
+"claim": "The narrator states that Judah went down against the Canaanites of the hill country, Negeb and Shephelah, attacked Hebron, formerly named Kiriath-arba, and struck Sheshai, Ahiman and Talmai.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Judah's campaign in the hill country, Negeb and Shephelah",
+"links": [
+{
+"ref": "Josh.15.14",
+"type": "repetition",
+"note": "same three names שֵׁשַׁי ... אֲחִימַן ... תַּלְמַי",
+"to": [
+"Josh.15.13a"
+]
+},
+{
+"ref": "Num.13.22",
+"type": "callback",
+"note": "names אֲחִימַן שֵׁשַׁי וְתַלְמַי at Hebron",
+"to": [
+"Num.13.21a"
+]
+},
+{
+"ref": "Josh.14.15",
+"type": "repetition",
+"note": "וְשֵׁם חֶבְרוֹן לְפָנִים קִרְיַת אַרְבַּע",
+"to": [
+"Josh.14.13a"
+]
+}
+],
+"metaCandidate": "Hebron (Tel Rumeida) archaeology",
+"ambiguity": "Josh.15.14 attributes the defeat of these three to Caleb; here the subject is Judah.",
+"keyTerms": [
+{
+"lemma": "חֶבְרוֹן",
+"gloss": "Hebron"
+},
+{
+"lemma": "קִרְיַת אַרְבַּע",
+"gloss": "Kiriath-arba"
+}
+]
+},
+{
+"id": "Judg.1.11a",
+"ref": "Judg.1.11",
+"end": "Judg.1.13",
+"heb": "אֲשֶׁר־יַכֶּה אֶת־קִרְיַת־סֵפֶר וּלְכָדָהּ וְנָתַתִּי לוֹ אֶת־עַכְסָה בִתִּי לְאִשָּׁה",
+"gloss": "Whoever strikes Kiriath-sepher and captures it, I will give him Achsah my daughter as wife",
+"claim": "Caleb promises his daughter Achsah as wife to whoever captures Kiriath-sepher (Debir); the narrator states that Othniel son of Kenaz, Caleb's younger brother, captured it and received Achsah as wife.",
+"speaker": {
+"type": "human",
+"name": "Caleb",
+"mediator": null
+},
+"addressee": "the warriors of Judah",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Debir, formerly Kiriath-sepher",
+"links": [
+{
+"ref": "Josh.15.15",
+"type": "repetition",
+"note": "near-verbatim account: וְשֵׁם־דְּבִר לְפָנִים קִרְיַת־סֵפֶר",
+"to": [
+"Josh.15.13a"
+]
+},
+{
+"ref": "Josh.15.16",
+"type": "repetition",
+"note": "near-verbatim promise of עַכְסָה בִתִּי לְאִשָּׁה",
+"to": [
+"Josh.15.16a"
+]
+}
+],
+"ambiguity": "הַקָּטֹן מִמֶּנּוּ may describe Othniel or Kenaz as younger than Caleb.",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife, woman"
+},
+{
+"lemma": "לָכַד",
+"gloss": "capture"
+},
+{
+"lemma": "קִרְיַת־סֵפֶר",
+"gloss": "Kiriath-sepher"
+}
+]
+},
+{
+"id": "Judg.1.14a",
+"ref": "Judg.1.14",
+"end": "Judg.1.15",
+"heb": "הָבָה־לִּי בְרָכָה כִּי אֶרֶץ הַנֶּגֶב נְתַתָּנִי וְנָתַתָּה לִי גֻּלֹּת מָיִם",
+"gloss": "Give me a blessing, for you have given me the land of the Negeb; give me also springs of water",
+"claim": "The narrator states that Achsah, on coming, urged that a field be asked from her father, dismounted, and asked Caleb for springs of water because she had been given Negeb land; Caleb gave her the upper and lower springs.",
+"speaker": {
+"type": "human",
+"name": "Achsah",
+"mediator": null
+},
+"addressee": "Caleb her father",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "on Achsah's coming to Othniel",
+"links": [
+{
+"ref": "Josh.15.18",
+"type": "repetition",
+"note": "near-verbatim account with וַתְּסִיתֵהוּ ... וַתִּצְנַח מֵעַל הַחֲמוֹר",
+"to": [
+"Josh.15.16a"
+]
+},
+{
+"ref": "Josh.15.19",
+"type": "repetition",
+"note": "הָבָה־לִּי בְרָכָה ... גֻּלֹּת עִלִּית ... גֻּלֹּת תַּחְתִּית",
+"to": [
+"Josh.15.16a"
+]
+}
+],
+"divergence": "Greek tradition is reported to read 'he urged her' (Othniel inciting Achsah) instead of MT וַתְּסִיתֵהוּ 'she urged him'; unverified.",
+"flag": {
+"reason": "Subject and object of וַתְּסִיתֵהוּ and the rare verb וַתִּצְנַח are uncertain; who asks for the field is unclear."
+},
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing, gift"
+},
+{
+"lemma": "גֻּלָּה",
+"gloss": "spring, basin"
+},
+{
+"lemma": "צָנַח",
+"gloss": "alight, descend"
+}
+]
+},
+{
+"id": "Judg.1.16a",
+"ref": "Judg.1.16",
+"end": "Judg.1.16",
+"heb": "וּבְנֵי קֵינִי חֹתֵן מֹשֶׁה עָלוּ מֵעִיר הַתְּמָרִים אֶת־בְּנֵי יְהוּדָה",
+"gloss": "And the sons of the Kenite, father-in-law of Moses, went up from the City of Palms with the sons of Judah",
+"claim": "The narrator states that the descendants of the Kenite, Moses' father-in-law, went up with Judah from the City of Palms into the wilderness of Judah in the Negeb of Arad and dwelt with the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "wilderness of Judah, Negeb of Arad",
+"links": [
+{
+"ref": "Judg.4.11",
+"type": "callback",
+"note": "חֹתֵן מֹשֶׁה with הַקֵּינִי",
+"to": [
+"Judg.4.10a"
+]
+}
+],
+"divergence": "Greek tradition is reported to supply a name for Moses' father-in-law here and to read the last clause differently; unverified.",
+"metaCandidate": "Arad (Tel Arad) archaeology",
+"ambiguity": "'The people' (הָעָם) with whom he dwelt is not specified; the father-in-law is unnamed here.",
+"flag": {
+"reason": "קֵינִי lacks the article and the father-in-law's name; the singular וַיֵּלֶךְ וַיֵּשֶׁב after plural subject is awkward."
+},
+"keyTerms": [
+{
+"lemma": "קֵינִי",
+"gloss": "Kenite"
+},
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+}
+]
+},
+{
+"id": "Judg.1.17a",
+"ref": "Judg.1.17",
+"end": "Judg.1.18",
+"heb": "וַיַּחֲרִימוּ אוֹתָהּ וַיִּקְרָא אֶת־שֵׁם־הָעִיר חָרְמָה וַיִּלְכֹּד יְהוּדָה אֶת־עַזָּה",
+"gloss": "and they devoted it to destruction and called the name of the city Hormah; and Judah captured Gaza",
+"claim": "The narrator states that Judah with Simeon struck Zephath, devoted it to destruction and renamed it Hormah, and that Judah captured Gaza, Ashkelon and Ekron with their territories.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "southern campaign of Judah and Simeon",
+"links": [
+{
+"ref": "Num.21.3",
+"type": "callback",
+"note": "naming etiology וַיִּקְרָא שֵׁם־הַמָּקוֹם חָרְמָה after וַיַּחֲרֵם",
+"to": [
+"Num.21.1a"
+]
+}
+],
+"divergence": "Greek tradition is reported to read that Judah did not take Gaza, Ashkelon and Ekron; unverified.",
+"metaCandidate": "Philistine pentapolis archaeology (Gaza, Ashkelon, Ekron/Tel Miqne)",
+"ambiguity": "Judg.3.3 lists the Philistine lords among nations left; the text does not reconcile this with 1.18.",
+"keyTerms": [
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "חָרְמָה",
+"gloss": "Hormah"
+}
+]
+},
+{
+"id": "Judg.1.19a",
+"ref": "Judg.1.19",
+"end": "Judg.1.19",
+"heb": "וַיְהִי יְהוָה אֶתּ־יְהוּדָה וַיֹּרֶשׁ אֶת־הָהָר כִּי לֹא לְהוֹרִישׁ אֶת־יֹשְׁבֵי הָעֵמֶק כִּי־רֶכֶב בַּרְזֶל לָהֶם",
+"gloss": "And YHWH was with Judah, and he took possession of the hill country; for [it was] not to dispossess the inhabitants of the valley, for they had chariots of iron",
+"claim": "The narrator states that YHWH was with Judah, who possessed the hill country but did not dispossess the inhabitants of the valley because they had iron chariots.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "hill country and valley of Judah",
+"links": [
+{
+"ref": "Josh.17.16",
+"type": "repetition",
+"note": "רֶכֶב בַּרְזֶל of the valley inhabitants",
+"to": [
+"Josh.17.16a"
+]
+},
+{
+"ref": "Josh.17.18",
+"type": "repetition",
+"note": "כִּי רֶכֶב בַּרְזֶל לוֹ",
+"to": [
+"Josh.17.16a"
+]
+}
+],
+"metaCandidate": "Iron Age I metallurgy and chariotry; Egyptian/Canaanite chariot records",
+"flag": {
+"reason": "כִּי לֹא לְהוֹרִישׁ is elliptical (no finite verb); 'could not' is implied, not written."
+},
+"keyTerms": [
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess, dispossess"
+},
+{
+"lemma": "רֶכֶב בַּרְזֶל",
+"gloss": "iron chariotry"
+}
+]
+},
+{
+"id": "Judg.1.20a",
+"ref": "Judg.1.20",
+"end": "Judg.1.20",
+"heb": "וַיִּתְּנוּ לְכָלֵב אֶת־חֶבְרוֹן כַּאֲשֶׁר דִּבֶּר מֹשֶׁה וַיּוֹרֶשׁ מִשָּׁם אֶת־שְׁלֹשָׁה בְּנֵי הָעֲנָק",
+"gloss": "And they gave Hebron to Caleb as Moses had spoken, and he dispossessed from there the three sons of Anak",
+"claim": "The narrator states that Hebron was given to Caleb as Moses had spoken and that Caleb dispossessed the three sons of Anak.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Hebron",
+"links": [
+{
+"ref": "Josh.14.9",
+"type": "back_reference",
+"note": "כַּאֲשֶׁר דִּבֶּר מֹשֶׁה refers back to Moses' word to Caleb",
+"to": [
+"Josh.14.6a"
+]
+},
+{
+"ref": "Josh.15.14",
+"type": "repetition",
+"note": "וַיֹּרֶשׁ מִשָּׁם ... שְׁלוֹשָׁה בְּנֵי הָעֲנָק",
+"to": [
+"Josh.15.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+},
+{
+"lemma": "עֲנָק",
+"gloss": "Anak"
+}
+]
+},
+{
+"id": "Judg.1.21a",
+"ref": "Judg.1.21",
+"end": "Judg.1.21",
+"heb": "וְאֶת־הַיְבוּסִי יֹשֵׁב יְרוּשָׁלִַם לֹא הוֹרִישׁוּ בְּנֵי בִנְיָמִן … עַד הַיּוֹם הַזֶּה",
+"gloss": "And the Jebusite, the inhabitant of Jerusalem, the sons of Benjamin did not dispossess ... until this day",
+"claim": "The narrator states that the Benjaminites did not dispossess the Jebusites of Jerusalem and that the Jebusites have dwelt with Benjamin in Jerusalem to the narrator's day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "negated qatal report with etiological 'until this day' formula"
+},
+"setting": "Jerusalem, up to the time of writing",
+"links": [
+{
+"ref": "Josh.15.63",
+"type": "repetition",
+"note": "near-verbatim וַיֵּשֶׁב הַיְבוּסִי אֶת־בְּנֵי ... בִּירוּשָׁלִַם עַד הַיּוֹם הַזֶּה (Judah there, Benjamin here)",
+"to": [
+"Josh.15.63a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יְבוּסִי",
+"gloss": "Jebusite"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+}
+]
+},
+{
+"id": "Judg.1.22a",
+"ref": "Judg.1.22",
+"end": "Judg.1.23",
+"heb": "וַיַּעֲלוּ בֵית־יוֹסֵף גַּם־הֵם בֵּית־אֵל וַיהוָה עִמָּם … וְשֵׁם־הָעִיר לְפָנִים לוּז",
+"gloss": "And the house of Joseph also went up to Bethel, and YHWH was with them ... and the name of the city formerly was Luz",
+"claim": "The narrator states that the house of Joseph went up against Bethel, formerly named Luz, that YHWH was with them, and that they spied it out.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Bethel",
+"links": [
+{
+"ref": "Gen.28.19",
+"type": "callback",
+"note": "וְאוּלָם לוּז שֵׁם־הָעִיר לָרִאשֹׁנָה with Bethel naming",
+"to": [
+"Gen.28.18a"
+]
+}
+],
+"metaCandidate": "Bethel (Beitin) archaeology",
+"keyTerms": [
+{
+"lemma": "בֵּית־אֵל",
+"gloss": "Bethel"
+},
+{
+"lemma": "לוּז",
+"gloss": "Luz"
+},
+{
+"lemma": "תּוּר",
+"gloss": "spy out"
+}
+]
+},
+{
+"id": "Judg.1.24a",
+"ref": "Judg.1.24",
+"end": "Judg.1.26",
+"heb": "הַרְאֵנוּ נָא אֶת־מְבוֹא הָעִיר וְעָשִׂינוּ עִמְּךָ חָסֶד … וַיִּקְרָא שְׁמָהּ לוּז הוּא שְׁמָהּ עַד הַיּוֹם הַזֶּה",
+"gloss": "Show us, please, the entrance of the city and we will deal kindly with you ... and he called its name Luz; that is its name until this day",
+"claim": "The spies promise kindness to a man leaving the city if he shows the entrance; the narrator states that he did, the city was struck, the man and his family were released, and he built a city named Luz in the land of the Hittites, so named to the narrator's day.",
+"speaker": {
+"type": "human",
+"name": "the watchers of the house of Joseph",
+"mediator": null
+},
+"addressee": "a man leaving Luz",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Bethel/Luz; the land of the Hittites",
+"metaCandidate": "'Land of the Hittites' as a geographic term (Neo-Hittite Syria) in Assyrian records",
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness, loyalty"
+},
+{
+"lemma": "מָבוֹא",
+"gloss": "entrance"
+}
+]
+},
+{
+"id": "Judg.1.27a",
+"ref": "Judg.1.27",
+"end": "Judg.1.28",
+"heb": "וְלֹא־הוֹרִישׁ מְנַשֶּׁה אֶת־בֵּית־שְׁאָן … וַיָּשֶׂם אֶת־הַכְּנַעֲנִי לָמַס וְהוֹרֵישׁ לֹא הוֹרִישׁוֹ",
+"gloss": "And Manasseh did not dispossess Beth-shean ... and he put the Canaanite to forced labour, and dispossessing he did not dispossess him",
+"claim": "The narrator states that Manasseh did not dispossess Beth-shean, Taanach, Dor, Ibleam and Megiddo with their villages, that the Canaanite persisted in the land, and that when Israel grew strong it put the Canaanites to forced labour but did not dispossess them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "series of negated qatal statements naming tribe and unconquered towns"
+},
+"setting": "Manasseh's territory",
+"links": [
+{
+"ref": "Josh.17.11",
+"type": "repetition",
+"note": "same towns בֵּית־שְׁאָן ... יִבְלְעָם ... דֹּאר ... עֵין־דֹּר ... תַּעְנַךְ ... מְגִדּוֹ",
+"to": [
+"Josh.17.7a"
+]
+},
+{
+"ref": "Josh.17.12",
+"type": "repetition",
+"note": "וַיּוֹאֶל הַכְּנַעֲנִי לָשֶׁבֶת בָּאָרֶץ הַזֹּאת",
+"to": [
+"Josh.17.12a"
+]
+},
+{
+"ref": "Josh.17.13",
+"type": "repetition",
+"note": "וַיִּתְּנוּ אֶת־הַכְּנַעֲנִי לָמַס וְהוֹרֵשׁ לֹא הוֹרִישׁוֹ",
+"to": [
+"Josh.17.12a"
+]
+}
+],
+"divergence": "Ketiv ישב (unvocalized, singular) at 1.27 with qere יֹשְׁבֵי (inhabitants).",
+"metaCandidate": "Beth-shean Egyptian garrison; Megiddo and Taanach (Thutmose III annals; Taanach letters)",
+"keyTerms": [
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+},
+{
+"lemma": "מַס",
+"gloss": "forced labour"
+},
+{
+"lemma": "יָאַל",
+"gloss": "be determined"
+}
+]
+},
+{
+"id": "Judg.1.29a",
+"ref": "Judg.1.29",
+"end": "Judg.1.29",
+"heb": "וְאֶפְרַיִם לֹא הוֹרִישׁ אֶת־הַכְּנַעֲנִי הַיּוֹשֵׁב בְּגָזֶר וַיֵּשֶׁב הַכְּנַעֲנִי בְּקִרְבּוֹ בְּגָזֶר",
+"gloss": "And Ephraim did not dispossess the Canaanite who dwelt in Gezer, and the Canaanite dwelt in its midst in Gezer",
+"claim": "The narrator states that Ephraim did not dispossess the Canaanites of Gezer, who dwelt among them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "series of negated qatal statements naming tribe and unconquered towns"
+},
+"setting": "Gezer",
+"links": [
+{
+"ref": "Josh.16.10",
+"type": "repetition",
+"note": "וְלֹא הוֹרִישׁוּ אֶת־הַכְּנַעֲנִי הַיּוֹשֵׁב בְּגָזֶר וַיֵּשֶׁב הַכְּנַעֲנִי בְּקֶרֶב אֶפְרַיִם",
+"to": [
+"Josh.16.10a"
+]
+}
+],
+"metaCandidate": "Gezer (Merneptah Stele; Amarna letters; excavations)",
+"keyTerms": [
+{
+"lemma": "גֶּזֶר",
+"gloss": "Gezer"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+}
+]
+},
+{
+"id": "Judg.1.30a",
+"ref": "Judg.1.30",
+"end": "Judg.1.30",
+"heb": "זְבוּלֻן לֹא הוֹרִישׁ אֶת־יוֹשְׁבֵי קִטְרוֹן וְאֶת־יוֹשְׁבֵי נַהֲלֹל",
+"gloss": "Zebulun did not dispossess the inhabitants of Kitron and the inhabitants of Nahalol",
+"claim": "The narrator states that Zebulun did not dispossess the inhabitants of Kitron and Nahalol; the Canaanites dwelt among them and became forced labour.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "series of negated qatal statements naming tribe and unconquered towns"
+},
+"setting": "Zebulun's territory",
+"keyTerms": [
+{
+"lemma": "מַס",
+"gloss": "forced labour"
+}
+]
+},
+{
+"id": "Judg.1.31a",
+"ref": "Judg.1.31",
+"end": "Judg.1.32",
+"heb": "אָשֵׁר לֹא הוֹרִישׁ אֶת־יֹשְׁבֵי עַכּוֹ וְאֶת־יוֹשְׁבֵי צִידוֹן … וַיֵּשֶׁב הָאָשֵׁרִי בְּקֶרֶב הַכְּנַעֲנִי",
+"gloss": "Asher did not dispossess the inhabitants of Acco and the inhabitants of Sidon ... and the Asherite dwelt among the Canaanite",
+"claim": "The narrator states that Asher did not dispossess Acco, Sidon, Ahlab, Achzib, Helbah, Aphik and Rehob, and that Asher dwelt among the Canaanites, the inhabitants of the land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "series of negated qatal statements naming tribe and unconquered towns"
+},
+"setting": "Asher's coastal territory",
+"metaCandidate": "Acco and Sidon in Egyptian and Amarna records",
+"keyTerms": [
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+},
+{
+"lemma": "עַכּוֹ",
+"gloss": "Acco"
+}
+]
+},
+{
+"id": "Judg.1.33a",
+"ref": "Judg.1.33",
+"end": "Judg.1.33",
+"heb": "נַפְתָּלִי לֹא־הוֹרִישׁ אֶת־יֹשְׁבֵי בֵית־שֶׁמֶשׁ וְאֶת־יֹשְׁבֵי בֵית־עֲנָת",
+"gloss": "Naphtali did not dispossess the inhabitants of Beth-shemesh and the inhabitants of Beth-anath",
+"claim": "The narrator states that Naphtali did not dispossess Beth-shemesh and Beth-anath but dwelt among the Canaanites, whose inhabitants became forced labour for them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "series of negated qatal statements naming tribe and unconquered towns"
+},
+"setting": "Naphtali's territory",
+"metaCandidate": "Beth-anath in Egyptian topographical lists (Seti I, Ramesses II)",
+"keyTerms": [
+{
+"lemma": "מַס",
+"gloss": "forced labour"
+}
+]
+},
+{
+"id": "Judg.1.34a",
+"ref": "Judg.1.34",
+"end": "Judg.1.36",
+"heb": "וַיִּלְחֲצוּ הָאֱמֹרִי אֶת־בְּנֵי־דָן הָהָרָה כִּי־לֹא נְתָנוֹ לָרֶדֶת לָעֵמֶק",
+"gloss": "And the Amorite pressed the sons of Dan into the hill country, for he did not let him go down to the valley",
+"claim": "The narrator states that the Amorites confined the Danites to the hill country, persisted in Har-heres, Aijalon and Shaalbim until the hand of the house of Joseph grew heavy and made them forced labour, and gives the Amorite border from the ascent of Akrabbim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Dan's allotment; southern border",
+"divergence": "Some Greek witnesses are reported to read 'Edomite' for 'Amorite' in 1.36; unverified.",
+"flag": {
+"reason": "The Amorite border in 1.36 (from the ascent of Akrabbim, from the rock and upward) is geographically unexpected for an Amorite region; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "לָחַץ",
+"gloss": "press, oppress"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+}
+]
+},
+{
+"id": "Judg.2.1a",
+"ref": "Judg.2.1",
+"end": "Judg.2.2",
+"heb": "אַעֲלֶה אֶתְכֶם מִמִּצְרַיִם … לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם וְאַתֶּם לֹא־תִכְרְתוּ בְרִית לְיוֹשְׁבֵי הָאָרֶץ הַזֹּאת … וְלֹא־שְׁמַעְתֶּם בְּקֹלִי",
+"gloss": "I brought you up from Egypt ... I will not break my covenant with you for ever, and you shall not cut a covenant with the inhabitants of this land ... but you have not listened to my voice",
+"claim": "The messenger of YHWH, coming up from Gilgal to Bochim, speaks in YHWH's first person: He brought Israel up from Egypt into the sworn land, promised never to break His covenant, commanded no covenant with the land's inhabitants and the tearing down of their altars, and charges that Israel has not obeyed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "messenger of YHWH"
+},
+"addressee": "all the sons of Israel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the sons of Israel",
+"ref": "Judg.2.2",
+"note": "וְלֹא־שְׁמַעְתֶּם בְּקֹלִי: they have not obeyed His voice"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger arriving and speaking in the divine first person; qatal recital of past acts followed by accusation"
+},
+"setting": "Bochim, the messenger coming up from Gilgal",
+"links": [
+{
+"ref": "Exod.34.12",
+"type": "callback",
+"note": "prohibition פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Exod.34.13",
+"type": "callback",
+"note": "מִזְבְּחֹתָם תִּתֹּצוּן",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Deut.7.2",
+"type": "callback",
+"note": "לֹא־תִכְרֹת לָהֶם בְּרִית",
+"to": [
+"Deut.7.1a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "callback",
+"note": "בְּרִיתִי ... לְעוֹלָם",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"ambiguity": "The text does not identify the messenger further; the {P} break stands within 2.1 between the arrival and the speech.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "פָּרַר",
+"gloss": "break"
+},
+{
+"lemma": "שָׁמַע בְּקוֹל",
+"gloss": "obey"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Judg.2.1a -> Gen.17.7: לְעוֹלָם"
+]
+},
+{
+"id": "Judg.2.3a",
+"ref": "Judg.2.3",
+"end": "Judg.2.3",
+"heb": "וְגַם אָמַרְתִּי לֹא־אֲגָרֵשׁ אוֹתָם מִפְּנֵיכֶם וְהָיוּ לָכֶם לְצִדִּים וֵאלֹהֵיהֶם יִהְיוּ לָכֶם לְמוֹקֵשׁ",
+"gloss": "And also I have said: I will not drive them out from before you, and they will be to you for sides, and their gods will be to you for a snare",
+"claim": "Speaking for YHWH, the messenger declares that because of Israel's disobedience YHWH will not drive out the nations, who will be 'for sides' to Israel, and their gods a snare.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "messenger of YHWH"
+},
+"addressee": "all the sons of Israel",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle",
+"criterion": "announcement of consequence introduced by וְגַם אָמַרְתִּי after accusation"
+},
+"setting": "Bochim",
+"links": [
+{
+"ref": "Num.33.55",
+"type": "callback",
+"note": "לְשִׂכִּים ... וְלִצְנִינִם בְּצִדֵּיכֶם (sides)",
+"to": [
+"Num.33.55a"
+]
+},
+{
+"ref": "Josh.23.13",
+"type": "callback",
+"note": "לֹא יוֹסִיף ... לְהוֹרִישׁ ... לְפַח וּלְמוֹקֵשׁ ... בְצִדֵּיכֶם",
+"to": [
+"Josh.23.12a"
+]
+},
+{
+"ref": "Exod.23.33",
+"type": "callback",
+"note": "כִּי־יִהְיֶה לְךָ לְמוֹקֵשׁ of their gods",
+"to": [
+"Exod.23.32a"
+]
+}
+],
+"flag": {
+"reason": "לְצִדִּים 'for sides' is elliptical; a noun such as 'thorns' appears to be missing or understood."
+},
+"keyTerms": [
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+},
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+},
+{
+"lemma": "צַד",
+"gloss": "side"
+}
+]
+},
+{
+"id": "Judg.2.4a",
+"ref": "Judg.2.4",
+"end": "Judg.2.5",
+"heb": "וַיִּשְׂאוּ הָעָם אֶת־קוֹלָם וַיִּבְכּוּ וַיִּקְרְאוּ שֵׁם־הַמָּקוֹם הַהוּא בֹּכִים",
+"gloss": "and the people lifted up their voice and wept, and they called the name of that place Bochim",
+"claim": "The narrator states that when the messenger spoke these words the people wept, named the place Bochim ('weepers') and sacrificed there to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Bochim",
+"keyTerms": [
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Judg.2.6a",
+"ref": "Judg.2.6",
+"end": "Judg.2.7",
+"heb": "וַיַּעַבְדוּ הָעָם אֶת־יְהוָה כֹּל יְמֵי יְהוֹשֻׁעַ וְכֹל יְמֵי הַזְּקֵנִים … אֲשֶׁר רָאוּ אֵת כָּל־מַעֲשֵׂה יְהוָה הַגָּדוֹל",
+"gloss": "And the people served YHWH all the days of Joshua and all the days of the elders ... who had seen all the great work of YHWH",
+"claim": "The narrator states that Joshua dismissed the people to their inheritances and that they served YHWH throughout the days of Joshua and of the elders who outlived him and had seen YHWH's great work for Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the people in the days of Joshua and the elders",
+"ref": "Judg.2.7",
+"note": "they served YHWH"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "after the assembly under Joshua (retrospective)",
+"links": [
+{
+"ref": "Josh.24.28",
+"type": "repetition",
+"note": "וַיְשַׁלַּח יְהוֹשֻׁעַ אֶת־הָעָם אִישׁ לְנַחֲלָתוֹ",
+"to": [
+"Josh.24.27a"
+]
+},
+{
+"ref": "Josh.24.31",
+"type": "repetition",
+"note": "near-verbatim וַיַּעֲבֹד יִשְׂרָאֵל אֶת־יְהוָה כֹּל יְמֵי יְהוֹשֻׁעַ ... הַזְּקֵנִים",
+"to": [
+"Josh.24.29a"
+]
+}
+],
+"ambiguity": "The text resumes Joshua's lifetime after 1.1 reported his death; the sequence is not explained.",
+"keyTerms": [
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "מַעֲשֶׂה",
+"gloss": "work, deed"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Judg.2.8a",
+"ref": "Judg.2.8",
+"end": "Judg.2.9",
+"heb": "וַיָּמָת יְהוֹשֻׁעַ בִּן־נוּן עֶבֶד יְהוָה בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים",
+"gloss": "And Joshua son of Nun, servant of YHWH, died, a son of a hundred and ten years",
+"claim": "The narrator states that Joshua son of Nun, servant of YHWH, died aged 110 and was buried in his inheritance at Timnath-heres in the hill country of Ephraim north of Mount Gaash.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Joshua",
+"ref": "Judg.2.8",
+"note": "called עֶבֶד יְהוָה, servant of YHWH"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Timnath-heres, hill country of Ephraim",
+"links": [
+{
+"ref": "Josh.24.29",
+"type": "repetition",
+"note": "near-verbatim death notice וַיָּמָת יְהוֹשֻׁעַ בִּן־נוּן עֶבֶד יְהוָה בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים",
+"to": [
+"Josh.24.29a"
+]
+},
+{
+"ref": "Josh.24.30",
+"type": "repetition",
+"note": "burial בְּתִמְנַת־סֶרַח ... מִצְּפוֹן לְהַר־גָּעַשׁ",
+"to": [
+"Josh.24.29a"
+]
+}
+],
+"divergence": "Josh.24.30 and Josh.19.50 name the place Timnath-serah; here Timnath-heres (letters transposed).",
+"keyTerms": [
+{
+"lemma": "עֶבֶד יְהוָה",
+"gloss": "servant of YHWH"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+}
+]
+},
+{
+"id": "Judg.2.10a",
+"ref": "Judg.2.10",
+"end": "Judg.2.10",
+"heb": "וַיָּקָם דּוֹר אַחֵר אַחֲרֵיהֶם אֲשֶׁר לֹא־יָדְעוּ אֶת־יְהוָה וְגַם אֶת־הַמַּעֲשֶׂה אֲשֶׁר עָשָׂה לְיִשְׂרָאֵל",
+"gloss": "And another generation arose after them who did not know YHWH nor the work that He had done for Israel",
+"claim": "The narrator states that Joshua's whole generation died and another generation arose that did not know YHWH or His work for Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the next generation",
+"ref": "Judg.2.10",
+"note": "they did not know YHWH or His work"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "after the death of Joshua's generation",
+"keyTerms": [
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Judg.2.11a",
+"ref": "Judg.2.11",
+"end": "Judg.2.13",
+"heb": "וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הָרַע בְּעֵינֵי יְהוָה וַיַּעַבְדוּ אֶת־הַבְּעָלִים וַיַּעַזְבוּ אֶת־יְהוָה אֱלֹהֵי אֲבוֹתָם",
+"gloss": "And the sons of Israel did the evil in the eyes of YHWH and served the Baals, and they forsook YHWH the God of their fathers",
+"claim": "The narrator states that the Israelites did evil in YHWH's eyes, served the Baals and Ashtaroth and other gods of surrounding peoples, forsook YHWH who brought them out of Egypt, and provoked Him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.2.11",
+"note": "they did the evil in YHWH's eyes and forsook Him"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "iterative framework formula 'did the evil in the eyes of YHWH'"
+},
+"setting": "the period of the judges (summary)",
+"links": [
+{
+"ref": "Judg.3.7",
+"type": "formula",
+"note": "וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הָרַע בְּעֵינֵי יְהוָה",
+"to": [
+"Judg.3.7a"
+]
+},
+{
+"ref": "Judg.6.1",
+"type": "formula",
+"note": "same formula",
+"to": [
+"Judg.6.1a"
+]
+},
+{
+"ref": "Judg.10.6",
+"type": "formula",
+"note": "הָרַע בְּעֵינֵי יְהוָה with Baals and Ashtaroth",
+"to": [
+"Judg.10.6a"
+]
+}
+],
+"metaCandidate": "Baal and Ashtart worship in Ugaritic and Phoenician texts",
+"keyTerms": [
+{
+"lemma": "הָרַע בְּעֵינֵי יְהוָה",
+"gloss": "the evil in the eyes of YHWH"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+},
+{
+"lemma": "כָּעַס",
+"gloss": "provoke"
+}
+]
+},
+{
+"id": "Judg.2.14a",
+"ref": "Judg.2.14",
+"end": "Judg.2.15",
+"heb": "וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל … יַד־יְהוָה הָיְתָה־בָּם לְרָעָה כַּאֲשֶׁר דִּבֶּר יְהוָה וְכַאֲשֶׁר נִשְׁבַּע יְהוָה לָהֶם",
+"gloss": "And the anger of YHWH burned against Israel ... the hand of YHWH was against them for evil, as YHWH had spoken and as YHWH had sworn to them",
+"claim": "The narrator states that YHWH in anger gave Israel to plunderers and sold them to enemies they could not withstand, His hand being against them wherever they went, as YHWH had spoken and sworn, so that they were greatly distressed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework wayyiqtol chain with back-reference clause כַּאֲשֶׁר דִּבֶּר"
+},
+"setting": "the period of the judges (summary)",
+"links": [
+{
+"ref": "Judg.3.8",
+"type": "formula",
+"note": "וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל וַיִּמְכְּרֵם בְּיַד",
+"to": [
+"Judg.3.7a"
+]
+},
+{
+"ref": "Judg.10.7",
+"type": "formula",
+"note": "same formula",
+"to": [
+"Judg.10.7a"
+]
+}
+],
+"ambiguity": "כַּאֲשֶׁר דִּבֶּר יְהוָה וְכַאֲשֶׁר נִשְׁבַּע refers back to an earlier divine word and oath that the text does not specify.",
+"keyTerms": [
+{
+"lemma": "חָרָה אַף",
+"gloss": "anger burn"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "שֹׁסֶה",
+"gloss": "plunderer"
+},
+{
+"lemma": "נִשְׁבַּע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Judg.2.16a",
+"ref": "Judg.2.16",
+"end": "Judg.2.17",
+"heb": "וַיָּקֶם יְהוָה שֹׁפְטִים וַיּוֹשִׁיעוּם … וְגַם אֶל־שֹׁפְטֵיהֶם לֹא שָׁמֵעוּ כִּי זָנוּ אַחֲרֵי אֱלֹהִים אֲחֵרִים",
+"gloss": "And YHWH raised up judges, and they saved them ... and also to their judges they did not listen, for they whored after other gods",
+"claim": "The narrator states that YHWH raised up judges who saved Israel from plunderers, but Israel did not listen even to them, prostituted itself after other gods, and quickly turned from the way of their fathers who obeyed YHWH's commands.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.2.17",
+"note": "they turned quickly from the way of their fathers and did not do so"
+},
+{
+"evaluator": "narrator",
+"of": "their fathers",
+"ref": "Judg.2.17",
+"note": "they walked to obey the commands of YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework summary with explanatory כִּי clause"
+},
+"setting": "the period of the judges (summary)",
+"keyTerms": [
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+},
+{
+"lemma": "זָנָה",
+"gloss": "prostitute oneself"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "Judg.2.18a",
+"ref": "Judg.2.18",
+"end": "Judg.2.19",
+"heb": "וְהָיָה יְהוָה עִם־הַשֹּׁפֵט … כִּי־יִנָּחֵם יְהוָה מִנַּאֲקָתָם מִפְּנֵי לֹחֲצֵיהֶם וְדֹחֲקֵיהֶם",
+"gloss": "and YHWH was with the judge ... for YHWH was moved to pity by their groaning before their oppressors and afflicters",
+"claim": "The narrator states that whenever YHWH raised a judge He was with the judge and saved Israel all the judge's days because He relented at their groaning, but at the judge's death they returned and acted more corruptly than their fathers, not abandoning their stubborn way.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Israel after each judge's death",
+"ref": "Judg.2.19",
+"note": "they acted more corruptly than their fathers; their way was hard (stubborn)"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "weqatal iterative chain (וְהָיָה) describing repeated pattern"
+},
+"setting": "the period of the judges (summary)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־יִנָּחֵם יְהוָה מִנַּאֲקָתָם",
+"gloss": "for YHWH was moved by their groaning",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "נִחַם",
+"gloss": "relent, be moved to pity"
+},
+{
+"lemma": "נְאָקָה",
+"gloss": "groaning"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "act corruptly"
+}
+]
+},
+{
+"id": "Judg.2.20a",
+"ref": "Judg.2.20",
+"end": "Judg.2.22",
+"heb": "יַעַן אֲשֶׁר עָבְרוּ הַגּוֹי הַזֶּה אֶת־בְּרִיתִי … לְמַעַן נַסּוֹת בָּם אֶת־יִשְׂרָאֵל הֲשֹׁמְרִים הֵם אֶת־דֶּרֶךְ יְהוָה",
+"gloss": "Because this nation has transgressed my covenant ... in order to test Israel by them, whether they will keep the way of YHWH",
+"claim": "YHWH, in anger, declares that because Israel transgressed the covenant He commanded their fathers and did not listen to Him, He will no longer dispossess any of the nations Joshua left at his death, in order to test Israel by them whether they keep the way of YHWH as their fathers did.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "unspecified (YHWH's speech reported by the narrator)",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "this nation (Israel)",
+"ref": "Judg.2.20",
+"note": "they transgressed His covenant and did not listen to His voice"
+},
+{
+"evaluator": "YHWH",
+"of": "their fathers",
+"ref": "Judg.2.22",
+"note": "they kept the way of YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine speech",
+"criterion": "wayyomer introducing first-person divine verdict with יַעַן אֲשֶׁר causal clause"
+},
+"setting": "the period of the judges",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן נַסּוֹת בָּם אֶת־יִשְׂרָאֵל",
+"gloss": "in order to test Israel by them",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "יַעַן אֲשֶׁר עָבְרוּ",
+"gloss": "because they transgressed",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Josh.23.16",
+"type": "callback",
+"note": "בְּעָבְרְכֶם אֶת־בְּרִית יְהוָה ... אֲשֶׁר צִוָּה",
+"to": [
+"Josh.23.15a"
+]
+},
+{
+"ref": "Josh.23.13",
+"type": "callback",
+"note": "לֹא יוֹסִיף יְהוָה ... לְהוֹרִישׁ אֶת־הַגּוֹיִם",
+"to": [
+"Josh.23.12a"
+]
+}
+],
+"ambiguity": "It is not clear whether 2.22 continues YHWH's speech (He speaks of Himself as 'YHWH') or is the narrator's comment.",
+"keyTerms": [
+{
+"lemma": "עָבַר בְּרִית",
+"gloss": "transgress covenant"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Judg.2.23a",
+"ref": "Judg.2.23",
+"end": "Judg.2.23",
+"heb": "וַיַּנַּח יְהוָה אֶת־הַגּוֹיִם הָאֵלֶּה לְבִלְתִּי הוֹרִישָׁם מַהֵר וְלֹא נְתָנָם בְּיַד־יְהוֹשֻׁעַ",
+"gloss": "And YHWH left these nations, not dispossessing them quickly, and did not give them into the hand of Joshua",
+"claim": "The narrator states that YHWH left these nations without quickly dispossessing them and did not give them into Joshua's hand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "retrospective on Joshua's time",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הוֹרִישָׁם מַהֵר",
+"gloss": "so as not to dispossess them quickly",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "הִנִּיחַ",
+"gloss": "leave"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+}
+]
+},
+{
+"id": "Judg.3.1a",
+"ref": "Judg.3.1",
+"end": "Judg.3.2",
+"heb": "וְאֵלֶּה הַגּוֹיִם אֲשֶׁר הִנִּיחַ יְהוָה לְנַסּוֹת בָּם אֶת־יִשְׂרָאֵל … רַק לְמַעַן דַּעַת דֹּרוֹת בְּנֵי־יִשְׂרָאֵל לְלַמְּדָם מִלְחָמָה",
+"gloss": "And these are the nations which YHWH left to test Israel by them ... only in order that the generations of the sons of Israel might know, to teach them war",
+"claim": "The narrator states that YHWH left certain nations to test the Israelites who had not known the wars of Canaan, solely so that later generations of Israel would know war by being taught it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "list heading",
+"criterion": "deictic heading וְאֵלֶּה הַגּוֹיִם with purpose clauses"
+},
+"setting": "the period after Joshua",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְנַסּוֹת בָּם אֶת־יִשְׂרָאֵל",
+"gloss": "to test Israel by them",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lemaan",
+"heb": "רַק לְמַעַן דַּעַת דֹּרוֹת בְּנֵי־יִשְׂרָאֵל לְלַמְּדָם מִלְחָמָה",
+"gloss": "only so that the generations of Israel might know, to teach them war",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "The syntax of 3.2 is compressed: the object of דַּעַת and the force of רַק אֲשֶׁר־לְפָנִים לֹא יְדָעוּם are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "נָסָה",
+"gloss": "test"
+},
+{
+"lemma": "לָמַד",
+"gloss": "teach"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Judg.3.3a",
+"ref": "Judg.3.3",
+"end": "Judg.3.4",
+"heb": "חֲמֵשֶׁת סַרְנֵי פְלִשְׁתִּים … וַיִּהְיוּ לְנַסּוֹת בָּם אֶת־יִשְׂרָאֵל לָדַעַת הֲיִשְׁמְעוּ אֶת־מִצְוֺת יְהוָה אֲשֶׁר־צִוָּה אֶת־אֲבוֹתָם בְּיַד־מֹשֶׁה",
+"gloss": "the five lords of the Philistines ... and they were for testing Israel by them, to know whether they would obey the commandments of YHWH which He commanded their fathers by the hand of Moses",
+"claim": "The narrator lists the five Philistine lords, all the Canaanites, Sidonians and the Hivites of Lebanon from Baal-hermon to Lebo-hamath, and states that they served to test whether Israel would obey the commandments YHWH gave their fathers through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "enumeration of peoples followed by purpose clause"
+},
+"setting": "the period after Joshua",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְנַסּוֹת בָּם אֶת־יִשְׂרָאֵל לָדַעַת",
+"gloss": "to test Israel by them, to know",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Josh.13.3",
+"type": "repetition",
+"note": "חֲמֵשֶׁת סַרְנֵי פְלִשְׁתִּים",
+"to": [
+"Josh.13.2a"
+]
+},
+{
+"ref": "Josh.13.5",
+"type": "repetition",
+"note": "מִבַּעַל גָּד תַּחַת הַר־חֶרְמוֹן עַד לְבוֹא חֲמָת",
+"to": [
+"Josh.13.2a"
+]
+}
+],
+"metaCandidate": "Philistine pentapolis and the term seren; Lebo-hamath in Egyptian and Assyrian geography",
+"keyTerms": [
+{
+"lemma": "סֶרֶן",
+"gloss": "lord (Philistine ruler)"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "בְּיַד־מֹשֶׁה",
+"gloss": "by the hand of Moses"
+}
+]
+},
+{
+"id": "Judg.3.5a",
+"ref": "Judg.3.5",
+"end": "Judg.3.6",
+"heb": "וַיִּקְחוּ אֶת־בְּנוֹתֵיהֶם לָהֶם לְנָשִׁים וְאֶת־בְּנוֹתֵיהֶם נָתְנוּ לִבְנֵיהֶם וַיַּעַבְדוּ אֶת־אֱלֹהֵיהֶם",
+"gloss": "And they took their daughters for themselves as wives, and their own daughters they gave to their sons, and they served their gods",
+"claim": "The narrator states that Israel dwelt among the Canaanites, Hittites, Amorites, Perizzites, Hivites and Jebusites, intermarried with them in both directions, and served their gods.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.3.6",
+"note": "they intermarried with the peoples and served their gods"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Israel among the peoples of Canaan",
+"links": [
+{
+"ref": "Deut.7.3",
+"type": "callback",
+"note": "בִּתְּךָ לֹא־תִתֵּן לִבְנוֹ וּבִתּוֹ לֹא־תִקַּח לִבְנֶךָ",
+"to": [
+"Deut.7.3a"
+]
+},
+{
+"ref": "Exod.34.16",
+"type": "callback",
+"note": "וְלָקַחְתָּ מִבְּנֹתָיו לְבָנֶיךָ ... אַחֲרֵי אֱלֹהֵיהֶן",
+"to": [
+"Exod.34.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לָקַח לְאִשָּׁה",
+"gloss": "take as wife"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Judg.3.7a",
+"ref": "Judg.3.7",
+"end": "Judg.3.8",
+"heb": "וַיִּשְׁכְּחוּ אֶת־יְהוָה אֱלֹהֵיהֶם … וַיִּמְכְּרֵם בְּיַד כּוּשַׁן רִשְׁעָתַיִם מֶלֶךְ אֲרַם נַהֲרָיִם",
+"gloss": "and they forgot YHWH their God ... and He sold them into the hand of Cushan-rishathaim king of Aram-naharaim",
+"claim": "The narrator states that Israel did evil, forgot YHWH and served the Baals and Asheroth; YHWH in anger sold them to Cushan-rishathaim king of Aram-naharaim, whom they served eight years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.3.7",
+"note": "they did the evil in YHWH's eyes and forgot Him"
+}
+],
+"subject": [
+"humanity",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "first oppression",
+"links": [
+{
+"ref": "Judg.2.11",
+"type": "formula",
+"note": "וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הָרַע בְּעֵינֵי יְהוָה",
+"to": [
+"Judg.2.11a"
+]
+},
+{
+"ref": "Judg.2.14",
+"type": "formula",
+"note": "וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל וַיִּמְכְּרֵם",
+"to": [
+"Judg.2.14a"
+]
+}
+],
+"metaCandidate": "Aram-naharaim (Naharin/Mitanni) in Egyptian and Amarna texts; no external attestation of Cushan-rishathaim",
+"flag": {
+"reason": "רִשְׁעָתַיִם ('double wickedness') looks like a deformed or punning name form; the original name is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+}
+]
+},
+{
+"id": "Judg.3.9a",
+"ref": "Judg.3.9",
+"end": "Judg.3.11",
+"heb": "וַיָּקֶם יְהוָה מוֹשִׁיעַ לִבְנֵי יִשְׂרָאֵל … וַתְּהִי עָלָיו רוּחַ־יְהוָה וַיִּשְׁפֹּט אֶת־יִשְׂרָאֵל",
+"gloss": "and YHWH raised up a saviour for the sons of Israel ... and the spirit of YHWH was upon him and he judged Israel",
+"claim": "The narrator states that Israel cried to YHWH, who raised Othniel son of Kenaz as saviour; YHWH's spirit came on him, he judged Israel and went to war, YHWH gave Cushan-rishathaim into his hand, and the land was quiet forty years until Othniel died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "deliverance from Cushan-rishathaim",
+"links": [
+{
+"ref": "Judg.1.13",
+"type": "repetition",
+"note": "עָתְנִיאֵל בֶּן־קְנַז אֲחִי כָלֵב הַקָּטֹן מִמֶּנּוּ",
+"to": [
+"Judg.1.11a"
+]
+},
+{
+"ref": "Judg.3.30",
+"type": "formula",
+"note": "וַתִּשְׁקֹט הָאָרֶץ + years",
+"to": [
+"Judg.3.29a"
+]
+},
+{
+"ref": "Judg.5.31",
+"type": "formula",
+"note": "וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה",
+"to": [
+"Judg.5.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹשִׁיעַ",
+"gloss": "saviour"
+},
+{
+"lemma": "רוּחַ יְהוָה",
+"gloss": "spirit of YHWH"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "שָׁקַט",
+"gloss": "be quiet"
+}
+]
+},
+{
+"id": "Judg.3.12a",
+"ref": "Judg.3.12",
+"end": "Judg.3.14",
+"heb": "וַיְחַזֵּק יְהוָה אֶת־עֶגְלוֹן מֶלֶךְ־מוֹאָב עַל־יִשְׂרָאֵל עַל כִּי־עָשׂוּ אֶת־הָרַע בְּעֵינֵי יְהוָה",
+"gloss": "and YHWH strengthened Eglon king of Moab against Israel, because they had done the evil in the eyes of YHWH",
+"claim": "The narrator states that because Israel again did evil, YHWH strengthened Eglon king of Moab, who with Ammon and Amalek struck Israel and took the City of Palms; Israel served Eglon eighteen years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.3.12",
+"note": "they again did the evil in YHWH's eyes"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "second oppression; City of Palms",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל כִּי־עָשׂוּ אֶת־הָרַע",
+"gloss": "because they did the evil",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Moab in the Late Bronze/Iron I (Egyptian lists; Mesha Stele for later period)",
+"keyTerms": [
+{
+"lemma": "חִזֵּק",
+"gloss": "strengthen"
+},
+{
+"lemma": "עֶגְלוֹן",
+"gloss": "Eglon"
+}
+]
+},
+{
+"id": "Judg.3.15a",
+"ref": "Judg.3.15",
+"end": "Judg.3.15",
+"heb": "וַיָּקֶם יְהוָה לָהֶם מוֹשִׁיעַ אֶת־אֵהוּד בֶּן־גֵּרָא בֶּן־הַיְמִינִי אִישׁ אִטֵּר יַד־יְמִינוֹ",
+"gloss": "and YHWH raised up for them a saviour, Ehud son of Gera, the Benjaminite, a man bound in his right hand",
+"claim": "The narrator states that at Israel's cry YHWH raised up Ehud son of Gera, a Benjaminite restricted in his right hand, and that Israel sent tribute to Eglon by him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "Israel under Moab",
+"links": [
+{
+"ref": "Judg.20.16",
+"type": "repetition",
+"note": "אִטֵּר יַד־יְמִינוֹ of Benjaminite slingers",
+"to": [
+"Judg.20.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אִטֵּר",
+"gloss": "bound, restricted"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "tribute, gift"
+}
+]
+},
+{
+"id": "Judg.3.16a",
+"ref": "Judg.3.16",
+"end": "Judg.3.18",
+"heb": "וַיַּעַשׂ לוֹ אֵהוּד חֶרֶב וְלָהּ שְׁנֵי פֵיוֹת גֹּמֶד אָרְכָּהּ … וְעֶגְלוֹן אִישׁ בָּרִיא מְאֹד",
+"gloss": "And Ehud made himself a sword with two mouths, a gomed its length ... and Eglon was a very fat man",
+"claim": "The narrator states that Ehud made a two-edged sword a gomed long, girded it under his garment on his right thigh, presented the tribute to Eglon, a very fat man, and sent away the bearers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Eglon's court",
+"flag": {
+"reason": "גֹּמֶד occurs only here; the length it denotes is unknown."
+},
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "גֹּמֶד",
+"gloss": "gomed (unit of length)"
+},
+{
+"lemma": "בָּרִיא",
+"gloss": "fat"
+}
+]
+},
+{
+"id": "Judg.3.19a",
+"ref": "Judg.3.19",
+"end": "Judg.3.20",
+"heb": "וַיֹּאמֶר דְּבַר־סֵתֶר לִי אֵלֶיךָ הַמֶּלֶךְ … דְּבַר־אֱלֹהִים לִי אֵלֶיךָ",
+"gloss": "And he said: A secret word I have for you, O king ... A word of God I have for you",
+"claim": "The narrator states that Ehud turned back from the carved images at Gilgal and told Eglon he had a secret word for him; when alone with the king in his cool upper room he said he had a word of God for him, and Eglon rose from his seat.",
+"speaker": {
+"type": "human",
+"name": "Ehud",
+"mediator": null
+},
+"addressee": "Eglon king of Moab",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "near Gilgal; Eglon's upper room",
+"flag": {
+"reason": "הַפְּסִילִים may denote carved images or quarried stones; the referent at Gilgal is uncertain. דְּבַר may mean 'word' or 'matter'."
+},
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word, thing"
+},
+{
+"lemma": "סֵתֶר",
+"gloss": "secret"
+},
+{
+"lemma": "פְּסִילִים",
+"gloss": "carved images"
+}
+]
+},
+{
+"id": "Judg.3.21a",
+"ref": "Judg.3.21",
+"end": "Judg.3.23",
+"heb": "וַיִּתְקָעֶהָ בְּבִטְנוֹ וַיָּבֹא גַם־הַנִּצָּב אַחַר הַלַּהַב … וַיֵּצֵא הַפַּרְשְׁדֹנָה",
+"gloss": "and he thrust it into his belly, and the hilt also went in after the blade ... and it went out at the parshedonah",
+"claim": "The narrator states that Ehud with his left hand drew the sword from his right thigh, thrust it into Eglon's belly so that the fat closed over the blade, and left through the misderon, locking the doors of the upper room.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Eglon's upper room",
+"flag": {
+"reason": "פַּרְשְׁדֹנָה and מִסְדְּרוֹנָה are hapax words; their meaning (excrement or an opening; a vestibule or porch) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "תָּקַע",
+"gloss": "thrust"
+},
+{
+"lemma": "חֵלֶב",
+"gloss": "fat"
+},
+{
+"lemma": "פַּרְשְׁדֹן",
+"gloss": "(uncertain) rear opening"
+}
+]
+},
+{
+"id": "Judg.3.24a",
+"ref": "Judg.3.24",
+"end": "Judg.3.25",
+"heb": "וַיֹּאמְרוּ אַךְ מֵסִיךְ הוּא אֶת־רַגְלָיו בַּחֲדַר הַמְּקֵרָה … וְהִנֵּה אֲדֹנֵיהֶם נֹפֵל אַרְצָה מֵת",
+"gloss": "and they said: Surely he is covering his feet in the cool chamber ... and behold, their lord fallen to the ground, dead",
+"claim": "The narrator states that Eglon's servants, finding the doors locked, supposed he was relieving himself, waited until ashamed, then opened with the key and found their lord dead on the ground.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Eglon's palace",
+"keyTerms": [
+{
+"lemma": "הֵסֵךְ רַגְלַיִם",
+"gloss": "cover the feet"
+},
+{
+"lemma": "מַפְתֵּחַ",
+"gloss": "key"
+}
+]
+},
+{
+"id": "Judg.3.26a",
+"ref": "Judg.3.26",
+"end": "Judg.3.28",
+"heb": "רִדְפוּ אַחֲרַי כִּי־נָתַן יְהוָה אֶת־אֹיְבֵיכֶם אֶת־מוֹאָב בְּיֶדְכֶם",
+"gloss": "Pursue after me, for YHWH has given your enemies, Moab, into your hand",
+"claim": "The narrator states that Ehud escaped past the carved images to Seirah, blew the shofar in the hill country of Ephraim and led Israel down; Ehud declares that YHWH has given Moab into their hand, and they seized the Jordan fords.",
+"speaker": {
+"type": "human",
+"name": "Ehud",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Seirah; hill country of Ephraim; Jordan fords",
+"keyTerms": [
+{
+"lemma": "שׁוֹפָר",
+"gloss": "ram's horn"
+},
+{
+"lemma": "נָתַן בְּיַד",
+"gloss": "give into the hand"
+},
+{
+"lemma": "מַעְבָּרָה",
+"gloss": "ford"
+}
+]
+},
+{
+"id": "Judg.3.29a",
+"ref": "Judg.3.29",
+"end": "Judg.3.30",
+"heb": "וַיַּכּוּ אֶת־מוֹאָב בָּעֵת הַהִיא כַּעֲשֶׂרֶת אֲלָפִים אִישׁ … וַתִּשְׁקֹט הָאָרֶץ שְׁמוֹנִים שָׁנָה",
+"gloss": "And they struck Moab at that time, about ten thousand men ... and the land was quiet eighty years",
+"claim": "The narrator states that Israel struck about ten thousand Moabites, all robust and valiant, none escaping; Moab was subdued under Israel's hand and the land was quiet eighty years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "Jordan fords",
+"links": [
+{
+"ref": "Judg.3.11",
+"type": "formula",
+"note": "וַתִּשְׁקֹט הָאָרֶץ + years",
+"to": [
+"Judg.3.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּנַע",
+"gloss": "be subdued"
+},
+{
+"lemma": "שָׁקַט",
+"gloss": "be quiet"
+}
+]
+},
+{
+"id": "Judg.3.31a",
+"ref": "Judg.3.31",
+"end": "Judg.3.31",
+"heb": "וְאַחֲרָיו הָיָה שַׁמְגַּר בֶּן־עֲנָת וַיַּךְ אֶת־פְּלִשְׁתִּים שֵׁשׁ־מֵאוֹת אִישׁ בְּמַלְמַד הַבָּקָר",
+"gloss": "And after him was Shamgar son of Anath, and he struck the Philistines, six hundred men, with an ox-goad",
+"claim": "The narrator states that after Ehud, Shamgar son of Anath struck six hundred Philistines with an ox-goad and he too saved Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "after Ehud",
+"links": [
+{
+"ref": "Judg.5.6",
+"type": "repetition",
+"note": "בִּימֵי שַׁמְגַּר בֶּן־עֲנָת",
+"to": [
+"Judg.5.6a"
+]
+}
+],
+"metaCandidate": "Anat as a deity name in Ugaritic texts; Philistine settlement (Iron I)",
+"keyTerms": [
+{
+"lemma": "מַלְמַד",
+"gloss": "goad"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Judg.4.1a",
+"ref": "Judg.4.1",
+"end": "Judg.4.3",
+"heb": "וַיִּמְכְּרֵם יְהוָה בְּיַד יָבִין מֶלֶךְ־כְּנַעַן אֲשֶׁר מָלַךְ בְּחָצוֹר … כִּי תְּשַׁע מֵאוֹת רֶכֶב־בַּרְזֶל לוֹ",
+"gloss": "and YHWH sold them into the hand of Jabin king of Canaan who reigned in Hazor ... for he had nine hundred iron chariots",
+"claim": "The narrator states that after Ehud's death Israel again did evil, YHWH sold them to Jabin king of Canaan reigning in Hazor, whose commander Sisera dwelt in Harosheth-haggoyim; with nine hundred iron chariots he oppressed Israel twenty years and they cried to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.4.1",
+"note": "they again did the evil in YHWH's eyes"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "Hazor and Harosheth-haggoyim",
+"links": [
+{
+"ref": "Josh.11.1",
+"type": "callback",
+"note": "יָבִין מֶלֶךְ־חָצוֹר (same name and city)",
+"to": [
+"Josh.11.1a"
+]
+},
+{
+"ref": "Judg.1.19",
+"type": "repetition",
+"note": "רֶכֶב בַּרְזֶל",
+"to": [
+"Judg.1.19a"
+]
+}
+],
+"metaCandidate": "Hazor destruction layer and Hazor in Mari and Amarna texts; chariot forces in Late Bronze Canaan",
+"keyTerms": [
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "רֶכֶב בַּרְזֶל",
+"gloss": "iron chariotry"
+},
+{
+"lemma": "לָחַץ",
+"gloss": "oppress"
+}
+]
+},
+{
+"id": "Judg.4.4a",
+"ref": "Judg.4.4",
+"end": "Judg.4.5",
+"heb": "וּדְבוֹרָה אִשָּׁה נְבִיאָה אֵשֶׁת לַפִּידוֹת הִיא שֹׁפְטָה אֶת־יִשְׂרָאֵל בָּעֵת הַהִיא",
+"gloss": "And Deborah, a woman, a prophetess, wife of Lappidoth, she was judging Israel at that time",
+"claim": "The narrator states that Deborah, a prophetess, wife of Lappidoth, was judging Israel, sitting under the palm of Deborah between Ramah and Bethel, and the Israelites went up to her for judgment.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Deborah",
+"ref": "Judg.4.4",
+"note": "designated נְבִיאָה, prophetess, and one judging Israel"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "nominal clauses with participles describing a standing situation"
+},
+"setting": "the palm of Deborah, hill country of Ephraim",
+"ambiguity": "אֵשֶׁת לַפִּידוֹת may mean 'wife of Lappidoth' or 'woman of torches'.",
+"keyTerms": [
+{
+"lemma": "נְבִיאָה",
+"gloss": "prophetess"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "Judg.4.6a",
+"ref": "Judg.4.6",
+"end": "Judg.4.7",
+"heb": "הֲלֹא צִוָּה יְהוָה אֱלֹהֵי־יִשְׂרָאֵל לֵךְ וּמָשַׁכְתָּ בְּהַר תָּבוֹר … וּמָשַׁכְתִּי אֵלֶיךָ אֶל־נַחַל קִישׁוֹן אֶת־סִיסְרָא … וּנְתַתִּיהוּ בְּיָדֶךָ",
+"gloss": "Has not YHWH the God of Israel commanded: Go and draw toward Mount Tabor ... and I will draw to you to the wadi Kishon Sisera ... and I will give him into your hand",
+"claim": "Deborah conveys to Barak son of Abinoam YHWH's command to take ten thousand men of Naphtali and Zebulun to Mount Tabor, and YHWH's first-person promise to draw Sisera and his chariots to the Kishon and give him into Barak's hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Deborah"
+},
+"addressee": "Barak son of Abinoam",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic commission",
+"criterion": "rhetorical question הֲלֹא צִוָּה introducing quoted divine imperative and first-person weqatal promise"
+},
+"setting": "Kedesh-naphtali; Mount Tabor; wadi Kishon",
+"keyTerms": [
+{
+"lemma": "צִוָּה",
+"gloss": "command"
+},
+{
+"lemma": "מָשַׁךְ",
+"gloss": "draw"
+},
+{
+"lemma": "נָתַן בְּיַד",
+"gloss": "give into the hand"
+}
+]
+},
+{
+"id": "Judg.4.8a",
+"ref": "Judg.4.8",
+"end": "Judg.4.9",
+"heb": "לֹא תִהְיֶה תִּפְאַרְתְּךָ עַל־הַדֶּרֶךְ אֲשֶׁר אַתָּה הוֹלֵךְ כִּי בְיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא",
+"gloss": "the glory will not be yours on the way on which you are going, for into the hand of a woman YHWH will sell Sisera",
+"claim": "Barak says he will go only if Deborah goes with him; Deborah agrees but declares that the glory will not be his, for YHWH will sell Sisera into a woman's hand; she goes with Barak to Kedesh.",
+"speaker": {
+"type": "prophet",
+"name": "Deborah",
+"mediator": null
+},
+"addressee": "Barak",
+"evaluations": [
+{
+"evaluator": "Deborah",
+"of": "Barak",
+"ref": "Judg.4.9",
+"note": "because of his condition the glory of the way will not be his"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Kedesh",
+"ambiguity": "The text leaves open which woman is meant (Deborah or, as events show, Jael); no fulfilment is named.",
+"keyTerms": [
+{
+"lemma": "תִּפְאֶרֶת",
+"gloss": "glory, honour"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "woman"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+}
+]
+},
+{
+"id": "Judg.4.10a",
+"ref": "Judg.4.10",
+"end": "Judg.4.11",
+"heb": "וְחֶבֶר הַקֵּינִי נִפְרָד מִקַּיִן מִבְּנֵי חֹבָב חֹתֵן מֹשֶׁה וַיֵּט אָהֳלוֹ עַד־אֵלוֹן בצענים",
+"gloss": "And Heber the Kenite had separated from Cain, from the sons of Hobab father-in-law of Moses, and pitched his tent as far as the oak in Zaanannim",
+"claim": "The narrator states that Barak mustered Zebulun and Naphtali, ten thousand men went up with him and Deborah, and that Heber the Kenite had separated from the Kenites, descendants of Hobab father-in-law of Moses, and camped by the oak in Zaanannim near Kedesh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Kedesh",
+"links": [
+{
+"ref": "Judg.1.16",
+"type": "callback",
+"note": "קֵינִי חֹתֵן מֹשֶׁה",
+"to": [
+"Judg.1.16a"
+]
+},
+{
+"ref": "Num.10.29",
+"type": "callback",
+"note": "חֹבָב ... חֹתֵן מֹשֶׁה",
+"to": [
+"Num.10.29a"
+]
+}
+],
+"divergence": "Ketiv בצענים with qere בְּצַעֲנַנִּים (Zaanannim).",
+"ambiguity": "Num.10.29 calls Hobab son of Reuel; the text here makes Hobab himself the father-in-law, without reconciling the two.",
+"keyTerms": [
+{
+"lemma": "קַיִן",
+"gloss": "Cain (Kenites)"
+},
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+},
+{
+"lemma": "נִפְרָד",
+"gloss": "separated"
+}
+]
+},
+{
+"id": "Judg.4.12a",
+"ref": "Judg.4.12",
+"end": "Judg.4.13",
+"heb": "וַיַּזְעֵק סִיסְרָא אֶת־כָּל־רִכְבּוֹ תְּשַׁע מֵאוֹת רֶכֶב בַּרְזֶל … אֶל־נַחַל קִישׁוֹן",
+"gloss": "And Sisera summoned all his chariotry, nine hundred iron chariots ... to the wadi Kishon",
+"claim": "The narrator states that Sisera, told that Barak had gone up Mount Tabor, summoned his nine hundred iron chariots and all his people from Harosheth-haggoyim to the wadi Kishon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Mount Tabor; wadi Kishon",
+"links": [
+{
+"ref": "Judg.4.3",
+"type": "repetition",
+"note": "תְּשַׁע מֵאוֹת רֶכֶב בַּרְזֶל",
+"to": [
+"Judg.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָעַק",
+"gloss": "summon"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariotry"
+}
+]
+},
+{
+"id": "Judg.4.14a",
+"ref": "Judg.4.14",
+"end": "Judg.4.14",
+"heb": "קוּם כִּי זֶה הַיּוֹם אֲשֶׁר נָתַן יְהוָה אֶת־סִיסְרָא בְּיָדֶךָ הֲלֹא יְהוָה יָצָא לְפָנֶיךָ",
+"gloss": "Arise, for this is the day on which YHWH has given Sisera into your hand; has not YHWH gone out before you?",
+"claim": "Deborah declares to Barak that this is the day YHWH has given Sisera into his hand and that YHWH has gone out before him; Barak descends from Tabor with ten thousand.",
+"speaker": {
+"type": "prophet",
+"name": "Deborah",
+"mediator": null
+},
+"addressee": "Barak",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Mount Tabor",
+"links": [
+{
+"ref": "Judg.4.7",
+"type": "back_reference",
+"note": "fulfils promise וּנְתַתִּיהוּ בְּיָדֶךָ with נָתַן יְהוָה אֶת־סִיסְרָא בְּיָדֶךָ",
+"to": [
+"Judg.4.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא לִפְנֵי",
+"gloss": "go out before"
+},
+{
+"lemma": "יוֹם",
+"gloss": "day"
+}
+]
+},
+{
+"id": "Judg.4.15a",
+"ref": "Judg.4.15",
+"end": "Judg.4.16",
+"heb": "וַיָּהָם יְהוָה אֶת־סִיסְרָא וְאֶת־כָּל־הָרֶכֶב … לֹא נִשְׁאַר עַד־אֶחָד",
+"gloss": "And YHWH threw Sisera and all the chariotry into confusion ... not even one remained",
+"claim": "The narrator states that YHWH routed Sisera, his chariots and army before Barak with the sword; Sisera fled on foot, and Barak pursued to Harosheth-haggoyim, where the whole army fell and none remained.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "from Tabor to Harosheth-haggoyim",
+"keyTerms": [
+{
+"lemma": "הָמַם",
+"gloss": "throw into confusion"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+}
+]
+},
+{
+"id": "Judg.4.17a",
+"ref": "Judg.4.17",
+"end": "Judg.4.18",
+"heb": "כִּי שָׁלוֹם בֵּין יָבִין מֶלֶךְ־חָצוֹר וּבֵין בֵּית חֶבֶר הַקֵּינִי … סוּרָה אֲדֹנִי סוּרָה אֵלַי אַל־תִּירָא",
+"gloss": "for there was peace between Jabin king of Hazor and the house of Heber the Kenite ... Turn aside, my lord, turn aside to me; do not fear",
+"claim": "The narrator states that Sisera fled on foot to the tent of Jael wife of Heber the Kenite because of peace between Jabin and Heber's house; Jael invites him in, tells him not to fear, and covers him with a rug.",
+"speaker": {
+"type": "human",
+"name": "Jael",
+"mediator": null
+},
+"addressee": "Sisera",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Jael's tent near Kedesh",
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "שְׂמִיכָה",
+"gloss": "rug, covering"
+}
+]
+},
+{
+"id": "Judg.4.19a",
+"ref": "Judg.4.19",
+"end": "Judg.4.20",
+"heb": "הַשְׁקִינִי־נָא מְעַט־מַיִם כִּי צָמֵאתִי וַתִּפְתַּח אֶת־נֹאוד הֶחָלָב",
+"gloss": "Give me, please, a little water to drink, for I am thirsty; and she opened the skin of milk",
+"claim": "Sisera asks for water and Jael gives him milk from a skin and covers him; he tells her to stand at the tent door and deny that any man is inside.",
+"speaker": {
+"type": "human",
+"name": "Sisera",
+"mediator": null
+},
+"addressee": "Jael",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Jael's tent",
+"keyTerms": [
+{
+"lemma": "חָלָב",
+"gloss": "milk"
+},
+{
+"lemma": "נֹאד",
+"gloss": "skin bottle"
+}
+]
+},
+{
+"id": "Judg.4.21a",
+"ref": "Judg.4.21",
+"end": "Judg.4.22",
+"heb": "וַתִּתְקַע אֶת־הַיָּתֵד בְּרַקָּתוֹ וַתִּצְנַח בָּאָרֶץ וְהוּא־נִרְדָּם וַיָּעַף וַיָּמֹת",
+"gloss": "and she drove the peg into his temple and it went down into the ground, and he was deeply asleep and weary, and he died",
+"claim": "The narrator states that Jael took a tent peg and hammer, drove the peg through the sleeping Sisera's temple into the ground, and he died; she then showed the pursuing Barak the man he sought, lying dead.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jael's tent",
+"flag": {
+"reason": "וַיָּעַף may mean 'he was weary' or 'he fainted/flew'; וַתִּצְנַח (also at 1.14) is rare and its subject (the peg or Jael) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "יָתֵד",
+"gloss": "tent peg"
+},
+{
+"lemma": "רַקָּה",
+"gloss": "temple (of head)"
+},
+{
+"lemma": "מַקֶּבֶת",
+"gloss": "hammer"
+}
+]
+},
+{
+"id": "Judg.4.23a",
+"ref": "Judg.4.23",
+"end": "Judg.4.24",
+"heb": "וַיַּכְנַע אֱלֹהִים בַּיּוֹם הַהוּא אֵת יָבִין מֶלֶךְ־כְּנָעַן לִפְנֵי בְּנֵי יִשְׂרָאֵל",
+"gloss": "And God subdued on that day Jabin king of Canaan before the sons of Israel",
+"claim": "The narrator states that God subdued Jabin king of Canaan that day before Israel, and Israel's hand pressed ever harder on Jabin until they cut him off.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "after Sisera's death",
+"keyTerms": [
+{
+"lemma": "כָּנַע",
+"gloss": "subdue"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Judg.5.1a",
+"ref": "Judg.5.1",
+"end": "Judg.5.1",
+"heb": "וַתָּשַׁר דְּבוֹרָה וּבָרָק בֶּן־אֲבִינֹעַם בַּיּוֹם הַהוּא לֵאמֹר",
+"gloss": "And Deborah and Barak son of Abinoam sang on that day, saying",
+"claim": "The narrator states that Deborah and Barak son of Abinoam sang the following song on the day of the victory.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "song heading",
+"criterion": "prose wayyiqtol introduction to poem with לֵאמֹר"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"links": [
+{
+"ref": "Exod.15.1",
+"type": "formula",
+"note": "song introduction אָז יָשִׁיר ... לֵאמֹר after victory",
+"to": [
+"Exod.15.1a"
+]
+}
+],
+"flag": {
+"reason": "The verb וַתָּשַׁר is feminine singular with a compound subject, perhaps marking Deborah as principal singer."
+},
+"keyTerms": [
+{
+"lemma": "שִׁיר",
+"gloss": "sing"
+}
+]
+},
+{
+"id": "Judg.5.2a",
+"ref": "Judg.5.2",
+"end": "Judg.5.3",
+"heb": "בִּפְרֹעַ פְּרָעוֹת בְּיִשְׂרָאֵל בְּהִתְנַדֵּב עָם בָּרֲכוּ יְהוָה … אָנֹכִי לַיהוָה אָנֹכִי אָשִׁירָה אֲזַמֵּר לַיהוָה אֱלֹהֵי יִשְׂרָאֵל",
+"gloss": "When locks hung loose in Israel, when the people offered themselves willingly, bless YHWH ... I, to YHWH, I will sing; I will make music to YHWH the God of Israel",
+"claim": "The singers call for YHWH to be blessed for the people's willing self-offering, summon kings and rulers to hear, and declare that they will sing to YHWH the God of Israel.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"ambiguity": "The self-designation אָנֹכִי (5.3) is the singer's, not a divine self-identification; which singer is meant is open.",
+"flag": {
+"reason": "בִּפְרֹעַ פְּרָעוֹת is obscure: 'when locks were let loose' or 'when leaders led'."
+},
+"keyTerms": [
+{
+"lemma": "נָדַב",
+"gloss": "offer willingly"
+},
+{
+"lemma": "פֶּרַע",
+"gloss": "loose hair / leader"
+},
+{
+"lemma": "זִמֵּר",
+"gloss": "make music"
+}
+]
+},
+{
+"id": "Judg.5.4a",
+"ref": "Judg.5.4",
+"end": "Judg.5.5",
+"heb": "יְהוָה בְּצֵאתְךָ מִשֵּׂעִיר בְּצַעְדְּךָ מִשְּׂדֵה אֱדוֹם אֶרֶץ רָעָשָׁה … הָרִים נָזְלוּ מִפְּנֵי יְהוָה זֶה סִינַי",
+"gloss": "YHWH, when you went out from Seir, when you marched from the field of Edom, the earth quaked ... mountains flowed before YHWH, the One of Sinai",
+"claim": "The singers declare that when YHWH marched from Seir and Edom the earth quaked, the heavens and clouds dripped water, and the mountains flowed before YHWH, the One of Sinai, God of Israel.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "YHWH (second person) and hearers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"links": [
+{
+"ref": "Ps.68.8",
+"type": "repetition",
+"note": "יְהוָה/אֱלֹהִים בְּצֵאתְךָ ... בְּצַעְדְּךָ",
+"to": [
+"Ps.68.8a"
+]
+},
+{
+"ref": "Ps.68.9",
+"type": "repetition",
+"note": "אֶרֶץ רָעָשָׁה אַף־שָׁמַיִם נָטְפוּ ... זֶה סִינַי",
+"to": [
+"Ps.68.8a"
+]
+},
+{
+"ref": "Deut.33.2",
+"type": "callback",
+"note": "יְהוָה מִסִּינַי בָּא וְזָרַח מִשֵּׂעִיר",
+"to": [
+"Deut.33.2a"
+]
+}
+],
+"metaCandidate": "Kuntillet Ajrud 'YHWH of Teman'; Egyptian lists naming 'Shasu of Yhw' in Edomite region",
+"flag": {
+"reason": "זֶה סִינַי may be an epithet ('the One of Sinai') or a deictic ('this Sinai'); נָזְלוּ may be from נזל 'flow' or זלל 'quake'."
+},
+"keyTerms": [
+{
+"lemma": "רָעַשׁ",
+"gloss": "quake"
+},
+{
+"lemma": "נָזַל",
+"gloss": "flow"
+},
+{
+"lemma": "סִינַי",
+"gloss": "Sinai"
+},
+{
+"lemma": "שֵׂעִיר",
+"gloss": "Seir"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Judg.5.4a -> Ps.68.8: יְהוָה"
+]
+},
+{
+"id": "Judg.5.6a",
+"ref": "Judg.5.6",
+"end": "Judg.5.7",
+"heb": "בִּימֵי שַׁמְגַּר בֶּן־עֲנָת בִּימֵי יָעֵל חָדְלוּ אֳרָחוֹת … עַד שַׁקַּמְתִּי דְּבוֹרָה שַׁקַּמְתִּי אֵם בְּיִשְׂרָאֵל",
+"gloss": "In the days of Shamgar son of Anath, in the days of Jael, the roads ceased ... until I arose, Deborah, I arose, a mother in Israel",
+"claim": "The singers declare that in the days of Shamgar and Jael the highways ceased and travellers took crooked paths, and village life ceased in Israel until Deborah arose as a mother in Israel.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "Deborah",
+"ref": "Judg.5.7",
+"note": "called אֵם בְּיִשְׂרָאֵל, a mother in Israel"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"links": [
+{
+"ref": "Judg.3.31",
+"type": "repetition",
+"note": "שַׁמְגַּר בֶּן־עֲנָת",
+"to": [
+"Judg.3.31a"
+]
+}
+],
+"flag": {
+"reason": "שַׁקַּמְתִּי may be first person ('I arose') or archaic second feminine ('you arose'); פְרָזוֹן is of uncertain meaning."
+},
+"keyTerms": [
+{
+"lemma": "חָדַל",
+"gloss": "cease"
+},
+{
+"lemma": "פְּרָזוֹן",
+"gloss": "village life / rural population"
+},
+{
+"lemma": "אֵם",
+"gloss": "mother"
+}
+]
+},
+{
+"id": "Judg.5.8a",
+"ref": "Judg.5.8",
+"end": "Judg.5.8",
+"heb": "יִבְחַר אֱלֹהִים חֲדָשִׁים אָז לָחֶם שְׁעָרִים מָגֵן אִם־יֵרָאֶה וָרֹמַח בְּאַרְבָּעִים אֶלֶף בְּיִשְׂרָאֵל",
+"gloss": "He/they chose new gods; then war at the gates; was a shield seen, or a spear, among forty thousand in Israel?",
+"claim": "The singers state that new gods were chosen, then war came to the gates, and that neither shield nor spear was to be seen among forty thousand in Israel.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"ambiguity": "The subject of יִבְחַר is unexpressed (Israel or God); אֱלֹהִים חֲדָשִׁים may be 'new gods' or 'God chose new [leaders]'.",
+"flag": {
+"reason": "The whole verse is syntactically obscure; לָחֶם is a rare noun form read as 'war' (or 'bread')."
+},
+"keyTerms": [
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "חָדָשׁ",
+"gloss": "new"
+},
+{
+"lemma": "מָגֵן",
+"gloss": "shield"
+}
+]
+},
+{
+"id": "Judg.5.9a",
+"ref": "Judg.5.9",
+"end": "Judg.5.11",
+"heb": "שָׁם יְתַנּוּ צִדְקוֹת יְהוָה צִדְקֹת פִּרְזֹנוֹ בְּיִשְׂרָאֵל אָז יָרְדוּ לַשְּׁעָרִים עַם־יְהוָה",
+"gloss": "there they recount the righteous acts of YHWH, the righteous acts of His villagers in Israel; then the people of YHWH went down to the gates",
+"claim": "The singer declares his heart is with Israel's commanders who offered themselves, calls riders on white donkeys and walkers to tell of it, and states that at the watering places YHWH's righteous acts are recounted and YHWH's people went down to the gates.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "commanders, riders and travellers of Israel",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "the commanders of Israel who volunteered",
+"ref": "Judg.5.9",
+"note": "לִבִּי לְחוֹקְקֵי יִשְׂרָאֵל: the singer's heart is with them"
+}
+],
+"subject": [
+"god_nature",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"flag": {
+"reason": "מִדִּין (saddle-cloths?) and מְחַצְצִים (archers or water-dividers?) are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "צְדָקָה",
+"gloss": "righteous act"
+},
+{
+"lemma": "תָּנָה",
+"gloss": "recount"
+},
+{
+"lemma": "חֹקֵק",
+"gloss": "commander"
+}
+]
+},
+{
+"id": "Judg.5.12a",
+"ref": "Judg.5.12",
+"end": "Judg.5.13",
+"heb": "עוּרִי עוּרִי דְּבוֹרָה עוּרִי עוּרִי דַּבְּרִי־שִׁיר קוּם בָּרָק וּשֲׁבֵה שֶׁבְיְךָ בֶּן־אֲבִינֹעַם",
+"gloss": "Awake, awake, Deborah; awake, awake, utter a song; arise, Barak, and take captive your captives, son of Abinoam",
+"claim": "The singers summon Deborah to awake and utter a song and Barak to arise and lead away his captives, and state that a remnant came down to the nobles and YHWH's people came down for him among the warriors.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "Deborah and Barak",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"flag": {
+"reason": "5.13 is obscure: יְרַד may be vocalized as 'came down' or 'rule', and the roles of שָׂרִיד and לְאַדִּירִים are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "עוּר",
+"gloss": "awake"
+},
+{
+"lemma": "שָׁבָה",
+"gloss": "take captive"
+},
+{
+"lemma": "שָׂרִיד",
+"gloss": "survivor, remnant"
+}
+]
+},
+{
+"id": "Judg.5.14a",
+"ref": "Judg.5.14",
+"end": "Judg.5.15",
+"heb": "מִנִּי מָכִיר יָרְדוּ מְחֹקְקִים וּמִזְּבוּלֻן מֹשְׁכִים בְּשֵׁבֶט סֹפֵר",
+"gloss": "From Machir commanders came down, and from Zebulun those who wield the staff of the scribe",
+"claim": "The singers declare that men of Ephraim, Benjamin, Machir, Zebulun and Issachar came down with Deborah and Barak into the valley, Zebulun's contingent bearing the scribe's staff; they then note great searchings of heart among the clans of Reuben.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "Ephraim, Benjamin, Machir, Zebulun, Issachar",
+"ref": "Judg.5.14",
+"note": "they came down to battle"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"ambiguity": "שֵׁבֶט סֹפֵר: whether the scribe's staff marks muster-officers or writing is not stated.",
+"flag": {
+"reason": "שָׁרְשָׁם בַּעֲמָלֵק ('their root in Amalek') and the line division in 5.15 are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "סֹפֵר",
+"gloss": "scribe"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "staff, rod"
+},
+{
+"lemma": "מְחֹקֵק",
+"gloss": "commander"
+}
+]
+},
+{
+"id": "Judg.5.16a",
+"ref": "Judg.5.16",
+"end": "Judg.5.17",
+"heb": "לָמָּה יָשַׁבְתָּ בֵּין הַמִּשְׁפְּתַיִם לִשְׁמֹעַ שְׁרִקוֹת עֲדָרִים … וְדָן לָמָּה יָגוּר אֳנִיּוֹת",
+"gloss": "Why did you sit among the sheepfolds, to hear the pipings for the flocks? ... and Dan, why does he sojourn by ships?",
+"claim": "The singers reproach Reuben for staying among the sheepfolds, and state that Gilead stayed beyond the Jordan, Dan by ships and Asher by the seashore.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "Reuben, Gilead, Dan, Asher",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "Reuben, Gilead, Dan, Asher",
+"ref": "Judg.5.16",
+"note": "rebuked for staying away from the battle"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"links": [
+{
+"ref": "Gen.49.14",
+"type": "callback",
+"note": "rare dual הַמִּשְׁפְּתָיִם (of Issachar there)",
+"to": [
+"Gen.49.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפְּתַיִם",
+"gloss": "sheepfolds"
+},
+{
+"lemma": "אֳנִיָּה",
+"gloss": "ship"
+},
+{
+"lemma": "שְׁרִקָה",
+"gloss": "piping"
+}
+]
+},
+{
+"id": "Judg.5.18a",
+"ref": "Judg.5.18",
+"end": "Judg.5.18",
+"heb": "זְבֻלוּן עַם חֵרֵף נַפְשׁוֹ לָמוּת וְנַפְתָּלִי עַל מְרוֹמֵי שָׂדֶה",
+"gloss": "Zebulun is a people that scorned its life to the death, and Naphtali on the heights of the field",
+"claim": "The singers praise Zebulun and Naphtali for risking their lives to the death on the heights of the field.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "Zebulun and Naphtali",
+"ref": "Judg.5.18",
+"note": "they despised their lives unto death"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"keyTerms": [
+{
+"lemma": "חֵרֵף נֶפֶשׁ",
+"gloss": "scorn one's life"
+}
+]
+},
+{
+"id": "Judg.5.19a",
+"ref": "Judg.5.19",
+"end": "Judg.5.22",
+"heb": "בָּאוּ מְלָכִים נִלְחָמוּ … מִן־שָׁמַיִם נִלְחָמוּ הַכּוֹכָבִים מִמְּסִלּוֹתָם נִלְחֲמוּ עִם־סִיסְרָא נַחַל קִישׁוֹן גְּרָפָם",
+"gloss": "Kings came, they fought ... from heaven the stars fought, from their courses they fought against Sisera; the wadi Kishon swept them away",
+"claim": "The singers declare that the kings of Canaan fought at Taanach by the waters of Megiddo but took no silver spoil, that the stars fought from heaven against Sisera, that the wadi Kishon swept them away, and that horses' hooves pounded.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"subject": [
+"history_geography",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "Taanach, waters of Megiddo, wadi Kishon",
+"metaCandidate": "Taanach and Megiddo archaeology; seasonal flooding of the Kishon",
+"flag": {
+"reason": "נַחַל קְדוּמִים (ancient wadi? wadi of confrontations?) and תִּדְרְכִי נַפְשִׁי עֹז are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "כּוֹכָב",
+"gloss": "star"
+},
+{
+"lemma": "מְסִלָּה",
+"gloss": "course, highway"
+},
+{
+"lemma": "גָּרַף",
+"gloss": "sweep away"
+}
+]
+},
+{
+"id": "Judg.5.23a",
+"ref": "Judg.5.23",
+"end": "Judg.5.23",
+"heb": "אוֹרוּ מֵרוֹז אָמַר מַלְאַךְ יְהוָה אֹרוּ אָרוֹר יֹשְׁבֶיהָ כִּי לֹא־בָאוּ לְעֶזְרַת יְהוָה",
+"gloss": "Curse Meroz, said the messenger of YHWH; curse bitterly its inhabitants, for they did not come to the help of YHWH",
+"claim": "The singers report that the messenger of YHWH commanded a curse on Meroz and its inhabitants because they did not come to YHWH's help among the warriors.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": "Deborah and Barak (singers)"
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"evaluations": [
+{
+"evaluator": "messenger of YHWH",
+"of": "inhabitants of Meroz",
+"ref": "Judg.5.23",
+"note": "cursed because they did not come to the help of YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא־בָאוּ לְעֶזְרַת יְהוָה",
+"gloss": "for they did not come to the help of YHWH",
+"class": "causal",
+"who": "messenger of YHWH"
+}
+],
+"ambiguity": "Meroz is otherwise unknown.",
+"keyTerms": [
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "עֶזְרָה",
+"gloss": "help"
+}
+]
+},
+{
+"id": "Judg.5.24a",
+"ref": "Judg.5.24",
+"end": "Judg.5.27",
+"heb": "תְּבֹרַךְ מִנָּשִׁים יָעֵל אֵשֶׁת חֶבֶר הַקֵּינִי … וְהָלְמָה סִיסְרָא מָחֲקָה רֹאשׁוֹ",
+"gloss": "Blessed above women be Jael, wife of Heber the Kenite ... and she hammered Sisera, she crushed his head",
+"claim": "The singers bless Jael above women in tents and declare that, asked for water, she gave milk and curds, then took peg and hammer, struck Sisera's head and pierced his temple, and he sank, fell and lay destroyed between her feet.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"evaluations": [
+{
+"evaluator": "singers",
+"of": "Jael",
+"ref": "Judg.5.24",
+"note": "blessed above women in the tent"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"priority": {
+"kind": "ranking",
+"heb": "תְּבֹרַךְ מִנָּשִׁים",
+"note": "Jael is blessed above (more than) other women in tents"
+},
+"links": [
+{
+"ref": "Judg.4.21",
+"type": "repetition",
+"note": "shared יָתֵד ... רַקָּתוֹ",
+"to": [
+"Judg.4.21a"
+]
+},
+{
+"ref": "Judg.4.19",
+"type": "repetition",
+"note": "shared חָלָב given for water",
+"to": [
+"Judg.4.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "הָלַם",
+"gloss": "hammer"
+},
+{
+"lemma": "יָתֵד",
+"gloss": "tent peg"
+}
+]
+},
+{
+"id": "Judg.5.28a",
+"ref": "Judg.5.28",
+"end": "Judg.5.30",
+"heb": "בְּעַד הַחַלּוֹן נִשְׁקְפָה וַתְּיַבֵּב אֵם סִיסְרָא … רַחַם רַחֲמָתַיִם לְרֹאשׁ גֶּבֶר",
+"gloss": "Through the window she looked down and wailed, the mother of Sisera ... a womb, two wombs for the head of each man",
+"claim": "The singers portray Sisera's mother at the window asking why his chariot delays, and her wise ladies (and she herself) answering that the men are dividing spoil: a woman or two for each warrior and dyed embroidered cloth for Sisera.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "kings, rulers and Israel (hearers of the song)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "victory hymn",
+"criterion": "poetic parallelism in bicola; second-person address to YHWH and hymnic imperatives"
+},
+"setting": "Sisera's mother's house",
+"flag": {
+"reason": "רַחַם רַחֲמָתַיִם ('a womb, two wombs') is a crude term for captive women; צְבָעִים רִקְמָה and לְצַוְּארֵי שָׁלָל are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "יִבֵּב",
+"gloss": "wail"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+},
+{
+"lemma": "רַחַם",
+"gloss": "womb (girl)"
+}
+]
+},
+{
+"id": "Judg.5.31a",
+"ref": "Judg.5.31",
+"end": "Judg.5.31",
+"heb": "כֵּן יֹאבְדוּ כָל־אוֹיְבֶיךָ יְהוָה וְאֹהֲבָיו כְּצֵאת הַשֶּׁמֶשׁ בִּגְבֻרָתוֹ וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה",
+"gloss": "So may all your enemies perish, YHWH, but those who love Him be like the going out of the sun in its might; and the land was quiet forty years",
+"claim": "The singers pray that all YHWH's enemies perish and that those who love Him be like the rising sun in strength; the narrator states that the land was quiet forty years.",
+"speaker": {
+"type": "human",
+"name": "Deborah and Barak",
+"mediator": null
+},
+"addressee": "YHWH; hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn conclusion with narrative notice",
+"criterion": "jussive wish in parallelism followed by framework formula"
+},
+"setting": "song sung on the day of the victory over Sisera",
+"links": [
+{
+"ref": "Judg.3.11",
+"type": "formula",
+"note": "וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה",
+"to": [
+"Judg.3.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+}
+]
+},
+{
+"id": "Judg.6.1a",
+"ref": "Judg.6.1",
+"end": "Judg.6.2",
+"heb": "וַיִּתְּנֵם יְהוָה בְּיַד־מִדְיָן שֶׁבַע שָׁנִים … עָשׂוּ לָהֶם בְּנֵי יִשְׂרָאֵל אֶת־הַמִּנְהָרוֹת אֲשֶׁר בֶּהָרִים",
+"gloss": "and YHWH gave them into the hand of Midian seven years ... the sons of Israel made for themselves the dens that are in the mountains",
+"claim": "The narrator states that Israel did evil, YHWH gave them to Midian seven years, and because of Midian they made dens, caves and strongholds in the mountains.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the sons of Israel",
+"ref": "Judg.6.1",
+"note": "they did the evil in YHWH's eyes"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "framework formula chain: evil, anger, sale, cry, deliverer, rest"
+},
+"setting": "Midianite oppression",
+"links": [
+{
+"ref": "Judg.2.11",
+"type": "formula",
+"note": "וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל הָרַע בְּעֵינֵי יְהוָה",
+"to": [
+"Judg.2.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִנְהָרָה",
+"gloss": "den, shelter"
+},
+{
+"lemma": "מְעָרָה",
+"gloss": "cave"
+},
+{
+"lemma": "מְצָד",
+"gloss": "stronghold"
+}
+]
+},
+{
+"id": "Judg.6.3a",
+"ref": "Judg.6.3",
+"end": "Judg.6.6",
+"heb": "כִּי הֵם וּמִקְנֵיהֶם יַעֲלוּ … כְדֵי־אַרְבֶּה לָרֹב וְלָהֶם וְלִגְמַלֵּיהֶם אֵין מִסְפָּר",
+"gloss": "for they and their livestock would come up ... like locusts in number, and to them and their camels there was no number",
+"claim": "The narrator states that whenever Israel sowed, Midian, Amalek and the people of the East came up, camped, destroyed the land's produce as far as Gaza and left no sustenance or livestock, coming like locusts with innumerable camels; Israel was brought very low and cried to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Israel; readers of the book",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "iterative weqatal/yiqtol description of recurrent raids"
+},
+"setting": "Israel's farmland to Gaza",
+"divergence": "Ketiv יבאו with qere וּבָאוּ in 6.5.",
+"metaCandidate": "Camel nomadism in the Iron Age southern Levant (Timna camel bones; Assyrian records of Arab camel riders)",
+"keyTerms": [
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+},
+{
+"lemma": "גָּמָל",
+"gloss": "camel"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "destroy"
+},
+{
+"lemma": "דָּלַל",
+"gloss": "be brought low"
+}
+]
+},
+{
+"id": "Judg.6.7a",
+"ref": "Judg.6.7",
+"end": "Judg.6.9",
+"heb": "כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָנֹכִי הֶעֱלֵיתִי אֶתְכֶם מִמִּצְרַיִם וָאֹצִיא אֶתְכֶם מִבֵּית עֲבָדִים",
+"gloss": "Thus says YHWH the God of Israel: I brought you up from Egypt and brought you out of the house of slaves",
+"claim": "When Israel cried about Midian, YHWH sent a prophet who declares in YHWH's name that YHWH brought them up from Egypt and the house of slaves, delivered them from Egypt and all their oppressors, drove these out before them and gave them their land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "a prophet (unnamed)"
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula כֹּה־אָמַר יְהוָה with first-person recital of saving acts"
+},
+"setting": "during the Midianite oppression, after Israel's cry",
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "אָנֹכִי ... הוֹצֵאתִיךָ ... מִבֵּית עֲבָדִים",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Judg.2.1",
+"type": "repetition",
+"note": "first-person אַעֲלֶה אֶתְכֶם מִמִּצְרַיִם",
+"to": [
+"Judg.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָלָה",
+"gloss": "bring up"
+},
+{
+"lemma": "בֵּית עֲבָדִים",
+"gloss": "house of slaves"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Judg.6.10a",
+"ref": "Judg.6.10",
+"end": "Judg.6.10",
+"heb": "אֲנִי יְהוָה אֱלֹהֵיכֶם לֹא תִירְאוּ אֶת־אֱלֹהֵי הָאֱמֹרִי … וְלֹא שְׁמַעְתֶּם בְּקוֹלִי",
+"gloss": "I am YHWH your God; you shall not fear the gods of the Amorite ... but you have not listened to my voice",
+"claim": "Through the prophet YHWH recalls having declared 'I am YHWH your God' and forbidden fear of the Amorite gods in whose land they dwell, and charges that Israel has not obeyed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "a prophet (unnamed)"
+},
+"addressee": "the sons of Israel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the sons of Israel",
+"ref": "Judg.6.10",
+"note": "וְלֹא שְׁמַעְתֶּם בְּקוֹלִי: they did not obey Him"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "self-identification formula אֲנִי יְהוָה אֱלֹהֵיכֶם with apodictic prohibition and accusation"
+},
+"setting": "during the Midianite oppression",
+"links": [
+{
+"ref": "Judg.2.2",
+"type": "repetition",
+"note": "וְלֹא־שְׁמַעְתֶּם בְּקֹלִי",
+"to": [
+"Judg.2.1a"
+]
+},
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "self-identification אָנֹכִי יְהוָה אֱלֹהֶיךָ",
+"to": [
+"Exod.20.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אֱמֹרִי",
+"gloss": "Amorite"
+},
+{
+"lemma": "שָׁמַע בְּקוֹל",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Judg.6.11a",
+"ref": "Judg.6.11",
+"end": "Judg.6.12",
+"heb": "וְגִדְעוֹן בְּנוֹ חֹבֵט חִטִּים בַּגַּת לְהָנִיס מִפְּנֵי מִדְיָן … יְהוָה עִמְּךָ גִּבּוֹר הֶחָיִל",
+"gloss": "and Gideon his son was beating out wheat in the winepress to hide it from Midian ... YHWH is with you, mighty man of valour",
+"claim": "The narrator states that the messenger of YHWH came and sat under the terebinth at Ophrah of Joash the Abiezrite while Gideon threshed wheat in the winepress to hide it from Midian; the messenger appeared to him and said that YHWH is with him, mighty man of valour.",
+"speaker": {
+"type": "other_being",
+"name": "messenger of YHWH",
+"mediator": null
+},
+"addressee": "Gideon",
+"evaluations": [
+{
+"evaluator": "messenger of YHWH",
+"of": "Gideon",
+"ref": "Judg.6.12",
+"note": "addressed as גִּבּוֹר הֶחָיִל, mighty man of valour"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Ophrah of the Abiezrites",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהָנִיס מִפְּנֵי מִדְיָן",
+"gloss": "to hide [it] from Midian",
+"class": "purpose",
+"who": "Gideon"
+}
+],
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "גִּבּוֹר הֶחָיִל",
+"gloss": "mighty man of valour"
+},
+{
+"lemma": "גַּת",
+"gloss": "winepress"
+}
+]
+},
+{
+"id": "Judg.6.13a",
+"ref": "Judg.6.13",
+"end": "Judg.6.13",
+"heb": "וְאַיֵּה כָל־נִפְלְאֹתָיו אֲשֶׁר סִפְּרוּ־לָנוּ אֲבוֹתֵינוּ לֵאמֹר הֲלֹא מִמִּצְרַיִם הֶעֱלָנוּ יְהוָה וְעַתָּה נְטָשָׁנוּ יְהוָה",
+"gloss": "And where are all His wonders which our fathers recounted to us, saying: Did not YHWH bring us up from Egypt? And now YHWH has forsaken us",
+"claim": "Gideon asks why, if YHWH is with them, all this has befallen them, where are the wonders their fathers recounted about the exodus, and states that YHWH has now abandoned them to Midian.",
+"speaker": {
+"type": "human",
+"name": "Gideon",
+"mediator": null
+},
+"addressee": "the messenger of YHWH",
+"subject": [
+"god_nature",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Ophrah",
+"ambiguity": "Gideon's charge that YHWH has forsaken Israel stands without comment from the narrator.",
+"keyTerms": [
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "סִפֵּר",
+"gloss": "recount"
+},
+{
+"lemma": "נָטַשׁ",
+"gloss": "forsake"
+}
+]
+},
+{
+"id": "Judg.6.14a",
+"ref": "Judg.6.14",
+"end": "Judg.6.16",
+"heb": "לֵךְ בְּכֹחֲךָ זֶה וְהוֹשַׁעְתָּ אֶת־יִשְׂרָאֵל מִכַּף מִדְיָן הֲלֹא שְׁלַחְתִּיךָ … כִּי אֶהְיֶה עִמָּךְ וְהִכִּיתָ אֶת־מִדְיָן כְּאִישׁ אֶחָד",
+"gloss": "Go in this your strength and save Israel from the palm of Midian; have I not sent you? ... For I will be with you, and you shall strike Midian as one man",
+"claim": "YHWH turns to Gideon, commissions him to save Israel from Midian, declaring that He has sent him; when Gideon objects that his clan is weakest in Manasseh and he the least in his father's house, YHWH declares that He will be with him and he will strike Midian as one man.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Gideon",
+"evaluations": [
+{
+"evaluator": "Gideon",
+"of": "Gideon and his clan",
+"ref": "Judg.6.15",
+"note": "his clan the weakest in Manasseh, he the least in his father's house"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "call narrative",
+"criterion": "dialogue of commission, objection and assurance"
+},
+"setting": "Ophrah",
+"links": [
+{
+"ref": "Exod.3.12",
+"type": "repetition",
+"note": "כִּי־אֶהְיֶה עִמָּךְ in the commission of Moses",
+"to": [
+"Exod.3.12a"
+]
+}
+],
+"ambiguity": "The speaker alternates between 'the messenger of YHWH' and 'YHWH' without explanation.",
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+},
+{
+"lemma": "צָעִיר",
+"gloss": "youngest, least"
+}
+]
+},
+{
+"id": "Judg.6.17a",
+"ref": "Judg.6.17",
+"end": "Judg.6.19",
+"heb": "וְעָשִׂיתָ לִּי אוֹת שָׁאַתָּה מְדַבֵּר עִמִּי",
+"gloss": "and make for me a sign that it is you who speak with me",
+"claim": "Gideon asks for a sign that it is truly the speaker addressing him and asks him to wait while he brings an offering; the speaker agrees, and Gideon prepares a kid, unleavened cakes from an ephah of flour, and broth.",
+"speaker": {
+"type": "human",
+"name": "Gideon",
+"mediator": null
+},
+"addressee": "the messenger of YHWH / YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "under the terebinth at Ophrah",
+"flag": {
+"reason": "שָׁאַתָּה uses the relative prefix שֶׁ, rare in this book."
+},
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "offering, gift"
+},
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+}
+]
+},
+{
+"id": "Judg.6.20a",
+"ref": "Judg.6.20",
+"end": "Judg.6.22",
+"heb": "וַתַּעַל הָאֵשׁ מִן־הַצּוּר וַתֹּאכַל אֶת־הַבָּשָׂר … אֲהָהּ אֲדֹנָי יְהוִה כִּי־עַל־כֵּן רָאִיתִי מַלְאַךְ יְהוָה פָּנִים אֶל־פָּנִים",
+"gloss": "and fire went up from the rock and consumed the meat ... Alas, Lord YHWH, for therefore I have seen the messenger of YHWH face to face",
+"claim": "The narrator states that at the messenger's word Gideon set the food on the rock, the messenger touched it with his staff and fire from the rock consumed it, and the messenger vanished; Gideon, perceiving it was the messenger of YHWH, cries out that he has seen him face to face.",
+"speaker": {
+"type": "human",
+"name": "Gideon",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "the rock at Ophrah",
+"links": [
+{
+"ref": "Gen.32.31",
+"type": "callback",
+"note": "רָאִיתִי ... פָּנִים אֶל־פָּנִים",
+"to": [
+"Gen.32.31a"
+]
+}
+],
+"flag": {
+"reason": "כִּי־עַל־כֵּן is an unusual combination; its force (since, because) here is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "פָּנִים אֶל־פָּנִים",
+"gloss": "face to face"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+}
+]
+},
+{
+"id": "Judg.6.23a",
+"ref": "Judg.6.23",
+"end": "Judg.6.24",
+"heb": "שָׁלוֹם לְךָ אַל־תִּירָא לֹא תָּמוּת … וַיִּקְרָא־לוֹ יְהוָה שָׁלוֹם עַד הַיּוֹם הַזֶּה",
+"gloss": "Peace to you; do not fear; you will not die ... and he called it YHWH-shalom; to this day",
+"claim": "YHWH tells Gideon he has peace and will not die; the narrator states that Gideon built an altar there to YHWH, named it 'YHWH is peace', and it stands to the narrator's day in Ophrah.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Gideon",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech (wayyomer)"
+},
+"setting": "Ophrah of the Abiezrites",
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+}
+]

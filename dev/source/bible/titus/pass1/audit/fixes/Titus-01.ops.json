@@ -1,0 +1,136 @@
+{
+ "unit": "Titus-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Titus.1.1a",
+   "field": "claim",
+   "value": "Paul identifies himself as slave of God and apostle of Jesus Christ for the faith of God's elect and knowledge of truth according to godliness, in hope of eternal life which God, who does not lie, promised before eternal times and revealed at the proper times in the proclamation entrusted to Paul by the command of God our Saviour; he greets Titus, his genuine child according to a common faith, with grace and peace from God the Father and Christ Jesus our Saviour.",
+   "reason": "The claim omitted the title 'God our Saviour' (1:3) and the source of the greeting, ἀπὸ θεοῦ πατρὸς καὶ Χριστοῦ Ἰησοῦ τοῦ σωτῆρος ἡμῶν (1:4)."
+  },
+  {
+   "op": "set",
+   "id": "Titus.1.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Paul",
+     "of": "God",
+     "ref": "Titus.1.2",
+     "note": "ἀψευδής, who does not lie"
+    },
+    {
+     "evaluator": "Paul",
+     "of": "Titus",
+     "ref": "Titus.1.4",
+     "note": "γνησίῳ τέκνῳ, genuine child"
+    }
+   ],
+   "reason": "The text has the dative γνησίῳ τέκνῳ; the note cited the accusative γνήσιον τέκνον, which does not stand in the text."
+  },
+  {
+   "op": "retarget",
+   "id": "Titus.1.7a",
+   "ref": "1Tim.3.2",
+   "new": "1Tim.3.3",
+   "note": "μὴ πάροινον, μὴ πλήκτην (Titus 1:7 = 1 Tim 3:3), within parallel overseer qualifications.",
+   "reason": "The quoted words μὴ πάροινον, μὴ πλήκτην stand in 1 Tim 3:3, not 3:2; the link is moved to the verse that holds them."
+  },
+  {
+   "op": "set",
+   "id": "Titus.1.15a",
+   "field": "claim",
+   "value": "Paul states that all things are pure to the pure, but to the defiled and unbelieving nothing is pure; rather, their mind and conscience are defiled. They profess to know God but deny him by their deeds, being detestable, disobedient and unfit for any good work.",
+   "reason": "ἀλλὰ μεμίανται is adversative ('rather, ... are defiled'), not causal; the claim had rendered it 'since'."
+  },
+  {
+   "op": "set",
+   "id": "Titus.1.15a",
+   "field": "ambiguity",
+   "value": "The unexpressed subject of ὁμολογοῦσιν (1:16) may be the defiled and unbelieving of 1:15 or the opponents described in 1:10-14.",
+   "reason": "The subject of 1:16 was attached to 'the defiled and unbelieving' without disclosing that it may be the opponents of 1:10."
+  },
+  {
+   "op": "set",
+   "id": "Titus.2.6a",
+   "field": "claim",
+   "value": "Paul tells Titus to urge younger men to self-control and to make himself a model of good works, with integrity, dignity and sound, irreproachable speech in teaching, so that an opponent may be ashamed, having nothing bad to say about us.",
+   "reason": "The text reads λέγειν περὶ ἡμῶν φαῦλον ('about us'); the claim had 'about them'."
+  },
+  {
+   "op": "set",
+   "id": "Titus.2.6a",
+   "field": "divergence",
+   "value": "Titus.2.8: περὶ ἡμῶν (SBL, within variant marks) vs περὶ ὑμῶν in some manuscripts. Unverified.",
+   "reason": "SBL marks a variant at λέγειν περὶ ἡμῶν that the entry did not record."
+  },
+  {
+   "op": "set",
+   "id": "Titus.2.6a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The newly recorded variant has not been checked against an apparatus."
+  },
+  {
+   "op": "set",
+   "id": "Titus.3.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐκ ἐξ ἔργων … ἀλλὰ κατὰ τὸ αὐτοῦ ἔλεος is a plain 'not X but Y' correction with no comparative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Titus.3.8a",
+   "field": "ambiguity",
+   "value": "ταῦτά ἐστιν καλὰ καὶ ὠφέλιμα (3:8) may refer to the good works or to the things Titus is to insist on (περὶ τούτων).",
+   "reason": "The claim resolved the referent of ταῦτα to good works without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Titus.3.8a",
+   "field": "claim",
+   "value": "Paul affirms the saying as trustworthy and wants Titus to insist on these things so that those who have believed God take care to devote themselves to good works; these things are good and profitable for people.",
+   "reason": "The claim attached καλὰ καὶ ὠφέλιμα to good works, whereas ταῦτα may refer to the things Titus is to insist on; the claim now leaves the referent as the text has it."
+  },
+  {
+   "op": "set",
+   "id": "Titus.3.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "μετὰ μίαν καὶ δευτέραν νουθεσίαν is a sequence of warnings, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "retype",
+   "id": "Titus.3.12a",
+   "ref": "2Tim.4.12",
+   "type": "repetition",
+   "reason": "Titus makes no back-reference to the other passage; the two share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "retype",
+   "id": "Titus.3.12a",
+   "ref": "Acts.18.24",
+   "type": "repetition",
+   "reason": "Titus makes no back-reference to the other passage; the two share only the personal name, so the link is a name repetition rather than a callback."
+  },
+  {
+   "op": "set",
+   "id": "Titus.3.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate identification of Nicopolis as 'likely Actium/Epirus' is recalled from memory and unverified; the text does not say which Nicopolis."
+   },
+   "reason": "The metaCandidate asserts a location from memory that the text does not state; the entry is flagged as unverified on that point."
+  },
+  {
+   "op": "renote",
+   "id": "Titus.2.11a",
+   "ref": "Ps.130.8",
+   "note": "λυτρώσηται ἡμᾶς ἀπὸ πάσης ἀνομίας (Titus 2:14) ~ יִפְדֶּה אֶת־יִשְׂרָאֵל מִכֹּל עֲוֺנֹתָיו (Ps 130:8): redemption from all iniquities. Unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted Greek OT wording (λυτρώσεται; ἐκ πασῶν τῶν ἀνομιῶν), which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

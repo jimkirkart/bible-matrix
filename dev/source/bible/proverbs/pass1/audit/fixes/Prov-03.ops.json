@@ -1,0 +1,233 @@
+{
+ "unit": "Prov-03",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "Prov.19.10a",
+   "ref": "Prov.30.22",
+   "reason": "The link shares only the common word עֶבֶד; the verbs differ (מְשֹׁל against יִמְלוֹךְ) and the text draws no connection, so the link is thematic and is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.19.13a",
+   "ref": "Prov.27.15",
+   "note": "דֶּלֶף טֹרֵד (19.13) / דֶּלֶף טוֹרֵד (27.15); מִדְיְנֵי אִשָּׁה (19.13) / אֵשֶׁת מדונים (27.15, ketiv): contentious wife and continual dripping",
+   "reason": "The note quoted מִדְיָנִים אִשָּׁה, a form in neither verse; Prov 27.15 reads אֵשֶׁת מדונים and טוֹרֵד. The parallel is genuine and the note now quotes the actual forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Prov.19.20a",
+   "ref": "Prov.16.9",
+   "reason": "Prov 16.9 shares no phrase with Prov 19.20-21 beyond the common words לֵב and יְהוָה; the note names a theme ('contrast of human planning'), so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.19.26a",
+   "field": "claim",
+   "value": "The proverbs state that a son who assaults his father and drives away his mother is a son who brings shame and disgrace, and tell the son to cease hearing instruction only to stray from words of knowledge.",
+   "reason": "The claim stated the ironic reading of 19.27 ('told, ironically') as fact, though the ambiguity field leaves the reading open."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.21.1a",
+   "ref": "Prov.16.2",
+   "note": "כָּל־דַּרְכֵי־אִישׁ זַךְ בְּעֵינָיו וְתֹכֵן רוּחוֹת יְהוָה (16.2) and כָּל־דֶּרֶךְ־אִישׁ יָשָׁר בְּעֵינָיו וְתֹכֵן לִבּוֹת יְהוָה (21.2)",
+   "reason": "The note quoted כָּל־דֶּרֶךְ אִישׁ as standing in Prov 16.2, which reads כָּל־דַּרְכֵי־אִישׁ; the note now quotes both forms."
+  },
+  {
+   "op": "set",
+   "id": "Prov.21.4a",
+   "field": "divergence",
+   "value": "21.6: for מְבַקְשֵׁי־מָוֶת ('seekers of death') some witnesses are reported to read 'snares of death' (unverified).",
+   "reason": "A versional divergence at 21.6 was recorded only inside the flag, and the divergence field was empty."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.21.9a",
+   "ref": "Prov.25.24",
+   "note": "near-verbatim: טוֹב שֶׁבֶת עַל־פִּנַּת־גָּג מֵאֵשֶׁת מדונים וּבֵית חָבֶר (25.24; 21.9 has לָשֶׁבֶת and qere-form מִדְיָנִים)",
+   "reason": "The note called the parallel verbatim, but Prov 25.24 reads שֶׁבֶת (not לָשֶׁבֶת) and the ketiv מדונים."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.21.27a",
+   "ref": "Prov.15.8",
+   "note": "זֶבַח רְשָׁעִים תּוֹעֵבָה (21.27) and זֶבַח רְשָׁעִים תּוֹעֲבַת יְהוָה (15.8)",
+   "reason": "The note quoted תּוֹעֵבָה as standing in Prov 15.8, which has the construct תּוֹעֲבַת יְהוָה."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.13a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH (as the proverb reports)",
+     "of": "the one who falls into the pit of strange women",
+     "ref": "Prov.22.14",
+     "note": "one cursed (זְעוּם) by YHWH"
+    }
+   ],
+   "reason": "זְעוּם יְהוָה stands in Prov 22.14, not 22.13."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.17a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.22a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.24a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.26a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.28a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.22.29a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.1a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.4a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.6a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.9a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.10a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "set",
+   "id": "Prov.23.12a",
+   "field": "addressee",
+   "value": "the pupil (second person singular; בְּנִי is first used in this collection at Prov.23.15)",
+   "reason": "בְּנִי does not occur in Prov 22.17-23.14; the stock addressee \"'my son' (בְּנִי)\" quoted a word absent from the range."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.23.17a",
+   "ref": "Prov.24.1",
+   "note": "אַל־יְקַנֵּא לִבְּךָ (23.17) and אַל־תְּקַנֵּא (24.1): shared root קנא",
+   "reason": "The note quoted אַל־תְּקַנֵּא as shared, but Prov 23.17 reads אַל־יְקַנֵּא לִבְּךָ; the forms differ and share the root."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.24.1a",
+   "ref": "Prov.23.17",
+   "note": "אַל־תְּקַנֵּא (24.1) and אַל־יְקַנֵּא לִבְּךָ (23.17): shared root קנא",
+   "reason": "The note quoted אַל־תְּקַנֵּא as standing in Prov 23.17, which reads אַל־יְקַנֵּא; the forms differ and share the root."
+  },
+  {
+   "op": "renote",
+   "id": "Prov.24.3a",
+   "ref": "Prov.3.19",
+   "note": "בְּחָכְמָה and בִּתְבוּנָה (3.19) / וּבִתְבוּנָה (24.3), with כּוֹנֵן (3.19) and יִתְכּוֹנָן (24.3): shared root כון",
+   "reason": "The note quoted בְּדַעְתּוֹ, which stands in Prov 3.20, not the cited 3.19, and named the root כון without its forms. The note now quotes the forms that stand in both verses."
+  },
+  {
+   "op": "set",
+   "id": "Prov.24.7a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "people (אָדָם), as the saying reports",
+     "of": "the scoffer",
+     "ref": "Prov.24.9",
+     "note": "an abomination to man"
+    },
+    {
+     "evaluator": "the saying",
+     "of": "one who plans evil",
+     "ref": "Prov.24.8",
+     "note": "he will be called 'master of schemes'"
+    }
+   ],
+   "reason": "וְתוֹעֲבַת לְאָדָם לֵץ stands in Prov 24.9, not 24.7."
+  },
+  {
+   "op": "set",
+   "id": "Prov.24.15a",
+   "field": "addressee",
+   "value": "the wicked man (רָשָׁע, if vocative) or the pupil (if רָשָׁע is adverbial, 'as a wicked man')",
+   "reason": "The addressee was fixed as the wicked man without noting that רָשָׁע may be adverbial, in which case the pupil of the setting is addressed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.24.15a",
+   "field": "ambiguity",
+   "value": "רָשָׁע in 24.15 may be a vocative ('O wicked man') or adverbial ('do not lie in wait, as a wicked man').",
+   "reason": "The syntactic alternative was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Prov.24.23b",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "peoples and nations (as the saying reports)",
+     "of": "one who declares the wicked righteous",
+     "ref": "Prov.24.24",
+     "note": "cursed and denounced"
+    },
+    {
+     "evaluator": "the saying",
+     "of": "those who rebuke",
+     "ref": "Prov.24.25",
+     "note": "pleasant; blessed"
+    }
+   ],
+   "reason": "The cursing of one who tells the wicked 'You are righteous' stands in Prov 24.24, not 24.23."
+  }
+ ],
+ "unitemised": []
+}

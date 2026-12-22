@@ -1,0 +1,4567 @@
+[
+{
+"id": "Ezek.16.53a",
+"ref": "Ezek.16.53",
+"end": "Ezek.16.55",
+"heb": "וְשַׁבְתִּי אֶת־שְׁבִיתְהֶן אֶת־שבית סְדֹם וּבְנוֹתֶיהָ … לְמַעַן תִּשְׂאִי כְלִמָּתֵךְ",
+"gloss": "And I will restore their fortunes, the fortunes of Sodom and her daughters … so that you may bear your disgrace",
+"claim": "YHWH declares that he will restore the fortunes of Sodom and her daughters, of Samaria and her daughters, and Jerusalem's among them, so that she may bear her disgrace and be ashamed of all she did in comforting them; all three will return to their former state.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem (personified as a woman), through Ezekiel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "allegorical oracle (prophetic metaphor of marriage)",
+"criterion": "divine first-person promise with לְמַעַן purpose"
+},
+"setting": "Allegory of Jerusalem as foundling and wife, addressed by YHWH to Jerusalem through Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּשְׂאִי כְלִמָּתֵךְ",
+"gloss": "so that you may bear your disgrace",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"divergence": "Ketiv שבית / qere שְׁבוּת (several times) in 16.53.",
+"keyTerms": [
+{
+"lemma": "שְׁבוּת",
+"gloss": "fortunes, captivity"
+},
+{
+"lemma": "כְּלִמָּה",
+"gloss": "disgrace"
+}
+]
+},
+{
+"id": "Ezek.16.56a",
+"ref": "Ezek.16.56",
+"end": "Ezek.16.58",
+"heb": "וְלוֹא הָיְתָה סְדֹם אֲחוֹתֵךְ לִשְׁמוּעָה בְּפִיךְ בְּיוֹם גְּאוֹנָיִךְ … אֶת־זִמָּתֵךְ וְאֶת־תּוֹעֲבוֹתַיִךְ אַתְּ נְשָׂאתִים",
+"gloss": "And Sodom your sister was not a report in your mouth in the day of your pride … your lewdness and your abominations, you bear them",
+"claim": "YHWH declares that in the day of her pride Jerusalem did not mention Sodom, before her own evil was uncovered, now that she is the taunt of the daughters of Aram and the Philistines around her; she bears her lewdness and abominations.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem (personified as a woman), through Ezekiel",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "allegorical oracle (prophetic metaphor of marriage)",
+"criterion": "second-person accusation closed by נְאֻם יְהוָה"
+},
+"setting": "Allegory of Jerusalem as foundling and wife, addressed by YHWH to Jerusalem through Ezekiel among the exiles",
+"divergence": "Many Hebrew manuscripts and Syriac read אֱדוֹם 'Edom' for אֲרָם 'Aram' in 16.57 (unverified).",
+"flag": {
+"reason": "Aram/Edom variant in 16.57 unverified."
+},
+"keyTerms": [
+{
+"lemma": "גָּאוֹן",
+"gloss": "pride"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "זִמָּה",
+"gloss": "lewdness"
+}
+]
+},
+{
+"id": "Ezek.16.59a",
+"ref": "Ezek.16.59",
+"end": "Ezek.16.61",
+"heb": "אֲשֶׁר־בָּזִית אָלָה לְהָפֵר בְּרִית וְזָכַרְתִּי אֲנִי אֶת־בְּרִיתִי אוֹתָךְ בִּימֵי נְעוּרָיִךְ וַהֲקִמוֹתִי לָךְ בְּרִית עוֹלָם … אֶת־אֲחוֹתַיִךְ הַגְּדֹלוֹת מִמֵּךְ אֶל־הַקְּטַנּוֹת מִמֵּךְ",
+"gloss": "You who despised the oath by breaking the covenant; yet I will remember my covenant with you in the days of your youth and establish for you an everlasting covenant … your sisters, those greater than you with those smaller than you",
+"claim": "YHWH declares that he will deal with her as she did in despising the oath and breaking the covenant, yet he will remember his covenant with her from her youth and establish an everlasting covenant; she will remember her ways and be ashamed when she receives her elder and younger sisters, whom he will give her as daughters, though not on account of her covenant.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem (personified as a woman), through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "allegorical oracle (prophetic metaphor of marriage)",
+"criterion": "כִּי כֹה אָמַר with divine first-person covenant promise"
+},
+"setting": "Allegory of Jerusalem as foundling and wife, addressed by YHWH to Jerusalem through Ezekiel among the exiles",
+"priority": {
+"kind": "ranking",
+"heb": "הַגְּדֹלוֹת מִמֵּךְ אֶל־הַקְּטַנּוֹת מִמֵּךְ",
+"note": "comparative: sisters greater (older) than Jerusalem and smaller (younger) than her"
+},
+"links": [
+{
+"ref": "Ezek.17.18",
+"type": "repetition",
+"note": "בָּזָה אָלָה לְהָפֵר בְּרִית",
+"to": [
+"Ezek.17.15a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "formula",
+"note": "הֲקִמֹתִי ... בְּרִית עוֹלָם",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"divergence": "Ketiv ועשית / qere וְעָשִׂיתִי in 16.59.",
+"ambiguity": "וְלֹא מִבְּרִיתֵךְ ('not from your covenant') leaves open whether it excludes her merit or a covenant of her making.",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+},
+{
+"lemma": "עוֹלָם",
+"gloss": "everlasting"
+}
+]
+},
+{
+"id": "Ezek.16.62a",
+"ref": "Ezek.16.62",
+"end": "Ezek.16.63",
+"heb": "וַהֲקִימוֹתִי אֲנִי אֶת־בְּרִיתִי אִתָּךְ וְיָדַעַתְּ כִּי־אֲנִי יְהוָה לְמַעַן תִּזְכְּרִי וָבֹשְׁתְּ … בְּכַפְּרִי־לָךְ לְכָל־אֲשֶׁר עָשִׂית",
+"gloss": "And I will establish my covenant with you and you shall know that I am YHWH, so that you remember and be ashamed … when I make atonement for you for all that you have done",
+"claim": "YHWH declares that he will establish his covenant with her and she will know he is YHWH, so that she will remember, be ashamed and never again open her mouth because of her disgrace, when he atones for her for all she has done.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem (personified as a woman), through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "allegorical oracle (prophetic metaphor of marriage)",
+"criterion": "recognition formula with לְמַעַן purpose and נְאֻם formula"
+},
+"setting": "Allegory of Jerusalem as foundling and wife, addressed by YHWH to Jerusalem through Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּזְכְּרִי וָבֹשְׁתְּ",
+"gloss": "so that you remember and be ashamed",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּפַר",
+"gloss": "atone"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "בּוֹשׁ",
+"gloss": "be ashamed"
+}
+]
+},
+{
+"id": "Ezek.17.1a",
+"ref": "Ezek.17.1",
+"end": "Ezek.17.6",
+"heb": "חוּד חִידָה וּמְשֹׁל מָשָׁל … הַנֶּשֶׁר הַגָּדוֹל גְּדוֹל הַכְּנָפַיִם … בָּא אֶל־הַלְּבָנוֹן וַיִּקַּח אֶת־צַמֶּרֶת הָאָרֶז",
+"gloss": "Riddle a riddle and parable a parable … the great eagle, great of wings … came to Lebanon and took the top of the cedar",
+"claim": "YHWH commands Ezekiel to pose a riddle to the house of Israel: a great eagle with great wings and rich plumage came to Lebanon, took the top of the cedar, plucked its topmost shoot and set it in a city of merchants in a land of trade, then took seed of the land and planted it by abundant waters, where it became a low spreading vine whose branches turned toward him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "riddle / fable",
+"criterion": "explicit genre command חוּד חִידָה וּמְשֹׁל מָשָׁל, narrative of animal and plant figures"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"keyTerms": [
+{
+"lemma": "חִידָה",
+"gloss": "riddle"
+},
+{
+"lemma": "מָשָׁל",
+"gloss": "parable"
+},
+{
+"lemma": "נֶשֶׁר",
+"gloss": "eagle"
+}
+]
+},
+{
+"id": "Ezek.17.7a",
+"ref": "Ezek.17.7",
+"end": "Ezek.17.10",
+"heb": "וַיְהִי נֶשֶׁר־אֶחָד גָּדוֹל … וְהִנֵּה הַגֶּפֶן הַזֹּאת כָּפְנָה שָׁרֳשֶׁיהָ עָלָיו … הֲתִצְלָח הֲלוֹא כְגַעַת בָּהּ רוּחַ הַקָּדִים תִּיבַשׁ",
+"gloss": "And there was another great eagle … and behold this vine bent its roots toward him … will it prosper? Will it not, when the east wind touches it, wither utterly?",
+"claim": "The fable continues: another great eagle appeared and the vine turned its roots and branches toward it for watering, though it had been planted in good soil by abundant waters; YHWH asks whether it will prosper, and declares that its roots will be pulled up and it will wither when the east wind strikes.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "riddle / fable with rhetorical questions",
+"criterion": "continuation of fable followed by messenger formula and questions (תִּצְלָח, הֲלוֹא)"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"keyTerms": [
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "צָלַח",
+"gloss": "prosper"
+},
+{
+"lemma": "יָבֵשׁ",
+"gloss": "wither"
+}
+]
+},
+{
+"id": "Ezek.17.11a",
+"ref": "Ezek.17.11",
+"end": "Ezek.17.14",
+"heb": "הִנֵּה־בָא מֶלֶךְ־בָּבֶל יְרוּשָׁלִַם וַיִּקַּח אֶת־מַלְכָּהּ … וַיִּכְרֹת אִתּוֹ בְּרִית … לִהְיוֹת מַמְלָכָה שְׁפָלָה לְבִלְתִּי הִתְנַשֵּׂא",
+"gloss": "Behold, the king of Babylon came to Jerusalem and took her king … and made a covenant with him … to be a lowly kingdom, so as not to lift itself up",
+"claim": "YHWH interprets the riddle to the rebellious house: the king of Babylon came to Jerusalem, took her king and princes to Babylon, took one of the royal seed, made a covenant with him under oath and took away the leading men, so that the kingdom would be lowly and not exalt itself, but keep his covenant and stand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house, through Ezekiel",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "interpretation of riddle",
+"criterion": "command אֱמָר־נָא with rhetorical question and historical narrative (wayyiqtol)"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הִתְנַשֵּׂא",
+"gloss": "so as not to exalt itself",
+"class": "negative_purpose",
+"who": "the king of Babylon"
+}
+],
+"metaCandidate": "Babylonian Chronicle (capture of Jerusalem 597, deportation of its king, appointment of a king of Nebuchadnezzar's choice)",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Ezek.17.15a",
+"ref": "Ezek.17.15",
+"end": "Ezek.17.18",
+"heb": "וַיִּמְרָד־בּוֹ לִשְׁלֹחַ מַלְאָכָיו מִצְרַיִם לָתֶת־לוֹ סוּסִים וְעַם־רָב … בְתוֹךְ־בָּבֶל יָמוּת … וּבָזָה אָלָה לְהָפֵר בְּרִית",
+"gloss": "But he rebelled against him by sending his messengers to Egypt to give him horses and many people … in the midst of Babylon he shall die … and he despised the oath by breaking the covenant",
+"claim": "YHWH declares that the vassal king rebelled, sending envoys to Egypt for horses and troops, and swears that he will not escape but will die in Babylon, in the place of the king who enthroned him, whose oath he despised and covenant he broke; Pharaoh's great army will not help him in the war when siege works are built.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the vassal king",
+"ref": "Ezek.17.16",
+"note": "despised his oath and broke his covenant"
+}
+],
+"subject": [
+"history_geography",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "rhetorical questions (הֲיִצְלָח) and oath formula חַי־אָנִי ... אִם־לֹא"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"metaCandidate": "Lachish letters (Judahite commander going to Egypt); Egyptian records of Psammetichus II / Apries; siege of Jerusalem 588-586",
+"ambiguity": "The vassal king and Pharaoh are not named.",
+"keyTerms": [
+{
+"lemma": "מָרַד",
+"gloss": "rebel"
+},
+{
+"lemma": "פָּרַר",
+"gloss": "break"
+},
+{
+"lemma": "בָּזָה",
+"gloss": "despise"
+}
+]
+},
+{
+"id": "Ezek.17.19a",
+"ref": "Ezek.17.19",
+"end": "Ezek.17.21",
+"heb": "חַי־אָנִי אִם־לֹא אָלָתִי אֲשֶׁר בָּזָה וּבְרִיתִי אֲשֶׁר הֵפִיר וּנְתַתִּיו בְּרֹאשׁוֹ … וְנִשְׁפַּטְתִּי אִתּוֹ שָׁם מַעֲלוֹ אֲשֶׁר מָעַל־בִּי … וִידַעְתֶּם כִּי אֲנִי יְהוָה דִּבַּרְתִּי",
+"gloss": "As I live, surely my oath which he despised and my covenant which he broke I will put on his head … and I will enter into judgment with him there for his treachery which he committed against me … and you shall know that I YHWH have spoken",
+"claim": "YHWH swears that the oath and covenant the king despised are YHWH's own, and he will bring them on his head: he will catch him in his net, bring him to Babylon and judge him there for his treachery against YHWH; his fugitives will fall by the sword and the rest be scattered to every wind, and they will know that YHWH has spoken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the vassal king",
+"ref": "Ezek.17.20",
+"note": "committed treachery against YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"law"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "לָכֵן, messenger formula, oath formula חַי־אָנִי and recognition formula"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.12.13",
+"type": "repetition",
+"note": "וּפָרַשְׂתִּי ... רִשְׁתִּי ... וְנִתְפַּשׂ בִּמְצוּדָתִי ... בָבֶלָה",
+"to": [
+"Ezek.12.13a"
+]
+}
+],
+"divergence": "Ketiv מברחו / qere מִבְרָחָיו in 17.21; some manuscripts and versions read מִבְחָרָיו 'his choice troops' (unverified).",
+"keyTerms": [
+{
+"lemma": "אָלָה",
+"gloss": "oath"
+},
+{
+"lemma": "מַעַל",
+"gloss": "treachery"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Ezek.17.22a",
+"ref": "Ezek.17.22",
+"end": "Ezek.17.24",
+"heb": "וְלָקַחְתִּי אָנִי מִצַּמֶּרֶת הָאֶרֶז הָרָמָה … בְּהַר מְרוֹם יִשְׂרָאֵל אֶשְׁתֳּלֶנּוּ … הִשְׁפַּלְתִּי עֵץ גָּבֹהַ הִגְבַּהְתִּי עֵץ שָׁפָל … אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי",
+"gloss": "And I myself will take from the top of the lofty cedar … on the high mountain of Israel I will plant it … I have brought low the high tree, I have made high the low tree … I YHWH have spoken and I will do it",
+"claim": "YHWH declares that he himself will take a tender shoot from the top of the cedar and plant it on a high mountain of Israel, where it will become a noble cedar under which every bird will dwell; all the trees of the field will know that he is YHWH who brings low the high tree, raises the low, dries the green and makes the dry flourish; he has spoken and will do it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "salvation oracle in parable form",
+"criterion": "messenger formula, divine first-person (וְלָקַחְתִּי אָנִי) and recognition formula"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.17.3",
+"type": "repetition",
+"note": "צַמֶּרֶת הָאֶרֶז",
+"to": [
+"Ezek.17.1a"
+]
+},
+{
+"ref": "Ezek.21.31",
+"type": "callback",
+"note": "הַשָּׁפָלָה הַגְבֵּהַ וְהַגָּבֹהַ הַשְׁפִּיל",
+"to": [
+"Ezek.21.31a"
+]
+},
+{
+"ref": "Ezek.22.14",
+"type": "formula",
+"note": "אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי",
+"to": [
+"Ezek.22.13a"
+]
+}
+],
+"ambiguity": "The planted shoot is not named.",
+"keyTerms": [
+{
+"lemma": "אֶרֶז",
+"gloss": "cedar"
+},
+{
+"lemma": "שָׁפֵל",
+"gloss": "low"
+},
+{
+"lemma": "גָּבֹהַּ",
+"gloss": "high"
+}
+]
+},
+{
+"id": "Ezek.18.1a",
+"ref": "Ezek.18.1",
+"end": "Ezek.18.4",
+"heb": "אָבוֹת יֹאכְלוּ בֹסֶר וְשִׁנֵּי הַבָּנִים תִּקְהֶינָה … הֵן כָּל־הַנְּפָשׁוֹת לִי הֵנָּה … הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת",
+"gloss": "Fathers eat sour grapes and the sons' teeth are set on edge … behold, all souls are mine … the soul that sins, it shall die",
+"claim": "YHWH rejects the proverb used in Israel that 'the fathers eat sour grapes and the children's teeth are set on edge', swearing it will no longer be used, because all souls are his, the father's as the son's, and the soul that sins is the one that will die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "disputation oracle",
+"criterion": "quoted proverb, oath formula חַי־אָנִי, then thesis statement"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Jer.31.29",
+"type": "repetition",
+"note": "אָבוֹת ... בֹסֶר וְשִׁנֵּי ... בָנִים תִּקְהֶינָה",
+"to": [
+"Jer.31.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "soul, person"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "בֹּסֶר",
+"gloss": "sour grapes"
+}
+]
+},
+{
+"id": "Ezek.18.5a",
+"ref": "Ezek.18.5",
+"end": "Ezek.18.9",
+"heb": "וְאִישׁ כִּי־יִהְיֶה צַדִּיק וְעָשָׂה מִשְׁפָּט וּצְדָקָה … בַּנֶּשֶׁךְ לֹא־יִתֵּן וְתַרְבִּית לֹא יִקָּח … צַדִּיק הוּא חָיֹה יִחְיֶה",
+"gloss": "And a man, if he is righteous and does justice and righteousness … does not lend at interest or take increase … he is righteous; he shall surely live",
+"claim": "YHWH declares that a righteous man who does justice and righteousness, who does not eat on the mountains or look to Israel's idols, does not defile his neighbor's wife or approach a menstruating woman, does not oppress, restores the pledge, does not rob, feeds the hungry and clothes the naked, does not lend at interest, withdraws from injustice, judges truly and walks in YHWH's statutes, is righteous and will surely live.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the man who does these things",
+"ref": "Ezek.18.9",
+"note": "righteous; he shall surely live"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law (case of the righteous man)",
+"criterion": "כִּי conditional with list of negative and positive acts and verdict צַדִּיק הוּא חָיֹה יִחְיֶה"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Lev.18.19",
+"type": "repetition",
+"note": "אִשָּׁה ... נִדָּה ... לֹא תִקְרַב",
+"to": [
+"Lev.18.19a"
+]
+},
+{
+"ref": "Lev.25.36",
+"type": "repetition",
+"note": "נֶשֶׁךְ וְתַרְבִּית",
+"to": [
+"Lev.25.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "נֶשֶׁךְ",
+"gloss": "interest"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ezek.18.5a -> Lev.18.19: נִדָּה"
+]
+},
+{
+"id": "Ezek.18.10a",
+"ref": "Ezek.18.10",
+"end": "Ezek.18.13",
+"heb": "וְהוֹלִיד בֵּן־פָּרִיץ שֹׁפֵךְ דָּם … וָחָי לֹא יִחְיֶה … מוֹת יוּמָת דָּמָיו בּוֹ יִהְיֶה",
+"gloss": "And he begets a violent son, a shedder of blood … shall he live? He shall not live … he shall surely die; his blood shall be on him",
+"claim": "YHWH declares that if the righteous man begets a violent son who sheds blood, eats on the mountains, defiles his neighbor's wife, oppresses the poor, robs, keeps the pledge, looks to idols and takes interest, he will not live; having done all these abominations he will surely die, his blood upon himself.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law (case of the wicked son)",
+"criterion": "conditional continuation with list and death verdict מוֹת יוּמָת"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Lev.20.9",
+"type": "formula",
+"note": "דָּמָיו בּוֹ",
+"to": [
+"Lev.20.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּרִיץ",
+"gloss": "violent"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+]
+},
+{
+"id": "Ezek.18.14a",
+"ref": "Ezek.18.14",
+"end": "Ezek.18.18",
+"heb": "וְהִנֵּה הוֹלִיד בֵּן וַיַּרְא אֶת־כָּל־חַטֹּאת אָבִיו … הוּא לֹא יָמוּת בַּעֲוֺן אָבִיו חָיֹה יִחְיֶה … וְהִנֵּה־מֵת בַּעֲוֺנוֹ",
+"gloss": "And behold he begets a son who sees all the sins of his father … he shall not die for the iniquity of his father; he shall surely live … and behold, he dies in his iniquity",
+"claim": "YHWH declares that if the wicked man's son sees his father's sins and does not do likewise, keeping YHWH's judgments and statutes, he will not die for his father's iniquity but surely live, while the father, who oppressed and robbed, dies in his own iniquity.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law (case of the righteous grandson)",
+"criterion": "third conditional case with verdict"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"keyTerms": [
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Ezek.18.19a",
+"ref": "Ezek.18.19",
+"end": "Ezek.18.20",
+"heb": "מַדֻּעַ לֹא־נָשָׂא הַבֵּן בַּעֲוֺן הָאָב … הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת בֵּן לֹא־יִשָּׂא בַּעֲוֺן הָאָב וְאָב לֹא יִשָּׂא בַּעֲוֺן הַבֵּן",
+"gloss": "Why does the son not bear the iniquity of the father? … The soul that sins, it shall die; a son shall not bear the iniquity of the father, nor a father bear the iniquity of the son",
+"claim": "YHWH answers Israel's question why the son does not bear the father's iniquity: the son did justice and will live; the soul that sins will die; son and father do not bear one another's iniquity; the righteousness of the righteous and the wickedness of the wicked rest on each.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "disputation",
+"criterion": "quoted objection (וַאֲמַרְתֶּם מַדֻּעַ) answered with principle"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.18.4",
+"type": "repetition",
+"note": "הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת",
+"to": [
+"Ezek.18.1a"
+]
+}
+],
+"divergence": "Ketiv רשע / qere הָרָשָׁע in 18.20.",
+"keyTerms": [
+{
+"lemma": "נָשָׂא",
+"gloss": "bear"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "רִשְׁעָה",
+"gloss": "wickedness"
+}
+]
+},
+{
+"id": "Ezek.18.21a",
+"ref": "Ezek.18.21",
+"end": "Ezek.18.23",
+"heb": "וְהָרָשָׁע כִּי יָשׁוּב מִכָּל־חטאתו … כָּל־פְּשָׁעָיו … לֹא יִזָּכְרוּ לוֹ … הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע … הֲלוֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה",
+"gloss": "And the wicked, if he turns from all his sins … all his transgressions … shall not be remembered against him … Do I indeed delight in the death of the wicked? … Is it not in his turning from his ways that he should live?",
+"claim": "YHWH declares that if the wicked turns from all his sins and keeps his statutes he will surely live and his transgressions will not be remembered, and asks whether he delights in the death of the wicked rather than in his turning from his ways and living.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "casuistic law with rhetorical question",
+"criterion": "כִּי conditional, verdict, then question with נְאֻם formula"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.33.11",
+"type": "repetition",
+"note": "אֶחְפֹּץ בְּמוֹת הָרָשָׁע ... בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה",
+"to": [
+"Ezek.33.10a"
+]
+}
+],
+"divergence": "Ketiv חטאתו / qere חַטֹּאתָיו in 18.21.",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "turn"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+}
+]
+},
+{
+"id": "Ezek.18.24a",
+"ref": "Ezek.18.24",
+"end": "Ezek.18.26",
+"heb": "וּבְשׁוּב צַדִּיק מִצִּדְקָתוֹ וְעָשָׂה עָוֶל … לֹא יִתָּכֵן דֶּרֶךְ אֲדֹנָי … הֲדַרְכִּי לֹא יִתָּכֵן הֲלֹא דַרְכֵיכֶם לֹא יִתָּכֵנוּ",
+"gloss": "And when a righteous man turns from his righteousness and does injustice … 'The way of the Lord is not right' … Is my way not right? Is it not your ways that are not right?",
+"claim": "YHWH declares that if a righteous man turns from his righteousness and does injustice, his former righteousness will not be remembered and he will die in his sin; to Israel's charge that the Lord's way is not fair he answers that it is their ways that are not fair.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "the house of Israel",
+"of": "YHWH",
+"ref": "Ezek.18.25",
+"note": "the Lord's way is not right"
+},
+{
+"evaluator": "YHWH",
+"of": "the house of Israel",
+"ref": "Ezek.18.25",
+"note": "their ways are not right"
+}
+],
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "disputation",
+"criterion": "casuistic case followed by quoted complaint and counter-question"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"divergence": "Ketiv צדקתו / qere צִדְקֹתָיו in 18.24.",
+"keyTerms": [
+{
+"lemma": "תָּכַן",
+"gloss": "be right, measured"
+},
+{
+"lemma": "עָוֶל",
+"gloss": "injustice"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Ezek.18.27a",
+"ref": "Ezek.18.27",
+"end": "Ezek.18.29",
+"heb": "וּבְשׁוּב רָשָׁע מֵרִשְׁעָתוֹ … הוּא אֶת־נַפְשׁוֹ יְחַיֶּה … וְאָמְרוּ בֵּית יִשְׂרָאֵל לֹא יִתָּכֵן דֶּרֶךְ אֲדֹנָי",
+"gloss": "And when the wicked turns from his wickedness … he shall keep his soul alive … And the house of Israel says: the way of the Lord is not right",
+"claim": "YHWH declares that when the wicked turns from his wickedness and does justice he saves his life and will surely live; and he repeats Israel's charge that his way is not fair, answering that it is their ways that are not fair.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "disputation",
+"criterion": "casuistic case and repeated complaint with counter-question"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.18.25",
+"type": "repetition",
+"note": "לֹא יִתָּכֵן דֶּרֶךְ אֲדֹנָי",
+"to": [
+"Ezek.18.24a"
+]
+}
+],
+"divergence": "Ketiv וישוב / qere וַיָּשָׁב in 18.28.",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "turn"
+},
+{
+"lemma": "רִשְׁעָה",
+"gloss": "wickedness"
+}
+]
+},
+{
+"id": "Ezek.18.30a",
+"ref": "Ezek.18.30",
+"end": "Ezek.18.32",
+"heb": "אִישׁ כִּדְרָכָיו אֶשְׁפֹּט אֶתְכֶם … וַעֲשׂוּ לָכֶם לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה וְלָמָּה תָמֻתוּ בֵּית יִשְׂרָאֵל כִּי לֹא אֶחְפֹּץ בְּמוֹת הַמֵּת",
+"gloss": "Each according to his ways I will judge you … and make for yourselves a new heart and a new spirit; why will you die, house of Israel? For I take no delight in the death of the one who dies",
+"claim": "YHWH declares that he will judge each of the house of Israel according to his ways, and calls them to turn from their transgressions, cast them away and make themselves a new heart and new spirit, asking why they should die, for he does not delight in the death of anyone: turn and live.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "call to repentance",
+"criterion": "לָכֵן verdict followed by imperatives (שׁוּבוּ ... הַשְׁלִיכוּ ... וַעֲשׂוּ) and כִּי motive clause"
+},
+"setting": "Ezekiel among the exiles in Chaldea (Babylonia), after the vision of the departing glory; words concerning Jerusalem and the house of Israel",
+"links": [
+{
+"ref": "Ezek.11.19",
+"type": "callback",
+"note": "רוּחַ חֲדָשָׁה; new heart",
+"to": [
+"Ezek.11.17a"
+]
+},
+{
+"ref": "Ezek.36.26",
+"type": "repetition",
+"note": "לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה",
+"to": [
+"Ezek.36.24a"
+]
+},
+{
+"ref": "Ezek.18.23",
+"type": "repetition",
+"note": "חָפֵץ ... מוֹת",
+"to": [
+"Ezek.18.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+}
+]
+},
+{
+"id": "Ezek.19.1a",
+"ref": "Ezek.19.1",
+"end": "Ezek.19.4",
+"heb": "שָׂא קִינָה אֶל־נְשִׂיאֵי יִשְׂרָאֵל … מָה אִמְּךָ לְבִיָּא … וַיְבִאֻהוּ בַחַחִים אֶל־אֶרֶץ מִצְרָיִם",
+"gloss": "Raise a lament for the princes of Israel … what was your mother? A lioness … and they brought him with hooks to the land of Egypt",
+"claim": "Ezekiel is commanded to raise a lament over the princes of Israel: their mother was a lioness among lions who reared a cub that learned to tear prey and devoured men; the nations heard of him, caught him in their pit and brought him with hooks to Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Ezekiel",
+"mediator": null
+},
+"addressee": "the princes of Israel",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament (qinah)",
+"criterion": "explicit genre label קִינָה and qinah meter with allegorical narrative"
+},
+"setting": "Lament (קִינָה) for the princes of Israel, uttered by Ezekiel at YHWH's command among the exiles",
+"metaCandidate": "Deposition of a Judahite king to Egypt by Necho II (609); Egyptian records",
+"ambiguity": "The mother and the first cub are not named.",
+"keyTerms": [
+{
+"lemma": "קִינָה",
+"gloss": "lament"
+},
+{
+"lemma": "לְבִיָּא",
+"gloss": "lioness"
+},
+{
+"lemma": "כְּפִיר",
+"gloss": "young lion"
+}
+]
+},
+{
+"id": "Ezek.19.5a",
+"ref": "Ezek.19.5",
+"end": "Ezek.19.9",
+"heb": "וַתִּקַּח אֶחָד מִגֻּרֶיהָ כְּפִיר שָׂמָתְהוּ … וַיְבִאֻהוּ אֶל־מֶלֶךְ בָּבֶל … לְמַעַן לֹא־יִשָּׁמַע קוֹלוֹ עוֹד אֶל־הָרֵי יִשְׂרָאֵל",
+"gloss": "And she took another of her cubs and made him a young lion … and they brought him to the king of Babylon … so that his voice should no longer be heard on the mountains of Israel",
+"claim": "The lament continues: when her hope was lost the lioness made another cub a young lion; he prowled among lions, devoured men, ravaged widows' strongholds and cities, terrified the land with his roar, until the nations caught him in their net, caged him with hooks and brought him to the king of Babylon, so that his voice would no longer be heard on the mountains of Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Ezekiel",
+"mediator": null
+},
+"addressee": "the princes of Israel",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament (qinah)",
+"criterion": "continuation of qinah allegory in wayyiqtol narrative"
+},
+"setting": "Lament (קִינָה) for the princes of Israel, uttered by Ezekiel at YHWH's command among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן לֹא־יִשָּׁמַע קוֹלוֹ עוֹד",
+"gloss": "so that his voice is no longer heard",
+"class": "purpose",
+"who": "the nations who captured him"
+}
+],
+"metaCandidate": "Deportation of a Judahite king to Babylon (Babylonian Chronicle; Jehoiachin ration tablets)",
+"ambiguity": "The second cub is not named.",
+"flag": {
+"reason": "וַיֵּדַע אַלְמְנוֹתָיו (19.7) is difficult ('he knew his widows'); some read וַיָּרַע אַרְמְנוֹתָיו 'he ravaged their strongholds'; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "כְּפִיר",
+"gloss": "young lion"
+},
+{
+"lemma": "שַׁאֲגָה",
+"gloss": "roar"
+},
+{
+"lemma": "סוּגַר",
+"gloss": "cage"
+}
+]
+},
+{
+"id": "Ezek.19.10a",
+"ref": "Ezek.19.10",
+"end": "Ezek.19.14",
+"heb": "אִמְּךָ כַגֶּפֶן בְּדָמְךָ … וַתֻּתַּשׁ בְּחֵמָה … וְלֹא־הָיָה בָהּ מַטֵּה־עֹז שֵׁבֶט לִמְשׁוֹל קִינָה הִיא וַתְּהִי לְקִינָה",
+"gloss": "Your mother was like a vine in your blood … but she was plucked up in fury … and there is in her no strong rod, a scepter to rule. It is a lament and has become a lament",
+"claim": "The lament describes the mother as a fruitful vine by abundant waters with strong rods for rulers' scepters, towering high, but uprooted in fury and cast down, dried by the east wind, its strong rod burned, now planted in a dry wilderness with fire gone out from its rod, so that no strong scepter to rule remains; the text closes that this is a lament and has become a lament.",
+"speaker": {
+"type": "prophet",
+"name": "Ezekiel",
+"mediator": null
+},
+"addressee": "the princes of Israel",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "lament (qinah)",
+"criterion": "qinah allegory closed by genre colophon קִינָה הִיא וַתְּהִי לְקִינָה"
+},
+"setting": "Lament (קִינָה) for the princes of Israel, uttered by Ezekiel at YHWH's command among the exiles",
+"flag": {
+"reason": "בְּדָמְךָ (19.10) is obscure ('in your blood' / 'in your likeness'); reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "rod"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "scepter"
+}
+]
+},
+{
+"id": "Ezek.20.1a",
+"ref": "Ezek.20.1",
+"end": "Ezek.20.4",
+"heb": "בַּשָּׁנָה הַשְּׁבִיעִית בַּחֲמִשִׁי בֶּעָשׂוֹר לַחֹדֶשׁ בָּאוּ אֲנָשִׁים מִזִּקְנֵי יִשְׂרָאֵל לִדְרֹשׁ אֶת־יְהוָה … חַי־אָנִי אִם־אִדָּרֵשׁ לָכֶם … אֶת־תּוֹעֲבֹת אֲבוֹתָם הוֹדִיעֵם",
+"gloss": "In the seventh year, in the fifth month, on the tenth of the month, men of the elders of Israel came to inquire of YHWH … as I live, I will not be inquired of by you … make known to them the abominations of their fathers",
+"claim": "Ezekiel dates the coming of some elders of Israel to inquire of YHWH to the seventh year, fifth month, tenth day; YHWH declares by oath that he will not be inquired of by them and commands Ezekiel to judge them by making known the abominations of their fathers.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "dated oracle introduction",
+"criterion": "date formula and narrative of elders' visit, word-event formula, oath חַי־אָנִי אִם"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Ezek.14.3",
+"type": "repetition",
+"note": "הַאִדָּרֹשׁ אִדָּרֵשׁ לָהֶם",
+"to": [
+"Ezek.14.1a"
+]
+}
+],
+"metaCandidate": "Babylonian chronology of the exile of Jehoiachin (597) giving c. 591 BCE",
+"keyTerms": [
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+]
+},
+{
+"id": "Ezek.20.5a",
+"ref": "Ezek.20.5",
+"end": "Ezek.20.7",
+"heb": "בְּיוֹם בָּחֳרִי בְיִשְׂרָאֵל וָאֶשָּׂא יָדִי … אֲנִי יְהוָה אֱלֹהֵיכֶם … זָבַת חָלָב וּדְבַשׁ צְבִי הִיא לְכָל־הָאֲרָצוֹת … וּבְגִלּוּלֵי מִצְרַיִם אַל־תִּטַּמָּאוּ",
+"gloss": "On the day I chose Israel and lifted my hand … I am YHWH your God … flowing with milk and honey, it is the glory of all lands … and with the idols of Egypt do not defile yourselves",
+"claim": "YHWH recounts that on the day he chose Israel he swore to the seed of Jacob, made himself known to them in Egypt saying 'I am YHWH your God', swore to bring them out to a land he had sought out for them, flowing with milk and honey, the ornament of all lands, and commanded each to cast away the detestable things of his eyes and not defile himself with the idols of Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_nature",
+"history_geography",
+"law"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"priority": {
+"kind": "ranking",
+"heb": "צְבִי הִיא לְכָל־הָאֲרָצוֹת",
+"note": "the land is called the ornament (glory) among all lands"
+},
+"links": [
+{
+"ref": "Exod.6.8",
+"type": "formula",
+"note": "נָשָׂאתִי אֶת־יָדִי ... אֲנִי יְהוָה",
+"to": [
+"Exod.6.8a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "זָבַת חָלָב וּדְבָשׁ",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"metaCandidate": "Israel's sojourn and exodus from Egypt (Egyptian records)",
+"keyTerms": [
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "נָשָׂא יָד",
+"gloss": "lift hand, swear"
+},
+{
+"lemma": "צְבִי",
+"gloss": "ornament, glory"
+}
+]
+},
+{
+"id": "Ezek.20.8a",
+"ref": "Ezek.20.8",
+"end": "Ezek.20.10",
+"heb": "וַיַּמְרוּ־בִי … וָאַעַשׂ לְמַעַן שְׁמִי לְבִלְתִּי הֵחֵל לְעֵינֵי הַגּוֹיִם … וָאוֹצִיאֵם מֵאֶרֶץ מִצְרָיִם",
+"gloss": "But they rebelled against me … but I acted for the sake of my name, so that it should not be profaned in the eyes of the nations … and I brought them out of the land of Egypt",
+"claim": "YHWH recounts that in Egypt they rebelled, did not cast away their detestable things or forsake Egypt's idols, and he thought to pour out his wrath on them there, but he acted for his name's sake so that it would not be profaned before the nations among whom they lived, and brought them out of Egypt into the wilderness.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Israel in Egypt",
+"ref": "Ezek.20.8",
+"note": "rebelled and would not listen; did not cast away idols"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁמִי",
+"gloss": "for the sake of my name",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הֵחֵל לְעֵינֵי הַגּוֹיִם",
+"gloss": "so that it not be profaned in the eyes of the nations",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "חָלַל",
+"gloss": "profane"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+}
+]
+},
+{
+"id": "Ezek.20.11a",
+"ref": "Ezek.20.11",
+"end": "Ezek.20.12",
+"heb": "וָאֶתֵּן לָהֶם אֶת־חֻקּוֹתַי … אֲשֶׁר יַעֲשֶׂה אוֹתָם הָאָדָם וָחַי בָּהֶם וְגַם אֶת־שַׁבְּתוֹתַי נָתַתִּי לָהֶם לִהְיוֹת לְאוֹת בֵּינִי וּבֵינֵיהֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדְּשָׁם",
+"gloss": "And I gave them my statutes … which, if a man does them, he shall live by them; and also my sabbaths I gave them to be a sign between me and them, that they might know that I am YHWH who sanctifies them",
+"claim": "YHWH recounts that in the wilderness he gave them his statutes and made known his judgments, by which a person who does them lives, and gave them his sabbaths as a sign between him and them, so that they would know that he is YHWH who sanctifies them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָדַעַת כִּי אֲנִי יְהוָה מְקַדְּשָׁם",
+"gloss": "to know that I am YHWH who sanctifies them",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.18.5",
+"type": "quotation",
+"note": "אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם",
+"to": [
+"Lev.18.1a"
+]
+},
+{
+"ref": "Exod.31.13",
+"type": "repetition",
+"note": "אוֹת ... בֵּינִי וּבֵינֵיכֶם ... לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם",
+"to": [
+"Exod.31.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "sanctify"
+}
+]
+},
+{
+"id": "Ezek.20.13a",
+"ref": "Ezek.20.13",
+"end": "Ezek.20.17",
+"heb": "וַיַּמְרוּ־בִי בֵית־יִשְׂרָאֵל בַּמִּדְבָּר … וָאֶעֱשֶׂה לְמַעַן שְׁמִי לְבִלְתִּי הֵחֵל … נָשָׂאתִי יָדִי לָהֶם בַּמִּדְבָּר לְבִלְתִּי הָבִיא אוֹתָם אֶל־הָאָרֶץ … יַעַן בְּמִשְׁפָּטַי מָאָסוּ",
+"gloss": "But the house of Israel rebelled against me in the wilderness … but I acted for the sake of my name, so that it not be profaned … I lifted my hand to them in the wilderness not to bring them into the land … because they rejected my judgments",
+"claim": "YHWH recounts that in the wilderness Israel rebelled, rejected his statutes and greatly profaned his sabbaths; he thought to consume them but acted for his name's sake; yet he swore not to bring that generation into the land, because they rejected his judgments and profaned his sabbaths with hearts going after idols; still his eye spared them and he did not make an end of them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the house of Israel in the wilderness",
+"ref": "Ezek.20.13",
+"note": "rebelled, rejected judgments, greatly profaned sabbaths, heart after idols"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"law"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁמִי",
+"gloss": "for the sake of my name",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הֵחֵל לְעֵינֵי הַגּוֹיִם",
+"gloss": "so that it not be profaned before the nations",
+"class": "negative_purpose",
+"who": "YHWH"
+},
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הָבִיא אוֹתָם אֶל־הָאָרֶץ",
+"gloss": "not to bring them into the land",
+"class": "content",
+"who": "YHWH (content of his oath)"
+}
+],
+"links": [
+{
+"ref": "Num.14.30",
+"type": "callback",
+"note": "oath (נָשָׂאתִי אֶת־יָדִי) that the wilderness generation would not enter the land",
+"to": [
+"Num.14.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָאַס",
+"gloss": "reject"
+},
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "חוּס",
+"gloss": "pity"
+}
+]
+},
+{
+"id": "Ezek.20.18a",
+"ref": "Ezek.20.18",
+"end": "Ezek.20.20",
+"heb": "בְּחוּקֵּי אֲבוֹתֵיכֶם אַל־תֵּלֵכוּ … אֲנִי יְהוָה אֱלֹהֵיכֶם בְּחֻקּוֹתַי לֵכוּ … וְאֶת־שַׁבְּתוֹתַי קַדֵּשׁוּ וְהָיוּ לְאוֹת בֵּינִי וּבֵינֵיכֶם",
+"gloss": "Do not walk in the statutes of your fathers … I am YHWH your God; walk in my statutes … and hallow my sabbaths, and they shall be a sign between me and you",
+"claim": "YHWH recounts that he told the children in the wilderness not to walk in their fathers' statutes or defile themselves with their idols, but, since he is YHWH their God, to walk in his statutes, keep his judgments and hallow his sabbaths as a sign, so that they would know he is YHWH their God.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect with quoted apodictic commands",
+"criterion": "quoted divine prohibitions (אַל־) and commands within retrospect"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Ezek.20.12",
+"type": "repetition",
+"note": "שַׁבְּתוֹתַי ... לְאוֹת בֵּינִי וּבֵינֵיכֶם לָדַעַת כִּי אֲנִי יְהוָה",
+"to": [
+"Ezek.20.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "hallow"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Ezek.20.21a",
+"ref": "Ezek.20.21",
+"end": "Ezek.20.24",
+"heb": "וַיַּמְרוּ־בִי הַבָּנִים … וַהֲשִׁבֹתִי אֶת־יָדִי וָאַעַשׂ לְמַעַן שְׁמִי לְבִלְתִּי הֵחֵל … נָשָׂאתִי אֶת־יָדִי לָהֶם בַּמִּדְבָּר לְהָפִיץ אֹתָם בַּגּוֹיִם … יַעַן מִשְׁפָּטַי לֹא־עָשׂוּ",
+"gloss": "But the children rebelled against me … but I withdrew my hand and acted for the sake of my name, so that it not be profaned … I lifted my hand to them in the wilderness to scatter them among the nations … because they did not do my judgments",
+"claim": "YHWH recounts that the children also rebelled, and he thought to pour out his wrath but withdrew his hand for his name's sake; he swore in the wilderness to scatter them among the nations because they did not do his judgments, rejected his statutes, profaned his sabbaths and set their eyes on their fathers' idols.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the second wilderness generation",
+"ref": "Ezek.20.21",
+"note": "rebelled, did not keep judgments, profaned sabbaths"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"law"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁמִי",
+"gloss": "for the sake of my name",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הֵחֵל לְעֵינֵי הַגּוֹיִם",
+"gloss": "so that it not be profaned before the nations",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Ezek.20.9",
+"type": "repetition",
+"note": "לְמַעַן שְׁמִי לְבִלְתִּי הֵחֵל לְעֵינֵי הַגּוֹיִם",
+"to": [
+"Ezek.20.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "פּוּץ",
+"gloss": "scatter"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+}
+]
+},
+{
+"id": "Ezek.20.25a",
+"ref": "Ezek.20.25",
+"end": "Ezek.20.26",
+"heb": "וְגַם־אֲנִי נָתַתִּי לָהֶם חֻקִּים לֹא טוֹבִים … בְּהַעֲבִיר כָּל־פֶּטֶר רָחַם לְמַעַן אֲשִׁמֵּם לְמַעַן אֲשֶׁר יֵדְעוּ אֲשֶׁר אֲנִי יְהוָה",
+"gloss": "And I also gave them statutes not good and judgments by which they could not live … in their making every firstborn of the womb pass through, in order that I might devastate them, in order that they might know that I am YHWH",
+"claim": "YHWH declares that he also gave them statutes that were not good and judgments by which they could not live, and defiled them through their gifts in passing every firstborn through the fire, in order to devastate them, so that they would know that he is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"law",
+"god_nature"
+],
+"form": {
+"label": "historical retrospect (oracle)",
+"criterion": "historical retrospect in divine first-person (wayyiqtol chain) within an oracle"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֲשִׁמֵּם",
+"gloss": "in order that I might devastate them",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֲשֶׁר יֵדְעוּ אֲשֶׁר אֲנִי יְהוָה",
+"gloss": "in order that they might know that I am YHWH",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.13.12",
+"type": "repetition",
+"note": "וְהַעֲבַרְתָּ כָל־פֶּטֶר־רֶחֶם",
+"to": [
+"Exod.13.11a"
+]
+}
+],
+"ambiguity": "The text does not specify which statutes are meant by חֻקִּים לֹא טוֹבִים.",
+"keyTerms": [
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "פֶּטֶר רֶחֶם",
+"gloss": "firstborn of the womb"
+},
+{
+"lemma": "שָׁמֵם",
+"gloss": "devastate"
+}
+]
+},
+{
+"id": "Ezek.20.27a",
+"ref": "Ezek.20.27",
+"end": "Ezek.20.29",
+"heb": "עוֹד זֹאת גִּדְּפוּ אוֹתִי אֲבוֹתֵיכֶם בְּמַעֲלָם בִּי מָעַל … מָה הַבָּמָה אֲשֶׁר־אַתֶּם הַבָּאִים שָׁם וַיִּקָּרֵא שְׁמָהּ בָּמָה עַד הַיּוֹם הַזֶּה",
+"gloss": "In this also your fathers blasphemed me, in acting treacherously against me … What is the high place to which you go? And its name is called Bamah to this day",
+"claim": "YHWH declares that the fathers further blasphemed him by their treachery: when he brought them into the land he had sworn to give, they offered sacrifices, provoking offerings, soothing aromas and libations on every high hill and leafy tree; he asked them what the high place was to which they went, and its name is called Bamah to this day.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the fathers",
+"ref": "Ezek.20.27",
+"note": "blasphemed YHWH by treachery"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical retrospect with etiological wordplay",
+"criterion": "messenger formula; wayyiqtol narrative; naming formula עַד הַיּוֹם הַזֶּה"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Deut.12.2",
+"type": "callback",
+"note": "כָּל־גִּבְעָה ... וְכָל־עֵץ as worship sites",
+"to": [
+"Deut.12.2a"
+]
+}
+],
+"metaCandidate": "Israelite/Judahite high-place sanctuaries (archaeology of bamot, e.g. Arad, Dan)",
+"flag": {
+"reason": "The wordplay in 20.29 (הַבָּמָה / הַבָּאִים) is obscure; sense of the question uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+},
+{
+"lemma": "גִּדֵּף",
+"gloss": "blaspheme"
+},
+{
+"lemma": "מַעַל",
+"gloss": "treachery"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ezek.20.27a -> Deut.12.2: כָּל־גִּבְעָה",
+"link_words_not_in_target: Ezek.20.27a -> Deut.12.2: וְכָל־עֵץ"
+]
+},
+{
+"id": "Ezek.20.30a",
+"ref": "Ezek.20.30",
+"end": "Ezek.20.31",
+"heb": "הַבְּדֶרֶךְ אֲבוֹתֵיכֶם אַתֶּם נִטְמְאִים … בְּהַעֲבִיר בְּנֵיכֶם בָּאֵשׁ … חַי־אָנִי … אִם־אִדָּרֵשׁ לָכֶם",
+"gloss": "Do you defile yourselves in the way of your fathers … in making your sons pass through the fire … as I live … I will not be inquired of by you",
+"claim": "YHWH asks the house of Israel whether they defile themselves after their fathers' way and go whoring after their detestable things, offering their sons through fire to their idols to this day, and swears that he will not be inquired of by them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the house of Israel (present generation)",
+"ref": "Ezek.20.31",
+"note": "defile themselves with idols and pass sons through fire to this day"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic accusation and oath",
+"criterion": "rhetorical question (הַ) and oath formula חַי־אָנִי אִם"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Ezek.20.3",
+"type": "repetition",
+"note": "חַי־אָנִי ... אִם־אִדָּרֵשׁ לָכֶם",
+"to": [
+"Ezek.20.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "טָמֵא",
+"gloss": "be defiled"
+},
+{
+"lemma": "גִּלּוּל",
+"gloss": "idol"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+}
+]
+},
+{
+"id": "Ezek.20.32a",
+"ref": "Ezek.20.32",
+"end": "Ezek.20.36",
+"heb": "נִהְיֶה כַגּוֹיִם כְּמִשְׁפְּחוֹת הָאֲרָצוֹת לְשָׁרֵת עֵץ וָאָבֶן חַי־אָנִי … אִם־לֹא בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה וּבְחֵמָה שְׁפוּכָה אֶמְלוֹךְ עֲלֵיכֶם",
+"gloss": "We will be like the nations, like the clans of the lands, serving wood and stone. As I live … surely with a strong hand and an outstretched arm and with poured-out wrath I will be king over you",
+"claim": "YHWH declares that what they intend, 'we will be like the nations, serving wood and stone', will not happen; he swears that with strong hand, outstretched arm and poured-out wrath he will reign over them, bring them out from the peoples into the wilderness of the peoples, and enter into judgment with them face to face as he did with their fathers in the wilderness of Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prophetic oath oracle",
+"criterion": "quoted intention of hearers, oath formula חַי־אָנִי אִם־לֹא and divine first-person announcement"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Deut.5.15",
+"type": "formula",
+"note": "בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה",
+"to": [
+"Deut.5.12a"
+]
+},
+{
+"ref": "Deut.4.28",
+"type": "formula",
+"note": "עֵץ וָאֶבֶן",
+"to": [
+"Deut.4.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "זְרוֹעַ",
+"gloss": "arm"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Ezek.20.37a",
+"ref": "Ezek.20.37",
+"end": "Ezek.20.38",
+"heb": "וְהַעֲבַרְתִּי אֶתְכֶם תַּחַת הַשָּׁבֶט וְהֵבֵאתִי אֶתְכֶם בְּמָסֹרֶת הַבְּרִית וּבָרוֹתִי מִכֶּם הַמֹּרְדִים … וִידַעְתֶּם כִּי־אֲנִי יְהוָה",
+"gloss": "And I will make you pass under the rod and bring you into the bond of the covenant, and I will purge from you the rebels … and you shall know that I am YHWH",
+"claim": "YHWH declares that he will make them pass under the rod, bring them into the bond of the covenant and purge out the rebels and transgressors, bringing them out of their sojourning land but not letting them enter the land of Israel, and they will know that he is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic judgment/salvation oracle",
+"criterion": "divine first-person weqatal series and recognition formula"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Lev.27.32",
+"type": "callback",
+"note": "passing under the rod (יַעֲבֹר תַּחַת הַשָּׁבֶט)",
+"to": [
+"Lev.27.30a"
+]
+}
+],
+"divergence": "LXX reads 'in number' (בְּמִסְפָּר) for בְּמָסֹרֶת הַבְּרִית; מָסֹרֶת is rare (unverified).",
+"flag": {
+"reason": "מָסֹרֶת is a hapax-like form; 'bond' is tentative and the LXX differs."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁבֶט",
+"gloss": "rod"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "בָּרַר",
+"gloss": "purge"
+}
+]
+},
+{
+"id": "Ezek.20.39a",
+"ref": "Ezek.20.39",
+"end": "Ezek.20.41",
+"heb": "אִישׁ גִּלּוּלָיו לְכוּ עֲבֹדוּ … כִּי בְהַר־קָדְשִׁי בְּהַר מְרוֹם יִשְׂרָאֵל … שָׁם יַעַבְדֻנִי כָּל־בֵּית יִשְׂרָאֵל … וְנִקְדַּשְׁתִּי בָכֶם לְעֵינֵי הַגּוֹיִם",
+"gloss": "Go, serve each his idols … for on my holy mountain, on the high mountain of Israel … there all the house of Israel shall serve me … and I will be sanctified in you before the eyes of the nations",
+"claim": "YHWH tells the house of Israel to go and serve their idols if they will not listen to him, but no longer to profane his holy name with their gifts and idols; for on his holy mountain, the high mountain of Israel, all Israel will serve him in the land, he will require their offerings and first gifts, accept them as a soothing aroma when he gathers them, and be sanctified in them before the nations.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"law",
+"god_nature"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "ironic imperative, then כִּי clause with divine promises and נְאֻם formula"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"links": [
+{
+"ref": "Ezek.17.23",
+"type": "repetition",
+"note": "בְּהַר מְרוֹם יִשְׂרָאֵל",
+"to": [
+"Ezek.17.22a"
+]
+}
+],
+"flag": {
+"reason": "The syntax of 20.39 (וְאַחַר אִם־אֵינְכֶם שֹׁמְעִים אֵלָי) is elliptic; the ironic sense is tentative."
+},
+"keyTerms": [
+{
+"lemma": "הַר קֹדֶשׁ",
+"gloss": "holy mountain"
+},
+{
+"lemma": "תְּרוּמָה",
+"gloss": "offering"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "be sanctified"
+}
+]
+},
+{
+"id": "Ezek.20.42a",
+"ref": "Ezek.20.42",
+"end": "Ezek.20.44",
+"heb": "וִידַעְתֶּם כִּי־אֲנִי יְהוָה בַּהֲבִיאִי אֶתְכֶם אֶל־אַדְמַת יִשְׂרָאֵל … וּנְקֹטֹתֶם בִּפְנֵיכֶם … בַּעֲשׂוֹתִי אִתְּכֶם לְמַעַן שְׁמִי לֹא כְדַרְכֵיכֶם הָרָעִים",
+"gloss": "And you shall know that I am YHWH when I bring you to the land of Israel … and you shall loathe yourselves … when I deal with you for the sake of my name, not according to your evil ways",
+"claim": "YHWH declares that they will know he is YHWH when he brings them into the land he swore to their fathers; there they will remember their ways and deeds and loathe themselves for their evils, and they will know he is YHWH when he deals with them for his name's sake and not according to their evil ways and corrupt deeds.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the elders of Israel / the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "recognition oracle",
+"criterion": "double recognition formula וִידַעְתֶּם כִּי־אֲנִי יְהוָה with temporal infinitives"
+},
+"setting": "Seventh year, fifth month, tenth day (of the exile reckoning); elders of Israel come to Ezekiel among the exiles to inquire of YHWH",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁמִי",
+"gloss": "for the sake of my name",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Ezek.36.31",
+"type": "repetition",
+"note": "וּזְכַרְתֶּם אֶת־דַּרְכֵיכֶם ... וּנְקֹטֹתֶם בִּפְנֵיכֶם",
+"to": [
+"Ezek.36.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "קוּט",
+"gloss": "loathe"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "Ezek.21.1a",
+"ref": "Ezek.21.1",
+"end": "Ezek.21.4",
+"heb": "הִנְנִי מַצִּית־בְּךָ אֵשׁ וְאָכְלָה בְךָ כָל־עֵץ־לַח וְכָל־עֵץ יָבֵשׁ … וְרָאוּ כָּל־בָּשָׂר כִּי אֲנִי יְהוָה בִּעַרְתִּיהָ לֹא תִּכְבֶּה",
+"gloss": "Behold I am kindling a fire in you, and it will devour in you every green tree and every dry tree … and all flesh shall see that I YHWH have kindled it; it shall not be quenched",
+"claim": "YHWH commands Ezekiel to set his face southward and prophesy to the forest of the Negev: YHWH will kindle a fire that devours every green and dry tree, an unquenchable flame scorching every face from south to north, and all flesh will see that YHWH kindled it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the forest of the south (Negev), through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic judgment oracle in metaphor",
+"criterion": "command שִׂים פָּנֶיךָ, call to hear, messenger formula, הִנְנִי + participle, recognition formula"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"keyTerms": [
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "יַעַר",
+"gloss": "forest"
+},
+{
+"lemma": "נֶגֶב",
+"gloss": "south"
+}
+]
+},
+{
+"id": "Ezek.21.5a",
+"ref": "Ezek.21.5",
+"end": "Ezek.21.5",
+"heb": "אֲהָהּ אֲדֹנָי יְהוִה הֵמָּה אֹמְרִים לִי הֲלֹא מְמַשֵּׁל מְשָׁלִים הוּא",
+"gloss": "Ah, Lord YHWH! They are saying of me: Is he not a maker of parables?",
+"claim": "Ezekiel reports that he protested to YHWH that the people say of him, 'Is he not just a maker of parables?'",
+"speaker": {
+"type": "narrator",
+"name": "Ezekiel",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "the people",
+"of": "Ezekiel",
+"ref": "Ezek.21.5",
+"note": "dismissed as a maker of parables"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "prophet's complaint",
+"criterion": "first-person narrative וָאֹמַר with lament-cry אֲהָהּ"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "parable"
+},
+{
+"lemma": "מָשַׁל",
+"gloss": "speak in parables"
+}
+]
+},
+{
+"id": "Ezek.21.6a",
+"ref": "Ezek.21.6",
+"end": "Ezek.21.10",
+"heb": "הִנְנִי אֵלַיִךְ וְהוֹצֵאתִי חַרְבִּי מִתַּעְרָהּ וְהִכְרַתִּי מִמֵּךְ צַדִּיק וְרָשָׁע … וְיָדְעוּ כָּל־בָּשָׂר כִּי אֲנִי יְהוָה הוֹצֵאתִי חַרְבִּי מִתַּעְרָהּ",
+"gloss": "Behold I am against you, and I will draw my sword from its sheath and cut off from you righteous and wicked … and all flesh shall know that I YHWH have drawn my sword from its sheath",
+"claim": "YHWH commands Ezekiel to prophesy against Jerusalem, the sanctuaries and the land of Israel: YHWH is against her and will draw his sword to cut off righteous and wicked; because he cuts off both, his sword will go against all flesh from south to north, and all flesh will know that he has drawn it and it will not return.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem and the land of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "הִנְנִי אֵלַיִךְ, יַעַן אֲשֶׁר ... לָכֵן and recognition formula"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"divergence": "LXX reads 'unrighteous and lawless' instead of 'righteous and wicked' in 21.8-9 (unverified).",
+"flag": {
+"reason": "LXX divergence in 21.8-9 unverified."
+},
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+}
+]
+},
+{
+"id": "Ezek.21.11a",
+"ref": "Ezek.21.11",
+"end": "Ezek.21.12",
+"heb": "הֵאָנַח בְּשִׁבְרוֹן מָתְנַיִם … אֶל־שְׁמוּעָה כִי־בָאָה וְנָמֵס כָּל־לֵב … הִנֵּה בָאָה וְנִהְיָתָה",
+"gloss": "Groan with breaking of loins … because of the report, for it is coming, and every heart will melt … behold, it comes and it shall be done",
+"claim": "YHWH commands Ezekiel to groan bitterly before them, and when asked why, to answer that it is because of the news that is coming: every heart will melt, every hand go limp, every spirit faint and every knee run with water; it comes and will happen.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel; the exiles",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "sign-act command",
+"criterion": "imperative to the prophet with anticipated question וְהָיָה כִּי־יֹאמְרוּ"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"links": [
+{
+"ref": "Ezek.7.17",
+"type": "repetition",
+"note": "כָּל־הַיָּדַיִם תִּרְפֶּינָה וְכָל־בִּרְכַּיִם תֵּלַכְנָה מָּיִם",
+"to": [
+"Ezek.7.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָנַח",
+"gloss": "groan"
+},
+{
+"lemma": "שְׁמוּעָה",
+"gloss": "report, news"
+},
+{
+"lemma": "מָסַס",
+"gloss": "melt"
+}
+]
+},
+{
+"id": "Ezek.21.13a",
+"ref": "Ezek.21.13",
+"end": "Ezek.21.18",
+"heb": "חֶרֶב חֶרֶב הוּחַדָּה וְגַם־מְרוּטָה לְמַעַן טְבֹחַ טֶבַח הוּחַדָּה לְמַעַן־הֱיֵה־לָהּ בָּרָק מֹרָטָּה … כִּי־הִיא הָיתָה בְעַמִּי",
+"gloss": "A sword, a sword is sharpened and also polished; in order to slaughter a slaughter it is sharpened, in order to have lightning it is polished … for it is against my people",
+"claim": "YHWH gives Ezekiel a song of the sword: sharpened to slaughter and polished to flash, given to be grasped and put into a slayer's hand; Ezekiel is to cry and wail and strike his thigh, for it is against YHWH's people and all the princes of Israel, delivered to the sword with his people.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the people of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "sword song (poetic oracle)",
+"criterion": "repetitive parallel lines on חֶרֶב with imperatives to the prophet"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן טְבֹחַ טֶבַח",
+"gloss": "in order to slaughter a slaughter",
+"class": "purpose",
+"who": "the one who sharpens (YHWH)"
+},
+{
+"marker": "lemaan",
+"heb": "לְמַעַן־הֱיֵה־לָהּ בָּרָק",
+"gloss": "in order that it have lightning-flash",
+"class": "purpose",
+"who": "the one who polishes (YHWH)"
+}
+],
+"ambiguity": "Whether שֵׁבֶט בְּנִי means 'the scepter of my son' or 'the rod (against) my son' is open.",
+"flag": {
+"reason": "21.15b (אוֹ נָשִׂישׂ שֵׁבֶט בְּנִי מֹאֶסֶת כָּל־עֵץ) and 21.18 (כִּי בֹחַן וּמָה אִם־גַּם־שֵׁבֶט מֹאֶסֶת) are textually and syntactically obscure; rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "טֶבַח",
+"gloss": "slaughter"
+},
+{
+"lemma": "מָרַט",
+"gloss": "polish"
+}
+]
+},
+{
+"id": "Ezek.21.19a",
+"ref": "Ezek.21.19",
+"end": "Ezek.21.22",
+"heb": "וְתִכָּפֵל חֶרֶב שְׁלִישִׁתָה … לְמַעַן לָמוּג לֵב … וְגַם־אֲנִי אַכֶּה כַפִּי אֶל־כַּפִּי וַהֲנִחֹתִי חֲמָתִי אֲנִי יְהוָה דִּבַּרְתִּי",
+"gloss": "And let the sword be doubled, a third time … in order that the heart may melt … and I also will strike my hand against my hand and satisfy my wrath; I YHWH have spoken",
+"claim": "YHWH commands Ezekiel to prophesy and clap his hands as the sword strikes again and again, the sword of the great slain that surrounds them, set at all their gates so that hearts melt and stumbling multiplies; YHWH himself will clap his hands and satisfy his wrath, and he has spoken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the people of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "sword song (poetic oracle)",
+"criterion": "imperatives to the prophet and divine first-person closure אֲנִי יְהוָה דִּבַּרְתִּי"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן לָמוּג לֵב",
+"gloss": "in order that the heart melt",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "אִבְחַת־חָרֶב and מְעֻטָּה (21.20) are rare words of uncertain meaning."
+},
+"keyTerms": [
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+},
+{
+"lemma": "מוּג",
+"gloss": "melt"
+},
+{
+"lemma": "כַּף",
+"gloss": "palm, hand"
+}
+]
+},
+{
+"id": "Ezek.21.23a",
+"ref": "Ezek.21.23",
+"end": "Ezek.21.25",
+"heb": "שִׂים־לְךָ שְׁנַיִם דְּרָכִים לָבוֹא חֶרֶב מֶלֶךְ־בָּבֶל … אֵת רַבַּת בְּנֵי־עַמּוֹן וְאֶת־יְהוּדָה בִירוּשָׁלִַם בְּצוּרָה",
+"gloss": "Set for yourself two ways for the sword of the king of Babylon to come … to Rabbah of the sons of Ammon and to Judah, in Jerusalem the fortified",
+"claim": "YHWH commands Ezekiel to mark two roads from one land for the sword of the king of Babylon, with a signpost at the head of the way to a city: one to Rabbah of the Ammonites and one to Judah, to fortified Jerusalem.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "sign-act command",
+"criterion": "imperative שִׂים־לְךָ with descriptive instructions"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"metaCandidate": "Nebuchadnezzar's western campaign 588-586 (Babylonian Chronicle; Rabbah/Amman archaeology)",
+"keyTerms": [
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way, road"
+},
+{
+"lemma": "יָד",
+"gloss": "signpost"
+},
+{
+"lemma": "בָּרָא",
+"gloss": "cut, carve"
+}
+]
+},
+{
+"id": "Ezek.21.26a",
+"ref": "Ezek.21.26",
+"end": "Ezek.21.28",
+"heb": "כִּי־עָמַד מֶלֶךְ־בָּבֶל אֶל־אֵם הַדֶּרֶךְ … קִלְקַל בַּחִצִּים שָׁאַל בַּתְּרָפִים רָאָה בַּכָּבֵד בִּימִינוֹ הָיָה הַקֶּסֶם יְרוּשָׁלִַם",
+"gloss": "For the king of Babylon stands at the parting of the way … he shakes the arrows, he consults the teraphim, he looks at the liver; in his right hand is the divination for Jerusalem",
+"claim": "YHWH declares that the king of Babylon stands at the fork of the road to divine, shaking arrows, consulting teraphim and inspecting the liver, and the lot for Jerusalem falls to his right hand, to set battering rams, raise the war cry and build siege works; to the people of Jerusalem it seems a false divination, they having sworn oaths, but it brings iniquity to remembrance that they be taken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel / the exiles",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "prophetic description (interpretation of sign)",
+"criterion": "כִּי clause with asyndetic perfects describing the divination"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"divergence": "Ketiv כקסום / qere כִּקְסָם in 21.28.",
+"metaCandidate": "Babylonian divination: hepatoscopy (extispicy texts, clay liver models), belomancy",
+"flag": {
+"reason": "שְׁבֻעֵי שְׁבֻעוֹת לָהֶם (21.28) is obscure; referent and sense uncertain."
+},
+"keyTerms": [
+{
+"lemma": "קֶסֶם",
+"gloss": "divination"
+},
+{
+"lemma": "תְּרָפִים",
+"gloss": "teraphim"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "liver"
+}
+]
+},
+{
+"id": "Ezek.21.29a",
+"ref": "Ezek.21.29",
+"end": "Ezek.21.30",
+"heb": "יַעַן הַזְכַּרְכֶם עֲוֺנְכֶם … בַּכַּף תִּתָּפֵשׂוּ … וְאַתָּה חָלָל רָשָׁע נְשִׂיא יִשְׂרָאֵל אֲשֶׁר־בָּא יוֹמוֹ בְּעֵת עֲוֺן קֵץ",
+"gloss": "Because you have made your iniquity remembered … by the hand you shall be taken. And you, profane wicked one, prince of Israel, whose day has come in the time of the iniquity of the end",
+"claim": "YHWH declares that because they have brought their iniquity to remembrance, their transgressions uncovered and sins seen in all their deeds, they will be taken in hand; and he addresses the profane, wicked prince of Israel whose day has come at the time of final iniquity.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the people of Jerusalem and the prince of Israel, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the prince of Israel",
+"ref": "Ezek.21.30",
+"note": "profane (or slain), wicked prince whose day has come"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "לָכֵן, messenger formula and double יַעַן causal clause; vocative address"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"ambiguity": "חָלָל may mean 'profane' or 'slain'; the prince is not named.",
+"keyTerms": [
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "prince"
+},
+{
+"lemma": "קֵץ",
+"gloss": "end"
+}
+]
+},
+{
+"id": "Ezek.21.31a",
+"ref": "Ezek.21.31",
+"end": "Ezek.21.32",
+"heb": "הָסִיר הַמִּצְנֶפֶת וְהָרִים הָעֲטָרָה … הַשָּׁפָלָה הַגְבֵּהַ וְהַגָּבֹהַ הַשְׁפִּיל עַוָּה עַוָּה עַוָּה אֲשִׂימֶנָּה … עַד־בֹּא אֲשֶׁר־לוֹ הַמִּשְׁפָּט וּנְתַתִּיו",
+"gloss": "Remove the turban and take off the crown … exalt the low and bring low the high; a ruin, a ruin, a ruin I will make it … until he comes whose is the judgment, and I will give it to him",
+"claim": "YHWH declares that turban and crown are to be removed and that things will not remain as they are: the low exalted and the high brought low; he will make it a ruin three times over, and it will not be until the one comes to whom the judgment belongs, to whom YHWH will give it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the prince of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "messenger formula with infinitive absolute commands and threefold repetition"
+},
+"setting": "Oracles of the sword against Jerusalem and the land of Israel, spoken by Ezekiel among the exiles",
+"links": [
+{
+"ref": "Ezek.17.24",
+"type": "callback",
+"note": "הִשְׁפַּלְתִּי עֵץ גָּבֹהַ הִגְבַּהְתִּי עֵץ שָׁפָל",
+"to": [
+"Ezek.17.22a"
+]
+}
+],
+"ambiguity": "The one 'whose is the judgment' (אֲשֶׁר־לוֹ הַמִּשְׁפָּט) is not identified.",
+"keyTerms": [
+{
+"lemma": "עֲטָרָה",
+"gloss": "crown"
+},
+{
+"lemma": "עַוָּה",
+"gloss": "ruin"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment, right"
+}
+]
+},
+{
+"id": "Ezek.21.33a",
+"ref": "Ezek.21.33",
+"end": "Ezek.21.34",
+"heb": "אֶל־בְּנֵי עַמּוֹן וְאֶל־חֶרְפָּתָם … חֶרֶב חֶרֶב פְּתוּחָה לְטֶבַח מְרוּטָה לְהָכִיל לְמַעַן בָּרָק בַּחֲזוֹת לָךְ שָׁוְא",
+"gloss": "Concerning the sons of Ammon and their reproach … a sword, a sword drawn for slaughter, polished to consume, in order to flash like lightning, while they see false visions for you",
+"claim": "YHWH commands Ezekiel to prophesy concerning the Ammonites and their taunting: a sword is drawn for slaughter and polished to flash, while false visions and lying divinations are given to them, to lay it on the necks of the wicked slain whose day has come at the time of final iniquity.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the Ammonites, through Ezekiel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle against a nation (sword song)",
+"criterion": "messenger formula, repetition חֶרֶב חֶרֶב, purpose infinitives"
+},
+"setting": "Oracle against the Ammonites among the sword oracles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן בָּרָק",
+"gloss": "in order to flash like lightning",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Ezek.21.14",
+"type": "repetition",
+"note": "חֶרֶב חֶרֶב ... מְרוּטָה",
+"to": [
+"Ezek.21.13a"
+]
+},
+{
+"ref": "Ezek.21.30",
+"type": "repetition",
+"note": "אֲשֶׁר־בָּא יוֹמוֹ בְּעֵת עֲוֺן קֵץ",
+"to": [
+"Ezek.21.29a"
+]
+}
+],
+"metaCandidate": "Babylonian campaigns against Ammon (Josephus, Ant. 10.181; Ammonite inscriptions)",
+"ambiguity": "The addressee of 21.34-35 (sword or Ammon) shifts and is not specified.",
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+},
+{
+"lemma": "קֶסֶם",
+"gloss": "divination"
+}
+]
+},
+{
+"id": "Ezek.21.35a",
+"ref": "Ezek.21.35",
+"end": "Ezek.21.37",
+"heb": "הָשַׁב אֶל־תַּעְרָהּ בִּמְקוֹם אֲשֶׁר־נִבְרֵאת … אֶשְׁפֹּט אֹתָךְ … לֹא תִזָּכֵרִי כִּי אֲנִי יְהוָה דִּבַּרְתִּי",
+"gloss": "Return it to its sheath; in the place where you were created … I will judge you … you shall not be remembered, for I YHWH have spoken",
+"claim": "YHWH declares that the sword is to return to its sheath, and he will judge the addressee in the land of her origin, pour out his indignation and blow the fire of his wrath on her, give her into the hand of brutal men skilled to destroy, and she will be fuel for fire, her blood in the land, and not be remembered, for YHWH has spoken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the Ammonites (or the sword), through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracle against a nation",
+"criterion": "divine first-person judgment and closure כִּי אֲנִי יְהוָה דִּבַּרְתִּי"
+},
+"setting": "Oracle against the Ammonites among the sword oracles",
+"ambiguity": "The feminine addressee (Ammon or the sword) is not specified.",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "זַעַם",
+"gloss": "indignation"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "Ezek.22.1a",
+"ref": "Ezek.22.1",
+"end": "Ezek.22.5",
+"heb": "הֲתִשְׁפֹּט אֶת־עִיר הַדָּמִים … עִיר שֹׁפֶכֶת דָּם בְּתוֹכָהּ לָבוֹא עִתָּהּ … עַל־כֵּן נְתַתִּיךְ חֶרְפָּה לַגּוֹיִם",
+"gloss": "Will you judge the city of bloodshed? … a city that sheds blood in her midst, so that her time comes … therefore I have made you a reproach to the nations",
+"claim": "YHWH commands Ezekiel to judge the city of bloodshed and make known her abominations: she sheds blood in her midst so that her time comes and makes idols to defile herself; by blood and idols she is guilty and has brought her days near, so YHWH has made her a reproach and mockery to the nations near and far.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem",
+"ref": "Ezek.22.3",
+"note": "a city shedding blood and making idols; defiled of name, full of tumult"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic accusation and judgment",
+"criterion": "rhetorical question הֲתִשְׁפֹּט, messenger formula, עַל־כֵּן consequence"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"links": [
+{
+"ref": "Ezek.24.6",
+"type": "formula",
+"note": "עִיר הַדָּמִים",
+"to": [
+"Ezek.24.6a"
+]
+},
+{
+"ref": "Ezek.20.4",
+"type": "repetition",
+"note": "הֲתִשְׁפֹּט ... הוֹדַע ... תּוֹעֲבוֹת",
+"to": [
+"Ezek.20.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "אָשַׁם",
+"gloss": "be guilty"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ezek.22.1a -> Ezek.20.4: הוֹדַע",
+"link_words_not_in_target: Ezek.22.1a -> Ezek.20.4: תּוֹעֲבוֹת"
+]
+},
+{
+"id": "Ezek.22.6a",
+"ref": "Ezek.22.6",
+"end": "Ezek.22.8",
+"heb": "הִנֵּה נְשִׂיאֵי יִשְׂרָאֵל אִישׁ לִזְרֹעוֹ הָיוּ בָךְ לְמַעַן שְׁפָךְ־דָּם … לַגֵּר עָשׂוּ בַעֹשֶׁק … יָתוֹם וְאַלְמָנָה הוֹנוּ בָךְ קָדָשַׁי בָּזִית",
+"gloss": "Behold, the princes of Israel, each according to his arm, have been in you in order to shed blood … to the sojourner they have done oppression … orphan and widow they have wronged in you; my holy things you have despised",
+"claim": "YHWH declares that in Jerusalem the princes of Israel used their power to shed blood, father and mother were treated with contempt, the sojourner oppressed, orphan and widow wronged, his holy things despised and his sabbaths profaned.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the princes of Israel",
+"ref": "Ezek.22.6",
+"note": "used their power to shed blood"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "prophetic accusation (catalogue of offences)",
+"criterion": "list of verbal clauses each ending בָךְ"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁפָךְ־דָּם",
+"gloss": "in order to shed blood",
+"class": "purpose",
+"who": "the princes of Israel"
+}
+],
+"links": [
+{
+"ref": "Exod.22.20",
+"type": "callback",
+"note": "גֵּר ... יָתוֹם וְאַלְמָנָה (do not oppress)",
+"to": [
+"Exod.22.20a"
+]
+},
+{
+"ref": "Ezek.20.13",
+"type": "repetition",
+"note": "שַׁבְּתֹתַי חִלְּלוּ",
+"to": [
+"Ezek.20.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+},
+{
+"lemma": "אַלְמָנָה",
+"gloss": "widow"
+}
+]
+},
+{
+"id": "Ezek.22.9a",
+"ref": "Ezek.22.9",
+"end": "Ezek.22.12",
+"heb": "אַנְשֵׁי רָכִיל הָיוּ בָךְ לְמַעַן שְׁפָךְ־דָּם … עֶרְוַת־אָב גִּלָּה־בָךְ … וְאִישׁ אֶת־אֲחֹתוֹ בַת־אָבִיו עִנָּה־בָךְ … וְאֹתִי שָׁכַחַתְּ",
+"gloss": "Slanderers have been in you in order to shed blood … the nakedness of a father one uncovered in you … and a man has humbled his sister, his father's daughter, in you … and me you have forgotten",
+"claim": "YHWH declares that in Jerusalem there are slanderers to shed blood, those who eat on the mountains and commit lewdness, men who uncover their father's nakedness, violate menstruating women, commit abomination with a neighbor's wife, defile a daughter-in-law and humble a half-sister; they take bribes to shed blood, take interest and increase, extort neighbors, and have forgotten YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem, through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem",
+"ref": "Ezek.22.12",
+"note": "has forgotten YHWH"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "prophetic accusation (catalogue of offences)",
+"criterion": "list of offences ending בָךְ, closed by נְאֻם formula"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁפָךְ־דָּם",
+"gloss": "in order to shed blood",
+"class": "purpose",
+"who": "the slanderers (22.9)"
+},
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁפָךְ־דָּם",
+"gloss": "in order to shed blood",
+"class": "purpose",
+"who": "the bribe-takers (22.12)"
+}
+],
+"links": [
+{
+"ref": "Lev.18.9",
+"type": "repetition",
+"note": "אֲחוֹתְךָ בַת־אָבִיךָ",
+"to": [
+"Lev.18.7a"
+]
+},
+{
+"ref": "Lev.18.7",
+"type": "repetition",
+"note": "עֶרְוַת אָבִיךָ",
+"to": [
+"Lev.18.7a"
+]
+},
+{
+"ref": "Lev.25.36",
+"type": "repetition",
+"note": "נֶשֶׁךְ וְתַרְבִּית",
+"to": [
+"Lev.25.35a"
+]
+},
+{
+"ref": "Lev.19.16",
+"type": "repetition",
+"note": "רָכִיל",
+"to": [
+"Lev.19.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָכִיל",
+"gloss": "slander"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+}
+]
+},
+{
+"id": "Ezek.22.13a",
+"ref": "Ezek.22.13",
+"end": "Ezek.22.16",
+"heb": "הִכֵּיתִי כַפִּי אֶל־בִּצְעֵךְ … הֲיַעֲמֹד לִבֵּךְ … אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי וַהֲפִיצוֹתִי אוֹתָךְ בַּגּוֹיִם … וְיָדַעַתְּ כִּי־אֲנִי יְהוָה",
+"gloss": "I have struck my hand at your unjust gain … will your heart endure … I YHWH have spoken and I will do it, and I will scatter you among the nations … and you shall know that I am YHWH",
+"claim": "YHWH declares that he strikes his hand at her unjust gain and bloodshed, asks whether her heart and hands will endure in the days he deals with her, affirms that he has spoken and will act, and announces that he will scatter her among the nations, consume her uncleanness, and she will be profaned in the sight of the nations and know he is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "divine first-person announcement, rhetorical question, recognition formula"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"links": [
+{
+"ref": "Ezek.17.24",
+"type": "formula",
+"note": "אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי",
+"to": [
+"Ezek.17.22a"
+]
+}
+],
+"divergence": "LXX and some versions reflect first person וְנִחַלְתִּי 'I will be profaned/take possession' in 22.16 (unverified).",
+"flag": {
+"reason": "Person and root of וְנִחַלְתְּ (22.16) uncertain; versions differ."
+},
+"keyTerms": [
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+},
+{
+"lemma": "פּוּץ",
+"gloss": "scatter"
+},
+{
+"lemma": "טֻמְאָה",
+"gloss": "uncleanness"
+}
+]
+},
+{
+"id": "Ezek.22.17a",
+"ref": "Ezek.22.17",
+"end": "Ezek.22.22",
+"heb": "הָיוּ־לִי בֵית־יִשְׂרָאֵל לסוג … כְּהִתּוּךְ כֶּסֶף בְּתוֹךְ כּוּר כֵּן תֻּתְּכוּ בְתוֹכָהּ וִידַעְתֶּם כִּי־אֲנִי יְהוָה שָׁפַכְתִּי חֲמָתִי עֲלֵיכֶם",
+"gloss": "The house of Israel has become dross to me … as silver is melted in a furnace, so you shall be melted in her midst, and you shall know that I YHWH have poured out my wrath on you",
+"claim": "YHWH declares that the house of Israel has become dross to him, bronze, tin, iron and lead in a furnace; because they have all become dross he will gather them into Jerusalem as metals into a furnace and melt them with the fire of his wrath, and they will know that he has poured out his wrath on them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the house of Israel, through Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prophetic judgment oracle in metaphor",
+"criterion": "word-event formula, יַעַן ... לָכֵן, extended smelting image and recognition formula"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"divergence": "Ketiv לסוג / qere לְסִיג in 22.18.",
+"metaCandidate": "Ancient metallurgy: cupellation of silver from lead (archaeometallurgy)",
+"keyTerms": [
+{
+"lemma": "סִיג",
+"gloss": "dross"
+},
+{
+"lemma": "כּוּר",
+"gloss": "furnace"
+},
+{
+"lemma": "נָתַךְ",
+"gloss": "melt"
+}
+]
+},
+{
+"id": "Ezek.22.23a",
+"ref": "Ezek.22.23",
+"end": "Ezek.22.26",
+"heb": "אַתְּ אֶרֶץ לֹא מְטֹהָרָה … קֶשֶׁר נְבִיאֶיהָ בְּתוֹכָהּ כַּאֲרִי שׁוֹאֵג … כֹּהֲנֶיהָ חָמְסוּ תוֹרָתִי … בֵּין־קֹדֶשׁ לְחֹל לֹא הִבְדִּילוּ",
+"gloss": "You are a land not cleansed … a conspiracy of her prophets in her midst, like a roaring lion … her priests have done violence to my torah … between holy and common they have not distinguished",
+"claim": "YHWH tells Ezekiel to say to the land that it is uncleansed and unrained-on in the day of indignation: its prophets conspire like a roaring lion devouring souls and taking treasure, multiplying widows; its priests do violence to YHWH's torah, profane his holy things, make no distinction between holy and common or unclean and clean, and hide their eyes from his sabbaths, so that he is profaned among them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the land (Judah), through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the prophets of the land",
+"ref": "Ezek.22.25",
+"note": "conspire like a roaring lion, devour souls"
+},
+{
+"evaluator": "YHWH",
+"of": "the priests of the land",
+"ref": "Ezek.22.26",
+"note": "do violence to YHWH's torah, make no distinction between holy and common"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "prophetic accusation (estates list)",
+"criterion": "address to the land, then classes (prophets, priests) each with accusation"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"links": [
+{
+"ref": "Lev.10.10",
+"type": "repetition",
+"note": "בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר",
+"to": [
+"Lev.10.8a"
+]
+},
+{
+"ref": "Zeph.3.4",
+"type": "repetition",
+"note": "כֹּהֲנֶיהָ ... חָמְסוּ תּוֹרָה",
+"to": [
+"Zeph.3.1a"
+]
+}
+],
+"divergence": "LXX reads 'whose princes' (אֲשֶׁר נְשִׂיאֶיהָ) for קֶשֶׁר נְבִיאֶיהָ in 22.25, and 'not rained on' reflects גֻשְׁמָה (unverified).",
+"flag": {
+"reason": "Reading of 22.25 (prophets vs princes) uncertain; LXX divergence unverified."
+},
+"keyTerms": [
+{
+"lemma": "תּוֹרָה",
+"gloss": "torah, instruction"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "חֹל",
+"gloss": "common"
+}
+]
+},
+{
+"id": "Ezek.22.27a",
+"ref": "Ezek.22.27",
+"end": "Ezek.22.29",
+"heb": "שָׂרֶיהָ בְקִרְבָּהּ כִּזְאֵבִים טֹרְפֵי טָרֶף … לְמַעַן בְּצֹעַ בָּצַע וּנְבִיאֶיהָ טָחוּ לָהֶם תָּפֵל … וַיהוָה לֹא דִבֵּר עַם הָאָרֶץ עָשְׁקוּ עֹשֶׁק",
+"gloss": "Her officials in her midst are like wolves tearing prey … in order to gain unjust gain; and her prophets have plastered for them with whitewash … when YHWH has not spoken; the people of the land have practised oppression",
+"claim": "YHWH declares that the land's officials are like wolves tearing prey, shedding blood and destroying lives for gain; its prophets whitewash for them with false visions and lying divinations, saying 'thus says the Lord YHWH' when YHWH has not spoken; and the people of the land practise extortion and robbery, wrong the poor and needy and oppress the sojourner without justice.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the land (Judah), through Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the officials of the land",
+"ref": "Ezek.22.27",
+"note": "like wolves, shed blood for gain"
+},
+{
+"evaluator": "YHWH",
+"of": "the prophets of the land",
+"ref": "Ezek.22.28",
+"note": "whitewash with false visions, claim YHWH spoke when he did not"
+},
+{
+"evaluator": "YHWH",
+"of": "the people of the land",
+"ref": "Ezek.22.29",
+"note": "extort, rob, wrong poor, needy and sojourner"
+}
+],
+"subject": [
+"humanity",
+"law",
+"the_text"
+],
+"form": {
+"label": "prophetic accusation (estates list)",
+"criterion": "continuation listing officials, prophets and people of the land"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן בְּצֹעַ בָּצַע",
+"gloss": "in order to gain unjust gain",
+"class": "purpose",
+"who": "the officials"
+}
+],
+"links": [
+{
+"ref": "Zeph.3.3",
+"type": "repetition",
+"note": "שָׂרֶיהָ בְקִרְבָּהּ ... זְאֵבֵי",
+"to": [
+"Zeph.3.1a"
+]
+},
+{
+"ref": "Ezek.13.10",
+"type": "repetition",
+"note": "טָחִים ... תָּפֵל",
+"to": [
+"Ezek.13.10a"
+]
+},
+{
+"ref": "Ezek.13.7",
+"type": "repetition",
+"note": "וַאֲנִי לֹא דִבַּרְתִּי / וַיהוָה לֹא דִבֵּר",
+"to": [
+"Ezek.13.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׂר",
+"gloss": "official"
+},
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+},
+{
+"lemma": "עֹשֶׁק",
+"gloss": "oppression"
+}
+]
+},
+{
+"id": "Ezek.22.30a",
+"ref": "Ezek.22.30",
+"end": "Ezek.22.31",
+"heb": "וָאֲבַקֵּשׁ מֵהֶם אִישׁ גֹּדֵר־גָּדֵר וְעֹמֵד בַּפֶּרֶץ לְפָנַי בְּעַד הָאָרֶץ לְבִלְתִּי שַׁחֲתָהּ וְלֹא מָצָאתִי … דַּרְכָּם בְּרֹאשָׁם נָתַתִּי",
+"gloss": "And I sought among them a man who would build a wall and stand in the breach before me for the land, so that I would not destroy it, but I found none … their way I have put on their head",
+"claim": "YHWH declares that he sought among them a man to build up the wall and stand in the breach before him for the land so that he would not destroy it, but found none; therefore he poured out his indignation on them, consumed them with the fire of his wrath and brought their way on their heads.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the land (Judah), through Ezekiel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic judgment oracle",
+"criterion": "divine first-person wayyiqtol narrative (וָאֲבַקֵּשׁ ... וָאֶשְׁפֹּךְ) closed by נְאֻם formula"
+},
+"setting": "Oracle against Jerusalem, the 'city of bloodshed', spoken by Ezekiel among the exiles",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי שַׁחֲתָהּ",
+"gloss": "so that I would not destroy it",
+"class": "negative_purpose",
+"who": "YHWH (purpose of the sought intercessor's standing)"
+}
+],
+"links": [
+{
+"ref": "Ezek.13.5",
+"type": "repetition",
+"note": "פְּרָצוֹת ... וַתִּגְדְּרוּ גָדֵר",
+"to": [
+"Ezek.13.1a"
+]
+},
+{
+"ref": "Ezek.9.10",
+"type": "formula",
+"note": "דַּרְכָּם בְּרֹאשָׁם נָתַתִּי",
+"to": [
+"Ezek.9.8a"
+]
+},
+{
+"ref": "Ps.106.23",
+"type": "repetition",
+"note": "עָמַד בַּפֶּרֶץ לְפָנָיו ... מֵהַשְׁחִית",
+"to": [
+"Ps.106.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּרֶץ",
+"gloss": "breach"
+},
+{
+"lemma": "גָּדֵר",
+"gloss": "wall"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Ezek.23.1a",
+"ref": "Ezek.23.1",
+"end": "Ezek.23.4",
+"heb": "וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר … שְׁתַּיִם נָשִׁים בְּנוֹת אֵם־אַחַת הָיוּ … וּשְׁמוֹתָן אָהֳלָה הַגְּדוֹלָה וְאָהֳלִיבָה אֲחוֹתָהּ וַתִּהְיֶינָה לִי … שֹׁמְרוֹן אָהֳלָה וִירוּשָׁלִַם אָהֳלִיבָה",
+"gloss": "And the word of YHWH came to me, saying … two women, daughters of one mother, there were … and their names: Oholah the elder and Oholibah her sister, and they became mine … Samaria is Oholah and Jerusalem Oholibah",
+"claim": "Ezekiel reports that the word of YHWH came to him; YHWH declares that two sisters, daughters of one mother, played the harlot in Egypt in their youth, became His and bore sons and daughters, and identifies Oholah as Samaria and Oholibah as Jerusalem.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel (son of man)",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Samaria and Jerusalem (Oholah and Oholibah)",
+"ref": "Ezek.23.3",
+"note": "portrayed as women who committed harlotry in Egypt from their youth"
+}
+],
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "allegory (prophetic word report)",
+"criterion": "word-event formula followed by extended figurative narrative with explicit key identifying the figures"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"priority": {
+"kind": "ranking",
+"heb": "אָהֳלָה הַגְּדוֹלָה",
+"note": "the text ranks Oholah (Samaria) as the elder/greater of the two sisters"
+},
+"keyTerms": [
+{
+"lemma": "זָנָה",
+"gloss": "to commit harlotry"
+},
+{
+"lemma": "אָהֳלָה",
+"gloss": "Oholah"
+},
+{
+"lemma": "אָהֳלִיבָה",
+"gloss": "Oholibah"
+}
+]
+},
+{
+"id": "Ezek.23.5a",
+"ref": "Ezek.23.5",
+"end": "Ezek.23.10",
+"heb": "וַתִּזֶן אָהֳלָה תַּחְתָּי וַתַּעְגַּב עַל־מְאַהֲבֶיהָ אֶל־אַשּׁוּר … לָכֵן נְתַתִּיהָ בְּיַד־מְאַהֲבֶיהָ בְּיַד בְּנֵי אַשּׁוּר … וְאוֹתָהּ בַּחֶרֶב הָרָגוּ",
+"gloss": "And Oholah played the harlot under me and lusted after her lovers, after Assyria … therefore I gave her into the hand of her lovers, into the hand of the sons of Assyria … and her they killed with the sword",
+"claim": "YHWH declares that Oholah (Samaria), while His, lusted after Assyrian officials and defiled herself with their idols without leaving her Egyptian harlotry, and that He therefore gave her into Assyria's hand, which uncovered her, took her children and killed her.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Samaria (Oholah)",
+"ref": "Ezek.23.7",
+"note": "defiled herself with all the idols of those she lusted after"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "allegory",
+"criterion": "figurative narrative in wayyiqtol chain within divine speech, with לָכֵן judgment clause"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"priority": {
+"kind": "ranking",
+"heb": "מִבְחַר בְּנֵי־אַשּׁוּר כֻּלָּם",
+"note": "the Assyrians are called the choicest of the sons of Assyria"
+},
+"metaCandidate": "Assyrian records of the fall and deportation of Samaria (Sargon II / Shalmaneser V annals)",
+"keyTerms": [
+{
+"lemma": "עָגַב",
+"gloss": "to lust"
+},
+{
+"lemma": "גִּלּוּלִים",
+"gloss": "idols"
+},
+{
+"lemma": "טָמֵא",
+"gloss": "to be unclean"
+}
+]
+},
+{
+"id": "Ezek.23.11a",
+"ref": "Ezek.23.11",
+"end": "Ezek.23.13",
+"heb": "וַתֵּרֶא אֲחוֹתָהּ אָהֳלִיבָה וַתַּשְׁחֵת עַגְבָתָהּ מִמֶּנָּה וְאֶת־תַּזְנוּתֶיהָ מִזְּנוּנֵי אֲחוֹתָהּ … וָאֵרֶא כִּי נִטְמָאָה דֶּרֶךְ אֶחָד לִשְׁתֵּיהֶן",
+"gloss": "And her sister Oholibah saw, and she corrupted her lust more than she, and her harlotries more than the harlotries of her sister … and I saw that she was defiled; one way for the two of them",
+"claim": "YHWH declares that Oholibah (Jerusalem) saw her sister's fate yet became more corrupt than she, lusting after Assyria, and that both sisters took one way.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem (Oholibah)",
+"ref": "Ezek.23.11",
+"note": "more corrupt than her sister Samaria"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "allegory",
+"criterion": "continuing figurative narrative within divine speech"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"priority": {
+"kind": "ranking",
+"heb": "וַתַּשְׁחֵת עַגְבָתָהּ מִמֶּנָּה וְאֶת־תַּזְנוּתֶיהָ מִזְּנוּנֵי אֲחוֹתָהּ",
+"note": "the text ranks Jerusalem's corruption above Samaria's (comparative min)"
+},
+"keyTerms": [
+{
+"lemma": "שָׁחַת",
+"gloss": "to corrupt"
+},
+{
+"lemma": "עַגָבָה",
+"gloss": "lust"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Ezek.23.14a",
+"ref": "Ezek.23.14",
+"end": "Ezek.23.18",
+"heb": "וַתֵּרֶא אַנְשֵׁי מְחֻקֶּה עַל־הַקִּיר צַלְמֵי כשדיים … וַתִּשְׁלַח מַלְאָכִים אֲלֵיהֶם כַּשְׂדִּימָה … וַתֵּקַע נַפְשִׁי מֵעָלֶיהָ כַּאֲשֶׁר נָקְעָה נַפְשִׁי מֵעַל אֲחוֹתָהּ",
+"gloss": "And she saw men carved on the wall, images of Chaldeans … and she sent messengers to them to Chaldea … and my soul turned from her as my soul had turned from her sister",
+"claim": "YHWH declares that Oholibah, seeing Chaldean figures painted on walls, sent messengers to Chaldea, was defiled by the Babylonians and then turned from them, and that His own soul turned away from her as from her sister.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem (Oholibah)",
+"ref": "Ezek.23.18",
+"note": "uncovered her harlotries; YHWH's soul turned from her"
+}
+],
+"subject": [
+"history_geography",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "allegory",
+"criterion": "figurative narrative in wayyiqtol chain within divine speech"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"divergence": "Ketiv כשדיים (v.14) and ותעגב (v.16) are written forms in the Masoretic text; qere forms differ (unverified).",
+"metaCandidate": "Judah's diplomatic contacts with Babylon (cf. Babylonian Chronicle; Neo-Babylonian palace reliefs in vermilion)",
+"keyTerms": [
+{
+"lemma": "צֶלֶם",
+"gloss": "image"
+},
+{
+"lemma": "כַּשְׂדִּים",
+"gloss": "Chaldeans"
+},
+{
+"lemma": "יָקַע",
+"gloss": "to turn away, be alienated"
+}
+]
+},
+{
+"id": "Ezek.23.19a",
+"ref": "Ezek.23.19",
+"end": "Ezek.23.21",
+"heb": "וַתַּרְבֶּה אֶת־תַּזְנוּתֶיהָ לִזְכֹּר אֶת־יְמֵי נְעוּרֶיהָ אֲשֶׁר זָנְתָה בְּאֶרֶץ מִצְרָיִם … וַתִּפְקְדִי אֵת זִמַּת נְעוּרָיִךְ … לְמַעַן שְׁדֵי נְעוּרָיִךְ",
+"gloss": "And she multiplied her harlotries, remembering the days of her youth when she played the harlot in the land of Egypt … and you missed the lewdness of your youth … for the sake of the breasts of your youth",
+"claim": "YHWH declares that Oholibah multiplied her harlotry by recalling her youth in Egypt and lusting after Egyptian paramours, and addresses her directly as one who longed again for the lewdness of her youth.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Oholibah (Jerusalem), via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem (Oholibah)",
+"ref": "Ezek.23.19",
+"note": "multiplied her harlotries"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "allegory",
+"criterion": "figurative narrative shifting to second-person address"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שְׁדֵי נְעוּרָיִךְ",
+"gloss": "on account of the breasts of your youth",
+"class": "causal",
+"who": "Oholibah"
+}
+],
+"flag": {
+"reason": "לְמַעַן with a noun phrase here is syntactically unusual (causal 'for the sake of' assumed); an emendation to a verb form 'to squeeze' is proposed by some, and the classification is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "to remember"
+},
+{
+"lemma": "זִמָּה",
+"gloss": "lewdness"
+},
+{
+"lemma": "נְעוּרִים",
+"gloss": "youth"
+}
+]
+},
+{
+"id": "Ezek.23.22a",
+"ref": "Ezek.23.22",
+"end": "Ezek.23.27",
+"heb": "לָכֵן אָהֳלִיבָה כֹּה־אָמַר אֲדֹנָי יְהוִה הִנְנִי מֵעִיר אֶת־מְאַהֲבַיִךְ עָלַיִךְ … בְּנֵי בָבֶל וְכָל־כַּשְׂדִּים פְּקוֹד וְשׁוֹעַ וְקוֹעַ … וְנָתַתִּי קִנְאָתִי בָּךְ … וְהִשְׁבַּתִּי זִמָּתֵךְ מִמֵּךְ",
+"gloss": "Therefore, Oholibah, thus says the Lord YHWH: Behold, I am rousing your lovers against you … the sons of Babylon and all the Chaldeans, Pekod and Shoa and Koa … and I will set my jealousy against you … and I will make your lewdness cease from you",
+"claim": "YHWH declares that He will rouse Babylonians, Chaldeans, Pekod, Shoa, Koa and Assyrians against Oholibah, set His jealousy against her, have them judge her by their judgments, mutilate her and strip her, and so end her lewdness from Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Oholibah (Jerusalem)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula כֹּה אָמַר אֲדֹנָי יְהוִה with first-person divine speech"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"metaCandidate": "Pekod (Puqudu), Shoa and Koa as peoples named in Neo-Assyrian/Neo-Babylonian texts",
+"keyTerms": [
+{
+"lemma": "קִנְאָה",
+"gloss": "jealousy"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "שָׁבַת",
+"gloss": "to cause to cease"
+}
+]
+},
+{
+"id": "Ezek.23.28a",
+"ref": "Ezek.23.28",
+"end": "Ezek.23.31",
+"heb": "הִנְנִי נֹתְנָךְ בְּיַד אֲשֶׁר שָׂנֵאת … עָשֹׂה אֵלֶּה לָךְ בִּזְנוֹתֵךְ אַחֲרֵי גוֹיִם עַל אֲשֶׁר־נִטְמֵאת בְּגִלּוּלֵיהֶם בְּדֶרֶךְ אֲחוֹתֵךְ הָלָכְתְּ וְנָתַתִּי כוֹסָהּ בְּיָדֵךְ",
+"gloss": "Behold, I am giving you into the hand of those whom you hate … these things will be done to you because you played the harlot after nations, because you were defiled with their idols; in the way of your sister you walked, and I will give her cup into your hand",
+"claim": "YHWH declares that He gives Oholibah into the hand of those she hates, that this is done to her because of her harlotry after the nations and her defilement with their idols, and that because she walked in her sister's way He will give her her sister's cup.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Oholibah (Jerusalem)",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula כֹּה אָמַר אֲדֹנָי יְהוִה with first-person divine speech"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל אֲשֶׁר־נִטְמֵאת בְּגִלּוּלֵיהֶם",
+"gloss": "because you were defiled with their idols",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂנֵא",
+"gloss": "to hate"
+},
+{
+"lemma": "גִּלּוּלִים",
+"gloss": "idols"
+},
+{
+"lemma": "כּוֹס",
+"gloss": "cup"
+}
+]
+},
+{
+"id": "Ezek.23.32a",
+"ref": "Ezek.23.32",
+"end": "Ezek.23.34",
+"heb": "כּוֹס אֲחוֹתֵךְ תִּשְׁתִּי הָעֲמֻקָּה וְהָרְחָבָה … כּוֹס שַׁמָּה וּשְׁמָמָה כּוֹס אֲחוֹתֵךְ שֹׁמְרוֹן … כִּי אֲנִי דִבַּרְתִּי נְאֻם אֲדֹנָי יְהוִה",
+"gloss": "Your sister's cup you shall drink, deep and wide … a cup of horror and desolation, the cup of your sister Samaria … for I have spoken, declaration of the Lord YHWH",
+"claim": "YHWH declares in a poetic cup-saying that Oholibah will drink the deep, wide cup of her sister Samaria, full of drunkenness, grief and desolation, and grounds it in His having spoken.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Oholibah (Jerusalem)",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "judgment song",
+"criterion": "poetic parallelism within oracle, introduced by messenger formula and closed by נְאֻם formula"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"keyTerms": [
+{
+"lemma": "כּוֹס",
+"gloss": "cup"
+},
+{
+"lemma": "שַׁמָּה",
+"gloss": "horror"
+},
+{
+"lemma": "שִׁכָּרוֹן",
+"gloss": "drunkenness"
+}
+]
+},
+{
+"id": "Ezek.23.35a",
+"ref": "Ezek.23.35",
+"end": "Ezek.23.35",
+"heb": "יַעַן שָׁכַחַתְּ אוֹתִי וַתַּשְׁלִיכִי אוֹתִי אַחֲרֵי גַוֵּךְ וְגַם־אַתְּ שְׂאִי זִמָּתֵךְ וְאֶת־תַּזְנוּתָיִךְ",
+"gloss": "Because you forgot me and cast me behind your back, you also bear your lewdness and your harlotries",
+"claim": "YHWH declares that because Oholibah forgot Him and cast Him behind her back, she must bear her lewdness and harlotries.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Oholibah (Jerusalem)",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem (Oholibah)",
+"ref": "Ezek.23.35",
+"note": "forgot YHWH and cast Him behind her back"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with יַעַן causal clause and consequence"
+},
+"setting": "Word of YHWH to Ezekiel (undated within ch. 23); allegory addressed to the prophet concerning Samaria and Jerusalem",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן שָׁכַחַתְּ אוֹתִי",
+"gloss": "because you forgot me",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁכַח",
+"gloss": "to forget"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "to bear"
+}
+]
+},
+{
+"id": "Ezek.23.36a",
+"ref": "Ezek.23.36",
+"end": "Ezek.23.39",
+"heb": "הֲתִשְׁפּוֹט אֶת־אָהֳלָה וְאֶת־אָהֳלִיבָה וְהַגֵּד לָהֶן אֵת תוֹעֲבוֹתֵיהֶן כִּי נִאֵפוּ וְדָם בִּידֵיהֶן … טִמְּאוּ אֶת־מִקְדָּשִׁי בַּיּוֹם הַהוּא וְאֶת־שַׁבְּתוֹתַי חִלֵּלוּ",
+"gloss": "Will you judge Oholah and Oholibah? Then declare to them their abominations: for they committed adultery and blood is on their hands … they defiled my sanctuary on that day and profaned my sabbaths",
+"claim": "YHWH tells Ezekiel to judge Oholah and Oholibah and declare their abominations: adultery, bloodshed, passing their sons to idols as food, defiling His sanctuary on the same day and profaning His sabbaths.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Samaria and Jerusalem",
+"ref": "Ezek.23.37",
+"note": "committed adultery, have blood on their hands, sacrificed their children, defiled the sanctuary and profaned sabbaths"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "indictment",
+"criterion": "second-person commission to the prophet followed by כִּי clauses listing offences"
+},
+"setting": "Second section of ch. 23, introduced by וַיֹּאמֶר יְהוָה אֵלַי",
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "נָאַף",
+"gloss": "to commit adultery"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "Ezek.23.40a",
+"ref": "Ezek.23.40",
+"end": "Ezek.23.44",
+"heb": "תִשְׁלַחְנָה לַאֲנָשִׁים בָּאִים מִמֶּרְחָק … וְיָשַׁבְתְּ עַל־מִטָּה כְבוּדָּה וְשֻׁלְחָן עָרוּךְ לְפָנֶיהָ וּקְטָרְתִּי וְשַׁמְנִי שַׂמְתְּ עָלֶיהָ … וָאֹמַר לַבָּלָה נִאוּפִים",
+"gloss": "you sent for men coming from afar … and you sat on a glorious couch with a table set before it, and my incense and my oil you set upon it … and I said of the one worn out with adulteries",
+"claim": "YHWH declares that the sisters sent messengers for men from afar, adorned themselves, sat on a couch before a table on which they put His incense and oil, and that men went in to them as to a harlot.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel / the sisters",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "indictment (allegorical)",
+"criterion": "continuing divine speech with direct second-person address and narrative description"
+},
+"setting": "Second section of ch. 23",
+"divergence": "Ketiv/qere at v.42 (סובאים) and v.43 (עת יזנה) noted in the Masoretic text; ancient versions render v.43 differently (unverified).",
+"flag": {
+"reason": "v.43 (וָאֹמַר לַבָּלָה נִאוּפִים עת יזנה תַזְנוּתֶהָ וָהִיא) is syntactically obscure; rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "זוֹנָה",
+"gloss": "harlot"
+}
+]
+},
+{
+"id": "Ezek.23.45a",
+"ref": "Ezek.23.45",
+"end": "Ezek.23.45",
+"heb": "וַאֲנָשִׁים צַדִּיקִם הֵמָּה יִשְׁפְּטוּ אוֹתְהֶם מִשְׁפַּט נֹאֲפוֹת וּמִשְׁפַּט שֹׁפְכוֹת דָּם כִּי נֹאֲפֹת הֵנָּה וְדָם בִּידֵיהֶן",
+"gloss": "And righteous men, they will judge them with the judgment of adulteresses and the judgment of women who shed blood, for they are adulteresses and blood is on their hands",
+"claim": "YHWH declares that righteous men will judge the sisters with the sentence for adulteresses and shedders of blood, because they are such.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the judges of the sisters",
+"ref": "Ezek.23.45",
+"note": "called righteous men"
+},
+{
+"evaluator": "YHWH",
+"of": "Samaria and Jerusalem",
+"ref": "Ezek.23.45",
+"note": "adulteresses with blood on their hands"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "sentence",
+"criterion": "legal formula מִשְׁפַּט + participle with כִּי motive clause"
+},
+"setting": "Second section of ch. 23",
+"keyTerms": [
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "נָאַף",
+"gloss": "to commit adultery"
+}
+]
+},
+{
+"id": "Ezek.23.46a",
+"ref": "Ezek.23.46",
+"end": "Ezek.23.49",
+"heb": "הַעֲלֵה עֲלֵיהֶם קָהָל … וְרָגְמוּ עֲלֵיהֶן אֶבֶן קָהָל … וְהִשְׁבַּתִּי זִמָּה מִן־הָאָרֶץ וְנִוַּסְּרוּ כָּל־הַנָּשִׁים וְלֹא תַעֲשֶׂינָה כְּזִמַּתְכֶנָה … וִידַעְתֶּם כִּי אֲנִי אֲדֹנָי יְהוִה",
+"gloss": "Bring up an assembly against them … and the assembly shall stone them with stone … and I will make lewdness cease from the land, and all the women will be instructed and not act according to your lewdness … and you shall know that I am the Lord YHWH",
+"claim": "YHWH orders an assembly to stone and cut down the sisters, kill their children and burn their houses, declares that He will thereby end lewdness in the land so that all women take warning, and that they will know that He is the Lord YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the sisters (Samaria and Jerusalem)",
+"subject": [
+"god_purposes",
+"god_nature",
+"law"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula; recognition formula closes the oracle"
+},
+"setting": "Second section of ch. 23",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְנִוַּסְּרוּ כָּל־הַנָּשִׁים וְלֹא תַעֲשֶׂינָה כְּזִמַּתְכֶנָה",
+"gloss": "and all the women will take warning and not do according to your lewdness",
+"class": "result",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וִידַעְתֶּם כִּי אֲנִי אֲדֹנָי יְהוִה",
+"gloss": "and you shall know that I am the Lord YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "רָגַם",
+"gloss": "to stone"
+},
+{
+"lemma": "יָסַר",
+"gloss": "to discipline, instruct"
+},
+{
+"lemma": "יָדַע",
+"gloss": "to know"
+}
+]
+},
+{
+"id": "Ezek.24.1a",
+"ref": "Ezek.24.1",
+"end": "Ezek.24.2",
+"heb": "בַּשָּׁנָה הַתְּשִׁיעִית בַּחֹדֶשׁ הָעֲשִׂירִי בֶּעָשׂוֹר לַחֹדֶשׁ … כתוב־לְךָ אֶת־שֵׁם הַיּוֹם אֶת־עֶצֶם הַיּוֹם הַזֶּה סָמַךְ מֶלֶךְ־בָּבֶל אֶל־יְרוּשָׁלִַם",
+"gloss": "In the ninth year, in the tenth month, on the tenth of the month … write for yourself the name of the day, this very day: the king of Babylon has laid hold upon Jerusalem",
+"claim": "Ezekiel reports a word of YHWH dated to the ninth year, tenth month, tenth day, commanding him to write down the date because on that very day the king of Babylon laid siege to Jerusalem.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "dated word report",
+"criterion": "date formula + word-event formula + command to write"
+},
+"setting": "Ninth year (of the exile reckoning used in the book), tenth month, tenth day; Ezekiel away from Jerusalem",
+"links": [
+{
+"ref": "2Kgs.25.1",
+"type": "repetition",
+"note": "same date formula בַּחֹדֶשׁ הָעֲשִׂירִי בֶּעָשׂוֹר לַחֹדֶשׁ in the ninth year for the Babylonian siege of Jerusalem",
+"to": [
+"2Kgs.25.1a"
+]
+}
+],
+"divergence": "Ketiv כתוב (qere כְּתָב-) noted in the Masoretic text (unverified).",
+"metaCandidate": "Babylonian siege of Jerusalem under Nebuchadnezzar II (Babylonian Chronicle; Lachish ostraca)",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "to write"
+},
+{
+"lemma": "עֶצֶם הַיּוֹם",
+"gloss": "this very day"
+},
+{
+"lemma": "סָמַךְ",
+"gloss": "to lean on, besiege"
+}
+]
+},
+{
+"id": "Ezek.24.3a",
+"ref": "Ezek.24.3",
+"end": "Ezek.24.5",
+"heb": "וּמְשֹׁל אֶל־בֵּית־הַמֶּרִי מָשָׁל … שְׁפֹת הַסִּיר שְׁפֹת וְגַם־יְצֹק בּוֹ מָיִם אֱסֹף נְתָחֶיהָ אֵלֶיהָ כָּל־נֵתַח טוֹב … מִבְחַר הַצֹּאן לָקוֹחַ",
+"gloss": "And speak a parable to the rebellious house … set on the pot, set it on, and also pour water into it; gather its pieces into it, every good piece … take the choice of the flock",
+"claim": "YHWH tells Ezekiel to speak a parable to the rebellious house: a pot set on the fire, filled with the best pieces and choicest of the flock, boiled with bones beneath it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house (Israel), via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Israel",
+"ref": "Ezek.24.3",
+"note": "called the rebellious house (בֵּית־הַמֶּרִי)"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "parable",
+"criterion": "explicit designation מְשֹׁל … מָשָׁל followed by imperative work-song"
+},
+"setting": "Same day as 24.1-2",
+"priority": {
+"kind": "ranking",
+"heb": "מִבְחַר הַצֹּאן",
+"note": "the choicest of the flock is selected for the pot"
+},
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "parable"
+},
+{
+"lemma": "סִיר",
+"gloss": "pot"
+},
+{
+"lemma": "מֶרִי",
+"gloss": "rebellion"
+}
+]
+},
+{
+"id": "Ezek.24.6a",
+"ref": "Ezek.24.6",
+"end": "Ezek.24.8",
+"heb": "אוֹי עִיר הַדָּמִים סִיר אֲשֶׁר חֶלְאָתָה בָהּ … כִּי דָמָהּ בְּתוֹכָהּ הָיָה עַל־צְחִיחַ סֶלַע שָׂמָתְהוּ … לְהַעֲלוֹת חֵמָה לִנְקֹם נָקָם נָתַתִּי אֶת־דָּמָהּ עַל־צְחִיחַ סָלַע לְבִלְתִּי הִכָּסוֹת",
+"gloss": "Woe, city of blood, a pot whose rust is in it … for her blood is in her midst; on a bare rock she set it … to bring up wrath, to take vengeance, I have put her blood on a bare rock so that it not be covered",
+"claim": "YHWH pronounces woe on the city of bloodshed, a rusted pot, because she left blood openly on bare rock, and declares that He has set her blood on bare rock, uncovered, to rouse wrath and take vengeance.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house, via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jerusalem",
+"ref": "Ezek.24.6",
+"note": "called the city of bloodshed"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "אוֹי + vocative with כִּי motive and purpose infinitives"
+},
+"setting": "Same day as 24.1-2",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהַעֲלוֹת חֵמָה לִנְקֹם נָקָם",
+"gloss": "to bring up wrath, to avenge vengeance",
+"class": "purpose",
+"who": "YHWH"
+},
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הִכָּסוֹת",
+"gloss": "so that it not be covered",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Lev.17.13",
+"type": "callback",
+"note": "וְכִסָּהוּ בֶּעָפָר: blood to be covered with dust, echoed by לְכַסּוֹת עָלָיו עָפָר",
+"to": [
+"Lev.17.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "חֶלְאָה",
+"gloss": "rust"
+},
+{
+"lemma": "נָקָם",
+"gloss": "vengeance"
+}
+]
+},
+{
+"id": "Ezek.24.9a",
+"ref": "Ezek.24.9",
+"end": "Ezek.24.12",
+"heb": "אוֹי עִיר הַדָּמִים גַּם־אֲנִי אַגְדִּיל הַמְּדוּרָה … וְהַעֲמִידֶהָ עַל־גֶּחָלֶיהָ רֵקָה לְמַעַן תֵּחַם וְחָרָה נְחֻשְׁתָּהּ וְנִתְּכָה בְתוֹכָהּ טֻמְאָתָהּ",
+"gloss": "Woe, city of blood; I too will make the pile great … and set it empty on its coals so that it may grow hot and its bronze glow and its uncleanness melt within it",
+"claim": "YHWH declares that He Himself will enlarge the fire, boil away the flesh and set the empty pot on the coals so that its uncleanness melts and its rust is consumed, though the heavy rust does not go out.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the rebellious house, via Ezekiel",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "אוֹי + vocative with imperatives and לְמַעַן clause"
+},
+"setting": "Same day as 24.1-2",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּחַם וְחָרָה נְחֻשְׁתָּהּ",
+"gloss": "so that it may grow hot and its bronze glow",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "v.12 תְּאֻנִים הֶלְאָת is a rare and obscure expression; rendering uncertain."
+},
+"keyTerms": [
+{
+"lemma": "מְדוּרָה",
+"gloss": "pile (of wood)"
+},
+{
+"lemma": "טֻמְאָה",
+"gloss": "uncleanness"
+},
+{
+"lemma": "חֶלְאָה",
+"gloss": "rust"
+}
+]
+},
+{
+"id": "Ezek.24.13a",
+"ref": "Ezek.24.13",
+"end": "Ezek.24.14",
+"heb": "יַעַן טִהַרְתִּיךְ וְלֹא טָהַרְתְּ מִטֻּמְאָתֵךְ … אֲנִי יְהוָה דִּבַּרְתִּי בָּאָה וְעָשִׂיתִי לֹא־אֶפְרַע וְלֹא־אָחוּס וְלֹא אֶנָּחֵם כִּדְרָכַיִךְ וְכַעֲלִילוֹתַיִךְ שְׁפָטוּךְ",
+"gloss": "Because I cleansed you and you were not clean from your uncleanness … I YHWH have spoken; it comes and I will do it; I will not let go, not spare, not relent; according to your ways and your deeds they have judged you",
+"claim": "YHWH declares that because He sought to cleanse the city and she did not become clean, she will not be clean until His wrath rests on her; He, YHWH, has spoken and will act without sparing or relenting, judging her by her ways and deeds.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Jerusalem",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "oracle",
+"criterion": "first-person divine speech with self-identification אֲנִי יְהוָה דִּבַּרְתִּי and נְאֻם formula"
+},
+"setting": "Same day as 24.1-2",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן טִהַרְתִּיךְ וְלֹא טָהַרְתְּ",
+"gloss": "because I cleansed you and you were not clean",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "טָהֵר",
+"gloss": "to be clean"
+},
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+},
+{
+"lemma": "נָחַם",
+"gloss": "to relent"
+}
+]
+},
+{
+"id": "Ezek.24.15a",
+"ref": "Ezek.24.15",
+"end": "Ezek.24.17",
+"heb": "הִנְנִי לֹקֵחַ מִמְּךָ אֶת־מַחְמַד עֵינֶיךָ בְּמַגֵּפָה וְלֹא תִסְפֹּד וְלֹא תִבְכֶּה … הֵאָנֵק דֹּם מֵתִים אֵבֶל לֹא־תַעֲשֶׂה",
+"gloss": "Behold, I am taking from you the delight of your eyes with a stroke, and you shall not mourn and shall not weep … groan silently; make no mourning for the dead",
+"claim": "YHWH tells Ezekiel that He is taking the delight of his eyes by a stroke and commands him not to mourn, weep or perform mourning rites.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "sign-act commission",
+"criterion": "word-event formula + first-person divine announcement + prohibitions"
+},
+"setting": "Undated; following 24.1-14",
+"keyTerms": [
+{
+"lemma": "מַחְמָד",
+"gloss": "delight"
+},
+{
+"lemma": "סָפַד",
+"gloss": "to mourn"
+},
+{
+"lemma": "אֵבֶל",
+"gloss": "mourning"
+}
+]
+},
+{
+"id": "Ezek.24.18a",
+"ref": "Ezek.24.18",
+"end": "Ezek.24.18",
+"heb": "וָאֲדַבֵּר אֶל־הָעָם בַּבֹּקֶר וַתָּמָת אִשְׁתִּי בָּעָרֶב וָאַעַשׂ בַּבֹּקֶר כַּאֲשֶׁר צֻוֵּיתִי",
+"gloss": "And I spoke to the people in the morning, and my wife died in the evening, and I did in the morning as I was commanded",
+"claim": "Ezekiel reports that he spoke to the people in the morning, his wife died in the evening, and the next morning he did as he had been commanded.",
+"speaker": {
+"type": "narrator",
+"name": "Ezekiel",
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "Ezekiel",
+"of": "Ezekiel",
+"ref": "Ezek.24.18",
+"note": "did as he was commanded"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "wayyiqtol chain in first person"
+},
+"setting": "Ezekiel among the people (exiles)",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "צָוָה",
+"gloss": "to command"
+}
+]
+},
+{
+"id": "Ezek.24.19a",
+"ref": "Ezek.24.19",
+"end": "Ezek.24.24",
+"heb": "הֲלֹא־תַגִּיד לָנוּ מָה־אֵלֶּה לָּנוּ … הִנְנִי מְחַלֵּל אֶת־מִקְדָּשִׁי גְּאוֹן עֻזְּכֶם מַחְמַד עֵינֵיכֶם … וְהָיָה יְחֶזְקֵאל לָכֶם לְמוֹפֵת … וִידַעְתֶּם כִּי אֲנִי אֲדֹנָי יְהוִה",
+"gloss": "Will you not tell us what these things mean for us … Behold, I am profaning my sanctuary, the pride of your strength, the delight of your eyes … and Ezekiel shall be to you a sign … and you shall know that I am the Lord YHWH",
+"claim": "The people ask Ezekiel the meaning of his conduct; he relays YHWH's word that He will profane His sanctuary, the delight of their eyes, their children will fall by the sword, and they will act as Ezekiel did, not mourning but wasting away in their iniquities, Ezekiel being a sign, so that they know He is the Lord YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "house of Israel (the people), via Ezekiel",
+"subject": [
+"god_purposes",
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "sign-act interpretation",
+"criterion": "dialogue (people's question) followed by messenger formula and explicit application כַּאֲשֶׁר עָשִׂיתִי"
+},
+"setting": "Ezekiel's interpretation to the people after his wife's death",
+"purposes": [
+{
+"marker": "other",
+"heb": "וִידַעְתֶּם כִּי אֲנִי אֲדֹנָי יְהוִה",
+"gloss": "and you shall know that I am the Lord YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "sign, portent"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "חָלַל",
+"gloss": "to profane"
+}
+]
+},
+{
+"id": "Ezek.24.25a",
+"ref": "Ezek.24.25",
+"end": "Ezek.24.27",
+"heb": "בַּיּוֹם הַהוּא יָבוֹא הַפָּלִיט אֵלֶיךָ … בַּיּוֹם הַהוּא יִפָּתַח פִּיךָ אֶת־הַפָּלִיט וּתְדַבֵּר וְלֹא תֵאָלֵם עוֹד וְהָיִיתָ לָהֶם לְמוֹפֵת וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "On that day the fugitive will come to you … on that day your mouth will be opened with the fugitive, and you will speak and be mute no longer, and you will be to them a sign, and they will know that I am YHWH",
+"claim": "YHWH tells Ezekiel that on the day He takes the people's stronghold and children, a fugitive will come to him; then his mouth will be opened and he will no longer be mute, being a sign so that they know He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ezekiel",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic announcement",
+"criterion": "first-person divine prediction with בַּיּוֹם הַהוּא and recognition formula"
+},
+"setting": "Addressed to Ezekiel, anticipating news of Jerusalem's fall",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "and they will know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Ezek.33.21",
+"type": "fulfillment",
+"note": "הַפָּלִיט comes and Ezekiel's mouth is opened: וַיִּפָּתַח פִּי וְלֹא נֶאֱלַמְתִּי עוֹד",
+"to": [
+"Ezek.33.21a"
+]
+},
+{
+"ref": "Ezek.3.26",
+"type": "callback",
+"note": "muteness וְנֶאֱלַמְתָּ",
+"to": [
+"Ezek.3.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּלִיט",
+"gloss": "fugitive"
+},
+{
+"lemma": "אָלַם",
+"gloss": "to be mute"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Ezek.25.1a",
+"ref": "Ezek.25.1",
+"end": "Ezek.25.5",
+"heb": "שִׂים פָּנֶיךָ אֶל־בְּנֵי עַמּוֹן … יַעַן אָמְרֵךְ הֶאָח אֶל־מִקְדָּשִׁי כִי־נִחָל … לָכֵן הִנְנִי נֹתְנָךְ לִבְנֵי־קֶדֶם לְמוֹרָשָׁה … וְנָתַתִּי אֶת־רַבָּה לִנְוֵה גְמַלִּים … וִידַעְתֶּם כִּי־אֲנִי יְהוָה",
+"gloss": "Set your face toward the sons of Ammon … because you said 'Aha!' over my sanctuary when it was profaned … therefore behold, I am giving you to the sons of the east as a possession … and I will make Rabbah a pasture for camels … and you shall know that I am YHWH",
+"claim": "YHWH declares that because Ammon exulted over His profaned sanctuary, the desolated land of Israel and Judah's exile, He will give Ammon to the people of the east and make Rabbah a pasture for camels, so that they know He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the sons of Ammon, via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Ammon",
+"ref": "Ezek.25.3",
+"note": "said 'Aha!' over the profaned sanctuary and Judah's exile"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "commission to prophesy + messenger formula with יַעַן … לָכֵן structure and recognition formula"
+},
+"setting": "Oracles against the nations (undated within ch. 25), word of YHWH to Ezekiel",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן אָמְרֵךְ הֶאָח",
+"gloss": "because you said 'Aha!'",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וִידַעְתֶּם כִּי־אֲנִי יְהוָה",
+"gloss": "and you/they shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Rabbah (Rabbath-Ammon, Amman Citadel); Ammonite history in the 6th century BCE",
+"keyTerms": [
+{
+"lemma": "עַמּוֹן",
+"gloss": "Ammon"
+},
+{
+"lemma": "הֶאָח",
+"gloss": "aha!"
+},
+{
+"lemma": "מוֹרָשָׁה",
+"gloss": "possession"
+}
+]
+},
+{
+"id": "Ezek.25.6a",
+"ref": "Ezek.25.6",
+"end": "Ezek.25.7",
+"heb": "יַעַן מַחְאֲךָ יָד וְרַקְעֲךָ בְּרָגֶל וַתִּשְׂמַח בְּכָל־שָׁאטְךָ בְּנֶפֶשׁ אֶל־אַדְמַת יִשְׂרָאֵל לָכֵן הִנְנִי נָטִיתִי אֶת־יָדִי עָלֶיךָ … וְיָדַעְתָּ כִּי־אֲנִי יְהוָה",
+"gloss": "Because you clapped the hand and stamped the foot and rejoiced with all your contempt in soul against the land of Israel, therefore behold, I have stretched out my hand against you … and you shall know that I am YHWH",
+"claim": "YHWH declares that because Ammon clapped and rejoiced with contempt over the land of Israel, He will stretch out His hand against it, make it plunder for the nations and destroy it, so that it knows He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Ammon",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Ammon",
+"ref": "Ezek.25.6",
+"note": "rejoiced with contempt against the land of Israel"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with יַעַן … לָכֵן and recognition formula"
+},
+"setting": "Oracles against the nations (undated within ch. 25), word of YHWH to Ezekiel",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן מַחְאֲךָ יָד",
+"gloss": "because you clapped the hand",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וְיָדַעְתָּ כִּי־אֲנִי יְהוָה",
+"gloss": "and you/they shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"divergence": "Ketiv לבג (qere לְבַז, 'for plunder') noted in the Masoretic text (unverified).",
+"keyTerms": [
+{
+"lemma": "שְׁאָט",
+"gloss": "contempt"
+},
+{
+"lemma": "שָׂמַח",
+"gloss": "to rejoice"
+},
+{
+"lemma": "שָׁמַד",
+"gloss": "to destroy"
+}
+]
+},
+{
+"id": "Ezek.25.8a",
+"ref": "Ezek.25.8",
+"end": "Ezek.25.11",
+"heb": "יַעַן אֲמֹר מוֹאָב וְשֵׂעִיר הִנֵּה כְּכָל־הַגּוֹיִם בֵּית יְהוּדָה … בֵּית הַיְשִׁימֹת בַּעַל מְעוֹן וקריתמה … לְמַעַן לֹא־תִזָּכֵר בְּנֵי־עַמּוֹן בַּגּוֹיִם וּבְמוֹאָב אֶעֱשֶׂה שְׁפָטִים וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "Because Moab and Seir said, 'Behold, the house of Judah is like all the nations' … Beth-jeshimoth, Baal-meon and Kiriathaim … so that the sons of Ammon may not be remembered among the nations; and on Moab I will execute judgments, and they shall know that I am YHWH",
+"claim": "YHWH declares that because Moab and Seir said Judah is like all the nations, He will open Moab's flank from its frontier cities to the people of the east along with Ammon, so that Ammon is not remembered among the nations, and execute judgments on Moab so that they know He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Moab (and Seir), via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Moab and Seir",
+"ref": "Ezek.25.8",
+"note": "said Judah is like all the nations"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with יַעַן … לָכֵן, לְמַעַן clause and recognition formula"
+},
+"setting": "Oracles against the nations (undated within ch. 25), word of YHWH to Ezekiel",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן אֲמֹר מוֹאָב",
+"gloss": "because Moab said",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "lemaan",
+"heb": "לְמַעַן לֹא־תִזָּכֵר בְּנֵי־עַמּוֹן בַּגּוֹיִם",
+"gloss": "so that the sons of Ammon not be remembered among the nations",
+"class": "negative_purpose",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "and you/they shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"divergence": "Ketiv וקריתמה (qere וְקִרְיָתָיְמָה) noted in the Masoretic text (unverified).",
+"metaCandidate": "Mesha Stele (Baal-meon, Kiriathaim as Moabite towns)",
+"ambiguity": "The clause 'the sons of Ammon' in v.10 attaches the Moab oracle back to Ammon; the referent of 'it' (וּנְתַתִּיהָ) is left open between Moab and Ammon.",
+"keyTerms": [
+{
+"lemma": "מוֹאָב",
+"gloss": "Moab"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "שְׁפָטִים",
+"gloss": "judgments"
+}
+]
+},
+{
+"id": "Ezek.25.12a",
+"ref": "Ezek.25.12",
+"end": "Ezek.25.14",
+"heb": "יַעַן עֲשׂוֹת אֱדוֹם בִּנְקֹם נָקָם לְבֵית יְהוּדָה … וְנָתַתִּי אֶת־נִקְמָתִי בֶּאֱדוֹם בְּיַד עַמִּי יִשְׂרָאֵל … וְיָדְעוּ אֶת־נִקְמָתִי",
+"gloss": "Because Edom acted by taking vengeance on the house of Judah … I will lay my vengeance on Edom by the hand of my people Israel … and they shall know my vengeance",
+"claim": "YHWH declares that because Edom took vengeance on Judah and incurred guilt, He will cut off man and beast from Edom from Teman to Dedan and lay His vengeance on Edom by the hand of His people Israel, so that they know His vengeance.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Edom, via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Edom",
+"ref": "Ezek.25.12",
+"note": "acted vengefully against Judah and became guilty"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with יַעַן … לָכֵן and נְאֻם formula"
+},
+"setting": "Oracles against the nations (undated within ch. 25), word of YHWH to Ezekiel",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן עֲשׂוֹת אֱדוֹם בִּנְקֹם נָקָם",
+"gloss": "because Edom acted in vengeance",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Edomite expansion into southern Judah in the 6th century BCE (Arad and Horvat Uza ostraca); Teman and Dedan",
+"keyTerms": [
+{
+"lemma": "נָקָם",
+"gloss": "vengeance"
+},
+{
+"lemma": "אָשַׁם",
+"gloss": "to be guilty"
+},
+{
+"lemma": "אֱדוֹם",
+"gloss": "Edom"
+}
+]
+},
+{
+"id": "Ezek.25.15a",
+"ref": "Ezek.25.15",
+"end": "Ezek.25.17",
+"heb": "יַעַן עֲשׂוֹת פְּלִשְׁתִּים בִּנְקָמָה … לְמַשְׁחִית אֵיבַת עוֹלָם … וְהִכְרַתִּי אֶת־כְּרֵתִים … וְיָדְעוּ כִּי־אֲנִי יְהוָה בְּתִתִּי אֶת־נִקְמָתִי בָּם",
+"gloss": "Because the Philistines acted in vengeance … to destroy with everlasting enmity … and I will cut off the Cherethites … and they shall know that I am YHWH when I lay my vengeance on them",
+"claim": "YHWH declares that because the Philistines took vengeance with contempt and perpetual enmity, He will stretch His hand against them, cut off the Cherethites and the remnant of the seacoast, and execute great vengeance so that they know He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "the Philistines, via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the Philistines",
+"ref": "Ezek.25.15",
+"note": "took vengeance with contempt and everlasting enmity"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "messenger formula with יַעַן … לָכֵן and recognition formula"
+},
+"setting": "Oracles against the nations (undated within ch. 25), word of YHWH to Ezekiel",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן עֲשׂוֹת פְּלִשְׁתִּים בִּנְקָמָה",
+"gloss": "because the Philistines acted in vengeance",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "and you/they shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Babylonian destruction of Philistine cities (Ashkelon, Ekron) c. 604 BCE",
+"keyTerms": [
+{
+"lemma": "פְּלִשְׁתִּים",
+"gloss": "Philistines"
+},
+{
+"lemma": "כְּרֵתִים",
+"gloss": "Cherethites"
+},
+{
+"lemma": "אֵיבָה",
+"gloss": "enmity"
+}
+]
+},
+{
+"id": "Ezek.26.1a",
+"ref": "Ezek.26.1",
+"end": "Ezek.26.6",
+"heb": "בְּעַשְׁתֵּי־עֶשְׂרֵה שָׁנָה בְּאֶחָד לַחֹדֶשׁ … יַעַן אֲשֶׁר־אָמְרָה צֹּר עַל־יְרוּשָׁלִַם הֶאָח נִשְׁבְּרָה דַּלְתוֹת הָעַמִּים … הִנְנִי עָלַיִךְ צֹר … כִּי אֲנִי דִבַּרְתִּי … וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "In the eleventh year, on the first of the month … because Tyre said over Jerusalem, 'Aha! the doors of the peoples are broken' … behold, I am against you, Tyre … for I have spoken … and they shall know that I am YHWH",
+"claim": "YHWH declares that because Tyre gloated over Jerusalem's fall expecting to be filled, He will bring many nations against Tyre like the sea's waves, scrape her to bare rock as a place for spreading nets, for He has spoken, and her daughters on the mainland will be slain so that they know He is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Tyre, via Ezekiel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Tyre",
+"ref": "Ezek.26.2",
+"note": "gloated 'Aha!' over Jerusalem's ruin to profit from it"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "date + word-event formula; יַעַן … לָכֵן oracle with recognition formula"
+},
+"setting": "Eleventh year, first of the month (month not stated); oracle against Tyre",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן אֲשֶׁר־אָמְרָה צֹּר",
+"gloss": "because Tyre said",
+"class": "causal",
+"who": "YHWH"
+},
+{
+"marker": "other",
+"heb": "וְיָדְעוּ כִּי־אֲנִי יְהוָה",
+"gloss": "and you/they shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"ambiguity": "The month of the date formula is not stated in the text.",
+"keyTerms": [
+{
+"lemma": "צֹר",
+"gloss": "Tyre"
+},
+{
+"lemma": "צְחִיחַ סֶלַע",
+"gloss": "bare rock"
+},
+{
+"lemma": "חֵרֶם",
+"gloss": "fishing net"
+}
+]
+},
+{
+"id": "Ezek.26.7a",
+"ref": "Ezek.26.7",
+"end": "Ezek.26.14",
+"heb": "הִנְנִי מֵבִיא אֶל־צֹר נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל מִצָּפוֹן מֶלֶךְ מְלָכִים … וּנְתַתִּיךְ לִצְחִיחַ סֶלַע מִשְׁטַח חֲרָמִים תִּהְיֶה לֹא תִבָּנֶה עוֹד כִּי אֲנִי יְהוָה דִּבַּרְתִּי",
+"gloss": "Behold, I am bringing against Tyre Nebuchadrezzar king of Babylon from the north, king of kings … and I will make you a bare rock; a place for spreading nets you shall be; you shall not be built again, for I YHWH have spoken",
+"claim": "YHWH declares that He will bring Nebuchadrezzar, king of kings, against Tyre with siege works; he will slay her people, break her walls, plunder her wealth and cast her stones into the water, and He will silence her songs and make her a bare rock never rebuilt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Tyre",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "כִּי כֹה אָמַר messenger formula; self-identification formula אֲנִי יְהוָה דִּבַּרְתִּי closes"
+},
+"setting": "Eleventh year, first of the month (month not stated); oracle against Tyre",
+"priority": {
+"kind": "ranking",
+"heb": "מֶלֶךְ מְלָכִים",
+"note": "Nebuchadrezzar is titled king over kings"
+},
+"links": [
+{
+"ref": "Ezek.29.18",
+"type": "back_reference",
+"note": "Ezek 29.18 returns to נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל and his labour against צֹר",
+"to": [
+"Ezek.29.17a"
+]
+}
+],
+"metaCandidate": "Nebuchadnezzar's siege of Tyre (Josephus, Against Apion 1.156 citing Phoenician records; Babylonian administrative texts from Tyre)",
+"keyTerms": [
+{
+"lemma": "נְבוּכַדְרֶאצַּר",
+"gloss": "Nebuchadrezzar"
+},
+{
+"lemma": "מֶלֶךְ מְלָכִים",
+"gloss": "king of kings"
+},
+{
+"lemma": "דָּיֵק",
+"gloss": "siege wall"
+}
+]
+},
+{
+"id": "Ezek.26.15a",
+"ref": "Ezek.26.15",
+"end": "Ezek.26.18",
+"heb": "הֲלֹא מִקּוֹל מַפַּלְתֵּךְ … יִרְעֲשׁוּ הָאִיִּים … וְנָשְׂאוּ עָלַיִךְ קִינָה … אֵיךְ אָבַדְתְּ נוֹשֶׁבֶת מִיַּמִּים הָעִיר הַהֻלָּלָה אֲשֶׁר הָיְתָה חֲזָקָה בַיָּם",
+"gloss": "Will not the coastlands shake at the sound of your fall … and they will raise a lament over you: How you have perished, inhabited from the seas, the praised city that was strong in the sea",
+"claim": "YHWH declares that the coastlands will shake at Tyre's fall, the princes of the sea will descend from their thrones in trembling, and they will lament the renowned city once strong on the sea.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Ezekiel"
+},
+"addressee": "Tyre",
+"evaluations": [
+{
+"evaluator": "princes of the sea",
+"of": "Tyre",
+"ref": "Ezek.26.17",
+"note": "the praised city, strong in the sea"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "oracle with embedded lament",
+"criterion": "messenger formula; quoted קִינָה with אֵיךְ opening"
+},
+"setting": "Eleventh year, first of the month (month not stated); oracle against Tyre",
+"keyTerms": [
+{
+"lemma": "קִינָה",
+"gloss": "lament"
+},
+{
+"lemma": "אִי",
+"gloss": "coastland"
+},
+{
+"lemma": "הָלַל",
+"gloss": "to praise"
+}
+]
+}
+]

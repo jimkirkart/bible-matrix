@@ -1,0 +1,240 @@
+{
+ "unit": "Isa-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Isa.1.5a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field recorded a comparison of 'כְּמַהְפֵּכַת זָרִים' (1:7) with the formula 'כְּמַהְפֵּכַת סְדֹם', which is a conjecture, not a reading attested in any witness. The difficulty of the wording is already recorded in the flag, so the divergence field is cleared."
+  },
+  {
+   "op": "set",
+   "id": "Isa.1.10a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לֵרָאוֹת פָּנָי",
+     "gloss": "to appear before me",
+     "class": "purpose",
+     "who": "the worshippers (within the temporal clause 'כִּי תָבֹאוּ', 'when you come')"
+    },
+    {
+     "marker": "other",
+     "heb": "יְדֵיכֶם דָּמִים מָלֵאוּ",
+     "gloss": "your hands are full of blood",
+     "class": "causal",
+     "who": "YHWH (stated ground for not hearing)"
+    }
+   ],
+   "reason": "In 1:12 'כִּי תָבֹאוּ' is temporal ('when you come'); only the infinitive 'לֵרָאוֹת פָּנָי' expresses purpose. The purpose entry now quotes the infinitive alone."
+  },
+  {
+   "op": "set",
+   "id": "Isa.2.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְנִשְׂגַּב יְהוָה לְבַדּוֹ' says that YHWH alone will be exalted; it is an exclusive statement with no comparative or superlative wording, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.2.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְנִשְׂגַּב יְהוָה לְבַדּוֹ' (2:17) is an exclusive statement with no comparative or superlative wording, so it is not a ranking under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.3.13a",
+   "field": "claim",
+   "value": "The prophet states that YHWH rises to contend and judge the peoples and enters into judgment with the elders and princes of his people; in YHWH's words they have burned the vineyard, keep the plunder of the poor in their houses, and crush his people and grind the faces of the poor.",
+   "reason": "The claim rendered 'בִּעַרְתֶּם' as 'devouring' while the gloss has 'burned'; the claim now agrees with the gloss. It also marks that the charge (3:14b-15) is YHWH's own speech, closed by 'נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת', within the prophet's third-person frame (3:13-14a)."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.3.13a",
+   "finding": "speaker typed god for 3.13-14a, which is the prophet's third-person narration",
+   "reason": "The entry's substance is the divine charge of 3:14b-15, closed by 'נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת'; the type god with Isaiah as mediator already records the prophet who frames and relays it, and the claim now names the frame. Re-typing the whole entry as prophet would misstate the larger part."
+  },
+  {
+   "op": "retype",
+   "id": "Isa.6.1a",
+   "ref": "Rev.4.8",
+   "type": "callback",
+   "reason": "The New Testament passage does not mark a quotation; it shares the threefold 'holy' with the Isaiah text. An unmarked verbal allusion is a callback, not a quotation."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.6.1a",
+   "ref": "Rev.4.8",
+   "note": "'קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת' (Isa 6:3) / 'Ἅγιος ἅγιος ἅγιος κύριος' (Rev 4:8)",
+   "reason": "The note quoted only the Greek; it now quotes the wording of both passages."
+  },
+  {
+   "op": "set",
+   "id": "Isa.6.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "The threefold 'קָדוֹשׁ' is repetition for intensity; the entry's own note says the text sets no object of comparison. Intensifiers are not rankings under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.7.14a",
+   "field": "flag",
+   "value": {
+    "reason": "7:17 'אֵת מֶלֶךְ אַשּׁוּר' stands loosely at the end of the sentence; its syntactic connection to the clause is uncertain."
+   },
+   "reason": "The former flag imported a redactional suggestion (an explanatory addition), which belongs to no reading of the text; the flag now records only the syntactic difficulty."
+  },
+  {
+   "op": "set",
+   "id": "Isa.8.11a",
+   "field": "ambiguity",
+   "value": "The referent of 'קֶשֶׁר' (8:12, 'conspiracy') is not specified.",
+   "reason": "The ambiguity cited an unnamed 'alternative reading' of 'קֶשֶׁר' without a source; that remark is removed and only what the text leaves open remains."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.8.23a",
+   "ref": "Judg.7.25",
+   "note": "'כְּיוֹם מִדְיָן' (Isa 9:3) / 'שְׁנֵי־שָׂרֵי מִדְיָן' and 'וַיִּרְדְּפוּ אֶל־מִדְיָן' (Judg 7:25); shared name מִדְיָן",
+   "reason": "Judg 7:25 does not contain 'כְּיוֹם מִדְיָן'; only the name Midian is shared. The note now quotes each passage as it stands."
+  },
+  {
+   "op": "set",
+   "id": "Isa.8.23a",
+   "field": "claim",
+   "value": "The prophet states that there is no gloom for her who was in distress: as at the former time he treated lightly the land of Zebulun and of Naphtali, so at the latter he 'made heavy' (הִכְבִּיד, either honoured or afflicted heavily) the way of the sea, beyond the Jordan, Galilee of the nations; that the people walking in darkness have seen a great light; and, addressing God, that He has multiplied joy and shattered the oppressor's yoke as on the day of Midian, with the boots and garments of battle burned.",
+   "reason": "The former claim resolved 'הִכְבִּיד' as 'honoured', whereas the verb may also mean afflicted heavily; the flag already records the difficulty, and the claim now keeps both senses open."
+  },
+  {
+   "op": "set",
+   "id": "Isa.9.7a",
+   "field": "divergence",
+   "value": null,
+   "reason": "'צָרָיו' for 'צָרֵי רְצִין' (9:10) is a conjecture, not a reading of any witness. The awkwardness of the transmitted wording is already recorded in the flag."
+  },
+  {
+   "op": "set",
+   "id": "Isa.10.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Assyria",
+     "ref": "Isa.10.5",
+     "note": "rod of my anger, staff of my fury"
+    },
+    {
+     "evaluator": "God",
+     "of": "Assyria",
+     "ref": "Isa.10.7",
+     "note": "intends destruction beyond its commission"
+    },
+    {
+     "evaluator": "God",
+     "of": "the godless nation (not named in 10.6)",
+     "ref": "Isa.10.6",
+     "note": "a godless nation, people of my wrath"
+    }
+   ],
+   "reason": "The evaluation named the 'godless nation' as Judah/Jerusalem, although 10:6 does not name it and the entry's own ambiguity says so."
+  },
+  {
+   "op": "set",
+   "id": "Isa.10.12a",
+   "field": "claim",
+   "value": "YHWH declares through the prophet that when the Lord has finished all his work on Mount Zion and in Jerusalem, He will punish the fruit of the king of Assyria's arrogant heart, because the king claimed his conquests by his own strength and wisdom; the closing questions liken him to an axe boasting over the one who hews with it.",
+   "reason": "The claim opened 'The prophet announces', while the speaker is typed god and 10:12 has the divine first person 'אֶפְקֹד'. The claim now matches the speaker typing."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.10.20a",
+   "ref": "Gen.22.17",
+   "note": "'כְּחוֹל הַיָּם' (Isa 10:22) / 'וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם' (Gen 22:17); shared nouns חוֹל and יָם",
+   "reason": "The note quoted the Genesis wording as if it stood in Isaiah, which reads 'כְּחוֹל הַיָּם'. The note now quotes each passage."
+  },
+  {
+   "op": "retype",
+   "id": "Isa.11.1a",
+   "ref": "2Thess.2.8",
+   "type": "callback",
+   "reason": "The New Testament passage does not mark a quotation; it shares the image of slaying with the breath of the mouth with the Isaiah text. An unmarked verbal allusion is a callback, not a quotation."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.11.1a",
+   "ref": "2Thess.2.8",
+   "note": "'וּבְרוּחַ שְׂפָתָיו יָמִית רָשָׁע' (Isa 11:4) / 'τῷ πνεύματι τοῦ στόματος αὐτοῦ' (2 Thess 2:8)",
+   "reason": "The note now quotes both passages directly."
+  },
+  {
+   "op": "set",
+   "id": "Isa.11.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX addition of a seventh quality in 11:2 is reported from memory; unverified."
+   },
+   "reason": "The divergence field marks its report unverified, but no flag was set, unlike other entries in the unit."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.12.1a",
+   "finding": "Isa.12.1 ENG reads 'though Thou was angry'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.13.6a",
+   "ref": "Joel.1.15",
+   "note": "'כִּי קָרוֹב יוֹם יְהוָה כְּשֹׁד מִשַּׁדַּי יָבוֹא' (Isa 13:6) / 'כִּי קָרוֹב יוֹם יְהוָה וּכְשֹׁד מִשַׁדַּי יָבוֹא' (Joel 1:15)",
+   "reason": "The note quoted 'וּכְשֹׁד מִשַּׁדַּי' as shared wording; Isaiah reads 'כְּשֹׁד מִשַּׁדַּי' and Joel 'וּכְשֹׁד מִשַׁדַּי'. The note now quotes each verse as printed."
+  },
+  {
+   "op": "retype",
+   "id": "Isa.13.9a",
+   "ref": "Matt.24.29",
+   "type": "callback",
+   "reason": "The New Testament passage does not mark a quotation; it shares the darkening of the sun and the failing of the stars with the Isaiah text. An unmarked verbal allusion is a callback, not a quotation."
+  },
+  {
+   "op": "retype",
+   "id": "Isa.13.9a",
+   "ref": "Mark.13.24",
+   "type": "callback",
+   "reason": "The New Testament passage does not mark a quotation; it shares the darkening of the sun with the Isaiah text. An unmarked verbal allusion is a callback, not a quotation."
+  },
+  {
+   "op": "retype",
+   "id": "Isa.14.12a",
+   "ref": "Luke.10.15",
+   "type": "callback",
+   "reason": "The New Testament passage does not mark a quotation; it shares the descent from heaven to the underworld with the Isaiah text. An unmarked verbal allusion is a callback, not a quotation."
+  },
+  {
+   "op": "set",
+   "id": "Isa.14.28a",
+   "field": "claim",
+   "value": "The narrator dates this burden to the year of Ahaz's death; the oracle warns Philistia not to rejoice that the rod that struck it is broken, for from the root of the snake a viper will come out and its fruit will be a flying seraph; the poor will graze safely while YHWH kills Philistia's root by famine; smoke comes from the north; and the answer to the nation's messengers is that YHWH has founded Zion and in her the afflicted of his people find refuge.",
+   "reason": "The former claim spoke of 'a worse serpent'; 14:29 says only 'מִשֹּׁרֶשׁ נָחָשׁ יֵצֵא צֶפַע', with no comparative. The comparison was supplied."
+  },
+  {
+   "op": "set",
+   "id": "Isa.15.5a",
+   "field": "claim",
+   "value": "The speaker states that his heart cries out for Moab, whose fugitives flee to Zoar and go up weeping by Luhith and Horonaim; the waters of Nimrim are desolate; they carry their wealth over the Brook of the Willows; the waters of Dimon are full of blood; and the speaker, now in the first person, will set yet more on Dimon, a lion on Moab's survivors.",
+   "reason": "The former claim named YHWH as the one who brings the disaster of 15:9, while the entry's own ambiguity records that the first person 'אָשִׁית' follows without any formula naming the speaker."
+  },
+  {
+   "op": "set",
+   "id": "Isa.15.5a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading 'דיבון' in 15:9 attributed to 1QIsa^a and the Vulgate is reported from memory; unverified."
+   },
+   "reason": "The divergence field marks its report unverified, but no flag was set."
+  }
+ ],
+ "unitemised": []
+}

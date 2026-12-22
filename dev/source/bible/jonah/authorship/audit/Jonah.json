@@ -1,0 +1,35 @@
+{
+ "book": "Jonah",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Jonah 2:1-9 (MT 2:2-10). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony",
+   "problem": "Luke 11:29-32 and Matt 16:4 are cited in function_in_corpus and books_json but are not entered under canonical_testimony.",
+   "evidence": "Record fields.",
+   "proposed_fix": "Add both entries with links."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Origen's list of the twenty-two books as quoted by Eusebius (EH 6.25) omits the Twelve, although the count requires them; this is commonly regarded as an accidental omission (auditor's knowledge, not re-fetched). It is a known feature of a major witness for the Twelve and is not recorded.",
+   "evidence": "Shared witness list (Baba Bathra, Josephus, Melito, Qumran, Seder Olam, Jerome).",
+   "proposed_fix": "Add Origen (EH 6.25) as a tier-4 witness with the omission stated and the explanation labelled as scholarly inference."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[2Esd 1:39-40].states",
+   "problem": "The quotation begins at 'Hosea', omitting that the list of leaders opens with 'Abraham, Isaac, and Jacob' (1:39).",
+   "evidence": "Local 2Esd.json 1.39: 'Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas'.",
+   "proposed_fix": "Write: \"Lists as leaders 'Abraham, Isaac and Jacob' and then 'Hosea and Amos and Micah ... and Malachi, who is also called the messenger of the Lord'.\""
+  }
+ ],
+ "verdict": "sound with corrections"
+}

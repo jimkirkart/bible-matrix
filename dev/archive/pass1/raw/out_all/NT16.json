@@ -1,0 +1,4961 @@
+[
+ {
+  "id": "Acts.16.1a",
+  "ref": "Acts.16.1",
+  "end": "Acts.16.3",
+  "heb": "μαθητής τις ἦν ἐκεῖ ὀνόματι Τιμόθεος, υἱὸς ⸀γυναικὸς Ἰουδαίας πιστῆς, πατρὸς δὲ Ἕλληνος … περιέτεμεν αὐτὸν διὰ τοὺς Ἰουδαίους",
+  "gloss": "a certain disciple was there named Timothy, son of a believing Jewish woman but of a Greek father … he circumcised him because of the Jews",
+  "claim": "The narrator states that at Lystra Paul found Timothy, a disciple with a believing Jewish mother and a Greek father, well attested by the brothers of Lystra and Iconium, and that Paul circumcised him because of the Jews in those places, who all knew his father was Greek.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "the brothers in Lystra and Iconium",
+    "of": "Timothy",
+    "ref": "Acts.16.2",
+    "note": "ἐμαρτυρεῖτο: he was well attested by them"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "circumcision",
+   "discipleship",
+   "kinship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "περιτέμνω",
+    "gloss": "circumcise"
+   },
+   {
+    "lemma": "μαθητής",
+    "gloss": "disciple"
+   },
+   {
+    "lemma": "μαρτυρέω",
+    "gloss": "attest"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Derbe and Lystra, start of Paul's second journey; Jews of the region know Timothy's parentage.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.4a",
+  "ref": "Acts.16.4",
+  "end": "Acts.16.5",
+  "heb": "παρεδίδοσαν αὐτοῖς φυλάσσειν τὰ δόγματα τὰ κεκριμένα ὑπὸ τῶν ἀποστόλων ⸀καὶ πρεσβυτέρων … αἱ μὲν οὖν ἐκκλησίαι ἐστερεοῦντο τῇ πίστει",
+  "gloss": "they delivered to them to keep the decrees decided by the apostles and elders … so the churches were strengthened in the faith",
+  "claim": "The narrator states that as they passed through the cities they delivered the decrees decided by the apostles and elders in Jerusalem to be kept, and that the churches were strengthened in faith and increased in number daily.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "decree",
+   "church",
+   "faith"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόγμα",
+    "gloss": "decree"
+   },
+   {
+    "lemma": "κρίνω",
+    "gloss": "decide"
+   },
+   {
+    "lemma": "στερεόω",
+    "gloss": "strengthen"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Cities of the earlier mission (Derbe, Lystra, Iconium).",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.15.29",
+    "type": "back_reference",
+    "note": "the decisions 'κεκριμένα ὑπὸ τῶν ἀποστόλων καὶ πρεσβυτέρων' refer back to the Jerusalem letter (cf. ἔδοξεν, κρίνω Acts.15.19)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.6a",
+  "ref": "Acts.16.6",
+  "end": "Acts.16.8",
+  "heb": "κωλυθέντες ὑπὸ τοῦ ἁγίου πνεύματος λαλῆσαι τὸν λόγον ἐν τῇ Ἀσίᾳ … οὐκ εἴασεν αὐτοὺς τὸ πνεῦμα ⸀Ἰησοῦ",
+  "gloss": "having been prevented by the Holy Spirit from speaking the word in Asia … the Spirit of Jesus did not permit them",
+  "claim": "The narrator states that the Holy Spirit prevented them from speaking the word in Asia and that the Spirit of Jesus did not permit them to enter Bithynia, so they passed by Mysia down to Troas.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "spirit",
+   "journey",
+   "guidance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κωλύω",
+    "gloss": "prevent"
+   },
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "Spirit"
+   },
+   {
+    "lemma": "ἐάω",
+    "gloss": "permit"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Phrygia and Galatian region, Mysia, Troas.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "16.7 'τὸ πνεῦμα Ἰησοῦ': SBL text; the Byzantine tradition reads 'τὸ πνεῦμα' without Ἰησοῦ (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.9a",
+  "ref": "Acts.16.9",
+  "end": "Acts.16.10",
+  "heb": "Διαβὰς εἰς Μακεδονίαν βοήθησον ἡμῖν … συμβιβάζοντες ὅτι προσκέκληται ἡμᾶς ὁ ⸀θεὸς εὐαγγελίσασθαι αὐτούς",
+  "gloss": "Cross over into Macedonia and help us … concluding that God had called us to proclaim the good news to them",
+  "claim": "The narrator states that a vision appeared to Paul by night of a Macedonian man urging 'Cross into Macedonia and help us', and that 'we' sought at once to go, concluding that God had called them to evangelize there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "vision",
+   "calling",
+   "gospel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὅραμα",
+    "gloss": "vision"
+   },
+   {
+    "lemma": "προσκαλέομαι",
+    "gloss": "call"
+   },
+   {
+    "lemma": "εὐαγγελίζομαι",
+    "gloss": "proclaim good news"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+  },
+  "setting": "Troas, by night; first 'we' narration in the unit.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The conclusion that God called them is presented as the travellers' inference (συμβιβάζοντες), not as a direct divine statement.",
+  "flag": null
+ },
+ {
+  "id": "Acts.16.11a",
+  "ref": "Acts.16.11",
+  "end": "Acts.16.12",
+  "heb": "εἰς Φιλίππους, ἥτις ἐστὶν ⸂πρώτη τῆς μερίδος⸃ Μακεδονίας πόλις, κολωνία",
+  "gloss": "to Philippi, which is a first city of the district of Macedonia, a colony",
+  "claim": "The narrator states that 'we' sailed from Troas via Samothrace and Neapolis to Philippi, a leading city of the district of Macedonia and a colony, and stayed some days.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "city"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κολωνία",
+    "gloss": "colony"
+   },
+   {
+    "lemma": "μερίς",
+    "gloss": "district"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Sea crossing Troas to Neapolis; Philippi.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "πρώτη τῆς μερίδος",
+   "note": "Philippi ranked 'first' among the cities of its district of Macedonia"
+  },
+  "links": [],
+  "divergence": "16.12 'πρώτη τῆς μερίδος': manuscripts vary (πρώτη μερίδος, πρώτης μερίδος conj.) (unverified).",
+  "metaCandidate": "Roman colony status of Philippi (Colonia Iulia Augusta Philippensis; inscriptions, coinage); districts of Macedonia",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.13a",
+  "ref": "Acts.16.13",
+  "end": "Acts.16.15",
+  "heb": "ἧς ὁ κύριος διήνοιξεν τὴν καρδίαν προσέχειν τοῖς λαλουμένοις … Εἰ κεκρίκατέ με πιστὴν τῷ κυρίῳ εἶναι, εἰσελθόντες εἰς τὸν οἶκόν μου ⸀μένετε",
+  "gloss": "whose heart the Lord opened to attend to the things spoken … If you have judged me to be faithful to the Lord, come into my house and stay",
+  "claim": "The narrator states that on the sabbath by the river at a place of prayer they spoke to women; Lydia, a purple-seller from Thyatira who worshipped God, heard, the Lord opened her heart, she and her household were baptized, and she urged them to stay in her house.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Lydia",
+    "ref": "Acts.16.14",
+    "note": "σεβομένη τὸν θεόν: a worshipper of God"
+   },
+   {
+    "evaluator": "Lydia",
+    "of": "herself",
+    "ref": "Acts.16.15",
+    "note": "asks them to stay if they judged her 'faithful to the Lord'"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "baptism",
+   "household",
+   "hospitality"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διανοίγω",
+    "gloss": "open"
+   },
+   {
+    "lemma": "καρδία",
+    "gloss": "heart"
+   },
+   {
+    "lemma": "σέβομαι",
+    "gloss": "worship"
+   },
+   {
+    "lemma": "πιστός",
+    "gloss": "faithful"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Philippi, sabbath, outside the gate by a river.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "16.13 'πύλης' (SBL) vs 'πόλεως' in the Byzantine tradition (unverified).",
+  "metaCandidate": "Thyatira purple-dyers' guild inscriptions",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.16a",
+  "ref": "Acts.16.16",
+  "end": "Acts.16.18",
+  "heb": "Οὗτοι οἱ ἄνθρωποι δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου εἰσίν, οἵτινες καταγγέλλουσιν ⸀ὑμῖν ὁδὸν σωτηρίας … Παραγγέλλω σοι ⸀ἐν ὀνόματι Ἰησοῦ Χριστοῦ ἐξελθεῖν ἀπ’ αὐτῆς",
+  "gloss": "These men are slaves of the Most High God, who proclaim to you a way of salvation … I command you in the name of Jesus Christ to come out of her",
+  "claim": "The narrator states that a slave girl with a python spirit, who earned her owners much by divining, followed them for many days crying that these men were slaves of the Most High God proclaiming a way of salvation; Paul, annoyed, commanded the spirit in the name of Jesus Christ to come out, and it came out that hour.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "the slave girl (with python spirit)",
+    "of": "Paul and companions",
+    "ref": "Acts.16.17",
+    "note": "δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου: slaves of the Most High God"
+   }
+  ],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "spirit",
+   "divination",
+   "exorcism",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πύθων",
+    "gloss": "python (spirit)"
+   },
+   {
+    "lemma": "μαντεύομαι",
+    "gloss": "divine"
+   },
+   {
+    "lemma": "ὕψιστος",
+    "gloss": "Most High"
+   },
+   {
+    "lemma": "σωτηρία",
+    "gloss": "salvation"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Philippi, on the way to the place of prayer.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "16.17 'ὑμῖν' (SBL) vs 'ἡμῖν' in many manuscripts (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.19a",
+  "ref": "Acts.16.19",
+  "end": "Acts.16.21",
+  "heb": "Οὗτοι οἱ ἄνθρωποι ἐκταράσσουσιν ἡμῶν τὴν πόλιν Ἰουδαῖοι ὑπάρχοντες, καὶ καταγγέλλουσιν ἔθη ἃ οὐκ ἔξεστιν ἡμῖν παραδέχεσθαι οὐδὲ ποιεῖν Ῥωμαίοις οὖσιν",
+  "gloss": "These men are throwing our city into confusion, being Jews, and they proclaim customs which it is not lawful for us to accept or do, being Romans",
+  "claim": "The narrator states that the owners, seeing their hope of gain gone, dragged Paul and Silas to the rulers; the owners tell the magistrates that these Jews disturb the city and proclaim customs unlawful for Romans to accept or practise.",
+  "speaker": {
+   "type": "human",
+   "name": "the slave girl's owners",
+   "mediator": null
+  },
+  "addressee": "the magistrates (στρατηγοί) of Philippi",
+  "evaluations": [
+   {
+    "evaluator": "the owners",
+    "of": "Paul and Silas",
+    "ref": "Acts.16.20",
+    "note": "disturbers of the city, Jews proclaiming customs unlawful for Romans"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the owners",
+    "ref": "Acts.16.19",
+    "note": "motive stated as loss of the hope of their gain"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "accusation",
+   "custom",
+   "citizenship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔθος",
+    "gloss": "custom"
+   },
+   {
+    "lemma": "ἐκταράσσω",
+    "gloss": "throw into confusion"
+   },
+   {
+    "lemma": "ἔξεστιν",
+    "gloss": "it is lawful"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Philippi, the agora before the rulers.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman colonial magistrates (duoviri called στρατηγοί); Roman restrictions on foreign cults",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.22a",
+  "ref": "Acts.16.22",
+  "end": "Acts.16.24",
+  "heb": "οἱ στρατηγοὶ περιρήξαντες αὐτῶν τὰ ἱμάτια ἐκέλευον ῥαβδίζειν … ἔβαλεν αὐτοὺς εἰς τὴν ἐσωτέραν φυλακὴν καὶ τοὺς πόδας ⸂ἠσφαλίσατο αὐτῶν⸃ εἰς τὸ ξύλον",
+  "gloss": "the magistrates, tearing off their garments, ordered them beaten with rods … he threw them into the inner prison and fastened their feet in the stocks",
+  "claim": "The narrator states that the crowd joined the attack, the magistrates had Paul and Silas stripped and beaten with rods and imprisoned, and the jailer put them in the inner prison with their feet in the stocks.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "prison",
+   "punishment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ῥαβδίζω",
+    "gloss": "beat with rods"
+   },
+   {
+    "lemma": "φυλακή",
+    "gloss": "prison"
+   },
+   {
+    "lemma": "ξύλον",
+    "gloss": "stocks"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Philippi.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman lictors' rods (cf. ῥαβδοῦχοι 16.35) and colonial punishment practice",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.25a",
+  "ref": "Acts.16.25",
+  "end": "Acts.16.28",
+  "heb": "Παῦλος καὶ Σιλᾶς προσευχόμενοι ὕμνουν τὸν θεόν … σεισμὸς ἐγένετο μέγας … Μηδὲν πράξῃς σεαυτῷ κακόν, ἅπαντες γάρ ἐσμεν ἐνθάδε",
+  "gloss": "Paul and Silas, praying, were singing hymns to God … a great earthquake occurred … Do yourself no harm, for we are all here",
+  "claim": "The narrator states that at midnight Paul and Silas prayed and sang hymns, a great earthquake shook the prison, all doors opened and all bonds were loosed; the jailer was about to kill himself, and Paul called out that all were still there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "prayer",
+   "hymn",
+   "earthquake",
+   "prison"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὑμνέω",
+    "gloss": "sing hymns"
+   },
+   {
+    "lemma": "σεισμός",
+    "gloss": "earthquake"
+   },
+   {
+    "lemma": "δεσμά",
+    "gloss": "bonds"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Philippi prison, midnight; prisoners listening.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.29a",
+  "ref": "Acts.16.29",
+  "end": "Acts.16.34",
+  "heb": "Κύριοι, τί με δεῖ ποιεῖν ἵνα σωθῶ; … Πίστευσον ἐπὶ τὸν κύριον ⸀Ἰησοῦν, καὶ σωθήσῃ σὺ καὶ ὁ οἶκός σου",
+  "gloss": "Sirs, what must I do so that I may be saved? … Believe on the Lord Jesus, and you will be saved, you and your household",
+  "claim": "The narrator states that the trembling jailer asked what he must do to be saved; Paul and Silas tell him to believe on the Lord Jesus and he and his household will be saved; they spoke the word to all his house, he washed their wounds, was baptized with all his own at once, and rejoiced with his household, having believed God.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul and Silas",
+   "mediator": null
+  },
+  "addressee": "the Philippian jailer and his household",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "salvation",
+   "faith",
+   "baptism",
+   "household"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σῴζω",
+    "gloss": "save"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   },
+   {
+    "lemma": "βαπτίζω",
+    "gloss": "baptize"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Philippi, the jailer's house, that night.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "τί με δεῖ ποιεῖν ἵνα σωθῶ",
+    "gloss": "what must I do so that I may be saved",
+    "class": "purpose",
+    "who": "the jailer"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.35a",
+  "ref": "Acts.16.35",
+  "end": "Acts.16.36",
+  "heb": "Ἀπέσταλκαν οἱ στρατηγοὶ ἵνα ἀπολυθῆτε· νῦν οὖν ἐξελθόντες πορεύεσθε ἐν εἰρήνῃ",
+  "gloss": "The magistrates have sent word that you be released; now therefore come out and go in peace",
+  "claim": "The narrator states that at day the magistrates sent the lictors with the order to release the men, and the jailer reported to Paul that the magistrates had sent that they be released.",
+  "speaker": {
+   "type": "human",
+   "name": "the jailer",
+   "mediator": null
+  },
+  "addressee": "Paul",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "release",
+   "prison"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀπολύω",
+    "gloss": "release"
+   },
+   {
+    "lemma": "ῥαβδοῦχος",
+    "gloss": "lictor"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Philippi, morning.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "Ἀπέσταλκαν οἱ στρατηγοὶ ἵνα ἀπολυθῆτε",
+    "gloss": "the magistrates have sent that you be released",
+    "class": "content",
+    "who": "the magistrates"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.16.37a",
+  "ref": "Acts.16.37",
+  "end": "Acts.16.40",
+  "heb": "Δείραντες ἡμᾶς δημοσίᾳ ἀκατακρίτους, ἀνθρώπους Ῥωμαίους ὑπάρχοντας, ἔβαλαν εἰς φυλακήν … ἐφοβήθησαν δὲ⸃ ἀκούσαντες ὅτι Ῥωμαῖοί εἰσιν",
+  "gloss": "Having beaten us publicly, uncondemned, men who are Romans, they threw us into prison … and they were afraid, hearing that they were Romans",
+  "claim": "Paul declares that they, Roman men, were beaten publicly without trial and imprisoned, and demands that the magistrates themselves escort them out; the narrator states that the magistrates were afraid on hearing they were Romans, came, appealed to them and asked them to leave, and that they visited Lydia, encouraged the brothers and departed.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the lictors, for the magistrates",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "citizenship",
+   "trial",
+   "punishment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Ῥωμαῖος",
+    "gloss": "Roman"
+   },
+   {
+    "lemma": "ἀκατάκριτος",
+    "gloss": "uncondemned"
+   },
+   {
+    "lemma": "φοβέομαι",
+    "gloss": "fear"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Philippi prison, morning.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman citizens' protection from beating without trial (Lex Porcia; Lex Julia de vi publica)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.1a",
+  "ref": "Acts.17.1",
+  "end": "Acts.17.4",
+  "heb": "διελέξατο αὐτοῖς ἀπὸ τῶν γραφῶν … ὅτι τὸν χριστὸν ἔδει παθεῖν καὶ ἀναστῆναι ἐκ νεκρῶν, καὶ ὅτι οὗτός ἐστιν ⸂ὁ χριστός, ὁ⸃ Ἰησοῦς ὃν ἐγὼ καταγγέλλω ὑμῖν",
+  "gloss": "he reasoned with them from the scriptures … that the Christ had to suffer and rise from the dead, and that this is the Christ, Jesus whom I proclaim to you",
+  "claim": "The narrator states that at Thessalonica, as was his custom, Paul reasoned in the synagogue on three sabbaths from the scriptures, opening and setting forth that the Christ had to suffer and rise from the dead and that Jesus whom he proclaimed is the Christ; some Jews, a great number of God-fearing Greeks and not a few leading women were persuaded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "scripture",
+   "messiah",
+   "resurrection",
+   "suffering"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "χριστός",
+    "gloss": "Christ"
+   },
+   {
+    "lemma": "δεῖ",
+    "gloss": "it is necessary"
+   },
+   {
+    "lemma": "πάσχω",
+    "gloss": "suffer"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Thessalonica synagogue, three sabbaths; audience Jews and God-fearing Greeks.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "γυναικῶν τε τῶν πρώτων",
+   "note": "superlative 'first' (leading) women: ranks these women by social standing in the city"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Which scriptures were used is not stated.",
+  "flag": null
+ },
+ {
+  "id": "Acts.17.5a",
+  "ref": "Acts.17.5",
+  "end": "Acts.17.9",
+  "heb": "Οἱ τὴν οἰκουμένην ἀναστατώσαντες οὗτοι καὶ ἐνθάδε πάρεισιν … ἀπέναντι τῶν δογμάτων Καίσαρος πράσσουσι, βασιλέα ⸂ἕτερον λέγοντες⸃ εἶναι Ἰησοῦν",
+  "gloss": "These who have upset the inhabited world have come here too … they act against the decrees of Caesar, saying that there is another king, Jesus",
+  "claim": "The narrator states that jealous Jews with wicked men of the marketplace set the city in uproar, attacked Jason's house, and dragged Jason and some brothers before the politarchs, crying that these men had upset the world and acted against Caesar's decrees saying Jesus is another king; the politarchs took security from Jason and released them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "men of the marketplace",
+    "ref": "Acts.17.5",
+    "note": "ἄνδρας τινὰς πονηρούς: wicked men"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the Jews",
+    "ref": "Acts.17.5",
+    "note": "ζηλώσαντες: acting from jealousy"
+   },
+   {
+    "evaluator": "the crowd",
+    "of": "Paul and companions",
+    "ref": "Acts.17.6",
+    "note": "those who have upset the inhabited world"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "accusation",
+   "kingship",
+   "riot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ζηλόω",
+    "gloss": "be jealous"
+   },
+   {
+    "lemma": "ἀναστατόω",
+    "gloss": "upset"
+   },
+   {
+    "lemma": "δόγμα",
+    "gloss": "decree"
+   },
+   {
+    "lemma": "βασιλεύς",
+    "gloss": "king"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Thessalonica, before the politarchs.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Politarchs of Thessalonica (inscriptions); imperial decrees (δόγματα Καίσαρος)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.10a",
+  "ref": "Acts.17.10",
+  "end": "Acts.17.12",
+  "heb": "οὗτοι δὲ ἦσαν εὐγενέστεροι τῶν ἐν Θεσσαλονίκῃ, οἵτινες ἐδέξαντο τὸν λόγον μετὰ πάσης προθυμίας, ⸀τὸ καθ’ ἡμέραν ἀνακρίνοντες τὰς γραφὰς εἰ ἔχοι ταῦτα οὕτως",
+  "gloss": "these were more noble than those in Thessalonica, who received the word with all eagerness, examining the scriptures daily whether these things were so",
+  "claim": "The narrator states that the brothers sent Paul and Silas by night to Beroea, that the Beroean Jews were more noble than those in Thessalonica, receiving the word eagerly and examining the scriptures daily whether these things were so, and that many believed, with not a few prominent Greek women and men.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the Jews of Beroea",
+    "ref": "Acts.17.11",
+    "note": "εὐγενέστεροι: more noble than those in Thessalonica, for eager reception and daily examination of the scriptures"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "scripture",
+   "synagogue",
+   "faith"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐγενής",
+    "gloss": "noble"
+   },
+   {
+    "lemma": "ἀνακρίνω",
+    "gloss": "examine"
+   },
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Beroea synagogue.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "εὐγενέστεροι τῶν ἐν Θεσσαλονίκῃ",
+   "note": "the Beroean Jews are ranked more noble than the Thessalonian Jews"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.13a",
+  "ref": "Acts.17.13",
+  "end": "Acts.17.15",
+  "heb": "λαβόντες ἐντολὴν πρὸς τὸν Σιλᾶν καὶ ⸀τὸν Τιμόθεον ἵνα ὡς τάχιστα ἔλθωσιν πρὸς αὐτὸν",
+  "gloss": "having received a command for Silas and Timothy that they come to him as quickly as possible",
+  "claim": "The narrator states that Jews from Thessalonica came to Beroea stirring the crowds, the brothers sent Paul to the sea and on to Athens while Silas and Timothy remained, and the escorts took a command that Silas and Timothy come to him as quickly as possible.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "opposition"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σαλεύω",
+    "gloss": "agitate"
+   },
+   {
+    "lemma": "ἐντολή",
+    "gloss": "command"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Beroea to Athens.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἐντολὴν πρὸς τὸν Σιλᾶν καὶ ⸀τὸν Τιμόθεον ἵνα ὡς τάχιστα ἔλθωσιν",
+    "gloss": "a command to Silas and Timothy that they come quickly",
+    "class": "content",
+    "who": "Paul"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὡς τάχιστα",
+   "note": "superlative of speed: 'as quickly as possible'; nothing else is compared"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.16a",
+  "ref": "Acts.17.16",
+  "end": "Acts.17.18",
+  "heb": "παρωξύνετο τὸ πνεῦμα αὐτοῦ ἐν αὐτῷ ⸀θεωροῦντος κατείδωλον οὖσαν τὴν πόλιν … Τί ἂν θέλοι ὁ σπερμολόγος οὗτος λέγειν; … Ξένων δαιμονίων δοκεῖ καταγγελεὺς εἶναι",
+  "gloss": "his spirit was provoked within him as he saw the city full of idols … What would this seed-picker want to say? … He seems to be a proclaimer of foreign divinities",
+  "claim": "The narrator states that Paul's spirit was provoked seeing Athens full of idols, that he reasoned in the synagogue and daily in the agora, and that some Epicurean and Stoic philosophers called him a seed-picker and a proclaimer of foreign divinities because he proclaimed Jesus and the resurrection.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "some philosophers",
+    "of": "Paul",
+    "ref": "Acts.17.18",
+    "note": "σπερμολόγος: seed-picker; ξένων δαιμονίων καταγγελεύς: proclaimer of foreign divinities"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "philosophy",
+   "resurrection"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κατείδωλος",
+    "gloss": "full of idols"
+   },
+   {
+    "lemma": "σπερμολόγος",
+    "gloss": "seed-picker"
+   },
+   {
+    "lemma": "δαιμόνιον",
+    "gloss": "divinity"
+   },
+   {
+    "lemma": "ἀνάστασις",
+    "gloss": "resurrection"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Athens, synagogue and agora.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Epicurean and Stoic schools in first-century Athens",
+  "ambiguity": "Whether the hearers took ἀνάστασις as a second divinity beside Jesus is left open by the text.",
+  "flag": null
+ },
+ {
+  "id": "Acts.17.19a",
+  "ref": "Acts.17.19",
+  "end": "Acts.17.21",
+  "heb": "Δυνάμεθα γνῶναι τίς ἡ καινὴ αὕτη ἡ ὑπὸ σοῦ λαλουμένη διδαχή; … εἰς οὐδὲν ἕτερον ηὐκαίρουν ἢ λέγειν τι ⸀ἢ ἀκούειν ⸀τι καινότερον",
+  "gloss": "May we know what this new teaching spoken by you is? … they spent their time in nothing else than telling or hearing something newer",
+  "claim": "The narrator states that they brought Paul to the Areopagus asking to know his new teaching, and comments that all Athenians and resident foreigners spent their leisure on nothing but saying or hearing something newer.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Athenians and resident foreigners",
+    "ref": "Acts.17.21",
+    "note": "spend leisure on nothing but telling or hearing something newer"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "teaching",
+   "novelty",
+   "philosophy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Ἄρειος Πάγος",
+    "gloss": "Areopagus"
+   },
+   {
+    "lemma": "καινός",
+    "gloss": "new"
+   },
+   {
+    "lemma": "διδαχή",
+    "gloss": "teaching"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Athens, Areopagus.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τι καινότερον",
+   "note": "comparative 'newer': the Athenians are said to prefer the newer over anything else"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Areopagus council in Roman Athens",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.22a",
+  "ref": "Acts.17.22",
+  "end": "Acts.17.23",
+  "heb": "κατὰ πάντα ὡς δεισιδαιμονεστέρους ὑμᾶς θεωρῶ … βωμὸν ἐν ᾧ ἐπεγέγραπτο· Ἀγνώστῳ θεῷ. ⸀ὃ οὖν ἀγνοοῦντες εὐσεβεῖτε, ⸀τοῦτο ἐγὼ καταγγέλλω ὑμῖν",
+  "gloss": "in every respect I see you as very religious … an altar on which had been inscribed: To an unknown god. What therefore you worship without knowing, this I proclaim to you",
+  "claim": "Paul tells the Athenians that he sees them as very religious, having found among their objects of worship an altar inscribed 'To an unknown god', and that what they worship unknowing he proclaims to them.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "men of Athens at the Areopagus",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "the Athenians",
+    "ref": "Acts.17.22",
+    "note": "δεισιδαιμονεστέρους: very (more than ordinarily) religious"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "god_nature"
+  ],
+  "topics": [
+   "altar",
+   "inscription",
+   "worship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δεισιδαίμων",
+    "gloss": "religious"
+   },
+   {
+    "lemma": "βωμός",
+    "gloss": "altar"
+   },
+   {
+    "lemma": "ἄγνωστος",
+    "gloss": "unknown"
+   },
+   {
+    "lemma": "ἐπιγράφω",
+    "gloss": "inscribe"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "extended first-person address by Paul to a named audience"
+  },
+  "setting": "Areopagus, Athens; audience of philosophers and Athenians.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "δεισιδαιμονεστέρους",
+   "note": "comparative: the Athenians as more religious (than others), comparison left implicit"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Altars to unknown gods at Athens (Pausanias 1.1.4; Diogenes Laertius 1.110)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.17.24a",
+  "ref": "Acts.17.24",
+  "end": "Acts.17.25",
+  "heb": "ὁ θεὸς ὁ ποιήσας τὸν κόσμον καὶ πάντα τὰ ἐν αὐτῷ, οὗτος οὐρανοῦ καὶ γῆς ⸂ὑπάρχων κύριος⸃ οὐκ ἐν χειροποιήτοις ναοῖς κατοικεῖ … αὐτὸς διδοὺς πᾶσι ζωὴν καὶ πνοὴν ⸂καὶ τὰ⸃ πάντα",
+  "gloss": "the God who made the world and all things in it, he being Lord of heaven and earth does not dwell in hand-made temples … he himself giving to all life and breath and all things",
+  "claim": "Paul declares that the God who made the world and all in it, Lord of heaven and earth, does not dwell in hand-made temples nor is served by human hands as needing anything, since he gives all life, breath and everything.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "men of Athens",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "creation",
+   "temple",
+   "life"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ποιέω",
+    "gloss": "make"
+   },
+   {
+    "lemma": "χειροποίητος",
+    "gloss": "hand-made"
+   },
+   {
+    "lemma": "ναός",
+    "gloss": "temple"
+   },
+   {
+    "lemma": "πνοή",
+    "gloss": "breath"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "extended first-person address by Paul to a named audience"
+  },
+  "setting": "Areopagus, Athens.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.7.48",
+    "type": "repetition",
+    "note": "shares 'ἐν χειροποιήτοις ... κατοικεῖ' with Stephen's speech"
+   },
+   {
+    "ref": "Isa.42.5",
+    "type": "callback",
+    "note": "'ὁ θεὸς ὁ ποιήσας ... διδοὺς ... πνοήν' resembles Isa 42:5 (Heb נֹתֵן נְשָׁמָה; LXX διδοὺς πνοήν); wording closer to the Greek OT; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Isa.42.5 link: agreement with Hebrew or Greek OT unverified."
+  }
+ },
+ {
+  "id": "Acts.17.26a",
+  "ref": "Acts.17.26",
+  "end": "Acts.17.27",
+  "heb": "ἐποίησέν τε ἐξ ⸀ἑνὸς πᾶν ἔθνος ἀνθρώπων … ὁρίσας προστεταγμένους καιροὺς καὶ τὰς ὁροθεσίας τῆς κατοικίας αὐτῶν, ζητεῖν τὸν ⸀θεὸν",
+  "gloss": "and he made from one every nation of men … having determined appointed seasons and the boundaries of their dwelling, to seek God",
+  "claim": "Paul declares that God made every nation of humanity from one to dwell on the whole earth, fixing appointed seasons and boundaries of their habitation, so that they would seek God and perhaps grope for and find him, though he is not far from each one.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "men of Athens",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "nation",
+   "creation",
+   "boundary"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation"
+   },
+   {
+    "lemma": "ὁροθεσία",
+    "gloss": "boundary"
+   },
+   {
+    "lemma": "ζητέω",
+    "gloss": "seek"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "extended first-person address by Paul to a named audience"
+  },
+  "setting": "Areopagus, Athens.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ζητεῖν τὸν ⸀θεὸν",
+    "gloss": "to seek God (infinitive of purpose)",
+    "class": "purpose",
+    "who": "God"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "17.26 'ἐξ ἑνὸς' (SBL); the Byzantine tradition reads 'ἐξ ἑνὸς αἵματος' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": "'From one' does not name the one.",
+  "flag": null
+ },
+ {
+  "id": "Acts.17.28a",
+  "ref": "Acts.17.28",
+  "end": "Acts.17.29",
+  "heb": "ἐν αὐτῷ γὰρ ζῶμεν καὶ κινούμεθα καὶ ἐσμέν, ὡς καί τινες τῶν καθ’ ὑμᾶς ποιητῶν εἰρήκασιν· Τοῦ γὰρ καὶ γένος ἐσμέν",
+  "gloss": "for in him we live and move and are, as also some of your own poets have said: For we are also his offspring",
+  "claim": "Paul states that in God we live, move and exist, cites some of the Athenians' poets that 'we are his offspring', and concludes that, being God's offspring, we ought not think the divine is like gold, silver or stone shaped by human art and thought.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "men of Athens",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "poetry",
+   "offspring"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γένος",
+    "gloss": "offspring"
+   },
+   {
+    "lemma": "ποιητής",
+    "gloss": "poet"
+   },
+   {
+    "lemma": "θεῖος",
+    "gloss": "divine"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "extended first-person address by Paul to a named audience"
+  },
+  "setting": "Areopagus, Athens.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Aratus, Phaenomena 5 ('τοῦ γὰρ καὶ γένος εἰμέν'); Cleanthes, Hymn to Zeus",
+  "ambiguity": "Which poets are meant is not named by the text.",
+  "flag": null
+ },
+ {
+  "id": "Acts.17.30a",
+  "ref": "Acts.17.30",
+  "end": "Acts.17.31",
+  "heb": "ὁ θεὸς τὰ νῦν ⸀παραγγέλλει τοῖς ἀνθρώποις ⸀πάντας πανταχοῦ μετανοεῖν, ⸀καθότι ἔστησεν ἡμέραν ἐν ᾗ μέλλει κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ ἐν ἀνδρὶ ᾧ ὥρισεν",
+  "gloss": "God now commands all people everywhere to repent, because he has set a day on which he is going to judge the inhabited world in righteousness by a man whom he appointed",
+  "claim": "Paul declares that God overlooked the times of ignorance but now commands all people everywhere to repent, because he has fixed a day to judge the world in righteousness by a man he appointed, having given assurance to all by raising him from the dead.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "men of Athens",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "repentance",
+   "judgment",
+   "resurrection",
+   "ignorance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μετανοέω",
+    "gloss": "repent"
+   },
+   {
+    "lemma": "κρίνω",
+    "gloss": "judge"
+   },
+   {
+    "lemma": "δικαιοσύνη",
+    "gloss": "righteousness"
+   },
+   {
+    "lemma": "ὁρίζω",
+    "gloss": "appoint"
+   }
+  ],
+  "form": {
+   "label": "discourse",
+   "criterion": "extended first-person address by Paul to a named audience"
+  },
+  "setting": "Areopagus, Athens.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "καθότι ἔστησεν ἡμέραν",
+    "gloss": "because he has set a day",
+    "class": "causal",
+    "who": "God"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.96.13",
+    "type": "quotation",
+    "note": "'κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ' matches Heb יִשְׁפֹּט תֵּבֵל בְּצֶדֶק and LXX Ps 95:13 κρινεῖ τὴν οἰκουμένην ἐν δικαιοσύνῃ; agrees with both; unverified"
+   },
+   {
+    "ref": "Ps.98.9",
+    "type": "quotation",
+    "note": "same phrase as Ps.96.13; unverified"
+   },
+   {
+    "ref": "Ps.9.9",
+    "type": "quotation",
+    "note": "Heb יִשְׁפֹּט תֵּבֵל בְּצֶדֶק; LXX κρινεῖ τὴν οἰκουμένην ἐν δικαιοσύνῃ; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "Psalm wording agreement (Hebrew/LXX) unverified; the phrase is unmarked as a quotation in the text."
+  }
+ },
+ {
+  "id": "Acts.17.32a",
+  "ref": "Acts.17.32",
+  "end": "Acts.17.34",
+  "heb": "Ἀκούσαντες δὲ ἀνάστασιν νεκρῶν οἱ μὲν ἐχλεύαζον … Διονύσιος ὁ Ἀρεοπαγίτης καὶ γυνὴ ὀνόματι Δάμαρις",
+  "gloss": "hearing of a resurrection of the dead, some mocked … Dionysius the Areopagite and a woman named Damaris",
+  "claim": "The narrator states that on hearing of resurrection of the dead some mocked and others said they would hear him again; Paul left, and some men joined him and believed, including Dionysius the Areopagite, a woman named Damaris and others.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "resurrection",
+   "faith",
+   "mockery"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χλευάζω",
+    "gloss": "mock"
+   },
+   {
+    "lemma": "ἀνάστασις",
+    "gloss": "resurrection"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Athens, Areopagus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.18.1a",
+  "ref": "Acts.18.1",
+  "end": "Acts.18.3",
+  "heb": "διὰ τὸ ⸀διατεταχέναι Κλαύδιον χωρίζεσθαι πάντας τοὺς Ἰουδαίους ⸀ἀπὸ τῆς Ῥώμης … ἦσαν γὰρ σκηνοποιοὶ ⸂τῇ τέχνῃ",
+  "gloss": "because Claudius had ordered all the Jews to depart from Rome … for they were tentmakers by trade",
+  "claim": "The narrator states that Paul went from Athens to Corinth and found Aquila, a Jew of Pontus lately come from Italy with his wife Priscilla because Claudius had ordered all Jews to leave Rome, and stayed and worked with them since they shared the trade of tentmaking.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "expulsion",
+   "trade",
+   "work"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διατάσσω",
+    "gloss": "order"
+   },
+   {
+    "lemma": "σκηνοποιός",
+    "gloss": "tentmaker"
+   },
+   {
+    "lemma": "ὁμότεχνος",
+    "gloss": "of the same trade"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Corinth.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Claudius' expulsion of Jews from Rome (Suetonius, Claudius 25.4; Orosius 7.6.15)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.18.4a",
+  "ref": "Acts.18.4",
+  "end": "Acts.18.6",
+  "heb": "διαμαρτυρόμενος τοῖς Ἰουδαίοις ⸀εἶναι τὸν χριστὸν Ἰησοῦν … Τὸ αἷμα ὑμῶν ἐπὶ τὴν κεφαλὴν ὑμῶν· καθαρὸς ἐγώ· ἀπὸ τοῦ νῦν εἰς τὰ ἔθνη πορεύσομαι",
+  "gloss": "testifying to the Jews that the Christ is Jesus … Your blood be on your head; I am clean; from now on I will go to the Gentiles",
+  "claim": "The narrator states that Paul reasoned in the synagogue each sabbath and, when Silas and Timothy came, was occupied with the word testifying that Jesus is the Christ; when they opposed and blasphemed he shook out his garments and declared their blood on their heads, himself clean, and that he would go to the Gentiles.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Jews of the Corinthian synagogue",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "himself",
+    "ref": "Acts.18.6",
+    "note": "καθαρὸς ἐγώ: I am clean"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the synagogue Jews",
+    "ref": "Acts.18.6",
+    "note": "ἀντιτασσομένων ... καὶ βλασφημούντων: opposing and blaspheming"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "blood",
+   "gentile",
+   "messiah",
+   "responsibility"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "αἷμα",
+    "gloss": "blood"
+   },
+   {
+    "lemma": "καθαρός",
+    "gloss": "clean"
+   },
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation, Gentile"
+   },
+   {
+    "lemma": "βλασφημέω",
+    "gloss": "blaspheme"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Corinth synagogue.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.20.26",
+    "type": "repetition",
+    "note": "'καθαρός' with 'αἷμα': καθαρός εἰμι ἀπὸ τοῦ αἵματος πάντων"
+   },
+   {
+    "ref": "Acts.13.46",
+    "type": "repetition",
+    "note": "turning 'εἰς τὰ ἔθνη' after Jewish opposition"
+   },
+   {
+    "ref": "Ezek.33.4",
+    "type": "formula",
+    "note": "blood-on-head formula, Heb דָּמוֹ בְרֹאשׁוֹ יִהְיֶה; the Greek wording here agrees with neither exactly; unverified"
+   }
+  ],
+  "divergence": "18.5 'τῷ λόγῳ' (SBL) vs 'τῷ πνεύματι' in the Byzantine tradition (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.18.7a",
+  "ref": "Acts.18.7",
+  "end": "Acts.18.8",
+  "heb": "Κρίσπος δὲ ὁ ἀρχισυνάγωγος ἐπίστευσεν τῷ κυρίῳ σὺν ὅλῳ τῷ οἴκῳ αὐτοῦ",
+  "gloss": "Crispus the synagogue ruler believed in the Lord with his whole household",
+  "claim": "The narrator states that Paul moved to the house of Titius Justus, a worshipper of God, next door to the synagogue; Crispus the synagogue ruler believed with his whole house, and many Corinthians hearing believed and were baptized.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Titius Justus",
+    "ref": "Acts.18.7",
+    "note": "σεβομένου τὸν θεόν: a worshipper of God"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "faith",
+   "household",
+   "baptism",
+   "synagogue"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρχισυνάγωγος",
+    "gloss": "synagogue ruler"
+   },
+   {
+    "lemma": "πιστεύω",
+    "gloss": "believe"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Corinth.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "18.7 name: 'Τιτίου Ἰούστου' (SBL); variants 'Τίτου Ἰούστου' and 'Ἰούστου' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.18.9a",
+  "ref": "Acts.18.9",
+  "end": "Acts.18.11",
+  "heb": "Μὴ φοβοῦ, ἀλλὰ λάλει καὶ μὴ σιωπήσῃς, διότι ἐγώ εἰμι μετὰ σοῦ … διότι λαός ἐστί μοι πολὺς ἐν τῇ πόλει ταύτῃ",
+  "gloss": "Do not fear, but speak and do not be silent, because I am with you … because I have a large people in this city",
+  "claim": "The Lord tells Paul in a night vision not to fear but to speak, because he is with him, no one will attack him to harm him, and he has many people in this city; the narrator states that Paul stayed a year and six months teaching the word of God.",
+  "speaker": {
+   "type": "god",
+   "name": "ὁ κύριος (the Lord)",
+   "mediator": null
+  },
+  "addressee": "Paul",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "vision",
+   "fear",
+   "people",
+   "protection"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φοβέομαι",
+    "gloss": "fear"
+   },
+   {
+    "lemma": "λαός",
+    "gloss": "people"
+   },
+   {
+    "lemma": "ὅραμα",
+    "gloss": "vision"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+  },
+  "setting": "Corinth, by night.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διότι ἐγώ εἰμι μετὰ σοῦ",
+    "gloss": "because I am with you",
+    "class": "causal",
+    "who": "the Lord"
+   },
+   {
+    "marker": "other",
+    "heb": "διότι λαός ἐστί μοι πολὺς",
+    "gloss": "because I have a large people",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.1.8",
+    "type": "formula",
+    "note": "'μὴ φοβοῦ ... μετὰ σοῦ' assurance formula; Heb אַל־תִּירָא ... כִּי־אִתְּךָ אֲנִי; closer to LXX μετὰ σοῦ ἐγώ εἰμι; unverified"
+   },
+   {
+    "ref": "Isa.43.5",
+    "type": "formula",
+    "note": "Heb אַל־תִּירָא כִּי אִתְּךָ־אָנִי; LXX μὴ φοβοῦ, ὅτι μετὰ σοῦ εἰμι; unverified"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The speaker is named only ὁ κύριος; the passage does not say whether God or Jesus is meant.",
+  "flag": {
+   "reason": "OT formula links: wording agreement unverified."
+  }
+ },
+ {
+  "id": "Acts.18.12a",
+  "ref": "Acts.18.12",
+  "end": "Acts.18.13",
+  "heb": "Παρὰ τὸν νόμον ⸂ἀναπείθει οὗτος⸃ τοὺς ἀνθρώπους σέβεσθαι τὸν θεόν",
+  "gloss": "Contrary to the law this man persuades people to worship God",
+  "claim": "The narrator states that when Gallio was proconsul of Achaia the Jews rose together against Paul and brought him to the tribunal, saying he persuades people to worship God contrary to the law.",
+  "speaker": {
+   "type": "collective",
+   "name": "the Jews of Corinth",
+   "mediator": null
+  },
+  "addressee": "Gallio, proconsul of Achaia",
+  "evaluations": [
+   {
+    "evaluator": "the Jews of Corinth",
+    "of": "Paul",
+    "ref": "Acts.18.13",
+    "note": "persuades contrary to the law"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "accusation",
+   "law",
+   "worship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "ἀναπείθω",
+    "gloss": "persuade"
+   },
+   {
+    "lemma": "βῆμα",
+    "gloss": "tribunal"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Corinth, the bema.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Gallio's proconsulship of Achaia (Delphi Gallio inscription); Corinth bema",
+  "ambiguity": "Whether 'the law' means Jewish or Roman law is not stated by the accusers.",
+  "flag": null
+ },
+ {
+  "id": "Acts.18.14a",
+  "ref": "Acts.18.14",
+  "end": "Acts.18.17",
+  "heb": "εἰ δὲ ⸀ζητήματά ἐστιν περὶ λόγου καὶ ὀνομάτων καὶ νόμου τοῦ καθ’ ὑμᾶς, ὄψεσθε αὐτοί· ⸀κριτὴς ἐγὼ τούτων οὐ βούλομαι εἶναι",
+  "gloss": "but if they are questions about a word and names and your own law, see to it yourselves; I do not wish to be a judge of these things",
+  "claim": "Gallio tells the Jews that he would hear a case of wrongdoing or villainy, but questions about word, names and their own law they must settle themselves; the narrator states that he drove them from the tribunal, all seized Sosthenes the synagogue ruler and beat him, and Gallio cared nothing for this.",
+  "speaker": {
+   "type": "human",
+   "name": "Gallio",
+   "mediator": null
+  },
+  "addressee": "the Jews of Corinth",
+  "evaluations": [
+   {
+    "evaluator": "Gallio",
+    "of": "the accusation",
+    "ref": "Acts.18.15",
+    "note": "a matter of word, names and their own law, not a crime"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Gallio",
+    "ref": "Acts.18.17",
+    "note": "οὐδὲν τούτων τῷ Γαλλίωνι ἔμελεν: none of this concerned Gallio"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "law",
+   "judge",
+   "trial"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ζήτημα",
+    "gloss": "question"
+   },
+   {
+    "lemma": "κριτής",
+    "gloss": "judge"
+   },
+   {
+    "lemma": "ἀδίκημα",
+    "gloss": "wrongdoing"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Corinth, the bema.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Gallio (Delphi inscription; Seneca's brother)",
+  "ambiguity": "'All' who beat Sosthenes are not identified.",
+  "flag": null
+ },
+ {
+  "id": "Acts.18.18a",
+  "ref": "Acts.18.18",
+  "end": "Acts.18.18",
+  "heb": "κειράμενος ⸂ἐν Κεγχρεαῖς τὴν κεφαλήν⸃, εἶχεν γὰρ εὐχήν",
+  "gloss": "having had his head shorn in Cenchreae, for he had a vow",
+  "claim": "The narrator states that after many days Paul took leave and sailed for Syria with Priscilla and Aquila, having had his head shorn at Cenchreae because he had a vow.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "vow",
+   "hair",
+   "journey"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐχή",
+    "gloss": "vow"
+   },
+   {
+    "lemma": "κείρω",
+    "gloss": "shear"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Corinth's port Cenchreae.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Grammatically the one shorn may be Paul or Aquila.",
+  "flag": null
+ },
+ {
+  "id": "Acts.18.19a",
+  "ref": "Acts.18.19",
+  "end": "Acts.18.21",
+  "heb": "Πάλιν ἀνακάμψω πρὸς ὑμᾶς τοῦ θεοῦ θέλοντος",
+  "gloss": "I will return to you again, God willing",
+  "claim": "The narrator states that at Ephesus Paul reasoned with the Jews in the synagogue and, declining to stay longer, took leave saying he would return God willing, and sailed from Ephesus.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Jews of Ephesus",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "will",
+   "journey",
+   "synagogue"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θέλω",
+    "gloss": "will"
+   },
+   {
+    "lemma": "ἀνακάμπτω",
+    "gloss": "return"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus synagogue.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἐπὶ πλείονα χρόνον",
+   "note": "comparative 'longer time'; no ranking beyond duration"
+  },
+  "links": [],
+  "divergence": "18.21 the Byzantine tradition adds 'δεῖ με πάντως τὴν ἑορτὴν τὴν ἐρχομένην ποιῆσαι εἰς Ἱεροσόλυμα' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.18.22a",
+  "ref": "Acts.18.22",
+  "end": "Acts.18.23",
+  "heb": "ἀσπασάμενος τὴν ἐκκλησίαν, κατέβη εἰς Ἀντιόχειαν … στηρίζων πάντας τοὺς μαθητάς",
+  "gloss": "having greeted the church, he went down to Antioch … strengthening all the disciples",
+  "claim": "The narrator states that Paul landed at Caesarea, went up and greeted the church, went down to Antioch, spent some time and set out through the Galatian region and Phrygia strengthening all the disciples.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "church",
+   "discipleship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "στηρίζω",
+    "gloss": "strengthen"
+   },
+   {
+    "lemma": "ἐκκλησία",
+    "gloss": "church"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Caesarea, Antioch, Galatia, Phrygia.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The church greeted after 'going up' is not named (often taken as Jerusalem).",
+  "flag": null
+ },
+ {
+  "id": "Acts.18.24a",
+  "ref": "Acts.18.24",
+  "end": "Acts.18.26",
+  "heb": "ἀνὴρ λόγιος … δυνατὸς ὢν ἐν ταῖς γραφαῖς … ἐπιστάμενος μόνον τὸ βάπτισμα Ἰωάννου … ἀκριβέστερον αὐτῷ ἐξέθεντο τὴν ⸂ὁδὸν τοῦ θεοῦ",
+  "gloss": "an eloquent man … being powerful in the scriptures … knowing only the baptism of John … they expounded to him the way of God more accurately",
+  "claim": "The narrator states that Apollos, an Alexandrian Jew, eloquent and powerful in the scriptures, instructed in the way of the Lord and fervent in spirit, taught accurately about Jesus knowing only John's baptism; Priscilla and Aquila heard him in the synagogue and explained to him the way of God more accurately.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Apollos",
+    "ref": "Acts.18.24",
+    "note": "ἀνὴρ λόγιος, δυνατὸς ἐν ταῖς γραφαῖς, ζέων τῷ πνεύματι, ἐδίδασκεν ἀκριβῶς, yet knowing only John's baptism"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "scripture",
+   "teaching",
+   "baptism"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λόγιος",
+    "gloss": "eloquent"
+   },
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "ἀκριβῶς",
+    "gloss": "accurately"
+   },
+   {
+    "lemma": "ὁδός",
+    "gloss": "way"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus synagogue.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἀκριβέστερον",
+   "note": "comparative: Priscilla and Aquila's exposition more accurate than Apollos' accurate (ἀκριβῶς) teaching"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "τῷ πνεύματι (18.25) may be Apollos' own spirit or the Holy Spirit.",
+  "flag": null
+ },
+ {
+  "id": "Acts.18.27a",
+  "ref": "Acts.18.27",
+  "end": "Acts.18.28",
+  "heb": "οἱ ἀδελφοὶ ἔγραψαν τοῖς μαθηταῖς ἀποδέξασθαι αὐτόν … ἐπιδεικνὺς διὰ τῶν γραφῶν εἶναι τὸν χριστὸν Ἰησοῦν",
+  "gloss": "the brothers wrote to the disciples to welcome him … demonstrating through the scriptures that the Christ is Jesus",
+  "claim": "The narrator states that the brothers wrote to the disciples in Achaia to welcome Apollos, that he greatly helped those who had believed through grace, and that he vigorously refuted the Jews publicly, showing through the scriptures that Jesus is the Christ.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "letter",
+   "scripture",
+   "messiah"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "γραφή",
+    "gloss": "scripture"
+   },
+   {
+    "lemma": "ἐπιδείκνυμι",
+    "gloss": "demonstrate"
+   },
+   {
+    "lemma": "χάρις",
+    "gloss": "grace"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus to Achaia.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "διὰ τῆς χάριτος may attach to 'had believed' or to 'helped'.",
+  "flag": null
+ },
+ {
+  "id": "Acts.19.1a",
+  "ref": "Acts.19.1",
+  "end": "Acts.19.4",
+  "heb": "Εἰ πνεῦμα ἅγιον ἐλάβετε πιστεύσαντες; … Ἰωάννης ἐβάπτισεν βάπτισμα μετανοίας, τῷ λαῷ λέγων εἰς τὸν ἐρχόμενον μετ’ αὐτὸν ἵνα πιστεύσωσιν, τοῦτ’ ἔστιν εἰς ⸀τὸν Ἰησοῦν",
+  "gloss": "Did you receive the Holy Spirit when you believed? … John baptized with a baptism of repentance, telling the people to believe in the one coming after him, that is, in Jesus",
+  "claim": "Paul asks some disciples at Ephesus whether they received the Holy Spirit when they believed; they say they had not even heard whether there is a Holy Spirit and were baptized into John's baptism; Paul states that John baptized a baptism of repentance, telling the people to believe in the one coming after him, that is Jesus.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "about twelve disciples at Ephesus",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "baptism",
+   "spirit",
+   "repentance",
+   "faith"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βάπτισμα",
+    "gloss": "baptism"
+   },
+   {
+    "lemma": "μετάνοια",
+    "gloss": "repentance"
+   },
+   {
+    "lemma": "πνεῦμα ἅγιον",
+    "gloss": "Holy Spirit"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Ephesus, while Apollos is in Corinth.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "λέγων εἰς τὸν ἐρχόμενον μετ’ αὐτὸν ἵνα πιστεύσωσιν",
+    "gloss": "saying that they should believe in the one coming after him",
+    "class": "content",
+    "who": "John"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.13.24",
+    "type": "repetition",
+    "note": "'βάπτισμα μετανοίας' of John; 13.25 'ἔρχεται μετ’ ἐμέ'"
+   },
+   {
+    "ref": "Luke.3.3",
+    "type": "repetition",
+    "note": "'βάπτισμα μετανοίας'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.5a",
+  "ref": "Acts.19.5",
+  "end": "Acts.19.7",
+  "heb": "ἐβαπτίσθησαν εἰς τὸ ὄνομα τοῦ κυρίου Ἰησοῦ … ἦλθε τὸ πνεῦμα τὸ ἅγιον ἐπ’ αὐτούς, ἐλάλουν τε γλώσσαις καὶ ἐπροφήτευον",
+  "gloss": "they were baptized into the name of the Lord Jesus … the Holy Spirit came upon them, and they spoke in tongues and prophesied",
+  "claim": "The narrator states that they were baptized into the name of the Lord Jesus, and when Paul laid hands on them the Holy Spirit came on them and they spoke in tongues and prophesied; they were about twelve men.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "god_purposes"
+  ],
+  "topics": [
+   "baptism",
+   "spirit",
+   "tongue",
+   "prophecy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γλῶσσα",
+    "gloss": "tongue"
+   },
+   {
+    "lemma": "προφητεύω",
+    "gloss": "prophesy"
+   },
+   {
+    "lemma": "ἐπιτίθημι",
+    "gloss": "lay on"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.8a",
+  "ref": "Acts.19.8",
+  "end": "Acts.19.10",
+  "heb": "διαλεγόμενος καὶ ⸀πείθων περὶ τῆς βασιλείας τοῦ θεοῦ … κακολογοῦντες τὴν ὁδὸν … ὥστε πάντας τοὺς κατοικοῦντας τὴν Ἀσίαν ἀκοῦσαι τὸν λόγον τοῦ ⸀κυρίου",
+  "gloss": "reasoning and persuading about the kingdom of God … speaking evil of the Way … so that all who lived in Asia heard the word of the Lord",
+  "claim": "The narrator states that Paul spoke boldly in the synagogue for three months about the kingdom of God; when some hardened and maligned the Way he withdrew with the disciples to the school of Tyrannus and reasoned daily for two years, so that all residents of Asia, Jews and Greeks, heard the word of the Lord.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "some synagogue members",
+    "ref": "Acts.19.9",
+    "note": "ἐσκληρύνοντο καὶ ἠπείθουν: were hardened and disobedient"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "kingdom",
+   "synagogue",
+   "school",
+   "word"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βασιλεία",
+    "gloss": "kingdom"
+   },
+   {
+    "lemma": "σκληρύνω",
+    "gloss": "harden"
+   },
+   {
+    "lemma": "ὁδός",
+    "gloss": "Way"
+   },
+   {
+    "lemma": "σχολή",
+    "gloss": "lecture hall"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "19.9 Codex Bezae adds that Paul taught 'from the fifth to the tenth hour' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.11a",
+  "ref": "Acts.19.11",
+  "end": "Acts.19.12",
+  "heb": "Δυνάμεις τε οὐ τὰς τυχούσας ⸂ὁ θεὸς ἐποίει⸃ διὰ τῶν χειρῶν Παύλου",
+  "gloss": "and God was doing extraordinary powerful deeds through the hands of Paul",
+  "claim": "The narrator states that God did extraordinary miracles through Paul's hands, so that cloths from his skin carried to the sick removed diseases and evil spirits went out.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "reality"
+  ],
+  "topics": [
+   "miracle",
+   "healing",
+   "spirit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δύναμις",
+    "gloss": "miracle"
+   },
+   {
+    "lemma": "σουδάριον",
+    "gloss": "handkerchief"
+   },
+   {
+    "lemma": "νόσος",
+    "gloss": "disease"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.13a",
+  "ref": "Acts.19.13",
+  "end": "Acts.19.16",
+  "heb": "Ὁρκίζω ὑμᾶς τὸν Ἰησοῦν ⸀ὃν Παῦλος κηρύσσει … Τὸν Ἰησοῦν γινώσκω καὶ τὸν Παῦλον ἐπίσταμαι, ὑμεῖς δὲ τίνες ἐστέ;",
+  "gloss": "I adjure you by Jesus whom Paul preaches … Jesus I know and Paul I am acquainted with, but who are you?",
+  "claim": "The narrator states that itinerant Jewish exorcists, seven sons of Sceva a Jewish high priest, tried to name the Lord Jesus over the possessed; the evil spirit answered that it knew Jesus and Paul but not them, and the possessed man overpowered them so that they fled naked and wounded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "the evil spirit",
+    "of": "Jesus and Paul",
+    "ref": "Acts.19.15",
+    "note": "known and recognized by the spirit"
+   },
+   {
+    "evaluator": "the evil spirit",
+    "of": "the sons of Sceva",
+    "ref": "Acts.19.15",
+    "note": "ὑμεῖς δὲ τίνες ἐστέ: unknown to it"
+   }
+  ],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "exorcism",
+   "name",
+   "spirit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξορκιστής",
+    "gloss": "exorcist"
+   },
+   {
+    "lemma": "ὁρκίζω",
+    "gloss": "adjure"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "19.14-16 Codex Bezae has a different form of the episode (unverified).",
+  "metaCandidate": "'Sceva, a Jewish high priest' (no such high priest in Josephus' lists)",
+  "ambiguity": "ἀμφοτέρων ('both') beside 'seven sons' leaves the number overpowered unclear.",
+  "flag": null
+ },
+ {
+  "id": "Acts.19.17a",
+  "ref": "Acts.19.17",
+  "end": "Acts.19.20",
+  "heb": "συνενέγκαντες τὰς βίβλους κατέκαιον ἐνώπιον πάντων· καὶ συνεψήφισαν τὰς τιμὰς αὐτῶν καὶ εὗρον ἀργυρίου μυριάδας πέντε … κατὰ κράτος ⸂τοῦ κυρίου ὁ λόγος⸃ ηὔξανεν",
+  "gloss": "bringing together their books they burned them before all; and they counted their prices and found fifty thousand pieces of silver … mightily the word of the Lord grew",
+  "claim": "The narrator states that fear fell on all Jews and Greeks in Ephesus and the name of the Lord Jesus was magnified; many believers confessed their practices, many who had practised magic burned their books publicly, valued at fifty thousand silver pieces, and the word of the Lord grew mightily.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "book",
+   "magic",
+   "confession",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βίβλος",
+    "gloss": "book"
+   },
+   {
+    "lemma": "περίεργα",
+    "gloss": "magic arts"
+   },
+   {
+    "lemma": "ἐξομολογέω",
+    "gloss": "confess"
+   },
+   {
+    "lemma": "ἀργύριον",
+    "gloss": "silver"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ephesian magical texts (Ἐφέσια γράμματα)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.21a",
+  "ref": "Acts.19.21",
+  "end": "Acts.19.22",
+  "heb": "ἔθετο ὁ Παῦλος ἐν τῷ πνεύματι … Μετὰ τὸ γενέσθαι με ἐκεῖ δεῖ με καὶ Ῥώμην ἰδεῖν",
+  "gloss": "Paul resolved in the spirit … After I have been there I must also see Rome",
+  "claim": "The narrator states that Paul resolved in the spirit to pass through Macedonia and Achaia to Jerusalem, saying he must then see Rome too, and sent Timothy and Erastus to Macedonia while he stayed in Asia.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "necessity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δεῖ",
+    "gloss": "it is necessary"
+   },
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "spirit"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "ἐν τῷ πνεύματι may mean Paul's own spirit or the Holy Spirit.",
+  "flag": null
+ },
+ {
+  "id": "Acts.19.23a",
+  "ref": "Acts.19.23",
+  "end": "Acts.19.27",
+  "heb": "οὐκ εἰσὶν θεοὶ οἱ διὰ χειρῶν γινόμενοι … τὸ τῆς μεγάλης θεᾶς ⸂Ἀρτέμιδος ἱερὸν⸃ εἰς οὐθὲν λογισθῆναι",
+  "gloss": "those made by hands are not gods … that the temple of the great goddess Artemis be counted as nothing",
+  "claim": "The narrator states that a great disturbance arose about the Way; Demetrius, a silversmith making silver shrines of Artemis, tells the craftsmen that their wealth comes from this trade and that Paul has persuaded many in Ephesus and Asia that hand-made gods are not gods, endangering their trade and the temple and majesty of Artemis worshipped by all Asia and the world.",
+  "speaker": {
+   "type": "human",
+   "name": "Demetrius",
+   "mediator": null
+  },
+  "addressee": "silversmiths and craftsmen of Ephesus",
+  "evaluations": [
+   {
+    "evaluator": "Demetrius",
+    "of": "Paul",
+    "ref": "Acts.19.26",
+    "note": "has persuaded and turned away a large crowd saying hand-made gods are not gods"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "trade",
+   "temple",
+   "wealth"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀργυροκόπος",
+    "gloss": "silversmith"
+   },
+   {
+    "lemma": "Ἄρτεμις",
+    "gloss": "Artemis"
+   },
+   {
+    "lemma": "ἐργασία",
+    "gloss": "business"
+   },
+   {
+    "lemma": "ἱερόν",
+    "gloss": "temple"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Ephesus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Temple of Artemis at Ephesus; silver shrine production; Ephesian craft guilds (inscriptions)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.28a",
+  "ref": "Acts.19.28",
+  "end": "Acts.19.31",
+  "heb": "Μεγάλη ἡ Ἄρτεμις Ἐφεσίων … τινὲς δὲ καὶ τῶν Ἀσιαρχῶν, ὄντες αὐτῷ φίλοι",
+  "gloss": "Great is Artemis of the Ephesians … and some of the Asiarchs, being his friends",
+  "claim": "The narrator states that the craftsmen, enraged, cried 'Great is Artemis of the Ephesians', the city filled with confusion and rushed into the theatre seizing Gaius and Aristarchus; the disciples and some Asiarchs, friends of Paul, kept Paul from entering.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "some Asiarchs",
+    "ref": "Acts.19.31",
+    "note": "ὄντες αὐτῷ φίλοι: friends of Paul"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "riot",
+   "theatre",
+   "friendship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θυμός",
+    "gloss": "rage"
+   },
+   {
+    "lemma": "θέατρον",
+    "gloss": "theatre"
+   },
+   {
+    "lemma": "Ἀσιάρχης",
+    "gloss": "Asiarch"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus theatre.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ephesus theatre; office of Asiarch (inscriptions)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.32a",
+  "ref": "Acts.19.32",
+  "end": "Acts.19.34",
+  "heb": "ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη, καὶ οἱ πλείους οὐκ ᾔδεισαν τίνος ἕνεκα συνεληλύθεισαν",
+  "gloss": "for the assembly was confused, and the majority did not know why they had come together",
+  "claim": "The narrator states that the assembly was confused and most did not know why they had gathered; the Jews put forward Alexander to make a defence, but recognizing him as a Jew all cried for about two hours 'Great is Artemis of the Ephesians'.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "riot",
+   "assembly"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐκκλησία",
+    "gloss": "assembly"
+   },
+   {
+    "lemma": "συγχέω",
+    "gloss": "confuse"
+   },
+   {
+    "lemma": "ἀπολογέομαι",
+    "gloss": "make a defence"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ephesus theatre.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οἱ πλείους",
+   "note": "comparative 'the majority': most of the assembly did not know the cause"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Alexander's role and why the Jews put him forward are not explained.",
+  "flag": null
+ },
+ {
+  "id": "Acts.19.35a",
+  "ref": "Acts.19.35",
+  "end": "Acts.19.37",
+  "heb": "τὴν Ἐφεσίων πόλιν νεωκόρον οὖσαν τῆς ⸀μεγάλης Ἀρτέμιδος καὶ τοῦ διοπετοῦς … οὔτε ἱεροσύλους οὔτε βλασφημοῦντας τὴν θεὸν ⸀ἡμῶν",
+  "gloss": "the city of the Ephesians is temple-warden of the great Artemis and of the thing fallen from heaven … neither temple-robbers nor blasphemers of our goddess",
+  "claim": "The town clerk tells the Ephesians that all know their city is temple-warden of the great Artemis and of the image fallen from heaven, that this is undeniable so they must be calm, and that these men are neither temple-robbers nor blasphemers of their goddess.",
+  "speaker": {
+   "type": "human",
+   "name": "the town clerk (γραμματεύς)",
+   "mediator": null
+  },
+  "addressee": "the assembly of Ephesians",
+  "evaluations": [
+   {
+    "evaluator": "the town clerk",
+    "of": "Gaius and Aristarchus",
+    "ref": "Acts.19.37",
+    "note": "neither temple-robbers nor blasphemers of the goddess"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "temple",
+   "riot",
+   "blasphemy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "νεωκόρος",
+    "gloss": "temple-warden"
+   },
+   {
+    "lemma": "διοπετής",
+    "gloss": "fallen from heaven"
+   },
+   {
+    "lemma": "ἱερόσυλος",
+    "gloss": "temple-robber"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Ephesus theatre.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ephesus as neokoros (inscriptions, coins); Artemis cult image; office of grammateus",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.19.38a",
+  "ref": "Acts.19.38",
+  "end": "Acts.19.40",
+  "heb": "ἀγοραῖοι ἄγονται καὶ ἀνθύπατοί εἰσιν … ἐν τῇ ἐννόμῳ ἐκκλησίᾳ ἐπιλυθήσεται … κινδυνεύομεν ἐγκαλεῖσθαι στάσεως",
+  "gloss": "court days are held and there are proconsuls … it will be settled in the lawful assembly … we are in danger of being charged with riot",
+  "claim": "The town clerk states that Demetrius and the craftsmen have courts and proconsuls for charges, that further matters will be settled in the lawful assembly, and that they risk being charged with riot for the day with no cause to give; he dismissed the assembly.",
+  "speaker": {
+   "type": "human",
+   "name": "the town clerk (γραμματεύς)",
+   "mediator": null
+  },
+  "addressee": "the assembly of Ephesians",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "court",
+   "assembly",
+   "riot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔννομος",
+    "gloss": "lawful"
+   },
+   {
+    "lemma": "ἀνθύπατος",
+    "gloss": "proconsul"
+   },
+   {
+    "lemma": "στάσις",
+    "gloss": "riot"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Ephesus theatre.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "περαιτέρω",
+   "note": "comparative 'further': matters beyond the courts go to the lawful assembly"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman provincial courts (conventus) and the regular assembly of Ephesus",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.1a",
+  "ref": "Acts.20.1",
+  "end": "Acts.20.3",
+  "heb": "γενομένης ⸂ἐπιβουλῆς αὐτῷ⸃ ὑπὸ τῶν Ἰουδαίων μέλλοντι ἀνάγεσθαι εἰς τὴν Συρίαν ἐγένετο ⸀γνώμης τοῦ ὑποστρέφειν διὰ Μακεδονίας",
+  "gloss": "a plot having been made against him by the Jews as he was about to sail for Syria, he decided to return through Macedonia",
+  "claim": "The narrator states that after the uproar Paul encouraged the disciples and left for Macedonia, encouraged the believers there, came to Greece for three months, and because of a Jewish plot as he was to sail to Syria decided to return through Macedonia.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "plot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιβουλή",
+    "gloss": "plot"
+   },
+   {
+    "lemma": "παρακαλέω",
+    "gloss": "encourage"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Macedonia and Greece.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.4a",
+  "ref": "Acts.20.4",
+  "end": "Acts.20.6",
+  "heb": "συνείπετο δὲ ⸀αὐτῷ Σώπατρος ⸀Πύρρου Βεροιαῖος … ἐξεπλεύσαμεν μετὰ τὰς ἡμέρας τῶν ἀζύμων ἀπὸ Φιλίππων",
+  "gloss": "Sopater son of Pyrrhus, a Beroean, accompanied him … we sailed away after the days of Unleavened Bread from Philippi",
+  "claim": "The narrator lists Paul's companions (Sopater of Beroea, Aristarchus and Secundus of Thessalonica, Gaius of Derbe, Timothy, Tychicus and Trophimus of Asia), who waited at Troas, and states that 'we' sailed from Philippi after the days of Unleavened Bread and stayed seven days in Troas.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "festival",
+   "companion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄζυμα",
+    "gloss": "Unleavened Bread"
+   },
+   {
+    "lemma": "συνέπομαι",
+    "gloss": "accompany"
+   }
+  ],
+  "form": {
+   "label": "list and itinerary",
+   "criterion": "list of names with city origins, then travel verbs"
+  },
+  "setting": "Philippi to Troas, after Passover week.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "20.4 'Πύρρου' is absent from the Byzantine tradition; 20.5 προσελθόντες vs προελθόντες (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.7a",
+  "ref": "Acts.20.7",
+  "end": "Acts.20.9",
+  "heb": "Ἐν δὲ τῇ μιᾷ τῶν σαββάτων συνηγμένων ⸀ἡμῶν κλάσαι ἄρτον … ἔπεσεν ἀπὸ τοῦ τριστέγου κάτω καὶ ἤρθη νεκρός",
+  "gloss": "On the first day of the week, when we had gathered to break bread … he fell down from the third storey and was picked up dead",
+  "claim": "The narrator states that on the first day of the week, gathered to break bread, Paul talked until midnight; a youth named Eutychus, sinking into deep sleep at the window, fell from the third storey and was picked up dead.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "bread",
+   "death",
+   "sleep"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κλάω",
+    "gloss": "break"
+   },
+   {
+    "lemma": "ἄρτος",
+    "gloss": "bread"
+   },
+   {
+    "lemma": "νεκρός",
+    "gloss": "dead"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Troas, upper room with lamps, at night.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἐπὶ πλεῖον",
+   "note": "comparative: Paul talking 'longer'; nothing ranked"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.10a",
+  "ref": "Acts.20.10",
+  "end": "Acts.20.12",
+  "heb": "Μὴ θορυβεῖσθε, ἡ γὰρ ψυχὴ αὐτοῦ ἐν αὐτῷ ἐστιν … ἤγαγον δὲ τὸν παῖδα ζῶντα",
+  "gloss": "Do not be troubled, for his life is in him … they brought the boy alive",
+  "claim": "Paul, having gone down and embraced him, tells them not to be troubled because his life is in him; the narrator states that Paul broke bread, talked until dawn and left, and they brought the boy alive and were greatly comforted.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the gathered believers",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "history_geography"
+  ],
+  "topics": [
+   "life",
+   "death",
+   "bread"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ψυχή",
+    "gloss": "life"
+   },
+   {
+    "lemma": "ζάω",
+    "gloss": "live"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Troas.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether the text presents Eutychus as raised from death or as not having died is not stated beyond 'picked up dead' and 'his life is in him'.",
+  "flag": null
+ },
+ {
+  "id": "Acts.20.13a",
+  "ref": "Acts.20.13",
+  "end": "Acts.20.16",
+  "heb": "κεκρίκει γὰρ ὁ Παῦλος παραπλεῦσαι τὴν Ἔφεσον, ὅπως μὴ γένηται αὐτῷ χρονοτριβῆσαι ἐν τῇ Ἀσίᾳ, ἔσπευδεν γὰρ … τὴν ἡμέραν τῆς πεντηκοστῆς γενέσθαι εἰς Ἱεροσόλυμα",
+  "gloss": "for Paul had decided to sail past Ephesus, so that he might not have to spend time in Asia, for he was hurrying … to be in Jerusalem on the day of Pentecost",
+  "claim": "The narrator states that 'we' sailed to Assos where Paul, travelling on foot, joined them, then to Mitylene, Chios, Samos and Miletus, because Paul had decided to sail past Ephesus so as not to lose time in Asia, hurrying to be in Jerusalem for Pentecost if possible.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "festival"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πεντηκοστή",
+    "gloss": "Pentecost"
+   },
+   {
+    "lemma": "σπεύδω",
+    "gloss": "hurry"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Troas to Miletus by sea.",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως μὴ γένηται αὐτῷ χρονοτριβῆσαι ἐν τῇ Ἀσίᾳ",
+    "gloss": "so that he might not spend time in Asia",
+    "class": "negative_purpose",
+    "who": "Paul"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "20.15 the Byzantine tradition adds 'καὶ μείναντες ἐν Τρωγυλλίῳ' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.17a",
+  "ref": "Acts.20.17",
+  "end": "Acts.20.21",
+  "heb": "δουλεύων τῷ κυρίῳ μετὰ πάσης ταπεινοφροσύνης ⸀καὶ δακρύων … διαμαρτυρόμενος Ἰουδαίοις τε καὶ Ἕλλησιν τὴν ⸀εἰς θεὸν μετάνοιαν καὶ ⸀πίστιν εἰς τὸν κύριον ἡμῶν ⸀Ἰησοῦν",
+  "gloss": "serving the Lord with all humility and tears … testifying to Jews and Greeks repentance toward God and faith in our Lord Jesus",
+  "claim": "The narrator states that Paul summoned the Ephesian elders to Miletus; Paul reminds them how he lived among them from the first day, serving the Lord with humility, tears and trials from Jewish plots, holding back nothing profitable, teaching publicly and house to house, testifying to Jews and Greeks repentance toward God and faith in the Lord Jesus.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the elders of the church of Ephesus",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "himself",
+    "ref": "Acts.20.19",
+    "note": "served the Lord with all humility, tears and trials; held back nothing profitable"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "topics": [
+   "repentance",
+   "faith",
+   "service",
+   "teaching"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ταπεινοφροσύνη",
+    "gloss": "humility"
+   },
+   {
+    "lemma": "μετάνοια",
+    "gloss": "repentance"
+   },
+   {
+    "lemma": "πίστις",
+    "gloss": "faith"
+   },
+   {
+    "lemma": "διαμαρτύρομαι",
+    "gloss": "testify"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "first-person address recalling past conduct to gathered elders"
+  },
+  "setting": "Miletus; audience the Ephesian elders.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.22a",
+  "ref": "Acts.20.22",
+  "end": "Acts.20.24",
+  "heb": "δεδεμένος ἐγὼ⸃ τῷ πνεύματι πορεύομαι εἰς Ἰερουσαλήμ … τὸ πνεῦμα τὸ ἅγιον κατὰ πόλιν διαμαρτύρεταί ⸀μοι λέγον ὅτι δεσμὰ ⸂καὶ θλίψεις με⸃ μένουσιν … οὐδενὸς ⸀λόγου ⸀ποιοῦμαι τὴν ⸀ψυχὴν τιμίαν ἐμαυτῷ ὡς ⸀τελειῶσαι τὸν δρόμον ⸀μου",
+  "gloss": "bound in the spirit I am going to Jerusalem … the Holy Spirit testifies to me in every city saying that bonds and afflictions await me … I count my life of no value to myself, so as to finish my course",
+  "claim": "Paul tells the elders that, bound in the spirit, he goes to Jerusalem not knowing what will happen except that the Holy Spirit testifies in every city that bonds and afflictions await him, and that he counts his life of no value to himself in order to finish his course and the ministry received from the Lord Jesus, to testify the gospel of God's grace.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "spirit",
+   "suffering",
+   "ministry",
+   "gospel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δέω",
+    "gloss": "bind"
+   },
+   {
+    "lemma": "θλῖψις",
+    "gloss": "affliction"
+   },
+   {
+    "lemma": "δρόμος",
+    "gloss": "course"
+   },
+   {
+    "lemma": "διακονία",
+    "gloss": "ministry"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "first-person address with καὶ νῦν ἰδού transition"
+  },
+  "setting": "Miletus.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὡς ⸀τελειῶσαι τὸν δρόμον ⸀μου",
+    "gloss": "so as to finish my course",
+    "class": "purpose",
+    "who": "Paul"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οὐδενὸς ⸀λόγου ⸀ποιοῦμαι τὴν ⸀ψυχὴν τιμίαν ἐμαυτῷ ὡς ⸀τελειῶσαι τὸν δρόμον ⸀μου",
+   "note": "Paul ranks completing his course and ministry above his own life"
+  },
+  "links": [],
+  "divergence": "20.24 the Byzantine tradition reads 'ἀλλ’ οὐδενὸς λόγον ποιοῦμαι, οὐδὲ ἔχω τὴν ψυχήν μου τιμίαν ... μετὰ χαρᾶς' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": "τῷ πνεύματι (20.22) may be Paul's own spirit or the Holy Spirit.",
+  "flag": null
+ },
+ {
+  "id": "Acts.20.25a",
+  "ref": "Acts.20.25",
+  "end": "Acts.20.27",
+  "heb": "οὐκέτι ὄψεσθε τὸ πρόσωπόν μου ὑμεῖς πάντες … καθαρός ⸀εἰμι ἀπὸ τοῦ αἵματος πάντων, οὐ γὰρ ὑπεστειλάμην τοῦ μὴ ἀναγγεῖλαι ⸂πᾶσαν τὴν βουλὴν τοῦ θεοῦ ὑμῖν",
+  "gloss": "none of you will see my face again … I am clean from the blood of all, for I did not shrink from declaring to you the whole counsel of God",
+  "claim": "Paul tells the elders he knows none of them will see his face again, and testifies that he is clean from the blood of all because he did not shrink from declaring to them the whole counsel of God.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "himself",
+    "ref": "Acts.20.26",
+    "note": "καθαρός εἰμι ἀπὸ τοῦ αἵματος πάντων"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "blood",
+   "responsibility",
+   "counsel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καθαρός",
+    "gloss": "clean"
+   },
+   {
+    "lemma": "αἷμα",
+    "gloss": "blood"
+   },
+   {
+    "lemma": "βουλή",
+    "gloss": "counsel"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "first-person testimony formula μαρτύρομαι ὑμῖν"
+  },
+  "setting": "Miletus.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διότι μαρτύρομαι ὑμῖν",
+    "gloss": "therefore I testify to you",
+    "class": "causal",
+    "who": "Paul"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.18.6",
+    "type": "repetition",
+    "note": "'καθαρὸς ἐγώ' with the blood formula"
+   },
+   {
+    "ref": "Acts.20.38",
+    "type": "back_reference",
+    "note": "20.38 recalls 'οὐκέτι ... τὸ πρόσωπον αὐτοῦ' as a word Paul had spoken"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.28a",
+  "ref": "Acts.20.28",
+  "end": "Acts.20.28",
+  "heb": "ἐν ᾧ ὑμᾶς τὸ πνεῦμα τὸ ἅγιον ἔθετο ἐπισκόπους, ποιμαίνειν τὴν ἐκκλησίαν τοῦ ⸀θεοῦ, ἣν περιεποιήσατο διὰ τοῦ ⸂αἵματος τοῦ ἰδίου",
+  "gloss": "among which the Holy Spirit has made you overseers, to shepherd the church of God, which he acquired through the blood of his own",
+  "claim": "Paul exhorts the elders to take heed to themselves and the whole flock, in which the Holy Spirit made them overseers to shepherd the church of God, which he acquired through his own blood (or the blood of his own one).",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "shepherd",
+   "church",
+   "blood",
+   "overseer"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπίσκοπος",
+    "gloss": "overseer"
+   },
+   {
+    "lemma": "ποιμαίνω",
+    "gloss": "shepherd"
+   },
+   {
+    "lemma": "περιποιέομαι",
+    "gloss": "acquire"
+   },
+   {
+    "lemma": "αἷμα",
+    "gloss": "blood"
+   }
+  ],
+  "form": {
+   "label": "exhortation",
+   "criterion": "imperative προσέχετε addressed to the elders"
+  },
+  "setting": "Miletus.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ποιμαίνειν τὴν ἐκκλησίαν",
+    "gloss": "to shepherd the church (purpose of appointment)",
+    "class": "purpose",
+    "who": "the Holy Spirit"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "20.28 'τοῦ θεοῦ' (SBL) vs 'τοῦ κυρίου' and 'τοῦ κυρίου καὶ θεοῦ' in other manuscripts; 'τοῦ αἵματος τοῦ ἰδίου' vs 'τοῦ ἰδίου αἵματος' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": "'τοῦ αἵματος τοῦ ἰδίου' can be read 'his own blood' or 'the blood of his own [one]'; the subject of περιεποιήσατο is God by syntax.",
+  "flag": {
+   "reason": "Reading of 'τοῦ ἰδίου' (adjective or substantive) uncertain."
+  }
+ },
+ {
+  "id": "Acts.20.29a",
+  "ref": "Acts.20.29",
+  "end": "Acts.20.31",
+  "heb": "εἰσελεύσονται μετὰ τὴν ἄφιξίν μου λύκοι βαρεῖς εἰς ὑμᾶς μὴ φειδόμενοι τοῦ ποιμνίου … διὸ γρηγορεῖτε",
+  "gloss": "after my departure savage wolves will come in among you, not sparing the flock … therefore be watchful",
+  "claim": "Paul predicts that after his departure savage wolves will come in not sparing the flock, and men from among them will speak perverse things to draw away disciples; he tells them to be watchful, remembering his three years of warning each one with tears.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "future false teachers",
+    "ref": "Acts.20.29",
+    "note": "λύκοι βαρεῖς; men speaking διεστραμμένα"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "prediction",
+   "wolf",
+   "teaching",
+   "vigilance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λύκος",
+    "gloss": "wolf"
+   },
+   {
+    "lemma": "διαστρέφω",
+    "gloss": "pervert"
+   },
+   {
+    "lemma": "γρηγορέω",
+    "gloss": "watch"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "prediction with future verbs followed by διό imperative"
+  },
+  "setting": "Miletus.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "τοῦ ἀποσπᾶν τοὺς μαθητὰς ὀπίσω ⸀ἑαυτῶν",
+    "gloss": "to draw away the disciples after themselves",
+    "class": "purpose",
+    "who": "the perverse speakers"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.32a",
+  "ref": "Acts.20.32",
+  "end": "Acts.20.32",
+  "heb": "παρατίθεμαι ⸀ὑμᾶς τῷ ⸀θεῷ καὶ τῷ λόγῳ τῆς χάριτος αὐτοῦ, τῷ δυναμένῳ ⸀οἰκοδομῆσαι καὶ δοῦναι ⸀τὴν κληρονομίαν ἐν τοῖς ἡγιασμένοις πᾶσιν",
+  "gloss": "I commit you to God and to the word of his grace, which is able to build up and to give the inheritance among all the sanctified",
+  "claim": "Paul commits the elders to God and to the word of his grace, able to build up and give the inheritance among all who are sanctified.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "the_text"
+  ],
+  "topics": [
+   "word",
+   "grace",
+   "inheritance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "λόγος",
+    "gloss": "word"
+   },
+   {
+    "lemma": "χάρις",
+    "gloss": "grace"
+   },
+   {
+    "lemma": "κληρονομία",
+    "gloss": "inheritance"
+   },
+   {
+    "lemma": "ἁγιάζω",
+    "gloss": "sanctify"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "commendation formula καὶ τὰ νῦν παρατίθεμαι"
+  },
+  "setting": "Miletus.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "τῷ δυναμένῳ may refer to God or to the word.",
+  "flag": null
+ },
+ {
+  "id": "Acts.20.33a",
+  "ref": "Acts.20.33",
+  "end": "Acts.20.35",
+  "heb": "μνημονεύειν τε τῶν λόγων τοῦ κυρίου Ἰησοῦ ὅτι αὐτὸς εἶπεν Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν",
+  "gloss": "and to remember the words of the Lord Jesus, that he himself said: It is more blessed to give than to receive",
+  "claim": "Paul states that he coveted no one's silver, gold or clothing, that his own hands served his needs and his companions', and that by labouring so one must help the weak and remember the Lord Jesus' words, 'It is more blessed to give than to receive'.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Ephesian elders",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "himself",
+    "ref": "Acts.20.33",
+    "note": "coveted no one's silver, gold or clothing"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "work",
+   "wealth",
+   "weakness",
+   "giving"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κοπιάω",
+    "gloss": "labour"
+   },
+   {
+    "lemma": "ἀσθενέω",
+    "gloss": "be weak"
+   },
+   {
+    "lemma": "μακάριος",
+    "gloss": "blessed"
+   },
+   {
+    "lemma": "δίδωμι",
+    "gloss": "give"
+   }
+  ],
+  "form": {
+   "label": "farewell discourse",
+   "criterion": "first-person self-description and citation of a saying"
+  },
+  "setting": "Miletus.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν",
+   "note": "giving is ranked more blessed than receiving (attributed to the Lord Jesus)"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.20.36a",
+  "ref": "Acts.20.36",
+  "end": "Acts.20.38",
+  "heb": "ὀδυνώμενοι μάλιστα ἐπὶ τῷ λόγῳ ᾧ εἰρήκει ὅτι οὐκέτι μέλλουσιν τὸ πρόσωπον αὐτοῦ θεωρεῖν",
+  "gloss": "grieving most of all at the word which he had spoken, that they would no longer see his face",
+  "claim": "The narrator states that Paul knelt and prayed with them all, there was much weeping, they embraced and kissed him, grieving most at his word that they would not see his face again, and escorted him to the ship.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "farewell",
+   "prayer",
+   "grief"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὀδυνάομαι",
+    "gloss": "grieve"
+   },
+   {
+    "lemma": "πρόσωπον",
+    "gloss": "face"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Miletus harbour.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ὀδυνώμενοι μάλιστα",
+   "note": "superlative: of their griefs, the word about not seeing him again grieved them most"
+  },
+  "links": [
+   {
+    "ref": "Acts.20.25",
+    "type": "back_reference",
+    "note": "'ᾧ εἰρήκει ὅτι οὐκέτι ... τὸ πρόσωπον' recalls οὐκέτι ὄψεσθε τὸ πρόσωπόν μου"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.1a",
+  "ref": "Acts.21.1",
+  "end": "Acts.21.3",
+  "heb": "εὐθυδρομήσαντες ἤλθομεν εἰς τὴν ⸀Κῶ, τῇ δὲ ἑξῆς εἰς τὴν Ῥόδον, κἀκεῖθεν εἰς Πάταρα",
+  "gloss": "running a straight course we came to Cos, the next day to Rhodes, and from there to Patara",
+  "claim": "The narrator states that 'we' sailed via Cos, Rhodes and Patara, boarded a ship crossing to Phoenicia, passed Cyprus on the left and landed at Tyre where the ship was to unload its cargo.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "journey",
+   "ship"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐθυδρομέω",
+    "gloss": "run a straight course"
+   },
+   {
+    "lemma": "πλοῖον",
+    "gloss": "ship"
+   }
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "sequence of travel verbs with place names (κατήντησαν, ἤλθομεν, εἰς + toponym)"
+  },
+  "setting": "Miletus to Tyre by sea.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "21.1 'Κῶ' (SBL) vs 'Κῶν' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.4a",
+  "ref": "Acts.21.4",
+  "end": "Acts.21.6",
+  "heb": "οἵτινες τῷ Παύλῳ ἔλεγον διὰ τοῦ πνεύματος μὴ ⸀ἐπιβαίνειν εἰς ⸀Ἱεροσόλυμα",
+  "gloss": "who were telling Paul through the Spirit not to go up to Jerusalem",
+  "claim": "The narrator states that at Tyre they found disciples and stayed seven days; these told Paul through the Spirit not to go up to Jerusalem; all with wives and children escorted them out, they knelt and prayed on the beach and parted.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "spirit",
+   "prayer",
+   "farewell"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "Spirit"
+   },
+   {
+    "lemma": "ἐπιβαίνω",
+    "gloss": "go up"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Tyre.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The text does not separate what the Spirit disclosed from the disciples' urging; cf. Paul 'bound in the spirit' to go (Acts.20.22).",
+  "flag": null
+ },
+ {
+  "id": "Acts.21.7a",
+  "ref": "Acts.21.7",
+  "end": "Acts.21.9",
+  "heb": "εἰς τὸν οἶκον Φιλίππου τοῦ εὐαγγελιστοῦ ὄντος ἐκ τῶν ἑπτὰ … θυγατέρες ⸂τέσσαρες παρθένοι⸃ προφητεύουσαι",
+  "gloss": "into the house of Philip the evangelist, who was one of the seven … four virgin daughters who prophesied",
+  "claim": "The narrator states that they came via Ptolemais to Caesarea and stayed with Philip the evangelist, one of the seven, who had four virgin daughters who prophesied.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "prophecy",
+   "household",
+   "hospitality"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐαγγελιστής",
+    "gloss": "evangelist"
+   },
+   {
+    "lemma": "παρθένος",
+    "gloss": "virgin"
+   },
+   {
+    "lemma": "προφητεύω",
+    "gloss": "prophesy"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Ptolemais and Caesarea.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.6.5",
+    "type": "back_reference",
+    "note": "'ἐκ τῶν ἑπτά' recalls the seven chosen, including Φίλιππον"
+   },
+   {
+    "ref": "Acts.8.40",
+    "type": "callback",
+    "note": "Philip reaching Καισάρεια"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.10a",
+  "ref": "Acts.21.10",
+  "end": "Acts.21.11",
+  "heb": "Τάδε λέγει τὸ πνεῦμα τὸ ἅγιον Τὸν ἄνδρα οὗ ἐστιν ἡ ζώνη αὕτη, οὕτως δήσουσιν ἐν Ἰερουσαλὴμ οἱ Ἰουδαῖοι καὶ παραδώσουσιν εἰς χεῖρας ἐθνῶν",
+  "gloss": "Thus says the Holy Spirit: The man whose belt this is, thus the Jews in Jerusalem will bind and hand over into the hands of the Gentiles",
+  "claim": "The narrator states that a prophet named Agabus came from Judea, bound his own feet and hands with Paul's belt and declared that the Holy Spirit says the Jews in Jerusalem will bind the owner of this belt and hand him over to the Gentiles.",
+  "speaker": {
+   "type": "god",
+   "name": "τὸ πνεῦμα τὸ ἅγιον (the Holy Spirit)",
+   "mediator": "Agabus"
+  },
+  "addressee": "Paul and his companions",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "prophecy",
+   "binding",
+   "sign"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προφήτης",
+    "gloss": "prophet"
+   },
+   {
+    "lemma": "ζώνη",
+    "gloss": "belt"
+   },
+   {
+    "lemma": "δέω",
+    "gloss": "bind"
+   },
+   {
+    "lemma": "παραδίδωμι",
+    "gloss": "hand over"
+   }
+  ],
+  "form": {
+   "label": "prophetic sign-act with messenger formula",
+   "criterion": "symbolic action followed by Τάδε λέγει τὸ πνεῦμα τὸ ἅγιον"
+  },
+  "setting": "Caesarea, house of Philip.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.11.28",
+    "type": "callback",
+    "note": "the prophet named Ἅγαβος"
+   },
+   {
+    "ref": "Acts.21.33",
+    "type": "callback",
+    "note": "δήσουσιν / ἐκέλευσε δεθῆναι: Paul is bound in Jerusalem (by the tribune); the text does not name this as fulfilment"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.12a",
+  "ref": "Acts.21.12",
+  "end": "Acts.21.14",
+  "heb": "ἐγὼ γὰρ οὐ μόνον δεθῆναι ἀλλὰ καὶ ἀποθανεῖν εἰς Ἰερουσαλὴμ ἑτοίμως ἔχω ὑπὲρ τοῦ ὀνόματος τοῦ κυρίου Ἰησοῦ … Τοῦ κυρίου τὸ θέλημα⸃ ⸀γινέσθω",
+  "gloss": "for I am ready not only to be bound but also to die in Jerusalem for the name of the Lord Jesus … The will of the Lord be done",
+  "claim": "The narrator states that 'we' and the locals begged Paul not to go up; Paul asks why they weep and break his heart, since he is ready not only to be bound but to die in Jerusalem for the name of the Lord Jesus; unpersuaded, they fell silent saying 'The Lord's will be done'.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "his companions and the Caesarean disciples",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "death",
+   "will",
+   "name"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀποθνῄσκω",
+    "gloss": "die"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   },
+   {
+    "lemma": "θέλημα",
+    "gloss": "will"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Caesarea.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οὐ μόνον δεθῆναι ἀλλὰ καὶ ἀποθανεῖν",
+   "note": "'not only ... but also': dying ranked as the greater readiness beyond being bound"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.15a",
+  "ref": "Acts.21.15",
+  "end": "Acts.21.17",
+  "heb": "ἄγοντες παρ’ ᾧ ξενισθῶμεν Μνάσωνί τινι Κυπρίῳ, ἀρχαίῳ μαθητῇ … ἀσμένως ⸀ἀπεδέξαντο ἡμᾶς οἱ ἀδελφοί",
+  "gloss": "bringing us to one with whom we should lodge, Mnason a Cypriot, an early disciple … the brothers received us gladly",
+  "claim": "The narrator states that 'we' went up to Jerusalem with Caesarean disciples who brought them to lodge with Mnason of Cyprus, an early disciple, and that the brothers in Jerusalem received them gladly.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "hospitality",
+   "journey"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ξενίζω",
+    "gloss": "lodge"
+   },
+   {
+    "lemma": "ἀρχαῖος",
+    "gloss": "early"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Caesarea to Jerusalem.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether Mnason lodged them in Jerusalem or on the way is not stated.",
+  "flag": null
+ },
+ {
+  "id": "Acts.21.18a",
+  "ref": "Acts.21.18",
+  "end": "Acts.21.19",
+  "heb": "ἐξηγεῖτο καθ’ ἓν ἕκαστον ὧν ἐποίησεν ὁ θεὸς ἐν τοῖς ἔθνεσιν διὰ τῆς διακονίας αὐτοῦ",
+  "gloss": "he related one by one the things God had done among the Gentiles through his ministry",
+  "claim": "The narrator states that the next day Paul with 'us' went to James with all the elders present, and he related in detail what God had done among the Gentiles through his ministry.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "ministry",
+   "gentile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξηγέομαι",
+    "gloss": "relate"
+   },
+   {
+    "lemma": "διακονία",
+    "gloss": "ministry"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem, before James and the elders.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.20a",
+  "ref": "Acts.21.20",
+  "end": "Acts.21.22",
+  "heb": "πόσαι μυριάδες εἰσὶν ⸂ἐν τοῖς Ἰουδαίοις⸃ τῶν πεπιστευκότων, καὶ πάντες ζηλωταὶ τοῦ νόμου ὑπάρχουσιν· κατηχήθησαν δὲ περὶ σοῦ ὅτι ἀποστασίαν διδάσκεις ἀπὸ Μωϋσέως",
+  "gloss": "how many tens of thousands there are among the Jews of those who have believed, and all are zealous for the law; and they have been informed about you that you teach apostasy from Moses",
+  "claim": "The narrator states that they glorified God; James and the elders tell Paul that there are many myriads of believing Jews, all zealots for the law, who have been told he teaches Jews among the Gentiles apostasy from Moses, not to circumcise their children or walk by the customs, and that they will certainly hear he has come.",
+  "speaker": {
+   "type": "collective",
+   "name": "James and the elders",
+   "mediator": null
+  },
+  "addressee": "Paul",
+  "evaluations": [
+   {
+    "evaluator": "James and the elders",
+    "of": "believing Jews",
+    "ref": "Acts.21.20",
+    "note": "πάντες ζηλωταὶ τοῦ νόμου"
+   },
+   {
+    "evaluator": "the believing Jews (as reported)",
+    "of": "Paul",
+    "ref": "Acts.21.21",
+    "note": "said to teach apostasy from Moses"
+   }
+  ],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "law",
+   "circumcision",
+   "custom",
+   "report"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ζηλωτής",
+    "gloss": "zealot"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "ἀποστασία",
+    "gloss": "apostasy"
+   },
+   {
+    "lemma": "κατηχέω",
+    "gloss": "inform"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.23a",
+  "ref": "Acts.21.23",
+  "end": "Acts.21.25",
+  "heb": "ἵνα ⸀ξυρήσονται τὴν κεφαλήν, καὶ ⸀γνώσονται πάντες ὅτι ὧν κατήχηνται περὶ σοῦ οὐδέν ἐστιν, ἀλλὰ στοιχεῖς καὶ αὐτὸς ⸂φυλάσσων τὸν νόμον … φυλάσσεσθαι αὐτοὺς τό τε εἰδωλόθυτον ⸀καὶ αἷμα καὶ πνικτὸν καὶ πορνείαν",
+  "gloss": "that they may shave their heads, and all will know that there is nothing in what they have been told about you, but that you yourself also walk keeping the law … that they keep themselves from idol-offerings and blood and what is strangled and sexual immorality",
+  "claim": "James and the elders tell Paul to join four men under a vow, purify himself with them and pay their expenses so they may shave their heads, so that all will know the reports are nothing and that he keeps the law; concerning Gentile believers they say they wrote their decision that they abstain from idol-offerings, blood, what is strangled and sexual immorality.",
+  "speaker": {
+   "type": "collective",
+   "name": "James and the elders",
+   "mediator": null
+  },
+  "addressee": "Paul",
+  "evaluations": [],
+  "subject": [
+   "law"
+  ],
+  "topics": [
+   "vow",
+   "purification",
+   "law",
+   "gentile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἁγνίζω",
+    "gloss": "purify"
+   },
+   {
+    "lemma": "εὐχή",
+    "gloss": "vow"
+   },
+   {
+    "lemma": "εἰδωλόθυτον",
+    "gloss": "idol-offering"
+   },
+   {
+    "lemma": "πορνεία",
+    "gloss": "sexual immorality"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ⸀ξυρήσονται τὴν κεφαλήν",
+    "gloss": "so that they may shave their heads",
+    "class": "purpose",
+    "who": "James and the elders"
+   },
+   {
+    "marker": "other",
+    "heb": "καὶ ⸀γνώσονται πάντες",
+    "gloss": "and all will know",
+    "class": "result",
+    "who": "James and the elders"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.15.29",
+    "type": "repetition",
+    "note": "the list εἰδωλοθύτων, αἵματος, πνικτῶν, πορνείας; 'ἀπεστείλαμεν κρίναντες' refers back to the letter"
+   }
+  ],
+  "divergence": "21.25 the Byzantine tradition adds 'μηδὲν τοιοῦτον τηρεῖν αὐτούς, εἰ μὴ' before φυλάσσεσθαι; some witnesses omit 'καὶ πνικτόν' (unverified).",
+  "metaCandidate": "Nazirite vow and head-shaving with temple offerings (Num 6; Mishnah Nazir; Josephus)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.26a",
+  "ref": "Acts.21.26",
+  "end": "Acts.21.26",
+  "heb": "σὺν αὐτοῖς ἁγνισθεὶς εἰσῄει εἰς τὸ ἱερόν, διαγγέλλων τὴν ἐκπλήρωσιν τῶν ἡμερῶν τοῦ ἁγνισμοῦ",
+  "gloss": "having been purified with them he entered the temple, announcing the completion of the days of purification",
+  "claim": "The narrator states that Paul took the men the next day, was purified with them, and entered the temple announcing the completion of the days of purification until the offering was made for each.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "purification",
+   "temple",
+   "offering"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἁγνισμός",
+    "gloss": "purification"
+   },
+   {
+    "lemma": "προσφορά",
+    "gloss": "offering"
+   },
+   {
+    "lemma": "ἱερόν",
+    "gloss": "temple"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem temple.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.27a",
+  "ref": "Acts.21.27",
+  "end": "Acts.21.29",
+  "heb": "οὗτός ἐστιν ὁ ἄνθρωπος ὁ κατὰ τοῦ λαοῦ καὶ τοῦ νόμου καὶ τοῦ τόπου τούτου πάντας ⸀πανταχῇ διδάσκων, ἔτι τε καὶ Ἕλληνας εἰσήγαγεν εἰς τὸ ἱερὸν καὶ κεκοίνωκεν τὸν ἅγιον τόπον τοῦτον",
+  "gloss": "this is the man who teaches all everywhere against the people and the law and this place, and moreover he has brought Greeks into the temple and defiled this holy place",
+  "claim": "The narrator states that Jews from Asia saw Paul in the temple near the end of the seven days and stirred the crowd, crying that he teaches everywhere against the people, the law and this place and has brought Greeks into the temple and defiled it; the narrator explains they had seen Trophimus the Ephesian with him in the city and supposed Paul brought him into the temple.",
+  "speaker": {
+   "type": "collective",
+   "name": "Jews from Asia",
+   "mediator": null
+  },
+  "addressee": "men of Israel in the temple",
+  "evaluations": [
+   {
+    "evaluator": "Jews from Asia",
+    "of": "Paul",
+    "ref": "Acts.21.28",
+    "note": "teaches against people, law and place; defiled the holy place"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the accusation",
+    "ref": "Acts.21.29",
+    "note": "ἐνόμιζον: based on supposition from seeing Trophimus in the city"
+   }
+  ],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "temple",
+   "accusation",
+   "defilement",
+   "gentile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κοινόω",
+    "gloss": "defile"
+   },
+   {
+    "lemma": "ἱερόν",
+    "gloss": "temple"
+   },
+   {
+    "lemma": "τόπος",
+    "gloss": "place"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem temple.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Temple balustrade warning inscriptions forbidding Gentiles (Greek inscriptions; Josephus, War 5.193-194, Ant. 15.417)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.30a",
+  "ref": "Acts.21.30",
+  "end": "Acts.21.32",
+  "heb": "ἐκινήθη τε ἡ πόλις ὅλη … ζητούντων ⸀τε αὐτὸν ἀποκτεῖναι ἀνέβη φάσις τῷ χιλιάρχῳ τῆς σπείρης",
+  "gloss": "the whole city was stirred … while they were seeking to kill him, word went up to the tribune of the cohort",
+  "claim": "The narrator states that the whole city was stirred, they dragged Paul out of the temple and the doors were shut; as they sought to kill him, word reached the tribune of the cohort, who ran down with soldiers and centurions, and they stopped beating Paul.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "riot",
+   "temple",
+   "soldier"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χιλίαρχος",
+    "gloss": "tribune"
+   },
+   {
+    "lemma": "σπεῖρα",
+    "gloss": "cohort"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem temple and its court.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman cohort garrisoned at the Antonia fortress adjoining the temple (Josephus, War 5.238-246)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.33a",
+  "ref": "Acts.21.33",
+  "end": "Acts.21.36",
+  "heb": "ἐκέλευσε δεθῆναι ἁλύσεσι δυσί … Αἶρε αὐτόν",
+  "gloss": "he ordered him to be bound with two chains … Away with him",
+  "claim": "The narrator states that the tribune seized Paul, ordered him bound with two chains and asked who he was and what he had done; the crowd shouted different things, so he ordered him taken to the barracks, and the soldiers carried him because of the crowd's violence as the multitude followed shouting 'Away with him'.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "arrest",
+   "chain",
+   "riot"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἅλυσις",
+    "gloss": "chain"
+   },
+   {
+    "lemma": "παρεμβολή",
+    "gloss": "barracks"
+   },
+   {
+    "lemma": "αἴρω",
+    "gloss": "take away"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem, temple steps to the barracks.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.21.11",
+    "type": "callback",
+    "note": "δεθῆναι echoes δήσουσιν in Agabus' word"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.21.37a",
+  "ref": "Acts.21.37",
+  "end": "Acts.21.40",
+  "heb": "οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος … Ἐγὼ ἄνθρωπος μέν εἰμι Ἰουδαῖος, Ταρσεὺς τῆς Κιλικίας, οὐκ ἀσήμου πόλεως πολίτης",
+  "gloss": "Are you not then the Egyptian … I am a Jewish man, a Tarsian of Cilicia, a citizen of no insignificant city",
+  "claim": "The tribune, surprised that Paul speaks Greek, asks whether he is the Egyptian who earlier stirred up and led four thousand sicarii into the desert; Paul declares he is a Jew of Tarsus in Cilicia, citizen of no insignificant city, and asks to speak; permitted, he motioned to the people and addressed them in the Hebrew dialect.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the tribune",
+  "evaluations": [
+   {
+    "evaluator": "the tribune",
+    "of": "Paul",
+    "ref": "Acts.21.38",
+    "note": "suspected of being the Egyptian insurrectionist"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "citizenship",
+   "identity",
+   "language"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Αἰγύπτιος",
+    "gloss": "Egyptian"
+   },
+   {
+    "lemma": "σικάριος",
+    "gloss": "assassin"
+   },
+   {
+    "lemma": "πολίτης",
+    "gloss": "citizen"
+   },
+   {
+    "lemma": "Ἑβραΐς",
+    "gloss": "Hebrew"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem, steps of the barracks.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "The Egyptian prophet and the sicarii (Josephus, War 2.254-263; Ant. 20.169-172); Tarsus",
+  "ambiguity": "'Hebrew dialect' is not specified further (Hebrew or Aramaic).",
+  "flag": null
+ },
+ {
+  "id": "Acts.22.1a",
+  "ref": "Acts.22.1",
+  "end": "Acts.22.2",
+  "heb": "ἀκούσατέ μου τῆς πρὸς ὑμᾶς νυνὶ ἀπολογίας … μᾶλλον παρέσχον ἡσυχίαν",
+  "gloss": "hear my defence to you now … they gave more quiet",
+  "claim": "Paul asks the brothers and fathers to hear his defence; the narrator states that hearing him address them in the Hebrew dialect they became even quieter.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Jerusalem crowd (brothers and fathers)",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "defence",
+   "language"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀπολογία",
+    "gloss": "defence"
+   },
+   {
+    "lemma": "ἡσυχία",
+    "gloss": "quiet"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem, barracks steps.",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "μᾶλλον παρέσχον ἡσυχίαν",
+   "note": "comparative: greater quiet on hearing the Hebrew dialect than before"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.3a",
+  "ref": "Acts.22.3",
+  "end": "Acts.22.5",
+  "heb": "Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ παρὰ τοὺς πόδας Γαμαλιήλ … ἄξων καὶ τοὺς ἐκεῖσε ὄντας δεδεμένους εἰς Ἰερουσαλὴμ ἵνα τιμωρηθῶσιν",
+  "gloss": "I am a Jewish man, born in Tarsus of Cilicia, but brought up in this city at the feet of Gamaliel … to bring also those who were there bound to Jerusalem so that they might be punished",
+  "claim": "Paul declares that he is a Jew born in Tarsus, raised in Jerusalem at Gamaliel's feet, trained strictly in the ancestral law, zealous for God as they are; that he persecuted this Way to death, binding men and women, as the high priest and council can testify, from whom he received letters to Damascus to bring prisoners to Jerusalem for punishment.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Jerusalem crowd",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "himself",
+    "ref": "Acts.22.3",
+    "note": "ζηλωτὴς ὑπάρχων τοῦ θεοῦ"
+   },
+   {
+    "evaluator": "Paul",
+    "of": "the crowd",
+    "ref": "Acts.22.3",
+    "note": "zealous for God καθὼς πάντες ὑμεῖς ἐστε σήμερον"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "persecution",
+   "law",
+   "zeal",
+   "letter"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ζηλωτής",
+    "gloss": "zealot"
+   },
+   {
+    "lemma": "ἀκρίβεια",
+    "gloss": "strictness"
+   },
+   {
+    "lemma": "διώκω",
+    "gloss": "persecute"
+   },
+   {
+    "lemma": "ἐπιστολή",
+    "gloss": "letter"
+   }
+  ],
+  "form": {
+   "label": "defence speech",
+   "criterion": "first-person autobiographical narrative within an ἀπολογία"
+  },
+  "setting": "Jerusalem, barracks steps.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα τιμωρηθῶσιν",
+    "gloss": "so that they might be punished",
+    "class": "purpose",
+    "who": "Paul (formerly)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.5.34",
+    "type": "callback",
+    "note": "the name Γαμαλιήλ"
+   },
+   {
+    "ref": "Acts.9.2",
+    "type": "back_reference",
+    "note": "letters (ἐπιστολάς) to Damascus to bring prisoners δεδεμένους to Jerusalem"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Gamaliel the Elder (rabbinic tradition; Josephus on his son Simeon)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.6a",
+  "ref": "Acts.22.6",
+  "end": "Acts.22.8",
+  "heb": "Σαοὺλ Σαούλ, τί με διώκεις; … Ἐγώ εἰμι Ἰησοῦς ὁ Ναζωραῖος ὃν σὺ διώκεις",
+  "gloss": "Saul, Saul, why do you persecute me? … I am Jesus the Nazarene whom you persecute",
+  "claim": "Paul recounts that near Damascus at midday a great light from heaven shone around him, he fell and heard a voice asking why Saul persecuted him; asked who he was, the voice declared 'I am Jesus the Nazarene whom you persecute'.",
+  "speaker": {
+   "type": "christ",
+   "name": "Jesus",
+   "mediator": "Paul (recounting)"
+  },
+  "addressee": "Saul (Paul)",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "vision",
+   "light",
+   "persecution"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φῶς",
+    "gloss": "light"
+   },
+   {
+    "lemma": "φωνή",
+    "gloss": "voice"
+   },
+   {
+    "lemma": "διώκω",
+    "gloss": "persecute"
+   },
+   {
+    "lemma": "Ναζωραῖος",
+    "gloss": "Nazarene"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "heavenly light and voice reported in first person"
+  },
+  "setting": "Road to Damascus, midday; recounted in Jerusalem.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.9.4",
+    "type": "repetition",
+    "note": "'Σαοὺλ Σαούλ, τί με διώκεις;' verbatim"
+   },
+   {
+    "ref": "Acts.9.5",
+    "type": "repetition",
+    "note": "'Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις'; here with ὁ Ναζωραῖος"
+   },
+   {
+    "ref": "Acts.26.14",
+    "type": "repetition",
+    "note": "same question in the later retelling"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.9a",
+  "ref": "Acts.22.9",
+  "end": "Acts.22.11",
+  "heb": "οἱ δὲ σὺν ἐμοὶ ὄντες τὸ μὲν φῶς ⸀ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν τοῦ λαλοῦντός μοι … κἀκεῖ σοι λαληθήσεται περὶ πάντων ὧν τέτακταί σοι ποιῆσαι",
+  "gloss": "those with me saw the light but did not hear the voice of the one speaking to me … and there you will be told about all that has been appointed for you to do",
+  "claim": "Paul recounts that his companions saw the light but did not hear the voice of the one speaking; asked what to do, the Lord told him to go into Damascus where he would be told all that was appointed for him; blinded by the glory of the light, he was led by hand into Damascus.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the Jerusalem crowd",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "vision",
+   "light",
+   "blindness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "τάσσω",
+    "gloss": "appoint"
+   },
+   {
+    "lemma": "ἀκούω",
+    "gloss": "hear"
+   }
+  ],
+  "form": {
+   "label": "defence speech",
+   "criterion": "first-person narrative within an ἀπολογία"
+  },
+  "setting": "Road to Damascus; recounted in Jerusalem.",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.9.7",
+    "type": "repetition",
+    "note": "the companions: 9.7 'ἀκούοντες μὲν τῆς φωνῆς, μηδένα δὲ θεωροῦντες' vs 22.9 'τὸ μὲν φῶς ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν'"
+   },
+   {
+    "ref": "Acts.9.6",
+    "type": "repetition",
+    "note": "'λαληθήσεταί σοι ὅ τι σε δεῖ ποιεῖν'"
+   }
+  ],
+  "divergence": "22.9 the Byzantine tradition adds 'καὶ ἔμφοβοι ἐγένοντο' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": "Whether ἀκούω with the accusative here (did not 'understand' the voice) and with the genitive in Acts.9.7 differ in sense is not settled by the text.",
+  "flag": null
+ },
+ {
+  "id": "Acts.22.12a",
+  "ref": "Acts.22.12",
+  "end": "Acts.22.16",
+  "heb": "Ὁ θεὸς τῶν πατέρων ἡμῶν προεχειρίσατό σε γνῶναι τὸ θέλημα αὐτοῦ καὶ ἰδεῖν τὸν δίκαιον καὶ ἀκοῦσαι φωνὴν ἐκ τοῦ στόματος αὐτοῦ, ὅτι ἔσῃ μάρτυς αὐτῷ πρὸς πάντας ἀνθρώπους … βάπτισαι καὶ ἀπόλουσαι τὰς ἁμαρτίας σου",
+  "gloss": "The God of our fathers has appointed you to know his will and to see the Righteous One and to hear a voice from his mouth, for you will be a witness for him to all people … be baptized and wash away your sins",
+  "claim": "Paul recounts that Ananias, devout according to the law and well attested by all the Jews there, came and restored his sight, and told him that the God of their fathers appointed him to know his will, see the Righteous One and hear his voice, because he would be his witness to all people, and told him to be baptized and wash away his sins calling on his name.",
+  "speaker": {
+   "type": "human",
+   "name": "Ananias",
+   "mediator": "Paul (recounting)"
+  },
+  "addressee": "Saul (Paul)",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "Ananias",
+    "ref": "Acts.22.12",
+    "note": "ἀνὴρ εὐλαβὴς κατὰ τὸν νόμον, well attested by all the Jews"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "witness",
+   "baptism",
+   "sin",
+   "calling"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προχειρίζομαι",
+    "gloss": "appoint"
+   },
+   {
+    "lemma": "δίκαιος",
+    "gloss": "righteous one"
+   },
+   {
+    "lemma": "μάρτυς",
+    "gloss": "witness"
+   },
+   {
+    "lemma": "ἀπολούω",
+    "gloss": "wash away"
+   }
+  ],
+  "form": {
+   "label": "defence speech",
+   "criterion": "reported speech of Ananias within Paul's first-person narrative"
+  },
+  "setting": "Damascus; recounted in Jerusalem.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὅτι ἔσῃ μάρτυς αὐτῷ",
+    "gloss": "for you will be a witness for him",
+    "class": "causal",
+    "who": "God of the fathers"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.9.17",
+    "type": "repetition",
+    "note": "'Σαοὺλ ἀδελφέ' and ἀναβλέπω"
+   },
+   {
+    "ref": "Acts.5.30",
+    "type": "formula",
+    "note": "'ὁ θεὸς τῶν πατέρων ἡμῶν'"
+   },
+   {
+    "ref": "Acts.7.52",
+    "type": "callback",
+    "note": "'τοῦ δικαίου' as title (also Acts.3.14)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.17a",
+  "ref": "Acts.22.17",
+  "end": "Acts.22.18",
+  "heb": "γενέσθαι με ἐν ἐκστάσει … Σπεῦσον καὶ ἔξελθε ἐν τάχει ἐξ Ἰερουσαλήμ, διότι οὐ παραδέξονταί ⸀σου μαρτυρίαν περὶ ἐμοῦ",
+  "gloss": "that I came to be in a trance … Hurry and go out quickly from Jerusalem, because they will not accept your testimony about me",
+  "claim": "Paul recounts that after returning to Jerusalem, while praying in the temple, he fell into a trance and saw the Lord telling him to leave Jerusalem quickly because they would not accept his testimony about him.",
+  "speaker": {
+   "type": "christ",
+   "name": "the Lord (αὐτόν; Jesus, cf. 22.8)",
+   "mediator": "Paul (recounting)"
+  },
+  "addressee": "Paul",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "vision",
+   "temple",
+   "testimony"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔκστασις",
+    "gloss": "trance"
+   },
+   {
+    "lemma": "μαρτυρία",
+    "gloss": "testimony"
+   },
+   {
+    "lemma": "παραδέχομαι",
+    "gloss": "accept"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+  },
+  "setting": "Jerusalem temple, in prayer; recounted to the Jerusalem crowd.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διότι οὐ παραδέξονταί ⸀σου μαρτυρίαν περὶ ἐμοῦ",
+    "gloss": "because they will not accept your testimony about me",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "αὐτόν is identified only by context with the Lord of 22.8-10.",
+  "flag": null
+ },
+ {
+  "id": "Acts.22.19a",
+  "ref": "Acts.22.19",
+  "end": "Acts.22.21",
+  "heb": "ἐγὼ ἤμην φυλακίζων καὶ δέρων κατὰ τὰς συναγωγὰς τοὺς πιστεύοντας ἐπὶ σέ … Πορεύου, ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε",
+  "gloss": "I was imprisoning and beating in the synagogues those who believe on you … Go, because I will send you far away to the Gentiles",
+  "claim": "Paul recounts that he answered the Lord that they know he imprisoned and beat believers in the synagogues and stood approving and guarding the garments when Stephen's blood was shed; the Lord replied 'Go, for I will send you far away to the Gentiles'.",
+  "speaker": {
+   "type": "christ",
+   "name": "the Lord",
+   "mediator": "Paul (recounting)"
+  },
+  "addressee": "Paul",
+  "evaluations": [
+   {
+    "evaluator": "Paul",
+    "of": "Stephen",
+    "ref": "Acts.22.20",
+    "note": "τοῦ μάρτυρός σου: your witness"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "gentile",
+   "sending",
+   "persecution",
+   "martyr"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξαποστέλλω",
+    "gloss": "send out"
+   },
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation, Gentile"
+   },
+   {
+    "lemma": "μάρτυς",
+    "gloss": "witness"
+   },
+   {
+    "lemma": "συνευδοκέω",
+    "gloss": "approve"
+   }
+  ],
+  "form": {
+   "label": "vision report",
+   "criterion": "ὅραμα/ἔκστασις with heavenly speech reported"
+  },
+  "setting": "Jerusalem temple; recounted to the Jerusalem crowd.",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε",
+    "gloss": "because I will send you far to the Gentiles",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Acts.7.58",
+    "type": "back_reference",
+    "note": "garments laid at the feet of Saul at Stephen's stoning"
+   },
+   {
+    "ref": "Acts.8.1",
+    "type": "repetition",
+    "note": "'συνευδοκῶν' of Saul at Stephen's death"
+   }
+  ],
+  "divergence": "22.20 the Byzantine tradition adds 'τῇ ἀναιρέσει αὐτοῦ' after συνευδοκῶν (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.22a",
+  "ref": "Acts.22.22",
+  "end": "Acts.22.24",
+  "heb": "Αἶρε ἀπὸ τῆς γῆς τὸν τοιοῦτον, οὐ γὰρ καθῆκεν αὐτὸν ζῆν … μάστιξιν ἀνετάζεσθαι αὐτὸν ἵνα ἐπιγνῷ δι’ ἣν αἰτίαν οὕτως ἐπεφώνουν αὐτῷ",
+  "gloss": "Away from the earth with such a man, for it is not fitting for him to live … to be examined by scourging so that he might learn for what reason they were shouting so against him",
+  "claim": "The narrator states that the crowd listened until this word and then shouted that such a man should be taken from the earth as unfit to live, throwing garments and dust; the tribune ordered Paul brought into the barracks and examined by scourging to learn why they shouted so.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [
+   {
+    "evaluator": "the crowd",
+    "of": "Paul",
+    "ref": "Acts.22.22",
+    "note": "οὐ γὰρ καθῆκεν αὐτὸν ζῆν: not fit to live"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "riot",
+   "interrogation",
+   "gentile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καθήκω",
+    "gloss": "be fitting"
+   },
+   {
+    "lemma": "μάστιξ",
+    "gloss": "scourge"
+   },
+   {
+    "lemma": "ἀνετάζω",
+    "gloss": "examine"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem, barracks.",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ἐπιγνῷ δι’ ἣν αἰτίαν οὕτως ἐπεφώνουν αὐτῷ",
+    "gloss": "so that he might learn for what cause they shouted",
+    "class": "purpose",
+    "who": "the tribune"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman interrogation under scourging of non-citizens",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.25a",
+  "ref": "Acts.22.25",
+  "end": "Acts.22.29",
+  "heb": "Εἰ ἄνθρωπον Ῥωμαῖον καὶ ἀκατάκριτον ἔξεστιν ὑμῖν μαστίζειν; … Ἐγὼ πολλοῦ κεφαλαίου τὴν πολιτείαν ταύτην ἐκτησάμην. ὁ δὲ Παῦλος ἔφη· Ἐγὼ δὲ καὶ γεγέννημαι",
+  "gloss": "Is it lawful for you to scourge a man who is a Roman and uncondemned? … I acquired this citizenship for a large sum. But Paul said: But I was even born so",
+  "claim": "Paul asks the centurion whether it is lawful to scourge an uncondemned Roman; told, the tribune asks and Paul affirms he is Roman; the tribune says he bought his citizenship for a large sum, Paul says he was born a citizen; the examiners withdrew and the tribune was afraid, having bound a Roman.",
+  "speaker": {
+   "type": "apostle",
+   "name": "Paul",
+   "mediator": null
+  },
+  "addressee": "the centurion and the tribune",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "citizenship",
+   "law",
+   "punishment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Ῥωμαῖος",
+    "gloss": "Roman"
+   },
+   {
+    "lemma": "πολιτεία",
+    "gloss": "citizenship"
+   },
+   {
+    "lemma": "ἀκατάκριτος",
+    "gloss": "uncondemned"
+   }
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "quoted speech introduced by a verb of saying (εἶπεν/λέγων/ἔφη)"
+  },
+  "setting": "Jerusalem, barracks.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Purchase of Roman citizenship under Claudius (Cassius Dio 60.17.5-6); Lex Porcia and Lex Julia on citizens",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Acts.22.30a",
+  "ref": "Acts.22.30",
+  "end": "Acts.22.30",
+  "heb": "βουλόμενος γνῶναι τὸ ἀσφαλὲς τὸ τί κατηγορεῖται ⸀ὑπὸ τῶν Ἰουδαίων … ἐκέλευσεν ⸀συνελθεῖν τοὺς ἀρχιερεῖς καὶ ⸀πᾶν τὸ ⸀συνέδριον",
+  "gloss": "wishing to know for certain why he was accused by the Jews … he ordered the chief priests and all the council to assemble",
+  "claim": "The narrator states that the next day the tribune, wishing to know the certain cause of the Jews' accusation, released Paul, ordered the chief priests and the whole Sanhedrin to assemble, and set Paul before them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of Acts",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "council",
+   "accusation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "συνέδριον",
+    "gloss": "council"
+   },
+   {
+    "lemma": "ἀρχιερεύς",
+    "gloss": "chief priest"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol-equivalent Greek narrative chain of aorist/imperfect verbs with δέ/καί connectives"
+  },
+  "setting": "Jerusalem.",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Roman tribune convening the Sanhedrin (Roman–Jewish jurisdiction in Judea)",
+  "ambiguity": null,
+  "flag": null
+ }
+]

@@ -1,0 +1,185 @@
+{
+ "unit": "Gen-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Gen.22.15a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "messenger of YHWH"
+   },
+   "reason": "The oath is YHWH's first-person speech (בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה) relayed by the messenger of YHWH who calls from heaven (22:15); divine speech relayed by an angel is typed god with the angel as mediator, which the entry lacked."
+  },
+  {
+   "op": "set",
+   "id": "Gen.21.17a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "Elohim",
+    "mediator": "messenger of Elohim"
+   },
+   "reason": "The messenger of God speaks God's first-person promise (כִּי־לְגוֹי גָּדוֹל אֲשִׂימֶנּוּ, 21:18); divine speech relayed by an angel is typed god with the angel as mediator, consistent with 22.15a. The shift between third and first person remains flagged."
+  },
+  {
+   "op": "set",
+   "id": "Gen.22.11a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "messenger of YHWH"
+   },
+   "reason": "The messenger of YHWH speaks in God's first person (וְלֹא חָשַׂכְתָּ … מִמֶּנִּי, 22:12); divine speech relayed by an angel is typed god with the angel as mediator, consistent with 22.15a. The shift between third and first person remains flagged."
+  },
+  {
+   "op": "set",
+   "id": "Gen.18.22a",
+   "field": "flag",
+   "value": {
+    "reason": "The Masoretic scribal tradition lists 18:22 among the tiqqune sopherim, reporting that the verse earlier read that YHWH was still standing before Abraham; the report has not been checked against the Masoretic lists and is unverified."
+   },
+   "reason": "The entry records a scribal-correction divergence at 18:22 but carried no flag; a recorded textual divergence requires a flag stating the uncertainty."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.18.22a",
+   "ref": "Gen.20.4",
+   "reason": "Gen 18:23 (הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע) and Gen 20:4 (הֲגוֹי גַּם־צַדִּיק תַּהֲרֹג) share only the common word צַדִּיק; the verbs differ and the text draws no connection between the two pleas, so the link rests on theme."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.20.4a",
+   "ref": "Gen.18.23",
+   "reason": "Gen 20:4 (הֲגוֹי גַּם־צַדִּיק תַּהֲרֹג) and Gen 18:23 (הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע) share only the common word צַדִּיק; the verbs differ and the text draws no connection between the two pleas, so the link rests on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.21.33a",
+   "ref": "Isa.40.28",
+   "note": "divine title with עוֹלָם: אֵל עוֹלָם (Gen 21:33) / אֱלֹהֵי עוֹלָם (Isa 40:28)",
+   "reason": "The note quoted אֱלֹהֵי עוֹלָם as if it stood in both passages; Gen 21:33 reads אֵל עוֹלָם. The note now quotes each form as printed; the passages share עוֹלָם in a divine title."
+  },
+  {
+   "op": "retarget",
+   "id": "Gen.19.12a",
+   "ref": "Gen.18.20",
+   "new": "Gen.18.21",
+   "note": "shared root: הַכְּצַעֲקָתָהּ (18:21) / צַעֲקָתָם (19:13)",
+   "reason": "The form צַעֲקָתָהּ quoted in the note stands in Gen 18:21 (הַכְּצַעֲקָתָהּ), not in 18:20, which has זַעֲקַת; the link is moved to 18:21 and quotes the actual forms, which share the noun צְעָקָה."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.18.9a",
+   "ref": "Gen.21.1",
+   "note": "וַיהוָה פָּקַד אֶת־שָׂרָה כַּאֲשֶׁר אָמָר וַיַּעַשׂ יְהוָה לְשָׂרָה כַּאֲשֶׁר דִּבֵּר",
+   "reason": "The note included לַמּוֹעֵד אֲשֶׁר־דִּבֶּר, which stands in Gen 21:2, not in the cited 21:1; the note now quotes 21:1 only, whose כַּאֲשֶׁר אָמָר marks the fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "Gen.22.3a",
+   "field": "flag",
+   "value": {
+    "reason": "The cohortative וְנָשׁוּבָה ('we will return', 22:5) and the yiqtol יִרְאֶה־לּוֹ ('will see / provide for himself', 22:8) are recorded as Abraham's words without inference about his intent."
+   },
+   "reason": "The flag called יִרְאֶה־לּוֹ a cohortative; the morphology tags it Vqi3ms, a third-masculine singular yiqtol."
+  },
+  {
+   "op": "set",
+   "id": "Gen.22.3a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Abraham",
+     "ref": "Gen.22.12",
+     "note": "The messenger of YHWH, speaking for God, declares that Abraham fears God (כִּי־יְרֵא אֱלֹהִים אַתָּה)."
+    }
+   ],
+   "reason": "The note added the analyst's inference that Abraham's statement in 22:8 'is matched by the ram', which the text does not state; the evaluation now records only what 22:12 says, and its evaluator is God speaking through the messenger, consistent with the speaker typing of 22.11a."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.17.9a",
+   "finding": "Gen.17.9a: the meta note says Herodotus 2.37 records Egyptian priestly circumcision; 2.37 states circumcision of Egyptians in general (for cleanliness).",
+   "reason": "The finding is correct: Herodotus 2.37 reports that the Egyptians circumcise themselves for cleanliness, without restricting the practice to priests. The meta field lies outside the fields these operations may set, so the matrix thread must change 'and 2.37 notes Egyptian priestly circumcision' to 'and 2.37 notes Egyptian circumcision for cleanliness'."
+  },
+  {
+   "op": "set",
+   "id": "Gen.25.29a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Esau",
+     "ref": "Gen.25.34",
+     "note": "The narrator states that Esau despised the birthright (וַיִּבֶז עֵשָׂו אֶת־הַבְּכֹרָה)."
+    }
+   ],
+   "reason": "Gen 25:34 closes with the narrator's explicit verdict on Esau (וַיִּבֶז עֵשָׂו אֶת־הַבְּכֹרָה); it was recorded only in the claim and the flag and was missing from the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Gen.25.29a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag only explained why the narrator's evaluation had been kept out of the evaluations field; with the evaluation now recorded there, nothing uncertain remains."
+  },
+  {
+   "op": "set",
+   "id": "Gen.20.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Abraham",
+     "ref": "Gen.20.7",
+     "note": "God tells Abimelech that Abraham is a prophet who will pray for him (כִּי־נָבִיא הוּא וְיִתְפַּלֵּל בַּעַדְךָ)."
+    }
+   ],
+   "reason": "God's designation of Abraham as נָבִיא is an evaluation of Abraham by God; it was recorded in the flag rather than in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Gen.20.6a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag held only the evaluation now recorded in the evaluations field; it stated no uncertainty."
+  },
+  {
+   "op": "set",
+   "id": "Gen.23.3a",
+   "field": "claim",
+   "value": "Abraham tells the Hittites that he is a resident alien among them and asks for a burial holding; they call him נְשִׂיא אֱלֹהִים ('a prince of God' or 'a mighty prince') among them and offer their choicest tombs; Abraham bows and asks them to intercede with Ephron son of Zohar to sell him the cave of Machpelah at the end of his field for its full price as a burial holding.",
+   "reason": "The claim rendered נְשִׂיא אֱלֹהִים as 'mighty prince' while the gloss gave 'prince of God', so the two fields took opposite sides of an ambiguity the flag declares open; the claim now gives both senses."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.19.23a",
+   "finding": "Gen.19.25 (verse): ENG reads 'and He overthrow those cities' (JPS: 'overthrew').",
+   "reason": "The displayed English of Gen 19:25 still reads 'He overthrow', where JPS 1917 reads 'He overthrew'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.25.29a",
+   "finding": "Gen.25.31 (verse): ENG reads 'thy birth right' (JPS: 'birthright').",
+   "reason": "Already resolved: the displayed English of Gen 25:31 now reads 'thy birthright'."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.17.19a",
+   "finding": "Gen.17.19 (verse): ENG opens with a doubled quotation mark (\"And God said: ''Nay\").",
+   "reason": "Already resolved: the displayed English of Gen 17:19 now opens with a single quotation mark ('Nay, but Sarah …')."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.21.6a",
+   "ref": "Gen.18.12",
+   "note": "shared root: וַתִּצְחַק שָׂרָה (18:12) / צְחֹק … יִצְחַק־לִי (21:6)",
+   "reason": "The note quoted וַיִּצְחָק, a form that stands in Gen 17:17, in neither linked verse; it now quotes the actual forms of 18:12 and 21:6, which share the root צחק."
+  }
+ ],
+ "unitemised": []
+}

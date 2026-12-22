@@ -1,0 +1,124 @@
+{
+ "unit": "Hab-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Hab.2.4a",
+   "field": "ambiguity",
+   "value": "The referent of 'his soul' (2.4) and of the arrogant man is not named; the Chaldean of chapter 1 is the nearest. YHWH's answer begins at 2.2 (וַיַּעֲנֵנִי יְהוָה), but the text does not mark where his speech ends, so the attribution of 2.4-5 to YHWH is not certain.",
+   "reason": "2.4-5 were assigned to YHWH with no note that the end of YHWH's quoted speech after 2.3 is unmarked."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.6a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the taunt",
+     "of": "the oppressor",
+     "ref": "Hab.2.8",
+     "note": "כִּי אַתָּה שַׁלּוֹתָ גּוֹיִם רַבִּים … מִדְּמֵי אָדָם: he plundered many nations and shed human blood"
+    }
+   ],
+   "reason": "The woe states a plain verdict on the oppressor, and the parallel entry 2.18a records the taunt's evaluation; the woe entries are made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the taunt",
+     "of": "the oppressor",
+     "ref": "Hab.2.10",
+     "note": "יָעַצְתָּ בֹּשֶׁת לְבֵיתֶךָ … וְחוֹטֵא נַפְשֶׁךָ: he devised shame for his house and sinned against his life"
+    }
+   ],
+   "reason": "The verdict of 2.10 on the oppressor was not recorded as an evaluation, unlike 2.18a."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.9a",
+   "field": "claim",
+   "value": "The taunt pronounces woe on one who gains unjust profit for his house to set his nest on high, declaring that he has devised shame for his house by cutting off many peoples and sinned against his life, for the stone cries out from the wall and the beam answers it from the woodwork.",
+   "reason": "2.11 is introduced by כִּי, a reason clause; the old claim rendered it as a result ('so that')."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the taunt",
+     "of": "the oppressor",
+     "ref": "Hab.2.12",
+     "note": "בֹּנֶה עִיר בְּדָמִים וְכוֹנֵן קִרְיָה בְּעַוְלָה: he builds a city with blood and founds a town on injustice"
+    }
+   ],
+   "reason": "The woe's condemnation of the city-builder was not recorded as an evaluation, unlike 2.18a."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the taunt",
+     "of": "the oppressor",
+     "ref": "Hab.2.16",
+     "note": "שָׂבַעְתָּ קָלוֹן מִכָּבוֹד: you are sated with shame rather than glory"
+    }
+   ],
+   "reason": "The verdict of 2.16 was not recorded as an evaluation, unlike 2.18a."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.15a",
+   "field": "divergence",
+   "value": "1QpHab and the Greek are reported to reflect הֵרָעֵל ('stagger') for MT וְהֵעָרֵל ('show foreskin') in 2.16 (unverified)",
+   "reason": "The old field quoted the Greek as καὶ σαλεύθητι, which is not the reported form; since the Greek could not be checked here, the specific wording is removed and the reading is kept as reported and unverified."
+  },
+  {
+   "op": "set",
+   "id": "Hab.2.18a",
+   "field": "ambiguity",
+   "value": "Where the nations' taunt ends is not marked; 2.20 (וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ) may belong to the taunt, to YHWH's answer, or to the prophet.",
+   "reason": "2.20 was assigned to the collective voice of the taunt with no note that the end of the taunt is open."
+  },
+  {
+   "op": "set",
+   "id": "Hab.3.2a",
+   "field": "ambiguity",
+   "value": "יָרֵאתִי יְהוָה פָּעָלְךָ may be read 'I feared, YHWH, your work' or, with the resumptive suffix of חַיֵּיהוּ, 'I feared; YHWH, your work, revive it in the midst of the years'.",
+   "reason": "The gloss made פָּעָלְךָ the object of יָרֵאתִי without disclosing the alternative construal."
+  },
+  {
+   "op": "set",
+   "id": "Hab.3.3a",
+   "field": "claim",
+   "value": "Habakkuk describes God coming from Teman and the Holy One from Mount Paran, his splendour covering the heavens, with pestilence before him; he stands and וַיְמֹדֶד the earth ('measures' or 'shakes'), looks and makes nations start, everlasting hills sink, and the tents of Cushan and Midian tremble.",
+   "reason": "The gloss rendered וַיְמֹדֶד 'measured' while the claim said 'shakes'; the claim now keeps both readings and the ambiguity is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Hab.3.3a",
+   "field": "ambiguity",
+   "value": "וַיְמֹדֶד (3.6) may derive from מדד ('measured') or from מוד ('shook'); the text does not decide.",
+   "reason": "The derivation of וַיְמֹדֶד is uncertain and had been resolved two different ways within the entry."
+  },
+  {
+   "op": "renote",
+   "id": "Hab.3.18a",
+   "ref": "2Sam.22.34",
+   "note": "2Sam 22.34 רגליו (ketiv; qere 'my feet') כָּאַיָּלוֹת וְעַל בָּמוֹתַי; Hab 3.19 רַגְלַי כָּאַיָּלוֹת וְעַל בָּמוֹתַי",
+   "reason": "2Sam 22.34 as printed reads ketiv רגליו and has no maqqef after וְעַל; the wording is shared with Habakkuk at the qere level, which the note now states."
+  },
+  {
+   "op": "nochange",
+   "id": "Hab.3.18a",
+   "finding": "Hab.3.19 (ENG): JPS 1917 prints 'GOD, the Lord'; the displayed line reads 'God, the Lord'.",
+   "reason": "The entry's own fields are unaffected (the excerpt keeps יְהוִהּ אֲדֹנָי and the gloss reads 'YHWH the Lord'); the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  }
+ ],
+ "unitemised": []
+}

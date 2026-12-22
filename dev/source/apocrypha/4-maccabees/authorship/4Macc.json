@@ -1,0 +1,491 @@
+{
+ "book": "4Macc",
+ "name": "4 Maccabees",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "4 Macc 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+1%3A1&version=NRSVUE",
+   "states": "Being about to set forth a most philosophical argument, whether pious reason is sole master of the passions, I would counsel you to attend earnestly to philosophy.",
+   "bearing": "First-person speaker addressing hearers ('you'); the book declares itself a philosophical discourse."
+  },
+  {
+   "ref": "4 Macc 1:7-12",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+1%3A7&version=NRSVUE",
+   "states": "The author will prove his thesis chiefly from the courage of Eleazar, the seven brothers and their mother, and will praise those who died 'at this season'.",
+   "bearing": "Indicates a commemorative occasion ('at this season'); the occasion itself is not named."
+  },
+  {
+   "ref": "4 Macc 3:19-21",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+3%3A19&version=NRSVUE",
+   "states": "The time calls us to the narrative demonstration; our fathers had deep peace, so that Seleucus Nicanor, king of Asia, allotted funds for their temple service.",
+   "bearing": "The author identifies himself with the Jewish people ('our fathers')."
+  },
+  {
+   "ref": "4 Macc 17:7-10",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+17%3A7&version=NRSVUE",
+   "states": "It would be fitting to inscribe an epitaph: here lie an aged priest, an aged woman and seven sons, killed through the violence of the tyrant who wished to destroy the polity of the Hebrews.",
+   "bearing": "Commemorative purpose; no author named."
+  },
+  {
+   "ref": "4 Macc 18:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+18%3A1&version=NRSVUE",
+   "states": "O Israelite children, offspring of the seed of Abraham, obey this law and be pious in every way, knowing that pious reason is master of the passions.",
+   "bearing": "Direct address to the audience: Israelites."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Macc 6:18-7:42",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+6%3A18&version=NRSVUE",
+   "states": "The martyrdoms of Eleazar and of seven brothers and their mother.",
+   "bearing": "The narrative 4 Maccabees uses as its proof; dependence is inference (2 Maccabees is not named)."
+  },
+  {
+   "ref": "4 Macc 18:10-19",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+18%3A10&version=NRSVUE",
+   "states": "The mother recalls that the father read them the law and the prophets: Abel, Isaac, Joseph, Phinehas, Hananiah, Azariah, Mishael, Daniel, and quoted Isaiah, David, Solomon, Ezekiel and Moses.",
+   "bearing": "The book's own testimony to a body of 'the law and the prophets' read in the household."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.10.6",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Another work of no little merit has been produced by the same writer [Josephus], On the Supremacy of Reason', which some called Maccabaicum because it contains the contests of the Hebrews recorded in the books of Maccabees.",
+   "direct_or_inference": "Direct attribution to Josephus.",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/54",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 13 (Josephus)",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Among Josephus' works is a book 'On all ruling wisdom' (or 'on the supremacy of reason') in which the martyr deaths of the Maccabeans are related, which is highly esteemed.",
+   "direct_or_inference": "Direct attribution to Josephus.",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Codices Sinaiticus and Alexandrinus",
+   "tier": 2,
+   "date": "4th-5th century AD (not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to contain 4 Maccabees. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://ccel.org/ccel/swete/greekot.iii.v.html",
+   "verified": "fetched; H. B. Swete, Introduction to the Old Testament in Greek, chapter on manuscripts (reference work)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Gregory of Nazianzus, Oration 15 (on the Maccabees)",
+   "tier": 5,
+   "date": "late 4th century AD (post-AD 300 reception)",
+   "states": "In Oration 15 (In Praise of the Maccabees) Gregory directs 'the studious and diligent' to 'the book' for the martyrs' story; the editor identifies it as 4 Maccabees, formerly titled On the Supremacy of Reason and ascribed to Josephus.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html",
+   "verified": "fetched; English rendering of Oration 15 (PG 35.912A-933A) on a personal Orthodox blog, translator not named",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Josephan authorship is rejected; the book is the work of an unknown Hellenistic Jew, a diatribe or epideictic oration, commonly dated in the 1st century AD (some proposals early 2nd c. AD), with provenance often proposed as Antioch or Alexandria.",
+   "holders": "NETS translation introduction (4 Maccabees, S. Westerholm; opened: an 'original composition in Greek' in 'a highly rhetorical and affected Greek style', but it does not discuss Josephus, genre labels or date); Oxford Handbook of the Apocrypha chapter; NPNF editor's footnote to EH 3.10.6 ('now universally considered spurious', fetched). Specific dates per scholar not verified. (the NPNF note is an editorial note of 1890, not an argued position; link: https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/54)",
+   "basis": "Style unlike Josephus; differences from Josephus' narrative; administrative detail at 4:2 (reported).",
+   "tier": 6,
+   "link": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/23-4makk-nets.pdf",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Early Christian writers to c. AD 300 and later reception (Eusebius EH 3.10.6; Jerome De vir. ill. 13) attribute the book to Josephus; modern critical scholarship rejects this. Recorded; the witnesses are not overruled by scholarship but are weighed against the book's style and content (Pass 2).",
+  "4 Macc 3:20 names 'Seleucus Nicanor' and 4:1-14 makes Apollonius the temple-robber, where 2 Macc 3 has Heliodorus under Seleucus (IV). Recorded without harmonizing.",
+  "The father's reading list (18:10-19) includes Daniel and the three youths alongside the law and the prophets; recorded as the book's testimony, not harmonized with tripartite canon lists."
+ ],
+ "author": {
+  "summary": "Not named in the book; Eusebius (EH 3.10.6) and Jerome attribute it to Josephus; scholarship rejects this; author unknown.",
+  "detail": "The author speaks in the first person as a philosopher-orator (1:1) and identifies with Israel ('our fathers', 3:20), but does not name himself. Eusebius and Jerome ascribe the work to Josephus. Modern scholarship regards the attribution as mistaken on grounds of style and content; the NPNF editor notes it is 'now universally considered spurious'."
+ },
+ "composition_date": {
+  "summary": "Not established; after the events (c. 167 BC) and, if dependent, after 2 Maccabees; scholarship mostly 1st c. AD.",
+  "detail": "The text gives no date. The Josephan attribution would place it in the late 1st century AD; scholarship, while rejecting Josephus, commonly dates it in the 1st century AD (range reported, not verified)."
+ },
+ "original_audience": {
+  "summary": "Direct: hearers addressed as 'Israelite children, offspring of the seed of Abraham' (18:1), gathered 'at this season' (1:10).",
+  "detail": "The book addresses its audience in the second person (1:1; 18:1) as Israelites descended from Abraham. The phrase 'at this season' (1:10) implies a commemorative occasion, not further identified. Greek language and philosophical register suggest diaspora Jews (inference).",
+  "basis": "direct: 1:1, 1:10, 18:1; inference for location"
+ },
+ "purpose_then": {
+  "summary": "Stated: to demonstrate that pious reason is master of the passions (1:1) and to praise the martyrs (1:10); exhort obedience to the law (18:1).",
+  "detail": "The book states its thesis and purpose plainly: a philosophical demonstration (1:1-12), praise of Eleazar, the seven brothers and their mother, and exhortation to obey the law (18:1-2)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; it reworks 2 Macc 6-7.",
+  "detail": "No canonical book cites 4 Maccabees. It stands in relation to 2 Maccabees as an exposition of its martyr narrative (inference). Inclusion in some Greek codices is reception (not verified this pass)."
+ },
+ "certainty": [
+  {
+   "claim": "The book's thesis and audience address.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Josephus wrote it.",
+   "tiers": "early Christian writers to c. AD 300, early versions and Jewish tradition vs modern critical scholarship",
+   "direct_or_inference": "Direct attribution by witnesses; rejected by scholarship",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date in the 1st century AD.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify the scholarly dating arguments (e.g. 4:2 'Syria, Phoenicia and Cilicia') against the NETS introduction and deSilva.",
+  "Identify the occasion of 'this season' (1:10).",
+  "Manuscript attestation (Sinaiticus, Alexandrinus) not verified.",
+  "Name the holders of the early-2nd-century proposal; establish whether any named scholar dates 4 Maccabees to the 1st century BC (if so, add a position)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -187,
+   "to": -164,
+   "basis": "Setting under Seleucus (3:20; 4:1-14) and Antiochus IV's persecution (4:15-18:24); BC dates conventional.",
+   "positions": [
+    {
+     "label": "Apollonius episode to the martyrdoms under Antiochus IV",
+     "from": -187,
+     "to": -164,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 1,
+   "to": 135,
+   "basis": "Not established; positions recorded.",
+   "positions": [
+    {
+     "label": "Josephan authorship per Eusebius and Jerome (Josephus' working life; years analyst's reckoning)",
+     "from": 70,
+     "to": 100,
+     "tiers": "early Christian writers to c. AD 300, early versions and Jewish tradition"
+    },
+    {
+     "label": "1st c. AD (majority, reported: NETS introduction; Oxford Handbook chapter; not verified)",
+     "from": 1,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "early 2nd c. AD (minority proposal reported in the same works; holders to be named; 'early' taken as AD 100-135 by the analyst)",
+     "from": 100,
+     "to": 135,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": 1,
+   "to": 135,
+   "basis": "Hearers at a commemorative 'season' (1:10); date not established.",
+   "positions": [
+    {
+     "label": "first hearers at the commemorative 'season' (1:10), within the composition positions (analyst's reckoning)",
+     "from": 1,
+     "to": 135,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named; Eusebius and Jerome: Josephus; scholarship rejects; author unknown",
+  "certainty": "Attribution contested; date not established (1st c. AD commonly)",
+  "basis": "Self-described philosophical discourse on pious reason (1:1) addressed to 'Israelite children' (18:1). Eusebius EH 3.10.6 and Jerome De vir. ill. 13 ascribe it to Josephus; scholarship regards this as spurious. Reworks 2 Macc 6-7.",
+  "audience": "Direct: Israelite hearers, offspring of Abraham (18:1), gathered 'at this season' (1:10)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.10.6 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Another work of no little merit has been produced by the same writer [Josephus], On the Supremacy of Reason', which some called Maccabaicum because it contains the contests of the Hebrews recorded in the books of Maccabees. Evidence: Direct attribution to Josephus..",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/54",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 13 (Josephus) (AD 392-393). Source type: early versions and Jewish tradition. Among Josephus' works is a book 'On all ruling wisdom' (or 'on the supremacy of reason') in which the martyr deaths of the Maccabeans are related, which is highly esteemed. Evidence: Direct attribution to Josephus..",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Codices Sinaiticus and Alexandrinus (4th-5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to contain 4 Maccabees. Not verified in this pass. Evidence: Not established.",
+    "link": "https://ccel.org/ccel/swete/greekot.iii.v.html",
+    "verified": "fetched; H. B. Swete, Introduction to the Old Testament in Greek, chapter on manuscripts (reference work)"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Gregory of Nazianzus, Oration 15 (on the Maccabees) (late 4th century AD (post-AD 300 reception)). Source type: early versions and Jewish tradition. In Oration 15 (In Praise of the Maccabees) Gregory directs 'the studious and diligent' to 'the book' for the martyrs' story; the editor identifies it as 4 Maccabees, formerly titled On the Supremacy of Reason and ascribed to Josephus. Evidence: Not established.",
+    "link": "https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html",
+    "verified": "fetched; English rendering of Oration 15 (PG 35.912A-933A) on a personal Orthodox blog, translator not named"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Josephan authorship is rejected; the book is the work of an unknown Hellenistic Jew, a diatribe or epideictic oration, commonly dated in the 1st century AD (some proposals early 2nd c. AD), with … Held by: NETS translation introduction (4 Maccabees, S. Westerholm; opened: an 'original composition in Greek' in 'a highly rhetorical and affected Greek …. Basis: Style unlike Josephus; differences from Josephus' narrative; administrative detail at 4:2 (reported).",
+    "link": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/23-4makk-nets.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "certainty",
+    "text": "The book's thesis and audience address.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Josephus wrote it.: confidence Contested; Direct attribution by witnesses; rejected by scholarship; supported by early Christian writers to c. AD 300, early versions and Jewish tradition vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "Date in the 1st century AD.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "date",
+    "text": "Dates of events: Setting under Seleucus (3:20; 4:1-14) and Antiochus IV's persecution (4:15-18:24); BC dates conventional. Positions: Apollonius episode to the martyrdoms under Antiochus IV (187–164 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of composition: Not established; positions recorded. Positions: Josephan authorship per Eusebius and Jerome (Josephus' working life; years analyst's reckoning) (AD 70–100; early Christian writers to c. AD 300, early versions and Jewish tradition); 1st c. AD (majority, reported: NETS introduction; Oxford Handbook chapter; not verified) (AD 1–100; modern critical scholarship); early 2nd c. AD (minority proposal reported in the same works; holders to be named; 'early' taken as AD 100-135 by the analyst) (AD 100–135; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of first reception: Hearers at a commemorative 'season' (1:10); date not established. Positions: first hearers at the commemorative 'season' (1:10), within the composition positions (analyst's reckoning) (AD 1–135; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1, 1:10, 18:1; inference for location",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 187–164 BC. Written: AD 1–135. First received: AD 1–135."
+ },
+ "sources": [
+  {
+   "title": "Eusebius EH 3.10 (BKV, NPNF)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/54",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, De viris illustribus (New Advent)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "NETS, 4 Maccabees (PDF)",
+   "link": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/23-4makk-nets.pdf",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "timeline.written; timeline.read",
+   "change": "Split the scholarly position into 1st c. AD (AD 1-100) and an early-2nd-century minority proposal (AD 100-135); removed the unsupported lower bound -63; recomputed envelopes (written 1 to 135; read 1 to 135).",
+   "reason": "The position was mislabelled and the envelope excluded a position the record reports."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses",
+   "change": "Added the codices and Gregory of Nazianzus, Oration 15, as unverified entries.",
+   "reason": "No manuscript witness was recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "scholarship[1]",
+   "change": "Merged the duplicate NPNF footnote entry into scholarship[0].",
+   "reason": "Listed twice; an editorial note rather than a scholar's argued position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (8 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (NETS, 4 Maccabees, introduction, S. Westerholm). An 'original composition in Greek' in 'a highly rhetorical and affected Greek style'; the introduction does not discuss Josephan authorship, genre labels (diatribe, epideictic) or a date of composition. The position is not supported by this page beyond Greek composition; holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (NETS, 4 Maccabees, introduction, S. Westerholm). An 'original composition in Greek' in 'a highly rhetorical and affected Greek style'; the introduction does not discuss Josephan authorship, genre labels (diatribe, epideictic) or a date of composition. The position is not supported by this page beyond Greek composition; holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://ccel.org/ccel/swete/greekot.iii.v.html\"",
+   "reason": "Swete says Sinaiticus contains '1 and 4 Maccabees' (fourth century) and that the second volume of Alexandrinus (fifth century) runs 'Hosea—4 Maccabees'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; H. B. Swete, Introduction to the Old Testament in Greek, chapter on manuscripts (reference work)\"",
+   "reason": "Swete says Sinaiticus contains '1 and 4 Maccabees' (fourth century) and that the second volume of Alexandrinus (fifth century) runs 'Hosea—4 Maccabees'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html\"",
+   "reason": "The page gives an English rendering of Oration 15 in which Gregory refers his hearers to 'the book' on the Maccabees, identified in a footnote as 4 Maccabees; the identification rests on the editor's footnote, and the translation's source is unstated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"none\" -> \"fetched; English rendering of Oration 15 (PG 35.912A-933A) on a personal Orthodox blog, translator not named\"",
+   "reason": "The page gives an English rendering of Oration 15 in which Gregory refers his hearers to 'the book' on the Maccabees, identified in a footnote as 4 Maccabees; the identification rests on the editor's footnote, and the translation's source is unstated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].states",
+   "change": "\"Reported by the auditor to treat the martyrs with this book in view. Not verified in this pass.\" -> \"In Oration 15 (In Praise of the Maccabees) Gregory directs 'the studious and diligent' to 'the book' for the martyrs' story; the editor identifies it as 4 Maccabees, formerly titled On the Supremacy of Reason and ascribed to Josephus.\"",
+   "reason": "The page's rendering of Oration 15 reads 'The studious and diligent will find the answers to these questions in the book', with a footnote identifying the book as the work 'formerly known under the title On the Supremacy of Reason and ascribed to Josephus'."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; Eusebius (EH 3.10.6) and Jerome attribute it to Josephus; scholarship rejects this; author unknown.",
+  "audience": "Direct: hearers addressed as 'Israelite children, offspring of the seed of Abraham' (18:1), gathered 'at this season' (1:10).",
+  "purpose": "Stated: to demonstrate that pious reason is master of the passions (1:1) and to praise the martyrs (1:10); exhort obedience to the law (18:1).",
+  "function": "The canon gives no explicit indication; it reworks 2 Macc 6-7.",
+  "dates": "Events: 187–164 BC. Written: AD 1–135. First received: AD 1–135.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.10.6 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Another work of no little merit has been produced by the same writer [Josephus], On the Supremacy of Reason', which some called Maccabaicum because it contains the contests of the Hebrews recorded in the books of Maccabees. Evidence: Direct attribution to Josephus..",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/54",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 13 (Josephus) (AD 392-393). Source type: early versions and Jewish tradition. Among Josephus' works is a book 'On all ruling wisdom' (or 'on the supremacy of reason') in which the martyr deaths of the Maccabeans are related, which is highly esteemed. Evidence: Direct attribution to Josephus..",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Codices Sinaiticus and Alexandrinus (4th-5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to contain 4 Maccabees. Not verified in this pass. Evidence: Not established.",
+    "link": "https://ccel.org/ccel/swete/greekot.iii.v.html",
+    "verified": "fetched; H. B. Swete, Introduction to the Old Testament in Greek, chapter on manuscripts (reference work)"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Gregory of Nazianzus, Oration 15 (on the Maccabees) (late 4th century AD (post-AD 300 reception)). Source type: early versions and Jewish tradition. In Oration 15 (In Praise of the Maccabees) Gregory directs 'the studious and diligent' to 'the book' for the martyrs' story; the editor identifies it as 4 Maccabees, formerly titled On the Supremacy of Reason and ascribed to Josephus. Evidence: Not established.",
+    "link": "https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html",
+    "verified": "fetched; English rendering of Oration 15 (PG 35.912A-933A) on a personal Orthodox blog, translator not named"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: Josephan authorship is rejected; the book is the work of an unknown Hellenistic Jew, a diatribe or epideictic oration, commonly dated in the 1st century AD (some proposals early 2nd c. AD), with … Held by: NETS translation introduction (4 Maccabees, S. Westerholm; opened: an 'original composition in Greek' in 'a highly rhetorical and affected Greek …. Basis: Style unlike Josephus; differences from Josephus' narrative; administrative detail at 4:2 (reported).",
+    "link": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/23-4makk-nets.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "certainty",
+    "text": "The book's thesis and audience address.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Josephus wrote it.: confidence Contested; Direct attribution by witnesses; rejected by scholarship; supported by early Christian writers to c. AD 300, early versions and Jewish tradition vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "Date in the 1st century AD.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "date",
+    "text": "Dates of events: Setting under Seleucus (3:20; 4:1-14) and Antiochus IV's persecution (4:15-18:24); BC dates conventional. Positions: Apollonius episode to the martyrdoms under Antiochus IV (187–164 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of composition: Not established; positions recorded. Positions: Josephan authorship per Eusebius and Jerome (Josephus' working life; years analyst's reckoning) (AD 70–100; early Christian writers to c. AD 300, early versions and Jewish tradition); 1st c. AD (majority, reported: NETS introduction; Oxford Handbook chapter; not verified) (AD 1–100; modern critical scholarship); early 2nd c. AD (minority proposal reported in the same works; holders to be named; 'early' taken as AD 100-135 by the analyst) (AD 100–135; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of first reception: Hearers at a commemorative 'season' (1:10); date not established. Positions: first hearers at the commemorative 'season' (1:10), within the composition positions (analyst's reckoning) (AD 1–135; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1, 1:10, 18:1; inference for location",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "book": "Ps151",
+ "name": "Psalm 151",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Ps 151 superscription (LXX; project Ps151 1.6, merged with v. 6)",
+   "link": "https://www.biblegateway.com/passage/?search=Psalm+151%3A1&version=NRSVUE",
+   "states": "Greek (project text, key 1.6): 'Οὗτος ὁ ψαλμὸς ἰδιόγραφος εἰς Δαυεὶδ καὶ ἔξωθεν τοῦ ἀριθμοῦ, ὅτε ἐμονομάκησεν τῷ Γολιάδ.' Literal rendering (analyst's): 'This psalm is written by David's own hand (or: is David's own), and outside the number, when he fought in single combat with Goliath.' The project's English for this key notes that the superscription is not translated in its source.",
+   "bearing": "The superscription attributes it to David and itself marks it as outside the number of the Psalms. The analyst's Swete source does not carry the superscription as a separate unit; wording taken from the fetched reference page."
+  },
+  {
+   "ref": "Ps 151:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Psalm+151%3A1-2&version=NRSVUE",
+   "states": "I was small among my brothers and youngest in my father's house; I tended my father's sheep; my hands made an instrument, my fingers tuned a harp.",
+   "bearing": "First-person voice of David's youth."
+  },
+  {
+   "ref": "Ps 151:7",
+   "link": "https://www.biblegateway.com/passage/?search=Psalm+151%3A7&version=NRSVUE",
+   "states": "I drew his own sword, beheaded him, and took away disgrace from the people of Israel.",
+   "bearing": "Retells 1 Sam 17:51."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1 Sam 16:1-13; 17:1-58",
+   "link": "https://www.biblegateway.com/passage/?search=1+Samuel+16%3A11&version=NASB",
+   "states": "David the youngest son, keeping the sheep, anointed by Samuel; David kills Goliath and cuts off his head with Goliath's sword.",
+   "bearing": "The narrative the psalm retells; the canon does not mention this psalm."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "11Q5 (11QPs-a), Great Psalms Scroll, Qumran Cave 11",
+   "tier": 2,
+   "date": "copy dated 1st century AD (reported)",
+   "states": "Contains two Hebrew compositions, 151A and 151B; 151A underlies Greek vv. 1-5; 151B is partially preserved and the rest of the Greek derives from it.",
+   "direct_or_inference": "Direct manuscript evidence (as reported in the fetched summary); relation to the Greek is scholarly analysis (Sanders).",
+   "link": "https://en.wikipedia.org/wiki/Psalm_151",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Greek codices Sinaiticus, Alexandrinus and Vaticanus",
+   "tier": 2,
+   "date": "4th-5th century AD (not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to carry the psalm with its 'outside the number' superscription. Not verified in this pass; no facsimile or description opened.",
+   "direct_or_inference": "Not established",
+   "link": "https://bible.ca/manuscripts/Book-of-Psalms-151-Chapter-151-Bible-Manuscript-Textual-Variants-Old-Testament-Tanakh-Septuagint-LXX-Masoretic-Text-MT-scribal-gloss-copying-error.htm",
+   "verified": "fetched; reference page citing the Lexham Bible Dictionary and the New Interpreter's Dictionary of the Bible (secondary; no facsimile opened)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "J. A. Sanders, editio princeps of 11QPs-a, DJD 4 (1965)",
+   "tier": 2,
+   "date": "edition 1965; manuscript reported as 1st century AD",
+   "states": "Named as the edition of 11Q5 col. XXVIII; not consulted in this pass (the record's description of 11Q5 rests on a Wikipedia summary).",
+   "direct_or_inference": "Not established",
+   "link": "https://zenon.dainst.org/Record/000047968/Description",
+   "verified": "fetched; library catalogue record (Zenon, German Archaeological Institute) confirming the edition",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Athanasius, Letter to Marcellinus",
+   "tier": 5,
+   "date": "c. AD 360s (post-AD 300 reception; not verified)",
+   "states": "Letter to Marcellinus 25 directs: if, though insignificant, you are selected for some sovereignty over your brothers, do not be exalted against them but chant Psalm 151, which is David's own.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.trinityorthodox.ca/documents/Athanasius-ToMarcellinus.pdf",
+   "verified": "fetched; English translation of the Letter to Marcellinus (translator not named on the page)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The Greek Ps 151 is a condensed amalgamation of two Hebrew psalms preserved in 11QPs-a; J. A. Sanders (editio princeps, ZAW 1963; DJD 4) called the Greek 'made from a truncated amalgamation of the two Hebrew psalms'.",
+   "holders": "J. A. Sanders, as quoted in the fetched reference summary",
+   "basis": "Comparison of 11QPs-a with LXX",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Psalm_151",
+   "verified": "fetched"
+  },
+  {
+   "position": "Text and transmission of Psalms 151-155 including Syriac versions.",
+   "holders": "John Strugnell, 'Notes on the Text and Transmission of the Apocryphal Psalms 151, 154 (= Syr. II) and 155 (= Syr. III)', Harvard Theological Review 59.3 (July 1966), 257-281",
+   "basis": "Textual study",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/notes-on-the-text-and-transmission-of-the-apocryphal-psalms-151-154-syr-ii-and-155-syr-iii/83D0C4BED9D9BE919F665D4B3C6D87AB",
+   "verified": "fetched; publisher's page (Cambridge Core) confirming the work, extract only"
+  }
+ ],
+ "conflicts": [
+  "The LXX superscription ascribes the psalm to David and at the same time says it is 'outside the number'. The text thus attests both attribution and non-canonical numbering; recorded as stated.",
+  "The Hebrew 151A/151B and the Greek differ in extent and content; which form is earlier is argued from the evidence (Sanders), not stated by any text."
+ ],
+ "author": {
+  "summary": "Superscription: David, 'his own composition'; not otherwise established.",
+  "detail": "The only attribution is the LXX superscription, which ascribes the psalm to David as his own composition. The Hebrew 11QPs-a text is also in David's first-person voice. No earlier witness consulted confirms or denies Davidic authorship; scholarship treats the Hebrew psalms as Second Temple compositions (inference, not verified this pass)."
+ },
+ "composition_date": {
+  "summary": "Not established; Hebrew form attested in 11QPs-a, a 1st-century AD copy (reported).",
+  "detail": "The latest possible date for the Hebrew compositions is the copying of 11Q5 (1st century AD per the fetched summary). No earlier bound is established beyond the event retold."
+ },
+ "original_audience": {
+  "summary": "Not stated.",
+  "detail": "The psalm names no addressee beyond its first-person narration. Its inclusion in a Qumran psalms scroll and in Greek Psalters is reception.",
+  "basis": "none in text"
+ },
+ "purpose_then": {
+  "summary": "Not stated; first-person remembrance of God's choice of the youngest son and the victory over Goliath.",
+  "detail": "The psalm states no purpose. Its content records God's choosing of David over his brothers and the removal of reproach from Israel (v. 7)."
+ },
+ "function_in_corpus": {
+  "summary": "The superscription itself places it 'outside the number' of the Psalms; it retells 1 Sam 16-17.",
+  "detail": "The only canonical positioning is self-positioning: the LXX superscription marks it as outside the number. No canonical book cites it."
+ },
+ "certainty": [
+  {
+   "claim": "Hebrew forms exist in 11QPs-a.",
+   "tiers": "material evidence",
+   "direct_or_inference": "Direct (reported)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Davidic authorship.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Superscription (tradition)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date of composition.",
+   "tiers": "material evidence",
+   "direct_or_inference": "Latest bound only",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Verify palaeographic date of 11Q5 against DJD 4.",
+  "Presence of Ps 151 in Codices Sinaiticus, Alexandrinus, Vaticanus not verified.",
+  "Syriac transmission (Psalms 151-155) not assessed.",
+  "Data defect for the text pipeline: in v2/data/text/Ps151.json the superscription is merged into key 1.6 together with v. 6, and key 1.6 stands first in key order (1.6, 1.1-1.5, 1.7).",
+  "Consult DJD 4 directly for 11Q5 col. XXVIII and its date; verify the Greek codices and Athanasius' Letter to Marcellinus (reported by the auditor)."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Setting: David's youth and combat with Goliath (1 Sam 16-17); no absolute date is established by the text.",
+   "positions": [
+    {
+     "label": "David's youth before his reign; absolute date not established",
+     "from": null,
+     "to": null,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 100,
+   "basis": "Not established beyond the Qumran copy.",
+   "positions": [
+    {
+     "label": "upper bound: earliest attestation, 11Q5 copy of the Hebrew psalms 151A-B, 1st c. AD (reported, Wikipedia summary; DJD 4 not consulted); no lower bound",
+     "from": null,
+     "to": 100,
+     "tiers": "material evidence"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": null,
+   "basis": "Not established.",
+   "positions": [
+    {
+     "label": "not established",
+     "from": null,
+     "to": null,
+     "tiers": "-"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Ascribed to David by LXX superscription; not otherwise established",
+  "certainty": "Attribution by superscription only; date not established",
+  "basis": "LXX superscription (project key 1.6): 'This psalm is written by David's own hand, and outside the number, when he fought in single combat with Goliath'. Hebrew Ps 151A/151B in 11QPs-a (1st c. AD copy, reported); Sanders: Greek is a truncated amalgamation of the two.",
+  "audience": "Not stated",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "11Q5 (11QPs-a), Great Psalms Scroll, Qumran Cave 11 (copy dated 1st century AD (reported)). Source type: material evidence. Contains two Hebrew compositions, 151A and 151B; 151A underlies Greek vv. 1-5; 151B is partially preserved and the rest of the Greek derives from it. Evidence: Direct manuscript evidence (as reported in the fetched summary); relation to the Greek is scholarly analysis (Sanders)..",
+    "link": "https://en.wikipedia.org/wiki/Psalm_151",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Greek codices Sinaiticus, Alexandrinus and Vaticanus (4th-5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to carry the psalm with its 'outside the number' superscription. Not verified in this pass; no facsimile or description opened. Evidence: Not established.",
+    "link": "https://bible.ca/manuscripts/Book-of-Psalms-151-Chapter-151-Bible-Manuscript-Textual-Variants-Old-Testament-Tanakh-Septuagint-LXX-Masoretic-Text-MT-scribal-gloss-copying-error.htm",
+    "verified": "fetched; reference page citing the Lexham Bible Dictionary and the New Interpreter's Dictionary of the Bible (secondary; no facsimile opened)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "J. A. Sanders, editio princeps of 11QPs-a, DJD 4 (1965) (edition 1965; manuscript reported as 1st century AD). Source type: material evidence. Named as the edition of 11Q5 col. XXVIII; not consulted in this pass (the record's description of 11Q5 rests on a Wikipedia summary). Evidence: Not established.",
+    "link": "https://zenon.dainst.org/Record/000047968/Description",
+    "verified": "fetched; library catalogue record (Zenon, German Archaeological Institute) confirming the edition"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Letter to Marcellinus (c. AD 360s (post-AD 300 reception; not verified)). Source type: early versions and Jewish tradition. Letter to Marcellinus 25 directs: if, though insignificant, you are selected for some sovereignty over your brothers, do not be exalted against them but chant Psalm 151, which is David's own. Evidence: Not established.",
+    "link": "https://www.trinityorthodox.ca/documents/Athanasius-ToMarcellinus.pdf",
+    "verified": "fetched; English translation of the Letter to Marcellinus (translator not named on the page)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: The Greek Ps 151 is a condensed amalgamation of two Hebrew psalms preserved in 11QPs-a; J. A. Sanders (editio princeps, ZAW 1963; DJD 4) called the Greek 'made from a truncated amalgamation of the … Held by: J. A. Sanders, as quoted in the fetched reference summary. Basis: Comparison of 11QPs-a with LXX",
+    "link": "https://en.wikipedia.org/wiki/Psalm_151",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: Text and transmission of Psalms 151-155 including Syriac versions. Held by: John Strugnell, 'Notes on the Text and Transmission of the Apocryphal Psalms 151, 154 (= Syr. II) and 155 (= Syr. III)', Harvard Theological Review …. Basis: Textual study",
+    "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/notes-on-the-text-and-transmission-of-the-apocryphal-psalms-151-154-syr-ii-and-155-syr-iii/83D0C4BED9D9BE919F665D4B3C6D87AB",
+    "verified": "fetched; publisher's page (Cambridge Core) confirming the work, extract only"
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Hebrew forms exist in 11QPs-a.: confidence High; Direct (reported); supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "Davidic authorship.: confidence Contested; Superscription (tradition); supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Unknown; Latest bound only; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of events: Setting: David's youth and combat with Goliath (1 Sam 16-17); no absolute date is established by the text. Positions: David's youth before his reign; absolute date not established (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of composition: Not established beyond the Qumran copy. Positions: upper bound: earliest attestation, 11Q5 copy of the Hebrew psalms 151A-B, 1st c. AD (reported, Wikipedia summary; DJD 4 not consulted); no lower bound (by AD 100 (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Positions: not established (not established; -)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "audience",
+    "text": "Basis for the first audience: none in text",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: by AD 100 (earlier limit not established). First received: not established."
+ },
+ "sources": [
+  {
+   "title": "Wikipedia, Psalm 151 (LXX superscription; 11QPs-a; Sanders)",
+   "link": "https://en.wikipedia.org/wiki/Psalm_151",
+   "verified": "fetched"
+  },
+  {
+   "title": "HTR, Notes on the text and transmission of the apocryphal Psalms 151-155",
+   "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/notes-on-the-text-and-transmission-of-the-apocryphal-psalms-151-154-syr-ii-and-155-syr-iii/83D0C4BED9D9BE919F665D4B3C6D87AB",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "internal_testimony[0]; unresolved",
+   "change": "Quoted the Greek superscription from the project text (key 1.6) with a literal rendering; removed the unresolved item; recorded the key-ordering/merge defect for the text pipeline.",
+   "reason": "The Greek is present in the project text and can be cited directly."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added the Greek codices, Sanders' DJD 4 edition and Athanasius' Letter to Marcellinus as unverified entries; the dependence of the 11Q5 entry on a Wikipedia summary remains flagged.",
+   "reason": "The record's only witness rests on a Wikipedia page; the codices and the editio princeps were not entered."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "internal_testimony[0-2].link",
+   "change": "Links changed to the 'Psalm 151:<v>' form.",
+   "reason": "The former form is not the Bible Gateway form for this psalm."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (5 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; publisher's page (Cambridge Core) confirming the work, extract only\"",
+   "reason": "Cambridge Core confirms Strugnell's 1966 HTR article on the text and transmission of Psalms 151, 154 and 155, which builds on Sanders' publication of the Hebrew originals from 11Q."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"Harvard Theological Review article on Psalms 151-155 (Syr II and III)\" -> \"John Strugnell, 'Notes on the Text and Transmission of the Apocryphal Psalms 151, 154 (= Syr. II) and 155 (= Syr. III)', Harvard Theological Review 59.3 (July 1966), 257-281\"",
+   "reason": "The publisher's page names John Strugnell (Duke University) as author and gives HTR 59, issue 3, July 1966, pp. 257-281; the title covers Psalms 151, 154 and 155, not 151-155 as a block."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://www.trinityorthodox.ca/documents/Athanasius-ToMarcellinus.pdf\"",
+   "reason": "Section 25 of the translated Letter to Marcellinus recommends Psalm 151 as David's own psalm for one chosen to rule over his brothers, confirming the auditor's report that Athanasius refers to it; the 360s date is not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"none\" -> \"fetched; English translation of the Letter to Marcellinus (translator not named on the page)\"",
+   "reason": "Section 25 of the translated Letter to Marcellinus recommends Psalm 151 as David's own psalm for one chosen to rule over his brothers, confirming the auditor's report that Athanasius refers to it; the 360s date is not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].states",
+   "change": "\"Reported by the auditor to refer to Psalm 151. Not verified in this pass.\" -> \"Letter to Marcellinus 25 directs: if, though insignificant, you are selected for some sovereignty over your brothers, do not be exalted against them but chant Psalm 151, which is David's own.\"",
+   "reason": "The translation at section 25 reads 'chant Psalm 151, which is David's own'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://zenon.dainst.org/Record/000047968/Description\"",
+   "reason": "The catalogue record confirms J. A. Sanders, The Psalms Scroll of Qumran Cave 11 (11QPsa), Discoveries in the Judaean Desert 4 (Oxford: Clarendon Press, 1965), with 17 plates, but gives no contents, so the edition's treatment of col. XXVIII and the manuscript's 1st-century date are not confirmed by it; its extent (xii, 478 pp.) differs from the xi, 99 pp. given in the title of the BSOAS review listed in the same search."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; library catalogue record (Zenon, German Archaeological Institute) confirming the edition\"",
+   "reason": "The catalogue record confirms J. A. Sanders, The Psalms Scroll of Qumran Cave 11 (11QPsa), Discoveries in the Judaean Desert 4 (Oxford: Clarendon Press, 1965), with 17 plates, but gives no contents, so the edition's treatment of col. XXVIII and the manuscript's 1st-century date are not confirmed by it; its extent (xii, 478 pp.) differs from the xi, 99 pp. given in the title of the BSOAS review listed in the same search."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].link",
+   "change": "null -> \"https://bible.ca/manuscripts/Book-of-Psalms-151-Chapter-151-Bible-Manuscript-Textual-Variants-Old-Testament-Tanakh-Septuagint-LXX-Masoretic-Text-MT-scribal-gloss-copying-error.htm\"",
+   "reason": "The page cites the Lexham Bible Dictionary for the presence of Psalm 151 in Sinaiticus, Vaticanus and Alexandrinus with a title calling it outside (\"not of\") the number of David's psalms, and cites the New Interpreter's Dictionary for an \"outside the number\" superscription in certain Greek codices, adding that Sinaiticus counts \"The 151 Psalms of David\"; the evidence is secondary and no codex image was opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].verified",
+   "change": "\"none\" -> \"fetched; reference page citing the Lexham Bible Dictionary and the New Interpreter's Dictionary of the Bible (secondary; no facsimile opened)\"",
+   "reason": "The page cites the Lexham Bible Dictionary for the presence of Psalm 151 in Sinaiticus, Vaticanus and Alexandrinus with a title calling it outside (\"not of\") the number of David's psalms, and cites the New Interpreter's Dictionary for an \"outside the number\" superscription in certain Greek codices, adding that Sinaiticus counts \"The 151 Psalms of David\"; the evidence is secondary and no codex image was opened."
+  }
+ ],
+ "display": {
+  "author": "Superscription: David, 'his own composition'; not otherwise established.",
+  "audience": "Not stated.",
+  "purpose": "Not stated; first-person remembrance of God's choice of the youngest son and the victory over Goliath.",
+  "function": "The superscription itself places it 'outside the number' of the Psalms; it retells 1 Sam 16-17.",
+  "dates": "Events: not established. Written: by AD 100 (earlier limit not established). First received: not established.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "11Q5 (11QPs-a), Great Psalms Scroll, Qumran Cave 11 (copy dated 1st century AD (reported)). Source type: material evidence. Contains two Hebrew compositions, 151A and 151B; 151A underlies Greek vv. 1-5; 151B is partially preserved and the rest of the Greek derives from it. Evidence: Direct manuscript evidence (as reported in the fetched summary); relation to the Greek is scholarly analysis (Sanders)..",
+    "link": "https://en.wikipedia.org/wiki/Psalm_151",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Greek codices Sinaiticus, Alexandrinus and Vaticanus (4th-5th century AD (not verified)). Source type: material evidence. Reported (by the analyst in Pass 1 and by the auditor) to carry the psalm with its 'outside the number' superscription. Not verified in this pass; no facsimile or description opened. Evidence: Not established.",
+    "link": "https://bible.ca/manuscripts/Book-of-Psalms-151-Chapter-151-Bible-Manuscript-Textual-Variants-Old-Testament-Tanakh-Septuagint-LXX-Masoretic-Text-MT-scribal-gloss-copying-error.htm",
+    "verified": "fetched; reference page citing the Lexham Bible Dictionary and the New Interpreter's Dictionary of the Bible (secondary; no facsimile opened)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "J. A. Sanders, editio princeps of 11QPs-a, DJD 4 (1965) (edition 1965; manuscript reported as 1st century AD). Source type: material evidence. Named as the edition of 11Q5 col. XXVIII; not consulted in this pass (the record's description of 11Q5 rests on a Wikipedia summary). Evidence: Not established.",
+    "link": "https://zenon.dainst.org/Record/000047968/Description",
+    "verified": "fetched; library catalogue record (Zenon, German Archaeological Institute) confirming the edition"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Letter to Marcellinus (c. AD 360s (post-AD 300 reception; not verified)). Source type: early versions and Jewish tradition. Letter to Marcellinus 25 directs: if, though insignificant, you are selected for some sovereignty over your brothers, do not be exalted against them but chant Psalm 151, which is David's own. Evidence: Not established.",
+    "link": "https://www.trinityorthodox.ca/documents/Athanasius-ToMarcellinus.pdf",
+    "verified": "fetched; English translation of the Letter to Marcellinus (translator not named on the page)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Scholarly position: The Greek Ps 151 is a condensed amalgamation of two Hebrew psalms preserved in 11QPs-a; J. A. Sanders (editio princeps, ZAW 1963; DJD 4) called the Greek 'made from a truncated amalgamation of the … Held by: J. A. Sanders, as quoted in the fetched reference summary. Basis: Comparison of 11QPs-a with LXX",
+    "link": "https://en.wikipedia.org/wiki/Psalm_151",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Scholarly position: Text and transmission of Psalms 151-155 including Syriac versions. Held by: John Strugnell, 'Notes on the Text and Transmission of the Apocryphal Psalms 151, 154 (= Syr. II) and 155 (= Syr. III)', Harvard Theological Review …. Basis: Textual study",
+    "link": "https://www.cambridge.org/core/journals/harvard-theological-review/article/notes-on-the-text-and-transmission-of-the-apocryphal-psalms-151-154-syr-ii-and-155-syr-iii/83D0C4BED9D9BE919F665D4B3C6D87AB",
+    "verified": "fetched; publisher's page (Cambridge Core) confirming the work, extract only"
+   },
+   {
+    "n": 7,
+    "attach": "certainty",
+    "text": "Hebrew forms exist in 11QPs-a.: confidence High; Direct (reported); supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 8,
+    "attach": "certainty",
+    "text": "Davidic authorship.: confidence Contested; Superscription (tradition); supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 9,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Unknown; Latest bound only; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 10,
+    "attach": "date",
+    "text": "Dates of events: Setting: David's youth and combat with Goliath (1 Sam 16-17); no absolute date is established by the text. Positions: David's youth before his reign; absolute date not established (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "date",
+    "text": "Dates of composition: Not established beyond the Qumran copy. Positions: upper bound: earliest attestation, 11Q5 copy of the Hebrew psalms 151A-B, 1st c. AD (reported, Wikipedia summary; DJD 4 not consulted); no lower bound (by AD 100 (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Positions: not established (not established; -)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "audience",
+    "text": "Basis for the first audience: none in text",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

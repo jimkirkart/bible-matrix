@@ -1,0 +1,234 @@
+{
+ "unit": "Jub-02",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Jub.13.28a",
+   "ref": "Gen.14.22",
+   "note": "'הֲרִימֹתִי יָדִי אֶל־יְהוָה אֵל עֶלְיוֹן' (Gen 14:22) ~ 'I lift up my hands to the Most High God' (13.29); the oath continues in Gen 14:23 ('from a thread to a shoe-latchet')",
+   "reason": "The note spelled 'הֲרִמֹתִי' for the printed 'הֲרִימֹתִי' and quoted Hebrew that stands in Gen 14:23 ('אִם־מִחוּט וְעַד שְׂרוֹךְ־נַעַל', 'אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם') as if it were in 14:22; it now quotes only 14:22 and names 14:23 without quoting it."
+  },
+  {
+   "op": "renote",
+   "id": "Jub.11.6a",
+   "ref": "Gen.11.22",
+   "note": "Serug begets Nahor: 'וַיְחִי שְׂרוּג ... וַיּוֹלֶד אֶת־נָחוֹר' (Gen 11:22); Nahor begets Terah at Gen 11:24",
+   "reason": "'תָּרַח' stands in Gen 11:24, not 11:22; the note now quotes only what 11:22 contains."
+  },
+  {
+   "op": "renote",
+   "id": "Jub.10.18a",
+   "ref": "Gen.11.3",
+   "note": "bricks burnt with fire and bitumen: 'לְבֵנִים וְנִשְׂרְפָה לִשְׂרֵפָה ... וְהַחֵמָר' (Gen 11:3)",
+   "reason": "The note spelled 'וַנִּשְׂרְפָה'; Gen 11:3 prints 'וְנִשְׂרְפָה', which is now quoted verbatim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.14.17a",
+   "field": "flag",
+   "value": {
+    "reason": "File has an OCR artefact 'behold \\!' in 14.17; the list of peoples in 14.18 differs from Gen 15:19-21: it adds the Phakorites and the Hivites and omits the Hittites."
+   },
+   "reason": "The flag did not record that 14.18 also adds the Hivites, which Gen 15:19-21 lacks."
+  },
+  {
+   "op": "set",
+   "id": "Jub.15.30a",
+   "field": "claim",
+   "value": "The narrator states that the Lord did not choose Ishmael and his sons, his brothers, or Esau, though Abraham's children, but chose and sanctified Israel; over all other nations He set spirits to lead them astray, but over Israel no angel or spirit, ruling them Himself so as to preserve and bless them.",
+   "reason": "15.30 says 'Ishmael and his sons and his brothers and Esau'; 'Keturah's sons' was supplied from Genesis."
+  },
+  {
+   "op": "retarget",
+   "id": "Jub.10.28a",
+   "ref": "Jub.8.10",
+   "new": "Jub.9.14",
+   "note": "the oath before Noah: 'by the curse by which we bound ourselves by an oath ... in the presence of Noah our father' (10.32) ~ 'he bound them all by an oath, imprecating a curse' (9.14)",
+   "reason": "Jub 8.10 records the division into three parts but no oath; the oath sworn in Noah's presence is at 9.14, where 'bound them all by an oath' and 'curse' stand."
+  },
+  {
+   "op": "set",
+   "id": "Jub.7.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.7.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.7.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.7.20a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.5a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.10a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.22a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.8.25a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.9.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.9.2a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.9.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "set",
+   "id": "Jub.9.14a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The angel of the presence narrates the book; a narrative report is typed narrator, as the same voice is typed in Jub.10.1a-16.15a and Jub.16.20a-22.25a, while the angel's direct address to Moses is typed other_being. The narrating angel is named 'angel of the presence' throughout."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.15.33a",
+   "finding": "The angel is typed other_being here but narrator from Jub.10.1a onward.",
+   "reason": "15.33-34 is the angel's direct address to Moses ('I announce unto thee'), not narrative report; direct address is typed other_being, while the narrative entries of this unit are now typed narrator."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.12.1a",
+   "finding": "Doubtful link Jub.12.1a -> Jer.10.5: 'לֹא יוּכְלוּ'.",
+   "reason": "Already resolved by the major-finding pass: the note now quotes 'נָשׂוֹא יִנָּשׂוּא כִּי לֹא יִצְעָדוּ … וְגַם־הֵיטֵיב אֵין אוֹתָם', all of which stands in Jer 10:5."
+  },
+  {
+   "op": "nochange",
+   "id": "Jub.9.2a",
+   "finding": "ORIG 9.2 reads 'the first portion came forth for Ham' in Shem's division; source slips at 8.16, 9.1, 9.2, 14.17, 15.7.",
+   "reason": "Source-text defects; the entries flag 9.2 (Ham for Elam, unverified against the printed Charles), 8.16, 9.1 and 14.17, and the ORIG column is not altered by correction operations. 9.2 'approachcs' and 15.7 'buut' do not affect the reading."
+  }
+ ],
+ "unitemised": []
+}

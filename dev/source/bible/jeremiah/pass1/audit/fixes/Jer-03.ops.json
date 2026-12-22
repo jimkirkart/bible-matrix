@@ -1,0 +1,301 @@
+{
+ "unit": "Jer-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jer.22.20a",
+   "field": "claim",
+   "value": "YHWH tells the feminine addressee to cry out from Lebanon, Bashan and Abarim because her lovers are broken; He spoke to her in her ease but she refused to listen, as her way has been from youth; her shepherds will be shepherded by the wind, her lovers go captive, and she who dwells in Lebanon, nested in the cedars, is asked 'מַה־נֵּחַנְתְּ' when pangs come upon her like a woman in labour.",
+   "reason": "'נֵּחַנְתְּ' (22:23) is parsed as a niphal of 'חנן' ('be pitied') but is often read as 'groan'; the claim gave 'will groan' without disclosing the alternative."
+  },
+  {
+   "op": "set",
+   "id": "Jer.22.20a",
+   "field": "ambiguity",
+   "value": "The feminine addressee is not named in 22.20-23. 'מַה־נֵּחַנְתְּ' (22.23) may mean 'how you will be pitied' or 'how you will groan'.",
+   "reason": "The ambiguity of 'נֵּחַנְתְּ' was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.22.20a",
+   "field": "divergence",
+   "value": "Masoretic ketiv ישבתי … מקננתי, qere יֹשַׁבְתְּ … מְקֻנַּנְתְּ (22.23).",
+   "reason": "The pairs are confirmed by the OSHB WLC, so 'unverified' is removed and the divergence needs no flag."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.5a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX rendering of the name in 23:6 is reported from memory and not checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag, against the rule that unverifiable statements be flagged."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְלֹא־יֹאמְרוּ עוֹד ... כִּי אִם' (23:7-8) is a plain not-X-but-Y replacement of the oath formula, which the governing rule excludes from rankings."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.7a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX placement of 23:7-8 is reported from memory and not checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag, against the rule that unverifiable statements be flagged."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.16a",
+   "field": "divergence",
+   "value": "Masoretic ketiv דברי, qere דְּבָרוֹ (23.18).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.16a",
+   "field": "ambiguity",
+   "value": "23:18-20 speak of YHWH in the third person ('בְּסוֹד יְהוָה', 'סַעֲרַת יְהוָה') within the oracle opened by 'כֹּה־אָמַר יְהוָה צְבָאוֹת' (23:16); the same wording at 30:23-24 is likewise unmarked for speaker.",
+   "reason": "The third-person verses inside the divine oracle were not disclosed; the disclosure matches the one now given at Jer.30.23a."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.23a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX reading of 23:23 as a statement is reported from memory and not checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag, against the rule that unverifiable statements be flagged."
+  },
+  {
+   "op": "set",
+   "id": "Jer.23.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "'מַה־לַתֶּבֶן אֶת־הַבָּר' (23:28) is a rhetorical contrast with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jer.24.8a",
+   "field": "divergence",
+   "value": "Masoretic ketiv לזועה, qere לְזַעֲוָה (24.9).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.1a",
+   "field": "divergence",
+   "value": "Masoretic ketiv הכעסוני, qere הַכְעִיסֵנִי (25.7); LXX lacks the synchronism with Nebuchadrezzar's first year in 25.1; the LXX minus is unverified.",
+   "reason": "The ketiv/qere pair is confirmed by the OSHB WLC; only the LXX statement remains unverified."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX minus of the synchronism in 25:1 is reported from memory and not checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag, against the rule that unverifiable statements be flagged."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.8a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX minuses at 25:9 and 25:11 is reported from memory and not checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag, against the rule that unverifiable statements be flagged."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וּמֶלֶךְ שֵׁשַׁךְ יִשְׁתֶּה אַחֲרֵיהֶם' (25:26) states sequence ('after them'), which the governing rule excludes from rankings."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אָנֹכִי מֵחֵל לְהָרַע' (25:29) states where judgement begins, a sequence; the text's own argument 'הִנָּקֵה תִנָּקוּ' is an a fortiori question without comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.27a",
+   "field": "claim",
+   "value": "YHWH tells Jeremiah to command the nations to drink, be drunk, vomit and fall before His sword, and if they refuse to take the cup, to say they must surely drink; for behold, in the city over which His name is called He is beginning to do evil, and will they go unpunished? They will not, for He summons a sword against all inhabitants of the earth.",
+   "reason": "'אָנֹכִי מֵחֵל' (25:29) is a participle ('I am beginning'); the claim turned it into a condition ('if He begins')."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.34a",
+   "field": "form",
+   "value": {
+    "label": "summons to lament",
+    "criterion": "imperatives 'הֵילִילוּ ... וְזַעֲקוּ' to the shepherds with כִּי clauses naming YHWH in the third person"
+   },
+   "reason": "The criterion 'parallel lines in divine first person' does not fit 25:34-38, which has no divine first person."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.25.34a",
+   "finding": "speaker typed god for 25.34-38, in which YHWH is referred to in the third person, while 30.23-24 is typed prophet",
+   "reason": "25:34-38 continues the oracle that YHWH commands Jeremiah to prophesy from 25:30 ('וְאַתָּה תִּנָּבֵא אֲלֵיהֶם'), so relayed divine speech takes the god type with the prophet as mediator; the entry's ambiguity already discloses the third-person reference, and the inconsistency is removed by retyping Jer.30.23a instead."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.22.18a",
+   "ref": "2Kgs.24.6",
+   "reason": "The link rests on the theme of Jehoiakim's death; apart from the king's name, 2 Kgs 24:6 shares no wording with Jer 22:18-19."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.23.1a",
+   "ref": "Jer.3.15",
+   "reason": "The quoted 'וְנָתַתִּי לָכֶם רֹעִים' stands in Jer 3:15 but not in 23:1-4, which has 'וַהֲקִמֹתִי עֲלֵיהֶם רֹעִים'; the only shared word is the common noun for shepherds."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.22.24a",
+   "ref": "Hag.2.23",
+   "note": "'חוֹתָם' (Jer 22:24) / 'כַּחוֹתָם' (Hag 2:23), a signet said of Coniah and of Zerubbabel",
+   "reason": "The note asserted that Zerubbabel is Jehoiachin's grandson, a genealogy neither verse states; the note now quotes only the shared word."
+  },
+  {
+   "op": "set",
+   "id": "Jer.22.10a",
+   "field": "setting",
+   "value": "After Shallum son of Josiah, who reigned in place of Josiah his father, went out from this place (22:11)",
+   "reason": "The setting asserted 'after the death of Josiah', while 22:10 does not name the dead and the entry's own ambiguity says so; the setting now states only what 22:11 says."
+  },
+  {
+   "op": "set",
+   "id": "Jer.28.12a",
+   "field": "claim",
+   "value": "YHWH tells Jeremiah to tell Hananiah that he has broken bars of wood but will make bars of iron in their place, for YHWH has put an iron yoke on the neck of all these nations to serve Nebuchadnezzar, and has given him even the wild animals.",
+   "reason": "'וְעָשִׂיתָ' (28:13) is a weqatal, rendered 'you will make' in the entry's own gloss; the claim gave it as past ('has made')."
+  },
+  {
+   "op": "set",
+   "id": "Jer.28.1a",
+   "field": "claim",
+   "value": "Jeremiah reports that in Zedekiah's fourth year Hananiah son of Azzur, the prophet from Gibeon, said to him in the house of YHWH, before the priests and all the people, that YHWH has broken the yoke of the king of Babylon and within two years will return the temple vessels, Jeconiah and all the exiles.",
+   "reason": "28:1 is a first-person report ('אָמַר אֵלַי'); the claim attributed it to the narrator."
+  },
+  {
+   "op": "set",
+   "id": "Jer.31.7a",
+   "field": "claim",
+   "value": "YHWH calls for rejoicing for Jacob and shouting 'בְּרֹאשׁ הַגּוֹיִם' (at the head of, or among the chief of, the nations) and for the cry 'YHWH, save your people'; He declares He will bring them from the north and the ends of the earth, including blind, lame and pregnant women, lead them weeping by streams on a level path, because He is father to Israel and Ephraim is His firstborn.",
+   "reason": "The claim stated as fact that Jacob is 'the head of the nations', a reading the entry's own flag calls uncertain."
+  },
+  {
+   "op": "set",
+   "id": "Jer.31.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'רֹאשׁ' (31:7) is a noun of position with no comparative or superlative wording, and the entry's own flag doubts whether it denotes rank at all; it is not a ranking."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.23.30a",
+   "finding": "Jer.23.31 (ENG) reads 'that use there tongues' for 'their tongues'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.22.28a",
+   "ref": "1Chr.3.17",
+   "reason": "The link rests on the theme of Coniah's descendants; 1 Chr 3:17 shares no wording with Jer 22:28-30 beyond a variant of the king's name."
+  },
+  {
+   "op": "set",
+   "id": "Jer.25.15a",
+   "field": "ambiguity",
+   "value": "25:17 is Jeremiah's first-person report of compliance ('וָאֶקַּח ... וָאַשְׁקֶה'), not divine speech; whether the act was performed physically or in vision is not stated.",
+   "reason": "The entry is typed as divine speech, but its last verse is the prophet's own report, which was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.25.15a",
+   "ref": "Isa.51.17",
+   "note": "'כּוֹס הַיַּיִן הַחֵמָה' and 'מִיָּדִי' (Jer 25:15) / 'מִיַּד יְהוָה אֶת־כּוֹס חֲמָתוֹ' (Isa 51:17)",
+   "reason": "The note quoted only the Isaiah phrase; the Jeremiah forms differ and are now quoted beside it."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.25.15a",
+   "ref": "Hab.2.16",
+   "reason": "'כּוֹס יְמִין יְהוָה' (Hab 2:16) shares with Jer 25:15-17 only the common noun for cup; the link rests on the theme of the cup of judgement."
+  },
+  {
+   "op": "set",
+   "id": "Jer.26.4a",
+   "field": "divergence",
+   "value": "Ketiv הזאתה, qere הַזֹּאת (26.6). LXX (ch. 33) shorter in places in this chapter; unverified.",
+   "reason": "The ketiv/qere pair is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.26.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX differences in this chapter are reported generally and not checked against an edition."
+   },
+   "reason": "The ketiv/qere pair is now verified; only the LXX statement remains unverified."
+  },
+  {
+   "op": "set",
+   "id": "Jer.29.24a",
+   "field": "claim",
+   "value": "YHWH tells Jeremiah to say to Shemaiah the Nehelamite that Shemaiah sent letters in his own name to the people in Jerusalem, to Zephaniah son of Maaseiah the priest and to all the priests, saying that YHWH had made Zephaniah priest in place of Jehoiada, to be overseer over every madman who prophesies and to put him in the stocks, and asking why he had not rebuked Jeremiah of Anathoth, who wrote to Babylon that the exile will be long.",
+   "reason": "29:24 is a command to Jeremiah ('תֹּאמַר'), and 29:26-28 quote Shemaiah's letter; the claim had YHWH addressing Shemaiah directly and blurred whose words the letter contains."
+  },
+  {
+   "op": "set",
+   "id": "Jer.30.23a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Jeremiah"
+   },
+   "reason": "30:23-24 stand inside the oracle opened by 'כֹּה אָמַר יְהוָה' (30:18) and repeat 23:19-20, which is typed god within Jer.23.16a; relayed divine speech takes the god type with the prophet as mediator, and the entry's ambiguity already discloses the third-person reference."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.27.19a",
+   "ref": "2Kgs.24.15",
+   "note": "shared root: 'בַּגְלוֹתוֹ' (Jer 27:20) / 'וַיֶּגֶל' (2Kgs 24:15), with 'מִירוּשָׁלִַם בָּבֶלָה' in both; the king is named 'יְכָונְיָה' in Jer 27:20 and 'יְהוֹיָכִין' in 2Kgs 24:15",
+   "reason": "The note quoted 'יְכָנְיָה', a form that stands in neither verse; it now quotes the forms each verse prints and marks the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Jer.27.19a",
+   "field": "setting",
+   "value": "After Nebuchadnezzar exiled Jeconiah son of Jehoiakim and the nobles of Judah from Jerusalem to Babylon (27:20)",
+   "reason": "The setting gave an outside date (597); it now states only what 27:20 says."
+  },
+  {
+   "op": "set",
+   "id": "Jer.27.19a",
+   "field": "divergence",
+   "value": "27:20 'יְכָונְיָה' is an irregular form kept from the Leningrad Codex, not marked as ketiv/qere in the OSHB WLC. LXX lacks the restoration clause of 27:22; LXX (ch. 34) is markedly shorter in Jer 27; unverified.",
+   "reason": "The divergence called the form a ketiv; the OSHB WLC prints it as an irregular Leningrad form without a qere."
+  },
+  {
+   "op": "set",
+   "id": "Jer.27.19a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX minuses in Jer 27 are reported from memory and not checked against an edition."
+   },
+   "reason": "The flag named a ketiv/qere divergence that the OSHB WLC does not mark; only the LXX statements remain unverified."
+  }
+ ],
+ "unitemised": []
+}

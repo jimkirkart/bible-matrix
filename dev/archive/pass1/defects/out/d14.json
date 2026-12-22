@@ -1,0 +1,408 @@
+{
+ "batch": "d14",
+ "complete": true,
+ "booksDone": [
+  "3Macc"
+ ],
+ "versesRead": {
+  "3Macc": 228
+ },
+ "ops": [
+  {
+   "book": "3Macc",
+   "key": "1.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Ο ΔΕ Φιλοπάτωρ παρὰ τῶν ἀνακομισθέντων μαθὼν τὴν γινομένην τῶν ἐπʼ αὐτοῦ κρατουμένων τόπων ἀφαίρεσιν ὑπὸ Ἀντιόχου, παραγγείλας ταῖς πάσαις δυνάμεσιν πεζικαῖς καὶ ἱππικαῖς, καὶ τὴν ἀδελφὴν Ἀρσινόην συνπαραλαβών, ἐξώρμησεν μέχρι τῶν κατὰ Ῥαφίαν τόπων, ὅπου παρεμβεβλήκεισαν οἱ περὶ Ἀντίοχον.",
+   "corrected": "Ὁ ΔΕ Φιλοπάτωρ παρὰ τῶν ἀνακομισθέντων μαθὼν τὴν γινομένην τῶν ἐπʼ αὐτοῦ κρατουμένων τόπων ἀφαίρεσιν ὑπὸ Ἀντιόχου, παραγγείλας ταῖς πάσαις δυνάμεσιν πεζικαῖς καὶ ἱππικαῖς, καὶ τὴν ἀδελφὴν Ἀρσινόην συνπαραλαβών, ἐξώρμησεν μέχρι τῶν κατὰ Ῥαφίαν τόπων, ὅπου παρεμβεβλήκεισαν οἱ περὶ Ἀντίοχον.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 1:1) opens Ὁ ΔΕ; the digitized Swete text has a bare omicron without the rough breathing of the article.",
+   "resolution": "The missing rough breathing and accent of the opening article are restored."
+  },
+  {
+   "book": "3Macc",
+   "key": "1.15",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "γινομένου δέ, φησίν, τούτου, διὰ τίνα αἰτίαν οὐχὶ πάντων εἰσελεύσεσθαι, καὶ θελόντων αὐτῶν καὶ μή;",
+   "corrected": "γινομένου δέ, φησίν, τούτου, διὰ τίνα αἰτίαν οὐχὶ πάντων εἰσελεύσεσθαι, καὶ θελόντων αὐτῶν καὶ μή;",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 1:15) reads οὐχὶ πάντως; the Swete πάντων differs by one letter and could be an OCR error, but it is a real word and may be the reading of Alexandrinus, which Swete prints.",
+   "resolution": "Left unaltered, because πάντων may be the edition's reading and no second Swete witness is held."
+  },
+  {
+   "book": "3Macc",
+   "key": "1.18",
+   "slot": 0,
+   "kind": "other",
+   "current": "αἵ τε κατάκλειστοι παρθένοι ἐν θαλάμοις σὺν ταῖς τεκούσαις ἐξώρμησαν· καὶ ἀπέδωκαν κόνει τὰς κόμας πασάμεναι, πού γε καὶ στεναγμῶν ἐνεμπίπλων τὰς πλατείας.",
+   "corrected": "αἵ τε κατάκλειστοι παρθένοι ἐν θαλάμοις σὺν ταῖς τεκούσαις ἐξώρμησαν· καὶ ἀπέδωκαν κόνει τὰς κόμας πασάμεναι, πού γε καὶ στεναγμῶν ἐνεμπίπλων τὰς πλατείας.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 1:18) reads καὶ σποδῷ καὶ κόνει τὰς κεφαλὰς πασάμεναι, γόων τε καὶ στεναγμῶν ... ἐνεπίμπλων; the Swete text has ἀπέδωκαν ... τὰς κόμας ... πού γε ... ἐνεμπίπλων, which reads as a manuscript corruption faithfully printed rather than an OCR fault, the words being well formed.",
+   "resolution": "Left unaltered, because the differences are coherent words and more probably the manuscript text Swete prints than digitization errors."
+  },
+  {
+   "book": "3Macc",
+   "key": "1.19",
+   "slot": 0,
+   "kind": "other",
+   "current": "αἱ δὲ καὶ προσαρτίως ἐσταλμέναι, τοὺς πρὸς ἅπαν νῦν διατεταγμένους καὶ τὴν ἁρμόζουσαν αἰδὼ παραλείπουσαι, δρόμον ἄτακτον συνίσταντο,",
+   "corrected": "αἱ δὲ καὶ προσαρτίως ἐσταλμέναι, τοὺς πρὸς ἅπαν νῦν διατεταγμένους καὶ τὴν ἁρμόζουσαν αἰδὼ παραλείπουσαι, δρόμον ἄτακτον συνίσταντο,",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 1:19) reads τοὺς πρὸς ἀπάντησιν διατεταγμένους παστούς; the Swete ἅπαν νῦν may be a mis-split of ἀπάντησιν, but the further absence of παστούς and ἐν τῇ πόλει points to a different textual form.",
+   "resolution": "Left unaltered, because the wording cannot be shown to be a digitization fault rather than the edition's text."
+  },
+  {
+   "book": "3Macc",
+   "key": "1.23",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "φωνήσαντες δὲ τὴν ὁρμὴν ἐπὶ τὰ ὅπλα ποιήσασθαι, καὶ θαρραλέως ὑπὸ τοῦ πατρῴου νόμου τελευτᾷν, ἱκανὴν ἐποίησαν ἐν τῷ τόπῳ τραχύτητα, μόλις δὲ ὑπό τε τῶν γεραιῶν καὶ τῶν πρεσβυτέρων ἀποτραπέντες, ἐπὶ τὴν αὐτὴν τῆς δεήσεως παρῆσαν στάσιν.",
+   "corrected": "φωνήσαντες δὲ τὴν ὁρμὴν ἐπὶ τὰ ὅπλα ποιήσασθαι, καὶ θαρραλέως ὑπὸ τοῦ πατρῴου νόμου τελευτᾷν, ἱκανὴν ἐποίησαν ἐν τῷ τόπῳ τραχύτητα, μόλις δὲ ὑπό τε τῶν γεραιῶν καὶ τῶν πρεσβυτέρων ἀποτραπέντες, ἐπὶ τὴν αὐτὴν τῆς δεήσεως παρῆσαν στάσιν.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 1:23) reads ὑπὲρ τοῦ πατρῴου νόμου (to die for the ancestral law, as the English has it); the Swete ὑπό gives poor sense and could be a misprint, but it is a real word.",
+   "resolution": "Left unaltered, because ὑπό may be the edition's reading."
+  },
+  {
+   "book": "3Macc",
+   "key": "2.1",
+   "slot": 0,
+   "kind": "missing",
+   "current": "[Greek 2:1 is not present in the Swete source text used here]",
+   "corrected": "Ὁ μὲν οὖν ἀρχιερεὺς Σίμων ἐξεναντίας τοῦ ναοῦ κάμψας τὰ γόνατα, καί τὰς χεῖρας προτείνας εὐτάκτως, ἐποιήσατο τὴν δέησιν τοιαύτην· [Greek of 2:1 supplied from Brenton's Septuagint (1851, public domain, eBible grcbrent); the Swete source text lacks it]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 2:1) supplies the verse; the Swete slot holds only a placeholder, and neither 1.29 nor 2.2 contains the displaced text, while the English of 2.1 translates exactly this sentence.",
+   "resolution": "The Greek of 2:1, absent from the digitized Swete text, is supplied from Brenton's Greek with a bracketed disclosure."
+  },
+  {
+   "book": "3Macc",
+   "key": "2.16",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "ὰλλὰ ἐπεὶ εὐδόκησας τὴν δόξαν σου ἐν τῷ λαῷ σου Ἰσραήλ, ἡγίασας τὸν τόπον τοῦτον.",
+   "corrected": "ἀλλὰ ἐπεὶ εὐδόκησας τὴν δόξαν σου ἐν τῷ λαῷ σου Ἰσραήλ, ἡγίασας τὸν τόπον τοῦτον.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 2:16) reads Ἀλλαʼ; the Swete form lacks its smooth breathing and carries a stray grave on the initial vowel.",
+   "resolution": "The broken initial of ἀλλά is repaired."
+  },
+  {
+   "book": "3Macc",
+   "key": "2.21",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Ἐυταῦθα ὁ πάντων ἐπόπτης θεὸς καὶ προπάτωρ ἅγιος ἐν ἁγίοις εἰσακούσας τῆς ἐνθέσμου λιτανείας, τὸν ὕβρει καὶ θράσει μεγάλως ἐπηρμένον ἐμάστιξεν αὐτόν,",
+   "corrected": "Ἐνταῦθα ὁ πάντων ἐπόπτης θεὸς καὶ προπάτωρ ἅγιος ἐν ἁγίοις εἰσακούσας τῆς ἐνθέσμου λιτανείας, τὸν ὕβρει καὶ θράσει μεγάλως ἐπηρμένον ἐμάστιξεν αὐτόν, [Misprint in the digitized Swete text (Ἐυταῦθα) corrected to Ἐνταῦθα, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 2:21) reads Ἐνταῦθα; Ἐυταῦθα is not a Greek word and shows the OCR confusion of ν and υ.",
+   "resolution": "The OCR error Ἐυταῦθα is corrected to Ἐνταῦθα."
+  },
+  {
+   "book": "3Macc",
+   "key": "2.22",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "ἔυθεν καὶ ἔνθεν κραδάνας αὐτὸν ὡς κάλαμον ὑπὸ ἀνέμου, ὥστε κατʼ ἐδάφους ἄπρακτον ἔτι καὶ τοῖς μέλεσιν παραλελυμένον, μηδὲ φωνῆσαι δύνασθαι δικαίᾳ πεπληγμένον κρίσει.",
+   "corrected": "ἔνθεν καὶ ἔνθεν κραδάνας αὐτὸν ὡς κάλαμον ὑπὸ ἀνέμου, ὥστε κατʼ ἐδάφους ἄπρακτον ἔτι καὶ τοῖς μέλεσιν παραλελυμένον, μηδὲ φωνῆσαι δύνασθαι δικαίᾳ πεπληγμένον κρίσει. [Misprint in the digitized Swete text (ἔυθεν) corrected to ἔνθεν, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 2:22) reads ἔνθεν καὶ ἔνθεν; the first ἔυθεν shows the same ν/υ confusion.",
+   "resolution": "The OCR error ἔυθεν is corrected to ἔνθεν."
+  },
+  {
+   "book": "3Macc",
+   "key": "3.9",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "μὴ γὰρ οὕτω παροραθήσεσθαι τηλικοῦτο σύστεμα μηδὲν ἠγνοηκός.",
+   "corrected": "μὴ γὰρ οὕτω παροραθήσεσθαι τηλικοῦτο σύστεμα μηδὲν ἠγνοηκός.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 3:9) has the garbled σύστεημα; the Swete σύστεμα is not a standard form, but the same ε for η recurs in κατάστεμα at 5.45, which suggests a spelling of the manuscript Swete prints rather than an OCR error.",
+   "resolution": "Left unaltered, because the spelling recurs and may be the edition's orthography."
+  },
+  {
+   "book": "3Macc",
+   "key": "3.24",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον, καὶ προνοούμενοι μή ποτε ἐφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ νώτου προδότας καὶ βαρβάρους ἔχωμεν πολεμίους·",
+   "corrected": "διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον, καὶ προνοούμενοι μή ποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ νώτου προδότας καὶ βαρβάρους ἔχωμεν πολεμίους· [Misprint in the digitized Swete text (ἐφνιδίου) corrected to αἰφνιδίου, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 3:24) reads αἰφνιδίου; ἐφνιδίου is not a Greek form.",
+   "resolution": "The corrupt form ἐφνιδίου is corrected to αἰφνιδίου."
+  },
+  {
+   "book": "3Macc",
+   "key": "4.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Πάντη δὲ ὅπου προσέπιπτεν τοῦτο τὸ πρόσταγμα, δημοτελὴς συνίστατο τοῖς ἔθνεσιν οὖν εὐωχία μετὰ ἀλαλαγμῶν καὶ χαρᾶς, ὡς ἂν τῆς προκατεσκιρωμένης αὐτοῖς πάλαι κατὰ διάνοιαν, μετὰ παρv νῦν ἐκφαινομένης ἀπεχθείας.",
+   "corrected": "Πάντη δὲ ὅπου προσέπιπτεν τοῦτο τὸ πρόσταγμα, δημοτελὴς συνίστατο τοῖς ἔθνεσιν οὖν εὐωχία μετὰ ἀλαλαγμῶν καὶ χαρᾶς, ὡς ἂν τῆς προκατεσκιρωμένης αὐτοῖς πάλαι κατὰ διάνοιαν, μετὰ παρρησίας νῦν ἐκφαινομένης ἀπεχθείας. [Misprint in the digitized Swete text (παρv) corrected to παρρησίας, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 4:1) reads μετὰ παῤῥησίας; the Swete text breaks off in a Latin v (παρv), an evident OCR truncation of παρρησίας. The word οὖν after τοῖς ἔθνεσιν, absent from Brenton, is a real word and is left untouched as a possible reading of the edition.",
+   "resolution": "The truncated παρv is completed as παρρησίας, the following νῦν being retained as the edition's own word."
+  },
+  {
+   "book": "3Macc",
+   "key": "4.14",
+   "slot": 0,
+   "kind": "other",
+   "current": "ἀπογραφῆναι δὲ πᾶν τὸ φῦλον ἐξ ὀνόματος, οὐκ εἰς τὴν ἔμπροσθεν βραχεῖ προδεδηλωμένην τῶν ἔργων κατὰ τρόπον λατρείαν, στρεβλωθέντας δὲ παρηγγελμέναις αἰκίαις τὸ τέλος ἀφανίσαι μιᾶς ὑπὸ καιρὸν ἡμέρας.",
+   "corrected": "ἀπογραφῆναι δὲ πᾶν τὸ φῦλον ἐξ ὀνόματος, οὐκ εἰς τὴν ἔμπροσθεν βραχεῖ προδεδηλωμένην τῶν ἔργων κατὰ τρόπον λατρείαν, στρεβλωθέντας δὲ παρηγγελμέναις αἰκίαις τὸ τέλος ἀφανίσαι μιᾶς ὑπὸ καιρὸν ἡμέρας.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 4:14) reads κατάπονον λατρείαν, and the English has 'hard servitude of labor'; the Swete κατὰ τρόπον may be a mis-reading of κατάπονον, but it is grammatical and may be the edition's text.",
+   "resolution": "Left unaltered, because κατὰ τρόπον cannot be shown to be a digitization fault."
+  },
+  {
+   "book": "3Macc",
+   "key": "4.16",
+   "slot": 0,
+   "kind": "other",
+   "current": "Μεγάλως δὲ καὶ διηνεκῶς ὁ βασιλεὺς χαρᾷ πεπληρωμένος, συμπόσια ἐπὶ πάντων τῶν εἰδώλων συνιστάμενος, πεπληρωμένῃ πόρρω τῆς ἀληθείας φρενὶ καὶ βεβήλῳ στόματι, κωφὰ καὶ μὴ δυνάμενα αὐτοῖς λαλεῖν ἢ ἀρήγειν ἐπαινῶν, εἰς δὲ τὸν θεὸν τὰ μὴ καθήκοντα λαλῶν.",
+   "corrected": "Μεγάλως δὲ καὶ διηνεκῶς ὁ βασιλεὺς χαρᾷ πεπληρωμένος, συμπόσια ἐπὶ πάντων τῶν εἰδώλων συνιστάμενος, πεπληρωμένῃ πόρρω τῆς ἀληθείας φρενὶ καὶ βεβήλῳ στόματι, κωφὰ καὶ μὴ δυνάμενα αὐτοῖς λαλεῖν ἢ ἀρήγειν ἐπαινῶν, εἰς δὲ τὸν θεὸν τὰ μὴ καθήκοντα λαλῶν.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 4:16) reads πεπλανημένῃ (erring), which the English translates; the Swete πεπληρωμένῃ repeats the preceding πεπληρωμένος and could be a copying slip, but whether the slip is in the digitization or in the manuscript cannot be determined.",
+   "resolution": "Left unaltered, because the reading may be the edition's."
+  },
+  {
+   "book": "3Macc",
+   "key": "5.8",
+   "slot": 1,
+   "kind": "labelling",
+   "current": "to overthrow the evil purpose which was gone out against them, and to deliver them by extraordinary manifestation from that death which was in store for them. [English 5:8]",
+   "corrected": "to overthrow the evil purpose which was gone out against them, and to deliver them by extraordinary manifestation from that death which was in store for them. [English 5:8]",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's English (lxx_brenton.tsv, 3MA 5:8) is identical but has no bracketed tag; the held English ends with the bare source label '[English 5:8]', of the kind carried, with explanations, by the repaired 5.9 and 5.10 and by other books.",
+   "resolution": "Left unaltered, because the tag belongs to a convention applied across several books by an earlier repair, and its removal is a matter for the matrix thread to decide uniformly."
+  },
+  {
+   "book": "3Macc",
+   "key": "5.18",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "ἐπὶ πλεῖον δὲ προσκοπτούσης τῆς ὁμιλίας, τὸν Ἕρμωνα προσκαλεσάμενος ὁ βασιλεύς, μετὰ πικρίας ἀπειλῆς ἐπυνθάνετο τίνος ἕνεκεν αἰτίας ἰάθησαν οἱ Ἰουδαῖοι τὴν περιοῦσαν ἡμέραν περιβεβιωκότες.",
+   "corrected": "ἐπὶ πλεῖον δὲ προσκοπτούσης τῆς ὁμιλίας, τὸν Ἕρμωνα προσκαλεσάμενος ὁ βασιλεύς, μετὰ πικρίας ἀπειλῆς ἐπυνθάνετο τίνος ἕνεκεν αἰτίας ἰάθησαν οἱ Ἰουδαῖοι τὴν περιοῦσαν ἡμέραν περιβεβιωκότες.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 5:18) reads εἰάθησαν (were allowed); the Swete ἰάθησαν means 'were healed', but ι for ει is a common spelling of the manuscript Swete prints and may be reproduced deliberately.",
+   "resolution": "Left unaltered, because ἰάθησαν may be the edition's orthography."
+  },
+  {
+   "book": "3Macc",
+   "key": "5.26",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "οὔπω δὲ ἡλίου βολαὶ κατεπείροντο, καὶ τοῦ βασιλέως τοὺς φίλους ἐκδεχομένου, ὁ Ἑρμων παραστὰς ἐπικαλεῖ πρὸς τὴν ἔξοδον, ὑποδεικνὺς τὸ πρόθυμον τοῦ βασιλέως ἐν ἑτοίμῳ κεῖσθαι.",
+   "corrected": "οὔπω δὲ ἡλίου βολαὶ κατεσπείροντο, καὶ τοῦ βασιλέως τοὺς φίλους ἐκδεχομένου, ὁ Ἕρμων παραστὰς ἐπικαλεῖ πρὸς τὴν ἔξοδον, ὑποδεικνὺς τὸ πρόθυμον τοῦ βασιλέως ἐν ἑτοίμῳ κεῖσθαι. [Misprint in the digitized Swete text (κατεπείροντο) corrected to κατεσπείροντο, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 5:26) reads κατεσπείροντο (the sun's rays were not yet scattered) and Ἕρμων; the Swete form has lost a sigma, and the name has lost its accent, which it carries everywhere else in the book.",
+   "resolution": "The dropped sigma of κατεσπείροντο and the missing accent of Ἕρμων are restored."
+  },
+  {
+   "book": "3Macc",
+   "key": "5.42",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Ὅθευ ὁ κατὰ πάντα Φάλαρις βασιλεὺς ἐνπληθυνθεὶς ἀλογιστίας, καὶ τὰς γινομένας πρὸς ἐπισκοπὴν τῶν Ἰουδαίων ἐν αὐτῷ μεταβολὰς τῆς ψυχῆς παρʼ οὐδὲν ἡγούμενος, ἀτελέστατον βεβαίως ὅρκον ὁρισάμενος τούτους μὲν ἀνυπερθέτως πέμψειν εἰς ᾅδην ἐν γόνασιν καὶ ποσὶν θηρίων ᾐκισμένους,",
+   "corrected": "Ὅθεν ὁ κατὰ πάντα Φάλαρις βασιλεὺς ἐνπληθυνθεὶς ἀλογιστίας, καὶ τὰς γινομένας πρὸς ἐπισκοπὴν τῶν Ἰουδαίων ἐν αὐτῷ μεταβολὰς τῆς ψυχῆς παρʼ οὐδὲν ἡγούμενος, ἀτελέστατον βεβαίως ὅρκον ὁρισάμενος τούτους μὲν ἀνυπερθέτως πέμψειν εἰς ᾅδην ἐν γόνασιν καὶ ποσὶν θηρίων ᾐκισμένους, [Misprint in the digitized Swete text (Ὅθευ) corrected to Ὅθεν, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 5:42) reads Ὅθεν; Ὅθευ shows the ν/υ confusion. The phrase ἀτελέστατον βεβαίως ὅρκον, where Brenton has ἐβεβαίωσεν and the sentence otherwise lacks a finite verb, may also be corrupt but is a real word and is left unaltered.",
+   "resolution": "The OCR error Ὅθευ is corrected to Ὅθεν; βεβαίως is left as uncertain."
+  },
+  {
+   "book": "3Macc",
+   "key": "5.43",
+   "slot": 0,
+   "kind": "split",
+   "current": "ἐπιστρατεύσαντα δὲ ἐπὶ τὴν Ἰουδαίαν, ἰσόπεδον πυρὶ καὶ δόρατι στήσεσθαι διὰ τάχους, καὶ τὸν ἄβατον ἡμῖν αὐτῶν ναὸν πυρὶ πρή σα ν τα ἐν τάχει τῶν συντελούντων ἐκεῖ θυσίαν εἰς τὸν ἅπαντα χρόνον καταστήσειν.",
+   "corrected": "ἐπιστρατεύσαντα δὲ ἐπὶ τὴν Ἰουδαίαν, ἰσόπεδον πυρὶ καὶ δόρατι στήσεσθαι διὰ τάχους, καὶ τὸν ἄβατον ἡμῖν αὐτῶν ναὸν πυρὶ πρήσαντα ἐν τάχει τῶν συντελούντων ἐκεῖ θυσίαν εἰς τὸν ἅπαντα χρόνον καταστήσειν.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 5:43) has a different word here (πρηνέα); the repair rests on the Swete text itself, whose letters πρή σα ν τα are one participle (πρήσαντα, having burned) split by stray spaces.",
+   "resolution": "The participle πρήσαντα, split into four fragments in the digitized text, is rejoined."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Ἐλεάζαρος δέ τις ἀνὴρ ἐπίσημος τῶν ἀπὸ τῆς χώρας Ἰουδαίων ἐν πρεσβείῳ τὴν ἡλικίαν ἤδη λελογχὼς καὶ πάσῃ τῇ κατὰ τὸν βίον ἀρετῇ κεκοσμημίνος, τοὺς περὶ αὐτὸν καταστείλας πρεσβυτέρους ἐπικαλεῖσθαι τὸν ἅγιον θεόν, καὶ προσηύξατο τάδε",
+   "corrected": "Ἐλεάζαρος δέ τις ἀνὴρ ἐπίσημος τῶν ἀπὸ τῆς χώρας Ἰουδαίων ἐν πρεσβείῳ τὴν ἡλικίαν ἤδη λελογχὼς καὶ πάσῃ τῇ κατὰ τὸν βίον ἀρετῇ κεκοσμημένος, τοὺς περὶ αὐτὸν καταστείλας πρεσβυτέρους ἐπικαλεῖσθαι τὸν ἅγιον θεόν, καὶ προσηύξατο τάδε [Misprint in the digitized Swete text (κεκοσμημίνος) corrected to κεκοσμημένος, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:1) reads κεκοσμημένος; κεκοσμημίνος is not a Greek form.",
+   "resolution": "The OCR error κεκοσμημίνος is corrected to κεκοσμημένος."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.4",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "πάτερ, σὺ Φαραὼ πληθύνοντα ἅρμασιν τὸν πρὶν Αἰγύπτου ταύτης δυνάστην ἐπαρθέντα ἀνόμῳ θράσει καὶ γλώσσῃ μεγαλορήμονι σὺν τῇ ὑπερηφάνῳ στρατίᾷ ποντοβρόχους ἀπώλεσας, φέγγος ἐπιφάνας ἐλέους Ἰσραὴλ γένει.",
+   "corrected": "πάτερ, σὺ Φαραὼ πληθύνοντα ἅρμασιν τὸν πρὶν Αἰγύπτου ταύτης δυνάστην ἐπαρθέντα ἀνόμῳ θράσει καὶ γλώσσῃ μεγαλορήμονι σὺν τῇ ὑπερηφάνῳ στρατιᾷ ποντοβρόχους ἀπώλεσας, φέγγος ἐπιφάνας ἐλέους Ἰσραὴλ γένει.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:4) reads στρατιᾷ; the Swete form carries both an acute and a circumflex.",
+   "resolution": "The doubled accent on στρατιᾷ is removed."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.4",
+   "slot": 0,
+   "kind": "labelling",
+   "current": "πάτερ, σὺ Φαραὼ πληθύνοντα ἅρμασιν τὸν πρὶν Αἰγύπτου ταύτης δυνάστην ἐπαρθέντα ἀνόμῳ θράσει καὶ γλώσσῃ μεγαλορήμονι σὺν τῇ ὑπερηφάνῳ στρατίᾷ ποντοβρόχους ἀπώλεσας, φέγγος ἐπιφάνας ἐλέους Ἰσραὴλ γένει.",
+   "corrected": "πάτερ, σὺ Φαραὼ πληθύνοντα ἅρμασιν τὸν πρὶν Αἰγύπτου ταύτης δυνάστην ἐπαρθέντα ἀνόμῳ θράσει καὶ γλώσσῃ μεγαλορήμονι σὺν τῇ ὑπερηφάνῳ στρατίᾷ ποντοβρόχους ἀπώλεσας, φέγγος ἐπιφάνας ἐλέους Ἰσραὴλ γένει.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:3) ends with πάτερ, and the English of 6.3 contains 'O Father'; in the Swete text πάτερ opens 6.4. This may be the edition's own verse division rather than a displacement.",
+   "resolution": "Left unaltered, because the placement of πάτερ is a verse division in which editions differ."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.29",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "ὁ μἐν οὖν ταῦτα ἐξέλεξεν· οἱ δὲ ἐν ἀμερεῖ χρόνῳ λυθέντες, τὸν ἅγιον σωτῆρα θεὸν αὐτῶν ηὐλόγουν, ἄρτι τὸν θάνατον ἐκπεφυγότες.",
+   "corrected": "ὁ μὲν οὖν ταῦτα ἐξέλεξεν· οἱ δὲ ἐν ἀμερεῖ χρόνῳ λυθέντες, τὸν ἅγιον σωτῆρα θεὸν αὐτῶν ηὐλόγουν, ἄρτι τὸν θάνατον ἐκπεφυγότες.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:29) reads Ὁ μὲν; the Swete form carries a stray smooth breathing on the medial vowel.",
+   "resolution": "The stray breathing in μέν is removed."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.31",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "τότε οἱ τὸ πρὶν ἐπονείδιστοι καὶ πλησίον τοῦ ἄδου, μᾶλλον δὲ ἐπʼ αὐτῷ βεβηκότες, ἀντὶ πικροῦ καὶ δυσατάκτου μόρου κώθωνα σωτήριον συστησάμενοι, τὸν εἰς πτῶσιν αὐτοῖς καὶ τάφον ἡτοιμασμένον τόπον κλισίας κατεμερίσαντο πλήρεις χαρμονῆς.",
+   "corrected": "τότε οἱ τὸ πρὶν ἐπονείδιστοι καὶ πλησίον τοῦ ᾅδου, μᾶλλον δὲ ἐπʼ αὐτῷ βεβηκότες, ἀντὶ πικροῦ καὶ δυσαιάκτου μόρου κώθωνα σωτήριον συστησάμενοι, τὸν εἰς πτῶσιν αὐτοῖς καὶ τάφον ἡτοιμασμένον τόπον κλισίας κατεμερίσαντο πλήρεις χαρμονῆς. [Misprint in the digitized Swete text (δυσατάκτου) corrected to δυσαιάκτου, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:31) reads τοῦ ᾅδου and δυσαιάκτου (lamentable, matching the English 'lamentable death'); ἄδου lacks the rough breathing and iota subscript of ᾅδης, used correctly elsewhere in the book, and δυσατάκτου is not a Greek word.",
+   "resolution": "The breathing of ᾅδου is restored and the OCR error δυσατάκτου is corrected to δυσαιάκτου."
+  },
+  {
+   "book": "3Macc",
+   "key": "6.40",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Εὐωχοῦντο δὲ πάνθʼ ὑπὸ τοῦ βασιλέως χορηγούμενοι μέχρι τῆς τεσσαρεσκαιδεκάτης, ἐν ἧ καὶ τὴν ἐντυχίαν ἐποιήσαντο περὶ τῆς ἀπολύσεως αὐτῶν.",
+   "corrected": "Εὐωχοῦντο δὲ πάνθʼ ὑπὸ τοῦ βασιλέως χορηγούμενοι μέχρι τῆς τεσσαρεσκαιδεκάτης, ἐν ᾗ καὶ τὴν ἐντυχίαν ἐποιήσαντο περὶ τῆς ἀπολύσεως αὐτῶν.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 6:40) reads ἐν ᾗ; the dative relative lacks its iota subscript in the Swete text.",
+   "resolution": "The dative relative ᾗ is restored."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Βασιλεὺς Πτολεμαῖος Φιλοπάτωρ τοῖς κατʼ Aἴγυπτον στρατηγοῖς καὶ πᾶσιν τοῖς τεταγμένοις ἐπὶ πραγμάτων χαίρειν καὶ ἐρρῶσθαι.",
+   "corrected": "Βασιλεὺς Πτολεμαῖος Φιλοπάτωρ τοῖς κατʼ Αἴγυπτον στρατηγοῖς καὶ πᾶσιν τοῖς τεταγμένοις ἐπὶ πραγμάτων χαίρειν καὶ ἐρρῶσθαι.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:1) reads Αἴγυπτον; the Swete form begins with a Latin capital A in place of Greek alpha.",
+   "resolution": "The Latin character in Αἴγυπτον is replaced by Greek alpha."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.3",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "τῶν φίλων τινὲς κατὰ κακοήθειαν πυκνότερον ἡμῖν παρακείμενοι, συνέπεισαν ἡμᾶς εἰς τὸ τοὺς ὑπὸ τὴν βασιλείαν Ἰουδαίους συναθροίσαντας τὰ σνστήματα κολάζεσθαι ξενιζούσαις ἀποστάντων τιμωρίαις·",
+   "corrected": "τῶν φίλων τινὲς κατὰ κακοήθειαν πυκνότερον ἡμῖν παρακείμενοι, συνέπεισαν ἡμᾶς εἰς τὸ τοὺς ὑπὸ τὴν βασιλείαν Ἰουδαίους συναθροίσαντας τὰ συστήματα κολάζεσθαι ξενιζούσαις ἀποστάντων τιμωρίαις· [Misprint in the digitized Swete text (σνστήματα) corrected to συστήματα, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:3) reads σύστημα; σνστήματα shows the OCR confusion of υ and ν.",
+   "resolution": "The OCR error σνστήματα is corrected to συστήματα, the edition's plural being kept."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.5",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "οἴ καὶ δεσμίους καταγαγόντες αὐτοὺς μετὰ σκυλμῶν ὡς ἀνδράποδα, μᾶλλον δὲ ὡς ἐπιβούλους, ἄνευ πάσης ἀνακρίσεως καὶ ἐξετάσεως ἐπεχείρησαν ἀνελεῖν, νόμου Σκυθῶν ἀγριοτέραν ἐνπεπηρμένοι ὠμότητα.",
+   "corrected": "οἳ καὶ δεσμίους καταγαγόντες αὐτοὺς μετὰ σκυλμῶν ὡς ἀνδράποδα, μᾶλλον δὲ ὡς ἐπιβούλους, ἄνευ πάσης ἀνακρίσεως καὶ ἐξετάσεως ἐπεχείρησαν ἀνελεῖν, νόμου Σκυθῶν ἀγριοτέραν ἐνπεπηρμένοι ὠμότητα.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:5) reads Οἳ καί; the relative pronoun has lost its rough breathing. The form ἐνπεπηρμένοι (Brenton ἐμπεπορπημένοι, matching the English 'buckled themselves') may also be corrupt, but it is not an evident OCR error and is left unaltered.",
+   "resolution": "The rough breathing of the relative οἳ is restored; ἐνπεπηρμένοι is left as uncertain."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.9",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "γινώσκετε γὰρ ὅτι κατὰ τούτων ἐάν τι κακοτεχνήσωμεν πονηρόν, ἢ ἐπιλυπήσωμεν αὐτοὺς τὸ σύνολον, οὐκ ἄνθρωπον, ἀλλὰ τὸν πάσης δεσπόζοντα δυνάρεως θεὸν ὕψιστον ἀντικείμενον ἡμῖν ἐπʼ ἐκδίκησιν τῶν πραγμάτων κατὰ πᾶν ἀφεύκτως διὰ παντὸς ἕξομεν. ἔρρωσθε.",
+   "corrected": "γινώσκετε γὰρ ὅτι κατὰ τούτων ἐάν τι κακοτεχνήσωμεν πονηρόν, ἢ ἐπιλυπήσωμεν αὐτοὺς τὸ σύνολον, οὐκ ἄνθρωπον, ἀλλὰ τὸν πάσης δεσπόζοντα δυνάμεως θεὸν ὕψιστον ἀντικείμενον ἡμῖν ἐπʼ ἐκδίκησιν τῶν πραγμάτων κατὰ πᾶν ἀφεύκτως διὰ παντὸς ἕξομεν. ἔρρωσθε. [Misprint in the digitized Swete text (δυνάρεως) corrected to δυνάμεως, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:9) reads δυνάμεως; δυνάρεως is not a Greek word.",
+   "resolution": "The OCR error δυνάρεως is corrected to δυνάμεως."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.10",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Δαβόντες δὲ·τὴν ἐπιστολὴν ταύτην, οὐκ ἐσπούδασαν εὐθέως περὶ τὴν ἄφοδον, ἀλλὰ τὸν βασιλέα προσηξίωσαν τοὺς ἐκ τοῦ γένους τῶν Ἰουδαίων τὸν ἅγιον θεὸν αὐθαιρέτως παραβεβηκότας τοῦ θεοῦ τὸν νόμον, τυχεῖν δι᾿ αὐτῶν τῆς ὀφειλομένης κολάσεως·",
+   "corrected": "Λαβόντες δὲ τὴν ἐπιστολὴν ταύτην, οὐκ ἐσπούδασαν εὐθέως περὶ τὴν ἄφοδον, ἀλλὰ τὸν βασιλέα προσηξίωσαν τοὺς ἐκ τοῦ γένους τῶν Ἰουδαίων τὸν ἅγιον θεὸν αὐθαιρέτως παραβεβηκότας τοῦ θεοῦ τὸν νόμον, τυχεῖν δι᾿ αὐτῶν τῆς ὀφειλομένης κολάσεως· [Misprint in the digitized Swete text (Δαβόντες) corrected to Λαβόντες, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:10) reads Λαβόντες δὲ τὴν; Δαβόντες shows the OCR confusion of Λ and Δ, and a stray raised point stands between δέ and τήν.",
+   "resolution": "The OCR error Δαβόντες is corrected to Λαβόντες and the stray point removed."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.14",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "οὗτοί τε τὸν ἐμπεσόντα τῶν μεμιαμμένων ὁμοεθνῆ κατὰ τὴν ὀδὸν ἀπέκτεννον, καὶ μετὰ παραδιγματισμῶν ἀνήρουν.",
+   "corrected": "οὗτοί τε τὸν ἐμπεσόντα τῶν μεμιαμμένων ὁμοεθνῆ κατὰ τὴν ὁδὸν ἀπέκτεννον, καὶ μετὰ παραδιγματισμῶν ἀνήρουν.",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:14) reads κατὰ τὴν ὁδὸν; the Swete form has a smooth for a rough breathing.",
+   "resolution": "The rough breathing of ὁδόν is restored."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.16",
+   "slot": 0,
+   "kind": "missing",
+   "current": "αὐτοὶ δὲ οἱ μέχρι θανάτου τὸν θεὸν ἐσχηκότες, παντελῆ σωτηρίαν ἀπόλυσιν ἐσχηκότες, ἀνέζευξαν ἐκ τῆς πόλεως βοῆς, ἐν αἴνοις καὶ πανμελέσιν ὕμνοις εὐχαριστοῦντες τῷ θεῷ τῶν πατέρων αὐτῶν ἁγίῳ σωτῆρι τοῦ Ἰσραήλ.",
+   "corrected": "αὐτοὶ δὲ οἱ μέχρι θανάτου τὸν θεὸν ἐσχηκότες, παντελῆ σωτηρίαν ἀπόλυσιν ἐσχηκότες, ἀνέζευξαν ἐκ τῆς πόλεως βοῆς, ἐν αἴνοις καὶ πανμελέσιν ὕμνοις εὐχαριστοῦντες τῷ θεῷ τῶν πατέρων αὐτῶν ἁγίῳ σωτῆρι τοῦ Ἰσραήλ.",
+   "status": "left uncertain, reason stated",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:16) reads σωτηρίας ἀπόλαυσιν εἰληφότες, ἀνέζευξαν ἐκ τῆς πόλεως παντοίοις εὐωδεστάτοις ἄνθεσι κατεστεμμένοι μετʼ εὐφροσύνης καὶ βοῆς, and the English translates the garlands; the Swete text runs ἐκ τῆς πόλεως βοῆς, which appears to have lost words, but its wording also differs elsewhere (σωτηρίαν ἀπόλυσιν ἐσχηκότες), so the extent of any loss cannot be fixed.",
+   "resolution": "Left unaltered, because supplying Brenton's words would risk substituting another text for the edition's."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.17",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Παραγενηθέντες δὲ εἰς Πτολεμαίδα τὴν ὀνομαζομένην διὰ τὴν τοῦ τόπου ἰδιότητα ῥοδοφόρον, ἐν ᾖ προσέμεινεν αὐτοὺς ὁ στόλος κατὰ κοινὴν αὐτῶν βουλὴν ἡμέρας ἑπτά,",
+   "corrected": "Παραγενηθέντες δὲ εἰς Πτολεμαίδα τὴν ὀνομαζομένην διὰ τὴν τοῦ τόπου ἰδιότητα ῥοδοφόρον, ἐν ᾗ προσέμεινεν αὐτοὺς ὁ στόλος κατὰ κοινὴν αὐτῶν βουλὴν ἡμέρας ἑπτά,",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:17) reads ἐν ᾗ; the Swete form has a smooth for a rough breathing on the relative pronoun.",
+   "resolution": "The rough breathing of the relative ᾗ is restored."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.20",
+   "slot": 0,
+   "kind": "missing",
+   "current": "ἃς καὶ ἀνιερώσαντες ἐν στήλῃ, κατὰ τὸν τῆς συμποσίας τόπον προσευχῆς καθιδρύσαντες, ἀνέλυσαν ἀσινεῖς, ἐλεύθεροι, ὑπερχαρεῖς, διά τε γῆς καὶ θαλάσσης καὶ ποταμοῦ ἀνασωζόμενοι τῇ τοῦ βασιλέως ἐπιταγῇ, ἕκαστος εἰς τὴν",
+   "corrected": "ἃς καὶ ἀνιερώσαντες ἐν στήλῃ, κατὰ τὸν τῆς συμποσίας τόπον προσευχῆς καθιδρύσαντες, ἀνέλυσαν ἀσινεῖς, ἐλεύθεροι, ὑπερχαρεῖς, διά τε γῆς καὶ θαλάσσης καὶ ποταμοῦ ἀνασωζόμενοι τῇ τοῦ βασιλέως ἐπιταγῇ, ἕκαστος εἰς τὴν ἰδίαν [Final word ἰδίαν supplied from Brenton's Septuagint (1851, public domain, eBible grcbrent); the digitized Swete text breaks off at τὴν]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:20) ends ἕκαστος εἰς τὴν ἰδίαν, and the English ends 'each to his own home'; the Swete text breaks off at the article.",
+   "resolution": "The final word ἰδίαν, lost at the verse break, is supplied from Brenton's Greek with a disclosure."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.21",
+   "slot": 0,
+   "kind": "missing",
+   "current": "ἔμπροσθεν, ἐν τοῖς ἐχθροῖς ἐξουσίαν ἐσχηκότες μετὰ δόξης καὶ φόβου, τὸ σύνολον ὑπὸ μηδενὸς διασεισθέντες τῶν ὑπαρχόντων.",
+   "corrected": "καὶ πλείστην ἢ ἔμπροσθεν ἐν τοῖς ἐχθροῖς ἐξουσίαν ἐσχηκότες μετὰ δόξης καὶ φόβου, τὸ σύνολον ὑπὸ μηδενὸς διασεισθέντες τῶν ὑπαρχόντων. [Opening words καὶ πλείστην ἢ supplied from Brenton's Septuagint (1851, public domain, eBible grcbrent); the digitized Swete text begins at ἔμπροσθεν]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:21) opens Καὶ πλείστην ἢ ἔμπροσθεν, and the English opens 'They had more weight than before'; the Swete text begins mid-phrase with ἔμπροσθεν, the comparative it depends on having been lost at the same verse break as the end of 7.20.",
+   "resolution": "The opening words καὶ πλείστην ἢ, lost at the verse break, are supplied from Brenton's Greek with a disclosure."
+  },
+  {
+   "book": "3Macc",
+   "key": "7.22",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "καὶ πάντα τὰ ἑαυτῶν πάντες ἐκομίσαντο ἐξ ἀπογραφῆς, ὥστε τοὺς ἔχοντάς τι μετὰ φόρου μεγίστου ἀποδοῦναι αὐτοῖς, τὰ μεγαλεῖα τοῦ μεγάλου θεοῦ ποιήσαντος τελέως ἐπὶ σωτηρίᾳ αὐτῶν.",
+   "corrected": "καὶ πάντα τὰ ἑαυτῶν πάντες ἐκομίσαντο ἐξ ἀπογραφῆς, ὥστε τοὺς ἔχοντάς τι μετὰ φόβου μεγίστου ἀποδοῦναι αὐτοῖς, τὰ μεγαλεῖα τοῦ μεγάλου θεοῦ ποιήσαντος τελέως ἐπὶ σωτηρίᾳ αὐτῶν. [Misprint in the digitized Swete text (φόρου) corrected to φόβου, as in Brenton's Greek]",
+   "status": "resolved",
+   "basis": "Brenton's Greek (lxx_brenton.tsv, 3MA 7:22) reads μετὰ φόβου μεγίστου, and the English has 'with the greatest terror'; φόρου (tribute) makes no sense here and shows the OCR confusion of β and ρ.",
+   "resolution": "The OCR error φόρου is corrected to φόβου."
+  }
+ ]
+}

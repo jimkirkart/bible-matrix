@@ -1,0 +1,42 @@
+{
+ "book": "Prov",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.read.positions[0]; timeline.read.basis",
+   "problem": "The read lane says the text names 'Solomon's son' as audience and places the first instruction 'at Solomon's court (1:1, 8)'. Prov 1:8 says 'my son'; neither 1:1 nor 1:8 names Solomon's son or a court setting. original_audience.detail itself correctly says only 'a father's (and mother's) instruction to a son'.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Prov.json 1.8 'Hear, my son, the instruction of thy father'. https://www.biblegateway.com/passage/?search=Proverbs+1%3A8&version=NASB",
+   "proposed_fix": "read.basis: replace \"Solomon's son and the youth (1:4, 8)\" with \"'my son' (1:8), the naive and the youth (1:4)\". positions[0].label: \"Instruction under the Solomonic heading, addressed to 'my son' (1:1, 8); setting at Solomon's court is inference\", tiers \"1 (inference)\"."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing); scholarship[4]",
+   "problem": "No named dating scholarship is secured (scholarship[4] is a placeholder), and major witnesses are missing. Jerome's preface to the books of Solomon (to Chromatius and Heliodorus) discusses the books ascribed to Solomon. The Qumran copies (4QProv a-b) would give a material terminus. As a result, the upper bound of the written envelope (-132) rests on the Sirach prologue, which the record itself says does not name Proverbs.",
+   "evidence": "Record: scholarship[4]; timeline.written.positions[2]. (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add Jerome's preface and the Qumran copies as witnesses once located. Secure at least one mainstream and one conservative dating with links. Until then, relabel written.positions[2] 'upper bound uncertain: the Sirach prologue does not name Proverbs'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[0]",
+   "problem": "1 Kgs 4:29-34 is in English numbering; MT is 1 Kgs 5:9-14 (the project's local text has no 1 Kgs 4:29).",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/1Kgs.json 5.11-12.",
+   "proposed_fix": "Append '(MT 1 Kgs 5:9-14)'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "Eccl 12:9 (Qoheleth 'pondered, searched out and arranged many proverbs') is a canonical statement about a royal son of David arranging proverbs, and it bears on the Solomonic heading and on compilation. It is not recorded.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Eccl.json 12.9.",
+   "proposed_fix": "Add Eccl 12:9 with its link, and a bearing that notes it does not name the book of Proverbs."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[6]",
+   "problem": "Shabbat 30b is correctly flagged as unverified. As far as the auditor knows, the content is accurate (the sages sought to withhold Proverbs because 26:4-5 contradict each other).",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "No change; open and quote it in Pass 2 as listed."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

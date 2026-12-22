@@ -1,0 +1,149 @@
+{
+ "unit": "Sir-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Sir.21.7a",
+   "field": "claim",
+   "value": "The sage states that the one mighty in tongue is known from afar, but the sensible man knows when he himself slips; that building one's house with others' money is like gathering one's stones for winter; that the assembly of the lawless is tow destined for flame; and that the sinners' road is made smooth with stones but ends in the pit of Hades.",
+   "reason": "21.8 reads 'εἰς χειμῶνα' ('for winter'), as the gloss renders; the claim had followed the variant χῶμα ('burial mound') recorded only in the divergence note, and it omitted 21.7b ('ὁ δὲ νοήμων οἶδεν ἐν τῷ ὀλισθάνειν αὐτόν')."
+  },
+  {
+   "op": "set",
+   "id": "Sir.21.11a",
+   "field": "claim",
+   "value": "The sage states that the keeper of the law controls his thoughts and that wisdom is the consummation of the fear of the Lord; one who is not shrewd will not be taught, but there is a shrewdness that multiplies bitterness; the wise man's knowledge will abound like a flood and his counsel is like a spring of life, while a fool's inside is like a broken vessel.",
+   "reason": "21.12 reads 'οὐ παιδευθήσεται ὃς οὐκ ἔστιν πανοῦργος' ('one who is not shrewd will not be taught'); the claim had reversed the relation into 'the unteachable lack shrewdness'."
+  },
+  {
+   "op": "set",
+   "id": "Sir.22.6a",
+   "field": "gloss",
+   "value": "lashes and discipline of wisdom are in every season ... one who teaches a fool is gluing a potsherd ... and at the end he will say, 'What is it?'",
+   "reason": "In 22.6 'σοφίας' is a genitive modifying 'μάστιγες καὶ παιδεία' ('lashes and discipline of wisdom'), not a predicate."
+  },
+  {
+   "op": "set",
+   "id": "Sir.22.6a",
+   "field": "claim",
+   "value": "The sage states that an untimely discourse is like music in mourning, while lashes and the discipline of wisdom are in season at every time, and that teaching a fool is like gluing a potsherd or waking a deep sleeper who at the end asks, 'What is it?'",
+   "reason": "The claim took 'σοφίας' as a predicate ('always wise'); it is a genitive dependent on 'μάστιγες καὶ παιδεία'."
+  },
+  {
+   "op": "set",
+   "id": "Sir.23.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Δύο εἴδη … καὶ τὸ τρίτον' is a numerical saying, a sequence that compares nothing, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.23.16a",
+   "field": "claim",
+   "value": "The sage states that two kinds multiply sins and the third brings wrath, and he describes a hot soul like a burning fire that will not be quenched until it is consumed, a fornicating man in the body of his flesh who will not stop until he kindles a fire, and the fornicator to whom all bread is sweet and who will not cease until he dies.",
+   "reason": "The claim named only two figures for the 'two … the third' saying; 23.16-17 describe three (ψυχὴ θερμή, ἄνθρωπος πόρνος ἐν σώματι σαρκὸς αὐτοῦ, ἀνθρώπῳ πόρνῳ πᾶς ἄρτος ἡδύς), without numbering them."
+  },
+  {
+   "op": "set",
+   "id": "Sir.23.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρῶτον … δεύτερον … τὸ τρίτον' orders the charges in sequence and compares nothing, and 'Ὑψίστου' is a divine title used without comparison; neither is a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Sir.24.3a",
+   "ref": "Gen.2.6",
+   "reason": "'ὡς ὁμίχλη κατεκάλυψα γῆν' shares no wording with Gen 2:6 (MT 'וְאֵד יַעֲלֶה מִן־הָאָרֶץ'; LXX 'Πηγὴ δὲ ἀνέβαινεν ἐκ τῆς γῆς', Brenton's Septuagint), and the text does not point to that verse; the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "Sir.24.3a",
+   "field": "claim",
+   "value": "Wisdom declares that she came forth from the mouth of the Most High and covered the earth like mist, dwelt on high with her throne in a pillar of cloud, alone encircled the vault of heaven and walked in the depth of the abyss, acquired a possession in the waves of the sea, in all the earth and in every people and nation, and sought a resting place.",
+   "reason": "24.6 reads 'ἐκτησάμην' ('I acquired a possession'); 'held sway over' renders the reading of other witnesses, not the text printed."
+  },
+  {
+   "op": "set",
+   "id": "Sir.24.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Ὑψίστου' is a divine title used without comparison, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.26.13a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "οὐκ ἔστιν σταθμὸς πᾶς ἄξιος ἐγκρατοῦς ψυχῆς",
+    "note": "no weight is of equal worth to a self-controlled soul"
+   },
+   "reason": "'χάρις ἐπὶ χάριτι' ('grace upon grace') is an intensifier with no comparison; only the clause setting a self-controlled soul above any weight is kept."
+  },
+  {
+   "op": "set",
+   "id": "Sir.28.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "'μεγιστάνων' ('magnates') is a noun naming a class of persons; it compares nothing, and the same word is not recorded as a ranking at 23.14 (Sir.23.12a)."
+  },
+  {
+   "op": "set",
+   "id": "Sir.29.21a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "κρείσσων βίος πτωχοῦ ὑπὸ σκέπην δοκῶν ἡ ἐδέσματα λαμπρὰ ἐν ἀλλοτρίοις",
+    "note": "a poor man's life under a roof of beams is better than splendid food in another's house"
+   },
+   "reason": "'Ἀρχὴ ζωῆς' ('the beginning of life') states what life first needs and compares nothing; only the κρείσσων clause is a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.30.13ba",
+   "field": "divergence",
+   "value": "This verse stands out of sequence in the file (labelled 30.13b, after 30.24). Chapters 30-36 are arranged differently in the Greek and in the Latin and English order: the KJV numbers the verse 30:25 (Latin/English order), while in the Greek order of Swete and Rahlfs it is 33:13b; the file's label '30.13b' appears to have taken the Greek half-verse number under the wrong chapter.",
+   "reason": "The former note reversed the systems, calling 30.25 the Greek-order number; 30:25 is the Latin/English number and 33:13b the Greek-order number."
+  },
+  {
+   "op": "set",
+   "id": "Sir.30.13ba",
+   "field": "flag",
+   "value": {
+    "reason": "Verse label and position: the file labels this 'Sir.30.13b' and prints a stray 'b'; it is the verse the KJV numbers 30:25 and the Greek order numbers 33:13b. The explanation of the label is inferred and unverified against Swete's print. OCR λαμπρά is the reading printed."
+   },
+   "reason": "The flag repeated the reversed numbering ('30.25 (Greek order)'); it now gives each system its number and marks the explanation as unverified."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "23.14",
+   "english": "Remember thy father and thy mother, when thou sittest among great men. Be not forgetful before them, and so thou by thy custom become a fool, and wish that thou hadst not been born, and curse the day of thy nativity. [wording corrected; the digital source text reads \"curse they day\"]",
+   "reason": "Digital slip 'they'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And curse the day of thy nativity'."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "29.16",
+   "english": "A sinner will overthrow the good estate of his surety: and he that is of an unthankful mind will leave him in danger that delivered him. [English 29:16, 29:17] [wording corrected; the digital source text reads \"A sinner will overthrow the good estate of his surety:\" and gives KJV 29:17 on no line]",
+   "reason": "The Greek line 29.16 contains the colon the KJV numbers 29:17 ('ἀχάριστος ἐν διανοίᾳ ἐγκαταλείψει ῥυσάμενον'), which had no English; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And he that is of an unthankful mind will leave him in danger that delivered him.'"
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "30.17",
+   "english": "Death is better than a bitter life or continual sickness. Delicacies poured upon a mouth shut up are as messes of meat set upon a grave. [English 30:17, 30:18] [wording corrected; the digital source text reads \"Death is better than a bitter life or continual sickness.\" and gives KJV 30:18 on no line]",
+   "reason": "The Greek line 30.17 contains the saying the KJV numbers 30:18 ('ἀγαθὰ ἐκκεχυμένα ἐπὶ στόματι κεκλεισμένα'), which had no English; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Delicacies poured upon a mouth shut up Are as messes of meat set upon a grave.'"
+  },
+  {
+   "op": "retarget",
+   "id": "Sir.30.19a",
+   "ref": "Ps.115.6",
+   "new": "Deut.4.28",
+   "note": "'οὔτε γὰρ ἔδεται οδτε μὴ ὀσφρανθῆ' (of an idol; 'οδτε' is OCR for οὔτε) ~ LXX Deut 4:28 'οὔτε μὴ φάγωσιν, οὔτε μὴ ὀσφρανθῶσι' (Brenton's Septuagint), of gods of wood and stone; shared root. MT reads 'וְלֹא יֹאכְלוּן וְלֹא יְרִיחֻן'.",
+   "reason": "The quoted 'οὐκ ὀσφρανθήσονται' stands neither in Sirach nor in the Hebrew of Ps 115:6, and the Greek of that psalm verse could not be checked here; Deut 4:28 says of idols that they neither eat nor smell, the same pair of verbs as Sir 30:19, so the link moves there with both printed forms quoted."
+  }
+ ],
+ "unitemised": []
+}

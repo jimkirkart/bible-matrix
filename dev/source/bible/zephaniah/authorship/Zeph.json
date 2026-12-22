@@ -1,0 +1,944 @@
+{
+ "book": "Zeph",
+ "name": "Zephaniah",
+ "corpus": "lp",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Zeph 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Zephaniah+1%3A1&version=NASB",
+   "states": "'The word of the LORD which came to Zephaniah son of Cushi, son of Gedaliah, son of Amariah, son of Hezekiah, in the days of Josiah son of Amon, king of Judah.'",
+   "bearing": "Names the prophet with a four-generation genealogy ending in Hezekiah (not called king) and dates the word to Josiah."
+  },
+  {
+   "ref": "Zeph 1:4-6",
+   "link": "https://www.biblegateway.com/passage/?search=Zephaniah+1%3A4-6&version=NASB",
+   "states": "'... I will cut off the remnant of Baal from this place, and the names of the idolatrous priests ...'",
+   "bearing": "Describes idolatrous practice in Judah; used to date the book relative to Josiah's reform (2 Kgs 23)."
+  },
+  {
+   "ref": "Zeph 2:13",
+   "link": "https://www.biblegateway.com/passage/?search=Zephaniah+2%3A13&version=NASB",
+   "states": "'... He will make Nineveh a desolation ...'",
+   "bearing": "Nineveh's fall is still future (before 612 BC)."
+  },
+  {
+   "ref": "Zeph 3:14-20",
+   "link": "https://www.biblegateway.com/passage/?search=Zephaniah+3%3A14-20&version=NASB",
+   "states": "'Shout for joy, O daughter of Zion ... At that time I will bring you in ... when I restore your fortunes before your eyes.'",
+   "bearing": "Closing promise of restoration and gathering; its date is contested."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2Kgs 22:1-23:30",
+   "link": "https://www.biblegateway.com/passage/?search=2+Kings+22%3A1-23%3A30&version=NASB",
+   "states": "Narrative of Josiah's reign and his reform (Josiah's 18th year, 2 Kgs 22:3).",
+   "bearing": "Canonical context for Zephaniah's dated ministry; Zephaniah is not mentioned in Kings."
+  },
+  {
+   "ref": "Sir 49:10",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+49%3A10&version=NRSVUE",
+   "states": "Ben Sira, after Isaiah, Jeremiah and Ezekiel (48:22-49:9), prays that 'the bones of the twelve prophets' may revive, for they comforted Jacob and delivered them with confident hope.",
+   "bearing": "Earliest datable reference to the Twelve as one group, placed after Ezekiel (Ben Sira, early 2nd century BC; prologue of his grandson c. 132 BC). It names no individual book of the Twelve, and it states a function (comfort and hope) for the group as a whole."
+  },
+  {
+   "ref": "2Esd 1:39-40",
+   "link": "https://www.biblegateway.com/passage/?search=2+Esdras+1%3A39-40&version=NRSVUE",
+   "states": "Lists as leaders 'Abraham, Isaac and Jacob' and then 'Hosea and Amos and Micah and Joel and Obadiah and Jonah, and Nahum and Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi, who is also called the messenger of the Lord.' (local KJV-type text, 2 Esd 1:39-40: 'Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas, Nahum, and Abacuc, Sophonias, Aggeus, Zachary, and Malachy, which is called also an angel of the Lord').",
+   "bearing": "Lists the twelve in the order of the Greek tradition (Hosea, Amos, Micah, Joel ...), not the Hebrew order. 2 Esdras 1-2 ('5 Ezra') is generally regarded as a later Christian prefix to 4 Ezra; its date is not established in this pass."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Pesharim on Zephaniah (1Q15, 4Q170)",
+   "tier": 2,
+   "date": "1st century BC (Qumran)",
+   "states": "Fragmentary Qumran commentaries on Zephaniah are reported in the scholarly literature; not opened in this pass.",
+   "direct_or_inference": "Not verified",
+   "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/383",
+   "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue entry for 4QpZeph"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita)",
+   "tier": 5,
+   "date": "baraita; Talmud compiled c. AD 500",
+   "states": "Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah and the Twelve. Hosea heads the Twelve because 'God spake first to Hosea' (cf. Hos 1:2); his prophecy is written with those of Haggai, Zechariah and Malachi, who 'came at the end of the prophets', and as a small book it 'might be lost' if copied separately.",
+   "direct_or_inference": "Direct (order and the stated reason for one scroll)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a (baraita)",
+   "tier": 5,
+   "date": "baraita; Talmud compiled c. AD 500",
+   "states": "'The Men of the Great Assembly wrote ... Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' The Twelve are named only as a group; no individual prophet is named. (The Soncino editor's footnote explains: prophets 'who apparently did not publish their prophecies themselves because they were too small'; that explanation is the modern editor's, not the baraita's.)",
+   "direct_or_inference": "Direct (that the Great Assembly 'wrote' the Twelve); the sense of 'wrote' (composed, compiled or copied) is not defined in the text",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-41",
+   "tier": 3,
+   "date": "c. AD 95-100",
+   "states": "Twenty-two books; 'the prophets, who were after Moses, wrote down what was done in their times in thirteen books'; later writings lack equal credit 'because there hath not been an exact succession of prophets since that time' (after Artaxerxes).",
+   "direct_or_inference": "Direct for the count; Inference (not stated by Josephus) that the Twelve were counted as one of the thirteen",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, in Eusebius, Ecclesiastical History 4.26.14",
+   "tier": 4,
+   "date": "Melito c. AD 170; Eusebius c. AD 325",
+   "states": "'... of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The Greek reads 'of the twelve in one book' (τῶν δώδεκα ἐν μονοβίβλῳ).",
+   "direct_or_inference": "Direct (the Twelve as one book)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Dead Sea Scrolls: Hebrew scrolls of the Twelve (4QXIIa-g, 5QAmos) as described by P. B. Hartog",
+   "tier": 2,
+   "date": "c. 150 BC to 1st century AD (paleographic)",
+   "states": "4QXIIa (4Q76), 150-125 BC, preserves Jonah and Malachi, with Malachi followed by another writing (R. Fuller proposed Jonah; Hartog judges another work more likely). 4QXIIb c. 150-125 BC; 4QXIIc c. 75 BC; 4QXIId late 1st century BC (Hosea only survives; may have held only Hosea); 4QXIIe 75-50 BC; 4QXIIf c. 50 BC (may have held only Jonah); 4QXIIg 35-1 BC; 5QAmos 1st century AD (may have held only Amos).",
+   "direct_or_inference": "Direct for dates and contents; Inference for any book order",
+   "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Wadi Murabba'at Minor Prophets scroll (MurXII, Mur 88)",
+   "tier": 2,
+   "date": "late 1st to early 2nd century AD (paleographic, per Hartog)",
+   "states": "Contains portions of the Twelve in the Masoretic order (Hartog: 'all twelve Minor Prophets in the order' of the Masoretic codices).",
+   "direct_or_inference": "Direct",
+   "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Nahal Hever Greek Minor Prophets scroll (8HevXIIgr)",
+   "tier": 2,
+   "date": "1st century BC to 1st century AD (Barthélemy late 1st century AD; C. H. Roberts c. 50 BC-AD 50)",
+   "states": "Greek revision of the kaige type; identified portions of Jonah, Micah, Nahum, Habakkuk, Zephaniah and Zechariah; probably a scroll of the Twelve. Hartog groups it with MurXII as following the Masoretic order (the Wikipedia article does not state the order).",
+   "direct_or_inference": "Direct for contents and date range; the order is reported by Hartog",
+   "link": "https://en.wikipedia.org/wiki/Greek_Minor_Prophets_Scroll_from_Nahal_Hever",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Seder Olam Rabbah (chronicle attributed to R. Yose b. Halafta)",
+   "tier": 5,
+   "date": "2nd century AD tradition (as summarized in the Jewish Encyclopedia)",
+   "states": "Dates Obadiah to Amaziah of Judah; Joel, Nahum and Habakkuk to the reign of Manasseh; the prophetic period 'terminated with Haggai, Zechariah, and Malachi'.",
+   "direct_or_inference": "Direct (as reported in a secondary summary, not the primary text)",
+   "link": "https://jewishencyclopedia.com/articles/13377-seder-olam-rabbah",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface (Prologue) to the Twelve Prophets",
+   "tier": 5,
+   "date": "c. AD 393",
+   "states": "States 'the book of the Twelve Prophets to be one'; that 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us' (Jerome says 'among us', not 'in the Septuagint'); and that books 'in which the time is not set down in the title' were prophesied after, and under the kings of, those whose titles give the dates.",
+   "direct_or_inference": "Direct if confirmed; not verified in this pass",
+   "link": "https://tertullian.org/fathers/jerome_preface_prophets.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the books of the Hebrew canon, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "c. AD 230-250, quoted c. AD 325",
+   "states": "Origen's list of the books of the Hebrew canon (NPNF translation, as fetched) names Isaiah, 'Jeremiah, with Lamentations and the epistle in one', Daniel and Ezekiel, but names no book of the Twelve Prophets; the translator's note refers to 'Origen's omission of the twelve minor prophets'. The list as transmitted has twenty-one entries (analyst's count of the fetched translation). That the omission is accidental, because a count of twenty-two requires the Twelve, is a scholarly explanation reported by the auditor; its holders are not yet named or verified in this record.",
+   "direct_or_inference": "Direct (content of the list); Inference (explanation of the omission)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Delivered in Josiah's reign, probably before the reform of 622 BC (621 BC in the Encyclopedia of the Bible, opened), since idolatry is described as current (1:4-6).",
+   "holders": "Majority of commentators (standard reference works)",
+   "basis": "Zeph 1:1 date; 1:4-6; Nineveh still standing (2:13).",
+   "tier": 6,
+   "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Zephaniah",
+   "verified": "fetched"
+  },
+  {
+   "position": "Zephaniah's oracles target abuses that Josiah's reform (621 BCE) sought to eliminate; the book contains some later interpolations, the ingathering of exiles in 3:18-20 being 'presumably a late addition'",
+   "holders": "M. A. Sweeney (Zephaniah, Hermeneia, 2003) on the Josianic setting; redaction critics on the additions",
+   "basis": "Reform-oriented vocabulary; post-exilic outlook of the restoration promises.",
+   "tier": 6,
+   "link": "https://www.jewishvirtuallibrary.org/zephaniah",
+   "verified": "fetched; Encyclopaedia Judaica (2007) article reprinted on Jewish Virtual Library"
+  },
+  {
+   "position": "The Twelve were shaped as a single redactional unit by catchword links and successive editions (a 'Deuteronomistic corpus' of Hosea, Amos, Micah, Zephaniah; a Joel-related layer; later additions), so that each book is read in sequence with its neighbours.",
+   "holders": "J. D. Nogalski, Literary Precursors to the Book of the Twelve (BZAW 217, 1993) and Redactional Processes in the Book of the Twelve (BZAW 218, 1993); A. Schart, Die Entstehung des Zwölfprophetenbuchs (BZAW 260, 1998)",
+   "basis": "Catchwords at book seams (e.g. Joel 3:16 (MT 4:16) / Amos 1:2; Jonah 4:2 / Joel 2:13); shared superscription patterns; the single scroll attested from 4QXIIa onward.",
+   "tier": 6,
+   "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+   "verified": "fetched; review in Themelios 23.1 confirming the works (Schart not mentioned)"
+  },
+  {
+   "position": "The unity of the Twelve as an intended literary book is doubted; the books were copied together but were composed and read as separate prophetic books.",
+   "holders": "E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not verified in this pass). The Tübingen repository record is of A. Schart, 'Reconstructing the redaction history of the Twelve Prophets: problems and models', in Reading and Hearing the Book of the Twelve (Society of Biblical Literature, 2000), pp. 34-48; it does not mention Ben Zvi or survey doubts about the unity of the Twelve, and should not be cited as support for this position",
+   "basis": "Distinct superscriptions for each book; differing orders (MT, LXX, possibly 4QXIIa); ancient writers cite the prophets individually by name.",
+   "tier": 6,
+   "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+   "verified": "fetched; Tübingen university repository metadata record (no abstract)"
+  },
+  {
+   "position": "4QXIIa may attest an order in which Jonah followed Malachi, which would show that the order of the Twelve was not yet fixed in the 2nd century BC.",
+   "holders": "R. E. Fuller (editor, DJD 15); B. A. Jones, The Formation of the Book of the Twelve (1995); contested by P. Guillaume and by Hartog",
+   "basis": "Material placement of Jonah text after the end of Malachi on the scroll; contested on physical and textual grounds.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/61094",
+   "verified": "fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself"
+  }
+ ],
+ "conflicts": [
+  "Whether the 'Hezekiah' of 1:1 is King Hezekiah is not stated by the text; the four-generation genealogy is unusual and has been read as royal lineage (inference) or as distinguishing the prophet from others of the name (inference).",
+  "Order of the Twelve: the Masoretic order (Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi; also MurXII and, per Hartog, 8HevXIIgr) differs from the Greek order attested by 2 Esdras 1:39-40 (Hosea, Amos, Micah, Joel, Obadiah, Jonah, Nahum ...); 4QXIIa may attest Jonah after Malachi (contested). No witness explains the Greek order.",
+  "Baba Bathra 15a says the Men of the Great Assembly 'wrote' the Twelve, while the superscriptions attribute the word of the LORD to individual named prophets; the baraita does not say whether 'wrote' means composed, compiled or copied, and the two statements are recorded side by side."
+ ],
+ "author": {
+  "summary": "The word came to Zephaniah son of Cushi, of the fourth generation from Hezekiah (1:1); writer of the book not named.",
+  "detail": "Apart from his own book, this Zephaniah is named in the canon only in the list of 2 Esd 1:40 ('Sophonias'); he is distinct from Zephaniah the priest of Jer 21:1; 52:24, as the patronyms differ. The book contains first-person divine speech throughout. Baba Bathra 15a's statement applies collectively."
+ },
+ "composition_date": {
+  "summary": "Oracles in the days of Josiah (1:1), c. 640-609 BC; often placed before 622 BC (inference). Book: not dated.",
+  "detail": "The superscription dates the word to Josiah. Nineveh is still standing (2:13), so that oracle precedes 612 BC. Later additions are argued in scholarship. The collection existed by c. 180 BC."
+ },
+ "original_audience": {
+  "summary": "Judah and the inhabitants of Jerusalem (1:4), including princes, king's sons, judges, prophets and priests (1:8; 3:3-4); the nations in 2:4-15.",
+  "detail": "The oracles address Judah and Jerusalem directly ('I will stretch out My hand against Judah and against all the inhabitants of Jerusalem', 1:4), its officials (3:3-4), the humble of the land (2:3), and the daughter of Zion (3:14).",
+  "basis": "Direct (1:4, 8; 2:3; 3:3-4, 14)"
+ },
+ "purpose_then": {
+  "summary": "To announce the day of the LORD against Judah and the nations, call the humble to seek the LORD (2:3), and promise a purified remnant and a rejoicing Zion (3:9-20).",
+  "detail": "The book's statements: 'Near is the great day of the LORD' (1:14); 'Seek the LORD, all you humble of the earth ... perhaps you will be hidden in the day of the LORD's anger' (2:3); 'I will leave among you a humble and lowly people' (3:12); 'The LORD your God is in your midst' (3:17)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit use of Zephaniah by name. Ninth in both orders, the last of the pre-exilic dated prophets before Haggai.",
+  "detail": "No NT or deuterocanonical text cites Zephaniah by name. Its day-of-the-LORD language (1:14-18) shares themes with Joel and Amos; the canon does not comment on these links."
+ },
+ "certainty": [
+  {
+   "claim": "The word came to Zephaniah under Josiah",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Before Josiah's reform of 622 BC",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Zephaniah was of royal descent",
+   "tiers": "scripture",
+   "direct_or_inference": "Inference from the genealogy",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Qumran pesharim on Zephaniah (1Q15, 4Q170) to be verified and linked.",
+  "Whether 'Hezekiah' in 1:1 is the king.",
+  "The positions of modern critical scholarship in this file were recorded from search-listed pages that were not opened (verified: 'search'); each needs reading in Pass 2. The project's shared fetch budget was exhausted during this pass.",
+  "Jerome's Preface to the Twelve was located by search but not opened; its exact wording on the dating of undated prophets is to be confirmed.",
+  "Absolute dates for the kings named in the superscriptions follow the conventional (Thiele) chronology; other chronologies differ by up to about a decade and no link to a chronology was verified in this pass.",
+  "Holders of the exilic or post-exilic additions to Zephaniah are described only as 'redaction critics'; to be named in Pass 2.",
+  "Origen's omission of the Twelve (EH 6.25): name and read the scholars who explain it as accidental (e.g. through the twenty-two count) before the explanation is relied on."
+ ],
+ "timeline": {
+  "then": {
+   "from": -640,
+   "to": -609,
+   "basis": "Text's own chronology (Zeph 1:1), converted by conventional regnal dates",
+   "positions": [
+    {
+     "label": "text's own chronology: reign of Josiah (Zeph 1:1), conventional dates (analyst's reckoning on Thiele's chronology)",
+     "from": -640,
+     "to": -609,
+     "tiers": "scripture"
+    },
+    {
+     "label": "narrower inference: before the reform of 622 BC and Nineveh's fall (majority of commentators, standard reference works; Sweeney on the Josianic setting)",
+     "from": -640,
+     "to": -622,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -640,
+   "to": -250,
+   "basis": "No verse dates the writing; positions recorded without preference. Terminus ante quem for the written collection (not a dating position, so outside the envelope): Sirach 49:10 names 'the twelve prophets' (c. 190-180 BC); 4QXIIa copied c. 150-125 BC.",
+   "positions": [
+    {
+     "label": "Josiah's reign (majority of commentators for the oracles, per standard reference works; Sweeney; years: analyst's reckoning from Zeph 1:1)",
+     "from": -640,
+     "to": -609,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "later additions, exilic or post-exilic (redaction critics; holders not named in this record; years: analyst's conversion)",
+     "from": -586,
+     "to": -450,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "redaction of the Twelve as a collection (Nogalski, Schart: 'Persian or early Hellenistic period'; the years are the analyst's conversion of that period, c. 540-250 BC, with the lower bound not before this book's own earliest composition date where that is later)",
+     "from": -540,
+     "to": -250,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -640,
+   "to": -250,
+   "basis": "First readers of the written book are not established; the positions mirror the composition positions. The oracles were addressed to Judah and Jerusalem under Josiah (Zeph 1:1, 4).",
+   "positions": [
+    {
+     "label": "Judah and Jerusalem under Josiah, mirroring the Josianic written position (Zeph 1:1, 4; majority of commentators; Sweeney) (inference)",
+     "from": -640,
+     "to": -609,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "readers of the expanded book, mirroring the later-additions written position (redaction critics) (inference)",
+     "from": -586,
+     "to": -450,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "readers of the Twelve as a collection, mirroring the redaction position (Nogalski, Schart; years: analyst's conversion) (inference)",
+     "from": -540,
+     "to": -250,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": -180,
+   "witness": "The collection of the Twelve: Sir 49:10 names 'the twelve prophets' (scripture, c. 190-180 BC); 4QXIIa (4Q76) copied c. 150-125 BC (Hartog). These attest the collection, not this book by name."
+  }
+ },
+ "books_json": {
+  "author": "Word came to Zephaniah son of Cushi, descendant of Hezekiah (1:1); writer not named",
+  "certainty": "Prophet and reign: High; before 622 BC: Moderate; writer: Unknown",
+  "basis": "Zeph 1:1, 4-6; 2:3, 13; 3:14-20; 2 Kgs 22-23 (context); Sir 49:10; Baba Bathra 15a; Qumran pesharim (reported); scholarship: Josianic date (majority; Sweeney).",
+  "audience": "Judah and the inhabitants of Jerusalem, its officials and the humble of the land (1:4, 8; 2:3; 3:3-4).",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Pesharim on Zephaniah (1Q15, 4Q170) (1st century BC (Qumran)). Source type: material evidence. Fragmentary Qumran commentaries on Zephaniah are reported in the scholarly literature; not opened in this pass. Evidence: Not verified.",
+    "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/383",
+    "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue entry for 4QpZeph"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita; Talmud compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah and the Twelve. Hosea heads the Twelve because 'God spake first to Hosea' (cf. Hos 1:2); his prophecy is written with those of Haggai, Zechariah and Malachi, who 'came at the end … Evidence: Direct (order and the stated reason for one scroll).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita; Talmud compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Men of the Great Assembly wrote ... Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' The Twelve are named only as a group; no individual prophet is named. (The Soncino editor's footnote explains: prophets 'who apparently did not … Evidence: Direct (that the Great Assembly 'wrote' the Twelve); the sense of 'wrote' (composed, compiled or copied) is not defined in the text.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-41 (c. AD 95-100). Source type: first-century writers. Twenty-two books; 'the prophets, who were after Moses, wrote down what was done in their times in thirteen books'; later writings lack equal credit 'because there hath not been an exact succession of prophets since that time' (after Artaxerxes). Evidence: Direct for the count; Inference (not stated by Josephus) that the Twelve were counted as one of the thirteen.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, in Eusebius, Ecclesiastical History 4.26.14 (Melito c. AD 170; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. '... of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The Greek reads 'of the twelve in one book' (τῶν δώδεκα ἐν μονοβίβλῳ). Evidence: Direct (the Twelve as one book).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dead Sea Scrolls: Hebrew scrolls of the Twelve (4QXIIa-g, 5QAmos) as described by P. B. Hartog (c. 150 BC to 1st century AD (paleographic)). Source type: material evidence. 4QXIIa (4Q76), 150-125 BC, preserves Jonah and Malachi, with Malachi followed by another writing (R. Fuller proposed Jonah; Hartog judges another work more likely). 4QXIIb c. 150-125 BC; 4QXIIc c. 75 BC; 4QXIId late 1st century BC (Hosea only survives; may … Evidence: Direct for dates and contents; Inference for any book order.",
+    "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Wadi Murabba'at Minor Prophets scroll (MurXII, Mur 88) (late 1st to early 2nd century AD (paleographic, per Hartog)). Source type: material evidence. Contains portions of the Twelve in the Masoretic order (Hartog: 'all twelve Minor Prophets in the order' of the Masoretic codices). Evidence: Direct.",
+    "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Nahal Hever Greek Minor Prophets scroll (8HevXIIgr) (1st century BC to 1st century AD (Barthélemy late 1st century AD; C. H. Roberts c. 50 BC-AD 50)). Source type: material evidence. Greek revision of the kaige type; identified portions of Jonah, Micah, Nahum, Habakkuk, Zephaniah and Zechariah; probably a scroll of the Twelve. Hartog groups it with MurXII as following the Masoretic order (the Wikipedia article does not state the order). Evidence: Direct for contents and date range; the order is reported by Hartog.",
+    "link": "https://en.wikipedia.org/wiki/Greek_Minor_Prophets_Scroll_from_Nahal_Hever",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Seder Olam Rabbah (chronicle attributed to R. Yose b. Halafta) (2nd century AD tradition (as summarized in the Jewish Encyclopedia)). Source type: early versions and Jewish tradition. Dates Obadiah to Amaziah of Judah; Joel, Nahum and Habakkuk to the reign of Manasseh; the prophetic period 'terminated with Haggai, Zechariah, and Malachi'. Evidence: Direct (as reported in a secondary summary, not the primary text).",
+    "link": "https://jewishencyclopedia.com/articles/13377-seder-olam-rabbah",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Preface (Prologue) to the Twelve Prophets (c. AD 393). Source type: early versions and Jewish tradition. States 'the book of the Twelve Prophets to be one'; that 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us' (Jerome says 'among us', not 'in the Septuagint'); and that books 'in which the time is not set down in the title' … Evidence: Direct if confirmed; not verified in this pass.",
+    "link": "https://tertullian.org/fathers/jerome_preface_prophets.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Origen, list of the books of the Hebrew canon, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of the books of the Hebrew canon (NPNF translation, as fetched) names Isaiah, 'Jeremiah, with Lamentations and the epistle in one', Daniel and Ezekiel, but names no book of the Twelve Prophets; the translator's note refers to 'Origen's omission … Evidence: Direct (content of the list); Inference (explanation of the omission).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Delivered in Josiah's reign, probably before the reform of 622 BC (621 BC in the Encyclopedia of the Bible, opened), since idolatry is described as current (1:4-6). Held by: Majority of commentators (standard reference works). Basis: Zeph 1:1 date; 1:4-6; Nineveh still standing (2:13).",
+    "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Zephaniah",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Zephaniah's oracles target abuses that Josiah's reform (621 BCE) sought to eliminate; the book contains some later interpolations, the ingathering of exiles in 3:18-20 being 'presumably a late … Held by: M. A. Sweeney (Zephaniah, Hermeneia, 2003) on the Josianic setting; redaction critics on the additions. Basis: Reform-oriented vocabulary; post-exilic outlook of the restoration promises.",
+    "link": "https://www.jewishvirtuallibrary.org/zephaniah",
+    "verified": "fetched; Encyclopaedia Judaica (2007) article reprinted on Jewish Virtual Library"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: The Twelve were shaped as a single redactional unit by catchword links and successive editions (a 'Deuteronomistic corpus' of Hosea, Amos, Micah, Zephaniah; a Joel-related layer; later additions), so … Held by: J. D. Nogalski, Literary Precursors to the Book of the Twelve (BZAW 217, 1993) and Redactional Processes in the Book of the Twelve (BZAW 218, 1993); …. Basis: Catchwords at book seams (e.g. Joel 3:16 (MT 4:16) / Amos 1:2; Jonah 4:2 / Joel 2:13); shared superscription patterns; the single scroll attested from 4QXIIa onward.",
+    "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+    "verified": "fetched; review in Themelios 23.1 confirming the works (Schart not mentioned)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: The unity of the Twelve as an intended literary book is doubted; the books were copied together but were composed and read as separate prophetic books. Held by: E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not verified in this pass). The Tübingen repository record is of A. Schart, …. Basis: Distinct superscriptions for each book; differing orders (MT, LXX, possibly 4QXIIa); ancient writers cite the prophets individually by name.",
+    "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+    "verified": "fetched; Tübingen university repository metadata record (no abstract)"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: 4QXIIa may attest an order in which Jonah followed Malachi, which would show that the order of the Twelve was not yet fixed in the 2nd century BC. Held by: R. E. Fuller (editor, DJD 15); B. A. Jones, The Formation of the Book of the Twelve (1995); contested by P. Guillaume and by Hartog. Basis: Material placement of Jonah text after the end of Malachi on the scroll; contested on physical and textual grounds.",
+    "link": "https://orion-bibliography.huji.ac.il/node/61094",
+    "verified": "fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself"
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The word came to Zephaniah under Josiah: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Before Josiah's reform of 622 BC: confidence Moderate; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Zephaniah was of royal descent: confidence Low; Inference from the genealogy; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Text's own chronology (Zeph 1:1), converted by conventional regnal dates Positions: text's own chronology: reign of Josiah (Zeph 1:1), conventional dates (analyst's reckoning on Thiele's chronology) (640–609 BC; scripture); narrower inference: before the reform of 622 BC and Nineveh's fall (majority of commentators, standard reference works; Sweeney on the Josianic setting) (640–622 BC; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: No verse dates the writing; positions recorded without preference. Terminus ante quem for the written collection (not a dating position, so outside the envelope): Sirach 49:10 names 'the twelve prophets' (c. 190-180 BC); 4QXIIa copied c. 150-125 BC. Positions: Josiah's reign (majority of commentators for the oracles, per standard reference works; Sweeney; years: analyst's reckoning from Zeph 1:1) (640–609 BC; modern critical scholarship); later additions, exilic or post-exilic (redaction critics; holders not named in this record; years: analyst's conversion) (586–450 BC; modern critical scholarship); redaction of the Twelve as a collection (Nogalski, Schart: 'Persian or early Hellenistic period'; the years are the analyst's conversion of that period, c. 540-250 BC, with the lower bound not before this book's own earliest composition date where that is later) (540–250 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: First readers of the written book are not established; the positions mirror the composition positions. The oracles were addressed to Judah and Jerusalem under Josiah (Zeph 1:1, 4). Positions: Judah and Jerusalem under Josiah, mirroring the Josianic written position (Zeph 1:1, 4; majority of commentators; Sweeney) (inference) (640–609 BC; scripture; modern critical scholarship); readers of the expanded book, mirroring the later-additions written position (redaction critics) (inference) (586–450 BC; modern critical scholarship); readers of the Twelve as a collection, mirroring the redaction position (Nogalski, Schart; years: analyst's conversion) (inference) (540–250 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: Direct (1:4, 8; 2:3; 3:3-4, 14)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 640–609 BC. Written: 640–250 BC. First received: 640–250 BC."
+ },
+ "sources": [
+  {
+   "title": "Bible Gateway, Encyclopedia of the Bible, 'Book of Zephaniah'",
+   "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Zephaniah",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jewish Virtual Library, 'Zephaniah'",
+   "link": "https://www.jewishvirtuallibrary.org/zephaniah",
+   "verified": "search"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (Soncino translation, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino translation, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston, lexundria)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 4.26 (NPNF2 1, CCEL), Melito's list",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "P. B. Hartog, 'Reading and Copying the Twelve' (PDF, PThU)",
+   "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Greek Minor Prophets Scroll from Nahal Hever' (8HevXIIgr)",
+   "link": "https://en.wikipedia.org/wiki/Greek_Minor_Prophets_Scroll_from_Nahal_Hever",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jewish Encyclopedia, 'Seder 'Olam Rabbah' (summary of the chronicle's contents)",
+   "link": "https://jewishencyclopedia.com/articles/13377-seder-olam-rabbah",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to the Twelve Prophets (tertullian.org)",
+   "link": "https://tertullian.org/fathers/jerome_preface_prophets.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome's Prologue to the Twelve Prophets (bombaxo.com translation)",
+   "link": "https://www.bombaxo.com/jeromes-prologue-to-the-twelve-prophets",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, 'Melito's canon'",
+   "link": "https://en.wikipedia.org/wiki/Melito%27s_canon",
+   "verified": "search"
+  },
+  {
+   "title": "Themelios review of J. D. Nogalski, Literary Precursors to the Book of the Twelve (BZAW 217) and Redactional Processes in the Book of the Twelve (BZAW 218)",
+   "link": "https://themelios.thegospelcoalition.org/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+   "verified": "search"
+  },
+  {
+   "title": "A. Schart, Das Zwölfprophetenbuch als redaktionelle Großeinheit (catalogue record)",
+   "link": "https://bibkat.de/rpi-loccum/medium/EXT225003~das-zwolfprophetenbuch-als-redaktionelle-groeinheit",
+   "verified": "search"
+  },
+  {
+   "title": "'Reconstructing the redaction history of the Twelve Prophets: problems and models' (Tübingen repository)",
+   "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+   "verified": "search"
+  },
+  {
+   "title": "'The Unlikely Malachi-Jonah Sequence (4QXIIa)' (Orion bibliography record)",
+   "link": "https://orion-bibliography.huji.ac.il/node/61094",
+   "verified": "fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself"
+  },
+  {
+   "title": "'The Book of Malachi, Manuscript 4Q76 (4QXIIa), and the Formation of the \"Book of the Twelve\"' (Project MUSE)",
+   "link": "https://muse.jhu.edu/pub/138/article/607607/pdf",
+   "verified": "search"
+  },
+  {
+   "title": "Encyclopedia.com, 'Murabba'at Scrolls'",
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/murabbaat-scrolls",
+   "verified": "search"
+  },
+  {
+   "title": "Göttingen Septuaginta-Unternehmen catalogue, Ra 943 (8HevXIIgr)",
+   "link": "https://septuaginta.uni-goettingen.de/catalogue/Ra_943/",
+   "verified": "search"
+  },
+  {
+   "title": "E. Tov, The Greek Minor Prophets Scroll from Nahal Hever (8HevXIIgr), DJD 8 (1990), record",
+   "link": "https://orion-bibliography.huji.ac.il/node/67878",
+   "verified": "search"
+  },
+  {
+   "title": "Conventional regnal dates of the kings of Israel and Judah (E. R. Thiele's chronology, as commonly reproduced); no link verified in this pass",
+   "link": null,
+   "verified": null
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "author.detail",
+   "change": "'otherwise unknown in the canon' corrected to include 2 Esd 1:40.",
+   "reason": "2 Esd 1:40 (local text: \"Sophonias\") names him; the record itself lists that text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.read.positions",
+   "change": "Added read positions mirroring the later-additions and redaction-of-the-Twelve written positions; first position relabelled as the mirror of the Josianic position.",
+   "reason": "The read lane normally mirrors the composition positions."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3e)",
+   "field": "timeline.written.positions (redaction of the Twelve)",
+   "change": "Label states that the holders give a period, not years, and that the years are the analyst's conversion.",
+   "reason": "Dates computed by the analyst must not be attributed to holders who do not give them."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.read.positions",
+   "change": "Added a read position mirroring the redaction-of-the-Twelve written position.",
+   "reason": "The read lane normally mirrors the composition positions."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "scholarship[2].basis",
+   "change": "'Joel 3:16' marked '(MT 4:16)'",
+   "reason": "English and Masoretic verse numbering differ."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "canonical_testimony[2].states",
+   "change": "Added that the list of leaders opens with 'Abraham, Isaac and Jacob', with the local wording.",
+   "reason": "The quotation began at Hosea and omitted the patriarchs (local 2 Esd 1:39)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses",
+   "change": "Added Origen's list (Eusebius, EH 6.25), fetched, with the omission of the Twelve stated; the explanation of the omission entered as a reported scholarly inference.",
+   "reason": "The auditor reported the omission from memory; the analyst fetched the NPNF page and confirmed that no book of the Twelve is named and that the translator notes the omission. The explanation's holders are not yet named."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief 7 (tier names)",
+   "field": "all human-readable strings",
+   "change": "Bare tier numbers replaced by the names of the source classes (scripture; material evidence; first-century writers; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship).",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.read.from/to",
+   "change": "-640..-609 -> -640..-250",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3c)",
+   "field": "timeline.attested",
+   "change": "Attestation of the collection recorded under timeline.attested (not in the read lane).",
+   "reason": "Attestation dates are not reception dates."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9]",
+   "change": "verified 'search' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Jerome, Prologue to the Twelve Prophets, tr. K. P. Edgecomb, 2006). It states 'the book of the Twelve Prophets to be one' and 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us'; it does not name the Septuagint. Of books 'in which the time is not set down in the title' it states that they prophesied after (and under the kings of) those which have titles. Statement corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[9]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Page opened (Jerome, Prologue to the Twelve Prophets, tr. K. P. Edgecomb, 2006). It states 'the book of the Twelve Prophets to be one' and 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us'; it does not name the Septuagint. Of books 'in which the time is not set down in the title' it states that they prophesied after (and under the kings of) those which have titles. Statement corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[4].verified",
+   "change": "'search' -> \"fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself\"",
+   "reason": "Opened (Orion bibliography: P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXII a)', JHS 7, 2007). Abstract: many studies assume 4QXIIa shows Jonah at the end of the Twelve; Guillaume argues that the DJD XV reconstruction makes the Malachi-Jonah sequence 'highly hypothetical'. Supports the record's note that the position is contested by Guillaume; Fuller's and Jones' statements were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[15].verified",
+   "change": "'search' -> \"fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself\"",
+   "reason": "Opened (Orion bibliography: P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXII a)', JHS 7, 2007). Abstract: many studies assume 4QXIIa shows Jonah at the end of the Twelve; Guillaume argues that the DJD XV reconstruction makes the Malachi-Jonah sequence 'highly hypothetical'. Supports the record's note that the position is contested by Guillaume; Fuller's and Jones' statements were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Encyclopedia of the Bible, 'Zephaniah', Bible Gateway). Josiah's reign '(640-609 b.c.)', the prophet's activity before 'the great reformation of 621 b.c.' (the article's date for the reform; the record's 622 is the other conventional figure); he 'prob. finished his course at about the same time that Jeremiah was called'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Encyclopedia of the Bible, 'Zephaniah', Bible Gateway). Josiah's reign '(640-609 b.c.)', the prophet's activity before 'the great reformation of 621 b.c.' (the article's date for the reform; the record's 622 is the other conventional figure); he 'prob. finished his course at about the same time that Jeremiah was called'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search\" -> \"fetched; Tübingen university repository metadata record (no abstract)\"",
+   "reason": "The link identifies a redaction-historical chapter by Aaron Schart, a proponent of redactional models, not a survey supporting the doubting position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].holders",
+   "change": "\"E. Ben Zvi ('Twelve Prophetic Books or \\\"The Twelve\\\"', 1996) and others; the problem is surveyed in the Tübingen study listed here\" -> \"E. Ben Zvi ('Twelve Prophetic Books or \\\"The Twelve\\\"', 1996) and others (not verified in this pass). The Tübingen repository record is of A. Schart, 'Reconstructing the redaction history of the Twelve Prophets: problems and models', in Reading and Hearing the Book of the Twelve (Society of Biblical Literature, 2000), pp. 34-48; it does not mention Ben Zvi or survey doubts about the unity of the Twelve, and should not be cited as support for this position\"",
+   "reason": "The page is a metadata record for Schart's 2000 chapter (subject tags 'Bibel', 'Redaktion'); it contains no abstract and nothing on the unity question or Ben Zvi."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "\"https://themelios.thegospelcoalition.org/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/\" -> \"https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/\"",
+   "reason": "M. Daniel Carroll R.'s review of Nogalski's BZAW 217 and 218 describes catchwords as \"evidence of intentional redactional activity\", a \"Deuteronomistic Corpus\" (Hosea, Amos, Micah, Zephaniah) and a Haggai-Zechariah corpus joined by later redactions; the old themelios.* address redirects to this www address, and Schart is not mentioned."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; review in Themelios 23.1 confirming the works (Schart not mentioned)\"",
+   "reason": "M. Daniel Carroll R.'s review of Nogalski's BZAW 217 and 218 describes catchwords as \"evidence of intentional redactional activity\", a \"Deuteronomistic Corpus\" (Hosea, Amos, Micah, Zephaniah) and a Haggai-Zechariah corpus joined by later redactions; the old themelios.* address redirects to this www address, and Schart is not mentioned."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Encyclopaedia Judaica (2007) article reprinted on Jewish Virtual Library\"",
+   "reason": "The Encyclopaedia Judaica article sets Zephaniah in Josiah's reign, relates ch. 1 to the reform, and treats 3:18-20 as a probable late addition."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].position",
+   "change": "\"Zephaniah's oracles supported Josiah's reform; the book contains later (exilic or post-exilic) additions, especially 3:14-20.\" -> \"Zephaniah's oracles target abuses that Josiah's reform (621 BCE) sought to eliminate; the book contains some later interpolations, the ingathering of exiles in 3:18-20 being 'presumably a late addition'\"",
+   "reason": "The article says the abuses of ch. 1 are those 'Josiah's reform (621 B.C.E.) sought to eliminate' and calls 3:18-20 'presumably a late addition'; it does not treat 3:14-17 as late. Sweeney's Hermeneia commentary (2003) is listed in its bibliography only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].link",
+   "change": "null -> \"https://orion-bibliography.huji.ac.il/taxonomy/term/383\"",
+   "reason": "The Orion Center bibliography lists 4QpZeph (4Q170) under Pesher Zephaniah, with studies including one on both 1QpZeph and 4QpZeph and the DJD V edition by Allegro, which confirms the existence of the Zephaniah pesharim; the page does not state the manuscripts' date, so the 1st-century BC dating remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].verified",
+   "change": "null -> \"fetched; Orion Center (Hebrew University) bibliography catalogue entry for 4QpZeph\"",
+   "reason": "The Orion Center bibliography lists 4QpZeph (4Q170) under Pesher Zephaniah, with studies including one on both 1QpZeph and 4QpZeph and the DJD V edition by Allegro, which confirms the existence of the Zephaniah pesharim; the page does not state the manuscripts' date, so the 1st-century BC dating remains unverified."
+  }
+ ],
+ "display": {
+  "author": "The word came to Zephaniah son of Cushi, of the fourth generation from Hezekiah (1:1); writer of the book not named.",
+  "audience": "Judah and the inhabitants of Jerusalem (1:4), including princes, king's sons, judges, prophets and priests (1:8; 3:3-4); the nations in 2:4-15.",
+  "purpose": "To announce the day of the LORD against Judah and the nations, call the humble to seek the LORD (2:3), and promise a purified remnant and a rejoicing Zion (3:9-20).",
+  "function": "The canon gives no explicit use of Zephaniah by name. Ninth in both orders, the last of the pre-exilic dated prophets before Haggai.",
+  "dates": "Events: 640–609 BC. Written: 640–250 BC. First received: 640–250 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Pesharim on Zephaniah (1Q15, 4Q170) (1st century BC (Qumran)). Source type: material evidence. Fragmentary Qumran commentaries on Zephaniah are reported in the scholarly literature; not opened in this pass. Evidence: Not verified.",
+    "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/383",
+    "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue entry for 4QpZeph"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita) (baraita; Talmud compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah and the Twelve. Hosea heads the Twelve because 'God spake first to Hosea' (cf. Hos 1:2); his prophecy is written with those of Haggai, Zechariah and Malachi, who 'came at the end … Evidence: Direct (order and the stated reason for one scroll).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita; Talmud compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Men of the Great Assembly wrote ... Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' The Twelve are named only as a group; no individual prophet is named. (The Soncino editor's footnote explains: prophets 'who apparently did not … Evidence: Direct (that the Great Assembly 'wrote' the Twelve); the sense of 'wrote' (composed, compiled or copied) is not defined in the text.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-41 (c. AD 95-100). Source type: first-century writers. Twenty-two books; 'the prophets, who were after Moses, wrote down what was done in their times in thirteen books'; later writings lack equal credit 'because there hath not been an exact succession of prophets since that time' (after Artaxerxes). Evidence: Direct for the count; Inference (not stated by Josephus) that the Twelve were counted as one of the thirteen.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, in Eusebius, Ecclesiastical History 4.26.14 (Melito c. AD 170; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. '... of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The Greek reads 'of the twelve in one book' (τῶν δώδεκα ἐν μονοβίβλῳ). Evidence: Direct (the Twelve as one book).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dead Sea Scrolls: Hebrew scrolls of the Twelve (4QXIIa-g, 5QAmos) as described by P. B. Hartog (c. 150 BC to 1st century AD (paleographic)). Source type: material evidence. 4QXIIa (4Q76), 150-125 BC, preserves Jonah and Malachi, with Malachi followed by another writing (R. Fuller proposed Jonah; Hartog judges another work more likely). 4QXIIb c. 150-125 BC; 4QXIIc c. 75 BC; 4QXIId late 1st century BC (Hosea only survives; may … Evidence: Direct for dates and contents; Inference for any book order.",
+    "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Wadi Murabba'at Minor Prophets scroll (MurXII, Mur 88) (late 1st to early 2nd century AD (paleographic, per Hartog)). Source type: material evidence. Contains portions of the Twelve in the Masoretic order (Hartog: 'all twelve Minor Prophets in the order' of the Masoretic codices). Evidence: Direct.",
+    "link": "https://www.pthu.nl/over-pthu/organisatie/medewerkers/p.b.hartog/downloads/pb-hartog-reading-and-copying-the-twelve.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Nahal Hever Greek Minor Prophets scroll (8HevXIIgr) (1st century BC to 1st century AD (Barthélemy late 1st century AD; C. H. Roberts c. 50 BC-AD 50)). Source type: material evidence. Greek revision of the kaige type; identified portions of Jonah, Micah, Nahum, Habakkuk, Zephaniah and Zechariah; probably a scroll of the Twelve. Hartog groups it with MurXII as following the Masoretic order (the Wikipedia article does not state the order). Evidence: Direct for contents and date range; the order is reported by Hartog.",
+    "link": "https://en.wikipedia.org/wiki/Greek_Minor_Prophets_Scroll_from_Nahal_Hever",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Seder Olam Rabbah (chronicle attributed to R. Yose b. Halafta) (2nd century AD tradition (as summarized in the Jewish Encyclopedia)). Source type: early versions and Jewish tradition. Dates Obadiah to Amaziah of Judah; Joel, Nahum and Habakkuk to the reign of Manasseh; the prophetic period 'terminated with Haggai, Zechariah, and Malachi'. Evidence: Direct (as reported in a secondary summary, not the primary text).",
+    "link": "https://jewishencyclopedia.com/articles/13377-seder-olam-rabbah",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Jerome, Preface (Prologue) to the Twelve Prophets (c. AD 393). Source type: early versions and Jewish tradition. States 'the book of the Twelve Prophets to be one'; that 'The order of the Twelve Prophets is not the same among the Hebrews as it is among us' (Jerome says 'among us', not 'in the Septuagint'); and that books 'in which the time is not set down in the title' … Evidence: Direct if confirmed; not verified in this pass.",
+    "link": "https://tertullian.org/fathers/jerome_preface_prophets.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Origen, list of the books of the Hebrew canon, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of the books of the Hebrew canon (NPNF translation, as fetched) names Isaiah, 'Jeremiah, with Lamentations and the epistle in one', Daniel and Ezekiel, but names no book of the Twelve Prophets; the translator's note refers to 'Origen's omission … Evidence: Direct (content of the list); Inference (explanation of the omission).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Delivered in Josiah's reign, probably before the reform of 622 BC (621 BC in the Encyclopedia of the Bible, opened), since idolatry is described as current (1:4-6). Held by: Majority of commentators (standard reference works). Basis: Zeph 1:1 date; 1:4-6; Nineveh still standing (2:13).",
+    "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Zephaniah",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Zephaniah's oracles target abuses that Josiah's reform (621 BCE) sought to eliminate; the book contains some later interpolations, the ingathering of exiles in 3:18-20 being 'presumably a late … Held by: M. A. Sweeney (Zephaniah, Hermeneia, 2003) on the Josianic setting; redaction critics on the additions. Basis: Reform-oriented vocabulary; post-exilic outlook of the restoration promises.",
+    "link": "https://www.jewishvirtuallibrary.org/zephaniah",
+    "verified": "fetched; Encyclopaedia Judaica (2007) article reprinted on Jewish Virtual Library"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: The Twelve were shaped as a single redactional unit by catchword links and successive editions (a 'Deuteronomistic corpus' of Hosea, Amos, Micah, Zephaniah; a Joel-related layer; later additions), so … Held by: J. D. Nogalski, Literary Precursors to the Book of the Twelve (BZAW 217, 1993) and Redactional Processes in the Book of the Twelve (BZAW 218, 1993); …. Basis: Catchwords at book seams (e.g. Joel 3:16 (MT 4:16) / Amos 1:2; Jonah 4:2 / Joel 2:13); shared superscription patterns; the single scroll attested from 4QXIIa onward.",
+    "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+    "verified": "fetched; review in Themelios 23.1 confirming the works (Schart not mentioned)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: The unity of the Twelve as an intended literary book is doubted; the books were copied together but were composed and read as separate prophetic books. Held by: E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not verified in this pass). The Tübingen repository record is of A. Schart, …. Basis: Distinct superscriptions for each book; differing orders (MT, LXX, possibly 4QXIIa); ancient writers cite the prophets individually by name.",
+    "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+    "verified": "fetched; Tübingen university repository metadata record (no abstract)"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: 4QXIIa may attest an order in which Jonah followed Malachi, which would show that the order of the Twelve was not yet fixed in the 2nd century BC. Held by: R. E. Fuller (editor, DJD 15); B. A. Jones, The Formation of the Book of the Twelve (1995); contested by P. Guillaume and by Hartog. Basis: Material placement of Jonah text after the end of Malachi on the scroll; contested on physical and textual grounds.",
+    "link": "https://orion-bibliography.huji.ac.il/node/61094",
+    "verified": "fetched; the linked record is P. Guillaume, 'The Unlikely Malachi-Jonah Sequence (4QXIIa)', Journal of Hebrew Scriptures 7 (2007): its abstract supports the contestation recorded under 'holders', not the position itself"
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "The word came to Zephaniah under Josiah: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Before Josiah's reform of 622 BC: confidence Moderate; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Zephaniah was of royal descent: confidence Low; Inference from the genealogy; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of events: Text's own chronology (Zeph 1:1), converted by conventional regnal dates Positions: text's own chronology: reign of Josiah (Zeph 1:1), conventional dates (analyst's reckoning on Thiele's chronology) (640–609 BC; scripture); narrower inference: before the reform of 622 BC and Nineveh's fall (majority of commentators, standard reference works; Sweeney on the Josianic setting) (640–622 BC; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of composition: No verse dates the writing; positions recorded without preference. Terminus ante quem for the written collection (not a dating position, so outside the envelope): Sirach 49:10 names 'the twelve prophets' (c. 190-180 BC); 4QXIIa copied c. 150-125 BC. Positions: Josiah's reign (majority of commentators for the oracles, per standard reference works; Sweeney; years: analyst's reckoning from Zeph 1:1) (640–609 BC; modern critical scholarship); later additions, exilic or post-exilic (redaction critics; holders not named in this record; years: analyst's conversion) (586–450 BC; modern critical scholarship); redaction of the Twelve as a collection (Nogalski, Schart: 'Persian or early Hellenistic period'; the years are the analyst's conversion of that period, c. 540-250 BC, with the lower bound not before this book's own earliest composition date where that is later) (540–250 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of first reception: First readers of the written book are not established; the positions mirror the composition positions. The oracles were addressed to Judah and Jerusalem under Josiah (Zeph 1:1, 4). Positions: Judah and Jerusalem under Josiah, mirroring the Josianic written position (Zeph 1:1, 4; majority of commentators; Sweeney) (inference) (640–609 BC; scripture; modern critical scholarship); readers of the expanded book, mirroring the later-additions written position (redaction critics) (inference) (586–450 BC; modern critical scholarship); readers of the Twelve as a collection, mirroring the redaction position (Nogalski, Schart; years: analyst's conversion) (inference) (540–250 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "audience",
+    "text": "Basis for the first audience: Direct (1:4, 8; 2:3; 3:3-4, 14)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

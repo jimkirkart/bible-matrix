@@ -1,0 +1,137 @@
+{
+ "unit": "Dan-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Dan.1.3a",
+   "field": "claim",
+   "value": "The narrator states that the king told Ashpenaz, chief of his eunuchs, to bring unblemished, wise and capable youths of Israel's royal and noble seed and to teach them the literature and language of the Chaldeans; the king appointed them a daily portion of his food and wine, to rear them three years before they would stand before the king.",
+   "reason": "In 1.5 the king himself appoints the daily portion (וַיְמַן לָהֶם הַמֶּלֶךְ); the claim had made it part of the order to Ashpenaz."
+  },
+  {
+   "op": "set",
+   "id": "Dan.2.46a",
+   "field": "claim",
+   "value": "The narrator states that Nebuchadnezzar fell on his face and prostrated himself (סְגִד) before Daniel and ordered offering and incense to be offered to him; the king declares that Daniel's God is God of gods, Lord of kings and revealer of mysteries, since Daniel could reveal this mystery.",
+   "reason": "סְגִד means 'prostrated himself, worshipped'; the claim had softened it to 'did homage'."
+  },
+  {
+   "op": "set",
+   "id": "Dan.2.48a",
+   "field": "priority",
+   "value": null,
+   "reason": "Appointment as chief over all the wise men of Babylon is an office, stated without comparative or superlative wording; it is not a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.3.1a",
+   "ref": "Dan.2.31",
+   "reason": "The link rests only on the common word צְלֵם; the text draws no connection between the dream image and the golden image, so the link is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.3.13a",
+   "ref": "Dan.3.29",
+   "reason": "The question of 3.15 (יְשֵׁיזְבִנְכוֹן) and the decree of 3.29 (לְהַצָּלָה) use different verbs; the link rests on the narrative theme only and is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.3.29a",
+   "ref": "Dan.3.15",
+   "reason": "The decree of 3.29 (לְהַצָּלָה) and the question of 3.15 (יְשֵׁיזְבִנְכוֹן) use different verbs; the link rests on the narrative theme only and is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.3.19a",
+   "ref": "PrAzar.3.24",
+   "reason": "The Greek addition shares no wording with Dan 3.19-23; its placement after 3.23 is a divergence between witnesses, already stated in the divergence field, not a textual link."
+  },
+  {
+   "op": "set",
+   "id": "Dan.3.19a",
+   "field": "flag",
+   "value": {
+    "reason": "Clothing terms in 3:21 (סַרְבָּל, פַּטִּישׁ, כַּרְבְּלָה) are rare loanwords of uncertain meaning."
+   },
+   "reason": "The flag's clause about the PrAzar link no longer applies after the link's removal."
+  },
+  {
+   "op": "retarget",
+   "id": "Dan.4.25a",
+   "ref": "Dan.4.22",
+   "new": "Dan.4.21",
+   "note": "'כֹּלָּא מְּטָא' marks fulfilment of the decree 'דִּי מְטָת עַל־מראי מַלְכָּא' (4:21)",
+   "reason": "The quoted target wording דִּי מְטָת עַל־מראי מַלְכָּא stands in Dan 4.21, not 4.22; the note itself names 4.21."
+  },
+  {
+   "op": "renote",
+   "id": "Dan.4.28a",
+   "ref": "Dan.4.22",
+   "note": "near-verbatim: Dan 4.29 וּמִן־אֲנָשָׁא לָךְ טָרְדִין against 4.22 וְלָךְ טָרְדִין מִן־אֲנָשָׁא (different order); both continue עַד דִּי־תִנְדַּע דִּי־שַׁלִּיט עִלָּיָא בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ",
+   "reason": "The note called the repetition verbatim, but Dan 4.22 has וְלָךְ טָרְדִין מִן־אֲנָשָׁא in a different order."
+  },
+  {
+   "op": "set",
+   "id": "Dan.4.28a",
+   "field": "flag",
+   "value": {
+    "reason": "'עַד דִּי' may express the temporal limit ('until') rather than purpose; classed as purpose because the knowledge is the aim stated in 4:14."
+   },
+   "reason": "The same construction is flagged in Dan.4.20a and was classed as purpose here without the flag."
+  },
+  {
+   "op": "set",
+   "id": "Dan.4.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "עִלָּיָא ('the Most High') is a divine title used without comparison; the note itself states that no compared term is given, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "Dan.4.31a",
+   "field": "priority",
+   "value": null,
+   "reason": "כְּלָה חֲשִׁיבִין ('reckoned as nothing') uses no comparative or superlative form; the note set the inhabitants of the earth 'beneath the Most High', a hierarchy the wording does not state."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.4.31a",
+   "ref": "Dan.4.13",
+   "reason": "Dan 4.13 shares no wording with 4.31-32 beyond the general theme of the king's mind; the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Dan.4.33a",
+   "field": "priority",
+   "value": null,
+   "reason": "יַתִּירָה is an intensifier ('excellent greatness'), as the same word is treated in 5.12, 5.14 and 6.4; no comparison is stated."
+  },
+  {
+   "op": "set",
+   "id": "Dan.5.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Third in the kingdom' (תַּלְתִּי / תַּלְתָּא) is an ordinal rank in office, a sequence word, not a comparative."
+  },
+  {
+   "op": "set",
+   "id": "Dan.5.29a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Third in the kingdom' (תַּלְתִּי / תַּלְתָּא) is an ordinal rank in office, a sequence word, not a comparative."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.6.1a",
+   "finding": "metaCandidate asserts as fact that no extra-biblical 'Darius the Mede' is attested.",
+   "reason": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.3.15",
+   "finding": "The English reads 'which I have made,well' without a space.",
+   "reason": "The matrix display line reads 'which I have made, well;' with the space, as the JPS source text does (matrix/src/jps.tsv, DAN 3:15); the finding does not match the data."
+  }
+ ],
+ "unitemised": []
+}

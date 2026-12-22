@@ -1,0 +1,70 @@
+{
+ "book": "Exod",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[0]",
+   "problem": "The position 'Moses in the wilderness (Philo, Josephus, Baba Bathra), early-exodus reckoning' (-1446..-1406) is assigned tiers '3, 5'. Philo, Josephus and Baba Bathra attribute the books to Moses but none of them states the years 1446-1406 BC; those years are the analysts' reckoning from 1 Kgs 6:1 (480 years) with a Thiele-type date for Solomon's fourth year. The date is thereby stated more firmly, and at a different tier, than its sources allow. Josephus' own chronology is reported to differ (Ant. 8.61 gives 592 years from the exodus to the temple; auditor's prior knowledge, unverified: the search budget was exhausted during this audit).",
+   "evidence": "Read the witnesses' own statements in this record (Philo Mos. 2.45-47; Josephus Ag. Ap. 1.37-43, Ant. 4.326; Baba Bathra 14b-15a): none gives a year. Local text /mnt/project-files/matrix/v2/data/text/1Kgs.json 6.1 gives the 480 years.",
+   "proposed_fix": "Relabel: 'Moses in the wilderness (attribution: Philo, Josephus, Baba Bathra); years reckoned by the analysts from 1 Kgs 6:1 (480 years) and Solomon c. 966 BC', tiers '1 (inference) for the years; 3, 5 for the attribution'. In Pass 2 verify Josephus Ant. 8.61 (https://lexundria.com/j_aj/8.61/wst, project-verified host pattern) and, if confirmed, add a conflict: 1 Kgs 6:1 (480 years) vs Josephus Ant. 8.61 (592 years)."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[6..8].bearing",
+   "problem": "Deut 34:5-12, Gen 12:6 and Gen 36:31 carry the bearing 'what the Torah says Moses wrote'. None of these verses says that Moses wrote anything; they are the features cited for a writer after Moses (death notice; 'the Canaanite was then in the land'; kings 'before there reigned any king over the children of Israel').",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/Deut.json 34.5-12; Gen.json 12.6; 36.31.",
+   "proposed_fix": "Set bearing to 'notes written from a standpoint after Moses (cited for post-Mosaic notes or later composition)' for these three entries."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[5].states; books_json.basis",
+   "problem": "The Baba Bathra entry omits the baraita's own statement that Joshua wrote 'the last eight verses of the Pentateuch' (14b), and books_json calls the assignment of Deut 34:5-12 to Joshua 'one opinion'. In the source the baraita states it without qualification; the Gemara (15a) then attaches it to R. Judah (or R. Nehemiah) and records R. Simeon's dissent.",
+   "evidence": "https://halakhah.com/bababathra/bababathra_14.html and https://halakhah.com/bababathra/bababathra_15.html (as cited in the record and in the Josh record, witnesses[0]).",
+   "proposed_fix": "States: add \"Baraita (14b): 'Joshua wrote the book which bears his name and [the last] eight verses of the Pentateuch.'\" books_json.basis: 'Baba Bathra 14b assigns Deut 34:5-12 to Joshua; the Gemara (15a) records R. Simeon's dissent (Moses wrote them at dictation, with tears).'"
+  },
+  {
+   "severity": "minor",
+   "field": "function_in_corpus.summary",
+   "problem": "'Mal 4:4' is cited in English numbering without the Masoretic reference; the project's local text has no Mal 4 (MT Mal 3:22).",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/Mal.json: 3.22 = 'Remember ye the law of Moses my servant'; key 4.4 absent.",
+   "proposed_fix": "Write 'Mal 4:4 (MT 3:22)'."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The written lane carries a 13th-century Mosaic position (-1290..-1210, tier 6), but the read lane has no corresponding position for Israel at Sinai and Moab on that reckoning; and the critical final form (-539..-400) has no reading position after it, while the read lane's latest position (Ezra's reading, -458..-444) may precede the critical final form's later bound (-400).",
+   "evidence": "Record timeline.written vs timeline.read.",
+   "proposed_fix": "Add read position 'Israel at Sinai and Moab, 13th-century reckoning' (-1290..-1210, tier 6). In the basis note that on the critical position the Neh 8 reading can be the first reception of the complete Torah only if the final form preceded c. 444 BC; or add a position 'first readers of the Persian-period final form' (-539..-400, tier 6) and set read.to to -400."
+  },
+  {
+   "severity": "minor",
+   "field": "composition_detail; timeline.written.basis",
+   "problem": "'Firm latest bound: the Greek translation of the Pentateuch in the 3rd century BC' is stated as firm, but the 3rd-century date rests on the Letter of Aristeas tradition and scholarly inference, neither cited in the record; the material bound (Qumran Torah manuscripts) is not dated.",
+   "evidence": "No source for the LXX date in witnesses or sources.",
+   "proposed_fix": "Write 'Latest bound: Qumran Torah manuscripts (dates to be cited) and the Greek translation of the Pentateuch, dated to the 3rd century BC by the Letter of Aristeas tradition and by scholarship (source to be added).'"
+  },
+  {
+   "severity": "major",
+   "field": "original_audience.detail; original_audience.basis; purpose_then.detail; books_json.audience",
+   "problem": "These fields are copied verbatim from the Genesis record and describe Genesis, not Exodus: basis 'inference for Genesis'; purpose_then.detail 'Genesis' purpose is not stated in the book'; books_json.audience cites Gen 12:6, 35:20. For Exodus the record therefore states nothing about its own audience or purpose, and what it states is about another book.",
+   "evidence": "Field-by-field comparison with Gen.json: all fields except book, name and timeline are identical.",
+   "proposed_fix": "Replace with book-specific text. Suggested: original_audience: 'Direct: the people at Sinai, to whom Moses read the book of the covenant (Exod 24:3-7); the written whole is addressed to Israel by Deut 31:9-13 (inference for Exodus as part of it).' purpose_then: 'The book's own statements: the book of the covenant read and accepted (24:3-8); a memorial written against Amalek (17:14). No purpose clause for the whole book.'"
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[1]",
+   "problem": "The 13th-century position (-1290..-1250) begins at the exodus, while the text-reckoning position (-1526..-1445) begins at Moses' birth; Moses was eighty at the exodus (Exod 7:7). The two positions do not cover the same span of narrative.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/Exod.json 7.7.",
+   "proposed_fix": "Set the 13th-century position to c. -1370..-1250 (Moses' birth eighty years before the exodus) or relabel it 'exodus to tabernacle only'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony; witnesses",
+   "problem": "Omission noted for Pass 2 (the record defers to the project document, which the auditor did not open): no canonical attribution specific to this book is listed, and the Christian canon lists are absent (Melito in EH 4.26.14 lists 'Genesis, Exodus, Numbers, Leviticus, Deuteronomy' in that order; Origen in EH 6.25 gives the Hebrew titles).",
+   "evidence": "Local NT text: Rom 10:5 'Moses writeth' (Lev 18:5); Mark 12:19 'Moses wrote unto us' (Deut 25:5); Acts 3:22 'Moses indeed said' (Deut 18:15); Rom 10:19 'First Moses saith' (Deut 32:21); Exod 24:7 the book of the covenant read to the people. Melito/Origen from the auditor's knowledge of EH 4.26 and 6.25 (not re-fetched).",
+   "proposed_fix": "If the project document does not already carry them, add book-specific canonical attributions and the Melito and Origen lists, with links."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

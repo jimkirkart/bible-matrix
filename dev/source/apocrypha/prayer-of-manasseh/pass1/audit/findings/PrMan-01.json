@@ -1,0 +1,39 @@
+{
+ "unit": "PrMan-01",
+ "entries_examined": 6,
+ "verses_examined": 15,
+ "verdicts": {
+  "PrMan.1.1a": "minor",
+  "PrMan.1.5a": "minor",
+  "PrMan.1.8a": "minor",
+  "PrMan.1.9a": "minor",
+  "PrMan.1.11a": "minor",
+  "PrMan.1.14a": "minor"
+ },
+ "issues": [
+  {
+   "id": "PrMan.1.2-1.7",
+   "criterion": 1,
+   "severity": "critical",
+   "what": "The English column is shifted one verse ahead of the Greek from v. 2 to v. 7: the English of Greek v. 2 was merged into v. 1, so each following Greek line stands beside the English of the next Greek verse, and vv. 6-7 are wrongly marked as merged into v. 5 (the English of v. 6 actually stands at v. 4).",
+   "evidence": "ORIG 1.2 'ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν' beside ENG 'that hast bound the sea with the word of thy commandment'; ORIG 1.3 'ὁ πεδήσας τὴν θάλασσαν ... ὁ κλείσας τὴν ἄβυσσον' beside ENG 'whom all things revere and tremble ... wrath of thy threatening'; ORIG 1.4 'ὃν πάντα φρίττει καὶ τρέμει' beside ENG 'the mercy of thy promise is both immeasurable and inscrutable'; ORIG 1.5 'ὅτι ἄστεκτος ἡ μεγαλοπρεπία τῆς δόξης σου' beside ENG 'for thou art the Lord most high ...'; ORIG 1.6 'ἀμέτρητόν ... τὸ ἔλεος' and 1.7 'ὅτι σὺ εἶ Κύριος ὕψιστος' both marked '[Included in the English given at v. 1:5]'; ORIG 1.1 ENG ends 'that hast made the heaven and the earth with all their adornment; [English 1:1, 1:2]'.",
+   "source": "PrMan-01.text.tsv lines PrMan.1.1-1.7 ENG",
+   "confidence": "high"
+  }
+ ],
+ "minor_count": 10,
+ "minor_examples": [
+  "PrMan.1.1a/1.5a/1.8a/1.9a/1.11a/1.14a: setting calls the speaker 'a penitent king' although the text names no king or occasion; the identification comes from the title/tradition (the entries do disclose that the name comes from the title).",
+  "PrMan.1.5a: Joel 2:13 link note quotes LXX Joel wording ('ἐλεήμων ... ἐπὶ ταῖς κακίαις') on the source side as if it were the prayer's wording; ἐλεήμων is not in PrMan (which has εὔσπλαγχνος). The shared core (μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ κακίαις ~ ארך אפים ורב חסד ונחם על הרעה) is real, so the link stands.",
+  "PrMan.1.5a: claim says 'yet the mercy ... is measureless'; the Greek joins the clauses with τε (and), so the adversative is the analyst's; the priority note likewise says the mercy is 'set against' the wrath, which the text does not state as a ranking.",
+  "PrMan.1.14a: δείξῃς (aorist subjunctive in the file) is glossed and claimed as a future 'you will show' (expressed confidence); a jussive/wish reading ('and may you show') is possible and undisclosed.",
+  "PrMan.1.14a: self-evaluation 'ἀνάξιον ὄντα' (unworthy) not recorded in evaluations, while the parallel 'οὐκ εἰμὶ ἄξιος' in 1.9a is recorded (consistency).",
+  "PrMan.1.5 ENG: Brenton adds a long clause ('Thou, Lord, according to the abundance of thy goodness, hast proclaimed repentance ... unto salvation') absent from Swete's Greek at 1.7; base-text difference not marked.",
+  "PrMan.1.9 ENG: 'My transgressions are multiplied, O Lord, they are multiplied' doubles a phrase the Swete Greek has once (ὅτι ἐπλήθυναν αἱ ἀνομίαι μου).",
+  "PrMan.1.10 ENG: 'not doing thy will, nor keeping thy commandments' has no counterpart in the Swete Greek; 'so that I cannot uplift my head' renders a negative not in ORIG 'εἰς τὸ ἀνανεῦσαί με ὑπὲρ ἁμαρτιῶν μου' (the entry flags this honestly).",
+  "PrMan.1.14 ENG: 'all thy benevolence' adds 'all' not in 'τὴν ἀγαθωσύνην σου'.",
+  "ORIG OCR slips (source defects): 1.4 'δυνάμεως σου' (accent), 1.8 'οὗν', 1.9 'τοὶ οὐρανοί', 1.10 'ὑτπὲρ ἁμαρτιίῶν', 'μτοι'; 1.10 'κατικαμπτόμενος' for κατακαμπτόμενος; the 1.9a flag notes most of these."
+ ],
+ "unit_observations": "The six entries are accurate in excerpt, gloss and claim, attribute the prayer neutrally to an unnamed suppliant, and the three formula links (Exod 3:15, Exod 34:6, Joel 2:13) share genuine wording. The one serious defect is in the display build, not the entries: the English column for vv. 2-7 is misaligned by one verse because Brenton's v. 2 was merged into Swete's v. 1. Several English lines also carry Brenton base-text material that Swete's Greek lacks.",
+ "auditor_uncertainty": "I did not verify Swete's printed text of Odes 12 directly; whether 'σου' after ἐπαγγελίας (1.6) and 'δείξῃς' vs 'δείξεις' (1.14) are Swete's readings or OCR artefacts is uncertain, and the 1.5a divergence note (flagged unverified) seems plausible. The LXX Joel 2:13 wording in the link note is quoted from memory as matching ('ἐλεήμων καὶ οἰκτίρμων ἐστίν, μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ ταῖς κακίαις')."
+}

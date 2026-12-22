@@ -1,0 +1,322 @@
+[
+ {
+  "id": "Amos|witnesses|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "A search returned a candidate translation of the Damascus Document (https://ccat.sas.upenn.edu/rak/courses/225/CD1910.html) and an Orion bibliography entry 'Amos 5:26-27 and 9:11-12 in the Damascus Document' (https://orion-bibliography.huji.ac.il/node/81521); the translation fetch was refused by the budget limit, so neither has been checked."
+ },
+ {
+  "id": "Amos|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "A search returned candidate pages (for example a review at https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1979-2/1979-2-20.pdf); the fetch was refused by the budget limit, so nothing has been checked."
+ },
+ {
+  "id": "Amos|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "A search returned candidate pages, including a library record for Paul's Amos commentary (https://search.ub.tum.de/vufind/Record/DE-604.BV004657137) and a Themelios review titled 'Amos' (https://www.thegospelcoalition.org/themelios/review/amos/); neither was opened, owing to the budget limit."
+ },
+ {
+  "id": "Amos|scholarship|2",
+  "outcome": "verified",
+  "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+  "verified": "fetched; Themelios review (M. Daniel Carroll R.) confirming Nogalski's two volumes and position; the recorded themelios.thegospelcoalition.org URL redirects to this address; Schart (BZAW 260) is not covered by this page",
+  "correction": null,
+  "note": "The review states that Nogalski argues catchwords 'were deliberately added to establish connections', that a Deuteronomistic corpus 'was brought together because of common judgement themes' and later expanded, and that 'Joel was the key' to the shaping of the Twelve; the page title misprints BZAW 217 as 'BXAW 217'."
+ },
+ {
+  "id": "Amos|scholarship|3",
+  "outcome": "corrected",
+  "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+  "verified": "fetched; repository metadata record only (no abstract), for A. Schart's chapter, which does not confirm the position or Ben Zvi's article",
+  "correction": {
+   "field": "holders",
+   "new": "E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (Ben Zvi's article not opened in this pass; the Tübingen record is A. Schart, 'Reconstructing the Redaction History of the Twelve Prophets: Problems and Models', in Reading and Hearing the Book of the Twelve, SBL 2000, pp. 34-48, and is not evidence for this position)",
+   "reason": "The Tübingen record gives only author (Aaron Schart), title, volume (Reading and Hearing the Book of the Twelve, Atlanta: SBL, 2000), pages 34-48 and subject terms 'Bibel' and 'Redaktion'; it has no abstract and does not mention Ben Zvi or the doubt about the Twelve's unity."
+  },
+  "note": "The linked page is a bibliographic record of Schart's chapter on the redaction history of the Twelve; Schart is a proponent of the redactional model (Amos|scholarship|2), so the link should not stand as support for the opposing position."
+ },
+ {
+  "id": "Bar|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "A search returned the Plea for the Christians at bkv.unifr.ch (division 10, https://bkv.unifr.ch/works/cpg-1070/versions/a-plea-for-the-christians/divisions/10), not opened owing to the budget limit; the Jewish Encyclopedia article fetched for Bar|scholarship|1 says Baruch was 'often quoted by Athenagoras', which is secondary and does not verify chapter 9."
+ },
+ {
+  "id": "Bar|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not searched or opened; the Jewish Encyclopedia article fetched for Bar|scholarship|1 says Baruch was 'often quoted by ... Clement of Alexandria', which is secondary and does not verify Paedagogus 1.10."
+ },
+ {
+  "id": "Bar|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Bar|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://www.jewishencyclopedia.com/articles/2565",
+  "verified": "fetched; reference article (Jewish Encyclopedia, 'Baruch, Book of', by Crawford Howell Toy)",
+  "correction": {
+   "field": "position",
+   "new": "Baruch is not by Jeremiah's secretary ('Very few scholars now hold that the book was composed by Jeremiah's secretary'); the first part depends on Daniel and combines two confessions put together by an editor in the Maccabean period; the second part fits the early Maccabean period, though some critics date it after the Roman capture of Jerusalem.",
+   "reason": "The article, now opened, states these conclusions; the recorded position ('content not opened') can be replaced. It also names the author as C. H. Toy and says the book was 'often quoted by Athenagoras, Clement of Alexandria, and many others'."
+  },
+  "note": "The Jewish Encyclopedia article by C. H. Toy rejects authorship by Baruch the scribe and dates the book's parts to the Maccabean period or later; its basis is the first part's dependence on Daniel."
+ },
+ {
+  "id": "Bel|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Bel|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Bel|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Bel|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Col|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Col|scholarship|0",
+  "outcome": "verified",
+  "link": "https://bestcommentaries.com/book/3703",
+  "verified": "fetched; commentary-listing page with quoted reviews confirming the work and Dunn's position",
+  "correction": null,
+  "note": "The page lists Dunn, The Epistles to the Colossians and to Philemon (NIGTC, Eerdmans, 1996) and quotes the RBL review: Colossians 'was written by Timothy under Paul's direction (from either Rome or Ephesus in the mid-50s)'."
+ },
+ {
+  "id": "Col|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Dan|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Dan|witnesses|12",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Dan|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eccl|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eccl|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eccl|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eccl|scholarship|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eccl|scholarship|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "EpJer|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "EpJer|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eph|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eph|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Eph|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Esth|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Esth|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Esth|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Esth|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "EsthGk|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "EsthGk|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Ezek|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Ezek|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Ezek|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ },
+ {
+  "id": "Ezek|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (proxy refused WebFetch: shared limit of 100 per hour); not opened in this pass",
+  "correction": null,
+  "note": "Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified."
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "Mic|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Mic|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://blog.cph.org/study/the-integrity-and-authenticity-of-the-book-of-micah",
+  "verified": "fetched; publisher's blog post (Concordia Publishing House, 4 November 2020)",
+  "correction": {
+   "field": "holders",
+   "new": "B. K. Waltke (as reported in the post); Concordia Publishing House blog 'The Integrity and Authenticity of the Book of Micah' (2020), adapted from the Concordia Commentary on Micah by Jason R. Soenksen [spelling of surname to be checked against the page]",
+   "reason": "The post concludes 'there is no compelling reason why Micah could not have authored the whole book' and reports 'Waltke finds no reason to deny the authenticity of anything within the book'; it does not describe an alternating 1-2/3-5/6-7 structure and does not cite Jer 26:18."
+  },
+  "note": "The page supports substantial Micanic authorship and Waltke's view, but the basis field (alternating structure; Jer 26:18) is not found on it and should be marked as not supported by this link."
+ },
+ {
+  "id": "Mic|scholarship|2",
+  "outcome": "verified",
+  "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+  "verified": "fetched; Themelios 23.1 review by M. Daniel Carroll R. (the original themelios.thegospelcoalition.org URL redirects here)",
+  "correction": null,
+  "note": "The review confirms Nogalski's two BZAW 217/218 volumes and summarises his thesis: catchwords at book seams deliberately added, a Deuteronomistic corpus of Hosea-Amos-Micah-Zephaniah, and a Joel-related layer adding Joel, Obadiah, Nahum, Habakkuk and Malachi ('Joel was the key'), with Jonah and Zech 9-14 last; Schart (BZAW 260) is not mentioned on this page and remains unverified by it."
+ },
+ {
+  "id": "Mic|scholarship|3",
+  "outcome": "corrected",
+  "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+  "verified": "fetched; university repository bibliographic record (no abstract)",
+  "correction": {
+   "field": "holders",
+   "new": "E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not confirmed by the linked page); the linked Tübingen record is A. Schart, 'Reconstructing the redaction history of the Twelve Prophets: problems and models', in Reading and Hearing the Book of the Twelve (SBL, 2000), 34-48",
+   "reason": "The record gives title 'Reconstructing the redaction history of the Twelve Prophets: problems and models', author Aaron Schart, 2000, BookPart, pp. 34-48; it has no abstract and does not name Ben Zvi."
+  },
+  "note": "The linked record is a chapter by Schart, himself a proponent of redactional unity, and does not document Ben Zvi's position or the doubts about unity; a separate link for Ben Zvi's 1996 essay is still needed."
+ },
+ {
+  "id": "Nah|scholarship|2",
+  "outcome": "verified",
+  "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+  "verified": "fetched; Themelios 23.1 review by M. Daniel Carroll R. (the original themelios.thegospelcoalition.org URL redirects here)",
+  "correction": null,
+  "note": "The review confirms Nogalski's two BZAW 217/218 volumes and summarises his thesis: catchwords at book seams deliberately added, a Deuteronomistic corpus of Hosea-Amos-Micah-Zephaniah, and a Joel-related layer adding Joel, Obadiah, Nahum, Habakkuk and Malachi ('Joel was the key'), with Jonah and Zech 9-14 last; Schart (BZAW 260) is not mentioned on this page and remains unverified by it."
+ },
+ {
+  "id": "Nah|scholarship|3",
+  "outcome": "corrected",
+  "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+  "verified": "fetched; university repository bibliographic record (no abstract)",
+  "correction": {
+   "field": "holders",
+   "new": "E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not confirmed by the linked page); the linked Tübingen record is A. Schart, 'Reconstructing the redaction history of the Twelve Prophets: problems and models', in Reading and Hearing the Book of the Twelve (SBL, 2000), 34-48",
+   "reason": "The record gives title 'Reconstructing the redaction history of the Twelve Prophets: problems and models', author Aaron Schart, 2000, BookPart, pp. 34-48; it has no abstract and does not name Ben Zvi."
+  },
+  "note": "The linked record is a chapter by Schart, himself a proponent of redactional unity, and does not document Ben Zvi's position or the doubts about unity; a separate link for Ben Zvi's 1996 essay is still needed."
+ },
+ {
+  "id": "Obad|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Obad|scholarship|2",
+  "outcome": "verified",
+  "link": "https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/",
+  "verified": "fetched; Themelios 23.1 review by M. Daniel Carroll R. (the original themelios.thegospelcoalition.org URL redirects here)",
+  "correction": null,
+  "note": "The review confirms Nogalski's two BZAW 217/218 volumes and summarises his thesis: catchwords at book seams deliberately added, a Deuteronomistic corpus of Hosea-Amos-Micah-Zephaniah, and a Joel-related layer adding Joel, Obadiah, Nahum, Habakkuk and Malachi ('Joel was the key'), with Jonah and Zech 9-14 last; Schart (BZAW 260) is not mentioned on this page and remains unverified by it."
+ },
+ {
+  "id": "Obad|scholarship|3",
+  "outcome": "corrected",
+  "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+  "verified": "fetched; university repository bibliographic record (no abstract)",
+  "correction": {
+   "field": "holders",
+   "new": "E. Ben Zvi ('Twelve Prophetic Books or \"The Twelve\"', 1996) and others (not confirmed by the linked page); the linked Tübingen record is A. Schart, 'Reconstructing the redaction history of the Twelve Prophets: problems and models', in Reading and Hearing the Book of the Twelve (SBL, 2000), 34-48",
+   "reason": "The record gives title 'Reconstructing the redaction history of the Twelve Prophets: problems and models', author Aaron Schart, 2000, BookPart, pp. 34-48; it has no abstract and does not name Ben Zvi."
+  },
+  "note": "The linked record is a chapter by Schart, himself a proponent of redactional unity, and does not document Ben Zvi's position or the doubts about unity; a separate link for Ben Zvi's 1996 essay is still needed."
+ },
+ {
+  "id": "Phil|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://www.biblegateway.com/resources/asbury-bible-commentary/iii-date-and-origin",
+  "verified": "fetched; page does not address the entry",
+  "correction": {
+   "field": "holders",
+   "new": "Partition and unity positions in commentary literature (holders not verified; the linked Asbury Bible Commentary section treats only the date and place of writing, not the unity question)",
+   "reason": "The section discusses only date and origin ('The date of the letter is uncertain'; 'The question remains open'), weighing Caesarea, Rome and Ephesus; it does not mention partition, 3:1-2, 4:10-20 or Polycarp."
+  },
+  "note": "The page is about Philippians' place and date of writing, not its unity, so it does not support this entry and a replacement link is needed."
+ },
+ {
+  "id": "Phlm|witnesses|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Phlm|scholarship|1",
+  "outcome": "verified",
+  "link": "https://bestcommentaries.com/book/3703",
+  "verified": "fetched; commentary-listing page confirming the work",
+  "correction": null,
+  "note": "The page confirms J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, Eerdmans, 1996), covering both letters; it does not state the same-imprisonment position, reporting only that Dunn places Colossians in Rome or Ephesus in the mid-50s."
+ },
+ {
+  "id": "Phlm|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+  "verified": "fetched; publisher's chapter page (summary only)",
+  "correction": {
+   "field": "holders",
+   "new": "L. T. Stuckenbruck, 'Colossians and Philemon', ch. 8 in J. D. G. Dunn (ed.), The Cambridge Companion to St Paul (CUP, 2003); other holders not verified",
+   "reason": "The chapter summary says that, if Pauline, Colossians was written during an imprisonment 'either in Ephesus (during the mid 50s CE) or in Rome'; it does not mention Caesarea or Philemon's place of writing directly."
+  },
+  "note": "The publisher's page names the chapter and author and supports only the Ephesus-or-Rome alternative for Colossians; Caesarea and the specific Philemon arguments are not on the visible page."
+ },
+ {
+  "id": "PrAzar|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrAzar|witnesses|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrAzar|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrAzar|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrMan|witnesses|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrMan|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "PrMan|scholarship|1",
+  "outcome": "verified",
+  "link": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Prayer-Manasses",
+  "verified": "fetched; reference article",
+  "correction": null,
+  "note": "The Encyclopedia of the Bible article places the prayer among the Odes appended to the Psalms in Codex A (5th century), gives Syriac Didascalia II.21 as the earliest literary evidence followed by the Apostolic Constitutions, dates it between the 2nd century BC and 1st century AD (likely the Maccabean era), and leaves the original language uncertain."
+ },
+ {
+  "id": "PrMan|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Prov|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Prov|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Prov|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Prov|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Prov|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps|witnesses|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps151|witnesses|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps151|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps151|witnesses|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Ps151|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Rev|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Rev|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Rev|witnesses|12",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ },
+ {
+  "id": "Rev|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: web-fetch budget exhausted (shared limit of 100 per hour) before this item was reached",
+  "correction": null,
+  "note": "Not checked in this pass."
+ }
+]

@@ -1,0 +1,4198 @@
+[
+{
+"id": "1Sam.1.1a",
+"ref": "1Sam.1.1",
+"end": "1Sam.1.2",
+"heb": "וַיְהִי אִישׁ אֶחָד מִן־הָרָמָתַיִם צוֹפִים מֵהַר אֶפְרָיִם וּשְׁמוֹ אֶלְקָנָה … וְלוֹ שְׁתֵּי נָשִׁים … וַיְהִי לִפְנִנָּה יְלָדִים וּלְחַנָּה אֵין יְלָדִים",
+"gloss": "And there was one man from Ramathaim-zophim, from the hill country of Ephraim, and his name was Elkanah ... and he had two wives ... and Peninnah had children, and Hannah had no children",
+"claim": "The narrator introduces Elkanah of Ramathaim-zophim in Ephraim with a four-generation genealogy back to Zuph, and states that he had two wives, Peninnah with children and Hannah without children.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "chain of ben X ben Y"
+},
+"setting": "Ramathaim-zophim, hill country of Ephraim; pre-monarchic period",
+"divergence": "LXX reads 'Armathaim Sipha' and the plural form הָרָמָתַיִם צוֹפִים is debated; 'Ephrathite' (אֶפְרָתִי) is read by some as 'Ephraimite'. Unverified.",
+"metaCandidate": "Location of Ramathaim/Ramah in the Ephraim hill country (archaeological identification)",
+"ambiguity": "אֶפְרָתִי may denote an Ephraimite or an Ephrathite (Bethlehem clan); the text does not specify.",
+"keyTerms": [
+{
+"lemma": "אִישׁ",
+"gloss": "man"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "יֶלֶד",
+"gloss": "child"
+}
+]
+},
+{
+"id": "1Sam.1.3a",
+"ref": "1Sam.1.3",
+"end": "1Sam.1.3",
+"heb": "וְעָלָה הָאִישׁ הַהוּא מֵעִירוֹ מִיָּמִים יָמִימָה לְהִשְׁתַּחֲוֺת וְלִזְבֹּחַ לַיהוָה צְבָאוֹת בְּשִׁלֹה וְשָׁם שְׁנֵי בְנֵי־עֵלִי חָפְנִי וּפִנְחָס כֹּהֲנִים לַיהוָה",
+"gloss": "And that man would go up from his city from year to year to bow down and to sacrifice to YHWH of hosts in Shiloh, and there the two sons of Eli, Hophni and Phinehas, were priests to YHWH",
+"claim": "The narrator states that Elkanah went up yearly to worship and sacrifice to YHWH of hosts at Shiloh, where Eli's two sons Hophni and Phinehas were priests to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh, house of YHWH, during the annual pilgrimage; time of Eli the priest",
+"divergence": "LXX adds that Eli was with his sons (καὶ ἐκεῖ Ηλι καὶ οἱ δύο υἱοὶ αὐτοῦ). Unverified.",
+"metaCandidate": "Shiloh (Khirbet Seilun) excavations: Iron I cultic site and destruction",
+"keyTerms": [
+{
+"lemma": "צְבָאוֹת",
+"gloss": "hosts"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "1Sam.1.4a",
+"ref": "1Sam.1.4",
+"end": "1Sam.1.7",
+"heb": "וּלְחַנָּה יִתֵּן מָנָה אַחַת אַפָּיִם כִּי אֶת־חַנָּה אָהֵב וַיהוָה סָגַר רַחְמָהּ … וְכִעֲסַתָּה צָרָתָהּ גַּם־כַּעַס בַּעֲבוּר הַרְּעִמָהּ כִּי־סָגַר יְהוָה בְּעַד רַחְמָהּ",
+"gloss": "and to Hannah he would give one portion of faces (a double/special portion), for Hannah he loved, and YHWH had closed her womb ... and her rival vexed her sorely in order to make her thunder (fret), because YHWH had closed up her womb",
+"claim": "The narrator states that Elkanah gave Hannah a special portion because he loved her, that YHWH had closed her womb, and that her rival provoked her year by year to irritate her, so that Hannah wept and did not eat.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Peninnah",
+"ref": "1Sam.1.6",
+"note": "her provocation of Hannah is described as deliberate vexation (כִּעֲסַתָּה ... בַּעֲבוּר הַרְּעִמָהּ)"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh, house of YHWH, during the annual pilgrimage; time of Eli the priest; repeated yearly",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר הַרְּעִמָהּ",
+"gloss": "in order to make her fret",
+"class": "purpose",
+"who": "Peninnah (the rival)"
+}
+],
+"divergence": "LXX 1:5 differs on the portion (μερίδα μίαν ὅτι οὐκ ἦν αὐτῇ παιδίον). Unverified.",
+"flag": {
+"reason": "מָנָה אַחַת אַפָּיִם is obscure ('one portion of nostrils/faces'); read as 'double' or 'special' portion, or 'only one portion, though'. LXX reads 'one portion, because she had no child'. Also הַרְּעִמָהּ (Hiphil of רעם, 'make her thunder') is a rare sense."
+},
+"keyTerms": [
+{
+"lemma": "סָגַר",
+"gloss": "close"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+},
+{
+"lemma": "צָרָה",
+"gloss": "rival wife"
+},
+{
+"lemma": "כַּעַס",
+"gloss": "vexation"
+}
+]
+},
+{
+"id": "1Sam.1.8a",
+"ref": "1Sam.1.8",
+"end": "1Sam.1.8",
+"heb": "חַנָּה לָמֶה תִבְכִּי … הֲלוֹא אָנֹכִי טוֹב לָךְ מֵעֲשָׂרָה בָּנִים",
+"gloss": "Hannah, why do you weep ... am I not better to you than ten sons?",
+"claim": "Elkanah asks Hannah why she weeps and does not eat, asking whether he is not better to her than ten sons.",
+"speaker": {
+"type": "human",
+"name": "Elkanah",
+"mediator": null
+},
+"addressee": "Hannah",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, house of YHWH, during the annual pilgrimage; time of Eli the priest",
+"priority": {
+"kind": "ranking",
+"heb": "הֲלוֹא אָנֹכִי טוֹב לָךְ מֵעֲשָׂרָה בָּנִים",
+"note": "Elkanah ranks himself (as husband) above ten sons in worth to Hannah, as a question"
+},
+"keyTerms": [
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good, better"
+}
+]
+},
+{
+"id": "1Sam.1.9a",
+"ref": "1Sam.1.9",
+"end": "1Sam.1.11",
+"heb": "וַתִּדֹּר נֶדֶר וַתֹּאמַר יְהוָה צְבָאוֹת אִם־רָאֹה תִרְאֶה בָּעֳנִי אֲמָתֶךָ … וְנָתַתָּה לַאֲמָתְךָ זֶרַע אֲנָשִׁים וּנְתַתִּיו לַיהוָה כָּל־יְמֵי חַיָּיו וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ",
+"gloss": "And she vowed a vow and said: YHWH of hosts, if you will indeed look on the affliction of your maidservant ... and give to your maidservant a seed of men, then I will give him to YHWH all the days of his life, and a razor shall not go up on his head",
+"claim": "The narrator states that Hannah, bitter of soul, prayed and wept before YHWH while Eli sat by the doorpost of the temple; Hannah vows that if YHWH gives her a male child she will give him to YHWH all his life and no razor will touch his head.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, at the doorpost of the temple (הֵיכַל) of YHWH, after the sacrificial meal; Eli seated",
+"links": [
+{
+"ref": "Judg.13.5",
+"type": "repetition",
+"note": "shares וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ (Judg 13:5 וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ)",
+"to": [
+"Judg.13.3a"
+]
+},
+{
+"ref": "Num.6.5",
+"type": "callback",
+"note": "razor not passing on the head of one vowed (תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ)",
+"to": [
+"Num.6.5a"
+]
+}
+],
+"divergence": "LXX and 4QSam(a) add explicit nazirite terms (e.g. 'he shall not drink wine and strong drink'; 4QSam(a) 1:22 'nazir forever'). Unverified.",
+"keyTerms": [
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "מוֹרָה",
+"gloss": "razor"
+}
+]
+},
+{
+"id": "1Sam.1.12a",
+"ref": "1Sam.1.12",
+"end": "1Sam.1.16",
+"heb": "וַיַּחְשְׁבֶהָ עֵלִי לְשִׁכֹּרָה … לֹא אֲדֹנִי אִשָּׁה קְשַׁת־רוּחַ אָנֹכִי וְיַיִן וְשֵׁכָר לֹא שָׁתִיתִי וָאֶשְׁפֹּךְ אֶת־נַפְשִׁי לִפְנֵי יְהוָה … אַל־תִּתֵּן אֶת־אֲמָתְךָ לִפְנֵי בַּת־בְּלִיָּעַל",
+"gloss": "and Eli reckoned her a drunken woman ... No, my lord, a woman hard of spirit am I, and wine and strong drink I have not drunk, and I poured out my soul before YHWH ... do not set your maidservant as a daughter of worthlessness",
+"claim": "The narrator states that Hannah prayed in her heart with only her lips moving, so that Eli took her for drunk and rebuked her; Hannah answers that she is a woman troubled in spirit who has drunk no wine but poured out her soul before YHWH, and asks not to be counted a worthless woman.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "Eli",
+"evaluations": [
+{
+"evaluator": "Eli",
+"of": "Hannah",
+"ref": "1Sam.1.13",
+"note": "Eli judges her drunk (וַיַּחְשְׁבֶהָ עֵלִי לְשִׁכֹּרָה)"
+},
+{
+"evaluator": "Hannah",
+"of": "Hannah",
+"ref": "1Sam.1.15",
+"note": "she describes herself as קְשַׁת־רוּחַ, not בַּת־בְּלִיָּעַל"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, before YHWH, Eli watching her mouth",
+"keyTerms": [
+{
+"lemma": "שִׁכֹּר",
+"gloss": "drunk"
+},
+{
+"lemma": "שָׁפַךְ",
+"gloss": "pour out"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+}
+]
+},
+{
+"id": "1Sam.1.17a",
+"ref": "1Sam.1.17",
+"end": "1Sam.1.18",
+"heb": "לְכִי לְשָׁלוֹם וֵאלֹהֵי יִשְׂרָאֵל יִתֵּן אֶת־שֵׁלָתֵךְ אֲשֶׁר שָׁאַלְתְּ מֵעִמּוֹ … וּפָנֶיהָ לֹא־הָיוּ־לָהּ עוֹד",
+"gloss": "Go in peace, and the God of Israel will give (may he give) your request which you asked from him ... and her face was no longer (sad) to her",
+"claim": "Eli tells Hannah to go in peace and says the God of Israel will grant her request; the narrator states that she went, ate, and her face was no longer downcast.",
+"speaker": {
+"type": "prophet",
+"name": "Eli",
+"mediator": null
+},
+"addressee": "Hannah",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh",
+"divergence": "LXX 1:18 adds that she ate and drank in the lodging with her husband. Unverified.",
+"ambiguity": "יִתֵּן may be read as a wish ('may he give') or a statement ('he will give'); Eli's role as speaker for God is not stated.",
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "שְׁאֵלָה",
+"gloss": "request"
+}
+]
+},
+{
+"id": "1Sam.1.19a",
+"ref": "1Sam.1.19",
+"end": "1Sam.1.20",
+"heb": "וַיִּזְכְּרֶהָ יְהוָה … וַתֵּלֶד בֵּן וַתִּקְרָא אֶת־שְׁמוֹ שְׁמוּאֵל כִּי מֵיְהוָה שְׁאִלְתִּיו",
+"gloss": "and YHWH remembered her ... and she bore a son and called his name Samuel, for from YHWH I asked him",
+"claim": "The narrator states that after returning to Ramah Elkanah knew Hannah and YHWH remembered her; she conceived, bore a son and named him Samuel, explaining 'for from YHWH I asked him'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Ramah, after the pilgrimage",
+"links": [
+{
+"ref": "1Sam.1.11",
+"type": "repetition",
+"note": "YHWH remembered (וַיִּזְכְּרֶהָ) answers Hannah's plea וּזְכַרְתַּנִי",
+"to": [
+"1Sam.1.9a"
+]
+}
+],
+"flag": {
+"reason": "The naming explanation uses שָׁאַל ('ask'), while the name שְׁמוּאֵל does not derive straightforwardly from that root; the explanation is recorded as the text gives it."
+},
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "ask"
+},
+{
+"lemma": "שְׁמוּאֵל",
+"gloss": "Samuel"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.1.19a -> 1Sam.1.11: וַיִּזְכְּרֶהָ"
+]
+},
+{
+"id": "1Sam.1.21a",
+"ref": "1Sam.1.21",
+"end": "1Sam.1.23",
+"heb": "עַד יִגָּמֵל הַנַּעַר וַהֲבִאֹתִיו וְנִרְאָה אֶת־פְּנֵי יְהוָה וְיָשַׁב שָׁם עַד־עוֹלָם … אַךְ יָקֵם יְהוָה אֶת־דְּבָרוֹ",
+"gloss": "until the boy is weaned, then I will bring him and he will appear before the face of YHWH and stay there forever ... only may YHWH establish his word",
+"claim": "Hannah tells Elkanah she will not go up until the boy is weaned, then bring him to appear before YHWH and remain there forever; Elkanah agrees, saying 'only may YHWH establish his word', and she nursed the child until weaning.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "Elkanah",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Ramah, the yearly sacrifice and Elkanah's vow",
+"divergence": "MT 'may YHWH establish his word'; LXX and 4QSam(a) read 'that which goes out of your mouth' (your word). Unverified.",
+"ambiguity": "דְּבָרוֹ ('his word') has no prior recorded word of YHWH in the narrative; the referent is left open (perhaps Eli's blessing or Hannah's vow).",
+"keyTerms": [
+{
+"lemma": "גָּמַל",
+"gloss": "wean"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "קוּם",
+"gloss": "establish"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "1Sam.1.24a",
+"ref": "1Sam.1.24",
+"end": "1Sam.1.28",
+"heb": "וַתַּעֲלֵהוּ עִמָּהּ כַּאֲשֶׁר גְּמָלַתּוּ בְּפָרִים שְׁלֹשָׁה … אֶל־הַנַּעַר הַזֶּה הִתְפַּלָּלְתִּי וַיִּתֵּן יְהוָה לִי אֶת־שְׁאֵלָתִי … וְגַם אָנֹכִי הִשְׁאִלְתִּהוּ לַיהוָה כָּל־הַיָּמִים אֲשֶׁר הָיָה הוּא שָׁאוּל לַיהוָה",
+"gloss": "And she brought him up with her when she had weaned him, with three bulls ... For this boy I prayed, and YHWH gave me my request ... and I also have lent him to YHWH all the days that he is, he is asked/lent to YHWH",
+"claim": "The narrator states that Hannah brought the weaned boy with offerings to the house of YHWH at Shiloh; she tells Eli that she is the woman who prayed there, that YHWH granted her request, and that she has given him over to YHWH for all his days.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "Eli",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "house of YHWH at Shiloh",
+"links": [
+{
+"ref": "1Sam.1.17",
+"type": "repetition",
+"note": "שְׁאֵלָתִי אֲשֶׁר שָׁאַלְתִּי מֵעִמּוֹ repeats Eli's שֵׁלָתֵךְ אֲשֶׁר שָׁאַלְתְּ מֵעִמּוֹ",
+"to": [
+"1Sam.1.17a"
+]
+}
+],
+"divergence": "'three bulls' (בְּפָרִים שְׁלֹשָׁה); LXX and 4QSam(a) read 'a three-year-old bull' (בפר משלש), matching the singular הַפָּר in 1:25. 'and he bowed' (1:28) is singular in MT; versions differ. Unverified.",
+"flag": {
+"reason": "וְהַנַּעַר נָעַר (1:24) is elliptical ('and the boy was a boy/young'); and the subject of וַיִּשְׁתַּחוּ in 1:28 is unclear."
+},
+"keyTerms": [
+{
+"lemma": "שָׁאַל",
+"gloss": "ask, lend"
+},
+{
+"lemma": "פָּלַל",
+"gloss": "pray"
+},
+{
+"lemma": "פַּר",
+"gloss": "bull"
+}
+]
+},
+{
+"id": "1Sam.2.1a",
+"ref": "1Sam.2.1",
+"end": "1Sam.2.2",
+"heb": "וַתִּתְפַּלֵּל חַנָּה וַתֹּאמַר עָלַץ לִבִּי בַּיהוָה רָמָה קַרְנִי בַּיהוָה … אֵין־קָדוֹשׁ כַּיהוָה כִּי אֵין בִּלְתֶּךָ וְאֵין צוּר כֵּאלֹהֵינוּ",
+"gloss": "And Hannah prayed and said: My heart exults in YHWH, my horn is raised in YHWH ... There is none holy like YHWH, for there is none besides you, and there is no rock like our God",
+"claim": "Hannah declares that her heart exults in YHWH because of his salvation, and that none is holy like YHWH, none exists besides him, and there is no rock like their God.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "YHWH (and hearers)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "poetry (song/prayer)",
+"criterion": "parallel bicola with participial and yiqtol predications, introduced as Hannah's prayer"
+},
+"setting": "Shiloh, at the dedication of Samuel",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "כִּי אֵין בִּלְתֶּךָ",
+"gloss": "for there is none besides you",
+"class": "exceptive",
+"who": "Hannah (statement of exclusivity)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "אֵין־קָדוֹשׁ כַּיהוָה … וְאֵין צוּר כֵּאלֹהֵינוּ",
+"note": "incomparability: none holy like YHWH, no rock like our God"
+},
+"divergence": "LXX 2:2 has a different order and adds 'and none righteous like our God'. Unverified.",
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "קֶרֶן",
+"gloss": "horn"
+}
+]
+},
+{
+"id": "1Sam.2.3a",
+"ref": "1Sam.2.3",
+"end": "1Sam.2.3",
+"heb": "אַל־תַּרְבּוּ תְדַבְּרוּ גְּבֹהָה גְבֹהָה … כִּי אֵל דֵּעוֹת יְהוָה ולא נִתְכְּנוּ עֲלִלוֹת",
+"gloss": "Do not multiply speaking loftily, loftily ... for a God of knowledge is YHWH, and by him actions are weighed",
+"claim": "Hannah warns against arrogant speech because YHWH is a God of knowledge by whom deeds are weighed.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "the arrogant (plural addressees)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "poetry (song/prayer)",
+"criterion": "parallel bicola with participial and yiqtol predications, introduced as Hannah's prayer"
+},
+"setting": "Hannah's song",
+"divergence": "Ketiv ולא ('and not'), qere ולו ('and by him'): ketiv 'deeds are not weighed', qere 'by him deeds are weighed'. Unverified.",
+"flag": {
+"reason": "Ketiv/qere ולא/ולו reverses the sense of the final clause; gloss follows the qere."
+},
+"keyTerms": [
+{
+"lemma": "דֵּעָה",
+"gloss": "knowledge"
+},
+{
+"lemma": "תָּכַן",
+"gloss": "weigh"
+},
+{
+"lemma": "עֲלִילָה",
+"gloss": "deed"
+}
+]
+},
+{
+"id": "1Sam.2.4a",
+"ref": "1Sam.2.4",
+"end": "1Sam.2.5",
+"heb": "קֶשֶׁת גִּבֹּרִים חַתִּים וְנִכְשָׁלִים אָזְרוּ חָיִל … עַד־עֲקָרָה יָלְדָה שִׁבְעָה וְרַבַּת בָּנִים אֻמְלָלָה",
+"gloss": "The bow of the mighty is shattered, and the stumbling are girded with strength ... the barren has borne seven, and the one of many sons languishes",
+"claim": "Hannah declares a series of reversals: the bows of warriors are broken while the stumbling gain strength, the full hire themselves for bread while the hungry cease, the barren bears seven while the mother of many languishes.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "hearers of the song",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "poetry (song/prayer)",
+"criterion": "parallel bicola with participial and yiqtol predications, introduced as Hannah's prayer"
+},
+"setting": "Hannah's song",
+"flag": {
+"reason": "חָדֵלּוּ עַד (2:5) is syntactically difficult ('ceased ... until'); some join עַד to the next colon or read עַד as 'forever'."
+},
+"keyTerms": [
+{
+"lemma": "עֲקָרָה",
+"gloss": "barren woman"
+},
+{
+"lemma": "חַיִל",
+"gloss": "strength"
+},
+{
+"lemma": "גִּבּוֹר",
+"gloss": "mighty man"
+}
+]
+},
+{
+"id": "1Sam.2.6a",
+"ref": "1Sam.2.6",
+"end": "1Sam.2.8",
+"heb": "יְהוָה מֵמִית וּמְחַיֶּה מוֹרִיד שְׁאוֹל וַיָּעַל יְהוָה מוֹרִישׁ וּמַעֲשִׁיר מַשְׁפִּיל אַף־מְרוֹמֵם … כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל",
+"gloss": "YHWH kills and makes alive, brings down to Sheol and brings up; YHWH makes poor and makes rich, brings low and also exalts ... for to YHWH belong the pillars of the earth, and he set the world upon them",
+"claim": "Hannah declares that YHWH kills and makes alive, brings down to Sheol and raises, impoverishes and enriches, lifts the poor from the dust to sit with nobles, because the pillars of the earth belong to YHWH who set the world on them.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "hearers of the song",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "poetry (song/prayer)",
+"criterion": "parallel bicola with participial and yiqtol predications, introduced as Hannah's prayer"
+},
+"setting": "Hannah's song",
+"links": [
+{
+"ref": "Deut.32.39",
+"type": "repetition",
+"note": "shares the pairing of killing and making alive (אֲנִי אָמִית וַאֲחַיֶּה / מֵמִית וּמְחַיֶּה)",
+"to": [
+"Deut.32.39a"
+]
+},
+{
+"ref": "Ps.113.7",
+"type": "repetition",
+"note": "near-verbatim מְקִימִי מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן לְהוֹשִׁיבִי עִם־נְדִיבִים",
+"to": [
+"Ps.113.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die, kill"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "מָצוּק",
+"gloss": "pillar"
+},
+{
+"lemma": "תֵּבֵל",
+"gloss": "world"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.2.6a -> Deut.32.39: מֵמִית וּמְחַיֶּה"
+]
+},
+{
+"id": "1Sam.2.9a",
+"ref": "1Sam.2.9",
+"end": "1Sam.2.10",
+"heb": "רַגְלֵי חסידו יִשְׁמֹר וּרְשָׁעִים בַּחֹשֶׁךְ יִדָּמּוּ כִּי־לֹא בְכֹחַ יִגְבַּר־אִישׁ … יְהוָה יָדִין אַפְסֵי־אָרֶץ וְיִתֶּן־עֹז לְמַלְכּוֹ וְיָרֵם קֶרֶן מְשִׁיחוֹ",
+"gloss": "The feet of his faithful one(s) he guards, and the wicked are silenced in darkness, for not by strength does a man prevail ... YHWH will judge the ends of the earth, and give strength to his king and exalt the horn of his anointed",
+"claim": "Hannah declares that YHWH guards his faithful while the wicked perish in darkness, that no one prevails by strength, that YHWH's adversaries are shattered and he thunders from heaven, and that he will judge the ends of the earth and give strength to his king and exalt the horn of his anointed.",
+"speaker": {
+"type": "human",
+"name": "Hannah",
+"mediator": null
+},
+"addressee": "hearers of the song",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "poetry (song/prayer)",
+"criterion": "parallel bicola with participial and yiqtol predications, introduced as Hannah's prayer"
+},
+"setting": "Hannah's song; no king yet exists in the narrative",
+"links": [
+{
+"ref": "1Sam.2.1",
+"type": "repetition",
+"note": "inclusio with קֶרֶן: רָמָה קַרְנִי (2:1) / וְיָרֵם קֶרֶן מְשִׁיחוֹ (2:10)",
+"to": [
+"1Sam.2.1a"
+]
+},
+{
+"ref": "2Sam.22.14",
+"type": "repetition",
+"note": "יַרְעֵם ... מִן־שָׁמַיִם יְהוָה / עלו בַּשָּׁמַיִם יַרְעֵם",
+"to": [
+"2Sam.22.14a"
+]
+}
+],
+"divergence": "Ketiv חסידו (singular) / qere חסידיו (plural); ketiv מריבו / qere מריביו; LXX expands 2:10 with a long addition (cf. Jer 9:22-23). Unverified.",
+"flag": {
+"reason": "עלו (2:10) is read as 'against him' (עָלָו) or as 'Most High' (עַל); the referent of 'his king'/'his anointed' is not identified within the song."
+},
+"keyTerms": [
+{
+"lemma": "חָסִיד",
+"gloss": "faithful one"
+},
+{
+"lemma": "דִּין",
+"gloss": "judge"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.2.9a -> 1Sam.2.1: קֶרֶן",
+"link_words_not_in_target: 1Sam.2.9a -> 1Sam.2.1: וְיָרֵם קֶרֶן מְשִׁיחוֹ"
+]
+},
+{
+"id": "1Sam.2.11a",
+"ref": "1Sam.2.11",
+"end": "1Sam.2.11",
+"heb": "וְהַנַּעַר הָיָה מְשָׁרֵת אֶת־יְהוָה אֶת־פְּנֵי עֵלִי הַכֹּהֵן",
+"gloss": "and the boy was ministering to YHWH before Eli the priest",
+"claim": "The narrator states that Elkanah returned to Ramah and the boy served YHWH in the presence of Eli the priest.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Ramah and Shiloh",
+"keyTerms": [
+{
+"lemma": "שָׁרַת",
+"gloss": "minister"
+}
+]
+},
+{
+"id": "1Sam.2.12a",
+"ref": "1Sam.2.12",
+"end": "1Sam.2.12",
+"heb": "וּבְנֵי עֵלִי בְּנֵי בְלִיָּעַל לֹא יָדְעוּ אֶת־יְהוָה",
+"gloss": "And the sons of Eli were sons of worthlessness; they did not know YHWH",
+"claim": "The narrator states that Eli's sons were worthless men who did not know YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Hophni and Phinehas",
+"ref": "1Sam.2.12",
+"note": "בְּנֵי בְלִיָּעַל לֹא יָדְעוּ אֶת־יְהוָה"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh",
+"links": [
+{
+"ref": "1Sam.1.16",
+"type": "repetition",
+"note": "בְּלִיַּעַל: Hannah refuses to be בַּת־בְּלִיָּעַל; Eli's sons are בְּנֵי בְלִיָּעַל",
+"to": [
+"1Sam.1.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "1Sam.2.13a",
+"ref": "1Sam.2.13",
+"end": "1Sam.2.16",
+"heb": "וּמִשְׁפַּט הַכֹּהֲנִים אֶת־הָעָם … כֹּל אֲשֶׁר יַעֲלֶה הַמַּזְלֵג יִקַּח הַכֹּהֵן בּוֹ … תְּנָה בָשָׂר לִצְלוֹת לַכֹּהֵן … וְאִם־לֹא לָקַחְתִּי בְחָזְקָה",
+"gloss": "And the custom of the priests with the people ... whatever the fork brought up the priest took with it ... Give meat to roast for the priest ... and if not, I will take it by force",
+"claim": "The narrator describes the priests' practice at Shiloh: the priest's servant took with a three-pronged fork whatever came up from the boiling pot, and even before the fat was burned demanded raw meat for roasting, threatening to take it by force.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative description of customary practice",
+"criterion": "frequentative weqatal and yiqtol forms (וּבָא, וְהִכָּה, יִקַּח) describing repeated action"
+},
+"setting": "Shiloh sanctuary",
+"links": [
+{
+"ref": "Lev.3.16",
+"type": "callback",
+"note": "the fat (חֵלֶב) to be burned first (כָּל־חֵלֶב לַיהוָה)",
+"to": [
+"Lev.3.12a"
+]
+}
+],
+"divergence": "Ketiv לו (2:16) / qere לא. Unverified.",
+"ambiguity": "Whether the practice in 2:13-14 is itself presented as illegitimate or only that of 2:15-16 is not stated explicitly; 2:17 judges 'the young men'.",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "custom"
+},
+{
+"lemma": "מַזְלֵג",
+"gloss": "fork"
+},
+{
+"lemma": "חֵלֶב",
+"gloss": "fat"
+}
+]
+},
+{
+"id": "1Sam.2.17a",
+"ref": "1Sam.2.17",
+"end": "1Sam.2.17",
+"heb": "וַתְּהִי חַטַּאת הַנְּעָרִים גְּדוֹלָה מְאֹד אֶת־פְּנֵי יְהוָה כִּי נִאֲצוּ הָאֲנָשִׁים אֵת מִנְחַת יְהוָה",
+"gloss": "And the sin of the young men was very great before YHWH, for the men despised the offering of YHWH",
+"claim": "The narrator states that the young men's sin was very great before YHWH because they treated YHWH's offering with contempt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the young men (Eli's sons and/or their servants)",
+"ref": "1Sam.2.17",
+"note": "חַטַּאת הַנְּעָרִים גְּדוֹלָה מְאֹד"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh",
+"ambiguity": "הַנְּעָרִים may refer to Eli's sons or to their servants (נַעַר הַכֹּהֵן, 2:13,15).",
+"keyTerms": [
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "נָאַץ",
+"gloss": "despise"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "offering"
+}
+]
+},
+{
+"id": "1Sam.2.18a",
+"ref": "1Sam.2.18",
+"end": "1Sam.2.21",
+"heb": "וּשְׁמוּאֵל מְשָׁרֵת אֶת־פְּנֵי יְהוָה נַעַר חָגוּר אֵפוֹד בָּד … יָשֵׂם יְהוָה לְךָ זֶרַע מִן־הָאִשָּׁה הַזֹּאת … כִּי־פָקַד יְהוָה אֶת־חַנָּה וַתַּהַר וַתֵּלֶד שְׁלֹשָׁה־בָנִים וּשְׁתֵּי בָנוֹת",
+"gloss": "And Samuel was ministering before YHWH, a boy girded with a linen ephod ... May YHWH set for you seed from this woman ... for YHWH visited Hannah, and she conceived and bore three sons and two daughters",
+"claim": "The narrator states that Samuel ministered before YHWH in a linen ephod, his mother bringing him a small robe yearly; Eli blessed Elkanah and his wife, and YHWH visited Hannah, who bore three sons and two daughters, while Samuel grew up with YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, yearly sacrifice",
+"links": [
+{
+"ref": "1Sam.1.28",
+"type": "repetition",
+"note": "הַשְּׁאֵלָה אֲשֶׁר שָׁאַל לַיהוָה recalls הִשְׁאִלְתִּהוּ לַיהוָה",
+"to": [
+"1Sam.1.24a"
+]
+}
+],
+"flag": {
+"reason": "אֲשֶׁר שָׁאַל (2:20) is masculine ('which he asked'); the referent is unclear (Hannah, Elkanah, or an impersonal sense); versions read 'which you lent'."
+},
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "מְעִיל",
+"gloss": "robe"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+}
+]
+},
+{
+"id": "1Sam.2.22a",
+"ref": "1Sam.2.22",
+"end": "1Sam.2.25",
+"heb": "וְאֵת אֲשֶׁר־יִשְׁכְּבוּן אֶת־הַנָּשִׁים הַצֹּבְאוֹת פֶּתַח אֹהֶל מוֹעֵד … אִם־יֶחֱטָא אִישׁ לְאִישׁ וּפִלְלוֹ אֱלֹהִים וְאִם לַיהוָה יֶחֱטָא־אִישׁ מִי יִתְפַּלֶּל־לוֹ וְלֹא יִשְׁמְעוּ לְקוֹל אֲבִיהֶם כִּי־חָפֵץ יְהוָה לַהֲמִיתָם",
+"gloss": "and that they lay with the women serving at the entrance of the tent of meeting ... If a man sins against a man, God will mediate for him; but if against YHWH a man sins, who will intercede for him? And they did not listen to the voice of their father, for YHWH desired to put them to death",
+"claim": "The narrator states that the very old Eli heard what his sons did, including lying with the women serving at the tent of meeting, and rebuked them, saying that a sin against YHWH has no intercessor; they did not listen, and the narrator states this was because YHWH desired to kill them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Eli",
+"of": "his sons",
+"ref": "1Sam.2.23",
+"note": "דִּבְרֵיכֶם רָעִים; לוֹא־טוֹבָה הַשְּׁמֻעָה"
+}
+],
+"subject": [
+"humanity",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, tent of meeting; Eli very old",
+"links": [
+{
+"ref": "Exod.38.8",
+"type": "repetition",
+"note": "הַצֹּבְאוֹת פֶּתַח אֹהֶל מוֹעֵד (women who served at the entrance of the tent of meeting)",
+"to": [
+"Exod.38.8a"
+]
+}
+],
+"divergence": "2:22b (the women at the tent of meeting) is absent from LXX(B) and 4QSam(a). Unverified.",
+"flag": {
+"reason": "וּפִלְלוֹ אֱלֹהִים may mean 'God will mediate' or 'judges (אֱלֹהִים) will arbitrate'; the narrator's כִּי clause attributes the sons' not listening to YHWH's will to kill them."
+},
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "פָּלַל",
+"gloss": "mediate, intercede"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "desire"
+},
+{
+"lemma": "מוּת",
+"gloss": "die, kill"
+}
+]
+},
+{
+"id": "1Sam.2.26a",
+"ref": "1Sam.2.26",
+"end": "1Sam.2.26",
+"heb": "וְהַנַּעַר שְׁמוּאֵל הֹלֵךְ וְגָדֵל וָטוֹב גַּם עִם־יְהוָה וְגַם עִם־אֲנָשִׁים",
+"gloss": "And the boy Samuel kept growing and good, both with YHWH and with men",
+"claim": "The narrator states that Samuel kept growing and was in favour both with YHWH and with people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Samuel",
+"ref": "1Sam.2.26",
+"note": "וָטוֹב גַּם עִם־יְהוָה וְגַם עִם־אֲנָשִׁים"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh",
+"keyTerms": [
+{
+"lemma": "גָּדֵל",
+"gloss": "grow"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+}
+]
+},
+{
+"id": "1Sam.2.27a",
+"ref": "1Sam.2.27",
+"end": "1Sam.2.28",
+"heb": "כֹּה אָמַר יְהוָה הֲנִגְלֹה נִגְלֵיתִי אֶל־בֵּית אָבִיךָ בִּהְיוֹתָם בְּמִצְרַיִם … וּבָחֹר אֹתוֹ מִכָּל־שִׁבְטֵי יִשְׂרָאֵל לִי לְכֹהֵן",
+"gloss": "Thus says YHWH: Did I not indeed reveal myself to the house of your father when they were in Egypt ... and chose him out of all the tribes of Israel for myself as priest",
+"claim": "YHWH, through a man of God, reminds Eli that he revealed himself to Eli's ancestral house in Egypt, chose it from all tribes of Israel to be his priests, to offer, burn incense and bear the ephod, and gave it all the fire offerings of Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh; an unnamed man of God comes to Eli",
+"keyTerms": [
+{
+"lemma": "גָּלָה",
+"gloss": "reveal"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "אִשֶּׁה",
+"gloss": "fire offering"
+}
+]
+},
+{
+"id": "1Sam.2.29a",
+"ref": "1Sam.2.29",
+"end": "1Sam.2.29",
+"heb": "לָמָּה תִבְעֲטוּ בְּזִבְחִי וּבְמִנְחָתִי אֲשֶׁר צִוִּיתִי מָעוֹן וַתְּכַבֵּד אֶת־בָּנֶיךָ מִמֶּנִּי לְהַבְרִיאֲכֶם מֵרֵאשִׁית כָּל־מִנְחַת יִשְׂרָאֵל",
+"gloss": "Why do you kick at my sacrifice and my offering which I commanded (in my) dwelling, and you honour your sons more than me, to fatten yourselves from the first of every offering of Israel",
+"claim": "YHWH, through the man of God, accuses Eli's house of scorning his commanded sacrifices and of Eli honouring his sons above YHWH by fattening themselves on the choicest offerings.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Eli",
+"ref": "1Sam.2.29",
+"note": "וַתְּכַבֵּד אֶת־בָּנֶיךָ מִמֶּנִּי"
+}
+],
+"subject": [
+"god_purposes",
+"law",
+"humanity"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh",
+"priority": {
+"kind": "ranking",
+"heb": "וַתְּכַבֵּד אֶת־בָּנֶיךָ מִמֶּנִּי",
+"note": "YHWH charges that Eli ranked honour of his sons above honour of YHWH"
+},
+"flag": {
+"reason": "מָעוֹן ('dwelling') is syntactically isolated; perhaps 'in (my) dwelling' or a corruption (LXX differs: 'with a shameless eye')."
+},
+"keyTerms": [
+{
+"lemma": "בָּעַט",
+"gloss": "kick"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "honour"
+},
+{
+"lemma": "רֵאשִׁית",
+"gloss": "first part"
+}
+]
+},
+{
+"id": "1Sam.2.30a",
+"ref": "1Sam.2.30",
+"end": "1Sam.2.30",
+"heb": "לָכֵן נְאֻם־יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָמוֹר אָמַרְתִּי בֵּיתְךָ וּבֵית אָבִיךָ יִתְהַלְּכוּ לְפָנַי עַד־עוֹלָם וְעַתָּה נְאֻם־יְהוָה חָלִילָה לִּי כִּי־מְכַבְּדַי אֲכַבֵּד וּבֹזַי יֵקָלּוּ",
+"gloss": "Therefore, utterance of YHWH God of Israel: I indeed said, your house and the house of your father shall walk before me forever; but now, utterance of YHWH: far be it from me! For those who honour me I will honour, and those who despise me shall be lightly esteemed",
+"claim": "YHWH declares that although he had said Eli's house would walk before him forever, he now renounces it, giving as his reason that he honours those who honour him and those who despise him are made light.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh",
+"links": [
+{
+"ref": "1Sam.2.29",
+"type": "repetition",
+"note": "כָּבֵד: וַתְּכַבֵּד אֶת־בָּנֶיךָ / מְכַבְּדַי אֲכַבֵּד",
+"to": [
+"1Sam.2.29a"
+]
+}
+],
+"ambiguity": "The earlier promise 'I indeed said' is not quoted elsewhere in this wording; the text does not specify where it was spoken.",
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "honour"
+},
+{
+"lemma": "בָּזָה",
+"gloss": "despise"
+},
+{
+"lemma": "קָלַל",
+"gloss": "be light"
+},
+{
+"lemma": "עוֹלָם",
+"gloss": "forever"
+}
+]
+},
+{
+"id": "1Sam.2.31a",
+"ref": "1Sam.2.31",
+"end": "1Sam.2.33",
+"heb": "הִנֵּה יָמִים בָּאִים וְגָדַעְתִּי אֶת־זְרֹעֲךָ וְאֶת־זְרֹעַ בֵּית אָבִיךָ מִהְיוֹת זָקֵן בְּבֵיתֶךָ … וְכָל־מַרְבִּית בֵּיתְךָ יָמוּתוּ אֲנָשִׁים",
+"gloss": "Behold, days are coming, and I will cut off your arm and the arm of your father's house, so that there will not be an old man in your house ... and all the increase of your house shall die as men",
+"claim": "YHWH announces that he will cut off the strength of Eli's house so that none will reach old age, that Eli will see distress in the dwelling, that one man left at the altar will grieve him, and that the rest will die in their prime.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh",
+"divergence": "LXX and 4QSam(a) shorten 2:31-32 and read 'shall fall by the sword of men' in 2:33. Unverified.",
+"flag": {
+"reason": "וְהִבַּטְתָּ צַר מָעוֹן (2:32) is obscure ('you will look on distress of dwelling' / 'a rival in the dwelling')."
+},
+"keyTerms": [
+{
+"lemma": "גָּדַע",
+"gloss": "cut off"
+},
+{
+"lemma": "זְרוֹעַ",
+"gloss": "arm"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "old man"
+}
+]
+},
+{
+"id": "1Sam.2.34a",
+"ref": "1Sam.2.34",
+"end": "1Sam.2.34",
+"heb": "וְזֶה־לְּךָ הָאוֹת אֲשֶׁר יָבֹא אֶל־שְׁנֵי בָנֶיךָ אֶל־חָפְנִי וּפִינְחָס בְּיוֹם אֶחָד יָמוּתוּ שְׁנֵיהֶם",
+"gloss": "And this shall be the sign for you, what will come upon your two sons, Hophni and Phinehas: on one day both of them will die",
+"claim": "YHWH gives Eli a sign: his two sons Hophni and Phinehas will both die on the same day.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh",
+"links": [
+{
+"ref": "1Sam.4.11",
+"type": "fulfillment",
+"note": "וּשְׁנֵי בְנֵי־עֵלִי מֵתוּ חָפְנִי וּפִינְחָס",
+"to": [
+"1Sam.4.10a"
+]
+},
+{
+"ref": "1Sam.4.17",
+"type": "fulfillment",
+"note": "וְגַם־שְׁנֵי בָנֶיךָ מֵתוּ חָפְנִי וּפִינְחָס",
+"to": [
+"1Sam.4.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "1Sam.2.35a",
+"ref": "1Sam.2.35",
+"end": "1Sam.2.36",
+"heb": "וַהֲקִימֹתִי לִי כֹּהֵן נֶאֱמָן כַּאֲשֶׁר בִּלְבָבִי וּבְנַפְשִׁי יַעֲשֶׂה וּבָנִיתִי לוֹ בַּיִת נֶאֱמָן וְהִתְהַלֵּךְ לִפְנֵי־מְשִׁיחִי כָּל־הַיָּמִים … סְפָחֵנִי נָא אֶל־אַחַת הַכְּהֻנּוֹת לֶאֱכֹל פַּת־לָחֶם",
+"gloss": "And I will raise up for myself a faithful priest; according to what is in my heart and my soul he will do, and I will build for him a sure house, and he shall walk before my anointed all the days ... Attach me, please, to one of the priesthoods to eat a morsel of bread",
+"claim": "YHWH declares that he will raise up a faithful priest who will act according to his heart and soul, build him a sure house walking before his anointed forever, and that survivors of Eli's house will beg him for a priestly post for a piece of bread.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "man of God"
+},
+"addressee": "Eli",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the future priest",
+"ref": "1Sam.2.35",
+"note": "כֹּהֵן נֶאֱמָן כַּאֲשֶׁר בִּלְבָבִי וּבְנַפְשִׁי יַעֲשֶׂה"
+}
+],
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Shiloh",
+"links": [
+{
+"ref": "1Kgs.2.27",
+"type": "fulfillment",
+"note": "לְמַלֵּא אֶת־דְּבַר יְהוָה אֲשֶׁר דִּבֶּר עַל־בֵּית עֵלִי בְּשִׁלֹה (expulsion of Abiathar)",
+"to": [
+"1Kgs.2.26a"
+]
+},
+{
+"ref": "1Sam.3.20",
+"type": "repetition",
+"note": "נֶאֱמָן: נֶאֱמָן שְׁמוּאֵל לְנָבִיא",
+"to": [
+"1Sam.3.19a"
+]
+}
+],
+"ambiguity": "The identity of the faithful priest and of 'my anointed' is not stated in the passage.",
+"keyTerms": [
+{
+"lemma": "נֶאֱמָן",
+"gloss": "faithful, sure"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+}
+]
+},
+{
+"id": "1Sam.3.1a",
+"ref": "1Sam.3.1",
+"end": "1Sam.3.1",
+"heb": "וּדְבַר־יְהוָה הָיָה יָקָר בַּיָּמִים הָהֵם אֵין חָזוֹן נִפְרָץ",
+"gloss": "and the word of YHWH was rare in those days; there was no vision breaking forth",
+"claim": "The narrator states that while Samuel served YHWH before Eli, the word of YHWH was rare and vision was not widespread in those days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh, days of Eli",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "יָקָר",
+"gloss": "rare, precious"
+},
+{
+"lemma": "חָזוֹן",
+"gloss": "vision"
+}
+]
+},
+{
+"id": "1Sam.3.2a",
+"ref": "1Sam.3.2",
+"end": "1Sam.3.3",
+"heb": "וְעֵלִי שֹׁכֵב בִּמְקֹמוֹ ועינו הֵחֵלּוּ כֵהוֹת … וְנֵר אֱלֹהִים טֶרֶם יִכְבֶּה וּשְׁמוּאֵל שֹׁכֵב בְּהֵיכַל יְהוָה אֲשֶׁר־שָׁם אֲרוֹן אֱלֹהִים",
+"gloss": "and Eli was lying in his place, and his eyes had begun to grow dim ... and the lamp of God had not yet gone out, and Samuel was lying in the temple of YHWH where the ark of God was",
+"claim": "The narrator sets the scene: Eli, with failing eyesight, lay in his place; before the lamp of God went out Samuel lay in the temple of YHWH where the ark of God was.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh temple, night before dawn",
+"links": [
+{
+"ref": "Exod.27.21",
+"type": "callback",
+"note": "the lamp burning from evening to morning before YHWH (נֵר ... מֵעֶרֶב עַד־בֹּקֶר)",
+"to": [
+"Exod.27.20a"
+]
+}
+],
+"divergence": "Ketiv ועינו (singular) / qere ועיניו. Unverified.",
+"keyTerms": [
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+}
+]
+},
+{
+"id": "1Sam.3.4a",
+"ref": "1Sam.3.4",
+"end": "1Sam.3.7",
+"heb": "וַיִּקְרָא יְהוָה אֶל־שְׁמוּאֵל וַיֹּאמֶר הִנֵּנִי … וּשְׁמוּאֵל טֶרֶם יָדַע אֶת־יְהוָה וְטֶרֶם יִגָּלֶה אֵלָיו דְּבַר־יְהוָה",
+"gloss": "And YHWH called to Samuel, and he said: Here I am ... and Samuel did not yet know YHWH, and the word of YHWH had not yet been revealed to him",
+"claim": "The narrator states that YHWH called Samuel twice and Samuel ran to Eli, who had not called; the narrator explains that Samuel did not yet know YHWH and the word of YHWH had not yet been revealed to him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, at night",
+"keyTerms": [
+{
+"lemma": "קָרָא",
+"gloss": "call"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "גָּלָה",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "1Sam.3.8a",
+"ref": "1Sam.3.8",
+"end": "1Sam.3.10",
+"heb": "וַיָּבֶן עֵלִי כִּי יְהוָה קֹרֵא לַנָּעַר … וַיָּבֹא יְהוָה וַיִּתְיַצַּב וַיִּקְרָא כְפַעַם־בְּפַעַם שְׁמוּאֵל שְׁמוּאֵל וַיֹּאמֶר שְׁמוּאֵל דַּבֵּר כִּי שֹׁמֵעַ עַבְדֶּךָ",
+"gloss": "and Eli understood that YHWH was calling the boy ... And YHWH came and stood and called as at other times: Samuel, Samuel. And Samuel said: Speak, for your servant is listening",
+"claim": "The narrator states that at the third call Eli understood that YHWH was calling the boy and instructed him to answer; YHWH came, stood and called, and Samuel answered 'Speak, for your servant hears'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, at night",
+"ambiguity": "The text says YHWH 'came and stood' (וַיִּתְיַצַּב) without describing what was seen; 3:15 calls it a הַמַּרְאָה ('vision').",
+"keyTerms": [
+{
+"lemma": "בִּין",
+"gloss": "understand"
+},
+{
+"lemma": "יָצַב",
+"gloss": "stand"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "1Sam.3.11a",
+"ref": "1Sam.3.11",
+"end": "1Sam.3.14",
+"heb": "הִנֵּה אָנֹכִי עֹשֶׂה דָבָר בְּיִשְׂרָאֵל אֲשֶׁר כָּל־שֹׁמְעוֹ תְּצִלֶּינָה שְׁתֵּי אָזְנָיו … כִּי־שֹׁפֵט אֲנִי אֶת־בֵּיתוֹ עַד־עוֹלָם בַּעֲוֺן אֲשֶׁר־יָדַע כִּי־מְקַלְלִים לָהֶם בָּנָיו וְלֹא כִהָה בָּם … אִם־יִתְכַּפֵּר עֲוֺן בֵּית־עֵלִי בְּזֶבַח וּבְמִנְחָה עַד־עוֹלָם",
+"gloss": "Behold, I am doing a thing in Israel at which both ears of everyone who hears it will tingle ... for I am judging his house forever for the iniquity which he knew, that his sons were cursing for themselves and he did not restrain them ... (I swear) the iniquity of the house of Eli shall not be atoned by sacrifice or offering forever",
+"claim": "YHWH tells Samuel he will carry out against Eli all he spoke concerning his house, judging it forever because Eli knew his sons were bringing a curse on themselves and did not restrain them; he swears the iniquity of Eli's house will never be atoned by sacrifice or offering.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Samuel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Eli",
+"ref": "1Sam.3.13",
+"note": "וְלֹא כִהָה בָּם: he did not restrain his sons"
+},
+{
+"evaluator": "YHWH",
+"of": "Eli's sons",
+"ref": "1Sam.3.13",
+"note": "מְקַלְלִים לָהֶם בָּנָיו"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine speech (oracle of judgment)",
+"criterion": "YHWH speaks in first person with הִנֵּה אָנֹכִי + participle, motive clause (כִּי ... בַּעֲוֺן) and oath formula (נִשְׁבַּעְתִּי ... אִם)"
+},
+"setting": "Shiloh temple, night",
+"links": [
+{
+"ref": "1Sam.2.30",
+"type": "back_reference",
+"note": "אֵת כָּל־אֲשֶׁר דִּבַּרְתִּי אֶל־בֵּיתוֹ refers back to the man of God's oracle",
+"to": [
+"1Sam.2.30a"
+]
+},
+{
+"ref": "2Kgs.21.12",
+"type": "repetition",
+"note": "אֲשֶׁר כָּל־שֹׁמְעָהּ תִּצַּלְנָה שְׁתֵּי אָזְנָיו",
+"to": [
+"2Kgs.21.10a"
+]
+},
+{
+"ref": "Jer.19.3",
+"type": "repetition",
+"note": "אֲשֶׁר כָּל־שֹׁמְעָהּ תִּצַּלְנָה אָזְנָיו",
+"to": [
+"Jer.19.1a"
+]
+}
+],
+"divergence": "MT לָהֶם ('to/for themselves'); LXX reads 'God' (אֱלֹהִים), i.e. 'cursing God', traditionally listed as a scribal correction. Unverified.",
+"flag": {
+"reason": "מְקַלְלִים לָהֶם is difficult ('cursing for themselves' / 'bringing a curse on themselves'); the LXX reading 'cursing God' would change the object."
+},
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "עָוֺן",
+"gloss": "iniquity"
+},
+{
+"lemma": "כָּפַר",
+"gloss": "atone"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "1Sam.3.15a",
+"ref": "1Sam.3.15",
+"end": "1Sam.3.18",
+"heb": "וּשְׁמוּאֵל יָרֵא מֵהַגִּיד אֶת־הַמַּרְאָה אֶל־עֵלִי … וַיַּגֶּד־לוֹ שְׁמוּאֵל אֶת־כָּל־הַדְּבָרִים וְלֹא כִחֵד מִמֶּנּוּ וַיֹּאמַר יְהוָה הוּא הַטּוֹב בְּעֵינָו יַעֲשֶׂה",
+"gloss": "and Samuel feared to tell the vision to Eli ... and Samuel told him all the words and hid nothing from him; and he said: He is YHWH; what is good in his eyes he will do",
+"claim": "The narrator states that Samuel feared to tell Eli the vision, but under Eli's oath-adjuration told him everything; Eli responds that it is YHWH, who will do what seems good to him.",
+"speaker": {
+"type": "human",
+"name": "Eli",
+"mediator": null
+},
+"addressee": "Samuel",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh temple, morning",
+"links": [
+{
+"ref": "1Sam.14.44",
+"type": "formula",
+"note": "oath formula כֹּה יַעֲשֶׂה־לְּךָ אֱלֹהִים וְכֹה יוֹסִיף",
+"to": [
+"1Sam.14.43a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַרְאָה",
+"gloss": "vision"
+},
+{
+"lemma": "כָּחַד",
+"gloss": "hide"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+}
+]
+},
+{
+"id": "1Sam.3.19a",
+"ref": "1Sam.3.19",
+"end": "1Sam.3.21",
+"heb": "וַיהוָה הָיָה עִמּוֹ וְלֹא־הִפִּיל מִכָּל־דְּבָרָיו אָרְצָה וַיֵּדַע כָּל־יִשְׂרָאֵל מִדָּן וְעַד־בְּאֵר שָׁבַע כִּי נֶאֱמָן שְׁמוּאֵל לְנָבִיא לַיהוָה … כִּי־נִגְלָה יְהוָה אֶל־שְׁמוּאֵל בְּשִׁלוֹ בִּדְבַר יְהוָה",
+"gloss": "and YHWH was with him and let none of his words fall to the ground; and all Israel from Dan to Beersheba knew that Samuel was established as a prophet to YHWH ... for YHWH revealed himself to Samuel in Shiloh by the word of YHWH",
+"claim": "The narrator states that YHWH was with Samuel and let none of his words fail, that all Israel from Dan to Beersheba knew he was confirmed as YHWH's prophet, and that YHWH continued to appear at Shiloh, revealing himself to Samuel by his word.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Samuel",
+"ref": "1Sam.3.20",
+"note": "נֶאֱמָן שְׁמוּאֵל לְנָבִיא לַיהוָה"
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Shiloh; all Israel from Dan to Beersheba",
+"links": [
+{
+"ref": "1Sam.2.35",
+"type": "repetition",
+"note": "נֶאֱמָן applied to Samuel as prophet echoes כֹּהֵן נֶאֱמָן",
+"to": [
+"1Sam.2.35a"
+]
+},
+{
+"ref": "1Sam.3.1",
+"type": "repetition",
+"note": "דְּבַר־יְהוָה: rare in 3:1, revealed at Shiloh in 3:21",
+"to": [
+"1Sam.3.1a"
+]
+}
+],
+"ambiguity": "דְּבָרָיו ('his words') may be YHWH's words or Samuel's words; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "נֶאֱמָן",
+"gloss": "confirmed, faithful"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "גָּלָה",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "1Sam.4.1a",
+"ref": "1Sam.4.1",
+"end": "1Sam.4.2",
+"heb": "וַיְהִי דְבַר־שְׁמוּאֵל לְכָל־יִשְׂרָאֵל וַיֵּצֵא יִשְׂרָאֵל לִקְרַאת פְּלִשְׁתִּים לַמִּלְחָמָה … וַיִּנָּגֶף יִשְׂרָאֵל לִפְנֵי פְלִשְׁתִּים וַיַּכּוּ בַמַּעֲרָכָה בַּשָּׂדֶה כְּאַרְבַּעַת אֲלָפִים אִישׁ",
+"gloss": "And the word of Samuel came to all Israel. And Israel went out to meet the Philistines for battle ... and Israel was struck before the Philistines, and they struck in the battle line in the field about four thousand men",
+"claim": "The narrator states that Samuel's word reached all Israel; Israel camped at Eben-ezer and the Philistines at Aphek, and in the battle Israel was defeated with about four thousand men killed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Eben-ezer and Aphek",
+"divergence": "LXX begins 4:1b 'And it came to pass in those days that the Philistines gathered for war against Israel'. Unverified.",
+"metaCandidate": "Aphek (Tel Aphek/Ras el-Ain) and Eben-ezer ('Izbet Sartah) excavations; Iron I Philistine material culture",
+"ambiguity": "Whether 4:1a ('the word of Samuel came to all Israel') closes ch. 3 or introduces the battle is not marked.",
+"keyTerms": [
+{
+"lemma": "מִלְחָמָה",
+"gloss": "battle"
+},
+{
+"lemma": "נָגַף",
+"gloss": "strike, defeat"
+}
+]
+},
+{
+"id": "1Sam.4.3a",
+"ref": "1Sam.4.3",
+"end": "1Sam.4.4",
+"heb": "לָמָּה נְגָפָנוּ יְהוָה הַיּוֹם לִפְנֵי פְלִשְׁתִּים נִקְחָה אֵלֵינוּ מִשִּׁלֹה אֶת־אֲרוֹן בְּרִית יְהוָה וְיָבֹא בְקִרְבֵּנוּ וְיֹשִׁעֵנוּ מִכַּף אֹיְבֵינוּ … אֲרוֹן בְּרִית־יְהוָה צְבָאוֹת יֹשֵׁב הַכְּרֻבִים",
+"gloss": "Why has YHWH struck us today before the Philistines? Let us take to us from Shiloh the ark of the covenant of YHWH, that it may come among us and save us from the hand of our enemies ... the ark of the covenant of YHWH of hosts, who sits (enthroned on) the cherubim",
+"claim": "The elders of Israel ask why YHWH struck them and propose fetching the ark of the covenant from Shiloh so that it may come among them and save them; the people bring the ark of YHWH of hosts enthroned on the cherubim, with Hophni and Phinehas.",
+"speaker": {
+"type": "collective",
+"name": "elders of Israel",
+"mediator": null
+},
+"addressee": "the people / one another",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Israelite camp after the first defeat",
+"links": [
+{
+"ref": "2Sam.6.2",
+"type": "formula",
+"note": "יְהוָה צְבָאוֹת יֹשֵׁב הַכְּרֻבִים",
+"to": [
+"2Sam.6.1a"
+]
+}
+],
+"ambiguity": "The subject of וְיָבֹא and וְיֹשִׁעֵנוּ may be the ark or YHWH.",
+"keyTerms": [
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+}
+]
+},
+{
+"id": "1Sam.4.5a",
+"ref": "1Sam.4.5",
+"end": "1Sam.4.9",
+"heb": "וַיָּרִעוּ כָל־יִשְׂרָאֵל תְּרוּעָה גְדוֹלָה וַתֵּהֹם הָאָרֶץ … אוֹי לָנוּ מִי יַצִּילֵנוּ מִיַּד הָאֱלֹהִים הָאַדִּירִים הָאֵלֶּה אֵלֶּה הֵם הָאֱלֹהִים הַמַּכִּים אֶת־מִצְרַיִם בְּכָל־מַכָּה בַּמִּדְבָּר",
+"gloss": "and all Israel shouted a great shout and the earth resounded ... Woe to us! Who will deliver us from the hand of these mighty gods? These are the gods who struck Egypt with every plague in the wilderness",
+"claim": "The narrator states that Israel's great shout at the ark's arrival made the earth resound; the Philistines, learning the ark had come, fear that gods have come into the camp, recall these gods struck Egypt with every plague, and exhort one another to fight like men lest they serve the Hebrews.",
+"speaker": {
+"type": "collective",
+"name": "the Philistines",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Philistine camp opposite Israel",
+"links": [
+{
+"ref": "Exod.12.29",
+"type": "callback",
+"note": "YHWH striking (הִכָּה) Egypt; the Philistines speak of הָאֱלֹהִים הַמַּכִּים אֶת־מִצְרַיִם",
+"to": [
+"Exod.12.29a"
+]
+}
+],
+"ambiguity": "The Philistines speak of 'gods' in the plural; whether they place the plagues 'in the wilderness' by error is not commented on by the narrator.",
+"flag": {
+"reason": "בַּמִּדְבָּר ('in the wilderness') with the striking of Egypt is unexpected; LXX reads 'and in the wilderness'."
+},
+"keyTerms": [
+{
+"lemma": "תְּרוּעָה",
+"gloss": "shout"
+},
+{
+"lemma": "אַדִּיר",
+"gloss": "mighty"
+},
+{
+"lemma": "מַכָּה",
+"gloss": "plague, blow"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "1Sam.4.10a",
+"ref": "1Sam.4.10",
+"end": "1Sam.4.11",
+"heb": "וַיִּנָּגֶף יִשְׂרָאֵל … וַיִּפֹּל מִיִּשְׂרָאֵל שְׁלֹשִׁים אֶלֶף רַגְלִי וַאֲרוֹן אֱלֹהִים נִלְקָח וּשְׁנֵי בְנֵי־עֵלִי מֵתוּ חָפְנִי וּפִינְחָס",
+"gloss": "and Israel was struck ... and there fell of Israel thirty thousand foot soldiers; and the ark of God was taken, and the two sons of Eli died, Hophni and Phinehas",
+"claim": "The narrator states that the Philistines fought and defeated Israel, thirty thousand foot soldiers fell, the ark of God was captured, and Hophni and Phinehas died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "battlefield near Eben-ezer",
+"links": [
+{
+"ref": "1Sam.2.34",
+"type": "fulfillment",
+"note": "Eli's two sons die on one day as the sign foretold (שְׁנֵי בָנֶיךָ ... בְּיוֹם אֶחָד יָמוּתוּ)",
+"to": [
+"1Sam.2.34a"
+]
+}
+],
+"metaCandidate": "Shiloh destruction layer (Iron I) and Philistine expansion",
+"keyTerms": [
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "מַכָּה",
+"gloss": "slaughter"
+}
+]
+},
+{
+"id": "1Sam.4.12a",
+"ref": "1Sam.4.12",
+"end": "1Sam.4.18",
+"heb": "וַיְהִי כְּהַזְכִּירוֹ אֶת־אֲרוֹן הָאֱלֹהִים וַיִּפֹּל מֵעַל־הַכִּסֵּא … וַתִּשָּׁבֵר מַפְרַקְתּוֹ וַיָּמֹת כִּי־זָקֵן הָאִישׁ וְכָבֵד וְהוּא שָׁפַט אֶת־יִשְׂרָאֵל אַרְבָּעִים שָׁנָה",
+"gloss": "and when he mentioned the ark of God, he fell from the seat backward ... and his neck was broken and he died, for the man was old and heavy; and he had judged Israel forty years",
+"claim": "The narrator states that a Benjaminite ran from the battle to Shiloh with torn clothes and earth on his head; Eli, aged ninety-eight and blind, anxious for the ark, heard the report of defeat, his sons' deaths and the ark's capture, and at the mention of the ark fell backward and died, having judged Israel forty years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Eli",
+"ref": "1Sam.4.13",
+"note": "לִבּוֹ חָרֵד עַל אֲרוֹן הָאֱלֹהִים"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, by the gate, the same day",
+"links": [
+{
+"ref": "1Sam.2.29",
+"type": "callback",
+"note": "כָּבֵד: Eli 'heavy' (וְכָבֵד) after the charge וַתְּכַבֵּד אֶת־בָּנֶיךָ",
+"to": [
+"1Sam.2.29a"
+]
+}
+],
+"divergence": "Ketiv יך / qere יד (4:13); LXX reads 'twenty years' for Eli's judgeship (4:18). Unverified.",
+"flag": {
+"reason": "The callback via כָּבֵד is a wordplay judgment; recorded only as a shared root. 4:13 'by the side of the road watching' depends on the ketiv/qere."
+},
+"keyTerms": [
+{
+"lemma": "בָּשַׂר",
+"gloss": "bring news"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "heavy"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.4.12a -> 1Sam.2.29: וְכָבֵד"
+]
+},
+{
+"id": "1Sam.4.19a",
+"ref": "1Sam.4.19",
+"end": "1Sam.4.22",
+"heb": "וַתִּקְרָא לַנַּעַר אִי־כָבוֹד לֵאמֹר גָּלָה כָבוֹד מִיִּשְׂרָאֵל … וַתֹּאמֶר גָּלָה כָבוֹד מִיִּשְׂרָאֵל כִּי נִלְקַח אֲרוֹן הָאֱלֹהִים",
+"gloss": "and she called the boy I-chabod, saying: Glory has gone into exile from Israel ... and she said: Glory has gone into exile from Israel, for the ark of God has been taken",
+"claim": "The narrator states that Phinehas's pregnant wife, hearing of the ark's capture and the deaths of her father-in-law and husband, gave birth and died; she named the child Ichabod, saying that glory had departed from Israel because the ark of God was taken.",
+"speaker": {
+"type": "human",
+"name": "wife of Phinehas",
+"mediator": null
+},
+"addressee": "the women attending her",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Shiloh, at her death in childbirth",
+"links": [
+{
+"ref": "1Sam.4.11",
+"type": "repetition",
+"note": "נִלְקַח אֲרוֹן הָאֱלֹהִים repeats וַאֲרוֹן אֱלֹהִים נִלְקָח",
+"to": [
+"1Sam.4.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "גָּלָה",
+"gloss": "go into exile"
+},
+{
+"lemma": "אִי־כָבוֹד",
+"gloss": "Ichabod"
+}
+]
+},
+{
+"id": "1Sam.5.1a",
+"ref": "1Sam.5.1",
+"end": "1Sam.5.5",
+"heb": "וַיָּבִיאוּ אֹתוֹ בֵּית דָּגוֹן … וְהִנֵּה דָגוֹן נֹפֵל לְפָנָיו אַרְצָה לִפְנֵי אֲרוֹן יְהוָה וְרֹאשׁ דָּגוֹן וּשְׁתֵּי כַּפּוֹת יָדָיו כְּרֻתוֹת אֶל־הַמִּפְתָּן … עַל־כֵּן לֹא־יִדְרְכוּ כֹהֲנֵי דָגוֹן … עַל־מִפְתַּן דָּגוֹן בְּאַשְׁדּוֹד עַד הַיּוֹם הַזֶּה",
+"gloss": "and they brought it into the house of Dagon ... and behold, Dagon had fallen on his face to the ground before the ark of YHWH, and the head of Dagon and both palms of his hands were cut off at the threshold ... therefore the priests of Dagon do not tread on the threshold of Dagon in Ashdod to this day",
+"claim": "The narrator states that the Philistines brought the ark from Eben-ezer to Ashdod and set it beside Dagon; on two mornings Dagon was found fallen face down before the ark of YHWH, the second time with head and hands cut off on the threshold, and explains that for this reason Dagon's priests do not step on the threshold in Ashdod to this day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with aetiological note",
+"criterion": "wayyiqtol chain closed by עַל־כֵּן ... עַד הַיּוֹם הַזֶּה"
+},
+"setting": "Ashdod, temple of Dagon",
+"links": [
+{
+"ref": "Zeph.1.9",
+"type": "callback",
+"note": "leaping over the threshold (כָּל־הַדּוֹלֵג עַל־הַמִּפְתָּן)",
+"to": [
+"Zeph.1.7a"
+]
+}
+],
+"divergence": "LXX adds that Dagon's hands and feet were cut off and that the custom is kept because they 'leap over' the threshold; also adds mice in 5:6. Unverified.",
+"metaCandidate": "Ashdod excavations (Tel Ashdod); Dagon cult attested in Ebla, Mari, Ugarit",
+"flag": {
+"reason": "רַק דָּגוֹן נִשְׁאַר עָלָיו (5:4) is elliptical ('only Dagon was left on him'), perhaps 'only the trunk'."
+},
+"keyTerms": [
+{
+"lemma": "דָּגוֹן",
+"gloss": "Dagon"
+},
+{
+"lemma": "נָפַל",
+"gloss": "fall"
+},
+{
+"lemma": "מִפְתָּן",
+"gloss": "threshold"
+}
+]
+},
+{
+"id": "1Sam.5.6a",
+"ref": "1Sam.5.6",
+"end": "1Sam.5.7",
+"heb": "וַתִּכְבַּד יַד־יְהוָה אֶל־הָאַשְׁדּוֹדִים וַיְשִׁמֵּם וַיַּךְ אֹתָם בעפלים … לֹא־יֵשֵׁב אֲרוֹן אֱלֹהֵי יִשְׂרָאֵל עִמָּנוּ כִּי־קָשְׁתָה יָדוֹ עָלֵינוּ וְעַל דָּגוֹן אֱלֹהֵינוּ",
+"gloss": "And the hand of YHWH was heavy on the Ashdodites, and he devastated them and struck them with tumours ... The ark of the God of Israel shall not stay with us, for his hand is hard upon us and upon Dagon our god",
+"claim": "The narrator states that YHWH's hand was heavy on Ashdod and struck its people with tumours; the men of Ashdod say the ark of the God of Israel must not remain, because his hand is hard on them and on Dagon their god.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Ashdod and its territory",
+"divergence": "Ketiv בעפלים ('with swellings/mounds') / qere בטחרים ('with tumours'); LXX adds an outbreak of mice. Unverified.",
+"flag": {
+"reason": "The disease meant by עֳפָלִים/טְחֹרִים is uncertain (tumours, haemorrhoids, buboes)."
+},
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "be heavy"
+},
+{
+"lemma": "עֹפֶל",
+"gloss": "tumour"
+}
+]
+},
+{
+"id": "1Sam.5.8a",
+"ref": "1Sam.5.8",
+"end": "1Sam.5.10",
+"heb": "מַה־נַּעֲשֶׂה לַאֲרוֹן אֱלֹהֵי יִשְׂרָאֵל וַיֹּאמְרוּ גַּת יִסֹּב … וַתְּהִי יַד־יְהוָה בָּעִיר מְהוּמָה גְּדוֹלָה מְאֹד … הֵסַבּוּ אֵלַי אֶת־אֲרוֹן אֱלֹהֵי יִשְׂרָאֵל לַהֲמִיתֵנִי וְאֶת־עַמִּי",
+"gloss": "What shall we do with the ark of the God of Israel? And they said: To Gath let it be moved ... and the hand of YHWH was against the city, a very great panic ... They have brought round to me the ark of the God of Israel to kill me and my people",
+"claim": "The narrator states that the Philistine lords moved the ark to Gath, where YHWH's hand caused great panic and struck the townspeople, young and old, with tumours; when it was sent to Ekron the Ekronites cried out that it had been brought to kill them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Gath and Ekron",
+"metaCandidate": "Gath (Tell es-Safi) and Ekron (Tel Miqne; Ekron royal inscription) excavations; Philistine seranim",
+"keyTerms": [
+{
+"lemma": "סֶרֶן",
+"gloss": "lord (Philistine ruler)"
+},
+{
+"lemma": "מְהוּמָה",
+"gloss": "panic"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "1Sam.5.11a",
+"ref": "1Sam.5.11",
+"end": "1Sam.5.12",
+"heb": "שַׁלְּחוּ אֶת־אֲרוֹן אֱלֹהֵי יִשְׂרָאֵל וְיָשֹׁב לִמְקֹמוֹ וְלֹא־יָמִית אֹתִי וְאֶת־עַמִּי … כָּבְדָה מְאֹד יַד הָאֱלֹהִים שָׁם … וַתַּעַל שַׁוְעַת הָעִיר הַשָּׁמָיִם",
+"gloss": "Send away the ark of the God of Israel, and let it return to its place, that it may not kill me and my people ... very heavy was the hand of God there ... and the cry of the city went up to the heavens",
+"claim": "The Ekronites call on the Philistine lords to send the ark back to its place lest it kill them, since there was deadly panic and God's hand was very heavy there; those not dying were struck with tumours and the city's cry went up to heaven.",
+"speaker": {
+"type": "collective",
+"name": "the Ekronites",
+"mediator": null
+},
+"addressee": "the Philistine lords",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Ekron",
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send away"
+},
+{
+"lemma": "שַׁוְעָה",
+"gloss": "cry for help"
+}
+]
+},
+{
+"id": "1Sam.6.1a",
+"ref": "1Sam.6.1",
+"end": "1Sam.6.3",
+"heb": "וַיְהִי אֲרוֹן־יְהוָה בִּשְׂדֵה פְלִשְׁתִּים שִׁבְעָה חֳדָשִׁים … אַל־תְּשַׁלְּחוּ אֹתוֹ רֵיקָם כִּי־הָשֵׁב תָּשִׁיבוּ לוֹ אָשָׁם אָז תֵּרָפְאוּ וְנוֹדַע לָכֶם לָמָּה לֹא־תָסוּר יָדוֹ מִכֶּם",
+"gloss": "And the ark of YHWH was in the territory of the Philistines seven months ... Do not send it away empty, but surely return to him a guilt offering; then you will be healed, and it will be known to you why his hand does not turn from you",
+"claim": "The narrator states the ark was seven months in Philistine territory; the Philistines consult priests and diviners, who advise not to send it back empty but with a guilt offering, so that they will be healed and learn why his hand has not turned from them.",
+"speaker": {
+"type": "collective",
+"name": "Philistine priests and diviners",
+"mediator": null
+},
+"addressee": "the Philistines",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Philistine territory, after seven months",
+"links": [
+{
+"ref": "Exod.3.21",
+"type": "callback",
+"note": "not going/sending away empty (לֹא תֵלְכוּ רֵיקָם)",
+"to": [
+"Exod.3.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָשָׁם",
+"gloss": "guilt offering"
+},
+{
+"lemma": "קֹסֵם",
+"gloss": "diviner"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "1Sam.6.4a",
+"ref": "1Sam.6.4",
+"end": "1Sam.6.6",
+"heb": "חֲמִשָּׁה עפלי זָהָב וַחֲמִשָּׁה עַכְבְּרֵי זָהָב … וּנְתַתֶּם לֵאלֹהֵי יִשְׂרָאֵל כָּבוֹד אוּלַי יָקֵל אֶת־יָדוֹ מֵעֲלֵיכֶם … וְלָמָּה תְכַבְּדוּ אֶת־לְבַבְכֶם כַּאֲשֶׁר כִּבְּדוּ מִצְרַיִם וּפַרְעֹה אֶת־לִבָּם הֲלוֹא כַּאֲשֶׁר הִתְעַלֵּל בָּהֶם וַיְשַׁלְּחוּם וַיֵּלֵכוּ",
+"gloss": "five golden tumours and five golden mice ... and give glory to the God of Israel; perhaps he will lighten his hand from upon you ... And why should you make your heart heavy as Egypt and Pharaoh made their heart heavy? When he had dealt harshly with them, did they not send them away and they went?",
+"claim": "The Philistine priests and diviners prescribe five golden tumours and five golden mice according to the number of the lords, images of the mice ravaging the land, to give glory to the God of Israel in the hope he will lighten his hand, and warn against hardening their hearts as Egypt and Pharaoh did.",
+"speaker": {
+"type": "collective",
+"name": "Philistine priests and diviners",
+"mediator": null
+},
+"addressee": "the Philistines",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted first/second-person discourse introduced by a speech verb"
+},
+"setting": "Philistine council",
+"links": [
+{
+"ref": "Exod.10.2",
+"type": "repetition",
+"note": "הִתְעַלַּלְתִּי בְּמִצְרַיִם / הִתְעַלֵּל בָּהֶם",
+"to": [
+"Exod.10.2a"
+]
+},
+{
+"ref": "Exod.8.11",
+"type": "callback",
+"note": "Pharaoh making his heart heavy (וְהַכְבֵּד אֶת־לִבּוֹ)",
+"to": [
+"Exod.8.8a"
+]
+}
+],
+"divergence": "Ketiv עפלי/עפליכם / qere טחרי/טחריכם. Unverified.",
+"metaCandidate": "Plague associated with rodents in the ancient Near East; Philistine pentapolis",
+"keyTerms": [
+{
+"lemma": "עַכְבָּר",
+"gloss": "mouse"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "make heavy"
+},
+{
+"lemma": "הִתְעַלֵּל",
+"gloss": "deal harshly"
+}
+]
+},
+{
+"id": "1Sam.6.7a",
+"ref": "1Sam.6.7",
+"end": "1Sam.6.9",
+"heb": "עֲגָלָה חֲדָשָׁה אֶחָת וּשְׁתֵּי פָרוֹת עָלוֹת אֲשֶׁר לֹא־עָלָה עֲלֵיהֶם עֹל … וּרְאִיתֶם אִם־דֶּרֶךְ גְּבוּלוֹ יַעֲלֶה בֵּית שֶׁמֶשׁ הוּא עָשָׂה לָנוּ אֶת־הָרָעָה הַגְּדוֹלָה הַזֹּאת וְאִם־לֹא וְיָדַעְנוּ כִּי לֹא יָדוֹ נָגְעָה בָּנוּ מִקְרֶה הוּא הָיָה לָנוּ",
+"gloss": "one new cart and two milk cows on which no yoke has come ... and see: if it goes up by the way of its own border to Beth-shemesh, he has done to us this great evil; and if not, then we shall know that it was not his hand that touched us; it was a chance that happened to us",
+"claim": "The priests and diviners prescribe a test: a new cart drawn by two nursing cows never yoked, their calves shut at home, carrying the ark and the golden objects; if it goes toward Beth-shemesh, the God of Israel caused the disaster, otherwise it was chance.",
+"speaker": {
+"type": "collective",
+"name": "Philistine priests and diviners",
+"mediator": null
+},
+"addressee": "the Philistines",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted first/second-person discourse introduced by a speech verb"
+},
+"setting": "Philistine council",
+"links": [
+{
+"ref": "Num.19.2",
+"type": "callback",
+"note": "an animal on which no yoke has come (אֲשֶׁר לֹא־עָלָה עָלֶיהָ עֹל)",
+"to": [
+"Num.19.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֲגָלָה",
+"gloss": "cart"
+},
+{
+"lemma": "עֹל",
+"gloss": "yoke"
+},
+{
+"lemma": "מִקְרֶה",
+"gloss": "chance"
+}
+]
+},
+{
+"id": "1Sam.6.10a",
+"ref": "1Sam.6.10",
+"end": "1Sam.6.12",
+"heb": "וַיִשַּׁרְנָה הַפָּרוֹת בַּדֶּרֶךְ עַל־דֶּרֶךְ בֵּית שֶׁמֶשׁ בִּמְסִלָּה אַחַת הָלְכוּ הָלֹךְ וְגָעוֹ וְלֹא־סָרוּ יָמִין וּשְׂמֹאול",
+"gloss": "And the cows went straight on the way, on the way to Beth-shemesh; on one highway they went, lowing as they went, and they did not turn right or left",
+"claim": "The narrator states that the Philistines did as advised, and the cows went straight along the road to Beth-shemesh, lowing, turning neither right nor left, with the Philistine lords following to the border.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "road from Philistia to Beth-shemesh",
+"links": [
+{
+"ref": "1Sam.6.9",
+"type": "fulfillment",
+"note": "the test condition דֶּרֶךְ גְּבוּלוֹ יַעֲלֶה בֵּית שֶׁמֶשׁ is met: עַל־דֶּרֶךְ בֵּית שֶׁמֶשׁ",
+"to": [
+"1Sam.6.7a"
+]
+}
+],
+"metaCandidate": "Beth-shemesh (Tel Beth-Shemesh) excavations; Sorek valley border",
+"keyTerms": [
+{
+"lemma": "יָשַׁר",
+"gloss": "go straight"
+},
+{
+"lemma": "מְסִלָּה",
+"gloss": "highway"
+}
+]
+},
+{
+"id": "1Sam.6.13a",
+"ref": "1Sam.6.13",
+"end": "1Sam.6.16",
+"heb": "וּבֵית שֶׁמֶשׁ קֹצְרִים קְצִיר־חִטִּים בָּעֵמֶק … וְאֶת־הַפָּרוֹת הֶעֱלוּ עֹלָה לַיהוָה … וְהַלְוִיִּם הוֹרִידוּ אֶת־אֲרוֹן יְהוָה … וְאַנְשֵׁי בֵית־שֶׁמֶשׁ הֶעֱלוּ עֹלוֹת וַיִּזְבְּחוּ זְבָחִים בַּיּוֹם הַהוּא לַיהוָה",
+"gloss": "and Beth-shemesh was reaping the wheat harvest in the valley ... and the cows they offered up as a burnt offering to YHWH ... and the Levites took down the ark of YHWH ... and the men of Beth-shemesh offered burnt offerings and sacrificed sacrifices that day to YHWH",
+"claim": "The narrator states that the people of Beth-shemesh, reaping wheat, rejoiced to see the ark; the cart stopped at a great stone in the field of Joshua, they offered the cows as a burnt offering, the Levites set the ark on the stone, and sacrifices were offered, while the five lords watched and returned to Ekron.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Beth-shemesh, field of Joshua, wheat harvest",
+"ambiguity": "The relation of the Levites' action (6:15) to the burnt offering already made (6:14) is not sequenced explicitly.",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "קָצִיר",
+"gloss": "harvest"
+}
+]
+},
+{
+"id": "1Sam.6.17a",
+"ref": "1Sam.6.17",
+"end": "1Sam.6.18",
+"heb": "וְאֵלֶּה טְחֹרֵי הַזָּהָב אֲשֶׁר הֵשִׁיבוּ פְלִשְׁתִּים אָשָׁם לַיהוָה לְאַשְׁדּוֹד אֶחָד לְעַזָּה אֶחָד לְאַשְׁקְלוֹן אֶחָד לְגַת אֶחָד לְעֶקְרוֹן אֶחָד … עַד הַיּוֹם הַזֶּה בִּשְׂדֵה יְהוֹשֻׁעַ בֵּית־הַשִּׁמְשִׁי",
+"gloss": "And these are the golden tumours which the Philistines returned as a guilt offering to YHWH: for Ashdod one, for Gaza one, for Ashkelon one, for Gath one, for Ekron one ... to this day in the field of Joshua the Beth-shemeshite",
+"claim": "The narrator lists the five golden tumours, one for each of Ashdod, Gaza, Ashkelon, Gath and Ekron, and states that the golden mice numbered all the Philistine cities, fortified and open, and that the great stone on which the ark was set remains in the field of Joshua to this day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "enumeration of items with numerals"
+},
+"setting": "Philistine pentapolis; Beth-shemesh",
+"links": [
+{
+"ref": "1Sam.6.4",
+"type": "repetition",
+"note": "מִסְפַּר סַרְנֵי פְלִשְׁתִּים: the number of golden objects",
+"to": [
+"1Sam.6.4a"
+]
+}
+],
+"divergence": "MT וְעַד אָבֵל הַגְּדוֹלָה ('to the great Abel/meadow'); many read אֶבֶן ('stone') with LXX and 6:14-15. Unverified.",
+"metaCandidate": "Philistine pentapolis: Ashdod, Gaza, Ashkelon, Gath, Ekron (Assyrian and Egyptian records, excavations)",
+"flag": {
+"reason": "אָבֵל הַגְּדוֹלָה is probably a variant of אֶבֶן הַגְּדוֹלָה; and the mouse count (all cities) differs from the five of 6:4."
+},
+"keyTerms": [
+{
+"lemma": "טְחֹר",
+"gloss": "tumour"
+},
+{
+"lemma": "אָשָׁם",
+"gloss": "guilt offering"
+},
+{
+"lemma": "סֶרֶן",
+"gloss": "lord"
+}
+]
+},
+{
+"id": "1Sam.6.19a",
+"ref": "1Sam.6.19",
+"end": "1Sam.6.21",
+"heb": "וַיַּךְ בְּאַנְשֵׁי בֵית־שֶׁמֶשׁ כִּי רָאוּ בַּאֲרוֹן יְהוָה וַיַּךְ בָּעָם שִׁבְעִים אִישׁ חֲמִשִּׁים אֶלֶף אִישׁ … מִי יוּכַל לַעֲמֹד לִפְנֵי יְהוָה הָאֱלֹהִים הַקָּדוֹשׁ הַזֶּה וְאֶל־מִי יַעֲלֶה מֵעָלֵינוּ",
+"gloss": "And he struck among the men of Beth-shemesh, because they looked into the ark of YHWH; and he struck among the people seventy men, fifty thousand men ... Who is able to stand before YHWH, this holy God? And to whom shall it go up from us?",
+"claim": "The narrator states that YHWH struck men of Beth-shemesh because they looked at/into the ark, and the people mourned the great blow; the men of Beth-shemesh ask who can stand before YHWH this holy God, and send to Kiriath-jearim to have the ark taken up.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Beth-shemesh",
+"divergence": "MT 'seventy men, fifty thousand men'; LXX begins 'and the sons of Jeconiah did not rejoice with the men of Beth-shemesh when they saw the ark'; some witnesses lack 'fifty thousand'. Unverified.",
+"flag": {
+"reason": "The numeral 'seventy men, fifty thousand men' is syntactically unconnected; also רָאוּ בַּאֲרוֹן may mean 'looked into' or 'looked at' the ark."
+},
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "רָאָה",
+"gloss": "look"
+},
+{
+"lemma": "מַכָּה",
+"gloss": "blow"
+}
+]
+},
+{
+"id": "1Sam.7.1a",
+"ref": "1Sam.7.1",
+"end": "1Sam.7.2",
+"heb": "וַיָּבִאוּ אֹתוֹ אֶל־בֵּית אֲבִינָדָב בַּגִּבְעָה וְאֶת־אֶלְעָזָר בְּנוֹ קִדְּשׁוּ לִשְׁמֹר אֶת־אֲרוֹן יְהוָה … וַיִּהְיוּ עֶשְׂרִים שָׁנָה וַיִּנָּהוּ כָּל־בֵּית יִשְׂרָאֵל אַחֲרֵי יְהוָה",
+"gloss": "and they brought it to the house of Abinadab on the hill, and Eleazar his son they consecrated to keep the ark of YHWH ... and it was twenty years, and all the house of Israel lamented after YHWH",
+"claim": "The narrator states that the men of Kiriath-jearim brought the ark to Abinadab's house on the hill and consecrated his son Eleazar to guard it; it stayed there twenty years, and all Israel lamented after YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Kiriath-jearim; twenty years",
+"metaCandidate": "Kiriath-jearim (Deir el-Azar) excavations",
+"flag": {
+"reason": "וַיִּנָּהוּ ('lamented'/'were drawn') is a rare form whose sense is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "נָהָה",
+"gloss": "lament"
+}
+]
+},
+{
+"id": "1Sam.7.3a",
+"ref": "1Sam.7.3",
+"end": "1Sam.7.4",
+"heb": "אִם־בְּכָל־לְבַבְכֶם אַתֶּם שָׁבִים אֶל־יְהוָה הָסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר מִתּוֹכְכֶם וְהָעַשְׁתָּרוֹת … וְעִבְדֻהוּ לְבַדּוֹ וְיַצֵּל אֶתְכֶם מִיַּד פְּלִשְׁתִּים",
+"gloss": "If with all your heart you are returning to YHWH, remove the foreign gods from your midst and the Ashtaroth ... and serve him alone, and he will deliver you from the hand of the Philistines",
+"claim": "Samuel tells all Israel that if they return to YHWH with all their heart they must remove the foreign gods and the Ashtaroth and serve YHWH alone, and he will deliver them from the Philistines; the narrator states they removed the Baals and Ashtaroth and served YHWH alone.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "all the house of Israel",
+"subject": [
+"god_purposes",
+"law",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Israel during the twenty years of the ark at Kiriath-jearim",
+"links": [
+{
+"ref": "Judg.10.16",
+"type": "repetition",
+"note": "removing foreign gods (וַיָּסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר מִקִּרְבָּם)",
+"to": [
+"Judg.10.15a"
+]
+},
+{
+"ref": "Gen.35.2",
+"type": "repetition",
+"note": "הָסִרוּ אֶת־אֱלֹהֵי הַנֵּכָר אֲשֶׁר בְּתֹכְכֶם",
+"to": [
+"Gen.35.2a"
+]
+}
+],
+"metaCandidate": "Astarte/Ashtart cult in the Levant (iconography, Ugaritic and Phoenician texts)",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+},
+{
+"lemma": "נֵכָר",
+"gloss": "foreign"
+},
+{
+"lemma": "עַשְׁתֹּרֶת",
+"gloss": "Ashtoreth"
+},
+{
+"lemma": "לְבַד",
+"gloss": "alone"
+}
+]
+},
+{
+"id": "1Sam.7.5a",
+"ref": "1Sam.7.5",
+"end": "1Sam.7.6",
+"heb": "קִבְצוּ אֶת־כָּל־יִשְׂרָאֵל הַמִּצְפָּתָה וְאֶתְפַּלֵּל בַּעַדְכֶם אֶל־יְהוָה … וַיִּשְׁאֲבוּ־מַיִם וַיִּשְׁפְּכוּ לִפְנֵי יְהוָה וַיָּצוּמוּ בַּיּוֹם הַהוּא וַיֹּאמְרוּ שָׁם חָטָאנוּ לַיהוָה וַיִּשְׁפֹּט שְׁמוּאֵל אֶת־בְּנֵי יִשְׂרָאֵל בַּמִּצְפָּה",
+"gloss": "Gather all Israel to Mizpah, and I will pray for you to YHWH ... and they drew water and poured it out before YHWH and fasted on that day and said there: We have sinned against YHWH. And Samuel judged the sons of Israel at Mizpah",
+"claim": "Samuel summons Israel to Mizpah to pray for them; the narrator states they drew and poured out water before YHWH, fasted, confessed 'we have sinned against YHWH', and Samuel judged Israel at Mizpah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Mizpah",
+"metaCandidate": "Mizpah (Tell en-Nasbeh) excavations",
+"keyTerms": [
+{
+"lemma": "פָּלַל",
+"gloss": "pray"
+},
+{
+"lemma": "שָׁפַךְ",
+"gloss": "pour out"
+},
+{
+"lemma": "צוּם",
+"gloss": "fast"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "1Sam.7.7a",
+"ref": "1Sam.7.7",
+"end": "1Sam.7.9",
+"heb": "אַל־תַּחֲרֵשׁ מִמֶּנּוּ מִזְּעֹק אֶל־יְהוָה אֱלֹהֵינוּ וְיֹשִׁעֵנוּ מִיַּד פְּלִשְׁתִּים … וַיִּזְעַק שְׁמוּאֵל אֶל־יְהוָה בְּעַד יִשְׂרָאֵל וַיַּעֲנֵהוּ יְהוָה",
+"gloss": "Do not keep silent from us from crying out to YHWH our God, that he may save us from the hand of the Philistines ... and Samuel cried out to YHWH on behalf of Israel, and YHWH answered him",
+"claim": "The narrator states that the Philistine lords came up against Israel at Mizpah and Israel was afraid; the Israelites ask Samuel not to cease crying to YHWH for them, Samuel offers a whole burnt offering of a suckling lamb and cries to YHWH, and YHWH answers him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Mizpah",
+"divergence": "Ketiv ויעלה / qere וַיַּעֲלֵהוּ ('offered it'). Unverified.",
+"keyTerms": [
+{
+"lemma": "זָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "עָנָה",
+"gloss": "answer"
+},
+{
+"lemma": "עוֹלָה",
+"gloss": "burnt offering"
+}
+]
+},
+{
+"id": "1Sam.7.10a",
+"ref": "1Sam.7.10",
+"end": "1Sam.7.11",
+"heb": "וַיַּרְעֵם יְהוָה בְּקוֹל־גָּדוֹל בַּיּוֹם הַהוּא עַל־פְּלִשְׁתִּים וַיְהֻמֵּם וַיִּנָּגְפוּ לִפְנֵי יִשְׂרָאֵל",
+"gloss": "and YHWH thundered with a great voice on that day against the Philistines and threw them into confusion, and they were struck before Israel",
+"claim": "The narrator states that while Samuel was offering, YHWH thundered loudly against the attacking Philistines and threw them into panic, so that they were defeated, and Israel pursued them to below Beth-car.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Mizpah to Beth-car",
+"links": [
+{
+"ref": "1Sam.2.10",
+"type": "repetition",
+"note": "יַרְעֵם in Hannah's song / וַיַּרְעֵם יְהוָה",
+"to": [
+"1Sam.2.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָעַם",
+"gloss": "thunder"
+},
+{
+"lemma": "הָמַם",
+"gloss": "throw into confusion"
+}
+]
+},
+{
+"id": "1Sam.7.12a",
+"ref": "1Sam.7.12",
+"end": "1Sam.7.12",
+"heb": "וַיִּקְרָא אֶת־שְׁמָהּ אֶבֶן הָעָזֶר וַיֹּאמַר עַד־הֵנָּה עֲזָרָנוּ יְהוָה",
+"gloss": "and he called its name Eben-ha-ezer, and said: Until here YHWH has helped us",
+"claim": "The narrator states that Samuel set up a stone between Mizpah and Shen and named it Eben-ezer, saying 'until here YHWH has helped us'.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "between Mizpah and Shen",
+"links": [
+{
+"ref": "1Sam.4.1",
+"type": "callback",
+"note": "אֶבֶן הָעֵזֶר, the site of Israel's earlier defeat",
+"to": [
+"1Sam.4.1a"
+]
+}
+],
+"divergence": "MT הַשֵּׁן ('the tooth/crag'); LXX and Syriac read 'Jeshanah'. Unverified.",
+"keyTerms": [
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+},
+{
+"lemma": "עֵזֶר",
+"gloss": "help"
+}
+]
+},
+{
+"id": "1Sam.7.13a",
+"ref": "1Sam.7.13",
+"end": "1Sam.7.14",
+"heb": "וַיִּכָּנְעוּ הַפְּלִשְׁתִּים וְלֹא־יָסְפוּ עוֹד לָבוֹא בִּגְבוּל יִשְׂרָאֵל וַתְּהִי יַד־יְהוָה בַּפְּלִשְׁתִּים כֹּל יְמֵי שְׁמוּאֵל … וַיְהִי שָׁלוֹם בֵּין יִשְׂרָאֵל וּבֵין הָאֱמֹרִי",
+"gloss": "And the Philistines were subdued and did not again come into the border of Israel, and the hand of YHWH was against the Philistines all the days of Samuel ... and there was peace between Israel and the Amorite",
+"claim": "The narrator states that the Philistines were subdued and did not again enter Israel's territory, YHWH's hand was against them all Samuel's days, the cities from Ekron to Gath were restored to Israel, and there was peace between Israel and the Amorites.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "days of Samuel",
+"ambiguity": "The statement that the Philistines did not again come into Israel's border stands alongside later Philistine presence (10:5; 13:3); the narrator does not reconcile these.",
+"keyTerms": [
+{
+"lemma": "כָּנַע",
+"gloss": "be subdued"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "1Sam.7.15a",
+"ref": "1Sam.7.15",
+"end": "1Sam.7.17",
+"heb": "וַיִּשְׁפֹּט שְׁמוּאֵל אֶת־יִשְׂרָאֵל כֹּל יְמֵי חַיָּיו וְהָלַךְ מִדֵּי שָׁנָה בְּשָׁנָה וְסָבַב בֵּית־אֵל וְהַגִּלְגָּל וְהַמִּצְפָּה … וּתְשֻׁבָתוֹ הָרָמָתָה כִּי־שָׁם בֵּיתוֹ … וַיִּבֶן־שָׁם מִזְבֵּחַ לַיהוָה",
+"gloss": "And Samuel judged Israel all the days of his life, and he went year by year and circled Bethel and Gilgal and Mizpah ... and his return was to Ramah, for there was his house ... and he built there an altar to YHWH",
+"claim": "The narrator states that Samuel judged Israel all his life on a yearly circuit of Bethel, Gilgal and Mizpah, returning to his home at Ramah where he judged Israel and built an altar to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Bethel, Gilgal, Mizpah, Ramah",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "סָבַב",
+"gloss": "go around"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "1Sam.8.1a",
+"ref": "1Sam.8.1",
+"end": "1Sam.8.3",
+"heb": "וַיָּשֶׂם אֶת־בָּנָיו שֹׁפְטִים לְיִשְׂרָאֵל … וְלֹא־הָלְכוּ בָנָיו בדרכו וַיִּטּוּ אַחֲרֵי הַבָּצַע וַיִּקְחוּ־שֹׁחַד וַיַּטּוּ מִשְׁפָּט",
+"gloss": "and he made his sons judges over Israel ... and his sons did not walk in his way(s), and they turned aside after gain and took bribes and perverted justice",
+"claim": "The narrator states that when Samuel grew old he made his sons Joel and Abijah judges at Beersheba, but they did not walk in his ways, turning aside after gain, taking bribes and perverting justice.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Joel and Abijah",
+"ref": "1Sam.8.3",
+"note": "וַיִּקְחוּ־שֹׁחַד וַיַּטּוּ מִשְׁפָּט"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Beersheba; Samuel's old age",
+"links": [
+{
+"ref": "Deut.16.19",
+"type": "repetition",
+"note": "לֹא־תַטֶּה מִשְׁפָּט ... וְלֹא־תִקַּח שֹׁחַד",
+"to": [
+"Deut.16.18a"
+]
+}
+],
+"divergence": "Ketiv בדרכו / qere בִּדְרָכָיו. Unverified.",
+"keyTerms": [
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+},
+{
+"lemma": "נָטָה",
+"gloss": "turn aside, pervert"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+}
+]
+},
+{
+"id": "1Sam.8.4a",
+"ref": "1Sam.8.4",
+"end": "1Sam.8.6",
+"heb": "הִנֵּה אַתָּה זָקַנְתָּ וּבָנֶיךָ לֹא הָלְכוּ בִּדְרָכֶיךָ עַתָּה שִׂימָה־לָּנוּ מֶלֶךְ לְשָׁפְטֵנוּ כְּכָל־הַגּוֹיִם וַיֵּרַע הַדָּבָר בְּעֵינֵי שְׁמוּאֵל",
+"gloss": "Behold, you are old, and your sons do not walk in your ways; now appoint for us a king to judge us like all the nations. And the thing was evil in the eyes of Samuel",
+"claim": "The elders of Israel come to Samuel at Ramah and, citing his age and his sons' conduct, ask him to appoint a king to judge them like all the nations; the narrator states this displeased Samuel and he prayed to YHWH.",
+"speaker": {
+"type": "collective",
+"name": "elders of Israel",
+"mediator": null
+},
+"addressee": "Samuel",
+"evaluations": [
+{
+"evaluator": "elders of Israel",
+"of": "Samuel's sons",
+"ref": "1Sam.8.5",
+"note": "וּבָנֶיךָ לֹא הָלְכוּ בִּדְרָכֶיךָ"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Ramah",
+"links": [
+{
+"ref": "Deut.17.14",
+"type": "repetition",
+"note": "אָשִׂימָה עָלַי מֶלֶךְ כְּכָל־הַגּוֹיִם / שִׂימָה־לָּנוּ מֶלֶךְ ... כְּכָל־הַגּוֹיִם",
+"to": [
+"Deut.17.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "1Sam.8.7a",
+"ref": "1Sam.8.7",
+"end": "1Sam.8.9",
+"heb": "שְׁמַע בְּקוֹל הָעָם … כִּי לֹא אֹתְךָ מָאָסוּ כִּי־אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם כְּכָל־הַמַּעֲשִׂים אֲשֶׁר־עָשׂוּ מִיּוֹם הַעֲלֹתִי אֹתָם מִמִּצְרַיִם … וַיַּעַזְבֻנִי וַיַּעַבְדוּ אֱלֹהִים אֲחֵרִים … אַךְ כִּי־הָעֵד תָּעִיד בָּהֶם וְהִגַּדְתָּ לָהֶם מִשְׁפַּט הַמֶּלֶךְ",
+"gloss": "Listen to the voice of the people ... for not you have they rejected, but me they have rejected from reigning over them; according to all the deeds which they have done from the day I brought them up from Egypt ... and they forsook me and served other gods ... only you shall solemnly warn them and declare to them the custom of the king",
+"claim": "YHWH tells Samuel to heed the people, explaining that they have rejected not Samuel but YHWH as king over them, as they have done since he brought them out of Egypt by forsaking him for other gods; Samuel is to warn them and declare the king's custom.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Samuel",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the people",
+"ref": "1Sam.8.7",
+"note": "כִּי־אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine speech",
+"criterion": "YHWH speaks in first person, imperative with motive clause (כִּי ... כִּי)"
+},
+"setting": "Ramah, Samuel at prayer",
+"keyTerms": [
+{
+"lemma": "מָאַס",
+"gloss": "reject"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "עָזַב",
+"gloss": "forsake"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "custom, rule"
+}
+]
+},
+{
+"id": "1Sam.8.10a",
+"ref": "1Sam.8.10",
+"end": "1Sam.8.18",
+"heb": "זֶה יִהְיֶה מִשְׁפַּט הַמֶּלֶךְ אֲשֶׁר יִמְלֹךְ עֲלֵיכֶם אֶת־בְּנֵיכֶם יִקָּח … וְאֶת־בְּנוֹתֵיכֶם יִקָּח … צֹאנְכֶם יַעְשֹׂר וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים וּזְעַקְתֶּם בַּיּוֹם הַהוּא מִלִּפְנֵי מַלְכְּכֶם … וְלֹא־יַעֲנֶה יְהוָה אֶתְכֶם בַּיּוֹם הַהוּא",
+"gloss": "This will be the custom of the king who will reign over you: your sons he will take ... and your daughters he will take ... your flocks he will tithe, and you yourselves will become his slaves; and you will cry out on that day because of your king ... and YHWH will not answer you on that day",
+"claim": "Samuel tells the people the king's custom: he will take their sons for chariots and army, their daughters as perfumers, cooks and bakers, their best fields and vineyards for his servants, a tenth of their produce and flocks, their servants and animals, and they will become his slaves; they will cry out and YHWH will not answer.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "the people asking for a king",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "direct speech (warning discourse)",
+"criterion": "Samuel's speech with zeh yihyeh mishpat heading and series of yiqtol predictions"
+},
+"setting": "Ramah",
+"links": [
+{
+"ref": "1Sam.8.9",
+"type": "back_reference",
+"note": "מִשְׁפַּט הַמֶּלֶךְ as YHWH commanded in 8:9",
+"to": [
+"1Sam.8.7a"
+]
+}
+],
+"divergence": "MT 8:16 בַּחוּרֵיכֶם ('your young men'); LXX reads 'your cattle' (בקריכם). Unverified.",
+"metaCandidate": "Royal prerogatives in Ugaritic and Alalakh administrative texts (corvée, land grants, tithes)",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "custom, rule"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "עָשַׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "1Sam.8.19a",
+"ref": "1Sam.8.19",
+"end": "1Sam.8.22",
+"heb": "וַיְמָאֲנוּ הָעָם לִשְׁמֹעַ בְּקוֹל שְׁמוּאֵל וַיֹּאמְרוּ לֹּא כִּי אִם־מֶלֶךְ יִהְיֶה עָלֵינוּ וְהָיִינוּ גַם־אֲנַחְנוּ כְּכָל־הַגּוֹיִם … שְׁמַע בְּקוֹלָם וְהִמְלַכְתָּ לָהֶם מֶלֶךְ",
+"gloss": "And the people refused to listen to the voice of Samuel, and said: No, but a king shall be over us, and we also will be like all the nations ... Listen to their voice and make a king reign for them",
+"claim": "The people refuse Samuel's warning, insisting on a king so as to be like all the nations, with a king to judge them and fight their battles; Samuel reports to YHWH, who tells him to heed them and make them a king, and Samuel sends the men home.",
+"speaker": {
+"type": "collective",
+"name": "the people",
+"mediator": null
+},
+"addressee": "Samuel",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Ramah",
+"links": [
+{
+"ref": "1Sam.8.5",
+"type": "repetition",
+"note": "כְּכָל־הַגּוֹיִם",
+"to": [
+"1Sam.8.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "make king"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+}
+]
+},
+{
+"id": "1Sam.9.1a",
+"ref": "1Sam.9.1",
+"end": "1Sam.9.2",
+"heb": "וּשְׁמוֹ קִישׁ בֶּן־אֲבִיאֵל בֶּן־צְרוֹר בֶּן־בְּכוֹרַת בֶּן־אֲפִיחַ … וּשְׁמוֹ שָׁאוּל בָּחוּר וָטוֹב וְאֵין אִישׁ מִבְּנֵי יִשְׂרָאֵל טוֹב מִמֶּנּוּ מִשִּׁכְמוֹ וָמַעְלָה גָּבֹהַּ מִכָּל־הָעָם",
+"gloss": "and his name was Kish son of Abiel son of Zeror son of Becorath son of Aphiah ... and his name was Saul, a choice young man and good, and there was no man of the sons of Israel better than he; from his shoulder and upward he was taller than all the people",
+"claim": "The narrator introduces Kish, a Benjaminite man of substance with a four-generation genealogy, and his son Saul, a fine young man, none in Israel better than he, taller than all the people from the shoulders up.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Saul",
+"ref": "1Sam.9.2",
+"note": "בָּחוּר וָטוֹב וְאֵין אִישׁ מִבְּנֵי יִשְׂרָאֵל טוֹב מִמֶּנּוּ"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "chain of ben X ben Y"
+},
+"setting": "Benjamin",
+"priority": {
+"kind": "ranking",
+"heb": "וְאֵין אִישׁ מִבְּנֵי יִשְׂרָאֵל טוֹב מִמֶּנּוּ … גָּבֹהַּ מִכָּל־הָעָם",
+"note": "Saul ranked above every Israelite in goodliness and in height"
+},
+"divergence": "Ketiv מבן־ימין / qere מִבִּנְיָמִין. Unverified.",
+"keyTerms": [
+{
+"lemma": "גִּבּוֹר חַיִל",
+"gloss": "man of substance"
+},
+{
+"lemma": "בָּחוּר",
+"gloss": "young man"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "גָּבֹהַּ",
+"gloss": "tall"
+}
+]
+},
+{
+"id": "1Sam.9.3a",
+"ref": "1Sam.9.3",
+"end": "1Sam.9.5",
+"heb": "וַתֹּאבַדְנָה הָאֲתֹנוֹת לְקִישׁ אֲבִי שָׁאוּל … וְקוּם לֵךְ בַּקֵּשׁ אֶת־הָאֲתֹנֹת … לְכָה וְנָשׁוּבָה פֶּן־יֶחְדַּל אָבִי מִן־הָאֲתֹנוֹת וְדָאַג לָנוּ",
+"gloss": "And the donkeys of Kish, Saul's father, were lost ... and arise, go, seek the donkeys ... Come and let us return, lest my father stop (thinking) about the donkeys and worry about us",
+"claim": "The narrator states that Kish's donkeys were lost and Saul with a servant searched through the hill country of Ephraim, Shalishah, Shaalim and Benjamin without finding them; in the land of Zuph Saul proposes returning lest his father worry about them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative itinerary",
+"criterion": "chain of וַיַּעֲבֹר with place names"
+},
+"setting": "Ephraim hill country and Benjamin to the land of Zuph",
+"keyTerms": [
+{
+"lemma": "אָתוֹן",
+"gloss": "she-donkey"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "דָּאַג",
+"gloss": "worry"
+}
+]
+},
+{
+"id": "1Sam.9.6a",
+"ref": "1Sam.9.6",
+"end": "1Sam.9.8",
+"heb": "הִנֵּה־נָא אִישׁ־אֱלֹהִים בָּעִיר הַזֹּאת וְהָאִישׁ נִכְבָּד כֹּל אֲשֶׁר־יְדַבֵּר בּוֹא יָבוֹא … הִנֵּה נִמְצָא בְיָדִי רֶבַע שֶׁקֶל כָּסֶף וְנָתַתִּי לְאִישׁ הָאֱלֹהִים וְהִגִּיד לָנוּ אֶת־דַּרְכֵּנוּ",
+"gloss": "Look, there is a man of God in this city, and the man is honoured; all that he speaks surely comes to pass ... Look, there is found in my hand a quarter shekel of silver, and I will give it to the man of God, and he will tell us our way",
+"claim": "Saul's servant tells him that an honoured man of God in the city speaks words that surely come to pass and may tell them their way; Saul worries they have no gift, and the servant offers a quarter shekel of silver.",
+"speaker": {
+"type": "human",
+"name": "Saul's servant",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "Saul's servant",
+"of": "the man of God",
+"ref": "1Sam.9.6",
+"note": "וְהָאִישׁ נִכְבָּד כֹּל אֲשֶׁר־יְדַבֵּר בּוֹא יָבוֹא"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "the land of Zuph, near the city",
+"metaCandidate": "Silver weight units (quarter shekel) attested in Iron Age weights and hoards",
+"keyTerms": [
+{
+"lemma": "אִישׁ אֱלֹהִים",
+"gloss": "man of God"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "be honoured"
+},
+{
+"lemma": "שֶׁקֶל",
+"gloss": "shekel"
+},
+{
+"lemma": "תְּשׁוּרָה",
+"gloss": "gift"
+}
+]
+},
+{
+"id": "1Sam.9.9a",
+"ref": "1Sam.9.9",
+"end": "1Sam.9.9",
+"heb": "לְפָנִים בְּיִשְׂרָאֵל כֹּה־אָמַר הָאִישׁ בְּלֶכְתּוֹ לִדְרוֹשׁ אֱלֹהִים לְכוּ וְנֵלְכָה עַד־הָרֹאֶה כִּי לַנָּבִיא הַיּוֹם יִקָּרֵא לְפָנִים הָרֹאֶה",
+"gloss": "Formerly in Israel, thus said a man when he went to inquire of God: Come and let us go to the seer; for the prophet of today was formerly called the seer",
+"claim": "The narrator explains that formerly in Israel one going to inquire of God would say 'let us go to the seer', because the one now called a prophet was formerly called a seer.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrator's explanatory note",
+"criterion": "aside breaking the wayyiqtol chain (lefanim ... ha-yom; 'al ken ... 'ad ha-yom ha-zeh)"
+},
+"setting": "narrator's present ('today') contrasted with the time of the story",
+"ambiguity": "The note's placement before the word הָרֹאֶה appears in 9:11 rather than where it is used; the text does not explain this.",
+"keyTerms": [
+{
+"lemma": "רֹאֶה",
+"gloss": "seer"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+}
+]
+},
+{
+"id": "1Sam.9.10a",
+"ref": "1Sam.9.10",
+"end": "1Sam.9.14",
+"heb": "הֲיֵשׁ בָּזֶה הָרֹאֶה … כִּי זֶבַח הַיּוֹם לָעָם בַּבָּמָה … כִּי־הוּא יְבָרֵךְ הַזֶּבַח אַחֲרֵי־כֵן יֹאכְלוּ הַקְּרֻאִים",
+"gloss": "Is the seer here? ... for there is a sacrifice today for the people at the high place ... for he blesses the sacrifice; afterwards those invited eat",
+"claim": "The narrator states that Saul and the servant went to the city and met young women drawing water, who told them the seer had just come because of a sacrifice for the people at the high place, which he must bless before the invited guests eat; entering the city they met Samuel coming out.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "a city in the land of Zuph",
+"keyTerms": [
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "1Sam.9.15a",
+"ref": "1Sam.9.15",
+"end": "1Sam.9.17",
+"heb": "וַיהוָה גָּלָה אֶת־אֹזֶן שְׁמוּאֵל … כָּעֵת מָחָר אֶשְׁלַח אֵלֶיךָ אִישׁ מֵאֶרֶץ בִּנְיָמִן וּמְשַׁחְתּוֹ לְנָגִיד עַל־עַמִּי יִשְׂרָאֵל וְהוֹשִׁיעַ אֶת־עַמִּי מִיַּד פְּלִשְׁתִּים כִּי רָאִיתִי אֶת־עַמִּי כִּי בָּאָה צַעֲקָתוֹ אֵלָי … הִנֵּה הָאִישׁ אֲשֶׁר אָמַרְתִּי אֵלֶיךָ זֶה יַעְצֹר בְּעַמִּי",
+"gloss": "And YHWH had uncovered the ear of Samuel ... At this time tomorrow I will send to you a man from the land of Benjamin, and you shall anoint him as leader over my people Israel, and he will save my people from the hand of the Philistines, for I have seen my people, for their cry has come to me ... Here is the man of whom I spoke to you; this one shall restrain my people",
+"claim": "The narrator states that YHWH had revealed to Samuel the day before that he would send a Benjaminite to be anointed leader over his people to save them from the Philistines, giving as his reason that he has seen his people and their cry has reached him; when Samuel saw Saul, YHWH told him this was the man.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Samuel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine speech within narrative",
+"criterion": "narrator's pluperfect clause (וַיהוָה גָּלָה) introducing YHWH's first-person words with motive clause"
+},
+"setting": "the day before Saul's arrival; then at the city gate",
+"links": [
+{
+"ref": "Exod.3.9",
+"type": "repetition",
+"note": "צַעֲקַת בְּנֵי־יִשְׂרָאֵל בָּאָה אֵלָי / בָּאָה צַעֲקָתוֹ אֵלָי",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Exod.3.7",
+"type": "repetition",
+"note": "רָאֹה רָאִיתִי אֶת־עֳנִי עַמִּי / רָאִיתִי אֶת־עַמִּי",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"divergence": "LXX reads 'I have looked upon the humiliation of my people' (adds עֳנִי). Unverified.",
+"flag": {
+"reason": "יַעְצֹר בְּעַמִּי ('restrain/rule over my people') uses עָצַר in an unusual sense."
+},
+"keyTerms": [
+{
+"lemma": "נָגִיד",
+"gloss": "leader"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "צְעָקָה",
+"gloss": "cry"
+},
+{
+"lemma": "עָצַר",
+"gloss": "restrain, rule"
+}
+]
+},
+{
+"id": "1Sam.9.18a",
+"ref": "1Sam.9.18",
+"end": "1Sam.9.21",
+"heb": "אָנֹכִי הָרֹאֶה … וּלְמִי כָּל־חֶמְדַּת יִשְׂרָאֵל הֲלוֹא לְךָ וּלְכֹל בֵּית אָבִיךָ … הֲלוֹא בֶן־יְמִינִי אָנֹכִי מִקַּטַנֵּי שִׁבְטֵי יִשְׂרָאֵל וּמִשְׁפַּחְתִּי הַצְּעִרָה מִכָּל־מִשְׁפְּחוֹת שִׁבְטֵי בִנְיָמִן",
+"gloss": "I am the seer ... and to whom is all the desire of Israel? Is it not to you and to all your father's house? ... Am I not a Benjaminite, from the smallest of the tribes of Israel, and my family the least of all the families of the tribes of Benjamin?",
+"claim": "Samuel tells Saul he is the seer, invites him to eat, says the donkeys are found, and asks to whom all Israel's desire belongs if not to Saul and his father's house; Saul answers that he is of Benjamin, the smallest tribe, and his family the least, and asks why Samuel speaks so.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "the city gate, before the sacrifice at the high place",
+"priority": {
+"kind": "ranking",
+"heb": "מִקַּטַנֵּי שִׁבְטֵי יִשְׂרָאֵל וּמִשְׁפַּחְתִּי הַצְּעִרָה מִכָּל־מִשְׁפְּחוֹת",
+"note": "Saul ranks his tribe smallest and his family least"
+},
+"links": [
+{
+"ref": "Judg.6.15",
+"type": "repetition",
+"note": "self-depreciation: אַלְפִּי הַדַּל בִּמְנַשֶּׁה וְאָנֹכִי הַצָּעִיר בְּבֵית אָבִי",
+"to": [
+"Judg.6.14a"
+]
+}
+],
+"ambiguity": "חֶמְדַּת יִשְׂרָאֵל may mean 'all that is desirable in Israel' or 'Israel's desire (for a king)'.",
+"keyTerms": [
+{
+"lemma": "רֹאֶה",
+"gloss": "seer"
+},
+{
+"lemma": "חֶמְדָּה",
+"gloss": "desire, treasure"
+},
+{
+"lemma": "צָעִיר",
+"gloss": "least"
+}
+]
+},
+{
+"id": "1Sam.9.22a",
+"ref": "1Sam.9.22",
+"end": "1Sam.9.24",
+"heb": "וַיִּתֵּן לָהֶם מָקוֹם בְּרֹאשׁ הַקְּרוּאִים … הִנֵּה הַנִּשְׁאָר שִׂים־לְפָנֶיךָ אֱכֹל כִּי לַמּוֹעֵד שָׁמוּר־לְךָ",
+"gloss": "and he gave them a place at the head of those invited ... Behold what was kept back, set it before you, eat, for for the appointed time it has been kept for you",
+"claim": "The narrator states that Samuel seated Saul and his servant at the head of about thirty guests and had the cook serve Saul the reserved thigh portion, telling him it had been kept for him for this occasion; Saul ate with Samuel that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "the hall (לִשְׁכָּה) at the high place",
+"divergence": "LXX reads 'about seventy men' in 9:22. Unverified.",
+"flag": {
+"reason": "לֵאמֹר הָעָם קָרָאתִי (9:24) is obscure ('saying, the people I have invited')."
+},
+"keyTerms": [
+{
+"lemma": "מָנָה",
+"gloss": "portion"
+},
+{
+"lemma": "שׁוֹק",
+"gloss": "thigh"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed time"
+}
+]
+},
+{
+"id": "1Sam.9.25a",
+"ref": "1Sam.9.25",
+"end": "1Sam.9.27",
+"heb": "וַיְדַבֵּר עִם־שָׁאוּל עַל־הַגָּג … וְאַתָּה עֲמֹד כַּיּוֹם וְאַשְׁמִיעֲךָ אֶת־דְּבַר אֱלֹהִים",
+"gloss": "and he spoke with Saul on the roof ... and you, stand now, and I will make you hear the word of God",
+"claim": "The narrator states that Samuel spoke with Saul on the roof, and at dawn sent him off; at the edge of the city Samuel had the servant go ahead and told Saul to stand so he could make him hear the word of God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "the city, roof and outskirts, at dawn",
+"divergence": "MT 'spoke with Saul on the roof'; LXX 'they spread a bed for Saul on the roof and he lay down'. Ketiv הגג / qere הַגָּגָה (9:26). Unverified.",
+"keyTerms": [
+{
+"lemma": "דְּבַר אֱלֹהִים",
+"gloss": "word of God"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "1Sam.10.1a",
+"ref": "1Sam.10.1",
+"end": "1Sam.10.1",
+"heb": "וַיִּקַּח שְׁמוּאֵל אֶת־פַּךְ הַשֶּׁמֶן וַיִּצֹק עַל־רֹאשׁוֹ וַיִּשָּׁקֵהוּ וַיֹּאמֶר הֲלוֹא כִּי־מְשָׁחֲךָ יְהוָה עַל־נַחֲלָתוֹ לְנָגִיד",
+"gloss": "And Samuel took the flask of oil and poured it on his head and kissed him and said: Is it not that YHWH has anointed you over his inheritance as leader?",
+"claim": "The narrator states that Samuel poured oil on Saul's head and kissed him, declaring that YHWH has anointed him leader over his inheritance.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "outskirts of the city, privately",
+"links": [
+{
+"ref": "1Sam.9.16",
+"type": "fulfillment",
+"note": "וּמְשַׁחְתּוֹ לְנָגִיד → מְשָׁחֲךָ יְהוָה ... לְנָגִיד",
+"to": [
+"1Sam.9.15a"
+]
+}
+],
+"divergence": "LXX has a longer text: 'Has not the LORD anointed you ruler over his people Israel? And you shall rule ... and this shall be the sign...'. Unverified.",
+"keyTerms": [
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "נָגִיד",
+"gloss": "leader"
+}
+]
+},
+{
+"id": "1Sam.10.2a",
+"ref": "1Sam.10.2",
+"end": "1Sam.10.6",
+"heb": "וּמָצָאתָ שְׁנֵי אֲנָשִׁים עִם־קְבֻרַת רָחֵל … וּפָגַעְתָּ חֶבֶל נְבִיאִים יֹרְדִים מֵהַבָּמָה … וְצָלְחָה עָלֶיךָ רוּחַ יְהוָה וְהִתְנַבִּיתָ עִמָּם וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר",
+"gloss": "and you will find two men by the tomb of Rachel ... and you will meet a band of prophets coming down from the high place ... and the spirit of YHWH will rush upon you, and you will prophesy with them and be turned into another man",
+"claim": "Samuel predicts signs for Saul: two men at Rachel's tomb will tell him the donkeys are found; three men going up to God at Bethel will give him two loaves at the oak of Tabor; at Gibeath-elohim, where the Philistine garrison is, a band of prophets with instruments will meet him, the spirit of YHWH will rush on him, he will prophesy and become another man.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "predictive speech (sign prophecy)",
+"criterion": "series of weqatal forms predicting future encounters, culminating in אֹתוֹת"
+},
+"setting": "outskirts of the city; route via Rachel's tomb, Tabor, Gibeath-elohim",
+"metaCandidate": "Rachel's tomb location (Zelzah, border of Benjamin); Philistine garrisons (נְצִיב) in the hill country",
+"flag": {
+"reason": "בְּצֶלְצַח (10:2) is an unknown place or word."
+},
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "צָלַח",
+"gloss": "rush upon"
+},
+{
+"lemma": "נָבָא",
+"gloss": "prophesy"
+}
+]
+},
+{
+"id": "1Sam.10.7a",
+"ref": "1Sam.10.7",
+"end": "1Sam.10.8",
+"heb": "עֲשֵׂה לְךָ אֲשֶׁר תִּמְצָא יָדֶךָ כִּי הָאֱלֹהִים עִמָּךְ וְיָרַדְתָּ לְפָנַי הַגִּלְגָּל … שִׁבְעַת יָמִים תּוֹחֵל עַד־בּוֹאִי אֵלֶיךָ וְהוֹדַעְתִּי לְךָ אֵת אֲשֶׁר תַּעֲשֶׂה",
+"gloss": "do for yourself whatever your hand finds, for God is with you; and you shall go down before me to Gilgal ... seven days you shall wait until I come to you, and I will make known to you what you shall do",
+"claim": "Samuel tells Saul that when the signs come he should do what his hand finds because God is with him, and that he should go down to Gilgal and wait seven days until Samuel comes to offer sacrifices and tell him what to do.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted first/second-person discourse introduced by a speech verb"
+},
+"setting": "outskirts of the city",
+"links": [
+{
+"ref": "1Sam.13.8",
+"type": "back_reference",
+"note": "שִׁבְעַת יָמִים ... לַמּוֹעֵד אֲשֶׁר שְׁמוּאֵל at Gilgal",
+"to": [
+"1Sam.13.8a"
+]
+}
+],
+"divergence": "Ketiv תבאינה / qere תָבֹאנָה (10:7). Unverified.",
+"keyTerms": [
+{
+"lemma": "יָחַל",
+"gloss": "wait"
+},
+{
+"lemma": "גִּלְגָּל",
+"gloss": "Gilgal"
+}
+]
+},
+{
+"id": "1Sam.10.9a",
+"ref": "1Sam.10.9",
+"end": "1Sam.10.13",
+"heb": "וַיַּהֲפָךְ־לוֹ אֱלֹהִים לֵב אַחֵר וַיָּבֹאוּ כָּל־הָאֹתוֹת הָאֵלֶּה בַּיּוֹם הַהוּא … וַתִּצְלַח עָלָיו רוּחַ אֱלֹהִים וַיִּתְנַבֵּא בְּתוֹכָם … עַל־כֵּן הָיְתָה לְמָשָׁל הֲגַם שָׁאוּל בַּנְּבִאִים",
+"gloss": "and God turned for him another heart, and all these signs came on that day ... and the spirit of God rushed upon him and he prophesied among them ... therefore it became a proverb: Is Saul also among the prophets?",
+"claim": "The narrator states that God gave Saul another heart and all the signs came that day; the spirit of God rushed on him and he prophesied among the prophets, so that those who knew him asked what had happened to the son of Kish, giving rise to the proverb 'Is Saul also among the prophets?'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "narrative with aetiology of a saying",
+"criterion": "wayyiqtol chain closed by עַל־כֵּן הָיְתָה לְמָשָׁל"
+},
+"setting": "Gibeah (of God)",
+"links": [
+{
+"ref": "1Sam.10.6",
+"type": "fulfillment",
+"note": "וְצָלְחָה עָלֶיךָ רוּחַ יְהוָה וְהִתְנַבִּיתָ → וַתִּצְלַח עָלָיו רוּחַ אֱלֹהִים וַיִּתְנַבֵּא",
+"to": [
+"1Sam.10.2a"
+]
+},
+{
+"ref": "1Sam.19.24",
+"type": "repetition",
+"note": "עַל־כֵּן יֹאמְרוּ הֲגַם שָׁאוּל בַּנְּבִיאִם",
+"to": [
+"1Sam.19.22a"
+]
+}
+],
+"ambiguity": "'And who is their father?' (10:12) is left unexplained; its point is not stated.",
+"keyTerms": [
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "מָשָׁל",
+"gloss": "proverb"
+}
+]
+},
+{
+"id": "1Sam.10.14a",
+"ref": "1Sam.10.14",
+"end": "1Sam.10.16",
+"heb": "הַגֵּד הִגִּיד לָנוּ כִּי נִמְצְאוּ הָאֲתֹנוֹת וְאֶת־דְּבַר הַמְּלוּכָה לֹא־הִגִּיד לוֹ אֲשֶׁר אָמַר שְׁמוּאֵל",
+"gloss": "He surely told us that the donkeys were found; but the matter of the kingship he did not tell him, which Samuel had said",
+"claim": "Saul's uncle asks where they went and what Samuel said; Saul says only that Samuel told them the donkeys were found, and the narrator states that he did not tell him the matter of the kingship.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "after Saul's return, at the high place / home",
+"keyTerms": [
+{
+"lemma": "מְלוּכָה",
+"gloss": "kingship"
+},
+{
+"lemma": "דּוֹד",
+"gloss": "uncle"
+}
+]
+},
+{
+"id": "1Sam.10.17a",
+"ref": "1Sam.10.17",
+"end": "1Sam.10.19",
+"heb": "כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָנֹכִי הֶעֱלֵיתִי אֶת־יִשְׂרָאֵל מִמִּצְרָיִם וָאַצִּיל אֶתְכֶם מִיַּד מִצְרַיִם … וְאַתֶּם הַיּוֹם מְאַסְתֶּם אֶת־אֱלֹהֵיכֶם אֲשֶׁר־הוּא מוֹשִׁיעַ לָכֶם מִכָּל־רָעוֹתֵיכֶם וְצָרֹתֵיכֶם",
+"gloss": "Thus says YHWH the God of Israel: I brought Israel up from Egypt and delivered you from the hand of Egypt ... and you today have rejected your God, who is a saviour to you from all your calamities and distresses",
+"claim": "YHWH, through Samuel at Mizpah, declares that he brought Israel up from Egypt and delivered them from all oppressing kingdoms, yet today they have rejected their God who saves them by demanding a king; he commands them to present themselves by tribes and thousands.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Samuel"
+},
+"addressee": "the sons of Israel assembled at Mizpah",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the people",
+"ref": "1Sam.10.19",
+"note": "מְאַסְתֶּם אֶת־אֱלֹהֵיכֶם"
+}
+],
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH / ne'um YHWH with divine first person"
+},
+"setting": "Mizpah, assembly summoned by Samuel",
+"links": [
+{
+"ref": "1Sam.8.7",
+"type": "repetition",
+"note": "מָאַס: כִּי־אֹתִי מָאֲסוּ / מְאַסְתֶּם אֶת־אֱלֹהֵיכֶם",
+"to": [
+"1Sam.8.7a"
+]
+}
+],
+"divergence": "MT וַתֹּאמְרוּ לוֹ כִּי ('you said to him, for/but'); many manuscripts and versions read לֹא ('No, but'). Unverified.",
+"keyTerms": [
+{
+"lemma": "עָלָה",
+"gloss": "bring up"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+},
+{
+"lemma": "מָאַס",
+"gloss": "reject"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.10.17a -> 1Sam.8.7: מְאַסְתֶּם אֶת־אֱלֹהֵיכֶם"
+]
+},
+{
+"id": "1Sam.10.20a",
+"ref": "1Sam.10.20",
+"end": "1Sam.10.24",
+"heb": "וַיִּלָּכֵד שֵׁבֶט בִּנְיָמִן … וַיִּלָּכֵד שָׁאוּל בֶּן־קִישׁ וַיְבַקְשֻׁהוּ וְלֹא נִמְצָא … הִנֵּה־הוּא נֶחְבָּא אֶל־הַכֵּלִים … הַרְּאִיתֶם אֲשֶׁר בָּחַר־בּוֹ יְהוָה כִּי אֵין כָּמֹהוּ בְּכָל־הָעָם וַיָּרִעוּ כָל־הָעָם וַיֹּאמְרוּ יְחִי הַמֶּלֶךְ",
+"gloss": "and the tribe of Benjamin was taken ... and Saul son of Kish was taken, and they sought him and he was not found ... Behold, he is hidden among the baggage ... Do you see him whom YHWH has chosen, that there is none like him among all the people? And all the people shouted and said: Let the king live!",
+"claim": "The narrator states that by lot Benjamin, the Matrite clan and Saul son of Kish were taken; Saul could not be found until YHWH answered that he was hiding among the baggage; brought out he stood taller than all, Samuel declared none was like the one YHWH chose, and the people shouted 'Long live the king!'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Samuel",
+"of": "Saul",
+"ref": "1Sam.10.24",
+"note": "אֲשֶׁר בָּחַר־בּוֹ יְהוָה כִּי אֵין כָּמֹהוּ בְּכָל־הָעָם"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Mizpah assembly",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי אֵין כָּמֹהוּ בְּכָל־הָעָם",
+"note": "Samuel declares none among the people is like Saul"
+},
+"links": [
+{
+"ref": "1Sam.9.2",
+"type": "repetition",
+"note": "מִשִּׁכְמוֹ וָמַעְלָה ... מִכָּל־הָעָם",
+"to": [
+"1Sam.9.1a"
+]
+},
+{
+"ref": "Josh.7.16",
+"type": "formula",
+"note": "selection by lot וַיִּלָּכֵד שֵׁבֶט",
+"to": [
+"Josh.7.16a"
+]
+}
+],
+"divergence": "Ketiv למשפחתו / qere לְמִשְׁפְּחֹתָיו; LXX adds that the Matrite clan was brought man by man. Unverified.",
+"keyTerms": [
+{
+"lemma": "לָכַד",
+"gloss": "be taken (by lot)"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "חָבָא",
+"gloss": "hide"
+},
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+}
+]
+},
+{
+"id": "1Sam.10.25a",
+"ref": "1Sam.10.25",
+"end": "1Sam.10.25",
+"heb": "וַיְדַבֵּר שְׁמוּאֵל אֶל־הָעָם אֵת מִשְׁפַּט הַמְּלֻכָה וַיִּכְתֹּב בַּסֵּפֶר וַיַּנַּח לִפְנֵי יְהוָה",
+"gloss": "And Samuel spoke to the people the custom of the kingship and wrote it in the book and laid it before YHWH",
+"claim": "The narrator states that Samuel told the people the rule of the kingship, wrote it in a book and deposited it before YHWH, then sent the people home.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Mizpah",
+"links": [
+{
+"ref": "Deut.17.18",
+"type": "callback",
+"note": "writing the law of the king in a book (וְכָתַב לוֹ ... עַל־סֵפֶר)",
+"to": [
+"Deut.17.18a"
+]
+},
+{
+"ref": "1Sam.8.9",
+"type": "repetition",
+"note": "מִשְׁפַּט הַמֶּלֶךְ / מִשְׁפַּט הַמְּלֻכָה",
+"to": [
+"1Sam.8.7a"
+]
+}
+],
+"ambiguity": "Whether מִשְׁפַּט הַמְּלֻכָה is the same as מִשְׁפַּט הַמֶּלֶךְ of 8:11-17 is not stated.",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book, scroll"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "rule, custom"
+},
+{
+"lemma": "מְלוּכָה",
+"gloss": "kingship"
+}
+]
+},
+{
+"id": "1Sam.10.26a",
+"ref": "1Sam.10.26",
+"end": "1Sam.10.27",
+"heb": "וַיֵּלְכוּ עִמּוֹ הַחַיִל אֲשֶׁר־נָגַע אֱלֹהִים בְּלִבָּם וּבְנֵי בְלִיַּעַל אָמְרוּ מַה־יֹּשִׁעֵנוּ זֶה וַיִּבְזֻהוּ וְלֹא־הֵבִיאוּ לוֹ מִנְחָה וַיְהִי כְּמַחֲרִישׁ",
+"gloss": "and there went with him the valiant men whose hearts God had touched; and sons of worthlessness said: How will this one save us? And they despised him and did not bring him a gift; and he was as one keeping silent",
+"claim": "The narrator states that Saul went home to Gibeah with valiant men whose hearts God had touched, while worthless men asked how he could save them, despised him and brought no gift, and Saul kept silent.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the opponents of Saul",
+"ref": "1Sam.10.27",
+"note": "בְּנֵי בְלִיַּעַל"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gibeah",
+"divergence": "MT וַיְהִי כְּמַחֲרִישׁ; LXX and 4QSam(a) read 'about a month later' (כמחדש), and 4QSam(a) adds a paragraph on Nahash gouging out right eyes of Gadites and Reubenites. Unverified.",
+"flag": {
+"reason": "The end of 10:27 is read either as 'he kept silent' (MT) or 'after about a month' (LXX/4QSam(a)), which joins it to 11:1."
+},
+"keyTerms": [
+{
+"lemma": "נָגַע",
+"gloss": "touch"
+},
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "בָּזָה",
+"gloss": "despise"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "gift, tribute"
+}
+]
+},
+{
+"id": "1Sam.11.1a",
+"ref": "1Sam.11.1",
+"end": "1Sam.11.3",
+"heb": "כְּרָת־לָנוּ בְרִית וְנַעַבְדֶךָּ … בְּזֹאת אֶכְרֹת לָכֶם בִּנְקוֹר לָכֶם כָּל־עֵין יָמִין וְשַׂמְתִּיהָ חֶרְפָּה עַל־כָּל־יִשְׂרָאֵל … וְאִם־אֵין מוֹשִׁיעַ אֹתָנוּ וְיָצָאנוּ אֵלֶיךָ",
+"gloss": "Make a covenant with us and we will serve you ... On this condition I will make it with you: by gouging out for you every right eye, and I will make it a disgrace upon all Israel ... and if there is no one saving us, we will come out to you",
+"claim": "The narrator states that Nahash the Ammonite besieged Jabesh-gilead; its men offered to serve him by treaty, Nahash demanded every right eye as a disgrace on all Israel, and the elders asked seven days' respite to seek a deliverer in Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Jabesh-gilead under siege",
+"metaCandidate": "Ammonite kingdom (Amman citadel inscriptions); vassal treaty practice in ANE; Jabesh-gilead (Tell el-Maqlub?)",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant, treaty"
+},
+{
+"lemma": "נָקַר",
+"gloss": "gouge out"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "disgrace"
+},
+{
+"lemma": "מוֹשִׁיעַ",
+"gloss": "saviour"
+}
+]
+},
+{
+"id": "1Sam.11.4a",
+"ref": "1Sam.11.4",
+"end": "1Sam.11.8",
+"heb": "וַתִּצְלַח רוּחַ־אֱלֹהִים עַל־שָׁאוּל … וַיִּקַּח צֶמֶד בָּקָר וַיְנַתְּחֵהוּ וַיְשַׁלַּח בְּכָל־גְּבוּל יִשְׂרָאֵל … אֲשֶׁר אֵינֶנּוּ יֹצֵא אַחֲרֵי שָׁאוּל וְאַחַר שְׁמוּאֵל כֹּה יֵעָשֶׂה לִבְקָרוֹ וַיִּפֹּל פַּחַד־יְהוָה עַל־הָעָם וַיֵּצְאוּ כְּאִישׁ אֶחָד",
+"gloss": "and the spirit of God rushed upon Saul ... and he took a yoke of oxen and cut them in pieces and sent them through all the territory of Israel ... whoever does not go out after Saul and after Samuel, thus shall be done to his oxen; and the dread of YHWH fell on the people and they came out as one man",
+"claim": "The narrator states that when messengers reported at Gibeah and the people wept, the spirit of God rushed on Saul coming from the field; in anger he cut up a yoke of oxen and sent the pieces through Israel with a threat, the dread of YHWH fell on the people, and he mustered at Bezek 300,000 of Israel and 30,000 of Judah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Gibeah of Saul; Bezek",
+"links": [
+{
+"ref": "Judg.19.29",
+"type": "callback",
+"note": "cutting in pieces and sending through all the territory of Israel (וַיְנַתְּחֶהָ ... וַיְשַׁלְּחֶהָ בְּכֹל גְּבוּל יִשְׂרָאֵל)",
+"to": [
+"Judg.19.29a"
+]
+},
+{
+"ref": "1Sam.10.10",
+"type": "repetition",
+"note": "וַתִּצְלַח עָלָיו רוּחַ אֱלֹהִים",
+"to": [
+"1Sam.10.9a"
+]
+}
+],
+"divergence": "Ketiv בשמעו / qere כְּשָׁמְעוֹ; LXX numbers 600,000 and 70,000 for 11:8. Unverified.",
+"metaCandidate": "Bezek (Khirbet Ibziq)",
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "נָתַח",
+"gloss": "cut in pieces"
+},
+{
+"lemma": "פַּחַד",
+"gloss": "dread"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "muster"
+}
+]
+},
+{
+"id": "1Sam.11.9a",
+"ref": "1Sam.11.9",
+"end": "1Sam.11.11",
+"heb": "מָחָר תִּהְיֶה־לָכֶם תְּשׁוּעָה בחם הַשָּׁמֶשׁ … וַיָּשֶׂם שָׁאוּל אֶת־הָעָם שְׁלֹשָׁה רָאשִׁים … וַיַּכּוּ אֶת־עַמּוֹן עַד־חֹם הַיּוֹם",
+"gloss": "Tomorrow you will have deliverance when the sun is hot ... and Saul set the people in three companies ... and they struck Ammon until the heat of the day",
+"claim": "The messengers promise Jabesh deliverance the next day by midday; the men of Jabesh tell the Ammonites they will come out to them; Saul divides the people into three companies, attacks in the morning watch and strikes Ammon until midday, scattering the survivors.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "Jabesh-gilead and the Ammonite camp",
+"divergence": "Ketiv בחם / qere כְּחֹם. Unverified.",
+"ambiguity": "'We will come out to you' (11:10) is addressed to the Ammonites in a form ambiguous between surrender and attack.",
+"keyTerms": [
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "deliverance"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "company"
+},
+{
+"lemma": "אַשְׁמֹרֶת",
+"gloss": "watch"
+}
+]
+},
+{
+"id": "1Sam.11.12a",
+"ref": "1Sam.11.12",
+"end": "1Sam.11.15",
+"heb": "לֹא־יוּמַת אִישׁ בַּיּוֹם הַזֶּה כִּי הַיּוֹם עָשָׂה־יְהוָה תְּשׁוּעָה בְּיִשְׂרָאֵל … לְכוּ וְנֵלְכָה הַגִּלְגָּל וּנְחַדֵּשׁ שָׁם הַמְּלוּכָה … וַיַּמְלִכוּ שָׁם אֶת־שָׁאוּל לִפְנֵי יְהוָה בַּגִּלְגָּל",
+"gloss": "No man shall be put to death this day, for today YHWH has wrought deliverance in Israel ... Come and let us go to Gilgal and renew the kingship there ... and they made Saul king there before YHWH in Gilgal",
+"claim": "The people ask Samuel to hand over those who opposed Saul's kingship to be killed; Saul refuses because YHWH has given deliverance in Israel that day; Samuel calls for renewing the kingship at Gilgal, where all the people made Saul king before YHWH, offered peace offerings and rejoiced greatly.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech introduced by wayyomer/wattomer"
+},
+"setting": "after the victory; Gilgal",
+"links": [
+{
+"ref": "1Sam.10.27",
+"type": "back_reference",
+"note": "מִי הָאֹמֵר שָׁאוּל יִמְלֹךְ עָלֵינוּ answers מַה־יֹּשִׁעֵנוּ זֶה",
+"to": [
+"1Sam.10.26a"
+]
+}
+],
+"divergence": "MT 'they made Saul king'; LXX 'Samuel anointed Saul there as king'. Unverified.",
+"keyTerms": [
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "deliverance"
+},
+{
+"lemma": "חִדֵּשׁ",
+"gloss": "renew"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "make king"
+},
+{
+"lemma": "שְׁלָמִים",
+"gloss": "peace offerings"
+}
+]
+}
+]

@@ -1,0 +1,913 @@
+{
+ "book": "Wis",
+ "name": "Wisdom of Solomon",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Wis 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Wisdom+1%3A1&version=NRSVUE",
+   "states": "'Love righteousness, ye that be judges of the earth' (NRSVUE: 'rulers of the earth').",
+   "bearing": "Names the literary addressees: rulers of the earth."
+  },
+  {
+   "ref": "Wis 6:1-11, 6:21",
+   "link": "https://www.biblegateway.com/passage/?search=Wisdom+6%3A1&version=NRSVUE",
+   "states": "'Hear therefore, O ye kings, and understand ... Unto you therefore, O kings, do I speak, that ye may learn wisdom' (6:1, 6:9).",
+   "bearing": "Restates the addressees as kings and judges and states the purpose: that they learn wisdom."
+  },
+  {
+   "ref": "Wis 7:1-7",
+   "link": "https://www.biblegateway.com/passage/?search=Wisdom+7%3A1&version=NRSVUE",
+   "states": "The speaker: 'I myself also am a mortal man, like to all'; he prayed and wisdom was given (7:7).",
+   "bearing": "First-person speaker who prays for wisdom, recalling Solomon's prayer (1 Kgs 3), without naming Solomon."
+  },
+  {
+   "ref": "Wis 8:21-9:18",
+   "link": "https://www.biblegateway.com/passage/?search=Wisdom+9%3A7&version=NRSVUE",
+   "states": "'Thou hast chosen me to be a king of thy people ... Thou hast commanded me to build a temple upon thy holy mount' (9:7-8); 'then shall my works be acceptable, and so shall I judge thy people righteously, and be worthy to sit in my father's seat' (9:12).",
+   "bearing": "The speaker presents himself as the king, son of a king, who built the temple: a Solomonic voice. The name Solomon does not occur in the book."
+  },
+  {
+   "ref": "Wis 10:1-19:22",
+   "link": "https://www.biblegateway.com/passage/?search=Wisdom+10%3A1&version=NRSVUE",
+   "states": "Review of wisdom's and God's acts from the first man to the Exodus, naming no persons.",
+   "bearing": "The book's use of Genesis-Exodus; no setting date."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1 Kgs 3:5-14; 2 Chr 1:7-12",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+3%3A5&version=NASB",
+   "states": "Solomon asks God for wisdom to judge the people and receives it.",
+   "bearing": "The canonical account that Wis 7:7 and ch. 9 echo; it says nothing about Solomon writing the Wisdom of Solomon."
+  },
+  {
+   "ref": "1 Kgs 4:29-34 (MT 5:9-14)",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A29-34&version=NASB",
+   "states": "Solomon spoke 3,000 proverbs and 1,005 songs.",
+   "bearing": "Canonical testimony to Solomon as author of proverbs and songs generally; does not name this book."
+  },
+  {
+   "ref": "Sir 47:12-17",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+47%3A14&version=NRSVUE",
+   "states": "Ben Sira praises Solomon's wisdom, songs, proverbs, parables and interpretations.",
+   "bearing": "Deuterocanonical testimony to Solomon's reputation; does not name this book."
+  },
+  {
+   "ref": "(New Testament)",
+   "link": null,
+   "states": "No New Testament book cites Wisdom by name. Verbal and thematic parallels (e.g. Rom 1:18-32 with Wis 13-14; Heb 1:3 with Wis 7:26) are proposed in scholarship.",
+   "bearing": "Proposed parallels are inference, not citation; they must be argued in Pass 2 before any cross-reference is established."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether the Wisdom of Solomon falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment, lines 69-70",
+   "tier": 4,
+   "date": "date debated: late 2nd century (traditional) or 4th century (proposed)",
+   "states": "'... and [the book of] Wisdom, written by the friends of Solomon in his honour' (Metzger's translation, following Lietzmann's amended text). The fragment lists it among New Testament-era writings received by the church.",
+   "direct_or_inference": "Direct (as to the fragment's claim); the reading of the Latin is debated (see unresolved)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Discussion of the Wisdom entry in the Muratorian Fragment",
+   "tier": 6,
+   "date": "modern",
+   "states": "Blog discussion of the Wisdom line in the Fragment, found by search (content not opened).",
+   "direct_or_inference": "-",
+   "link": "https://jdavidstark.com/wisdom-in-the-muratorian-fragment/",
+   "verified": "fetched; blog post by J. David Stark, 4 March 2009"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170, quoted c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Whether 'Wisdom also' is a second title of Proverbs (the editor's gloss) or the Wisdom of Solomon is not stated by Melito.",
+   "direct_or_inference": "Direct as to the wording; its reference (Proverbs or this book) is Inference",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). The Wisdom of Solomon is not named among the twenty-two.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391-392 (date not verified; post-AD 300 reception)",
+   "states": "Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not in the canon.' He adds: 'I have found the First Book of the Maccabees (is) Hebrew, the Second is Greek, which may also be proven by their styles.' Bearing: Jerome places 'Wisdom, which is commonly ascribed to Solomon' outside the canon.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, as reported by Eusebius, Ecclesiastical History 5.26",
+   "tier": 4,
+   "date": "c. AD 180 (Irenaeus); Eusebius c. AD 325",
+   "states": "Reported by the auditor: Eusebius says Irenaeus, in a lost book, quoted 'the so-called Wisdom of Solomon'. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/142",
+   "verified": "fetched; NPNF translation of Eusebius, HE 5.26, at the BKV (Fribourg) library",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Origen, De Principiis 4.1.33 in the ANF numbering (the passage the entry cites as 4.4.6)",
+   "tier": 4,
+   "date": "c. AD 220-230",
+   "states": "Reported by the auditor to cite 'the Wisdom which is called of Solomon' while noting it is not esteemed authoritative by all. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/works/cpg-1482-1/versions/origen-de-principiis/divisions/292",
+   "verified": "fetched; ANF translation on the Bibliothek der Kirchenväter site (Fribourg)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Clement of Alexandria (passages not identified)",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to quote the book frequently. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://intertextual.bible/p/1485",
+   "verified": "fetched; reference page (Texts in Conversation) pairing Wisdom 11:24 with Clement, Paedagogus 1.8, with a cited note from W. Berwick's 1957 dissertation",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Jerome, preface to the books of Solomon (Proverbs, Ecclesiastes, Song of Songs)",
+   "tier": 5,
+   "date": "c. AD 398 (post-AD 300 reception; date not verified)",
+   "states": "Jerome says the book 'was never among the Hebrews', that its style 'reeks of Greek eloquence', and that 'some of the ancient scribes affirm this one is of Philo Judaeus'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Composed in Greek in Alexandria by a Hellenistic Jew writing in Solomon's persona; dated by Winston to the reign of Gaius Caligula (AD 37-41).",
+   "holders": "D. Winston, The Wisdom of Solomon (Anchor Bible 43, 1979)",
+   "basis": "Greek rhetorical style and philosophical vocabulary; Egyptian focus of chs. 11-19; possible allusions to Roman-period conditions (e.g. ruler cult at a distance, 14:16-20); vocabulary first attested in the early Roman period.",
+   "tier": 6,
+   "link": "https://search.worldcat.org/title/4835387",
+   "verified": "fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page"
+  },
+  {
+   "position": "Range of scholarly dating from c. 220 BC to c. AD 100 (deSilva), with deSilva favouring the early period of Roman rule in Egypt (early Principate); pseudonymous Solomonic attribution.",
+   "holders": "deSilva, Introducing the Apocrypha (2002; not opened; the range as stated is the analyst's prior knowledge, unverified)",
+   "basis": "As above; relation to Philo; absence of any Hebrew text.",
+   "tier": 6,
+   "link": "https://earlyjewishwritings.com/wisdom.html",
+   "verified": "fetched; reference page quoting deSilva, Introducing the Apocrypha, pp. 132-133"
+  },
+  {
+   "position": "Solomonic authorship (traditional).",
+   "holders": "Ecclesiastical writers of the first centuries, who commonly assumed it (per F. Gigot, Catholic Encyclopedia, 1912, who notes the view was never unanimous and himself rejects it); no individual Father is named in that source",
+   "basis": "The first-person royal voice of Wis 7-9.",
+   "tier": 6,
+   "link": "https://www.newadvent.org/cathen/15666a.htm",
+   "verified": "fetched; reference article (F. Gigot, 'Book of Wisdom', Catholic Encyclopedia, 1912)"
+  }
+ ],
+ "conflicts": [
+  "The text's speaker presents himself as the king who built the temple (Wis 9:7-8), i.e. Solomon; the Muratorian Fragment (lines 69-70) says the book was 'written by the friends of Solomon in his honour'; scholarship regards it as a Greek composition centuries after Solomon. All three recorded.",
+  "Jerome's Prologus Galeatus (fetched) places 'Wisdom, which is commonly ascribed to Solomon' outside the canon; the Council of Carthage (397) appears to include it among the 'five books of Solomon' (by the page's footnote). Recorded without harmonizing.",
+  "Athanasius (367) places Wisdom among books read but not in the canon; Carthage (397) appears to include it in the 'five books of Solomon' (by the page's footnote, citing Augustine)."
+ ],
+ "author": {
+  "summary": "Not named. The speaker adopts Solomon's royal voice (Wis 7-9) without naming him; Muratorian Fragment: 'friends of Solomon in his honour'.",
+  "detail": "The name Solomon does not occur in the book. Chapters 7-9 speak as the king chosen to judge God's people and to build the temple (9:7-8, 12), which in the canon is Solomon (1 Kgs 3; 5-8). The Muratorian Fragment (lines 69-70, date debated) attributes the book to 'friends of Solomon' writing in his honour. Mainstream scholarship regards the author as an Alexandrian Jew writing in Greek in Solomon's persona (Winston and others; prior knowledge, to be verified). Jerome's reported remarks on a Greek style and a Philonic attribution remain to be verified."
+ },
+ "composition_date": {
+  "summary": "Text's voice: Solomon (10th c. BC). Scholarship: c. 220 BC to AD 50; Winston AD 37-41.",
+  "detail": "No date is stated. The Solomonic voice implies the tenth century BC on the conventional chronology. Scholarship ranges from c. 220 BC to c. AD 50, with Winston proposing the reign of Gaius (AD 37-41) (prior knowledge, unverified). The Muratorian Fragment gives no date. No manuscript earlier than the fourth-century Greek uncials was identified in Pass 1."
+ },
+ "original_audience": {
+  "summary": "Literary addressees: the rulers and kings of the earth (1:1; 6:1, 9, 21). Actual first readers: not named; scholarship infers Greek-speaking Jews, probably in Alexandria.",
+  "detail": "The text addresses 'judges' or 'rulers of the earth' (1:1) and 'kings' (6:1, 6:9, 6:21). Whether these were the intended readers or a literary convention is not stated. The Egyptian focus of chs. 11-19 and the Greek composition lead scholarship to infer a Jewish community in Egypt (inference, modern critical scholarship).",
+  "basis": "direct for literary addressees (Wis 1:1; 6:1, 9); inference for actual readers"
+ },
+ "purpose_then": {
+  "summary": "Self-stated: that rulers 'may learn wisdom, and not fall away' (6:9); to tell 'what wisdom is, and how she came up' (6:22).",
+  "detail": "The book states that it speaks to kings so that they may learn wisdom (6:9) and that it will declare what wisdom is without hiding mysteries (6:22). It contrasts the fate of the righteous and the ungodly (chs. 1-5), commends the pursuit of wisdom through the king's example (chs. 6-9), and reviews history to show God's care for his people and the folly of idolatry (chs. 10-19)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites Wisdom by name.",
+  "detail": "No canonical book names or cites the Wisdom of Solomon. The book itself depends on the canonical portrait of Solomon (1 Kgs 3; 2 Chr 1) and on Genesis-Exodus (Wis 10-19). Proposed New Testament parallels (Rom 1; Heb 1:3) are scholarly inferences and are not treated here as canonical use. Later placement is attested by reception: the Muratorian Fragment's list, Athanasius' books to be read, and Carthage's five books of Solomon."
+ },
+ "certainty": [
+  {
+   "claim": "The book speaks in the voice of the king who built the temple (Solomon) without naming him.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Composed in Greek.",
+   "tiers": "early versions and Jewish tradition, modern critical scholarship",
+   "direct_or_inference": "Inference (no Semitic text known; style)",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Date c. 220 BC to AD 50.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Muratorian Fragment attributes it to friends of Solomon.",
+   "tiers": "early Christian writers to c. AD 300",
+   "direct_or_inference": "Direct (text and its emendation debated)",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Author identity.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Fetch and verify Jerome's preface to the books of Solomon (Greek style; attribution to Philo).",
+  "The Muratorian line: the Latin 'ab amicis' and the proposed emendation (a Greek original reading 'by Philo') need verification from a critical source.",
+  "Verify Winston's dating and the range attributed to scholarship.",
+  "Assess, with argument, the proposed New Testament parallels (Rom 1:18-32; Heb 1:3) before recording any cross-reference.",
+  "Date of the Muratorian Fragment itself (late 2nd vs 4th century) bears on the tier assignment.",
+  "Verify Irenaeus via Eusebius EH 5.26, Origen De Principiis 4.4.6, Clement of Alexandria's citations and Jerome's preface to the books of Solomon (all reported by the auditor, not fetched)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -970,
+   "to": -931,
+   "basis": "The setting the text names is the reign of the king who built the temple (Wis 9:7-8); years from the conventional chronology of Solomon. Chapters 10-19 review earlier history (Adam to the Exodus) but are not the book's setting.",
+   "positions": [
+    {
+     "label": "Solomonic voice (Wis 9:7-8; 1 Kgs 6)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": -970,
+   "to": 50,
+   "basis": "Envelope of the text's self-presentation and scholarly dating; neither privileged.",
+   "positions": [
+    {
+     "label": "text's self-presentation: Solomon (Wis 9:7-8)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture"
+    },
+    {
+     "label": "scholarly range (deSilva, Introducing the Apocrypha; analyst's prior knowledge, unverified)",
+     "from": -220,
+     "to": 50,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Winston: reign of Gaius Caligula",
+     "from": 37,
+     "to": 41,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -970,
+   "to": 50,
+   "basis": "No first reception is stated. Positions: literary addressees in the Solomonic frame; actual readers by scholarly inference.",
+   "positions": [
+    {
+     "label": "literary addressees: rulers of the earth in the Solomonic frame (Wis 1:1; 6:1)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Greek-speaking Jews in Egypt (inference)",
+     "from": -220,
+     "to": 50,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named; Solomonic royal voice (Wis 7-9); Muratorian Fragment: friends of Solomon in his honour",
+  "certainty": "Author unknown; Greek composition c. 220 BC-AD 50 by inference",
+  "basis": "Wis 9:7-8 (the king who built the temple) without naming Solomon; Muratorian Fragment 69-70 (friends of Solomon); not in Origen's 22; Melito's 'Wisdom also' (Proverbs?); Jerome: not in the canon; Athanasius FL 39 (to be read); Carthage 397 ('five books of Solomon'); Winston: Alexandria, AD 37-41. Jerome's Solomon preface and NT parallels to be verified.",
+  "audience": "Literary: rulers and kings of the earth (1:1; 6:1, 9); actual first readers not named (Greek-speaking Jews in Egypt by inference)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether the Wisdom of Solomon falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment, lines 69-70 (date debated: late 2nd century (traditional) or 4th century (proposed)). Source type: early Christian writers to c. AD 300. '... and [the book of] Wisdom, written by the friends of Solomon in his honour' (Metzger's translation, following Lietzmann's amended text). The fragment lists it among New Testament-era writings received by the church. Evidence: Direct (as to the fragment's claim); the reading of the Latin is debated (see unresolved).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Discussion of the Wisdom entry in the Muratorian Fragment (modern). Source type: modern critical scholarship. Blog discussion of the Wisdom line in the Fragment, found by search (content not opened). Evidence: -.",
+    "link": "https://jdavidstark.com/wisdom-in-the-muratorian-fragment/",
+    "verified": "fetched; blog post by J. David Stark, 4 March 2009"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the wording; its reference (Proverbs or this book) is Inference.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Irenaeus, as reported by Eusebius, Ecclesiastical History 5.26 (c. AD 180 (Irenaeus); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Reported by the auditor: Eusebius says Irenaeus, in a lost book, quoted 'the so-called Wisdom of Solomon'. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/142",
+    "verified": "fetched; NPNF translation of Eusebius, HE 5.26, at the BKV (Fribourg) library"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Origen, De Principiis 4.1.33 in the ANF numbering (the passage the entry cites as 4.4.6) (c. AD 220-230). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite 'the Wisdom which is called of Solomon' while noting it is not esteemed authoritative by all. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-1482-1/versions/origen-de-principiis/divisions/292",
+    "verified": "fetched; ANF translation on the Bibliothek der Kirchenväter site (Fribourg)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Clement of Alexandria (passages not identified) (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote the book frequently. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1485",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Wisdom 11:24 with Clement, Paedagogus 1.8, with a cited note from W. Berwick's 1957 dissertation"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Jerome, preface to the books of Solomon (Proverbs, Ecclesiastes, Song of Songs) (c. AD 398 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome says the book 'was never among the Hebrews', that its style 'reeks of Greek eloquence', and that 'some of the ancient scribes affirm this one is of Philo Judaeus'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek in Alexandria by a Hellenistic Jew writing in Solomon's persona; dated by Winston to the reign of Gaius Caligula (AD 37-41). Held by: D. Winston, The Wisdom of Solomon (Anchor Bible 43, 1979). Basis: Greek rhetorical style and philosophical vocabulary; Egyptian focus of chs. 11-19; possible allusions to Roman-period conditions (e.g. ruler cult at a distance, 14:16-20); vocabulary first attested …",
+    "link": "https://search.worldcat.org/title/4835387",
+    "verified": "fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Range of scholarly dating from c. 220 BC to c. AD 100 (deSilva), with deSilva favouring the early period of Roman rule in Egypt (early Principate); pseudonymous Solomonic attribution. Held by: deSilva, Introducing the Apocrypha (2002; not opened; the range as stated is the analyst's prior knowledge, unverified). Basis: As above; relation to Philo; absence of any Hebrew text.",
+    "link": "https://earlyjewishwritings.com/wisdom.html",
+    "verified": "fetched; reference page quoting deSilva, Introducing the Apocrypha, pp. 132-133"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Solomonic authorship (traditional). Held by: Ecclesiastical writers of the first centuries, who commonly assumed it (per F. Gigot, Catholic Encyclopedia, 1912, who notes the view was never …. Basis: The first-person royal voice of Wis 7-9.",
+    "link": "https://www.newadvent.org/cathen/15666a.htm",
+    "verified": "fetched; reference article (F. Gigot, 'Book of Wisdom', Catholic Encyclopedia, 1912)"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The book speaks in the voice of the king who built the temple (Solomon) without naming him.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Greek.: confidence Moderate; Inference (no Semitic text known; style); supported by early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date c. 220 BC to AD 50.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Muratorian Fragment attributes it to friends of Solomon.: confidence Moderate; Direct (text and its emendation debated); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: The setting the text names is the reign of the king who built the temple (Wis 9:7-8); years from the conventional chronology of Solomon. Chapters 10-19 review earlier history (Adam to the Exodus) but are not the book's setting. Positions: Solomonic voice (Wis 9:7-8; 1 Kgs 6) (970–931 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's self-presentation and scholarly dating; neither privileged. Positions: text's self-presentation: Solomon (Wis 9:7-8) (970–931 BC; scripture); scholarly range (deSilva, Introducing the Apocrypha; analyst's prior knowledge, unverified) (220 BC – AD 50; modern critical scholarship); Winston: reign of Gaius Caligula (AD 37–41; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Positions: literary addressees in the Solomonic frame; actual readers by scholarly inference. Positions: literary addressees: rulers of the earth in the Solomonic frame (Wis 1:1; 6:1) (970–931 BC; scripture); Greek-speaking Jews in Egypt (inference) (220 BC – AD 50; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for literary addressees (Wis 1:1; 6:1, 9); inference for actual readers",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 970–931 BC. Written: 970 BC – AD 50. First received: 970 BC – AD 50."
+ },
+ "sources": [
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, lines 69-70",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Discussion of the Wisdom entry in the Muratorian Fragment",
+   "link": "https://jdavidstark.com/wisdom-in-the-muratorian-fragment/",
+   "verified": "search"
+  },
+  {
+   "title": "Melito of Sardis' list (Eusebius, EH 4.26.13-14)",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "search"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "D. Winston, The Wisdom of Solomon (Anchor Bible 43, 1979)",
+   "link": "https://search.worldcat.org/title/4835387",
+   "verified": "fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification in this pass; auditor finding 1 (major)",
+   "field": "witnesses[3]",
+   "change": "Melito's list opened at NPNF (EH 4.26): reads 'the Proverbs of Solomon, Wisdom also', glossed by the editor as a title of Proverbs; entry updated and the unresolved item removed.",
+   "reason": "Fetched in this pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses",
+   "change": "Added Origen's list (EH 6.25; absence) and Jerome's Prologus Galeatus (Wisdom not in the canon), both fetched; added Irenaeus via EH 5.26, Origen De Principiis 4.4.6, Clement of Alexandria and Jerome's preface to the books of Solomon as unverified entries.",
+   "reason": "Major pre-AD 300 witnesses were missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "scholarship[1].holders, link; sources",
+   "change": "Removed the malformed en.wikipedia.com link and Wikipedia as a holder; link set to null with a note; the timeline label no longer cites reference works.",
+   "reason": "Malformed host; Wikipedia is not a named scholar or standard reference work."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[1].link",
+   "change": "Link now covers 1 Kgs 4:29-34 (MT 5:9-14).",
+   "reason": "The link pointed to 4:32 only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "conflicts[1]",
+   "change": "Replaced the unverified Jerome-preface claim with a conflict between recorded witnesses (Prologus Galeatus vs Carthage); the preface to the books of Solomon is entered as an unverified witness and carried in unresolved.",
+   "reason": "Conflicts should stand between recorded witnesses."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (11 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[11].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_solomon.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Preface to the Books of Solomon, tertullian.org; already cited and fetched in the Eccl and Prov records). Ben Sira found 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'. Wisdom 'was never among the Hebrews'; its style 'reeks of Greek eloquence' (not 'smells of'); 'some of the ancient scribes affirm this one is of Philo Judaeus'. Wording corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; Winston's dating as stated is the analyst's prior knowledge\" -> \"fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page\"",
+   "reason": "Opened (WorldCat: D. Winston, The Wisdom of Solomon: A New Translation with Introduction and Commentary, Anchor Bible, Garden City: Doubleday, 1979). Confirms the work; the dating to Gaius Caligula remains the analyst's prior knowledge, as the record says."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6].verified",
+   "change": "\"search; record found by search; Winston's dating as stated is the analyst's prior knowledge\" -> \"fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page\"",
+   "reason": "Opened (WorldCat: D. Winston, The Wisdom of Solomon: A New Translation with Introduction and Commentary, Anchor Bible, Garden City: Doubleday, 1979). Confirms the work; the dating to Gaius Caligula remains the analyst's prior knowledge, as the record says."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"search\" -> \"fetched; blog post by J. David Stark, 4 March 2009\"",
+   "reason": "The post quotes the Fragment's line on Wisdom 'written by the friends of Solomon in his honour' (Latin 'sapientia ab amicis Salomonis in honorem ipsius scripta'), notes that it is usually taken as the Wisdom of Solomon, discusses B. F. Westcott's alternative reading, and concludes that another work may be meant though the usual identification remains reasonable; the 'states' field may now be updated from 'content not opened'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/142\"",
+   "reason": "Eusebius, HE 5.26, states that a volume of dissertations by Irenaeus mentions \"the so-called Wisdom of Solomon, making quotations from\" it, as the entry reports (the work is not called lost on the page)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; NPNF translation of Eusebius, HE 5.26, at the BKV (Fribourg) library\"",
+   "reason": "Eusebius, HE 5.26, states that a volume of dissertations by Irenaeus mentions \"the so-called Wisdom of Solomon, making quotations from\" it, as the entry reports (the work is not called lost on the page)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://bkv.unifr.ch/works/cpg-1482-1/versions/origen-de-principiis/divisions/292\"",
+   "reason": "Origen cites the Wisdom of Solomon, from outside the canonical Scriptures, and notes it is 'certainly not esteemed authoritative by all'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; ANF translation on the Bibliothek der Kirchenväter site (Fribourg)\"",
+   "reason": "Origen cites the Wisdom of Solomon, from outside the canonical Scriptures, and notes it is 'certainly not esteemed authoritative by all'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].witness",
+   "change": "\"Origen, De Principiis 4.4.6 (and elsewhere)\" -> \"Origen, De Principiis 4.1.33 in the ANF numbering (the passage the entry cites as 4.4.6)\"",
+   "reason": "The fetched page is headed Book IV, chapter I, section 33 in the ANF numbering; there Origen cites the book called the Wisdom of Solomon on God's making the world from shapeless matter, calling it 'a work which is certainly not esteemed authoritative by all'. The page does not itself give the 4.4.6 number."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://intertextual.bible/p/1485\"",
+   "reason": "The page pairs Wisdom 11:24 with Clement, Paedagogus 1.8 ('there is nothing which the Lord hates', an allusion rather than a formal quotation) and cites Berwick's 1957 dissertation that from Clement onward the Fathers continually used Wisdom and that Clement introduced it as 'the divine Wisdom says'; this supports Clement's use of the book in secondary terms, but no count of his citations is given and the passages remain to be identified individually."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"fetched; reference page (Texts in Conversation) pairing Wisdom 11:24 with Clement, Paedagogus 1.8, with a cited note from W. Berwick's 1957 dissertation\"",
+   "reason": "The page pairs Wisdom 11:24 with Clement, Paedagogus 1.8 ('there is nothing which the Lord hates', an allusion rather than a formal quotation) and cites Berwick's 1957 dissertation that from Clement onward the Fathers continually used Wisdom and that Clement introduced it as 'the divine Wisdom says'; this supports Clement's use of the book in secondary terms, but no count of his citations is given and the passages remain to be identified individually."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "null -> \"https://www.newadvent.org/cathen/15666a.htm\"",
+   "reason": "Gigot's article reports that early Christian writers commonly assumed Solomonic authorship on the strength of passages where the speaker is clearly King Solomon (ix. 7-8, 12; cf. vii. 1, 5; viii. 13-14), while concluding that the attribution is a literary fiction and that the Greek composition rules it out."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"none: no link found in Pass 1 (search budget exhausted); attribution from the analyst's prior knowledge, to be verified in Pass 2\" -> \"fetched; reference article (F. Gigot, 'Book of Wisdom', Catholic Encyclopedia, 1912)\"",
+   "reason": "Gigot's article reports that early Christian writers commonly assumed Solomonic authorship on the strength of passages where the speaker is clearly King Solomon (ix. 7-8, 12; cf. vii. 1, 5; viii. 13-14), while concluding that the attribution is a literary fiction and that the Greek composition rules it out."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Held in some early Christian citations and by some later traditional writers (holders not verified in Pass 1)\" -> \"Ecclesiastical writers of the first centuries, who commonly assumed it (per F. Gigot, Catholic Encyclopedia, 1912, who notes the view was never unanimous and himself rejects it); no individual Father is named in that source\"",
+   "reason": "The article says the Fathers of the first three centuries generally speak of 'the Wisdom of Solomon' and that 'ecclesiastical writers of the first centuries commonly assumed this authorship', though it 'never was unanimous'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "null -> \"https://earlyjewishwritings.com/wisdom.html\"",
+   "reason": "Early Jewish Writings quotes deSilva (pp. 132-133): the lower limit is set by use of the Greek Isaiah, Job and Proverbs (available by c. 200 BC), the upper by use in the New Testament, and the early Roman period is preferred; Harrington (Invitation to the Apocrypha, pp. 55-56) is also quoted for the second century BC to first century AD, first century BC most likely."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"none: the former link (en.wikipedia.com, a miscopied host) was removed; Wikipedia is not a named scholar or standard reference work; no link to deSilva found in this pass\" -> \"fetched; reference page quoting deSilva, Introducing the Apocrypha, pp. 132-133\"",
+   "reason": "Early Jewish Writings quotes deSilva (pp. 132-133): the lower limit is set by use of the Greek Isaiah, Job and Proverbs (available by c. 200 BC), the upper by use in the New Testament, and the early Roman period is preferred; Harrington (Invitation to the Apocrypha, pp. 55-56) is also quoted for the second century BC to first century AD, first century BC most likely."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].position",
+   "change": "\"Range of scholarly dating from c. 220 BC to c. AD 50, with most placing it in the first century BC or early first century AD; pseudonymous Solomonic attribution.\" -> \"Range of scholarly dating from c. 220 BC to c. AD 100 (deSilva), with deSilva favouring the early period of Roman rule in Egypt (early Principate); pseudonymous Solomonic attribution.\"",
+   "reason": "The quoted deSilva passage reads that Wisdom \"has been placed anywhere between 220 B.C.E. and 100 C.E.\" and judges \"a date within the early period of Roman domination of Egypt\" most likely; the upper bound is AD 100, not AD 50."
+  }
+ ],
+ "display": {
+  "author": "Not named. The speaker adopts Solomon's royal voice (Wis 7-9) without naming him; Muratorian Fragment: 'friends of Solomon in his honour'.",
+  "audience": "Literary addressees: the rulers and kings of the earth (1:1; 6:1, 9, 21). Actual first readers: not named; scholarship infers Greek-speaking Jews, probably in Alexandria.",
+  "purpose": "Self-stated: that rulers 'may learn wisdom, and not fall away' (6:9); to tell 'what wisdom is, and how she came up' (6:22).",
+  "function": "The canon gives no explicit indication; no canonical book cites Wisdom by name.",
+  "dates": "Events: 970–931 BC. Written: 970 BC – AD 50. First received: 970 BC – AD 50.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether the Wisdom of Solomon falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment, lines 69-70 (date debated: late 2nd century (traditional) or 4th century (proposed)). Source type: early Christian writers to c. AD 300. '... and [the book of] Wisdom, written by the friends of Solomon in his honour' (Metzger's translation, following Lietzmann's amended text). The fragment lists it among New Testament-era writings received by the church. Evidence: Direct (as to the fragment's claim); the reading of the Latin is debated (see unresolved).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Discussion of the Wisdom entry in the Muratorian Fragment (modern). Source type: modern critical scholarship. Blog discussion of the Wisdom line in the Fragment, found by search (content not opened). Evidence: -.",
+    "link": "https://jdavidstark.com/wisdom-in-the-muratorian-fragment/",
+    "verified": "fetched; blog post by J. David Stark, 4 March 2009"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the wording; its reference (Proverbs or this book) is Inference.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Irenaeus, as reported by Eusebius, Ecclesiastical History 5.26 (c. AD 180 (Irenaeus); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Reported by the auditor: Eusebius says Irenaeus, in a lost book, quoted 'the so-called Wisdom of Solomon'. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/142",
+    "verified": "fetched; NPNF translation of Eusebius, HE 5.26, at the BKV (Fribourg) library"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Origen, De Principiis 4.1.33 in the ANF numbering (the passage the entry cites as 4.4.6) (c. AD 220-230). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite 'the Wisdom which is called of Solomon' while noting it is not esteemed authoritative by all. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpg-1482-1/versions/origen-de-principiis/divisions/292",
+    "verified": "fetched; ANF translation on the Bibliothek der Kirchenväter site (Fribourg)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Clement of Alexandria (passages not identified) (c. AD 200). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote the book frequently. Not verified in this pass. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1485",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Wisdom 11:24 with Clement, Paedagogus 1.8, with a cited note from W. Berwick's 1957 dissertation"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Jerome, preface to the books of Solomon (Proverbs, Ecclesiastes, Song of Songs) (c. AD 398 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome says the book 'was never among the Hebrews', that its style 'reeks of Greek eloquence', and that 'some of the ancient scribes affirm this one is of Philo Judaeus'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Composed in Greek in Alexandria by a Hellenistic Jew writing in Solomon's persona; dated by Winston to the reign of Gaius Caligula (AD 37-41). Held by: D. Winston, The Wisdom of Solomon (Anchor Bible 43, 1979). Basis: Greek rhetorical style and philosophical vocabulary; Egyptian focus of chs. 11-19; possible allusions to Roman-period conditions (e.g. ruler cult at a distance, 14:16-20); vocabulary first attested …",
+    "link": "https://search.worldcat.org/title/4835387",
+    "verified": "fetched; catalogue record only (D. Winston, The Wisdom of Solomon, Anchor Bible 43, Doubleday 1979): confirms the work; Winston's dating is not stated on the page"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Range of scholarly dating from c. 220 BC to c. AD 100 (deSilva), with deSilva favouring the early period of Roman rule in Egypt (early Principate); pseudonymous Solomonic attribution. Held by: deSilva, Introducing the Apocrypha (2002; not opened; the range as stated is the analyst's prior knowledge, unverified). Basis: As above; relation to Philo; absence of any Hebrew text.",
+    "link": "https://earlyjewishwritings.com/wisdom.html",
+    "verified": "fetched; reference page quoting deSilva, Introducing the Apocrypha, pp. 132-133"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Solomonic authorship (traditional). Held by: Ecclesiastical writers of the first centuries, who commonly assumed it (per F. Gigot, Catholic Encyclopedia, 1912, who notes the view was never …. Basis: The first-person royal voice of Wis 7-9.",
+    "link": "https://www.newadvent.org/cathen/15666a.htm",
+    "verified": "fetched; reference article (F. Gigot, 'Book of Wisdom', Catholic Encyclopedia, 1912)"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The book speaks in the voice of the king who built the temple (Solomon) without naming him.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Composed in Greek.: confidence Moderate; Inference (no Semitic text known; style); supported by early versions and Jewish tradition, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date c. 220 BC to AD 50.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Muratorian Fragment attributes it to friends of Solomon.: confidence Moderate; Direct (text and its emendation debated); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: The setting the text names is the reign of the king who built the temple (Wis 9:7-8); years from the conventional chronology of Solomon. Chapters 10-19 review earlier history (Adam to the Exodus) but are not the book's setting. Positions: Solomonic voice (Wis 9:7-8; 1 Kgs 6) (970–931 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's self-presentation and scholarly dating; neither privileged. Positions: text's self-presentation: Solomon (Wis 9:7-8) (970–931 BC; scripture); scholarly range (deSilva, Introducing the Apocrypha; analyst's prior knowledge, unverified) (220 BC – AD 50; modern critical scholarship); Winston: reign of Gaius Caligula (AD 37–41; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated. Positions: literary addressees in the Solomonic frame; actual readers by scholarly inference. Positions: literary addressees: rulers of the earth in the Solomonic frame (Wis 1:1; 6:1) (970–931 BC; scripture); Greek-speaking Jews in Egypt (inference) (220 BC – AD 50; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for literary addressees (Wis 1:1; 6:1, 9); inference for actual readers",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

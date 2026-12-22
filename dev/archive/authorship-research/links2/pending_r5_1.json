@@ -1,0 +1,133 @@
+[
+ {
+  "id": "1Macc|witnesses|8",
+  "book": "1Macc",
+  "kind": "witnesses",
+  "index": 8,
+  "entry": {
+   "witness": "Hippolytus, Commentary on Daniel",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "Reported by the auditor to use the Maccabean narrative. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch01.json: Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: Not reached in round 4; a chapter-level text of Hippolytus's Commentary on Daniel is still needed. link:None"
+ },
+ {
+  "id": "2Macc|witnesses|4",
+  "book": "2Macc",
+  "kind": "witnesses",
+  "index": 4,
+  "entry": {
+   "witness": "Clement of Alexandria, Stromata 5.14",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported by the auditor to refer to 'the compiler of the epitome of the Maccabean affairs', which would be direct early testimony to the book's self-description as an epitome. Not verified in this pass.",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch03.json: A search returned the New Advent text of Stromata Book 5 (https://www.newadvent.org/fathers/02105.htm), but the fetch was refused by the budget limit. link:None | r2_wit_a.json: Chapter 14 was not reached; the reference to the epitomist of the Maccabean affairs remains unverified. link:None | r3_1.json: New Advent Stromata 5 (02105.htm) was fetched, but the stored copy is truncated in chapter 8, before chapter 14; a chapter-level page for 5.14 is still needed. link:None | r4_1.json: Round 4 opened ellopos.net Stromata V page 25 (https://www.ellopos.net/Elpenor/greek-texts/fathers/clement-alexandria/stromata-5.asp?pg=25), which does not reach the passage; a search for the exact phrase returned only the Gutenberg text (https://gutenberg.org/ebooks/73020.txt.utf-8), which a later round could read with a WebFetch offset. link:None"
+ },
+ {
+  "id": "4Macc|witnesses|3",
+  "book": "4Macc",
+  "kind": "witnesses",
+  "index": 3,
+  "entry": {
+   "witness": "Gregory of Nazianzus, Oration 15 (on the Maccabees)",
+   "tier": 5,
+   "date": "late 4th century AD (post-AD 300 reception)",
+   "states": "Reported by the auditor to treat the martyrs with this book in view. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch03.json: Not reached: the shared web-fetch budget was exhausted. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: The Oxford Cult of Saints record E01043 on Oration 15 (portal.sds.ox.ac.uk, item 13803995) was refused by the fetch proxy because its URL is too long; untried candidates from search are https://bkv.unifr.ch/works/cpg-301015/versions/BKV1-59-Rede15/divisions (German BKV translation) and https://www.johnsanidopoulos.com/2017/08/the-maccabees-as-christian-martyrs-st.html. link:None"
+ },
+ {
+  "id": "Eccl|witnesses|10",
+  "book": "Eccl",
+  "kind": "witnesses",
+  "index": 10,
+  "entry": {
+   "witness": "Targum of Qoheleth",
+   "tier": 5,
+   "date": "not secured",
+   "states": "Reported by the auditor to open by naming Qoheleth as Solomon son of David. Text not yet opened.",
+   "direct_or_inference": "Direct (if verified)",
+   "link": null,
+   "verified": "none: reported by auditor, to be verified"
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: Two searches found no other page with the text of Targum Qoheleth 1:1; a later round should try a verse-level Sefaria page or another edition located by search. link:None"
+ },
+ {
+  "id": "Jdt|scholarship|2",
+  "book": "Jdt",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "The names Holofernes and Bagoas match officers in Artaxerxes III Ochus' campaigns (c. 350s BC), suggesting a Persian-period source or setting behind the story.",
+   "holders": "Proposed in older and some recent scholarship (holders not verified in Pass 1)",
+   "basis": "Diodorus Siculus 31.19.2-3 (Holophernes) and 16.47-50 (Bagoas), as located by the auditor; to be verified in Pass 2 (not consulted).",
+   "tier": 6,
+   "link": null,
+   "verified": "none: no link found in Pass 1 (search budget exhausted); attribution from the analyst's prior knowledge, to be verified in Pass 2"
+  },
+  "round1_note": " | batch05.json: Not checked in this pass; the existing entry is unchanged. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: No candidate URL is on record; the Catholic Encyclopedia article on Judith (https://www.newadvent.org/cathen/08554a.htm), opened for another entry, mentions the Bagoses of Josephus, Ant. 11.7.1, but was not examined for the Holofernes-Bagoas argument. link:None"
+ },
+ {
+  "id": "Judg|witnesses|7",
+  "book": "Judg",
+  "kind": "witnesses",
+  "index": 7,
+  "entry": {
+   "witness": "Septuagint (Old Greek) Judges",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Transmitted in two markedly different Greek forms (commonly labelled the A and B texts after Codex Alexandrinus and Codex Vaticanus).",
+   "direct_or_inference": "Direct (existence of two Greek forms); their relation is debated",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r2_wit_b.json: Not resolved in round 2; Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: Not searched or opened in round 4; no candidate URL is known and none is guessed. link:None"
+ },
+ {
+  "id": "PrAzar|witnesses|6",
+  "book": "PrAzar",
+  "kind": "witnesses",
+  "index": 6,
+  "entry": {
+   "witness": "Papyrus 967 (Old Greek Daniel)",
+   "tier": 2,
+   "date": "late 2nd or early 3rd century AD by common dating (not verified)",
+   "states": "Reported by the auditor to contain the furnace additions. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch08.json: Not checked in this pass. link:None | r2_wit_b.json: Not resolved in round 2; Not checked in this pass. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: The Wikipedia article dates P967 to the 3rd century and confirms Old Greek Daniel with Susanna placed after Bel and the Dragon, but says nothing of the Prayer of Azariah or Song of the Three; candidate for a later round: the ZPE article found by search, https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1990/081pdf/081275.pdf, or the papyri.info record (TM 61933) cited by Wikipedia. link:https://en.wikipedia.org/wiki/Papyrus_967"
+ },
+ {
+  "id": "Song|scholarship|4",
+  "book": "Song",
+  "kind": "scholarship",
+  "index": 4,
+  "entry": {
+   "position": "Post-exilic (Persian or Hellenistic) dating on linguistic grounds (pardes; consistent she-; Aramaisms).",
+   "holders": "Named holders not secured in Pass 1",
+   "basis": "Linguistic features; nothing is attributed to a named scholar here.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: not located in Pass 1"
+  },
+  "round1_note": " | batch09.json: No link searched or opened; the entry stands as before. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_4.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_4.json: The entry names no holder; a later round should search for a named scholar (commentary or reference article) holding the stated dating and open a page confirming it. link:None"
+ }
+]

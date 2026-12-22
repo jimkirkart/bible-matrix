@@ -1,0 +1,35 @@
+{
+ "book": "Jer",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.to",
+   "problem": "The written basis states 'The upper limit of the envelope is open: the date of the longer MT edition is Not established', yet written.to is -561. The lane is narrowed to the appendix date while the record itself says the end is open.",
+   "evidence": "Record timeline.written: positions '-561..None', 'None..None [6] MT expanded edition'.",
+   "proposed_fix": "Set written.to to null (open) and keep the basis; or give the MT-edition position a sourced range."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read.from",
+   "problem": "read.from (-627, oral proclamation) precedes written.from (-605). The audit rule is that first reception cannot precede composition. Oral delivery is reception of the spoken word, not of the written book.",
+   "evidence": "tl check: read -627, written -605.",
+   "proposed_fix": "Either add to the written lane an oral-composition position 'oracles delivered from Josiah's 13th year' (-627..-586, tier 1) so that both lanes treat oral delivery alike, or begin the read lane with the first written reception (Baruch's reading, -604)."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Origen's list (Eusebius EH 6.25) gives 'Jeremiah with Lamentations and the Epistle, in one' (auditor's knowledge, not re-fetched). That bears directly on what 'the book of Jeremiah' contained in early reception and is a missing major witness; Melito (EH 4.26.14) and Jerome's preface to Jeremiah are also absent.",
+   "evidence": "Witness list has no tier-4 entry.",
+   "proposed_fix": "Add Origen (EH 6.25), Melito (EH 4.26.14) and Jerome's Prologue to Jeremiah, with links, and record the extent (Lamentations; Epistle of Jeremiah) as stated."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[9].link",
+   "problem": "The ref is Jer 40:1-44:30 but the link opens Jer 43:8-44:1.",
+   "evidence": "Record field.",
+   "proposed_fix": "Link https://www.biblegateway.com/passage/?search=Jeremiah+40%3A1-44%3A30&version=NASB."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

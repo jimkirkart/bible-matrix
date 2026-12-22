@@ -1,0 +1,177 @@
+{
+ "unit": "Sir-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Sir.33.16aa",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἔσχατος … ἔφθασα' ('last … arrived first') describes the order in which the author came and arrived; it is a sequence and compares nothing."
+  },
+  {
+   "op": "set",
+   "id": "Sir.37.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀρχὴ παντὸς ἔργου λόγος. καὶ πρὸ πάσης πράξεως βουλή' states what comes first in time before a deed; it is a sequence, not a comparison."
+  },
+  {
+   "op": "set",
+   "id": "Sir.39.26a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἁρχὴ πάσης χρείας' names the things life first needs; it has no comparative or superlative and sets nothing over anything else."
+  },
+  {
+   "op": "set",
+   "id": "Sir.33.39a",
+   "field": "claim",
+   "value": "The sage says that one who has a slave should treat him as himself, since he was acquired at the cost of blood, and should lead him as himself, since the master needs him as his own life; if mistreated he will run away and be lost.",
+   "reason": "33.39 reads 'εἰ ἔστιν σοι οἰκέτης' ('if you have a slave'); the claim's 'a single slave' adds a numeral the text does not have."
+  },
+  {
+   "op": "set",
+   "id": "Sir.31.16a",
+   "field": "claim",
+   "value": "The sage commands eating like a man what is set before one, stopping first and not being insatiable, says a little suffices the well-taught man, who then sleeps soundly, while the glutton suffers sleeplessness and colic, and advises one forced to overeat to rise in the middle (of the meal) and so find rest.",
+   "reason": "31.21 reads only 'ἀνάστα μεσοπορῶν' ('rise in the middle'); 'to vomit' comes from the English column and other textual traditions, not from the Greek printed."
+  },
+  {
+   "op": "set",
+   "id": "Sir.31.16a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: 31.20 μετρίαφ, αὐεοῦ. 31.21 ἀνάστα μεσοπορῶν is obscure ('get up in the middle'); the English column's 'go forth, vomit' does not render the Greek printed."
+   },
+   "reason": "The flag suggested vomiting as the sense without saying that the Greek printed does not contain it."
+  },
+  {
+   "op": "set",
+   "id": "Sir.37.23a",
+   "field": "claim",
+   "value": "The sage says the wise man instructs his people, is filled with blessing and called blessed by all, and, though a man's days are numbered while Israel's days are countless, he will inherit trust among his people and his name will live forever.",
+   "reason": "37.26 reads 'κληρονομήσει πίστιν' ('will inherit trust'), as the gloss renders; 'honour' is not the text's word."
+  },
+  {
+   "op": "set",
+   "id": "Sir.36.20a",
+   "field": "claim",
+   "value": "The praying community asks God to bear witness to his first creatures and to raise up the prophecies spoken in his name, to reward those who wait for him, and that his prophets be found trustworthy, and to hear his suppliants according to Aaron's blessing; and all on earth will know that he is the Lord, God of the ages.",
+   "reason": "36.21 has the imperative 'οἱ προφῆταί σου ἐμπιστευθήταωσαν' ('let your prophets be found trustworthy'), a separate petition, not a result of the reward."
+  },
+  {
+   "op": "set",
+   "id": "Sir.34.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the sage",
+     "of": "the ungodly who offer from unjust gain",
+     "ref": "Sir.34.23",
+     "note": "the Most High is not pleased with their offerings"
+    }
+   ],
+   "reason": "The statement that the Most High is not pleased with these offerings is the sage's own; God does not speak in 34.21-24."
+  },
+  {
+   "op": "set",
+   "id": "Sir.34.21a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: 34.21 'ᵇυσιάζων' (θυσιάζων), 'μεμαοκημένη', where Brenton's Septuagint reads 'μεμωκημένη' ('mocked'); 34.24 'ἡύωυ' (θύων). The readings 'sacrificing'/'slaughtering' are emendations of OCR text."
+   },
+   "reason": "The flag emended 'μεμαοκημένη' to μεμωμημένη ('blemished'), but the OCR pattern αο for ω and Brenton's printed Greek point to μεμωκημένη ('mocked')."
+  },
+  {
+   "op": "set",
+   "id": "Sir.34.21a",
+   "field": "claim",
+   "value": "The sage declares that one who sacrifices from what is unjustly gained offers a mocked offering, that the Most High is not pleased with the offerings of the ungodly nor atones for sins by many sacrifices, and that offering a sacrifice from the property of the poor is like slaughtering a son before his father.",
+   "reason": "The claim followed the emendation μεμωμημένη ('blemished'); the OCR form and Brenton's Greek point to μεμωκημένη ('mocked')."
+  },
+  {
+   "op": "set",
+   "id": "Sir.34.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὁ ὕψιστος' is a divine title used without comparison, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.36.1a",
+   "field": "divergence",
+   "value": "A Hebrew text of this prayer is reported among the Cairo Geniza manuscripts (MS B); this is unverified here, and its relation to the Greek and to Rahlfs' order has not been checked.",
+   "reason": "The former note stated from memory that MS B is 'the basis of the Rahlfs order', an imprecise claim no source here supports; the note is reduced to what is reported and marked unverified."
+  },
+  {
+   "op": "set",
+   "id": "Sir.36.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The divergence note rests on secondary report and was not checked against an edition of the Hebrew."
+   },
+   "reason": "An unverified textual statement must carry a flag."
+  },
+  {
+   "op": "set",
+   "id": "Sir.40.28a",
+   "field": "claim",
+   "value": "Ben Sira warns his pupil not to live a beggar's life, declaring it better to die than to beg; the man who looks to another's table has a life not counted as life and defiles himself with others' food, while a knowing and instructed man will guard himself; in the mouth of the shameless begging will taste sweet, but in his belly a fire will burn.",
+   "reason": "The claim omitted 40.31 ('ἐν στόματι ἀναιδοῦς γλυκανθήσεται ἐπαίτησις, καὶ ἐν κοιλίᾳ αὐτοῦ πῦρ καήσεται'), which lies within the entry's range."
+  },
+  {
+   "op": "set",
+   "id": "Sir.38.12a",
+   "field": "claim",
+   "value": "The sage tells the hearer to give the physician place, since the Lord created him, and there are times when success is in physicians' hands, for they too pray to the Lord to grant them success in relief and healing; and of the one who sins before his Maker he says, may he fall into a physician's hands.",
+   "reason": "38.15 has the optative 'ἐμπέσοι' ('may he fall'), which the claim had turned into a plain future; the ambiguity note on its sense is kept."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.38.34a",
+   "finding": "Sir.38.34/39.1: ENG 38.34 lacks the 'Πλὴν τοῦ ἐπιδόντος … ἐν νόμῳ Ὑψίστου' clause, which appears in ENG 39.1.",
+   "reason": "The KJV Apocrypha prints this clause at 39:1; the placement follows its verse division and is not a typing slip, so settext does not apply and the entries render the Greek. The clause placement is referred to the display layer."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.40.18a",
+   "finding": "Sir.40.25 ENG 'counsel is esteemed above them both' where Swete reads 'γυνὴ εὐδοκιμεῖται'.",
+   "reason": "The English is the KJV's own wording, translated from a different Greek reading; it is not a typing slip, so settext does not apply, and the entry renders the Greek printed. The difference is referred to the display layer."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "31.16",
+   "english": "Eat as it becometh a man, those things which are set before thee; and devour not, lest thou be hated. [wording corrected; the digital source text reads \"devour note\"]",
+   "reason": "Digital slip 'note'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And devour not, lest thou be hated' (Greek καὶ μὴ διαμασῶ)."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "36.10",
+   "english": "Make the time short, remember the covenant, and let them declare thy wonderful works. [KJV 36:8] [wording corrected; the digital source text reads \"Sake the time short\"]",
+   "reason": "Digital slip 'Sake'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Make the time short, remember the covenant' (Greek σύντομον καιρόν)."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "38.20",
+   "english": "Take no heaviness to heart: drive it away, and remember the last end. [wording corrected; the digital source text reads \"member the last end\"]",
+   "reason": "Digital slip 'member'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Drive it away, and remember the last end' (Greek μνησθεὶς τὰ ἔσχατα)."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "37.21",
+   "english": "For grace is not given him from the Lord, because he is deprived of all wisdom. [wording corrected; the digital source text reads \"given, him\"]",
+   "reason": "Stray comma in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'For grace is not given him from the Lord'."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.41.1a",
+   "finding": "ORIG OCR defects throughout (e.g. Sir.41.4 '4δοῦ', Sir.41.2 'καλ0ν', Sir.38.1 'ίμα 1Τἰατρὸν').",
+   "reason": "These are defects of the digital source text, consistently flagged by the entries; excerpts must reproduce the file as printed, so no entry field needs correction."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,5007 @@
+[
+{
+"id": "Mark.1.1a",
+"ref": "Mark.1.1",
+"end": "Mark.1.1",
+"heb": "Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ ⸀χριστοῦ.",
+"gloss": "Beginning of the gospel of Jesus Christ.",
+"claim": "The narrator heads the work as the beginning of the gospel (good news) of Jesus Christ.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "title / incipit",
+"criterion": "verbless heading opening the book"
+},
+"setting": "opening of the book",
+"divergence": "Many manuscripts add υἱοῦ θεοῦ after χριστοῦ (marked ⸀); unverified.",
+"flag": {
+"reason": "The υἱοῦ θεοῦ variant at Mark 1:1 is unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχή",
+"gloss": "beginning"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "good news"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed one"
+}
+]
+},
+{
+"id": "Mark.1.2a",
+"ref": "Mark.1.2",
+"end": "Mark.1.3",
+"heb": "⸀Καθὼς γέγραπται ἐν ⸂τῷ Ἠσαΐᾳ τῷ προφήτῃ⸃· ⸀Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου, ὃς κατασκευάσει τὴν ὁδόν ⸀σου … φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου, εὐθείας ποιεῖτε τὰς τρίβους αὐτοῦ",
+"gloss": "As it is written in Isaiah the prophet: Behold I send my messenger before your face, who will prepare your way … a voice of one crying in the wilderness: Prepare the way of the Lord, make straight his paths",
+"claim": "The narrator states that the beginning is as it is written in Isaiah the prophet: God sends his messenger before 'you' to prepare the way, a voice crying in the wilderness to prepare the way of the Lord and make his paths straight.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "scripture citation",
+"criterion": "καθὼς γέγραπται ἐν ... τῷ προφήτῃ introducing a composite quotation"
+},
+"setting": "opening of the book",
+"links": [
+{
+"ref": "Mal.3.1",
+"type": "quotation",
+"note": "Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου; MT הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי; Mark's 'before your face ... your way' agrees with neither exactly; unverified",
+"to": [
+"Mal.3.1a"
+]
+},
+{
+"ref": "Exod.23.20",
+"type": "quotation",
+"note": "Ἰδοὺ ... ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου; LXX Exod 23:20 verbatim for these words, MT הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ; unverified",
+"to": [
+"Exod.23.20a"
+]
+},
+{
+"ref": "Isa.40.3",
+"type": "quotation",
+"note": "φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου, εὐθείας ποιεῖτε τὰς τρίβους; agrees with the Greek OT except αὐτοῦ for τοῦ θεοῦ ἡμῶν; MT קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה; unverified",
+"to": [
+"Isa.40.3a"
+]
+}
+],
+"divergence": "Many manuscripts read ἐν τοῖς προφήταις for ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ (marked ⸂⸃); unverified.",
+"ambiguity": "The 'you' addressed and the 'Lord' whose way is prepared are not identified in the citation itself.",
+"flag": {
+"reason": "Composite quotation attributed to Isaiah though its first line matches Mal 3:1 / Exod 23:20; wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "messenger"
+},
+{
+"lemma": "ὁδός",
+"gloss": "way"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "wilderness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.1.2a -> Mal.3.1: Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου",
+"link_words_not_in_target: Mark.1.2a -> Exod.23.20: Ἰδοὺ",
+"link_words_not_in_target: Mark.1.2a -> Exod.23.20: ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σ",
+"link_words_not_in_target: Mark.1.2a -> Isa.40.3: φωνὴ βοῶντος ἐν τῇ ἐρήμῳ",
+"link_words_not_in_target: Mark.1.2a -> Isa.40.3: Ἑτοιμάσατε τὴν ὁδὸν κυρίου",
+"link_words_not_in_target: Mark.1.2a -> Isa.40.3: εὐθείας ποιεῖτε τὰς τρίβους",
+"link_words_not_in_target: Mark.1.2a -> Isa.40.3: αὐτοῦ",
+"link_words_not_in_target: Mark.1.2a -> Isa.40.3: τοῦ θεοῦ ἡμῶν"
+]
+},
+{
+"id": "Mark.1.4a",
+"ref": "Mark.1.4",
+"end": "Mark.1.6",
+"heb": "ἐγένετο Ἰωάννης ⸀ὁ βαπτίζων ἐν τῇ ⸀ἐρήμῳ κηρύσσων βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν … ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν … ἐνδεδυμένος τρίχας καμήλου καὶ ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ, καὶ ἔσθων ἀκρίδας καὶ μέλι ἄγριον",
+"gloss": "John the baptizer appeared in the wilderness proclaiming a baptism of repentance for forgiveness of sins … confessing their sins … clothed with camel's hair and a leather belt around his waist, and eating locusts and wild honey",
+"claim": "The narrator states that John the baptizer appeared in the wilderness proclaiming a baptism of repentance for the forgiveness of sins; all the Judean countryside and all Jerusalem went out and were baptized by him in the Jordan, confessing their sins; John wore camel's hair and a leather belt and ate locusts and wild honey.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "the wilderness and the Jordan river",
+"links": [
+{
+"ref": "2Kgs.1.8",
+"type": "callback",
+"note": "ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ; 2 Kgs 1:8 MT אֵזוֹר עוֹר אָזוּר בְּמָתְנָיו, LXX ζώνην δερματίνην περιεζωσμένος τὴν ὀσφὺν αὐτοῦ (Elijah); unmarked; nearer the Greek OT; unverified",
+"to": [
+"2Kgs.1.5a"
+]
+}
+],
+"metaCandidate": "John the Baptist (Josephus, Antiquities 18.116-119); Jordan baptismal site",
+"flag": {
+"reason": "Unmarked echo of 2 Kgs 1:8 unverified."
+},
+"keyTerms": [
+{
+"lemma": "βάπτισμα",
+"gloss": "baptism"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.1.4a -> 2Kgs.1.8: ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ",
+"link_words_not_in_target: Mark.1.4a -> 2Kgs.1.8: ζώνην δερματίνην περιεζωσμένος τὴν ὀσφὺν"
+]
+},
+{
+"id": "Mark.1.7a",
+"ref": "Mark.1.7",
+"end": "Mark.1.8",
+"heb": "Ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου, οὗ οὐκ εἰμὶ ἱκανὸς κύψας λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ … ⸀ἐγὼ ἐβάπτισα ⸀ὑμᾶς ὕδατι, αὐτὸς δὲ βαπτίσει ὑμᾶς ⸀ἐν πνεύματι ἁγίῳ",
+"gloss": "There comes the one stronger than I after me, of whom I am not fit, stooping, to untie the strap of his sandals … I baptized you with water, but he will baptize you with holy spirit",
+"claim": "John proclaims that one stronger than he comes after him, whose sandal strap he is not worthy to stoop and untie, and that he baptized them with water but that one will baptize them with the holy spirit.",
+"speaker": {
+"type": "prophet",
+"name": "John the baptizer",
+"mediator": null
+},
+"addressee": "the people coming to be baptized",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "the coming one",
+"ref": "Mark.1.7",
+"note": "ὁ ἰσχυρότερός μου, stronger than I"
+},
+{
+"evaluator": "John",
+"of": "himself",
+"ref": "Mark.1.7",
+"note": "οὐκ εἰμὶ ἱκανός, not fit"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic proclamation",
+"criterion": "ἐκήρυσσεν λέγων introducing antithetical sayings"
+},
+"setting": "the wilderness by the Jordan",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ ἰσχυρότερός μου",
+"note": "John ranks the coming one as stronger than himself and his water baptism below the coming spirit baptism"
+},
+"keyTerms": [
+{
+"lemma": "ἰσχυρός",
+"gloss": "strong"
+},
+{
+"lemma": "ἱκανός",
+"gloss": "fit, worthy"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "Mark.1.9a",
+"ref": "Mark.1.9",
+"end": "Mark.1.10",
+"heb": "ἦλθεν Ἰησοῦς ἀπὸ Ναζαρὲτ τῆς Γαλιλαίας καὶ ἐβαπτίσθη ⸂εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάννου⸃ … εἶδεν σχιζομένους τοὺς οὐρανοὺς καὶ τὸ πνεῦμα ⸀ὡς περιστερὰν καταβαῖνον ⸀εἰς αὐτόν",
+"gloss": "Jesus came from Nazareth of Galilee and was baptized into the Jordan by John … he saw the heavens being split and the spirit as a dove coming down into him",
+"claim": "The narrator states that Jesus came from Nazareth of Galilee and was baptized by John in the Jordan, and coming up from the water he saw the heavens torn open and the spirit descending like a dove into him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "the Jordan, in those days",
+"metaCandidate": "Nazareth (first-century village archaeology)",
+"keyTerms": [
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "σχίζω",
+"gloss": "split"
+},
+{
+"lemma": "περιστερά",
+"gloss": "dove"
+}
+]
+},
+{
+"id": "Mark.1.11a",
+"ref": "Mark.1.11",
+"end": "Mark.1.11",
+"heb": "καὶ φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν· Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν ⸀σοὶ εὐδόκησα.",
+"gloss": "And a voice came out of the heavens: You are my son, the beloved; in you I was well pleased.",
+"claim": "The narrator states that a voice came from the heavens saying to Jesus, 'You are my son, the beloved; in you I am well pleased.'",
+"speaker": {
+"type": "god",
+"name": null,
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "the voice from the heavens",
+"of": "Jesus",
+"ref": "Mark.1.11",
+"note": "ὁ υἱός μου ὁ ἀγαπητός; ἐν σοὶ εὐδόκησα"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "heavenly voice",
+"criterion": "φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν introducing first-person address"
+},
+"setting": "the Jordan, at Jesus' baptism",
+"links": [
+{
+"ref": "Ps.2.7",
+"type": "callback",
+"note": "Σὺ εἶ ὁ υἱός μου; Ps 2:7 MT בְּנִי אַתָּה, LXX υἱός μου εἶ σύ; unmarked; unverified",
+"to": [
+"Ps.2.7a"
+]
+},
+{
+"ref": "Isa.42.1",
+"type": "callback",
+"note": "ἐν σοὶ εὐδόκησα; Isa 42:1 MT רָצְתָה נַפְשִׁי; wording agrees with neither the Hebrew nor the usual Greek OT exactly; unverified",
+"to": [
+"Isa.42.1a"
+]
+}
+],
+"ambiguity": "The text says only 'a voice from the heavens'; the identification of the speaker as God rests on 'my son'.",
+"flag": {
+"reason": "Allusions to Ps 2:7 and Isa 42:1 are unmarked and their wording unverified."
+},
+"keyTerms": [
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "ἀγαπητός",
+"gloss": "beloved"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "be well pleased"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.1.11a -> Ps.2.7: Σὺ εἶ ὁ υἱός μου",
+"link_words_not_in_target: Mark.1.11a -> Ps.2.7: υἱός μου εἶ σύ",
+"link_words_not_in_target: Mark.1.11a -> Isa.42.1: ἐν σοὶ εὐδόκησα"
+]
+},
+{
+"id": "Mark.1.12a",
+"ref": "Mark.1.12",
+"end": "Mark.1.13",
+"heb": "τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον … ⸂τεσσεράκοντα ἡμέρας⸃ πειραζόμενος ὑπὸ τοῦ Σατανᾶ, καὶ ἦν μετὰ τῶν θηρίων, καὶ οἱ ἄγγελοι διηκόνουν αὐτῷ",
+"gloss": "the spirit drives him out into the wilderness … forty days being tested by Satan, and he was with the wild animals, and the angels were serving him",
+"claim": "The narrator states that the spirit immediately drove Jesus into the wilderness, where he was forty days being tested by Satan, was with the wild animals, and the angels served him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "the wilderness, forty days",
+"keyTerms": [
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+},
+{
+"lemma": "θηρίον",
+"gloss": "wild animal"
+}
+]
+},
+{
+"id": "Mark.1.14a",
+"ref": "Mark.1.14",
+"end": "Mark.1.15",
+"heb": "ἦλθεν ὁ Ἰησοῦς εἰς τὴν Γαλιλαίαν κηρύσσων τὸ ⸀εὐαγγέλιον τοῦ θεοῦ … Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ· μετανοεῖτε καὶ πιστεύετε ἐν τῷ εὐαγγελίῳ",
+"gloss": "Jesus came into Galilee proclaiming the gospel of God … The time has been fulfilled and the kingdom of God has drawn near; repent and believe in the gospel",
+"claim": "The narrator states that after John was handed over Jesus came into Galilee proclaiming the gospel of God, saying that the time is fulfilled and the kingdom of God has come near, and calling people to repent and believe in the gospel.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "people of Galilee",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "proclamation summary",
+"criterion": "κηρύσσων ... καὶ λέγων ὅτι with indicatives and imperatives"
+},
+"setting": "Galilee, after John's arrest",
+"metaCandidate": "Arrest of John by Herod Antipas (Josephus, Antiquities 18.116-119)",
+"keyTerms": [
+{
+"lemma": "καιρός",
+"gloss": "appointed time"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "good news"
+}
+]
+},
+{
+"id": "Mark.1.16a",
+"ref": "Mark.1.16",
+"end": "Mark.1.20",
+"heb": "Δεῦτε ὀπίσω μου, καὶ ποιήσω ὑμᾶς γενέσθαι ἁλιεῖς ἀνθρώπων … ἀφέντες τὰ ⸀δίκτυα ἠκολούθησαν αὐτῷ … ἀφέντες τὸν πατέρα αὐτῶν Ζεβεδαῖον ἐν τῷ πλοίῳ μετὰ τῶν μισθωτῶν ἀπῆλθον ὀπίσω αὐτοῦ",
+"gloss": "Come after me, and I will make you become fishers of people … leaving the nets they followed him … leaving their father Zebedee in the boat with the hired men they went away after him",
+"claim": "The narrator states that by the Sea of Galilee Jesus called the fishermen Simon and Andrew, saying he would make them fishers of people, and they left their nets and followed; then he called James and John, sons of Zebedee, who left their father in the boat with the hired men and followed him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Simon, Andrew, James and John",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "shore of the Sea of Galilee",
+"metaCandidate": "Galilean fishing economy and boats (Kinneret/Ginosar boat)",
+"keyTerms": [
+{
+"lemma": "ἁλιεύς",
+"gloss": "fisherman"
+},
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+},
+{
+"lemma": "δίκτυον",
+"gloss": "net"
+}
+]
+},
+{
+"id": "Mark.1.21a",
+"ref": "Mark.1.21",
+"end": "Mark.1.22",
+"heb": "εἰσπορεύονται εἰς Καφαρναούμ … ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ, ἦν γὰρ διδάσκων αὐτοὺς ὡς ἐξουσίαν ἔχων καὶ οὐχ ὡς οἱ γραμματεῖς",
+"gloss": "they enter into Capernaum … they were astonished at his teaching, for he was teaching them as having authority and not as the scribes",
+"claim": "The narrator states that in Capernaum Jesus taught in the synagogue on the sabbath, and the hearers were astonished at his teaching, for he taught as one having authority and not as the scribes.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus' teaching",
+"ref": "Mark.1.22",
+"note": "as having authority"
+},
+{
+"evaluator": "narrator",
+"of": "the scribes",
+"ref": "Mark.1.22",
+"note": "their teaching lacks such authority"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "Capernaum synagogue, sabbath",
+"metaCandidate": "Capernaum synagogue and town (archaeology)",
+"keyTerms": [
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "γραμματεύς",
+"gloss": "scribe"
+}
+]
+},
+{
+"id": "Mark.1.23a",
+"ref": "Mark.1.23",
+"end": "Mark.1.28",
+"heb": "Τί ἡμῖν καὶ σοί, Ἰησοῦ Ναζαρηνέ; ἦλθες ἀπολέσαι ἡμᾶς; οἶδά σε τίς εἶ, ὁ ἅγιος τοῦ θεοῦ … Φιμώθητι καὶ ἔξελθε ἐξ αὐτοῦ … ⸂διδαχὴ καινή⸃· κατ’ ἐξουσίαν καὶ τοῖς πνεύμασι τοῖς ἀκαθάρτοις ἐπιτάσσει, καὶ ὑπακούουσιν αὐτῷ",
+"gloss": "What to us and to you, Jesus of Nazareth? Did you come to destroy us? I know you, who you are, the holy one of God … Be silenced and come out of him … A new teaching! With authority he commands even the unclean spirits, and they obey him",
+"claim": "The narrator states that a man with an unclean spirit cried out that Jesus had come to destroy them and that he knew him as the holy one of God; Jesus rebuked it, ordering silence and departure, and the spirit convulsed the man and came out; all were amazed, calling it a new teaching with authority, since even unclean spirits obey him, and his fame spread through all Galilee.",
+"speaker": {
+"type": "other_being",
+"name": "unclean spirit",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "unclean spirit",
+"of": "Jesus",
+"ref": "Mark.1.24",
+"note": "ὁ ἅγιος τοῦ θεοῦ, the holy one of God"
+},
+{
+"evaluator": "the people in the synagogue",
+"of": "Jesus",
+"ref": "Mark.1.27",
+"note": "new teaching with authority"
+}
+],
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "Capernaum synagogue, sabbath",
+"keyTerms": [
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+},
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "ἐπιτάσσω",
+"gloss": "command"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+}
+]
+},
+{
+"id": "Mark.1.29a",
+"ref": "Mark.1.29",
+"end": "Mark.1.31",
+"heb": "ἡ δὲ πενθερὰ Σίμωνος κατέκειτο πυρέσσουσα … ἤγειρεν αὐτὴν κρατήσας τῆς ⸀χειρός· καὶ ἀφῆκεν αὐτὴν ὁ ⸀πυρετός, καὶ διηκόνει αὐτοῖς",
+"gloss": "Simon's mother-in-law was lying with a fever … he raised her, taking her by the hand; and the fever left her, and she served them",
+"claim": "The narrator states that in the house of Simon and Andrew Simon's mother-in-law lay sick with fever; Jesus raised her by the hand, the fever left her, and she served them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "house of Simon and Andrew, Capernaum",
+"metaCandidate": "So-called house of Peter, Capernaum (archaeology)",
+"keyTerms": [
+{
+"lemma": "πυρετός",
+"gloss": "fever"
+},
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+},
+{
+"lemma": "διακονέω",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Mark.1.32a",
+"ref": "Mark.1.32",
+"end": "Mark.1.34",
+"heb": "ἔφερον πρὸς αὐτὸν πάντας τοὺς κακῶς ἔχοντας καὶ τοὺς δαιμονιζομένους … οὐκ ἤφιεν λαλεῖν τὰ δαιμόνια, ὅτι ᾔδεισαν ⸀αὐτόν",
+"gloss": "they were bringing to him all who were ill and those demon-possessed … he was not letting the demons speak, because they knew him",
+"claim": "The narrator states that at evening, after sunset, all the sick and demon-possessed were brought to Jesus with the whole city gathered at the door; he healed many and cast out many demons, and did not let the demons speak because they knew him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί (εὐθύς) connectives"
+},
+"setting": "Capernaum, evening after sunset",
+"divergence": "Some manuscripts add Χριστὸν εἶναι after αὐτόν in 1:34 (marked ⸀); unverified.",
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "θεραπεύω",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Mark.1.35a",
+"ref": "Mark.1.35",
+"end": "Mark.1.39",
+"heb": "ἀπῆλθεν εἰς ἔρημον τόπον κἀκεῖ προσηύχετο … Ἄγωμεν ⸀ἀλλαχοῦ εἰς τὰς ἐχομένας κωμοπόλεις, ἵνα καὶ ἐκεῖ κηρύξω, εἰς τοῦτο γὰρ ⸀ἐξῆλθον",
+"gloss": "he went away into a deserted place and there was praying … Let us go elsewhere into the neighbouring towns, so that there also I may proclaim, for for this I came out",
+"claim": "The narrator states that very early Jesus went out to a deserted place to pray; Simon and those with him tracked him down saying everyone was seeking him; Jesus said they should go to the nearby towns so that he might proclaim there too, for that is why he came out, and he went through all Galilee proclaiming in their synagogues and casting out demons.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Simon and those with him",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "near Capernaum, before dawn; then Galilee",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ ἐκεῖ κηρύξω",
+"gloss": "so that I may proclaim there also",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"ambiguity": "Whether ἐξῆλθον refers to leaving Capernaum or to Jesus' coming forth in a larger sense is not specified.",
+"keyTerms": [
+{
+"lemma": "κηρύσσω",
+"gloss": "proclaim"
+},
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+},
+{
+"lemma": "ἐξέρχομαι",
+"gloss": "come out"
+}
+]
+},
+{
+"id": "Mark.1.40a",
+"ref": "Mark.1.40",
+"end": "Mark.1.45",
+"heb": "Ἐὰν θέλῃς δύνασαί με καθαρίσαι … ⸀καὶ ⸀ὀργισθεὶς ἐκτείνας τὴν χεῖρα ⸂αὐτοῦ ἥψατο⸃ καὶ λέγει αὐτῷ· Θέλω, καθαρίσθητι … σεαυτὸν δεῖξον τῷ ἱερεῖ καὶ προσένεγκε περὶ τοῦ καθαρισμοῦ σου ἃ προσέταξεν Μωϋσῆς εἰς μαρτύριον αὐτοῖς",
+"gloss": "If you will, you can cleanse me … and being angry, stretching out his hand he touched [him] and says to him: I will; be cleansed … show yourself to the priest and offer for your cleansing what Moses commanded, as a testimony to them",
+"claim": "The narrator states that a leper begged Jesus to cleanse him if he willed; Jesus touched him, said 'I will, be cleansed,' and the leprosy left him; Jesus sternly sent him off, telling him to say nothing but show himself to the priest and offer for his cleansing what Moses commanded as a testimony to them; but the man spread the word so that Jesus could no longer enter a town openly.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the leper",
+"subject": [
+"law",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "Galilee",
+"links": [
+{
+"ref": "Lev.14.2",
+"type": "back_reference",
+"note": "ἃ προσέταξεν Μωϋσῆς for cleansing (καθαρισμός); Lev 14:2 MT תּוֹרַת הַמְּצֹרָע בְּיוֹם טָהֳרָתוֹ",
+"to": [
+"Lev.14.1a"
+]
+}
+],
+"divergence": "Many manuscripts read σπλαγχνισθείς ('moved with compassion') for ὀργισθείς (marked ⸀); unverified.",
+"ambiguity": "The 'them' of εἰς μαρτύριον αὐτοῖς is not identified.",
+"flag": {
+"reason": "Reading ὀργισθείς versus σπλαγχνισθείς at 1:41 is uncertain; unverified."
+},
+"keyTerms": [
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "λέπρα",
+"gloss": "leprosy"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Mark.1.40a -> Lev.14.2: καθαρισμός",
+"link_words_not_in_target: Mark.1.40a -> Lev.14.2: ἃ προσέταξεν Μωϋσῆς"
+]
+},
+{
+"id": "Mark.2.1a",
+"ref": "Mark.2.1",
+"end": "Mark.2.5",
+"heb": "χαλῶσι τὸν κράβαττον ⸀ὅπου ὁ παραλυτικὸς κατέκειτο … ἰδὼν⸃ ὁ Ἰησοῦς τὴν πίστιν αὐτῶν λέγει τῷ παραλυτικῷ· Τέκνον, ⸂ἀφίενταί σου⸃ αἱ ⸀ἁμαρτίαι",
+"gloss": "they let down the mat where the paralytic was lying … Jesus, seeing their faith, says to the paralytic: Child, your sins are forgiven",
+"claim": "The narrator states that at Capernaum, with the house crowded to the door while Jesus spoke the word, four men carrying a paralytic opened the roof and let down his mat; Jesus, seeing their faith, told the paralytic, 'Child, your sins are forgiven.'",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the paralytic",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "a house in Capernaum",
+"keyTerms": [
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Mark.2.6a",
+"ref": "Mark.2.6",
+"end": "Mark.2.7",
+"heb": "ἦσαν δέ τινες τῶν γραμματέων … Τί οὗτος οὕτως λαλεῖ; ⸀βλασφημεῖ· τίς δύναται ἀφιέναι ἁμαρτίας εἰ μὴ εἷς ὁ θεός;",
+"gloss": "And there were some of the scribes … Why does this one speak thus? He blasphemes; who can forgive sins except one, God?",
+"claim": "The narrator states that some scribes sitting there reasoned in their hearts that Jesus was blaspheming, since no one can forgive sins but God alone.",
+"speaker": {
+"type": "human",
+"name": "some of the scribes",
+"mediator": null
+},
+"addressee": "themselves (inward reasoning)",
+"evaluations": [
+{
+"evaluator": "some scribes",
+"of": "Jesus",
+"ref": "Mark.2.7",
+"note": "βλασφημεῖ, he blasphemes"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative with reported thought",
+"criterion": "διαλογιζόμενοι ἐν ταῖς καρδίαις introducing inner speech"
+},
+"setting": "a house in Capernaum",
+"keyTerms": [
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "θεός",
+"gloss": "God"
+}
+]
+},
+{
+"id": "Mark.2.8a",
+"ref": "Mark.2.8",
+"end": "Mark.2.12",
+"heb": "τί ἐστιν εὐκοπώτερον … ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ⸂ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας⸃ … ὥστε ἐξίστασθαι πάντας καὶ δοξάζειν τὸν θεὸν λέγοντας ὅτι ⸂Οὕτως οὐδέποτε⸃ εἴδομεν",
+"gloss": "what is easier … but so that you may know that the son of man has authority on the earth to forgive sins … so that all were amazed and glorified God saying: We never saw anything like this",
+"claim": "Jesus, perceiving in his spirit the scribes' reasoning, asks whether it is easier to say 'your sins are forgiven' or 'rise and walk,' and so that they may know the son of man has authority on earth to forgive sins, tells the paralytic to rise, take his mat and go home; the narrator states that he rose and went out before all, so that all were amazed and glorified God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the scribes; the paralytic",
+"subject": [
+"god_purposes",
+"humanity",
+"reality"
+],
+"form": {
+"label": "pronouncement with healing",
+"criterion": "rhetorical question, ἵνα clause and command"
+},
+"setting": "a house in Capernaum",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου",
+"gloss": "so that you may know that the son of man has authority",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τί ἐστιν εὐκοπώτερον",
+"note": "comparative question: which is easier, to declare sins forgiven or to command walking"
+},
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "εὐκοπώτερος",
+"gloss": "easier"
+}
+]
+},
+{
+"id": "Mark.2.13a",
+"ref": "Mark.2.13",
+"end": "Mark.2.14",
+"heb": "καὶ παράγων εἶδεν Λευὶν τὸν τοῦ Ἁλφαίου καθήμενον ἐπὶ τὸ τελώνιον, καὶ λέγει αὐτῷ· Ἀκολούθει μοι. καὶ ἀναστὰς ἠκολούθησεν αὐτῷ",
+"gloss": "and passing by he saw Levi the son of Alphaeus sitting at the tax booth, and says to him: Follow me. And rising he followed him",
+"claim": "The narrator states that Jesus taught the crowd by the sea, and passing by he saw Levi son of Alphaeus at the tax booth and told him to follow him, and he rose and followed.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Levi",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing quoted speech"
+},
+"setting": "by the Sea of Galilee",
+"keyTerms": [
+{
+"lemma": "τελώνιον",
+"gloss": "tax booth"
+},
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+}
+]
+},
+{
+"id": "Mark.2.15a",
+"ref": "Mark.2.15",
+"end": "Mark.2.17",
+"heb": "πολλοὶ τελῶναι καὶ ἁμαρτωλοὶ συνανέκειντο τῷ Ἰησοῦ … Οὐ χρείαν ἔχουσιν οἱ ἰσχύοντες ἰατροῦ ἀλλ’ οἱ κακῶς ἔχοντες· οὐκ ἦλθον καλέσαι δικαίους ἀλλὰ ⸀ἁμαρτωλούς",
+"gloss": "many tax collectors and sinners were reclining with Jesus … Those who are strong have no need of a physician but those who are ill; I did not come to call righteous but sinners",
+"claim": "The narrator states that many tax collectors and sinners reclined with Jesus and his disciples in Levi's house; scribes of the Pharisees asked the disciples why he eats with them; Jesus answered that the healthy do not need a physician but the sick, and that he came not to call the righteous but sinners.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the scribes of the Pharisees",
+"evaluations": [
+{
+"evaluator": "scribes of the Pharisees",
+"of": "Jesus' table companions",
+"ref": "Mark.2.16",
+"note": "τελῶναι καὶ ἁμαρτωλοί"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "pronouncement story",
+"criterion": "objection followed by proverb and ἦλθον-saying"
+},
+"setting": "Levi's house",
+"ambiguity": "αὐτοῦ in 2:15 may refer to Levi's or Jesus' house.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+},
+{
+"lemma": "καλέω",
+"gloss": "call"
+}
+]
+},
+{
+"id": "Mark.2.18a",
+"ref": "Mark.2.18",
+"end": "Mark.2.20",
+"heb": "Διὰ τί οἱ μαθηταὶ Ἰωάννου καὶ οἱ ⸀μαθηταὶ τῶν Φαρισαίων νηστεύουσιν, οἱ δὲ σοὶ μαθηταὶ οὐ νηστεύουσιν; … ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος, καὶ τότε νηστεύσουσιν",
+"gloss": "Why do the disciples of John and the disciples of the Pharisees fast, but your disciples do not fast? … but days will come when the bridegroom is taken away from them, and then they will fast",
+"claim": "Asked why John's and the Pharisees' disciples fast while his do not, Jesus answers that the wedding guests cannot fast while the bridegroom is with them, but days will come when the bridegroom is taken away and then they will fast.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the questioners",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "pronouncement story",
+"criterion": "question followed by figurative answer"
+},
+"setting": "Galilee",
+"ambiguity": "The questioners are not identified.",
+"keyTerms": [
+{
+"lemma": "νηστεύω",
+"gloss": "fast"
+},
+{
+"lemma": "νυμφίος",
+"gloss": "bridegroom"
+},
+{
+"lemma": "ἀπαίρω",
+"gloss": "take away"
+}
+]
+},
+{
+"id": "Mark.2.21a",
+"ref": "Mark.2.21",
+"end": "Mark.2.22",
+"heb": "⸀Οὐδεὶς ἐπίβλημα ῥάκους ἀγνάφου ἐπιράπτει ἐπὶ ⸂ἱμάτιον παλαιόν⸃ … χεῖρον σχίσμα γίνεται … ἀλλὰ οἶνον νέον εἰς ἀσκοὺς ⸀καινούς",
+"gloss": "No one sews a patch of unshrunk cloth on an old garment … a worse tear happens … but new wine into new wineskins",
+"claim": "Jesus states that no one sews an unshrunk patch on an old garment, since it pulls away and a worse tear results, and no one puts new wine into old wineskins, since the wine bursts them and both are lost; new wine goes into fresh wineskins.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the questioners",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parabolic sayings",
+"criterion": "gnomic οὐδείς statements with εἰ δὲ μή consequences"
+},
+"setting": "Galilee",
+"priority": {
+"kind": "ranking",
+"heb": "χεῖρον σχίσμα γίνεται",
+"note": "comparative: the resulting tear is worse than the original"
+},
+"keyTerms": [
+{
+"lemma": "παλαιός",
+"gloss": "old"
+},
+{
+"lemma": "καινός",
+"gloss": "new"
+},
+{
+"lemma": "ἀσκός",
+"gloss": "wineskin"
+}
+]
+},
+{
+"id": "Mark.2.23a",
+"ref": "Mark.2.23",
+"end": "Mark.2.26",
+"heb": "ἤρξαντο⸃ ὁδὸν ποιεῖν τίλλοντες τοὺς στάχυας … Ἴδε τί ⸀ποιοῦσιν τοῖς σάββασιν ὃ οὐκ ἔξεστιν; … Οὐδέποτε ἀνέγνωτε τί ἐποίησεν Δαυὶδ … εἰσῆλθεν εἰς τὸν οἶκον τοῦ θεοῦ ἐπὶ Ἀβιαθὰρ ἀρχιερέως καὶ τοὺς ἄρτους τῆς προθέσεως ἔφαγεν, οὓς οὐκ ἔξεστιν φαγεῖν εἰ μὴ ⸂τοὺς ἱερεῖς⸃",
+"gloss": "began to make a way plucking the heads of grain … Look, why are they doing on the sabbath what is not lawful? … Did you never read what David did … he entered into the house of God in the time of Abiathar the high priest and ate the bread of presentation, which it is not lawful to eat except for the priests",
+"claim": "The narrator states that the disciples plucked grain on the sabbath and the Pharisees called it unlawful; Jesus asks whether they never read what David did when in need, entering the house of God in the time of Abiathar the high priest, eating the bread of the presence which only priests may lawfully eat, and giving it to those with him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "the Pharisees",
+"of": "the disciples",
+"ref": "Mark.2.24",
+"note": "doing what is not lawful on the sabbath"
+}
+],
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "controversy dialogue",
+"criterion": "accusation followed by question 'did you never read'"
+},
+"setting": "grain fields on a sabbath",
+"links": [
+{
+"ref": "1Sam.21.7",
+"type": "back_reference",
+"note": "David eats the holy bread (לֶחֶם הַפָּנִים) given by the priest; 1 Sam 21:2-7 names the priest Ahimelech, not Abiathar",
+"to": [
+"1Sam.21.5a"
+]
+},
+{
+"ref": "Lev.24.9",
+"type": "back_reference",
+"note": "οὐκ ἔξεστιν φαγεῖν εἰ μὴ τοὺς ἱερεῖς; Lev 24:9 MT וְהָיְתָה לְאַהֲרֹן וּלְבָנָיו וַאֲכָלֻהוּ",
+"to": [
+"Lev.24.5a"
+]
+}
+],
+"flag": {
+"reason": "ἐπὶ Ἀβιαθὰρ ἀρχιερέως differs from 1 Sam 21, which names Ahimelech; the sense of ἐπί ('in the time of' or 'in the passage about') is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "ἀναγινώσκω",
+"gloss": "read"
+},
+{
+"lemma": "πρόθεσις",
+"gloss": "presentation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.2.23a -> Lev.24.9: οὐκ ἔξεστιν φαγεῖν εἰ μὴ τοὺς ἱερεῖς"
+]
+},
+{
+"id": "Mark.2.27a",
+"ref": "Mark.2.27",
+"end": "Mark.2.28",
+"heb": "Τὸ σάββατον διὰ τὸν ἄνθρωπον ἐγένετο ⸀καὶ οὐχ ὁ ἄνθρωπος διὰ τὸ σάββατον … ὥστε κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου καὶ τοῦ σαββάτου",
+"gloss": "The sabbath came to be for the sake of the human, and not the human for the sake of the sabbath … so that the son of man is lord even of the sabbath",
+"claim": "Jesus tells the Pharisees that the sabbath came into being for the sake of humankind and not humankind for the sabbath, so that the son of man is lord even of the sabbath.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "chiastic antithesis followed by ὥστε conclusion"
+},
+"setting": "grain fields on a sabbath",
+"priority": {
+"kind": "ranking",
+"heb": "Τὸ σάββατον διὰ τὸν ἄνθρωπον ἐγένετο ⸀καὶ οὐχ ὁ ἄνθρωπος διὰ τὸ σάββατον",
+"note": "the sabbath exists for the sake of humankind, not the reverse; the son of man is lord over the sabbath"
+},
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "ἄνθρωπος",
+"gloss": "human being"
+},
+{
+"lemma": "κύριος",
+"gloss": "lord"
+}
+]
+},
+{
+"id": "Mark.3.1a",
+"ref": "Mark.3.1",
+"end": "Mark.3.5",
+"heb": "παρετήρουν αὐτὸν εἰ τοῖς σάββασιν θεραπεύσει αὐτόν, ἵνα ⸀κατηγορήσωσιν αὐτοῦ … Ἔξεστιν τοῖς σάββασιν ⸀ἀγαθοποιῆσαι ἢ κακοποιῆσαι, ψυχὴν σῶσαι ἢ ἀποκτεῖναι; οἱ δὲ ἐσιώπων … περιβλεψάμενος αὐτοὺς μετ’ ὀργῆς, συλλυπούμενος ἐπὶ τῇ πωρώσει τῆς καρδίας αὐτῶν",
+"gloss": "they were watching him whether he would heal him on the sabbath, so that they might accuse him … Is it lawful on the sabbath to do good or to do harm, to save a life or to kill? But they were silent … looking around at them with anger, grieved at the hardness of their heart",
+"claim": "The narrator states that in the synagogue, with a man with a withered hand present, people watched whether Jesus would heal on the sabbath in order to accuse him; Jesus asked whether it is lawful on the sabbath to do good or harm, to save life or kill, and they were silent; looking at them with anger, grieved at the hardness of their heart, he told the man to stretch out his hand and it was restored.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "those in the synagogue",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "those watching Jesus",
+"ref": "Mark.3.5",
+"note": "πώρωσις τῆς καρδίας, hardness of heart; Jesus looks at them μετ’ ὀργῆς"
+}
+],
+"subject": [
+"law",
+"humanity",
+"reality"
+],
+"form": {
+"label": "controversy and healing story",
+"criterion": "question on what is lawful followed by healing command"
+},
+"setting": "a synagogue, sabbath",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀κατηγορήσωσιν αὐτοῦ",
+"gloss": "so that they might accuse him",
+"class": "purpose",
+"who": "those watching (later named as Pharisees)"
+}
+],
+"ambiguity": "Those watching are not named until 3:6.",
+"keyTerms": [
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "πώρωσις",
+"gloss": "hardness"
+},
+{
+"lemma": "ὀργή",
+"gloss": "anger"
+}
+]
+},
+{
+"id": "Mark.3.6a",
+"ref": "Mark.3.6",
+"end": "Mark.3.6",
+"heb": "καὶ ἐξελθόντες οἱ Φαρισαῖοι ⸀εὐθὺς μετὰ τῶν Ἡρῳδιανῶν συμβούλιον ⸀ἐδίδουν κατ’ αὐτοῦ ὅπως αὐτὸν ἀπολέσωσιν.",
+"gloss": "And the Pharisees going out immediately were taking counsel with the Herodians against him, how they might destroy him.",
+"claim": "The narrator states that the Pharisees went out and at once took counsel with the Herodians against Jesus, how to destroy him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Pharisees and Herodians",
+"ref": "Mark.3.6",
+"note": "plot to destroy Jesus"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί connectives"
+},
+"setting": "after the synagogue healing",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως αὐτὸν ἀπολέσωσιν",
+"gloss": "how / so that they might destroy him",
+"class": "purpose",
+"who": "Pharisees and Herodians"
+}
+],
+"metaCandidate": "Herodians as partisans of the Herodian house (Josephus on Herod Antipas)",
+"keyTerms": [
+{
+"lemma": "συμβούλιον",
+"gloss": "counsel"
+},
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Mark.3.7a",
+"ref": "Mark.3.7",
+"end": "Mark.3.10",
+"heb": "πολὺ πλῆθος ἀπὸ τῆς Γαλιλαίας ⸀ἠκολούθησεν … περὶ Τύρον καὶ Σιδῶνα … ἵνα πλοιάριον προσκαρτερῇ αὐτῷ διὰ τὸν ὄχλον ἵνα μὴ θλίβωσιν αὐτόν … ὥστε ἐπιπίπτειν αὐτῷ ἵνα αὐτοῦ ἅψωνται ὅσοι εἶχον μάστιγας",
+"gloss": "a great multitude from Galilee followed … around Tyre and Sidon … that a small boat should stay ready for him because of the crowd, so that they would not crush him … so that they fell upon him in order to touch him, as many as had afflictions",
+"claim": "The narrator states that Jesus withdrew to the sea and a great multitude followed from Galilee, Judea, Jerusalem, Idumea, beyond the Jordan and around Tyre and Sidon; he told his disciples to keep a boat ready so the crowd would not crush him, for he had healed many and all with afflictions pressed on him to touch him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί connectives"
+},
+"setting": "by the Sea of Galilee",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πλοιάριον προσκαρτερῇ αὐτῷ",
+"gloss": "that a small boat should stay ready for him",
+"class": "content",
+"who": "Jesus (instruction to disciples)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ θλίβωσιν αὐτόν",
+"gloss": "so that they would not crush him",
+"class": "negative_purpose",
+"who": "Jesus"
+},
+{
+"marker": "hina",
+"heb": "ἵνα αὐτοῦ ἅψωνται",
+"gloss": "in order to touch him",
+"class": "purpose",
+"who": "the afflicted"
+}
+],
+"metaCandidate": "Regions named: Idumea, Perea, Tyre and Sidon (Roman-era geography; Josephus)",
+"keyTerms": [
+{
+"lemma": "πλῆθος",
+"gloss": "multitude"
+},
+{
+"lemma": "μάστιξ",
+"gloss": "affliction"
+},
+{
+"lemma": "πλοιάριον",
+"gloss": "small boat"
+}
+]
+},
+{
+"id": "Mark.3.11a",
+"ref": "Mark.3.11",
+"end": "Mark.3.12",
+"heb": "Σὺ εἶ ὁ υἱὸς τοῦ θεοῦ … πολλὰ ἐπετίμα αὐτοῖς ἵνα μὴ ⸂αὐτὸν φανερὸν⸃ ⸀ποιήσωσιν",
+"gloss": "You are the son of God … he strongly rebuked them that they should not make him known",
+"claim": "The narrator states that unclean spirits, whenever they saw Jesus, fell before him and cried out, 'You are the son of God,' and he strictly ordered them not to make him known.",
+"speaker": {
+"type": "other_being",
+"name": "unclean spirits",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "unclean spirits",
+"of": "Jesus",
+"ref": "Mark.3.11",
+"note": "ὁ υἱὸς τοῦ θεοῦ, the son of God"
+}
+],
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν/ἔλεγεν) introducing quoted speech"
+},
+"setting": "by the sea",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ⸂αὐτὸν φανερὸν⸃ ⸀ποιήσωσιν",
+"gloss": "that they should not make him known",
+"class": "content",
+"who": "Jesus (content of the rebuke)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+},
+{
+"lemma": "φανερός",
+"gloss": "known"
+}
+]
+},
+{
+"id": "Mark.3.13a",
+"ref": "Mark.3.13",
+"end": "Mark.3.15",
+"heb": "προσκαλεῖται οὓς ἤθελεν αὐτός … ἐποίησεν ⸀δώδεκα, ἵνα ὦσιν μετ’ αὐτοῦ καὶ ἵνα ἀποστέλλῃ αὐτοὺς κηρύσσειν … ἔχειν ⸀ἐξουσίαν ἐκβάλλειν τὰ δαιμόνια",
+"gloss": "he summons those whom he himself wanted … he made twelve, so that they might be with him and so that he might send them out to proclaim … and to have authority to cast out the demons",
+"claim": "The narrator states that Jesus went up the mountain, summoned those he wanted, and appointed twelve so that they might be with him and that he might send them to proclaim and to have authority to cast out demons.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί connectives"
+},
+"setting": "on the mountain",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὦσιν μετ’ αὐτοῦ",
+"gloss": "so that they might be with him",
+"class": "purpose",
+"who": "Jesus"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἀποστέλλῃ αὐτοὺς κηρύσσειν",
+"gloss": "so that he might send them to proclaim",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"divergence": "Some manuscripts add οὓς καὶ ἀποστόλους ὠνόμασεν after δώδεκα (marked ⸀); unverified.",
+"keyTerms": [
+{
+"lemma": "δώδεκα",
+"gloss": "twelve"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+}
+]
+},
+{
+"id": "Mark.3.16a",
+"ref": "Mark.3.16",
+"end": "Mark.3.19",
+"heb": "ἐπέθηκεν ⸂ὄνομα τῷ Σίμωνι⸃ Πέτρον … ἐπέθηκεν αὐτοῖς ⸀ὀνόματα Βοανηργές, ὅ ἐστιν Υἱοὶ Βροντῆς … Ἰούδαν ⸀Ἰσκαριώθ, ὃς καὶ παρέδωκεν αὐτόν",
+"gloss": "he gave the name Peter to Simon … he gave them names Boanerges, which is Sons of Thunder … Judas Iscariot, who also handed him over",
+"claim": "The narrator lists the twelve: Simon, named Peter; James son of Zebedee and his brother John, named Boanerges, 'Sons of Thunder'; Andrew, Philip, Bartholomew, Matthew, Thomas, James son of Alphaeus, Thaddaeus, Simon the Cananaean, and Judas Iscariot, who handed him over.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas Iscariot",
+"ref": "Mark.3.19",
+"note": "ὃς καὶ παρέδωκεν αὐτόν, who handed him over"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "name list joined by καί"
+},
+"setting": "on the mountain",
+"flag": {
+"reason": "The Semitic background of Βοανηργές is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "Βοανηργές",
+"gloss": "Boanerges"
+}
+]
+},
+{
+"id": "Mark.3.20a",
+"ref": "Mark.3.20",
+"end": "Mark.3.21",
+"heb": "ὥστε μὴ δύνασθαι αὐτοὺς ⸀μηδὲ ἄρτον φαγεῖν … ἀκούσαντες οἱ παρ’ αὐτοῦ ἐξῆλθον κρατῆσαι αὐτόν, ἔλεγον γὰρ ὅτι ἐξέστη",
+"gloss": "so that they were not able even to eat bread … hearing, those from his side went out to seize him, for they were saying: He is out of his mind",
+"claim": "The narrator states that the crowd gathered again at the house so that they could not even eat, and when those close to Jesus heard, they went out to restrain him, for they were saying he was out of his mind.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "those from his side (οἱ παρ’ αὐτοῦ)",
+"of": "Jesus",
+"ref": "Mark.3.21",
+"note": "ἐξέστη, he is beside himself"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί connectives"
+},
+"setting": "a house",
+"ambiguity": "οἱ παρ’ αὐτοῦ (his own people) and the subject of ἔλεγον (they or others) are not specified.",
+"keyTerms": [
+{
+"lemma": "ἐξίστημι",
+"gloss": "be beside oneself"
+},
+{
+"lemma": "κρατέω",
+"gloss": "seize"
+}
+]
+},
+{
+"id": "Mark.3.22a",
+"ref": "Mark.3.22",
+"end": "Mark.3.22",
+"heb": "καὶ οἱ γραμματεῖς οἱ ἀπὸ Ἱεροσολύμων καταβάντες ἔλεγον ὅτι Βεελζεβοὺλ ἔχει καὶ ὅτι ἐν τῷ ἄρχοντι τῶν δαιμονίων ἐκβάλλει τὰ δαιμόνια.",
+"gloss": "And the scribes who came down from Jerusalem were saying: He has Beelzebul, and: By the ruler of the demons he casts out the demons.",
+"claim": "The narrator states that scribes who had come down from Jerusalem said that Jesus has Beelzebul and casts out demons by the ruler of the demons.",
+"speaker": {
+"type": "human",
+"name": "scribes from Jerusalem",
+"mediator": null
+},
+"addressee": "unspecified hearers",
+"evaluations": [
+{
+"evaluator": "scribes from Jerusalem",
+"of": "Jesus",
+"ref": "Mark.3.22",
+"note": "Βεελζεβοὺλ ἔχει"
+}
+],
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν/ἔλεγεν) introducing quoted speech"
+},
+"setting": "Galilee, scribes from Jerusalem",
+"keyTerms": [
+{
+"lemma": "Βεελζεβούλ",
+"gloss": "Beelzebul"
+},
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+}
+]
+},
+{
+"id": "Mark.3.23a",
+"ref": "Mark.3.23",
+"end": "Mark.3.27",
+"heb": "Πῶς δύναται Σατανᾶς Σατανᾶν ἐκβάλλειν; … εἰ ὁ Σατανᾶς ἀνέστη ἐφ’ ἑαυτὸν καὶ ⸀ἐμερίσθη, οὐ δύναται ⸀στῆναι ἀλλὰ τέλος ἔχει … ἐὰν μὴ πρῶτον τὸν ἰσχυρὸν δήσῃ, καὶ τότε τὴν οἰκίαν αὐτοῦ ⸀διαρπάσει",
+"gloss": "How can Satan cast out Satan? … if Satan has risen against himself and been divided, he cannot stand but has an end … unless he first binds the strong man, and then he will plunder his house",
+"claim": "Jesus, speaking in parables, asks how Satan can cast out Satan, states that a kingdom or house divided against itself cannot stand, so if Satan rose against himself he could not stand but has an end, and that no one can plunder a strong man's house without first binding the strong man.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the scribes",
+"subject": [
+"reality"
+],
+"form": {
+"label": "parabolic argument",
+"criterion": "ἐν παραβολαῖς; conditional ἐάν clauses and rhetorical question"
+},
+"setting": "Galilee",
+"priority": {
+"kind": "ranking",
+"heb": "ἐὰν μὴ πρῶτον τὸν ἰσχυρὸν δήσῃ",
+"note": "temporal precedence: binding the strong man must come first, before plundering"
+},
+"keyTerms": [
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+},
+{
+"lemma": "μερίζω",
+"gloss": "divide"
+},
+{
+"lemma": "ἰσχυρός",
+"gloss": "strong"
+},
+{
+"lemma": "δέω",
+"gloss": "bind"
+}
+]
+},
+{
+"id": "Mark.3.28a",
+"ref": "Mark.3.28",
+"end": "Mark.3.30",
+"heb": "Ἀμὴν λέγω ὑμῖν ὅτι πάντα ἀφεθήσεται ⸂τοῖς υἱοῖς τῶν ἀνθρώπων, τὰ ἁμαρτήματα⸃ … ὃς δ’ ἂν βλασφημήσῃ εἰς τὸ πνεῦμα τὸ ἅγιον, οὐκ ἔχει ἄφεσιν εἰς τὸν αἰῶνα, ἀλλὰ ἔνοχός ἐστιν αἰωνίου ⸀ἁμαρτήματος … ὅτι ἔλεγον· Πνεῦμα ἀκάθαρτον ἔχει",
+"gloss": "Amen I say to you that all will be forgiven to the sons of men, the sins … but whoever blasphemes against the holy spirit does not have forgiveness forever, but is liable of an eternal sin … because they were saying: He has an unclean spirit",
+"claim": "Jesus declares that all sins and blasphemies will be forgiven to humans, but whoever blasphemes against the holy spirit never has forgiveness and is guilty of an eternal sin; the narrator explains that he said this because they were saying he has an unclean spirit.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the scribes",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "whoever blasphemes against the holy spirit",
+"ref": "Mark.3.29",
+"note": "ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "amen-saying with narrator's explanation",
+"criterion": "ἀμὴν λέγω ὑμῖν and ὅτι ἔλεγον explanatory clause"
+},
+"setting": "Galilee",
+"divergence": "Some manuscripts read κρίσεως for ἁμαρτήματος in 3:29 (marked ⸀); unverified.",
+"keyTerms": [
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἁμάρτημα",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Mark.3.31a",
+"ref": "Mark.3.31",
+"end": "Mark.3.35",
+"heb": "Τίς ἐστιν ἡ μήτηρ μου ⸀ἢ οἱ ἀδελφοί ⸀μου; … Ἴδε ἡ μήτηρ μου καὶ οἱ ἀδελφοί μου … ὃς ⸀γὰρ ἂν ποιήσῃ τὸ θέλημα τοῦ θεοῦ, οὗτος ἀδελφός μου καὶ ⸀ἀδελφὴ καὶ μήτηρ ἐστίν",
+"gloss": "Who is my mother or my brothers? … Look, my mother and my brothers … for whoever does the will of God, this one is my brother and sister and mother",
+"claim": "The narrator states that Jesus' mother and brothers stood outside calling for him; Jesus asked who his mother and brothers are and, looking at those seated around him, declared that whoever does the will of God is his brother, sister and mother.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd seated around him",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "pronouncement story",
+"criterion": "question followed by gesture and declaration"
+},
+"setting": "a house surrounded by a crowd",
+"keyTerms": [
+{
+"lemma": "μήτηρ",
+"gloss": "mother"
+},
+{
+"lemma": "ἀδελφός",
+"gloss": "brother"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "Mark.4.1a",
+"ref": "Mark.4.1",
+"end": "Mark.4.2",
+"heb": "συνάγεται πρὸς αὐτὸν ὄχλος ⸀πλεῖστος, ὥστε αὐτὸν ⸂εἰς πλοῖον ἐμβάντα⸃ καθῆσθαι ἐν τῇ θαλάσσῃ … ἐδίδασκεν αὐτοὺς ἐν παραβολαῖς πολλά",
+"gloss": "a very great crowd gathers to him, so that he, having embarked into a boat, sat on the sea … he was teaching them many things in parables",
+"claim": "The narrator states that Jesus again taught by the sea, and a very large crowd gathered so that he got into a boat and sat on the sea while the crowd was on the shore, and he taught them many things in parables.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/historic-present chain with καί connectives"
+},
+"setting": "Sea of Galilee shore",
+"priority": {
+"kind": "ranking",
+"heb": "ὄχλος ⸀πλεῖστος",
+"note": "superlative (elative) of size: a very great crowd"
+},
+"keyTerms": [
+{
+"lemma": "παραβολή",
+"gloss": "parable"
+},
+{
+"lemma": "διδάσκω",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "Mark.4.3a",
+"ref": "Mark.4.3",
+"end": "Mark.4.9",
+"heb": "Ἀκούετε. ἰδοὺ ἐξῆλθεν ὁ ⸀σπείρων σπεῖραι … ἄλλα ἔπεσεν εἰς τὴν γῆν τὴν καλήν, καὶ ἐδίδου καρπὸν … ⸂Ὃς ἔχει⸃ ὦτα ἀκούειν ἀκουέτω",
+"gloss": "Listen! Behold the sower went out to sow … other seeds fell into the good soil and were giving fruit … whoever has ears to hear, let him hear",
+"claim": "Jesus tells the parable of the sower: seed fell on the path and birds ate it, on rocky ground where it sprang up and withered for lack of root, among thorns which choked it so it bore no fruit, and on good soil where it grew and bore thirty, sixty and a hundredfold; he adds, 'Whoever has ears to hear, let him hear.'",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced by ἀκούετε / ἔλεγεν, told ἐν παραβολαῖς"
+},
+"setting": "from a boat on the Sea of Galilee",
+"keyTerms": [
+{
+"lemma": "σπείρω",
+"gloss": "sow"
+},
+{
+"lemma": "καρπός",
+"gloss": "fruit"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "Mark.4.10a",
+"ref": "Mark.4.10",
+"end": "Mark.4.12",
+"heb": "Ὑμῖν ⸂τὸ μυστήριον δέδοται⸃ τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς τὰ πάντα γίνεται … ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν, καὶ ἀκούοντες ἀκούωσι καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ ⸀αὐτοῖς",
+"gloss": "To you the mystery of the kingdom of God has been given; but to those outside everything comes in parables … so that seeing they may see and not perceive, and hearing they may hear and not understand, lest they turn and it be forgiven them",
+"claim": "Asked by those around him with the twelve about the parables, Jesus tells them that the mystery of the kingdom of God has been given to them, but to those outside everything comes in parables, so that seeing they see and do not perceive, hearing they hear and do not understand, lest they turn and be forgiven.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "those around him with the twelve",
+"subject": [
+"god_purposes",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "private explanation",
+"criterion": "κατὰ μόνας setting; δέδοται contrast followed by ἵνα clause"
+},
+"setting": "alone with the twelve and others around him",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν",
+"gloss": "so that seeing they may see and not perceive",
+"class": "purpose",
+"who": "unstated; the giving of everything in parables to those outside"
+},
+{
+"marker": "other",
+"heb": "μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ ⸀αὐτοῖς",
+"gloss": "lest they turn and it be forgiven them",
+"class": "negative_purpose",
+"who": "unstated"
+}
+],
+"links": [
+{
+"ref": "Isa.6.9",
+"type": "quotation",
+"note": "βλέποντες βλέπωσι ... ἀκούοντες ἀκούωσι ... μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν; Isa 6:9-10 MT שִׁמְעוּ שָׁמוֹעַ ... וּרְאוּ רָאוֹ ... פֶּן ... וָשָׁב וְרָפָא לוֹ; Mark's ἀφεθῇ αὐτοῖς agrees with neither the Hebrew (רָפָא, heal) nor the Greek OT (ἰάσομαι); unmarked; unverified",
+"to": [
+"Isa.6.8a"
+]
+}
+],
+"ambiguity": "The agent behind the purpose (God or Jesus) is not named; δέδοται is a passive with unnamed giver.",
+"flag": {
+"reason": "Whether ἵνα here is purpose or result is debated; classified as purpose from the syntax; the Isaiah allusion's wording is unverified."
+},
+"keyTerms": [
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "παραβολή",
+"gloss": "parable"
+},
+{
+"lemma": "συνίημι",
+"gloss": "understand"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Mark.4.10a -> Isa.6.9: ἰάσομαι",
+"link_words_not_in_target: Mark.4.10a -> Isa.6.9: βλέποντες βλέπωσι",
+"link_words_not_in_target: Mark.4.10a -> Isa.6.9: ἀκούοντες ἀκούωσι",
+"link_words_not_in_target: Mark.4.10a -> Isa.6.9: μὴ συνιῶσιν",
+"link_words_not_in_target: Mark.4.10a -> Isa.6.9: μήποτε ἐπιστρέψωσιν",
+"link_words_not_in_target: Mark.4.10a -> Isa.6.9: ἀφεθῇ αὐτοῖς"
+]
+},
+{
+"id": "Mark.4.13a",
+"ref": "Mark.4.13",
+"end": "Mark.4.20",
+"heb": "Οὐκ οἴδατε τὴν παραβολὴν ταύτην, καὶ πῶς πάσας τὰς παραβολὰς γνώσεσθε; … ὁ σπείρων τὸν λόγον σπείρει … ἔρχεται ὁ Σατανᾶς καὶ αἴρει τὸν λόγον … αἱ μέριμναι τοῦ ⸀αἰῶνος καὶ ἡ ἀπάτη τοῦ πλούτου … οἵτινες ἀκούουσιν τὸν λόγον καὶ παραδέχονται καὶ καρποφοροῦσιν",
+"gloss": "Do you not know this parable, and how will you know all the parables? … the sower sows the word … Satan comes and takes away the word … the cares of the age and the deceit of wealth … who hear the word and accept it and bear fruit",
+"claim": "Jesus asks whether they do not understand this parable and explains: the sower sows the word; on the path Satan takes it away; on rocky ground hearers receive it with joy but fall away under affliction or persecution; among thorns the cares of the age, the deceit of wealth and other desires choke it; on good soil hearers accept the word and bear fruit thirty, sixty and a hundredfold.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "those around him with the twelve",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "those asking",
+"ref": "Mark.4.13",
+"note": "they do not understand the parable"
+}
+],
+"subject": [
+"humanity",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "allegorical interpretation",
+"criterion": "οὗτοί εἰσιν identifications of each element"
+},
+"setting": "private explanation",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+},
+{
+"lemma": "πλοῦτος",
+"gloss": "wealth"
+},
+{
+"lemma": "καρποφορέω",
+"gloss": "bear fruit"
+}
+]
+},
+{
+"id": "Mark.4.21a",
+"ref": "Mark.4.21",
+"end": "Mark.4.23",
+"heb": "Μήτι ⸂ἔρχεται ὁ λύχνος⸃ ἵνα ὑπὸ τὸν μόδιον τεθῇ ἢ ὑπὸ τὴν κλίνην, οὐχ ἵνα ἐπὶ τὴν λυχνίαν ⸀τεθῇ; … οὐ γάρ ἐστιν ⸀κρυπτὸν ἐὰν μὴ ⸀ἵνα φανερωθῇ, οὐδὲ ἐγένετο ἀπόκρυφον ἀλλ’ ἵνα ⸂ἔλθῃ εἰς φανερόν⸃",
+"gloss": "Does the lamp come so that it be put under the measuring basket or under the bed, not so that it be put on the lampstand? … for there is nothing hidden except so that it be made manifest, nor did anything become secret except so that it come into the open",
+"claim": "Jesus asks whether a lamp is brought to be put under a basket or bed rather than on a lampstand, and states that nothing is hidden except to be made manifest and nothing secret except to come into the open; whoever has ears to hear should hear.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his hearers",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "parabolic sayings",
+"criterion": "rhetorical question with μήτι and gnomic γάρ statement"
+},
+"setting": "teaching by the sea",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑπὸ τὸν μόδιον τεθῇ",
+"gloss": "so that it be put under the basket",
+"class": "purpose",
+"who": "whoever brings the lamp (rejected option)"
+},
+{
+"marker": "hina",
+"heb": "οὐχ ἵνα ἐπὶ τὴν λυχνίαν ⸀τεθῇ",
+"gloss": "not so that it be put on the lampstand?",
+"class": "purpose",
+"who": "whoever brings the lamp"
+},
+{
+"marker": "hina",
+"heb": "ἐὰν μὴ ⸀ἵνα φανερωθῇ",
+"gloss": "except so that it be made manifest",
+"class": "exceptive",
+"who": "unstated"
+},
+{
+"marker": "hina",
+"heb": "ἀλλ’ ἵνα ⸂ἔλθῃ εἰς φανερόν⸃",
+"gloss": "but so that it come into the open",
+"class": "purpose",
+"who": "unstated"
+}
+],
+"ambiguity": "The addressees in 4:21 may be the inner group of 4:10 or the crowd.",
+"keyTerms": [
+{
+"lemma": "λύχνος",
+"gloss": "lamp"
+},
+{
+"lemma": "κρυπτός",
+"gloss": "hidden"
+},
+{
+"lemma": "φανερόω",
+"gloss": "make manifest"
+}
+]
+},
+{
+"id": "Mark.4.24a",
+"ref": "Mark.4.24",
+"end": "Mark.4.25",
+"heb": "Βλέπετε τί ἀκούετε. ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν καὶ προστεθήσεται ⸀ὑμῖν … ὃς γὰρ ⸀ἔχει, δοθήσεται αὐτῷ· καὶ ὃς οὐκ ἔχει, καὶ ⸀ὃ ἔχει ἀρθήσεται ἀπ’ αὐτοῦ",
+"gloss": "Watch what you hear. With the measure you measure it will be measured to you and added to you … for whoever has, it will be given to him; and whoever does not have, even what he has will be taken from him",
+"claim": "Jesus tells his hearers to take care what they hear, that the measure they use will be measured to them with more added, and that to the one who has more will be given while from the one who has not even what he has will be taken.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his hearers",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "gnomic sayings",
+"criterion": "imperative followed by proverbial measure saying and γάρ clause"
+},
+"setting": "teaching by the sea",
+"ambiguity": "The agent of the passive verbs is not named.",
+"keyTerms": [
+{
+"lemma": "μέτρον",
+"gloss": "measure"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+},
+{
+"lemma": "προστίθημι",
+"gloss": "add"
+}
+]
+},
+{
+"id": "Mark.4.26a",
+"ref": "Mark.4.26",
+"end": "Mark.4.29",
+"heb": "Οὕτως ἐστὶν ἡ βασιλεία τοῦ θεοῦ ⸀ὡς ἄνθρωπος βάλῃ τὸν σπόρον ἐπὶ τῆς γῆς … ⸀αὐτομάτη ἡ γῆ καρποφορεῖ … ⸀εὐθὺς ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός",
+"gloss": "Thus is the kingdom of God, as if a man should cast the seed on the earth … by itself the earth bears fruit … immediately he sends out the sickle, because the harvest has come",
+"claim": "Jesus states that the kingdom of God is like a man who scatters seed and sleeps and rises while the seed sprouts and grows without his knowing how, the earth bearing fruit by itself, blade, ear and full grain, and when the fruit is ready he sends in the sickle, because the harvest has come.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his hearers",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced by ἀκούετε / ἔλεγεν, told ἐν παραβολαῖς"
+},
+"setting": "teaching by the sea",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον χόρτον, ⸂εἶτα στάχυν, εἶτα⸃ ⸂πλήρης σῖτον⸃",
+"note": "sequence of growth: first blade, then ear, then full grain"
+},
+"links": [
+{
+"ref": "Joel.4.13",
+"type": "callback",
+"note": "ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός; Joel 4:13 MT שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר, LXX ἐξαποστείλατε δρέπανα ὅτι παρέστηκεν τρύγητος; unmarked; unverified",
+"to": [
+"Joel.4.13a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked echo of Joel 4:13; wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "σπόρος",
+"gloss": "seed"
+},
+{
+"lemma": "αὐτόματος",
+"gloss": "by itself"
+},
+{
+"lemma": "θερισμός",
+"gloss": "harvest"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.4.26a -> Joel.4.13: ἀποστέλλει τὸ δρέπανον",
+"link_words_not_in_target: Mark.4.26a -> Joel.4.13: ὅτι παρέστηκεν ὁ θερισμός",
+"link_words_not_in_target: Mark.4.26a -> Joel.4.13: ἐξαποστείλατε δρέπανα ὅτι παρέστηκεν τρύ"
+]
+},
+{
+"id": "Mark.4.30a",
+"ref": "Mark.4.30",
+"end": "Mark.4.32",
+"heb": "Πῶς ὁμοιώσωμεν τὴν βασιλείαν τοῦ θεοῦ … ⸂μικρότερον ὂν⸃ πάντων τῶν ⸀σπερμάτων τῶν ἐπὶ τῆς γῆς … γίνεται ⸂μεῖζον πάντων τῶν λαχάνων⸃ καὶ ποιεῖ κλάδους μεγάλους, ὥστε δύνασθαι ὑπὸ τὴν σκιὰν αὐτοῦ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνοῦν",
+"gloss": "How shall we liken the kingdom of God … being smaller than all the seeds that are on the earth … it becomes greater than all the garden plants and makes great branches, so that the birds of the heaven can nest under its shade",
+"claim": "Jesus likens the kingdom of God to a mustard seed, which when sown is smaller than all seeds on the earth, but when sown grows up and becomes greater than all garden plants, with great branches so that the birds of heaven can nest in its shade.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his hearers",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced by ἀκούετε / ἔλεγεν, told ἐν παραβολαῖς"
+},
+"setting": "teaching by the sea",
+"priority": {
+"kind": "ranking",
+"heb": "⸂μικρότερον ὂν⸃ πάντων τῶν ⸀σπερμάτων … ⸂μεῖζον πάντων τῶν λαχάνων⸃",
+"note": "comparatives: the mustard seed is smaller than all seeds when sown and becomes greater than all garden plants"
+},
+"links": [
+{
+"ref": "Dan.4.9",
+"type": "callback",
+"note": "birds of heaven dwelling under its shade/branches; Dan 4:9 Aramaic תְּחֹתוֹהִי תַּטְלֵל חֵיוַת בָּרָא וּבְעַנְפוֹהִי יְדֻרוּן צִפֲּרֵי שְׁמַיָּא; unmarked; unverified",
+"to": [
+"Dan.4.7a"
+]
+},
+{
+"ref": "Ezek.17.23",
+"type": "callback",
+"note": "ὑπὸ τὴν σκιὰν ... τὰ πετεινὰ ... κατασκηνοῦν; Ezek 17:23 MT בְּצֵל דָּלִיּוֹתָיו תִּשְׁכֹּנָּה; unmarked; unverified",
+"to": [
+"Ezek.17.22a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked echoes of Dan 4 and Ezek 17; wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "κόκκος",
+"gloss": "grain, seed"
+},
+{
+"lemma": "σίναπι",
+"gloss": "mustard"
+},
+{
+"lemma": "κατασκηνόω",
+"gloss": "nest"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.4.30a -> Ezek.17.23: ὑπὸ τὴν σκιὰν",
+"link_words_not_in_target: Mark.4.30a -> Ezek.17.23: τὰ πετεινὰ",
+"link_words_not_in_target: Mark.4.30a -> Ezek.17.23: κατασκηνοῦν"
+]
+},
+{
+"id": "Mark.4.33a",
+"ref": "Mark.4.33",
+"end": "Mark.4.34",
+"heb": "τοιαύταις παραβολαῖς πολλαῖς ἐλάλει αὐτοῖς τὸν λόγον, καθὼς ἠδύναντο ἀκούειν … χωρὶς δὲ παραβολῆς οὐκ ἐλάλει αὐτοῖς, κατ’ ἰδίαν δὲ τοῖς ⸂ἰδίοις μαθηταῖς⸃ ἐπέλυεν πάντα",
+"gloss": "with many such parables he was speaking the word to them, as they were able to hear … without a parable he was not speaking to them, but privately to his own disciples he was explaining everything",
+"claim": "The narrator states that Jesus spoke the word to them with many such parables as they were able to hear, did not speak to them without a parable, and privately explained everything to his own disciples.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfects of habitual action"
+},
+"setting": "Jesus' teaching ministry by the sea",
+"keyTerms": [
+{
+"lemma": "παραβολή",
+"gloss": "parable"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ἐπιλύω",
+"gloss": "explain"
+}
+]
+},
+{
+"id": "Mark.4.35a",
+"ref": "Mark.4.35",
+"end": "Mark.4.39",
+"heb": "Διέλθωμεν εἰς τὸ πέραν … γίνεται λαῖλαψ ⸂μεγάλη ἀνέμου⸃ … Διδάσκαλε, οὐ μέλει σοι ὅτι ἀπολλύμεθα; … ἐπετίμησεν τῷ ἀνέμῳ καὶ εἶπεν τῇ θαλάσσῃ· Σιώπα, πεφίμωσο. καὶ ἐκόπασεν ὁ ἄνεμος, καὶ ἐγένετο γαλήνη μεγάλη",
+"gloss": "Let us go across to the other side … a great windstorm arises … Teacher, does it not matter to you that we are perishing? … he rebuked the wind and said to the sea: Be silent, be muzzled. And the wind ceased, and there was a great calm",
+"claim": "The narrator states that at evening Jesus said they should cross to the other side; a great windstorm arose and the boat was filling with water while he slept on the cushion in the stern; the disciples woke him asking whether he did not care that they were perishing; he rebuked the wind and told the sea, 'Be silent, be muzzled,' and the wind stopped and there was a great calm.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "miracle story",
+"criterion": "crisis, appeal, command, and stated result"
+},
+"setting": "crossing the Sea of Galilee, evening",
+"metaCandidate": "First-century Galilean boat (Ginosar boat); sudden storms on the Sea of Galilee",
+"keyTerms": [
+{
+"lemma": "λαῖλαψ",
+"gloss": "windstorm"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+},
+{
+"lemma": "φιμόω",
+"gloss": "muzzle"
+},
+{
+"lemma": "γαλήνη",
+"gloss": "calm"
+}
+]
+},
+{
+"id": "Mark.4.40a",
+"ref": "Mark.4.40",
+"end": "Mark.4.41",
+"heb": "Τί δειλοί ἐστε; ⸀οὔπω ἔχετε πίστιν; … Τίς ἄρα οὗτός ἐστιν ὅτι καὶ ὁ ἄνεμος καὶ ἡ θάλασσα ⸀ὑπακούει αὐτῷ;",
+"gloss": "Why are you cowardly? Do you not yet have faith? … Who then is this, that even the wind and the sea obey him?",
+"claim": "Jesus asks the disciples why they are afraid and whether they still have no faith; the narrator states that they feared a great fear and said to one another, 'Who then is this, that even the wind and the sea obey him?'",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the disciples",
+"ref": "Mark.4.40",
+"note": "δειλοί; οὔπω ἔχετε πίστιν"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν/ἔλεγεν) introducing quoted speech"
+},
+"setting": "in the boat after the calm",
+"keyTerms": [
+{
+"lemma": "δειλός",
+"gloss": "cowardly"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "ὑπακούω",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Mark.5.1a",
+"ref": "Mark.5.1",
+"end": "Mark.5.5",
+"heb": "εἰς τὴν χώραν τῶν ⸀Γερασηνῶν … ἐκ τῶν μνημείων ἄνθρωπος ἐν πνεύματι ἀκαθάρτῳ … οὐδεὶς ἐδύνατο αὐτὸν δῆσαι … ἦν κράζων καὶ κατακόπτων ἑαυτὸν λίθοις",
+"gloss": "into the region of the Gerasenes … out of the tombs a man in an unclean spirit … no one was able to bind him … he was crying out and cutting himself with stones",
+"claim": "The narrator states that on arrival in the region of the Gerasenes a man with an unclean spirit met Jesus from the tombs; he lived among the tombs, no chain could hold him, and night and day he cried out and cut himself with stones.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "East shore of the sea, the region of the Gerasenes, after the crossing of Mark 4.35-41.",
+"divergence": "Place name: SBL Γερασηνῶν; known variants Γαδαρηνῶν and Γεργεσηνῶν in other manuscripts.",
+"metaCandidate": "Location of Gerasa / Gadara / Gergesa relative to the Sea of Galilee (Decapolis archaeology)",
+"flag": {
+"reason": "Textual variant in the place name (unverified at this stage)."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+},
+{
+"lemma": "μνῆμα",
+"gloss": "tomb"
+}
+]
+},
+{
+"id": "Mark.5.6a",
+"ref": "Mark.5.6",
+"end": "Mark.5.8",
+"heb": "προσεκύνησεν … Τί ἐμοὶ καὶ σοί, Ἰησοῦ υἱὲ τοῦ θεοῦ τοῦ ὑψίστου; ὁρκίζω σε τὸν θεόν, μή με βασανίσῃς … Ἔξελθε τὸ πνεῦμα τὸ ἀκάθαρτον ἐκ τοῦ ἀνθρώπου",
+"gloss": "he bowed down … What to me and to you, Jesus, Son of God the Most High? I adjure you by God, do not torment me … Come out, the unclean spirit, from the man",
+"claim": "The narrator states that the man ran and bowed before Jesus and cried out, naming him 'Jesus, Son of God the Most High' and adjuring him by God not to torment him, because Jesus had been commanding the unclean spirit to come out of the man.",
+"speaker": {
+"type": "other_being",
+"name": "unclean spirit (through the man)",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "unclean spirit",
+"of": "Jesus",
+"ref": "Mark.5.7",
+"note": "calls him 'Son of God the Most High' (υἱὲ τοῦ θεοῦ τοῦ ὑψίστου)"
+}
+],
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "East shore of the sea, the region of the Gerasenes, after the crossing of Mark 4.35-41.",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ θεοῦ τοῦ ὑψίστου",
+"note": "superlative ὕψιστος: God designated as the highest"
+},
+"ambiguity": "The speaker is the man, but the content (and 5.8) presents the unclean spirit as the voice.",
+"keyTerms": [
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "ὕψιστος",
+"gloss": "most high"
+},
+{
+"lemma": "ὁρκίζω",
+"gloss": "adjure"
+},
+{
+"lemma": "βασανίζω",
+"gloss": "torment"
+}
+]
+},
+{
+"id": "Mark.5.9a",
+"ref": "Mark.5.9",
+"end": "Mark.5.10",
+"heb": "Λεγιὼν ὄνομά μοι, ὅτι πολλοί ἐσμεν … ἵνα μὴ ⸀αὐτὰ ἀποστείλῃ ἔξω τῆς χώρας",
+"gloss": "Legion is my name, for we are many … that he not send them out of the region",
+"claim": "In answer to Jesus' question the spirit says its name is Legion 'because we are many', and begs Jesus not to send them out of the region.",
+"speaker": {
+"type": "other_being",
+"name": "unclean spirit",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "East shore of the sea, the region of the Gerasenes, after the crossing of Mark 4.35-41.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ⸀αὐτὰ ἀποστείλῃ ἔξω τῆς χώρας",
+"gloss": "that he not send them out of the region",
+"class": "content",
+"who": "the spirits' request"
+}
+],
+"metaCandidate": "Latin legio as a Roman military unit (loanword); legions stationed in the region",
+"keyTerms": [
+{
+"lemma": "λεγιών",
+"gloss": "legion"
+},
+{
+"lemma": "πολύς",
+"gloss": "many"
+}
+]
+},
+{
+"id": "Mark.5.11a",
+"ref": "Mark.5.11",
+"end": "Mark.5.13",
+"heb": "ἀγέλη χοίρων μεγάλη … Πέμψον ἡμᾶς εἰς τοὺς χοίρους, ἵνα εἰς αὐτοὺς εἰσέλθωμεν … καὶ ἐπέτρεψεν … ὡς δισχίλιοι, καὶ ἐπνίγοντο ἐν τῇ θαλάσσῃ",
+"gloss": "a great herd of pigs … Send us into the pigs, that we may enter them … and he permitted … about two thousand, and they were drowned in the sea",
+"claim": "The spirits ask to be sent into a large herd of pigs grazing by the mountain; Jesus permits it, and the narrator states that the spirits entered the pigs and the herd of about two thousand rushed down the slope into the sea and drowned.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "East shore of the sea, the region of the Gerasenes, after the crossing of Mark 4.35-41.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εἰς αὐτοὺς εἰσέλθωμεν",
+"gloss": "that we may enter into them",
+"class": "purpose",
+"who": "the unclean spirits"
+}
+],
+"keyTerms": [
+{
+"lemma": "χοῖρος",
+"gloss": "pig"
+},
+{
+"lemma": "ἐπιτρέπω",
+"gloss": "permit"
+},
+{
+"lemma": "πνίγω",
+"gloss": "drown"
+}
+]
+},
+{
+"id": "Mark.5.14a",
+"ref": "Mark.5.14",
+"end": "Mark.5.17",
+"heb": "θεωροῦσιν τὸν δαιμονιζόμενον ⸀καθήμενον ἱματισμένον καὶ σωφρονοῦντα … καὶ ἐφοβήθησαν … ἤρξαντο παρακαλεῖν αὐτὸν ἀπελθεῖν ἀπὸ τῶν ὁρίων αὐτῶν",
+"gloss": "they see the demonized man sitting, clothed and of sound mind … and they were afraid … they began to beg him to depart from their borders",
+"claim": "The narrator states that the herders reported in city and country; the people came, saw the former demoniac seated, clothed and sane, were afraid, heard the account, and begged Jesus to leave their region.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "East shore of the sea, the region of the Gerasenes, after the crossing of Mark 4.35-41.",
+"keyTerms": [
+{
+"lemma": "σωφρονέω",
+"gloss": "be of sound mind"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Mark.5.18a",
+"ref": "Mark.5.18",
+"end": "Mark.5.20",
+"heb": "ἵνα ⸂μετ’ αὐτοῦ ᾖ⸃ … Ὕπαγε εἰς τὸν οἶκόν σου πρὸς τοὺς σούς, καὶ ⸀ἀπάγγειλον αὐτοῖς ὅσα ⸂ὁ κύριός σοι⸃ πεποίηκεν καὶ ἠλέησέν σε … ἤρξατο κηρύσσειν ἐν τῇ Δεκαπόλει ὅσα ἐποίησεν αὐτῷ ὁ Ἰησοῦς",
+"gloss": "that he might be with him … Go to your house, to your own, and report to them how much the Lord has done for you and had mercy on you … he began to proclaim in the Decapolis how much Jesus had done for him",
+"claim": "The healed man begs to be with Jesus; Jesus refuses and tells him to report to his own people what 'the Lord' has done for him and how he had mercy on him; the narrator states that he proclaimed in the Decapolis what Jesus had done for him, and all marvelled.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the healed man",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Embarkation on the Gerasene shore; the Decapolis.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸂μετ’ αὐτοῦ ᾖ⸃",
+"gloss": "that he might be with him",
+"class": "content",
+"who": "the healed man's request"
+}
+],
+"metaCandidate": "Decapolis as a group of Hellenistic cities (Pliny, Natural History 5.74)",
+"ambiguity": "Jesus says 'the Lord' (ὁ κύριος) did this; the narrator reports the man proclaiming what 'Jesus' did. The text leaves the relation of the two expressions unstated.",
+"keyTerms": [
+{
+"lemma": "κύριος",
+"gloss": "lord"
+},
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+},
+{
+"lemma": "κηρύσσω",
+"gloss": "proclaim"
+}
+]
+},
+{
+"id": "Mark.5.21a",
+"ref": "Mark.5.21",
+"end": "Mark.5.24",
+"heb": "εἷς τῶν ἀρχισυναγώγων, ὀνόματι Ἰάϊρος … Τὸ θυγάτριόν μου ἐσχάτως ἔχει, ἵνα ἐλθὼν ἐπιθῇς ⸂τὰς χεῖρας αὐτῇ⸃ ⸀ἵνα σωθῇ καὶ ⸀ζήσῃ",
+"gloss": "one of the synagogue rulers, by name Jairus … My little daughter is at the point of death; that coming you lay your hands on her that she may be saved and live",
+"claim": "The narrator states that after the crossing a crowd gathered by the sea, and Jairus, a synagogue ruler, fell at Jesus' feet begging him to come and lay hands on his dying daughter so that she would be saved and live; Jesus went with him, with a crowd pressing on him.",
+"speaker": {
+"type": "human",
+"name": "Jairus",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Western shore after the return crossing; crowd by the sea.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐλθὼν ἐπιθῇς ⸂τὰς χεῖρας αὐτῇ⸃",
+"gloss": "that coming you lay hands on her",
+"class": "content",
+"who": "Jairus' request (imperatival)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα σωθῇ καὶ ⸀ζήσῃ",
+"gloss": "that she may be saved and live",
+"class": "purpose",
+"who": "Jairus"
+}
+],
+"metaCandidate": "Office of archisynagogos (Theodotus inscription, Jerusalem)",
+"keyTerms": [
+{
+"lemma": "ἀρχισυνάγωγος",
+"gloss": "synagogue ruler"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Mark.5.25a",
+"ref": "Mark.5.25",
+"end": "Mark.5.29",
+"heb": "γυνὴ οὖσα ἐν ῥύσει αἵματος ⸂δώδεκα ἔτη⸃ … πολλὰ παθοῦσα ὑπὸ πολλῶν ἰατρῶν καὶ δαπανήσασα τὰ παρ’ αὐτῆς πάντα καὶ μηδὲν ὠφεληθεῖσα ἀλλὰ μᾶλλον εἰς τὸ χεῖρον ἐλθοῦσα … Ἐὰν ἅψωμαι κἂν τῶν ἱματίων αὐτοῦ⸃ σωθήσομαι … ἐξηράνθη ἡ πηγὴ τοῦ αἵματος αὐτῆς, καὶ ἔγνω τῷ σώματι ὅτι ἴαται ἀπὸ τῆς μάστιγος",
+"gloss": "a woman being in a flow of blood twelve years … having suffered much under many physicians … If I touch even his garments I shall be saved … the source of her blood was dried up, and she knew in her body that she was healed of the affliction",
+"claim": "The narrator states that a woman with a twelve-year flow of blood, worsened despite spending all on many physicians, touched Jesus' garment from behind, saying to herself that touching his garments would save her, and immediately the flow stopped and she knew in her body she was healed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "In the crowd on the way to Jairus' house.",
+"keyTerms": [
+{
+"lemma": "ῥύσις",
+"gloss": "flow"
+},
+{
+"lemma": "ἱμάτιον",
+"gloss": "garment"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+},
+{
+"lemma": "μάστιξ",
+"gloss": "affliction"
+}
+]
+},
+{
+"id": "Mark.5.30a",
+"ref": "Mark.5.30",
+"end": "Mark.5.34",
+"heb": "ἐπιγνοὺς ἐν ἑαυτῷ τὴν ἐξ αὐτοῦ δύναμιν ἐξελθοῦσαν … εἶπεν αὐτῷ πᾶσαν τὴν ἀλήθειαν … Θυγάτηρ, ἡ πίστις σου σέσωκέν σε· ὕπαγε εἰς εἰρήνην, καὶ ἴσθι ὑγιὴς ἀπὸ τῆς μάστιγός σου",
+"gloss": "knowing in himself the power gone out from him … she told him the whole truth … Daughter, your faith has saved you; go in peace, and be healthy from your affliction",
+"claim": "The narrator states that Jesus perceived power had gone out from him and asked who touched his garments; the disciples object because of the crowd; the woman, afraid, told him the whole truth, and Jesus tells her that her faith has saved her and that she is to go in peace, healed of her affliction.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the woman",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the woman",
+"ref": "Mark.5.34",
+"note": "addresses her as 'Daughter' and says 'your faith has saved you'"
+}
+],
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "In the crowd on the way to Jairus' house.",
+"keyTerms": [
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Mark.5.35a",
+"ref": "Mark.5.35",
+"end": "Mark.5.37",
+"heb": "Ἡ θυγάτηρ σου ἀπέθανεν· τί ἔτι σκύλλεις τὸν διδάσκαλον … Μὴ φοβοῦ, μόνον πίστευε … οὐκ ἀφῆκεν οὐδένα ⸂μετ’ αὐτοῦ⸃ συνακολουθῆσαι εἰ μὴ ⸀τὸν Πέτρον καὶ Ἰάκωβον καὶ Ἰωάννην τὸν ἀδελφὸν Ἰακώβου",
+"gloss": "Your daughter has died; why still trouble the teacher? … Do not fear, only believe … he allowed no one to follow with him except Peter and James and John the brother of James",
+"claim": "Messengers from Jairus' house report the daughter dead; Jesus, overhearing, tells Jairus not to fear but only to believe, and the narrator states that he let none follow except Peter, James and John.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Jairus",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "On the road to Jairus' house.",
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "ἀποθνῄσκω",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Mark.5.38a",
+"ref": "Mark.5.38",
+"end": "Mark.5.40",
+"heb": "Τί θορυβεῖσθε καὶ κλαίετε; τὸ παιδίον οὐκ ἀπέθανεν ἀλλὰ καθεύδει … καὶ κατεγέλων αὐτοῦ",
+"gloss": "Why are you in uproar and weeping? The child has not died but sleeps … and they laughed at him",
+"claim": "At the house Jesus tells the mourners that the child is not dead but sleeping; they laugh at him; he puts them all out and enters with the parents and his companions where the child was.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the mourners",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "The house of the synagogue ruler.",
+"keyTerms": [
+{
+"lemma": "καθεύδω",
+"gloss": "sleep"
+},
+{
+"lemma": "καταγελάω",
+"gloss": "laugh at"
+},
+{
+"lemma": "θόρυβος",
+"gloss": "uproar"
+}
+]
+},
+{
+"id": "Mark.5.41a",
+"ref": "Mark.5.41",
+"end": "Mark.5.43",
+"heb": "Ταλιθα ⸀κουμ, ὅ ἐστιν μεθερμηνευόμενον· Τὸ κοράσιον, σοὶ λέγω, ⸀ἔγειρε … ἀνέστη τὸ κοράσιον καὶ περιεπάτει, ἦν γὰρ ἐτῶν δώδεκα … ἵνα μηδεὶς γνοῖ τοῦτο, καὶ εἶπεν δοθῆναι αὐτῇ φαγεῖν",
+"gloss": "Talitha koum, which is translated: Girl, to you I say, arise … the girl rose up and walked about, for she was twelve years old … that no one should know this, and he said that something be given her to eat",
+"claim": "Jesus takes the child's hand and says 'Talitha koum', which the narrator translates; the girl rises and walks (she was twelve), all are greatly amazed, and Jesus orders strictly that no one know of it and that she be given food.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the girl; then the parents and disciples",
+"subject": [
+"reality",
+"the_text"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Inside the house of Jairus.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδεὶς γνοῖ τοῦτο",
+"gloss": "that no one should know this",
+"class": "content",
+"who": "Jesus' command"
+}
+],
+"divergence": "Aramaic form: SBL κουμ; variant κουμι in other manuscripts.",
+"flag": {
+"reason": "Textual variant in the Aramaic transliteration (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+},
+{
+"lemma": "μεθερμηνεύω",
+"gloss": "translate"
+},
+{
+"lemma": "ἀνίστημι",
+"gloss": "rise"
+}
+]
+},
+{
+"id": "Mark.6.1a",
+"ref": "Mark.6.1",
+"end": "Mark.6.3",
+"heb": "Πόθεν τούτῳ ταῦτα, καὶ τίς ἡ σοφία ἡ δοθεῖσα ⸀τούτῳ, καὶ ⸀αἱ δυνάμεις τοιαῦται διὰ τῶν χειρῶν αὐτοῦ ⸀γινόμεναι … οὐχ οὗτός ἐστιν ὁ τέκτων, ὁ υἱὸς ⸀τῆς Μαρίας ⸂καὶ ἀδελφὸς⸃ Ἰακώβου καὶ ⸀Ἰωσῆτος καὶ Ἰούδα καὶ Σίμωνος … καὶ ἐσκανδαλίζοντο ἐν αὐτῷ",
+"gloss": "Where did this man get these things, and what is the wisdom given to this man, and such powers done through his hands? … Is this not the carpenter, the son of Mary and brother of James and Joses and Judas and Simon? … and they took offence at him",
+"claim": "The narrator states that Jesus taught in the synagogue of his home town on the sabbath; the many hearers were astonished, asked where his wisdom and powers came from, identified him as the carpenter, son of Mary, brother of James, Joses, Judas and Simon, with sisters present, and took offence at him.",
+"speaker": {
+"type": "collective",
+"name": "people of his home town",
+"mediator": null
+},
+"addressee": "one another",
+"evaluations": [
+{
+"evaluator": "people of his home town",
+"of": "Jesus",
+"ref": "Mark.6.3",
+"note": "'the carpenter, the son of Mary'; they took offence at him"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Jesus' home town (πατρίς), synagogue, sabbath, with his disciples.",
+"divergence": "Some manuscripts read 'the son of the carpenter' (τοῦ τέκτονος υἱός) instead of 'the carpenter, the son of'; also Ἰωσῆτος vs Ἰωσήφ.",
+"flag": {
+"reason": "Textual variants in 6.3 (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "τέκτων",
+"gloss": "carpenter"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "σκανδαλίζω",
+"gloss": "take offence"
+}
+]
+},
+{
+"id": "Mark.6.4a",
+"ref": "Mark.6.4",
+"end": "Mark.6.6",
+"heb": "Οὐκ ἔστιν προφήτης ἄτιμος εἰ μὴ ἐν τῇ πατρίδι αὐτοῦ καὶ ἐν τοῖς ⸂συγγενεῦσιν αὐτοῦ⸃ καὶ ἐν τῇ οἰκίᾳ αὐτοῦ … οὐκ ἐδύνατο ἐκεῖ ⸂ποιῆσαι οὐδεμίαν δύναμιν⸃, εἰ μὴ ὀλίγοις ἀρρώστοις ἐπιθεὶς τὰς χεῖρας ἐθεράπευσεν … ἐθαύμαζεν διὰ τὴν ἀπιστίαν αὐτῶν",
+"gloss": "A prophet is not without honour except in his home town and among his relatives and in his house … he was not able there to do any work of power, except that laying his hands on a few sick he healed them … he marvelled because of their unbelief",
+"claim": "Jesus says that a prophet is without honour only in his home town, among his kin and in his house; the narrator states that he could do no work of power there except heal a few sick by laying on hands, marvelled at their unbelief, and went round the villages teaching.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the people of his home town",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "people of his home town",
+"ref": "Mark.6.6",
+"note": "Jesus marvelled at their unbelief (ἀπιστία)"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "saying within narrative",
+"criterion": "proverbial negated generalization (οὐκ ἔστιν … εἰ μή) followed by narrator's report"
+},
+"setting": "Jesus' home town; then surrounding villages.",
+"ambiguity": "Jesus applies the proverb to himself implicitly by context; the text does not state 'I am a prophet'.",
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἄτιμος",
+"gloss": "without honour"
+},
+{
+"lemma": "ἀπιστία",
+"gloss": "unbelief"
+}
+]
+},
+{
+"id": "Mark.6.7a",
+"ref": "Mark.6.7",
+"end": "Mark.6.11",
+"heb": "ἀποστέλλειν δύο δύο, καὶ ἐδίδου αὐτοῖς ἐξουσίαν τῶν πνευμάτων τῶν ἀκαθάρτων … ἵνα μηδὲν αἴρωσιν εἰς ὁδὸν εἰ μὴ ῥάβδον μόνον … ἐκτινάξατε τὸν χοῦν τὸν ὑποκάτω τῶν ποδῶν ὑμῶν εἰς μαρτύριον ⸀αὐτοῖς",
+"gloss": "to send them two by two, and he gave them authority over the unclean spirits … that they take nothing for the way except a staff only … shake off the dust beneath your feet as a testimony to them",
+"claim": "The narrator states that Jesus sent out the twelve in pairs with authority over unclean spirits and instructed them to take nothing but a staff, wear sandals, not two tunics, stay in one house, and, where not received or heard, shake off the dust of their feet as a testimony against them.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the twelve",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "instruction",
+"criterion": "series of commands (ἵνα μηδέν, μή, μένετε, ἐκτινάξατε) to those being sent"
+},
+"setting": "Villages of Galilee; commissioning of the twelve.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδὲν αἴρωσιν εἰς ὁδὸν",
+"gloss": "that they take nothing for the way",
+"class": "content",
+"who": "Jesus' charge"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+}
+]
+},
+{
+"id": "Mark.6.12a",
+"ref": "Mark.6.12",
+"end": "Mark.6.13",
+"heb": "ἐκήρυξαν ἵνα ⸀μετανοῶσιν … δαιμόνια πολλὰ ἐξέβαλλον, καὶ ἤλειφον ἐλαίῳ πολλοὺς ἀρρώστους καὶ ἐθεράπευον",
+"gloss": "they proclaimed that they should repent … they cast out many demons, and anointed with oil many sick and healed them",
+"claim": "The narrator states that the twelve went out and proclaimed that people should repent, cast out many demons, and anointed many sick with oil and healed them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "Mission of the twelve in Galilee.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀μετανοῶσιν",
+"gloss": "that they should repent",
+"class": "content",
+"who": "the twelve's proclamation"
+}
+],
+"keyTerms": [
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "ἀλείφω",
+"gloss": "anoint"
+},
+{
+"lemma": "ἔλαιον",
+"gloss": "oil"
+}
+]
+},
+{
+"id": "Mark.6.14a",
+"ref": "Mark.6.14",
+"end": "Mark.6.16",
+"heb": "Ἰωάννης ὁ βαπτίζων ⸂ἐγήγερται ἐκ νεκρῶν⸃, καὶ διὰ τοῦτο ἐνεργοῦσιν αἱ δυνάμεις ἐν αὐτῷ … Ἠλίας ἐστίν· ἄλλοι δὲ ἔλεγον ὅτι ⸀προφήτης ὡς εἷς τῶν προφητῶν … Ὃν ἐγὼ ἀπεκεφάλισα Ἰωάννην, οὗτος ⸀ἠγέρθη",
+"gloss": "John the baptizer has been raised from the dead, and because of this the powers are at work in him … He is Elijah … a prophet like one of the prophets … John whom I beheaded, this one was raised",
+"claim": "The narrator states that King Herod heard, since Jesus' name had become known; some said John the baptizer had risen from the dead, others that he was Elijah or a prophet; Herod says that John, whom he beheaded, has been raised.",
+"speaker": {
+"type": "human",
+"name": "Herod",
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "some people",
+"of": "Jesus",
+"ref": "Mark.6.14",
+"note": "John raised from the dead"
+},
+{
+"evaluator": "others",
+"of": "Jesus",
+"ref": "Mark.6.15",
+"note": "Elijah; a prophet like one of the prophets"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Court of Herod (Antipas), Galilee.",
+"links": [
+{
+"ref": "Mark.8.28",
+"type": "repetition",
+"note": "same opinions repeated: Ἰωάννην τὸν βαπτιστήν … Ἠλίαν … εἷς τῶν προφητῶν",
+"to": [
+"Mark.8.27a"
+]
+}
+],
+"metaCandidate": "Josephus, Antiquities 18.116-119 (Herod Antipas and John the Baptist); Antipas' title tetrarch vs 'king'",
+"keyTerms": [
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "ἀποκεφαλίζω",
+"gloss": "behead"
+}
+]
+},
+{
+"id": "Mark.6.17a",
+"ref": "Mark.6.17",
+"end": "Mark.6.20",
+"heb": "ἐκράτησεν τὸν Ἰωάννην καὶ ἔδησεν αὐτὸν ἐν φυλακῇ διὰ Ἡρῳδιάδα τὴν γυναῖκα Φιλίππου τοῦ ἀδελφοῦ αὐτοῦ, ὅτι αὐτὴν ἐγάμησεν … Οὐκ ἔξεστίν σοι ἔχειν τὴν γυναῖκα τοῦ ἀδελφοῦ σου … ἐφοβεῖτο τὸν Ἰωάννην, εἰδὼς αὐτὸν ἄνδρα δίκαιον καὶ ἅγιον",
+"gloss": "he seized John and bound him in prison because of Herodias the wife of Philip his brother, because he had married her … It is not lawful for you to have the wife of your brother … feared John, knowing him a righteous and holy man",
+"claim": "The narrator states that Herod had imprisoned John because of Herodias, wife of his brother Philip, whom Herod had married, since John told him it was not lawful to have his brother's wife; Herodias wanted to kill John but could not, because Herod feared John, knowing him righteous and holy, protected him and gladly heard him though much perplexed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "Herod",
+"of": "John",
+"ref": "Mark.6.20",
+"note": "knew him to be 'a righteous and holy man' (ἄνδρα δίκαιον καὶ ἅγιον)"
+},
+{
+"evaluator": "John",
+"of": "Herod",
+"ref": "Mark.6.18",
+"note": "'it is not lawful for you to have your brother's wife'"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative flashback",
+"criterion": "explanatory γάρ-clause narrative in aorist/pluperfect sense"
+},
+"setting": "Herod's court; earlier imprisonment of John.",
+"metaCandidate": "Josephus, Antiquities 18.109-119, 136 (Herodias, her first husband, Machaerus)",
+"keyTerms": [
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+}
+]
+},
+{
+"id": "Mark.6.21a",
+"ref": "Mark.6.21",
+"end": "Mark.6.25",
+"heb": "τοῖς γενεσίοις αὐτοῦ δεῖπνον ⸀ἐποίησεν τοῖς μεγιστᾶσιν αὐτοῦ καὶ τοῖς χιλιάρχοις καὶ τοῖς πρώτοις τῆς Γαλιλαίας … ἐάν με αἰτήσῃς δώσω σοι ἕως ἡμίσους τῆς βασιλείας μου … Θέλω ἵνα ⸂ἐξαυτῆς δῷς μοι⸃ ἐπὶ πίνακι τὴν κεφαλὴν Ἰωάννου τοῦ βαπτιστοῦ",
+"gloss": "on his birthday made a banquet for his great men and the chiliarchs and the first men of Galilee … whatever you ask me I will give you, up to half of my kingdom … I want that you give me at once on a platter the head of John the Baptist",
+"claim": "The narrator states that at Herod's birthday banquet for his nobles, officers and leading men of Galilee the daughter of Herodias danced and pleased him; the king swore to give her whatever she asked up to half his kingdom; at her mother's word she asked for John's head on a platter at once.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Herod's birthday banquet.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸂ἐξαυτῆς δῷς μοι⸃",
+"gloss": "that you give me at once",
+"class": "content",
+"who": "the girl's request"
+}
+],
+"links": [
+{
+"ref": "Esth.5.3",
+"type": "repetition",
+"note": "near-verbatim oath formula: ἕως ἡμίσους τῆς βασιλείας μου; Hebrew עַד־חֲצִי הַמַּלְכוּת (also Esth.5.6, 7.2); unverified",
+"to": [
+"Esth.5.1a"
+]
+}
+],
+"divergence": "6.22: SBL τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος; variant αὐτοῦ ('his daughter Herodias') in other manuscripts.",
+"flag": {
+"reason": "Textual variant affecting the identity of the girl (unverified); Esther link not verified."
+},
+"keyTerms": [
+{
+"lemma": "ὄμνυμι",
+"gloss": "swear"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "κεφαλή",
+"gloss": "head"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.6.21a -> Esth.5.3: ἕως ἡμίσους τῆς βασιλείας μου"
+]
+},
+{
+"id": "Mark.6.26a",
+"ref": "Mark.6.26",
+"end": "Mark.6.29",
+"heb": "περίλυπος γενόμενος ὁ βασιλεὺς διὰ τοὺς ὅρκους καὶ τοὺς ⸀ἀνακειμένους οὐκ ἠθέλησεν ⸂ἀθετῆσαι αὐτήν⸃ … ἀπεκεφάλισεν αὐτὸν ἐν τῇ φυλακῇ … ἦραν τὸ πτῶμα αὐτοῦ καὶ ἔθηκαν αὐτὸ ἐν μνημείῳ",
+"gloss": "the king became very grieved, but because of the oaths and those reclining he did not wish to refuse her … he beheaded him in the prison … they took his corpse and laid it in a tomb",
+"claim": "The narrator states that the king, grieved but bound by his oaths and guests, sent an executioner who beheaded John in prison and brought the head on a platter to the girl, who gave it to her mother; John's disciples took his body and laid it in a tomb.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "Herod's court and prison.",
+"metaCandidate": "Josephus, Antiquities 18.119 (John executed at Machaerus)",
+"keyTerms": [
+{
+"lemma": "ὅρκος",
+"gloss": "oath"
+},
+{
+"lemma": "ἀποκεφαλίζω",
+"gloss": "behead"
+},
+{
+"lemma": "πτῶμα",
+"gloss": "corpse"
+}
+]
+},
+{
+"id": "Mark.6.30a",
+"ref": "Mark.6.30",
+"end": "Mark.6.34",
+"heb": "οἱ ἀπόστολοι πρὸς τὸν Ἰησοῦν, καὶ ἀπήγγειλαν αὐτῷ ⸀πάντα ὅσα ἐποίησαν καὶ ὅσα ἐδίδαξαν … Δεῦτε ὑμεῖς αὐτοὶ κατ’ ἰδίαν εἰς ἔρημον τόπον καὶ ⸀ἀναπαύσασθε ὀλίγον … ἐσπλαγχνίσθη ἐπ’ ⸀αὐτοὺς ὅτι ἦσαν ὡς πρόβατα μὴ ἔχοντα ποιμένα",
+"gloss": "the apostles … reported to him all that they had done and taught … Come yourselves privately to a desolate place and rest a little … he had compassion on them because they were like sheep not having a shepherd",
+"claim": "The narrator states that the apostles reported to Jesus what they had done and taught; he called them to rest in a desolate place; the crowds ran ahead on foot; seeing them, he had compassion because they were like sheep without a shepherd, and taught them many things.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the crowd",
+"ref": "Mark.6.34",
+"note": "'like sheep not having a shepherd'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Return of the twelve; a desolate place reached by boat.",
+"links": [
+{
+"ref": "Num.27.17",
+"type": "repetition",
+"note": "near-verbatim phrase: ὡς πρόβατα μὴ ἔχοντα ποιμένα; Hebrew כַּצֹּאן אֲשֶׁר אֵין־לָהֶם רֹעֶה (also 1Kgs.22.17); unverified",
+"to": [
+"Num.27.15a"
+]
+}
+],
+"flag": {
+"reason": "Link to Num 27.17 rests on near-verbatim phrasing not marked as a citation; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "σπλαγχνίζομαι",
+"gloss": "have compassion"
+},
+{
+"lemma": "ποιμήν",
+"gloss": "shepherd"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.6.30a -> Num.27.17: ὡς πρόβατα μὴ ἔχοντα ποιμένα"
+]
+},
+{
+"id": "Mark.6.35a",
+"ref": "Mark.6.35",
+"end": "Mark.6.38",
+"heb": "ἀπόλυσον αὐτούς, ἵνα ἀπελθόντες εἰς τοὺς κύκλῳ ἀγροὺς καὶ κώμας ἀγοράσωσιν ἑαυτοῖς ⸂τί φάγωσιν⸃ … Δότε αὐτοῖς ὑμεῖς φαγεῖν … Πέντε, καὶ δύο ἰχθύας",
+"gloss": "Send them away, that going into the surrounding fields and villages they may buy themselves something to eat … You give them to eat … Five, and two fish",
+"claim": "The disciples urge Jesus to dismiss the crowd so they can buy food; Jesus tells them to give the crowd food themselves; they object about two hundred denarii worth of bread, and on his instruction find five loaves and two fish.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Late hour in a desolate place.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀπελθόντες εἰς τοὺς κύκλῳ ἀγροὺς καὶ κώμας ἀγοράσωσιν ἑαυτοῖς ⸂τί φάγωσιν⸃",
+"gloss": "that they may buy themselves something to eat",
+"class": "purpose",
+"who": "the disciples' proposal"
+}
+],
+"metaCandidate": "Value of the denarius as a day's wage in Roman Palestine",
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "δηνάριον",
+"gloss": "denarius"
+},
+{
+"lemma": "ἰχθύς",
+"gloss": "fish"
+}
+]
+},
+{
+"id": "Mark.6.39a",
+"ref": "Mark.6.39",
+"end": "Mark.6.44",
+"heb": "ἀναβλέψας εἰς τὸν οὐρανὸν εὐλόγησεν καὶ κατέκλασεν τοὺς ἄρτους καὶ ἐδίδου τοῖς μαθηταῖς ⸀αὐτοῦ ἵνα ⸀παρατιθῶσιν αὐτοῖς … ἔφαγον πάντες καὶ ἐχορτάσθησαν … κλάσματα δώδεκα κοφίνων πληρώματα … πεντακισχίλιοι ἄνδρες",
+"gloss": "looking up to heaven he blessed and broke the loaves and kept giving to his disciples that they might set them before them … all ate and were filled … fragments, twelve baskets full … five thousand men",
+"claim": "The narrator states that Jesus had the people recline in groups of hundreds and fifties, looked to heaven, blessed, broke the five loaves, gave them to the disciples to distribute, divided the two fish; all ate and were satisfied, twelve baskets of fragments were taken up, and the eaters were five thousand men.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Desolate place by the sea; green grass.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀παρατιθῶσιν αὐτοῖς",
+"gloss": "that they might set them before them",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "κατακλάω",
+"gloss": "break"
+},
+{
+"lemma": "χορτάζω",
+"gloss": "fill"
+}
+]
+},
+{
+"id": "Mark.6.45a",
+"ref": "Mark.6.45",
+"end": "Mark.6.46",
+"heb": "ἠνάγκασεν τοὺς μαθητὰς αὐτοῦ ἐμβῆναι εἰς τὸ πλοῖον καὶ προάγειν ⸂εἰς τὸ πέραν⸃ πρὸς Βηθσαϊδάν … ἀπῆλθεν εἰς τὸ ὄρος προσεύξασθαι",
+"gloss": "he compelled his disciples to embark into the boat and go ahead to the other side toward Bethsaida … he went away to the mountain to pray",
+"claim": "The narrator states that Jesus made the disciples embark for Bethsaida while he dismissed the crowd, and then went up the mountain to pray.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "After the feeding; departure toward Bethsaida.",
+"metaCandidate": "Location of Bethsaida (et-Tell / el-Araj excavations)",
+"keyTerms": [
+{
+"lemma": "ἀναγκάζω",
+"gloss": "compel"
+},
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+}
+]
+},
+{
+"id": "Mark.6.47a",
+"ref": "Mark.6.47",
+"end": "Mark.6.50",
+"heb": "ἔρχεται πρὸς αὐτοὺς περιπατῶν ἐπὶ τῆς θαλάσσης· καὶ ἤθελεν παρελθεῖν αὐτούς … ἔδοξαν ⸂ὅτι φάντασμά ἐστιν⸃ καὶ ἀνέκραξαν … Θαρσεῖτε, ἐγώ εἰμι, μὴ φοβεῖσθε",
+"gloss": "he comes toward them walking on the sea; and he wanted to pass by them … they thought that it was a ghost and cried out … Take courage, I am [he]; do not fear",
+"claim": "The narrator states that in the fourth watch, seeing the disciples straining against the wind, Jesus came to them walking on the sea and meant to pass them; they thought him a ghost and cried out; he told them to take courage, saying 'ἐγώ εἰμι', and not to fear.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Night, middle of the sea, contrary wind.",
+"ambiguity": "ἐγώ εἰμι may be read as simple self-identification ('it is I') or as a fuller self-designation; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "θαρσέω",
+"gloss": "take courage"
+},
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+},
+{
+"lemma": "φάντασμα",
+"gloss": "ghost"
+}
+]
+},
+{
+"id": "Mark.6.51a",
+"ref": "Mark.6.51",
+"end": "Mark.6.52",
+"heb": "ἐκόπασεν ὁ ἄνεμος … οὐ γὰρ συνῆκαν ἐπὶ τοῖς ἄρτοις, ⸂ἀλλ’ ἦν⸃ αὐτῶν ἡ καρδία πεπωρωμένη",
+"gloss": "the wind ceased … for they had not understood about the loaves, but their heart was hardened",
+"claim": "The narrator states that when Jesus got into the boat the wind ceased and the disciples were utterly astonished, because they had not understood about the loaves and their heart was hardened.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the disciples",
+"ref": "Mark.6.52",
+"note": "did not understand about the loaves; their heart was hardened"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "In the boat, at night.",
+"links": [
+{
+"ref": "Mark.8.17",
+"type": "repetition",
+"note": "πεπωρωμένην ἔχετε τὴν καρδίαν; shared πωρόω + καρδία",
+"to": [
+"Mark.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "συνίημι",
+"gloss": "understand"
+},
+{
+"lemma": "πωρόω",
+"gloss": "harden"
+},
+{
+"lemma": "καρδία",
+"gloss": "heart"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Mark.6.51a -> Mark.8.17: πωρόω"
+]
+},
+{
+"id": "Mark.6.53a",
+"ref": "Mark.6.53",
+"end": "Mark.6.56",
+"heb": "Γεννησαρὲτ … ἵνα κἂν τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ ἅψωνται· καὶ ὅσοι ἂν ⸀ἥψαντο αὐτοῦ ἐσῴζοντο",
+"gloss": "Gennesaret … that they might touch even the fringe of his garment; and as many as touched him were saved",
+"claim": "The narrator states that they landed at Gennesaret; people recognised Jesus and carried the sick on mats wherever he was, placed them in the market-places, and begged to touch even the fringe of his garment, and all who touched him were saved.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "Gennesaret; villages, cities and fields.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα κἂν τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ ἅψωνται",
+"gloss": "that they might touch even the fringe",
+"class": "content",
+"who": "the people's request"
+}
+],
+"keyTerms": [
+{
+"lemma": "κράσπεδον",
+"gloss": "fringe"
+},
+{
+"lemma": "ἅπτομαι",
+"gloss": "touch"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Mark.7.1a",
+"ref": "Mark.7.1",
+"end": "Mark.7.5",
+"heb": "κοιναῖς χερσίν, τοῦτ’ ἔστιν ἀνίπτοις … οἱ γὰρ Φαρισαῖοι καὶ πάντες οἱ Ἰουδαῖοι ἐὰν μὴ πυγμῇ νίψωνται τὰς χεῖρας οὐκ ἐσθίουσιν, κρατοῦντες τὴν παράδοσιν τῶν πρεσβυτέρων … Διὰ τί ⸂οὐ περιπατοῦσιν οἱ μαθηταί σου⸃ κατὰ τὴν παράδοσιν τῶν πρεσβυτέρων, ἀλλὰ ⸀κοιναῖς χερσὶν ἐσθίουσιν τὸν ἄρτον",
+"gloss": "with defiled hands, that is, unwashed … for the Pharisees and all the Jews, unless they wash the hands with the fist, do not eat, holding the tradition of the elders … Why do your disciples not walk according to the tradition of the elders, but eat bread with defiled hands?",
+"claim": "The narrator states that Pharisees and scribes from Jerusalem saw some disciples eating with unwashed hands, explains that the Pharisees and all the Jews do not eat without washing hands, nor from the market without immersion, and keep washings of cups, pots and bronze vessels by tradition; they ask Jesus why his disciples do not walk according to the tradition of the elders.",
+"speaker": {
+"type": "collective",
+"name": "Pharisees and scribes",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "controversy narrative with narrator's aside",
+"criterion": "narrative with explanatory γάρ-parenthesis and a question from opponents"
+},
+"setting": "Galilee (Gennesaret region); Pharisees and scribes come from Jerusalem.",
+"divergence": "7.4: SBL βαπτίσωνται; variant ῥαντίσωνται; καὶ κλινῶν absent in some manuscripts. 7.3 πυγμῇ has variants (πυκνά).",
+"metaCandidate": "Second Temple purity practice: stone vessels, miqva'ot, hand-washing (archaeology, Mishnah Yadayim)",
+"flag": {
+"reason": "Rare word πυγμῇ ('with the fist') uncertain in sense; textual variants in 7.3-4 (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "παράδοσις",
+"gloss": "tradition"
+},
+{
+"lemma": "κοινός",
+"gloss": "defiled"
+},
+{
+"lemma": "νίπτω",
+"gloss": "wash"
+},
+{
+"lemma": "πρεσβύτερος",
+"gloss": "elder"
+}
+]
+},
+{
+"id": "Mark.7.6a",
+"ref": "Mark.7.6",
+"end": "Mark.7.8",
+"heb": "Καλῶς ἐπροφήτευσεν Ἠσαΐας περὶ ὑμῶν τῶν ὑποκριτῶν, ὡς γέγραπται ⸀ὅτι Οὗτος ὁ λαὸς τοῖς χείλεσίν με τιμᾷ, ἡ δὲ καρδία αὐτῶν πόρρω ἀπέχει ἀπ’ ἐμοῦ … μάτην δὲ σέβονταί με, διδάσκοντες διδασκαλίας ἐντάλματα ἀνθρώπων … ἀφέντες τὴν ἐντολὴν τοῦ θεοῦ κρατεῖτε τὴν παράδοσιν τῶν ⸀ἀνθρώπων",
+"gloss": "Well did Isaiah prophesy about you hypocrites, as it is written: This people honours me with the lips, but their heart is far away from me; in vain they worship me, teaching as teachings commandments of men … Leaving the commandment of God you hold the tradition of men",
+"claim": "Jesus says that Isaiah prophesied well about them as hypocrites, citing as written that the people honour God with lips while the heart is far and worship in vain teaching human commandments, and charges them with abandoning God's commandment to hold human tradition.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Pharisees and scribes",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Pharisees and scribes",
+"ref": "Mark.7.6",
+"note": "calls them hypocrites (ὑποκριτῶν)"
+},
+{
+"evaluator": "Jesus",
+"of": "Isaiah",
+"ref": "Mark.7.6",
+"note": "'well did Isaiah prophesy' (καλῶς ἐπροφήτευσεν)"
+}
+],
+"subject": [
+"the_text",
+"law",
+"humanity"
+],
+"form": {
+"label": "controversy response with scripture citation",
+"criterion": "γέγραπται formula introducing a quotation; direct address"
+},
+"setting": "Galilee (Gennesaret region); Pharisees and scribes come from Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "ἀφέντες τὴν ἐντολὴν τοῦ θεοῦ κρατεῖτε τὴν παράδοσιν τῶν ⸀ἀνθρώπων",
+"note": "the commandment of God set against the tradition of men; the latter held in place of the former"
+},
+"links": [
+{
+"ref": "Isa.29.13",
+"type": "quotation",
+"note": "Οὗτος ὁ λαὸς τοῖς χείλεσίν με τιμᾷ … μάτην δὲ σέβονταί με; wording agrees closely with the Greek OT (μάτην δὲ σέβονταί με … ἐντάλματα ἀνθρώπων), not with the Hebrew (וַתְּהִי יִרְאָתָם אֹתִי מִצְוַת אֲנָשִׁים מְלֻמָּדָה); unverified",
+"to": [
+"Isa.29.13a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement with Greek OT vs Hebrew is unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφητεύω",
+"gloss": "prophesy"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ὑποκριτής",
+"gloss": "hypocrite"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.7.6a -> Isa.29.13: Οὗτος ὁ λαὸς τοῖς χείλεσίν με τιμᾷ",
+"link_words_not_in_target: Mark.7.6a -> Isa.29.13: μάτην δὲ σέβονταί με",
+"link_words_not_in_target: Mark.7.6a -> Isa.29.13: μάτην δὲ σέβονταί με",
+"link_words_not_in_target: Mark.7.6a -> Isa.29.13: ἐντάλματα ἀνθρώπων"
+]
+},
+{
+"id": "Mark.7.9a",
+"ref": "Mark.7.9",
+"end": "Mark.7.13",
+"heb": "Καλῶς ἀθετεῖτε τὴν ἐντολὴν τοῦ θεοῦ, ἵνα τὴν παράδοσιν ὑμῶν ⸀τηρήσητε … Μωϋσῆς γὰρ εἶπεν· Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου, καί· Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω … Κορβᾶν, ὅ ἐστιν Δῶρον … ἀκυροῦντες τὸν λόγον τοῦ θεοῦ τῇ παραδόσει ὑμῶν ᾗ παρεδώκατε",
+"gloss": "Well you set aside the commandment of God, that you may keep your tradition … For Moses said: Honour your father and your mother, and: The one who speaks evil of father or mother, let him end by death … Korban, which is, Gift … nullifying the word of God by your tradition which you handed down",
+"claim": "Jesus says they set aside God's commandment to keep their tradition: Moses said to honour father and mother and that one who reviles them must die, but they allow a man to declare his support 'Korban', a gift, and then no longer let him do anything for his parents, so nullifying the word of God; and they do many similar things.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Pharisees and scribes",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "controversy argument",
+"criterion": "contrast Μωϋσῆς εἶπεν … ὑμεῖς δὲ λέγετε with quotation of law"
+},
+"setting": "Galilee (Gennesaret region); Pharisees and scribes come from Jerusalem.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὴν παράδοσιν ὑμῶν ⸀τηρήσητε",
+"gloss": "that you may keep your tradition",
+"class": "purpose",
+"who": "the Pharisees and scribes (as charged by Jesus)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἀκυροῦντες τὸν λόγον τοῦ θεοῦ τῇ παραδόσει ὑμῶν",
+"note": "the word of God set against human tradition, which nullifies it"
+},
+"links": [
+{
+"ref": "Exod.20.12",
+"type": "quotation",
+"note": "Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου; agrees with Greek OT and Hebrew כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ (also Deut.5.16); unverified",
+"to": [
+"Exod.20.12a"
+]
+},
+{
+"ref": "Exod.21.17",
+"type": "quotation",
+"note": "Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω; agrees with Greek OT (Exod 21.16 LXX numbering); Hebrew וּמְקַלֵּל אָבִיו וְאִמּוֹ מוֹת יוּמָת; unverified",
+"to": [
+"Exod.21.15a"
+]
+}
+],
+"metaCandidate": "Korban vow formula: ossuary inscription from Jebel Hallet et-Turi (qrbn)",
+"ambiguity": "Jesus calls what 'Moses said' 'the commandment of God' and 'the word of God'.",
+"flag": {
+"reason": "Quotation agreement unverified; sense of the Korban clause syntax (anacoluthon) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀθετέω",
+"gloss": "set aside"
+},
+{
+"lemma": "κορβᾶν",
+"gloss": "korban, offering"
+},
+{
+"lemma": "ἀκυρόω",
+"gloss": "nullify"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.7.9a -> Exod.20.12: Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου",
+"link_words_not_in_target: Mark.7.9a -> Exod.21.17: Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευ"
+]
+},
+{
+"id": "Mark.7.14a",
+"ref": "Mark.7.14",
+"end": "Mark.7.15",
+"heb": "Ἀκούσατέ μου πάντες καὶ ⸀σύνετε … οὐδέν ἐστιν ἔξωθεν τοῦ ἀνθρώπου εἰσπορευόμενον εἰς αὐτὸν ὃ δύναται ⸂κοινῶσαι αὐτόν⸃· ἀλλὰ τὰ ⸂ἐκ τοῦ ἀνθρώπου ἐκπορευόμενά⸃ ἐστιν τὰ κοινοῦντα τὸν ⸀ἄνθρωπον",
+"gloss": "Hear me, all, and understand: there is nothing outside the man entering into him that can defile him; but the things coming out of the man are what defile the man",
+"claim": "Jesus calls the crowd to hear and understand that nothing entering a person from outside can defile him, but what comes out of a person defiles him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "pronouncement / parable",
+"criterion": "summons to hear plus antithetical saying (οὐδέν … ἀλλά); called a παραβολή in 7.17"
+},
+"setting": "Galilee (Gennesaret region); Pharisees and scribes come from Jerusalem.",
+"divergence": "7.16 ('If anyone has ears to hear, let him hear') is absent in SBL and present in many manuscripts.",
+"flag": {
+"reason": "Verse 7.16 omitted in this edition (textual variant, unverified)."
+},
+"keyTerms": [
+{
+"lemma": "κοινόω",
+"gloss": "defile"
+},
+{
+"lemma": "ἔξωθεν",
+"gloss": "from outside"
+},
+{
+"lemma": "ἐκπορεύομαι",
+"gloss": "come out"
+}
+]
+},
+{
+"id": "Mark.7.17a",
+"ref": "Mark.7.17",
+"end": "Mark.7.19",
+"heb": "Οὕτως καὶ ὑμεῖς ἀσύνετοί ἐστε; οὐ νοεῖτε ὅτι πᾶν τὸ ἔξωθεν εἰσπορευόμενον εἰς τὸν ἄνθρωπον οὐ δύναται αὐτὸν κοινῶσαι … ὅτι οὐκ εἰσπορεύεται αὐτοῦ εἰς τὴν καρδίαν ἀλλ’ εἰς τὴν κοιλίαν, καὶ εἰς τὸν ἀφεδρῶνα ἐκπορεύεται; —⸀καθαρίζων πάντα τὰ βρώματα",
+"gloss": "Are you also so without understanding? Do you not perceive that everything entering the man from outside cannot defile him, because it does not enter his heart but the belly, and goes out into the latrine? —cleansing all foods",
+"claim": "Asked privately about the parable, Jesus rebukes the disciples' lack of understanding and explains that what enters from outside cannot defile, since it goes into the belly, not the heart, and passes out; the clause 'cleansing all foods' follows.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the disciples",
+"ref": "Mark.7.18",
+"note": "'are you also so without understanding?' (ἀσύνετοι)"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "private explanation",
+"criterion": "question of disciples in the house followed by explanatory discourse"
+},
+"setting": "In a house, away from the crowd.",
+"divergence": "SBL καθαρίζων (masculine, referring to Jesus); variant καθαρίζον (neuter, referring to the process).",
+"ambiguity": "Whether 'cleansing all foods' is the narrator's comment on Jesus' saying or part of the saying is left open by the syntax.",
+"flag": {
+"reason": "Construal and variant of καθαρίζων uncertain (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "ἀσύνετος",
+"gloss": "without understanding"
+},
+{
+"lemma": "κοιλία",
+"gloss": "belly"
+},
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "βρῶμα",
+"gloss": "food"
+}
+]
+},
+{
+"id": "Mark.7.20a",
+"ref": "Mark.7.20",
+"end": "Mark.7.23",
+"heb": "Τὸ ἐκ τοῦ ἀνθρώπου ἐκπορευόμενον ἐκεῖνο κοινοῖ τὸν ἄνθρωπον … ἔσωθεν γὰρ ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται … πάντα ταῦτα τὰ πονηρὰ ἔσωθεν ἐκπορεύεται καὶ κοινοῖ τὸν ἄνθρωπον",
+"gloss": "What comes out of the man, that defiles the man; for from within, out of the heart of men, the evil reasonings come out … all these evil things come out from within and defile the man",
+"claim": "Jesus says that what comes out of a person defiles, since from within, out of the human heart, come evil thoughts and a list of vices (sexual immoralities, thefts, murders, adulteries, greed, wickedness, deceit, licentiousness, evil eye, slander, arrogance, folly), and these defile the person.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "vice list",
+"criterion": "asyndetic catalogue of plural and singular vice nouns"
+},
+"setting": "In the house with the disciples.",
+"keyTerms": [
+{
+"lemma": "καρδία",
+"gloss": "heart"
+},
+{
+"lemma": "διαλογισμός",
+"gloss": "reasoning"
+},
+{
+"lemma": "κοινόω",
+"gloss": "defile"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Mark.7.24a",
+"ref": "Mark.7.24",
+"end": "Mark.7.26",
+"heb": "ἀπῆλθεν εἰς τὰ ⸀ὅρια ⸀Τύρου. καὶ εἰσελθὼν εἰς οἰκίαν οὐδένα ἤθελεν γνῶναι, καὶ οὐκ ἠδυνήθη λαθεῖν … Ἑλληνίς, Συροφοινίκισσα τῷ γένει· καὶ ἠρώτα αὐτὸν ἵνα τὸ δαιμόνιον ἐκβάλῃ ἐκ τῆς θυγατρὸς αὐτῆς",
+"gloss": "he went away into the region of Tyre … he wanted no one to know, and he could not escape notice … Greek, Syrophoenician by race; and she asked him that he cast the demon out of her daughter",
+"claim": "The narrator states that Jesus went to the region of Tyre and stayed in a house wishing no one to know, but could not be hidden; a Greek woman, Syrophoenician by birth, whose daughter had an unclean spirit, fell at his feet asking him to cast the demon out.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "Region of Tyre; a house.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὸ δαιμόνιον ἐκβάλῃ ἐκ τῆς θυγατρὸς αὐτῆς",
+"gloss": "that he cast the demon out of her daughter",
+"class": "content",
+"who": "the woman's request"
+}
+],
+"divergence": "7.24: SBL Τύρου; many manuscripts add καὶ Σιδῶνος.",
+"metaCandidate": "Tyre and its hinterland in the Roman period; ethnic term Syrophoenician (Lucilius, Juvenal)",
+"flag": {
+"reason": "Textual variant 'and Sidon' (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "Ἑλληνίς",
+"gloss": "Greek woman"
+},
+{
+"lemma": "Συροφοινίκισσα",
+"gloss": "Syrophoenician"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+}
+]
+},
+{
+"id": "Mark.7.27a",
+"ref": "Mark.7.27",
+"end": "Mark.7.30",
+"heb": "Ἄφες πρῶτον χορτασθῆναι τὰ τέκνα, οὐ γὰρ ⸂καλόν ἐστιν⸃ λαβεῖν τὸν ἄρτον τῶν τέκνων καὶ ⸂τοῖς κυναρίοις βαλεῖν⸃ … καὶ τὰ κυνάρια ὑποκάτω τῆς τραπέζης ⸀ἐσθίουσιν ἀπὸ τῶν ψιχίων τῶν παιδίων … Διὰ τοῦτον τὸν λόγον ὕπαγε, ἐξελήλυθεν ⸂ἐκ τῆς θυγατρός σου τὸ δαιμόνιον⸃",
+"gloss": "Let the children first be fed, for it is not good to take the bread of the children and throw it to the little dogs … even the little dogs under the table eat from the crumbs of the children … Because of this word, go; the demon has gone out of your daughter",
+"claim": "Jesus tells the woman the children must first be fed, since it is not right to take the children's bread and throw it to the dogs; she answers that even the dogs under the table eat the children's crumbs; because of this word he tells her the demon has left her daughter, and she finds the child on the bed with the demon gone.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Syrophoenician woman",
+"evaluations": [
+{
+"evaluator": "the woman",
+"of": "Jesus",
+"ref": "Mark.7.28",
+"note": "addresses him as Κύριε"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue in miracle story",
+"criterion": "saying (ἄφες … οὐ γάρ) and reply, with pronouncement of result"
+},
+"setting": "House in the region of Tyre.",
+"priority": {
+"kind": "ranking",
+"heb": "Ἄφες πρῶτον χορτασθῆναι τὰ τέκνα",
+"note": "the children are to be fed first, before the little dogs"
+},
+"ambiguity": "The referents of 'children' and 'little dogs' are not identified by the text.",
+"keyTerms": [
+{
+"lemma": "τέκνον",
+"gloss": "child"
+},
+{
+"lemma": "κυνάριον",
+"gloss": "little dog"
+},
+{
+"lemma": "ψιχίον",
+"gloss": "crumb"
+},
+{
+"lemma": "πρῶτον",
+"gloss": "first"
+}
+]
+},
+{
+"id": "Mark.7.31a",
+"ref": "Mark.7.31",
+"end": "Mark.7.35",
+"heb": "ἐκ τῶν ὁρίων Τύρου ⸂ἦλθεν διὰ Σιδῶνος εἰς⸃ τὴν θάλασσαν τῆς Γαλιλαίας ἀνὰ μέσον τῶν ὁρίων Δεκαπόλεως … ἵνα ἐπιθῇ αὐτῷ τὴν χεῖρα … Εφφαθα, ὅ ἐστιν Διανοίχθητι … ἐλάλει ὀρθῶς",
+"gloss": "out of the borders of Tyre he came through Sidon to the sea of Galilee in the midst of the borders of the Decapolis … that he lay his hand on him … Ephphatha, which is: Be opened … he spoke rightly",
+"claim": "The narrator states that Jesus went from Tyre through Sidon to the sea of Galilee within the Decapolis; a deaf man with a speech impediment was brought for him to lay his hand on; he took him aside, put fingers in his ears, spat, touched his tongue, looked to heaven, groaned and said 'Ephphatha' (translated 'Be opened'), and the man heard and spoke plainly.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the deaf man",
+"subject": [
+"reality",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Decapolis, by the sea of Galilee.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιθῇ αὐτῷ τὴν χεῖρα",
+"gloss": "that he lay his hand on him",
+"class": "content",
+"who": "those who brought him"
+}
+],
+"divergence": "7.31: SBL ἦλθεν διὰ Σιδῶνος; variant 'from the borders of Tyre and Sidon he came'.",
+"metaCandidate": "Route Tyre-Sidon-Decapolis (Roman road network)",
+"flag": {
+"reason": "Textual variant in the itinerary (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "κωφός",
+"gloss": "deaf"
+},
+{
+"lemma": "μογιλάλος",
+"gloss": "speaking with difficulty"
+},
+{
+"lemma": "διανοίγω",
+"gloss": "open"
+}
+]
+},
+{
+"id": "Mark.7.36a",
+"ref": "Mark.7.36",
+"end": "Mark.7.37",
+"heb": "ἵνα μηδενὶ ⸀λέγωσιν· ὅσον δὲ ⸂αὐτοῖς διεστέλλετο, αὐτοὶ⸃ μᾶλλον περισσότερον ἐκήρυσσον … Καλῶς πάντα πεποίηκεν, καὶ τοὺς κωφοὺς ποιεῖ ἀκούειν ⸀καὶ ἀλάλους λαλεῖν",
+"gloss": "that they tell no one; but the more he ordered them, they the more abundantly proclaimed … He has done all things well; he makes even the deaf hear and the mute speak",
+"claim": "The narrator states that Jesus ordered them to tell no one, but the more he ordered, the more they proclaimed it; they were exceedingly astonished, saying he has done all things well and makes deaf hear and mute speak.",
+"speaker": {
+"type": "collective",
+"name": "the people",
+"mediator": null
+},
+"evaluations": [
+{
+"evaluator": "the people",
+"of": "Jesus",
+"ref": "Mark.7.37",
+"note": "'he has done all things well'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Decapolis.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδενὶ ⸀λέγωσιν",
+"gloss": "that they tell no one",
+"class": "content",
+"who": "Jesus' order"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον περισσότερον",
+"note": "comparative: the more he forbade, the more they proclaimed"
+},
+"keyTerms": [
+{
+"lemma": "διαστέλλομαι",
+"gloss": "order"
+},
+{
+"lemma": "κηρύσσω",
+"gloss": "proclaim"
+},
+{
+"lemma": "καλῶς",
+"gloss": "well"
+}
+]
+},
+{
+"id": "Mark.8.1a",
+"ref": "Mark.8.1",
+"end": "Mark.8.3",
+"heb": "Σπλαγχνίζομαι ἐπὶ τὸν ὄχλον ὅτι ἤδη ἡμέραι τρεῖς προσμένουσίν μοι καὶ οὐκ ἔχουσιν τί φάγωσιν … ἐὰν ἀπολύσω αὐτοὺς νήστεις εἰς οἶκον αὐτῶν, ἐκλυθήσονται ἐν τῇ ὁδῷ· ⸂καί τινες⸃ αὐτῶν ⸀ἀπὸ μακρόθεν ⸀ἥκασιν",
+"gloss": "I have compassion on the crowd, because already three days they remain with me and they have nothing to eat; and if I send them away fasting to their home they will faint on the way; and some of them have come from far",
+"claim": "Jesus tells the disciples he has compassion on the crowd, who have stayed with him three days without food, and that if sent home hungry they would collapse on the way, some having come from far.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Those days, again a great crowd (in the Decapolis region, by context).",
+"keyTerms": [
+{
+"lemma": "σπλαγχνίζομαι",
+"gloss": "have compassion"
+},
+{
+"lemma": "νῆστις",
+"gloss": "fasting"
+},
+{
+"lemma": "ἐκλύομαι",
+"gloss": "faint"
+}
+]
+},
+{
+"id": "Mark.8.4a",
+"ref": "Mark.8.4",
+"end": "Mark.8.7",
+"heb": "Πόθεν τούτους δυνήσεταί τις ὧδε χορτάσαι ἄρτων ἐπ’ ἐρημίας … λαβὼν τοὺς ἑπτὰ ἄρτους εὐχαριστήσας ἔκλασεν καὶ ἐδίδου τοῖς μαθηταῖς αὐτοῦ ἵνα ⸀παρατιθῶσιν καὶ παρέθηκαν τῷ ὄχλῳ … εὐλογήσας ⸀αὐτὰ εἶπεν ⸂καὶ ταῦτα παρατιθέναι⸃",
+"gloss": "From where will anyone be able to fill these with bread here in a desert? … taking the seven loaves, giving thanks he broke and gave to his disciples that they might set them before, and they set them before the crowd … blessing them he said to set these also before",
+"claim": "The disciples ask how anyone could satisfy them with bread in the desert; they have seven loaves; Jesus has the crowd sit, gives thanks, breaks the loaves and gives them to the disciples to serve, and blesses a few small fish to be served too.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Desert place.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀παρατιθῶσιν",
+"gloss": "that they might set them before [the crowd]",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+},
+{
+"lemma": "κλάω",
+"gloss": "break"
+},
+{
+"lemma": "ἐρημία",
+"gloss": "desert"
+}
+]
+},
+{
+"id": "Mark.8.8a",
+"ref": "Mark.8.8",
+"end": "Mark.8.10",
+"heb": "ἐχορτάσθησαν, καὶ ἦραν περισσεύματα κλασμάτων ἑπτὰ σπυρίδας … ὡς τετρακισχίλιοι … Δαλμανουθά",
+"gloss": "they were filled, and they took up leftovers of fragments, seven baskets … about four thousand … Dalmanutha",
+"claim": "The narrator states that they ate and were satisfied, seven baskets of fragments were collected, about four thousand were present, Jesus dismissed them, and he went by boat with the disciples to the district of Dalmanutha.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect/historic-present narrative chain with καί"
+},
+"setting": "After the second feeding; crossing to Dalmanutha.",
+"links": [
+{
+"ref": "Mark.6.43",
+"type": "repetition",
+"note": "parallel collection formula ἦραν … κλασμάτων (δώδεκα κοφίνων / ἑπτὰ σπυρίδας)",
+"to": [
+"Mark.6.39a"
+]
+}
+],
+"divergence": "Δαλμανουθά has variants (Μαγαδά, Μαγδαλά) in other manuscripts.",
+"metaCandidate": "Unidentified place Dalmanutha (Magdala region archaeology)",
+"flag": {
+"reason": "Place name unknown elsewhere; textual variants (unverified)."
+},
+"keyTerms": [
+{
+"lemma": "σπυρίς",
+"gloss": "basket"
+},
+{
+"lemma": "περίσσευμα",
+"gloss": "leftover"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.8.8a -> Mark.6.43: κλασμάτων",
+"link_words_not_in_target: Mark.8.8a -> Mark.6.43: ἑπτὰ σπυρίδας"
+]
+},
+{
+"id": "Mark.8.11a",
+"ref": "Mark.8.11",
+"end": "Mark.8.13",
+"heb": "ζητοῦντες παρ’ αὐτοῦ σημεῖον ἀπὸ τοῦ οὐρανοῦ, πειράζοντες αὐτόν … Τί ἡ γενεὰ αὕτη ⸂ζητεῖ σημεῖον⸃; ἀμὴν λέγω ⸀ὑμῖν, εἰ δοθήσεται τῇ γενεᾷ ταύτῃ σημεῖον.",
+"gloss": "seeking from him a sign from heaven, testing him … Why does this generation seek a sign? Amen I say to you, if a sign will be given to this generation",
+"claim": "The narrator states that the Pharisees argued with Jesus seeking a sign from heaven to test him; sighing deeply, he says with an oath formula that no sign will be given to this generation, and leaves by boat.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Pharisees",
+"ref": "Mark.8.11",
+"note": "seeking a sign 'testing him' (πειράζοντες)"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "ἀμὴν λέγω ὑμῖν + elliptical oath formula εἰ δοθήσεται"
+},
+"setting": "Dalmanutha region; Pharisees.",
+"flag": {
+"reason": "εἰ δοθήσεται read as a Semitic oath formula of strong denial; construal noted as uncertain."
+},
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+},
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "ἀμήν",
+"gloss": "amen"
+}
+]
+},
+{
+"id": "Mark.8.14a",
+"ref": "Mark.8.14",
+"end": "Mark.8.15",
+"heb": "εἰ μὴ ἕνα ἄρτον οὐκ εἶχον μεθ’ ἑαυτῶν ἐν τῷ πλοίῳ … Ὁρᾶτε, βλέπετε ἀπὸ τῆς ζύμης τῶν Φαρισαίων καὶ τῆς ζύμης Ἡρῴδου",
+"gloss": "except one loaf they had not with them in the boat … Watch, beware of the leaven of the Pharisees and the leaven of Herod",
+"claim": "The narrator states that the disciples had forgotten bread and had only one loaf; Jesus warns them to watch out for the leaven of the Pharisees and of Herod.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "In the boat.",
+"ambiguity": "The referent of 'leaven' is not explained by the text.",
+"keyTerms": [
+{
+"lemma": "ζύμη",
+"gloss": "leaven"
+},
+{
+"lemma": "βλέπω",
+"gloss": "beware"
+}
+]
+},
+{
+"id": "Mark.8.16a",
+"ref": "Mark.8.16",
+"end": "Mark.8.21",
+"heb": "οὔπω νοεῖτε οὐδὲ συνίετε; ⸀πεπωρωμένην ἔχετε τὴν καρδίαν ὑμῶν … ὀφθαλμοὺς ἔχοντες οὐ βλέπετε καὶ ὦτα ἔχοντες οὐκ ἀκούετε … πόσους κοφίνους ⸂κλασμάτων πλήρεις⸃ ἤρατε; λέγουσιν αὐτῷ· Δώδεκα … Ἑπτά … Οὔπω συνίετε",
+"gloss": "Do you not yet perceive or understand? Do you have your heart hardened? Having eyes do you not see, and having ears do you not hear? … how many baskets full of fragments did you take up? … Twelve … Seven … Do you not yet understand?",
+"claim": "When the disciples reason that they have no bread, Jesus asks whether they still do not perceive, whether their heart is hardened, whether having eyes and ears they do not see or hear, and makes them recall the twelve baskets from the five loaves for the five thousand and the seven baskets for the four thousand.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the disciples",
+"ref": "Mark.8.17",
+"note": "asks whether their heart is hardened and they do not yet understand"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "rebuke in question form",
+"criterion": "series of rhetorical questions with catechetical answers"
+},
+"setting": "In the boat.",
+"links": [
+{
+"ref": "Mark.6.43",
+"type": "back_reference",
+"note": "κλασμάτων … δώδεκα κοφίνους recalls the first feeding",
+"to": [
+"Mark.6.39a"
+]
+},
+{
+"ref": "Mark.8.8",
+"type": "back_reference",
+"note": "ἑπτὰ σπυρίδας recalls the second feeding",
+"to": [
+"Mark.8.8a"
+]
+},
+{
+"ref": "Mark.6.52",
+"type": "repetition",
+"note": "ἦν αὐτῶν ἡ καρδία πεπωρωμένη",
+"to": [
+"Mark.6.51a"
+]
+},
+{
+"ref": "Jer.5.21",
+"type": "repetition",
+"note": "near-verbatim: ὀφθαλμοὺς ἔχοντες οὐ βλέπετε καὶ ὦτα ἔχοντες οὐκ ἀκούετε; Hebrew עֵינַיִם לָהֶם וְלֹא יִרְאוּ אָזְנַיִם לָהֶם וְלֹא יִשְׁמָעוּ (cf. Ezek.12.2); unverified",
+"to": [
+"Jer.5.20a"
+]
+}
+],
+"flag": {
+"reason": "Jeremiah/Ezekiel link rests on near-verbatim wording not introduced as a citation; unverified."
+},
+"keyTerms": [
+{
+"lemma": "νοέω",
+"gloss": "perceive"
+},
+{
+"lemma": "συνίημι",
+"gloss": "understand"
+},
+{
+"lemma": "πωρόω",
+"gloss": "harden"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.8.16a -> Mark.6.43: κλασμάτων",
+"link_words_not_in_target: Mark.8.16a -> Jer.5.21: ὀφθαλμοὺς ἔχοντες οὐ βλέπετε καὶ ὦτα ἔχο"
+]
+},
+{
+"id": "Mark.8.22a",
+"ref": "Mark.8.22",
+"end": "Mark.8.26",
+"heb": "ἵνα αὐτοῦ ἅψηται … Βλέπω τοὺς ἀνθρώπους ὅτι ὡς δένδρα ὁρῶ περιπατοῦντας … διέβλεψεν καὶ ἀπεκατέστη καὶ ἐνέβλεπεν⸃ τηλαυγῶς ⸀ἅπαντα … Μηδὲ εἰς τὴν κώμην ⸀εἰσέλθῃς",
+"gloss": "that he touch him … I see the men, for as trees I see them walking … he saw clearly and was restored and saw everything distinctly … Do not even enter into the village",
+"claim": "The narrator states that at Bethsaida a blind man was brought for Jesus to touch; Jesus led him outside the village, spat on his eyes, laid hands on him; the man saw people like trees walking; after a second laying on of hands he saw everything clearly, and Jesus sent him home, not to enter the village.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the blind man",
+"subject": [
+"reality"
+],
+"form": {
+"label": "miracle story",
+"criterion": "narrative of a healing/exorcism: approach, request, action, result, reaction"
+},
+"setting": "Bethsaida, outside the village.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτοῦ ἅψηται",
+"gloss": "that he touch him",
+"class": "content",
+"who": "those who brought him"
+}
+],
+"keyTerms": [
+{
+"lemma": "τυφλός",
+"gloss": "blind"
+},
+{
+"lemma": "ἀποκαθίστημι",
+"gloss": "restore"
+},
+{
+"lemma": "τηλαυγῶς",
+"gloss": "clearly"
+}
+]
+},
+{
+"id": "Mark.8.27a",
+"ref": "Mark.8.27",
+"end": "Mark.8.30",
+"heb": "Τίνα με λέγουσιν οἱ ἄνθρωποι εἶναι … Ἰωάννην τὸν βαπτιστήν, καὶ ἄλλοι Ἠλίαν, ἄλλοι δὲ ⸂ὅτι εἷς⸃ τῶν προφητῶν … Σὺ εἶ ὁ χριστός … ἵνα μηδενὶ λέγωσιν περὶ αὐτοῦ",
+"gloss": "Who do men say that I am? … John the Baptist, and others Elijah, but others one of the prophets … You are the Christ … that they tell no one about him",
+"claim": "On the way to the villages of Caesarea Philippi Jesus asks who people say he is; the disciples report John the Baptist, Elijah, one of the prophets; asked who they say he is, Peter says 'You are the Christ'; Jesus rebukes them to tell no one about him.",
+"speaker": {
+"type": "human",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Jesus",
+"ref": "Mark.8.29",
+"note": "'You are the Christ'"
+},
+{
+"evaluator": "people",
+"of": "Jesus",
+"ref": "Mark.8.28",
+"note": "John the Baptist, Elijah, one of the prophets"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question-and-answer exchange in narrative frame"
+},
+"setting": "Villages of Caesarea Philippi, on the road.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδενὶ λέγωσιν περὶ αὐτοῦ",
+"gloss": "that they tell no one about him",
+"class": "content",
+"who": "Jesus' charge"
+}
+],
+"links": [
+{
+"ref": "Mark.6.14",
+"type": "repetition",
+"note": "same list of opinions (John, Elijah, one of the prophets)",
+"to": [
+"Mark.6.14a"
+]
+}
+],
+"metaCandidate": "Caesarea Philippi (Banias): Herodian/Philip foundation, Pan sanctuary excavations",
+"keyTerms": [
+{
+"lemma": "χριστός",
+"gloss": "anointed one"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+}
+]
+},
+{
+"id": "Mark.8.31a",
+"ref": "Mark.8.31",
+"end": "Mark.8.33",
+"heb": "δεῖ τὸν υἱὸν τοῦ ἀνθρώπου πολλὰ παθεῖν καὶ ἀποδοκιμασθῆναι ⸀ὑπὸ τῶν πρεσβυτέρων καὶ τῶν ἀρχιερέων καὶ τῶν γραμματέων καὶ ἀποκτανθῆναι καὶ μετὰ τρεῖς ἡμέρας ἀναστῆναι … παρρησίᾳ τὸν λόγον ἐλάλει … Ὕπαγε ὀπίσω μου, Σατανᾶ, ὅτι οὐ φρονεῖς τὰ τοῦ θεοῦ ἀλλὰ τὰ τῶν ἀνθρώπων",
+"gloss": "it is necessary that the Son of Man suffer many things and be rejected by the elders and the chief priests and the scribes and be killed and after three days rise … he was speaking the word openly … Get behind me, Satan, because you do not think the things of God but the things of men",
+"claim": "The narrator states that Jesus began to teach that the Son of Man must suffer much, be rejected by elders, chief priests and scribes, be killed, and after three days rise, and spoke this openly; Peter rebuked him, and Jesus rebuked Peter, calling him Satan for thinking human rather than divine things.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples; Peter",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Peter",
+"ref": "Mark.8.33",
+"note": "calls him 'Satan' and says he thinks not the things of God but of men"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "passion prediction and rebuke",
+"criterion": "δεῖ + infinitive chain in indirect discourse; reciprocal ἐπιτιμάω"
+},
+"setting": "On the way near Caesarea Philippi.",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ φρονεῖς τὰ τοῦ θεοῦ ἀλλὰ τὰ τῶν ἀνθρώπων",
+"note": "the things of God set over against the things of men"
+},
+"links": [
+{
+"ref": "Mark.9.31",
+"type": "repetition",
+"note": "passion prediction: ὁ υἱὸς τοῦ ἀνθρώπου … ἀποκτενοῦσιν … μετὰ τρεῖς ἡμέρας ἀναστήσεται",
+"to": [
+"Mark.9.30a"
+]
+},
+{
+"ref": "Mark.10.33",
+"type": "repetition",
+"note": "third passion prediction",
+"to": [
+"Mark.10.32a"
+]
+}
+],
+"ambiguity": "Jesus speaks of 'the Son of Man' in the third person; the text presents the teaching as about himself by context (8.32-33).",
+"keyTerms": [
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+},
+{
+"lemma": "πάσχω",
+"gloss": "suffer"
+},
+{
+"lemma": "ἀποδοκιμάζω",
+"gloss": "reject"
+},
+{
+"lemma": "ἀνίστημι",
+"gloss": "rise"
+}
+]
+},
+{
+"id": "Mark.8.34a",
+"ref": "Mark.8.34",
+"end": "Mark.8.37",
+"heb": "θέλει ὀπίσω μου ⸀ἐλθεῖν, ἀπαρνησάσθω ἑαυτὸν καὶ ἀράτω τὸν σταυρὸν αὐτοῦ καὶ ἀκολουθείτω μοι … ὃς δ’ ἂν ⸀ἀπολέσει τὴν ⸄ψυχὴν αὐτοῦ⸅ ἕνεκεν ἐμοῦ καὶ τοῦ εὐαγγελίου ⸀σώσει αὐτήν. … τί γὰρ ⸀ὠφελεῖ ⸀ἄνθρωπον ⸂κερδῆσαι τὸν κόσμον ὅλον καὶ ζημιωθῆναι⸃ τὴν ψυχὴν αὐτοῦ",
+"gloss": "wishes to come after me, let him deny himself and take up his cross and follow me … but whoever will lose his life for my sake and the gospel's will save it … for what does it profit a man to gain the whole world and forfeit his life?",
+"claim": "Jesus tells the crowd and disciples that whoever would follow him must deny himself, take up his cross and follow; whoever would save his life will lose it, and whoever loses it for his sake and the gospel's will save it; gaining the whole world at the cost of one's life profits nothing, and nothing can be given in exchange for it.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd with the disciples",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended direct speech of Jesus with γάρ-linked sayings"
+},
+"setting": "Near Caesarea Philippi; crowd summoned with the disciples.",
+"priority": {
+"kind": "ranking",
+"heb": "τί γὰρ ⸀ὠφελεῖ ⸀ἄνθρωπον ⸂κερδῆσαι τὸν κόσμον ὅλον καὶ ζημιωθῆναι⸃ τὴν ψυχὴν αὐτοῦ",
+"note": "one's life (ψυχή) outweighs gaining the whole world"
+},
+"keyTerms": [
+{
+"lemma": "σταυρός",
+"gloss": "cross"
+},
+{
+"lemma": "ψυχή",
+"gloss": "life, soul"
+},
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+},
+{
+"lemma": "ἀπαρνέομαι",
+"gloss": "deny"
+}
+]
+},
+{
+"id": "Mark.8.38a",
+"ref": "Mark.8.38",
+"end": "Mark.9.1",
+"heb": "ὃς γὰρ ἐὰν ἐπαισχυνθῇ με καὶ τοὺς ἐμοὺς λόγους ἐν τῇ γενεᾷ ταύτῃ τῇ μοιχαλίδι καὶ ἁμαρτωλῷ, καὶ ὁ υἱὸς τοῦ ἀνθρώπου ἐπαισχυνθήσεται αὐτὸν ὅταν ἔλθῃ ἐν τῇ δόξῃ τοῦ πατρὸς αὐτοῦ μετὰ τῶν ἀγγέλων τῶν ἁγίων … Ἀμὴν λέγω ὑμῖν ὅτι εἰσίν τινες ⸂τῶν ὧδε⸃ ἑστηκότων οἵτινες οὐ μὴ γεύσωνται θανάτου ἕως ἂν ἴδωσιν τὴν βασιλείαν τοῦ θεοῦ ἐληλυθυῖαν ἐν δυνάμει",
+"gloss": "for whoever is ashamed of me and my words in this adulterous and sinful generation, the Son of Man also will be ashamed of him when he comes in the glory of his Father with the holy angels … Amen I say to you that there are some of those standing here who will not taste death until they see the kingdom of God having come in power",
+"claim": "Jesus says that whoever is ashamed of him and his words in this adulterous and sinful generation, the Son of Man will be ashamed of when he comes in his Father's glory with the holy angels, and that some standing there will not die before they see the kingdom of God come in power.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd and disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "this generation",
+"ref": "Mark.8.38",
+"note": "'adulterous and sinful' (μοιχαλίδι καὶ ἁμαρτωλῷ)"
+}
+],
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "prophetic saying",
+"criterion": "conditional relative clause with future apodosis; ἀμὴν λέγω ὑμῖν"
+},
+"setting": "Near Caesarea Philippi.",
+"ambiguity": "Whether 'the Son of Man' is Jesus himself is not stated outright in this saying; 'his Father' links the figure to God. The event 'seeing the kingdom come in power' is not specified.",
+"keyTerms": [
+{
+"lemma": "ἐπαισχύνομαι",
+"gloss": "be ashamed"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Mark.9.2a",
+"ref": "Mark.9.2",
+"end": "Mark.9.4",
+"heb": "μετεμορφώθη ἔμπροσθεν αὐτῶν … στίλβοντα λευκὰ ⸀λίαν οἷα γναφεὺς ἐπὶ τῆς γῆς οὐ δύναται ⸀οὕτως λευκᾶναι … ὤφθη αὐτοῖς Ἠλίας σὺν Μωϋσεῖ, καὶ ἦσαν συλλαλοῦντες τῷ Ἰησοῦ",
+"gloss": "he was transformed before them … gleaming, exceedingly white, such as no launderer on earth is able to whiten so … there appeared to them Elijah with Moses, and they were talking with Jesus",
+"claim": "The narrator states that after six days Jesus took Peter, James and John up a high mountain alone and was transformed before them; his garments became gleaming white beyond any launderer's whitening, and Elijah with Moses appeared and talked with Jesus.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "vision narrative",
+"criterion": "narrative of appearance (ὤφθη) with comparative description"
+},
+"setting": "A high mountain, six days later; Peter, James and John.",
+"priority": {
+"kind": "ranking",
+"heb": "οἷα γναφεὺς ἐπὶ τῆς γῆς οὐ δύναται ⸀οὕτως λευκᾶναι",
+"note": "whiteness surpassing what any launderer on earth can produce"
+},
+"keyTerms": [
+{
+"lemma": "μεταμορφόω",
+"gloss": "transform"
+},
+{
+"lemma": "λευκός",
+"gloss": "white"
+},
+{
+"lemma": "ὁράω",
+"gloss": "appear"
+}
+]
+},
+{
+"id": "Mark.9.5a",
+"ref": "Mark.9.5",
+"end": "Mark.9.8",
+"heb": "Ῥαββί, καλόν ἐστιν ἡμᾶς ὧδε εἶναι, καὶ ποιήσωμεν ⸂τρεῖς σκηνάς⸃, σοὶ μίαν καὶ Μωϋσεῖ μίαν καὶ Ἠλίᾳ μίαν. … οὐ γὰρ ᾔδει τί ⸀ἀποκριθῇ, ⸂ἔκφοβοι γὰρ ἐγένοντο⸃ … ἐγένετο φωνὴ ἐκ τῆς νεφέλης· Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ⸂ἀκούετε αὐτοῦ⸃",
+"gloss": "Rabbi, it is good for us to be here, and let us make three tents, for you one and for Moses one and for Elijah one … for he did not know what to answer, for they became terrified … a voice came out of the cloud: This is my Son, the beloved; listen to him",
+"claim": "Peter proposes making three tents for Jesus, Moses and Elijah; the narrator explains he did not know what to say, for they were terrified; a cloud overshadowed them and a voice from the cloud declared 'This is my Son, the beloved; listen to him'; suddenly they saw only Jesus.",
+"speaker": {
+"type": "god",
+"name": null,
+"mediator": "voice from the cloud"
+},
+"addressee": "Peter, James and John",
+"evaluations": [
+{
+"evaluator": "voice from the cloud",
+"of": "Jesus",
+"ref": "Mark.9.7",
+"note": "'my Son, the beloved'"
+},
+{
+"evaluator": "narrator",
+"of": "Peter",
+"ref": "Mark.9.6",
+"note": "did not know what to answer; they were terrified"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "theophany report",
+"criterion": "cloud and voice formula (ἐγένετο φωνὴ ἐκ τῆς νεφέλης) with declarative speech"
+},
+"setting": "On the high mountain.",
+"links": [
+{
+"ref": "Mark.1.11",
+"type": "repetition",
+"note": "ὁ υἱός μου ὁ ἀγαπητός",
+"to": [
+"Mark.1.11a"
+]
+},
+{
+"ref": "Deut.18.15",
+"type": "repetition",
+"note": "near-verbatim: ἀκούετε αὐτοῦ / Greek OT αὐτοῦ ἀκούσεσθε; Hebrew אֵלָיו תִּשְׁמָעוּן; unverified",
+"to": [
+"Deut.18.15a"
+]
+}
+],
+"ambiguity": "The voice is not named; that it is God's is implied by 'my Son'.",
+"flag": {
+"reason": "Deuteronomy link rests on a short shared phrase, not marked as a citation; unverified."
+},
+"keyTerms": [
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "ἀγαπητός",
+"gloss": "beloved"
+},
+{
+"lemma": "νεφέλη",
+"gloss": "cloud"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "listen"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mark.9.5a -> Deut.18.15: ἀκούετε αὐτοῦ",
+"link_words_not_in_target: Mark.9.5a -> Deut.18.15: αὐτοῦ ἀκούσεσθε"
+]
+},
+{
+"id": "Mark.9.9a",
+"ref": "Mark.9.9",
+"end": "Mark.9.10",
+"heb": "ἵνα μηδενὶ ⸂ἃ εἶδον διηγήσωνται⸃, εἰ μὴ ὅταν ὁ υἱὸς τοῦ ἀνθρώπου ἐκ νεκρῶν ἀναστῇ … συζητοῦντες τί ἐστιν τὸ ἐκ νεκρῶν ἀναστῆναι",
+"gloss": "that they should relate to no one what they saw, except when the Son of Man should rise from the dead … discussing what the rising from the dead is",
+"claim": "Coming down, Jesus orders them to tell no one what they saw until the Son of Man rises from the dead; they keep the word, discussing among themselves what rising from the dead means.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Peter, James and John",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "Descending the mountain.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μηδενὶ ⸂ἃ εἶδον διηγήσωνται⸃",
+"gloss": "that they relate to no one what they saw",
+"class": "content",
+"who": "Jesus' order"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀνίστημι",
+"gloss": "rise"
+},
+{
+"lemma": "νεκρός",
+"gloss": "dead"
+},
+{
+"lemma": "διαστέλλομαι",
+"gloss": "order"
+}
+]
+},
+{
+"id": "Mark.9.11a",
+"ref": "Mark.9.11",
+"end": "Mark.9.13",
+"heb": "λέγουσιν οἱ γραμματεῖς ὅτι Ἠλίαν δεῖ ἐλθεῖν πρῶτον … Ἠλίας μὲν ἐλθὼν πρῶτον ⸀ἀποκαθιστάνει πάντα, καὶ πῶς γέγραπται ἐπὶ τὸν υἱὸν τοῦ ἀνθρώπου ἵνα πολλὰ πάθῃ καὶ ⸀ἐξουδενηθῇ … καὶ Ἠλίας ἐλήλυθεν, καὶ ἐποίησαν αὐτῷ ὅσα ⸀ἤθελον, καθὼς γέγραπται ἐπ’ αὐτόν",
+"gloss": "the scribes say that Elijah must come first … Elijah indeed, coming first, restores all things; and how is it written concerning the Son of Man that he should suffer many things and be treated with contempt? … Elijah also has come, and they did to him whatever they wished, as it is written concerning him",
+"claim": "The disciples ask why the scribes say Elijah must come first; Jesus affirms that Elijah comes first and restores all things, asks how it is written of the Son of Man that he must suffer much and be despised, and says Elijah has come and they did to him as they wished, as it is written of him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Peter, James and John",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "scribal question and answer",
+"criterion": "question citing scribal teaching; answer with two γέγραπται appeals"
+},
+"setting": "Descending the mountain.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πολλὰ πάθῃ καὶ ⸀ἐξουδενηθῇ",
+"gloss": "that he should suffer many things and be despised",
+"class": "content",
+"who": "what is written"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Ἠλίαν δεῖ ἐλθεῖν πρῶτον",
+"note": "Elijah's coming precedes (first)"
+},
+"links": [
+{
+"ref": "Mal.3.23",
+"type": "back_reference",
+"note": "Elijah to be sent before the day of YHWH (הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה); Mark cites what the scribes say; unverified",
+"to": [
+"Mal.3.23a"
+]
+},
+{
+"ref": "Mal.3.24",
+"type": "repetition",
+"note": "ἀποκαθιστάνει / Greek OT ἀποκαταστήσει; Hebrew וְהֵשִׁיב; wording closer to the Greek OT; unverified",
+"to": [
+"Mal.3.23a"
+]
+}
+],
+"ambiguity": "The writings referred to for the Son of Man's suffering and for Elijah's treatment are not identified; the identity of the Elijah who 'has come' is not stated here.",
+"flag": {
+"reason": "Links to Malachi and the scriptures intended by γέγραπται are unverified; syntax of 9.12 (statement vs question) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἀποκαθίστημι",
+"gloss": "restore"
+},
+{
+"lemma": "ἐξουδενέω",
+"gloss": "treat with contempt"
+},
+{
+"lemma": "πρῶτον",
+"gloss": "first"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Mark.9.11a -> Mal.3.24: ἀποκαταστήσει",
+"link_words_not_in_target: Mark.9.11a -> Mal.3.24: ἀποκαθιστάνει"
+]
+},
+{
+"id": "Mark.9.14a",
+"ref": "Mark.9.14",
+"end": "Mark.9.18",
+"heb": "Διδάσκαλε, ἤνεγκα τὸν υἱόν μου πρὸς σέ, ἔχοντα πνεῦμα ἄλαλον … ῥήσσει αὐτόν, καὶ ἀφρίζει καὶ τρίζει τοὺς ⸀ὀδόντας καὶ ξηραίνεται … ἵνα αὐτὸ ἐκβάλωσιν, καὶ οὐκ ἴσχυσαν",
+"gloss": "Teacher, I brought my son to you, having a mute spirit … it throws him down, and he foams and grinds his teeth and stiffens … that they cast it out, and they were not able",
+"claim": "The narrator states that returning to the disciples they found a crowd and scribes arguing with them; a man tells Jesus he brought his son who has a mute spirit that throws him down so that he foams, grinds his teeth and stiffens, and that the disciples could not cast it out.",
+"speaker": {
+"type": "human",
+"name": "father of the boy",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrative frame (λέγει/εἶπεν) introducing direct speech"
+},
+"setting": "At the foot of the mountain; crowd and scribes.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτὸ ἐκβάλωσιν",
+"gloss": "that they cast it out",
+"class": "content",
+"who": "the father's request"
+}
+],
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἄλαλος",
+"gloss": "mute"
+},
+{
+"lemma": "ἰσχύω",
+"gloss": "be able"
+}
+]
+},
+{
+"id": "Mark.9.19a",
+"ref": "Mark.9.19",
+"end": "Mark.9.24",
+"heb": "Ὦ γενεὰ ἄπιστος, ἕως πότε πρὸς ὑμᾶς ἔσομαι; ἕως πότε ἀνέξομαι ὑμῶν … ἵνα ἀπολέσῃ αὐτόν … πάντα δυνατὰ τῷ πιστεύοντι … Πιστεύω· βοήθει μου τῇ ἀπιστίᾳ",
+"gloss": "O unbelieving generation, how long shall I be with you? How long shall I bear with you? … that it might destroy him … all things are possible to the one who believes … I believe; help my unbelief",
+"claim": "Jesus laments the unbelieving generation; the spirit convulses the boy; the father says it has done so since childhood, throwing him into fire and water to destroy him, and asks for help 'if you can'; Jesus answers that all things are possible to the one who believes, and the father cries 'I believe; help my unbelief'.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowd; the father",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "this generation",
+"ref": "Mark.9.19",
+"note": "'O unbelieving generation'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue in miracle story",
+"criterion": "lament exclamation (Ὦ γενεά) followed by exchange of questions and answers"
+},
+"setting": "At the foot of the mountain.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀπολέσῃ αὐτόν",
+"gloss": "that it might destroy him",
+"class": "purpose",
+"who": "the spirit"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄπιστος",
+"gloss": "unbelieving"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "δυνατός",
+"gloss": "possible"
+},
+{
+"lemma": "ἀπιστία",
+"gloss": "unbelief"
+}
+]
+}
+]

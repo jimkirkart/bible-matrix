@@ -1,0 +1,4276 @@
+[
+{
+"id": "Luke.1.1a",
+"ref": "Luke.1.1",
+"end": "Luke.1.4",
+"heb": "Ἐπειδήπερ πολλοὶ ἐπεχείρησαν ἀνατάξασθαι διήγησιν … καθὼς παρέδοσαν ἡμῖν οἱ ἀπ’ ἀρχῆς αὐτόπται καὶ ὑπηρέται γενόμενοι τοῦ λόγου … ἀκριβῶς καθεξῆς σοι γράψαι, κράτιστε Θεόφιλε, ἵνα ἐπιγνῷς … τὴν ἀσφάλειαν",
+"gloss": "Since many have undertaken to compile a narrative … just as those who from the beginning became eyewitnesses and servants of the word handed down to us … to write to you accurately in order, most excellent Theophilus, so that you may know … the certainty",
+"claim": "The author states that many had compiled accounts of the events fulfilled among 'us', as handed down by original eyewitnesses and servants of the word, and that, having followed everything accurately from the beginning, he writes an orderly account to Theophilus so that he may know the certainty of what he was taught.",
+"speaker": {
+"type": "apostle",
+"name": "the author (unnamed, first person)",
+"mediator": null
+},
+"addressee": "Theophilus",
+"evaluations": [
+{
+"evaluator": "author",
+"of": "eyewitnesses and servants of the word",
+"ref": "Luke.1.2",
+"note": "presented as the reliable source of the tradition"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter opening / historical prologue",
+"criterion": "single periodic sentence in first person addressed by name to a patron, stating sources, method and purpose"
+},
+"setting": "Opening of the work; addressed to Theophilus, who has already received instruction (κατηχήθης).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐπιγνῷς περὶ ὧν κατηχήθης λόγων τὴν ἀσφάλειαν",
+"gloss": "so that you may know the certainty concerning the words in which you were instructed",
+"class": "purpose",
+"who": "the author"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "κράτιστε Θεόφιλε",
+"note": "Superlative honorific κράτιστε ('most excellent') applied to Theophilus; ranks his standing, not a claim about importance of content."
+},
+"ambiguity": "Whether ἄνωθεν means 'from the beginning' or 'from above/thoroughly' is left open; 'the word' (τοῦ λόγου) is not further defined.",
+"keyTerms": [
+{
+"lemma": "διήγησις",
+"gloss": "narrative"
+},
+{
+"lemma": "αὐτόπτης",
+"gloss": "eyewitness"
+},
+{
+"lemma": "ἀκριβῶς",
+"gloss": "accurately"
+},
+{
+"lemma": "ἀσφάλεια",
+"gloss": "certainty"
+}
+]
+},
+{
+"id": "Luke.1.5a",
+"ref": "Luke.1.5",
+"end": "Luke.1.7",
+"heb": "Ἐγένετο ἐν ταῖς ἡμέραις ⸀Ἡρῴδου βασιλέως τῆς Ἰουδαίας ἱερεύς τις ὀνόματι Ζαχαρίας ἐξ ἐφημερίας Ἀβιά … ἦσαν δὲ δίκαιοι ἀμφότεροι ⸀ἐναντίον τοῦ θεοῦ … ἄμεμπτοι … ⸂ἦν ἡ Ἐλισάβετ⸃ στεῖρα",
+"gloss": "It happened in the days of Herod king of Judea: a certain priest named Zechariah of the division of Abijah … and they were both righteous before God … blameless … Elizabeth was barren",
+"claim": "The narrator states that in the days of Herod king of Judea a priest Zechariah of the division of Abijah and his wife Elizabeth, of the daughters of Aaron, were both righteous before God and blameless in all the commandments, but childless because Elizabeth was barren and both were advanced in age.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Zechariah and Elizabeth",
+"ref": "Luke.1.6",
+"note": "righteous before God, walking blamelessly in all the commandments and ordinances of the Lord"
+}
+],
+"subject": [
+"history_geography",
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative introduction",
+"criterion": "Ἐγένετο with temporal phrase, introduction of characters by name, lineage and condition"
+},
+"setting": "Judea in the reign of Herod; a priestly family.",
+"metaCandidate": "Reign of Herod the Great as king of Judea (Josephus); priestly divisions (courses) incl. Abijah (cf. Qumran priestly course calendars)",
+"keyTerms": [
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+},
+{
+"lemma": "ἐφημερία",
+"gloss": "priestly division"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "στεῖρα",
+"gloss": "barren"
+}
+]
+},
+{
+"id": "Luke.1.8a",
+"ref": "Luke.1.8",
+"end": "Luke.1.12",
+"heb": "ἐν τῷ ἱερατεύειν αὐτὸν … ἔλαχε τοῦ θυμιᾶσαι εἰσελθὼν εἰς τὸν ναὸν τοῦ κυρίου … ὤφθη δὲ αὐτῷ ἄγγελος κυρίου ἑστὼς ἐκ δεξιῶν τοῦ θυσιαστηρίου τοῦ θυμιάματος",
+"gloss": "while he was serving as priest … he obtained by lot to burn incense, entering into the sanctuary of the Lord … and an angel of the Lord appeared to him standing at the right of the altar of incense",
+"claim": "The narrator states that while Zechariah served in his division's turn he was chosen by lot, according to priestly custom, to offer incense in the sanctuary while the people prayed outside, and that an angel of the Lord appeared to him by the altar of incense and he was afraid.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "Ἐγένετο δὲ ἐν τῷ + infinitive, aorist narrative chain"
+},
+"setting": "Jerusalem temple, hour of the incense offering, people praying outside.",
+"metaCandidate": "Temple incense service and casting of lots among priests (Mishnah Tamid; Josephus on temple procedure)",
+"keyTerms": [
+{
+"lemma": "θυμιάω",
+"gloss": "burn incense"
+},
+{
+"lemma": "ναός",
+"gloss": "sanctuary"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "messenger, angel"
+},
+{
+"lemma": "λαγχάνω",
+"gloss": "obtain by lot"
+}
+]
+},
+{
+"id": "Luke.1.13a",
+"ref": "Luke.1.13",
+"end": "Luke.1.17",
+"heb": "Μὴ φοβοῦ, Ζαχαρία, διότι εἰσηκούσθη ἡ δέησίς σου … γεννήσει υἱόν σοι, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰωάννην … ἔσται γὰρ μέγας ἐνώπιον ⸀τοῦ κυρίου … προελεύσεται ἐνώπιον αὐτοῦ ἐν πνεύματι καὶ δυνάμει Ἠλίου, ἐπιστρέψαι καρδίας πατέρων ἐπὶ τέκνα",
+"gloss": "Do not fear, Zechariah, because your petition has been heard … she will bear you a son, and you will call his name John … for he will be great before the Lord … he will go before him in the spirit and power of Elijah, to turn hearts of fathers to children",
+"claim": "The angel tells Zechariah that his prayer has been heard, that Elizabeth will bear a son to be named John, who will be great before the Lord, abstain from wine and strong drink, be filled with the Holy Spirit from the womb, turn many in Israel to the Lord their God, and go before him in the spirit and power of Elijah to prepare a people for the Lord.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the Lord (named Gabriel in 1.19)",
+"mediator": null
+},
+"addressee": "Zechariah",
+"evaluations": [
+{
+"evaluator": "angel of the Lord",
+"of": "John (unborn)",
+"ref": "Luke.1.15",
+"note": "will be great before the Lord"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "angelic birth announcement",
+"criterion": "direct speech of an angel: reassurance formula 'do not fear', promise of a son, naming command, description of the child's future role"
+},
+"setting": "In the sanctuary, to Zechariah during the incense offering.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἑτοιμάσαι κυρίῳ λαὸν κατεσκευασμένον",
+"gloss": "to prepare for the Lord a people made ready",
+"class": "purpose",
+"who": "John (as stated by the angel)"
+}
+],
+"links": [
+{
+"ref": "Mal.3.24",
+"type": "quotation",
+"note": "ἐπιστρέψαι καρδίας πατέρων ἐπὶ τέκνα ~ Hebrew והשיב לב אבות על בנים; LXX Mal 3:22 reads ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱόν. Luke's wording follows the Hebrew sense more closely than the Greek OT but matches neither verbatim; unverified.",
+"to": [
+"Mal.3.23a"
+]
+},
+{
+"ref": "Mal.3.23",
+"type": "callback",
+"note": "Ἠλίου: Elijah named as the one sent before the day of YHWH in Mal 3:23 (Heb.); the angel speaks of 'the spirit and power of Elijah'.",
+"to": [
+"Mal.3.23a"
+]
+}
+],
+"ambiguity": "The antecedent of αὐτοῦ in 'go before him' (1.17) is grammatically 'the Lord their God' of 1.16; the text does not elaborate.",
+"flag": {
+"reason": "OT link wording comparison done from memory without consulting LXX/MT editions; unverified."
+},
+"keyTerms": [
+{
+"lemma": "δέησις",
+"gloss": "petition"
+},
+{
+"lemma": "μέγας",
+"gloss": "great"
+},
+{
+"lemma": "ἐπιστρέφω",
+"gloss": "turn"
+},
+{
+"lemma": "Ἠλίας",
+"gloss": "Elijah"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.13a -> Mal.3.24: ἐπιστρέψαι καρδίας πατέρων ἐπὶ τέκνα",
+"link_words_not_in_target: Luke.1.13a -> Mal.3.24: ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱόν",
+"link_words_not_in_target: Luke.1.13a -> Mal.3.23: Ἠλίου"
+]
+},
+{
+"id": "Luke.1.18a",
+"ref": "Luke.1.18",
+"end": "Luke.1.20",
+"heb": "Κατὰ τί γνώσομαι τοῦτο; … Ἐγώ εἰμι Γαβριὴλ ὁ παρεστηκὼς ἐνώπιον τοῦ θεοῦ, καὶ ἀπεστάλην λαλῆσαι πρὸς σὲ … ἔσῃ σιωπῶν … ἀνθ’ ὧν οὐκ ἐπίστευσας τοῖς λόγοις μου, οἵτινες πληρωθήσονται εἰς τὸν καιρὸν αὐτῶν",
+"gloss": "By what shall I know this? … I am Gabriel who stands before God, and I was sent to speak to you … you will be silent … because you did not believe my words, which will be fulfilled in their time",
+"claim": "Zechariah asks how he will know this, being old; the angel identifies himself as Gabriel who stands before God and was sent to bring this good news, and declares that Zechariah will be unable to speak until these things happen because he did not believe the angel's words, which will be fulfilled in their time.",
+"speaker": {
+"type": "other_being",
+"name": "Gabriel",
+"mediator": null
+},
+"addressee": "Zechariah",
+"evaluations": [
+{
+"evaluator": "Gabriel",
+"of": "Zechariah",
+"ref": "Luke.1.20",
+"note": "did not believe my words"
+}
+],
+"subject": [
+"god_purposes",
+"the_text",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question and answer in direct speech with self-identification formula Ἐγώ εἰμι and a punitive sign"
+},
+"setting": "In the sanctuary.",
+"links": [
+{
+"ref": "Dan.8.16",
+"type": "callback",
+"note": "Γαβριήλ: the name occurs elsewhere in scripture only in Daniel (Heb. גבריאל), e.g. Dan 8:16; 9:21.",
+"to": [
+"Dan.8.15a"
+]
+}
+],
+"ambiguity": "Whether the muteness is a sign requested by 'by what shall I know' or a penalty is stated as both: answer to the question and ἀνθ’ ὧν ('because') clause.",
+"keyTerms": [
+{
+"lemma": "Γαβριήλ",
+"gloss": "Gabriel"
+},
+{
+"lemma": "παρίστημι",
+"gloss": "stand before"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.18a -> Dan.8.16: Γαβριήλ"
+]
+},
+{
+"id": "Luke.1.21a",
+"ref": "Luke.1.21",
+"end": "Luke.1.23",
+"heb": "ἐξελθὼν δὲ οὐκ ⸀ἐδύνατο λαλῆσαι αὐτοῖς, καὶ ἐπέγνωσαν ὅτι ὀπτασίαν ἑώρακεν ἐν τῷ ναῷ",
+"gloss": "and coming out he was unable to speak to them, and they perceived that he had seen a vision in the sanctuary",
+"claim": "The narrator states that the people waited and wondered at Zechariah's delay, that he came out unable to speak and they perceived he had seen a vision, and that after his days of service he went home.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist and imperfect narrative chain"
+},
+"setting": "Outside the sanctuary, before the waiting people.",
+"links": [
+{
+"ref": "Luke.1.20",
+"type": "fulfillment",
+"note": "ἔσῃ σιωπῶν καὶ μὴ δυνάμενος λαλῆσαι → οὐκ ἐδύνατο λαλῆσαι",
+"to": [
+"Luke.1.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὀπτασία",
+"gloss": "vision"
+},
+{
+"lemma": "κωφός",
+"gloss": "mute"
+},
+{
+"lemma": "λειτουργία",
+"gloss": "service"
+}
+]
+},
+{
+"id": "Luke.1.24a",
+"ref": "Luke.1.24",
+"end": "Luke.1.25",
+"heb": "συνέλαβεν Ἐλισάβετ … Οὕτως μοι ⸀πεποίηκεν κύριος ἐν ἡμέραις αἷς ἐπεῖδεν ⸀ἀφελεῖν ὄνειδός μου ἐν ἀνθρώποις",
+"gloss": "Elizabeth conceived … Thus the Lord has done for me in the days in which he looked on me to take away my reproach among people",
+"claim": "The narrator states that Elizabeth conceived and hid herself five months; Elizabeth says that the Lord has done this for her, looking on her to take away her reproach among people.",
+"speaker": {
+"type": "human",
+"name": "Elizabeth",
+"mediator": null
+},
+"addressee": "herself (reported speech)",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative with reported speech",
+"criterion": "aorist narrative followed by participle λέγουσα introducing direct speech"
+},
+"setting": "Elizabeth's home, five months of seclusion.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀφελεῖν ὄνειδός μου ἐν ἀνθρώποις",
+"gloss": "to take away my reproach among people",
+"class": "purpose",
+"who": "the Lord (as stated by Elizabeth)"
+}
+],
+"links": [
+{
+"ref": "Gen.30.23",
+"type": "repetition",
+"note": "ἀφελεῖν ὄνειδός μου ~ Rachel's אסף אלהים את חרפתי (LXX ἀφεῖλεν ὁ θεός μου τὸ ὄνειδος); near-verbatim in Greek OT; unverified.",
+"to": [
+"Gen.30.22a"
+]
+}
+],
+"flag": {
+"reason": "Link wording from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "συλλαμβάνω",
+"gloss": "conceive"
+},
+{
+"lemma": "ὄνειδος",
+"gloss": "reproach"
+},
+{
+"lemma": "ἐφοράω",
+"gloss": "look upon"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.24a -> Gen.30.23: ἀφελεῖν ὄνειδός μου",
+"link_words_not_in_target: Luke.1.24a -> Gen.30.23: ἀφεῖλεν ὁ θεός μου τὸ ὄνειδος"
+]
+},
+{
+"id": "Luke.1.26a",
+"ref": "Luke.1.26",
+"end": "Luke.1.29",
+"heb": "ἀπεστάλη ὁ ἄγγελος Γαβριὴλ ⸀ἀπὸ τοῦ θεοῦ εἰς πόλιν τῆς Γαλιλαίας ᾗ ὄνομα Ναζαρὲθ πρὸς παρθένον ⸀ἐμνηστευμένην ἀνδρὶ ᾧ ὄνομα Ἰωσὴφ ἐξ οἴκου Δαυίδ … Χαῖρε, κεχαριτωμένη, ὁ κύριος μετὰ ⸀σοῦ",
+"gloss": "the angel Gabriel was sent from God to a city of Galilee named Nazareth, to a virgin betrothed to a man named Joseph of the house of David … Greetings, favoured one, the Lord is with you",
+"claim": "The narrator states that in the sixth month Gabriel was sent from God to Nazareth to a virgin named Mary, betrothed to Joseph of the house of David; Gabriel greets her as favoured and says the Lord is with her, and she is troubled at the greeting.",
+"speaker": {
+"type": "other_being",
+"name": "Gabriel",
+"mediator": null
+},
+"addressee": "Mary",
+"evaluations": [
+{
+"evaluator": "Gabriel",
+"of": "Mary",
+"ref": "Luke.1.28",
+"note": "κεχαριτωμένη, 'one who has been shown favour'"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with angelic greeting",
+"criterion": "passive ἀπεστάλη, place and person introduction, direct-speech greeting"
+},
+"setting": "Nazareth in Galilee, sixth month of Elizabeth's pregnancy.",
+"metaCandidate": "Nazareth as a settlement in early Roman Galilee (archaeology of Nazareth)",
+"keyTerms": [
+{
+"lemma": "παρθένος",
+"gloss": "virgin"
+},
+{
+"lemma": "μνηστεύω",
+"gloss": "betroth"
+},
+{
+"lemma": "χαριτόω",
+"gloss": "show favour"
+},
+{
+"lemma": "Δαυίδ",
+"gloss": "David"
+}
+]
+},
+{
+"id": "Luke.1.30a",
+"ref": "Luke.1.30",
+"end": "Luke.1.33",
+"heb": "εὗρες γὰρ χάριν παρὰ τῷ θεῷ … συλλήμψῃ ἐν γαστρὶ καὶ τέξῃ υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν … υἱὸς Ὑψίστου κληθήσεται, καὶ δώσει αὐτῷ κύριος ὁ θεὸς τὸν θρόνον Δαυὶδ … τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος",
+"gloss": "for you have found favour with God … you will conceive in the womb and bear a son, and you will call his name Jesus … he will be called Son of the Most High, and the Lord God will give him the throne of David … of his kingdom there will be no end",
+"claim": "Gabriel tells Mary that she has found favour with God, will conceive and bear a son to be named Jesus, who will be great and called Son of the Most High, to whom the Lord God will give the throne of his father David, and who will reign over the house of Jacob forever without end.",
+"speaker": {
+"type": "other_being",
+"name": "Gabriel",
+"mediator": null
+},
+"addressee": "Mary",
+"evaluations": [
+{
+"evaluator": "Gabriel",
+"of": "Jesus (unborn)",
+"ref": "Luke.1.32",
+"note": "will be great and called Son of the Most High"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "angelic birth announcement",
+"criterion": "reassurance formula, conception-birth-naming sequence, description of the child's future"
+},
+"setting": "Nazareth; to Mary.",
+"priority": {
+"kind": "ranking",
+"heb": "υἱὸς Ὑψίστου κληθήσεται",
+"note": "Superlative title Ὕψιστος ('Most High') for God; the child is called his son."
+},
+"links": [
+{
+"ref": "Gen.16.11",
+"type": "formula",
+"note": "annunciation formula: conceive/bear a son/you shall call his name (Heb. הנך הרה וילדת בן וקראת שמו; LXX ἐν γαστρὶ ἔχεις καὶ τέξῃ υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ)",
+"to": [
+"Gen.16.10a"
+]
+},
+{
+"ref": "Isa.7.14",
+"type": "formula",
+"note": "same formula: ἐν γαστρὶ … τέξεται υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ (LXX); Luke does not mark a quotation.",
+"to": [
+"Isa.7.14a"
+]
+},
+{
+"ref": "Isa.9.6",
+"type": "repetition",
+"note": "τὸν θρόνον Δαυὶδ … οὐκ ἔσται τέλος ~ Heb. על כסא דוד … אין קץ; LXX ἐπὶ τὸν θρόνον Δαυιδ … οὐκ ἔστιν ὅριον. Shared wording partial; unverified.",
+"to": [
+"Isa.9.5a"
+]
+},
+{
+"ref": "2Sam.7.16",
+"type": "repetition",
+"note": "throne / kingdom of David forever: Heb. ממלכתך … כסאך … עד עולם; Luke εἰς τοὺς αἰῶνας … βασιλείας; unverified.",
+"to": [
+"2Sam.7.14a"
+]
+}
+],
+"flag": {
+"reason": "Links are verbal resemblances not marked by Luke as quotations; wording compared from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "Ὕψιστος",
+"gloss": "Most High"
+},
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+},
+{
+"lemma": "βασιλεύω",
+"gloss": "reign"
+},
+{
+"lemma": "τέλος",
+"gloss": "end"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.30a -> Gen.16.11: ἐν γαστρὶ ἔχεις καὶ τέξῃ υἱὸν καὶ καλέσε",
+"link_words_not_in_target: Luke.1.30a -> Isa.7.14: ἐν γαστρὶ",
+"link_words_not_in_target: Luke.1.30a -> Isa.7.14: τέξεται υἱόν",
+"link_words_not_in_target: Luke.1.30a -> Isa.7.14: καὶ καλέσεις τὸ ὄνομα αὐτοῦ",
+"link_words_not_in_target: Luke.1.30a -> Isa.9.6: τὸν θρόνον Δαυὶδ",
+"link_words_not_in_target: Luke.1.30a -> Isa.9.6: οὐκ ἔσται τέλος",
+"link_words_not_in_target: Luke.1.30a -> Isa.9.6: ἐπὶ τὸν θρόνον Δαυιδ",
+"link_words_not_in_target: Luke.1.30a -> Isa.9.6: οὐκ ἔστιν ὅριον",
+"link_words_not_in_target: Luke.1.30a -> 2Sam.7.16: εἰς τοὺς αἰῶνας",
+"link_words_not_in_target: Luke.1.30a -> 2Sam.7.16: βασιλείας"
+]
+},
+{
+"id": "Luke.1.34a",
+"ref": "Luke.1.34",
+"end": "Luke.1.37",
+"heb": "Πῶς ἔσται τοῦτο, ἐπεὶ ἄνδρα οὐ γινώσκω; … Πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σέ, καὶ δύναμις Ὑψίστου ἐπισκιάσει σοι· διὸ καὶ τὸ γεννώμενον ἅγιον κληθήσεται, υἱὸς θεοῦ … ὅτι οὐκ ἀδυνατήσει παρὰ ⸂τοῦ θεοῦ⸃ πᾶν ῥῆμα",
+"gloss": "How will this be, since I do not know a man? … Holy Spirit will come upon you, and power of the Most High will overshadow you; therefore also the one being born will be called holy, Son of God … for no word will be impossible with God",
+"claim": "Mary asks how this will be since she has no relations with a man; Gabriel answers that the Holy Spirit will come upon her and the power of the Most High overshadow her, so that the child will be called holy, Son of God; he cites Elizabeth's pregnancy in old age as evidence and states that nothing will be impossible with God.",
+"speaker": {
+"type": "other_being",
+"name": "Gabriel",
+"mediator": null
+},
+"addressee": "Mary",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question in direct speech answered by the angel with διό-conclusion and supporting sign"
+},
+"setting": "Nazareth; to Mary.",
+"priority": {
+"kind": "ranking",
+"heb": "δύναμις Ὑψίστου",
+"note": "Superlative title Ὕψιστος for God."
+},
+"links": [
+{
+"ref": "Gen.18.14",
+"type": "repetition",
+"note": "οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα ~ Heb. היפלא מיהוה דבר; LXX μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; closer to Greek OT; unverified.",
+"to": [
+"Gen.18.9a"
+]
+}
+],
+"ambiguity": "τὸ γεννώμενον ἅγιον κληθήσεται, υἱὸς θεοῦ may be read 'the holy one born will be called Son of God' or 'the one born will be called holy, Son of God'.",
+"flag": {
+"reason": "Punctuation/construal of 1.35b uncertain; link wording from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπισκιάζω",
+"gloss": "overshadow"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "ἀδυνατέω",
+"gloss": "be impossible"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word, thing"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.34a -> Gen.18.14: οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα",
+"link_words_not_in_target: Luke.1.34a -> Gen.18.14: μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα"
+]
+},
+{
+"id": "Luke.1.38a",
+"ref": "Luke.1.38",
+"end": "Luke.1.38",
+"heb": "Ἰδοὺ ἡ δούλη κυρίου· γένοιτό μοι κατὰ τὸ ῥῆμά σου",
+"gloss": "Behold, the slave of the Lord; may it happen to me according to your word",
+"claim": "Mary calls herself the Lord's female slave and consents that it happen to her according to the angel's word; the angel departs.",
+"speaker": {
+"type": "human",
+"name": "Mary",
+"mediator": null
+},
+"addressee": "Gabriel",
+"evaluations": [
+{
+"evaluator": "Mary",
+"of": "Mary",
+"ref": "Luke.1.38",
+"note": "self-description as δούλη κυρίου"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue response",
+"criterion": "direct speech with optative of wish"
+},
+"setting": "Nazareth.",
+"keyTerms": [
+{
+"lemma": "δούλη",
+"gloss": "female slave"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Luke.1.39a",
+"ref": "Luke.1.39",
+"end": "Luke.1.41",
+"heb": "ἐσκίρτησεν τὸ βρέφος ἐν τῇ κοιλίᾳ αὐτῆς, καὶ ἐπλήσθη πνεύματος ἁγίου ἡ Ἐλισάβετ",
+"gloss": "the baby leaped in her womb, and Elizabeth was filled with Holy Spirit",
+"claim": "The narrator states that Mary went in haste to a town of Judah in the hill country, entered Zechariah's house and greeted Elizabeth, and when Elizabeth heard the greeting the baby leaped in her womb and she was filled with the Holy Spirit.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist chain with ἐγένετο ὡς"
+},
+"setting": "Hill country of Judah, house of Zechariah.",
+"keyTerms": [
+{
+"lemma": "σκιρτάω",
+"gloss": "leap"
+},
+{
+"lemma": "βρέφος",
+"gloss": "baby"
+},
+{
+"lemma": "πίμπλημι",
+"gloss": "fill"
+}
+]
+},
+{
+"id": "Luke.1.42a",
+"ref": "Luke.1.42",
+"end": "Luke.1.45",
+"heb": "Εὐλογημένη σὺ ἐν γυναιξίν, καὶ εὐλογημένος ὁ καρπὸς τῆς κοιλίας σου … πόθεν μοι τοῦτο ἵνα ἔλθῃ ἡ μήτηρ τοῦ κυρίου μου πρὸς ⸀ἐμέ … μακαρία ἡ πιστεύσασα ὅτι ἔσται τελείωσις τοῖς λελαλημένοις αὐτῇ παρὰ κυρίου",
+"gloss": "Blessed are you among women, and blessed is the fruit of your womb … whence is this to me, that the mother of my Lord should come to me … blessed is she who believed that there will be fulfilment of the things spoken to her from the Lord",
+"claim": "Elizabeth, filled with the Spirit, cries out that Mary is blessed among women and her child blessed, calls Mary 'the mother of my Lord', reports that the baby leaped for joy, and declares Mary blessed for believing that what the Lord spoke to her will be fulfilled.",
+"speaker": {
+"type": "human",
+"name": "Elizabeth",
+"mediator": null
+},
+"addressee": "Mary",
+"evaluations": [
+{
+"evaluator": "Elizabeth",
+"of": "Mary",
+"ref": "Luke.1.42",
+"note": "blessed among women; blessed because she believed (1.45)"
+},
+{
+"evaluator": "Elizabeth",
+"of": "Mary's child",
+"ref": "Luke.1.43",
+"note": "called 'my Lord'"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "blessing speech",
+"criterion": "direct speech with εὐλογημένη/μακαρία beatitude forms"
+},
+"setting": "House of Zechariah.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἔλθῃ ἡ μήτηρ τοῦ κυρίου μου πρὸς ⸀ἐμέ",
+"gloss": "that the mother of my Lord should come to me",
+"class": "epexegetical",
+"who": "—; explains τοῦτο"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Εὐλογημένη σὺ ἐν γυναιξίν",
+"note": "'Blessed among women' sets Mary apart from (above) other women."
+},
+"links": [
+{
+"ref": "Judg.5.24",
+"type": "repetition",
+"note": "blessed among women: Heb. תברך מנשים (of Jael); LXX εὐλογηθείη ἐν γυναιξίν; unverified.",
+"to": [
+"Judg.5.24a"
+]
+},
+{
+"ref": "Luke.1.20",
+"type": "callback",
+"note": "contrast: πληρωθήσονται / οὐκ ἐπίστευσας (Zechariah) vs ἡ πιστεύσασα … τελείωσις (Mary)",
+"to": [
+"Luke.1.18a"
+]
+}
+],
+"ambiguity": "ὅτι in 1.45 may be 'that' (content of belief) or 'because' (there will be fulfilment).",
+"flag": {
+"reason": "ὅτι in 1.45 read as content clause; causal reading possible."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+},
+{
+"lemma": "τελείωσις",
+"gloss": "fulfilment"
+},
+{
+"lemma": "κύριος",
+"gloss": "lord"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.42a -> Judg.5.24: εὐλογηθείη ἐν γυναιξίν",
+"link_words_not_in_target: Luke.1.42a -> Luke.1.20: ἡ πιστεύσασα",
+"link_words_not_in_target: Luke.1.42a -> Luke.1.20: τελείωσις"
+]
+},
+{
+"id": "Luke.1.46a",
+"ref": "Luke.1.46",
+"end": "Luke.1.50",
+"heb": "Μεγαλύνει ἡ ψυχή μου τὸν κύριον … ὅτι ἐπέβλεψεν ἐπὶ τὴν ταπείνωσιν τῆς δούλης αὐτοῦ … μακαριοῦσίν με πᾶσαι αἱ γενεαί … ἅγιον τὸ ὄνομα αὐτοῦ, καὶ τὸ ἔλεος αὐτοῦ εἰς γενεὰς ⸂καὶ γενεὰς⸃ τοῖς φοβουμένοις αὐτόν",
+"gloss": "My soul magnifies the Lord … because he looked upon the lowliness of his slave … all generations will call me blessed … holy is his name, and his mercy is for generations and generations to those who fear him",
+"claim": "Mary praises the Lord and God her saviour because he looked on her lowliness, declares that all generations will call her blessed because the Mighty One has done great things for her, and that his name is holy and his mercy extends through generations to those who fear him.",
+"speaker": {
+"type": "human",
+"name": "Mary",
+"mediator": null
+},
+"addressee": "God / hearers",
+"evaluations": [
+{
+"evaluator": "Mary",
+"of": "Mary",
+"ref": "Luke.1.48",
+"note": "all generations will call me blessed"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "poetic parallelism, praise verbs followed by ὅτι-motive clauses"
+},
+"setting": "House of Zechariah; Mary's response to Elizabeth.",
+"links": [
+{
+"ref": "1Sam.1.11",
+"type": "repetition",
+"note": "ἐπέβλεψεν ἐπὶ τὴν ταπείνωσιν τῆς δούλης ~ Hannah's אם ראה תראה בעני אמתך; LXX ἐπιβλέπων ἐπιβλέψῃς ἐπὶ τὴν ταπείνωσιν τῆς δούλης σου; close to Greek OT; unverified.",
+"to": [
+"1Sam.1.9a"
+]
+},
+{
+"ref": "Ps.103.17",
+"type": "repetition",
+"note": "τὸ ἔλεος αὐτοῦ … τοῖς φοβουμένοις αὐτόν ~ וחסד יהוה … על יראיו; unverified.",
+"to": [
+"Ps.103.15a"
+]
+}
+],
+"flag": {
+"reason": "Link wording from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "μεγαλύνω",
+"gloss": "magnify"
+},
+{
+"lemma": "ταπείνωσις",
+"gloss": "lowliness"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "δυνατός",
+"gloss": "mighty one"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.46a -> 1Sam.1.11: ἐπέβλεψεν ἐπὶ τὴν ταπείνωσιν τῆς δούλης",
+"link_words_not_in_target: Luke.1.46a -> 1Sam.1.11: ἐπιβλέπων ἐπιβλέψῃς ἐπὶ τὴν ταπείνωσιν τ",
+"link_words_not_in_target: Luke.1.46a -> Ps.103.17: τὸ ἔλεος αὐτοῦ",
+"link_words_not_in_target: Luke.1.46a -> Ps.103.17: τοῖς φοβουμένοις αὐτόν"
+]
+},
+{
+"id": "Luke.1.51a",
+"ref": "Luke.1.51",
+"end": "Luke.1.55",
+"heb": "διεσκόρπισεν ὑπερηφάνους … καθεῖλεν δυνάστας ἀπὸ θρόνων καὶ ὕψωσεν ταπεινούς, πεινῶντας ἐνέπλησεν ἀγαθῶν καὶ πλουτοῦντας ἐξαπέστειλεν κενούς. ἀντελάβετο Ἰσραὴλ παιδὸς αὐτοῦ … καθὼς ἐλάλησεν πρὸς τοὺς πατέρας ἡμῶν, τῷ Ἀβραὰμ καὶ τῷ σπέρματι αὐτοῦ εἰς τὸν αἰῶνα",
+"gloss": "he scattered the proud … he brought down rulers from thrones and exalted the lowly; the hungry he filled with good things and the rich he sent away empty. He helped Israel his servant … just as he spoke to our fathers, to Abraham and to his seed forever",
+"claim": "Mary declares that God has shown strength, scattered the proud, brought down rulers and exalted the lowly, filled the hungry and sent the rich away empty, and helped Israel his servant in remembrance of mercy, as he spoke to the fathers, to Abraham and his seed forever.",
+"speaker": {
+"type": "human",
+"name": "Mary",
+"mediator": null
+},
+"addressee": "God / hearers",
+"evaluations": [
+{
+"evaluator": "Mary",
+"of": "the proud, rulers, the rich",
+"ref": "Luke.1.51",
+"note": "scattered, brought down, sent away empty"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "antithetic parallelism, aorist verbs of divine action"
+},
+"setting": "House of Zechariah.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μνησθῆναι ἐλέους",
+"gloss": "to remember mercy",
+"class": "purpose",
+"who": "God (as stated by Mary)"
+}
+],
+"links": [
+{
+"ref": "Mic.7.20",
+"type": "back_reference",
+"note": "καθὼς ἐλάλησεν πρὸς τοὺς πατέρας ἡμῶν, τῷ Ἀβραὰμ ~ חסד לאברהם אשר נשבעת לאבתינו; explicit 'as he spoke' but no text named; unverified.",
+"to": [
+"Mic.7.18a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "back_reference",
+"note": "τῷ σπέρματι αὐτοῦ εἰς τὸν αἰῶνα ~ ולזרעך אחריך … לברית עולם; unverified.",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"flag": {
+"reason": "Back-reference target not named by the text; link selection tentative."
+},
+"keyTerms": [
+{
+"lemma": "ὑπερήφανος",
+"gloss": "proud"
+},
+{
+"lemma": "ταπεινός",
+"gloss": "lowly"
+},
+{
+"lemma": "ἀντιλαμβάνομαι",
+"gloss": "help"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.51a -> Mic.7.20: καθὼς ἐλάλησεν πρὸς τοὺς πατέρας ἡμῶν",
+"link_words_not_in_target: Luke.1.51a -> Mic.7.20: τῷ Ἀβραὰμ",
+"link_words_not_in_target: Luke.1.51a -> Gen.17.7: τῷ σπέρματι αὐτοῦ εἰς τὸν αἰῶνα"
+]
+},
+{
+"id": "Luke.1.56a",
+"ref": "Luke.1.56",
+"end": "Luke.1.58",
+"heb": "Ἐλισάβετ ἐπλήσθη ὁ χρόνος τοῦ τεκεῖν αὐτήν, καὶ ἐγέννησεν υἱόν … ἐμεγάλυνεν κύριος τὸ ἔλεος αὐτοῦ μετ’ αὐτῆς",
+"gloss": "Elizabeth's time to give birth was fulfilled, and she bore a son … the Lord had magnified his mercy with her",
+"claim": "The narrator states that Mary stayed about three months and returned home, that Elizabeth bore a son, and that neighbours and relatives heard that the Lord had magnified his mercy to her and rejoiced with her.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist chain"
+},
+"setting": "Judean hill country.",
+"links": [
+{
+"ref": "Luke.1.13",
+"type": "fulfillment",
+"note": "γεννήσει υἱόν → ἐγέννησεν υἱόν",
+"to": [
+"Luke.1.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "τίκτω",
+"gloss": "give birth"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "συγχαίρω",
+"gloss": "rejoice with"
+}
+]
+},
+{
+"id": "Luke.1.59a",
+"ref": "Luke.1.59",
+"end": "Luke.1.63",
+"heb": "ἐν τῇ ⸂ἡμέρᾳ τῇ ὀγδόῃ⸃ ἦλθον περιτεμεῖν τὸ παιδίον … Οὐχί, ἀλλὰ κληθήσεται Ἰωάννης … αἰτήσας πινακίδιον ἔγραψεν λέγων· Ἰωάννης ⸀ἐστὶν ὄνομα αὐτοῦ",
+"gloss": "on the eighth day they came to circumcise the child … No, but he will be called John … asking for a writing tablet he wrote, saying: John is his name",
+"claim": "The narrator states that on the eighth day they came to circumcise the child and would name him Zechariah, but his mother said he would be called John; when they objected that no relative had that name, Zechariah wrote on a tablet 'John is his name', and all marvelled.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "ἐγένετο with temporal phrase, dialogue exchanges, aorist chain"
+},
+"setting": "Eighth day after birth, among relatives and neighbours.",
+"links": [
+{
+"ref": "Luke.1.13",
+"type": "fulfillment",
+"note": "καλέσεις τὸ ὄνομα αὐτοῦ Ἰωάννην → Ἰωάννης ἐστὶν ὄνομα αὐτοῦ",
+"to": [
+"Luke.1.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "πινακίδιον",
+"gloss": "writing tablet"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Luke.1.64a",
+"ref": "Luke.1.64",
+"end": "Luke.1.66",
+"heb": "ἀνεῴχθη δὲ τὸ στόμα αὐτοῦ παραχρῆμα … καὶ ἐλάλει εὐλογῶν τὸν θεόν … Τί ἄρα τὸ παιδίον τοῦτο ἔσται; καὶ ⸀γὰρ χεὶρ κυρίου ἦν μετ’ αὐτοῦ",
+"gloss": "his mouth was opened immediately … and he spoke, blessing God … What then will this child be? For indeed the hand of the Lord was with him",
+"claim": "The narrator states that Zechariah's mouth was opened at once and he blessed God, fear came on the neighbours, the events were talked about through the Judean hill country, and hearers asked what the child would be; the narrator adds that the hand of the Lord was with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "John (child)",
+"ref": "Luke.1.66",
+"note": "the hand of the Lord was with him"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist and imperfect chain with collective reported question and narrator comment"
+},
+"setting": "Hill country of Judea.",
+"links": [
+{
+"ref": "Luke.1.20",
+"type": "fulfillment",
+"note": "ἄχρι ἧς ἡμέρας γένηται ταῦτα → ἀνεῴχθη δὲ τὸ στόμα αὐτοῦ",
+"to": [
+"Luke.1.18a"
+]
+}
+],
+"ambiguity": "Whether καὶ γὰρ χεὶρ κυρίου ἦν μετ’ αὐτοῦ belongs to the hearers' words or is narrator comment is not marked.",
+"keyTerms": [
+{
+"lemma": "ἀνοίγω",
+"gloss": "open"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "χείρ",
+"gloss": "hand"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.64a -> Luke.1.20: ἀνεῴχθη δὲ τὸ στόμα αὐτοῦ"
+]
+},
+{
+"id": "Luke.1.67a",
+"ref": "Luke.1.67",
+"end": "Luke.1.75",
+"heb": "ἐπλήσθη πνεύματος ἁγίου καὶ ⸀ἐπροφήτευσεν λέγων· Εὐλογητὸς κύριος ὁ θεὸς τοῦ Ἰσραήλ, ὅτι ἐπεσκέψατο καὶ ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ … καθὼς ἐλάλησεν διὰ στόματος τῶν ⸀ἁγίων ἀπ’ αἰῶνος προφητῶν αὐτοῦ … μνησθῆναι διαθήκης ἁγίας αὐτοῦ, ὅρκον ὃν ὤμοσεν πρὸς Ἀβραὰμ",
+"gloss": "he was filled with Holy Spirit and prophesied, saying: Blessed be the Lord the God of Israel, because he has visited and made redemption for his people … as he spoke through the mouth of his holy prophets from of old … to remember his holy covenant, the oath which he swore to Abraham",
+"claim": "The narrator states that Zechariah, filled with the Holy Spirit, prophesied; Zechariah blesses the God of Israel for visiting and redeeming his people and raising a horn of salvation in the house of David, as spoken through the prophets of old, to show mercy to the fathers and remember his covenant and oath to Abraham, granting deliverance from enemies so as to serve him in holiness and righteousness.",
+"speaker": {
+"type": "prophet",
+"name": "Zechariah",
+"mediator": null
+},
+"addressee": "God / hearers",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "hymn (prophetic benediction)",
+"criterion": "introduced by ἐπροφήτευσεν; Εὐλογητός-formula with ὅτι motive; extended infinitival chain"
+},
+"setting": "Occasion of John's naming.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ποιῆσαι ἔλεος μετὰ τῶν πατέρων ἡμῶν καὶ μνησθῆναι διαθήκης ἁγίας αὐτοῦ",
+"gloss": "to show mercy to our fathers and to remember his holy covenant",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "τοῦ δοῦναι ἡμῖν ἀφόβως ἐκ χειρὸς ⸀ἐχθρῶν ῥυσθέντας λατρεύειν αὐτῷ",
+"gloss": "to grant us, rescued from the hand of enemies, to serve him without fear",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.22.16",
+"type": "back_reference",
+"note": "ὅρκον ὃν ὤμοσεν πρὸς Ἀβραάμ ~ בי נשבעתי (oath to Abraham); unverified.",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Ps.106.10",
+"type": "repetition",
+"note": "σωτηρίαν ἐξ ἐχθρῶν … ἐκ χειρὸς … τῶν μισούντων ἡμᾶς ~ ויושיעם מיד שונא; LXX 105:10 ἐκ χειρὸς μισούντων; unverified.",
+"to": [
+"Ps.106.8a"
+]
+}
+],
+"flag": {
+"reason": "Link wording from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "λύτρωσις",
+"gloss": "redemption"
+},
+{
+"lemma": "κέρας",
+"gloss": "horn"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "ὅρκος",
+"gloss": "oath"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.67a -> Gen.22.16: ὅρκον ὃν ὤμοσεν πρὸς Ἀβραάμ",
+"link_words_not_in_target: Luke.1.67a -> Ps.106.10: σωτηρίαν ἐξ ἐχθρῶν",
+"link_words_not_in_target: Luke.1.67a -> Ps.106.10: ἐκ χειρὸς",
+"link_words_not_in_target: Luke.1.67a -> Ps.106.10: τῶν μισούντων ἡμᾶς",
+"link_words_not_in_target: Luke.1.67a -> Ps.106.10: ἐκ χειρὸς μισούντων"
+]
+},
+{
+"id": "Luke.1.76a",
+"ref": "Luke.1.76",
+"end": "Luke.1.79",
+"heb": "καὶ σὺ ⸀δέ, παιδίον, προφήτης Ὑψίστου κληθήσῃ, προπορεύσῃ γὰρ ⸀ἐνώπιον κυρίου ἑτοιμάσαι ὁδοὺς αὐτοῦ … ἐν ἀφέσει ἁμαρτιῶν αὐτῶν … ἐπισκέψεται ἡμᾶς ἀνατολὴ ἐξ ὕψους, ἐπιφᾶναι τοῖς ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις",
+"gloss": "and you, child, will be called prophet of the Most High, for you will go before the Lord to prepare his ways … in forgiveness of their sins … a rising from on high will visit us, to shine on those sitting in darkness and the shadow of death",
+"claim": "Zechariah declares that the child will be called prophet of the Most High, going before the Lord to prepare his ways and give knowledge of salvation in the forgiveness of sins, through God's merciful compassion by which a rising from on high will visit to shine on those in darkness and guide feet into the way of peace.",
+"speaker": {
+"type": "prophet",
+"name": "Zechariah",
+"mediator": null
+},
+"addressee": "John (the child)",
+"evaluations": [
+{
+"evaluator": "Zechariah",
+"of": "John",
+"ref": "Luke.1.76",
+"note": "prophet of the Most High"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "hymn (prophetic address)",
+"criterion": "second-person address to the child within the benediction; parallel infinitive clauses"
+},
+"setting": "Occasion of John's naming.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἑτοιμάσαι ὁδοὺς αὐτοῦ",
+"gloss": "to prepare his ways",
+"class": "purpose",
+"who": "John"
+},
+{
+"marker": "other",
+"heb": "τοῦ δοῦναι γνῶσιν σωτηρίας τῷ λαῷ αὐτοῦ",
+"gloss": "to give knowledge of salvation to his people",
+"class": "purpose",
+"who": "John"
+},
+{
+"marker": "other",
+"heb": "τοῦ κατευθῦναι τοὺς πόδας ἡμῶν εἰς ὁδὸν εἰρήνης",
+"gloss": "to direct our feet into a way of peace",
+"class": "purpose",
+"who": "the rising from on high / God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "προφήτης Ὑψίστου",
+"note": "Superlative title Ὕψιστος for God; also ἐξ ὕψους 'from on high'."
+},
+"links": [
+{
+"ref": "Luke.1.17",
+"type": "repetition",
+"note": "προελεύσεται ἐνώπιον αὐτοῦ / ἑτοιμάσαι κυρίῳ → προπορεύσῃ … ἐνώπιον κυρίου ἑτοιμάσαι",
+"to": [
+"Luke.1.13a"
+]
+},
+{
+"ref": "Isa.40.3",
+"type": "repetition",
+"note": "ἑτοιμάσαι ὁδοὺς ~ פנו דרך יהוה; LXX ἑτοιμάσατε τὴν ὁδὸν κυρίου; quoted in Luke.3.4; unverified.",
+"to": [
+"Isa.40.3a"
+]
+},
+{
+"ref": "Ps.107.10",
+"type": "repetition",
+"note": "ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις ~ ישבי חשך וצלמות; LXX 106:10 καθημένους ἐν σκότει καὶ σκιᾷ θανάτου; agrees with Greek OT; unverified.",
+"to": [
+"Ps.107.10a"
+]
+}
+],
+"divergence": "1.78: SBL reads future ἐπισκέψεται; many manuscripts read aorist ἐπεσκέψατο (variant marked ⸀). Unverified.",
+"ambiguity": "ἀνατολή may mean 'rising (of a light), dawn' or 'shoot, sprout'; the text's ἐπιφᾶναι ('to shine') favours light but the referent is not named.",
+"flag": {
+"reason": "Meaning of ἀνατολή and the tense variant in 1.78 affect the reading; OT links unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "ἀνατολή",
+"gloss": "rising, dawn"
+},
+{
+"lemma": "σκιὰ θανάτου",
+"gloss": "shadow of death"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.1.76a -> Luke.1.17: προπορεύσῃ",
+"link_words_not_in_target: Luke.1.76a -> Isa.40.3: ἑτοιμάσαι ὁδοὺς",
+"link_words_not_in_target: Luke.1.76a -> Isa.40.3: ἑτοιμάσατε τὴν ὁδὸν κυρίου",
+"link_words_not_in_target: Luke.1.76a -> Ps.107.10: ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις",
+"link_words_not_in_target: Luke.1.76a -> Ps.107.10: καθημένους ἐν σκότει καὶ σκιᾷ θανάτου"
+]
+},
+{
+"id": "Luke.1.80a",
+"ref": "Luke.1.80",
+"end": "Luke.1.80",
+"heb": "Τὸ δὲ παιδίον ηὔξανε καὶ ἐκραταιοῦτο πνεύματι, καὶ ἦν ἐν ταῖς ἐρήμοις ἕως ἡμέρας ἀναδείξεως αὐτοῦ πρὸς τὸν Ἰσραήλ",
+"gloss": "And the child grew and became strong in spirit, and he was in the wilderness until the day of his public showing to Israel",
+"claim": "The narrator states that the child grew and became strong in spirit and lived in the wilderness until the day of his public appearance to Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect verbs of continuous state; transitional summary"
+},
+"setting": "Judean wilderness, John's youth.",
+"links": [
+{
+"ref": "Luke.2.40",
+"type": "formula",
+"note": "Τὸ δὲ παιδίον ηὔξανε(ν) καὶ ἐκραταιοῦτο repeated of Jesus",
+"to": [
+"Luke.2.39a"
+]
+}
+],
+"metaCandidate": "Wilderness communities near the Jordan/Dead Sea (Qumran) as possible context",
+"keyTerms": [
+{
+"lemma": "αὐξάνω",
+"gloss": "grow"
+},
+{
+"lemma": "κραταιόω",
+"gloss": "strengthen"
+},
+{
+"lemma": "ἀνάδειξις",
+"gloss": "public showing"
+}
+]
+},
+{
+"id": "Luke.2.1a",
+"ref": "Luke.2.1",
+"end": "Luke.2.5",
+"heb": "ἐξῆλθεν δόγμα παρὰ Καίσαρος Αὐγούστου ἀπογράφεσθαι πᾶσαν τὴν οἰκουμένην· (⸀αὕτη ἀπογραφὴ πρώτη ἐγένετο ἡγεμονεύοντος τῆς Συρίας Κυρηνίου·) … εἰς πόλιν Δαυὶδ ἥτις καλεῖται Βηθλέεμ, διὰ τὸ εἶναι αὐτὸν ἐξ οἴκου καὶ πατριᾶς Δαυίδ",
+"gloss": "a decree went out from Caesar Augustus that all the inhabited world be registered (this was the first registration, when Quirinius was governing Syria) … to the city of David which is called Bethlehem, because he was of the house and lineage of David",
+"claim": "The narrator states that a decree of Caesar Augustus ordered the registration of the whole inhabited world, that this first registration occurred while Quirinius governed Syria, that all went to their own towns, and that Joseph went from Nazareth to Bethlehem, the city of David, because he was of David's house, to register with Mary his betrothed, who was pregnant.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with historical synchronism",
+"criterion": "Ἐγένετο δέ with dating by ruler and governor; parenthetical note"
+},
+"setting": "Reign of Augustus; Quirinius governor of Syria; journey Nazareth to Bethlehem.",
+"priority": {
+"kind": "ranking",
+"heb": "αὕτη ἀπογραφὴ πρώτη ἐγένετο",
+"note": "πρώτη ('first') places this registration first in a sequence; temporal ordering, not importance."
+},
+"metaCandidate": "Census of Quirinius (Josephus, Antiquities 18.1-2; c. 6 CE) and Augustus' censuses (Res Gestae); dating relative to Herod (1.5)",
+"ambiguity": "πρώτη may mean 'first' of several registrations or, as some construe it, 'before' (Quirinius governed); the text does not specify.",
+"flag": {
+"reason": "Construal of πρώτη with the genitive absolute uncertain."
+},
+"keyTerms": [
+{
+"lemma": "δόγμα",
+"gloss": "decree"
+},
+{
+"lemma": "ἀπογραφή",
+"gloss": "registration, census"
+},
+{
+"lemma": "οἰκουμένη",
+"gloss": "inhabited world"
+},
+{
+"lemma": "ἡγεμονεύω",
+"gloss": "govern"
+}
+]
+},
+{
+"id": "Luke.2.6a",
+"ref": "Luke.2.6",
+"end": "Luke.2.7",
+"heb": "ἔτεκεν τὸν υἱὸν αὐτῆς τὸν πρωτότοκον … ἀνέκλινεν αὐτὸν ⸀ἐν φάτνῃ, διότι οὐκ ἦν αὐτοῖς τόπος ἐν τῷ καταλύματι",
+"gloss": "she bore her son, the firstborn … and laid him in a manger, because there was no place for them in the lodging",
+"claim": "The narrator states that while they were there Mary gave birth to her firstborn son, wrapped him, and laid him in a manger because there was no room for them in the lodging.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist chain"
+},
+"setting": "Bethlehem.",
+"ambiguity": "κατάλυμα may be an inn or a guest room of a house.",
+"keyTerms": [
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+},
+{
+"lemma": "φάτνη",
+"gloss": "manger"
+},
+{
+"lemma": "κατάλυμα",
+"gloss": "lodging, guest room"
+}
+]
+},
+{
+"id": "Luke.2.8a",
+"ref": "Luke.2.8",
+"end": "Luke.2.12",
+"heb": "ἄγγελος κυρίου ἐπέστη αὐτοῖς καὶ δόξα κυρίου περιέλαμψεν αὐτούς … εὐαγγελίζομαι ὑμῖν χαρὰν μεγάλην ἥτις ἔσται παντὶ τῷ λαῷ, ὅτι ἐτέχθη ὑμῖν σήμερον σωτὴρ ὅς ἐστιν χριστὸς κύριος ἐν πόλει Δαυίδ",
+"gloss": "an angel of the Lord stood by them and the glory of the Lord shone around them … I announce to you good news of great joy which will be for all the people, that today a saviour was born to you who is Christ Lord in the city of David",
+"claim": "The narrator states that an angel of the Lord appeared to shepherds at night with the glory of the Lord; the angel announces great joy for all the people, that a saviour, Christ the Lord, was born that day in the city of David, and gives as sign a baby wrapped and lying in a manger.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the Lord",
+"mediator": null
+},
+"addressee": "shepherds",
+"evaluations": [
+{
+"evaluator": "angel of the Lord",
+"of": "the newborn",
+"ref": "Luke.2.11",
+"note": "σωτὴρ … χριστὸς κύριος"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "angelic announcement",
+"criterion": "appearance report followed by direct speech with reassurance formula and sign"
+},
+"setting": "Fields near Bethlehem, night watch.",
+"ambiguity": "χριστὸς κύριος (without article) may be 'Christ the Lord' or 'an anointed lord'.",
+"keyTerms": [
+{
+"lemma": "εὐαγγελίζομαι",
+"gloss": "announce good news"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed one"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Luke.2.13a",
+"ref": "Luke.2.13",
+"end": "Luke.2.14",
+"heb": "πλῆθος στρατιᾶς ⸀οὐρανίου αἰνούντων τὸν θεὸν καὶ λεγόντων· Δόξα ἐν ὑψίστοις θεῷ καὶ ἐπὶ γῆς εἰρήνη ἐν ἀνθρώποις ⸀εὐδοκίας",
+"gloss": "a multitude of the heavenly army praising God and saying: Glory in the highest to God, and on earth peace among people of (his) good pleasure",
+"claim": "A multitude of the heavenly army praises God, ascribing glory to God in the highest and declaring peace on earth among people of good pleasure.",
+"speaker": {
+"type": "other_being",
+"name": "multitude of the heavenly army",
+"mediator": null
+},
+"addressee": "God / shepherds",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn (acclamation)",
+"criterion": "parallel bicolon contrasting heaven and earth"
+},
+"setting": "Fields near Bethlehem.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐν ὑψίστοις",
+"note": "Superlative ὕψιστοι 'highest (places)' set over against ἐπὶ γῆς 'on earth'."
+},
+"divergence": "2.14: SBL reads genitive εὐδοκίας ('people of good pleasure'); many manuscripts read nominative εὐδοκία ('good pleasure among people'). Unverified.",
+"ambiguity": "Whose good pleasure (God's or people's) is not stated.",
+"flag": {
+"reason": "Reading depends on εὐδοκίας/εὐδοκία variant."
+},
+"keyTerms": [
+{
+"lemma": "στρατιά",
+"gloss": "army, host"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "εὐδοκία",
+"gloss": "good pleasure"
+}
+]
+},
+{
+"id": "Luke.2.15a",
+"ref": "Luke.2.15",
+"end": "Luke.2.18",
+"heb": "Διέλθωμεν δὴ ἕως Βηθλέεμ καὶ ἴδωμεν τὸ ῥῆμα τοῦτο τὸ γεγονὸς ὃ ὁ κύριος ἐγνώρισεν ἡμῖν … ἐγνώρισαν περὶ τοῦ ῥήματος τοῦ λαληθέντος αὐτοῖς",
+"gloss": "Let us go to Bethlehem and see this thing that has happened which the Lord has made known to us … they made known the word spoken to them",
+"claim": "The shepherds say the Lord has made this event known to them and go to Bethlehem; the narrator states they found Mary, Joseph and the baby in the manger, made known what had been told them about the child, and all who heard marvelled.",
+"speaker": {
+"type": "collective",
+"name": "the shepherds",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "ἐγένετο ὡς with direct speech of a group, aorist chain"
+},
+"setting": "Bethlehem.",
+"links": [
+{
+"ref": "Luke.2.12",
+"type": "fulfillment",
+"note": "βρέφος ἐσπαργανωμένον καὶ κείμενον ἐν φάτνῃ → τὸ βρέφος κείμενον ἐν τῇ φάτνῃ",
+"to": [
+"Luke.2.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ῥῆμα",
+"gloss": "word, event"
+},
+{
+"lemma": "γνωρίζω",
+"gloss": "make known"
+},
+{
+"lemma": "θαυμάζω",
+"gloss": "marvel"
+}
+]
+},
+{
+"id": "Luke.2.19a",
+"ref": "Luke.2.19",
+"end": "Luke.2.20",
+"heb": "ἡ δὲ ⸀Μαρία πάντα συνετήρει τὰ ῥήματα ταῦτα συμβάλλουσα ἐν τῇ καρδίᾳ αὐτῆς … δοξάζοντες καὶ αἰνοῦντες τὸν θεὸν ἐπὶ πᾶσιν οἷς ἤκουσαν καὶ εἶδον καθὼς ἐλαλήθη πρὸς αὐτούς",
+"gloss": "but Mary kept all these words, pondering them in her heart … glorifying and praising God for all they had heard and seen, just as it had been spoken to them",
+"claim": "The narrator states that Mary kept all these things, pondering them in her heart, and that the shepherds returned glorifying and praising God for all they had heard and seen, as it had been told them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "imperfect and aorist summary"
+},
+"setting": "Bethlehem.",
+"links": [
+{
+"ref": "Luke.2.51",
+"type": "repetition",
+"note": "ἡ μήτηρ αὐτοῦ διετήρει πάντα τὰ ῥήματα … ἐν τῇ καρδίᾳ αὐτῆς",
+"to": [
+"Luke.2.51a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "συντηρέω",
+"gloss": "keep"
+},
+{
+"lemma": "συμβάλλω",
+"gloss": "ponder"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "Luke.2.21a",
+"ref": "Luke.2.21",
+"end": "Luke.2.21",
+"heb": "ἐκλήθη τὸ ὄνομα αὐτοῦ Ἰησοῦς, τὸ κληθὲν ὑπὸ τοῦ ἀγγέλου πρὸ τοῦ συλλημφθῆναι αὐτὸν ἐν τῇ κοιλίᾳ",
+"gloss": "his name was called Jesus, the name given by the angel before he was conceived in the womb",
+"claim": "The narrator states that after eight days, at his circumcision, the child was named Jesus, the name given by the angel before his conception.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "temporal ὅτε clause with aorist"
+},
+"setting": "Eighth day after birth.",
+"links": [
+{
+"ref": "Luke.1.31",
+"type": "fulfillment",
+"note": "καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν → ἐκλήθη τὸ ὄνομα αὐτοῦ Ἰησοῦς, τὸ κληθὲν ὑπὸ τοῦ ἀγγέλου",
+"to": [
+"Luke.1.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "περιτέμνω",
+"gloss": "circumcise"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Luke.2.22a",
+"ref": "Luke.2.22",
+"end": "Luke.2.24",
+"heb": "κατὰ τὸν νόμον Μωϋσέως … καθὼς γέγραπται ἐν νόμῳ κυρίου ὅτι Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ κυρίῳ κληθήσεται … ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν",
+"gloss": "according to the law of Moses … as it is written in the law of the Lord: every male opening a womb shall be called holy to the Lord … a pair of turtledoves or two young pigeons",
+"claim": "The narrator states that when the days of their purification under the law of Moses were completed, they brought Jesus to Jerusalem to present him to the Lord, as written in the law of the Lord that every firstborn male is holy to the Lord, and to offer the sacrifice prescribed: a pair of turtledoves or two young pigeons.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative citing law",
+"criterion": "καθὼς γέγραπται citation formula within narrative"
+},
+"setting": "Jerusalem temple, forty days after the birth (by implication of the law cited).",
+"links": [
+{
+"ref": "Exod.13.2",
+"type": "quotation",
+"note": "Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ κυρίῳ ~ קדש לי כל בכור פטר כל רחם (also Exod 13:12 כל פטר רחם … הזכרים ליהוה); paraphrastic, agrees verbatim with neither Hebrew nor Greek OT; unverified.",
+"to": [
+"Exod.13.1a"
+]
+},
+{
+"ref": "Lev.12.8",
+"type": "quotation",
+"note": "ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν ~ שתי תרים או שני בני יונה; LXX δύο τρυγόνας ἢ δύο νεοσσοὺς περιστερῶν; close to Greek OT but not verbatim; unverified.",
+"to": [
+"Lev.12.6a"
+]
+}
+],
+"ambiguity": "'their purification' (αὐτῶν) does not specify whether Mary, the parents, or mother and child are meant.",
+"flag": {
+"reason": "OT quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "καθαρισμός",
+"gloss": "purification"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "τρυγών",
+"gloss": "turtledove"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Luke.2.22a -> Exod.13.2: הזכרים ליהוה",
+"link_words_not_in_target: Luke.2.22a -> Exod.13.2: Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ κυρί",
+"link_words_not_in_target: Luke.2.22a -> Lev.12.8: ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν",
+"link_words_not_in_target: Luke.2.22a -> Lev.12.8: δύο τρυγόνας ἢ δύο νεοσσοὺς περιστερῶν"
+]
+},
+{
+"id": "Luke.2.25a",
+"ref": "Luke.2.25",
+"end": "Luke.2.28",
+"heb": "ὁ ἄνθρωπος οὗτος δίκαιος καὶ εὐλαβής, προσδεχόμενος παράκλησιν τοῦ Ἰσραήλ … ἦν αὐτῷ κεχρηματισμένον ὑπὸ τοῦ πνεύματος τοῦ ἁγίου μὴ ἰδεῖν θάνατον πρὶν ⸂ἢ ἂν⸃ ἴδῃ τὸν χριστὸν κυρίου",
+"gloss": "this man was righteous and devout, awaiting the consolation of Israel … it had been revealed to him by the Holy Spirit that he would not see death before he saw the Lord's anointed",
+"claim": "The narrator states that Simeon in Jerusalem was righteous and devout, awaiting the consolation of Israel, with the Holy Spirit upon him, and that the Spirit had revealed to him he would not die before seeing the Lord's anointed; led by the Spirit into the temple, he took the child in his arms and blessed God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Simeon",
+"ref": "Luke.2.25",
+"note": "righteous and devout, awaiting the consolation of Israel, the Holy Spirit upon him"
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "character introduction with ἰδού, pluperfect periphrastic, aorist chain"
+},
+"setting": "Jerusalem temple, during the presentation.",
+"keyTerms": [
+{
+"lemma": "εὐλαβής",
+"gloss": "devout"
+},
+{
+"lemma": "παράκλησις",
+"gloss": "consolation"
+},
+{
+"lemma": "χρηματίζω",
+"gloss": "reveal, warn divinely"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed"
+}
+]
+},
+{
+"id": "Luke.2.29a",
+"ref": "Luke.2.29",
+"end": "Luke.2.32",
+"heb": "Νῦν ἀπολύεις τὸν δοῦλόν σου, δέσποτα, κατὰ τὸ ῥῆμά σου ἐν εἰρήνῃ· ὅτι εἶδον οἱ ὀφθαλμοί μου τὸ σωτήριόν σου … φῶς εἰς ἀποκάλυψιν ἐθνῶν καὶ δόξαν λαοῦ σου Ἰσραήλ",
+"gloss": "Now you release your slave, Master, according to your word, in peace; because my eyes have seen your salvation … a light for revelation to the nations and glory of your people Israel",
+"claim": "Simeon tells God that he now releases his slave in peace according to his word, because he has seen God's salvation prepared before all peoples, a light for revelation to the nations and glory to Israel.",
+"speaker": {
+"type": "human",
+"name": "Simeon",
+"mediator": null
+},
+"addressee": "God (δέσποτα)",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "hymn (prayer)",
+"criterion": "second-person address to God, ὅτι motive clause, parallel appositional cola"
+},
+"setting": "Jerusalem temple, Simeon holding the child.",
+"links": [
+{
+"ref": "Luke.2.26",
+"type": "fulfillment",
+"note": "μὴ ἰδεῖν θάνατον πρὶν … ἴδῃ τὸν χριστὸν → εἶδον οἱ ὀφθαλμοί μου τὸ σωτήριόν σου",
+"to": [
+"Luke.2.25a"
+]
+},
+{
+"ref": "Isa.49.6",
+"type": "repetition",
+"note": "φῶς … ἐθνῶν ~ לאור גוים; LXX εἰς φῶς ἐθνῶν; unverified.",
+"to": [
+"Isa.49.4a"
+]
+},
+{
+"ref": "Isa.52.10",
+"type": "repetition",
+"note": "τὸ σωτήριον … κατὰ πρόσωπον πάντων τῶν λαῶν ~ לעיני כל הגוים … את ישועת אלהינו; unverified.",
+"to": [
+"Isa.52.7a"
+]
+}
+],
+"flag": {
+"reason": "OT verbal parallels unmarked by the text; wording from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+},
+{
+"lemma": "σωτήριον",
+"gloss": "salvation"
+},
+{
+"lemma": "ἀποκάλυψις",
+"gloss": "revelation"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.2.29a -> Isa.49.6: φῶς",
+"link_words_not_in_target: Luke.2.29a -> Isa.49.6: ἐθνῶν",
+"link_words_not_in_target: Luke.2.29a -> Isa.49.6: εἰς φῶς ἐθνῶν",
+"link_words_not_in_target: Luke.2.29a -> Isa.52.10: τὸ σωτήριον",
+"link_words_not_in_target: Luke.2.29a -> Isa.52.10: κατὰ πρόσωπον πάντων τῶν λαῶν"
+]
+},
+{
+"id": "Luke.2.33a",
+"ref": "Luke.2.33",
+"end": "Luke.2.35",
+"heb": "Ἰδοὺ οὗτος κεῖται εἰς πτῶσιν καὶ ἀνάστασιν πολλῶν ἐν τῷ Ἰσραὴλ καὶ εἰς σημεῖον ἀντιλεγόμενον … ῥομφαία, ὅπως ἂν ἀποκαλυφθῶσιν ἐκ πολλῶν καρδιῶν διαλογισμοί",
+"gloss": "Behold, this one is set for the fall and rising of many in Israel and for a sign spoken against … a sword, so that thoughts from many hearts may be revealed",
+"claim": "The narrator states that the parents marvelled; Simeon blesses them and tells Mary that the child is appointed for the fall and rising of many in Israel and for a sign opposed, that a sword will pierce her own soul, so that the thoughts of many hearts may be revealed.",
+"speaker": {
+"type": "human",
+"name": "Simeon",
+"mediator": null
+},
+"addressee": "Mary",
+"evaluations": [
+{
+"evaluator": "Simeon",
+"of": "the child",
+"ref": "Luke.2.34",
+"note": "set for the fall and rising of many; a sign spoken against"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle-like address",
+"criterion": "direct speech introduced with ἰδού, future predictions, ὅπως purpose clause"
+},
+"setting": "Jerusalem temple.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἂν ἀποκαλυφθῶσιν ἐκ πολλῶν καρδιῶν διαλογισμοί",
+"gloss": "so that thoughts from many hearts may be revealed",
+"class": "purpose",
+"who": "implied agent of κεῖται (God's appointment), as stated by Simeon"
+}
+],
+"ambiguity": "Whether the ὅπως clause depends on κεῖται (2.34) or on the sword clause (2.35a), which may be parenthetical, is not marked; the agent of the appointment is unstated.",
+"keyTerms": [
+{
+"lemma": "πτῶσις",
+"gloss": "fall"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "rising"
+},
+{
+"lemma": "ἀντιλέγω",
+"gloss": "speak against"
+},
+{
+"lemma": "ῥομφαία",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Luke.2.36a",
+"ref": "Luke.2.36",
+"end": "Luke.2.38",
+"heb": "Ἅννα προφῆτις, θυγάτηρ Φανουήλ, ἐκ φυλῆς Ἀσήρ … ἣ οὐκ ⸀ἀφίστατο τοῦ ἱεροῦ νηστείαις καὶ δεήσεσιν λατρεύουσα νύκτα καὶ ἡμέραν … ἐλάλει περὶ αὐτοῦ πᾶσιν τοῖς προσδεχομένοις ⸀λύτρωσιν Ἰερουσαλήμ",
+"gloss": "Anna a prophetess, daughter of Phanuel, of the tribe of Asher … who did not leave the temple, serving with fastings and prayers night and day … she spoke about him to all those awaiting the redemption of Jerusalem",
+"claim": "The narrator states that Anna, a prophetess of the tribe of Asher, long widowed and aged, served in the temple night and day with fasting and prayer, and at that hour gave thanks to God and spoke about the child to all awaiting the redemption of Jerusalem.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Anna",
+"ref": "Luke.2.36",
+"note": "prophetess; constant worship with fasting and prayer"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "character introduction with genealogy and parenthetical biography"
+},
+"setting": "Jerusalem temple.",
+"ambiguity": "ἕως ἐτῶν ὀγδοήκοντα τεσσάρων may mean she was a widow until age 84 or for 84 years.",
+"keyTerms": [
+{
+"lemma": "προφῆτις",
+"gloss": "prophetess"
+},
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "νηστεία",
+"gloss": "fasting"
+},
+{
+"lemma": "λύτρωσις",
+"gloss": "redemption"
+}
+]
+},
+{
+"id": "Luke.2.39a",
+"ref": "Luke.2.39",
+"end": "Luke.2.40",
+"heb": "ὡς ἐτέλεσαν ⸀πάντα τὰ κατὰ τὸν νόμον κυρίου … Τὸ δὲ παιδίον ηὔξανεν καὶ ἐκραταιοῦτο ⸂πληρούμενον σοφίᾳ⸃, καὶ χάρις θεοῦ ἦν ἐπ’ αὐτό",
+"gloss": "when they had completed everything according to the law of the Lord … and the child grew and became strong, filled with wisdom, and the grace of God was upon him",
+"claim": "The narrator states that after completing all that the law of the Lord required, they returned to Nazareth, and the child grew strong, filled with wisdom, with the grace of God upon him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus (child)",
+"ref": "Luke.2.40",
+"note": "filled with wisdom; God's grace upon him"
+}
+],
+"subject": [
+"law",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "temporal clause with aorist, imperfect summary"
+},
+"setting": "Return to Nazareth in Galilee.",
+"links": [
+{
+"ref": "Luke.1.80",
+"type": "formula",
+"note": "Τὸ δὲ παιδίον ηὔξανε καὶ ἐκραταιοῦτο, said earlier of John",
+"to": [
+"Luke.1.80a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace, favour"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Luke.2.41a",
+"ref": "Luke.2.41",
+"end": "Luke.2.45",
+"heb": "ἐπορεύοντο οἱ γονεῖς αὐτοῦ κατ’ ἔτος εἰς Ἰερουσαλὴμ τῇ ἑορτῇ τοῦ πάσχα … ὑπέμεινεν Ἰησοῦς ὁ παῖς ἐν Ἰερουσαλήμ, καὶ οὐκ ⸂ἔγνωσαν οἱ γονεῖς⸃ αὐτοῦ",
+"gloss": "his parents went every year to Jerusalem for the feast of the Passover … the boy Jesus stayed behind in Jerusalem, and his parents did not know",
+"claim": "The narrator states that Jesus' parents went yearly to Jerusalem for Passover; when he was twelve, he stayed behind unknown to them, and after a day's journey they searched among relatives and returned to Jerusalem looking for him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "imperfect of custom, then aorist chain"
+},
+"setting": "Passover pilgrimage, Jesus aged twelve.",
+"keyTerms": [
+{
+"lemma": "πάσχα",
+"gloss": "Passover"
+},
+{
+"lemma": "ἑορτή",
+"gloss": "feast"
+},
+{
+"lemma": "ἔθος",
+"gloss": "custom"
+}
+]
+},
+{
+"id": "Luke.2.46a",
+"ref": "Luke.2.46",
+"end": "Luke.2.50",
+"heb": "εὗρον αὐτὸν ἐν τῷ ἱερῷ καθεζόμενον ἐν μέσῳ τῶν διδασκάλων … ἐξίσταντο δὲ πάντες οἱ ἀκούοντες αὐτοῦ ἐπὶ τῇ συνέσει … Τί ὅτι ἐζητεῖτέ με; οὐκ ᾔδειτε ὅτι ἐν τοῖς τοῦ πατρός μου δεῖ εἶναί με;",
+"gloss": "they found him in the temple sitting in the midst of the teachers … all who heard him were amazed at his understanding … Why were you searching for me? Did you not know that I must be in the (things/house) of my Father?",
+"claim": "The narrator states that after three days the parents found Jesus in the temple among the teachers, listening and questioning, and all were amazed at his understanding; to his mother's reproach Jesus answers that they should have known he must be in his Father's (house/affairs), and they did not understand.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Mary and Joseph",
+"evaluations": [
+{
+"evaluator": "hearers in the temple",
+"of": "Jesus",
+"ref": "Luke.2.47",
+"note": "amazed at his understanding and answers"
+},
+{
+"evaluator": "narrator",
+"of": "Mary and Joseph",
+"ref": "Luke.2.50",
+"note": "did not understand the word he spoke"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "aorist chain with direct-speech exchange"
+},
+"setting": "Jerusalem temple, third day.",
+"ambiguity": "ἐν τοῖς τοῦ πατρός μου may mean 'in my Father's house' or 'about my Father's affairs'; 'your father' (2.48, Joseph) and 'my Father' (2.49) stand in contrast without comment.",
+"keyTerms": [
+{
+"lemma": "σύνεσις",
+"gloss": "understanding"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Luke.2.51a",
+"ref": "Luke.2.51",
+"end": "Luke.2.52",
+"heb": "ἦν ὑποτασσόμενος αὐτοῖς … Ἰησοῦς προέκοπτεν ⸂σοφίᾳ καὶ ἡλικίᾳ⸃ καὶ χάριτι παρὰ θεῷ καὶ ἀνθρώποις",
+"gloss": "he was being subject to them … Jesus advanced in wisdom and stature and favour with God and people",
+"claim": "The narrator states that Jesus went down with his parents to Nazareth and was subject to them, that his mother kept all these words in her heart, and that Jesus advanced in wisdom, stature and favour with God and people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus",
+"ref": "Luke.2.52",
+"note": "advanced in wisdom, stature and favour with God and people"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect verbs of continuing state"
+},
+"setting": "Nazareth.",
+"links": [
+{
+"ref": "1Sam.2.26",
+"type": "repetition",
+"note": "growth and favour 'with God and people' ~ וטוב גם עם יהוה וגם עם אנשים (Samuel); unverified.",
+"to": [
+"1Sam.2.26a"
+]
+},
+{
+"ref": "Luke.2.19",
+"type": "repetition",
+"note": "συνετήρει / διετήρει … ἐν τῇ καρδίᾳ αὐτῆς",
+"to": [
+"Luke.2.19a"
+]
+}
+],
+"ambiguity": "ἡλικία may be 'stature' or 'age'.",
+"keyTerms": [
+{
+"lemma": "ὑποτάσσω",
+"gloss": "subject"
+},
+{
+"lemma": "προκόπτω",
+"gloss": "advance"
+},
+{
+"lemma": "ἡλικία",
+"gloss": "stature, age"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.2.51a -> Luke.2.19: διετήρει"
+]
+},
+{
+"id": "Luke.3.1a",
+"ref": "Luke.3.1",
+"end": "Luke.3.2",
+"heb": "Ἐν ἔτει δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος, ἡγεμονεύοντος Ποντίου Πιλάτου τῆς Ἰουδαίας … ἐπὶ ἀρχιερέως Ἅννα καὶ Καϊάφα, ἐγένετο ῥῆμα θεοῦ ἐπὶ Ἰωάννην τὸν Ζαχαρίου υἱὸν ἐν τῇ ἐρήμῳ",
+"gloss": "In the fifteenth year of the rule of Tiberius Caesar, Pontius Pilate governing Judea … in the high priesthood of Annas and Caiaphas, the word of God came upon John son of Zechariah in the wilderness",
+"claim": "The narrator dates the coming of the word of God to John son of Zechariah in the wilderness to the fifteenth year of Tiberius, with Pilate governing Judea, Herod tetrarch of Galilee, Philip of Iturea and Trachonitis, Lysanias of Abilene, and Annas and Caiaphas high priests.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "historical synchronism with prophetic reception formula",
+"criterion": "sequence of genitive absolutes naming rulers, then ἐγένετο ῥῆμα θεοῦ ἐπί"
+},
+"setting": "Fifteenth year of Tiberius; Judean wilderness.",
+"links": [
+{
+"ref": "Jer.1.2",
+"type": "formula",
+"note": "ἐγένετο ῥῆμα θεοῦ ἐπὶ … ~ אשר היה דבר יהוה אליו with regnal dating (LXX Jer 1:1 τὸ ῥῆμα τοῦ θεοῦ ὃ ἐγένετο ἐπὶ Ιερεμιαν); unverified.",
+"to": [
+"Jer.1.1a"
+]
+}
+],
+"metaCandidate": "Tiberius' regnal years (Roman sources); Pontius Pilate (Caesarea Pilate inscription); Herod Antipas and Philip (Josephus, coins); Lysanias of Abilene (Abila inscription); Caiaphas (ossuary, Josephus)",
+"ambiguity": "'High priest(s) Annas and Caiaphas' uses singular ἀρχιερέως for two names; the relation between them is not explained.",
+"keyTerms": [
+{
+"lemma": "ἡγεμονία",
+"gloss": "rule"
+},
+{
+"lemma": "τετρααρχέω",
+"gloss": "be tetrarch"
+},
+{
+"lemma": "ἀρχιερεύς",
+"gloss": "high priest"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.3.1a -> Jer.1.2: ἐγένετο ῥῆμα θεοῦ ἐπὶ",
+"link_words_not_in_target: Luke.3.1a -> Jer.1.2: τὸ ῥῆμα τοῦ θεοῦ ὃ ἐγένετο ἐπὶ Ιερεμιαν"
+]
+},
+{
+"id": "Luke.3.3a",
+"ref": "Luke.3.3",
+"end": "Luke.3.6",
+"heb": "κηρύσσων βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν, ὡς γέγραπται ἐν βίβλῳ λόγων Ἠσαΐου τοῦ ⸀προφήτου· Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου … καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ",
+"gloss": "proclaiming a baptism of repentance for forgiveness of sins, as it is written in the book of the words of Isaiah the prophet: A voice of one crying in the wilderness: Prepare the way of the Lord … and all flesh will see the salvation of God",
+"claim": "The narrator states that John went through the Jordan region proclaiming a baptism of repentance for the forgiveness of sins, as written in the book of Isaiah: a voice crying in the wilderness to prepare the Lord's way, valleys filled and mountains lowered, and all flesh seeing God's salvation.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "narrative with scripture citation",
+"criterion": "ὡς γέγραπται ἐν βίβλῳ citation formula"
+},
+"setting": "Region around the Jordan.",
+"links": [
+{
+"ref": "Isa.40.3",
+"type": "quotation",
+"note": "Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου ~ קול קורא במדבר פנו דרך יהוה; Luke's 'in the wilderness' attaches to the voice as in LXX; 'his paths' for LXX 'paths of our God'; unverified.",
+"to": [
+"Isa.40.3a"
+]
+},
+{
+"ref": "Isa.40.4",
+"type": "quotation",
+"note": "πᾶσα φάραγξ πληρωθήσεται … ταπεινωθήσεται ~ כל גיא ינשא … ישפלו; close to LXX; unverified.",
+"to": [
+"Isa.40.3a"
+]
+},
+{
+"ref": "Isa.40.5",
+"type": "quotation",
+"note": "ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ agrees with LXX; Hebrew has וראו כל בשר יחדו without 'salvation'; agrees with the Greek OT, not the Hebrew; unverified.",
+"to": [
+"Isa.40.3a"
+]
+}
+],
+"divergence": "The quoted Isaiah text in 3.6 matches the Greek OT against the Masoretic text (see links). Unverified.",
+"flag": {
+"reason": "Agreement of the Isaiah quotation with LXX vs MT assessed from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βάπτισμα",
+"gloss": "baptism"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "βίβλος",
+"gloss": "book"
+},
+{
+"lemma": "σωτήριον",
+"gloss": "salvation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.3.3a -> Isa.40.3: Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ",
+"link_words_not_in_target: Luke.3.3a -> Isa.40.3: Ἑτοιμάσατε τὴν ὁδὸν κυρίου",
+"link_words_not_in_target: Luke.3.3a -> Isa.40.4: πᾶσα φάραγξ πληρωθήσεται",
+"link_words_not_in_target: Luke.3.3a -> Isa.40.4: ταπεινωθήσεται",
+"link_words_not_in_target: Luke.3.3a -> Isa.40.5: ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ"
+]
+},
+{
+"id": "Luke.3.7a",
+"ref": "Luke.3.7",
+"end": "Luke.3.9",
+"heb": "Γεννήματα ἐχιδνῶν, τίς ὑπέδειξεν ὑμῖν φυγεῖν ἀπὸ τῆς μελλούσης ὀργῆς; ποιήσατε οὖν καρποὺς ἀξίους τῆς μετανοίας … δύναται ὁ θεὸς ἐκ τῶν λίθων τούτων ἐγεῖραι τέκνα τῷ Ἀβραάμ … πᾶν οὖν δένδρον μὴ ποιοῦν καρπὸν καλὸν ἐκκόπτεται",
+"gloss": "Offspring of vipers, who warned you to flee from the coming wrath? Produce then fruits worthy of repentance … God is able from these stones to raise up children for Abraham … every tree not producing good fruit is cut down",
+"claim": "John tells the crowds coming for baptism, calling them offspring of vipers, to produce fruits worthy of repentance and not to rely on having Abraham as father, since God can raise children for Abraham from stones, and that every tree not bearing good fruit is cut down and thrown into fire.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "crowds coming for baptism",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "the crowds",
+"ref": "Luke.3.7",
+"note": "offspring of vipers"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prophetic exhortation",
+"criterion": "imperative and warning in direct speech, metaphors of fruit and axe"
+},
+"setting": "Jordan region; crowds coming to be baptized.",
+"ambiguity": "Whether the axe-saying describes God's action is implied by the passive, not stated.",
+"keyTerms": [
+{
+"lemma": "ἔχιδνα",
+"gloss": "viper"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "ἀξίνη",
+"gloss": "axe"
+}
+]
+},
+{
+"id": "Luke.3.10a",
+"ref": "Luke.3.10",
+"end": "Luke.3.14",
+"heb": "Τί οὖν ⸀ποιήσωμεν; … Ὁ ἔχων δύο χιτῶνας μεταδότω τῷ μὴ ἔχοντι … Μηδὲν πλέον παρὰ τὸ διατεταγμένον ὑμῖν πράσσετε … Μηδένα διασείσητε μηδὲ συκοφαντήσητε, καὶ ἀρκεῖσθε τοῖς ὀψωνίοις ὑμῶν",
+"gloss": "What then shall we do? … Whoever has two tunics, let him share with the one who has none … Collect nothing more than what is appointed you … Extort from no one nor accuse falsely, and be content with your wages",
+"claim": "Asked by the crowds, tax collectors and soldiers what to do, John instructs sharing clothing and food, collecting no more than appointed, and refraining from extortion and false accusation while being content with wages.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "crowds, tax collectors, soldiers",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic instruction in dialogue",
+"criterion": "threefold question 'what shall we do?' answered by imperatives"
+},
+"setting": "Jordan region.",
+"priority": {
+"kind": "ranking",
+"heb": "Μηδὲν πλέον παρὰ τὸ διατεταγμένον",
+"note": "Comparative πλέον: nothing more than what is appointed; limits quantity collected."
+},
+"metaCandidate": "Toll collection and auxiliary soldiers in Herodian/Roman Palestine (papyri, Josephus)",
+"keyTerms": [
+{
+"lemma": "μεταδίδωμι",
+"gloss": "share"
+},
+{
+"lemma": "τελώνης",
+"gloss": "tax collector"
+},
+{
+"lemma": "διασείω",
+"gloss": "extort"
+},
+{
+"lemma": "ὀψώνιον",
+"gloss": "wages"
+}
+]
+},
+{
+"id": "Luke.3.15a",
+"ref": "Luke.3.15",
+"end": "Luke.3.17",
+"heb": "μήποτε αὐτὸς εἴη ὁ χριστός … Ἐγὼ μὲν ὕδατι βαπτίζω ὑμᾶς· ἔρχεται δὲ ὁ ἰσχυρότερός μου, οὗ οὐκ εἰμὶ ἱκανὸς λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ· αὐτὸς ὑμᾶς βαπτίσει ἐν πνεύματι ἁγίῳ καὶ πυρί",
+"gloss": "whether he might be the Christ … I baptize you with water; but one mightier than I is coming, the strap of whose sandals I am not worthy to untie; he will baptize you with Holy Spirit and fire",
+"claim": "While the people wondered whether John was the Christ, John states that he baptizes with water but one mightier than he is coming, whose sandal strap he is not worthy to untie, who will baptize with the Holy Spirit and fire, gather the wheat into the barn and burn the chaff with unquenchable fire.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "all the people",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "John",
+"ref": "Luke.3.16",
+"note": "not worthy to untie the coming one's sandal strap"
+},
+{
+"evaluator": "John",
+"of": "the coming one",
+"ref": "Luke.3.16",
+"note": "mightier than I"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic announcement",
+"criterion": "direct speech, μέν … δέ contrast, future predictions with agricultural metaphor"
+},
+"setting": "Jordan region; popular expectation about the Christ.",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ ἰσχυρότερός μου",
+"note": "Comparative: the coming one is stronger than John; John's water baptism set against Spirit-and-fire baptism."
+},
+"keyTerms": [
+{
+"lemma": "ἰσχυρός",
+"gloss": "strong, mighty"
+},
+{
+"lemma": "ἱκανός",
+"gloss": "worthy, sufficient"
+},
+{
+"lemma": "πτύον",
+"gloss": "winnowing fork"
+},
+{
+"lemma": "ἄχυρον",
+"gloss": "chaff"
+}
+]
+},
+{
+"id": "Luke.3.18a",
+"ref": "Luke.3.18",
+"end": "Luke.3.20",
+"heb": "Πολλὰ μὲν οὖν καὶ ἕτερα παρακαλῶν εὐηγγελίζετο τὸν λαόν … Ἡρῴδης ὁ τετραάρχης, ἐλεγχόμενος ὑπ’ αὐτοῦ περὶ Ἡρῳδιάδος τῆς γυναικὸς τοῦ ἀδελφοῦ αὐτοῦ καὶ περὶ πάντων ὧν ἐποίησεν πονηρῶν … κατέκλεισεν τὸν Ἰωάννην ⸀ἐν φυλακῇ",
+"gloss": "with many other exhortations he proclaimed good news to the people … Herod the tetrarch, being reproved by him about Herodias his brother's wife and about all the evil things he had done … shut up John in prison",
+"claim": "The narrator states that John proclaimed good news to the people with many exhortations, and that Herod the tetrarch, reproved by John concerning Herodias, his brother's wife, and all his evil deeds, added to them by locking John in prison.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Herod the tetrarch",
+"ref": "Luke.3.19",
+"note": "his deeds called πονηρά, imprisonment of John added 'to all'"
+},
+{
+"evaluator": "John",
+"of": "Herod",
+"ref": "Luke.3.19",
+"note": "reproved concerning Herodias"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect summary and aorist with participial background"
+},
+"setting": "Reign of Herod Antipas.",
+"metaCandidate": "Josephus, Antiquities 18.5.2 (John imprisoned and executed by Herod Antipas); Antipas' marriage to Herodias (Ant. 18.5.1)",
+"keyTerms": [
+{
+"lemma": "ἐλέγχω",
+"gloss": "reprove"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+},
+{
+"lemma": "φυλακή",
+"gloss": "prison"
+}
+]
+},
+{
+"id": "Luke.3.21a",
+"ref": "Luke.3.21",
+"end": "Luke.3.22",
+"heb": "Ἰησοῦ βαπτισθέντος καὶ προσευχομένου ἀνεῳχθῆναι τὸν οὐρανὸν καὶ καταβῆναι τὸ πνεῦμα τὸ ἅγιον σωματικῷ εἴδει ⸀ὡς περιστερὰν … Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+"gloss": "when Jesus had been baptized and was praying, the heaven was opened and the Holy Spirit descended in bodily form like a dove … You are my beloved son; in you I am well pleased",
+"claim": "The narrator states that when all the people were baptized and Jesus too, while he prayed heaven opened and the Holy Spirit descended on him in bodily form like a dove, and a voice from heaven said: 'You are my beloved son; in you I am well pleased.'",
+"speaker": {
+"type": "god",
+"name": "voice from heaven",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "voice from heaven",
+"of": "Jesus",
+"ref": "Luke.3.22",
+"note": "my beloved son; in you I am well pleased"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "theophany report",
+"criterion": "heaven opened, visible descent and heavenly voice in direct speech"
+},
+"setting": "At the Jordan, after the baptism of the people.",
+"links": [
+{
+"ref": "Ps.2.7",
+"type": "repetition",
+"note": "Σὺ εἶ ὁ υἱός μου ~ בני אתה; LXX υἱός μου εἶ σύ; unverified.",
+"to": [
+"Ps.2.7a"
+]
+},
+{
+"ref": "Isa.42.1",
+"type": "repetition",
+"note": "ἐν σοὶ εὐδόκησα ~ בחירי רצתה נפשי; unverified.",
+"to": [
+"Isa.42.1a"
+]
+}
+],
+"divergence": "3.22: some Western witnesses (e.g. Codex Bezae) read the voice as 'You are my son, today I have begotten you' (Ps 2:7). Unverified.",
+"ambiguity": "The voice is not named; the text implies God by 'my son' and the source 'from heaven'.",
+"flag": {
+"reason": "Speaker typed 'god' by implication; OT parallels and Western variant unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀγαπητός",
+"gloss": "beloved"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "be well pleased"
+},
+{
+"lemma": "περιστερά",
+"gloss": "dove"
+},
+{
+"lemma": "οὐρανός",
+"gloss": "heaven"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.3.21a -> Ps.2.7: Σὺ εἶ ὁ υἱός μου",
+"link_words_not_in_target: Luke.3.21a -> Ps.2.7: υἱός μου εἶ σύ",
+"link_words_not_in_target: Luke.3.21a -> Isa.42.1: ἐν σοὶ εὐδόκησα"
+]
+},
+{
+"id": "Luke.3.23a",
+"ref": "Luke.3.23",
+"end": "Luke.3.38",
+"heb": "Καὶ αὐτὸς ⸀ἦν Ἰησοῦς ⸂ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα⸃, ὢν ⸂υἱός, ὡς ἐνομίζετο⸃, Ἰωσὴφ τοῦ Ἠλὶ … τοῦ Ζοροβαβὲλ τοῦ Σαλαθιὴλ … τοῦ Ναθὰμ τοῦ Δαυὶδ … τοῦ Ἰακὼβ τοῦ Ἰσαὰκ τοῦ Ἀβραὰμ … τοῦ Καϊνὰμ τοῦ Ἀρφαξὰδ τοῦ Σὴμ τοῦ Νῶε … τοῦ Ἐνὼς τοῦ Σὴθ τοῦ Ἀδὰμ τοῦ θεοῦ",
+"gloss": "And Jesus himself was about thirty years old when he began, being the son, as was supposed, of Joseph, of Eli … of Zerubbabel, of Shealtiel … of Nathan, of David … of Jacob, of Isaac, of Abraham … of Cainan, of Arphaxad, of Shem, of Noah … of Enosh, of Seth, of Adam, of God",
+"claim": "The narrator states that Jesus was about thirty when he began, being the son, as was supposed, of Joseph, and traces an ascending line through Heli, Zerubbabel, Shealtiel, Nathan son of David, Judah, Jacob, Isaac, Abraham, Shem, Noah, Seth and Adam to God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "ascending list of names linked by genitive article τοῦ"
+},
+"setting": "Beginning of Jesus' public activity, age about thirty.",
+"links": [
+{
+"ref": "Gen.5.3",
+"type": "repetition",
+"note": "Adam–Noah line: Σήθ, Ἐνώς, Καϊνάμ, Μαλελεήλ, Ἰάρετ, Ἑνώχ, Μαθουσαλά, Λάμεχ, Νῶε ~ Gen 5:3-32",
+"to": [
+"Gen.5.3a"
+]
+},
+{
+"ref": "Gen.11.10",
+"type": "repetition",
+"note": "Shem–Abraham line: Σήμ, Ἀρφαξάδ, (Καϊνάμ), Σαλά, Ἔβερ, Φάλεκ, Ῥαγαύ, Σερούχ, Ναχώρ, Θάρα ~ Gen 11:10-26",
+"to": [
+"Gen.11.10a"
+]
+},
+{
+"ref": "Ruth.4.18",
+"type": "repetition",
+"note": "Perez–David line: Φαρές, Ἑσρώμ, Ἀρνί/Aram, Ἀμιναδάβ, Ναασσών, Σαλά, Βόος, Ἰωβήλ, Ἰεσσαί, Δαυίδ ~ Ruth 4:18-22; 1Chr 2:5-15",
+"to": [
+"Ruth.4.18a"
+]
+},
+{
+"ref": "Ezra.3.2",
+"type": "repetition",
+"note": "Ζοροβαβὲλ τοῦ Σαλαθιήλ ~ זרבבל בן שאלתיאל",
+"to": [
+"Ezra.3.1a"
+]
+},
+{
+"ref": "2Sam.5.14",
+"type": "repetition",
+"note": "Ναθάμ named among David's sons born in Jerusalem (נתן)",
+"to": [
+"2Sam.5.13a"
+]
+}
+],
+"divergence": "3.36: Καϊνάμ between Arphaxad and Shelah is absent from the Masoretic Gen 11:12 but present in the Greek OT (LXX Gen 11:12-13). 3.33: Ἀδμὶν τοῦ Ἀρνί (SBL) where other manuscripts read Ἀράμ (variant marked). 3.32: Σαλά vs Σαλμών variant. Unverified.",
+"ambiguity": "ὡς ἐνομίζετο ('as was supposed') qualifies the sonship to Joseph without further explanation; Heli's relation to Joseph is stated only as genitive succession.",
+"flag": {
+"reason": "Textual variants in names unverified."
+},
+"keyTerms": [
+{
+"lemma": "νομίζω",
+"gloss": "suppose"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "Ἀδάμ",
+"gloss": "Adam"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Σήθ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Ἐνώς",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Καϊνάμ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Μαλελεήλ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Ἰάρετ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Ἑνώχ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Μαθουσαλά",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Λάμεχ",
+"link_words_not_in_target: Luke.3.23a -> Gen.5.3: Νῶε",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Σήμ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Ἀρφαξάδ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Καϊνάμ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Σαλά",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Ἔβερ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Φάλεκ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Ῥαγαύ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Σερούχ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Ναχώρ",
+"link_words_not_in_target: Luke.3.23a -> Gen.11.10: Θάρα",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Φαρές",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ἑσρώμ",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ἀρνί",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ἀμιναδάβ",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ναασσών",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Σαλά",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Βόος",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ἰωβήλ",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Ἰεσσαί",
+"link_words_not_in_target: Luke.3.23a -> Ruth.4.18: Δαυίδ",
+"link_words_not_in_target: Luke.3.23a -> Ezra.3.2: Ζοροβαβὲλ τοῦ Σαλαθιήλ",
+"link_words_not_in_target: Luke.3.23a -> 2Sam.5.14: Ναθάμ"
+]
+},
+{
+"id": "Luke.4.1a",
+"ref": "Luke.4.1",
+"end": "Luke.4.2",
+"heb": "Ἰησοῦς δὲ ⸂πλήρης πνεύματος ἁγίου⸃ ὑπέστρεψεν ἀπὸ τοῦ Ἰορδάνου, καὶ ἤγετο ἐν τῷ πνεύματι ⸂ἐν τῇ ἐρήμῳ⸃ ἡμέρας τεσσεράκοντα πειραζόμενος ὑπὸ τοῦ διαβόλου",
+"gloss": "Jesus, full of Holy Spirit, returned from the Jordan and was led by the Spirit in the wilderness forty days, being tested by the devil",
+"claim": "The narrator states that Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit in the wilderness for forty days, tested by the devil, eating nothing, and afterwards was hungry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist and imperfect chain"
+},
+"setting": "Wilderness, forty days after the baptism.",
+"keyTerms": [
+{
+"lemma": "πειράζω",
+"gloss": "test, tempt"
+},
+{
+"lemma": "διάβολος",
+"gloss": "devil, slanderer"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "wilderness"
+}
+]
+},
+{
+"id": "Luke.4.3a",
+"ref": "Luke.4.3",
+"end": "Luke.4.4",
+"heb": "Εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ τῷ λίθῳ τούτῳ ἵνα γένηται ἄρτος … Γέγραπται ὅτι Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ⸀ὁ ⸀ἄνθρωπος",
+"gloss": "If you are Son of God, tell this stone that it become bread … It is written: Not on bread alone shall a person live",
+"claim": "The devil tells Jesus, if he is Son of God, to command a stone to become bread; Jesus answers that it is written that a person shall not live by bread alone.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the devil",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "dialogue with scripture citation",
+"criterion": "conditional challenge answered by Γέγραπται formula"
+},
+"setting": "Wilderness.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "εἰπὲ τῷ λίθῳ τούτῳ ἵνα γένηται ἄρτος",
+"gloss": "tell this stone that it become bread",
+"class": "content",
+"who": "the devil (content of the command proposed)"
+}
+],
+"links": [
+{
+"ref": "Deut.8.3",
+"type": "quotation",
+"note": "Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος ~ לא על הלחם לבדו יחיה האדם; agrees with both Hebrew and Greek OT (first clause only); unverified.",
+"to": [
+"Deut.8.3a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.3a -> Deut.8.3: Οὐκ ἐπ",
+"link_words_not_in_target: Luke.4.3a -> Deut.8.3: ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος"
+]
+},
+{
+"id": "Luke.4.5a",
+"ref": "Luke.4.5",
+"end": "Luke.4.7",
+"heb": "ἔδειξεν αὐτῷ πάσας τὰς βασιλείας τῆς οἰκουμένης … Σοὶ δώσω τὴν ἐξουσίαν ταύτην ἅπασαν καὶ τὴν δόξαν αὐτῶν, ὅτι ἐμοὶ παραδέδοται καὶ ᾧ ⸀ἂν θέλω δίδωμι αὐτήν· σὺ οὖν ἐὰν προσκυνήσῃς ἐνώπιον ἐμοῦ, ἔσται σοῦ πᾶσα",
+"gloss": "he showed him all the kingdoms of the inhabited world … To you I will give all this authority and their glory, because it has been handed over to me and I give it to whomever I wish; so if you worship before me, it will all be yours",
+"claim": "The narrator states that the devil showed Jesus all the kingdoms of the world in a moment; the devil claims that all their authority and glory has been handed over to him, that he gives it to whom he wills, and offers it to Jesus if he will worship before him.",
+"speaker": {
+"type": "other_being",
+"name": "the devil",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"reality"
+],
+"form": {
+"label": "dialogue (temptation)",
+"criterion": "visionary showing followed by conditional offer in direct speech"
+},
+"setting": "Unspecified elevated place; a moment of time.",
+"ambiguity": "The text does not say who handed the authority over (παραδέδοται) nor whether the devil's claim is true.",
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "Luke.4.8a",
+"ref": "Luke.4.8",
+"end": "Luke.4.8",
+"heb": "Γέγραπται· ⸂Κύριον τὸν θεόν σου προσκυνήσεις⸃ καὶ αὐτῷ μόνῳ λατρεύσεις",
+"gloss": "It is written: The Lord your God you shall worship and him alone you shall serve",
+"claim": "Jesus answers the devil that it is written that one shall worship the Lord one's God and serve him alone.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the devil",
+"subject": [
+"the_text",
+"law",
+"god_nature"
+],
+"form": {
+"label": "scripture citation in dialogue",
+"criterion": "Γέγραπται formula"
+},
+"setting": "Wilderness temptation.",
+"links": [
+{
+"ref": "Deut.6.13",
+"type": "quotation",
+"note": "Κύριον τὸν θεόν σου προσκυνήσεις καὶ αὐτῷ μόνῳ λατρεύσεις ~ את יהוה אלהיך תירא ואתו תעבד; Hebrew 'fear' where Luke has 'worship', and 'alone' is absent in Hebrew; some Greek OT manuscripts have μόνῳ; agrees fully with neither; unverified.",
+"to": [
+"Deut.6.13a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+},
+{
+"lemma": "λατρεύω",
+"gloss": "serve"
+},
+{
+"lemma": "μόνος",
+"gloss": "alone"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.8a -> Deut.6.13: Κύριον τὸν θεόν σου προσκυνήσεις καὶ αὐτ",
+"link_words_not_in_target: Luke.4.8a -> Deut.6.13: μόνῳ"
+]
+},
+{
+"id": "Luke.4.9a",
+"ref": "Luke.4.9",
+"end": "Luke.4.11",
+"heb": "Εἰ υἱὸς εἶ τοῦ θεοῦ, βάλε σεαυτὸν ἐντεῦθεν κάτω· γέγραπται γὰρ ὅτι Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ τοῦ διαφυλάξαι σε",
+"gloss": "If you are Son of God, throw yourself down from here; for it is written: He will command his angels concerning you to guard you",
+"claim": "The devil sets Jesus on the pinnacle of the temple and, citing scripture, tells him if he is Son of God to throw himself down, since it is written that God will command his angels to guard him and bear him up lest he strike his foot against a stone.",
+"speaker": {
+"type": "other_being",
+"name": "the devil",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"the_text",
+"reality"
+],
+"form": {
+"label": "dialogue (temptation) with scripture citation",
+"criterion": "γέγραπται γάρ formula in the devil's mouth"
+},
+"setting": "Jerusalem, pinnacle of the temple.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ διαφυλάξαι σε",
+"gloss": "to guard you",
+"class": "purpose",
+"who": "God's angels (in the cited text)"
+}
+],
+"links": [
+{
+"ref": "Ps.91.11",
+"type": "quotation",
+"note": "Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ τοῦ διαφυλάξαι σε ~ כי מלאכיו יצוה לך לשמרך בכל דרכיך; Luke lacks 'in all your ways'; otherwise close to Greek OT (Ps 90:11); unverified.",
+"to": [
+"Ps.91.9a"
+]
+},
+{
+"ref": "Ps.91.12",
+"type": "quotation",
+"note": "Ἐπὶ χειρῶν ἀροῦσίν σε μήποτε προσκόψῃς πρὸς λίθον τὸν πόδα σου ~ על כפים ישאונך פן תגף באבן רגלך; agrees with Greek OT; unverified.",
+"to": [
+"Ps.91.9a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "πτερύγιον",
+"gloss": "pinnacle"
+},
+{
+"lemma": "διαφυλάσσω",
+"gloss": "guard"
+},
+{
+"lemma": "ἐντέλλομαι",
+"gloss": "command"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.9a -> Ps.91.11: Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ ",
+"link_words_not_in_target: Luke.4.9a -> Ps.91.12: Ἐπὶ χειρῶν ἀροῦσίν σε μήποτε προσκόψῃς π"
+]
+},
+{
+"id": "Luke.4.12a",
+"ref": "Luke.4.12",
+"end": "Luke.4.13",
+"heb": "Εἴρηται· Οὐκ ἐκπειράσεις κύριον τὸν θεόν σου … ὁ διάβολος ἀπέστη ἀπ’ αὐτοῦ ἄχρι καιροῦ",
+"gloss": "It has been said: You shall not put the Lord your God to the test … the devil departed from him until an opportune time",
+"claim": "Jesus answers that it has been said not to test the Lord one's God; the narrator states that the devil, having finished every test, departed from him until an opportune time.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the devil",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "dialogue conclusion",
+"criterion": "Εἴρηται citation formula; narrative closure"
+},
+"setting": "Jerusalem temple pinnacle.",
+"links": [
+{
+"ref": "Deut.6.16",
+"type": "quotation",
+"note": "Οὐκ ἐκπειράσεις κύριον τὸν θεόν σου ~ לא תנסו את יהוה אלהיכם; Hebrew plural, Luke singular as in Greek OT; agrees with Greek OT; unverified.",
+"to": [
+"Deut.6.16a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐκπειράζω",
+"gloss": "put to the test"
+},
+{
+"lemma": "καιρός",
+"gloss": "opportune time"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.12a -> Deut.6.16: Οὐκ ἐκπειράσεις κύριον τὸν θεόν σου"
+]
+},
+{
+"id": "Luke.4.14a",
+"ref": "Luke.4.14",
+"end": "Luke.4.15",
+"heb": "ὑπέστρεψεν ὁ Ἰησοῦς ἐν τῇ δυνάμει τοῦ πνεύματος εἰς τὴν Γαλιλαίαν … ἐδίδασκεν ἐν ταῖς συναγωγαῖς αὐτῶν, δοξαζόμενος ὑπὸ πάντων",
+"gloss": "Jesus returned in the power of the Spirit into Galilee … he was teaching in their synagogues, being glorified by all",
+"claim": "The narrator states that Jesus returned to Galilee in the power of the Spirit, report about him spread through the region, and he taught in their synagogues, praised by all.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus",
+"ref": "Luke.4.15",
+"note": "glorified by all"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "aorist and imperfect summary"
+},
+"setting": "Galilee.",
+"metaCandidate": "First-century Galilean synagogues (archaeology, e.g. Magdala)",
+"keyTerms": [
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "φήμη",
+"gloss": "report"
+},
+{
+"lemma": "συναγωγή",
+"gloss": "synagogue"
+}
+]
+},
+{
+"id": "Luke.4.16a",
+"ref": "Luke.4.16",
+"end": "Luke.4.19",
+"heb": "κατὰ τὸ εἰωθὸς αὐτῷ ἐν τῇ ἡμέρᾳ τῶν σαββάτων εἰς τὴν συναγωγήν … ἐπεδόθη αὐτῷ βιβλίον ⸂τοῦ προφήτου Ἠσαΐου⸃ … Πνεῦμα κυρίου ἐπ’ ἐμέ, οὗ εἵνεκεν ἔχρισέν με εὐαγγελίσασθαι πτωχοῖς … κηρύξαι ἐνιαυτὸν κυρίου δεκτόν",
+"gloss": "according to his custom on the sabbath day into the synagogue … the scroll of the prophet Isaiah was given to him … The Spirit of the Lord is upon me, because of which he anointed me to bring good news to the poor … to proclaim the acceptable year of the Lord",
+"claim": "The narrator states that in Nazareth on the sabbath Jesus stood to read, was given the scroll of Isaiah, and found the place where it was written: the Spirit of the Lord is upon me, because he anointed me to proclaim good news to the poor, release to captives, sight to the blind, to send the oppressed away in release, and to proclaim the Lord's acceptable year.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "narrative with scripture reading",
+"criterion": "synagogue scene with quotation introduced by οὗ ἦν γεγραμμένον"
+},
+"setting": "Nazareth synagogue, sabbath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εὐαγγελίσασθαι πτωχοῖς … κηρύξαι αἰχμαλώτοις ἄφεσιν",
+"gloss": "to bring good news to the poor … to proclaim release to captives",
+"class": "purpose",
+"who": "the Lord who anointed and sent the speaker (in the cited text)"
+}
+],
+"links": [
+{
+"ref": "Isa.61.1",
+"type": "quotation",
+"note": "Πνεῦμα κυρίου ἐπ’ ἐμέ … εὐαγγελίσασθαι πτωχοῖς … κηρύξαι αἰχμαλώτοις ἄφεσιν καὶ τυφλοῖς ἀνάβλεψιν ~ רוח אדני יהוה עלי … לבשר ענוים … לקרא לשבוים דרור ולאסורים פקח קוח; 'sight to the blind' agrees with the Greek OT against the Hebrew; unverified.",
+"to": [
+"Isa.61.1a"
+]
+},
+{
+"ref": "Isa.58.6",
+"type": "quotation",
+"note": "ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει ~ ושלח רצוצים חפשים; LXX ἀπόστελλε τεθραυσμένους ἐν ἀφέσει; inserted line close to Greek OT; unverified.",
+"to": [
+"Isa.58.6a"
+]
+},
+{
+"ref": "Isa.61.2",
+"type": "quotation",
+"note": "κηρύξαι ἐνιαυτὸν κυρίου δεκτόν ~ לקרא שנת רצון ליהוה; reading stops before 'day of vengeance'; unverified.",
+"to": [
+"Isa.61.1a"
+]
+}
+],
+"divergence": "The read text combines Isa 61:1-2 with a line of Isa 58:6 and omits Isa 61:1 'to bind up the broken-hearted' (present in some manuscripts of Luke). Unverified.",
+"metaCandidate": "Synagogue scripture reading practice and Isaiah scrolls (Great Isaiah Scroll, 1QIsaᵃ)",
+"flag": {
+"reason": "Composite quotation and its agreement with LXX/MT unverified."
+},
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "scroll"
+},
+{
+"lemma": "χρίω",
+"gloss": "anoint"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "release"
+},
+{
+"lemma": "δεκτός",
+"gloss": "acceptable"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.16a -> Isa.61.1: Πνεῦμα κυρίου ἐπ",
+"link_words_not_in_target: Luke.4.16a -> Isa.61.1: ἐμέ",
+"link_words_not_in_target: Luke.4.16a -> Isa.61.1: εὐαγγελίσασθαι πτωχοῖς",
+"link_words_not_in_target: Luke.4.16a -> Isa.61.1: κηρύξαι αἰχμαλώτοις ἄφεσιν καὶ τυφλοῖς ἀ",
+"link_words_not_in_target: Luke.4.16a -> Isa.58.6: ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει",
+"link_words_not_in_target: Luke.4.16a -> Isa.58.6: ἀπόστελλε τεθραυσμένους ἐν ἀφέσει",
+"link_words_not_in_target: Luke.4.16a -> Isa.61.2: κηρύξαι ἐνιαυτὸν κυρίου δεκτόν"
+]
+},
+{
+"id": "Luke.4.20a",
+"ref": "Luke.4.20",
+"end": "Luke.4.21",
+"heb": "πτύξας τὸ βιβλίον … Σήμερον πεπλήρωται ἡ γραφὴ αὕτη ἐν τοῖς ὠσὶν ὑμῶν",
+"gloss": "having rolled up the scroll … Today this scripture has been fulfilled in your ears",
+"claim": "The narrator states that Jesus rolled up the scroll, returned it and sat down with all eyes fixed on him; Jesus declares that today this scripture has been fulfilled in their hearing.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the synagogue congregation in Nazareth",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "direct speech following narrative action, perfect πεπλήρωται"
+},
+"setting": "Nazareth synagogue.",
+"links": [
+{
+"ref": "Isa.61.1",
+"type": "fulfillment",
+"note": "ἡ γραφὴ αὕτη refers back to the reading of Isa 61:1-2 in Luke 4:18-19",
+"to": [
+"Isa.61.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+},
+{
+"lemma": "σήμερον",
+"gloss": "today"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.20a -> Isa.61.1: ἡ γραφὴ αὕτη"
+]
+},
+{
+"id": "Luke.4.22a",
+"ref": "Luke.4.22",
+"end": "Luke.4.24",
+"heb": "ἐθαύμαζον ἐπὶ τοῖς λόγοις τῆς χάριτος … ⸂Οὐχὶ υἱός ἐστιν Ἰωσὴφ οὗτος⸃; … Ἰατρέ, θεράπευσον σεαυτόν … Ἀμὴν λέγω ὑμῖν ὅτι οὐδεὶς προφήτης δεκτός ἐστιν ἐν τῇ πατρίδι αὐτοῦ",
+"gloss": "they marvelled at the words of grace … Is not this the son of Joseph? … Physician, heal yourself … Amen I say to you that no prophet is acceptable in his home town",
+"claim": "The narrator states that all bore witness and marvelled at his gracious words and asked whether he was not Joseph's son; Jesus anticipates they will cite the proverb 'Physician, heal yourself' and demand the deeds done in Capernaum, and declares that no prophet is acceptable in his home town.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the synagogue congregation in Nazareth",
+"evaluations": [
+{
+"evaluator": "the congregation",
+"of": "Jesus",
+"ref": "Luke.4.22",
+"note": "marvelled at his words of grace; 'is not this Joseph's son?'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "ἀμὴν λέγω ὑμῖν formula with cited proverb"
+},
+"setting": "Nazareth synagogue.",
+"ambiguity": "Whether 'they bore witness to him' (ἐμαρτύρουν αὐτῷ) is approving or merely acknowledging is not specified.",
+"keyTerms": [
+{
+"lemma": "πατρίς",
+"gloss": "home town"
+},
+{
+"lemma": "δεκτός",
+"gloss": "acceptable"
+},
+{
+"lemma": "παραβολή",
+"gloss": "proverb"
+}
+]
+},
+{
+"id": "Luke.4.25a",
+"ref": "Luke.4.25",
+"end": "Luke.4.27",
+"heb": "πολλαὶ χῆραι ἦσαν ἐν ταῖς ἡμέραις Ἠλίου … καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλίας εἰ μὴ εἰς Σάρεπτα τῆς ⸀Σιδωνίας … οὐδεὶς αὐτῶν ἐκαθαρίσθη, εἰ μὴ Ναιμὰν ὁ Σύρος",
+"gloss": "there were many widows in the days of Elijah … and to none of them was Elijah sent except to Zarephath of Sidon … none of them was cleansed except Naaman the Syrian",
+"claim": "Jesus states that in Elijah's days, when heaven was shut three years and six months and there was a great famine, Elijah was sent to none of Israel's widows but to a widow in Zarephath of Sidon, and that in Elisha's time none of Israel's lepers was cleansed except Naaman the Syrian.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the synagogue congregation in Nazareth",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical example in discourse",
+"criterion": "ἐπ’ ἀληθείας λέγω ὑμῖν with paired precedents"
+},
+"setting": "Nazareth synagogue.",
+"links": [
+{
+"ref": "1Kgs.17.9",
+"type": "back_reference",
+"note": "Σάρεπτα τῆς Σιδωνίας … γυναῖκα χήραν ~ צרפתה אשר לצידון … אשה אלמנה",
+"to": [
+"1Kgs.17.8a"
+]
+},
+{
+"ref": "1Kgs.18.1",
+"type": "back_reference",
+"note": "famine and shut heaven; 1 Kings says 'in the third year' (בשנה השלישית), Luke 'three years and six months'",
+"to": [
+"1Kgs.18.1a"
+]
+},
+{
+"ref": "2Kgs.5.14",
+"type": "back_reference",
+"note": "Ναιμὰν ὁ Σύρος cleansed (ויטהר); Elisha the prophet",
+"to": [
+"2Kgs.5.14a"
+]
+}
+],
+"ambiguity": "The passive ἐπέμφθη and ἐκαθαρίσθη leave the agent (God) implicit.",
+"keyTerms": [
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "λιμός",
+"gloss": "famine"
+},
+{
+"lemma": "λεπρός",
+"gloss": "leper"
+},
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.4.25a -> 1Kgs.17.9: Σάρεπτα τῆς Σιδωνίας",
+"link_words_not_in_target: Luke.4.25a -> 1Kgs.17.9: γυναῖκα χήραν",
+"link_words_not_in_target: Luke.4.25a -> 2Kgs.5.14: Ναιμὰν ὁ Σύρος"
+]
+},
+{
+"id": "Luke.4.28a",
+"ref": "Luke.4.28",
+"end": "Luke.4.30",
+"heb": "ἐπλήσθησαν πάντες θυμοῦ … ἐξέβαλον αὐτὸν ἔξω τῆς πόλεως … ὥστε⸃ κατακρημνίσαι αὐτόν· αὐτὸς δὲ διελθὼν διὰ μέσου αὐτῶν ἐπορεύετο",
+"gloss": "all were filled with rage … they cast him out of the city … so as to throw him down the cliff; but he passed through their midst and went away",
+"claim": "The narrator states that all in the synagogue were filled with rage, drove Jesus out of the town to the brow of the hill on which it was built in order to throw him down, but he passed through their midst and went on.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist chain"
+},
+"setting": "Nazareth, edge of the hill.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε⸃ κατακρημνίσαι αὐτόν",
+"gloss": "so as to throw him down",
+"class": "purpose",
+"who": "the people of Nazareth"
+}
+],
+"keyTerms": [
+{
+"lemma": "θυμός",
+"gloss": "rage"
+},
+{
+"lemma": "κατακρημνίζω",
+"gloss": "throw down a cliff"
+}
+]
+},
+{
+"id": "Luke.4.31a",
+"ref": "Luke.4.31",
+"end": "Luke.4.32",
+"heb": "κατῆλθεν εἰς Καφαρναοὺμ πόλιν τῆς Γαλιλαίας … ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ, ὅτι ἐν ἐξουσίᾳ ἦν ὁ λόγος αὐτοῦ",
+"gloss": "he went down to Capernaum, a city of Galilee … they were astonished at his teaching, because his word was with authority",
+"claim": "The narrator states that Jesus went down to Capernaum and taught on the sabbaths, and the hearers were astonished because his word was with authority.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jesus' word",
+"ref": "Luke.4.32",
+"note": "with authority"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect summary"
+},
+"setting": "Capernaum.",
+"metaCandidate": "Capernaum (excavated town and synagogue site)",
+"keyTerms": [
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ἐκπλήσσω",
+"gloss": "astonish"
+}
+]
+},
+{
+"id": "Luke.4.33a",
+"ref": "Luke.4.33",
+"end": "Luke.4.37",
+"heb": "Ἔα, τί ἡμῖν καὶ σοί, Ἰησοῦ Ναζαρηνέ; ἦλθες ἀπολέσαι ἡμᾶς; οἶδά σε τίς εἶ, ὁ ἅγιος τοῦ θεοῦ … Φιμώθητι καὶ ἔξελθε ⸀ἀπ’ αὐτοῦ … ἐν ἐξουσίᾳ καὶ δυνάμει ἐπιτάσσει τοῖς ἀκαθάρτοις πνεύμασιν",
+"gloss": "Ha! What have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are, the Holy One of God … Be silent and come out of him … with authority and power he commands the unclean spirits",
+"claim": "A man with an unclean demonic spirit cries out that he knows Jesus is the Holy One of God and asks if he has come to destroy them; Jesus rebukes it to be silent and come out, the demon leaves without harming the man, and the people say he commands unclean spirits with authority and power.",
+"speaker": {
+"type": "other_being",
+"name": "unclean demonic spirit",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "the demon",
+"of": "Jesus",
+"ref": "Luke.4.34",
+"note": "the Holy One of God"
+},
+{
+"evaluator": "the people",
+"of": "Jesus' word",
+"ref": "Luke.4.36",
+"note": "with authority and power"
+}
+],
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "exorcism account",
+"criterion": "cry of the possessed, rebuke command, exit, choral reaction"
+},
+"setting": "Synagogue in Capernaum, sabbath.",
+"keyTerms": [
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+},
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+},
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+}
+]
+},
+{
+"id": "Luke.4.38a",
+"ref": "Luke.4.38",
+"end": "Luke.4.39",
+"heb": "πενθερὰ δὲ τοῦ Σίμωνος ἦν συνεχομένη πυρετῷ μεγάλῳ … ἐπετίμησεν τῷ πυρετῷ, καὶ ἀφῆκεν αὐτήν· παραχρῆμα δὲ ἀναστᾶσα διηκόνει αὐτοῖς",
+"gloss": "Simon's mother-in-law was gripped by a great fever … he rebuked the fever, and it left her; at once she rose and served them",
+"claim": "The narrator states that in Simon's house Jesus stood over Simon's mother-in-law, who had a high fever, rebuked the fever, and it left her, and she rose at once and served them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"reality"
+],
+"form": {
+"label": "healing account",
+"criterion": "request, healing word, demonstration"
+},
+"setting": "Simon's house, Capernaum.",
+"keyTerms": [
+{
+"lemma": "πυρετός",
+"gloss": "fever"
+},
+{
+"lemma": "ἐπιτιμάω",
+"gloss": "rebuke"
+},
+{
+"lemma": "διακονέω",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Luke.4.40a",
+"ref": "Luke.4.40",
+"end": "Luke.4.41",
+"heb": "ἑνὶ ἑκάστῳ αὐτῶν τὰς χεῖρας ⸂ἐπιτιθεὶς ἐθεράπευεν⸃ αὐτούς … Σὺ ⸀εἶ ὁ υἱὸς τοῦ θεοῦ … οὐκ εἴα αὐτὰ λαλεῖν, ὅτι ᾔδεισαν τὸν χριστὸν αὐτὸν εἶναι",
+"gloss": "laying his hands on each one of them he healed them … You are the Son of God … he did not allow them to speak, because they knew him to be the Christ",
+"claim": "The narrator states that at sunset Jesus healed all the sick brought to him, laying hands on each, and demons came out crying 'You are the Son of God'; he rebuked them and did not let them speak, because they knew he was the Christ.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "demons",
+"of": "Jesus",
+"ref": "Luke.4.41",
+"note": "Son of God"
+},
+{
+"evaluator": "narrator",
+"of": "demons",
+"ref": "Luke.4.41",
+"note": "they knew him to be the Christ"
+}
+],
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect of repeated action with causal ὅτι"
+},
+"setting": "Capernaum at sunset.",
+"keyTerms": [
+{
+"lemma": "θεραπεύω",
+"gloss": "heal"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed"
+},
+{
+"lemma": "ἐάω",
+"gloss": "allow"
+}
+]
+},
+{
+"id": "Luke.4.42a",
+"ref": "Luke.4.42",
+"end": "Luke.4.44",
+"heb": "Καὶ ταῖς ἑτέραις πόλεσιν εὐαγγελίσασθαί με δεῖ τὴν βασιλείαν τοῦ θεοῦ, ὅτι ⸀ἐπὶ τοῦτο ⸀ἀπεστάλην",
+"gloss": "To the other cities also I must proclaim the good news of the kingdom of God, because for this I was sent",
+"claim": "When the crowds tried to keep him from leaving, Jesus states that he must proclaim the kingdom of God to the other towns too, because he was sent for this; the narrator states he went on preaching in the synagogues of Judea.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "direct speech with δεῖ and causal ὅτι clause"
+},
+"setting": "A deserted place near Capernaum.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ⸀ἐπὶ τοῦτο ⸀ἀπεστάλην",
+"gloss": "because for this I was sent",
+"class": "causal",
+"who": "Jesus (and implied sender)"
+}
+],
+"divergence": "4.44: SBL reads Ἰουδαίας; many manuscripts read Γαλιλαίας (variant marked). Unverified.",
+"ambiguity": "The sender of ἀπεστάλην is unnamed; 'Judea' may denote the whole land of the Jews.",
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "εὐαγγελίζομαι",
+"gloss": "proclaim good news"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+}
+]
+},
+{
+"id": "Luke.5.1a",
+"ref": "Luke.5.1",
+"end": "Luke.5.7",
+"heb": "ἐδίδασκεν⸃ τοὺς ὄχλους … Ἐπανάγαγε εἰς τὸ βάθος καὶ χαλάσατε τὰ δίκτυα ὑμῶν εἰς ἄγραν … ἐπὶ δὲ τῷ ῥήματί σου χαλάσω ⸂τὰ δίκτυα⸃ … συνέκλεισαν πλῆθος ἰχθύων πολύ",
+"gloss": "he was teaching the crowds … Put out into the deep and let down your nets for a catch … but at your word I will let down the nets … they enclosed a great multitude of fish",
+"claim": "The narrator states that by Lake Gennesaret Jesus taught the crowd from Simon's boat, then told Simon to let down the nets; Simon, though they had caught nothing all night, obeyed at his word, and they caught so many fish that the nets tore and two boats began to sink.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "ἐγένετο with temporal infinitive, command-objection-compliance-result"
+},
+"setting": "Lake Gennesaret.",
+"metaCandidate": "First-century fishing boat from the Sea of Galilee (Ginosar boat); Magdala fishing industry",
+"keyTerms": [
+{
+"lemma": "δίκτυον",
+"gloss": "net"
+},
+{
+"lemma": "ἄγρα",
+"gloss": "catch"
+},
+{
+"lemma": "ἰχθύς",
+"gloss": "fish"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Luke.5.8a",
+"ref": "Luke.5.8",
+"end": "Luke.5.11",
+"heb": "Ἔξελθε ἀπ’ ἐμοῦ, ὅτι ἀνὴρ ἁμαρτωλός εἰμι, κύριε … Μὴ φοβοῦ· ἀπὸ τοῦ νῦν ἀνθρώπους ἔσῃ ζωγρῶν … ἀφέντες ⸀πάντα ἠκολούθησαν αὐτῷ",
+"gloss": "Depart from me, for I am a sinful man, Lord … Do not fear; from now on you will be catching people alive … leaving everything they followed him",
+"claim": "Simon Peter falls at Jesus' knees saying he is a sinful man and asking him to depart; Jesus tells him not to fear, for from now on he will be catching people; they brought the boats ashore, left everything and followed him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Simon Peter",
+"evaluations": [
+{
+"evaluator": "Simon Peter",
+"of": "Simon Peter",
+"ref": "Luke.5.8",
+"note": "'I am a sinful man'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "call narrative",
+"criterion": "confession, reassurance formula, commissioning, response"
+},
+"setting": "Lake Gennesaret shore.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "ζωγρέω",
+"gloss": "catch alive"
+},
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+}
+]
+},
+{
+"id": "Luke.5.12a",
+"ref": "Luke.5.12",
+"end": "Luke.5.14",
+"heb": "Κύριε, ἐὰν θέλῃς δύνασαί με καθαρίσαι … Θέλω, καθαρίσθητι … δεῖξον σεαυτὸν τῷ ἱερεῖ, καὶ προσένεγκε περὶ τοῦ καθαρισμοῦ σου καθὼς προσέταξεν Μωϋσῆς εἰς μαρτύριον αὐτοῖς",
+"gloss": "Lord, if you will, you can cleanse me … I will; be cleansed … show yourself to the priest and offer for your cleansing as Moses commanded, as a testimony to them",
+"claim": "A man full of leprosy asks Jesus to cleanse him if he wills; Jesus touches him saying 'I will, be cleansed', the leprosy leaves, and Jesus orders him to tell no one but to show himself to the priest and offer for his cleansing as Moses commanded, as a testimony to them.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the man with leprosy",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "healing account",
+"criterion": "petition, touch and command, immediate result, instruction"
+},
+"setting": "One of the towns.",
+"links": [
+{
+"ref": "Lev.14.2",
+"type": "back_reference",
+"note": "καθὼς προσέταξεν Μωϋσῆς: law of the cleansing of the leper (זאת תהיה תורת המצרע ביום טהרתו והובא אל הכהן)",
+"to": [
+"Lev.14.1a"
+]
+}
+],
+"ambiguity": "'To them' (αὐτοῖς) may be the priests or the people.",
+"keyTerms": [
+{
+"lemma": "λέπρα",
+"gloss": "leprosy"
+},
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+},
+{
+"lemma": "Μωϋσῆς",
+"gloss": "Moses"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.5.12a -> Lev.14.2: καθὼς προσέταξεν Μωϋσῆς"
+]
+},
+{
+"id": "Luke.5.15a",
+"ref": "Luke.5.15",
+"end": "Luke.5.16",
+"heb": "διήρχετο δὲ μᾶλλον ὁ λόγος περὶ αὐτοῦ … αὐτὸς δὲ ἦν ὑποχωρῶν ἐν ταῖς ἐρήμοις καὶ προσευχόμενος",
+"gloss": "the report about him spread all the more … but he was withdrawing in the deserted places and praying",
+"claim": "The narrator states that the report about Jesus spread all the more, great crowds gathered to hear and be healed, and he would withdraw to deserted places and pray.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "imperfect periphrastic"
+},
+"setting": "Galilee.",
+"priority": {
+"kind": "ranking",
+"heb": "διήρχετο δὲ μᾶλλον",
+"note": "Comparative μᾶλλον: the report spread all the more (despite the command of silence)."
+},
+"keyTerms": [
+{
+"lemma": "ὑποχωρέω",
+"gloss": "withdraw"
+},
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+}
+]
+},
+{
+"id": "Luke.5.17a",
+"ref": "Luke.5.17",
+"end": "Luke.5.20",
+"heb": "δύναμις κυρίου ἦν εἰς τὸ ἰᾶσθαι ⸀αὐτόν … ἰδὼν τὴν πίστιν αὐτῶν ⸀εἶπεν· Ἄνθρωπε, ἀφέωνταί σοι αἱ ἁμαρτίαι σου",
+"gloss": "the power of the Lord was for him to heal … seeing their faith he said: Man, your sins are forgiven you",
+"claim": "The narrator states that as Jesus taught, with Pharisees and teachers of the law present from Galilee, Judea and Jerusalem, the power of the Lord was present for healing; men lowered a paralysed man through the roof, and seeing their faith Jesus told him his sins were forgiven.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the paralysed man",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the bearers",
+"ref": "Luke.5.20",
+"note": "he saw their faith"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "healing / controversy narrative",
+"criterion": "setting, obstacle, ingenuity, pronouncement"
+},
+"setting": "A house where Jesus taught; Pharisees and teachers of the law present.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ ἰᾶσθαι ⸀αὐτόν",
+"gloss": "for him to heal",
+"class": "purpose",
+"who": "the Lord's power"
+}
+],
+"ambiguity": "αὐτόν in 5.17 is the subject of ἰᾶσθαι (Jesus) in SBL; a variant reads αὐτούς (objects of healing).",
+"keyTerms": [
+{
+"lemma": "παραλύω",
+"gloss": "paralyse"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Luke.5.21a",
+"ref": "Luke.5.21",
+"end": "Luke.5.24",
+"heb": "Τίς ἐστιν οὗτος ὃς λαλεῖ βλασφημίας; τίς δύναται ⸂ἁμαρτίας ἀφεῖναι⸃ εἰ μὴ μόνος ὁ θεός; … τί ἐστιν εὐκοπώτερον … ἵνα δὲ εἰδῆτε ὅτι ⸂ὁ υἱὸς τοῦ ἀνθρώπου ἐξουσίαν ἔχει⸃ ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας",
+"gloss": "Who is this who speaks blasphemies? Who can forgive sins except God alone? … which is easier … but so that you may know that the Son of Man has authority on earth to forgive sins",
+"claim": "The scribes and Pharisees reason that this man speaks blasphemy since God alone can forgive sins; Jesus, knowing their thoughts, asks which is easier, to say 'your sins are forgiven' or 'rise and walk', and so that they may know the Son of Man has authority on earth to forgive sins he tells the paralysed man to rise, take his bed and go home.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "scribes and Pharisees; the paralysed man",
+"evaluations": [
+{
+"evaluator": "scribes and Pharisees",
+"of": "Jesus",
+"ref": "Luke.5.21",
+"note": "one who speaks blasphemies"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "controversy pronouncement",
+"criterion": "objection, counter-question, ἵνα clause with anacoluthon, command"
+},
+"setting": "Same house.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δὲ εἰδῆτε ὅτι ⸂ὁ υἱὸς τοῦ ἀνθρώπου ἐξουσίαν ἔχει⸃ ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας",
+"gloss": "so that you may know that the Son of Man has authority on earth to forgive sins",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τί ἐστιν εὐκοπώτερον",
+"note": "Comparative: which is easier, to declare forgiveness or to command walking; the text leaves the answer unstated."
+},
+"ambiguity": "Jesus' self-reference as 'the Son of Man' is in the third person.",
+"keyTerms": [
+{
+"lemma": "βλασφημία",
+"gloss": "blasphemy"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "son of man"
+},
+{
+"lemma": "εὐκοπώτερος",
+"gloss": "easier"
+}
+]
+},
+{
+"id": "Luke.5.25a",
+"ref": "Luke.5.25",
+"end": "Luke.5.26",
+"heb": "ἀπῆλθεν εἰς τὸν οἶκον αὐτοῦ δοξάζων τὸν θεόν … Εἴδομεν παράδοξα σήμερον",
+"gloss": "he went away to his house glorifying God … We have seen remarkable things today",
+"claim": "The narrator states that the man rose at once, took up what he lay on and went home glorifying God; all were seized with amazement, glorified God and, filled with fear, said they had seen remarkable things that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative conclusion",
+"criterion": "immediate result and choral response"
+},
+"setting": "Same house.",
+"keyTerms": [
+{
+"lemma": "παράδοξος",
+"gloss": "remarkable, contrary to expectation"
+},
+{
+"lemma": "ἔκστασις",
+"gloss": "amazement"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "Luke.5.27a",
+"ref": "Luke.5.27",
+"end": "Luke.5.28",
+"heb": "ἐθεάσατο τελώνην ὀνόματι Λευὶν καθήμενον ἐπὶ τὸ τελώνιον, καὶ εἶπεν αὐτῷ· Ἀκολούθει μοι. καὶ καταλιπὼν ⸀πάντα ἀναστὰς ⸀ἠκολούθει αὐτῷ",
+"gloss": "he saw a tax collector named Levi sitting at the tax office, and said to him: Follow me. And leaving everything, rising, he followed him",
+"claim": "The narrator states that Jesus saw a tax collector named Levi at the tax booth and told him to follow him, and Levi left everything and followed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "call narrative",
+"criterion": "seeing, command, abandonment and following"
+},
+"setting": "Near Capernaum (implied).",
+"keyTerms": [
+{
+"lemma": "τελώνης",
+"gloss": "tax collector"
+},
+{
+"lemma": "τελώνιον",
+"gloss": "tax office"
+},
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+}
+]
+},
+{
+"id": "Luke.5.29a",
+"ref": "Luke.5.29",
+"end": "Luke.5.32",
+"heb": "Διὰ τί μετὰ τῶν τελωνῶν καὶ ἁμαρτωλῶν ἐσθίετε καὶ πίνετε; … Οὐ χρείαν ἔχουσιν οἱ ὑγιαίνοντες ἰατροῦ ἀλλὰ οἱ κακῶς ἔχοντες· οὐκ ἐλήλυθα καλέσαι δικαίους ἀλλὰ ἁμαρτωλοὺς εἰς μετάνοιαν",
+"gloss": "Why do you eat and drink with tax collectors and sinners? … The healthy have no need of a physician but those who are ill; I have not come to call righteous people but sinners to repentance",
+"claim": "At a banquet in Levi's house with many tax collectors, the Pharisees and their scribes complain to the disciples about eating with tax collectors and sinners; Jesus answers that the healthy do not need a physician but the sick, and that he has come to call not the righteous but sinners to repentance.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Pharisees and their scribes",
+"evaluations": [
+{
+"evaluator": "Pharisees and scribes",
+"of": "tax collectors and others at the table",
+"ref": "Luke.5.30",
+"note": "'sinners'"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "controversy pronouncement",
+"criterion": "objection answered by proverb and first-person statement of mission"
+},
+"setting": "Banquet in Levi's house.",
+"purposes": [
+{
+"marker": "other",
+"heb": "καλέσαι δικαίους ἀλλὰ ἁμαρτωλοὺς εἰς μετάνοιαν",
+"gloss": "to call not righteous but sinners to repentance",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+},
+{
+"lemma": "καλέω",
+"gloss": "call"
+}
+]
+},
+{
+"id": "Luke.5.33a",
+"ref": "Luke.5.33",
+"end": "Luke.5.35",
+"heb": "Οἱ μαθηταὶ Ἰωάννου νηστεύουσιν πυκνὰ … Μὴ δύνασθε τοὺς υἱοὺς τοῦ νυμφῶνος ἐν ᾧ ὁ νυμφίος μετ’ αὐτῶν ἐστιν ποιῆσαι ⸀νηστεῦσαι; ἐλεύσονται δὲ ἡμέραι, καὶ ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος τότε νηστεύσουσιν",
+"gloss": "John's disciples fast often … Can you make the sons of the bridal chamber fast while the bridegroom is with them? But days will come, and when the bridegroom is taken away from them, then they will fast",
+"claim": "When told that John's and the Pharisees' disciples fast and pray but his disciples eat and drink, Jesus replies that wedding guests cannot be made to fast while the bridegroom is with them, but days will come when the bridegroom is taken away and then they will fast.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the questioners (Pharisees and scribes)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "controversy pronouncement",
+"criterion": "question answered by metaphor and future prediction"
+},
+"setting": "Following the banquet.",
+"keyTerms": [
+{
+"lemma": "νηστεύω",
+"gloss": "fast"
+},
+{
+"lemma": "νυμφίος",
+"gloss": "bridegroom"
+},
+{
+"lemma": "ἀπαίρω",
+"gloss": "take away"
+}
+]
+},
+{
+"id": "Luke.5.36a",
+"ref": "Luke.5.36",
+"end": "Luke.5.39",
+"heb": "Οὐδεὶς ἐπίβλημα ⸀ἀπὸ ἱματίου καινοῦ ⸀σχίσας ἐπιβάλλει ἐπὶ ἱμάτιον παλαιόν … ἀλλὰ οἶνον νέον εἰς ἀσκοὺς καινοὺς ⸀βλητέον. ⸀καὶ οὐδεὶς πιὼν ⸀παλαιὸν θέλει νέον· λέγει γάρ· Ὁ παλαιὸς ⸀χρηστός ἐστιν",
+"gloss": "No one tears a patch from a new garment and puts it on an old garment … but new wine must be put into fresh wineskins. And no one having drunk old wants new; for he says: The old is good",
+"claim": "Jesus tells a parable that no one patches an old garment with a piece torn from a new one or puts new wine into old wineskins, since both are ruined; new wine must go into new skins; and no one who has drunk old wine wants new, saying the old is good.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the questioners",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "ἔλεγεν δὲ καὶ παραβολήν; proverbial negative generalizations"
+},
+"setting": "Following the fasting question.",
+"divergence": "5.39: SBL reads χρηστός ('good'); many manuscripts read comparative χρηστότερος ('better'). 5.39 is absent from some Western witnesses. Unverified.",
+"flag": {
+"reason": "Comparative variant χρηστότερος would create a ranking; SBL positive form followed."
+},
+"keyTerms": [
+{
+"lemma": "καινός",
+"gloss": "new"
+},
+{
+"lemma": "παλαιός",
+"gloss": "old"
+},
+{
+"lemma": "ἀσκός",
+"gloss": "wineskin"
+},
+{
+"lemma": "χρηστός",
+"gloss": "good"
+}
+]
+},
+{
+"id": "Luke.6.1a",
+"ref": "Luke.6.1",
+"end": "Luke.6.2",
+"heb": "ἔτιλλον οἱ μαθηταὶ αὐτοῦ ⸂καὶ ἤσθιον τοὺς στάχυας⸃ ψώχοντες ταῖς χερσίν … Τί ποιεῖτε ὃ οὐκ ⸀ἔξεστιν τοῖς σάββασιν;",
+"gloss": "his disciples were plucking and eating the heads of grain, rubbing them in their hands … Why are you doing what is not lawful on the sabbaths?",
+"claim": "The narrator states that on a sabbath Jesus' disciples plucked and ate grain as they went through fields; some Pharisees ask why they do what is not lawful on the sabbath.",
+"speaker": {
+"type": "human",
+"name": "some of the Pharisees",
+"mediator": null
+},
+"addressee": "the disciples",
+"evaluations": [
+{
+"evaluator": "some Pharisees",
+"of": "the disciples",
+"ref": "Luke.6.2",
+"note": "doing what is not lawful on the sabbath"
+}
+],
+"subject": [
+"law"
+],
+"form": {
+"label": "controversy narrative",
+"criterion": "setting on sabbath, action, objection in direct speech"
+},
+"setting": "Grainfields on a sabbath.",
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "στάχυς",
+"gloss": "head of grain"
+}
+]
+},
+{
+"id": "Luke.6.3a",
+"ref": "Luke.6.3",
+"end": "Luke.6.5",
+"heb": "Οὐδὲ τοῦτο ἀνέγνωτε ὃ ἐποίησεν Δαυὶδ … εἰσῆλθεν εἰς τὸν οἶκον τοῦ θεοῦ καὶ τοὺς ἄρτους τῆς προθέσεως ⸀λαβὼν ἔφαγεν … οὓς οὐκ ἔξεστιν φαγεῖν εἰ μὴ μόνους τοὺς ἱερεῖς … Κύριός ἐστιν ⸂τοῦ σαββάτου ὁ υἱὸς τοῦ ἀνθρώπου⸃",
+"gloss": "Have you not read what David did … he entered the house of God and taking the bread of presentation ate … which it is not lawful to eat except for the priests alone … The Son of Man is lord of the sabbath",
+"claim": "Jesus asks whether they have not read what David did when hungry, entering the house of God and eating the bread of presentation, lawful only for priests, and giving it to his companions; he declares that the Son of Man is lord of the sabbath.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "some Pharisees",
+"subject": [
+"the_text",
+"law",
+"god_nature"
+],
+"form": {
+"label": "controversy pronouncement",
+"criterion": "counter-question appealing to a read precedent, followed by pronouncement"
+},
+"setting": "Grainfields on a sabbath.",
+"links": [
+{
+"ref": "1Sam.21.7",
+"type": "back_reference",
+"note": "David receives the holy bread: לחם הפנים (LXX ἄρτοι τοῦ προσώπου); Luke τοὺς ἄρτους τῆς προθέσεως",
+"to": [
+"1Sam.21.5a"
+]
+},
+{
+"ref": "Lev.24.9",
+"type": "back_reference",
+"note": "οὓς οὐκ ἔξεστιν φαγεῖν εἰ μὴ μόνους τοὺς ἱερεῖς ~ והיתה לאהרן ולבניו ואכלהו במקום קדש",
+"to": [
+"Lev.24.5a"
+]
+}
+],
+"ambiguity": "'Son of Man' is in the third person; the text does not here identify him explicitly with the speaker.",
+"keyTerms": [
+{
+"lemma": "ἀναγινώσκω",
+"gloss": "read"
+},
+{
+"lemma": "πρόθεσις",
+"gloss": "presentation (bread)"
+},
+{
+"lemma": "κύριος",
+"gloss": "lord"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "son of man"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.6.3a -> 1Sam.21.7: ἄρτοι τοῦ προσώπου",
+"link_words_not_in_target: Luke.6.3a -> 1Sam.21.7: τοὺς ἄρτους τῆς προθέσεως",
+"link_words_not_in_target: Luke.6.3a -> Lev.24.9: οὓς οὐκ ἔξεστιν φαγεῖν εἰ μὴ μόνους τοὺς"
+]
+}
+]

@@ -1,0 +1,1115 @@
+[
+{
+"id": "Hab.1.1a",
+"ref": "Hab.1.1",
+"end": "Hab.1.1",
+"heb": "הַמַּשָׂא אֲשֶׁר חָזָה חֲבַקּוּק הַנָּבִיא",
+"gloss": "The burden which Habakkuk the prophet saw",
+"claim": "The superscription states that what follows is the burden (oracle) that Habakkuk the prophet saw.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Habakkuk",
+"ref": "Hab.1.1",
+"note": "called הַנָּבִיא, the prophet"
+}
+],
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "verbless heading with relative clause"
+},
+"setting": "heading of the book; no date given",
+"keyTerms": [
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden, oracle"
+},
+{
+"lemma": "חָזָה",
+"gloss": "see (in vision)"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Hab.1.2a",
+"ref": "Hab.1.2",
+"end": "Hab.1.4",
+"heb": "עַד־אָנָה יְהוָה שִׁוַּעְתִּי וְלֹא תִשְׁמָע … עַל־כֵּן תָּפוּג תּוֹרָה וְלֹא־יֵצֵא לָנֶצַח מִשְׁפָּט כִּי רָשָׁע מַכְתִּיר אֶת־הַצַּדִּיק עַל־כֵּן יֵצֵא מִשְׁפָּט מְעֻקָּל",
+"gloss": "How long, YHWH, have I cried for help and you do not hear … Therefore torah grows numb and justice never goes out, for the wicked surrounds the righteous; therefore justice goes out perverted",
+"claim": "Habakkuk complains to YHWH that he cries out over violence without being heard or saved, that he is made to see iniquity and strife, and that consequently torah is paralysed and justice perverted because the wicked surround the righteous.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "lament (complaint)",
+"criterion": "first-person address to YHWH with עַד־אָנָה and לָמָּה questions"
+},
+"setting": "Habakkuk addressing YHWH",
+"keyTerms": [
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "torah, instruction"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Hab.1.5a",
+"ref": "Hab.1.5",
+"end": "Hab.1.6",
+"heb": "רְאוּ בַגּוֹיִם וְהַבִּיטוּ וְהִתַּמְּהוּ תְּמָהוּ כִּי־פֹעַל פֹּעֵל בִּימֵיכֶם לֹא תַאֲמִינוּ כִּי יְסֻפָּר … כִּי־הִנְנִי מֵקִים אֶת־הַכַּשְׂדִּים הַגּוֹי הַמַּר",
+"gloss": "Look among the nations and see and be utterly astounded, for a work is working in your days you would not believe if it were told. For behold I am raising up the Chaldeans, the bitter and hasty nation",
+"claim": "YHWH tells the hearers to look among the nations and be astonished, for he is doing in their days a work they would not believe if told: he is raising up the Chaldeans, a bitter and swift nation that seizes dwellings not its own.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Habakkuk"
+},
+"addressee": "plural hearers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle (divine response)",
+"criterion": "plural imperatives and first-person הִנְנִי מֵקִים"
+},
+"setting": "response to Habakkuk's complaint",
+"links": [
+{
+"ref": "Acts.13.41",
+"type": "quotation",
+"note": "Paul quotes 1.5 in its Greek form (ἴδετε, οἱ καταφρονηταί ... ἔργον ἐργάζομαι ἐγώ)",
+"to": [
+"Acts.13.40a"
+]
+}
+],
+"divergence": "LXX reads 'see, you scoffers' (ἴδετε, οἱ καταφρονηταί), presupposing בֹּגְדִים for בַגּוֹיִם; 1QpHab reflects הבוגדים (unverified)",
+"metaCandidate": "Rise of the Neo-Babylonian (Chaldean) dynasty, late 7th century (Babylonian Chronicles)",
+"ambiguity": "The speaker of 1.5-11 is not introduced; the first-person הִנְנִי מֵקִים implies YHWH",
+"flag": {
+"reason": "LXX/1QpHab divergence at 1.5 unverified"
+},
+"keyTerms": [
+{
+"lemma": "כַּשְׂדִּים",
+"gloss": "Chaldeans"
+},
+{
+"lemma": "פֹּעַל",
+"gloss": "work"
+},
+{
+"lemma": "הֵקִים",
+"gloss": "raise up"
+},
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "Hab.1.7a",
+"ref": "Hab.1.7",
+"end": "Hab.1.11",
+"heb": "אָיֹם וְנוֹרָא הוּא מִמֶּנּוּ מִשְׁפָּטוֹ … וְקַלּוּ מִנְּמֵרִים סוּסָיו וְחַדּוּ מִזְּאֵבֵי עֶרֶב … אָז חָלַף רוּחַ וַיַּעֲבֹר וְאָשֵׁם זוּ כֹחוֹ לֵאלֹהוֹ",
+"gloss": "Terrible and dreadful is he; from himself his justice and his dignity go out … swifter than leopards are his horses and keener than wolves of evening … then the wind passes and he goes on, and he is guilty, he whose strength is his god",
+"claim": "YHWH describes the Chaldean as terrible, a law to himself, with horses swifter than leopards, coming for violence, mocking kings and taking fortresses, and declares him guilty as one whose strength is his god.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Habakkuk"
+},
+"addressee": "plural hearers",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the Chaldean",
+"ref": "Hab.1.11",
+"note": "guilty; his strength is his god; his justice proceeds from himself"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "oracle (divine response)",
+"criterion": "descriptive third-person poetic lines with similes"
+},
+"setting": "response to Habakkuk's complaint",
+"priority": {
+"kind": "ranking",
+"heb": "וְקַלּוּ מִנְּמֵרִים סוּסָיו וְחַדּוּ מִזְּאֵבֵי עֶרֶב",
+"note": "his horses are swifter than leopards and keener than evening wolves"
+},
+"flag": {
+"reason": "מְגַמַּת (1.9) is a hapax and 1.11 (וְאָשֵׁם זוּ כֹחוֹ לֵאלֹהוֹ) is syntactically difficult"
+},
+"keyTerms": [
+{
+"lemma": "אָיֹם",
+"gloss": "terrible"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "אָשֵׁם",
+"gloss": "be guilty"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Hab.1.12a",
+"ref": "Hab.1.12",
+"end": "Hab.1.13",
+"heb": "הֲלוֹא אַתָּה מִקֶּדֶם יְהוָה אֱלֹהַי קְדֹשִׁי לֹא נָמוּת יְהוָה לְמִשְׁפָּט שַׂמְתּוֹ וְצוּר לְהוֹכִיחַ יְסַדְתּוֹ … טְהוֹר עֵינַיִם מֵרְאוֹת רָע וְהַבִּיט אֶל־עָמָל לֹא תוּכָל לָמָּה תַבִּיט בּוֹגְדִים תַּחֲרִישׁ בְּבַלַּע רָשָׁע צַדִּיק מִמֶּנּוּ",
+"gloss": "Are you not from of old, YHWH my God, my Holy One? We shall not die. YHWH, for judgment you appointed him, and Rock, for reproof you founded him … pure of eyes from seeing evil … why do you look on traitors, are silent when the wicked swallows one more righteous than he?",
+"claim": "Habakkuk confesses YHWH as everlasting, his God and Holy One, of eyes too pure to see evil, who appointed the Chaldean for judgment, and asks why he looks on the treacherous and is silent while the wicked swallows one more righteous than himself.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "Habakkuk",
+"of": "the wicked (Chaldean)",
+"ref": "Hab.1.13",
+"note": "swallows one more righteous than himself; treacherous"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "lament (complaint)",
+"criterion": "second-person address with הֲלוֹא and לָמָּה questions"
+},
+"setting": "Habakkuk's second complaint",
+"priority": {
+"kind": "ranking",
+"heb": "צַדִּיק מִמֶּנּוּ",
+"note": "the one swallowed is more righteous than the wicked who swallows him"
+},
+"divergence": "לֹא נָמוּת is listed in Masoretic tradition among the tiqqune sopherim (original said to be לֹא תָמוּת, 'you do not die') (unverified)",
+"flag": {
+"reason": "tiqqun sopherim reading unverified"
+},
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy one"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "טָהוֹר",
+"gloss": "pure"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Hab.1.14a",
+"ref": "Hab.1.14",
+"end": "Hab.1.17",
+"heb": "וַתַּעֲשֶׂה אָדָם כִּדְגֵי הַיָּם כְּרֶמֶשׂ לֹא־מֹשֵׁל בּוֹ … עַל־כֵּן יְזַבֵּחַ לְחֶרְמוֹ וִיקַטֵּר … הַעַל כֵּן יָרִיק חֶרְמוֹ וְתָמִיד לַהֲרֹג גּוֹיִם לֹא יַחְמוֹל",
+"gloss": "And you make humankind like fish of the sea, like creeping things with no ruler over it … therefore he sacrifices to his net and burns incense to his seine … Will he therefore empty his net and continually slay nations without pity?",
+"claim": "Habakkuk complains that YHWH makes people like fish without a ruler, whom the Chaldean hauls in with hook and net, rejoicing and sacrificing to his net because it enriches him, and asks whether he will slay nations without pity forever.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "Habakkuk",
+"of": "the Chaldean",
+"ref": "Hab.1.16",
+"note": "sacrifices to his net; slays nations without pity"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "lament (complaint)",
+"criterion": "extended fishing metaphor concluding in rhetorical question"
+},
+"setting": "Habakkuk's second complaint",
+"keyTerms": [
+{
+"lemma": "חֵרֶם",
+"gloss": "net"
+},
+{
+"lemma": "מִכְמֶרֶת",
+"gloss": "seine"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "חָמַל",
+"gloss": "pity"
+}
+]
+},
+{
+"id": "Hab.2.1a",
+"ref": "Hab.2.1",
+"end": "Hab.2.1",
+"heb": "עַל־מִשְׁמַרְתִּי אֶעֱמֹדָה וְאֶתְיַצְּבָה עַל־מָצוֹר וַאֲצַפֶּה לִרְאוֹת מַה־יְדַבֶּר־בִּי וּמָה אָשִׁיב עַל־תּוֹכַחְתִּי",
+"gloss": "On my watch I will stand and station myself on the rampart, and I will watch to see what he will speak with me and what I will answer concerning my reproof",
+"claim": "Habakkuk states that he will take his stand on his watchpost to see what YHWH will say to him and what he will answer to his complaint.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "none stated (soliloquy)",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "first-person resolve",
+"criterion": "cohortatives אֶעֱמֹדָה וְאֶתְיַצְּבָה"
+},
+"setting": "Habakkuk awaiting YHWH's answer",
+"ambiguity": "Whether תּוֹכַחְתִּי means the reproof Habakkuk receives or his own complaint is not stated",
+"keyTerms": [
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "watch-post"
+},
+{
+"lemma": "צָפָה",
+"gloss": "watch"
+},
+{
+"lemma": "תּוֹכַחַת",
+"gloss": "reproof"
+}
+]
+},
+{
+"id": "Hab.2.2a",
+"ref": "Hab.2.2",
+"end": "Hab.2.3",
+"heb": "וַיַּעֲנֵנִי יְהוָה וַיֹּאמֶר כְּתוֹב חָזוֹן וּבָאֵר עַל־הַלֻּחוֹת לְמַעַן יָרוּץ קוֹרֵא בוֹ … כִּי עוֹד חָזוֹן לַמּוֹעֵד וְיָפֵחַ לַקֵּץ וְלֹא יְכַזֵּב אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ כִּי־בֹא יָבֹא לֹא יְאַחֵר",
+"gloss": "And YHWH answered me and said: Write the vision and make it plain on the tablets, so that one reading it may run. For still the vision is for the appointed time, and it pants to the end and does not lie; if it delays, wait for it, for it will surely come, it will not be late",
+"claim": "YHWH commands Habakkuk to write the vision plainly on tablets so that a reader may run with it, and declares that the vision is for an appointed time, hastens to the end, will not lie, and will surely come though it seems to delay.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Habakkuk"
+},
+"addressee": "Habakkuk",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "divine speech report",
+"criterion": "wayyiqtol of answering followed by imperatives and כִּי clauses"
+},
+"setting": "YHWH's answer to Habakkuk",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יָרוּץ קוֹרֵא בוֹ",
+"gloss": "so that one reading it may run",
+"class": "purpose",
+"who": "YHWH (purpose of the writing)"
+}
+],
+"links": [
+{
+"ref": "Heb.10.37",
+"type": "quotation",
+"note": "Hebrews cites 2.3 in Greek form (ἐρχόμενος ἥξει καὶ οὐ χρονίσει)",
+"to": [
+"Heb.10.37a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזוֹן",
+"gloss": "vision"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed time"
+}
+]
+},
+{
+"id": "Hab.2.4a",
+"ref": "Hab.2.4",
+"end": "Hab.2.5",
+"heb": "הִנֵּה עֻפְּלָה לֹא־יָשְׁרָה נַפְשׁוֹ בּוֹ וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה … וְאַף כִּי־הַיַּיִן בּוֹגֵד גֶּבֶר יָהִיר",
+"gloss": "Behold, puffed up, not upright is his soul in him; but the righteous by his faithfulness will live. And moreover the wine is treacherous, an arrogant man, and he does not abide",
+"claim": "YHWH declares that the soul of the puffed-up one is not upright but the righteous will live by his faithfulness, and describes the arrogant man who, insatiable like Sheol and death, gathers all nations to himself.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Habakkuk"
+},
+"addressee": "Habakkuk",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "the puffed-up/arrogant man",
+"ref": "Hab.2.4",
+"note": "his soul is not upright; arrogant, insatiable as Sheol"
+},
+{
+"evaluator": "YHWH",
+"of": "the righteous",
+"ref": "Hab.2.4",
+"note": "will live by his faithfulness"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "divine speech (vision content)",
+"criterion": "antithetic parallelism introduced by הִנֵּה"
+},
+"setting": "content of the vision given to Habakkuk",
+"links": [
+{
+"ref": "Rom.1.17",
+"type": "quotation",
+"note": "ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται",
+"to": [
+"Rom.1.16a"
+]
+},
+{
+"ref": "Gal.3.11",
+"type": "quotation",
+"note": "ὁ δίκαιος ἐκ πίστεως ζήσεται",
+"to": [
+"Gal.3.11a"
+]
+},
+{
+"ref": "Heb.10.38",
+"type": "quotation",
+"note": "ὁ δὲ δίκαιός μου ἐκ πίστεως ζήσεται",
+"to": [
+"Heb.10.37a"
+]
+}
+],
+"divergence": "LXX reads ἐκ πίστεώς μου ('by my faithfulness'); 1QpHab reads הון ('wealth') for הַיַּיִן in 2.5 (unverified)",
+"ambiguity": "The referent of 'his soul' (2.4) and of the arrogant man is not named; the Chaldean of chapter 1 is the nearest",
+"flag": {
+"reason": "עֻפְּלָה is uncertain in meaning and the textual divergences are unverified"
+},
+"keyTerms": [
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "יָהִיר",
+"gloss": "arrogant"
+}
+]
+},
+{
+"id": "Hab.2.6a",
+"ref": "Hab.2.6",
+"end": "Hab.2.8",
+"heb": "הֲלוֹא־אֵלֶּה כֻלָּם עָלָיו מָשָׁל יִשָּׂאוּ וּמְלִיצָה … הוֹי הַמַּרְבֶּה לֹּא־לוֹ עַד־מָתַי וּמַכְבִּיד עָלָיו … כִּי אַתָּה שַׁלּוֹתָ גּוֹיִם רַבִּים יְשָׁלּוּךָ כָּל־יֶתֶר עַמִּים מִדְּמֵי אָדָם וַחֲמַס־אֶרֶץ קִרְיָה וְכָל־יֹשְׁבֵי בָהּ",
+"gloss": "Will not these all take up a taunt against him … Woe to him who multiplies what is not his own, how long? … For you plundered many nations; all the remnant of peoples will plunder you, because of human blood and violence to the land, to a city and all who dwell in it",
+"claim": "The text says the plundered nations will raise a taunt against the oppressor: woe to him who heaps up what is not his, for his creditors will rise and, because he plundered many nations and shed blood, the remnant of the peoples will plunder him.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "the oppressor (masculine singular)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "woe oracle within taunt song",
+"criterion": "מָשָׁל introduction followed by הוֹי with participle and כִּי reason clause"
+},
+"setting": "first woe in the vision given to Habakkuk",
+"links": [
+{
+"ref": "Hab.2.17",
+"type": "repetition",
+"note": "shares מִדְּמֵי אָדָם וַחֲמַס־אֶרֶץ קִרְיָה וְכָל־יֹשְׁבֵי בָהּ",
+"to": [
+"Hab.2.15a"
+]
+}
+],
+"ambiguity": "The voice is presented as that of the nations ('these all'), within YHWH's answer",
+"keyTerms": [
+{
+"lemma": "מָשָׁל",
+"gloss": "taunt-saying"
+},
+{
+"lemma": "הוֹי",
+"gloss": "woe"
+},
+{
+"lemma": "שָׁלַל",
+"gloss": "plunder"
+},
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+}
+]
+},
+{
+"id": "Hab.2.9a",
+"ref": "Hab.2.9",
+"end": "Hab.2.11",
+"heb": "הוֹי בֹּצֵעַ בֶּצַע רָע לְבֵיתוֹ לָשׂוּם בַּמָּרוֹם קִנּוֹ לְהִנָּצֵל מִכַּף־רָע … כִּי־אֶבֶן מִקִּיר תִּזְעָק וְכָפִיס מֵעֵץ יַעֲנֶנָּה",
+"gloss": "Woe to him who gains evil gain for his house, to set his nest on high, to be delivered from the hand of evil … For a stone from the wall will cry out and a beam from the wood will answer it",
+"claim": "The taunt pronounces woe on one who gains unjust profit for his house to set his nest on high, declaring that he has devised shame for his house and sinned against his life, so that the very stones and beams cry out.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "the oppressor",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "הוֹי with participle, second-person accusation and כִּי clause"
+},
+"setting": "second woe of the taunt song",
+"keyTerms": [
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+},
+{
+"lemma": "בֹּשֶׁת",
+"gloss": "shame"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Hab.2.12a",
+"ref": "Hab.2.12",
+"end": "Hab.2.14",
+"heb": "הוֹי בֹּנֶה עִיר בְּדָמִים וְכוֹנֵן קִרְיָה בְּעַוְלָה … הֲלוֹא הִנֵּה מֵאֵת יְהוָה צְבָאוֹת וְיִיגְעוּ עַמִּים בְּדֵי־אֵשׁ וּלְאֻמִּים בְּדֵי־רִיק יִעָפוּ … כִּי תִּמָּלֵא הָאָרֶץ לָדַעַת אֶת־כְּבוֹד יְהוָה כַּמַּיִם יְכַסּוּ עַל־יָם",
+"gloss": "Woe to him who builds a city with bloodshed and establishes a town with injustice. Is it not, behold, from YHWH of hosts that peoples toil for fire and nations weary themselves for nothing? For the earth will be filled with knowing the glory of YHWH as the waters cover the sea",
+"claim": "The taunt pronounces woe on the one who builds a city with blood, asks whether it is not from YHWH of hosts that peoples labour only for fire, and declares that the earth will be filled with the knowledge of YHWH's glory as waters cover the sea.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "the oppressor",
+"subject": [
+"god_purposes",
+"humanity",
+"reality"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "הוֹי with participle followed by הֲלוֹא question and כִּי clause"
+},
+"setting": "third woe of the taunt song",
+"links": [
+{
+"ref": "Isa.11.9",
+"type": "repetition",
+"note": "near-verbatim: כִּי־מָלְאָה הָאָרֶץ דֵּעָה אֶת־יְהוָה כַּמַּיִם לַיָּם מְכַסִּים",
+"to": [
+"Isa.11.6a"
+]
+},
+{
+"ref": "Jer.51.58",
+"type": "repetition",
+"note": "near-verbatim: וְיִגְעוּ עַמִּים בְּדֵי־רִיק וּלְאֻמִּים בְּדֵי־אֵשׁ",
+"to": [
+"Jer.51.58a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "עַוְלָה",
+"gloss": "injustice"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "דַּעַת",
+"gloss": "knowledge"
+}
+]
+},
+{
+"id": "Hab.2.15a",
+"ref": "Hab.2.15",
+"end": "Hab.2.17",
+"heb": "הוֹי מַשְׁקֵה רֵעֵהוּ מְסַפֵּחַ חֲמָתְךָ וְאַף שַׁכֵּר לְמַעַן הַבִּיט עַל־מְעוֹרֵיהֶם … שָׂבַעְתָּ קָלוֹן מִכָּבוֹד שְׁתֵה גַם־אַתָּה וְהֵעָרֵל תִּסּוֹב עָלֶיךָ כּוֹס יְמִין יְהוָה וְקִיקָלוֹן עַל־כְּבוֹדֶךָ",
+"gloss": "Woe to him who gives his neighbour drink, pouring out your wrath and even making drunk, in order to look upon their nakedness … You are sated with shame more than glory; drink, you too, and show your foreskin; the cup of YHWH's right hand will come round to you, and disgrace on your glory",
+"claim": "The taunt pronounces woe on one who makes his neighbour drunk in order to gaze on their nakedness, declaring that he is filled with shame rather than glory, that the cup of YHWH's right hand will come to him, and that the violence done to Lebanon and beasts will overwhelm him.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "the oppressor",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "הוֹי with participle, purpose clause and imperatives"
+},
+"setting": "fourth woe of the taunt song",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הַבִּיט עַל־מְעוֹרֵיהֶם",
+"gloss": "in order to look upon their nakedness",
+"class": "purpose",
+"who": "the one who makes his neighbour drunk"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "שָׂבַעְתָּ קָלוֹן מִכָּבוֹד",
+"note": "sated with shame more than (rather than) glory"
+},
+"links": [
+{
+"ref": "Hab.2.8",
+"type": "repetition",
+"note": "shares מִדְּמֵי אָדָם וַחֲמַס־אֶרֶץ קִרְיָה וְכָל־יֹשְׁבֵי בָהּ",
+"to": [
+"Hab.2.6a"
+]
+}
+],
+"divergence": "1QpHab and LXX (καὶ σαλεύθητι) reflect הֵרָעֵל ('stagger') for MT וְהֵעָרֵל ('show foreskin') (unverified)",
+"flag": {
+"reason": "Divergence at 2.16 unverified; מְסַפֵּחַ חֲמָתְךָ is obscure"
+},
+"keyTerms": [
+{
+"lemma": "שָׁכַר",
+"gloss": "make drunk"
+},
+{
+"lemma": "קָלוֹן",
+"gloss": "shame"
+},
+{
+"lemma": "כּוֹס",
+"gloss": "cup"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Hab.2.18a",
+"ref": "Hab.2.18",
+"end": "Hab.2.20",
+"heb": "מָה־הוֹעִיל פֶּסֶל כִּי פְסָלוֹ יֹצְרוֹ … הוֹי אֹמֵר לָעֵץ הָקִיצָה עוּרִי לְאֶבֶן … וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ",
+"gloss": "What profit is an idol, that its maker has carved it … Woe to him who says to the wood, Awake! Wake up! to a dumb stone … But YHWH is in his holy temple; hush before him, all the earth",
+"claim": "The taunt asks what profit an image is, a teacher of lies whose maker trusts in dumb idols, pronounces woe on one who bids wood and stone awake though there is no breath in them, and declares that YHWH is in his holy temple and all the earth must be silent before him.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "the idol-maker; all the earth",
+"evaluations": [
+{
+"evaluator": "the taunt",
+"of": "idols",
+"ref": "Hab.2.18",
+"note": "dumb idols, teacher of falsehood, no breath in them"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "rhetorical question, הוֹי with participle, and closing exclamation"
+},
+"setting": "fifth woe of the taunt song",
+"links": [
+{
+"ref": "Zeph.1.7",
+"type": "formula",
+"note": "shares הַס מִפְּנֵי (hush before)",
+"to": [
+"Zeph.1.7a"
+]
+},
+{
+"ref": "Zech.2.17",
+"type": "formula",
+"note": "shares הַס ... מִפְּנֵי יְהוָה",
+"to": [
+"Zech.2.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "אֱלִיל",
+"gloss": "idol"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "הַס",
+"gloss": "hush"
+}
+]
+},
+{
+"id": "Hab.3.1a",
+"ref": "Hab.3.1",
+"end": "Hab.3.1",
+"heb": "תְּפִלָּה לַחֲבַקּוּק הַנָּבִיא עַל שִׁגְיֹנוֹת",
+"gloss": "A prayer of Habakkuk the prophet, upon shigionoth",
+"claim": "The heading states that what follows is a prayer of Habakkuk the prophet, set according to shigionoth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "superscription",
+"criterion": "psalm-type heading with לְ of author and musical term"
+},
+"setting": "heading of chapter 3",
+"links": [
+{
+"ref": "Ps.7.1",
+"type": "formula",
+"note": "shares the musical term שִׁגָּיוֹן",
+"to": [
+"Ps.7.1a"
+]
+}
+],
+"flag": {
+"reason": "Meaning of שִׁגְיֹנוֹת is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "תְּפִלָּה",
+"gloss": "prayer"
+},
+{
+"lemma": "שִׁגָּיוֹן",
+"gloss": "shigionoth (musical term)"
+}
+]
+},
+{
+"id": "Hab.3.2a",
+"ref": "Hab.3.2",
+"end": "Hab.3.2",
+"heb": "יְהוָה שָׁמַעְתִּי שִׁמְעֲךָ יָרֵאתִי יְהוָה פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ בְּקֶרֶב שָׁנִים תּוֹדִיעַ בְּרֹגֶז רַחֵם תִּזְכּוֹר",
+"gloss": "YHWH, I have heard your report; I feared, YHWH, your work. In the midst of years revive it, in the midst of years make it known; in agitation remember compassion",
+"claim": "Habakkuk tells YHWH that he has heard his report and fears his work, and asks him to revive and make it known in the midst of the years and in wrath to remember mercy.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "vocative with first-person perfects and imperatives"
+},
+"setting": "Habakkuk's prayer",
+"keyTerms": [
+{
+"lemma": "שֵׁמַע",
+"gloss": "report"
+},
+{
+"lemma": "פֹּעַל",
+"gloss": "work"
+},
+{
+"lemma": "רֹגֶז",
+"gloss": "agitation"
+},
+{
+"lemma": "רָחַם",
+"gloss": "have compassion"
+}
+]
+},
+{
+"id": "Hab.3.3a",
+"ref": "Hab.3.3",
+"end": "Hab.3.7",
+"heb": "אֱלוֹהַ מִתֵּימָן יָבוֹא וְקָדוֹשׁ מֵהַר־פָּארָן סֶלָה כִּסָּה שָׁמַיִם הוֹדוֹ וּתְהִלָּתוֹ מָלְאָה הָאָרֶץ … עָמַד וַיְמֹדֶד אֶרֶץ … תַּחַת אָוֶן רָאִיתִי אָהֳלֵי כוּשָׁן יִרְגְּזוּן יְרִיעוֹת אֶרֶץ מִדְיָן",
+"gloss": "Eloah comes from Teman and the Holy One from Mount Paran, selah; his splendour covered the heavens and his praise filled the earth … he stood and measured the earth … under iniquity I saw the tents of Cushan; the curtains of the land of Midian tremble",
+"claim": "Habakkuk describes God coming from Teman and the Holy One from Mount Paran, his splendour covering the heavens, with pestilence before him; he stands and shakes the earth and nations, everlasting hills sink, and the tents of Cushan and Midian tremble.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "hearers of the prayer",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymnic theophany",
+"criterion": "third-person description in parallel cola with selah"
+},
+"setting": "Habakkuk's prayer",
+"links": [
+{
+"ref": "Deut.33.2",
+"type": "callback",
+"note": "shares the theophanic place-name מֵהַר פָּארָן",
+"to": [
+"Deut.33.2a"
+]
+}
+],
+"metaCandidate": "Locations of Teman, Paran, Cushan and Midian (southern Transjordan/Arabia)",
+"keyTerms": [
+{
+"lemma": "אֱלוֹהַ",
+"gloss": "God"
+},
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "Holy One"
+},
+{
+"lemma": "הוֹד",
+"gloss": "splendour"
+},
+{
+"lemma": "דֶּבֶר",
+"gloss": "pestilence"
+}
+]
+},
+{
+"id": "Hab.3.8a",
+"ref": "Hab.3.8",
+"end": "Hab.3.11",
+"heb": "הֲבִנְהָרִים חָרָה יְהוָה אִם בַּנְּהָרִים אַפֶּךָ אִם־בַּיָּם עֶבְרָתֶךָ כִּי תִרְכַּב עַל־סוּסֶיךָ מַרְכְּבֹתֶיךָ יְשׁוּעָה … שֶׁמֶשׁ יָרֵחַ עָמַד זְבֻלָה",
+"gloss": "Was it against the rivers that YHWH burned, or against the rivers your anger, or against the sea your fury, that you ride on your horses, your chariots of salvation? … Sun, moon stood in their lofty dwelling",
+"claim": "Habakkuk asks whether YHWH's anger was against rivers and sea when he rode his chariots of salvation, and describes his bared bow, the mountains writhing, the deep crying out, and sun and moon standing still at the light of his arrows.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymnic theophany",
+"criterion": "second-person rhetorical questions and descriptive cola"
+},
+"setting": "Habakkuk's prayer",
+"links": [
+{
+"ref": "Josh.10.13",
+"type": "callback",
+"note": "shares שֶׁמֶשׁ ... יָרֵחַ עָמָד (sun ... moon stood)",
+"to": [
+"Josh.10.12a"
+]
+}
+],
+"flag": {
+"reason": "שְׁבֻעוֹת מַטּוֹת אֹמֶר (3.9) is obscure; rendering uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נָהָר",
+"gloss": "river"
+},
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "שֶׁמֶשׁ",
+"gloss": "sun"
+}
+]
+},
+{
+"id": "Hab.3.12a",
+"ref": "Hab.3.12",
+"end": "Hab.3.15",
+"heb": "בְּזַעַם תִּצְעַד־אָרֶץ בְּאַף תָּדוּשׁ גּוֹיִם … יָצָאתָ לְיֵשַׁע עַמֶּךָ לְיֵשַׁע אֶת־מְשִׁיחֶךָ מָחַצְתָּ … דָּרַכְתָּ בַיָּם סוּסֶיךָ חֹמֶר מַיִם רַבִּים",
+"gloss": "In indignation you march through the earth; in anger you thresh nations … You went out for the salvation of your people, for the salvation of your anointed; you crushed the head from the house of the wicked … You trod the sea with your horses, the heap of many waters",
+"claim": "Habakkuk declares that YHWH strode through the earth and threshed the nations, went forth to save his people and his anointed, crushed the head of the house of the wicked, and trod the sea with his horses.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "hymnic theophany",
+"criterion": "second-person perfects of divine action in parallel cola"
+},
+"setting": "Habakkuk's prayer",
+"ambiguity": "The 'anointed' (מְשִׁיחֶךָ) is not named",
+"flag": {
+"reason": "פרזו (3.14) is a rare and uncertain word"
+},
+"keyTerms": [
+{
+"lemma": "יֵשַׁע",
+"gloss": "salvation"
+},
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+},
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+},
+{
+"lemma": "דָּשׁ",
+"gloss": "thresh"
+}
+]
+},
+{
+"id": "Hab.3.16a",
+"ref": "Hab.3.16",
+"end": "Hab.3.17",
+"heb": "שָׁמַעְתִּי וַתִּרְגַּז בִּטְנִי לְקוֹל … אֲשֶׁר אָנוּחַ לְיוֹם צָרָה לַעֲלוֹת … כִּי־תְאֵנָה לֹא־תִפְרָח וְאֵין יְבוּל בַּגְּפָנִים כִּחֵשׁ",
+"gloss": "I heard and my belly trembled … that I must wait quietly for the day of distress … Though the fig tree does not blossom and there is no fruit on the vines",
+"claim": "Habakkuk states that hearing made his body tremble, that he will wait quietly for the day of trouble to come on the people invading, and supposes the failure of fig, vine, olive, field, flock and herd.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "hearers of the prayer",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "prayer (confession of trust)",
+"criterion": "first-person perfects and concessive כִּי clause"
+},
+"setting": "Habakkuk's prayer",
+"keyTerms": [
+{
+"lemma": "רָגַז",
+"gloss": "tremble"
+},
+{
+"lemma": "נוּחַ",
+"gloss": "wait quietly"
+},
+{
+"lemma": "תְּאֵנָה",
+"gloss": "fig tree"
+},
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+}
+]
+},
+{
+"id": "Hab.3.18a",
+"ref": "Hab.3.18",
+"end": "Hab.3.19",
+"heb": "וַאֲנִי בַּיהוָה אֶעְלוֹזָה אָגִילָה בֵּאלֹהֵי יִשְׁעִי … יְהוִהּ אֲדֹנָי חֵילִי וַיָּשֶׂם רַגְלַי כָּאַיָּלוֹת וְעַל בָּמוֹתַי יַדְרִכֵנִי לַמְנַצֵּחַ בִּנְגִינוֹתָי",
+"gloss": "But I, in YHWH I will exult, I will rejoice in the God of my salvation. YHWH the Lord is my strength, and he makes my feet like the hinds', and on my high places he makes me tread. To the director, with my stringed instruments",
+"claim": "Habakkuk declares that he will rejoice in YHWH, the God of his salvation, who is his strength and makes him walk on the heights like a deer; a subscription assigns the prayer to the director with stringed instruments.",
+"speaker": {
+"type": "prophet",
+"name": "Habakkuk",
+"mediator": null
+},
+"addressee": "hearers of the prayer",
+"subject": [
+"god_nature",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "prayer (confession of trust) with musical subscription",
+"criterion": "first-person cohortatives; לַמְנַצֵּחַ subscription"
+},
+"setting": "close of Habakkuk's prayer",
+"links": [
+{
+"ref": "Ps.18.34",
+"type": "repetition",
+"note": "near-verbatim: מְשַׁוֶּה רַגְלַי כָּאַיָּלוֹת וְעַל בָּמֹתַי יַעֲמִידֵנִי",
+"to": [
+"Ps.18.32a"
+]
+},
+{
+"ref": "2Sam.22.34",
+"type": "repetition",
+"note": "shares רַגְלַי כָּאַיָּלוֹת וְעַל־בָּמוֹתַי",
+"to": [
+"2Sam.22.32a"
+]
+}
+],
+"ambiguity": "וַאֲנִי בַּיהוָה at 3.18 is the prophet's statement of trust, not a divine self-identification",
+"keyTerms": [
+{
+"lemma": "עָלַז",
+"gloss": "exult"
+},
+{
+"lemma": "יֶשַׁע",
+"gloss": "salvation"
+},
+{
+"lemma": "חַיִל",
+"gloss": "strength"
+},
+{
+"lemma": "נְגִינָה",
+"gloss": "stringed instrument"
+}
+]
+}
+]

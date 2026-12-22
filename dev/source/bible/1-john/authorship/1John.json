@@ -1,0 +1,812 @@
+{
+ "book": "1John",
+ "name": "1 John",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 John 1:1-4",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+1%3A1-4&version=NASB",
+   "states": "'What was from the beginning, what we have heard, what we have seen with our eyes, what we have looked at and touched with our hands, concerning the Word of Life ... These things we write, so that our joy may be made complete.'",
+   "bearing": "The writer speaks as (or for) a 'we' of eyewitnesses; no name is given."
+  },
+  {
+   "ref": "1 John 2:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+2%3A1&version=NASB",
+   "states": "'My little children, I am writing these things to you so that you may not sin.'",
+   "bearing": "Purpose; pastoral authority over 'children'."
+  },
+  {
+   "ref": "1 John 2:12-14",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+2%3A12-14&version=NASB",
+   "states": "Writes to 'little children', 'fathers', 'young men'.",
+   "bearing": "Addressees as a known community."
+  },
+  {
+   "ref": "1 John 2:18-19",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+2%3A18-19&version=NASB",
+   "states": "'Even now many antichrists have appeared ... They went out from us, but they were not really of us'.",
+   "bearing": "A departure from the community; the occasion."
+  },
+  {
+   "ref": "1 John 2:26",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+2%3A26&version=NASB",
+   "states": "'These things I have written to you concerning those who are trying to deceive you.'",
+   "bearing": "Purpose: against deceivers."
+  },
+  {
+   "ref": "1 John 4:1-3",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+4%3A1-3&version=NASB",
+   "states": "'Every spirit that confesses that Jesus Christ has come in the flesh is from God'.",
+   "bearing": "The doctrinal issue in dispute."
+  },
+  {
+   "ref": "1 John 5:13",
+   "link": "https://www.biblegateway.com/passage/?search=1+John+5%3A13&version=NASB",
+   "states": "'These things I have written to you who believe in the name of the Son of God, so that you may know that you have eternal life.'",
+   "bearing": "Explicit purpose clause."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "John 20:31",
+   "link": "https://www.biblegateway.com/passage/?search=John+20%3A31&version=NASB",
+   "states": "'These have been written so that you may believe that Jesus is the Christ, the Son of God; and that believing you may have life in His name.'",
+   "bearing": "Close parallel to 1 John 5:13; bears on common origin (inference)."
+  },
+  {
+   "ref": "John 1:1-14",
+   "link": "https://www.biblegateway.com/passage/?search=John+1%3A1-14&version=NASB",
+   "states": "The Word who was in the beginning ... became flesh, 'and we saw His glory'.",
+   "bearing": "Parallel to 1 John 1:1-4."
+  },
+  {
+   "ref": "2 John 7",
+   "link": "https://www.biblegateway.com/passage/?search=2+John+7&version=NASB",
+   "states": "'Many deceivers have gone out into the world, those who do not acknowledge Jesus Christ as coming in the flesh.'",
+   "bearing": "Parallel to 1 John 4:2-3; same circle (inference)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Papias, reported by Eusebius EH 3.39",
+   "tier": 4,
+   "date": "Papias early 2nd century; reported c. 311-325",
+   "states": "Papias inquired what 'Aristion and the presbyter John, the disciples of the Lord, say'; Eusebius infers two Johns, noting 'two tombs in Ephesus, each of which ... is called John's'; Papias 'uses testimonies from the first Epistle of John'.",
+   "direct_or_inference": "Direct (Papias' words as quoted); Eusebius' two-John inference",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.24",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "John's Gospel and 'the former of his epistles' are accepted without dispute; 'the other two are disputed'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.25",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "1 John among the acknowledged writings; 2 and 3 John among the disputed, 'whether they belong to the evangelist or to another person of the same name'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, quoted in Eusebius EH 6.25",
+   "tier": 4,
+   "date": "first half of 3rd century",
+   "states": "John 'has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine'.",
+   "direct_or_inference": "Direct",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment",
+   "tier": 4,
+   "date": "commonly dated c. AD 170; debated",
+   "states": "Quotes 'What we have seen with our eyes and heard with our ears and our hands have handled' (cf. 1 John 1:1) in its discussion of John; later counts 'the epistle of Jude and two of the above-mentioned (or, bearing the name of) John'.",
+   "direct_or_inference": "Direct; which two Johannine letters are meant is not stated",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Dionysius of Alexandria, quoted in Eusebius EH 7.25",
+   "tier": 4,
+   "date": "mid-3rd century",
+   "states": "The Gospel and Epistle (1 John) 'agree with each other and begin in the same manner', are unnamed, and share vocabulary; the Apocalypse does not.",
+   "direct_or_inference": "Direct (stylistic judgment)",
+   "link": "https://www.newadvent.org/fathers/250107.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 9",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "John wrote one epistle; the other two (2 and 3 John) are said to be the work of John the presbyter, whose tomb is still shown at Ephesus.",
+   "direct_or_inference": "Direct (report of opinion)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched",
+   "note": "Opened 2026-12-11: confirms that John wrote one epistle, widely esteemed, and that two shorter epistles are ascribed by some to John the presbyter; the clause on the presbyter's tomb at Ephesus was not confirmed in the summary of the fetched page."
+  },
+  {
+   "witness": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7",
+   "tier": 4,
+   "date": "Irenaeus c. AD 180; Eusebius c. 311-325",
+   "states": "Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'.",
+   "direct_or_inference": "Direct (Eusebius' report of Irenaeus' use)",
+   "link": "https://newadvent.org/fathers/250105.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Polycarp, To the Philippians 7.1",
+   "tier": 4,
+   "date": "first half of 2nd century",
+   "states": "Close parallel to 1 John 4:2-3 (Polycarp 7.1: 'For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist'); allusion, letter not named",
+   "direct_or_inference": "Inference (verbal parallel; 1 John not named)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.16.5 and 3.16.8",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus quotes the letter as John's: John, the Lord's disciple, 'has thus testified to us in his Epistle' (3.16.5); the letter is not numbered.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103316.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 2.15.66",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Clement cites 'the larger epistle' of John, implying more than one [reported by auditor, to be verified]",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://logoslibrary.org/clement/stromata/215.html",
+   "verified": "fetched; Wilson translation (ANF) of Stromata 2.15",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Written by a leader of the Johannine circle (not necessarily the evangelist or the apostle), after the Gospel, around AD 100, occasioned by a schism",
+   "holders": "R. E. Brown, The Epistles of John (Anchor Bible 30, 1982)",
+   "basis": "Shared language with the Gospel; the 'we' of tradition-bearers; secession described in 2:19; Christological dispute (4:2-3).",
+   "tier": 6,
+   "link": "https://yalebooks.yale.edu/book/9780300140279/epistles-john",
+   "verified": "fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism"
+  },
+  {
+   "position": "Written by John the apostle at Ephesus late in the first century",
+   "holders": "Traditional and conservative positions; the linked survey (opened) notes that the letters are anonymous, linked to John son of Zebedee since Irenaeus, the congregations 'usually placed in Ephesus or its surroundings', and most scholars dating them AD 85-100",
+   "basis": "Eyewitness 'we' (1:1-3); Irenaeus' and later tradition of John at Ephesus (cf. EH 3.23).",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Johannine_epistles",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "The letter is anonymous; its attribution to John rests on tradition and on its affinity with the Gospel (Dionysius in EH 7.25). Whether the John in question is the apostle or the 'presbyter John' of Papias (EH 3.39) is a question raised by Eusebius himself and unresolved.",
+  "The eyewitness 'we' of 1:1-3 is read by some as the author's personal testimony and by others as the voice of a community of tradition-bearers (Brown)."
+ ],
+ "author": {
+  "summary": "Anonymous. Tradition: John (Papias' use; EH 3.24-25 acknowledged; Origen). Apostle vs another John of the same circle unresolved.",
+  "detail": "The letter names no author but speaks for eyewitnesses of 'the Word of Life' (1:1-4). Its language closely matches the Gospel of John (Dionysius, EH 7.25). Papias used it (EH 3.39); Origen and Eusebius count it John's acknowledged epistle (EH 6.25; 3.24; 3.25). Papias distinguishes, as Eusebius reads him, the apostle John from 'the presbyter John' (EH 3.39). Brown attributes it to a leader of the Johannine circle; traditional scholarship to the apostle. Finding: anonymous; Johannine attribution early and undisputed in antiquity; identity of the John not established."
+ },
+ "composition_date": {
+  "summary": "Not established. Used by Papias (early 2nd century). Brown: c. AD 100. Traditional: late first century.",
+  "detail": "No datable event is mentioned. Papias' use (EH 3.39) provides a terminus in the early second century. Brown dates it about AD 100, after the Gospel; the traditional position places it late in the first century at Ephesus. No ancient source examined (scripture, material evidence, first-century writers, early Christian writers, early versions and Jewish tradition) states the date."
+ },
+ "original_audience": {
+  "summary": "A community of believers known to the writer ('my little children'), from which some had seceded (2:19). Location not stated.",
+  "detail": "The addressees 'believe in the name of the Son of God' (5:13), are addressed as children, fathers and young men (2:12-14), and have been troubled by those who 'went out from us' (2:19) and deny that Jesus Christ has come in the flesh (4:2-3). No place is named; Ephesus and the churches of Asia are proposed by tradition.",
+  "basis": "direct: 1 John 2:12-14, 2:19, 2:26, 4:1-3, 5:13; inference: location"
+ },
+ "purpose_then": {
+  "summary": "'So that you may know that you have eternal life' (5:13); 'so that you may not sin' (2:1); against those trying to deceive (2:26); 'so that our joy may be made complete' (1:4).",
+  "detail": "The letter states its purposes: fellowship and complete joy (1:3-4), that the readers not sin (2:1), protection against deceivers (2:26), and assurance of eternal life for those who believe (5:13). It gives tests of true confession (4:1-3), love (3:11-18; 4:7-21) and obedience (2:3-6)."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited elsewhere in the canon. Its purpose clause (5:13) mirrors John 20:31; it is linked to 2 John (2 John 7 // 1 John 4:2-3).",
+  "detail": "The canon gives no explicit indication beyond the parallels: 1 John 5:13 restates the Gospel's purpose (John 20:31) in terms of assurance; 1:1-4 echoes John 1:1-14; 2 John 7 repeats its Christological test. Witnesses position it as acknowledged (EH 3.24-25)."
+ },
+ "certainty": [
+  {
+   "claim": "The letter is anonymous",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Same circle as the Gospel of John",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Inference (style); Dionysius",
+   "confidence": "High"
+  },
+  {
+   "claim": "Author is John the apostle",
+   "tiers": "early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Tradition",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Used by Papias",
+   "tiers": "early Christian writers to c. AD 300",
+   "direct_or_inference": "Direct (Eusebius' report)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Date",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Polycarp, Philippians 7.1, and its relation to 1 John 4:2-3: entered on the auditor's report, to be verified.",
+  "Irenaeus' direct citations of the Johannine letters (Against Heresies 3.16.5, 3.16.8): entered on the auditor's report, to be verified (his use of 1 John is confirmed via EH 5.8.7).",
+  "Whether the Muratorian Fragment's 'two' epistles of John are 1-2 John or 2-3 John.",
+  "Identity and relation of the apostle John and 'the presbyter John' (EH 3.39).",
+  "Verify the auditor's report of Polycarp, To the Philippians 7.1: Close parallel to 1 John 4:2-3 ('everyone who does not confess that Jesus Christ has come in the flesh is antichrist'); allusion, letter not named",
+  "Verify the auditor's report of Irenaeus, Against Heresies 3.16.5 and 3.16.8: Irenaeus quotes the letter as John's",
+  "Verify the auditor's report of Clement of Alexandria, Stromata 2.15.66: Clement cites 'the larger epistle' of John, implying more than one"
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Not established. The letter narrates no datable events.",
+   "positions": []
+  },
+  "written": {
+   "from": null,
+   "to": 130,
+   "basis": "Not established. Lower bound open. Brown c. 100; the traditional position (late first century) is bounded above by Papias' use (EH 3.39, c. 110-130). No ancient source examined states the date.",
+   "positions": [
+    {
+     "label": "traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130",
+     "from": null,
+     "to": 130,
+     "tiers": "early Christian writers to c. AD 300; modern critical scholarship"
+    },
+    {
+     "label": "Brown: c. AD 100",
+     "from": 100,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": 130,
+   "basis": "Not established; same positions as composition (analyst's reckoning: receipt follows writing).",
+   "positions": [
+    {
+     "label": "traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; first audience on receipt (analyst's reckoning)",
+     "from": null,
+     "to": 130,
+     "tiers": "early Christian writers to c. AD 300; modern critical scholarship"
+    },
+    {
+     "label": "Brown",
+     "from": 100,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 130,
+   "witness": "Papias (EH 3.39, c. 110-130) used testimonies from 'the former epistle of John'; Irenaeus took proofs from it (EH 5.8.7, c. 180)"
+  }
+ },
+ "books_json": {
+  "author": "Anonymous; John by early tradition (Papias' use; EH 3.24-25; Origen); which John not established",
+  "certainty": "Anonymous (High); Johannine circle (High); apostolic authorship Contested",
+  "basis": "1 John 1:1-4 (eyewitness 'we'), 2:19 (secession), 5:13 (purpose, cf. John 20:31). Papias used it (EH 3.39); acknowledged (EH 3.24-25; Origen EH 6.25); Dionysius: same style as the Gospel (EH 7.25). Brown: Johannine leader c. 100.",
+  "audience": "A community known to the writer ('little children'), troubled by those who 'went out from us' (2:19); location not stated.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papias, reported by Eusebius EH 3.39 (Papias early 2nd century; reported c. 311-325). Source type: early Christian writers to c. AD 300. Papias inquired what 'Aristion and the presbyter John, the disciples of the Lord, say'; Eusebius infers two Johns, noting 'two tombs in Ephesus, each of which ... is called John's'; Papias 'uses testimonies from the first Epistle of John'. Evidence: Direct (Papias' words as quoted); Eusebius' two-John inference.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.24 (c. AD 311-325). Source type: early Christian writers to c. AD 300. John's Gospel and 'the former of his epistles' are accepted without dispute; 'the other two are disputed'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 1 John among the acknowledged writings; 2 and 3 John among the disputed, 'whether they belong to the evangelist or to another person of the same name'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. John 'has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. Quotes 'What we have seen with our eyes and heard with our ears and our hands have handled' (cf. 1 John 1:1) in its discussion of John; later counts 'the epistle of Jude and two of the above-mentioned (or, bearing the name of) John'. Evidence: Direct; which two Johannine letters are meant is not stated.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dionysius of Alexandria, quoted in Eusebius EH 7.25 (mid-3rd century). Source type: early Christian writers to c. AD 300. The Gospel and Epistle (1 John) 'agree with each other and begin in the same manner', are unnamed, and share vocabulary; the Apocalypse does not. Evidence: Direct (stylistic judgment).",
+    "link": "https://www.newadvent.org/fathers/250107.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 9 (AD 392-393). Source type: early versions and Jewish tradition. John wrote one epistle; the other two (2 and 3 John) are said to be the work of John the presbyter, whose tomb is still shown at Ephesus. Evidence: Direct (report of opinion).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7 (Irenaeus c. AD 180; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'. Evidence: Direct (Eusebius' report of Irenaeus' use).",
+    "link": "https://newadvent.org/fathers/250105.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 7.1 (first half of 2nd century). Source type: early Christian writers to c. AD 300. Close parallel to 1 John 4:2-3 (Polycarp 7.1: 'For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist'); allusion, letter not named Evidence: Inference (verbal parallel; 1 John not named).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.16.5 and 3.16.8 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes the letter as John's: John, the Lord's disciple, 'has thus testified to us in his Epistle' (3.16.5); the letter is not numbered. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103316.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.15.66 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement cites 'the larger epistle' of John, implying more than one [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://logoslibrary.org/clement/stromata/215.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 2.15"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Written by a leader of the Johannine circle (not necessarily the evangelist or the apostle), after the Gospel, around AD 100, occasioned by a schism Held by: R. E. Brown, The Epistles of John (Anchor Bible 30, 1982). Basis: Shared language with the Gospel; the 'we' of tradition-bearers; secession described in 2:19; Christological dispute (4:2-3).",
+    "link": "https://yalebooks.yale.edu/book/9780300140279/epistles-john",
+    "verified": "fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Written by John the apostle at Ephesus late in the first century Held by: Traditional and conservative positions; the linked survey (opened) notes that the letters are anonymous, linked to John son of Zebedee since …. Basis: Eyewitness 'we' (1:1-3); Irenaeus' and later tradition of John at Ephesus (cf. EH 3.23).",
+    "link": "https://en.wikipedia.org/wiki/Johannine_epistles",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The letter is anonymous: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Same circle as the Gospel of John: confidence High; Inference (style); Dionysius; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author is John the apostle: confidence Contested; Tradition; supported by early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Used by Papias: confidence High; Direct (Eusebius' report); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events. Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open. Brown c. 100; the traditional position (late first century) is bounded above by Papias' use (EH 3.39, c. 110-130). No ancient source examined states the date. Positions: traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130 (by AD 130 (earlier limit not established); early Christian writers to c. AD 300; modern critical scholarship); Brown: c. AD 100 (c. AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; same positions as composition (analyst's reckoning: receipt follows writing). Positions: traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; first audience on receipt (analyst's reckoning) (by AD 130 (earlier limit not established); early Christian writers to c. AD 300; modern critical scholarship); Brown (c. AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 John 2:12-14, 2:19, 2:26, 4:1-3, 5:13; inference: location",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: by AD 130 (earlier limit not established). First received: by AD 130 (earlier limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Eusebius, Ecclesiastical History 3.39 (BKV, Fribourg)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book III (NPNF2 vol. 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book VI (New Advent)",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, tr. B. M. Metzger (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book VII (New Advent)",
+   "link": "https://www.newadvent.org/fathers/250107.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, De viris illustribus (New Advent)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "search"
+  },
+  {
+   "title": "R. E. Brown, The Epistles of John (Anchor Yale Bible 30)",
+   "link": "https://yalebooks.yale.edu/book/9780300140279/epistles-john",
+   "verified": "fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism"
+  },
+  {
+   "title": "Johannine epistles (Wikipedia survey)",
+   "link": "https://en.wikipedia.org/wiki/Johannine_epistles",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification",
+   "field": "witnesses (Jerome, De vir. ill. 9)",
+   "change": "verified search -> fetched, with a note on the unconfirmed clause",
+   "reason": "Opened 2026-12-11."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3b",
+   "field": "timeline.written/read.positions[0]",
+   "change": "None..None -> None..130",
+   "reason": "The open upper bound is closed by the earliest direct attestation recorded, labelled as such."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "timeline.written.to",
+   "change": "None -> 130 (via the traditional position)",
+   "reason": "Auditor finding; rule 3b."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[7]",
+   "change": "added witness: Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[8]",
+   "change": "added witness: Polycarp, To the Philippians 7.1",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[9]",
+   "change": "added witness: Irenaeus, Against Heresies 3.16.5 and 3.16.8",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[10]",
+   "change": "added witness: Clement of Alexandria, Stromata 2.15.66",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "prose (summaries, details, basis, conflicts, labels)",
+   "change": "1 bare tier-number phrases replaced by tier names",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "7 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..None -> None..130",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..None -> None..130",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[8]",
+   "change": "verified 'none' -> 'fetched'; direct_or_inference, note (removed), states corrected from the opened page",
+   "reason": "Polycarp, To the Philippians (ANF 1, New Advent) opened. 7.1: 'For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist.' Confirms the parallel to 1 John 4:2-3; caveat removed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103316.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 3.16, ANF 1, New Advent). 3.16.3: 'Paul, when writing to the Romans, has explained this very point'. 3.16.5: John, the Lord's disciple, 'has thus testified to us in his Epistle' (1 John quoted; not numbered). 3.16.8: 2 John 7-8 introduced as from 'His disciple, in his Epistle already mentioned', i.e. under the same 'Epistle' as 1 John. AH 1.16.3 was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "'search' -> \"fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism\"",
+   "reason": "Opened (Yale University Press page, R. E. Brown, The Epistles of John). The description refers to 'opposition figures' and to 'the community in which these works were formed' and says dating is discussed, but states no date (no 'c. AD 100'), does not place the letters after the Gospel, and does not mention a schism. The position attributed to Brown is not confirmed by the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6].verified",
+   "change": "'search' -> \"fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism\"",
+   "reason": "Opened (Yale University Press page, R. E. Brown, The Epistles of John). The description refers to 'opposition figures' and to 'the community in which these works were formed' and says dating is discussed, but states no date (no 'c. AD 100'), does not place the letters after the Gospel, and does not mention a schism. The position attributed to Brown is not confirmed by the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Johannine epistles'). The letters are anonymous; since Irenaeus linked to John son of Zebedee; Eusebius held only the First Epistle to be the apostle's and the other two John the Elder's; most scholars date them AD 85-100 ('usually dated to 95-100'); congregations 'usually placed in Ephesus or its surroundings'. The page does not cite Jerome for the presbyter view; holders corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Johannine epistles'). The letters are anonymous; since Irenaeus linked to John son of Zebedee; Eusebius held only the First Epistle to be the apostle's and the other two John the Elder's; most scholars date them AD 85-100 ('usually dated to 95-100'); congregations 'usually placed in Ephesus or its surroundings'. The page does not cite Jerome for the presbyter view; holders corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://logoslibrary.org/clement/stromata/215.html\"",
+   "reason": "Stromata 2.15 reads \"John, too, manifestly teaches the differences of sins, in his larger Epistle\", and then cites 1 John 5:16-17, which confirms the entry."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"fetched; Wilson translation (ANF) of Stromata 2.15\"",
+   "reason": "Stromata 2.15 reads \"John, too, manifestly teaches the differences of sins, in his larger Epistle\", and then cites 1 John 5:16-17, which confirms the entry."
+  }
+ ],
+ "display": {
+  "author": "Anonymous. Tradition: John (Papias' use; EH 3.24-25 acknowledged; Origen). Apostle vs another John of the same circle unresolved.",
+  "audience": "A community of believers known to the writer ('my little children'), from which some had seceded (2:19). Location not stated.",
+  "purpose": "'So that you may know that you have eternal life' (5:13); 'so that you may not sin' (2:1); against those trying to deceive (2:26); 'so that our joy may be made complete' (1:4).",
+  "function": "Not cited elsewhere in the canon. Its purpose clause (5:13) mirrors John 20:31; it is linked to 2 John (2 John 7 // 1 John 4:2-3).",
+  "dates": "Events: not established. Written: by AD 130 (earlier limit not established). First received: by AD 130 (earlier limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papias, reported by Eusebius EH 3.39 (Papias early 2nd century; reported c. 311-325). Source type: early Christian writers to c. AD 300. Papias inquired what 'Aristion and the presbyter John, the disciples of the Lord, say'; Eusebius infers two Johns, noting 'two tombs in Ephesus, each of which ... is called John's'; Papias 'uses testimonies from the first Epistle of John'. Evidence: Direct (Papias' words as quoted); Eusebius' two-John inference.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.24 (c. AD 311-325). Source type: early Christian writers to c. AD 300. John's Gospel and 'the former of his epistles' are accepted without dispute; 'the other two are disputed'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 1 John among the acknowledged writings; 2 and 3 John among the disputed, 'whether they belong to the evangelist or to another person of the same name'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. John 'has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. Quotes 'What we have seen with our eyes and heard with our ears and our hands have handled' (cf. 1 John 1:1) in its discussion of John; later counts 'the epistle of Jude and two of the above-mentioned (or, bearing the name of) John'. Evidence: Direct; which two Johannine letters are meant is not stated.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Dionysius of Alexandria, quoted in Eusebius EH 7.25 (mid-3rd century). Source type: early Christian writers to c. AD 300. The Gospel and Epistle (1 John) 'agree with each other and begin in the same manner', are unnamed, and share vocabulary; the Apocalypse does not. Evidence: Direct (stylistic judgment).",
+    "link": "https://www.newadvent.org/fathers/250107.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 9 (AD 392-393). Source type: early versions and Jewish tradition. John wrote one epistle; the other two (2 and 3 John) are said to be the work of John the presbyter, whose tomb is still shown at Ephesus. Evidence: Direct (report of opinion).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7 (Irenaeus c. AD 180; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'. Evidence: Direct (Eusebius' report of Irenaeus' use).",
+    "link": "https://newadvent.org/fathers/250105.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 7.1 (first half of 2nd century). Source type: early Christian writers to c. AD 300. Close parallel to 1 John 4:2-3 (Polycarp 7.1: 'For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist'); allusion, letter not named Evidence: Inference (verbal parallel; 1 John not named).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.16.5 and 3.16.8 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes the letter as John's: John, the Lord's disciple, 'has thus testified to us in his Epistle' (3.16.5); the letter is not numbered. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103316.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 2.15.66 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement cites 'the larger epistle' of John, implying more than one [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://logoslibrary.org/clement/stromata/215.html",
+    "verified": "fetched; Wilson translation (ANF) of Stromata 2.15"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Written by a leader of the Johannine circle (not necessarily the evangelist or the apostle), after the Gospel, around AD 100, occasioned by a schism Held by: R. E. Brown, The Epistles of John (Anchor Bible 30, 1982). Basis: Shared language with the Gospel; the 'we' of tradition-bearers; secession described in 2:19; Christological dispute (4:2-3).",
+    "link": "https://yalebooks.yale.edu/book/9780300140279/epistles-john",
+    "verified": "fetched; publisher's page for R. E. Brown, The Epistles of John: confirms the book; it gives no date, does not say the letters follow the Gospel, and does not name a schism"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Written by John the apostle at Ephesus late in the first century Held by: Traditional and conservative positions; the linked survey (opened) notes that the letters are anonymous, linked to John son of Zebedee since …. Basis: Eyewitness 'we' (1:1-3); Irenaeus' and later tradition of John at Ephesus (cf. EH 3.23).",
+    "link": "https://en.wikipedia.org/wiki/Johannine_epistles",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The letter is anonymous: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Same circle as the Gospel of John: confidence High; Inference (style); Dionysius; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Author is John the apostle: confidence Contested; Tradition; supported by early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Used by Papias: confidence High; Direct (Eusebius' report); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events. Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open. Brown c. 100; the traditional position (late first century) is bounded above by Papias' use (EH 3.39, c. 110-130). No ancient source examined states the date. Positions: traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130 (by AD 130 (earlier limit not established); early Christian writers to c. AD 300; modern critical scholarship); Brown: c. AD 100 (c. AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; same positions as composition (analyst's reckoning: receipt follows writing). Positions: traditional (John at Ephesus, late first century; Eusebius, Jerome; scholarship[1]): no year given; lower bound open; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; first audience on receipt (analyst's reckoning) (by AD 130 (earlier limit not established); early Christian writers to c. AD 300; modern critical scholarship); Brown (c. AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 John 2:12-14, 2:19, 2:26, 4:1-3, 5:13; inference: location",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

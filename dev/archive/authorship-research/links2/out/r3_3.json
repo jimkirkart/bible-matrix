@@ -1,0 +1,330 @@
+[
+ {
+  "id": "Josh|scholarship|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Josh|scholarship|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Josh|scholarship|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Josh|scholarship|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Jub|witnesses|1",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+  "verified": "fetched; reference article (the existing mfopen link redirects to an unreadable JavaScript page)",
+  "correction": null,
+  "note": "The article states that 'approximately fifteen scrolls of Jubilees were found in five caves at Qumran' and dates the oldest by handwriting to about 100 BC; it does not mention 4Q216, whose content (Jub 1-2) is supported only by Monger's catalogue entry listing Jub 1:27 and 2:17 as texts treated, and Monger argues that there were likely not fourteen complete manuscripts."
+ },
+ {
+  "id": "Jub|witnesses|2",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+  "verified": "fetched; reference article",
+  "correction": {
+   "field": "date",
+   "new": "15th-16th centuries AD (four complete Ge'ez texts, per reference article); translation into Ge'ez before the 6th century",
+   "reason": "The article states there are 'four complete Ge'ez texts dating to the 15th and 16th centuries' and that no complete Hebrew, Greek or Latin version survives."
+  },
+  "note": "The reference article confirms that the Ethiopic is the only complete text and gives the date of the complete manuscripts; individual manuscripts are not identified on the page."
+ },
+ {
+  "id": "Jub|witnesses|3",
+  "outcome": "corrected",
+  "link": "https://palimpsest.stmarytx.edu/aboutjubpal.html",
+  "verified": "fetched; project page of the Jubilees Palimpsest Project (St Mary's University)",
+  "correction": {
+   "field": "date",
+   "new": "Latin palimpsest copied in the 5th century AD (Milan, Biblioteca Ambrosiana, Cod. C 73 inf.), erased and overwritten in the 8th century; Greek fragments not established",
+   "reason": "The page states the Latin Jubilees and Testament of Moses 'were copied in the fifth century' and the parchment was erased in the eighth century, probably at Bobbio; it says nothing about Greek fragments."
+  },
+  "note": "The page confirms and dates the Latin palimpsest; the Greek fragments remain unverified, and the reference article (Wikipedia) adds only that the Latin preserves about a quarter of the work."
+ },
+ {
+  "id": "Jub|witnesses|4",
+  "outcome": "verified",
+  "link": "https://romanletters.org/letters/jerome/78/",
+  "verified": "fetched; English translation with Latin text",
+  "correction": null,
+  "note": "At the eighteenth station (Ressa) Jerome cites 'the apocryphal book the Greeks call Leptē, that is, Little Genesis' (Latin 'a Graecis λεπτή, id est parua, Genesis appellatur'), and refers to it again at the twenty-fourth station; the page dates the letter c. AD 396, within the record's 'c. AD 400'."
+ },
+ {
+  "id": "Jub|witnesses|5",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/journals/church-history/article/from-jewish-apocrypha-to-christian-tradition-citations-of-jubilees-in-epiphaniuss-panarion/67C96456FC25D3BDD567406F31D758C0",
+  "verified": "fetched; journal abstract (Anne Kreps, Church History 87.2, 2018, 345-370)",
+  "correction": {
+   "field": "witness",
+   "new": "Epiphanius, Panarion (cites Jubilees repeatedly; the specific section 39.6 is reported but not confirmed)",
+   "reason": "Kreps's abstract states that Epiphanius 'frequently cites Jubilees in his Panarion'; the page does not name 39.6, and the Greek text at 39.6.4 could not be opened (robots refusal)."
+  },
+  "note": "The article confirms that the Panarion cites Jubilees, but no fetched page confirms the passage number 39.6."
+ },
+ {
+  "id": "Jub|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Jub|scholarship|1",
+  "outcome": "corrected",
+  "link": "https://orion-bibliography.huji.ac.il/node/68710",
+  "verified": "fetched; Orion bibliography catalogue entry with abstract (the existing mfopen PDF link redirects to a JavaScript-only archive page that could not be read)",
+  "correction": {
+   "field": "holders",
+   "new": "Matthew P. Monger, '4Q216 and the State of Jubilees at Qumran', Revue de Qumrân 26/4 (no. 104, 2014) 595-612",
+   "reason": "Orion lists the article as Revue de Qumran 104 (26/4), 2014, pp. 595-612; abstract: 'there were likely not 14 complete manuscripts of Jubilees at Qumran'."
+  },
+  "note": "The catalogue confirms the article and its argument that 4Q216 calls into question the count of complete Qumran copies and the textual stability between the Hebrew and Ethiopic forms; the existing link should be replaced, since it now redirects to an unreadable page."
+ },
+ {
+  "id": "Jude|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Jude|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Jude|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/judes-use-of-pseudepigraphical-sourcematerial-as-part-of-a-literary-strategy/85E9B52C94A9C733341389F0AEA8E1EF",
+  "verified": "fetched; publisher's page (first-page extract and references; full text paywalled)",
+  "correction": {
+   "field": "holders",
+   "new": "J. Daryl Charles, 'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies 37.1 (1991) 130-145",
+   "reason": "The publisher's page names J. Daryl Charles, NTS vol. 37, issue 1, January 1991, pp. 130-145."
+  },
+  "note": "The page confirms the article and its aim of analysing 'the writer's use of sources' and justifying 'his selection'; the full conclusion is behind the paywall."
+ },
+ {
+  "id": "Judg|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Judg|scholarship|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Mal|witnesses|1",
+  "outcome": "corrected",
+  "link": "https://hadran.org.il/daf/megillah-15/",
+  "verified": "fetched; Hadran daf page with English translation of the Gemara (the Sefaria candidate returned only navigation)",
+  "correction": {
+   "field": "states",
+   "new": "Megillah 15a: Rav Nahman says Malachi is Mordecai; Rabbi Yehoshua ben Korha says Malachi is Ezra; the Rabbis say Malachi was his real name.",
+   "reason": "The page reads: Rav Nahman, 'Malachi the prophet is in fact Mordecai'; Rabbi Yehoshua ben Korha, 'Malachi is in fact Ezra'; the Rabbis, 'Malachi was his real name'."
+  },
+  "note": "The page settles the open attribution in favour of the auditor's recollection, reversing the record's earlier assignment; the existing Wikipedia link should be replaced."
+ },
+ {
+  "id": "Mal|witnesses|2",
+  "outcome": "verified",
+  "link": "https://www.blueletterbible.org/lxx/mal/1/",
+  "verified": "fetched; Greek text of the LXX",
+  "correction": null,
+  "note": "The page gives Mal 1:1 LXX as 'λῆμμα λόγου κυρίου ἐπὶ τὸν Ισραηλ ἐν χειρὶ ἀγγέλου αὐτοῦ', confirming the rendering 'by the hand of his messenger'."
+ },
+ {
+  "id": "Mal|witnesses|3",
+  "outcome": "verified",
+  "link": "https://www.biblegateway.com/passage/?search=2+Esdras+1%3A40&version=NRSVUE",
+  "verified": "fetched; NRSVUE translation",
+  "correction": null,
+  "note": "The page reads 'and Malachi, who is also called the messenger of the Lord' at 2 Esdras 1:40, as the entry states."
+ },
+ {
+  "id": "Mal|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Mal|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Mark|scholarship|5",
+  "outcome": "corrected",
+  "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/mark-the-jerusalem-temple-and-jewish-sectarianism-why-geographical-proximity-matters-in-determining-the-provenance-of-mark/2873FFE77F01B996EEFFC4B6FE9968C3",
+  "verified": "fetched; publisher's abstract page",
+  "correction": {
+   "field": "position",
+   "new": "Provenance in the Syrian Decapolis, in close geographical proximity to Jerusalem, rather than Rome, because of Mark's sectarian tendencies and its negative evaluation of the Jerusalem temple and its priests. Holder: Timothy Wardle, NTS 62.1 (2016) 60-78.",
+   "reason": "The abstract argues that 'an area in the Syrian Decapolis is a much more likely place of origin for Mark's Gospel than that of Rome'; it does not say Judea or Galilee."
+  },
+  "note": "The page names the author (Timothy Wardle) and places the Gospel in the Syrian Decapolis, so the entry's 'near Judea/Galilee' and its unconfirmed author need correcting."
+ },
+ {
+  "id": "Mark|scholarship|10",
+  "outcome": "corrected",
+  "link": "https://library.biblicalarchaeology.org/sidebar/the-longer-ending-of-mark/",
+  "verified": "fetched; unsigned BAS Library sidebar",
+  "correction": {
+   "field": "holders",
+   "new": "The linked BAS sidebar states only that 'in some ancient manuscripts, Mark's gospel concludes after verse 16:8' and that 'a large number of ancient manuscripts contain a longer conclusion'; it does not summarize a majority judgment or a minority defence, so a text-critical source (e.g. a critical edition's apparatus or a commentary) is needed for the holders.",
+   "reason": "The page has no author or date and does not state that 16:9-20 is a later addition."
+  },
+  "note": "The page supports the existence of manuscripts ending at 16:8 but not the claimed majority text-critical judgment."
+ },
+ {
+  "id": "Matt|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Mic|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "Obad|witnesses|0",
+  "outcome": "verified",
+  "link": "https://hadran.org.il/daf/sanhedrin-39/",
+  "verified": "fetched; Hadran daf page with English translation of the Gemara",
+  "correction": null,
+  "note": "Sanhedrin 39b discusses Obadiah 'who was over the household' of Ahab (1 Kgs 18:3) as the prophet, and records Efrayim Miksha'a in the name of Rabbi Meir that 'Obadiah was an Edomite convert', the reason he prophesied concerning Edom."
+ },
+ {
+  "id": "Phlm|witnesses|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "PrAzar|witnesses|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "PrAzar|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ },
+ {
+  "id": "PrMan|witnesses|1",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+  "verified": "fetched; reference article",
+  "correction": null,
+  "note": "The article states that 'the fifth-century Codex Alexandrinus' includes the prayer 'among fourteen Odes appearing just after the Psalms', confirming the entry and its date."
+ },
+ {
+  "id": "PrMan|witnesses|2",
+  "outcome": "verified",
+  "link": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh",
+  "verified": "fetched; reference article; fragment number not confirmed",
+  "correction": null,
+  "note": "The article confirms that a different Hebrew work of the same title was found at Qumran but cites it as '4Q381:17', not fragment 33, and gives no date; the fragment number therefore needs a primary or catalogue source before it is relied on."
+ },
+ {
+  "id": "PrMan|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: shared fetch allowance for this round used on other items",
+  "correction": null,
+  "note": "Not checked in round 3; candidate notes from earlier rounds remain."
+ }
+]

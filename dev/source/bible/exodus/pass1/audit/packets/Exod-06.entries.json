@@ -1,0 +1,4476 @@
+[
+{
+"id": "Exod.33.15a",
+"ref": "Exod.33.15",
+"end": "Exod.33.16",
+"heb": "אִם־אֵין פָּנֶיךָ הֹלְכִים אַל־תַּעֲלֵנוּ מִזֶּה … הֲלוֹא בְּלֶכְתְּךָ עִמָּנוּ וְנִפְלֵינוּ אֲנִי וְעַמְּךָ מִכָּל־הָעָם אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה",
+"gloss": "If your face is not going, do not bring us up from here … Is it not in your going with us, and we shall be distinguished, I and your people, from every people on the face of the ground?",
+"claim": "Moses asks YHWH not to bring them up if His face does not go, arguing that it will be known that Moses and the people have found favor only by YHWH's going with them, so that they are distinguished from all peoples on earth.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue speech",
+"criterion": "direct speech; conditional + prohibitive + rhetorical question"
+},
+"setting": "the Tent of Meeting (by context)",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְנִפְלֵינוּ אֲנִי וְעַמְּךָ מִכָּל־הָעָם",
+"gloss": "and we shall be distinguished, I and your people, from all peoples",
+"class": "result",
+"who": "Moses (for Israel)"
+}
+],
+"priority": {
+"heb": "וְנִפְלֵינוּ אֲנִי וְעַמְּךָ מִכָּל־הָעָם אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה",
+"note": "Moses sets Israel apart from (מִן) all other peoples by YHWH's going with them.",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "חֵן",
+"gloss": "favor"
+},
+{
+"lemma": "פָּלָה",
+"gloss": "be distinct"
+}
+]
+},
+{
+"id": "Exod.33.17a",
+"ref": "Exod.33.17",
+"end": "Exod.33.17",
+"heb": "גַּם אֶת־הַדָּבָר הַזֶּה אֲשֶׁר דִּבַּרְתָּ אֶעֱשֶׂה כִּי־מָצָאתָ חֵן בְּעֵינַי וָאֵדָעֲךָ בְּשֵׁם",
+"gloss": "Also this thing which you have spoken I will do, because you have found favor in my eyes and I know you by name",
+"claim": "YHWH tells Moses He will do also this thing he has asked, because Moses has found favor in His eyes and He knows him by name.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; yiqtol + causal כִּי"
+},
+"setting": "the Tent of Meeting (by context)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־מָצָאתָ חֵן בְּעֵינַי",
+"gloss": "because you have found favor in my eyes",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.33.12",
+"type": "repetition",
+"note": "יְדַעְתִּיךָ בְשֵׁם … מָצָאתָ חֵן בְּעֵינָי",
+"to": [
+"Exod.33.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵן",
+"gloss": "favor"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Exod.33.18a",
+"ref": "Exod.33.18",
+"end": "Exod.33.19",
+"heb": "הַרְאֵנִי נָא אֶת־כְּבֹדֶךָ … אֲנִי אַעֲבִיר כָּל־טוּבִי עַל־פָּנֶיךָ וְקָרָאתִי בְשֵׁם יְהוָה לְפָנֶיךָ וְחַנֹּתִי אֶת־אֲשֶׁר אָחֹן וְרִחַמְתִּי אֶת־אֲשֶׁר אֲרַחֵם",
+"gloss": "Show me, please, your glory … I will make all my goodness pass before your face, and I will call out the name YHWH before you, and I will be gracious to whom I will be gracious and show compassion to whom I will show compassion",
+"claim": "Moses asks to be shown YHWH's glory; YHWH declares He will make all His goodness pass before Moses, proclaim the name YHWH before him, and be gracious and compassionate to whom He will.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech with emphatic אֲנִי + yiqtol and weqatal; idem-per-idem relative clauses"
+},
+"setting": "the Tent of Meeting (by context)",
+"links": [
+{
+"ref": "Exod.34.6",
+"type": "fulfillment",
+"note": "וַיַּעֲבֹר יְהוָה … וַיִּקְרָא; קָרָאתִי בְשֵׁם יְהוָה / וַיִּקְרָא בְשֵׁם יְהוָה (34.5)",
+"to": [
+"Exod.34.6a"
+]
+},
+{
+"ref": "Exod.3.14",
+"type": "formula",
+"note": "idem-per-idem relative construction אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+"to": [
+"Exod.3.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "טוּב",
+"gloss": "goodness"
+},
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "רִחַם",
+"gloss": "have compassion"
+}
+]
+},
+{
+"id": "Exod.33.20a",
+"ref": "Exod.33.20",
+"end": "Exod.33.20",
+"heb": "לֹא תוּכַל לִרְאֹת אֶת־פָּנָי כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי",
+"gloss": "You cannot see my face, for man shall not see me and live",
+"claim": "YHWH tells Moses he cannot see His face, because no human may see Him and live.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; negated yiqtol + causal כִּי"
+},
+"setting": "the Tent of Meeting (by context)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי",
+"gloss": "for man shall not see me and live",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.33.11",
+"type": "callback",
+"note": "פָּנִים אֶל־פָּנִים / פָּנָי",
+"to": [
+"Exod.33.11a"
+]
+},
+{
+"ref": "Gen.32.31",
+"type": "callback",
+"note": "רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי",
+"to": [
+"Gen.32.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Exod.33.21a",
+"ref": "Exod.33.21",
+"end": "Exod.33.23",
+"heb": "הִנֵּה מָקוֹם אִתִּי וְנִצַּבְתָּ עַל־הַצּוּר … וְשַׂמְתִּיךָ בְּנִקְרַת הַצּוּר וְשַׂכֹּתִי כַפִּי עָלֶיךָ … וְרָאִיתָ אֶת־אֲחֹרָי וּפָנַי לֹא יֵרָאוּ",
+"gloss": "Behold, a place by me, and you shall stand on the rock … and I will put you in the cleft of the rock and cover you with my palm … and you will see my back, but my face shall not be seen",
+"claim": "YHWH tells Moses there is a place by Him on the rock where, as His glory passes, He will put Moses in a cleft and cover him with His hand, then remove it so that Moses sees His back but not His face.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; הִנֵּה + weqatal sequence"
+},
+"setting": "the Tent of Meeting (by context), referring to a rock by YHWH",
+"links": [
+{
+"ref": "1Kgs.19.11",
+"type": "callback",
+"note": "עָבַר of YHWH before a prophet at Horeb: וְהִנֵּה יְהוָה עֹבֵר",
+"to": [
+"1Kgs.19.11a"
+]
+}
+],
+"flag": {
+"reason": "נִקְרַת הַצּוּר: rare noun (cleft); anthropomorphic terms כַפִּי / אֲחֹרָי rendered literally."
+},
+"keyTerms": [
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "נִקְרָה",
+"gloss": "cleft"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+}
+]
+},
+{
+"id": "Exod.34.1a",
+"ref": "Exod.34.1",
+"end": "Exod.34.3",
+"heb": "פְּסָל־לְךָ שְׁנֵי־לֻחֹת אֲבָנִים כָּרִאשֹׁנִים וְכָתַבְתִּי עַל־הַלֻּחֹת אֶת־הַדְּבָרִים אֲשֶׁר הָיוּ עַל־הַלֻּחֹת הָרִאשֹׁנִים אֲשֶׁר שִׁבַּרְתָּ",
+"gloss": "Carve for yourself two tablets of stone like the first, and I will write on the tablets the words that were on the first tablets, which you broke",
+"claim": "YHWH tells Moses to carve two stone tablets like the first and declares that He will write on them the words that were on the first tablets which Moses broke; Moses is to ascend Mount Sinai alone in the morning, with no man, flock or herd near the mountain.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "direct speech; imperative + weqatal (1st person) + prohibitions with אַל / לֹא"
+},
+"setting": "camp, instructions for Mount Sinai",
+"links": [
+{
+"ref": "Deut.10.1",
+"type": "repetition",
+"note": "פְּסָל־לְךָ שְׁנֵי־לוּחֹת אֲבָנִים כָּרִאשֹׁנִים",
+"to": [
+"Deut.10.1a"
+]
+},
+{
+"ref": "Exod.32.19",
+"type": "back_reference",
+"note": "אֲשֶׁר שִׁבַּרְתָּ / וַיְשַׁבֵּר אֹתָם",
+"to": [
+"Exod.32.19a"
+]
+},
+{
+"ref": "Exod.19.13",
+"type": "callback",
+"note": "restriction on approach to the mountain (אִם־בְּהֵמָה … לֹא יִחְיֶה)",
+"to": [
+"Exod.19.10a"
+]
+},
+{
+"ref": "Exod.34.28",
+"type": "callback",
+"note": "writing on the tablets",
+"to": [
+"Exod.34.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּסַל",
+"gloss": "carve"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+}
+]
+},
+{
+"id": "Exod.34.4a",
+"ref": "Exod.34.4",
+"end": "Exod.34.4",
+"heb": "וַיִּפְסֹל שְׁנֵי־לֻחֹת אֲבָנִים כָּרִאשֹׁנִים … וַיַּעַל אֶל־הַר סִינַי כַּאֲשֶׁר צִוָּה יְהוָה אֹתוֹ",
+"gloss": "And he carved two tablets of stone like the first … and went up to Mount Sinai as YHWH had commanded him",
+"claim": "The narrator states that Moses carved the two tablets, rose early and ascended Mount Sinai as YHWH commanded, carrying the tablets.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Exod.34.1",
+"type": "fulfillment",
+"note": "verbatim פְּסָל … / וַיִּפְסֹל שְׁנֵי־לֻחֹת אֲבָנִים כָּרִאשֹׁנִים",
+"to": [
+"Exod.34.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "שָׁכַם",
+"gloss": "rise early"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Exod.34.5a",
+"ref": "Exod.34.5",
+"end": "Exod.34.5",
+"heb": "וַיֵּרֶד יְהוָה בֶּעָנָן וַיִּתְיַצֵּב עִמּוֹ שָׁם וַיִּקְרָא בְשֵׁם יְהוָה",
+"gloss": "And YHWH descended in the cloud and stood with him there and called on/proclaimed the name YHWH",
+"claim": "The narrator states that YHWH descended in the cloud, stood with Moses there, and proclaimed (or Moses called upon) the name YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.33.19",
+"type": "fulfillment",
+"note": "וְקָרָאתִי בְשֵׁם יְהוָה / וַיִּקְרָא בְשֵׁם יְהוָה",
+"to": [
+"Exod.33.18a"
+]
+}
+],
+"flag": {
+"reason": "Subject of וַיִּקְרָא is ambiguous (YHWH or Moses); 33.19 favors YHWH."
+},
+"keyTerms": [
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "קָרָא",
+"gloss": "proclaim"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Exod.34.6a",
+"ref": "Exod.34.6",
+"end": "Exod.34.7",
+"heb": "יְהוָה יְהוָה אֵל רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת נֹצֵר חֶסֶד לָאֲלָפִים נֹשֵׂא עָוֺן … וְנַקֵּה לֹא יְנַקֶּה פֹּקֵד עֲוֺן אָבוֹת עַל־בָּנִים",
+"gloss": "YHWH, YHWH, God compassionate and gracious, long of anger and great of kindness and truth, keeping kindness for thousands, bearing iniquity, transgression and sin, but clearing he will not clear, visiting the iniquity of fathers upon sons and sons' sons, upon thirds and fourths",
+"claim": "YHWH, passing before Moses, proclaims His own name and nature: compassionate, gracious, slow to anger, abundant in kindness and truth, keeping kindness to thousands, bearing iniquity, transgression and sin, yet not leaving unpunished, visiting fathers' iniquity on children to the third and fourth generation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (proclaimed before him)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "proclamation / divine self-description",
+"criterion": "series of nominal epithets and participles following the doubled name; introduced by וַיִּקְרָא"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.20.5",
+"type": "repetition",
+"note": "פֹּקֵד עֲוֺן אָבֹת עַל־בָּנִים עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים; עֹשֶׂה חֶסֶד לַאֲלָפִים",
+"to": [
+"Exod.20.5a"
+]
+},
+{
+"ref": "Num.14.18",
+"type": "quotation",
+"note": "Moses quotes יְהוָה אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד נֹשֵׂא עָוֺן … וְנַקֵּה לֹא יְנַקֶּה",
+"to": [
+"Num.14.17a"
+]
+},
+{
+"ref": "Ps.86.15",
+"type": "repetition",
+"note": "אֵל־רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת",
+"to": [
+"Ps.86.14a"
+]
+},
+{
+"ref": "Joel.2.13",
+"type": "repetition",
+"note": "חַנּוּן וְרַחוּם הוּא אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד",
+"to": [
+"Joel.2.12a"
+]
+},
+{
+"ref": "Jonah.4.2",
+"type": "repetition",
+"note": "אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד",
+"to": [
+"Jonah.4.1a"
+]
+},
+{
+"ref": "Exod.33.19",
+"type": "fulfillment",
+"note": "announced passing and proclamation of the name",
+"to": [
+"Exod.33.18a"
+]
+}
+],
+"flag": {
+"reason": "Whether the first יְהוָה is subject of וַיִּקְרָא or part of the proclamation is syntactically open; the speaker of the proclamation is taken as YHWH."
+},
+"keyTerms": [
+{
+"lemma": "רַחוּם",
+"gloss": "compassionate"
+},
+{
+"lemma": "חַנּוּן",
+"gloss": "gracious"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+}
+]
+},
+{
+"id": "Exod.34.8a",
+"ref": "Exod.34.8",
+"end": "Exod.34.9",
+"heb": "אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ אֲדֹנָי יֵלֶךְ־נָא אֲדֹנָי בְּקִרְבֵּנוּ כִּי עַם־קְשֵׁה־עֹרֶף הוּא וְסָלַחְתָּ לַעֲוֺנֵנוּ וּלְחַטָּאתֵנוּ וּנְחַלְתָּנוּ",
+"gloss": "If, please, I have found favor in your eyes, my Lord, let my Lord go, please, in our midst, for it is a stiff-necked people; and pardon our iniquity and our sin and take us as your inheritance",
+"claim": "The narrator states Moses hurried, bowed and worshipped; Moses asks the Lord to go in their midst since (or although) the people is stiff-necked, to pardon their iniquity and sin, and to take them as an inheritance.",
+"speaker": {
+"type": "human",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "intercessory speech",
+"criterion": "wayyiqtol (bowing) then direct speech: conditional + jussive + weqatal requests"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי עַם־קְשֵׁה־עֹרֶף הוּא",
+"gloss": "for it is a stiff-necked people",
+"class": "causal",
+"who": "Moses"
+}
+],
+"links": [
+{
+"ref": "Exod.33.3",
+"type": "callback",
+"note": "reverses לֹא אֶעֱלֶה בְּקִרְבְּךָ כִּי עַם־קְשֵׁה־עֹרֶף אַתָּה",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"flag": {
+"reason": "כִּי may be causal ('because') or concessive ('although'); the clause reuses 33.3's reason in reverse."
+},
+"keyTerms": [
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+},
+{
+"lemma": "חֵן",
+"gloss": "favor"
+},
+{
+"lemma": "סָלַח",
+"gloss": "forgive"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Exod.34.10a",
+"ref": "Exod.34.10",
+"end": "Exod.34.10",
+"heb": "הִנֵּה אָנֹכִי כֹּרֵת בְּרִית נֶגֶד כָּל־עַמְּךָ אֶעֱשֶׂה נִפְלָאֹת אֲשֶׁר לֹא־נִבְרְאוּ בְכָל־הָאָרֶץ … וְרָאָה כָל־הָעָם … אֶת־מַעֲשֵׂה יְהוָה כִּי־נוֹרָא הוּא",
+"gloss": "Behold, I am cutting a covenant: before all your people I will do wonders which have not been created in all the earth and in all the nations, and all the people … will see the work of YHWH, for it is fearful, which I am doing with you",
+"claim": "YHWH declares that He is making a covenant and will do before all Moses' people wonders not created in any land or nation, so that the people will see YHWH's work, which is fearful.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "covenant declaration",
+"criterion": "direct speech; הִנֵּה אָנֹכִי + participle (covenant formula) + yiqtol + weqatal result"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְרָאָה כָל־הָעָם … אֶת־מַעֲשֵׂה יְהוָה",
+"gloss": "and all the people will see the work of YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "נִפְלָאֹת אֲשֶׁר לֹא־נִבְרְאוּ בְכָל־הָאָרֶץ וּבְכָל־הַגּוֹיִם",
+"note": "The wonders are set above anything done in any land or nation (unprecedented).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.34.27",
+"type": "repetition",
+"note": "כָּרַתִּי אִתְּךָ בְּרִית",
+"to": [
+"Exod.34.27a"
+]
+},
+{
+"ref": "Exod.15.11",
+"type": "callback",
+"note": "נוֹרָא … עֹשֵׂה פֶלֶא",
+"to": [
+"Exod.15.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "נוֹרָא",
+"gloss": "awesome"
+}
+]
+},
+{
+"id": "Exod.34.11a",
+"ref": "Exod.34.11",
+"end": "Exod.34.11",
+"heb": "שְׁמָר־לְךָ אֵת אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם הִנְנִי גֹרֵשׁ מִפָּנֶיךָ אֶת־הָאֱמֹרִי וְהַכְּנַעֲנִי …",
+"gloss": "Keep for yourself what I command you today; behold I am driving out before you the Amorite and the Canaanite and the Hittite and the Perizzite and the Hivite and the Jebusite",
+"claim": "YHWH commands Moses (Israel) to keep what He commands today and declares that He is driving out the Amorite, Canaanite, Hittite, Perizzite, Hivite and Jebusite.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses / Israel (2ms)",
+"subject": [
+"law",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "apodictic command with promise",
+"criterion": "imperative + הִנְנִי + participle"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.33.2",
+"type": "repetition",
+"note": "list of six peoples with גרשׁ",
+"to": [
+"Exod.33.1a"
+]
+},
+{
+"ref": "Exod.23.23",
+"type": "formula",
+"note": "list of peoples",
+"to": [
+"Exod.23.22a"
+]
+}
+],
+"metaCandidate": "Names of Levantine peoples in ancient Near Eastern sources",
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.34.12a",
+"ref": "Exod.34.12",
+"end": "Exod.34.13",
+"heb": "הִשָּׁמֶר לְךָ פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ … פֶּן־יִהְיֶה לְמוֹקֵשׁ בְּקִרְבֶּךָ כִּי אֶת־מִזְבְּחֹתָם תִּתֹּצוּן וְאֶת־מַצֵּבֹתָם תְּשַׁבֵּרוּן וְאֶת־אֲשֵׁרָיו תִּכְרֹתוּן",
+"gloss": "Guard yourself lest you cut a covenant with the inhabitant of the land … lest it become a snare in your midst; but their altars you shall tear down, their pillars you shall break and his asherim you shall cut down",
+"claim": "YHWH commands Israel not to make a covenant with the inhabitants of the land, lest it become a snare among them, but to tear down their altars, break their pillars and cut down their asherim.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms/2mp)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic prohibition and command",
+"criterion": "הִשָּׁמֶר לְךָ פֶּן + yiqtol; כִּי + object-fronted yiqtol commands"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יִהְיֶה לְמוֹקֵשׁ בְּקִרְבֶּךָ",
+"gloss": "lest it become a snare in your midst",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.23.32",
+"type": "repetition",
+"note": "לֹא־תִכְרֹת לָהֶם … בְּרִית",
+"to": [
+"Exod.23.32a"
+]
+},
+{
+"ref": "Exod.23.33",
+"type": "repetition",
+"note": "כִּי־יִהְיֶה לְךָ לְמוֹקֵשׁ",
+"to": [
+"Exod.23.32a"
+]
+},
+{
+"ref": "Deut.7.5",
+"type": "repetition",
+"note": "מִזְבְּחֹתֵיהֶם תִּתֹּצוּ וּמַצֵּבֹתָם תְּשַׁבֵּרוּ וַאֲשֵׁירֵהֶם תְּגַדֵּעוּן",
+"to": [
+"Deut.7.5a"
+]
+}
+],
+"metaCandidate": "Archaeology of standing stones (masseboth) and cult installations in the southern Levant; Asherah in inscriptions (e.g., Kuntillet Ajrud, Khirbet el-Qom)",
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "complicates",
+"note": "The Kuntillet 'Ajrud inscriptions (and Khirbet el-Qom) bless by 'YHWH and his asherah', showing that an asherah was associated with Yahwistic worship in the 8th century BCE. This complicates any assumption that asherim belonged only to the land's prior inhabitants; whether 'asherah' refers to a goddess or a cult object is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+},
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+}
+]
+},
+{
+"id": "Exod.34.14a",
+"ref": "Exod.34.14",
+"end": "Exod.34.14",
+"heb": "כִּי לֹא תִשְׁתַּחֲוֶה לְאֵל אַחֵר כִּי יְהוָה קַנָּא שְׁמוֹ אֵל קַנָּא הוּא",
+"gloss": "For you shall not bow down to another god, for YHWH, Jealous is his name; a jealous God is he",
+"claim": "YHWH prohibits bowing to another god and gives as reason that His name is Jealous and He is a jealous God.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic prohibition with motive clause",
+"criterion": "לֹא + yiqtol with causal כִּי clause"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי יְהוָה קַנָּא שְׁמוֹ",
+"gloss": "for YHWH, Jealous is his name",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.20.5",
+"type": "repetition",
+"note": "לֹא־תִשְׁתַּחֲוֶה לָהֶם … כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא",
+"to": [
+"Exod.20.5a"
+]
+},
+{
+"ref": "Deut.4.24",
+"type": "repetition",
+"note": "אֵל קַנָּא",
+"to": [
+"Deut.4.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+},
+{
+"lemma": "קַנָּא",
+"gloss": "jealous"
+}
+]
+},
+{
+"id": "Exod.34.15a",
+"ref": "Exod.34.15",
+"end": "Exod.34.16",
+"heb": "פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ וְזָנוּ אַחֲרֵי אֱלֹהֵיהֶם … וְלָקַחְתָּ מִבְּנֹתָיו לְבָנֶיךָ … וְהִזְנוּ אֶת־בָּנֶיךָ אַחֲרֵי אֱלֹהֵיהֶן",
+"gloss": "Lest you cut a covenant with the inhabitant of the land, and they whore after their gods and sacrifice to their gods and he call to you and you eat of his sacrifice, and you take of his daughters for your sons, and his daughters whore after their gods and make your sons whore after their gods",
+"claim": "YHWH warns against covenant with the land's inhabitants, stating the sequence that would follow: invitation to their sacrifices, eating of them, intermarriage, and their daughters leading Israel's sons to whore after their gods.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "apodictic warning",
+"criterion": "פֶּן + yiqtol followed by weqatal consequence chain"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ",
+"gloss": "lest you cut a covenant with the inhabitant of the land",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.7.3",
+"type": "repetition",
+"note": "intermarriage prohibition בִּתְּךָ … וּבִתּוֹ לֹא־תִקַּח לִבְנֶךָ",
+"to": [
+"Deut.7.3a"
+]
+},
+{
+"ref": "Num.25.2",
+"type": "fulfillment",
+"note": "וַתִּקְרֶאןָ לָעָם לְזִבְחֵי אֱלֹהֵיהֶן וַיֹּאכַל הָעָם (call, eat sacrifices)",
+"to": [
+"Num.25.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "זָנָה",
+"gloss": "prostitute"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+}
+]
+},
+{
+"id": "Exod.34.17a",
+"ref": "Exod.34.17",
+"end": "Exod.34.17",
+"heb": "אֱלֹהֵי מַסֵּכָה לֹא תַעֲשֶׂה־לָּךְ",
+"gloss": "Gods of molten metal you shall not make for yourself",
+"claim": "YHWH prohibits making molten gods.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "לֹא + yiqtol, object fronted"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.32.4",
+"type": "callback",
+"note": "עֵגֶל מַסֵּכָה",
+"to": [
+"Exod.32.4a"
+]
+},
+{
+"ref": "Lev.19.4",
+"type": "repetition",
+"note": "וֵאלֹהֵי מַסֵּכָה לֹא תַעֲשׂוּ לָכֶם",
+"to": [
+"Lev.19.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַסֵּכָה",
+"gloss": "molten image"
+}
+]
+},
+{
+"id": "Exod.34.18a",
+"ref": "Exod.34.18",
+"end": "Exod.34.18",
+"heb": "אֶת־חַג הַמַּצּוֹת תִּשְׁמֹר שִׁבְעַת יָמִים תֹּאכַל מַצּוֹת … כִּי בְּחֹדֶשׁ הָאָבִיב יָצָאתָ מִמִּצְרָיִם",
+"gloss": "The feast of unleavened bread you shall keep; seven days you shall eat unleavened bread as I commanded you, at the appointed time of the month of Abib, for in the month of Abib you went out from Egypt",
+"claim": "YHWH commands keeping the feast of unleavened bread seven days in the month of Abib, giving as reason that Israel went out of Egypt in that month.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic festival law with motive clause",
+"criterion": "object-fronted yiqtol commands + causal כִּי"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בְּחֹדֶשׁ הָאָבִיב יָצָאתָ מִמִּצְרָיִם",
+"gloss": "for in the month of Abib you went out from Egypt",
+"class": "causal",
+"who": "YHWH (rationale of the law)"
+}
+],
+"links": [
+{
+"ref": "Exod.23.15",
+"type": "repetition",
+"note": "near-verbatim אֶת־חַג הַמַּצּוֹת תִּשְׁמֹר … כִּי־בוֹ יָצָאתָ מִמִּצְרָיִם",
+"to": [
+"Exod.23.14a"
+]
+},
+{
+"ref": "Exod.13.4",
+"type": "back_reference",
+"note": "בְּחֹדֶשׁ הָאָבִיב",
+"to": [
+"Exod.13.3a"
+]
+}
+],
+"metaCandidate": "Agricultural calendars (e.g., Gezer Calendar) and the month-name Abib",
+"meta": [
+{
+"key": "gezer_calendar",
+"relation": "corroborates",
+"note": "The Gezer Calendar lists barley-harvest months, corroborating the agricultural season of Abib (ripening barley) as a recognised period. It does not mention the feast.",
+"basis": "inference",
+"uncertain": false,
+"name": "Gezer Calendar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "אָבִיב",
+"gloss": "Abib"
+}
+]
+},
+{
+"id": "Exod.34.19a",
+"ref": "Exod.34.19",
+"end": "Exod.34.20",
+"heb": "כָּל־פֶּטֶר רֶחֶם לִי … וּפֶטֶר חֲמוֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ כֹּל בְּכוֹר בָּנֶיךָ תִּפְדֶּה וְלֹא־יֵרָאוּ פָנַי רֵיקָם",
+"gloss": "Every opener of the womb is mine … and the firstling of a donkey you shall redeem with a lamb, and if you do not redeem it you shall break its neck; every firstborn of your sons you shall redeem; and my face shall not be seen empty-handed",
+"claim": "YHWH declares that every womb-opener belongs to Him, including male firstlings of livestock; the donkey's firstling is to be redeemed with a lamb or have its neck broken; every firstborn son is to be redeemed; and none shall appear before Him empty-handed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic law with casuistic sub-clause",
+"criterion": "verbless claim לִי + yiqtol commands + conditional וְאִם־לֹא"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.13.2",
+"type": "repetition",
+"note": "פֶּטֶר כָּל־רֶחֶם … לִי הוּא",
+"to": [
+"Exod.13.1a"
+]
+},
+{
+"ref": "Exod.13.13",
+"type": "repetition",
+"note": "וְכָל־פֶּטֶר חֲמֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ",
+"to": [
+"Exod.13.11a"
+]
+},
+{
+"ref": "Exod.23.15",
+"type": "repetition",
+"note": "וְלֹא־יֵרָאוּ פָנַי רֵיקָם",
+"to": [
+"Exod.23.14a"
+]
+}
+],
+"divergence": "LXX is known to read 'the males' here for the anomalous תִּזָּכָר (unverified).",
+"flag": {
+"reason": "תִּזָּכָר is an anomalous form (niphal 'be remembered' or a form of זָכָר 'male'); meaning uncertain."
+},
+"keyTerms": [
+{
+"lemma": "פֶּטֶר",
+"gloss": "first issue"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "חֲמוֹר",
+"gloss": "donkey"
+},
+{
+"lemma": "רֵיקָם",
+"gloss": "empty-handed"
+}
+]
+},
+{
+"id": "Exod.34.21a",
+"ref": "Exod.34.21",
+"end": "Exod.34.21",
+"heb": "שֵׁשֶׁת יָמִים תַּעֲבֹד וּבַיּוֹם הַשְּׁבִיעִי תִּשְׁבֹּת בֶּחָרִישׁ וּבַקָּצִיר תִּשְׁבֹּת",
+"gloss": "Six days you shall work, and on the seventh day you shall cease; in plowing and in harvest you shall cease",
+"claim": "YHWH commands work on six days and ceasing on the seventh, including in plowing and harvest season.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "yiqtol commands with temporal fronting"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.23.12",
+"type": "repetition",
+"note": "שֵׁשֶׁת יָמִים תַּעֲשֶׂה מַעֲשֶׂיךָ וּבַיּוֹם הַשְּׁבִיעִי תִּשְׁבֹּת",
+"to": [
+"Exod.23.12a"
+]
+},
+{
+"ref": "Exod.20.9",
+"type": "repetition",
+"note": "שֵׁשֶׁת יָמִים תַּעֲבֹד",
+"to": [
+"Exod.20.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁבַת",
+"gloss": "cease"
+},
+{
+"lemma": "חָרִישׁ",
+"gloss": "plowing"
+},
+{
+"lemma": "קָצִיר",
+"gloss": "harvest"
+}
+]
+},
+{
+"id": "Exod.34.22a",
+"ref": "Exod.34.22",
+"end": "Exod.34.23",
+"heb": "וְחַג שָׁבֻעֹת תַּעֲשֶׂה לְךָ בִּכּוּרֵי קְצִיר חִטִּים וְחַג הָאָסִיף … שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָּל־זְכוּרְךָ אֶת־פְּנֵי הָאָדֹן יְהוָה אֱלֹהֵי יִשְׂרָאֵל",
+"gloss": "And a feast of weeks you shall make for yourself, first fruits of the wheat harvest, and the feast of ingathering at the turn of the year; three times in the year all your males shall appear before the face of the Lord YHWH, God of Israel",
+"claim": "YHWH commands the feast of weeks (first fruits of wheat harvest) and the feast of ingathering at the turn of the year, and that all males appear before the Lord YHWH God of Israel three times a year.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic festival law",
+"criterion": "yiqtol commands; numerical frequency"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.23.16",
+"type": "repetition",
+"note": "חַג הַקָּצִיר בִּכּוּרֵי … וְחַג הָאָסִף",
+"to": [
+"Exod.23.14a"
+]
+},
+{
+"ref": "Exod.23.17",
+"type": "repetition",
+"note": "שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָּל־זְכוּרְךָ אֶל־פְּנֵי הָאָדֹן יְהוָה",
+"to": [
+"Exod.23.14a"
+]
+}
+],
+"metaCandidate": "Levantine agricultural calendar (wheat harvest, autumn ingathering), e.g., Gezer Calendar",
+"flag": {
+"reason": "יֵרָאֶה אֶת־פְּנֵי (niphal with direct object) may reflect an original qal 'see the face'."
+},
+"meta": [
+{
+"key": "gezer_calendar",
+"relation": "corroborates",
+"note": "The Gezer Calendar begins with the months of ingathering ('sp) and includes the harvest month, corroborating an agricultural year with ingathering at its turn. It does not mention feasts or pilgrimage.",
+"basis": "direct",
+"uncertain": false,
+"name": "Gezer Calendar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁבֻעוֹת",
+"gloss": "weeks"
+},
+{
+"lemma": "בִּכּוּרִים",
+"gloss": "firstfruits"
+},
+{
+"lemma": "אָסִיף",
+"gloss": "ingathering"
+}
+]
+},
+{
+"id": "Exod.34.24a",
+"ref": "Exod.34.24",
+"end": "Exod.34.24",
+"heb": "כִּי־אוֹרִישׁ גּוֹיִם מִפָּנֶיךָ וְהִרְחַבְתִּי אֶת־גְּבוּלֶךָ וְלֹא־יַחְמֹד אִישׁ אֶת־אַרְצְךָ בַּעֲלֹתְךָ לֵרָאוֹת",
+"gloss": "For I will dispossess nations before you and enlarge your border, and no man shall covet your land when you go up to appear",
+"claim": "YHWH declares that He will dispossess nations before Israel and enlarge its border, and that no one will covet Israel's land while it goes up three times a year to appear before Him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine promise attached to law",
+"criterion": "כִּי + yiqtol/weqatal promises"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־אוֹרִישׁ גּוֹיִם מִפָּנֶיךָ",
+"gloss": "for I will dispossess nations before you",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.12.20",
+"type": "repetition",
+"note": "כִּי־יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ",
+"to": [
+"Deut.12.20a"
+]
+}
+],
+"flag": {
+"reason": "The כִּי may be causal or temporal ('when I dispossess')."
+},
+"keyTerms": [
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "חָמַד",
+"gloss": "covet"
+}
+]
+},
+{
+"id": "Exod.34.25a",
+"ref": "Exod.34.25",
+"end": "Exod.34.26",
+"heb": "לֹא־תִשְׁחַט עַל־חָמֵץ דַּם־זִבְחִי … רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית יְהוָה אֱלֹהֶיךָ לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"gloss": "You shall not slaughter upon leaven the blood of my sacrifice, and the sacrifice of the feast of Passover shall not remain until morning; the first of the first fruits of your ground you shall bring to the house of YHWH your God; you shall not boil a kid in its mother's milk",
+"claim": "YHWH prohibits offering sacrificial blood with leaven and leaving the Passover sacrifice until morning, commands bringing the best first fruits to the house of YHWH, and prohibits boiling a kid in its mother's milk.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (2ms)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic ritual law",
+"criterion": "series of לֹא + yiqtol and object-fronted yiqtol"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.23.18",
+"type": "repetition",
+"note": "לֹא־תִזְבַּח עַל־חָמֵץ דַּם־זִבְחִי",
+"to": [
+"Exod.23.18a"
+]
+},
+{
+"ref": "Exod.23.19",
+"type": "repetition",
+"note": "verbatim רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית יְהוָה אֱלֹהֶיךָ לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Exod.23.18a"
+]
+},
+{
+"ref": "Deut.14.21",
+"type": "repetition",
+"note": "לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Deut.14.21a",
+"Deut.14.21b"
+]
+}
+],
+"metaCandidate": "Ugaritic text KTU 1.23 (line 14) once claimed as a parallel to the kid-in-milk rite",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "silent",
+"note": "The reading of KTU 1.23.14 as 'cook a kid in milk', once cited as the Canaanite background of the prohibition, has been challenged (Ratner and Zuckerman 1986). The witness neither attests nor conflicts.",
+"basis": "inference",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "חָמֵץ",
+"gloss": "leaven"
+},
+{
+"lemma": "בִּכּוּרִים",
+"gloss": "firstfruits"
+},
+{
+"lemma": "גְּדִי",
+"gloss": "kid"
+}
+]
+},
+{
+"id": "Exod.34.27a",
+"ref": "Exod.34.27",
+"end": "Exod.34.27",
+"heb": "כְּתָב־לְךָ אֶת־הַדְּבָרִים הָאֵלֶּה כִּי עַל־פִּי הַדְּבָרִים הָאֵלֶּה כָּרַתִּי אִתְּךָ בְּרִית וְאֶת־יִשְׂרָאֵל",
+"gloss": "Write for yourself these words, for according to these words I have cut with you a covenant, and with Israel",
+"claim": "YHWH commands Moses to write these words, because on the basis of these words He has made a covenant with Moses and with Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "divine command about writing",
+"criterion": "imperative + causal כִּי עַל־פִּי clause"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי עַל־פִּי הַדְּבָרִים הָאֵלֶּה כָּרַתִּי אִתְּךָ בְּרִית",
+"gloss": "for according to these words I have cut a covenant with you",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.24.4",
+"type": "back_reference",
+"note": "וַיִּכְתֹּב מֹשֶׁה אֵת כָּל־דִּבְרֵי יְהוָה (earlier covenant writing)",
+"to": [
+"Exod.24.4a"
+]
+},
+{
+"ref": "Exod.24.8",
+"type": "formula",
+"note": "הַבְּרִית אֲשֶׁר כָּרַת יְהוָה עִמָּכֶם עַל כָּל־הַדְּבָרִים הָאֵלֶּה",
+"to": [
+"Exod.24.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Exod.34.28a",
+"ref": "Exod.34.28",
+"end": "Exod.34.28",
+"heb": "וַיְהִי־שָׁם עִם־יְהוָה אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה לֶחֶם לֹא אָכַל וּמַיִם לֹא שָׁתָה וַיִּכְתֹּב עַל־הַלֻּחֹת אֵת דִּבְרֵי הַבְּרִית עֲשֶׂרֶת הַדְּבָרִים",
+"gloss": "And he was there with YHWH forty days and forty nights; bread he did not eat and water he did not drink; and he wrote on the tablets the words of the covenant, the ten words",
+"claim": "The narrator states that Moses was with YHWH forty days and forty nights without bread or water, and that he (Moses or YHWH) wrote on the tablets the words of the covenant, the ten words.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with negated qatal circumstantial clauses"
+},
+"setting": "summit of Mount Sinai",
+"links": [
+{
+"ref": "Exod.24.18",
+"type": "repetition",
+"note": "אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה",
+"to": [
+"Exod.24.18a"
+]
+},
+{
+"ref": "Deut.9.9",
+"type": "repetition",
+"note": "לֶחֶם לֹא אָכַלְתִּי וּמַיִם לֹא שָׁתִיתִי",
+"to": [
+"Deut.9.9a"
+]
+},
+{
+"ref": "Deut.4.13",
+"type": "repetition",
+"note": "עֲשֶׂרֶת הַדְּבָרִים וַיִּכְתְּבֵם עַל־שְׁנֵי לֻחוֹת",
+"to": [
+"Deut.4.13a"
+]
+},
+{
+"ref": "Deut.10.4",
+"type": "repetition",
+"note": "וַיִּכְתֹּב עַל־הַלֻּחֹת … עֲשֶׂרֶת הַדְּבָרִים (YHWH as subject)",
+"to": [
+"Deut.10.3a"
+]
+},
+{
+"ref": "Exod.34.1",
+"type": "callback",
+"note": "וְכָתַבְתִּי עַל־הַלֻּחֹת",
+"to": [
+"Exod.34.1a"
+]
+}
+],
+"flag": {
+"reason": "Subject of וַיִּכְתֹּב is unmarked: Moses by proximity, YHWH by 34.1 (וְכָתַבְתִּי)."
+},
+"keyTerms": [
+{
+"lemma": "אַרְבָּעִים",
+"gloss": "forty"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "עֲשֶׂרֶת הַדְּבָרִים",
+"gloss": "ten words"
+}
+]
+},
+{
+"id": "Exod.34.29a",
+"ref": "Exod.34.29",
+"end": "Exod.34.30",
+"heb": "וּמֹשֶׁה לֹא־יָדַע כִּי קָרַן עוֹר פָּנָיו בְּדַבְּרוֹ אִתּוֹ … וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו",
+"gloss": "And Moses did not know that the skin of his face shone (radiated / was horned) through his speaking with him … and they were afraid to come near him",
+"claim": "The narrator states that as Moses descended Mount Sinai with the two tablets of the testimony, he did not know the skin of his face shone because he had spoken with YHWH, and that Aaron and all Israel were afraid to approach him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "וַיְהִי + infinitive temporal clause, circumstantial clauses, wayyiqtol"
+},
+"setting": "descent from Mount Sinai",
+"links": [
+{
+"ref": "Exod.32.15",
+"type": "repetition",
+"note": "descent with שְׁנֵי לֻחֹת הָעֵדֻת",
+"to": [
+"Exod.32.15a"
+]
+}
+],
+"divergence": "LXX is known to render 'was glorified'; the Latin Vulgate 'horned' (unverified).",
+"flag": {
+"reason": "קָרַן (denominative of קֶרֶן 'horn') is rare: 'shone/emitted rays' or 'became horned'."
+},
+"keyTerms": [
+{
+"lemma": "קָרַן",
+"gloss": "shine"
+},
+{
+"lemma": "עוֹר",
+"gloss": "skin"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Exod.34.31a",
+"ref": "Exod.34.31",
+"end": "Exod.34.32",
+"heb": "וַיְדַבֵּר מֹשֶׁה אֲלֵהֶם … וַיְצַוֵּם אֵת כָּל־אֲשֶׁר דִּבֶּר יְהוָה אִתּוֹ בְּהַר סִינָי",
+"gloss": "And Moses spoke to them … and he commanded them all that YHWH had spoken with him on Mount Sinai",
+"claim": "The narrator states that Moses called Aaron and the leaders, spoke to them, and afterwards commanded all Israel everything YHWH had spoken with him on Mount Sinai.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "camp below Mount Sinai",
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "leader"
+},
+{
+"lemma": "דָּבַר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Exod.34.33a",
+"ref": "Exod.34.33",
+"end": "Exod.34.35",
+"heb": "וַיִּתֵּן עַל־פָּנָיו מַסְוֶה וּבְבֹא מֹשֶׁה לִפְנֵי יְהוָה לְדַבֵּר אִתּוֹ יָסִיר אֶת־הַמַּסְוֶה עַד־צֵאתוֹ … וְהֵשִׁיב מֹשֶׁה אֶת־הַמַּסְוֶה עַל־פָּנָיו",
+"gloss": "And he put a veil on his face; and whenever Moses came before YHWH to speak with him he would remove the veil until he came out … and Moses would return the veil upon his face",
+"claim": "The narrator states that Moses put a veil on his face after speaking to Israel; he removed it whenever he went before YHWH, spoke YHWH's commands to Israel unveiled, and the people saw his face shining, after which he replaced the veil until he went in again.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "customary narrative",
+"criterion": "wayyiqtol then frequentative yiqtol/weqatal"
+},
+"setting": "camp, Tent of Meeting (by context)",
+"flag": {
+"reason": "מַסְוֶה is a rare word (veil/covering), occurring only here."
+},
+"keyTerms": [
+{
+"lemma": "מַסְוֶה",
+"gloss": "veil"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+}
+]
+},
+{
+"id": "Exod.35.1a",
+"ref": "Exod.35.1",
+"end": "Exod.35.1",
+"heb": "וַיַּקְהֵל מֹשֶׁה אֶת־כָּל־עֲדַת בְּנֵי יִשְׂרָאֵל וַיֹּאמֶר אֲלֵהֶם אֵלֶּה הַדְּבָרִים אֲשֶׁר־צִוָּה יְהוָה לַעֲשֹׂת אֹתָם",
+"gloss": "And Moses assembled all the congregation of the sons of Israel and said to them: These are the words which YHWH commanded, to do them",
+"claim": "The narrator states that Moses assembled the whole congregation; Moses declares that what follows are the words YHWH commanded to be done.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all the congregation of the sons of Israel",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "speech heading",
+"criterion": "wayyiqtol + direct speech with deictic heading אֵלֶּה הַדְּבָרִים"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.32.1",
+"type": "callback",
+"note": "וַיִּקָּהֵל הָעָם / וַיַּקְהֵל מֹשֶׁה (assembly)",
+"to": [
+"Exod.32.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָהַל",
+"gloss": "assemble"
+},
+{
+"lemma": "עֵדָה",
+"gloss": "congregation"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Exod.35.2a",
+"ref": "Exod.35.2",
+"end": "Exod.35.3",
+"heb": "שֵׁשֶׁת יָמִים תֵּעָשֶׂה מְלָאכָה וּבַיּוֹם הַשְּׁבִיעִי יִהְיֶה לָכֶם קֹדֶשׁ שַׁבַּת שַׁבָּתוֹן לַיהוָה כָּל־הָעֹשֶׂה בוֹ מְלָאכָה יוּמָת לֹא־תְבַעֲרוּ אֵשׁ",
+"gloss": "Six days work shall be done, and on the seventh day there shall be for you holiness, a sabbath of complete rest to YHWH; whoever does work on it shall be put to death; you shall not kindle fire in all your dwellings on the sabbath day",
+"claim": "Moses relays that work is to be done six days, the seventh is holy, a sabbath of rest to YHWH, anyone working on it is to be put to death, and no fire is to be kindled in any dwelling on the sabbath.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all the congregation of the sons of Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law with death penalty",
+"criterion": "yiqtol commands + participial death-penalty clause (כָּל־הָעֹשֶׂה … יוּמָת) + לֹא prohibition"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.31.15",
+"type": "repetition",
+"note": "near-verbatim שֵׁשֶׁת יָמִים יֵעָשֶׂה מְלָאכָה וּבַיּוֹם הַשְּׁבִיעִי שַׁבַּת שַׁבָּתוֹן קֹדֶשׁ לַיהוָה כָּל־הָעֹשֶׂה מְלָאכָה … מוֹת יוּמָת",
+"to": [
+"Exod.31.15a"
+]
+},
+{
+"ref": "Exod.20.9",
+"type": "repetition",
+"note": "שֵׁשֶׁת יָמִים",
+"to": [
+"Exod.20.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Exod.35.4a",
+"ref": "Exod.35.4",
+"end": "Exod.35.9",
+"heb": "זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה … קְחוּ מֵאִתְּכֶם תְּרוּמָה לַיהוָה כֹּל נְדִיב לִבּוֹ יְבִיאֶהָ … זָהָב וָכֶסֶף וּנְחֹשֶׁת",
+"gloss": "This is the word which YHWH commanded: Take from among you a contribution to YHWH; everyone generous of heart shall bring it, YHWH's contribution: gold, silver and bronze …",
+"claim": "Moses relays YHWH's command to take a contribution for YHWH from every willing heart, listing the materials: gold, silver, bronze, blue, purple and scarlet yarn, linen, goat hair, red-dyed ram skins, tahash skins, acacia wood, oil, spices, incense, onyx and setting stones for ephod and breastpiece.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all the congregation of the sons of Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "prescription with list",
+"criterion": "messenger heading זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה + imperative + material list"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.25.2",
+"type": "repetition",
+"note": "תְּרוּמָה … כָּל־אִישׁ אֲשֶׁר יִדְּבֶנּוּ לִבּוֹ",
+"to": [
+"Exod.25.1a"
+]
+},
+{
+"ref": "Exod.25.3",
+"type": "repetition",
+"note": "materials list זָהָב וָכֶסֶף וּנְחֹשֶׁת … עֹרֹת תְּחָשִׁים",
+"to": [
+"Exod.25.1a"
+]
+}
+],
+"metaCandidate": "Ancient textile dyes (murex purple/blue, kermes scarlet) and Egyptian linen; identification of tahash",
+"flag": {
+"reason": "תְּחָשִׁים: identification of the animal/material uncertain."
+},
+"keyTerms": [
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+},
+{
+"lemma": "נָדִיב",
+"gloss": "willing"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.35.10a",
+"ref": "Exod.35.10",
+"end": "Exod.35.19",
+"heb": "וְכָל־חֲכַם־לֵב בָּכֶם יָבֹאוּ וְיַעֲשׂוּ אֵת כָּל־אֲשֶׁר צִוָּה יְהוָה אֶת־הַמִּשְׁכָּן …",
+"gloss": "And every wise-hearted among you shall come and make all that YHWH commanded: the dwelling, its tent and its covering …",
+"claim": "Moses relays that every skilled person is to come and make all that YHWH commanded, listing the dwelling and its parts, ark, kapporet, veil, table, lampstand, incense altar, anointing oil, incense, screen, burnt-offering altar, laver, court, pegs, and the holy garments for Aaron and his sons.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "all the congregation of the sons of Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "prescription with inventory list",
+"criterion": "jussive commands followed by accusative list with אֶת"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.31.6",
+"type": "repetition",
+"note": "וּבְלֵב כָּל־חֲכַם־לֵב … וְעָשׂוּ אֵת כָּל־אֲשֶׁר צִוִּיתִךָ",
+"to": [
+"Exod.31.6a"
+]
+},
+{
+"ref": "Exod.31.7",
+"type": "repetition",
+"note": "inventory list of the sanctuary items",
+"to": [
+"Exod.31.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָכָם",
+"gloss": "skilled"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+}
+]
+},
+{
+"id": "Exod.35.20a",
+"ref": "Exod.35.20",
+"end": "Exod.35.24",
+"heb": "וַיָּבֹאוּ כָּל־אִישׁ אֲשֶׁר־נְשָׂאוֹ לִבּוֹ וְכֹל אֲשֶׁר נָדְבָה רוּחוֹ אֹתוֹ הֵבִיאוּ אֶת־תְּרוּמַת יְהוָה … וַיָּבֹאוּ הָאֲנָשִׁים עַל־הַנָּשִׁים",
+"gloss": "And every man whose heart lifted him came, and everyone whose spirit moved him willingly brought YHWH's contribution … and the men came with the women",
+"claim": "The narrator states that the congregation left Moses' presence and every willing person, men together with women, brought YHWH's contribution for the Tent of Meeting: gold ornaments, wave-offerings of gold, yarns, skins, silver, bronze and acacia wood.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with relative clauses of volition"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.35.5",
+"type": "fulfillment",
+"note": "כֹּל נְדִיב לִבּוֹ / כֹּל נְדִיב לֵב הֵבִיאוּ; תְּרוּמַת יְהוָה",
+"to": [
+"Exod.35.4a"
+]
+}
+],
+"metaCandidate": "Jewelry types (nose-rings, signet rings, kumaz) in Late Bronze/Iron Age Levantine archaeology",
+"flag": {
+"reason": "כּוּמָז is a rare word of uncertain meaning; עַל־הַנָּשִׁים 'with/in addition to the women' uncertain."
+},
+"keyTerms": [
+{
+"lemma": "נָשָׂא לֵב",
+"gloss": "be moved"
+},
+{
+"lemma": "נָדַב",
+"gloss": "be willing"
+},
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+}
+]
+},
+{
+"id": "Exod.35.25a",
+"ref": "Exod.35.25",
+"end": "Exod.35.28",
+"heb": "וְכָל־אִשָּׁה חַכְמַת־לֵב בְּיָדֶיהָ טָווּ … טָווּ אֶת־הָעִזִּים וְהַנְּשִׂאִם הֵבִיאוּ אֵת אַבְנֵי הַשֹּׁהַם",
+"gloss": "And every wise-hearted woman spun with her hands … they spun the goat hair; and the chieftains brought the onyx stones",
+"claim": "The narrator states that skilled women spun the blue, purple, scarlet yarn and linen, that women moved in wisdom spun the goat hair, and that the leaders brought onyx and setting stones, spice and oil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "qatal/wayyiqtol report with fronted subjects"
+},
+"setting": "the camp",
+"metaCandidate": "Ancient Near Eastern spinning technology; goat-hair textiles",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "woman"
+},
+{
+"lemma": "טָוָה",
+"gloss": "spin"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+}
+]
+},
+{
+"id": "Exod.35.29a",
+"ref": "Exod.35.29",
+"end": "Exod.35.29",
+"heb": "כָּל־אִישׁ וְאִשָּׁה אֲשֶׁר נָדַב לִבָּם אֹתָם … הֵבִיאוּ בְנֵי־יִשְׂרָאֵל נְדָבָה לַיהוָה",
+"gloss": "Every man and woman whose heart moved them willingly to bring for all the work which YHWH commanded to be done by the hand of Moses — the sons of Israel brought a freewill offering to YHWH",
+"claim": "The narrator summarizes that every man and woman whose heart was willing brought a freewill offering to YHWH for all the work YHWH commanded through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "casus pendens + qatal summary; closes petucha"
+},
+"setting": "the camp",
+"keyTerms": [
+{
+"lemma": "נְדָבָה",
+"gloss": "freewill offering"
+},
+{
+"lemma": "נָדַב",
+"gloss": "be willing"
+}
+]
+},
+{
+"id": "Exod.35.30a",
+"ref": "Exod.35.30",
+"end": "Exod.35.33",
+"heb": "רְאוּ קָרָא יְהוָה בְּשֵׁם בְּצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה וַיְמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה בִּתְבוּנָה וּבְדַעַת",
+"gloss": "See, YHWH has called by name Bezalel son of Uri son of Hur of the tribe of Judah, and he filled him with the spirit of God, in wisdom, in understanding and in knowledge",
+"claim": "Moses tells Israel that YHWH has called Bezalel son of Uri son of Hur of Judah by name and filled him with the spirit of God, with wisdom, understanding, knowledge and every craft, to devise designs in gold, silver, bronze, stone-cutting and wood.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "speech",
+"criterion": "direct speech; imperative רְאוּ + qatal + wayyiqtol + infinitives"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.31.2",
+"type": "repetition",
+"note": "רְאֵה קָרָאתִי בְשֵׁם בְּצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה",
+"to": [
+"Exod.31.1a"
+]
+},
+{
+"ref": "Exod.31.3",
+"type": "repetition",
+"note": "וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת",
+"to": [
+"Exod.31.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "מַחֲשָׁבָה",
+"gloss": "design"
+}
+]
+},
+{
+"id": "Exod.35.34a",
+"ref": "Exod.35.34",
+"end": "Exod.35.35",
+"heb": "וּלְהוֹרֹת נָתַן בְּלִבּוֹ הוּא וְאָהֳלִיאָב בֶּן־אֲחִיסָמָךְ לְמַטֵּה־דָן מִלֵּא אֹתָם חָכְמַת־לֵב",
+"gloss": "And to teach he put in his heart, he and Oholiab son of Ahisamach of the tribe of Dan; he filled them with wisdom of heart",
+"claim": "Moses tells Israel that YHWH gave Bezalel and Oholiab son of Ahisamach of Dan the ability to teach and filled them with skill for every work of engraver, designer, embroiderer and weaver.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "speech",
+"criterion": "continuation of direct speech; qatal clauses with infinitives"
+},
+"setting": "the camp",
+"links": [
+{
+"ref": "Exod.31.6",
+"type": "repetition",
+"note": "אָהֳלִיאָב בֶּן־אֲחִיסָמָךְ לְמַטֵּה־דָן",
+"to": [
+"Exod.31.6a"
+]
+}
+],
+"metaCandidate": "Craft specializations (engraver, designer, embroiderer, weaver) in ancient Near Eastern workshop records",
+"keyTerms": [
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+},
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "רֹקֵם",
+"gloss": "embroiderer"
+}
+]
+},
+{
+"id": "Exod.36.1a",
+"ref": "Exod.36.1",
+"end": "Exod.36.1",
+"heb": "וְעָשָׂה בְצַלְאֵל וְאָהֳלִיאָב וְכֹל אִישׁ חֲכַם־לֵב אֲשֶׁר נָתַן יְהוָה חָכְמָה וּתְבוּנָה בָּהֵמָּה … לְכֹל אֲשֶׁר־צִוָּה יְהוָה",
+"gloss": "And Bezalel and Oholiab and every wise-hearted man in whom YHWH put wisdom and understanding … shall make (made) according to all that YHWH commanded",
+"claim": "Bezalel, Oholiab and every skilled man to whom YHWH gave wisdom and understanding are to do (or did) all the work of the sanctuary service according to all that YHWH commanded.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the sons of Israel",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "speech or narrative transition",
+"criterion": "weqatal (וְעָשָׂה) after speech: prescriptive continuation or narrative"
+},
+"setting": "the camp",
+"flag": {
+"reason": "וְעָשָׂה may continue Moses' speech (future) or begin narration; speaker uncertain."
+},
+"keyTerms": [
+{
+"lemma": "חָכְמָה",
+"gloss": "wisdom"
+},
+{
+"lemma": "תְּבוּנָה",
+"gloss": "understanding"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+}
+]
+},
+{
+"id": "Exod.36.2a",
+"ref": "Exod.36.2",
+"end": "Exod.36.3",
+"heb": "וַיִּקְרָא מֹשֶׁה אֶל־בְּצַלְאֵל … וַיִּקְחוּ מִלִּפְנֵי מֹשֶׁה אֵת כָּל־הַתְּרוּמָה … וְהֵם הֵבִיאוּ אֵלָיו עוֹד נְדָבָה בַּבֹּקֶר בַּבֹּקֶר",
+"gloss": "And Moses called Bezalel … and they took from before Moses all the contribution … and they still brought to him freewill offering morning by morning",
+"claim": "The narrator states that Moses called Bezalel, Oholiab and every skilled and willing man to the work, that they received the whole contribution from Moses, and that the people kept bringing freewill offerings every morning.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with circumstantial clause"
+},
+"setting": "the camp",
+"keyTerms": [
+{
+"lemma": "תְּרוּמָה",
+"gloss": "contribution"
+},
+{
+"lemma": "נָדָבָה",
+"gloss": "freewill offering"
+},
+{
+"lemma": "חָכָם",
+"gloss": "skilled"
+}
+]
+},
+{
+"id": "Exod.36.4a",
+"ref": "Exod.36.4",
+"end": "Exod.36.7",
+"heb": "מַרְבִּים הָעָם לְהָבִיא מִדֵּי הָעֲבֹדָה … אִישׁ וְאִשָּׁה אַל־יַעֲשׂוּ־עוֹד מְלָאכָה … וְהַמְּלָאכָה הָיְתָה דַיָּם … וְהוֹתֵר",
+"gloss": "The people are bringing much more than enough for the service … Let no man or woman make any more work for the holy contribution … and the material was sufficient for them … and more besides",
+"claim": "The craftsmen tell Moses the people are bringing more than the work requires; Moses has a proclamation made that no one should bring more; the narrator states that the people were restrained and that the material was sufficient and in excess.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "wayyiqtol chain with two direct speeches; closing verbless/qatal summary"
+},
+"setting": "the camp",
+"priority": {
+"heb": "מַרְבִּים הָעָם לְהָבִיא מִדֵּי הָעֲבֹדָה … וְהוֹתֵר",
+"note": "The text states the offerings exceeded (more than enough, with surplus) what the work required.",
+"kind": "ranking"
+},
+"flag": {
+"reason": "Syntax of 36.7 (וְהַמְּלָאכָה … לְכָל־הַמְּלָאכָה … וְהוֹתֵר) is compressed; מְלָאכָה used for both 'material' and 'work'."
+},
+"keyTerms": [
+{
+"lemma": "רָבָה",
+"gloss": "be much"
+},
+{
+"lemma": "כָּלָא",
+"gloss": "restrain"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+}
+]
+},
+{
+"id": "Exod.36.8a",
+"ref": "Exod.36.8",
+"end": "Exod.36.13",
+"heb": "וַיַּעֲשׂוּ כָל־חֲכַם־לֵב … אֶת־הַמִּשְׁכָּן עֶשֶׂר יְרִיעֹת שֵׁשׁ מָשְׁזָר … וַיְהִי הַמִּשְׁכָּן אֶחָד",
+"gloss": "And every wise-hearted among the workers made the dwelling: ten curtains of twisted linen … and the dwelling was one",
+"claim": "The narrator states that the craftsmen made the dwelling of ten linen curtains with cherubim, each 28 by 4 cubits, joined in two sets of five with fifty blue loops and fifty gold clasps, so that the dwelling was one.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain with measurements (execution report)"
+},
+"setting": "the camp; construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.26.1",
+"type": "repetition",
+"note": "near-verbatim execution of עֶשֶׂר יְרִיעֹת שֵׁשׁ מָשְׁזָר … כְּרֻבִים מַעֲשֵׂה חֹשֵׁב",
+"to": [
+"Exod.26.1a"
+]
+},
+{
+"ref": "Exod.26.6",
+"type": "repetition",
+"note": "וְהָיָה הַמִּשְׁכָּן אֶחָד / וַיְהִי הַמִּשְׁכָּן אֶחָד",
+"to": [
+"Exod.26.1a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Portable tent-shrines in the ancient Near East (e.g., Egyptian portable shrines, Ramesses II's camp tent at Qadesh reliefs)",
+"flag": {
+"reason": "Pass 1 records the LXX order/extent divergence of chs. 35-40 as unverified."
+},
+"meta": [
+{
+"key": "kadesh_reliefs_ramesses",
+"relation": "silent",
+"note": "The Qadesh reliefs show a royal tent in a camp but no curtains, loops or clasps. The witness is context only.",
+"basis": "inference",
+"uncertain": true,
+"name": "Kadesh (Qadesh) battle reliefs and inscriptions of Ramesses II",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "יְרִיעָה",
+"gloss": "curtain"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+}
+]
+},
+{
+"id": "Exod.36.14a",
+"ref": "Exod.36.14",
+"end": "Exod.36.19",
+"heb": "וַיַּעַשׂ יְרִיעֹת עִזִּים לְאֹהֶל עַל־הַמִּשְׁכָּן עַשְׁתֵּי־עֶשְׂרֵה יְרִיעֹת … וַיַּעַשׂ מִכְסֶה לָאֹהֶל עֹרֹת אֵלִים מְאָדָּמִים",
+"gloss": "And he made curtains of goat hair for a tent over the dwelling, eleven curtains … and he made a covering for the tent of red-dyed ram skins",
+"claim": "The narrator states that eleven goat-hair curtains of 30 by 4 cubits were made as a tent over the dwelling, joined with fifty loops and fifty bronze clasps, with coverings of red-dyed ram skins and tahash skins above.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain with measurements"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.26.7",
+"type": "repetition",
+"note": "יְרִיעֹת עִזִּים לְאֹהֶל עַל־הַמִּשְׁכָּן עַשְׁתֵּי־עֶשְׂרֵה",
+"to": [
+"Exod.26.7a"
+]
+},
+{
+"ref": "Exod.26.14",
+"type": "repetition",
+"note": "מִכְסֶה לָאֹהֶל עֹרֹת אֵלִם מְאָדָּמִים",
+"to": [
+"Exod.26.7a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "יְרִיעָה",
+"gloss": "curtain"
+},
+{
+"lemma": "עֵז",
+"gloss": "goat"
+},
+{
+"lemma": "קֶרֶס",
+"gloss": "clasp"
+}
+]
+},
+{
+"id": "Exod.36.20a",
+"ref": "Exod.36.20",
+"end": "Exod.36.30",
+"heb": "וַיַּעַשׂ אֶת־הַקְּרָשִׁים לַמִּשְׁכָּן עֲצֵי שִׁטִּים עֹמְדִים עֶשֶׂר אַמֹּת אֹרֶךְ הַקָּרֶשׁ … וְהָיוּ שְׁמֹנָה קְרָשִׁים וְאַדְנֵיהֶם כֶּסֶף שִׁשָּׁה עָשָׂר אֲדָנִים",
+"gloss": "And he made the boards for the dwelling of acacia wood, standing; ten cubits the length of a board … and there were eight boards and their sockets of silver, sixteen sockets",
+"claim": "The narrator states that standing acacia boards, 10 by 1.5 cubits with two tenons each, were made: twenty for the south side and twenty for the north with forty silver sockets each, six for the rear (west) and two for the corners, eight boards with sixteen sockets.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain with numbers and measures"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.26.15",
+"type": "repetition",
+"note": "verbatim execution of the boards instruction (Exod.26.15-25)",
+"to": [
+"Exod.26.15a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "Technical terms (יָדֹת, מְשֻׁלָּבֹת, תוֹאֲמִם, מִקְצֹעֹת) are of uncertain precise meaning."
+},
+"keyTerms": [
+{
+"lemma": "קֶרֶשׁ",
+"gloss": "frame"
+},
+{
+"lemma": "אֶדֶן",
+"gloss": "base"
+}
+]
+},
+{
+"id": "Exod.36.31a",
+"ref": "Exod.36.31",
+"end": "Exod.36.34",
+"heb": "וַיַּעַשׂ בְּרִיחֵי עֲצֵי שִׁטִּים … וַיַּעַשׂ אֶת־הַבְּרִיחַ הַתִּיכֹן לִבְרֹחַ בְּתוֹךְ הַקְּרָשִׁים מִן־הַקָּצֶה אֶל־הַקָּצֶה",
+"gloss": "And he made bars of acacia wood … and he made the middle bar to pass through the midst of the boards from end to end",
+"claim": "The narrator states that five acacia bars were made for each of the three walls, a middle bar running end to end, and that boards, rings and bars were overlaid with or made of gold.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.26.26",
+"type": "repetition",
+"note": "verbatim execution of the bars instruction (Exod.26.26-29)",
+"to": [
+"Exod.26.26a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "בְּרִיחַ",
+"gloss": "bar"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.36.35a",
+"ref": "Exod.36.35",
+"end": "Exod.36.38",
+"heb": "וַיַּעַשׂ אֶת־הַפָּרֹכֶת תְּכֵלֶת וְאַרְגָּמָן … וַיַּעַשׂ מָסָךְ לְפֶתַח הָאֹהֶל … וְאַדְנֵיהֶם חֲמִשָּׁה נְחֹשֶׁת",
+"gloss": "And he made the veil of blue and purple … and he made a screen for the entrance of the tent … and their sockets five, of bronze",
+"claim": "The narrator states that the veil was made of blue, purple, scarlet and twisted linen with cherubim, hung on four gold-overlaid acacia pillars on silver sockets, and that the entrance screen was embroidered and hung on five pillars with gold-overlaid capitals and bronze sockets.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain closing with petucha"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.26.31",
+"type": "repetition",
+"note": "פָרֹכֶת תְּכֵלֶת וְאַרְגָּמָן … מַעֲשֵׂה חֹשֵׁב … כְּרֻבִים",
+"to": [
+"Exod.26.31a"
+]
+},
+{
+"ref": "Exod.26.36",
+"type": "repetition",
+"note": "מָסָךְ לְפֶתַח הָאֹהֶל … מַעֲשֵׂה רֹקֵם",
+"to": [
+"Exod.26.36a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "פָּרֹכֶת",
+"gloss": "veil"
+},
+{
+"lemma": "מָסָךְ",
+"gloss": "screen"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+}
+]
+},
+{
+"id": "Exod.37.1a",
+"ref": "Exod.37.1",
+"end": "Exod.37.5",
+"heb": "וַיַּעַשׂ בְּצַלְאֵל אֶת־הָאָרֹן עֲצֵי שִׁטִּים אַמָּתַיִם וָחֵצִי אָרְכּוֹ … וַיָּבֵא אֶת־הַבַּדִּים בַּטַּבָּעֹת … לָשֵׂאת אֶת־הָאָרֹן",
+"gloss": "And Bezalel made the ark of acacia wood, two and a half cubits its length … and he brought the poles into the rings … to carry the ark",
+"claim": "The narrator states that Bezalel made the acacia ark 2.5 by 1.5 by 1.5 cubits, overlaid with pure gold inside and out, with a gold rim, four cast gold rings and gold-overlaid poles inserted to carry it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain with measurements; named agent"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.25.10",
+"type": "repetition",
+"note": "verbatim execution of וְעָשׂוּ אֲרוֹן עֲצֵי שִׁטִּים אַמָּתַיִם וָחֵצִי אָרְכּוֹ (Exod.25.10-14)",
+"to": [
+"Exod.25.10a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Ancient Egyptian portable chests and shrines carried on poles (e.g., Tutankhamun's Anubis shrine)",
+"meta": [
+{
+"key": "tutankhamun",
+"relation": "corroborates",
+"note": "Gilded wooden chests on carrying poles from Tutankhamun's tomb (e.g. Carter 261) corroborate the form of a portable gilded chest; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tomb of Tutankhamun (trumpets, Anubis shrine, carrying-pole furniture)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "שִׁטִּים",
+"gloss": "acacia"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.37.6a",
+"ref": "Exod.37.6",
+"end": "Exod.37.9",
+"heb": "וַיַּעַשׂ כַּפֹּרֶת זָהָב טָהוֹר … וַיַּעַשׂ שְׁנֵי כְרֻבִים זָהָב מִקְשָׁה … וּפְנֵיהֶם אִישׁ אֶל־אָחִיו",
+"gloss": "And he made a kapporet of pure gold … and he made two cherubim of gold, of hammered work … and their faces each toward his brother",
+"claim": "The narrator states that a pure gold kapporet 2.5 by 1.5 cubits was made with two hammered-gold cherubim at its ends, wings spread upward overshadowing it, faces toward each other and toward the kapporet.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.25.17",
+"type": "repetition",
+"note": "verbatim execution of the kapporet and cherubim instruction (Exod.25.17-20)",
+"to": [
+"Exod.25.17a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Winged guardian figures (cherub/sphinx iconography) in Levantine and Egyptian art, e.g., Megiddo ivories",
+"flag": {
+"reason": "Ketiv קצוותו (qere קְצוֹתָיו) in 37.8; כַּפֹּרֶת left untranslated (cover / place of atonement uncertain)."
+},
+"meta": [
+{
+"key": "megiddo_ivories_ahiram",
+"relation": "corroborates",
+"note": "The Megiddo ivories and Ahiram sarcophagus show winged sphinxes flanking a throne, corroborating the type of winged guardian figures. Their arrangement differs from cherubim facing each other over the cover.",
+"basis": "inference",
+"uncertain": false,
+"name": "Megiddo ivories and Ahiram sarcophagus (cherub-throne iconography)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "כַּפֹּרֶת",
+"gloss": "mercy seat"
+},
+{
+"lemma": "כְּרוּב",
+"gloss": "cherub"
+}
+]
+},
+{
+"id": "Exod.37.10a",
+"ref": "Exod.37.10",
+"end": "Exod.37.16",
+"heb": "וַיַּעַשׂ אֶת־הַשֻּׁלְחָן עֲצֵי שִׁטִּים … וַיַּעַשׂ אֶת־הַכֵּלִים אֲשֶׁר עַל־הַשֻּׁלְחָן … זָהָב טָהוֹר",
+"gloss": "And he made the table of acacia wood … and he made the vessels which are upon the table … of pure gold",
+"claim": "The narrator states that the acacia table 2 by 1 by 1.5 cubits was made, overlaid with gold, with rim, frame, four rings and poles, and its plates, dishes, bowls and jars of pure gold for pouring libations.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.25.23",
+"type": "repetition",
+"note": "verbatim execution of the table instruction (Exod.25.23-29)",
+"to": [
+"Exod.25.23a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "שֻׁלְחָן",
+"gloss": "table"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "vessel"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.37.17a",
+"ref": "Exod.37.17",
+"end": "Exod.37.24",
+"heb": "וַיַּעַשׂ אֶת־הַמְּנֹרָה זָהָב טָהוֹר מִקְשָׁה … כִּכָּר זָהָב טָהוֹר עָשָׂה אֹתָהּ וְאֵת כָּל־כֵּלֶיהָ",
+"gloss": "And he made the lampstand of pure gold, hammered work … of a talent of pure gold he made it and all its vessels",
+"claim": "The narrator states that the lampstand was made of one piece of hammered pure gold with six branches, almond-shaped cups, knobs and blossoms, seven lamps, tongs and fire-pans, all from a talent of pure gold.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain with itemized description"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.25.31",
+"type": "repetition",
+"note": "verbatim execution of the lampstand instruction (Exod.25.31-39)",
+"to": [
+"Exod.25.31a"
+]
+},
+{
+"ref": "Exod.25.39",
+"type": "repetition",
+"note": "כִּכָּר זָהָב טָהוֹר",
+"to": [
+"Exod.25.31a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Ancient Near Eastern talent weight standards; archaeology of lampstands",
+"keyTerms": [
+{
+"lemma": "מְנוֹרָה",
+"gloss": "lampstand"
+},
+{
+"lemma": "כִּכָּר",
+"gloss": "talent"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+}
+]
+},
+{
+"id": "Exod.37.25a",
+"ref": "Exod.37.25",
+"end": "Exod.37.28",
+"heb": "וַיַּעַשׂ אֶת־מִזְבַּח הַקְּטֹרֶת עֲצֵי שִׁטִּים אַמָּה אָרְכּוֹ וְאַמָּה רָחְבּוֹ רָבוּעַ וְאַמָּתַיִם קֹמָתוֹ",
+"gloss": "And he made the altar of incense of acacia wood, a cubit its length and a cubit its width, square, and two cubits its height",
+"claim": "The narrator states that the acacia incense altar, one cubit square and two high with horns of one piece, was overlaid with pure gold, given a gold rim and two rings, and gold-overlaid poles.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.30.1",
+"type": "repetition",
+"note": "verbatim execution of the incense altar instruction (Exod.30.1-5)",
+"to": [
+"Exod.30.1a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Horned incense altars from Iron Age sites (e.g., Arad, Megiddo, Tel Miqne)",
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The two stone incense altars at Arad corroborate incense altars in a Judahite shrine. They are stone, without horns or gold overlay.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+}
+]
+},
+{
+"id": "Exod.37.29a",
+"ref": "Exod.37.29",
+"end": "Exod.37.29",
+"heb": "וַיַּעַשׂ אֶת־שֶׁמֶן הַמִּשְׁחָה קֹדֶשׁ וְאֶת־קְטֹרֶת הַסַּמִּים טָהוֹר מַעֲשֵׂה רֹקֵחַ",
+"gloss": "And he made the anointing oil, holy, and the incense of spices, pure, the work of a perfumer",
+"claim": "The narrator states that the holy anointing oil and pure spice incense were made by perfumer's craft.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report",
+"criterion": "single wayyiqtol clause closing a petucha"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.30.25",
+"type": "repetition",
+"note": "שֶׁמֶן מִשְׁחַת־קֹדֶשׁ … מַעֲשֵׂה רֹקֵחַ",
+"to": [
+"Exod.30.22a"
+]
+},
+{
+"ref": "Exod.30.35",
+"type": "repetition",
+"note": "קְטֹרֶת … מַעֲשֵׂה רוֹקֵחַ … טָהוֹר קֹדֶשׁ",
+"to": [
+"Exod.30.34a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "מִשְׁחָה",
+"gloss": "anointing"
+},
+{
+"lemma": "קְטֹרֶת",
+"gloss": "incense"
+},
+{
+"lemma": "רֹקֵחַ",
+"gloss": "perfumer"
+}
+]
+},
+{
+"id": "Exod.38.1a",
+"ref": "Exod.38.1",
+"end": "Exod.38.7",
+"heb": "וַיַּעַשׂ אֶת־מִזְבַּח הָעֹלָה עֲצֵי שִׁטִּים חָמֵשׁ אַמּוֹת אָרְכּוֹ … נְבוּב לֻחֹת עָשָׂה אֹתוֹ",
+"gloss": "And he made the altar of burnt offering of acacia wood, five cubits its length … hollow, of boards, he made it",
+"claim": "The narrator states that the burnt-offering altar was made of acacia, five cubits square and three high, with horns of one piece, overlaid with bronze, with bronze utensils, a bronze grating, four rings, bronze-overlaid poles, and hollow of boards.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol chain"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.27.1",
+"type": "repetition",
+"note": "verbatim execution of the altar instruction (Exod.27.1-8)",
+"to": [
+"Exod.27.1a"
+]
+},
+{
+"ref": "Exod.27.8",
+"type": "repetition",
+"note": "נְבוּב לֻחֹת",
+"to": [
+"Exod.27.1a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Archaeology of horned altars (e.g., Beersheba, Arad)",
+"flag": {
+"reason": "כַּרְכֹּב and נְבוּב are rare technical terms."
+},
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad courtyard altar measures about 2.4 metres square, close to five cubits as Aharoni noted, corroborating a square altar of that size. It was built of earth and field stones, not bronze-covered acacia, and its stratigraphy has been revised.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+},
+{
+"key": "tel_beersheba",
+"relation": "corroborates",
+"note": "The Beersheba altar corroborates the horned altar form, with horns integral to the corner blocks. It is of hewn stone and smaller than five cubits square.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "נְחֹשֶׁת",
+"gloss": "bronze"
+}
+]
+},
+{
+"id": "Exod.38.8a",
+"ref": "Exod.38.8",
+"end": "Exod.38.8",
+"heb": "וַיַּעַשׂ אֵת הַכִּיּוֹר נְחֹשֶׁת … בְּמַרְאֹת הַצֹּבְאֹת אֲשֶׁר צָבְאוּ פֶּתַח אֹהֶל מוֹעֵד",
+"gloss": "And he made the laver of bronze and its stand of bronze, from the mirrors of the serving women who served at the entrance of the Tent of Meeting",
+"claim": "The narrator states that the bronze laver and its stand were made from the mirrors of the women who served at the entrance of the Tent of Meeting.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "construction report",
+"criterion": "single wayyiqtol clause with relative clause; closes setuma"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "1Sam.2.22",
+"type": "repetition",
+"note": "הַנָּשִׁים הַצֹּבְאוֹת פֶּתַח אֹהֶל מוֹעֵד",
+"to": [
+"1Sam.2.22a"
+]
+},
+{
+"ref": "Exod.30.18",
+"type": "back_reference",
+"note": "כִּיּוֹר נְחֹשֶׁת וְכַנּוֹ נְחֹשֶׁת",
+"to": [
+"Exod.30.17a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified). LXX is also known to differ in this verse (unverified).",
+"metaCandidate": "Bronze hand-mirrors from Egypt and the Levant (Late Bronze/Iron Age)",
+"flag": {
+"reason": "הַצֹּבְאֹת (women 'serving/assembling') uncertain; reference to service at the Tent of Meeting precedes the narrated erection of the tabernacle (40.17)."
+},
+"keyTerms": [
+{
+"lemma": "כִּיּוֹר",
+"gloss": "basin"
+},
+{
+"lemma": "מַרְאָה",
+"gloss": "mirror"
+},
+{
+"lemma": "צָבָא",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Exod.38.9a",
+"ref": "Exod.38.9",
+"end": "Exod.38.17",
+"heb": "וַיַּעַשׂ אֶת־הֶחָצֵר לִפְאַת נֶגֶב תֵּימָנָה קַלְעֵי הֶחָצֵר שֵׁשׁ מָשְׁזָר מֵאָה בָּאַמָּה",
+"gloss": "And he made the court: for the south side, southward, hangings of the court of twisted linen, a hundred cubits",
+"claim": "The narrator states that the court was made with linen hangings: 100 cubits south and north with twenty pillars and bronze sockets each, 50 west with ten pillars, and the east side of 50 cubits with 15-cubit hangings on each side of the gate, pillars with silver hooks, bands and capitals.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "wayyiqtol + list of measurements by compass side"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.27.9",
+"type": "repetition",
+"note": "verbatim execution of the court instruction (Exod.27.9-17)",
+"to": [
+"Exod.27.9a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "חָצֵר",
+"gloss": "court"
+},
+{
+"lemma": "קֶלַע",
+"gloss": "hanging"
+},
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+}
+]
+},
+{
+"id": "Exod.38.18a",
+"ref": "Exod.38.18",
+"end": "Exod.38.20",
+"heb": "וּמָסַךְ שַׁעַר הֶחָצֵר מַעֲשֵׂה רֹקֵם … וְכָל־הַיְתֵדֹת לַמִּשְׁכָּן וְלֶחָצֵר סָבִיב נְחֹשֶׁת",
+"gloss": "And the screen of the gate of the court, embroidered work … and all the pegs for the dwelling and for the court around were bronze",
+"claim": "The narrator states that the court gate screen was embroidered, 20 cubits long and 5 high, on four pillars with bronze sockets and silver hooks, and that all the pegs of dwelling and court were bronze.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "construction report",
+"criterion": "nominal descriptive clauses continuing the report; closes setuma"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.27.16",
+"type": "repetition",
+"note": "מָסַךְ … עֶשְׂרִים אַמָּה … מַעֲשֵׂה רֹקֵם",
+"to": [
+"Exod.27.9a"
+]
+},
+{
+"ref": "Exod.27.19",
+"type": "repetition",
+"note": "וְכָל־יִתְדֹתָיו וְכָל־יִתְדֹת הֶחָצֵר נְחֹשֶׁת",
+"to": [
+"Exod.27.9a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+},
+{
+"lemma": "מָסָךְ",
+"gloss": "screen"
+},
+{
+"lemma": "יָתֵד",
+"gloss": "peg"
+}
+]
+},
+{
+"id": "Exod.38.21a",
+"ref": "Exod.38.21",
+"end": "Exod.38.23",
+"heb": "אֵלֶּה פְקוּדֵי הַמִּשְׁכָּן מִשְׁכַּן הָעֵדֻת אֲשֶׁר פֻּקַּד עַל־פִּי מֹשֶׁה … וּבְצַלְאֵל … עָשָׂה אֵת כָּל־אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "These are the accounts of the dwelling, the dwelling of the testimony, which were reckoned at the mouth of Moses, the service of the Levites by the hand of Ithamar son of Aaron the priest … and Bezalel … made all that YHWH commanded Moses",
+"claim": "The narrator heads an account (inventory) of the dwelling of the testimony, reckoned at Moses' command by the Levites under Ithamar son of Aaron, and states that Bezalel of Judah made all that YHWH commanded Moses, with Oholiab of Dan as engraver, designer and embroiderer.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "list heading / colophon",
+"criterion": "deictic heading אֵלֶּה פְקוּדֵי + relative clause"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.31.2",
+"type": "back_reference",
+"note": "בְּצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה",
+"to": [
+"Exod.31.1a"
+]
+},
+{
+"ref": "Exod.31.6",
+"type": "back_reference",
+"note": "אָהֳלִיאָב בֶּן־אֲחִיסָמָךְ לְמַטֵּה־דָן",
+"to": [
+"Exod.31.6a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "פְקוּדֵי may mean 'accounts/reckonings' or 'appointments'; the Levites are mentioned before their appointment is narrated (Num 3-4)."
+},
+"keyTerms": [
+{
+"lemma": "פְּקוּדִים",
+"gloss": "accounts"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Exod.38.24a",
+"ref": "Exod.38.24",
+"end": "Exod.38.28",
+"heb": "וַיְהִי זְהַב הַתְּנוּפָה תֵּשַׁע וְעֶשְׂרִים כִּכָּר … וְכֶסֶף פְּקוּדֵי הָעֵדָה מְאַת כִּכָּר וְאֶלֶף וּשְׁבַע מֵאוֹת וַחֲמִשָּׁה וְשִׁבְעִים שֶׁקֶל … לְשֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים",
+"gloss": "And the gold of the wave-offering was twenty-nine talents and seven hundred and thirty shekels … and the silver of those counted of the congregation a hundred talents and one thousand seven hundred seventy-five shekels … a beka per head … for six hundred three thousand five hundred fifty",
+"claim": "The narrator states that the gold used was 29 talents 730 shekels by the sanctuary shekel; the silver from the census was 100 talents 1,775 shekels, a beka (half-shekel) per head for 603,550 men aged twenty and up; the 100 talents were cast into 100 sockets (one talent each) and the 1,775 shekels made hooks, capitals and bands.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "inventory / accounts list",
+"criterion": "verbless and wayyiqtol clauses with numerical totals"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Num.1.46",
+"type": "repetition",
+"note": "verbatim total שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים",
+"to": [
+"Num.1.44a"
+]
+},
+{
+"ref": "Exod.30.13",
+"type": "back_reference",
+"note": "מַחֲצִית הַשֶּׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ … הָעֹבֵר עַל־הַפְּקֻדִים",
+"to": [
+"Exod.30.11a"
+]
+},
+{
+"ref": "Exod.30.14",
+"type": "back_reference",
+"note": "מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה",
+"to": [
+"Exod.30.11a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Ancient Near Eastern weight systems (talent-shekel ratio; the figures imply 3,000 shekels to the talent: 603,550 half-shekels = 100 talents + 1,775 shekels); beka weights inscribed בקע found in Judah",
+"flag": {
+"reason": "The census assumed here is narrated only in Num 1; the figures are internally arithmetic (3,000 shekels per talent)."
+},
+"meta": [
+{
+"key": "judahite_weights",
+"relation": "corroborates",
+"note": "Judahite weights marked bq' corroborate the beka as a half-shekel unit. The talent and the census totals are not attested by the weights.",
+"basis": "direct",
+"uncertain": false,
+"name": "Inscribed Judahite weights (shekel, beqa', gerah, nesef)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "כִּכָּר",
+"gloss": "talent"
+},
+{
+"lemma": "בֶּקַע",
+"gloss": "half-shekel"
+}
+]
+},
+{
+"id": "Exod.38.29a",
+"ref": "Exod.38.29",
+"end": "Exod.38.31",
+"heb": "וּנְחֹשֶׁת הַתְּנוּפָה שִׁבְעִים כִּכָּר וְאַלְפַּיִם וְאַרְבַּע־מֵאוֹת שָׁקֶל וַיַּעַשׂ בָּהּ אֶת־אַדְנֵי פֶּתַח אֹהֶל מוֹעֵד",
+"gloss": "And the bronze of the wave-offering was seventy talents and two thousand four hundred shekels; and he made with it the sockets of the entrance of the Tent of Meeting",
+"claim": "The narrator states that the bronze offering was 70 talents 2,400 shekels and was used for the entrance sockets, the bronze altar and its grating and utensils, the court sockets and all pegs.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "inventory / accounts list",
+"criterion": "verbless total + wayyiqtol use-list"
+},
+"setting": "construction of the sanctuary",
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Ancient Near Eastern metal-working and copper production (e.g., Timna, Faynan)",
+"meta": [
+{
+"key": "timna",
+"relation": "silent",
+"note": "Timna attests Egyptian-sponsored copper mining in the 13th-12th centuries and Iron Age smelting, showing copper was produced nearby. It neither attests nor conflicts with the bronze offering.",
+"basis": "direct",
+"uncertain": false,
+"name": "Timna Valley copper mines and Hathor shrine",
+"tier": 2
+},
+{
+"key": "faynan",
+"relation": "silent",
+"note": "Faynan attests large-scale Iron Age copper production in the Arabah, showing copper was available in the region. It neither attests nor conflicts with the bronze offering.",
+"basis": "direct",
+"uncertain": false,
+"name": "Faynan (Feinan / biblical Punon) copper district",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נְחֹשֶׁת",
+"gloss": "bronze"
+},
+{
+"lemma": "תְּנוּפָה",
+"gloss": "wave offering"
+}
+]
+},
+{
+"id": "Exod.39.1a",
+"ref": "Exod.39.1",
+"end": "Exod.39.1",
+"heb": "עָשׂוּ בִגְדֵי־שְׂרָד לְשָׁרֵת בַּקֹּדֶשׁ וַיַּעֲשׂוּ אֶת־בִּגְדֵי הַקֹּדֶשׁ אֲשֶׁר לְאַהֲרֹן כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "They made woven garments for serving in the sanctuary, and they made the holy garments which are for Aaron, as YHWH commanded Moses",
+"claim": "The narrator states that from blue, purple and scarlet yarn they made service garments and Aaron's holy garments, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "construction report with compliance formula",
+"criterion": "qatal/wayyiqtol + כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.2",
+"type": "repetition",
+"note": "בִגְדֵי־קֹדֶשׁ לְאַהֲרֹן",
+"to": [
+"Exod.28.1a"
+]
+},
+{
+"ref": "Exod.31.10",
+"type": "repetition",
+"note": "בִּגְדֵי הַשְּׂרָד",
+"to": [
+"Exod.31.6a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "שְׂרָד is a rare word (woven/plaited?)."
+},
+"keyTerms": [
+{
+"lemma": "בֶּגֶד",
+"gloss": "garment"
+},
+{
+"lemma": "שְׂרָד",
+"gloss": "service"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+}
+]
+},
+{
+"id": "Exod.39.2a",
+"ref": "Exod.39.2",
+"end": "Exod.39.7",
+"heb": "וַיַּעַשׂ אֶת־הָאֵפֹד זָהָב … וַיְרַקְּעוּ אֶת־פַּחֵי הַזָּהָב וְקִצֵּץ פְּתִילִם … אַבְנֵי זִכָּרוֹן לִבְנֵי יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And he made the ephod of gold … and they hammered out the sheets of gold and cut threads … stones of remembrance for the sons of Israel, as YHWH commanded Moses",
+"claim": "The narrator states that the ephod was made of gold, blue, purple, scarlet and linen, with gold beaten into sheets and cut into threads woven in, with shoulder pieces and band, and onyx stones engraved with the names of Israel's sons set on the shoulders as stones of remembrance, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report with compliance formula",
+"criterion": "wayyiqtol chain + כַּאֲשֶׁר צִוָּה formula"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.6",
+"type": "repetition",
+"note": "execution of the ephod instruction (Exod.28.6-12)",
+"to": [
+"Exod.28.6a"
+]
+},
+{
+"ref": "Exod.28.12",
+"type": "repetition",
+"note": "אַבְנֵי זִכָּרֹן לִבְנֵי יִשְׂרָאֵל",
+"to": [
+"Exod.28.6a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Gold-thread weaving in ancient Egyptian textiles; seal-engraving (פִּתּוּחֵי חוֹתָם) technique",
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+},
+{
+"lemma": "שֹׁהַם",
+"gloss": "onyx"
+}
+]
+},
+{
+"id": "Exod.39.8a",
+"ref": "Exod.39.8",
+"end": "Exod.39.21",
+"heb": "וַיַּעַשׂ אֶת־הַחֹשֶׁן … וַיְמַלְאוּ־בוֹ אַרְבָּעָה טוּרֵי אָבֶן … וְהָאֲבָנִים עַל־שְׁמֹת בְּנֵי־יִשְׂרָאֵל הֵנָּה שְׁתֵּים עֶשְׂרֵה … כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And he made the breastpiece … and they filled in it four rows of stone … and the stones were according to the names of the sons of Israel, twelve … as YHWH commanded Moses",
+"claim": "The narrator states that the breastpiece, a span square and doubled, was made with four rows of named stones, twelve in all, engraved with the names of the twelve tribes, with gold chains, settings and rings binding it to the ephod with a blue cord so it would not slip, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report with list and compliance formula",
+"criterion": "wayyiqtol chain + list of stones + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.15",
+"type": "repetition",
+"note": "execution of the breastpiece instruction (Exod.28.15-28)",
+"to": [
+"Exod.28.15a"
+]
+},
+{
+"ref": "Exod.28.17",
+"type": "repetition",
+"note": "identical list of stones אֹדֶם פִּטְדָה וּבָרֶקֶת …",
+"to": [
+"Exod.28.15a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified). SP is also known to add after 39.21 a notice on making the Urim and Thummim (unverified).",
+"metaCandidate": "Identification of ancient gemstones; engraved seal stones in the ancient Near East",
+"flag": {
+"reason": "Several stone names (לֶשֶׁם, שְׁבוֹ, תַּרְשִׁישׁ, יָהֲלֹם) are of uncertain identification."
+},
+"keyTerms": [
+{
+"lemma": "חֹשֶׁן",
+"gloss": "breastpiece"
+},
+{
+"lemma": "אֶבֶן",
+"gloss": "stone"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+}
+]
+},
+{
+"id": "Exod.39.22a",
+"ref": "Exod.39.22",
+"end": "Exod.39.26",
+"heb": "וַיַּעַשׂ אֶת־מְעִיל הָאֵפֹד … פַּעֲמֹן וְרִמֹּן פַּעֲמֹן וְרִמֹּן עַל־שׁוּלֵי הַמְּעִיל סָבִיב לְשָׁרֵת כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And he made the robe of the ephod … a bell and a pomegranate, a bell and a pomegranate, on the hem of the robe all around, for serving, as YHWH commanded Moses",
+"claim": "The narrator states that the all-blue woven robe of the ephod was made with a reinforced neck opening that would not tear, and pomegranates of yarn alternating with pure-gold bells around the hem for ministering, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report with compliance formula",
+"criterion": "wayyiqtol chain + כַּאֲשֶׁר צִוָּה; closes setuma"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.31",
+"type": "repetition",
+"note": "execution of the robe instruction (Exod.28.31-35)",
+"to": [
+"Exod.28.31a"
+]
+},
+{
+"ref": "Exod.28.34",
+"type": "repetition",
+"note": "פַּעֲמֹן זָהָב וְרִמּוֹן פַּעֲמֹן זָהָב וְרִמּוֹן",
+"to": [
+"Exod.28.31a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "תַחְרָא is a rare word (a kind of garment/armor opening)."
+},
+"keyTerms": [
+{
+"lemma": "מְעִיל",
+"gloss": "robe"
+},
+{
+"lemma": "פַּעֲמֹן",
+"gloss": "bell"
+},
+{
+"lemma": "רִמּוֹן",
+"gloss": "pomegranate"
+}
+]
+},
+{
+"id": "Exod.39.27a",
+"ref": "Exod.39.27",
+"end": "Exod.39.29",
+"heb": "וַיַּעֲשׂוּ אֶת־הַכָּתְנֹת שֵׁשׁ … וְאֶת־הָאַבְנֵט … מַעֲשֵׂה רֹקֵם כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And they made the tunics of linen … and the sash … embroidered work, as YHWH commanded Moses",
+"claim": "The narrator states that linen tunics for Aaron and his sons, the turban, headbands, linen breeches and the embroidered sash were made, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "construction report with compliance formula",
+"criterion": "wayyiqtol + accusative list + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.39",
+"type": "repetition",
+"note": "הַכְּתֹנֶת שֵׁשׁ … מִצְנֶפֶת שֵׁשׁ … וְאַבְנֵט … מַעֲשֵׂה רֹקֵם",
+"to": [
+"Exod.28.39a"
+]
+},
+{
+"ref": "Exod.28.42",
+"type": "repetition",
+"note": "מִכְנְסֵי־בָד",
+"to": [
+"Exod.28.39a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "כֻּתֹּנֶת",
+"gloss": "tunic"
+},
+{
+"lemma": "מִצְנֶפֶת",
+"gloss": "turban"
+},
+{
+"lemma": "מִכְנָסַיִם",
+"gloss": "breeches"
+}
+]
+},
+{
+"id": "Exod.39.30a",
+"ref": "Exod.39.30",
+"end": "Exod.39.31",
+"heb": "וַיַּעֲשׂוּ אֶת־צִיץ נֵזֶר־הַקֹּדֶשׁ זָהָב טָהוֹר וַיִּכְתְּבוּ עָלָיו מִכְתַּב פִּתּוּחֵי חוֹתָם קֹדֶשׁ לַיהוָה",
+"gloss": "And they made the plate of the holy diadem of pure gold and wrote upon it a writing of seal engravings: Holy to YHWH",
+"claim": "The narrator states that the plate of the holy diadem was made of pure gold and inscribed in seal-engraving with 'Holy to YHWH', fastened with a blue cord to the turban, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "construction report with inscription",
+"criterion": "wayyiqtol + quoted inscription + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.28.36",
+"type": "repetition",
+"note": "צִיץ זָהָב טָהוֹר וּפִתַּחְתָּ עָלָיו פִּתּוּחֵי חֹתָם קֹדֶשׁ לַיהוָה",
+"to": [
+"Exod.28.36a"
+]
+},
+{
+"ref": "Zech.14.20",
+"type": "repetition",
+"note": "קֹדֶשׁ לַיהוָה inscribed formula",
+"to": [
+"Zech.14.20a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"metaCandidate": "Inscribed gold/silver objects and seal-script engraving in the Iron Age Levant",
+"keyTerms": [
+{
+"lemma": "צִיץ",
+"gloss": "plate"
+},
+{
+"lemma": "נֵזֶר",
+"gloss": "diadem"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+}
+]
+},
+{
+"id": "Exod.39.32a",
+"ref": "Exod.39.32",
+"end": "Exod.39.32",
+"heb": "וַתֵּכֶל כָּל־עֲבֹדַת מִשְׁכַּן אֹהֶל מוֹעֵד וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ",
+"gloss": "And all the work of the dwelling of the Tent of Meeting was finished, and the sons of Israel did according to all that YHWH commanded Moses; so they did",
+"claim": "The narrator states that all the work of the dwelling of the Tent of Meeting was finished and that Israel did exactly as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative summary with compliance formula",
+"criterion": "wayyiqtol + כְּכֹל אֲשֶׁר צִוָּה … כֵּן עָשׂוּ; closes petucha"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Gen.2.1",
+"type": "repetition",
+"note": "וַיְכֻלּוּ / וַתֵּכֶל (root כלה, completion of a work)",
+"to": [
+"Gen.2.1a"
+]
+},
+{
+"ref": "Gen.6.22",
+"type": "formula",
+"note": "כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה",
+"to": [
+"Gen.6.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּלָה",
+"gloss": "finish"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Exod.39.32a -> Gen.2.1: כלה",
+"link_words_not_in_target: Exod.39.32a -> Gen.2.1: וַתֵּכֶל"
+]
+},
+{
+"id": "Exod.39.33a",
+"ref": "Exod.39.33",
+"end": "Exod.39.41",
+"heb": "וַיָּבִיאוּ אֶת־הַמִּשְׁכָּן אֶל־מֹשֶׁה אֶת־הָאֹהֶל וְאֶת־כָּל־כֵּלָיו …",
+"gloss": "And they brought the dwelling to Moses, the tent and all its vessels …",
+"claim": "The narrator states that Israel brought to Moses the dwelling and every component: tent, clasps, boards, bars, pillars, sockets, coverings, veil, ark of the testimony, kapporet, table, bread of presence, lampstand, golden altar, oil, incense, screen, bronze altar, laver, court hangings and the service and holy garments.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "inventory list",
+"criterion": "wayyiqtol followed by accusative list"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Exod.35.11",
+"type": "repetition",
+"note": "parallel inventory list אֶת־הַמִּשְׁכָּן אֶת־אָהֳלוֹ … קְרָסָיו … קְרָשָׁיו",
+"to": [
+"Exod.35.10a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "Ketiv בריחו (qere בְּרִיחָיו) in 39.33."
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "אֹהֶל",
+"gloss": "tent"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "vessel"
+}
+]
+},
+{
+"id": "Exod.39.42a",
+"ref": "Exod.39.42",
+"end": "Exod.39.43",
+"heb": "כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ … וַיַּרְא מֹשֶׁה אֶת־כָּל־הַמְּלָאכָה וְהִנֵּה עָשׂוּ אֹתָהּ … וַיְבָרֶךְ אֹתָם מֹשֶׁה",
+"gloss": "According to all that YHWH commanded Moses, so the sons of Israel did all the work; and Moses saw all the work, and behold, they had done it as YHWH commanded … and Moses blessed them",
+"claim": "The narrator states that Israel did all the work exactly as YHWH commanded Moses, that Moses inspected all the work and saw it done as commanded, and that Moses blessed them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative summary with compliance formula",
+"criterion": "compliance formula + wayyiqtol with הִנֵּה; closes petucha"
+},
+"setting": "construction of the sanctuary",
+"links": [
+{
+"ref": "Gen.1.31",
+"type": "repetition",
+"note": "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה / וַיַּרְא מֹשֶׁה אֶת־כָּל־הַמְּלָאכָה וְהִנֵּה",
+"to": [
+"Gen.1.31a"
+]
+},
+{
+"ref": "Gen.2.3",
+"type": "repetition",
+"note": "וַיְבָרֶךְ after completed מְלָאכָה",
+"to": [
+"Gen.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֲבֹדָה",
+"gloss": "work"
+},
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.39.42a -> Gen.2.3: מְלָאכָה"
+]
+},
+{
+"id": "Exod.40.1a",
+"ref": "Exod.40.1",
+"end": "Exod.40.8",
+"heb": "בְּיוֹם־הַחֹדֶשׁ הָרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ תָּקִים אֶת־מִשְׁכַּן אֹהֶל מוֹעֵד וְשַׂמְתָּ שָׁם אֵת אֲרוֹן הָעֵדוּת",
+"gloss": "On the day of the first month, on the first of the month, you shall raise up the dwelling of the Tent of Meeting, and you shall place there the ark of the testimony",
+"claim": "YHWH commands Moses to erect the dwelling of the Tent of Meeting on the first day of the first month and to place the ark of the testimony behind the veil, the table, lampstand, golden altar, entrance screen, burnt-offering altar, laver with water, and court with its gate screen.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "וַיְדַבֵּר יְהוָה … לֵּאמֹר + yiqtol + weqatal instruction chain"
+},
+"setting": "the camp at Sinai",
+"links": [
+{
+"ref": "Exod.40.17",
+"type": "fulfillment",
+"note": "בַּחֹדֶשׁ הָרִאשׁוֹן … בְּאֶחָד לַחֹדֶשׁ הוּקַם הַמִּשְׁכָּן",
+"to": [
+"Exod.40.17a"
+]
+},
+{
+"ref": "Exod.26.33",
+"type": "back_reference",
+"note": "placement of the ark behind the veil",
+"to": [
+"Exod.26.31a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"keyTerms": [
+{
+"lemma": "קוּם",
+"gloss": "erect"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+}
+]
+},
+{
+"id": "Exod.40.9a",
+"ref": "Exod.40.9",
+"end": "Exod.40.11",
+"heb": "וּמָשַׁחְתָּ אֶת־הַמִּשְׁכָּן … וְקִדַּשְׁתָּ אֹתוֹ … וְהָיָה הַמִּזְבֵּחַ קֹדֶשׁ קָדָשִׁים",
+"gloss": "And you shall anoint the dwelling and all that is in it and sanctify it and all its vessels, and it shall be holy … and the altar shall be holy of holies",
+"claim": "YHWH commands Moses to anoint and sanctify the dwelling and its vessels, the burnt-offering altar and its vessels, and the laver and its stand, declaring that the altar shall be most holy.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal instruction chain with resultative וְהָיָה"
+},
+"setting": "the camp at Sinai",
+"priority": {
+"heb": "וְהָיָה הַמִּזְבֵּחַ קֹדֶשׁ קָדָשִׁים",
+"note": "Superlative construct: the altar is ranked 'holy of holies' (most holy).",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.29.37",
+"type": "repetition",
+"note": "וְהָיָה הַמִּזְבֵּחַ קֹדֶשׁ קָדָשִׁים",
+"to": [
+"Exod.29.35a"
+]
+},
+{
+"ref": "Exod.30.26",
+"type": "back_reference",
+"note": "וּמָשַׁחְתָּ בוֹ אֶת־אֹהֶל מוֹעֵד",
+"to": [
+"Exod.30.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Exod.40.12a",
+"ref": "Exod.40.12",
+"end": "Exod.40.15",
+"heb": "וְהִלְבַּשְׁתָּ אֶת־אַהֲרֹן … וְכִהֵן לִי … וְהָיְתָה לִהְיֹת לָהֶם מָשְׁחָתָם לִכְהֻנַּת עוֹלָם לְדֹרֹתָם",
+"gloss": "And you shall clothe Aaron with the holy garments and anoint him and sanctify him, and he shall serve as priest to me … and their anointing shall be for them a perpetual priesthood throughout their generations",
+"claim": "YHWH commands Moses to bring Aaron and his sons to the Tent entrance, wash them, clothe and anoint them so that they serve Him as priests, and declares that their anointing shall be a perpetual priesthood for their generations.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "weqatal chain with purpose/result weqatal (וְכִהֵן לִי) and infinitive clause"
+},
+"setting": "the camp at Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְהָיְתָה לִהְיֹת לָהֶם מָשְׁחָתָם לִכְהֻנַּת עוֹלָם",
+"gloss": "and their anointing shall be for them for an everlasting priesthood",
+"class": "result",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.29.9",
+"type": "repetition",
+"note": "וְהָיְתָה לָהֶם כְּהֻנָּה לְחֻקַּת עוֹלָם",
+"to": [
+"Exod.29.4a"
+]
+},
+{
+"ref": "Exod.28.41",
+"type": "repetition",
+"note": "וּמָשַׁחְתָּ אֹתָם … וְקִדַּשְׁתָּ אֹתָם וְכִהֲנוּ לִי",
+"to": [
+"Exod.28.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רָחַץ",
+"gloss": "wash"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "כְּהֻנָּה",
+"gloss": "priesthood"
+}
+]
+},
+{
+"id": "Exod.40.16a",
+"ref": "Exod.40.16",
+"end": "Exod.40.16",
+"heb": "וַיַּעַשׂ מֹשֶׁה כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֹתוֹ כֵּן עָשָׂה",
+"gloss": "And Moses did according to all that YHWH commanded him; so he did",
+"claim": "The narrator states that Moses did all that YHWH commanded him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "compliance notice",
+"criterion": "wayyiqtol + compliance formula; closes setuma"
+},
+"setting": "the camp at Sinai",
+"links": [
+{
+"ref": "Gen.6.22",
+"type": "formula",
+"note": "וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה",
+"to": [
+"Gen.6.22a"
+]
+},
+{
+"ref": "Exod.39.32",
+"type": "formula",
+"note": "כְּכֹל אֲשֶׁר צִוָּה … כֵּן עָשׂוּ",
+"to": [
+"Exod.39.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Exod.40.17a",
+"ref": "Exod.40.17",
+"end": "Exod.40.19",
+"heb": "וַיְהִי בַּחֹדֶשׁ הָרִאשׁוֹן בַּשָּׁנָה הַשֵּׁנִית בְּאֶחָד לַחֹדֶשׁ הוּקַם הַמִּשְׁכָּן",
+"gloss": "And it was in the first month, in the second year, on the first of the month, the dwelling was raised up",
+"claim": "The narrator dates the erection of the dwelling to the first day of the first month of the second year and states that Moses set up its sockets, boards, bars and pillars and spread the tent and covering over it, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dated narrative with compliance formula",
+"criterion": "וַיְהִי + date formula + wayyiqtol chain + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "the camp at Sinai",
+"links": [
+{
+"ref": "Exod.40.2",
+"type": "fulfillment",
+"note": "date בְּיוֹם־הַחֹדֶשׁ הָרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ",
+"to": [
+"Exod.40.1a"
+]
+},
+{
+"ref": "Num.7.1",
+"type": "back_reference",
+"note": "בְּיוֹם כַּלּוֹת מֹשֶׁה לְהָקִים אֶת־הַמִּשְׁכָּן",
+"to": [
+"Num.7.1a"
+]
+},
+{
+"ref": "Num.9.15",
+"type": "back_reference",
+"note": "וּבְיוֹם הָקִים אֶת־הַמִּשְׁכָּן",
+"to": [
+"Num.9.15a"
+]
+}
+],
+"divergence": "The Greek (LXX) account of Exod 35-40 is known to differ substantially from the Masoretic text in order and extent (unverified).",
+"flag": {
+"reason": "'Second year' is counted from the exodus by implication (cf. Exod.19.1); the text does not state the epoch."
+},
+"keyTerms": [
+{
+"lemma": "קוּם",
+"gloss": "erect"
+},
+{
+"lemma": "מִשְׁכָּן",
+"gloss": "tabernacle"
+},
+{
+"lemma": "אֶדֶן",
+"gloss": "base"
+}
+]
+},
+{
+"id": "Exod.40.20a",
+"ref": "Exod.40.20",
+"end": "Exod.40.21",
+"heb": "וַיִּקַּח וַיִּתֵּן אֶת־הָעֵדֻת אֶל־הָאָרֹן … וַיָּסֶךְ עַל אֲרוֹן הָעֵדוּת כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And he took and put the testimony into the ark … and screened the ark of the testimony, as YHWH commanded Moses",
+"claim": "The narrator states that Moses put the testimony into the ark, set the poles and the kapporet on it, brought it into the dwelling and hung the veil to screen it, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative with compliance formula",
+"criterion": "wayyiqtol chain + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "the dwelling",
+"links": [
+{
+"ref": "Exod.25.16",
+"type": "fulfillment",
+"note": "וְנָתַתָּ אֶל־הָאָרֹן אֵת הָעֵדֻת אֲשֶׁר אֶתֵּן אֵלֶיךָ",
+"to": [
+"Exod.25.10a"
+]
+},
+{
+"ref": "Exod.25.21",
+"type": "fulfillment",
+"note": "וְאֶל־הָאָרֹן תִּתֵּן אֶת־הָעֵדֻת",
+"to": [
+"Exod.25.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "כַּפֹּרֶת",
+"gloss": "mercy seat"
+}
+]
+},
+{
+"id": "Exod.40.22a",
+"ref": "Exod.40.22",
+"end": "Exod.40.27",
+"heb": "וַיִּתֵּן אֶת־הַשֻּׁלְחָן … וַיַּעַל הַנֵּרֹת לִפְנֵי יְהוָה … וַיַּקְטֵר עָלָיו קְטֹרֶת סַמִּים כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+"gloss": "And he put the table … and set up the lamps before YHWH … and burned on it incense of spices, as YHWH commanded Moses",
+"claim": "The narrator states that Moses placed the table on the north side outside the veil and arranged bread on it, placed the lampstand on the south side opposite the table and lit the lamps, placed the golden altar before the veil and burned incense on it, each as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with repeated compliance formula",
+"criterion": "wayyiqtol chains each closed by כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+},
+"setting": "the dwelling",
+"links": [
+{
+"ref": "Exod.26.35",
+"type": "fulfillment",
+"note": "table north (צָפוֹן) and lampstand south (תֵּימָנָה/נֶגְבָּה)",
+"to": [
+"Exod.26.31a"
+]
+},
+{
+"ref": "Exod.40.4",
+"type": "fulfillment",
+"note": "וְעָרַכְתָּ אֶת־עֶרְכּוֹ / וַיַּעֲרֹךְ … עֵרֶךְ",
+"to": [
+"Exod.40.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֻׁלְחָן",
+"gloss": "table"
+},
+{
+"lemma": "נֵר",
+"gloss": "lamp"
+},
+{
+"lemma": "קָטַר",
+"gloss": "burn incense"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.40.22a -> Exod.26.35: נֶגְבָּה",
+"link_words_not_in_target: Exod.40.22a -> Exod.40.4: וַיַּעֲרֹךְ",
+"link_words_not_in_target: Exod.40.22a -> Exod.40.4: עֵרֶךְ"
+]
+},
+{
+"id": "Exod.40.28a",
+"ref": "Exod.40.28",
+"end": "Exod.40.32",
+"heb": "וְאֵת מִזְבַּח הָעֹלָה שָׂם … וַיַּעַל עָלָיו אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה … וְרָחֲצוּ מִמֶּנּוּ מֹשֶׁה וְאַהֲרֹן וּבָנָיו",
+"gloss": "And the altar of burnt offering he set … and offered on it the burnt offering and the grain offering … and Moses and Aaron and his sons would wash from it",
+"claim": "The narrator states that Moses set the entrance screen, set the burnt-offering altar at the entrance and offered burnt and grain offerings on it, set the laver with water, and that Moses, Aaron and his sons washed hands and feet from it whenever they entered the Tent or approached the altar, as YHWH commanded Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with customary clause and compliance formula",
+"criterion": "wayyiqtol chain + frequentative weqatal/yiqtol + כַּאֲשֶׁר צִוָּה"
+},
+"setting": "court of the dwelling",
+"links": [
+{
+"ref": "Exod.30.19",
+"type": "fulfillment",
+"note": "וְרָחֲצוּ אַהֲרֹן וּבָנָיו מִמֶּנּוּ אֶת־יְדֵיהֶם וְאֶת־רַגְלֵיהֶם",
+"to": [
+"Exod.30.17a"
+]
+},
+{
+"ref": "Exod.30.20",
+"type": "fulfillment",
+"note": "בְּבֹאָם אֶל־אֹהֶל מוֹעֵד … אוֹ בְגִשְׁתָּם אֶל־הַמִּזְבֵּחַ",
+"to": [
+"Exod.30.17a"
+]
+}
+],
+"flag": {
+"reason": "The frequentative וְרָחֲצוּ / יִרְחָצוּ describes recurrent practice beyond the day narrated; Moses is included among those washing."
+},
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "grain offering"
+},
+{
+"lemma": "כִּיּוֹר",
+"gloss": "basin"
+}
+]
+},
+{
+"id": "Exod.40.33a",
+"ref": "Exod.40.33",
+"end": "Exod.40.33",
+"heb": "וַיָּקֶם אֶת־הֶחָצֵר סָבִיב לַמִּשְׁכָּן וְלַמִּזְבֵּחַ … וַיְכַל מֹשֶׁה אֶת־הַמְּלָאכָה",
+"gloss": "And he raised up the court around the dwelling and the altar and set the screen of the gate of the court, and Moses finished the work",
+"claim": "The narrator states that Moses erected the court around the dwelling and altar, set the gate screen, and finished the work.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain closing with completion clause; petucha"
+},
+"setting": "court of the dwelling",
+"links": [
+{
+"ref": "Gen.2.2",
+"type": "repetition",
+"note": "וַיְכַל אֱלֹהִים … מְלַאכְתּוֹ / וַיְכַל מֹשֶׁה אֶת־הַמְּלָאכָה",
+"to": [
+"Gen.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָצֵר",
+"gloss": "court"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "finish"
+}
+]
+},
+{
+"id": "Exod.40.34a",
+"ref": "Exod.40.34",
+"end": "Exod.40.35",
+"heb": "וַיְכַס הֶעָנָן אֶת־אֹהֶל מוֹעֵד וּכְבוֹד יְהוָה מָלֵא אֶת־הַמִּשְׁכָּן וְלֹא־יָכֹל מֹשֶׁה לָבוֹא אֶל־אֹהֶל מוֹעֵד כִּי־שָׁכַן עָלָיו הֶעָנָן",
+"gloss": "And the cloud covered the Tent of Meeting, and the glory of YHWH filled the dwelling; and Moses was not able to enter the Tent of Meeting, for the cloud dwelt upon it, and the glory of YHWH filled the dwelling",
+"claim": "The narrator states that the cloud covered the Tent of Meeting and the glory of YHWH filled the dwelling, so that Moses could not enter because the cloud rested on it and the glory filled the dwelling.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol + participial clause + negated qatal with causal כִּי"
+},
+"setting": "the dwelling",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־שָׁכַן עָלָיו הֶעָנָן",
+"gloss": "for the cloud dwelt upon it",
+"class": "causal",
+"who": "narrator explaining Moses' inability"
+}
+],
+"links": [
+{
+"ref": "1Kgs.8.10",
+"type": "repetition",
+"note": "וְהֶעָנָן מָלֵא … כִּי־מָלֵא כְבוֹד־יְהוָה אֶת־בֵּית יְהוָה",
+"to": [
+"1Kgs.8.10a"
+]
+},
+{
+"ref": "1Kgs.8.11",
+"type": "repetition",
+"note": "וְלֹא־יָכְלוּ הַכֹּהֲנִים לַעֲמֹד … מִפְּנֵי הֶעָנָן",
+"to": [
+"1Kgs.8.10a"
+]
+},
+{
+"ref": "Exod.24.16",
+"type": "repetition",
+"note": "וַיִּשְׁכֹּן כְּבוֹד־יְהוָה … וַיְכַסֵּהוּ הֶעָנָן",
+"to": [
+"Exod.24.15a"
+]
+},
+{
+"ref": "Exod.25.8",
+"type": "fulfillment",
+"note": "וְשָׁכַנְתִּי בְּתוֹכָם / שָׁכַן (root שׁכן with the dwelling)",
+"to": [
+"Exod.25.8a"
+]
+},
+{
+"ref": "Exod.29.43",
+"type": "fulfillment",
+"note": "וְנִקְדַּשׁ בִּכְבֹדִי",
+"to": [
+"Exod.29.43a"
+]
+}
+],
+"flag": {
+"reason": "The fulfillment links to Exod.25.8/29.43 rest on shared roots (שׁכן, כבוד), not on an explicit fulfillment formula."
+},
+"keyTerms": [
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "מָלֵא",
+"gloss": "fill"
+}
+]
+},
+{
+"id": "Exod.40.36a",
+"ref": "Exod.40.36",
+"end": "Exod.40.38",
+"heb": "וּבְהֵעָלוֹת הֶעָנָן מֵעַל הַמִּשְׁכָּן יִסְעוּ בְּנֵי יִשְׂרָאֵל בְּכֹל מַסְעֵיהֶם … כִּי עֲנַן יְהוָה עַל־הַמִּשְׁכָּן יוֹמָם וְאֵשׁ תִּהְיֶה לַיְלָה בּוֹ לְעֵינֵי כָל־בֵּית־יִשְׂרָאֵל",
+"gloss": "And when the cloud was lifted from over the dwelling the sons of Israel would set out, in all their journeys … for the cloud of YHWH was over the dwelling by day, and fire would be in it by night, before the eyes of all the house of Israel in all their journeys",
+"claim": "The narrator states that throughout all their journeys Israel set out when the cloud lifted from the dwelling and did not set out until it lifted, for YHWH's cloud was on the dwelling by day and fire in it by night in the sight of all Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "customary narrative summary",
+"criterion": "frequentative yiqtol with temporal infinitive; conditional וְאִם־לֹא; causal כִּי"
+},
+"setting": "the dwelling; all the journeys",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי עֲנַן יְהוָה עַל־הַמִּשְׁכָּן יוֹמָם",
+"gloss": "for the cloud of YHWH was over the dwelling by day",
+"class": "causal",
+"who": "narrator explaining Israel's practice"
+}
+],
+"links": [
+{
+"ref": "Num.9.17",
+"type": "repetition",
+"note": "וּלְפִי הֵעָלֹת הֶעָנָן מֵעַל הָאֹהֶל וְאַחֲרֵי כֵן יִסְעוּ בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Num.9.17a"
+]
+},
+{
+"ref": "Exod.13.21",
+"type": "formula",
+"note": "עַמּוּד עָנָן יוֹמָם … עַמּוּד אֵשׁ לָיְלָה",
+"to": [
+"Exod.13.20a"
+]
+},
+{
+"ref": "Num.9.16",
+"type": "repetition",
+"note": "הֶעָנָן יְכַסֶּנּוּ וּמַרְאֵה־אֵשׁ לָיְלָה",
+"to": [
+"Num.9.15a"
+]
+}
+],
+"flag": {
+"reason": "The summary extends beyond the narrated time ('in all their journeys'), anticipating Numbers."
+},
+"keyTerms": [
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "נָסַע",
+"gloss": "journey"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+}
+]

@@ -1,0 +1,201 @@
+{
+ "unit": "Luke-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Luke.10.17a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse sets two things against each other in a plain antithesis without comparative wording; the note's ranking was an inference."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.17a",
+   "field": "divergence",
+   "value": "10.17: SBL reads ἑβδομήκοντα δύο ('seventy-two'); many manuscripts read ἑβδομήκοντα ('seventy'), as also at 10.1.",
+   "reason": "The apparatus marks the variant (⸀δύο) in 10.17, and the entry did not record it."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.17a",
+   "field": "flag",
+   "value": {
+    "reason": "Variant seventy / seventy-two in 10.17 unverified."
+   },
+   "reason": "Every stated textual variant is flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "Luke 10:24 contains no comparative or superlative; the ranking of the disciples above prophets and kings was the analyst's inference."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἤ here means 'or' (ὀλίγων … ἢ ἑνός), and ἀγαθήν is a positive adjective; the passage has no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "μενοῦν may be corrective or affirmative, as the entry's ambiguity field states; recording a ranking resolved that ambiguity, and the text has no comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.37a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.42a",
+   "field": "priority",
+   "value": null,
+   "reason": "ταῦτα δὲ ἔδει ποιῆσαι states an obligation; it contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.42a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate mentions tomb whitening, an image not in Luke 11:44, which speaks of unmarked tombs (τὰ μνημεῖα τὰ ἄδηλα)."
+   },
+   "reason": "The metaCandidate field cannot be edited in this pass; its mismatch with the text is disclosed in the flag."
+  },
+  {
+   "op": "set",
+   "id": "Luke.12.29a",
+   "field": "priority",
+   "value": null,
+   "reason": "πλήν is an adversative; it sets one command against another without comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.10.38a",
+   "field": "gloss",
+   "value": "a certain woman named Martha welcomed him … Mariam, who also, sitting beside the feet of Jesus, was listening to his word … Lord, does it not concern you that my sister has left me alone to serve? Tell her then to help me",
+   "reason": "The SBLGNT text quoted in heb reads τοῦ Ἰησοῦ; 'the Lord' is the reading of other manuscripts and of the ASV."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.1a",
+   "field": "claim",
+   "value": "When a disciple asks to be taught to pray as John taught his disciples, Jesus gives the words: address to the Father, the hallowing of his name, the coming of his kingdom, daily bread, forgiveness of sins, for they themselves forgive everyone indebted to them, and not being brought into testing.",
+   "reason": "Luke 11:4 has καὶ γὰρ αὐτοὶ ἀφίομεν, a causal ground, not a comparison."
+  },
+  {
+   "op": "set",
+   "id": "Luke.12.1a",
+   "field": "ambiguity",
+   "value": "πρῶτον in 12.1 may go with 'to his disciples' (first to the disciples) or with the warning (first of all, beware).",
+   "reason": "The gloss attached πρῶτον to one construction without disclosing the other."
+  },
+  {
+   "op": "set",
+   "id": "Luke.12.16a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "μείζονας οἰκοδομήσω",
+    "note": "Comparative: the rich man plans to build barns larger than the ones he will pull down."
+   },
+   "reason": "μείζονας is comparative wording and is recorded as the unit records other comparatives."
+  },
+  {
+   "op": "set",
+   "id": "Luke.12.27a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "πόσῳ μᾶλλον ὑμᾶς",
+    "note": "Comparative: God will clothe the disciples much more than the grass."
+   },
+   "reason": "πόσῳ μᾶλλον is comparative wording; the Solomon clause is a negated ὡς comparison without comparative wording, so the former note's ranking of the lily above Solomon is dropped."
+  },
+  {
+   "op": "rmlink",
+   "id": "Luke.12.27a",
+   "ref": "1Kgs.10.23",
+   "reason": "1 Kgs 10:23 speaks of riches and wisdom ('לְעֹשֶׁר וּלְחָכְמָה'), not glory, and shares no wording with Luke 12:27; the link rested on the named figure only."
+  },
+  {
+   "op": "set",
+   "id": "Luke.12.27a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter was the removed 1 Kings link."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.29a",
+   "field": "claim",
+   "value": "Jesus declares this generation an evil generation, says that it seeks a sign, and says no sign will be given it except the sign of Jonah, for as Jonah was a sign to the Ninevites, so the Son of Man will be to this generation.",
+   "reason": "Luke 11:29 sets the two statements side by side (πονηρά ἐστιν· σημεῖον ζητεῖ) without a causal connective."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.11.29a",
+   "ref": "Jonah.3.4",
+   "note": "Named figure and place: Luke 'Ἰωνᾶς τοῖς Νινευίταις'; Hebrew 'יוֹנָה' … 'וְנִינְוֵה'; Greek OT (Swete) 'Ἰωνᾶς' … 'Νινευὴ'.",
+   "reason": "The note gave a theme without quoting wording; the link rests on the names the text itself invokes, and the forms in both passages are now quoted from the Hebrew and the Septuagint of Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.13.18a",
+   "ref": "Ezek.17.23",
+   "note": "Shared lemma only: Luke 'τὰ πετεινὰ τοῦ οὐρανοῦ κατεσκήνωσεν ἐν τοῖς κλάδοις αὐτοῦ'; Greek OT (Swete) 'πᾶν πετεινὸν ὑπὸ τὴν σκιὰν αὐτοῦ ἀναπαύσεται'; Hebrew 'כֹּל צִפּוֹר' … 'בְּצֵל דָּלִיּוֹתָיו תִּשְׁכֹּנָּה' (dwell in the shade of its branches). No citation formula.",
+   "reason": "The former note recalled the Greek OT from memory; the Septuagint of Swete has been checked and shares only the noun πετεινόν, with a different verb, as the note now states."
+  },
+  {
+   "op": "set",
+   "id": "Luke.13.18a",
+   "field": "flag",
+   "value": {
+    "reason": "Ezek 17:23 link rests on one shared noun and a likeness of sense with the Hebrew. Theodotion Dan 4:18 (Swete) reads 'ἐν τοῖς κλάδοις αὐτοῦ κατεσκήνουν τὰ ὄρνεα τοῦ οὐρανοῦ', closer to Luke in wording, but is not linked."
+   },
+   "reason": "The Greek OT has now been checked; the weakness of the Ezekiel link and the closer Daniel wording are disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.11.49a",
+   "ref": "2Chr.24.21",
+   "note": "Luke 'Ζαχαρίου τοῦ ἀπολομένου μεταξὺ τοῦ θυσιαστηρίου καὶ τοῦ οἴκου'; 2 Chr 24:21 has Hebrew 'בַּחֲצַר בֵּית יְהוָה' and Greek OT (Swete) 'ἐν αὐλῇ οἴκου Κυρίου' ('in the court of the house'), not 'between the altar and the house'. Zechariah son of Jehoiada is named in 24:20.",
+   "reason": "The former note could be read as placing Luke's 'between the altar and the house' in 2 Chr 24:21; the wording of both passages is now quoted from the Hebrew and the Septuagint of Swete, and the difference is stated."
+  },
+  {
+   "op": "set",
+   "id": "Luke.13.31a",
+   "field": "setting",
+   "value": "In that hour, on the journey.",
+   "reason": "The text names only 'Herod'; 'Antipas ruled Galilee' came from outside knowledge."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.10.10a",
+   "ref": "Gen.19.24",
+   "note": "Named city: Luke 'Σοδόμοις'; Hebrew 'סְדֹם'; Greek OT (Swete) 'Σόδομα'.",
+   "reason": "The note gave the names unpointed and unaccented; the forms are now quoted as printed in Luke, the Hebrew, and the Septuagint of Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.11.31a",
+   "ref": "Jonah.3.5",
+   "note": "Luke 'ἄνδρες Νινευῖται' … 'μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ'; Hebrew 'וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה'; Greek OT (Swete) 'ἐνεπίστευσαν οἱ ἄνδρες Νινευὴ'. Shared lemma ἀνήρ and the named city; Luke's verb μετενόησαν is not the verb of Jonah 3:5.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Luke.11.31a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the Jonah 3 wording, has now been checked in the Hebrew and in the Septuagint of Swete."
+  }
+ ],
+ "unitemised": []
+}

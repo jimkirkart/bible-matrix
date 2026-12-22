@@ -1,0 +1,7069 @@
+{
+"batch": "k12",
+"complete": true,
+"new_kinds": [
+{
+"kind": "title",
+"definition": "Title or section heading: a bare label naming the following unit, without predication, address or any other act.",
+"markers": "verbless nominal phrase standing alone as heading (e.g. Ἐγκράτεια ψυχῆς, Λόγοι παραβολῶν, Παιδεία στόματος)"
+}
+],
+"claims": {
+"Rev.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἀποκάλυψις … ἣν ἔδωκεν (title clause with aorist)",
+"basis": "superscription states the book's origin and transmission"
+},
+"Rev.1.3a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "μακάριος",
+"basis": "beatitude pronounced on reader and hearers"
+},
+"Rev.1.4a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "χάρις ὑμῖν καὶ εἰρήνη; αὐτῷ ἡ δόξα … ἀμήν",
+"basis": "greeting-wish and doxology to Christ"
+},
+"Rev.1.7a": {
+"kind": "prediction",
+"also": [],
+"marker": "Ἰδοὺ ἔρχεται … ὄψεται … κόψονται (future)",
+"basis": "announces the coming with clouds and universal sight"
+},
+"Rev.1.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγώ εἰμι",
+"basis": "divine self-predication as Alpha and Omega"
+},
+"Rev.1.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐγενόμην … ἤκουσα (aorist narrative)",
+"basis": "John reports his situation and the voice; quoted γράψον secondary"
+},
+"Rev.1.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον",
+"basis": "vision report"
+},
+"Rev.1.17a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "ἐγώ εἰμι ὁ πρῶτος; Μὴ φοβοῦ",
+"basis": "self-revelation of the risen one; prohibition of fear attached"
+},
+"Rev.1.19a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "γράψον imperative",
+"basis": "commission to write, with interpretation of symbols"
+},
+"Rev.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οἶδα τὰ ἔργα σου",
+"basis": "commendation by knowledge-statement"
+},
+"Rev.2.4a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "ἔχω κατὰ σοῦ … εἰ δὲ μή, ἔρχομαι … κινήσω",
+"basis": "charge with conditional threat and call to repent"
+},
+"Rev.2.6a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "τῷ νικῶντι δώσω",
+"basis": "promise to the conqueror; hearing formula"
+},
+"Rev.2.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οἶδά σου τὴν θλῖψιν",
+"basis": "knowledge-statement about Smyrna's condition"
+},
+"Rev.2.10a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "ἰδοὺ μέλλει βάλλειν; δώσω σοι",
+"basis": "forecast of imprisonment, command to faithfulness, promise of crown"
+},
+"Rev.2.12a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Οἶδα ποῦ κατοικεῖς",
+"basis": "knowledge-statement and commendation"
+},
+"Rev.2.14a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "μετανόησον οὖν· εἰ δὲ μή, ἔρχομαι … πολεμήσω",
+"basis": "charge with conditional threat"
+},
+"Rev.2.17a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "τῷ νικῶντι δώσω",
+"basis": "promise of hidden manna and white stone"
+},
+"Rev.2.18a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Οἶδά σου τὰ ἔργα",
+"basis": "knowledge-statement and commendation"
+},
+"Rev.2.20a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἔχω κατὰ σοῦ ὅτι ἀφεῖς",
+"basis": "indictment of tolerating Jezebel"
+},
+"Rev.2.22a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "βάλλω … ἐὰν μὴ μετανοήσωσιν; ἀποκτενῶ",
+"basis": "announced judgement on Jezebel conditional on repentance"
+},
+"Rev.2.24a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "κρατήσατε imperative; οὐ βάλλω … βάρος",
+"basis": "charge to hold fast, no other burden"
+},
+"Rev.2.26a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "δώσω αὐτῷ ἐξουσίαν",
+"basis": "promise of authority over nations"
+},
+"Rev.3.1a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "γρηγόρει … ἐὰν οὖν μὴ γρηγορήσῃς, ἥξω ὡς κλέπτης",
+"basis": "verdict 'dead', imperatives and conditional threat"
+},
+"Rev.3.4a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "περιπατήσουσιν … οὐ μὴ ἐξαλείψω",
+"basis": "promise to the worthy and the conqueror"
+},
+"Rev.3.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Οἶδα … δέδωκα ἐνώπιόν σου θύραν",
+"basis": "knowledge-statement and the open door given"
+},
+"Rev.3.9a": {
+"kind": "promise",
+"also": [],
+"marker": "ἰδοὺ ποιήσω αὐτούς",
+"basis": "first-person commitment to make opponents bow"
+},
+"Rev.3.10a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "κἀγώ σε τηρήσω; κράτει",
+"basis": "promise of keeping from the hour of testing; charge to hold fast"
+},
+"Rev.3.12a": {
+"kind": "promise",
+"also": [],
+"marker": "ποιήσω αὐτὸν στῦλον",
+"basis": "promise to the conqueror"
+},
+"Rev.3.14a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "ὅτι χλιαρὸς εἶ … μέλλω σε ἐμέσαι",
+"basis": "judgement on lukewarmness with threat"
+},
+"Rev.3.17a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "συμβουλεύω σοι ἀγοράσαι",
+"basis": "counsel following exposure of self-deception"
+},
+"Rev.3.19a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ζήλευε οὖν καὶ μετανόησον",
+"basis": "imperatives grounded in his discipline of those he loves"
+},
+"Rev.3.20a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἰδοὺ ἕστηκα … εἰσελεύσομαι; δώσω αὐτῷ καθίσαι",
+"basis": "invitation-promise and promise to the conqueror"
+},
+"Rev.4.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "εἶδον, καὶ ἰδοὺ θύρα",
+"basis": "vision report; quoted Ἀνάβα secondary"
+},
+"Rev.4.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἰδοὺ θρόνος ἔκειτο",
+"basis": "vision report of the throne"
+},
+"Rev.4.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "vision description (nominal)",
+"basis": "vision report of sea and creatures"
+},
+"Rev.4.8a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Ἅγιος ἅγιος ἅγιος",
+"basis": "trisagion hymn"
+},
+"Rev.4.9a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἄξιος εἶ",
+"basis": "elders' hymn addressed to God"
+},
+"Rev.5.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "εἶδον; Τίς ἄξιος",
+"basis": "vision report including the angel's question"
+},
+"Rev.5.5a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Μὴ κλαῖε· ἰδοὺ ἐνίκησεν",
+"basis": "elder's announcement that the lion has conquered"
+},
+"Rev.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον … ἀρνίον",
+"basis": "vision of the Lamb"
+},
+"Rev.5.8a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἄξιος εἶ … ὅτι ἐσφάγης",
+"basis": "new song to the Lamb"
+},
+"Rev.5.11a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἄξιόν ἐστιν τὸ ἀρνίον",
+"basis": "angelic acclamation"
+},
+"Rev.5.13a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἡ εὐλογία καὶ ἡ τιμή … εἰς τοὺς αἰῶνας",
+"basis": "universal doxology"
+},
+"Rev.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤνοιξεν … ἰδοὺ ἵππος λευκός",
+"basis": "vision report of first seal"
+},
+"Rev.6.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν ἄλλος ἵππος",
+"basis": "vision report of second seal"
+},
+"Rev.6.5a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "ἰδοὺ ἵππος μέλας; μὴ ἀδικήσῃς",
+"basis": "vision report; voice forbids harm to oil and wine"
+},
+"Rev.6.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἰδοὺ ἵππος χλωρός",
+"basis": "vision report of fourth seal"
+},
+"Rev.6.9a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "Ἕως πότε",
+"basis": "martyrs' 'how long' cry within vision report"
+},
+"Rev.6.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "σεισμὸς μέγας ἐγένετο",
+"basis": "vision report of cosmic signs"
+},
+"Rev.6.15a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἔκρυψαν ἑαυτούς; τίς δύναται σταθῆναι",
+"basis": "narrated flight and cry of the kings"
+},
+"Rev.7.1a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "εἶδον; Μὴ ἀδικήσητε",
+"basis": "vision report; angel's prohibition quoted"
+},
+"Rev.7.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤκουσα τὸν ἀριθμόν",
+"basis": "report of the number sealed"
+},
+"Rev.7.9a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Ἡ σωτηρία τῷ θεῷ ἡμῶν",
+"basis": "crowd's acclamation, within vision report"
+},
+"Rev.7.11a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἡ εὐλογία … τῷ θεῷ ἡμῶν … ἀμήν",
+"basis": "angelic doxology"
+},
+"Rev.7.13a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Οὗτοί εἰσιν; ἐξαλείψει ὁ θεός (future)",
+"basis": "elder identifies the white-robed and states their future comfort"
+},
+"Rev.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο σιγή",
+"basis": "vision report of seventh seal"
+},
+"Rev.8.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδόθη αὐτῷ θυμιάματα",
+"basis": "vision report of incense and prayers"
+},
+"Rev.8.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ πρῶτος ἐσάλπισεν",
+"basis": "vision report of first trumpet"
+},
+"Rev.8.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβλήθη εἰς τὴν θάλασσαν",
+"basis": "vision report of second trumpet"
+},
+"Rev.8.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔπεσεν … ἀστήρ",
+"basis": "vision report of third trumpet"
+},
+"Rev.8.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπλήγη",
+"basis": "vision report of fourth trumpet"
+},
+"Rev.8.13a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "Οὐαὶ οὐαὶ οὐαί",
+"basis": "eagle's woe on earth-dwellers"
+},
+"Rev.9.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον ἀστέρα … πεπτωκότα",
+"basis": "vision report of the abyss opened"
+},
+"Rev.9.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐρρέθη αὐταῖς ἵνα μή; ζητήσουσιν … τὸν θάνατον",
+"basis": "report of locusts' limits; forecast that men will seek death"
+},
+"Rev.9.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὅμοια ἵπποις (descriptive)",
+"basis": "description of the locusts"
+},
+"Rev.9.12a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἀπῆλθεν· ἰδοὺ ἔρχεται",
+"basis": "structural notice of woes past and coming"
+},
+"Rev.9.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἤκουσα φωνήν; Λῦσον",
+"basis": "vision report; voice's command quoted"
+},
+"Rev.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον τοὺς ἵππους",
+"basis": "description of the cavalry"
+},
+"Rev.9.20a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐδὲ μετενόησαν",
+"basis": "evaluative statement that survivors did not repent"
+},
+"Rev.10.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "εἶδον; Σφράγισον … μὴ γράψῃς",
+"basis": "vision report; command to seal quoted"
+},
+"Rev.10.5a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "ὤμοσεν τῷ ζῶντι",
+"basis": "angel's oath that there will be no more delay"
+},
+"Rev.10.8a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "Λάβε καὶ κατάφαγε; Δεῖ σε πάλιν προφητεῦσαι",
+"basis": "commission to eat scroll and prophesy"
+},
+"Rev.11.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "Ἔγειρε καὶ μέτρησον; πατήσουσιν",
+"basis": "command to measure, forecast of trampling"
+},
+"Rev.11.3a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "δώσω τοῖς δυσὶν μάρτυσίν μου",
+"basis": "first-person grant of the two witnesses; their activity foretold"
+},
+"Rev.11.7a": {
+"kind": "prediction",
+"also": [],
+"marker": "ποιήσει … πόλεμον (future)",
+"basis": "forecast of beast's war on witnesses"
+},
+"Rev.11.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰσῆλθεν … ἔστησαν (aorist)",
+"basis": "vision report of resurrection and ascent"
+},
+"Rev.11.14a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἀπῆλθεν· ἰδοὺ … ἔρχεται ταχύ",
+"basis": "structural notice of woes"
+},
+"Rev.11.15a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "Ἐγένετο ἡ βασιλεία … βασιλεύσει",
+"basis": "heavenly acclamation of the kingdom"
+},
+"Rev.11.16a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐχαριστοῦμέν σοι",
+"basis": "elders' thanksgiving"
+},
+"Rev.11.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠνοίγη ὁ ναός",
+"basis": "vision report of temple and ark"
+},
+"Rev.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "σημεῖον μέγα ὤφθη",
+"basis": "vision of the woman"
+},
+"Rev.12.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὤφθη ἄλλο σημεῖον … δράκων",
+"basis": "vision of the dragon"
+},
+"Rev.12.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔτεκεν υἱόν",
+"basis": "vision report of birth and flight"
+},
+"Rev.12.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο πόλεμος",
+"basis": "vision report of war in heaven"
+},
+"Rev.12.10a": {
+"kind": "prayer_praise",
+"also": [
+"warning"
+],
+"marker": "Ἄρτι ἐγένετο ἡ σωτηρία; εὐφραίνεσθε; οὐαὶ τὴν γῆν",
+"basis": "heavenly hymn with call to rejoice and woe to earth"
+},
+"Rev.12.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδίωξεν … ἐδόθησαν",
+"basis": "vision report of pursuit"
+},
+"Rev.12.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπῆλθεν ποιῆσαι πόλεμον",
+"basis": "vision report"
+},
+"Rev.13.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον … θηρίον",
+"basis": "vision of the sea beast"
+},
+"Rev.13.3a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐθεραπεύθη; Τίς ὅμοιος τῷ θηρίῳ",
+"basis": "vision report with the worshippers' question"
+},
+"Rev.13.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδόθη αὐτῷ στόμα",
+"basis": "vision report"
+},
+"Rev.13.7a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐδόθη; προσκυνήσουσιν",
+"basis": "vision report with future worship"
+},
+"Rev.13.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἀκουσάτω (imperative)",
+"basis": "call to hear and aphorism on endurance"
+},
+"Rev.13.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον ἄλλο θηρίον",
+"basis": "vision of earth beast"
+},
+"Rev.13.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ποιεῖ σημεῖα",
+"basis": "vision report"
+},
+"Rev.13.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδόθη αὐτῷ",
+"basis": "vision report"
+},
+"Rev.13.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ποιεῖ πάντας … ἵνα δῶσιν χάραγμα",
+"basis": "vision report of the mark"
+},
+"Rev.13.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ψηφισάτω (imperative)",
+"basis": "call to calculate the number, with its identification"
+},
+"Rev.14.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἰδοὺ τὸ ἀρνίον ἑστός",
+"basis": "vision of the Lamb on Zion"
+},
+"Rev.14.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "ᾄδουσιν … οὐδεὶς ἐδύνατο μαθεῖν",
+"basis": "vision report of the new song"
+},
+"Rev.14.4a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὗτοί εἰσιν … ἄμωμοί εἰσιν",
+"basis": "evaluative description of the 144,000"
+},
+"Rev.14.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Φοβήθητε … δότε … προσκυνήσατε",
+"basis": "angel's summons to fear and worship God"
+},
+"Rev.14.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἔπεσεν, ἔπεσεν Βαβυλών",
+"basis": "proclamation of Babylon's fall"
+},
+"Rev.14.9a": {
+"kind": "warning",
+"also": [],
+"marker": "Εἴ τις προσκυνεῖ … πίεται",
+"basis": "conditional threat to worshippers of the beast"
+},
+"Rev.14.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὧδε ἡ ὑπομονὴ … ἐστίν",
+"basis": "aphoristic comment on endurance"
+},
+"Rev.14.13a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "Γράψον· Μακάριοι οἱ νεκροί",
+"basis": "beatitude on those dying in the Lord, with command to write"
+},
+"Rev.14.14a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "εἶδον … καθήμενον; Πέμψον … θέρισον",
+"basis": "vision report of the harvest; angel's call quoted"
+},
+"Rev.14.17a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔβαλεν εἰς τὴν ληνόν; τρύγησον",
+"basis": "vision report of the vintage"
+},
+"Rev.15.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον ἄλλο σημεῖον",
+"basis": "vision of seven angels"
+},
+"Rev.15.2a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου; τίς οὐ μὴ φοβηθῇ",
+"basis": "song of Moses and the Lamb"
+},
+"Rev.15.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠνοίγη ὁ ναός",
+"basis": "vision report"
+},
+"Rev.16.1a": {
+"kind": "command",
+"also": [],
+"marker": "Ὑπάγετε καὶ ἐκχέετε",
+"basis": "voice commands the bowls be poured"
+},
+"Rev.16.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο ἕλκος … αἷμα",
+"basis": "vision report of first three bowls"
+},
+"Rev.16.5a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "Δίκαιος εἶ … ἄξιοί εἰσιν",
+"basis": "vindication doxology declaring God just and the punished deserving"
+},
+"Rev.16.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐκαυματίσθησαν … οὐ μετενόησαν",
+"basis": "vision report with unrepentance noted"
+},
+"Rev.16.10a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐγένετο … ἐσκοτωμένη; οὐ μετενόησαν",
+"basis": "vision report of fifth bowl"
+},
+"Rev.16.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξηράνθη τὸ ὕδωρ",
+"basis": "vision report of sixth bowl"
+},
+"Rev.16.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον … πνεύματα",
+"basis": "vision report of frog-like spirits"
+},
+"Rev.16.15a": {
+"kind": "blessing_curse",
+"also": [
+"prediction"
+],
+"marker": "μακάριος ὁ γρηγορῶν; Ἰδοὺ ἔρχομαι ὡς κλέπτης",
+"basis": "beatitude attached to announcement of coming"
+},
+"Rev.16.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνήγαγεν αὐτούς",
+"basis": "report of gathering at Harmagedon"
+},
+"Rev.16.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "Γέγονεν; ἐγένοντο ἀστραπαί",
+"basis": "vision report of seventh bowl"
+},
+"Rev.17.1a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "Δεῦρο, δείξω σοι",
+"basis": "angel's offer to show the judgment"
+},
+"Rev.17.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον γυναῖκα",
+"basis": "vision of the woman on the beast"
+},
+"Rev.17.7a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "μέλλει ἀναβαίνειν … ὑπάγει; θαυμασθήσονται",
+"basis": "interpretation forecasting the beast's course"
+},
+"Rev.17.9a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἑπτὰ ὄρη εἰσίν",
+"basis": "interpretation of heads and kings"
+},
+"Rev.17.12a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "δέκα βασιλεῖς εἰσιν; τὸ ἀρνίον νικήσει",
+"basis": "interpretation and forecast of the Lamb's victory"
+},
+"Rev.17.15a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "λαοὶ … εἰσίν; μισήσουσιν",
+"basis": "interpretation of waters and woman; forecast of burning"
+},
+"Rev.18.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἔπεσεν, ἔπεσεν Βαβυλών",
+"basis": "announcement of Babylon's fall with grounds"
+},
+"Rev.18.4a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "Ἐξέλθατε … ἵνα μή",
+"basis": "summons to come out lest they share plagues"
+},
+"Rev.18.6a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "ἀπόδοτε αὐτῇ; ἥξουσιν αἱ πληγαί",
+"basis": "command of requital with forecast of plagues"
+},
+"Rev.18.9a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "κλαύσουσιν καὶ κόψονται; Οὐαὶ οὐαί",
+"basis": "foretold dirge of the kings"
+},
+"Rev.18.11a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "κλαίουσιν καὶ πενθοῦσιν",
+"basis": "merchants' mourning and address to Babylon"
+},
+"Rev.18.15a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "στήσονται … κλαίοντες; Οὐαὶ οὐαί",
+"basis": "foretold dirge of merchants"
+},
+"Rev.18.17a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "ἔκραζον … Οὐαὶ οὐαί; Τίς ὁμοία",
+"basis": "sailors' dirge"
+},
+"Rev.18.20a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "Εὐφραίνου (imperative)",
+"basis": "call to rejoice over God's judgement"
+},
+"Rev.18.21a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "βληθήσεται … οὐ μὴ εὑρεθῇ ἔτι",
+"basis": "symbolic act with doom oracle and grounds"
+},
+"Rev.19.1a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "Ἁλληλουϊά; ἀληθιναὶ καὶ δίκαιαι αἱ κρίσεις",
+"basis": "hallelujah hymn praising God's just judgement"
+},
+"Rev.19.4a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "Ἀμήν, Ἁλληλουϊά; Αἰνεῖτε",
+"basis": "worship response and call to praise"
+},
+"Rev.19.6a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "Ἁλληλουϊά, ὅτι ἐβασίλευσεν; χαίρωμεν",
+"basis": "hymn on God's reign and the wedding"
+},
+"Rev.19.9a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "Γράψον· Μακάριοι",
+"basis": "beatitude on those invited, with command to write"
+},
+"Rev.19.10a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "Ὅρα μή; τῷ θεῷ προσκύνησον",
+"basis": "angel forbids worship of himself, commands worship of God"
+},
+"Rev.19.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον τὸν οὐρανὸν ἠνεῳγμένον",
+"basis": "vision of the rider"
+},
+"Rev.19.14a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἠκολούθει; ποιμανεῖ (future)",
+"basis": "vision report of armies and rider's name"
+},
+"Rev.19.17a": {
+"kind": "command",
+"also": [],
+"marker": "Δεῦτε συνάχθητε",
+"basis": "angel's summons to the birds"
+},
+"Rev.19.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπιάσθη … ἐβλήθησαν",
+"basis": "vision report of the beast's defeat"
+},
+"Rev.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκράτησεν … ἔδησεν",
+"basis": "vision report of the binding of Satan"
+},
+"Rev.20.4a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "εἶδον … ἔζησαν; μακάριος καὶ ἅγιος",
+"basis": "vision report of the first resurrection with beatitude"
+},
+"Rev.20.7a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "λυθήσεται … ἐξελεύσεται (future); κατέβη",
+"basis": "forecast of Satan's release, then his defeat"
+},
+"Rev.20.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶδον θρόνον; ἐκρίθησαν",
+"basis": "vision report of last judgement"
+},
+"Rev.21.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Καὶ εἶδον οὐρανὸν καινόν",
+"basis": "vision of new heaven and earth"
+},
+"Rev.21.3a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "Ἰδοὺ ἡ σκηνή; σκηνώσει … ἐξαλείψει (future)",
+"basis": "proclamation of God's future dwelling with humans"
+},
+"Rev.21.5a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "Ἰδοὺ καινὰ ποιῶ; δώσω; ἔσομαι αὐτῷ θεός",
+"basis": "divine self-declaration and promises, with warning to the faithless"
+},
+"Rev.21.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπήνεγκέν με; ἔδειξέν μοι",
+"basis": "vision of the bride-city"
+},
+"Rev.21.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμέτρησεν",
+"basis": "report of the measurements"
+},
+"Rev.21.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ θεμέλιος ὁ πρῶτος ἴασπις (nominal list)",
+"basis": "description of materials"
+},
+"Rev.21.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "ναὸν οὐκ εἶδον",
+"basis": "vision report: no temple"
+},
+"Rev.21.24a": {
+"kind": "prediction",
+"also": [],
+"marker": "περιπατήσουσιν; οὐ μὴ εἰσέλθῃ",
+"basis": "forecast of the nations in the city"
+},
+"Rev.22.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδειξέν μοι ποταμόν",
+"basis": "vision of the river of life"
+},
+"Rev.22.3a": {
+"kind": "prediction",
+"also": [],
+"marker": "οὐκ ἔσται ἔτι; λατρεύσουσιν; βασιλεύσουσιν",
+"basis": "forecast of the servants' future state"
+},
+"Rev.22.6a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "Οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί; μακάριος",
+"basis": "authentication of the book, with beatitude"
+},
+"Rev.22.8a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Κἀγὼ Ἰωάννης ὁ ἀκούων; Ὅρα μή",
+"basis": "self-attestation; angel forbids worship"
+},
+"Rev.22.10a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "Μὴ σφραγίσῃς",
+"basis": "prohibition to seal, with third-person imperatives"
+},
+"Rev.22.12a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "Ἰδοὺ ἔρχομαι ταχύ … ἀποδοῦναι; ἐγὼ τὸ Ἄλφα",
+"basis": "first-person commitment to come and repay"
+},
+"Rev.22.14a": {
+"kind": "blessing_curse",
+"also": [
+"verdict"
+],
+"marker": "Μακάριοι οἱ πλύνοντες; ἔξω οἱ κύνες",
+"basis": "beatitude with exclusion list"
+},
+"Rev.22.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ Ἰησοῦς ἔπεμψα; ἐγώ εἰμι",
+"basis": "self-declaration of Jesus"
+},
+"Rev.22.17a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐρχέσθω, λαβέτω (third-person imperative)",
+"basis": "invitation to come and take water of life"
+},
+"Rev.22.18a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "Μαρτυρῶ; ἐάν τις ἐπιθῇ … ἐπιθήσει ὁ θεός",
+"basis": "integrity formula with conditional threat"
+},
+"Rev.22.20a": {
+"kind": "promise",
+"also": [
+"prayer_praise"
+],
+"marker": "Ναί· ἔρχομαι ταχύ; ἔρχου, κύριε",
+"basis": "promise of coming and answering prayer"
+},
+"Rev.22.21a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἡ χάρις … μετὰ πάντων",
+"basis": "closing grace-wish"
+},
+"Tob.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "BΙBΛΟΣ λόγων (title)",
+"basis": "self-designation of the book with genealogy"
+},
+"Tob.1.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "ᾐχμαλωτεύθη",
+"basis": "narrative of Tobit's deportation"
+},
+"Tob.1.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἐγὼ Τωβεὶτ … ἐπορευόμην",
+"basis": "first-person self-declaration of righteous life"
+},
+"Tob.1.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέστη (aorist)",
+"basis": "report of Naphtali's secession"
+},
+"Tob.1.5a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἔθυον τῇ Βάαλ",
+"basis": "report of idolatry as an indictment of the seceding tribes"
+},
+"Tob.1.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "κἀγὼ μόνος ἐπορευόμην",
+"basis": "first-person report of pilgrimage and tithes"
+},
+"Tob.1.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔλαβον Ἄνναν γυναῖκα",
+"basis": "report of marriage"
+},
+"Tob.1.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγὼ δὲ συνετήρησα τὴν ψυχήν μου",
+"basis": "report of food abstinence"
+},
+"Tob.1.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν ὁ ὕψιστος χάριν",
+"basis": "report of favour at court and deposit"
+},
+"Tob.1.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλεημοσύνας πολλὰς ἐποίουν",
+"basis": "report of almsgiving and burials"
+},
+"Tob.1.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκρύβην … ἀνεχώρησα",
+"basis": "report of denunciation and flight"
+},
+"Tob.1.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέκτειναν … ἐβασίλευσεν",
+"basis": "report of Sennacherib's murder and Tobit's return"
+},
+"Tob.2.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐγενήθη ἄριστον; Βάδισον καὶ ἄγαγε",
+"basis": "narrative of Pentecost meal; quoted command secondary"
+},
+"Tob.2.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνειλόμην αὐτόν",
+"basis": "report of retrieving the corpse"
+},
+"Tob.2.6a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐμνήσθην τῆς προφητείας Ἀμώς",
+"basis": "report of remembering Amos's oracle"
+},
+"Tob.2.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔκλαυσα … ἔθαψα",
+"basis": "report of burial and mockery"
+},
+"Tob.2.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγενήθη λευκώματα",
+"basis": "report of the blinding"
+},
+"Tob.2.11a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἠριθεύετο; Πόθεν τὸ ἐρίφιον; Ποῦ εἰσιν αἱ ἐλεημοσύναι σου",
+"basis": "narrative of the dispute with Anna"
+},
+"Tob.3.1a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "Δίκαιος εἶ, Κύριε",
+"basis": "prayer in grief declaring God righteous"
+},
+"Tob.3.3a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "μνήσθητί μου … μὴ ἐκδικῇς",
+"basis": "penitential petition with confession of Israel's guilt"
+},
+"Tob.3.6a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "ποίησον μετʼ ἐμοῦ· ἐπίταξον ἀναλαβεῖν τὸ πνεῦμά μου",
+"basis": "petition for death in grief"
+},
+"Tob.3.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνέβη … ὀνειδισθῆναι",
+"basis": "narrative of Sarah's reproach"
+},
+"Tob.3.10a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "ἐλυπήθη σφόδρα",
+"basis": "narrative of Sarah's grief and reasoning"
+},
+"Tob.3.11a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "Εὐλογητὸς εἶ, Κύριε",
+"basis": "blessing of God and petition"
+},
+"Tob.3.14a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "σὺ γινώσκεις, Κύριε; ἵνα τί μοι ζῆν",
+"basis": "petition with declaration of innocence"
+},
+"Tob.3.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰσηκούσθη … ἀπεστάλη",
+"basis": "narrative: prayers heard, Raphael sent"
+},
+"Tob.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμνήσθη Τωβείτ",
+"basis": "narrative of Tobit's resolve"
+},
+"Tob.4.3a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "θάψον με … τίμα … μὴ λυπήσῃς",
+"basis": "testament instructions on burial and honouring mother"
+},
+"Tob.4.5a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μνημόνευε … μὴ θελήσῃς παραβῆναι",
+"basis": "command to remember the Lord, with promise of prosperity"
+},
+"Tob.4.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ποίει ἐλεημοσύνην; οὐ μὴ ἀποστραφῇ",
+"basis": "command of almsgiving with assurances"
+},
+"Tob.4.12a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "πρόσεχε … λάβε … μὴ λάβῃς",
+"basis": "command on marriage within kin"
+},
+"Tob.4.14a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "ἀπόδος; ὃ μισεῖς μηδενὶ ποιήσῃς",
+"basis": "commands on wages and the negative golden rule"
+},
+"Tob.4.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "δίδου … μὴ δῷς",
+"basis": "commands of charity"
+},
+"Tob.4.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ζήτησον … εὐλόγει … αἴτησον",
+"basis": "counsel to seek advice and bless God"
+},
+"Tob.4.20a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "ἐπιδεικνύω σοι; μὴ φοβοῦ",
+"basis": "information about the deposit and assurance of wealth in fearing God"
+},
+"Tob.5.1a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "ποιήσω πάντα; πῶς δυνήσομαι",
+"basis": "Tobias's pledge of obedience and question"
+},
+"Tob.5.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὗρεν Ῥαφαὴλ ὃς ἦν ἄγγελος",
+"basis": "narrative of finding the angel incognito"
+},
+"Tob.5.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Φώνησον; ζητεῖς;",
+"basis": "narrative of Tobit's inquiry"
+},
+"Tob.5.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ Ἀζαρίας",
+"basis": "angel's self-identification and Tobit's response"
+},
+"Tob.5.15a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "δραχμὴν τῆς ἡμέρας; εὐοδώσει … συνπορευθήτω",
+"basis": "wage agreement and parting blessing"
+},
+"Tob.5.18a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "Τί ἐξαπέστειλας τὸ παιδίον",
+"basis": "Anna's tearful reproach"
+},
+"Tob.5.21a": {
+"kind": "prediction",
+"also": [
+"prohibition"
+],
+"marker": "Μὴ λόγον ἔχε; ὑγιαίνων ἐλεύσεται (future)",
+"basis": "Tobit's reassurance that the son will return safely"
+},
+"Tob.6.2a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀνεπήδησεν ἰχθύς; Ἀνάτεμε",
+"basis": "narrative of the fish; angel's instruction quoted"
+},
+"Tob.6.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἡ καρδία καὶ τὸ ἧπαρ … ἰαθήσεται",
+"basis": "angel explains the remedies' properties"
+},
+"Tob.6.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "συγγενής σού ἐστιν; ἐπιβάλλει ἡ κληρονομία",
+"basis": "angel informs Tobias of his right to Sarah"
+},
+"Tob.6.14a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "ἀκήκοα; φοβοῦμαι μὴ ἀποθάνω",
+"basis": "Tobias states his fear"
+},
+"Tob.6.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "λήμψῃ … καπνίσεις; φεύξεται … σώσει",
+"basis": "angel's instructions for exorcism with assurance"
+},
+"Tob.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθεν εἰς Ἐκβάτανα",
+"basis": "narrative of arrival and recognition"
+},
+"Tob.7.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔδωκα τὸ παιδίον μου; Κομίζου αὐτήν",
+"basis": "narrative of the betrothal; Raguel's gift of Sarah"
+},
+"Tob.7.13a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἔγραψεν συνγραφήν; δώῃ σοι χάριν",
+"basis": "narrative of contract with Edna's wish-prayer"
+},
+"Tob.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔφυγεν … ἔδησεν αὐτὸ ὁ ἄγγελος",
+"basis": "narrative of the demon's flight"
+},
+"Tob.8.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐλογητὸς εἶ ὁ θεός",
+"basis": "bridal prayer of blessing and petition"
+},
+"Tob.8.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὤρυξεν τάφον; ἀπήγγειλεν … ὅτι ζῇ",
+"basis": "narrative of the grave and discovery"
+},
+"Tob.8.15a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐλογητὸς εἶ σύ",
+"basis": "Raguel's blessing of God"
+},
+"Tob.8.18a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐποίησεν αὐτοῖς γάμον; τὰ λοιπὰ ὅταν ἀποθάνω",
+"basis": "narrative of the feast and Raguel's pledge of property"
+},
+"Tob.9.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐπορεύθη Ῥαφαήλ; λάβε … πορεύθητι",
+"basis": "narrative of fetching the silver"
+},
+"Tob.10.1a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "Ἀπώλετο τὸ παιδίον",
+"basis": "narrative of the parents' anxiety, with Anna's lament"
+},
+"Tob.10.8a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "ἔδωκεν αὐτῷ Σάρραν; Εὐοδώσει ὑμᾶς",
+"basis": "narrative of the send-off with blessings"
+},
+"Tob.11.1a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "προδράμωμεν; ἐπίσταμαι … ὅτι ἀνοίξει",
+"basis": "narrative and angel's assurance of healing"
+},
+"Tob.11.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλεπίσθη … τὰ λευκώματα",
+"basis": "narrative of the healing"
+},
+"Tob.11.14a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐλογητὸς εἶ ὁ θεός",
+"basis": "Tobit's blessing after healing"
+},
+"Tob.11.16a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐθαύμαζον; εὐλογητὸς ὁ θεός",
+"basis": "narrative of welcome and wedding"
+},
+"Tob.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Δικαιοῦται αὐτῷ; Λάβε τὸ ἥμισυ",
+"basis": "narrative of resolving the wage"
+},
+"Tob.12.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Εὐλογεῖτε … ἐξομολογεῖσθε",
+"basis": "angel commands thanksgiving"
+},
+"Tob.12.8a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἀγαθὸν προσευχή; ἐλεημοσύνη ἐκ θανάτου ῥύεται",
+"basis": "wisdom sayings on prayer and alms"
+},
+"Tob.12.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγὼ προσήγαγον τὸ μνημόσυνον",
+"basis": "angel's disclosure of his role"
+},
+"Tob.12.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγώ εἰμι Ῥαφαήλ",
+"basis": "angelic self-identification"
+},
+"Tob.12.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "Μὴ φοβεῖσθε; εὐλογεῖτε",
+"basis": "angel calms them and commands blessing, explains vision"
+},
+"Tob.12.20a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐξομολογεῖσθε … γράψατε",
+"basis": "commission to confess and write, then departure"
+},
+"Tob.13.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐλογητὸς ὁ θεὸς ὁ ζῶν",
+"basis": "Tobit's hymn of blessing"
+},
+"Tob.13.3a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "ἐξομολογεῖσθε αὐτῷ; ἐλεήσει καὶ συνάξει",
+"basis": "call to praise among the nations, with forecast of gathering"
+},
+"Tob.13.6a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἐὰν ἐπιστρέψητε … ἐπιστρέψει; ἐπιστρέψατε, ἁμαρτωλοί",
+"basis": "call to return with conditional assurance"
+},
+"Tob.13.7a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "τὸν θεόν μου ὑψῶ; μαστιγώσει … ἐλεήσει",
+"basis": "hymn addressing Jerusalem"
+},
+"Tob.13.11a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "ἥξει (future); ἐπικατάρατοι … εὐλογημένοι",
+"basis": "forecast of nations coming, with curse and blessing"
+},
+"Tob.13.15a": {
+"kind": "prediction",
+"also": [
+"prayer_praise"
+],
+"marker": "οἰκοδομηθήσεται",
+"basis": "forecast of Jerusalem rebuilt in splendour"
+},
+"Tob.14.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπαύσατο; ἀνέβλεψεν",
+"basis": "narrative summary of Tobit's life"
+},
+"Tob.14.3a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "καταστραφήσεται; σκορπισθήσονται; ἄπελθε εἰς τὴν Μηδείαν",
+"basis": "testament forecasting Nineveh's fall and exile"
+},
+"Tob.14.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "ἐλεήσει … ἐπιστρέψει … οἰκοδομήσουσιν (future)",
+"basis": "forecast of return and rebuilt temple"
+},
+"Tob.14.8a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "ἄπελθε; τήρησον τὸν νόμον",
+"basis": "command to leave Nineveh and keep the law"
+},
+"Tob.14.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "θάψον με … μηκέτι αὐλισθῆτε; ἴδε τί ἐποίησεν",
+"basis": "burial instruction with exemplum of Achiacharus"
+},
+"Tob.14.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔθαψεν … ἀπέθανεν",
+"basis": "narrative of Tobias' later life"
+},
+"Jdt.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ΕΤΟΥΣ δωδεκάτου (dating formula)",
+"basis": "narrative opening and description of Ecbatana"
+},
+"Jdt.1.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐποίησεν πόλεμον",
+"basis": "narrative of the war with Arphaxad"
+},
+"Jdt.1.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of peoples (accusatives)",
+"basis": "list of peoples summoned"
+},
+"Jdt.1.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐφαύλισαν",
+"basis": "narrative of the peoples' refusal"
+},
+"Jdt.1.12a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ὤμοσε … εἰ μὴν ἐκδικήσειν",
+"basis": "narrative of Nebuchadnezzar's oath"
+},
+"Jdt.1.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέστρεψεν … ἔλαβε",
+"basis": "narrative of victory over Arphaxad"
+},
+"Jdt.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο λόγος ἐν οἴκῳ Ναβουχοδονοσόρ",
+"basis": "narrative of the council"
+},
+"Jdt.2.4a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Τάδε λέγει ὁ βασιλεὺς ὁ μέγας; ἐξελεύσῃ",
+"basis": "royal commission to Holofernes, within narrative of the summons"
+},
+"Jdt.2.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἑτοιμάζειν; ἐξελεύσομαι … καλύψω",
+"basis": "royal order with first-person threat of conquest"
+},
+"Jdt.2.10a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "διατηρήσεις; οὐ φείσεται; ζῶν ἐγώ … ποιήσω",
+"basis": "commands with oath by the king's life"
+},
+"Jdt.2.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠρίθμησεν",
+"basis": "narrative of the muster"
+},
+"Jdt.2.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν",
+"basis": "narrative of departure"
+},
+"Jdt.2.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπῆλθον … διέκοψεν",
+"basis": "itinerary narrative"
+},
+"Jdt.2.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατελάβετο … ἐνέπρησεν",
+"basis": "narrative of conquests"
+},
+"Jdt.2.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπέπεσεν φόβος",
+"basis": "narrative of fear on the coast"
+},
+"Jdt.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέστειλαν; Ἰδοὺ ἡμεῖς οἱ παῖδες",
+"basis": "narrative of embassy and surrender speech"
+},
+"Jdt.3.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐφρούρωσε … ἐδέξαντο",
+"basis": "narrative of the coastal campaign"
+},
+"Jdt.3.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέσκαψεν; ἦν δεδομένον αὐτῷ",
+"basis": "narrative of destruction of shrines"
+},
+"Jdt.3.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθεν … παρενέβαλεν",
+"basis": "narrative of encampment"
+},
+"Jdt.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐφοβήθησαν σφόδρα σφόδρα",
+"basis": "narrative of Israel's fear"
+},
+"Jdt.4.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "προκατελάβοντο",
+"basis": "narrative of preparations"
+},
+"Jdt.4.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔγραψεν Ἰωακείμ",
+"basis": "narrative of the high priest's order"
+},
+"Jdt.4.9a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἀνεβόησαν … πρὸς τὸν θεόν",
+"basis": "narrative of public penitence and cry"
+},
+"Jdt.4.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰσήκουσεν Κύριος",
+"basis": "narrative that the Lord heard"
+},
+"Jdt.4.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "προσέφερον τὴν ὁλοκαύτωσιν",
+"basis": "narrative of priestly intercession"
+},
+"Jdt.5.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐθυμώθη; τίς ὁ λαὸς οὗτος",
+"basis": "narrative with Holofernes' inquiry"
+},
+"Jdt.5.5a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἀναγγελῶ σοι τὴν ἀλήθειαν",
+"basis": "Achior pledges to speak truth"
+},
+"Jdt.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ λαὸς οὗτός εἰσιν ἀπόγονοι Χαλδαίων",
+"basis": "historical recital"
+},
+"Jdt.5.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατέβησαν εἰς Αἴγυπτον",
+"basis": "historical recital"
+},
+"Jdt.5.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "κατεξήρανεν ὁ θεός",
+"basis": "historical recital"
+},
+"Jdt.5.17a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "θεὸς μισῶν ἀδικίαν μετʼ αὐτῶν ἐστίν",
+"basis": "recital with principle of blessing and judgement"
+},
+"Jdt.5.20a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "εἰ μέν … εἰ δ᾿ οὐκ … παρελθέτω; μή ποτε ὑπερασπίσῃ",
+"basis": "conditional counsel with warning"
+},
+"Jdt.5.22a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐγόγγυσεν; Οὐ γὰρ φοβηθησόμεθα",
+"basis": "narrative of the nobles' outcry"
+},
+"Jdt.6.1a": {
+"kind": "question",
+"also": [
+"prediction"
+],
+"marker": "τίς εἶ σύ; τίς ὁ θεὸς εἰ μὴ Ναβουχοδονοσόρ; οὐ ῥύσεται",
+"basis": "rebuke by rhetorical questions with forecast of destruction"
+},
+"Jdt.6.5a": {
+"kind": "warning",
+"also": [
+"promise"
+],
+"marker": "οὐκ ὄψει τὸ πρόσωπόν μου … ἕως οὗ ἐκδικήσω",
+"basis": "threat against Achior"
+},
+"Jdt.6.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδησαν τὸν Ἀχιώρ",
+"basis": "narrative of Achior delivered"
+},
+"Jdt.6.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπήγαγον εἰς τὴν Βετυλουά",
+"basis": "narrative of Achior's reception"
+},
+"Jdt.6.18a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Κύριε ὁ θεὸς τοῦ οὐρανοῦ, κάτιδε",
+"basis": "communal petition, within narrative"
+},
+"Jdt.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρήγγειλεν",
+"basis": "narrative of the advance on Bethulia"
+},
+"Jdt.7.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐταράχθησαν; Νῦν ἐκλίξουσιν",
+"basis": "narrative of Israelite dismay"
+},
+"Jdt.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπεσκέψατο … προκατελάβετο",
+"basis": "narrative of seizing the springs"
+},
+"Jdt.7.8a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "Ἀκουσάτω δή … ἵνα μὴ γένηται θραῦσμα",
+"basis": "request to hear their counsel"
+},
+"Jdt.7.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "μὴ πολέμει (counsel)",
+"basis": "counsel against pitched battle with grounds"
+},
+"Jdt.7.12a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "ἐπικρατησάτωσαν; ἀνελεῖ αὐτοὺς ἡ δίψα",
+"basis": "siege counsel with forecast of surrender"
+},
+"Jdt.7.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤρεσαν οἱ λόγοι; προκατελάβοντο",
+"basis": "narrative of the siege executed"
+},
+"Jdt.7.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνεβόησαν; ἐξέλιπον",
+"basis": "narrative of thirst in Bethulia"
+},
+"Jdt.7.23a": {
+"kind": "lament",
+"also": [
+"verdict"
+],
+"marker": "Κρίναι ὁ θεός … πέπρακεν ἡμᾶς",
+"basis": "people's complaint against the rulers"
+},
+"Jdt.7.26a": {
+"kind": "command",
+"also": [
+"lament"
+],
+"marker": "ἔκδοσθε τὴν πόλιν",
+"basis": "demand for surrender"
+},
+"Jdt.7.28a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "μαρτυρόμεθα ὑμῖν τὸν οὐρανόν",
+"basis": "adjuration calling heaven to witness"
+},
+"Jdt.7.29a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "Θαρσεῖτε, διακαρτερήσωμεν; ποιήσω κατὰ τὰ ῥήματα",
+"basis": "Ozias's exhortation and pledge to surrender after five days"
+},
+"Jdt.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἰουδεὶθ θυγάτηρ Μεραρεί (genealogy)",
+"basis": "introduction of Judith"
+},
+"Jdt.8.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "χηρεύουσα … ἐνήστευε",
+"basis": "description of Judith's widowhood"
+},
+"Jdt.8.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἦν καλή; ἐφοβεῖτο τὸν θεὸν σφόδρα",
+"basis": "description of Judith's beauty and piety"
+},
+"Jdt.8.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤκουσεν",
+"basis": "narrative of Judith summoning the elders"
+},
+"Jdt.8.11a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "οὐκ εὐθὴς ὁ λόγος ὑμῶν; τίνες ἐστὲ ὑμεῖς",
+"basis": "Judith's rebuke of the oath"
+},
+"Jdt.8.14a": {
+"kind": "question",
+"also": [
+"prohibition"
+],
+"marker": "πῶς τὸν θεὸν … ἐρευνήσετε; μὴ παροργίζετε",
+"basis": "argument by rhetorical question with prohibition"
+},
+"Jdt.8.15a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "αὐτὸς ἔχει τὴν ἐξουσίαν; ἐπικαλεσώμεθα",
+"basis": "statement of God's freedom with exhortation"
+},
+"Jdt.8.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἀνέστη … οἳ προσκυνοῦσι θεοῖς χειροποιήτοις",
+"basis": "historical argument"
+},
+"Jdt.8.21a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "καθήσεται … προνομευθήσεται",
+"basis": "forecast of consequences if Bethulia falls"
+},
+"Jdt.8.24a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐπιδειξώμεθα; εὐχαριστήσωμεν",
+"basis": "hortatory subjunctives"
+},
+"Jdt.8.26a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "μνήσθητε",
+"basis": "exhortation to remember the patriarchs"
+},
+"Jdt.8.28a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "ἀγαθῇ καρδίᾳ ἐλάλησας; δεήθητι",
+"basis": "Ozias's approval and request for prayer"
+},
+"Jdt.8.32a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "ποιήσω πρᾶγμα; ἐπισκέψεται Κύριος; οὐ … ἐξερευνήσετε",
+"basis": "Judith's announcement of her deed"
+},
+"Jdt.8.35a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "Πορεύου εἰς εἰρήνην, καὶ Κύριος … ἔμπροσθέν σου",
+"basis": "rulers' blessing on Judith"
+},
+"Jdt.9.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔπεσεν ἐπὶ πρόσωπον",
+"basis": "narrative of Judith's prayer posture"
+},
+"Jdt.9.2a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Κύριε ὁ θεὸς τοῦ πατρός μου Συμεών",
+"basis": "prayer with recital of Simeon's vengeance"
+},
+"Jdt.9.5a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "σὺ γὰρ ἐποίησας",
+"basis": "confession of God's foreknowledge"
+},
+"Jdt.9.7a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "σὺ εἶ Κύριος συντρίβων πολέμους",
+"basis": "petition against the Assyrians"
+},
+"Jdt.9.9a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "δὸς ἐν χειρί μου; πάταξον",
+"basis": "petition for strength"
+},
+"Jdt.9.11a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ταπεινῶν εἶ θεός",
+"basis": "hymnic predication of God"
+},
+"Jdt.9.12a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "δέσποτα … δὸς λόγον μου",
+"basis": "petition with titles of God"
+},
+"Jdt.9.19a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ποίησον … ἐπίγνωσιν",
+"basis": "concluding petition"
+},
+"Jdt.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "περιείλατο τὸν σάκκον",
+"basis": "narrative of Judith's adornment"
+},
+"Jdt.10.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν τῇ ἅβρᾳ",
+"basis": "narrative of provisions"
+},
+"Jdt.10.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐθαύμασαν; δῴη σε εἰς χάριν",
+"basis": "narrative with elders' wish-prayer"
+},
+"Jdt.10.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἐπιτάξατε ἀνοῖξαι",
+"basis": "Judith's request; departure narrated"
+},
+"Jdt.10.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Θυγάτηρ εἰμὶ τῶν Ἑβραίων",
+"basis": "Judith's (feigned) self-presentation"
+},
+"Jdt.10.14a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Σέσωκας τὴν ψυχήν σου",
+"basis": "soldiers' reassurance"
+},
+"Jdt.10.17a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ἐθαύμαζον; Τίς καταφρονήσει",
+"basis": "narrative of the camp's wonder"
+},
+"Jdt.10.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦν Ὀλοφέρνης ἀναπαυόμενος",
+"basis": "narrative of Judith before Holofernes"
+},
+"Jdt.11.1a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "μὴ φοβηθῇς; εὖ σε ποιήσει",
+"basis": "Holofernes's reassurance"
+},
+"Jdt.11.5a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "οὐκ ἀναγγελῶ ψεῦδος; τελείως πρᾶγμα ποιήσει",
+"basis": "Judith's pledge of truthfulness, with ambiguous forecast"
+},
+"Jdt.11.7a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "ζῇ γὰρ βασιλεύς (oath); σὺ μόνος ἀγαθός",
+"basis": "oath-backed flattery and forecast"
+},
+"Jdt.11.9a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ὅτι ἐστιν ἀληθής",
+"basis": "Judith affirms Achior's speech"
+},
+"Jdt.11.12a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "διέγνωσαν δαπανῆσαι; δοθήσονταί σοι",
+"basis": "report of the people's planned sin"
+},
+"Jdt.11.16a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἀπέστειλέν με ὁ θεός; ἐρεῖ μοι",
+"basis": "Judith claims divine sending and her nightly prayer"
+},
+"Jdt.11.18a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "ἄξεις αὐτοὺς ὡς πρόβατα (future)",
+"basis": "Judith's (feigned) forecast of easy conquest"
+},
+"Jdt.11.20a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Οὐκ ἔστιν τοιαύτη γυνή",
+"basis": "servants' evaluation of Judith"
+},
+"Jdt.11.22a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "ὁ θεός σου ἔσται μου θεός … καθήσῃ",
+"basis": "Holofernes's conditional promise"
+},
+"Jdt.12.1a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "Οὐ φάγομαι; ζῇ ἡ ψυχή σου … οὐ δαπανήσει",
+"basis": "refusal of food and oath"
+},
+"Jdt.12.5a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐξεπορεύετο … ἐδέετο τοῦ κυρίου",
+"basis": "narrative of Judith's nightly prayer"
+},
+"Jdt.12.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "πεῖσον; αἰσχρὸν τῷ προσώπῳ ἡμῶν",
+"basis": "Holofernes orders Bagoas, within narrative"
+},
+"Jdt.12.13a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "Μὴ ὀκνησάτω; σπεύσασα ποιήσω",
+"basis": "invitation and Judith's pledge"
+},
+"Jdt.12.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξέστη ἡ καρδία Ὀλοφέρνου",
+"basis": "narrative of Holofernes's desire"
+},
+"Jdt.12.17a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "Πίε δή; Πίομαι δή, κύριε",
+"basis": "exchange at the banquet"
+},
+"Jdt.12.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔφαγεν καὶ ἔπιεν",
+"basis": "narrative of the feast"
+},
+"Jdt.13.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὑπελείφθη δὲ Ἰουδεὶθ μόνη",
+"basis": "narrative of the tent at night"
+},
+"Jdt.13.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Κύριε … ἐπίβλεψον",
+"basis": "silent prayer before the deed"
+},
+"Jdt.13.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐπάταξεν … ἀφεῖλεν τὴν κεφαλήν; Κραταίωσόν με",
+"basis": "narrative of the beheading with brief prayer"
+},
+"Jdt.13.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθον αἱ δύο",
+"basis": "narrative of escape"
+},
+"Jdt.13.11a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "μεθʼ ἡμῶν ὁ θεός; Ἀνοίξατε",
+"basis": "declaration that God is with them, within narrative"
+},
+"Jdt.13.14a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Αἰνεῖτε τὸν θεόν; Ἰδοὺ ἡ κεφαλή",
+"basis": "call to praise with display of head"
+},
+"Jdt.13.16a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ζῇ Κύριος (oath formula)",
+"basis": "oath affirming her purity"
+},
+"Jdt.13.17a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Εὐλογητὸς εἶ ὁ θεὸς ἡμῶν",
+"basis": "communal blessing of God"
+},
+"Jdt.13.18a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "Εὐλογητὴ σύ … εὐλογημένος Κύριος",
+"basis": "Ozias blesses Judith and God"
+},
+"Jdt.14.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "κρεμάσατε; φεύξονται",
+"basis": "tactical instruction with forecast"
+},
+"Jdt.14.5a": {
+"kind": "command",
+"also": [],
+"marker": "καλέσατέ μοι Ἀχιώρ",
+"basis": "request to summon Achior"
+},
+"Jdt.14.6a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "Εὐλογημένη σύ",
+"basis": "Achior's blessing of Judith after fainting"
+},
+"Jdt.14.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπίστευσεν … περιετέμετο",
+"basis": "narrative of Achior's conversion"
+},
+"Jdt.14.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκρέμασαν τὴν κεφαλήν",
+"basis": "narrative of the morning sortie"
+},
+"Jdt.14.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὗρεν αὐτὸν … νεκρόν",
+"basis": "narrative of Bagoas's discovery"
+},
+"Jdt.14.18a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "Ἠθέτησαν οἱ δοῦλοι … ἰδοὺ Ὀλοφέρνης χαμαί",
+"basis": "Bagoas's outcry"
+},
+"Jdt.15.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπέπεσεν … τρόμος",
+"basis": "narrative of rout"
+},
+"Jdt.15.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέστειλεν Ὀζείας",
+"basis": "narrative of pursuit"
+},
+"Jdt.15.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπρονόμευσαν",
+"basis": "narrative of plunder"
+},
+"Jdt.15.8a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "Σὺ ὕψωμα Ἰερουσαλήμ; εὐλογημένη γίνου",
+"basis": "high priest's blessing of Judith"
+},
+"Jdt.15.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκαν τῇ Ἰουδείθ",
+"basis": "narrative of spoil given"
+},
+"Jdt.15.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "προῆλθεν … ἐν χορείᾳ",
+"basis": "narrative of the victory dance"
+},
+"Jdt.16.1a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "Ἐξάρχετε … ᾄσατε",
+"basis": "call to praise"
+},
+"Jdt.16.3a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἦλθεν Ἀσσούρ (song narrative)",
+"basis": "victory song recounting the threat"
+},
+"Jdt.16.5a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Κύριος Παντοκράτωρ ἠθέτησεν",
+"basis": "victory song on God's deliverance"
+},
+"Jdt.16.7a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἐξεδύσατο … διῆλθεν ὁ ἀκινάκης",
+"basis": "victory song recounting the deed"
+},
+"Jdt.16.11a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἠλάλαξαν οἱ ταπεινοί μου",
+"basis": "victory song on the rout"
+},
+"Jdt.16.13a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "ὑμνήσω … μέγας εἶ; σοὶ δουλευσάτω",
+"basis": "new hymn to God"
+},
+"Jdt.16.15a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "τακήσονται; σὺ εὐιλατεύεις",
+"basis": "hymn on God's might and mercy"
+},
+"Jdt.16.17a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "οὐαὶ ἔθνεσιν; ἐκδικήσει",
+"basis": "woe oracle on hostile nations"
+},
+"Jdt.16.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνήνεγκαν τὰ ὁλοκαυτώματα",
+"basis": "narrative of worship at Jerusalem"
+},
+"Jdt.16.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγένετο … ἔνδοξος",
+"basis": "narrative of Judith's later life"
+},
+"Jdt.16.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγήρασεν … ἐπένθησεν",
+"basis": "narrative of Judith's death"
+},
+"Jdt.16.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἦν ἔτι ὁ ἐκφοβῶν",
+"basis": "closing narrative statement"
+},
+"EsthGk.0.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ΕΤΟΥΣ δευτέρου (dating formula); ἐνύπνιον ἴδεν",
+"basis": "narrative opening introducing Mordecai"
+},
+"EsthGk.0.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἰδοὺ φωναὶ καὶ θόρυβος (dream report)",
+"basis": "report of Mordecai's symbolic dream"
+},
+"EsthGk.0.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἶχεν αὐτὸ ἐν τῇ καρδίᾳ",
+"basis": "narrative of Mordecai pondering the dream"
+},
+"EsthGk.0.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔμαθεν … ὑπέδειξεν",
+"basis": "narrative of the eunuchs' plot"
+},
+"EsthGk.0.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐζήτησεν κακοποιῆσαι",
+"basis": "narrative of Haman's enmity"
+},
+"EsthGk.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκράτησεν; δοχὴν ἐποίησεν",
+"basis": "narrative of the king's banquet"
+},
+"EsthGk.1.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "μετὰ τὸ δεῖξαι … ὁ πότος … ἐγένετο",
+"basis": "description of the feast"
+},
+"EsthGk.1.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ εἰσήκουσεν αὐτοῦ Ἀστίν",
+"basis": "narrative of Astin's refusal"
+},
+"EsthGk.1.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ποιήσατε … νόμον; παρακαθήμενοι",
+"basis": "narrative of consultation"
+},
+"EsthGk.1.16a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "ἠδίκησεν Ἀστίν; γραφήτω … δότω",
+"basis": "counsel proposing a decree, with indictment of Astin"
+},
+"EsthGk.1.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέστειλεν εἰς πᾶσαν τὴν βασιλείαν",
+"basis": "narrative of the decree sent"
+},
+"EsthGk.2.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ζητηθήτω",
+"basis": "narrative of the servants' proposal"
+},
+"EsthGk.2.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἄνθρωπος ἦν Ἰουδαῖος",
+"basis": "introduction of Mordecai and Esther"
+},
+"EsthGk.2.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἤρεσεν αὐτῷ τὸ κοράσιον",
+"basis": "narrative of Esther in the harem"
+},
+"EsthGk.2.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὅταν ἀναπληρώσῃ μῆνας ιβ΄",
+"basis": "description of custom"
+},
+"EsthGk.2.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἠράσθη ὁ βασιλεύς",
+"basis": "narrative of Esther made queen"
+},
+"EsthGk.2.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐχ ὑπέδειξεν; ἐνετείλατο … φοβεῖσθαι τὸν θεόν",
+"basis": "narrative of Esther's continued piety"
+},
+"EsthGk.2.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλυπήθησαν … προσέταξεν",
+"basis": "narrative of the second plot"
+},
+"EsthGk.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδόξασεν; οὐ προσεκύνει",
+"basis": "narrative of Haman's promotion and Mordecai's refusal"
+},
+"EsthGk.3.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβουλεύσατο ἀφανίσαι; ἔβαλεν κλήρους",
+"basis": "narrative of Haman's plot"
+},
+"EsthGk.3.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ὑπάρχει ἔθνος διεσπαρμένον",
+"basis": "Haman's accusation and request"
+},
+"EsthGk.3.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἔδωκεν; τῷ δὲ ἔθνει χρῶ ὡς βούλει",
+"basis": "narrative of the king's consent"
+},
+"EsthGk.3.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔγραψαν ὡς ἐπέταξεν Ἁμάν",
+"basis": "narrative of the edict written"
+},
+"EsthGk.3.1aa": {
+"kind": "assertion",
+"also": [],
+"marker": "Βασιλεὺς μέγας … τάδε γράφει; ἐβουλήθην",
+"basis": "letter opening with king's self-description"
+},
+"EsthGk.3.3aa": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "δυσμενῆ λαόν; τὰ χείριστα συντελοῦν κακά",
+"basis": "letter's denunciation of the Jews"
+},
+"EsthGk.3.6aa": {
+"kind": "command",
+"also": [],
+"marker": "ἀπολέσαι ὁλορριζεί (decree infinitive)",
+"basis": "royal decree of extermination"
+},
+"EsthGk.3.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξετίθετο; ἐταράσσετο ἡ πόλις",
+"basis": "narrative of publication"
+},
+"EsthGk.4.1a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "διέρρηξεν; Αἴρεται ἔθνος μηδὲν ἠδικηκός; κοπετός",
+"basis": "narrative of mourning with Mordecai's outcry"
+},
+"EsthGk.4.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐταράχθη … ἀπέστειλεν",
+"basis": "narrative of Esther's inquiry"
+},
+"EsthGk.4.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐπικάλεσαι … λάλησον … ῥῦσαι",
+"basis": "Mordecai's charge to Esther"
+},
+"EsthGk.4.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἔστιν αὐτῷ σωτηρία; οὐ κέκλημαι",
+"basis": "Esther states the law and her situation"
+},
+"EsthGk.4.13a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "ἐὰν παρακούσῃς … ἀπολεῖσθε; τίς οἶδεν",
+"basis": "admonition with conditional threat"
+},
+"EsthGk.4.15a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἐκκλησίασον … νηστεύσατε; εἰσελεύσομαι",
+"basis": "instruction to fast and resolve to enter"
+},
+"EsthGk.4.1aa": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Κύριε, κύριε βασιλεῦ",
+"basis": "Mordecai's prayer acknowledging God's sovereignty"
+},
+"EsthGk.4.5aa": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "σὺ πάντα γινώσκεις; οὐ προσκυνήσω οὐδένα πλὴν σοῦ",
+"basis": "protestation before God and vow"
+},
+"EsthGk.4.8aa": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "φεῖσαι τοῦ λαοῦ σου",
+"basis": "petition to spare Israel"
+},
+"EsthGk.4.1a1a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "ἐκέκραξαν",
+"basis": "narrative of Israel's cry"
+},
+"EsthGk.4.12aa": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "κατέφυγεν ἐπὶ τὸν κύριον",
+"basis": "narrative of Esther's mourning"
+},
+"EsthGk.4.14aa": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "Κύριέ μου … βοήθησόν μοι",
+"basis": "petition for help"
+},
+"EsthGk.4.16aa": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "σύ, Κύριε, ἔλαβες τὸν Ἰσραήλ",
+"basis": "recital of election within prayer"
+},
+"EsthGk.4.17aa": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "ἡμάρτομεν; δίκαιος εἶ, Κύριε",
+"basis": "confession within prayer"
+},
+"EsthGk.4.19aa": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "οὐχ ἱκανώθησαν",
+"basis": "complaint about the enemies' designs within prayer"
+},
+"EsthGk.4.22aa": {
+"kind": "prayer_praise",
+"also": [
+"prohibition"
+],
+"marker": "μὴ παραδῷς … δὸς λόγον",
+"basis": "petition against the enemies"
+},
+"EsthGk.4.25aa": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "πάντων γνῶσιν ἔχεις; ἐμίσησα",
+"basis": "protestation of innocence within prayer"
+},
+"EsthGk.4.30aa": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "εἰσάκουσον … ῥῦσαι",
+"basis": "closing petition"
+},
+"EsthGk.4.1ba": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξεδύσατο … περιεβάλετο",
+"basis": "narrative of Esther's approach"
+},
+"EsthGk.4.6ba": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκάθητο … ἔπεσεν ἡ βασίλισσα",
+"basis": "narrative of the king's anger"
+},
+"EsthGk.4.8ba": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "μετέβαλεν ὁ θεὸς τὸ πνεῦμα; οὐ μὴ ἀποθάνῃς",
+"basis": "narrative of God changing the king's spirit"
+},
+"EsthGk.4.13ba": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "θαυμαστὸς εἶ, κύριε",
+"basis": "Esther's praise of the king's glory"
+},
+"EsthGk.5.3a": {
+"kind": "question",
+"also": [
+"promise"
+],
+"marker": "Τί θέλεις, Ἐσθήρ; ἔσται σοι",
+"basis": "king's offer and Esther's invitation"
+},
+"EsthGk.5.6a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἐλθάτω ὁ βασιλεύς; αὔριον ποιήσω",
+"basis": "Esther's second invitation"
+},
+"EsthGk.5.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐθυμώθη σφόδρα",
+"basis": "narrative of Haman's rage and boast"
+},
+"EsthGk.5.14a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Κοπήτω σοι ξύλον … κρεμασθήτω",
+"basis": "advice to build the gallows"
+},
+"EsthGk.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ δὲ κύριος ἀπέστησεν τὸν ὕπνον",
+"basis": "narrative of the sleepless night"
+},
+"EsthGk.6.4a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "Τί ποιήσω τῷ ἀνθρώπῳ",
+"basis": "king's question and Haman's proposal"
+},
+"EsthGk.6.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "οὕτως ποίησον τῷ Μαρδοχαίῳ",
+"basis": "king's order, carried out"
+},
+"EsthGk.6.13a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "πεσὼν πεσῇ … θεὸς ζῶν μετʼ αὐτοῦ",
+"basis": "forecast of Haman's fall"
+},
+"EsthGk.7.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "δοθήτω ἡ ψυχή; ἐπράθημεν",
+"basis": "Esther's petition for her life"
+},
+"EsthGk.7.5a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "Τίς οὗτος; Ἄνθρωπος ἐχθρὸς Ἀμὰν ὁ πονηρός",
+"basis": "Esther names Haman as the wicked enemy"
+},
+"EsthGk.7.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐκρεμάσθη Ἀμάν; Σταυρωθήτω",
+"basis": "narrative of Haman's execution"
+},
+"EsthGk.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδωρήσατο; κατέστησεν",
+"basis": "narrative of transfer of Haman's estate"
+},
+"EsthGk.8.3a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "πεμφθήτω ἀποστραφῆναι; πῶς δυνήσομαι",
+"basis": "petition to revoke the letters"
+},
+"EsthGk.8.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "γράψατε … σφραγίσατε",
+"basis": "authorisation to write in the king's name"
+},
+"EsthGk.8.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκλήθησαν δὲ οἱ γραμματεῖς",
+"basis": "narrative of counter-edict"
+},
+"EsthGk.8.1aa": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "χαίρειν; πολλοὶ … μεῖζον ἐφρόνησαν",
+"basis": "letter opening with general observation on arrogance"
+},
+"EsthGk.8.7aa": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "παρεξόμεθα (future)",
+"basis": "king's pledge to rule more fairly"
+},
+"EsthGk.8.10aa": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἀλλότριος … διεστηκώς",
+"basis": "letter's indictment of Haman"
+},
+"EsthGk.8.15aa": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐ κακούργους ὄντας … υἱοὺς τοῦ ὑψίστου",
+"basis": "letter's vindication of the Jews"
+},
+"EsthGk.8.17aa": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "καλῶς ποιήσετε μὴ προσχρησάμενοι",
+"basis": "instruction not to act on Haman's letters"
+},
+"EsthGk.8.19aa": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐᾷν τοὺς Ἰουδαίους χρῆσθαι",
+"basis": "order permitting self-defence"
+},
+"EsthGk.8.22aa": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ἄγετε; ἔχθιστος κατασταθήσεται",
+"basis": "command to keep the day, with threat to non-compliers"
+},
+"EsthGk.8.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐκτιθέσθωσαν; ἐξετέθη",
+"basis": "narrative of publication"
+},
+"EsthGk.8.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐξῆλθεν; ἐγένετο φῶς",
+"basis": "narrative of Jewish joy"
+},
+"EsthGk.9.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπώλοντο οἱ ἀντικείμενοι",
+"basis": "narrative of 13 Adar"
+},
+"EsthGk.9.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέκτειναν",
+"basis": "narrative with list of Haman's sons"
+},
+"EsthGk.9.12a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "Δοθήτω; τί οὖν ἀξιοῖς",
+"basis": "Esther's further request"
+},
+"EsthGk.9.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπώλεσαν; ἄγουσιν",
+"basis": "narrative and aetiology of the feast"
+},
+"EsthGk.9.20a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Ἔγραψεν δὲ Μαρδοχαῖος … στῆσαι",
+"basis": "narrative of Mordecai's festival letter"
+},
+"EsthGk.9.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπʼ αὐτὸν ἐγένοντο",
+"basis": "narrative recapitulation"
+},
+"EsthGk.9.26a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐπεκλήθησαν; ἀχθήσονται εἰς τὸν ἅπαντα χρόνον",
+"basis": "naming and perpetuity of Phrourai"
+},
+"EsthGk.9.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔγραψεν Ἐσθήρ",
+"basis": "narrative of confirmation"
+},
+"EsthGk.10.1aa": {
+"kind": "assertion",
+"also": [],
+"marker": "ἰδοὺ γέγραπται",
+"basis": "narrative summary with source reference"
+},
+"EsthGk.10.3aa": {
+"kind": "assertion",
+"also": [],
+"marker": "μέγας ἦν",
+"basis": "narrative summary on Mordecai"
+},
+"EsthGk.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Παρὰ τοῦ θεοῦ ἐγένετο ταῦτα",
+"basis": "Mordecai's declaration and dream interpretation"
+},
+"EsthGk.10.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐγώ εἰμι καὶ Ἁμάν",
+"basis": "dream interpretation"
+},
+"EsthGk.10.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "οὗτός ἐστιν Ἰσραήλ; ἐποίησεν ὁ θεὸς τὰ σημεῖα",
+"basis": "interpretation confessing God's deliverance"
+},
+"EsthGk.10.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐποίησεν κλήρους δύο",
+"basis": "interpretation of the lots"
+},
+"EsthGk.10.10a": {
+"kind": "command",
+"also": [],
+"marker": "ἔσονται αὐτοῖς αἱ ἡμέραι αὗται (ordinance)",
+"basis": "festival ordinance"
+},
+"EsthGk.10.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἔτους τετάρτου … εἰσήνεγκεν",
+"basis": "colophon"
+},
+"Wis.1.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ΑΓΑΠΗΣΑΤΕ … φρονήσατε … ζητήσατε",
+"basis": "exhortation to the judges of the earth with grounds"
+},
+"Wis.1.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ εἰσελεύσεται σοφία (gnomic)",
+"basis": "maxim on wisdom fleeing the evil soul"
+},
+"Wis.1.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "φιλάνθρωπον γὰρ πνεῦμα σοφία",
+"basis": "statement on wisdom and God's omniscience"
+},
+"Wis.1.9a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "ἐξέτασις ἔσται; φυλάξασθε γογγυσμόν",
+"basis": "warning against grumbling and slander"
+},
+"Wis.1.12a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ ζηλοῦτε θάνατον; ὁ θεὸς θάνατον οὐκ ἐποίησεν",
+"basis": "prohibition grounded in God's creation"
+},
+"Wis.1.15a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "δικαιοσύνη ἀθάνατός ἐστιν; ἄξιοί εἰσιν",
+"basis": "antithesis with judgement on the ungodly"
+},
+"Wis.2.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Εἶπον γὰρ … λογισάμενοι οὐκ ὀρθῶς",
+"basis": "report of the ungodly's reasoning, marked as wrong"
+},
+"Wis.2.6a": {
+"kind": "command",
+"also": [],
+"marker": "δεῦτε οὖν καὶ ἀπολαύσωμεν (cohortative)",
+"basis": "the ungodly's self-exhortation to enjoyment"
+},
+"Wis.2.10a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "καταδυναστεύσωμεν; μὴ φεισώμεθα",
+"basis": "the ungodly's resolve to oppress"
+},
+"Wis.2.12a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐνεδρεύσωμεν (cohortative)",
+"basis": "the ungodly's plot against the righteous"
+},
+"Wis.2.17a": {
+"kind": "command",
+"also": [],
+"marker": "ἴδωμεν … πειράσωμεν; καταδικάσωμεν",
+"basis": "the ungodly's plan to test the righteous"
+},
+"Wis.2.21a": {
+"kind": "verdict",
+"also": [],
+"marker": "ταῦτα ἐλογίσαντο, καὶ ἐπλανήθησαν",
+"basis": "sage's verdict that the ungodly erred"
+},
+"Wis.2.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ θεὸς ἔκτισεν τὸν ἄνθρωπον ἐπʼ ἀφθαρσίᾳ",
+"basis": "statement on creation and death's entry"
+},
+"Wis.3.1a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Δικαίων δὲ ψυχαὶ ἐν χειρὶ θεοῦ",
+"basis": "declaration on the souls of the righteous"
+},
+"Wis.3.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης; κρινοῦσιν ἔθνη",
+"basis": "antithesis of fates of righteous and ungodly"
+},
+"Wis.4.1a": {
+"kind": "verdict",
+"also": [],
+"marker": "κρείσσων ἀτεκνία μετὰ ἀρετῆς",
+"basis": "better-saying"
+},
+"Wis.4.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐ χρησιμεύσει",
+"basis": "maxim on offspring of the ungodly"
+},
+"Wis.4.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "γῆρας γὰρ τίμιον οὐ τὸ πολυχρόνιον",
+"basis": "redefinition of old age"
+},
+"Wis.4.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὐάρεστος τῷ θεῷ γενόμενος … μετετέθη",
+"basis": "exemplum of the one taken early"
+},
+"Wis.4.14b": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "οὐ νοήσαντες; κατακρινεῖ δὲ δίκαιος",
+"basis": "statement on the peoples' failure and future condemnation"
+},
+"Wis.4.18a": {
+"kind": "prediction",
+"also": [],
+"marker": "ἐκγελάσεται … ἀπολεῖται (future)",
+"basis": "forecast of the ungodly's end"
+},
+"Wis.4.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "Τότε στήσεται … ὁ δίκαιος",
+"basis": "eschatological scene of the righteous vindicated"
+},
+"Wis.5.3a": {
+"kind": "lament",
+"also": [
+"prediction"
+],
+"marker": "ἐροῦσιν … στενάζοντες; πῶς κατελογίσθη",
+"basis": "foretold groaning confession of the ungodly"
+},
+"Wis.5.6a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "ἄρα ἐπλανήθημεν; τί ὠφέλησεν ἡμᾶς",
+"basis": "confession of the ungodly"
+},
+"Wis.5.9a": {
+"kind": "lament",
+"also": [],
+"marker": "παρῆλθεν ἐκεῖνα πάντα ὡς σκιά",
+"basis": "the ungodly's lament on transience"
+},
+"Wis.5.14a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἐλπὶς ἀσεβοῦς ὡς χνοῦς; δίκαιοι … ζῶσιν; λήμψονται",
+"basis": "antithesis with promise of crown"
+},
+"Wis.5.17a": {
+"kind": "prediction",
+"also": [],
+"marker": "λήμψεται πανοπλίαν (future)",
+"basis": "divine warrior forecast"
+},
+"Wis.5.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "πορεύσονται … ἐρημώσει (future)",
+"basis": "forecast of cosmic judgement"
+},
+"Wis.6.1a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "Ἀκούσατε οὖν, βασιλεῖς",
+"basis": "summons to rulers with grounds"
+},
+"Wis.6.4a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "οὐκ ἐκρίνατε ὀρθῶς; ἐπιστήσεται ὑμῖν",
+"basis": "warning of severe judgement on rulers"
+},
+"Wis.6.9a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἐπιθυμήσατε; ὁσιωθήσονται",
+"basis": "address urging rulers to learn"
+},
+"Wis.6.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "Λαμπρὰ καὶ ἀμάραντός ἐστιν ἡ σοφία",
+"basis": "description of wisdom"
+},
+"Wis.6.17a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἀρχὴ γὰρ αὐτῆς; τιμήσατε σοφίαν",
+"basis": "sorites with concluding exhortation"
+},
+"Wis.6.22a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "ἀπαγγελῶ … οὐκ ἀποκρύψω",
+"basis": "announcement committing to disclose wisdom"
+},
+"Wis.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εἰμὶ μὲν κἀγὼ θνητός",
+"basis": "royal self-description as mortal"
+},
+"Wis.7.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "εὐξάμην, καὶ φρόνησις ἐδόθη μοι",
+"basis": "autobiography of praying for wisdom"
+},
+"Wis.7.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἦλθεν δέ μοι τὰ ἀγαθά",
+"basis": "autobiography of wisdom's benefits"
+},
+"Wis.7.15a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἐμοὶ δὲ δῴη ὁ θεός (optative)",
+"basis": "wish-prayer for right speech"
+},
+"Wis.7.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "αὐτὸς γάρ μοι ἔδωκεν … γνῶσιν",
+"basis": "catalogue of knowledge given"
+},
+"Wis.7.22b": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἔστιν γὰρ ἐν αὐτῇ πνεῦμα",
+"basis": "attribute list of wisdom"
+},
+"Wis.7.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀτμὶς γάρ ἐστιν τῆς τοῦ θεοῦ δυνάμεως",
+"basis": "definition of wisdom"
+},
+"Wis.7.27a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "φίλους θεοῦ … κατασκευάζει; εὐπρεπεστέρα ἡλίου",
+"basis": "praise of wisdom's work"
+},
+"Wis.8.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ταύτην ἐφίλησα",
+"basis": "autobiography of love for wisdom"
+},
+"Wis.8.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "τί σοφίας πλουσιώτερον",
+"basis": "argument for wisdom's value"
+},
+"Wis.8.9a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ἔκρινα τοίνυν; εὑρεθήσομαι",
+"basis": "autobiographical resolve with anticipated results"
+},
+"Wis.8.13a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἕξω … διοικήσω (future)",
+"basis": "the sage's anticipated benefits from wisdom"
+},
+"Wis.8.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "λογισάμενος … περιῄειν ζητῶν",
+"basis": "autobiography of seeking wisdom"
+},
+"Wis.8.19a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "παῖς δὲ ἤμην εὐφυής; ἐνέτυχον τῷ κυρίῳ",
+"basis": "autobiography leading to petition"
+},
+"Wis.9.1a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "θεὲ πατέρων καὶ Κύριε τοῦ ἐλέους σου",
+"basis": "invocation of God as creator"
+},
+"Wis.9.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "δός μοι … σοφίαν",
+"basis": "petition for wisdom"
+},
+"Wis.9.7a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "σύ με προείλω βασιλέα",
+"basis": "recital addressed to God of his choice of the king"
+},
+"Wis.9.9a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἐξαπόστειλον αὐτήν",
+"basis": "petition that wisdom be sent"
+},
+"Wis.9.13a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "τίς γὰρ ἄνθρωπος γνώσεται βουλὴν θεοῦ",
+"basis": "rhetorical questions on human limits within prayer"
+},
+"Wis.9.17a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "βουλὴν δέ σου τίς ἔγνω",
+"basis": "prayer's conclusion on wisdom's saving work"
+},
+"Wis.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Αὕτη … διεφύλαξεν",
+"basis": "historical review: Adam"
+},
+"Wis.10.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀποστὰς … ἄδικος",
+"basis": "historical review: Cain and Noah"
+},
+"Wis.10.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "εὗρεν τὸν δίκαιον",
+"basis": "historical review: Abraham"
+},
+"Wis.10.6a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐρρύσατο … στήλη ἁλός",
+"basis": "historical review: Lot"
+},
+"Wis.10.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὡδήγησεν ἐν τρίβοις εὐθείαις",
+"basis": "historical review: Jacob"
+},
+"Wis.10.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὐκ ἐγκατέλιπεν",
+"basis": "historical review: Joseph"
+},
+"Wis.10.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐρρύσατο ἐξ ἔθνους θλιβόντων",
+"basis": "historical review: the exodus"
+},
+"Wis.10.18a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "διεβίβασεν; ὕμνησαν, Κύριε",
+"basis": "historical review: Red Sea with apostrophe to the Lord"
+},
+"Wis.11.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εὐόδωσεν … ἐδόθη αὐτοῖς … ὕδωρ",
+"basis": "historical review: water from rock"
+},
+"Wis.11.5a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "δι' ὧν … ἐκολάσθησαν … εὐεργετήθησαν; ἔδωκας",
+"basis": "synkrisis addressed to God"
+},
+"Wis.11.9a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐδοκίμασας … ἐξήτασας",
+"basis": "synkrisis of discipline and condemnation, addressed to God"
+},
+"Wis.11.15a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐπαπέστειλας … ἵνα γνῶσιν",
+"basis": "retributive principle addressed to God"
+},
+"Wis.11.17a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "οὐ γὰρ ἠπόρει ἡ παντοδύναμός σου χείρ",
+"basis": "argument from God's power, addressed to him"
+},
+"Wis.11.21a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "τὸ γὰρ μεγάλως ἰσχύειν πάρεστίν σοι",
+"basis": "hymnic praise of God's might"
+},
+"Wis.11.23a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἐλεεῖς δὲ πάντας … ἀγαπᾷς γὰρ τὰ ὄντα",
+"basis": "hymnic praise of God's mercy"
+},
+"Wis.12.2a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "κατ' ὀλίγον ἐλέγχεις",
+"basis": "praise of God's gradual correction"
+},
+"Wis.12.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "μισήσας … ἐβουλήθης ἀπολέσαι",
+"basis": "recital of judgement on Canaanites, addressed to God"
+},
+"Wis.12.8a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐφείσω … ἐδίδους τόπον μετανοίας",
+"basis": "recital of God's forbearance"
+},
+"Wis.12.12a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "τίς γὰρ ἐρεῖ Τί ἐποίησας",
+"basis": "rhetorical questions affirming God's sovereignty"
+},
+"Wis.12.15a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "δίκαιος δὲ ὢν δικαίως τὰ πάντα διέπεις",
+"basis": "hymnic praise of God's justice"
+},
+"Wis.12.19a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐδίδαξας δέ σου τὸν λαόν",
+"basis": "a fortiori lesson addressed to God"
+},
+"Wis.12.23a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐβασάνισας",
+"basis": "recital of punishment of idolaters"
+},
+"Wis.13.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Μάταιοι μὲν γὰρ πάντες ἄνθρωποι φύσει",
+"basis": "verdict on nature-worshippers"
+},
+"Wis.13.6a": {
+"kind": "verdict",
+"also": [],
+"marker": "μέμψις ὀλίγη; οὐδʼ αὖ συγγνωστοί",
+"basis": "qualified verdict"
+},
+"Wis.13.10a": {
+"kind": "verdict",
+"also": [
+"lament"
+],
+"marker": "Ταλαίπωροι δέ",
+"basis": "verdict of wretchedness on idolaters"
+},
+"Wis.13.11a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐκπρίσας … ἀπείκασεν",
+"basis": "satirical description of idol-making"
+},
+"Wis.13.17a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὐκ αἰσχύνεται τῷ ἀψύχῳ προσλαλῶν",
+"basis": "satirical exposure of idol prayer"
+},
+"Wis.14.1a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐπιβοᾶται; ἡ δὲ σή, πάτερ, διακυβερνᾷ πρόνοια",
+"basis": "polemic with apostrophe to God"
+},
+"Wis.14.5a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "θέλεις; εὐλόγηται γὰρ ξύλον",
+"basis": "recital addressed to God, blessing on the wood"
+},
+"Wis.14.8a": {
+"kind": "blessing_curse",
+"also": [
+"warning"
+],
+"marker": "ἐπικατάρατον αὐτό; ἐπισκοπὴ ἔσται",
+"basis": "curse on idol and maker"
+},
+"Wis.14.12a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "Ἀρχὴ γὰρ πορνείας ἐπίνοια εἰδώλων",
+"basis": "aetiology of idolatry"
+},
+"Wis.14.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰκόνα ποιήσας",
+"basis": "aetiology from grief and rulers"
+},
+"Wis.14.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "προετρέψατο φιλοτιμία",
+"basis": "aetiology from craftsmanship"
+},
+"Wis.14.22a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "τὰ τοσαῦτα κακὰ εἰρήνην προσαγορεύουσιν",
+"basis": "vice list condemning idolaters"
+},
+"Wis.14.27a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "παντὸς ἀρχὴ κακοῦ; μετελεύσεται ἡ δίκη",
+"basis": "verdict on idolatry with coming penalty"
+},
+"Wis.15.1a": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "Σὺ δὲ ὁ θεὸς ἡμῶν χρηστός; οὐχ ἁμαρτησόμεθα",
+"basis": "confession of trust addressed to God"
+},
+"Wis.15.4a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "οὔτε γὰρ ἐπλάνησεν ἡμᾶς; κακῶν ἐρασταὶ ἄξιοι",
+"basis": "confession of not being misled, with verdict on idol-makers"
+},
+"Wis.15.7a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "θεὸν μάταιον … πλάσσει",
+"basis": "satire of the potter's idol"
+},
+"Wis.15.11a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἠγνόησεν τὸν πλάσαντα αὐτόν; οἶδεν ὅτι ἁμαρτάνει",
+"basis": "verdict on the idol-maker's knowing sin"
+},
+"Wis.15.14a": {
+"kind": "verdict",
+"also": [],
+"marker": "πάντες δὲ ἀφρονέστατοι καὶ τάλανες",
+"basis": "verdict on the oppressors as most foolish"
+},
+"Wis.15.18a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἀνοίᾳ … χείρονα",
+"basis": "verdict on animal worship"
+},
+"Wis.16.1a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐκολάσθησαν ἀξίως; τροφὴν ἡτοίμασας",
+"basis": "retrospect on quail addressed to God"
+},
+"Wis.16.5a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "οὐ μέχρι τέλους ἔμεινεν ἡ ὀργή σου",
+"basis": "retrospect on serpents"
+},
+"Wis.16.8a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἔπεισας … ὅτι σὺ εἶ ὁ ῥυόμενος",
+"basis": "retrospect on locusts and mercy"
+},
+"Wis.16.11a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ὁ σός, Κύριε, λόγος ὁ πάντα ἰώμενος",
+"basis": "retrospect on healing by God's word"
+},
+"Wis.16.13a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "σὺ γὰρ ζωῆς καὶ θανάτου ἐξουσίαν ἔχεις",
+"basis": "hymnic praise of God's power over death"
+},
+"Wis.16.16a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐμαστιγώθησαν; ὑπέρμαχος ὁ κόσμος",
+"basis": "retrospect on hail and fire"
+},
+"Wis.16.20a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἀγγέλων τροφὴν ἐψώμισας",
+"basis": "retrospect on manna"
+},
+"Wis.16.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "χιὼν … ὑπέμεινε πῦρ",
+"basis": "retrospect on manna and fire"
+},
+"Wis.16.24a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἡ γὰρ κτίσις σοι … ὑπηρετοῦσα",
+"basis": "principle of creation serving God"
+},
+"Wis.16.27a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐτήκετο; δεῖ φθάνειν τὸν ἥλιον ἐπʼ εὐχαριστίαν",
+"basis": "lesson of melting manna with duty of dawn thanksgiving"
+},
+"Wis.17.1a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "Μεγάλαι γάρ σου αἱ κρίσεις",
+"basis": "praise of God's judgements, leading into darkness plague"
+},
+"Wis.17.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐσκορπίσθησαν",
+"basis": "retrospect on the darkness"
+},
+"Wis.17.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐμπαίγματα κατέκειτο",
+"basis": "retrospect on the magicians' humiliation"
+},
+"Wis.17.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "δειλὸν γὰρ ἰδίως πονηρία",
+"basis": "aphorism on wickedness and fear"
+},
+"Wis.17.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "φόβος ἐπῆλθεν",
+"basis": "retrospect on the night"
+},
+"Wis.17.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐδέθησαν",
+"basis": "retrospect on the chain of darkness"
+},
+"Wis.17.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὅλος γὰρ ὁ κόσμος … κατελάμπετο",
+"basis": "contrast of light and darkness"
+},
+"Wis.18.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "τοῖς δὲ ὁσίοις σου μέγιστον ἦν φῶς",
+"basis": "retrospect on Israel's light"
+},
+"Wis.18.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "πυριφλεγῆ στύλον; ἄξιοι … στερηθῆναι",
+"basis": "retrospect with desert verdict"
+},
+"Wis.18.5a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀπώλεσας ἐν ὕδατι σφοδρῷ",
+"basis": "retrospect on retribution for infanticide"
+},
+"Wis.18.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "προεγνώσθη; ἐδόξασας",
+"basis": "retrospect on the Passover night"
+},
+"Wis.18.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "κρυφῇ γὰρ ἐθυσίαζον",
+"basis": "retrospect on the Passover sacrifice"
+},
+"Wis.18.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὡμολόγησαν θεοῦ υἱὸν λαὸν εἶναι",
+"basis": "retrospect on the death of the firstborn"
+},
+"Wis.18.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ παντοδύναμός σου λόγος … ἥλατο",
+"basis": "retrospect on the word as warrior"
+},
+"Wis.18.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "φαντασίαι … ἐξετάραξαν",
+"basis": "retrospect on the dreams"
+},
+"Wis.18.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἥψατο δὲ καὶ δικαίων πεῖρα θανάτου",
+"basis": "retrospect on Aaron's intercession"
+},
+"Wis.18.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐπὶ γὰρ ποδήρους ἐνδύματος ἦν ὅλος ὁ κόσμος",
+"basis": "retrospect on the high-priestly robe"
+},
+"Wis.19.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀνελεήμων θυμὸς ἐπέστη; ἡ ἀξία … ἀνάγκη",
+"basis": "retrospect on the pursuit to the sea"
+},
+"Wis.19.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἡ κτίσις … διετυποῦτο; αἰνοῦντές σε, Κύριε",
+"basis": "retrospect on the crossing"
+},
+"Wis.19.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμέμνηντο; ἀνέβη … ὀρτυγομήτρα",
+"basis": "retrospect on gnats, frogs and quail"
+},
+"Wis.19.13a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "δικαίως γὰρ ἔπασχον",
+"basis": "judgement on Egypt's xenophobia"
+},
+"Wis.19.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὰ στοιχεῖα μεθαρμοζόμενα",
+"basis": "retrospect on the transformed elements"
+},
+"Wis.19.22a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Κατὰ πάντα γάρ, Κύριε, ἐμεγάλυνας",
+"basis": "doxological conclusion"
+},
+"Sir.0.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "δεδομένων; δέον ἐστὶν ἐπαινεῖν τὸν Ἰσραήλ",
+"basis": "prologue statement on the scriptures given to Israel"
+},
+"Sir.0.1b": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ πάππος μου Ἰησοῦς … προήχθη … συγγράψαι",
+"basis": "account of the grandfather's authorship"
+},
+"Sir.0.1c": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "παρακέκλησθε … τὴν ἀνάγνωσιν ποιεῖσθαι; οὐ γὰρ ἰσοδυναμεῖ",
+"basis": "request for indulgence with statement on translation"
+},
+"Sir.0.1d": {
+"kind": "assertion",
+"also": [],
+"marker": "παραγενηθεὶς εἰς Αἴγυπτον … ἐθέμην",
+"basis": "account of the translation's occasion"
+},
+"Sir.1.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "ΠΑΣΑ σοφία παρὰ Κυρίου; τίς ἐξαριθμήσει",
+"basis": "declaration that wisdom is from the Lord"
+},
+"Sir.1.6a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "εἷς ἐστὶν σοφός; ῥίζα σοφίας τίνι ἀπεκαλύφθη",
+"basis": "declaration that the Lord alone is wise and gives wisdom"
+},
+"Sir.1.11a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "φόβος Κυρίου δόξα; εὖ ἔσται",
+"basis": "sentence on the fear of the Lord"
+},
+"Sir.1.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν",
+"basis": "sentence on wisdom and fear of God"
+},
+"Sir.1.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "στέφανος σοφίας φόβος Κυρίου",
+"basis": "sentence on the fear of the Lord"
+},
+"Sir.1.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Οὐ δυνήσεται θυμὸς ἄδικος δικαιωθῆναι",
+"basis": "sentence on anger and patience"
+},
+"Sir.1.25a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "διατήρησον ἐντολάς, καὶ Κύριος χορηγήσει",
+"basis": "admonition to keep commandments with promise of wisdom"
+},
+"Sir.1.28a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἀπειθήσῃς … μὴ ἐξύψου σεαυτόν, ἵνα μὴ πέσῃς",
+"basis": "prohibitions with warning of exposure"
+},
+"Sir.2.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "ἑτοίμασον … κολλήθητι … μὴ ἀποστῇς",
+"basis": "admonition to prepare for testing"
+},
+"Sir.2.4a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "δέξαι … πίστευσον αὐτῷ καὶ ἀντιλήμψεταί σου",
+"basis": "admonition to patience and trust"
+},
+"Sir.2.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἀναμείνατε … οὐ μὴ πταίσῃ ὁ μισθός",
+"basis": "admonition to wait for mercy with assurance"
+},
+"Sir.2.10a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "ἐμβλέψατε … καὶ ἴδετε· τίς ἐνεπίστευσεν … καὶ κατῃσχύνθη",
+"basis": "call to consider history, by rhetorical question"
+},
+"Sir.2.12a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "οὐαὶ καρδίαις δειλαῖς",
+"basis": "woe sayings"
+},
+"Sir.2.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "οἱ φοβούμενοι Κύριον οὐκ ἀπειθήσουσιν",
+"basis": "description of those who fear the Lord"
+},
+"Sir.2.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐμπεσούμεθα εἰς χεῖρας Κυρίου",
+"basis": "resolve to fall into the Lord's hands, grounded in his mercy"
+},
+"Sir.3.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἀκούσατε, τέκνα … ποιήσατε",
+"basis": "call to hear with grounds in parental honour"
+},
+"Sir.3.3a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ὁ τιμῶν πατέρα ἐξιλάσεται ἁμαρτίας",
+"basis": "sentences on honouring parents"
+},
+"Sir.3.8a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "τίμα τὸν πατέρα σου; μὴ δοξάζου",
+"basis": "command to honour father with promised blessing"
+},
+"Sir.3.12a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ἀντιλαβοῦ; κεκατηραμένος ὑπὸ Κυρίου",
+"basis": "command to support father, with warning"
+},
+"Sir.3.17a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "διέξαγε … ταπεινοῦ σεαυτόν … εὑρήσεις χάριν",
+"basis": "command to meekness and humility"
+},
+"Sir.3.21a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "χαλεπώτερά σου μὴ ζήτει; ἃ προσετάγη σοι, ταῦτα διανοοῦ",
+"basis": "prohibition of prying into hidden things"
+},
+"Sir.3.26a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "καρδία σκληρὰ κακωθήσεται",
+"basis": "sentences on the stubborn and proud"
+},
+"Sir.3.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐλεημοσύνη ἐξιλάσεται ἁμαρτίας",
+"basis": "sentences on the wise heart and almsgiving"
+},
+"Sir.4.1a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἀποστερήσῃς … ἐπακούσεται ὁ ποιήσας αὐτόν",
+"basis": "prohibitions on defrauding the poor"
+},
+"Sir.4.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "κλῖνον … γίνου ὀρφανοῖς ὡς πατήρ; ἔσῃ ὡς υἱὸς Ὑψίστου",
+"basis": "commands of justice with promise"
+},
+"Sir.4.11a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "Ἡ σοφία υἱοὺς ἑαυτῇ ἀνύψωσεν",
+"basis": "wisdom poem on her rewards"
+},
+"Sir.4.17a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "πειράσει αὐτόν; ἐὰν ἀποπλανηθῇ, ἐγκαταλείψει",
+"basis": "wisdom's testing and abandonment of the stray"
+},
+"Sir.4.20a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "Συντήρησον καιρὸν καὶ φύλαξαι",
+"basis": "admonition on timing and shame"
+},
+"Sir.4.24a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ ἀντίλεγε; ἀγώνισαι περὶ τῆς ἀληθείας",
+"basis": "admonition to truth, with promise of God's help"
+},
+"Sir.4.29a": {
+"kind": "prohibition",
+"also": [],
+"marker": "μὴ γίνου τραχύς … μὴ ἴσθι ὡς λέων",
+"basis": "prohibitions on harshness"
+},
+"Sir.5.1a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἔπεχε … μὴ εἴπῃς; ἐκδικῶν ἐκδικήσει",
+"basis": "prohibitions with threat of punishment"
+},
+"Sir.5.4a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ εἴπῃς Ἥμαρτον; ἐξάπινα ἐξελεύσεται ὀργή",
+"basis": "prohibition of presumption, with warning"
+},
+"Sir.5.8a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἔπεχε ἐπὶ χρήμασιν ἀδίκοις",
+"basis": "prohibition with reason"
+},
+"Sir.5.9a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ λίκμα; γίνου ταχὺς ἐν ἀκροάσει",
+"basis": "admonition on speech"
+},
+"Sir.5.14a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ κληθῇς ψίθυρος",
+"basis": "prohibition of slander"
+},
+"Sir.6.2a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἐπάρῃς σεαυτόν … ἵνα μή",
+"basis": "prohibition of passion, with warning"
+},
+"Sir.6.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "λάρυγξ γλυκὺς πληθυνεῖ φίλους",
+"basis": "sentence on speech and counsellors"
+},
+"Sir.6.7a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ἐν πειρασμῷ κτῆσαι αὐτόν; πρόσεχε",
+"basis": "admonition to test friends"
+},
+"Sir.6.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "φίλος πιστὸς σκέπη κραταιά",
+"basis": "sentences on the faithful friend"
+},
+"Sir.6.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἐπίλεξαι παιδείαν … πρόσελθε αὐτῇ",
+"basis": "admonition to pursue wisdom"
+},
+"Sir.6.23a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἄκουσον … εἰσένεγκον; εὑρήσεις τὴν ἀνάπαυσιν",
+"basis": "admonition to take on wisdom's yoke, with promised rest"
+},
+"Sir.6.32a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "διανοοῦ … μελέτα; αὐτὸς στηριεῖ",
+"basis": "admonition to learn, with promise"
+},
+"Sir.7.1a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "Μὴ ποίει κακά, καὶ οὐ μή σε καταλάβῃ κακόν",
+"basis": "prohibitions with consequences"
+},
+"Sir.7.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "μὴ ζήτει … μὴ δικαιοῦ",
+"basis": "prohibitions on seeking office"
+},
+"Sir.7.8a": {
+"kind": "prohibition",
+"also": [],
+"marker": "μὴ καταδεσμεύσῃς … μὴ εἴπῃς",
+"basis": "prohibitions on presumption in worship"
+},
+"Sir.7.11a": {
+"kind": "prohibition",
+"also": [],
+"marker": "μὴ καταγέλα … μὴ θέλε ψεύδεσθαι",
+"basis": "prohibitions on mockery and lying"
+},
+"Sir.7.15a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ προσλογίζου; ἐκδίκησις ἀσεβοῦς πῦρ καὶ σκώληξ",
+"basis": "prohibitions with warning of punishment"
+},
+"Sir.7.18a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ ἀλλάξῃς φίλον … μὴ στερήσῃς",
+"basis": "prohibitions on household relations"
+},
+"Sir.7.22a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "τέκνα σοί ἐστιν; παίδευσον αὐτά",
+"basis": "household instruction"
+},
+"Sir.7.27a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "δόξασον τὸν πατέρα σου; μὴ ἐπιλάθῃ",
+"basis": "command to honour parents"
+},
+"Sir.7.29a": {
+"kind": "command",
+"also": [],
+"marker": "εὐλαβοῦ … ἀγάπησον … δὸς τὴν μερίδα",
+"basis": "command to revere the Lord and support priests"
+},
+"Sir.7.32a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἔκτεινον τὴν χεῖρα; οὐχ ἁμαρτήσεις",
+"basis": "commands of charity with assurance"
+},
+"Sir.8.1a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "Μὴ διαμάχου … μή ποτε ἐμπέσῃς",
+"basis": "prohibition with warning"
+},
+"Sir.8.4a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ πρόσπαιζε; μνήσθητι",
+"basis": "prohibitions grounded in common mortality"
+},
+"Sir.8.8a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "μὴ παρίδῃς διήγημα σοφῶν; μαθήσῃ",
+"basis": "prohibition with benefit"
+},
+"Sir.8.10a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ ἔκκαιε … ἵνα μή",
+"basis": "prohibitions with warning"
+},
+"Sir.8.12a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ δανίσῃς … μὴ δικάζου",
+"basis": "prohibitions on lending and litigation"
+},
+"Sir.8.15a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ πορεύου … ἵνα μή",
+"basis": "prohibitions on companions"
+},
+"Sir.9.1a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "Μὴ ζήλου … μή ποτε ἐμπέσῃς",
+"basis": "prohibitions on relations with women"
+},
+"Sir.9.6a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ δῷς πόρναις … ἵνα μή",
+"basis": "prohibitions with warning"
+},
+"Sir.9.10a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "Μὴ ἐγκαταλίπῃς φίλον ἀρχαῖον; μνήσθητι",
+"basis": "prohibitions on friendship and envy"
+},
+"Sir.9.13a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "μακρὰν ἄπεχε … ἵνα μή",
+"basis": "command to keep away from the powerful"
+},
+"Sir.9.14a": {
+"kind": "command",
+"also": [],
+"marker": "συμβουλεύου … ἔστω τὸ καύχημά σου",
+"basis": "commands on companions and discourse"
+},
+"Sir.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν χειρὶ τεχνικῶν ἔργον ἐπαινεσθήσεται",
+"basis": "sentence on speech"
+},
+"Sir.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Κριτὴς σοφὸς παιδεύσει",
+"basis": "sentences on rulers"
+},
+"Sir.10.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν χειρὶ Κυρίου ἐξουσία τῆς γῆς",
+"basis": "sentence on divine sovereignty over rule"
+},
+"Sir.10.6a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ μηνιάσῃς; μισητὴ … ὑπερηφανία",
+"basis": "prohibition with sentence on arrogance"
+},
+"Sir.10.9a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τί ὑπερηφανεύεται γῆ καὶ σποδός",
+"basis": "rhetorical question on human pride"
+},
+"Sir.10.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀρχὴ ὑπερηφανίας",
+"basis": "sentence on the origin of pride"
+},
+"Sir.10.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "θρόνους ἀρχόντων καθεῖλεν ὁ κύριος",
+"basis": "declaration of the Lord's reversals"
+},
+"Sir.10.18a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "σπέρμα ἔντιμον ποῖον",
+"basis": "catechetical sentence on honour"
+},
+"Sir.10.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐ δίκαιον ἀτιμάσαι πτωχὸν συνετόν",
+"basis": "sentences on honour and the fear of the Lord"
+},
+"Sir.10.26a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "Μὴ σοφίζου; κρείσσων ἐργαζόμενος",
+"basis": "prohibition with better-saying"
+},
+"Sir.10.28a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "δόξασον τὴν ψυχήν σου",
+"basis": "admonition to proper self-esteem"
+},
+"Sir.11.1a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "σοφία ταπεινοῦ ἀνύψωσεν; μὴ αἰνέσῃς",
+"basis": "sentence with prohibition on judging by appearance"
+},
+"Sir.11.4a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ καυχήσῃ … μὴ ἐπαίρου",
+"basis": "prohibitions grounded in hidden works of the Lord"
+},
+"Sir.11.7a": {
+"kind": "prohibition",
+"also": [],
+"marker": "πρὶν ἐξετάσῃς μὴ μέμψῃ",
+"basis": "prohibitions on hasty judgement"
+},
+"Sir.11.10a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ περὶ πολλὰ ἔστωσαν; ἀνώρθωσεν αὐτόν",
+"basis": "admonition with observation"
+},
+"Sir.11.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "παρὰ Κυρίου ἐστίν",
+"basis": "sentence on all things from the Lord"
+},
+"Sir.11.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔστιν πλουτῶν … ἀποθανεῖται",
+"basis": "exemplum of the rich fool"
+},
+"Sir.11.20a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "στῆθι … πίστευε τῷ κυρίῳ; μὴ θαύμαζε",
+"basis": "commands to steadfastness and trust"
+},
+"Sir.11.23a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ εἴπῃς",
+"basis": "prohibition of self-sufficiency"
+},
+"Sir.11.27a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "πρὸ τελευτῆς μὴ μακάριζε μηδένα",
+"basis": "prohibition with sentence"
+},
+"Sir.11.29a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "Μὴ πάντα ἄνθρωπον εἴσαγε",
+"basis": "prohibition with warning"
+},
+"Sir.12.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "γνῶθι; εὖ ποίησον … εὑρήσεις ἀνταπόδομα",
+"basis": "command of discernment in charity"
+},
+"Sir.12.5a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "εὖ ποίησον τῷ ταπεινῷ καὶ μὴ δῷς ἀσεβεῖ",
+"basis": "command with grounds"
+},
+"Sir.12.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "Οὐκ ἐκδικηθήσεται … ὁ φίλος",
+"basis": "sentence on friends and enemies"
+},
+"Sir.12.10a": {
+"kind": "prohibition",
+"also": [
+"prediction"
+],
+"marker": "μὴ πιστεύσῃς τῷ ἐχθρῷ; ἐπιγνώσῃ τοὺς λόγους μου",
+"basis": "prohibition with forecast"
+},
+"Sir.12.13a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τίς ἐλεήσει ἐπαοιδόν",
+"basis": "rhetorical question on companions of sinners"
+},
+"Sir.12.16a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "γλυκανεῖ ὁ ἐχθρός",
+"basis": "description of the treacherous enemy"
+},
+"Sir.13.1a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "Ὁ ἁπτόμενος πίσσης μολυνθήσεται; μὴ ἆρῃς",
+"basis": "sentence with prohibition"
+},
+"Sir.13.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "πλούσιος ἠδίκησεν",
+"basis": "observations on rich and poor"
+},
+"Sir.13.8a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ὑποχωρῶν γίνου; μὴ ἔμπιπτε",
+"basis": "counsel of reserve towards the powerful"
+},
+"Sir.13.15a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "πᾶν ζῷον ἀγαπᾷ τὸ ὅμοιον; τί κοινωνήσει λύκος ἀμνῷ",
+"basis": "sentences on like and unlike"
+},
+"Sir.13.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "πλούσιος σαλευόμενος στηρίζεται",
+"basis": "observation on rich and poor"
+},
+"Sir.13.24a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἀγαθὸς ὁ πλοῦτος ᾧ μή ἐστιν ἁμαρτία",
+"basis": "evaluative sentence on wealth"
+},
+"Sir.14.1a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "Μακάριος ἀνήρ",
+"basis": "beatitude on one blameless in speech and conscience"
+},
+"Sir.14.3a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "οὐ καλὸς ὁ πλοῦτος; ἵνα τί χρήματα",
+"basis": "verdict on the miser"
+},
+"Sir.14.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "πρόσαγε; μνήσθητι ὅτι θάνατος οὐ χρονιεῖ",
+"basis": "command to use goods well before death"
+},
+"Sir.14.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "πᾶσα σὰρξ ὡς ἱμάτιον παλαιοῦται",
+"basis": "sentence on mortality"
+},
+"Sir.14.20a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "Μακάριος ἀνὴρ ὃς ἐν σοφίᾳ",
+"basis": "beatitude on the seeker of wisdom"
+},
+"Sir.15.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ποιήσει … ὑπαντήσεται αὐτῷ ὡς μήτηρ",
+"basis": "sentence on wisdom meeting the God-fearer"
+},
+"Sir.15.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐ μὴ καταλήμψονται; Οὐχ ὡραῖος αἶνος ἐν στόματι ἁμαρτωλοῦ",
+"basis": "sentence on who attains wisdom"
+},
+"Sir.15.11a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ εἴπῃς ὅτι Διὰ Κύριον ἀπέστην",
+"basis": "prohibition of blaming God"
+},
+"Sir.15.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "αὐτὸς ἐξ ἀρχῆς ἐποίησεν ἄνθρωπον",
+"basis": "statement on free will"
+},
+"Sir.15.18a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "πολλὴ σοφία τοῦ κυρίου; οὐκ ἐνετείλατο οὐδενὶ ἀσεβεῖν",
+"basis": "description of the Lord's knowledge and holiness"
+},
+"Sir.16.1a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "Μὴ ἐπιθύμει τέκνων πλῆθος; κρείσσων γὰρ εἷς",
+"basis": "prohibition with better-saying"
+},
+"Sir.16.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "πολλὰ τοιαῦτα ἑόρακα",
+"basis": "testimony and sentence on wrath"
+},
+"Sir.16.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐκ ἐξιλάσατο … οὐκ ἐφείσατο",
+"basis": "historical retrospect of judgement"
+},
+"Sir.16.11a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ἄνδρα κατὰ τὰ ἔργα αὐτοῦ κρινεῖ",
+"basis": "sentence on mercy and wrath"
+},
+"Sir.16.17a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ εἴπῃς ὅτι Ἀπὸ Κυρίου κρυβήσομαι",
+"basis": "prohibition of presumption"
+},
+"Sir.16.24a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "Ἄκουσόν μου, τέκνον; ἐκφαίνω … παιδείαν",
+"basis": "call to attention"
+},
+"Sir.16.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν κρίσει Κυρίου τὰ ἔργα αὐτοῦ",
+"basis": "description of creation's order"
+},
+"Sir.16.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "Κύριος … ἐνέπλησεν αὐτὴν τῶν ἀγαθῶν",
+"basis": "description of the earth filled"
+},
+"Sir.17.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Κύριος ἔκτισεν ἐκ γῆς ἄνθρωπον",
+"basis": "description of man's creation"
+},
+"Sir.17.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔδωκεν διανοεῖσθαι",
+"basis": "description of human faculties given"
+},
+"Sir.17.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "νόμον ζωῆς ἐκληροδότησεν",
+"basis": "description of the covenant and law"
+},
+"Sir.17.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "μερὶς Κυρίου Ἰσραήλ ἐστιν",
+"basis": "description of God's oversight and Israel's election"
+},
+"Sir.17.22a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐλεημοσύνη ἀνδρὸς ὡς σφραγίς; ἀνταποδώσει",
+"basis": "description of God's repayment and repentance"
+},
+"Sir.17.25a": {
+"kind": "command",
+"also": [],
+"marker": "Ἐπίστρεφε … ἀπόλειπε",
+"basis": "call to repentance"
+},
+"Sir.17.27a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "Ὑψίστῳ τίς αἰνέσει ἐν ᾅδου",
+"basis": "rhetorical question on praise by the living"
+},
+"Sir.17.29a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ὡς μεγάλη ἡ ἐλεημοσύνη τοῦ κυρίου",
+"basis": "exclamatory praise of the Lord's mercy"
+},
+"Sir.18.1a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "Ὁ ζῶν εἰς τὸν αἰῶνα ἔκτισεν; οὐκ ἔστιν ἐξιχνιάσαι",
+"basis": "description of God's inscrutable works"
+},
+"Sir.18.8a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τί ἄνθρωπος",
+"basis": "rhetorical question on human brevity"
+},
+"Sir.18.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐμακροθύμησεν Κύριος",
+"basis": "description of the Lord's mercy"
+},
+"Sir.18.15a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "μὴ δῷς μῶμον; κρείσσων λόγος ἢ δόσις",
+"basis": "prohibition with better-saying"
+},
+"Sir.18.19a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μάνθανε … ἐξέταζε; μὴ γίνου ὡς ἄνθρωπος πειράζων",
+"basis": "commands of preparation"
+},
+"Sir.18.24a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "μνήσθητι θυμοῦ ἐν ἡμέραις τελευτῆς",
+"basis": "command to remember the end"
+},
+"Sir.18.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "πᾶς συνετὸς ἔγνω σοφίαν",
+"basis": "sentence on the wise"
+},
+"Sir.18.29a": {
+"kind": "title",
+"also": [],
+"marker": "Ἐγκράτεια ψυχῆς (verbless heading)",
+"basis": "section heading"
+},
+"Sir.18.30a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "μὴ πορεύου; ποιήσει σε ἐπίχαρμα",
+"basis": "prohibitions on desire and luxury"
+},
+"Sir.19.1a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ἐργάτης μέθυσος οὐ πλουτισθήσεται",
+"basis": "sentences on drink and lust"
+},
+"Sir.19.4a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ὁ ταχὺ ἐμπιστεύων κοῦφος καρδίᾳ",
+"basis": "sentences on rashness and gossip"
+},
+"Sir.19.7a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μηδέποτε δευτερώσῃς λόγον; συναποθανέτω σοι",
+"basis": "prohibition of gossip"
+},
+"Sir.19.13a": {
+"kind": "command",
+"also": [],
+"marker": "Ἔλεγξον φίλον",
+"basis": "command to confront friends"
+},
+"Sir.19.20a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Πᾶσα σοφία φόβος Κυρίου; κρείττων ἡττώμενος",
+"basis": "sentence on wisdom and law"
+},
+"Sir.19.25a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἔστιν πανουργία ἀκριβὴς καὶ αὕτη ἄδικος",
+"basis": "description of unjust cunning"
+},
+"Sir.19.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπὸ ὁράσεως ἐπιγνωσθήσεται ἀνήρ",
+"basis": "sentence on appearance"
+},
+"Sir.20.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἔστιν ἔλεγχος; Ὡς καλὸν ἐλέγξαι",
+"basis": "sentences on reproof"
+},
+"Sir.20.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔστιν σιωπῶν",
+"basis": "sentences on silence"
+},
+"Sir.20.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἔστιν εὐοδία ἐν κακοῖς",
+"basis": "observations on reversals"
+},
+"Sir.20.13a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ὁ σοφὸς ἐν λόγῳ; δόσις ἄφρονος",
+"basis": "sentences on wise and foolish"
+},
+"Sir.20.18a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Ὀλίσθημα ἀπὸ ἐδάφους μᾶλλον ἢ ἀπὸ γλώσσης",
+"basis": "better-saying on speech"
+},
+"Sir.20.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔστιν κωλυόμενος ἁμαρτάνειν",
+"basis": "observations on shame"
+},
+"Sir.20.24a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "μῶμος πονηρός; αἱρετὸν κλέπτης; ἀπώλειαν κληρονομήσουσιν",
+"basis": "verdict on lying"
+},
+"Sir.20.26a": {
+"kind": "title",
+"also": [],
+"marker": "Λόγοι παραβολῶν (verbless heading)",
+"basis": "section heading"
+},
+"Sir.20.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ σοφὸς ἐν λόγοις προάξει ἑαυτόν",
+"basis": "sentence on the wise in speech"
+},
+"Sir.20.29a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "κρείσσων ἄνθρωπος ἀποκρύπτων τὴν μωρίαν",
+"basis": "sentence on gifts and hidden wisdom with better-saying"
+},
+"Sir.21.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ προσθῇς … δεήθητι … φεῦγε",
+"basis": "command to flee sin"
+},
+"Sir.21.4a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "οἶκος ὑπερηφάνου ἐρημωθήσεται",
+"basis": "sentences on the proud and the poor man's prayer"
+},
+"Sir.21.7a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ὁδὸς ἁμαρτωλῶν … βόθρος ᾅδου",
+"basis": "sentences on the way of sinners"
+},
+"Sir.21.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ φυλάσσων νόμον κατακρατεῖ",
+"basis": "sentences on law and wisdom"
+},
+"Sir.21.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "λόγον σοφὸν ἐὰν ἀκούσῃ ἐπιστήμων",
+"basis": "sentences on hearing wisdom"
+},
+"Sir.21.18a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ὡς οἶκος ἠφανισμένος οὕτως μωρῷ σοφία",
+"basis": "similes on the fool"
+},
+"Sir.21.22a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ποὺς μωροῦ ταχὺς εἰς οἰκίαν",
+"basis": "contrast of fool and wise"
+},
+"Sir.21.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "τὸν σατανᾶν αὐτὸς καταρᾶται τὴν ἑαυτοῦ ψυχήν",
+"basis": "sentence on cursing and whispering"
+},
+"Sir.22.1a": {
+"kind": "verdict",
+"also": [],
+"marker": "Λίθῳ ἠρδαλωμένῳ συνεβλήθη ὀκνηρός",
+"basis": "derisive comparison of the lazy man"
+},
+"Sir.22.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "αἰσχύνη πατρὸς ἐν γεννήσει ἀπαιδεύτου",
+"basis": "sentences on children"
+},
+"Sir.22.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "συνκολλῶν ὄστρακον ὁ διδάσκων μωρόν",
+"basis": "sentences on teaching a fool"
+},
+"Sir.22.11a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "ἐπὶ νεκρῷ κλαῦσον; ὑπὲρ θάνατον ἡ ζωὴ πονηρά",
+"basis": "command to mourn, judging the fool's life"
+},
+"Sir.22.13a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ πληθύνῃς λόγον; φύλαξαι",
+"basis": "prohibition of dealing with fools"
+},
+"Sir.22.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὕτως καρδία ἐστηριγμένη",
+"basis": "similes on firm and timid hearts"
+},
+"Sir.22.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ ὀνειδίζων φίλον διαλύσει φιλίαν",
+"basis": "sentence on what destroys friendship"
+},
+"Sir.22.23a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "πίστιν κτῆσαι; φίλον σκεπάσαι οὐκ αἰσχυνθήσομαι",
+"basis": "command of loyalty with first-person resolve"
+},
+"Sir.22.27a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "Τίς δώσει μοι ἐπὶ στόμα μου φυλακήν",
+"basis": "wish-question leading into prayer"
+},
+"Sir.23.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Κύριε, πάτερ … μὴ ἐγκαταλίπῃς με",
+"basis": "prayer for discipline of speech"
+},
+"Sir.23.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Κύριε, πάτερ … μὴ δῷς μοι",
+"basis": "prayer against lust"
+},
+"Sir.23.6a": {
+"kind": "title",
+"also": [],
+"marker": "Παιδεία στόματος (verbless heading)",
+"basis": "section heading"
+},
+"Sir.23.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἀκούσατε, τέκνα; οὐ μὴ ἁλῷ",
+"basis": "call to hear with assurance"
+},
+"Sir.23.9a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "ὅρκῳ μὴ ἐθίσῃς; πλησθήσεται ἀνομίας",
+"basis": "prohibition of habitual oaths"
+},
+"Sir.23.12a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ εὑρεθήτω; μνήσθητι πατρὸς καὶ μητρός",
+"basis": "prohibition of coarse speech"
+},
+"Sir.23.16a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Δύο εἴδη πληθύνουσιν ἁμαρτίας",
+"basis": "numerical saying on lust"
+},
+"Sir.23.18a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ὀφθαλμοὶ Κυρίου μυριοπλασίως ἡλίου φωτεινότεροι",
+"basis": "exposure of the adulterer's delusion"
+},
+"Sir.23.22a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "ἠπείθησεν … ἐπλημμέλησεν … ἐμοιχεύθη; ἐξαχθήσεται",
+"basis": "indictment and forecast of the adulteress's punishment"
+},
+"Sir.23.27a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "ἐπιγνώσονται … ὅτι οὐθὲν κρεῖττον φόβου Κυρίου",
+"basis": "forecast with evaluative content"
+},
+"Sir.23.27b": {
+"kind": "title",
+"also": [],
+"marker": "Αἵνεσις σοφίας (verbless heading)",
+"basis": "section heading"
+},
+"Sir.24.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἡ σοφία αἰνέσει ψυχὴν αὐτῆς",
+"basis": "introduction of Wisdom's speech"
+},
+"Sir.24.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἐγὼ ἀπὸ στόματος Ὑψίστου ἐξῆλθον",
+"basis": "Wisdom's self-predication"
+},
+"Sir.24.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐνετείλατό μοι ὁ κτίστης; ἐν Σιὼν ἐστηρίχθην",
+"basis": "Wisdom's self-predication of her settlement in Israel"
+},
+"Sir.24.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὡς κέδρος ἀνυψώθην",
+"basis": "Wisdom's self-praise in similes"
+},
+"Sir.24.19a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "προσέλθετε πρός με; οὐκ αἰσχυνθήσεται",
+"basis": "Wisdom's invitation with assurance"
+},
+"Sir.24.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "ταῦτα πάντα βίβλος διαθήκης",
+"basis": "identification of wisdom with the law"
+},
+"Sir.24.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὁ πιμπλῶν ὡς Φισὼν σοφίαν",
+"basis": "predications of the law's abundance"
+},
+"Sir.24.30a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "κἀγὼ ὡς διῶρυξ; ἐκχεῶ … καταλείψω",
+"basis": "author's self-description and resolve"
+},
+"Sir.25.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἐν τρισὶν ὡραίσθην; τρία δὲ εἴδη ἐμίσησεν",
+"basis": "numerical saying of things beautiful and hateful"
+},
+"Sir.25.3a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "πῶς ἂν εὕροις ἐν τῷ γήρᾳ σου",
+"basis": "sentences on wisdom of the aged"
+},
+"Sir.25.7a": {
+"kind": "blessing_curse",
+"also": [
+"verdict"
+],
+"marker": "Ἐννέα ὑπονοήματα ἐμακάρισα; μακάριος",
+"basis": "series of beatitudes culminating in fear of the Lord"
+},
+"Sir.25.13a": {
+"kind": "verdict",
+"also": [],
+"marker": "πᾶσαν πληγὴν καὶ μὴ πληγὴν καρδίας",
+"basis": "preference-sayings"
+},
+"Sir.25.16a": {
+"kind": "verdict",
+"also": [
+"blessing_curse"
+],
+"marker": "εὐδοκήσω ἢ ἐνοικῆσαι; κλῆρος ἁμαρτωλοῦ ἐπιπέσοι αὐτῇ",
+"basis": "verdict on the evil wife with imprecation"
+},
+"Sir.25.21a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "μὴ προσπέσῃς ἐπὶ κάλλος γυναικός",
+"basis": "prohibition with description"
+},
+"Sir.25.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπὸ γυναικὸς ἀρχὴ ἁμαρτίας",
+"basis": "sentence on the origin of sin"
+},
+"Sir.25.25a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ δῷς … ἐξουσίαν; ἀπότεμε αὐτήν",
+"basis": "prohibition and command on an evil wife"
+},
+"Sir.26.1a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "Γυναικὸς ἀγαθῆς μακάριος ὁ ἀνήρ",
+"basis": "beatitude on the husband of a good wife"
+},
+"Sir.26.5a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀπὸ τριῶν εὐλαβήθη ἡ καρδία μου",
+"basis": "numerical saying of dreaded things"
+},
+"Sir.26.7a": {
+"kind": "verdict",
+"also": [],
+"marker": "βοοζύγιον σαλευόμενον γυνὴ πονηρά",
+"basis": "derisive comparisons"
+},
+"Sir.26.10a": {
+"kind": "command",
+"also": [],
+"marker": "στερέωσον φυλακήν; φύλαξαι",
+"basis": "command to guard a headstrong daughter"
+},
+"Sir.26.13a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "δόσις Κυρίου γυνὴ σιγηρά",
+"basis": "evaluative sentences on the good wife"
+},
+"Sir.26.16a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἥλιος ἀνατέλλων … καὶ κάλλος ἀγαθῆς γυναικός",
+"basis": "praising comparison of the good wife"
+},
+"Sir.26.28a": {
+"kind": "lament",
+"also": [
+"prediction"
+],
+"marker": "λελύπηται ἡ καρδία μου; ὁ κύριος ἑτοιμάσει εἰς ῥομφαίαν",
+"basis": "numerical saying of grief, with forecast for the apostate"
+},
+"Sir.26.29a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Μόλις ἐξελεῖται ἔμπορος; καταστραφήσεται",
+"basis": "sentences on trade and sin"
+},
+"Sir.27.4a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "λόγος ἐνθυμήματος; πρὸ λογισμοῦ μὴ ἐπαινέσῃς",
+"basis": "comparisons with prohibition"
+},
+"Sir.27.8a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "ἐὰν διώκῃς τὸ δίκαιον, καταλήμψῃ",
+"basis": "assurance to the pursuer of justice"
+},
+"Sir.27.11a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "διήγησις εὐσεβοῦς … προσόχθισμα",
+"basis": "contrast of godly and foolish talk"
+},
+"Sir.27.16a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "Ὁ ἀποκαλύπτων μυστήρια ἀπώλεσεν πίστιν",
+"basis": "teaching on betraying secrets"
+},
+"Sir.27.22a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "διανεύων ὀφθαλμῷ τεκταίνει κακά; ὁ κύριος μισήσει",
+"basis": "sentence on the deceiver"
+},
+"Sir.27.25a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "ὁ ὀρύσσων βόθρον εἰς αὐτὸν ἐμπεσεῖται",
+"basis": "sentences on retribution"
+},
+"Sir.27.30a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "ὁ ἐκδικῶν … εὑρήσει ἐκδίκησιν",
+"basis": "warning that the vengeful will be avenged"
+},
+"Sir.28.2a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "ἄφες ἀδίκημα; τίς ἐξιλάσεται",
+"basis": "command to forgive with rhetorical question"
+},
+"Sir.28.6a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μνήσθητι … παῦσαι; μὴ μηνίσῃς",
+"basis": "command to cease enmity"
+},
+"Sir.28.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἀπόσχου ἀπὸ μάχης",
+"basis": "counsel to avoid strife"
+},
+"Sir.28.13a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "καταρᾶσθε (imperative to curse)",
+"basis": "command to curse the slanderer, with grounds"
+},
+"Sir.28.17a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "πληγὴ δὲ γλώσσης συνκλάσει ὀστᾶ; μακάριος ὁ σκεπασθείς",
+"basis": "sentences on the tongue with beatitude"
+},
+"Sir.28.24a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "ποίησον ζυγόν … θύραν; μή πως ὀλίσθῃς",
+"basis": "command to guard speech"
+},
+"Sir.29.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "δάνισον … ἀπόδος",
+"basis": "command to lend and repay"
+},
+"Sir.29.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ὡς εὕρεμα ἐνόμισαν δάνος",
+"basis": "description of bad borrowers"
+},
+"Sir.29.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "ἀντιλαβοῦ πένητος; θὲς τὸν θησαυρόν σου",
+"basis": "command of almsgiving with assurance"
+},
+"Sir.29.14a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "ἐγγύη πολλοὺς ἀπώλεσεν; ἀντιλαβοῦ … πρόσεχε",
+"basis": "sentences on suretyship with caution"
+},
+"Sir.29.21a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "κρείσσων βίος πτωχοῦ",
+"basis": "better-saying on contentment"
+},
+"Sir.29.24a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "ἔξελθε, πάροικε; βαρέα ταῦτα",
+"basis": "description of the itinerant's bitter life"
+},
+"Sir.30.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ ἀγαπῶν τὸν υἱὸν … ἐνδελεχήσει μάστιγας",
+"basis": "sentence on disciplining a son"
+},
+"Sir.30.7a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ συνγελάσῃς; παίδευσον",
+"basis": "commands on disciplining a son"
+},
+"Sir.30.14a": {
+"kind": "verdict",
+"also": [],
+"marker": "κρείσσων πτωχὸς ὑγιής; Οὐκ ἔστιν πλοῦτος βελτίων",
+"basis": "better-sayings on health"
+},
+"Sir.30.19a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τί συμφέρει κάρπωσις εἰδώλῳ",
+"basis": "rhetorical question comparing the afflicted to an idol"
+},
+"Sir.30.21a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "μὴ δῷς εἰς λύπην; ἀπέκτεινεν ἡ λύπη",
+"basis": "command against grief"
+},
+"Sir.30.13ba": {
+"kind": "assertion",
+"also": [],
+"marker": "λαμπρὰ καρδία … ἐπιμελήσεται",
+"basis": "sentence on a cheerful heart"
+},
+"Sir.31.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀγρυπνία πλούτου ἐκτήκει σάρκας",
+"basis": "observation on wealth's cares"
+},
+"Sir.31.5a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "ὁ ἀγαπῶν χρυσίον οὐ δικαιωθήσεται",
+"basis": "verdict on love of gold"
+},
+"Sir.31.8a": {
+"kind": "blessing_curse",
+"also": [
+"question"
+],
+"marker": "μακάριος πλούσιος … ; τίς ἐστιν",
+"basis": "beatitude on the blameless rich man"
+},
+"Sir.31.12a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ ἀνοίξῃς … τὸν φάρυγγα; μνήσθητι",
+"basis": "table manners"
+},
+"Sir.31.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "φάγε ὡς ἄνθρωπος; μὴ ἀπληστεύου",
+"basis": "commands of moderation at table"
+},
+"Sir.31.22a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "ἄκουσόν μου, τέκνον; ἐπʼ ἐσχάτῳ εὑρήσεις",
+"basis": "call to heed with assurance"
+},
+"Sir.31.25a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "Ἐν οἴνῳ μὴ ἀνδρίζου",
+"basis": "prohibition of drinking bouts"
+},
+"Sir.31.28a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "ἀγαλλίαμα καρδίας … οἶνος",
+"basis": "contrast of moderate and excessive wine"
+},
+"Sir.32.1a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ ἐπαίρου· γίνου ἐν αὐτοῖς",
+"basis": "instruction to the master of the feast"
+},
+"Sir.32.3a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "Λάλησον, πρεσβύτερε",
+"basis": "instruction to the elder at a feast"
+},
+"Sir.32.7a": {
+"kind": "command",
+"also": [],
+"marker": "λάλησον, νεανίσκε; κεφαλαίωσον λόγον",
+"basis": "instruction to the young man"
+},
+"Sir.32.11a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "ἀπότρεχε; εὐλόγησον τὸν ποιήσαντά σε",
+"basis": "command to go home and bless the Maker"
+},
+"Sir.32.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ φοβούμενος Κύριον ἐκδέξεται παιδείαν",
+"basis": "sentences on the God-fearer"
+},
+"Sir.32.18a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "ἄνευ βουλῆς μηθὲν ποιήσῃς; πίστευε",
+"basis": "commands of prudence"
+},
+"Sir.33.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "τῷ φοβουμένῳ Κύριον οὐκ ἀπαντήσει κακόν",
+"basis": "sentence on the God-fearer's protection"
+},
+"Sir.33.4a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "ἑτοίμασον λόγον; τροχὸς ἁμάξης σπλάγχνα μωροῦ",
+"basis": "advice with comparison"
+},
+"Sir.33.7a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "διὰ τί ἡμέρα ἡμέρας ὑπερέχει",
+"basis": "question and answer on God's distinctions"
+},
+"Sir.33.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκ γῆς ἐκτίσθη Ἀδάμ; διεχώρισεν",
+"basis": "sentence on God's distinguishing of men"
+},
+"Sir.33.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀπέναντι τοῦ κακοῦ τὸ ἀγαθόν",
+"basis": "sentence on the pairs of creation"
+},
+"Sir.33.16aa": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "Κἀγὼ ἔσχατος ἠγρύπνησα; κατανοήσατε",
+"basis": "autobiographical statement"
+},
+"Sir.33.27a": {
+"kind": "command",
+"also": [],
+"marker": "ἀκούσατέ μου, μεγιστᾶνες",
+"basis": "summons to the leaders"
+},
+"Sir.33.28a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "μὴ δῷς ἑτέρῳ τὰ χρήματά σου; διάδος κληρονομίαν",
+"basis": "prohibition on yielding property in life"
+},
+"Sir.33.33a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "ἔμβαλε αὐτὸν εἰς ἐργασίαν; μὴ περισσεύσῃς",
+"basis": "instruction on treating slaves"
+},
+"Sir.33.39a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "ἔστω ὡς σύ; ἐν ποίᾳ ὁδῷ ζητήσεις αὐτόν",
+"basis": "command to treat a slave as oneself"
+},
+"Sir.34.1a": {
+"kind": "verdict",
+"also": [],
+"marker": "Κεναὶ ἐλπίδες … μάταιά ἐστιν",
+"basis": "verdict on dreams and divination"
+},
+"Sir.34.6a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ δῷς εἰς αὐτὰ τὴν καρδίαν σου",
+"basis": "prohibition of heeding dreams, with exception"
+},
+"Sir.34.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἀνὴρ πεπαιδευμένος ἔγνω πολλά",
+"basis": "sentence on experience"
+},
+"Sir.34.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "πολλὰ ἑώρακα ἐν τῇ ἀποπλανήσει μου",
+"basis": "autobiographical statement"
+},
+"Sir.34.14a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "πνεῦμα φοβουμένων Κύριον ζήσεται; μακαρία",
+"basis": "sentences on the God-fearer's security"
+},
+"Sir.34.21a": {
+"kind": "verdict",
+"also": [],
+"marker": "οὐκ εὐδοκεῖ ὁ ὕψιστος ἐν προσφοραῖς ἀσεβῶν",
+"basis": "verdict on unjust sacrifice"
+},
+"Sir.34.25a": {
+"kind": "verdict",
+"also": [],
+"marker": "ὁ ἀποστερῶν αὐτὴν ἄνθρωπος αἱμάτων",
+"basis": "verdict that defrauding the poor is murder"
+},
+"Sir.34.28a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "τί ὠφέλησαν πλεῖον ἢ κόπου",
+"basis": "rhetorical questions on futile repentance"
+},
+"Sir.35.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ὁ συντηρῶν νόμον πλεονάζει προσφοράς",
+"basis": "sentence equating obedience with sacrifice"
+},
+"Sir.35.6a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ ὀφθῇς ἐν προσώπῳ Κυρίου κενός",
+"basis": "prohibition on empty-handed worship"
+},
+"Sir.35.10a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "δόξασον τὸν κύριον; ἑπταπλᾶ ἀνταποδώσει",
+"basis": "command to give generously with promise"
+},
+"Sir.35.14a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "μὴ δωροκόπει; Κύριος κριτής ἐστιν",
+"basis": "prohibition on bribing God"
+},
+"Sir.35.18a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "οὐχὶ δάκρυα χήρας; προσευχὴ ταπεινοῦ νεφέλας διῆλθεν",
+"basis": "sentences on the cry of the humble"
+},
+"Sir.35.22a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "οὐ μὴ βραδύνῃ … ἀνταποδώσει",
+"basis": "forecast of the Lord's judgement"
+},
+"Sir.36.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἐλέησον ἡμᾶς, δέσποτα",
+"basis": "communal petition"
+},
+"Sir.36.6a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἐγκαίνισον σημεῖα … σύντριψον",
+"basis": "petition against enemies"
+},
+"Sir.36.13aa": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "σύναγε πάσας φυλὰς Ἰακώβ",
+"basis": "petition for regathering"
+},
+"Sir.36.17a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "ἐλέησον λαόν, Κύριε",
+"basis": "petition for Israel and Jerusalem"
+},
+"Sir.36.20a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "δὸς μαρτύριον; γνώσονται",
+"basis": "petition with expected recognition"
+},
+"Sir.36.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "καρδία συνετὴ λόγους ψευδεῖς",
+"basis": "comparison on discernment"
+},
+"Sir.36.26a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἔστιν δὲ θυγάτηρ θυγατρὸς κρεῖσσον",
+"basis": "evaluative sentences on a good wife"
+},
+"Sir.37.1a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "ἔστιν φίλος ὀνόματι μόνον; οὐχὶ λύπη",
+"basis": "sentences on false friends"
+},
+"Sir.37.7a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "φύλαξον τὴν ψυχήν σου; γνῶθι",
+"basis": "caution about counsellors"
+},
+"Sir.37.12a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "στῆσον; δεήθητι Ὑψίστου",
+"basis": "commands on counsel and prayer"
+},
+"Sir.37.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀρχὴ παντὸς ἔργου λόγος",
+"basis": "sentence on speech and counsel"
+},
+"Sir.37.19a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἔστιν ἀνὴρ πανοῦργος … ἄχρηστος",
+"basis": "sentences on false and true wisdom"
+},
+"Sir.37.23a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "τὸ ὄνομα αὐτοῦ ζήσεται",
+"basis": "sentence on the wise man's lasting name"
+},
+"Sir.37.27a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "πείρασον τὴν ψυχήν σου; μὴ ἀπληστεύου",
+"basis": "commands of moderation"
+},
+"Sir.38.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "τίμα ἰατρόν",
+"basis": "command to honour the physician"
+},
+"Sir.38.4a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "Κύριος ἔκτισεν ἐκ γῆς φάρμακα",
+"basis": "sentences on medicines from the Lord"
+},
+"Sir.38.9a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "μὴ παράβλεπε, ἀλλʼ εὖξαι Κυρίῳ; ἰάσεταί σε",
+"basis": "command to pray in sickness"
+},
+"Sir.38.12a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "ἰατρῷ δὸς τόπον; ἐμπέσοι εἰς χεῖρας ἰατροῦ",
+"basis": "command with imprecatory wish"
+},
+"Sir.38.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "κατάγαγε δάκρυα; μὴ ὑπερίδῃς τὴν ταφήν",
+"basis": "command to mourn"
+},
+"Sir.38.18a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "μὴ δῷς εἰς λύπην; μνήσθητι",
+"basis": "command to limit grief"
+},
+"Sir.38.24a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "τί σοφισθήσεται ὁ κρατῶν ἀρότρου",
+"basis": "rhetorical question on the ploughman"
+},
+"Sir.38.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "οὕτως πᾶς τέκτων",
+"basis": "description of craftsmen"
+},
+"Sir.38.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἄνευ αὐτῶν οὐκ οἰκισθήσεται πόλις",
+"basis": "sentences on craftsmen's role"
+},
+"Sir.38.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "Πλὴν τοῦ ἐπιδόντος … ἐκζητήσει",
+"basis": "description of the scribe"
+},
+"Sir.39.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνὰ μέσον μεγιστάνων ὑπηρετήσει",
+"basis": "description of the scribe's life"
+},
+"Sir.39.6a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐὰν Κύριος ὁ μέγας θελήσῃ, … ἐμπλησθήσεται",
+"basis": "description of the inspired scribe"
+},
+"Sir.39.9a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "αἰνέσουσιν … ζήσεται",
+"basis": "forecast of the scribe's lasting fame"
+},
+"Sir.39.12a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "εἰσακούσατέ μου, υἱοὶ ὅσιοι; εὐλογήσατε",
+"basis": "call to hear and bless the Lord"
+},
+"Sir.39.16a": {
+"kind": "prayer_praise",
+"also": [
+"prohibition"
+],
+"marker": "Τὰ ἔργα Κυρίου πάντα ὅτι καλὰ σφόδρα",
+"basis": "hymn on the goodness of God's works"
+},
+"Sir.39.19a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "οὐκ ἔστιν κρυβῆναι ἀπὸ τῶν ὀφθαλμῶν αὐτοῦ",
+"basis": "hymn on God's omniscience"
+},
+"Sir.39.22a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἡ εὐλογία αὐτοῦ ὡς ποταμός",
+"basis": "hymn on blessing and wrath"
+},
+"Sir.39.26a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἀρχὴ πάσης χρείας",
+"basis": "hymn on necessities of life"
+},
+"Sir.39.28a": {
+"kind": "prayer_praise",
+"also": [
+"warning"
+],
+"marker": "ἔστιν πνεύματα ἃ εἰς ἐκδίκησιν ἔκτισται",
+"basis": "hymn on agents of vengeance"
+},
+"Sir.39.32a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "ἐν γραφῇ ἀφῆκα; ὑμνήσατε … εὐλογήσατε τὸ ὄνομα Κυρίου",
+"basis": "statement of conviction ending in call to praise"
+},
+"Sir.40.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἀσχολία μεγάλη ἔκτισται παντὶ ἀνθρώπῳ",
+"basis": "sentence on human toil"
+},
+"Sir.40.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐπὶ τοὺς ἀνόμους ἐκτίσθη ταῦτα πάντα",
+"basis": "sentence on afflictions of sinners"
+},
+"Sir.40.12a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "ἐξαλειφθήσεται … στήσεται",
+"basis": "sentences forecasting the end of injustice"
+},
+"Sir.40.18a": {
+"kind": "verdict",
+"also": [],
+"marker": "ὑπὲρ ἀμφότερα",
+"basis": "better-than series"
+},
+"Sir.40.26a": {
+"kind": "verdict",
+"also": [],
+"marker": "ὑπὲρ ἀμφότερα φόβος Κυρίου",
+"basis": "better-saying on the fear of the Lord"
+},
+"Sir.40.28a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "μὴ βιώσῃς; κρεῖσσον ἀποθανεῖν ἢ ἐπαιτεῖν",
+"basis": "prohibition of begging, with better-saying"
+},
+"Sir.41.1a": {
+"kind": "lament",
+"also": [
+"prohibition"
+],
+"marker": "θάνατε, ὡς πικρόν σου τὸ μνημόσυνον; μὴ εὐλαβοῦ",
+"basis": "apostrophe to death with prohibition of fear"
+},
+"Sir.41.5a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "οὐαὶ ὑμῖν ἄνδρες ἀσεβεῖς; εἰς κατάραν",
+"basis": "woe on the ungodly"
+},
+"Sir.41.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "φρόντισον περὶ ὀνόματος",
+"basis": "command to care for one's name"
+},
+"Sir.41.14a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "συντηρήσατε, τέκνα; κρείσσων ἄνθρωπος",
+"basis": "command with better-saying"
+},
+"Sir.41.16a": {
+"kind": "command",
+"also": [],
+"marker": "ἐντράπητε … αἰσχύνεσθε",
+"basis": "list of things to be ashamed of"
+},
+"Sir.42.1a": {
+"kind": "prohibition",
+"also": [],
+"marker": "Μὴ περὶ τούτων αἰσχυνθῇς",
+"basis": "list of things not to be ashamed of"
+},
+"Sir.42.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "θυγάτηρ πατρὶ ἀπόκρυφος ἀγρυπνία; στερέωσον φυλακήν",
+"basis": "sentence on daughters with command"
+},
+"Sir.42.12a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "μὴ ἔμβλεπε; κρείσσων πονηρία ἀνδρός",
+"basis": "prohibition with better-saying"
+},
+"Sir.42.15a": {
+"kind": "promise",
+"also": [
+"prayer_praise"
+],
+"marker": "Μνησθήσομαι … ἐκδιηγήσομαι",
+"basis": "resolve to recount the Lord's works"
+},
+"Sir.42.18a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἄβυσσον καὶ καρδίαν ἐξίχνευσεν",
+"basis": "hymn on God's knowledge"
+},
+"Sir.42.22a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "πάντα ταῦτα ζῇ καὶ μένει",
+"basis": "hymn on creation's order"
+},
+"Sir.43.1a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "μέγας Κύριος ὁ ποιήσας αὐτόν",
+"basis": "hymn on firmament and sun"
+},
+"Sir.43.6a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἡ σελήνη … σημεῖον αἰῶνος",
+"basis": "hymn on moon and stars"
+},
+"Sir.43.11a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "ἴδε τόξον, καὶ εὐλόγησον",
+"basis": "call to bless the maker of the rainbow"
+},
+"Sir.43.13a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "προστάγματι αὐτοῦ κατέπαυσεν χιόνα",
+"basis": "hymn on weather by God's command"
+},
+"Sir.43.23a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "λογισμῷ αὐτοῦ ἐκόπασεν ἄβυσσον",
+"basis": "hymn on the sea"
+},
+"Sir.43.27a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Τὸ πᾶν ἐστιν αὐτός; ὁ μέγας παρὰ πάντα",
+"basis": "hymnic summation"
+},
+"Sir.43.30a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "δοξάζοντες Κύριον ὑψώσατε",
+"basis": "call to exalt the Lord"
+},
+"Sir.43.33b": {
+"kind": "title",
+"also": [],
+"marker": "Πατέρων ὕμνος (verbless heading)",
+"basis": "section heading"
+},
+"Sir.44.1a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "Αἰνέσωμεν δὴ ἄνδρας ἐνδόξους",
+"basis": "call to praise the fathers"
+},
+"Sir.44.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "εἰσὶν … καὶ εἰσὶν ὧν οὐκ ἔστιν μνημόσυνον",
+"basis": "sentence on remembered and forgotten"
+},
+"Sir.44.10a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὗτοι ἄνδρες ἐλέους; τὸ ὄνομα αὐτῶν ζῇ",
+"basis": "praise of the godly fathers"
+},
+"Sir.44.16a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἑνὼχ εὐηρέστησεν Κυρίῳ",
+"basis": "praise of Enoch"
+},
+"Sir.44.17a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Νῶε εὑρέθη τέλειος δίκαιος",
+"basis": "praise of Noah"
+},
+"Sir.44.19a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Ἀβραὰμ … ἐν πειρασμῷ εὑρέθη πιστός",
+"basis": "praise of Abraham"
+},
+"Sir.44.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν τῷ Ἰσαὰκ ἔστησεν οὕτως",
+"basis": "account of Isaac and Jacob"
+},
+"Sir.44.23b": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἠγαπημένον ὑπὸ θεοῦ … Μωυσῆν",
+"basis": "praise of Moses"
+},
+"Sir.45.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ἀαρὼν ὕψωσεν",
+"basis": "praise of Aaron's priesthood"
+},
+"Sir.45.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἔχρισεν αὐτόν; ἐξελέξατο αὐτόν",
+"basis": "account of Aaron's ordination"
+},
+"Sir.45.18a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "εἶδεν Κύριος καὶ οὐκ εὐδόκησεν",
+"basis": "account of Korah's rebellion and Aaron's portion"
+},
+"Sir.45.23a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "Φινεὲς … τρίτος εἰς δόξαν",
+"basis": "praise of Phinehas"
+},
+"Sir.45.25a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "διαθήκην τῷ Δαυείδ; δῴη ὑμῖν σοφίαν",
+"basis": "comparison of covenants with wish-prayer"
+},
+"Sir.46.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "κραταιὸς ἐν πολέμοις Ἰησοῦς Ναυῆ; τίς πρότερον",
+"basis": "praise of Joshua"
+},
+"Sir.46.4a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "οὐχὶ … ἀνεπόδισεν ὁ ἥλιος",
+"basis": "praise of Joshua's victory"
+},
+"Sir.46.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐποίησεν ἔλεος … καὶ Χαλέβ",
+"basis": "praise of Joshua and Caleb"
+},
+"Sir.46.11a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "εἴη τὸ μνημόσυνον αὐτῶν ἐν εὐλογίαις",
+"basis": "wish of blessing on the judges"
+},
+"Sir.46.13a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἠγαπημένος ὑπὸ κυρίου … προφήτης",
+"basis": "praise of Samuel"
+},
+"Sir.46.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐβρόντησεν ἀπʼ οὐρανοῦ Κύριος",
+"basis": "account of Samuel's victory"
+},
+"Sir.46.19a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἐπεμαρτύρατο … οὐκ ἐνεκάλεσεν αὐτῷ ἄνθρωπος",
+"basis": "narrative of Samuel's testimony with commendation"
+},
+"Sir.47.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέστη Ναθαν προφητεύειν",
+"basis": "narrative of succession"
+},
+"Sir.47.2a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ὥσπερ στέαρ ἀφωρισμένον … οὕτως Δαυιδ",
+"basis": "narrative praise of David by simile"
+},
+"Sir.47.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν παντὶ ἔργῳ αὐτοῦ ἔδωκεν ἐξομολόγησιν",
+"basis": "narrative of David's worship"
+},
+"Sir.47.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "μετὰ τοῦτον ἀνέστη υἱὸς ἐπιστήμων",
+"basis": "narrative of Solomon's reign"
+},
+"Sir.47.14a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ὡς ἐσοφίσθης ἐν νεότητί σου",
+"basis": "apostrophe evaluating Solomon's wisdom"
+},
+"Sir.47.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἐνεξουσιάσθης … ἔδωκας μῶμον ἐν τῇ δόξῃ σου",
+"basis": "apostrophe reproaching Solomon"
+},
+"Sir.47.22a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "ὁ δὲ Κύριος οὐ μὴ καταλίπῃ τὸ ἔλεος αὐτοῦ",
+"basis": "statement of God's enduring mercy to David's line"
+},
+"Sir.47.23a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "ἀνεπαύσατο Σαλωμων … Ιεροβοαμ ὃς ἐξήμαρτεν",
+"basis": "narrative with condemnation of Jeroboam"
+},
+"Sir.48.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἀνέστη Ηλιας προφήτης ὡς πῦρ",
+"basis": "narrative of Elijah"
+},
+"Sir.48.4a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "ὡς ἐδοξάσθης, Ηλια … τίς ὅμοιός σοι καυχᾶσθαι;",
+"basis": "apostrophe of praise with rhetorical question"
+},
+"Sir.48.10a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "μακάριοι οἱ ἰδόντες σε",
+"basis": "beatitude within apostrophe to Elijah"
+},
+"Sir.48.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "Ηλιας … ἐσκεπάσθη, καὶ Ελισαιε ἐνεπλήσθη",
+"basis": "narrative of Elisha"
+},
+"Sir.48.15a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἐν πᾶσι τούτοις οὐ μετενόησεν ὁ λαός",
+"basis": "judgement on the people's impenitence"
+},
+"Sir.48.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "Εζεκιας ὠχύρωσεν τὴν πόλιν αὐτοῦ",
+"basis": "narrative of Hezekiah"
+},
+"Sir.48.22a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "ἐποίησεν Εζεκιας τὸ ἀρεστὸν τῷ Κυρίῳ",
+"basis": "evaluation of Hezekiah"
+},
+"Sir.48.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "πνεύματι μεγάλῳ εἶδεν τὰ ἔσχατα",
+"basis": "narrative of Isaiah"
+},
+"Sir.49.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "Τὸ μνημόσυνον Ιωσιου … ὡς μέλι γλυκανθήσεται",
+"basis": "praise of Josiah by simile"
+},
+"Sir.49.4a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "πλημμελίαν ἐπλημμέλησαν",
+"basis": "judgement on the kings of Judah"
+},
+"Sir.49.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐκάκωσαν αὐτόν, καὶ αὐτὸς … ἡγιάσθη προφήτης",
+"basis": "narrative of Jeremiah"
+},
+"Sir.49.8a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "Ιεζεκιηλ ὃς εἶδεν ὅρασιν δόξης … τῶν δώδεκα προφητῶν τὰ ὀστᾶ ἀναθάλοι",
+"basis": "narrative with wish-formula"
+},
+"Sir.49.11a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "Πῶς μεγαλύνωμεν τὸν Ζοροβαβελ;",
+"basis": "rhetorical question praising Zerubbabel"
+},
+"Sir.49.14a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "οὐδεὶς ἐκτίσθη ἐπὶ τῆς γῆς τοιοῦτος οἷος Ενωχ",
+"basis": "statement of Enoch's uniqueness"
+},
+"Sir.50.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "Σιμων Ονιου υἱὸς ἱερεὺς ὁ μέγας",
+"basis": "narrative of Simon the high priest"
+},
+"Sir.50.5a": {
+"kind": "verdict",
+"also": [],
+"marker": "ὡς ἐδοξάσθη ἐν περιστροφῇ λαοῦ",
+"basis": "exclamatory praise of Simon by simile"
+},
+"Sir.50.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "ἐν τῷ ἀναλαμβάνειν αὐτὸν στολὴν δόξης",
+"basis": "narrative of temple service"
+},
+"Sir.50.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "τότε ἀνέκραγον οἱ υἱοὶ Ααρων",
+"basis": "narrative of liturgy"
+},
+"Sir.50.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "τότε καταβὰς ἐπῆρεν χεῖρας αὐτοῦ",
+"basis": "narrative of priestly blessing"
+},
+"Sir.50.22a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "νῦν εὐλογήσατε τὸν θεὸν πάντων",
+"basis": "summons to praise with petitionary wishes"
+},
+"Sir.50.25a": {
+"kind": "verdict",
+"also": [],
+"marker": "ἐν δυσὶν ἔθνεσιν προσώχθισεν ἡ ψυχή μου",
+"basis": "speaker's condemnation of hostile nations"
+},
+"Sir.50.27a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "Παιδείαν συνέσεως … ἐχάραξα; μακάριος ὃς ἐν τούτοις ἀναστραφήσεται",
+"basis": "colophon of authorship with beatitude"
+},
+"Sir.50.29b": {
+"kind": "title",
+"also": [],
+"marker": "Προσευχὴ Ἰησοῦ υἱοῦ Σιραχ",
+"basis": "verbless heading of the closing prayer"
+},
+"Sir.51.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "Ἐξομολογήσομαί σοι, Κύριε βασιλεῦ",
+"basis": "thanksgiving addressed to God"
+},
+"Sir.51.8a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "ἐμνήσθην τοῦ ἐλέους σου, Κύριε",
+"basis": "thanksgiving recounting deliverance"
+},
+"Sir.51.13a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "ἐζήτησα σοφίαν … ἕως ἐσχάτων ἐκζητήσω αὐτήν",
+"basis": "autobiographical account with vow"
+},
+"Sir.51.18a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "διενοήθην γὰρ τοῦ ποιῆσαι αὐτήν",
+"basis": "autobiographical account of resolve"
+},
+"Sir.51.23a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "Ἐγγίσατε πρός με, ἀπαίδευτοι",
+"basis": "invitation to instruction"
+},
+"Sir.51.28a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "μετάσχετε παιδείας … δώσει τὸν μισθὸν ὑμῶν",
+"basis": "exhortation with promised reward"
+}
+}
+}

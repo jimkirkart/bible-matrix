@@ -1,0 +1,161 @@
+{
+ "unit": "1En-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1En.71.5a",
+   "field": "claim",
+   "value": "Enoch reports that Michael carried his spirit to the heaven of heavens, where he saw a house of crystals girt with living fire, with the Seraphin, Cherubic and Ophannin round about, who sleep not and guard the throne of His glory, and countless angels with Michael, Raphael, Gabriel and Phanuel going in and out.",
+   "reason": "71.7 says the sleepless Seraphin, Cherubic and Ophannin 'guard the throne of His glory', not the house."
+  },
+  {
+   "op": "set",
+   "id": "1En.72.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "'first there goes forth the great luminary' is sequence plus a descriptive adjective; nothing is compared."
+  },
+  {
+   "op": "set",
+   "id": "1En.72.15a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "to make the day shorter and the night longer",
+    "note": "comparative of day and night lengths, as recorded at 1En.72.6a."
+   },
+   "reason": "The comparatives 'shorter' and 'longer' in 72.15 were not recorded, although the identical day/night comparatives are recorded at 72.6a, 72.11a and 72.21a."
+  },
+  {
+   "op": "set",
+   "id": "1En.74.10a",
+   "field": "flag",
+   "value": {
+    "reason": "Parenthetical sums in 74.14 ('(of 1770)', '(1000 and)') are Charles's insertions."
+   },
+   "reason": "The flag said the figures are inconsistent (30 against 6 days overplus), but 74.11 itself explains that 6 days a year over 5 years make 30 days; the alleged inconsistency does not exist."
+  },
+  {
+   "op": "set",
+   "id": "1En.76.14a",
+   "field": "flag",
+   "value": {
+    "reason": "Charles's 76.13 has no line of its own in this file; its content (the west winds' middle and last portals) is printed within the 76.12 line."
+   },
+   "reason": "76.13 is not missing: its content is merged into the 76.12 line."
+  },
+  {
+   "op": "set",
+   "id": "1En.81.1a",
+   "field": "claim",
+   "value": "He (probably Uriel, though not named in 81.1) tells Enoch to observe and read the heavenly tablets; Enoch reports that he read and understood everything written there, the book of all the deeds of humankind to the remotest generations.",
+   "reason": "The entry's own ambiguity states that the speaker of 81.1 is not named; the claim had named him as fact."
+  },
+  {
+   "op": "renote",
+   "id": "1En.81.1a",
+   "ref": "Ps.139.16",
+   "note": "what is written in God's book: 'וְעַל־סִפְרְךָ כֻּלָּם יִכָּתֵבוּ' (Ps 139:16, of the days and the unformed body) ~ 'read everything which was written ... the book of all the deeds of mankind' (81.2)",
+   "reason": "Ps 139:16 speaks of days and the unformed body written in the book, not of deeds; the note now describes the target accurately and quotes both passages."
+  },
+  {
+   "op": "set",
+   "id": "1En.81.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the great Lord the King of glory' is a divine epithet, and the text compares God with nothing here."
+  },
+  {
+   "op": "set",
+   "id": "1En.81.3a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Enoch",
+     "of": "the man who dies in righteousness and goodness",
+     "ref": "1En.81.4",
+     "note": "blessed; no book of unrighteousness is written concerning him"
+    }
+   ],
+   "reason": "The beatitude of 81.4 was not recorded, whereas the parallel beatitude is recorded at 1En.82.4a."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.82.4a",
+   "ref": "Jub.6.36",
+   "reason": "Jub 6:36 speaks of observing the moon and coming ten days too soon; it shares no wording with 1 En 82.4-7 ('men shall be at fault'), and the word 'error' stands in Jub 6:35, so the link was thematic."
+  },
+  {
+   "op": "renote",
+   "id": "1En.86.1a",
+   "ref": "Gen.6.2",
+   "note": "'בְנֵי־הָאֱלֹהִים' (Gen 6:2), who see the daughters of men and take wives; 1 En 86.1 retells this as a star falling from heaven and pasturing among the oxen",
+   "reason": "Gen 6:2 has no descent, only seeing and taking the daughters of men; the note now states what Gen 6:2 says."
+  },
+  {
+   "op": "renote",
+   "id": "1En.86.4a",
+   "ref": "Gen.6.4",
+   "note": "'הַנְּפִלִים הָיוּ בָאָרֶץ' (Gen 6:4), in the passage where the offspring of the union are called 'הַגִּבֹּרִים'",
+   "reason": "The note called the Nephilim the offspring of the union, a point Gen 6:4 leaves open (the offspring there are 'הַגִּבֹּרִים'); the note now quotes both terms as the verse places them."
+  },
+  {
+   "op": "retarget",
+   "id": "1En.89.22a",
+   "ref": "Exod.14.19",
+   "new": "Exod.14.20",
+   "note": "placing himself between the camps: 'placed Himself between them and the wolves' / 'וַיָּבֹא בֵּין מַחֲנֵה מִצְרַיִם'",
+   "reason": "The quoted 'וַיָּבֹא בֵּין מַחֲנֵה מִצְרַיִם' stands in Exod 14:20, not 14:19; the link is moved to the verse that holds the wording."
+  },
+  {
+   "op": "renote",
+   "id": "1En.89.30a",
+   "ref": "Exod.20.19",
+   "note": "the people's fear before God: 'We are not able to stand before our Lord' (89.31) ~ 'וְאַל־יְדַבֵּר עִמָּנוּ אֱלֹהִים פֶּן־נָמוּת' (Exod 20:19)",
+   "reason": "Exod 20:19 has 'let not God speak with us, lest we die'; the 'stand between' wording belongs to Deut 5:5, so the note now quotes what Exod 20:19 says."
+  },
+  {
+   "op": "set",
+   "id": "1En.89.61a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "for they will destroy more of them than I have commanded them.",
+     "gloss": "",
+     "class": "causal",
+     "who": "the Lord of the sheep"
+    },
+    {
+     "marker": "other",
+     "heb": "that I may have this as a testimony against them, and know every deed of the shepherds, that I may comprehend and see what they do, whether or not they abide by my command which I have commanded them.",
+     "gloss": "",
+     "class": "purpose",
+     "who": "the Lord of the sheep"
+    }
+   ],
+   "reason": "The third purposes item repeated a clause already contained in the second ('that I may comprehend and see what they do ...')."
+  },
+  {
+   "op": "set",
+   "id": "1En.89.65a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "more than they were bidden",
+    "note": "the shepherds' killing exceeds their commission; also 'the greater part of those sheep' (89.66), as 'the greatest part of them' is recorded at 1En.89.32a."
+   },
+   "reason": "The comparative 'the greater part of those sheep' (89.66) was not recorded, while the parallel 'the greatest part of them' is recorded at 89.32a."
+  },
+  {
+   "op": "set",
+   "id": "1En.90.1a",
+   "field": "flag",
+   "value": {
+    "reason": "'that shepherd' in 90.3 is singular and its referent unclear in the translation."
+   },
+   "reason": "The flag said the counts (35, 23, 58) do not sum self-evidently, but 35 + 23 = 58 exactly."
+  }
+ ],
+ "unitemised": []
+}

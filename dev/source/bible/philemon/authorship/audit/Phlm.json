@@ -1,0 +1,21 @@
+{
+ "book": "Phlm",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses; conflicts; author",
+   "problem": "The record calls Philemon 'undisputed' and records no ancient dispute, but Jerome, in the preface to his Commentary on Philemon (tier 5), reports that some held the letter not to be Paul's, or of no value for edification, and defends it. This is a real ancient conflict that is not recorded.",
+   "evidence": "witnesses[] has Tertullian, Muratorian, P46, Eusebius; conflicts[] lists only modern questions.",
+   "proposed_fix": "Add Jerome's preface as a tier-5 witness with a link found by search, and add a conflict: 'Jerome reports that some in his time rejected Philemon as not Paul's or as unedifying; modern scholarship regards it as authentic.' Adjust author.summary 'undisputed' to 'undisputed in modern scholarship'."
+  },
+  {
+   "severity": "minor",
+   "field": "unresolved[0]",
+   "problem": "Ignatius, To the Ephesians 1-6 (Onesimus as bishop of Ephesus) remains unexamined; it bears on reception, not authorship.",
+   "evidence": "unresolved[0].",
+   "proposed_fix": "Open the New Advent page already used by the Eph record (0104.htm) and record the passage with its bearing marked as inference."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

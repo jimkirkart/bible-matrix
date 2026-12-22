@@ -1,0 +1,149 @@
+{
+ "unit": "Luke-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Luke.1.13a",
+   "ref": "Mal.3.24",
+   "note": "Luke 'ἐπιστρέψαι καρδίας πατέρων ἐπὶ τέκνα'; Hebrew 'וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים'; Greek OT (Swete, Mal 4:5) 'ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱὸν'. Luke follows the Hebrew sense (plural fathers) more closely than the Greek OT but matches neither verbatim. Unmarked.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The former note numbered the Greek verse 3:22; it is 4:5 in Swete (3:23 in Rahlfs)."
+  },
+  {
+   "op": "retype",
+   "id": "Luke.1.13a",
+   "ref": "Mal.3.24",
+   "type": "callback",
+   "reason": "Luke does not mark the words as a citation and they agree verbatim with neither the Hebrew nor the Greek OT; the link is retyped from quotation to callback, matching the neighbouring Malachi link."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.13a",
+   "field": "flag",
+   "value": {
+    "reason": "Unmarked allusion to Mal 3:23-24; wording agrees verbatim with neither the Hebrew nor the Greek OT."
+   },
+   "reason": "The OT comparison has now been checked in the Hebrew and in the Septuagint of Swete; the unmarked character of the allusion remains."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.42a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐν γυναιξίν has no comparative or superlative form; reading it as 'above other women' is an idiomatic inference."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.1.42a",
+   "ref": "Judg.5.24",
+   "note": "Luke 'Εὐλογημένη σὺ ἐν γυναιξίν'; Hebrew 'תְּבֹרַךְ מִנָּשִׁים' (of Jael); Greek OT (Swete) 'εὐλογηθείη ἐν γυναιξὶν Ἰαήλ'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.76a",
+   "field": "priority",
+   "value": null,
+   "reason": "Ὕψιστος is a divine title used without comparison, and ἐξ ὕψους is a plain noun phrase; neither is comparative wording in this passage."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.1.76a",
+   "ref": "Isa.40.3",
+   "note": "Luke 'ἑτοιμάσαι ὁδοὺς αὐτοῦ'; Hebrew 'פַּנּוּ דֶּרֶךְ יְהוָה'; Greek OT (Swete) 'Ἑτοιμάσατε τὴν ὁδὸν Κυρίου'; quoted in Luke 3:4.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.1.76a",
+   "ref": "Ps.107.10",
+   "note": "Luke 'τοῖς ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις'; Hebrew 'יֹשְׁבֵי חֹשֶׁךְ וְצַלְמָוֶת'; Greek OT (Swete, Ps 106:10) 'καθημένους ἐν σκότει καὶ' … 'θανάτου'. Luke agrees with the Greek OT in wording, with the participle placed last.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 106:10 in Swete, whose digital text misprints σκιᾷ, so that word is not quoted from it."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.76a",
+   "field": "flag",
+   "value": {
+    "reason": "Meaning of ἀνατολή and the tense variant in 1.78 affect the reading; the variant is unverified."
+   },
+   "reason": "The OT links have now been checked in the Hebrew and in the Septuagint of Swete; the remaining uncertainties stand."
+  },
+  {
+   "op": "set",
+   "id": "Luke.2.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρώτη places this registration first in a sequence, as the note itself says; sequence words are not rankings."
+  },
+  {
+   "op": "set",
+   "id": "Luke.2.22a",
+   "field": "setting",
+   "value": "Jerusalem temple, when the days of purification under the law of Moses were completed.",
+   "reason": "Luke 2:22 gives no number of days; 'forty days' was derived from Lev 12 and is not stated in the text."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.2.22a",
+   "ref": "Exod.13.2",
+   "note": "Luke 'Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ κυρίῳ κληθήσεται'; Hebrew 'קַדֶּשׁ־לִי כָל־בְּכוֹר פֶּטֶר כָּל־רֶחֶם'; Greek OT (Swete) 'Ἁγίασόν μοι πᾶν πρωτότοκον πρωτογενὲς διανοῖγον πᾶσαν μήτραν'. The word 'male' is not in Exod 13:2 but stands in Exod 13:12. Luke is paraphrastic and agrees verbatim with neither.",
+   "reason": "The former note quoted Hebrew of Exod 13:12 under a link to 13:2; that wording is now described in English, and the Greek, checked in the Septuagint of Swete, is quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.2.22a",
+   "ref": "Lev.12.8",
+   "note": "Luke 'ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν'; Hebrew 'שְׁתֵּי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה'; Greek OT (Swete) 'δύο τρυγόνας ἢ δύο νοσσοὺς'. Luke agrees in 'δύο νοσσοὺς' but has 'ζεῦγος' for 'δύο'.",
+   "reason": "The former note gave the Greek OT as νεοσσούς; the Septuagint of Swete reads νοσσούς, as Luke does. The checked wording is now quoted, leaving out the noun that the digital text breaks by OCR."
+  },
+  {
+   "op": "set",
+   "id": "Luke.2.22a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the OT quotation agreement, has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "set",
+   "id": "Luke.4.42a",
+   "field": "flag",
+   "value": {
+    "reason": "Variant in 4.44 (Ἰουδαίας / Γαλιλαίας) unverified."
+   },
+   "reason": "The divergence field records a real variant, and the brief requires every stated variant to be flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Luke.5.17a",
+   "field": "divergence",
+   "value": "5.17: SBL reads αὐτόν (Jesus as subject of ἰᾶσθαι); a variant reads αὐτούς (those to be healed).",
+   "reason": "The variant was disclosed only in the ambiguity field and not recorded as a divergence."
+  },
+  {
+   "op": "set",
+   "id": "Luke.5.17a",
+   "field": "flag",
+   "value": {
+    "reason": "Variant αὐτόν / αὐτούς in 5.17 unverified."
+   },
+   "reason": "Every stated textual variant is flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.80a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate naming Qumran as a possible context for the wilderness years is a scholarly hypothesis; the text names no place beyond ἐν ταῖς ἐρήμοις."
+   },
+   "reason": "The metaCandidate field cannot be edited in this pass; its hypothesis, which bears on no claim the text makes, is disclosed in the flag."
+  },
+  {
+   "op": "set",
+   "id": "Luke.1.64a",
+   "field": "claim",
+   "value": "The narrator states that Zechariah's mouth was opened at once and he blessed God, fear came on the neighbours, the events were talked about through the Judean hill country, and hearers asked what the child would be; it is added, whether in the hearers’ words or as narrator comment, that the hand of the Lord was with him.",
+   "reason": "The entry's ambiguity field states that the attribution of καὶ γὰρ χεὶρ κυρίου ἦν μετ’ αὐτοῦ is unmarked; the claim no longer resolves it to the narrator."
+  }
+ ],
+ "unitemised": []
+}

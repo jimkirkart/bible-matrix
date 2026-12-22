@@ -1,0 +1,3973 @@
+[
+{
+"id": "Luke.10.10a",
+"ref": "Luke.10.10",
+"end": "Luke.10.12",
+"heb": "Καὶ τὸν κονιορτὸν τὸν κολληθέντα ἡμῖν ἐκ τῆς πόλεως ὑμῶν … ἀπομασσόμεθα ὑμῖν· πλὴν τοῦτο γινώσκετε ὅτι ⸀ἤγγικεν ἡ βασιλεία τοῦ θεοῦ. λέγω ὑμῖν ὅτι Σοδόμοις ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀνεκτότερον ἔσται ἢ τῇ πόλει ἐκείνῃ",
+"gloss": "Even the dust of your town that clings to us … we wipe off against you; yet know this, that the kingdom of God has come near. I tell you that for Sodom it will be more bearable on that day than for that town",
+"claim": "Jesus instructs that in a town that rejects them they publicly wipe off its dust and declare that the kingdom of God has come near, and he declares that on that day it will be more tolerable for Sodom than for that town.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the seventy-two",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "mission instruction with judgment saying",
+"criterion": "conditional instruction followed by λέγω ὑμῖν and comparative"
+},
+"setting": "Commissioning of the seventy-two.",
+"priority": {
+"kind": "ranking",
+"heb": "Σοδόμοις ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀνεκτότερον ἔσται ἢ τῇ πόλει ἐκείνῃ",
+"note": "Sodom's lot on that day is ranked more bearable than that of the rejecting town."
+},
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "Sodom named (סדם / Σοδομα) as the city destroyed",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "Luke.9.5",
+"type": "repetition",
+"note": "τὸν κονιορτὸν … ἀπὸ τῶν ποδῶν ὑμῶν",
+"to": [
+"Luke.9.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κονιορτός",
+"gloss": "dust"
+},
+{
+"lemma": "ἀνεκτός",
+"gloss": "bearable"
+},
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Luke.10.10a -> Gen.19.24: Σοδομα"
+]
+},
+{
+"id": "Luke.10.13a",
+"ref": "Luke.10.13",
+"end": "Luke.10.15",
+"heb": "Οὐαί σοι, Χοραζίν· οὐαί σοι, Βηθσαϊδά … πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ ⸀καθήμενοι μετενόησαν … καὶ σύ, Καφαρναούμ, ⸂μὴ ἕως οὐρανοῦ ὑψωθήσῃ⸃; ἕως ⸀τοῦ ᾅδου ⸀καταβιβασθήσῃ",
+"gloss": "Woe to you, Chorazin; woe to you, Bethsaida … long ago, sitting in sackcloth and ashes, they would have repented … and you, Capernaum, will you be exalted to heaven? You will be brought down to Hades",
+"claim": "Jesus pronounces woe on Chorazin and Bethsaida, saying Tyre and Sidon would have repented long ago had the same powerful deeds been done there and will fare better at the judgment, and declares that Capernaum will be brought down to Hades rather than exalted to heaven.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Chorazin, Bethsaida, Capernaum (apostrophe)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Chorazin and Bethsaida",
+"ref": "Luke.10.13",
+"note": "did not repent despite the mighty deeds done in them"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "οὐαί σοι address with ὅτι ground and contrary-to-fact condition"
+},
+"setting": "Spoken during the commissioning of the seventy-two; Galilean towns addressed.",
+"priority": {
+"kind": "ranking",
+"heb": "πλὴν Τύρῳ καὶ Σιδῶνι ἀνεκτότερον ἔσται ἐν τῇ κρίσει ἢ ὑμῖν",
+"note": "Tyre and Sidon's lot at the judgment is ranked more bearable than that of Chorazin and Bethsaida."
+},
+"links": [
+{
+"ref": "Isa.14.13",
+"type": "callback",
+"note": "εἰς τὸν οὐρανὸν ἀναβήσομαι … νῦν δὲ εἰς ᾅδου καταβήσῃ (Greek OT Isa 14:13-15) / השמים אעלה … אל שאול תורד; nearer the Greek OT wording; unverified",
+"to": [
+"Isa.14.12a"
+]
+}
+],
+"metaCandidate": "Chorazin (Korazim excavations); Bethsaida; Capernaum; Tyre and Sidon",
+"flag": {
+"reason": "Isaiah 14 wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "οὐαί",
+"gloss": "woe"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "δύναμις",
+"gloss": "mighty deed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.10.13a -> Isa.14.13: εἰς τὸν οὐρανὸν ἀναβήσομαι",
+"link_words_not_in_target: Luke.10.13a -> Isa.14.13: νῦν δὲ εἰς ᾅδου καταβήσῃ"
+]
+},
+{
+"id": "Luke.10.16a",
+"ref": "Luke.10.16",
+"end": "Luke.10.16",
+"heb": "Ὁ ἀκούων ὑμῶν ἐμοῦ ἀκούει, καὶ ὁ ἀθετῶν ὑμᾶς ἐμὲ ἀθετεῖ· ὁ δὲ ἐμὲ ἀθετῶν ἀθετεῖ τὸν ἀποστείλαντά με",
+"gloss": "The one who hears you hears me, and the one who rejects you rejects me; and the one who rejects me rejects the one who sent me",
+"claim": "Jesus tells the seventy-two that whoever hears them hears him, whoever rejects them rejects him, and whoever rejects him rejects the one who sent him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the seventy-two",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "chain saying",
+"criterion": "participial subjects in parallel lines linked by repetition"
+},
+"setting": "Close of the commissioning.",
+"links": [
+{
+"ref": "Luke.9.48",
+"type": "repetition",
+"note": "δέχεται τὸν ἀποστείλαντά με",
+"to": [
+"Luke.9.46a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+},
+{
+"lemma": "ἀθετέω",
+"gloss": "reject"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Luke.10.17a",
+"ref": "Luke.10.17",
+"end": "Luke.10.20",
+"heb": "Κύριε, καὶ τὰ δαιμόνια ὑποτάσσεται ἡμῖν ἐν τῷ ὀνόματί σου … Ἐθεώρουν τὸν Σατανᾶν ὡς ἀστραπὴν ἐκ τοῦ οὐρανοῦ πεσόντα … πλὴν ἐν τούτῳ μὴ χαίρετε … χαίρετε δὲ ὅτι τὰ ὀνόματα ὑμῶν ⸀ἐγγέγραπται ἐν τοῖς οὐρανοῖς",
+"gloss": "Lord, even the demons are subject to us in your name … I was watching Satan fall like lightning from heaven … yet do not rejoice in this … but rejoice that your names have been written in the heavens",
+"claim": "The seventy-two return rejoicing that demons submit to them in Jesus' name; Jesus says he watched Satan fall like lightning from heaven, that he has given them authority to tread on serpents and scorpions and over all the enemy's power, and tells them to rejoice not that spirits submit but that their names are written in heaven.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the seventy-two",
+"subject": [
+"reality",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by εἶπεν"
+},
+"setting": "Return of the seventy-two.",
+"purposes": [
+{
+"marker": "other",
+"heb": "δέδωκα ὑμῖν τὴν ἐξουσίαν τοῦ πατεῖν ἐπάνω ὄφεων καὶ σκορπίων",
+"gloss": "I have given you authority to tread on serpents and scorpions",
+"class": "epexegetical",
+"who": "Jesus"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐν τούτῳ μὴ χαίρετε ὅτι τὰ πνεύματα ὑμῖν ὑποτάσσεται, χαίρετε δὲ ὅτι τὰ ὀνόματα ὑμῶν ⸀ἐγγέγραπται",
+"note": "Names written in heaven are set above spirits' submission as the ground of joy."
+},
+"keyTerms": [
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ἐγγράφω",
+"gloss": "write in"
+},
+{
+"lemma": "χαίρω",
+"gloss": "rejoice"
+}
+]
+},
+{
+"id": "Luke.10.21a",
+"ref": "Luke.10.21",
+"end": "Luke.10.21",
+"heb": "Ἐξομολογοῦμαί σοι, πάτερ κύριε τοῦ οὐρανοῦ καὶ τῆς γῆς, ὅτι ἀπέκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· ναί, ὁ πατήρ, ὅτι οὕτως ⸂εὐδοκία ἐγένετο⸃ ἔμπροσθέν σου",
+"gloss": "I praise you, Father, Lord of heaven and earth, because you hid these things from wise and understanding ones and revealed them to infants; yes, Father, for so it was well-pleasing before you",
+"claim": "The narrator states that Jesus rejoiced in the Holy Spirit; Jesus praises the Father, Lord of heaven and earth, for hiding these things from the wise and revealing them to infants, because this was the Father's good pleasure.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Father",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the wise and understanding / infants",
+"ref": "Luke.10.21",
+"note": "these things hidden from the former, revealed to the latter"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "thanksgiving prayer",
+"criterion": "first-person ἐξομολογοῦμαι with vocative and ὅτι clauses"
+},
+"setting": "In that hour, on the return of the seventy-two.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὕτως ⸂εὐδοκία ἐγένετο⸃ ἔμπροσθέν σου",
+"gloss": "because thus it was well-pleasing before you",
+"class": "causal",
+"who": "the Father"
+}
+],
+"divergence": "Manuscripts differ on ἐν τῷ πνεύματι τῷ ἁγίῳ (apparatus at 10.21); unverified.",
+"keyTerms": [
+{
+"lemma": "ἐξομολογέομαι",
+"gloss": "praise, acknowledge"
+},
+{
+"lemma": "ἀποκαλύπτω",
+"gloss": "reveal"
+},
+{
+"lemma": "νήπιος",
+"gloss": "infant"
+},
+{
+"lemma": "εὐδοκία",
+"gloss": "good pleasure"
+}
+]
+},
+{
+"id": "Luke.10.22a",
+"ref": "Luke.10.22",
+"end": "Luke.10.22",
+"heb": "πάντα μοι παρεδόθη ὑπὸ τοῦ πατρός μου, καὶ οὐδεὶς γινώσκει τίς ἐστιν ὁ υἱὸς εἰ μὴ ὁ πατήρ, καὶ τίς ἐστιν ὁ πατὴρ εἰ μὴ ὁ υἱὸς καὶ ᾧ ⸀ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι",
+"gloss": "All things have been handed over to me by my Father, and no one knows who the Son is except the Father, and who the Father is except the Son and anyone to whom the Son wishes to reveal him",
+"claim": "Jesus declares that all things have been handed over to him by his Father, that no one knows who the Son is except the Father, and no one who the Father is except the Son and those to whom the Son chooses to reveal him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers (following the prayer)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "self-declaration",
+"criterion": "first-person statement with exclusive εἰ μή clauses"
+},
+"setting": "Immediately after the thanksgiving.",
+"keyTerms": [
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+},
+{
+"lemma": "ἀποκαλύπτω",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "Luke.10.23a",
+"ref": "Luke.10.23",
+"end": "Luke.10.24",
+"heb": "Μακάριοι οἱ ὀφθαλμοὶ οἱ βλέποντες ἃ βλέπετε. λέγω γὰρ ὑμῖν ὅτι πολλοὶ προφῆται καὶ βασιλεῖς ἠθέλησαν ἰδεῖν ἃ ὑμεῖς βλέπετε καὶ οὐκ εἶδαν",
+"gloss": "Blessed are the eyes that see what you see. For I tell you that many prophets and kings wished to see what you see and did not see it",
+"claim": "Jesus tells the disciples privately that the eyes seeing what they see are blessed, since many prophets and kings wished to see and hear these things and did not.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples privately",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "beatitude",
+"criterion": "μακάριοι formula with γάρ ground"
+},
+"setting": "Turned to the disciples privately.",
+"priority": {
+"kind": "ranking",
+"heb": "πολλοὶ προφῆται καὶ βασιλεῖς ἠθέλησαν ἰδεῖν ἃ ὑμεῖς βλέπετε καὶ οὐκ εἶδαν",
+"note": "The disciples' sight is set above what prophets and kings were granted."
+},
+"keyTerms": [
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+},
+{
+"lemma": "βλέπω",
+"gloss": "see"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Luke.10.25a",
+"ref": "Luke.10.25",
+"end": "Luke.10.28",
+"heb": "Διδάσκαλε, τί ποιήσας ζωὴν αἰώνιον κληρονομήσω … Ἐν τῷ νόμῳ τί γέγραπται; πῶς ἀναγινώσκεις … Ἀγαπήσεις κύριον τὸν θεόν σου ἐξ ὅλης ⸀τῆς καρδίας σου … καὶ τὸν πλησίον σου ὡς σεαυτόν … Ὀρθῶς ἀπεκρίθης· τοῦτο ποίει καὶ ζήσῃ",
+"gloss": "Teacher, having done what shall I inherit eternal life … In the law what is written? How do you read … You shall love the Lord your God out of all your heart … and your neighbour as yourself … You answered rightly; do this and you will live",
+"claim": "A lawyer testing Jesus asks what to do to inherit eternal life; Jesus asks what is written in the law; the lawyer cites love of God with all heart, soul, strength and mind and love of neighbour as oneself; Jesus says he answered rightly and that doing this he will live.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a lawyer",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the lawyer",
+"ref": "Luke.10.25",
+"note": "testing him (ἐκπειράζων)"
+},
+{
+"evaluator": "Jesus",
+"of": "the lawyer",
+"ref": "Luke.10.28",
+"note": "answered rightly"
+}
+],
+"subject": [
+"law",
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by εἶπεν"
+},
+"setting": "A lawyer stands up to test Jesus.",
+"links": [
+{
+"ref": "Deut.6.5",
+"type": "quotation",
+"note": "ἀγαπήσεις κύριον τὸν θεόν σου ἐξ ὅλης τῆς καρδίας σου (Greek OT) / ואהבת את יהוה אלהיך בכל לבבך; the fourfold list (heart, soul, strength, mind) agrees fully with neither; unverified",
+"to": [
+"Deut.6.5a"
+]
+},
+{
+"ref": "Lev.19.18",
+"type": "quotation",
+"note": "ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν agrees verbatim with the Greek OT; Hebrew ואהבת לרעך כמוך; unverified",
+"to": [
+"Lev.19.17a"
+]
+},
+{
+"ref": "Lev.18.5",
+"type": "callback",
+"note": "ἃ ποιήσας ἄνθρωπος ζήσεται (Greek OT) / אשר יעשה אתם האדם וחי; τοῦτο ποίει καὶ ζήσῃ; unverified",
+"to": [
+"Lev.18.1a"
+]
+}
+],
+"flag": {
+"reason": "OT wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "πλησίον",
+"gloss": "neighbour"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.10.25a -> Deut.6.5: ἀγαπήσεις κύριον τὸν θεόν σου ἐξ ὅλης τῆ",
+"link_words_not_in_target: Luke.10.25a -> Lev.19.18: ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν",
+"link_words_not_in_target: Luke.10.25a -> Lev.18.5: ἃ ποιήσας ἄνθρωπος ζήσεται",
+"link_words_not_in_target: Luke.10.25a -> Lev.18.5: τοῦτο ποίει καὶ ζήσῃ"
+]
+},
+{
+"id": "Luke.10.29a",
+"ref": "Luke.10.29",
+"end": "Luke.10.32",
+"heb": "Καὶ τίς ἐστίν μου πλησίον … Ἄνθρωπός τις κατέβαινεν ἀπὸ Ἰερουσαλὴμ εἰς Ἰεριχὼ καὶ λῃσταῖς περιέπεσεν … ἱερεύς τις κατέβαινεν ἐν τῇ ὁδῷ ἐκείνῃ, καὶ ἰδὼν αὐτὸν ἀντιπαρῆλθεν· ὁμοίως δὲ καὶ ⸀Λευίτης",
+"gloss": "And who is my neighbour … A certain man was going down from Jerusalem to Jericho and fell among robbers … a certain priest was going down on that road, and seeing him passed by on the other side; likewise also a Levite",
+"claim": "The lawyer, wishing to justify himself, asks who his neighbour is; Jesus tells of a man going down from Jerusalem to Jericho who was stripped and beaten by robbers and left half-dead, and of a priest and a Levite who saw him and passed by on the other side.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyer",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the lawyer",
+"ref": "Luke.10.29",
+"note": "wishing to justify himself"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced in Jesus' speech with an indefinite figure (τις) and a question or application"
+},
+"setting": "Continuation of the dialogue with the lawyer.",
+"metaCandidate": "Jerusalem-Jericho road (descent through the Judean desert, Wadi Qelt)",
+"keyTerms": [
+{
+"lemma": "πλησίον",
+"gloss": "neighbour"
+},
+{
+"lemma": "λῃστής",
+"gloss": "robber"
+},
+{
+"lemma": "ἱερεύς",
+"gloss": "priest"
+},
+{
+"lemma": "Λευίτης",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Luke.10.33a",
+"ref": "Luke.10.33",
+"end": "Luke.10.35",
+"heb": "Σαμαρίτης δέ τις ὁδεύων ἦλθεν κατ’ αὐτὸν καὶ ⸀ἰδὼν ἐσπλαγχνίσθη … κατέδησεν τὰ τραύματα αὐτοῦ ἐπιχέων ἔλαιον καὶ οἶνον … Ἐπιμελήθητι αὐτοῦ, καὶ ὅ τι ἂν προσδαπανήσῃς ἐγὼ ἐν τῷ ἐπανέρχεσθαί με ἀποδώσω σοι",
+"gloss": "But a certain Samaritan, travelling, came to him and seeing him had compassion … bound up his wounds, pouring on oil and wine … Take care of him, and whatever you spend beyond this I will repay you when I return",
+"claim": "Jesus tells that a travelling Samaritan, seeing the man, had compassion, bound his wounds with oil and wine, brought him on his own animal to an inn, cared for him, paid two denarii and promised to repay any further cost.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyer",
+"evaluations": [
+{
+"evaluator": "Jesus (in the parable)",
+"of": "the Samaritan",
+"ref": "Luke.10.33",
+"note": "had compassion and cared for the man"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced in Jesus' speech with an indefinite figure (τις) and a question or application"
+},
+"setting": "Continuation of the parable.",
+"metaCandidate": "Roadside inns (πανδοχεῖον) and denarius values",
+"keyTerms": [
+{
+"lemma": "Σαμαρίτης",
+"gloss": "Samaritan"
+},
+{
+"lemma": "σπλαγχνίζομαι",
+"gloss": "have compassion"
+},
+{
+"lemma": "ἐπιμελέομαι",
+"gloss": "take care of"
+}
+]
+},
+{
+"id": "Luke.10.36a",
+"ref": "Luke.10.36",
+"end": "Luke.10.37",
+"heb": "τίς τούτων τῶν τριῶν πλησίον δοκεῖ σοι γεγονέναι τοῦ ἐμπεσόντος εἰς τοὺς λῃστάς … Ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ … Πορεύου καὶ σὺ ποίει ὁμοίως",
+"gloss": "Which of these three seems to you to have become neighbour to the one who fell among the robbers … The one who did mercy with him … Go, and you do likewise",
+"claim": "Jesus asks which of the three became neighbour to the victim; the lawyer answers the one who showed mercy; Jesus tells him to go and do likewise.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyer",
+"evaluations": [
+{
+"evaluator": "the lawyer",
+"of": "the Samaritan",
+"ref": "Luke.10.37",
+"note": "the one who did mercy"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by εἶπεν"
+},
+"setting": "Close of the dialogue with the lawyer.",
+"keyTerms": [
+{
+"lemma": "πλησίον",
+"gloss": "neighbour"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "ποιέω",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Luke.10.38a",
+"ref": "Luke.10.38",
+"end": "Luke.10.40",
+"heb": "γυνὴ δέ τις ὀνόματι Μάρθα ὑπεδέξατο ⸀αὐτὸν … Μαριάμ, ἣ καὶ ⸂παρακαθεσθεῖσα πρὸς⸃ τοὺς πόδας τοῦ ⸀Ἰησοῦ ἤκουεν τὸν λόγον αὐτοῦ … Κύριε, οὐ μέλει σοι ὅτι ἡ ἀδελφή μου μόνην με ⸀κατέλειπεν διακονεῖν; ⸀εἰπὲ οὖν αὐτῇ ἵνα μοι συναντιλάβηται",
+"gloss": "a certain woman named Martha welcomed him … Mariam, who also, sitting beside the Lord's feet, was listening to his word … Lord, does it not concern you that my sister has left me alone to serve? Tell her then to help me",
+"claim": "The narrator states that Martha welcomed Jesus into a village home while her sister Mary sat at his feet listening to his word; Martha, distracted with serving, asks Jesus to tell Mary to help her.",
+"speaker": {
+"type": "human",
+"name": "Martha",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by εἶπεν"
+},
+"setting": "A certain village on the journey; Martha's house.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "εἰπὲ οὖν αὐτῇ ἵνα μοι συναντιλάβηται",
+"gloss": "tell her then that she help me",
+"class": "content",
+"who": "Martha"
+}
+],
+"keyTerms": [
+{
+"lemma": "διακονία",
+"gloss": "service"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "listen"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Luke.10.41a",
+"ref": "Luke.10.41",
+"end": "Luke.10.42",
+"heb": "Μάρθα Μάρθα, μεριμνᾷς καὶ ⸀θορυβάζῃ περὶ πολλά, ⸂ὀλίγων δέ ἐστιν χρεία ἢ ἑνός⸃· ⸂Μαριὰμ γὰρ⸃ τὴν ἀγαθὴν μερίδα ἐξελέξατο ἥτις οὐκ ἀφαιρεθήσεται ⸀αὐτῆς",
+"gloss": "Martha, Martha, you are anxious and troubled about many things, but of few things there is need, or of one; for Mariam has chosen the good portion, which will not be taken from her",
+"claim": "The Lord tells Martha that she is anxious about many things whereas few things, or one, are needed, and that Mary has chosen the good portion which will not be taken from her.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Martha",
+"evaluations": [
+{
+"evaluator": "the Lord",
+"of": "Mary",
+"ref": "Luke.10.42",
+"note": "chose the good portion"
+},
+{
+"evaluator": "the Lord",
+"of": "Martha",
+"ref": "Luke.10.41",
+"note": "anxious and troubled about many things"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "pronouncement",
+"criterion": "double vocative with antithesis and γάρ ground"
+},
+"setting": "Martha's house.",
+"priority": {
+"kind": "ranking",
+"heb": "περὶ πολλά, ⸂ὀλίγων δέ ἐστιν χρεία ἢ ἑνός⸃· ⸂Μαριὰμ γὰρ⸃ τὴν ἀγαθὴν μερίδα ἐξελέξατο",
+"note": "The one (or few) needed thing is set above the many things; Mary's portion is called the good one."
+},
+"divergence": "Wording of 10.41-42 varies widely in manuscripts (ὀλίγων … ἢ ἑνός vs ἑνὸς δέ ἐστιν χρεία, or shorter forms); apparatus marked; unverified.",
+"flag": {
+"reason": "Textual form of 10.42a unverified."
+},
+"keyTerms": [
+{
+"lemma": "μεριμνάω",
+"gloss": "be anxious"
+},
+{
+"lemma": "μερίς",
+"gloss": "portion"
+},
+{
+"lemma": "χρεία",
+"gloss": "need"
+}
+]
+},
+{
+"id": "Luke.11.1a",
+"ref": "Luke.11.1",
+"end": "Luke.11.4",
+"heb": "Κύριε, δίδαξον ἡμᾶς προσεύχεσθαι … Πάτερ, ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία ⸀σου· τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δίδου ἡμῖν τὸ καθ’ ἡμέραν· καὶ ἄφες ἡμῖν τὰς ἁμαρτίας ἡμῶν … καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς ⸀πειρασμόν",
+"gloss": "Lord, teach us to pray … Father, let your name be made holy; let your kingdom come; give us each day our bread for the coming day; and forgive us our sins … and do not bring us into testing",
+"claim": "When a disciple asks to be taught to pray as John taught his disciples, Jesus gives the words: address to the Father, the hallowing of his name, the coming of his kingdom, daily bread, forgiveness of sins as they forgive every debtor, and not being brought into testing.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer instruction",
+"criterion": "ὅταν προσεύχησθε, λέγετε introducing a series of imperatives addressed to God"
+},
+"setting": "Jesus praying in a certain place; a disciple's request.",
+"divergence": "Many manuscripts expand the prayer (our Father who is in heaven; your will be done; deliver us from evil); SBLGNT has the short form; apparatus marked; unverified.",
+"flag": {
+"reason": "ἐπιούσιος is a rare word of uncertain meaning; longer manuscript forms unverified."
+},
+"keyTerms": [
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+},
+{
+"lemma": "ἁγιάζω",
+"gloss": "make holy"
+},
+{
+"lemma": "ἐπιούσιος",
+"gloss": "for the coming day (uncertain)"
+},
+{
+"lemma": "πειρασμός",
+"gloss": "testing"
+}
+]
+},
+{
+"id": "Luke.11.5a",
+"ref": "Luke.11.5",
+"end": "Luke.11.8",
+"heb": "Φίλε, χρῆσόν μοι τρεῖς ἄρτους … Μή μοι κόπους πάρεχε … λέγω ὑμῖν, εἰ καὶ οὐ δώσει αὐτῷ ἀναστὰς διὰ τὸ εἶναι ⸂φίλον αὐτοῦ⸃, διά γε τὴν ἀναίδειαν αὐτοῦ ἐγερθεὶς δώσει αὐτῷ ⸀ὅσων χρῄζει",
+"gloss": "Friend, lend me three loaves … Do not cause me trouble … I tell you, even if he will not get up and give to him because he is his friend, yet because of his shamelessness he will rise and give him whatever he needs",
+"claim": "Jesus tells of a man who asks a friend at midnight for three loaves for an arriving guest and is refused from behind a shut door, and declares that even if friendship does not move him, the asker's persistence will make him rise and give what is needed.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "narrative similitude introduced in Jesus' speech with an indefinite figure (τις) and a question or application"
+},
+"setting": "Continuation of the teaching on prayer.",
+"ambiguity": "αὐτοῦ in διὰ τὴν ἀναίδειαν αὐτοῦ may refer to the asker or to the sleeper (avoiding shame).",
+"flag": {
+"reason": "Meaning and referent of ἀναίδεια uncertain."
+},
+"keyTerms": [
+{
+"lemma": "φίλος",
+"gloss": "friend"
+},
+{
+"lemma": "ἀναίδεια",
+"gloss": "shamelessness"
+},
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Luke.11.9a",
+"ref": "Luke.11.9",
+"end": "Luke.11.10",
+"heb": "αἰτεῖτε, καὶ δοθήσεται ὑμῖν· ζητεῖτε, καὶ εὑρήσετε· κρούετε, καὶ ἀνοιγήσεται ὑμῖν· πᾶς γὰρ ὁ αἰτῶν λαμβάνει",
+"gloss": "ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you; for everyone who asks receives",
+"claim": "Jesus tells the disciples to ask, seek and knock, declaring that everyone who asks receives, who seeks finds, and to the one knocking it will be opened.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation with promise",
+"criterion": "triple imperative + future, grounded by γάρ"
+},
+"setting": "Teaching on prayer.",
+"keyTerms": [
+{
+"lemma": "αἰτέω",
+"gloss": "ask"
+},
+{
+"lemma": "ζητέω",
+"gloss": "seek"
+},
+{
+"lemma": "κρούω",
+"gloss": "knock"
+}
+]
+},
+{
+"id": "Luke.11.11a",
+"ref": "Luke.11.11",
+"end": "Luke.11.13",
+"heb": "εἰ οὖν ὑμεῖς πονηροὶ ὑπάρχοντες οἴδατε δόματα ἀγαθὰ διδόναι τοῖς τέκνοις ὑμῶν, πόσῳ μᾶλλον ὁ πατὴρ ὁ ἐξ οὐρανοῦ δώσει πνεῦμα ἅγιον τοῖς αἰτοῦσιν αὐτόν",
+"gloss": "If then you, being evil, know how to give good gifts to your children, how much more will the Father from heaven give the Holy Spirit to those who ask him",
+"claim": "Jesus argues that no father gives a snake for a fish or a scorpion for an egg, and that if they, being evil, give good gifts to their children, the Father from heaven will much more give the Holy Spirit to those who ask.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the hearers",
+"ref": "Luke.11.13",
+"note": "being evil (πονηροὶ ὑπάρχοντες)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "argument from lesser to greater",
+"criterion": "rhetorical questions followed by εἰ … πόσῳ μᾶλλον"
+},
+"setting": "Teaching on prayer.",
+"priority": {
+"kind": "ranking",
+"heb": "πόσῳ μᾶλλον ὁ πατὴρ ὁ ἐξ οὐρανοῦ δώσει",
+"note": "The heavenly Father's giving is ranked far beyond human fathers'."
+},
+"divergence": "11.11 has manuscript additions (bread/stone); apparatus marked; unverified.",
+"keyTerms": [
+{
+"lemma": "πατήρ",
+"gloss": "father"
+},
+{
+"lemma": "πνεῦμα ἅγιον",
+"gloss": "Holy Spirit"
+},
+{
+"lemma": "δόμα",
+"gloss": "gift"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Luke.11.14a",
+"ref": "Luke.11.14",
+"end": "Luke.11.16",
+"heb": "ἐλάλησεν ὁ κωφός. καὶ ἐθαύμασαν οἱ ὄχλοι· τινὲς δὲ ἐξ αὐτῶν εἶπον· Ἐν Βεελζεβοὺλ ⸀τῷ ἄρχοντι τῶν δαιμονίων ἐκβάλλει τὰ δαιμόνια· ἕτεροι δὲ πειράζοντες σημεῖον ⸂ἐξ οὐρανοῦ ἐζήτουν παρ’ αὐτοῦ",
+"gloss": "the mute man spoke. And the crowds marvelled; but some of them said, By Beelzebul, the ruler of the demons, he casts out the demons; others, testing him, sought from him a sign from heaven",
+"claim": "The narrator states that when Jesus cast out a mute demon the man spoke and the crowds marvelled; some said he casts out demons by Beelzebul, ruler of demons, and others, testing him, sought a sign from heaven.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "some in the crowd",
+"of": "Jesus",
+"ref": "Luke.11.15",
+"note": "casts out demons by Beelzebul"
+}
+],
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/imperfect narrative chain joined by καί/δέ with embedded direct speech"
+},
+"setting": "Among the crowds.",
+"keyTerms": [
+{
+"lemma": "Βεελζεβούλ",
+"gloss": "Beelzebul"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "κωφός",
+"gloss": "mute"
+}
+]
+},
+{
+"id": "Luke.11.17a",
+"ref": "Luke.11.17",
+"end": "Luke.11.20",
+"heb": "Πᾶσα βασιλεία ἐφ’ ἑαυτὴν διαμερισθεῖσα ἐρημοῦται … εἰ δὲ καὶ ὁ Σατανᾶς ἐφ’ ἑαυτὸν διεμερίσθη, πῶς σταθήσεται ἡ βασιλεία αὐτοῦ … εἰ δὲ ἐν δακτύλῳ ⸀θεοῦ ἐκβάλλω τὰ δαιμόνια, ἄρα ἔφθασεν ἐφ’ ὑμᾶς ἡ βασιλεία τοῦ θεοῦ",
+"gloss": "Every kingdom divided against itself is laid waste … and if Satan too is divided against himself, how will his kingdom stand … but if by the finger of God I cast out the demons, then the kingdom of God has come upon you",
+"claim": "Jesus, knowing their thoughts, answers that a divided kingdom is laid waste and Satan's kingdom could not stand if divided, asks by whom their own sons cast out demons, and declares that if he casts out demons by the finger of God, the kingdom of God has come upon them.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds / accusers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "disputation",
+"criterion": "conditional arguments answering an accusation"
+},
+"setting": "Response to the Beelzebul accusation.",
+"links": [
+{
+"ref": "Exod.8.15",
+"type": "callback",
+"note": "δάκτυλος θεοῦ (Greek OT) / אצבע אלהים, the magicians' words; rare phrase; unverified",
+"to": [
+"Exod.8.14a"
+]
+}
+],
+"flag": {
+"reason": "Exod 8:15 link rests on the rare phrase 'finger of God'; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "διαμερίζω",
+"gloss": "divide"
+},
+{
+"lemma": "δάκτυλος",
+"gloss": "finger"
+},
+{
+"lemma": "φθάνω",
+"gloss": "arrive"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.11.17a -> Exod.8.15: δάκτυλος θεοῦ"
+]
+},
+{
+"id": "Luke.11.21a",
+"ref": "Luke.11.21",
+"end": "Luke.11.23",
+"heb": "ὅταν ὁ ἰσχυρὸς καθωπλισμένος φυλάσσῃ τὴν ἑαυτοῦ αὐλήν … ἐπὰν ⸀δὲ ἰσχυρότερος ⸀αὐτοῦ ἐπελθὼν νικήσῃ αὐτόν … ὁ μὴ ὢν μετ’ ἐμοῦ κατ’ ἐμοῦ ἐστιν, καὶ ὁ μὴ συνάγων μετ’ ἐμοῦ σκορπίζει",
+"gloss": "when the strong man, fully armed, guards his own courtyard … but when one stronger than he comes upon him and overcomes him … the one who is not with me is against me, and the one who does not gather with me scatters",
+"claim": "Jesus says that a strong man guards his goods in peace until one stronger overcomes him, takes his armour and divides his spoils, and declares that whoever is not with him is against him and whoever does not gather with him scatters.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds / accusers",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "similitude and saying",
+"criterion": "ὅταν/ἐπάν general conditions followed by antithetic first-person saying"
+},
+"setting": "Response to the Beelzebul accusation.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὰν ⸀δὲ ἰσχυρότερος ⸀αὐτοῦ ἐπελθὼν νικήσῃ αὐτόν",
+"note": "The stronger one overcomes the strong man."
+},
+"links": [
+{
+"ref": "Luke.9.50",
+"type": "callback",
+"note": "ὃς γὰρ οὐκ ἔστιν καθ’ ὑμῶν ὑπὲρ ὑμῶν ἐστιν: inverse form",
+"to": [
+"Luke.9.49a"
+]
+}
+],
+"ambiguity": "The strong man and the stronger one are not explicitly identified in the saying. The marker list names 11.23 as a self-identification; the words are ὁ μὴ ὢν μετ’ ἐμοῦ (participle of εἰμί), a first-person statement of allegiance.",
+"keyTerms": [
+{
+"lemma": "ἰσχυρός",
+"gloss": "strong"
+},
+{
+"lemma": "νικάω",
+"gloss": "overcome"
+},
+{
+"lemma": "συνάγω",
+"gloss": "gather"
+},
+{
+"lemma": "σκορπίζω",
+"gloss": "scatter"
+}
+]
+},
+{
+"id": "Luke.11.24a",
+"ref": "Luke.11.24",
+"end": "Luke.11.26",
+"heb": "Ὑποστρέψω εἰς τὸν οἶκόν μου ὅθεν ἐξῆλθον … παραλαμβάνει ⸂ἕτερα πνεύματα πονηρότερα ἑαυτοῦ ἑπτά … καὶ γίνεται τὰ ἔσχατα τοῦ ἀνθρώπου ἐκείνου χείρονα τῶν πρώτων",
+"gloss": "I will return to my house from which I came out … it takes seven other spirits more evil than itself … and the last state of that man becomes worse than the first",
+"claim": "Jesus says that an unclean spirit, having gone out and found no rest, returns to find its house swept and put in order, brings seven spirits more evil than itself, and the man's last state becomes worse than the first.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"reality"
+],
+"form": {
+"label": "similitude",
+"criterion": "ὅταν general narrative of a spirit's behaviour"
+},
+"setting": "Continuation of the response to the accusation.",
+"priority": {
+"kind": "ranking",
+"heb": "πνεύματα πονηρότερα ἑαυτοῦ … χείρονα τῶν πρώτων",
+"note": "The seven spirits are worse than the first; the last state worse than the first."
+},
+"keyTerms": [
+{
+"lemma": "ἀκάθαρτος",
+"gloss": "unclean"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+},
+{
+"lemma": "χείρων",
+"gloss": "worse"
+}
+]
+},
+{
+"id": "Luke.11.27a",
+"ref": "Luke.11.27",
+"end": "Luke.11.28",
+"heb": "Μακαρία ἡ κοιλία ἡ βαστάσασά σε καὶ μαστοὶ οὓς ἐθήλασας … Μενοῦν μακάριοι οἱ ἀκούοντες τὸν λόγον τοῦ θεοῦ καὶ ⸀φυλάσσοντες",
+"gloss": "Blessed is the womb that bore you and the breasts which you sucked … Rather, blessed are those who hear the word of God and keep it",
+"claim": "A woman from the crowd blesses the womb that bore Jesus; he answers that those who hear and keep the word of God are blessed rather.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a woman in the crowd",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "pronouncement story",
+"criterion": "beatitude from the crowd corrected by a counter-beatitude"
+},
+"setting": "While Jesus is speaking to the crowds.",
+"priority": {
+"kind": "ranking",
+"heb": "Μενοῦν μακάριοι οἱ ἀκούοντες τὸν λόγον τοῦ θεοῦ",
+"note": "Hearing and keeping God's word is set above bearing and nursing Jesus as ground of blessedness."
+},
+"links": [
+{
+"ref": "Luke.8.21",
+"type": "repetition",
+"note": "οἱ τὸν λόγον τοῦ θεοῦ ἀκούοντες καὶ ποιοῦντες",
+"to": [
+"Luke.8.19a"
+]
+},
+{
+"ref": "Luke.1.48",
+"type": "callback",
+"note": "μακαριοῦσίν με: blessing of the mother",
+"to": [
+"Luke.1.46a"
+]
+}
+],
+"ambiguity": "μενοῦν may be corrective ('rather') or affirmative-and-extending ('yes, but more').",
+"keyTerms": [
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "φυλάσσω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Luke.11.29a",
+"ref": "Luke.11.29",
+"end": "Luke.11.30",
+"heb": "Ἡ γενεὰ αὕτη ⸀γενεὰ πονηρά ἐστιν· σημεῖον ⸀ζητεῖ, καὶ σημεῖον οὐ δοθήσεται αὐτῇ εἰ μὴ τὸ σημεῖον ⸀Ἰωνᾶ. καθὼς γὰρ ἐγένετο ⸀Ἰωνᾶς ⸂τοῖς Νινευίταις σημεῖον⸃, οὕτως ἔσται καὶ ὁ υἱὸς τοῦ ἀνθρώπου τῇ γενεᾷ ταύτῃ",
+"gloss": "This generation is an evil generation; it seeks a sign, and no sign will be given to it except the sign of Jonah. For as Jonah became a sign to the Ninevites, so will the Son of Man be to this generation",
+"claim": "Jesus declares this generation evil for seeking a sign and says no sign will be given it except the sign of Jonah, for as Jonah was a sign to the Ninevites, so the Son of Man will be to this generation.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the gathering crowds",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "this generation",
+"ref": "Luke.11.29",
+"note": "an evil generation"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment saying",
+"criterion": "declaration with exceptive εἰ μή and καθώς … οὕτως comparison"
+},
+"setting": "Crowds gathering.",
+"links": [
+{
+"ref": "Jonah.3.4",
+"type": "callback",
+"note": "Jonah named as preacher to Nineveh",
+"to": [
+"Jonah.3.1a"
+]
+},
+{
+"ref": "Luke.11.16",
+"type": "back_reference",
+"note": "σημεῖον … ἐζήτουν",
+"to": [
+"Luke.11.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "γενεά",
+"gloss": "generation"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Luke.11.31a",
+"ref": "Luke.11.31",
+"end": "Luke.11.32",
+"heb": "βασίλισσα νότου ἐγερθήσεται ἐν τῇ κρίσει … ἦλθεν ἐκ τῶν περάτων τῆς γῆς ἀκοῦσαι τὴν σοφίαν Σολομῶνος, καὶ ἰδοὺ πλεῖον Σολομῶνος ὧδε … ὅτι μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ, καὶ ἰδοὺ πλεῖον Ἰωνᾶ ὧδε",
+"gloss": "the queen of the south will rise in the judgment … she came from the ends of the earth to hear the wisdom of Solomon, and look, something more than Solomon is here … because they repented at the preaching of Jonah, and look, something more than Jonah is here",
+"claim": "Jesus declares that the queen of the south and the men of Nineveh will rise at the judgment with this generation and condemn it, because she came from the ends of the earth to hear Solomon's wisdom and they repented at Jonah's preaching, while something greater than Solomon and Jonah is here.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "judgment saying",
+"criterion": "parallel future declarations with ὅτι grounds and ἰδοὺ πλεῖον refrain"
+},
+"setting": "Continuation to the crowds.",
+"priority": {
+"kind": "ranking",
+"heb": "ἰδοὺ πλεῖον Σολομῶνος ὧδε … ἰδοὺ πλεῖον Ἰωνᾶ ὧδε",
+"note": "What is present here is ranked above Solomon and above Jonah."
+},
+"links": [
+{
+"ref": "1Kgs.10.1",
+"type": "callback",
+"note": "queen (of Sheba) coming to hear Solomon's wisdom; Solomon named",
+"to": [
+"1Kgs.10.1a"
+]
+},
+{
+"ref": "Jonah.3.5",
+"type": "callback",
+"note": "men of Nineveh named as responding to Jonah's proclamation (ויאמינו אנשי נינוה; Greek OT ἐνεπίστευσαν); the verb μετενόησαν is not the wording of Jonah 3:5; unverified",
+"to": [
+"Jonah.3.5a"
+]
+}
+],
+"metaCandidate": "Sheba (South Arabian kingdom; Sabaean inscriptions); Nineveh",
+"flag": {
+"reason": "Jonah 3 wording for 'repented' of the Ninevites unverified."
+},
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "κατακρίνω",
+"gloss": "condemn"
+},
+{
+"lemma": "κήρυγμα",
+"gloss": "proclamation"
+},
+{
+"lemma": "πλεῖον",
+"gloss": "more"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Luke.11.31a -> Jonah.3.5: ἐνεπίστευσαν",
+"link_words_not_in_target: Luke.11.31a -> Jonah.3.5: μετενόησαν"
+]
+},
+{
+"id": "Luke.11.33a",
+"ref": "Luke.11.33",
+"end": "Luke.11.36",
+"heb": "Οὐδεὶς λύχνον ἅψας εἰς κρύπτην τίθησιν … ἵνα οἱ εἰσπορευόμενοι τὸ ⸀φέγγος βλέπωσιν. ὁ λύχνος τοῦ σώματός ἐστιν ὁ ὀφθαλμός ⸀σου … σκόπει οὖν μὴ τὸ φῶς τὸ ἐν σοὶ σκότος ἐστίν",
+"gloss": "No one, having lit a lamp, puts it in a hidden place … so that those coming in may see the light. The lamp of the body is your eye … watch then lest the light in you is darkness",
+"claim": "Jesus says a lamp is set on a stand so those entering see the light, that the eye is the body's lamp making the whole body light when single and dark when evil, and warns them to see that the light in them is not darkness.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "sayings cluster",
+"criterion": "aphorisms with ὅταν/ἐπάν conditions and οὖν exhortation"
+},
+"setting": "Continuation to the crowds.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα οἱ εἰσπορευόμενοι τὸ ⸀φέγγος βλέπωσιν",
+"gloss": "so that those coming in may see the light",
+"class": "purpose",
+"who": "the one lighting the lamp"
+}
+],
+"links": [
+{
+"ref": "Luke.8.16",
+"type": "repetition",
+"note": "Οὐδεὶς … λύχνον ἅψας … ἵνα οἱ εἰσπορευόμενοι … βλέπωσιν",
+"to": [
+"Luke.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "λύχνος",
+"gloss": "lamp"
+},
+{
+"lemma": "ὀφθαλμός",
+"gloss": "eye"
+},
+{
+"lemma": "ἁπλοῦς",
+"gloss": "single, sound"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "Luke.11.37a",
+"ref": "Luke.11.37",
+"end": "Luke.11.41",
+"heb": "ἐρωτᾷ αὐτὸν ⸀Φαρισαῖος ὅπως ἀριστήσῃ παρ’ αὐτῷ … ἐθαύμασεν ὅτι οὐ πρῶτον ἐβαπτίσθη πρὸ τοῦ ἀρίστου … τὸ δὲ ἔσωθεν ὑμῶν γέμει ἁρπαγῆς καὶ πονηρίας. ἄφρονες, οὐχ ὁ ποιήσας τὸ ἔξωθεν καὶ τὸ ἔσωθεν ἐποίησεν",
+"gloss": "a Pharisee asks him to dine with him … he was amazed that he did not first wash before the meal … but your inside is full of plunder and wickedness. Fools, did not the one who made the outside make the inside also",
+"claim": "The narrator states that a Pharisee invited Jesus to dine and was surprised that he did not first wash; the Lord tells him that Pharisees clean the outside of cup and dish while their inside is full of plunder and wickedness, calls them fools since the maker of the outside also made the inside, and tells them to give the contents as alms and all will be clean for them.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisee host / Pharisees",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "Luke.11.39",
+"note": "inside full of plunder and wickedness; fools"
+}
+],
+"subject": [
+"law",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "controversy",
+"criterion": "narrated occasion followed by accusatory speech"
+},
+"setting": "A Pharisee's house at the midday meal.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ἐρωτᾷ αὐτὸν ⸀Φαρισαῖος ὅπως ἀριστήσῃ παρ’ αὐτῷ",
+"gloss": "a Pharisee asks him that he dine with him",
+"class": "content",
+"who": "the Pharisee"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "οὐ πρῶτον ἐβαπτίσθη πρὸ τοῦ ἀρίστου",
+"note": "The Pharisee expects washing to precede the meal."
+},
+"metaCandidate": "Second Temple hand-washing and vessel purity practices (stone vessels, miqva'ot archaeology)",
+"keyTerms": [
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "ἔσωθεν",
+"gloss": "inside"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "ἄφρων",
+"gloss": "fool"
+}
+]
+},
+{
+"id": "Luke.11.42a",
+"ref": "Luke.11.42",
+"end": "Luke.11.44",
+"heb": "οὐαὶ ὑμῖν τοῖς Φαρισαίοις, ὅτι ἀποδεκατοῦτε τὸ ἡδύοσμον καὶ τὸ πήγανον καὶ πᾶν λάχανον, καὶ παρέρχεσθε τὴν κρίσιν καὶ τὴν ἀγάπην τοῦ θεοῦ· ταῦτα ⸀δὲ ἔδει ποιῆσαι κἀκεῖνα μὴ ⸀παρεῖναι … ὅτι ἐστὲ ὡς τὰ μνημεῖα τὰ ἄδηλα",
+"gloss": "woe to you Pharisees, because you tithe the mint and the rue and every herb, and pass by justice and the love of God; but these it was necessary to do and not to neglect those … because you are like unmarked tombs",
+"claim": "Jesus pronounces woes on the Pharisees for tithing garden herbs while neglecting justice and the love of God (which they should do without leaving the others undone), for loving first seats and greetings, and for being like unmarked tombs walked over unawares.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "Luke.11.42",
+"note": "neglect justice and the love of God; love first seats; like unmarked tombs"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "woe series",
+"criterion": "repeated οὐαὶ ὑμῖν … ὅτι formula"
+},
+"setting": "At the Pharisee's table.",
+"priority": {
+"kind": "ranking",
+"heb": "ταῦτα ⸀δὲ ἔδει ποιῆσαι κἀκεῖνα μὴ ⸀παρεῖναι",
+"note": "Justice and the love of God are what must be done, without neglecting tithing; the text marks the former as the neglected obligation."
+},
+"metaCandidate": "Tithing of produce in Second Temple practice; tomb whitening and corpse impurity",
+"keyTerms": [
+{
+"lemma": "ἀποδεκατόω",
+"gloss": "tithe"
+},
+{
+"lemma": "κρίσις",
+"gloss": "justice"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "μνημεῖον",
+"gloss": "tomb"
+}
+]
+},
+{
+"id": "Luke.11.45a",
+"ref": "Luke.11.45",
+"end": "Luke.11.46",
+"heb": "Διδάσκαλε, ταῦτα λέγων καὶ ἡμᾶς ὑβρίζεις … Καὶ ὑμῖν τοῖς νομικοῖς οὐαί, ὅτι φορτίζετε τοὺς ἀνθρώπους φορτία δυσβάστακτα, καὶ αὐτοὶ ἑνὶ τῶν δακτύλων ὑμῶν οὐ προσψαύετε τοῖς φορτίοις",
+"gloss": "Teacher, saying these things you insult us also … Woe to you lawyers also, because you load people with burdens hard to carry, and you yourselves do not touch the burdens with one of your fingers",
+"claim": "A lawyer protests that Jesus insults them too; Jesus pronounces woe on the lawyers for loading people with heavy burdens they do not touch with a finger.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyers",
+"evaluations": [
+{
+"evaluator": "a lawyer",
+"of": "Jesus",
+"ref": "Luke.11.45",
+"note": "insults us"
+},
+{
+"evaluator": "Jesus",
+"of": "the lawyers",
+"ref": "Luke.11.46",
+"note": "burden others without lifting a finger"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "οὐαί … ὅτι formula in reply to protest"
+},
+"setting": "At the Pharisee's table.",
+"keyTerms": [
+{
+"lemma": "νομικός",
+"gloss": "lawyer"
+},
+{
+"lemma": "φορτίον",
+"gloss": "burden"
+},
+{
+"lemma": "δυσβάστακτος",
+"gloss": "hard to carry"
+}
+]
+},
+{
+"id": "Luke.11.47a",
+"ref": "Luke.11.47",
+"end": "Luke.11.48",
+"heb": "οὐαὶ ὑμῖν, ὅτι οἰκοδομεῖτε τὰ μνημεῖα τῶν προφητῶν οἱ δὲ πατέρες ὑμῶν ἀπέκτειναν αὐτούς. ἄρα ⸂μάρτυρές ἐστε⸃ καὶ συνευδοκεῖτε τοῖς ἔργοις τῶν πατέρων ὑμῶν",
+"gloss": "woe to you, because you build the tombs of the prophets, and your fathers killed them. So you are witnesses and approve the works of your fathers",
+"claim": "Jesus pronounces woe on the lawyers for building the prophets' tombs whom their fathers killed, declaring that they thereby witness to and approve their fathers' deeds.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyers",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the lawyers and their fathers",
+"ref": "Luke.11.48",
+"note": "approve the killing of the prophets"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "οὐαί … ὅτι with ἄρα inference"
+},
+"setting": "At the Pharisee's table.",
+"metaCandidate": "Monumental tombs in the Kidron Valley attributed to prophets and kings",
+"keyTerms": [
+{
+"lemma": "μνημεῖον",
+"gloss": "tomb"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "συνευδοκέω",
+"gloss": "approve"
+}
+]
+},
+{
+"id": "Luke.11.49a",
+"ref": "Luke.11.49",
+"end": "Luke.11.51",
+"heb": "διὰ τοῦτο καὶ ἡ σοφία τοῦ θεοῦ εἶπεν· Ἀποστελῶ εἰς αὐτοὺς προφήτας καὶ ἀποστόλους … ἵνα ἐκζητηθῇ τὸ αἷμα πάντων τῶν προφητῶν … ἀπὸ αἵματος Ἅβελ ⸀ἕως αἵματος Ζαχαρίου τοῦ ἀπολομένου μεταξὺ τοῦ θυσιαστηρίου καὶ τοῦ οἴκου",
+"gloss": "For this reason also the wisdom of God said, I will send to them prophets and apostles … so that the blood of all the prophets may be required … from the blood of Abel to the blood of Zechariah, who perished between the altar and the house",
+"claim": "Jesus states that the wisdom of God said it would send prophets and apostles whom they would kill and persecute, so that the blood of all the prophets shed since the foundation of the world, from Abel to Zechariah killed between the altar and the house, would be required of this generation, which he affirms.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyers",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "quoted divine saying with judgment",
+"criterion": "διὰ τοῦτο + εἶπεν introducing first-person future, ἵνα clause and λέγω ὑμῖν affirmation"
+},
+"setting": "At the Pharisee's table.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐκζητηθῇ τὸ αἷμα πάντων τῶν προφητῶν",
+"gloss": "so that the blood of all the prophets may be required",
+"class": "purpose",
+"who": "the wisdom of God (God's stated purpose)"
+}
+],
+"links": [
+{
+"ref": "Gen.4.10",
+"type": "callback",
+"note": "Abel's blood (דמי אחיך) named",
+"to": [
+"Gen.4.10a"
+]
+},
+{
+"ref": "2Chr.24.21",
+"type": "callback",
+"note": "Zechariah stoned in the court of the house of YHWH; Zechariah named with 'between the altar and the house'; identity of this Zechariah unverified",
+"to": [
+"2Chr.24.21a"
+]
+}
+],
+"ambiguity": "The source of the saying attributed to 'the wisdom of God' is not named; the quoted words are in God's (Wisdom's) first person.",
+"flag": {
+"reason": "Identification of Zechariah with 2 Chr 24 and the source of the 'wisdom of God' saying unverified."
+},
+"keyTerms": [
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "ἐκζητέω",
+"gloss": "require"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "καταβολή",
+"gloss": "foundation"
+}
+]
+},
+{
+"id": "Luke.11.52a",
+"ref": "Luke.11.52",
+"end": "Luke.11.52",
+"heb": "οὐαὶ ὑμῖν τοῖς νομικοῖς, ὅτι ἤρατε τὴν κλεῖδα τῆς γνώσεως· αὐτοὶ οὐκ εἰσήλθατε καὶ τοὺς εἰσερχομένους ἐκωλύσατε",
+"gloss": "woe to you lawyers, because you took away the key of knowledge; you yourselves did not enter and you hindered those entering",
+"claim": "Jesus pronounces woe on the lawyers for taking away the key of knowledge, neither entering themselves nor allowing those entering.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyers",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the lawyers",
+"ref": "Luke.11.52",
+"note": "took away the key of knowledge; hindered those entering"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "οὐαί … ὅτι formula"
+},
+"setting": "At the Pharisee's table.",
+"keyTerms": [
+{
+"lemma": "κλείς",
+"gloss": "key"
+},
+{
+"lemma": "γνῶσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "κωλύω",
+"gloss": "hinder"
+}
+]
+},
+{
+"id": "Luke.11.53a",
+"ref": "Luke.11.53",
+"end": "Luke.11.54",
+"heb": "ἤρξαντο οἱ γραμματεῖς καὶ οἱ Φαρισαῖοι δεινῶς ἐνέχειν καὶ ἀποστοματίζειν αὐτὸν περὶ πλειόνων, ἐνεδρεύοντες ⸀αὐτὸν θηρεῦσαί τι ἐκ τοῦ στόματος ⸀αὐτοῦ",
+"gloss": "the scribes and the Pharisees began to press him hard and to question him closely about more things, lying in wait for him to catch something from his mouth",
+"claim": "The narrator states that after he left, the scribes and Pharisees began to oppose Jesus fiercely and interrogate him on many matters, lying in wait to catch him in something he said.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "scribes and Pharisees",
+"ref": "Luke.11.54",
+"note": "lying in wait to catch him"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/imperfect narrative chain joined by καί/δέ with embedded direct speech"
+},
+"setting": "After leaving the Pharisee's house.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐνεδρεύοντες ⸀αὐτὸν θηρεῦσαί τι ἐκ τοῦ στόματος ⸀αὐτοῦ",
+"gloss": "lying in wait for him to catch something from his mouth",
+"class": "purpose",
+"who": "the scribes and Pharisees"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐνεδρεύω",
+"gloss": "lie in wait"
+},
+{
+"lemma": "θηρεύω",
+"gloss": "hunt, catch"
+},
+{
+"lemma": "ἀποστοματίζω",
+"gloss": "interrogate"
+}
+]
+},
+{
+"id": "Luke.12.1a",
+"ref": "Luke.12.1",
+"end": "Luke.12.3",
+"heb": "ἤρξατο λέγειν πρὸς τοὺς μαθητὰς αὐτοῦ πρῶτον· Προσέχετε ἑαυτοῖς ἀπὸ τῆς ζύμης, ⸂ἥτις ἐστὶν ὑπόκρισις, τῶν Φαρισαίων⸃. … οὐδὲν δὲ συγκεκαλυμμένον ἐστὶν ὃ οὐκ ἀποκαλυφθήσεται, καὶ κρυπτὸν ὃ οὐ γνωσθήσεται. … ἐν τῷ φωτὶ ἀκουσθήσεται",
+"gloss": "he began to say to his disciples first: Beware for yourselves of the leaven, which is hypocrisy, of the Pharisees … nothing is covered up that will not be uncovered, and hidden that will not be known … in the light will be heard",
+"claim": "The narrator states that Jesus, with a vast crowd gathered, warned his disciples first against the leaven of the Pharisees, which he identifies as hypocrisy. Jesus declares that nothing covered will remain unrevealed and that what was spoken in darkness will be heard in the light.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples, in the presence of the crowd",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Pharisees",
+"ref": "Luke.12.1",
+"note": "their leaven is identified as hypocrisy"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "narrative frame (ἤρξατο λέγειν) introducing an imperative warning followed by gnomic future passives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀνθ’ ὧν ὅσα ἐν τῇ σκοτίᾳ εἴπατε ἐν τῷ φωτὶ ἀκουσθήσεται",
+"gloss": "therefore whatever you said in the darkness will be heard in the light",
+"class": "causal",
+"who": "Jesus' inference"
+}
+],
+"links": [
+{
+"ref": "Luke.8.17",
+"type": "repetition",
+"note": "near-verbatim: κρυπτὸν ὃ οὐ φανερὸν γενήσεται … ὃ οὐ μὴ γνωσθῇ; shares κρυπτόν … γνωσθ-",
+"to": [
+"Luke.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑπόκρισις",
+"gloss": "hypocrisy"
+},
+{
+"lemma": "ζύμη",
+"gloss": "leaven"
+},
+{
+"lemma": "ἀποκαλύπτω",
+"gloss": "uncover, reveal"
+}
+]
+},
+{
+"id": "Luke.12.4a",
+"ref": "Luke.12.4",
+"end": "Luke.12.7",
+"heb": "Λέγω δὲ ὑμῖν τοῖς φίλοις μου, μὴ φοβηθῆτε ἀπὸ τῶν ἀποκτεινόντων τὸ σῶμα καὶ μετὰ ταῦτα μὴ ἐχόντων περισσότερόν τι ποιῆσαι. … φοβήθητε τὸν μετὰ τὸ ἀποκτεῖναι ⸂ἔχοντα ἐξουσίαν⸃ ἐμβαλεῖν εἰς τὴν γέενναν … καὶ ἓν ἐξ αὐτῶν οὐκ ἔστιν ἐπιλελησμένον ἐνώπιον τοῦ θεοῦ. … ἀλλὰ καὶ αἱ τρίχες τῆς κεφαλῆς ὑμῶν πᾶσαι ἠρίθμηνται· ⸀μὴ φοβεῖσθε· πολλῶν στρουθίων διαφέρετε.",
+"gloss": "I say to you, my friends, do not fear those who kill the body and after these things do not have anything more to do … fear the one who after killing has authority to cast into Gehenna … and not one of them is forgotten before God … but even the hairs of your head have all been numbered; do not fear; you are worth more than many sparrows",
+"claim": "Jesus tells his disciples, whom he calls his friends, not to fear those who can only kill the body but to fear the one who after killing has authority to cast into Gehenna. He states that not one sparrow is forgotten before God, that the hairs of their heads are all numbered, and that they are worth more than many sparrows.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples ('my friends')",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the disciples",
+"ref": "Luke.12.4",
+"note": "addressed as τοῖς φίλοις μου, 'my friends'"
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"priority": {
+"kind": "ranking",
+"heb": "πολλῶν στρουθίων διαφέρετε",
+"note": "the disciples are ranked above many sparrows in worth; also 12.4 περισσότερόν: killers of the body can do nothing more"
+},
+"ambiguity": "The one with authority to cast into Gehenna is not named; God is the nearest named figure (12.6).",
+"keyTerms": [
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "γέεννα",
+"gloss": "Gehenna"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "διαφέρω",
+"gloss": "differ, be worth more"
+}
+]
+},
+{
+"id": "Luke.12.8a",
+"ref": "Luke.12.8",
+"end": "Luke.12.10",
+"heb": "πᾶς ὃς ἂν ⸀ὁμολογήσῃ ἐν ἐμοὶ ἔμπροσθεν τῶν ἀνθρώπων, καὶ ὁ υἱὸς τοῦ ἀνθρώπου ὁμολογήσει ἐν αὐτῷ ἔμπροσθεν τῶν ἀγγέλων τοῦ θεοῦ· … ὁ δὲ ἀρνησάμενός με ἐνώπιον τῶν ἀνθρώπων ἀπαρνηθήσεται ἐνώπιον τῶν ἀγγέλων τοῦ θεοῦ. … τῷ δὲ εἰς τὸ ἅγιον πνεῦμα βλασφημήσαντι οὐκ ἀφεθήσεται.",
+"gloss": "everyone who confesses in me before men, the Son of Man also will confess in him before the angels of God; but the one who denied me before men will be denied before the angels of God … but to the one who blasphemed against the Holy Spirit it will not be forgiven",
+"claim": "Jesus declares that the Son of Man will acknowledge before the angels of God whoever acknowledges him before people, and that whoever denies him will be denied there. He states that a word against the Son of Man will be forgiven, but blasphemy against the Holy Spirit will not be forgiven.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "Λέγω δὲ ὑμῖν followed by casuistic πᾶς ὃς ἄν sentences with future apodoses"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"ambiguity": "Jesus speaks of 'the Son of Man' in the third person while the protasis says 'in me'; the text sets the two side by side without further comment.",
+"keyTerms": [
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess, acknowledge"
+},
+{
+"lemma": "ἀρνέομαι",
+"gloss": "deny"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+}
+]
+},
+{
+"id": "Luke.12.11a",
+"ref": "Luke.12.11",
+"end": "Luke.12.12",
+"heb": "ὅταν δὲ ⸀εἰσφέρωσιν ὑμᾶς ἐπὶ τὰς συναγωγὰς καὶ τὰς ἀρχὰς καὶ τὰς ἐξουσίας, μὴ ⸀μεριμνήσητε πῶς ⸂ἢ τί⸃ ἀπολογήσησθε ἢ τί εἴπητε· … τὸ γὰρ ἅγιον πνεῦμα διδάξει ὑμᾶς ἐν αὐτῇ τῇ ὥρᾳ ἃ δεῖ εἰπεῖν.",
+"gloss": "whenever they bring you before the synagogues and the rulers and the authorities, do not be anxious how or what you will answer or what you will say; for the Holy Spirit will teach you in that very hour what must be said",
+"claim": "Jesus tells his disciples that when they are brought before synagogues, rulers and authorities they should not be anxious about their defence, because the Holy Spirit will teach them in that hour what they must say.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "τὸ γὰρ ἅγιον πνεῦμα διδάξει ὑμᾶς ἐν αὐτῇ τῇ ὥρᾳ ἃ δεῖ εἰπεῖν.",
+"gloss": "for the Holy Spirit will teach you",
+"class": "causal",
+"who": "reason given by Jesus for not being anxious"
+}
+],
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "διδάσκω",
+"gloss": "teach"
+},
+{
+"lemma": "ἀπολογέομαι",
+"gloss": "make a defence"
+}
+]
+},
+{
+"id": "Luke.12.13a",
+"ref": "Luke.12.13",
+"end": "Luke.12.15",
+"heb": "Διδάσκαλε, εἰπὲ τῷ ἀδελφῷ μου μερίσασθαι μετ’ ἐμοῦ τὴν κληρονομίαν. … Ἄνθρωπε, τίς με κατέστησεν ⸀κριτὴν ἢ μεριστὴν ἐφ’ ὑμᾶς; … Ὁρᾶτε καὶ φυλάσσεσθε ἀπὸ ⸀πάσης πλεονεξίας, ὅτι οὐκ ἐν τῷ περισσεύειν τινὶ ἡ ζωὴ ⸀αὐτοῦ ἐστιν … ἐκ τῶν ὑπαρχόντων ⸀αὐτῷ.",
+"gloss": "Teacher, tell my brother to divide the inheritance with me … Man, who appointed me judge or divider over you? … Watch and guard yourselves from all greed, because not in someone's abundance is his life … from the things belonging to him",
+"claim": "The narrator states that a man from the crowd asked Jesus to tell his brother to divide the inheritance with him. Jesus refuses the role of judge or arbitrator and warns against all greed, stating that a person's life does not consist in the abundance of his possessions.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a man from the crowd, then the hearers (αὐτούς)",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "dialogue",
+"criterion": "request in direct speech answered by a rhetorical question and an imperative warning with ὅτι-clause"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἐν τῷ περισσεύειν τινὶ ἡ ζωὴ ⸀αὐτοῦ ἐστιν",
+"gloss": "because not in someone's abundance is his life",
+"class": "causal",
+"who": "reason given by Jesus for guarding against greed"
+}
+],
+"keyTerms": [
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "πλεονεξία",
+"gloss": "greed"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+}
+]
+},
+{
+"id": "Luke.12.16a",
+"ref": "Luke.12.16",
+"end": "Luke.12.21",
+"heb": "Ἀνθρώπου τινὸς πλουσίου εὐφόρησεν ἡ χώρα. … Ψυχή, ἔχεις πολλὰ ἀγαθὰ κείμενα εἰς ἔτη πολλά· ἀναπαύου, φάγε, πίε, εὐφραίνου. … εἶπεν δὲ αὐτῷ ὁ θεός· ⸀Ἄφρων, ταύτῃ τῇ νυκτὶ τὴν ψυχήν σου ⸀ἀπαιτοῦσιν ἀπὸ σοῦ· ἃ δὲ ἡτοίμασας, τίνι ἔσται; … οὕτως ὁ θησαυρίζων ⸀ἑαυτῷ καὶ μὴ εἰς θεὸν πλουτῶν.",
+"gloss": "of a certain rich man the land bore well … Soul, you have many good things laid up for many years; rest, eat, drink, be merry … but God said to him: Fool, this night they demand your soul from you; and what you prepared, whose will it be? … so is the one who stores up treasure for himself and is not rich toward God",
+"claim": "Jesus tells a parable of a rich man who planned bigger barns and ease for many years, to whom God says, 'Fool, this night your soul is demanded of you.' Jesus applies it: so is the one who stores up treasure for himself and is not rich toward God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers, after the inheritance request",
+"evaluations": [
+{
+"evaluator": "God (in Jesus' parable)",
+"of": "the rich man",
+"ref": "Luke.12.20",
+"note": "called Ἄφρων, 'fool'"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, introduced or marked as παραβολή or by τίς ἐξ ὑμῶν / ἄνθρωπός τις"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"ambiguity": "The subject of ἀπαιτοῦσιν ('they demand') in 12.20 is unnamed.",
+"keyTerms": [
+{
+"lemma": "ἄφρων",
+"gloss": "fool"
+},
+{
+"lemma": "θησαυρίζω",
+"gloss": "store up treasure"
+},
+{
+"lemma": "πλουτέω",
+"gloss": "be rich"
+},
+{
+"lemma": "ψυχή",
+"gloss": "soul, life"
+}
+]
+},
+{
+"id": "Luke.12.22a",
+"ref": "Luke.12.22",
+"end": "Luke.12.26",
+"heb": "Διὰ τοῦτο ⸂λέγω ὑμῖν⸃, μὴ μεριμνᾶτε τῇ ⸀ψυχῇ τί φάγητε, μηδὲ τῷ ⸀σώματι τί ἐνδύσησθε. … ψυχὴ πλεῖόν ἐστιν τῆς τροφῆς καὶ τὸ σῶμα τοῦ ἐνδύματος. … καὶ ὁ θεὸς τρέφει αὐτούς· πόσῳ μᾶλλον ὑμεῖς διαφέρετε τῶν πετεινῶν. … τίς δὲ ἐξ ὑμῶν μεριμνῶν δύναται ⸂ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι⸃ ⸀πῆχυν;",
+"gloss": "Because of this I say to you, do not be anxious for the soul what you will eat, nor for the body what you will put on … soul is more than food and the body than clothing … and God feeds them; how much more do you differ from the birds … and who of you by being anxious can add a cubit to his stature?",
+"claim": "Jesus tells his disciples not to be anxious about food and clothing, because life is more than food and the body more than clothing. He states that God feeds the ravens, which neither sow nor reap, and that the disciples are worth much more than the birds; anxiety cannot add a cubit to one's span.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"priority": {
+"kind": "ranking",
+"heb": "ψυχὴ πλεῖόν ἐστιν τῆς τροφῆς καὶ τὸ σῶμα τοῦ ἐνδύματος.",
+"note": "life is ranked above food and the body above clothing; 12.24 πόσῳ μᾶλλον ranks the disciples above the birds; 12.26 calls adding to one's span ἐλάχιστον, 'the least'"
+},
+"divergence": "12.25: some manuscripts differ in word order of ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι and in πῆχυν/πῆχυν ἕνα (marked in SBLGNT apparatus); unverified.",
+"flag": {
+"reason": "Divergence noted from memory of the apparatus; unverified. ἡλικία may mean stature or length of life."
+},
+"keyTerms": [
+{
+"lemma": "μεριμνάω",
+"gloss": "be anxious"
+},
+{
+"lemma": "τρέφω",
+"gloss": "feed"
+},
+{
+"lemma": "ψυχή",
+"gloss": "soul, life"
+},
+{
+"lemma": "ἡλικία",
+"gloss": "stature, span of life"
+}
+]
+},
+{
+"id": "Luke.12.27a",
+"ref": "Luke.12.27",
+"end": "Luke.12.28",
+"heb": "κατανοήσατε τὰ κρίνα πῶς αὐξάνει· οὐ κοπιᾷ οὐδὲ νήθει· λέγω δὲ ὑμῖν, οὐδὲ Σολομὼν ἐν πάσῃ τῇ δόξῃ αὐτοῦ περιεβάλετο ὡς ἓν τούτων. … ὁ θεὸς οὕτως ⸀ἀμφιέζει, πόσῳ μᾶλλον ὑμᾶς, ὀλιγόπιστοι.",
+"gloss": "consider the lilies how it grows: it neither toils nor spins; but I say to you, not even Solomon in all his glory was clothed as one of these … God thus clothes, how much more you, you of little faith",
+"claim": "Jesus states that not even Solomon in all his glory was clothed like one of the lilies, and that if God so clothes grass that is burnt tomorrow, he will much more clothe the disciples, whom he calls people of little faith.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the disciples",
+"ref": "Luke.12.28",
+"note": "called ὀλιγόπιστοι, 'of little faith'"
+},
+{
+"evaluator": "Jesus",
+"of": "Solomon",
+"ref": "Luke.12.27",
+"note": "his glory is acknowledged but ranked below a lily's clothing"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"priority": {
+"kind": "ranking",
+"heb": "οὐδὲ Σολομὼν ἐν πάσῃ τῇ δόξῃ αὐτοῦ περιεβάλετο ὡς ἓν τούτων.",
+"note": "a lily's clothing surpasses Solomon in all his glory; 12.28 πόσῳ μᾶλλον ranks the disciples above the grass"
+},
+"links": [
+{
+"ref": "1Kgs.10.23",
+"type": "callback",
+"note": "names Σολομών and his δόξα; the text explicitly invokes Solomon's glory, recorded in 1 Kings 10 (no verbatim wording shared)",
+"to": [
+"1Kgs.10.23a"
+]
+}
+],
+"flag": {
+"reason": "Link to 1Kgs.10.23 rests on the named figure only, not on shared wording; retained as an explicit callback by name, unverified."
+},
+"keyTerms": [
+{
+"lemma": "κρίνον",
+"gloss": "lily"
+},
+{
+"lemma": "ἀμφιέζω",
+"gloss": "clothe"
+},
+{
+"lemma": "ὀλιγόπιστος",
+"gloss": "of little faith"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Luke.12.27a -> 1Kgs.10.23: δόξα",
+"link_words_not_in_target: Luke.12.27a -> 1Kgs.10.23: Σολομών"
+]
+},
+{
+"id": "Luke.12.29a",
+"ref": "Luke.12.29",
+"end": "Luke.12.32",
+"heb": "καὶ ὑμεῖς μὴ ζητεῖτε τί φάγητε ⸀καὶ τί πίητε … ταῦτα γὰρ πάντα τὰ ἔθνη τοῦ κόσμου ⸀ἐπιζητοῦσιν, ὑμῶν δὲ ὁ πατὴρ οἶδεν ὅτι χρῄζετε τούτων. … πλὴν ζητεῖτε τὴν βασιλείαν ⸀αὐτοῦ, καὶ ⸀ταῦτα προστεθήσεται ὑμῖν. … Μὴ φοβοῦ, τὸ μικρὸν ποίμνιον, ὅτι εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν.",
+"gloss": "and you, do not seek what you will eat and what you will drink … for all these things the nations of the world seek after, but your Father knows that you need these things … but seek his kingdom, and these things will be added to you … Do not fear, little flock, because your Father was pleased to give you the kingdom",
+"claim": "Jesus tells his disciples not to seek food and drink as the nations of the world do, because their Father knows they need these things; they are to seek his kingdom and these things will be added. He tells the 'little flock' not to fear, because the Father has been pleased to give them the kingdom.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples ('little flock')",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν.",
+"gloss": "because your Father was pleased to give you the kingdom",
+"class": "causal",
+"who": "the Father's good pleasure, as Jesus states it"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πλὴν ζητεῖτε τὴν βασιλείαν ⸀αὐτοῦ",
+"note": "πλήν sets seeking his kingdom over seeking food and drink"
+},
+"divergence": "12.31: SBLGNT αὐτοῦ; other manuscripts read τοῦ θεοῦ; unverified.",
+"flag": {
+"reason": "Variant reading noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "be pleased"
+},
+{
+"lemma": "ποίμνιον",
+"gloss": "flock"
+},
+{
+"lemma": "πατήρ",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Luke.12.33a",
+"ref": "Luke.12.33",
+"end": "Luke.12.34",
+"heb": "πωλήσατε τὰ ὑπάρχοντα ὑμῶν καὶ δότε ἐλεημοσύνην· ποιήσατε ἑαυτοῖς βαλλάντια μὴ παλαιούμενα, θησαυρὸν ἀνέκλειπτον ἐν τοῖς οὐρανοῖς, ὅπου κλέπτης οὐκ ἐγγίζει οὐδὲ σὴς διαφθείρει· … ὅπου γάρ ἐστιν ὁ θησαυρὸς ὑμῶν, ἐκεῖ καὶ ἡ καρδία ὑμῶν ἔσται.",
+"gloss": "sell your possessions and give alms; make for yourselves purses that do not grow old, an unfailing treasure in the heavens, where a thief does not come near nor moth destroys; for where your treasure is, there also your heart will be",
+"claim": "Jesus tells his disciples to sell their possessions, give alms, and make an unfailing treasure in the heavens, stating that where their treasure is, there their heart will be.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"keyTerms": [
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "θησαυρός",
+"gloss": "treasure"
+},
+{
+"lemma": "καρδία",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Luke.12.35a",
+"ref": "Luke.12.35",
+"end": "Luke.12.38",
+"heb": "Ἔστωσαν ὑμῶν αἱ ὀσφύες περιεζωσμέναι καὶ οἱ λύχνοι καιόμενοι, … ἵνα ἐλθόντος καὶ κρούσαντος εὐθέως ἀνοίξωσιν αὐτῷ. … μακάριοι οἱ δοῦλοι ἐκεῖνοι, οὓς ἐλθὼν ὁ κύριος εὑρήσει γρηγοροῦντας· ἀμὴν λέγω ὑμῖν ὅτι περιζώσεται καὶ ἀνακλινεῖ αὐτοὺς καὶ παρελθὼν διακονήσει αὐτοῖς.",
+"gloss": "let your loins be girded and the lamps burning … so that when he comes and knocks they may at once open to him … blessed are those slaves whom the master on coming will find watching; amen I say to you that he will gird himself and have them recline and coming by will serve them",
+"claim": "Jesus tells his disciples to be dressed and with lamps burning like servants awaiting their master's return from a wedding. He pronounces blessed the servants found watching, declaring that the master will gird himself, seat them and serve them, even if he comes in the second or third watch.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "watchful servants",
+"ref": "Luke.12.37",
+"note": "pronounced μακάριοι, 'blessed'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "imperatives followed by a simile and a beatitude (μακάριοι) with ἀμὴν λέγω ὑμῖν"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐλθόντος καὶ κρούσαντος εὐθέως ἀνοίξωσιν αὐτῷ.",
+"gloss": "so that when he comes and knocks they may at once open to him",
+"class": "purpose",
+"who": "the waiting servants'"
+}
+],
+"keyTerms": [
+{
+"lemma": "γρηγορέω",
+"gloss": "keep watch"
+},
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+},
+{
+"lemma": "διακονέω",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Luke.12.39a",
+"ref": "Luke.12.39",
+"end": "Luke.12.40",
+"heb": "Τοῦτο δὲ γινώσκετε ὅτι εἰ ᾔδει ὁ οἰκοδεσπότης ποίᾳ ὥρᾳ ὁ κλέπτης ἔρχεται, ⸂οὐκ ἂν⸃ ἀφῆκεν ⸀διορυχθῆναι τὸν οἶκον αὐτοῦ. … καὶ ⸀ὑμεῖς γίνεσθε ἕτοιμοι, ὅτι ᾗ ὥρᾳ οὐ δοκεῖτε ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται.",
+"gloss": "and know this, that if the master of the house had known at what hour the thief comes, he would not have let his house be broken into; you also be ready, because at an hour you do not think the Son of Man comes",
+"claim": "Jesus tells his disciples to be ready, comparing the Son of Man's coming to a thief's unknown hour, and states that the Son of Man comes at an hour they do not expect.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "direct speech of Jesus with second-person address and imperatives"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"divergence": "12.39: many manuscripts add ἐγρηγόρησεν ἂν καί ('he would have watched and') before οὐκ ἂν ἀφῆκεν; SBLGNT omits; unverified.",
+"flag": {
+"reason": "Variant reading noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἕτοιμος",
+"gloss": "ready"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "Son of Man"
+}
+]
+},
+{
+"id": "Luke.12.41a",
+"ref": "Luke.12.41",
+"end": "Luke.12.44",
+"heb": "Κύριε, πρὸς ἡμᾶς τὴν παραβολὴν ταύτην λέγεις ἢ καὶ πρὸς πάντας; … Τίς ἄρα ἐστὶν ὁ πιστὸς οἰκονόμος, ⸀ὁ φρόνιμος, ὃν καταστήσει ὁ κύριος ἐπὶ τῆς θεραπείας αὐτοῦ τοῦ διδόναι ἐν καιρῷ ⸀τὸ σιτομέτριον; … μακάριος ὁ δοῦλος ἐκεῖνος, ὃν ἐλθὼν ὁ κύριος αὐτοῦ εὑρήσει ποιοῦντα οὕτως· … ἀληθῶς λέγω ὑμῖν ὅτι ἐπὶ πᾶσιν τοῖς ὑπάρχουσιν αὐτοῦ καταστήσει αὐτόν.",
+"gloss": "Lord, are you saying this parable to us or also to all? … Who then is the faithful steward, the prudent one, whom the master will set over his household servants to give at the right time the grain ration? … blessed is that slave whom his master on coming will find doing so; truly I say to you that he will set him over all his possessions",
+"claim": "The narrator states that Peter asked whether the parable was for the disciples or for all. The narrator calls Jesus 'the Lord' as he answers with a question about the faithful and prudent steward, whom Jesus pronounces blessed and says the master will set over all his possessions.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Peter and the disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the faithful steward",
+"ref": "Luke.12.42",
+"note": "called πιστὸς … φρόνιμος and μακάριος"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question by Peter answered with a rhetorical question and beatitude (parabolic)"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ διδόναι ἐν καιρῷ ⸀τὸ σιτομέτριον;",
+"gloss": "to give at the right time the grain ration",
+"class": "purpose",
+"who": "the master's, in setting the steward over the household"
+}
+],
+"ambiguity": "Jesus does not answer directly whether the parable is for the disciples or for all.",
+"keyTerms": [
+{
+"lemma": "οἰκονόμος",
+"gloss": "steward"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "φρόνιμος",
+"gloss": "prudent"
+},
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+}
+]
+},
+{
+"id": "Luke.12.45a",
+"ref": "Luke.12.45",
+"end": "Luke.12.46",
+"heb": "ἐὰν δὲ εἴπῃ ὁ δοῦλος ἐκεῖνος ἐν τῇ καρδίᾳ αὐτοῦ· Χρονίζει ὁ κύριός μου ἔρχεσθαι, καὶ ἄρξηται τύπτειν τοὺς παῖδας καὶ τὰς παιδίσκας, ἐσθίειν τε καὶ πίνειν καὶ μεθύσκεσθαι, … ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει, καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.",
+"gloss": "but if that slave says in his heart: My master delays to come, and begins to beat the menservants and maidservants, and to eat and drink and get drunk, the master of that slave will come on a day he does not expect … and will cut him in two and put his portion with the unfaithful",
+"claim": "Jesus states that a servant who reasons that his master delays, and begins to beat the other servants and to get drunk, will be surprised by his master's coming and will be cut in two and assigned a place with the unfaithful.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Peter and the disciples",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the wicked servant",
+"ref": "Luke.12.46",
+"note": "his portion is placed with the ἄπιστοι, 'unfaithful'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "conditional ἐάν clause with future apodoses within the steward parable"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"keyTerms": [
+{
+"lemma": "χρονίζω",
+"gloss": "delay"
+},
+{
+"lemma": "διχοτομέω",
+"gloss": "cut in two"
+},
+{
+"lemma": "ἄπιστος",
+"gloss": "unfaithful"
+}
+]
+},
+{
+"id": "Luke.12.47a",
+"ref": "Luke.12.47",
+"end": "Luke.12.48",
+"heb": "ἐκεῖνος δὲ ὁ δοῦλος ὁ γνοὺς τὸ θέλημα τοῦ κυρίου ⸀αὐτοῦ καὶ μὴ ἑτοιμάσας ⸀ἢ ποιήσας πρὸς τὸ θέλημα αὐτοῦ δαρήσεται πολλάς· … ὁ δὲ μὴ γνοὺς ποιήσας δὲ ἄξια πληγῶν δαρήσεται ὀλίγας. παντὶ δὲ ᾧ ἐδόθη πολύ, πολὺ ζητηθήσεται παρ’ αὐτοῦ, καὶ ᾧ παρέθεντο πολύ, περισσότερον αἰτήσουσιν αὐτόν.",
+"gloss": "that slave who knew the will of his master and did not prepare or do according to his will will be beaten with many blows; but the one who did not know, yet did things worthy of blows, will be beaten with few. To everyone to whom much was given, much will be sought from him, and to whom they entrusted much, they will ask the more of him",
+"claim": "Jesus states that the servant who knew his master's will and did not do it will receive many blows, while the one who did not know will receive few; much will be required from those to whom much was given.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Peter and the disciples",
+"subject": [
+"humanity",
+"law",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "contrasting casuistic statements followed by a gnomic maxim (παντὶ δὲ ᾧ)"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"priority": {
+"kind": "ranking",
+"heb": "παντὶ δὲ ᾧ ἐδόθη πολύ, πολὺ ζητηθήσεται παρ’ αὐτοῦ, καὶ ᾧ παρέθεντο πολύ, περισσότερον αἰτήσουσιν αὐτόν.",
+"note": "degree of requirement is graded by what was given or entrusted: πολύ … πολύ … περισσότερον; blows graded πολλάς / ὀλίγας by knowledge [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"keyTerms": [
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "δέρω",
+"gloss": "beat"
+},
+{
+"lemma": "ζητέω",
+"gloss": "seek, require"
+}
+]
+},
+{
+"id": "Luke.12.49a",
+"ref": "Luke.12.49",
+"end": "Luke.12.50",
+"heb": "Πῦρ ἦλθον βαλεῖν ⸀ἐπὶ τὴν γῆν, καὶ τί θέλω εἰ ἤδη ἀνήφθη; … βάπτισμα δὲ ἔχω βαπτισθῆναι, καὶ πῶς συνέχομαι ἕως ⸀ὅτου τελεσθῇ.",
+"gloss": "Fire I came to cast upon the earth, and what do I wish if already it were kindled? And a baptism I have to be baptized with, and how I am constrained until it is completed",
+"claim": "Jesus states that he came to cast fire upon the earth and wishes it were already kindled, and that he has a baptism to undergo and is distressed until it is accomplished.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "first-person statement of mission (ἦλθον + infinitive) with exclamatory questions"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "Πῦρ ἦλθον βαλεῖν ⸀ἐπὶ τὴν γῆν,",
+"gloss": "fire I came to cast upon the earth",
+"class": "purpose",
+"who": "Jesus' own stated purpose in coming"
+}
+],
+"ambiguity": "The text does not explain what the 'fire' or the 'baptism' refers to.",
+"keyTerms": [
+{
+"lemma": "πῦρ",
+"gloss": "fire"
+},
+{
+"lemma": "βάπτισμα",
+"gloss": "baptism"
+},
+{
+"lemma": "συνέχω",
+"gloss": "constrain, distress"
+},
+{
+"lemma": "τελέω",
+"gloss": "complete"
+}
+]
+},
+{
+"id": "Luke.12.51a",
+"ref": "Luke.12.51",
+"end": "Luke.12.53",
+"heb": "δοκεῖτε ὅτι εἰρήνην παρεγενόμην δοῦναι ἐν τῇ γῇ; οὐχί, λέγω ὑμῖν, ἀλλ’ ἢ διαμερισμόν. … ἔσονται γὰρ ἀπὸ τοῦ νῦν πέντε ἐν ⸂ἑνὶ οἴκῳ⸃ διαμεμερισμένοι, τρεῖς ἐπὶ δυσὶν καὶ δύο ἐπὶ τρισίν, … πατὴρ ἐπὶ υἱῷ καὶ υἱὸς ἐπὶ πατρί, μήτηρ ⸀ἐπὶ ⸀θυγατέρα καὶ θυγάτηρ ἐπὶ ⸂τὴν μητέρα⸃, πενθερὰ ἐπὶ τὴν νύμφην αὐτῆς καὶ νύμφη ἐπὶ τὴν ⸀πενθεράν.",
+"gloss": "Do you think that I came to give peace on the earth? No, I tell you, but rather division … for from now on five in one house will be divided, three against two and two against three … father against son and son against father, mother against daughter and daughter against the mother, mother-in-law against her daughter-in-law and daughter-in-law against the mother-in-law",
+"claim": "Jesus states that he did not come to give peace on earth but division, and that from now on households will be divided, father against son, mother against daughter, mother-in-law against daughter-in-law.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "his disciples",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "rhetorical question with οὐχί, λέγω ὑμῖν, and a list of paired family divisions"
+},
+"setting": "Luke 12: Jesus speaks first to his disciples while a crowd of tens of thousands has gathered, so that they trample one another (12.1).",
+"links": [
+{
+"ref": "Mic.7.6",
+"type": "callback",
+"note": "near-verbatim family pairs: Hebrew בַּת קָמָה בְאִמָּהּ כַּלָּה בַּחֲמֹתָהּ; Greek OT θυγάτηρ … ἐπὶ τὴν μητέρα … νύμφη ἐπὶ τὴν πενθερὰν αὐτῆς; Luke shares the pairs and ἐπί with the Greek OT more than the Hebrew; no citation formula; unverified",
+"to": [
+"Mic.7.1a"
+]
+}
+],
+"flag": {
+"reason": "Mic.7.6 link is an unmarked verbal echo; wording comparison unverified."
+},
+"keyTerms": [
+{
+"lemma": "διαμερισμός",
+"gloss": "division"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "πενθερά",
+"gloss": "mother-in-law"
+},
+{
+"lemma": "νύμφη",
+"gloss": "daughter-in-law"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.12.51a -> Mic.7.6: θυγάτηρ",
+"link_words_not_in_target: Luke.12.51a -> Mic.7.6: ἐπὶ τὴν μητέρα",
+"link_words_not_in_target: Luke.12.51a -> Mic.7.6: νύμφη ἐπὶ τὴν πενθερὰν αὐτῆς",
+"link_words_not_in_target: Luke.12.51a -> Mic.7.6: ἐπί"
+]
+},
+{
+"id": "Luke.12.54a",
+"ref": "Luke.12.54",
+"end": "Luke.12.56",
+"heb": "Ἔλεγεν δὲ καὶ τοῖς ὄχλοις· Ὅταν ⸀ἴδητε νεφέλην ἀνατέλλουσαν ⸀ἐπὶ δυσμῶν, εὐθέως λέγετε ⸀ὅτι Ὄμβρος ἔρχεται, καὶ γίνεται οὕτως· … ὑποκριταί, τὸ πρόσωπον τῆς γῆς καὶ τοῦ οὐρανοῦ οἴδατε δοκιμάζειν, τὸν ⸂δὲ καιρὸν⸃ τοῦτον πῶς ⸂οὐκ οἴδατε δοκιμάζειν⸃;",
+"gloss": "And he was saying also to the crowds: Whenever you see a cloud rising in the west, at once you say: A rainstorm is coming, and it happens so … hypocrites, the face of the earth and of the sky you know how to test, but this time how do you not know how to test?",
+"claim": "The narrator states that Jesus turned to the crowds. Jesus calls them hypocrites because they can read the signs of weather from cloud and south wind but cannot interpret the present time.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the crowds",
+"ref": "Luke.12.56",
+"note": "called ὑποκριταί, 'hypocrites'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "change of addressee (καὶ τοῖς ὄχλοις); observation followed by vocative rebuke and rhetorical question"
+},
+"setting": "Luke 12: Jesus turns from the disciples to address the crowds.",
+"keyTerms": [
+{
+"lemma": "καιρός",
+"gloss": "time, season"
+},
+{
+"lemma": "δοκιμάζω",
+"gloss": "test, interpret"
+},
+{
+"lemma": "ὑποκριτής",
+"gloss": "hypocrite"
+}
+]
+},
+{
+"id": "Luke.12.57a",
+"ref": "Luke.12.57",
+"end": "Luke.12.59",
+"heb": "Τί δὲ καὶ ἀφ’ ἑαυτῶν οὐ κρίνετε τὸ δίκαιον; … ὡς γὰρ ὑπάγεις μετὰ τοῦ ἀντιδίκου σου ἐπ’ ἄρχοντα, ἐν τῇ ὁδῷ δὸς ἐργασίαν ἀπηλλάχθαι ἀπ’ αὐτοῦ, μήποτε κατασύρῃ σε πρὸς τὸν κριτήν, καὶ ὁ κριτής σε ⸀παραδώσει τῷ πράκτορι, καὶ ὁ πράκτωρ σε ⸀βαλεῖ εἰς φυλακήν. … λέγω σοι, οὐ μὴ ἐξέλθῃς ἐκεῖθεν ἕως ⸂καὶ τὸ⸃ ἔσχατον λεπτὸν ἀποδῷς.",
+"gloss": "And why do you not even of yourselves judge what is right? For as you go with your adversary to a ruler, on the way give effort to be released from him, lest he drag you to the judge, and the judge will hand you over to the officer, and the officer will throw you into prison … I tell you, you will not come out from there until you pay even the last lepton",
+"claim": "Jesus asks the crowds why they do not judge for themselves what is right, and advises settling with an adversary on the way to the magistrate, warning that otherwise one will be handed over and imprisoned until the last coin is paid.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "discourse",
+"criterion": "rhetorical question followed by a conditional scenario in second person singular"
+},
+"setting": "Luke 12: Jesus continues addressing the crowds.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μήποτε κατασύρῃ σε πρὸς τὸν κριτήν,",
+"gloss": "lest he drag you to the judge",
+"class": "negative_purpose",
+"who": "the hearer's, in settling"
+}
+],
+"metaCandidate": "Roman provincial legal procedure (πράκτωρ, debt imprisonment)",
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "right, just"
+},
+{
+"lemma": "ἀντίδικος",
+"gloss": "adversary"
+},
+{
+"lemma": "κριτής",
+"gloss": "judge"
+},
+{
+"lemma": "λεπτόν",
+"gloss": "lepton (small coin)"
+}
+]
+},
+{
+"id": "Luke.13.1a",
+"ref": "Luke.13.1",
+"end": "Luke.13.3",
+"heb": "Παρῆσαν δέ τινες ἐν αὐτῷ τῷ καιρῷ ἀπαγγέλλοντες αὐτῷ περὶ τῶν Γαλιλαίων ὧν τὸ αἷμα Πιλᾶτος ἔμιξεν μετὰ τῶν θυσιῶν αὐτῶν. … Δοκεῖτε ὅτι οἱ Γαλιλαῖοι οὗτοι ἁμαρτωλοὶ παρὰ πάντας τοὺς Γαλιλαίους ἐγένοντο, ὅτι ⸀ταῦτα πεπόνθασιν; … οὐχί, λέγω ὑμῖν, ἀλλ’ ἐὰν μὴ μετανοῆτε πάντες ⸀ὁμοίως ἀπολεῖσθε.",
+"gloss": "Some were present at that very time reporting to him about the Galileans whose blood Pilate mixed with their sacrifices … Do you think that these Galileans were sinners beyond all the Galileans because they have suffered these things? No, I tell you, but unless you repent you will all likewise perish",
+"claim": "The narrator states that some people told Jesus of Galileans whose blood Pilate had mixed with their sacrifices. Jesus denies that these Galileans were worse sinners than other Galileans because of their suffering, and declares that unless his hearers repent they will all likewise perish.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "those reporting the event",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "narrative report (Παρῆσαν … ἀπαγγέλλοντες) answered by rhetorical question and οὐχί, λέγω ὑμῖν"
+},
+"setting": "Luke 13: at the same time as the preceding discourse (ἐν αὐτῷ τῷ καιρῷ).",
+"priority": {
+"kind": "ranking",
+"heb": "ἁμαρτωλοὶ παρὰ πάντας τοὺς Γαλιλαίους",
+"note": "the comparison 'sinners beyond all the Galileans' is raised and denied"
+},
+"metaCandidate": "Pontius Pilate as prefect of Judaea (Pilate inscription from Caesarea; Josephus, Antiquities 18 on Pilate's violence)",
+"keyTerms": [
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "perish"
+}
+]
+},
+{
+"id": "Luke.13.4a",
+"ref": "Luke.13.4",
+"end": "Luke.13.5",
+"heb": "ἢ ἐκεῖνοι οἱ ⸀δεκαοκτὼ ἐφ’ οὓς ἔπεσεν ὁ πύργος ἐν τῷ Σιλωὰμ καὶ ἀπέκτεινεν αὐτούς, δοκεῖτε ὅτι ⸀αὐτοὶ ὀφειλέται ἐγένοντο παρὰ πάντας ⸀τοὺς ἀνθρώπους τοὺς ⸀κατοικοῦντας Ἰερουσαλήμ; … οὐχί, λέγω ὑμῖν, ἀλλ’ ἐὰν μὴ ⸀μετανοῆτε πάντες ⸀ὡσαύτως ἀπολεῖσθε.",
+"gloss": "Or those eighteen on whom the tower in Siloam fell and killed them, do you think that they were debtors beyond all the people dwelling in Jerusalem? No, I tell you, but unless you repent you will all likewise perish",
+"claim": "Jesus refers to eighteen people killed when the tower in Siloam fell, denies that they were greater debtors than all others living in Jerusalem, and repeats that unless his hearers repent they will all perish likewise.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "those reporting the event",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "rhetorical question paralleling 13.2-3 with repeated refrain"
+},
+"setting": "Luke 13: continuation of Jesus' reply.",
+"priority": {
+"kind": "ranking",
+"heb": "ὀφειλέται ἐγένοντο παρὰ πάντας ⸀τοὺς ἀνθρώπους τοὺς ⸀κατοικοῦντας Ἰερουσαλήμ;",
+"note": "the comparison 'debtors beyond all the people dwelling in Jerusalem' is raised and denied"
+},
+"links": [
+{
+"ref": "Luke.13.3",
+"type": "repetition",
+"note": "verbatim refrain: οὐχί, λέγω ὑμῖν, ἀλλ’ ἐὰν μὴ μετανοῆτε πάντες … ἀπολεῖσθε",
+"to": [
+"Luke.13.1a"
+]
+}
+],
+"metaCandidate": "Siloam area of Jerusalem (Siloam pool excavations; Siloam inscription); no external record of the tower collapse known",
+"keyTerms": [
+{
+"lemma": "πύργος",
+"gloss": "tower"
+},
+{
+"lemma": "ὀφειλέτης",
+"gloss": "debtor"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+}
+]
+},
+{
+"id": "Luke.13.6a",
+"ref": "Luke.13.6",
+"end": "Luke.13.9",
+"heb": "Συκῆν εἶχέν τις ⸂πεφυτευμένην ἐν τῷ ἀμπελῶνι αὐτοῦ⸃, καὶ ἦλθεν ζητῶν καρπὸν ἐν αὐτῇ καὶ οὐχ εὗρεν. … Ἰδοὺ τρία ἔτη ⸂ἀφ’ οὗ⸃ ἔρχομαι ζητῶν καρπὸν ἐν τῇ συκῇ ταύτῃ καὶ οὐχ εὑρίσκω· ⸀ἔκκοψον αὐτήν· ἱνατί καὶ τὴν γῆν καταργεῖ; … Κύριε, ἄφες αὐτὴν καὶ τοῦτο τὸ ἔτος, ἕως ὅτου σκάψω περὶ αὐτὴν καὶ βάλω κόπρια· … κἂν μὲν ποιήσῃ καρπὸν ⸂εἰς τὸ μέλλον— εἰ δὲ μήγε,⸃ ἐκκόψεις αὐτήν.",
+"gloss": "Someone had a fig tree planted in his vineyard, and he came seeking fruit on it and did not find … Behold, three years from which I come seeking fruit on this fig tree and do not find; cut it down; why should it even use up the ground? … Lord, leave it also this year, until I dig around it and put manure; and if it bears fruit in the future — but if not, you will cut it down",
+"claim": "Jesus tells a parable of a fig tree that bore no fruit for three years; the owner orders it cut down, but the vinedresser asks for one more year of digging and manuring before cutting it down if it remains fruitless.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, introduced as παραβολή or by ὁμοία ἐστίν"
+},
+"setting": "Luke 13: following the call to repentance.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἱνατί καὶ τὴν γῆν καταργεῖ;",
+"gloss": "why should it even use up the ground?",
+"class": "causal",
+"who": "the owner's reason for cutting it down"
+}
+],
+"ambiguity": "The parable is not interpreted in the text.",
+"keyTerms": [
+{
+"lemma": "συκῆ",
+"gloss": "fig tree"
+},
+{
+"lemma": "καρπός",
+"gloss": "fruit"
+},
+{
+"lemma": "ἐκκόπτω",
+"gloss": "cut down"
+}
+]
+},
+{
+"id": "Luke.13.10a",
+"ref": "Luke.13.10",
+"end": "Luke.13.13",
+"heb": "Ἦν δὲ διδάσκων ἐν μιᾷ τῶν συναγωγῶν ἐν τοῖς σάββασιν. … καὶ ἰδοὺ ⸀γυνὴ πνεῦμα ἔχουσα ἀσθενείας ἔτη ⸀δεκαοκτώ, καὶ ἦν συγκύπτουσα καὶ μὴ δυναμένη ἀνακύψαι εἰς τὸ παντελές. … Γύναι, ἀπολέλυσαι τῆς ἀσθενείας σου, … καὶ παραχρῆμα ἀνωρθώθη, καὶ ἐδόξαζεν τὸν θεόν.",
+"gloss": "He was teaching in one of the synagogues on the sabbaths … and behold a woman having a spirit of weakness eighteen years, and she was bent over and not able to straighten up completely … Woman, you are released from your weakness … and immediately she was made straight, and she was glorifying God",
+"claim": "The narrator states that while Jesus was teaching in a synagogue on the sabbath, a woman who had had a spirit of infirmity for eighteen years and was bent over was released by Jesus' word and laying on of hands, was immediately straightened, and glorified God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist/imperfect narrative chain with καί/δέ"
+},
+"setting": "A synagogue on a sabbath during Jesus' journey (Luke 13).",
+"keyTerms": [
+{
+"lemma": "ἀσθένεια",
+"gloss": "weakness"
+},
+{
+"lemma": "ἀπολύω",
+"gloss": "release"
+},
+{
+"lemma": "ἀνορθόω",
+"gloss": "straighten"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "Luke.13.14a",
+"ref": "Luke.13.14",
+"end": "Luke.13.17",
+"heb": "ἀποκριθεὶς δὲ ὁ ἀρχισυνάγωγος, ἀγανακτῶν ὅτι τῷ σαββάτῳ ἐθεράπευσεν ὁ Ἰησοῦς, ἔλεγεν τῷ ὄχλῳ ⸀ὅτι Ἓξ ἡμέραι εἰσὶν ἐν αἷς δεῖ ἐργάζεσθαι· ἐν ⸀αὐταῖς οὖν ἐρχόμενοι θεραπεύεσθε καὶ μὴ τῇ ἡμέρᾳ τοῦ σαββάτου. … Ὑποκριταί, ἕκαστος ὑμῶν τῷ σαββάτῳ οὐ λύει τὸν βοῦν αὐτοῦ ἢ τὸν ὄνον ἀπὸ τῆς φάτνης καὶ ⸀ἀπαγαγὼν ποτίζει; … ταύτην δὲ θυγατέρα Ἀβραὰμ οὖσαν, ἣν ἔδησεν ὁ Σατανᾶς ἰδοὺ δέκα καὶ ὀκτὼ ἔτη, οὐκ ἔδει λυθῆναι ἀπὸ τοῦ δεσμοῦ τούτου τῇ ἡμέρᾳ τοῦ σαββάτου; … κατῃσχύνοντο πάντες οἱ ἀντικείμενοι αὐτῷ, καὶ πᾶς ὁ ὄχλος ἔχαιρεν ἐπὶ πᾶσιν τοῖς ἐνδόξοις τοῖς γινομένοις ὑπ’ αὐτοῦ.",
+"gloss": "the synagogue ruler, answering, being indignant that Jesus healed on the sabbath, was saying to the crowd: Six days there are in which one must work; on them therefore coming be healed and not on the day of the sabbath … Hypocrites, does not each of you on the sabbath untie his ox or donkey from the manger and leading it away give it drink? … and this one, being a daughter of Abraham, whom Satan bound, behold, eighteen years, was it not necessary that she be loosed from this bond on the day of the sabbath? … all those opposing him were put to shame, and all the crowd rejoiced at all the glorious things being done by him",
+"claim": "The narrator states that the synagogue ruler, indignant, told the crowd to come for healing on the six working days and not on the sabbath. Jesus calls his opponents hypocrites, argues from untying animals on the sabbath that this daughter of Abraham, bound by Satan eighteen years, had to be loosed on the sabbath; his opponents were shamed and the crowd rejoiced.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the synagogue ruler and those opposing him",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the synagogue ruler and opponents",
+"ref": "Luke.13.15",
+"note": "called Ὑποκριταί"
+},
+{
+"evaluator": "Jesus",
+"of": "the healed woman",
+"ref": "Luke.13.16",
+"note": "called θυγατέρα Ἀβραάμ, 'daughter of Abraham'"
+},
+{
+"evaluator": "narrator",
+"of": "Jesus' opponents",
+"ref": "Luke.13.17",
+"note": "they were put to shame (κατῃσχύνοντο)"
+},
+{
+"evaluator": "narrator",
+"of": "the synagogue ruler",
+"ref": "Luke.13.14",
+"note": "indignant (ἀγανακτῶν)"
+}
+],
+"subject": [
+"law",
+"humanity",
+"reality"
+],
+"form": {
+"label": "controversy dialogue",
+"criterion": "objection in direct speech, rebuttal by rhetorical questions, narrator's closing report of reactions"
+},
+"setting": "The same synagogue on the sabbath.",
+"links": [
+{
+"ref": "Exod.20.9",
+"type": "callback",
+"note": "the ruler's Ἓξ ἡμέραι … ἐργάζεσθαι echoes the sabbath command שֵׁשֶׁת יָמִים תַּעֲבֹד (Greek OT ἓξ ἡμέρας ἐργᾷ); no citation formula; unverified",
+"to": [
+"Exod.20.8a"
+]
+},
+{
+"ref": "Luke.13.11",
+"type": "repetition",
+"note": "eighteen years: ἔτη δεκαοκτώ / δέκα καὶ ὀκτὼ ἔτη",
+"to": [
+"Luke.13.10a"
+]
+}
+],
+"flag": {
+"reason": "Exod.20.9 link is an unmarked echo of a formula; unverified."
+},
+"keyTerms": [
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "λύω",
+"gloss": "loose, untie"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.13.14a -> Exod.20.9: Ἓξ ἡμέραι",
+"link_words_not_in_target: Luke.13.14a -> Exod.20.9: ἐργάζεσθαι",
+"link_words_not_in_target: Luke.13.14a -> Exod.20.9: ἓξ ἡμέρας ἐργᾷ"
+]
+},
+{
+"id": "Luke.13.18a",
+"ref": "Luke.13.18",
+"end": "Luke.13.19",
+"heb": "Τίνι ὁμοία ἐστὶν ἡ βασιλεία τοῦ θεοῦ, καὶ τίνι ὁμοιώσω αὐτήν; … ὁμοία ἐστὶν κόκκῳ σινάπεως, ὃν λαβὼν ἄνθρωπος ἔβαλεν εἰς κῆπον ἑαυτοῦ, καὶ ηὔξησεν καὶ ἐγένετο εἰς ⸀δένδρον, καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατεσκήνωσεν ἐν τοῖς κλάδοις αὐτοῦ.",
+"gloss": "To what is the kingdom of God like, and to what shall I liken it? It is like a grain of mustard, which a man took and threw into his own garden, and it grew and became a tree, and the birds of the sky nested in its branches",
+"claim": "Jesus likens the kingdom of God to a mustard seed sown in a garden that grows into a tree in whose branches the birds of the sky nest.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers in the synagogue",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, introduced as παραβολή or by ὁμοία ἐστίν"
+},
+"setting": "Following the synagogue healing (οὖν).",
+"links": [
+{
+"ref": "Ezek.17.23",
+"type": "callback",
+"note": "phrase τὰ πετεινὰ τοῦ οὐρανοῦ κατεσκήνωσεν ἐν τοῖς κλάδοις resembles Greek OT wording on birds nesting in a tree's branches (cf. Ezek 17.23; Dan 4); no citation formula; unverified",
+"to": [
+"Ezek.17.22a"
+]
+}
+],
+"flag": {
+"reason": "Ezek.17.23 link rests on a phrase resemblance recalled from the Greek OT; unverified and possibly thematic only."
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία τοῦ θεοῦ",
+"gloss": "kingdom of God"
+},
+{
+"lemma": "κόκκος",
+"gloss": "grain, seed"
+},
+{
+"lemma": "σίναπι",
+"gloss": "mustard"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.13.18a -> Ezek.17.23: τὰ πετεινὰ τοῦ οὐρανοῦ κατεσκήνωσεν ἐν τ"
+]
+},
+{
+"id": "Luke.13.20a",
+"ref": "Luke.13.20",
+"end": "Luke.13.21",
+"heb": "Τίνι ὁμοιώσω τὴν βασιλείαν τοῦ θεοῦ; … ὁμοία ἐστὶν ζύμῃ, ἣν λαβοῦσα γυνὴ ⸀ἔκρυψεν εἰς ἀλεύρου σάτα τρία ἕως οὗ ἐζυμώθη ὅλον.",
+"gloss": "To what shall I liken the kingdom of God? It is like leaven, which a woman took and hid in three measures of flour until the whole was leavened",
+"claim": "Jesus likens the kingdom of God to leaven that a woman hid in three measures of flour until all of it was leavened.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers in the synagogue",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, introduced as παραβολή or by ὁμοία ἐστίν"
+},
+"setting": "Following the synagogue healing.",
+"keyTerms": [
+{
+"lemma": "ζύμη",
+"gloss": "leaven"
+},
+{
+"lemma": "ζυμόω",
+"gloss": "leaven"
+},
+{
+"lemma": "σάτον",
+"gloss": "measure"
+}
+]
+},
+{
+"id": "Luke.13.22a",
+"ref": "Luke.13.22",
+"end": "Luke.13.24",
+"heb": "Καὶ διεπορεύετο κατὰ πόλεις καὶ κώμας διδάσκων καὶ πορείαν ποιούμενος εἰς ⸀Ἱεροσόλυμα. … Κύριε, εἰ ὀλίγοι οἱ σῳζόμενοι; … Ἀγωνίζεσθε εἰσελθεῖν διὰ τῆς στενῆς ⸀θύρας, ὅτι πολλοί, λέγω ὑμῖν, ζητήσουσιν εἰσελθεῖν καὶ οὐκ ἰσχύσουσιν,",
+"gloss": "And he was going through cities and villages teaching and making his journey to Jerusalem … Lord, are those being saved few? … Strive to enter through the narrow door, because many, I tell you, will seek to enter and will not be able",
+"claim": "The narrator states that Jesus went through towns and villages teaching on his way to Jerusalem. Asked whether few are saved, Jesus tells his hearers to strive to enter through the narrow door, because many will seek to enter and not be able.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "someone who asked, and the hearers (πρὸς αὐτούς)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "itinerary summary, question in direct speech, imperative answer with ὅτι clause"
+},
+"setting": "Journey through towns and villages toward Jerusalem (13.22).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι πολλοί, λέγω ὑμῖν, ζητήσουσιν εἰσελθεῖν καὶ οὐκ ἰσχύσουσιν,",
+"gloss": "because many will seek to enter and will not be able",
+"class": "causal",
+"who": "reason Jesus gives for striving"
+}
+],
+"keyTerms": [
+{
+"lemma": "σῴζω",
+"gloss": "save"
+},
+{
+"lemma": "ἀγωνίζομαι",
+"gloss": "strive"
+},
+{
+"lemma": "στενός",
+"gloss": "narrow"
+},
+{
+"lemma": "θύρα",
+"gloss": "door"
+}
+]
+},
+{
+"id": "Luke.13.25a",
+"ref": "Luke.13.25",
+"end": "Luke.13.27",
+"heb": "ἀφ’ οὗ ἂν ἐγερθῇ ὁ οἰκοδεσπότης καὶ ἀποκλείσῃ τὴν θύραν, καὶ ἄρξησθε ἔξω ἑστάναι καὶ κρούειν τὴν θύραν λέγοντες· ⸀Κύριε, ἄνοιξον ἡμῖν· καὶ ἀποκριθεὶς ἐρεῖ ὑμῖν· Οὐκ οἶδα ὑμᾶς πόθεν ἐστέ. … Ἐφάγομεν ἐνώπιόν σου καὶ ἐπίομεν, καὶ ἐν ταῖς πλατείαις ἡμῶν ἐδίδαξας· … Οὐκ ⸀οἶδα πόθεν ἐστέ· ἀπόστητε ἀπ’ ἐμοῦ, πάντες ⸀ἐργάται ἀδικίας.",
+"gloss": "from when the master of the house has risen and shut the door, and you begin to stand outside and knock at the door saying: Lord, open to us; and answering he will say to you: I do not know you, where you are from … We ate before you and drank, and in our streets you taught … I do not know where you are from; depart from me, all workers of unrighteousness",
+"claim": "Jesus states that once the householder shuts the door, those outside will knock and claim to have eaten with him and heard him teach in their streets, but he will say he does not know where they are from and tell them to depart as workers of unrighteousness.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers",
+"evaluations": [
+{
+"evaluator": "the householder (in Jesus' saying)",
+"of": "those shut out",
+"ref": "Luke.13.27",
+"note": "called ἐργάται ἀδικίας, 'workers of unrighteousness'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "parabolic scenario in future tense with embedded direct speech"
+},
+"setting": "Journey toward Jerusalem.",
+"links": [
+{
+"ref": "Ps.6.9",
+"type": "quotation",
+"note": "ἀπόστητε ἀπ’ ἐμοῦ, πάντες ἐργάται ἀδικίας resembles Hebrew סוּרוּ מִמֶּנִּי כָּל־פֹּעֲלֵי אָוֶן and Greek OT ἀπόστητε ἀπ’ ἐμοῦ πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν; Luke's ἐργάται ἀδικίας agrees exactly with neither; no citation formula; unverified",
+"to": [
+"Ps.6.9a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked quotation of Ps 6.9 (MT numbering); wording agrees exactly with neither the Hebrew nor the Greek OT as far as recalled; unverified."
+},
+"keyTerms": [
+{
+"lemma": "οἰκοδεσπότης",
+"gloss": "master of the house"
+},
+{
+"lemma": "ἀφίστημι",
+"gloss": "depart"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "unrighteousness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: ἀπόστητε ἀπ",
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: ἐμοῦ",
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: πάντες ἐργάται ἀδικίας",
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: ἀπόστητε ἀπ",
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: ἐμοῦ πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν",
+"link_words_not_in_target: Luke.13.25a -> Ps.6.9: ἐργάται ἀδικίας"
+]
+},
+{
+"id": "Luke.13.28a",
+"ref": "Luke.13.28",
+"end": "Luke.13.30",
+"heb": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων, ὅταν ⸀ὄψησθε Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακὼβ καὶ πάντας τοὺς προφήτας ἐν τῇ βασιλείᾳ τοῦ θεοῦ, ὑμᾶς δὲ ἐκβαλλομένους ἔξω. … καὶ ἥξουσιν ἀπὸ ἀνατολῶν καὶ δυσμῶν καὶ ⸀ἀπὸ βορρᾶ καὶ νότου καὶ ἀνακλιθήσονται ἐν τῇ βασιλείᾳ τοῦ θεοῦ. … καὶ ἰδοὺ εἰσὶν ἔσχατοι οἳ ἔσονται πρῶτοι, καὶ εἰσὶν πρῶτοι οἳ ἔσονται ἔσχατοι.",
+"gloss": "There will be the weeping and the gnashing of teeth, when you see Abraham and Isaac and Jacob and all the prophets in the kingdom of God, but yourselves being thrown outside; and they will come from east and west and from north and south and will recline in the kingdom of God; and behold, there are last who will be first, and there are first who will be last",
+"claim": "Jesus declares that there will be weeping and gnashing of teeth when his hearers see Abraham, Isaac, Jacob and all the prophets in the kingdom of God while they are thrown out, and that people will come from all directions to recline in the kingdom; some last will be first and some first last.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the hearers",
+"subject": [
+"god_purposes",
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "future predictions with ἐκεῖ ἔσται and a chiastic aphorism"
+},
+"setting": "Journey toward Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "εἰσὶν ἔσχατοι οἳ ἔσονται πρῶτοι, καὶ εἰσὶν πρῶτοι οἳ ἔσονται ἔσχατοι.",
+"note": "the order of first and last is reversed for some"
+},
+"keyTerms": [
+{
+"lemma": "βασιλεία τοῦ θεοῦ",
+"gloss": "kingdom of God"
+},
+{
+"lemma": "ἀνακλίνω",
+"gloss": "recline at table"
+},
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+},
+{
+"lemma": "πρῶτος",
+"gloss": "first"
+}
+]
+},
+{
+"id": "Luke.13.31a",
+"ref": "Luke.13.31",
+"end": "Luke.13.33",
+"heb": "Ἔξελθε καὶ πορεύου ἐντεῦθεν, ὅτι Ἡρῴδης θέλει σε ἀποκτεῖναι. … Πορευθέντες εἴπατε τῇ ἀλώπεκι ταύτῃ· Ἰδοὺ ἐκβάλλω δαιμόνια καὶ ἰάσεις ⸀ἀποτελῶ σήμερον καὶ αὔριον, καὶ τῇ τρίτῃ τελειοῦμαι. … πλὴν δεῖ με σήμερον καὶ αὔριον καὶ τῇ ἐχομένῃ πορεύεσθαι, ὅτι οὐκ ἐνδέχεται προφήτην ἀπολέσθαι ἔξω Ἰερουσαλήμ.",
+"gloss": "Go out and go from here, because Herod wants to kill you … Going, say to this fox: Behold, I cast out demons and accomplish healings today and tomorrow, and on the third day I am completed; nevertheless it is necessary for me today and tomorrow and the following day to journey, because it is not possible for a prophet to perish outside Jerusalem",
+"claim": "The narrator states that some Pharisees warned Jesus that Herod wanted to kill him. Jesus tells them to tell 'this fox' that he is casting out demons and healing today and tomorrow and on the third day is completed, and that he must keep journeying because a prophet cannot perish outside Jerusalem.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "some Pharisees, with a message for Herod",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Herod",
+"ref": "Luke.13.32",
+"note": "called τῇ ἀλώπεκι ταύτῃ, 'this fox'"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "warning in direct speech answered with a message commissioned to be carried (πορευθέντες εἴπατε)"
+},
+"setting": "In that hour, on the journey; Herod (Antipas) ruled Galilee.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἐνδέχεται προφήτην ἀπολέσθαι ἔξω Ἰερουσαλήμ.",
+"gloss": "because it is not possible for a prophet to perish outside Jerusalem",
+"class": "causal",
+"who": "Jesus' stated reason for his necessary journey"
+}
+],
+"metaCandidate": "Herod Antipas, tetrarch of Galilee and Perea (Josephus, Antiquities 18; coins of Antipas)",
+"ambiguity": "Whether Jesus here classes himself as a prophet is implied by the reasoning but not stated outright.",
+"keyTerms": [
+{
+"lemma": "ἀλώπηξ",
+"gloss": "fox"
+},
+{
+"lemma": "τελειόω",
+"gloss": "complete, perfect"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "Luke.13.34a",
+"ref": "Luke.13.34",
+"end": "Luke.13.35",
+"heb": "Ἰερουσαλὴμ Ἰερουσαλήμ, ἡ ἀποκτείνουσα τοὺς προφήτας καὶ λιθοβολοῦσα τοὺς ἀπεσταλμένους πρὸς αὐτήν— ποσάκις ἠθέλησα ἐπισυνάξαι τὰ τέκνα σου ὃν τρόπον ὄρνις τὴν ἑαυτῆς νοσσιὰν ὑπὸ τὰς πτέρυγας, καὶ οὐκ ἠθελήσατε. … ἰδοὺ ἀφίεται ὑμῖν ὁ οἶκος ⸀ὑμῶν. λέγω ⸀δὲ ⸀ὑμῖν, οὐ μὴ ⸂ἴδητέ με⸃ ἕως ⸂ἥξει ὅτε⸃ εἴπητε· Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου.",
+"gloss": "Jerusalem, Jerusalem, the one killing the prophets and stoning those sent to her — how often I wanted to gather your children as a hen her brood under the wings, and you did not want. Behold, your house is left to you. And I tell you, you will not see me until it comes when you say: Blessed is the one coming in the name of the Lord",
+"claim": "Jesus addresses Jerusalem as the city that kills the prophets and stones those sent to it, says he often wished to gather its children as a hen gathers her brood but they were unwilling, declares that their house is left to them, and says they will not see him until they say, 'Blessed is the one who comes in the name of the Lord.'",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Jerusalem (apostrophe)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Jerusalem",
+"ref": "Luke.13.34",
+"note": "the city that kills the prophets and stones those sent to her"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "vocative apostrophe to a city with indictment, first-person lament and announcement"
+},
+"setting": "On the journey, after the Pharisees' warning about Herod.",
+"links": [
+{
+"ref": "Ps.118.26",
+"type": "quotation",
+"note": "Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου agrees verbatim with the Greek OT and renders Hebrew בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה; unverified",
+"to": [
+"Ps.118.25a"
+]
+},
+{
+"ref": "Luke.19.38",
+"type": "repetition",
+"note": "Εὐλογημένος ὁ ἐρχόμενος … ἐν ὀνόματι κυρίου spoken by the disciples",
+"to": [
+"Luke.19.35a"
+]
+}
+],
+"divergence": "13.35: many manuscripts add ἔρημος ('desolate') after ὁ οἶκος ὑμῶν; SBLGNT omits; unverified.",
+"flag": {
+"reason": "Quotation wording and the ἔρημος variant are recorded from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "Ἰερουσαλήμ",
+"gloss": "Jerusalem"
+},
+{
+"lemma": "ἐπισυνάγω",
+"gloss": "gather together"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "leave"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Luke.13.34a -> Ps.118.26: Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίο"
+]
+},
+{
+"id": "Luke.14.1a",
+"ref": "Luke.14.1",
+"end": "Luke.14.6",
+"heb": "Καὶ ἐγένετο ἐν τῷ ἐλθεῖν αὐτὸν εἰς οἶκόν τινος τῶν ἀρχόντων τῶν Φαρισαίων σαββάτῳ φαγεῖν ἄρτον καὶ αὐτοὶ ἦσαν παρατηρούμενοι αὐτόν. … Ἔξεστιν τῷ σαββάτῳ ⸂θεραπεῦσαι ἢ οὔ⸃; … οἱ δὲ ἡσύχασαν. καὶ ἐπιλαβόμενος ἰάσατο αὐτὸν καὶ ἀπέλυσεν. … Τίνος ὑμῶν υἱὸς ἢ βοῦς εἰς φρέαρ ⸀πεσεῖται, καὶ οὐκ εὐθέως ἀνασπάσει αὐτὸν ⸀ἐν ἡμέρᾳ τοῦ σαββάτου; … καὶ οὐκ ἴσχυσαν ⸀ἀνταποκριθῆναι πρὸς ταῦτα.",
+"gloss": "And it happened, when he went into the house of one of the leaders of the Pharisees on a sabbath to eat bread, that they were watching him closely … Is it lawful on the sabbath to heal or not? … But they were silent. And taking hold of him he healed him and let him go … Which of you, a son or an ox, will fall into a well, and he will not immediately pull him up on the day of the sabbath? … and they were not able to answer back to these things",
+"claim": "The narrator states that at a sabbath meal in a Pharisee leader's house, with a man with dropsy before him, Jesus asked the lawyers and Pharisees whether healing on the sabbath was lawful; they were silent, he healed the man, and he asked which of them would not pull a son or ox out of a well on the sabbath. They could not reply.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the lawyers and Pharisees",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the lawyers and Pharisees",
+"ref": "Luke.14.6",
+"note": "they were not able to answer"
+}
+],
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "controversy narrative",
+"criterion": "narrative frame (καὶ ἐγένετο), question in direct speech, healing report, rhetorical question, narrator's report of silence"
+},
+"setting": "Luke 14: a meal on a sabbath in the house of one of the leaders of the Pharisees, where those present were watching Jesus closely (14.1).",
+"divergence": "14.5: SBLGNT υἱὸς ἢ βοῦς; other manuscripts read ὄνος ἢ βοῦς ('donkey or ox') or πρόβατον; unverified.",
+"flag": {
+"reason": "Variant noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "θεραπεύω",
+"gloss": "heal"
+},
+{
+"lemma": "ὑδρωπικός",
+"gloss": "having dropsy"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "Luke.14.7a",
+"ref": "Luke.14.7",
+"end": "Luke.14.11",
+"heb": "Ἔλεγεν δὲ πρὸς τοὺς κεκλημένους παραβολήν, ἐπέχων πῶς τὰς πρωτοκλισίας ἐξελέγοντο, λέγων πρὸς αὐτούς· … Ὅταν κληθῇς ὑπό τινος εἰς γάμους, μὴ κατακλιθῇς εἰς τὴν πρωτοκλισίαν, μήποτε ἐντιμότερός σου ᾖ κεκλημένος ὑπ’ αὐτοῦ … ἀλλ’ ὅταν κληθῇς πορευθεὶς ἀνάπεσε εἰς τὸν ἔσχατον τόπον, ἵνα ὅταν ἔλθῃ ὁ κεκληκώς σε ⸀ἐρεῖ σοι· Φίλε, προσανάβηθι ἀνώτερον· τότε ἔσται σοι δόξα ἐνώπιον ⸀πάντων τῶν συνανακειμένων σοι. … ὅτι πᾶς ὁ ὑψῶν ἑαυτὸν ταπεινωθήσεται καὶ ὁ ταπεινῶν ἑαυτὸν ὑψωθήσεται.",
+"gloss": "And he was telling a parable to those who had been invited, noticing how they were choosing the first places at table, saying to them … When you are invited by someone to a wedding feast, do not recline at the first place, lest someone more honoured than you have been invited by him … but when you are invited, go and recline at the last place, so that when the one who invited you comes he will say to you: Friend, go up higher; then there will be glory for you before all those reclining with you … because everyone who exalts himself will be humbled, and the one who humbles himself will be exalted",
+"claim": "The narrator states that Jesus, noticing guests choosing the places of honour, told them a parable: not to take the first place lest a more honoured guest displace them, but to take the last place so that the host may invite them higher. Jesus states that everyone who exalts himself will be humbled and the one who humbles himself will be exalted.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the invited guests",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "narrator labels it παραβολή; second-person instruction with conditional scenarios and a closing gnomic maxim"
+},
+"setting": "Luke 14: a meal on a sabbath in the house of one of the leaders of the Pharisees, where those present were watching Jesus closely (14.1).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὅταν ἔλθῃ ὁ κεκληκώς σε ⸀ἐρεῖ σοι· Φίλε, προσανάβηθι ἀνώτερον·",
+"gloss": "so that when the one who invited you comes he will say to you: Friend, go up higher",
+"class": "purpose",
+"who": "the guest's"
+},
+{
+"marker": "other",
+"heb": "μήποτε ἐντιμότερός σου ᾖ κεκλημένος ὑπ’ αὐτοῦ",
+"gloss": "lest someone more honoured than you have been invited by him",
+"class": "negative_purpose",
+"who": "the guest's"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐντιμότερός σου ᾖ κεκλημένος ὑπ’ αὐτοῦ",
+"note": "a more honoured guest outranks one who took the first place; the first place and the last place (πρωτοκλισία / ἔσχατος τόπος) and 'higher' (ἀνώτερον) are ranked seats"
+},
+"links": [
+{
+"ref": "Luke.18.14",
+"type": "repetition",
+"note": "verbatim maxim: πᾶς ὁ ὑψῶν ἑαυτὸν ταπεινωθήσεται … ὁ ταπεινῶν ἑαυτὸν ὑψωθήσεται",
+"to": [
+"Luke.18.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πρωτοκλισία",
+"gloss": "place of honour"
+},
+{
+"lemma": "ταπεινόω",
+"gloss": "humble"
+},
+{
+"lemma": "ὑψόω",
+"gloss": "exalt"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory, honour"
+}
+]
+},
+{
+"id": "Luke.14.12a",
+"ref": "Luke.14.12",
+"end": "Luke.14.14",
+"heb": "Ὅταν ποιῇς ἄριστον ἢ δεῖπνον, μὴ φώνει τοὺς φίλους σου μηδὲ τοὺς ἀδελφούς σου μηδὲ τοὺς συγγενεῖς σου μηδὲ γείτονας πλουσίους, μήποτε καὶ αὐτοὶ ⸂ἀντικαλέσωσίν σε⸃ καὶ γένηται ⸂ἀνταπόδομά σοι⸃. … κάλει πτωχούς, ἀναπείρους, χωλούς, τυφλούς· … καὶ μακάριος ἔσῃ, ὅτι οὐκ ἔχουσιν ἀνταποδοῦναί σοι, ἀνταποδοθήσεται γάρ σοι ἐν τῇ ἀναστάσει τῶν δικαίων.",
+"gloss": "When you make a lunch or a dinner, do not call your friends nor your brothers nor your relatives nor rich neighbours, lest they also invite you in return and it become a repayment to you … call the poor, the crippled, the lame, the blind; and you will be blessed, because they do not have anything to repay you, for it will be repaid to you at the resurrection of the righteous",
+"claim": "Jesus tells his host not to invite friends, relatives or rich neighbours who can repay him, but the poor, crippled, lame and blind; he will be blessed because they cannot repay him, and he will be repaid at the resurrection of the righteous.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the host",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the host who invites the poor",
+"ref": "Luke.14.14",
+"note": "pronounced μακάριος, 'blessed'"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "second-person instruction (ὅταν … μή … ἀλλ’ ὅταν) with beatitude and explanatory γάρ clause"
+},
+"setting": "Luke 14: a meal on a sabbath in the house of one of the leaders of the Pharisees, where those present were watching Jesus closely (14.1).",
+"purposes": [
+{
+"marker": "other",
+"heb": "μήποτε καὶ αὐτοὶ ⸂ἀντικαλέσωσίν σε⸃ καὶ γένηται ⸂ἀνταπόδομά σοι⸃.",
+"gloss": "lest they also invite you in return and it become a repayment to you",
+"class": "negative_purpose",
+"who": "the host's"
+},
+{
+"marker": "other",
+"heb": "ὅτι οὐκ ἔχουσιν ἀνταποδοῦναί σοι,",
+"gloss": "because they do not have anything to repay you",
+"class": "causal",
+"who": "ground of the blessing, as Jesus states it"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀνταποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "πτωχός",
+"gloss": "poor"
+},
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+}
+]
+},
+{
+"id": "Luke.14.15a",
+"ref": "Luke.14.15",
+"end": "Luke.14.20",
+"heb": "Μακάριος ⸀ὅστις φάγεται ⸀ἄρτον ἐν τῇ βασιλείᾳ τοῦ θεοῦ. … Ἄνθρωπός τις ⸀ἐποίει δεῖπνον μέγα, καὶ ἐκάλεσεν πολλούς, … Ἔρχεσθε, ὅτι ἤδη ἕτοιμά ⸀ἐστιν. … ἤρξαντο ἀπὸ μιᾶς ⸂πάντες παραιτεῖσθαι⸃. ὁ πρῶτος εἶπεν αὐτῷ· Ἀγρὸν ἠγόρασα καὶ ἔχω ἀνάγκην ⸀ἐξελθὼν ἰδεῖν αὐτόν· ἐρωτῶ σε, ἔχε με παρῃτημένον. … Γυναῖκα ἔγημα καὶ διὰ τοῦτο οὐ δύναμαι ἐλθεῖν.",
+"gloss": "Blessed is whoever will eat bread in the kingdom of God … A certain man was making a great dinner, and he invited many … Come, because already it is ready … they began from one all to make excuses. The first said to him: I bought a field and I have need to go out and see it; I ask you, have me excused … I married a wife and because of this I cannot come",
+"claim": "The narrator states that a fellow guest pronounced blessed whoever will eat bread in the kingdom of God. Jesus replies with a parable of a man who gave a great dinner, whose invited guests all made excuses: a field, five yoke of oxen, a marriage.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a fellow guest",
+"evaluations": [
+{
+"evaluator": "a fellow guest",
+"of": "whoever eats bread in the kingdom of God",
+"ref": "Luke.14.15",
+"note": "pronounced μακάριος"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "Luke 14: a meal on a sabbath in the house of one of the leaders of the Pharisees, where those present were watching Jesus closely (14.1).",
+"keyTerms": [
+{
+"lemma": "δεῖπνον",
+"gloss": "dinner"
+},
+{
+"lemma": "καλέω",
+"gloss": "invite, call"
+},
+{
+"lemma": "παραιτέομαι",
+"gloss": "make excuse"
+}
+]
+},
+{
+"id": "Luke.14.21a",
+"ref": "Luke.14.21",
+"end": "Luke.14.24",
+"heb": "τότε ὀργισθεὶς ὁ οἰκοδεσπότης εἶπεν τῷ δούλῳ αὐτοῦ· Ἔξελθε ταχέως εἰς τὰς πλατείας καὶ ῥύμας τῆς πόλεως, καὶ τοὺς πτωχοὺς καὶ ἀναπείρους καὶ ⸂τυφλοὺς καὶ χωλοὺς⸃ εἰσάγαγε ὧδε. … Κύριε, γέγονεν ⸀ὃ ἐπέταξας, καὶ ἔτι τόπος ἐστίν. … Ἔξελθε εἰς τὰς ὁδοὺς καὶ φραγμοὺς καὶ ἀνάγκασον εἰσελθεῖν, ἵνα γεμισθῇ ⸂μου ὁ οἶκος⸃· … λέγω γὰρ ὑμῖν ὅτι οὐδεὶς τῶν ἀνδρῶν ἐκείνων τῶν κεκλημένων γεύσεταί μου τοῦ ⸀δείπνου.",
+"gloss": "then the master of the house, being angry, said to his slave: Go out quickly into the streets and lanes of the city, and the poor and crippled and blind and lame bring in here … Lord, what you commanded has been done, and still there is room … Go out into the roads and hedges and compel them to come in, so that my house may be filled … for I tell you that none of those men who were invited will taste my dinner",
+"claim": "Jesus continues the parable: the angry householder sends his servant to bring in the poor, crippled, blind and lame, then to compel people from the roads and hedges to come in so that his house may be filled, declaring that none of those originally invited will taste his dinner.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a fellow guest and those present (ὑμῖν)",
+"evaluations": [
+{
+"evaluator": "the householder (in the parable)",
+"of": "those first invited",
+"ref": "Luke.14.24",
+"note": "none of them will taste his dinner"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "Luke 14: a meal on a sabbath in the house of one of the leaders of the Pharisees, where those present were watching Jesus closely (14.1).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα γεμισθῇ ⸂μου ὁ οἶκος⸃·",
+"gloss": "so that my house may be filled",
+"class": "purpose",
+"who": "the householder's"
+}
+],
+"divergence": "14.24: some later manuscripts add πολλοὶ γάρ εἰσιν κλητοί, ὀλίγοι δὲ ἐκλεκτοί; SBLGNT omits; unverified.",
+"ambiguity": "In 14.24 the plural ὑμῖν leaves open whether the householder or Jesus himself is speaking to his hearers.",
+"flag": {
+"reason": "Speaker shift at 14.24 is uncertain; variant noted from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀναγκάζω",
+"gloss": "compel"
+},
+{
+"lemma": "γεμίζω",
+"gloss": "fill"
+},
+{
+"lemma": "γεύομαι",
+"gloss": "taste"
+}
+]
+},
+{
+"id": "Luke.14.25a",
+"ref": "Luke.14.25",
+"end": "Luke.14.27",
+"heb": "Συνεπορεύοντο δὲ αὐτῷ ὄχλοι πολλοί, καὶ στραφεὶς εἶπεν πρὸς αὐτούς· … Εἴ τις ἔρχεται πρός με καὶ οὐ μισεῖ τὸν πατέρα ⸀ἑαυτοῦ καὶ τὴν μητέρα καὶ τὴν γυναῖκα καὶ τὰ τέκνα καὶ τοὺς ἀδελφοὺς καὶ τὰς ἀδελφάς, ἔτι ⸀τε καὶ τὴν ⸂ψυχὴν ἑαυτοῦ⸃, οὐ δύναται ⸂εἶναί μου μαθητής⸃. … ὅστις οὐ βαστάζει τὸν σταυρὸν ⸀ἑαυτοῦ καὶ ἔρχεται ὀπίσω μου, οὐ δύναται εἶναί μου μαθητής.",
+"gloss": "Many crowds were travelling with him, and turning he said to them … If anyone comes to me and does not hate his own father and the mother and the wife and the children and the brothers and the sisters, and still also his own soul, he cannot be my disciple … whoever does not carry his own cross and come after me cannot be my disciple",
+"claim": "The narrator states that large crowds were travelling with Jesus. Jesus tells them that anyone who comes to him and does not hate father, mother, wife, children, brothers, sisters and even his own life, and anyone who does not carry his cross and follow him, cannot be his disciple.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds travelling with him",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "conditional εἴ τις / ὅστις sentences with refrain οὐ δύναται εἶναί μου μαθητής"
+},
+"setting": "On the road; large crowds accompanying Jesus (14.25).",
+"keyTerms": [
+{
+"lemma": "μισέω",
+"gloss": "hate"
+},
+{
+"lemma": "σταυρός",
+"gloss": "cross"
+},
+{
+"lemma": "μαθητής",
+"gloss": "disciple"
+}
+]
+},
+{
+"id": "Luke.14.28a",
+"ref": "Luke.14.28",
+"end": "Luke.14.30",
+"heb": "τίς γὰρ ἐξ ⸀ὑμῶν θέλων πύργον οἰκοδομῆσαι οὐχὶ πρῶτον καθίσας ψηφίζει τὴν δαπάνην, εἰ ⸀ἔχει εἰς ἀπαρτισμόν; … ἵνα μήποτε θέντος αὐτοῦ θεμέλιον καὶ μὴ ἰσχύοντος ἐκτελέσαι πάντες οἱ θεωροῦντες ἄρξωνται ⸂αὐτῷ ἐμπαίζειν⸃ … Οὗτος ὁ ἄνθρωπος ἤρξατο οἰκοδομεῖν καὶ οὐκ ἴσχυσεν ἐκτελέσαι.",
+"gloss": "For who of you, wanting to build a tower, does not first sit and count the cost, whether he has enough for completion? so that, when he has laid a foundation and is not able to finish, all who see do not begin to mock him … This man began to build and was not able to finish",
+"claim": "Jesus compares discipleship to building a tower: one first calculates the cost, so that he will not lay a foundation and be unable to finish and be mocked by onlookers.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "On the road with the crowds.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μήποτε θέντος αὐτοῦ θεμέλιον καὶ μὴ ἰσχύοντος ἐκτελέσαι πάντες οἱ θεωροῦντες ἄρξωνται ⸂αὐτῷ ἐμπαίζειν⸃",
+"gloss": "so that … all who see do not begin to mock him",
+"class": "negative_purpose",
+"who": "the builder's"
+}
+],
+"keyTerms": [
+{
+"lemma": "πύργος",
+"gloss": "tower"
+},
+{
+"lemma": "ψηφίζω",
+"gloss": "calculate"
+},
+{
+"lemma": "δαπάνη",
+"gloss": "cost"
+}
+]
+},
+{
+"id": "Luke.14.31a",
+"ref": "Luke.14.31",
+"end": "Luke.14.33",
+"heb": "ἢ τίς βασιλεὺς πορευόμενος ⸂ἑτέρῳ βασιλεῖ συμβαλεῖν⸃ εἰς πόλεμον οὐχὶ καθίσας πρῶτον ⸀βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ⸀ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπ’ αὐτόν; … εἰ δὲ μήγε, ἔτι ⸂αὐτοῦ πόρρω⸃ ὄντος πρεσβείαν ἀποστείλας ἐρωτᾷ ⸀τὰ πρὸς εἰρήνην. … οὕτως οὖν πᾶς ἐξ ὑμῶν ὃς οὐκ ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν οὐ δύναται ⸂εἶναί μου⸃ μαθητής.",
+"gloss": "Or what king, going to engage another king in war, will not first sit and deliberate whether he is able with ten thousand to meet the one coming against him with twenty thousand? And if not, while he is still far off, sending an embassy he asks the terms of peace. So therefore everyone of you who does not renounce all his own possessions cannot be my disciple",
+"claim": "Jesus compares discipleship to a king deliberating whether ten thousand can meet twenty thousand, and otherwise seeking terms of peace, and concludes that none of his hearers who does not renounce all his possessions can be his disciple.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "On the road with the crowds.",
+"keyTerms": [
+{
+"lemma": "ἀποτάσσομαι",
+"gloss": "renounce, say farewell"
+},
+{
+"lemma": "ὑπάρχοντα",
+"gloss": "possessions"
+},
+{
+"lemma": "πρεσβεία",
+"gloss": "embassy"
+}
+]
+},
+{
+"id": "Luke.14.34a",
+"ref": "Luke.14.34",
+"end": "Luke.14.35",
+"heb": "Καλὸν ⸀οὖν τὸ ἅλας· ἐὰν δὲ ⸀καὶ τὸ ἅλας μωρανθῇ, ἐν τίνι ἀρτυθήσεται; … οὔτε εἰς γῆν οὔτε εἰς κοπρίαν εὔθετόν ἐστιν· ἔξω βάλλουσιν αὐτό. ὁ ἔχων ὦτα ἀκούειν ἀκουέτω.",
+"gloss": "Salt therefore is good; but if even the salt becomes tasteless, with what will it be seasoned? Neither for soil nor for manure heap is it fit; they throw it out. The one having ears to hear, let him hear",
+"claim": "Jesus states that salt is good, but salt that has lost its savour is fit for nothing and is thrown out, and calls whoever has ears to hear.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the crowds",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "aphorism",
+"criterion": "proverbial statement, rhetorical question and hearing formula"
+},
+"setting": "On the road with the crowds.",
+"keyTerms": [
+{
+"lemma": "ἅλας",
+"gloss": "salt"
+},
+{
+"lemma": "μωραίνω",
+"gloss": "become tasteless"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+}
+]
+},
+{
+"id": "Luke.15.1a",
+"ref": "Luke.15.1",
+"end": "Luke.15.2",
+"heb": "Ἦσαν δὲ ⸂αὐτῷ ἐγγίζοντες⸃ πάντες οἱ τελῶναι καὶ οἱ ἁμαρτωλοὶ ἀκούειν αὐτοῦ. … καὶ διεγόγγυζον οἵ ⸀τε Φαρισαῖοι καὶ οἱ γραμματεῖς λέγοντες ὅτι Οὗτος ἁμαρτωλοὺς προσδέχεται καὶ συνεσθίει αὐτοῖς.",
+"gloss": "All the tax collectors and the sinners were drawing near to him to hear him; and both the Pharisees and the scribes were grumbling, saying: This man receives sinners and eats with them",
+"claim": "The narrator states that all the tax collectors and sinners were drawing near to hear Jesus, and that the Pharisees and scribes grumbled that he receives sinners and eats with them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "the Pharisees and scribes",
+"of": "Jesus",
+"ref": "Luke.15.2",
+"note": "he receives sinners and eats with them (complaint)"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "imperfect narrative with reported direct speech"
+},
+"setting": "Luke 15: tax collectors and sinners draw near to hear Jesus; Pharisees and scribes grumble (15.1-2).",
+"keyTerms": [
+{
+"lemma": "τελώνης",
+"gloss": "tax collector"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+},
+{
+"lemma": "διαγογγύζω",
+"gloss": "grumble"
+},
+{
+"lemma": "προσδέχομαι",
+"gloss": "receive"
+}
+]
+},
+{
+"id": "Luke.15.3a",
+"ref": "Luke.15.3",
+"end": "Luke.15.7",
+"heb": "εἶπεν δὲ πρὸς αὐτοὺς τὴν παραβολὴν ταύτην λέγων· … Τίς ἄνθρωπος ἐξ ὑμῶν ἔχων ἑκατὸν πρόβατα καὶ ⸀ἀπολέσας ⸂ἐξ αὐτῶν ἓν⸃ οὐ καταλείπει τὰ ἐνενήκοντα ἐννέα ἐν τῇ ἐρήμῳ καὶ πορεύεται ἐπὶ τὸ ἀπολωλὸς ἕως εὕρῃ αὐτό; … Συγχάρητέ μοι ὅτι εὗρον τὸ πρόβατόν μου τὸ ἀπολωλός. … λέγω ὑμῖν ὅτι οὕτως χαρὰ ⸂ἐν τῷ οὐρανῷ ἔσται⸃ ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι ἢ ἐπὶ ἐνενήκοντα ἐννέα δικαίοις οἵτινες οὐ χρείαν ἔχουσιν μετανοίας.",
+"gloss": "And he told them this parable, saying … What man of you, having a hundred sheep and having lost one of them, does not leave the ninety-nine in the wilderness and go after the lost one until he finds it? … Rejoice with me, because I found my sheep that was lost … I tell you that thus there will be joy in heaven over one sinner repenting rather than over ninety-nine righteous who have no need of repentance",
+"claim": "Jesus tells the grumbling Pharisees and scribes a parable of a man who leaves ninety-nine sheep to find the one lost and rejoices with friends, and declares that there will be more joy in heaven over one sinner who repents than over ninety-nine righteous who need no repentance.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees and scribes",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "Luke 15: tax collectors and sinners draw near to hear Jesus; Pharisees and scribes grumble (15.1-2).",
+"priority": {
+"kind": "ranking",
+"heb": "χαρὰ ⸂ἐν τῷ οὐρανῷ ἔσται⸃ ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι ἢ ἐπὶ ἐνενήκοντα ἐννέα δικαίοις οἵτινες οὐ χρείαν ἔχουσιν μετανοίας.",
+"note": "joy in heaven over one repenting sinner is ranked above joy over ninety-nine righteous (ἢ, comparative)"
+},
+"keyTerms": [
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "lose, perish"
+},
+{
+"lemma": "χαρά",
+"gloss": "joy"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Luke.15.8a",
+"ref": "Luke.15.8",
+"end": "Luke.15.10",
+"heb": "Ἢ τίς γυνὴ δραχμὰς ἔχουσα δέκα, ἐὰν ἀπολέσῃ δραχμὴν μίαν, οὐχὶ ἅπτει λύχνον καὶ σαροῖ τὴν οἰκίαν καὶ ζητεῖ ἐπιμελῶς ἕως ⸀οὗ εὕρῃ; … Συγχάρητέ μοι ὅτι εὗρον τὴν δραχμὴν ἣν ἀπώλεσα. … οὕτως, λέγω ὑμῖν, ⸂γίνεται χαρὰ⸃ ἐνώπιον τῶν ἀγγέλων τοῦ θεοῦ ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι.",
+"gloss": "Or what woman, having ten drachmas, if she loses one drachma, does not light a lamp and sweep the house and seek carefully until she finds? … Rejoice with me, because I found the drachma which I lost … Thus, I tell you, there is joy before the angels of God over one sinner repenting",
+"claim": "Jesus tells of a woman who searches her house for one lost drachma and rejoices with her friends on finding it, and declares that there is joy before the angels of God over one sinner who repents.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Pharisees and scribes",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "parable",
+"criterion": "fictional narrative told by Jesus, marked as παραβολή or introduced by ἄνθρωπός τις / τίς ἐξ ὑμῶν"
+},
+"setting": "Luke 15: tax collectors and sinners draw near to hear Jesus; Pharisees and scribes grumble (15.1-2).",
+"links": [
+{
+"ref": "Luke.15.6",
+"type": "repetition",
+"note": "Συγχάρητέ μοι ὅτι εὗρον",
+"to": [
+"Luke.15.3a"
+]
+},
+{
+"ref": "Luke.15.7",
+"type": "repetition",
+"note": "χαρὰ … ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι",
+"to": [
+"Luke.15.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δραχμή",
+"gloss": "drachma"
+},
+{
+"lemma": "χαρά",
+"gloss": "joy"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+}
+]
+}
+]

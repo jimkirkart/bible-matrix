@@ -1,0 +1,146 @@
+{
+ "unit": "2Sam-02",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "2Sam.16.20a",
+   "ref": "2Sam.11.2",
+   "reason": "The link rests on the single word גָּג and the text draws no connection to 11:2; the textual connection to David's sin is carried by the 2Sam.12.11 link."
+  },
+  {
+   "op": "retarget",
+   "id": "2Sam.17.27a",
+   "ref": "2Sam.9.4",
+   "new": "2Sam.9.5",
+   "note": "וּמָכִיר בֶּן־עַמִּיאֵל מִלֹּא דְבָר (2 Sam 17:27) / מָכִיר בֶּן־עַמִּיאֵל מִלּוֹ דְבָר (2 Sam 9:5): the same name and place, spelled מִלֹּא / מִלּוֹ",
+   "reason": "מִלּוֹ דְבָר stands in 9:5, while 9:4 has בְּלוֹ דְבָר; the link is moved to 9:5 and both spellings are quoted."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.17.27a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX difference at 17:28 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "renote",
+   "id": "2Sam.20.1a",
+   "ref": "1Kgs.12.16",
+   "note": "אֵין־לָנוּ חֵלֶק בְּדָוִד וְלֹא נַחֲלָה־לָנוּ בְּבֶן־יִשַׁי אִישׁ לְאֹהָלָיו יִשְׂרָאֵל (2 Sam 20:1) / מַה־לָּנוּ חֵלֶק בְּדָוִד וְלֹא־נַחֲלָה בְּבֶן־יִשַׁי לְאֹהָלֶיךָ יִשְׂרָאֵל (1 Kgs 12:16): near-verbatim cry of secession",
+   "reason": "The note presented a hybrid of the two cries; each verse is now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.20.14a",
+   "field": "claim",
+   "value": "The narrator states that Sheba passed through all the tribes of Israel to Abel and Beth-maacah, and all the Berites assembled and also followed him; Joab's forces besieged him there with a siege ramp against the city and battered the wall.",
+   "reason": "The claim omitted the Berites assembling after Sheba (20:14)."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.20.14a",
+   "field": "divergence",
+   "value": "20.14 ketiv ויקלהו, qere וַיִּקָּהֲלוּ; הַבֵּרִים is uncertain, and a reading \"Bichrites\" (הַבִּכְרִים) is reported for the Greek.",
+   "reason": "The ketiv/qere has been checked against OSHB; the claim of LXX support for \"Bichrites\" is reduced to a report and flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.20.14a",
+   "field": "flag",
+   "value": {
+    "reason": "Identity of וְכָל־הַבֵּרִים (20.14) is uncertain; the reported Greek support for \"Bichrites\" has not been checked against an edition and may not hold for all LXX witnesses."
+   },
+   "reason": "The doubtful versional claim is now flagged as unchecked."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Sam.22.17a",
+   "ref": "Exod.2.10",
+   "reason": "The link rests on the rare verb משׁה alone and the text draws no connection to Moses' naming."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Sam.24.1a",
+   "ref": "2Sam.21.1",
+   "reason": "The passages share no wording (וַיֹּסֶף is not in 21:1), and the note itself is conjecture; the open reference of \"again\" stays in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.24.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "David's choice of YHWH's hand over human hands is a preference with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.24.11a",
+   "field": "divergence",
+   "value": "24.13 MT \"seven years\"; 1Chr.21.12 \"three years\" (אִם־שָׁלוֹשׁ שָׁנִים רָעָב), LXX reported likewise; 24.14 ketiv רחמו, qere רַחֲמָיו.",
+   "reason": "The Chronicles figure and the ketiv/qere have been checked (the latter against OSHB); the LXX figure remains unchecked and is flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.24.11a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX \"three years\" at 24:13 has not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag records that status."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.24.11a",
+   "finding": "EX10: 2 Sam 24:13 ENG \"Him that sent Me\" capitalises Gad's pronoun.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Sam.24.15a",
+   "ref": "Exod.12.23",
+   "reason": "The link rests on the single participle הַמַּשְׁחִית and the text draws no connection to the Passover."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.24.15a",
+   "field": "divergence",
+   "value": "24.16 ketiv האורנה, qere הָאֲרַוְנָה; 1Chr.21 Ornan; LXX is reported to expand 24.15.",
+   "reason": "The ketiv/qere has been checked against OSHB; the LXX expansion remains unchecked and is flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.24.15a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX expansion at 24:15 has not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag records that status."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.15.32a",
+   "finding": "EX8: 2 Sam 15:33 ENG \"a burden unto Me\" capitalises David's pronoun.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.22.26a",
+   "finding": "EX9: 2 Sam 22:27 ENG \"Thou dost show myself pure\" for \"Thyself\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.17.24a",
+   "finding": "EX11: 2 Sam 17:25 ENG \"Ithra the Jesraelite\" for הַיִּשְׂרְאֵלִי.",
+   "reason": "The English reading may be that of the source edition and is in a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.14.28a",
+   "finding": "EX12: 2 Sam 14:28 ENG \"the kings face\" lacks the apostrophe.",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  }
+ ],
+ "unitemised": []
+}

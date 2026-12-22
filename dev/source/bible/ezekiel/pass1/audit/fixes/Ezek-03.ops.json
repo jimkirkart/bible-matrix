@@ -1,0 +1,176 @@
+{
+ "unit": "Ezek-03",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Ezek.28.11a",
+   "ref": "Exod.28.17",
+   "note": "'אֹדֶם פִּטְדָה' and 'וּבָרְקַת' (Ezek 28:13) / 'אֹדֶם פִּטְדָה וּבָרֶקֶת' (Exod 28:17), the first row of the breastpiece stones, whose list continues in Exod 28:18-20",
+   "reason": "The note quoted stones that stand in Exodus 28:18-20, not in the cited verse; it now quotes only what Exodus 28:17 contains."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.29.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'הַתַּנִּים הַגָּדוֹל' (29:3) is a plain attributive adjective, not a comparison or superlative, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.29.1a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field named no variant reading and so stated no divergence; the observation on the form is moved to the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.29.1a",
+   "field": "ambiguity",
+   "value": "'הַתַּנִּים' (29:3) has a plural-looking ending yet is construed with the singular 'הַגָּדוֹל הָרֹבֵץ'.",
+   "reason": "The point about the form concerns the received text itself and is recorded as an ambiguity rather than as an unnamed divergence."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.30.1a",
+   "field": "claim",
+   "value": "YHWH declares that the day of YHWH is near, a day of cloud and a time for the nations, when a sword will come on Egypt and anguish on Cush, and Cush, Put, Lud, 'כָל־הָעֶרֶב' (all the mixed people, or Arabia), Cub and the people of the covenant land will fall by the sword.",
+   "reason": "The claim rendered 'כָל־הָעֶרֶב' (30:5) as 'Arabia', silently resolving a form the vocalised text reads as 'mixed people'; both senses are now stated."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.30.1a",
+   "field": "ambiguity",
+   "value": "אֶרֶץ הַבְּרִית ('the land of the covenant') in v.5 is not identified by the text; 'כָל־הָעֶרֶב' in v.5 may be read 'all the mixed people' or as a reference to Arabia.",
+   "reason": "The double reading of 'כָל־הָעֶרֶב' is now disclosed alongside the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.30.10a",
+   "field": "priority",
+   "value": null,
+   "reason": "'עָרִיצֵי גוֹיִם' (30:11) has no explicit comparative or superlative wording, and the same phrase carries no priority in Ezek.28.6a and Ezek.31.10a; it is removed for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.32.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "'עָרִיצֵי גוֹיִם כֻּלָּם' (32:12) has no explicit comparative or superlative wording, and the same phrase carries no priority in Ezek.28.6a and Ezek.31.10a; it is removed for consistency."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.31.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "'מִבְחַר וְטוֹב־לְבָנוֹן' (31:16) is a partitive description of the trees of Eden, with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.27.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "'מִי כְצוֹר' (27:32) is a rhetorical question without explicit comparative or superlative wording; removal aligns the entry with Ezek.31.1a and Ezek.31.18a, which record none for 'אֶל־מִי דָמִיתָ'."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.31.18a",
+   "finding": "'אֶל־מִי דָמִיתָ' gets no priority, while the incomparability wording in Ezek.27.28a and Ezek.31.3a is recorded as ranking.",
+   "reason": "A rhetorical question carries no explicit comparative or superlative wording, so its absence here is correct; Ezek.27.28a is corrected instead, and Ezek.31.3a keeps its ranking because 'גָּבְהָא קֹמָתוֹ מִכֹּל עֲצֵי הַשָּׂדֶה' has an explicit comparative."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.32.1a",
+   "field": "ambiguity",
+   "value": "'נִדְמֵיתָ' (32:2) may be read 'you likened yourself' (or 'you were likened') or 'you were silenced', since both senses are carried by forms of דמה.",
+   "reason": "The gloss and claim followed one sense of an ambiguous form without disclosing the other."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.33.21a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Ezekiel",
+    "mediator": null
+   },
+   "reason": "Ezekiel's first-person reports are typed prophet elsewhere (for example Ezek.37.1a, Ezek.37.7a, Ezek.37.9a); the narrator type is reserved for third-person narration, and this entry is a first-person report ('בָּא־אֵלַי הַפָּלִיט')."
+  },
+  {
+   "op": "retype",
+   "id": "Ezek.33.21a",
+   "ref": "Ezek.24.26",
+   "type": "callback",
+   "reason": "Ezekiel 33:21-22 does not mark the fugitive's arrival as the fulfilment of 24:26-27, so the link is typed callback."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.33.21a",
+   "ref": "Ezek.24.26",
+   "note": "'בָּא־אֵלַי הַפָּלִיט' (Ezek 33:21) / 'יָבוֹא הַפָּלִיט אֵלֶיךָ' (Ezek 24:26); the opening of the mouth follows in 33:22 and 24:27",
+   "reason": "The note quoted words from Ezekiel 24:27 under the target 24:26 and spoke of fulfilment; it now quotes only the cited verse and the source."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.33.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אֶחָד הָיָה אַבְרָהָם … וַאֲנַחְנוּ רַבִּים' (33:24) states a contrast of number without comparative wording; the 'stronger claim' was the analyst's spelling-out of the argument."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.33.23a",
+   "ref": "Gen.15.7",
+   "note": "shared root: 'וַיִּירַשׁ אֶת־הָאָרֶץ' and 'לְמוֹרָשָׁה' (Ezek 33:24) / 'לְרִשְׁתָּהּ' (Gen 15:7), the land given to Abraham to possess",
+   "reason": "The note quoted 'לָרֶשְׁתָּהּ', a form that stands in neither verse; Genesis 15:7 reads 'לְרִשְׁתָּהּ'."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.36.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "'לֹא לְמַעַנְכֶם … כִּי אִם־לְשֵׁם־קָדְשִׁי' (36:22) is a plain not-X-but-Y statement of motive, which the governing rule excludes from rankings."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.37.9a",
+   "ref": "Gen.2.7",
+   "note": "shared root: 'וּפְחִי' and 'וְיִחְיוּ' (Ezek 37:9) / 'וַיִּפַּח' and 'נִשְׁמַת חַיִּים' (Gen 2:7), breath blown into a body so that it lives",
+   "reason": "The link rests on two shared roots (נפח and חיה) in the same sequence of breathing and coming to life; the note now quotes both forms and marks the shared root."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.36.8a",
+   "ref": "Gen.1.28",
+   "note": "shared root: 'וְרָבוּ וּפָרוּ' (Ezek 36:11) / 'פְּרוּ וּרְבוּ' (Gen 1:28), the pair of increase in reverse order",
+   "reason": "The note cited lemmas rather than the forms in the text and added 'of man and beast', which Genesis 1:28 does not say; it now quotes both forms and marks the shared root."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.37.26a",
+   "ref": "Lev.26.11",
+   "note": "'מִשְׁכָּנִי' (Ezek 37:27) / 'וְנָתַתִּי מִשְׁכָּנִי בְּתוֹכְכֶם' (Lev 26:11); the covenant formula that follows in Ezek 37:27 stands in Lev 26:12",
+   "reason": "The note quoted 'וְהָיִיתִי לָכֶם לֵאלֹהִים', which stands in Leviticus 26:12, not in the cited verse."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.38.1a",
+   "ref": "Ezek.27.13",
+   "note": "'מֶשֶׁךְ וְתֻבָל' (Ezek 38:2) / 'תֻּבַל וָמֶשֶׁךְ' (Ezek 27:13) among Tyre's traders; Beth-togarmah follows in Ezek 27:14",
+   "reason": "The note quoted 'בֵּית תּוֹגַרְמָה', which stands in Ezekiel 27:14, not in the cited verse."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.38.1a",
+   "ref": "Ezek.29.4",
+   "note": "'וְנָתַתִּי חַחִים בִּלְחָיֶיךָ' (Ezek 38:4) / 'וְנָתַתִּי חחיים בִּלְחָיֶיךָ' (Ezek 29:4, written form; read as in 38:4), said of Pharaoh",
+   "reason": "The note quoted the read form for Ezekiel 29:4, whose written text is 'חחיים' (confirmed by the OSHB WLC); both forms are now quoted."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.37.15a",
+   "finding": "The English line of Ezek 37:19 reads 'say into them' for 'דַּבֵּר אֲלֵהֶם'.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  }
+ ],
+ "unitemised": []
+}

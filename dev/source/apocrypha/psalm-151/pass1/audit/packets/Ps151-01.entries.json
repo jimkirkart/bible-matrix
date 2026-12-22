@@ -1,0 +1,328 @@
+[
+{
+"id": "Ps151.1.6a",
+"ref": "Ps151.1.6",
+"end": "Ps151.1.6",
+"heb": "Οὗτος ὁ ψαλμὸς ἰδιόγραφος εἰς Δαυεὶδ καὶ ἔξωθεν τοῦ ἀριθμοῦ, ὅτε ἐμονομάκησεν τῷ Γολιάδ",
+"gloss": "This psalm is written by his own hand for David, and outside the number, when he fought in single combat with Goliath",
+"claim": "The superscription states that this psalm is David's autograph, that it stands outside the number (of the psalms), and that it belongs to the time of his single combat with Goliath.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the psalter",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "heading in third person naming the psalm, author and occasion"
+},
+"setting": "Heading of the psalm in the Greek psalter, placed in this file under verse number 6 before verse 1.",
+"links": [
+{
+"ref": "1Sam.17.4",
+"type": "callback",
+"note": "the name Goliath: Γολιάδ ~ גלית",
+"to": [
+"1Sam.17.4a"
+]
+}
+],
+"divergence": "A longer Hebrew form of this psalm (Psalms 151A and 151B) is preserved in the Qumran Psalms Scroll 11QPs(a), with different content and order (unverified).",
+"flag": {
+"reason": "The file places this verse (numbered 6) before verse 1 and combines the superscription with the first line of the combat narrative; verse numbering is irregular."
+},
+"keyTerms": [
+{
+"lemma": "ἰδιόγραφος",
+"gloss": "written in one's own hand"
+},
+{
+"lemma": "ἀριθμός",
+"gloss": "number"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.6a -> 1Sam.17.4: Γολιάδ"
+]
+},
+{
+"id": "Ps151.1.6b",
+"ref": "Ps151.1.6",
+"end": "Ps151.1.6",
+"heb": "ἐξῆλθον εἰς συνάντησιν τῷ ἀλλοφύλῳ, καὶ ἐπικατηράσατό με ἐν τοῖς εἰδώλοις αὐτοῦ",
+"gloss": "I went out to meet the foreigner, and he cursed me by his idols",
+"claim": "David says he went out to meet the foreigner, who cursed him by his idols.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "unspecified (hearers of the psalm)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person song",
+"criterion": "first person narrative within poetic lines"
+},
+"setting": "Psalm presented as David's own composition concerning his single combat with Goliath.",
+"links": [
+{
+"ref": "1Sam.17.43",
+"type": "callback",
+"note": "the Philistine cursed David by his gods: ἐπικατηράσατό με ἐν τοῖς εἰδώλοις αὐτοῦ ~ ויקלל הפלשתי את דוד באלהיו",
+"to": [
+"1Sam.17.41a"
+]
+}
+],
+"divergence": "In the Greek order this line stands as verse 6; the Qumran Hebrew form differs (unverified).",
+"keyTerms": [
+{
+"lemma": "ἀλλόφυλος",
+"gloss": "foreigner, Philistine"
+},
+{
+"lemma": "ἐπικαταράομαι",
+"gloss": "curse"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.6b -> 1Sam.17.43: ἐπικατηράσατό με ἐν τοῖς εἰδώλοις αὐτοῦ"
+]
+},
+{
+"id": "Ps151.1.1a",
+"ref": "Ps151.1.1",
+"end": "Ps151.1.2",
+"heb": "Μικρὸς ἤμην ἐν τοῖς ἀδελφοῖς μου. καὶ νεώτερος ἐν τῷ οἴκῳ τοῦ πατρός μου … αἱ χεῖρές μου ἐποίησαν 'ὄργανον, οἱ δάκτυλοί μου ἥρμοσαν ψαλτήριον",
+"gloss": "Small was I among my brothers and youngest in the house of my father … my hands made an instrument, my fingers tuned a harp",
+"claim": "David says he was small among his brothers and the youngest in his father's house, shepherded his father's sheep, and made and tuned musical instruments with his hands.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "unspecified (hearers of the psalm)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "first-person song",
+"criterion": "first person past narration in parallel lines"
+},
+"setting": "Psalm presented as David's own composition concerning his single combat with Goliath.",
+"links": [
+{
+"ref": "1Sam.16.11",
+"type": "callback",
+"note": "the youngest, shepherding the flock: νεώτερος … ἐποίμαινον τὰ πρόβατα ~ הקטן והנה רעה בצאן",
+"to": [
+"1Sam.16.11a"
+]
+}
+],
+"flag": {
+"reason": "OCR: stray apostrophe before 'ὄργανον' in 1.2."
+},
+"keyTerms": [
+{
+"lemma": "μικρός",
+"gloss": "small"
+},
+{
+"lemma": "ποιμαίνω",
+"gloss": "shepherd"
+},
+{
+"lemma": "ψαλτήριον",
+"gloss": "harp"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.1a -> 1Sam.16.11: νεώτερος",
+"link_words_not_in_target: Ps151.1.1a -> 1Sam.16.11: ἐποίμαινον τὰ πρόβατα"
+]
+},
+{
+"id": "Ps151.1.3a",
+"ref": "Ps151.1.3",
+"end": "Ps151.1.4",
+"heb": "καὶ τίς ἀναγγελεῖ τῷ κυρίῳ μου; αὐτὸς Κύριος, αὐτὸς εἰσακούει … αὐτὸς ἐξαπέστειλεν τὸν ἄγγελον αὐτοῦ, καὶ ἤρέν με ἐκ τῶν προβάτων τοῦ πατρός μου, καὶ ἔχρισέν με ἐν τῷ ἐλαίῳ τῆς χρίσεως αὐτοῦ",
+"gloss": "And who will tell my lord? The Lord himself, he himself hears … he himself sent out his messenger and took me from the sheep of my father and anointed me with the oil of his anointing",
+"claim": "David says that the Lord himself hears him, and that the Lord sent his messenger, took him from his father's sheep and anointed him with his anointing oil.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "unspecified (hearers of the psalm)",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "first-person song",
+"criterion": "rhetorical question and answer, anaphora αὐτός"
+},
+"setting": "Psalm presented as David's own composition concerning his single combat with Goliath.",
+"links": [
+{
+"ref": "1Sam.16.13",
+"type": "callback",
+"note": "anointing with oil: ἔχρισέν με ἐν τῷ ἐλαίῳ ~ ויקח שמואל את קרן השמן וימשח אתו",
+"to": [
+"1Sam.16.13a"
+]
+},
+{
+"ref": "Ps.78.70",
+"type": "callback",
+"note": "taken from the sheepfolds: ἤρέν με ἐκ τῶν προβάτων ~ ויקחהו ממכלאת צאן",
+"to": [
+"Ps.78.70a"
+]
+}
+],
+"ambiguity": "'my lord' (τῷ κυρίῳ μου) in 1.3 may mean God or a human master; the answer 'the Lord himself' suggests God. 'His messenger' (τὸν ἄγγελον) is unnamed; it may refer to an angel or to a human envoy.",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "messenger, angel"
+},
+{
+"lemma": "χρίω",
+"gloss": "anoint"
+},
+{
+"lemma": "εἰσακούω",
+"gloss": "hear, heed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.3a -> 1Sam.16.13: ἔχρισέν με ἐν τῷ ἐλαίῳ",
+"link_words_not_in_target: Ps151.1.3a -> Ps.78.70: ἤρέν με ἐκ τῶν προβάτων"
+]
+},
+{
+"id": "Ps151.1.5a",
+"ref": "Ps151.1.5",
+"end": "Ps151.1.5",
+"heb": "οἱ ἀδελφοί μου καλοὶ καὶ μεγάλοι, καὶ οὐκ εὐδόκησεν ἐν αὐτοῖς Κύριος",
+"gloss": "my brothers were fine and tall, and the Lord did not take pleasure in them",
+"claim": "David says his brothers were handsome and tall, but the Lord was not pleased with them.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "unspecified (hearers of the psalm)",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "his brothers",
+"ref": "Ps151.1.5",
+"note": "fine and tall, yet the Lord did not take pleasure in them"
+},
+{
+"evaluator": "God (as reported by David)",
+"of": "David's brothers",
+"ref": "Ps151.1.5",
+"note": "οὐκ εὐδόκησεν ἐν αὐτοῖς Κύριος"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "first-person song",
+"criterion": "antithetic parallel line"
+},
+"setting": "Psalm presented as David's own composition concerning his single combat with Goliath.",
+"links": [
+{
+"ref": "1Sam.16.7",
+"type": "callback",
+"note": "rejection of the tall elder brother: μεγάλοι … οὐκ εὐδόκησεν ~ אל תבט אל מראהו ואל גבה קומתו כי מאסתיהו",
+"to": [
+"1Sam.16.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "καλός",
+"gloss": "fine, handsome"
+},
+{
+"lemma": "εὐδοκέω",
+"gloss": "take pleasure, approve"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.5a -> 1Sam.16.7: μεγάλοι",
+"link_words_not_in_target: Ps151.1.5a -> 1Sam.16.7: οὐκ εὐδόκησεν"
+]
+},
+{
+"id": "Ps151.1.7a",
+"ref": "Ps151.1.7",
+"end": "Ps151.1.7",
+"heb": "ἐγὼ δὲ σπασάμενος τὴν παρʼ αὐτοῦ μάχαιραν ἀπεκεφάλισα αὐτόν, καὶ ἤρα ὄνειδος ἐξ υἱῶν Ἰσραήλ",
+"gloss": "but I, drawing the sword from beside him, beheaded him, and took away reproach from the sons of Israel",
+"claim": "David says he drew the foreigner's own sword, beheaded him, and removed reproach from the sons of Israel.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "unspecified (hearers of the psalm)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person song",
+"criterion": "first person past narration"
+},
+"setting": "Psalm presented as David's own composition concerning his single combat with Goliath.",
+"links": [
+{
+"ref": "1Sam.17.51",
+"type": "callback",
+"note": "took his sword and cut off his head: σπασάμενος τὴν … μάχαιραν ἀπεκεφάλισα ~ ויקח את חרבו … ויכרת בה את ראשו",
+"to": [
+"1Sam.17.51a"
+]
+},
+{
+"ref": "1Sam.17.26",
+"type": "callback",
+"note": "removing reproach from Israel: ἤρα ὄνειδος ἐξ υἱῶν Ἰσραήλ ~ והסיר חרפה מעל ישראל",
+"to": [
+"1Sam.17.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀποκεφαλίζω",
+"gloss": "behead"
+},
+{
+"lemma": "ὄνειδος",
+"gloss": "reproach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Ps151.1.7a -> 1Sam.17.51: σπασάμενος τὴν",
+"link_words_not_in_target: Ps151.1.7a -> 1Sam.17.51: μάχαιραν ἀπεκεφάλισα",
+"link_words_not_in_target: Ps151.1.7a -> 1Sam.17.26: ἤρα ὄνειδος ἐξ υἱῶν Ἰσραήλ"
+]
+}
+]

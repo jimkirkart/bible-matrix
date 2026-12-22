@@ -1,0 +1,1294 @@
+[
+{
+"id": "2Thess.1.1a",
+"ref": "2Thess.1.1",
+"end": "2Thess.1.2",
+"heb": "Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρὶ ἡμῶν καὶ κυρίῳ Ἰησοῦ Χριστῷ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ ⸀πατρὸς καὶ κυρίου Ἰησοῦ Χριστοῦ",
+"gloss": "Paul and Silvanus and Timothy to the church of the Thessalonians in God our Father and the Lord Jesus Christ: grace to you and peace from God the Father and the Lord Jesus Christ",
+"claim": "Paul, Silvanus and Timothy again address the church of the Thessalonians in God the Father and the Lord Jesus Christ and wish them grace and peace from God the Father and the Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"links": [
+{
+"ref": "1Thess.1.1",
+"type": "repetition",
+"note": "Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρὶ … καὶ κυρίῳ Ἰησοῦ Χριστῷ",
+"to": [
+"1Thess.1.1a"
+]
+}
+],
+"divergence": "2Thess.1.2: πατρός (SBL) vs πατρὸς ἡμῶν; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "2Thess.1.3a",
+"ref": "2Thess.1.3",
+"end": "2Thess.1.4",
+"heb": "Εὐχαριστεῖν ὀφείλομεν τῷ θεῷ πάντοτε περὶ ὑμῶν … ὅτι ὑπεραυξάνει ἡ πίστις ὑμῶν καὶ πλεονάζει ἡ ἀγάπη … ὥστε ⸂αὐτοὺς ἡμᾶς⸃ ἐν ὑμῖν ⸀ἐγκαυχᾶσθαι ἐν ταῖς ἐκκλησίαις τοῦ θεοῦ ὑπὲρ τῆς ὑπομονῆς ὑμῶν καὶ πίστεως ἐν πᾶσιν τοῖς διωγμοῖς ὑμῶν",
+"gloss": "We ought to give thanks to God always concerning you … because your faith grows abundantly and the love … increases … so that we ourselves boast of you in the churches of God for your endurance and faith in all your persecutions",
+"claim": "The writers say they are bound to thank God for the Thessalonians because their faith is growing greatly and their mutual love increasing, so that the writers boast of them among the churches of God for their endurance and faith in all their persecutions and afflictions.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "the Thessalonian believers",
+"ref": "2Thess.1.4",
+"note": "boasted of among the churches of God for endurance and faith in persecutions"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter thanksgiving",
+"criterion": "εὐχαριστεῖν ὀφείλομεν period with ὅτι and ὥστε clauses"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε ⸂αὐτοὺς ἡμᾶς⸃ ἐν ὑμῖν ⸀ἐγκαυχᾶσθαι",
+"gloss": "so that we ourselves boast of you",
+"class": "result",
+"who": "Paul, Silvanus and Timothy"
+}
+],
+"metaCandidate": "Persecution of Thessalonian believers (local opposition; no external record named)",
+"keyTerms": [
+{
+"lemma": "ὀφείλω",
+"gloss": "ought"
+},
+{
+"lemma": "ὑπεραυξάνω",
+"gloss": "grow abundantly"
+},
+{
+"lemma": "ἐγκαυχάομαι",
+"gloss": "boast"
+},
+{
+"lemma": "διωγμός",
+"gloss": "persecution"
+}
+]
+},
+{
+"id": "2Thess.1.5a",
+"ref": "2Thess.1.5",
+"end": "2Thess.1.7",
+"heb": "ἔνδειγμα τῆς δικαίας κρίσεως τοῦ θεοῦ, εἰς τὸ καταξιωθῆναι ὑμᾶς τῆς βασιλείας τοῦ θεοῦ … εἴπερ δίκαιον παρὰ θεῷ ἀνταποδοῦναι τοῖς θλίβουσιν ὑμᾶς θλῖψιν καὶ ὑμῖν τοῖς θλιβομένοις ἄνεσιν μεθ’ ἡμῶν",
+"gloss": "evidence of the righteous judgment of God, so that you be counted worthy of the kingdom of God … since it is just with God to repay affliction to those who afflict you and to you who are afflicted rest with us",
+"claim": "The writers state that the Thessalonians' endurance is evidence of God's righteous judgment, that they be counted worthy of God's kingdom for which they suffer, since it is just with God to repay affliction to their afflicters and give rest to the afflicted at the revelation of the Lord Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "letter: theological reasoning",
+"criterion": "appositional ἔνδειγμα with εἰς τό purpose and εἴπερ ground"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ καταξιωθῆναι ὑμᾶς τῆς βασιλείας τοῦ θεοῦ",
+"gloss": "so that you be counted worthy of the kingdom of God",
+"class": "purpose",
+"who": "God (aim of his judgment)"
+},
+{
+"marker": "other",
+"heb": "εἴπερ δίκαιον παρὰ θεῷ ἀνταποδοῦναι",
+"gloss": "since it is just with God to repay",
+"class": "causal",
+"who": "God (stated ground of his repaying)"
+}
+],
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "καταξιόω",
+"gloss": "count worthy"
+},
+{
+"lemma": "ἀνταποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "ἄνεσις",
+"gloss": "rest"
+}
+]
+},
+{
+"id": "2Thess.1.7a",
+"ref": "2Thess.1.7",
+"end": "2Thess.1.10",
+"heb": "ἐν τῇ ἀποκαλύψει τοῦ κυρίου Ἰησοῦ ἀπ’ οὐρανοῦ μετ’ ἀγγέλων δυνάμεως αὐτοῦ ἐν ⸂φλογὶ πυρός⸃, διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσι θεὸν … οἵτινες δίκην τίσουσιν ὄλεθρον αἰώνιον ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ, ὅταν ἔλθῃ ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ",
+"gloss": "at the revelation of the Lord Jesus from heaven with the angels of his power in a flame of fire, giving vengeance to those who do not know God … who will pay the penalty of eternal destruction away from the face of the Lord and from the glory of his strength, when he comes to be glorified in his holy ones",
+"claim": "The writers state that the Lord Jesus will be revealed from heaven with his mighty angels in flaming fire, inflicting vengeance on those who do not know God and do not obey the gospel; they will suffer eternal destruction away from the Lord's presence and glory when he comes on that day to be glorified in his saints and marveled at among believers, including the Thessalonians who believed the writers' testimony.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_nature",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "letter: eschatological description",
+"criterion": "temporal ἐν τῇ ἀποκαλύψει with participle and relative clauses"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"links": [
+{
+"ref": "Isa.66.15",
+"type": "callback",
+"note": "the Lord coming in flame of fire to repay (בְּלַהֲבֵי־אֵשׁ; Greek OT ἐν φλογὶ πυρός); wording nearer the Greek OT, unverified",
+"to": [
+"Isa.66.15a"
+]
+},
+{
+"ref": "Jer.10.25",
+"type": "callback",
+"note": "those who do not know God (אֲשֶׁר לֹא־יְדָעוּךָ; τὰ μὴ εἰδότα σε); unverified",
+"to": [
+"Jer.10.22a"
+]
+},
+{
+"ref": "Isa.2.10",
+"type": "quotation",
+"note": "ἀπὸ προσώπου … κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ, near verbatim with the Greek OT (MT מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאֹנוֹ); unverified",
+"to": [
+"Isa.2.10a"
+]
+},
+{
+"ref": "Ps.89.8",
+"type": "callback",
+"note": "God glorified among the holy ones (Greek OT ἐνδοξαζόμενος ἐν βουλῇ ἁγίων); unverified",
+"to": [
+"Ps.89.6a"
+]
+},
+{
+"ref": "Ps.68.36",
+"type": "callback",
+"note": "God marveled at in his holy ones (Greek OT θαυμαστὸς ὁ θεὸς ἐν τοῖς ἁγίοις αὐτοῦ); unverified",
+"to": [
+"Ps.68.33a"
+]
+}
+],
+"divergence": "2Thess.1.8: ἐν φλογὶ πυρός (SBL) vs ἐν πυρὶ φλογός; unverified.",
+"flag": {
+"reason": "OT quotation/allusion wording agreement unverified; textual divergence unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἀποκάλυψις",
+"gloss": "revelation"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+},
+{
+"lemma": "ὄλεθρος",
+"gloss": "destruction"
+},
+{
+"lemma": "ἐνδοξάζομαι",
+"gloss": "be glorified"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 2Thess.1.7a -> Jer.10.25: τὰ μὴ εἰδότα σε",
+"link_words_in_neither: 2Thess.1.7a -> Ps.89.8: ἐνδοξαζόμενος ἐν βουλῇ ἁγίων",
+"link_words_not_in_target: 2Thess.1.7a -> Isa.66.15: ἐν φλογὶ πυρός",
+"link_words_not_in_target: 2Thess.1.7a -> Isa.2.10: ἀπὸ προσώπου",
+"link_words_not_in_target: 2Thess.1.7a -> Isa.2.10: κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτο",
+"link_words_not_in_target: 2Thess.1.7a -> Ps.68.36: θαυμαστὸς ὁ θεὸς ἐν τοῖς ἁγίοις αὐτοῦ"
+]
+},
+{
+"id": "2Thess.1.11a",
+"ref": "2Thess.1.11",
+"end": "2Thess.1.12",
+"heb": "εἰς ὃ καὶ προσευχόμεθα πάντοτε περὶ ὑμῶν, ἵνα ὑμᾶς ἀξιώσῃ τῆς κλήσεως ὁ θεὸς ἡμῶν … ὅπως ἐνδοξασθῇ τὸ ὄνομα τοῦ κυρίου ἡμῶν Ἰησοῦ ἐν ὑμῖν, καὶ ὑμεῖς ἐν αὐτῷ, κατὰ τὴν χάριν τοῦ θεοῦ ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ",
+"gloss": "to which end we also pray always for you, that our God may count you worthy of the calling … so that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and Lord Jesus Christ",
+"claim": "The writers say they always pray that God make the Thessalonians worthy of his calling and fulfil every good resolve and work of faith with power, so that the name of the Lord Jesus be glorified in them and they in him, according to the grace of God and the Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter: intercession report",
+"criterion": "προσευχόμεθα with ἵνα content and ὅπως purpose"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑμᾶς ἀξιώσῃ τῆς κλήσεως ὁ θεὸς ἡμῶν",
+"gloss": "that our God may count you worthy of the calling",
+"class": "content",
+"who": "Paul, Silvanus and Timothy (content of their prayer)"
+},
+{
+"marker": "hopos",
+"heb": "ὅπως ἐνδοξασθῇ τὸ ὄνομα τοῦ κυρίου ἡμῶν Ἰησοῦ ἐν ὑμῖν",
+"gloss": "so that the name of our Lord Jesus may be glorified in you",
+"class": "purpose",
+"who": "Paul, Silvanus and Timothy (aim of their prayer)"
+}
+],
+"ambiguity": "τοῦ θεοῦ ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ may name one or two persons.",
+"keyTerms": [
+{
+"lemma": "ἀξιόω",
+"gloss": "count worthy"
+},
+{
+"lemma": "κλῆσις",
+"gloss": "calling"
+},
+{
+"lemma": "ἐνδοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "2Thess.2.1a",
+"ref": "2Thess.2.1",
+"end": "2Thess.2.2",
+"heb": "Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί, ὑπὲρ τῆς παρουσίας τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ καὶ ἡμῶν ἐπισυναγωγῆς ἐπ’ αὐτόν, εἰς τὸ μὴ ταχέως σαλευθῆναι ὑμᾶς … μήτε διὰ πνεύματος μήτε διὰ λόγου μήτε δι’ ἐπιστολῆς ὡς δι’ ἡμῶν, ὡς ὅτι ἐνέστηκεν ἡ ἡμέρα τοῦ ⸀κυρίου",
+"gloss": "We ask you, brothers, concerning the coming of our Lord Jesus Christ and our gathering to him, that you not be quickly shaken … neither through a spirit nor through a word nor through a letter as through us, as that the day of the Lord has come",
+"claim": "The writers ask the Thessalonians, concerning the coming of the Lord Jesus Christ and their gathering to him, not to be quickly shaken or alarmed by a spirit, a word or a letter purporting to be from the writers, claiming that the day of the Lord has arrived.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"the_text",
+"reality"
+],
+"form": {
+"label": "letter: request with warning",
+"criterion": "ἐρωτῶμεν request formula with εἰς τὸ μή"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ μὴ ταχέως σαλευθῆναι ὑμᾶς",
+"gloss": "that you not be quickly shaken",
+"class": "negative_purpose",
+"who": "Paul, Silvanus and Timothy (aim of the request)"
+}
+],
+"divergence": "2Thess.2.2: κυρίου (SBL) vs Χριστοῦ; unverified.",
+"ambiguity": "Whether the writers know of an actual forged letter or only guard against the possibility (ὡς δι’ ἡμῶν) is not stated.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "παρουσία",
+"gloss": "coming"
+},
+{
+"lemma": "ἐπισυναγωγή",
+"gloss": "gathering"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "ἐνίστημι",
+"gloss": "be present"
+}
+]
+},
+{
+"id": "2Thess.2.3a",
+"ref": "2Thess.2.3",
+"end": "2Thess.2.4",
+"heb": "ὅτι ἐὰν μὴ ἔλθῃ ἡ ἀποστασία πρῶτον καὶ ἀποκαλυφθῇ ὁ ἄνθρωπος τῆς ⸀ἀνομίας, ὁ υἱὸς τῆς ἀπωλείας, ὁ ἀντικείμενος καὶ ὑπεραιρόμενος ἐπὶ πάντα λεγόμενον θεὸν ἢ σέβασμα, ὥστε αὐτὸν εἰς τὸν ναὸν τοῦ ⸀θεοῦ καθίσαι ἀποδεικνύντα ἑαυτὸν ὅτι ἔστιν θεός",
+"gloss": "because unless the apostasy comes first and the man of lawlessness is revealed, the son of destruction, the one who opposes and exalts himself over every so-called god or object of worship, so that he sits in the temple of God, showing himself that he is god",
+"claim": "The writers warn that no one should deceive them, because the day will not come unless the apostasy comes first and the man of lawlessness, the son of destruction, is revealed, who opposes and exalts himself above every so-called god or object of worship, taking his seat in the temple of God and proclaiming himself to be god.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "the man of lawlessness",
+"ref": "2Thess.2.3",
+"note": "son of destruction, opposing God and claiming to be god"
+}
+],
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "letter: eschatological instruction",
+"criterion": "prohibition μή τις … ἐξαπατήσῃ with elliptical conditional ἐὰν μή"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"priority": {
+"kind": "ranking",
+"heb": "ἡ ἀποστασία πρῶτον … ὑπεραιρόμενος ἐπὶ πάντα λεγόμενον θεὸν",
+"note": "sequence: the apostasy comes first, before the day; the lawless one exalts himself over every so-called god"
+},
+"links": [
+{
+"ref": "Dan.11.36",
+"type": "callback",
+"note": "the king who exalts himself over every god (וְיִתְגַּדֵּל עַל־כָּל־אֵל; Greek OT ὑψωθήσεται ἐπὶ πάντα θεόν); allusive, unverified",
+"to": [
+"Dan.11.36a"
+]
+}
+],
+"divergence": "2Thess.2.3: ἀνομίας (SBL) vs ἁμαρτίας; 2Thess.2.4: some manuscripts add ὡς θεόν before καθίσαι; unverified.",
+"metaCandidate": "Jerusalem temple (standing until 70 CE); Caligula's attempt to set up his statue (Josephus, Philo)",
+"ambiguity": "The apodosis of the conditional is unexpressed; the referent of 'the temple of God' is not specified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἀποστασία",
+"gloss": "apostasy"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "ἀπώλεια",
+"gloss": "destruction"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Thess.2.3a -> Dan.11.36: ὑψωθήσεται ἐπὶ πάντα θεόν"
+]
+},
+{
+"id": "2Thess.2.5a",
+"ref": "2Thess.2.5",
+"end": "2Thess.2.7",
+"heb": "οὐ μνημονεύετε ὅτι ἔτι ὢν πρὸς ὑμᾶς ταῦτα ἔλεγον ὑμῖν; καὶ νῦν τὸ κατέχον οἴδατε, εἰς τὸ ἀποκαλυφθῆναι αὐτὸν ἐν τῷ ⸀ἑαυτοῦ καιρῷ· τὸ γὰρ μυστήριον ἤδη ἐνεργεῖται τῆς ἀνομίας· μόνον ὁ κατέχων ἄρτι ἕως ἐκ μέσου γένηται",
+"gloss": "Do you not remember that while still with you I was telling you these things? And now you know what restrains, so that he be revealed in his own time; for the mystery of lawlessness is already at work; only the one restraining now, until he is out of the way",
+"claim": "Paul reminds them that he told them these things while with them, says they know what is restraining the lawless one so that he will be revealed at his proper time, and states that the mystery of lawlessness is already at work, only until the restrainer is removed.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"reality",
+"the_text"
+],
+"form": {
+"label": "letter: eschatological instruction",
+"criterion": "rhetorical question recalling prior oral teaching"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ ἀποκαλυφθῆναι αὐτὸν ἐν τῷ ⸀ἑαυτοῦ καιρῷ",
+"gloss": "so that he be revealed in his own time",
+"class": "purpose",
+"who": "not stated (the restraint's aim)"
+}
+],
+"links": [
+{
+"ref": "2Thess.2.3",
+"type": "back_reference",
+"note": "ταῦτα ἔλεγον ὑμῖν refers to the teaching on the apostasy and the lawless one",
+"to": [
+"2Thess.2.3a"
+]
+}
+],
+"ambiguity": "The restrainer (neuter τὸ κατέχον and masculine ὁ κατέχων) is not identified in the text.",
+"flag": {
+"reason": "sense of κατέχω here (restrain vs hold sway) and syntax of v.7 are uncertain"
+},
+"keyTerms": [
+{
+"lemma": "κατέχω",
+"gloss": "restrain"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "καιρός",
+"gloss": "time"
+}
+]
+},
+{
+"id": "2Thess.2.8a",
+"ref": "2Thess.2.8",
+"end": "2Thess.2.10",
+"heb": "καὶ τότε ἀποκαλυφθήσεται ὁ ἄνομος, ὃν ὁ κύριος ⸀Ἰησοῦς ⸀ἀνελεῖ τῷ πνεύματι τοῦ στόματος αὐτοῦ καὶ καταργήσει τῇ ἐπιφανείᾳ τῆς παρουσίας αὐτοῦ, οὗ ἐστιν ἡ παρουσία κατ’ ἐνέργειαν τοῦ Σατανᾶ … ἀνθ’ ὧν τὴν ἀγάπην τῆς ἀληθείας οὐκ ἐδέξαντο εἰς τὸ σωθῆναι αὐτούς",
+"gloss": "and then the lawless one will be revealed, whom the Lord Jesus will destroy with the breath of his mouth and abolish by the appearance of his coming, whose coming is according to the working of Satan … because they did not receive the love of the truth so as to be saved",
+"claim": "The writers state that the lawless one will then be revealed and the Lord Jesus will destroy him with the breath of his mouth and the manifestation of his coming; the lawless one's coming is by Satan's working with power, false signs and wonders and every wicked deception for those perishing, because they did not accept the love of the truth to be saved.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "the lawless one",
+"ref": "2Thess.2.9",
+"note": "his coming is by the working of Satan with lying signs and deception"
+},
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "those perishing",
+"ref": "2Thess.2.10",
+"note": "they did not receive the love of the truth"
+}
+],
+"subject": [
+"reality",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter: eschatological instruction",
+"criterion": "future indicatives with relative clauses and ἀνθ’ ὧν causal clause"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀνθ’ ὧν τὴν ἀγάπην τῆς ἀληθείας οὐκ ἐδέξαντο",
+"gloss": "because they did not receive the love of the truth",
+"class": "causal",
+"who": "those perishing"
+},
+{
+"marker": "other",
+"heb": "εἰς τὸ σωθῆναι αὐτούς",
+"gloss": "so as to be saved",
+"class": "purpose",
+"who": "those perishing (the refused aim)"
+}
+],
+"links": [
+{
+"ref": "Isa.11.4",
+"type": "callback",
+"note": "slaying the wicked with the breath of his lips (וּבְרוּחַ שְׂפָתָיו יָמִית רָשָׁע; Greek OT ἐν πνεύματι διὰ χειλέων ἀνελεῖ ἀσεβῆ); allusive, unverified",
+"to": [
+"Isa.11.1a"
+]
+}
+],
+"divergence": "2Thess.2.8: Ἰησοῦς bracketed/omitted in some; ἀνελεῖ (SBL) vs ἀναλοῖ / ἀναλώσει; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ἄνομος",
+"gloss": "lawless one"
+},
+{
+"lemma": "ἀναιρέω",
+"gloss": "destroy"
+},
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "appearance"
+},
+{
+"lemma": "ψεῦδος",
+"gloss": "falsehood"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Thess.2.8a -> Isa.11.4: ἐν πνεύματι διὰ χειλέων ἀνελεῖ ἀσεβῆ"
+]
+},
+{
+"id": "2Thess.2.11a",
+"ref": "2Thess.2.11",
+"end": "2Thess.2.12",
+"heb": "καὶ διὰ τοῦτο ⸀πέμπει αὐτοῖς ὁ θεὸς ἐνέργειαν πλάνης εἰς τὸ πιστεῦσαι αὐτοὺς τῷ ψεύδει, ἵνα κριθῶσιν ⸀πάντες οἱ μὴ πιστεύσαντες τῇ ἀληθείᾳ ἀλλὰ εὐδοκήσαντες ⸀τῇ ἀδικίᾳ",
+"gloss": "and for this reason God sends them a working of error so that they believe the lie, so that all may be judged who did not believe the truth but took pleasure in unrighteousness",
+"claim": "The writers state that for this reason God sends them a working of delusion so that they believe the lie, in order that all who did not believe the truth but delighted in unrighteousness may be judged.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter: theological statement",
+"criterion": "διὰ τοῦτο ground with εἰς τό and ἵνα clauses"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο ⸀πέμπει αὐτοῖς ὁ θεὸς",
+"gloss": "for this reason God sends them",
+"class": "causal",
+"who": "God (stated reason for his action)"
+},
+{
+"marker": "other",
+"heb": "εἰς τὸ πιστεῦσαι αὐτοὺς τῷ ψεύδει",
+"gloss": "so that they believe the lie",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "hina",
+"heb": "ἵνα κριθῶσιν ⸀πάντες οἱ μὴ πιστεύσαντες τῇ ἀληθείᾳ",
+"gloss": "so that all who did not believe the truth may be judged",
+"class": "purpose",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "πλάνη",
+"gloss": "error"
+},
+{
+"lemma": "ψεῦδος",
+"gloss": "lie"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "unrighteousness"
+}
+]
+},
+{
+"id": "2Thess.2.13a",
+"ref": "2Thess.2.13",
+"end": "2Thess.2.14",
+"heb": "Ἡμεῖς δὲ ὀφείλομεν εὐχαριστεῖν τῷ θεῷ πάντοτε περὶ ὑμῶν, ἀδελφοὶ ἠγαπημένοι ὑπὸ κυρίου, ὅτι εἵλατο ὑμᾶς ὁ θεὸς ⸀ἀπαρχὴν εἰς σωτηρίαν ἐν ἁγιασμῷ πνεύματος καὶ πίστει ἀληθείας, εἰς ⸀ὃ ἐκάλεσεν ὑμᾶς διὰ τοῦ εὐαγγελίου ἡμῶν",
+"gloss": "But we ought to give thanks to God always concerning you, brothers beloved by the Lord, because God chose you as firstfruits for salvation in sanctification of the Spirit and faith in the truth, to which he called you through our gospel",
+"claim": "The writers say they must always thank God for the Thessalonians, beloved by the Lord, because God chose them as firstfruits for salvation through sanctification by the Spirit and belief in the truth, calling them to it through the writers' gospel to obtain the glory of the Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "the Thessalonian believers",
+"ref": "2Thess.2.13",
+"note": "brothers beloved by the Lord, chosen by God"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "letter: second thanksgiving",
+"criterion": "ὀφείλομεν εὐχαριστεῖν with ὅτι clause"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς περιποίησιν δόξης τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+"gloss": "for obtaining the glory of our Lord Jesus Christ",
+"class": "purpose",
+"who": "God (aim of his calling)"
+}
+],
+"links": [
+{
+"ref": "2Thess.1.3",
+"type": "repetition",
+"note": "Εὐχαριστεῖν ὀφείλομεν τῷ θεῷ πάντοτε περὶ ὑμῶν",
+"to": [
+"2Thess.1.3a"
+]
+}
+],
+"divergence": "2Thess.2.13: ἀπαρχήν (SBL) vs ἀπ’ ἀρχῆς ('from the beginning'); 2Thess.2.14 ὃ vs ὃ καί; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "αἱρέομαι",
+"gloss": "choose"
+},
+{
+"lemma": "ἀπαρχή",
+"gloss": "firstfruits"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+},
+{
+"lemma": "καλέω",
+"gloss": "call"
+}
+]
+},
+{
+"id": "2Thess.2.15a",
+"ref": "2Thess.2.15",
+"end": "2Thess.2.15",
+"heb": "ἄρα οὖν, ἀδελφοί, στήκετε, καὶ κρατεῖτε τὰς παραδόσεις ἃς ἐδιδάχθητε εἴτε διὰ λόγου εἴτε δι’ ἐπιστολῆς ἡμῶν",
+"gloss": "So then, brothers, stand firm, and hold fast the traditions which you were taught, whether by word or by our letter",
+"claim": "The writers command the Thessalonians to stand firm and hold the traditions they were taught, whether by spoken word or by the writers' letter.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "letter: exhortation",
+"criterion": "ἄρα οὖν inference with imperatives"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"ambiguity": "Which letter is meant by δι’ ἐπιστολῆς ἡμῶν is not stated.",
+"keyTerms": [
+{
+"lemma": "παράδοσις",
+"gloss": "tradition"
+},
+{
+"lemma": "κρατέω",
+"gloss": "hold fast"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+}
+]
+},
+{
+"id": "2Thess.2.16a",
+"ref": "2Thess.2.16",
+"end": "2Thess.2.17",
+"heb": "Αὐτὸς δὲ ὁ κύριος ἡμῶν Ἰησοῦς Χριστὸς καὶ ⸀θεὸς ⸀ὁ πατὴρ ἡμῶν, ὁ ἀγαπήσας ἡμᾶς καὶ δοὺς παράκλησιν αἰωνίαν καὶ ἐλπίδα ἀγαθὴν ἐν χάριτι, παρακαλέσαι ὑμῶν τὰς καρδίας καὶ ⸀στηρίξαι",
+"gloss": "Now may our Lord Jesus Christ himself and God our Father, who loved us and gave eternal comfort and good hope by grace, encourage your hearts and establish them",
+"claim": "The writers pray that the Lord Jesus Christ and God the Father, who loved them and gave eternal comfort and good hope by grace, encourage their hearts and strengthen them in every good work and word.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter: wish-prayer",
+"criterion": "optatives παρακαλέσαι, στηρίξαι"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"keyTerms": [
+{
+"lemma": "παράκλησις",
+"gloss": "comfort"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+},
+{
+"lemma": "στηρίζω",
+"gloss": "establish"
+}
+]
+},
+{
+"id": "2Thess.3.1a",
+"ref": "2Thess.3.1",
+"end": "2Thess.3.2",
+"heb": "Τὸ λοιπὸν προσεύχεσθε, ἀδελφοί, περὶ ἡμῶν, ἵνα ὁ λόγος τοῦ κυρίου τρέχῃ καὶ δοξάζηται καθὼς καὶ πρὸς ὑμᾶς, καὶ ἵνα ῥυσθῶμεν ἀπὸ τῶν ἀτόπων καὶ πονηρῶν ἀνθρώπων, οὐ γὰρ πάντων ἡ πίστις",
+"gloss": "Finally, pray, brothers, for us, that the word of the Lord may run and be glorified just as also among you, and that we may be rescued from perverse and evil men, for not all have faith",
+"claim": "The writers ask the Thessalonians to pray that the word of the Lord spread rapidly and be honored as among them, and that the writers be rescued from perverse and evil people, for not all have faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "certain opponents",
+"ref": "2Thess.3.2",
+"note": "perverse and evil people"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter: prayer request",
+"criterion": "imperative προσεύχεσθε with two ἵνα clauses"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁ λόγος τοῦ κυρίου τρέχῃ καὶ δοξάζηται",
+"gloss": "that the word of the Lord may run and be glorified",
+"class": "content",
+"who": "the Thessalonians (content of requested prayer)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ῥυσθῶμεν ἀπὸ τῶν ἀτόπων καὶ πονηρῶν ἀνθρώπων",
+"gloss": "that we may be rescued from perverse and evil men",
+"class": "content",
+"who": "the Thessalonians (content of requested prayer)"
+}
+],
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "τρέχω",
+"gloss": "run"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "ἄτοπος",
+"gloss": "perverse"
+}
+]
+},
+{
+"id": "2Thess.3.3a",
+"ref": "2Thess.3.3",
+"end": "2Thess.3.5",
+"heb": "πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει ὑμᾶς καὶ φυλάξει ἀπὸ τοῦ πονηροῦ. πεποίθαμεν δὲ ἐν κυρίῳ ἐφ’ ὑμᾶς … ὁ δὲ κύριος κατευθύναι ὑμῶν τὰς καρδίας εἰς τὴν ἀγάπην τοῦ θεοῦ",
+"gloss": "But faithful is the Lord, who will establish you and guard you from the evil one. And we are confident in the Lord about you … And may the Lord direct your hearts into the love of God",
+"claim": "The writers affirm that the Lord is faithful and will strengthen and guard them from the evil one, express confidence that they do and will do what is commanded, and pray that the Lord direct their hearts to the love of God and the endurance of Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter: assurance and wish-prayer",
+"criterion": "nominal assertion, confidence formula, optative"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"ambiguity": "ἀπὸ τοῦ πονηροῦ may be 'from evil' or 'from the evil one'.",
+"keyTerms": [
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "φυλάσσω",
+"gloss": "guard"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil, evil one"
+},
+{
+"lemma": "κατευθύνω",
+"gloss": "direct"
+}
+]
+},
+{
+"id": "2Thess.3.6a",
+"ref": "2Thess.3.6",
+"end": "2Thess.3.6",
+"heb": "Παραγγέλλομεν δὲ ὑμῖν, ἀδελφοί, ἐν ὀνόματι τοῦ κυρίου ⸀ἡμῶν Ἰησοῦ Χριστοῦ στέλλεσθαι ὑμᾶς ἀπὸ παντὸς ἀδελφοῦ ἀτάκτως περιπατοῦντος καὶ μὴ κατὰ τὴν παράδοσιν ἣν ⸀παρελάβοσαν παρ’ ἡμῶν",
+"gloss": "We command you, brothers, in the name of our Lord Jesus Christ, to keep away from every brother walking in a disorderly way and not according to the tradition which they received from us",
+"claim": "The writers command in the name of the Lord Jesus Christ that the Thessalonians keep away from any brother who lives in idleness and not according to the tradition received from the writers.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"law"
+],
+"form": {
+"label": "letter: command",
+"criterion": "παραγγέλλομεν … ἐν ὀνόματι command formula"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"divergence": "2Thess.3.6: παρελάβοσαν (SBL) vs παρελάβετε / παρέλαβον; ἡμῶν bracketed; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "παραγγέλλω",
+"gloss": "command"
+},
+{
+"lemma": "στέλλω",
+"gloss": "keep away"
+},
+{
+"lemma": "ἀτάκτως",
+"gloss": "disorderly"
+},
+{
+"lemma": "παράδοσις",
+"gloss": "tradition"
+}
+]
+},
+{
+"id": "2Thess.3.7a",
+"ref": "2Thess.3.7",
+"end": "2Thess.3.9",
+"heb": "αὐτοὶ γὰρ οἴδατε πῶς δεῖ μιμεῖσθαι ἡμᾶς … ἀλλ’ ἐν κόπῳ καὶ μόχθῳ ⸂νυκτὸς καὶ ἡμέρας⸃ ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν· οὐχ ὅτι οὐκ ἔχομεν ἐξουσίαν, ἀλλ’ ἵνα ἑαυτοὺς τύπον δῶμεν ὑμῖν εἰς τὸ μιμεῖσθαι ἡμᾶς",
+"gloss": "For you yourselves know how you must imitate us … but in toil and labor night and day working so as not to burden any of you; not that we do not have authority, but so that we might give ourselves as a model to you, so that you imitate us",
+"claim": "The writers remind them that they were not idle among them nor ate anyone's bread without paying, but worked night and day so as not to burden anyone, not lacking the right to support but to give themselves as a model to imitate.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "themselves",
+"ref": "2Thess.3.7",
+"note": "not disorderly; a model for imitation"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter: autobiographical example",
+"criterion": "appeal to readers' knowledge with denial and ἵνα clause"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "other",
+"heb": "πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν",
+"gloss": "so as not to burden any of you",
+"class": "negative_purpose",
+"who": "Paul, Silvanus and Timothy"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἑαυτοὺς τύπον δῶμεν ὑμῖν εἰς τὸ μιμεῖσθαι ἡμᾶς",
+"gloss": "so that we might give ourselves as a model to you, for you to imitate us",
+"class": "purpose",
+"who": "Paul, Silvanus and Timothy"
+}
+],
+"links": [
+{
+"ref": "1Thess.2.9",
+"type": "repetition",
+"note": "νυκτὸς καὶ ἡμέρας ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν",
+"to": [
+"1Thess.2.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μιμέομαι",
+"gloss": "imitate"
+},
+{
+"lemma": "μόχθος",
+"gloss": "labor"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "τύπος",
+"gloss": "model"
+}
+]
+},
+{
+"id": "2Thess.3.10a",
+"ref": "2Thess.3.10",
+"end": "2Thess.3.10",
+"heb": "καὶ γὰρ ὅτε ἦμεν πρὸς ὑμᾶς, τοῦτο παρηγγέλλομεν ὑμῖν, ὅτι εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω",
+"gloss": "For indeed when we were with you, we were commanding you this: that if anyone is not willing to work, let him not eat either",
+"claim": "The writers recall that while with them they commanded that whoever is unwilling to work should not eat.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"law"
+],
+"form": {
+"label": "letter: recalled command (casuistic)",
+"criterion": "recalled command in εἰ τις … μηδὲ ἐσθιέτω form"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"keyTerms": [
+{
+"lemma": "ἐργάζομαι",
+"gloss": "work"
+},
+{
+"lemma": "ἐσθίω",
+"gloss": "eat"
+},
+{
+"lemma": "παραγγέλλω",
+"gloss": "command"
+}
+]
+},
+{
+"id": "2Thess.3.11a",
+"ref": "2Thess.3.11",
+"end": "2Thess.3.13",
+"heb": "ἀκούομεν γάρ τινας περιπατοῦντας ἐν ὑμῖν ἀτάκτως, μηδὲν ἐργαζομένους ἀλλὰ περιεργαζομένους· τοῖς δὲ τοιούτοις παραγγέλλομεν καὶ παρακαλοῦμεν ⸂ἐν κυρίῳ Ἰησοῦ Χριστῷ⸃ ἵνα μετὰ ἡσυχίας ἐργαζόμενοι τὸν ἑαυτῶν ἄρτον ἐσθίωσιν",
+"gloss": "For we hear that some are walking among you in a disorderly way, working at nothing but being busybodies; to such we command and exhort in the Lord Jesus Christ that working with quietness they eat their own bread",
+"claim": "The writers say they hear that some among them live idly, not working but meddling, and command such people in the Lord Jesus Christ to work quietly and eat their own bread, while the rest are not to grow weary of doing good.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"evaluations": [
+{
+"evaluator": "Paul, Silvanus and Timothy",
+"of": "some among the Thessalonians",
+"ref": "2Thess.3.11",
+"note": "living in a disorderly way, not working but being busybodies"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "letter: command",
+"criterion": "report (ἀκούομεν) followed by παραγγέλλομεν … ἵνα"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μετὰ ἡσυχίας ἐργαζόμενοι τὸν ἑαυτῶν ἄρτον ἐσθίωσιν",
+"gloss": "that working with quietness they eat their own bread",
+"class": "content",
+"who": "Paul, Silvanus and Timothy (content of the command)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀτάκτως",
+"gloss": "disorderly"
+},
+{
+"lemma": "περιεργάζομαι",
+"gloss": "be a busybody"
+},
+{
+"lemma": "ἡσυχία",
+"gloss": "quietness"
+},
+{
+"lemma": "ἄρτος",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "2Thess.3.14a",
+"ref": "2Thess.3.14",
+"end": "2Thess.3.15",
+"heb": "Εἰ δέ τις οὐχ ὑπακούει τῷ λόγῳ ἡμῶν διὰ τῆς ἐπιστολῆς, τοῦτον σημειοῦσθε, ⸀μὴ ⸀συναναμίγνυσθαι αὐτῷ, ἵνα ἐντραπῇ· καὶ μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν",
+"gloss": "If anyone does not obey our word through the letter, mark this one, not to associate with him, so that he may be ashamed; and do not regard him as an enemy, but admonish him as a brother",
+"claim": "The writers instruct that anyone who does not obey their word in this letter be marked and not associated with, so that he may be ashamed, yet not regarded as an enemy but admonished as a brother.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "letter: casuistic instruction",
+"criterion": "εἰ δέ τις condition with imperatives"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐντραπῇ",
+"gloss": "so that he may be ashamed",
+"class": "purpose",
+"who": "the Thessalonian church (aim of the discipline)"
+}
+],
+"divergence": "2Thess.3.14: μὴ συναναμίγνυσθαι (SBL) vs καὶ μὴ συναναμίγνυσθε; unverified.",
+"flag": {
+"reason": "textual divergence recorded from memory, unverified"
+},
+"keyTerms": [
+{
+"lemma": "ὑπακούω",
+"gloss": "obey"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "σημειόω",
+"gloss": "mark"
+},
+{
+"lemma": "ἐντρέπω",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "2Thess.3.16a",
+"ref": "2Thess.3.16",
+"end": "2Thess.3.16",
+"heb": "Αὐτὸς δὲ ὁ κύριος τῆς εἰρήνης δῴη ὑμῖν τὴν εἰρήνην διὰ παντὸς ἐν παντὶ τρόπῳ. ὁ κύριος μετὰ πάντων ὑμῶν",
+"gloss": "Now may the Lord of peace himself give you peace at all times in every way. The Lord be with all of you",
+"claim": "The writers pray that the Lord of peace give them peace always and in every way, and that the Lord be with them all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul (with Silvanus and Timothy)",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "letter closing: wish-prayer",
+"criterion": "optative δῴη and verbless blessing"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"keyTerms": [
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "κύριος",
+"gloss": "Lord"
+}
+]
+},
+{
+"id": "2Thess.3.17a",
+"ref": "2Thess.3.17",
+"end": "2Thess.3.18",
+"heb": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου, ὅ ἐστιν σημεῖον ἐν πάσῃ ἐπιστολῇ· οὕτως γράφω. ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ πάντων ⸀ὑμῶν",
+"gloss": "The greeting with my own hand, of Paul, which is a sign in every letter; thus I write. The grace of our Lord Jesus Christ be with all of you",
+"claim": "Paul writes the greeting in his own hand and says this is the sign in every letter, the way he writes, and pronounces the grace of the Lord Jesus Christ on them all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the church of the Thessalonians",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "letter closing: autograph and benediction",
+"criterion": "autograph formula with authentication note and grace wish"
+},
+"setting": "Second letter of Paul, Silvanus and Timothy to the church of the Thessalonians (2Thess.1.1), who are under persecutions (2Thess.1.4) and unsettled by a claim that the day of the Lord has come (2Thess.2.2)",
+"links": [
+{
+"ref": "Col.4.18",
+"type": "formula",
+"note": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου",
+"to": [
+"Col.4.18a"
+]
+},
+{
+"ref": "1Cor.16.21",
+"type": "formula",
+"note": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου",
+"to": [
+"1Cor.16.19a"
+]
+},
+{
+"ref": "1Thess.5.28",
+"type": "repetition",
+"note": "ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μεθ’ ὑμῶν",
+"to": [
+"1Thess.5.25a"
+]
+},
+{
+"ref": "2Thess.2.2",
+"type": "back_reference",
+"note": "the authenticating sign answers the letter 'as through us' (δι’ ἐπιστολῆς ὡς δι’ ἡμῶν)",
+"to": [
+"2Thess.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀσπασμός",
+"gloss": "greeting"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+}
+]
+}
+]

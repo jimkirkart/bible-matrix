@@ -1,0 +1,1055 @@
+[
+ {
+  "unit": "Ps.60.8a>Ps.108.8a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.108.8a",
+  "to": "Ps.60.8a",
+  "type": "repetition",
+  "keep_note": "Ps 60.7-14 recurs nearly verbatim in Ps 108.7-14",
+  "reason": "Ps 108.8-10 reproduces Ps 60.8-10 almost verbatim (אֱלֹהִים דִּבֶּר בְּקָדְשׁוֹ אֶעְלֹזָה אֲחַלְּקָה שְׁכֶם), and Ps 108 as a whole joins Ps 57.8-12 to Ps 60.7-14, so the dependence runs from Ps 108 to Ps 60 and the existing repetition link already records it; the moved note's wider extent (60.7-14 ≈ 108.7-14) is retained."
+ },
+ {
+  "unit": "Ps.60.11a>Ps.108.11a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.108.11a",
+  "to": "Ps.60.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 108.11-14 reproduces Ps 60.11-14 (מִי יֹבִלֵנִי עִיר ... בֵּאלֹהִים נַעֲשֶׂה־חָיִל וְהוּא יָבוּס צָרֵינוּ), and the existing repetition link already records this with fuller wording than the moved note \"parallel text\"."
+ },
+ {
+  "unit": "Ps.62.1a>1Chr.16.39a>callback",
+  "outcome": "parallel, no direction",
+  "from": "1Chr.16.39a",
+  "to": "Ps.62.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Both passages name Jeduthun (יְדוּתוּן / וִידוּתוּן) as a temple musician, but 1 Chr 16.41-42 makes no reference to Ps 62 and the superscription לַמְנַצֵּחַ עַל־יְדוּתוּן shows no dependence on Chronicles; the shared name reflects a common musical tradition without direction."
+ },
+ {
+  "unit": "Ps.62.2a>Ps.62.6a>repetition",
+  "outcome": "confirmed",
+  "from": "Ps.62.6a",
+  "to": "Ps.62.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Within Ps 62 the refrain of v. 6-7 (אַךְ לֵאלֹהִים דּוֹמִּי נַפְשִׁי כִּי־מִמֶּנּוּ תִּקְוָתִי) takes up v. 2-3 (אַךְ אֶל־אֱלֹהִים דּוּמִיָּה נַפְשִׁי מִמֶּנּוּ יְשׁוּעָתִי), so the later verse refers back to the earlier."
+ },
+ {
+  "unit": "Ps.62.2a>Ps.62.6a>repetition#2",
+  "outcome": "merge confirmed",
+  "from": "Ps.62.6a",
+  "to": "Ps.62.2a",
+  "type": "repetition",
+  "keep_note": "אַךְ־הוּא צוּרִי וִישׁוּעָתִי מִשְׂגַּבִּי לֹא אֶמּוֹט",
+  "reason": "The existing link already records the repetition of Ps 62.2-3 in Ps 62.6-7, but its note cites only v. 2/6; the moved note's wording for v. 3/7 (אַךְ־הוּא צוּרִי וִישׁוּעָתִי מִשְׂגַּבִּי לֹא אֶמּוֹט) is retained."
+ },
+ {
+  "unit": "Ps.71.19a>Ps.77.12a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.77.12a",
+  "to": "Ps.71.19a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 77.14 asks מִי־אֵל גָּדוֹל כֵּאלֹהִים and Ps 71.19 asks אֱלֹהִים מִי כָמוֹךָ; the wording differs and both use the stock incomparability question, so neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.78.44a>Ps.105.29a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.105.29a",
+  "to": "Ps.78.44a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 105.36 וַיַּךְ כָּל־בְּכוֹר בְּאַרְצָם רֵאשִׁית לְכָל־אוֹנָם takes up Ps 78.51 וַיַּךְ כָּל־בְּכוֹר בְּמִצְרָיִם רֵאשִׁית אוֹנִים, and the existing link carries the same note in reversed order, so absorbing the moved link loses nothing."
+ },
+ {
+  "unit": "Ps.80.2a>Ps.80.5a>repetition",
+  "outcome": "confirmed",
+  "from": "Ps.80.5a",
+  "to": "Ps.80.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 80.8 אֱלֹהִים צְבָאוֹת הֲשִׁיבֵנוּ וְהָאֵר פָּנֶיךָ וְנִוָּשֵׁעָה repeats the refrain of Ps 80.4 אֱלֹהִים הֲשִׁיבֵנוּ וְהָאֵר פָּנֶיךָ וְנִוָּשֵׁעָה with an expanded divine title, so the later refrain refers back to the earlier."
+ },
+ {
+  "unit": "Ps.80.5a>Ps.80.18a>repetition",
+  "outcome": "confirmed",
+  "from": "Ps.80.18a",
+  "to": "Ps.80.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 80.20 יְהוָה אֱלֹהִים צְבָאוֹת הֲשִׁיבֵנוּ הָאֵר פָּנֶיךָ וְנִוָּשֵׁעָה repeats the refrain of Ps 80.8 with the further expanded title, so the later refrain refers back to the earlier."
+ },
+ {
+  "unit": "Ps.82.5a>John.10.34a>quotation",
+  "outcome": "merge confirmed",
+  "from": "John.10.34a",
+  "to": "Ps.82.5a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "John 10.34 quotes Ps 82.6 under the formula γεγραμμένον ἐν τῷ νόμῳ ὑμῶν: Ἐγὼ εἶπα· Θεοί ἐστε = אֲנִי־אָמַרְתִּי אֱלֹהִים אַתֶּם; the existing quotation link already records this verbatim agreement."
+ },
+ {
+  "unit": "Ps.90.3a>2Pet.3.8a>callback",
+  "outcome": "merge confirmed",
+  "from": "2Pet.3.8a",
+  "to": "Ps.90.3a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "2 Pet 3.8 καὶ χίλια ἔτη ὡς ἡμέρα μία takes up Ps 90.4 כִּי אֶלֶף שָׁנִים בְּעֵינֶיךָ כְּיוֹם, and the existing callback link already records this wording together with the reversed clause."
+ },
+ {
+  "unit": "Ps.91.9a>Matt.4.5a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.4.5a",
+  "to": "Ps.91.9a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 4.6 quotes Ps 91.11-12 under γέγραπται (Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ = כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ), and the existing quotation link already records the same wording."
+ },
+ {
+  "unit": "Ps.91.9a>Luke.4.9a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Luke.4.9a",
+  "to": "Ps.91.9a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Luke 4.10-11 quotes Ps 91.11-12 under γέγραπται (τοῦ διαφυλάξαι σε = לִשְׁמָרְךָ; ἐπὶ χειρῶν ἀροῦσίν σε = עַל־כַּפַּיִם יִשָּׂאוּנְךָ), and the two existing quotation links already record both verses."
+ },
+ {
+  "unit": "Ps.93.1a>Ps.96.10a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.96.10a",
+  "to": "Ps.93.1a",
+  "type": "repetition",
+  "keep_note": "יְהוָה מָלָךְ ... אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט",
+  "reason": "Ps 96.10 joins יְהוָה מָלָךְ and אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט exactly as Ps 93.1 does; the existing link records only the second clause, so the moved note with the acclamation is retained."
+ },
+ {
+  "unit": "Ps.93.1a>Ps.97.1a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.97.1a",
+  "to": "Ps.93.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 97.1 and Ps 93.1 share only the opening acclamation יְהוָה מָלָךְ, a stock formula of the kingship psalms (also Ps 96.10, 99.1), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.95.7a>Heb.3.7a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.3.7a",
+  "to": "Ps.95.7a",
+  "type": "quotation",
+  "keep_note": "Hebrews quotes Ps 95.7b-11",
+  "reason": "Heb 3.7-11 quotes Ps 95.7b-11 under καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον (Σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε = הַיּוֹם אִם־בְּקֹלוֹ תִשְׁמָעוּ); the existing links cover the individual verses, and the moved note giving the full extent is retained."
+ },
+ {
+  "unit": "Ps.96.1a>1Chr.16.23a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.23a",
+  "to": "Ps.96.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.23-27 reproduces Ps 96.1b-6 (שִׁירוּ לַיהוָה כָּל־הָאָרֶץ בַּשְּׂרוּ מִיּוֹם־אֶל־יוֹם יְשׁוּעָתוֹ) within a song composed of Ps 105, 96 and 106, so Chronicles depends on the psalm; the existing link already records this with the variant עֹז וְחֶדְוָה בִּמְקֹמוֹ."
+ },
+ {
+  "unit": "Ps.96.4a>1Chr.16.23a>repetition",
+  "outcome": "confirmed",
+  "from": "1Chr.16.23a",
+  "to": "Ps.96.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.25-26 reproduces Ps 96.4-5 verbatim (כִּי גָדוֹל יְהוָה וּמְהֻלָּל מְאֹד ... וַיהוָה שָׁמַיִם עָשָׂה) within a song assembled from Ps 105, 96 and 106, so the Chronicler takes up the psalm."
+ },
+ {
+  "unit": "Ps.96.7a>1Chr.16.28a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.28a",
+  "to": "Ps.96.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.28-30 reproduces Ps 96.7-10a (הָבוּ לַיהוָה מִשְׁפְּחוֹת עַמִּים הָבוּ לַיהוָה כָּבוֹד וָעֹז), and the existing link already records this with the variant וּבֹאוּ לְפָנָיו for וּבֹאוּ לְחַצְרוֹתָיו."
+ },
+ {
+  "unit": "Ps.96.10a>Ps.98.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.98.7a",
+  "to": "Ps.96.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 98.7-9 shares יִרְעַם הַיָּם וּמְלֹאוֹ and כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק וְעַמִּים with Ps 96.11-13, and the two existing links already record both lines."
+ },
+ {
+  "unit": "Ps.96.10a>1Chr.16.31a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.31a",
+  "to": "Ps.96.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.31-33 reproduces Ps 96.10-13 in rearranged order (יִשְׂמְחוּ הַשָּׁמַיִם וְתָגֵל הָאָרֶץ ... יְהוָה מָלָךְ ... כִּי־בָא לִשְׁפּוֹט אֶת־הָאָרֶץ), and the existing link already records the rearrangement and the omission of יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק."
+ },
+ {
+  "unit": "Ps.99.1a>Ps.99.4a>repetition",
+  "outcome": "confirmed",
+  "from": "Ps.99.4a",
+  "to": "Ps.99.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Within Ps 99 the refrain קָדוֹשׁ הוּא of v. 5 repeats that of v. 3, so the later verse takes up the earlier."
+ },
+ {
+  "unit": "Ps.102.24a>Heb.1.10a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.1.10a",
+  "to": "Ps.102.24a",
+  "type": "quotation",
+  "keep_note": "Hebrews quotes Ps 102.26-28 (κατ’ ἀρχάς ... σὺ δὲ ὁ αὐτὸς εἶ)",
+  "reason": "Heb 1.10-12 quotes Ps 102.26-28 (Σὺ κατ’ ἀρχάς ... τὴν γῆν ἐθεμελίωσας = לְפָנִים הָאָרֶץ יָסַדְתָּ; σὺ δὲ ὁ αὐτὸς εἶ = וְאַתָּה־הוּא); the existing links cover single verses, and the moved note giving the full extent is retained."
+ },
+ {
+  "unit": "Ps.104.1a>Heb.1.7a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.1.7a",
+  "to": "Ps.104.1a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 1.7 quotes Ps 104.4 (Ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα = עֹשֶׂה מַלְאָכָיו רוּחוֹת), and the existing quotation link already records the wording and the Greek reading."
+ },
+ {
+  "unit": "Ps.105.1a>1Chr.16.8a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.8a",
+  "to": "Ps.105.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.8-13 reproduces Ps 105.1-6 near verbatim (הוֹדוּ לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילֹתָיו), and the existing link already records this together with the variant זֶרַע יִשְׂרָאֵל for זֶרַע אַבְרָהָם."
+ },
+ {
+  "unit": "Ps.105.7a>1Chr.16.14a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.14a",
+  "to": "Ps.105.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.14-18 reproduces Ps 105.7-11 (הוּא יְהוָה אֱלֹהֵינוּ בְּכָל־הָאָרֶץ מִשְׁפָּטָיו), and the existing link already records this with the variant זִכְרוּ for זָכַר."
+ },
+ {
+  "unit": "Ps.105.12a>1Chr.16.19a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.19a",
+  "to": "Ps.105.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.19-22 reproduces Ps 105.12-15 (אַל־תִּגְּעוּ בִּמְשִׁיחָי וּבִנְבִיאַי אַל־תָּרֵעוּ), and the existing link already records this with the variant בִּהְיוֹתְכֶם for בִּהְיוֹתָם."
+ },
+ {
+  "unit": "Ps.106.1a>Ps.107.1a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.107.1a",
+  "to": "Ps.106.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 107.1 and Ps 106.1 share only the liturgical acclamation הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ, a stock formula also found in Ps 118 and 136, and neither psalm shows dependence on the other."
+ },
+ {
+  "unit": "Ps.106.1a>1Chr.16.34a>formula",
+  "outcome": "confirmed",
+  "from": "1Chr.16.34a",
+  "to": "Ps.106.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "1 Chr 16.34 הוֹדוּ לַיהוָה כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ is followed directly by Ps 106.47-48 in 1 Chr 16.35-36, so the Chronicler's song takes the acclamation together with the closing verses from the frame of Ps 106."
+ },
+ {
+  "unit": "Ps.106.47a>1Chr.16.34a>repetition",
+  "outcome": "merge confirmed",
+  "from": "1Chr.16.34a",
+  "to": "Ps.106.47a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.35-36 reproduces Ps 106.47-48 (הוֹשִׁיעֵנוּ ... וְקַבְּצֵנוּ ... מִן־הַגּוֹיִם לְהֹדוֹת לְשֵׁם קָדְשֶׁךָ), and the existing link already records this with the narrative variant וַיֹּאמְרוּ ... וְהַלֵּל."
+ },
+ {
+  "unit": "Ps.106.48a>1Chr.16.34a>repetition",
+  "outcome": "confirmed",
+  "from": "1Chr.16.34a",
+  "to": "Ps.106.48a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.36 בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מִן־הָעוֹלָם וְעַד הָעֹלָם reproduces the doxology of Ps 106.48 and turns its call וְאָמַר כָּל־הָעָם אָמֵן into narrative (וַיֹּאמְרוּ כָל־הָעָם אָמֵן), so the Chronicler takes up the psalm."
+ },
+ {
+  "unit": "Ps.107.4a>Ps.107.10a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.107.10a",
+  "to": "Ps.107.4a",
+  "type": "repetition",
+  "keep_note": "refrain וַיִּזְעֲקוּ/וַיִּצְעֲקוּ אֶל־יְהוָה בַּצַּר לָהֶם",
+  "reason": "Ps 107.13 וַיִּזְעֲקוּ אֶל־יְהוָה בַּצַּר לָהֶם repeats the refrain of Ps 107.6 וַיִּצְעֲקוּ אֶל־יְהוָה בַּצַּר לָהֶם; the existing link notes only \"refrain (107.15)\", so the moved note's wording of this first refrain is retained."
+ },
+ {
+  "unit": "Ps.107.4a>Ps.107.10a>repetition#2",
+  "outcome": "merge confirmed",
+  "from": "Ps.107.10a",
+  "to": "Ps.107.4a",
+  "type": "repetition",
+  "keep_note": "refrain יוֹדוּ לַיהוָה חַסְדּוֹ וְנִפְלְאוֹתָיו לִבְנֵי אָדָם",
+  "reason": "Ps 107.15 repeats the thanksgiving refrain of Ps 107.8 verbatim (יוֹדוּ לַיהוָה חַסְדּוֹ וְנִפְלְאוֹתָיו לִבְנֵי אָדָם); the existing link notes only \"refrain (107.15)\", so the moved note's wording is retained."
+ },
+ {
+  "unit": "Ps.107.39a>Job.12.17a>repetition",
+  "outcome": "direction restored",
+  "from": "Ps.107.39a",
+  "to": "Job.12.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 107.40 joins in a single verse two half-lines that stand three verses apart in Job 12, שֹׁפֵךְ בּוּז עַל־נְדִיבִים (Job 12.21a) and וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ (Job 12.24b), and Ps 107.42 adds וְכָל־עַוְלָה קָפְצָה פִּיהָ from Job 5.16, so the psalm visibly anthologises Job and the link should run from the psalm to Job; the existing link it was merged into should be reversed likewise."
+ },
+ {
+  "unit": "Ps.107.39a>Job.12.22a>repetition",
+  "outcome": "direction restored",
+  "from": "Ps.107.39a",
+  "to": "Job.12.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 107.40 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ reproduces Job 12.24b and is joined in the same verse to שֹׁפֵךְ בּוּז עַל־נְדִיבִים from Job 12.21a, a combination of two separate Job lines that shows the psalm drawing on Job, so the link should run from the psalm to Job."
+ },
+ {
+  "unit": "Ps.107.39a>Job.5.12a>repetition",
+  "outcome": "direction restored",
+  "from": "Ps.107.39a",
+  "to": "Job.5.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 107.42 וְכָל־עַוְלָה קָפְצָה פִּיהָ reproduces Job 5.16 וְעֹלָתָה קָפְצָה פִּיהָ within a passage (Ps 107.40-42) that also combines Job 12.21a and 12.24b, so the psalm gathers lines from Job and the link should run from the psalm to Job."
+ },
+ {
+  "unit": "Ps.109.6a>Acts.1.20a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Acts.1.20a",
+  "to": "Ps.109.6a",
+  "type": "quotation",
+  "keep_note": "Acts cites the line as written in the book of Psalms (γέγραπται γὰρ ἐν βίβλῳ ψαλμῶν)",
+  "reason": "Acts 1.20 quotes Ps 109.8 under the formula γέγραπται γὰρ ἐν βίβλῳ ψαλμῶν (Τὴν ἐπισκοπὴν αὐτοῦ λαβέτω ἕτερος = פְּקֻדָּתוֹ יִקַּח אַחֵר); the existing link records the wording but not the citation formula, which is retained."
+ },
+ {
+  "unit": "Ps.110.1b>Matt.22.41a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.22.41a",
+  "to": "Ps.110.1b",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 22.44 quotes Ps 110.1 as spoken by David ἐν πνεύματι (Εἶπεν κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου = נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי), and the existing link already records this wording in full."
+ },
+ {
+  "unit": "Ps.110.1b>Acts.2.34a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Acts.2.34a",
+  "to": "Ps.110.1b",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Acts 2.34-35 quotes Ps 110.1 as said by David (Εἶπεν ὁ κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου ... ὑποπόδιον τῶν ποδῶν σου), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.110.1b>Heb.1.13a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.1.13a",
+  "to": "Ps.110.1b",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 1.13 quotes Ps 110.1 (Κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον = שֵׁב לִימִינִי עַד־אָשִׁית אֹיְבֶיךָ הֲדֹם), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.110.4a>Heb.5.5a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.5.5a",
+  "to": "Ps.110.4a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 5.6 quotes Ps 110.4 with καθὼς καὶ ἐν ἑτέρῳ λέγει (Σὺ ἱερεὺς εἰς τὸν αἰῶνα κατὰ τὴν τάξιν Μελχισέδεκ = אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.110.4a>Heb.7.20a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.7.20a",
+  "to": "Ps.110.4a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 7.21 quotes Ps 110.4 (Ὤμοσεν κύριος, καὶ οὐ μεταμεληθήσεται = נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם), and the existing quotation link already records the same clause."
+ },
+ {
+  "unit": "Ps.111.1a>Ps.112.4a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.112.4a",
+  "to": "Ps.111.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 112.4 applies to the upright the pair חַנּוּן וְרַחוּם that Ps 111.4 says of YHWH, within twin acrostic psalms, and the existing link already records this transfer more fully than the moved note."
+ },
+ {
+  "unit": "Ps.111.10a>Prov.1.7a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.1.7a",
+  "to": "Ps.111.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 1.7 יִרְאַת יְהוָה רֵאשִׁית דָּעַת and Ps 111.10 רֵאשִׁית חָכְמָה יִרְאַת יְהוָה state the same wisdom maxim in different wording (דָּעַת against חָכְמָה, inverted order), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.111.10a>Prov.9.10a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.9.10a",
+  "to": "Ps.111.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 9.10 תְּחִלַּת חָכְמָה יִרְאַת יְהוָה and Ps 111.10 רֵאשִׁית חָכְמָה יִרְאַת יְהוָה share a common wisdom maxim; Prov 9.10 echoes Prov 1.7 within its own book, and neither text shows dependence on the psalm or the reverse."
+ },
+ {
+  "unit": "Ps.112.7a>2Cor.9.8a>quotation",
+  "outcome": "merge confirmed",
+  "from": "2Cor.9.8a",
+  "to": "Ps.112.7a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "2 Cor 9.9 quotes Ps 112.9 under καθὼς γέγραπται (Ἐσκόρπισεν, ἔδωκεν τοῖς πένησιν, ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα = פִּזַּר נָתַן לָאֶבְיוֹנִים צִדְקָתוֹ עֹמֶדֶת לָעַד), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.113.1a>Ps.135.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.135.1a",
+  "to": "Ps.113.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 135.1 הַלְלוּ אֶת־שֵׁם יְהוָה הַלְלוּ עַבְדֵי יְהוָה inverts the two calls of Ps 113.1 within a psalm that also reproduces Ps 115.4-8 (Ps 135.15-18), and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Ps.115.4a>Ps.135.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.135.15a",
+  "to": "Ps.115.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 135.15-18 reproduces the idol list of Ps 115.4-8 (כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם ... כְּמוֹהֶם יִהְיוּ עֹשֵׂיהֶם), shortening it and adding הַגּוֹיִם, and the existing link already records the same wording."
+ },
+ {
+  "unit": "Ps.115.9a>Ps.118.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Ps.118.1a",
+  "to": "Ps.115.9a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 118.2-4 addresses the same triad יִשְׂרָאֵל / בֵית־אַהֲרֹן / יִרְאֵי יְהוָה as Ps 115.9-11, and the existing formula link already records the triad."
+ },
+ {
+  "unit": "Ps.115.9a>Ps.135.19a>formula",
+  "outcome": "merge confirmed",
+  "from": "Ps.135.19a",
+  "to": "Ps.115.9a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 135.19-20 calls בֵּית יִשְׂרָאֵל, בֵּית אַהֲרֹן and יִרְאֵי יְהוָה, the triad of Ps 115.9-11 with בֵּית הַלֵּוִי added, and the existing formula link already records these groups."
+ },
+ {
+  "unit": "Ps.115.12a>Ps.121.1b>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.121.1b",
+  "to": "Ps.115.12a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 121.2 and Ps 115.15 share only the divine epithet עֹשֵׂה שָׁמַיִם וָאָרֶץ, a stock formula also found in Ps 124.8, 134.3 and 146.6, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.115.12a>Ps.124.6a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.124.6a",
+  "to": "Ps.115.12a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 124.8 עֶזְרֵנוּ בְּשֵׁם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ and Ps 115.15 share only the stock epithet עֹשֵׂה שָׁמַיִם וָאָרֶץ, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.115.12a>Ps.134.1b>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.134.1b",
+  "to": "Ps.115.12a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 134.3 יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ and Ps 115.15 בְּרוּכִים אַתֶּם לַיהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ share a blessing with the stock epithet, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.116.10a>2Cor.4.13a>quotation",
+  "outcome": "merge confirmed",
+  "from": "2Cor.4.13a",
+  "to": "Ps.116.10a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "2 Cor 4.13 quotes Ps 116.10 under κατὰ τὸ γεγραμμένον (Ἐπίστευσα, διὸ ἐλάλησα = הֶאֱמַנְתִּי כִּי אֲדַבֵּר), and the existing quotation link already records the wording and the difference of syntax."
+ },
+ {
+  "unit": "Ps.117.1a>Rom.15.9a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.15.9a",
+  "to": "Ps.117.1a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 15.11 quotes Ps 117.1 under καὶ πάλιν (Αἰνεῖτε, πάντα τὰ ἔθνη, τὸν κύριον = הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.118.1a>Ps.136.1a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.136.1a",
+  "to": "Ps.118.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 136.1 and Ps 118.1 share verbatim only the liturgical acclamation הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ, a stock formula also opening Ps 106 and 107, and neither psalm shows dependence on the other."
+ },
+ {
+  "unit": "Ps.118.1a>1Chr.16.34a>formula",
+  "outcome": "parallel, no direction",
+  "from": "1Chr.16.34a",
+  "to": "Ps.118.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "1 Chr 16.34 shares with Ps 118.1 only the stock acclamation הוֹדוּ לַיהוָה כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ; the Chronicler's song draws its surrounding verses from Ps 106, not Ps 118, so no dependence on Ps 118 is shown."
+ },
+ {
+  "unit": "Ps.118.5a>Heb.13.5a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.13.5a",
+  "to": "Ps.118.5a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 13.6 quotes Ps 118.6 (Κύριος ἐμοὶ βοηθός, οὐ φοβηθήσομαι· τί ποιήσει μοι ἄνθρωπος = יְהוָה לִי לֹא אִירָא מַה־יַּעֲשֶׂה לִי אָדָם), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.118.22a>Matt.21.42a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.21.42a",
+  "to": "Ps.118.22a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 21.42 quotes Ps 118.22-23 under Οὐδέποτε ἀνέγνωτε ἐν ταῖς γραφαῖς (Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες = אֶבֶן מָאֲסוּ הַבּוֹנִים), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.118.22a>Acts.4.11a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Acts.4.11a",
+  "to": "Ps.118.22a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Acts 4.11 applies Ps 118.22 to the hearers (ὁ λίθος ὁ ἐξουθενηθεὶς ὑφ’ ὑμῶν τῶν οἰκοδόμων ... εἰς κεφαλὴν γωνίας = אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה), and the existing link already records this adaptation."
+ },
+ {
+  "unit": "Ps.118.22a>1Pet.2.6a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Pet.2.6a",
+  "to": "Ps.118.22a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Pet 2.7 quotes Ps 118.22 (λίθος ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας = אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה), and the existing quotation link already records the full wording."
+ },
+ {
+  "unit": "Ps.118.25a>Matt.21.6a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.21.6a",
+  "to": "Ps.118.25a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 21.9 takes up Ps 118.25-26 in the crowd's cry (Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου = בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה; Ὡσαννά = הוֹשִׁיעָה נָּא), and the existing quotation and callback links already record both elements."
+ },
+ {
+  "unit": "Ps.118.25a>Matt.23.37a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.23.37a",
+  "to": "Ps.118.25a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 23.39 quotes Ps 118.26 (Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου = בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.121.1b>Ps.124.6a>formula",
+  "outcome": "merge confirmed",
+  "from": "Ps.124.6a",
+  "to": "Ps.121.1b",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 124.8 עֶזְרֵנוּ בְּשֵׁם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ and Ps 121.2 עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ share the help formula, and the existing formula link already records it; the merge loses nothing."
+ },
+ {
+  "unit": "Ps.121.1b>Ps.134.1b>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.134.1b",
+  "to": "Ps.121.1b",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 134.3 and Ps 121.2 share only the stock divine epithet עֹשֵׂה שָׁמַיִם וָאָרֶץ in different clauses (a blessing and a statement of help), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.124.1b>Ps.129.1a>formula",
+  "outcome": "removed",
+  "from": "Ps.129.1a",
+  "to": "Ps.124.1b",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 129.1a is the superscription segment שִׁיר הַמַּעֲלוֹת, while the shared phrase יֹאמַר־נָא יִשְׂרָאֵל belongs to the body of the verse (Ps 129.1b), which carries its own link to Ps 124.1b; this link to the superscription is spurious."
+ },
+ {
+  "unit": "Ps.124.1b>Ps.129.1b>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.129.1b",
+  "to": "Ps.124.1b",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 129.1 and Ps 124.1 share the liturgical call יֹאמַר־נָא יִשְׂרָאֵל, by which a quoted line is repeated (cf. Ps 118.2), but neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.125.4a>Ps.128.5a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.128.5a",
+  "to": "Ps.125.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 128.6 and Ps 125.5 close with the same benediction שָׁלוֹם עַל־יִשְׂרָאֵל, a stock liturgical formula, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.128.5a>Ps.134.1b>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.134.1b",
+  "to": "Ps.128.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 134.3 and Ps 128.5 open a blessing with the same words יְבָרֶכְךָ יְהוָה מִצִּיּוֹן but continue differently, and the shared priestly blessing formula shows no dependence of one psalm on the other."
+ },
+ {
+  "unit": "Ps.130.5a>Ps.131.1b>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.131.1b",
+  "to": "Ps.130.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 131.3 and Ps 130.7 share the call יַחֵל יִשְׂרָאֵל אֶל־יְהוָה but continue differently (מֵעַתָּה וְעַד־עוֹלָם against כִּי־עִם־יְהוָה הַחֶסֶד), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.132.8a>2Chr.6.40a>repetition",
+  "outcome": "confirmed",
+  "from": "2Chr.6.40a",
+  "to": "Ps.132.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "2 Chr 6.41-42 closes Solomon's prayer with Ps 132.8-10 almost verbatim (קוּמָה יְהוָה אֱלֹהִים לְנוּחֶךָ אַתָּה וַאֲרוֹן עֻזֶּךָ כֹּהֲנֶיךָ ... יִלְבְּשׁוּ), lines absent from the parallel in 1 Kgs 8, so the Chronicler takes up the psalm."
+ },
+ {
+  "unit": "Ps.132.8a>2Chr.6.40a>repetition#2",
+  "outcome": "merge confirmed",
+  "from": "2Chr.6.40a",
+  "to": "Ps.132.8a",
+  "type": "repetition",
+  "keep_note": "אַל־תָּשֵׁב פְּנֵי מְשִׁיחֶיךָ … דָּוִיד עַבְדֶּךָ",
+  "reason": "2 Chr 6.42 אַל־תָּשֵׁב פְּנֵי מְשִׁיחֶיךָ ... דָּוִיד עַבְדֶּךָ takes up Ps 132.10 בַּעֲבוּר דָּוִד עַבְדֶּךָ אַל־תָּשֵׁב פְּנֵי מְשִׁיחֶךָ; the existing quotation link records the first clause, and the moved note's mention of דָּוִיד עַבְדֶּךָ is retained."
+ },
+ {
+  "unit": "Ps.132.11a>Acts.2.29a>quotation",
+  "outcome": "confirmed",
+  "from": "Acts.2.29a",
+  "to": "Ps.132.11a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Acts 2.30 ὅρκῳ ὤμοσεν αὐτῷ ὁ θεὸς ἐκ καρποῦ τῆς ὀσφύος αὐτοῦ καθίσαι ἐπὶ τὸν θρόνον αὐτοῦ reproduces the oath of Ps 132.11 נִשְׁבַּע־יְהוָה לְדָוִד ... מִפְּרִי בִטְנְךָ אָשִׁית לְכִסֵּא־לָךְ, cited as known to David."
+ },
+ {
+  "unit": "Ps.134.1b>Ps.135.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.135.1a",
+  "to": "Ps.134.1b",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 135.1-2 עַבְדֵי יְהוָה שֶׁעֹמְדִים בְּבֵית יְהוָה takes up Ps 134.1 עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Ps.135.8a>Ps.136.17a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.136.17a",
+  "to": "Ps.135.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 136.17-22 runs through the same sequence as Ps 135.10-12 (מְלָכִים ... לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי ... וּלְעוֹג מֶלֶךְ הַבָּשָׁן ... וְנָתַן אַרְצָם נַחֲלָה ... לְיִשְׂרָאֵל), and the existing link already records the whole sequence."
+ },
+ {
+  "unit": "Ps.140.2a>Rom.3.13a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.3.13a",
+  "to": "Ps.140.2a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 3.13 quotes Ps 140.4 within a catena introduced by καθὼς γέγραπται (ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν = חֲמַת עַכְשׁוּב תַּחַת שְׂפָתֵימוֹ), and the existing quotation link already records the wording."
+ },
+ {
+  "unit": "Ps.143.1b>Rom.3.19a>callback",
+  "outcome": "merge confirmed",
+  "from": "Rom.3.19a",
+  "to": "Ps.143.1b",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Rom 3.20 ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σὰρξ ἐνώπιον αὐτοῦ reuses Ps 143.2 כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי, and the existing callback link already records the wording and the change to πᾶσα σάρξ."
+ },
+ {
+  "unit": "Ps.143.1b>Gal.2.15a>callback",
+  "outcome": "merge confirmed",
+  "from": "Gal.2.15a",
+  "to": "Ps.143.1b",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Gal 2.16 ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σάρξ reuses Ps 143.2 כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי, and the existing callback link already records the wording and the addition ἐξ ἔργων νόμου."
+ },
+ {
+  "unit": "Ps.144.9a>Ps.149.1a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.149.1a",
+  "to": "Ps.144.9a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 149.1 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ and Ps 144.9 שִׁיר חָדָשׁ אָשִׁירָה לָּךְ share only the stock phrase שִׁיר חָדָשׁ (also Ps 33.3, 96.1, 98.1), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Ps.145.14a>Ps.146.7a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Ps.146.7a",
+  "to": "Ps.145.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 146.8 זֹקֵף כְּפוּפִים takes up Ps 145.14 וְזוֹקֵף לְכָל־הַכְּפוּפִים, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Ps.146.5a>Acts.4.23a>formula",
+  "outcome": "merge confirmed",
+  "from": "Acts.4.23a",
+  "to": "Ps.146.5a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Acts 4.24 σὺ ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς corresponds to Ps 146.6 עֹשֶׂה שָׁמַיִם וָאָרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם, and the existing formula link already records the same creation formula."
+ },
+ {
+  "unit": "Job.1.1a>Job.1.6a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.1.6a",
+  "to": "Job.1.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 1.8 has YHWH repeat the narrator's description of Job 1.1, תָּם וְיָשָׁר יְרֵא אֱלֹהִים וְסָר מֵרָע, and the existing link already records the same wording."
+ },
+ {
+  "unit": "Job.1.2a>Job.42.12a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.42.12a",
+  "to": "Job.1.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 42.12-13 restates the inventory of Job 1.2-3 in the same order (צֹאן, גְּמַלִּים, צֶמֶד בָּקָר, אֲתוֹנוֹת; שִׁבְעָנָה בָנִים וְשָׁלוֹשׁ בָּנוֹת) with the livestock doubled, so the epilogue refers back to the prologue."
+ },
+ {
+  "unit": "Job.1.6a>Job.2.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.2.1a",
+  "to": "Job.1.6a",
+  "type": "repetition",
+  "keep_note": "וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים לְהִתְיַצֵּב עַל־יְהוָה",
+  "reason": "Job 2.1-3 repeats the assembly scene of Job 1.6-8 almost verbatim; the existing link records YHWH's question הֲשַׂמְתָּ לִבְּךָ ... כִּי אֵין כָּמֹהוּ בָּאָרֶץ, and the moved note's opening line וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים לְהִתְיַצֵּב עַל־יְהוָה is retained."
+ },
+ {
+  "unit": "Job.1.20a>Eccl.5.12a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Eccl.5.12a",
+  "to": "Job.1.20a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Eccl 5.14 כַּאֲשֶׁר יָצָא מִבֶּטֶן אִמּוֹ עָרוֹם יָשׁוּב and Job 1.21 עָרֹם יָצָתִי מִבֶּטֶן אִמִּי וְעָרֹם אָשׁוּב share a proverbial saying on human mortality, but neither text refers to the other or shows dependence; the link it was merged into should be marked likewise."
+ },
+ {
+  "unit": "Job.1.22a>Job.2.9a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.2.9a",
+  "to": "Job.1.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 2.10 בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב בִּשְׂפָתָיו repeats the narrator's verdict of Job 1.22 בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב, closing the second test as the first was closed."
+ },
+ {
+  "unit": "Job.3.8a>Job.40.25a>callback",
+  "outcome": "merge confirmed",
+  "from": "Job.40.25a",
+  "to": "Job.3.8a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Job 40.25 תִּמְשֹׁךְ לִוְיָתָן בְּחַכָּה answers Job's call in 3.8 to those עֹרֵר לִוְיָתָן with the same rare name, and the existing callback link already records it."
+ },
+ {
+  "unit": "Job.4.17a>Job.15.14a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.15.14a",
+  "to": "Job.4.17a",
+  "type": "repetition",
+  "keep_note": "מָה־אֱנוֹשׁ ... וְכִי־יִצְדַּק",
+  "reason": "Job 15.14-15 has Eliphaz restate his vision of 4.17-18 (וְכִי־יִצְדַּק ... הֵן בקדשו לֹא יַאֲמִין against הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק ... הֵן בַּעֲבָדָיו לֹא יַאֲמִין); the existing link records only לֹא יַאֲמִין, so the moved note's wording is retained."
+ },
+ {
+  "unit": "Job.4.17a>Job.25.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.25.1a",
+  "to": "Job.4.17a",
+  "type": "repetition",
+  "keep_note": "וּמַה־יִּצְדַּק אֱנוֹשׁ עִם־אֵל",
+  "reason": "Job 25.4 וּמַה־יִּצְדַּק אֱנוֹשׁ עִם־אֵל takes up Job 4.17 הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק, together with the a fortiori pattern of 25.5-6 and 4.18-19; the existing link names only the root, and the moved note's exact wording is retained."
+ },
+ {
+  "unit": "Job.5.8a>Job.9.5a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.9.5a",
+  "to": "Job.5.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 9.10 עֹשֶׂה גְדֹלוֹת עַד־אֵין חֵקֶר וְנִפְלָאוֹת עַד־אֵין מִסְפָּר repeats almost verbatim Eliphaz's line in Job 5.9, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Job.5.12a>1Cor.3.18a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Cor.3.18a",
+  "to": "Job.5.12a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 3.19 quotes Job 5.13 under γέγραπται γάρ (Ὁ δρασσόμενος τοὺς σοφοὺς ἐν τῇ πανουργίᾳ αὐτῶν = לֹכֵד חֲכָמִים בְּעָרְמָם), and the existing quotation link already records the wording and its closeness to the Hebrew."
+ },
+ {
+  "unit": "Job.5.17a>Prov.3.11a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.3.11a",
+  "to": "Job.5.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 3.11 מוּסַר יְהוָה בְּנִי אַל־תִּמְאָס and Job 5.17 וּמוּסַר שַׁדַּי אַל־תִּמְאָס share a sapiential admonition with different divine names and settings, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.5.19a>Prov.6.16a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Prov.6.16a",
+  "to": "Job.5.19a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Prov 6.16 שֶׁשׁ־הֵנָּה ... וְשֶׁבַע and Job 5.19 בְּשֵׁשׁ צָרוֹת ... וּבְשֶׁבַע share only the graded numerical saying x / x+1, a stock wisdom form, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.5.27a>Job.8.8a>callback",
+  "outcome": "removed",
+  "from": "Job.8.8a",
+  "to": "Job.5.27a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Job 8.8 וְכוֹנֵן לְחֵקֶר אֲבוֹתָם and Job 5.27 הִנֵּה־זֹאת חֲקַרְנוּהָ share only the common root חקר and the broad theme of appeal to tradition; Bildad's call to ask the former generation does not take up Eliphaz's words."
+ },
+ {
+  "unit": "Job.8.1a>Job.42.12a>callback",
+  "outcome": "confirmed",
+  "from": "Job.42.12a",
+  "to": "Job.8.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Job 42.12 וַיהוָה בֵּרַךְ אֶת־אַחֲרִית אִיּוֹב מֵרֵאשִׁתוֹ realises in narrative the promise of Bildad in Job 8.7 וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד, with the same pair אַחֲרִית / רֵאשִׁית."
+ },
+ {
+  "unit": "Job.9.5a>Job.38.31a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.38.31a",
+  "to": "Job.9.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "In Job 38.31 YHWH asks whether Job can bind כִּימָה or loose כְּסִיל, the constellations that Job himself in 9.9 said God made (עֹשֶׂה־עָשׁ כְּסִיל וְכִימָה); the divine speech turns Job's hymn back on him."
+ },
+ {
+  "unit": "Job.9.11a>Job.26.11a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Job.26.11a",
+  "to": "Job.9.11a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Job 26.12 מָחַץ רָהַב and Job 9.13 עֹזְרֵי רָהַב both draw on the tradition of God's defeat of Rahab (also Ps 89.11, Isa 51.9), and neither passage shows dependence on the other beyond the shared name."
+ },
+ {
+  "unit": "Job.12.7a>Job.34.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.34.1a",
+  "to": "Job.12.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 34.3 כִּי־אֹזֶן מִלִּין תִּבְחָן וְחֵךְ יִטְעַם לֶאֱכֹל has Elihu take up Job's proverb of Job 12.11 הֲלֹא־אֹזֶן מִלִּין תִּבְחָן וְחֵךְ אֹכֶל יִטְעַם־לוֹ, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Job.14.1a>Job.15.14a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.15.14a",
+  "to": "Job.14.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Eliphaz in Job 15.14 וְכִי־יִצְדַּק יְלוּד אִשָּׁה takes up the expression יְלוּד אִשָּׁה with which Job opened his lament in 14.1 (אָדָם יְלוּד אִשָּׁה), turning it to the question of righteousness in the next speech of the dialogue."
+ },
+ {
+  "unit": "Job.14.1a>Job.25.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.25.1a",
+  "to": "Job.14.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Bildad in Job 25.4 וּמַה־יִּזְכֶּה יְלוּד אִשָּׁה reuses the expression יְלוּד אִשָּׁה of Job 14.1, which occurs in the Hebrew Bible only in Job 14.1, 15.14 and 25.4, so the later speech takes up the earlier within the dialogue."
+ },
+ {
+  "unit": "Job.15.7a>Prov.8.22a>repetition",
+  "outcome": "direction restored",
+  "from": "Job.15.7a",
+  "to": "Prov.8.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 15.7 וְלִפְנֵי גְבָעוֹת חוֹלָלְתָּ is a sarcastic question that, together with 15.8 הַבְסוֹד אֱלוֹהַ תִּשְׁמָע וְתִגְרַע אֵלֶיךָ חָכְמָה, presupposes a figure brought forth before the hills and privy to divine wisdom, which is what Wisdom claims of herself in Prov 8.25 לִפְנֵי גְבָעוֹת חוֹלָלְתִּי within its own sequence (8.24-25); the dependence therefore runs from Job to Proverbs."
+ },
+ {
+  "unit": "Job.15.14a>Job.25.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.25.1a",
+  "to": "Job.15.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 25.4 וּמַה־יִּצְדַּק אֱנוֹשׁ ... וּמַה־יִּזְכֶּה יְלוּד אִשָּׁה reworks Job 15.14 מָה־אֱנוֹשׁ כִּי־יִזְכֶּה וְכִי־יִצְדַּק יְלוּד אִשָּׁה, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Job.18.5a>Prov.13.9a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.13.9a",
+  "to": "Job.18.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 13.9 וְנֵר רְשָׁעִים יִדְעָךְ and Job 18.5-6 אוֹר רְשָׁעִים יִדְעָךְ ... וְנֵרוֹ עָלָיו יִדְעָךְ share a proverbial saying on the extinguished lamp of the wicked, and neither text cites or shows dependence on the other."
+ },
+ {
+  "unit": "Job.18.5a>Prov.24.19a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.24.19a",
+  "to": "Job.18.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 24.20 נֵר רְשָׁעִים יִדְעָךְ and Job 18.6 וְנֵרוֹ עָלָיו יִדְעָךְ share the proverbial saying on the extinguished lamp of the wicked, and Bildad uses it without any mark of citation, so no dependence is shown."
+ },
+ {
+  "unit": "Job.20.24a>Job.27.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.27.13a",
+  "to": "Job.20.24a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 27.13 זֶה חֵלֶק־אָדָם רָשָׁע עִם־אֵל וְנַחֲלַת repeats almost verbatim Zophar's closing formula of Job 20.29 זֶה חֵלֶק־אָדָם רָשָׁע מֵאֱלֹהִים וְנַחֲלַת, and the existing link already records the wording."
+ },
+ {
+  "unit": "Job.21.14a>Job.22.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.22.15a",
+  "to": "Job.21.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Eliphaz in Job 22.17 הָאֹמְרִים לָאֵל סוּר מִמֶּנּוּ takes up Job's report of the wicked in Job 21.14 וַיֹּאמְרוּ לָאֵל סוּר מִמֶּנּוּ, and the existing link already records the shared wording."
+ },
+ {
+  "unit": "Job.21.14a>Job.22.15a>repetition#2",
+  "outcome": "merge confirmed",
+  "from": "Job.22.15a",
+  "to": "Job.21.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Eliphaz in Job 22.18 repeats verbatim Job's disclaimer of Job 21.16 עֲצַת רְשָׁעִים רָחֲקָה מֶנִּי, and the existing link already records the same wording."
+ },
+ {
+  "unit": "Job.21.17a>Prov.24.19a>repetition",
+  "outcome": "direction restored",
+  "from": "Job.21.17a",
+  "to": "Prov.24.19a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 21.17 כַּמָּה נֵר־רְשָׁעִים יִדְעָךְ questions (\"how often\") a maxim that Prov 24.20 states as doctrine, נֵר רְשָׁעִים יִדְעָךְ; the interrogative form shows Job citing the saying, so the dependence runs from Job to the proverb and not the reverse."
+ },
+ {
+  "unit": "Job.26.5a>Prov.15.10a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.15.10a",
+  "to": "Job.26.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 15.11 שְׁאוֹל וַאֲבַדּוֹן נֶגֶד יְהוָה and Job 26.6 עָרוֹם שְׁאוֹל נֶגְדּוֹ וְאֵין כְּסוּת לָאֲבַדּוֹן share the pair שְׁאוֹל / אֲבַדּוֹן with נֶגֶד, a common idea of the underworld open to God, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.26.5a>Prov.8.27a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.8.27a",
+  "to": "Job.26.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 8.27 בְּחוּקוֹ חוּג עַל־פְּנֵי תְהוֹם and Job 26.10 חֹק־חָג עַל־פְּנֵי־מָיִם share the cosmological image of the circle drawn on the waters, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.28.12a>Prov.3.13a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.3.13a",
+  "to": "Job.28.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 3.15 יְקָרָה הִיא מִפְּנִיִּים and Job 28.18 וּמֶשֶׁךְ חָכְמָה מִפְּנִינִים share only the comparison of wisdom with פְּנִינִים, a common sapiential topos (also Prov 8.11, 31.10), and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.28.12a>Prov.8.6a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.8.6a",
+  "to": "Job.28.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 8.11 כִּי־טוֹבָה חָכְמָה מִפְּנִינִים and Job 28.18 וּמֶשֶׁךְ חָכְמָה מִפְּנִינִים share the topos of wisdom above pearls; the second half of Prov 8.11 repeats Prov 3.15 within Proverbs, and no dependence on Job is shown."
+ },
+ {
+  "unit": "Job.28.12a>Job.28.20a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Job.28.20a",
+  "to": "Job.28.12a",
+  "type": "repetition",
+  "keep_note": "refrain וְהַחָכְמָה מֵאַיִן … וְאֵי זֶה מְקוֹם בִּינָה",
+  "reason": "Job 28.20 וְהַחָכְמָה מֵאַיִן תָּבוֹא וְאֵי זֶה מְקוֹם בִּינָה repeats the refrain of Job 28.12 with תָּבוֹא for תִּמָּצֵא; the existing link notes only \"refrain\", so the moved note's wording is retained."
+ },
+ {
+  "unit": "Job.28.20a>Job.38.22a>repetition",
+  "outcome": "confirmed",
+  "from": "Job.38.22a",
+  "to": "Job.28.20a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Job 38.25 וְדֶרֶךְ לַחֲזִיז קֹלוֹת repeats verbatim the phrase of Job 28.26 בַּעֲשֹׂתוֹ לַמָּטָר חֹק וְדֶרֶךְ לַחֲזִיז קֹלוֹת, so YHWH's question takes up the wisdom poem's account of God ordering the rain."
+ },
+ {
+  "unit": "Job.28.20a>Prov.8.27a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Prov.8.27a",
+  "to": "Job.28.20a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Prov 8.27-29 (בַּהֲכִינוֹ שָׁמַיִם ... בְּשׂוּמוֹ לַיָּם חֻקּוֹ) and Job 28.25-27 (בַּעֲשֹׂתוֹ לַמָּטָר חֹק ... הֱכִינָהּ) share the conception of wisdom at God's ordering of the waters, with the words חֹק and כון, but in different constructions, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.28.28a>Prov.9.10a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.9.10a",
+  "to": "Job.28.28a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 9.10 תְּחִלַּת חָכְמָה יִרְאַת יְהוָה ... בִּינָה and Job 28.28 יִרְאַת אֲדֹנָי הִיא חָכְמָה וְסוּר מֵרָע בִּינָה share the wisdom maxim joining fear of the Lord, חָכְמָה and בִּינָה, in different wording, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Job.28.28a>Prov.1.7a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Prov.1.7a",
+  "to": "Job.28.28a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Prov 1.7 יִרְאַת יְהוָה רֵאשִׁית דָּעַת and Job 28.28 יִרְאַת אֲדֹנָי הִיא חָכְמָה share the maxim on the fear of the Lord in different wording (דָּעַת against חָכְמָה, רֵאשִׁית absent in Job), and neither text shows dependence on the other."
+ }
+]

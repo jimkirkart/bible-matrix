@@ -1,0 +1,295 @@
+{
+ "unit": "Neh-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Neh.3.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִבֵּית הַמֶּלֶךְ הָעֶלְיוֹן describes the position of a building and compares nothing; the entry's own note says it compares position, not worth, so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Neh.3.16a",
+   "field": "divergence",
+   "value": "Ketiv זבי in 3.20 (qere זַכַּי).",
+   "reason": "The ketiv/qere was checked against the OSHB text and is confirmed; the statement that הֶחֱרָה is absent from some witnesses names no witness and is moved to the flag as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Neh.3.16a",
+   "field": "flag",
+   "value": {
+    "reason": "The sense of הֶחֱרָה in 3.20 is uncertain, and the report that some witnesses lack it is recorded from the analyst's knowledge and is unverified at this stage."
+   },
+   "reason": "The unverified versional claim was stated without a flag of its own."
+  },
+  {
+   "op": "set",
+   "id": "Neh.11.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "עַל־הָעִיר מִשְׁנֶה names an office and sets no one explicitly over another; the entry's own ambiguity note allows the reading 'over the Second Quarter', so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Neh.11.15a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וּבַקְבֻּקְיָה מִשְׁנֶה מֵאֶחָיו",
+    "note": "Precedence stated by the text: Bakbukiah is second (מִשְׁנֶה) among his brothers (מֵאֶחָיו)."
+   },
+   "reason": "The ranking is kept because the text places Bakbukiah relative to his brothers, but the note's 'beneath Mattaniah the head' was an inference the clause does not state."
+  },
+  {
+   "op": "set",
+   "id": "Neh.11.15a",
+   "field": "divergence",
+   "value": "Ketiv ידיתון in 11.17 (qere יְדוּתוּן).",
+   "reason": "The ketiv/qere was checked against the OSHB Westminster Leningrad Codex and is confirmed, so the word 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַכֹּהֵן הַגָּדוֹל is a title and states no comparison; the same title in 3.1 and 3.20 carries no ranking, so none is recorded here."
+  },
+  {
+   "op": "set",
+   "id": "Neh.8.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "The clause states that the observance had not been done so since the days of Jeshua son of Nun; it marks the event as unprecedented and does not compare its worth with another, so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Neh.3.36a",
+   "field": "claim",
+   "value": "Nehemiah prays that God hear their contempt, return the enemies' reproach on their own heads, give them as spoil in a land of captivity, and not cover or blot out their iniquity, because they have given provocation (הִכְעִיסוּ) before the builders.",
+   "reason": "The claim supplied God as the object of הִכְעִיסוּ, which the text leaves unstated, as the entry's own ambiguity note says."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.9.9a",
+   "ref": "Exod.15.10",
+   "note": "the same sinking simile: 'כַּעוֹפֶרֶת בְּמַיִם אַדִּירִים' (Exod 15:10) and 'כְּמוֹ־אֶבֶן בְּמַיִם עַזִּים' (Neh 9:11), with shared בְּמַיִם",
+   "reason": "The note quoted וַיִּבָּקְעוּ הַמָּיִם from Exod 14.21, which stands in neither linked verse, and gave the Nehemiah wording without its simile; the note now quotes the corresponding clauses of both verses."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.4.7a",
+   "ref": "Deut.7.21",
+   "note": "'אֵל גָּדוֹל וְנוֹרָא' (Deut 7:21) / 'אֲדֹנָי הַגָּדוֹל וְהַנּוֹרָא' (Neh 4:8), each following a prohibition of fear before the enemy: 'לֹא תַעֲרֹץ מִפְּנֵיהֶם' / 'אַל־תִּירְאוּ מִפְּנֵיהֶם'",
+   "reason": "The note said לֹא תַעֲרֹץ מִפְּנֵיהֶם is shared, but Neh 4.8 has אַל־תִּירְאוּ מִפְּנֵיהֶם; only מִפְּנֵיהֶם is common, and the note now quotes both forms."
+  },
+  {
+   "op": "set",
+   "id": "Neh.4.7a",
+   "field": "divergence",
+   "value": "Ketiv בצחחיים in 4.7 (qere בַּצְּחִיחִים).",
+   "reason": "The ketiv/qere was checked against the OSHB Westminster Leningrad Codex and is confirmed, so the word 'unverified' is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.11.25a",
+   "ref": "Josh.15.21",
+   "note": "Judah's town list: 'קַבְצְאֵל' (Josh 15:21) / 'וּבִיקַּבְצְאֵל' (Neh 11:25); the other shared names stand later in the same list (Beer-sheba 15:28, Zorah 15:33, Zanoah 15:34, Adullam and Azekah 15:35, Lachish 15:39)",
+   "reason": "The note quoted seven town names as standing in Josh 15.21, which names only Kabzeel; the note now quotes what the cited verse has and gives the verses of the other names."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.10.15a",
+   "ref": "Neh.7.8",
+   "note": "clan names repeat from the list of returnees: 'פַרְעֹשׁ' (7:8) / 'פַּרְעֹשׁ' (10:15); Pahath-moab, Elam and Zattu follow in 7:11-13",
+   "reason": "The note quoted four names as standing in Neh 7.8, which names only Parosh; the others stand in 7.11-13."
+  },
+  {
+   "op": "set",
+   "id": "Neh.10.15a",
+   "field": "divergence",
+   "value": "Ketiv נובי in 10.20 (qere נֵיבָי).",
+   "reason": "The ketiv/qere was checked against the OSHB Westminster Leningrad Codex and is confirmed, so the word 'unverified' is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.12.1a",
+   "ref": "Neh.10.3",
+   "note": "priestly names recur: 'שְׂרָיָה עֲזַרְיָה יִרְמְיָה' (10:3) / 'שְׂרָיָה יִרְמְיָה עֶזְרָא' (12:1)",
+   "reason": "The note listed אֲמַרְיָה, which stands in Neh 10.4, not 10.3; the note now quotes the names of the cited verse."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.12.44a",
+   "ref": "1Chr.25.1",
+   "note": "David's ordering of the musicians: 'דָּוִיד ... לִבְנֵי אָסָף' (1 Chr 25:1) / 'בִימֵי דָוִיד וְאָסָף' (Neh 12:46)",
+   "reason": "The note quoted הַמְשֹׁרְרִים as shared, but the word does not stand in 1 Chr 25.1; the note now quotes what both verses have."
+  },
+  {
+   "op": "set",
+   "id": "Neh.12.44a",
+   "field": "divergence",
+   "value": "Ketiv ראש in 12.46 (qere רָאשֵׁי, 'heads').",
+   "reason": "The ketiv/qere was checked against the OSHB Westminster Leningrad Codex and is confirmed, so the word 'unverified' is removed."
+  },
+  {
+   "op": "retarget",
+   "id": "Neh.9.22a",
+   "ref": "Num.21.21",
+   "new": "Num.21.33",
+   "note": "'עוֹג מֶלֶךְ־הַבָּשָׁן' (Num 21:33, Neh 9:22); Sihon king of Heshbon in Num 21:21-26",
+   "reason": "Num 21.21 names Sihon only, and the note pointed to Og in 21.33; the link now targets the verse whose wording Neh 9.22 repeats, with Sihon's verses named in the note."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.9.7a",
+   "ref": "Gen.15.6",
+   "note": "'וְהֶאֱמִן' (Gen 15:6) / 'נֶאֱמָן' (Neh 9:8), shared root אמן, said of Abram",
+   "reason": "The link rests on a shared root, which the brief allows only if the note quotes both forms and says shared root; the note now does so."
+  },
+  {
+   "op": "renote",
+   "id": "Neh.12.31a",
+   "ref": "1Chr.23.5",
+   "note": "David's instruments: 'בַּכֵּלִים אֲשֶׁר עָשִׂיתִי לְהַלֵּל' (1 Chr 23:5, David speaking) / 'בִּכְלֵי־שִׁיר דָּוִיד' (Neh 12:36); shared noun כְּלִי",
+   "reason": "The note gave only the target wording although the two verses share only the noun כְּלִי; the note now quotes both forms, and the link rests on the text's explicit naming of David's instruments."
+  },
+  {
+   "op": "nochange",
+   "id": "Neh.3.1a",
+   "finding": "metaCandidate says the Elephantine papyri name Johanan as grandson of Eliashib.",
+   "reason": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread, since the descent from Eliashib comes from Neh 12, not from the papyri."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.6a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.10a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.19a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.28a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.13.30a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "Nehemiah",
+    "mediator": null
+   },
+   "reason": "The entry is Nehemiah's memoir narration, which chapters 1-12 type as narrator named Nehemiah; the typing is made consistent, while prayers and speeches stay typed human."
+  },
+  {
+   "op": "set",
+   "id": "Neh.10.1a",
+   "field": "claim",
+   "value": "The people declare that with all this (בְּכָל־זֹאת) they are making a binding agreement in writing, sealed by their princes, Levites and priests.",
+   "reason": "The claim resolved בְּכָל־זֹאת as 'because of all this' without noting the alternative 'in spite of all this'; it now renders the phrase neutrally and the ambiguity records both readings."
+  },
+  {
+   "op": "set",
+   "id": "Neh.10.1a",
+   "field": "gloss",
+   "value": "And with all this we are cutting a firm agreement and writing it, and on the sealed document are our princes, our Levites, our priests",
+   "reason": "The gloss resolved בְּכָל־זֹאת as 'because of all this'; it now renders the phrase literally."
+  },
+  {
+   "op": "set",
+   "id": "Neh.10.1a",
+   "field": "ambiguity",
+   "value": "Whether 10.1 continues the Levites' prayer or begins a new speaker is not marked. בְּכָל־זֹאת may mean 'because of all this' or 'in spite of all this'.",
+   "reason": "The alternative reading of בְּכָל־זֹאת was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Neh.5.12a",
+   "field": "claim",
+   "value": "Nehemiah states that the creditors promised to restore and seek nothing; he called the priests and made them swear (וָאַשְׁבִּיעֵם) to do according to this word, shook out his garment as a sign that God would shake out anyone who failed to keep it, and the assembly said Amen, praised YHWH, and did so.",
+   "reason": "The claim said he made them swear 'before the priests', resolving the object of וָאַשְׁבִּיעֵם, which may be the priests or the creditors; the claim now follows the text's order without resolving it."
+  },
+  {
+   "op": "set",
+   "id": "Neh.5.12a",
+   "field": "ambiguity",
+   "value": "The object of וָאַשְׁבִּיעֵם may be the priests just called or the creditors.",
+   "reason": "The ambiguity of the object was not recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Neh.9.18",
+   "finding": "The English lacks a closing quotation mark after the calf speech.",
+   "reason": "The reading stands in the JPS source text (matrix/src/jps.tsv, NEH 9:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

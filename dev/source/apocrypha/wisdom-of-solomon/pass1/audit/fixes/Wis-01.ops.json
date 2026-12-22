@@ -1,0 +1,234 @@
+{
+ "unit": "Wis-01",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Wis.1.15a",
+   "finding": "English verse-boundary shifts against the Greek at 1.15/16, 2.14/15, 4.14/15, 4.18/19, 4.21/5.1, 5.3/4, 6.17/18, 6.19/20, 9.18/19, 10.13/14, 11.7/8.",
+   "reason": "The clause placement follows the verse division printed in the KJV Apocrypha, which differs from Swete's; it is not a typing slip, so settext (confined to printed wording) does not apply, and 4.21/5.1 and 9.18/19 are already marked in the display. No entry misstates the Greek, and the remaining boundary differences are referred to the display layer."
+  },
+  {
+   "op": "set",
+   "id": "Wis.6.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The Greek line of 6.12 in the file ends at 'ὑπὸ τῶν ἀγαπώντων αὐτήν' and lacks the clause 'καὶ εὑρίσκεται ὑπὸ τῶν ζητούντων αὐτήν', which Brenton's Septuagint prints (matrix/src/grc-grcbrent.txt) and the English line renders ('and found of such as seek her'); the omission is a defect of the digital Swete text and is unverified against Swete's print."
+   },
+   "reason": "The English of 6.12 renders a clause that the file's Greek lacks; Brenton's printed Greek contains it, so the entry must disclose the source omission."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.4.10a",
+   "finding": "Unit-wide OCR damage in the Greek (e.g. 4.13 'ἐπλήρπνσεν χρόνοαος ωαρούς').",
+   "reason": "The OCR damage is a defect of the digital source text, and the entries covering the damaged verses, this one included, already disclose it in their flags; no entry field needs correction."
+  },
+  {
+   "op": "set",
+   "id": "Wis.5.14a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "διὰ τοῦτο λήμψονται τὸ βασίλειον τῆς εὐπρεπείας",
+     "gloss": "therefore they will receive the kingdom (crown) of splendour",
+     "class": "result",
+     "who": "the Lord (giver)"
+    }
+   ],
+   "reason": "Inferential διὰ τοῦτο ('therefore') introduces the consequence of what precedes, as in Wis.1.6a and Wis.7.25a, where it is classed 'result'; the class 'causal' inverted the relation and made the unit inconsistent."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.10a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "μὴ κακία ἀλλάξ σύνεσιν αὐτοῦ",
+     "gloss": "lest evil should change his understanding",
+     "class": "negative_purpose",
+     "who": "God (implied agent of the passive ἡρπάγη)"
+    },
+    {
+     "marker": "other",
+     "heb": "διὰ τοῦτο ἔαπευσεν ἐκ μέσου πονηρόας",
+     "gloss": "therefore he hastened (him) out of the midst of wickedness",
+     "class": "result",
+     "who": "God / the Lord"
+    }
+   ],
+   "reason": "Inferential διὰ τοῦτο ('therefore') introduces the consequence of what precedes, as in Wis.1.6a and Wis.7.25a, where it is classed 'result'; the class 'causal' inverted the relation and made the unit inconsistent."
+  },
+  {
+   "op": "set",
+   "id": "Wis.10.18a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "διὰ τοῦτο δίκαιοι ἐσκύλευσαν ἀσεβεῖς",
+     "gloss": "therefore the righteous despoiled the ungodly",
+     "class": "result",
+     "who": "wisdom's action as cause"
+    }
+   ],
+   "reason": "Inferential διὰ τοῦτο ('therefore') introduces the consequence of what precedes, as in Wis.1.6a and Wis.7.25a, where it is classed 'result'; the class 'causal' inverted the relation and made the unit inconsistent."
+  },
+  {
+   "op": "set",
+   "id": "Wis.7.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "παντοκράτωρ ('Almighty') is a divine title; the text compares nothing with it, so it is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.9.1a",
+   "ref": "Gen.1.26",
+   "note": "'κατεσκεύασας ἄνθρωπον ἴνα δεσπόζῃ τῶν ὑπὸ σοῦ γενομένων κτισμάτων' (9.2) restates the making of humankind to rule; LXX Gen 1:26 (Brenton's Septuagint) reads 'Ποιήσωμεν ἄνθρωπον … καὶ ἀρχέτωσαν', MT 'נַעֲשֶׂה אָדָם … וְיִרְדּוּ'. Shared word ἄνθρωπον; the verbs of ruling differ (δεσπόζω, ἄρχω).",
+   "reason": "The former note implied that 'ἴνα δεσπόζῃ' echoed ἀρχέτωσαν, which it does not; the link rests on the shared noun ἄνθρωπον and the text's own restatement of the making of humankind to rule, and the note now says exactly that."
+  },
+  {
+   "op": "rmlink",
+   "id": "Wis.10.15a",
+   "ref": "Exod.12.35",
+   "reason": "Wis 10:15-17 shares no wording with Exod 12:35 (MT 'וַיִּשְׁאֲלוּ מִמִּצְרַיִם', LXX 'ᾔτησαν παρὰ τῶν Αἰγυπτίων'); 'ἀπέδωκεν ὁσίοις μισθὸν κόπων αὐτῶν' does not name the despoiling, so the identification was the analyst's."
+  },
+  {
+   "op": "rmlink",
+   "id": "Wis.10.9a",
+   "ref": "Gen.28.12",
+   "reason": "'ἔδειξεν αὐτῷ βασιλείαν θεοῦ' shares no wording with Gen 28:12 (MT 'סֻלָּם … מַלְאֲכֵי אֱלֹהִים', LXX 'κλίμαξ … οἱ ἄγγελοι τοῦ θεοῦ'), and the text does not mention the dream at Bethel; the identification was the analyst's."
+  },
+  {
+   "op": "set",
+   "id": "Wis.10.9a",
+   "field": "claim",
+   "value": "The sage states that wisdom rescued from toils those who served her, and that she guided a righteous fugitive from his brother's anger, showed him God's kingdom and gave him knowledge of holy things, prospered his labours, stood by him against grasping men, guarded him from enemies and gave him victory in a hard contest so that he would know that godliness is stronger than all.",
+   "reason": "10.9 reads the aorist 'ἐρρύσατο' ('rescued'), a past act like the following aorists, not a general present."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.10a",
+   "field": "ambiguity",
+   "value": "The figure is not named; the wording matches Enoch in the Greek Genesis but the text speaks generally of the early-dying righteous. In 4.14 the subject of 'ἔαπευσεν' (for ἔσπευσεν, 'hastened') is not expressed: it may be his soul, the nearest subject, or the Lord.",
+   "reason": "The Greek leaves the subject of ἔσπευσεν open, but the entry assigned it to God without disclosing that; the existing ambiguity note is kept and the open subject added."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.10a",
+   "field": "claim",
+   "value": "The sage states that one who pleased God was loved and, living among sinners, was taken away, snatched lest evil alter his understanding or deceit beguile his soul; perfected in a short time he fulfilled long years, for his soul pleased the Lord; therefore it hastened out of the midst of wickedness, the subject (his soul or the Lord) being left unexpressed.",
+   "reason": "The claim made the Lord the subject of 'hastened', which the Greek does not state; it now keeps the subject open as the text does."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.18a",
+   "field": "gloss",
+   "value": "But the Lord will laugh them to scorn … and their memory will perish … and he will convict their lawless deeds to their face",
+   "reason": "The file's 4.20 reads 'ἐλέγξει αὐτὸς … τὰ ἀνομήματα αὐτῶν'; the gloss silently followed the reading αὐτούς ('their lawless deeds will convict them') and now renders the text as printed."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.18a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: 'ἐξουβενήσοωαισ', 'χερσποθήσονται', 'ἁμαρτημάπνν'. In 4.20 the file reads 'ἐλέγξει αὐτὸς ἐξ ἐναντίας τὰ ἀνομήματα αὐτῶν'; Brenton's Septuagint (matrix/src/grc-grcbrent.txt) reads 'ἐλέγξει αὐτοὺς ἐξεναντίας τὰ ἀνομήματα αὐτῶν' ('their lawless deeds will convict them'), which the English follows. Whether 'αὐτὸς' is Swete's reading or an OCR fault is unverified."
+   },
+   "reason": "The difference between the file's αὐτὸς and the αὐτούς of Brenton's printed Greek affects the reading and was not disclosed; the existing OCR flag is kept."
+  },
+  {
+   "op": "set",
+   "id": "Wis.4.18a",
+   "field": "claim",
+   "value": "The sage declares that the ungodly will see and despise, but the Lord will laugh at them; they will become dishonoured corpses, be dashed down speechless and shaken from their foundations, their memory will perish, and they will come in fear to the reckoning of their sins, and their lawless deeds will be brought against them to their face.",
+   "reason": "The claim followed the reading αὐτούς without notice; it is now worded so as not to decide between the file's αὐτὸς and αὐτούς, which the flag records."
+  },
+  {
+   "op": "set",
+   "id": "Wis.1.6a",
+   "field": "claim",
+   "value": "The sage states that wisdom, a humane spirit, will not acquit a blasphemer, because God is witness of his inner parts and true overseer of his heart and hearer of his tongue; the spirit of the Lord has filled the world and that which holds all together has knowledge of the voice, therefore no one uttering unjust things escapes notice.",
+   "reason": "1.7 reads 'γνῶσιν ἔχει φωνῆς' ('has knowledge of the voice'); 'every' is not in the text, and 'πεπλήρωκεν' is a perfect ('has filled')."
+  },
+  {
+   "op": "set",
+   "id": "Wis.3.4a",
+   "field": "claim",
+   "value": "The sage states that even if the righteous are punished in human sight, their hope is full of immortality; having been disciplined a little they will receive great good, for God tested them and found them worthy of himself; they will judge nations and the Lord will reign over them. The ungodly will be punished as they reasoned; the children of adulterers will not reach maturity, and whether they live long or die quickly they have no hope or comfort on the day of decision, for the ends of an unrighteous generation are harsh.",
+   "reason": "The Greek of 3:4-17 is now supplied, so 3.4 no longer runs on to 'a dishonoured old age', and 3.16 names 'τέκνα δὲ μοιχῶν' as the subject of 3.17-18; the claim had named 'the offspring of the unrighteous' while the ambiguity note called the subject open, and both rested on the defective text."
+  },
+  {
+   "op": "set",
+   "id": "Wis.3.4a",
+   "field": "ambiguity",
+   "value": null,
+   "reason": "With 3:5-17 supplied, the subject of 3.4 (the righteous of 3.1) and of 3.17-18 (the children of adulterers, 3.16) is fixed by the text, so the ambiguity caused by the lacuna no longer exists."
+  },
+  {
+   "op": "set",
+   "id": "Wis.3.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The Swete source text lacked Wis 3:5-17 and had joined 3:4a to 3:17b; the Greek of 3:4-17 is supplied from Brenton's Septuagint (1851, public domain), and the claim has been re-read against it. The entry's excerpt still begins with lower-case 'καὶ' where the supplied line prints 'Καὶ'."
+   },
+   "reason": "The flag said the entry was still to be re-read; the claim is now re-read against the supplied verses, and the flag records the supplied source."
+  },
+  {
+   "op": "set",
+   "id": "Wis.11.5a",
+   "field": "claim",
+   "value": "The sage states that by the very things through which their enemies were punished, they themselves in their need were benefited: instead of a river troubled with blood, as a rebuke of the infant-killing decree, God gave them abundant water unexpectedly, showing by their thirst then how he punished their adversaries.",
+   "reason": "The text does not name Israel; 11.5 says only 'αὐτοὶ' ('they themselves')."
+  },
+  {
+   "op": "set",
+   "id": "Wis.11.5a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "εἰς ἔλεγχον νηπιοκτόνου διατάγματος",
+     "gloss": "as a rebuke of the infant-killing decree",
+     "class": "purpose",
+     "who": "God"
+    }
+   ],
+   "reason": "The participle 'δείξας' ('showing') states what the gift of water displayed; it is circumstantial, not a purpose clause, so it is removed from the purposes."
+  },
+  {
+   "op": "nochange",
+   "id": "Wis.1.4a",
+   "finding": "Wis.1.4a and Wis.7.27a: the heb excerpts are cut mid-word ('παιδε', 'θὲν').",
+   "reason": "The finding is correct: Wis.1.4a's excerpt should end 'παιδεἰας' and Wis.7.27a's should read 'σύθὲν γὰρ ἀγαπῷ' (as the file prints 7.28). The excerpt field lies outside the fields these operations may set, so the matrix thread must amend both excerpts."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.1.15a",
+   "ref": "Isa.28.15",
+   "note": "'συνθήκην ἔθεντο πρὸς αὐτόν' (with death) shares the noun συνθήκη with LXX Isa 28:15 'μετὰ τοῦ θανάτου συνθήκας' (Brenton's Septuagint), shared root; MT reads 'כָּרַתְנוּ בְרִית אֶת־מָוֶת'.",
+   "reason": "The quoted Greek stands in the Septuagint of Isa 28:15, not in the Hebrew text the matrix displays; the note now names the Greek source, the MT wording and the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.4.10a",
+   "ref": "Gen.5.24",
+   "note": "'εὐάρεστος τῷ θεῷ … μετετέθη' shares roots with LXX Gen 5:24 'εὐηρέστησεν Ἐνὼχ τῷ Θεῷ … μετέθηκεν αὐτὸν ὁ Θεός' (Brenton's Septuagint), shared root; MT reads 'וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים … כִּי־לָקַח אֹתוֹ אֱלֹהִים'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew text the matrix displays; the note now quotes Brenton's printed forms and the MT, and states the shared-root basis."
+  },
+  {
+   "op": "rmlink",
+   "id": "Wis.10.1a",
+   "ref": "Gen.1.28",
+   "reason": "'ἔδωκέν τε αὐτῷ ἰσχὺν κρατῆσαι ἁπάντων' shares no wording with Gen 1:28 (MT 'וְכִבְשֻׁהָ וּרְדוּ', LXX 'κατακυριεύσατε … ἄρχετε'), and the quoted κατακυριεύσατε stands in neither the Wisdom passage nor the Hebrew verse; the link was thematic only."
+  },
+  {
+   "op": "renote",
+   "id": "Wis.10.5a",
+   "ref": "Gen.11.9",
+   "note": "'ἐθνῶν συγχυθέντων' shares the root of LXX Gen 11:9 'συνέχε Κύριος τὰ χείλη πάσης τῆς γῆς' (Brenton's Septuagint; the name given is 'Σύγχυσις'), shared root; MT reads 'בָּלַל יְהוָה שְׂפַת כָּל־הָאָרֶץ'.",
+   "reason": "The quoted form 'συνέχεεν' stands neither in the Hebrew verse nor in Brenton's Septuagint, which prints 'συνέχε'; the note now quotes the printed forms and states the shared-root basis."
+  }
+ ],
+ "unitemised": []
+}

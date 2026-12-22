@@ -1,0 +1,49 @@
+{
+ "book": "Job",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "critical",
+   "field": "timeline.then.positions[3]; conflicts[0]",
+   "problem": "R. Nathan's opinion is recorded as 'Kingdom of Sheba, i.e. Solomon's reign' (dated -970 to -931), and conflicts[0] speaks of the time 'of the Queen of Sheba'. Baba Bathra 15b says that Job lived 'in the time of the kingdom of Sheba'. The same passage states that 'malkath' there means the kingdom of Sheba, and that anyone who reads it as a woman (the queen) 'is in error' (R. Samuel b. Nahmani in the name of R. Jonathan). The record therefore attributes to the source a reading that the source explicitly rejects, and attaches to it a date that the source does not give.",
+   "evidence": "Fetched https://halakhah.com/bababathra/bababathra_15.html (this audit): 'R. Nathan says that Job was in the time of the kingdom of Sheba'; 'malkath' 'means the kingdom of Sheba'; whoever reads it as a woman 'is in error'.",
+   "proposed_fix": "positions[3]: {\"label\": \"Time of the kingdom of Sheba (R. Nathan, Baba Bathra 15b, from Job 1:15); the Talmud rejects reading it as the Queen of Sheba; no date given\", \"from\": null, \"to\": null, \"tiers\": \"5\"}. In conflicts[0] replace 'of the Queen of Sheba' with 'of the kingdom of Sheba'. The then-lane envelope (-2006 to -432) is unaffected."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[1].states",
+   "problem": "The Soncino text names the rabbi who placed Job in the time of Moses as 'R. Joshua b. Levi b. Lahma', not 'R. Joshua b. Levi' (some editions read 'R. Levi b. Lahma').",
+   "evidence": "Fetched https://halakhah.com/bababathra/bababathra_15.html (this audit).",
+   "proposed_fix": "Replace 'R. Joshua b. Levi' with 'R. Joshua b. Levi b. Lahma (Soncino; other editions R. Levi b. Lahma)'."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses (missing); composition_date",
+   "problem": "Major early witnesses to the book of Job are missing. (1) Aristeas the Exegete (2nd century BC or earlier, quoted by Alexander Polyhistor in Eusebius, Praeparatio Evangelica 9.25) retells Job and identifies him with Jobab. This is the earliest dated witness to the book and to the Jobab identification, which the record ascribes to the LXX addition alone. (2) Origen, Letter to Africanus, reports that the Greek Job lacked many lines found in the Hebrew. (3) Jerome's preface to Job (Vulgate) addresses the text and form of the book. Aristeas is named only under unresolved. With no scholarly date secured (scholarship[0] is an empty placeholder), the composition_date rests solely on a tier-5 tradition and an AD 1-50 terminus.",
+   "evidence": "Record: scholarship[0] 'Not secured'; unresolved[4] names Aristeas. Content (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Add witnesses for Aristeas the Exegete (tier 3 by date of report; Eusebius PE 9.25), Origen Ep. ad Africanum and Jerome's preface to Job, each with a link once found. Add the Aristeas date as a terminus position in timeline.written. Record in conflicts that the Jobab identification predates the LXX addition if Aristeas is earlier."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[4].states",
+   "problem": "The rabbinic notice of the Gamaliel Job-targum is cited as 'b. Shabbat 115b'. The account of Gamaliel and the Job targum stands at b. Shabbat 115a.",
+   "evidence": "b. Shabbat 115a (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online); record's source is a Tov excerpt at https://cojs.org/?p=8235.",
+   "proposed_fix": "Re-check against the Tov page and correct it to 'b. Shabbat 115a' if Tov reads so."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[3]",
+   "problem": "Rom 11:35 is listed with only its own words; the record neither states that it renders Job 41:11 (MT 41:3) nor argues the link. The user's standard requires an argued basis for each cross-reference.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Job.json 41.3 'Who hath given Me anything beforehand, that I should repay him?'; Rom.json 11.35.",
+   "proposed_fix": "states: add \"(close in sense to Job 41:11 [MT 41:3]; the Greek differs from LXX Job 41:3; whether Paul cites Job is contested: see unresolved)\". Alternatively move the entry to unresolved until it is argued."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[4]",
+   "problem": "'Time of the Chaldeans (the Sages)' is given -626 to -539, the Neo-Babylonian dynasty. The Sages derive their view from Job 1:17 and give no date; Chaldeans are attested long before 626 BC. The years are the analyst's mapping.",
+   "evidence": "https://halakhah.com/bababathra/bababathra_15.html (Sages: 'in the time of the Chaldeans'); local text /mnt/project-files/matrix/v2/data/text/Job.json 1.17.",
+   "proposed_fix": "Mark the label '(years are the analyst's mapping, not stated by the source)', or set from/to null."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

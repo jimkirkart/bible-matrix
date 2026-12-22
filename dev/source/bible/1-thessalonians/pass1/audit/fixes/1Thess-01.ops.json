@@ -1,0 +1,104 @@
+{
+ "unit": "1Thess-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Thess.1.4a",
+   "field": "ambiguity",
+   "value": "ὅτι (1:5) may be causal ('because') or give the content of what is known ('that').",
+   "reason": "The gloss and claim render ὅτι causally without disclosing the content reading."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.1.6a",
+   "field": "claim",
+   "value": "The writers state that the Thessalonians imitated them and the Lord, receiving the word amid great affliction with joy of the Holy Spirit, so that they became a model to believers in Macedonia and Achaia, and that the word of the Lord and report of their faith have gone out everywhere, so that the writers have no need to say anything.",
+   "reason": "The claim omitted the second result clause of 1:8, ὥστε μὴ χρείαν ἔχειν ἡμᾶς λαλεῖν τι."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.1.6a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "ὥστε γενέσθαι ὑμᾶς ⸀τύπον",
+     "gloss": "so that you became a model",
+     "class": "result",
+     "who": "the Thessalonians"
+    },
+    {
+     "marker": "other",
+     "heb": "ὥστε μὴ χρείαν ⸂ἔχειν ἡμᾶς⸃ λαλεῖν τι",
+     "gloss": "so that we have no need to say anything",
+     "class": "result",
+     "who": "Paul, Silvanus and Timothy"
+    }
+   ],
+   "reason": "The second ὥστε result clause of 1:8 was not recorded among the purposes."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.2.14a",
+   "field": "claim",
+   "value": "The writers state that the Thessalonians suffered from their own countrymen as the Judean churches did from the Jews, who killed the Lord Jesus and the prophets, drove out the writers, do not please God, are opposed to all people, and hinder the writers from speaking to the nations that they may be saved, so as always to fill up their sins, and that wrath has come upon them to the end.",
+   "reason": "The participle chain lists 'opposed to all people' and 'hindering us from speaking' side by side; the claim made the first instrumental on the second, a link the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.3.6a",
+   "field": "claim",
+   "value": "The writers report that Timothy has just returned with good news of the Thessalonians' faith, love and longing to see them, that this comforted them in all their distress, that they live if the Thessalonians stand firm, ask what thanksgiving they can return to God for all the joy they have because of them, and pray night and day to see them and supply what is lacking in their faith.",
+   "reason": "The claim omitted the thanksgiving question of 3:9, τίνα γὰρ εὐχαριστίαν δυνάμεθα τῷ θεῷ ἀνταποδοῦναι."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.4.13a",
+   "field": "claim",
+   "value": "The writers inform them about those who are sleeping so that they not grieve like the rest who have no hope, since if they believe that Jesus died and rose, so also God will bring with him those who have fallen asleep through Jesus.",
+   "reason": "The conditional is εἰ γὰρ πιστεύομεν ὅτι Ἰησοῦς ἀπέθανεν καὶ ἀνέστη; the claim had dropped its subject 'if we believe'."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.4.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον … ἔπειτα is a temporal sequence, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Thess.4.15a",
+   "field": "claim",
+   "value": "The writers say by a word of the Lord that they, the living who remain until the Lord's coming, will not precede those who have fallen asleep: the Lord will descend from heaven with a command, an archangel's voice and God's trumpet, the dead in Christ will rise first, then 'we the living' will be caught up together with them in clouds to meet the Lord in the air and so be always with the Lord; they are to encourage one another with these words.",
+   "reason": "The claim dropped the first-person ἡμεῖς οἱ ζῶντες, by which the writers include themselves among the living."
+  },
+  {
+   "op": "nochange",
+   "id": "1Thess.1.2",
+   "finding": "ASV verse-boundary shifts at 1:2-3, 2:6-7 and 2:11-12 relative to SBLGNT.",
+   "reason": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+  },
+  {
+   "op": "renote",
+   "id": "1Thess.2.3a",
+   "ref": "Jer.11.20",
+   "note": "θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν (1 Thess 2:4) ~ בֹּחֵן כְּלָיוֹת וָלֵב (Jer 11:20): God who tests hearts. Allusive and unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form δοκιμάζων, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "1Thess.2.14a",
+   "ref": "Gen.15.16",
+   "note": "εἰς τὸ ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας (1 Thess 2:16) ~ לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי (Gen 15:16): the measure of sin being filled. Allusive and unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT wording οὔπω ἀναπεπλήρωνται αἱ ἁμαρτίαι, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "1Thess.4.9a",
+   "ref": "Isa.54.13",
+   "note": "θεοδίδακτοί (1 Thess 4:9) ~ לִמּוּדֵי יְהוָה (Isa 54:13): taught by God / by the LORD. Allusive and unmarked; the Greek OT wording is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form διδακτοὺς θεοῦ, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

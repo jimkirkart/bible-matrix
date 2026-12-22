@@ -1,0 +1,884 @@
+{
+ "book": "Jude",
+ "name": "Jude",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Jude 1",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+1&version=NASB",
+   "states": "'Jude, a bond-servant of Jesus Christ, and brother of James, To those who are the called, beloved in God the Father, and kept for Jesus Christ'.",
+   "bearing": "Self-identification by reference to a James; addressees described without place."
+  },
+  {
+   "ref": "Jude 3",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+3&version=NASB",
+   "states": "'While I was making every effort to write you about our common salvation, I felt the necessity to write to you appealing that you contend earnestly for the faith which was once for all handed down to the saints.'",
+   "bearing": "Purpose stated; a change of plan."
+  },
+  {
+   "ref": "Jude 4",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+4&version=NASB",
+   "states": "'For certain persons have crept in unnoticed ... ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ.'",
+   "bearing": "Occasion."
+  },
+  {
+   "ref": "Jude 9",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+9&version=NASB",
+   "states": "'Michael the archangel, when he disputed with the devil and argued about the body of Moses'.",
+   "bearing": "A tradition not found in the Hebrew Bible; its source is not named in the text."
+  },
+  {
+   "ref": "Jude 14-15",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+14-15&version=NASB",
+   "states": "'It was also about these men that Enoch, in the seventh generation from Adam, prophesied, saying, \"Behold, the Lord came with many thousands of His holy ones, to execute judgment upon all ...\"'",
+   "bearing": "Explicit citation of Enoch as prophesying; corresponds to 1 Enoch 1:9."
+  },
+  {
+   "ref": "Jude 17-18",
+   "link": "https://www.biblegateway.com/passage/?search=Jude+17-18&version=NASB",
+   "states": "'Remember the words that were spoken beforehand by the apostles of our Lord Jesus Christ, that they were saying to you, \"In the last time there will be mockers\"'.",
+   "bearing": "The apostles' words are recalled as already given; read by some as implying a post-apostolic date, by others as consistent with an apostolic-era writer who was not an apostle."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Mark 6:3",
+   "link": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=NASB",
+   "states": "Jesus is 'the brother of James and Joses and Judas and Simon'.",
+   "bearing": "A Judas (Jude) and a James among Jesus' brothers; basis for the traditional identification (inference)."
+  },
+  {
+   "ref": "Matthew 13:55",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+13%3A55&version=NASB",
+   "states": "'Are not His brothers James and Joseph and Simon and Judas?'",
+   "bearing": "Same."
+  },
+  {
+   "ref": "Luke 6:16",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+6%3A16&version=NASB",
+   "states": "'Judas the son [or brother] of James' among the Twelve (Greek: Ioudan Iakōbou).",
+   "bearing": "A second Judas associated with a James; the Greek genitive does not specify son or brother."
+  },
+  {
+   "ref": "Genesis 5:3-24",
+   "link": "https://www.biblegateway.com/passage/?search=Genesis+5%3A3-24&version=NASB",
+   "states": "The line from Adam to Enoch: Adam, Seth, Enosh, Kenan, Mahalalel, Jared, Enoch.",
+   "bearing": "Enoch is seventh from Adam counting inclusively, as in Jude 14."
+  },
+  {
+   "ref": "2 Peter 2:1-3:3",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+2%3A1-3%3A3&version=NASB",
+   "states": "Parallels to Jude 4-18 in content and order.",
+   "bearing": "Close literary relationship; direction debated."
+  },
+  {
+   "ref": "1 Corinthians 9:5",
+   "link": "https://www.biblegateway.com/passage/?search=1+Corinthians+9%3A5&version=NASB",
+   "states": "'The brothers of the Lord' travelled with wives.",
+   "bearing": "The Lord's brothers active in mission (no names)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "1 Enoch 1:9 (Charles translation)",
+   "tier": 2,
+   "date": "Book of the Watchers, generally dated pre-Christian (date not verified in this pass)",
+   "states": "'And behold! He cometh with ten thousands of His holy ones to execute judgement upon all'.",
+   "direct_or_inference": "Direct (the quoted text exists in 1 Enoch)",
+   "link": "https://sacred-texts.com/bib/boe/boe004.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment",
+   "tier": 4,
+   "date": "commonly dated c. AD 170; debated",
+   "states": "'The epistle of Jude and two of the above-mentioned (or, bearing the name of) John are counted (or, used) in the catholic [church]'.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 2.23",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "After discussing James' epistle as disputed, notes the same is the case 'with the epistle that bears the name of Jude'.",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/40/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.25",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "Jude among the disputed writings (antilegomena) recognized by many.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 72 (Bodmer VII)",
+   "tier": 2,
+   "date": "3rd-4th century (palaeographic)",
+   "states": "Contains Jude 1-25 complete, copied by the scribe of 1-2 Peter within a miscellaneous codex; the Alands describe its text of Jude as 'free'.",
+   "direct_or_inference": "Direct (manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 4",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Jude, the brother of James, left a short epistle, which is reckoned among the seven catholic epistles; because it quotes the apocryphal book of Enoch it is rejected by many; nevertheless it has gained authority by age and use and is reckoned among the holy scriptures.",
+   "direct_or_inference": "Direct (report of opinions)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Hegesippus, as quoted in Eusebius, Ecclesiastical History 3.20",
+   "tier": 4,
+   "date": "Hegesippus 2nd century; Eusebius c. 311-325",
+   "states": "Grandsons of Jude, 'said to have been the Lord's brother according to the flesh', were brought before Domitian as descendants of David, declared their small property, and described Christ's kingdom as 'heavenly and angelic'; Domitian dismissed them.",
+   "direct_or_inference": "Direct (as Hegesippus' account); bears on Jude's family, not on the letter or its date",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, On the Apparel of Women 1.3",
+   "tier": 4,
+   "date": "c. AD 200-210",
+   "states": "In defending 'the Scripture of Enoch', Tertullian adds that 'Enoch possesses a testimony in the Apostle Jude' (cf. Jude 14-15); Jude is called an apostle.",
+   "direct_or_inference": "Direct (Tertullian names Jude as apostle and cites his letter)",
+   "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Paedagogus 3.8.44; Stromata 3.2.11",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Clement quotes Jude 5-6 and Jude 11 by name (\"says Jude\") in Paedagogus 3.8; the further citation at Stromata 3.2.11 was not verified in this pass.",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://www.newadvent.org/fathers/02093.htm",
+   "verified": "fetched; ANF translation of Paedagogus Book 3 (New Advent); Stromata 3.2.11 not opened",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Origen, Commentary on Matthew 10.17 and 17.30",
+   "tier": 4,
+   "date": "c. AD 245-250",
+   "states": "Jude 'wrote a letter of few lines, it is true, but filled with the healthful words of heavenly grace' (Comm. Matt. 10.17, ANF tr.). The remark at 17.30 ('if anyone accepts the epistle of Jude'), recording doubt, is not verified: book 17 is not in the ANF translation.",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX/Origen_on_Matthew/Origen%27s_Commentary_on_Matthew/Book_X/Chapter_17",
+   "verified": "fetched; ANF IX translation of Origen, Commentary on Matthew 10.17, at Wikisource; 17.30 not in this translation and not opened",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Written by Jude the brother of Jesus and of James; Jewish-Christian, apocalyptic; possibly early; 2 Peter dependent on Jude",
+   "holders": "R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983)",
+   "basis": "Self-designation 'brother of James' without claim to apostleship (an unusual choice for a pseudepigrapher); exegetical use of 1 Enoch and other Jewish traditions in Palestinian Jewish-Christian style.",
+   "tier": 6,
+   "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+   "verified": "fetched; review of Bauckham (D. Wenham, Themelios 11.1); work's bibliographic details confirmed separately on the Faithlife store page https://faithlife.com/store/product/1316"
+  },
+  {
+   "position": "Pseudonymous, written in the name of Jude after the apostolic generation",
+   "holders": "Some scholars (the linked article: \"some considering its authorship pseudepigraphical\"), who generally favour later dates",
+   "basis": "Jude 17-18 recalls the apostles' words as from the past; 'the faith once for all handed down' (v. 3) read as a later concept.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+   "verified": "fetched"
+  },
+  {
+   "position": "Jude's citations of Enoch and other traditions serve a deliberate literary strategy",
+   "holders": "J. Daryl Charles, 'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies 37.1 (1991) 130-145",
+   "basis": "Analysis of how Jude uses 1 Enoch and other non-canonical traditions.",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/judes-use-of-pseudepigraphical-sourcematerial-as-part-of-a-literary-strategy/85E9B52C94A9C733341389F0AEA8E1EF",
+   "verified": "fetched; publisher's page (first-page extract and references; full text paywalled)"
+  }
+ ],
+ "conflicts": [
+  "Jude 14-15 cites Enoch as one who 'prophesied'; Jerome reports that many rejected Jude on that ground. Eusebius records Jude as disputed (EH 2.23; 3.25), while the Muratorian Fragment counts it. Recorded without harmonization. Origen is reported by the auditor (Commentary on Matthew 17.30, to be verified) to write 'if anyone accepts the epistle of Jude', recording doubt, while elsewhere (10.17) using it.",
+  "The canon contains two men named Judas associated with a James (Mark 6:3; Luke 6:16). Jude 1 identifies the writer as 'brother of James' only; identification with the brother of Jesus is inference.",
+  "Jude 17-18 is read both as post-apostolic (pseudonymity) and as compatible with a non-apostle of the apostolic era (authenticity)."
+ ],
+ "author": {
+  "summary": "'Jude, a bond-servant of Jesus Christ, and brother of James' (v. 1). Commonly identified with the Lord's brother (Mark 6:3); disputed in antiquity (EH 2.23; 3.25; Jerome).",
+  "detail": "The writer identifies himself by his brother James and does not claim apostleship (v. 1; cf. v. 17). The canon names a Judas and a James among Jesus' brothers (Mark 6:3; Matt 13:55). The Muratorian Fragment counts the epistle; Eusebius lists it as disputed (EH 2.23; 3.25); Jerome reports many rejected it because it quotes Enoch. Bauckham defends authorship by the Lord's brother; many critical scholars regard it as pseudonymous. Finding: named author Jude, brother of James; identification with the Lord's brother is inference and contested."
+ },
+ "composition_date": {
+  "summary": "Not established. No datable event; 2 Peter's use (if 2 Peter depends on Jude) and P72 (3rd-4th century) are the only termini examined.",
+  "detail": "The text gives no datable reference. If the author is the Lord's brother, the letter falls within his lifetime, which no ancient source examined (scripture, material evidence, first-century writers, early Christian writers, early versions and Jewish tradition) in this pass dates. The pseudonymity position places it after the apostolic generation. Bauckham argues it may be early; precise ranges in scholarship were not verified in this pass."
+ },
+ "original_audience": {
+  "summary": "'Those who are the called, beloved in God the Father, and kept for Jesus Christ' (v. 1): a community where 'certain persons have crept in' (v. 4). Location not stated.",
+  "detail": "The addressees are described theologically only (v. 1). They are expected to know Israel's history (vv. 5-7, 11), Jewish traditions about Michael and Moses (v. 9), and Enoch (vv. 14-15), and the apostles' warnings (vv. 17-18). These features point by inference to readers familiar with Jewish scriptural and apocalyptic tradition. No place is named.",
+  "basis": "direct: Jude 1, 3-4, 17; inference: Jewish-Christian milieu from vv. 5-16"
+ },
+ "purpose_then": {
+  "summary": "'That you contend earnestly for the faith once for all handed down to the saints' (v. 3), against intruders who deny the Lord (v. 4); to keep the readers in God's love (vv. 20-23).",
+  "detail": "Jude states his purpose (v. 3): instead of writing about 'our common salvation' he urges the readers to contend for the faith, because ungodly persons have crept in (v. 4). He illustrates their judgment from Israel in the wilderness, the angels, Sodom and Gomorrah (vv. 5-7), Cain, Balaam, Korah (v. 11), and Enoch's prophecy (vv. 14-15), and closes with instructions to build themselves up and rescue others (vv. 20-23) and a doxology (vv. 24-25)."
+ },
+ "function_in_corpus": {
+  "summary": "Closely paralleled in 2 Pet 2:1-3:3. Jude cites 1 Enoch 1:9 as prophecy (vv. 14-15), placing a book outside most canons in a prophetic role. Disputed in antiquity (EH 3.25).",
+  "detail": "The canon's only relation to Jude is its parallel in 2 Peter. Jude itself draws on Num 14 (v. 5), Gen 6 and 1 Enoch (v. 6), Gen 19 (v. 7), a tradition about Moses' body (v. 9), Gen 4, Num 22-24 and Num 16 (v. 11), and 1 Enoch 1:9 (vv. 14-15). Its acceptance among the books was disputed (EH 2.23; 3.25; Jerome) but counted in the Muratorian Fragment."
+ },
+ "certainty": [
+  {
+   "claim": "The writer names himself Jude, brother of James",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Jude is the brother of Jesus",
+   "tiers": "scripture (Mark 6:3); modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Jude 14-15 quotes 1 Enoch 1:9",
+   "tiers": "scripture; material evidence",
+   "direct_or_inference": "Direct (verbal correspondence)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Jude was disputed in antiquity",
+   "tiers": "early Christian writers to c. AD 300; early versions and Jewish tradition",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Date",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Source of Jude 9 (Michael and the body of Moses): patristic writers associate it with a lost work (often named the Assumption of Moses); not verified in this pass.",
+  "Hegesippus on the grandsons of Jude (EH 3.20) now entered as a witness; it bears on Jude's family and on the survival of his descendants under Domitian, not on the letter's date.",
+  "Tertullian's, Clement of Alexandria's and Origen's use of Jude: entered on the auditor's report, to be verified.",
+  "Date of the Book of the Watchers (1 Enoch 1-36) and of Aramaic Enoch fragments from Qumran to be documented in Pass 2.",
+  "Direction of dependence between Jude and 2 Peter.",
+  "Verify the auditor's report of Tertullian, On the Apparel of Women 1.3: Tertullian cites Jude ('the apostle Jude') in defending the book of Enoch",
+  "Verify the auditor's report of Clement of Alexandria, Paedagogus 3.8.44; Stromata 3.2.11: Clement quotes Jude and names him",
+  "Verify the auditor's report of Origen, Commentary on Matthew 10.17 and 17.30: Jude 'wrote an epistle of few lines' (10.17); 'if anyone accepts the epistle of Jude' (17.30), recording doubt"
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Not established. The letter narrates no datable events; it recalls scriptural history (Exodus, Sodom, Enoch).",
+   "positions": []
+  },
+  "written": {
+   "from": null,
+   "to": 325,
+   "basis": "Not established. Lower bound open on both positions. Upper bound: Eusebius' attestation (EH 3.25, c. 325), the earliest verified attestation of secure date; the Muratorian Fragment counts Jude (c. 170 if its early date is accepted; contested), and Tertullian, Clement of Alexandria and Origen (c. 200-250) are reported to use it (to be verified), which would lower the bound.",
+   "positions": [
+    {
+     "label": "authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325",
+     "from": null,
+     "to": 325,
+     "tiers": "scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    },
+    {
+     "label": "pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325",
+     "from": null,
+     "to": 325,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": 325,
+   "basis": "Not established; same positions as composition (analyst's reckoning: receipt follows writing).",
+   "positions": [
+    {
+     "label": "authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325; first audience on receipt (analyst's reckoning)",
+     "from": null,
+     "to": 325,
+     "tiers": "scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    },
+    {
+     "label": "pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325; first audience on circulation (analyst's reckoning)",
+     "from": null,
+     "to": 325,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "attested": {
+   "year": 325,
+   "witness": "Eusebius, EH 3.25 (c. 311-325), lists Jude among the disputed writings 'recognized by many'; the Muratorian Fragment counts it (c. 170 if early; contested); Tertullian, Clement and Origen reported, to be verified"
+  }
+ },
+ "books_json": {
+  "author": "'Jude ... brother of James' (v. 1); traditionally the Lord's brother (Mark 6:3); disputed anciently",
+  "certainty": "Named Jude (High); identity as Lord's brother Contested; date Unknown",
+  "basis": "Jude 1 (brother of James); 14-15 cites Enoch (= 1 Enoch 1:9); 17-18 recalls apostles' words. Mark 6:3 names Judas and James as Jesus' brothers. Muratorian Fragment counts it; EH 2.23, 3.25 disputed; Jerome: rejected by many for quoting Enoch. P72 (3rd-4th c.). Bauckham: authentic.",
+  "audience": "'The called, beloved in God the Father, kept for Jesus Christ' (v. 1), troubled by intruders (v. 4); place not stated.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "1 Enoch 1:9 (Charles translation) (Book of the Watchers, generally dated pre-Christian (date not verified in this pass)). Source type: material evidence. 'And behold! He cometh with ten thousands of His holy ones to execute judgement upon all'. Evidence: Direct (the quoted text exists in 1 Enoch).",
+    "link": "https://sacred-texts.com/bib/boe/boe004.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. 'The epistle of Jude and two of the above-mentioned (or, bearing the name of) John are counted (or, used) in the catholic [church]'. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 2.23 (c. AD 311-325). Source type: early Christian writers to c. AD 300. After discussing James' epistle as disputed, notes the same is the case 'with the epistle that bears the name of Jude'. Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/40/",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. Jude among the disputed writings (antilegomena) recognized by many. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains Jude 1-25 complete, copied by the scribe of 1-2 Peter within a miscellaneous codex; the Alands describe its text of Jude as 'free'. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 4 (AD 392-393). Source type: early versions and Jewish tradition. Jude, the brother of James, left a short epistle, which is reckoned among the seven catholic epistles; because it quotes the apocryphal book of Enoch it is rejected by many; nevertheless it has gained authority by age and use and is reckoned among the holy … Evidence: Direct (report of opinions).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Hegesippus, as quoted in Eusebius, Ecclesiastical History 3.20 (Hegesippus 2nd century; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Grandsons of Jude, 'said to have been the Lord's brother according to the flesh', were brought before Domitian as descendants of David, declared their small property, and described Christ's kingdom as 'heavenly and angelic'; Domitian dismissed them. Evidence: Direct (as Hegesippus' account); bears on Jude's family, not on the letter or its date.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, On the Apparel of Women 1.3 (c. AD 200-210). Source type: early Christian writers to c. AD 300. In defending 'the Scripture of Enoch', Tertullian adds that 'Enoch possesses a testimony in the Apostle Jude' (cf. Jude 14-15); Jude is called an apostle. Evidence: Direct (Tertullian names Jude as apostle and cites his letter).",
+    "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Clement of Alexandria, Paedagogus 3.8.44; Stromata 3.2.11 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement quotes Jude 5-6 and Jude 11 by name (\"says Jude\") in Paedagogus 3.8; the further citation at Stromata 3.2.11 was not verified in this pass. Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/02093.htm",
+    "verified": "fetched; ANF translation of Paedagogus Book 3 (New Advent); Stromata 3.2.11 not opened"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Origen, Commentary on Matthew 10.17 and 17.30 (c. AD 245-250). Source type: early Christian writers to c. AD 300. Jude 'wrote a letter of few lines, it is true, but filled with the healthful words of heavenly grace' (Comm. Matt. 10.17, ANF tr.). The remark at 17.30 ('if anyone accepts the epistle of Jude'), recording doubt, is not verified: book 17 is not in the ANF … Evidence: Not established (unverified report).",
+    "link": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX/Origen_on_Matthew/Origen%27s_Commentary_on_Matthew/Book_X/Chapter_17",
+    "verified": "fetched; ANF IX translation of Origen, Commentary on Matthew 10.17, at Wikisource; 17.30 not in this translation and not opened"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Written by Jude the brother of Jesus and of James; Jewish-Christian, apocalyptic; possibly early; 2 Peter dependent on Jude Held by: R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983). Basis: Self-designation 'brother of James' without claim to apostleship (an unusual choice for a pseudepigrapher); exegetical use of 1 Enoch and other Jewish traditions in Palestinian Jewish-Christian style.",
+    "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+    "verified": "fetched; review of Bauckham (D. Wenham, Themelios 11.1); work's bibliographic details confirmed separately on the Faithlife store page https://faithlife.com/store/product/1316"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous, written in the name of Jude after the apostolic generation Held by: Some scholars (the linked article: \"some considering its authorship pseudepigraphical\"), who generally favour later dates. Basis: Jude 17-18 recalls the apostles' words as from the past; 'the faith once for all handed down' (v. 3) read as a later concept.",
+    "link": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Jude's citations of Enoch and other traditions serve a deliberate literary strategy Held by: J. Daryl Charles, 'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies 37.1 (1991) 130-145. Basis: Analysis of how Jude uses 1 Enoch and other non-canonical traditions.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/judes-use-of-pseudepigraphical-sourcematerial-as-part-of-a-literary-strategy/85E9B52C94A9C733341389F0AEA8E1EF",
+    "verified": "fetched; publisher's page (first-page extract and references; full text paywalled)"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The writer names himself Jude, brother of James: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Jude is the brother of Jesus: confidence Contested; Inference; supported by scripture (Mark 6:3); modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Jude 14-15 quotes 1 Enoch 1:9: confidence High; Direct (verbal correspondence); supported by scripture; material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Jude was disputed in antiquity: confidence High; Direct; supported by early Christian writers to c. AD 300; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events; it recalls scriptural history (Exodus, Sodom, Enoch). Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open on both positions. Upper bound: Eusebius' attestation (EH 3.25, c. 325), the earliest verified attestation of secure date; the Muratorian Fragment counts Jude (c. 170 if its early date is accepted; contested), and Tertullian, Clement of Alexandria and Origen (c. 200-250) are reported to use it (to be verified), which would lower the bound. Positions: authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325 (by AD 325 (earlier limit not established); scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)); pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325 (by AD 325 (earlier limit not established); modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; same positions as composition (analyst's reckoning: receipt follows writing). Positions: authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325; first audience on receipt (analyst's reckoning) (by AD 325 (earlier limit not established); scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)); pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325; first audience on circulation (analyst's reckoning) (by AD 325 (earlier limit not established); modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Jude 1, 3-4, 17; inference: Jewish-Christian milieu from vv. 5-16",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: by AD 325 (earlier limit not established). First received: by AD 325 (earlier limit not established)."
+ },
+ "sources": [
+  {
+   "title": "1 Enoch 1, tr. R. H. Charles (Sacred Texts)",
+   "link": "https://sacred-texts.com/bib/boe/boe004.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, tr. B. M. Metzger (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 2.23 (BKV, Fribourg)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/40/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book III (NPNF2 vol. 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Papyrus 72 (Wikipedia summary of the manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, De viris illustribus (New Advent)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "search"
+  },
+  {
+   "title": "R. J. Bauckham, Jude, 2 Peter (Word Biblical Commentary 50)",
+   "link": "https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter",
+   "verified": "search"
+  },
+  {
+   "title": "Review of Bauckham, Jude, 2 Peter (Themelios)",
+   "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+   "verified": "search"
+  },
+  {
+   "title": "Epistle of Jude (Wikipedia survey)",
+   "link": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+   "verified": "search"
+  },
+  {
+   "title": "'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies",
+   "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/judes-use-of-pseudepigraphical-sourcematerial-as-part-of-a-literary-strategy/85E9B52C94A9C733341389F0AEA8E1EF",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification",
+   "field": "witnesses[5]",
+   "change": "verified search -> fetched; states aligned with the fetched text",
+   "reason": "De vir. ill. 4 opened 2026-12-11."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification (unresolved[1])",
+   "field": "witnesses[6]",
+   "change": "added witness: Hegesippus, as quoted in Eusebius, Ecclesiastical History 3.20",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[7]",
+   "change": "added witness: Tertullian, On the Apparel of Women 1.3",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[8]",
+   "change": "added witness: Clement of Alexandria, Paedagogus 3.8.44; Stromata 3.2.11",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[9]",
+   "change": "added witness: Origen, Commentary on Matthew 10.17 and 17.30",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[0]",
+   "change": "Origen's reported doubt added (to be verified)",
+   "reason": "Bears on the ancient dispute."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major); brief rule 3b",
+   "field": "timeline.written/read positions",
+   "change": "None..None -> None..325 (both positions)",
+   "reason": "The open upper bounds are closed by the earliest secure verified attestation (Eusebius). The Muratorian Fragment (c. 170 if early, date contested) and the reported Tertullian, Clement and Origen (c. 200-250) would lower the bound once settled or verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "prose (summaries, details, basis, conflicts, labels)",
+   "change": "1 bare tier-number phrases replaced by tier names",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "5 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..None -> None..325",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..None -> None..325",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened: Eusebius, Church History II.23 (BKV). Contains 'who is said to be the author of the first of the so-called catholic epistles', 'it is disputed', 'not many of the ancients have mentioned it', 'as is the case likewise with the epistle that bears the name of Jude'. Supports the records."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened: Eusebius, Church History II.23 (BKV). Contains 'who is said to be the author of the first of the so-called catholic epistles', 'it is disputed', 'not many of the ancients have mentioned it', 'as is the case likewise with the epistle that bears the name of Jude'. Supports the records."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[7]",
+   "change": "verified 'none' -> 'fetched'; direct_or_inference, note (removed), states corrected from the opened page",
+   "reason": "Opened (Tertullian, On the Apparel of Women 1.3, BKV/ANF): 'To these considerations is added the fact that Enoch possesses a testimony in the Apostle Jude' (footnote: Jude 14, 15). Confirms the Jude record; caveat removed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched\"",
+   "reason": "The article says the letter \"was most likely written in the late first century, with some considering its authorship pseudepigraphical\", and that those who consider it pseudonymous generally favour later dates; it lists Bauckham among those defending authorship by the brother of James as plausible."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"Many critical scholars (survey in the linked article)\" -> \"Some scholars (the linked article: \\\"some considering its authorship pseudepigraphical\\\"), who generally favour later dates\"",
+   "reason": "The article does not say \"many critical scholars\"; it says \"some\"."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX/Origen_on_Matthew/Origen%27s_Commentary_on_Matthew/Book_X/Chapter_17\"",
+   "reason": "Origen, Comm. Matt. 10.17, is confirmed as saying Jude wrote a letter of few lines filled with heavenly grace; the 17.30 remark remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; ANF IX translation of Origen, Commentary on Matthew 10.17, at Wikisource; 17.30 not in this translation and not opened\"",
+   "reason": "Origen, Comm. Matt. 10.17, is confirmed as saying Jude wrote a letter of few lines filled with heavenly grace; the 17.30 remark remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].states",
+   "change": "\"Jude 'wrote an epistle of few lines' (10.17); 'if anyone accepts the epistle of Jude' (17.30), recording doubt [reported by auditor, to be verified]\" -> \"Jude 'wrote a letter of few lines, it is true, but filled with the healthful words of heavenly grace' (Comm. Matt. 10.17, ANF tr.). The remark at 17.30 ('if anyone accepts the epistle of Jude'), recording doubt, is not verified: book 17 is not in the ANF translation.\"",
+   "reason": "The page gives the 10.17 wording quoted; the 17.30 remark could not be checked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; publisher's page (first-page extract and references; full text paywalled)\"",
+   "reason": "The page confirms the article and its aim of analysing 'the writer's use of sources' and justifying 'his selection'; the full conclusion is behind the paywall."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Article in New Testament Studies on Jude's use of pseudepigraphical source-material\" -> \"J. Daryl Charles, 'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies 37.1 (1991) 130-145\"",
+   "reason": "The publisher's page names J. Daryl Charles, NTS vol. 37, issue 1, January 1991, pp. 130-145."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/02093.htm\"",
+   "reason": "The Paedagogus half of the auditor's report is confirmed directly; the Stromata reference (Book 3 is not translated into English in ANF) remains unchecked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Paedagogus Book 3 (New Advent); Stromata 3.2.11 not opened\"",
+   "reason": "The Paedagogus half of the auditor's report is confirmed directly; the Stromata reference (Book 3 is not translated into English in ANF) remains unchecked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].states",
+   "change": "\"Clement quotes Jude and names him [reported by auditor, to be verified]\" -> \"Clement quotes Jude 5-6 and Jude 11 by name (\\\"says Jude\\\") in Paedagogus 3.8; the further citation at Stromata 3.2.11 was not verified in this pass.\"",
+   "reason": "In Paedagogus Book 3, chapter 8, Clement introduces the quotation with \"says Jude\" and quotes Jude 5-6 (\"For I would have you know\") and Jude 11 (\"Woe unto them, for they have gone in the way of Cain\")."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].link",
+   "change": "\"https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter\" -> \"https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter\"",
+   "reason": "Wenham reports that Bauckham holds that \"Jude was written by our Lord's brother\" between \"ad 50 and 60\", reads it as \"a carefully constructed midrash on Old Testament and other Jewish apocalyptic texts\", and \"opts for the view\" that 2 Peter \"used the carefully constructed letter of Jude\"; the Faithlife page confirms Richard J. Bauckham, Jude, 2 Peter (WBC 50, Word, 1983), and the former logos.com link now redirects to a sign-in page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; review of Bauckham (D. Wenham, Themelios 11.1); work's bibliographic details confirmed separately on the Faithlife store page https://faithlife.com/store/product/1316\"",
+   "reason": "Wenham reports that Bauckham holds that \"Jude was written by our Lord's brother\" between \"ad 50 and 60\", reads it as \"a carefully constructed midrash on Old Testament and other Jewish apocalyptic texts\", and \"opts for the view\" that 2 Peter \"used the carefully constructed letter of Jude\"; the Faithlife page confirms Richard J. Bauckham, Jude, 2 Peter (WBC 50, Word, 1983), and the former logos.com link now redirects to a sign-in page."
+  }
+ ],
+ "display": {
+  "author": "'Jude, a bond-servant of Jesus Christ, and brother of James' (v. 1). Commonly identified with the Lord's brother (Mark 6:3); disputed in antiquity (EH 2.23; 3.25; Jerome).",
+  "audience": "'Those who are the called, beloved in God the Father, and kept for Jesus Christ' (v. 1): a community where 'certain persons have crept in' (v. 4). Location not stated.",
+  "purpose": "'That you contend earnestly for the faith once for all handed down to the saints' (v. 3), against intruders who deny the Lord (v. 4); to keep the readers in God's love (vv. 20-23).",
+  "function": "Closely paralleled in 2 Pet 2:1-3:3. Jude cites 1 Enoch 1:9 as prophecy (vv. 14-15), placing a book outside most canons in a prophetic role. Disputed in antiquity (EH 3.25).",
+  "dates": "Events: not established. Written: by AD 325 (earlier limit not established). First received: by AD 325 (earlier limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "1 Enoch 1:9 (Charles translation) (Book of the Watchers, generally dated pre-Christian (date not verified in this pass)). Source type: material evidence. 'And behold! He cometh with ten thousands of His holy ones to execute judgement upon all'. Evidence: Direct (the quoted text exists in 1 Enoch).",
+    "link": "https://sacred-texts.com/bib/boe/boe004.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. 'The epistle of Jude and two of the above-mentioned (or, bearing the name of) John are counted (or, used) in the catholic [church]'. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 2.23 (c. AD 311-325). Source type: early Christian writers to c. AD 300. After discussing James' epistle as disputed, notes the same is the case 'with the epistle that bears the name of Jude'. Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/40/",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. Jude among the disputed writings (antilegomena) recognized by many. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains Jude 1-25 complete, copied by the scribe of 1-2 Peter within a miscellaneous codex; the Alands describe its text of Jude as 'free'. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 4 (AD 392-393). Source type: early versions and Jewish tradition. Jude, the brother of James, left a short epistle, which is reckoned among the seven catholic epistles; because it quotes the apocryphal book of Enoch it is rejected by many; nevertheless it has gained authority by age and use and is reckoned among the holy … Evidence: Direct (report of opinions).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Hegesippus, as quoted in Eusebius, Ecclesiastical History 3.20 (Hegesippus 2nd century; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Grandsons of Jude, 'said to have been the Lord's brother according to the flesh', were brought before Domitian as descendants of David, declared their small property, and described Christ's kingdom as 'heavenly and angelic'; Domitian dismissed them. Evidence: Direct (as Hegesippus' account); bears on Jude's family, not on the letter or its date.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, On the Apparel of Women 1.3 (c. AD 200-210). Source type: early Christian writers to c. AD 300. In defending 'the Scripture of Enoch', Tertullian adds that 'Enoch possesses a testimony in the Apostle Jude' (cf. Jude 14-15); Jude is called an apostle. Evidence: Direct (Tertullian names Jude as apostle and cites his letter).",
+    "link": "https://bkv.unifr.ch/en/works/cpl-11/versions/on-the-apparel-of-women/divisions/5",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Clement of Alexandria, Paedagogus 3.8.44; Stromata 3.2.11 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement quotes Jude 5-6 and Jude 11 by name (\"says Jude\") in Paedagogus 3.8; the further citation at Stromata 3.2.11 was not verified in this pass. Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/02093.htm",
+    "verified": "fetched; ANF translation of Paedagogus Book 3 (New Advent); Stromata 3.2.11 not opened"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Origen, Commentary on Matthew 10.17 and 17.30 (c. AD 245-250). Source type: early Christian writers to c. AD 300. Jude 'wrote a letter of few lines, it is true, but filled with the healthful words of heavenly grace' (Comm. Matt. 10.17, ANF tr.). The remark at 17.30 ('if anyone accepts the epistle of Jude'), recording doubt, is not verified: book 17 is not in the ANF … Evidence: Not established (unverified report).",
+    "link": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX/Origen_on_Matthew/Origen%27s_Commentary_on_Matthew/Book_X/Chapter_17",
+    "verified": "fetched; ANF IX translation of Origen, Commentary on Matthew 10.17, at Wikisource; 17.30 not in this translation and not opened"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Written by Jude the brother of Jesus and of James; Jewish-Christian, apocalyptic; possibly early; 2 Peter dependent on Jude Held by: R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983). Basis: Self-designation 'brother of James' without claim to apostleship (an unusual choice for a pseudepigrapher); exegetical use of 1 Enoch and other Jewish traditions in Palestinian Jewish-Christian style.",
+    "link": "https://thegospelcoalition.org/themelios/review/word-biblical-commentary-jude-2-peter",
+    "verified": "fetched; review of Bauckham (D. Wenham, Themelios 11.1); work's bibliographic details confirmed separately on the Faithlife store page https://faithlife.com/store/product/1316"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous, written in the name of Jude after the apostolic generation Held by: Some scholars (the linked article: \"some considering its authorship pseudepigraphical\"), who generally favour later dates. Basis: Jude 17-18 recalls the apostles' words as from the past; 'the faith once for all handed down' (v. 3) read as a later concept.",
+    "link": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Jude's citations of Enoch and other traditions serve a deliberate literary strategy Held by: J. Daryl Charles, 'Jude's Use of Pseudepigraphical Source-Material as Part of a Literary Strategy', New Testament Studies 37.1 (1991) 130-145. Basis: Analysis of how Jude uses 1 Enoch and other non-canonical traditions.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/judes-use-of-pseudepigraphical-sourcematerial-as-part-of-a-literary-strategy/85E9B52C94A9C733341389F0AEA8E1EF",
+    "verified": "fetched; publisher's page (first-page extract and references; full text paywalled)"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The writer names himself Jude, brother of James: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Jude is the brother of Jesus: confidence Contested; Inference; supported by scripture (Mark 6:3); modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Jude 14-15 quotes 1 Enoch 1:9: confidence High; Direct (verbal correspondence); supported by scripture; material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Jude was disputed in antiquity: confidence High; Direct; supported by early Christian writers to c. AD 300; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events; it recalls scriptural history (Exodus, Sodom, Enoch). Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open on both positions. Upper bound: Eusebius' attestation (EH 3.25, c. 325), the earliest verified attestation of secure date; the Muratorian Fragment counts Jude (c. 170 if its early date is accepted; contested), and Tertullian, Clement of Alexandria and Origen (c. 200-250) are reported to use it (to be verified), which would lower the bound. Positions: authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325 (by AD 325 (earlier limit not established); scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)); pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325 (by AD 325 (earlier limit not established); modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Not established; same positions as composition (analyst's reckoning: receipt follows writing). Positions: authenticity (R. J. Bauckham, WBC 50): within the lifetime of Jude the Lord's brother, which no ancient source examined dates; upper bound: earliest secure verified attestation, Eusebius, EH 3.25 (c. 311-325), taken at 325; first audience on receipt (analyst's reckoning) (by AD 325 (earlier limit not established); scripture; modern critical scholarship; early Christian writers to c. AD 300 (upper bound)); pseudonymity (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after the apostolic generation (no year); upper bound as above, 325; first audience on circulation (analyst's reckoning) (by AD 325 (earlier limit not established); modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Jude 1, 3-4, 17; inference: Jewish-Christian milieu from vv. 5-16",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

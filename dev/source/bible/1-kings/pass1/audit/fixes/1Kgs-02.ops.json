@@ -1,0 +1,159 @@
+{
+ "unit": "1Kgs-02",
+ "ops": [
+  {
+   "op": "retype",
+   "id": "1Kgs.7.1a",
+   "ref": "1Kgs.6.38",
+   "type": "callback",
+   "reason": "The two notices share only the root בנה with a count of years, so the link is a callback rather than a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.7.1a",
+   "ref": "1Kgs.6.38",
+   "note": "וַיִּבְנֵהוּ שֶׁבַע שָׁנִים (1 Kgs 6:38) / וְאֶת־בֵּיתוֹ בָּנָה שְׁלֹמֹה שְׁלֹשׁ עֶשְׂרֵה שָׁנָה (1 Kgs 7:1): shared root בנה with a count of years, in adjacent notices on the two houses",
+   "reason": "The note framed a contrast the text does not state; it now quotes the shared wording only."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.7.38a",
+   "field": "claim",
+   "value": "The narrator states that ten bronze basins holding forty baths each were made, one per stand, that five stands were placed at the right shoulder of the house and five at its left, and that the Sea was placed at the right shoulder of the house, eastward, toward the south (מִמּוּל נֶגֶב).",
+   "reason": "The text has מִיָּמִין / מִשְּׂמֹאלוֹ (\"right/left\"); the claim no longer converts these silently into compass points."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.8.9a",
+   "field": "form",
+   "value": {
+    "label": "narrative",
+    "criterion": "verbless clause (אֵין ... רַק) with relative clauses"
+   },
+   "reason": "1 Kgs 8:9 is a verbless אֵין clause, not a wayyiqtol chain."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.8.17a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "Solomon",
+    "mediator": null
+   },
+   "reason": "The entry is Solomon's report with YHWH's words quoted inside it, and is typed as 1Kgs.8.14a is for the parallel quotation of 8:16."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.8.17a",
+   "field": "addressee",
+   "value": "the assembly of Israel",
+   "reason": "Solomon addresses the assembly; David is the addressee only of the quoted words."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.8.31a",
+   "ref": "Exod.22.10",
+   "reason": "1 Kgs 8:31 uses אָלָה, not שְׁבֻעָה; the passages share only the theme of an oath."
+  },
+  {
+   "op": "retype",
+   "id": "1Kgs.8.57a",
+   "ref": "1Kgs.6.13",
+   "type": "callback",
+   "reason": "The link rests on a single shared root, so it is a callback rather than a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "1Kgs.8.57a",
+   "ref": "1Kgs.6.13",
+   "note": "אַל־יַעַזְבֵנוּ (1 Kgs 8:57) / וְלֹא אֶעֱזֹב אֶת־עַמִּי יִשְׂרָאֵל (1 Kgs 6:13): shared root עזב with YHWH as subject and his people as object",
+   "reason": "The note now says \"shared root\" and states the common construction."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.9.4a",
+   "field": "form",
+   "value": {
+    "label": "conditional promise",
+    "criterion": "protasis אִם + apodosis weqatal וַהֲקִמֹתִי in divine first-person speech"
+   },
+   "reason": "וַהֲקִמֹתִי is a weqatal, not a wayyiqtol."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.10.6a",
+   "field": "claim",
+   "value": "The queen of Sheba tells Solomon that the report she heard in her land about his words and wisdom was true, that she had not believed it until she came and saw, and that not even half had been told her: his wisdom and prosperity exceed the report she heard.",
+   "reason": "לֹא־הֻגַּד־לִי הַחֵצִי says that not even half was told, not that the reality exceeds the report \"by more than half\"."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.10.14a",
+   "field": "claim",
+   "value": "The narrator states that Solomon's annual gold income was 666 talents besides revenue from traders, merchants, all the kings of הָעֶרֶב and the governors of the land, and that he made 200 large shields and 300 small shields of beaten gold, placed in the House of the Forest of Lebanon.",
+   "reason": "\"Arabian kings\" adopted a reading of הָעֶרֶב that the claim did not disclose; the word is now left as printed and the readings are given in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.10.14a",
+   "field": "ambiguity",
+   "value": "The unit of 'שֵׁשׁ־מֵאוֹת זָהָב' per shield (10.16) is not named. מַלְכֵי הָעֶרֶב (10.15) is vocalised as \"the mixed people\"; it is often read as \"Arabia\" (עֲרָב).",
+   "reason": "The two readings of הָעֶרֶב are recorded."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.10.26a",
+   "field": "claim",
+   "value": "The narrator states that Solomon had 1,400 chariots and 12,000 horsemen, made silver as common as stones and cedar as sycamores, imported horses from Egypt and Kue through royal traders at a price, and exported chariots and horses to the kings of the Hittites and Aram.",
+   "reason": "בִּמְחִיר means \"at a price\"; \"fixed prices\" adds what the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.11.1a",
+   "field": "claim",
+   "value": "The narrator states that Solomon loved many foreign women, including Pharaoh's daughter and Moabite, Ammonite, Edomite, Sidonian and Hittite women, from nations of which YHWH had told Israel, \"You shall not go in among them, nor they among you,\" because they would turn Israel's heart after their gods, and that Solomon clung to them in love.",
+   "reason": "The claim now quotes the text's own wording (לֹא־תָבֹאוּ בָהֶם) instead of the interpretive \"forbidden intermarriage\"."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.11.7a",
+   "field": "claim",
+   "value": "The narrator states that Solomon built high places for Chemosh of Moab and Molech of Ammon on the mountain facing Jerusalem, and did likewise for all his foreign wives, who burned incense and sacrificed to their gods.",
+   "reason": "בָּהָר אֲשֶׁר עַל־פְּנֵי יְרוּשָׁלִַם means \"the mountain facing Jerusalem\"; \"east\" is an inference."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.11.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Solomon",
+     "ref": "1Kgs.11.10",
+     "note": "'וְלֹא שָׁמַר אֵת אֲשֶׁר־צִוָּה יְהוָה'"
+    },
+    {
+     "evaluator": "YHWH",
+     "of": "Solomon",
+     "ref": "1Kgs.11.9",
+     "note": "וַיִּתְאַנַּף יְהוָה בִּשְׁלֹמֹה: YHWH was angry with Solomon because his heart turned away (reported by the narrator)"
+    }
+   ],
+   "reason": "YHWH's anger at Solomon is a divine verdict and is recorded with YHWH as evaluator, alongside the narrator's evaluation."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.8.65a",
+   "finding": "EX13: 1 Kgs 8:65 ENG \"from the entrance Hamath\" drops \"of\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.9.6a",
+   "finding": "EX14: 1 Kgs 9:7 ENG \"a by word\" for \"a byword\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  }
+ ],
+ "unitemised": []
+}

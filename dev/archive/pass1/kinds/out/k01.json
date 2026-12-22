@@ -1,0 +1,6680 @@
+{
+"batch": "k01",
+"complete": true,
+"new_kinds": [
+{
+"kind": "resolve",
+"definition": "Declaration of intent or self-deliberation: the speaker announces or deliberates his own decision to act, spoken to himself or to his own party, not pledged to an addressee (hence not a promise).",
+"markers": "cohortative of self-exhortation (נַעֲשֶׂה, הָבָה נֵרְדָה, אֵרֲדָה־נָּא); first-person yiqtol in soliloquy or 'said in his heart' (וַיֹּאמֶר … אֶל־לִבּוֹ)"
+},
+{
+"kind": "grant",
+"definition": "Performative grant, conveyance or appointment: the utterance itself confers a gift, possession, permission, office or name, rather than reporting or promising it.",
+"markers": "performative qatal נָתַתִּי / הִנֵּה נָתַתִּי, רְאֵה נְתַתִּיךָ; renaming formulas (לֹא־יִקָּרֵא עוֹד שִׁמְךָ); transfer formulas in legal transactions"
+}
+],
+"claims": {
+"Gen.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "בָּרָא qatal clause",
+"basis": "narrator's statement that God created heaven and earth"
+},
+"Gen.1.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "disjunctive waw + qatal/participle",
+"basis": "circumstantial description of the earth before creation"
+},
+"Gen.1.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יְהִי jussive",
+"basis": "God's creative jussive 'let there be light', with fulfilment narrated"
+},
+"Gen.1.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יְהִי jussive",
+"basis": "God's creative jussive for the raqia', with fulfilment narrated"
+},
+"Gen.1.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יִקָּווּ / תַּדְשֵׁא jussives",
+"basis": "God's creative jussives to waters and earth, with fulfilment narrated"
+},
+"Gen.1.14a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יְהִי jussive",
+"basis": "God's creative jussive for the lights, with fulfilment narrated"
+},
+"Gen.1.20a": {
+"kind": "command",
+"also": [
+"assertion",
+"blessing_curse"
+],
+"marker": "יִשְׁרְצוּ jussive; וַיְבָרֶךְ",
+"basis": "creative jussives for sea and air creatures, then blessing narrated"
+},
+"Gen.1.24a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "תּוֹצֵא jussive",
+"basis": "God's creative jussive to the earth, with fulfilment narrated"
+},
+"Gen.1.26a": {
+"kind": "resolve",
+"also": [],
+"marker": "נַעֲשֶׂה cohortative",
+"basis": "God announces his own decision to make adam; no addressee pledged"
+},
+"Gen.1.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "בָּרָא qatal tricolon",
+"basis": "narrator's statement that God created adam in his image"
+},
+"Gen.1.28a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "וַיְבָרֶךְ + imperatives פְּרוּ וּרְבוּ",
+"basis": "blessing whose content is a series of imperatives"
+},
+"Gen.1.29a": {
+"kind": "grant",
+"also": [],
+"marker": "הִנֵּה נָתַתִּי performative qatal",
+"basis": "God confers plants as food by declaration"
+},
+"Gen.1.31a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְהִנֵּה־טוֹב מְאֹד",
+"basis": "God's evaluation of all creation as very good"
+},
+"Gen.2.1a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "wayyiqtol וַיְכַל … וַיְבָרֶךְ",
+"basis": "narrated completion and the blessing of the seventh day"
+},
+"Gen.2.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה תוֹלְדוֹת heading",
+"basis": "heading statement of the toledot"
+},
+"Gen.2.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "circumstantial clauses with טֶרֶם",
+"basis": "description of the state before vegetation"
+},
+"Gen.2.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּיצֶר",
+"basis": "narrated forming of adam"
+},
+"Gen.2.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּטַּע",
+"basis": "narrated planting of the garden"
+},
+"Gen.2.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle + naming formula",
+"basis": "description of the rivers"
+},
+"Gen.2.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "narrated placing of the man in the garden"
+},
+"Gen.2.16a": {
+"kind": "prohibition",
+"also": [
+"command",
+"warning"
+],
+"marker": "לֹא תֹאכַל + מוֹת תָּמוּת",
+"basis": "permission and prohibition with threatened death"
+},
+"Gen.2.18a": {
+"kind": "resolve",
+"also": [
+"verdict"
+],
+"marker": "אֶעֱשֶׂה cohortative; לֹא־טוֹב",
+"basis": "God judges solitude not good and resolves to make a helper"
+},
+"Gen.2.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated forming and naming of animals"
+},
+"Gen.2.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated building of the woman"
+},
+"Gen.2.23a": {
+"kind": "assertion",
+"also": [
+"grant"
+],
+"marker": "verbless זֹאת clauses; יִקָּרֵא naming",
+"basis": "the man's declaration and naming of the woman"
+},
+"Gen.2.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן + yiqtol",
+"basis": "aetiological general statement"
+},
+"Gen.2.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol of הָיָה",
+"basis": "narrated state of nakedness without shame"
+},
+"Gen.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "disjunctive clause",
+"basis": "narrator's characterisation of the serpent"
+},
+"Gen.3.1b": {
+"kind": "question",
+"also": [],
+"marker": "אַף כִּי interrogative",
+"basis": "the serpent questions what God said"
+},
+"Gen.3.2a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "וַתֹּאמֶר + reported לֹא תֹאכְלוּ",
+"basis": "the woman reports God's prohibition"
+},
+"Gen.3.4a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "לֹא־מוֹת תְּמֻתוּן; כִּי יֹדֵעַ",
+"basis": "the serpent's counter-claim about consequences"
+},
+"Gen.3.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated eating"
+},
+"Gen.3.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated opening of eyes"
+},
+"Gen.3.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated hiding"
+},
+"Gen.3.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "אַיֶּכָּה; qatal שָׁמַעְתִּי",
+"basis": "the man's answer to God's question"
+},
+"Gen.3.11a": {
+"kind": "question",
+"also": [],
+"marker": "מִי; interrogative הֲ",
+"basis": "God's questions to the man"
+},
+"Gen.3.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominative absolute + qatal",
+"basis": "the man's account of who gave him the fruit"
+},
+"Gen.3.13a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "מַה־זֹּאת; qatal הִשִּׁיאַנִי",
+"basis": "the woman's answer to God's question"
+},
+"Gen.3.14a": {
+"kind": "blessing_curse",
+"also": [
+"prediction"
+],
+"marker": "אָרוּר אַתָּה",
+"basis": "curse on the serpent with announced consequences"
+},
+"Gen.3.16a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "הַרְבָּה אַרְבֶּה inf. abs. + yiqtol",
+"basis": "judicial sentence on the woman"
+},
+"Gen.3.17a": {
+"kind": "blessing_curse",
+"also": [
+"verdict"
+],
+"marker": "אֲרוּרָה הָאֲדָמָה after causal כִּי",
+"basis": "curse on the ground as sentence on the man"
+},
+"Gen.3.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming + כִּי",
+"basis": "narrated naming of Chavvah"
+},
+"Gen.3.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "narrated clothing"
+},
+"Gen.3.22a": {
+"kind": "assertion",
+"also": [
+"resolve"
+],
+"marker": "הֵן + qatal; וְעַתָּה פֶּן",
+"basis": "God states man's new knowledge and moves to prevent him"
+},
+"Gen.3.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated expulsion"
+},
+"Gen.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; qatal קָנִיתִי",
+"basis": "birth report and Chavvah's declaration"
+},
+"Gen.4.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated birth and occupations"
+},
+"Gen.4.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; וַיִּשַׁע … לֹא שָׁעָה",
+"basis": "narrated offerings and God's regard"
+},
+"Gen.4.6a": {
+"kind": "question",
+"also": [
+"warning"
+],
+"marker": "לָמָּה; הֲלוֹא אִם",
+"basis": "God's questions with conditional warning about sin"
+},
+"Gen.4.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated murder"
+},
+"Gen.4.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "לֹא יָדַעְתִּי; הֲשֹׁמֵר",
+"basis": "Cain's denial and rhetorical question"
+},
+"Gen.4.10a": {
+"kind": "blessing_curse",
+"also": [
+"question",
+"verdict"
+],
+"marker": "אָרוּר אָתָּה; מֶה עָשִׂיתָ",
+"basis": "God's question and curse on Cain"
+},
+"Gen.4.13a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "none (by sense)",
+"basis": "Cain's complaint that his punishment is too great"
+},
+"Gen.4.15a": {
+"kind": "warning",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "לָכֵן כָּל־הֹרֵג … יֻקָּם",
+"basis": "threat against Cain's killers as protection, with the sign narrated"
+},
+"Gen.4.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "narrated departure"
+},
+"Gen.4.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָלַד chain",
+"basis": "genealogy of Cain"
+},
+"Gen.4.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "הוּא הָיָה אֲבִי",
+"basis": "genealogy and culture notices"
+},
+"Gen.4.23a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "שְׁמַעַן + qatal הָרַגְתִּי",
+"basis": "Lamekh's boast with threat of vengeance"
+},
+"Gen.4.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol + כִּי naming",
+"basis": "birth and naming of Shet"
+},
+"Gen.4.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָז + qatal",
+"basis": "narrated beginning of calling on YHWH"
+},
+"Gen.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֶה סֵפֶר תּוֹלְדֹת",
+"basis": "heading and creation summary"
+},
+"Gen.5.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "genealogy"
+},
+"Gen.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "genealogy"
+},
+"Gen.5.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּתְהַלֵּךְ … וְאֵינֶנּוּ",
+"basis": "Chanokh's walk and removal narrated"
+},
+"Gen.5.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "genealogy"
+},
+"Gen.5.28a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "זֶה יְנַחֲמֵנוּ yiqtol",
+"basis": "Lamekh's naming speech foretelling relief"
+},
+"Gen.5.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "genealogy"
+},
+"Gen.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated taking of wives"
+},
+"Gen.6.3a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "לֹא־יָדוֹן + weqatal וְהָיוּ",
+"basis": "divine decree limiting human days"
+},
+"Gen.6.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless/qatal background",
+"basis": "background note on the Nefilim"
+},
+"Gen.6.5a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיַּרְא … כִּי רַבָּה רָעַת",
+"basis": "God's perception of evil and regret narrated"
+},
+"Gen.6.7a": {
+"kind": "resolve",
+"also": [],
+"marker": "אֶמְחֶה first-person yiqtol",
+"basis": "God announces his decision to wipe out humankind"
+},
+"Gen.6.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "disjunctive qatal מָצָא חֵן",
+"basis": "narrated divine favour toward Noach"
+},
+"Gen.6.9a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "אִישׁ צַדִּיק תָּמִים",
+"basis": "evaluation of Noach as righteous and blameless"
+},
+"Gen.6.11a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְהִנֵּה נִשְׁחָתָה",
+"basis": "the earth judged corrupt before God"
+},
+"Gen.6.13a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "הִנְנִי מַשְׁחִיתָם participle; קֵץ … בָּא",
+"basis": "God announces to Noach the imminent end of all flesh because of its violence"
+},
+"Gen.6.14a": {
+"kind": "command",
+"also": [],
+"marker": "עֲשֵׂה imperative",
+"basis": "instructions for building the ark"
+},
+"Gen.6.17a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנְנִי מֵבִיא participle",
+"basis": "God announces the coming flood"
+},
+"Gen.6.18a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וַהֲקִמֹתִי weqatal; תָּבִיא",
+"basis": "God commits to establish his covenant, with instructions for the ark"
+},
+"Gen.6.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ … כֵּן עָשָׂה",
+"basis": "narrated obedience of Noach"
+},
+"Gen.7.1a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "בֹּא imperative; צַדִּיק לְפָנַי",
+"basis": "command to enter the ark, Noach judged righteous"
+},
+"Gen.7.2a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "תִּקַּח yiqtol of instruction; אָנֹכִי מַמְטִיר",
+"basis": "instruction on the animals with announced rain"
+},
+"Gen.7.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ compliance formula",
+"basis": "narrated obedience"
+},
+"Gen.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless age clause; qatal בָּאוּ",
+"basis": "narrated entry at the flood"
+},
+"Gen.7.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated qatal clauses",
+"basis": "narrated onset of the flood"
+},
+"Gen.7.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "בְּעֶצֶם הַיּוֹם הַזֶּה + qatal",
+"basis": "narrated entry and YHWH shutting the door"
+},
+"Gen.7.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal/wayyiqtol chain",
+"basis": "narrated rise of the waters"
+},
+"Gen.7.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּגְוַע",
+"basis": "narrated death of all flesh"
+},
+"Gen.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּזְכֹּר",
+"basis": "narrated remembrance and receding waters"
+},
+"Gen.8.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַתָּנַח",
+"basis": "narrated grounding of the ark"
+},
+"Gen.8.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְשַׁלַּח",
+"basis": "narrated sending of the birds"
+},
+"Gen.8.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated qatal clauses",
+"basis": "narrated drying of the earth"
+},
+"Gen.8.15a": {
+"kind": "command",
+"also": [],
+"marker": "צֵא imperative",
+"basis": "command to leave the ark"
+},
+"Gen.8.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֵּצֵא",
+"basis": "narrated exit"
+},
+"Gen.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated altar and burnt offerings"
+},
+"Gen.8.21a": {
+"kind": "resolve",
+"also": [
+"prediction"
+],
+"marker": "וַיֹּאמֶר … אֶל־לִבּוֹ; לֹא־אֹסִף",
+"basis": "YHWH resolves within himself never again to curse the ground; the seasons will not cease"
+},
+"Gen.9.1a": {
+"kind": "blessing_curse",
+"also": [
+"command",
+"grant"
+],
+"marker": "וַיְבָרֶךְ + imperatives; נָתַתִּי",
+"basis": "blessing with imperatives and the grant of animals for food"
+},
+"Gen.9.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תֹאכֵלוּ",
+"basis": "prohibition of eating flesh with its blood"
+},
+"Gen.9.5a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "participial capital law שֹׁפֵךְ … יִשָּׁפֵךְ; אֶדְרֹשׁ",
+"basis": "law of retribution for bloodshed with God's demand for life"
+},
+"Gen.9.7a": {
+"kind": "command",
+"also": [],
+"marker": "פְּרוּ וּרְבוּ imperatives",
+"basis": "command to multiply"
+},
+"Gen.9.8a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנְנִי מֵקִים; וְלֹא־יִהְיֶה עוֹד",
+"basis": "covenant pledge never again to flood the earth"
+},
+"Gen.9.12a": {
+"kind": "promise",
+"also": [
+"grant"
+],
+"marker": "זֹאת אוֹת־הַבְּרִית; נָתַתִּי; וּרְאִיתִיהָ לִזְכֹּר",
+"basis": "God gives the bow as covenant sign and pledges to remember"
+},
+"Gen.9.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless list",
+"basis": "names of Noach's sons"
+},
+"Gen.9.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated drunkenness and covering"
+},
+"Gen.9.24a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise",
+"prediction"
+],
+"marker": "אָרוּר כְּנָעַן; בָּרוּךְ יְהוָה; יַפְתְּ jussive",
+"basis": "Noach's curse on Canaan, blessing of YHWH and wish for Yafet"
+},
+"Gen.9.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "years and death of Noach"
+},
+"Gen.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה תּוֹלְדֹת heading",
+"basis": "heading of the table of nations"
+},
+"Gen.10.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of sons",
+"basis": "genealogy of Yafet"
+},
+"Gen.10.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of sons",
+"basis": "genealogy of Cham"
+},
+"Gen.10.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הֵחֵל; עַל־כֵּן יֵאָמַר",
+"basis": "Nimrod notice with proverb"
+},
+"Gen.10.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָלַד list",
+"basis": "genealogy of Mitsrayim"
+},
+"Gen.10.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָלַד list; border description",
+"basis": "genealogy and borders of Canaan"
+},
+"Gen.10.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal יֻלַּד",
+"basis": "genealogical note on Shem"
+},
+"Gen.10.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of sons",
+"basis": "genealogy of Shem"
+},
+"Gen.10.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "naming with כִּי",
+"basis": "Peleg's name explained"
+},
+"Gen.10.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of sons; territorial note",
+"basis": "genealogy of Yoqtan"
+},
+"Gen.10.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה מִשְׁפְּחֹת summary",
+"basis": "summary of the table of nations"
+},
+"Gen.11.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol of הָיָה",
+"basis": "narrated single language"
+},
+"Gen.11.2a": {
+"kind": "resolve",
+"also": [
+"assertion"
+],
+"marker": "הָבָה נִבְנֶה cohortative",
+"basis": "the people's collective resolve to build city and tower, with settlement narrated"
+},
+"Gen.11.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֵּרֶד",
+"basis": "YHWH comes down to see"
+},
+"Gen.11.6a": {
+"kind": "resolve",
+"also": [
+"assertion"
+],
+"marker": "הָבָה נֵרְדָה cohortative; הֵן clause",
+"basis": "YHWH's assessment and decision to confuse their language"
+},
+"Gen.11.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; עַל־כֵּן קָרָא",
+"basis": "narrated scattering and naming of Bavel"
+},
+"Gen.11.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot and genealogical formula",
+"basis": "genealogy of Shem"
+},
+"Gen.11.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula",
+"basis": "genealogy from Arpakhshad to Terach"
+},
+"Gen.11.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot formula; הוֹלִיד",
+"basis": "genealogy of Terach"
+},
+"Gen.11.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; verbless עֲקָרָה",
+"basis": "marriages and Sarai's barrenness"
+},
+"Gen.11.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated departure from Ur"
+},
+"Gen.12.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "לֶךְ־לְךָ imperative; וְאֶעֶשְׂךָ cohortative",
+"basis": "command to go with attached promises"
+},
+"Gen.12.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֵּלֶךְ כַּאֲשֶׁר דִּבֶּר",
+"basis": "narrated obedience of Abram"
+},
+"Gen.12.6a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; לְזַרְעֲךָ אֶתֵּן",
+"basis": "narrated journey and appearance, with embedded land promise"
+},
+"Gen.12.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated altar and calling on YHWH"
+},
+"Gen.12.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated famine and descent"
+},
+"Gen.12.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אִמְרִי־נָא imperative",
+"basis": "Abram instructs Sarai to say she is his sister"
+},
+"Gen.12.13a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "לְמַעַן יִיטַב purpose clause on imperative",
+"basis": "the motive clause of Abram's request, the benefit he expects"
+},
+"Gen.12.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated taking of Sarai"
+},
+"Gen.12.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְנַגַּע",
+"basis": "narrated plagues"
+},
+"Gen.12.18a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "מַה־זֹּאת; לָמָּה; קַח וָלֵךְ",
+"basis": "Pharaoh's reproachful questions and dismissal"
+},
+"Gen.13.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated return"
+},
+"Gen.13.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; circumstantial clauses",
+"basis": "narrated strife"
+},
+"Gen.13.8a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "אַל־נָא תְהִי jussive; הִפָּרֶד נָא",
+"basis": "Abram's request that there be no strife and his proposal to separate"
+},
+"Gen.13.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; comparative clause",
+"basis": "narrated choice of the plain"
+},
+"Gen.13.13a": {
+"kind": "verdict",
+"also": [],
+"marker": "רָעִים וְחַטָּאִים evaluative predicate",
+"basis": "narrator's evaluation of Sodom"
+},
+"Gen.13.14a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "לְךָ אֶתְּנֶנָּה; שָׂא־נָא, קוּם הִתְהַלֵּךְ",
+"basis": "land and seed promise with commands to look and walk"
+},
+"Gen.13.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "narrated move to Hebron"
+},
+"Gen.14.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal/wayyiqtol war report",
+"basis": "narrated war of the kings"
+},
+"Gen.14.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיַּכּוּ",
+"basis": "campaign report"
+},
+"Gen.14.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "battle and capture of Lot"
+},
+"Gen.14.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "Abram's pursuit and rescue"
+},
+"Gen.14.17a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "בָּרוּךְ אַבְרָם; וּבָרוּךְ אֵל עֶלְיוֹן",
+"basis": "Malki-tsedeq's blessing, with the meeting narrated"
+},
+"Gen.14.21a": {
+"kind": "promise",
+"also": [],
+"marker": "הֲרִימֹתִי יָדִי + אִם oath formula",
+"basis": "Abram's oath to take nothing of Sodom's"
+},
+"Gen.15.1a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא; אָנֹכִי מָגֵן לָךְ",
+"basis": "oracle of assurance promising protection and reward"
+},
+"Gen.15.2a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "מַה־תִּתֶּן־לִי",
+"basis": "Abram's complaint of childlessness"
+},
+"Gen.15.4a": {
+"kind": "promise",
+"also": [],
+"marker": "כִּי־אִם … יִירָשֶׁךָ; כֹּה יִהְיֶה",
+"basis": "promise of an heir and countless seed"
+},
+"Gen.15.6a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
+"basis": "Abram's faith reckoned as righteousness"
+},
+"Gen.15.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ",
+"basis": "divine self-identification; Abram's question follows"
+},
+"Gen.15.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קְחָה imperative; wayyiqtol",
+"basis": "instruction for the covenant animals and its performance"
+},
+"Gen.15.12a": {
+"kind": "prediction",
+"also": [],
+"marker": "יָדֹעַ תֵּדַע + yiqtol",
+"basis": "forecast of sojourn, slavery, judgement and return"
+},
+"Gen.15.17a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "כָּרַת … בְּרִית; לְזַרְעֲךָ נָתַתִּי",
+"basis": "covenant in which God declares the land given to Abram's seed"
+},
+"Gen.16.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "בֹּא־נָא imperative",
+"basis": "Sarai's proposal that Abram go in to Hagar, with the outcome narrated"
+},
+"Gen.16.4a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "חֲמָסִי עָלֶיךָ; יִשְׁפֹּט jussive",
+"basis": "Sarai's complaint to Abram, invoking YHWH's judgement"
+},
+"Gen.16.7a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "שׁוּבִי imperative; אֵי־מִזֶּה",
+"basis": "the messenger questions Hagar and tells her to return"
+},
+"Gen.16.10a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "הַרְבָּה אַרְבֶּה; וְקָרָאת; יִהְיֶה",
+"basis": "promise of numerous seed and birth oracle for Ishmael"
+},
+"Gen.16.13a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "אַתָּה אֵל רֳאִי verbless address; עַל־כֵּן קָרָא",
+"basis": "Hagar's naming of YHWH as El Roi and the well's aetiology"
+},
+"Gen.16.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol birth and naming",
+"basis": "birth of Ishmael"
+},
+"Gen.17.1a": {
+"kind": "command",
+"also": [
+"assertion",
+"promise"
+],
+"marker": "הִתְהַלֵּךְ … וֶהְיֵה imperatives; אֲנִי־אֵל שַׁדַּי; וְאֶתְּנָה",
+"basis": "self-identification, command to walk blameless, covenant pledge"
+},
+"Gen.17.3a": {
+"kind": "promise",
+"also": [
+"grant"
+],
+"marker": "weqatal וְהִפְרֵתִי; נְתַתִּיךָ; renaming וְהָיָה שִׁמְךָ",
+"basis": "covenant promises with Abram renamed Abraham"
+},
+"Gen.17.9a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "הִמּוֹל infinitive absolute; וְנִכְרְתָה",
+"basis": "circumcision statute with sanction of cutting off"
+},
+"Gen.17.15a": {
+"kind": "promise",
+"also": [
+"grant"
+],
+"marker": "וּבֵרַכְתִּי weqatal; renaming שָׂרָה שְׁמָהּ",
+"basis": "Sarai renamed, promise of a son and nations"
+},
+"Gen.17.17a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "הַלְּבֶן interrogative ה; לוּ יִשְׁמָעֵאל יִחְיֶה",
+"basis": "Abraham's incredulous inward question and plea for Ishmael"
+},
+"Gen.17.19a": {
+"kind": "promise",
+"also": [],
+"marker": "אָקִים yiqtol; יֹלֶדֶת participle",
+"basis": "promise of Isaac and covenant, blessing for Ishmael"
+},
+"Gen.17.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּמָל … כַּאֲשֶׁר דִּבֶּר",
+"basis": "narrated circumcision of the household"
+},
+"Gen.18.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֵּרָא; hospitality narrative",
+"basis": "theophany at Mamre and hospitality"
+},
+"Gen.18.9a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "שׁוֹב אָשׁוּב; הֲיִפָּלֵא",
+"basis": "promise of a son with rhetorical question"
+},
+"Gen.18.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתְּכַחֵשׁ; לֹא כִּי צָחָקְתְּ",
+"basis": "Sarah's denial and its contradiction"
+},
+"Gen.18.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "narrated departure toward Sodom"
+},
+"Gen.18.17a": {
+"kind": "question",
+"also": [
+"resolve"
+],
+"marker": "הַמְכַסֶּה interrogative ה (soliloquy)",
+"basis": "YHWH's deliberative question whether to hide his plan from Abraham"
+},
+"Gen.18.19a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "לְמַעַן הָבִיא … אֵת אֲשֶׁר־דִּבֶּר",
+"basis": "YHWH states his purpose to fulfil what he promised Abraham"
+},
+"Gen.18.20a": {
+"kind": "resolve",
+"also": [
+"verdict"
+],
+"marker": "אֵרֲדָה־נָּא cohortative; חַטָּאתָם כִּי כָבְדָה",
+"basis": "YHWH judges the outcry grave and resolves to go down and see"
+},
+"Gen.18.22a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "הַאַף; הֲשֹׁפֵט interrogatives",
+"basis": "Abraham's intercessory questions to YHWH"
+},
+"Gen.18.26a": {
+"kind": "promise",
+"also": [],
+"marker": "אִם … וְנָשָׂאתִי conditional weqatal",
+"basis": "conditional pledge to spare for fifty"
+},
+"Gen.18.27a": {
+"kind": "question",
+"also": [
+"promise"
+],
+"marker": "interrogative הֲ; לֹא אַשְׁחִית",
+"basis": "Abraham's plea and YHWH's conditional pledge"
+},
+"Gen.18.29a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "לֹא אֶעֱשֶׂה",
+"basis": "conditional pledge for forty and thirty"
+},
+"Gen.18.31a": {
+"kind": "promise",
+"also": [],
+"marker": "לֹא אַשְׁחִית",
+"basis": "conditional pledge for twenty"
+},
+"Gen.18.32a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "לֹא אַשְׁחִית",
+"basis": "conditional pledge for ten"
+},
+"Gen.19.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "arrival of the messengers and Lot's hospitality"
+},
+"Gen.19.4a": {
+"kind": "assertion",
+"also": [
+"command",
+"prohibition"
+],
+"marker": "wayyiqtol; הוֹצִיאֵם; אַל־נָא תָּרֵעוּ",
+"basis": "narrated assault with the men's demand and Lot's plea"
+},
+"Gen.19.9a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "עַתָּה נָרַע לְךָ מֵהֶם",
+"basis": "the men's accusation and threat, then blinding narrated"
+},
+"Gen.19.12a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperative הוֹצֵא; מַשְׁחִתִים אֲנַחְנוּ participle",
+"basis": "order to bring out kin because destruction is imminent"
+},
+"Gen.19.15a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "קוּם קַח imperatives; פֶּן־תִּסָּפֶה",
+"basis": "urging Lot to leave lest he perish, with rescue narrated"
+},
+"Gen.19.17a": {
+"kind": "command",
+"also": [
+"grant",
+"prohibition"
+],
+"marker": "הִמָּלֵט imperative; אַל־תַּבִּיט; נָשָׂאתִי פָנֶיךָ",
+"basis": "order to flee and not look back; request for Zoar granted"
+},
+"Gen.19.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הִמְטִיר; wayyiqtol",
+"basis": "narrated destruction of Sodom"
+},
+"Gen.19.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּזְכֹּר",
+"basis": "Abraham sees the smoke; God remembered Abraham"
+},
+"Gen.19.30a": {
+"kind": "assertion",
+"also": [
+"resolve"
+],
+"marker": "wayyiqtol; לְכָה נַשְׁקֶה cohortative",
+"basis": "narrated incest with the daughters' plan"
+},
+"Gen.19.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "הוּא אֲבִי … עַד־הַיּוֹם",
+"basis": "origin of Moab and Ammon"
+},
+"Gen.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "Abraham in Gerar; Sarah taken"
+},
+"Gen.20.3a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "הִנְּךָ מֵת participle + causal clause",
+"basis": "God's death sentence on Abimelech for taking a married woman"
+},
+"Gen.20.4a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "הֲגוֹי גַּם־צַדִּיק; בְּתָם־לְבָבִי",
+"basis": "Abimelech's protest of innocence"
+},
+"Gen.20.6a": {
+"kind": "command",
+"also": [
+"warning",
+"assertion"
+],
+"marker": "הָשֵׁב imperative; מוֹת תָּמוּת",
+"basis": "God orders the wife returned, warning of death"
+},
+"Gen.20.8a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "מַעֲשִׂים אֲשֶׁר לֹא־יֵעָשׂוּ",
+"basis": "Abimelech condemns Abraham's deed and questions him"
+},
+"Gen.20.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal אָמַרְתִּי; אָמְנָה",
+"basis": "Abraham's self-justification"
+},
+"Gen.20.14a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "הִנֵּה נָתַתִּי performative",
+"basis": "Abimelech's gifts and the silver as vindication"
+},
+"Gen.20.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; כִּי־עָצֹר עָצַר",
+"basis": "Abraham's prayer and the healing"
+},
+"Gen.21.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיהוָה פָּקַד … כַּאֲשֶׁר אָמָר",
+"basis": "fulfilment narrated: Isaac born"
+},
+"Gen.21.6a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "צְחֹק עָשָׂה לִי; מִי מִלֵּל",
+"basis": "Sarah's exultant statement and rhetorical question"
+},
+"Gen.21.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "גָּרֵשׁ imperative",
+"basis": "Sarah demands Hagar's expulsion"
+},
+"Gen.21.12a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שְׁמַע בְּקֹלָהּ imperative; אֲשִׂימֶנּוּ",
+"basis": "order to heed Sarah, promise for both sons"
+},
+"Gen.21.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "expulsion and Hagar's despair"
+},
+"Gen.21.17a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירְאִי; לְגוֹי גָּדוֹל אֲשִׂימֶנּוּ",
+"basis": "assurance to Hagar with promise for the lad"
+},
+"Gen.21.22a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הִשָּׁבְעָה imperative; אֱלֹהִים עִמְּךָ",
+"basis": "Abimelech asks Abraham to swear"
+},
+"Gen.21.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא יָדַעְתִּי",
+"basis": "Abimelech's disclaimer about the well"
+},
+"Gen.21.27a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "תִּקַּח מִיָּדִי … לְעֵדָה",
+"basis": "Abraham gives the ewes as witness to the well"
+},
+"Gen.21.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן קָרָא",
+"basis": "naming of Beersheba"
+},
+"Gen.21.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "tamarisk and calling on El Olam"
+},
+"Gen.22.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קַח־נָא imperative; וְהָאֱלֹהִים נִסָּה",
+"basis": "God's test: command to offer Isaac"
+},
+"Gen.22.3a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "wayyiqtol chain; אֱלֹהִים יִרְאֶה yiqtol",
+"basis": "journey to Moriah and Abraham's answer"
+},
+"Gen.22.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "binding of Isaac"
+},
+"Gen.22.11a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "אַל־תִּשְׁלַח; עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה",
+"basis": "stop order with judgement that Abraham fears God"
+},
+"Gen.22.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "ram offered, place named"
+},
+"Gen.22.15a": {
+"kind": "promise",
+"also": [],
+"marker": "בִּי נִשְׁבַּעְתִּי oath formula",
+"basis": "divine oath of blessing"
+},
+"Gen.22.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "return to Beersheba"
+},
+"Gen.22.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָלְדָה list",
+"basis": "Nahor's genealogy"
+},
+"Gen.23.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical formula; וַתָּמָת",
+"basis": "death of Sarah"
+},
+"Gen.23.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "תְּנוּ לִי imperative",
+"basis": "Abraham's request for a burial holding"
+},
+"Gen.23.10a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "נְתַתִּיהָ לָּךְ performative; וַיִּשְׁקֹל",
+"basis": "Ephron's offer and the payment"
+},
+"Gen.23.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּקָם … לְמִקְנָה",
+"basis": "legal conveyance of the field"
+},
+"Gen.24.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless/qatal בֵּרַךְ",
+"basis": "Abraham old and blessed"
+},
+"Gen.24.2a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְאַשְׁבִּיעֲךָ; לֹא־תִקַּח",
+"basis": "oath imposed on the servant"
+},
+"Gen.24.5a": {
+"kind": "prohibition",
+"also": [
+"prediction"
+],
+"marker": "הִשָּׁמֶר פֶּן; הוּא יִשְׁלַח",
+"basis": "forbidding return of Isaac; assurance of the messenger"
+},
+"Gen.24.10a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "הַקְרֵה־נָא imperative to YHWH",
+"basis": "servant's prayer for success with a sign"
+},
+"Gen.24.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה + participle",
+"basis": "Rebekah's arrival"
+},
+"Gen.24.22a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "wayyiqtol; בָּרוּךְ יְהוָה",
+"basis": "gifts and lodging narrated, servant blesses YHWH"
+},
+"Gen.24.28a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; בּוֹא imperative",
+"basis": "Laban's reception"
+},
+"Gen.24.34a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "qatal בֵּרַךְ; retelling",
+"basis": "the servant's account"
+},
+"Gen.24.42a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "retelling; הַגִּידוּ לִי",
+"basis": "the servant's account and request for an answer"
+},
+"Gen.24.50a": {
+"kind": "assertion",
+"also": [
+"grant"
+],
+"marker": "מֵיְהוָה יָצָא הַדָּבָר; קַח וָלֵךְ",
+"basis": "consent: the matter is from YHWH; take her"
+},
+"Gen.24.52a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; dialogue",
+"basis": "departure arrangements"
+},
+"Gen.24.59a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "הֲיִי jussive; וַיְבָרְכוּ",
+"basis": "family's blessing on Rebekah"
+},
+"Gen.24.62a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "Isaac and Rebekah meet and marry"
+},
+"Gen.25.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתֵּלֶד list",
+"basis": "Keturah's sons"
+},
+"Gen.25.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּתֵּן",
+"basis": "inheritance to Isaac"
+},
+"Gen.25.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "death formula",
+"basis": "death and burial of Abraham"
+},
+"Gen.25.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot formula",
+"basis": "Ishmael's line"
+},
+"Gen.25.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "death formula",
+"basis": "death of Ishmael and territory"
+},
+"Gen.25.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot; הוֹלִיד",
+"basis": "Isaac's toledot"
+},
+"Gen.25.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֶּעְתַּר",
+"basis": "Isaac's entreaty answered"
+},
+"Gen.25.22a": {
+"kind": "prediction",
+"also": [],
+"marker": "oracle: verbless clauses + yiqtol יֶאֱמָץ, יַעֲבֹד",
+"basis": "oracle that two nations are in her womb and the elder will serve the younger"
+},
+"Gen.25.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה תוֹמִם; naming",
+"basis": "birth and naming of the twins"
+},
+"Gen.25.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol of הָיָה; participles",
+"basis": "characterisation of Esau and Jacob"
+},
+"Gen.25.29a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; וַיִּבֶז עֵשָׂו",
+"basis": "sale of the birthright, Esau judged to have despised it"
+},
+"Gen.26.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "famine and Isaac's move to Gerar"
+},
+"Gen.26.2a": {
+"kind": "promise",
+"also": [
+"prohibition",
+"command"
+],
+"marker": "אַל־תֵּרֵד; גּוּר; וַאֲבָרְכֶךָּ … אֶתֵּן",
+"basis": "prohibition, command and promises to Isaac"
+},
+"Gen.26.5a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "עֵקֶב אֲשֶׁר־שָׁמַע qatal",
+"basis": "motive: Abraham obeyed YHWH's charge"
+},
+"Gen.26.6a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "מוֹת יוּמָת decree; וְאֵיךְ אָמַרְתָּ",
+"basis": "Abimelech's rebuke and death decree protecting Isaac and Rebekah"
+},
+"Gen.26.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; וַיְבָרֲכֵהוּ",
+"basis": "Isaac's harvest and wealth"
+},
+"Gen.26.15a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לֵךְ imperative",
+"basis": "Abimelech sends Isaac away"
+},
+"Gen.26.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "re-digging and naming of the wells"
+},
+"Gen.26.23a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא; וּבֵרַכְתִּיךָ weqatal",
+"basis": "self-identification and promise to Isaac"
+},
+"Gen.26.26a": {
+"kind": "command",
+"also": [
+"assertion",
+"blessing_curse"
+],
+"marker": "תְּהִי נָא jussive; וְנִכְרְתָה; בְּרוּךְ יְהוָה",
+"basis": "Abimelech proposes a sworn covenant, calling Isaac blessed of YHWH"
+},
+"Gen.26.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן שֵׁם … עַד הַיּוֹם",
+"basis": "aetiology of Beer-sheba"
+},
+"Gen.26.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Esau's Hittite wives"
+},
+"Gen.27.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וַעֲשֵׂה … וְהָבִיאָה imperatives",
+"basis": "Isaac instructs Esau to bring food before the blessing"
+},
+"Gen.27.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "שְׁמַע בְּקֹלִי imperative",
+"basis": "Rebekah instructs Jacob"
+},
+"Gen.27.11a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "הֵן … אוּלַי; עָלַי קִלְלָתְךָ",
+"basis": "Jacob's objection and Rebekah's reply"
+},
+"Gen.27.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "preparation of the disguise"
+},
+"Gen.27.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אָנֹכִי עֵשָׂו; קוּם־נָא",
+"basis": "Jacob's false self-identification and request to be blessed"
+},
+"Gen.27.21a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "הַקֹּל קוֹל יַעֲקֹב; אַתָּה זֶה … הֲ",
+"basis": "Isaac's perception and question"
+},
+"Gen.27.26a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "יִתֶּן jussive; אֹרְרֶיךָ אָרוּר וּמְבָרֲכֶיךָ בָּרוּךְ",
+"basis": "Isaac's blessing of Jacob"
+},
+"Gen.27.30a": {
+"kind": "blessing_curse",
+"also": [
+"question"
+],
+"marker": "גַּם־בָּרוּךְ יִהְיֶה; מִי־אֵפוֹא",
+"basis": "Isaac confirms the blessing already given"
+},
+"Gen.27.34a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "וַיִּצְעַק צְעָקָה גְּדֹלָה וּמָרָה",
+"basis": "Esau's bitter cry and plea"
+},
+"Gen.27.37a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "yiqtol יִהְיֶה, תִחְיֶה, תַּעֲבֹד",
+"basis": "Isaac's oracle on Esau's lot"
+},
+"Gen.27.41a": {
+"kind": "command",
+"also": [
+"resolve"
+],
+"marker": "בְּרַח־לְךָ imperative; וְאַהַרְגָה cohortative",
+"basis": "Esau's resolve to kill and Rebekah's order to flee"
+},
+"Gen.27.46a": {
+"kind": "blessing_curse",
+"also": [
+"prohibition",
+"command"
+],
+"marker": "יְבָרֵךְ jussive; לֹא־תִקַּח; קוּם לֵךְ",
+"basis": "Isaac's blessing and charge to Jacob"
+},
+"Gen.28.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Esau's marriage to Mahalath"
+},
+"Gen.28.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה + participles",
+"basis": "dream of the sullam"
+},
+"Gen.28.13a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אֲנִי יְהוָה; לְךָ אֶתְּנֶנָּה",
+"basis": "self-identification and land promise"
+},
+"Gen.28.15a": {
+"kind": "promise",
+"also": [],
+"marker": "וּשְׁמַרְתִּיךָ … וַהֲשִׁבֹתִיךָ weqatal",
+"basis": "promise of presence and return"
+},
+"Gen.28.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָכֵן יֵשׁ; מַה־נּוֹרָא",
+"basis": "Jacob's exclamation about the place"
+},
+"Gen.28.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "pillar and naming of Bethel"
+},
+"Gen.28.20a": {
+"kind": "promise",
+"also": [],
+"marker": "וַיִּדַּר נֶדֶר … אִם",
+"basis": "Jacob's conditional vow"
+},
+"Gen.29.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; dialogue",
+"basis": "arrival at the well"
+},
+"Gen.29.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; עַצְמִי וּבְשָׂרִי אָתָּה",
+"basis": "meeting Rachel and Laban"
+},
+"Gen.29.15a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "אֶעֱבָדְךָ שֶׁבַע שָׁנִים; הֲכִי",
+"basis": "Laban's question and Jacob's pledge of service"
+},
+"Gen.29.21a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; מַה־זֹּאת עָשִׂיתָ",
+"basis": "substitution of Leah and Jacob's accusation"
+},
+"Gen.29.26a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לֹא־יֵעָשֶׂה כֵן; מַלֵּא imperative",
+"basis": "Laban's custom and terms"
+},
+"Gen.29.31a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "wayyiqtol; אוֹדֶה אֶת־יְהוָה",
+"basis": "Leah's sons and naming statements"
+},
+"Gen.30.1a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "הֲתַחַת אֱלֹהִים; הָבָה־לִּי",
+"basis": "Rachel's demand and Jacob's rhetorical answer"
+},
+"Gen.30.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "בֹּא אֵלֶיהָ imperative; naming",
+"basis": "Rachel gives Bilhah; naming statements"
+},
+"Gen.30.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "Zilpah's sons"
+},
+"Gen.30.14a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; הַמְעַט",
+"basis": "mandrake trade"
+},
+"Gen.30.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "Issachar, Zebulun, Dinah"
+},
+"Gen.30.22a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "וַיִּזְכֹּר; יֹסֵף יְהוָה jussive wish",
+"basis": "Joseph's birth and naming wish"
+},
+"Gen.30.25a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "שַׁלְּחֵנִי imperative",
+"basis": "Jacob asks release; Laban acknowledges blessing"
+},
+"Gen.30.31a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אָשׁוּבָה אֶרְעֶה; הָסֵר",
+"basis": "Jacob's proposed wage terms"
+},
+"Gen.30.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "Jacob's breeding and wealth"
+},
+"Gen.31.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שׁוּב imperative; וְאֶהְיֶה",
+"basis": "command to return with promise of presence"
+},
+"Gen.31.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal clauses",
+"basis": "Jacob's self-justification to his wives"
+},
+"Gen.31.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קוּם צֵא imperatives; אָנֹכִי הָאֵל בֵּית־אֵל",
+"basis": "reported divine self-identification and command to leave"
+},
+"Gen.31.14a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "הַעוֹד interrogative; עֲשֵׂה",
+"basis": "wives' rhetorical questions and urging"
+},
+"Gen.31.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "flight and theft of teraphim"
+},
+"Gen.31.22a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "הִשָּׁמֶר לְךָ פֶּן",
+"basis": "pursuit narrated; God warns Laban"
+},
+"Gen.31.25a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "הִסְכַּלְתָּ; לָמָּה גָנַבְתָּ",
+"basis": "Laban's accusation and question"
+},
+"Gen.31.31a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "כִּי יָרֵאתִי; לֹא יִחְיֶה",
+"basis": "Jacob's answer and sentence on the thief; search narrated"
+},
+"Gen.31.36a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "מַה־פִּשְׁעִי; qatal recital",
+"basis": "Jacob's legal defence"
+},
+"Gen.31.43a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לְכָה נִכְרְתָה",
+"basis": "Laban's claim and covenant proposal; heap named"
+},
+"Gen.31.49a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "יִצֶף jussive; אִם־תְּעַנֶּה; וַיִּשָּׁבַע",
+"basis": "covenant oath with stipulations"
+},
+"Gen.31.54a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "wayyiqtol; וַיְבָרֶךְ",
+"basis": "sacrifice and Laban's departure"
+},
+"Gen.32.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "Mahanaim"
+},
+"Gen.32.4a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כֹּה תֹאמְרוּן",
+"basis": "instruction to messengers to Esau"
+},
+"Gen.32.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; interior reasoning",
+"basis": "Jacob divides the camp"
+},
+"Gen.32.10a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative אֱלֹהֵי אָבִי; הַצִּילֵנִי נָא",
+"basis": "Jacob's prayer for deliverance"
+},
+"Gen.32.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "list; כִּי־אָמַר",
+"basis": "gift for Esau"
+},
+"Gen.32.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "crossing and wrestling"
+},
+"Gen.32.26a": {
+"kind": "grant",
+"also": [
+"blessing_curse"
+],
+"marker": "לֹא יַעֲקֹב יֵאָמֵר עוֹד שִׁמְךָ; וַיְבָרֶךְ",
+"basis": "Jacob renamed Israel and blessed"
+},
+"Gen.32.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "naming + כִּי",
+"basis": "Peniel"
+},
+"Gen.32.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן … עַד הַיּוֹם",
+"basis": "aetiology of the sinew custom"
+},
+"Gen.33.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "meeting with Esau"
+},
+"Gen.33.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קַח־נָא imperative",
+"basis": "Jacob urges his gift on Esau"
+},
+"Gen.33.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "parting and Succoth"
+},
+"Gen.33.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "arrival at Shechem and altar"
+},
+"Gen.34.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "Dinah and Shechem"
+},
+"Gen.34.6a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "כִּי־נְבָלָה עָשָׂה … וְכֵן לֹא יֵעָשֶׂה",
+"basis": "the deed judged a disgrace in Israel, a thing not done"
+},
+"Gen.34.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְהִתְחַתְּנוּ imperative; וְאֶתְּנָה cohortative",
+"basis": "Hamor's proposal of intermarriage and Shechem's offer of bride-price"
+},
+"Gen.34.13a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אִם תִּהְיוּ כָמֹנוּ … וְנָתַנּוּ conditional; בְּמִרְמָה",
+"basis": "the sons' deceitful conditional offer"
+},
+"Gen.34.18a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; הֲלוֹא לָנוּ הֵם",
+"basis": "persuasion of the townsmen and circumcision narrated"
+},
+"Gen.34.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "slaughter and plunder of Shechem"
+},
+"Gen.34.30a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "עֲכַרְתֶּם אֹתִי; הַכְזוֹנָה",
+"basis": "Jacob's reproach and the sons' rhetorical reply"
+},
+"Gen.35.1a": {
+"kind": "command",
+"also": [],
+"marker": "קוּם עֲלֵה imperatives",
+"basis": "command to go to Bethel"
+},
+"Gen.35.2a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הָסִרוּ … וְהִטַּהֲרוּ imperatives",
+"basis": "Jacob orders removal of foreign gods"
+},
+"Gen.35.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "terror of God and El-Bethel"
+},
+"Gen.35.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "death of Deborah"
+},
+"Gen.35.9a": {
+"kind": "grant",
+"also": [
+"blessing_curse"
+],
+"marker": "לֹא־יִקָּרֵא שִׁמְךָ עוֹד; וַיְבָרֶךְ",
+"basis": "Jacob renamed Israel and blessed"
+},
+"Gen.35.11a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אֲנִי אֵל שַׁדַּי; פְּרֵה וּרְבֵה; לְךָ אֶתְּנֶנָּה",
+"basis": "self-identification, command to multiply, promises"
+},
+"Gen.35.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "pillar and naming of Bethel"
+},
+"Gen.35.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "birth of Benjamin and death of Rachel"
+},
+"Gen.35.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Reuben and Bilhah"
+},
+"Gen.35.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "list of sons",
+"basis": "the twelve sons"
+},
+"Gen.35.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "death formula",
+"basis": "death of Isaac"
+},
+"Gen.36.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot formula",
+"basis": "Esau's wives and sons"
+},
+"Gen.36.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Esau moves to Seir"
+},
+"Gen.36.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot list",
+"basis": "Esau's descendants"
+},
+"Gen.36.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה אַלּוּפֵי list",
+"basis": "chiefs of Esau"
+},
+"Gen.36.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "Horite genealogy"
+},
+"Gen.36.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "king list",
+"basis": "kings of Edom"
+},
+"Gen.36.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "chiefs of Edom"
+},
+"Gen.37.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Jacob settles in Canaan"
+},
+"Gen.37.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "toledot heading; qatal",
+"basis": "Joseph's report on his brothers"
+},
+"Gen.37.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal אָהַב",
+"basis": "Israel's love and the brothers' hatred"
+},
+"Gen.37.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וְהִנֵּה dream report; הֲמָלֹךְ תִּמְלֹךְ",
+"basis": "Joseph's first dream and the brothers' question"
+},
+"Gen.37.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וְהִנֵּה dream report; הֲבוֹא נָבוֹא",
+"basis": "second dream and father's rebuke"
+},
+"Gen.37.12a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; לֶךְ־נָא רְאֵה",
+"basis": "Joseph sent to his brothers"
+},
+"Gen.37.18a": {
+"kind": "resolve",
+"also": [
+"assertion"
+],
+"marker": "לְכוּ וְנַהַרְגֵהוּ cohortative",
+"basis": "the brothers' plot to kill Joseph"
+},
+"Gen.37.21a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "wayyiqtol; אַל־תִּשְׁלְחוּ",
+"basis": "Reuben's rescue and its purpose"
+},
+"Gen.37.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph stripped and cast in the pit"
+},
+"Gen.37.25a": {
+"kind": "question",
+"also": [
+"resolve"
+],
+"marker": "מַה־בֶּצַע; לְכוּ וְנִמְכְּרֶנּוּ",
+"basis": "Judah's argument and proposal to sell"
+},
+"Gen.37.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "sale of Joseph"
+},
+"Gen.37.29a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "wayyiqtol; וַאֲנִי אָנָה אֲנִי־בָא",
+"basis": "Reuben finds the pit empty and laments"
+},
+"Gen.37.31a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; הַכֶּר־נָא; טָרֹף טֹרַף",
+"basis": "the bloodied tunic and Jacob's conclusion"
+},
+"Gen.37.34a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "כִּי־אֵרֵד … אָבֵל שְׁאֹלָה",
+"basis": "Jacob's mourning"
+},
+"Gen.37.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal מָכְרוּ",
+"basis": "sale to Potiphar"
+},
+"Gen.38.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Judah's marriage and sons"
+},
+"Gen.38.6a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "רַע בְּעֵינֵי יְהוָה",
+"basis": "Er judged evil and killed"
+},
+"Gen.38.8a": {
+"kind": "command",
+"also": [],
+"marker": "בֹּא … וְיַבֵּם imperatives",
+"basis": "levirate instruction"
+},
+"Gen.38.9a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיֵּרַע בְּעֵינֵי יְהוָה",
+"basis": "Onan's deed judged evil"
+},
+"Gen.38.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "שְׁבִי imperative",
+"basis": "Tamar told to wait as a widow"
+},
+"Gen.38.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Tamar's disguise"
+},
+"Gen.38.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Judah and Tamar"
+},
+"Gen.38.19a": {
+"kind": "assertion",
+"also": [
+"resolve"
+],
+"marker": "wayyiqtol; תִּקַּח־לָהּ",
+"basis": "search for the woman and Judah's decision"
+},
+"Gen.38.24a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "הוֹצִיאוּהָ וְתִשָּׂרֵף",
+"basis": "Judah's sentence on Tamar"
+},
+"Gen.38.25a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "צָדְקָה מִמֶּנִּי",
+"basis": "Judah declares Tamar more righteous"
+},
+"Gen.38.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "birth of Perez and Zerah"
+},
+"Gen.39.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הוּרַד; wayyiqtol",
+"basis": "Joseph bought by Potiphar"
+},
+"Gen.39.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְהִי יְהוָה אֶת־יוֹסֵף",
+"basis": "YHWH with Joseph"
+},
+"Gen.39.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְבָרֶךְ",
+"basis": "blessing on the Egyptian's house"
+},
+"Gen.39.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "אֵינֶנּוּ גָדוֹל; וְאֵיךְ אֶעֱשֶׂה",
+"basis": "Joseph's refusal"
+},
+"Gen.39.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "flight leaving the garment"
+},
+"Gen.39.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הֵבִיא; בָּא אֵלַי",
+"basis": "false accusation"
+},
+"Gen.39.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph imprisoned"
+},
+"Gen.39.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "YHWH with Joseph in prison"
+},
+"Gen.40.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "cupbearer and baker in custody"
+},
+"Gen.40.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "הֲלוֹא לֵאלֹהִים פִּתְרֹנִים; סַפְּרוּ־נָא",
+"basis": "Joseph says interpretation belongs to God and asks for the dreams"
+},
+"Gen.40.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה dream report",
+"basis": "cupbearer's dream"
+},
+"Gen.40.12a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "בְּעוֹד שְׁלֹשֶׁת יָמִים יִשָּׂא; וּזְכַרְתַּנִי",
+"basis": "interpretation for the cupbearer and request to be remembered"
+},
+"Gen.40.16a": {
+"kind": "prediction",
+"also": [],
+"marker": "בְּעוֹד שְׁלֹשֶׁת יָמִים יִשָּׂא … וְתָלָה",
+"basis": "interpretation for the baker"
+},
+"Gen.40.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; כַּאֲשֶׁר פָּתַר",
+"basis": "fulfilment"
+},
+"Gen.40.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְלֹא־זָכַר",
+"basis": "the cupbearer forgets"
+},
+"Gen.41.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle + וְהִנֵּה",
+"basis": "Pharaoh's first dream"
+},
+"Gen.41.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה dream report",
+"basis": "Pharaoh's second dream"
+},
+"Gen.41.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "no interpreter found"
+},
+"Gen.41.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֶת־חֲטָאַי אֲנִי מַזְכִּיר; qatal recital",
+"basis": "cupbearer's confession and report"
+},
+"Gen.41.14a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "בִּלְעָדָי; אֱלֹהִים יַעֲנֶה",
+"basis": "Joseph disclaims the power and attributes the answer to God"
+},
+"Gen.41.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "dream report",
+"basis": "Pharaoh retells his dreams"
+},
+"Gen.41.25a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "חֲלוֹם פַּרְעֹה אֶחָד הוּא",
+"basis": "Joseph identifies the dreams as God's disclosure"
+},
+"Gen.41.28a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה … בָּאוֹת participle",
+"basis": "seven years of plenty and famine foretold"
+},
+"Gen.41.32a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "כִּי־נָכוֹן הַדָּבָר; וּמְמַהֵר",
+"basis": "the doubling shows the matter fixed by God"
+},
+"Gen.41.33a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "יֵרֶא פַרְעֹה jussive",
+"basis": "Joseph's counsel to appoint a wise man"
+},
+"Gen.41.37a": {
+"kind": "grant",
+"also": [
+"verdict"
+],
+"marker": "אַתָּה תִּהְיֶה עַל־בֵּיתִי; אֵין־נָבוֹן וְחָכָם כָּמוֹךָ",
+"basis": "Pharaoh judges Joseph uniquely wise and appoints him over his house"
+},
+"Gen.41.41a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "רְאֵה נָתַתִּי אֹתְךָ performative; investiture narrated",
+"basis": "Joseph invested with authority over Egypt"
+},
+"Gen.41.45a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming and marriage",
+"basis": "Pharaoh names Joseph and gives him Asenath"
+},
+"Gen.41.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless age clause",
+"basis": "Joseph's age at appointment"
+},
+"Gen.41.47a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "grain stored"
+},
+"Gen.41.50a": {
+"kind": "assertion",
+"also": [],
+"marker": "naming with כִּי",
+"basis": "Manasseh and Ephraim named"
+},
+"Gen.41.53a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; כַּאֲשֶׁר אָמַר יוֹסֵף",
+"basis": "famine begins as foretold"
+},
+"Gen.42.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "רְדוּ־שָׁמָּה imperative",
+"basis": "Jacob sends his sons to Egypt"
+},
+"Gen.42.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "brothers bow; Joseph recognises them"
+},
+"Gen.42.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless מְרַגְּלִים אַתֶּם; כֵּנִים אֲנַחְנוּ",
+"basis": "Joseph's charge and the brothers' protest"
+},
+"Gen.42.15a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "חֵי פַרְעֹה אִם oath formula",
+"basis": "Joseph swears the test by Pharaoh's life"
+},
+"Gen.42.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זֹאת עֲשׂוּ וִחְיוּ; אֶת־הָאֱלֹהִים אֲנִי יָרֵא",
+"basis": "modified terms with Joseph's profession of fearing God"
+},
+"Gen.42.21a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "אֲבָל אֲשֵׁמִים אֲנַחְנוּ",
+"basis": "the brothers judge themselves guilty"
+},
+"Gen.42.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph weeps and binds Simeon"
+},
+"Gen.42.25a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; מַה־זֹּאת עָשָׂה אֱלֹהִים",
+"basis": "silver returned and the brothers' fear"
+},
+"Gen.42.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal recital",
+"basis": "report to Jacob"
+},
+"Gen.42.35a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "אֹתִי שִׁכַּלְתֶּם; וְהוֹרַדְתֶּם … שְׁאוֹלָה",
+"basis": "Jacob's lament and refusal to send Benjamin"
+},
+"Gen.43.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; שֻׁבוּ שִׁבְרוּ",
+"basis": "famine and Jacob's order to buy again"
+},
+"Gen.43.3a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "הָעֵד הֵעִד … לֹא־תִרְאוּ פָנַי",
+"basis": "Judah reports the man's warning"
+},
+"Gen.43.6a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "לָמָה הֲרֵעֹתֶם",
+"basis": "Israel's reproach and the sons' answer"
+},
+"Gen.43.8a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אָנֹכִי אֶעֶרְבֶנּוּ; שִׁלְחָה",
+"basis": "Judah's pledge as surety"
+},
+"Gen.43.11a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "קְחוּ imperative; וְאֵל שַׁדַּי יִתֵּן jussive",
+"basis": "Israel's instructions and wish of mercy"
+},
+"Gen.43.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "the brothers brought to Joseph's house, afraid"
+},
+"Gen.43.19a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "אֱלֹהֵיכֶם … נָתַן; אַל־תִּירָאוּ",
+"basis": "steward's reassurance"
+},
+"Gen.43.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "preparation for the meal"
+},
+"Gen.43.26a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "wayyiqtol; אֱלֹהִים יָחְנְךָ jussive",
+"basis": "gift presented; Benjamin blessed"
+},
+"Gen.43.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי־תוֹעֵבָה הִוא",
+"basis": "separate seating explained"
+},
+"Gen.43.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "seating by age; Benjamin's portion"
+},
+"Gen.44.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; תָּשִׂים",
+"basis": "the cup planted"
+},
+"Gen.44.3a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "לָמָּה שִׁלַּמְתֶּם; קוּם רְדֹף",
+"basis": "Joseph's accusation sent through the steward"
+},
+"Gen.44.7a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "חָלִילָה; אֲשֶׁר יִמָּצֵא … וָמֵת",
+"basis": "denial with self-imposed penalty"
+},
+"Gen.44.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "cup found in Benjamin's sack"
+},
+"Gen.44.14a": {
+"kind": "assertion",
+"also": [
+"question",
+"verdict"
+],
+"marker": "הֲלוֹא יְדַעְתֶּם; הָאֱלֹהִים מָצָא אֶת־עֲוֺן",
+"basis": "Joseph's question and Judah's confession"
+},
+"Gen.44.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "recital qatal; יְדַבֶּר־נָא jussive",
+"basis": "Judah recounts the first encounter"
+},
+"Gen.44.24a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "quoted speech; וְהוֹרַדְתֶּם … שְׁאֹלָה",
+"basis": "Judah reports his father's words"
+},
+"Gen.44.30a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יֵשֶׁב־נָא jussive",
+"basis": "Judah asks to remain as slave in Benjamin's place"
+},
+"Gen.45.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "אֲנִי יוֹסֵף",
+"basis": "Joseph reveals himself"
+},
+"Gen.45.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים",
+"basis": "Joseph declares God sent him"
+},
+"Gen.45.9a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "כֹּה אָמַר; רְדָה imperative; וְכִלְכַּלְתִּי",
+"basis": "message to Jacob to come down"
+},
+"Gen.45.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "reunion weeping"
+},
+"Gen.45.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "imperatives; וְאֶתְּנָה",
+"basis": "Pharaoh's invitation and promise of Egypt's best"
+},
+"Gen.45.21a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "wayyiqtol; אַל־תִּרְגְּזוּ",
+"basis": "gifts and send-off"
+},
+"Gen.45.25a": {
+"kind": "assertion",
+"also": [
+"resolve"
+],
+"marker": "wayyiqtol; אֵלְכָה וְאֶרְאֶנּוּ",
+"basis": "Jacob's revival and resolve to go"
+},
+"Gen.46.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "sacrifices at Beersheba"
+},
+"Gen.46.2a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא; אֲשִׂימְךָ; אָנֹכִי אֵרֵד",
+"basis": "promise of presence and nationhood"
+},
+"Gen.46.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "descent to Egypt"
+},
+"Gen.46.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "Leah's descendants"
+},
+"Gen.46.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "Zilpah's descendants"
+},
+"Gen.46.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "Rachel's descendants"
+},
+"Gen.46.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "list",
+"basis": "Bilhah's descendants"
+},
+"Gen.46.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "census total",
+"basis": "seventy persons"
+},
+"Gen.46.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; אָמוּתָה הַפָּעַם",
+"basis": "meeting of Joseph and Israel"
+},
+"Gen.46.31a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וַאֲמַרְתֶּם weqatal of instruction",
+"basis": "Joseph instructs his family what to tell Pharaoh"
+},
+"Gen.47.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "verbless clauses; יֵשְׁבוּ־נָא jussive",
+"basis": "the brothers' statement and request to Pharaoh"
+},
+"Gen.47.5a": {
+"kind": "grant",
+"also": [
+"command"
+],
+"marker": "אֶרֶץ מִצְרַיִם לְפָנֶיךָ הִוא; הוֹשֵׁב",
+"basis": "Pharaoh grants the best of the land"
+},
+"Gen.47.7a": {
+"kind": "assertion",
+"also": [
+"lament",
+"blessing_curse"
+],
+"marker": "מְעַט וְרָעִים הָיוּ; וַיְבָרֶךְ",
+"basis": "Jacob's statement of his years; he blesses Pharaoh"
+},
+"Gen.47.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "holding in Rameses"
+},
+"Gen.47.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; הָבוּ",
+"basis": "silver and livestock collected"
+},
+"Gen.47.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קְנֵה imperative",
+"basis": "the Egyptians ask to be bought"
+},
+"Gen.47.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "land bought for Pharaoh"
+},
+"Gen.47.23a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וּנְתַתֶּם weqatal; לְחֹק עַד־הַיּוֹם",
+"basis": "fifth required; statute narrated"
+},
+"Gen.47.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Israel multiplies; Jacob's years"
+},
+"Gen.47.29a": {
+"kind": "command",
+"also": [
+"prohibition",
+"promise"
+],
+"marker": "הִשָּׁבְעָה; אַל־נָא תִקְבְּרֵנִי; וַיִּשָּׁבַע",
+"basis": "Israel makes Joseph swear about burial"
+},
+"Gen.48.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph visits his ill father"
+},
+"Gen.48.3a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "qatal נִרְאָה; quoted הִנְנִי מַפְרְךָ",
+"basis": "Jacob recounts El Shaddai's promise"
+},
+"Gen.48.5a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "לִי־הֵם … יִהְיוּ־לִי",
+"basis": "Jacob adopts Ephraim and Manasseh"
+},
+"Gen.48.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal מֵתָה",
+"basis": "Rachel's death recalled"
+},
+"Gen.48.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless בָּנַי הֵם; הֶרְאָה אֹתִי אֱלֹהִים",
+"basis": "Israel sees Joseph's sons"
+},
+"Gen.48.13a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "יְבָרֵךְ jussive",
+"basis": "Israel blesses the boys"
+},
+"Gen.48.17a": {
+"kind": "blessing_curse",
+"also": [
+"prediction"
+],
+"marker": "יְשִׂמְךָ jussive; יִגְדַּל",
+"basis": "blessing with Ephraim preferred and their futures foretold"
+},
+"Gen.48.21a": {
+"kind": "prediction",
+"also": [
+"grant"
+],
+"marker": "וְהָיָה … וְהֵשִׁיב; נָתַתִּי לְךָ שְׁכֶם",
+"basis": "God will bring them back; Joseph given an extra portion"
+},
+"Gen.49.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "הֵאָסְפוּ וְאַגִּידָה",
+"basis": "summons to hear what will befall"
+},
+"Gen.49.3a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "אַל־תּוֹתַר כִּי עָלִיתָ",
+"basis": "Reuben's preeminence revoked for his sin"
+},
+"Gen.49.5a": {
+"kind": "blessing_curse",
+"also": [
+"verdict",
+"prediction"
+],
+"marker": "אָרוּר אַפָּם; אֲחַלְּקֵם",
+"basis": "curse on Simeon and Levi's anger and their scattering"
+},
+"Gen.49.8a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "yiqtol יוֹדוּךָ; לֹא־יָסוּר שֵׁבֶט",
+"basis": "Judah's supremacy foretold"
+},
+"Gen.49.11a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "participle אֹסְרִי; qatal of prophetic description",
+"basis": "Judah's future abundance described"
+},
+"Gen.49.13a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יִשְׁכֹּן",
+"basis": "Zebulun's dwelling by the sea foretold"
+},
+"Gen.49.14a": {
+"kind": "prediction",
+"also": [],
+"marker": "none (by sense): prophetic wayyiqtol within the testament",
+"basis": "Issachar's future subjection to forced labour"
+},
+"Gen.49.16a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יָדִין; יְהִי jussive",
+"basis": "Dan's role foretold"
+},
+"Gen.49.18a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative יְהוָה; קִוִּיתִי",
+"basis": "Jacob's cry of hope addressed to YHWH"
+},
+"Gen.49.19a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יְגוּדֶנּוּ … יָגֻד",
+"basis": "Gad's future foretold"
+},
+"Gen.49.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יִתֵּן",
+"basis": "Asher's abundance foretold"
+},
+"Gen.49.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "none (by sense): verbless characterisation within the testament oracle",
+"basis": "Naphtali characterised in the oracle of the latter days"
+},
+"Gen.49.22a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "verbless בֵּן פֹּרָת; wayyiqtol וַיְמָרֲרֻהוּ",
+"basis": "characterisation of Joseph and his trials"
+},
+"Gen.49.25a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "וִיבָרְכֶךָּ jussive; בִּרְכֹת … תִּהְיֶין",
+"basis": "invocation of blessings on Joseph"
+},
+"Gen.49.27a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יִטְרָף",
+"basis": "Benjamin characterised as a wolf"
+},
+"Gen.49.28a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "colophon; וַיְבָרֶךְ",
+"basis": "summary of the twelve blessings"
+},
+"Gen.49.29a": {
+"kind": "command",
+"also": [],
+"marker": "קִבְרוּ imperative",
+"basis": "burial command"
+},
+"Gen.49.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "death of Jacob"
+},
+"Gen.50.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "embalming and mourning"
+},
+"Gen.50.4a": {
+"kind": "command",
+"also": [
+"grant"
+],
+"marker": "יְדַבְּרוּ־נָא; עֲלֵה וּקְבֹר",
+"basis": "Joseph's request and Pharaoh's permission"
+},
+"Gen.50.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "funeral procession"
+},
+"Gen.50.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן קָרָא",
+"basis": "Abel-mizraim"
+},
+"Gen.50.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "burial at Machpelah"
+},
+"Gen.50.15a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "שָׂא נָא imperative; אָבִיךָ צִוָּה",
+"basis": "the brothers plead for forgiveness citing their father"
+},
+"Gen.50.19a": {
+"kind": "assertion",
+"also": [
+"prohibition",
+"promise"
+],
+"marker": "אֱלֹהִים חֲשָׁבָהּ לְטֹבָה; אַל־תִּירָאוּ; אֲכַלְכֵּל",
+"basis": "God meant it for good; reassurance and promise to provide"
+},
+"Gen.50.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph's years and descendants"
+},
+"Gen.50.24a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "פָּקֹד יִפְקֹד; וַיַּשְׁבַּע",
+"basis": "God will visit and bring them up; oath about the bones"
+},
+"Gen.50.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "death of Joseph"
+},
+"Exod.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְאֵלֶּה שְׁמוֹת list",
+"basis": "sons of Jacob who came to Egypt"
+},
+"Exod.1.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "death of the generation; Israel multiplies"
+},
+"Exod.1.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיָּקָם",
+"basis": "new king who knew not Joseph"
+},
+"Exod.1.9a": {
+"kind": "resolve",
+"also": [
+"assertion"
+],
+"marker": "הָבָה נִתְחַכְּמָה cohortative",
+"basis": "the king's plan addressed to his own people"
+},
+"Exod.1.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "taskmasters and store-cities"
+},
+"Exod.1.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol of repeated action; wayyiqtol",
+"basis": "Israel multiplies under oppression"
+},
+"Exod.1.15a": {
+"kind": "command",
+"also": [],
+"marker": "weqatal of instruction וַהֲמִתֶּן",
+"basis": "order to kill male infants"
+},
+"Exod.1.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַתִּירֶאןָ",
+"basis": "midwives fear God and disobey"
+},
+"Exod.1.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי + verbless clause",
+"basis": "midwives' answer to Pharaoh"
+},
+"Exod.1.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֵּיטֶב",
+"basis": "God rewards the midwives"
+},
+"Exod.1.22a": {
+"kind": "command",
+"also": [],
+"marker": "תַּשְׁלִיכֻהוּ yiqtol of command",
+"basis": "order to throw sons into the Nile"
+},
+"Exod.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "birth of Moses"
+},
+"Exod.2.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "the papyrus ark"
+},
+"Exod.2.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Pharaoh's daughter finds the child"
+},
+"Exod.2.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; הֵילִיכִי",
+"basis": "the mother hired as nurse"
+},
+"Exod.2.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "naming with כִּי",
+"basis": "Moses named"
+},
+"Exod.2.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Moses kills the Egyptian"
+},
+"Exod.2.13a": {
+"kind": "assertion",
+"also": [
+"question",
+"verdict"
+],
+"marker": "wayyiqtol; לָמָּה; לָרָשָׁע",
+"basis": "Moses questions the wrongdoer"
+},
+"Exod.2.14a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מִי שָׂמְךָ; הַלְהָרְגֵנִי",
+"basis": "challenge to Moses and his fear"
+},
+"Exod.2.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "flight to Midian"
+},
+"Exod.2.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "rescue of Reuel's daughters"
+},
+"Exod.2.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "naming with כִּי",
+"basis": "marriage and Gershom"
+},
+"Exod.2.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּשְׁמַע … וַיִּזְכֹּר",
+"basis": "God hears and remembers his covenant"
+},
+"Exod.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle; wayyiqtol",
+"basis": "Moses comes to Horeb"
+},
+"Exod.3.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיֵּרָא; וְהִנֵּה",
+"basis": "the burning bush"
+},
+"Exod.3.4a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "אַל־תִּקְרַב; שַׁל imperative",
+"basis": "holy ground"
+},
+"Exod.3.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָנֹכִי אֱלֹהֵי אָבִיךָ",
+"basis": "divine self-identification"
+},
+"Exod.3.7a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "רָאֹה רָאִיתִי; וָאֵרֵד לְהַצִּילוֹ",
+"basis": "God has seen the affliction and come down to deliver"
+},
+"Exod.3.10a": {
+"kind": "command",
+"also": [
+"grant"
+],
+"marker": "לְכָה וְאֶשְׁלָחֲךָ; וְהוֹצֵא",
+"basis": "commission of Moses"
+},
+"Exod.3.11a": {
+"kind": "question",
+"also": [],
+"marker": "מִי אָנֹכִי",
+"basis": "Moses' question of inadequacy"
+},
+"Exod.3.12a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "כִּי־אֶהְיֶה עִמָּךְ; תַּעַבְדוּן",
+"basis": "promise of presence and sign"
+},
+"Exod.3.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אֶהְיֶה אֲשֶׁר אֶהְיֶה; כֹּה תֹאמַר",
+"basis": "God's self-naming"
+},
+"Exod.3.15a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "זֶה־שְּׁמִי לְעֹלָם; כֹּה תֹאמַר",
+"basis": "God declares YHWH his eternal name"
+},
+"Exod.3.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "לֵךְ וְאָסַפְתָּ; אַעֲלֶה",
+"basis": "message to the elders with promise to bring up"
+},
+"Exod.3.18a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וְשָׁמְעוּ; וַאֲמַרְתֶּם weqatal",
+"basis": "elders will listen; request to Pharaoh"
+},
+"Exod.3.19a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "יָדַעְתִּי כִּי לֹא־יִתֵּן; וְשָׁלַחְתִּי … וְהִכֵּיתִי",
+"basis": "Pharaoh's refusal and God's striking of Egypt foretold"
+},
+"Exod.3.21a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וְנָתַתִּי אֶת־חֵן; וְשָׁאֲלָה",
+"basis": "favour and plundering of Egypt"
+},
+"Exod.4.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "הֵן לֹא־יַאֲמִינוּ yiqtol",
+"basis": "Moses' objection that they will not believe"
+},
+"Exod.4.2a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לְמַעַן יַאֲמִינוּ; הַשְׁלִיכֵהוּ",
+"basis": "sign of the staff and its purpose"
+},
+"Exod.4.6a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "וְהָיָה אִם … וְהֶאֱמִינוּ",
+"basis": "sign of the hand and forecast of belief"
+},
+"Exod.4.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא אִישׁ דְּבָרִים אָנֹכִי",
+"basis": "Moses' plea of inadequacy"
+},
+"Exod.4.11a": {
+"kind": "question",
+"also": [
+"promise"
+],
+"marker": "מִי שָׂם פֶּה; הֲלֹא אָנֹכִי; אֶהְיֶה עִם־פִּיךָ",
+"basis": "rhetorical questions and promise"
+},
+"Exod.4.13a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "בִּי אֲדֹנָי + שְׁלַח־נָא imperative of petition",
+"basis": "Moses petitions YHWH to send someone else"
+},
+"Exod.4.14a": {
+"kind": "grant",
+"also": [
+"command"
+],
+"marker": "וְהָיָה הוּא יִהְיֶה־לְּךָ לְפֶה; הֲלֹא אַהֲרֹן",
+"basis": "YHWH in anger appoints Aaron as Moses' mouth"
+},
+"Exod.4.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; אֵלֲכָה נָּא; לֵךְ לְשָׁלוֹם",
+"basis": "Moses takes leave of Jethro"
+},
+"Exod.4.19a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לֵךְ שֻׁב imperatives; כִּי־מֵתוּ",
+"basis": "command to return to Egypt"
+},
+"Exod.4.21a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וַעֲשִׂיתָם weqatal; אֲחַזֵּק … וְלֹא יְשַׁלַּח",
+"basis": "perform the wonders; Pharaoh's heart will be hardened"
+},
+"Exod.4.22a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "הִנֵּה אָנֹכִי הֹרֵג; בְּנִי בְכֹרִי יִשְׂרָאֵל",
+"basis": "threat against Pharaoh's firstborn; Israel declared God's firstborn"
+},
+"Exod.4.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "the night encounter and Zipporah's act"
+},
+"Exod.4.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Aaron meets Moses"
+},
+"Exod.4.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיַּאֲמֵן",
+"basis": "the people believe and worship"
+},
+"Exod.5.1a": {
+"kind": "command",
+"also": [],
+"marker": "כֹּה־אָמַר; שַׁלַּח imperative",
+"basis": "demand to release the people"
+},
+"Exod.5.2a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מִי יְהוָה; לֹא אֲשַׁלֵּחַ",
+"basis": "Pharaoh's contemptuous question and refusal"
+},
+"Exod.5.3a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "נֵלֲכָה־נָּא cohortative request; פֶּן־יִפְגָּעֵנוּ",
+"basis": "request to go, lest God strike them"
+},
+"Exod.5.4a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "לָמָּה; לְכוּ imperative",
+"basis": "Pharaoh rebukes Moses and Aaron"
+},
+"Exod.5.6a": {
+"kind": "prohibition",
+"also": [
+"command",
+"verdict"
+],
+"marker": "לֹא תֹאסִפוּן; תִּכְבַּד jussive",
+"basis": "order to withhold straw"
+},
+"Exod.5.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "order announced; officers beaten"
+},
+"Exod.5.15a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "none (by sense): complaint to Pharaoh",
+"basis": "officers' complaint"
+},
+"Exod.5.17a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "נִרְפִּים אַתֶּם",
+"basis": "Pharaoh judges them idle and orders work"
+},
+"Exod.5.19a": {
+"kind": "blessing_curse",
+"also": [
+"verdict"
+],
+"marker": "יֵרֶא יְהוָה … וְיִשְׁפֹּט jussives",
+"basis": "officers invoke YHWH's judgement on Moses and Aaron"
+},
+"Exod.5.22a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "לָמָה הֲרֵעֹתָה addressed to אֲדֹנָי",
+"basis": "Moses' complaint to YHWH"
+},
+"Exod.6.1a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "עַתָּה תִרְאֶה; יְשַׁלְּחֵם",
+"basis": "YHWH foretells Pharaoh will drive them out"
+},
+"Exod.6.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֲנִי יְהוָה; לֹא נוֹדַעְתִּי",
+"basis": "self-declaration of the name"
+},
+"Exod.6.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הֲקִמֹתִי; וָאֶזְכֹּר",
+"basis": "covenant established and remembered"
+},
+"Exod.6.6a": {
+"kind": "promise",
+"also": [],
+"marker": "וְהוֹצֵאתִי … וְלָקַחְתִּי weqatal",
+"basis": "promise of deliverance and covenant relationship"
+},
+"Exod.6.8a": {
+"kind": "promise",
+"also": [],
+"marker": "וְהֵבֵאתִי … וְנָתַתִּי; נָשָׂאתִי אֶת־יָדִי",
+"basis": "promise of the land sworn to the fathers"
+},
+"Exod.6.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; לֹא שָׁמְעוּ",
+"basis": "Israel does not listen"
+},
+"Exod.6.10a": {
+"kind": "command",
+"also": [],
+"marker": "בֹּא דַבֵּר imperatives",
+"basis": "command to speak to Pharaoh"
+},
+"Exod.6.12a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "וְאֵיךְ יִשְׁמָעֵנִי",
+"basis": "Moses' objection"
+},
+"Exod.6.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְצַוֵּם",
+"basis": "charge to Moses and Aaron"
+},
+"Exod.6.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical list",
+"basis": "Reuben, Simeon, Levi"
+},
+"Exod.6.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Amram and Jochebed"
+},
+"Exod.6.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "genealogical list",
+"basis": "Levite heads"
+},
+"Exod.6.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "הוּא אַהֲרֹן וּמֹשֶׁה",
+"basis": "identification of Aaron and Moses"
+},
+"Exod.6.28a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אֲנִי יְהוָה; דַּבֵּר imperative",
+"basis": "command to speak all to Pharaoh"
+},
+"Exod.6.30a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "הֵן … וְאֵיךְ יִשְׁמַע",
+"basis": "Moses repeats his objection"
+},
+"Exod.7.1a": {
+"kind": "grant",
+"also": [
+"command"
+],
+"marker": "רְאֵה נְתַתִּיךָ אֱלֹהִים לְפַרְעֹה",
+"basis": "Moses appointed as God to Pharaoh, Aaron as prophet"
+},
+"Exod.7.3a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "אַקְשֶׁה; וְהִרְבֵּיתִי; וְיָדְעוּ",
+"basis": "hardening, signs and exodus announced"
+},
+"Exod.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "compliance; ages",
+"basis": "Moses and Aaron obey"
+},
+"Exod.7.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְאָמַרְתָּ … קַח … וְהַשְׁלֵךְ",
+"basis": "instruction for the staff sign"
+},
+"Exod.7.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "staff becomes serpent; magicians imitate"
+},
+"Exod.7.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֶּחֱזַק לֵב",
+"basis": "hardening notice"
+},
+"Exod.7.14a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "לֵךְ … וְאָמַרְתָּ; כָּבֵד לֵב פַּרְעֹה",
+"basis": "Pharaoh's heavy heart; message at the Nile"
+},
+"Exod.7.17a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הִנֵּה אָנֹכִי מַכֶּה participle",
+"basis": "threat of the Nile turned to blood"
+},
+"Exod.7.19a": {
+"kind": "command",
+"also": [],
+"marker": "קַח … וּנְטֵה imperatives",
+"basis": "instruction to stretch the staff over the waters"
+},
+"Exod.7.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "waters turned to blood"
+},
+"Exod.7.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; hardening",
+"basis": "magicians imitate; Pharaoh unmoved"
+},
+"Exod.7.26a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "וְאִם־מָאֵן … הִנֵּה אָנֹכִי נֹגֵף",
+"basis": "conditional threat of frogs"
+},
+"Exod.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "frogs come up"
+},
+"Exod.8.4a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "הַעְתִּירוּ imperative; וַאֲשַׁלְּחָה",
+"basis": "Pharaoh asks for prayer and promises release"
+},
+"Exod.8.5a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "כִּדְבָרְךָ; לְמַעַן תֵּדַע כִּי־אֵין כַּיהוָה",
+"basis": "Moses commits to the time so Pharaoh may know YHWH's uniqueness"
+},
+"Exod.8.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; hardening",
+"basis": "frogs die; Pharaoh hardens"
+},
+"Exod.8.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הָיָה כִנִּים",
+"basis": "gnats"
+},
+"Exod.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless אֶצְבַּע אֱלֹהִים הִוא",
+"basis": "magicians acknowledge the finger of God"
+},
+"Exod.8.16a": {
+"kind": "warning",
+"also": [],
+"marker": "כִּי אִם־אֵינְךָ … הִנְנִי מַשְׁלִיחַ",
+"basis": "conditional threat of swarms"
+},
+"Exod.8.18a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "וְהִפְלֵיתִי weqatal",
+"basis": "Goshen to be set apart"
+},
+"Exod.8.18b": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וְשַׂמְתִּי פְדֻת; לְמַעַן תֵּדַע",
+"basis": "distinction between peoples so Pharaoh may know YHWH"
+},
+"Exod.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "swarms ruin the land"
+},
+"Exod.8.21a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "לֹא נָכוֹן; הֵן נִזְבַּח … וְלֹא יִסְקְלֻנוּ",
+"basis": "Moses refuses sacrifice within the land"
+},
+"Exod.8.24a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אָנֹכִי אֲשַׁלַּח; הַעְתִּירוּ",
+"basis": "Pharaoh's limited permission and request for prayer"
+},
+"Exod.8.25a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "וְהַעְתַּרְתִּי weqatal; אַל־יֹסֵף",
+"basis": "Moses will entreat; warns Pharaoh not to deceive"
+},
+"Exod.8.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; hardening",
+"basis": "swarms removed; Pharaoh hardens"
+},
+"Exod.9.1a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הִנֵּה יַד־יְהוָה הוֹיָה",
+"basis": "threat of pestilence on livestock"
+},
+"Exod.9.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "livestock die"
+},
+"Exod.9.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "boils"
+},
+"Exod.9.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְחַזֵּק יְהוָה",
+"basis": "YHWH hardens Pharaoh"
+},
+"Exod.9.13a": {
+"kind": "warning",
+"also": [],
+"marker": "אֲנִי שֹׁלֵחַ participle; בַּעֲבוּר תֵּדַע",
+"basis": "threat of all the plagues so Pharaoh may know YHWH's uniqueness"
+},
+"Exod.9.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "counterfactual qatal שָׁלַחְתִּי … וַתִּכָּחֵד",
+"basis": "God could already have destroyed Pharaoh"
+},
+"Exod.9.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "בַּעֲבוּר הַרְאֹתְךָ purpose clause",
+"basis": "purpose: to show God's power"
+},
+"Exod.9.16b": {
+"kind": "assertion",
+"also": [],
+"marker": "לְמַעַן סַפֵּר שְׁמִי purpose clause",
+"basis": "purpose: that God's name be declared"
+},
+"Exod.9.17a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "הִנְנִי מַמְטִיר participle; עוֹדְךָ מִסְתּוֹלֵל",
+"basis": "charge of arrogance and threat of hail"
+},
+"Exod.9.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle הַיָּרֵא; qatal",
+"basis": "response of Pharaoh's servants"
+},
+"Exod.9.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "the hail"
+},
+"Exod.9.27a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "יְהוָה הַצַּדִּיק וַאֲנִי וְעַמִּי הָרְשָׁעִים",
+"basis": "Pharaoh's confession and plea"
+},
+"Exod.9.29a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "אֶפְרֹשׂ; יֶחְדָּלוּן; יָדַעְתִּי כִּי טֶרֶם תִּירְאוּן",
+"basis": "Moses will pray; storm will cease; Pharaoh still does not fear"
+},
+"Exod.9.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי explanatory clauses",
+"basis": "crops struck and spared"
+},
+"Exod.9.33a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; וַיֹּסֶף לַחֲטֹא",
+"basis": "storm ends; Pharaoh sins again"
+},
+"Exod.10.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "כִּי־אֲנִי הִכְבַּדְתִּי … לְמַעַן; בֹּא",
+"basis": "YHWH states he has hardened Pharaoh's heart to set his signs"
+},
+"Exod.10.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "וּלְמַעַן תְּסַפֵּר purpose clause",
+"basis": "purpose: that the deeds be recounted and YHWH known"
+},
+"Exod.10.3a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "עַד־מָתַי; הִנְנִי מֵבִיא",
+"basis": "reproach and threat of locusts"
+},
+"Exod.10.7a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "שַׁלַּח imperative; עַד־מָתַי; הֲטֶרֶם",
+"basis": "servants urge Pharaoh to release the men"
+},
+"Exod.10.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol נֵלֵךְ; כִּי חַג־יְהוָה לָנוּ",
+"basis": "Moses states that all will go"
+},
+"Exod.10.10a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "רְאוּ כִּי רָעָה נֶגֶד פְּנֵיכֶם",
+"basis": "Pharaoh's retort, threat and limited permission"
+},
+"Exod.10.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "locusts"
+},
+"Exod.10.16a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "חָטָאתִי; שָׂא נָא",
+"basis": "Pharaoh's confession and plea"
+},
+"Exod.10.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; hardening",
+"basis": "locusts removed; Pharaoh hardened"
+},
+"Exod.10.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "darkness"
+},
+"Exod.10.24a": {
+"kind": "grant",
+"also": [
+"command"
+],
+"marker": "לְכוּ עִבְדוּ; רַק … יֻצָּג",
+"basis": "Pharaoh's permission with restriction"
+},
+"Exod.10.25a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "גַּם־אַתָּה תִּתֵּן; לֹא תִשָּׁאֵר פַּרְסָה",
+"basis": "Moses insists all livestock go"
+},
+"Exod.10.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְחַזֵּק יְהוָה",
+"basis": "hardening notice"
+},
+"Exod.10.28a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "הִשָּׁמֶר לְךָ … תָּמוּת; לֵךְ מֵעָלָי",
+"basis": "Pharaoh's death threat and Moses' reply"
+},
+"Exod.11.1a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "עוֹד נֶגַע אֶחָד אָבִיא; יְשַׁלַּח",
+"basis": "one more plague and the release foretold"
+},
+"Exod.11.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; verbless גָּדוֹל מְאֹד",
+"basis": "favour and Moses' standing"
+},
+"Exod.11.4a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "כֹּה אָמַר; אֲנִי יוֹצֵא; וּמֵת כָּל־בְּכוֹר",
+"basis": "announcement of the death of the firstborn"
+},
+"Exod.11.7a": {
+"kind": "prediction",
+"also": [],
+"marker": "לֹא יֶחֱרַץ yiqtol; לְמַעַן תֵּדְעוּן",
+"basis": "Israel untouched as sign of distinction"
+},
+"Exod.11.8a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "weqatal וְיָרְדוּ; אֵצֵא",
+"basis": "Pharaoh's servants will beg Israel to leave"
+},
+"Exod.11.9a": {
+"kind": "prediction",
+"also": [],
+"marker": "לֹא־יִשְׁמַע yiqtol",
+"basis": "Pharaoh will not listen"
+},
+"Exod.11.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "summary qatal; hardening",
+"basis": "summary of the wonders"
+},
+"Exod.12.1a": {
+"kind": "command",
+"also": [],
+"marker": "verbless decree הַחֹדֶשׁ הַזֶּה לָכֶם",
+"basis": "calendar decree"
+},
+"Exod.12.3a": {
+"kind": "command",
+"also": [],
+"marker": "weqatal/jussive וְיִקְחוּ",
+"basis": "selection of the lamb"
+},
+"Exod.12.7a": {
+"kind": "command",
+"also": [],
+"marker": "weqatal וְלָקְחוּ … וְנָתְנוּ",
+"basis": "blood on doorposts"
+},
+"Exod.12.8a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "weqatal וְאָכְלוּ; אַל־תֹּאכְלוּ",
+"basis": "manner of eating"
+},
+"Exod.12.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְכָכָה תֹּאכְלוּ; פֶּסַח הוּא",
+"basis": "eating in haste; named passover"
+},
+"Exod.12.12a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וְעָבַרְתִּי … וְהִכֵּיתִי … וּפָסַחְתִּי",
+"basis": "YHWH will strike Egypt, judge its gods and pass over Israel"
+},
+"Exod.12.14a": {
+"kind": "command",
+"also": [],
+"marker": "וְחַגֹּתֶם; חֻקַּת עוֹלָם",
+"basis": "memorial feast ordained"
+},
+"Exod.12.15a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "תֹּאכֵלוּ; תַּשְׁבִּיתוּ; וְנִכְרְתָה",
+"basis": "unleavened bread and sanction"
+},
+"Exod.12.17a": {
+"kind": "command",
+"also": [],
+"marker": "וּשְׁמַרְתֶּם weqatal",
+"basis": "keep the unleavened bread"
+},
+"Exod.12.18a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא יִמָּצֵא; וְנִכְרְתָה",
+"basis": "no leaven, with sanction"
+},
+"Exod.12.21a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "מִשְׁכוּ וּקְחוּ imperatives; וְעָבַר יְהוָה",
+"basis": "Moses' passover instructions"
+},
+"Exod.12.24a": {
+"kind": "command",
+"also": [],
+"marker": "וּשְׁמַרְתֶּם; וַאֲמַרְתֶּם",
+"basis": "perpetual observance and catechesis"
+},
+"Exod.12.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "compliance formula",
+"basis": "Israel obeys"
+},
+"Exod.12.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "death of the firstborn"
+},
+"Exod.12.31a": {
+"kind": "command",
+"also": [],
+"marker": "קוּמוּ צְּאוּ imperatives",
+"basis": "Pharaoh orders them out"
+},
+"Exod.12.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Egyptians urge departure; plunder"
+},
+"Exod.12.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; census",
+"basis": "journey to Succoth"
+},
+"Exod.12.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי explanatory clauses",
+"basis": "unleavened cakes explained"
+},
+"Exod.12.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless chronological notice",
+"basis": "430 years"
+},
+"Exod.12.42a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לֵיל שִׁמֻּרִים הוּא; לְדֹרֹתָם",
+"basis": "night of watching declared and to be observed"
+},
+"Exod.12.43a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "זֹאת חֻקַּת הַפָּסַח; לֹא־יֹאכַל",
+"basis": "passover statute: who may eat"
+},
+"Exod.12.46a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תוֹצִיא; לֹא תִשְׁבְּרוּ",
+"basis": "one house; no bone broken"
+},
+"Exod.12.48a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְכִי־יָגוּר casuistic; הִמּוֹל",
+"basis": "law for the sojourner"
+},
+"Exod.12.50a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "YHWH brings Israel out"
+},
+"Exod.13.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קַדֶּשׁ imperative; לִי הוּא",
+"basis": "consecration of the firstborn"
+},
+"Exod.13.3a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "זָכוֹר inf. abs.; וְלֹא יֵאָכֵל",
+"basis": "remember the day; no leaven"
+},
+"Exod.13.5a": {
+"kind": "command",
+"also": [],
+"marker": "weqatal וְעָבַדְתָּ",
+"basis": "observance in the land"
+},
+"Exod.13.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִגַּדְתָּ weqatal",
+"basis": "tell your son"
+},
+"Exod.13.9a": {
+"kind": "command",
+"also": [],
+"marker": "וְהָיָה לְךָ לְאוֹת; וְשָׁמַרְתָּ",
+"basis": "sign on the hand; keep the statute"
+},
+"Exod.13.11a": {
+"kind": "command",
+"also": [],
+"marker": "וְהַעֲבַרְתָּ; תִּפְדֶּה",
+"basis": "firstborn law"
+},
+"Exod.13.14a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִשְׁאָלְךָ … וְאָמַרְתָּ",
+"basis": "catechesis on the firstborn"
+},
+"Exod.13.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְלֹא־נָחָם; כִּי אָמַר",
+"basis": "route of the exodus"
+},
+"Exod.13.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Joseph's bones taken"
+},
+"Exod.13.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle הֹלֵךְ",
+"basis": "pillar of cloud and fire"
+},
+"Exod.14.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וְיָשֻׁבוּ jussive; וְחִזַּקְתִּי",
+"basis": "turn back and camp; Pharaoh will pursue"
+},
+"Exod.14.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Pharaoh changes his mind"
+},
+"Exod.14.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְחַזֵּק יְהֹוָה",
+"basis": "pursuit"
+},
+"Exod.14.10a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "הַמִבְּלִי אֵין־קְבָרִים; וַיִּצְעֲקוּ",
+"basis": "Israel's fearful complaint"
+},
+"Exod.14.13a": {
+"kind": "prediction",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָאוּ; יְהוָה יִלָּחֵם לָכֶם",
+"basis": "Moses' assurance of YHWH's salvation"
+},
+"Exod.14.15a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "מַה־תִּצְעַק; דַּבֵּר … וְיִסָּעוּ; הִנְנִי מְחַזֵּק",
+"basis": "order to move and split the sea; Egypt will follow"
+},
+"Exod.14.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "messenger and cloud move behind"
+},
+"Exod.14.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "sea divided"
+},
+"Exod.14.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Egyptian panic"
+},
+"Exod.14.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "sea returns"
+},
+"Exod.14.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיּוֹשַׁע; וַיַּאֲמִינוּ",
+"basis": "YHWH saves Israel; the people believe"
+},
+"Exod.15.1a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "אָשִׁירָה לַיהוָה cohortative of praise",
+"basis": "opening of the song of the sea"
+},
+"Exod.15.2a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַנְוֵהוּ … וַאֲרֹמְמֶנְהוּ",
+"basis": "praise of Yah as strength and salvation"
+},
+"Exod.15.4a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "qatal יָרָה within the hymn",
+"basis": "praise recounting Pharaoh's army sunk"
+},
+"Exod.15.6a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative יְהוָה; second-person address",
+"basis": "praise of YHWH's right hand"
+},
+"Exod.15.9a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "נָשַׁפְתָּ second-person address",
+"basis": "enemy's boast and YHWH's breath"
+},
+"Exod.15.11a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "מִי־כָמֹכָה בָּאֵלִם יְהוָה",
+"basis": "rhetorical question of incomparability"
+},
+"Exod.15.12a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "נָטִיתָ … נָחִיתָ second-person",
+"basis": "praise of redemption and guidance"
+},
+"Exod.15.14a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "qatal/yiqtol within the hymn",
+"basis": "the nations' terror"
+},
+"Exod.15.17a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "תְּבִאֵמוֹ; יְהוָה יִמְלֹךְ",
+"basis": "YHWH will plant his people and reign forever"
+},
+"Exod.15.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי בָא; qatal הָלְכוּ",
+"basis": "summary of the crossing"
+},
+"Exod.15.20a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "שִׁירוּ לַיהוָה imperative call to praise",
+"basis": "Miriam's call to sing to YHWH"
+},
+"Exod.15.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming",
+"basis": "Marah"
+},
+"Exod.15.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "water sweetened; statute set and testing"
+},
+"Exod.15.26a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אִם־שָׁמוֹעַ תִּשְׁמַע … לֹא־אָשִׂים; אֲנִי יְהוָה רֹפְאֶךָ",
+"basis": "conditional promise of protection from disease"
+},
+"Exod.15.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Elim"
+},
+"Exod.16.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "wilderness of Sin"
+},
+"Exod.16.2a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "מִי־יִתֵּן מוּתֵנוּ",
+"basis": "the congregation's complaint"
+},
+"Exod.16.4a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "הִנְנִי מַמְטִיר participle; וְלָקְטוּ",
+"basis": "bread from heaven as provision and test"
+},
+"Exod.16.6a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "וִידַעְתֶּם; וּרְאִיתֶם; לֹא־עָלֵינוּ תְלֻנֹּתֵיכֶם",
+"basis": "Israel will know and see YHWH's glory; grumbling is against YHWH"
+},
+"Exod.16.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה כְּבוֹד יְהוָה נִרְאָה",
+"basis": "glory appears in the cloud"
+},
+"Exod.16.11a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "תֹּאכְלוּ … תִּשְׂבְּעוּ; דַּבֵּר",
+"basis": "meat and bread promised so they may know YHWH"
+},
+"Exod.16.13a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; מָן הוּא",
+"basis": "quail and manna"
+},
+"Exod.16.16a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לִקְטוּ imperative; wayyiqtol",
+"basis": "omer per person; result narrated"
+},
+"Exod.16.19a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "wayyiqtol; אַל־יוֹתֵר",
+"basis": "leftovers spoil"
+},
+"Exod.16.22a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אֵפוּ … בַּשֵּׁלוּ imperatives; שַׁבָּתוֹן",
+"basis": "sabbath preparation"
+},
+"Exod.16.25a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "אִכְלֻהוּ imperative; לֹא תִמְצָאֻהוּ",
+"basis": "eat today; none on the sabbath"
+},
+"Exod.16.27a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "עַד־אָנָה מֵאַנְתֶּם; שְׁבוּ",
+"basis": "YHWH's reproach and order to stay in place"
+},
+"Exod.16.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol naming",
+"basis": "manna named and described"
+},
+"Exod.16.32a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זֶה הַדָּבָר אֲשֶׁר צִוָּה; מְלֹא הָעֹמֶר",
+"basis": "omer kept for generations"
+},
+"Exod.16.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal אָכְלוּ; gloss",
+"basis": "forty years of manna"
+},
+"Exod.17.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; תְּנוּ; מַה־תְּרִיבוּן",
+"basis": "quarrel at Rephidim"
+},
+"Exod.17.4a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְהִכִּיתָ weqatal; הִנְנִי עֹמֵד",
+"basis": "strike the rock; YHWH will stand there"
+},
+"Exod.17.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "naming; הֲיֵשׁ יְהוָה בְּקִרְבֵּנוּ",
+"basis": "Massah and Meribah"
+},
+"Exod.17.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; בְּחַר … וְצֵא",
+"basis": "Amalek attacks; Joshua sent"
+},
+"Exod.17.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "weqatal of repeated action; wayyiqtol",
+"basis": "victory while Moses' hands raised"
+},
+"Exod.17.14a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "כְּתֹב imperative; מָחֹה אֶמְחֶה",
+"basis": "record the memorial; YHWH will blot out Amalek"
+},
+"Exod.17.15a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "מִלְחָמָה לַיהוָה בַּעֲמָלֵק מִדֹּר דֹּר",
+"basis": "altar named; perpetual war with Amalek declared"
+},
+"Exod.18.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; naming with כִּי",
+"basis": "Jethro brings Zipporah and sons"
+},
+"Exod.18.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "meeting at the mountain"
+},
+"Exod.18.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Moses recounts; Jethro rejoices"
+},
+"Exod.18.10a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "בָּרוּךְ יְהוָה; עַתָּה יָדַעְתִּי כִּי־גָדוֹל יְהוָה",
+"basis": "Jethro blesses YHWH and confesses his greatness"
+},
+"Exod.18.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "sacrifice and meal before God"
+},
+"Exod.18.13a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "participle/weqatal of habitual action",
+"basis": "Moses explains his judging"
+},
+"Exod.18.17a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "לֹא־טוֹב הַדָּבָר; נָבֹל תִּבֹּל",
+"basis": "Jethro judges the practice not good"
+},
+"Exod.18.19a": {
+"kind": "command",
+"also": [],
+"marker": "יִשְׁפְּטוּ jussive; תֶחֱזֶה yiqtol of counsel",
+"basis": "Jethro's counsel to appoint judges"
+},
+"Exod.18.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Moses appoints judges"
+},
+"Exod.18.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Jethro departs"
+},
+"Exod.19.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated qatal; wayyiqtol",
+"basis": "arrival at Sinai"
+},
+"Exod.19.3a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אַתֶּם רְאִיתֶם; כֹּה תֹאמַר",
+"basis": "YHWH recalls the eagles' wings"
+},
+"Exod.19.5a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אִם־שָׁמוֹעַ … וִהְיִיתֶם; כִּי־לִי כָּל־הָאָרֶץ",
+"basis": "conditional covenant promise"
+},
+"Exod.19.7a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; נַעֲשֶׂה",
+"basis": "the people's undertaking"
+},
+"Exod.19.9a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "הִנֵּה אָנֹכִי בָּא; יַאֲמִינוּ",
+"basis": "YHWH will come in the cloud"
+},
+"Exod.19.10a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְקִדַּשְׁתָּם; מוֹת יוּמָת",
+"basis": "consecration and boundary with death penalty"
+},
+"Exod.19.14a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "הֱיוּ נְכֹנִים; אַל־תִּגְּשׁוּ",
+"basis": "Moses' instructions to the people"
+},
+"Exod.19.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "thunder and shofar"
+},
+"Exod.19.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal עָשַׁן; yiqtol of repeated action",
+"basis": "Sinai smokes; God answers Moses"
+},
+"Exod.19.20a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "רֵד הָעֵד; פֶּן־יֶהֶרְסוּ",
+"basis": "warning not to break through"
+},
+"Exod.19.23a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לֹא־יוּכַל; לֶךְ־רֵד",
+"basis": "Moses' reply and YHWH's renewed order"
+},
+"Exod.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְדַבֵּר",
+"basis": "heading of the Decalogue"
+},
+"Exod.20.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָנֹכִי יְהוָה אֱלֹהֶיךָ",
+"basis": "divine self-identification"
+},
+"Exod.20.3a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יִהְיֶה",
+"basis": "no other gods"
+},
+"Exod.20.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תַעֲשֶׂה",
+"basis": "no carved image"
+},
+"Exod.20.5a": {
+"kind": "prohibition",
+"also": [
+"warning",
+"promise"
+],
+"marker": "לֹא־תִשְׁתַּחֲוֶה; פֹּקֵד עֲוֺן; וְעֹשֶׂה חֶסֶד",
+"basis": "no worship of images, with sanction and mercy"
+},
+"Exod.20.7a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תִשָּׂא; לֹא יְנַקֶּה",
+"basis": "name not lifted in vain"
+},
+"Exod.20.8a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "זָכוֹר inf. abs.; לֹא־תַעֲשֶׂה",
+"basis": "sabbath command"
+},
+"Exod.20.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי + qatal עָשָׂה; עַל־כֵּן בֵּרַךְ",
+"basis": "creation grounds the sabbath"
+},
+"Exod.20.12a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "כַּבֵּד imperative; לְמַעַן יַאֲרִכוּן",
+"basis": "honour parents, with promise of long days"
+},
+"Exod.20.13a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִּרְצָח",
+"basis": "no murder"
+},
+"Exod.20.14a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִּנְאָף",
+"basis": "no adultery"
+},
+"Exod.20.15a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִּגְנֹב",
+"basis": "no stealing"
+},
+"Exod.20.16a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תַעֲנֶה",
+"basis": "no false testimony"
+},
+"Exod.20.17a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תַחְמֹד",
+"basis": "no coveting"
+},
+"Exod.20.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "דַּבֵּר־אַתָּה imperative; וְאַל־יְדַבֵּר",
+"basis": "the people's fear and request for Moses to speak"
+},
+"Exod.20.20a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "אַל־תִּירָאוּ; לְבַעֲבוּר נַסּוֹת",
+"basis": "do not fear; God came to test"
+},
+"Exod.20.20b": {
+"kind": "assertion",
+"also": [],
+"marker": "וּבַעֲבוּר purpose clause",
+"basis": "God came that his fear be before them"
+},
+"Exod.20.20c": {
+"kind": "assertion",
+"also": [],
+"marker": "לְבִלְתִּי + yiqtol purpose",
+"basis": "the fear is so they will not sin"
+},
+"Exod.20.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; participle",
+"basis": "Moses approaches the thick darkness"
+},
+"Exod.20.22a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תַעֲשׂוּן; אַתֶּם רְאִיתֶם",
+"basis": "no gods of silver or gold"
+},
+"Exod.20.24a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תַּעֲשֶׂה yiqtol; אָבוֹא … וּבֵרַכְתִּיךָ",
+"basis": "altar of earth with promise of blessing"
+},
+"Exod.20.25a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תִבְנֶה; לֹא־תַעֲלֶה",
+"basis": "no hewn stones, no steps"
+},
+"Exod.21.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וְאֵלֶּה הַמִּשְׁפָּטִים; תָּשִׂים",
+"basis": "heading of the mishpatim"
+},
+"Exod.21.2a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי תִקְנֶה casuistic",
+"basis": "release of the Hebrew slave"
+},
+"Exod.21.5a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם־אָמֹר יֹאמַר casuistic",
+"basis": "perpetual slave by choice"
+},
+"Exod.21.7a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְכִי־יִמְכֹּר casuistic; לֹא תֵצֵא",
+"basis": "law of the sold daughter"
+},
+"Exod.21.12a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "participial law מוֹת יוּמָת; וְשַׂמְתִּי לְךָ מָקוֹם",
+"basis": "homicide law with promised place of refuge"
+},
+"Exod.21.15a": {
+"kind": "command",
+"also": [],
+"marker": "participial law מוֹת יוּמָת",
+"basis": "capital offences against parents and kidnapping"
+},
+"Exod.21.18a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יְרִיבֻן casuistic",
+"basis": "injury in a quarrel"
+},
+"Exod.21.20a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יַכֶּה casuistic",
+"basis": "death of a slave under the rod"
+},
+"Exod.21.22a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יִנָּצוּ casuistic",
+"basis": "injury to a pregnant woman without harm"
+},
+"Exod.21.23a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם … וְנָתַתָּה talion formula",
+"basis": "life for life"
+},
+"Exod.21.26a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יַכֶּה casuistic",
+"basis": "slave freed for eye or tooth"
+},
+"Exod.21.28a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יִגַּח casuistic",
+"basis": "goring ox"
+},
+"Exod.21.33a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יִפְתַּח casuistic",
+"basis": "open pit"
+},
+"Exod.21.35a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יִגֹּף casuistic",
+"basis": "ox kills ox"
+},
+"Exod.21.37a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי יִגְנֹב casuistic",
+"basis": "restitution for stolen ox or sheep"
+},
+"Exod.22.1a": {
+"kind": "command",
+"also": [],
+"marker": "אִם casuistic",
+"basis": "thief breaking in"
+},
+"Exod.22.3a": {
+"kind": "command",
+"also": [],
+"marker": "אִם casuistic",
+"basis": "double restitution"
+},
+"Exod.22.4a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי casuistic",
+"basis": "grazing and fire damage"
+},
+"Exod.22.6a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי casuistic",
+"basis": "deposit and disputed claims"
+},
+"Exod.22.9a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי casuistic; שְׁבֻעַת יְהוָה",
+"basis": "deposited animal"
+},
+"Exod.22.13a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי casuistic",
+"basis": "borrowed animal"
+},
+"Exod.22.15a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יְפַתֶּה casuistic",
+"basis": "seduction of a virgin"
+},
+"Exod.22.17a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תְחַיֶּה",
+"basis": "a sorceress not to be let live"
+},
+"Exod.22.18a": {
+"kind": "command",
+"also": [],
+"marker": "participial law מוֹת יוּמָת",
+"basis": "bestiality"
+},
+"Exod.22.19a": {
+"kind": "command",
+"also": [],
+"marker": "participial law יָחֳרָם",
+"basis": "sacrifice to other gods"
+},
+"Exod.22.20a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תוֹנֶה וְלֹא תִלְחָצֶנּוּ",
+"basis": "do not oppress the sojourner"
+},
+"Exod.22.21a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תְעַנּוּן; וְהָרַגְתִּי אֶתְכֶם",
+"basis": "do not afflict widow or orphan, with divine threat"
+},
+"Exod.22.24a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תְשִׂימוּן נֶשֶׁךְ; תְּשִׁיבֶנּוּ",
+"basis": "no interest; return the pledged cloak"
+},
+"Exod.22.27a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תְקַלֵּל; לֹא תָאֹר",
+"basis": "do not revile God or curse a chief"
+},
+"Exod.22.28a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא תְאַחֵר; תִּתֶּן־לִּי",
+"basis": "offerings and firstborn to be given"
+},
+"Exod.22.30a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תֹאכֵלוּ; וְאַנְשֵׁי־קֹדֶשׁ תִּהְיוּן",
+"basis": "holiness and torn flesh"
+},
+"Exod.23.1a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִשָּׂא; לֹא־תִהְיֶה",
+"basis": "false report and partiality"
+},
+"Exod.23.4a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי casuistic; הָשֵׁב תְּשִׁיבֶנּוּ",
+"basis": "help the enemy's animal"
+},
+"Exod.23.6a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תַטֶּה; אַל־תַּהֲרֹג; כִּי לֹא־אַצְדִּיק",
+"basis": "justice for the poor; no bribes"
+},
+"Exod.23.9a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִלְחָץ",
+"basis": "do not oppress the sojourner"
+},
+"Exod.23.10a": {
+"kind": "command",
+"also": [],
+"marker": "תִּזְרַע; תִּשְׁמְטֶנָּה",
+"basis": "sabbatical year"
+},
+"Exod.23.12a": {
+"kind": "command",
+"also": [],
+"marker": "תַּעֲשֶׂה; תִּשְׁבֹּת",
+"basis": "weekly rest"
+},
+"Exod.23.13a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "תִּשָּׁמֵרוּ; לֹא תַזְכִּירוּ",
+"basis": "names of other gods not invoked"
+},
+"Exod.23.14a": {
+"kind": "command",
+"also": [],
+"marker": "תָּחֹג; תִּשְׁמֹר",
+"basis": "three annual feasts"
+},
+"Exod.23.18a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תִזְבַּח; לֹא־תְבַשֵּׁל; תָּבִיא",
+"basis": "sacrificial prohibitions and firstfruits"
+},
+"Exod.23.20a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ; אַל־תַּמֵּר",
+"basis": "messenger sent to guard; do not rebel"
+},
+"Exod.23.22a": {
+"kind": "promise",
+"also": [],
+"marker": "כִּי אִם־שָׁמֹעַ … וְאָיַבְתִּי … וְהִכְחַדְתִּיו",
+"basis": "conditional promise of victory"
+},
+"Exod.23.24a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא־תִשְׁתַּחֲוֶה; שַׁבֵּר תְּשַׁבֵּר; וַהֲסִרֹתִי",
+"basis": "no worship of their gods; destroy them; blessing promised"
+},
+"Exod.23.27a": {
+"kind": "promise",
+"also": [],
+"marker": "אֲשַׁלַּח; אֲגָרְשֶׁנּוּ",
+"basis": "terror and gradual expulsion"
+},
+"Exod.23.31a": {
+"kind": "promise",
+"also": [],
+"marker": "וְשַׁתִּי; כִּי אֶתֵּן בְּיֶדְכֶם",
+"basis": "borders of the land"
+},
+"Exod.23.32a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא־תִכְרֹת; פֶּן־יַחֲטִיאוּ",
+"basis": "no covenant with the peoples"
+},
+"Exod.24.1a": {
+"kind": "command",
+"also": [],
+"marker": "עֲלֵה imperative",
+"basis": "command to ascend with the elders"
+},
+"Exod.24.3a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; נַעֲשֶׂה",
+"basis": "the people pledge to obey"
+},
+"Exod.24.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "writing, altar and offerings"
+},
+"Exod.24.7a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; נַעֲשֶׂה וְנִשְׁמָע; הִנֵּה דַם־הַבְּרִית",
+"basis": "covenant ceremony"
+},
+"Exod.24.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּרְאוּ",
+"basis": "the elders see the God of Israel"
+},
+"Exod.24.12a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "עֲלֵה imperative; וְאֶתְּנָה",
+"basis": "come up; YHWH will give the tablets"
+},
+"Exod.24.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; שְׁבוּ־לָנוּ",
+"basis": "Moses ascends with Joshua"
+},
+"Exod.24.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "cloud and glory on Sinai"
+},
+"Exod.24.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "forty days on the mountain"
+},
+"Exod.25.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְיִקְחוּ jussive",
+"basis": "contribution"
+},
+"Exod.25.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְעָשׂוּ weqatal; וְשָׁכַנְתִּי",
+"basis": "sanctuary so that YHWH may dwell among them"
+},
+"Exod.25.10a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשׂוּ weqatal",
+"basis": "the ark"
+},
+"Exod.25.17a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ weqatal",
+"basis": "the kapporet and cherubim"
+},
+"Exod.25.21a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וְנוֹעַדְתִּי … וְדִבַּרְתִּי",
+"basis": "YHWH will meet Moses above the kapporet"
+},
+"Exod.25.23a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the table"
+},
+"Exod.25.31a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the lampstand"
+},
+"Exod.25.40a": {
+"kind": "command",
+"also": [],
+"marker": "וּרְאֵה וַעֲשֵׂה",
+"basis": "make according to the pattern"
+},
+"Exod.26.1a": {
+"kind": "command",
+"also": [],
+"marker": "תַּעֲשֶׂה",
+"basis": "tabernacle curtains"
+},
+"Exod.26.7a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "goat-hair curtains"
+},
+"Exod.26.15a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "frames"
+},
+"Exod.26.26a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ; וַהֲקֵמֹתָ",
+"basis": "bars; erect the tabernacle"
+},
+"Exod.26.31a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the veil"
+},
+"Exod.26.36a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the entrance screen"
+},
+"Exod.27.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the altar"
+},
+"Exod.27.9a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the court"
+},
+"Exod.27.20a": {
+"kind": "command",
+"also": [],
+"marker": "וְיִקְחוּ jussive; חֻקַּת עוֹלָם",
+"basis": "oil for the lamp"
+},
+"Exod.28.1a": {
+"kind": "command",
+"also": [],
+"marker": "הַקְרֵב imperative; תְּדַבֵּר",
+"basis": "Aaron and sons as priests; holy garments"
+},
+"Exod.28.6a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשׂוּ",
+"basis": "the ephod"
+},
+"Exod.28.15a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the breastpiece"
+},
+"Exod.28.22a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "chains and rings"
+},
+"Exod.28.29a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "weqatal וְנָשָׂא; וְנָתַתָּ",
+"basis": "Aaron bears the names; Urim and Thummim"
+},
+"Exod.28.31a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְעָשִׂיתָ; וְלֹא יָמוּת",
+"basis": "the robe with bells"
+},
+"Exod.28.36a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "the gold plate"
+},
+"Exod.28.39a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְהִלְבַּשְׁתָּ; וְלֹא־יִשְׂאוּ עָוֺן וָמֵתוּ",
+"basis": "priestly garments and consecration"
+},
+"Exod.29.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְזֶה הַדָּבָר אֲשֶׁר־תַּעֲשֶׂה; לְקַח",
+"basis": "consecration offerings"
+},
+"Exod.29.4a": {
+"kind": "command",
+"also": [],
+"marker": "וְרָחַצְתָּ … וְיָצַקְתָּ weqatal; לְחֻקַּת עוֹלָם",
+"basis": "washing, clothing and anointing of the priests"
+},
+"Exod.29.10a": {
+"kind": "command",
+"also": [],
+"marker": "weqatal וְסָמַךְ; תִּשְׂרֹף",
+"basis": "bull of the sin offering"
+},
+"Exod.29.15a": {
+"kind": "command",
+"also": [],
+"marker": "תִּקָּח; וְהִקְטַרְתָּ",
+"basis": "first ram as burnt offering"
+},
+"Exod.29.19a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָתַתָּה weqatal",
+"basis": "blood of the second ram"
+},
+"Exod.29.22a": {
+"kind": "command",
+"also": [],
+"marker": "וְהֵנַפְתָּ weqatal",
+"basis": "wave offering of the ordination ram"
+},
+"Exod.29.26a": {
+"kind": "command",
+"also": [],
+"marker": "וְלָקַחְתָּ weqatal; לְחָק־עוֹלָם",
+"basis": "priestly portions"
+},
+"Exod.29.29a": {
+"kind": "command",
+"also": [],
+"marker": "יִהְיוּ; יִלְבָּשָׁם yiqtol of prescription",
+"basis": "succession of the garments"
+},
+"Exod.29.31a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְאָכְלוּ; וְזָר לֹא־יֹאכַל",
+"basis": "eating the ordination ram"
+},
+"Exod.29.35a": {
+"kind": "command",
+"also": [],
+"marker": "תְּמַלֵּא; וְהָיָה הַמִּזְבֵּחַ קֹדֶשׁ",
+"basis": "seven-day ordination; altar most holy"
+},
+"Exod.29.38a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תַּעֲשֶׂה; אֲשֶׁר אִוָּעֵד לָכֶם",
+"basis": "daily burnt offering where YHWH will meet them"
+},
+"Exod.29.43a": {
+"kind": "promise",
+"also": [],
+"marker": "וְנֹעַדְתִּי … וְשָׁכַנְתִּי … וְהָיִיתִי weqatal",
+"basis": "YHWH will dwell among Israel and be their God"
+},
+"Exod.30.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ",
+"basis": "incense altar"
+},
+"Exod.30.7a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְהִקְטִיר; לֹא־תַעֲלוּ",
+"basis": "incense rite; no strange incense"
+},
+"Exod.30.11a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי תִשָּׂא casuistic; וְנָתְנוּ",
+"basis": "census ransom"
+},
+"Exod.30.17a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְעָשִׂיתָ; וְרָחֲצוּ; וְלֹא יָמֻתוּ",
+"basis": "bronze basin"
+},
+"Exod.30.22a": {
+"kind": "command",
+"also": [],
+"marker": "קַח־לְךָ imperative; וּמָשַׁחְתָּ",
+"basis": "anointing oil"
+},
+"Exod.30.30a": {
+"kind": "command",
+"also": [
+"prohibition",
+"warning"
+],
+"marker": "תִּמְשָׁח; לֹא יִיסָךְ; וְנִכְרַת",
+"basis": "anointing; oil restricted, with sanction"
+},
+"Exod.30.34a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "קַח־לְךָ; וְנִכְרַת",
+"basis": "incense restricted, with sanction"
+},
+"Exod.31.1a": {
+"kind": "grant",
+"also": [
+"assertion"
+],
+"marker": "רְאֵה קָרָאתִי בְשֵׁם; וָאֲמַלֵּא",
+"basis": "Bezalel called and endowed"
+},
+"Exod.31.6a": {
+"kind": "grant",
+"also": [
+"command"
+],
+"marker": "הִנֵּה נָתַתִּי; וְעָשׂוּ",
+"basis": "Oholiab appointed and skill given"
+},
+"Exod.31.12a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "תִּשְׁמֹרוּ; מוֹת יוּמָת",
+"basis": "sabbath as sign, with death penalty"
+},
+"Exod.31.15a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְשָׁמְרוּ; כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה",
+"basis": "sabbath as perpetual covenant grounded in creation"
+},
+"Exod.31.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּתֵּן",
+"basis": "tablets written by the finger of God"
+},
+"Exod.32.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קוּם עֲשֵׂה imperatives",
+"basis": "the people demand gods of Aaron"
+},
+"Exod.32.2a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "פָּרְקוּ … וְהָבִיאוּ imperatives",
+"basis": "Aaron asks for the gold"
+},
+"Exod.32.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; אֵלֶּה אֱלֹהֶיךָ",
+"basis": "calf made; people's declaration narrated"
+},
+"Exod.32.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; חַג לַיהוָה מָחָר",
+"basis": "altar and feast"
+},
+"Exod.32.7a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "כִּי שִׁחֵת עַמְּךָ; לֶךְ־רֵד",
+"basis": "YHWH condemns the people's corruption and sends Moses down"
+},
+"Exod.32.9a": {
+"kind": "verdict",
+"also": [
+"command",
+"promise"
+],
+"marker": "עַם־קְשֵׁה־עֹרֶף הוּא; הַנִּיחָה לִּי; וְאֶעֱשֶׂה",
+"basis": "people judged stiff-necked; YHWH's intent to consume them"
+},
+"Exod.32.11a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "לָמָה יְהוָה; שׁוּב … וְהִנָּחֵם; זְכֹר",
+"basis": "Moses' intercession"
+},
+"Exod.32.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּנָּחֶם",
+"basis": "YHWH relents"
+},
+"Exod.32.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal clauses מַעֲשֵׂה אֱלֹהִים הֵמָּה",
+"basis": "the tablets God's work"
+},
+"Exod.32.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless קוֹל מִלְחָמָה; קוֹל עַנּוֹת",
+"basis": "sound of singing"
+},
+"Exod.32.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "tablets broken; calf destroyed"
+},
+"Exod.32.21a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "מֶה־עָשָׂה לְךָ; אַתָּה יָדַעְתָּ",
+"basis": "Moses' question and Aaron's excuse"
+},
+"Exod.32.25a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "כִּי פָרֻעַ הוּא",
+"basis": "people unrestrained through Aaron"
+},
+"Exod.32.26a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כֹּה־אָמַר; שִׂימוּ … וְהִרְגוּ",
+"basis": "Levites ordered to kill; three thousand fall"
+},
+"Exod.32.29a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "מִלְאוּ יֶדְכֶם; וְלָתֵת עֲלֵיכֶם … בְּרָכָה",
+"basis": "Levites' ordination and blessing"
+},
+"Exod.32.30a": {
+"kind": "verdict",
+"also": [
+"resolve"
+],
+"marker": "אַתֶּם חֲטָאתֶם חֲטָאָה גְדֹלָה; אֶעֱלֶה … אוּלַי",
+"basis": "Moses names the great sin and resolves to seek atonement"
+},
+"Exod.32.31a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "אָנָּא; אִם־תִּשָּׂא … מְחֵנִי נָא",
+"basis": "Moses' confession and intercession"
+},
+"Exod.32.33a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ",
+"basis": "whoever sinned will be blotted out"
+},
+"Exod.32.34a": {
+"kind": "command",
+"also": [
+"promise",
+"warning"
+],
+"marker": "לֵךְ נְחֵה; מַלְאָכִי יֵלֵךְ; וּפָקַדְתִּי",
+"basis": "lead the people; messenger; sin will be visited"
+},
+"Exod.32.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּגֹּף",
+"basis": "YHWH strikes the people"
+},
+"Exod.33.1a": {
+"kind": "command",
+"also": [
+"promise",
+"warning"
+],
+"marker": "לֵךְ עֲלֵה; וְשָׁלַחְתִּי; לֹא אֶעֱלֶה … פֶּן־אֲכֶלְךָ",
+"basis": "go up; messenger promised; YHWH will not go among them"
+},
+"Exod.33.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיִּתְאַבָּלוּ",
+"basis": "the people mourn"
+},
+"Exod.33.5a": {
+"kind": "command",
+"also": [
+"verdict",
+"warning"
+],
+"marker": "הוֹרֵד עֶדְיְךָ; עַם־קְשֵׁה־עֹרֶף; וְכִלִּיתִיךָ",
+"basis": "order to remove ornaments, with judgement and threat"
+},
+"Exod.33.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol/weqatal of custom",
+"basis": "tent of meeting outside the camp"
+},
+"Exod.33.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol of custom",
+"basis": "pillar of cloud at the tent"
+},
+"Exod.33.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "weqatal of custom; פָּנִים אֶל־פָּנִים",
+"basis": "YHWH speaks with Moses face to face"
+},
+"Exod.33.12a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "הוֹדִעֵנִי נָא imperative of petition",
+"basis": "Moses asks to know YHWH's ways"
+},
+"Exod.33.14a": {
+"kind": "promise",
+"also": [],
+"marker": "פָּנַי יֵלֵכוּ וַהֲנִחֹתִי",
+"basis": "YHWH's presence will go"
+},
+"Exod.33.15a": {
+"kind": "prayer_praise",
+"also": [
+"question"
+],
+"marker": "אַל־תַּעֲלֵנוּ addressed to YHWH; הֲלוֹא",
+"basis": "Moses' plea for YHWH's presence"
+},
+"Exod.33.17a": {
+"kind": "promise",
+"also": [],
+"marker": "אֶעֱשֶׂה; כִּי־מָצָאתָ חֵן",
+"basis": "YHWH will do as asked"
+},
+"Exod.33.18a": {
+"kind": "promise",
+"also": [
+"prayer_praise"
+],
+"marker": "אַעֲבִיר; וְקָרָאתִי; הַרְאֵנִי נָא",
+"basis": "Moses' request and YHWH's promise of his goodness"
+},
+"Exod.33.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא תוּכַל; כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי",
+"basis": "no human may see YHWH's face and live"
+},
+"Exod.33.21a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וְשַׂמְתִּיךָ … וְרָאִיתָ; וְנִצַּבְתָּ",
+"basis": "the cleft of the rock"
+},
+"Exod.34.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "פְּסָל imperative; וְכָתַבְתִּי",
+"basis": "new tablets"
+},
+"Exod.34.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Moses ascends with the tablets"
+},
+"Exod.34.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "YHWH descends and proclaims the name"
+},
+"Exod.34.6a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "verbless epithets יְהוָה יְהוָה אֵל רַחוּם; וְנַקֵּה לֹא יְנַקֶּה",
+"basis": "YHWH's proclamation of his name and character"
+},
+"Exod.34.8a": {
+"kind": "prayer_praise",
+"also": [
+"verdict"
+],
+"marker": "יֵלֶךְ־נָא אֲדֹנָי jussive of petition; וְסָלַחְתָּ",
+"basis": "Moses worships and asks pardon"
+},
+"Exod.34.10a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנֵּה אָנֹכִי כֹּרֵת בְּרִית; אֶעֱשֶׂה נִפְלָאֹת",
+"basis": "covenant and wonders"
+},
+"Exod.34.11a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שְׁמָר־לְךָ; הִנְנִי גֹרֵשׁ",
+"basis": "keep the commandments; YHWH drives out the nations"
+},
+"Exod.34.12a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "הִשָּׁמֶר לְךָ פֶּן; תִּתֹּצוּן",
+"basis": "no covenant; destroy their altars"
+},
+"Exod.34.14a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תִשְׁתַּחֲוֶה; קַנָּא שְׁמוֹ",
+"basis": "no other god; YHWH is Jealous"
+},
+"Exod.34.15a": {
+"kind": "warning",
+"also": [
+"prohibition"
+],
+"marker": "פֶּן־תִּכְרֹת … וְזָנוּ",
+"basis": "consequences of covenant with the inhabitants"
+},
+"Exod.34.17a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תַעֲשֶׂה",
+"basis": "no molten gods"
+},
+"Exod.34.18a": {
+"kind": "command",
+"also": [],
+"marker": "תִּשְׁמֹר yiqtol of command",
+"basis": "feast of unleavened bread"
+},
+"Exod.34.19a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "כָּל־פֶּטֶר רֶחֶם לִי; תִּפְדֶּה; וְלֹא־יֵרָאוּ פָנַי רֵיקָם",
+"basis": "firstborn belong to YHWH; redemption"
+},
+"Exod.34.21a": {
+"kind": "command",
+"also": [],
+"marker": "תַּעֲבֹד … תִּשְׁבֹּת",
+"basis": "sabbath rest even at harvest"
+},
+"Exod.34.22a": {
+"kind": "command",
+"also": [],
+"marker": "תַּעֲשֶׂה; יֵרָאֶה",
+"basis": "feasts of weeks and ingathering"
+},
+"Exod.34.24a": {
+"kind": "promise",
+"also": [],
+"marker": "כִּי־אוֹרִישׁ … וְהִרְחַבְתִּי; וְלֹא־יַחְמֹד",
+"basis": "dispossession of nations and safety of the land"
+},
+"Exod.34.25a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תִשְׁחַט; לֹא־תְבַשֵּׁל; תָּבִיא",
+"basis": "sacrificial rules"
+},
+"Exod.34.27a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כְּתָב imperative; כָּרַתִּי אִתְּךָ בְּרִית",
+"basis": "write the words of the covenant"
+},
+"Exod.34.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "forty days; the ten words written"
+},
+"Exod.34.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; קָרַן עוֹר פָּנָיו",
+"basis": "Moses' shining face"
+},
+"Exod.34.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "Moses commands Israel"
+},
+"Exod.34.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol/weqatal of custom",
+"basis": "the veil"
+},
+"Exod.35.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אֵלֶּה הַדְּבָרִים אֲשֶׁר־צִוָּה",
+"basis": "heading of Moses' instructions"
+},
+"Exod.35.2a": {
+"kind": "command",
+"also": [
+"prohibition",
+"warning"
+],
+"marker": "תֵּעָשֶׂה; יוּמָת; לֹא־תְבַעֲרוּ",
+"basis": "sabbath law with death penalty and no fire"
+},
+"Exod.35.4a": {
+"kind": "command",
+"also": [],
+"marker": "קְחוּ imperative; יְבִיאֶהָ",
+"basis": "contribution for YHWH"
+},
+"Exod.35.10a": {
+"kind": "command",
+"also": [],
+"marker": "יָבֹאוּ וְיַעֲשׂוּ jussives",
+"basis": "skilled persons to make the sanctuary"
+},
+"Exod.35.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "the people bring offerings"
+},
+"Exod.35.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal טָווּ",
+"basis": "women spin; leaders bring stones"
+},
+"Exod.35.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal הֵבִיאוּ",
+"basis": "summary of freewill offerings"
+},
+"Exod.35.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "רְאוּ קָרָא יְהוָה בְּשֵׁם",
+"basis": "Moses announces Bezalel's calling"
+},
+"Exod.35.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal נָתַן; מִלֵּא",
+"basis": "Bezalel and Oholiab gifted to teach"
+},
+"Exod.36.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "weqatal וְעָשָׂה continuing the speech",
+"basis": "the craftsmen are to do all the work"
+},
+"Exod.36.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "craftsmen receive the contribution"
+},
+"Exod.36.4a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "wayyiqtol; אַל־יַעֲשׂוּ־עוֹד",
+"basis": "people restrained from giving"
+},
+"Exod.36.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "curtains made"
+},
+"Exod.36.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "goat-hair curtains made"
+},
+"Exod.36.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "boards made"
+},
+"Exod.36.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "bars made"
+},
+"Exod.36.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "veil and screen made"
+},
+"Exod.37.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "ark made"
+},
+"Exod.37.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "kapporet and cherubim made"
+},
+"Exod.37.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "table made"
+},
+"Exod.37.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "lampstand made"
+},
+"Exod.37.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "incense altar made"
+},
+"Exod.37.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "oil and incense made"
+},
+"Exod.38.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "bronze altar made"
+},
+"Exod.38.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "laver made from mirrors"
+},
+"Exod.38.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "court made"
+},
+"Exod.38.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless/qatal description",
+"basis": "gate screen and pegs"
+},
+"Exod.38.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה פְקוּדֵי heading",
+"basis": "inventory heading"
+},
+"Exod.38.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol of הָיָה; figures",
+"basis": "gold and silver accounts"
+},
+"Exod.38.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "verbless figures; wayyiqtol",
+"basis": "bronze accounts"
+},
+"Exod.39.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "qatal/wayyiqtol; compliance formula",
+"basis": "garments made"
+},
+"Exod.39.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "ephod made"
+},
+"Exod.39.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "breastpiece made"
+},
+"Exod.39.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "robe made"
+},
+"Exod.39.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "tunics and sash made"
+},
+"Exod.39.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "holy diadem inscribed"
+},
+"Exod.39.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַתֵּכֶל; compliance formula",
+"basis": "work finished as commanded"
+},
+"Exod.39.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol list",
+"basis": "components brought to Moses"
+},
+"Exod.39.42a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "compliance formula; וַיְבָרֶךְ",
+"basis": "Moses inspects and blesses them"
+},
+"Exod.40.1a": {
+"kind": "command",
+"also": [],
+"marker": "תָּקִים; וְשַׂמְתָּ",
+"basis": "erect the tabernacle"
+},
+"Exod.40.9a": {
+"kind": "command",
+"also": [],
+"marker": "וּמָשַׁחְתָּ … וְקִדַּשְׁתָּ",
+"basis": "anoint the tabernacle"
+},
+"Exod.40.12a": {
+"kind": "command",
+"also": [
+"grant"
+],
+"marker": "וְהִלְבַּשְׁתָּ; וְהָיְתָה … לִכְהֻנַּת עוֹלָם",
+"basis": "anoint the priests; perpetual priesthood conferred"
+},
+"Exod.40.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "compliance formula",
+"basis": "Moses obeys"
+},
+"Exod.40.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated qatal הוּקַם",
+"basis": "tabernacle erected"
+},
+"Exod.40.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "testimony placed in the ark"
+},
+"Exod.40.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; compliance formula",
+"basis": "table, lampstand, altar placed"
+},
+"Exod.40.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; weqatal of custom",
+"basis": "altar, laver and washing"
+},
+"Exod.40.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיְכַל",
+"basis": "work finished"
+},
+"Exod.40.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol",
+"basis": "glory fills the tabernacle"
+},
+"Exod.40.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "yiqtol of custom",
+"basis": "cloud guides the journeys"
+}
+}
+}

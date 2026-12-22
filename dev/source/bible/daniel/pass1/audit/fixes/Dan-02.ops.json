@@ -1,0 +1,392 @@
+{
+ "unit": "Dan-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Dan.7.26",
+   "finding": "The English reads 'to be destroy unto the end' and 'his dominions'.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, DAN 7:26); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.12.8",
+   "finding": "The English gives 'O my Lord' (capitalised) for אֲדֹנִי addressed to the man in linen.",
+   "reason": "The capitalisation stands in the JPS source text (matrix/src/jps.tsv, DAN 12:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "set",
+   "id": "Dan.8.1a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The return from Aramaic to Hebrew at 8.1 is a feature of the text itself, not a divergence between witnesses."
+  },
+  {
+   "op": "set",
+   "id": "Dan.8.9a",
+   "field": "claim",
+   "value": "Daniel reports that from one of the four came a horn from smallness that grew great toward the south, the east and the beauty, grew up to the host of heaven, cast some of the host and of the stars to the earth and trampled them, and magnified itself up to the prince of the host; from him the continual offering was taken away (qere הוּרַם; ketiv הרים, 'he took away') and the place of his sanctuary was cast down; a host was given over together with the continual offering through transgression, and it cast truth to the ground, acted and prospered.",
+   "reason": "The claim turned the passives (הֻשְׁלַךְ; qere הוּרַם) into actions of the horn and omitted 8.12 וְצָבָא תִּנָּתֵן."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.8.23a",
+   "ref": "Dan.2.34",
+   "reason": "Dan 2.34 (Aramaic דִּי־לָא בִידַיִן) and 8.25 (Hebrew בְּאֶפֶס יָד) share only the idea 'without hand(s)', in different languages and wording; the text draws no connection, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Dan.9.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "לֹא עַל־צִדְקֹתֵינוּ ... כִּי עַל־רַחֲמֶיךָ is a 'not X but Y' correction with no comparative wording; the ground of the plea stays recorded in purposes."
+  },
+  {
+   "op": "set",
+   "id": "Dan.10.12a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וַאֲנִי־בָאתִי בִּדְבָרֶיךָ",
+     "gloss": "and I have come because of your words",
+     "class": "causal",
+     "who": "the heavenly speaker"
+    }
+   ],
+   "reason": "לְהָבִין וּלְהִתְעַנּוֹת are complements of נָתַתָּ אֶת־לִבְּךָ ('you set your heart to understand and to humble yourself'), not a purpose clause; the item is removed."
+  },
+  {
+   "op": "set",
+   "id": "Dan.10.15a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Daniel",
+    "mediator": null
+   },
+   "reason": "Daniel's first-person vision report is typed 'prophet' in the neighbouring vision entries (Dan.10.4a, Dan.12.8a); this entry was typed 'human'."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.1a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.2a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.3a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.5a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.7a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.10a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.13a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.15a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.17a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.20a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.21a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.25a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.28a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.31a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.33a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.36a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.40a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.44a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.1a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.2a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.4a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.11a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.13a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "the messenger speaking to Daniel",
+    "mediator": null
+   },
+   "reason": "The same heavenly speaker has mediator null in the ch. 10 entries (Dan.10.12a, Dan.10.20a) and other heavenly speakers in Daniel likewise; the mediator field marks relay of divine speech, which this is not."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְלֹא כְמָשְׁלוֹ ('not according to his dominion') is a negated likeness with no comparative wording; the note's 'his rule exceeds theirs' is an inference."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "'What his fathers did not do' states novelty, not degree; the note added 'exceeds', which the text does not say."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "כָרִאשֹׁנָה וְכָאַחֲרֹנָה ('as the first and as the last') is sequence; nothing is ranked above anything."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.40a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית בְּנֵי עַמּוֹן ('the chief of the Ammonites') names a part, with no comparative wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Dan.11.40a",
+   "finding": "metaCandidate states as fact, from memory, that the campaign is unattested.",
+   "reason": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Dan.11.31a",
+   "ref": "Dan.8.11",
+   "note": "הרים הַתָּמִיד (8.11 ketiv; qere הוּרַם) and וְהֵסִירוּ הַתָּמִיד (11.31): removal of the continual offering; מִקְדָּשׁוֹ (8.11) and הַמִּקְדָּשׁ (11.31)",
+   "reason": "The note quoted the qere הוּרַם הַתָּמִיד, but the consonantal text of Dan 8.11 reads the ketiv הרים; the note now quotes the forms of both verses."
+  },
+  {
+   "op": "rmlink",
+   "id": "Dan.11.36a",
+   "ref": "Deut.10.17",
+   "reason": "Deut 10.17 (אֱלֹהֵי הָאֱלֹהִים) and Dan 11.36 (אֵל אֵלִים) share no wording; the link rested on a similar title and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Dan.11.36a",
+   "field": "claim",
+   "value": "The messenger foretells that the king will act at will, exalt and magnify himself above every god, speak astonishing things against the God of gods, and prosper until the indignation is complete, because what is decreed is done; he will not regard the gods of his fathers, the desire of women or any god, magnifying himself above all; in its place he will honour the god of fortresses, and a god his fathers did not know he will honour with gold, silver, precious stone and costly things.",
+   "reason": "The claim merged 'the god of fortresses' and 'a god his fathers did not know' (11.38) into one, which the text keeps as two clauses."
+  },
+  {
+   "op": "set",
+   "id": "Dan.12.5a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The single evaluation described the man in linen's oath (12.7) without any verdict on him; the evaluations field records explicit evaluations, of which the range has none."
+  },
+  {
+   "op": "renote",
+   "id": "Dan.10.20a",
+   "ref": "Dan.5.24",
+   "note": "Aramaic וּכְתָבָא דְנָה רְשִׁים (5.24) and Hebrew הָרָשׁוּם בִּכְתָב (10.21): inscribed writing, shared root רשׁם with כתב",
+   "reason": "The note's quoted forms stand in the two verses, but the link was identified by the lexical root רשׁם alone; the note now quotes the full forms of both verses and names the shared root."
+  }
+ ],
+ "unitemised": []
+}

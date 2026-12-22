@@ -1,0 +1,759 @@
+{
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "The letter names its three senders and its addressees and greets them with grace and peace.",
+   "boundaryWording": "1.2: Εὐχαριστοῦμεν τῷ θεῷ πάντοτε",
+   "pass1": [
+    "1Thess.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": "The prescript is a unit by itself; the thanksgiving begins at 1.2.",
+   "id": "1Thess.1.1a"
+  },
+  {
+   "range": "1.2-1.5",
+   "point": "The senders thank God continually as they remember the addressees' work of faith, labour of love and endurance of hope, knowing their election because the gospel came to them in power and the Holy Spirit.",
+   "boundaryWording": "1.6: καὶ ὑμεῖς μιμηταὶ ἡμῶν ἐγενήθητε",
+   "pass1": [
+    "1Thess.1.2a",
+    "1Thess.1.4a"
+   ],
+   "change": "join",
+   "reason": "1.4 'εἰδότες' is a participle continuing the sentence begun with 'Εὐχαριστοῦμεν' (1.2); the knowledge of election is the ground of the same thanksgiving, not a new point. Pass 1 divided one sentence and one point at 1.4.",
+   "id": "1Thess.1.2b"
+  },
+  {
+   "range": "1.6-1.10",
+   "point": "The addressees received the word in affliction with joy, became a pattern to believers, and their turning from idols to serve God and await his Son is reported everywhere.",
+   "boundaryWording": "2.1: Αὐτοὶ γὰρ οἴδατε, ἀδελφοί, τὴν εἴσοδον ἡμῶν",
+   "pass1": [
+    "1Thess.1.6a",
+    "1Thess.1.9a"
+   ],
+   "change": "join",
+   "reason": "1.9 'αὐτοὶ γὰρ περὶ ἡμῶν ἀπαγγέλλουσιν' gives the reason for 1.8 'ὥστε μὴ χρείαν ἔχειν ἡμᾶς λαλεῖν τι'; the content of the report (1.9-10) is the content of the faith that went out (1.8). Pass 1 cut the reason from what it explains.",
+   "id": "1Thess.1.6b"
+  },
+  {
+   "range": "2.1-2.8",
+   "point": "The senders' entrance was not empty: they spoke boldly after Philippi, as men approved by God and pleasing him, not from error, impurity, guile, flattery, greed or desire for glory, but gently, sharing their own lives.",
+   "boundaryWording": "2.9: Μνημονεύετε γάρ, ἀδελφοί, τὸν κόπον ἡμῶν",
+   "pass1": [
+    "1Thess.2.1a",
+    "1Thess.2.3a",
+    "1Thess.2.5a"
+   ],
+   "change": "join",
+   "reason": "2.3 'ἡ γὰρ παράκλησις ἡμῶν' and 2.5 'οὔτε γάρ ποτε' each ground the claim of 2.1-2 that the entrance was not empty; the series of denials (οὐκ ... οὐδὲ ... οὐδὲ ... οὔτε ... οὔτε ... οὔτε) runs unbroken from 2.3 to 2.6 and its positive side ends in 2.8. One point divided three ways in Pass 1. Doubt recorded: 2.9-12 continues the same defence with γάρ and could be read with 2.1-8 as one passage; it is kept apart because it turns from manner and motive of speech to labour and the fatherly exhortation with its own purpose (2.12).",
+   "id": "1Thess.2.1b"
+  },
+  {
+   "range": "2.9-2.12",
+   "point": "The senders worked night and day so as to burden no one, behaved holily and blamelessly, and exhorted each like a father so that they would walk worthily of God who calls them.",
+   "boundaryWording": "2.13: Καὶ διὰ τοῦτο καὶ ἡμεῖς εὐχαριστοῦμεν τῷ θεῷ ἀδιαλείπτως",
+   "pass1": [
+    "1Thess.2.9a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading; doubt recorded at 2.1-8 about whether 2.1-12 is one passage.",
+   "id": "1Thess.2.9a"
+  },
+  {
+   "range": "2.13-2.16",
+   "point": "The senders thank God that the addressees received the message as the word of God, which works in them, as shown by their suffering from their own countrymen like the churches in Judea from the Jews, on whom wrath has come.",
+   "boundaryWording": "2.17: Ἡμεῖς δέ, ἀδελφοί, ἀπορφανισθέντες ἀφ’ ὑμῶν",
+   "pass1": [
+    "1Thess.2.13a",
+    "1Thess.2.14a"
+   ],
+   "change": "join",
+   "reason": "2.14 'ὑμεῖς γὰρ μιμηταὶ ἐγενήθητε' gives the evidence that the word 'ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν' (2.13). Pass 1 separated the claim from its ground.",
+   "id": "1Thess.2.13b"
+  },
+  {
+   "range": "2.17-2.20",
+   "point": "Bereaved of the addressees for a short time, the senders longed and tried to see them but Satan hindered, for the addressees are their hope, joy and crown of boasting at the Lord's coming.",
+   "boundaryWording": "3.1: Διὸ μηκέτι στέγοντες",
+   "pass1": [
+    "1Thess.2.17a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.2.17a"
+  },
+  {
+   "range": "3.1-3.5",
+   "point": "Unable to bear it longer, the senders (and Paul himself) sent Timothy from Athens to strengthen the addressees so that none be shaken by the afflictions foretold to them, and to learn of their faith lest the tempter had tempted them.",
+   "boundaryWording": "3.6: Ἄρτι δὲ ἐλθόντος Τιμοθέου",
+   "pass1": [
+    "1Thess.3.1a",
+    "1Thess.3.4a"
+   ],
+   "change": "join",
+   "reason": "3.5 'διὰ τοῦτο κἀγὼ μηκέτι στέγων ἔπεμψα' takes up 3.1-2 'μηκέτι στέγοντες ... ἐπέμψαμεν'; the sending is one act told twice around the reminder of foretold affliction (3.3b-4). Pass 1 cut inside this frame.",
+   "id": "1Thess.3.1b"
+  },
+  {
+   "range": "3.6-3.10",
+   "point": "Timothy's good news of the addressees' faith and love comforts the senders in their own distress, so that they live if the addressees stand firm, and they cannot thank God enough while praying to see them and supply what their faith lacks.",
+   "boundaryWording": "3.11: Αὐτὸς δὲ ὁ θεὸς καὶ πατὴρ ἡμῶν",
+   "pass1": [
+    "1Thess.3.6a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.3.6a"
+  },
+  {
+   "range": "3.11-3.13",
+   "point": "The senders pray that God and the Lord Jesus direct their way to the addressees and make them abound in love so that their hearts are established blameless in holiness at the coming of the Lord Jesus with all his holy ones.",
+   "boundaryWording": "4.1: Λοιπὸν οὖν, ἀδελφοί, ἐρωτῶμεν ὑμᾶς",
+   "pass1": [
+    "1Thess.3.11a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.3.11a"
+  },
+  {
+   "range": "4.1-4.2",
+   "point": "The senders ask and exhort the addressees in the Lord Jesus to keep walking and pleasing God as they were taught, and to abound more, reminding them of the instructions given through the Lord Jesus.",
+   "boundaryWording": "4.3: τοῦτο γάρ ἐστιν θέλημα τοῦ θεοῦ",
+   "pass1": [
+    "1Thess.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept as Pass 1 has it. Doubt recorded: 4.3 'τοῦτο γάρ' grounds 4.2, so 4.1-8 may be one passage; but 4.1-2 also stands as the general appeal that opens the whole exhortation (4.1-5.22), and under the rule for doubt the Pass 1 boundary is left.",
+   "id": "1Thess.4.1a"
+  },
+  {
+   "range": "4.3-4.8",
+   "point": "God's will is the addressees' sanctification: to abstain from sexual immorality, each to possess his vessel in holiness and honour, not wronging a brother, because the Lord avenges, God called them in holiness, and the one who rejects this rejects God who gives his Holy Spirit.",
+   "boundaryWording": "4.9: Περὶ δὲ τῆς φιλαδελφίας",
+   "pass1": [
+    "1Thess.4.3a",
+    "1Thess.4.6a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 assigned 4.6 to both 4.3a (4.3-4.6) and 4.6a (4.6-4.8), an overlap. 4.6a 'τὸ μὴ ὑπερβαίνειν' is a further infinitive defining 'ὁ ἁγιασμὸς ὑμῶν' (4.3), and 4.6b-8 ('διότι ... γὰρ ... τοιγαροῦν') give the grounds of the whole; one point.",
+   "id": "1Thess.4.3b"
+  },
+  {
+   "range": "4.9-4.12",
+   "point": "Taught by God to love one another, the addressees are urged to abound more, to aspire to live quietly, mind their own affairs and work with their hands, so as to walk becomingly toward outsiders and need nothing.",
+   "boundaryWording": "4.13: Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν",
+   "pass1": [
+    "1Thess.4.9a",
+    "1Thess.4.10a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 assigned 4.10 to both 4.9a (4.9-4.10) and 4.10a (4.10-4.12), an overlap. The topic marker 'Περὶ δέ' (4.9) governs to 4.12; 4.10b 'παρακαλοῦμεν δὲ ... περισσεύειν μᾶλλον' takes up the love of 4.9-10a, and 4.11 'καὶ φιλοτιμεῖσθαι' continues the same infinitive chain. Doubt recorded: 4.11-12 (quiet life and work) could be read as a second point; the shared infinitive chain and the next topic marker at 4.13 decide it here.",
+   "id": "1Thess.4.9b"
+  },
+  {
+   "range": "4.13-4.18",
+   "point": "The addressees should not grieve over those who have fallen asleep as others do who have no hope, for as Jesus died and rose, God will bring them with him: the dead in Christ rise first, then the living are caught up together with them to meet the Lord, and so will always be with the Lord.",
+   "boundaryWording": "5.1: Περὶ δὲ τῶν χρόνων καὶ τῶν καιρῶν",
+   "pass1": [
+    "1Thess.4.13a",
+    "1Thess.4.15a"
+   ],
+   "change": "join",
+   "reason": "4.15 'τοῦτο γὰρ ὑμῖν λέγομεν' grounds 4.14 'ἄξει σὺν αὐτῷ'; the unit runs from 'ἵνα μὴ λυπῆσθε' (4.13) to 'ὥστε παρακαλεῖτε ἀλλήλους' (4.18). Pass 1 cut the claim from its ground.",
+   "id": "1Thess.4.13b"
+  },
+  {
+   "range": "5.1-5.11",
+   "point": "The day of the Lord comes like a thief on those who say 'peace and safety', but the addressees are sons of light and day; so they are to stay awake and sober, armed with faith, love and the hope of salvation, because God appointed them not to wrath but to obtain salvation through Christ who died for them.",
+   "boundaryWording": "5.12: Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί",
+   "pass1": [
+    "1Thess.5.1a",
+    "1Thess.5.4a",
+    "1Thess.5.9a"
+   ],
+   "change": "join",
+   "reason": "5.4 'ὑμεῖς δέ' answers 5.2-3 (the day as a thief), 5.9 'ὅτι' grounds the exhortation of 5.8, and the unit runs from the topic marker 'Περὶ δέ' (5.1) to 'διὸ παρακαλεῖτε ἀλλήλους' (5.11), as 4.13-18 ends with 'ὥστε παρακαλεῖτε ἀλλήλους'. Pass 1 divided one argument three ways.",
+   "id": "1Thess.5.1b"
+  },
+  {
+   "range": "5.12-5.13",
+   "point": "The addressees are asked to acknowledge and esteem very highly in love those who labour among them, lead them in the Lord and admonish them, and to be at peace among themselves.",
+   "boundaryWording": "5.14: παρακαλοῦμεν δὲ ὑμᾶς, ἀδελφοί",
+   "pass1": [
+    "1Thess.5.12a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.5.12a"
+  },
+  {
+   "range": "5.14-5.15",
+   "point": "All the brothers are to admonish the disorderly, encourage the fainthearted, help the weak, be patient with all, and never repay evil for evil but always pursue good toward one another and all.",
+   "boundaryWording": "5.16: πάντοτε χαίρετε",
+   "pass1": [
+    "1Thess.5.14a"
+   ],
+   "change": "split",
+   "reason": "Pass 1 5.14a (5.14-5.18) joins two points: conduct toward others (5.14-15, 'εἰς ἀλλήλους καὶ εἰς πάντας') and the triad rejoice-pray-give thanks with its own ground 'τοῦτο γὰρ θέλημα θεοῦ' (5.16-18).",
+   "id": "1Thess.5.14b"
+  },
+  {
+   "range": "5.16-5.18",
+   "point": "The addressees are to rejoice always, pray without ceasing and give thanks in everything, for this is God's will in Christ Jesus for them.",
+   "boundaryWording": "5.19: τὸ πνεῦμα μὴ σβέννυτε",
+   "pass1": [
+    "1Thess.5.14a"
+   ],
+   "change": "split",
+   "reason": "Second part of the split of 5.14a: a self-contained triad with its own stated ground (5.18).",
+   "id": "1Thess.5.16b"
+  },
+  {
+   "range": "5.19-5.22",
+   "point": "The addressees are not to quench the Spirit or despise prophecies, but to test everything, hold fast the good and abstain from every form of evil.",
+   "boundaryWording": "5.23: Αὐτὸς δὲ ὁ θεὸς τῆς εἰρήνης",
+   "pass1": [
+    "1Thess.5.19a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.5.19a"
+  },
+  {
+   "range": "5.23-5.24",
+   "point": "The senders pray that the God of peace sanctify the addressees wholly and keep them blameless at the coming of the Lord Jesus Christ, and affirm that the one who calls them is faithful and will do it.",
+   "boundaryWording": "5.25: Ἀδελφοί, προσεύχεσθε περὶ ἡμῶν",
+   "pass1": [
+    "1Thess.5.23a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.5.23a"
+  },
+  {
+   "range": "5.25-5.28",
+   "point": "The letter closes with a request for prayer, a holy-kiss greeting, an adjuration by the Lord that the letter be read to all the brothers, and the grace of the Lord Jesus Christ.",
+   "boundaryWording": "(end of the book)",
+   "pass1": [
+    "1Thess.5.25a"
+   ],
+   "change": "unchanged",
+   "reason": "Pass 1 boundary agrees with the reading.",
+   "id": "1Thess.5.25a"
+  }
+ ],
+ "sections": [
+  {
+   "id": "1Thess.S1",
+   "range": "1.1-1.1",
+   "parent": null,
+   "boundaryWording": "1.2: Εὐχαριστοῦμεν τῷ θεῷ πάντοτε",
+   "speakers": "Paul, Silvanus and Timothy to the church of the Thessalonians",
+   "passages": [
+    "1Thess.1.1a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To identify senders and addressees and greet them.",
+     "basis": "stated",
+     "evidence": "χάρις ὑμῖν καὶ εἰρήνη"
+    },
+    "towardFirstAudience": {
+     "statement": "The addressees are named as a church 'in God the Father and the Lord Jesus Christ'.",
+     "basis": "stated",
+     "evidence": "τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρὶ καὶ κυρίῳ Ἰησοῦ Χριστῷ"
+    },
+    "withinWhole": {
+     "statement": "Repeated almost word for word in 2 Thess 1.1.",
+     "basis": "stated",
+     "evidence": "Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος τῇ ἐκκλησίᾳ Θεσσαλονικέων"
+    }
+   },
+   "relations": [
+    {
+     "to": "2Thess.1.1",
+     "kind": "repetition",
+     "note": "same senders and addressees in the same order"
+    }
+   ]
+  },
+  {
+   "id": "1Thess.S2",
+   "range": "1.2-3.13",
+   "parent": null,
+   "boundaryWording": "4.1: Λοιπὸν οὖν, ἀδελφοί, ἐρωτῶμεν ὑμᾶς καὶ παρακαλοῦμεν",
+   "speakers": "the senders (first person plural; Paul singly at 2.18 and 3.5) to the addressees",
+   "passages": [
+    "1Thess.1.2b",
+    "1Thess.1.6b",
+    "1Thess.2.1b",
+    "1Thess.2.9a",
+    "1Thess.2.13b",
+    "1Thess.2.17a",
+    "1Thess.3.1b",
+    "1Thess.3.6a",
+    "1Thess.3.11a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To recall with thanksgiving how the addressees received the word and how the senders conducted themselves, and to tell of the senders' longing, Timothy's mission and their joy at his report, ending in prayer that the addressees be established blameless at the Lord's coming.",
+     "basis": "stated",
+     "evidence": "εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ἀμέμπτους"
+    },
+    "towardFirstAudience": {
+     "statement": "Recent converts under affliction and separated from their founders are assured that their founders' conduct was true, that they are not forgotten, and that their faith is the senders' joy.",
+     "basis": "inferred",
+     "evidence": "3.3 'τὸ μηδένα σαίνεσθαι ἐν ταῖς θλίψεσιν ταύταις'; 2.17 'ἀπορφανισθέντες ἀφ’ ὑμῶν πρὸς καιρὸν ὥρας'; 3.6 'εὐαγγελισαμένου ἡμῖν τὴν πίστιν'"
+    },
+    "withinWhole": {
+     "statement": "The founding visit and the movements of Timothy are also narrated in Acts 17-18; see the parallel-account relations recorded on 1Thess.2.1b and 1Thess.3.1b.",
+     "basis": "inferred",
+     "evidence": "named persons and places shared with Acts 16-18"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S3",
+   "range": "1.2-2.16",
+   "parent": "1Thess.S2",
+   "boundaryWording": "2.17: Ἡμεῖς δέ, ἀδελφοί, ἀπορφανισθέντες",
+   "speakers": "the senders to the addressees",
+   "passages": [
+    "1Thess.1.2b",
+    "1Thess.1.6b",
+    "1Thess.2.1b",
+    "1Thess.2.9a",
+    "1Thess.2.13b"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "Thanksgiving for the addressees' reception of the gospel as the word of God, with the defence of the senders' entrance set between the first thanksgiving (1.2) and its resumption (2.13).",
+     "basis": "stated",
+     "evidence": "Καὶ διὰ τοῦτο καὶ ἡμεῖς εὐχαριστοῦμεν τῷ θεῷ ἀδιαλείπτως"
+    },
+    "towardFirstAudience": {
+     "statement": "The addressees are reminded of what they themselves know (repeated 'οἴδατε') of the senders' entrance and of their own reception.",
+     "basis": "stated",
+     "evidence": "Αὐτοὶ γὰρ οἴδατε, ἀδελφοί"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "nothing at section level beyond the relations of its passages"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S4",
+   "range": "2.1-2.12",
+   "parent": "1Thess.S3",
+   "boundaryWording": "2.13: Καὶ διὰ τοῦτο",
+   "speakers": "the senders to the addressees",
+   "passages": [
+    "1Thess.2.1b",
+    "1Thess.2.9a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To set out the character of the senders' entrance: not empty, not from impure motive, approved by God, gentle as a nurse, labouring, fatherly.",
+     "basis": "stated",
+     "evidence": "τὴν εἴσοδον ἡμῶν τὴν πρὸς ὑμᾶς ὅτι οὐ κενὴ γέγονεν"
+    },
+    "towardFirstAudience": {
+     "statement": "The addressees are called to witness (2.5, 2.10) what they saw of the senders' conduct.",
+     "basis": "stated",
+     "evidence": "ὑμεῖς μάρτυρες καὶ ὁ θεός"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "none at section level"
+    }
+   },
+   "relations": [
+    {
+     "to": "1Thess.1.6b",
+     "kind": "internal",
+     "note": "'εἴσοδον' 2.1 takes up 'ὁποίαν εἴσοδον ἔσχομεν πρὸς ὑμᾶς' 1.9"
+    }
+   ]
+  },
+  {
+   "id": "1Thess.S5",
+   "range": "2.17-3.10",
+   "parent": "1Thess.S2",
+   "boundaryWording": "3.11: Αὐτὸς δὲ ὁ θεὸς",
+   "speakers": "the senders to the addressees; Paul singly at 2.18 and 3.5",
+   "passages": [
+    "1Thess.2.17a",
+    "1Thess.3.1b",
+    "1Thess.3.6a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To tell of the separation, the hindered wish to return, the sending of Timothy and the comfort of his report.",
+     "basis": "stated",
+     "evidence": "διὰ τοῦτο παρεκλήθημεν, ἀδελφοί, ἐφ’ ὑμῖν"
+    },
+    "towardFirstAudience": {
+     "statement": "The addressees learn why the senders have not returned and how their own steadfastness gives the senders life.",
+     "basis": "stated",
+     "evidence": "ὅτι νῦν ζῶμεν ἐὰν ὑμεῖς στήκετε ἐν κυρίῳ"
+    },
+    "withinWhole": {
+     "statement": "Parallel to the movements narrated in Acts 17.14-16 and 18.5, with differences recorded on 1Thess.3.1b.",
+     "basis": "inferred",
+     "evidence": "shared names: Τιμόθεος, Ἀθῆναι"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S6",
+   "range": "4.1-5.22",
+   "parent": null,
+   "boundaryWording": "5.23: Αὐτὸς δὲ ὁ θεὸς τῆς εἰρήνης",
+   "speakers": "the senders to the addressees",
+   "passages": [
+    "1Thess.4.1a",
+    "1Thess.4.3b",
+    "1Thess.4.9b",
+    "1Thess.4.13b",
+    "1Thess.5.1b",
+    "1Thess.5.12a",
+    "1Thess.5.14b",
+    "1Thess.5.16b",
+    "1Thess.5.19a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To exhort the addressees to walk and please God more and more: in holiness, love and quiet work; in hope concerning the dead and the day of the Lord; and in their common life.",
+     "basis": "stated",
+     "evidence": "τὸ πῶς δεῖ ὑμᾶς περιπατεῖν καὶ ἀρέσκειν θεῷ"
+    },
+    "towardFirstAudience": {
+     "statement": "The exhortation mostly reminds the addressees of what they already received and do ('καθὼς καὶ περιπατεῖτε', 4.1; 'καθὼς καὶ ποιεῖτε', 5.11), and supplies teaching on the dead which they lacked (4.13).",
+     "basis": "stated",
+     "evidence": "Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "relations are recorded at passage level"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S7",
+   "range": "4.1-4.12",
+   "parent": "1Thess.S6",
+   "boundaryWording": "4.13: Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν",
+   "speakers": "the senders to the addressees",
+   "passages": [
+    "1Thess.4.1a",
+    "1Thess.4.3b",
+    "1Thess.4.9b"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "Conduct that pleases God: holiness in sexual conduct, love of the brothers, quiet work.",
+     "basis": "stated",
+     "evidence": "περιπατεῖν καὶ ἀρέσκειν θεῷ"
+    },
+    "towardFirstAudience": {
+     "statement": "Former idolaters are told to live unlike 'the nations who do not know God' and becomingly toward outsiders.",
+     "basis": "stated",
+     "evidence": "ἵνα περιπατῆτε εὐσχημόνως πρὸς τοὺς ἔξω"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "none at section level"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S8",
+   "range": "4.13-5.11",
+   "parent": "1Thess.S6",
+   "boundaryWording": "5.12: Ἐρωτῶμεν δὲ ὑμᾶς",
+   "speakers": "the senders to the addressees; 4.15-17 presented as said 'ἐν λόγῳ κυρίου'",
+   "passages": [
+    "1Thess.4.13b",
+    "1Thess.5.1b"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To comfort the addressees concerning the dead and the day of the Lord; each of its two passages ends with a command to encourage one another.",
+     "basis": "stated",
+     "evidence": "ὥστε παρακαλεῖτε ἀλλήλους / διὸ παρακαλεῖτε ἀλλήλους"
+    },
+    "towardFirstAudience": {
+     "statement": "The addressees lacked knowledge concerning those who had died and were grieving.",
+     "basis": "stated",
+     "evidence": "ἵνα μὴ λυπῆσθε"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "relations recorded at passage level"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S9",
+   "range": "5.12-5.22",
+   "parent": "1Thess.S6",
+   "boundaryWording": "5.23: Αὐτὸς δὲ ὁ θεὸς τῆς εἰρήνης",
+   "speakers": "the senders to the addressees",
+   "passages": [
+    "1Thess.5.12a",
+    "1Thess.5.14b",
+    "1Thess.5.16b",
+    "1Thess.5.19a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "Short commands for the common life of the church: toward leaders, toward one another and all, toward God, toward the Spirit and prophecy.",
+     "basis": "stated",
+     "evidence": "Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "the text does not disclose a particular occasion for these commands"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "none at section level"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1Thess.S10",
+   "range": "5.23-5.28",
+   "parent": null,
+   "boundaryWording": "(end of the book)",
+   "speakers": "the senders to the addressees; Paul singly at 5.27",
+   "passages": [
+    "1Thess.5.23a",
+    "1Thess.5.25a"
+   ],
+   "intent": {
+    "withinPassage": {
+     "statement": "To close the letter with a prayer-wish, requests, greeting, adjuration and grace.",
+     "basis": "stated",
+     "evidence": "ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μεθ’ ὑμῶν"
+    },
+    "towardFirstAudience": {
+     "statement": "The letter is to be read to all the brothers.",
+     "basis": "stated",
+     "evidence": "ἀναγνωσθῆναι τὴν ἐπιστολὴν πᾶσιν τοῖς ἀδελφοῖς"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "none at section level"
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "refrain",
+   "passages": [
+    "1Thess.2.17a",
+    "1Thess.3.11a",
+    "1Thess.4.13b",
+    "1Thess.5.23a"
+   ],
+   "points": [
+    {
+     "ref": "2.19",
+     "wording": "ἐν τῇ αὐτοῦ παρουσίᾳ"
+    },
+    {
+     "ref": "3.13",
+     "wording": "ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ"
+    },
+    {
+     "ref": "4.15",
+     "wording": "εἰς τὴν παρουσίαν τοῦ κυρίου"
+    },
+    {
+     "ref": "5.23",
+     "wording": "ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ"
+    }
+   ],
+   "status": "finding",
+   "note": "The word παρουσία, always of the Lord Jesus, recurs four times. The further observation that 1.10 ('ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν') belongs with these, so that each major unit of 1.2-3.13 closes on the Lord's coming, is held as an observation."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "1Thess.1.6b",
+    "1Thess.2.17a",
+    "1Thess.3.11a"
+   ],
+   "points": [
+    {
+     "ref": "1.10",
+     "wording": "ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν"
+    },
+    {
+     "ref": "2.19",
+     "wording": "ἔμπροσθεν τοῦ κυρίου ἡμῶν Ἰησοῦ ἐν τῇ αὐτοῦ παρουσίᾳ"
+    },
+    {
+     "ref": "3.13",
+     "wording": "ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ"
+    }
+   ],
+   "status": "observation",
+   "note": "Units 1.2-10, 2.17-20 and 3.11-13 each end looking to the Lord's coming; 1.10 lacks the word παρουσία, so the correspondence is by subject rather than wording."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "1Thess.3.11a",
+    "1Thess.5.23a"
+   ],
+   "points": [
+    {
+     "ref": "3.11",
+     "wording": "Αὐτὸς δὲ ὁ θεὸς"
+    },
+    {
+     "ref": "5.23",
+     "wording": "Αὐτὸς δὲ ὁ θεὸς"
+    },
+    {
+     "ref": "3.13",
+     "wording": "ἀμέμπτους ἐν ἁγιωσύνῃ"
+    },
+    {
+     "ref": "5.23",
+     "wording": "ἁγιάσαι ὑμᾶς ὁλοτελεῖς ... ἀμέμπτως"
+    },
+    {
+     "ref": "3.13",
+     "wording": "ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν"
+    },
+    {
+     "ref": "5.23",
+     "wording": "ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν"
+    }
+   ],
+   "status": "finding",
+   "note": "Two prayer-wishes in the optative, each opening 'Αὐτὸς δὲ ὁ θεὸς', each asking for blamelessness in holiness at the Lord's coming; the first closes 1.2-3.13, the second follows the exhortation 4.1-5.22."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "1Thess.1.2b",
+    "1Thess.5.1b"
+   ],
+   "points": [
+    {
+     "ref": "1.3",
+     "wording": "τοῦ ἔργου τῆς πίστεως καὶ τοῦ κόπου τῆς ἀγάπης καὶ τῆς ὑπομονῆς τῆς ἐλπίδος"
+    },
+    {
+     "ref": "5.8",
+     "wording": "θώρακα πίστεως καὶ ἀγάπης καὶ περικεφαλαίαν ἐλπίδα σωτηρίας"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated triad faith, love, hope, in the same order, at the first thanksgiving and in the exhortation on the day of the Lord."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1Thess.3.1b"
+   ],
+   "points": [
+    {
+     "ref": "3.1",
+     "wording": "Διὸ μηκέτι στέγοντες"
+    },
+    {
+     "ref": "3.5",
+     "wording": "κἀγὼ μηκέτι στέγων ἔπεμψα"
+    }
+   ],
+   "status": "finding",
+   "note": "The sending of Timothy is told at the start and end of 3.1-5 with the same verb and negation, first plural then singular."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "1Thess.4.13b",
+    "1Thess.5.1b"
+   ],
+   "points": [
+    {
+     "ref": "4.18",
+     "wording": "ὥστε παρακαλεῖτε ἀλλήλους"
+    },
+    {
+     "ref": "5.11",
+     "wording": "διὸ παρακαλεῖτε ἀλλήλους"
+    }
+   ],
+   "status": "finding",
+   "note": "The two passages on the Lord's coming end with the same command."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "1Thess.1.2b",
+    "1Thess.2.13b",
+    "1Thess.3.6a"
+   ],
+   "points": [
+    {
+     "ref": "1.2",
+     "wording": "Εὐχαριστοῦμεν τῷ θεῷ πάντοτε"
+    },
+    {
+     "ref": "2.13",
+     "wording": "εὐχαριστοῦμεν τῷ θεῷ ἀδιαλείπτως"
+    },
+    {
+     "ref": "3.9",
+     "wording": "τίνα γὰρ εὐχαριστίαν δυνάμεθα τῷ θεῷ ἀνταποδοῦναι"
+    }
+   ],
+   "status": "finding",
+   "note": "Thanksgiving to God recurs three times in 1.2-3.10; with 'ἀδιαλείπτως' at 1.2 and 2.13."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "1Thess.4.9b",
+    "1Thess.5.1b"
+   ],
+   "points": [
+    {
+     "ref": "4.9",
+     "wording": "Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν"
+    },
+    {
+     "ref": "5.1",
+     "wording": "Περὶ δὲ τῶν χρόνων καὶ τῶν καιρῶν ... οὐ χρείαν ἔχετε ὑμῖν γράφεσθαι"
+    }
+   ],
+   "status": "finding",
+   "note": "Two topics introduced with 'Περὶ δέ' and the same disclaimer of need to write."
+  }
+ ]
+}

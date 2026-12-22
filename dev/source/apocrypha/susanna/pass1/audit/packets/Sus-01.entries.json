@@ -1,0 +1,1048 @@
+[
+{
+"id": "Sus.1.1a",
+"ref": "Sus.1.1",
+"end": "Sus.1.3",
+"heb": "καὶ ἔλαβεν γυναῖκα ᾖ ὄνομα Σουσάννα, θυγάτηρ Χελκείου, καλὴ σφόδρα καὶ φοβουμένη τὸν κύριον.…οἱ γονεῖς αὐτῆς δίκαιοι, καὶ ἐδίδαξαν τὴν θυγατέρα αὐτῶν κατὰ τὸν νόμον Μωυσῆ.",
+"gloss": "and he took a wife whose name was Susanna, daughter of Chelkias, very beautiful and fearing the Lord … her parents righteous, and they taught their daughter according to the law of Moses",
+"claim": "The narrator states that Joakim lived in Babylon and married Susanna daughter of Chelkias, very beautiful and fearing the Lord, whose righteous parents had taught her according to the law of Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Susanna",
+"ref": "Sus.1.2",
+"note": "very beautiful and fearing the Lord"
+},
+{
+"evaluator": "narrator",
+"of": "Susanna's parents",
+"ref": "Sus.1.3",
+"note": "righteous"
+}
+],
+"subject": [
+"history_geography",
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative (story opening)",
+"criterion": "καὶ ἦν ἀνήρ introduction of characters"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"divergence": "Theodotion's Susanna differs substantially from the Old Greek version printed by Swete alongside it (opening, trial setting and ending); unverified in detail.",
+"flag": {
+"reason": "OCR fault ᾖ (for ᾗ) in 1.2; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Sus.1.4a",
+"ref": "Sus.1.4",
+"end": "Sus.1.4",
+"heb": "καὶ ἦν Ἰωακεὶμ πλούσιος σφόδρα…διὰ τὸ εἶναι αὐτὸν ἐνδοξότερον πάντων.",
+"gloss": "and Joakim was very rich … because he was more honoured than all",
+"claim": "The narrator states that Joakim was very rich, had a garden beside his house, and that the Jews gathered to him because he was the most honoured of them all.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Joakim",
+"ref": "Sus.1.4",
+"note": "very rich and more honoured than all the Jews"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "descriptive ἦν clauses with διά + infinitive reason"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"priority": {
+"kind": "ranking",
+"heb": "ἐνδοξότερον πάντων",
+"note": "comparative: Joakim more honoured than all (the Jews)"
+},
+"keyTerms": [
+{
+"lemma": "πλούσιος",
+"gloss": "rich"
+},
+{
+"lemma": "ἔνδοξος",
+"gloss": "honoured"
+}
+]
+},
+{
+"id": "Sus.1.5a",
+"ref": "Sus.1.5",
+"end": "Sus.1.6",
+"heb": "περὶ ὧν ἐλάλησεν ὁ δεσπότης ὅτι ἐξῆλθεν ἀνομία ἐκ Βαβυλῶνος ἐκ πρεσβυτέρων κριτῶν οἳ ἐδόκουν κυβερνῶν τὸν λαόν.",
+"gloss": "concerning whom the Master spoke: lawlessness came out from Babylon, from elders, judges, who seemed to govern the people",
+"claim": "The narrator states that two elders of the people were appointed judges that year, that the Master had spoken of them saying lawlessness came out from Babylon from elder judges who seemed to govern the people, and that they frequented Joakim's house where all who had cases came.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "the Master (ὁ δεσπότης)",
+"of": "the two elder judges",
+"ref": "Sus.1.5",
+"note": "lawlessness came forth from them; they only seemed to govern the people"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with cited saying",
+"criterion": "relative clause citing a prior utterance with ὅτι recitativum"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"divergence": "Theodotion's Susanna differs substantially from the Old Greek version printed by Swete alongside it (opening, trial setting and ending); unverified in detail.",
+"ambiguity": "The source of the Master's saying is not identified; no matching canonical text is visible.",
+"keyTerms": [
+{
+"lemma": "δεσπότης",
+"gloss": "master, lord"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "κριτής",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Sus.1.7a",
+"ref": "Sus.1.7",
+"end": "Sus.1.12",
+"heb": "καὶ διέ. στρεψαν τὸν ἑαυτῶν νοῦν, καὶ ἐξέκλιναν τοὺς ὀφθαλμοὺς αὐτῶν τοῦ μὴ βλέπειν εἰς τὸν οὐρανὸν μηδὲ μνημονεύειν κριμάτων δικαίων.",
+"gloss": "and they perverted their own mind and turned aside their eyes so as not to look to heaven nor remember righteous judgments",
+"claim": "The narrator states that Susanna walked daily in her husband's garden at midday, that the two elders watched her and came to desire her, perverted their minds and turned their eyes from heaven and from just judgments, and, each ashamed to tell the other, watched eagerly every day to see her.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the two elders",
+"ref": "Sus.1.9",
+"note": "perverted their mind and turned their eyes from heaven and from just judgments"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of imperfects and aorists"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"flag": {
+"reason": "OCR break διέ. στρεψαν (διέστρεψαν) and ήσχύνοντο in 1.9-1.11."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "διαστρέφω",
+"gloss": "pervert"
+},
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "Sus.1.13a",
+"ref": "Sus.1.13",
+"end": "Sus.1.14",
+"heb": "καὶ τότε κοινῇ συνετάξαντο καιρὸν ὅτε αὐτὴν δυνήσονται εὑρεῖν μόνην.",
+"gloss": "and then together they arranged a time when they would be able to find her alone",
+"claim": "The narrator states that the elders parted pretending to go home for the meal, returned to the same place, questioned each other, confessed their desire and agreed together on a time to find her alone.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "καί-chain with brief quoted speech"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"keyTerms": [
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "συντάσσω",
+"gloss": "arrange"
+}
+]
+},
+{
+"id": "Sus.1.15a",
+"ref": "Sus.1.15",
+"end": "Sus.1.18",
+"heb": "Ἐνέγκατε δὴ μοι ἔλαιον καὶ σμήγματα, καὶ τὰς θύρας τοῦ παραδείσου κλείσατε, ὅπως λούσωμαι.",
+"gloss": "Bring me oil and soap, and shut the doors of the garden, so that I may bathe",
+"claim": "The narrator states that on a fitting day Susanna came with two maids and wished to bathe in the garden because of the heat; no one was there but the hidden elders; she told the maids to bring oil and ointments and shut the doors so she could bathe, and they did so without seeing the elders.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "καί-chain with embedded imperative speech"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως λούσωμαι",
+"gloss": "so that I may bathe",
+"class": "purpose",
+"who": "Susanna (reason for the order to bring oil and shut the doors)"
+}
+],
+"keyTerms": [
+{
+"lemma": "λούω",
+"gloss": "bathe"
+},
+{
+"lemma": "παράδεισος",
+"gloss": "garden"
+}
+]
+},
+{
+"id": "Sus.1.19a",
+"ref": "Sus.1.19",
+"end": "Sus.1.21",
+"heb": "Ἰδοὺ αἱ θύραι τοῦ παραδείσου κέκλεινται, καὶ οὐδεὶς θεωρεῖ ἡμᾶς, καὶ ἐν ἐπιθυμίᾳ σού ἐσμεν· διὸ συνκατάθου ἡμίν, καὶ γενοῦ μεθʼ ἡμῶν.",
+"gloss": "Look, the doors of the garden are shut, and no one sees us, and we are in desire of you; therefore consent to us and be with us",
+"claim": "The narrator reports that the elders ran to Susanna, demanded that she lie with them, and threatened otherwise to testify that a young man had been with her and that she had sent the maids away for that reason.",
+"speaker": {
+"type": "human",
+"name": "the two elders",
+"mediator": null
+},
+"addressee": "Susanna",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "quoted proposal and conditional threat (εἰ δὲ μή)"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"keyTerms": [
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "καταμαρτυρέω",
+"gloss": "testify against"
+}
+]
+},
+{
+"id": "Sus.1.22a",
+"ref": "Sus.1.22",
+"end": "Sus.1.23",
+"heb": "αἱρετόν μοί ἐστιν μὴ πράξασαν ἐνπεσεῖν εἰς τὰς χεῖρας ὑμῶν ἤ ἁμαρτεῖν ἐνώπιον Κυρίου.",
+"gloss": "it is preferable for me, not having done it, to fall into your hands than to sin before the Lord",
+"claim": "Susanna states that she is trapped on every side, since doing it means death and refusing means falling into their hands, and that she prefers to fall into their hands without doing it rather than sin before the Lord.",
+"speaker": {
+"type": "human",
+"name": "Susanna",
+"mediator": null
+},
+"addressee": "the two elders",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted first-person speech with ἐάν τε ... ἐάν τε dilemma and comparative ἤ"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"priority": {
+"kind": "ranking",
+"heb": "αἱρετόν μοί ἐστιν … ἤ ἁμαρτεῖν ἐνώπιον Κυρίου",
+"note": "Susanna ranks falling into the elders' hands innocent above sinning before the Lord"
+},
+"keyTerms": [
+{
+"lemma": "αἱρετός",
+"gloss": "preferable"
+},
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Sus.1.24a",
+"ref": "Sus.1.24",
+"end": "Sus.1.27",
+"heb": "κατῃσχύνθησαν οἱ δοῦλοι σφόδρα, ὅτι πώποτε οὐκ ἐρρέθη λόγος τοι οῦτος περὶ Σουσάννης.",
+"gloss": "the servants were greatly ashamed, because never had such a word been said about Susanna",
+"claim": "The narrator states that Susanna cried out, the elders also shouted, one opened the garden doors, the household rushed in, and when the elders told their story the servants were deeply ashamed, since nothing of the kind had ever been said of Susanna.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Susanna",
+"ref": "Sus.1.27",
+"note": "no such word had ever been said about her"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of aorists"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"flag": {
+"reason": "OCR break τοι οῦτος (τοιοῦτος) in 1.27."
+},
+"keyTerms": [
+{
+"lemma": "καταισχύνω",
+"gloss": "shame"
+},
+{
+"lemma": "κραυγή",
+"gloss": "outcry"
+}
+]
+},
+{
+"id": "Sus.1.28a",
+"ref": "Sus.1.28",
+"end": "Sus.1.33",
+"heb": "οἱ δὲ παράνομοι ἐκέλευσαν ἀποκαλυφθῆναι αὐτήν, ἦν γὰρ κατακεκαλυμμένη, ὅπως ἐμπλησθῶσιν τοῦ κάλλους αὐτῆς.",
+"gloss": "and the lawless ones ordered her to be unveiled, for she was veiled, so that they might be filled with her beauty",
+"claim": "The narrator states that the next day the elders, full of a lawless intent to have Susanna put to death, had her summoned before the people; she came with her parents, children and kin, and the lawless men had her unveiled to sate themselves with her beauty while her people wept.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the two elders",
+"ref": "Sus.1.28",
+"note": "full of lawless intent to kill Susanna; called 'the lawless ones' (1.32)"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain with quoted summons"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna). The assembly gathers at Joakim's house.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἐμπλησθῶσιν τοῦ κάλλους αὐτῆς",
+"gloss": "so that they might be filled with her beauty",
+"class": "purpose",
+"who": "the two elders"
+}
+],
+"keyTerms": [
+{
+"lemma": "παράνομος",
+"gloss": "lawless"
+},
+{
+"lemma": "ἀποκαλύπτω",
+"gloss": "unveil"
+},
+{
+"lemma": "κάλλος",
+"gloss": "beauty"
+}
+]
+},
+{
+"id": "Sus.1.34a",
+"ref": "Sus.1.34",
+"end": "Sus.1.35",
+"heb": "ἡ δὲ κλαίουσα ἀνέβλεψεν εἰς τὸν οὐρανόν, ὅτι ἦν ἡ καρδία αὐτῆς πεποιθυῖα ἐπὶ Κυρίῳ.",
+"gloss": "and she, weeping, looked up to heaven, because her heart was trusting in the Lord",
+"claim": "The narrator states that the elders laid their hands on Susanna's head before the people, and that she, weeping, looked up to heaven because her heart trusted in the Lord.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Susanna",
+"ref": "Sus.1.35",
+"note": "her heart trusted in the Lord"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "past narration with ὅτι reason clause"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"links": [
+{
+"ref": "Lev.24.14",
+"type": "callback",
+"note": "witnesses laying hands on the head of the accused (וסמכו ... את ידיהם על ראשו)",
+"to": [
+"Lev.24.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πείθω",
+"gloss": "trust"
+},
+{
+"lemma": "καρδία",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Sus.1.36a",
+"ref": "Sus.1.36",
+"end": "Sus.1.41",
+"heb": "καὶ ἦλθεν πρὸς αὐτὴν νεανίσκος, ὃς ἦν κεκρυμμένος, καὶ ἀνέπεσε μετʼ αὐτῆς.…καὶ ἐπίστευσεν αὐτοῖς ἡ συναγωγὴ ὡς πρεσβυτέροις τοῦ λαοῦ καὶ κριταῖς, καὶ κατέκριναν αὐτὴν ἀποθανεῖν.",
+"gloss": "and a young man who had been hidden came to her and lay with her … and the assembly believed them as elders of the people and judges, and they condemned her to die",
+"claim": "The elders testify that Susanna dismissed her maids, that a hidden young man lay with her, that he was too strong for them and escaped, and that she would not name him; the narrator states that the assembly believed them as elders and judges and condemned her to death.",
+"speaker": {
+"type": "human",
+"name": "the two elders",
+"mediator": null
+},
+"addressee": "the assembly",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech (testimony)",
+"criterion": "quoted first-person plural testimony closed by ταῦτα μαρτυροῦμεν, then narration"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"priority": {
+"kind": "ranking",
+"heb": "διὰ τὸ ἰσχύειν αὐτὸν ὑπέρ ἡμᾶς",
+"note": "the elders claim the young man was stronger than they"
+},
+"ambiguity": "The final clause of 1.41 shifts from the elders' speech to the narrator's report.",
+"keyTerms": [
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "κατακρίνω",
+"gloss": "condemn"
+},
+{
+"lemma": "συναγωγή",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "Sus.1.42a",
+"ref": "Sus.1.42",
+"end": "Sus.1.43",
+"heb": "Ὁ θεὸς ὁ αἰώνιος ὁ τῶν κρυπτῶν γνώστης, ὁ εἰδὼς τὰ πάντα πρὶν γενέσεως αὐτῶν,…σὺ ἐπίστασαι ὅτι ψευδῆ μου κατεμαρτύρησαν",
+"gloss": "O eternal God, the knower of hidden things, who knows all things before their coming into being … you know that they have testified falsely against me",
+"claim": "Susanna cries to the eternal God, knower of secrets who knows all things before they come to be, that He knows they testified falsely against her and that she is dying though she has done none of what they wickedly alleged.",
+"speaker": {
+"type": "human",
+"name": "Susanna",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer",
+"criterion": "vocative address to God with participial predications"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna). At the moment of condemnation.",
+"keyTerms": [
+{
+"lemma": "γνώστης",
+"gloss": "knower"
+},
+{
+"lemma": "αἰώνιος",
+"gloss": "eternal"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+}
+]
+},
+{
+"id": "Sus.1.44a",
+"ref": "Sus.1.44",
+"end": "Sus.1.46",
+"heb": "Καὶ εἰσήκουσεν Κύριος τῆς φωνῆς αὐτῆς.…ἐξήγειρεν ὁ θεὸς τὸ πνεῦμα τὸ ἅγιον παιδαρίου νεωτέρου ᾧ ὄνομα Δανιὴλ.…Ἀθῷος ἐγὼ ἀπὸ τοῦ αἵματος ταύτης.",
+"gloss": "And the Lord heard her voice … God roused the holy spirit of a younger lad whose name was Daniel … I am innocent of this woman's blood",
+"claim": "The narrator states that the Lord heard Susanna and, as she was led to death, God roused the holy spirit of a young boy named Daniel, who cried out that he was innocent of her blood.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain stating divine action and quoted outcry"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"priority": {
+"kind": "ranking",
+"heb": "παιδαρίου νεωτέρου",
+"note": "comparative νεώτερος: Daniel a younger (very young) lad"
+},
+"ambiguity": "Whether τὸ πνεῦμα τὸ ἅγιον is God's spirit given to Daniel or Daniel's own spirit roused is not specified.",
+"keyTerms": [
+{
+"lemma": "εἰσακούω",
+"gloss": "hear"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἀθῷος",
+"gloss": "innocent"
+}
+]
+},
+{
+"id": "Sus.1.47a",
+"ref": "Sus.1.47",
+"end": "Sus.1.49",
+"heb": "Οὕτως μωροί, οἱ υἱοὶ Ἰσραήλ; οὐκ ἀνακρίναντες οὐδὲ τὸ σαφές ἐπιγνόντες κατεκρίνατε θυγατέρα Ἰσραήλ;",
+"gloss": "So foolish, sons of Israel? Without examining or recognising the clear truth, you condemned a daughter of Israel?",
+"claim": "Daniel, asked what he meant, rebukes the sons of Israel as fools for condemning a daughter of Israel without examination, and tells them to return to the court because the elders testified falsely against her.",
+"speaker": {
+"type": "prophet",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the people (sons of Israel)",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "the sons of Israel",
+"ref": "Sus.1.48",
+"note": "foolish, condemning without examination"
+},
+{
+"evaluator": "Daniel",
+"of": "the two elders",
+"ref": "Sus.1.49",
+"note": "testified falsely"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "direct speech (rebuke)",
+"criterion": "rhetorical questions and imperative with γάρ reason"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"keyTerms": [
+{
+"lemma": "μωρός",
+"gloss": "foolish"
+},
+{
+"lemma": "ἀνακρίνω",
+"gloss": "examine"
+},
+{
+"lemma": "κατακρίνω",
+"gloss": "condemn"
+}
+]
+},
+{
+"id": "Sus.1.50a",
+"ref": "Sus.1.50",
+"end": "Sus.1.51",
+"heb": "Δεῦρο κάθισον ἐν μέσῳ ἡμῶν καὶ ἀνάγγειλον ἡμῖν, ὅτι σοὶ δέδωκεν ὁ θεὸς τὸ πρεσβεῖον.",
+"gloss": "Come, sit in our midst and declare to us, for God has given you the eldership",
+"claim": "The narrator states that the people hurried back and the elders told Daniel to sit among them and speak, since God had given him the standing of an elder; Daniel orders the two accusers separated so he may examine them.",
+"speaker": {
+"type": "human",
+"name": "the elders",
+"mediator": null
+},
+"addressee": "Daniel",
+"evaluations": [
+{
+"evaluator": "the elders",
+"of": "Daniel",
+"ref": "Sus.1.50",
+"note": "God has given him the eldership"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "quoted invitations and commands"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"ambiguity": "'The elders' in 1.50 are presumably other elders of the assembly, not the two accusers; the text does not say.",
+"keyTerms": [
+{
+"lemma": "πρεσβεῖον",
+"gloss": "rights of an elder"
+},
+{
+"lemma": "ἀνακρίνω",
+"gloss": "examine"
+}
+]
+},
+{
+"id": "Sus.1.52a",
+"ref": "Sus.1.52",
+"end": "Sus.1.53",
+"heb": "Πεπαλαιωμένε ἡμερῶν κακῶν…λέγοντος τοῦ κυρίου Ἀθῷον καὶ δίκαιον οὐκ ἀποκτενεῖς.",
+"gloss": "You who have grown old in evil days … while the Lord says: the innocent and righteous you shall not kill",
+"claim": "Daniel tells the first elder that his former sins have now come home: he judged unjust judgments, condemning the innocent and releasing the guilty, though the Lord says 'You shall not kill the innocent and righteous.'",
+"speaker": {
+"type": "prophet",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the first elder",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "the first elder",
+"ref": "Sus.1.52",
+"note": "grown old in evil days; judged unjust judgments"
+}
+],
+"subject": [
+"law",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "direct speech (indictment)",
+"criterion": "vocative address with participial charges and cited divine command"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"links": [
+{
+"ref": "Exod.23.7",
+"type": "quotation",
+"note": "ונקי וצדיק אל תהרג / ἀθῷον καὶ δίκαιον οὐκ ἀποκτενεῖς",
+"to": [
+"Exod.23.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀθῷος",
+"gloss": "innocent"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sus.1.52a -> Exod.23.7: ἀθῷον καὶ δίκαιον οὐκ ἀποκτενεῖς"
+]
+},
+{
+"id": "Sus.1.54a",
+"ref": "Sus.1.54",
+"end": "Sus.1.55",
+"heb": "῾ Υπὸ τί δένδρον ἴδες αὐτοὺς ὁμιλοῦντας ἀλλήλοις; ὁ δὲ εἶπ εν ῾ Υπὸ σχῖνον.…ἥδη γὰρ ἄγγελος τοῦ θεοῦ λαβὼν φάσιν παρὰ τοῦ θεοῦ σχίσει σε μέσον.",
+"gloss": "Under what tree did you see them together? And he said: Under a mastic … for already the angel of God, having received the sentence from God, will split you in two",
+"claim": "Daniel asks the first elder under which tree he saw them; he answers 'a mastic tree', and Daniel declares that he has lied against his own head, for the angel of God has received the sentence from God to split him in two.",
+"speaker": {
+"type": "prophet",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the first elder",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "the first elder",
+"ref": "Sus.1.55",
+"note": "has lied against his own head"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "direct speech (interrogation and sentence)",
+"criterion": "question-answer exchange followed by announced judgment with γάρ"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"flag": {
+"reason": "The sentence plays on σχῖνος/σχίσει, a Greek wordplay; OCR spacing ῾ Υπὸ, εἶπ εν, ἴδες (εἶδες)."
+},
+"keyTerms": [
+{
+"lemma": "σχῖνος",
+"gloss": "mastic tree"
+},
+{
+"lemma": "σχίζω",
+"gloss": "split"
+},
+{
+"lemma": "ψεύδομαι",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Sus.1.56a",
+"ref": "Sus.1.56",
+"end": "Sus.1.57",
+"heb": "Σπέρμα Χανάαν καὶ οὐκ Ἰούδα, τὸ κάλλος ἐξηπάτησέν σε, καὶ ἐπιθυμία διέστρεψεν τὴν καρδίαν σου.…ἀλλʼ οὐ θυγάτηρ Ἰούδα ὑπέμεινεν τὴν ἀνομίαν ὑμῶν.",
+"gloss": "Seed of Canaan and not of Judah, beauty deceived you and desire perverted your heart … but a daughter of Judah did not endure your lawlessness",
+"claim": "Daniel calls the second elder seed of Canaan, not of Judah, deceived by beauty and perverted by desire, and states that they used to do this to daughters of Israel who yielded from fear, but a daughter of Judah did not submit to their lawlessness.",
+"speaker": {
+"type": "prophet",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the second elder",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "the second elder",
+"ref": "Sus.1.56",
+"note": "seed of Canaan, not of Judah; deceived by beauty, heart perverted by desire"
+},
+{
+"evaluator": "Daniel",
+"of": "Susanna",
+"ref": "Sus.1.57",
+"note": "a daughter of Judah who did not endure their lawlessness"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech (indictment)",
+"criterion": "vocative epithet and accusations"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"ambiguity": "The contrast 'daughters of Israel' / 'daughter of Judah' is not explained.",
+"keyTerms": [
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+}
+]
+},
+{
+"id": "Sus.1.58a",
+"ref": "Sus.1.58",
+"end": "Sus.1.59",
+"heb": "῾ Υπὸ πρῖνον.…μένει γὰρ ὁ ἄγγελος τοῦ θεοῦ τὴν ῥομφαίαν ἔχων πρίσαι σε μέσον, ὅπως ἐξολεθρεύσῃ ὑμᾶς.",
+"gloss": "Under a holm oak … for the angel of God waits holding the sword to saw you in two, so that he may destroy you",
+"claim": "The second elder answers that he saw them under a holm oak; Daniel declares that he too has lied against his own head, for the angel of God waits with the sword to saw him in two and destroy them both.",
+"speaker": {
+"type": "prophet",
+"name": "Daniel",
+"mediator": null
+},
+"addressee": "the second elder",
+"evaluations": [
+{
+"evaluator": "Daniel",
+"of": "the second elder",
+"ref": "Sus.1.59",
+"note": "has lied against his own head"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "direct speech (interrogation and sentence)",
+"criterion": "question-answer exchange followed by announced judgment with γάρ and ὅπως"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἐξολεθρεύσῃ ὑμᾶς",
+"gloss": "so that he may destroy you (both)",
+"class": "purpose",
+"who": "the angel of God (executing God's sentence)"
+}
+],
+"flag": {
+"reason": "Wordplay πρῖνος/πρίσαι in Greek; OCR spacing εἶπ εν, ᾿Ορθῶς."
+},
+"keyTerms": [
+{
+"lemma": "πρῖνος",
+"gloss": "holm oak"
+},
+{
+"lemma": "πρίζω",
+"gloss": "saw"
+},
+{
+"lemma": "ἐξολεθρεύω",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Sus.1.60a",
+"ref": "Sus.1.60",
+"end": "Sus.1.62",
+"heb": "εὐλόγησαν τῷ θεῷ τῷ σώζοντι τοὺς ἐλπίζοντας ἐπʼ αὐτόν.…ποιῆσαι κατὰ τὸν νόμον Μωυσῆ, καὶ ἀπέκτειναν οὐτούς· καὶ ἐσώθη αἶμα ἀναίτιον ἐν τῇ ἡμέρᾳ ἐκείνῃ.",
+"gloss": "they blessed God who saves those who hope in him … to do according to the law of Moses, and they killed them; and innocent blood was saved on that day",
+"claim": "The narrator states that the assembly cried out and blessed God who saves those who hope in Him, rose against the two elders whom Daniel had convicted out of their own mouths as false witnesses, did to them as they had planned against their neighbour according to the law of Moses and killed them, and innocent blood was saved that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the two elders",
+"ref": "Sus.1.61",
+"note": "convicted as false witnesses out of their own mouth"
+}
+],
+"subject": [
+"law",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of aorists with legal reference"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"links": [
+{
+"ref": "Deut.19.19",
+"type": "quotation",
+"note": "ועשיתם לו כאשר זמם לעשות לאחיו / ὃν τρόπον ἐπονηρεύσατο ... (law of the false witness)",
+"to": [
+"Deut.19.16a"
+]
+}
+],
+"flag": {
+"reason": "OCR fault οὐτούς (for αὐτούς) in 1.62."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ψευδόμαρτυς",
+"gloss": "false witness"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sus.1.60a -> Deut.19.19: ὃν τρόπον ἐπονηρεύσατο"
+]
+},
+{
+"id": "Sus.1.63a",
+"ref": "Sus.1.63",
+"end": "Sus.1.64",
+"heb": "ὅτι οὐχ εἰρέθη ἐν αὐτῇ ἄσχημον πρᾶγμα.…Καὶ Δανιὴλ ἐγένετο μέγας ἐνώπιον τοῦ λαοῦ ἀπὸ τῆς ἡμέρας ἐκείνης καὶ ἐπέκεινα.",
+"gloss": "because no shameful thing was found in her … and Daniel became great before the people from that day onward",
+"claim": "The narrator states that Chelkias and his wife, with Joakim and all their kin, praised God for their daughter because nothing shameful was found in her, and that Daniel became great before the people from that day on.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Susanna",
+"ref": "Sus.1.63",
+"note": "nothing shameful found in her"
+},
+{
+"evaluator": "narrator",
+"of": "Daniel",
+"ref": "Sus.1.64",
+"note": "became great before the people"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative (closure)",
+"criterion": "concluding statements of outcome"
+},
+"setting": "Babylon, among the exiled Jews, in the house and garden of Joakim where the elders judged cases (Theodotion Susanna).",
+"links": [
+{
+"ref": "Deut.24.1",
+"type": "callback",
+"note": "ערות דבר / ἄσχημον πρᾶγμα, a shameful matter found in a wife",
+"to": [
+"Deut.24.1a"
+]
+}
+],
+"divergence": "Theodotion's Susanna differs substantially from the Old Greek version printed by Swete alongside it (opening, trial setting and ending); unverified in detail.",
+"flag": {
+"reason": "OCR fault Xελκίας with Latin X in 1.63; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "ἄσχημος",
+"gloss": "shameful"
+},
+{
+"lemma": "μέγας",
+"gloss": "great"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sus.1.63a -> Deut.24.1: ἄσχημον πρᾶγμα"
+]
+}
+]

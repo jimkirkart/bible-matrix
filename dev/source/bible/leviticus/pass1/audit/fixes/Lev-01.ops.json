@@ -1,0 +1,162 @@
+{
+ "unit": "Lev-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Lev.5.1a",
+   "field": "claim",
+   "value": "YHWH defines cases of guilt: a witness who hears the voice of an imprecation (קוֹל אָלָה) and does not testify bears his iniquity; one who touches anything unclean (animal carcasses, swarming things, human uncleanness) while it is hidden from him; and one who swears rashly to do harm or good while it is hidden from him (וְנֶעְלַם מִמֶּנּוּ): when he knows, he becomes guilty.",
+   "reason": "The text says קוֹל אָלָה without 'public', and וְנֶעְלַם מִמֶּנּוּ means 'it is hidden from him', not 'he forgets'; the claim added the first and narrowed the second."
+  },
+  {
+   "op": "set",
+   "id": "Lev.6.7a",
+   "field": "form",
+   "value": {
+    "label": "ritual prescription",
+    "criterion": "torah heading וְזֹאת תּוֹרַת הַמִּנְחָה followed by third-person procedural clauses and a first-person divine assignment (נָתַתִּי)"
+   },
+   "reason": "Lev 6:7-11 has no casuistic protasis; it opens with a torah heading and contains a divine assignment, so the boilerplate criterion did not describe the unit."
+  },
+  {
+   "op": "set",
+   "id": "Lev.6.12a",
+   "field": "form",
+   "value": {
+    "label": "ritual prescription",
+    "criterion": "heading זֶה קָרְבַּן אַהֲרֹן וּבָנָיו followed by third-person procedural clauses"
+   },
+   "reason": "Lev 6:12-16 has no casuistic protasis; it opens with the heading זֶה קָרְבַּן, so the boilerplate criterion did not describe the unit."
+  },
+  {
+   "op": "set",
+   "id": "Lev.7.1a",
+   "field": "form",
+   "value": {
+    "label": "ritual prescription",
+    "criterion": "torah heading וְזֹאת תּוֹרַת הָאָשָׁם followed by third-person procedural clauses"
+   },
+   "reason": "Lev 7:1-7 has no casuistic protasis; it opens with a torah heading, so the boilerplate criterion did not describe the unit."
+  },
+  {
+   "op": "set",
+   "id": "Lev.7.8a",
+   "field": "form",
+   "value": {
+    "label": "ritual prescription",
+    "criterion": "apodictic assignments of priestly portions (לַכֹּהֵן לוֹ יִהְיֶה)"
+   },
+   "reason": "Lev 7:8-10 has no casuistic protasis; it consists of apodictic assignments, so the boilerplate criterion did not describe the unit."
+  },
+  {
+   "op": "set",
+   "id": "Lev.7.28a",
+   "field": "form",
+   "value": {
+    "label": "ritual prescription",
+    "criterion": "participial heading הַמַּקְרִיב אֶת־זֶבַח שְׁלָמָיו with yiqtol procedure and a first-person divine assignment (לָקַחְתִּי … וָאֶתֵּן)"
+   },
+   "reason": "Lev 7:28-34 has no casuistic protasis; it is introduced by a participle and closes with a divine assignment, so the boilerplate criterion did not describe the unit."
+  },
+  {
+   "op": "set",
+   "id": "Lev.8.36a",
+   "field": "form",
+   "value": {
+    "label": "narrative of execution",
+    "criterion": "wayyiqtol with compliance formula אֲשֶׁר־צִוָּה יְהוָה בְּיַד־מֹשֶׁה"
+   },
+   "reason": "The criterion cited כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה, but Lev 8:36 reads אֲשֶׁר־צִוָּה יְהוָה בְּיַד־מֹשֶׁה."
+  },
+  {
+   "op": "rmlink",
+   "id": "Lev.7.37a",
+   "ref": "Lev.1.1",
+   "reason": "The note contrasted בְּהַר סִינָי (7:38) with מֵאֹהֶל מוֹעֵד (1:1); the two verses share no wording, and the contrast is already recorded in the flag, so the link rested on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.8.1a",
+   "ref": "Exod.29.1",
+   "note": "פַּר אֶחָד בֶּן־בָּקָר וְאֵילִם שְׁנַיִם (Exod 29:1) / פַּר הַחַטָּאת וְאֵת שְׁנֵי הָאֵילִים (Lev 8:2)",
+   "reason": "The note quoted סַל מַצּוֹת as standing in Exod 29:1, where it does not stand (the basket is in 29:3 and 29:23); it now quotes only the wording 29:1 shares with Lev 8:2."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.9.22a",
+   "ref": "Num.6.23",
+   "note": "shared root: וַיִּשָּׂא אַהֲרֹן אֶת־ידו אֶל־הָעָם וַיְבָרְכֵם (Lev 9:22) / דַּבֵּר אֶל־אַהֲרֹן … כֹּה תְבָרֲכוּ אֶת־בְּנֵי יִשְׂרָאֵל (Num 6:23)",
+   "reason": "The note quoted the lexical form בָּרֵךְ, which stands in neither verse; it now quotes the actual forms, which share Aaron as the one who blesses the people and the root ברך."
+  },
+  {
+   "op": "rmlink",
+   "id": "Lev.10.8a",
+   "ref": "Lev.14.57",
+   "reason": "Lev 10:11 and Lev 14:57 share only the common infinitive לְהוֹרֹת, and the text draws no connection between the priestly charge and the summary of the skin-disease law."
+  },
+  {
+   "op": "set",
+   "id": "Lev.10.6a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Moses",
+    "mediator": null
+   },
+   "reason": "Moses' instruction to the priests is typed prophet in 8.5a, 8.31a, 9.1a, 9.5a, 10.3a and 10.12a; the same kind of speech is typed the same way here."
+  },
+  {
+   "op": "set",
+   "id": "Lev.10.16a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Moses",
+    "mediator": null
+   },
+   "reason": "Moses' instruction to the priests is typed prophet in 8.5a, 8.31a, 9.1a, 9.5a, 10.3a and 10.12a; the same kind of speech is typed the same way here."
+  },
+  {
+   "op": "set",
+   "id": "Lev.10.16a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Eleazar and Ithamar",
+     "ref": "Lev.10.16",
+     "note": "The narrator reports that Moses was angry with Eleazar and Ithamar (וַיִּקְצֹף עַל־אֶלְעָזָר וְעַל־אִיתָמָר), and Moses rebukes them: מַדּוּעַ לֹא־אֲכַלְתֶּם אֶת־הַחַטָּאת בִּמְקוֹם הַקֹּדֶשׁ."
+    }
+   ],
+   "reason": "Moses' anger and rebuke are an explicit verdict on Eleazar and Ithamar and were not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Lev.10.16a",
+   "field": "flag",
+   "value": {
+    "reason": "The subject of נָתַן (10:17) is unexpressed (YHWH implied); כַּאֲשֶׁר צִוֵּיתִי (10:18) may be vocalised as passive."
+   },
+   "reason": "The flag brought in the scribal tradition that דָּרֹשׁ דָּרַשׁ marks the mid-point of the Torah's words, which lies outside the text and was recalled from memory; it is removed, and the two textual uncertainties are kept."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.4.3a",
+   "finding": "Lev.4.9 ENG: 'by kidneys', where JPS 1917 has 'by the kidneys' (an article other than before LORD is dropped).",
+   "reason": "The displayed English of Lev 4:9 still reads 'take away by kidneys'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the article ('by the kidneys') in the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.11.24a",
+   "finding": "Lev.11.26 ENG: 'every one that to toucheth them' has a stray 'to'.",
+   "reason": "The displayed English of Lev 11:26 still reads 'every one that to toucheth them'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray 'to' from the Torah English display."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.11.1a",
+   "finding": "Lev.11.6 ENG: the final full stop is missing.",
+   "reason": "Already resolved: the displayed English of Lev 11:6 now ends with a full stop."
+  }
+ ],
+ "unitemised": []
+}

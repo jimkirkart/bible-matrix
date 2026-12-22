@@ -1,0 +1,131 @@
+{
+ "unit": "1Chr-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "1Chr.1.1a",
+   "ref": "Gen.5.3",
+   "note": "the line opens 'אָדָם ... שֵׁת' (Gen 5:3); the sequence through Enosh to Noah continues across Gen 5",
+   "reason": "The note quoted the sequence through אֱנוֹשׁ and נֹחַ as standing in Gen 5.3, which names only Adam and Seth; the note now quotes what the cited verse has."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.1.24a",
+   "ref": "Gen.11.10",
+   "note": "the line opens 'שֵׁם ... אַרְפַּכְשָׁד' (Gen 11:10); it continues to Terah in 11:24 and Abram in 11:26",
+   "reason": "The note quoted תָּרַח as standing in Gen 11.10, but the name first stands in 11.24; the note now quotes what the cited verse has."
+  },
+  {
+   "op": "retarget",
+   "id": "1Chr.1.32a",
+   "ref": "Gen.25.1",
+   "new": "Gen.25.2",
+   "note": "Keturah's sons: 'אֶת־זִמְרָן וְאֶת־יָקְשָׁן וְאֶת־מְדָן וְאֶת־מִדְיָן' (Gen 25:2) / 'אֶת־זִמְרָן וְיָקְשָׁן וּמְדָן וּמִדְיָן' (1 Chr 1:32)",
+   "reason": "The quoted names of Keturah's sons stand in Gen 25.2, not 25.1; the link now targets the verse that holds them, and the note quotes the forms of both verses."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.1.34a",
+   "ref": "Gen.36.10",
+   "note": "sons of Esau: 'אֱלִיפַז ... רְעוּאֵל' (Gen 36:10); the sons of Eliphaz follow in 36:11",
+   "reason": "The note quoted the sons of Eliphaz as standing in Gen 36.10, but they stand in 36.11; the note now quotes what the cited verse has."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.2.9a",
+   "ref": "Ruth.4.19",
+   "note": "verbatim 'וְרָם הוֹלִיד אֶת־עַמִּינָדָב' (Ruth 4:19; 1 Chr 2:10); the chain continues to Jesse in Ruth 4:22",
+   "reason": "The note quoted the chain through וְעוֹבֵד הוֹלִיד אֶת־יִשָׁי, which stands in Ruth 4.22; Ruth 4.19 has only Hezron, Ram and Amminadab."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.4.28a",
+   "ref": "Josh.19.2",
+   "note": "Simeonite towns 'בְּאֵר־שֶׁבַע ... וּמוֹלָדָה' (Josh 19:2); Hazar-shual follows in 19:3",
+   "reason": "The note quoted וַחֲצַר שׁוּעָל as standing in Josh 19.2, but it stands in 19.3."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.5.30a",
+   "ref": "Ezra.7.1",
+   "note": "Aaronite line 'שְׂרָיָה בֶּן־עֲזַרְיָה בֶּן־חִלְקִיָּה' (Ezra 7:1), continuing with Shallum, Zadok and Ahitub in Ezra 7:2",
+   "reason": "The note quoted שַׁלּוּם, צָדוֹק and אֲחִיטוּב as standing in Ezra 7.1, but they stand in 7.2."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.6.5a",
+   "field": "divergence",
+   "value": "At 6.13 MT has וַשְׁנִי where 1Sam.8.2 names Joel as Samuel's firstborn; 1Chr.6.18 names Joel as Samuel's son (בֶּן־יוֹאֵל בֶּן־שְׁמוּאֵל) without calling him firstborn. Ketiv בנו at 6.11 (qere בְּנֵי).",
+   "reason": "The divergence said 1 Chr 6.18 names Joel as firstborn, but 6.18 names him only as Samuel's son; the ketiv at 6.11 was checked against the OSHB text."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.6.5a",
+   "field": "flag",
+   "value": {
+    "reason": "Possible loss of the name Joel at 6.13 is unverified."
+   },
+   "reason": "The ketiv at 6.11 is now confirmed against the OSHB text, so only the conjectured loss of Joel remains unverified."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.6.33a",
+   "ref": "Exod.30.10",
+   "note": "the appeal 'כְּכֹל אֲשֶׁר צִוָּה מֹשֶׁה' (1 Chr 6:34) names no passage; Exod 30:10 gives Aaron's atonement at the incense altar: 'וְכִפֶּר אַהֲרֹן' / 'וּלְכַפֵּר', and 'קֹדֶשׁ־קָדָשִׁים' / 'קֹדֶשׁ הַקֳּדָשִׁים'",
+   "reason": "The note presented כְּכֹל אֲשֶׁר צִוָּה מֹשֶׁה as shared, but the phrase is absent from Exod 30.10; the note now gives the appeal as the source's and quotes the forms the two verses share."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.6.33a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "קֹדֶשׁ הַקֳּדָשִׁים",
+    "note": "Superlative construct: 'holy of holies', the most holy."
+   },
+   "reason": "The ranking is kept because the construct is superlative wording, but the note added that the priests' work was set apart from the Levites' service, which the phrase does not state."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.6.35a",
+   "ref": "1Chr.5.30",
+   "note": "same line 'אֶלְעָזָר ... פִּינְחָס ... אֲבִישׁוּעַ' (5:30); it continues to Zadok and Ahimaaz in 5:34",
+   "reason": "The note quoted צָדוֹק and אֲחִימַעַץ as standing in 1 Chr 5.30, but they stand in 5.34."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.6.46a",
+   "ref": "Josh.21.5",
+   "note": "verbatim 'בַּגּוֹרָל עָרִים עָשֶׂר' for the remaining Kohathites (Josh 21:5; 1 Chr 6:46); the totals of thirteen and twelve follow in Josh 21:6-7",
+   "reason": "The note quoted the totals שְׁלֹשׁ עֶשְׂרֵה and שְׁתֵּים עֶשְׂרֵה as standing in Josh 21.5, but they stand in 21.6-7."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.6.62a",
+   "ref": "Josh.21.36",
+   "note": "Reubenite cities 'אֶת־בֶּצֶר ... וְאֶת־יַהְצָה' (Josh 21:36; 1 Chr 6:63); Kedemoth and Mephaath follow in Josh 21:37",
+   "reason": "The note quoted קְדֵמוֹת and מֵיפָעַת as standing in Josh 21.36, but they stand in 21.37."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.7.30a",
+   "field": "priority",
+   "value": null,
+   "reason": "רָאשֵׁי הַנְּשִׂיאִים is a title and states no comparison; no ranking is recorded."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.7.14a",
+   "ref": "Num.26.33",
+   "note": "Zelophehad's daughters: 'וּצְלָפְחָד ... לֹא־הָיוּ לוֹ בָּנִים כִּי אִם־בָּנוֹת' (Num 26:33) / 'וַתִּהְיֶנָה לִצְלָפְחָד בָּנוֹת' (1 Chr 7:15)",
+   "reason": "The note quoted וְלִצְלָפְחָד, a form found in neither verse; the note now quotes the forms of both verses."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.1.43",
+   "finding": "The English reads 'before their reigned any king' for 'there'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, 1CH 1:43); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

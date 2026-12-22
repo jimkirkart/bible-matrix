@@ -1,0 +1,4773 @@
+[
+{
+"id": "Acts.1.1a",
+"ref": "Acts.1.1",
+"end": "Acts.1.2",
+"heb": "Τὸν μὲν πρῶτον λόγον ἐποιησάμην περὶ πάντων, ὦ Θεόφιλε, ὧν ἤρξατο ⸀ὁ Ἰησοῦς ποιεῖν τε καὶ διδάσκειν … ἄχρι ἧς ἡμέρας ἐντειλάμενος τοῖς ἀποστόλοις διὰ πνεύματος ἁγίου οὓς ἐξελέξατο ἀνελήμφθη",
+"gloss": "The first account I made concerning all things, O Theophilus, which Jesus began both to do and to teach … until the day on which, having given commands to the apostles through the Holy Spirit whom he had chosen, he was taken up",
+"claim": "The author states to Theophilus that his first account covered all that Jesus began to do and teach until the day he was taken up, after commanding through the Holy Spirit the apostles he had chosen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "Theophilus",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter opening / prologue",
+"criterion": "first-person authorial address with vocative ὦ Θεόφιλε and reference to a former book"
+},
+"setting": "Authorial prologue addressed to Theophilus",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον λόγον",
+"note": "the text designates its previous account as 'the first' (πρῶτον), placing it before the present one in sequence"
+},
+"links": [
+{
+"ref": "Luke.1.3",
+"type": "back_reference",
+"note": "address to the same addressee, κράτιστε Θεόφιλε; Acts calls the earlier work τὸν πρῶτον λόγον",
+"to": [
+"Luke.1.1a"
+]
+},
+{
+"ref": "Luke.24.51",
+"type": "back_reference",
+"note": "ascension narrated at end of the first account; ἀνεφέρετο / here ἀνελήμφθη",
+"to": [
+"Luke.24.50a"
+]
+}
+],
+"ambiguity": "Whether 'through the Holy Spirit' qualifies 'having given commands' or 'whom he chose' is left open by the word order.",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "account"
+},
+{
+"lemma": "ἀναλαμβάνω",
+"gloss": "take up"
+},
+{
+"lemma": "ἐκλέγομαι",
+"gloss": "choose"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.1.1a -> Luke.1.3: τὸν πρῶτον λόγον",
+"link_words_not_in_target: Acts.1.1a -> Luke.24.51: ἀνελήμφθη"
+]
+},
+{
+"id": "Acts.1.3a",
+"ref": "Acts.1.3",
+"end": "Acts.1.3",
+"heb": "οἷς καὶ παρέστησεν ἑαυτὸν ζῶντα μετὰ τὸ παθεῖν αὐτὸν ἐν πολλοῖς τεκμηρίοις, δι’ ἡμερῶν τεσσεράκοντα ὀπτανόμενος αὐτοῖς καὶ λέγων τὰ περὶ τῆς βασιλείας τοῦ θεοῦ",
+"gloss": "to whom also he presented himself living after his suffering by many proofs, appearing to them through forty days and speaking the things concerning the kingdom of God",
+"claim": "The narrator states that after his suffering Jesus presented himself alive to the apostles with many proofs, appearing to them over forty days and speaking about the kingdom of God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "After Jesus' suffering; forty-day period of appearances",
+"keyTerms": [
+{
+"lemma": "τεκμήριον",
+"gloss": "proof"
+},
+{
+"lemma": "ὀπτάνομαι",
+"gloss": "appear"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "Acts.1.4a",
+"ref": "Acts.1.4",
+"end": "Acts.1.5",
+"heb": "παρήγγειλεν αὐτοῖς ἀπὸ Ἱεροσολύμων μὴ χωρίζεσθαι, ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρὸς ἣν ἠκούσατέ μου … ὅτι Ἰωάννης μὲν ἐβάπτισεν ὕδατι, ὑμεῖς δὲ ⸂ἐν πνεύματι βαπτισθήσεσθε⸃ ἁγίῳ οὐ μετὰ πολλὰς ταύτας ἡμέρας",
+"gloss": "he commanded them not to depart from Jerusalem but to wait for the promise of the Father which you heard from me … because John baptized with water, but you will be baptized in the Holy Spirit not many days after these",
+"claim": "Jesus commands the apostles not to leave Jerusalem but to await the Father's promise, stating that John baptized with water but they will be baptized in the Holy Spirit within a few days.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the apostles",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "reported command shifting to direct speech",
+"criterion": "indirect command (παρήγγειλεν + infinitive) that slips into first/second person ('you heard from me')"
+},
+"setting": "Jerusalem; Jesus gathered with the apostles",
+"links": [
+{
+"ref": "Luke.24.49",
+"type": "repetition",
+"note": "τὴν ἐπαγγελίαν τοῦ πατρός μου ... ἐν τῇ πόλει",
+"to": [
+"Luke.24.49a"
+]
+},
+{
+"ref": "Luke.3.16",
+"type": "back_reference",
+"note": "John: ἐγὼ μὲν ὕδατι βαπτίζω ... αὐτὸς ὑμᾶς βαπτίσει ἐν πνεύματι ἁγίῳ",
+"to": [
+"Luke.3.15a"
+]
+}
+],
+"ambiguity": "συναλιζόμενος may mean 'gathering with' or 'eating salt with' (sharing a meal); the text does not settle it.",
+"keyTerms": [
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "Acts.1.6a",
+"ref": "Acts.1.6",
+"end": "Acts.1.8",
+"heb": "Κύριε, εἰ ἐν τῷ χρόνῳ τούτῳ ἀποκαθιστάνεις τὴν βασιλείαν τῷ Ἰσραήλ … Οὐχ ὑμῶν ἐστιν γνῶναι χρόνους ἢ καιροὺς οὓς ὁ πατὴρ ἔθετο ἐν τῇ ἰδίᾳ ἐξουσίᾳ … ἀλλὰ λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφ’ ὑμᾶς, καὶ ἔσεσθέ ⸀μου μάρτυρες ἔν τε Ἰερουσαλὴμ καὶ ἐν πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρείᾳ καὶ ἕως ἐσχάτου τῆς γῆς",
+"gloss": "Lord, is it at this time you are restoring the kingdom to Israel? … It is not yours to know times or seasons which the Father set by his own authority … but you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria and to the end of the earth",
+"claim": "Asked whether he is now restoring the kingdom to Israel, Jesus answers that the times are set by the Father's authority and not theirs to know, and that they will receive power when the Holy Spirit comes and will be his witnesses from Jerusalem to the end of the earth.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the apostles",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "question in direct speech and answer by Jesus"
+},
+"setting": "Jerusalem, at the gathering before the ascension",
+"links": [
+{
+"ref": "Isa.49.6",
+"type": "callback",
+"note": "ἕως ἐσχάτου τῆς γῆς, the phrase of Isa 49:6 in the Greek Old Testament (Hebrew עַד־קְצֵה הָאָרֶץ); unverified",
+"to": [
+"Isa.49.4a"
+]
+}
+],
+"flag": {
+"reason": "Link to Isa 49:6 rests on a shared phrase only; whether a deliberate allusion is intended is unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀποκαθιστάνω",
+"gloss": "restore"
+},
+{
+"lemma": "καιρός",
+"gloss": "season"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.1.6a -> Isa.49.6: ἕως ἐσχάτου τῆς γῆς"
+]
+},
+{
+"id": "Acts.1.9a",
+"ref": "Acts.1.9",
+"end": "Acts.1.11",
+"heb": "ἐπήρθη καὶ νεφέλη ὑπέλαβεν αὐτὸν ἀπὸ τῶν ὀφθαλμῶν αὐτῶν … οὗτος ὁ Ἰησοῦς ὁ ἀναλημφθεὶς ἀφ’ ὑμῶν εἰς τὸν οὐρανὸν οὕτως ἐλεύσεται ὃν τρόπον ἐθεάσασθε αὐτὸν πορευόμενον εἰς τὸν οὐρανόν",
+"gloss": "he was lifted up and a cloud received him from their eyes … this Jesus who was taken up from you into heaven will come in the same way as you saw him going into heaven",
+"claim": "The narrator states that Jesus was lifted up while they watched and a cloud took him from their sight; two men in white tell the Galileans that this Jesus will come in the same way they saw him go into heaven.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with embedded direct speech",
+"criterion": "narration of the event followed by speech of two men introduced by εἶπαν"
+},
+"setting": "Near Jerusalem (Mount of Olives per 1:12); the apostles watching",
+"links": [
+{
+"ref": "Luke.24.51",
+"type": "repetition",
+"note": "ascension of Jesus; ἀνεφέρετο εἰς τὸν οὐρανόν",
+"to": [
+"Luke.24.50a"
+]
+}
+],
+"ambiguity": "The two men in white garments are not identified by the text.",
+"keyTerms": [
+{
+"lemma": "ἐπαίρω",
+"gloss": "lift up"
+},
+{
+"lemma": "νεφέλη",
+"gloss": "cloud"
+},
+{
+"lemma": "ἀναλαμβάνω",
+"gloss": "take up"
+}
+]
+},
+{
+"id": "Acts.1.12a",
+"ref": "Acts.1.12",
+"end": "Acts.1.14",
+"heb": "Τότε ὑπέστρεψαν εἰς Ἰερουσαλὴμ ἀπὸ ὄρους τοῦ καλουμένου Ἐλαιῶνος, ὅ ἐστιν ἐγγὺς Ἰερουσαλὴμ σαββάτου ἔχον ὁδόν … οὗτοι πάντες ἦσαν προσκαρτεροῦντες ὁμοθυμαδὸν τῇ ⸀προσευχῇ σὺν γυναιξὶν καὶ ⸀Μαριὰμ τῇ μητρὶ τοῦ Ἰησοῦ καὶ ⸀σὺν τοῖς ἀδελφοῖς αὐτοῦ",
+"gloss": "Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, having a sabbath's journey … these all were continuing with one mind in prayer with women and Mary the mother of Jesus and with his brothers",
+"claim": "The narrator states that the apostles, listed by name, returned from the Mount of Olives (a sabbath day's journey from Jerusalem) to the upper room and continued together in prayer with the women, Mary the mother of Jesus and his brothers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with list",
+"criterion": "narration including a name list of the eleven"
+},
+"setting": "Upper room in Jerusalem after the ascension",
+"links": [
+{
+"ref": "Luke.6.14",
+"type": "repetition",
+"note": "list of the apostles; Πέτρον ... Ἰάκωβον Ἁλφαίου καὶ Σίμωνα τὸν καλούμενον ζηλωτὴν καὶ Ἰούδαν Ἰακώβου",
+"to": [
+"Luke.6.12a"
+]
+}
+],
+"metaCandidate": "Mount of Olives and the 'sabbath day's journey' distance (Josephus; Mishnah Eruvin on sabbath limit)",
+"keyTerms": [
+{
+"lemma": "προσκαρτερέω",
+"gloss": "continue steadfastly"
+},
+{
+"lemma": "ὁμοθυμαδόν",
+"gloss": "with one mind"
+},
+{
+"lemma": "προσευχή",
+"gloss": "prayer"
+}
+]
+},
+{
+"id": "Acts.1.15a",
+"ref": "Acts.1.15",
+"end": "Acts.1.17",
+"heb": "Ἄνδρες ἀδελφοί, ἔδει πληρωθῆναι τὴν ⸀γραφὴν ἣν προεῖπε τὸ πνεῦμα τὸ ἅγιον διὰ στόματος Δαυὶδ περὶ Ἰούδα τοῦ γενομένου ὁδηγοῦ τοῖς συλλαβοῦσιν ⸀Ἰησοῦν … ὅτι κατηριθμημένος ἦν ⸀ἐν ἡμῖν καὶ ἔλαχεν τὸν κλῆρον τῆς διακονίας ταύτης",
+"gloss": "Men, brothers, it was necessary that the scripture be fulfilled which the Holy Spirit spoke beforehand through the mouth of David concerning Judas who became guide to those who seized Jesus, because he was numbered among us and obtained the lot of this ministry",
+"claim": "Peter tells about 120 assembled believers that the scripture spoken beforehand by the Holy Spirit through David's mouth concerning Judas, guide of those who arrested Jesus, had to be fulfilled, since Judas had been counted among them and shared this ministry.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the brothers (about 120 persons)",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Judas",
+"ref": "Acts.1.16",
+"note": "guide to those who seized Jesus"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem, gathering of about 120 in the days after the ascension",
+"links": [
+{
+"ref": "Luke.22.47",
+"type": "back_reference",
+"note": "Ἰούδας εἷς τῶν δώδεκα προήρχετο αὐτούς, Judas leading the arresting crowd",
+"to": [
+"Luke.22.47a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+},
+{
+"lemma": "προλέγω",
+"gloss": "say beforehand"
+},
+{
+"lemma": "κλῆρος",
+"gloss": "lot"
+}
+]
+},
+{
+"id": "Acts.1.18a",
+"ref": "Acts.1.18",
+"end": "Acts.1.19",
+"heb": "Οὗτος μὲν οὖν ἐκτήσατο χωρίον ἐκ μισθοῦ τῆς ἀδικίας, καὶ πρηνὴς γενόμενος ἐλάκησεν μέσος, καὶ ἐξεχύθη πάντα τὰ σπλάγχνα αὐτοῦ … καὶ γνωστὸν ἐγένετο πᾶσι τοῖς κατοικοῦσιν Ἰερουσαλήμ, ὥστε κληθῆναι τὸ χωρίον ἐκεῖνο τῇ ⸀ἰδίᾳ διαλέκτῳ αὐτῶν Ἁκελδαμάχ, τοῦτ’ ἔστιν Χωρίον Αἵματος",
+"gloss": "This man therefore acquired a field out of the wage of unrighteousness, and falling headlong he burst open in the middle and all his entrails poured out; and it became known to all who dwell in Jerusalem, so that that field was called in their own language Akeldamach, that is, Field of Blood",
+"claim": "The text states (as a parenthesis within Peter's speech) that Judas acquired a field with the wages of his wrongdoing, fell headlong and burst open, and that the field became known to all Jerusalem as Akeldamach, 'Field of Blood'.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the brothers; parenthesis to the reader",
+"evaluations": [
+{
+"evaluator": "Peter / narrator",
+"of": "Judas",
+"ref": "Acts.1.18",
+"note": "his payment called μισθὸς τῆς ἀδικίας"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "parenthetical explanation",
+"criterion": "aside set off by dashes, explaining a name ('that is ...') and speaking of residents 'in their own language'"
+},
+"setting": "Jerusalem; explanation of a place name",
+"links": [
+{
+"ref": "Matt.27.8",
+"type": "repetition",
+"note": "the field called ἀγρὸς αἵματος 'to this day'; Matthew has the priests buy it",
+"to": [
+"Matt.27.6a"
+]
+}
+],
+"metaCandidate": "Akeldama, traditional site in the Hinnom valley (Jerusalem burial grounds)",
+"ambiguity": "Whether 1:18-19 is part of Peter's speech or the narrator's aside is not marked; 'in their own language' suggests an address to readers.",
+"keyTerms": [
+{
+"lemma": "χωρίον",
+"gloss": "field"
+},
+{
+"lemma": "μισθὸς ἀδικίας",
+"gloss": "wage of unrighteousness"
+},
+{
+"lemma": "Ἁκελδαμάχ",
+"gloss": "Field of Blood"
+}
+]
+},
+{
+"id": "Acts.1.20a",
+"ref": "Acts.1.20",
+"end": "Acts.1.20",
+"heb": "γέγραπται γὰρ ἐν βίβλῳ ψαλμῶν· Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος καὶ μὴ ἔστω ὁ κατοικῶν ἐν αὐτῇ, καί· Τὴν ἐπισκοπὴν αὐτοῦ ⸀λαβέτω ἕτερος",
+"gloss": "For it is written in the book of Psalms: Let his homestead become desolate and let there be no one dwelling in it, and: His office of oversight let another take",
+"claim": "Peter cites as written in the book of Psalms that Judas's dwelling should become desolate and that another should take his office.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the brothers",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "citation formula with quotation",
+"criterion": "γέγραπται γὰρ ἐν βίβλῳ ψαλμῶν introducing two quotations joined by καί"
+},
+"setting": "Peter's speech to the 120",
+"links": [
+{
+"ref": "Ps.69.26",
+"type": "quotation",
+"note": "γενηθήτω ἡ ἔπαυλις αὐτῶν ἠρημωμένη; Acts adapts plural to singular and abridges; closer to the Greek Old Testament than the Hebrew; unverified",
+"to": [
+"Ps.69.23a"
+]
+},
+{
+"ref": "Ps.109.8",
+"type": "quotation",
+"note": "τὴν ἐπισκοπὴν αὐτοῦ λάβοι ἕτερος (Greek OT optative) vs Acts imperative λαβέτω; Hebrew פְּקֻדָּתוֹ; agrees in substance with the Greek OT; unverified",
+"to": [
+"Ps.109.6a"
+]
+}
+],
+"flag": {
+"reason": "Wording of both quotations compared from memory with the Hebrew and Greek Old Testament; unverified."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "βίβλος",
+"gloss": "book"
+},
+{
+"lemma": "ἐπισκοπή",
+"gloss": "oversight"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.1.20a -> Ps.69.26: γενηθήτω ἡ ἔπαυλις αὐτῶν ἠρημωμένη",
+"link_words_not_in_target: Acts.1.20a -> Ps.109.8: τὴν ἐπισκοπὴν αὐτοῦ λάβοι ἕτερος",
+"link_words_not_in_target: Acts.1.20a -> Ps.109.8: λαβέτω"
+]
+},
+{
+"id": "Acts.1.21a",
+"ref": "Acts.1.21",
+"end": "Acts.1.22",
+"heb": "δεῖ οὖν τῶν συνελθόντων ἡμῖν ἀνδρῶν ἐν παντὶ χρόνῳ ⸀ᾧ εἰσῆλθεν καὶ ἐξῆλθεν ἐφ’ ἡμᾶς ὁ κύριος Ἰησοῦς … ἀρξάμενος ἀπὸ τοῦ βαπτίσματος Ἰωάννου ἕως τῆς ἡμέρας ἧς ἀνελήμφθη ἀφ’ ἡμῶν, μάρτυρα τῆς ἀναστάσεως αὐτοῦ ⸂σὺν ἡμῖν γενέσθαι⸃ ἕνα τούτων",
+"gloss": "It is necessary therefore that of the men who accompanied us all the time in which the Lord Jesus went in and out among us … beginning from the baptism of John until the day he was taken up from us, one of these become a witness of his resurrection with us",
+"claim": "Peter states that one of the men who had accompanied the apostles throughout Jesus' ministry, from John's baptism to the ascension, must become with them a witness of his resurrection.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the brothers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Peter's speech to the 120",
+"keyTerms": [
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+}
+]
+},
+{
+"id": "Acts.1.23a",
+"ref": "Acts.1.23",
+"end": "Acts.1.26",
+"heb": "Σὺ κύριε καρδιογνῶστα πάντων, ἀνάδειξον ὃν ἐξελέξω, ἐκ τούτων τῶν δύο ἕνα … καὶ ἔπεσεν ὁ κλῆρος ἐπὶ Μαθθίαν, καὶ συγκατεψηφίσθη μετὰ τῶν ἕνδεκα ἀποστόλων",
+"gloss": "You, Lord, knower of the hearts of all, show which one of these two you have chosen … and the lot fell on Matthias, and he was counted with the eleven apostles",
+"claim": "The narrator states that two men, Joseph Barsabbas Justus and Matthias, were put forward; the assembly prayed to the Lord as knower of all hearts to show whom he had chosen for the place Judas abandoned, cast lots, and the lot fell to Matthias, who was counted with the eleven.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "the assembly",
+"of": "Judas",
+"ref": "Acts.1.25",
+"note": "he turned aside (παρέβη) from the ministry to go to his own place"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with prayer",
+"criterion": "narration framing a direct-speech prayer with vocative Σὺ κύριε"
+},
+"setting": "Jerusalem, the 120",
+"ambiguity": "Whether 'Lord' in the prayer refers to God or to Jesus is not stated; 'his own place' for Judas is not specified.",
+"keyTerms": [
+{
+"lemma": "καρδιογνώστης",
+"gloss": "heart-knower"
+},
+{
+"lemma": "κλῆρος",
+"gloss": "lot"
+},
+{
+"lemma": "ἐκλέγομαι",
+"gloss": "choose"
+}
+]
+},
+{
+"id": "Acts.2.1a",
+"ref": "Acts.2.1",
+"end": "Acts.2.4",
+"heb": "καὶ ἐγένετο ἄφνω ἐκ τοῦ οὐρανοῦ ἦχος ὥσπερ φερομένης πνοῆς βιαίας καὶ ἐπλήρωσεν ὅλον τὸν οἶκον οὗ ἦσαν καθήμενοι … καὶ ὤφθησαν αὐτοῖς διαμεριζόμεναι γλῶσσαι ὡσεὶ πυρός, ⸂καὶ ἐκάθισεν⸃ ἐφ’ ἕνα ἕκαστον αὐτῶν … καὶ ἐπλήσθησαν ⸀πάντες πνεύματος ἁγίου, καὶ ἤρξαντο λαλεῖν ἑτέραις γλώσσαις καθὼς τὸ πνεῦμα ἐδίδου ⸂ἀποφθέγγεσθαι αὐτοῖς⸃",
+"gloss": "and there came suddenly from heaven a sound as of a violent rushing wind and it filled the whole house where they were sitting, and there appeared to them divided tongues as of fire and it sat upon each one of them, and they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them to utter",
+"claim": "The narrator states that on the day of Pentecost a sound like a violent wind came from heaven, tongues as of fire rested on each of them, and all were filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem, the day of Pentecost; the believers together in a house",
+"keyTerms": [
+{
+"lemma": "πεντηκοστή",
+"gloss": "Pentecost"
+},
+{
+"lemma": "πνοή",
+"gloss": "wind"
+},
+{
+"lemma": "γλῶσσα",
+"gloss": "tongue"
+},
+{
+"lemma": "πίμπλημι",
+"gloss": "fill"
+}
+]
+},
+{
+"id": "Acts.2.5a",
+"ref": "Acts.2.5",
+"end": "Acts.2.8",
+"heb": "Ἦσαν δὲ ⸀ἐν Ἰερουσαλὴμ κατοικοῦντες Ἰουδαῖοι, ἄνδρες εὐλαβεῖς ἀπὸ παντὸς ἔθνους τῶν ὑπὸ τὸν οὐρανόν … ὅτι ⸀ἤκουον εἷς ἕκαστος τῇ ἰδίᾳ διαλέκτῳ λαλούντων αὐτῶν … καὶ πῶς ἡμεῖς ἀκούομεν ἕκαστος τῇ ἰδίᾳ διαλέκτῳ ἡμῶν ἐν ᾗ ἐγεννήθημεν",
+"gloss": "There were dwelling in Jerusalem Jews, devout men from every nation under heaven … because each one heard them speaking in his own dialect … and how do we hear each in our own dialect in which we were born?",
+"claim": "The narrator states that devout Jews from every nation were living in Jerusalem and that the crowd, gathered at the sound, was confounded because each heard the Galilean speakers in his own native dialect.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Jews dwelling in Jerusalem",
+"ref": "Acts.2.5",
+"note": "ἄνδρες εὐλαβεῖς, devout men"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with crowd speech",
+"criterion": "narration plus collective direct speech introduced by λέγοντες"
+},
+"setting": "Jerusalem at Pentecost",
+"keyTerms": [
+{
+"lemma": "εὐλαβής",
+"gloss": "devout"
+},
+{
+"lemma": "διάλεκτος",
+"gloss": "dialect"
+},
+{
+"lemma": "συγχέω",
+"gloss": "confound"
+}
+]
+},
+{
+"id": "Acts.2.9a",
+"ref": "Acts.2.9",
+"end": "Acts.2.11",
+"heb": "Πάρθοι καὶ Μῆδοι καὶ Ἐλαμῖται, καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν, Ἰουδαίαν τε καὶ Καππαδοκίαν, Πόντον καὶ τὴν Ἀσίαν … ἀκούομεν λαλούντων αὐτῶν ταῖς ἡμετέραις γλώσσαις τὰ μεγαλεῖα τοῦ θεοῦ",
+"gloss": "Parthians and Medes and Elamites and those dwelling in Mesopotamia, Judea and Cappadocia, Pontus and Asia … we hear them speaking in our own tongues the great things of God",
+"claim": "The crowd lists the peoples and regions from which they come, from Parthia to Rome, Crete and Arabia, Jews and proselytes, and says they hear the speakers telling the great deeds of God in their own languages.",
+"speaker": {
+"type": "collective",
+"name": "the crowd",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "list",
+"criterion": "catalogue of peoples and regions within collective speech"
+},
+"setting": "Jerusalem at Pentecost",
+"metaCandidate": "Jewish diaspora communities in Parthia, Mesopotamia, Asia Minor, Egypt, Cyrene, Rome (Philo, Josephus, inscriptions)",
+"keyTerms": [
+{
+"lemma": "γλῶσσα",
+"gloss": "tongue"
+},
+{
+"lemma": "μεγαλεῖος",
+"gloss": "great deed"
+},
+{
+"lemma": "προσήλυτος",
+"gloss": "proselyte"
+}
+]
+},
+{
+"id": "Acts.2.12a",
+"ref": "Acts.2.12",
+"end": "Acts.2.13",
+"heb": "Τί ⸀θέλει τοῦτο εἶναι … ἕτεροι δὲ ⸀διαχλευάζοντες ἔλεγον ὅτι Γλεύκους μεμεστωμένοι εἰσίν",
+"gloss": "What does this mean? … But others mocking said: They are filled with sweet wine",
+"claim": "The narrator states that all were amazed and perplexed, asking what this meant, while others mocked, saying the speakers were full of new wine.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "some of the crowd",
+"of": "the speakers",
+"ref": "Acts.2.13",
+"note": "said to be drunk with new wine"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with crowd speech",
+"criterion": "two groups' reactions in direct speech"
+},
+"setting": "Jerusalem at Pentecost",
+"keyTerms": [
+{
+"lemma": "διαπορέω",
+"gloss": "be perplexed"
+},
+{
+"lemma": "γλεῦκος",
+"gloss": "sweet wine"
+},
+{
+"lemma": "διαχλευάζω",
+"gloss": "mock"
+}
+]
+},
+{
+"id": "Acts.2.14a",
+"ref": "Acts.2.14",
+"end": "Acts.2.16",
+"heb": "Ἄνδρες Ἰουδαῖοι καὶ οἱ κατοικοῦντες Ἰερουσαλὴμ ⸀πάντες, τοῦτο ὑμῖν γνωστὸν ἔστω καὶ ἐνωτίσασθε τὰ ῥήματά μου … οὐ γὰρ ὡς ὑμεῖς ὑπολαμβάνετε οὗτοι μεθύουσιν, ἔστιν γὰρ ὥρα τρίτη τῆς ἡμέρας … ἀλλὰ τοῦτό ἐστιν τὸ εἰρημένον διὰ τοῦ προφήτου Ἰωήλ",
+"gloss": "Men of Judea and all who dwell in Jerusalem, let this be known to you and give ear to my words. For these are not drunk as you suppose, for it is the third hour of the day, but this is what was spoken through the prophet Joel",
+"claim": "Peter, standing with the eleven, tells the Jews and residents of Jerusalem that the speakers are not drunk, it being only the third hour, but that this is what was spoken through the prophet Joel.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "Jews and residents of Jerusalem",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem at Pentecost, third hour (mid-morning)",
+"links": [
+{
+"ref": "Joel.3.1",
+"type": "fulfillment",
+"note": "τοῦτό ἐστιν τὸ εἰρημένον διὰ τοῦ προφήτου Ἰωήλ introduces Joel 3:1-5 (Hebrew numbering)",
+"to": [
+"Joel.3.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "μεθύω",
+"gloss": "be drunk"
+},
+{
+"lemma": "ἐνωτίζομαι",
+"gloss": "give ear"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.14a -> Joel.3.1: τοῦτό ἐστιν τὸ εἰρημένον διὰ τοῦ προφήτο"
+]
+},
+{
+"id": "Acts.2.17a",
+"ref": "Acts.2.17",
+"end": "Acts.2.18",
+"heb": "Καὶ ἔσται ἐν ταῖς ἐσχάταις ἡμέραις, λέγει ὁ θεός, ἐκχεῶ ἀπὸ τοῦ πνεύματός μου ἐπὶ πᾶσαν σάρκα … καί γε ἐπὶ τοὺς δούλους μου καὶ ἐπὶ τὰς δούλας μου ἐν ταῖς ἡμέραις ἐκείναις ἐκχεῶ ἀπὸ τοῦ πνεύματός μου, καὶ προφητεύσουσιν",
+"gloss": "And it will be in the last days, says God, I will pour out from my Spirit upon all flesh, and your sons and your daughters will prophesy … and even upon my male slaves and my female slaves in those days I will pour out from my Spirit, and they will prophesy",
+"claim": "God declares, in the prophecy Peter cites, that in the last days He will pour out His Spirit on all flesh, so that sons, daughters, young and old, and male and female slaves will prophesy, see visions and dream dreams.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Joel (cited by Peter)"
+},
+"addressee": "Israel (sons, daughters, elders); quoted to the crowd",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "quoted oracle",
+"criterion": "first-person divine speech with λέγει ὁ θεός inside Peter's quotation"
+},
+"setting": "Peter's Pentecost speech",
+"links": [
+{
+"ref": "Joel.3.1",
+"type": "quotation",
+"note": "ἐκχεῶ ἀπὸ τοῦ πνεύματός μου ἐπὶ πᾶσαν σάρκα agrees with the Greek Old Testament (Hebrew אֶשְׁפּוֹךְ אֶת־רוּחִי); Acts has ἐν ταῖς ἐσχάταις ἡμέραις, λέγει ὁ θεός where Joel has 'after these things'; unverified",
+"to": [
+"Joel.3.1a"
+]
+},
+{
+"ref": "Joel.3.2",
+"type": "quotation",
+"note": "ἐπὶ τοὺς δούλους μου καὶ ἐπὶ τὰς δούλας μου; 'my' and καὶ προφητεύσουσιν are not in the Hebrew; unverified",
+"to": [
+"Joel.3.1a"
+]
+}
+],
+"flag": {
+"reason": "Assessment of agreement with Greek vs Hebrew Joel is from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐκχέω",
+"gloss": "pour out"
+},
+{
+"lemma": "προφητεύω",
+"gloss": "prophesy"
+},
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.17a -> Joel.3.1: ἐκχεῶ ἀπὸ τοῦ πνεύματός μου ἐπὶ πᾶσαν σά",
+"link_words_not_in_target: Acts.2.17a -> Joel.3.1: ἐν ταῖς ἐσχάταις ἡμέραις",
+"link_words_not_in_target: Acts.2.17a -> Joel.3.1: λέγει ὁ θεός",
+"link_words_not_in_target: Acts.2.17a -> Joel.3.2: ἐπὶ τοὺς δούλους μου καὶ ἐπὶ τὰς δούλας ",
+"link_words_not_in_target: Acts.2.17a -> Joel.3.2: καὶ προφητεύσουσιν"
+]
+},
+{
+"id": "Acts.2.19a",
+"ref": "Acts.2.19",
+"end": "Acts.2.21",
+"heb": "καὶ δώσω τέρατα ἐν τῷ οὐρανῷ ἄνω καὶ σημεῖα ἐπὶ τῆς γῆς κάτω, αἷμα καὶ πῦρ καὶ ἀτμίδα καπνοῦ … ὁ ἥλιος μεταστραφήσεται εἰς σκότος καὶ ἡ σελήνη εἰς αἷμα πρὶν ⸀ἢ ⸀ἐλθεῖν ἡμέραν κυρίου τὴν μεγάλην καὶ ἐπιφανῆ … καὶ ἔσται πᾶς ὃς ⸀ἐὰν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται",
+"gloss": "and I will give wonders in the heaven above and signs on the earth below, blood and fire and vapour of smoke; the sun will be turned into darkness and the moon into blood before the great and manifest day of the Lord comes; and it will be that everyone who calls on the name of the Lord will be saved",
+"claim": "God declares, in the prophecy cited, that He will give wonders in heaven and signs on earth, the sun darkened and the moon turned to blood before the day of the Lord, and that everyone who calls on the Lord's name will be saved.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Joel (cited by Peter)"
+},
+"addressee": "quoted to the crowd",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "quoted oracle",
+"criterion": "continuation of first-person divine speech in poetic parallelism"
+},
+"setting": "Peter's Pentecost speech",
+"links": [
+{
+"ref": "Joel.3.3",
+"type": "quotation",
+"note": "Acts adds ἄνω, σημεῖα and κάτω to 'wonders in the heavens and on the earth'; unverified",
+"to": [
+"Joel.3.3a"
+]
+},
+{
+"ref": "Joel.3.4",
+"type": "quotation",
+"note": "ὁ ἥλιος μεταστραφήσεται εἰς σκότος; Greek OT ἐπιφανῆ vs Hebrew וְהַנּוֹרָא 'terrible', Acts follows the Greek; unverified",
+"to": [
+"Joel.3.3a"
+]
+},
+{
+"ref": "Joel.3.5",
+"type": "quotation",
+"note": "πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται",
+"to": [
+"Joel.3.5a"
+]
+}
+],
+"flag": {
+"reason": "Assessment of agreement with Greek vs Hebrew Joel is from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "τέρας",
+"gloss": "wonder"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "ἐπικαλέω",
+"gloss": "call upon"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.19a -> Joel.3.3: ἄνω",
+"link_words_not_in_target: Acts.2.19a -> Joel.3.3: σημεῖα",
+"link_words_not_in_target: Acts.2.19a -> Joel.3.3: κάτω",
+"link_words_not_in_target: Acts.2.19a -> Joel.3.4: ὁ ἥλιος μεταστραφήσεται εἰς σκότος",
+"link_words_not_in_target: Acts.2.19a -> Joel.3.4: ἐπιφανῆ",
+"link_words_not_in_target: Acts.2.19a -> Joel.3.5: πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σ"
+]
+},
+{
+"id": "Acts.2.22a",
+"ref": "Acts.2.22",
+"end": "Acts.2.24",
+"heb": "Ἰησοῦν τὸν Ναζωραῖον, ἄνδρα ⸂ἀποδεδειγμένον ἀπὸ τοῦ θεοῦ⸃ εἰς ὑμᾶς δυνάμεσι καὶ τέρασι καὶ σημείοις οἷς ἐποίησεν δι’ αὐτοῦ ὁ θεὸς ἐν μέσῳ ὑμῶν, ⸀καθὼς αὐτοὶ οἴδατε … τοῦτον τῇ ὡρισμένῃ βουλῇ καὶ προγνώσει τοῦ θεοῦ ⸀ἔκδοτον διὰ ⸀χειρὸς ἀνόμων προσπήξαντες ἀνείλατε … ὃν ὁ θεὸς ἀνέστησεν λύσας τὰς ὠδῖνας τοῦ θανάτου, καθότι οὐκ ἦν δυνατὸν κρατεῖσθαι αὐτὸν ὑπ’ αὐτοῦ",
+"gloss": "Jesus the Nazarene, a man attested by God to you by powers and wonders and signs which God did through him in your midst, as you yourselves know, this one, delivered up by the determined plan and foreknowledge of God, you killed, fastening him up by the hand of lawless men, whom God raised, loosing the pangs of death, because it was not possible for him to be held by it",
+"claim": "Peter tells the men of Israel that Jesus the Nazarene was attested by God through powers, wonders and signs done among them, was handed over by God's set plan and foreknowledge and killed by them through lawless men, and that God raised him, since death could not hold him.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Jesus",
+"ref": "Acts.2.22",
+"note": "a man attested by God"
+},
+{
+"evaluator": "Peter",
+"of": "the hearers",
+"ref": "Acts.2.23",
+"note": "they killed him by the hand of lawless men"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Peter's Pentecost speech in Jerusalem",
+"links": [
+{
+"ref": "Ps.18.5",
+"type": "callback",
+"note": "ὠδῖνας τοῦ θανάτου matches the Greek Old Testament ὠδῖνες θανάτου where the Hebrew has חֶבְלֵי־מָוֶת ('cords' or 'pangs'); unverified",
+"to": [
+"Ps.18.5a"
+]
+}
+],
+"flag": {
+"reason": "The Ps 18:5 connection rests on a shared phrase and the double sense of Hebrew חֶבֶל; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "plan"
+},
+{
+"lemma": "πρόγνωσις",
+"gloss": "foreknowledge"
+},
+{
+"lemma": "ἀνίστημι",
+"gloss": "raise"
+},
+{
+"lemma": "ὠδίν",
+"gloss": "birth-pang"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.22a -> Ps.18.5: ὠδῖνας τοῦ θανάτου",
+"link_words_not_in_target: Acts.2.22a -> Ps.18.5: ὠδῖνες θανάτου"
+]
+},
+{
+"id": "Acts.2.25a",
+"ref": "Acts.2.25",
+"end": "Acts.2.28",
+"heb": "Δαυὶδ γὰρ λέγει εἰς αὐτόν· Προορώμην τὸν κύριον ἐνώπιόν μου διὰ παντός, ὅτι ἐκ δεξιῶν μού ἐστιν ἵνα μὴ σαλευθῶ … ὅτι οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ⸀ᾅδην, οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν … ἐγνώρισάς μοι ὁδοὺς ζωῆς, πληρώσεις με εὐφροσύνης μετὰ τοῦ προσώπου σου",
+"gloss": "For David says concerning him: I saw the Lord before me continually, because he is at my right hand so that I may not be shaken … because you will not abandon my soul to Hades, nor give your holy one to see corruption. You made known to me paths of life; you will fill me with gladness with your presence",
+"claim": "Peter states that David speaks with reference to Jesus in the psalm where the speaker sees the Lord always before him, rejoices, and declares that God will not abandon his soul to Hades nor let His holy one see corruption.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "quotation of psalm",
+"criterion": "introduced by Δαυὶδ γὰρ λέγει εἰς αὐτόν; first-person poetic parallelism"
+},
+"setting": "Peter's Pentecost speech",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ σαλευθῶ",
+"gloss": "so that I may not be shaken",
+"class": "negative_purpose",
+"who": "the Lord's being at the psalmist's right hand (in the quoted psalm)"
+}
+],
+"links": [
+{
+"ref": "Ps.16.8",
+"type": "quotation",
+"note": "προωρώμην τὸν κύριον ἐνώπιόν μου διὰ παντός agrees with the Greek Old Testament; Hebrew שִׁוִּיתִי 'I have set'; unverified",
+"to": [
+"Ps.16.7a"
+]
+},
+{
+"ref": "Ps.16.10",
+"type": "quotation",
+"note": "διαφθοράν follows the Greek Old Testament; Hebrew שָׁחַת 'pit'; unverified",
+"to": [
+"Ps.16.10a"
+]
+},
+{
+"ref": "Ps.16.11",
+"type": "quotation",
+"note": "ἐγνώρισάς μοι ὁδοὺς ζωῆς",
+"to": [
+"Ps.16.10a"
+]
+}
+],
+"ambiguity": "The speaker's 'I' in the psalm is applied by Peter to Jesus ('concerning him').",
+"flag": {
+"reason": "Agreement of the quotation with the Greek against the Hebrew is from memory; unverified. Self-identification marker at 2.25 is a third-person ἐστιν inside the quotation."
+},
+"keyTerms": [
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "διαφθορά",
+"gloss": "corruption"
+},
+{
+"lemma": "ὅσιος",
+"gloss": "holy one"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.25a -> Ps.16.8: προωρώμην τὸν κύριον ἐνώπιόν μου διὰ παν",
+"link_words_not_in_target: Acts.2.25a -> Ps.16.10: διαφθοράν",
+"link_words_not_in_target: Acts.2.25a -> Ps.16.11: ἐγνώρισάς μοι ὁδοὺς ζωῆς"
+]
+},
+{
+"id": "Acts.2.29a",
+"ref": "Acts.2.29",
+"end": "Acts.2.31",
+"heb": "ὅτι καὶ ἐτελεύτησεν καὶ ἐτάφη, καὶ τὸ μνῆμα αὐτοῦ ἔστιν ἐν ἡμῖν ἄχρι τῆς ἡμέρας ταύτης … προφήτης οὖν ὑπάρχων, καὶ εἰδὼς ὅτι ὅρκῳ ὤμοσεν αὐτῷ ὁ θεὸς ἐκ καρποῦ τῆς ὀσφύος ⸀αὐτοῦ καθίσαι ἐπὶ ⸂τὸν θρόνον⸃ αὐτοῦ … προϊδὼν ἐλάλησεν περὶ τῆς ἀναστάσεως τοῦ χριστοῦ ὅτι ⸂οὔτε ἐγκατελείφθη⸃ εἰς ⸀ᾅδην ⸀οὔτε ἡ σὰρξ αὐτοῦ εἶδεν διαφθοράν",
+"gloss": "that he both died and was buried, and his tomb is among us until this day; being therefore a prophet, and knowing that God had sworn to him with an oath to seat one from the fruit of his loins upon his throne, foreseeing he spoke concerning the resurrection of the Christ, that he was neither abandoned to Hades nor did his flesh see corruption",
+"claim": "Peter argues that David died, was buried and his tomb is still among them, so that, being a prophet who knew God's oath to set one of his descendants on his throne, David foresaw and spoke of the Christ's resurrection.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "brothers (men of Israel)",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "David",
+"ref": "Acts.2.30",
+"note": "προφήτης ὑπάρχων, being a prophet"
+}
+],
+"subject": [
+"the_text",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "argument within speech",
+"criterion": "inferential οὖν chain drawing a conclusion from a fact and a quotation"
+},
+"setting": "Peter's Pentecost speech",
+"links": [
+{
+"ref": "Ps.132.11",
+"type": "callback",
+"note": "ὤμοσεν ... ἐκ καρποῦ τῆς κοιλίας σου θήσομαι ἐπὶ τὸν θρόνον σου (Greek OT); Acts has ὀσφύος",
+"to": [
+"Ps.132.11a"
+]
+},
+{
+"ref": "Acts.2.27",
+"type": "repetition",
+"note": "οὔτε ἐγκατελείφθη εἰς ᾅδην ... διαφθοράν repeats the quotation",
+"to": [
+"Acts.2.25a"
+]
+},
+{
+"ref": "1Kgs.2.10",
+"type": "back_reference",
+"note": "David died and was buried (וַיִּקָּבֵר) in the city of David",
+"to": [
+"1Kgs.2.10a"
+]
+}
+],
+"metaCandidate": "Tomb of David in Jerusalem (Josephus, Ant. 7.392-394; 13.249)",
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ὅρκος",
+"gloss": "oath"
+},
+{
+"lemma": "μνῆμα",
+"gloss": "tomb"
+},
+{
+"lemma": "προοράω",
+"gloss": "foresee"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.29a -> Ps.132.11: ὤμοσεν",
+"link_words_not_in_target: Acts.2.29a -> Ps.132.11: ἐκ καρποῦ τῆς κοιλίας σου θήσομαι ἐπὶ τὸ",
+"link_words_not_in_target: Acts.2.29a -> Ps.132.11: ὀσφύος"
+]
+},
+{
+"id": "Acts.2.32a",
+"ref": "Acts.2.32",
+"end": "Acts.2.33",
+"heb": "τοῦτον τὸν Ἰησοῦν ἀνέστησεν ὁ θεός, οὗ πάντες ἡμεῖς ἐσμεν μάρτυρες … τῇ δεξιᾷ οὖν τοῦ θεοῦ ὑψωθεὶς τήν τε ἐπαγγελίαν τοῦ ⸂πνεύματος τοῦ ἁγίου⸃ λαβὼν παρὰ τοῦ πατρὸς ἐξέχεεν τοῦτο ⸀ὃ ⸀ὑμεῖς βλέπετε καὶ ἀκούετε",
+"gloss": "This Jesus God raised up, of which we all are witnesses. Exalted therefore to the right hand of God, and having received from the Father the promise of the Holy Spirit, he poured out this which you see and hear",
+"claim": "Peter declares that God raised Jesus, of which all the apostles are witnesses, and that Jesus, exalted at God's right hand and having received the promised Spirit from the Father, has poured out what the hearers see and hear.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Peter's Pentecost speech",
+"links": [
+{
+"ref": "Acts.2.17",
+"type": "repetition",
+"note": "ἐκχέω: the outpouring promised in the Joel quotation",
+"to": [
+"Acts.2.17a"
+]
+},
+{
+"ref": "Acts.1.4",
+"type": "back_reference",
+"note": "τὴν ἐπαγγελίαν τοῦ πατρός",
+"to": [
+"Acts.1.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ὑψόω",
+"gloss": "exalt"
+},
+{
+"lemma": "ἐκχέω",
+"gloss": "pour out"
+}
+]
+},
+{
+"id": "Acts.2.34a",
+"ref": "Acts.2.34",
+"end": "Acts.2.36",
+"heb": "οὐ γὰρ Δαυὶδ ἀνέβη εἰς τοὺς οὐρανούς, λέγει δὲ αὐτός· Εἶπεν ⸀ὁ κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου … ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου … ἀσφαλῶς οὖν γινωσκέτω πᾶς οἶκος Ἰσραὴλ ὅτι καὶ κύριον ⸂αὐτὸν καὶ χριστὸν⸃ ⸂ἐποίησεν ὁ θεός⸃, τοῦτον τὸν Ἰησοῦν ὃν ὑμεῖς ἐσταυρώσατε",
+"gloss": "For David did not go up into the heavens, but he himself says: The Lord said to my lord: Sit at my right hand until I put your enemies as a footstool for your feet. Let all the house of Israel therefore know assuredly that God has made him both Lord and Christ, this Jesus whom you crucified",
+"claim": "Peter states that David did not ascend to heaven but said 'The Lord said to my lord, sit at my right hand', and concludes that all Israel should know that God has made the crucified Jesus both Lord and Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the house of Israel",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "quotation and conclusion",
+"criterion": "quotation introduced by λέγει δὲ αὐτός followed by inferential οὖν conclusion"
+},
+"setting": "Peter's Pentecost speech",
+"links": [
+{
+"ref": "Ps.110.1",
+"type": "quotation",
+"note": "εἶπεν ὁ κύριος τῷ κυρίῳ μου· κάθου ἐκ δεξιῶν μου ... ὑποπόδιον τῶν ποδῶν σου; agrees with the Greek Old Testament, which renders נְאֻם יְהוָה לַאדֹנִי; unverified",
+"to": [
+"Ps.110.1a",
+"Ps.110.1b"
+]
+}
+],
+"flag": {
+"reason": "Agreement assessment of the quotation is from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "κύριος",
+"gloss": "lord"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed"
+},
+{
+"lemma": "ὑποπόδιον",
+"gloss": "footstool"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.34a -> Ps.110.1: εἶπεν ὁ κύριος τῷ κυρίῳ μου",
+"link_words_not_in_target: Acts.2.34a -> Ps.110.1: κάθου ἐκ δεξιῶν μου",
+"link_words_not_in_target: Acts.2.34a -> Ps.110.1: ὑποπόδιον τῶν ποδῶν σου"
+]
+},
+{
+"id": "Acts.2.37a",
+"ref": "Acts.2.37",
+"end": "Acts.2.39",
+"heb": "Τί ⸀ποιήσωμεν, ἄνδρες ἀδελφοί … Μετανοήσατε⸃, καὶ βαπτισθήτω ἕκαστος ὑμῶν ⸀ἐπὶ τῷ ὀνόματι Ἰησοῦ Χριστοῦ εἰς ἄφεσιν ⸀τῶν ἁμαρτιῶν ⸀ὑμῶν, καὶ λήμψεσθε τὴν δωρεὰν τοῦ ἁγίου πνεύματος … ὑμῖν γάρ ἐστιν ἡ ἐπαγγελία καὶ τοῖς τέκνοις ὑμῶν καὶ πᾶσι τοῖς εἰς μακρὰν ὅσους ἂν προσκαλέσηται κύριος ὁ θεὸς ἡμῶν",
+"gloss": "What shall we do, men, brothers? … Repent, and let each of you be baptized in the name of Jesus Christ for forgiveness of your sins, and you will receive the gift of the Holy Spirit; for the promise is for you and for your children and for all who are far off, as many as the Lord our God will call to himself",
+"claim": "Cut to the heart, the hearers ask what to do; Peter tells them to repent and be baptized each in the name of Jesus Christ for forgiveness of sins, promising the gift of the Holy Spirit and stating that the promise is for them, their children and all far off whom the Lord God calls.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the hearers at Pentecost",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue / exhortation",
+"criterion": "question by the crowd and imperatives in Peter's reply"
+},
+"setting": "Jerusalem at Pentecost",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἄφεσιν ⸀τῶν ἁμαρτιῶν ⸀ὑμῶν",
+"gloss": "for forgiveness of your sins",
+"class": "purpose",
+"who": "baptism in Jesus' name, as Peter directs"
+}
+],
+"links": [
+{
+"ref": "Joel.3.5",
+"type": "callback",
+"note": "ὅσους ἂν προσκαλέσηται κύριος echoes Joel's οὓς κύριος προσκέκληται (Greek OT; Hebrew אֲשֶׁר יְהוָה קֹרֵא); unverified",
+"to": [
+"Joel.3.5a"
+]
+}
+],
+"flag": {
+"reason": "Joel 3:5 echo identified from memory of the Greek text; unverified."
+},
+"keyTerms": [
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "δωρεά",
+"gloss": "gift"
+},
+{
+"lemma": "προσκαλέω",
+"gloss": "call"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.37a -> Joel.3.5: ὅσους ἂν προσκαλέσηται κύριος",
+"link_words_not_in_target: Acts.2.37a -> Joel.3.5: οὓς κύριος προσκέκληται"
+]
+},
+{
+"id": "Acts.2.40a",
+"ref": "Acts.2.40",
+"end": "Acts.2.41",
+"heb": "ἑτέροις τε λόγοις πλείοσιν διεμαρτύρατο, καὶ παρεκάλει ⸀αὐτοὺς λέγων· Σώθητε ἀπὸ τῆς γενεᾶς τῆς σκολιᾶς ταύτης … οἱ μὲν ⸀οὖν ἀποδεξάμενοι τὸν λόγον αὐτοῦ ἐβαπτίσθησαν, καὶ προσετέθησαν ⸀ἐν τῇ ἡμέρᾳ ἐκείνῃ ψυχαὶ ὡσεὶ τρισχίλιαι",
+"gloss": "And with many other words he testified and exhorted them, saying: Be saved from this crooked generation. Those then who received his word were baptized, and there were added on that day about three thousand souls",
+"claim": "The narrator states that Peter urged them with many more words to be saved from this crooked generation, and that those who accepted his word were baptized, about three thousand being added that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "his generation",
+"ref": "Acts.2.40",
+"note": "τῆς γενεᾶς τῆς σκολιᾶς ταύτης, this crooked generation"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem at Pentecost",
+"priority": {
+"kind": "ranking",
+"heb": "λόγοις πλείοσιν",
+"note": "comparative: Peter spoke 'more' words than those reported"
+},
+"links": [
+{
+"ref": "Deut.32.5",
+"type": "callback",
+"note": "γενεὰ σκολιά (Greek OT; Hebrew דּוֹר עִקֵּשׁ)",
+"to": [
+"Deut.32.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "γενεά",
+"gloss": "generation"
+},
+{
+"lemma": "σκολιός",
+"gloss": "crooked"
+},
+{
+"lemma": "προστίθημι",
+"gloss": "add"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.2.40a -> Deut.32.5: γενεὰ σκολιά"
+]
+},
+{
+"id": "Acts.2.42a",
+"ref": "Acts.2.42",
+"end": "Acts.2.43",
+"heb": "ἦσαν δὲ προσκαρτεροῦντες τῇ διδαχῇ τῶν ἀποστόλων καὶ τῇ ⸀κοινωνίᾳ, τῇ κλάσει τοῦ ἄρτου καὶ ταῖς προσευχαῖς … ⸀Ἐγίνετο δὲ πάσῃ ψυχῇ φόβος, πολλά ⸀τε τέρατα καὶ σημεῖα διὰ τῶν ἀποστόλων ἐγίνετο",
+"gloss": "They were continuing steadfastly in the teaching of the apostles and in the fellowship, in the breaking of bread and in the prayers. And fear came upon every soul, and many wonders and signs were done through the apostles",
+"claim": "The narrator states that the believers devoted themselves to the apostles' teaching, fellowship, the breaking of bread and prayers, that fear came on everyone, and that many wonders and signs were done through the apostles.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "imperfect periphrastic summary statements (ἦσαν προσκαρτεροῦντες)"
+},
+"setting": "Jerusalem community after Pentecost",
+"keyTerms": [
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "κοινωνία",
+"gloss": "fellowship"
+},
+{
+"lemma": "κλάσις",
+"gloss": "breaking"
+}
+]
+},
+{
+"id": "Acts.2.44a",
+"ref": "Acts.2.44",
+"end": "Acts.2.47",
+"heb": "πάντες δὲ οἱ ⸀πιστεύοντες ⸂ἦσαν ἐπὶ τὸ αὐτὸ καὶ⸃ εἶχον ἅπαντα κοινά … καὶ τὰ κτήματα καὶ τὰς ὑπάρξεις ἐπίπρασκον καὶ διεμέριζον αὐτὰ πᾶσιν καθότι ἄν τις χρείαν εἶχεν … ὁ δὲ κύριος προσετίθει τοὺς σῳζομένους καθ’ ἡμέραν",
+"gloss": "and all who believed were together and had all things in common, and they sold their possessions and goods and distributed them to all as anyone had need … and the Lord was adding those being saved day by day",
+"claim": "The narrator states that the believers held all things in common, sold possessions to distribute to any in need, met daily in the temple and broke bread in homes with gladness, praising God and having favour with the people, while the Lord added daily those being saved.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "imperfect iterative verbs (ἐπίπρασκον, διεμέριζον, προσετίθει) describing ongoing practice"
+},
+"setting": "Jerusalem community; temple and homes",
+"keyTerms": [
+{
+"lemma": "κοινός",
+"gloss": "common"
+},
+{
+"lemma": "κτῆμα",
+"gloss": "possession"
+},
+{
+"lemma": "χρεία",
+"gloss": "need"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Acts.3.1a",
+"ref": "Acts.3.1",
+"end": "Acts.3.5",
+"heb": "⸂Πέτρος δὲ⸃ καὶ Ἰωάννης ἀνέβαινον εἰς τὸ ἱερὸν ἐπὶ τὴν ὥραν τῆς προσευχῆς τὴν ἐνάτην … καί τις ἀνὴρ χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ ὑπάρχων ἐβαστάζετο, ὃν ἐτίθουν καθ’ ἡμέραν πρὸς τὴν θύραν τοῦ ἱεροῦ τὴν λεγομένην Ὡραίαν",
+"gloss": "Peter and John were going up to the temple at the hour of prayer, the ninth … and a certain man lame from his mother's womb was being carried, whom they set daily at the gate of the temple called Beautiful",
+"claim": "The narrator states that as Peter and John went up to the temple at the ninth-hour prayer, a man lame from birth, set daily at the Beautiful Gate to beg, asked them for alms, and Peter told him to look at them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem temple, ninth hour (mid-afternoon), the gate called Beautiful",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ αἰτεῖν ἐλεημοσύνην",
+"gloss": "to ask alms",
+"class": "purpose",
+"who": "those who set the lame man at the gate"
+}
+],
+"metaCandidate": "Temple gate called 'Beautiful' (Josephus on the Corinthian/Nicanor gate; Mishnah Middot)",
+"keyTerms": [
+{
+"lemma": "χωλός",
+"gloss": "lame"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "alms"
+},
+{
+"lemma": "ἱερόν",
+"gloss": "temple"
+}
+]
+},
+{
+"id": "Acts.3.6a",
+"ref": "Acts.3.6",
+"end": "Acts.3.8",
+"heb": "Ἀργύριον καὶ χρυσίον οὐχ ὑπάρχει μοι, ὃ δὲ ἔχω τοῦτό σοι δίδωμι· ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου ⸀περιπάτει … καὶ ἐξαλλόμενος ἔστη καὶ περιεπάτει, καὶ εἰσῆλθεν σὺν αὐτοῖς εἰς τὸ ἱερὸν περιπατῶν καὶ ἁλλόμενος καὶ αἰνῶν τὸν θεόν",
+"gloss": "Silver and gold I do not have, but what I have, this I give you: in the name of Jesus Christ the Nazarene, walk … and leaping up he stood and walked, and entered with them into the temple walking and leaping and praising God",
+"claim": "Peter tells the lame man that he has no silver or gold but gives what he has, commanding him in the name of Jesus Christ the Nazarene to walk; the narrator states that his feet and ankles were immediately strengthened and he entered the temple walking, leaping and praising God.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "the lame man",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "miracle account",
+"criterion": "command in direct speech followed by narrated immediate effect (παραχρῆμα)"
+},
+"setting": "Jerusalem temple gate",
+"keyTerms": [
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "στερεόω",
+"gloss": "make strong"
+}
+]
+},
+{
+"id": "Acts.3.9a",
+"ref": "Acts.3.9",
+"end": "Acts.3.11",
+"heb": "ἐπεγίνωσκον ⸀δὲ αὐτὸν ὅτι ⸀οὗτος ἦν ὁ πρὸς τὴν ἐλεημοσύνην καθήμενος ἐπὶ τῇ Ὡραίᾳ Πύλῃ τοῦ ἱεροῦ … συνέδραμεν ⸂πᾶς ὁ λαὸς πρὸς αὐτοὺς⸃ ἐπὶ τῇ στοᾷ τῇ καλουμένῃ Σολομῶντος ἔκθαμβοι",
+"gloss": "they recognized him, that this was the one who sat for alms at the Beautiful Gate of the temple … all the people ran together to them at the portico called Solomon's, astonished",
+"claim": "The narrator states that all the people saw the man walking and praising God, recognized him as the beggar from the Beautiful Gate, were filled with wonder, and ran together to Solomon's portico.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem temple, Solomon's portico",
+"metaCandidate": "Solomon's portico on the east side of the temple (Josephus, Ant. 20.221; War 5.185)",
+"keyTerms": [
+{
+"lemma": "θάμβος",
+"gloss": "amazement"
+},
+{
+"lemma": "ἔκστασις",
+"gloss": "astonishment"
+},
+{
+"lemma": "στοά",
+"gloss": "portico"
+}
+]
+},
+{
+"id": "Acts.3.12a",
+"ref": "Acts.3.12",
+"end": "Acts.3.12",
+"heb": "Ἄνδρες Ἰσραηλῖται, τί θαυμάζετε ἐπὶ τούτῳ, ἢ ἡμῖν τί ἀτενίζετε ὡς ἰδίᾳ δυνάμει ἢ εὐσεβείᾳ πεποιηκόσιν τοῦ περιπατεῖν αὐτόν",
+"gloss": "Men of Israel, why do you marvel at this, or why do you stare at us as though by our own power or piety we had made him walk?",
+"claim": "Peter tells the people of Israel not to marvel or stare at the apostles as though they had made the man walk by their own power or piety.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Solomon's portico",
+"keyTerms": [
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "εὐσέβεια",
+"gloss": "piety"
+}
+]
+},
+{
+"id": "Acts.3.13a",
+"ref": "Acts.3.13",
+"end": "Acts.3.15",
+"heb": "ὁ θεὸς Ἀβραὰμ καὶ ⸂Ἰσαὰκ καὶ⸃ Ἰακώβ, ὁ θεὸς τῶν πατέρων ἡμῶν, ἐδόξασεν τὸν παῖδα αὐτοῦ Ἰησοῦν … ὑμεῖς δὲ τὸν ἅγιον καὶ δίκαιον ἠρνήσασθε καὶ ᾐτήσασθε ἄνδρα φονέα χαρισθῆναι ὑμῖν … τὸν δὲ ἀρχηγὸν τῆς ζωῆς ἀπεκτείνατε, ὃν ὁ θεὸς ἤγειρεν ἐκ νεκρῶν, οὗ ἡμεῖς μάρτυρές ἐσμεν",
+"gloss": "The God of Abraham and Isaac and Jacob, the God of our fathers, glorified his servant Jesus … but you denied the Holy and Righteous One and asked for a man, a murderer, to be granted to you, and the author of life you killed, whom God raised from the dead, of which we are witnesses",
+"claim": "Peter declares that the God of Abraham, Isaac and Jacob glorified his servant Jesus, whom the hearers handed over and denied before Pilate when he had decided to release him; they asked for a murderer and killed the author of life, whom God raised, the apostles being witnesses.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Jesus",
+"ref": "Acts.3.14",
+"note": "τὸν ἅγιον καὶ δίκαιον, the Holy and Righteous One; ἀρχηγὸν τῆς ζωῆς"
+},
+{
+"evaluator": "Peter",
+"of": "the hearers",
+"ref": "Acts.3.14",
+"note": "they denied him and asked for a murderer"
+},
+{
+"evaluator": "Peter",
+"of": "Pilate",
+"ref": "Acts.3.13",
+"note": "had decided to release Jesus"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Solomon's portico",
+"links": [
+{
+"ref": "Exod.3.6",
+"type": "formula",
+"note": "ὁ θεὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ, ὁ θεὸς τῶν πατέρων (Hebrew אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב)",
+"to": [
+"Exod.3.6a"
+]
+},
+{
+"ref": "Isa.52.13",
+"type": "callback",
+"note": "ὁ παῖς μου ... δοξασθήσεται (Greek OT) shares παῖς and δοξάζω; unverified",
+"to": [
+"Isa.52.13a"
+]
+}
+],
+"metaCandidate": "Pontius Pilate as prefect of Judea (Pilate inscription, Caesarea; Josephus; Tacitus)",
+"flag": {
+"reason": "The Isa 52:13 callback rests on two shared words in the Greek Old Testament; unverified."
+},
+"keyTerms": [
+{
+"lemma": "παῖς",
+"gloss": "servant"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "ἀρχηγός",
+"gloss": "author / leader"
+},
+{
+"lemma": "ἀρνέομαι",
+"gloss": "deny"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.3.13a -> Isa.52.13: ὁ παῖς μου",
+"link_words_in_neither: Acts.3.13a -> Isa.52.13: δοξασθήσεται",
+"link_words_in_neither: Acts.3.13a -> Isa.52.13: παῖς",
+"link_words_in_neither: Acts.3.13a -> Isa.52.13: δοξάζω",
+"link_words_not_in_target: Acts.3.13a -> Exod.3.6: ὁ θεὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ",
+"link_words_not_in_target: Acts.3.13a -> Exod.3.6: ὁ θεὸς τῶν πατέρων"
+]
+},
+{
+"id": "Acts.3.16a",
+"ref": "Acts.3.16",
+"end": "Acts.3.16",
+"heb": "καὶ ⸀ἐπὶ τῇ πίστει τοῦ ὀνόματος αὐτοῦ τοῦτον ὃν θεωρεῖτε καὶ οἴδατε ἐστερέωσεν τὸ ὄνομα αὐτοῦ, καὶ ἡ πίστις ἡ δι’ αὐτοῦ ἔδωκεν αὐτῷ τὴν ὁλοκληρίαν ταύτην ἀπέναντι πάντων ὑμῶν",
+"gloss": "and on the basis of faith in his name, this man whom you see and know, his name has made strong, and the faith which is through him has given him this complete soundness before you all",
+"claim": "Peter states that it is Jesus' name, through faith in that name, that made the man strong, and that faith through Jesus gave him full health before them all.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Solomon's portico",
+"flag": {
+"reason": "The syntax of 3:16 is compressed (repeated 'his name', 'faith through him'); the rendering is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "ὁλοκληρία",
+"gloss": "soundness"
+}
+]
+},
+{
+"id": "Acts.3.17a",
+"ref": "Acts.3.17",
+"end": "Acts.3.18",
+"heb": "οἶδα ὅτι κατὰ ἄγνοιαν ἐπράξατε, ὥσπερ καὶ οἱ ἄρχοντες ὑμῶν … ὁ δὲ θεὸς ἃ προκατήγγειλεν διὰ στόματος πάντων τῶν ⸀προφητῶν παθεῖν τὸν χριστὸν ⸀αὐτοῦ ἐπλήρωσεν οὕτως",
+"gloss": "I know that you acted in ignorance, as also your rulers; but God, the things which he announced beforehand through the mouth of all the prophets, that his Christ would suffer, he fulfilled in this way",
+"claim": "Peter tells the hearers he knows they and their rulers acted in ignorance, and that God thereby fulfilled what he foretold through all the prophets, that his Christ would suffer.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "brothers (men of Israel)",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the hearers and their rulers",
+"ref": "Acts.3.17",
+"note": "acted κατὰ ἄγνοιαν, in ignorance"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Solomon's portico",
+"keyTerms": [
+{
+"lemma": "ἄγνοια",
+"gloss": "ignorance"
+},
+{
+"lemma": "προκαταγγέλλω",
+"gloss": "announce beforehand"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+}
+]
+},
+{
+"id": "Acts.3.19a",
+"ref": "Acts.3.19",
+"end": "Acts.3.21",
+"heb": "μετανοήσατε οὖν καὶ ἐπιστρέψατε ⸀πρὸς τὸ ἐξαλειφθῆναι ὑμῶν τὰς ἁμαρτίας … ὅπως ἂν ἔλθωσιν καιροὶ ἀναψύξεως ἀπὸ προσώπου τοῦ κυρίου καὶ ἀποστείλῃ τὸν προκεχειρισμένον ὑμῖν χριστὸν Ἰησοῦν … ὃν δεῖ οὐρανὸν μὲν δέξασθαι ἄχρι χρόνων ἀποκαταστάσεως πάντων",
+"gloss": "Repent therefore and turn, so that your sins may be wiped out, so that times of refreshing may come from the face of the Lord and he may send the Christ appointed for you, Jesus, whom heaven must receive until the times of restoration of all things",
+"claim": "Peter calls the people to repent and turn so that their sins may be wiped out, that times of refreshing may come from the Lord and He may send Jesus, the Christ appointed for them, whom heaven must receive until the restoration of all things spoken of by God through the holy prophets.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperatives (μετανοήσατε, ἐπιστρέψατε) with purpose clauses"
+},
+"setting": "Solomon's portico",
+"purposes": [
+{
+"marker": "other",
+"heb": "⸀πρὸς τὸ ἐξαλειφθῆναι ὑμῶν τὰς ἁμαρτίας",
+"gloss": "so that your sins may be wiped out",
+"class": "purpose",
+"who": "the hearers' repentance, as Peter directs"
+},
+{
+"marker": "hopos",
+"heb": "ὅπως ἂν ἔλθωσιν καιροὶ ἀναψύξεως ἀπὸ προσώπου τοῦ κυρίου καὶ ἀποστείλῃ τὸν προκεχειρισμένον ὑμῖν χριστὸν Ἰησοῦν",
+"gloss": "so that times of refreshing may come from the face of the Lord and he may send the appointed Christ Jesus",
+"class": "purpose",
+"who": "the hearers' repentance, as Peter directs; the sending is God's act"
+}
+],
+"links": [
+{
+"ref": "Acts.1.6",
+"type": "callback",
+"note": "ἀποκαθιστάνεις / ἀποκαταστάσεως: the restoration asked about",
+"to": [
+"Acts.1.6a"
+]
+},
+{
+"ref": "Acts.1.11",
+"type": "back_reference",
+"note": "heaven has received Jesus who will come again",
+"to": [
+"Acts.1.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "ἐξαλείφω",
+"gloss": "wipe out"
+},
+{
+"lemma": "ἀνάψυξις",
+"gloss": "refreshing"
+},
+{
+"lemma": "ἀποκατάστασις",
+"gloss": "restoration"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.3.19a -> Acts.1.6: ἀποκαταστάσεως"
+]
+},
+{
+"id": "Acts.3.22a",
+"ref": "Acts.3.22",
+"end": "Acts.3.23",
+"heb": "Μωϋσῆς ⸀μὲν εἶπεν ὅτι Προφήτην ὑμῖν ἀναστήσει κύριος ὁ ⸀θεὸς ἐκ τῶν ἀδελφῶν ὑμῶν ὡς ἐμέ· αὐτοῦ ἀκούσεσθε κατὰ πάντα ὅσα ἂν λαλήσῃ πρὸς ὑμᾶς … ἔσται δὲ πᾶσα ψυχὴ ἥτις ⸀ἂν μὴ ἀκούσῃ τοῦ προφήτου ἐκείνου ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ",
+"gloss": "Moses said: A prophet the Lord God will raise up for you from your brothers like me; him you shall hear in all things whatever he speaks to you. And it will be that every soul which does not hear that prophet will be utterly destroyed from the people",
+"claim": "Peter cites Moses' word that the Lord God will raise up a prophet like Moses from among their brothers whom they must hear in everything, and that whoever does not hear that prophet will be destroyed from the people.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "quotation",
+"criterion": "Μωϋσῆς μὲν εἶπεν ὅτι introducing a combined quotation"
+},
+"setting": "Solomon's portico",
+"links": [
+{
+"ref": "Deut.18.15",
+"type": "quotation",
+"note": "προφήτην ἐκ τῶν ἀδελφῶν σου ὡς ἐμὲ ἀναστήσει σοι κύριος ὁ θεός σου· αὐτοῦ ἀκούσεσθε; near the Greek Old Testament with reordering; unverified",
+"to": [
+"Deut.18.15a"
+]
+},
+{
+"ref": "Deut.18.19",
+"type": "quotation",
+"note": "whoever does not listen (Hebrew אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ 'I will require it of him'); Acts differs from both Hebrew and Greek here; unverified",
+"to": [
+"Deut.18.18a"
+]
+},
+{
+"ref": "Lev.23.29",
+"type": "quotation",
+"note": "ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ αὐτῆς (Greek OT; Hebrew וְנִכְרְתָה מֵעַמֶּיהָ); unverified",
+"to": [
+"Lev.23.26a"
+]
+}
+],
+"flag": {
+"reason": "The quotation is composite; its agreement with Hebrew or Greek Deuteronomy and Leviticus is assessed from memory and unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "hear"
+},
+{
+"lemma": "ἐξολεθρεύω",
+"gloss": "destroy utterly"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.3.22a -> Deut.18.15: προφήτην ἐκ τῶν ἀδελφῶν σου ὡς ἐμὲ ἀναστ",
+"link_words_not_in_target: Acts.3.22a -> Deut.18.15: αὐτοῦ ἀκούσεσθε",
+"link_words_not_in_target: Acts.3.22a -> Lev.23.29: ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ αὐτῆς"
+]
+},
+{
+"id": "Acts.3.24a",
+"ref": "Acts.3.24",
+"end": "Acts.3.26",
+"heb": "καὶ πάντες δὲ οἱ προφῆται ἀπὸ Σαμουὴλ καὶ τῶν καθεξῆς ὅσοι ἐλάλησαν καὶ κατήγγειλαν τὰς ἡμέρας ταύτας … ὑμεῖς ἐστε ⸀οἱ υἱοὶ τῶν προφητῶν καὶ τῆς διαθήκης ἧς ⸂διέθετο ὁ θεὸς⸃ πρὸς τοὺς πατέρας ⸀ὑμῶν, λέγων πρὸς Ἀβραάμ Καὶ ἐν τῷ σπέρματί σου ⸀ἐνευλογηθήσονται πᾶσαι αἱ πατριαὶ τῆς γῆς … ὑμῖν πρῶτον ⸂ἀναστήσας ὁ θεὸς⸃ τὸν παῖδα ⸀αὐτοῦ ἀπέστειλεν αὐτὸν εὐλογοῦντα ὑμᾶς ἐν τῷ ἀποστρέφειν ἕκαστον ἀπὸ τῶν πονηριῶν ὑμῶν",
+"gloss": "And all the prophets from Samuel and those after, as many as spoke, also announced these days. You are the sons of the prophets and of the covenant which God covenanted with your fathers, saying to Abraham: And in your seed all the families of the earth will be blessed. To you first God, having raised up his servant, sent him blessing you in turning each one from your wickednesses",
+"claim": "Peter states that all the prophets from Samuel onward announced these days, that the hearers are heirs of the prophets and of God's covenant with Abraham that in his seed all families of the earth will be blessed, and that God raised up his servant and sent him to them first to bless them by turning each from wickedness.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "men of Israel",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Solomon's portico",
+"priority": {
+"kind": "ranking",
+"heb": "ὑμῖν πρῶτον",
+"note": "Israel is placed first in sequence for God's sending of his servant, before 'all the families of the earth'"
+},
+"links": [
+{
+"ref": "Gen.22.18",
+"type": "quotation",
+"note": "ἐνευλογηθήσονται ἐν τῷ σπέρματί σου πάντα τὰ ἔθνη τῆς γῆς (Greek OT); Acts has αἱ πατριαί, closer to Gen 12:3 αἱ φυλαί; neither exactly; unverified",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Gen.12.3",
+"type": "quotation",
+"note": "כָּל מִשְׁפְּחֹת הָאֲדָמָה 'all families of the ground'",
+"to": [
+"Gen.12.1a"
+]
+}
+],
+"flag": {
+"reason": "Wording agrees exactly with neither Hebrew nor Greek of Gen 22:18 or 12:3; unverified."
+},
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "πατριά",
+"gloss": "family"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.3.24a -> Gen.22.18: αἱ φυλαί",
+"link_words_not_in_target: Acts.3.24a -> Gen.22.18: ἐνευλογηθήσονται ἐν τῷ σπέρματί σου πάντ",
+"link_words_not_in_target: Acts.3.24a -> Gen.22.18: αἱ πατριαί"
+]
+},
+{
+"id": "Acts.4.1a",
+"ref": "Acts.4.1",
+"end": "Acts.4.4",
+"heb": "διαπονούμενοι διὰ τὸ διδάσκειν αὐτοὺς τὸν λαὸν καὶ καταγγέλλειν ἐν τῷ Ἰησοῦ τὴν ἀνάστασιν ⸂τὴν ἐκ⸃ νεκρῶν … πολλοὶ δὲ τῶν ἀκουσάντων τὸν λόγον ἐπίστευσαν, καὶ ἐγενήθη ⸀ὁ ἀριθμὸς τῶν ἀνδρῶν ⸀ὡς χιλιάδες πέντε",
+"gloss": "being greatly annoyed because they were teaching the people and proclaiming in Jesus the resurrection from the dead … but many of those who heard the word believed, and the number of the men became about five thousand",
+"claim": "The narrator states that the priests, the captain of the temple and the Sadducees, annoyed that the apostles taught the resurrection from the dead in Jesus, arrested them and held them overnight, but many hearers believed, the men numbering about five thousand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem temple, evening",
+"metaCandidate": "Captain of the temple and the Sadducees (Josephus, Ant. 18.16-17; 20.131)",
+"keyTerms": [
+{
+"lemma": "διαπονέομαι",
+"gloss": "be annoyed"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "Σαδδουκαῖος",
+"gloss": "Sadducee"
+}
+]
+},
+{
+"id": "Acts.4.5a",
+"ref": "Acts.4.5",
+"end": "Acts.4.7",
+"heb": "(καὶ ⸂Ἅννας ὁ ἀρχιερεὺς καὶ Καϊάφας καὶ Ἰωάννης καὶ Ἀλέξανδρος⸃ καὶ ὅσοι ἦσαν ἐκ γένους ἀρχιερατικοῦ) … ἐν ⸀τῷ μέσῳ ἐπυνθάνοντο· Ἐν ποίᾳ δυνάμει ἢ ἐν ποίῳ ὀνόματι ἐποιήσατε τοῦτο ὑμεῖς",
+"gloss": "and Annas the high priest and Caiaphas and John and Alexander and as many as were of high-priestly family … By what power or in what name did you do this?",
+"claim": "The narrator states that the rulers, elders and scribes assembled in Jerusalem with Annas the high priest, Caiaphas, John, Alexander and the high-priestly family, and asked the apostles by what power or name they had done this.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with interrogation",
+"criterion": "narration and question in direct speech"
+},
+"setting": "Jerusalem, the next day; council",
+"metaCandidate": "Annas and Caiaphas as high priests (Josephus, Ant. 18.26-35; Caiaphas ossuary)",
+"flag": {
+"reason": "The text calls Annas 'the high priest' while Caiaphas is also named; the relation of their offices at this point is not stated."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχιερεύς",
+"gloss": "high priest"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Acts.4.8a",
+"ref": "Acts.4.8",
+"end": "Acts.4.10",
+"heb": "τότε Πέτρος πλησθεὶς πνεύματος ἁγίου εἶπεν πρὸς αὐτούς· Ἄρχοντες τοῦ λαοῦ καὶ ⸀πρεσβύτεροι … γνωστὸν ἔστω πᾶσιν ὑμῖν καὶ παντὶ τῷ λαῷ Ἰσραὴλ ὅτι ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου, ὃν ὑμεῖς ἐσταυρώσατε, ὃν ὁ θεὸς ἤγειρεν ἐκ νεκρῶν, ἐν τούτῳ οὗτος παρέστηκεν ἐνώπιον ὑμῶν ὑγιής",
+"gloss": "Then Peter, filled with the Holy Spirit, said to them: Rulers of the people and elders … let it be known to you all and to all the people of Israel that in the name of Jesus Christ the Nazarene, whom you crucified, whom God raised from the dead, in this one this man stands before you healthy",
+"claim": "Peter, filled with the Holy Spirit, tells the rulers and elders, if they examine them over a good deed to a sick man, that all Israel should know the man stands healthy by the name of Jesus Christ the Nazarene, whom they crucified and God raised.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "rulers and elders of the people",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Peter",
+"ref": "Acts.4.8",
+"note": "πλησθεὶς πνεύματος ἁγίου, filled with the Holy Spirit"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem council",
+"keyTerms": [
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "ὑγιής",
+"gloss": "healthy"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save / heal"
+}
+]
+},
+{
+"id": "Acts.4.11a",
+"ref": "Acts.4.11",
+"end": "Acts.4.12",
+"heb": "οὗτός ἐστιν ὁ λίθος ὁ ἐξουθενηθεὶς ὑφ’ ὑμῶν τῶν ⸀οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας … καὶ οὐκ ἔστιν ἐν ἄλλῳ οὐδενὶ ἡ σωτηρία, ⸀οὐδὲ γὰρ ὄνομά ἐστιν ἕτερον ⸂ὑπὸ τὸν οὐρανὸν⸃ τὸ δεδομένον ἐν ἀνθρώποις ἐν ᾧ δεῖ σωθῆναι ἡμᾶς",
+"gloss": "This one is the stone despised by you the builders, which has become the head of the corner. And salvation is in no other one, for neither is there another name under heaven given among men by which we must be saved",
+"claim": "Peter declares that Jesus is the stone the builders despised that has become the cornerstone, and that there is salvation in no one else, no other name under heaven being given among humans by which they must be saved.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "rulers and elders",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "the rulers",
+"ref": "Acts.4.11",
+"note": "the builders who despised the stone"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem council",
+"links": [
+{
+"ref": "Ps.118.22",
+"type": "quotation",
+"note": "λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας (Greek OT); Acts has ἐξουθενηθείς and second person, agreeing with neither verbatim; unverified",
+"to": [
+"Ps.118.22a"
+]
+}
+],
+"flag": {
+"reason": "Quotation is adapted (ἐξουθενηθείς, 'by you'); agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "λίθος",
+"gloss": "stone"
+},
+{
+"lemma": "κεφαλὴ γωνίας",
+"gloss": "head of the corner"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.4.11a -> Ps.118.22: λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες",
+"link_words_not_in_target: Acts.4.11a -> Ps.118.22: οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας",
+"link_words_not_in_target: Acts.4.11a -> Ps.118.22: ἐξουθενηθείς"
+]
+},
+{
+"id": "Acts.4.13a",
+"ref": "Acts.4.13",
+"end": "Acts.4.14",
+"heb": "Θεωροῦντες δὲ τὴν τοῦ Πέτρου παρρησίαν καὶ Ἰωάννου καὶ καταλαβόμενοι ὅτι ἄνθρωποι ἀγράμματοί εἰσιν καὶ ἰδιῶται, ἐθαύμαζον, ἐπεγίνωσκόν τε αὐτοὺς ὅτι σὺν τῷ Ἰησοῦ ἦσαν … οὐδὲν εἶχον ἀντειπεῖν",
+"gloss": "Seeing the boldness of Peter and John and perceiving that they were unlettered and ordinary men, they marvelled, and recognized them that they had been with Jesus … they had nothing to say against it",
+"claim": "The narrator states that the council, seeing the boldness of Peter and John and perceiving that they were unlettered, ordinary men, marvelled, recognized that they had been with Jesus, and seeing the healed man with them had nothing to answer.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "the council",
+"of": "Peter and John",
+"ref": "Acts.4.13",
+"note": "ἀγράμματοι καὶ ἰδιῶται, unlettered and ordinary"
+},
+{
+"evaluator": "narrator",
+"of": "Peter and John",
+"ref": "Acts.4.13",
+"note": "their παρρησία"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem council",
+"keyTerms": [
+{
+"lemma": "παρρησία",
+"gloss": "boldness"
+},
+{
+"lemma": "ἀγράμματος",
+"gloss": "unlettered"
+},
+{
+"lemma": "ἰδιώτης",
+"gloss": "layman"
+}
+]
+},
+{
+"id": "Acts.4.15a",
+"ref": "Acts.4.15",
+"end": "Acts.4.18",
+"heb": "ὅτι μὲν γὰρ γνωστὸν σημεῖον γέγονεν δι’ αὐτῶν πᾶσιν τοῖς κατοικοῦσιν Ἰερουσαλὴμ φανερόν, καὶ οὐ δυνάμεθα ⸀ἀρνεῖσθαι … ἀλλ’ ἵνα μὴ ἐπὶ πλεῖον διανεμηθῇ εἰς τὸν λαόν, ⸀ἀπειλησώμεθα αὐτοῖς μηκέτι λαλεῖν ἐπὶ τῷ ὀνόματι τούτῳ μηδενὶ ἀνθρώπων … καὶ καλέσαντες αὐτοὺς παρήγγειλαν ⸀τὸ καθόλου μὴ φθέγγεσθαι μηδὲ διδάσκειν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ",
+"gloss": "that a known sign has come about through them is manifest to all who dwell in Jerusalem, and we cannot deny it; but in order that it may not spread further among the people, let us threaten them to speak no more in this name to anyone … and calling them they commanded them not to speak or teach at all in the name of Jesus",
+"claim": "The council, conferring privately, admits that a notable sign done through the apostles is evident to all Jerusalem and cannot be denied, and resolves, to stop it spreading, to forbid them to speak in Jesus' name; they so command them.",
+"speaker": {
+"type": "collective",
+"name": "the council",
+"mediator": null
+},
+"addressee": "one another",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "deliberation in direct speech",
+"criterion": "private council speech introduced by λέγοντες, followed by narrated command"
+},
+"setting": "Jerusalem council, in closed session",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἐπὶ πλεῖον διανεμηθῇ εἰς τὸν λαόν",
+"gloss": "in order that it may not spread further to the people",
+"class": "negative_purpose",
+"who": "the council"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ πλεῖον",
+"note": "comparative: the council aims to stop the report spreading 'further' than it has"
+},
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "ἀπειλέω",
+"gloss": "threaten"
+},
+{
+"lemma": "φθέγγομαι",
+"gloss": "utter"
+}
+]
+},
+{
+"id": "Acts.4.19a",
+"ref": "Acts.4.19",
+"end": "Acts.4.20",
+"heb": "Εἰ δίκαιόν ἐστιν ἐνώπιον τοῦ θεοῦ ὑμῶν ἀκούειν μᾶλλον ἢ τοῦ θεοῦ, κρίνατε … οὐ δυνάμεθα γὰρ ἡμεῖς ἃ εἴδαμεν καὶ ἠκούσαμεν μὴ λαλεῖν",
+"gloss": "Whether it is right before God to listen to you rather than to God, you judge; for we cannot but speak the things we saw and heard",
+"claim": "Peter and John answer the council that it is for them to judge whether it is right before God to obey them rather than God, since they cannot stop speaking what they have seen and heard.",
+"speaker": {
+"type": "apostle",
+"name": "Peter and John",
+"mediator": null
+},
+"addressee": "the council",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "direct speech reply",
+"criterion": "answer introduced by ἀποκριθέντες εἶπον"
+},
+"setting": "Jerusalem council",
+"priority": {
+"kind": "ranking",
+"heb": "ὑμῶν ἀκούειν μᾶλλον ἢ τοῦ θεοῦ",
+"note": "listening to God is set against and above listening to the council (μᾶλλον ἢ)"
+},
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "right"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "listen / obey"
+},
+{
+"lemma": "λαλέω",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Acts.4.21a",
+"ref": "Acts.4.21",
+"end": "Acts.4.22",
+"heb": "οἱ δὲ προσαπειλησάμενοι ἀπέλυσαν αὐτούς, μηδὲν εὑρίσκοντες τὸ πῶς ⸀κολάσωνται αὐτούς, διὰ τὸν λαόν, ὅτι πάντες ἐδόξαζον τὸν θεὸν ἐπὶ τῷ γεγονότι … ἐτῶν γὰρ ἦν πλειόνων τεσσεράκοντα ὁ ἄνθρωπος ἐφ’ ὃν ⸀γεγόνει τὸ σημεῖον τοῦτο τῆς ἰάσεως",
+"gloss": "and having threatened them further they released them, finding nothing as to how they might punish them, because of the people, because all were glorifying God for what had happened; for the man on whom this sign of healing had happened was more than forty years old",
+"claim": "The narrator states that the council released the apostles with further threats, finding no way to punish them because the people were glorifying God, the healed man being over forty years old.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem council",
+"priority": {
+"kind": "ranking",
+"heb": "ἐτῶν γὰρ ἦν πλειόνων τεσσεράκοντα",
+"note": "comparative of age: the man was 'more than' forty years old"
+},
+"keyTerms": [
+{
+"lemma": "κολάζω",
+"gloss": "punish"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+},
+{
+"lemma": "ἴασις",
+"gloss": "healing"
+}
+]
+},
+{
+"id": "Acts.4.23a",
+"ref": "Acts.4.23",
+"end": "Acts.4.24",
+"heb": "Ἀπολυθέντες δὲ ἦλθον πρὸς τοὺς ἰδίους καὶ ἀπήγγειλαν ὅσα πρὸς αὐτοὺς οἱ ἀρχιερεῖς καὶ οἱ πρεσβύτεροι εἶπαν … Δέσποτα, ⸀σὺ ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς",
+"gloss": "Having been released they came to their own and reported … Master, you who made the heaven and the earth and the sea and all things in them",
+"claim": "The narrator states that the released apostles reported to their companions, who with one mind lifted their voice to God, addressing Him as Master who made heaven, earth, sea and everything in them.",
+"speaker": {
+"type": "collective",
+"name": "the believers",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "collective direct speech addressed to God with vocative Δέσποτα and participial predication"
+},
+"setting": "Jerusalem, gathering of the believers",
+"links": [
+{
+"ref": "Exod.20.11",
+"type": "formula",
+"note": "τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς",
+"to": [
+"Exod.20.11a"
+]
+},
+{
+"ref": "Ps.146.6",
+"type": "formula",
+"note": "same creation formula τὸν οὐρανὸν καὶ τὴν γῆν, τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς",
+"to": [
+"Ps.146.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+},
+{
+"lemma": "ποιέω",
+"gloss": "make"
+},
+{
+"lemma": "ὁμοθυμαδόν",
+"gloss": "with one mind"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.4.23a -> Exod.20.11: τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν",
+"link_words_not_in_target: Acts.4.23a -> Ps.146.6: τὸν οὐρανὸν καὶ τὴν γῆν",
+"link_words_not_in_target: Acts.4.23a -> Ps.146.6: τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς"
+]
+},
+{
+"id": "Acts.4.25a",
+"ref": "Acts.4.25",
+"end": "Acts.4.26",
+"heb": "ὁ ⸂τοῦ πατρὸς ἡμῶν⸃ διὰ ⸂πνεύματος ἁγίου⸃ στόματος Δαυὶδ παιδός σου εἰπών· Ἱνατί ἐφρύαξαν ἔθνη καὶ λαοὶ ἐμελέτησαν κενά … παρέστησαν οἱ βασιλεῖς τῆς γῆς καὶ οἱ ἄρχοντες συνήχθησαν ἐπὶ τὸ αὐτὸ κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ",
+"gloss": "who through the Holy Spirit by the mouth of our father David your servant said: Why did nations rage and peoples devise empty things? The kings of the earth stood by and the rulers were gathered together against the Lord and against his Christ",
+"claim": "The believers say in prayer that God spoke through the Holy Spirit by the mouth of David, His servant, the psalm asking why nations raged and kings and rulers gathered against the Lord and His anointed.",
+"speaker": {
+"type": "collective",
+"name": "the believers",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "prayer with quotation",
+"criterion": "scripture quoted within prayer, introduced by εἰπών"
+},
+"setting": "Jerusalem, gathering of the believers",
+"links": [
+{
+"ref": "Ps.2.1",
+"type": "quotation",
+"note": "ἱνατί ἐφρύαξαν ἔθνη καὶ λαοὶ ἐμελέτησαν κενά agrees with the Greek Old Testament; unverified",
+"to": [
+"Ps.2.1a"
+]
+},
+{
+"ref": "Ps.2.2",
+"type": "quotation",
+"note": "κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ (Hebrew עַל־יְהוָה וְעַל־מְשִׁיחוֹ)",
+"to": [
+"Ps.2.1a"
+]
+}
+],
+"flag": {
+"reason": "The Greek of the opening clause of 4:25 is notoriously awkward (ὁ τοῦ πατρὸς ἡμῶν διὰ πνεύματος ἁγίου στόματος Δαυίδ); the rendering is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "φρυάσσω",
+"gloss": "rage"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed"
+},
+{
+"lemma": "στόμα",
+"gloss": "mouth"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.4.25a -> Ps.2.1: ἱνατί ἐφρύαξαν ἔθνη καὶ λαοὶ ἐμελέτησαν ",
+"link_words_not_in_target: Acts.4.25a -> Ps.2.2: κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτ"
+]
+},
+{
+"id": "Acts.4.27a",
+"ref": "Acts.4.27",
+"end": "Acts.4.28",
+"heb": "συνήχθησαν γὰρ ἐπ’ ἀληθείας ⸂ἐν τῇ πόλει ταύτῃ⸃ ἐπὶ τὸν ἅγιον παῖδά σου Ἰησοῦν, ὃν ἔχρισας, Ἡρῴδης τε καὶ Πόντιος Πιλᾶτος σὺν ἔθνεσιν καὶ λαοῖς Ἰσραήλ … ποιῆσαι ὅσα ἡ χείρ σου καὶ ἡ ⸀βουλὴ προώρισεν γενέσθαι",
+"gloss": "For truly there gathered together in this city against your holy servant Jesus, whom you anointed, both Herod and Pontius Pilate with nations and peoples of Israel, to do whatever your hand and your plan predestined to happen",
+"claim": "The believers state in prayer that Herod and Pontius Pilate with the nations and peoples of Israel truly gathered in Jerusalem against God's anointed servant Jesus, to do what God's hand and plan had determined beforehand.",
+"speaker": {
+"type": "collective",
+"name": "the believers",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "application of the quotation in second-person address to God (ἔχρισας, σου)"
+},
+"setting": "Jerusalem, gathering of the believers",
+"purposes": [
+{
+"marker": "other",
+"heb": "ποιῆσαι ὅσα ἡ χείρ σου καὶ ἡ ⸀βουλὴ προώρισεν γενέσθαι",
+"gloss": "to do whatever your hand and plan predestined to happen",
+"class": "result",
+"who": "Herod, Pilate and the peoples, within God's predetermined plan"
+}
+],
+"links": [
+{
+"ref": "Acts.4.26",
+"type": "repetition",
+"note": "συνήχθησαν ἐπὶ τὸ αὐτό ... repeated as συνήχθησαν ... ἐπὶ τὸν ἅγιον παῖδά σου; the ἔθνη and λαοί of the psalm applied",
+"to": [
+"Acts.4.25a"
+]
+},
+{
+"ref": "Luke.23.12",
+"type": "back_reference",
+"note": "Herod and Pilate became friends that day",
+"to": [
+"Luke.23.8a"
+]
+}
+],
+"metaCandidate": "Herod Antipas and Pontius Pilate (Josephus; Pilate inscription, Caesarea)",
+"flag": {
+"reason": "ποιῆσαι may be read as purpose or as result of the gathering; class assigned is a judgment."
+},
+"keyTerms": [
+{
+"lemma": "προορίζω",
+"gloss": "predestine"
+},
+{
+"lemma": "βουλή",
+"gloss": "plan"
+},
+{
+"lemma": "χρίω",
+"gloss": "anoint"
+}
+]
+},
+{
+"id": "Acts.4.29a",
+"ref": "Acts.4.29",
+"end": "Acts.4.31",
+"heb": "καὶ τὰ νῦν, κύριε, ἔπιδε ἐπὶ τὰς ἀπειλὰς αὐτῶν καὶ δὸς τοῖς δούλοις σου μετὰ παρρησίας πάσης λαλεῖν τὸν λόγον σου … καὶ δεηθέντων αὐτῶν ἐσαλεύθη ὁ τόπος ἐν ᾧ ἦσαν συνηγμένοι, καὶ ἐπλήσθησαν ἅπαντες ⸂τοῦ ἁγίου πνεύματος⸃, καὶ ἐλάλουν τὸν λόγον τοῦ θεοῦ μετὰ παρρησίας",
+"gloss": "And now, Lord, look upon their threats and grant to your servants to speak your word with all boldness … and when they had prayed the place in which they were gathered was shaken, and they were all filled with the Holy Spirit and spoke the word of God with boldness",
+"claim": "The believers ask the Lord to regard the threats and grant his servants boldness, with healing, signs and wonders through Jesus' name; the narrator states that the place shook, all were filled with the Holy Spirit and spoke God's word boldly.",
+"speaker": {
+"type": "collective",
+"name": "the believers",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer and narrated answer",
+"criterion": "imperatives of petition (ἔπιδε, δός) followed by narration"
+},
+"setting": "Jerusalem, gathering of the believers",
+"keyTerms": [
+{
+"lemma": "παρρησία",
+"gloss": "boldness"
+},
+{
+"lemma": "σαλεύω",
+"gloss": "shake"
+},
+{
+"lemma": "ἴασις",
+"gloss": "healing"
+}
+]
+},
+{
+"id": "Acts.4.32a",
+"ref": "Acts.4.32",
+"end": "Acts.4.35",
+"heb": "Τοῦ δὲ πλήθους τῶν πιστευσάντων ἦν ⸀καρδία καὶ ⸀ψυχὴ μία, καὶ οὐδὲ εἷς τι τῶν ὑπαρχόντων ⸀αὐτῷ ἔλεγεν ἴδιον εἶναι, ἀλλ’ ἦν αὐτοῖς ⸀πάντα κοινά … καὶ ⸂δυνάμει μεγάλῃ⸃ ἀπεδίδουν τὸ μαρτύριον οἱ ἀπόστολοι ⸂τῆς ἀναστάσεως τοῦ κυρίου Ἰησοῦ⸃, χάρις τε μεγάλη ἦν ἐπὶ πάντας αὐτούς … οὐδὲ γὰρ ἐνδεής τις ⸀ἦν ἐν αὐτοῖς",
+"gloss": "Of the multitude of those who believed there was one heart and soul, and not one said any of his possessions was his own, but all things were common to them; and with great power the apostles gave the testimony of the resurrection of the Lord Jesus, and great grace was upon them all; for neither was anyone needy among them",
+"claim": "The narrator states that the believers were of one heart and soul, held everything in common, the apostles testified with great power to the Lord Jesus' resurrection, and no one was in need because owners of land and houses sold them and laid the proceeds at the apostles' feet for distribution to each as needed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "imperfect summary statements with explanatory γάρ"
+},
+"setting": "Jerusalem community",
+"links": [
+{
+"ref": "Acts.2.44",
+"type": "repetition",
+"note": "εἶχον ἅπαντα κοινά / ἦν αὐτοῖς πάντα κοινά; καθότι ἄν τις χρείαν εἶχεν repeated verbatim",
+"to": [
+"Acts.2.44a"
+]
+},
+{
+"ref": "Deut.15.4",
+"type": "callback",
+"note": "οὐκ ἔσται ἐν σοὶ ἐνδεής (Greek OT; Hebrew לֹא יִהְיֶה־בְּךָ אֶבְיוֹן); shares ἐνδεής; unverified",
+"to": [
+"Deut.15.4a"
+]
+}
+],
+"flag": {
+"reason": "The Deut 15:4 callback rests on a single shared word; unverified."
+},
+"keyTerms": [
+{
+"lemma": "κοινός",
+"gloss": "common"
+},
+{
+"lemma": "ψυχή",
+"gloss": "soul"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+},
+{
+"lemma": "ἐνδεής",
+"gloss": "needy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.4.32a -> Deut.15.4: οὐκ ἔσται ἐν σοὶ ἐνδεής",
+"link_words_not_in_target: Acts.4.32a -> Deut.15.4: ἐνδεής"
+]
+},
+{
+"id": "Acts.4.36a",
+"ref": "Acts.4.36",
+"end": "Acts.4.37",
+"heb": "⸀Ἰωσὴφ δὲ ὁ ἐπικληθεὶς Βαρναβᾶς ἀπὸ τῶν ἀποστόλων, ὅ ἐστιν μεθερμηνευόμενον υἱὸς παρακλήσεως, Λευίτης, Κύπριος τῷ γένει … ὑπάρχοντος αὐτῷ ἀγροῦ πωλήσας ἤνεγκεν τὸ χρῆμα καὶ ἔθηκεν ⸀παρὰ τοὺς πόδας τῶν ἀποστόλων",
+"gloss": "Joseph, who was called Barnabas by the apostles, which translated is son of encouragement, a Levite, a Cypriot by birth, having a field, sold it and brought the money and laid it at the feet of the apostles",
+"claim": "The narrator states that Joseph, named Barnabas ('son of encouragement') by the apostles, a Levite from Cyprus, sold a field and laid the money at the apostles' feet.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "the apostles",
+"of": "Joseph",
+"ref": "Acts.4.36",
+"note": "named υἱὸς παρακλήσεως, son of encouragement"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem community",
+"metaCandidate": "Jewish community on Cyprus (Josephus; inscriptions)",
+"flag": {
+"reason": "The etymology 'son of encouragement' for Barnabas is given by the text; its derivation is not evident from Aramaic as I read it."
+},
+"keyTerms": [
+{
+"lemma": "παράκλησις",
+"gloss": "encouragement"
+},
+{
+"lemma": "Λευίτης",
+"gloss": "Levite"
+},
+{
+"lemma": "ἀγρός",
+"gloss": "field"
+}
+]
+},
+{
+"id": "Acts.5.1a",
+"ref": "Acts.5.1",
+"end": "Acts.5.2",
+"heb": "Ἀνὴρ δέ τις Ἁνανίας ὀνόματι σὺν Σαπφίρῃ τῇ γυναικὶ αὐτοῦ ἐπώλησεν κτῆμα … καὶ ἐνοσφίσατο ἀπὸ τῆς τιμῆς, συνειδυίης καὶ τῆς ⸀γυναικός, καὶ ἐνέγκας μέρος τι παρὰ τοὺς πόδας τῶν ἀποστόλων ἔθηκεν",
+"gloss": "A certain man named Ananias with Sapphira his wife sold a property, and kept back for himself some of the price, his wife also knowing, and bringing a certain part he laid it at the feet of the apostles",
+"claim": "The narrator states that Ananias with his wife Sapphira sold property, kept back part of the price with her knowledge, and laid only a part at the apostles' feet.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem community",
+"links": [
+{
+"ref": "Josh.7.1",
+"type": "callback",
+"note": "ἐνοσφίσαντο ἀπὸ τοῦ ἀναθέματος (Greek OT) shares the rare verb νοσφίζομαι; unverified",
+"to": [
+"Josh.7.1a"
+]
+}
+],
+"flag": {
+"reason": "Callback to Josh 7:1 rests on one rare shared verb in the Greek Old Testament; unverified."
+},
+"keyTerms": [
+{
+"lemma": "νοσφίζομαι",
+"gloss": "embezzle"
+},
+{
+"lemma": "τιμή",
+"gloss": "price"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.5.1a -> Josh.7.1: νοσφίζομαι",
+"link_words_not_in_target: Acts.5.1a -> Josh.7.1: ἐνοσφίσαντο ἀπὸ τοῦ ἀναθέματος"
+]
+},
+{
+"id": "Acts.5.3a",
+"ref": "Acts.5.3",
+"end": "Acts.5.4",
+"heb": "Ἁνανία, διὰ τί ἐπλήρωσεν ὁ Σατανᾶς τὴν καρδίαν σου, ψεύσασθαί σε τὸ πνεῦμα τὸ ἅγιον καὶ ⸀νοσφίσασθαι ἀπὸ τῆς τιμῆς τοῦ χωρίου … οὐκ ἐψεύσω ἀνθρώποις ἀλλὰ τῷ θεῷ",
+"gloss": "Ananias, why did Satan fill your heart for you to lie to the Holy Spirit and keep back some of the price of the land? … You did not lie to men but to God",
+"claim": "Peter asks Ananias why Satan filled his heart to lie to the Holy Spirit and keep back part of the price, noting the land and its price were his to control, and declares that he lied not to humans but to God.",
+"speaker": {
+"type": "apostle",
+"name": "Peter",
+"mediator": null
+},
+"addressee": "Ananias",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Ananias",
+"ref": "Acts.5.3",
+"note": "Satan filled his heart; he lied to the Holy Spirit, to God"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "rebuke in direct speech",
+"criterion": "rhetorical questions with vocative"
+},
+"setting": "Jerusalem community",
+"ambiguity": "Peter's words equate lying to the Holy Spirit (5:3) with lying to God (5:4) without further comment.",
+"keyTerms": [
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+},
+{
+"lemma": "ψεύδομαι",
+"gloss": "lie"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+}
+]
+},
+{
+"id": "Acts.5.5a",
+"ref": "Acts.5.5",
+"end": "Acts.5.6",
+"heb": "ἀκούων δὲ ὁ Ἁνανίας τοὺς λόγους τούτους πεσὼν ἐξέψυξεν· καὶ ἐγένετο φόβος μέγας ἐπὶ πάντας τοὺς ⸀ἀκούοντας … ἀναστάντες δὲ οἱ νεώτεροι συνέστειλαν αὐτὸν καὶ ἐξενέγκαντες ἔθαψαν",
+"gloss": "Hearing these words Ananias fell down and breathed his last, and great fear came on all who heard; and the young men arose, wrapped him up and carrying him out buried him",
+"claim": "The narrator states that on hearing these words Ananias fell and died, great fear came on all who heard, and the young men buried him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem community",
+"keyTerms": [
+{
+"lemma": "ἐκψύχω",
+"gloss": "breathe one's last"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Acts.5.7a",
+"ref": "Acts.5.7",
+"end": "Acts.5.11",
+"heb": "Εἰπέ μοι, εἰ τοσούτου τὸ χωρίον ἀπέδοσθε; ἡ δὲ εἶπεν· Ναί, τοσούτου … Τί ὅτι συνεφωνήθη ὑμῖν πειράσαι τὸ πνεῦμα κυρίου; ἰδοὺ οἱ πόδες τῶν θαψάντων τὸν ἄνδρα σου ἐπὶ τῇ θύρᾳ καὶ ἐξοίσουσίν σε … καὶ ἐγένετο φόβος μέγας ἐφ’ ὅλην τὴν ἐκκλησίαν καὶ ἐπὶ πάντας τοὺς ἀκούοντας ταῦτα",
+"gloss": "Tell me, did you sell the land for so much? And she said: Yes, for so much … Why is it that you agreed together to test the Spirit of the Lord? Look, the feet of those who buried your husband are at the door and they will carry you out … and great fear came upon the whole church and upon all who heard these things",
+"claim": "The narrator states that Sapphira, coming in three hours later unaware, affirmed the false price; Peter asked why they had agreed to test the Spirit of the Lord and told her she would be carried out; she fell dead at once and was buried beside her husband, and great fear came on the whole church.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "Peter",
+"of": "Sapphira and Ananias",
+"ref": "Acts.5.9",
+"note": "agreed together to test the Spirit of the Lord"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "narration framing direct-speech exchange and pronouncement"
+},
+"setting": "Jerusalem community, three hours later",
+"keyTerms": [
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "church"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Acts.5.12a",
+"ref": "Acts.5.12",
+"end": "Acts.5.14",
+"heb": "Διὰ δὲ τῶν χειρῶν τῶν ἀποστόλων ἐγίνετο σημεῖα καὶ τέρατα ⸂πολλὰ ἐν τῷ λαῷ⸃ … τῶν δὲ λοιπῶν οὐδεὶς ἐτόλμα κολλᾶσθαι αὐτοῖς, ἀλλ’ ἐμεγάλυνεν αὐτοὺς ὁ λαός … μᾶλλον δὲ προσετίθεντο πιστεύοντες τῷ κυρίῳ πλήθη ἀνδρῶν τε καὶ γυναικῶν",
+"gloss": "Through the hands of the apostles many signs and wonders were done among the people … but of the rest no one dared to join them, but the people magnified them; and more were being added, believing in the Lord, multitudes of both men and women",
+"claim": "The narrator states that many signs and wonders were done among the people through the apostles, all gathered in Solomon's portico; none of the rest dared join them, though the people praised them, and multitudes of men and women believing in the Lord were added.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "the people",
+"of": "the apostles",
+"ref": "Acts.5.13",
+"note": "ἐμεγάλυνεν αὐτούς, held them in high esteem"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "imperfect summary statements"
+},
+"setting": "Jerusalem, Solomon's portico",
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον δὲ προσετίθεντο",
+"note": "comparative μᾶλλον: believers were added all the more, in contrast to those who did not dare join"
+},
+"ambiguity": "'The rest' (τῶν λοιπῶν) who did not dare join are not identified.",
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "κολλάω",
+"gloss": "join"
+},
+{
+"lemma": "μεγαλύνω",
+"gloss": "magnify"
+}
+]
+},
+{
+"id": "Acts.5.15a",
+"ref": "Acts.5.15",
+"end": "Acts.5.16",
+"heb": "ὥστε ⸂καὶ εἰς⸃ τὰς πλατείας ἐκφέρειν τοὺς ἀσθενεῖς καὶ τιθέναι ἐπὶ ⸀κλιναρίων καὶ κραβάττων, ἵνα ἐρχομένου Πέτρου κἂν ἡ σκιὰ ⸀ἐπισκιάσῃ τινὶ αὐτῶν … οἵτινες ἐθεραπεύοντο ἅπαντες",
+"gloss": "so that they even carried the sick out into the streets and laid them on cots and pallets, so that as Peter came at least his shadow might overshadow some of them … who were all healed",
+"claim": "The narrator states that people carried the sick into the streets so that Peter's shadow might fall on some of them, and that crowds from towns around Jerusalem brought the sick and those troubled by unclean spirits, all of whom were healed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "result clause (ὥστε) with imperfects"
+},
+"setting": "Jerusalem and surrounding towns",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐρχομένου Πέτρου κἂν ἡ σκιὰ ⸀ἐπισκιάσῃ τινὶ αὐτῶν",
+"gloss": "so that as Peter passed at least his shadow might fall on one of them",
+"class": "purpose",
+"who": "the people carrying out the sick"
+}
+],
+"keyTerms": [
+{
+"lemma": "σκιά",
+"gloss": "shadow"
+},
+{
+"lemma": "ἐπισκιάζω",
+"gloss": "overshadow"
+},
+{
+"lemma": "θεραπεύω",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Acts.5.17a",
+"ref": "Acts.5.17",
+"end": "Acts.5.18",
+"heb": "Ἀναστὰς δὲ ὁ ἀρχιερεὺς καὶ πάντες οἱ σὺν αὐτῷ, ἡ οὖσα αἵρεσις τῶν Σαδδουκαίων, ἐπλήσθησαν ζήλου",
+"gloss": "The high priest rising up and all those with him, which is the sect of the Sadducees, were filled with jealousy",
+"claim": "The narrator states that the high priest and his party, the sect of the Sadducees, were filled with jealousy and put the apostles in the public prison.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the high priest and the Sadducees",
+"ref": "Acts.5.17",
+"note": "ἐπλήσθησαν ζήλου, filled with jealousy"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem",
+"metaCandidate": "Sadducees as a party associated with the high priesthood (Josephus, Ant. 13.297; 18.16-17)",
+"keyTerms": [
+{
+"lemma": "ζῆλος",
+"gloss": "jealousy"
+},
+{
+"lemma": "αἵρεσις",
+"gloss": "sect"
+}
+]
+},
+{
+"id": "Acts.5.19a",
+"ref": "Acts.5.19",
+"end": "Acts.5.20",
+"heb": "ἄγγελος δὲ κυρίου ⸀διὰ νυκτὸς ⸀ἤνοιξε τὰς θύρας τῆς φυλακῆς … Πορεύεσθε καὶ σταθέντες λαλεῖτε ἐν τῷ ἱερῷ τῷ λαῷ πάντα τὰ ῥήματα τῆς ζωῆς ταύτης",
+"gloss": "But an angel of the Lord by night opened the doors of the prison … Go, and standing speak in the temple to the people all the words of this life",
+"claim": "The narrator states that an angel of the Lord opened the prison doors at night, led the apostles out, and told them to stand in the temple and speak to the people all the words of this life.",
+"speaker": {
+"type": "other_being",
+"name": "angel of the Lord",
+"mediator": null
+},
+"addressee": "the apostles",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "narrated rescue and command in direct speech"
+},
+"setting": "Jerusalem prison, night",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel / messenger"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Acts.5.21a",
+"ref": "Acts.5.21",
+"end": "Acts.5.26",
+"heb": "ἀκούσαντες δὲ εἰσῆλθον ὑπὸ τὸν ὄρθρον εἰς τὸ ἱερὸν καὶ ἐδίδασκον … ⸀Τὸ δεσμωτήριον εὕρομεν κεκλεισμένον ἐν πάσῃ ἀσφαλείᾳ καὶ τοὺς φύλακας ἑστῶτας ⸀ἐπὶ τῶν θυρῶν, ἀνοίξαντες δὲ ἔσω οὐδένα εὕρομεν … οὐ μετὰ βίας, ἐφοβοῦντο γὰρ τὸν λαόν, ⸀μὴ λιθασθῶσιν",
+"gloss": "Hearing this they entered at daybreak into the temple and were teaching … The prison we found shut with all security and the guards standing at the doors, but having opened it we found no one inside … not with force, for they feared the people, lest they be stoned",
+"claim": "The narrator states that the apostles taught in the temple at daybreak; the council sent for them, but the officers reported the prison securely locked with guards at the doors and no one inside; on news that they were teaching in the temple the captain brought them without force, fearing stoning by the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with reported speech",
+"criterion": "narration with officers' report in direct speech"
+},
+"setting": "Jerusalem: temple and council chamber",
+"purposes": [
+{
+"marker": "other",
+"heb": "⸀μὴ λιθασθῶσιν",
+"gloss": "lest they be stoned",
+"class": "content",
+"who": "the captain and officers, the object of their fear"
+}
+],
+"keyTerms": [
+{
+"lemma": "δεσμωτήριον",
+"gloss": "prison"
+},
+{
+"lemma": "ἀσφάλεια",
+"gloss": "security"
+},
+{
+"lemma": "λιθάζω",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Acts.5.27a",
+"ref": "Acts.5.27",
+"end": "Acts.5.28",
+"heb": "Παραγγελίᾳ παρηγγείλαμεν ὑμῖν μὴ διδάσκειν ἐπὶ τῷ ὀνόματι τούτῳ, καὶ ἰδοὺ πεπληρώκατε τὴν Ἰερουσαλὴμ τῆς διδαχῆς ὑμῶν, καὶ βούλεσθε ἐπαγαγεῖν ἐφ’ ἡμᾶς τὸ αἷμα τοῦ ἀνθρώπου τούτου",
+"gloss": "We strictly commanded you not to teach in this name, and look, you have filled Jerusalem with your teaching and you intend to bring upon us the blood of this man",
+"claim": "The high priest charges the apostles that, against strict orders not to teach in this name, they have filled Jerusalem with their teaching and intend to bring this man's blood upon the council.",
+"speaker": {
+"type": "human",
+"name": "the high priest",
+"mediator": null
+},
+"addressee": "the apostles",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "interrogation in direct speech",
+"criterion": "accusation introduced by λέγων"
+},
+"setting": "Jerusalem council",
+"links": [
+{
+"ref": "Acts.4.18",
+"type": "back_reference",
+"note": "the prior command μὴ ... διδάσκειν ἐπὶ τῷ ὀνόματι",
+"to": [
+"Acts.4.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "παραγγελία",
+"gloss": "command"
+},
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "Acts.5.29a",
+"ref": "Acts.5.29",
+"end": "Acts.5.29",
+"heb": "Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις",
+"gloss": "It is necessary to obey God rather than men",
+"claim": "Peter and the apostles answer that one must obey God rather than humans.",
+"speaker": {
+"type": "apostle",
+"name": "Peter and the apostles",
+"mediator": null
+},
+"addressee": "the council",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "maxim in direct speech",
+"criterion": "short gnomic statement with δεῖ and comparative"
+},
+"setting": "Jerusalem council",
+"priority": {
+"kind": "ranking",
+"heb": "Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις",
+"note": "obedience to God is ranked above obedience to humans (μᾶλλον ἤ)"
+},
+"links": [
+{
+"ref": "Acts.4.19",
+"type": "repetition",
+"note": "ἀκούειν μᾶλλον ἢ τοῦ θεοῦ / θεῷ μᾶλλον ἢ ἀνθρώποις",
+"to": [
+"Acts.4.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πειθαρχέω",
+"gloss": "obey"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+}
+]
+},
+{
+"id": "Acts.5.30a",
+"ref": "Acts.5.30",
+"end": "Acts.5.32",
+"heb": "ὁ θεὸς τῶν πατέρων ἡμῶν ἤγειρεν Ἰησοῦν, ὃν ὑμεῖς διεχειρίσασθε κρεμάσαντες ἐπὶ ξύλου … τοῦτον ὁ θεὸς ἀρχηγὸν καὶ σωτῆρα ὕψωσεν τῇ δεξιᾷ αὐτοῦ, ⸀τοῦ δοῦναι μετάνοιαν τῷ Ἰσραὴλ καὶ ἄφεσιν ἁμαρτιῶν … καὶ ἡμεῖς ⸀ἐσμεν μάρτυρες τῶν ῥημάτων τούτων, καὶ τὸ ⸀πνεῦμα τὸ ἅγιον ὃ ἔδωκεν ὁ θεὸς τοῖς πειθαρχοῦσιν αὐτῷ",
+"gloss": "The God of our fathers raised Jesus, whom you killed hanging him on a tree; this one God exalted to his right hand as leader and saviour, to give repentance to Israel and forgiveness of sins; and we are witnesses of these things, and the Holy Spirit whom God gave to those who obey him",
+"claim": "Peter and the apostles declare that the God of their fathers raised Jesus, whom the council killed by hanging on a tree, and exalted him as leader and saviour to give Israel repentance and forgiveness, to which they and the Holy Spirit given to those who obey God are witnesses.",
+"speaker": {
+"type": "apostle",
+"name": "Peter and the apostles",
+"mediator": null
+},
+"addressee": "the council",
+"evaluations": [
+{
+"evaluator": "the apostles",
+"of": "the council",
+"ref": "Acts.5.30",
+"note": "ὃν ὑμεῖς διεχειρίσασθε, you killed him"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem council",
+"purposes": [
+{
+"marker": "other",
+"heb": "⸀τοῦ δοῦναι μετάνοιαν τῷ Ἰσραὴλ καὶ ἄφεσιν ἁμαρτιῶν",
+"gloss": "to give repentance to Israel and forgiveness of sins",
+"class": "purpose",
+"who": "God, in exalting Jesus"
+}
+],
+"links": [
+{
+"ref": "Deut.21.22",
+"type": "callback",
+"note": "κρεμάσητε αὐτὸν ἐπὶ ξύλου (Greek OT; Hebrew וְתָלִיתָ אֹתוֹ עַל־עֵץ)",
+"to": [
+"Deut.21.22a"
+]
+},
+{
+"ref": "Acts.2.33",
+"type": "repetition",
+"note": "τῇ δεξιᾷ ... ὑψωθείς / ὕψωσεν τῇ δεξιᾷ αὐτοῦ",
+"to": [
+"Acts.2.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ξύλον",
+"gloss": "tree / wood"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "ἄφεσις",
+"gloss": "forgiveness"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.5.30a -> Deut.21.22: κρεμάσητε αὐτὸν ἐπὶ ξύλου"
+]
+},
+{
+"id": "Acts.5.33a",
+"ref": "Acts.5.33",
+"end": "Acts.5.35",
+"heb": "Οἱ δὲ ⸀ἀκούσαντες διεπρίοντο καὶ ἐβούλοντο ἀνελεῖν αὐτούς … ἀναστὰς δέ τις ἐν τῷ συνεδρίῳ Φαρισαῖος ὀνόματι Γαμαλιήλ, νομοδιδάσκαλος τίμιος παντὶ τῷ λαῷ … Ἄνδρες Ἰσραηλῖται, προσέχετε ἑαυτοῖς ἐπὶ τοῖς ἀνθρώποις τούτοις τί μέλλετε πράσσειν",
+"gloss": "And those who heard were cut to the quick and wanted to kill them. But a certain Pharisee in the council named Gamaliel, a teacher of the law honoured by all the people … Men of Israel, take heed to yourselves what you are about to do with these men",
+"claim": "The narrator states that the council, enraged, wished to kill the apostles, but Gamaliel, a Pharisee and teacher of the law honoured by all the people, had the men put outside and warned the council to take care what they did to them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Gamaliel",
+"ref": "Acts.5.34",
+"note": "νομοδιδάσκαλος τίμιος παντὶ τῷ λαῷ, a teacher of the law honoured by all the people"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "narration introducing a speech with vocative"
+},
+"setting": "Jerusalem council",
+"metaCandidate": "Gamaliel the Elder (Mishnah Sotah 9:15; Josephus on his son Simeon, Life 190-191)",
+"keyTerms": [
+{
+"lemma": "νομοδιδάσκαλος",
+"gloss": "teacher of the law"
+},
+{
+"lemma": "τίμιος",
+"gloss": "honoured"
+},
+{
+"lemma": "Φαρισαῖος",
+"gloss": "Pharisee"
+}
+]
+},
+{
+"id": "Acts.5.36a",
+"ref": "Acts.5.36",
+"end": "Acts.5.37",
+"heb": "πρὸ γὰρ τούτων τῶν ἡμερῶν ἀνέστη Θευδᾶς, λέγων εἶναί τινα ἑαυτόν, ᾧ ⸀προσεκλίθη ⸂ἀνδρῶν ἀριθμὸς ὡς⸃ τετρακοσίων· ὃς ἀνῃρέθη, καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διελύθησαν καὶ ἐγένοντο εἰς οὐδέν … μετὰ τοῦτον ἀνέστη Ἰούδας ὁ Γαλιλαῖος ἐν ταῖς ἡμέραις τῆς ἀπογραφῆς καὶ ἀπέστησε ⸀λαὸν ὀπίσω αὐτοῦ· κἀκεῖνος ἀπώλετο καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διεσκορπίσθησαν",
+"gloss": "For before these days Theudas rose up, saying he was somebody, to whom a number of men, about four hundred, joined themselves; he was killed and all who obeyed him were dispersed and came to nothing. After this one Judas the Galilean rose up in the days of the census and drew away people after him; he also perished and all who obeyed him were scattered",
+"claim": "Gamaliel recalls that Theudas arose claiming to be somebody, gathered about four hundred men, was killed and his followers came to nothing, and that afterwards Judas the Galilean arose in the days of the census, drew people after him, perished and his followers were scattered.",
+"speaker": {
+"type": "human",
+"name": "Gamaliel",
+"mediator": null
+},
+"addressee": "the council",
+"evaluations": [
+{
+"evaluator": "Gamaliel",
+"of": "Theudas",
+"ref": "Acts.5.36",
+"note": "λέγων εἶναί τινα ἑαυτόν, claiming to be somebody"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "speech/sermon",
+"criterion": "extended direct speech of a figure to an audience, with vocative address and argument"
+},
+"setting": "Jerusalem council",
+"metaCandidate": "Theudas (Josephus, Ant. 20.97-98, dated under Fadus, c. 44-46) and Judas the Galilean at the census of Quirinius (Ant. 18.1-10; War 2.118)",
+"flag": {
+"reason": "The relative dating of Theudas before Judas the Galilean as stated by Gamaliel differs from the order in Josephus; recorded as stated, unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀπογραφή",
+"gloss": "census"
+},
+{
+"lemma": "ἀνίστημι",
+"gloss": "rise up"
+},
+{
+"lemma": "διασκορπίζω",
+"gloss": "scatter"
+}
+]
+},
+{
+"id": "Acts.5.38a",
+"ref": "Acts.5.38",
+"end": "Acts.5.39",
+"heb": "ἀπόστητε ἀπὸ τῶν ἀνθρώπων τούτων καὶ ⸀ἄφετε αὐτούς· (ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ ⸀αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται … εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ ⸀δυνήσεσθε καταλῦσαι ⸀αὐτούς·) μήποτε καὶ θεομάχοι εὑρεθῆτε",
+"gloss": "stand away from these men and let them go; because if this plan or this work is of men, it will be overthrown; but if it is from God, you will not be able to overthrow them, lest you even be found fighting against God",
+"claim": "Gamaliel advises the council to leave the apostles alone, since a plan of human origin will fail, but if it is from God they cannot overthrow it and might be found fighting against God; the council is persuaded.",
+"speaker": {
+"type": "human",
+"name": "Gamaliel",
+"mediator": null
+},
+"addressee": "the council",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "conditional argument",
+"criterion": "paired conditionals (ἐὰν ... εἰ δέ) with warning μήποτε"
+},
+"setting": "Jerusalem council",
+"purposes": [
+{
+"marker": "other",
+"heb": "μήποτε καὶ θεομάχοι εὑρεθῆτε",
+"gloss": "lest you even be found fighters against God",
+"class": "negative_purpose",
+"who": "Gamaliel's advice to the council"
+}
+],
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "plan"
+},
+{
+"lemma": "καταλύω",
+"gloss": "overthrow"
+},
+{
+"lemma": "θεομάχος",
+"gloss": "fighter against God"
+}
+]
+},
+{
+"id": "Acts.5.40a",
+"ref": "Acts.5.40",
+"end": "Acts.5.42",
+"heb": "καὶ προσκαλεσάμενοι τοὺς ἀποστόλους δείραντες παρήγγειλαν μὴ λαλεῖν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ καὶ ⸀ἀπέλυσαν … οἱ μὲν οὖν ἐπορεύοντο χαίροντες ἀπὸ προσώπου τοῦ συνεδρίου ὅτι ⸂κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος⸃ ἀτιμασθῆναι … πᾶσάν τε ἡμέραν ἐν τῷ ἱερῷ καὶ κατ’ οἶκον οὐκ ἐπαύοντο διδάσκοντες καὶ εὐαγγελιζόμενοι ⸂τὸν χριστὸν Ἰησοῦν⸃",
+"gloss": "and having called the apostles and beaten them, they commanded them not to speak in the name of Jesus and released them. They therefore went from the presence of the council rejoicing that they were counted worthy to be dishonoured for the name; and every day in the temple and from house to house they did not cease teaching and proclaiming the Christ, Jesus",
+"claim": "The narrator states that the council beat the apostles, forbade them to speak in Jesus' name and released them; they left rejoicing that they were counted worthy to suffer dishonour for the name and continued daily in the temple and in homes teaching and proclaiming Jesus as the Christ.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the apostles",
+"ref": "Acts.5.41",
+"note": "counted worthy (κατηξιώθησαν) to be dishonoured for the name"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem council; temple and homes",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ⸂κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος⸃ ἀτιμασθῆναι",
+"gloss": "because they were counted worthy to be dishonoured for the name",
+"class": "causal",
+"who": "the apostles' rejoicing"
+}
+],
+"ambiguity": "The agent who counted them worthy (passive κατηξιώθησαν) is not named.",
+"keyTerms": [
+{
+"lemma": "δέρω",
+"gloss": "beat"
+},
+{
+"lemma": "καταξιόω",
+"gloss": "count worthy"
+},
+{
+"lemma": "ἀτιμάζω",
+"gloss": "dishonour"
+},
+{
+"lemma": "εὐαγγελίζομαι",
+"gloss": "proclaim good news"
+}
+]
+},
+{
+"id": "Acts.6.1a",
+"ref": "Acts.6.1",
+"end": "Acts.6.1",
+"heb": "ἐγένετο γογγυσμὸς τῶν Ἑλληνιστῶν πρὸς τοὺς Ἑβραίους ὅτι παρεθεωροῦντο ἐν τῇ διακονίᾳ τῇ καθημερινῇ αἱ χῆραι αὐτῶν",
+"gloss": "there arose a grumbling of the Hellenists against the Hebrews, because their widows were being overlooked in the daily ministry",
+"claim": "The narrator states that as the disciples multiplied, the Hellenists complained against the Hebrews that their widows were overlooked in the daily distribution.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem community, as the disciples multiplied",
+"keyTerms": [
+{
+"lemma": "γογγυσμός",
+"gloss": "grumbling"
+},
+{
+"lemma": "Ἑλληνιστής",
+"gloss": "Hellenist"
+},
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "διακονία",
+"gloss": "ministry"
+}
+]
+},
+{
+"id": "Acts.6.2a",
+"ref": "Acts.6.2",
+"end": "Acts.6.4",
+"heb": "Οὐκ ἀρεστόν ἐστιν ἡμᾶς καταλείψαντας τὸν λόγον τοῦ θεοῦ διακονεῖν τραπέζαις … ἐπισκέψασθε ⸀δέ, ἀδελφοί, ἄνδρας ἐξ ὑμῶν μαρτυρουμένους ἑπτὰ πλήρεις ⸀πνεύματος καὶ σοφίας, οὓς ⸀καταστήσομεν ἐπὶ τῆς χρείας ταύτης … ἡμεῖς δὲ τῇ προσευχῇ καὶ τῇ διακονίᾳ τοῦ λόγου προσκαρτερήσομεν",
+"gloss": "It is not pleasing that we, leaving the word of God, should serve tables … look out, brothers, from among you seven men well attested, full of Spirit and wisdom, whom we will appoint over this need; but we will devote ourselves to prayer and to the ministry of the word",
+"claim": "The Twelve tell the disciples that it is not right for them to neglect the word of God to serve tables, and direct them to choose seven well-attested men full of the Spirit and wisdom for this task while the Twelve devote themselves to prayer and the ministry of the word.",
+"speaker": {
+"type": "apostle",
+"name": "the Twelve",
+"mediator": null
+},
+"addressee": "the multitude of disciples",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "instruction in direct speech",
+"criterion": "statement and imperative (ἐπισκέψασθε) with first-person plural resolve"
+},
+"setting": "Jerusalem community",
+"priority": {
+"kind": "ranking",
+"heb": "Οὐκ ἀρεστόν ἐστιν ἡμᾶς καταλείψαντας τὸν λόγον τοῦ θεοῦ διακονεῖν τραπέζαις",
+"note": "the Twelve place the ministry of the word of God before serving tables"
+},
+"flag": {
+"reason": "οὐκ ἀρεστόν states a preference, not a lexical comparative; recorded as a ranking by judgment."
+},
+"keyTerms": [
+{
+"lemma": "διακονέω",
+"gloss": "serve"
+},
+{
+"lemma": "λόγος τοῦ θεοῦ",
+"gloss": "word of God"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+}
+]
+},
+{
+"id": "Acts.6.5a",
+"ref": "Acts.6.5",
+"end": "Acts.6.6",
+"heb": "καὶ ἤρεσεν ὁ λόγος ἐνώπιον παντὸς τοῦ πλήθους, καὶ ἐξελέξαντο Στέφανον, ἄνδρα ⸀πλήρης πίστεως καὶ πνεύματος ἁγίου, καὶ Φίλιππον καὶ Πρόχορον καὶ Νικάνορα καὶ Τίμωνα καὶ Παρμενᾶν καὶ Νικόλαον προσήλυτον Ἀντιοχέα … οὓς ἔστησαν ἐνώπιον τῶν ἀποστόλων, καὶ προσευξάμενοι ἐπέθηκαν αὐτοῖς τὰς χεῖρας",
+"gloss": "And the word pleased the whole multitude, and they chose Stephen, a man full of faith and of the Holy Spirit, and Philip and Prochorus and Nicanor and Timon and Parmenas and Nicolaus a proselyte of Antioch, whom they set before the apostles, and having prayed they laid their hands on them",
+"claim": "The narrator states that the multitude approved, chose seven named men, including Stephen, full of faith and the Holy Spirit, and Nicolaus, a proselyte of Antioch, and set them before the apostles, who prayed and laid hands on them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Stephen",
+"ref": "Acts.6.5",
+"note": "πλήρης πίστεως καὶ πνεύματος ἁγίου"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with list",
+"criterion": "narration including a list of seven names"
+},
+"setting": "Jerusalem community",
+"ambiguity": "The subject of 'having prayed they laid hands on them' may be the apostles or the assembly.",
+"keyTerms": [
+{
+"lemma": "ἐκλέγομαι",
+"gloss": "choose"
+},
+{
+"lemma": "ἐπιτίθημι",
+"gloss": "lay on"
+},
+{
+"lemma": "προσήλυτος",
+"gloss": "proselyte"
+}
+]
+},
+{
+"id": "Acts.6.7a",
+"ref": "Acts.6.7",
+"end": "Acts.6.7",
+"heb": "Καὶ ὁ λόγος τοῦ θεοῦ ηὔξανεν, καὶ ἐπληθύνετο ὁ ἀριθμὸς τῶν μαθητῶν ἐν Ἰερουσαλὴμ σφόδρα, πολύς τε ὄχλος τῶν ἱερέων ὑπήκουον τῇ πίστει",
+"gloss": "And the word of God was growing, and the number of the disciples in Jerusalem multiplied greatly, and a great crowd of the priests were obedient to the faith",
+"claim": "The narrator states that the word of God increased, the disciples in Jerusalem multiplied greatly, and many priests became obedient to the faith.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "summary narrative",
+"criterion": "imperfect summary statement"
+},
+"setting": "Jerusalem",
+"keyTerms": [
+{
+"lemma": "αὐξάνω",
+"gloss": "grow"
+},
+{
+"lemma": "ὑπακούω",
+"gloss": "obey"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+}
+]
+},
+{
+"id": "Acts.6.8a",
+"ref": "Acts.6.8",
+"end": "Acts.6.10",
+"heb": "Στέφανος δὲ πλήρης ⸀χάριτος καὶ δυνάμεως ἐποίει τέρατα καὶ σημεῖα μεγάλα ἐν τῷ λαῷ … καὶ οὐκ ἴσχυον ἀντιστῆναι τῇ σοφίᾳ καὶ τῷ πνεύματι ᾧ ἐλάλει",
+"gloss": "Stephen, full of grace and power, was doing great wonders and signs among the people … and they were not able to withstand the wisdom and the Spirit with which he spoke",
+"claim": "The narrator states that Stephen, full of grace and power, did great wonders and signs, and that men of the synagogue of the Freedmen and others from Cyrene, Alexandria, Cilicia and Asia disputed with him but could not withstand the wisdom and Spirit with which he spoke.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Stephen",
+"ref": "Acts.6.8",
+"note": "πλήρης χάριτος καὶ δυνάμεως"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem, synagogue of the Freedmen",
+"metaCandidate": "Synagogue of the Freedmen in Jerusalem (Theodotos synagogue inscription; Jewish freedmen from Rome per Philo, Legatio 155)",
+"keyTerms": [
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+},
+{
+"lemma": "συζητέω",
+"gloss": "dispute"
+},
+{
+"lemma": "Λιβερτῖνος",
+"gloss": "Freedman"
+}
+]
+},
+{
+"id": "Acts.6.11a",
+"ref": "Acts.6.11",
+"end": "Acts.6.14",
+"heb": "Ἀκηκόαμεν αὐτοῦ λαλοῦντος ῥήματα βλάσφημα εἰς Μωϋσῆν καὶ τὸν θεόν … ἔστησάν τε μάρτυρας ψευδεῖς λέγοντας· Ὁ ἄνθρωπος οὗτος οὐ παύεται ⸂λαλῶν ῥήματα⸃ κατὰ τοῦ τόπου τοῦ ⸀ἁγίου καὶ τοῦ νόμου … ἀκηκόαμεν γὰρ αὐτοῦ λέγοντος ὅτι Ἰησοῦς ὁ Ναζωραῖος οὗτος καταλύσει τὸν τόπον τοῦτον καὶ ἀλλάξει τὰ ἔθη ἃ παρέδωκεν ἡμῖν Μωϋσῆς",
+"gloss": "We have heard him speaking blasphemous words against Moses and God … they set up false witnesses saying: This man does not cease speaking words against the holy place and the law; for we have heard him saying that this Jesus the Nazarene will destroy this place and change the customs which Moses handed down to us",
+"claim": "The narrator states that Stephen's opponents secretly put up men to say he spoke blasphemy against Moses and God, stirred up the people, elders and scribes, seized him before the council, and set up false witnesses who said he spoke against the temple and the law, claiming Jesus would destroy the place and change Moses' customs.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the witnesses against Stephen",
+"ref": "Acts.6.13",
+"note": "μάρτυρας ψευδεῖς, false witnesses"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with reported accusations",
+"criterion": "narration with accusations quoted in direct speech"
+},
+"setting": "Jerusalem council",
+"keyTerms": [
+{
+"lemma": "βλάσφημος",
+"gloss": "blasphemous"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+},
+{
+"lemma": "ἔθος",
+"gloss": "custom"
+},
+{
+"lemma": "καταλύω",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "Acts.6.15a",
+"ref": "Acts.6.15",
+"end": "Acts.6.15",
+"heb": "καὶ ἀτενίσαντες εἰς αὐτὸν ⸀πάντες οἱ καθεζόμενοι ἐν τῷ συνεδρίῳ εἶδον τὸ πρόσωπον αὐτοῦ ὡσεὶ πρόσωπον ἀγγέλου",
+"gloss": "And gazing at him all who sat in the council saw his face as the face of an angel",
+"claim": "The narrator states that all who sat in the council, gazing at Stephen, saw his face like the face of an angel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative (Theophilus)",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Stephen",
+"ref": "Acts.6.15",
+"note": "his face seen ὡσεὶ πρόσωπον ἀγγέλου"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person past narration (aorist/imperfect chain) by the narrator"
+},
+"setting": "Jerusalem council",
+"keyTerms": [
+{
+"lemma": "πρόσωπον",
+"gloss": "face"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+}
+]
+},
+{
+"id": "Acts.7.1a",
+"ref": "Acts.7.1",
+"end": "Acts.7.3",
+"heb": "⸀Εἰ ταῦτα οὕτως ἔχει … Ὁ θεὸς τῆς δόξης ὤφθη τῷ πατρὶ ἡμῶν Ἀβραὰμ ὄντι ἐν τῇ Μεσοποταμίᾳ πρὶν ἢ κατοικῆσαι αὐτὸν ἐν Χαρράν … Ἔξελθε ἐκ τῆς γῆς σου καὶ ⸀ἐκ τῆς συγγενείας σου, καὶ δεῦρο εἰς ⸀τὴν γῆν ἣν ἄν σοι δείξω",
+"gloss": "Are these things so? … The God of glory appeared to our father Abraham when he was in Mesopotamia before he dwelt in Haran … Go out from your land and from your kin, and come into the land which I will show you",
+"claim": "Asked by the high priest whether the charges are true, Stephen states that the God of glory appeared to Abraham in Mesopotamia before he lived in Haran and told him to leave his land and kin for the land God would show him.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.12.1",
+"type": "quotation",
+"note": "ἔξελθε ἐκ τῆς γῆς σου καὶ ἐκ τῆς συγγενείας σου ... εἰς τὴν γῆν ἣν ἄν σοι δείξω agrees with the Greek Old Testament minus 'father's house'; unverified",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Gen.11.31",
+"type": "back_reference",
+"note": "Abraham's departure from Ur of the Chaldeans to Haran",
+"to": [
+"Gen.11.31a"
+]
+},
+{
+"ref": "Ps.29.3",
+"type": "callback",
+"note": "ὁ θεὸς τῆς δόξης (Hebrew אֵל־הַכָּבוֹד)",
+"to": [
+"Ps.29.3a"
+]
+}
+],
+"flag": {
+"reason": "Stephen places the call before Haran, whereas Gen 12:1 follows the Haran notice in Gen 11:31-32; recorded as stated. Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "ὁράω",
+"gloss": "appear"
+},
+{
+"lemma": "συγγένεια",
+"gloss": "kindred"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.1a -> Gen.12.1: ἔξελθε ἐκ τῆς γῆς σου καὶ ἐκ τῆς συγγενε",
+"link_words_not_in_target: Acts.7.1a -> Gen.12.1: εἰς τὴν γῆν ἣν ἄν σοι δείξω",
+"link_words_not_in_target: Acts.7.1a -> Ps.29.3: ὁ θεὸς τῆς δόξης"
+]
+},
+{
+"id": "Acts.7.4a",
+"ref": "Acts.7.4",
+"end": "Acts.7.5",
+"heb": "τότε ἐξελθὼν ἐκ γῆς Χαλδαίων κατῴκησεν ἐν Χαρράν. κἀκεῖθεν μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ μετῴκισεν αὐτὸν εἰς τὴν γῆν ταύτην εἰς ἣν ὑμεῖς νῦν κατοικεῖτε … καὶ οὐκ ἔδωκεν αὐτῷ κληρονομίαν ἐν αὐτῇ οὐδὲ βῆμα ποδός, καὶ ἐπηγγείλατο δοῦναι αὐτῷ εἰς κατάσχεσιν αὐτὴν καὶ τῷ σπέρματι αὐτοῦ μετ’ αὐτόν, οὐκ ὄντος αὐτῷ τέκνου",
+"gloss": "Then going out from the land of the Chaldeans he dwelt in Haran; and from there, after his father died, he removed him into this land in which you now dwell, and he did not give him an inheritance in it, not even a foot's step, and he promised to give it to him as a possession and to his seed after him, when he had no child",
+"claim": "Stephen states that Abraham left Chaldea for Haran, that after his father's death God moved him to this land but gave him no inheritance, not a foot's length, though He promised it to him and his descendants when he had no child.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.11.32",
+"type": "back_reference",
+"note": "death of Terah in Haran",
+"to": [
+"Gen.11.31a"
+]
+},
+{
+"ref": "Deut.2.5",
+"type": "callback",
+"note": "οὐδὲ βῆμα ποδός (Greek OT; Hebrew עַד מִדְרַךְ כַּף־רָגֶל)",
+"to": [
+"Deut.2.4a"
+]
+},
+{
+"ref": "Gen.17.8",
+"type": "callback",
+"note": "δώσω σοι καὶ τῷ σπέρματί σου μετὰ σὲ ... εἰς κατάσχεσιν",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"divergence": "Samaritan Pentateuch Gen 11:32 gives Terah's age at death as 145, consistent with Stephen's sequence; MT and LXX give 205. Flagged, unverified.",
+"flag": {
+"reason": "Stephen's 'after his father died' does not match the arithmetic of Gen 11:26, 11:32 and 12:4 as I read them (Samaritan Pentateuch gives Terah 145 years); unverified."
+},
+"keyTerms": [
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "κατάσχεσις",
+"gloss": "possession"
+},
+{
+"lemma": "ἐπαγγέλλομαι",
+"gloss": "promise"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.4a -> Deut.2.5: οὐδὲ βῆμα ποδός",
+"link_words_not_in_target: Acts.7.4a -> Gen.17.8: δώσω σοι καὶ τῷ σπέρματί σου μετὰ σὲ",
+"link_words_not_in_target: Acts.7.4a -> Gen.17.8: εἰς κατάσχεσιν"
+]
+},
+{
+"id": "Acts.7.6a",
+"ref": "Acts.7.6",
+"end": "Acts.7.7",
+"heb": "ἐλάλησεν ⸀δὲ οὕτως ὁ θεὸς ὅτι ἔσται τὸ σπέρμα αὐτοῦ πάροικον ἐν γῇ ἀλλοτρίᾳ, καὶ δουλώσουσιν αὐτὸ καὶ κακώσουσιν ἔτη τετρακόσια … καὶ τὸ ἔθνος ᾧ ⸀ἐὰν ⸀δουλεύσουσιν κρινῶ ἐγώ, ⸂ὁ θεὸς εἶπεν⸃, καὶ μετὰ ταῦτα ἐξελεύσονται καὶ λατρεύσουσίν μοι ἐν τῷ τόπῳ τούτῳ",
+"gloss": "God spoke thus: that his seed would be sojourners in a foreign land, and they will enslave it and mistreat it four hundred years; and the nation which they serve I will judge, God said, and after these things they will go out and worship me in this place",
+"claim": "Stephen reports God's declaration that Abraham's descendants would be sojourners enslaved and mistreated in a foreign land for four hundred years, that God will judge the enslaving nation, and that afterward they will come out and worship Him in this place.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Stephen (reporting)"
+},
+"addressee": "Abraham; reported to the council",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "reported divine speech",
+"criterion": "ἐλάλησεν ... ὁ θεός and ὁ θεὸς εἶπεν with first-person κρινῶ ἐγώ"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.15.13",
+"type": "quotation",
+"note": "πάροικον ἔσται τὸ σπέρμα σου ἐν γῇ οὐκ ἰδίᾳ ... τετρακόσια ἔτη (Greek OT); Acts has ἀλλοτρίᾳ; unverified",
+"to": [
+"Gen.15.12a"
+]
+},
+{
+"ref": "Gen.15.14",
+"type": "quotation",
+"note": "τὸ δὲ ἔθνος ᾧ ἐὰν δουλεύσωσιν κρινῶ ἐγώ",
+"to": [
+"Gen.15.12a"
+]
+},
+{
+"ref": "Exod.3.12",
+"type": "quotation",
+"note": "λατρεύσετε τῷ θεῷ ἐν τῷ ὄρει τούτῳ; Acts has ἐν τῷ τόπῳ τούτῳ; neither exactly; unverified",
+"to": [
+"Exod.3.12a"
+]
+}
+],
+"flag": {
+"reason": "Composite quotation (Gen 15:13-14 with Exod 3:12, 'mountain' changed to 'place'); agreement assessed from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "πάροικος",
+"gloss": "sojourner"
+},
+{
+"lemma": "δουλόω",
+"gloss": "enslave"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "λατρεύω",
+"gloss": "worship"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.6a -> Gen.15.13: πάροικον ἔσται τὸ σπέρμα σου ἐν γῇ οὐκ ἰ",
+"link_words_not_in_target: Acts.7.6a -> Gen.15.13: τετρακόσια ἔτη",
+"link_words_not_in_target: Acts.7.6a -> Gen.15.13: ἀλλοτρίᾳ",
+"link_words_not_in_target: Acts.7.6a -> Gen.15.14: τὸ δὲ ἔθνος ᾧ ἐὰν δουλεύσωσιν κρινῶ ἐγώ",
+"link_words_not_in_target: Acts.7.6a -> Exod.3.12: λατρεύσετε τῷ θεῷ ἐν τῷ ὄρει τούτῳ",
+"link_words_not_in_target: Acts.7.6a -> Exod.3.12: ἐν τῷ τόπῳ τούτῳ"
+]
+},
+{
+"id": "Acts.7.8a",
+"ref": "Acts.7.8",
+"end": "Acts.7.8",
+"heb": "καὶ ἔδωκεν αὐτῷ διαθήκην περιτομῆς· καὶ οὕτως ἐγέννησεν τὸν Ἰσαὰκ καὶ περιέτεμεν αὐτὸν τῇ ἡμέρᾳ τῇ ὀγδόῃ, ⸀καὶ Ἰσαὰκ τὸν Ἰακώβ, ⸁καὶ Ἰακὼβ τοὺς δώδεκα πατριάρχας",
+"gloss": "And he gave him a covenant of circumcision; and so he begot Isaac and circumcised him on the eighth day, and Isaac Jacob, and Jacob the twelve patriarchs",
+"claim": "Stephen states that God gave Abraham the covenant of circumcision, and that Abraham begot Isaac and circumcised him on the eighth day, Isaac begot Jacob, and Jacob the twelve patriarchs.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.17.10",
+"type": "back_reference",
+"note": "covenant of circumcision, זֹאת בְּרִיתִי ... הִמּוֹל לָכֶם כָּל־זָכָר",
+"to": [
+"Gen.17.9a"
+]
+},
+{
+"ref": "Gen.21.4",
+"type": "back_reference",
+"note": "Abraham circumcised Isaac on the eighth day",
+"to": [
+"Gen.21.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "περιτομή",
+"gloss": "circumcision"
+},
+{
+"lemma": "πατριάρχης",
+"gloss": "patriarch"
+}
+]
+},
+{
+"id": "Acts.7.9a",
+"ref": "Acts.7.9",
+"end": "Acts.7.10",
+"heb": "Καὶ οἱ πατριάρχαι ζηλώσαντες τὸν Ἰωσὴφ ἀπέδοντο εἰς Αἴγυπτον· καὶ ἦν ὁ θεὸς μετ’ αὐτοῦ … καὶ ἐξείλατο αὐτὸν ἐκ πασῶν τῶν θλίψεων αὐτοῦ, καὶ ἔδωκεν αὐτῷ χάριν καὶ σοφίαν ἐναντίον Φαραὼ βασιλέως Αἰγύπτου, καὶ κατέστησεν αὐτὸν ἡγούμενον ἐπ’ Αἴγυπτον ⸀καὶ ὅλον τὸν οἶκον αὐτοῦ",
+"gloss": "And the patriarchs, being jealous of Joseph, sold him into Egypt; and God was with him, and delivered him out of all his afflictions, and gave him favour and wisdom before Pharaoh king of Egypt",
+"claim": "Stephen states that the patriarchs out of jealousy sold Joseph into Egypt, but God was with him, rescued him from all his troubles, gave him favour and wisdom before Pharaoh, and Pharaoh made him ruler over Egypt and his household.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"evaluations": [
+{
+"evaluator": "Stephen",
+"of": "the patriarchs",
+"ref": "Acts.7.9",
+"note": "ζηλώσαντες, acting out of jealousy"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.39.2",
+"type": "callback",
+"note": "καὶ ἦν κύριος μετὰ Ἰωσήφ (Greek OT; Hebrew וַיְהִי יְהוָה אֶת־יוֹסֵף)",
+"to": [
+"Gen.39.2a"
+]
+},
+{
+"ref": "Gen.41.40",
+"type": "back_reference",
+"note": "Joseph set over Pharaoh's house",
+"to": [
+"Gen.41.37a"
+]
+}
+],
+"metaCandidate": "Semites in Egyptian administration (Egyptian records of Asiatic officials)",
+"keyTerms": [
+{
+"lemma": "ζηλόω",
+"gloss": "be jealous"
+},
+{
+"lemma": "ἐξαιρέω",
+"gloss": "deliver"
+},
+{
+"lemma": "χάρις",
+"gloss": "favour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.9a -> Gen.39.2: καὶ ἦν κύριος μετὰ Ἰωσήφ"
+]
+},
+{
+"id": "Acts.7.11a",
+"ref": "Acts.7.11",
+"end": "Acts.7.13",
+"heb": "ἦλθεν δὲ λιμὸς ἐφ’ ὅλην τὴν ⸀Αἴγυπτον καὶ Χανάαν καὶ θλῖψις μεγάλη, καὶ οὐχ ηὕρισκον χορτάσματα οἱ πατέρες ἡμῶν … ἀκούσας δὲ Ἰακὼβ ὄντα ⸂σιτία εἰς Αἴγυπτον⸃ ἐξαπέστειλεν τοὺς πατέρας ἡμῶν πρῶτον … καὶ ἐν τῷ δευτέρῳ ⸀ἀνεγνωρίσθη Ἰωσὴφ τοῖς ἀδελφοῖς αὐτοῦ, καὶ φανερὸν ἐγένετο τῷ Φαραὼ τὸ ⸀γένος Ἰωσήφ",
+"gloss": "A famine came upon all Egypt and Canaan and great affliction, and our fathers were not finding provisions; hearing that there was grain in Egypt, Jacob sent out our fathers the first time; and at the second Joseph was made known to his brothers, and Joseph's family became manifest to Pharaoh",
+"claim": "Stephen states that a famine struck Egypt and Canaan, that Jacob sent the fathers to Egypt for grain a first time, and that on the second visit Joseph made himself known to his brothers and his family became known to Pharaoh.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον",
+"note": "sequence: a first (πρῶτον) and a second (ἐν τῷ δευτέρῳ) journey"
+},
+"links": [
+{
+"ref": "Gen.41.54",
+"type": "back_reference",
+"note": "famine in all lands",
+"to": [
+"Gen.41.53a"
+]
+},
+{
+"ref": "Gen.45.1",
+"type": "back_reference",
+"note": "Joseph makes himself known, בְּהִתְוַדַּע יוֹסֵף אֶל־אֶחָיו",
+"to": [
+"Gen.45.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "λιμός",
+"gloss": "famine"
+},
+{
+"lemma": "σιτίον",
+"gloss": "grain"
+},
+{
+"lemma": "ἀναγνωρίζω",
+"gloss": "make known"
+}
+]
+},
+{
+"id": "Acts.7.14a",
+"ref": "Acts.7.14",
+"end": "Acts.7.16",
+"heb": "ἀποστείλας δὲ Ἰωσὴφ μετεκαλέσατο ⸂Ἰακὼβ τὸν πατέρα αὐτοῦ⸃ καὶ πᾶσαν τὴν συγγένειαν ἐν ψυχαῖς ἑβδομήκοντα πέντε … καὶ μετετέθησαν εἰς Συχὲμ καὶ ἐτέθησαν ἐν τῷ μνήματι ⸀ᾧ ὠνήσατο Ἀβραὰμ τιμῆς ἀργυρίου παρὰ τῶν υἱῶν Ἑμμὼρ ⸀ἐν Συχέμ",
+"gloss": "Joseph sending called for Jacob his father and all the kindred, seventy-five souls … and they were carried over to Shechem and laid in the tomb which Abraham bought for a sum of silver from the sons of Hamor in Shechem",
+"claim": "Stephen states that Joseph summoned Jacob and all his kindred, seventy-five persons, that Jacob and the fathers went down to Egypt and died, and were carried to Shechem and laid in the tomb Abraham bought from the sons of Hamor.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Gen.46.27",
+"type": "back_reference",
+"note": "the number of Jacob's house: Hebrew שִׁבְעִים 'seventy', Greek OT ἑβδομήκοντα πέντε; Acts agrees with the Greek",
+"to": [
+"Gen.46.26a"
+]
+},
+{
+"ref": "Gen.33.19",
+"type": "callback",
+"note": "plot bought at Shechem from the sons of Hamor (חֲמוֹר) for a hundred qesitah, by Jacob",
+"to": [
+"Gen.33.18a"
+]
+},
+{
+"ref": "Gen.23.16",
+"type": "callback",
+"note": "Abraham buys the Machpelah cave for silver from Ephron at Hebron",
+"to": [
+"Gen.23.10a"
+]
+},
+{
+"ref": "Josh.24.32",
+"type": "back_reference",
+"note": "Joseph's bones buried at Shechem in the plot Jacob bought from the sons of Hamor",
+"to": [
+"Josh.24.32a"
+]
+}
+],
+"divergence": "Number of Jacob's family: 75 in LXX Gen 46:27 and Exod 1:5 and in 4QExod-b; 70 in MT. Flagged, unverified.",
+"metaCandidate": "Tombs at Shechem / Tell Balata and the traditional tomb of Joseph",
+"flag": {
+"reason": "Stephen attributes the Shechem purchase from the sons of Hamor to Abraham, whereas Genesis assigns that purchase to Jacob and Abraham's purchase to Hebron; recorded as stated."
+},
+"keyTerms": [
+{
+"lemma": "συγγένεια",
+"gloss": "kindred"
+},
+{
+"lemma": "μνῆμα",
+"gloss": "tomb"
+},
+{
+"lemma": "ὠνέομαι",
+"gloss": "buy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.14a -> Gen.46.27: ἑβδομήκοντα πέντε"
+]
+},
+{
+"id": "Acts.7.17a",
+"ref": "Acts.7.17",
+"end": "Acts.7.19",
+"heb": "Καθὼς δὲ ἤγγιζεν ὁ χρόνος τῆς ἐπαγγελίας ἧς ⸀ὡμολόγησεν ὁ θεὸς τῷ Ἀβραάμ, ηὔξησεν ὁ λαὸς καὶ ἐπληθύνθη ἐν Αἰγύπτῳ … ἄχρι οὗ ἀνέστη βασιλεὺς ἕτερος ⸂ἐπ’ Αἴγυπτον⸃, ὃς οὐκ ᾔδει τὸν Ἰωσήφ … οὗτος κατασοφισάμενος τὸ γένος ἡμῶν ἐκάκωσεν τοὺς ⸀πατέρας τοῦ ποιεῖν ⸂τὰ βρέφη ἔκθετα⸃ αὐτῶν εἰς τὸ μὴ ζῳογονεῖσθαι",
+"gloss": "As the time of the promise drew near which God had declared to Abraham, the people grew and multiplied in Egypt, until there arose another king over Egypt who did not know Joseph; this one, dealing craftily with our race, mistreated the fathers so as to make their infants exposed so that they would not be kept alive",
+"claim": "Stephen states that as the time of God's promise to Abraham approached, the people multiplied in Egypt until another king arose who did not know Joseph and craftily oppressed them, forcing them to expose their infants so they would not live.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"evaluations": [
+{
+"evaluator": "Stephen",
+"of": "the king of Egypt",
+"ref": "Acts.7.19",
+"note": "κατασοφισάμενος, dealt craftily with our race"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ ποιεῖν ⸂τὰ βρέφη ἔκθετα⸃ αὐτῶν εἰς τὸ μὴ ζῳογονεῖσθαι",
+"gloss": "so as to make their infants exposed, so that they might not be kept alive",
+"class": "result",
+"who": "the new king of Egypt"
+}
+],
+"links": [
+{
+"ref": "Exod.1.8",
+"type": "quotation",
+"note": "ἀνέστη δὲ βασιλεὺς ἕτερος ἐπ’ Αἴγυπτον, ὃς οὐκ ᾔδει τὸν Ἰωσήφ agrees with the Greek Old Testament; unverified",
+"to": [
+"Exod.1.8a"
+]
+},
+{
+"ref": "Exod.1.10",
+"type": "callback",
+"note": "κατασοφισώμεθα αὐτούς (Greek OT; Hebrew נִתְחַכְּמָה לוֹ)",
+"to": [
+"Exod.1.9a"
+]
+}
+],
+"flag": {
+"reason": "Whether τοῦ ποιεῖν expresses purpose or result is a judgment; quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "κατασοφίζομαι",
+"gloss": "deal craftily"
+},
+{
+"lemma": "βρέφος",
+"gloss": "infant"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.7.17a -> Exod.1.10: κατασοφισώμεθα αὐτούς",
+"link_words_not_in_target: Acts.7.17a -> Exod.1.8: ἀνέστη δὲ βασιλεὺς ἕτερος ἐπ",
+"link_words_not_in_target: Acts.7.17a -> Exod.1.8: Αἴγυπτον",
+"link_words_not_in_target: Acts.7.17a -> Exod.1.8: ὃς οὐκ ᾔδει τὸν Ἰωσήφ"
+]
+},
+{
+"id": "Acts.7.20a",
+"ref": "Acts.7.20",
+"end": "Acts.7.22",
+"heb": "ἐν ᾧ καιρῷ ἐγεννήθη Μωϋσῆς, καὶ ἦν ἀστεῖος τῷ θεῷ· ὃς ἀνετράφη μῆνας τρεῖς ἐν τῷ οἴκῳ τοῦ πατρός … ⸂ἐκτεθέντος δὲ αὐτοῦ ἀνείλατο αὐτὸν⸃ ἡ θυγάτηρ Φαραὼ καὶ ἀνεθρέψατο αὐτὸν ἑαυτῇ εἰς υἱόν … καὶ ἐπαιδεύθη ⸀Μωϋσῆς πάσῃ σοφίᾳ Αἰγυπτίων, ἦν δὲ δυνατὸς ἐν λόγοις καὶ ἔργοις ⸀αὐτοῦ",
+"gloss": "At which time Moses was born, and he was beautiful to God; he was nurtured three months in his father's house; and when he was exposed Pharaoh's daughter took him up and nurtured him as her own son; and Moses was instructed in all the wisdom of the Egyptians, and he was powerful in his words and deeds",
+"claim": "Stephen states that Moses was born at that time and was beautiful before God, raised three months at home, then adopted by Pharaoh's daughter as her son, educated in all the wisdom of the Egyptians, and powerful in words and deeds.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"evaluations": [
+{
+"evaluator": "Stephen",
+"of": "Moses",
+"ref": "Acts.7.20",
+"note": "ἀστεῖος τῷ θεῷ, beautiful to God"
+},
+{
+"evaluator": "Stephen",
+"of": "Moses",
+"ref": "Acts.7.22",
+"note": "δυνατὸς ἐν λόγοις καὶ ἔργοις"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Exod.2.2",
+"type": "callback",
+"note": "ἰδόντες δὲ αὐτὸ ἀστεῖον (Greek OT; Hebrew כִּי־טוֹב הוּא)",
+"to": [
+"Exod.2.1a"
+]
+},
+{
+"ref": "Exod.2.10",
+"type": "back_reference",
+"note": "Pharaoh's daughter took him as a son, וַיְהִי־לָהּ לְבֵן",
+"to": [
+"Exod.2.10a"
+]
+}
+],
+"metaCandidate": "Education of foreign princes at the Egyptian court (New Kingdom records)",
+"flag": {
+"reason": "Moses' instruction 'in all the wisdom of the Egyptians' and 'powerful in words' is not stated in Exodus, and Exod 4:10 has Moses call himself not eloquent; recorded as stated."
+},
+"keyTerms": [
+{
+"lemma": "ἀστεῖος",
+"gloss": "beautiful"
+},
+{
+"lemma": "παιδεύω",
+"gloss": "instruct"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.20a -> Exod.2.2: ἰδόντες δὲ αὐτὸ ἀστεῖον"
+]
+},
+{
+"id": "Acts.7.23a",
+"ref": "Acts.7.23",
+"end": "Acts.7.25",
+"heb": "Ὡς δὲ ἐπληροῦτο αὐτῷ τεσσερακονταετὴς χρόνος, ἀνέβη ἐπὶ τὴν καρδίαν αὐτοῦ ἐπισκέψασθαι τοὺς ἀδελφοὺς αὐτοῦ τοὺς υἱοὺς Ἰσραήλ … ἐνόμιζεν δὲ συνιέναι τοὺς ⸀ἀδελφοὺς ὅτι ὁ θεὸς διὰ χειρὸς αὐτοῦ δίδωσιν ⸂σωτηρίαν αὐτοῖς⸃, οἱ δὲ οὐ συνῆκαν",
+"gloss": "When a time of forty years was being fulfilled for him, it came up into his heart to visit his brothers the sons of Israel … he supposed that his brothers would understand that God through his hand was giving them salvation, but they did not understand",
+"claim": "Stephen states that at forty Moses resolved to visit his fellow Israelites, defended one being wronged by striking down the Egyptian, and supposed they would understand that God was delivering them through him, but they did not.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"evaluations": [
+{
+"evaluator": "Stephen",
+"of": "the Israelites",
+"ref": "Acts.7.25",
+"note": "οὐ συνῆκαν, they did not understand"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Exod.2.11",
+"type": "back_reference",
+"note": "Moses went out to his brothers and struck the Egyptian",
+"to": [
+"Exod.2.11a"
+]
+}
+],
+"flag": {
+"reason": "The figure of forty years for Moses at this point is not in Exodus; recorded as stated."
+},
+"keyTerms": [
+{
+"lemma": "ἐπισκέπτομαι",
+"gloss": "visit"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vindication"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "deliverance"
+},
+{
+"lemma": "συνίημι",
+"gloss": "understand"
+}
+]
+},
+{
+"id": "Acts.7.26a",
+"ref": "Acts.7.26",
+"end": "Acts.7.29",
+"heb": "Ἄνδρες, ἀδελφοί ⸀ἐστε· ἱνατί ἀδικεῖτε ἀλλήλους … Τίς σε κατέστησεν ἄρχοντα καὶ δικαστὴν ἐφ’ ⸀ἡμῶν … ἔφυγεν δὲ Μωϋσῆς ἐν τῷ λόγῳ τούτῳ, καὶ ἐγένετο πάροικος ἐν γῇ Μαδιάμ, οὗ ἐγέννησεν υἱοὺς δύο",
+"gloss": "Men, you are brothers; why do you wrong one another? … Who appointed you ruler and judge over us? … Moses fled at this word and became a sojourner in the land of Midian, where he begot two sons",
+"claim": "Stephen states that Moses tried to reconcile two quarrelling Israelites, but the one doing wrong rejected him, asking who made him ruler and judge and whether he meant to kill him as he did the Egyptian; Moses then fled and lived as a sojourner in Midian, where he had two sons.",
+"speaker": {
+"type": "human",
+"name": "Stephen",
+"mediator": null
+},
+"addressee": "the high priest and the council",
+"evaluations": [
+{
+"evaluator": "Stephen",
+"of": "the Israelite who rejected Moses",
+"ref": "Acts.7.27",
+"note": "ὁ ἀδικῶν τὸν πλησίον, the one wronging his neighbour"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "speech: historical recital",
+"criterion": "Stephen's defence speech retelling Israel's history in narrative past tense, addressed to the council"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"links": [
+{
+"ref": "Exod.2.13",
+"type": "back_reference",
+"note": "two Hebrews fighting",
+"to": [
+"Exod.2.13a"
+]
+},
+{
+"ref": "Exod.2.14",
+"type": "quotation",
+"note": "τίς σε κατέστησεν ἄρχοντα καὶ δικαστὴν ἐφ’ ἡμῶν; μὴ ἀνελεῖν με σὺ θέλεις ὃν τρόπον ἀνεῖλες ἐχθὲς τὸν Αἰγύπτιον agrees with the Greek Old Testament; unverified",
+"to": [
+"Exod.2.14a"
+]
+},
+{
+"ref": "Exod.2.22",
+"type": "back_reference",
+"note": "Moses' sons in Midian (Exod 18:3-4 names two)",
+"to": [
+"Exod.2.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+},
+{
+"lemma": "δικαστής",
+"gloss": "judge"
+},
+{
+"lemma": "ἀπωθέω",
+"gloss": "push away"
+},
+{
+"lemma": "πάροικος",
+"gloss": "sojourner"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.26a -> Exod.2.14: τίς σε κατέστησεν ἄρχοντα καὶ δικαστὴν ἐ",
+"link_words_not_in_target: Acts.7.26a -> Exod.2.14: ἡμῶν",
+"link_words_not_in_target: Acts.7.26a -> Exod.2.14: μὴ ἀνελεῖν με σὺ θέλεις ὃν τρόπον ἀνεῖλε"
+]
+},
+{
+"id": "Acts.7.30a",
+"ref": "Acts.7.30",
+"end": "Acts.7.32",
+"heb": "Καὶ πληρωθέντων ἐτῶν τεσσεράκοντα ὤφθη αὐτῷ ἐν τῇ ἐρήμῳ τοῦ ὄρους Σινᾶ ⸀ἄγγελος ἐν φλογὶ πυρὸς βάτου … Ἐγὼ ὁ θεὸς τῶν πατέρων σου, ὁ θεὸς Ἀβραὰμ ⸀καὶ Ἰσαὰκ ⸁καὶ Ἰακώβ",
+"gloss": "And when forty years were fulfilled there appeared to him in the wilderness of Mount Sinai an angel in a flame of fire of a bush … I am the God of your fathers, the God of Abraham and Isaac and Jacob",
+"claim": "Stephen states that after forty years an angel appeared to Moses in the wilderness of Mount Sinai in a flaming bush, and that the voice of the Lord declared, 'I am the God of your fathers, the God of Abraham, Isaac and Jacob', so that Moses trembled and did not dare to look.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Stephen (reporting)"
+},
+"addressee": "Moses; reported to the council",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "reported theophany",
+"criterion": "narration with first-person divine self-identification Ἐγὼ ὁ θεός"
+},
+"setting": "Stephen's speech before the council in Jerusalem; Sinai wilderness",
+"links": [
+{
+"ref": "Exod.3.2",
+"type": "back_reference",
+"note": "ὤφθη δὲ αὐτῷ ἄγγελος κυρίου ἐν φλογὶ πυρὸς ἐκ τοῦ βάτου",
+"to": [
+"Exod.3.2a"
+]
+},
+{
+"ref": "Exod.3.6",
+"type": "quotation",
+"note": "ἐγώ εἰμι ὁ θεὸς τοῦ πατρός σου, θεὸς Αβρααμ ... ; Acts has plural 'fathers' and omits εἰμι; unverified",
+"to": [
+"Exod.3.6a"
+]
+},
+{
+"ref": "Acts.3.13",
+"type": "formula",
+"note": "ὁ θεὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ",
+"to": [
+"Acts.3.13a"
+]
+}
+],
+"flag": {
+"reason": "Exodus places the bush at Horeb; Stephen says 'Mount Sinai'. Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "βάτος",
+"gloss": "bush"
+},
+{
+"lemma": "φλόξ",
+"gloss": "flame"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "ἔντρομος",
+"gloss": "trembling"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Acts.7.30a -> Exod.3.6: εἰμι",
+"link_words_not_in_target: Acts.7.30a -> Exod.3.2: ὤφθη δὲ αὐτῷ ἄγγελος κυρίου ἐν φλογὶ πυρ",
+"link_words_not_in_target: Acts.7.30a -> Exod.3.6: ἐγώ εἰμι ὁ θεὸς τοῦ πατρός σου",
+"link_words_not_in_target: Acts.7.30a -> Exod.3.6: θεὸς Αβρααμ"
+]
+},
+{
+"id": "Acts.7.33a",
+"ref": "Acts.7.33",
+"end": "Acts.7.34",
+"heb": "Λῦσον τὸ ὑπόδημα τῶν ποδῶν σου, ὁ γὰρ τόπος ⸀ἐφ’ ᾧ ἕστηκας γῆ ἁγία ἐστίν … ἰδὼν εἶδον τὴν κάκωσιν τοῦ λαοῦ μου τοῦ ἐν Αἰγύπτῳ, καὶ τοῦ στεναγμοῦ ⸀αὐτοῦ ἤκουσα, καὶ κατέβην ἐξελέσθαι αὐτούς· καὶ νῦν δεῦρο ⸀ἀποστείλω σε εἰς Αἴγυπτον",
+"gloss": "Loose the sandal of your feet, for the place on which you stand is holy ground. I have surely seen the affliction of my people who are in Egypt, and I have heard their groaning, and I came down to deliver them; and now come, I will send you into Egypt",
+"claim": "Stephen reports that the Lord told Moses to remove his sandals because the place was holy ground, and declared that He had seen His people's affliction in Egypt, heard their groaning, and come down to deliver them, and would send Moses to Egypt.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Stephen (reporting)"
+},
+"addressee": "Moses; reported to the council",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "reported divine speech",
+"criterion": "command and first-person divine statement of purpose"
+},
+"setting": "Stephen's speech before the council in Jerusalem",
+"purposes": [
+{
+"marker": "other",
+"heb": "κατέβην ἐξελέσθαι αὐτούς",
+"gloss": "I came down to deliver them",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.3.5",
+"type": "quotation",
+"note": "λῦσαι τὸ ὑπόδημα ἐκ τῶν ποδῶν σου· ὁ γὰρ τόπος ἐν ᾧ σὺ ἕστηκας γῆ ἁγία ἐστίν (Greek OT); near agreement; unverified",
+"to": [
+"Exod.3.4a"
+]
+},
+{
+"ref": "Exod.3.7",
+"type": "quotation",
+"note": "ἰδὼν εἶδον τὴν κάκωσιν τοῦ λαοῦ μου τοῦ ἐν Αἰγύπτῳ (Greek OT, rendering רָאֹה רָאִיתִי)",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "quotation",
+"note": "κατέβην ἐξελέσθαι αὐτούς",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Exod.3.10",
+"type": "quotation",
+"note": "δεῦρο ἀποστείλω σε",
+"to": [
+"Exod.3.10a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement with Exod 3:5-10 assessed from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "κάκωσις",
+"gloss": "affliction"
+},
+{
+"lemma": "στεναγμός",
+"gloss": "groaning"
+},
+{
+"lemma": "ἐξαιρέω",
+"gloss": "deliver"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Acts.7.33a -> Exod.3.5: λῦσαι τὸ ὑπόδημα ἐκ τῶν ποδῶν σου",
+"link_words_not_in_target: Acts.7.33a -> Exod.3.5: ὁ γὰρ τόπος ἐν ᾧ σὺ ἕστηκας γῆ ἁγία ἐστί",
+"link_words_not_in_target: Acts.7.33a -> Exod.3.7: ἰδὼν εἶδον τὴν κάκωσιν τοῦ λαοῦ μου τοῦ ",
+"link_words_not_in_target: Acts.7.33a -> Exod.3.8: κατέβην ἐξελέσθαι αὐτούς",
+"link_words_not_in_target: Acts.7.33a -> Exod.3.10: δεῦρο ἀποστείλω σε"
+]
+}
+]

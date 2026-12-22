@@ -1,0 +1,4632 @@
+[
+ {
+  "id": "Gen.12.1a",
+  "ref": "Gen.12.1",
+  "end": "Gen.12.3",
+  "heb": "לֶךְ־לְךָ מֵאַרְצְךָ … וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל וַאֲבָרֶכְךָ … וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
+  "gloss": "Go for yourself from your land … and I will make you into a great nation and I will bless you … and in you all the clans of the ground will be blessed",
+  "claim": "YHWH commands Abram to leave his land, kindred and father's house for a land YHWH will show him, and promises to make him a great nation, bless him, make his name great, bless those who bless him, curse the one who curses him, and that all clans of the ground will be blessed in him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "divine command and promise",
+   "criterion": "imperative followed by first-person cohortative/weqatal promises in direct speech"
+  },
+  "setting": "Haran (implied by 12.4); no location named in the speech",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.14",
+    "type": "repetition",
+    "note": "וְנִבְרְכוּ בְךָ … כָּל־מִשְׁפְּחֹת הָאֲדָמָה"
+   },
+   {
+    "ref": "Gen.18.18",
+    "type": "repetition",
+    "note": "לְגוֹי גָּדוֹל … וְנִבְרְכוּ בוֹ כֹּל גּוֹיֵי הָאָרֶץ"
+   },
+   {
+    "ref": "Gen.22.2",
+    "type": "repetition",
+    "note": "וְלֶךְ־לְךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Niphal וְנִבְרְכוּ may be passive ('will be blessed') or reflexive/reciprocal ('will bless themselves'); rendered passive."
+  }
+ },
+ {
+  "id": "Gen.12.4a",
+  "ref": "Gen.12.4",
+  "end": "Gen.12.5",
+  "heb": "וַיֵּלֶךְ אַבְרָם כַּאֲשֶׁר דִּבֶּר אֵלָיו יְהוָה … בֶּן־חָמֵשׁ שָׁנִים וְשִׁבְעִים שָׁנָה בְּצֵאתוֹ מֵחָרָן",
+  "gloss": "And Abram went as YHWH had spoken to him … a son of five years and seventy years when he went out from Haran",
+  "claim": "The narrator states that Abram went as YHWH had spoken, with Lot, aged seventy-five when leaving Haran, taking Sarai, Lot, their acquired property and the persons they had made in Haran, and that they came to the land of Canaan.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with compliance formula כַּאֲשֶׁר דִּבֶּר"
+  },
+  "setting": "Haran to Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.1",
+    "type": "fulfillment",
+    "note": "כַּאֲשֶׁר דִּבֶּר אֵלָיו יְהוָה refers back to the command לֶךְ־לְךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Harran in upper Mesopotamia (cuneiform attestations of the city; Mari texts)",
+  "flag": null
+ },
+ {
+  "id": "Gen.12.6a",
+  "ref": "Gen.12.6",
+  "end": "Gen.12.7",
+  "heb": "וְהַכְּנַעֲנִי אָז בָּאָרֶץ וַיֵּרָא יְהוָה אֶל־אַבְרָם וַיֹּאמֶר לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת",
+  "gloss": "And the Canaanite was then in the land. And YHWH appeared to Abram and said: To your seed I will give this land",
+  "claim": "The narrator states that Abram passed through the land to the place of Shechem, to the oak of Moreh, that the Canaanite was then in the land, that YHWH appeared to Abram and promised this land to his seed, and that Abram built an altar there to YHWH who had appeared to him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with embedded divine promise",
+   "criterion": "wayyiqtol narrative chain; short direct speech of YHWH"
+  },
+  "setting": "Shechem, oak of Moreh",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.24.7",
+    "type": "quotation",
+    "note": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת quoted by Abraham"
+   },
+   {
+    "ref": "Gen.15.18",
+    "type": "repetition",
+    "note": "לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת"
+   },
+   {
+    "ref": "Gen.13.7",
+    "type": "formula",
+    "note": "וְהַכְּנַעֲנִי … אָז … בָּאָרֶץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Shechem (Tell Balata excavations; Execration Texts and Amarna letters mention Shechem)",
+  "flag": {
+   "reason": "The remark וְהַכְּנַעֲנִי אָז בָּאָרֶץ ('then') implies a narrator's vantage distinct from the events; recorded as stated without inference."
+  }
+ },
+ {
+  "id": "Gen.12.8a",
+  "ref": "Gen.12.8",
+  "end": "Gen.12.9",
+  "heb": "וַיֵּט אָהֳלֹה בֵּית־אֵל מִיָּם וְהָעַי מִקֶּדֶם וַיִּבֶן־שָׁם מִזְבֵּחַ לַיהוָה וַיִּקְרָא בְּשֵׁם יְהוָה",
+  "gloss": "And he pitched his tent, Bethel on the west and Ai on the east, and built there an altar to YHWH and called on the name of YHWH",
+  "claim": "The narrator states that Abram moved to the hill country east of Bethel, pitched his tent between Bethel (west) and Ai (east), built an altar to YHWH, called on YHWH's name, and journeyed on toward the Negev.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "wayyiqtol narrative chain of movement verbs (ויעתק, ויט, ויסע) with place names"
+  },
+  "setting": "between Bethel and Ai; then toward the Negev",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.13.3",
+    "type": "repetition",
+    "note": "בֵּין בֵּית־אֵל וּבֵין הָעָי; the altar place revisited"
+   },
+   {
+    "ref": "Gen.4.26",
+    "type": "formula",
+    "note": "קְרֹא בְּשֵׁם יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Bethel (Beitin) and Ai (et-Tell / Khirbet el-Maqatir) excavations",
+  "flag": null
+ },
+ {
+  "id": "Gen.12.10a",
+  "ref": "Gen.12.10",
+  "end": "Gen.12.10",
+  "heb": "וַיְהִי רָעָב בָּאָרֶץ וַיֵּרֶד אַבְרָם מִצְרַיְמָה לָגוּר שָׁם כִּי־כָבֵד הָרָעָב בָּאָרֶץ",
+  "gloss": "And there was a famine in the land, and Abram went down to Egypt to sojourn there, for the famine was heavy in the land",
+  "claim": "The narrator states that a famine in the land caused Abram to go down to Egypt to sojourn, because the famine was severe.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with causal כִּי clause"
+  },
+  "setting": "Canaan to Egypt",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Asiatic groups entering Egypt in times of famine (Beni Hasan tomb painting of Khnumhotep II; Papyrus Anastasi VI on Edomite pastoralists)",
+  "flag": null
+ },
+ {
+  "id": "Gen.12.11a",
+  "ref": "Gen.12.11",
+  "end": "Gen.12.13",
+  "heb": "הִנֵּה־נָא יָדַעְתִּי כִּי אִשָּׁה יְפַת־מַרְאֶה אָתְּ … אִמְרִי־נָא אֲחֹתִי אָתְּ לְמַעַן יִיטַב־לִי בַעֲבוּרֵךְ",
+  "gloss": "Look, please, I know that you are a woman beautiful of appearance … Say, please, you are my sister, so that it may go well for me on account of you",
+  "claim": "Abram tells Sarai that she is beautiful, that the Egyptians will kill him and let her live if they know she is his wife, and asks her to say she is his sister so that it may go well with him and his life be preserved.",
+  "speaker": {
+   "type": "human",
+   "name": "Abram"
+  },
+  "addressee": "Sarai",
+  "speakerEval": {
+   "ref": "Gen.12.18",
+   "note": "Pharaoh (a character) reproaches Abram for saying 'she is my sister' (לָמָה אָמַרְתָּ אֲחֹתִי הִוא); neither narrator nor God evaluates the speech here"
+  },
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (instruction)",
+   "criterion": "wayyomer + imperative אִמְרִי־נָא with lemaan clause"
+  },
+  "setting": "approaching Egypt",
+  "purpose": {
+   "marker": "lemaan",
+   "heb": "לְמַעַן יִיטַב־לִי בַעֲבוּרֵךְ וְחָיְתָה נַפְשִׁי בִּגְלָלֵךְ",
+   "gloss": "so that it may be well for me on account of you and my life live because of you",
+   "class": "purpose",
+   "who": "Abram"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.20.13",
+    "type": "repetition",
+    "note": "אִמְרִי־לִי אָחִי הוּא"
+   },
+   {
+    "ref": "Gen.26.7",
+    "type": "repetition",
+    "note": "אֲחֹתִי הִוא … יְפַת מַרְאֶה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.12.13a",
+  "ref": "Gen.12.13",
+  "end": "Gen.12.13",
+  "heb": "יִיטַב־לִי בַעֲבוּרֵךְ",
+  "gloss": "it may be well for me on account of you",
+  "claim": "Abram's speech grounds the hoped-for benefit in Sarai: good will come to him on her account (baavur), and his life will be preserved because of her (biglal).",
+  "speaker": {
+   "type": "human",
+   "name": "Abram"
+  },
+  "addressee": "Sarai",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "prepositional phrase בַּעֲבוּר + suffix inside the lemaan clause"
+  },
+  "setting": "approaching Egypt",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "בַעֲבוּרֵךְ",
+   "gloss": "on account of you / for your sake",
+   "class": "causal",
+   "who": "Abram (the expected benefit comes through Sarai)"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.12.14a",
+  "ref": "Gen.12.14",
+  "end": "Gen.12.16",
+  "heb": "וַתֻּקַּח הָאִשָּׁה בֵּית פַּרְעֹה וּלְאַבְרָם הֵיטִיב בַּעֲבוּרָהּ",
+  "gloss": "and the woman was taken to the house of Pharaoh, and to Abram he did good on account of her",
+  "claim": "The narrator states that the Egyptians saw the woman was very beautiful, Pharaoh's officials praised her to Pharaoh, she was taken into Pharaoh's house, and Abram was treated well on her account, acquiring flocks, cattle, donkeys, male and female slaves, she-donkeys and camels.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Egypt, Pharaoh's court",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "וּלְאַבְרָם הֵיטִיב בַּעֲבוּרָהּ",
+   "gloss": "and to Abram he did good on account of her",
+   "class": "causal",
+   "who": "Pharaoh (implied subject of הֵיטִיב)"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Camels among livestock in Egypt/Levant in the early second millennium (camel domestication evidence, e.g. Timna copper-mine camel bones)",
+  "flag": {
+   "reason": "Subject of הֵיטִיב is unexpressed; Pharaoh is inferred from context."
+  }
+ },
+ {
+  "id": "Gen.12.17a",
+  "ref": "Gen.12.17",
+  "end": "Gen.12.17",
+  "heb": "וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה נְגָעִים גְּדֹלִים וְאֶת־בֵּיתוֹ עַל־דְּבַר שָׂרַי אֵשֶׁת אַבְרָם",
+  "gloss": "And YHWH struck Pharaoh with great strokes, and his house, on account of Sarai the wife of Abram",
+  "claim": "The narrator states that YHWH afflicted Pharaoh and his household with great plagues because of Sarai, Abram's wife.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with causal עַל־דְּבַר"
+  },
+  "setting": "Egypt",
+  "purpose": {
+   "marker": "other",
+   "heb": "עַל־דְּבַר שָׂרַי",
+   "gloss": "on account of Sarai",
+   "class": "causal",
+   "who": "YHWH (as stated by the narrator)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.20.18",
+    "type": "formula",
+    "note": "עַל־דְּבַר שָׂרָה אֵשֶׁת אַבְרָהָם"
+   },
+   {
+    "ref": "Exod.11.1",
+    "type": "callback",
+    "note": "נֶגַע … פַּרְעֹה (rare root נגע with Pharaoh)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.12.18a",
+  "ref": "Gen.12.18",
+  "end": "Gen.12.20",
+  "heb": "מַה־זֹּאת עָשִׂיתָ לִּי לָמָּה לֹא־הִגַּדְתָּ לִּי כִּי אִשְׁתְּךָ הִוא לָמָה אָמַרְתָּ אֲחֹתִי הִוא",
+  "gloss": "What is this you have done to me? Why did you not tell me that she is your wife? Why did you say, She is my sister",
+  "claim": "Pharaoh reproaches Abram for not telling him that Sarai was his wife and for saying she was his sister, so that Pharaoh took her as wife; he returns her and has men send Abram away with his wife and all he had.",
+  "speaker": {
+   "type": "human",
+   "name": "Pharaoh"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (accusation) and narrative",
+   "criterion": "rhetorical questions מַה / לָמָּה followed by wayyiqtol"
+  },
+  "setting": "Egypt",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.20.9",
+    "type": "repetition",
+    "note": "מֶה־עָשִׂיתָ לָּנוּ"
+   },
+   {
+    "ref": "Gen.26.10",
+    "type": "repetition",
+    "note": "מַה־זֹּאת עָשִׂיתָ לָּנוּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.13.1a",
+  "ref": "Gen.13.1",
+  "end": "Gen.13.4",
+  "heb": "וְאַבְרָם כָּבֵד מְאֹד בַּמִּקְנֶה בַּכֶּסֶף וּבַזָּהָב … אֶל־מְקוֹם הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹׁנָה",
+  "gloss": "And Abram was very heavy in livestock, in silver and in gold … to the place of the altar which he had made there at first",
+  "claim": "The narrator states that Abram went up from Egypt to the Negev with his wife, possessions and Lot, that he was very rich in livestock, silver and gold, and that he returned by stages to the place between Bethel and Ai where he had first built an altar, and called there on YHWH's name.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "wayyiqtol narrative chain of movement with stative description"
+  },
+  "setting": "Egypt to Negev to Bethel/Ai",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.8",
+    "type": "back_reference",
+    "note": "אֲשֶׁר־הָיָה שָׁם אָהֳלֹה בַּתְּחִלָּה בֵּין בֵּית־אֵל וּבֵין הָעָי; הַמִּזְבֵּחַ אֲשֶׁר־עָשָׂה שָׁם בָּרִאשֹׁנָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "אהלה is written with final he (ketiv) for the 3ms suffix; read as 'his tent'."
+  }
+ },
+ {
+  "id": "Gen.13.5a",
+  "ref": "Gen.13.5",
+  "end": "Gen.13.7",
+  "heb": "וְלֹא־נָשָׂא אֹתָם הָאָרֶץ לָשֶׁבֶת יַחְדָּו כִּי־הָיָה רְכוּשָׁם רָב … וְהַכְּנַעֲנִי וְהַפְּרִזִּי אָז יֹשֵׁב בָּאָרֶץ",
+  "gloss": "And the land did not bear them to dwell together, for their property was much … and the Canaanite and the Perizzite were then dwelling in the land",
+  "claim": "The narrator states that Lot too had flocks, herds and tents, that the land could not support both because their property was great, that there was strife between their herdsmen, and that the Canaanite and Perizzite were then living in the land.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with causal כִּי and circumstantial clause"
+  },
+  "setting": "between Bethel and Ai",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.6",
+    "type": "formula",
+    "note": "וְהַכְּנַעֲנִי … אָז … בָּאָרֶץ"
+   },
+   {
+    "ref": "Gen.36.7",
+    "type": "repetition",
+    "note": "כִּי־הָיָה רְכוּשָׁם רָב מִשֶּׁבֶת יַחְדָּו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.13.8a",
+  "ref": "Gen.13.8",
+  "end": "Gen.13.9",
+  "heb": "אַל־נָא תְהִי מְרִיבָה בֵּינִי וּבֵינֶיךָ … כִּי־אֲנָשִׁים אַחִים אֲנָחְנוּ הֲלֹא כָל־הָאָרֶץ לְפָנֶיךָ",
+  "gloss": "Let there not, please, be strife between me and you … for we are men, brothers. Is not all the land before you",
+  "claim": "Abram asks Lot that there be no strife between them because they are kinsmen, and offers him the choice of left or right in the land.",
+  "speaker": {
+   "type": "human",
+   "name": "Abram"
+  },
+  "addressee": "Lot",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (proposal)",
+   "criterion": "jussive with אַל־נָא and causal כִּי; conditional alternatives אִם … וְאִם"
+  },
+  "setting": "between Bethel and Ai",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.13.10a",
+  "ref": "Gen.13.10",
+  "end": "Gen.13.12",
+  "heb": "כִּי כֻלָּהּ מַשְׁקֶה לִפְנֵי שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה כְּגַן־יְהוָה כְּאֶרֶץ מִצְרַיִם",
+  "gloss": "for all of it was well-watered, before YHWH destroyed Sodom and Gomorrah, like the garden of YHWH, like the land of Egypt",
+  "claim": "The narrator states that the whole Jordan plain was well-watered, before YHWH destroyed Sodom and Gomorrah, like the garden of YHWH and like the land of Egypt as far as Zoar; Lot chose it and moved east, Abram stayed in Canaan, and Lot tented as far as Sodom.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with narrator's comparison",
+   "criterion": "wayyiqtol narrative chain with explanatory כִּי clause and comparative כְּ phrases"
+  },
+  "setting": "Jordan plain; Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.19.24",
+    "type": "callback",
+    "note": "the anticipatory שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה points to the destruction narrated there (cf. Gen.19.29 בְּשַׁחֵת אֱלֹהִים)"
+   },
+   {
+    "ref": "Isa.51.3",
+    "type": "repetition",
+    "note": "כְּגַן־יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Settlement and water resources of the southern Jordan valley / Dead Sea plain (Bab edh-Dhra, Numeira, Tall el-Hammam)",
+  "flag": null
+ },
+ {
+  "id": "Gen.13.13a",
+  "ref": "Gen.13.13",
+  "end": "Gen.13.13",
+  "heb": "וְאַנְשֵׁי סְדֹם רָעִים וְחַטָּאִים לַיהוָה מְאֹד",
+  "gloss": "And the men of Sodom were evil and sinners against YHWH exceedingly",
+  "claim": "The narrator evaluates the men of Sodom as evil and very great sinners against YHWH.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrator's evaluative statement",
+   "criterion": "verbless clause with predicate adjectives and מְאֹד"
+  },
+  "setting": "Sodom",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.13.14a",
+  "ref": "Gen.13.14",
+  "end": "Gen.13.17",
+  "heb": "כִּי אֶת־כָּל־הָאָרֶץ אֲשֶׁר־אַתָּה רֹאֶה לְךָ אֶתְּנֶנָּה וּלְזַרְעֲךָ עַד־עוֹלָם וְשַׂמְתִּי אֶת־זַרְעֲךָ כַּעֲפַר הָאָרֶץ",
+  "gloss": "for all the land which you are seeing, to you I will give it and to your seed until eternity; and I will make your seed like the dust of the earth",
+  "claim": "YHWH tells Abram, after Lot's separation, to look in all four directions, promises to give him and his seed all the land he sees forever, to make his seed as uncountable as the dust of the earth, and commands him to walk the land's length and breadth because YHWH will give it to him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "divine promise",
+   "criterion": "imperatives followed by first-person yiqtol/weqatal promises with motive כִּי"
+  },
+  "setting": "between Bethel and Ai",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי לְךָ אֶתְּנֶנָּה",
+   "gloss": "for to you I will give it",
+   "class": "causal",
+   "who": "YHWH (motive for the command to walk the land)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.28.14",
+    "type": "repetition",
+    "note": "כַּעֲפַר הָאָרֶץ … יָמָּה וָקֵדְמָה וְצָפֹנָה וָנֶגְבָּה"
+   },
+   {
+    "ref": "Gen.12.7",
+    "type": "repetition",
+    "note": "לְזַרְעֲךָ … הָאָרֶץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.13.18a",
+  "ref": "Gen.13.18",
+  "end": "Gen.13.18",
+  "heb": "וַיֵּשֶׁב בְּאֵלֹנֵי מַמְרֵא אֲשֶׁר בְּחֶבְרוֹן וַיִּבֶן־שָׁם מִזְבֵּחַ לַיהוָה",
+  "gloss": "and he dwelt by the oaks of Mamre which are in Hebron and built there an altar to YHWH",
+  "claim": "The narrator states that Abram moved his tent, settled by the oaks of Mamre in Hebron, and built an altar to YHWH there.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "wayyiqtol narrative chain of movement and settlement"
+  },
+  "setting": "Mamre at Hebron",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Hebron (Tel Rumeida excavations)",
+  "flag": null
+ },
+ {
+  "id": "Gen.14.1a",
+  "ref": "Gen.14.1",
+  "end": "Gen.14.4",
+  "heb": "בִּימֵי אַמְרָפֶל מֶלֶךְ־שִׁנְעָר … עָשׂוּ מִלְחָמָה אֶת־בֶּרַע מֶלֶךְ סְדֹם … שְׁתֵּים עֶשְׂרֵה שָׁנָה עָבְדוּ אֶת־כְּדָרְלָעֹמֶר",
+  "gloss": "In the days of Amraphel king of Shinar … they made war with Bera king of Sodom … twelve years they served Chedorlaomer",
+  "claim": "The narrator states that four kings (Amraphel of Shinar, Arioch of Ellasar, Chedorlaomer of Elam, Tidal king of Goiim) made war on five kings (of Sodom, Gomorrah, Admah, Zeboiim and Bela, which is Zoar), who had gathered in the valley of Siddim (which is the Salt Sea), had served Chedorlaomer twelve years and rebelled in the thirteenth.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "historical narrative / war report",
+   "criterion": "וַיְהִי בִּימֵי dating formula, royal name list, numbered years, explanatory glosses הוּא / הִיא"
+  },
+  "setting": "valley of Siddim (Salt Sea)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Royal names and polities (Shinar, Ellasar, Elam, Goiim): Elamite onomastics (Kutir-/Kudur- names), Mari and Old Babylonian royal lists, Hittite Tudhaliya",
+  "flag": {
+   "reason": "גּוֹיִם may be a proper toponym or 'nations'; צביים is written defectively (ketiv) here and in 14.8."
+  }
+ },
+ {
+  "id": "Gen.14.5a",
+  "ref": "Gen.14.5",
+  "end": "Gen.14.7",
+  "heb": "וַיַּכּוּ אֶת־רְפָאִים בְּעַשְׁתְּרֹת קַרְנַיִם וְאֶת־הַזּוּזִים בְּהָם וְאֵת הָאֵימִים בְּשָׁוֵה קִרְיָתָיִם",
+  "gloss": "and they struck the Rephaim in Ashteroth-karnaim and the Zuzim in Ham and the Emim in Shaveh-kiriathaim",
+  "claim": "The narrator states that in the fourteenth year Chedorlaomer and his allies struck the Rephaim, Zuzim, Emim and Horites as far as El-paran, then turned to En-mishpat (which is Kadesh) and struck all the territory of the Amalekite and the Amorite dwelling in Hazazon-tamar.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "itinerary / campaign report",
+   "criterion": "wayyiqtol narrative chain of conquest verbs with toponyms and identifying glosses"
+  },
+  "setting": "Transjordan, Seir, Kadesh, Hazazon-tamar",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.2.10",
+    "type": "callback",
+    "note": "הָאֵמִים … רְפָאִים (rare ethnic names explained again)"
+   },
+   {
+    "ref": "2Chr.20.2",
+    "type": "callback",
+    "note": "חַצְצוֹן תָּמָר הִיא עֵין גֶּדִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Ashteroth-karnaim and Transjordanian route (Tell Ashtarah; 'King's Highway'); Kadesh (Ein el-Qudeirat)",
+  "flag": null
+ },
+ {
+  "id": "Gen.14.8a",
+  "ref": "Gen.14.8",
+  "end": "Gen.14.12",
+  "heb": "וְעֵמֶק הַשִׂדִּים בֶּאֱרֹת בֶּאֱרֹת חֵמָר … וַיִּקְחוּ אֶת־לוֹט וְאֶת־רְכֻשׁוֹ בֶּן־אֲחִי אַבְרָם",
+  "gloss": "and the valley of Siddim was pits, pits of bitumen … and they took Lot and his property, the son of Abram's brother",
+  "claim": "The narrator states that the five kings joined battle with the four in the valley of Siddim, which was full of bitumen pits; the kings of Sodom and Gomorrah fled and fell there while the rest fled to the hill country; the victors took all the goods and food of Sodom and Gomorrah, and took Lot, who was living in Sodom, with his property.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "war report",
+   "criterion": "wayyiqtol narrative chain with circumstantial clauses"
+  },
+  "setting": "valley of Siddim; Sodom",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Bitumen of the Dead Sea basin (classical reports such as Diodorus Siculus; analyses of Dead Sea asphalt in Egyptian mummification)",
+  "flag": null
+ },
+ {
+  "id": "Gen.14.13a",
+  "ref": "Gen.14.13",
+  "end": "Gen.14.16",
+  "heb": "וַיַּגֵּד לְאַבְרָם הָעִבְרִי … וַיָּרֶק אֶת־חֲנִיכָיו יְלִידֵי בֵיתוֹ שְׁמֹנָה עָשָׂר וּשְׁלֹשׁ מֵאוֹת וַיִּרְדֹּף עַד־דָּן",
+  "gloss": "and he told Abram the Hebrew … and he emptied out his trained men, born of his house, eighteen and three hundred, and pursued as far as Dan",
+  "claim": "The narrator states that a fugitive told Abram the Hebrew, who lived by the oaks of Mamre the Amorite (allied with Eshcol and Aner), that his kinsman was captured; Abram led out 318 trained men born in his house, pursued to Dan, attacked by night, pursued to Hobah north of Damascus, and recovered all the goods, Lot and his goods, the women and the people.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "war report",
+   "criterion": "wayyiqtol narrative chain with numbers and toponyms"
+  },
+  "setting": "Mamre; Dan; Hobah north of Damascus",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.14.24",
+    "type": "repetition",
+    "note": "עָנֵר אֶשְׁכֹּל וּמַמְרֵא"
+   }
+  ],
+  "divergence": "SP is reported to read וַיָּדֶק for וַיָּרֶק (unverified).",
+  "metaCandidate": "Term ḥnk for retainers (Taanach letter; Egyptian Execration Texts); Dan (Tel Dan, earlier Laish); Damascus region",
+  "flag": {
+   "reason": "חֲנִיכָיו occurs only here in the Hebrew Bible; וַיָּרֶק ('emptied out' / 'drew out') is unusual for mustering men; עִבְרִי applied by the narrator."
+  }
+ },
+ {
+  "id": "Gen.14.17a",
+  "ref": "Gen.14.17",
+  "end": "Gen.14.20",
+  "heb": "וּמַלְכִּי־צֶדֶק מֶלֶךְ שָׁלֵם … כֹהֵן לְאֵל עֶלְיוֹן … בָּרוּךְ אַבְרָם לְאֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ וּבָרוּךְ אֵל עֶלְיוֹן אֲשֶׁר־מִגֵּן צָרֶיךָ בְּיָדֶךָ",
+  "gloss": "And Melchizedek king of Shalem … priest of El Elyon … Blessed be Abram to El Elyon, owner of heavens and earth, and blessed be El Elyon who delivered your foes into your hand",
+  "claim": "The narrator states that the king of Sodom went out to meet Abram in the valley of Shaveh (the King's Valley) and that Melchizedek, king of Shalem and priest of El Elyon, brought bread and wine and blessed Abram; Melchizedek declares Abram blessed by El Elyon, owner/maker of heaven and earth, and blesses El Elyon for delivering Abram's enemies into his hand; and he gave him a tenth of everything.",
+  "speaker": {
+   "type": "human",
+   "name": "Melchizedek"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "blessing",
+   "criterion": "בָּרוּךְ formula with divine epithet and relative clause; introduced by wayyiqtol"
+  },
+  "setting": "valley of Shaveh (King's Valley)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.110.4",
+    "type": "callback",
+    "note": "rare name מַלְכִּי־צֶדֶק"
+   },
+   {
+    "ref": "Gen.14.22",
+    "type": "repetition",
+    "note": "אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ"
+   },
+   {
+    "ref": "Gen.15.1",
+    "type": "callback",
+    "note": "מִגֵּן / מָגֵן (root מגן)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Epithets 'l 'lyn (Sefire treaty) and 'l qn 'rṣ (Karatepe, Leptis Magna, Jerusalem ostracon); identification of Shalem; tithe practices",
+  "flag": {
+   "reason": "The subject of וַיִּתֶּן־לוֹ מַעֲשֵׂר מִכֹּל is unexpressed: either Abram gave Melchizedek the tenth or the reverse; קֹנֵה may mean 'owner' or 'creator'."
+  }
+ },
+ {
+  "id": "Gen.14.21a",
+  "ref": "Gen.14.21",
+  "end": "Gen.14.24",
+  "heb": "הֲרִימֹתִי יָדִי אֶל־יְהוָה אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ אִם־מִחוּט וְעַד שְׂרוֹךְ־נַעַל … וְלֹא תֹאמַר אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם",
+  "gloss": "I have raised my hand to YHWH El Elyon, owner of heavens and earth: if from a thread to a sandal-strap … and you shall not say, I made Abram rich",
+  "claim": "The king of Sodom offers Abram the goods in exchange for the persons; Abram replies that he has sworn to YHWH El Elyon, owner of heaven and earth, to take nothing of the king's, so that the king may not say he made Abram rich, except what the young men ate and the share of Aner, Eshcol and Mamre.",
+  "speaker": {
+   "type": "human",
+   "name": "Abram"
+  },
+  "addressee": "king of Sodom",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (oath)",
+   "criterion": "raised-hand oath formula הֲרִימֹתִי יָדִי with elliptical אִם oath clause"
+  },
+  "setting": "valley of Shaveh",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְלֹא תֹאמַר אֲנִי הֶעֱשַׁרְתִּי אֶת־אַבְרָם",
+   "gloss": "and you shall not say, I made Abram rich",
+   "class": "negative_purpose",
+   "who": "Abram"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.14.19",
+    "type": "repetition",
+    "note": "אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ"
+   },
+   {
+    "ref": "Deut.32.40",
+    "type": "formula",
+    "note": "raised-hand oath אֶשָּׂא אֶל־שָׁמַיִם יָדִי"
+   }
+  ],
+  "divergence": "LXX and SP are reported to lack or differ on יְהוָה before אֵל עֶלְיוֹן in 14.22 (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Oath clause אִם … וְאִם is elliptical (implied self-curse); textual divergence on the divine name."
+  }
+ },
+ {
+  "id": "Gen.15.1a",
+  "ref": "Gen.15.1",
+  "end": "Gen.15.1",
+  "heb": "הָיָה דְבַר־יְהוָה אֶל־אַבְרָם בַּמַּחֲזֶה לֵאמֹר אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ שְׂכָרְךָ הַרְבֵּה מְאֹד",
+  "gloss": "the word of YHWH came to Abram in the vision, saying: Do not fear, Abram; I am a shield to you; your reward is very great",
+  "claim": "The narrator states that the word of YHWH came to Abram in a vision; YHWH tells Abram not to fear, declares 'I am a shield to you', and says his reward will be very great.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "prophetic word / oracle of assurance",
+   "criterion": "word-event formula הָיָה דְבַר־יְהוָה אֶל … בַּמַּחֲזֶה; אַל־תִּירָא plus first-person verbless self-description"
+  },
+  "setting": "after the war of the kings; vision",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.14.20",
+    "type": "callback",
+    "note": "מָגֵן / מִגֵּן (root מגן)"
+   },
+   {
+    "ref": "Gen.26.24",
+    "type": "formula",
+    "note": "אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "שְׂכָרְךָ הַרְבֵּה מְאֹד may be read 'your reward will be very great' or 'I am … your very great reward'."
+  }
+ },
+ {
+  "id": "Gen.15.2a",
+  "ref": "Gen.15.2",
+  "end": "Gen.15.3",
+  "heb": "מַה־תִּתֶּן־לִי וְאָנֹכִי הוֹלֵךְ עֲרִירִי וּבֶן־מֶשֶׁק בֵּיתִי הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר … וְהִנֵּה בֶן־בֵּיתִי יוֹרֵשׁ אֹתִי",
+  "gloss": "What will you give me, while I go childless, and the son of the meshek of my house, he is Damascus Eliezer … and look, a son of my house is inheriting me",
+  "claim": "Abram tells Adonai YHWH that he remains childless, that YHWH has given him no seed, and that a member of his household, Eliezer of Damascus, will be his heir.",
+  "speaker": {
+   "type": "human",
+   "name": "Abram"
+  },
+  "addressee": "Adonai YHWH",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (complaint)",
+   "criterion": "wayyomer with rhetorical question and circumstantial clauses"
+  },
+  "setting": "vision",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Adoption of a household servant as heir (Nuzi adoption tablets; Old Babylonian adoption contracts)",
+  "flag": {
+   "reason": "בֶּן־מֶשֶׁק occurs only here and the phrase הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר is syntactically obscure."
+  }
+ },
+ {
+  "id": "Gen.15.4a",
+  "ref": "Gen.15.4",
+  "end": "Gen.15.5",
+  "heb": "לֹא יִירָשְׁךָ זֶה כִּי־אִם אֲשֶׁר יֵצֵא מִמֵּעֶיךָ … הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים … כֹּה יִהְיֶה זַרְעֶךָ",
+  "gloss": "This one shall not inherit you, but one who will come out from your inner parts … Look, please, heavenward and count the stars … So shall your seed be",
+  "claim": "YHWH tells Abram that Eliezer will not be his heir but one from his own body, brings him outside and tells him that his seed will be as the stars he cannot count.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "divine promise",
+   "criterion": "וְהִנֵּה דְבַר־יְהוָה formula, imperatives and comparative כֹּה"
+  },
+  "setting": "outside; night sky",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.17",
+    "type": "repetition",
+    "note": "כְּכוֹכְבֵי הַשָּׁמַיִם"
+   },
+   {
+    "ref": "Gen.26.4",
+    "type": "repetition",
+    "note": "כְּכוֹכְבֵי הַשָּׁמַיִם"
+   },
+   {
+    "ref": "Deut.10.22",
+    "type": "fulfillment",
+    "note": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.15.6a",
+  "ref": "Gen.15.6",
+  "end": "Gen.15.6",
+  "heb": "וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
+  "gloss": "And he trusted in YHWH, and he reckoned it to him as righteousness",
+  "claim": "The narrator states that Abram believed/trusted YHWH and that it was reckoned to him as righteousness.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrator's evaluative statement",
+   "criterion": "weqatal (not wayyiqtol) followed by wayyiqtol; no direct speech"
+  },
+  "setting": "vision",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.106.31",
+    "type": "repetition",
+    "note": "וַתֵּחָשֶׁב לוֹ לִצְדָקָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The subject of וַיַּחְשְׁבֶהָ is not named: YHWH reckoning it to Abram is the nearest reading, but Abram reckoning it to YHWH is grammatically possible; the weqatal וְהֶאֱמִן is unusual in narrative."
+  }
+ },
+ {
+  "id": "Gen.15.7a",
+  "ref": "Gen.15.7",
+  "end": "Gen.15.8",
+  "heb": "אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים לָתֶת לְךָ אֶת־הָאָרֶץ הַזֹּאת לְרִשְׁתָּהּ",
+  "gloss": "I am YHWH who brought you out from Ur of the Chaldeans to give you this land to possess it",
+  "claim": "YHWH identifies himself as YHWH who brought Abram out of Ur of the Chaldeans in order to give him this land to possess; Abram asks how he will know that he will possess it.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "history_geography"
+  ],
+  "form": {
+   "label": "divine self-identification",
+   "criterion": "first-person verbless אֲנִי יְהוָה + relative clause with qatal; purpose infinitive"
+  },
+  "setting": "vision",
+  "purpose": {
+   "marker": "other",
+   "heb": "לָתֶת לְךָ אֶת־הָאָרֶץ הַזֹּאת לְרִשְׁתָּהּ",
+   "gloss": "to give you this land to possess it",
+   "class": "purpose",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.20.2",
+    "type": "formula",
+    "note": "אָנֹכִי יְהוָה … אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ"
+   },
+   {
+    "ref": "Gen.11.31",
+    "type": "back_reference",
+    "note": "מֵאוּר כַּשְׂדִּים"
+   },
+   {
+    "ref": "Neh.9.7",
+    "type": "back_reference",
+    "note": "וְהוֹצֵאתוֹ מֵאוּר כַּשְׂדִּים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Ur (Tell el-Muqayyar); the ethnonym Chaldeans (Kaldu) in first-millennium Assyrian records",
+  "flag": null
+ },
+ {
+  "id": "Gen.15.9a",
+  "ref": "Gen.15.9",
+  "end": "Gen.15.11",
+  "heb": "קְחָה לִי עֶגְלָה מְשֻׁלֶּשֶׁת … וַיְבַתֵּר אֹתָם בַּתָּוֶךְ וַיִּתֵּן אִישׁ־בִּתְרוֹ לִקְרַאת רֵעֵהוּ",
+  "gloss": "Take for me a three-year-old heifer … and he cut them in the middle and set each half facing its fellow",
+  "claim": "YHWH tells Abram to take a three-year-old heifer, she-goat and ram, a turtledove and a young bird; Abram cuts the animals in two and lays the halves opposite each other, not cutting the birds, and drives away birds of prey that come down on the carcasses.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription and performance",
+   "criterion": "imperative list of animals followed by wayyiqtol execution"
+  },
+  "setting": "vision; place unnamed",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.34.18",
+    "type": "callback",
+    "note": "rare noun בֶּתֶר and the cut calf: הָעֵגֶל אֲשֶׁר כָּרְתוּ לִשְׁנַיִם וַיַּעַבְרוּ בֵּין בְּתָרָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Covenant rite of cutting animals (Mari 'killing a donkey' ḥayaram qaṭālum; Sefire and Ashur-nirari V treaty curses)",
+  "flag": null
+ },
+ {
+  "id": "Gen.15.12a",
+  "ref": "Gen.15.12",
+  "end": "Gen.15.16",
+  "heb": "יָדֹעַ תֵּדַע כִּי־גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם … אַרְבַּע מֵאוֹת שָׁנָה … כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה",
+  "gloss": "Knowing you shall know that your seed will be a sojourner in a land not theirs … four hundred years … for the iniquity of the Amorite is not complete until now",
+  "claim": "At sunset a deep sleep and great dark dread fall on Abram; YHWH tells him that his seed will sojourn in a land not theirs and be enslaved and afflicted 400 years, that YHWH will judge the nation they serve and they will come out with great property, that Abram will go to his fathers in peace and be buried in good old age, and that the fourth generation will return here because the Amorite's iniquity is not yet complete.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "oracle / prediction",
+   "criterion": "infinitive absolute יָדֹעַ תֵּדַע + future yiqtol predictions; first-person participle דָּן אָנֹכִי; motive כִּי"
+  },
+  "setting": "vision at sunset",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה",
+   "gloss": "for the iniquity of the Amorite is not complete until now",
+   "class": "causal",
+   "who": "YHWH (reason for the timing of the return)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.12.40",
+    "type": "callback",
+    "note": "sojourn of Israel; אַרְבַּע מֵאוֹת שָׁנָה (Exod has 430)"
+   },
+   {
+    "ref": "Gen.25.8",
+    "type": "repetition",
+    "note": "בְּשֵׂיבָה טוֹבָה"
+   },
+   {
+    "ref": "Gen.2.21",
+    "type": "repetition",
+    "note": "תַּרְדֵּמָה … נָפַל / וַיַּפֵּל"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Semitic residence and labour in Egypt; Hyksos period and expulsion (Avaris / Tell el-Dab'a)",
+  "flag": null
+ },
+ {
+  "id": "Gen.15.17a",
+  "ref": "Gen.15.17",
+  "end": "Gen.15.21",
+  "heb": "בַּיּוֹם הַהוּא כָּרַת יְהוָה אֶת־אַבְרָם בְּרִית לֵאמֹר לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת מִנְּהַר מִצְרַיִם עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת",
+  "gloss": "On that day YHWH cut with Abram a covenant, saying: To your seed I have given this land, from the river of Egypt to the great river, the river Euphrates",
+  "claim": "The narrator states that after dark a smoking oven and a flaming torch passed between the pieces, and that on that day YHWH made a covenant with Abram, declaring that he has given his seed the land from the river of Egypt to the Euphrates, the land of the Kenite, Kenizzite, Kadmonite, Hittite, Perizzite, Rephaim, Amorite, Canaanite, Girgashite and Jebusite.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "history_geography",
+   "god_nature"
+  ],
+  "form": {
+   "label": "covenant formula with boundary list",
+   "criterion": "כָּרַת … בְּרִית לֵאמֹר + qatal grant formula and list of peoples"
+  },
+  "setting": "vision; after sunset",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.7",
+    "type": "repetition",
+    "note": "לְזַרְעֲךָ … אֶת־הָאָרֶץ הַזֹּאת"
+   },
+   {
+    "ref": "Deut.1.7",
+    "type": "repetition",
+    "note": "עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת"
+   },
+   {
+    "ref": "Exod.3.8",
+    "type": "formula",
+    "note": "list of peoples of the land"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Boundaries 'river of Egypt' (Wadi el-Arish or eastern Nile branch) and Euphrates; peoples named (Hittites, Amorites, Jebusites) in Near Eastern records",
+  "flag": {
+   "reason": "The qatal נָתַתִּי may be performative ('I hereby give') or past; rendered 'I have given'."
+  }
+ },
+ {
+  "id": "Gen.16.1a",
+  "ref": "Gen.16.1",
+  "end": "Gen.16.3",
+  "heb": "הִנֵּה־נָא עֲצָרַנִי יְהוָה מִלֶּדֶת בֹּא־נָא אֶל־שִׁפְחָתִי אוּלַי אִבָּנֶה מִמֶּנָּה",
+  "gloss": "Look, please, YHWH has restrained me from bearing; go in, please, to my maidservant; perhaps I will be built from her",
+  "claim": "The narrator states that Sarai had borne Abram no child and had an Egyptian maidservant Hagar; Sarai says YHWH has kept her from bearing and proposes that Abram go in to Hagar so she may obtain children through her; Abram heeds her, and after ten years in Canaan Sarai gives Hagar to Abram as wife.",
+  "speaker": {
+   "type": "human",
+   "name": "Sarai"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain with embedded speech"
+  },
+  "setting": "Canaan, ten years after arrival",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.30.3",
+    "type": "repetition",
+    "note": "בֹּא אֵלֶיהָ … וְאִבָּנֶה גַם־אָנֹכִי מִמֶּנָּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Provision of a slave-wife by a barren wife (Laws of Hammurabi 144-147; Old Assyrian and Nuzi marriage contracts)",
+  "flag": null
+ },
+ {
+  "id": "Gen.16.4a",
+  "ref": "Gen.16.4",
+  "end": "Gen.16.6",
+  "heb": "וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ … חֲמָסִי עָלֶיךָ … יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶיׄךָ",
+  "gloss": "and her mistress was slight in her eyes … My wrong be upon you … May YHWH judge between me and you",
+  "claim": "The narrator states that Hagar conceived and her mistress became slight in her eyes; Sarai tells Abram the wrong done to her is on him and invokes YHWH to judge between them; Abram leaves Hagar in Sarai's hand; Sarai afflicts her and Hagar flees.",
+  "speaker": {
+   "type": "human",
+   "name": "Sarai"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain with direct speech exchange"
+  },
+  "setting": "Abram's household in Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Slave-wife who claims equality with her mistress (Laws of Hammurabi 146; Ur-Nammu 25)",
+  "flag": {
+   "reason": "The final letter of וּבֵינֶיׄךָ carries an extraordinary dot (puncta extraordinaria) in the Masoretic text."
+  }
+ },
+ {
+  "id": "Gen.16.7a",
+  "ref": "Gen.16.7",
+  "end": "Gen.16.9",
+  "heb": "וַיִּמְצָאָהּ מַלְאַךְ יְהוָה עַל־עֵין הַמַּיִם … שׁוּבִי אֶל־גְּבִרְתֵּךְ וְהִתְעַנִּי תַּחַת יָדֶיהָ",
+  "gloss": "And the messenger of YHWH found her by the spring of water … Return to your mistress and submit yourself under her hands",
+  "claim": "The narrator states that the messenger of YHWH found Hagar at a spring in the wilderness on the way to Shur, asked where she came from and was going; she says she is fleeing her mistress; the messenger tells her to return and submit to her.",
+  "speaker": {
+   "type": "other_being",
+   "name": "messenger of YHWH"
+  },
+  "addressee": "Hagar",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol + question-answer exchange and imperatives"
+  },
+  "setting": "spring in the wilderness on the way to Shur",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Route of Shur toward Egypt (Egyptian eastern frontier fortifications)",
+  "flag": null
+ },
+ {
+  "id": "Gen.16.10a",
+  "ref": "Gen.16.10",
+  "end": "Gen.16.12",
+  "heb": "הַרְבָּה אַרְבֶּה אֶת־זַרְעֵךְ … וְקָרָאת שְׁמוֹ יִשְׁמָעֵאל כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ וְהוּא יִהְיֶה פֶּרֶא אָדָם",
+  "gloss": "Multiplying I will multiply your seed … and you shall call his name Ishmael, for YHWH has heard your affliction; and he will be a wild-donkey of a man",
+  "claim": "The messenger of YHWH tells Hagar that he will greatly multiply her seed beyond counting, that she is pregnant and will bear a son to be named Ishmael because YHWH has heard her affliction, and that he will be a wild-donkey of a man, his hand against all and all against him, dwelling over against all his brothers.",
+  "speaker": {
+   "type": "other_being",
+   "name": "messenger of YHWH"
+  },
+  "addressee": "Hagar",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "birth announcement and oracle",
+   "criterion": "announcement formula הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן וְקָרָאת שְׁמוֹ + motive כִּי; first-person אַרְבֶּה"
+  },
+  "setting": "spring on the way to Shur",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ",
+   "gloss": "for YHWH has heard your affliction",
+   "class": "causal",
+   "who": "YHWH (reason for the name)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Judg.13.5",
+    "type": "formula",
+    "note": "הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן"
+   },
+   {
+    "ref": "Isa.7.14",
+    "type": "formula",
+    "note": "הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת שְׁמוֹ"
+   },
+   {
+    "ref": "Gen.25.18",
+    "type": "repetition",
+    "note": "עַל־פְּנֵי כָל־אֶחָיו"
+   },
+   {
+    "ref": "Gen.17.20",
+    "type": "callback",
+    "note": "וּלְיִשְׁמָעֵאל שְׁמַעְתִּיךָ … וְהִרְבֵּיתִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The messenger speaks in the divine first person (אַרְבֶּה) yet refers to YHWH in the third person; the identity of the speaker is ambiguous."
+  }
+ },
+ {
+  "id": "Gen.16.13a",
+  "ref": "Gen.16.13",
+  "end": "Gen.16.14",
+  "heb": "וַתִּקְרָא שֵׁם־יְהוָה הַדֹּבֵר אֵלֶיהָ אַתָּה אֵל רֳאִי … עַל־כֵּן קָרָא לַבְּאֵר בְּאֵר לַחַי רֹאִי",
+  "gloss": "And she called the name of YHWH who spoke to her: You are El Roi … therefore one called the well Beer-lahai-roi",
+  "claim": "The narrator states that Hagar named YHWH who spoke to her 'You are El Roi (God of seeing)', explaining that she had seen after the one who sees her, and that therefore the well, between Kadesh and Bered, is called Beer-lahai-roi.",
+  "speaker": {
+   "type": "human",
+   "name": "Hagar"
+  },
+  "addressee": "YHWH",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "naming etiology",
+   "criterion": "naming formula וַתִּקְרָא שֵׁם + עַל־כֵּן etiology"
+  },
+  "setting": "well between Kadesh and Bered",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.24.62",
+    "type": "repetition",
+    "note": "בְּאֵר לַחַי רֹאִי"
+   },
+   {
+    "ref": "Gen.25.11",
+    "type": "repetition",
+    "note": "בְּאֵר לַחַי רֹאִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "הֲגַם הֲלֹם רָאִיתִי אַחֲרֵי רֹאִי is syntactically obscure; the vocalization of רֳאִי / רֹאִי admits 'seeing' or 'who sees me'."
+  }
+ },
+ {
+  "id": "Gen.16.15a",
+  "ref": "Gen.16.15",
+  "end": "Gen.16.16",
+  "heb": "וַתֵּלֶד הָגָר לְאַבְרָם בֵּן וַיִּקְרָא אַבְרָם שֶׁם־בְּנוֹ … יִשְׁמָעֵאל",
+  "gloss": "And Hagar bore to Abram a son, and Abram called the name of his son … Ishmael",
+  "claim": "The narrator states that Hagar bore Abram a son, whom Abram named Ishmael, and that Abram was eighty-six years old at the time.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with chronological notice",
+   "criterion": "wayyiqtol narrative chain with age formula בֶּן־… שָׁנָה"
+  },
+  "setting": "Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.16.11",
+    "type": "fulfillment",
+    "note": "וְקָרָאת שְׁמוֹ יִשְׁמָעֵאל carried out (by Abram)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.17.1a",
+  "ref": "Gen.17.1",
+  "end": "Gen.17.2",
+  "heb": "אֲנִי־אֵל שַׁדַּי הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים וְאֶתְּנָה בְרִיתִי בֵּינִי וּבֵינֶךָ",
+  "gloss": "I am El Shaddai; walk before me and be whole; and I will give my covenant between me and you",
+  "claim": "The narrator states that when Abram was ninety-nine YHWH appeared to him; YHWH identifies himself as El Shaddai, commands Abram to walk before him and be blameless, and promises to set his covenant between them and multiply him exceedingly.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "divine self-identification and command",
+   "criterion": "first-person verbless אֲנִי־אֵל שַׁדַּי + imperatives + cohortative"
+  },
+  "setting": "Canaan; Abram aged 99",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.35.11",
+    "type": "formula",
+    "note": "אֲנִי אֵל שַׁדַּי"
+   },
+   {
+    "ref": "Exod.6.3",
+    "type": "back_reference",
+    "note": "וָאֵרָא אֶל־אַבְרָהָם … בְּאֵל שַׁדָּי"
+   },
+   {
+    "ref": "Gen.24.40",
+    "type": "callback",
+    "note": "הִתְהַלַּכְתִּי לְפָנָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.17.3a",
+  "ref": "Gen.17.3",
+  "end": "Gen.17.8",
+  "heb": "וְלֹא־יִקָּרֵא עוֹד אֶת־שִׁמְךָ אַבְרָם וְהָיָה שִׁמְךָ אַבְרָהָם כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ … לִהְיוֹת לְךָ לֵאלֹהִים וּלְזַרְעֲךָ אַחֲרֶיךָ",
+  "gloss": "And your name shall no longer be called Abram, and your name shall be Abraham, for father of a multitude of nations I have made you … to be to you God and to your seed after you",
+  "claim": "Elohim tells Abram that his covenant is with him, that he will be father of a multitude of nations, renames him Abraham because he has made him father of many nations, promises fruitfulness, nations and kings from him, an everlasting covenant to be God to him and his seed, and the whole land of Canaan as an everlasting possession, and that he will be their God.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abram",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "covenant promise",
+   "criterion": "first-person weqatal promises, renaming formula with motive כִּי, covenant formula לִהְיוֹת לְךָ לֵאלֹהִים"
+  },
+  "setting": "Canaan",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ",
+   "gloss": "for father of a multitude of nations I have made you",
+   "class": "causal",
+   "who": "Elohim (reason for the new name)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.6.4",
+    "type": "back_reference",
+    "note": "הֲקִמֹתִי אֶת־בְּרִיתִי … אֶת־אֶרֶץ כְּנָעַן אֵת אֶרֶץ מְגֻרֵיהֶם"
+   },
+   {
+    "ref": "Lev.26.12",
+    "type": "formula",
+    "note": "וְהָיִיתִי לָכֶם לֵאלֹהִים"
+   },
+   {
+    "ref": "Neh.9.7",
+    "type": "back_reference",
+    "note": "וְשַׂמְתָּ שְּׁמוֹ אַבְרָהָם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.17.9a",
+  "ref": "Gen.17.9",
+  "end": "Gen.17.14",
+  "heb": "זֹאת בְּרִיתִי אֲשֶׁר תִּשְׁמְרוּ … הִמּוֹל לָכֶם כָּל־זָכָר … וּבֶן־שְׁמֹנַת יָמִים יִמּוֹל … וְעָרֵל זָכָר … וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ אֶת־בְּרִיתִי הֵפַר",
+  "gloss": "This is my covenant which you shall keep … every male of you shall be circumcised … and a son of eight days shall be circumcised … and an uncircumcised male … that soul shall be cut off from its peoples; my covenant he has broken",
+  "claim": "Elohim commands Abraham and his seed to keep his covenant: every male, including house-born and purchased slaves of foreign origin, is to be circumcised at eight days as a sign of the covenant, which will be in their flesh as an everlasting covenant; an uncircumcised male is to be cut off from his people because he has broken the covenant.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abraham and his seed",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "apodictic statute with sanction",
+   "criterion": "זֹאת בְּרִיתִי heading; infinitive absolute/yiqtol commands; penalty clause וְנִכְרְתָה with motive"
+  },
+  "setting": "Canaan",
+  "purpose": {
+   "marker": "other",
+   "heb": "אֶת־בְּרִיתִי הֵפַר",
+   "gloss": "my covenant he has broken",
+   "class": "causal",
+   "who": "Elohim (ground of the cutting-off penalty)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.12.3",
+    "type": "repetition",
+    "note": "וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עָרְלָתוֹ"
+   },
+   {
+    "ref": "Gen.21.4",
+    "type": "fulfillment",
+    "note": "בֶּן־שְׁמֹנַת יָמִים כַּאֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים"
+   },
+   {
+    "ref": "Gen.9.12",
+    "type": "formula",
+    "note": "זֹאת אוֹת־הַבְּרִית / לְאוֹת בְּרִית"
+   }
+  ],
+  "divergence": "LXX and SP are reported to add 'on the eighth day' in 17.14 (unverified).",
+  "metaCandidate": "Circumcision in Egypt and the Levant (Saqqara relief of Ankhmahor; Herodotus 2.104); slave purchase for silver",
+  "flag": {
+   "reason": "Textual plus in LXX/SP at 17.14; plural מֵעַמֶּיהָ ('from its peoples/kin')."
+  }
+ },
+ {
+  "id": "Gen.17.15a",
+  "ref": "Gen.17.15",
+  "end": "Gen.17.16",
+  "heb": "שָׂרַי אִשְׁתְּךָ לֹא־תִקְרָא אֶת־שְׁמָהּ שָׂרָי כִּי שָׂרָה שְׁמָהּ וּבֵרַכְתִּי אֹתָהּ … מַלְכֵי עַמִּים מִמֶּנָּה יִהְיוּ",
+  "gloss": "Sarai your wife, you shall not call her name Sarai, for Sarah is her name; and I will bless her … kings of peoples shall be from her",
+  "claim": "Elohim tells Abraham that Sarai is to be called Sarah, and that he will bless her, give Abraham a son by her, and that she will become nations, with kings of peoples coming from her.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "divine promise with renaming",
+   "criterion": "renaming formula with כִּי + first-person weqatal promises"
+  },
+  "setting": "Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.17.17a",
+  "ref": "Gen.17.17",
+  "end": "Gen.17.18",
+  "heb": "וַיִּפֹּל אַבְרָהָם עַל־פָּנָיו וַיִּצְחָק וַיֹּאמֶר בְּלִבּוֹ הַלְּבֶן מֵאָה־שָׁנָה יִוָּלֵד … לוּ יִשְׁמָעֵאל יִחְיֶה לְפָנֶיךָ",
+  "gloss": "And Abraham fell on his face and laughed and said in his heart: Shall a child be born to a son of a hundred years … O that Ishmael might live before you",
+  "claim": "The narrator states that Abraham fell on his face and laughed, saying in his heart that a hundred-year-old man and a ninety-year-old Sarah could not have a child, and he asks God that Ishmael might live before him.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "himself; then God",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with interior and direct speech",
+   "criterion": "wayyiqtol + speech 'in his heart' (rhetorical questions) + wish particle לוּ"
+  },
+  "setting": "Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.12",
+    "type": "repetition",
+    "note": "laughter at the promise: וַתִּצְחַק שָׂרָה … וַאדֹנִי זָקֵן"
+   },
+   {
+    "ref": "Gen.21.6",
+    "type": "callback",
+    "note": "root צחק / name יִצְחָק"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.17.19a",
+  "ref": "Gen.17.19",
+  "end": "Gen.17.21",
+  "heb": "אֲבָל שָׂרָה אִשְׁתְּךָ יֹלֶדֶת לְךָ בֵּן וְקָרָאתָ אֶת־שְׁמוֹ יִצְחָק … וּלְיִשְׁמָעֵאל שְׁמַעְתִּיךָ … וְאֶת־בְּרִיתִי אָקִים אֶת־יִצְחָק",
+  "gloss": "Indeed, Sarah your wife is bearing you a son and you shall call his name Isaac … and as for Ishmael, I have heard you … but my covenant I will establish with Isaac",
+  "claim": "Elohim tells Abraham that Sarah will bear him a son named Isaac with whom he will establish an everlasting covenant and with his seed; that he has heard Abraham concerning Ishmael and will bless him, make him fruitful, father twelve princes and a great nation; and that the covenant will be established with Isaac, whom Sarah will bear at this season next year.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "divine promise",
+   "criterion": "participle and weqatal promises; contrastive אֲבָל / וְאֶת־"
+  },
+  "setting": "Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.25.16",
+    "type": "repetition",
+    "note": "שְׁנֵים־עָשָׂר נְשִׂיאִם"
+   },
+   {
+    "ref": "Gen.21.2",
+    "type": "fulfillment",
+    "note": "לַמּוֹעֵד … (Sarah bears a son)"
+   },
+   {
+    "ref": "Gen.18.14",
+    "type": "repetition",
+    "note": "לַמּוֹעֵד"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "אֲבָל may be asseverative ('indeed') or adversative ('no, but')."
+  }
+ },
+ {
+  "id": "Gen.17.22a",
+  "ref": "Gen.17.22",
+  "end": "Gen.17.27",
+  "heb": "וַיָּמָל אֶת־בְּשַׂר עָרְלָתָם בְּעֶצֶם הַיּוֹם הַזֶּה כַּאֲשֶׁר דִּבֶּר אִתּוֹ אֱלֹהִים",
+  "gloss": "and he circumcised the flesh of their foreskin on this very day, as Elohim had spoken with him",
+  "claim": "The narrator states that God finished speaking and went up from Abraham, and that on that very day Abraham circumcised Ishmael and every male of his household, house-born and purchased, as God had told him; Abraham was ninety-nine and Ishmael thirteen when circumcised.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative of compliance with ages",
+   "criterion": "wayyiqtol narrative chain with fulfillment formula כַּאֲשֶׁר דִּבֶּר and age notices"
+  },
+  "setting": "Abraham's household",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.17.10",
+    "type": "fulfillment",
+    "note": "כַּאֲשֶׁר דִּבֶּר אִתּוֹ אֱלֹהִים; הִמּוֹל … כָּל־זָכָר"
+   },
+   {
+    "ref": "Gen.7.13",
+    "type": "formula",
+    "note": "בְּעֶצֶם הַיּוֹם הַזֶּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Circumcision at puberty among Arabian peoples (Josephus, Antiquities 1.214)",
+  "flag": null
+ },
+ {
+  "id": "Gen.18.1a",
+  "ref": "Gen.18.1",
+  "end": "Gen.18.8",
+  "heb": "וַיֵּרָא אֵלָיו יְהוָה בְּאֵלֹנֵי מַמְרֵא … וְהִנֵּה שְׁלֹשָׁה אֲנָשִׁים נִצָּבִים עָלָיו … אֲדֹנָי אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ",
+  "gloss": "And YHWH appeared to him by the oaks of Mamre … and look, three men standing over him … My lord(s), if, please, I have found favour in your eyes",
+  "claim": "The narrator states that YHWH appeared to Abraham at Mamre in the heat of the day, that Abraham saw three men standing near him, ran to meet them, bowed, urged them to stay, wash their feet and eat; he had Sarah bake cakes, had a calf prepared, and served curds, milk and the calf, which they ate while he stood by under the tree.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "theophany narrative with hospitality scene",
+   "criterion": "heading וַיֵּרָא … יְהוָה followed by wayyiqtol narrative chain and direct speech"
+  },
+  "setting": "oaks of Mamre, tent entrance",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.19.1",
+    "type": "repetition",
+    "note": "וַיַּרְא … וַיָּקָם לִקְרָאתָם וַיִּשְׁתַּחוּ … אָרְצָה; וְרַחֲצוּ רַגְלֵיכֶם (19.2)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The relation of YHWH (18.1) to the three men is not stated; address shifts between singular (אֲדֹנָי, בְּעֵינֶיךָ) and plural (רַגְלֵיכֶם); vocalization אֲדֹנָי admits 'my Lord' (divine) or 'my lords'."
+  }
+ },
+ {
+  "id": "Gen.18.9a",
+  "ref": "Gen.18.9",
+  "end": "Gen.18.14",
+  "heb": "שׁוֹב אָשׁוּב אֵלֶיךָ כָּעֵת חַיָּה וְהִנֵּה־בֵן לְשָׂרָה אִשְׁתֶּךָ … הֲיִפָּלֵא מֵיְהוָה דָּבָר",
+  "gloss": "Returning I will return to you at the time of life, and look, a son for Sarah your wife … Is anything too wondrous for YHWH",
+  "claim": "The visitors ask where Sarah is; the speaker says he will surely return at the time of life and Sarah will have a son; the narrator notes that Abraham and Sarah were old and Sarah past the way of women, and that Sarah laughed within herself; YHWH asks Abraham why Sarah laughed and asks whether anything is too wondrous for YHWH, repeating that at the appointed time he will return and Sarah will have a son.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "form": {
+   "label": "divine promise and rhetorical question",
+   "criterion": "direct speech with first-person infinitive absolute (שׁוֹב אָשׁוּב) and rhetorical question הֲ; narrator's circumstantial clauses"
+  },
+  "setting": "tent at Mamre",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.21.1",
+    "type": "fulfillment",
+    "note": "וַיהוָה פָּקַד אֶת־שָׂרָה כַּאֲשֶׁר אָמָר … לַמּוֹעֵד אֲשֶׁר־דִּבֶּר"
+   },
+   {
+    "ref": "Jer.32.17",
+    "type": "repetition",
+    "note": "לֹא־יִפָּלֵא מִמְּךָ כָּל־דָּבָר"
+   },
+   {
+    "ref": "2Kgs.4.16",
+    "type": "formula",
+    "note": "לַמּוֹעֵד הַזֶּה כָּעֵת חַיָּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Speaker shifts from 'they said' (18.9) to 'he said' (18.10) to YHWH (18.13); אֵלָיו in 18.9 bears extraordinary dots; כָּעֵת חַיָּה is idiomatically unclear ('at the time of life / next year')."
+  }
+ },
+ {
+  "id": "Gen.18.15a",
+  "ref": "Gen.18.15",
+  "end": "Gen.18.15",
+  "heb": "וַתְּכַחֵשׁ שָׂרָה לֵאמֹר לֹא צָחַקְתִּי כִּי יָרֵאָה וַיֹּאמֶר לֹא כִּי צָחָקְתְּ",
+  "gloss": "And Sarah denied, saying, I did not laugh, for she was afraid; and he said, No, but you did laugh",
+  "claim": "The narrator states that Sarah denied laughing because she was afraid; the divine speaker contradicts her: she did laugh.",
+  "speaker": {
+   "type": "human",
+   "name": "Sarah"
+  },
+  "addressee": "YHWH",
+  "speakerEval": {
+   "ref": "Gen.18.15",
+   "note": "The narrator calls her statement a denial (וַתְּכַחֵשׁ) motivated by fear, and the divine speaker contradicts it: לֹא כִּי צָחָקְתְּ"
+  },
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech with narrator's comment",
+   "criterion": "וַתְּכַחֵשׁ + quoted denial, narrator's motive clause כִּי, reply"
+  },
+  "setting": "tent at Mamre",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.12",
+    "type": "back_reference",
+    "note": "וַתִּצְחַק שָׂרָה בְּקִרְבָּהּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.16a",
+  "ref": "Gen.18.16",
+  "end": "Gen.18.16",
+  "heb": "וַיָּקֻמוּ מִשָּׁם הָאֲנָשִׁים וַיַּשְׁקִפוּ עַל־פְּנֵי סְדֹם",
+  "gloss": "And the men rose from there and looked down over the face of Sodom",
+  "claim": "The narrator states that the men rose and looked toward Sodom, and Abraham walked with them to send them off.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "near Mamre, overlooking Sodom",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.19.28",
+    "type": "repetition",
+    "note": "וַיַּשְׁקֵף עַל־פְּנֵי סְדֹם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.17a",
+  "ref": "Gen.18.17",
+  "end": "Gen.18.19",
+  "heb": "הַמְכַסֶּה אֲנִי מֵאַבְרָהָם אֲשֶׁר אֲנִי עֹשֶׂה … כִּי יְדַעְתִּיו לְמַעַן אֲשֶׁר יְצַוֶּה אֶת־בָּנָיו … וְשָׁמְרוּ דֶּרֶךְ יְהוָה לַעֲשׂוֹת צְדָקָה וּמִשְׁפָּט",
+  "gloss": "Am I covering from Abraham what I am doing … For I have known him in order that he may command his sons … and they keep the way of YHWH, to do righteousness and justice",
+  "claim": "YHWH deliberates whether to hide from Abraham what he is about to do, since Abraham will become a great and mighty nation in whom all nations of the earth will be blessed; YHWH states that he has known Abraham so that Abraham will command his children and household after him to keep the way of YHWH by doing righteousness and justice.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "himself (soliloquy)",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "divine soliloquy",
+   "criterion": "וַיהוָה אָמָר with rhetorical question and motive כִּי + lemaan clause"
+  },
+  "setting": "road toward Sodom",
+  "purpose": {
+   "marker": "lemaan",
+   "heb": "לְמַעַן אֲשֶׁר יְצַוֶּה אֶת־בָּנָיו וְאֶת־בֵּיתוֹ אַחֲרָיו",
+   "gloss": "in order that he may command his sons and his house after him",
+   "class": "purpose",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.2",
+    "type": "repetition",
+    "note": "לְגוֹי גָּדוֹל"
+   },
+   {
+    "ref": "Gen.12.3",
+    "type": "repetition",
+    "note": "וְנִבְרְכוּ … כֹּל"
+   },
+   {
+    "ref": "Gen.22.18",
+    "type": "repetition",
+    "note": "כֹּל גּוֹיֵי הָאָרֶץ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "יְדַעְתִּיו ('I have known him') may connote choosing; the qatal-perfect וַיהוָה אָמָר marks an interior or off-line speech."
+  }
+ },
+ {
+  "id": "Gen.18.19a",
+  "ref": "Gen.18.19",
+  "end": "Gen.18.19",
+  "heb": "לְמַעַן הָבִיא יְהוָה עַל־אַבְרָהָם אֵת אֲשֶׁר־דִּבֶּר עָלָיו",
+  "gloss": "in order that YHWH may bring upon Abraham what he has spoken concerning him",
+  "claim": "YHWH states that the keeping of the way of YHWH by Abraham's household has the purpose that YHWH may bring upon Abraham what he has promised concerning him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "himself (soliloquy)",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "divine soliloquy",
+   "criterion": "second lemaan + infinitive clause"
+  },
+  "setting": "road toward Sodom",
+  "purpose": {
+   "marker": "lemaan",
+   "heb": "לְמַעַן הָבִיא יְהוָה עַל־אַבְרָהָם אֵת אֲשֶׁר־דִּבֶּר עָלָיו",
+   "gloss": "so that YHWH may bring on Abraham what he spoke concerning him",
+   "class": "purpose",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "YHWH refers to himself in the third person within his own speech."
+  }
+ },
+ {
+  "id": "Gen.18.20a",
+  "ref": "Gen.18.20",
+  "end": "Gen.18.21",
+  "heb": "זַעֲקַת סְדֹם וַעֲמֹרָה כִּי־רָבָּה וְחַטָּאתָם כִּי כָבְדָה מְאֹד אֵרֲדָה־נָּא וְאֶרְאֶה",
+  "gloss": "The outcry of Sodom and Gomorrah, how great it is, and their sin, how very heavy; let me go down, please, and see",
+  "claim": "YHWH says the outcry against Sodom and Gomorrah is great and their sin very grave, and that he will go down to see whether they have acted entirely according to the outcry that has come to him, and if not, he will know.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham (or soliloquy)",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "divine speech of inquiry",
+   "criterion": "first-person cohortatives אֵרֲדָה / אֶרְאֶה / אֵדָעָה with causal/asseverative כִּי"
+  },
+  "setting": "near Mamre",
+  "purpose": {
+   "marker": "other",
+   "heb": "זַעֲקַת סְדֹם … כִּי־רָבָּה … אֵרֲדָה־נָּא וְאֶרְאֶה",
+   "gloss": "the outcry … is great … let me go down and see",
+   "class": "causal",
+   "who": "YHWH (reason for going down)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.11.5",
+    "type": "formula",
+    "note": "וַיֵּרֶד יְהוָה לִרְאֹת / Gen.11.7 נֵרְדָה"
+   },
+   {
+    "ref": "Gen.19.13",
+    "type": "repetition",
+    "note": "צַעֲקָתָם אֶת־פְּנֵי יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "כָּלָה may be adverbial ('completely') or a noun ('destruction'); הַכְּצַעֲקָתָהּ has a 3fs suffix."
+  }
+ },
+ {
+  "id": "Gen.18.22a",
+  "ref": "Gen.18.22",
+  "end": "Gen.18.25",
+  "heb": "הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע … לְמַעַן חֲמִשִּׁים הַצַּדִּיקִם … הֲשֹׁפֵט כָּל־הָאָרֶץ לֹא יַעֲשֶׂה מִשְׁפָּט",
+  "gloss": "Will you indeed sweep away the righteous with the wicked … for the sake of the fifty righteous … Shall the Judge of all the earth not do justice",
+  "claim": "The narrator states that the men went toward Sodom while Abraham still stood before YHWH; Abraham asks whether YHWH will sweep away the righteous with the wicked, whether he will not spare the place for the sake of fifty righteous within it, says it is unthinkable for him to treat the righteous like the wicked, and asks whether the Judge of all the earth will not do justice.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "YHWH",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "intercessory dialogue",
+   "criterion": "rhetorical questions הַאַף / הֲ and oath-like חָלִלָה"
+  },
+  "setting": "before YHWH, overlooking Sodom",
+  "purpose": {
+   "marker": "lemaan",
+   "heb": "וְלֹא־תִשָּׂא לַמָּקוֹם לְמַעַן חֲמִשִּׁים הַצַּדִּיקִם",
+   "gloss": "and will you not bear with the place for the sake of the fifty righteous",
+   "class": "causal",
+   "who": "Abraham (proposed ground for YHWH's sparing)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.19.15",
+    "type": "repetition",
+    "note": "תִּסָּפֶה (root ספה)"
+   },
+   {
+    "ref": "Gen.20.4",
+    "type": "callback",
+    "note": "הֲגוֹי גַּם־צַדִּיק תַּהֲרֹג"
+   }
+  ],
+  "divergence": "Masoretic scribal tradition (tiqqune sopherim lists) reports that 18.22 earlier read 'YHWH was still standing before Abraham' (unverified).",
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.26a",
+  "ref": "Gen.18.26",
+  "end": "Gen.18.26",
+  "heb": "אִם־אֶמְצָא בִסְדֹם חֲמִשִּׁים צַדִּיקִם … וְנָשָׂאתִי לְכָל־הַמָּקוֹם בַּעֲבוּרָם",
+  "gloss": "If I find in Sodom fifty righteous … then I will bear with the whole place on account of them",
+  "claim": "YHWH declares that if he finds fifty righteous in Sodom he will spare the whole place for their sake.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "conditional divine declaration",
+   "criterion": "אִם + yiqtol protasis, weqatal apodosis"
+  },
+  "setting": "before YHWH",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "וְנָשָׂאתִי לְכָל־הַמָּקוֹם בַּעֲבוּרָם",
+   "gloss": "I will bear with the whole place for their sake",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.27a",
+  "ref": "Gen.18.27",
+  "end": "Gen.18.28",
+  "heb": "וְאָנֹכִי עָפָר וָאֵפֶר … לֹא אַשְׁחִית אִם־אֶמְצָא שָׁם אַרְבָּעִים וַחֲמִשָּׁה",
+  "gloss": "and I am dust and ashes … I will not destroy if I find there forty-five",
+  "claim": "Abraham, calling himself dust and ashes, asks whether YHWH will destroy the city if five of the fifty are lacking; YHWH says he will not destroy it if he finds forty-five.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "YHWH",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "intercessory dialogue",
+   "criterion": "alternating wayyomer exchange with conditional answers"
+  },
+  "setting": "before YHWH",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Job.30.19",
+    "type": "repetition",
+    "note": "כֶּעָפָר וָאֵפֶר"
+   },
+   {
+    "ref": "Job.42.6",
+    "type": "repetition",
+    "note": "עַל־עָפָר וָאֵפֶר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.29a",
+  "ref": "Gen.18.29",
+  "end": "Gen.18.30",
+  "heb": "לֹא אֶעֱשֶׂה בַּעֲבוּר הָאַרְבָּעִים",
+  "gloss": "I will not do it on account of the forty",
+  "claim": "Abraham proposes forty and YHWH says he will not act for the sake of the forty; Abraham proposes thirty and YHWH says he will not act if he finds thirty.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "intercessory dialogue",
+   "criterion": "alternating wayyomer exchange"
+  },
+  "setting": "before YHWH",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "בַּעֲבוּר הָאַרְבָּעִים",
+   "gloss": "for the sake of the forty",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.31a",
+  "ref": "Gen.18.31",
+  "end": "Gen.18.31",
+  "heb": "לֹא אַשְׁחִית בַּעֲבוּר הָעֶשְׂרִים",
+  "gloss": "I will not destroy on account of the twenty",
+  "claim": "Abraham proposes twenty and YHWH says he will not destroy for the sake of the twenty.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "intercessory dialogue",
+   "criterion": "alternating wayyomer exchange"
+  },
+  "setting": "before YHWH",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "בַּעֲבוּר הָעֶשְׂרִים",
+   "gloss": "for the sake of the twenty",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.18.32a",
+  "ref": "Gen.18.32",
+  "end": "Gen.18.33",
+  "heb": "אַךְ־הַפַּעַם אוּלַי יִמָּצְאוּן שָׁם עֲשָׂרָה וַיֹּאמֶר לֹא אַשְׁחִית בַּעֲבוּר הָעֲשָׂרָה",
+  "gloss": "only this time: perhaps ten will be found there. And he said, I will not destroy on account of the ten",
+  "claim": "Abraham asks a last time about ten and YHWH says he will not destroy for the sake of ten; YHWH departs when he finishes speaking and Abraham returns to his place.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes"
+  ],
+  "form": {
+   "label": "intercessory dialogue and closing narrative",
+   "criterion": "wayyomer exchange followed by wayyiqtol closure"
+  },
+  "setting": "before YHWH; then Abraham's place",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "בַּעֲבוּר הָעֲשָׂרָה",
+   "gloss": "for the sake of the ten",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.19.1a",
+  "ref": "Gen.19.1",
+  "end": "Gen.19.3",
+  "heb": "וַיָּבֹאוּ שְׁנֵי הַמַּלְאָכִים סְדֹמָה בָּעֶרֶב וְלוֹט יֹשֵׁב בְּשַׁעַר־סְדֹם",
+  "gloss": "And the two messengers came to Sodom in the evening, and Lot was sitting in the gate of Sodom",
+  "claim": "The narrator states that the two messengers came to Sodom in the evening; Lot, sitting in the gate, bowed and urged them to lodge in his house; they first said they would spend the night in the square, but at his strong urging came in, and he made them a feast and baked unleavened bread.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with hospitality dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "Sodom, city gate and Lot's house",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.2",
+    "type": "repetition",
+    "note": "וַיָּרָץ / וַיָּקָם לִקְרָאתָם … וַיִּשְׁתַּחוּ … אָרְצָה"
+   },
+   {
+    "ref": "Gen.18.4",
+    "type": "repetition",
+    "note": "וְרַחֲצוּ רַגְלֵיכֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.19.4a",
+  "ref": "Gen.19.4",
+  "end": "Gen.19.8",
+  "heb": "הוֹצִיאֵם אֵלֵינוּ וְנֵדְעָה אֹתָם … אַל־נָא אַחַי תָּרֵעוּ הִנֵּה־נָא לִי שְׁתֵּי בָנוֹת",
+  "gloss": "Bring them out to us that we may know them … Do not, please, my brothers, do evil; look, please, I have two daughters",
+  "claim": "The narrator states that all the men of Sodom, young and old, surrounded the house and demanded that Lot bring out the men so they might know them; Lot went out, shut the door, urged them not to do evil, and offered his two virgin daughters instead, asking them to do nothing to the men because they had come under the shelter of his roof.",
+  "speaker": {
+   "type": "human",
+   "name": "the men of Sodom; Lot"
+  },
+  "addressee": "Lot; the men of Sodom",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "Sodom, Lot's doorway",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Judg.19.22",
+    "type": "repetition",
+    "note": "הוֹצֵא אֶת־הָאִישׁ … וְנֵדָעֶנּוּ; Judg.19.23-24 אַל־אַחַי אַל־תָּרֵעוּ … הִנֵּה בִתִּי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Two speakers (the crowd and Lot) in one entry; the narrator does not explicitly evaluate Lot's offer."
+  }
+ },
+ {
+  "id": "Gen.19.9a",
+  "ref": "Gen.19.9",
+  "end": "Gen.19.11",
+  "heb": "הָאֶחָד בָּא־לָגוּר וַיִּשְׁפֹּט שָׁפוֹט … וְאֶת־הָאֲנָשִׁים אֲשֶׁר־פֶּתַח הַבַּיִת הִכּוּ בַּסַּנְוֵרִים",
+  "gloss": "The one came to sojourn and he keeps judging … and the men who were at the door of the house they struck with blinding",
+  "claim": "The men of Sodom say that this sojourner sets himself up as judge and threaten worse to Lot than to his guests, pressing to break the door; the visitors pull Lot inside, shut the door, and strike the men at the door with blindness, small and great, so that they wearied themselves trying to find the door.",
+  "speaker": {
+   "type": "human",
+   "name": "the men of Sodom"
+  },
+  "addressee": "Lot",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Sodom, Lot's doorway",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Kgs.6.18",
+    "type": "callback",
+    "note": "rare noun סַנְוֵרִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "סַנְוֵרִים is rare (only here and 2Kgs 6.18); its exact sense (blindness / dazzling) is uncertain."
+  }
+ },
+ {
+  "id": "Gen.19.12a",
+  "ref": "Gen.19.12",
+  "end": "Gen.19.14",
+  "heb": "כִּי־מַשְׁחִתִים אֲנַחְנוּ אֶת־הַמָּקוֹם הַזֶּה כִּי־גָדְלָה צַעֲקָתָם אֶת־פְּנֵי יְהוָה וַיְשַׁלְּחֵנוּ יְהוָה לְשַׁחֲתָהּ",
+  "gloss": "for we are destroying this place, for their outcry has become great before YHWH, and YHWH has sent us to destroy it",
+  "claim": "The men tell Lot to bring out any relatives from the city because they are about to destroy it, since its outcry has become great before YHWH who has sent them to destroy it; Lot urges his sons-in-law to leave because YHWH is destroying the city, but in their eyes he seemed to be joking.",
+  "speaker": {
+   "type": "other_being",
+   "name": "the messengers (the men)"
+  },
+  "addressee": "Lot",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (warning) with narrative",
+   "criterion": "imperatives with double causal כִּי; wayyiqtol"
+  },
+  "setting": "Sodom",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי־גָדְלָה צַעֲקָתָם אֶת־פְּנֵי יְהוָה וַיְשַׁלְּחֵנוּ יְהוָה לְשַׁחֲתָהּ",
+   "gloss": "for their outcry has become great before YHWH and YHWH has sent us to destroy it",
+   "class": "causal",
+   "who": "YHWH (as reported by the messengers)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.20",
+    "type": "back_reference",
+    "note": "זַעֲקַת / צַעֲקָתָהּ … סְדֹם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "לֹקְחֵי בְנֹתָיו may mean the sons-in-law had already married or were about to marry his daughters."
+  }
+ },
+ {
+  "id": "Gen.19.15a",
+  "ref": "Gen.19.15",
+  "end": "Gen.19.16",
+  "heb": "פֶּן־תִּסָּפֶה בַּעֲוֺן הָעִיר … בְּחֶמְלַת יְהוָה עָלָיו וַיֹּצִאֻהוּ",
+  "gloss": "lest you be swept away in the iniquity of the city … in the compassion of YHWH upon him, and they brought him out",
+  "claim": "At dawn the messengers urge Lot to take his wife and two daughters lest he be swept away in the city's punishment; when he lingers they seize him, his wife and daughters by the hand, YHWH's compassion being upon him, and set him outside the city.",
+  "speaker": {
+   "type": "other_being",
+   "name": "the messengers"
+  },
+  "addressee": "Lot",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain with negative purpose פֶּן and narrator's motive phrase"
+  },
+  "setting": "Sodom at dawn",
+  "purpose": {
+   "marker": "other",
+   "heb": "בְּחֶמְלַת יְהוָה עָלָיו",
+   "gloss": "by YHWH's compassion upon him",
+   "class": "causal",
+   "who": "YHWH (as stated by the narrator)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.23",
+    "type": "repetition",
+    "note": "root ספה: תִּסְפֶּה / תִּסָּפֶה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.19.17a",
+  "ref": "Gen.19.17",
+  "end": "Gen.19.22",
+  "heb": "הִנֵּה נָשָׂאתִי פָנֶיךָ גַּם לַדָּבָר הַזֶּה לְבִלְתִּי הָפְכִּי אֶת־הָעִיר … כִּי לֹא אוּכַל לַעֲשׂוֹת דָּבָר עַד־בֹּאֲךָ שָׁמָּה",
+  "gloss": "Look, I have lifted your face also in this matter, not to overturn the city … for I cannot do anything until you come there",
+  "claim": "One speaker tells Lot to flee for his life to the mountains without looking back; Lot pleads that he cannot reach the mountains and asks to flee to a nearby small city; the speaker grants the request, not overturning that city, and urges haste because he can do nothing until Lot arrives there; therefore the city was named Zoar.",
+  "speaker": {
+   "type": "other_being",
+   "name": "the messenger (one of the men)"
+  },
+  "addressee": "Lot",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "dialogue with naming etiology",
+   "criterion": "singular wayyomer speech; lebilti + infinitive; עַל־כֵּן etiology"
+  },
+  "setting": "outside Sodom; Zoar",
+  "purpose": {
+   "marker": "lebilti",
+   "heb": "לְבִלְתִּי הָפְכִּי אֶת־הָעִיר אֲשֶׁר דִּבַּרְתָּ",
+   "gloss": "so as not to overturn the city of which you spoke",
+   "class": "negative_purpose",
+   "who": "the speaker (messenger/YHWH)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.14.2",
+    "type": "back_reference",
+    "note": "בֶּלַע הִיא־צֹעַר"
+   },
+   {
+    "ref": "Gen.19.26",
+    "type": "callback",
+    "note": "אַל־תַּבִּיט אַחֲרֶיךָ / וַתַּבֵּט … מֵאַחֲרָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Zoar at the southeast Dead Sea (Ghor es-Safi; Madaba map)",
+  "flag": {
+   "reason": "The singular speaker in 19.17-22 is unidentified (one messenger or YHWH, cf. the first-person 'I cannot do anything'); לְבִלְתִּי may be read as negative purpose or as an epexegetical complement of נָשָׂאתִי פָנֶיךָ."
+  }
+ },
+ {
+  "id": "Gen.19.23a",
+  "ref": "Gen.19.23",
+  "end": "Gen.19.26",
+  "heb": "וַיהוָה הִמְטִיר עַל־סְדֹם וְעַל־עֲמֹרָה גָּפְרִית וָאֵשׁ מֵאֵת יְהוָה מִן־הַשָּׁמָיִם וַיַּהֲפֹךְ … וַתְּהִי נְצִיב מֶלַח",
+  "gloss": "And YHWH rained on Sodom and on Gomorrah sulphur and fire from YHWH from the heavens, and he overturned … and she became a pillar of salt",
+  "claim": "The narrator states that when the sun rose and Lot reached Zoar, YHWH rained sulphur and fire from YHWH out of the heavens on Sodom and Gomorrah, overturned those cities, the whole plain, all their inhabitants and the vegetation, and that Lot's wife looked back and became a pillar of salt.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "history_geography",
+   "reality"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain opened by a fronted subject clause"
+  },
+  "setting": "Sodom, Gomorrah and the plain",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.29.22",
+    "type": "repetition",
+    "note": "גָּפְרִית וָמֶלַח … כְּמַהְפֵּכַת סְדֹם וַעֲמֹרָה"
+   },
+   {
+    "ref": "Amos.4.11",
+    "type": "repetition",
+    "note": "כְּמַהְפֵּכַת אֱלֹהִים אֶת־סְדֹם וְאֶת־עֲמֹרָה"
+   },
+   {
+    "ref": "Gen.13.10",
+    "type": "back_reference",
+    "note": "שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Destruction layers in Early/Middle Bronze sites of the Dead Sea region (Bab edh-Dhra, Numeira, Tall el-Hammam); salt formations of Jebel Usdum",
+  "flag": {
+   "reason": "The double mention 'YHWH … from YHWH' is syntactically unusual."
+  }
+ },
+ {
+  "id": "Gen.19.27a",
+  "ref": "Gen.19.27",
+  "end": "Gen.19.29",
+  "heb": "וַיִּזְכֹּר אֱלֹהִים אֶת־אַבְרָהָם וַיְשַׁלַּח אֶת־לוֹט מִתּוֹךְ הַהֲפֵכָה",
+  "gloss": "and Elohim remembered Abraham and sent Lot out from the midst of the overthrow",
+  "claim": "The narrator states that Abraham rose early to the place where he had stood before YHWH and saw smoke rising from the land like the smoke of a kiln, and that when God destroyed the cities of the plain God remembered Abraham and sent Lot out from the overthrow.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with summary",
+   "criterion": "wayyiqtol narrative chain; summarizing וַיְהִי בְּ + infinitive"
+  },
+  "setting": "hill near Mamre overlooking the plain",
+  "purpose": {
+   "marker": "other",
+   "heb": "וַיִּזְכֹּר אֱלֹהִים אֶת־אַבְרָהָם",
+   "gloss": "and Elohim remembered Abraham",
+   "class": "causal",
+   "who": "Elohim (as stated by the narrator: reason Lot was rescued)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.22",
+    "type": "back_reference",
+    "note": "הַמָּקוֹם אֲשֶׁר־עָמַד שָׁם אֶת־פְּנֵי יְהוָה"
+   },
+   {
+    "ref": "Gen.8.1",
+    "type": "formula",
+    "note": "וַיִּזְכֹּר אֱלֹהִים אֶת־"
+   },
+   {
+    "ref": "Gen.18.16",
+    "type": "repetition",
+    "note": "וַיַּשְׁקֵף עַל־פְּנֵי סְדֹם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.19.30a",
+  "ref": "Gen.19.30",
+  "end": "Gen.19.35",
+  "heb": "אָבִינוּ זָקֵן וְאִישׁ אֵין בָּאָרֶץ לָבוֹא עָלֵינוּ כְּדֶרֶךְ כָּל־הָאָרֶץ … וּנְחַיֶּה מֵאָבִינוּ זָרַע",
+  "gloss": "Our father is old and there is no man in the land to come in to us according to the way of all the earth … and let us keep alive seed from our father",
+  "claim": "The narrator states that Lot, afraid to stay in Zoar, lived in a cave in the hills with his two daughters; the firstborn tells the younger that their father is old and there is no man in the land to come to them, and proposes making him drunk to preserve offspring from him; on two nights each lies with him and he did not know when she lay down or rose.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech of the daughters"
+  },
+  "setting": "cave in the hills above Zoar",
+  "purpose": null,
+  "priority": {
+   "heb": "הַבְּכִירָה … הַצְּעִירָה",
+   "note": "the text designates the firstborn and the younger daughter, and the firstborn initiates and acts first"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The daughters' claim 'there is no man in the land' is recorded as their speech; וּבְקוּמָהּ in 19.33 bears an extraordinary dot."
+  }
+ },
+ {
+  "id": "Gen.19.36a",
+  "ref": "Gen.19.36",
+  "end": "Gen.19.38",
+  "heb": "הוּא אֲבִי־מוֹאָב עַד־הַיּוֹם … הוּא אֲבִי בְנֵי־עַמּוֹן עַד־הַיּוֹם",
+  "gloss": "he is the father of Moab until this day … he is the father of the sons of Ammon until this day",
+  "claim": "The narrator states that both daughters conceived by their father; the firstborn bore Moab, father of Moab to this day, and the younger bore Ben-ammi, father of the Ammonites to this day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "ethnographic etiology",
+   "criterion": "birth and naming formula with עַד־הַיּוֹם"
+  },
+  "setting": "hills above Zoar",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.2.9",
+    "type": "callback",
+    "note": "לִבְנֵי־לוֹט (Moab) and Deut.2.19 בְנֵי עַמּוֹן … לִבְנֵי־לוֹט"
+   }
+  ],
+  "divergence": "LXX is reported to add an etymological explanation of the names ('saying, from my father') (unverified).",
+  "metaCandidate": "Moab and Ammon in Iron Age records (Mesha stele; Assyrian tribute lists; Amman citadel inscription)",
+  "flag": null
+ },
+ {
+  "id": "Gen.20.1a",
+  "ref": "Gen.20.1",
+  "end": "Gen.20.2",
+  "heb": "וַיֹּאמֶר אַבְרָהָם אֶל־שָׂרָה אִשְׁתּוֹ אֲחֹתִי הִוא וַיִּשְׁלַח אֲבִימֶלֶךְ מֶלֶךְ גְּרָר וַיִּקַּח אֶת־שָׂרָה",
+  "gloss": "And Abraham said of Sarah his wife, She is my sister; and Abimelech king of Gerar sent and took Sarah",
+  "claim": "The narrator states that Abraham journeyed to the Negev, lived between Kadesh and Shur, sojourned in Gerar, said of Sarah that she was his sister, and that Abimelech king of Gerar took her.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Gerar",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.19",
+    "type": "repetition",
+    "note": "אֲחֹתִי הִוא"
+   },
+   {
+    "ref": "Gen.26.7",
+    "type": "repetition",
+    "note": "אֲחֹתִי הִוא"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Gerar (Tel Haror / Tel Abu Hureira)",
+  "flag": null
+ },
+ {
+  "id": "Gen.20.3a",
+  "ref": "Gen.20.3",
+  "end": "Gen.20.3",
+  "heb": "הִנְּךָ מֵת עַל־הָאִשָּׁה אֲשֶׁר־לָקַחְתָּ וְהִוא בְּעֻלַת בָּעַל",
+  "gloss": "Look, you are dead on account of the woman whom you have taken, for she is a married woman",
+  "claim": "God tells Abimelech in a night dream that he is a dead man because of the woman he took, since she is married.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abimelech",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "law"
+  ],
+  "form": {
+   "label": "dream revelation",
+   "criterion": "וַיָּבֹא אֱלֹהִים … בַּחֲלוֹם with participle announcement and circumstantial clause"
+  },
+  "setting": "Gerar; dream at night",
+  "purpose": {
+   "marker": "other",
+   "heb": "עַל־הָאִשָּׁה … וְהִוא בְּעֻלַת בָּעַל",
+   "gloss": "on account of the woman … for she is a married woman",
+   "class": "causal",
+   "who": "Elohim"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Adultery with a married woman as capital offence (Laws of Hammurabi 129; Middle Assyrian Laws A 13-16; Ugaritic legal cases on the 'great sin')",
+  "flag": null
+ },
+ {
+  "id": "Gen.20.4a",
+  "ref": "Gen.20.4",
+  "end": "Gen.20.5",
+  "heb": "אֲדֹנָי הֲגוֹי גַּם־צַדִּיק תַּהֲרֹג … בְּתָם־לְבָבִי וּבְנִקְיֹן כַּפַּי עָשִׂיתִי זֹאת",
+  "gloss": "My Lord, will you kill a nation even if righteous … in the integrity of my heart and the cleanness of my palms I did this",
+  "claim": "The narrator states that Abimelech had not approached her; Abimelech asks the Lord whether he will kill even a righteous nation, notes that both Abraham and Sarah said they were siblings, and claims he acted in integrity of heart and innocence of hands.",
+  "speaker": {
+   "type": "human",
+   "name": "Abimelech"
+  },
+  "addressee": "Elohim",
+  "speakerEval": {
+   "ref": "Gen.20.6",
+   "note": "Elohim confirms Abimelech's claim: גַּם אָנֹכִי יָדַעְתִּי כִּי בְתָם־לְבָבְךָ עָשִׂיתָ זֹּאת"
+  },
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "dialogue (protest)",
+   "criterion": "rhetorical question הֲ with self-exculpation"
+  },
+  "setting": "Gerar; dream",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.23",
+    "type": "callback",
+    "note": "צַדִּיק with killing/sweeping away (הַאַף תִּסְפֶּה צַדִּיק)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.20.6a",
+  "ref": "Gen.20.6",
+  "end": "Gen.20.7",
+  "heb": "וָאֶחְשֹׂךְ גַּם־אָנֹכִי אוֹתְךָ מֵחֲטוֹ־לִי עַל־כֵּן לֹא־נְתַתִּיךָ לִנְגֹּעַ אֵלֶיהָ … כִּי־נָבִיא הוּא וְיִתְפַּלֵּל בַּעַדְךָ וֶחְיֵה",
+  "gloss": "and I also withheld you from sinning against me; therefore I did not give you to touch her … for he is a prophet, and he will pray for you, and live",
+  "claim": "God tells Abimelech that he knows he acted in integrity, that God himself kept him from sinning against God and therefore did not let him touch her; he commands him to return the man's wife because the man is a prophet who will pray for him so he may live, warning that otherwise he and all his will surely die.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abimelech",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "form": {
+   "label": "dream revelation with command and warning",
+   "criterion": "first-person qatal/wayyiqtol statements, עַל־כֵּן result, imperative with motive כִּי, conditional threat"
+  },
+  "setting": "Gerar; dream",
+  "purpose": {
+   "marker": "other",
+   "heb": "עַל־כֵּן לֹא־נְתַתִּיךָ לִנְגֹּעַ אֵלֶיהָ",
+   "gloss": "therefore I did not let you touch her",
+   "class": "result",
+   "who": "Elohim"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.20.17",
+    "type": "fulfillment",
+    "note": "וַיִּתְפַּלֵּל אַבְרָהָם … וַיִּרְפָּא אֱלֹהִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "God's designation of Abraham as נָבִיא is the first use of the word; it is an evaluation of Abraham by God."
+  }
+ },
+ {
+  "id": "Gen.20.8a",
+  "ref": "Gen.20.8",
+  "end": "Gen.20.10",
+  "heb": "מַעֲשִׂים אֲשֶׁר לֹא־יֵעָשׂוּ עָשִׂיתָ עִמָּדִי",
+  "gloss": "deeds that are not to be done you have done with me",
+  "claim": "The narrator states that Abimelech told his servants and they were very afraid; Abimelech reproaches Abraham for bringing great sin on him and his kingdom by deeds that ought not be done, and asks what he saw that he did this.",
+  "speaker": {
+   "type": "human",
+   "name": "Abimelech"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "direct speech (accusation)",
+   "criterion": "rhetorical questions מֶה / מָה with evaluative clause"
+  },
+  "setting": "Gerar, morning",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.18",
+    "type": "repetition",
+    "note": "מַה־זֹּאת עָשִׂיתָ לִּי"
+   },
+   {
+    "ref": "Gen.34.7",
+    "type": "formula",
+    "note": "וְכֵן לֹא יֵעָשֶׂה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "'Great sin' (ḥṭ'h gdlh) for adultery in Ugaritic legal texts and Egyptian marriage contracts",
+  "flag": null
+ },
+ {
+  "id": "Gen.20.11a",
+  "ref": "Gen.20.11",
+  "end": "Gen.20.13",
+  "heb": "רַק אֵין־יִרְאַת אֱלֹהִים בַּמָּקוֹם הַזֶּה … וְגַם־אָמְנָה אֲחֹתִי בַת־אָבִי הִוא אַךְ לֹא בַת־אִמִּי",
+  "gloss": "Surely there is no fear of God in this place … and also, truly, she is my sister, daughter of my father but not daughter of my mother",
+  "claim": "Abraham explains that he thought there was no fear of God in that place and he would be killed for his wife, that she is in fact his half-sister (same father, different mother) who became his wife, and that when God caused him to wander from his father's house he asked her to say everywhere that he was her brother.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "Abimelech",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "direct speech (self-justification)",
+   "criterion": "כִּי אָמַרְתִּי explanation; asseverative אָמְנָה; retrospective וַיְהִי כַּאֲשֶׁר"
+  },
+  "setting": "Gerar",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.13",
+    "type": "back_reference",
+    "note": "אִמְרִי … אֲחֹתִי / אָחִי הוּא"
+   },
+   {
+    "ref": "Lev.18.9",
+    "type": "repetition",
+    "note": "בַת־אָבִיךָ אוֹ בַת־אִמֶּךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Marriage with a paternal half-sister in the ancient Near East (Egyptian royal and Phoenician practice; Athenian law)",
+  "flag": {
+   "reason": "הִתְעוּ אֹתִי אֱלֹהִים has a plural verb with אֱלֹהִים ('God/gods caused me to wander'); Abraham's assumption about 'no fear of God' is contrasted by the narrator's note that Abimelech's men 'feared greatly' (20.8) without explicit evaluation."
+  }
+ },
+ {
+  "id": "Gen.20.14a",
+  "ref": "Gen.20.14",
+  "end": "Gen.20.16",
+  "heb": "הִנֵּה נָתַתִּי אֶלֶף כֶּסֶף לְאָחִיךְ הִנֵּה הוּא־לָךְ כְּסוּת עֵינַיִם … וְנֹכָחַת",
+  "gloss": "Look, I have given a thousand of silver to your brother; look, it is for you a covering of eyes … and you are vindicated",
+  "claim": "The narrator states that Abimelech gave Abraham flocks, cattle and slaves and returned Sarah, offered him to settle wherever he liked in his land, and told Sarah he had given her 'brother' a thousand pieces of silver as a covering of the eyes for her and all with her, so that she is vindicated.",
+  "speaker": {
+   "type": "human",
+   "name": "Abimelech"
+  },
+  "addressee": "Abraham; Sarah",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "Gerar",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Silver payments as compensation in legal settlements (Laws of Eshnunna; Middle Assyrian Laws)",
+  "flag": {
+   "reason": "כְּסוּת עֵינַיִם and the form וְנֹכָחַת are obscure (compensation / vindication)."
+  }
+ },
+ {
+  "id": "Gen.20.17a",
+  "ref": "Gen.20.17",
+  "end": "Gen.20.18",
+  "heb": "וַיִּתְפַּלֵּל אַבְרָהָם אֶל־הָאֱלֹהִים וַיִּרְפָּא אֱלֹהִים … כִּי־עָצֹר עָצַר יְהוָה בְּעַד כָּל־רֶחֶם לְבֵית אֲבִימֶלֶךְ עַל־דְּבַר שָׂרָה",
+  "gloss": "And Abraham prayed to God and God healed … for YHWH had firmly closed every womb of the house of Abimelech on account of Sarah",
+  "claim": "The narrator states that Abraham prayed and God healed Abimelech, his wife and slave-women so they bore children, because YHWH had closed every womb of Abimelech's household on account of Sarah.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "narrative with explanatory clause",
+   "criterion": "wayyiqtol narrative chain with causal כִּי + infinitive absolute"
+  },
+  "setting": "Gerar",
+  "purpose": {
+   "marker": "other",
+   "heb": "עַל־דְּבַר שָׂרָה אֵשֶׁת אַבְרָהָם",
+   "gloss": "on account of Sarah, Abraham's wife",
+   "class": "causal",
+   "who": "YHWH (as stated by the narrator)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.20.7",
+    "type": "fulfillment",
+    "note": "וְיִתְפַּלֵּל בַּעַדְךָ → וַיִּתְפַּלֵּל אַבְרָהָם"
+   },
+   {
+    "ref": "Gen.12.17",
+    "type": "formula",
+    "note": "עַל־דְּבַר שָׂרַי אֵשֶׁת אַבְרָם"
+   },
+   {
+    "ref": "Gen.16.2",
+    "type": "repetition",
+    "note": "עֲצָרַנִי יְהוָה (root עצר)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.21.1a",
+  "ref": "Gen.21.1",
+  "end": "Gen.21.5",
+  "heb": "וַיהוָה פָּקַד אֶת־שָׂרָה כַּאֲשֶׁר אָמָר … לַמּוֹעֵד אֲשֶׁר־דִּבֶּר אֹתוֹ אֱלֹהִים … כַּאֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים",
+  "gloss": "And YHWH visited Sarah as he had said … at the appointed time of which Elohim had spoken … as Elohim had commanded him",
+  "claim": "The narrator states that YHWH visited Sarah and did for her as he had said; she conceived and bore Abraham a son in his old age at the appointed time God had spoken; Abraham named him Isaac and circumcised him at eight days as God had commanded; Abraham was a hundred years old.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative of fulfillment",
+   "criterion": "wayyiqtol narrative chain with fulfillment formulas כַּאֲשֶׁר אָמָר / כַּאֲשֶׁר דִּבֵּר / כַּאֲשֶׁר צִוָּה"
+  },
+  "setting": "Gerar / Negev",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.14",
+    "type": "fulfillment",
+    "note": "לַמּוֹעֵד … וּלְשָׂרָה בֵן"
+   },
+   {
+    "ref": "Gen.17.21",
+    "type": "fulfillment",
+    "note": "אֲשֶׁר תֵּלֵד לְךָ שָׂרָה לַמּוֹעֵד"
+   },
+   {
+    "ref": "Gen.17.19",
+    "type": "fulfillment",
+    "note": "וְקָרָאתָ אֶת־שְׁמוֹ יִצְחָק"
+   },
+   {
+    "ref": "Gen.17.12",
+    "type": "fulfillment",
+    "note": "בֶּן־שְׁמֹנַת יָמִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.21.6a",
+  "ref": "Gen.21.6",
+  "end": "Gen.21.7",
+  "heb": "צְחֹק עָשָׂה לִי אֱלֹהִים כָּל־הַשֹּׁמֵעַ יִצְחַק־לִי … מִי מִלֵּל לְאַבְרָהָם הֵינִיקָה בָנִים שָׂרָה",
+  "gloss": "Laughter God has made for me; everyone who hears will laugh for/at me … Who would have said to Abraham, Sarah has nursed sons",
+  "claim": "Sarah says God has made laughter for her, that all who hear will laugh over her, and that no one would have told Abraham that Sarah would nurse children, yet she has borne him a son in his old age.",
+  "speaker": {
+   "type": "human",
+   "name": "Sarah"
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "poetic speech",
+   "criterion": "short parallel lines with wordplay on צחק and rhetorical question מִי"
+  },
+  "setting": "birth of Isaac",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.12",
+    "type": "callback",
+    "note": "root צחק (Sarah's laughter); Gen.17.17 וַיִּצְחָק"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "יִצְחַק־לִי may mean 'laugh with me' or 'laugh at me'; מִלֵּל is a rare (poetic) verb."
+  }
+ },
+ {
+  "id": "Gen.21.8a",
+  "ref": "Gen.21.8",
+  "end": "Gen.21.11",
+  "heb": "גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת־בְּנָהּ כִּי לֹא יִירַשׁ בֶּן־הָאָמָה הַזֹּאת עִם־בְּנִי עִם־יִצְחָק",
+  "gloss": "Drive out this slave-woman and her son, for the son of this slave-woman shall not inherit with my son, with Isaac",
+  "claim": "The narrator states that at Isaac's weaning feast Sarah saw the son of Hagar the Egyptian 'laughing/playing', and told Abraham to drive out the slave-woman and her son because he must not inherit with Isaac; the matter was very bad in Abraham's eyes because of his son.",
+  "speaker": {
+   "type": "human",
+   "name": "Sarah"
+  },
+  "addressee": "Abraham",
+  "speakerEval": {
+   "ref": "Gen.21.12",
+   "note": "Elohim tells Abraham to listen to all that Sarah says to him (כֹּל אֲשֶׁר תֹּאמַר אֵלֶיךָ שָׂרָה שְׁמַע בְּקֹלָהּ)"
+  },
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol narrative chain with imperative and motive כִּי"
+  },
+  "setting": "Abraham's household, weaning feast",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": "LXX is reported to add 'with Isaac her son' after מְצַחֵק (unverified).",
+  "metaCandidate": "Inheritance rights of a slave-wife's children (Laws of Hammurabi 170-171; Lipit-Ishtar 25-26)",
+  "flag": {
+   "reason": "The meaning of מְצַחֵק (laughing, playing, mocking) is not specified."
+  }
+ },
+ {
+  "id": "Gen.21.12a",
+  "ref": "Gen.21.12",
+  "end": "Gen.21.13",
+  "heb": "כֹּל אֲשֶׁר תֹּאמַר אֵלֶיךָ שָׂרָה שְׁמַע בְּקֹלָהּ כִּי בְיִצְחָק יִקָּרֵא לְךָ זָרַע וְגַם אֶת־בֶּן־הָאָמָה לְגוֹי אֲשִׂימֶנּוּ כִּי זַרְעֲךָ הוּא",
+  "gloss": "All that Sarah says to you, listen to her voice, for in Isaac seed shall be called for you; and also the son of the slave-woman I will make into a nation, for he is your seed",
+  "claim": "Elohim tells Abraham not to be distressed about the boy and his slave-woman and to listen to Sarah, because through Isaac his seed will be named; and that he will also make the slave-woman's son a nation because he is Abraham's seed.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "divine instruction and promise",
+   "criterion": "prohibition + imperative with two motive כִּי clauses and first-person yiqtol"
+  },
+  "setting": "Abraham's household",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי בְיִצְחָק יִקָּרֵא לְךָ זָרַע … כִּי זַרְעֲךָ הוּא",
+   "gloss": "for in Isaac seed shall be called for you … for he is your seed",
+   "class": "causal",
+   "who": "Elohim"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.21.18",
+    "type": "repetition",
+    "note": "לְגוֹי … אֲשִׂימֶנּוּ"
+   },
+   {
+    "ref": "Gen.16.2",
+    "type": "callback",
+    "note": "וַיִּשְׁמַע אַבְרָם לְקוֹל שָׂרָי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.21.14a",
+  "ref": "Gen.21.14",
+  "end": "Gen.21.16",
+  "heb": "וַתֵּלֶךְ וַתֵּתַע בְּמִדְבַּר בְּאֵר שָׁבַע … אַל־אֶרְאֶה בְּמוֹת הַיָּלֶד",
+  "gloss": "and she went and wandered in the wilderness of Beersheba … Let me not look on the death of the child",
+  "claim": "The narrator states that Abraham rose early, gave Hagar bread and a skin of water, put them (and the child) on her shoulder and sent her away; she wandered in the wilderness of Beersheba; when the water ran out she put the child under a bush and sat a bowshot away, saying she would not watch the child die, and wept aloud.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with interior speech"
+  },
+  "setting": "wilderness of Beersheba",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The syntax of שָׂם עַל־שִׁכְמָהּ וְאֶת־הַיֶּלֶד is ambiguous as to whether the child was placed on her shoulder."
+  }
+ },
+ {
+  "id": "Gen.21.17a",
+  "ref": "Gen.21.17",
+  "end": "Gen.21.21",
+  "heb": "אַל־תִּירְאִי כִּי־שָׁמַע אֱלֹהִים אֶל־קוֹל הַנַּעַר בַּאֲשֶׁר הוּא־שָׁם … כִּי־לְגוֹי גָּדוֹל אֲשִׂימֶנּוּ … וַיְהִי אֱלֹהִים אֶת־הַנַּעַר",
+  "gloss": "Do not fear, for God has heard the voice of the lad where he is … for I will make him into a great nation … and God was with the lad",
+  "claim": "The narrator states that God heard the lad's voice and the messenger of God called to Hagar from heaven: she is not to fear, for God has heard the lad where he is; she is to lift him up, for God will make him a great nation; God opened her eyes to a well, she gave the lad water, God was with the lad, he grew up in the wilderness of Paran as an archer, and his mother took him an Egyptian wife.",
+  "speaker": {
+   "type": "other_being",
+   "name": "messenger of Elohim"
+  },
+  "addressee": "Hagar",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with divine assurance",
+   "criterion": "call from heaven, אַל־תִּירְאִי + motive כִּי clauses, wayyiqtol"
+  },
+  "setting": "wilderness of Beersheba; Paran",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי־שָׁמַע אֱלֹהִים אֶל־קוֹל הַנַּעַר … כִּי־לְגוֹי גָּדוֹל אֲשִׂימֶנּוּ",
+   "gloss": "for God has heard the voice of the lad … for I will make him a great nation",
+   "class": "causal",
+   "who": "Elohim (through the messenger)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.16.11",
+    "type": "callback",
+    "note": "שָׁמַע יְהוָה / יִשְׁמָעֵאל"
+   },
+   {
+    "ref": "Gen.21.13",
+    "type": "repetition",
+    "note": "לְגוֹי … אֲשִׂימֶנּוּ"
+   },
+   {
+    "ref": "Gen.22.11",
+    "type": "formula",
+    "note": "מַלְאַךְ … מִן־הַשָּׁמַיִם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Wilderness of Paran (northern Sinai); Ishmaelite/Arab archers",
+  "flag": {
+   "reason": "The messenger speaks of God in the third person and then in first person (אֲשִׂימֶנּוּ)."
+  }
+ },
+ {
+  "id": "Gen.21.22a",
+  "ref": "Gen.21.22",
+  "end": "Gen.21.24",
+  "heb": "אֱלֹהִים עִמְּךָ בְּכֹל אֲשֶׁר־אַתָּה עֹשֶׂה וְעַתָּה הִשָּׁבְעָה לִּי בֵאלֹהִים הֵנָּה אִם־תִּשְׁקֹר לִי",
+  "gloss": "God is with you in all that you do; and now swear to me by God here that you will not deal falsely with me",
+  "claim": "Abimelech and Phicol his army commander tell Abraham that God is with him in all he does and ask him to swear by God not to deal falsely with Abimelech or his descendants but to show the same loyalty Abimelech showed him; Abraham agrees to swear.",
+  "speaker": {
+   "type": "human",
+   "name": "Abimelech"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "treaty negotiation",
+   "criterion": "direct speech with oath formula הִשָּׁבְעָה … אִם"
+  },
+  "setting": "Gerar / Beersheba",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Parity treaties and oaths between rulers (Hittite and Syrian treaties; Alalakh treaty texts)",
+  "flag": null
+ },
+ {
+  "id": "Gen.21.25a",
+  "ref": "Gen.21.25",
+  "end": "Gen.21.26",
+  "heb": "לֹא יָדַעְתִּי מִי עָשָׂה אֶת־הַדָּבָר הַזֶּה … וְגַם אָנֹכִי לֹא שָׁמַעְתִּי בִּלְתִּי הַיּוֹם",
+  "gloss": "I do not know who did this thing … and also I did not hear except today",
+  "claim": "Abraham reproves Abimelech about a well that Abimelech's servants had seized; Abimelech says he did not know who did it, Abraham had not told him, and he had heard of it only today.",
+  "speaker": {
+   "type": "human",
+   "name": "Abimelech"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "dispute dialogue",
+   "criterion": "wehiqtil narrative + direct speech with negated qatal clauses"
+  },
+  "setting": "Beersheba",
+  "purpose": {
+   "marker": "lebilti",
+   "heb": "בִּלְתִּי הַיּוֹם",
+   "gloss": "except today",
+   "class": "negative_purpose",
+   "who": "Abimelech"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The marker here is בִּלְתִּי (without lamed) used as an exceptive preposition 'except today', not a purpose clause; the schema forces one of four classes, and 'negative_purpose' is entered only as a placeholder for the lexical marker."
+  }
+ },
+ {
+  "id": "Gen.21.27a",
+  "ref": "Gen.21.27",
+  "end": "Gen.21.30",
+  "heb": "כִּי אֶת־שֶׁבַע כְּבָשֹׂת תִּקַּח מִיָּדִי בַּעֲבוּר תִּהְיֶה־לִּי לְעֵדָה כִּי חָפַרְתִּי אֶת־הַבְּאֵר הַזֹּאת",
+  "gloss": "the seven ewe-lambs you shall take from my hand, so that it may be for me a witness that I dug this well",
+  "claim": "The narrator states that Abraham gave Abimelech flocks and cattle and they made a covenant; Abraham set apart seven ewe-lambs, and explains that Abimelech is to accept them so that they serve as a witness that Abraham dug this well.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "Abimelech",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "treaty transaction",
+   "criterion": "wayyiqtol + speech with baavur + yiqtol clause"
+  },
+  "setting": "Beersheba",
+  "purpose": {
+   "marker": "baavur",
+   "heb": "בַּעֲבוּר תִּהְיֶה־לִּי לְעֵדָה",
+   "gloss": "so that it may be a witness for me",
+   "class": "purpose",
+   "who": "Abraham"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.31.44",
+    "type": "formula",
+    "note": "בְרִית … וְהָיָה לְעֵד / עֵדָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Use of animals as evidentiary tokens in ANE contracts; water-rights disputes",
+  "flag": null
+ },
+ {
+  "id": "Gen.21.31a",
+  "ref": "Gen.21.31",
+  "end": "Gen.21.32",
+  "heb": "עַל־כֵּן קָרָא לַמָּקוֹם הַהוּא בְּאֵר שָׁבַע כִּי שָׁם נִשְׁבְּעוּ שְׁנֵיהֶם … וַיָּשֻׁבוּ אֶל־אֶרֶץ פְּלִשְׁתִּים",
+  "gloss": "Therefore he called that place Beer-sheba, for there the two of them swore … and they returned to the land of the Philistines",
+  "claim": "The narrator states that the place was called Beersheba because there the two swore an oath; they made a covenant there and Abimelech and Phicol returned to the land of the Philistines.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "naming etiology",
+   "criterion": "עַל־כֵּן קָרָא … כִּי etiology + wayyiqtol"
+  },
+  "setting": "Beersheba",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.33",
+    "type": "repetition",
+    "note": "שִׁבְעָה … בְּאֵר שֶׁבַע … עַד הַיּוֹם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Beersheba (Tel Beer-sheba); Philistine presence in southern Canaan (Medinet Habu reliefs; Philistine material culture, 12th century BCE onward)",
+  "flag": null
+ },
+ {
+  "id": "Gen.21.33a",
+  "ref": "Gen.21.33",
+  "end": "Gen.21.34",
+  "heb": "וַיִּקְרָא־שָׁם בְּשֵׁם יְהוָה אֵל עוֹלָם וַיָּגָר אַבְרָהָם בְּאֶרֶץ פְּלִשְׁתִּים יָמִים רַבִּים",
+  "gloss": "and he called there on the name of YHWH, El Olam; and Abraham sojourned in the land of the Philistines many days",
+  "claim": "The narrator states that Abraham planted a tamarisk at Beersheba and called there on the name of YHWH, El Olam (the everlasting God), and sojourned many days in the land of the Philistines.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Beersheba",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.8",
+    "type": "formula",
+    "note": "וַיִּקְרָא בְּשֵׁם יְהוָה"
+   },
+   {
+    "ref": "Isa.40.28",
+    "type": "repetition",
+    "note": "אֱלֹהֵי עוֹלָם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Divine epithet 'l 'lm (Ugaritic texts; Proto-Sinaitic and Phoenician inscriptions)",
+  "flag": null
+ },
+ {
+  "id": "Gen.22.1a",
+  "ref": "Gen.22.1",
+  "end": "Gen.22.2",
+  "heb": "וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם … קַח־נָא אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ אֶת־יִצְחָק … וְהַעֲלֵהוּ שָׁם לְעֹלָה",
+  "gloss": "And God tested Abraham … Take, please, your son, your only one, whom you love, Isaac … and offer him up there as a burnt offering",
+  "claim": "The narrator states that God tested Abraham; God calls him and commands him to take his only son Isaac whom he loves, go to the land of Moriah, and offer him there as a burnt offering on a mountain God will name.",
+  "speaker": {
+   "type": "god",
+   "name": "Elohim"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative heading and divine command",
+   "criterion": "fronted subject + qatal (נִסָּה) as heading; imperatives"
+  },
+  "setting": "Beersheba; land of Moriah",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם",
+   "gloss": "and God tested Abraham",
+   "class": "purpose",
+   "who": "Elohim (narrator states the aim of the command)"
+  },
+  "priority": {
+   "heb": "אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ",
+   "note": "the text singles out Isaac as Abraham's only and beloved son"
+  },
+  "links": [
+   {
+    "ref": "Gen.12.1",
+    "type": "repetition",
+    "note": "לֶךְ־לְךָ"
+   },
+   {
+    "ref": "2Chr.3.1",
+    "type": "callback",
+    "note": "rare name הַר הַמּוֹרִיָּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Child sacrifice in the ancient Near East (2 Kgs 3.27 / Mesha; Phoenician-Punic tophet inscriptions)",
+  "flag": null
+ },
+ {
+  "id": "Gen.22.3a",
+  "ref": "Gen.22.3",
+  "end": "Gen.22.8",
+  "heb": "וְנִשְׁתַּחֲוֶה וְנָשׁוּבָה אֲלֵיכֶם … וְאַיֵּה הַשֶּׂה לְעֹלָה … אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי",
+  "gloss": "and we will bow down and return to you … where is the lamb for a burnt offering … God will see for himself the lamb for a burnt offering, my son",
+  "claim": "The narrator states that Abraham rose early, saddled his donkey, took two servants and Isaac, split wood and went; on the third day he saw the place, told the servants that he and the lad would worship and return; he put the wood on Isaac and carried fire and knife; Isaac asked where the lamb was, and Abraham answered that God would provide the lamb for the burnt offering.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "his servants; Isaac",
+  "speakerEval": {
+   "ref": "Gen.22.12",
+   "note": "The messenger of YHWH declares that Abraham fears God (כִּי־יְרֵא אֱלֹהִים אַתָּה); his statement in 22.8 is matched by the ram in 22.13-14"
+  },
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "journey to the land of Moriah",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.14",
+    "type": "repetition",
+    "note": "יִרְאֶה (יְהוָה יִרְאֶה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The cohortatives וְנָשׁוּבָה ('we will return') and יִרְאֶה־לּוֹ ('will see / provide for himself') are recorded as Abraham's words without inference about his intent."
+  }
+ },
+ {
+  "id": "Gen.22.9a",
+  "ref": "Gen.22.9",
+  "end": "Gen.22.10",
+  "heb": "וַיַּעֲקֹד אֶת־יִצְחָק בְּנוֹ וַיָּשֶׂם אֹתוֹ עַל־הַמִּזְבֵּחַ … וַיִּקַּח אֶת־הַמַּאֲכֶלֶת לִשְׁחֹט אֶת־בְּנוֹ",
+  "gloss": "and he bound Isaac his son and set him on the altar … and he took the knife to slaughter his son",
+  "claim": "The narrator states that at the place God named Abraham built the altar, arranged the wood, bound Isaac, laid him on the altar above the wood, and took the knife to slaughter his son.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "the place God had said (Moriah)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.22.11a",
+  "ref": "Gen.22.11",
+  "end": "Gen.22.12",
+  "heb": "אַל־תִּשְׁלַח יָדְךָ אֶל־הַנַּעַר … כִּי עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ מִמֶּנִּי",
+  "gloss": "Do not stretch your hand against the lad … for now I know that you fear God and have not withheld your son, your only one, from me",
+  "claim": "The messenger of YHWH calls from heaven and forbids Abraham to harm the lad, because now he knows that Abraham fears God, since he has not withheld his only son from him.",
+  "speaker": {
+   "type": "other_being",
+   "name": "messenger of YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "divine intervention speech",
+   "criterion": "call from heaven, double vocative, prohibitions with motive כִּי עַתָּה יָדַעְתִּי"
+  },
+  "setting": "Moriah",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה",
+   "gloss": "for now I know that you fear God",
+   "class": "causal",
+   "who": "the messenger / God"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.21.17",
+    "type": "formula",
+    "note": "מַלְאַךְ … מִן־הַשָּׁמַיִם"
+   },
+   {
+    "ref": "Gen.22.16",
+    "type": "repetition",
+    "note": "וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידֶךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The messenger speaks in the divine first person ('from me') while referring to God in the third person."
+  }
+ },
+ {
+  "id": "Gen.22.13a",
+  "ref": "Gen.22.13",
+  "end": "Gen.22.14",
+  "heb": "וַיַּעֲלֵהוּ לְעֹלָה תַּחַת בְּנוֹ וַיִּקְרָא אַבְרָהָם שֵׁם־הַמָּקוֹם הַהוּא יְהוָה יִרְאֶה אֲשֶׁר יֵאָמֵר הַיּוֹם בְּהַר יְהוָה יֵרָאֶה",
+  "gloss": "and he offered it as a burnt offering instead of his son; and Abraham called the name of that place YHWH-yireh, as it is said today, On the mountain of YHWH it shall be seen",
+  "claim": "The narrator states that Abraham saw a ram caught by its horns in a thicket and offered it instead of his son, named the place 'YHWH will see', and that it is said to this day 'On the mountain of YHWH he will be seen / it will be provided'.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with naming etiology",
+   "criterion": "wayyiqtol + naming formula + saying introduced by אֲשֶׁר יֵאָמֵר הַיּוֹם"
+  },
+  "setting": "Moriah",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.8",
+    "type": "repetition",
+    "note": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה"
+   },
+   {
+    "ref": "Isa.2.3",
+    "type": "repetition",
+    "note": "הַר־יְהוָה"
+   }
+  ],
+  "divergence": "SP, LXX and other witnesses are reported to read אֶחָד ('one ram') for MT אַחַר ('behind'); renderings of יֵרָאֶה vary between active and passive (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Ambiguity of niphal יֵרָאֶה and the referent of the saying; MT אַחַר vs reported אֶחָד."
+  }
+ },
+ {
+  "id": "Gen.22.15a",
+  "ref": "Gen.22.15",
+  "end": "Gen.22.18",
+  "heb": "בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה כִּי יַעַן אֲשֶׁר עָשִׂיתָ אֶת־הַדָּבָר הַזֶּה … וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי",
+  "gloss": "By myself I have sworn, utterance of YHWH: because you have done this thing … all the nations of the earth shall bless themselves in your seed, because you have listened to my voice",
+  "claim": "The messenger of YHWH calls a second time from heaven: YHWH swears by himself that because Abraham did this and did not withhold his only son, he will greatly bless him, multiply his seed like the stars and the sand on the seashore, his seed will possess the gate of its enemies, and all nations of the earth will bless themselves by his seed, because he obeyed YHWH's voice.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "divine oath and promise",
+   "criterion": "oath formula בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה with causal יַעַן אֲשֶׁר / עֵקֶב אֲשֶׁר and infinitive-absolute promises"
+  },
+  "setting": "Moriah",
+  "purpose": {
+   "marker": "other",
+   "heb": "יַעַן אֲשֶׁר עָשִׂיתָ אֶת־הַדָּבָר הַזֶּה … עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי",
+   "gloss": "because you have done this thing … because you listened to my voice",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.26.4",
+    "type": "repetition",
+    "note": "וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ; Gen.26.5 עֵקֶב אֲשֶׁר־שָׁמַע אַבְרָהָם בְּקֹלִי"
+   },
+   {
+    "ref": "Gen.24.60",
+    "type": "repetition",
+    "note": "וְיִירַשׁ זַרְעֵךְ אֵת שַׁעַר"
+   },
+   {
+    "ref": "Gen.15.5",
+    "type": "repetition",
+    "note": "כּוֹכְבֵי הַשָּׁמַיִם"
+   },
+   {
+    "ref": "Exod.32.13",
+    "type": "back_reference",
+    "note": "נִשְׁבַּעְתָּ לָהֶם בָּךְ … כְּכוֹכְבֵי הַשָּׁמָיִם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Speaker is the messenger of YHWH relaying YHWH's first-person oath (נְאֻם־יְהוָה); entered under YHWH as the speaker of the oath."
+  }
+ },
+ {
+  "id": "Gen.22.19a",
+  "ref": "Gen.22.19",
+  "end": "Gen.22.19",
+  "heb": "וַיֵּלְכוּ יַחְדָּו אֶל־בְּאֵר שָׁבַע וַיֵּשֶׁב אַבְרָהָם בִּבְאֵר שָׁבַע",
+  "gloss": "and they went together to Beersheba, and Abraham dwelt in Beersheba",
+  "claim": "The narrator states that Abraham returned to his servants and they went together to Beersheba, where Abraham lived.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "itinerary",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Beersheba",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.22.20a",
+  "ref": "Gen.22.20",
+  "end": "Gen.22.24",
+  "heb": "הִנֵּה יָלְדָה מִלְכָּה גַם־הִוא בָּנִים לְנָחוֹר אָחִיךָ … וּבְתוּאֵל יָלַד אֶת־רִבְקָה שְׁמֹנָה אֵלֶּה",
+  "gloss": "Look, Milcah too has borne sons to Nahor your brother … and Bethuel begot Rebekah; these eight",
+  "claim": "The narrator states that Abraham was told that Milcah had borne sons to his brother Nahor: Uz the firstborn, Buz, Kemuel father of Aram, Chesed, Hazo, Pildash, Jidlaph and Bethuel, who fathered Rebekah; eight by Milcah; and that Nahor's concubine Reumah bore Tebah, Gaham, Tahash and Maacah.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "genealogy",
+   "criterion": "יָלַד formula with list and total שְׁמֹנָה אֵלֶּה"
+  },
+  "setting": "report reaching Beersheba",
+  "purpose": null,
+  "priority": {
+   "heb": "עוּץ בְּכֹרוֹ",
+   "note": "the list names Uz as Nahor's firstborn"
+  },
+  "links": [
+   {
+    "ref": "Gen.11.29",
+    "type": "back_reference",
+    "note": "מִלְכָּה … נָחוֹר"
+   },
+   {
+    "ref": "Gen.24.15",
+    "type": "repetition",
+    "note": "בְתוּאֵל בֶּן־מִלְכָּה אֵשֶׁת נָחוֹר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Aramean and north-Arabian tribal names (Buz / Bāzu in Esarhaddon's inscriptions; Chesed / Kaldu; Maacah)",
+  "flag": null
+ },
+ {
+  "id": "Gen.23.1a",
+  "ref": "Gen.23.1",
+  "end": "Gen.23.2",
+  "heb": "וַיִּהְיוּ חַיֵּי שָׂרָה מֵאָה שָׁנָה וְעֶשְׂרִים שָׁנָה וְשֶׁבַע שָׁנִים … וַתָּמָת שָׂרָה בְּקִרְיַת אַרְבַּע הִוא חֶבְרוֹן",
+  "gloss": "And the life of Sarah was a hundred years and twenty years and seven years … and Sarah died in Kiriath-arba, that is Hebron",
+  "claim": "The narrator states that Sarah lived 127 years and died at Kiriath-arba, which is Hebron, in Canaan, and that Abraham came to mourn and weep for her.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "death notice",
+   "criterion": "years-of-life formula + death and mourning wayyiqtol"
+  },
+  "setting": "Kiriath-arba (Hebron)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.14.15",
+    "type": "repetition",
+    "note": "קִרְיַת אַרְבַּע … חֶבְרוֹן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.23.3a",
+  "ref": "Gen.23.3",
+  "end": "Gen.23.9",
+  "heb": "גֵּר־וְתוֹשָׁב אָנֹכִי עִמָּכֶם תְּנוּ לִי אֲחֻזַּת־קֶבֶר … נְשִׂיא אֱלֹהִים אַתָּה בְּתוֹכֵנוּ … אֶת־מְעָרַת הַמַּכְפֵּלָה … בְּכֶסֶף מָלֵא",
+  "gloss": "A sojourner and settler am I with you; give me a holding of a grave … A prince of God you are among us … the cave of Machpelah … for full silver",
+  "claim": "Abraham tells the Hittites that he is a resident alien among them and asks for a burial holding; they call him a mighty prince among them and offer their choicest tombs; Abraham bows and asks them to intercede with Ephron son of Zohar to sell him the cave of Machpelah at the end of his field for its full price as a burial holding.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham; the sons of Heth"
+  },
+  "addressee": "the sons of Heth; Abraham",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "legal negotiation",
+   "criterion": "alternating direct speech with formal address and request formulas"
+  },
+  "setting": "Hebron, among the sons of Heth",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Hittites ('sons of Heth') in Canaan; Hittite Laws 46-47 on land sale and feudal duties; Neo-Babylonian dialogue documents",
+  "flag": {
+   "reason": "נְשִׂיא אֱלֹהִים may be 'prince of God' or a superlative 'mighty prince'."
+  }
+ },
+ {
+  "id": "Gen.23.10a",
+  "ref": "Gen.23.10",
+  "end": "Gen.23.16",
+  "heb": "אֶרֶץ אַרְבַּע מֵאֹת שֶׁקֶל־כֶּסֶף בֵּינִי וּבֵינְךָ מַה־הִוא … וַיִּשְׁקֹל אַבְרָהָם לְעֶפְרֹן … עֹבֵר לַסֹּחֵר",
+  "gloss": "Land of four hundred shekels of silver, between me and you what is it … and Abraham weighed out to Ephron … current with the merchant",
+  "claim": "Ephron, in the hearing of the Hittites at the city gate, offers to give Abraham the field and cave; Abraham insists on paying; Ephron names the land's value as 400 shekels of silver; Abraham weighs out 400 shekels of silver at the merchant's standard.",
+  "speaker": {
+   "type": "human",
+   "name": "Ephron; Abraham"
+  },
+  "addressee": "Abraham; Ephron",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "legal negotiation and payment",
+   "criterion": "direct speech before witnesses (בְּאָזְנֵי בְנֵי־חֵת) and wayyiqtol of weighing"
+  },
+  "setting": "gate of Ephron's city",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Weighed silver currency before coinage; land prices in Old Babylonian and Neo-Babylonian sale contracts",
+  "flag": null
+ },
+ {
+  "id": "Gen.23.17a",
+  "ref": "Gen.23.17",
+  "end": "Gen.23.20",
+  "heb": "וַיָּקָם שְׂדֵה עֶפְרוֹן … הַשָּׂדֶה וְהַמְּעָרָה אֲשֶׁר־בּוֹ וְכָל־הָעֵץ אֲשֶׁר בַּשָּׂדֶה … לְאַבְרָהָם לְמִקְנָה לְעֵינֵי בְנֵי־חֵת",
+  "gloss": "And the field of Ephron … the field and the cave that is in it and every tree that is in the field … stood to Abraham as a purchase before the eyes of the sons of Heth",
+  "claim": "The narrator states that Ephron's field at Machpelah facing Mamre, with the cave and all trees within its borders, was confirmed to Abraham as a purchase in the presence of the Hittites at the city gate; Abraham then buried Sarah in the cave, facing Mamre, which is Hebron, and the field and cave passed to Abraham from the Hittites as a burial holding.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "legal conveyance",
+   "criterion": "deed-like enumeration (field, cave, trees, boundaries) with witnessing clause and verb וַיָּקָם"
+  },
+  "setting": "Machpelah facing Mamre (Hebron)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.25.9",
+    "type": "repetition",
+    "note": "מְעָרַת הַמַּכְפֵּלָה … שְׂדֵה עֶפְרֹן"
+   },
+   {
+    "ref": "Gen.49.30",
+    "type": "back_reference",
+    "note": "אֲשֶׁר קָנָה אַבְרָהָם אֶת־הַשָּׂדֶה מֵאֵת עֶפְרֹן"
+   },
+   {
+    "ref": "Gen.50.13",
+    "type": "back_reference",
+    "note": "מְעָרַת שְׂדֵה הַמַּכְפֵּלָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Cave of the Patriarchs (Haram el-Khalil, Herodian enclosure); Neo-Babylonian sale contracts listing trees and boundaries",
+  "flag": null
+ },
+ {
+  "id": "Gen.24.1a",
+  "ref": "Gen.24.1",
+  "end": "Gen.24.1",
+  "heb": "וְאַבְרָהָם זָקֵן בָּא בַּיָּמִים וַיהוָה בֵּרַךְ אֶת־אַבְרָהָם בַּכֹּל",
+  "gloss": "And Abraham was old, come into days, and YHWH had blessed Abraham in everything",
+  "claim": "The narrator states that Abraham was old and that YHWH had blessed him in all things.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative circumstantial heading",
+   "criterion": "verbless and qatal clauses with fronted subjects (off-line)"
+  },
+  "setting": "Abraham's household",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.18.11",
+    "type": "repetition",
+    "note": "זְקֵנִים בָּאִים בַּיָּמִים"
+   },
+   {
+    "ref": "Gen.24.35",
+    "type": "repetition",
+    "note": "וַיהוָה בֵּרַךְ אֶת־אֲדֹנִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.24.2a",
+  "ref": "Gen.24.2",
+  "end": "Gen.24.4",
+  "heb": "וְאַשְׁבִּיעֲךָ בַּיהוָה אֱלֹהֵי הַשָּׁמַיִם וֵאלֹהֵי הָאָרֶץ אֲשֶׁר לֹא־תִקַּח אִשָּׁה לִבְנִי מִבְּנוֹת הַכְּנַעֲנִי",
+  "gloss": "and I will make you swear by YHWH, God of the heavens and God of the earth, that you will not take a wife for my son from the daughters of the Canaanite",
+  "claim": "Abraham has his senior servant, who managed all he had, put his hand under his thigh and swear by YHWH, God of heaven and earth, not to take a wife for his son from the Canaanites among whom he lives, but to go to his land and kindred and take a wife for Isaac.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "his servant",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "oath imposition",
+   "criterion": "imperative + cohortative oath formula אַשְׁבִּיעֲךָ בַּיהוָה with אֲשֶׁר לֹא clause"
+  },
+  "setting": "Abraham's household in Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.47.29",
+    "type": "repetition",
+    "note": "שִׂים־נָא יָדְךָ תַּחַת יְרֵכִי"
+   },
+   {
+    "ref": "Gen.28.1",
+    "type": "repetition",
+    "note": "לֹא־תִקַּח אִשָּׁה מִבְּנוֹת כְּנָעַן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Oath gestures and kin-endogamous marriage arrangements in ANE texts",
+  "flag": null
+ },
+ {
+  "id": "Gen.24.5a",
+  "ref": "Gen.24.5",
+  "end": "Gen.24.9",
+  "heb": "הִשָּׁמֶר לְךָ פֶּן־תָּשִׁיב אֶת־בְּנִי שָׁמָּה יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲשֶׁר לְקָחַנִי מִבֵּית אָבִי … לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת הוּא יִשְׁלַח מַלְאָכוֹ לְפָנֶיךָ",
+  "gloss": "Guard yourself lest you take my son back there; YHWH God of the heavens who took me from my father's house … To your seed I will give this land, he will send his messenger before you",
+  "claim": "The servant asks whether he should take Isaac back if the woman refuses; Abraham forbids returning his son there, says that YHWH God of heaven, who took him from his father's house and swore to give this land to his seed, will send his messenger before the servant, that the servant will be released from the oath if the woman refuses, and the servant swears.",
+  "speaker": {
+   "type": "human",
+   "name": "Abraham"
+  },
+  "addressee": "his servant",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "form": {
+   "label": "dialogue with oath",
+   "criterion": "prohibition הִשָּׁמֶר … פֶּן, relative-clause confession about YHWH, conditional release"
+  },
+  "setting": "Abraham's household in Canaan",
+  "purpose": {
+   "marker": "other",
+   "heb": "פֶּן־תָּשִׁיב אֶת־בְּנִי שָׁמָּה",
+   "gloss": "lest you take my son back there",
+   "class": "negative_purpose",
+   "who": "Abraham"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.12.7",
+    "type": "quotation",
+    "note": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת"
+   },
+   {
+    "ref": "Gen.12.1",
+    "type": "callback",
+    "note": "מִבֵּית אָבִי … מוֹלַדְתִּי"
+   },
+   {
+    "ref": "Exod.23.20",
+    "type": "formula",
+    "note": "שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.24.10a",
+  "ref": "Gen.24.10",
+  "end": "Gen.24.14",
+  "heb": "הַקְרֵה־נָא לְפָנַי הַיּוֹם וַעֲשֵׂה־חֶסֶד עִם אֲדֹנִי אַבְרָהָם … אֹתָהּ הֹכַחְתָּ לְעַבְדְּךָ לְיִצְחָק וּבָהּ אֵדַע כִּי־עָשִׂיתָ חֶסֶד",
+  "gloss": "Make it happen, please, before me today and do kindness with my master Abraham … her you have appointed for your servant Isaac, and by her I will know that you have done kindness",
+  "claim": "The narrator states that the servant took ten of his master's camels and goods to Aram-naharaim, to the city of Nahor, and made the camels kneel by the well at evening; he prays to YHWH God of Abraham for success, proposing that the girl who gives him and his camels water be the one YHWH has appointed for Isaac, as a sign of YHWH's loyalty to Abraham.",
+  "speaker": {
+   "type": "human",
+   "name": "the servant of Abraham"
+  },
+  "addressee": "YHWH",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "prayer with sign request",
+   "criterion": "vocative יְהוָה אֱלֹהֵי אֲדֹנִי, imperatives with נָא, conditional sign וְהָיָה … וּבָהּ אֵדַע"
+  },
+  "setting": "well outside the city of Nahor, Aram-naharaim",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Aram-naharaim and the city of Nahor (Nakhur in Mari texts); domesticated camels in the second millennium",
+  "flag": null
+ },
+ {
+  "id": "Gen.24.15a",
+  "ref": "Gen.24.15",
+  "end": "Gen.24.21",
+  "heb": "וְהִנֵּה רִבְקָה יֹצֵאת … וְהַנַּעֲרָ טֹבַת מַרְאֶה מְאֹד בְּתוּלָה וְאִישׁ לֹא יְדָעָהּ … לָדַעַת הַהִצְלִיחַ יְהוָה דַּרְכּוֹ אִם־לֹא",
+  "gloss": "and look, Rebekah was coming out … and the girl was very good of appearance, a virgin, and no man had known her … to know whether YHWH had made his way succeed or not",
+  "claim": "The narrator states that before the servant finished speaking Rebekah, daughter of Bethuel son of Milcah, came out with her jar; she was very beautiful and a virgin; she gave him water and drew for all his camels, while he watched silently to learn whether YHWH had prospered his way.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with הִנֵּה and descriptive clauses"
+  },
+  "setting": "well outside the city of Nahor",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.23",
+    "type": "back_reference",
+    "note": "וּבְתוּאֵל יָלַד אֶת־רִבְקָה"
+   },
+   {
+    "ref": "Gen.24.14",
+    "type": "fulfillment",
+    "note": "שְׁתֵה וְגַם־גְּמַלֶּיךָ אַשְׁקֶה → גַּם לִגְמַלֶּיךָ אֶשְׁאָב"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.24.22a",
+  "ref": "Gen.24.22",
+  "end": "Gen.24.27",
+  "heb": "בָּרוּךְ יְהוָה אֱלֹהֵי אֲדֹנִי אַבְרָהָם אֲשֶׁר לֹא־עָזַב חַסְדּוֹ וַאֲמִתּוֹ מֵעִם אֲדֹנִי אָנֹכִי בַּדֶּרֶךְ נָחַנִי יְהוָה",
+  "gloss": "Blessed be YHWH, God of my master Abraham, who has not forsaken his kindness and his truth from my master; I, in the way, YHWH has led me",
+  "claim": "The narrator states that the servant gave Rebekah a gold nose-ring of a beka and two gold bracelets of ten shekels, asked her family and lodging; she named Bethuel son of Milcah and Nahor and offered straw, fodder and room; the servant bowed and blessed YHWH, God of Abraham, for not withdrawing his loyalty and faithfulness and for leading him to his master's kin.",
+  "speaker": {
+   "type": "human",
+   "name": "the servant of Abraham"
+  },
+  "addressee": "YHWH (in praise)",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with blessing formula",
+   "criterion": "wayyiqtol + בָּרוּךְ יְהוָה … אֲשֶׁר praise formula"
+  },
+  "setting": "well outside the city of Nahor",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.18.10",
+    "type": "formula",
+    "note": "בָּרוּךְ יְהוָה אֲשֶׁר"
+   },
+   {
+    "ref": "Gen.24.48",
+    "type": "repetition",
+    "note": "הִנְחַנִי בְּדֶרֶךְ אֱמֶת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Weights of gold jewellery (beka = half-shekel; inscribed beka weights)",
+  "flag": null
+ },
+ {
+  "id": "Gen.24.28a",
+  "ref": "Gen.24.28",
+  "end": "Gen.24.33",
+  "heb": "בּוֹא בְּרוּךְ יְהוָה לָמָּה תַעֲמֹד בַּחוּץ … לֹא אֹכַל עַד אִם־דִּבַּרְתִּי דְּבָרָי",
+  "gloss": "Come in, blessed of YHWH; why do you stand outside … I will not eat until I have spoken my words",
+  "claim": "The narrator states that Rebekah ran to tell her mother's house; her brother Laban, on seeing the ring and bracelets and hearing her report, ran to the man, invited him in as 'blessed of YHWH', prepared the house, tended the camels and gave water to wash; food was set before the servant, but he refused to eat until he had spoken his message.",
+  "speaker": {
+   "type": "human",
+   "name": "Laban; the servant of Abraham"
+  },
+  "addressee": "the servant; Laban",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "house of Bethuel / Laban",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The ketiv ויישם (qere וַיּוּשַׂם) is a textual variant within the Masoretic tradition; the narrator's ordering (Laban runs after seeing the jewellery) is recorded without inference."
+  }
+ },
+ {
+  "id": "Gen.24.34a",
+  "ref": "Gen.24.34",
+  "end": "Gen.24.41",
+  "heb": "וַיהוָה בֵּרַךְ אֶת־אֲדֹנִי מְאֹד … יְהוָה אֲשֶׁר־הִתְהַלַּכְתִּי לְפָנָיו יִשְׁלַח מַלְאָכוֹ אִתָּךְ וְהִצְלִיחַ דַּרְכֶּךָ",
+  "gloss": "And YHWH has blessed my master greatly … YHWH before whom I have walked will send his messenger with you and prosper your way",
+  "claim": "The servant tells the household that YHWH has greatly blessed his master with flocks, silver, gold, slaves, camels and donkeys, that Sarah bore a son in old age to whom Abraham gave all he has, and recounts the oath: not to take a Canaanite wife but to go to his father's house and clan, with Abraham's assurance that YHWH, before whom he walked, would send his messenger and prosper the way, and that he would be free of the curse if they refused.",
+  "speaker": {
+   "type": "human",
+   "name": "the servant of Abraham"
+  },
+  "addressee": "Laban and Bethuel's household",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "retelling (embedded narrative in speech)",
+   "criterion": "first-person speech recapitulating 24.1-9 with variations"
+  },
+  "setting": "house of Bethuel / Laban",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.24.3",
+    "type": "repetition",
+    "note": "לֹא־תִקַּח אִשָּׁה לִבְנִי מִבְּנוֹת הַכְּנַעֲנִי"
+   },
+   {
+    "ref": "Gen.24.7",
+    "type": "repetition",
+    "note": "יִשְׁלַח מַלְאָכוֹ"
+   },
+   {
+    "ref": "Gen.17.1",
+    "type": "callback",
+    "note": "הִתְהַלֵּךְ לְפָנַי / הִתְהַלַּכְתִּי לְפָנָיו"
+   },
+   {
+    "ref": "Gen.25.5",
+    "type": "repetition",
+    "note": "וַיִּתֵּן … אֶת־כָּל־אֲשֶׁר־לוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The retelling differs from 24.3-8 (בֵּית־אָבִי וּמִשְׁפַּחְתִּי for אַרְצִי וּמוֹלַדְתִּי; 'curse' אָלָה for 'oath'; adds וְהִצְלִיחַ דַּרְכֶּךָ); recorded without evaluation."
+  }
+ },
+ {
+  "id": "Gen.24.42a",
+  "ref": "Gen.24.42",
+  "end": "Gen.24.49",
+  "heb": "וָאֲבָרֵךְ אֶת־יְהוָה אֱלֹהֵי אֲדֹנִי אַבְרָהָם אֲשֶׁר הִנְחַנִי בְּדֶרֶךְ אֱמֶת … וְעַתָּה אִם־יֶשְׁכֶם עֹשִׂים חֶסֶד וֶאֱמֶת אֶת־אֲדֹנִי הַגִּידוּ לִי",
+  "gloss": "and I blessed YHWH, God of my master Abraham, who led me in the way of truth … and now, if you are doing kindness and truth with my master, tell me",
+  "claim": "The servant recounts his prayer at the well, the sign he asked for, Rebekah's arrival and response, his question about her family, his giving the ring and bracelets, and his blessing YHWH who led him in the true way to take his master's kinsman's daughter for his son; he asks them to say whether they will act with loyalty and faithfulness toward his master.",
+  "speaker": {
+   "type": "human",
+   "name": "the servant of Abraham"
+  },
+  "addressee": "Laban and Bethuel's household",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "retelling and request",
+   "criterion": "first-person wayyiqtol recapitulation of 24.12-27 + conditional request"
+  },
+  "setting": "house of Bethuel / Laban",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.24.12",
+    "type": "repetition",
+    "note": "יְהוָה אֱלֹהֵי אֲדֹנִי אַבְרָהָם … הִנֵּה אָנֹכִי נִצָּב עַל־עֵין הַמָּיִם"
+   },
+   {
+    "ref": "Gen.24.27",
+    "type": "repetition",
+    "note": "נָחַנִי / הִנְחַנִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "In the retelling he asks her lineage before giving the jewellery (24.47), whereas in 24.22-23 the gift precedes the question; recorded without evaluation."
+  }
+ },
+ {
+  "id": "Gen.24.50a",
+  "ref": "Gen.24.50",
+  "end": "Gen.24.51",
+  "heb": "מֵיְהוָה יָצָא הַדָּבָר לֹא נוּכַל דַּבֵּר אֵלֶיךָ רַע אוֹ־טוֹב … כַּאֲשֶׁר דִּבֶּר יְהוָה",
+  "gloss": "From YHWH the matter has gone out; we cannot speak to you bad or good … as YHWH has spoken",
+  "claim": "Laban and Bethuel answer that the matter comes from YHWH, that they cannot say anything bad or good, and that the servant may take Rebekah to be the wife of his master's son as YHWH has spoken.",
+  "speaker": {
+   "type": "human",
+   "name": "Laban and Bethuel"
+  },
+  "addressee": "the servant of Abraham",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "form": {
+   "label": "direct speech (consent)",
+   "criterion": "plural wayyaʿan … wayyomru + verbless/qatal clauses"
+  },
+  "setting": "house of Bethuel / Laban",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Bethuel appears only here among the household's speakers; later the brother and mother speak (24.55)."
+  }
+ },
+ {
+  "id": "Gen.24.52a",
+  "ref": "Gen.24.52",
+  "end": "Gen.24.58",
+  "heb": "וַיהוָה הִצְלִיחַ דַּרְכִּי שַׁלְּחוּנִי וְאֵלְכָה לַאדֹנִי … הֲתֵלְכִי עִם־הָאִישׁ הַזֶּה וַתֹּאמֶר אֵלֵךְ",
+  "gloss": "and YHWH has prospered my way; send me, and I will go to my master … Will you go with this man? And she said, I will go",
+  "claim": "The narrator states that the servant bowed to YHWH, gave Rebekah silver and gold vessels and garments and gifts to her brother and mother; after eating and lodging he asked to be sent away; her brother and mother asked that she stay some days or ten; he said YHWH had prospered his way; they asked Rebekah and she said she would go.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol narrative chain with direct speech"
+  },
+  "setting": "house of Bethuel / Laban",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "יָמִים אוֹ עָשׂוֹר ('days or ten') is of uncertain sense."
+  }
+ },
+ {
+  "id": "Gen.24.59a",
+  "ref": "Gen.24.59",
+  "end": "Gen.24.61",
+  "heb": "אֲחֹתֵנוּ אַתְּ הֲיִי לְאַלְפֵי רְבָבָה וְיִירַשׁ זַרְעֵךְ אֵת שַׁעַר שֹׂנְאָיו",
+  "gloss": "Our sister, you, become thousands of myriads, and may your seed possess the gate of those who hate it",
+  "claim": "The narrator states that they sent Rebekah away with her nurse, the servant and his men, blessing her that she become thousands of myriads and her seed possess the gate of its enemies; she and her maids rode the camels and followed the man.",
+  "speaker": {
+   "type": "human",
+   "name": "Rebekah's family"
+  },
+  "addressee": "Rebekah",
+  "speakerEval": null,
+  "subject": [
+   "humanity"
+  ],
+  "form": {
+   "label": "blessing",
+   "criterion": "wayyebarakhu + imperative/jussive blessing in parallel lines"
+  },
+  "setting": "house of Bethuel / Laban; departure",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.22.17",
+    "type": "repetition",
+    "note": "וְיִרַשׁ זַרְעֲךָ אֵת שַׁעַר אֹיְבָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Gen.24.62a",
+  "ref": "Gen.24.62",
+  "end": "Gen.24.67",
+  "heb": "וַיֵּצֵא יִצְחָק לָשׂוּחַ בַּשָּׂדֶה לִפְנוֹת עָרֶב … וַיְבִאֶהָ יִצְחָק הָאֹהֱלָה שָׂרָה אִמּוֹ … וַיֶּאֱהָבֶהָ וַיִּנָּחֵם יִצְחָק אַחֲרֵי אִמּוֹ",
+  "gloss": "And Isaac went out to suach in the field at the turning of evening … and Isaac brought her into the tent, Sarah his mother … and he loved her, and Isaac was comforted after his mother",
+  "claim": "The narrator states that Isaac, living in the Negev, had come from Beer-lahai-roi and went out into the field at evening; Rebekah saw him, got down from the camel, learned from the servant that he was his master, and covered herself with a veil; the servant told Isaac everything; Isaac brought her into his mother Sarah's tent, took her as wife, loved her, and was comforted after his mother's death.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain"
+  },
+  "setting": "Negev, near Beer-lahai-roi",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.16.14",
+    "type": "repetition",
+    "note": "בְּאֵר לַחַי רֹאִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "לָשׂוּחַ occurs only here (meditate / walk / lament); מִבּוֹא בְּאֵר is syntactically unusual; הָאֹהֱלָה שָׂרָה אִמּוֹ has an apposition of uncertain construction; the servant calls Isaac 'my master' (הוּא אֲדֹנִי)."
+  }
+ },
+ {
+  "id": "Gen.25.1a",
+  "ref": "Gen.25.1",
+  "end": "Gen.25.4",
+  "heb": "וַתֵּלֶד לוֹ אֶת־זִמְרָן וְאֶת־יָקְשָׁן וְאֶת־מְדָן וְאֶת־מִדְיָן … כָּל־אֵלֶּה בְּנֵי קְטוּרָה",
+  "gloss": "and she bore to him Zimran and Jokshan and Medan and Midian … all these are the sons of Keturah",
+  "claim": "The narrator states that Abraham took another wife, Keturah, who bore Zimran, Jokshan, Medan, Midian, Ishbak and Shuah; Jokshan fathered Sheba and Dedan; Dedan's sons were the Asshurim, Letushim and Leummim; Midian's sons were Ephah, Epher, Hanoch, Abida and Eldaah.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "genealogy",
+   "criterion": "יָלַד formula with name list and summary כָּל־אֵלֶּה"
+  },
+  "setting": "no location named",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.1.32",
+    "type": "repetition",
+    "note": "בְּנֵי קְטוּרָה … זִמְרָן וְיָקְשָׁן וּמְדָן וּמִדְיָן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "North-Arabian peoples: Midian (Qurayyah), Sheba and Dedan (al-'Ula inscriptions; Assyrian records), Ephah (Ḫayappa in Tiglath-pileser III annals)",
+  "flag": null
+ },
+ {
+  "id": "Gen.25.5a",
+  "ref": "Gen.25.5",
+  "end": "Gen.25.6",
+  "heb": "וַיִּתֵּן אַבְרָהָם אֶת־כָּל־אֲשֶׁר־לוֹ לְיִצְחָק וְלִבְנֵי הַפִּילַגְשִׁים … נָתַן אַבְרָהָם מַתָּנֹת וַיְשַׁלְּחֵם מֵעַל יִצְחָק",
+  "gloss": "And Abraham gave all that he had to Isaac, and to the sons of the concubines … Abraham gave gifts and sent them away from Isaac",
+  "claim": "The narrator states that Abraham gave all he had to Isaac, gave gifts to the sons of his concubines, and while still alive sent them away from Isaac eastward to the land of the east.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol narrative chain with contrastive fronted object"
+  },
+  "setting": "no location named; land of the east",
+  "purpose": null,
+  "priority": {
+   "heb": "אֶת־כָּל־אֲשֶׁר־לוֹ לְיִצְחָק … מַתָּנֹת",
+   "note": "the text distinguishes Isaac's receipt of all Abraham's property from the gifts given to the concubines' sons"
+  },
+  "links": [
+   {
+    "ref": "Gen.24.36",
+    "type": "repetition",
+    "note": "וַיִּתֶּן־לּוֹ אֶת־כָּל־אֲשֶׁר־לוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Inheritance of sons of secondary wives (Laws of Hammurabi 170-171; Nuzi inheritance texts)",
+  "flag": null
+ },
+ {
+  "id": "Gen.25.7a",
+  "ref": "Gen.25.7",
+  "end": "Gen.25.11",
+  "heb": "וַיִּגְוַע וַיָּמָת אַבְרָהָם בְּשֵׂיבָה טוֹבָה זָקֵן וְשָׂבֵעַ וַיֵּאָסֶף אֶל־עַמָּיו … וַיְבָרֶךְ אֱלֹהִים אֶת־יִצְחָק בְּנוֹ",
+  "gloss": "And Abraham expired and died in a good old age, old and satisfied, and was gathered to his peoples … and God blessed Isaac his son",
+  "claim": "The narrator states that Abraham lived 175 years, died in good old age and was gathered to his people; Isaac and Ishmael buried him in the cave of Machpelah in the field Abraham had bought from the Hittites, where he and Sarah were buried; after his death God blessed Isaac, who lived by Beer-lahai-roi.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "death and burial notice",
+   "criterion": "years-of-life formula + death formula וַיִּגְוַע וַיָּמָת … וַיֵּאָסֶף אֶל־עַמָּיו"
+  },
+  "setting": "Machpelah facing Mamre; Beer-lahai-roi",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.15.15",
+    "type": "repetition",
+    "note": "בְּשֵׂיבָה טוֹבָה"
+   },
+   {
+    "ref": "Gen.23.17",
+    "type": "back_reference",
+    "note": "הַשָּׂדֶה אֲשֶׁר־קָנָה אַבְרָהָם מֵאֵת בְּנֵי־חֵת"
+   },
+   {
+    "ref": "Gen.25.17",
+    "type": "formula",
+    "note": "וַיִּגְוַע וַיָּמָת וַיֵּאָסֶף אֶל־עַמָּיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Cave of the Patriarchs at Hebron (Haram el-Khalil)",
+  "flag": null
+ },
+ {
+  "id": "Gen.25.12a",
+  "ref": "Gen.25.12",
+  "end": "Gen.25.16",
+  "heb": "וְאֵלֶּה תֹּלְדֹת יִשְׁמָעֵאל … בְּכֹר יִשְׁמָעֵאל נְבָיֹת … שְׁנֵים־עָשָׂר נְשִׂיאִם לְאֻמֹּתָם",
+  "gloss": "And these are the generations of Ishmael … the firstborn of Ishmael Nebaioth … twelve princes according to their peoples",
+  "claim": "The narrator lists the line of Ishmael son of Abraham by Hagar the Egyptian: his twelve sons Nebaioth (firstborn), Kedar, Adbeel, Mibsam, Mishma, Dumah, Massa, Hadad, Tema, Jetur, Naphish and Kedemah, named by their settlements and encampments as twelve chieftains of their peoples.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "genealogy (toledot)",
+   "criterion": "toledot heading וְאֵלֶּה תֹּלְדֹת + name list + summary אֵלֶּה הֵם"
+  },
+  "setting": "no location named",
+  "purpose": null,
+  "priority": {
+   "heb": "בְּכֹר יִשְׁמָעֵאל נְבָיֹת",
+   "note": "the list names Nebaioth as Ishmael's firstborn"
+  },
+  "links": [
+   {
+    "ref": "Gen.17.20",
+    "type": "repetition",
+    "note": "שְׁנֵים־עָשָׂר נְשִׂיאִם"
+   },
+   {
+    "ref": "1Chr.1.29",
+    "type": "repetition",
+    "note": "list of Ishmael's sons beginning בְּכוֹר יִשְׁמָעֵאל נְבָיוֹת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Qedarites and Nabayati in Assyrian annals (Ashurbanipal); Tema (Tayma inscriptions); Dumah (Adummatu); Massa",
+  "flag": null
+ },
+ {
+  "id": "Gen.25.17a",
+  "ref": "Gen.25.17",
+  "end": "Gen.25.18",
+  "heb": "וְאֵלֶּה שְׁנֵי חַיֵּי יִשְׁמָעֵאל מְאַת שָׁנָה וּשְׁלֹשִׁים שָׁנָה וְשֶׁבַע שָׁנִים … עַל־פְּנֵי כָל־אֶחָיו נָפָל",
+  "gloss": "And these are the years of the life of Ishmael, a hundred years and thirty years and seven years … over against all his brothers he fell",
+  "claim": "The narrator states that Ishmael lived 137 years, died and was gathered to his people, and that his descendants dwelt from Havilah to Shur, which faces Egypt in the direction of Assyria, settling over against all their kinsmen.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "form": {
+   "label": "death notice and territorial note",
+   "criterion": "years-of-life formula + death formula + geographic boundary clause"
+  },
+  "setting": "Havilah to Shur, facing Egypt",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.16.12",
+    "type": "repetition",
+    "note": "עַל־פְּנֵי כָל־אֶחָיו"
+   },
+   {
+    "ref": "Gen.25.8",
+    "type": "formula",
+    "note": "וַיִּגְוַע וַיָּמָת … וַיֵּאָסֶף אֶל־עַמָּיו"
+   },
+   {
+    "ref": "1Sam.15.7",
+    "type": "repetition",
+    "note": "מֵחֲוִילָה בּוֹאֲךָ שׁוּר אֲשֶׁר עַל־פְּנֵי מִצְרָיִם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Havilah and Shur; north-Arabian/Sinai tribal territories in Assyrian sources",
+  "flag": {
+   "reason": "נָפָל ('fell') may mean 'settled' or 'fell (in hostility)'; the subject of וַיִּשְׁכְּנוּ is plural (descendants)."
+  }
+ }
+]

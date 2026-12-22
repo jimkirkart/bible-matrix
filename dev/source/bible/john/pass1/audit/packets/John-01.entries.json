@@ -1,0 +1,3973 @@
+[
+{
+"id": "John.1.1a",
+"ref": "John.1.1",
+"end": "John.1.2",
+"heb": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. … οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν.",
+"gloss": "In beginning was the word, and the word was toward God, and God was the word. … This one was in beginning toward God.",
+"claim": "The narrator states that the word (logos) existed in the beginning, was with (toward) God, and was God; and that this one was in the beginning with God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the account (unnamed)",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Opening of the account; no place or time given beyond \"in beginning\".",
+"links": [
+{
+"ref": "Gen.1.1",
+"type": "repetition",
+"note": "opening phrase Ἐν ἀρχῇ matches the Greek OT opening of Gen 1:1 (Ἐν ἀρχῇ ἐποίησεν ὁ θεός), Hebrew בְּרֵאשִׁית",
+"to": [
+"Gen.1.1a"
+]
+}
+],
+"ambiguity": "The anarthrous θεός in the predicate (θεὸς ἦν ὁ λόγος) is recorded as written; the text does not further define the relation.",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ἀρχή",
+"gloss": "beginning"
+},
+{
+"lemma": "θεός",
+"gloss": "God"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.1.1a -> Gen.1.1: Ἐν ἀρχῇ",
+"link_words_not_in_target: John.1.1a -> Gen.1.1: Ἐν ἀρχῇ ἐποίησεν ὁ θεός"
+]
+},
+{
+"id": "John.1.3a",
+"ref": "John.1.3",
+"end": "John.1.5",
+"heb": "πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν. ὃ γέγονεν … ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων … ἡ σκοτία αὐτὸ οὐ κατέλαβεν",
+"gloss": "All things through him came to be, and apart from him came to be not one thing. What has come to be … in him was life, and the life was the light of humans … the darkness did not grasp it",
+"claim": "The narrator states that all things came into being through the word and nothing apart from him; that in him was life, the life being the light of humans; and that the light shines in the darkness and the darkness did not grasp (or overcome) it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"reality",
+"humanity"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Continuation of the opening.",
+"divergence": "Punctuation: SBLGNT attaches ὃ γέγονεν (\"what has come to be\") to v.4 (\"what has come to be in him was life\"); other editions and many early writers end v.3 with it (\"nothing came to be that has come to be\"). Unverified.",
+"ambiguity": "κατέλαβεν may mean \"grasp/comprehend\" or \"overtake/overcome\"; the text does not specify.",
+"flag": {
+"reason": "Textual punctuation of ὃ γέγονεν (v.3/v.4) and the sense of κατέλαβεν are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "γίνομαι",
+"gloss": "come to be"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "καταλαμβάνω",
+"gloss": "grasp, overtake"
+}
+]
+},
+{
+"id": "John.1.6a",
+"ref": "John.1.6",
+"end": "John.1.8",
+"heb": "Ἐγένετο ἄνθρωπος ἀπεσταλμένος παρὰ θεοῦ, ὄνομα αὐτῷ Ἰωάννης … ἵνα μαρτυρήσῃ περὶ τοῦ φωτός, ἵνα πάντες πιστεύσωσιν δι’ αὐτοῦ. … οὐκ ἦν ἐκεῖνος τὸ φῶς",
+"gloss": "There came a man sent from God, his name John … in order that he might testify about the light, in order that all might believe through him. … That one was not the light",
+"claim": "The narrator states that a man named John was sent from God and came for testimony, to testify about the light so that all might believe through him; and that he was not the light but came to testify about it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "John",
+"ref": "John.John.1.6",
+"note": "sent from God; came to testify"
+},
+{
+"evaluator": "narrator",
+"of": "John",
+"ref": "John.John.1.8",
+"note": "he was not the light"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Introduction of John into the opening.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μαρτυρήσῃ περὶ τοῦ φωτός",
+"gloss": "in order that he might testify about the light",
+"class": "purpose",
+"who": "John (as sent from God)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα πάντες πιστεύσωσιν δι’ αὐτοῦ",
+"gloss": "in order that all might believe through him",
+"class": "purpose",
+"who": "John / the sender"
+},
+{
+"marker": "hina",
+"heb": "ἀλλ’ ἵνα μαρτυρήσῃ περὶ τοῦ φωτός",
+"gloss": "but [came] in order that he might testify about the light",
+"class": "purpose",
+"who": "John"
+}
+],
+"ambiguity": "δι’ αὐτοῦ (\"through him\") most naturally refers to John; the text does not mark it explicitly.",
+"keyTerms": [
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "John.1.9a",
+"ref": "John.1.9",
+"end": "John.1.11",
+"heb": "ἦν τὸ φῶς τὸ ἀληθινὸν ὃ φωτίζει πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον … ὁ κόσμος αὐτὸν οὐκ ἔγνω. … οἱ ἴδιοι αὐτὸν οὐ παρέλαβον",
+"gloss": "The true light, which enlightens every human, was coming into the world … the world did not know him … his own did not receive him",
+"claim": "The narrator states that the true light, which enlightens every human, was coming into the world; that he was in the world, the world came into being through him, yet the world did not know him; and that he came to his own and his own did not receive him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the world / his own",
+"ref": "John.John.1.10",
+"note": "did not know him; did not receive him"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Opening.",
+"ambiguity": "ἐρχόμενον may agree with \"the light\" (the light was coming into the world) or with \"every human\" (every human coming into the world); the text allows both.",
+"keyTerms": [
+{
+"lemma": "ἀληθινός",
+"gloss": "true"
+},
+{
+"lemma": "κόσμος",
+"gloss": "world"
+},
+{
+"lemma": "παραλαμβάνω",
+"gloss": "receive"
+}
+]
+},
+{
+"id": "John.1.12a",
+"ref": "John.1.12",
+"end": "John.1.13",
+"heb": "ὅσοι δὲ ἔλαβον αὐτόν, ἔδωκεν αὐτοῖς ἐξουσίαν τέκνα θεοῦ γενέσθαι … ἀλλ’ ἐκ θεοῦ ἐγεννήθησαν",
+"gloss": "But as many as received him, he gave them authority to become children of God … but from God were born",
+"claim": "The narrator states that to those who received him, those believing in his name, he gave authority to become children of God, who were born not of bloods nor of the will of flesh nor of the will of a man but of God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Opening.",
+"divergence": "A few (mainly Latin) witnesses read the singular (\"who was born\"), referring to the word; SBLGNT has the plural ἐγεννήθησαν. Unverified.",
+"flag": {
+"reason": "Known singular/plural variant in v.13 recorded unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "τέκνον",
+"gloss": "child"
+},
+{
+"lemma": "γεννάω",
+"gloss": "beget, be born"
+}
+]
+},
+{
+"id": "John.1.14a",
+"ref": "John.1.14",
+"end": "John.1.14",
+"heb": "Καὶ ὁ λόγος σὰρξ ἐγένετο καὶ ἐσκήνωσεν ἐν ἡμῖν, καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ, δόξαν ὡς μονογενοῦς παρὰ πατρός, πλήρης χάριτος καὶ ἀληθείας",
+"gloss": "And the word became flesh and tented among us, and we beheld his glory, glory as of an only-begotten from a father, full of grace and truth",
+"claim": "The narrator states that the word became flesh and dwelt (tented) among \"us\", and that \"we\" beheld his glory, glory as of an only one from a father, full of grace and truth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Opening; the narrator speaks as one of a \"we\" who saw.",
+"ambiguity": "The \"we\" who beheld are not identified.",
+"keyTerms": [
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "σκηνόω",
+"gloss": "tent, dwell"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "μονογενής",
+"gloss": "only, unique"
+}
+]
+},
+{
+"id": "John.1.15a",
+"ref": "John.1.15",
+"end": "John.1.15",
+"heb": "Ἰωάννης μαρτυρεῖ περὶ αὐτοῦ καὶ κέκραγεν λέγων· Οὗτος ἦν ⸂ὃν εἶπον⸃· Ὁ ὀπίσω μου ἐρχόμενος ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν",
+"gloss": "John testifies about him and has cried out saying: This was he of whom I said: The one coming after me has come to be before me, because he was first of me",
+"claim": "The narrator reports, in a parenthesis, John's testimony that the one coming after him has become ahead of him because he was before (first in relation to) him.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "hearers (unspecified)",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "the one coming after him",
+"ref": "John.John.1.15",
+"note": "ranks him ahead of himself"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "reported testimony",
+"criterion": "parenthetical direct speech of John inside the narrator's opening"
+},
+"setting": "Parenthesis within the opening.",
+"priority": {
+"kind": "ranking",
+"heb": "ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν",
+"note": "John ranks the one coming after him as ahead of and prior to himself"
+},
+"links": [
+{
+"ref": "John.1.30",
+"type": "repetition",
+"note": "near-verbatim: ὀπίσω μου … ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν",
+"to": [
+"John.1.29a"
+]
+}
+],
+"divergence": "Wording ⸂ὃν εἶπον⸃ has variant readings (e.g. ὁ εἰπών, \"the one who said\"); unverified.",
+"ambiguity": "ἔμπροσθεν and πρῶτος can be temporal or of rank; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "ἔμπροσθεν",
+"gloss": "before, ahead"
+},
+{
+"lemma": "πρῶτος",
+"gloss": "first"
+}
+]
+},
+{
+"id": "John.1.16a",
+"ref": "John.1.16",
+"end": "John.1.17",
+"heb": "ἐκ τοῦ πληρώματος αὐτοῦ ἡμεῖς πάντες ἐλάβομεν, καὶ χάριν ἀντὶ χάριτος· … ὁ νόμος διὰ Μωϋσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο",
+"gloss": "From his fullness we all received, even grace in place of grace … the law through Moses was given, the grace and the truth through Jesus Christ came to be",
+"claim": "The narrator states that \"we all\" received from his fullness grace upon (in place of) grace, because the law was given through Moses while grace and truth came through Jesus Christ.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_purposes",
+"law",
+"history_geography"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Opening; first naming of Jesus Christ.",
+"divergence": "v.16 opens with ὅτι in SBLGNT; many later manuscripts read καί. Unverified.",
+"ambiguity": "ἀντί may mean \"in place of\" or \"upon/in addition to\"; the text does not specify.",
+"keyTerms": [
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "John.1.18a",
+"ref": "John.1.18",
+"end": "John.1.18",
+"heb": "θεὸν οὐδεὶς ἑώρακεν πώποτε· ⸂μονογενὴς θεὸς⸃ ὁ ὢν εἰς τὸν κόλπον τοῦ πατρὸς ἐκεῖνος ἐξηγήσατο",
+"gloss": "God no one has ever seen; an only-begotten God, the one being in the bosom of the father, that one has made [him] known",
+"claim": "The narrator states that no one has ever seen God, and that the only one (only-begotten God), who is in the bosom of the Father, has made him known.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prologue",
+"criterion": "poetic prose of short linked clauses with staircase repetition (λόγος … λόγος; φῶς … φῶς), narrator voice"
+},
+"setting": "Close of the opening.",
+"divergence": "SBLGNT reads μονογενὴς θεός; other witnesses read ὁ μονογενὴς θεός or ὁ μονογενὴς υἱός. Unverified.",
+"flag": {
+"reason": "Major textual variant (θεός / υἱός) in v.18; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ὁράω",
+"gloss": "see"
+},
+{
+"lemma": "μονογενής",
+"gloss": "only"
+},
+{
+"lemma": "ἐξηγέομαι",
+"gloss": "make known, explain"
+}
+]
+},
+{
+"id": "John.1.19a",
+"ref": "John.1.19",
+"end": "John.1.21",
+"heb": "αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου … ἵνα ἐρωτήσωσιν αὐτόν· Σὺ τίς εἶ; … Ἐγὼ οὐκ εἰμὶ⸃ ὁ χριστός … σὺ Ἠλίας εἶ⸃; καὶ λέγει· Οὐκ εἰμί. Ὁ προφήτης εἶ σύ; καὶ ἀπεκρίθη· Οὔ.",
+"gloss": "This is the testimony of John … in order that they might ask him: You, who are you? … I am not the Christ … Are you Elijah? And he says: I am not. Are you the prophet? And he answered: No.",
+"claim": "The narrator states that the Jews sent priests and Levites from Jerusalem to ask John who he was, and that John confessed without denying that he was not the Christ, not Elijah, and not the prophet.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "priests and Levites sent from Jerusalem",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "John",
+"ref": "John.John.1.20",
+"note": "he confessed and did not deny"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dialogue within narrative",
+"criterion": "question-and-answer exchange framed by narrator"
+},
+"setting": "Beyond the Jordan (v.28); envoys from Jerusalem.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐρωτήσωσιν αὐτόν",
+"gloss": "in order that they might ask him",
+"class": "purpose",
+"who": "the Jews who sent them"
+}
+],
+"metaCandidate": "Priests and Levites of the Jerusalem temple in the first century (Josephus).",
+"ambiguity": "\"The prophet\" with the article is not identified further by the text.",
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed, Christ"
+}
+]
+},
+{
+"id": "John.1.22a",
+"ref": "John.1.22",
+"end": "John.1.23",
+"heb": "Τίς εἶ; ἵνα ἀπόκρισιν δῶμεν τοῖς πέμψασιν ἡμᾶς … Ἐγὼ φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Εὐθύνατε τὴν ὁδὸν κυρίου, καθὼς εἶπεν Ἠσαΐας ὁ προφήτης",
+"gloss": "Who are you? in order that we may give an answer to those who sent us … I [am] a voice of one crying in the wilderness: Make straight the way of the Lord, as Isaiah the prophet said",
+"claim": "John identifies himself to the envoys as \"a voice of one crying in the wilderness: make straight the way of the Lord\", stating that Isaiah the prophet said this.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "envoys from Jerusalem",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "dialogue with scriptural citation",
+"criterion": "question by envoys; answer with formula καθὼς εἶπεν Ἠσαΐας ὁ προφήτης"
+},
+"setting": "Beyond the Jordan.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀπόκρισιν δῶμεν τοῖς πέμψασιν ἡμᾶς",
+"gloss": "in order that we may give an answer to those who sent us",
+"class": "purpose",
+"who": "the envoys"
+}
+],
+"links": [
+{
+"ref": "Isa.40.3",
+"type": "quotation",
+"note": "φωνὴ βοῶντος ἐν τῇ ἐρήμῳ … τὴν ὁδὸν κυρίου; Hebrew קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה. The phrase division (voice in the wilderness) agrees with the Greek OT; the verb Εὐθύνατε matches neither the Hebrew פַּנּוּ nor the Greek OT Ἑτοιμάσατε exactly (closer to the parallel line יַשְּׁרוּ / εὐθείας ποιεῖτε). Unverified.",
+"to": [
+"Isa.40.3a"
+]
+}
+],
+"ambiguity": "The text leaves open whether καθὼς εἶπεν Ἠσαΐας is John's words or the narrator's comment.",
+"flag": {
+"reason": "Form of the Isaiah citation relative to Hebrew and Greek OT is unverified."
+},
+"keyTerms": [
+{
+"lemma": "φωνή",
+"gloss": "voice"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "wilderness"
+},
+{
+"lemma": "εὐθύνω",
+"gloss": "make straight"
+},
+{
+"lemma": "κύριος",
+"gloss": "Lord"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.1.22a -> Isa.40.3: Ἑτοιμάσατε",
+"link_words_in_neither: John.1.22a -> Isa.40.3: εὐθείας ποιεῖτε",
+"link_words_not_in_target: John.1.22a -> Isa.40.3: φωνὴ βοῶντος ἐν τῇ ἐρήμῳ",
+"link_words_not_in_target: John.1.22a -> Isa.40.3: τὴν ὁδὸν κυρίου",
+"link_words_not_in_target: John.1.22a -> Isa.40.3: Εὐθύνατε"
+]
+},
+{
+"id": "John.1.24a",
+"ref": "John.1.24",
+"end": "John.1.28",
+"heb": "Τί οὖν βαπτίζεις … Ἐγὼ βαπτίζω ἐν ὕδατι· ⸀μέσος ὑμῶν ⸀ἕστηκεν ὃν ὑμεῖς οὐκ οἴδατε … οὐκ εἰμὶ⸃ ἄξιος ἵνα λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος … ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου",
+"gloss": "Why then do you baptize … I baptize in water; in your midst stands one whom you do not know … I am not worthy that I should loosen the strap of his sandal … in Bethany it happened, beyond the Jordan",
+"claim": "The narrator states that the envoys were from the Pharisees and asked why John baptized if he was not the Christ, Elijah or the prophet; John answers that he baptizes in water, that one whom they do not know stands among them, coming after him, whose sandal strap he is not worthy to untie; these things happened in Bethany beyond the Jordan.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "envoys from the Pharisees",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "himself",
+"ref": "John.John.1.27",
+"note": "not worthy to untie his sandal strap"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dialogue within narrative",
+"criterion": "question and answer with place notice (v.28)"
+},
+"setting": "Bethany beyond the Jordan, where John was baptizing.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἄξιος ἵνα λύσω",
+"gloss": "worthy that I should loosen",
+"class": "epexegetical",
+"who": "John"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "οὐκ εἰμὶ⸃ ἄξιος ἵνα λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος",
+"note": "John ranks himself below the coming one, as unworthy even to untie his sandal"
+},
+"links": [
+{
+"ref": "Mark.1.7",
+"type": "repetition",
+"note": "near-verbatim: οὐκ εἰμὶ … λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ",
+"to": [
+"Mark.1.7a"
+]
+}
+],
+"divergence": "Place name: Βηθανίᾳ in SBLGNT; some witnesses read Βηθαβαρᾷ (Bethabara) or Βηθαραβᾷ. Unverified.",
+"metaCandidate": "Location of Bethany beyond the Jordan (Madaba Map; Wadi el-Kharrar site).",
+"flag": {
+"reason": "Place-name variant (Bethany/Bethabara) unverified."
+},
+"keyTerms": [
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+},
+{
+"lemma": "ἱμάς",
+"gloss": "strap"
+}
+]
+},
+{
+"id": "John.1.29a",
+"ref": "John.1.29",
+"end": "John.1.31",
+"heb": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου. … οὗτός ἐστιν ⸀ὑπὲρ οὗ ἐγὼ εἶπον· Ὀπίσω μου ἔρχεται ἀνὴρ ὃς ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν … ἀλλ’ ἵνα φανερωθῇ τῷ Ἰσραὴλ διὰ τοῦτο ἦλθον ἐγὼ ⸀ἐν ὕδατι βαπτίζων",
+"gloss": "Behold the lamb of God, the one taking away the sin of the world. … This is he on behalf of whom I said: After me comes a man who has come to be before me, because he was first of me … but in order that he might be revealed to Israel, for this reason I came baptizing in water",
+"claim": "John, seeing Jesus coming the next day, declares him to be the lamb of God who takes away the sin of the world, identifies him as the man he had said would come after him yet rank before him, and states that he himself did not know him but came baptizing in water so that he might be revealed to Israel.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "those present (unspecified)",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "Jesus",
+"ref": "John.John.1.29",
+"note": "the lamb of God who takes away the sin of the world"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "reported speech in narrative",
+"criterion": "day notice Τῇ ἐπαύριον; direct speech of John"
+},
+"setting": "Next day, beyond the Jordan.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα φανερωθῇ τῷ Ἰσραὴλ",
+"gloss": "in order that he might be revealed to Israel",
+"class": "purpose",
+"who": "John (in his baptizing)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν",
+"note": "John ranks the man coming after him ahead of and prior to himself"
+},
+"links": [
+{
+"ref": "John.1.15",
+"type": "repetition",
+"note": "near-verbatim: ὀπίσω μου … ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν",
+"to": [
+"John.1.15a"
+]
+},
+{
+"ref": "John.1.36",
+"type": "repetition",
+"note": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ",
+"to": [
+"John.1.35a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀμνός",
+"gloss": "lamb"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "φανερόω",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "John.1.32a",
+"ref": "John.1.32",
+"end": "John.1.34",
+"heb": "Τεθέαμαι τὸ πνεῦμα καταβαῖνον ⸀ὡς περιστερὰν ἐξ οὐρανοῦ … ὁ πέμψας με βαπτίζειν ἐν ὕδατι ἐκεῖνός μοι εἶπεν· Ἐφ’ ὃν ἂν ἴδῃς τὸ πνεῦμα καταβαῖνον … οὗτός ἐστιν ὁ βαπτίζων ἐν πνεύματι ἁγίῳ … οὗτός ἐστιν ὁ ⸀ἐκλεκτὸς τοῦ θεοῦ",
+"gloss": "I have beheld the spirit coming down as a dove out of heaven … the one who sent me to baptize in water, that one said to me: On whomever you see the spirit coming down … this is the one baptizing in holy spirit … this is the chosen one of God",
+"claim": "John testifies that he saw the spirit descend as a dove from heaven and remain on him; that the one who sent him to baptize had told him that the one on whom the spirit descends and remains is the one who baptizes in holy spirit; and that he has seen and testified that this is the chosen one (or Son) of God.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "those present",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "Jesus",
+"ref": "John.John.1.34",
+"note": "the chosen one (or Son) of God"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "testimony",
+"criterion": "μαρτυρέω formula with first-person perfects τεθέαμαι, ἑώρακα, μεμαρτύρηκα"
+},
+"setting": "Beyond the Jordan; the sender's instruction is reported as an earlier word to John.",
+"links": [
+{
+"ref": "Mark.1.10",
+"type": "repetition",
+"note": "τὸ πνεῦμα ὡς περιστερὰν καταβαῖνον",
+"to": [
+"Mark.1.9a"
+]
+}
+],
+"divergence": "v.34: SBLGNT ὁ ἐκλεκτὸς τοῦ θεοῦ; most manuscripts read ὁ υἱὸς τοῦ θεοῦ. Unverified.",
+"ambiguity": "\"The one who sent me\" is not named in the passage.",
+"flag": {
+"reason": "Major variant ἐκλεκτός / υἱός in v.34 unverified."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "περιστερά",
+"gloss": "dove"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "ἐκλεκτός",
+"gloss": "chosen"
+}
+]
+},
+{
+"id": "John.1.35a",
+"ref": "John.1.35",
+"end": "John.1.39",
+"heb": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ. … Τί ζητεῖτε; … Ῥαββί (ὃ λέγεται ⸀μεθερμηνευόμενον Διδάσκαλε), ποῦ μένεις; … Ἔρχεσθε καὶ ⸂ὄψεσθε … ὥρα ἦν ὡς δεκάτη",
+"gloss": "Behold the lamb of God. … What are you seeking? … Rabbi (which translated means Teacher), where are you staying? … Come and you will see … it was about the tenth hour",
+"claim": "The narrator states that the next day John again called Jesus the lamb of God before two of his disciples, who followed Jesus; Jesus asked what they sought, they asked where he stayed, he said \"come and see\", and they stayed with him that day, about the tenth hour.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "Τῇ ἐπαύριον day notice; aorist chain with direct speech"
+},
+"setting": "Next day, beyond the Jordan; tenth hour.",
+"links": [
+{
+"ref": "John.1.29",
+"type": "repetition",
+"note": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ",
+"to": [
+"John.1.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀκολουθέω",
+"gloss": "follow"
+},
+{
+"lemma": "μένω",
+"gloss": "remain, stay"
+},
+{
+"lemma": "ῥαββί",
+"gloss": "rabbi"
+}
+]
+},
+{
+"id": "John.1.40a",
+"ref": "John.1.40",
+"end": "John.1.42",
+"heb": "Εὑρήκαμεν τὸν Μεσσίαν (ὅ ἐστιν μεθερμηνευόμενον χριστός) … Σὺ εἶ Σίμων ὁ υἱὸς ⸀Ἰωάννου, σὺ κληθήσῃ Κηφᾶς (ὃ ἑρμηνεύεται Πέτρος)",
+"gloss": "We have found the Messiah (which is translated Christ) … You are Simon the son of John; you will be called Cephas (which is translated Peter)",
+"claim": "The narrator states that Andrew, one of the two, found his brother Simon and told him they had found the Messiah; he brought him to Jesus, who named him Cephas (Peter).",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "Andrew",
+"of": "Jesus",
+"ref": "John.John.1.41",
+"note": "the Messiah"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "historic presents with direct speech and narrator translation glosses"
+},
+"setting": "Beyond the Jordan.",
+"divergence": "v.42 Ἰωάννου in SBLGNT; many manuscripts read Ἰωνᾶ. v.41 πρῶτον; some witnesses read πρῶτος or πρωΐ. Unverified.",
+"keyTerms": [
+{
+"lemma": "Μεσσίας",
+"gloss": "Messiah"
+},
+{
+"lemma": "Κηφᾶς",
+"gloss": "Cephas"
+},
+{
+"lemma": "καλέω",
+"gloss": "call, name"
+}
+]
+},
+{
+"id": "John.1.43a",
+"ref": "John.1.43",
+"end": "John.1.46",
+"heb": "Ἀκολούθει μοι. … Ὃν ἔγραψεν Μωϋσῆς ἐν τῷ νόμῳ καὶ οἱ προφῆται εὑρήκαμεν, ⸀Ἰησοῦν υἱὸν τοῦ Ἰωσὴφ τὸν ἀπὸ Ναζαρέτ. … Ἐκ Ναζαρὲτ δύναταί τι ἀγαθὸν εἶναι; … Ἔρχου καὶ ἴδε.",
+"gloss": "Follow me. … The one of whom Moses wrote in the law, and the prophets, we have found: Jesus son of Joseph, the one from Nazareth. … Out of Nazareth can anything good be? … Come and see.",
+"claim": "The narrator states that Jesus, intending to go to Galilee, called Philip of Bethsaida to follow him; Philip told Nathanael that they had found the one of whom Moses wrote in the law and the prophets, Jesus son of Joseph from Nazareth; Nathanael questioned whether anything good could come from Nazareth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "Nathanael",
+"of": "Nazareth",
+"ref": "John.John.1.46",
+"note": "questions whether anything good can be from Nazareth"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "day notice; historic presents; direct speech"
+},
+"setting": "Next day; departure toward Galilee; Bethsaida named as the town of Andrew, Peter and Philip.",
+"metaCandidate": "Bethsaida (et-Tell / el-Araj excavations); Nazareth as a first-century village.",
+"ambiguity": "Philip names no specific passage of Moses or the prophets.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "John.1.47a",
+"ref": "John.1.47",
+"end": "John.1.49",
+"heb": "Ἴδε ἀληθῶς Ἰσραηλίτης ἐν ᾧ δόλος οὐκ ἔστιν. … Πρὸ τοῦ σε Φίλιππον φωνῆσαι ὄντα ὑπὸ τὴν συκῆν εἶδόν σε. … σὺ εἶ ὁ υἱὸς τοῦ θεοῦ, σὺ ⸂βασιλεὺς εἶ⸃ τοῦ Ἰσραήλ",
+"gloss": "Behold truly an Israelite in whom there is no deceit. … Before Philip called you, being under the fig tree, I saw you. … You are the son of God, you are king of Israel",
+"claim": "Jesus says of Nathanael that he is truly an Israelite without deceit and that he saw him under the fig tree before Philip called him; Nathanael declares Jesus to be the son of God and king of Israel.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nathanael",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Nathanael",
+"ref": "John.John.1.47",
+"note": "truly an Israelite in whom is no deceit"
+},
+{
+"evaluator": "Nathanael",
+"of": "Jesus",
+"ref": "John.John.1.49",
+"note": "the son of God, king of Israel"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "dialogue within narrative",
+"criterion": "exchange of direct speech"
+},
+"setting": "Near Bethsaida / Galilee route.",
+"keyTerms": [
+{
+"lemma": "Ἰσραηλίτης",
+"gloss": "Israelite"
+},
+{
+"lemma": "δόλος",
+"gloss": "deceit"
+},
+{
+"lemma": "βασιλεύς",
+"gloss": "king"
+}
+]
+},
+{
+"id": "John.1.50a",
+"ref": "John.1.50",
+"end": "John.1.51",
+"heb": "μείζω τούτων ⸀ὄψῃ … Ἀμὴν ἀμὴν λέγω ⸀ὑμῖν, ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα καὶ τοὺς ἀγγέλους τοῦ θεοῦ ἀναβαίνοντας καὶ καταβαίνοντας ἐπὶ τὸν υἱὸν τοῦ ἀνθρώπου",
+"gloss": "Greater things than these you will see … Amen amen I say to you (pl.), you will see heaven opened and the angels of God ascending and descending upon the son of man",
+"claim": "Jesus tells Nathanael that, believing because he was told he was seen under the fig tree, he will see greater things; and declares to \"you\" (plural) that they will see heaven opened and the angels of God ascending and descending on the son of man.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nathanael, then \"you\" plural",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "saying",
+"criterion": "Ἀμὴν ἀμὴν λέγω ὑμῖν formula"
+},
+"setting": "Same occasion.",
+"priority": {
+"kind": "ranking",
+"heb": "μείζω τούτων ⸀ὄψῃ",
+"note": "Jesus ranks what Nathanael will see above the sign of being seen under the fig tree"
+},
+"links": [
+{
+"ref": "Gen.28.12",
+"type": "callback",
+"note": "angels of God ascending and descending: Hebrew מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ; Greek OT οἱ ἄγγελοι τοῦ θεοῦ ἀνέβαινον καὶ κατέβαινον; same order ascending-descending",
+"to": [
+"Gen.28.10a"
+]
+}
+],
+"flag": {
+"reason": "The link to Gen 28:12 rests on near-verbatim wording (no citation formula); unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "ἀναβαίνω",
+"gloss": "go up"
+},
+{
+"lemma": "υἱὸς τοῦ ἀνθρώπου",
+"gloss": "son of man"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.1.50a -> Gen.28.12: οἱ ἄγγελοι τοῦ θεοῦ ἀνέβαινον καὶ κατέβα"
+]
+},
+{
+"id": "John.2.1a",
+"ref": "John.2.1",
+"end": "John.2.5",
+"heb": "γάμος ἐγένετο ἐν Κανὰ τῆς Γαλιλαίας … Οἶνον οὐκ ἔχουσιν. … Τί ἐμοὶ καὶ σοί, γύναι; οὔπω ἥκει ἡ ὥρα μου. … Ὅ τι⸃ ἂν λέγῃ ὑμῖν ποιήσατε.",
+"gloss": "A wedding took place in Cana of Galilee … They have no wine. … What [is it] to me and to you, woman? Not yet has my hour come. … Whatever he says to you, do.",
+"claim": "The narrator states that on the third day there was a wedding in Cana of Galilee, attended by Jesus' mother, Jesus and his disciples; when the wine ran out his mother told him, Jesus answered that his hour had not yet come, and she told the servants to do whatever he said.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "day notice τῇ ἡμέρᾳ τῇ τρίτῃ; historic presents; direct speech"
+},
+"setting": "Cana of Galilee, third day; a wedding.",
+"metaCandidate": "Cana of Galilee (Khirbet Qana excavations).",
+"ambiguity": "The text does not say what \"my hour\" refers to here.",
+"keyTerms": [
+{
+"lemma": "γάμος",
+"gloss": "wedding"
+},
+{
+"lemma": "οἶνος",
+"gloss": "wine"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+}
+]
+},
+{
+"id": "John.2.6a",
+"ref": "John.2.6",
+"end": "John.2.10",
+"heb": "ἦσαν δὲ ἐκεῖ ⸂λίθιναι ὑδρίαι⸃ ἓξ ⸂κατὰ τὸν καθαρισμὸν τῶν Ἰουδαίων κείμεναι … τὸ ὕδωρ οἶνον γεγενημένον … Πᾶς ἄνθρωπος πρῶτον τὸν καλὸν οἶνον τίθησιν, καὶ ὅταν ⸀μεθυσθῶσιν τὸν ἐλάσσω· σὺ τετήρηκας τὸν καλὸν οἶνον ἕως ἄρτι.",
+"gloss": "There were there six stone water-jars set for the purification of the Jews … the water become wine … Every man sets out the good wine first, and when they have drunk freely, the lesser; you have kept the good wine until now.",
+"claim": "The narrator states that six stone jars for Jewish purification, each holding two or three measures, were filled with water at Jesus' command; the steward tasted the water become wine without knowing its source and told the bridegroom that he had kept the good wine until now, contrary to custom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "the steward",
+"of": "the bridegroom",
+"ref": "John.John.2.10",
+"note": "has kept the good wine until now"
+}
+],
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "command-execution sequence with direct speech"
+},
+"setting": "Wedding at Cana.",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον τὸν καλὸν οἶνον τίθησιν, καὶ ὅταν ⸀μεθυσθῶσιν τὸν ἐλάσσω",
+"note": "the steward ranks the good wine above the lesser wine, and the wine now served as the good"
+},
+"metaCandidate": "Stone vessels for Jewish purity in first-century Judea and Galilee (stone-vessel workshops, e.g. Reina, Hizma); the metretes as a liquid measure.",
+"keyTerms": [
+{
+"lemma": "ὑδρία",
+"gloss": "water-jar"
+},
+{
+"lemma": "καθαρισμός",
+"gloss": "purification"
+},
+{
+"lemma": "καλός",
+"gloss": "good"
+}
+]
+},
+{
+"id": "John.2.11a",
+"ref": "John.2.11",
+"end": "John.2.11",
+"heb": "ταύτην ⸀ἐποίησεν ἀρχὴν τῶν σημείων ὁ Ἰησοῦς ἐν Κανὰ τῆς Γαλιλαίας καὶ ἐφανέρωσεν τὴν δόξαν αὐτοῦ, καὶ ἐπίστευσαν εἰς αὐτὸν οἱ μαθηταὶ αὐτοῦ",
+"gloss": "This beginning of the signs Jesus did in Cana of Galilee and revealed his glory, and his disciples believed in him",
+"claim": "The narrator states that this was the first (beginning) of Jesus' signs, done in Cana of Galilee, by which he revealed his glory, and that his disciples believed in him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrator summary",
+"criterion": "closing comment on the episode"
+},
+"setting": "Cana of Galilee.",
+"links": [
+{
+"ref": "John.4.54",
+"type": "formula",
+"note": "numbering of signs: ἀρχὴν τῶν σημείων / δεύτερον σημεῖον",
+"to": [
+"John.4.51a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "φανερόω",
+"gloss": "reveal"
+}
+]
+},
+{
+"id": "John.2.12a",
+"ref": "John.2.12",
+"end": "John.2.12",
+"heb": "κατέβη εἰς Καφαρναοὺμ αὐτὸς καὶ ἡ μήτηρ αὐτοῦ καὶ οἱ ⸀ἀδελφοὶ καὶ οἱ μαθηταὶ αὐτοῦ, καὶ ἐκεῖ ἔμειναν οὐ πολλὰς ἡμέρας",
+"gloss": "He went down to Capernaum, he and his mother and the brothers and his disciples, and there they stayed not many days",
+"claim": "The narrator states that Jesus went down to Capernaum with his mother, brothers and disciples and stayed there a few days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary notice",
+"criterion": "Μετὰ τοῦτο with aorist of motion"
+},
+"setting": "Capernaum.",
+"metaCandidate": "Capernaum (Kfar Nahum excavations).",
+"keyTerms": [
+{
+"lemma": "Καφαρναούμ",
+"gloss": "Capernaum"
+},
+{
+"lemma": "ἀδελφός",
+"gloss": "brother"
+}
+]
+},
+{
+"id": "John.2.13a",
+"ref": "John.2.13",
+"end": "John.2.16",
+"heb": "ἐγγὺς ἦν τὸ πάσχα τῶν Ἰουδαίων … εὗρεν ἐν τῷ ἱερῷ τοὺς πωλοῦντας βόας καὶ πρόβατα καὶ περιστερὰς … Ἄρατε ταῦτα ἐντεῦθεν, μὴ ποιεῖτε τὸν οἶκον τοῦ πατρός μου οἶκον ἐμπορίου.",
+"gloss": "The Passover of the Jews was near … he found in the temple those selling cattle and sheep and doves … Take these things from here; do not make the house of my father a house of trade.",
+"claim": "The narrator states that near Passover Jesus went up to Jerusalem, found sellers of cattle, sheep and doves and money-changers in the temple, drove them out with a whip of cords, overturned the tables, and told the dove-sellers not to make his Father's house a house of trade.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "dove-sellers in the temple",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist action chain with a command"
+},
+"setting": "Jerusalem temple, near Passover.",
+"metaCandidate": "Temple trade and money-changing in the Herodian temple (Josephus; Tyrian shekel finds).",
+"keyTerms": [
+{
+"lemma": "ἱερόν",
+"gloss": "temple"
+},
+{
+"lemma": "οἶκος",
+"gloss": "house"
+},
+{
+"lemma": "ἐμπόριον",
+"gloss": "market, trade"
+}
+]
+},
+{
+"id": "John.2.17a",
+"ref": "John.2.17",
+"end": "John.2.17",
+"heb": "ἐμνήσθησαν οἱ μαθηταὶ αὐτοῦ ὅτι γεγραμμένον ἐστίν· Ὁ ζῆλος τοῦ οἴκου σου καταφάγεταί με.",
+"gloss": "His disciples remembered that it is written: The zeal of your house will consume me.",
+"claim": "The narrator states that his disciples remembered that it is written, \"Zeal for your house will consume me.\"",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "narrator comment with citation",
+"criterion": "γεγραμμένον ἐστίν formula"
+},
+"setting": "Temple episode.",
+"links": [
+{
+"ref": "Ps.69.10",
+"type": "quotation",
+"note": "Hebrew קִנְאַת בֵּיתְךָ אֲכָלָתְנִי (perfect); Greek OT ὁ ζῆλος τοῦ οἴκου σου κατέφαγέν με (aorist); John has the future καταφάγεται. Wording agrees with the Greek OT except the tense; neither exactly. Unverified.",
+"to": [
+"Ps.69.6a"
+]
+}
+],
+"flag": {
+"reason": "Form of the Psalm citation (tense change) relative to Hebrew and Greek OT is unverified."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ζῆλος",
+"gloss": "zeal"
+},
+{
+"lemma": "κατεσθίω",
+"gloss": "consume"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.2.17a -> Ps.69.10: ὁ ζῆλος τοῦ οἴκου σου κατέφαγέν με",
+"link_words_not_in_target: John.2.17a -> Ps.69.10: καταφάγεται"
+]
+},
+{
+"id": "John.2.18a",
+"ref": "John.2.18",
+"end": "John.2.20",
+"heb": "Τί σημεῖον δεικνύεις ἡμῖν … Λύσατε τὸν ναὸν τοῦτον καὶ ἐν τρισὶν ἡμέραις ἐγερῶ αὐτόν. … Τεσσεράκοντα καὶ ἓξ ἔτεσιν οἰκοδομήθη ὁ ναὸς οὗτος",
+"gloss": "What sign do you show us … Destroy this sanctuary and in three days I will raise it. … In forty-six years this sanctuary was built",
+"claim": "The Jews ask what sign Jesus shows for doing these things; Jesus answers, \"Destroy this sanctuary and in three days I will raise it\"; they reply that this sanctuary was built over forty-six years.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews in the temple",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "challenge and riposte"
+},
+"setting": "Jerusalem temple.",
+"links": [
+{
+"ref": "Mark.14.58",
+"type": "repetition",
+"note": "τὸν ναὸν τοῦτον … τριῶν ἡμερῶν (charge at the trial)",
+"to": [
+"Mark.14.55a"
+]
+}
+],
+"metaCandidate": "Building chronology of Herod's temple (Josephus, Antiquities 15.380, begun in Herod's eighteenth year).",
+"keyTerms": [
+{
+"lemma": "ναός",
+"gloss": "sanctuary"
+},
+{
+"lemma": "λύω",
+"gloss": "destroy, loose"
+},
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+}
+]
+},
+{
+"id": "John.2.21a",
+"ref": "John.2.21",
+"end": "John.2.22",
+"heb": "ἐκεῖνος δὲ ἔλεγεν περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ. … ἐμνήσθησαν οἱ μαθηταὶ αὐτοῦ ὅτι τοῦτο ἔλεγεν, καὶ ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ⸀ὃν εἶπεν ὁ Ἰησοῦς.",
+"gloss": "But that one was speaking about the sanctuary of his body. … his disciples remembered that he was saying this, and they believed the scripture and the word which Jesus spoke.",
+"claim": "The narrator states that Jesus was speaking of the sanctuary of his body, and that when he was raised from the dead his disciples remembered this and believed the scripture and the word Jesus had spoken.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrator explanatory comment",
+"criterion": "retrospective aside from after the resurrection"
+},
+"setting": "Narrator's post-resurrection vantage.",
+"links": [
+{
+"ref": "John.2.19",
+"type": "back_reference",
+"note": "τοῦτο ἔλεγεν refers to Λύσατε τὸν ναὸν τοῦτον … ἐγερῶ αὐτόν",
+"to": [
+"John.2.18a"
+]
+}
+],
+"ambiguity": "The scripture believed is not named.",
+"keyTerms": [
+{
+"lemma": "σῶμα",
+"gloss": "body"
+},
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "μιμνῄσκομαι",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "John.2.23a",
+"ref": "John.2.23",
+"end": "John.2.25",
+"heb": "πολλοὶ ἐπίστευσαν εἰς τὸ ὄνομα αὐτοῦ, θεωροῦντες αὐτοῦ τὰ σημεῖα … οὐκ ἐπίστευεν ⸀αὑτὸν αὐτοῖς διὰ τὸ αὐτὸν γινώσκειν πάντας … αὐτὸς γὰρ ἐγίνωσκεν τί ἦν ἐν τῷ ἀνθρώπῳ",
+"gloss": "Many believed in his name, seeing his signs … he was not entrusting himself to them because he knew all … for he himself knew what was in the human",
+"claim": "The narrator states that at the Passover in Jerusalem many believed in his name on seeing his signs, but Jesus did not entrust himself to them because he knew all people and needed no one to testify about humanity, knowing what was in a person.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the many who believed",
+"ref": "John.John.2.24",
+"note": "Jesus did not entrust himself to them"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrator summary",
+"criterion": "imperfects of general description with explanatory γάρ"
+},
+"setting": "Jerusalem at the Passover feast.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "χρείαν εἶχεν ἵνα τις μαρτυρήσῃ",
+"gloss": "had need that anyone should testify",
+"class": "epexegetical",
+"who": "—"
+}
+],
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe, entrust"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+},
+{
+"lemma": "ἄνθρωπος",
+"gloss": "human"
+}
+]
+},
+{
+"id": "John.3.1a",
+"ref": "John.3.1",
+"end": "John.3.2",
+"heb": "Νικόδημος ὄνομα αὐτῷ, ἄρχων τῶν Ἰουδαίων … ἦλθεν πρὸς αὐτὸν νυκτὸς … Ῥαββί, οἴδαμεν ὅτι ἀπὸ θεοῦ ἐλήλυθας διδάσκαλος· οὐδεὶς γὰρ ⸂δύναται ταῦτα τὰ σημεῖα⸃ ποιεῖν ἃ σὺ ποιεῖς, ἐὰν μὴ ᾖ ὁ θεὸς μετ’ αὐτοῦ.",
+"gloss": "Nicodemus his name, a ruler of the Jews … came to him by night … Rabbi, we know that from God you have come as teacher; for no one can do these signs which you do unless God is with him.",
+"claim": "The narrator introduces Nicodemus, a Pharisee and ruler of the Jews, who came to Jesus by night and said that \"we\" know he is a teacher come from God, since no one could do his signs unless God were with him.",
+"speaker": {
+"type": "human",
+"name": "Nicodemus",
+"mediator": null
+},
+"addressee": "Jesus",
+"evaluations": [
+{
+"evaluator": "Nicodemus",
+"of": "Jesus",
+"ref": "John.John.3.2",
+"note": "a teacher come from God; God is with him"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "exchange of direct speech with Ἀμὴν ἀμὴν λέγω σοι sayings"
+},
+"setting": "Jerusalem (implied by 2:23), at night.",
+"links": [
+{
+"ref": "John.7.50",
+"type": "back_reference",
+"note": "7:50 recalls Nicodemus as ὁ ἐλθὼν πρὸς αὐτὸν πρότερον",
+"to": [
+"John.7.50a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "διδάσκαλος",
+"gloss": "teacher"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+}
+]
+},
+{
+"id": "John.3.3a",
+"ref": "John.3.3",
+"end": "John.3.4",
+"heb": "ἐὰν μή τις γεννηθῇ ἄνωθεν, οὐ δύναται ἰδεῖν τὴν βασιλείαν τοῦ θεοῦ. … Πῶς δύναται ἄνθρωπος γεννηθῆναι γέρων ὤν;",
+"gloss": "Unless one is born from above (again), he cannot see the kingdom of God. … How can a man be born being old?",
+"claim": "Jesus tells Nicodemus that unless one is born from above (or again) he cannot see the kingdom of God; Nicodemus asks how an old man can be born, entering his mother's womb a second time.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "exchange of direct speech with Ἀμὴν ἀμὴν λέγω σοι sayings"
+},
+"setting": "Night conversation.",
+"ambiguity": "ἄνωθεν may mean \"from above\" or \"again\"; Nicodemus' reply takes it as \"a second time\".",
+"keyTerms": [
+{
+"lemma": "γεννάω",
+"gloss": "beget, be born"
+},
+{
+"lemma": "ἄνωθεν",
+"gloss": "from above, again"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "John.3.5a",
+"ref": "John.3.5",
+"end": "John.3.8",
+"heb": "ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ πνεύματος, οὐ δύναται εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ θεοῦ. … τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν … τὸ πνεῦμα ὅπου θέλει πνεῖ",
+"gloss": "Unless one is born of water and spirit, he cannot enter the kingdom of God. … What is born of the flesh is flesh … The wind (spirit) blows where it wills",
+"claim": "Jesus tells Nicodemus that unless one is born of water and spirit he cannot enter the kingdom of God; that what is born of flesh is flesh and of spirit is spirit; that he must not marvel at \"you must be born from above\"; and that, as the wind blows where it wills unseen in origin, so is everyone born of the spirit.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus",
+"subject": [
+"humanity",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "exchange of direct speech with Ἀμὴν ἀμὴν λέγω σοι sayings"
+},
+"setting": "Night conversation.",
+"ambiguity": "πνεῦμα in v.8 means both wind and spirit; the text plays on both.",
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit, wind"
+},
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+},
+{
+"lemma": "ὕδωρ",
+"gloss": "water"
+}
+]
+},
+{
+"id": "John.3.9a",
+"ref": "John.3.9",
+"end": "John.3.12",
+"heb": "Σὺ εἶ ὁ διδάσκαλος τοῦ Ἰσραὴλ καὶ ταῦτα οὐ γινώσκεις; … ὃ οἴδαμεν λαλοῦμεν καὶ ὃ ἑωράκαμεν μαρτυροῦμεν, καὶ τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε. … εἰ τὰ ἐπίγεια εἶπον ὑμῖν καὶ οὐ πιστεύετε, πῶς ἐὰν εἴπω ὑμῖν τὰ ἐπουράνια πιστεύσετε;",
+"gloss": "You are the teacher of Israel and do not know these things? … What we know we speak and what we have seen we testify, and our testimony you (pl.) do not receive. … If I told you earthly things and you do not believe, how if I tell you heavenly things will you believe?",
+"claim": "When Nicodemus asks how this can be, Jesus questions how the teacher of Israel does not know these things, states that \"we\" speak what we know and testify what we have seen but \"you\" do not receive the testimony, and asks how they will believe heavenly things when they do not believe earthly ones.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus, widening to \"you\" plural",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "Nicodemus",
+"ref": "John.John.3.10",
+"note": "the teacher of Israel who does not know these things"
+},
+{
+"evaluator": "Jesus",
+"of": "\"you\" (plural)",
+"ref": "John.John.3.11",
+"note": "do not receive our testimony"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "exchange of direct speech with Ἀμὴν ἀμὴν λέγω σοι sayings"
+},
+"setting": "Night conversation.",
+"ambiguity": "The \"we\" of v.11 and the plural \"you\" are not identified.",
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἐπίγειος",
+"gloss": "earthly"
+},
+{
+"lemma": "ἐπουράνιος",
+"gloss": "heavenly"
+}
+]
+},
+{
+"id": "John.3.13a",
+"ref": "John.3.13",
+"end": "John.3.15",
+"heb": "οὐδεὶς ἀναβέβηκεν εἰς τὸν οὐρανὸν εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβάς, ὁ υἱὸς τοῦ ⸀ἀνθρώπου. … καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν ἐν τῇ ἐρήμῳ, οὕτως ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου, … ἵνα πᾶς ὁ πιστεύων ⸂ἐν αὐτῷ⸃ ἔχῃ ζωὴν αἰώνιον.",
+"gloss": "No one has gone up into heaven except the one who came down out of heaven, the son of man. … Just as Moses lifted up the serpent in the wilderness, so the son of man must be lifted up, … in order that everyone believing may have in him eternal life.",
+"claim": "Jesus states that no one has ascended into heaven except the son of man who descended from heaven; and that as Moses lifted up the serpent in the wilderness, so the son of man must be lifted up, so that everyone who believes may have eternal life in him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "dialogue discourse",
+"criterion": "exchange of direct speech with Ἀμὴν ἀμὴν λέγω σοι sayings"
+},
+"setting": "Night conversation.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πᾶς ὁ πιστεύων ⸂ἐν αὐτῷ⸃ ἔχῃ ζωὴν αἰώνιον",
+"gloss": "in order that everyone believing may have eternal life in him",
+"class": "purpose",
+"who": "God (the necessity δεῖ)"
+}
+],
+"links": [
+{
+"ref": "Num.21.9",
+"type": "back_reference",
+"note": "Moses and the serpent in the wilderness: Hebrew נְחַשׁ נְחֹשֶׁת … עַל־הַנֵּס; Greek OT ὄφιν … ἐπὶ σημείου; John uses ὑψόω, not the OT wording",
+"to": [
+"Num.21.7a"
+]
+}
+],
+"divergence": "v.13: many manuscripts add ὁ ὢν ἐν τῷ οὐρανῷ (\"who is in heaven\"); SBLGNT omits. v.15: ἐν αὐτῷ has variants (εἰς αὐτόν, with or without μὴ ἀπόληται ἀλλ’). Unverified.",
+"flag": {
+"reason": "Variants in vv.13 and 15 unverified; placement of ἐν αὐτῷ (with πιστεύων or with ἔχῃ) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ὑψόω",
+"gloss": "lift up"
+},
+{
+"lemma": "ὄφις",
+"gloss": "serpent"
+},
+{
+"lemma": "ζωὴ αἰώνιος",
+"gloss": "eternal life"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.3.13a -> Num.21.9: ἐπὶ σημείου",
+"link_words_in_neither: John.3.13a -> Num.21.9: ὑψόω",
+"link_words_not_in_target: John.3.13a -> Num.21.9: ὄφιν"
+]
+},
+{
+"id": "John.3.16a",
+"ref": "John.3.16",
+"end": "John.3.17",
+"heb": "Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον ὥστε τὸν ⸀υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλὰ ἔχῃ ζωὴν αἰώνιον. … οὐ γὰρ ἀπέστειλεν ὁ θεὸς τὸν ⸀υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον, ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ.",
+"gloss": "For thus God loved the world, so that he gave the only son, in order that everyone believing in him may not perish but have eternal life. … For God did not send the son into the world in order to judge the world, but in order that the world might be saved through him.",
+"claim": "It is stated that God so loved the world that he gave the only son so that everyone believing in him should not perish but have eternal life, and that God sent the son into the world not to judge the world but that the world be saved through him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus (or readers)",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "discourse",
+"criterion": "explanatory γάρ clauses with purpose ἵνα"
+},
+"setting": "Continuation of the night conversation or narrator comment.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὥστε τὸν ⸀υἱὸν τὸν μονογενῆ ἔδωκεν",
+"gloss": "so that he gave the only son",
+"class": "result",
+"who": "God"
+},
+{
+"marker": "hina",
+"heb": "ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλὰ ἔχῃ ζωὴν αἰώνιον",
+"gloss": "in order that everyone believing in him not perish but have eternal life",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "hina",
+"heb": "ἵνα κρίνῃ τὸν κόσμον",
+"gloss": "in order to judge the world (denied)",
+"class": "purpose",
+"who": "God (purpose denied)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ",
+"gloss": "in order that the world be saved through him",
+"class": "purpose",
+"who": "God"
+}
+],
+"ambiguity": "No closing mark separates Jesus' words from narrator comment; the text leaves open whether vv.16-21 continue Jesus' speech to Nicodemus or are the narrator's comment.",
+"keyTerms": [
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "κόσμος",
+"gloss": "world"
+},
+{
+"lemma": "ἀπόλλυμι",
+"gloss": "perish"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+]
+},
+{
+"id": "John.3.18a",
+"ref": "John.3.18",
+"end": "John.3.18",
+"heb": "ὁ πιστεύων εἰς αὐτὸν οὐ κρίνεται· ὁ ⸀δὲ μὴ πιστεύων ἤδη κέκριται, ὅτι μὴ πεπίστευκεν εἰς τὸ ὄνομα τοῦ μονογενοῦς υἱοῦ τοῦ θεοῦ",
+"gloss": "The one believing in him is not judged; but the one not believing has already been judged, because he has not believed in the name of the only son of God",
+"claim": "It is stated that whoever believes in him is not judged, while whoever does not believe has already been judged, for not having believed in the name of the only son of God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus (or readers)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "antithetic participial statements"
+},
+"setting": "As above.",
+"ambiguity": "No closing mark separates Jesus' words from narrator comment; the text leaves open whether vv.16-21 continue Jesus' speech to Nicodemus or are the narrator's comment.",
+"keyTerms": [
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "John.3.19a",
+"ref": "John.3.19",
+"end": "John.3.21",
+"heb": "αὕτη δέ ἐστιν ἡ κρίσις ὅτι τὸ φῶς ἐλήλυθεν εἰς τὸν κόσμον καὶ ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς, ἦν γὰρ ⸂αὐτῶν πονηρὰ⸃ τὰ ἔργα. … ἵνα μὴ ἐλεγχθῇ τὰ ἔργα αὐτοῦ … ἵνα φανερωθῇ αὐτοῦ τὰ ἔργα ὅτι ἐν θεῷ ἐστιν εἰργασμένα",
+"gloss": "This is the judgment: that the light has come into the world and humans loved the darkness rather than the light, for their works were evil. … in order that his works not be exposed … in order that his works be revealed, that they have been worked in God",
+"claim": "It is stated that the judgment is this: the light has come into the world and humans loved darkness more than light because their works were evil; everyone doing base things hates the light so his works are not exposed, while the one doing the truth comes to the light so his works may be shown to have been done in God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Nicodemus (or readers)",
+"evaluations": [
+{
+"evaluator": "speaker",
+"of": "humans",
+"ref": "John.John.3.19",
+"note": "loved darkness rather than light; their works were evil"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "discourse",
+"criterion": "definition formula αὕτη … ἐστιν with antithetic parallel"
+},
+"setting": "As above.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἐλεγχθῇ τὰ ἔργα αὐτοῦ",
+"gloss": "lest his works be exposed",
+"class": "negative_purpose",
+"who": "the evildoer"
+},
+{
+"marker": "hina",
+"heb": "ἵνα φανερωθῇ αὐτοῦ τὰ ἔργα",
+"gloss": "in order that his works be revealed",
+"class": "purpose",
+"who": "the one doing the truth"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς",
+"note": "humans preferred darkness over light"
+},
+"ambiguity": "No closing mark separates Jesus' words from narrator comment; the text leaves open whether vv.16-21 continue Jesus' speech to Nicodemus or are the narrator's comment.",
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "σκότος",
+"gloss": "darkness"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "expose"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "John.3.22a",
+"ref": "John.3.22",
+"end": "John.3.24",
+"heb": "ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν … καὶ ἐβάπτιζεν. … ὁ Ἰωάννης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ, ὅτι ὕδατα πολλὰ ἦν ἐκεῖ … οὔπω γὰρ ἦν βεβλημένος εἰς τὴν φυλακὴν ⸀ὁ Ἰωάννης.",
+"gloss": "Jesus and his disciples came into the Judean land … and he was baptizing. … John baptizing in Aenon near Salim, because there was much water there … for John had not yet been thrown into prison.",
+"claim": "The narrator states that Jesus and his disciples went into the Judean countryside where he stayed and baptized, while John was baptizing at Aenon near Salim because there was much water there, John not yet having been put in prison.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "imperfects of ongoing activity with explanatory γάρ"
+},
+"setting": "Judean countryside; Aenon near Salim.",
+"metaCandidate": "Location of Aenon near Salim (Madaba Map; sites near Shechem or in the Jordan valley); imprisonment of John (Josephus, Antiquities 18.116-119).",
+"keyTerms": [
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "φυλακή",
+"gloss": "prison"
+}
+]
+},
+{
+"id": "John.3.25a",
+"ref": "John.3.25",
+"end": "John.3.26",
+"heb": "Ἐγένετο οὖν ζήτησις ἐκ τῶν μαθητῶν Ἰωάννου μετὰ Ἰουδαίου περὶ καθαρισμοῦ. … ᾧ σὺ μεμαρτύρηκας, ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν.",
+"gloss": "There arose a dispute from John's disciples with a Jew about purification. … to whom you have testified, behold this one baptizes and all are coming to him.",
+"claim": "The narrator states that a dispute about purification arose between John's disciples and a Jew; they told John that the one he had testified to beyond the Jordan was baptizing and all were going to him.",
+"speaker": {
+"type": "human",
+"name": "John's disciples",
+"mediator": null
+},
+"addressee": "John",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "report of dispute and complaint"
+},
+"setting": "Near Aenon.",
+"links": [
+{
+"ref": "John.1.26",
+"type": "back_reference",
+"note": "ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου, ᾧ σὺ μεμαρτύρηκας recalls the testimony beyond the Jordan",
+"to": [
+"John.1.24a"
+]
+}
+],
+"divergence": "SBLGNT Ἰουδαίου (a Jew); many manuscripts Ἰουδαίων (Jews). Unverified.",
+"flag": {
+"reason": "Variant Ἰουδαίου / Ἰουδαίων unverified."
+},
+"keyTerms": [
+{
+"lemma": "ζήτησις",
+"gloss": "dispute"
+},
+{
+"lemma": "καθαρισμός",
+"gloss": "purification"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.3.25a -> John.1.26: ᾧ σὺ μεμαρτύρηκας"
+]
+},
+{
+"id": "John.3.27a",
+"ref": "John.3.27",
+"end": "John.3.30",
+"heb": "Οὐ δύναται ἄνθρωπος λαμβάνειν ⸂οὐδὲ ἓν⸃ ἐὰν μὴ ᾖ δεδομένον αὐτῷ ἐκ τοῦ οὐρανοῦ. … Οὐκ εἰμὶ ἐγὼ ὁ χριστός, ἀλλ’ ὅτι Ἀπεσταλμένος εἰμὶ ἔμπροσθεν ἐκείνου. … ὁ δὲ φίλος τοῦ νυμφίου … χαρᾷ χαίρει … ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι.",
+"gloss": "A man cannot receive even one thing unless it has been given him from heaven. … I am not the Christ, but: I have been sent before that one. … the friend of the bridegroom … rejoices with joy … That one must increase, but I decrease.",
+"claim": "John answers that a man can receive nothing unless given from heaven; that they themselves heard him say he is not the Christ but sent before him; that he is as the bridegroom's friend who rejoices at the bridegroom's voice, so his joy is complete; and that the other must increase and he decrease.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "John's disciples",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "himself",
+"ref": "John.John.3.28",
+"note": "not the Christ; sent before him; the bridegroom's friend"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "discourse with image",
+"criterion": "first-person testimony with bridegroom comparison"
+},
+"setting": "Near Aenon.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι",
+"note": "John ranks the other's growth over his own diminishing; the bridegroom over his friend"
+},
+"links": [
+{
+"ref": "John.1.20",
+"type": "back_reference",
+"note": "εἶπον· Οὐκ εἰμὶ ἐγὼ ὁ χριστός recalls Ἐγὼ οὐκ εἰμὶ ὁ χριστός",
+"to": [
+"John.1.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "νυμφίος",
+"gloss": "bridegroom"
+},
+{
+"lemma": "χαρά",
+"gloss": "joy"
+},
+{
+"lemma": "αὐξάνω",
+"gloss": "increase"
+},
+{
+"lemma": "ἐλαττόω",
+"gloss": "decrease"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.3.27a -> John.1.20: εἶπον"
+]
+},
+{
+"id": "John.3.31a",
+"ref": "John.3.31",
+"end": "John.3.33",
+"heb": "Ὁ ἄνωθεν ἐρχόμενος ἐπάνω πάντων ἐστίν. ὁ ὢν ἐκ τῆς γῆς ἐκ τῆς γῆς ἐστιν … ὃ ἑώρακεν καὶ ἤκουσεν τοῦτο μαρτυρεῖ, καὶ τὴν μαρτυρίαν αὐτοῦ οὐδεὶς λαμβάνει. … ἐσφράγισεν ὅτι ὁ θεὸς ἀληθής ἐστιν.",
+"gloss": "The one coming from above is above all. The one who is of the earth is of the earth … What he has seen and heard, this he testifies, and his testimony no one receives. … has sealed that God is true.",
+"claim": "It is stated that the one coming from above (from heaven) is above all, while the one from the earth is earthly and speaks earthly; he testifies to what he has seen and heard yet no one receives his testimony; whoever receives it has certified that God is true.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "John's disciples (or readers)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "antithetic statements"
+},
+"setting": "Continuation after John's answer.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπάνω πάντων ἐστίν",
+"note": "the one coming from above is ranked above all"
+},
+"divergence": "Some witnesses omit the second ἐπάνω πάντων ἐστίν in v.31; v.32 ⸀ marks a variant (τοῦτο / καὶ ὃ). Unverified.",
+"ambiguity": "No closing mark shows whether vv.31-36 continue John's words or are the narrator's comment.",
+"keyTerms": [
+{
+"lemma": "ἄνωθεν",
+"gloss": "from above"
+},
+{
+"lemma": "ἐπάνω",
+"gloss": "above"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal, certify"
+}
+]
+},
+{
+"id": "John.3.34a",
+"ref": "John.3.34",
+"end": "John.3.36",
+"heb": "ὃν γὰρ ἀπέστειλεν ὁ θεὸς τὰ ῥήματα τοῦ θεοῦ λαλεῖ, οὐ γὰρ ἐκ μέτρου ⸀δίδωσιν τὸ πνεῦμα. … ὁ πατὴρ ἀγαπᾷ τὸν υἱόν, καὶ πάντα δέδωκεν ἐν τῇ χειρὶ αὐτοῦ. … ἡ ὀργὴ τοῦ θεοῦ μένει ἐπ’ αὐτόν",
+"gloss": "For the one whom God sent speaks the words of God, for not by measure does he give the spirit. … The father loves the son and has given all things into his hand. … the wrath of God remains on him",
+"claim": "It is stated that the one God sent speaks God's words, since the spirit is given without measure; that the Father loves the Son and has given all into his hand; and that whoever believes in the Son has eternal life, while whoever disobeys the Son will not see life but God's wrath remains on him.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "John's disciples (or readers)",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "explanatory γάρ and antithetic participial statements"
+},
+"setting": "As above.",
+"purposes": [
+{
+"marker": "other",
+"heb": "οὐ γὰρ ἐκ μέτρου ⸀δίδωσιν τὸ πνεῦμα",
+"gloss": "for not by measure he gives the spirit",
+"class": "causal",
+"who": "God (or the sent one)"
+}
+],
+"divergence": "v.34: many manuscripts add ὁ θεός as subject of δίδωσιν; SBLGNT has no expressed subject. Unverified.",
+"ambiguity": "The subject of δίδωσιν (God or the sent one) is not stated; speaker as in vv.31-33.",
+"keyTerms": [
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "ἀπειθέω",
+"gloss": "disobey"
+}
+]
+},
+{
+"id": "John.4.1a",
+"ref": "John.4.1",
+"end": "John.4.4",
+"heb": "ἤκουσαν οἱ Φαρισαῖοι ὅτι Ἰησοῦς πλείονας μαθητὰς ποιεῖ καὶ βαπτίζει ἢ Ἰωάννης … Ἰησοῦς αὐτὸς οὐκ ἐβάπτιζεν ἀλλ’ οἱ μαθηταὶ αὐτοῦ … ἔδει δὲ αὐτὸν διέρχεσθαι διὰ τῆς Σαμαρείας.",
+"gloss": "The Pharisees heard that Jesus makes and baptizes more disciples than John … Jesus himself was not baptizing but his disciples … And it was necessary for him to pass through Samaria.",
+"claim": "The narrator states that when Jesus knew the Pharisees had heard he was making and baptizing more disciples than John (though Jesus himself did not baptize, but his disciples), he left Judea for Galilee, and that he had to pass through Samaria.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "temporal ὡς clause with parenthetic correction and itinerary"
+},
+"setting": "Departure from Judea toward Galilee through Samaria.",
+"priority": {
+"kind": "ranking",
+"heb": "πλείονας μαθητὰς ποιεῖ καὶ βαπτίζει ἢ Ἰωάννης",
+"note": "the report ranks Jesus' disciple-making above John's in number"
+},
+"links": [
+{
+"ref": "John.3.22",
+"type": "back_reference",
+"note": "ἐβάπτιζεν (3:22) qualified by οὐκ ἐβάπτιζεν ἀλλ’ οἱ μαθηταὶ αὐτοῦ",
+"to": [
+"John.3.22a"
+]
+}
+],
+"divergence": "v.1: SBLGNT ὁ Ἰησοῦς; many manuscripts ὁ κύριος. Unverified.",
+"ambiguity": "The text does not say whether ἔδει (it was necessary) is geographic or of another kind.",
+"keyTerms": [
+{
+"lemma": "μαθητής",
+"gloss": "disciple"
+},
+{
+"lemma": "βαπτίζω",
+"gloss": "baptize"
+},
+{
+"lemma": "δεῖ",
+"gloss": "it is necessary"
+}
+]
+},
+{
+"id": "John.4.5a",
+"ref": "John.4.5",
+"end": "John.4.6",
+"heb": "πόλιν τῆς Σαμαρείας λεγομένην Συχὰρ πλησίον τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ ⸀τῷ Ἰωσὴφ τῷ υἱῷ αὐτοῦ … ἦν δὲ ἐκεῖ πηγὴ τοῦ Ἰακώβ … ὥρα ἦν ⸀ὡς ἕκτη",
+"gloss": "A town of Samaria called Sychar, near the plot which Jacob gave to Joseph his son … And there was there Jacob's spring … it was about the sixth hour",
+"claim": "The narrator states that Jesus came to Sychar in Samaria, near the field Jacob gave to his son Joseph, where Jacob's spring was, and sat wearied by the spring about the sixth hour.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "place notice with relative clause of past gift"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"links": [
+{
+"ref": "Gen.48.22",
+"type": "back_reference",
+"note": "Jacob's gift to Joseph: Hebrew וַאֲנִי נָתַתִּי לְךָ שְׁכֶם אַחַד; Greek OT δίδωμί σοι Σικιμα",
+"to": [
+"Gen.48.21a"
+]
+},
+{
+"ref": "Josh.24.32",
+"type": "back_reference",
+"note": "בְּחֶלְקַת הַשָּׂדֶה אֲשֶׁר קָנָה יַעֲקֹב … וַיִּהְיוּ לִבְנֵי־יוֹסֵף לְנַחֲלָה at Shechem",
+"to": [
+"Josh.24.32a"
+]
+}
+],
+"metaCandidate": "Sychar and Jacob's well near Shechem/Nablus (Askar; Bir Ya'qub).",
+"flag": {
+"reason": "Identification of the field with Gen 48:22 / Josh 24:32 rests on the shared gift of Jacob to Joseph, not verbatim wording; unverified."
+},
+"keyTerms": [
+{
+"lemma": "Συχάρ",
+"gloss": "Sychar"
+},
+{
+"lemma": "χωρίον",
+"gloss": "plot of land"
+},
+{
+"lemma": "πηγή",
+"gloss": "spring"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: John.4.5a -> Gen.48.22: δίδωμί σοι Σικιμα"
+]
+},
+{
+"id": "John.4.7a",
+"ref": "John.4.7",
+"end": "John.4.9",
+"heb": "Δός μοι πεῖν … ἵνα τροφὰς ἀγοράσωσιν … Πῶς σὺ Ἰουδαῖος ὢν παρ’ ἐμοῦ πεῖν αἰτεῖς ⸂γυναικὸς Σαμαρίτιδος οὔσης⸃; οὐ γὰρ συγχρῶνται Ἰουδαῖοι Σαμαρίταις.",
+"gloss": "Give me to drink … in order that they might buy food … How do you, being a Jew, ask to drink from me, being a Samaritan woman? For Jews do not share with Samaritans.",
+"claim": "The narrator states that a Samaritan woman came to draw water and Jesus asked her for a drink, his disciples having gone to buy food; she asked how he, a Jew, asked a drink of her, a Samaritan woman, and the text adds that Jews do not associate (share vessels) with Samaritans.",
+"speaker": {
+"type": "human",
+"name": "the Samaritan woman",
+"mediator": null
+},
+"addressee": "Jesus",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τροφὰς ἀγοράσωσιν",
+"gloss": "in order that they might buy food",
+"class": "purpose",
+"who": "the disciples"
+}
+],
+"divergence": "The clause οὐ γὰρ συγχρῶνται Ἰουδαῖοι Σαμαρίταις is absent from some witnesses (Codex Sinaiticus first hand, Codex Bezae). Unverified.",
+"metaCandidate": "Jewish–Samaritan relations in the first century (Josephus).",
+"ambiguity": "οὐ γὰρ συγχρῶνται may be the woman's words or the narrator's comment; συγχράομαι may mean \"associate with\" or \"use vessels in common with\".",
+"keyTerms": [
+{
+"lemma": "Σαμαρῖτις",
+"gloss": "Samaritan woman"
+},
+{
+"lemma": "συγχράομαι",
+"gloss": "share, associate"
+}
+]
+},
+{
+"id": "John.4.10a",
+"ref": "John.4.10",
+"end": "John.4.12",
+"heb": "Εἰ ᾔδεις τὴν δωρεὰν τοῦ θεοῦ καὶ τίς ἐστιν ὁ λέγων σοι … ἔδωκεν ἄν σοι ὕδωρ ζῶν. … μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἰακώβ, ὃς ἔδωκεν ἡμῖν τὸ φρέαρ",
+"gloss": "If you knew the gift of God and who it is who says to you … he would have given you living water. … Surely you are not greater than our father Jacob, who gave us the well",
+"claim": "Jesus tells the woman that had she known God's gift and who was speaking to her, she would have asked and he would have given her living water; she replies that he has no bucket and the well is deep, and asks whether he is greater than \"our father Jacob\" who gave them the well.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἰακώβ",
+"note": "the woman asks whether Jesus is greater than Jacob"
+},
+"ambiguity": "ὕδωρ ζῶν can mean running water or living water; the woman takes it as the former.",
+"keyTerms": [
+{
+"lemma": "δωρεά",
+"gloss": "gift"
+},
+{
+"lemma": "ὕδωρ ζῶν",
+"gloss": "living water"
+},
+{
+"lemma": "φρέαρ",
+"gloss": "well"
+}
+]
+},
+{
+"id": "John.4.13a",
+"ref": "John.4.13",
+"end": "John.4.15",
+"heb": "Πᾶς ὁ πίνων ἐκ τοῦ ὕδατος τούτου διψήσει πάλιν … οὐ μὴ ⸀διψήσει εἰς τὸν αἰῶνα, ἀλλὰ τὸ ὕδωρ ὃ δώσω αὐτῷ γενήσεται ἐν αὐτῷ πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον. … δός μοι τοῦτο τὸ ὕδωρ, ἵνα μὴ διψῶ",
+"gloss": "Everyone drinking from this water will thirst again … will never thirst forever, but the water that I will give him will become in him a spring of water leaping up to eternal life. … give me this water, so that I may not thirst",
+"claim": "Jesus states that whoever drinks this water will thirst again, but whoever drinks the water he will give will never thirst, for it will become in him a spring welling up to eternal life; the woman asks for this water so as not to thirst or come to draw.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ διψῶ μηδὲ ⸀διέρχωμαι ἐνθάδε ἀντλεῖν",
+"gloss": "so that I may not thirst nor come here to draw",
+"class": "negative_purpose",
+"who": "the woman"
+}
+],
+"keyTerms": [
+{
+"lemma": "διψάω",
+"gloss": "thirst"
+},
+{
+"lemma": "πηγή",
+"gloss": "spring"
+},
+{
+"lemma": "ζωὴ αἰώνιος",
+"gloss": "eternal life"
+}
+]
+},
+{
+"id": "John.4.16a",
+"ref": "John.4.16",
+"end": "John.4.19",
+"heb": "Οὐκ ἔχω ἄνδρα. … Καλῶς εἶπας ὅτι Ἄνδρα οὐκ ἔχω· πέντε γὰρ ἄνδρας ἔσχες, καὶ νῦν ὃν ἔχεις οὐκ ἔστιν σου ἀνήρ … Κύριε, θεωρῶ ὅτι προφήτης εἶ σύ.",
+"gloss": "I have no husband. … You said well, \"I have no husband\"; for five husbands you have had, and the one you now have is not your husband … Sir, I perceive that you are a prophet.",
+"claim": "Jesus tells the woman to call her husband; she says she has none; Jesus says she spoke truly, for she has had five husbands and the man she now has is not her husband; she says she perceives he is a prophet.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Samaritan woman",
+"ref": "John.John.4.17",
+"note": "you said well; this you have said truly"
+},
+{
+"evaluator": "the Samaritan woman",
+"of": "Jesus",
+"ref": "John.John.4.19",
+"note": "a prophet"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"keyTerms": [
+{
+"lemma": "ἀνήρ",
+"gloss": "man, husband"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "John.4.20a",
+"ref": "John.4.20",
+"end": "John.4.22",
+"heb": "οἱ πατέρες ἡμῶν ἐν τῷ ὄρει τούτῳ προσεκύνησαν· καὶ ὑμεῖς λέγετε ὅτι ἐν Ἱεροσολύμοις ἐστὶν ὁ τόπος … ἔρχεται ὥρα ὅτε οὔτε ἐν τῷ ὄρει τούτῳ οὔτε ἐν Ἱεροσολύμοις προσκυνήσετε τῷ πατρί. … ὑμεῖς προσκυνεῖτε ὃ οὐκ οἴδατε, ἡμεῖς προσκυνοῦμεν ὃ οἴδαμεν, ὅτι ἡ σωτηρία ἐκ τῶν Ἰουδαίων ἐστίν",
+"gloss": "Our fathers worshipped on this mountain; and you say that in Jerusalem is the place … an hour is coming when neither on this mountain nor in Jerusalem will you worship the father. … You worship what you do not know; we worship what we know, because salvation is from the Jews",
+"claim": "The woman states that \"our fathers\" worshipped on this mountain while the Jews say the place of worship is Jerusalem; Jesus tells her an hour is coming when they will worship the Father neither on this mountain nor in Jerusalem, that the Samaritans worship what they do not know, \"we\" what we know, because salvation is from the Jews.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the Samaritans (\"you\")",
+"ref": "John.John.4.22",
+"note": "worship what you do not know"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"metaCandidate": "Samaritan sanctuary on Mount Gerizim and its destruction by John Hyrcanus (Josephus, Antiquities 13.254-256; Gerizim excavations).",
+"ambiguity": "\"This mountain\" is not named in the text.",
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+},
+{
+"lemma": "ὄρος",
+"gloss": "mountain"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "John.4.23a",
+"ref": "John.4.23",
+"end": "John.4.24",
+"heb": "ἔρχεται ὥρα καὶ νῦν ἐστιν, ὅτε οἱ ἀληθινοὶ προσκυνηταὶ προσκυνήσουσιν τῷ πατρὶ ἐν πνεύματι καὶ ἀληθείᾳ, καὶ γὰρ ὁ πατὴρ τοιούτους ζητεῖ τοὺς προσκυνοῦντας αὐτόν· … πνεῦμα ὁ θεός",
+"gloss": "An hour is coming and now is, when the true worshippers will worship the father in spirit and truth, for indeed the father seeks such as those who worship him; … God [is] spirit",
+"claim": "Jesus states that the hour is coming and now is when true worshippers will worship the Father in spirit and truth, for the Father seeks such worshippers; God is spirit, and those who worship him must worship in spirit and truth.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating direct speech introduced by λέγει / ἀπεκρίθη"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"purposes": [
+{
+"marker": "other",
+"heb": "καὶ γὰρ ὁ πατὴρ τοιούτους ζητεῖ τοὺς προσκυνοῦντας αὐτόν",
+"gloss": "for indeed the father seeks such as worship him",
+"class": "causal",
+"who": "the Father"
+}
+],
+"keyTerms": [
+{
+"lemma": "προσκυνητής",
+"gloss": "worshipper"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "John.4.25a",
+"ref": "John.4.25",
+"end": "John.4.26",
+"heb": "Οἶδα ὅτι Μεσσίας ἔρχεται, ὁ λεγόμενος χριστός· ὅταν ἔλθῃ ἐκεῖνος, ἀναγγελεῖ ἡμῖν ⸀ἅπαντα. … Ἐγώ εἰμι, ὁ λαλῶν σοι.",
+"gloss": "I know that Messiah is coming, the one called Christ; when that one comes he will declare to us all things. … I am [he], the one speaking to you.",
+"claim": "The woman says she knows Messiah (called Christ) is coming and will declare all things; Jesus says to her, \"I am, the one speaking to you.\"",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "dialogue with self-identification",
+"criterion": "Ἐγώ εἰμι with participial apposition"
+},
+"setting": "Jacob's well near Sychar in Samaria, about the sixth hour.",
+"ambiguity": "The predicate of Ἐγώ εἰμι is supplied from context (the Messiah) or left absolute; the text gives only \"I am, the one speaking to you\".",
+"keyTerms": [
+{
+"lemma": "Μεσσίας",
+"gloss": "Messiah"
+},
+{
+"lemma": "ἀναγγέλλω",
+"gloss": "declare"
+},
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+}
+]
+},
+{
+"id": "John.4.27a",
+"ref": "John.4.27",
+"end": "John.4.30",
+"heb": "ἐθαύμαζον ὅτι μετὰ γυναικὸς ἐλάλει … Δεῦτε ἴδετε ἄνθρωπον ὃς εἶπέ μοι πάντα ⸀ὅσα ἐποίησα· μήτι οὗτός ἐστιν ὁ χριστός;",
+"gloss": "They were marvelling that he was speaking with a woman … Come, see a man who told me all that I did; can this be the Christ?",
+"claim": "The narrator states that the disciples returned and marvelled that he spoke with a woman, yet none questioned him; the woman left her water-jar, went to the town and told the people to come see a man who told her all she had done, asking whether he might be the Christ; they came out to him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "aorist and imperfect chain with direct speech"
+},
+"setting": "Jacob's well and the town of Sychar.",
+"keyTerms": [
+{
+"lemma": "θαυμάζω",
+"gloss": "marvel"
+},
+{
+"lemma": "χριστός",
+"gloss": "Christ"
+}
+]
+},
+{
+"id": "John.4.31a",
+"ref": "John.4.31",
+"end": "John.4.34",
+"heb": "Ἐγὼ βρῶσιν ἔχω φαγεῖν ἣν ὑμεῖς οὐκ οἴδατε. … Ἐμὸν βρῶμά ἐστιν ἵνα ⸀ποιήσω τὸ θέλημα τοῦ πέμψαντός με καὶ τελειώσω αὐτοῦ τὸ ἔργον.",
+"gloss": "I have food to eat which you do not know. … My food is that I do the will of the one who sent me and complete his work.",
+"claim": "Jesus tells his disciples, who urged him to eat, that he has food they do not know of, and that his food is to do the will of the one who sent him and to complete his work.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "misunderstanding followed by explanation"
+},
+"setting": "At the well.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀ποιήσω τὸ θέλημα τοῦ πέμψαντός με",
+"gloss": "that I do the will of the one who sent me",
+"class": "epexegetical",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "βρῶμα",
+"gloss": "food"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "τελειόω",
+"gloss": "complete"
+}
+]
+},
+{
+"id": "John.4.35a",
+"ref": "John.4.35",
+"end": "John.4.38",
+"heb": "ἐπάρατε τοὺς ὀφθαλμοὺς ὑμῶν καὶ θεάσασθε τὰς χώρας ὅτι λευκαί εἰσιν πρὸς θερισμόν … ἵνα ὁ σπείρων ὁμοῦ χαίρῃ καὶ ὁ θερίζων. … ὁ λόγος ⸀ἐστὶν ἀληθινὸς ὅτι Ἄλλος ἐστὶν ὁ σπείρων καὶ ἄλλος ὁ θερίζων … ἄλλοι κεκοπιάκασιν, καὶ ὑμεῖς εἰς τὸν κόπον αὐτῶν εἰσεληλύθατε.",
+"gloss": "Lift up your eyes and see the fields, that they are white for harvest … in order that the sower may rejoice together with the reaper. … the saying is true: One is the sower and another the reaper … others have laboured, and you have entered into their labour.",
+"claim": "Jesus tells the disciples that, contrary to their saying \"four months yet to harvest\", the fields are already white for harvest; the reaper gathers fruit to eternal life so sower and reaper rejoice together; the saying \"one sows, another reaps\" is true here; he sent them to reap where others laboured.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "discourse with agricultural image",
+"criterion": "quoted proverb (ὁ λόγος … ὅτι) with explanation"
+},
+"setting": "At the well, while the townspeople approach.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁ σπείρων ὁμοῦ χαίρῃ καὶ ὁ θερίζων",
+"gloss": "in order that the sower may rejoice together with the reaper",
+"class": "purpose",
+"who": "the reaper / Jesus"
+}
+],
+"divergence": "Punctuation of ἤδη (end of v.35 or start of v.36) differs among editions; SBLGNT places it at the end of v.35. Unverified.",
+"ambiguity": "\"Others\" who laboured are not named.",
+"keyTerms": [
+{
+"lemma": "θερισμός",
+"gloss": "harvest"
+},
+{
+"lemma": "σπείρω",
+"gloss": "sow"
+},
+{
+"lemma": "κόπος",
+"gloss": "labour"
+}
+]
+},
+{
+"id": "John.4.39a",
+"ref": "John.4.39",
+"end": "John.4.42",
+"heb": "πολλοὶ ἐπίστευσαν εἰς αὐτὸν τῶν Σαμαριτῶν διὰ τὸν λόγον τῆς γυναικὸς … πολλῷ πλείους ἐπίστευσαν διὰ τὸν λόγον αὐτοῦ … οἴδαμεν ὅτι οὗτός ἐστιν ἀληθῶς ὁ σωτὴρ τοῦ ⸀κόσμου",
+"gloss": "Many of the Samaritans believed in him because of the word of the woman … many more believed because of his word … we know that this one is truly the saviour of the world",
+"claim": "The narrator states that many Samaritans of the town believed because of the woman's testimony; Jesus stayed two days, many more believed because of his word, and they told the woman they now believed not because of her speech but because they had heard and knew he is truly the saviour of the world.",
+"speaker": {
+"type": "collective",
+"name": "the Samaritans of Sychar",
+"mediator": null
+},
+"addressee": "the Samaritan woman",
+"evaluations": [
+{
+"evaluator": "the Samaritans",
+"of": "Jesus",
+"ref": "John.John.4.42",
+"note": "truly the saviour of the world"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with closing confession",
+"criterion": "summary followed by direct speech"
+},
+"setting": "Sychar, two days.",
+"priority": {
+"kind": "ranking",
+"heb": "πολλῷ πλείους ἐπίστευσαν διὰ τὸν λόγον αὐτοῦ",
+"note": "more believed through Jesus' own word than through the woman's"
+},
+"links": [
+{
+"ref": "John.4.29",
+"type": "repetition",
+"note": "Εἶπέν μοι πάντα ἃ ἐποίησα repeats εἶπέ μοι πάντα ὅσα ἐποίησα",
+"to": [
+"John.4.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "John.4.43a",
+"ref": "John.4.43",
+"end": "John.4.45",
+"heb": "αὐτὸς ⸀γὰρ Ἰησοῦς ἐμαρτύρησεν ὅτι προφήτης ἐν τῇ ἰδίᾳ πατρίδι τιμὴν οὐκ ἔχει. … ἐδέξαντο αὐτὸν οἱ Γαλιλαῖοι, πάντα ἑωρακότες ⸀ὅσα ἐποίησεν ἐν Ἱεροσολύμοις ἐν τῇ ἑορτῇ",
+"gloss": "For Jesus himself testified that a prophet in his own homeland has no honour. … the Galileans received him, having seen all that he did in Jerusalem at the feast",
+"claim": "The narrator states that after two days Jesus went to Galilee, for Jesus himself had testified that a prophet has no honour in his own homeland; and that the Galileans welcomed him, having seen what he did in Jerusalem at the feast.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with cited saying",
+"criterion": "explanatory γάρ citing a saying of Jesus"
+},
+"setting": "Return to Galilee.",
+"links": [
+{
+"ref": "Mark.6.4",
+"type": "repetition",
+"note": "προφήτης … ἐν τῇ πατρίδι αὐτοῦ … ἄτιμος",
+"to": [
+"Mark.6.4a"
+]
+},
+{
+"ref": "John.2.23",
+"type": "back_reference",
+"note": "ὅσα ἐποίησεν ἐν Ἱεροσολύμοις ἐν τῇ ἑορτῇ recalls the signs at the Passover feast",
+"to": [
+"John.2.23a"
+]
+}
+],
+"ambiguity": "The text does not say which place is meant by \"his own homeland\" (Judea or Galilee).",
+"keyTerms": [
+{
+"lemma": "πατρίς",
+"gloss": "homeland"
+},
+{
+"lemma": "τιμή",
+"gloss": "honour"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "John.4.46a",
+"ref": "John.4.46",
+"end": "John.4.50",
+"heb": "Ἦλθεν οὖν ⸀πάλιν εἰς τὴν Κανὰ τῆς Γαλιλαίας, ὅπου ἐποίησεν τὸ ὕδωρ οἶνον … ἠρώτα ἵνα καταβῇ καὶ ἰάσηται αὐτοῦ τὸν υἱόν … Ἐὰν μὴ σημεῖα καὶ τέρατα ἴδητε, οὐ μὴ πιστεύσητε. … Πορεύου· ὁ υἱός σου ζῇ. ⸀ἐπίστευσεν ὁ ἄνθρωπος τῷ λόγῳ",
+"gloss": "He came again to Cana of Galilee, where he had made the water wine … he was asking that he come down and heal his son … Unless you see signs and wonders, you will not believe. … Go; your son lives. The man believed the word",
+"claim": "The narrator states that at Cana a royal official whose son was ill at Capernaum asked Jesus to come down and heal him; Jesus said \"unless you (pl.) see signs and wonders you will not believe\"; the official pressed him; Jesus said \"Go, your son lives\", and the man believed the word and went.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "a royal official",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "the official and those with him (\"you\" plural)",
+"ref": "John.John.4.48",
+"note": "will not believe unless they see signs and wonders"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "healing narrative",
+"criterion": "request, rebuke, pronouncement, response"
+},
+"setting": "Cana of Galilee; the son at Capernaum.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἠρώτα ἵνα καταβῇ καὶ ἰάσηται αὐτοῦ τὸν υἱόν",
+"gloss": "was asking that he come down and heal his son",
+"class": "content",
+"who": "the official"
+}
+],
+"links": [
+{
+"ref": "John.2.9",
+"type": "back_reference",
+"note": "ὅπου ἐποίησεν τὸ ὕδωρ οἶνον recalls τὸ ὕδωρ οἶνον γεγενημένον",
+"to": [
+"John.2.6a"
+]
+}
+],
+"metaCandidate": "Royal official (βασιλικός) in the service of Herod Antipas.",
+"keyTerms": [
+{
+"lemma": "βασιλικός",
+"gloss": "royal official"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "τέρας",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "John.4.51a",
+"ref": "John.4.51",
+"end": "John.4.54",
+"heb": "ὁ παῖς ⸀αὐτοῦ ζῇ … ἐν ᾗ κομψότερον ἔσχεν … Ἐχθὲς ὥραν ἑβδόμην ἀφῆκεν αὐτὸν ὁ πυρετός. … ἐπίστευσεν αὐτὸς καὶ ἡ οἰκία αὐτοῦ ὅλη. … δεύτερον σημεῖον ἐποίησεν ὁ Ἰησοῦς",
+"gloss": "His boy lives … in which he got better … Yesterday at the seventh hour the fever left him. … he believed, he and his whole household. … a second sign Jesus did",
+"claim": "The narrator states that the official's servants met him saying his boy lived; the fever had left at the seventh hour, the same hour Jesus said \"your son lives\"; he and his whole household believed; this was the second sign Jesus did on coming from Judea to Galilee.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with closing summary",
+"criterion": "confirmation of the hour; sign count"
+},
+"setting": "On the road to Capernaum.",
+"priority": {
+"kind": "ranking",
+"heb": "κομψότερον ἔσχεν",
+"note": "comparative \"better\": the boy's condition improved"
+},
+"links": [
+{
+"ref": "John.4.50",
+"type": "repetition",
+"note": "Ὁ υἱός σου ζῇ repeated",
+"to": [
+"John.4.46a"
+]
+},
+{
+"ref": "John.2.11",
+"type": "formula",
+"note": "sign count: ἀρχὴν τῶν σημείων / δεύτερον σημεῖον",
+"to": [
+"John.2.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πυρετός",
+"gloss": "fever"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.4.51a -> John.2.11: δεύτερον σημεῖον"
+]
+},
+{
+"id": "John.5.1a",
+"ref": "John.5.1",
+"end": "John.5.3",
+"heb": "ἦν ἑορτὴ τῶν Ἰουδαίων … ἔστιν δὲ ἐν τοῖς Ἱεροσολύμοις ἐπὶ τῇ προβατικῇ κολυμβήθρα ἡ ἐπιλεγομένη Ἑβραϊστὶ ⸀Βηθεσδά, πέντε στοὰς ἔχουσα … πλῆθος τῶν ἀσθενούντων, τυφλῶν, χωλῶν, ⸀ξηρῶν",
+"gloss": "There was a feast of the Jews … There is in Jerusalem by the sheep [gate] a pool, the one called in Hebrew Bethesda, having five porticoes … a multitude of the sick, blind, lame, withered",
+"claim": "The narrator states that at a feast of the Jews Jesus went up to Jerusalem, where by the sheep gate there is a pool called in Hebrew Bethesda with five porticoes, in which lay many sick, blind, lame and withered people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative setting",
+"criterion": "place description with present ἔστιν"
+},
+"setting": "Jerusalem, an unnamed feast of the Jews.",
+"divergence": "SBLGNT has no verse 5:4 and lacks the words of 5:3b (\"waiting for the moving of the water\"); many later manuscripts include 5:3b-4 (an angel stirring the water, the first to enter being healed). Pool name: SBLGNT Βηθεσδά; other witnesses read Βηθζαθά or Βηθσαϊδά. v.1: ἑορτή with or without the article. Unverified.",
+"metaCandidate": "Pool of Bethesda with porticoes (excavations near St Anne's, Jerusalem; Copper Scroll 3Q15 Beth Eshdatayin).",
+"ambiguity": "The feast is not named.",
+"flag": {
+"reason": "Verse 5:4 and 5:3b are absent from SBLGNT; pool-name variant; unverified."
+},
+"keyTerms": [
+{
+"lemma": "κολυμβήθρα",
+"gloss": "pool"
+},
+{
+"lemma": "στοά",
+"gloss": "portico"
+},
+{
+"lemma": "ἀσθενέω",
+"gloss": "be sick"
+}
+]
+},
+{
+"id": "John.5.5a",
+"ref": "John.5.5",
+"end": "John.5.9",
+"heb": "τριάκοντα ὀκτὼ ἔτη ἔχων ἐν τῇ ἀσθενείᾳ ⸀αὐτοῦ … Θέλεις ὑγιὴς γενέσθαι; … ἄνθρωπον οὐκ ἔχω ἵνα ὅταν ταραχθῇ τὸ ὕδωρ βάλῃ με εἰς τὴν κολυμβήθραν … Ἔγειρε ἆρον τὸν κράβαττόν σου καὶ περιπάτει. … Ἦν δὲ σάββατον ἐν ἐκείνῃ τῇ ἡμέρᾳ.",
+"gloss": "Having thirty-eight years in his sickness … Do you want to become well? … I have no man that, when the water is stirred, he should put me into the pool … Rise, take up your mat and walk. … It was a sabbath on that day.",
+"claim": "The narrator states that a man ill for thirty-eight years lay there; Jesus asked if he wanted to be well; he said he had no one to put him in the pool when the water was stirred; Jesus told him to rise, take his mat and walk, and he was immediately well and walked; that day was a sabbath.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the sick man",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "healing narrative",
+"criterion": "question, complaint, command, immediate result (εὐθέως)"
+},
+"setting": "Pool of Bethesda, on a sabbath.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἄνθρωπον οὐκ ἔχω ἵνα ὅταν ταραχθῇ τὸ ὕδωρ βάλῃ με",
+"gloss": "I have no man to put me when the water is stirred",
+"class": "epexegetical",
+"who": "the sick man"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑγιής",
+"gloss": "well, whole"
+},
+{
+"lemma": "κράβαττος",
+"gloss": "mat"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "John.5.10a",
+"ref": "John.5.10",
+"end": "John.5.13",
+"heb": "Σάββατόν ἐστιν, ⸀καὶ οὐκ ἔξεστίν σοι ἆραι τὸν ⸀κράβαττον. … Ὁ ποιήσας με ὑγιῆ ἐκεῖνός μοι εἶπεν … ὁ δὲ ἰαθεὶς οὐκ ᾔδει τίς ἐστιν",
+"gloss": "It is a sabbath, and it is not lawful for you to take up the mat. … The one who made me well, that one said to me … but the healed man did not know who it was",
+"claim": "The Jews tell the healed man that it is the sabbath and not lawful for him to carry his mat; he answers that the one who healed him told him to; asked who, he did not know, for Jesus had withdrawn into the crowd.",
+"speaker": {
+"type": "collective",
+"name": "the Jews",
+"mediator": null
+},
+"addressee": "the healed man",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "dialogue within narrative",
+"criterion": "interrogation exchange"
+},
+"setting": "Jerusalem, sabbath.",
+"links": [
+{
+"ref": "John.5.8",
+"type": "repetition",
+"note": "Ἆρον τὸν κράβαττόν σου καὶ περιπάτει repeated",
+"to": [
+"John.5.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἔξεστιν",
+"gloss": "it is lawful"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "John.5.14a",
+"ref": "John.5.14",
+"end": "John.5.16",
+"heb": "Ἴδε ὑγιὴς γέγονας· μηκέτι ἁμάρτανε, ἵνα μὴ χεῖρόν ⸂σοί τι⸃ γένηται. … ἐδίωκον ⸂οἱ Ἰουδαῖοι τὸν Ἰησοῦν⸃ ὅτι ταῦτα ἐποίει ἐν σαββάτῳ",
+"gloss": "See, you have become well; sin no more, lest something worse happen to you. … the Jews were persecuting Jesus because he was doing these things on a sabbath",
+"claim": "Jesus finds the man in the temple and tells him to sin no more lest something worse befall him; the man tells the Jews it was Jesus who healed him, and the narrator states that for this reason the Jews persecuted Jesus, because he did these things on the sabbath.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the healed man",
+"subject": [
+"humanity",
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with warning",
+"criterion": "command with negative purpose clause, then narrator explanation"
+},
+"setting": "Temple in Jerusalem.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ χεῖρόν ⸂σοί τι⸃ γένηται",
+"gloss": "lest something worse happen to you",
+"class": "negative_purpose",
+"who": "Jesus (warning)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "χεῖρόν ⸂σοί τι",
+"note": "something worse than the thirty-eight years' illness"
+},
+"ambiguity": "The text does not say what \"something worse\" is.",
+"keyTerms": [
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+},
+{
+"lemma": "χείρων",
+"gloss": "worse"
+},
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+}
+]
+},
+{
+"id": "John.5.17a",
+"ref": "John.5.17",
+"end": "John.5.18",
+"heb": "Ὁ πατήρ μου ἕως ἄρτι ἐργάζεται κἀγὼ ἐργάζομαι. … μᾶλλον ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι ὅτι οὐ μόνον ἔλυε τὸ σάββατον, ἀλλὰ καὶ πατέρα ἴδιον ἔλεγε τὸν θεόν, ἴσον ἑαυτὸν ποιῶν τῷ θεῷ.",
+"gloss": "My father is working until now, and I am working. … the Jews were seeking all the more to kill him because not only was he loosing the sabbath, but also he was calling God his own father, making himself equal to God.",
+"claim": "Jesus answers that his Father works until now and he works; the narrator states that the Jews therefore sought all the more to kill him, because he was not only breaking the sabbath but calling God his own Father, making himself equal to God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "the Jews (as reported by the narrator)",
+"of": "Jesus",
+"ref": "John.John.5.18",
+"note": "breaking the sabbath; making himself equal to God"
+}
+],
+"subject": [
+"god_nature",
+"law",
+"history_geography"
+],
+"form": {
+"label": "saying with narrator explanation",
+"criterion": "one-line pronouncement, then διὰ τοῦτο explanation"
+},
+"setting": "Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι",
+"note": "the intent to kill increased"
+},
+"links": [
+{
+"ref": "John.7.1",
+"type": "back_reference",
+"note": "7:1 ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι repeats this",
+"to": [
+"John.7.1a"
+]
+}
+],
+"ambiguity": "The text does not mark whether \"making himself equal to God\" is the narrator's or the Jews' construal.",
+"keyTerms": [
+{
+"lemma": "ἐργάζομαι",
+"gloss": "work"
+},
+{
+"lemma": "λύω",
+"gloss": "loose, break"
+},
+{
+"lemma": "ἴσος",
+"gloss": "equal"
+}
+]
+},
+{
+"id": "John.5.19a",
+"ref": "John.5.19",
+"end": "John.5.20",
+"heb": "οὐ δύναται ὁ υἱὸς ποιεῖν ἀφ’ ἑαυτοῦ οὐδὲν ⸀ἐὰν μή τι βλέπῃ τὸν πατέρα ποιοῦντα … ὁ γὰρ πατὴρ φιλεῖ τὸν υἱὸν καὶ πάντα δείκνυσιν αὐτῷ ἃ αὐτὸς ποιεῖ, καὶ μείζονα τούτων δείξει αὐτῷ ἔργα, ἵνα ὑμεῖς θαυμάζητε.",
+"gloss": "The son cannot do anything from himself except what he sees the father doing … For the father loves the son and shows him all that he himself does, and greater works than these he will show him, in order that you may marvel.",
+"claim": "Jesus declares that the Son can do nothing of himself but only what he sees the Father doing, doing likewise whatever the Father does; for the Father loves the Son and shows him all he does, and will show him greater works than these so that they will marvel.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑμεῖς θαυμάζητε",
+"gloss": "in order that you may marvel",
+"class": "purpose",
+"who": "the Father"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μείζονα τούτων δείξει αὐτῷ ἔργα",
+"note": "greater works than the healing will be shown"
+},
+"keyTerms": [
+{
+"lemma": "υἱός",
+"gloss": "son"
+},
+{
+"lemma": "φιλέω",
+"gloss": "love"
+},
+{
+"lemma": "δείκνυμι",
+"gloss": "show"
+}
+]
+},
+{
+"id": "John.5.21a",
+"ref": "John.5.21",
+"end": "John.5.23",
+"heb": "ὥσπερ γὰρ ὁ πατὴρ ἐγείρει τοὺς νεκροὺς καὶ ζῳοποιεῖ, οὕτως καὶ ὁ υἱὸς οὓς θέλει ζῳοποιεῖ. … τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ, … ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα. ὁ μὴ τιμῶν τὸν υἱὸν οὐ τιμᾷ τὸν πατέρα",
+"gloss": "For as the father raises the dead and gives life, so also the son gives life to whom he wills. … all judgment he has given to the son, … in order that all may honour the son as they honour the father. The one not honouring the son does not honour the father",
+"claim": "Jesus declares that as the Father raises the dead and gives life, so the Son gives life to whom he wills; the Father judges no one but has given all judgment to the Son, so that all may honour the Son as they honour the Father; whoever does not honour the Son does not honour the Father who sent him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα",
+"gloss": "in order that all may honour the son as they honour the father",
+"class": "purpose",
+"who": "the Father"
+}
+],
+"keyTerms": [
+{
+"lemma": "ζῳοποιέω",
+"gloss": "give life"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "τιμάω",
+"gloss": "honour"
+}
+]
+},
+{
+"id": "John.5.24a",
+"ref": "John.5.24",
+"end": "John.5.24",
+"heb": "ὁ τὸν λόγον μου ἀκούων καὶ πιστεύων τῷ πέμψαντί με ἔχει ζωὴν αἰώνιον, καὶ εἰς κρίσιν οὐκ ἔρχεται ἀλλὰ μεταβέβηκεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν",
+"gloss": "The one hearing my word and believing the one who sent me has eternal life, and does not come into judgment but has passed over from death into life",
+"claim": "Jesus declares that whoever hears his word and believes the one who sent him has eternal life, does not come into judgment, and has passed from death to life.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"keyTerms": [
+{
+"lemma": "ζωὴ αἰώνιος",
+"gloss": "eternal life"
+},
+{
+"lemma": "μεταβαίνω",
+"gloss": "pass over"
+},
+{
+"lemma": "θάνατος",
+"gloss": "death"
+}
+]
+},
+{
+"id": "John.5.25a",
+"ref": "John.5.25",
+"end": "John.5.27",
+"heb": "ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ⸀ἀκούσουσιν τῆς φωνῆς τοῦ υἱοῦ τοῦ θεοῦ … ὥσπερ γὰρ ὁ πατὴρ ἔχει ζωὴν ἐν ἑαυτῷ, οὕτως ⸂καὶ τῷ υἱῷ ἔδωκεν⸃ ζωὴν ἔχειν ἐν ἑαυτῷ· … ἐξουσίαν ἔδωκεν ⸀αὐτῷ κρίσιν ποιεῖν, ὅτι υἱὸς ἀνθρώπου ἐστίν.",
+"gloss": "An hour is coming and now is when the dead will hear the voice of the son of God … For as the father has life in himself, so also to the son he gave to have life in himself; … authority he gave him to execute judgment, because he is son of man.",
+"claim": "Jesus declares that the hour is coming and now is when the dead will hear the voice of the Son of God and those who hear will live; as the Father has life in himself, he gave the Son to have life in himself, and gave him authority to judge because he is son of man.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι υἱὸς ἀνθρώπου ἐστίν",
+"gloss": "because he is son of man",
+"class": "causal",
+"who": "the Father (reason for giving authority to judge)"
+}
+],
+"ambiguity": "υἱὸς ἀνθρώπου is anarthrous here; the text does not explain the difference from ὁ υἱὸς τοῦ ἀνθρώπου.",
+"keyTerms": [
+{
+"lemma": "νεκρός",
+"gloss": "dead"
+},
+{
+"lemma": "φωνή",
+"gloss": "voice"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+}
+]
+},
+{
+"id": "John.5.28a",
+"ref": "John.5.28",
+"end": "John.5.29",
+"heb": "ἔρχεται ὥρα ἐν ᾗ πάντες οἱ ἐν τοῖς μνημείοις ⸀ἀκούσουσιν τῆς φωνῆς αὐτοῦ … οἱ τὰ ἀγαθὰ ποιήσαντες εἰς ἀνάστασιν ζωῆς, οἱ ⸀δὲ τὰ φαῦλα πράξαντες εἰς ἀνάστασιν κρίσεως",
+"gloss": "An hour is coming in which all those in the tombs will hear his voice … those who did the good things to a resurrection of life, but those who practised the base things to a resurrection of judgment",
+"claim": "Jesus declares that an hour is coming when all in the tombs will hear his voice and come out, those who did good to a resurrection of life and those who did evil to a resurrection of judgment.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"keyTerms": [
+{
+"lemma": "μνημεῖον",
+"gloss": "tomb"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "φαῦλος",
+"gloss": "base, evil"
+}
+]
+},
+{
+"id": "John.5.30a",
+"ref": "John.5.30",
+"end": "John.5.30",
+"heb": "Οὐ δύναμαι ἐγὼ ποιεῖν ἀπ’ ἐμαυτοῦ οὐδέν· καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν, ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός ⸀με.",
+"gloss": "I cannot do anything from myself; as I hear I judge, and my judgment is just, because I do not seek my own will but the will of the one who sent me.",
+"claim": "Jesus declares that he can do nothing of himself; he judges as he hears, and his judgment is just because he seeks not his own will but the will of the one who sent him.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "himself",
+"ref": "John.John.5.30",
+"note": "my judgment is just"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν",
+"gloss": "because I do not seek my own will",
+"class": "causal",
+"who": "Jesus"
+}
+],
+"keyTerms": [
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "just"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "John.5.31a",
+"ref": "John.5.31",
+"end": "John.5.35",
+"heb": "Ἐὰν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ, ἡ μαρτυρία μου οὐκ ἔστιν ἀληθής· … ὑμεῖς ἀπεστάλκατε πρὸς Ἰωάννην, καὶ μεμαρτύρηκε τῇ ἀληθείᾳ· … ταῦτα λέγω ἵνα ὑμεῖς σωθῆτε. … ἐκεῖνος ἦν ὁ λύχνος ὁ καιόμενος καὶ φαίνων",
+"gloss": "If I testify about myself, my testimony is not true; … you have sent to John, and he has testified to the truth; … these things I say in order that you may be saved. … That one was the lamp burning and shining",
+"claim": "Jesus declares that if he alone testified about himself his testimony would not be true; another testifies about him whose testimony he knows is true; they sent to John who testified to the truth; he does not receive testimony from a human but says this so that they may be saved; John was a burning and shining lamp in whose light they chose to rejoice for a while.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "John",
+"ref": "John.John.5.35",
+"note": "the burning and shining lamp; testified to the truth"
+},
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.5.35",
+"note": "wished to rejoice in John's light for an hour"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑμεῖς σωθῆτε",
+"gloss": "in order that you may be saved",
+"class": "purpose",
+"who": "Jesus"
+}
+],
+"links": [
+{
+"ref": "John.1.19",
+"type": "back_reference",
+"note": "ἀπεστάλκατε πρὸς Ἰωάννην recalls ἀπέστειλαν … ἵνα ἐρωτήσωσιν αὐτόν",
+"to": [
+"John.1.19a"
+]
+}
+],
+"ambiguity": "\"Another\" who testifies (v.32) is not named in v.32; vv.36-37 name the Father.",
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἀληθής",
+"gloss": "true"
+},
+{
+"lemma": "λύχνος",
+"gloss": "lamp"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: John.5.31a -> John.1.19: ἀπεστάλκατε πρὸς Ἰωάννην"
+]
+},
+{
+"id": "John.5.36a",
+"ref": "John.5.36",
+"end": "John.5.38",
+"heb": "ἐγὼ δὲ ἔχω τὴν μαρτυρίαν ⸀μείζω τοῦ Ἰωάννου, τὰ γὰρ ἔργα ἃ ⸀δέδωκέν μοι ὁ πατὴρ ἵνα τελειώσω αὐτά … μαρτυρεῖ περὶ ἐμοῦ ὅτι ὁ πατήρ με ἀπέσταλκεν … οὔτε φωνὴν αὐτοῦ ⸂πώποτε ἀκηκόατε⸃ οὔτε εἶδος αὐτοῦ ἑωράκατε",
+"gloss": "But I have the testimony greater than John's, for the works which the father has given me in order that I complete them … testify about me that the father has sent me … neither his voice have you ever heard nor his form have you seen",
+"claim": "Jesus declares that he has testimony greater than John's: the works the Father gave him to complete testify that the Father sent him; the Father himself has testified about him; they have never heard his voice or seen his form, and do not have his word abiding in them, because they do not believe the one he sent.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.5.38",
+"note": "do not have God's word abiding in them; do not believe the one he sent"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τελειώσω αὐτά",
+"gloss": "in order that I complete them",
+"class": "purpose",
+"who": "the Father"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τὴν μαρτυρίαν ⸀μείζω τοῦ Ἰωάννου",
+"note": "the testimony of the works ranked greater than John's testimony"
+},
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "εἶδος",
+"gloss": "form"
+}
+]
+},
+{
+"id": "John.5.39a",
+"ref": "John.5.39",
+"end": "John.5.40",
+"heb": "Ἐραυνᾶτε τὰς γραφάς, ὅτι ὑμεῖς δοκεῖτε ἐν αὐταῖς ζωὴν αἰώνιον ἔχειν· καὶ ἐκεῖναί εἰσιν αἱ μαρτυροῦσαι περὶ ἐμοῦ· … οὐ θέλετε ἐλθεῖν πρός με ἵνα ζωὴν ἔχητε.",
+"gloss": "You search the scriptures, because you think in them to have eternal life; and those are the ones testifying about me; … and you do not want to come to me in order that you may have life.",
+"claim": "Jesus states that they search the scriptures thinking to have eternal life in them, that these scriptures testify about him, and that they are unwilling to come to him to have life.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.5.40",
+"note": "unwilling to come to him"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ζωὴν ἔχητε",
+"gloss": "in order that you may have life",
+"class": "purpose",
+"who": "Jesus (offered)"
+}
+],
+"ambiguity": "Ἐραυνᾶτε may be indicative (\"you search\") or imperative (\"search!\"); the form is identical.",
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "ἐραυνάω",
+"gloss": "search"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+}
+]
+},
+{
+"id": "John.5.41a",
+"ref": "John.5.41",
+"end": "John.5.44",
+"heb": "δόξαν παρὰ ἀνθρώπων οὐ λαμβάνω, … ἔγνωκα ὑμᾶς ὅτι τὴν ἀγάπην τοῦ θεοῦ οὐκ ἔχετε ἐν ἑαυτοῖς. … ἐὰν ἄλλος ἔλθῃ ἐν τῷ ὀνόματι τῷ ἰδίῳ, ἐκεῖνον λήμψεσθε. … τὴν δόξαν τὴν παρὰ τοῦ μόνου θεοῦ οὐ ζητεῖτε",
+"gloss": "Glory from humans I do not receive, … I have known you, that the love of God you do not have in yourselves. … if another comes in his own name, that one you will receive. … the glory from the only God you do not seek",
+"claim": "Jesus states that he does not receive glory from humans, that he knows they do not have the love of God in themselves, that they do not receive him who came in his Father's name but would receive another coming in his own name, and asks how they can believe when they receive glory from one another and do not seek the glory from the only God.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.5.42",
+"note": "do not have the love of God in themselves; seek glory from one another"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"divergence": "v.44: some early witnesses omit θεοῦ (\"from the only one\"). Unverified.",
+"ambiguity": "\"The love of God\" may be love for God or God's love; \"another\" coming in his own name is not identified.",
+"keyTerms": [
+{
+"lemma": "δόξα",
+"gloss": "glory"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "μόνος",
+"gloss": "only"
+}
+]
+},
+{
+"id": "John.5.45a",
+"ref": "John.5.45",
+"end": "John.5.47",
+"heb": "ἔστιν ὁ κατηγορῶν ὑμῶν Μωϋσῆς, εἰς ὃν ὑμεῖς ἠλπίκατε. … εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί, περὶ γὰρ ἐμοῦ ἐκεῖνος ἔγραψεν. … εἰ δὲ τοῖς ἐκείνου γράμμασιν οὐ πιστεύετε, πῶς τοῖς ἐμοῖς ῥήμασιν πιστεύσετε;",
+"gloss": "The one accusing you is Moses, on whom you have set your hope. … For if you believed Moses, you would believe me, for about me that one wrote. … But if you do not believe his writings, how will you believe my words?",
+"claim": "Jesus states that he will not accuse them to the Father; Moses, in whom they hope, accuses them; if they believed Moses they would believe him, for Moses wrote about him; if they do not believe Moses' writings, they will not believe his words.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the Jews (5:16-18)",
+"evaluations": [
+{
+"evaluator": "Jesus",
+"of": "his hearers",
+"ref": "John.John.5.46",
+"note": "do not believe Moses' writings"
+}
+],
+"subject": [
+"the_text"
+],
+"form": {
+"label": "discourse",
+"criterion": "extended first-person speech of Jesus with Ἀμὴν ἀμὴν λέγω ὑμῖν formulae and explanatory γάρ"
+},
+"setting": "Jerusalem, at a feast of the Jews, after the sabbath healing; addressed to the Jews who were persecuting him (5:16-18).",
+"ambiguity": "No specific passage of Moses is named.",
+"keyTerms": [
+{
+"lemma": "κατηγορέω",
+"gloss": "accuse"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "γράμμα",
+"gloss": "writing"
+}
+]
+},
+{
+"id": "John.6.1a",
+"ref": "John.6.1",
+"end": "John.6.4",
+"heb": "ἀπῆλθεν ὁ Ἰησοῦς πέραν τῆς θαλάσσης τῆς Γαλιλαίας τῆς Τιβεριάδος … ὅτι ⸀ἐθεώρουν τὰ σημεῖα ἃ ἐποίει ἐπὶ τῶν ἀσθενούντων … ἦν δὲ ἐγγὺς τὸ πάσχα, ἡ ἑορτὴ τῶν Ἰουδαίων.",
+"gloss": "Jesus went away across the sea of Galilee, of Tiberias … because they were seeing the signs which he was doing on the sick … And the Passover was near, the feast of the Jews.",
+"claim": "The narrator states that Jesus crossed the Sea of Galilee (of Tiberias), a large crowd following because they saw the signs he did on the sick; he went up the mountain and sat with his disciples; the Passover was near.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative setting",
+"criterion": "Μετὰ ταῦτα transition with place and time notices"
+},
+"setting": "Across the Sea of Galilee, on the mountain; near Passover.",
+"metaCandidate": "Sea of Tiberias, named after Tiberias founded by Herod Antipas c. 20 CE (Josephus).",
+"keyTerms": [
+{
+"lemma": "θάλασσα",
+"gloss": "sea"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "πάσχα",
+"gloss": "Passover"
+}
+]
+},
+{
+"id": "John.6.5a",
+"ref": "John.6.5",
+"end": "John.6.9",
+"heb": "Πόθεν ⸀ἀγοράσωμεν ἄρτους ἵνα φάγωσιν οὗτοι; … τοῦτο δὲ ἔλεγεν πειράζων αὐτόν, αὐτὸς γὰρ ᾔδει τί ἔμελλεν ποιεῖν. … Διακοσίων δηναρίων ἄρτοι οὐκ ἀρκοῦσιν αὐτοῖς ἵνα ⸀ἕκαστος βραχύ ⸀τι λάβῃ. … πέντε ἄρτους κριθίνους καὶ δύο ὀψάρια",
+"gloss": "Where shall we buy loaves so that these may eat? … This he was saying testing him, for he himself knew what he was about to do. … Two hundred denarii of loaves are not enough for them that each might take a little. … five barley loaves and two fish",
+"claim": "Jesus asks Philip where they might buy bread for the crowd to eat, which the narrator says he asked to test him, knowing what he would do; Philip says two hundred denarii of bread would not suffice; Andrew mentions a boy with five barley loaves and two fish.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "Philip",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative dialogue",
+"criterion": "question, narrator aside, answers"
+},
+"setting": "The mountain across the sea.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα φάγωσιν οὗτοι",
+"gloss": "in order that these may eat",
+"class": "purpose",
+"who": "Jesus (question)"
+},
+{
+"marker": "other",
+"heb": "τοῦτο δὲ ἔλεγεν πειράζων αὐτόν",
+"gloss": "this he said testing him",
+"class": "purpose",
+"who": "Jesus"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ⸀ἕκαστος βραχύ ⸀τι λάβῃ",
+"gloss": "that each might take a little",
+"class": "purpose",
+"who": "Philip (hypothetical)"
+}
+],
+"metaCandidate": "Denarius as a day's wage and bread prices in Roman Palestine.",
+"keyTerms": [
+{
+"lemma": "ἄρτος",
+"gloss": "bread, loaf"
+},
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "δηνάριον",
+"gloss": "denarius"
+}
+]
+},
+{
+"id": "John.6.10a",
+"ref": "John.6.10",
+"end": "John.6.13",
+"heb": "Ποιήσατε τοὺς ἀνθρώπους ἀναπεσεῖν … οἱ ἄνδρες τὸν ἀριθμὸν ⸀ὡς πεντακισχίλιοι … εὐχαριστήσας ⸀διέδωκεν τοῖς ἀνακειμένοις … Συναγάγετε τὰ περισσεύσαντα κλάσματα, ἵνα μή τι ἀπόληται. … ἐγέμισαν δώδεκα κοφίνους κλασμάτων",
+"gloss": "Make the people recline … the men, in number about five thousand … having given thanks he distributed to those reclining … Gather the fragments left over, so that nothing may be lost. … they filled twelve baskets of fragments",
+"claim": "The narrator states that Jesus had the people sit on the grass, about five thousand men; he took the loaves, gave thanks and distributed them and the fish as much as they wanted; when filled he told the disciples to gather the leftovers so nothing would be lost, and they filled twelve baskets from the five barley loaves.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "miracle narrative",
+"criterion": "command, action, result with numbers"
+},
+"setting": "The mountain.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μή τι ἀπόληται",
+"gloss": "so that nothing may be lost",
+"class": "negative_purpose",
+"who": "Jesus"
+}
+],
+"links": [
+{
+"ref": "Mark.6.44",
+"type": "repetition",
+"note": "πεντακισχίλιοι ἄνδρες; Mark 6:43 δώδεκα κοφίνων κλάσματα",
+"to": [
+"Mark.6.39a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+},
+{
+"lemma": "κλάσμα",
+"gloss": "fragment"
+},
+{
+"lemma": "κόφινος",
+"gloss": "basket"
+}
+]
+},
+{
+"id": "John.6.14a",
+"ref": "John.6.14",
+"end": "John.6.15",
+"heb": "Οὗτός ἐστιν ἀληθῶς ὁ προφήτης ὁ ἐρχόμενος εἰς τὸν κόσμον. … μέλλουσιν ἔρχεσθαι καὶ ἁρπάζειν αὐτὸν ἵνα ⸀ποιήσωσιν βασιλέα ἀνεχώρησεν ⸀πάλιν εἰς τὸ ὄρος αὐτὸς μόνος",
+"gloss": "This is truly the prophet who is coming into the world. … they were about to come and seize him in order to make [him] king, he withdrew again to the mountain himself alone",
+"claim": "The people, seeing the sign, say he is truly the prophet coming into the world; Jesus, knowing they intended to seize him to make him king, withdrew again to the mountain alone.",
+"speaker": {
+"type": "collective",
+"name": "the people",
+"mediator": null
+},
+"addressee": "one another",
+"evaluations": [
+{
+"evaluator": "the people",
+"of": "Jesus",
+"ref": "John.John.6.14",
+"note": "truly the prophet coming into the world"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "reaction speech and withdrawal"
+},
+"setting": "The mountain.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀ποιήσωσιν βασιλέα",
+"gloss": "in order to make [him] king",
+"class": "purpose",
+"who": "the people"
+}
+],
+"ambiguity": "\"The prophet\" is not further identified.",
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "βασιλεύς",
+"gloss": "king"
+},
+{
+"lemma": "ἁρπάζω",
+"gloss": "seize"
+}
+]
+},
+{
+"id": "John.6.16a",
+"ref": "John.6.16",
+"end": "John.6.21",
+"heb": "θεωροῦσιν τὸν Ἰησοῦν περιπατοῦντα ἐπὶ τῆς θαλάσσης … Ἐγώ εἰμι, μὴ φοβεῖσθε. … εὐθέως ⸂ἐγένετο τὸ πλοῖον⸃ ἐπὶ τῆς γῆς εἰς ἣν ὑπῆγον",
+"gloss": "They behold Jesus walking on the sea … I am; do not be afraid. … immediately the boat came to be at the land to which they were going",
+"claim": "The narrator states that at evening the disciples set out by boat for Capernaum in the dark with a strong wind; after about twenty-five or thirty stadia they saw Jesus walking on the sea and were afraid; he said \"I am; do not fear\"; they wanted to take him in, and at once the boat was at the land.",
+"speaker": {
+"type": "christ",
+"name": "Jesus",
+"mediator": null
+},
+"addressee": "the disciples",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "miracle narrative with self-identification",
+"criterion": "night-sea setting; Ἐγώ εἰμι formula"
+},
+"setting": "On the Sea of Galilee at night.",
+"links": [
+{
+"ref": "Mark.6.50",
+"type": "repetition",
+"note": "ἐγώ εἰμι· μὴ φοβεῖσθε",
+"to": [
+"Mark.6.47a"
+]
+},
+{
+"ref": "Matt.14.27",
+"type": "repetition",
+"note": "ἐγώ εἰμι· μὴ φοβεῖσθε",
+"to": [
+"Matt.14.25a"
+]
+}
+],
+"ambiguity": "Ἐγώ εἰμι may be identification (\"it is I\") or absolute; the text gives no predicate.",
+"keyTerms": [
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "ἐγώ εἰμι",
+"gloss": "I am"
+}
+]
+}
+]

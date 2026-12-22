@@ -1,0 +1,3898 @@
+[
+ {
+  "id": "Bar.1.1a",
+  "ref": "Bar.1.1",
+  "end": "Bar.1.2",
+  "heb": "οὗτοι οἱ λόγοι τοῦ βιβλίου οὓς ἔγραψεν B αροὺχ υἱὸς Νηρίου υἱοῦ Μαασαίου υἱοῦ Σεδεκίου υἱοῦ Ἀσαδίου υἱοῦ Χελκίου ἐν Βαβυλῶνι … ἐν τῷ ἔτει τῷ πέμπτῳ ἐν ἑβδόμῃ τοῦ μηνός, ἐν τῷ καιρῷ ᾧ ἔλαβον οἱ Χαλδαῖοι τὴν Ἰερουσαλὴμ καὶ ἐνέπρησαν αὐτὴν ἐν πυρί",
+  "gloss": "these are the words of the book which Baruch son of Nerias son of Maasaias ... wrote in Babylon, in the fifth year, on the seventh of the month, at the time when the Chaldeans took Jerusalem and burned it with fire",
+  "claim": "The book designates itself as the words of a book written by Baruch son of Nerias, with a five-generation pedigree, in Babylon in the fifth year, on the seventh of the month, at the time the Chaldeans took and burned Jerusalem.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of the book",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "book",
+   "authorship",
+   "jerusalem",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "Βαβυλών",
+    "gloss": "Babylon"
+   }
+  ],
+  "form": {
+   "label": "superscription",
+   "criterion": "third-person heading naming the book's words, author, place and date before narrative"
+  },
+  "setting": "Babylon, after the Chaldean capture and burning of Jerusalem; book sent from the exiles in Babylon to Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.32.12",
+    "type": "callback",
+    "note": "same name and pedigree: Baruch son of Neriah son of Mahseiah (ברוך בן נריה בן מחסיה)"
+   },
+   {
+    "ref": "2Kgs.25.9",
+    "type": "callback",
+    "note": "burning of Jerusalem by the Chaldeans: וישרף את בית יהוה ... באש"
+   }
+  ],
+  "divergence": "The month name is missing after ἐν ἑβδόμῃ τοῦ μηνός; 'fifth year' has no stated era (unverified).",
+  "metaCandidate": "Babylonian Chronicles (capture of Jerusalem 597, destruction 587/586)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: author's name printed split 'B αροὺχ'; the date formula lacks a month, so the year reference is uncertain."
+  }
+ },
+ {
+  "id": "Bar.1.3a",
+  "ref": "Bar.1.3",
+  "end": "Bar.1.4",
+  "heb": "ἀνέγνω Βαροὺχ τοὺς λόγους τοῦ βιβλίου τούτου ἐν ὼσὶν Ἰεχονίου υἱοῦ Ἰωακεὶμ βασιλέως Ἰούδα … πάντων τῶν κατοικούντων ἐν Βαβυλῶνι ἐπὶ ποταμοί Σούδ",
+  "gloss": "and Baruch read the words of this book in the ears of Jechonias son of Joakim king of Judah ... all those dwelling in Babylon by the river Soud",
+  "claim": "The narrator states that Baruch read the book aloud to Jechonias king of Judah, the nobles, sons of kings, elders and all the people from small to great living in Babylon by the river Soud.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of the book",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "book",
+   "reading",
+   "king",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀναγινώσκω",
+    "gloss": "read aloud"
+   },
+   {
+    "lemma": "ὠτίον/οὖς",
+    "gloss": "ear"
+   },
+   {
+    "lemma": "Ἰεχονίας",
+    "gloss": "Jechonias"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "third-person aorist narrative chain ('καὶ ἀνέγνω')"
+  },
+  "setting": "Babylon, river Soud; assembly of the Judean exiles with their exiled king",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.36.10",
+    "type": "callback",
+    "note": "public reading of Baruch's scroll 'in the ears of all the people': ויקרא ברוך בספר ... באזני כל העם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Babylonian ration tablets naming Jehoiachin (Ya'ukinu) king of Judah in Babylon",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR damage in 'ὼσὶν', 'βίδλον', 'όσὶν', 'ἐὼσὶ', 'Κσὶ', 'ποταμοί'; river Soud is otherwise unknown to me."
+  }
+ },
+ {
+  "id": "Bar.1.5a",
+  "ref": "Bar.1.5",
+  "end": "Bar.1.9",
+  "heb": "ἔκλαιον καὶ ἐνήστευον καὶ ηὔχοντο ἐναντίον Κυρίου … συνήγαγον ἀργύριον … ἐν τῷ λαβεῖν αὐτὸν τὰ σκεύη οἵκου Κυρίου τὰ ἐξενεχθέντα ἐκ τοῦ ναοῦ ἀποστρέψαι εἰς γῆν Ἰούδα, … μετὰ τὸ ἀποικίσαι Ναβουχοδονοσὸρ βασιλέα Βαβυλῶνος τὸν Ἰεχονίαν καὶ τοὺς ἄρχοντας καὶ τοὺς δεσμώτας καὶ τοὺς δυνατοὺς καὶ τὸν λαὸν τῆς γῆς ἀπὸ Ἰερουσαλήμ",
+  "gloss": "they wept and fasted and prayed before the Lord ... gathered silver ... when he took the vessels of the house of the Lord carried out of the temple, to return them to the land of Judah ... after Nabouchodonosor king of Babylon exiled Jechonias ... from Jerusalem",
+  "claim": "The narrator states that the exiles wept, fasted, prayed and collected silver, sent it to Joakim the priest and the people in Jerusalem, at the time 'he' took the temple vessels to return them to Judah on the tenth of Siwan, silver vessels made by Sedekias, after Nebuchadnezzar had deported Jechonias, the officials, captives, nobles and people of the land.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of the book",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "fasting",
+   "temple",
+   "vessel",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σκεῦος",
+    "gloss": "vessel"
+   },
+   {
+    "lemma": "ἀργύριον",
+    "gloss": "silver"
+   },
+   {
+    "lemma": "ἀποικίζω",
+    "gloss": "deport"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "third-person aorist narrative chain with temporal infinitives"
+  },
+  "setting": "Babylon and Jerusalem; Siwan (month), after the deportation of Jechonias",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Kgs.24.14",
+    "type": "callback",
+    "note": "deportation of Jehoiachin with officials and the people of the land: ויגל את כל ירושלם ואת כל השרים"
+   },
+   {
+    "ref": "Jer.27.16",
+    "type": "callback",
+    "note": "return of the vessels of the house of YHWH from Babylon: כלי בית יהוה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Babylonian Chronicle (Nebuchadnezzar's capture of Jerusalem and deportation of the king, 597)",
+  "ambiguity": "αὐτὸν in 1.8 may be Baruch or Joakim the priest; 'Sedekias' as maker of silver vessels is not elsewhere stated.",
+  "flag": {
+   "reason": "Joakim son of Chelkias 'the priest' (1.7) and Sedekias making the silver vessels have no explicit parallel; OCR 'εὺρεθέντας', 'ἡδύνατο'."
+  }
+ },
+ {
+  "id": "Bar.1.10a",
+  "ref": "Bar.1.10",
+  "end": "Bar.1.12",
+  "heb": "Ἰδοὺ ἀπεστείλαμεν πρὸς ὑμᾶς ἀργύριον … προσεύξασθε περὶ τῆς ζωῆς Ναβουχοδονοσὸρ βασιλέως Βαβυλῶνος καὶ εἰς ζωὴν Βαλτασάρ υἱοῦ αὐτοῦ, ἵνα ὥσιν αἱ ἡμέραι αὐτῶν ὡς αἱ ἡμέραι τοῦ οὐρανοῦ ἐπὶ τῆς γῆς … ζησόμεθα ὑπὸ τὴν σκιὰν Ναβουχοδονοσὸρ βασιλέως Βαβυλῶνος",
+  "gloss": "behold, we have sent to you silver ... pray for the life of Nabouchodonosor king of Babylon and for the life of Baltasar his son, so that their days may be as the days of heaven upon the earth ... we shall live under the shadow of Nabouchodonosor king of Babylon",
+  "claim": "The exiles ask Jerusalem to buy burnt offerings, sin offerings, incense and grain offering ('manna') for the altar of the Lord, and to pray for the life of Nebuchadnezzar and of Baltasar his son so that their days may be as the days of heaven; the Lord will then give strength and they will live and serve under their shadow and find favour.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "Joakim the priest and the people in Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "prayer",
+   "sacrifice",
+   "king",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προσεύχομαι",
+    "gloss": "pray"
+   },
+   {
+    "lemma": "ὁλοκαύτωμα",
+    "gloss": "burnt offering"
+   },
+   {
+    "lemma": "σκιά",
+    "gloss": "shadow"
+   }
+  ],
+  "form": {
+   "label": "letter instruction",
+   "criterion": "direct speech introduced by 'Καὶ εἶπαν', imperatives to the recipients"
+  },
+  "setting": "Babylon, after the Chaldean capture and burning of Jerusalem; book sent from the exiles in Babylon to Jerusalem",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἵνα ὥσιν αἱ ἡμέραι αὐτῶν ὡς αἱ ἡμέραι τοῦ οὐρανοῦ ἐπὶ τῆς γῆς",
+    "gloss": "so that their days may be as the days of heaven upon the earth",
+    "class": "purpose",
+    "who": "the exiles (the aim of the requested prayer)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.11.21",
+    "type": "callback",
+    "note": "same phrase 'as the days of heaven upon the earth': כימי השמים על הארץ"
+   },
+   {
+    "ref": "Jer.29.7",
+    "type": "callback",
+    "note": "command to pray for the place of exile: והתפללו בעדה אל יהוה"
+   },
+   {
+    "ref": "Dan.5.2",
+    "type": "callback",
+    "note": "Belshazzar presented as son of Nebuchadnezzar: נבוכדנצר אבוהי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Nabonidus Chronicle and Nabonidus Cylinder (Belshazzar as son of Nabonidus)",
+  "ambiguity": "μάννα here denotes a grain offering (Hebrew minchah transliterated), not the wilderness food.",
+  "flag": null
+ },
+ {
+  "id": "Bar.1.13a",
+  "ref": "Bar.1.13",
+  "end": "Bar.1.14",
+  "heb": "προσεύξασθε περὶ ἡμῶν πρὸς Κύριον τὸν θεὸν ἡμῶν, ὅτι ἡμάρτομεν … Καὶ ἀναγνώσεσθε τὸ βιβλίον τοῦτο ὃ ἀπεστείλαμεν πρὸς ὑμᾶς ἐξαγορεῦσαι ἐν οἴκῳ Κυρίου ἐν ἡμέρᾳ ἑορτῆς καὶ ἐν ἡμέραις καιροῦ",
+  "gloss": "pray for us to the Lord our God, because we have sinned ... and you shall read this book which we have sent to you, to make confession in the house of the Lord on a feast day and on days of the season",
+  "claim": "The exiles ask prayer for themselves because they sinned and the Lord's anger has not turned away to this day, and instruct that the book they send be read as confession in the house of the Lord on feast days and appointed days.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "Joakim the priest and the people in Jerusalem",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "the exiles",
+    "ref": "Bar.1.13",
+    "note": "'ἡμάρτομεν' — they declare themselves sinners under the Lord's anger"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "book",
+   "confession",
+   "feast",
+   "sin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βιβλίον",
+    "gloss": "book"
+   },
+   {
+    "lemma": "ἐξαγορεύω",
+    "gloss": "confess"
+   },
+   {
+    "lemma": "ἑορτή",
+    "gloss": "feast"
+   }
+  ],
+  "form": {
+   "label": "letter instruction",
+   "criterion": "direct speech with imperative and future-imperatival 'ἀναγνώσεσθε'"
+  },
+  "setting": "Babylon, after the Chaldean capture and burning of Jerusalem; book sent from the exiles in Babylon to Jerusalem",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ἐξαγορεῦσαι",
+    "gloss": "to make confession",
+    "class": "purpose",
+    "who": "the exiles (purpose of the public reading)"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.1.15a",
+  "ref": "Bar.1.15",
+  "end": "Bar.1.18",
+  "heb": "ἐρεῖτε ῷ κυρίῳ θεῷ ἡμῶν ἡ δικαιοσύνη, ἡμῖν δὲ αἰσχύνη τῶν προσώπων ὡς ἡ ἡμέρα αὕτη … ὧν ἡμάρτομεν ἔναντι Κυρίου … ἠπειθήσαμεν αὐτῷ, καὶ οὐκ ἠκούσαμεν τῆς φωνῆς Κυρίου θεοῦ ἡμῶν",
+  "gloss": "and you shall say: to the Lord our God, righteousness; but to us shame of faces as this day ... in that we sinned before the Lord ... and disobeyed him and did not hear the voice of the Lord our God",
+  "claim": "The confession to be spoken assigns righteousness to the Lord and shame to the men of Judah, Jerusalem's inhabitants, kings, rulers, priests, prophets and fathers, because they sinned, disobeyed and did not walk in the ordinances the Lord set before them.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord (confession to be recited in Jerusalem)",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "the Lord",
+    "ref": "Bar.1.15",
+    "note": "righteousness belongs to the Lord"
+   },
+   {
+    "evaluator": "the exiles",
+    "of": "kings, rulers, priests, prophets and fathers of Judah",
+    "ref": "Bar.1.16",
+    "note": "included in the shame of those who sinned"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "confession",
+   "sin",
+   "righteousness",
+   "shame"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δικαιοσύνη",
+    "gloss": "righteousness"
+   },
+   {
+    "lemma": "αἰσχύνη",
+    "gloss": "shame"
+   },
+   {
+    "lemma": "ἀπειθέω",
+    "gloss": "disobey"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "first-person plural confession introduced by 'ἐρεῖτε', 'we sinned' formula"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Dan.9.7",
+    "type": "repetition",
+    "note": "near-verbatim: לך אדני הצדקה ולנו בשת הפנים כיום הזה"
+   },
+   {
+    "ref": "Dan.9.8",
+    "type": "repetition",
+    "note": "list 'למלכינו לשרינו ולאבתינו' with 'אשר חטאנו לך'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: 1.15 prints 'ῷ κυρίῳ' for 'τῷ κυρίῳ'."
+  }
+ },
+ {
+  "id": "Bar.1.19a",
+  "ref": "Bar.1.19",
+  "end": "Bar.1.22",
+  "heb": "ἀπὸ τῆς ἡμέρας ἧς ἐξήγαγεν Κύριος τοὺς πατέρας ἡμῶν ἐκ γῆς Αἰγύπτου καὶ ἕως τῆς ἡμέρας ταύτης ἥμεθα ἀπειθοῦντες πρὸς Κύριον θεὸν ἡμῶν … ἡ ἀρὰ ὴν συνέταξεν Κύριος τῷ Μωυσῆ παιδὶ αὐτοῦ … κατὰ πάντας τοὺς λόγους τῶν προφητῶν … ἐργάζεσθαι θεοῖς ἑτέροις",
+  "gloss": "from the day the Lord brought our fathers out of the land of Egypt until this day we have been disobedient to the Lord our God ... the curse which the Lord ordained to Moses his servant ... according to all the words of the prophets ... to serve other gods",
+  "claim": "The confession states that from the Exodus until now they disobeyed the Lord, so that the evils and the curse the Lord ordained through Moses clung to them, that they did not hear the words of the prophets he sent, and that each followed his evil heart to serve other gods.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "the exiles and their fathers",
+    "ref": "Bar.1.19",
+    "note": "disobedient from the Exodus to this day"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography",
+   "the_text"
+  ],
+  "topics": [
+   "confession",
+   "curse",
+   "prophet",
+   "idolatry"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀρά",
+    "gloss": "curse"
+   },
+   {
+    "lemma": "ἀπειθέω",
+    "gloss": "disobey"
+   },
+   {
+    "lemma": "προφήτης",
+    "gloss": "prophet"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "first-person plural confession with historical retrospect"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.28.15",
+    "type": "back_reference",
+    "note": "the curse 'ordained to Moses': ובאו עליך כל הקללות האלה"
+   },
+   {
+    "ref": "Dan.9.11",
+    "type": "repetition",
+    "note": "the curse written in the law of Moses poured out: האלה ... הכתובה בתורת משה"
+   },
+   {
+    "ref": "Exod.3.8",
+    "type": "formula",
+    "note": "'a land flowing with milk and honey': ארץ זבת חלב ודבש"
+   },
+   {
+    "ref": "Dan.9.6",
+    "type": "repetition",
+    "note": "'we did not listen to your servants the prophets': ולא שמענו אל עבדיך הנביאים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: 'ὴν', 'ἡ ἐξήγαγεν', 'όέουσαν'."
+  }
+ },
+ {
+  "id": "Bar.2.1a",
+  "ref": "Bar.2.1",
+  "end": "Bar.2.5",
+  "heb": "ἔστησεν Κύριος τὸν κόγον αὐτοῦ ὃν ἐλάλησεν ἐφʼ ἡμᾶς … οὐκ ἐποιήθη ὑποκάτω παντὸς τοῦ οὐρανοῦ καθὰ ἐποίησεν ἐν Ἰερουσαλήμ, κατὰ τὰ γεγραμμένα ἐν τῷ νόμῳ Μωυσῆ … τοῦ φαγεῖν ἡμᾶς ἄνθρωπον σάρκας υἱοῦ αὐτοῦ καὶ ἄνθρωπον σάρκας θυγατρὸς αὐτοῦ … ἐγενήθησαν ὑποκάτω καὶ οὐκ ἐπάνω, ὅτι ἡμάρτομεν Κυρίῳ θεῷ ἡμῶν",
+  "gloss": "and the Lord established his word which he spoke against us ... there was not done under the whole heaven as he did in Jerusalem, according to the things written in the law of Moses, that we should eat, a man the flesh of his son and a man the flesh of his daughter ... they became beneath and not above, because we sinned against the Lord our God",
+  "claim": "The confession states that the Lord fulfilled the word he spoke against Israel's judges, kings and rulers; that nothing under heaven was done like what he did in Jerusalem, as written in the law of Moses, so that parents ate their children; that he made them subject to surrounding kingdoms, beneath and not above, because they sinned.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "siege",
+   "curse",
+   "law",
+   "sin"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἵστημι",
+    "gloss": "establish"
+   },
+   {
+    "lemma": "γράφω",
+    "gloss": "write"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "first-person plural confession citing what is written"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὅτι ἡμάρτομεν Κυρίῳ θεῷ ἡμῶν",
+    "gloss": "because we sinned against the Lord our God",
+    "class": "causal",
+    "who": "the Lord (reason for the subjection, as the exiles state it)"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οὐκ ἐποιήθη ὑποκάτω παντὸς τοῦ οὐρανοῦ καθὰ ἐποίησεν ἐν Ἰερουσαλήμ",
+   "note": "what the Lord did in Jerusalem is said to surpass anything done under all heaven"
+  },
+  "links": [
+   {
+    "ref": "Dan.9.12",
+    "type": "repetition",
+    "note": "near-verbatim: ויקם את דבריו ... אשר לא נעשתה תחת כל השמים כאשר נעשתה בירושלם"
+   },
+   {
+    "ref": "Deut.28.53",
+    "type": "back_reference",
+    "note": "'as written in the law of Moses': ואכלת ... בשר בניך ובנתיך"
+   },
+   {
+    "ref": "Lev.26.29",
+    "type": "back_reference",
+    "note": "ואכלתם בשר בניכם ובשר בנתיכם"
+   },
+   {
+    "ref": "Deut.28.13",
+    "type": "callback",
+    "note": "inverted 'above and not beneath': למעלה ולא תהיה למטה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "2.4 'εἰς ὀνειδισμὸν Κύριος ἐκεῖ' appears to have lost words (probably 'where the Lord scattered them'); OCR 'κόγον', 'τὺν', 'κιὶ'."
+  }
+ },
+ {
+  "id": "Bar.2.6a",
+  "ref": "Bar.2.6",
+  "end": "Bar.2.10",
+  "heb": "Τῷ κυρίῳ θεῷ ἡμῶν ἡ δικαιοσύνη … ἐγρηγόρησεν Κύριος ἐπὶ τοῖς κακοῖς, καὶ ἐπήγαγε Κύριος ἐφʼ ἡμᾶς, ὅτι δίκαιος ὁ κύριος ἐπὶ πάντα τὰ ἔργα αὐτοῦ ἄ ἐνετείλατο ἡμῖν",
+  "gloss": "to the Lord our God, righteousness ... and the Lord kept watch over the evils, and the Lord brought them upon us, because the Lord is righteous in all his works which he commanded us",
+  "claim": "The confession repeats that righteousness is the Lord's and shame theirs; all the evils the Lord spoke came upon them; they did not entreat the Lord to turn from their evil thoughts; the Lord watched over the evils and brought them because he is righteous in all his works; they did not obey his ordinances.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "the Lord",
+    "ref": "Bar.2.9",
+    "note": "righteous in all his works"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "righteousness",
+   "judgment",
+   "sin",
+   "confession"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δίκαιος",
+    "gloss": "righteous"
+   },
+   {
+    "lemma": "γρηγορέω",
+    "gloss": "keep watch"
+   },
+   {
+    "lemma": "πρόσταγμα",
+    "gloss": "ordinance"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "first-person plural confession with refrain repeated from 1.15"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "ὅτι δίκαιος ὁ κύριος ἐπὶ πάντα τὰ ἔργα αὐτοῦ",
+    "gloss": "because the Lord is righteous in all his works",
+    "class": "causal",
+    "who": "the Lord (reason the exiles give for his bringing the evils)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Bar.1.15",
+    "type": "repetition",
+    "note": "refrain 'τῷ κυρίῳ θεῷ ἡμῶν ἡ δικαιοσύνη, ἡμῖν δὲ ... αἰσχύνη τῶν προσώπων'"
+   },
+   {
+    "ref": "Dan.9.14",
+    "type": "repetition",
+    "note": "near-verbatim: וישקד יהוה על הרעה ויביאה עלינו כי צדיק יהוה אלהינו על כל מעשיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "2.9 'ἃ ἐνετείλατο ἡμῖν' ('which he commanded us') attached to 'works' is syntactically awkward; OCR 'ἐδεἡθημεν', 'πρόσαωπον'."
+  }
+ },
+ {
+  "id": "Bar.2.11a",
+  "ref": "Bar.2.11",
+  "end": "Bar.2.15",
+  "heb": "Κύριε ὁ θεὸς Ἰσραήλ, ὸς ἐξήγαγες τὸν λαόν σου ἐκ γῆς Αἰγύπτου ἐν χειρὶ κραταιῷ, ἐν σημείοις καὶ ἐν τέρασιν καὶ ἐν δυνάμει μεγάλῃ καὶ ἐν βραχίονι ὑψηλῷ, καὶ ἐποίησας σεαυτῷ ὄνομα ὡς ἡ ἡμέρα αὕτη … ἡμάρτομεν, ἡσεββήσαμεν, ἠδικήσαμεν … ἐξελοῦ ἡμᾶς ἕνεκεν σοῦ … ἴνα γνῷ πᾶσα ἡ γῆ ὅτι σὺ Κύριος ὁ θεὸς ἡμῶν, ὅτι τὸ ὄνομά σου ἐπεκλήθη ἐπὶ Ἰσραὴλ",
+  "gloss": "Lord God of Israel, who brought your people out of the land of Egypt with a strong hand, with signs and wonders and great power and a high arm, and made yourself a name as this day ... we sinned, acted impiously, did wrong ... deliver us for your own sake ... so that all the earth may know that you are the Lord our God, that your name was called upon Israel",
+  "claim": "The exiles address the Lord who brought Israel out of Egypt and made himself a name, confess sin, ask that his anger turn because few are left among the nations, and ask deliverance for his own sake and favour before their captors, so that all the earth may know he is the Lord their God, since his name is called on Israel.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "exodus",
+   "name",
+   "prayer",
+   "deliverance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   },
+   {
+    "lemma": "ἐξάγω",
+    "gloss": "bring out"
+   },
+   {
+    "lemma": "ἐξαιρέω",
+    "gloss": "deliver"
+   }
+  ],
+  "form": {
+   "label": "petition",
+   "criterion": "vocative 'Κύριε' with imperatives and motive clauses"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἴνα γνῷ πᾶσα ἡ γῆ ὅτι σὺ Κύριος ὁ θεὸς ἡμῶν",
+    "gloss": "so that all the earth may know that you are the Lord our God",
+    "class": "purpose",
+    "who": "the Lord (the aim the exiles set before him)"
+   },
+   {
+    "marker": "other",
+    "heb": "ἕνεκεν σοῦ",
+    "gloss": "for your own sake",
+    "class": "causal",
+    "who": "the Lord"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Dan.9.15",
+    "type": "repetition",
+    "note": "near-verbatim: אשר הוצאת את עמך מארץ מצרים ביד חזקה ותעש לך שם כיום הזה חטאנו רשענו"
+   },
+   {
+    "ref": "Deut.26.8",
+    "type": "formula",
+    "note": "'with a strong hand ... signs and wonders': ביד חזקה ובזרע נטויה ... ובאתות ובמפתים"
+   },
+   {
+    "ref": "Dan.9.19",
+    "type": "repetition",
+    "note": "'for your sake ... your name is called': למענך ... כי שמך נקרא"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "ἵνα at 2.15 is printed 'ἴνα' (OCR accent) and so is not in the markers file; recorded here anyway."
+  }
+ },
+ {
+  "id": "Bar.2.16a",
+  "ref": "Bar.2.16",
+  "end": "Bar.2.18",
+  "heb": "Κύριε, κάτιδε ἐκ τοῦ οἴκου τοῦ ἁγίου σου καὶ ἐννόησον εἰς ἡμᾶς· κλῖνον, Κύριε, τὸ οὗς σου καὶ ἄκουσον … οὐχ οἱ τεθνηκότες ἐν τῷ ᾅδῃ, ὧν ἐλήμφθη τὸ πνεῦμα αὐτῶν ἀπὸ τῶν σπλάγχνοων αὐτῶν, δώσουσιν δόξαν καὶ δικαίωμα τῷ κυρίῳ … ἡ ψυχὴ ἡ πεινῶσα δώσουσίν σοι δόξαν καὶ δικαιοσύνην",
+  "gloss": "Lord, look down from your holy house and consider us; incline, Lord, your ear and hear ... not the dead in Hades, whose breath has been taken from their inwards, will give glory and justice to the Lord ... the hungry soul will give you glory and righteousness",
+  "claim": "The exiles ask the Lord to look from his holy house and hear, arguing that the dead in Hades do not give him glory, but the grieving, bowed, weak and hungry living soul does.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "reality"
+  ],
+  "topics": [
+   "death",
+   "praise",
+   "prayer"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ᾅδης",
+    "gloss": "Hades"
+   },
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "ψυχή",
+    "gloss": "soul"
+   }
+  ],
+  "form": {
+   "label": "petition",
+   "criterion": "imperatives with motive clause contrasting dead and living"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.26.15",
+    "type": "repetition",
+    "note": "'look down from your holy dwelling': השקיפה ממעון קדשך"
+   },
+   {
+    "ref": "Ps.115.17",
+    "type": "callback",
+    "note": "the dead do not praise: לא המתים יהללו יה"
+   },
+   {
+    "ref": "Isa.37.17",
+    "type": "repetition",
+    "note": "'incline, YHWH, your ear and hear; open your eyes and see': הטה יהוה אזנך ושמע פקח ... עיניך וראה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "2.18 'ἐπὶ τὸ μέγεθος, ὃ βαδίζει κύπτον' is obscure ('grieving greatly'?); OCR 'σπλάγχνοων'."
+  }
+ },
+ {
+  "id": "Bar.2.19a",
+  "ref": "Bar.2.19",
+  "end": "Bar.2.20",
+  "heb": "ὅτι οὐκ ἐπὶ τὰ δικαιώματα τῶν πατέρων ἡμῶν καὶ τῶν βασιλέων ἡμῶν ἡμεῖς καταβάλλομεν τὸν ἔλεον κατὰ πρόσωπόν σου, Κύριε ὁ θεὸς ἡμῶν … ὅτι ἐνῆκας τὸν θυμόν σου καὶ τὴν ὀργήν σου εἰς ἡμᾶς, καθάπερ ἐλάλησας ἐν χειρὶ τῶν παίδων σου τῶν προφητῶν",
+  "gloss": "for not on the righteous deeds of our fathers and of our kings do we lay down our plea for mercy before you, Lord our God, for you sent your wrath and anger upon us, as you spoke by the hand of your servants the prophets",
+  "claim": "The exiles state that they present their plea not on the merits of their fathers and kings, and that the Lord sent his anger on them as he had spoken through his servants the prophets.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "the_text",
+   "god_purposes"
+  ],
+  "topics": [
+   "mercy",
+   "prophet",
+   "anger"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔλεος",
+    "gloss": "mercy"
+   },
+   {
+    "lemma": "δικαίωμα",
+    "gloss": "righteous deed"
+   },
+   {
+    "lemma": "παῖς",
+    "gloss": "servant"
+   }
+  ],
+  "form": {
+   "label": "petition",
+   "criterion": "motive clauses introduced by ὅτι"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Dan.9.18",
+    "type": "repetition",
+    "note": "near-verbatim: לא על צדקתינו אנחנו מפילים תחנונינו לפניך"
+   },
+   {
+    "ref": "Dan.9.10",
+    "type": "formula",
+    "note": "'by the hand of his servants the prophets': ביד עבדיו הנביאים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.2.21a",
+  "ref": "Bar.2.21",
+  "end": "Bar.2.23",
+  "heb": "Οὕτως εἶπεν Κύριος Κλίνατε τὸν ὥμον ὑμῶν καὶ ἐργάσασθε τῷ βασιλεῖ Βαβυλῶνος, καὶ καθίσατε ἐπὶ τὴν γῆν ἣν δέδωκα τοῖς πατράσιν ὑμῶν … ἐκλείψειν ποιήσω ἐκ πόλεων Ἰούδα καὶ ἔξωθεν Ἰερουσαλὴμ φωνὴν εὐφροσύνης καὶ φωνὴν χαρμοσύνης, φωνὴν νυμφίου καὶ φωνὴν νύμφης",
+  "gloss": "thus said the Lord: bend your shoulder and work for the king of Babylon, and remain on the land which I gave to your fathers ... I will make to cease from the cities of Judah and from outside Jerusalem the voice of gladness and the voice of joy, the voice of bridegroom and the voice of bride",
+  "claim": "The Lord, as quoted from the prophets, commanded submission to the king of Babylon in order to remain on the land given to the fathers, and declared that if they did not obey he would silence the voices of joy and of bridegroom and bride in Judah and make the land desolate.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": "the prophets (as quoted by the exiles)"
+  },
+  "addressee": "Judah and Jerusalem (quoted oracle)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "prophecy",
+   "king",
+   "land",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐργάζομαι",
+    "gloss": "serve, work"
+   },
+   {
+    "lemma": "ὦμος",
+    "gloss": "shoulder"
+   },
+   {
+    "lemma": "ἄβατος",
+    "gloss": "desolate"
+   }
+  ],
+  "form": {
+   "label": "oracle quotation",
+   "criterion": "messenger formula 'Οὕτως εἶπεν Κύριος' with conditional threat"
+  },
+  "setting": "Prayer of the exiles quoting an earlier prophetic word",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.27.12",
+    "type": "quotation",
+    "note": "'bring your necks under the yoke of the king of Babylon and serve him': הביאו את צואריכם בעל מלך בבל ועבדו"
+   },
+   {
+    "ref": "Jer.7.34",
+    "type": "quotation",
+    "note": "near-verbatim: והשבתי מערי יהודה ומחצות ירושלם קול ששון וקול שמחה קול חתן וקול כלה"
+   },
+   {
+    "ref": "Jer.27.11",
+    "type": "quotation",
+    "note": "remaining on its land: והנחתיו על אדמתו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.2.24a",
+  "ref": "Bar.2.24",
+  "end": "Bar.2.26",
+  "heb": "καὶ ἔστησας τοὺς λόγους σου οὓ ς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν … ἔστιν ἐξεριμμένα τῷ καύματι τῆς ἡμέρας καὶ τῷ παγετῷ τῆς νυκτός … διὰ πονηρίαν οἴκου Ἰσραὴλ καὶ οἴκου Ἰούδα",
+  "gloss": "and you established your words which you spoke by the hands of your servants the prophets, that the bones of our kings and the bones of our fathers be brought out of their place ... they lie cast out to the heat of the day and the frost of the night ... because of the wickedness of the house of Israel and the house of Judah",
+  "claim": "The exiles state that because they did not obey, the Lord fulfilled his prophetic words: the bones of their kings and fathers were taken from their place and exposed to heat and frost, people died by famine, sword and 'sending', and the house called by his name was made as it is now because of the wickedness of Israel and Judah.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "prophecy",
+   "fulfillment",
+   "temple",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἵστημι",
+    "gloss": "establish, fulfil"
+   },
+   {
+    "lemma": "ὀστέον",
+    "gloss": "bone"
+   },
+   {
+    "lemma": "πονηρία",
+    "gloss": "wickedness"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "second-person address recounting fulfilled words"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ πονηρίαν οἴκου Ἰσραὴλ",
+    "gloss": "because of the wickedness of the house of Israel",
+    "class": "causal",
+    "who": "the Lord (reason for the temple's fate, as the exiles state it)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.8.1",
+    "type": "fulfillment",
+    "note": "bones of kings brought out: יוציאו את עצמות מלכי יהודה"
+   },
+   {
+    "ref": "Jer.36.30",
+    "type": "callback",
+    "note": "exposed 'to the heat by day and the frost by night': לחרב ביום ולקרח בלילה"
+   },
+   {
+    "ref": "Jer.7.14",
+    "type": "callback",
+    "note": "the house called by my name: הבית אשר נקרא שמי עליו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "ἐν ἀποστολῇ (2.25) 'by sending' is uncertain in sense (exile? pestilence?); OCR 'ὴκούσαμεν', 'οὓ ς', 'όομφαίᾳ', 'ἐξεριμμένα'."
+  }
+ },
+ {
+  "id": "Bar.2.27a",
+  "ref": "Bar.2.27",
+  "end": "Bar.2.29",
+  "heb": "Καὶ ἐποίησας εἰς ἡμᾶς, Κύριε ὁ θεὸς ἡμῶν, κατὰ πᾶσαν ἐπιεικίαν σου καὶ κατὰ πάντα οἰκτειρμόν σου τὸν μέγαν … καθὰ ἐλάλησας ἐν χειρὶ παιδός σου Μωυσῆ, ἐν ἡμέρᾳ ἐντειλαμένου σου αὐτῷ γράψαι τὸν νόμον σου ἐναντίον υἱῶν Ἰσραὴλ … Ἐὰν μὴ ἀκούσητε τῆς φωνῆς μου. εί μὴν ἡ βόμβησις ἡ μεγάλη ἡ πολλὴ αὕτη ἀποστρέψει εἰς μικρὰν ἐν τοῖς ἔθνεσιν οὗ διασπερῶ αὐτοὺς ἐκεῖ",
+  "gloss": "and you have dealt with us, Lord our God, according to all your gentleness and all your great compassion, as you spoke by the hand of your servant Moses on the day you commanded him to write your law before the sons of Israel, saying: if you do not hear my voice, surely this great, numerous swarm will turn into a small one among the nations where I will scatter them",
+  "claim": "The exiles state that the Lord has treated them with gentleness and great compassion, as he spoke through Moses when he commanded him to write the law: if they did not hear his voice, the great multitude would be reduced to few among the nations where he would scatter them.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "the Lord",
+    "ref": "Bar.2.27",
+    "note": "acts with all gentleness and great compassion"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "god_nature",
+   "law"
+  ],
+  "topics": [
+   "law",
+   "mercy",
+   "exile",
+   "writing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιείκεια",
+    "gloss": "gentleness"
+   },
+   {
+    "lemma": "οἰκτιρμός",
+    "gloss": "compassion"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "βόμβησις",
+    "gloss": "buzzing swarm"
+   }
+  ],
+  "form": {
+   "label": "penitential prayer",
+   "criterion": "second-person recital with embedded divine speech ('λέγων')"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.28.62",
+    "type": "back_reference",
+    "note": "'you will be left few in number': ונשארתם במתי מעט"
+   },
+   {
+    "ref": "Deut.31.24",
+    "type": "back_reference",
+    "note": "Moses writing the words of the law: ככלות משה לכתב את דברי התורה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "βόμβησις ('buzzing') for the multitude is a rare word; OCR 'εί μὴν' for εἰ μήν; the person shifts from 'you' to 'them' within the quoted speech."
+  }
+ },
+ {
+  "id": "Bar.2.30a",
+  "ref": "Bar.2.30",
+  "end": "Bar.2.33",
+  "heb": "ὅτι ἔγνων ὅτι οὐ μὴ ἀκούσωσίν μου, ὅτι λαὸς σκληροτράχηλός ἐστιν … γνώσονται ὅτι ἐγὼ Κύριος ὁ θεὸς αὐτῶν. καὶ δώσω αὐτοῖς καρδίαν καὶ ὥτα ἀκούοντα … ἀποστρέψουσιν ἀπὸ τοῦ νώτου αὐτῶν τοῦ σκληροῦ",
+  "gloss": "for I knew that they would not hear me, for it is a stiff-necked people ... they shall know that I am the Lord their God, and I will give them a heart and ears that hear ... they shall turn from their hard back",
+  "claim": "The Lord, in the speech given through Moses as the exiles quote it, says he knew the people would not hear because they are stiff-necked, but that in the land of exile they will return to their heart, know that he is the Lord their God, receive from him a heart and hearing ears, praise him, remember his name and turn from their stubbornness, remembering their fathers' sin.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": "Moses (as quoted by the exiles)"
+  },
+  "addressee": "Israel (quoted speech)",
+  "evaluations": [
+   {
+    "evaluator": "the Lord",
+    "of": "Israel",
+    "ref": "Bar.2.30",
+    "note": "'λαὸς σκληροτράχηλός ἐστιν' — a stiff-necked people"
+   }
+  ],
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "repentance",
+   "heart",
+   "exile",
+   "self-identification"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "καρδία",
+    "gloss": "heart"
+   },
+   {
+    "lemma": "σκληροτράχηλος",
+    "gloss": "stiff-necked"
+   },
+   {
+    "lemma": "ἐπιστρέφω",
+    "gloss": "return"
+   }
+  ],
+  "form": {
+   "label": "divine speech quotation",
+   "criterion": "first-person divine future statements with 'ἐγὼ Κύριος' self-identification"
+  },
+  "setting": "Quoted promise within the exiles' prayer, located 'in the land of their exile'",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.30.1",
+    "type": "callback",
+    "note": "returning to the heart in exile: והשבת אל לבבך בכל הגוים"
+   },
+   {
+    "ref": "Jer.24.7",
+    "type": "callback",
+    "note": "'I will give them a heart to know that I am YHWH': ונתתי להם לב לדעת אתי כי אני יהוה"
+   },
+   {
+    "ref": "Exod.32.9",
+    "type": "formula",
+    "note": "'a stiff-necked people': עם קשה ערף"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Whether the whole of 2.29-35 is presented as said to Moses or as later promise is not marked; the exiles introduce it as spoken by Moses' hand (2.28).",
+  "flag": null
+ },
+ {
+  "id": "Bar.2.34a",
+  "ref": "Bar.2.34",
+  "end": "Bar.2.35",
+  "heb": "καὶ ἀποστρέψαω αὐτοὺς εἰς τὴν γῆν ἣν μοσα τοῖς πατράσιν αὐτῶν, τῷ Ἀβραὰμ καὶ τῷ Ἰσαὰκ καὶ τῷ Ἰακώβ … στήσω αὐτοῖς διαθήκην αἰώνιον τοῦ εἶναί με αὐτοῖς εἰς θεόν, καὶ αὐτοὶ ἔσονταί μοι εἰς λαόν· καὶ οὐ κινήσω ἔτι τὸν λαόν μου Ἰσραήλ ἀπὸ τῆς γῆς ἧς ἔδωκα αὐτοῖς",
+  "gloss": "and I will return them to the land which I swore to their fathers, to Abraham and to Isaac and to Jacob ... I will set up for them an everlasting covenant, that I be their God and they shall be my people; and I will no longer move my people Israel from the land which I gave them",
+  "claim": "The Lord, as quoted, promises to bring Israel back to the land sworn to Abraham, Isaac and Jacob, to multiply them, to establish an everlasting covenant to be their God and they his people, and never again to remove Israel from the land.",
+  "speaker": {
+   "type": "god",
+   "name": "the Lord",
+   "mediator": "Moses (as quoted by the exiles)"
+  },
+  "addressee": "Israel (quoted speech)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "covenant",
+   "land",
+   "restoration",
+   "oath"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διαθήκη",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "αἰώνιος",
+    "gloss": "everlasting"
+   },
+   {
+    "lemma": "ὄμνυμι",
+    "gloss": "swear"
+   }
+  ],
+  "form": {
+   "label": "divine speech quotation",
+   "criterion": "first-person divine future promises"
+  },
+  "setting": "Quoted promise within the exiles' prayer",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "τοῦ εἶναί με αὐτοῖς εἰς θεόν",
+    "gloss": "that I be God to them",
+    "class": "purpose",
+    "who": "the Lord (purpose of the covenant)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.32.40",
+    "type": "callback",
+    "note": "everlasting covenant: וכרתי להם ברית עולם"
+   },
+   {
+    "ref": "Gen.50.24",
+    "type": "formula",
+    "note": "land sworn to Abraham, Isaac and Jacob: נשבע לאברהם ליצחק וליעקב"
+   },
+   {
+    "ref": "Amos.9.15",
+    "type": "callback",
+    "note": "not uprooted again from the land I gave: ולא ינתשו עוד מעל אדמתם אשר נתתי להם"
+   },
+   {
+    "ref": "Jer.31.33",
+    "type": "formula",
+    "note": "'I will be their God and they shall be my people': והייתי להם לאלהים והמה יהיו לי לעם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἀποστρέψαω', 'μοσα' (for ὤμοσα), 'πλῆθύνω'."
+  }
+ },
+ {
+  "id": "Bar.3.1a",
+  "ref": "Bar.3.1",
+  "end": "Bar.3.3",
+  "heb": "ψυχὴ ἐν στενοῖς καὶ πνεῦμα ἀκηδιῶν κέκραγεν πρὸς σέ … ἄκουσον, Κύριε, καὶ ἐλέησον, ὅτι ἡμάρτομεν ἐναντίον σου … ὅτι σὺ καθήμενος τὸν αἰῶνα",
+  "gloss": "a soul in distress and a weary spirit has cried out to you ... hear, Lord, and have mercy, for we have sinned before you ... for you sit enthroned for ever",
+  "claim": "The exiles cry to the Lord Almighty, God of Israel, from distress, asking him to hear and have mercy because they have sinned, contrasting his eternal enthronement with their perishing for ever.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord Almighty, God of Israel",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "mercy",
+   "eternity"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "παντοκράτωρ",
+    "gloss": "Almighty"
+   },
+   {
+    "lemma": "κάθημαι",
+    "gloss": "sit enthroned"
+   },
+   {
+    "lemma": "ἐλεέω",
+    "gloss": "have mercy"
+   }
+  ],
+  "form": {
+   "label": "petition",
+   "criterion": "vocative with imperatives and ὅτι-motive clauses"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lam.5.19",
+    "type": "callback",
+    "note": "'you, YHWH, sit enthroned for ever': אתה יהוה לעולם תשב"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: 'ΙΙαντοκράτωρ' and 'ἀπολ. λύμενοι'."
+  }
+ },
+ {
+  "id": "Bar.3.4a",
+  "ref": "Bar.3.4",
+  "end": "Bar.3.8",
+  "heb": "ἄκουσον δὴ τῆς προσευχῆς τῶν τεθνηκότων Ἰσραὴλ … μὴ μνησθῇς ἀδικιῶν πατέρων ἡμῶν … διὰ τοῦτο ἔδωκας τὸν φόβον σου ἐπὶ καρδίαν ἡμῶν καὶ ἐπικαλεῖσθαι τὸ ὄνομά σου … οὗ διέσπειρας ἡμᾶς ἐκεῖ εἰς ὀνειδισμὸν καὶ εἰς ἀρὰν καὶ εἰς ὄφλησιν",
+  "gloss": "hear now the prayer of the dead of Israel ... do not remember the iniquities of our fathers ... for this reason you put your fear in our heart, also to call upon your name ... where you scattered us, for reproach and for curse and for penalty",
+  "claim": "The exiles ask the Lord to hear the prayer of 'the dead of Israel', not to remember the fathers' iniquities but his own hand and name; they say he put his fear in their heart so that they would call on his name, that they will praise him in exile having put away their fathers' iniquity, and that they are scattered for reproach, curse and penalty.",
+  "speaker": {
+   "type": "collective",
+   "name": "the exiles in Babylon",
+   "mediator": null
+  },
+  "addressee": "the Lord Almighty, God of Israel",
+  "evaluations": [
+   {
+    "evaluator": "the exiles",
+    "of": "their fathers",
+    "ref": "Bar.3.8",
+    "note": "'ἀπέστησαν ἀπὸ Κυρίου' — they turned away from the Lord"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "prayer",
+   "fear",
+   "name",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φόβος",
+    "gloss": "fear"
+   },
+   {
+    "lemma": "ἐπικαλέω",
+    "gloss": "call upon"
+   },
+   {
+    "lemma": "ἀδικία",
+    "gloss": "iniquity"
+   }
+  ],
+  "form": {
+   "label": "petition",
+   "criterion": "imperatives and ὅτι-motive clauses"
+  },
+  "setting": "Prayer of confession the exiles send to Jerusalem to be read in the house of the Lord (1.14)",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ τοῦτο ἔδωκας τὸν φόβον σου ἐπὶ καρδίαν ἡμῶν καὶ ἐπικαλεῖσθαι τὸ ὄνομά σου",
+    "gloss": "for this reason you gave your fear upon our heart, and (so as) to call on your name",
+    "class": "purpose",
+    "who": "the Lord (as the exiles state it)"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "τῶν τεθνηκότων Ἰσραὴλ ('the dead of Israel') is often explained as a misreading of a Hebrew 'men of Israel' (unverified).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "'the dead of Israel' (3.4) praying is odd and may reflect a translation error; 3.7 'καὶ ἐπικαλεῖσθαι' syntax loose; OCR 'ΠΓαντοκράτωρ', 'δοὺ' for ἰδοὺ."
+  }
+ },
+ {
+  "id": "Bar.3.9a",
+  "ref": "Bar.3.9",
+  "end": "Bar.3.13",
+  "heb": "Ἄκουε, Ἰσραήλ, ἐντολὰς ζωῆς, ἐνωτίσασθε γνῶναι φρόνησιν … τί ὅτι ἐν γῆ τῶν ἐχθρῶν εἶ … ἐνκατέλιπες τὴν πηγὴν τῆς σοφίας … τῆ ὁδῷ τοῦ θεοῦ εἰ ἐπορεύθης, κατήκεις ἂν ἐν εἰρήνῃ τὸν αἰῶνα",
+  "gloss": "hear, Israel, commandments of life; give ear to know prudence ... why is it that you are in the land of enemies ... you have forsaken the fountain of wisdom; if you had walked in the way of God, you would dwell in peace for ever",
+  "claim": "An unnamed voice summons Israel to hear the commandments of life and asks why Israel has grown old in enemy land, defiled with the dead and counted with those in Hades: it has forsaken the fountain of wisdom, and had it walked in God's way it would dwell in peace for ever.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [
+   {
+    "evaluator": "the speaker",
+    "of": "Israel",
+    "ref": "Bar.3.12",
+    "note": "has forsaken the fountain of wisdom"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "wisdom",
+   "commandment",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐντολή",
+    "gloss": "commandment"
+   },
+   {
+    "lemma": "σοφία",
+    "gloss": "wisdom"
+   },
+   {
+    "lemma": "πηγή",
+    "gloss": "fountain"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "imperative summons 'Ἄκουε, Ἰσραήλ', rhetorical questions, parallel lines"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.6.4",
+    "type": "formula",
+    "note": "'Hear, Israel': שמע ישראל"
+   },
+   {
+    "ref": "Jer.2.13",
+    "type": "callback",
+    "note": "forsaking the fountain: אתי עזבו מקור מים חיים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The speaker of 3.9-4.4 is not named; the book's heading ascribes its words to Baruch.",
+  "flag": null
+ },
+ {
+  "id": "Bar.3.14a",
+  "ref": "Bar.3.14",
+  "end": "Bar.3.19",
+  "heb": "μάθε ποῦ ἐστιν φρόνησις, ποῦ ἐστιν ἰσχύς, ποῦ ἐστιν σύνεσις, τοῦ γνῶναι ἄμα ποῦ ἐστιν μακροβίωσις καὶ ζωή … τίς εὗρεν τὸν τόπον αὐτῆς … χοῦ εἰσιν οἱ ἄρχοντες τῶν ἐθνῶν … ἠφανίσθησαν καὶ εἰς ἄδου κατέβησαν",
+  "gloss": "learn where is prudence, where is strength, where is understanding, to know at the same time where is length of life and life ... who has found her place ... where are the rulers of the nations ... they vanished and went down to Hades",
+  "claim": "The speaker urges Israel to learn where prudence, strength, understanding, long life, light and peace are; asks who has found wisdom's place; and says the rulers of nations, hunters of birds and hoarders of silver and gold, in whom men trusted, vanished to Hades and others rose in their place.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "reality"
+  ],
+  "topics": [
+   "wisdom",
+   "wealth",
+   "death",
+   "ruler"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "φρόνησις",
+    "gloss": "prudence"
+   },
+   {
+    "lemma": "θησαυρός",
+    "gloss": "treasure"
+   },
+   {
+    "lemma": "ἀφανίζω",
+    "gloss": "vanish"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "rhetorical questions 'ποῦ / τίς' in parallel lines"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Job.28.12",
+    "type": "callback",
+    "note": "'where is wisdom ... and where is the place of understanding': והחכמה מאין תמצא ואי זה מקום בינה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'χοῦ' for ποῦ (3.16); 3.18 lacks a main verb."
+  }
+ },
+ {
+  "id": "Bar.3.20a",
+  "ref": "Bar.3.20",
+  "end": "Bar.3.23",
+  "heb": "υεώτεροι ἴδον φῶς καὶ κατήκησαν ἐπὶ τῆς γῆς, ὁδὸν δὲ ἐπιστήμης οὐκ ἔγνωσαν … οὐδὲ ἠκούσθη ἐν Χαναὰν οὐδὲ ὄφθη ἐν οἰμᾶν … οἵ τε υἱοὶ Ἅγαρ οἱ ἐκζητοῦντες τὴν σύνεσιν οἱ ἐπὶ γῆς, οἱ ἔμποροι τῆς Μερρὰν καὶ Θαιμάν, καὶ οἱ μυθολόγοι καὶ οἱ ἐκζητηταὶ τῆς συνέσεως, ὁδὸν δὲ σοφίας οὐκ ἔγνωσαν οὐδὲ ἐμνήσθησαν τὰς τρίβους αὐτῆς",
+  "gloss": "younger ones saw light and dwelt on the earth, but the way of knowledge they did not know ... she was not heard of in Chanaan nor seen in Thaiman ... the sons of Hagar who seek understanding on the earth, the merchants of Merran and Thaiman, the story-tellers and seekers of understanding, did not know the way of wisdom nor remember her paths",
+  "claim": "The speaker states that later generations, Canaan, Teman, the sons of Hagar, the merchants of Merran and Teman, and the myth-tellers and seekers of understanding did not know the way of wisdom.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "wisdom",
+   "nation",
+   "trade"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιστήμη",
+    "gloss": "knowledge"
+   },
+   {
+    "lemma": "μυθολόγος",
+    "gloss": "story-teller"
+   },
+   {
+    "lemma": "ἔμπορος",
+    "gloss": "merchant"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "parallel negated clauses listing peoples"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.49.7",
+    "type": "callback",
+    "note": "wisdom associated with Teman: האין עוד חכמה בתימן"
+   },
+   {
+    "ref": "Job.28.13",
+    "type": "callback",
+    "note": "wisdom not found in the land of the living: ולא תמצא בארץ החיים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Assyrian and North Arabian records of Hagarene (Hagaranu) and Temanite traders",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'υεώτεροι', 'τπόρρω' and 'οἰμᾶν' (for Θαιμάν, by the parallel in 3.23); Merran is unidentified."
+  }
+ },
+ {
+  "id": "Bar.3.24a",
+  "ref": "Bar.3.24",
+  "end": "Bar.3.28",
+  "heb": "Ὠ Ἰσραήλ, ὡς μέγας ὁ οἶκος τοῦ θεοῦ … ἐκεῖ ἐγεννήθησαν οἱ γίγαντες οἱ ὀνομαστοὶ ἀπʼ ἀρχῆς γενόμενοι, εὐμεγέθεις, ἐπιστάμενοι πόλεμον … οὐ τούτους ἐξελέξατο ὁ θεός … ἀπώλοντο διὰ τὴν ἀβουλίαν αὐτῶν",
+  "gloss": "O Israel, how great is the house of God ... there were born the giants, famous from the beginning, of great stature, skilled in war; God did not choose these ... they perished through their lack of counsel",
+  "claim": "The speaker exclaims how great and immeasurable God's house is, and states that the renowned giants of old, tall and skilled in war, were born there, but God did not choose them nor give them the way of knowledge, and they perished for lack of prudence.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "giant",
+   "wisdom",
+   "election"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "γίγας",
+    "gloss": "giant"
+   },
+   {
+    "lemma": "ἐκλέγομαι",
+    "gloss": "choose"
+   },
+   {
+    "lemma": "ἀβουλία",
+    "gloss": "lack of counsel"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "exclamation 'ὡς μέγας' followed by narrative examples in parallel lines"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.6.4",
+    "type": "callback",
+    "note": "giants 'of renown' from of old: הנפלים ... הגברים אשר מעולם אנשי השם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "'The house of God' may denote the cosmos or the temple; the text does not specify.",
+  "flag": {
+   "reason": "OCR '6δὸν' for ὁδὸν (3.27)."
+  }
+ },
+ {
+  "id": "Bar.3.29a",
+  "ref": "Bar.3.29",
+  "end": "Bar.3.31",
+  "heb": "τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ ἔλαβεν αὐτήν, καὶ κατεβίβασεν αὐτὴν ἐκ τῶν νεφελῶν … τίς διέβη πέραν τῆς θαλάσσης … οὐκ ἔστιν ὁ γινώσκων τὴν ὁδὸν αὐτῆς",
+  "gloss": "who went up into heaven and took her and brought her down from the clouds? who crossed beyond the sea ... there is no one who knows her way",
+  "claim": "The speaker asks who has ascended to heaven or crossed the sea to obtain wisdom and answers that no one knows her way or considers her path.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "reality"
+  ],
+  "topics": [
+   "wisdom",
+   "heaven",
+   "sea"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σοφία (implied αὐτήν)",
+    "gloss": "wisdom"
+   },
+   {
+    "lemma": "ἀναβαίνω",
+    "gloss": "go up"
+   },
+   {
+    "lemma": "τρίβος",
+    "gloss": "path"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "rhetorical questions in parallel lines"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.30.12",
+    "type": "callback",
+    "note": "near-verbatim: מי יעלה לנו השמימה ויקחה לנו"
+   },
+   {
+    "ref": "Deut.30.13",
+    "type": "callback",
+    "note": "מי יעבר לנו אל עבר הים ויקחה לנו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.3.32a",
+  "ref": "Bar.3.32",
+  "end": "Bar.3.35",
+  "heb": "ἄλλο ὁ εἰδὸς τὰ πάντα γινώσκει αὐτήν, ἐξεῦρεν αὐτὴν τῇ συνέσει αὐτοῦ … ὁ ἀποστέλλων τὸ φῶς καὶ πορεύεται, ἐκάλεσεν αὐτό, καὶ ὑπήκουσεν αὐτῷ τρόμῳ … ἐκάλεσεν αὐτούς, καὶ εἶπον Πάρεσμεν",
+  "gloss": "but the one who knows all things knows her; he found her out by his understanding ... the one who sends the light and it goes, he called it and it obeyed him with trembling ... he called them and they said: here we are",
+  "claim": "The speaker states that the one who knows all knows wisdom and found her by his understanding; he established the earth for ever and filled it with animals, sends the light which obeys him, and calls the stars, which answer 'here we are' and shine gladly for their maker.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "reality"
+  ],
+  "topics": [
+   "creation",
+   "wisdom",
+   "star",
+   "light"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σύνεσις",
+    "gloss": "understanding"
+   },
+   {
+    "lemma": "ἀστήρ",
+    "gloss": "star"
+   },
+   {
+    "lemma": "κατασκευάζω",
+    "gloss": "establish"
+   }
+  ],
+  "form": {
+   "label": "hymn",
+   "criterion": "participial predications of God in parallel lines"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Job.28.23",
+    "type": "callback",
+    "note": "God understands her way: אלהים הבין דרכה והוא ידע את מקומה"
+   },
+   {
+    "ref": "Isa.40.26",
+    "type": "callback",
+    "note": "calls the host by name: לכלם בשם יקרא"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἄλλο' for ἀλλʼ (3.32)."
+  }
+ },
+ {
+  "id": "Bar.3.36a",
+  "ref": "Bar.3.36",
+  "end": "Bar.3.38",
+  "heb": "οὗτος ὁ θεὸς ἡμῶν, οὐ λογισθήσεται ἕτερος πρὸς αὐτόν … ἐξεῦρεν πᾶσαν ὁδὸν ἐπιστήμης. καὶ ἔδωκεν αὐτὴν Ἰακὼβ τῷ παιδὶ αὐτοῦ καὶ Ἰσραὴλ τῷ ἠγαπημένα ὑπʼ αὐτοῦ … μετὰ τοῦτο ἐπὶ τῆς γῆς ὤφθη, καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη",
+  "gloss": "this is our God; no other shall be reckoned beside him; he found out every way of knowledge and gave it to Jacob his servant and to Israel beloved by him; after this upon the earth she/he appeared and lived among men",
+  "claim": "The speaker declares that this is Israel's God, with whom no other compares; he found the whole way of knowledge and gave it to Jacob his servant and Israel his beloved, and afterwards it appeared on earth and lived among humans.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "wisdom",
+   "election",
+   "monotheism"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐπιστήμη",
+    "gloss": "knowledge"
+   },
+   {
+    "lemma": "λογίζομαι",
+    "gloss": "reckon"
+   },
+   {
+    "lemma": "συναναστρέφομαι",
+    "gloss": "live among"
+   }
+  ],
+  "form": {
+   "label": "hymn",
+   "criterion": "declarative predication 'οὗτος ὁ θεὸς ἡμῶν' with aorist narrative clauses"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "οὐ λογισθήσεται ἕτερος πρὸς αὐτόν",
+   "note": "no other is reckoned in comparison with God"
+  },
+  "links": [
+   {
+    "ref": "Isa.46.9",
+    "type": "callback",
+    "note": "incomparability: אני אל ואין עוד אלהים ואפס כמוני"
+   },
+   {
+    "ref": "Isa.44.2",
+    "type": "callback",
+    "note": "'Jacob my servant ... Jeshurun whom I chose': עבדי יעקב"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The subject of ὤφθη and συνανεστράφη in 3.38 is unexpressed: the antecedent may be the 'way of knowledge' (wisdom, the feminine αὐτήν of 3.37) or God.",
+  "flag": {
+   "reason": "3.37 OCR 'ἠγαπημένα' for ἠγαπημένῳ; 3.38 subject uncertain."
+  }
+ },
+ {
+  "id": "Bar.4.1a",
+  "ref": "Bar.4.1",
+  "end": "Bar.4.4",
+  "heb": "Αὕτη ἡ βίβλος τῶν προσταγμάτων τοῦ θεοῦ, καὶ ὁ νόμος ὁ ὑπάρχααον εἰς τὸν αἰώνα· πάντες οἵ κρατοῦντες αὐτὴν, εἰς ζωήν· οἱ δὲ καταλείποντες αὐτὴν ἀποθανοῦνται … μὴ δῷς ἑτέρῳ τὴν δόξαν σου … μακάριοί ἐσμεν, Ἰσραήλ, ὅτι τὰ ἀρεστὰ τοῦ θεοῦ ἡμῖν γνωστά ἐστιν",
+  "gloss": "she is the book of the commandments of God and the law that endures for ever; all who hold her fast come to life, but those who forsake her will die ... do not give your glory to another ... blessed are we, Israel, for what is pleasing to God is known to us",
+  "claim": "The speaker identifies wisdom with the book of God's commandments and the eternal law: those who hold to it live and those who forsake it die; Jacob is called to return and take hold of it, not to give its glory to a foreign nation, and Israel is declared blessed because it knows what pleases God.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Israel",
+  "evaluations": [
+   {
+    "evaluator": "the speaker",
+    "of": "Israel",
+    "ref": "Bar.4.4",
+    "note": "'μακάριοί ἐσμεν' — blessed because God's will is known to them"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "law",
+   "book",
+   "life",
+   "wisdom"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "βίβλος",
+    "gloss": "book"
+   },
+   {
+    "lemma": "πρόσταγμα",
+    "gloss": "commandment"
+   },
+   {
+    "lemma": "νόμος",
+    "gloss": "law"
+   },
+   {
+    "lemma": "μακάριος",
+    "gloss": "blessed"
+   }
+  ],
+  "form": {
+   "label": "wisdom poem",
+   "criterion": "identification formula 'Αὕτη ἡ βίβλος' with imperatives and beatitude"
+  },
+  "setting": "Poem addressed to Israel in exile (3.10 'in the land of enemies')",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Sir.24.23",
+    "type": "callback",
+    "note": "wisdom identified with the book and the law: βίβλος διαθήκης θεοῦ ὑψίστου, νόμον"
+   },
+   {
+    "ref": "Deut.30.15",
+    "type": "callback",
+    "note": "life and death set before Israel: את החיים ואת הטוב ואת המות"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ὑπάρχααον'."
+  }
+ },
+ {
+  "id": "Bar.4.5a",
+  "ref": "Bar.4.5",
+  "end": "Bar.4.8",
+  "heb": "λαός μου, μνημόσυνον Ἰσραήλ … ἐπράθητε τοῖς ἔθνεσιν οὐκ εἰς ἀπώλειαν, διὰ δὲ τὸ παροργίσαι ὑμᾶς τὸν θεόν, παρεδόθητε τοῖς ὑπεναντίοις … θύσαντες δαιμονίοις καὶ οὐ θεῷ … ἐλυπήσατε δὴ καὶ τὴν ἐκθρέψασαν ὑμᾶς Ἰερουσαλήμ",
+  "gloss": "take courage, my people, memorial of Israel; you were sold to the nations not for destruction, but because you angered God you were handed over to the adversaries ... sacrificing to demons and not to God ... you grieved also Jerusalem who reared you",
+  "claim": "The speaker encourages the people: they were sold to the nations not for destruction but handed to enemies because they angered God, provoking their maker by sacrificing to demons and not to God, forgetting the eternal God who nourished them and grieving Jerusalem who reared them.",
+  "speaker": {
+   "type": "human",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "the people of Israel in exile",
+  "evaluations": [
+   {
+    "evaluator": "the speaker",
+    "of": "Israel",
+    "ref": "Bar.4.7",
+    "note": "provoked their maker by sacrificing to demons"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "exile",
+   "idolatry",
+   "demon",
+   "comfort"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δαιμόνιον",
+    "gloss": "demon"
+   },
+   {
+    "lemma": "παροργίζω",
+    "gloss": "provoke to anger"
+   },
+   {
+    "lemma": "θαρσέω",
+    "gloss": "take courage"
+   }
+  ],
+  "form": {
+   "label": "consolation",
+   "criterion": "imperative of encouragement followed by γάρ-explanations"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ δὲ τὸ παροργίσαι ὑμᾶς τὸν θεόν",
+    "gloss": "but because you provoked God to anger",
+    "class": "causal",
+    "who": "God (reason for handing Israel over)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.32.17",
+    "type": "callback",
+    "note": "near-verbatim: יזבחו לשדים לא אלה"
+   },
+   {
+    "ref": "Deut.32.18",
+    "type": "callback",
+    "note": "forgetting the God who bore you: ותשכח אל מחללך"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "Speaker of 4.5-8 is unnamed; 'my people' suggests a prophetic voice.",
+  "flag": {
+   "reason": "OCR 'Ραρσεῖτε' for Θαρσεῖτε and 'ἐπελάθεοθκ ¹' for ἐπελάθεσθε."
+  }
+ },
+ {
+  "id": "Bar.4.9a",
+  "ref": "Bar.4.9",
+  "end": "Bar.4.13",
+  "heb": "ἴδεν γὰρ τὴν ἐπελθοῦσαν ὑμῖν ὀργὴν παρὰ τοῦ θεοῦ, καὶ εἶπεν Ἀκούσατε, αἱ πάροικοι Σειών, ἐπήγαγέν μοι ὁ θεὸς πένθος μέγα … μηδεὶς ἐπιχαιρέτω μοι τῇ χήρε καὶ καταλειφθείσῃ ὑπὸ πολλῶν· ἠρημώθην διὰ τὰς ἁμαρτίας τῶν τέκνων μου, διότι ἐξέκλιναν ἐκ νόμου θεοῦ … οὐδὲ ἐπορεύθησαν ὁδοῖς ἐντολῶν θεοῦ",
+  "gloss": "for she saw the wrath that came upon you from God and said: hear, you neighbours of Zion, God has brought upon me great mourning ... let no one rejoice over me, a widow and forsaken by many; I was made desolate because of the sins of my children, because they turned aside from the law of God ... nor walked in the ways of God's commandments",
+  "claim": "Jerusalem, personified, tells Zion's neighbours that God has brought great mourning on her in the captivity of her sons and daughters, whom she reared with joy and sent away with weeping, and that she is a desolate widow because her children turned from God's law and commandments.",
+  "speaker": {
+   "type": "other_being",
+   "name": "Jerusalem (personified)",
+   "mediator": null
+  },
+  "addressee": "the neighbours of Zion",
+  "evaluations": [
+   {
+    "evaluator": "Jerusalem",
+    "of": "her children (Israel)",
+    "ref": "Bar.4.12",
+    "note": "turned aside from the law of God and did not know his ordinances"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "mourning",
+   "widow",
+   "captivity",
+   "law"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χήρα",
+    "gloss": "widow"
+   },
+   {
+    "lemma": "πένθος",
+    "gloss": "mourning"
+   },
+   {
+    "lemma": "αἰχμαλωσία",
+    "gloss": "captivity"
+   }
+  ],
+  "form": {
+   "label": "lament",
+   "criterion": "first-person speech of a personified city introduced by 'καὶ εἶπεν'"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "διὰ τὰς ἁμαρτίας τῶν τέκνων μου",
+    "gloss": "because of the sins of my children",
+    "class": "causal",
+    "who": "God (as Jerusalem states it)"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lam.1.1",
+    "type": "callback",
+    "note": "the city as widow: היתה כאלמנה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἴδεν', 'χήρε', 'παιδίας'; 'the Eternal' (ὁ αἰώνιος) used as a divine name."
+  }
+ },
+ {
+  "id": "Bar.4.14a",
+  "ref": "Bar.4.14",
+  "end": "Bar.4.16",
+  "heb": "ἐλθάτωσαν αἱ πάροικοι Σειών, καὶ μνήσθητε τὴν αἰχμαλωσίαν τῶν υἱῶν μου καὶ θυγατέραον, ἣν ἐπήγαγεν αὐτοῖς ὁ αἰώνιος … ἐπήγαγεν γὰρ ἐπʼ αὐτοὺς ἔθνος μακρόθεν, ἔθνος ἀναιδές καὶ ἀλλόγλωσσον· ὅτι οὐκ ἠσχύνθησαν πρεσβύτην οὐδὲ παιδίον ἠλέησαν",
+  "gloss": "let the neighbours of Zion come ... which the Eternal brought upon them; for he brought upon them a nation from afar, a shameless nation of foreign tongue, for they did not respect an old man nor pity a child",
+  "claim": "Jerusalem calls Zion's neighbours to remember the captivity the Eternal brought on her children through a distant, shameless, foreign-tongued nation that respected neither old nor young and carried off the widow's beloved.",
+  "speaker": {
+   "type": "other_being",
+   "name": "Jerusalem (personified)",
+   "mediator": null
+  },
+  "addressee": "the neighbours of Zion",
+  "evaluations": [
+   {
+    "evaluator": "Jerusalem",
+    "of": "the invading nation",
+    "ref": "Bar.4.15",
+    "note": "shameless, foreign-tongued, without respect or pity"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "captivity",
+   "nation",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔθνος",
+    "gloss": "nation"
+   },
+   {
+    "lemma": "ἀναιδής",
+    "gloss": "shameless"
+   },
+   {
+    "lemma": "ἀλλόγλωσσος",
+    "gloss": "foreign-tongued"
+   }
+  ],
+  "form": {
+   "label": "lament",
+   "criterion": "first-person speech with jussive and narrative clauses"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.28.49",
+    "type": "callback",
+    "note": "a nation from afar of unknown tongue: גוי מרחק ... אשר לא תשמע לשנו"
+   },
+   {
+    "ref": "Deut.28.50",
+    "type": "callback",
+    "note": "near-verbatim: גוי עז פנים אשר לא ישא פנים לזקן ונער לא יחן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.4.17a",
+  "ref": "Bar.4.17",
+  "end": "Bar.4.20",
+  "heb": "ἐγὼ δὲ τί δυνατὴ βοηθῆσαι ὑμῖν … ὁ γὰρ ἐπαγαγὼν τὰ κακὰ ἐξελεῖται ὑμᾶς ἐκ χειρὸς ἐχθρῶν ὑμῶν … ἐξεδυσάμην τὴν στολὴν τῆς εἰρήνης, ἐνεδυσάμην δὲ σάκκον τῆς δεήσεως μου· κεκράξομαι πρὸς τὸν αἰώνιον ἐν ταῖς ἡμέραις μου",
+  "gloss": "but I, what can I do to help you? for he who brought the evils will deliver you from the hand of your enemies ... I put off the robe of peace and put on the sackcloth of my supplication; I will cry to the Eternal in my days",
+  "claim": "Jerusalem tells her children she cannot help them, but the one who brought the evils will deliver them; she sends them away, left desolate herself, puts on sackcloth and will cry to the Eternal all her days.",
+  "speaker": {
+   "type": "other_being",
+   "name": "Jerusalem (personified)",
+   "mediator": null
+  },
+  "addressee": "her children (the exiles)",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "deliverance",
+   "mourning",
+   "prayer"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἐξαιρέω",
+    "gloss": "deliver"
+   },
+   {
+    "lemma": "σάκκος",
+    "gloss": "sackcloth"
+   },
+   {
+    "lemma": "αἰώνιος",
+    "gloss": "Eternal"
+   }
+  ],
+  "form": {
+   "label": "lament",
+   "criterion": "first-person speech with imperatives to the children"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.4.21a",
+  "ref": "Bar.4.21",
+  "end": "Bar.4.24",
+  "heb": "βοήσατε πρὸς τὸν θεόν, καὶ ἐξελεῖται ὑμᾶς ἐκ δυναστείας, ἐκ χειρὸς ἐχθρῶν … ἐγὼ γὰρ ἥλπισα ἐπὶ τῷ αἰωνίῳ τὴν σωτηρίαν ὑμῶν … ἀποδώσει δέ μοι ὁ θεὸς ὑμᾶς μετά χαρμοσύνης καὶ εὐφροσύνης εἰς τὸν αἰῶνα … οὕτως ὄψονται ἐν τάχει τὴν παρὰ τοῦ θεοῦ ὑμῶν σωτηρίαν",
+  "gloss": "cry out to God and he will deliver you from domination, from the hand of enemies; for I have hoped in the Eternal for your salvation ... but God will give you back to me with gladness and joy for ever ... so they will soon see the salvation from your God",
+  "claim": "Jerusalem urges her children to cry to God, who will deliver them; she has hoped in the Eternal for their salvation and received joy from the Holy One; God will return them to her with joy for ever, and as the neighbours saw their captivity they will soon see their salvation with great glory.",
+  "speaker": {
+   "type": "other_being",
+   "name": "Jerusalem (personified)",
+   "mediator": null
+  },
+  "addressee": "her children (the exiles)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "salvation",
+   "hope",
+   "restoration",
+   "joy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "σωτηρία",
+    "gloss": "salvation"
+   },
+   {
+    "lemma": "ἐλπίζω",
+    "gloss": "hope"
+   },
+   {
+    "lemma": "ἐλεημοσύνη",
+    "gloss": "mercy"
+   }
+  ],
+  "form": {
+   "label": "consolation",
+   "criterion": "imperatives with γάρ-grounded promises"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'Ραρρεῖτε' for Θαρρεῖτε, 'ἔλθέν', 'ἅσπερ'."
+  }
+ },
+ {
+  "id": "Bar.4.25a",
+  "ref": "Bar.4.25",
+  "end": "Bar.4.29",
+  "heb": "τέκνα, μακροθυμήσατε τὴν παρὰ τοῦ θεοῦ ἐπελθοῦσαν ὑμῖν ὀργήν· κατεδίωξέν σε ὁ ἐχθρός, καὶ ὄψει αὐτοῦ τὴν ἀπώλειαν ἐν τάχει … ἔσται γὰρ ὑμῶν ὑπὸ τοῦ ἐπάγοντος μνεία … δεκαπλασιάσατε ἐπιστραφέντες ζητῆσαι αὐτόν … ὁ γὰρ ἐπαγαγὼν ὑμῖν τὰ κακὰ ἐπάξει ὑμῖν τὴν αἰώνιον εὐφροσύνην μετὰ τῆς σωτηρίας ὑμῶν",
+  "gloss": "children, bear patiently the wrath that has come upon you from God; the enemy has pursued you, and you will soon see his destruction ... for you will be remembered by the one who brought this ... ten times over, having turned, seek him ... for he who brought the evils upon you will bring you everlasting joy with your salvation",
+  "claim": "Jerusalem urges endurance of God's wrath, promises the enemy's swift ruin, recalls her delicate children's harsh road, and tells them that the one who brought the evils will remember them; as they once purposed to stray from God, they are to seek him tenfold, and he will bring them everlasting joy with salvation.",
+  "speaker": {
+   "type": "other_being",
+   "name": "Jerusalem (personified)",
+   "mediator": null
+  },
+  "addressee": "her children (the exiles)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "repentance",
+   "enemy",
+   "joy",
+   "remembrance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "μακροθυμέω",
+    "gloss": "endure patiently"
+   },
+   {
+    "lemma": "δεκαπλασιάζω",
+    "gloss": "multiply tenfold"
+   },
+   {
+    "lemma": "ἐπιστρέφω",
+    "gloss": "turn back"
+   }
+  ],
+  "form": {
+   "label": "consolation",
+   "criterion": "imperatives with γάρ-grounded promises and ὥσπερ comparison"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "δεκαπλασιάσατε",
+   "note": "their seeking of God is to exceed tenfold their former straying from him"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR: 'ρθησαν' (4.26) is a broken word (probably ἤρθησαν, 'were carried off'); 'ώσπερ'."
+  }
+ },
+ {
+  "id": "Bar.4.30a",
+  "ref": "Bar.4.30",
+  "end": "Bar.4.35",
+  "heb": "Θάρσει, Ἰερουσαλήμ, παρακαλέσει σε ὁ ὀνομάσας σε … δείλαιοι οἱ σέ κακώσαντες … καὶ περιελῶ αὐτῆς τὸ ἀγαλλίαμα τῆς πολυοχλίας … πῦρ γάρ ἐπελεύσεται αὐτῇ παρά τοῦ αἰωνίου εἰς ἡμέρας μακράς. καὶ κατοικηθήσεται ὑπὸ δαιμονίων τὸν πλείονα χρόνον",
+  "gloss": "take courage, Jerusalem: the one who named you will comfort you; wretched are those who harmed you ... and I will take away from her the exultation of her multitude ... for fire will come upon her from the Eternal for many days, and she will be inhabited by demons for the greater time",
+  "claim": "A voice tells Jerusalem that the one who named her will comfort her, pronounces wretched those who harmed her and the cities and the city that held her children, and declares that this city, which rejoiced at her fall, will grieve over its own desolation, lose its exultation, be burned by fire from the Eternal and be inhabited by demons for a long time.",
+  "speaker": {
+   "type": "prophet",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "judgment",
+   "city",
+   "demon",
+   "comfort"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δείλαιος",
+    "gloss": "wretched"
+   },
+   {
+    "lemma": "παρακαλέω",
+    "gloss": "comfort"
+   },
+   {
+    "lemma": "δαιμόνιον",
+    "gloss": "demon"
+   }
+  ],
+  "form": {
+   "label": "oracle against a city",
+   "criterion": "woe-like predications 'δείλαιοι' with future judgment and first-person 'περιελῶ'"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τὸν πλείονα χρόνον",
+   "note": "comparative 'the greater (part of) time' for the length of the city's habitation by demons"
+  },
+  "links": [
+   {
+    "ref": "Isa.13.21",
+    "type": "callback",
+    "note": "the fallen city inhabited by wild creatures/demons: ושעירים ירקדו שם"
+   },
+   {
+    "ref": "Jer.50.39",
+    "type": "callback",
+    "note": "desolation of Babylon: ישבו ציים את איים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The speaker of 4.30-5.9 is unnamed, and the first person of 4.34 may be God's or the speaker's; the city 'that received your sons' is unnamed (Babylon is implied by the setting).",
+  "flag": null
+ },
+ {
+  "id": "Bar.4.36a",
+  "ref": "Bar.4.36",
+  "end": "Bar.4.37",
+  "heb": "περίβλεψαι πρὸς ἀνατολάς, Ἰερουσαλήμ, καὶ ἴδε τὴν εὐφροσύνην τὴν παρά τοῦ θεοῦ σοι ἐρχομίνην … ἰδοὺ ἔρχονται οἱ υἱοί σου οὓς ἐξαπέστειλας, ἔρχονται συνηγμένοι ἀπʼ ἀνατολῶν ἕως δυσμῶν τῷ όήματι τοῦ ἁγίου",
+  "gloss": "look around toward the east, Jerusalem, and see the joy coming to you from God; behold, your sons whom you sent away are coming, gathered from east to west by the word of the Holy One",
+  "claim": "The voice tells Jerusalem to look east and see the joy coming from God: her sons are coming, gathered from east to west by the word of the Holy One, rejoicing in God's glory.",
+  "speaker": {
+   "type": "prophet",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "return",
+   "restoration",
+   "joy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "συνάγω",
+    "gloss": "gather"
+   },
+   {
+    "lemma": "ῥῆμα",
+    "gloss": "word"
+   },
+   {
+    "lemma": "ἅγιος",
+    "gloss": "Holy One"
+   }
+  ],
+  "form": {
+   "label": "oracle of salvation",
+   "criterion": "imperatives 'περίβλεψαι ... ἴδε' with announcement 'ἰδοὺ ἔρχονται'"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.60.4",
+    "type": "callback",
+    "note": "'lift up your eyes around and see ... your sons come from afar': שאי סביב עיניך וראי ... בניך מרחוק יבאו"
+   },
+   {
+    "ref": "Bar.5.5",
+    "type": "repetition",
+    "note": "same phrasing 'περίβλεψαι πρὸς ἀνατολὰς ... συνηγμένα ... τῷ ῥήματι τοῦ ἁγίου'"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἐρχομίνην', 'όήματι'."
+  }
+ },
+ {
+  "id": "Bar.5.1a",
+  "ref": "Bar.5.1",
+  "end": "Bar.5.4",
+  "heb": "Ἔκδυσαι, Ἰερουσαλήμ, τὴν στολὴν τοῦ πένθους καὶ τῆς κακώσεως σου, καὶ ἔνδυσαι τὴν εὐπρέπειαν τῆς παρά τοῦ θεοῦ δόξης εἰς τὸν αἰῶνα … περιβαλοῦ τὴν διπλοίδα τῆς παρά τοῦ θεοῦ δικαιοσύνης … ὁ γὰρ θεὸς δείξει τῇ ὑπʼ οὐρανὸν πάσῃ τὴν σὴν λαμπρότητα … κληθήσεται γάρ σου τὸ ὄνομα παρὰ τοῦ θεοῦ εἰς τὸν αἰῶνα, εἰρήνη δικαιοσύνης καὶ δόξα θεοσεβίας",
+  "gloss": "put off, Jerusalem, the robe of your mourning and affliction, and put on the beauty of the glory from God for ever; put on the double cloak of the righteousness from God ... for God will show your brightness to every land under heaven; for your name will be called by God for ever: Peace of righteousness and Glory of godliness",
+  "claim": "The voice commands Jerusalem to exchange mourning for the glory and righteousness from God, wearing the mitre of the Eternal's glory, because God will show her splendour to all under heaven and name her for ever 'Peace of righteousness and Glory of godliness'.",
+  "speaker": {
+   "type": "prophet",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "jerusalem",
+   "glory",
+   "name",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δόξα",
+    "gloss": "glory"
+   },
+   {
+    "lemma": "δικαιοσύνη",
+    "gloss": "righteousness"
+   },
+   {
+    "lemma": "ὄνομα",
+    "gloss": "name"
+   }
+  ],
+  "form": {
+   "label": "oracle of salvation",
+   "criterion": "imperatives of reclothing with γάρ-grounded promises"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.52.1",
+    "type": "callback",
+    "note": "'put on your garments of beauty, Jerusalem': לבשי בגדי תפארתך ירושלם"
+   },
+   {
+    "ref": "Isa.61.10",
+    "type": "callback",
+    "note": "clothed with the robe of righteousness: מעיל צדקה יעטני"
+   },
+   {
+    "ref": "Isa.62.2",
+    "type": "callback",
+    "note": "a new name given by the mouth of YHWH: וקרא לך שם חדש"
+   }
+  ],
+  "divergence": "Bar 4.36-5.9 runs closely parallel to Psalms of Solomon 11 (unverified; not an OSIS book in this project).",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.5.5a",
+  "ref": "Bar.5.5",
+  "end": "Bar.5.6",
+  "heb": "ἀνάστηθι, Ἰερουσαλήμ, καὶ στῆθι ἐπὶ τοῦ ὑψηλοῦ, καὶ περίβλεψαι πρὸς ἀνατολὰς καὶ ἴδε σου συνηγμένα τὰ τέκνα ἀπὸ ἡλίου δυσμῶν ἕως ἀνατολῶν τῷ όήματι τοῦ ἁγίου, χαίροντας τῇ τοῦ θεοῦ μνείᾳ … εἰσάγει δὲ αὐτοὺς ὁ θεὸς πρὸς σέ αἰρομένους μετὰ δόξης ὡς θρόνον βασιλείας",
+  "gloss": "arise, Jerusalem, and stand on the height, and look toward the east and see your children gathered from the setting of the sun to the rising by the word of the Holy One, rejoicing in the remembrance of God ... but God brings them in to you, carried with glory as a royal throne",
+  "claim": "The voice tells Jerusalem to stand on the height and see her children gathered by the word of the Holy One; they left on foot led by enemies, but God brings them back carried in glory like a royal throne.",
+  "speaker": {
+   "type": "prophet",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "god_purposes"
+  ],
+  "topics": [
+   "return",
+   "exile",
+   "glory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀνίστημι",
+    "gloss": "arise"
+   },
+   {
+    "lemma": "μνεία",
+    "gloss": "remembrance"
+   },
+   {
+    "lemma": "θρόνος",
+    "gloss": "throne"
+   }
+  ],
+  "form": {
+   "label": "oracle of salvation",
+   "criterion": "imperatives with γάρ-grounded contrast of departure and return"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.40.9",
+    "type": "callback",
+    "note": "Zion on the high mountain: על הר גבה עלי לך"
+   },
+   {
+    "ref": "Isa.49.22",
+    "type": "callback",
+    "note": "children carried back: והביאו בניך בחצן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "Bar.5.7a",
+  "ref": "Bar.5.7",
+  "end": "Bar.5.9",
+  "heb": "συνέταξεν γὰρ ὁ θεὸς ταπεινοῦσθαι πᾶν ὄρος ὑψηλόν, καὶ θῖνας ἀενάους καὶ φάραγγας πληροῦσθαι εἰς ὁμαλισμὸν τῆς γῆς· ἴνα βαδίσῃ Ἰσραὴλ ἀσφαλῶς τῆ τοῦ θεοῦ δόξῃ … ἐσκίασαν δέ καὶ οἱ δρυμοὶ καὶ πᾶν ξύλον εὐωδίας τῷ Ἰσραὴλ προστάγματι τοῦ θεοῦ … ἡγήσεται γὰρ ὁ θεὸς Ἰσραὴλ μετʼ εὐφροσύνης τῷ φωτὶ τῆς δόξης αὐτοῦ σὺν ἐλεημοσύνῃ καὶ δικαιοσύνῃ τῇ παρʼ αὐτοῦ",
+  "gloss": "for God has ordered that every high mountain be brought low, and the everlasting dunes and the ravines be filled to the levelling of the ground, so that Israel may walk securely in the glory of God ... the woods and every fragrant tree shaded Israel at God's command; for God will lead Israel with joy in the light of his glory, with mercy and righteousness that come from him",
+  "claim": "The voice states that God has ordered mountains lowered and valleys filled so that Israel may walk safely in his glory, that forests and fragrant trees shaded Israel at his command, and that God will lead Israel with joy in the light of his glory, with his mercy and righteousness.",
+  "speaker": {
+   "type": "prophet",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Jerusalem",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "reality"
+  ],
+  "topics": [
+   "return",
+   "road",
+   "mountain",
+   "glory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ταπεινόω",
+    "gloss": "bring low"
+   },
+   {
+    "lemma": "ἀσφαλῶς",
+    "gloss": "securely"
+   },
+   {
+    "lemma": "ἡγέομαι",
+    "gloss": "lead"
+   }
+  ],
+  "form": {
+   "label": "oracle of salvation",
+   "criterion": "γάρ-clauses with God as subject of decree, with ἵνα purpose"
+  },
+  "setting": "Address of consolation to the exiles and to Jerusalem, with Jerusalem's own lament",
+  "purposes": [
+   {
+    "marker": "hina",
+    "heb": "ἴνα βαδίσῃ Ἰσραὴλ ἀσφαλῶς τῆ τοῦ θεοῦ δόξῃ",
+    "gloss": "so that Israel may walk securely in the glory of God",
+    "class": "purpose",
+    "who": "God"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.40.4",
+    "type": "callback",
+    "note": "levelling of mountain and valley: כל גיא ינשא וכל הר וגבעה ישפלו"
+   },
+   {
+    "ref": "Isa.55.12",
+    "type": "callback",
+    "note": "trees of the field joining the return: וכל עצי השדה ימחאו כף"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "ἵνα at 5.7 is printed 'ἴνα' (OCR accent) and is not in the markers file; θῖνας ἀενάους ('everlasting dunes/heaps') is an unusual phrase."
+  }
+ },
+ {
+  "id": "EpJer.1.0a",
+  "ref": "EpJer.1.0",
+  "end": "EpJer.1.0",
+  "heb": "ANΤΙΓΡΑΦΟΝ ἐπιστολῆς ἧς ἀπέστειλεν Ἱερεμίας πρὸς τοὺς ἁχόησομένους αἰχμαλώτους εἰς Βαβυλῶνα ὑπὸ τοῦ βασιλέως τῶν Βαβυλωνίων, ἀναγγεῖλαι αὐτοῖς καθότι ἐπετάγη αὐτῷ ὑπὸ τοῦ θεοῦ",
+  "gloss": "copy of a letter which Jeremiah sent to those about to be led captive to Babylon by the king of the Babylonians, to announce to them as it had been commanded him by God",
+  "claim": "The superscription designates the text as a copy of a letter Jeremiah sent to those about to be taken captive to Babylon, to announce to them what God had commanded him.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "readers of the letter",
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "letter",
+   "authorship",
+   "exile"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀντίγραφον",
+    "gloss": "copy"
+   },
+   {
+    "lemma": "ἐπιστολή",
+    "gloss": "letter"
+   },
+   {
+    "lemma": "ἐπιτάσσω",
+    "gloss": "command"
+   }
+  ],
+  "form": {
+   "label": "superscription",
+   "criterion": "third-person heading naming document type, sender, recipients and commission"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.29.1",
+    "type": "callback",
+    "note": "Jeremiah sending a letter to the exiles in Babylon: ואלה דברי הספר אשר שלח ירמיה הנביא ... אל ... הגולה"
+   }
+  ],
+  "divergence": "In Latin and English Bibles this letter is Baruch chapter 6 and this heading is 6:1, so the file's verse numbers are one lower.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἁχόησομένους' (for ἀχθησομένους, 'about to be led')."
+  }
+ },
+ {
+  "id": "EpJer.1.1a",
+  "ref": "EpJer.1.1",
+  "end": "EpJer.1.2",
+  "heb": "Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων … ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης",
+  "gloss": "because of your sins which you have sinned before God you will be led captive to Babylon by Nabouchodonosor king of the Babylonians ... you will be there many years and a long time, up to seven generations; and after this I will bring you out from there with peace",
+  "claim": "The letter tells the exiles that because of their sins they will be taken captive to Babylon by Nebuchadnezzar and remain there many years, up to seven generations, after which 'I' will bring them out in peace.",
+  "speaker": {
+   "type": "god",
+   "name": "God",
+   "mediator": "Jeremiah (letter)"
+  },
+  "addressee": "those about to be exiled to Babylon",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "exile",
+   "sin",
+   "return",
+   "generation"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἁμαρτία",
+    "gloss": "sin"
+   },
+   {
+    "lemma": "αἰχμάλωτος",
+    "gloss": "captive"
+   },
+   {
+    "lemma": "γενεά",
+    "gloss": "generation"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "second-person address with future predictions and first-person divine promise 'ἐξάξω'"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "Διὰ τὰς ἁμαρτίας ὑμῶν",
+    "gloss": "because of your sins",
+    "class": "causal",
+    "who": "God (reason for the captivity)"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "ἔτη πλείονα",
+   "note": "comparative 'more years' for the length of exile"
+  },
+  "links": [
+   {
+    "ref": "Jer.29.10",
+    "type": "callback",
+    "note": "promise to bring the exiles back after a set time: להשיב אתכם אל המקום הזה"
+   }
+  ],
+  "divergence": "'Seven generations' differs from the seventy years of Jer 25:11 and 29:10 (noted; not a textual variant).",
+  "metaCandidate": null,
+  "ambiguity": "The first person of ἐξάξω may be God speaking through Jeremiah or Jeremiah; the letter does not mark a change of voice.",
+  "flag": null
+ },
+ {
+  "id": "EpJer.1.3a",
+  "ref": "EpJer.1.3",
+  "end": "EpJer.1.5",
+  "heb": "ὄψεσθε ἐν Βαβυλῶνι θεοὺς ἀργυροῦς καὶ χρυσοῦς καὶ ξυλίνους ἐπʼ ὠμοις αἰρομένους, δεικνύντας φόβον τοῖς ἔθνεσιν … εὐλαβήθητε οὗν μὴ καὶ ὑμεῖς ἀφομοιωθέντες τοῖς ἀλλοφύλοις ἀφομοιωθῆτε … εἶπατε δὲ τῇ διανοίᾳ Σοὶ δεῖ προσκυνεῖν, Δἐσποτα",
+  "gloss": "you will see in Babylon gods of silver and gold and wood carried on shoulders, showing fear to the nations; beware then lest you also become like the foreigners ... but say in your mind: to you, Master, one must bow down",
+  "claim": "The letter warns that in Babylon they will see silver, gold and wooden gods carried on shoulders and feared by the nations, and tells them not to become like the foreigners or fear these gods when they see crowds worshipping them, but to say inwardly that worship is owed to the Master.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "those about to be exiled to Babylon",
+  "evaluations": [],
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "worship",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προσκυνέω",
+    "gloss": "bow down"
+   },
+   {
+    "lemma": "ἀφομοιόω",
+    "gloss": "become like"
+   },
+   {
+    "lemma": "δεσπότης",
+    "gloss": "Master"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "imperatives of warning with predicted scene"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.46.7",
+    "type": "callback",
+    "note": "idol carried on the shoulder: ישאהו על כתף יסבלהו"
+   },
+   {
+    "ref": "Jer.10.5",
+    "type": "callback",
+    "note": "idols that must be carried: נשוא ינשוא כי לא יצעדו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Babylonian processions of divine statues (e.g. Akitu festival texts)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'Δἐσποτα'."
+  }
+ },
+ {
+  "id": "EpJer.1.6a",
+  "ref": "EpJer.1.6",
+  "end": "EpJer.1.6",
+  "heb": "γὰρ ἄγγελός μου μεθʼ ὑμῶν ἐστίν, αὐτός τε ἐκζητῶν τὰς ψυχὰς ὑμῶν",
+  "gloss": "for my angel is with you, and he is searching out your souls",
+  "claim": "The letter states in the first person that 'my angel' is with the exiles and searches out (watches over or requires) their souls.",
+  "speaker": {
+   "type": "god",
+   "name": "God",
+   "mediator": "Jeremiah (letter)"
+  },
+  "addressee": "those about to be exiled to Babylon",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "angel",
+   "presence",
+   "soul"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἄγγελος",
+    "gloss": "angel, messenger"
+   },
+   {
+    "lemma": "ἐκζητέω",
+    "gloss": "seek out, require"
+   },
+   {
+    "lemma": "ψυχή",
+    "gloss": "soul, life"
+   }
+  ],
+  "form": {
+   "label": "letter",
+   "criterion": "first-person declarative motive clause with γάρ"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.23.20",
+    "type": "callback",
+    "note": "'I send my messenger before you to guard you': הנה אנכי שלח מלאך לפניך לשמרך"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "The 'I' of 'my angel' is not named; it may be God or Jeremiah.",
+  "flag": {
+   "reason": "ἐκζητῶν τὰς ψυχὰς may mean 'caring for' or 'requiring (in judgment)'; OCR 'ό γὰρ' for ὁ γὰρ."
+  }
+ },
+ {
+  "id": "EpJer.1.7a",
+  "ref": "EpJer.1.7",
+  "end": "EpJer.1.10",
+  "heb": "Γλῶσσα γὰρ αὐτῶν ἐστὶν κατεξυσμένη ὑπὸ τέκτονος, αὐτά τε περίχρυσα καὶ περιάργυρα, ψευδῆ δʼ ἐστὶν καὶ οὐ δύνανται λαλεῖν … ἔστι δέ καὶ ὅτε ὑφαιρούμενοι οἱ ἱερεῖς ἀπὸ τῶν θεῶν αὐτῶν χρυσίον καὶ ἀργύριον εἰς ἑαυτοὺς καταναλοῦσιν … δώσουσιν δὲ ἀπ αὐτῶν καὶ ταῖς ἐπὶ τοῦ στέγους πόρναις",
+  "gloss": "for their tongue is polished by a craftsman, and they themselves are overlaid with gold and silver, but they are false and cannot speak ... and sometimes the priests, filching gold and silver from their gods, spend it on themselves, and will give some of it even to the prostitutes on the roof",
+  "claim": "The letter states that the idols, made and gilded by craftsmen, are false and cannot speak; their priests make crowns for them as for a girl who loves ornament, take their gold and silver for themselves and give it even to prostitutes, and dress the idols like humans.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the Babylonian priests",
+    "ref": "EpJer.1.9",
+    "note": "steal from their gods' gold and silver and give it to prostitutes"
+   },
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the idols",
+    "ref": "EpJer.1.7",
+    "note": "'ψευδῆ' — false, unable to speak"
+   }
+  ],
+  "subject": [
+   "reality",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "priest",
+   "gold",
+   "prostitution"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ψευδής",
+    "gloss": "false"
+   },
+   {
+    "lemma": "τέκτων",
+    "gloss": "craftsman"
+   },
+   {
+    "lemma": "ἱερεύς",
+    "gloss": "priest"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive present statements with comparisons (ὥσπερ)"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.115.5",
+    "type": "callback",
+    "note": "mouths that do not speak: פה להם ולא ידברו"
+   },
+   {
+    "ref": "Jer.10.9",
+    "type": "callback",
+    "note": "silver and gold, work of craftsman: מעשה חרש וידי צורף"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Neo-Babylonian temple records of clothing and adorning divine statues (lubuštu rites)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'κατασκευἀζουσιν', 'ἀπ αὐτῶν'."
+  }
+ },
+ {
+  "id": "EpJer.1.11a",
+  "ref": "EpJer.1.11",
+  "end": "EpJer.1.14",
+  "heb": "οὗτοι δὲ οὐ διασώζονται ἀπὸ ἰοῦ καὶ βρωμάτων … καὶ σκῆπτρον ἔχει ὁὡς ἄνθρωπος κριτὴς χώρας, ὸς τὸν εἰς αὐτὸν ἁμαρτάνοντα οὐκ ἀνελεῖ … ὅθεν γνώριμοί εἰσιν οὐκ ὄντες θεοί μὴ οὗν φοβηθῆτε αὐτούς",
+  "gloss": "but these are not kept safe from rust and moth (corrosion) ... and it holds a sceptre like a man judging a region, yet it will not destroy one who sins against it ... hence they are known not to be gods; therefore do not fear them",
+  "claim": "The letter argues that the idols, though dressed in purple, are not protected from rust and decay, must have dust wiped from their faces, hold sceptre, dagger and axe yet cannot punish an offender or save themselves from war and robbers; hence they are known not to be gods and are not to be feared.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the idols",
+    "ref": "EpJer.1.14",
+    "note": "'οὐκ ὄντες θεοί' — not gods"
+   }
+  ],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "fear",
+   "power"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θεός",
+    "gloss": "god"
+   },
+   {
+    "lemma": "φοβέομαι",
+    "gloss": "fear"
+   },
+   {
+    "lemma": "σκῆπτρον",
+    "gloss": "sceptre"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive statements ending in refrain 'οὐκ ὄντες θεοί μὴ οὗν φοβηθῆτε'"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.10.5",
+    "type": "callback",
+    "note": "'do not fear them, for they cannot do harm': אל תיראו מהם כי לא ירעו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "βρώματα (1.11) 'food' presumably means corrosion or moth; OCR 'ὁὡς'."
+  }
+ },
+ {
+  "id": "EpJer.1.15a",
+  "ref": "EpJer.1.15",
+  "end": "EpJer.1.18",
+  "heb": "Ὥσπερ γὰρ σκεῦος ἀνθρώπου συντριβὲν ἀχρεῖον γίνεται … οἱ ὀφθαλμοὶ αὐτῶν πλήρεις εἰσὶν κονιορτοῦ … τοὺς οἴκους αὐτῶν ὐχυροῦσιν οἱ ἱερεῖς θυρώμασίν τε καὶ κλείθροις καὶ μοχλοῖς, ὅπως ὑπὸ τῶν λῃστῶν μὴ συληθῶσι … λύχνους καίουσιν καὶ πλείους ἑαυτοῖς, ὧν οὐδένα δύνανται ἰδεῖν",
+  "gloss": "for as a person's vessel when broken becomes useless ... their eyes are full of dust ... the priests secure their houses with doors and locks and bars, so that they may not be plundered by robbers; they light lamps, more than for themselves, of which they can see none",
+  "claim": "The letter compares the enshrined gods to a broken, useless vessel: their eyes are full of dust from visitors' feet; priests fortify their temples like a prison for a man condemned to death so that robbers will not plunder them; and they light more lamps for them than for themselves, though the gods see none.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "priest",
+   "temple",
+   "lamp"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀχρεῖος",
+    "gloss": "useless"
+   },
+   {
+    "lemma": "συλάω",
+    "gloss": "plunder"
+   },
+   {
+    "lemma": "λύχνος",
+    "gloss": "lamp"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "comparison (ὥσπερ ... τοιοῦτοι) with descriptive present statements"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [
+   {
+    "marker": "hopos",
+    "heb": "ὅπως ὑπὸ τῶν λῃστῶν μὴ συληθῶσι",
+    "gloss": "so that they may not be plundered by robbers",
+    "class": "negative_purpose",
+    "who": "the priests"
+   }
+  ],
+  "priority": {
+   "kind": "ranking",
+   "heb": "πλείους ἑαυτοῖς",
+   "note": "the priests light more lamps for the idols than for themselves"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ὐχυροῦσιν' for ὀχυροῦσιν; the ὥσπερ clause of 1.17 is elliptical."
+  }
+ },
+ {
+  "id": "EpJer.1.19a",
+  "ref": "EpJer.1.19",
+  "end": "EpJer.1.22",
+  "heb": "ἔστιν μέν ὥσπερ δοκὸς τῶν ἐκ τῆς οἰκίας … μεμελανωμένοι τὸ πρόσωπον αὐτῶν ἀπὸ τοῦ καπνοῦ … ἐφίπτανται νυκτερίδες, χελιδόνες καὶ τὰ ὄρνεα, ὡσαύτως δὲ καὶ οἱ αἵλουροι … γνώσεσθε ὅτι οὐκ εἰσὶν θεοί μὴ οὗν φοβεῖσθε αὐτά",
+  "gloss": "it is like one of the beams of the house ... their faces blackened by the smoke from the house ... bats, swallows and birds fly onto them, and likewise also cats ... you will know that they are not gods; therefore do not fear them",
+  "claim": "The letter states that an idol is like a beam of the house, its inside said to be eaten away by creeping things it does not feel, its face blackened by smoke, and bats, swallows, birds and cats settle on it; from this they will know these are not gods and need not fear them.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the idols",
+    "ref": "EpJer.1.22",
+    "note": "not gods"
+   }
+  ],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "animal",
+   "fear"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δοκός",
+    "gloss": "beam"
+   },
+   {
+    "lemma": "νυκτερίς",
+    "gloss": "bat"
+   },
+   {
+    "lemma": "αἴλουρος",
+    "gloss": "cat"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive statements ending in refrain 'οὐκ εἰσὶν θεοί μὴ οὗν φοβεῖσθε'"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἐκλείχεσθαιʼ', 'ἐπ ὶ', 'ἰθεν' (for ὅθεν); 'their hearts' in 1.19 may be the interior of the wooden image."
+  }
+ },
+ {
+  "id": "EpJer.1.23a",
+  "ref": "EpJer.1.23",
+  "end": "EpJer.1.26",
+  "heb": "Τὸ γὰρ χρυσίον ὁ περίκεινται εἰς κάλλος, ἐὰν μή τις ἐκμάξῃ τὸν ἰόν, οὐ μὴ στίλψωσιν· οὐδὲ γὰρ ὅτε ἐχωνεύοντο ἠσθάνοντο … ἐκ πάσης τιμῆς ἠγορασμένα ἐστίν, ἐν οἷς οὐκ ἔστιν πνεῦμα … ἄνευ ποδῶν ἐπʼ ὀμοις φέρονται … ἀλλʼ ἶσπερ νεκροῖς τὰ δώρα αὐτοῖς παρατίθεται",
+  "gloss": "for the gold which they wear for beauty will not shine unless someone wipes off the tarnish; not even when they were being cast did they feel it; they are bought at any price, and there is no breath in them; without feet they are carried on shoulders ... but gifts are set before them as before the dead",
+  "claim": "The letter states that the idols' gold needs polishing to shine, they felt nothing when cast, were bought at great cost yet have no breath, are carried footless on shoulders displaying their dishonour, shame their servants by needing to be stood up when they fall, and receive gifts as the dead do.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "breath",
+   "shame"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "πνεῦμα",
+    "gloss": "breath, spirit"
+   },
+   {
+    "lemma": "ἀτιμία",
+    "gloss": "dishonour"
+   },
+   {
+    "lemma": "νεκρός",
+    "gloss": "dead"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive present statements with comparison"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.10.14",
+    "type": "callback",
+    "note": "no breath in them: ולא רוח בם"
+   },
+   {
+    "ref": "Jer.10.5",
+    "type": "callback",
+    "note": "must be carried: נשוא ינשוא"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ὀμοις', 'ἶσπερ', 'δώρα'; 1.26 'διὰ τό, μὴ ποτε' punctuation garbled."
+  }
+ },
+ {
+  "id": "EpJer.1.27a",
+  "ref": "EpJer.1.27",
+  "end": "EpJer.1.28",
+  "heb": "τὰς δὲ θυσίας αὐτῶν ἀποδόμενοι οἱ ἱερεῖς αὐτῶν καταχρῶνται … ἀποκαθημένη καὶ λεχὼς ἄπτονται. γνόντες οὗν ἀπὸ τούτων ὅτι οὐκ εἰσὶν θεοί, μὴ φοβηθῆτε αὐτοὺς",
+  "gloss": "their priests sell their sacrifices and misuse the proceeds ... a menstruating woman and a woman after childbirth touch them; knowing then from these things that they are not gods, do not fear them",
+  "claim": "The letter states that the priests sell the idols' sacrifices for their own use, their wives preserve portions without sharing them with the poor or helpless, and menstruating women and women after childbirth touch the sacrifices; from this the exiles are to know these are not gods and not fear them.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the priests and their wives",
+    "ref": "EpJer.1.27",
+    "note": "sell the sacrifices and give nothing to the poor"
+   }
+  ],
+  "subject": [
+   "reality",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "sacrifice",
+   "priest",
+   "purity",
+   "poverty"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "θυσία",
+    "gloss": "sacrifice"
+   },
+   {
+    "lemma": "ἀποκαθήμενος",
+    "gloss": "menstruating woman"
+   },
+   {
+    "lemma": "λεχώ",
+    "gloss": "woman in childbed"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive statements ending in refrain"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.12.4",
+    "type": "callback",
+    "note": "woman after childbirth not to touch holy things: בכל קדש לא תגע"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'τῶυ', 'οὕτε', 'μεταδώσιν'."
+  }
+ },
+ {
+  "id": "EpJer.1.29a",
+  "ref": "EpJer.1.29",
+  "end": "EpJer.1.32",
+  "heb": "Πόθεν γὰρ κληθείησαν θεοί; ὅτι γυναῖκες παρατιθέασιν θεοῖς ἀργυροῖς καὶ χρυσοῖς καὶ ξυλίνοις … οἱ ἱερεῖς διφρεύουσιν, ἔχοντες τοὺς χιτῶνας διερραωγότας καὶ τὰς κεφαλὰς καὶ τοὺς πώγωνας ἐξυρημένους … ὠρύονται δέ βοώντες ἐναντίον τῶν θεῶν αὐτῶν ώσπερ τινές ἐν περιδείπνῳ νεκροῦ … ἀπὸ τοῦ ἱματισμοῦ αὐτῶν ἀφελόμενοι οἱ ἱερεῖς ἐνδύσουσιν τὰς γυναίκας αὐτῶν καὶ τὰ παιδία",
+  "gloss": "for how could they be called gods? for women set offerings before gods of silver and gold and wood; and in their houses the priests sit with torn tunics and heads and beards shaved ... they howl, crying out before their gods as some do at a funeral feast; the priests take clothing from them and put it on their wives and children",
+  "claim": "The letter asks how these can be called gods, since women serve them, priests sit in the temples with torn tunics, shaven heads and beards and uncovered heads, howling before them as at a funeral meal, and take their clothing for their own wives and children.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the Babylonian priests",
+    "ref": "EpJer.1.32",
+    "note": "strip the gods' clothing for their own families"
+   }
+  ],
+  "subject": [
+   "reality",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "priest",
+   "mourning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "διφρεύω",
+    "gloss": "sit (in a seat)"
+   },
+   {
+    "lemma": "ξυράω",
+    "gloss": "shave"
+   },
+   {
+    "lemma": "περίδειπνον",
+    "gloss": "funeral meal"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "rhetorical question followed by descriptive statements"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.21.5",
+    "type": "callback",
+    "note": "priests not to shave head or beard: לא יקרחה קרחה בראשם ופאת זקנם לא יגלחו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Babylonian lamentation priests (kalû) and temple ritual texts",
+  "ambiguity": null,
+  "flag": {
+   "reason": "διφρεύουσιν (1.30) is a rare verb ('drive a chariot' or 'sit'); OCR 'διερραωγότας', 'ώσπερ'."
+  }
+ },
+ {
+  "id": "EpJer.1.33a",
+  "ref": "EpJer.1.33",
+  "end": "EpJer.1.39",
+  "heb": "οδτε ἐὰν κακὸν πάθωσιν ὑπό τινος οὕτε ἐὰν ἀγαθόν, δυνήσονται ἀνταποδοῦναι· οὕτε καταστῆσαι βασιλέα δύνανται οὕτε ἀφελέσθαι … ἐκ θανάτου ἄνθρωπον οὐ μὴ όύσωνται … χήραν οὐ μὴ ἐλεήσωσιν, οὕτε ὀρφανὸν εὗ ποιήσουσιν … πώς οὗν νομιστέον ἤ κλητέον αὐτοὺς ὑπάρχειν θεούς",
+  "gloss": "whether they suffer evil from anyone or good, they will not be able to repay; they can neither set up a king nor remove one ... they will not rescue a man from death ... they will not pity a widow nor do good to an orphan ... how then must one think or call them gods?",
+  "claim": "The letter states that the idols cannot repay evil or good, appoint or depose kings, give wealth, require vows, rescue from death or from the strong, restore sight to the blind, help the distressed, pity widows or benefit orphans; they are like stones from the mountain and their worshippers will be shamed, so how can they be thought gods?",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "those who serve idols",
+    "ref": "EpJer.1.38",
+    "note": "will be put to shame"
+   }
+  ],
+  "subject": [
+   "reality",
+   "god_nature"
+  ],
+  "topics": [
+   "idolatry",
+   "king",
+   "widow",
+   "orphan"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἀνταποδίδωμι",
+    "gloss": "repay"
+   },
+   {
+    "lemma": "ῥύομαι",
+    "gloss": "rescue"
+   },
+   {
+    "lemma": "χήρα",
+    "gloss": "widow"
+   },
+   {
+    "lemma": "ὀρφανός",
+    "gloss": "orphan"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "series of negated future statements ending in rhetorical question"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.146.9",
+    "type": "callback",
+    "note": "God who upholds widow and orphan, contrasted: יתום ואלמנה יעודד"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'οδτε', 'όύσωνται', 'Μνθρωπον', 'τυφλὸυ', 'ὁὡσαύτως', 'δῆ'."
+  }
+ },
+ {
+  "id": "EpJer.1.40a",
+  "ref": "EpJer.1.40",
+  "end": "EpJer.1.44",
+  "heb": "Ἐτι δὲ καὶ αὐτῶν τῶν Χαλδαίων ἀτιμαζόντων αὐτά … προσενεγκάμενοι τὸν Βῆλον ἀξιοῦσιν φωνῆσαι … αἱ δὲ γυναῖκες περιθέμεναι σχοινία ἐν ταῖς οδοῖς ενκαθηνται, θυμιῶσαι τὰ πίτυρα … πάντα τὰ γενόμενα αὐτοῖς ἐστὶν ψευδῆ",
+  "gloss": "moreover the Chaldeans themselves dishonour them ... bringing Bel they ask him to make (the mute man) speak ... and the women, with cords around them, sit in the streets burning bran as incense ... all things done for them are false",
+  "claim": "The letter states that the Chaldeans themselves dishonour their gods, bringing Bel to a mute person and asking him to make him speak, yet cannot abandon them; that women sit in the streets girded with cords burning bran, and one taken by a passer-by mocks her neighbour as not chosen; and that everything done for these gods is false.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "the Chaldeans",
+    "ref": "EpJer.1.41",
+    "note": "lack perception, unable to abandon their idols"
+   }
+  ],
+  "subject": [
+   "reality",
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "idolatry",
+   "prostitution",
+   "bel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "Βῆλος",
+    "gloss": "Bel"
+   },
+   {
+    "lemma": "σχοινίον",
+    "gloss": "cord"
+   },
+   {
+    "lemma": "ψευδής",
+    "gloss": "false"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive statements ending in rhetorical question"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Herodotus 1.199 (Babylonian women sitting with cords in the temple precinct)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'oζ' in 1.40, 'οδοῖς ενκαθηνται'; the syntax of 1.40 (who cannot speak, who is to 'perceive') is uncertain."
+  }
+ },
+ {
+  "id": "EpJer.1.45a",
+  "ref": "EpJer.1.45",
+  "end": "EpJer.1.49",
+  "heb": "Ὑπὸ τεκτόνων καὶ χρυσοχόων κατασκευασμένα εἰσίν … φὐτοί τε οἱ κατασκευάζοντες αὐτὰ οὐ μὴ γένωνται πολυχρόνιοι … βουλεύονται πρὸς ἑαυτοὺς οἱ ἱερεῖς ποῦ συναποκρυβῶσι μετʼ αὐτῶν … πῶς οὗν οὐκ ἔστιν αἰσθέσθαι ὅτι οὐκ εἰσὶν θεοί",
+  "gloss": "they are made by craftsmen and goldsmiths ... those who make them will not be long-lived ... the priests deliberate among themselves where to hide together with them ... how then can one not perceive that they are not gods",
+  "claim": "The letter states that the idols are made by craftsmen and goldsmiths and become only what the makers want; their makers do not live long and leave lies and reproach to later generations; in war the priests plan where to hide with them; so they are evidently not gods, since they cannot save themselves.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "craftsman",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "χρυσοχόος",
+    "gloss": "goldsmith"
+   },
+   {
+    "lemma": "τεχνίτης",
+    "gloss": "artisan"
+   },
+   {
+    "lemma": "ψεῦδος",
+    "gloss": "lie"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "descriptive statements ending in rhetorical question"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Isa.44.11",
+    "type": "callback",
+    "note": "the makers are only human: וחרשים המה מאדם"
+   },
+   {
+    "ref": "Jer.10.9",
+    "type": "callback",
+    "note": "work of craftsman and goldsmith: מעשה חרש וידי צורף"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'φὐτοί' for αὐτοί; 1.47 syntax compressed."
+  }
+ },
+ {
+  "id": "EpJer.1.50a",
+  "ref": "EpJer.1.50",
+  "end": "EpJer.1.51",
+  "heb": "ὑπάρχοντα γὰρ ξύλινα καὶ περίχρυσα καὶ περιάργυρα γνωσθήσεται μετὰ ταῦτα ὅτι ἐστὶν ψευδῆ … τοῖς ἔθνεσι πᾶσι τοῖς τε βασιλεῦσι φανερὸν ἔσται ὅτι οὐκ εἰσὶ θεοὶ ἀλλὰ ἔργα χειρῶν ἀνθρώπων, καὶ οὐδὲν θεοῦ ἔργον ἐν αὐτοῖς ἐστίν … Τίνι οὗν γνωστέον ἐστὶν ὅτι οὐκ εἰσὶν θεοί",
+  "gloss": "for being wooden and overlaid with gold and silver, it will afterwards be known that they are false; to all the nations and the kings it will be plain that they are not gods but works of human hands, and there is no work of God in them",
+  "claim": "The letter predicts that the wooden, gilded idols will later be recognised as false, and that it will be plain to all nations and kings that they are not gods but works of human hands with no work of God in them.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality",
+   "god_nature"
+  ],
+  "topics": [
+   "idolatry",
+   "nation",
+   "king"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ἔργον",
+    "gloss": "work"
+   },
+   {
+    "lemma": "χείρ",
+    "gloss": "hand"
+   },
+   {
+    "lemma": "φανερός",
+    "gloss": "plain"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "future declarative prediction with rhetorical question"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.115.4",
+    "type": "callback",
+    "note": "'the work of human hands': מעשה ידי אדם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "1.51 'Τίνι οὗν γνωστέον' is a rhetorical question whose sense ('to whom is it not known') is compressed.",
+  "flag": null
+ },
+ {
+  "id": "EpJer.1.52a",
+  "ref": "EpJer.1.52",
+  "end": "EpJer.1.56",
+  "heb": "βασιλέα γὰρ χώρας οὐ μὴ ἀναστήσωσιν, οὕτε ὑετὸν ἀνθρώποις οὐ μὴ δώσιν … οἱ μέν ἱερεῖς αὐτῶν φεύξονται καὶ διασωθήσονται, αὐτοὶ δὲ ὥσπερ δοκοὶ μέσοι κατακαυθήσονται … πῶς οὗν ἐκδεκτέον ἤ νομιστέον ὅτι εἰσὶν θεοί",
+  "gloss": "for they will not set up a king of a land, nor give rain to men ... their priests will flee and be saved, but they themselves will be burned up like beams in the middle ... how then must one accept or think that they are gods?",
+  "claim": "The letter states that the idols cannot appoint kings, give rain, judge their own case or right a wrong, being like crows between heaven and earth; in a temple fire the priests escape while the idols burn like beams; they cannot withstand kings, enemies, thieves or robbers, so they cannot be thought gods.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "rain",
+   "fire",
+   "king"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "ὑετός",
+    "gloss": "rain"
+   },
+   {
+    "lemma": "κρίσις",
+    "gloss": "judgment"
+   },
+   {
+    "lemma": "κατακαίω",
+    "gloss": "burn up"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "series of negated statements with similes, ending in rhetorical question"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.14.22",
+    "type": "callback",
+    "note": "idols cannot give rain: היש בהבלי הגוים מגשמים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'όύσωνται', 'ἀντιστώσιν', 'Οδτε'; the crow simile of 1.54 is elliptical."
+  }
+ },
+ {
+  "id": "EpJer.1.57a",
+  "ref": "EpJer.1.57",
+  "end": "EpJer.1.58",
+  "heb": "ὦν οἱ ἰσχύοντες περιελοῦνται τὸ χρυσίον καὶ τὸ ἀργύριον, καὶ τὸν ἱματισμὸν τὸν περικείμενον αὐτοῖς ἀπελεύσονται ἔχοντες, οὕτε ἑαυτοῖς οὐ μὴ βοηθήσωσιν … ζώστε κρεῖσσον εἶναι βασιλέα ἐπιδεικνύμενον τὴν ἑαυτοῦ ἀνδρείαν ἡ σκεῦος ἐν οἰκίᾳ χρήσιμον, ἐφ ᾧ κεχρήσεται ὁ κεκτημένος, ἤ οἱ ψευδεῖς θεοί",
+  "gloss": "the strong will strip off their gold and silver ... nor will they help themselves; so that it is better to be a king displaying his own courage, or a useful vessel in a house ... than the false gods",
+  "claim": "The letter states that the strong strip the idols of gold, silver and clothing and they cannot help themselves, so that a courageous king, a useful household vessel, a door that guards a house, or a wooden pillar in a palace is better than the false gods.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "comparison",
+   "door"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κρείσσων",
+    "gloss": "better"
+   },
+   {
+    "lemma": "χρήσιμος",
+    "gloss": "useful"
+   },
+   {
+    "lemma": "ψευδής",
+    "gloss": "false"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "result clause with comparative series 'κρεῖσσον ... ἤ'"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "κρεῖσσον εἶναι βασιλέα ἐπιδεικνύμενον τὴν ἑαυτοῦ ἀνδρείαν ἡ σκεῦος ἐν οἰκίᾳ χρήσιμον",
+   "note": "a brave king, a useful vessel, a door or a wooden pillar are each ranked better than the false gods"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ζώστε' for ὥστε; the comparative series repeats 'ἤ οἱ ψευδεῖς θεοί' with 'ἡ' for 'ἤ'."
+  }
+ },
+ {
+  "id": "EpJer.1.59a",
+  "ref": "EpJer.1.59",
+  "end": "EpJer.1.63",
+  "heb": "ἥλιος μὲν γὰρ καὶ σελήνη καὶ ἄστρα ὄντα λαμπρὰ καὶ ἀποστελλόμενα ἐπὶ χρείας εὐήκοα εἰσιν … ὅταν ἐπιταγῇ ὑπὸ τοῦ θεοῦ ἐπιπορεύεσθαι ἐφʼ ὅλην τὴν οἰκουμένην, συντελοῦσι τὸ ταχθέν … ταῦτα δὲ oδτε ταῖς εἰδέαις οὕτε ταῖς δυνάμεσιν αὐτῶν ἀφωμοιωμένα ἐστίν … οὐ δυνατῶν ὄντων αὐτῶν οὕτε κρίσιν κρῖναι οὕτε εὗ ποιεῖν ἀυθρώποις",
+  "gloss": "for sun and moon and stars, being bright and sent for service, are obedient ... the clouds, when commanded by God to pass over the whole world, accomplish what is ordered ... but these (idols) are not like them either in form or in powers ... being unable either to judge a case or to do good to men",
+  "claim": "The letter contrasts sun, moon, stars, lightning, wind, clouds and fire, which obey and accomplish what God commands, with the idols, which resemble them neither in appearance nor power, cannot judge or benefit humans, and so are not to be considered or called gods.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "reality"
+  ],
+  "topics": [
+   "creation",
+   "obedience",
+   "idolatry"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "εὐήκοος",
+    "gloss": "obedient"
+   },
+   {
+    "lemma": "ἐπιτάσσω",
+    "gloss": "command"
+   },
+   {
+    "lemma": "δύναμις",
+    "gloss": "power"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "comparison of natural phenomena and idols, ending in conclusion with ὅθεν"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Bar.3.33",
+    "type": "callback",
+    "note": "light and stars obeying their maker: ὁ ἀποστέλλων τὸ φῶς ... ὑπήκουσεν αὐτῷ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ῶὡσαύτως', 'χ ό τε', 'oδτε', 'ὅδεν', 'ἀυθρώποις'."
+  }
+ },
+ {
+  "id": "EpJer.1.64a",
+  "ref": "EpJer.1.64",
+  "end": "EpJer.1.68",
+  "heb": "γνόντες οὗν ὅτι οὐκ εἰσὶν θεοί, μὴ φοβηθῆτε αὐτούς … Οὔτε γὰρ βασιλεῦσιν οὐ μὴ καταράσωνται οὕτε μὴ εὐλογήσωσι … τὰ θηρία ἐστὶν κρείττω αὐτῶν, ἄ δύνανται ἐκφυγόντα εἰς σκέπην αὐτὰ φελῆσαι … διὸ μὴ φοβηθῆτε αὐτούς",
+  "gloss": "knowing then that they are not gods, do not fear them; for they will neither curse nor bless kings ... the wild beasts are better than they, for they can flee into shelter and help themselves ... therefore do not fear them",
+  "claim": "The letter repeats that the idols are not gods and are not to be feared: they cannot curse or bless kings, show signs in the heavens or shine like sun and moon, and wild animals, which can flee to shelter, are better than they.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "fear",
+   "blessing",
+   "animal"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "κρείσσων",
+    "gloss": "better"
+   },
+   {
+    "lemma": "θηρίον",
+    "gloss": "wild beast"
+   },
+   {
+    "lemma": "σημεῖον",
+    "gloss": "sign"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "refrain 'μὴ φοβηθῆτε αὐτούς' framing negated statements"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "τὰ θηρία ἐστὶν κρείττω αὐτῶν",
+   "note": "wild beasts are ranked better than the idols"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "OCR 'ἐυ', 'φελῆσαι' (for ὠφελῆσαι)."
+  }
+ },
+ {
+  "id": "EpJer.1.69a",
+  "ref": "EpJer.1.69",
+  "end": "EpJer.1.71",
+  "heb": "Ὥσπερ γὰρ ἐν σικυηράτῳ προβασκάνιον οὐδὲν φυλάσσον, οὕτως οἱ θεοὶ αὐτῶν εἰσὶν ξύλινοι καὶ περίχρυσοι καὶ περιάργυροι … νεκρῷ ἐρριμμένῳ ἐν σκότει … ἀπό τε τῆς πορφύρας καὶ τῆς μαρμάρου τῆς ἐπʼ αὐτοὺς σηπομένης γνωσθήσεται ὅτι οὐκ εἰσὶν θεοί",
+  "gloss": "for like a scarecrow in a cucumber field that guards nothing, so are their gods of wood overlaid with gold and silver ... like a corpse thrown out in darkness ... from the purple and the marble rotting upon them it will be known that they are not gods",
+  "claim": "The letter likens the idols to a scarecrow in a cucumber field, a thornbush in a garden on which every bird perches, and a corpse thrown in darkness; the rotting purple and 'marble' on them show they are not gods, and they will be eaten through and become a reproach in the land.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [],
+  "subject": [
+   "reality"
+  ],
+  "topics": [
+   "idolatry",
+   "scarecrow",
+   "reproach"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "προβασκάνιον",
+    "gloss": "scarecrow"
+   },
+   {
+    "lemma": "σικυήρατον",
+    "gloss": "cucumber field"
+   },
+   {
+    "lemma": "ὄνειδος",
+    "gloss": "reproach"
+   }
+  ],
+  "form": {
+   "label": "polemic",
+   "criterion": "similes (ὥσπερ ... οὕτως) with concluding inference"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Jer.10.5",
+    "type": "callback",
+    "note": "'like a scarecrow in a cucumber field': כתמר מקשה המה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "μάρμαρος (1.71) 'marble' rotting is unclear (perhaps a glistening fabric); OCR 'όάμνῳ'."
+  }
+ },
+ {
+  "id": "EpJer.1.72a",
+  "ref": "EpJer.1.72",
+  "end": "EpJer.1.72",
+  "heb": "κρείσσων οὖν ἄνθρωπος δίκαιος οὐκ ἔχων εἶδωλα, ἔσται γὰρ μακράν ἀπὸ ὀνειδισμοῦ",
+  "gloss": "better then is a righteous man who has no idols, for he will be far from reproach",
+  "claim": "The letter concludes that a righteous person who has no idols is better, for he will be far from reproach.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Jeremiah",
+   "mediator": null
+  },
+  "addressee": "the exiles",
+  "evaluations": [
+   {
+    "evaluator": "Jeremiah (letter)",
+    "of": "a righteous man without idols",
+    "ref": "EpJer.1.72",
+    "note": "better, far from reproach"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "righteousness",
+   "idolatry",
+   "reproach"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "δίκαιος",
+    "gloss": "righteous"
+   },
+   {
+    "lemma": "εἴδωλον",
+    "gloss": "idol"
+   },
+   {
+    "lemma": "ὀνειδισμός",
+    "gloss": "reproach"
+   }
+  ],
+  "form": {
+   "label": "letter closing",
+   "criterion": "concluding comparative maxim introduced by οὖν"
+  },
+  "setting": "Letter of Jeremiah to those about to be taken captive to Babylon; describes the gods they will see there",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "κρείσσων οὖν ἄνθρωπος δίκαιος οὐκ ἔχων εἶδωλα",
+   "note": "the righteous man without idols is ranked better (than the idols and their worshippers)"
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ }
+]

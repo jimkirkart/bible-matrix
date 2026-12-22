@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holy Bible matrix: glossary of rare words</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&family=Noto+Serif+Hebrew&family=Noto+Serif:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e6e6e3);--mute:light-dark(#5d626b,#9da2aa);--rule:light-dark(#dcdde0,#2c3036);--acc:light-dark(#2b3a67,#9fb0e6);--soft:light-dark(#f3f4f7,#1b1e23)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif}
+main{max-width:760px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+a{color:var(--acc)} .back{font:15px "Source Sans 3",sans-serif}
+h1{font-weight:600;font-size:28px;margin:12px 0 6px} .lead{color:var(--mute);margin:0 0 18px}
+ol{padding-left:28px} li{margin:0 0 14px;scroll-margin-top:16px} li:target{background:var(--soft);outline:6px solid var(--soft)}
+h2{font:600 17px "Source Sans 3",sans-serif;margin:0} li p{margin:2px 0} .d{color:var(--mute);font-size:15.5px}
+.p{font:600 12px "Source Sans 3",sans-serif;color:var(--mute);margin-left:6px;text-transform:uppercase;letter-spacing:.04em}
+
+.w{margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.w:target{background:var(--soft);outline:8px solid var(--soft)}
+.w h3{font-weight:400;font-size:26px;margin:0}
+.he{font-family:"Noto Serif Hebrew","SBL Hebrew",serif;direction:rtl;unicode-bidi:isolate}
+.gk{font-family:"Noto Serif","SBL Greek",serif}
+.meta{font:15px "Source Sans 3",sans-serif;color:var(--mute);margin:2px 0 8px}
+.w p{margin:4px 0} .lab{font:600 13px "Source Sans 3",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin-right:6px}
+sup a{text-decoration:none;font:12px "Source Sans 3",sans-serif}
+.fn{font-size:14px;color:var(--mute);margin:8px 0 0;padding-left:22px} .fn li{margin:2px 0}
+.unc li{margin:2px 0} #st{color:var(--mute)}
+</style><script src="site.js"></script>
+</head><body><main>
+<a class="back" href="read.html">Read by unit</a>
+<h1>Glossary of rare words</h1>
+<p class="lead">Key terms recorded in the matrix that occur only once in their testament: once in the Hebrew Bible (counted by lemma in the Open Scriptures Hebrew Bible morphology of the Westminster Leningrad Codex) or once in the Greek New Testament (counted by lemma in MorphGNT, SBL Greek New Testament). Each entry was read by an analyst against the passage, the lexicons and the Greek Old Testament. Sources are given in the numbered notes under each entry.</p>
+<div id="st">Loading…</div><div id="L"></div>
+</main><script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pr=r=>{const m=String(r).match(/^(.+?)\.(\d+)\.(\d+)$/);return m?`${m[1]} ${m[2]}:${m[3]}`:r};
+const hid=id=>'e-'+id.replace(/\./g,'-');
+const host=u=>{try{const x=new URL(u);return x.hostname.replace(/^www\./,'')+(x.pathname.length>1?x.pathname.split('/').slice(-1)[0].slice(0,40):'')}catch(_){return u}};
+const cls=w=>w.test==='ot'?'he':'gk';
+function rec(w){const N=[];const fn=(txt,urls)=>{N.push({txt,urls:urls||[]});return `<sup><a href="#${w.id}-n${N.length}">[${N.length}]</a></sup>`};
+ const cnt=w.countUrls.length?fn(w.test==='ot'?'Occurrence count: Open Scriptures Hebrew Bible morphology (lemma).':'Occurrence count: MorphGNT, SBL Greek New Testament (lemma).',w.countUrls):'';
+ const lex=w.lex.map(l=>fn((l.source?l.source+': ':'')+l.text,l.urls)).join('');
+ const ver=w.ver.map(v=>`<p><span class="lab">Ancient versions</span>${esc(v.text)}${v.urls.length?fn('Greek Old Testament: Brenton\'s Septuagint (1851).',v.urls):''}</p>`).join('');
+ const u=w.unc?`<p><span class="lab">Uncertainty</span>${esc(w.unc.note)}</p>${w.unc.proposals.length?'<ul class="unc">'+w.unc.proposals.map(p=>`<li>${esc(p.meaning)}${p.basis?' <span class="d">('+esc(p.basis)+')</span>':''}</li>`).join('')+'</ul>':''}`:'';
+ const nt=w.notes.map(n=>`<p><span class="lab">Note</span>${esc(n)}</p>`).join('');
+ const occ=w.occ.map(pr).join(', '), ps=w.passages.map(p=>`<a href="index.html#${hid(p)}">${esc(pr(p.replace(/[a-z]+$/,'')))}</a>`).join(', ');
+ const h=`<h3><span class="${cls(w)}">${esc(w.lemma)}</span></h3><div class="meta">${esc(w.tr)}${w.pos?' · '+esc(w.pos):''} · occurs ${w.count===1?'once':esc(w.count)+' times'}: ${esc(occ)}${cnt}${w.status!=='entered'?' · left uncertain, reason stated':''}</div>
+ <p>${esc(w.meaning)}${lex}</p>${ver}${u}${nt}<p><span class="lab">Passages</span>${ps}</p>`;
+ return `<section class="w" id="${w.id}">${h}<ol class="fn">${N.map((n,i)=>`<li id="${w.id}-n${i+1}">${esc(n.txt)} ${n.urls.map(x=>`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(host(x))}</a>`).join(' · ')}</li>`).join('')}</ol></section>`}
+fetch('data/words.json').then(r=>r.json()).then(d=>{const W=d.words,ot=W.filter(w=>w.test==='ot'),nt=W.filter(w=>w.test==='nt');
+ $('st').textContent=`${W.length} words: ${ot.length} in the Hebrew Bible, ${nt.length} in the New Testament.`;
+ $('L').innerHTML=`<h2 style="font-size:20px;margin:22px 0 10px">Hebrew Bible</h2>`+ot.map(rec).join('')+`<h2 style="font-size:20px;margin:22px 0 10px">New Testament</h2>`+nt.map(rec).join('');
+ if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}}).catch(e=>{$('st').textContent='The glossary could not be loaded: '+e.message});
+</script></body></html>

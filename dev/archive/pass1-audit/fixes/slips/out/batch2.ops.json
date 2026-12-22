@@ -1,0 +1,242 @@
+[
+ {
+  "unit": "S028",
+  "op": "settext",
+  "book": "2Chr",
+  "key": "24.6",
+  "english": "And the king called for Jehoiada the chief, and said unto him: 'Why hast thou not required of the Levites to bring in out of Judah and out of Jerusalem the tax of Moses the servant of the LORD, and of the congregation of Israel, for the tent of the testimony?' [wording corrected; the digital source text reads \"and unto him\"]",
+  "reason": "The verb 'said' has dropped from the digital text; the Hebrew has וַיֹּאמֶר לוֹ and the sentence is ungrammatical without it, so the printed JPS 1917 evidently reads 'and said unto him'."
+ },
+ {
+  "unit": "S029",
+  "op": "settext",
+  "book": "2Chr",
+  "key": "18.23",
+  "english": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah upon the cheek, and said: 'Which way went the spirit of the LORD from me to speak unto thee?' [wording corrected; the digital source text reads \"upon the check\"]",
+  "reason": "'check' is a digitisation slip for 'cheek' (Hebrew עַל־הַלֶּחִי); the printed edition cannot have read 'check'."
+ },
+ {
+  "unit": "S030",
+  "op": "settext",
+  "book": "2Chr",
+  "key": "18.28",
+  "english": "So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth-gilead. [wording corrected; the digital source text reads \"the kind of Judah\"]",
+  "reason": "'kind' is a digitisation slip for 'king' (Hebrew מֶלֶךְ־יְהוּדָה); the printed edition cannot have read 'the kind of Judah'."
+ },
+ {
+  "unit": "S031",
+  "op": "settext",
+  "book": "2Chr",
+  "key": "26.10",
+  "english": "And he built towers in the wilderness, and hewed out many cisterns, for he had much cattle; in the Lowland also, and in the table-land; and he had husbandmen and vinedressers in the mountains and in the fruitful fields; for he loved husbandry. [wording corrected; the digital source text reads \"And be built\"]",
+  "reason": "'be' is a digitisation slip for 'he' (Hebrew וַיִּבֶן, third person masculine singular); the printed edition cannot have read 'And be built'."
+ },
+ {
+  "unit": "S032",
+  "op": "nochange",
+  "id": "2Esd.1.1a",
+  "finding": "2Esd 1.2 garbled genealogy ('the son of And he spake unto the of Borith').",
+  "status": "outside scope, reason stated",
+  "reason": "The garbled words stand in the ORIG column of 2 Esdras (an English-only book whose English column is empty), not in the English display line that settext sets; the corruption (where the KJV Apocrypha reads 'the son of Arna, the son of Ozias, the son of Borith') belongs to the source-text layer that builds the 2 Esdras ORIG column."
+ },
+ {
+  "unit": "S033",
+  "op": "nochange",
+  "id": "2Esd.6.41a",
+  "finding": "ORIG slips already flagged: 6.42 'six pats', 8.35 'them is no man', 9.44 'make my, prayer', 10.20 'counselled. by me', 11.13 'stood up. and reigned', 11.36 'I head a voice'.",
+  "status": "outside scope, reason stated",
+  "reason": "All six slips stand in the ORIG column of English-only 2 Esdras, whose English column is empty, so they are not English display lines that settext sets; they belong to the source-text layer, where the evident printed readings are 'six parts' (6.42), 'there is no man' (8.35), 'make my prayer' (9.44), 'counselled by me' (10.20), 'stood up and reigned' (11.13) and 'I heard a voice' (11.36)."
+ },
+ {
+  "unit": "S034",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "4.27",
+  "english": "And when she came to the man of God to the hill, she caught hold of his feet. And Gehazi came near to thrust her away; but the man of God said: 'Let her alone; for her soul is bitter within her; and the LORD hath hid it from me, and hath not told me.' [wording corrected; the digital source text reads \"hath not told Me\"]",
+  "reason": "The pronoun is Elisha's own (Hebrew לִי, parallel to the lower-case 'from me' in the same clause); JPS 1917 capitalises only divine pronouns, so the capital is a digitisation slip."
+ },
+ {
+  "unit": "S034",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "12.17",
+  "english": "The forfeit money, and the sin money, was not brought into the house of the LORD; it was the priests'. [wording corrected; the digital source text reads \"it was the priests.\"]",
+  "reason": "Without the possessive apostrophe the clause misstates the Hebrew לַכֹּהֲנִים יִהְיוּ ('it belonged to the priests'); the edition's wording, as in the KJV it follows here, is 'it was the priests''."
+ },
+ {
+  "unit": "S034",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "12.19",
+  "english": "And Jehoash king of Judah took all the hallowed things that Jehoshaphat, and Jehoram, and Ahaziah, his fathers, kings of Judah, had dedicated, and his own hallowed things, and all the gold that was found in the treasures of the house of the LORD, and of the king's house, and sent it to Hazael king of Aram; and he went away from Jerusalem. [wording corrected; the digital source text reads \"Jehoash king Judah\"]",
+  "reason": "The function word 'of' has dropped (Hebrew מֶלֶךְ־יְהוּדָה; the same verse reads 'kings of Judah'); the printed edition cannot have read 'king Judah'."
+ },
+ {
+  "unit": "S035",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "1.16",
+  "english": "And he said unto him: 'Thus saith the LORD: Forasmuch as thou hast sent messengers to inquire of Baal-zebub the god of Ekron, is it because there is no God in Israel to inquire of His word? therefore thou shalt not come down from the bed whither thou art gone up, but shalt surely die.' [wording corrected; the digital source text reads \"whether thou art gone up\"]",
+  "reason": "'whether' is a digitisation slip for 'whither' (Hebrew אֲשֶׁר־עָלִיתָ שָּׁם, 'to which thou art gone up'), the reading of 2 Kgs 1:4 and 1:6 in the same edition; 'whether' yields no sense."
+ },
+ {
+  "unit": "S035",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "2.11",
+  "english": "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, which parted them both asunder; and Elijah went up by a whirlwind into heaven. [wording corrected; the digital source text reads \"assunder\"]",
+  "reason": "'assunder' is a misspelling introduced in digitisation; the printed edition reads 'asunder'."
+ },
+ {
+  "unit": "S036",
+  "op": "settext",
+  "book": "2Kgs",
+  "key": "18.24",
+  "english": "How then canst thou turn away the face of one captain, even of the least of my master's servants? and yet thou puttest thy trust on Egypt for chariots and for horsemen! [wording corrected; the digital source text reads \"my masters servants\"]",
+  "reason": "The possessive apostrophe has dropped in digitisation (Hebrew עַבְדֵי אֲדֹנִי); the parallel Isa 36:9 in the same source reads 'my master's servants'."
+ },
+ {
+  "unit": "S037",
+  "op": "nochange",
+  "id": "2Macc.4.18a",
+  "finding": "Greek text of 4.19-4.20 looks truncated (lacks 'διὰ τὸ μὴ καθήκειν …' and 'ἐγένετο μὲν διὰ τὸν ἀποστείλαντα …')",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the Greek (original-language) line, not the English display text; the English of 4.19-4.20 is complete. It belongs to the Greek source-text layer (Swete text build), which should be checked against the printed Swete for the missing clauses."
+ },
+ {
+  "unit": "S038",
+  "op": "nochange",
+  "id": "2Macc.1.19a",
+  "finding": "KJV half-verse divisions at 1.20/1.21 and 4.27/4.28 put part of the next Greek verse in the preceding English line",
+  "status": "kept: printed edition's wording",
+  "reason": "The English lines reproduce the verse division printed in the KJV Apocrypha, which ends 1:20 with 'but when they told us they found no fire, but thick water;' and divides 4:27/4:28 likewise; the wording is the edition's own and no slip of digitisation is involved. Any clause-level realignment with the Greek is a matter for the display layer, not a correction of wording."
+ },
+ {
+  "unit": "S039",
+  "op": "nochange",
+  "id": "2Sam.7.22a",
+  "finding": "EX8: 2 Sam 7:22 ENG \"O LORD God\" for אֲדֹנָי יְהוִה.",
+  "status": "kept: printed edition's wording",
+  "reason": "The rendering is not an evident digitisation slip: an exchange of capitalisation between two words is not a transcription error, and 'O LORD God' is the rendering of יְהוָה אֱלֹהִים, which several Masoretic witnesses and printed Hebrew editions read at 7:22 (as the KJV rendered it, and as the same source has at 7:25); the JPS 1917 rendering here plausibly follows such a Hebrew text. The matrix Hebrew (אֲדֹנָי יְהוִה) and the English therefore reflect different Hebrew readings, which is not a display slip."
+ },
+ {
+  "unit": "S040",
+  "op": "settext",
+  "book": "2Sam",
+  "key": "24.13",
+  "english": "So Gad came to David, and told him, and said unto him: 'Shall seven years of famine come unto thee in thy land? or wilt thou flee three months before thy foes while they pursue thee? or shall there be three days' pestilence in thy land? now advise thee, and consider what answer I shall return to Him that sent me.' [wording corrected; the digital source text reads \"Him that sent Me\"]",
+  "reason": "The pronoun 'me' is Gad's own (Hebrew שֹׁלְחִי); JPS 1917 capitalises divine pronouns only, so 'Him' (God) stands and the capital of 'Me' is a digitisation slip."
+ },
+ {
+  "unit": "S041",
+  "op": "settext",
+  "book": "2Sam",
+  "key": "15.33",
+  "english": "And David said unto him: 'If thou passest on with me, then thou wilt be a burden unto me; [wording corrected; the digital source text reads \"a burden unto Me\"]",
+  "reason": "The pronoun is David's own (Hebrew עָלַי), written lower case earlier in the same clause ('with me'); JPS 1917 capitalises divine pronouns only, so the capital is a digitisation slip."
+ },
+ {
+  "unit": "S042",
+  "op": "settext",
+  "book": "2Sam",
+  "key": "22.27",
+  "english": "With the pure Thou dost show Thyself pure; and with the crooked Thou dost show Thyself subtle. [wording corrected; the digital source text reads \"Thou dost show myself pure\"]",
+  "reason": "'myself' is a slip for 'Thyself': the Hebrew תִּתָּבָר is second person, the parallel half-verse reads 'Thou dost show Thyself subtle', and the same edition at Ps 18:27 reads 'With the pure Thou dost show Thyself pure'."
+ },
+ {
+  "unit": "S043",
+  "op": "nochange",
+  "id": "2Sam.17.24a",
+  "finding": "EX11: 2 Sam 17:25 ENG \"Ithra the Jesraelite\" for הַיִּשְׂרְאֵלִי.",
+  "status": "left uncertain, reason stated",
+  "reason": "'Jesraelite' occurs nowhere else in the source, which elsewhere has 'Israelite' and 'Jezreelite'; it may be a transcription slip for either, or an unusual printed transliteration of הַיִּשְׂרְאֵלִי. Only the printed JPS 1917 page for 2 Sam 17:25 would settle which form the edition prints."
+ },
+ {
+  "unit": "S044",
+  "op": "settext",
+  "book": "2Sam",
+  "key": "14.28",
+  "english": "And Absalom dwelt two full years in Jerusalem; and he saw not the king's face. [wording corrected; the digital source text reads \"the kings face\"]",
+  "reason": "The possessive apostrophe has dropped in digitisation (Hebrew פְּנֵי הַמֶּלֶךְ); the same source reads 'the king's face' at 14:24 and 14:32."
+ },
+ {
+  "unit": "S045",
+  "op": "nochange",
+  "id": "2Thess.1.7",
+  "finding": "ASV places 'in flaming fire' at the end of 1:7 while SBLGNT has ἐν φλογὶ πυρός in 1:8.",
+  "status": "kept: printed edition's wording",
+  "reason": "The printed ASV (like the KJV) ends 2 Thess 1:7 with 'in flaming fire,'; the English line reproduces the edition's own verse division and wording, so there is no digitisation slip. Clause-level alignment with the SBLGNT verse division is a display-layer matter, not a correction of wording."
+ },
+ {
+  "unit": "S046",
+  "op": "nochange",
+  "id": "3Macc.6.1a",
+  "finding": "The English of 6.1 reads 'an illustrious priest' where the Greek has 'τῶν ἀπὸ τῆς χώρας Ἰουδαίων'.",
+  "status": "kept: printed edition's wording",
+  "reason": "The digital source (Updated Brenton) reads 'an illustrious priest of the country', a coherent rendering of the Greek reading τῶν ἀπὸ τῆς χώρας ἱερέων found in other editions of 3 Maccabees; the difference from the Swete Greek is one of base text, not a digitisation slip, and the English is corrected only to the printed edition's wording."
+ },
+ {
+  "unit": "S047",
+  "op": "nochange",
+  "id": "3Macc.1.8a",
+  "finding": "The English of 1.9 reads 'the Greatest God' where the Greek has 'τῷ πιστῷ θεῷ'.",
+  "status": "kept: printed edition's wording",
+  "reason": "'the Greatest God' is a coherent rendering of the reading τῷ μεγίστῳ θεῷ found in other editions of 3 Maccabees, and agrees with the digital source (Updated Brenton); the difference from the Swete Greek is one of base text, not a digitisation slip."
+ },
+ {
+  "unit": "S048",
+  "op": "nochange",
+  "id": "4Macc.1.25a",
+  "finding": "The English of 1.26 adds 'faithlessness', which has no counterpart in the Greek list.",
+  "status": "kept: printed edition's wording",
+  "reason": "The added item agrees with the digital source (Updated Brenton) and is a well-formed member of the list; it reflects the translator's base text or rendering rather than any slip of digitisation, and the English is corrected only to the printed edition's wording."
+ },
+ {
+  "unit": "S049",
+  "op": "nochange",
+  "id": "4Macc.11.1a",
+  "finding": "English omissions: 11.12 omits ἄκων, 16.14 omits 'than a man', 16.24 omits 'rather to die', 13.9 reads 'Assyria' for Συρίας.",
+  "status": "kept: printed edition's wording",
+  "reason": "Each of the four lines is complete and grammatical and agrees with the digital source (Updated Brenton); the differences are condensations by the translator (11.12, 16.14, 16.24, where 'overpersuaded them from transgressing' renders the comparison freely) or a different Greek reading (13.9, Ἀσσυρίας in other editions), not broken text that a slip of digitisation would produce."
+ },
+ {
+  "unit": "S050",
+  "op": "nochange",
+  "id": "4Macc.17.7a",
+  "finding": "ORIG 17.9-17.10 shows the literal string 'U+03F2' for lunate sigma.",
+  "status": "outside scope, reason stated",
+  "reason": "The defect is in the Greek (original-language) line, where the code point U+03F2 has been written as literal text instead of the character ϲ (lunate sigma, or final/medial sigma); the English lines are sound. It belongs to the Greek text build, which should convert the escape and check the other evident errors in these lines (for example φυνὴ φεραιά, βίδν, Ἐβρδίων)."
+ },
+ {
+  "unit": "S051",
+  "op": "nochange",
+  "id": "Acts.2.9a",
+  "finding": "Acts.2.10-11 (ENG): the ASV puts 'both Jews and proselytes' at the end of v.10, while the SBLGNT has Ἰουδαῖοί τε καὶ προσήλυτοι in v.11.",
+  "status": "kept: printed edition's wording",
+  "reason": "The printed ASV (like the KJV) ends Acts 2:10 with 'both Jews and proselytes,'; the English line reproduces the edition's own verse division and wording, so there is no digitisation slip. Clause-level alignment with the SBLGNT verse division is a display-layer matter, not a correction of wording."
+ },
+ {
+  "unit": "S052",
+  "op": "nochange",
+  "id": "Acts.3.19a",
+  "finding": "Acts.3.19-20 (ENG): the ASV v.19 contains 'that so there may come seasons of refreshing', which in the SBLGNT is v.20.",
+  "status": "kept: printed edition's wording",
+  "reason": "The printed ASV ends Acts 3:19 with 'that so there may come seasons of refreshing from the presence of the Lord;' and begins 3:20 with 'and that he may send the Christ'; the English line reproduces the edition's own verse division and wording, so there is no digitisation slip. Alignment with the SBLGNT verse division is a display-layer matter."
+ },
+ {
+  "unit": "S053",
+  "op": "nochange",
+  "id": "Acts.5.38a",
+  "finding": "Acts.5.39-40 (ENG): SBLGNT v.39 ends with ἐπείσθησαν δὲ αὐτῷ, but the ASV places 'And to him they agreed' at the start of v.40.",
+  "status": "kept: printed edition's wording",
+  "reason": "The printed ASV (like the KJV) begins Acts 5:40 with 'And to him they agreed:'; the English line reproduces the edition's own verse division and wording, so there is no digitisation slip. Alignment with the SBLGNT verse division is a display-layer matter."
+ },
+ {
+  "unit": "S054",
+  "op": "settext",
+  "book": "Acts",
+  "key": "4.28",
+  "english": "to do whatsoever thy hand and thy counsel foreordained to come to pass. [wording corrected; the digital source text reads \"thy council\"]",
+  "reason": "'council' is a digitisation slip for 'counsel': the Greek is ἡ βουλή (God's purpose), which the ASV renders 'counsel' throughout Acts (2:23 'determinate counsel', 13:36, 20:27 'the whole counsel of God'), and 'thy hand and thy council foreordained' yields no sense."
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "unit": "S136",
+  "entry": "Judg.7.12a",
+  "finding": "EX0: Judg 7:13 ENG \"unto his follow\" for \"fellow\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S137",
+  "entry": "Judg.7.22a",
+  "finding": "EX1: Judg 7:22 ENG stray \"a\" in \"sword a against his fellow\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S138",
+  "entry": "Judg.13.8a",
+  "finding": "EX10: Judg 13:8 ENG \"Oh, LORD\" for בִּי אֲדוֹנָי (Adonai).",
+  "referral": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+ },
+ {
+  "unit": "S139",
+  "entry": "Judg.20.3a",
+  "finding": "EX11: Judg 20:7 ENG \"advice and council\" for \"counsel\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S140",
+  "entry": "Lam.3.30",
+  "finding": "The English 'him that smiteth him let him be filled' lacks a comma.",
+  "referral": "The wording stands as in the JPS source text (matrix/src/jps.tsv, LAM 3:30); settext is confined to deuterocanonical typing slips, so the punctuation is referred to the display layer."
+ },
+ {
+  "unit": "S141",
+  "entry": "Lev.4.3a",
+  "finding": "Lev.4.9 ENG: 'by kidneys', where JPS 1917 has 'by the kidneys' (an article other than before LORD is dropped).",
+  "referral": "The displayed English of Lev 4:9 still reads 'take away by kidneys'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the article ('by the kidneys') in the Torah English display."
+ },
+ {
+  "unit": "S142",
+  "entry": "Lev.11.24a",
+  "finding": "Lev.11.26 ENG: 'every one that to toucheth them' has a stray 'to'.",
+  "referral": "The displayed English of Lev 11:26 still reads 'every one that to toucheth them'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray 'to' from the Torah English display."
+ },
+ {
+  "unit": "S143",
+  "entry": "Lev.11.1a",
+  "finding": "Lev.11.6 ENG: the final full stop is missing.",
+  "referral": "Already resolved: the displayed English of Lev 11:6 now ends with a full stop."
+ },
+ {
+  "unit": "S144",
+  "entry": "Lev.18.7a",
+  "finding": "Lev.18.14 (ENG): 'thy fathers brother' is missing its apostrophe; a typo in the English column.",
+  "referral": "The displayed English of Lev 18:14 still reads 'thy fathers brother'. The settext operation is confined to the deuterocanon, so the matrix thread must restore the apostrophe ('thy father's brother') in the Torah English display."
+ },
+ {
+  "unit": "S145",
+  "entry": "Lev.18.7a",
+  "finding": "Lev.18.15 (ENG): 'thy son' wife' drops the s of son's; a typo in the English column.",
+  "referral": "The displayed English of Lev 18:15 still reads 'thy son' wife'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'thy son's wife'."
+ },
+ {
+  "unit": "S146",
+  "entry": "Luke.6.17a",
+  "finding": "English 6.17 carries words that stand in Greek 6.18",
+  "referral": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+ },
+ {
+  "unit": "S147",
+  "entry": "Luke.7.18a",
+  "finding": "English 7.18/7.19 boundary differs from the SBLGNT",
+  "referral": "The ASV 1901 divides these verses differently from the SBLGNT; this is the known versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+ },
+ {
+  "unit": "S148",
+  "entry": "Mark.3.19-3.20",
+  "finding": "ENG line for 3.19 ends with 'And he cometh into a house.', the opening of SBL 3.20",
+  "referral": "The ASV 1901 divides Mark 3:19-20 differently from the SBLGNT; this is the known base-text and versification difference of the English column, not an entry error, and no settext operation applies outside the deuterocanon."
+ },
+ {
+  "unit": "S149",
+  "entry": "Mark.12.15",
+  "finding": "ASV line opens with 'Shall we give, or shall we not give?', which the SBLGNT places at the end of 12.14",
+  "referral": "This is the known versification difference between the ASV 1901 and the SBLGNT, not an entry error; no settext operation applies outside the deuterocanon."
+ },
+ {
+  "unit": "S150",
+  "entry": "Neh.3.1a",
+  "finding": "metaCandidate says the Elephantine papyri name Johanan as grandson of Eliashib.",
+  "referral": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread, since the descent from Eliashib comes from Neh 12, not from the papyri."
+ },
+ {
+  "unit": "S151",
+  "entry": "Neh.9.18",
+  "finding": "The English lacks a closing quotation mark after the calf speech.",
+  "referral": "The reading stands in the JPS source text (matrix/src/jps.tsv, NEH 9:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S152",
+  "entry": "Num.1.1a",
+  "finding": "Num.1.1 (ENG): JPS line reads 'after the were come out' for 'after they were come out' (changed word; compare Num.9.1 ENG 'after they were come out').",
+  "referral": "The displayed English of Num 1:1 still reads 'after the were come out'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'after they were come out'."
+ },
+ {
+  "unit": "S153",
+  "entry": "Num.7.18a",
+  "finding": "Num.7.59 (ENG): 'five he-lamb of the first year' where every parallel verse reads 'he-lambs' (possible transcription slip; low confidence whether the source edition has it).",
+  "referral": "The displayed English of Num 7:59 reads 'five he-lamb'; every parallel verse reads 'he-lambs'. Whether the source edition has the singular is unverified; the matrix thread should check the edition before correcting the Torah English display, since settext is confined to the deuterocanon."
+ },
+ {
+  "unit": "S154",
+  "entry": "Num.16.4a",
+  "finding": "Num.16.6 (verse): ENG reads 'censors' for censers; possibly a slip in the source edition.",
+  "referral": "The displayed English of Num 16:6 reads 'censors' for 'censers'; whether the source edition has the slip is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display."
+ },
+ {
+  "unit": "S155",
+  "entry": "Num.16.28a",
+  "finding": "Num.16.29 (verse): ENG 'LORD hath not sent Me' capitalises Moses' own 'me' as a divine pronoun; possibly a slip in the source edition.",
+  "referral": "The displayed English of Num 16:29 capitalises 'Me' in Moses' own words; whether the source edition has this is unverified. The settext operation is confined to the deuterocanon, so the matrix thread must check the edition and correct the Torah English display to 'me'."
+ },
+ {
+  "unit": "S156",
+  "entry": "Num.26.28a",
+  "finding": "Num.26.34 (ENG): the JPS line ends with a stray closing quotation mark.",
+  "referral": "The English line for Num 26:34 in the current matrix text reads \"...fifty and two thousand and seven hundred.\" with no stray quotation mark, so the slip is already absent; no entry field is affected."
+ },
+ {
+  "unit": "S157",
+  "entry": "Phil.2.7",
+  "finding": "Verse-boundary difference between SBLGNT 2:7 and the ASV display line of 2:8.",
+  "referral": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+ },
+ {
+  "unit": "S158",
+  "entry": "PrAzar.3.42a",
+  "finding": "PrAzar.3.43/3.44 ENG: 'let all them that do thy servants hurt be ashamed' (Greek 3.44a) appears under 3.43.",
+  "referral": "The English follows the KJV's verse division of the Song of the Three, which places the clause in its v. 20; this is not a typing slip, so settext does not apply, and the entries render the Greek. The placement is referred to the display layer."
+ },
+ {
+  "unit": "S159",
+  "entry": "Prov.3.18",
+  "finding": "The English reads 'every one that holdest her fast' for 'holdeth'.",
+  "referral": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 3:18); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S160",
+  "entry": "Prov.6.8",
+  "finding": "The English reads 'and gatherest her food' for 'gathereth'.",
+  "referral": "The wording stands in the JPS source text (matrix/src/jps.tsv, PRO 6:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S161",
+  "entry": "Prov.16.4",
+  "finding": "The English reads 'every things' for 'every thing'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 16:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S162",
+  "entry": "Prov.17.4",
+  "finding": "The English reads 'A evil-doer' for 'An evil-doer'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 17:4); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ }
+]

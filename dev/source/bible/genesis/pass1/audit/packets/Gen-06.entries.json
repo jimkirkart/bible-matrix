@@ -1,0 +1,5081 @@
+[
+{
+"id": "Gen.43.8a",
+"ref": "Gen.43.8",
+"end": "Gen.43.10",
+"heb": "אָנֹכִי אֶעֶרְבֶנּוּ מִיָּדִי תְּבַקְשֶׁנּוּ אִם־לֹא הֲבִיאֹתִיו אֵלֶיךָ … וְחָטָאתִי לְךָ כָּל־הַיָּמִים",
+"gloss": "I will be surety for him; from my hand you may seek him; if I do not bring him to you … then I will have sinned against you all the days",
+"claim": "Judah urges Israel to send the boy so all may live, pledges himself as surety for Benjamin, accepting lifelong guilt if he fails, and notes they could have gone twice by now.",
+"speaker": {
+"type": "human",
+"name": "Judah",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "pledge speech",
+"criterion": "first-person yiqtol + conditional 'im lo' with weqatal apodosis"
+},
+"setting": "Canaan",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְנִחְיֶה וְלֹא נָמוּת",
+"gloss": "and we shall live and not die",
+"class": "purpose",
+"who": "Judah"
+}
+],
+"links": [
+{
+"ref": "Gen.44.32",
+"type": "back_reference",
+"note": "כִּי עַבְדְּךָ עָרַב אֶת־הַנַּעַר ... וְחָטָאתִי לְאָבִי כָּל־הַיָּמִים",
+"to": [
+"Gen.44.30a"
+]
+},
+{
+"ref": "Gen.42.2",
+"type": "repetition",
+"note": "וְנִחְיֶה וְלֹא נָמוּת",
+"to": [
+"Gen.42.1a"
+]
+}
+],
+"metaCandidate": "Personal suretyship (ערב) in ANE law (Laws of Hammurabi 151; Old Babylonian surety contracts)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH contains no general provision on personal suretyship comparable to Judah's pledge. It neither attests nor conflicts with the claim.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עָרַב",
+"gloss": "be surety"
+},
+{
+"lemma": "חָטָא",
+"gloss": "bear blame"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Gen.43.11a",
+"ref": "Gen.43.11",
+"end": "Gen.43.14",
+"heb": "קְחוּ מִזִּמְרַת הָאָרֶץ … אוּלַי מִשְׁגֶּה הוּא … וְאֵל שַׁדַּי יִתֵּן לָכֶם רַחֲמִים לִפְנֵי הָאִישׁ … וַאֲנִי כַּאֲשֶׁר שָׁכֹלְתִּי שָׁכָלְתִּי",
+"gloss": "Take of the choice produce of the land … perhaps it was a mistake … and may El Shaddai give you mercy before the man … and I, as I am bereaved, I am bereaved",
+"claim": "Israel instructs his sons to take a gift of the land's produce, double silver and the returned silver, perhaps returned by mistake, and Benjamin; he invokes El Shaddai to grant them mercy before the man and resigns himself to bereavement.",
+"speaker": {
+"type": "human",
+"name": "Israel",
+"mediator": null
+},
+"addressee": "his sons",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Canaan",
+"links": [
+{
+"ref": "Gen.37.25",
+"type": "repetition",
+"note": "צֳרִי ... נְכֹאת וָלֹט",
+"to": [
+"Gen.37.25a"
+]
+},
+{
+"ref": "Gen.17.1",
+"type": "formula",
+"note": "divine name אֵל שַׁדַּי",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.28.3",
+"type": "formula",
+"note": "prayer-wish with וְאֵל שַׁדַּי + jussive",
+"to": [
+"Gen.27.46a"
+]
+}
+],
+"metaCandidate": "Canaanite export goods (balm, honey/date syrup, pistachios, almonds) to Egypt",
+"keyTerms": [
+{
+"lemma": "זִמְרָה",
+"gloss": "choice produce"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "gift"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "mercy"
+},
+{
+"lemma": "שָׁכֹל",
+"gloss": "be bereaved"
+}
+]
+},
+{
+"id": "Gen.43.15a",
+"ref": "Gen.43.15",
+"end": "Gen.43.18",
+"heb": "הָבֵא אֶת־הָאֲנָשִׁים הַבָּיְתָה … עַל־דְּבַר הַכֶּסֶף הַשָּׁב בְּאַמְתְּחֹתֵינוּ בַּתְּחִלָּה אֲנַחְנוּ מוּבָאִים לְהִתְגֹּלֵל עָלֵינוּ",
+"gloss": "Bring the men into the house … Because of the silver returned in our sacks at the first we are being brought, to roll upon us",
+"claim": "The narrator states the men went down with gift, silver and Benjamin; Joseph, seeing Benjamin, ordered them brought to his house for a midday meal; the men feared it was a pretext to seize them as slaves on account of the silver.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Joseph's house, Egypt",
+"flag": {
+"reason": "לְהִתְגֹּלֵל עָלֵינוּ is a rare expression ('to roll himself upon us', i.e. attack/accuse)."
+},
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "גָּלַל",
+"gloss": "assail"
+}
+]
+},
+{
+"id": "Gen.43.19a",
+"ref": "Gen.43.19",
+"end": "Gen.43.23",
+"heb": "לֹא יָדַעְנוּ מִי־שָׂם כַּסְפֵּנוּ בְּאַמְתְּחֹתֵינוּ … אֱלֹהֵיכֶם וֵאלֹהֵי אֲבִיכֶם נָתַן לָכֶם מַטְמוֹן בְּאַמְתְּחֹתֵיכֶם כַּסְפְּכֶם בָּא אֵלָי",
+"gloss": "We do not know who put our silver in our sacks … Your God and the God of your father has given you treasure in your sacks; your silver came to me",
+"claim": "The brothers explain to the steward that they found their silver and have brought it back; the steward tells them not to fear, that their God and their father's God gave them hidden treasure, that he received their silver, and releases Simeon.",
+"speaker": {
+"type": "human",
+"name": "Joseph's steward",
+"mediator": null
+},
+"addressee": "the brothers",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Joseph's steward",
+"ref": "Gen.42.25",
+"note": "The narrator stated that Joseph commanded the silver returned; the steward attributes it to their God. The text does not adjudicate between the two descriptions."
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "entrance of Joseph's house",
+"links": [
+{
+"ref": "Gen.42.25",
+"type": "back_reference",
+"note": "the silver returned by Joseph's order",
+"to": [
+"Gen.42.25a"
+]
+},
+{
+"ref": "Gen.42.28",
+"type": "callback",
+"note": "מַה־זֹּאת עָשָׂה אֱלֹהִים לָנוּ answered",
+"to": [
+"Gen.42.25a"
+]
+}
+],
+"flag": {
+"reason": "Speaker of 43.23 is 'the man over Joseph's house'; his attribution coexists with the narrator's account in 42.25."
+},
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "מַטְמוֹן",
+"gloss": "treasure"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Gen.43.24a",
+"ref": "Gen.43.24",
+"end": "Gen.43.25",
+"heb": "וַיִּתֶּן־מַיִם וַיִּרְחֲצוּ רַגְלֵיהֶם … וַיָּכִינוּ אֶת־הַמִּנְחָה עַד־בּוֹא יוֹסֵף בַּצָּהֳרָיִם",
+"gloss": "and he gave water and they washed their feet … and they prepared the gift until Joseph's coming at noon",
+"claim": "The narrator states the steward brought them in, gave water for their feet and fodder for the donkeys, and they prepared their gift for Joseph's arrival at noon, having heard they would eat there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Joseph's house",
+"keyTerms": [
+{
+"lemma": "רָחַץ",
+"gloss": "wash"
+},
+{
+"lemma": "רֶגֶל",
+"gloss": "foot"
+},
+{
+"lemma": "מִסְפּוֹא",
+"gloss": "fodder"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "gift"
+}
+]
+},
+{
+"id": "Gen.43.26a",
+"ref": "Gen.43.26",
+"end": "Gen.43.30",
+"heb": "וַיִּשְׁתַּחֲווּ־לוֹ אָרְצָה … עוֹדֶנּוּ חָי וַיִּקְּדוּ וישתחו … אֱלֹהִים יָחְנְךָ בְּנִי … כִּי־נִכְמְרוּ רַחֲמָיו אֶל־אָחִיו",
+"gloss": "and they bowed down to him to the ground … He is still alive; and they bowed their heads and prostrated … God be gracious to you, my son … for his compassion grew warm toward his brother",
+"claim": "The narrator states that the brothers presented their gift and bowed down; Joseph asked after their father, blessed Benjamin with 'God be gracious to you, my son', and hurried out to weep because his compassion for his brother was stirred.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.37.7",
+"type": "fulfillment",
+"note": "bowing השתחוה before Joseph",
+"to": [
+"Gen.37.5a"
+]
+},
+{
+"ref": "Gen.37.10",
+"type": "callback",
+"note": "אָרְצָה with bowing",
+"to": [
+"Gen.37.9a"
+]
+}
+],
+"flag": {
+"reason": "43.28 has ketiv וישתחו without vowels (qere וַיִּשְׁתַּחֲווּ)."
+},
+"keyTerms": [
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+},
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "רַחֲמִים",
+"gloss": "compassion"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.43.26a -> Gen.37.7: השתחוה"
+]
+},
+{
+"id": "Gen.43.31a",
+"ref": "Gen.43.31",
+"end": "Gen.43.32",
+"heb": "כִּי לֹא יוּכְלוּן הַמִּצְרִים לֶאֱכֹל אֶת־הָעִבְרִים לֶחֶם כִּי־תוֹעֵבָה הִוא לְמִצְרָיִם",
+"gloss": "for the Egyptians could not eat bread with the Hebrews, for it is an abomination to Egypt",
+"claim": "The narrator states that Joseph restrained himself and ordered food; he ate separately, the brothers separately and the Egyptians separately, because Egyptians could not eat with Hebrews, it being an abomination to Egyptians.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.46.34",
+"type": "repetition",
+"note": "תוֹעֲבַת מִצְרַיִם",
+"to": [
+"Gen.46.31a"
+]
+},
+{
+"ref": "Exod.8.22",
+"type": "repetition",
+"note": "תּוֹעֲבַת מִצְרַיִם",
+"to": [
+"Exod.8.21a"
+]
+}
+],
+"metaCandidate": "Egyptian purity and table separation from foreigners (Herodotus 2.41)",
+"meta": [
+{
+"key": "greek_historians_egypt",
+"relation": "corroborates",
+"note": "Herodotus 2.41 reports that Egyptians would not kiss a Greek or use a Greek's knife, spits or cauldron, corroborating Egyptian avoidance of commensality with foreigners. The source dates to the 5th century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Greek historians on Egypt (Herodotus Book 2; Diodorus Siculus Book 1)",
+"tier": 3
+}
+],
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "אָפַק",
+"gloss": "restrain oneself"
+}
+]
+},
+{
+"id": "Gen.43.33a",
+"ref": "Gen.43.33",
+"end": "Gen.43.34",
+"heb": "הַבְּכֹר כִּבְכֹרָתוֹ וְהַצָּעִיר כִּצְעִרָתוֹ … וַתֵּרֶב מַשְׂאַת בִּנְיָמִן מִמַּשְׂאֹת כֻּלָּם חָמֵשׁ יָדוֹת",
+"gloss": "the firstborn according to his birthright and the youngest according to his youth … and Benjamin's portion was greater than the portions of all of them, five times",
+"claim": "The narrator states that the brothers were seated before Joseph in order of age, to their astonishment, and that Benjamin's portion was five times larger than any other; they drank and became merry with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Joseph's house",
+"priority": {
+"heb": "וַתֵּרֶב מַשְׂאַת בִּנְיָמִן מִמַּשְׂאֹת כֻּלָּם חָמֵשׁ יָדוֹת",
+"note": "Benjamin's portion ranked fivefold above the others; seating ranked by birth order",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.45.22",
+"type": "repetition",
+"note": "Benjamin's fivefold gift: חָמֵשׁ חֲלִפֹת",
+"to": [
+"Gen.45.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "בְּכֹרָה",
+"gloss": "birthright"
+},
+{
+"lemma": "מַשְׂאֵת",
+"gloss": "portion"
+},
+{
+"lemma": "שָׁכַר",
+"gloss": "drink freely"
+}
+]
+},
+{
+"id": "Gen.44.1a",
+"ref": "Gen.44.1",
+"end": "Gen.44.2",
+"heb": "וְאֶת־גְּבִיעִי גְּבִיעַ הַכֶּסֶף תָּשִׂים בְּפִי אַמְתַּחַת הַקָּטֹן",
+"gloss": "and my cup, the cup of silver, put in the mouth of the sack of the youngest",
+"claim": "The narrator states that Joseph ordered his steward to fill the men's sacks, return each man's silver, and put his silver cup in the youngest's sack, and it was done.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.42.25",
+"type": "repetition",
+"note": "silver returned to the sacks again",
+"to": [
+"Gen.42.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּבִיעַ",
+"gloss": "cup"
+},
+{
+"lemma": "אַמְתַּחַת",
+"gloss": "sack"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+}
+]
+},
+{
+"id": "Gen.44.3a",
+"ref": "Gen.44.3",
+"end": "Gen.44.6",
+"heb": "לָמָּה שִׁלַּמְתֶּם רָעָה תַּחַת טוֹבָה הֲלוֹא זֶה אֲשֶׁר יִשְׁתֶּה אֲדֹנִי בּוֹ וְהוּא נַחֵשׁ יְנַחֵשׁ בּוֹ",
+"gloss": "Why have you repaid evil for good? Is not this the one from which my lord drinks, and by which he indeed divines?",
+"claim": "Joseph sends his steward after the departing men to accuse them of repaying evil for good by taking the cup from which his lord drinks and by which he divines.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his steward (to be relayed to the brothers)",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "outside the city",
+"links": [
+{
+"ref": "Gen.44.15",
+"type": "repetition",
+"note": "נַחֵשׁ יְנַחֵשׁ",
+"to": [
+"Gen.44.14a"
+]
+},
+{
+"ref": "Gen.50.20",
+"type": "callback",
+"note": "רָעָה / טוֹבָה contrast",
+"to": [
+"Gen.50.19a"
+]
+}
+],
+"metaCandidate": "Lecanomancy (cup divination) in Mesopotamian oil-omen texts and Egyptian practice",
+"flag": {
+"reason": "Whether Joseph actually practises divination or the claim is part of the ruse is not stated by the narrator."
+},
+"keyTerms": [
+{
+"lemma": "שִׁלֵּם",
+"gloss": "repay"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "נָחַשׁ",
+"gloss": "divine"
+},
+{
+"lemma": "גָּבִיעַ",
+"gloss": "cup"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.44.3a -> Gen.50.20: טוֹבָה"
+]
+},
+{
+"id": "Gen.44.7a",
+"ref": "Gen.44.7",
+"end": "Gen.44.10",
+"heb": "חָלִילָה לַעֲבָדֶיךָ מֵעֲשׂוֹת כַּדָּבָר הַזֶּה … אֲשֶׁר יִמָּצֵא אִתּוֹ מֵעֲבָדֶיךָ וָמֵת … אֲשֶׁר יִמָּצֵא אִתּוֹ יִהְיֶה־לִּי עָבֶד וְאַתֶּם תִּהְיוּ נְקִיִּם",
+"gloss": "Far be it from your servants to do such a thing … the one with whom it is found among your servants shall die … the one with whom it is found shall be my slave, and you shall be clear",
+"claim": "The brothers deny the theft, citing the silver they brought back, and propose death for the one with the cup and slavery for the rest; the steward accepts in modified form: the one found with it will be a slave, the rest innocent.",
+"speaker": {
+"type": "human",
+"name": "the brothers; the steward",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "legal dispute speech",
+"criterion": "oath-like denial with ḥalilah; conditional relative clauses with penalty"
+},
+"setting": "outside the city",
+"links": [
+{
+"ref": "Gen.31.32",
+"type": "callback",
+"note": "death proposed for the one with whom stolen goods are found: עִם אֲשֶׁר תִּמְצָא ... לֹא יִחְיֶה",
+"to": [
+"Gen.31.31a"
+]
+}
+],
+"metaCandidate": "Theft penalties in ANE law (Laws of Hammurabi 6-8: death or restitution)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §6 makes theft of temple or palace property capital, corroborating death as a penalty for stealing from a high-status owner. The steward's substitution of slavery differs.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָלִילָה",
+"gloss": "far be it"
+},
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+]
+},
+{
+"id": "Gen.44.11a",
+"ref": "Gen.44.11",
+"end": "Gen.44.13",
+"heb": "בַּגָּדוֹל הֵחֵל וּבַקָּטֹן כִּלָּה וַיִּמָּצֵא הַגָּבִיעַ בְּאַמְתַּחַת בִּנְיָמִן",
+"gloss": "with the eldest he began and with the youngest he finished, and the cup was found in Benjamin's sack",
+"claim": "The narrator states that the steward searched from eldest to youngest and found the cup in Benjamin's sack; they tore their clothes and all returned to the city.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "outside the city",
+"links": [
+{
+"ref": "Gen.37.34",
+"type": "repetition",
+"note": "tearing of garments (קרע + שִׂמְלֹתָיו/שִׂמְלֹתָם)",
+"to": [
+"Gen.37.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָפַשׂ",
+"gloss": "search"
+},
+{
+"lemma": "גָּבִיעַ",
+"gloss": "cup"
+},
+{
+"lemma": "קָרַע",
+"gloss": "tear"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.44.11a -> Gen.37.34: שִׂמְלֹתָם"
+]
+},
+{
+"id": "Gen.44.14a",
+"ref": "Gen.44.14",
+"end": "Gen.44.17",
+"heb": "הֲלוֹא יְדַעְתֶּם כִּי־נַחֵשׁ יְנַחֵשׁ אִישׁ אֲשֶׁר כָּמֹנִי … הָאֱלֹהִים מָצָא אֶת־עֲוֺן עֲבָדֶיךָ … הוּא יִהְיֶה־לִּי עָבֶד",
+"gloss": "Did you not know that a man like me can surely divine? … God has found out the iniquity of your servants … he shall be my slave",
+"claim": "Joseph asks if they did not know a man like him could divine; Judah replies they cannot justify themselves, that God has found out their iniquity, and offers all as slaves; Joseph insists only the one with the cup become his slave and the rest return in peace.",
+"speaker": {
+"type": "human",
+"name": "Judah; Joseph",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.42.21",
+"type": "callback",
+"note": "confession of guilt (אֲשֵׁמִים / עֲוֺן)",
+"to": [
+"Gen.42.21a"
+]
+},
+{
+"ref": "Gen.50.18",
+"type": "repetition",
+"note": "הִנֶּנּוּ לְךָ לַעֲבָדִים / הִנֶּנּוּ עֲבָדִים לַאדֹנִי",
+"to": [
+"Gen.50.15a"
+]
+}
+],
+"flag": {
+"reason": "The 'iniquity' Judah names is not specified; it is not the theft, which he does not admit."
+},
+"keyTerms": [
+{
+"lemma": "נָחַשׁ",
+"gloss": "divine"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "צָדַק",
+"gloss": "justify"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.44.14a -> Gen.42.21: עֲוֺן"
+]
+},
+{
+"id": "Gen.44.18a",
+"ref": "Gen.44.18",
+"end": "Gen.44.23",
+"heb": "כִּי כָמוֹךָ כְּפַרְעֹה … יֶשׁ־לָנוּ אָב זָקֵן וְיֶלֶד זְקֻנִים קָטָן וְאָחִיו מֵת … אִם־לֹא יֵרֵד אֲחִיכֶם הַקָּטֹן אִתְּכֶם לֹא תֹסִפוּן לִרְאוֹת פָּנָי",
+"gloss": "for you are like Pharaoh … We have an old father and a young child of old age, and his brother is dead … If your youngest brother does not come down with you, you shall not see my face again",
+"claim": "Judah approaches Joseph, who he says is like Pharaoh, and recounts the first encounter: the lord asked about father and brother, they told of an aged father and a youngest son whose brother is dead and whom his father loves, and the lord required him to be brought.",
+"speaker": {
+"type": "human",
+"name": "Judah",
+"mediator": null
+},
+"addressee": "Joseph",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Judah",
+"ref": "Gen.44.20",
+"note": "Judah's statement 'his brother is dead' stands against the reader's knowledge (from the narrator) that Joseph lives and is the addressee; the text does not comment."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "petition speech",
+"criterion": "bi adoni + jussive; first-person recapitulation in wayyiqtol"
+},
+"setting": "Joseph's house",
+"priority": {
+"heb": "כִּי כָמוֹךָ כְּפַרְעֹה",
+"note": "Judah ranks Joseph equal to Pharaoh",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.42.13",
+"type": "back_reference",
+"note": "recapitulation of the brothers' account",
+"to": [
+"Gen.42.9a"
+]
+},
+{
+"ref": "Gen.43.3",
+"type": "repetition",
+"note": "not seeing the face without the brother",
+"to": [
+"Gen.43.3a"
+]
+},
+{
+"ref": "Gen.43.7",
+"type": "repetition",
+"note": "the man's question about father and brother",
+"to": [
+"Gen.43.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָקֵן",
+"gloss": "old"
+},
+{
+"lemma": "יֶלֶד",
+"gloss": "child"
+},
+{
+"lemma": "נַעַר",
+"gloss": "lad"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+}
+]
+},
+{
+"id": "Gen.44.24a",
+"ref": "Gen.44.24",
+"end": "Gen.44.29",
+"heb": "אַתֶּם יְדַעְתֶּם כִּי שְׁנַיִם יָלְדָה־לִּי אִשְׁתִּי וַיֵּצֵא הָאֶחָד מֵאִתִּי וָאֹמַר אַךְ טָרֹף טֹרָף … וְהוֹרַדְתֶּם אֶת־שֵׂיבָתִי בְּרָעָה שְׁאֹלָה",
+"gloss": "You know that my wife bore me two; and the one went out from me and I said, Surely he is torn, torn … and you will bring down my grey hair in evil to Sheol",
+"claim": "Judah reports his father's words: his wife bore him two sons, one is torn to pieces and unseen since, and if harm befalls the other it will bring his grey hair down to Sheol.",
+"speaker": {
+"type": "human",
+"name": "Judah",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "embedded quotation",
+"criterion": "Judah quotes Jacob within wayyiqtol recapitulation"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.37.33",
+"type": "back_reference",
+"note": "טָרֹף טֹרַף יוֹסֵף",
+"to": [
+"Gen.37.31a"
+]
+},
+{
+"ref": "Gen.42.38",
+"type": "back_reference",
+"note": "near-verbatim Sheol saying with בְּרָעָה for בְּיָגוֹן",
+"to": [
+"Gen.42.35a"
+]
+},
+{
+"ref": "Gen.43.2",
+"type": "repetition",
+"note": "שֻׁבוּ שִׁבְרוּ־לָנוּ מְעַט־אֹכֶל",
+"to": [
+"Gen.43.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "טָרַף",
+"gloss": "tear to pieces"
+},
+{
+"lemma": "אָסוֹן",
+"gloss": "harm"
+},
+{
+"lemma": "רָעָה",
+"gloss": "sorrow"
+},
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.44.24a -> Gen.42.38: בְּרָעָה"
+]
+},
+{
+"id": "Gen.44.30a",
+"ref": "Gen.44.30",
+"end": "Gen.44.34",
+"heb": "וְנַפְשׁוֹ קְשׁוּרָה בְנַפְשׁוֹ … יֵשֶׁב־נָא עַבְדְּךָ תַּחַת הַנַּעַר עֶבֶד לַאדֹנִי וְהַנַּעַר יַעַל עִם־אֶחָיו",
+"gloss": "and his soul is bound up with his soul … let your servant remain instead of the lad as slave to my lord, and let the lad go up with his brothers",
+"claim": "Judah says his father's life is bound to the boy's and he would die without him; because Judah stood surety for the boy, he asks to remain as slave in Benjamin's place, unable to face his father's grief.",
+"speaker": {
+"type": "human",
+"name": "Judah",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "petition speech",
+"criterion": "we'attah + jussive request with ki-motive clauses"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.43.9",
+"type": "back_reference",
+"note": "surety (עָרַב) and lifelong guilt",
+"to": [
+"Gen.43.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָשַׁר",
+"gloss": "be bound"
+},
+{
+"lemma": "עָרַב",
+"gloss": "be surety"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "תַּחַת",
+"gloss": "instead of"
+}
+]
+},
+{
+"id": "Gen.45.1a",
+"ref": "Gen.45.1",
+"end": "Gen.45.3",
+"heb": "וְלֹא־יָכֹל יוֹסֵף לְהִתְאַפֵּק … וַיִּתֵּן אֶת־קֹלוֹ בִּבְכִי … אֲנִי יוֹסֵף הַעוֹד אָבִי חָי",
+"gloss": "And Joseph could not restrain himself … and he gave forth his voice in weeping … I am Joseph; is my father still alive?",
+"claim": "The narrator states that Joseph, unable to restrain himself, sent everyone out, wept so loudly that Egypt and Pharaoh's house heard, and declared to his brothers 'I am Joseph', and they could not answer, being dismayed.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Joseph's house, Egypt",
+"links": [
+{
+"ref": "Gen.43.31",
+"type": "repetition",
+"note": "לְהִתְאַפֵּק (he restrained himself / could not restrain himself)",
+"to": [
+"Gen.43.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָפַק",
+"gloss": "restrain oneself"
+},
+{
+"lemma": "בְּכִי",
+"gloss": "weeping"
+},
+{
+"lemma": "בָּהַל",
+"gloss": "be dismayed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.45.1a -> Gen.43.31: לְהִתְאַפֵּק"
+]
+},
+{
+"id": "Gen.45.4a",
+"ref": "Gen.45.4",
+"end": "Gen.45.8",
+"heb": "אֲנִי יוֹסֵף אֲחִיכֶם אֲשֶׁר־מְכַרְתֶּם אֹתִי מִצְרָיְמָה … כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם … לֹא־אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱלֹהִים",
+"gloss": "I am Joseph your brother, whom you sold into Egypt … for to preserve life God sent me before you … it was not you who sent me here but God",
+"claim": "Joseph tells his brothers that although they sold him, God sent him ahead of them to preserve life, to keep a remnant for them in the land and to save them alive by a great deliverance, through two years of famine with five to come; it was not they but God who sent him and made him father to Pharaoh, lord of his house and ruler of Egypt.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Joseph's house",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם",
+"gloss": "for preservation of life God sent me before you",
+"class": "purpose",
+"who": "God (as stated by Joseph)"
+}
+],
+"priority": {
+"heb": "לֹא־אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱלֹהִים",
+"note": "Joseph sets God's sending over the brothers' agency as the operative cause",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.37.28",
+"type": "back_reference",
+"note": "מכר: אֲשֶׁר־מְכַרְתֶּם אֹתִי",
+"to": [
+"Gen.37.28a"
+]
+},
+{
+"ref": "Gen.50.20",
+"type": "repetition",
+"note": "God's purpose לְהַחֲיֹת עַם־רָב",
+"to": [
+"Gen.50.19a"
+]
+},
+{
+"ref": "Gen.41.30",
+"type": "back_reference",
+"note": "years of famine; 'two years ... five more'",
+"to": [
+"Gen.41.28a"
+]
+}
+],
+"metaCandidate": "Egyptian title 'father of the god / father to Pharaoh' (it-ntr) for senior officials",
+"flag": {
+"reason": "Also contains a second purpose clause (45.7 לָשׂוּם לָכֶם שְׁאֵרִית בָּאָרֶץ וּלְהַחֲיוֹת לָכֶם לִפְלֵיטָה גְּדֹלָה); 'אָב לְפַרְעֹה' as a title is unexplained in the text."
+},
+"keyTerms": [
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "מִחְיָה",
+"gloss": "preservation of life"
+},
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "פְּלֵיטָה",
+"gloss": "survivors"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.45.4a -> Gen.37.28: אֲשֶׁר־מְכַרְתֶּם אֹתִי"
+]
+},
+{
+"id": "Gen.45.9a",
+"ref": "Gen.45.9",
+"end": "Gen.45.13",
+"heb": "כֹּה אָמַר בִּנְךָ יוֹסֵף שָׂמַנִי אֱלֹהִים לְאָדוֹן לְכָל־מִצְרָיִם רְדָה אֵלַי … וְיָשַׁבְתָּ בְאֶרֶץ־גֹּשֶׁן … כִּי־פִי הַמְדַבֵּר אֲלֵיכֶם",
+"gloss": "Thus says your son Joseph: God has made me lord of all Egypt; come down to me … and you shall dwell in the land of Goshen … that it is my mouth speaking to you",
+"claim": "Joseph instructs his brothers to tell their father, in a messenger formula, that God has made him lord of all Egypt and that he should come down at once to dwell in Goshen, where Joseph will sustain him through five more years of famine; their own eyes and Benjamin's attest that it is Joseph speaking.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers (message for Jacob)",
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "messenger speech",
+"criterion": "koh amar + sender formula followed by imperatives"
+},
+"setting": "Joseph's house",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־תִּוָּרֵשׁ אַתָּה וּבֵיתְךָ",
+"gloss": "lest you and your house be impoverished",
+"class": "negative_purpose",
+"who": "Joseph"
+}
+],
+"links": [
+{
+"ref": "Gen.47.12",
+"type": "fulfillment",
+"note": "וַיְכַלְכֵּל יוֹסֵף אֶת־אָבִיו",
+"to": [
+"Gen.47.11a"
+]
+},
+{
+"ref": "Gen.45.26",
+"type": "fulfillment",
+"note": "message delivered: עוֹד יוֹסֵף חַי",
+"to": [
+"Gen.45.25a"
+]
+}
+],
+"metaCandidate": "Goshen as a region of the eastern Delta (Wadi Tumilat)",
+"meta": [
+{
+"key": "pithom_wadi_tumilat",
+"relation": "corroborates",
+"note": "The Wadi Tumilat (Egyptian Tjeku) on the eastern Delta frontier, where pastoralists were admitted, is commonly identified with Goshen, corroborating a region suitable for such settlement. The name Goshen is not attested in Egyptian sources, and the identification is inferential.",
+"basis": "inference",
+"uncertain": true,
+"name": "Pithom and the Wadi Tumilat (Tell el-Maskhuta, Tell er-Retaba, Tjeku)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָדוֹן",
+"gloss": "lord"
+},
+{
+"lemma": "גֹּשֶׁן",
+"gloss": "Goshen"
+},
+{
+"lemma": "כּוּל",
+"gloss": "sustain"
+}
+]
+},
+{
+"id": "Gen.45.14a",
+"ref": "Gen.45.14",
+"end": "Gen.45.15",
+"heb": "וַיִּפֹּל עַל־צַוְּארֵי בִנְיָמִן־אָחִיו וַיֵּבְךְּ … וְאַחֲרֵי כֵן דִּבְּרוּ אֶחָיו אִתּוֹ",
+"gloss": "and he fell upon the neck of Benjamin his brother and wept … and afterward his brothers spoke with him",
+"claim": "The narrator states that Joseph wept on Benjamin's neck and Benjamin on his, he kissed all his brothers and wept over them, and afterwards his brothers spoke with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Joseph's house",
+"links": [
+{
+"ref": "Gen.37.4",
+"type": "callback",
+"note": "דַּבְּרוֹ לְשָׁלֹם: brothers could not speak to him; now דִּבְּרוּ אֶחָיו אִתּוֹ",
+"to": [
+"Gen.37.3a"
+]
+},
+{
+"ref": "Gen.33.4",
+"type": "repetition",
+"note": "falling on the neck and weeping",
+"to": [
+"Gen.33.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צַוָּאר",
+"gloss": "neck"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+}
+]
+},
+{
+"id": "Gen.45.16a",
+"ref": "Gen.45.16",
+"end": "Gen.45.20",
+"heb": "וְאֶתְּנָה לָכֶם אֶת־טוּב אֶרֶץ מִצְרַיִם וְאִכְלוּ אֶת־חֵלֶב הָאָרֶץ … כִּי־טוּב כָּל־אֶרֶץ מִצְרַיִם לָכֶם הוּא",
+"gloss": "and I will give you the good of the land of Egypt and you shall eat the fat of the land … for the good of all the land of Egypt is yours",
+"claim": "The narrator states that news of Joseph's brothers pleased Pharaoh, who told Joseph to have them load their animals, bring their father and households, take wagons, and not regret their goods, for the best of Egypt would be theirs.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Joseph (for his brothers)",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Pharaoh's court",
+"links": [
+{
+"ref": "Gen.47.6",
+"type": "fulfillment",
+"note": "בְּמֵיטַב הָאָרֶץ",
+"to": [
+"Gen.47.5a"
+]
+},
+{
+"ref": "Gen.45.27",
+"type": "repetition",
+"note": "הָעֲגָלוֹת",
+"to": [
+"Gen.45.25a"
+]
+}
+],
+"metaCandidate": "Ox-drawn wagons (עֲגָלוֹת) in New Kingdom Egypt and Canaan",
+"keyTerms": [
+{
+"lemma": "טוּב",
+"gloss": "best"
+},
+{
+"lemma": "חֵלֶב",
+"gloss": "fat"
+},
+{
+"lemma": "עֲגָלָה",
+"gloss": "wagon"
+}
+]
+},
+{
+"id": "Gen.45.21a",
+"ref": "Gen.45.21",
+"end": "Gen.45.24",
+"heb": "וּלְבִנְיָמִן נָתַן שְׁלֹשׁ מֵאוֹת כֶּסֶף וְחָמֵשׁ חֲלִפֹת שְׂמָלֹת … אַל־תִּרְגְּזוּ בַּדָּרֶךְ",
+"gloss": "and to Benjamin he gave three hundred of silver and five changes of garments … Do not be agitated on the way",
+"claim": "The narrator states that the sons of Israel did so; Joseph gave wagons and provisions, a change of clothes to each, three hundred silver and five changes to Benjamin, ten donkeys and ten she-donkeys of goods for his father, and told his brothers not to quarrel on the way.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Egypt",
+"priority": {
+"heb": "וּלְבִנְיָמִן נָתַן שְׁלֹשׁ מֵאוֹת כֶּסֶף וְחָמֵשׁ חֲלִפֹת שְׂמָלֹת",
+"note": "Benjamin receives more than the others (five changes against one)",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.43.34",
+"type": "repetition",
+"note": "Benjamin's fivefold share",
+"to": [
+"Gen.43.33a"
+]
+}
+],
+"flag": {
+"reason": "אַל־תִּרְגְּזוּ may mean 'do not quarrel' or 'do not be afraid/agitated'."
+},
+"keyTerms": [
+{
+"lemma": "עֲגָלָה",
+"gloss": "wagon"
+},
+{
+"lemma": "צֵדָה",
+"gloss": "provisions"
+},
+{
+"lemma": "שִׂמְלָה",
+"gloss": "garment"
+},
+{
+"lemma": "רָגַז",
+"gloss": "quarrel"
+}
+]
+},
+{
+"id": "Gen.45.25a",
+"ref": "Gen.45.25",
+"end": "Gen.45.28",
+"heb": "עוֹד יוֹסֵף חַי וְכִי־הוּא מֹשֵׁל בְּכָל־אֶרֶץ מִצְרָיִם וַיָּפָג לִבּוֹ כִּי לֹא־הֶאֱמִין לָהֶם … וַתְּחִי רוּחַ יַעֲקֹב … רַב עוֹד־יוֹסֵף בְּנִי חָי",
+"gloss": "Joseph is still alive, and he is ruler over all the land of Egypt; and his heart grew numb, for he did not believe them … and the spirit of Jacob revived … Enough! Joseph my son is still alive",
+"claim": "The narrator states that the brothers told Jacob Joseph was alive and ruled Egypt; his heart went numb for he did not believe them; when they told him Joseph's words and he saw the wagons, his spirit revived and he resolved to go and see him before he died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "",
+"ref": "Gen.45.26",
+"note": "The narrator records Jacob's disbelief (לֹא־הֶאֱמִין לָהֶם) of a true report, which the wagons then confirm (45.27)."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Canaan",
+"links": [
+{
+"ref": "Gen.37.33",
+"type": "callback",
+"note": "reversal of Jacob's conclusion that Joseph was torn",
+"to": [
+"Gen.37.31a"
+]
+},
+{
+"ref": "Gen.46.30",
+"type": "repetition",
+"note": "כִּי עוֹדְךָ חָי",
+"to": [
+"Gen.46.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פּוּג",
+"gloss": "grow numb"
+},
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "חָיָה",
+"gloss": "revive"
+}
+]
+},
+{
+"id": "Gen.46.1a",
+"ref": "Gen.46.1",
+"end": "Gen.46.1",
+"heb": "וַיָּבֹא בְּאֵרָה שָּׁבַע וַיִּזְבַּח זְבָחִים לֵאלֹהֵי אָבִיו יִצְחָק",
+"gloss": "and he came to Beersheba and sacrificed sacrifices to the God of his father Isaac",
+"claim": "The narrator states that Israel set out with all he had, came to Beersheba, and offered sacrifices to the God of his father Isaac.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Beersheba",
+"links": [
+{
+"ref": "Gen.26.23",
+"type": "callback",
+"note": "Beersheba as place of divine appearance to Isaac",
+"to": [
+"Gen.26.23a"
+]
+},
+{
+"ref": "Gen.31.42",
+"type": "formula",
+"note": "אֱלֹהֵי אָבִי ... יִצְחָק",
+"to": [
+"Gen.31.36a"
+]
+}
+],
+"metaCandidate": "Beersheba (Tel Beersheba / Bir es-Seba) as cult site",
+"meta": [
+{
+"key": "tel_beersheba",
+"relation": "silent",
+"note": "The horned altar from Tel Beersheba attests sacrificial worship there in the Iron Age (cf. Amos 5:5), but the site has no pre-Iron occupation. It neither attests nor directly conflicts with a sacrifice at the place in an earlier period.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Gen.46.2a",
+"ref": "Gen.46.2",
+"end": "Gen.46.4",
+"heb": "אָנֹכִי הָאֵל אֱלֹהֵי אָבִיךָ אַל־תִּירָא מֵרְדָה מִצְרַיְמָה כִּי־לְגוֹי גָּדוֹל אֲשִׂימְךָ שָׁם אָנֹכִי אֵרֵד עִמְּךָ מִצְרַיְמָה וְאָנֹכִי אַעַלְךָ גַם־עָלֹה",
+"gloss": "I am the El, the God of your father; do not fear going down to Egypt, for into a great nation I will make you there; I will go down with you to Egypt and I will also surely bring you up",
+"claim": "God speaks to Israel in night visions, identifies Himself as the El, God of his father, tells him not to fear going down to Egypt because He will make him a great nation there, promises to go down with him and to bring him up again, and says Joseph will close his eyes.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Jacob/Israel",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech in night vision",
+"criterion": "call-and-response (Jacob, Jacob / hinneni) then first-person self-identification anokhi ha-El + promise"
+},
+"setting": "Beersheba; night vision",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־לְגוֹי גָּדוֹל אֲשִׂימְךָ שָׁם",
+"gloss": "for into a great nation I will make you there",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.26.24",
+"type": "formula",
+"note": "אָנֹכִי אֱלֹהֵי אַבְרָהָם אָבִיךָ אַל־תִּירָא",
+"to": [
+"Gen.26.23a"
+]
+},
+{
+"ref": "Gen.12.2",
+"type": "repetition",
+"note": "וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל",
+"to": [
+"Gen.12.1a"
+]
+},
+{
+"ref": "Gen.22.11",
+"type": "formula",
+"note": "double vocative + הִנֵּנִי",
+"to": [
+"Gen.22.11a"
+]
+},
+{
+"ref": "Gen.50.24",
+"type": "fulfillment",
+"note": "וְהֶעֱלָה אֶתְכֶם; עלה promise restated by Joseph",
+"to": [
+"Gen.50.24a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "repetition",
+"note": "וָאֵרֵד ... וּלְהַעֲלֹתוֹ: descend and bring up",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַרְאָה",
+"gloss": "vision"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "עָלָה",
+"gloss": "bring up"
+}
+]
+},
+{
+"id": "Gen.46.5a",
+"ref": "Gen.46.5",
+"end": "Gen.46.7",
+"heb": "וַיָּבֹאוּ מִצְרָיְמָה יַעֲקֹב וְכָל־זַרְעוֹ אִתּוֹ … וְכָל־זַרְעוֹ הֵבִיא אִתּוֹ מִצְרָיְמָה",
+"gloss": "and they came to Egypt, Jacob and all his seed with him … and all his seed he brought with him to Egypt",
+"claim": "The narrator states that Jacob left Beersheba carried in Pharaoh's wagons and came to Egypt with his livestock, goods acquired in Canaan, and all his descendants, sons and daughters, grandsons and granddaughters.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Beersheba to Egypt",
+"links": [
+{
+"ref": "Gen.45.19",
+"type": "fulfillment",
+"note": "wagons sent לָשֵׂאת אֹתוֹ",
+"to": [
+"Gen.45.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "offspring"
+},
+{
+"lemma": "עֲגָלָה",
+"gloss": "wagon"
+},
+{
+"lemma": "רְכוּשׁ",
+"gloss": "goods"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.46.5a -> Gen.45.19: לָשֵׂאת אֹתוֹ"
+]
+},
+{
+"id": "Gen.46.8a",
+"ref": "Gen.46.8",
+"end": "Gen.46.15",
+"heb": "וְאֵלֶּה שְׁמוֹת בְּנֵי־יִשְׂרָאֵל הַבָּאִים מִצְרַיְמָה … אֵלֶּה בְּנֵי לֵאָה … כָּל־נֶפֶשׁ בָּנָיו וּבְנוֹתָיו שְׁלֹשִׁים וְשָׁלֹשׁ",
+"gloss": "And these are the names of the sons of Israel who came to Egypt … these are the sons of Leah … all the persons of his sons and his daughters thirty-three",
+"claim": "The narrator lists the descendants through Leah who came into Egypt: Reuben, Simeon, Levi, Judah (noting Er and Onan died in Canaan; Perez's sons Hezron and Hamul), Issachar and Zebulun, with their sons, and Dinah, totalling thirty-three.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "genealogical list",
+"criterion": "ubene X + name series with 'elleh bene ... kol-nefesh + number' summaries"
+},
+"setting": "entry into Egypt",
+"links": [
+{
+"ref": "Exod.1.1",
+"type": "quotation",
+"note": "וְאֵלֶּה שְׁמוֹת בְּנֵי יִשְׂרָאֵל הַבָּאִים מִצְרָיְמָה",
+"to": [
+"Exod.1.1a"
+]
+},
+{
+"ref": "Exod.6.14",
+"type": "repetition",
+"note": "sons of Reuben, Simeon, Levi listed with same names",
+"to": [
+"Exod.6.14a"
+]
+},
+{
+"ref": "Num.26.5",
+"type": "repetition",
+"note": "clan lists for Reuben ff.",
+"to": [
+"Num.26.5a"
+]
+}
+],
+"divergence": "Name forms differ in parallel lists (e.g. Jemuel/Nemuel Num 26.12; Ohad absent in Num 26) and in versions (unverified).",
+"flag": {
+"reason": "The total thirty-three does not equal the names counted in 46.8-15 without including Jacob or Dinah in a specific way; Er and Onan, dead in Canaan, are listed; the counting method is not stated."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+}
+]
+},
+{
+"id": "Gen.46.16a",
+"ref": "Gen.46.16",
+"end": "Gen.46.18",
+"heb": "אֵלֶּה בְּנֵי זִלְפָּה אֲשֶׁר־נָתַן לָבָן לְלֵאָה בִתּוֹ … שֵׁשׁ עֶשְׂרֵה נָפֶשׁ",
+"gloss": "These are the sons of Zilpah whom Laban gave to Leah his daughter … sixteen persons",
+"claim": "The narrator lists the descendants of Gad and Asher (including Serah their sister and Beriah's sons), the sons of Zilpah, totalling sixteen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogical list",
+"criterion": "ubene X + name series with 'elleh bene ... kol-nefesh + number' summaries"
+},
+"setting": "entry into Egypt",
+"links": [
+{
+"ref": "Num.26.15",
+"type": "repetition",
+"note": "clans of Gad and Asher",
+"to": [
+"Num.26.12a"
+]
+},
+{
+"ref": "Gen.29.24",
+"type": "back_reference",
+"note": "Zilpah given by Laban to Leah",
+"to": [
+"Gen.29.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+}
+]
+},
+{
+"id": "Gen.46.19a",
+"ref": "Gen.46.19",
+"end": "Gen.46.22",
+"heb": "בְּנֵי רָחֵל אֵשֶׁת יַעֲקֹב יוֹסֵף וּבִנְיָמִן … אֵלֶּה בְּנֵי רָחֵל אֲשֶׁר יֻלַּד לְיַעֲקֹב כָּל־נֶפֶשׁ אַרְבָּעָה עָשָׂר",
+"gloss": "The sons of Rachel, Jacob's wife: Joseph and Benjamin … these are the sons of Rachel who were born to Jacob, all the persons fourteen",
+"claim": "The narrator lists Rachel's descendants: Joseph, with Manasseh and Ephraim born in Egypt to Asenath, and Benjamin with ten sons, totalling fourteen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogical list",
+"criterion": "ubene X + name series with 'elleh bene ... kol-nefesh + number' summaries"
+},
+"setting": "entry into Egypt",
+"links": [
+{
+"ref": "Gen.41.50",
+"type": "repetition",
+"note": "Asenath daughter of Poti-phera priest of On",
+"to": [
+"Gen.41.50a"
+]
+},
+{
+"ref": "Num.26.38",
+"type": "repetition",
+"note": "clans of Benjamin",
+"to": [
+"Num.26.28a"
+]
+}
+],
+"divergence": "LXX 46.20 adds descendants of Manasseh and Ephraim (Machir, Gilead, Shuthelah, Tahan, Edom) (unverified).",
+"flag": {
+"reason": "Benjamin's ten sons differ from Num 26.38-40 and 1 Chr 7.6, 8.1-5; some names (e.g. 'Ehi and Rosh, Muppim and Huppim') may be corrupted forms."
+},
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "יָלַד",
+"gloss": "bear"
+}
+]
+},
+{
+"id": "Gen.46.23a",
+"ref": "Gen.46.23",
+"end": "Gen.46.25",
+"heb": "אֵלֶּה בְּנֵי בִלְהָה אֲשֶׁר־נָתַן לָבָן לְרָחֵל בִּתּוֹ … כָּל־נֶפֶשׁ שִׁבְעָה",
+"gloss": "These are the sons of Bilhah whom Laban gave to Rachel his daughter … all the persons seven",
+"claim": "The narrator lists the descendants of Dan (Hushim) and Naphtali, the sons of Bilhah, totalling seven.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogical list",
+"criterion": "ubene X + name series with 'elleh bene ... kol-nefesh + number' summaries"
+},
+"setting": "entry into Egypt",
+"links": [
+{
+"ref": "Num.26.42",
+"type": "repetition",
+"note": "Dan's clan Shuham (חוּשִׁים/שׁוּחָם)",
+"to": [
+"Num.26.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.46.23a -> Num.26.42: חוּשִׁים"
+]
+},
+{
+"id": "Gen.46.26a",
+"ref": "Gen.46.26",
+"end": "Gen.46.27",
+"heb": "כָּל־הַנֶּפֶשׁ הַבָּאָה לְיַעֲקֹב מִצְרַיְמָה יֹצְאֵי יְרֵכוֹ … שִׁשִּׁים וָשֵׁשׁ … כָּל־הַנֶּפֶשׁ לְבֵית־יַעֲקֹב הַבָּאָה מִצְרַיְמָה שִׁבְעִים",
+"gloss": "All the persons coming with Jacob to Egypt, those going out from his thigh … sixty-six … all the persons of the house of Jacob coming to Egypt, seventy",
+"claim": "The narrator states that the persons who came to Egypt with Jacob, his own descendants excluding his sons' wives, numbered sixty-six, and that with Joseph's two sons born in Egypt the house of Jacob that came to Egypt numbered seventy.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "list summary/census total",
+"criterion": "kol-ha-nefesh + numeral"
+},
+"setting": "entry into Egypt",
+"links": [
+{
+"ref": "Exod.1.5",
+"type": "repetition",
+"note": "כָּל־נֶפֶשׁ יֹצְאֵי יֶרֶךְ־יַעֲקֹב שִׁבְעִים נָפֶשׁ",
+"to": [
+"Exod.1.1a"
+]
+},
+{
+"ref": "Deut.10.22",
+"type": "back_reference",
+"note": "בְּשִׁבְעִים נֶפֶשׁ יָרְדוּ אֲבֹתֶיךָ מִצְרָיְמָה",
+"to": [
+"Deut.10.20a"
+]
+}
+],
+"divergence": "LXX reads seventy-five in 46.27 (and nine sons of Joseph); 4QExod-a and LXX Exod 1.5 also seventy-five (unverified).",
+"flag": {
+"reason": "The arithmetic relating 33+16+14+7=70 to 66 and 70 (inclusion of Jacob, Joseph, his sons, Er and Onan) is not explained in the text."
+},
+"keyTerms": [
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+},
+{
+"lemma": "יָרֵךְ",
+"gloss": "loins"
+},
+{
+"lemma": "שִׁבְעִים",
+"gloss": "seventy"
+}
+]
+},
+{
+"id": "Gen.46.28a",
+"ref": "Gen.46.28",
+"end": "Gen.46.30",
+"heb": "וְאֶת־יְהוּדָה שָׁלַח לְפָנָיו אֶל־יוֹסֵף לְהוֹרֹת לְפָנָיו גֹּשְׁנָה … אָמוּתָה הַפָּעַם אַחֲרֵי רְאוֹתִי אֶת־פָּנֶיךָ כִּי עוֹדְךָ חָי",
+"gloss": "and Judah he sent before him to Joseph, to show the way before him to Goshen … Let me die this time, after my seeing your face, that you are still alive",
+"claim": "The narrator states that Jacob sent Judah ahead to Joseph to direct the way to Goshen; Joseph went up in his chariot to meet Israel and wept long on his neck; Israel said he could now die, having seen Joseph alive.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Goshen",
+"links": [
+{
+"ref": "Gen.45.28",
+"type": "fulfillment",
+"note": "אֵלְכָה וְאֶרְאֶנּוּ בְּטֶרֶם אָמוּת",
+"to": [
+"Gen.45.25a"
+]
+},
+{
+"ref": "Gen.45.14",
+"type": "repetition",
+"note": "falling on the neck and weeping",
+"to": [
+"Gen.45.14a"
+]
+}
+],
+"divergence": "LXX 46.28-29 renders 'to meet him at Heroonpolis, in the land of Rameses', reflecting a different reading of לְהוֹרֹת לְפָנָיו (unverified).",
+"flag": {
+"reason": "לְהוֹרֹת לְפָנָיו is syntactically unusual ('to instruct/show ahead of him'); who is 'he' in וַיֵּרָא אֵלָיו (46.29) is grammatically Joseph presenting himself."
+},
+"keyTerms": [
+{
+"lemma": "צַוָּאר",
+"gloss": "neck"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+}
+]
+},
+{
+"id": "Gen.46.31a",
+"ref": "Gen.46.31",
+"end": "Gen.46.34",
+"heb": "אַנְשֵׁי מִקְנֶה הָיוּ עֲבָדֶיךָ מִנְּעוּרֵינוּ … בַּעֲבוּר תֵּשְׁבוּ בְּאֶרֶץ גֹּשֶׁן כִּי־תוֹעֲבַת מִצְרַיִם כָּל־רֹעֵה צֹאן",
+"gloss": "Your servants have been men of livestock from our youth … so that you may dwell in the land of Goshen, for every shepherd of flocks is an abomination to Egypt",
+"claim": "Joseph tells his family he will inform Pharaoh that they are shepherds and livestock men, and instructs them to tell Pharaoh the same, in order that they may dwell in Goshen, because every shepherd is an abomination to the Egyptians.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers and his father's house",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "instructional speech",
+"criterion": "first-person cohortatives then weqatal instructions with conditional wehayah ki"
+},
+"setting": "Goshen",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר תֵּשְׁבוּ בְּאֶרֶץ גֹּשֶׁן",
+"gloss": "in order that you may dwell in the land of Goshen",
+"class": "purpose",
+"who": "Joseph (for his family)"
+}
+],
+"links": [
+{
+"ref": "Gen.43.32",
+"type": "repetition",
+"note": "תוֹעֵבָה ... לְמִצְרָיִם",
+"to": [
+"Gen.43.31a"
+]
+},
+{
+"ref": "Gen.47.3",
+"type": "fulfillment",
+"note": "רֹעֵה צֹאן עֲבָדֶיךָ גַּם־אֲנַחְנוּ גַּם־אֲבוֹתֵינוּ",
+"to": [
+"Gen.47.1a"
+]
+}
+],
+"metaCandidate": "Egyptian attitudes to Asiatic herders (Instruction for Merikare; Papyrus Anastasi VI on Shasu admitted to Delta pools)",
+"flag": {
+"reason": "בַּעֲבוּר + yiqtol is purpose here; the following כִּי clause is causal (the reason Goshen separation will follow). Whether the abomination clause is Joseph's speech or a narrator's aside is not marked."
+},
+"meta": [
+{
+"key": "papyrus_anastasi_vi",
+"relation": "corroborates",
+"note": "Papyrus Anastasi VI (51-61) records foreign pastoralists admitted with their flocks to the Tjeku region, corroborating the settlement of shepherds on the eastern frontier. It does not attest an Egyptian aversion to shepherds.",
+"basis": "direct",
+"uncertain": false,
+"name": "Papyrus Anastasi VI and Ramesside model letters (Shasu of Edom)",
+"tier": 2
+},
+{
+"key": "egyptian_instructions",
+"relation": "corroborates",
+"note": "The Instruction for Merikare describes the 'miserable Asiatic' who does not dwell in one place, corroborating Egyptian disdain for Asiatic pastoralists. No Egyptian text states that shepherds as such were an abomination, and Egyptians themselves herded.",
+"basis": "inference",
+"uncertain": true,
+"name": "Egyptian wisdom instructions (Amenemope, Merikare, Ptahhotep, Eloquent Peasant)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "רֹעֶה",
+"gloss": "shepherd"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+}
+]
+},
+{
+"id": "Gen.47.1a",
+"ref": "Gen.47.1",
+"end": "Gen.47.4",
+"heb": "רֹעֵה צֹאן עֲבָדֶיךָ גַּם־אֲנַחְנוּ גַּם־אֲבוֹתֵינוּ … לָגוּר בָּאָרֶץ בָּאנוּ כִּי־אֵין מִרְעֶה לַצֹּאן … וְעַתָּה יֵשְׁבוּ־נָא עֲבָדֶיךָ בְּאֶרֶץ גֹּשֶׁן",
+"gloss": "Your servants are shepherds of flocks, both we and our fathers … to sojourn in the land we have come, for there is no pasture for the flocks … and now let your servants dwell in the land of Goshen",
+"claim": "Joseph informs Pharaoh that his family has arrived in Goshen and presents five brothers; they tell Pharaoh they are shepherds like their fathers, have come to sojourn because the famine left no pasture in Canaan, and ask to live in Goshen.",
+"speaker": {
+"type": "human",
+"name": "Joseph's brothers",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Pharaoh's court",
+"links": [
+{
+"ref": "Gen.46.34",
+"type": "fulfillment",
+"note": "the instructed answer given",
+"to": [
+"Gen.46.31a"
+]
+},
+{
+"ref": "Gen.15.13",
+"type": "callback",
+"note": "גֵר / לָגוּר: sojourners in a land not theirs",
+"to": [
+"Gen.15.12a"
+]
+}
+],
+"metaCandidate": "Semitic pastoralists permitted into the eastern Delta (Papyrus Anastasi VI, 51-61)",
+"meta": [
+{
+"key": "papyrus_anastasi_vi",
+"relation": "corroborates",
+"note": "Papyrus Anastasi VI (51-61) records Shasu pastoralists admitted to Egyptian territory with their herds to survive, corroborating the kind of request made to Pharaoh. The family's audience is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Papyrus Anastasi VI and Ramesside model letters (Shasu of Edom)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רֹעֶה",
+"gloss": "shepherd"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "מִרְעֶה",
+"gloss": "pasture"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.47.1a -> Gen.15.13: לָגוּר"
+]
+},
+{
+"id": "Gen.47.5a",
+"ref": "Gen.47.5",
+"end": "Gen.47.6",
+"heb": "אֶרֶץ מִצְרַיִם לְפָנֶיךָ הִוא בְּמֵיטַב הָאָרֶץ הוֹשֵׁב אֶת־אָבִיךָ וְאֶת־אַחֶיךָ … וְשַׂמְתָּם שָׂרֵי מִקְנֶה עַל־אֲשֶׁר־לִי",
+"gloss": "The land of Egypt is before you; in the best of the land settle your father and your brothers … and set them as chiefs of livestock over what is mine",
+"claim": "Pharaoh tells Joseph to settle his father and brothers in the best of the land, in Goshen, and to appoint capable men among them as chiefs over Pharaoh's livestock.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Pharaoh's court",
+"links": [
+{
+"ref": "Gen.45.18",
+"type": "fulfillment",
+"note": "Pharaoh's earlier promise of טוּב אֶרֶץ מִצְרַיִם",
+"to": [
+"Gen.45.16a"
+]
+}
+],
+"divergence": "LXX arranges 47.5-6 differently, with an added narrative sentence about Jacob and his sons coming to Joseph and Pharaoh hearing of it (unverified).",
+"metaCandidate": "Royal herds managed by overseers of cattle in Egypt (title imy-r ihw)",
+"keyTerms": [
+{
+"lemma": "מֵיטָב",
+"gloss": "best"
+},
+{
+"lemma": "שַׂר",
+"gloss": "chief"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+}
+]
+},
+{
+"id": "Gen.47.7a",
+"ref": "Gen.47.7",
+"end": "Gen.47.10",
+"heb": "יְמֵי שְׁנֵי מְגוּרַי שְׁלֹשִׁים וּמְאַת שָׁנָה מְעַט וְרָעִים הָיוּ יְמֵי שְׁנֵי חַיַּי וְלֹא הִשִּׂיגוּ אֶת־יְמֵי שְׁנֵי חַיֵּי אֲבֹתַי",
+"gloss": "The days of the years of my sojournings are a hundred and thirty years; few and evil have been the days of the years of my life, and they have not reached the days of the years of the life of my fathers",
+"claim": "The narrator states that Joseph presented Jacob, who blessed Pharaoh; asked his age, Jacob says his years of sojourning are 130, few and evil, not reaching his fathers' years; he blessed Pharaoh again and left.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Pharaoh's court",
+"priority": {
+"heb": "וְלֹא הִשִּׂיגוּ אֶת־יְמֵי שְׁנֵי חַיֵּי אֲבֹתַי",
+"note": "Jacob ranks his lifespan below that of his fathers (Abraham 175, Isaac 180)",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.25.7",
+"type": "callback",
+"note": "Abraham's years formula יְמֵי שְׁנֵי־חַיֵּי",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "Gen.35.28",
+"type": "callback",
+"note": "Isaac's 180 years",
+"to": [
+"Gen.35.27a"
+]
+},
+{
+"ref": "Gen.37.1",
+"type": "callback",
+"note": "root גור: אֶרֶץ מְגוּרֵי אָבִיו",
+"to": [
+"Gen.37.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "מָגוּר",
+"gloss": "sojourning"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+},
+{
+"lemma": "שָׁנָה",
+"gloss": "year"
+}
+]
+},
+{
+"id": "Gen.47.11a",
+"ref": "Gen.47.11",
+"end": "Gen.47.12",
+"heb": "וַיִּתֵּן לָהֶם אֲחֻזָּה בְּאֶרֶץ מִצְרַיִם בְּמֵיטַב הָאָרֶץ בְּאֶרֶץ רַעְמְסֵס כַּאֲשֶׁר צִוָּה פַרְעֹה",
+"gloss": "and he gave them a holding in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded",
+"claim": "The narrator states that Joseph settled his father and brothers, giving them a holding in the best of Egypt, the land of Rameses, as Pharaoh commanded, and provided bread for all his father's household according to the little ones.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "land of Rameses (Goshen)",
+"links": [
+{
+"ref": "Gen.47.6",
+"type": "fulfillment",
+"note": "כַּאֲשֶׁר צִוָּה פַרְעֹה",
+"to": [
+"Gen.47.5a"
+]
+},
+{
+"ref": "Exod.1.11",
+"type": "callback",
+"note": "the name Rameses (רַעַמְסֵס)",
+"to": [
+"Exod.1.11a"
+]
+},
+{
+"ref": "Gen.45.11",
+"type": "fulfillment",
+"note": "וְכִלְכַּלְתִּי / וַיְכַלְכֵּל",
+"to": [
+"Gen.45.9a"
+]
+}
+],
+"metaCandidate": "Pi-Ramesses (Qantir) in the eastern Delta; Ramesside-era place name",
+"flag": {
+"reason": "'Land of Rameses' uses a name otherwise attached to a Ramesside city; the text does not comment on the naming."
+},
+"meta": [
+{
+"key": "pi_ramesses",
+"relation": "complicates",
+"note": "Pi-Ramesses at Qantir was founded under Ramesses II in the 13th century BCE, corroborating the place name but making 'the land of Rameses' anachronistic for a setting centuries earlier on the biblical chronology. Some explain it as a later scribal updating of the name.",
+"basis": "direct",
+"uncertain": true,
+"name": "Pi-Ramesses (Qantir)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֲחֻזָּה",
+"gloss": "holding"
+},
+{
+"lemma": "מֵיטָב",
+"gloss": "best"
+},
+{
+"lemma": "כּוּל",
+"gloss": "sustain"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.47.11a -> Gen.45.11: וַיְכַלְכֵּל"
+]
+},
+{
+"id": "Gen.47.13a",
+"ref": "Gen.47.13",
+"end": "Gen.47.17",
+"heb": "וַיְלַקֵּט יוֹסֵף אֶת־כָּל־הַכֶּסֶף … וַיָּבֵא יוֹסֵף אֶת־הַכֶּסֶף בֵּיתָה פַרְעֹה … הָבוּ מִקְנֵיכֶם וְאֶתְּנָה לָכֶם בְּמִקְנֵיכֶם",
+"gloss": "and Joseph gathered all the silver … and Joseph brought the silver into Pharaoh's house … Give your livestock and I will give to you for your livestock",
+"claim": "The narrator states that with no bread anywhere Joseph collected all the silver of Egypt and Canaan for grain and brought it to Pharaoh's house; when silver ran out he took the Egyptians' horses, flocks, herds and donkeys in exchange for bread for that year.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Egypt and Canaan",
+"metaCandidate": "Egyptian royal economy: grain distribution and state acquisition of livestock; horses in Egypt (from Second Intermediate Period)",
+"keyTerms": [
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "לָקַט",
+"gloss": "gather"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Gen.47.18a",
+"ref": "Gen.47.18",
+"end": "Gen.47.19",
+"heb": "לֹא נִשְׁאַר לִפְנֵי אֲדֹנִי בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ … קְנֵה־אֹתָנוּ וְאֶת־אַדְמָתֵנוּ בַּלָּחֶם וְנִהְיֶה אֲנַחְנוּ וְאַדְמָתֵנוּ עֲבָדִים לְפַרְעֹה",
+"gloss": "nothing is left before my lord except our bodies and our land … buy us and our land for bread, and we and our land will be slaves to Pharaoh",
+"claim": "The Egyptians tell Joseph in the second year that their silver and livestock are gone and nothing remains but their bodies and land; they ask him to buy them and their land for bread and seed so that they may live and the land not become desolate.",
+"speaker": {
+"type": "human",
+"name": "the Egyptians",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"history_geography",
+"law",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ",
+"gloss": "except our bodies and our land",
+"class": "negative_purpose",
+"who": "the Egyptians"
+}
+],
+"links": [
+{
+"ref": "Gen.42.2",
+"type": "repetition",
+"note": "וְנִחְיֶה וְלֹא נָמוּת",
+"to": [
+"Gen.42.1a"
+]
+}
+],
+"metaCandidate": "Self-sale into debt slavery during famine (Mesopotamian famine contracts; Laws of Hammurabi 117)",
+"flag": {
+"reason": "בִּלְתִּי אִם here is exceptive ('except'), not purpose; none of the schema's four classes fits and 'negative_purpose' is entered only because a value is required. The clause וְתֶן־זֶרַע וְנִחְיֶה וְלֹא נָמוּת expresses purpose with weqatal/cohortative."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §117 regulates a man who sells himself or family into servitude for debt, corroborating self-sale under economic distress. LH limits the term to three years, whereas Genesis describes permanent subjection to Pharaoh.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּוִיָּה",
+"gloss": "body"
+},
+{
+"lemma": "אֲדָמָה",
+"gloss": "land"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "קָנָה",
+"gloss": "buy"
+}
+]
+},
+{
+"id": "Gen.47.20a",
+"ref": "Gen.47.20",
+"end": "Gen.47.22",
+"heb": "וַיִּקֶן יוֹסֵף אֶת־כָּל־אַדְמַת מִצְרַיִם לְפַרְעֹה … וְאֶת־הָעָם הֶעֱבִיר אֹתוֹ לֶעָרִים … רַק אַדְמַת הַכֹּהֲנִים לֹא קָנָה כִּי חֹק לַכֹּהֲנִים מֵאֵת פַּרְעֹה",
+"gloss": "And Joseph bought all the land of Egypt for Pharaoh … and the people he moved to the cities … only the land of the priests he did not buy, for the priests had an allotment from Pharaoh",
+"claim": "The narrator states that Joseph bought all Egypt's land for Pharaoh because the famine forced every Egyptian to sell, moved the people to the cities from end to end of Egypt, but did not buy the priests' land since they lived on a fixed allotment from Pharaoh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Egypt",
+"divergence": "SP and LXX read in 47.21 'he made them slaves' (הֶעֱבִיד אֹתוֹ לַעֲבָדִים) for MT 'he moved them to the cities' (הֶעֱבִיר אֹתוֹ לֶעָרִים) (unverified).",
+"metaCandidate": "Crown ownership of land and temple land exemptions in Egypt (Wilbour Papyrus; Herodotus 2.168; Diodorus 1.73)",
+"flag": {
+"reason": "Textual variant in 47.21 changes the claim materially (relocation vs. enslavement)."
+},
+"meta": [
+{
+"key": "egyptian_papyri_other",
+"relation": "complicates",
+"note": "The Wilbour Papyrus (Ramesses V) shows land held by temples, crown institutions and individual smallholders, complicating the claim that all land became Pharaoh's except the priests'. Proponents note that Pharaoh was the theoretical owner, so the degree of conflict is debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Other Egyptian papyri (dream book, Ipuwer, Leiden I 348, Westcar, d'Orbiney, Ebers, Wilbour)",
+"tier": 2
+},
+{
+"key": "greek_historians_egypt",
+"relation": "corroborates",
+"note": "Diodorus 1.73 states that Egyptian land was divided among priests, kings and warriors, with priestly land exempt from taxes, and Herodotus 2.109, 2.168 describe royal allotment and taxation, corroborating the special status of priestly land. The warrior class has no counterpart in Genesis.",
+"basis": "direct",
+"uncertain": false,
+"name": "Greek historians on Egypt (Herodotus Book 2; Diodorus Siculus Book 1)",
+"tier": 3
+}
+],
+"keyTerms": [
+{
+"lemma": "קָנָה",
+"gloss": "buy"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "חֹק",
+"gloss": "allotment"
+},
+{
+"lemma": "עִיר",
+"gloss": "city"
+}
+]
+},
+{
+"id": "Gen.47.23a",
+"ref": "Gen.47.23",
+"end": "Gen.47.26",
+"heb": "הֵן קָנִיתִי אֶתְכֶם הַיּוֹם וְאֶת־אַדְמַתְכֶם לְפַרְעֹה … וּנְתַתֶּם חֲמִישִׁית לְפַרְעֹה … הֶחֱיִתָנוּ … וַיָּשֶׂם אֹתָהּ יוֹסֵף לְחֹק עַד־הַיּוֹם הַזֶּה",
+"gloss": "Behold, I have bought you today and your land for Pharaoh … and you shall give a fifth to Pharaoh … You have kept us alive … and Joseph made it a statute until this day",
+"claim": "Joseph gives the people seed and requires a fifth of the harvest for Pharaoh with four-fifths theirs; the people say he has saved their lives and accept servitude to Pharaoh; the narrator states Joseph made this a statute over Egypt's land that remains to this day, except the priests' land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with statute and etiological notice",
+"criterion": "Joseph's directive (weqatal) followed by narrator's 'ad-hayyom hazzeh'"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.41.34",
+"type": "fulfillment",
+"note": "וְחִמֵּשׁ אֶת־אֶרֶץ מִצְרַיִם",
+"to": [
+"Gen.41.33a"
+]
+},
+{
+"ref": "Gen.50.20",
+"type": "callback",
+"note": "root חיה: הֶחֱיִתָנוּ / לְהַחֲיֹת",
+"to": [
+"Gen.50.19a"
+]
+}
+],
+"metaCandidate": "Egyptian harvest tax rates (one-fifth/20 percent in Ptolemaic and earlier sources); 'until this day' formula indicating narrator's later time",
+"flag": {
+"reason": "'עַד־הַיּוֹם הַזֶּה' places the narrator after the events; the text gives no date for its own time."
+},
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+},
+{
+"lemma": "חֲמִישִׁית",
+"gloss": "fifth"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.47.23a -> Gen.50.20: חיה",
+"link_words_not_in_target: Gen.47.23a -> Gen.50.20: הֶחֱיִתָנוּ"
+]
+},
+{
+"id": "Gen.47.27a",
+"ref": "Gen.47.27",
+"end": "Gen.47.28",
+"heb": "וַיֵּאָחֲזוּ בָהּ וַיִּפְרוּ וַיִּרְבּוּ מְאֹד … וַיְהִי יְמֵי־יַעֲקֹב שְׁנֵי חַיָּיו שֶׁבַע שָׁנִים וְאַרְבָּעִים וּמְאַת שָׁנָה",
+"gloss": "and they took holdings in it and were fruitful and multiplied greatly … and the days of Jacob, the years of his life, were a hundred and forty-seven years",
+"claim": "The narrator states that Israel dwelt in Goshen, acquired holdings, and was very fruitful and multiplied; Jacob lived seventeen years in Egypt and 147 years in all.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Goshen",
+"links": [
+{
+"ref": "Gen.35.11",
+"type": "fulfillment",
+"note": "פְּרֵה וּרְבֵה spoken by El Shaddai to Jacob",
+"to": [
+"Gen.35.11a"
+]
+},
+{
+"ref": "Exod.1.7",
+"type": "repetition",
+"note": "פָּרוּ ... וַיִּרְבּוּ ... בִּמְאֹד מְאֹד",
+"to": [
+"Exod.1.6a"
+]
+},
+{
+"ref": "Gen.37.2",
+"type": "callback",
+"note": "seventeen years (Joseph's age with Jacob; Jacob's years with Joseph)",
+"to": [
+"Gen.37.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָחַז",
+"gloss": "acquire holding"
+},
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+}
+]
+},
+{
+"id": "Gen.47.29a",
+"ref": "Gen.47.29",
+"end": "Gen.47.31",
+"heb": "שִׂים־נָא יָדְךָ תַּחַת יְרֵכִי וְעָשִׂיתָ עִמָּדִי חֶסֶד וֶאֱמֶת אַל־נָא תִקְבְּרֵנִי בְּמִצְרָיִם … הִשָּׁבְעָה לִי וַיִּשָּׁבַע לוֹ וַיִּשְׁתַּחוּ יִשְׂרָאֵל עַל־רֹאשׁ הַמִּטָּה",
+"gloss": "Put, please, your hand under my thigh and do with me kindness and truth: do not bury me in Egypt … Swear to me; and he swore to him; and Israel bowed upon the head of the bed",
+"claim": "As his death approaches Israel makes Joseph swear, with hand under his thigh, to bury him not in Egypt but with his fathers; Joseph swears and Israel bows at the head of the bed.",
+"speaker": {
+"type": "human",
+"name": "Israel",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "oath scene",
+"criterion": "imperative request + oath formula hishava'ah li / wayyishava'"
+},
+"setting": "Goshen, Jacob's deathbed",
+"links": [
+{
+"ref": "Gen.24.2",
+"type": "formula",
+"note": "שִׂים־נָא יָדְךָ תַּחַת יְרֵכִי",
+"to": [
+"Gen.24.2a"
+]
+},
+{
+"ref": "Gen.50.5",
+"type": "back_reference",
+"note": "אָבִי הִשְׁבִּיעַנִי",
+"to": [
+"Gen.50.4a"
+]
+},
+{
+"ref": "Gen.49.29",
+"type": "repetition",
+"note": "burial with the fathers",
+"to": [
+"Gen.49.29a"
+]
+}
+],
+"divergence": "LXX reads 'upon the top of his staff' (vocalizing מַטֶּה for MT מִטָּה) (unverified).",
+"metaCandidate": "Oath gesture under the thigh; ANE oath practice",
+"flag": {
+"reason": "The consonants המטה admit 'bed' (MT) or 'staff'."
+},
+"keyTerms": [
+{
+"lemma": "יָרֵךְ",
+"gloss": "thigh"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "faithfulness"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+}
+]
+},
+{
+"id": "Gen.48.1a",
+"ref": "Gen.48.1",
+"end": "Gen.48.2",
+"heb": "הִנֵּה אָבִיךָ חֹלֶה … וַיִּתְחַזֵּק יִשְׂרָאֵל וַיֵּשֶׁב עַל־הַמִּטָּה",
+"gloss": "Behold, your father is ill … and Israel strengthened himself and sat up on the bed",
+"claim": "The narrator states that Joseph was told his father was ill and came with Manasseh and Ephraim; Jacob, informed, gathered strength and sat up on the bed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Jacob's deathbed, Egypt",
+"keyTerms": [
+{
+"lemma": "חָלָה",
+"gloss": "be ill"
+},
+{
+"lemma": "מִטָּה",
+"gloss": "bed"
+},
+{
+"lemma": "חָזַק",
+"gloss": "gather strength"
+}
+]
+},
+{
+"id": "Gen.48.3a",
+"ref": "Gen.48.3",
+"end": "Gen.48.4",
+"heb": "אֵל שַׁדַּי נִרְאָה־אֵלַי בְּלוּז בְּאֶרֶץ כְּנָעַן וַיְבָרֶךְ אֹתִי … הִנְנִי מַפְרְךָ וְהִרְבִּיתִךָ וּנְתַתִּיךָ לִקְהַל עַמִּים וְנָתַתִּי אֶת־הָאָרֶץ הַזֹּאת לְזַרְעֲךָ אַחֲרֶיךָ אֲחֻזַּת עוֹלָם",
+"gloss": "El Shaddai appeared to me at Luz in the land of Canaan and blessed me … Behold, I am making you fruitful and will multiply you and make you an assembly of peoples, and I will give this land to your seed after you as an everlasting possession",
+"claim": "Jacob tells Joseph that El Shaddai appeared to him at Luz and blessed him, and quotes God's first-person promise to make him fruitful, an assembly of peoples, and to give the land to his descendants as an everlasting holding.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "reported divine speech",
+"criterion": "Jacob's speech embedding God's first-person promise (hineni + participle, weqatal)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.35.11",
+"type": "back_reference",
+"note": "אֲנִי אֵל שַׁדַּי פְּרֵה וּרְבֵה ... קְהַל גּוֹיִם",
+"to": [
+"Gen.35.11a"
+]
+},
+{
+"ref": "Gen.35.12",
+"type": "back_reference",
+"note": "וְאֶת־הָאָרֶץ ... לְזַרְעֲךָ אַחֲרֶיךָ אֶתֵּן",
+"to": [
+"Gen.35.11a"
+]
+},
+{
+"ref": "Gen.28.19",
+"type": "back_reference",
+"note": "Luz renamed Bethel",
+"to": [
+"Gen.28.18a"
+]
+},
+{
+"ref": "Gen.17.8",
+"type": "formula",
+"note": "לַאֲחֻזַּת עוֹלָם",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"flag": {
+"reason": "Jacob's quotation differs from Gen 35.11-12 (קְהַל עַמִּים for קְהַל גּוֹיִם; 'everlasting possession' added); it is reported divine speech, recorded under a human speaker."
+},
+"keyTerms": [
+{
+"lemma": "אֵל שַׁדַּי",
+"gloss": "El Shaddai"
+},
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "קְהַל",
+"gloss": "assembly"
+},
+{
+"lemma": "אֲחֻזָּה",
+"gloss": "possession"
+}
+]
+},
+{
+"id": "Gen.48.5a",
+"ref": "Gen.48.5",
+"end": "Gen.48.6",
+"heb": "שְׁנֵי־בָנֶיךָ הַנּוֹלָדִים לְךָ בְּאֶרֶץ מִצְרַיִם … לִי־הֵם אֶפְרַיִם וּמְנַשֶּׁה כִּרְאוּבֵן וְשִׁמְעוֹן יִהְיוּ־לִי",
+"gloss": "your two sons born to you in the land of Egypt … they are mine; Ephraim and Manasseh, like Reuben and Simeon they shall be mine",
+"claim": "Jacob declares Ephraim and Manasseh, born in Egypt before his arrival, to be his own like Reuben and Simeon, while later children of Joseph will be Joseph's and inherit under their brothers' names.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"law",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "legal declaration (adoption formula)",
+"criterion": "verbless declarative li-hem ... yihyu-li with comparison"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "אֶפְרַיִם וּמְנַשֶּׁה כִּרְאוּבֵן וְשִׁמְעוֹן",
+"note": "the grandsons are ranked equal to Jacob's two eldest sons; Ephraim is named first",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Josh.14.4",
+"type": "callback",
+"note": "כִּי־הָיוּ בְנֵי־יוֹסֵף שְׁנֵי מַטּוֹת מְנַשֶּׁה וְאֶפְרָיִם",
+"to": [
+"Josh.14.1a"
+]
+},
+{
+"ref": "1Chr.5.1",
+"type": "back_reference",
+"note": "Reuben's birthright given to the sons of Joseph",
+"to": [
+"1Chr.5.1a"
+]
+}
+],
+"metaCandidate": "Adoption formulae in ANE (Laws of Hammurabi 170, 185-193; Ugaritic and Nuzi adoption tablets)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §170 makes a father's declaration 'my children' decisive for the inheritance status of sons, corroborating legitimation by formal declaration. Adoption of grandsons is not addressed.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "Legal texts from Ugarit record fathers designating heirs, including ranking sons and elevating a younger son (cited by Mendelsohn 1959), corroborating the practice of a father's designation of heirs. Grandson adoption is not attested.",
+"basis": "inference",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi adoption documents attest a wide range of adoptions affecting inheritance, corroborating the general practice. Adoption of grandsons as sons is not specifically attested.",
+"basis": "inference",
+"uncertain": false,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "מוֹלֶדֶת",
+"gloss": "offspring"
+}
+]
+},
+{
+"id": "Gen.48.7a",
+"ref": "Gen.48.7",
+"end": "Gen.48.7",
+"heb": "מֵתָה עָלַי רָחֵל בְּאֶרֶץ כְּנַעַן בַּדֶּרֶךְ … וָאֶקְבְּרֶהָ שָּׁם בְּדֶרֶךְ אֶפְרָת הִוא בֵּית לָחֶם",
+"gloss": "Rachel died upon me in the land of Canaan on the way … and I buried her there on the way to Ephrath, that is Bethlehem",
+"claim": "Jacob recalls that when he came from Paddan, Rachel died on him on the road in Canaan near Ephrath, and he buried her there on the way to Ephrath, which is Bethlehem.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.35.19",
+"type": "repetition",
+"note": "וַתִּקָּבֵר בְּדֶרֶךְ אֶפְרָתָה הִוא בֵּית לָחֶם",
+"to": [
+"Gen.35.16a"
+]
+}
+],
+"metaCandidate": "Location of Rachel's tomb (Bethlehem road vs. Benjamin territory, 1 Sam 10.2; Jer 31.15)",
+"flag": {
+"reason": "The relevance of the Rachel notice to the surrounding adoption is not stated; 'הִוא בֵּית לָחֶם' is an identifying gloss whose speaker (Jacob or narrator) is not marked."
+},
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Gen.48.8a",
+"ref": "Gen.48.8",
+"end": "Gen.48.12",
+"heb": "בָּנַי הֵם אֲשֶׁר־נָתַן־לִי אֱלֹהִים בָּזֶה … רְאֹה פָנֶיךָ לֹא פִלָּלְתִּי וְהִנֵּה הֶרְאָה אֹתִי אֱלֹהִים גַּם אֶת־זַרְעֶךָ",
+"gloss": "They are my sons whom God has given me here … To see your face I had not expected, and behold, God has shown me also your seed",
+"claim": "Joseph identifies his sons as given him by God in Egypt; the narrator notes Israel's eyes were dim with age; Israel kisses and embraces them and says he had not expected to see Joseph's face, yet God has shown him Joseph's offspring too; Joseph bows to the ground.",
+"speaker": {
+"type": "human",
+"name": "Israel; Joseph",
+"mediator": null
+},
+"addressee": "each other",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.27.1",
+"type": "callback",
+"note": "dim eyes of the aged patriarch before blessing (וַתִּכְהֶיןָ עֵינָיו / כָּבְדוּ מִזֹּקֶן)",
+"to": [
+"Gen.27.1a"
+]
+},
+{
+"ref": "Gen.33.5",
+"type": "repetition",
+"note": "children whom God graciously gave (אֲשֶׁר־חָנַן אֱלֹהִים)",
+"to": [
+"Gen.33.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "be dim"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "חִבֵּק",
+"gloss": "embrace"
+},
+{
+"lemma": "פָּלַל",
+"gloss": "expect"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.48.8a -> Gen.27.1: כָּבְדוּ מִזֹּקֶן"
+]
+},
+{
+"id": "Gen.48.13a",
+"ref": "Gen.48.13",
+"end": "Gen.48.16",
+"heb": "שִׂכֵּל אֶת־יָדָיו כִּי מְנַשֶּׁה הַבְּכוֹר … הָאֱלֹהִים אֲשֶׁר הִתְהַלְּכוּ אֲבֹתַי לְפָנָיו … הָאֱלֹהִים הָרֹעֶה אֹתִי מֵעוֹדִי עַד־הַיּוֹם הַזֶּה הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע יְבָרֵךְ אֶת־הַנְּעָרִים",
+"gloss": "he crossed his hands, for Manasseh was the firstborn … The God before whom my fathers walked … the God who shepherded me from my being until this day, the messenger who redeemed me from all evil, may he bless the lads",
+"claim": "The narrator states that Israel crossed his hands, putting his right on the younger Ephraim; Israel blesses, invoking the God before whom Abraham and Isaac walked, the God who shepherded him all his life, the messenger who redeemed him from all evil, to bless the boys, carry his and his fathers' names, and multiply them in the land.",
+"speaker": {
+"type": "human",
+"name": "Israel",
+"mediator": null
+},
+"addressee": "Joseph and his sons",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "blessing",
+"criterion": "jussive blessing formula yevarekh with descriptive divine epithets in participial/relative clauses"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.17.1",
+"type": "formula",
+"note": "הִתְהַלֵּךְ לְפָנַי",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.24.40",
+"type": "formula",
+"note": "יְהוָה אֲשֶׁר־הִתְהַלַּכְתִּי לְפָנָיו",
+"to": [
+"Gen.24.34a"
+]
+},
+{
+"ref": "Gen.49.24",
+"type": "callback",
+"note": "God as רֹעֶה",
+"to": [
+"Gen.49.22a"
+]
+},
+{
+"ref": "Gen.31.11",
+"type": "callback",
+"note": "מַלְאַךְ הָאֱלֹהִים appearing to Jacob",
+"to": [
+"Gen.31.10a"
+]
+}
+],
+"flag": {
+"reason": "שִׂכֵּל אֶת־יָדָיו is rare: 'crossed his hands' or 'acted wisely with his hands'. The singular verb יְבָרֵךְ after three subjects (God, God, messenger) leaves the relation between God and the messenger syntactically unresolved."
+},
+"keyTerms": [
+{
+"lemma": "שִׂכֵּל",
+"gloss": "cross (hands)"
+},
+{
+"lemma": "יָמִין",
+"gloss": "right hand"
+},
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+}
+]
+},
+{
+"id": "Gen.48.17a",
+"ref": "Gen.48.17",
+"end": "Gen.48.20",
+"heb": "יָדַעְתִּי בְנִי יָדַעְתִּי … וְאוּלָם אָחִיו הַקָּטֹן יִגְדַּל מִמֶּנּוּ … בְּךָ יְבָרֵךְ יִשְׂרָאֵל לֵאמֹר יְשִׂמְךָ אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה וַיָּשֶׂם אֶת־אֶפְרַיִם לִפְנֵי מְנַשֶּׁה",
+"gloss": "I know, my son, I know … but his younger brother shall be greater than he … By you Israel will bless, saying, May God make you like Ephraim and like Manasseh; and he set Ephraim before Manasseh",
+"claim": "Joseph, displeased, tries to move his father's right hand to Manasseh as firstborn; Israel refuses, saying he knows: Manasseh will become a people and be great, but his younger brother will be greater and his seed a fullness of nations; he blesses them so that Israel will bless by their names, and sets Ephraim before Manasseh.",
+"speaker": {
+"type": "human",
+"name": "Israel",
+"mediator": null
+},
+"addressee": "Joseph and his sons",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "blessing and oracle",
+"criterion": "refusal speech + yiqtol predictions + quoted future blessing formula"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "אָחִיו הַקָּטֹן יִגְדַּל מִמֶּנּוּ",
+"note": "the younger (Ephraim) will be greater than the firstborn (Manasseh); 'וַיָּשֶׂם אֶת־אֶפְרַיִם לִפְנֵי מְנַשֶּׁה'",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.25.23",
+"type": "callback",
+"note": "וְרַב יַעֲבֹד צָעִיר: younger over elder",
+"to": [
+"Gen.25.22a"
+]
+},
+{
+"ref": "Num.6.23",
+"type": "formula",
+"note": "blessing formula ... יְשִׂמְךָ / וְיָשֵׂם לְךָ",
+"to": [
+"Num.6.22a"
+]
+}
+],
+"metaCandidate": "Relative strength of Ephraim and Manasseh in Iron Age highland settlement and in the Samaria ostraca",
+"meta": [
+{
+"key": "samaria_ostraca",
+"relation": "silent",
+"note": "The Samaria ostraca name Manassite clans (Abiezer, Helek, Shechem, Shemida, Noah, Hoglah, Milcah) as administrative districts in the 8th century BCE, attesting Manasseh's territory. They do not bear on the relative standing of Ephraim and Manasseh.",
+"basis": "direct",
+"uncertain": false,
+"name": "Samaria ostraca",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "יָמִין",
+"gloss": "right hand"
+},
+{
+"lemma": "קָטֹן",
+"gloss": "younger"
+},
+{
+"lemma": "מְלֹא",
+"gloss": "fullness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.48.17a -> Num.6.23: יְשִׂמְךָ",
+"link_words_not_in_target: Gen.48.17a -> Num.6.23: וְיָשֵׂם לְךָ"
+]
+},
+{
+"id": "Gen.48.21a",
+"ref": "Gen.48.21",
+"end": "Gen.48.22",
+"heb": "הִנֵּה אָנֹכִי מֵת וְהָיָה אֱלֹהִים עִמָּכֶם וְהֵשִׁיב אֶתְכֶם אֶל־אֶרֶץ אֲבֹתֵיכֶם וַאֲנִי נָתַתִּי לְךָ שְׁכֶם אַחַד עַל־אַחֶיךָ",
+"gloss": "Behold, I am dying, and God will be with you and will bring you back to the land of your fathers; and I have given you one shoulder/Shechem above your brothers",
+"claim": "Israel tells Joseph that he is dying, that God will be with them and bring them back to the land of their fathers, and that he gives Joseph one portion (shekhem) beyond his brothers, which he took from the Amorite with sword and bow.",
+"speaker": {
+"type": "human",
+"name": "Israel",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "שְׁכֶם אַחַד עַל־אַחֶיךָ",
+"note": "Joseph receives one portion more than his brothers",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.50.24",
+"type": "repetition",
+"note": "God will bring you up to the land",
+"to": [
+"Gen.50.24a"
+]
+},
+{
+"ref": "Josh.24.32",
+"type": "fulfillment",
+"note": "Joseph's bones buried בִשְׁכֶם ... לְנַחֲלָה for the sons of Joseph",
+"to": [
+"Josh.24.32a"
+]
+},
+{
+"ref": "Gen.33.19",
+"type": "callback",
+"note": "Jacob's purchase of land at Shechem",
+"to": [
+"Gen.33.18a"
+]
+}
+],
+"metaCandidate": "Shechem (Tell Balata) in Middle/Late Bronze Age; Amorites in Canaan",
+"flag": {
+"reason": "שְׁכֶם is both 'shoulder/portion' and the place name Shechem; the conquest 'with my sword and bow' from the Amorite is not narrated elsewhere in Genesis (Gen 33.19 narrates a purchase)."
+},
+"meta": [
+{
+"key": "tell_balata_shechem",
+"relation": "silent",
+"note": "Tell Balata attests the city of Shechem, the likely referent of the wordplay on shekhem. It neither attests nor conflicts with Jacob's conquest from the Amorite.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tell Balata (Shechem)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "bring back"
+},
+{
+"lemma": "שְׁכֶם",
+"gloss": "portion"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Gen.49.1a",
+"ref": "Gen.49.1",
+"end": "Gen.49.2",
+"heb": "הֵאָסְפוּ וְאַגִּידָה לָכֶם אֵת אֲשֶׁר־יִקְרָא אֶתְכֶם בְּאַחֲרִית הַיָּמִים",
+"gloss": "Gather yourselves and I will tell you what will befall you in the after-part of the days",
+"claim": "Jacob summons his sons to gather and hear what will befall them in the latter days, calling them to listen to Israel their father.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "his sons",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "summons to hear (poetic frame)",
+"criterion": "imperatives he'asfu/hiqqavtsu/shim'u in parallel cola"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Num.24.14",
+"type": "formula",
+"note": "בְּאַחֲרִית הַיָּמִים in Balaam's oracle",
+"to": [
+"Num.24.12a"
+]
+},
+{
+"ref": "Deut.31.29",
+"type": "formula",
+"note": "וְקָרָאת אֶתְכֶם הָרָעָה בְּאַחֲרִית הַיָּמִים",
+"to": [
+"Deut.31.27a"
+]
+},
+{
+"ref": "Gen.49.28",
+"type": "repetition",
+"note": "frame closes: וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם",
+"to": [
+"Gen.49.28a"
+]
+}
+],
+"flag": {
+"reason": "בְּאַחֲרִית הַיָּמִים may mean 'in days to come' or 'at the end of days'; the text does not define the horizon."
+},
+"keyTerms": [
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "אַחֲרִית",
+"gloss": "latter part"
+},
+{
+"lemma": "קָבַץ",
+"gloss": "assemble"
+}
+]
+},
+{
+"id": "Gen.49.3a",
+"ref": "Gen.49.3",
+"end": "Gen.49.4",
+"heb": "רְאוּבֵן בְּכֹרִי אַתָּה כֹּחִי וְרֵאשִׁית אוֹנִי יֶתֶר שְׂאֵת וְיֶתֶר עָז פַּחַז כַּמַּיִם אַל־תּוֹתַר כִּי עָלִיתָ מִשְׁכְּבֵי אָבִיךָ",
+"gloss": "Reuben, my firstborn you are, my strength and the first of my vigour, excess of dignity and excess of power; unstable as water, you shall not excel, for you went up to your father's bed",
+"claim": "Jacob declares Reuben his firstborn, preeminent in dignity and power, but, unstable as water, he will not have preeminence because he went up to his father's bed and defiled it.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Reuben",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "אַל־תּוֹתַר",
+"note": "Reuben's firstborn preeminence (יֶתֶר) is revoked: 'you shall not excel'",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.35.22",
+"type": "back_reference",
+"note": "וַיִּשְׁכַּב אֶת־בִּלְהָה פִּילֶגֶשׁ אָבִיו",
+"to": [
+"Gen.35.21a",
+"Gen.35.22a"
+]
+},
+{
+"ref": "1Chr.5.1",
+"type": "back_reference",
+"note": "וּבְחַלְּלוֹ יְצוּעֵי אָבִיו",
+"to": [
+"1Chr.5.1a"
+]
+},
+{
+"ref": "Deut.33.6",
+"type": "callback",
+"note": "Reuben's tribal saying",
+"to": [
+"Deut.33.6a"
+]
+}
+],
+"flag": {
+"reason": "Shift from second to third person (עָלָה) at the end of 49.4; פַּחַז is rare ('reckless/boiling over')."
+},
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "אוֹן",
+"gloss": "vigour"
+},
+{
+"lemma": "פַּחַז",
+"gloss": "unstable"
+},
+{
+"lemma": "יָתַר",
+"gloss": "excel"
+}
+]
+},
+{
+"id": "Gen.49.5a",
+"ref": "Gen.49.5",
+"end": "Gen.49.7",
+"heb": "שִׁמְעוֹן וְלֵוִי אַחִים כְּלֵי חָמָס מְכֵרֹתֵיהֶם … כִּי בְאַפָּם הָרְגוּ אִישׁ … אָרוּר אַפָּם כִּי עָז … אֲחַלְּקֵם בְּיַעֲקֹב וַאֲפִיצֵם בְּיִשְׂרָאֵל",
+"gloss": "Simeon and Levi are brothers; implements of violence are their mekherot … for in their anger they killed a man … Cursed be their anger, for it is fierce … I will divide them in Jacob and scatter them in Israel",
+"claim": "Jacob dissociates himself from Simeon and Levi, whose weapons are violence and who in anger killed men and hamstrung oxen; he curses their anger and wrath and declares they will be divided and scattered in Israel.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "his sons (about Simeon and Levi)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "curse oracle in poetry",
+"criterion": "parallel cola with arur formula and first-person yiqtol"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.34.25",
+"type": "back_reference",
+"note": "שִׁמְעוֹן וְלֵוִי ... וַיַּהַרְגוּ כָּל־זָכָר",
+"to": [
+"Gen.34.25a"
+]
+},
+{
+"ref": "Gen.34.30",
+"type": "callback",
+"note": "Jacob's earlier reproach of Simeon and Levi",
+"to": [
+"Gen.34.30a"
+]
+},
+{
+"ref": "Josh.19.1",
+"type": "fulfillment",
+"note": "Simeon's inheritance inside Judah's (בְּתוֹךְ נַחֲלַת בְּנֵי־יְהוּדָה)",
+"to": [
+"Josh.19.1a"
+]
+},
+{
+"ref": "Josh.21.41",
+"type": "fulfillment",
+"note": "Levites scattered in cities among the tribes",
+"to": [
+"Josh.21.41a"
+]
+}
+],
+"divergence": "LXX renders עִקְּרוּ־שׁוֹר as 'hamstrung a bull'; some versions read שׁוּר 'wall' (unverified).",
+"flag": {
+"reason": "מְכֵרֹתֵיהֶם is a hapax (swords? plans? kinship?); 'killed a man (אִישׁ)' is singular-collective."
+},
+"keyTerms": [
+{
+"lemma": "חָמָס",
+"gloss": "violence"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+},
+{
+"lemma": "חָלַק",
+"gloss": "divide"
+}
+]
+},
+{
+"id": "Gen.49.8a",
+"ref": "Gen.49.8",
+"end": "Gen.49.10",
+"heb": "יְהוּדָה אַתָּה יוֹדוּךָ אַחֶיךָ … יִשְׁתַּחֲוּוּ לְךָ בְּנֵי אָבִיךָ גּוּר אַרְיֵה יְהוּדָה … לֹא־יָסוּר שֵׁבֶט מִיהוּדָה וּמְחֹקֵק מִבֵּין רַגְלָיו עַד כִּי־יָבֹא שילה וְלוֹ יִקְּהַת עַמִּים",
+"gloss": "Judah, you, your brothers shall praise you … your father's sons shall bow down to you; a lion's cub is Judah … The sceptre shall not depart from Judah nor the ruler's staff from between his feet until Shiloh comes, and to him the obedience of peoples",
+"claim": "Jacob declares that Judah's brothers will praise him and bow to him, his hand on his enemies' neck; Judah is a lion's whelp none dare rouse; the sceptre and ruler's staff will not depart from Judah until 'Shiloh' comes, and the obedience of peoples will be his.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Judah",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "יִשְׁתַּחֲוּוּ לְךָ בְּנֵי אָבִיךָ",
+"note": "Judah ranked over his brothers, who will bow to him",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.29.35",
+"type": "callback",
+"note": "name Judah with אוֹדֶה / יוֹדוּךָ",
+"to": [
+"Gen.29.31a"
+]
+},
+{
+"ref": "Num.24.9",
+"type": "repetition",
+"note": "כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ",
+"to": [
+"Num.24.8a"
+]
+},
+{
+"ref": "Gen.27.29",
+"type": "repetition",
+"note": "וְיִשְׁתַּחֲווּ לְךָ בְּנֵי אִמֶּךָ",
+"to": [
+"Gen.27.26a"
+]
+},
+{
+"ref": "Gen.37.7",
+"type": "callback",
+"note": "brothers bowing (השתחוה)",
+"to": [
+"Gen.37.5a"
+]
+}
+],
+"divergence": "שילה (ketiv): versions read as שֶׁלֹּה 'that which is his' / 'to whom it belongs' (LXX 'the things laid up for him'; cf. Ezek 21.32) (unverified).",
+"metaCandidate": "Davidic/Judahite kingship in the Iron Age (Tel Dan inscription 'house of David')",
+"flag": {
+"reason": "'עַד כִּי־יָבֹא שילה' is textually and syntactically uncertain (personal name, place Shiloh, 'tribute to him', or 'until he comes to Shiloh'); יִקְּהַת is rare (cf. Prov 30.17)."
+},
+"meta": [
+{
+"key": "tel_dan_stele",
+"relation": "corroborates",
+"note": "The Tel Dan stele (9th century BCE) refers to the 'house of David' (bytdwd), corroborating a Judahite royal dynasty of the 9th century. The poem's specific predictions, including the obscure 'Shiloh', are not addressed.",
+"basis": "inference",
+"uncertain": false,
+"name": "Tel Dan Stele ('House of David')",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָדָה",
+"gloss": "praise"
+},
+{
+"lemma": "אַרְיֵה",
+"gloss": "lion"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "sceptre"
+},
+{
+"lemma": "מְחֹקֵק",
+"gloss": "ruler's staff"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.49.8a -> Gen.37.7: השתחוה",
+"link_words_not_in_target: Gen.49.8a -> Gen.29.35: יוֹדוּךָ"
+]
+},
+{
+"id": "Gen.49.11a",
+"ref": "Gen.49.11",
+"end": "Gen.49.12",
+"heb": "אֹסְרִי לַגֶּפֶן עירה וְלַשֹּׂרֵקָה בְּנִי אֲתֹנוֹ כִּבֵּס בַּיַּיִן לְבֻשׁוֹ וּבְדַם־עֲנָבִים סותה חַכְלִילִי עֵינַיִם מִיָּיִן",
+"gloss": "Binding his foal to the vine and his donkey's colt to the choice vine, he washes his garment in wine and his robe in the blood of grapes; dark of eyes from wine",
+"claim": "Jacob describes Judah's future abundance: tethering donkeys to choice vines, washing garments in wine, eyes darker than wine and teeth whiter than milk.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Judah",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Zech.9.9",
+"type": "callback",
+"note": "rare collocation עַיִר ... בֶּן־אֲתֹנוֹת",
+"to": [
+"Zech.9.9a"
+]
+}
+],
+"metaCandidate": "Viticulture in the Judean hills (Iron Age wine presses)",
+"flag": {
+"reason": "Ketiv עירה and סותה (hapax 'garment'); חַכְלִילִי is rare and may be comparative ('darker than wine') or causal ('from wine')."
+},
+"keyTerms": [
+{
+"lemma": "גֶּפֶן",
+"gloss": "vine"
+},
+{
+"lemma": "יַיִן",
+"gloss": "wine"
+},
+{
+"lemma": "עַיִר",
+"gloss": "donkey"
+},
+{
+"lemma": "חָלָב",
+"gloss": "milk"
+}
+]
+},
+{
+"id": "Gen.49.13a",
+"ref": "Gen.49.13",
+"end": "Gen.49.13",
+"heb": "זְבוּלֻן לְחוֹף יַמִּים יִשְׁכֹּן וְהוּא לְחוֹף אֳנִיּוֹת וְיַרְכָתוֹ עַל־צִידֹן",
+"gloss": "Zebulun shall dwell at the shore of seas, and he will be a shore for ships, and his flank upon Sidon",
+"claim": "Jacob declares Zebulun will dwell by the seashore, a haven for ships, with his border toward Sidon.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Zebulun",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Deut.33.18",
+"type": "callback",
+"note": "Zebulun's saying with seas (שֶׁפַע יַמִּים)",
+"to": [
+"Deut.33.18a"
+]
+}
+],
+"metaCandidate": "Zebulun's allotment in Josh 19.10-16 (inland) compared with coastal claim; Sidon",
+"flag": {
+"reason": "The claim of a sea-shore border may be compared with Joshua 19.10-16, which assigns Zebulun no coastline; the text itself does not address this."
+},
+"keyTerms": [
+{
+"lemma": "חוֹף",
+"gloss": "shore"
+},
+{
+"lemma": "אֳנִיָּה",
+"gloss": "ship"
+},
+{
+"lemma": "שָׁכַן",
+"gloss": "dwell"
+}
+]
+},
+{
+"id": "Gen.49.14a",
+"ref": "Gen.49.14",
+"end": "Gen.49.15",
+"heb": "יִשָּׂשכָר חֲמֹר גָּרֶם רֹבֵץ בֵּין הַמִּשְׁפְּתָיִם … וַיֵּט שִׁכְמוֹ לִסְבֹּל וַיְהִי לְמַס־עֹבֵד",
+"gloss": "Issachar is a bony donkey crouching between the sheepfolds … and he bent his shoulder to bear, and became a labouring corvée",
+"claim": "Jacob declares that Issachar, a strong donkey lying between the folds, saw that rest was good and the land pleasant, bent his shoulder to the load and became subject to forced labour.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Issachar",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"metaCandidate": "Corvée labour in the Jezreel valley (Amarna letter EA 365 on Shunem corvée)",
+"flag": {
+"reason": "מִשְׁפְּתָיִם is a rare dual (sheepfolds or saddlebags); the wayyiqtol forms in a forward-looking oracle make the time reference uncertain."
+},
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "EA 365 (Biridiya of Megiddo) records corvee workers cultivating at Shunama (Shunem), in the later territory of Issachar, corroborating forced labour in that region in the 14th century. The connection with Issachar's oracle (Alt) is an inference.",
+"basis": "inference",
+"uncertain": true,
+"name": "Amarna letters",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חֲמוֹר",
+"gloss": "donkey"
+},
+{
+"lemma": "מְנוּחָה",
+"gloss": "rest"
+},
+{
+"lemma": "מַס",
+"gloss": "forced labour"
+},
+{
+"lemma": "סָבַל",
+"gloss": "bear"
+}
+]
+},
+{
+"id": "Gen.49.16a",
+"ref": "Gen.49.16",
+"end": "Gen.49.17",
+"heb": "דָּן יָדִין עַמּוֹ כְּאַחַד שִׁבְטֵי יִשְׂרָאֵל יְהִי־דָן נָחָשׁ עֲלֵי־דֶרֶךְ",
+"gloss": "Dan shall judge his people as one of the tribes of Israel; let Dan be a serpent on the way",
+"claim": "Jacob declares that Dan will judge his people as one of Israel's tribes and will be a snake on the road biting the horse's heels so its rider falls backward.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Dan",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.30.6",
+"type": "callback",
+"note": "name Dan with דָּנַנִּי אֱלֹהִים / יָדִין",
+"to": [
+"Gen.30.3a"
+]
+},
+{
+"ref": "Judg.18.27",
+"type": "callback",
+"note": "Dan's attack on Laish",
+"to": [
+"Judg.18.27a"
+]
+}
+],
+"flag": {
+"reason": "שְׁפִיפֹן is a hapax (a kind of serpent)."
+},
+"keyTerms": [
+{
+"lemma": "דִּין",
+"gloss": "judge"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+},
+{
+"lemma": "נָחָשׁ",
+"gloss": "serpent"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.49.16a -> Gen.30.6: יָדִין"
+]
+},
+{
+"id": "Gen.49.18a",
+"ref": "Gen.49.18",
+"end": "Gen.49.18",
+"heb": "לִישׁוּעָתְךָ קִוִּיתִי יְהוָה",
+"gloss": "For your salvation I have waited, YHWH",
+"claim": "Jacob addresses YHWH directly, declaring that he waits for YHWH's deliverance.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer exclamation",
+"criterion": "second-person address to YHWH (vocative) within the poem"
+},
+"setting": "Jacob's deathbed, Egypt",
+"flag": {
+"reason": "Only occurrence of the name YHWH in ch. 49; the line interrupts the tribal sequence and its connection to the Dan saying is not stated."
+},
+"keyTerms": [
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "deliverance"
+},
+{
+"lemma": "קָוָה",
+"gloss": "wait for"
+}
+]
+},
+{
+"id": "Gen.49.19a",
+"ref": "Gen.49.19",
+"end": "Gen.49.19",
+"heb": "גָּד גְּדוּד יְגוּדֶנּוּ וְהוּא יָגֻד עָקֵב",
+"gloss": "Gad, a raiding band shall raid him, but he shall raid at their heel",
+"claim": "Jacob declares that Gad will be attacked by raiders but will press on their heels.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Gad",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.30.11",
+"type": "callback",
+"note": "name Gad",
+"to": [
+"Gen.30.9a"
+]
+},
+{
+"ref": "Deut.33.20",
+"type": "callback",
+"note": "Gad's saying",
+"to": [
+"Deut.33.20a"
+]
+}
+],
+"metaCandidate": "Transjordanian Gad under raiding pressure (Mesha Stela line 10: 'the men of Gad')",
+"flag": {
+"reason": "The phrase builds on alliteration of גד; עָקֵב may attach to the following verse (as 'their heel') with מֵאָשֵׁר."
+},
+"meta": [
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "The Mesha Stele (line 10) states that 'the men of Gad had dwelt in the land of Ataroth from of old' and that Mesha took Ataroth, corroborating Gad as a Transjordanian group exposed to raids and war in the 9th century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּדוּד",
+"gloss": "raiding band"
+},
+{
+"lemma": "גּוּד",
+"gloss": "raid"
+},
+{
+"lemma": "עָקֵב",
+"gloss": "heel"
+}
+]
+},
+{
+"id": "Gen.49.20a",
+"ref": "Gen.49.20",
+"end": "Gen.49.20",
+"heb": "מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ וְהוּא יִתֵּן מַעֲדַנֵּי־מֶלֶךְ",
+"gloss": "From Asher, rich is his bread, and he shall give royal delicacies",
+"claim": "Jacob declares that Asher's food will be rich and he will provide delicacies fit for a king.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Asher",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Deut.33.24",
+"type": "callback",
+"note": "Asher dipping his foot in oil",
+"to": [
+"Deut.33.24a"
+]
+}
+],
+"divergence": "Initial מ of מֵאָשֵׁר is often taken as belonging to the end of 49.19 (עֲקֵבָם); versions differ (unverified).",
+"metaCandidate": "Olive oil production in western Galilee",
+"keyTerms": [
+{
+"lemma": "שָׁמֵן",
+"gloss": "rich"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "מַעֲדָן",
+"gloss": "delicacy"
+}
+]
+},
+{
+"id": "Gen.49.21a",
+"ref": "Gen.49.21",
+"end": "Gen.49.21",
+"heb": "נַפְתָּלִי אַיָּלָה שְׁלֻחָה הַנֹּתֵן אִמְרֵי־שָׁפֶר",
+"gloss": "Naphtali is a hind let loose, that gives words of beauty",
+"claim": "Jacob declares Naphtali a freed doe that gives beautiful words (or fawns).",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Naphtali",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Deut.33.23",
+"type": "callback",
+"note": "Naphtali's saying",
+"to": [
+"Deut.33.22a"
+]
+}
+],
+"flag": {
+"reason": "אִמְרֵי־שָׁפֶר may be 'beautiful words' or, revocalized, 'lovely fawns'; the image is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אַיָּלָה",
+"gloss": "doe"
+},
+{
+"lemma": "שָׁלַח",
+"gloss": "let loose"
+},
+{
+"lemma": "אֵמֶר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Gen.49.22a",
+"ref": "Gen.49.22",
+"end": "Gen.49.24",
+"heb": "בֵּן פֹּרָת יוֹסֵף … וַיְמָרֲרֻהוּ וָרֹבּוּ וַיִּשְׂטְמֻהוּ בַּעֲלֵי חִצִּים … מִידֵי אֲבִיר יַעֲקֹב מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל",
+"gloss": "A fruitful son is Joseph … and archers embittered him and shot and hated him … from the hands of the Mighty One of Jacob, from there the Shepherd, the Stone of Israel",
+"claim": "Jacob describes Joseph as a fruitful bough by a spring; archers attacked and hated him, but his bow stayed firm and his arms were made agile by the hands of the Mighty One of Jacob, the Shepherd, the Stone of Israel.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.41.52",
+"type": "callback",
+"note": "פרה: Ephraim/הִפְרַנִי and פֹּרָת",
+"to": [
+"Gen.41.50a"
+]
+},
+{
+"ref": "Isa.49.26",
+"type": "formula",
+"note": "divine title אֲבִיר יַעֲקֹב",
+"to": [
+"Isa.49.24a"
+]
+},
+{
+"ref": "Gen.48.15",
+"type": "repetition",
+"note": "God as רֹעֶה",
+"to": [
+"Gen.48.13a"
+]
+},
+{
+"ref": "Gen.50.15",
+"type": "repetition",
+"note": "rare root שׂטם: יִשְׂטְמֵנוּ / וַיִּשְׂטְמֻהוּ",
+"to": [
+"Gen.50.15a"
+]
+}
+],
+"flag": {
+"reason": "49.22 is obscure (פֹּרָת 'fruitful' or 'wild ass/heifer'; בָּנוֹת צָעֲדָה 'branches climb' or 'daughters stride'); מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל may be read 'from the name of the Shepherd'."
+},
+"keyTerms": [
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+},
+{
+"lemma": "קֶשֶׁת",
+"gloss": "bow"
+},
+{
+"lemma": "אָבִיר",
+"gloss": "Mighty One"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Gen.49.22a -> Gen.41.52: פרה",
+"link_words_in_neither: Gen.49.22a -> Gen.50.15: שׂטם",
+"link_words_not_in_target: Gen.49.22a -> Gen.41.52: פֹּרָת",
+"link_words_not_in_target: Gen.49.22a -> Gen.50.15: וַיִּשְׂטְמֻהוּ"
+]
+},
+{
+"id": "Gen.49.25a",
+"ref": "Gen.49.25",
+"end": "Gen.49.26",
+"heb": "מֵאֵל אָבִיךָ וְיַעְזְרֶךָּ וְאֵת שַׁדַּי וִיבָרְכֶךָּ בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת … בִּרְכֹת אָבִיךָ גָּבְרוּ עַל־בִּרְכֹת הוֹרַי … תִּהְיֶין לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו",
+"gloss": "From the God of your father, and he will help you, and by Shaddai, and he will bless you: blessings of heaven above, blessings of the deep lying beneath … The blessings of your father have prevailed over the blessings of my progenitors … may they be on the head of Joseph and on the crown of the one set apart from his brothers",
+"claim": "Jacob invokes the God of Joseph's father and Shaddai to help and bless Joseph with blessings of heaven, deep, breast and womb, and declares his own blessings surpass those of his forebears and are to rest on the head of Joseph, set apart among his brothers.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"priority": {
+"heb": "בִּרְכֹת אָבִיךָ גָּבְרוּ עַל־בִּרְכֹת הוֹרַי",
+"note": "Jacob ranks his blessings above those of his progenitors; Joseph is נְזִיר אֶחָיו, set apart among his brothers",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.33.13",
+"type": "repetition",
+"note": "מִמֶּגֶד שָׁמַיִם ... וּמִתְּהוֹם רֹבֶצֶת תָּחַת",
+"to": [
+"Deut.33.13a"
+]
+},
+{
+"ref": "Deut.33.16",
+"type": "quotation",
+"note": "תָּבוֹאתָה לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו",
+"to": [
+"Deut.33.13a"
+]
+},
+{
+"ref": "Deut.33.15",
+"type": "repetition",
+"note": "גִּבְעוֹת עוֹלָם",
+"to": [
+"Deut.33.13a"
+]
+},
+{
+"ref": "Gen.35.11",
+"type": "formula",
+"note": "divine name שַׁדַּי",
+"to": [
+"Gen.35.11a"
+]
+}
+],
+"divergence": "For הוֹרַי עַד 'my progenitors unto', LXX and the parallel in Deut 33.15 suggest הַרְרֵי־עַד 'eternal mountains' (unverified); for וְאֵת שַׁדַּי, SP/LXX/Syriac read וְאֵל שַׁדַּי (unverified).",
+"flag": {
+"reason": "Text of 49.26a is uncertain (see divergence)."
+},
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "תְּהוֹם",
+"gloss": "deep"
+},
+{
+"lemma": "שַׁד",
+"gloss": "breast"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+}
+]
+},
+{
+"id": "Gen.49.27a",
+"ref": "Gen.49.27",
+"end": "Gen.49.27",
+"heb": "בִּנְיָמִין זְאֵב יִטְרָף בַּבֹּקֶר יֹאכַל עַד וְלָעֶרֶב יְחַלֵּק שָׁלָל",
+"gloss": "Benjamin is a wolf that tears; in the morning he devours prey, and at evening he divides spoil",
+"claim": "Jacob declares Benjamin a ravenous wolf, devouring prey in the morning and dividing spoil in the evening.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "Benjamin",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "testamentary blessing/oracle in poetry",
+"criterion": "poetic parallelism, tribal name + epithet/simile, addressed by father to sons (49.1-2 frame)"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Judg.20.16",
+"type": "callback",
+"note": "Benjamin's martial prowess",
+"to": [
+"Judg.20.14a"
+]
+},
+{
+"ref": "Gen.37.33",
+"type": "callback",
+"note": "root טרף: טָרֹף טֹרַף יוֹסֵף / יִטְרָף",
+"to": [
+"Gen.37.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זְאֵב",
+"gloss": "wolf"
+},
+{
+"lemma": "טָרַף",
+"gloss": "tear"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.49.27a -> Gen.37.33: יִטְרָף"
+]
+},
+{
+"id": "Gen.49.28a",
+"ref": "Gen.49.28",
+"end": "Gen.49.28",
+"heb": "כָּל־אֵלֶּה שִׁבְטֵי יִשְׂרָאֵל שְׁנֵים עָשָׂר וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם וַיְבָרֶךְ אוֹתָם אִישׁ אֲשֶׁר כְּבִרְכָתוֹ בֵּרַךְ אֹתָם",
+"gloss": "All these are the tribes of Israel, twelve, and this is what their father spoke to them; and he blessed them, each according to his blessing he blessed them",
+"claim": "The narrator states that these are the twelve tribes of Israel, that this is what their father spoke to them, and that he blessed each with his own blessing.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "summary colophon",
+"criterion": "verbless kol-'elleh / we-zot 'asher dibber subscription"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Deut.33.1",
+"type": "formula",
+"note": "וְזֹאת הַבְּרָכָה אֲשֶׁר בֵּרַךְ ... אֶת־בְּנֵי יִשְׂרָאֵל",
+"to": [
+"Deut.33.1a"
+]
+},
+{
+"ref": "Gen.49.1",
+"type": "repetition",
+"note": "frame opens with Jacob's call",
+"to": [
+"Gen.49.1a"
+]
+}
+],
+"flag": {
+"reason": "The narrator calls the whole a blessing although several sayings (Reuben, Simeon/Levi) are rebukes or curses."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+}
+]
+},
+{
+"id": "Gen.49.29a",
+"ref": "Gen.49.29",
+"end": "Gen.49.32",
+"heb": "קִבְרוּ אֹתִי אֶל־אֲבֹתָי אֶל־הַמְּעָרָה אֲשֶׁר בִּשְׂדֵה עֶפְרוֹן הַחִתִּי … שָׁמָּה קָבְרוּ אֶת־אַבְרָהָם וְאֵת שָׂרָה אִשְׁתּוֹ שָׁמָּה קָבְרוּ אֶת־יִצְחָק וְאֵת רִבְקָה אִשְׁתּוֹ וְשָׁמָּה קָבַרְתִּי אֶת־לֵאָה",
+"gloss": "Bury me with my fathers in the cave in the field of Ephron the Hittite … there they buried Abraham and Sarah his wife, there they buried Isaac and Rebekah his wife, and there I buried Leah",
+"claim": "Jacob commands his sons, as he is gathered to his people, to bury him with his fathers in the cave of Machpelah facing Mamre, bought by Abraham from Ephron the Hittite as a burial holding, where Abraham, Sarah, Isaac, Rebekah and Leah lie.",
+"speaker": {
+"type": "human",
+"name": "Jacob",
+"mediator": null
+},
+"addressee": "his sons",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "testamentary command",
+"criterion": "imperative qivru + relative clauses identifying the site"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.23.17",
+"type": "back_reference",
+"note": "שְׂדֵה עֶפְרוֹן אֲשֶׁר בַּמַּכְפֵּלָה אֲשֶׁר לִפְנֵי מַמְרֵא",
+"to": [
+"Gen.23.17a"
+]
+},
+{
+"ref": "Gen.23.20",
+"type": "repetition",
+"note": "לַאֲחֻזַּת־קָבֶר מֵאֵת בְּנֵי־חֵת",
+"to": [
+"Gen.23.17a"
+]
+},
+{
+"ref": "Gen.25.9",
+"type": "back_reference",
+"note": "Abraham's burial there",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "Gen.35.29",
+"type": "back_reference",
+"note": "Isaac's burial",
+"to": [
+"Gen.35.27a"
+]
+},
+{
+"ref": "Gen.47.30",
+"type": "repetition",
+"note": "burial with the fathers",
+"to": [
+"Gen.47.29a"
+]
+}
+],
+"metaCandidate": "Hittites (בְּנֵי־חֵת) in Hebron and the Machpelah site; Middle Bronze cave tombs",
+"flag": {
+"reason": "Rebekah's and Leah's burials are not narrated elsewhere; this is their only report."
+},
+"meta": [
+{
+"key": "machpelah_haram",
+"relation": "silent",
+"note": "The Herodian enclosure attests a late tradition of the patriarchs' tomb in Hebron, but provides no evidence of the burials listed.",
+"basis": "direct",
+"uncertain": false,
+"name": "Cave of the Patriarchs / Haram el-Khalil (Hebron)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "מְעָרָה",
+"gloss": "cave"
+},
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "purchase"
+}
+]
+},
+{
+"id": "Gen.49.33a",
+"ref": "Gen.49.33",
+"end": "Gen.49.33",
+"heb": "וַיֶּאֱסֹף רַגְלָיו אֶל־הַמִּטָּה וַיִּגְוַע וַיֵּאָסֶף אֶל־עַמָּיו",
+"gloss": "and he gathered his feet into the bed and breathed his last and was gathered to his peoples",
+"claim": "The narrator states that Jacob finished commanding his sons, drew his feet into the bed, expired and was gathered to his people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Jacob's deathbed, Egypt",
+"links": [
+{
+"ref": "Gen.25.8",
+"type": "formula",
+"note": "וַיִּגְוַע ... וַיֵּאָסֶף אֶל־עַמָּיו",
+"to": [
+"Gen.25.7a"
+]
+},
+{
+"ref": "Gen.35.29",
+"type": "formula",
+"note": "same death formula for Isaac",
+"to": [
+"Gen.35.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּוַע",
+"gloss": "expire"
+},
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "מִטָּה",
+"gloss": "bed"
+}
+]
+},
+{
+"id": "Gen.50.1a",
+"ref": "Gen.50.1",
+"end": "Gen.50.3",
+"heb": "וַיְצַו יוֹסֵף אֶת־עֲבָדָיו אֶת־הָרֹפְאִים לַחֲנֹט אֶת־אָבִיו … כִּי כֵּן יִמְלְאוּ יְמֵי הַחֲנֻטִים וַיִּבְכּוּ אֹתוֹ מִצְרַיִם שִׁבְעִים יוֹם",
+"gloss": "and Joseph commanded his servants the physicians to embalm his father … for thus are fulfilled the days of embalming; and Egypt wept for him seventy days",
+"claim": "The narrator states that Joseph wept over his father and kissed him, ordered the physicians to embalm him, that embalming took forty days as is customary, and that Egypt mourned him seventy days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian mummification and seventy-day embalming/mourning period (Herodotus 2.86; Egyptian funerary texts)",
+"flag": {
+"reason": "The relation between the forty days of embalming and the seventy days of weeping is not specified."
+},
+"meta": [
+{
+"key": "greek_historians_egypt",
+"relation": "corroborates",
+"note": "Herodotus 2.86 describes embalming with natron for seventy days, and Diodorus 1.72, 1.91 report seventy-two days of mourning for a king and embalming of over thirty days, corroborating Egyptian embalming and a seventy-day ritual period. The distribution of forty and seventy days in Genesis differs in detail.",
+"basis": "direct",
+"uncertain": false,
+"name": "Greek historians on Egypt (Herodotus Book 2; Diodorus Siculus Book 1)",
+"tier": 3
+}
+],
+"keyTerms": [
+{
+"lemma": "חָנַט",
+"gloss": "embalm"
+},
+{
+"lemma": "רֹפֵא",
+"gloss": "physician"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+}
+]
+},
+{
+"id": "Gen.50.4a",
+"ref": "Gen.50.4",
+"end": "Gen.50.6",
+"heb": "אָבִי הִשְׁבִּיעַנִי לֵאמֹר הִנֵּה אָנֹכִי מֵת בְּקִבְרִי אֲשֶׁר כָּרִיתִי לִי בְּאֶרֶץ כְּנַעַן שָׁמָּה תִּקְבְּרֵנִי … עֲלֵה וּקְבֹר אֶת־אָבִיךָ כַּאֲשֶׁר הִשְׁבִּיעֶךָ",
+"gloss": "My father made me swear, saying, Behold I am dying; in my grave which I dug for myself in the land of Canaan, there you shall bury me … Go up and bury your father as he made you swear",
+"claim": "Joseph asks Pharaoh's household to tell Pharaoh that his father made him swear to bury him in the grave he prepared in Canaan and asks leave to go and return; Pharaoh permits him to bury his father as sworn.",
+"speaker": {
+"type": "human",
+"name": "Joseph; Pharaoh",
+"mediator": null
+},
+"addressee": "Pharaoh's house; Joseph",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Pharaoh's court",
+"links": [
+{
+"ref": "Gen.47.29",
+"type": "back_reference",
+"note": "the oath at Jacob's deathbed",
+"to": [
+"Gen.47.29a"
+]
+},
+{
+"ref": "Gen.47.31",
+"type": "back_reference",
+"note": "הִשָּׁבְעָה לִי",
+"to": [
+"Gen.47.29a"
+]
+}
+],
+"flag": {
+"reason": "'כָּרִיתִי' may mean 'I dug' or 'I bought' (cf. כרה 'buy', Deut 2.6); the phrase is not in the narrated oath of 47.29-31."
+},
+"keyTerms": [
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "קֶבֶר",
+"gloss": "grave"
+},
+{
+"lemma": "כָּרָה",
+"gloss": "dig"
+}
+]
+},
+{
+"id": "Gen.50.7a",
+"ref": "Gen.50.7",
+"end": "Gen.50.9",
+"heb": "וַיַּעֲלוּ אִתּוֹ כָּל־עַבְדֵי פַרְעֹה זִקְנֵי בֵיתוֹ וְכֹל זִקְנֵי אֶרֶץ־מִצְרָיִם … וַיְהִי הַמַּחֲנֶה כָּבֵד מְאֹד",
+"gloss": "and there went up with him all Pharaoh's servants, the elders of his house and all the elders of the land of Egypt … and the camp was very heavy",
+"claim": "The narrator states that Joseph went up to bury his father with Pharaoh's officials, the elders of Egypt, Joseph's and his father's households, with chariots and horsemen, leaving only children and flocks in Goshen; the company was very great.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Egypt to Canaan",
+"metaCandidate": "Egyptian state funerary processions with officials and chariotry",
+"keyTerms": [
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+},
+{
+"lemma": "פָּרָשׁ",
+"gloss": "horseman"
+}
+]
+},
+{
+"id": "Gen.50.10a",
+"ref": "Gen.50.10",
+"end": "Gen.50.11",
+"heb": "וַיָּבֹאוּ עַד־גֹּרֶן הָאָטָד אֲשֶׁר בְּעֵבֶר הַיַּרְדֵּן … אֵבֶל־כָּבֵד זֶה לְמִצְרָיִם עַל־כֵּן קָרָא שְׁמָהּ אָבֵל מִצְרַיִם",
+"gloss": "and they came to the threshing floor of Atad which is beyond the Jordan … This is a heavy mourning for Egypt; therefore its name was called Abel-mizraim",
+"claim": "The narrator states that at Goren ha-Atad beyond the Jordan they held a great and very heavy lament, seven days of mourning; the Canaanites, seeing it, called it a grievous mourning for Egypt, and therefore the place was named Abel-mizraim.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "place-name etiology",
+"criterion": "'al-ken qara' shemah formula following narrative"
+},
+"setting": "Goren ha-Atad, beyond the Jordan",
+"links": [
+{
+"ref": "Gen.11.9",
+"type": "formula",
+"note": "עַל־כֵּן קָרָא שְׁמָהּ etiological formula",
+"to": [
+"Gen.11.8a"
+]
+}
+],
+"metaCandidate": "Location of Goren ha-Atad/Abel-mizraim; seven-day mourning customs",
+"flag": {
+"reason": "'בְּעֵבֶר הַיַּרְדֵּן' ('beyond the Jordan') presupposes a vantage point not stated; the route via Transjordan is not explained. The etiology rests on wordplay אֵבֶל/אָבֵל."
+},
+"keyTerms": [
+{
+"lemma": "גֹּרֶן",
+"gloss": "threshing floor"
+},
+{
+"lemma": "מִסְפֵּד",
+"gloss": "lament"
+},
+{
+"lemma": "אֵבֶל",
+"gloss": "mourning"
+}
+]
+},
+{
+"id": "Gen.50.12a",
+"ref": "Gen.50.12",
+"end": "Gen.50.14",
+"heb": "וַיַּעֲשׂוּ בָנָיו לוֹ כֵּן כַּאֲשֶׁר צִוָּם … וַיִּקְבְּרוּ אֹתוֹ בִּמְעָרַת שְׂדֵה הַמַּכְפֵּלָה",
+"gloss": "and his sons did for him so, as he had commanded them … and they buried him in the cave of the field of Machpelah",
+"claim": "The narrator states that Jacob's sons did as he commanded, carried him to Canaan and buried him in the cave of the field of Machpelah facing Mamre, which Abraham had bought from Ephron the Hittite, then Joseph and all returned to Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Machpelah, Hebron/Mamre",
+"links": [
+{
+"ref": "Gen.49.29",
+"type": "fulfillment",
+"note": "named fulfillment: כַּאֲשֶׁר צִוָּם",
+"to": [
+"Gen.49.29a"
+]
+},
+{
+"ref": "Gen.23.19",
+"type": "repetition",
+"note": "מְעָרַת שְׂדֵה הַמַּכְפֵּלָה עַל־פְּנֵי מַמְרֵא",
+"to": [
+"Gen.23.17a"
+]
+}
+],
+"metaCandidate": "Machpelah tradition at Hebron (Haram el-Khalil)",
+"meta": [
+{
+"key": "machpelah_haram",
+"relation": "silent",
+"note": "The Herodian enclosure attests a late tradition locating the cave in Hebron, but not Jacob's burial there.",
+"basis": "direct",
+"uncertain": false,
+"name": "Cave of the Patriarchs / Haram el-Khalil (Hebron)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+},
+{
+"lemma": "מְעָרָה",
+"gloss": "cave"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.50.12a -> Gen.49.29: כַּאֲשֶׁר צִוָּם"
+]
+},
+{
+"id": "Gen.50.15a",
+"ref": "Gen.50.15",
+"end": "Gen.50.18",
+"heb": "לוּ יִשְׂטְמֵנוּ יוֹסֵף … אָבִיךָ צִוָּה לִפְנֵי מוֹתוֹ לֵאמֹר … שָׂא נָא לְפֶשַׁע עַבְדֵי אֱלֹהֵי אָבִיךָ … הִנֶּנּוּ לְךָ לַעֲבָדִים",
+"gloss": "What if Joseph bears a grudge against us … Your father commanded before his death, saying … forgive, please, the transgression of the servants of the God of your father … Behold, we are your slaves",
+"claim": "The brothers, fearing Joseph's revenge after their father's death, send word that their father commanded before dying that Joseph forgive their transgression; they ask forgiveness as servants of his father's God, Joseph weeps, and they fall before him offering themselves as slaves.",
+"speaker": {
+"type": "human",
+"name": "Joseph's brothers",
+"mediator": null
+},
+"addressee": "Joseph",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing speech introduced by wayyomer"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.37.7",
+"type": "fulfillment",
+"note": "brothers fall before Joseph (cf. bowing dreams)",
+"to": [
+"Gen.37.5a"
+]
+},
+{
+"ref": "Gen.44.16",
+"type": "repetition",
+"note": "הִנֶּנּוּ עֲבָדִים לַאדֹנִי",
+"to": [
+"Gen.44.14a"
+]
+},
+{
+"ref": "Gen.27.41",
+"type": "callback",
+"note": "rare verb שׂטם after a father's death: וַיִּשְׂטֹם עֵשָׂו",
+"to": [
+"Gen.27.41a"
+]
+}
+],
+"flag": {
+"reason": "The command attributed to Jacob is not narrated elsewhere in the text, and the text neither confirms nor denies it."
+},
+"keyTerms": [
+{
+"lemma": "שָׂטַם",
+"gloss": "hold a grudge"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "forgive"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Gen.50.19a",
+"ref": "Gen.50.19",
+"end": "Gen.50.21",
+"heb": "אַל־תִּירָאוּ כִּי הֲתַחַת אֱלֹהִים אָנִי וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה לְמַעַן עֲשֹׂה כַּיּוֹם הַזֶּה לְהַחֲיֹת עַם־רָב",
+"gloss": "Do not fear, for am I in the place of God? And you planned evil against me; God planned it for good, in order to do as this day, to keep alive a great people",
+"claim": "Joseph tells his brothers not to fear, asking whether he is in God's place; they intended evil against him but God intended it for good, in order to bring about what is happening this day, the preserving alive of many people; he promises to sustain them and their children.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers",
+"subject": [
+"god_purposes",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer/le'mor"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן עֲשֹׂה כַּיּוֹם הַזֶּה לְהַחֲיֹת עַם־רָב",
+"gloss": "in order to do as at this day, to keep alive a great people",
+"class": "purpose",
+"who": "God (as stated by Joseph)"
+}
+],
+"priority": {
+"heb": "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה",
+"note": "Joseph sets God's intention (for good) over the brothers' intention (for evil) as determining the outcome",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Gen.30.2",
+"type": "repetition",
+"note": "הֲתַחַת אֱלֹהִים אָנֹכִי (Jacob to Rachel)",
+"to": [
+"Gen.30.1a"
+]
+},
+{
+"ref": "Gen.45.5",
+"type": "repetition",
+"note": "לְמִחְיָה שְׁלָחַנִי אֱלֹהִים",
+"to": [
+"Gen.45.4a"
+]
+},
+{
+"ref": "Gen.45.11",
+"type": "repetition",
+"note": "וְכִלְכַּלְתִּי / אֲכַלְכֵּל",
+"to": [
+"Gen.45.9a"
+]
+},
+{
+"ref": "Gen.44.4",
+"type": "callback",
+"note": "רָעָה תַּחַת טוֹבָה",
+"to": [
+"Gen.44.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָשַׁב",
+"gloss": "intend"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "טוֹבָה",
+"gloss": "good"
+},
+{
+"lemma": "נָחַם",
+"gloss": "comfort"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Gen.50.19a -> Gen.45.11: אֲכַלְכֵּל"
+]
+},
+{
+"id": "Gen.50.22a",
+"ref": "Gen.50.22",
+"end": "Gen.50.23",
+"heb": "וַיְחִי יוֹסֵף מֵאָה וָעֶשֶׂר שָׁנִים וַיַּרְא יוֹסֵף לְאֶפְרַיִם בְּנֵי שִׁלֵּשִׁים גַּם בְּנֵי מָכִיר בֶּן־מְנַשֶּׁה יֻלְּדוּ עַל־בִּרְכֵּי יוֹסֵף",
+"gloss": "and Joseph lived a hundred and ten years; and Joseph saw of Ephraim sons of the third generation; also the sons of Machir son of Manasseh were born upon Joseph's knees",
+"claim": "The narrator states that Joseph and his father's house stayed in Egypt, Joseph lived 110 years, saw Ephraim's great-grandchildren, and the children of Machir son of Manasseh were born on his knees.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.30.3",
+"type": "callback",
+"note": "birth עַל־בִּרְכַּי as acknowledgment/adoption",
+"to": [
+"Gen.30.3a"
+]
+},
+{
+"ref": "Num.26.29",
+"type": "repetition",
+"note": "Machir son of Manasseh",
+"to": [
+"Num.26.28a"
+]
+}
+],
+"metaCandidate": "110 years as the ideal Egyptian lifespan (Instruction of Ptahhotep; Amenhotep son of Hapu)",
+"meta": [
+{
+"key": "egyptian_instructions",
+"relation": "corroborates",
+"note": "The epilogue of the Instruction of Ptahhotep claims a life of 110 years, and other Egyptian texts treat 110 years as the ideal span, corroborating the conventional figure; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian wisdom instructions (Amenemope, Merikare, Ptahhotep, Eloquent Peasant)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "בֶּרֶךְ",
+"gloss": "knee"
+},
+{
+"lemma": "שִׁלֵּשִׁים",
+"gloss": "third generation"
+}
+]
+},
+{
+"id": "Gen.50.24a",
+"ref": "Gen.50.24",
+"end": "Gen.50.25",
+"heb": "אָנֹכִי מֵת וֵאלֹהִים פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן־הָאָרֶץ הַזֹּאת אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּע לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב … וְהַעֲלִתֶם אֶת־עַצְמֹתַי מִזֶּה",
+"gloss": "I am dying, and God will surely visit you and bring you up from this land to the land which He swore to Abraham, to Isaac and to Jacob … and you shall bring up my bones from here",
+"claim": "Joseph tells his brothers that he is dying and that God will surely attend to them and bring them up to the land He swore to Abraham, Isaac and Jacob; he makes the sons of Israel swear to carry his bones up from Egypt.",
+"speaker": {
+"type": "human",
+"name": "Joseph",
+"mediator": null
+},
+"addressee": "his brothers / the sons of Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "testamentary prediction and oath",
+"criterion": "anokhi met + infinitive absolute paqod yifqod; hishbia' oath formula"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.13.19",
+"type": "quotation",
+"note": "פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם וְהַעֲלִיתֶם אֶת־עַצְמֹתַי מִזֶּה אִתְּכֶם",
+"to": [
+"Exod.13.19a"
+]
+},
+{
+"ref": "Josh.24.32",
+"type": "fulfillment",
+"note": "וְאֶת־עַצְמוֹת יוֹסֵף ... קָבְרוּ בִשְׁכֶם",
+"to": [
+"Josh.24.32a"
+]
+},
+{
+"ref": "Exod.3.16",
+"type": "repetition",
+"note": "פָּקֹד פָּקַדְתִּי אֶתְכֶם",
+"to": [
+"Exod.3.16a"
+]
+},
+{
+"ref": "Gen.46.4",
+"type": "repetition",
+"note": "promise of bringing up (עלה)",
+"to": [
+"Gen.46.2a"
+]
+},
+{
+"ref": "Deut.34.4",
+"type": "formula",
+"note": "הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב",
+"to": [
+"Deut.34.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּקַד",
+"gloss": "attend to"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "עֶצֶם",
+"gloss": "bone"
+},
+{
+"lemma": "עָלָה",
+"gloss": "bring up"
+}
+]
+},
+{
+"id": "Gen.50.26a",
+"ref": "Gen.50.26",
+"end": "Gen.50.26",
+"heb": "וַיָּמָת יוֹסֵף בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים וַיַּחַנְטוּ אֹתוֹ וַיִּישֶׂם בָּאָרוֹן בְּמִצְרָיִם",
+"gloss": "And Joseph died, a son of a hundred and ten years, and they embalmed him and he was put in a coffin in Egypt",
+"claim": "The narrator states that Joseph died aged 110, was embalmed, and placed in a coffin in Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of third-person narration"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.50.2",
+"type": "repetition",
+"note": "חנט: embalming as with Jacob",
+"to": [
+"Gen.50.1a"
+]
+},
+{
+"ref": "Josh.24.29",
+"type": "repetition",
+"note": "death at בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים (Joshua)",
+"to": [
+"Josh.24.29a"
+]
+}
+],
+"metaCandidate": "Egyptian coffin burial and embalming of officials",
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "חָנַט",
+"gloss": "embalm"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "coffin"
+}
+]
+}
+]

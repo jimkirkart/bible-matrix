@@ -1,0 +1,140 @@
+{
+ "unit": "1Macc-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Macc.1.10a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR fault ἐθασίλευσεν (ἐβασίλευσεν) in 1.10."
+   },
+   "reason": "'ὅμηρα' is not an OCR fault: Brenton's Septuagint prints the same 'ὃς ἦν ὅμηρα ἐν τῇ Ῥώμῃ'; the false textual-error statement is removed and the genuine OCR note kept."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.1.14a",
+   "ref": "1Kgs.21.20",
+   "note": "'ἐπράθησαν ποιῆσαι πονῃρόν' (1.15) ~ 'הִתְמַכֶּרְךָ לַעֲשׂוֹת הָרַע' (LXX 3 Kgdms 20:20 'πέπρασαι ποιῆσαι τὸ πονηρὸν', Brenton's Septuagint), shared root: sold to do evil.",
+   "reason": "The note gave the LXX as 'ἐπράθης ποιῆσαι τὸ πονηρόν'; Brenton's printed LXX reads 'πέπρασαι'. The note now quotes 1 Macc 1:15, the MT and the LXX as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.1.20a",
+   "ref": "Exod.25.30",
+   "note": "'τὴν τράπεζαν τῆς προθέσεως' (1.22) ~ 'עַל־הַשֻּׁלְחָן לֶחֶם פָּנִים' (LXX 'ἐπὶ τὴν τράπεζαν ἄρτους ἐνωπίους', Brenton's Septuagint): the table of the bread of the presence; shared word τράπεζα with the LXX.",
+   "reason": "The note gave 'τράπεζα … προθέσεως' as if it stood in Exod 25:30; the LXX there reads 'ἄρτους ἐνωπίους', and 'προθέσεως' is 1 Maccabees' own word. The note now quotes each text as printed."
+  },
+  {
+   "op": "retarget",
+   "id": "1Macc.1.29a",
+   "ref": "2Macc.5.24",
+   "new": "2Macc.5.25",
+   "note": "'ἐλάλησεν αὐτοῖς λόγους εἰρηνικοὺς ἐν δόλῳ' (1.30) ~ 2 Macc 5:25 'καὶ τὸν εἰρηνικὸν ὑποκριθείς' (feigned peace before the attack on Jerusalem), shared root.",
+   "reason": "The feigned-peace wording stands in 2 Macc 5:25, not 5:24, which speaks only of the sending of the officer; the link moves to the verse with the shared wording."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.1.59a",
+   "field": "claim",
+   "value": "The narrator states that on the twenty-fifth of the month they sacrificed on the altar (βωμός) that stood upon the altar (θυσιαστήριον), and that by the decree they killed women who had circumcised their children, hanging the infants from their necks, along with their households and those who had circumcised them.",
+   "reason": "1.59 reads 'ἐπὶ τὸν βωμὸν ὃς ἦν ἐπὶ τοῦ θυσιαστηρίου'; 'of burnt offering' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.2.6a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'ἵνα τί' is the interrogative 'why', not a purpose clause; the lament asks why Mattathias was born to see this."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.2.10a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'ἵνα τί ἡμῖν ἔτι ζῆν' is the interrogative 'why should we still live', not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.2.23a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR fault ὄιν (for εἶδεν) in 2.24."
+   },
+   "reason": "'Σαλώμ' is not an OCR fault: Brenton's Septuagint prints 'τῷ Ζαμβρὶ υἱῷ Σαλώμ'; the false textual-error statement is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.2.23a",
+   "field": "claim",
+   "value": "The narrator states that when a Jew came forward before all to sacrifice on the altar at Modein by the king's order, Mattathias burned with zeal and righteous anger, killed him on the altar, killed the king's officer compelling sacrifice and pulled down the altar, being zealous for the law as Phinehas was against Zambri son of Salom.",
+   "reason": "2.26 reads 'τῷ Ζαμβρὶ υἱῷ Σαλώμ'; the claim had silently harmonised the names to the Hebrew 'Zimri son of Salu'."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Macc.2.27a",
+   "ref": "Exod.32.26",
+   "reason": "'Πᾶς ὁ ζηλῶν τῷ νόμῳ … ἐξελθέτω ὀπίσω μου' shares no wording with Exod 32:26 ('מִי לַיהוָה אֵלָי'), and the text does not point to that verse; the link was thematic only."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Macc.2.45a",
+   "ref": "1Sam.2.10",
+   "reason": "The link rested only on the common word 'horn' ('οὐκ ἔδωκαν κέρας τῷ ἁμαρτωλῷ' ~ 'וְיָרֵם קֶרֶן מְשִׁיחוֹ'), used in opposite senses; one common noun is not shared wording, and the text draws no connection to 1 Sam 2:10."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Macc.2.49a",
+   "ref": "Gen.49.1",
+   "reason": "The link rested on the theme of a dying father addressing his sons; 1 Macc 2:49-51 shares no wording with Gen 49:1 ('וַיִּקְרָא יַעֲקֹב אֶל־בָּנָיו … הֵאָסְפוּ וְאַגִּידָה לָכֶם')."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.4.9a",
+   "ref": "Exod.14.9",
+   "note": "'ὅτε ἐδίωξεν αὐτοὺς Φαραὼ ἐν δυνάμει' ~ LXX Exod 14:9 'κατεδίωξαν οἱ Αἰγύπτιοι ὀπίσω αὐτῶν … τὰ ἅρματα Φαραὼ' (Brenton's Septuagint), shared root; MT reads 'וַיִּרְדְּפוּ מִצְרַיִם אַחֲרֵיהֶם … פַּרְעֹה'. The sea is named in 1 Macc 4:9 ('ἐν θαλάσσῃ ἐρυθρᾷ'), not in this verse.",
+   "reason": "The note cited 'ἐρυθρὰ θάλασσα', which Exod 14:9 does not contain, and 'κατεδίωξαν', which stands in the Septuagint only; the note now quotes both texts as printed and the MT."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.4.9a",
+   "ref": "Exod.2.24",
+   "note": "'καὶ μνησθήσεται διαθήκης πατέρων' (4.10) ~ LXX Exod 2:24 'καὶ ἐμνήσθη ὁ Θεὸς τῆς διαθήκης αὐτοῦ τῆς πρὸς Ἀβραὰμ' (Brenton's Septuagint), shared root; MT reads 'וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ'.",
+   "reason": "The quoted 'ἐμνήσθη' stands in the Septuagint, not in the Hebrew verse the matrix displays, nor in 1 Maccabees ('μνησθήσεται'); the note now quotes both printed forms and the MT."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.4.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "4.23-25 is narration in which the narrator reports the army's song; the claim correctly says 'The narrator states', so the speaker is typed narrator, as for neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.4.41a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'ἕως καθαρίσῃ τὰ ἅγια' is a temporal clause ('until he had cleansed the sanctuary'), not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.3.27a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR faults: θμμῷ (for θυμῷ, 3.27), ἡνερῶν (for ἡμερῶν, 3.29), δα ιλῃ (probably δαψιλεῖ, 3.30), εὐλαβήθὴ; the infinitive τοῦ ἆραι in 3.29 is detached by a stop in the file, so its construction (epexegetical of πληγῆς) is the analyst's reading. The Greek line of 3.30 ends at 'δα ιλῃ χειρί,' and lacks the clause 'καὶ ἐπερίσσευσεν ὑπὲρ τοὺς βασιλεῖς τοὺς ἔμπροσθεν', which Brenton's Septuagint prints and the English renders."
+   },
+   "reason": "The Greek line of 3.30 has lost its final clause, which the English renders; the loss was not flagged. The flag's first-person wording is also replaced."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.2.57a",
+   "ref": "1Kgs.19.10",
+   "note": "'Ἠλίας ἐν τῷ ζηλῶσαι ζῆλον νόμου' (2.58) ~ LXX 3 Kgdms 19:10 'ζηλῶν ἐζήλωκα τῷ Κυρίῳ παντοκράτορι' (Brenton's Septuagint), shared root; MT reads 'קַנֹּא קִנֵּאתִי לַיהוָה'.",
+   "reason": "The quoted 'ζηλῶν ἐζήλωκα' stands in the Septuagint, not in the Hebrew verse the matrix displays, nor in 1 Maccabees; the note now quotes both printed forms and the MT."
+  }
+ ],
+ "unitemised": []
+}

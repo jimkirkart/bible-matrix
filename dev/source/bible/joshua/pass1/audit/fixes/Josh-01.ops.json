@@ -1,0 +1,212 @@
+{
+ "unit": "Josh-01",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Josh.1.12a",
+   "finding": "EX0: Josh 1:13 ENG stray comma \"commanded, you, saying\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "set",
+   "id": "Josh.1.12a",
+   "field": "gloss",
+   "value": "Remember the word which Moses servant of YHWH commanded you, saying: YHWH your God gives you rest and will give you this land … and you shall cross over armed before your brothers",
+   "reason": "Weqatal וְנָתַן following the participle מֵנִיחַ continues the future sense and is rendered \"will give\"."
+  },
+  {
+   "op": "set",
+   "id": "Josh.1.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Joshua",
+     "of": "Moses",
+     "ref": "Josh.1.13",
+     "note": "'servant of YHWH' (עֶבֶד־יְהוָה)"
+    }
+   ],
+   "reason": "The title עֶבֶד־יְהוָה for Moses in 1:13 stands in Joshua's speech, so the evaluator is Joshua."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.2.1a",
+   "ref": "Num.25.1",
+   "reason": "The link rests on the place name הַשִּׁטִּים alone and carries no shared phrasing or narrative connection marked in the text."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.2.1a",
+   "ref": "Num.13.17",
+   "type": "callback",
+   "reason": "The sending of spies shares the verb וַיִּשְׁלַח and the phrase about seeing the land, which is a callback rather than a fixed formula."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.2.1a",
+   "ref": "Num.13.17",
+   "note": "וַיִּשְׁלַח ... לְכוּ רְאוּ אֶת־הָאָרֶץ (Josh 2:1) / וַיִּשְׁלַח אֹתָם מֹשֶׁה לָתוּר אֶת־אֶרֶץ כְּנָעַן (Num 13:17): shared וַיִּשְׁלַח; וּרְאִיתֶם אֶת־הָאָרֶץ follows in Num 13:18",
+   "reason": "The previous note quoted רְאוּ אֶת־הָאָרֶץ as if in Num 13:17; the note now quotes what each verse contains."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.2.17a",
+   "ref": "Josh.6.22",
+   "type": "fulfillment",
+   "reason": "Josh 6:22 points forward from the oath of 2:17 and marks the rescue as done כַּאֲשֶׁר נִשְׁבַּעְתֶּם לָהּ."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.2.17a",
+   "ref": "Josh.6.22",
+   "note": "מִשְּׁבֻעָתֵךְ הַזֶּה אֲשֶׁר הִשְׁבַּעְתָּנוּ (Josh 2:17) / כַּאֲשֶׁר נִשְׁבַּעְתֶּם לָהּ (Josh 6:22): shared root שׁבע; 6:22 marks the rescue as done according to the oath",
+   "reason": "The note now quotes the shared root in both verses and states the textual marker of fulfilment."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.3.14a",
+   "ref": "Exod.14.22",
+   "type": "callback",
+   "reason": "The crossing on dry ground shares a single noun with the sea crossing, which is a callback rather than a fixed formula."
+  },
+  {
+   "op": "retarget",
+   "id": "Josh.3.14a",
+   "ref": "Exod.14.22",
+   "new": "Exod.14.21",
+   "note": "בֶּחָרָבָה (Josh 3:17) / לֶחָרָבָה (Exod 14:21): shared noun חָרָבָה",
+   "reason": "חָרָבָה stands in Exod 14:21, not 14:22, which has בַיַּבָּשָׁה; the link is moved to the verse that holds the shared word."
+  },
+  {
+   "op": "set",
+   "id": "Josh.6.26a",
+   "field": "claim",
+   "value": "Joshua puts the people under oath (וַיַּשְׁבַּע, Hiphil), pronouncing cursed before YHWH any man who rebuilds Jericho and declaring that he will found it at the cost of his firstborn and set its gates at the cost of his youngest.",
+   "reason": "וַיַּשְׁבַּע is Hiphil, \"made swear, adjured\", so Joshua imposes the oath on the people rather than swearing it himself."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.7.6a",
+   "ref": "Exod.32.12",
+   "reason": "Beyond the common interrogative לָמָה the two prayers share no wording; the link rests on theme only."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.7.6a",
+   "ref": "Num.14.15",
+   "type": "callback",
+   "reason": "The link rests on one shared root rather than a fixed formula."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.7.6a",
+   "ref": "Num.14.15",
+   "note": "וְיִשְׁמְעוּ הַכְּנַעֲנִי (Josh 7:9) / אֲשֶׁר־שָׁמְעוּ אֶת־שִׁמְעֲךָ (Num 14:15): shared root שמע, the inhabitants hearing and YHWH's name at stake",
+   "reason": "The previous note was thematic; it now quotes the shared root in both verses."
+  },
+  {
+   "op": "set",
+   "id": "Josh.7.13a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "the one taken with the devoted thing",
+     "ref": "Josh.7.15",
+     "note": "כִּי עָבַר אֶת־בְּרִית יְהוָה וְכִי־עָשָׂה נְבָלָה בְּיִשְׂרָאֵל"
+    }
+   ],
+   "reason": "YHWH evaluates the offender in 7:15 as having transgressed the covenant and done a disgraceful thing in Israel."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.8.29a",
+   "ref": "Deut.21.22",
+   "note": "תָּלָה עַל־הָעֵץ (Josh 8:29) / וְתָלִיתָ אֹתוֹ עַל־עֵץ (Deut 21:22): shared root תלה with עֵץ; לֹא־תָלִין נִבְלָתוֹ עַל־הָעֵץ follows in Deut 21:23",
+   "reason": "The quoted לֹא־תָלִין נִבְלָתוֹ עַל־הָעֵץ is in Deut 21:23; the note now assigns each phrase to its verse."
+  },
+  {
+   "op": "set",
+   "id": "Josh.8.30a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Moses",
+     "ref": "Josh.8.31",
+     "note": "'servant of YHWH' (עֶבֶד־יְהוָה)"
+    }
+   ],
+   "reason": "The narrator calls Moses עֶבֶד־יְהוָה in 8:31, recorded as an evaluation as elsewhere in the unit."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.8.30a",
+   "ref": "Exod.20.25",
+   "type": "callback",
+   "reason": "The altar law is recalled through shared wording rather than a fixed formula."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.8.30a",
+   "ref": "Exod.20.25",
+   "note": "מִזְבַּח אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל (Josh 8:31) / מִזְבַּח אֲבָנִים ... חַרְבְּךָ הֵנַפְתָּ עָלֶיהָ (Exod 20:25): shared מִזְבַּח אֲבָנִים and root נוף",
+   "reason": "The previous note quoted no wording; it now quotes the shared phrase and root."
+  },
+  {
+   "op": "set",
+   "id": "Josh.8.33a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Joshua",
+     "ref": "Josh.8.35",
+     "note": "omitted no word of what Moses commanded"
+    },
+    {
+     "evaluator": "narrator",
+     "of": "Moses",
+     "ref": "Josh.8.33",
+     "note": "'servant of YHWH' (עֶבֶד־יְהוָה)"
+    }
+   ],
+   "reason": "The narrator calls Moses עֶבֶד־יְהוָה in 8:33, recorded as an evaluation as elsewhere in the unit."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.9.22a",
+   "ref": "Deut.7.1",
+   "reason": "The link shares no wording with Josh 9:24; the verbal tie to the command is carried by the Deut 20:17 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.10.22a",
+   "ref": "Josh.10.23",
+   "reason": "Josh 10:23 lies inside the entry's own range, and the note is thematic."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.10.26a",
+   "ref": "Deut.21.23",
+   "type": "callback",
+   "reason": "The link rests on shared wording of hanging on a tree rather than a fixed formula."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.10.26a",
+   "ref": "Deut.21.23",
+   "note": "וַיִּתְלֵם ... עַל־הָעֵצִים עַד־הָעָרֶב ... וַיֹּרִידוּם מֵעַל הָעֵצִים (Josh 10:26-27) / לֹא־תָלִין נִבְלָתוֹ עַל־הָעֵץ ... תָּלוּי (Deut 21:23): shared root תלה with עֵץ",
+   "reason": "The previous note was thematic; it now quotes the shared wording."
+  },
+  {
+   "op": "retarget",
+   "id": "Josh.10.28a",
+   "ref": "Josh.6.21",
+   "new": "Josh.6.2",
+   "note": "כַּאֲשֶׁר עָשָׂה לְמֶלֶךְ יְרִיחוֹ (Josh 10:28) refers back to Jericho's king; Josh 6:2 names him (אֶת־יְרִיחוֹ וְאֶת־מַלְכָּהּ) as given into Joshua's hand, but ch. 6 does not narrate what was done to him",
+   "reason": "Josh 6:21 does not mention the king; 6:2 is the only verse of the Jericho account that names him."
+  }
+ ],
+ "unitemised": []
+}

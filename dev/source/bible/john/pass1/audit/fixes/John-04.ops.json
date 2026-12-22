@@ -1,0 +1,125 @@
+{
+ "unit": "John-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "John.15.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐμὲ πρῶτον ὑμῶν μεμίσηκεν states that the world hated Jesus before the disciples; the entry's own note calls this temporal precedence, and sequence is not ranking under the project's rule."
+  },
+  {
+   "op": "renote",
+   "id": "John.15.20a",
+   "ref": "John.13.16",
+   "note": "John 15:20 Οὐκ ἔστιν δοῦλος μείζων τοῦ κυρίου αὐτοῦ repeats John 13:16 verbatim; the recall formula μνημονεύετε τοῦ λόγου οὗ ἐγὼ εἶπον ὑμῖν belongs to 15:20 only",
+   "reason": "The note presented the recall formula μνημονεύετε τοῦ λόγου οὗ ἐγὼ εἶπον ὑμῖν as verbatim with 13:16, but only the saying itself stands in 13:16; the note now distinguishes the two."
+  },
+  {
+   "op": "retarget",
+   "id": "John.15.26a",
+   "ref": "John.14.16",
+   "new": "John.14.17",
+   "note": "John 15:26 ὁ παράκλητος … τὸ πνεῦμα τῆς ἀληθείας; John 14:17 τὸ πνεῦμα τῆς ἀληθείας, verbatim, in apposition to the παράκλητος of 14:16",
+   "reason": "The phrase τὸ πνεῦμα τῆς ἀληθείας stands in 14:17, not 14:16; the link is moved to 14:17, which belongs to the same target entry (John.14.15a)."
+  },
+  {
+   "op": "rmlink",
+   "id": "John.17.4a",
+   "ref": "John.1.1",
+   "reason": "John 17:5 (παρὰ σεαυτῷ … παρὰ σοί) and John 1:1 (πρὸς τὸν θεόν) share no wording; the note itself contrasts the two prepositions, so the link rested on theme alone."
+  },
+  {
+   "op": "set",
+   "id": "John.17.11a",
+   "field": "divergence",
+   "value": "17.11 καθώς / καθὼς καί; 17.12 ᾧ / οὕς; at 17.12 SBLGNT reads καὶ ἐφύλαξα with a variant marker before καί, the variant reportedly lacking καί; unverified.",
+   "reason": "The previous wording ('καί added') reversed the direction of the variant: SBLGNT itself prints καὶ ἐφύλαξα, and the reported variant omits καί."
+  },
+  {
+   "op": "set",
+   "id": "John.18.15a",
+   "field": "gloss",
+   "value": "And that disciple was known to the high priest … You are not also one of this man's disciples, are you? He says, I am not",
+   "reason": "The question is introduced by Μή, which expects a negative answer; the gloss now renders it so, in agreement with the claim."
+  },
+  {
+   "op": "set",
+   "id": "John.18.25a",
+   "field": "gloss",
+   "value": "You are not also one of his disciples, are you? He denied and said, I am not … So Peter again denied; and immediately a rooster crowed",
+   "reason": "The question is introduced by Μή, which expects a negative answer; the gloss now renders it so, in agreement with the claim."
+  },
+  {
+   "op": "rmlink",
+   "id": "John.18.31a",
+   "ref": "John.3.14",
+   "reason": "John 18:31-32 shares no wording with John 3:14 (ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου); the text of 18:32 points to Jesus' word σημαίνων ποίῳ θανάτῳ, which is recorded by the link to 12:33."
+  },
+  {
+   "op": "set",
+   "id": "John.19.8a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "μείζονα ἁμαρτίαν ἔχει",
+    "note": "comparative μείζονα: the one who handed Jesus over has the greater sin; the text does not state what the sin is greater than"
+   },
+   "reason": "The text gives the comparative μείζονα ἁμαρτίαν without naming the object of comparison; the previous note supplied '(than Pilate's)' as if stated, and now records only what the text says."
+  },
+  {
+   "op": "rmlink",
+   "id": "John.20.14a",
+   "ref": "John.10.3",
+   "reason": "John 20:14-16 shares no wording with John 10:3 (τὰ ἴδια πρόβατα φωνεῖ κατ’ ὄνομα); the link rested on the theme of calling by name, which the text does not draw."
+  },
+  {
+   "op": "set",
+   "id": "John.20.21a",
+   "field": "gloss",
+   "value": "As the Father has sent me, I also send you … he breathed on [them] and says to them, Receive Holy Spirit; whosever sins you forgive, they have been forgiven them; whosever you retain, they have been retained",
+   "reason": "ἐνεφύσησεν is the act of breathing on or into; 'breathed in' reads as inhaling. The gloss is aligned with the claim ('breathes on them')."
+  },
+  {
+   "op": "rmlink",
+   "id": "John.20.26a",
+   "ref": "John.1.1",
+   "reason": "The link rested only on the common noun θεός (Ὁ κύριός μου καὶ ὁ θεός μου / καὶ θεὸς ἦν ὁ λόγος); the text draws no connection between the passages."
+  },
+  {
+   "op": "rmlink",
+   "id": "John.21.15a",
+   "ref": "John.13.38",
+   "reason": "John 21:15-17 and John 13:38 share no wording (τὸ τρίτον / τρίς); the link rested on a threefold pattern that the text does not itself connect to the denial."
+  },
+  {
+   "op": "set",
+   "id": "John.21.18a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate cites 1 Clement 5 for Peter's death 'in Rome'; the audit reports that 1 Clement 5 speaks of Peter's martyrdom without naming Rome. The reference is unverified and should not be relied on for the place."
+   },
+   "reason": "The metaCandidate field cannot be corrected by these operations, and the 1 Clement reference cannot be checked here; the entry is flagged so that the place attributed to it is not relied on."
+  },
+  {
+   "op": "nochange",
+   "id": "John.19.13a",
+   "finding": "John.19.16-17 and John.19.24-25 (verse lines): ENG follows ASV verse division, so 'They took Jesus therefore' appears under 19.17 although ORIG 19.16 holds Παρέλαβον οὖν τὸν Ἰησοῦν.",
+   "reason": "The English column follows the ASV's verse division, which places the clause at 19:17; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "John.19.23a",
+   "finding": "John.19.24-25 (verse lines): 'These things therefore the soldiers did' appears under 19.25 although ORIG 19.24 ends Οἱ μὲν οὖν στρατιῶται ταῦτα ἐποίησαν.",
+   "reason": "The English column follows the ASV's verse division, which places the sentence at 19:25; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "renote",
+   "id": "John.19.36a",
+   "ref": "Zech.12.10",
+   "note": "John 19:37 Ὄψονται εἰς ὃν ἐξεκέντησαν; Zech 12:10 וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ. ἐξεκέντησαν corresponds to דָּקָרוּ; John has εἰς ὃν where the Hebrew has אֵלַי אֵת אֲשֶׁר. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form κατωρχήσαντο, which stands in neither passage as held and was not verified; the note now compares John 19:37 with the Hebrew of Zech 12:10 only, and John marks the citation (ἑτέρα γραφὴ λέγει)."
+  }
+ ],
+ "unitemised": []
+}

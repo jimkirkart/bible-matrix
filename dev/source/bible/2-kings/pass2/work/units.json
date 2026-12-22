@@ -1,0 +1,2608 @@
+{
+ "book": "2Kgs",
+ "date": "2026-12-15",
+ "note": "Passage boundaries decided at the end of step 1. New ids for split/joined passages are assigned in entries.jsonl: 1:1 -> 2Kgs.1.1b; 1:2-4 -> 2Kgs.1.2b; 8:1-6 -> 2Kgs.8.1b; 9:4-10 -> 2Kgs.9.4b; 9:11-13 -> 2Kgs.9.11b; 9:30-37 -> 2Kgs.9.30b; 13:14-19 -> 2Kgs.13.14b.",
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "Moab broke away from Israel after Ahab died.",
+   "boundaryWording": "1.2: וַיִּפֹּל אֲחַזְיָה בְּעַד הַשְּׂבָכָה בַּעֲלִיָּתוֹ",
+   "pass1": [
+    "2Kgs.1.1a"
+   ],
+   "change": "split",
+   "reason": "Pass 1 joined the Moab notice to Ahaziah's inquiry; 1:1 is a self-contained notice resumed verbatim at 3:5 and makes its own point."
+  },
+  {
+   "range": "1.2-1.4",
+   "point": "Ahaziah's sending to inquire of Baal-zebub of Ekron, as though there were no God in Israel, brings YHWH's word through Elijah that he will not rise from his bed but die.",
+   "boundaryWording": "1.5: וַיָּשׁוּבוּ הַמַּלְאָכִים אֵלָיו וַיֹּאמֶר אֲלֵיהֶם",
+   "pass1": [
+    "2Kgs.1.1a",
+    "2Kgs.1.3a"
+   ],
+   "change": "split+join",
+   "reason": "1:2 (the inquiry) and 1:3-4 (YHWH's answer to it) make one point: the inquiry of Baal-zebub draws the sentence of death."
+  },
+  {
+   "range": "1.5-1.8",
+   "point": "The messengers return with the man's word, and the king identifies the speaker by his dress as Elijah the Tishbite.",
+   "boundaryWording": "1.9: וַיִּשְׁלַח אֵלָיו שַׂר־חֲמִשִּׁים וַחֲמִשָּׁיו וַיַּעַל",
+   "pass1": [
+    "2Kgs.1.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.9-1.12",
+   "point": "Two captains who command the man of God to come down in the king's name are consumed by fire from heaven at Elijah's word.",
+   "boundaryWording": "1.13: וַיָּשָׁב וַיִּשְׁלַח שַׂר־חֲמִשִּׁים שְׁלִשִׁים וַחֲמִשָּׁיו",
+   "pass1": [
+    "2Kgs.1.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.13-1.16",
+   "point": "The third captain pleads for his life; at the angel of YHWH's word Elijah goes down and repeats the sentence to the king face to face.",
+   "boundaryWording": "1.17: וַיָּמָת כִּדְבַר יְהוָה אֲשֶׁר־דִּבֶּר אֵלִיָּהוּ",
+   "pass1": [
+    "2Kgs.1.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.17-1.18",
+   "point": "Ahaziah died according to the word of YHWH spoken by Elijah, and Jehoram succeeded him; his acts are written in the chronicles.",
+   "boundaryWording": "2.1: וַיְהִי בְּהַעֲלוֹת יְהוָה אֶת־אֵלִיָּהוּ בַּסְעָרָה",
+   "pass1": [
+    "2Kgs.1.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.1-2.6",
+   "point": "On the day YHWH was taking Elijah up, Elisha refused three times to leave him, though the sons of the prophets knew what was coming.",
+   "boundaryWording": "2.7: וַחֲמִשִּׁים אִישׁ מִבְּנֵי הַנְּבִיאִים הָלְכוּ",
+   "pass1": [
+    "2Kgs.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.7-2.10",
+   "point": "Elijah parted the Jordan with his mantle, and Elisha asked a double portion of his spirit, granted if he sees him taken.",
+   "boundaryWording": "2.11: וַיְהִי הֵמָּה הֹלְכִים הָלוֹךְ וְדַבֵּר",
+   "pass1": [
+    "2Kgs.2.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.11-2.14",
+   "point": "Elisha saw Elijah taken up in the whirlwind, took up his mantle and parted the Jordan calling on YHWH the God of Elijah.",
+   "boundaryWording": "2.15: וַיִּרְאֻהוּ בְנֵי־הַנְּבִיאִים אֲשֶׁר־בִּירִיחוֹ מִנֶּגֶד וַיֹּאמְרוּ",
+   "pass1": [
+    "2Kgs.2.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.15-2.18",
+   "point": "The sons of the prophets acknowledge that Elijah's spirit rests on Elisha, and their fruitless three-day search confirms that Elijah has been taken.",
+   "boundaryWording": "2.19: וַיֹּאמְרוּ אַנְשֵׁי הָעִיר אֶל־אֱלִישָׁע הִנֵּה־נָא",
+   "pass1": [
+    "2Kgs.2.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.19-2.22",
+   "point": "Elisha heals Jericho's water with salt by a word of YHWH, and it stays healed according to Elisha's word.",
+   "boundaryWording": "2.23: וַיַּעַל מִשָּׁם בֵּית־אֵל וְהוּא עֹלֶה",
+   "pass1": [
+    "2Kgs.2.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.23-2.25",
+   "point": "Boys who mock Elisha on the road to Bethel are cursed in the name of YHWH and mauled by two bears.",
+   "boundaryWording": "3.1: וִיהוֹרָם בֶּן־אַחְאָב מָלַךְ עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן",
+   "pass1": [
+    "2Kgs.2.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.1-3.3",
+   "point": "Jehoram son of Ahab did evil, less than his parents, removing Baal's pillar, yet clung to Jeroboam's sins.",
+   "boundaryWording": "3.4: וּמֵישַׁע מֶלֶךְ־מוֹאָב הָיָה נֹקֵד וְהֵשִׁיב",
+   "pass1": [
+    "2Kgs.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.4-3.8",
+   "point": "When Mesha of Moab rebelled after Ahab's death, Jehoram mustered Israel and Jehoshaphat joined him by way of the wilderness of Edom.",
+   "boundaryWording": "3.9: וַיֵּלֶךְ מֶלֶךְ יִשְׂרָאֵל וּמֶלֶך־יְהוּדָה וּמֶלֶךְ",
+   "pass1": [
+    "2Kgs.3.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.9-3.12",
+   "point": "Without water, Israel's king despairs, but Jehoshaphat asks for a prophet of YHWH and the three kings go down to Elisha.",
+   "boundaryWording": "3.13: וַיֹּאמֶר אֱלִישָׁע אֶל־מֶלֶךְ יִשְׂרָאֵל מַה־לִּי",
+   "pass1": [
+    "2Kgs.3.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.13-3.15",
+   "point": "Elisha rebuffs Israel's king but, out of regard for Jehoshaphat, calls a minstrel and the hand of YHWH comes on him.",
+   "boundaryWording": "3.16: וַיֹּאמֶר כֹּה אָמַר יְהוָה עָשֹׂה",
+   "pass1": [
+    "2Kgs.3.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.16-3.19",
+   "point": "YHWH promises water without wind or rain and, as a light thing, the giving of Moab into their hand, with orders to ruin its land.",
+   "boundaryWording": "3.20: וַיְהִי בַבֹּקֶר כַּעֲלוֹת הַמִּנְחָה וְהִנֵּה־מַיִם",
+   "pass1": [
+    "2Kgs.3.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.20-3.25",
+   "point": "The water comes at the time of the offering, Moab mistakes it for blood, attacks and is routed, and the land is ruined as ordered.",
+   "boundaryWording": "3.26: וַיַּרְא מֶלֶךְ מוֹאָב כִּי־חָזַק מִמֶּנּוּ",
+   "pass1": [
+    "2Kgs.3.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.26-3.27",
+   "point": "Moab's king, failing to break through, offers his firstborn on the wall; great wrath comes upon Israel and they withdraw.",
+   "boundaryWording": "4.1: וְאִשָּׁה אַחַת מִנְּשֵׁי בְנֵי־הַנְּבִיאִים צָעֲקָה",
+   "pass1": [
+    "2Kgs.3.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.1-4.7",
+   "point": "A prophet's widow facing the creditor is given oil that flows until the vessels run out, enough to pay the debt and live.",
+   "boundaryWording": "4.8: וַיְהִי הַיּוֹם וַיַּעֲבֹר אֱלִישָׁע אֶל־שׁוּנֵם",
+   "pass1": [
+    "2Kgs.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.8-4.10",
+   "point": "A great woman of Shunem, recognising Elisha as a holy man of God, provides him a room.",
+   "boundaryWording": "4.11: וַיְהִי הַיּוֹם וַיָּבֹא שָׁמָּה וַיָּסַר",
+   "pass1": [
+    "2Kgs.4.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.11-4.17",
+   "point": "Elisha promises the childless Shunammite a son at the season, and she bears him as Elisha spoke.",
+   "boundaryWording": "4.18: וַיִּגְדַּל הַיָּלֶד וַיְהִי הַיּוֹם וַיֵּצֵא",
+   "pass1": [
+    "2Kgs.4.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.18-4.21",
+   "point": "The promised child dies on his mother's knees and she lays him on the man of God's bed.",
+   "boundaryWording": "4.22: וַתִּקְרָא אֶל־אִישָׁהּ וַתֹּאמֶר שִׁלְחָה נָא",
+   "pass1": [
+    "2Kgs.4.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.22-4.28",
+   "point": "The mother rides to Carmel and confronts Elisha: she had not asked for a son and had said not to deceive her.",
+   "boundaryWording": "4.29: וַיֹּאמֶר לְגֵיחֲזִי חֲגֹר מָתְנֶיךָ וְקַח",
+   "pass1": [
+    "2Kgs.4.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.29-4.31",
+   "point": "Gehazi with Elisha's staff fails to wake the boy, while the mother holds Elisha to come himself.",
+   "boundaryWording": "4.32: וַיָּבֹא אֱלִישָׁע הַבָּיְתָה וְהִנֵּה הַנַּעַר",
+   "pass1": [
+    "2Kgs.4.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.32-4.37",
+   "point": "Elisha prays to YHWH and stretches himself on the child, who revives; the mother receives her son and bows.",
+   "boundaryWording": "4.38: וֶאֱלִישָׁע שָׁב הַגִּלְגָּלָה וְהָרָעָב בָּאָרֶץ",
+   "pass1": [
+    "2Kgs.4.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.38-4.41",
+   "point": "In famine at Gilgal, Elisha makes a poisoned stew harmless with flour.",
+   "boundaryWording": "4.42: וְאִישׁ בָּא מִבַּעַל שָׁלִשָׁה וַיָּבֵא",
+   "pass1": [
+    "2Kgs.4.38a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.42-4.44",
+   "point": "Twenty barley loaves feed a hundred men with some left over, according to the word of YHWH.",
+   "boundaryWording": "5.1: וְנַעֲמָן שַׂר־צְבָא מֶלֶךְ־אֲרָם הָיָה אִישׁ",
+   "pass1": [
+    "2Kgs.4.42a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.1-5.1",
+   "point": "Naaman, Aram's commander, by whom YHWH gave Aram victory, was a mighty man but a leper.",
+   "boundaryWording": "5.2: וַאֲרָם יָצְאוּ גְדוּדִים וַיִּשְׁבּוּ מֵאֶרֶץ",
+   "pass1": [
+    "2Kgs.5.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.2-5.4",
+   "point": "A captive Israelite girl tells her mistress that the prophet in Samaria would cure Naaman.",
+   "boundaryWording": "5.5: וַיֹּאמֶר מֶלֶךְ־אֲרָם לֶךְ־בֹּא וְאֶשְׁלְחָה סֵפֶר",
+   "pass1": [
+    "2Kgs.5.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.5-5.7",
+   "point": "Aram's king sends Naaman with a letter; Israel's king tears his clothes, asking whether he is God to kill and make alive.",
+   "boundaryWording": "5.8: וַיְהִי כִּשְׁמֹעַ אֱלִישָׁע אִישׁ־הָאֱלֹהִים כִּי־קָרַע",
+   "pass1": [
+    "2Kgs.5.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.8-5.10",
+   "point": "Elisha summons Naaman so he will know there is a prophet in Israel, and sends word to wash seven times in the Jordan.",
+   "boundaryWording": "5.11: וַיִּקְצֹף נַעֲמָן וַיֵּלַךְ וַיֹּאמֶר הִנֵּה",
+   "pass1": [
+    "2Kgs.5.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.11-5.13",
+   "point": "Naaman leaves in a rage at the simple command, but his servants persuade him to do it.",
+   "boundaryWording": "5.14: וַיֵּרֶד וַיִּטְבֹּל בַּיַּרְדֵּן שֶׁבַע פְּעָמִים",
+   "pass1": [
+    "2Kgs.5.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.14-5.15",
+   "point": "Naaman dips seven times, is cleansed like a little boy, returns and confesses there is no God in all the earth but in Israel.",
+   "boundaryWording": "5.16: וַיֹּאמֶר חַי־יְהוָה אֲשֶׁר־עָמַדְתִּי לְפָנָיו אִם־אֶקָּח",
+   "pass1": [
+    "2Kgs.5.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.16-5.16",
+   "point": "Elisha swears by YHWH before whom he stands that he will take no gift.",
+   "boundaryWording": "5.17: וַיֹּאמֶר נַעֲמָן וָלֹא יֻתַּן־נָא לְעַבְדְּךָ",
+   "pass1": [
+    "2Kgs.5.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.17-5.19",
+   "point": "Naaman asks for earth to sacrifice only to YHWH and pardon for bowing in Rimmon's house, and is sent in peace.",
+   "boundaryWording": "5.20: וַיֹּאמֶר גֵּיחֲזִי נַעַר אֱלִישָׁע אִישׁ־הָאֱלֹהִים",
+   "pass1": [
+    "2Kgs.5.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.20-5.24",
+   "point": "Gehazi runs after Naaman, obtains silver and garments by a lie, and hides them.",
+   "boundaryWording": "5.25: וְהוּא־בָא וַיַּעֲמֹד אֶל־אֲדֹנָיו וַיֹּאמֶר אֵלָיו",
+   "pass1": [
+    "2Kgs.5.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.25-5.27",
+   "point": "Elisha exposes Gehazi, and Naaman's leprosy clings to him and his seed for ever.",
+   "boundaryWording": "6.1: וַיֹּאמְרוּ בְנֵי־הַנְּבִיאִים אֶל־אֱלִישָׁע הִנֵּה־נָא הַמָּקוֹם",
+   "pass1": [
+    "2Kgs.5.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.1-6.7",
+   "point": "At the Jordan Elisha makes a borrowed axe head float.",
+   "boundaryWording": "6.8: וּמֶלֶךְ אֲרָם הָיָה נִלְחָם בְּיִשְׂרָאֵל",
+   "pass1": [
+    "2Kgs.6.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.8-6.12",
+   "point": "Elisha repeatedly warns Israel's king of Aram's camps, so that Aram's king learns the prophet tells even his bedroom words.",
+   "boundaryWording": "6.13: וַיֹּאמֶר לְכוּ וּרְאוּ אֵיכֹה הוּא",
+   "pass1": [
+    "2Kgs.6.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.13-6.17",
+   "point": "Surrounded at Dothan, Elisha tells his servant more are with them, and YHWH opens his eyes to horses and chariots of fire.",
+   "boundaryWording": "6.18: וַיֵּרְדוּ אֵלָיו וַיִּתְפַּלֵּל אֱלִישָׁע אֶל־יְהוָה",
+   "pass1": [
+    "2Kgs.6.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.18-6.23",
+   "point": "Elisha has the Arameans struck blind, leads them into Samaria, forbids killing them and has them fed and sent home; the raids cease.",
+   "boundaryWording": "6.24: וַיְהִי אַחֲרֵי־כֵן וַיִּקְבֹּץ בֶּן־הֲדַד מֶלֶךְ־אֲרָם",
+   "pass1": [
+    "2Kgs.6.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.24-6.29",
+   "point": "Under Ben-hadad's siege, famine in Samaria drives mothers to eat a son, and the king can give no help.",
+   "boundaryWording": "6.30: וַיְהִי כִשְׁמֹעַ הַמֶּלֶךְ אֶת־דִּבְרֵי הָאִשָּׁה",
+   "pass1": [
+    "2Kgs.6.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.30-6.33",
+   "point": "The king, in sackcloth, swears to behead Elisha and sends to him, despairing of waiting for YHWH.",
+   "boundaryWording": "7.1: וַיֹּאמֶר אֱלִישָׁע שִׁמְעוּ דְּבַר־יְהוָה כֹּה",
+   "pass1": [
+    "2Kgs.6.30a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.1-7.2",
+   "point": "Elisha announces YHWH's word of cheap grain tomorrow at Samaria's gate; the officer who scoffs will see it but not eat.",
+   "boundaryWording": "7.3: וְאַרְבָּעָה אֲנָשִׁים הָיוּ מְצֹרָעִים פֶּתַח",
+   "pass1": [
+    "2Kgs.7.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.3-7.8",
+   "point": "Four lepers find the Aramean camp abandoned, for the Lord had made Aram hear a great army and flee.",
+   "boundaryWording": "7.9: וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ לֹא־כֵן אֲנַחְנוּ",
+   "pass1": [
+    "2Kgs.7.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.9-7.15",
+   "point": "The lepers report the good news; the king suspects a trap until scouts find the road strewn with Aram's goods.",
+   "boundaryWording": "7.16: וַיֵּצֵא הָעָם וַיָּבֹזּוּ אֵת מַחֲנֵה",
+   "pass1": [
+    "2Kgs.7.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.16-7.20",
+   "point": "Grain sells at the price announced and the scoffing officer is trampled in the gate, both according to the word.",
+   "boundaryWording": "8.1: וֶאֱלִישָׁע דִּבֶּר אֶל־הָאִשָּׁה אֲשֶׁר־הֶחֱיָה אֶת־בְּנָהּ",
+   "pass1": [
+    "2Kgs.7.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.1-8.6",
+   "point": "The woman whose son Elisha revived, having fled a seven-year famine at his word, recovers house and field from the king while Gehazi is recounting Elisha's great deeds.",
+   "boundaryWording": "8.7: וַיָּבֹא אֱלִישָׁע דַּמֶּשֶׂק וּבֶן־הֲדַד מֶלֶךְ־אֲרָם",
+   "pass1": [
+    "2Kgs.8.1a",
+    "2Kgs.8.4a"
+   ],
+   "change": "join",
+   "reason": "8:1-3 sets the woman's absence and claim; 8:4-6 resolves it; together one point (the restoration of her land); 8:1-3 alone makes none."
+  },
+  {
+   "range": "8.7-8.10",
+   "point": "Sick Ben-hadad sends Hazael to inquire of YHWH through Elisha; Elisha answers that he will recover yet surely die.",
+   "boundaryWording": "8.11: וַיַּעֲמֵד אֶת־פָּנָיו וַיָּשֶׂם עַד־בֹּשׁ וַיֵּבְךְּ",
+   "pass1": [
+    "2Kgs.8.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.11-8.13",
+   "point": "Elisha weeps, foreseeing Hazael's cruelty to Israel, and tells him YHWH has shown him king over Aram.",
+   "boundaryWording": "8.14: וַיֵּלֶךְ מֵאֵת אֱלִישָׁע וַיָּבֹא אֶל־אֲדֹנָיו",
+   "pass1": [
+    "2Kgs.8.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.14-8.15",
+   "point": "Hazael reports a false answer, smothers Ben-hadad and reigns.",
+   "boundaryWording": "8.16: וּבִשְׁנַת חָמֵשׁ לְיוֹרָם בֶּן־אַחְאָב מֶלֶךְ",
+   "pass1": [
+    "2Kgs.8.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.16-8.19",
+   "point": "Jehoram of Judah walked in the way of Ahab's house, yet YHWH would not destroy Judah for David's sake.",
+   "boundaryWording": "8.20: בְּיָמָיו פָּשַׁע אֱדוֹם מִתַּחַת יַד־יְהוּדָה",
+   "pass1": [
+    "2Kgs.8.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.20-8.22",
+   "point": "In Jehoram's days Edom and Libnah revolted from Judah.",
+   "boundaryWording": "8.23: וְיֶתֶר דִּבְרֵי יוֹרָם וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.8.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.23-8.24",
+   "point": "Closing of Jehoram's reign; Ahaziah succeeds.",
+   "boundaryWording": "8.25: בִּשְׁנַת שְׁתֵּים־עֶשְׂרֵה שָׁנָה לְיוֹרָם בֶּן־אַחְאָב",
+   "pass1": [
+    "2Kgs.8.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.25-8.27",
+   "point": "Ahaziah of Judah, son of Athaliah, walked in the way of Ahab's house, being bound to it by marriage.",
+   "boundaryWording": "8.28: וַיֵּלֶךְ אֶת־יוֹרָם בֶּן־אַחְאָב לַמִּלְחָמָה עִם־חֲזָהאֵל",
+   "pass1": [
+    "2Kgs.8.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.28-8.29",
+   "point": "Ahaziah joins Joram against Hazael at Ramoth-gilead; the wounded Joram lies at Jezreel and Ahaziah visits him.",
+   "boundaryWording": "9.1: וֶאֱלִישָׁע הַנָּבִיא קָרָא לְאַחַד מִבְּנֵי",
+   "pass1": [
+    "2Kgs.8.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.1-9.3",
+   "point": "Elisha sends a son of the prophets to anoint Jehu king over Israel and flee.",
+   "boundaryWording": "9.4: וַיֵּלֶךְ הַנַּעַר הַנַּעַר הַנָּבִיא רָמֹת",
+   "pass1": [
+    "2Kgs.9.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.4-9.10",
+   "point": "The young prophet anoints Jehu and gives YHWH's commission to strike Ahab's house and avenge the blood of the prophets on Jezebel, then flees.",
+   "boundaryWording": "9.11: וְיֵהוּא יָצָא אֶל־עַבְדֵי אֲדֹנָיו וַיֹּאמֶר",
+   "pass1": [
+    "2Kgs.9.4a",
+    "2Kgs.9.7a"
+   ],
+   "change": "join",
+   "reason": "9:6-10 is one oracle spoken at one anointing; Pass 1 cut it after 9:6 and gave 9:10 to two passages (9.7a and 9.10a overlap at 9:10)."
+  },
+  {
+   "range": "9.11-9.13",
+   "point": "Jehu's fellow officers, told of the anointing, proclaim him king.",
+   "boundaryWording": "9.14: וַיִּתְקַשֵּׁר יֵהוּא בֶּן־יְהוֹשָׁפָט בֶּן־נִמְשִׁי אֶל־יוֹרָם",
+   "pass1": [
+    "2Kgs.9.10a"
+   ],
+   "change": "split+join",
+   "reason": "9:10 was counted in both 9.7a and 9.10a; it belongs to the oracle (9:4-10), so this passage begins at 9:11."
+  },
+  {
+   "range": "9.14-9.20",
+   "point": "Jehu conspires against Joram and drives furiously toward Jezreel, turning back the king's riders who ask of peace.",
+   "boundaryWording": "9.21: וַיֹּאמֶר יְהוֹרָם אֱסֹר וַיֶּאְסֹר רִכְבּוֹ",
+   "pass1": [
+    "2Kgs.9.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.21-9.26",
+   "point": "Jehu shoots Joram in Naboth's plot and has him thrown there according to YHWH's word against Ahab.",
+   "boundaryWording": "9.27: וַאֲחַזְיָה מֶלֶךְ־יְהוּדָה רָאָה וַיָּנָס דֶּרֶךְ",
+   "pass1": [
+    "2Kgs.9.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.27-9.29",
+   "point": "Ahaziah of Judah flees, is struck and dies at Megiddo, and is buried in Jerusalem.",
+   "boundaryWording": "9.30: וַיָּבוֹא יֵהוּא יִזְרְעֶאלָה וְאִיזֶבֶל שָׁמְעָה",
+   "pass1": [
+    "2Kgs.9.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.30-9.37",
+   "point": "Jezebel is thrown down and eaten by dogs in Jezreel, which Jehu declares is the word YHWH spoke by Elijah.",
+   "boundaryWording": "10.1: וּלְאַחְאָב שִׁבְעִים בָּנִים בְּשֹׁמְרוֹן וַיִּכְתֹּב",
+   "pass1": [
+    "2Kgs.9.30a",
+    "2Kgs.9.36a"
+   ],
+   "change": "join",
+   "reason": "9:36-37 states what Jezebel's death in 9:30-35 is: the fulfilment of YHWH's word by Elijah; one point."
+  },
+  {
+   "range": "10.1-10.5",
+   "point": "Jehu's letter challenges Samaria's leaders to fight for Ahab's sons; afraid, they submit.",
+   "boundaryWording": "10.6: וַיִּכְתֹּב אֲלֵיהֶם סֵפֶר שֵׁנִית לֵאמֹר",
+   "pass1": [
+    "2Kgs.10.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.6-10.9",
+   "point": "At Jehu's second letter they behead Ahab's seventy sons; Jehu shows the heads and asks the people who struck all these.",
+   "boundaryWording": "10.10: דְּעוּ אֵפוֹא כִּי לֹא יִפֹּל",
+   "pass1": [
+    "2Kgs.10.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.10-10.11",
+   "point": "Jehu declares that nothing of YHWH's word against Ahab's house falls to the ground, and kills all who remain of it in Jezreel.",
+   "boundaryWording": "10.12: וַיָּקָם וַיָּבֹא וַיֵּלֶךְ שֹׁמְרוֹן הוּא",
+   "pass1": [
+    "2Kgs.10.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.12-10.14",
+   "point": "Jehu slaughters forty-two kinsmen of Ahaziah at Beth-eked.",
+   "boundaryWording": "10.15: וַיֵּלֶךְ מִשָּׁם וַיִּמְצָא אֶת־יְהוֹנָדָב בֶּן־רֵכָב",
+   "pass1": [
+    "2Kgs.10.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.15-10.17",
+   "point": "Jehu takes Jehonadab son of Rechab to see his zeal for YHWH and destroys Ahab's remnant in Samaria according to YHWH's word to Elijah.",
+   "boundaryWording": "10.18: וַיִּקְבֹּץ יֵהוּא אֶת־כָּל־הָעָם וַיֹּאמֶר אֲלֵהֶם",
+   "pass1": [
+    "2Kgs.10.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.18-10.22",
+   "point": "Jehu, feigning devotion to Baal, gathers all Baal's servants to his temple in order to destroy them.",
+   "boundaryWording": "10.23: וַיָּבֹא יֵהוּא וִיהוֹנָדָב בֶּן־רֵכָב בֵּית",
+   "pass1": [
+    "2Kgs.10.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.23-10.27",
+   "point": "Jehu has the worshippers of Baal killed, and Baal's pillars and house destroyed.",
+   "boundaryWording": "10.28: וַיַּשְׁמֵד יֵהוּא אֶת־הַבַּעַל מִיִּשְׂרָאֵל",
+   "pass1": [
+    "2Kgs.10.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.28-10.31",
+   "point": "Jehu wiped Baal out of Israel but kept Jeroboam's calves; YHWH promises him four generations, yet he did not walk in YHWH's Torah with all his heart.",
+   "boundaryWording": "10.32: בַּיָּמִים הָהֵם הֵחֵל יְהוָה לְקַצּוֹת",
+   "pass1": [
+    "2Kgs.10.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.32-10.33",
+   "point": "In those days YHWH began to cut Israel short, as Hazael struck all Transjordan.",
+   "boundaryWording": "10.34: וְיֶתֶר דִּבְרֵי יֵהוּא וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.10.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.34-10.36",
+   "point": "Closing of Jehu's twenty-eight-year reign.",
+   "boundaryWording": "11.1: וַעֲתַלְיָה אֵם אֲחַזְיָהוּ וראתה ⟨qere:",
+   "pass1": [
+    "2Kgs.10.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.1-11.3",
+   "point": "Athaliah destroys the royal seed, but Jehosheba hides the infant Joash in the house of YHWH six years.",
+   "boundaryWording": "11.4: וּבַשָּׁנָה הַשְּׁבִיעִית שָׁלַח יְהוֹיָדָע וַיִּקַּח",
+   "pass1": [
+    "2Kgs.11.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.4-11.8",
+   "point": "In the seventh year Jehoiada binds the guard captains by covenant and oath and orders them to guard the king's son.",
+   "boundaryWording": "11.9: וַיַּעֲשׂוּ שָׂרֵי המאיות ⟨qere: הַמֵּאוֹת⟩",
+   "pass1": [
+    "2Kgs.11.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.9-11.12",
+   "point": "The captains obey; Jehoiada crowns and anoints Joash with the testimony, and the people acclaim him.",
+   "boundaryWording": "11.13: וַתִּשְׁמַע עֲתַלְיָה אֶת־קוֹל הָרָצִין הָעָם",
+   "pass1": [
+    "2Kgs.11.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.13-11.16",
+   "point": "Athaliah cries treason and is taken out of the temple and killed.",
+   "boundaryWording": "11.17: וַיִּכְרֹת יְהוֹיָדָע אֶת־הַבְּרִית בֵּין יְהוָה",
+   "pass1": [
+    "2Kgs.11.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.17-11.20",
+   "point": "Jehoiada makes the covenant that they be YHWH's people; Baal's house is destroyed, the king enthroned and the city quiet.",
+   "boundaryWording": "12.1: בֶּן־שֶׁבַע שָׁנִים יְהוֹאָשׁ בְּמָלְכוֹ",
+   "pass1": [
+    "2Kgs.11.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.1-12.4",
+   "point": "Jehoash reigned forty years and did right as Jehoiada instructed him, though the high places remained.",
+   "boundaryWording": "12.5: וַיֹּאמֶר יְהוֹאָשׁ אֶל־הַכֹּהֲנִים כֹּל כֶּסֶף",
+   "pass1": [
+    "2Kgs.12.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.5-12.9",
+   "point": "The priests, given the temple money for repairs, fail to repair it and are relieved of the charge.",
+   "boundaryWording": "12.10: וַיִּקַּח יְהוֹיָדָע הַכֹּהֵן אֲרוֹן אֶחָד",
+   "pass1": [
+    "2Kgs.12.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.10-12.13",
+   "point": "A chest by the altar receives the money, which is counted and paid to the workmen for the repairs.",
+   "boundaryWording": "12.14: אַךְ לֹא יֵעָשֶׂה בֵּית יְהוָה",
+   "pass1": [
+    "2Kgs.12.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.14-12.17",
+   "point": "The money goes to the workmen, who are trusted, not to vessels; guilt and sin money stays with the priests.",
+   "boundaryWording": "12.18: אָז יַעֲלֶה חֲזָאֵל מֶלֶךְ אֲרָם",
+   "pass1": [
+    "2Kgs.12.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.18-12.19",
+   "point": "Jehoash buys off Hazael with the dedicated things and gold of temple and palace.",
+   "boundaryWording": "12.20: וְיֶתֶר דִּבְרֵי יוֹאָשׁ וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.12.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.20-12.22",
+   "point": "Jehoash's servants conspire and kill him; Amaziah succeeds.",
+   "boundaryWording": "13.1: בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה לְיוֹאָשׁ",
+   "pass1": [
+    "2Kgs.12.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.1-13.3",
+   "point": "Jehoahaz did evil in Jeroboam's sins and YHWH's anger gave Israel into Hazael's hand.",
+   "boundaryWording": "13.4: וַיְחַל יְהוֹאָחָז אֶת־פְּנֵי יְהוָה וַיִּשְׁמַע",
+   "pass1": [
+    "2Kgs.13.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.4-13.7",
+   "point": "YHWH hears Jehoahaz's entreaty and gives a deliverer, yet Israel keeps Jeroboam's sins and is left a small force.",
+   "boundaryWording": "13.8: וְיֶתֶר דִּבְרֵי יְהוֹאָחָז וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.13.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.8-13.9",
+   "point": "Closing of Jehoahaz's reign.",
+   "boundaryWording": "13.10: בִּשְׁנַת שְׁלֹשִׁים וָשֶׁבַע שָׁנָה לְיוֹאָשׁ",
+   "pass1": [
+    "2Kgs.13.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.10-13.13",
+   "point": "Jehoash of Israel did evil; his reign is closed.",
+   "boundaryWording": "13.14: וֶאֱלִישָׁע חָלָה אֶת־חָלְיוֹ אֲשֶׁר יָמוּת",
+   "pass1": [
+    "2Kgs.13.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.14-13.19",
+   "point": "The dying Elisha, mourned by Joash, gives him the arrow of YHWH's victory over Aram, but the king strikes only three times, so he will defeat Aram only three times.",
+   "boundaryWording": "13.20: וַיָּמָת אֱלִישָׁע וַיִּקְבְּרֻהוּ וּגְדוּדֵי מוֹאָב",
+   "pass1": [
+    "2Kgs.13.14a",
+    "2Kgs.13.18a"
+   ],
+   "change": "join",
+   "reason": "13:14-17 (the arrow of victory) and 13:18-19 (the three strikes) are one scene with one point: the measure of victory over Aram set by the king's striking."
+  },
+  {
+   "range": "13.20-13.21",
+   "point": "A dead man thrown into Elisha's grave revives on touching his bones.",
+   "boundaryWording": "13.22: וַחֲזָאֵל מֶלֶךְ אֲרָם לָחַץ אֶת־יִשְׂרָאֵל",
+   "pass1": [
+    "2Kgs.13.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.22-13.23",
+   "point": "Though Hazael oppressed Israel, YHWH was gracious to them because of his covenant with Abraham, Isaac and Jacob, and had not yet cast them off.",
+   "boundaryWording": "13.24: וַיָּמָת חֲזָאֵל מֶלֶךְ־אֲרָם וַיִּמְלֹךְ בֶּן־הֲדַד",
+   "pass1": [
+    "2Kgs.13.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "13.24-13.25",
+   "point": "After Hazael's death Jehoash defeats Ben-hadad three times and recovers Israel's cities.",
+   "boundaryWording": "14.1: בִּשְׁנַת שְׁתַּיִם לְיוֹאָשׁ בֶּן־יוֹאָחָז מֶלֶךְ",
+   "pass1": [
+    "2Kgs.13.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.1-14.4",
+   "point": "Amaziah did right, though not like David, and the high places remained.",
+   "boundaryWording": "14.5: וַיְהִי כַּאֲשֶׁר חָזְקָה הַמַּמְלָכָה בְּיָדוֹ",
+   "pass1": [
+    "2Kgs.14.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.5-14.6",
+   "point": "Amaziah executes his father's killers but spares their sons as written in the Torah of Moses.",
+   "boundaryWording": "14.7: הוּא־הִכָּה אֶת־אֱדוֹם בְּגֵיא־המלח ⟨qere: מֶלַח⟩",
+   "pass1": [
+    "2Kgs.14.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.7-14.7",
+   "point": "Amaziah defeats Edom and takes Sela, renaming it.",
+   "boundaryWording": "14.8: אָז שָׁלַח אֲמַצְיָה מַלְאָכִים אֶל־יְהוֹאָשׁ",
+   "pass1": [
+    "2Kgs.14.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.8-14.10",
+   "point": "Amaziah challenges Jehoash, who answers with a fable warning him not to provoke disaster.",
+   "boundaryWording": "14.11: וְלֹא־שָׁמַע אֲמַצְיָהוּ וַיַּעַל יְהוֹאָשׁ מֶלֶךְ־יִשְׂרָאֵל",
+   "pass1": [
+    "2Kgs.14.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.11-14.14",
+   "point": "Amaziah does not listen; Judah is routed, Amaziah captured, Jerusalem's wall breached and treasures and hostages taken.",
+   "boundaryWording": "14.15: וְיֶתֶר דִּבְרֵי יְהוֹאָשׁ אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.14.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.15-14.16",
+   "point": "Closing of Jehoash of Israel.",
+   "boundaryWording": "14.17: וַיְחִי אֲמַצְיָהוּ בֶן־יוֹאָשׁ מֶלֶךְ יְהוּדָה",
+   "pass1": [
+    "2Kgs.14.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.17-14.22",
+   "point": "Amaziah outlives Jehoash, is killed by conspirators at Lachish, and Azariah is made king.",
+   "boundaryWording": "14.23: בִּשְׁנַת חֲמֵשׁ־עֶשְׂרֵה שָׁנָה לַאֲמַצְיָהוּ בֶן־יוֹאָשׁ",
+   "pass1": [
+    "2Kgs.14.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.23-14.24",
+   "point": "Jeroboam son of Joash reigns forty-one years and does evil.",
+   "boundaryWording": "14.25: הוּא הֵשִׁיב אֶת־גְּבוּל יִשְׂרָאֵל מִלְּבוֹא",
+   "pass1": [
+    "2Kgs.14.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.25-14.27",
+   "point": "Jeroboam restores Israel's border by YHWH's word through Jonah, because YHWH saw Israel's affliction and had not said he would blot out its name.",
+   "boundaryWording": "14.28: וְיֶתֶר דִּבְרֵי יָרָבְעָם וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.14.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "14.28-14.29",
+   "point": "Closing of Jeroboam's reign.",
+   "boundaryWording": "15.1: בִּשְׁנַת עֶשְׂרִים וָשֶׁבַע שָׁנָה לְיָרָבְעָם",
+   "pass1": [
+    "2Kgs.14.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.1-15.4",
+   "point": "Azariah reigns fifty-two years and does right, though the high places remain.",
+   "boundaryWording": "15.5: וַיְנַגַּע יְהוָה אֶת־הַמֶּלֶךְ וַיְהִי מְצֹרָע",
+   "pass1": [
+    "2Kgs.15.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.5-15.7",
+   "point": "YHWH strikes Azariah with leprosy; Jotham governs; closing of the reign.",
+   "boundaryWording": "15.8: בִּשְׁנַת שְׁלֹשִׁים וּשְׁמֹנֶה שָׁנָה לַעֲזַרְיָהוּ",
+   "pass1": [
+    "2Kgs.15.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.8-15.12",
+   "point": "Zechariah reigns six months and is assassinated, fulfilling YHWH's word to Jehu.",
+   "boundaryWording": "15.13: שַׁלּוּם בֶּן־יָבֵישׁ מָלַךְ בִּשְׁנַת שְׁלֹשִׁים",
+   "pass1": [
+    "2Kgs.15.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.13-15.16",
+   "point": "Shallum reigns a month and is killed by Menahem, who savagely strikes Tiphsah.",
+   "boundaryWording": "15.17: בִּשְׁנַת שְׁלֹשִׁים וָתֵשַׁע שָׁנָה לַעֲזַרְיָה",
+   "pass1": [
+    "2Kgs.15.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.17-15.22",
+   "point": "Menahem does evil and buys Pul's support with silver levied from Israel's men.",
+   "boundaryWording": "15.23: בִּשְׁנַת חֲמִשִּׁים שָׁנָה לַעֲזַרְיָה מֶלֶךְ",
+   "pass1": [
+    "2Kgs.15.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.23-15.26",
+   "point": "Pekahiah reigns two years and is killed by his officer Pekah.",
+   "boundaryWording": "15.27: בִּשְׁנַת חֲמִשִּׁים וּשְׁתַּיִם שָׁנָה לַעֲזַרְיָה",
+   "pass1": [
+    "2Kgs.15.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.27-15.31",
+   "point": "Under Pekah Tiglath-pileser takes the north and exiles its people; Hoshea kills Pekah.",
+   "boundaryWording": "15.32: בִּשְׁנַת שְׁתַּיִם לְפֶקַח בֶּן־רְמַלְיָהוּ מֶלֶךְ",
+   "pass1": [
+    "2Kgs.15.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.32-15.35",
+   "point": "Jotham does right, though the high places remain, and builds the upper gate.",
+   "boundaryWording": "15.36: וְיֶתֶר דִּבְרֵי יוֹתָם אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.15.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "15.36-15.38",
+   "point": "In Jotham's days YHWH began to send Rezin and Pekah against Judah; closing.",
+   "boundaryWording": "16.1: בִּשְׁנַת שְׁבַע־עֶשְׂרֵה שָׁנָה לְפֶקַח בֶּן־רְמַלְיָהוּ",
+   "pass1": [
+    "2Kgs.15.36a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.1-16.2",
+   "point": "Ahaz did not do right like David his father.",
+   "boundaryWording": "16.3: וַיֵּלֶךְ בְּדֶרֶךְ מַלְכֵי יִשְׂרָאֵל וְגַם",
+   "pass1": [
+    "2Kgs.16.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.3-16.4",
+   "point": "Ahaz walked in the way of Israel's kings, passed his son through fire, and sacrificed on high places.",
+   "boundaryWording": "16.5: אָז יַעֲלֶה רְצִין מֶלֶךְ־אֲרָם וּפֶקַח",
+   "pass1": [
+    "2Kgs.16.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.5-16.6",
+   "point": "Rezin and Pekah besiege Ahaz without success; Elath is lost.",
+   "boundaryWording": "16.7: וַיִּשְׁלַח אָחָז מַלְאָכִים אֶל־תִּגְלַת פְּלֶסֶר",
+   "pass1": [
+    "2Kgs.16.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.7-16.9",
+   "point": "Ahaz becomes Assyria's servant and son and buys its help with temple treasure; Damascus falls.",
+   "boundaryWording": "16.10: וַיֵּלֶךְ הַמֶּלֶךְ אָחָז לִקְרַאת תִּגְלַת",
+   "pass1": [
+    "2Kgs.16.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.10-16.16",
+   "point": "Ahaz has an altar built after the Damascus pattern, displaces YHWH's bronze altar and orders the worship by it.",
+   "boundaryWording": "16.17: וַיְקַצֵּץ הַמֶּלֶךְ אָחָז אֶת־הַמִּסְגְּרוֹת הַמְּכֹנוֹת",
+   "pass1": [
+    "2Kgs.16.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.17-16.18",
+   "point": "Ahaz strips the temple furnishings and alters it because of the king of Assyria.",
+   "boundaryWording": "16.19: וְיֶתֶר דִּבְרֵי אָחָז אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.16.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "16.19-16.20",
+   "point": "Closing of Ahaz's reign.",
+   "boundaryWording": "17.1: בִּשְׁנַת שְׁתֵּים עֶשְׂרֵה לְאָחָז מֶלֶךְ",
+   "pass1": [
+    "2Kgs.16.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.1-17.2",
+   "point": "Hoshea did evil, though not like the kings of Israel before him.",
+   "boundaryWording": "17.3: עָלָיו עָלָה שַׁלְמַנְאֶסֶר מֶלֶךְ אַשּׁוּר",
+   "pass1": [
+    "2Kgs.17.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.3-17.6",
+   "point": "Assyria imprisons Hoshea for conspiring with Egypt, takes Samaria after three years and exiles Israel.",
+   "boundaryWording": "17.7: וַיְהִי כִּי־חָטְאוּ בְנֵי־יִשְׂרָאֵל לַיהוָה אֱלֹהֵיהֶם",
+   "pass1": [
+    "2Kgs.17.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.7-17.12",
+   "point": "This happened because Israel sinned against YHWH who brought them out of Egypt, feared other gods and served idols he had forbidden.",
+   "boundaryWording": "17.13: וַיָּעַד יְהוָה בְּיִשְׂרָאֵל וּבִיהוּדָה בְּיַד",
+   "pass1": [
+    "2Kgs.17.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.13-17.15",
+   "point": "YHWH warned Israel and Judah by every prophet to turn, but they stiffened their necks and rejected his covenant.",
+   "boundaryWording": "17.16: וַיַּעַזְבוּ אֶת־כָּל־מִצְוֺת יְהוָה אֱלֹהֵיהֶם וַיַּעֲשׂוּ",
+   "pass1": [
+    "2Kgs.17.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.16-17.18",
+   "point": "They forsook all YHWH's commands for calves, Asherah, astral and Baal worship, child sacrifice and divination, so YHWH removed them and left only Judah.",
+   "boundaryWording": "17.19: גַּם־יְהוּדָה לֹא שָׁמַר אֶת־מִצְוֺת יְהוָה",
+   "pass1": [
+    "2Kgs.17.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.19-17.20",
+   "point": "Judah too did not keep the commands, and YHWH rejected all Israel's seed until he cast them from his presence.",
+   "boundaryWording": "17.21: כִּי־קָרַע יִשְׂרָאֵל מֵעַל בֵּית דָּוִד",
+   "pass1": [
+    "2Kgs.17.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.21-17.23",
+   "point": "Jeroboam drove Israel from YHWH into great sin, and they did not depart from it until YHWH removed Israel, as his prophets had said.",
+   "boundaryWording": "17.24: וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה וּמֵעַוָּא",
+   "pass1": [
+    "2Kgs.17.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.24-17.26",
+   "point": "Foreign settlers in Samaria, not fearing YHWH, are killed by lions sent by YHWH.",
+   "boundaryWording": "17.27: וַיְצַו מֶלֶךְ־אַשּׁוּר לֵאמֹר הֹלִיכוּ שָׁמָּה",
+   "pass1": [
+    "2Kgs.17.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.27-17.28",
+   "point": "Assyria sends an exiled priest to Bethel to teach them how to fear YHWH.",
+   "boundaryWording": "17.29: וַיִּהְיוּ עֹשִׂים גּוֹי גּוֹי אֱלֹהָיו",
+   "pass1": [
+    "2Kgs.17.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.29-17.33",
+   "point": "Each nation makes its own gods and they fear YHWH while serving their gods.",
+   "boundaryWording": "17.34: עַד הַיּוֹם הַזֶּה הֵם עֹשִׂים",
+   "pass1": [
+    "2Kgs.17.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "17.34-17.41",
+   "point": "To this day they do not truly fear YHWH or keep the covenant he made with Jacob's sons forbidding other gods.",
+   "boundaryWording": "18.1: וַיְהִי בִּשְׁנַת שָׁלֹשׁ לְהוֹשֵׁעַ בֶּן־אֵלָה",
+   "pass1": [
+    "2Kgs.17.34a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.1-18.3",
+   "point": "Hezekiah did right according to all that David his father did.",
+   "boundaryWording": "18.4: הוּא הֵסִיר אֶת־הַבָּמוֹת וְשִׁבַּר אֶת־הַמַּצֵּבֹת",
+   "pass1": [
+    "2Kgs.18.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.4-18.4",
+   "point": "Hezekiah removed the high places and broke the bronze serpent Moses made, to which Israel burned incense.",
+   "boundaryWording": "18.5: בַּיהוָה אֱלֹהֵי־יִשְׂרָאֵל בָּטָח וְאַחֲרָיו לֹא־הָיָה",
+   "pass1": [
+    "2Kgs.18.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.5-18.8",
+   "point": "Hezekiah trusted YHWH beyond every king of Judah and clung to him, and YHWH was with him so that he prospered.",
+   "boundaryWording": "18.9: וַיְהִי בַּשָּׁנָה הָרְבִיעִית לַמֶּלֶךְ חִזְקִיָּהוּ",
+   "pass1": [
+    "2Kgs.18.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.9-18.12",
+   "point": "In Hezekiah's reign Samaria fell because Israel did not obey YHWH's voice or keep his covenant.",
+   "boundaryWording": "18.13: וּבְאַרְבַּע עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ חִזְקִיָּה",
+   "pass1": [
+    "2Kgs.18.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.13-18.16",
+   "point": "Sennacherib takes Judah's fortified cities and Hezekiah pays tribute stripped from temple and palace.",
+   "boundaryWording": "18.17: וַיִּשְׁלַח מֶלֶךְ־אַשּׁוּר אֶת־תַּרְתָּן וְאֶת־רַב־סָרִיס וְאֶת־רַב־שָׁקֵה",
+   "pass1": [
+    "2Kgs.18.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.17-18.18",
+   "point": "Assyria's officers arrive at Jerusalem's upper pool and Hezekiah's officials go out to them.",
+   "boundaryWording": "18.19: וַיֹּאמֶר אֲלֵהֶם רַב־שָׁקֵה אִמְרוּ־נָא אֶל־חִזְקִיָּהוּ",
+   "pass1": [
+    "2Kgs.18.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.19-18.25",
+   "point": "The Rabshakeh mocks Hezekiah's trust in Egypt and in YHWH and claims YHWH sent him.",
+   "boundaryWording": "18.26: וַיֹּאמֶר אֶלְיָקִים בֶּן־חִלְקִיָּהוּ וְשֶׁבְנָה וְיוֹאָח",
+   "pass1": [
+    "2Kgs.18.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.26-18.27",
+   "point": "Asked to speak Aramaic, the Rabshakeh insists his words are for the men on the wall.",
+   "boundaryWording": "18.28: וַיַּעֲמֹד רַב־שָׁקֵה וַיִּקְרָא בְקוֹל־גָּדוֹל יְהוּדִית",
+   "pass1": [
+    "2Kgs.18.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.28-18.35",
+   "point": "The Rabshakeh urges the people not to trust Hezekiah's claim that YHWH will deliver them, since no nation's god delivered it.",
+   "boundaryWording": "18.36: וְהֶחֱרִישׁוּ הָעָם וְלֹא־עָנוּ אֹתוֹ דָּבָר",
+   "pass1": [
+    "2Kgs.18.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "18.36-18.37",
+   "point": "The people keep silent at the king's command and the officials report to Hezekiah with torn clothes.",
+   "boundaryWording": "19.1: וַיְהִי כִּשְׁמֹעַ הַמֶּלֶךְ חִזְקִיָּהוּ וַיִּקְרַע",
+   "pass1": [
+    "2Kgs.18.36a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.1-19.4",
+   "point": "Hezekiah in sackcloth asks Isaiah to pray for the remnant, since the Rabshakeh mocked the living God.",
+   "boundaryWording": "19.5: וַיָּבֹאוּ עַבְדֵי הַמֶּלֶךְ חִזְקִיָּהוּ אֶל־יְשַׁעַיָהוּ",
+   "pass1": [
+    "2Kgs.19.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.5-19.7",
+   "point": "Isaiah answers with YHWH's word not to fear: the king of Assyria will hear a report, return and fall by the sword in his land.",
+   "boundaryWording": "19.8: וַיָּשָׁב רַב־שָׁקֵה וַיִּמְצָא אֶת־מֶלֶךְ אַשּׁוּר",
+   "pass1": [
+    "2Kgs.19.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.8-19.13",
+   "point": "Sennacherib sends Hezekiah a letter: do not let your God deceive you, for no god saved the nations.",
+   "boundaryWording": "19.14: וַיִּקַּח חִזְקִיָּהוּ אֶת־הַסְּפָרִים מִיַּד הַמַּלְאָכִים",
+   "pass1": [
+    "2Kgs.19.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.14-19.19",
+   "point": "Hezekiah spreads the letter before YHWH and prays that he save them so that all kingdoms may know he alone is God.",
+   "boundaryWording": "19.20: וַיִּשְׁלַח יְשַׁעְיָהוּ בֶן־אָמוֹץ אֶל־חִזְקִיָּהוּ לֵאמֹר",
+   "pass1": [
+    "2Kgs.19.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.20-19.20",
+   "point": "Isaiah sends word that YHWH has heard Hezekiah's prayer.",
+   "boundaryWording": "19.21: זֶה הַדָּבָר אֲשֶׁר־דִּבֶּר יְהוָה עָלָיו",
+   "pass1": [
+    "2Kgs.19.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.21-19.24",
+   "point": "Zion scorns Assyria, who has reviled the Holy One of Israel and boasted of his conquests.",
+   "boundaryWording": "19.25: הֲלֹא־שָׁמַעְתָּ לְמֵרָחוֹק אֹתָהּ עָשִׂיתִי לְמִימֵי",
+   "pass1": [
+    "2Kgs.19.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.25-19.28",
+   "point": "YHWH ordained Assyria's conquests long ago, knows its raging, and will turn it back by the way it came.",
+   "boundaryWording": "19.29: וְזֶה־לְּךָ הָאוֹת אָכוֹל הַשָּׁנָה סָפִיחַ",
+   "pass1": [
+    "2Kgs.19.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.29-19.31",
+   "point": "A sign of three years: the remnant of Judah will again take root and bear fruit; YHWH's zeal will do it.",
+   "boundaryWording": "19.32: לָכֵן כֹּה־אָמַר יְהוָה אֶל־מֶלֶךְ אַשּׁוּר",
+   "pass1": [
+    "2Kgs.19.29a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.32-19.34",
+   "point": "Assyria's king will not enter the city; YHWH will defend it for his own sake and David's.",
+   "boundaryWording": "19.35: וַיְהִי בַּלַּיְלָה הַהוּא וַיֵּצֵא מַלְאַךְ",
+   "pass1": [
+    "2Kgs.19.32a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "19.35-19.37",
+   "point": "The angel of YHWH strikes Assyria's camp; Sennacherib returns to Nineveh and is killed by his sons.",
+   "boundaryWording": "20.1: בַּיָּמִים הָהֵם חָלָה חִזְקִיָּהוּ לָמוּת",
+   "pass1": [
+    "2Kgs.19.35a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.1-20.3",
+   "point": "Told he will die, Hezekiah prays, recalling his faithful walk, and weeps.",
+   "boundaryWording": "20.4: וַיְהִי יְשַׁעְיָהוּ לֹא יָצָא העיר",
+   "pass1": [
+    "2Kgs.20.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.4-20.6",
+   "point": "YHWH sends Isaiah back: he has heard, will heal Hezekiah, add fifteen years and defend the city.",
+   "boundaryWording": "20.7: וַיֹּאמֶר יְשַׁעְיָהוּ קְחוּ דְּבֶלֶת תְּאֵנִים",
+   "pass1": [
+    "2Kgs.20.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.7-20.11",
+   "point": "A fig poultice is applied and the shadow goes back ten steps as the sign.",
+   "boundaryWording": "20.12: בָּעֵת הַהִיא שָׁלַח בְּרֹאדַךְ בַּלְאֲדָן",
+   "pass1": [
+    "2Kgs.20.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.12-20.15",
+   "point": "Hezekiah shows Babylon's envoys all his treasures.",
+   "boundaryWording": "20.16: וַיֹּאמֶר יְשַׁעְיָהוּ אֶל־חִזְקִיָּהוּ שְׁמַע דְּבַר־יְהוָה",
+   "pass1": [
+    "2Kgs.20.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.16-20.19",
+   "point": "Isaiah announces that all will be carried to Babylon and some sons made eunuchs; Hezekiah calls the word good, if peace be in his days.",
+   "boundaryWording": "20.20: וְיֶתֶר דִּבְרֵי חִזְקִיָּהוּ וְכָל־גְּבוּרָתוֹ וַאֲשֶׁר",
+   "pass1": [
+    "2Kgs.20.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "20.20-20.21",
+   "point": "Closing of Hezekiah's reign; his pool and conduit.",
+   "boundaryWording": "21.1: בֶּן־שְׁתֵּים עֶשְׂרֵה שָׁנָה מְנַשֶּׁה בְמָלְכוֹ",
+   "pass1": [
+    "2Kgs.20.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.1-21.3",
+   "point": "Manasseh did the abominations of the nations, rebuilding high places and worshipping Baal and the host of heaven.",
+   "boundaryWording": "21.4: וּבָנָה מִזְבְּחֹת בְּבֵית יְהוָה אֲשֶׁר",
+   "pass1": [
+    "2Kgs.21.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.4-21.6",
+   "point": "Manasseh built altars in YHWH's house, passed his son through fire and practised divination.",
+   "boundaryWording": "21.7: וַיָּשֶׂם אֶת־פֶּסֶל הָאֲשֵׁרָה אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.21.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.7-21.9",
+   "point": "He set the Asherah image in the house of YHWH's name and led Judah to do more evil than the nations.",
+   "boundaryWording": "21.10: וַיְדַבֵּר יְהוָה בְּיַד־עֲבָדָיו הַנְּבִיאִים לֵאמֹר",
+   "pass1": [
+    "2Kgs.21.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.10-21.15",
+   "point": "By his prophets YHWH announces disaster on Jerusalem and Judah for Manasseh's evil.",
+   "boundaryWording": "21.16: וְגַם דָּם נָקִי שָׁפַךְ מְנַשֶּׁה",
+   "pass1": [
+    "2Kgs.21.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.16-21.18",
+   "point": "Manasseh also filled Jerusalem with innocent blood; closing.",
+   "boundaryWording": "21.19: בֶּן־עֶשְׂרִים וּשְׁתַּיִם שָׁנָה אָמוֹן בְּמָלְכוֹ",
+   "pass1": [
+    "2Kgs.21.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.19-21.22",
+   "point": "Amon did evil as Manasseh and forsook YHWH.",
+   "boundaryWording": "21.23: וַיִּקְשְׁרוּ עַבְדֵי־אָמוֹן עָלָיו וַיָּמִיתוּ אֶת־הַמֶּלֶךְ",
+   "pass1": [
+    "2Kgs.21.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "21.23-21.26",
+   "point": "Amon is assassinated; the people of the land kill the conspirators and enthrone Josiah.",
+   "boundaryWording": "22.1: בֶּן־שְׁמֹנֶה שָׁנָה יֹאשִׁיָּהוּ בְמָלְכוֹ וּשְׁלֹשִׁים",
+   "pass1": [
+    "2Kgs.21.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.1-22.2",
+   "point": "Josiah did right, walking in all David's way without turning aside.",
+   "boundaryWording": "22.3: וַיְהִי בִּשְׁמֹנֶה עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ",
+   "pass1": [
+    "2Kgs.22.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.3-22.7",
+   "point": "Josiah sends Shaphan to have the temple money paid to the workmen.",
+   "boundaryWording": "22.8: וַיֹּאמֶר חִלְקִיָּהוּ הַכֹּהֵן הַגָּדוֹל עַל־שָׁפָן",
+   "pass1": [
+    "2Kgs.22.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.8-22.10",
+   "point": "Hilkiah finds the book of the Torah in YHWH's house and Shaphan reads it to the king.",
+   "boundaryWording": "22.11: וַיְהִי כִּשְׁמֹעַ הַמֶּלֶךְ אֶת־דִּבְרֵי סֵפֶר",
+   "pass1": [
+    "2Kgs.22.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.11-22.13",
+   "point": "Hearing the book, Josiah tears his clothes and sends to inquire of YHWH, since great wrath is kindled.",
+   "boundaryWording": "22.14: וַיֵּלֶךְ חִלְקִיָּהוּ הַכֹּהֵן וַאֲחִיקָם וְעַכְבּוֹר",
+   "pass1": [
+    "2Kgs.22.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.14-22.17",
+   "point": "Huldah declares that all the evil in the book will come because the people forsook YHWH.",
+   "boundaryWording": "22.18: וְאֶל־מֶלֶךְ יְהוּדָה הַשֹּׁלֵחַ אֶתְכֶם לִדְרֹשׁ",
+   "pass1": [
+    "2Kgs.22.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "22.18-22.20",
+   "point": "Because Josiah humbled himself, he will be gathered in peace and not see the disaster.",
+   "boundaryWording": "23.1: וַיִּשְׁלַח הַמֶּלֶךְ וַיַּאַסְפוּ אֵלָיו כָּל־זִקְנֵי",
+   "pass1": [
+    "2Kgs.22.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.1-23.3",
+   "point": "Josiah reads the book of the covenant to all the people and makes the covenant before YHWH.",
+   "boundaryWording": "23.4: וַיְצַו הַמֶּלֶךְ אֶת־חִלְקִיָּהוּ הַכֹּהֵן הַגָּדוֹל",
+   "pass1": [
+    "2Kgs.23.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.4-23.7",
+   "point": "Josiah removes and burns the vessels of Baal, Asherah and the host, deposes idol priests and breaks the cult houses.",
+   "boundaryWording": "23.8: וַיָּבֵא אֶת־כָּל־הַכֹּהֲנִים מֵעָרֵי יְהוּדָה וַיְטַמֵּא",
+   "pass1": [
+    "2Kgs.23.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.8-23.9",
+   "point": "Josiah defiles the high places of Judah and brings their priests to Jerusalem.",
+   "boundaryWording": "23.10: וְטִמֵּא אֶת־הַתֹּפֶת אֲשֶׁר בְּגֵי בני",
+   "pass1": [
+    "2Kgs.23.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.10-23.12",
+   "point": "Josiah defiles Topheth and removes the sun horses and the altars of Ahaz and Manasseh.",
+   "boundaryWording": "23.13: וְאֶת־הַבָּמוֹת אֲשֶׁר עַל־פְּנֵי יְרוּשָׁלִַם אֲשֶׁר",
+   "pass1": [
+    "2Kgs.23.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.13-23.14",
+   "point": "Josiah defiles Solomon's high places for Ashtoreth, Chemosh and Milcom.",
+   "boundaryWording": "23.15: וְגַם אֶת־הַמִּזְבֵּחַ אֲשֶׁר בְּבֵית־אֵל הַבָּמָה",
+   "pass1": [
+    "2Kgs.23.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.15-23.18",
+   "point": "Josiah destroys Jeroboam's Bethel altar and burns bones on it according to the word of the man of God, sparing his tomb.",
+   "boundaryWording": "23.19: וְגַם אֶת־כָּל־בָּתֵּי הַבָּמוֹת אֲשֶׁר בְּעָרֵי",
+   "pass1": [
+    "2Kgs.23.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.19-23.20",
+   "point": "Josiah removes the high places of Samaria's cities and slays their priests on their altars.",
+   "boundaryWording": "23.21: וַיְצַו הַמֶּלֶךְ אֶת־כָּל־הָעָם לֵאמֹר עֲשׂוּ",
+   "pass1": [
+    "2Kgs.23.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.21-23.23",
+   "point": "Josiah keeps a Passover as written in the book of the covenant, unmatched since the judges.",
+   "boundaryWording": "23.24: וְגַם אֶת־הָאֹבוֹת וְאֶת־הַיִּדְּעֹנִים וְאֶת־הַתְּרָפִים וְאֶת־הַגִּלֻּלִים",
+   "pass1": [
+    "2Kgs.23.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.24-23.25",
+   "point": "Josiah purges mediums and idols to establish the Torah's words; no king before or after turned to YHWH as he did.",
+   "boundaryWording": "23.26: אַךְ לֹא־שָׁב יְהוָה מֵחֲרוֹן אַפּוֹ",
+   "pass1": [
+    "2Kgs.23.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.26-23.27",
+   "point": "Yet YHWH did not turn from his anger over Manasseh and resolves to remove Judah and reject Jerusalem.",
+   "boundaryWording": "23.28: וְיֶתֶר דִּבְרֵי יֹאשִׁיָּהוּ וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.23.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.28-23.30",
+   "point": "Josiah is killed by Necho at Megiddo, and the people of the land anoint Jehoahaz.",
+   "boundaryWording": "23.31: בֶּן־עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה יְהוֹאָחָז בְּמָלְכוֹ",
+   "pass1": [
+    "2Kgs.23.28a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.31-23.35",
+   "point": "Necho deposes Jehoahaz, imposes tribute and installs Jehoiakim, who taxes the land.",
+   "boundaryWording": "23.36: בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה יְהוֹיָקִים בְּמָלְכוֹ",
+   "pass1": [
+    "2Kgs.23.31a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "23.36-24.1",
+   "point": "Jehoiakim does evil, serves Nebuchadnezzar three years and rebels.",
+   "boundaryWording": "24.2: וַיְשַׁלַּח יְהוָה בּוֹ אֶת־גְּדוּדֵי כַשְׂדִּים",
+   "pass1": [
+    "2Kgs.23.36a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.2-24.4",
+   "point": "YHWH sends raiders against Judah to destroy it as his prophets said, for Manasseh's sins and innocent blood, which he would not pardon.",
+   "boundaryWording": "24.5: וְיֶתֶר דִּבְרֵי יְהוֹיָקִים וְכָל־אֲשֶׁר עָשָׂה",
+   "pass1": [
+    "2Kgs.24.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.5-24.7",
+   "point": "Closing of Jehoiakim; Egypt no longer comes out, Babylon holding all its former territory.",
+   "boundaryWording": "24.8: בֶּן־שְׁמֹנֶה עֶשְׂרֵה שָׁנָה יְהוֹיָכִין בְּמָלְכוֹ",
+   "pass1": [
+    "2Kgs.24.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.8-24.12",
+   "point": "Jehoiachin does evil; Nebuchadnezzar besieges Jerusalem and Jehoiachin surrenders.",
+   "boundaryWording": "24.13: וַיּוֹצֵא מִשָּׁם אֶת־כָּל־אוֹצְרוֹת בֵּית יְהוָה",
+   "pass1": [
+    "2Kgs.24.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.13-24.16",
+   "point": "Nebuchadnezzar carries off the treasures as YHWH had said and exiles Jerusalem's leaders and craftsmen.",
+   "boundaryWording": "24.17: וַיַּמְלֵךְ מֶלֶךְ־בָּבֶל אֶת־מַתַּנְיָה דֹדוֹ תַּחְתָּיו",
+   "pass1": [
+    "2Kgs.24.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "24.17-24.20",
+   "point": "Zedekiah is installed, does evil, and rebels, as YHWH's anger drives Judah from his presence.",
+   "boundaryWording": "25.1: וַיְהִי בִשְׁנַת הַתְּשִׁיעִית לְמָלְכוֹ בַּחֹדֶשׁ",
+   "pass1": [
+    "2Kgs.24.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.1-25.7",
+   "point": "Jerusalem is besieged and breached; Zedekiah is captured, his sons killed and he is blinded and taken to Babylon.",
+   "boundaryWording": "25.8: וּבַחֹדֶשׁ הַחֲמִישִׁי בְּשִׁבְעָה לַחֹדֶשׁ הִיא",
+   "pass1": [
+    "2Kgs.25.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.8-25.12",
+   "point": "Nebuzaradan burns the house of YHWH and the city, breaks the walls and exiles the people, leaving the poorest.",
+   "boundaryWording": "25.13: וְאֶת־עַמּוּדֵי הַנְּחֹשֶׁת אֲשֶׁר בֵּית־יְהוָה וְאֶת־הַמְּכֹנוֹת",
+   "pass1": [
+    "2Kgs.25.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.13-25.17",
+   "point": "The Chaldeans break up and carry away the temple's bronze and vessels made by Solomon.",
+   "boundaryWording": "25.18: וַיִּקַּח רַב־טַבָּחִים אֶת־שְׂרָיָה כֹּהֵן הָרֹאשׁ",
+   "pass1": [
+    "2Kgs.25.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.18-25.21",
+   "point": "The chief priests and officials are executed at Riblah, and Judah is exiled from its land.",
+   "boundaryWording": "25.22: וְהָעָם הַנִּשְׁאָר בְּאֶרֶץ יְהוּדָה אֲשֶׁר",
+   "pass1": [
+    "2Kgs.25.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.22-25.24",
+   "point": "Gedaliah, appointed over the remnant, swears to the captains that serving Babylon will be well.",
+   "boundaryWording": "25.25: וַיְהִי בַּחֹדֶשׁ הַשְּׁבִיעִי בָּא יִשְׁמָעֵאל",
+   "pass1": [
+    "2Kgs.25.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.25-25.26",
+   "point": "Ishmael murders Gedaliah and all the people flee to Egypt for fear of the Chaldeans.",
+   "boundaryWording": "25.27: וַיְהִי בִשְׁלֹשִׁים וָשֶׁבַע שָׁנָה לְגָלוּת",
+   "pass1": [
+    "2Kgs.25.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "25.27-25.30",
+   "point": "In the thirty-seventh year of exile Evil-merodach releases Jehoiachin and gives him a place at his table all his life.",
+   "boundaryWording": "25.30: דְּבַר־יוֹם בְּיוֹמוֹ כֹּל יְמֵי חַיָּו (end of book)",
+   "pass1": [
+    "2Kgs.25.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "2Kgs.S1",
+   "range": "1.1-8.29",
+   "parent": null,
+   "boundaryWording": "opens 1.1 וַיִּפְשַׁע מוֹאָב בְּיִשְׂרָאֵל אַחֲרֵי מוֹת אַחְאָב; closes before 9.1 וֶאֱלִישָׁע הַנָּבִיא קָרָא",
+   "speakers": "narrator; Elijah, Elisha, kings of Israel, Judah, Aram; the angel of YHWH; townspeople and sons of the prophets",
+   "intent": {
+    "withinSection": "Under the last Omride kings of Israel, YHWH's word through Elijah and then Elisha governs life, death, war and famine in Israel and beyond (stated repeatedly: כִּדְבַר יְהוָה 1:17; 4:44; 7:16).",
+    "towardFirstAudience": "Inferred: to show readers that YHWH, not Baal-zebub, is God in Israel and that his prophets' word comes to pass (1:3; 5:15; 7:16-20).",
+    "withinWhole": "Continues 1 Kgs 17-22 (Elijah; Ahab's house); the commission of 1 Kgs 19:15-16 is carried out through Elisha (8:13; 9:1-3)."
+   },
+   "relations": [
+    {
+     "to": "1Kgs.19.15a",
+     "kind": "back-reference",
+     "note": "8:13 הִרְאַנִי יְהוָה אֹתְךָ מֶלֶךְ עַל־אֲרָם answers 1 Kgs 19:15 וּמָשַׁחְתָּ אֶת־חֲזָאֵל לְמֶלֶךְ עַל־אֲרָם (observation at section level; see entry 2Kgs.8.11a)"
+    }
+   ]
+  },
+  {
+   "id": "2Kgs.S2",
+   "range": "1.1-1.18",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "closes at 1.18 הֲלוֹא־הֵמָּה כְתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל",
+   "speakers": "narrator; Ahaziah; angel of YHWH; Elijah; messengers; captains",
+   "intent": {
+    "withinSection": "The king who seeks Baal-zebub as if there were no God in Israel dies by YHWH's word (1:3,6,16,17).",
+    "towardFirstAudience": "Inferred: inquiry of other gods is answered by YHWH's sentence.",
+    "withinWhole": "Follows the regnal opening of Ahaziah in 1 Kgs 22:52-54."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S3",
+   "range": "2.1-2.25",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "opens 2.1 וַיְהִי בְּהַעֲלוֹת יְהוָה אֶת־אֵלִיָּהוּ; closes 2.25 וּמִשָּׁם שָׁב שֹׁמְרוֹן",
+   "speakers": "narrator; Elijah; Elisha; sons of the prophets; men of Jericho; boys of Bethel",
+   "intent": {
+    "withinSection": "YHWH takes Elijah up and Elijah's spirit rests on Elisha, shown by the parted Jordan, healed water and curse (2:9-15).",
+    "towardFirstAudience": "Inferred: the prophetic word continues in Elisha.",
+    "withinWhole": "Mantle passes as in 1 Kgs 19:19."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S4",
+   "range": "3.1-3.27",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "opens 3.1 וִיהוֹרָם בֶּן־אַחְאָב מָלַךְ; closes 3.27 וַיָּשֻׁבוּ לָאָרֶץ",
+   "speakers": "narrator; Jehoram; Jehoshaphat; Elisha; Moabites",
+   "intent": {
+    "withinSection": "YHWH through Elisha gives water and victory over Moab (3:16-19), though the campaign ends in withdrawal (3:27).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Resumes 1:1; Jehoshaphat's words repeat 1 Kgs 22:4,7."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S5",
+   "range": "4.1-8.6",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "opens 4.1 וְאִשָּׁה אַחַת מִנְּשֵׁי בְנֵי־הַנְּבִיאִים; closes 8.6 וְעַד־עָתָּה",
+   "speakers": "narrator; Elisha; Gehazi; women; sons of the prophets; Naaman; kings of Israel and Aram",
+   "intent": {
+    "withinSection": "Elisha's acts of provision, life and deliverance for the needy, for a foreigner and for Israel, according to YHWH's word; 8:4 names them הַגְּדֹלוֹת אֲשֶׁר־עָשָׂה אֱלִישָׁע.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Several acts parallel Elijah's in 1 Kgs 17 (observation)."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S6",
+   "range": "8.7-8.15",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "opens 8.7 וַיָּבֹא אֱלִישָׁע דַּמֶּשֶׂק; closes 8.15 וַיִּמְלֹךְ חֲזָהאֵל תַּחְתָּיו",
+   "speakers": "narrator; Ben-hadad; Hazael; Elisha",
+   "intent": {
+    "withinSection": "YHWH shows Elisha that Hazael will be king over Aram and bring evil on Israel.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Carries out 1 Kgs 19:15."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S7",
+   "range": "8.16-8.29",
+   "parent": "2Kgs.S1",
+   "boundaryWording": "opens 8.16 וּבִשְׁנַת חָמֵשׁ לְיוֹרָם; closes 8.29 כִּי־חֹלֶה הוּא",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": "Judah's kings walk in the way of Ahab's house, yet YHWH spares Judah for David (8:19); the scene is set at Jezreel.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "8:19 recalls the lamp promised to David (1 Kgs 11:36; 15:4)."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S8",
+   "range": "9.1-12.22",
+   "parent": null,
+   "boundaryWording": "opens 9.1 וֶאֱלִישָׁע הַנָּבִיא קָרָא; closes 12.22 וַיִּמְלֹךְ אֲמַצְיָה בְנוֹ תַּחְתָּיו",
+   "speakers": "narrator; Jehu; prophet; Jehoiada; Athaliah; Jehoash",
+   "intent": {
+    "withinSection": "The house of Ahab is cut off in Israel and in Judah (9:7-10; 10:10-11; 11:1-20), and the Davidic line survives in one child.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Fulfils Elijah's words of 1 Kgs 21:19-24 (stated 9:26,36; 10:10,17)."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S9",
+   "range": "9.1-10.36",
+   "parent": "2Kgs.S8",
+   "boundaryWording": "closes 10.36 עֶשְׂרִים וּשְׁמֹנֶה־שָׁנָה בְּשֹׁמְרוֹן",
+   "speakers": "narrator; Jehu; YHWH (10:30)",
+   "intent": {
+    "withinSection": "Jehu, anointed by YHWH's word, destroys Ahab's house and Baal from Israel, yet does not depart from Jeroboam's sins (10:28-31).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Carries out 1 Kgs 19:16-17."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S10",
+   "range": "11.1-12.22",
+   "parent": "2Kgs.S8",
+   "boundaryWording": "opens 11.1 וַעֲתַלְיָה אֵם אֲחַזְיָהוּ",
+   "speakers": "narrator; Jehoiada; Athaliah; Jehoash",
+   "intent": {
+    "withinSection": "The hidden son of David is enthroned by covenant (11:17) and repairs the house of YHWH.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S11",
+   "range": "13.1-17.41",
+   "parent": null,
+   "boundaryWording": "opens 13.1 בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ; closes 17.41 עַד הַיּוֹם הַזֶּה",
+   "speakers": "narrator; Elisha; kings; YHWH (17:35-39 rehearsed)",
+   "intent": {
+    "withinSection": "Israel, persisting in Jeroboam's sins despite YHWH's mercies (13:4-5,23; 14:26-27), is removed from his presence (17:18,23).",
+    "towardFirstAudience": "Inferred from 17:7-23.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S12",
+   "range": "13.1-13.25",
+   "parent": "2Kgs.S11",
+   "boundaryWording": "closes 13.25 וַיָּשֶׁב אֶת־עָרֵי יִשְׂרָאֵל",
+   "speakers": "narrator; Elisha; Joash",
+   "intent": {
+    "withinSection": "YHWH relieves Israel under Hazael for his covenant's sake (13:4-5,23); Elisha's last word sets the measure of victory.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S13",
+   "range": "14.1-14.29",
+   "parent": "2Kgs.S11",
+   "boundaryWording": "closes 14.29 וַיִּמְלֹךְ זְכַרְיָה בְנוֹ תַּחְתָּיו",
+   "speakers": "narrator; Amaziah; Jehoash",
+   "intent": {
+    "withinSection": "Judah's pride is humbled by Israel; Israel is saved through Jeroboam because YHWH had not said he would blot out its name (14:26-27).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S14",
+   "range": "15.1-15.38",
+   "parent": "2Kgs.S11",
+   "boundaryWording": "closes 15.38 וַיִּמְלֹךְ אָחָז בְּנוֹ תַּחְתָּיו",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": "Israel's throne passes by conspiracy after Jehu's fourth generation (15:12); Assyria begins to exile the north (15:29).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S15",
+   "range": "16.1-16.20",
+   "parent": "2Kgs.S11",
+   "boundaryWording": "closes 16.20 וַיִּמְלֹךְ חִזְקִיָּהוּ בְנוֹ תַּחְתָּיו",
+   "speakers": "narrator; Ahaz",
+   "intent": {
+    "withinSection": "Ahaz walks in Israel's way, buys Assyria's help and remodels the temple on a foreign pattern.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Isa 7:1 parallels 16:5."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S16",
+   "range": "17.1-17.41",
+   "parent": "2Kgs.S11",
+   "boundaryWording": "closes 17.41 עַד הַיּוֹם הַזֶּה",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": "Samaria falls and the narrator states why (17:7 וַיְהִי כִּי־חָטְאוּ); the resettled land fears YHWH without forsaking other gods.",
+    "towardFirstAudience": "Stated: the exile is because of sin and refusal of the prophets' warning (17:13-14,23).",
+    "withinWhole": "Ahijah's word (1 Kgs 14:15-16) is fulfilled (17:23)."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S17",
+   "range": "18.1-25.30",
+   "parent": null,
+   "boundaryWording": "opens 18.1 וַיְהִי בִּשְׁנַת שָׁלֹשׁ לְהוֹשֵׁעַ; closes 25.30 כֹּל יְמֵי חַיָּו",
+   "speakers": "narrator; Hezekiah; Isaiah; Rabshakeh; Manasseh's prophets; Huldah; Josiah; kings of Babylon",
+   "intent": {
+    "withinSection": "Judah alone, despite Hezekiah's trust and Josiah's turning, is removed from YHWH's presence because of Manasseh (23:26-27; 24:3-4,20); a Davidic king survives in Babylon.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Isa 36-39 and Jer 52 parallel parts of it."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S18",
+   "range": "18.1-20.21",
+   "parent": "2Kgs.S17",
+   "boundaryWording": "closes 20.21 וַיִּמְלֹךְ מְנַשֶּׁה בְנוֹ תַּחְתָּיו",
+   "speakers": "narrator; Hezekiah; Isaiah; Rabshakeh; Sennacherib",
+   "intent": {
+    "withinSection": "Hezekiah's trust in YHWH (18:5) is tested and vindicated (19:35-37); his display to Babylon draws the word of exile (20:17-18).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Parallel Isa 36-39."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S19",
+   "range": "18.13-19.37",
+   "parent": "2Kgs.S18",
+   "boundaryWording": "opens 18.13 וּבְאַרְבַּע עֶשְׂרֵה שָׁנָה; closes 19.37 וַיִּמְלֹךְ אֵסַר־חַדֹּן בְּנוֹ תַּחְתָּיו",
+   "speakers": "narrator; Rabshakeh; Hezekiah; Isaiah; YHWH",
+   "intent": {
+    "withinSection": "Assyria's challenge to trust in YHWH is answered by YHWH for his sake and David's (19:34), that the kingdoms may know he alone is God (19:19).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S20",
+   "range": "21.1-21.26",
+   "parent": "2Kgs.S17",
+   "boundaryWording": "closes 21.26 וַיִּמְלֹךְ יֹאשִׁיָּהוּ בְנוֹ תַּחְתָּיו",
+   "speakers": "narrator; YHWH by his prophets",
+   "intent": {
+    "withinSection": "Manasseh's evil, exceeding the Amorites' (21:11), seals the coming disaster on Jerusalem.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": ""
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S21",
+   "range": "22.1-23.30",
+   "parent": "2Kgs.S17",
+   "boundaryWording": "opens 22.1 בֶּן־שְׁמֹנֶה שָׁנָה יֹאשִׁיָּהוּ; closes 23.30 וַיַּמְלִיכוּ אֹתוֹ תַּחַת אָבִיו",
+   "speakers": "narrator; Hilkiah; Shaphan; Josiah; Huldah; YHWH",
+   "intent": {
+    "withinSection": "Josiah turns to YHWH by the found book with unmatched wholeness (23:25), yet YHWH does not turn from his anger (23:26).",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Deut 6:5 wording in 23:25; 1 Kgs 13:2 fulfilled in 23:16."
+   },
+   "relations": []
+  },
+  {
+   "id": "2Kgs.S22",
+   "range": "23.31-25.30",
+   "parent": "2Kgs.S17",
+   "boundaryWording": "opens 23.31 בֶּן־עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה יְהוֹאָחָז; closes 25.30",
+   "speakers": "narrator; Gedaliah",
+   "intent": {
+    "withinSection": "Judah's last kings do evil; YHWH casts Judah from his presence (24:20); the city and house are burned; the remnant flees to Egypt; Jehoiachin is raised in Babylon.",
+    "towardFirstAudience": "Inferred.",
+    "withinWhole": "Parallel Jer 52; 39-41."
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.1.2b",
+    "2Kgs.1.5a",
+    "2Kgs.1.13a"
+   ],
+   "points": [
+    {
+     "ref": "1.3",
+     "wording": "הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל אַתֶּם הֹלְכִים לִדְרֹשׁ בְּבַעַל זְבוּב"
+    },
+    {
+     "ref": "1.6",
+     "wording": "הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל אַתָּה שֹׁלֵחַ לִדְרֹשׁ בְּבַעַל זְבוּב"
+    },
+    {
+     "ref": "1.16",
+     "wording": "הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל לִדְרֹשׁ בִּדְבָרוֹ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.2.1a"
+   ],
+   "points": [
+    {
+     "ref": "2.2",
+     "wording": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ"
+    },
+    {
+     "ref": "2.4",
+     "wording": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ"
+    },
+    {
+     "ref": "2.6",
+     "wording": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ"
+    },
+    {
+     "ref": "4.30",
+     "wording": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.2.11a",
+    "2Kgs.13.14b"
+   ],
+   "points": [
+    {
+     "ref": "2.12",
+     "wording": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו"
+    },
+    {
+     "ref": "13.14",
+     "wording": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Kgs.2.11a",
+    "2Kgs.13.14b"
+   ],
+   "points": [
+    {
+     "ref": "2.12",
+     "wording": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו"
+    },
+    {
+     "ref": "13.14",
+     "wording": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו"
+    }
+   ],
+   "status": "observation",
+   "note": "The same cry marks the start of Elisha's ministry (Elijah's departure) and its end (Elisha's last illness); that it is meant to frame the ministry is inference."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Kgs.7.1a",
+    "2Kgs.7.16a"
+   ],
+   "points": [
+    {
+     "ref": "7.1",
+     "wording": "סְאָה־סֹלֶת בְּשֶׁקֶל וְסָאתַיִם שְׂעֹרִים בְּשֶׁקֶל"
+    },
+    {
+     "ref": "7.2",
+     "wording": "הִנְּכָה רֹאֶה בְּעֵינֶיךָ וּמִשָּׁם לֹא תֹאכֵל"
+    },
+    {
+     "ref": "7.16",
+     "wording": "וַיְהִי סְאָה־סֹלֶת בְּשֶׁקֶל וְסָאתַיִם שְׂעֹרִים בְּשֶׁקֶל כִּדְבַר יְהוָה"
+    },
+    {
+     "ref": "7.19",
+     "wording": "הִנְּךָ רֹאֶה בְּעֵינֶיךָ וּמִשָּׁם לֹא תֹאכֵל"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.13.1a",
+    "2Kgs.13.10a",
+    "2Kgs.14.23a",
+    "2Kgs.15.8a",
+    "2Kgs.15.17a",
+    "2Kgs.15.23a",
+    "2Kgs.15.27a"
+   ],
+   "points": [
+    {
+     "ref": "13.2",
+     "wording": "וַיֵּלֶךְ אַחַר חַטֹּאת יָרָבְעָם בֶּן־נְבָט אֲשֶׁר־הֶחֱטִיא אֶת־יִשְׂרָאֵל לֹא־סָר מִמֶּנָּה"
+    },
+    {
+     "ref": "13.11",
+     "wording": "לֹא סָר מִכָּל־חַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    },
+    {
+     "ref": "14.24",
+     "wording": "לֹא סָר מִכָּל־חַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    },
+    {
+     "ref": "15.9",
+     "wording": "לֹא סָר מֵחַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    },
+    {
+     "ref": "15.18",
+     "wording": "לֹא סָר מֵעַל חַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    },
+    {
+     "ref": "15.24",
+     "wording": "לֹא סָר מֵחַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    },
+    {
+     "ref": "15.28",
+     "wording": "לֹא סָר מִן־חַטֹּאות יָרָבְעָם בֶּן־נְבָט"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.12.1a",
+    "2Kgs.14.1a",
+    "2Kgs.15.1a",
+    "2Kgs.15.32a"
+   ],
+   "points": [
+    {
+     "ref": "12.4",
+     "wording": "רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת"
+    },
+    {
+     "ref": "14.4",
+     "wording": "רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת"
+    },
+    {
+     "ref": "15.4",
+     "wording": "רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת"
+    },
+    {
+     "ref": "15.35",
+     "wording": "רַק הַבָּמוֹת לֹא סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.15.8a",
+    "2Kgs.15.13a",
+    "2Kgs.15.23a",
+    "2Kgs.15.27a"
+   ],
+   "points": [
+    {
+     "ref": "15.10",
+     "wording": "וַיִּקְשֹׁר עָלָיו ... וַיְמִיתֵהוּ וַיִּמְלֹךְ תַּחְתָּיו"
+    },
+    {
+     "ref": "15.14",
+     "wording": "וַיְמִיתֵהוּ וַיִּמְלֹךְ תַּחְתָּיו"
+    },
+    {
+     "ref": "15.25",
+     "wording": "וַיִּקְשֹׁר עָלָיו ... וַיְמִיתֵהוּ וַיִּמְלֹךְ תַּחְתָּיו"
+    },
+    {
+     "ref": "15.30",
+     "wording": "וַיִּקְשָׁר־קֶשֶׁר ... וַיְמִיתֵהוּ וַיִּמְלֹךְ תַּחְתָּיו"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "2Kgs.13.22a",
+    "2Kgs.17.19a",
+    "2Kgs.24.17a"
+   ],
+   "points": [
+    {
+     "ref": "13.23",
+     "wording": "וְלֹא־הִשְׁלִיכָם מֵעַל־פָּנָיו עַד־עָתָּה"
+    },
+    {
+     "ref": "17.20",
+     "wording": "עַד אֲשֶׁר הִשְׁלִיכָם מִפָּנָיו"
+    },
+    {
+     "ref": "24.20",
+     "wording": "עַד־הִשְׁלִכוֹ אֹתָם מֵעַל פָּנָיו"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Kgs.17.21a",
+    "2Kgs.25.18a"
+   ],
+   "points": [
+    {
+     "ref": "17.23",
+     "wording": "וַיִּגֶל יִשְׂרָאֵל מֵעַל אַדְמָתוֹ"
+    },
+    {
+     "ref": "25.21",
+     "wording": "וַיִּגֶל יְהוּדָה מֵעַל אַדְמָתוֹ"
+    }
+   ],
+   "status": "finding",
+   "note": "Same clause with Israel and Judah exchanged; that the two exiles are deliberately paired is supported further by 17:18-19 and 23:27 (כַּאֲשֶׁר הֲסִרֹתִי אֶת־יִשְׂרָאֵל)."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "2Kgs.10.32a",
+    "2Kgs.15.36a"
+   ],
+   "points": [
+    {
+     "ref": "10.32",
+     "wording": "בַּיָּמִים הָהֵם הֵחֵל יְהוָה לְקַצּוֹת בְּיִשְׂרָאֵל"
+    },
+    {
+     "ref": "15.37",
+     "wording": "בַּיָּמִים הָהֵם הֵחֵל יְהוָה לְהַשְׁלִיחַ בִּיהוּדָה"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated formula naming YHWH as the one who begins foreign pressure, first on Israel, then on Judah."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "2Kgs.18.5a",
+    "2Kgs.23.24a"
+   ],
+   "points": [
+    {
+     "ref": "18.5",
+     "wording": "וְאַחֲרָיו לֹא־הָיָה כָמֹהוּ בְּכֹל מַלְכֵי יְהוּדָה וַאֲשֶׁר הָיוּ לְפָנָיו"
+    },
+    {
+     "ref": "23.25",
+     "wording": "וְכָמֹהוּ לֹא־הָיָה לְפָנָיו מֶלֶךְ ... וְאַחֲרָיו לֹא־קָם כָּמֹהוּ"
+    }
+   ],
+   "status": "finding",
+   "note": "Two incomparability statements on different grounds: trust (בָּטָח, 18:5) and turning to YHWH by the Torah of Moses (23:25)."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "2Kgs.12.10a",
+    "2Kgs.12.14a",
+    "2Kgs.22.3a"
+   ],
+   "points": [
+    {
+     "ref": "12.12",
+     "wording": "עֹשֵׂי הַמְּלָאכָה הַמֻּפְקָדִים בֵּית יְהוָה"
+    },
+    {
+     "ref": "12.16",
+     "wording": "כִּי בֶאֱמֻנָה הֵם עֹשִׂים"
+    },
+    {
+     "ref": "22.5",
+     "wording": "עֹשֵׂי הַמְּלָאכָה הַמֻּפְקָדִים בבית יְהוָה"
+    },
+    {
+     "ref": "22.7",
+     "wording": "כִּי בֶאֱמוּנָה הֵם עֹשִׂים"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "2Kgs.8.16a",
+    "2Kgs.19.32a",
+    "2Kgs.20.4a"
+   ],
+   "points": [
+    {
+     "ref": "8.19",
+     "wording": "לְמַעַן דָּוִד עַבְדּוֹ"
+    },
+    {
+     "ref": "19.34",
+     "wording": "לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי"
+    },
+    {
+     "ref": "20.6",
+     "wording": "לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated reason for sparing Judah and Jerusalem."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "2Kgs.1.2b",
+    "2Kgs.22.11a"
+   ],
+   "points": [
+    {
+     "ref": "1.2",
+     "wording": "לְכוּ דִרְשׁוּ בְּבַעַל זְבוּב"
+    },
+    {
+     "ref": "22.13",
+     "wording": "לְכוּ דִרְשׁוּ אֶת־יְהוָה"
+    }
+   ],
+   "status": "observation",
+   "note": "Same imperative pair; a king inquiring of Baal-zebub near the book's start and a king inquiring of YHWH near its end. Whether this frames the book is not shown by the wording alone."
+  }
+ ]
+}

@@ -1,0 +1,918 @@
+{
+ "book": "Song",
+ "name": "Song of Songs",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Song 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+1%3A1&version=NASB",
+   "states": "'The Song of Songs, which is Solomon's' (shir ha-shirim asher li-shlomo).",
+   "bearing": "The heading. The preposition le- may mean 'by', 'for', 'belonging to' or 'concerning' Solomon; the heading uses the relative asher, while the body of the Song uses the short relative she- throughout (an observation on the Hebrew text, carried as inference about the heading's relation to the poems)."
+  },
+  {
+   "ref": "Song 1:5",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+1%3A5&version=NASB",
+   "states": "'I am black but lovely, O daughters of Jerusalem, Like the tents of Kedar, Like the curtains of Solomon.'",
+   "bearing": "Solomon named in a simile; the 'daughters of Jerusalem' are addressed."
+  },
+  {
+   "ref": "Song 3:7",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+3%3A7&version=NASB",
+   "states": "3:7-11: 'Behold, it is the traveling couch of Solomon'; 'King Solomon has made for himself a sedan chair (appiryon)'; 'Go forth, O daughters of Zion, And gaze on King Solomon with the crown With which his mother has crowned him On the day of his wedding'.",
+   "bearing": "Solomon as a figure within the poem; the word appiryon (3:9) is discussed as a possible loanword."
+  },
+  {
+   "ref": "Song 8:11",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+8%3A11&version=NASB",
+   "states": "8:11-12: 'Solomon had a vineyard at Baal-hamon ... My very own vineyard is at my disposal; The thousand shekels are for you, Solomon.'",
+   "bearing": "Solomon spoken of in the third person and addressed, apparently by another speaker; bears on whether Solomon is the speaker or a subject."
+  },
+  {
+   "ref": "Song 1:4",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+1%3A4&version=NASB",
+   "states": "'The king has brought me into his chambers'; also 1:12; 7:5.",
+   "bearing": "An unnamed 'king' within the poems."
+  },
+  {
+   "ref": "Song 2:7",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+2%3A7&version=NASB",
+   "states": "'I adjure you, O daughters of Jerusalem ... That you do not arouse or awaken my love Until she pleases' (repeated 3:5; 8:4).",
+   "bearing": "Refrain addressed to the daughters of Jerusalem: the internal addressees of the poems."
+  },
+  {
+   "ref": "Song 4:13",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+4%3A13&version=NASB",
+   "states": "'Your shoots are an orchard (pardes) of pomegranates.'",
+   "bearing": "pardes is generally identified as a Persian loanword; its dating significance is contested (see scholarship)."
+  },
+  {
+   "ref": "Song 6:4",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+6%3A4&version=NASB",
+   "states": "'You are as beautiful as Tirzah, my darling, As lovely as Jerusalem.'",
+   "bearing": "Tirzah, capital of the northern kingdom before Omri moved it to Samaria (1 Kgs 16:23-24), is paired with Jerusalem; the pairing is used in dating arguments whose named holders have not been secured (see unresolved)."
+  },
+  {
+   "ref": "Song 8:6",
+   "link": "https://www.biblegateway.com/passage/?search=Song+of+Songs+8%3A6&version=NASB",
+   "states": "'For love is as strong as death ... Its flashes are flashes of fire, The very flame of the LORD (shalhevetyah).'",
+   "bearing": "The only possible occurrence of the divine name in the book (as a suffix); its reading is debated."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1Kgs 4:32",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A32&version=NASB",
+   "states": "Solomon 'spoke 3,000 proverbs, and his songs were 1,005'.",
+   "bearing": "Credits Solomon with songs; does not name the Song of Songs."
+  },
+  {
+   "ref": "1Kgs 16:24",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+16%3A24&version=NASB",
+   "states": "Omri bought the hill of Samaria and built the city, moving the capital from Tirzah (16:23).",
+   "bearing": "Tirzah was the capital of the northern kingdom until Omri moved it to Samaria (1 Kgs 16:23-24). Song 6:4 pairs Tirzah with Jerusalem; the pairing is used in arguments for a date when Tirzah was still prominent, but no named holder of that argument has been secured, so it is recorded as an open question, not as evidence."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a (baraita)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.'",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote Psalms; Moses wrote his book, the portion of Balaam and Job; Samuel wrote his book, Judges and Ruth; Hezekiah and his colleagues wrote Isaiah, Proverbs, Song of Songs and Ecclesiastes; Jeremiah wrote his book, Kings and Lamentations.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions)",
+   "tier": 5,
+   "date": "Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)",
+   "states": "R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School of Hillel. R. Simeon ben Azzai: a tradition from the seventy-two elders that on the day Eleazar ben Azariah was appointed it was decided that both defile the hands. R. Akiva: 'No one in Israel disputed about Song of Songs'; 'all the Writings are holy, but Song of Songs is the Holy of Holies'; any dispute concerned only Ecclesiastes. R. Johanan ben Joshua: the sages disputed and so decided.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=6798",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.38-41",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named.",
+   "direct_or_inference": "Direct as to a group of four books of hymns and precepts; which books are meant is an inference",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 8.44",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Solomon 'composed books of odes and songs a thousand and five'.",
+   "direct_or_inference": "Direct (paraphrasing 1 Kgs 4:32; does not name the Song of Songs)",
+   "link": "https://lexundria.com/j_aj/8.44-49/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "'The Song of Songs (not, as some suppose, Songs of Songs), Sir Hassirim'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170",
+   "states": "Lists 'Ecclesiastes, Song of Songs, Job'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately.",
+   "direct_or_inference": "Direct",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Qumran manuscripts of the Song (4QCant a-c; 6QCant)",
+   "tier": 2,
+   "date": "dates not secured in Pass 1",
+   "states": "Cave 4 copies of the Song: 4QCant-a (4Q106), Song 3:4-5, 7-11; 4:1-7; 6:11?-12; 7:1-7, Herodian; 4QCant-b (4Q107), parts of Song 2-5, Herodian; 4QCant-c (4Q108), Song 3:7-8, Hellenistic-Roman. 6QCant and the reported abbreviation of the text are not confirmed by this page.",
+   "direct_or_inference": "Direct as to the copies; dates and contents not verified",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+   "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 6QCant not covered by this page"
+  },
+  {
+   "witness": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya)",
+   "tier": 5,
+   "date": "tannaitic; Tosefta compiled c. AD 250-300 (conventional; not verified)",
+   "states": "the Song of Songs defiles the hands because it was spoken by the Holy Spirit, whereas Ecclesiastes does not, because it is Solomon's own wisdom.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.)",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=8331",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Hippolytus, Commentary on the Song of Songs",
+   "tier": 4,
+   "date": "early 3rd century AD (reported)",
+   "states": "Fragments of Hippolytus on the Song of Songs survive and are translated in ANF V ('Fragments from the Scriptural Commentaries of Hippolytus', section 'On the Song of Songs'); the claim that it is the earliest surviving Christian commentary on the Song is not stated on the page.",
+   "direct_or_inference": "Not yet assessed",
+   "link": "https://www.newadvent.org/fathers/0502.htm",
+   "verified": "fetched; New Advent, ANF V 'Fragments from the Scriptural Commentaries of Hippolytus' (section 'On the Song of Songs' listed; its text not quoted)"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "First Temple (Solomonic-era) setting: the spices of 4:12-14 reflect trade through Judaea in Solomon's time, setting the Song 'squarely in the First Temple period'; Greek origins proposed for appiryon (3:9) and talpiyyot (4:4) judged unlikely; if pardes is Persian 'it would necessitate post-exilic dating', but a shared non-Persian origin with Greek paradeisos is judged more likely.",
+   "holders": "Chaim Rabin (1973), as reported by Peter J. Leithart (First Things, 2012)",
+   "basis": "Trade goods (spices), loanword analysis; comparison with Tamil poetry.",
+   "tier": 6,
+   "link": "https://firstthings.com/dating-the-song/",
+   "verified": "fetched"
+  },
+  {
+   "position": "A linguistic parallel does not by itself show the direction of borrowing; Greeks and Persians may have borrowed from Hebrew or a common source.",
+   "holders": "Peter J. Leithart (2012)",
+   "basis": "Methodological argument about loanwords.",
+   "tier": 6,
+   "link": "https://firstthings.com/dating-the-song/",
+   "verified": "fetched"
+  },
+  {
+   "position": "pardes is a Persian loanword shared by Song 4:13, Eccl 2:5 and Neh 2:8 (in a study arguing a Persian-period date for Ecclesiastes).",
+   "holders": "Brian Fiu Kolia (Word & World 43, 2023), citing Crenshaw",
+   "basis": "Comparative lexicography; Xenophon's Greek paradeisos.",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Linguistic dating of biblical books by late-Hebrew features is methodologically unreliable; early and late features coexist across the corpus.",
+   "holders": "I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008)",
+   "basis": "Distributional analysis of early and late linguistic features.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3398",
+   "verified": "fetched; essay by the three authors on The Bible and Interpretation (July 2010) summarising their 2008 Equinox book of the same name"
+  },
+  {
+   "position": "Post-exilic (Persian or Hellenistic) dating on linguistic grounds (pardes; consistent she-; Aramaisms).",
+   "holders": "Named holders not secured in Pass 1",
+   "basis": "Linguistic features; nothing is attributed to a named scholar here.",
+   "tier": 6,
+   "link": "https://www.biblicaltraining.org/library/song-of-songs",
+   "verified": "fetched; reference article (BiblicalTraining Encyclopedia, 'Song of Songs', unsigned) confirming the position but naming no holder"
+  }
+ ],
+ "conflicts": [
+  "The heading (1:1) reads 'which is Solomon's'; within the poems Solomon is mostly spoken about or addressed in the third person (3:7-11; 8:11-12). Whether the heading claims authorship, dedication or subject is not settled by the text.",
+  "Baba Bathra 15a: 'Hezekiah and his colleagues wrote' the Song; the heading names Solomon. Recorded side by side.",
+  "Mishnah Yadayim 3:5: R. Jose reports a dispute about the Song's status; R. Akiva denies that anyone in Israel disputed it and calls it 'the Holy of Holies'. The Mishnah preserves both statements.",
+  "pardes (4:13) taken as Persian implies a post-exilic date (Rabin's concession); Rabin and Leithart argue for a non-Persian or shared origin and a First Temple setting. Young, Rezetko and Ehrensvard dispute the use of language for dating at all.",
+  "The Song is not quoted or named anywhere else in the canon (including the NT) on the searchable texts in Pass 1 (the local 2 Esdras text is empty; candidate allusions in 2 Esd 5:24-26 are unexamined); its canonical status is attested only by later witnesses (Josephus by inference, Mishnah, Melito, Origen)."
+ ],
+ "author": {
+  "summary": "Heading 'which is Solomon's' (1:1; sense of le- ambiguous); Baba Bathra 15a: Hezekiah and his colleagues; author Not established",
+  "detail": "The heading assigns the Song to Solomon with the preposition le-, which can mean 'by', 'for', 'belonging to' or 'about'. Solomon appears inside the poems chiefly as a figure spoken of or addressed (1:5; 3:7-11; 8:11-12); the principal voices are a woman, a man and the daughters of Jerusalem. No other canonical text names the Song or its author; 1 Kgs 4:32 (and Josephus, Ant. 8.44) credit Solomon with 1,005 songs without naming this one. Baba Bathra 15a states that Hezekiah and his colleagues wrote the Song. Finding: author Not established; Solomonic authorship rests on one reading of the heading; the Hezekiah attribution is rabbinic (Jewish tradition)."
+ },
+ "composition_date": {
+  "summary": "Not established; proposals from Solomon's reign (heading; Rabin) through Hezekiah (Baba Bathra) to the post-exilic period (pardes); earliest secured attestation: Mishnah Yadayim 3:5 (late 1st c. AD)",
+  "detail": "The book gives no date. Its heading names Solomon (c. 970-931 BC, conventional). Rabin (1973) argued a First Temple setting from trade goods; the Persian loanword pardes (4:13), if Persian, implies a post-exilic date, which Rabin conceded as the consequence and contested as the derivation. Baba Bathra 15a's 'Hezekiah and his colleagues' would place a writing or editing stage in the late 8th-early 7th century BC. The latest secure terminus obtained in Pass 1 is the debate recorded in Mishnah Yadayim 3:5, set at the appointment of Eleazar ben Azariah (late 1st century AD); the Qumran copies would give an earlier terminus, but their dates were not verified. Named holders of Persian or Hellenistic dating were not secured in Pass 1."
+ },
+ "original_audience": {
+  "summary": "Not established; internal addressees are the 'daughters of Jerusalem' (2:7; 3:5; 5:8; 8:4) and 'friends' (5:1)",
+  "detail": "The Song names no reader. Within the poems, the woman addresses the daughters of Jerusalem (1:5; 2:7; 3:5; 5:8, 16; 8:4) and the lovers address each other; 'friends' are addressed in 5:1. These are dramatis personae, not a stated readership. If the heading denotes Solomonic authorship, the first audience would be Solomon's court (inference); if Baba Bathra's attribution is followed, Hezekiah's circle (inference). Later readers include those who debated its status (Mishnah Yadayim 3:5) and those who read it allegorically (e.g. R. Akiva's 'Holy of Holies'); these are recorded as later reception.",
+  "basis": "direct for internal addressees (2:7 etc.); first audience is inference"
+ },
+ "purpose_then": {
+  "summary": "No purpose clause; the poems celebrate the love of a woman and a man, with a refrain not to arouse love until it pleases (2:7; 3:5; 8:4) and a statement of love's strength (8:6-7)",
+  "detail": "The Song states no purpose. Its recurring adjuration to the daughters of Jerusalem not to 'arouse or awaken love until she pleases' (2:7; 3:5; 8:4) and its declaration that love is 'strong as death' and cannot be bought (8:6-7) are the closest it comes to stated teaching. Whether the poems were composed as love lyrics, as wedding songs (cf. 3:11), or with a figurative sense is not stated in the text; the allegorical readings of later Jewish and Christian interpreters are reception, not testimony."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication: on the searchable texts the Song is not quoted or named elsewhere in the canon; its position is attested only by later lists",
+  "detail": "No other canonical book quotes, names or clearly alludes to the Song on the searchable texts gathered in Pass 1 (the local 2 Esdras text is empty, and candidate allusions in 2 Esd 5:24-26 remain unexamined). Its positioning is attested only by later witnesses: after Ecclesiastes in Baba Bathra's order of the Writings; among the Solomonic books in Melito's list; as 'Sir Hassirim' in Origen's list. Josephus' 'four books' of hymns and precepts may include it (inference). The canon itself gives no explicit indication of its function within the whole."
+ },
+ "certainty": [
+  {
+   "claim": "The heading associates the Song with Solomon.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Solomon wrote the Song.",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference from one reading of 1:1",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Hezekiah and his colleagues wrote it.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Direct (Baba Bathra), no support in scripture",
+   "confidence": "Low"
+  },
+  {
+   "claim": "pardes is a Persian loanword implying a post-exilic date.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "The Song's status was debated in the late 1st century AD.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Direct (Mishnah Yadayim 3:5), with Akiva denying any dispute",
+   "confidence": "High as a record of opinions"
+  },
+  {
+   "claim": "Date of composition.",
+   "tiers": "scripture; early versions and Jewish tradition; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Secure named scholarship for Persian or Hellenistic dating (e.g. standard commentaries) and for the linguistic argument from consistent she-, with links.",
+  "Dates and textual character of 4QCant a-c and 6QCant (DJD / Tov), with links.",
+  "Origin of appiryon (3:9) and talpiyyot (4:4): gather named lexical positions.",
+  "Reading of shalhevetyah (8:6) as a divine name: named positions.",
+  "Search the deuterocanon and NT for any allusion to the Song (none found in Pass 1); if none, state the negative with the method used.",
+  "Tosefta Sanhedrin 12:10 (Akiva against singing the Song as a secular song) and the Targum of Song: locate and cite.",
+  "Origen's Commentary and Homilies on the Song (early Christian writers) as early Christian reception: locate and cite.",
+  "Tosefta Yadayim 2:14 and Hippolytus' Commentary on the Song (both reported by the auditor): locate texts, quote, and set 'verified'. The shared search budget was exhausted on 2026-12-11.",
+  "Candidate allusions in 2 Esd 5:24-26 ('one lily', 'one dove'; cf. Song 2:2; 6:9), reported by the auditor; the project's local 2Esd text is empty, so check it in NRSVUE and argue or reject the link.",
+  "Song 6:4 (Tirzah paired with Jerusalem): secure a named holder of the dating argument, with a link, or drop the argument."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Setting the text names: King Solomon (3:7-11; 8:11-12), within poems that may or may not intend a historical setting. Years are conventional (analyst's reckoning). One reading takes the poems as lyric without a historical setting, so the lane is open.",
+   "positions": [
+    {
+     "label": "Solomon's reign, as named within the poems (3:7-11; 8:11-12); years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Lyric poems without a historical setting (one reading)",
+     "from": null,
+     "to": null,
+     "tiers": "scripture (inference)"
+    }
+   ]
+  },
+  "written": {
+   "from": -970,
+   "to": 100,
+   "basis": "Not established. Envelope of positions from Solomon's reign (one reading of the heading) to a post-exilic position whose upper bound is closed by the earliest secured attestation, the debate in Mishnah Yadayim 3:5 (c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1.",
+   "positions": [
+    {
+     "label": "Solomon, by one reading of 1:1; years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture"
+    },
+    {
+     "label": "First Temple period (Rabin 1973)",
+     "from": -970,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah)",
+     "from": -715,
+     "to": -686,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Post-exilic, if pardes is Persian (Rabin's stated consequence; named holders not secured). Upper bound: earliest attestation, the debate recorded in Mishnah Yadayim 3:5 (set at Eleazar ben Azariah's appointment), c. AD 100",
+     "from": -538,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -970,
+   "to": 100,
+   "basis": "Not established. The read lane mirrors the written positions. The sages' debate in Mishnah Yadayim 3:5 is attestation, recorded under timeline.attested, not first reception.",
+   "positions": [
+    {
+     "label": "Solomon's court, if Solomonic (inference); years: analyst's reckoning",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "First Temple audience (Rabin 1973)",
+     "from": -970,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hezekiah's circle, if Baba Bathra 15a is followed (inference); years: analyst's reckoning",
+     "from": -715,
+     "to": -686,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Post-exilic audience, if pardes is Persian (named holders not secured); upper bound as for the written position (c. AD 100)",
+     "from": -538,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 100,
+   "witness": "Mishnah Yadayim 3:5: debate over the Song's status set at Eleazar ben Azariah's appointment (late 1st century AD). Qumran copies (4QCant a-c; 6QCant) are earlier but were not dated in Pass 1."
+  }
+ },
+ "books_json": {
+  "author": "Heading 'which is Solomon's' (1:1; sense ambiguous); Baba Bathra 15a: Hezekiah and colleagues",
+  "certainty": "Author Contested/Unknown; date Unknown (Solomonic to post-exilic proposals); not cited elsewhere in searchable canon",
+  "basis": "Song 1:1 (asher li-shlomo), 3:7-11, 8:11-12 (Solomon spoken of), 4:13 (pardes), 6:4 (Tirzah); 1 Kgs 4:32; Baba Bathra 15a; Mishnah Yadayim 3:5 (status debated; Akiva 'Holy of Holies'); Josephus Ap 1.40; Rabin 1973 (First Temple); Young-Rezetko on linguistic dating.",
+  "audience": "Not established; internal addressees are the daughters of Jerusalem (2:7; 3:5; 8:4) and 'friends' (5:1)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions) (Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)). Source type: early versions and Jewish tradition. R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School … Evidence: Direct.",
+    "link": "https://cojs.org/?p=6798",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.44 (c. AD 93-94). Source type: first-century writers. Solomon 'composed books of odes and songs a thousand and five'. Evidence: Direct (paraphrasing 1 Kgs 4:32; does not name the Song of Songs).",
+    "link": "https://lexundria.com/j_aj/8.44-49/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'The Song of Songs (not, as some suppose, Songs of Songs), Sir Hassirim'. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Ecclesiastes, Song of Songs, Job'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of the Song (4QCant a-c; 6QCant) (dates not secured in Pass 1). Source type: material evidence. Cave 4 copies of the Song: 4QCant-a (4Q106), Song 3:4-5, 7-11; 4:1-7; 6:11?-12; 7:1-7, Herodian; 4QCant-b (4Q107), parts of Song 2-5, Herodian; 4QCant-c (4Q108), Song 3:7-8, Hellenistic-Roman. 6QCant and the reported abbreviation of the text are not confirmed … Evidence: Direct as to the copies; dates and contents not verified.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 6QCant not covered by this page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya) (tannaitic; Tosefta compiled c. AD 250-300 (conventional; not verified)). Source type: early versions and Jewish tradition. the Song of Songs defiles the hands because it was spoken by the Holy Spirit, whereas Ecclesiastes does not, because it is Solomon's own wisdom.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.) Evidence: Direct.",
+    "link": "https://cojs.org/?p=8331",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on the Song of Songs (early 3rd century AD (reported)). Source type: early Christian writers to c. AD 300. Fragments of Hippolytus on the Song of Songs survive and are translated in ANF V ('Fragments from the Scriptural Commentaries of Hippolytus', section 'On the Song of Songs'); the claim that it is the earliest surviving Christian commentary on the Song is not … Evidence: Not yet assessed.",
+    "link": "https://www.newadvent.org/fathers/0502.htm",
+    "verified": "fetched; New Advent, ANF V 'Fragments from the Scriptural Commentaries of Hippolytus' (section 'On the Song of Songs' listed; its text not quoted)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: First Temple (Solomonic-era) setting: the spices of 4:12-14 reflect trade through Judaea in Solomon's time, setting the Song 'squarely in the First Temple period'; Greek origins proposed for appiryon … Held by: Chaim Rabin (1973), as reported by Peter J. Leithart (First Things, 2012). Basis: Trade goods (spices), loanword analysis; comparison with Tamil poetry.",
+    "link": "https://firstthings.com/dating-the-song/",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: A linguistic parallel does not by itself show the direction of borrowing; Greeks and Persians may have borrowed from Hebrew or a common source. Held by: Peter J. Leithart (2012). Basis: Methodological argument about loanwords.",
+    "link": "https://firstthings.com/dating-the-song/",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: pardes is a Persian loanword shared by Song 4:13, Eccl 2:5 and Neh 2:8 (in a study arguing a Persian-period date for Ecclesiastes). Held by: Brian Fiu Kolia (Word & World 43, 2023), citing Crenshaw. Basis: Comparative lexicography; Xenophon's Greek paradeisos.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Linguistic dating of biblical books by late-Hebrew features is methodologically unreliable; early and late features coexist across the corpus. Held by: I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008). Basis: Distributional analysis of early and late linguistic features.",
+    "link": "https://bibleinterp.arizona.edu/node/3398",
+    "verified": "fetched; essay by the three authors on The Bible and Interpretation (July 2010) summarising their 2008 Equinox book of the same name"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Post-exilic (Persian or Hellenistic) dating on linguistic grounds (pardes; consistent she-; Aramaisms). Held by: Named holders not secured in Pass 1. Basis: Linguistic features; nothing is attributed to a named scholar here.",
+    "link": "https://www.biblicaltraining.org/library/song-of-songs",
+    "verified": "fetched; reference article (BiblicalTraining Encyclopedia, 'Song of Songs', unsigned) confirming the position but naming no holder"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The heading associates the Song with Solomon.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Solomon wrote the Song.: confidence Contested; Inference from one reading of 1:1; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Hezekiah and his colleagues wrote it.: confidence Low; Direct (Baba Bathra), no support in scripture; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "pardes is a Persian loanword implying a post-exilic date.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "The Song's status was debated in the late 1st century AD.: confidence High as a record of opinions; Direct (Mishnah Yadayim 3:5), with Akiva denying any dispute; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Unknown; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of events: Setting the text names: King Solomon (3:7-11; 8:11-12), within poems that may or may not intend a historical setting. Years are conventional (analyst's reckoning). One reading takes the poems as lyric without a historical setting, so the lane is open. Positions: Solomon's reign, as named within the poems (3:7-11; 8:11-12); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); Lyric poems without a historical setting (one reading) (not established; scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions from Solomon's reign (one reading of the heading) to a post-exilic position whose upper bound is closed by the earliest secured attestation, the debate in Mishnah Yadayim 3:5 (c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1. Positions: Solomon, by one reading of 1:1; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); First Temple period (Rabin 1973) (970–586 BC; modern critical scholarship); Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah) (715–686 BC; early versions and Jewish tradition); Post-exilic, if pardes is Persian (Rabin's stated consequence; named holders not secured). Upper bound: earliest attestation, the debate recorded in Mishnah Yadayim 3:5 (set at Eleazar ben Azariah's appointment), c. AD 100 (538 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. The read lane mirrors the written positions. The sages' debate in Mishnah Yadayim 3:5 is attestation, recorded under timeline.attested, not first reception. Positions: Solomon's court, if Solomonic (inference); years: analyst's reckoning (970–931 BC; scripture (inference)); First Temple audience (Rabin 1973) (970–586 BC; modern critical scholarship); Hezekiah's circle, if Baba Bathra 15a is followed (inference); years: analyst's reckoning (715–686 BC; early versions and Jewish tradition); Post-exilic audience, if pardes is Persian (named holders not secured); upper bound as for the written position (c. AD 100) (538 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for internal addressees (2:7 etc.); first audience is inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: 970 BC – AD 100. First received: 970 BC – AD 100."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Baba Bathra 14b-15a, The Order of Scripture (COJS)",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "title": "Mishnah Yadayim 3:5: The Debate Over the Biblical Canon (COJS)",
+   "link": "https://cojs.org/?p=6798",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston, Lexundria)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 8.44-49 (Whiston, Lexundria)",
+   "link": "https://lexundria.com/j_aj/8.44-49/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito's list (Eusebius, EH 4.26), bible-researcher.com",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Peter J. Leithart, Dating the Song (First Things, 2012)",
+   "link": "https://firstthings.com/dating-the-song/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Brian Fiu Kolia, Making a Case for a Diasporic Location for Qohelet through Persian Loanwords (Word & World, 2023)",
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Linguistic Dating of Biblical Texts (Bible and Interpretation)",
+   "link": "https://bibleinterp.arizona.edu/node/3398",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "witnesses; unresolved",
+   "change": "Added Tosefta Yadayim 2:14 (tier 5) and Hippolytus' Commentary (tier 4) with verified 'none: reported by auditor, to be verified'.",
+   "reason": "The proposed witnesses rest on the auditor's prior knowledge and could not be verified (search budget exhausted)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "function_in_corpus; conflicts[4]; unresolved",
+   "change": "Negative claim qualified as 'on the searchable texts'; 2 Esd 5:24-26 added to unresolved.",
+   "reason": "The local 2 Esdras text is empty, so the search could not have found an allusion there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[1].bearing; internal_testimony[7].bearing; unresolved",
+   "change": "Bearing of 1 Kgs 16:23-24 on Song 6:4 stated; the dating argument marked as without a secured holder and carried to unresolved.",
+   "reason": "The bearing was unstated and the argument was attributed to unnamed interpreters."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor); corpus-wide dating rule 3b",
+   "field": "timeline.written.positions[4]",
+   "change": "The Mishnah Yadayim terminus (80..100) removed as a composition position and used instead, labelled, to close the open upper bound of the post-exilic position (-538..100).",
+   "reason": "A terminus ad quem attests the book's existence and is not a proposed composition date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3c",
+   "field": "timeline.read.positions",
+   "change": "Removed 'Sages debating its status' (attestation); read positions now mirror the written positions; attestation moved to timeline.attested.",
+   "reason": "Attestation is not reception by the first audience."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "author.detail; certainty[2]; unresolved[6]; tiers fields",
+   "change": "Bare tier numbers replaced by tier names (three prose strings and 16 tiers fields).",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.then.from/to",
+   "change": "-970..-931 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[8].link",
+   "change": "link attached: https://cojs.org/?p=8331; verified 'none: reported by auditor, to be verified' -> 'fetched'",
+   "reason": "Opened (COJS, Tosefta Yadayim 2:14, after L. H. Schiffman, Texts and Traditions): R. Simeon b. Menasya holds that the Song of Songs defiles the hands because it was said under divine inspiration, while Ecclesiastes does not, since it is 'only the wisdom of Solomon'. Supports the auditor's report; caveat removed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search; page bearing that title returned by search, not opened; the summary of the position is the analyst's prior knowledge\" -> \"fetched; essay by the three authors on The Bible and Interpretation (July 2010) summarising their 2008 Equinox book of the same name\"",
+   "reason": "Young, Rezetko and Ehrensvärd argue that Early and Late Biblical Hebrew are 'co-existing styles' and that 'the biblical texts seem not to reflect this chronology in a way that makes any kind of linguistic dating' possible, which supports the stated position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4\"",
+   "reason": "The list confirms three Cave 4 copies of the Song with their contents and dates; the claim that some abbreviate the text is not addressed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none: no link located in Pass 1 (search budget exhausted); statement from the analyst's prior knowledge, to be verified in Pass 2\" -> \"fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 6QCant not covered by this page\"",
+   "reason": "The list confirms three Cave 4 copies of the Song with their contents and dates; the claim that some abbreviate the text is not addressed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].states",
+   "change": "\"Copies of the Song among the scrolls; some reportedly abbreviate the text.\" -> \"Cave 4 copies of the Song: 4QCant-a (4Q106), Song 3:4-5, 7-11; 4:1-7; 6:11?-12; 7:1-7, Herodian; 4QCant-b (4Q107), parts of Song 2-5, Herodian; 4QCant-c (4Q108), Song 3:7-8, Hellenistic-Roman. 6QCant and the reported abbreviation of the text are not confirmed by this page.\"",
+   "reason": "The list gives these contents and dates; it says nothing about abbreviation and does not cover Cave 6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/0502.htm\"",
+   "reason": "New Advent's ANF fragments of Hippolytus include a section on the Song of Songs; the priority claim is not confirmed there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; New Advent, ANF V 'Fragments from the Scriptural Commentaries of Hippolytus' (section 'On the Song of Songs' listed; its text not quoted)\"",
+   "reason": "New Advent's ANF fragments of Hippolytus include a section on the Song of Songs; the priority claim is not confirmed there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].states",
+   "change": "\"Reported by the auditor as the earliest surviving Christian commentary on the Song; content not yet opened.\" -> \"Fragments of Hippolytus on the Song of Songs survive and are translated in ANF V ('Fragments from the Scriptural Commentaries of Hippolytus', section 'On the Song of Songs'); the claim that it is the earliest surviving Christian commentary on the Song is not stated on the page.\"",
+   "reason": "The page lists a section 'On the Song of Songs' among Hippolytus' commentary fragments; nothing on the page addresses priority."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].link",
+   "change": "null -> \"https://www.biblicaltraining.org/library/song-of-songs\"",
+   "reason": "The article states that 'Many critical scholars date the Song much later, in the Persian period or in the Hellenistic period' and that 'Their main argument is linguistic', citing the relative še- throughout, Persian pardēs and possibly Greek ʾappiryôn; it names no scholar, so the holders remain 'not secured' as the entry already says (a First Things essay by P. J. Leithart, also opened, cites only C. Rabin for an early date)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"none: not located in Pass 1\" -> \"fetched; reference article (BiblicalTraining Encyclopedia, 'Song of Songs', unsigned) confirming the position but naming no holder\"",
+   "reason": "The article states that 'Many critical scholars date the Song much later, in the Persian period or in the Hellenistic period' and that 'Their main argument is linguistic', citing the relative še- throughout, Persian pardēs and possibly Greek ʾappiryôn; it names no scholar, so the holders remain 'not secured' as the entry already says (a First Things essay by P. J. Leithart, also opened, cites only C. Rabin for an early date)."
+  }
+ ],
+ "display": {
+  "author": "Heading 'which is Solomon's' (1:1; sense of le- ambiguous); Baba Bathra 15a: Hezekiah and his colleagues; author Not established",
+  "audience": "Not established; internal addressees are the 'daughters of Jerusalem' (2:7; 3:5; 5:8; 8:4) and 'friends' (5:1)",
+  "purpose": "No purpose clause; the poems celebrate the love of a woman and a man, with a refrain not to arouse love until it pleases (2:7; 3:5; 8:4) and a statement of love's strength (8:6-7)",
+  "function": "The canon gives no explicit indication: on the searchable texts the Song is not quoted or named elsewhere in the canon; its position is attested only by later lists",
+  "dates": "Events: not established. Written: 970 BC – AD 100. First received: 970 BC – AD 100.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions) (Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)). Source type: early versions and Jewish tradition. R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School … Evidence: Direct.",
+    "link": "https://cojs.org/?p=6798",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.44 (c. AD 93-94). Source type: first-century writers. Solomon 'composed books of odes and songs a thousand and five'. Evidence: Direct (paraphrasing 1 Kgs 4:32; does not name the Song of Songs).",
+    "link": "https://lexundria.com/j_aj/8.44-49/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'The Song of Songs (not, as some suppose, Songs of Songs), Sir Hassirim'. Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Ecclesiastes, Song of Songs, Job'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of the Song (4QCant a-c; 6QCant) (dates not secured in Pass 1). Source type: material evidence. Cave 4 copies of the Song: 4QCant-a (4Q106), Song 3:4-5, 7-11; 4:1-7; 6:11?-12; 7:1-7, Herodian; 4QCant-b (4Q107), parts of Song 2-5, Herodian; 4QCant-c (4Q108), Song 3:7-8, Hellenistic-Roman. 6QCant and the reported abbreviation of the text are not confirmed … Evidence: Direct as to the copies; dates and contents not verified.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 6QCant not covered by this page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya) (tannaitic; Tosefta compiled c. AD 250-300 (conventional; not verified)). Source type: early versions and Jewish tradition. the Song of Songs defiles the hands because it was spoken by the Holy Spirit, whereas Ecclesiastes does not, because it is Solomon's own wisdom.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.) Evidence: Direct.",
+    "link": "https://cojs.org/?p=8331",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on the Song of Songs (early 3rd century AD (reported)). Source type: early Christian writers to c. AD 300. Fragments of Hippolytus on the Song of Songs survive and are translated in ANF V ('Fragments from the Scriptural Commentaries of Hippolytus', section 'On the Song of Songs'); the claim that it is the earliest surviving Christian commentary on the Song is not … Evidence: Not yet assessed.",
+    "link": "https://www.newadvent.org/fathers/0502.htm",
+    "verified": "fetched; New Advent, ANF V 'Fragments from the Scriptural Commentaries of Hippolytus' (section 'On the Song of Songs' listed; its text not quoted)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: First Temple (Solomonic-era) setting: the spices of 4:12-14 reflect trade through Judaea in Solomon's time, setting the Song 'squarely in the First Temple period'; Greek origins proposed for appiryon … Held by: Chaim Rabin (1973), as reported by Peter J. Leithart (First Things, 2012). Basis: Trade goods (spices), loanword analysis; comparison with Tamil poetry.",
+    "link": "https://firstthings.com/dating-the-song/",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: A linguistic parallel does not by itself show the direction of borrowing; Greeks and Persians may have borrowed from Hebrew or a common source. Held by: Peter J. Leithart (2012). Basis: Methodological argument about loanwords.",
+    "link": "https://firstthings.com/dating-the-song/",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: pardes is a Persian loanword shared by Song 4:13, Eccl 2:5 and Neh 2:8 (in a study arguing a Persian-period date for Ecclesiastes). Held by: Brian Fiu Kolia (Word & World 43, 2023), citing Crenshaw. Basis: Comparative lexicography; Xenophon's Greek paradeisos.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Linguistic dating of biblical books by late-Hebrew features is methodologically unreliable; early and late features coexist across the corpus. Held by: I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008). Basis: Distributional analysis of early and late linguistic features.",
+    "link": "https://bibleinterp.arizona.edu/node/3398",
+    "verified": "fetched; essay by the three authors on The Bible and Interpretation (July 2010) summarising their 2008 Equinox book of the same name"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Post-exilic (Persian or Hellenistic) dating on linguistic grounds (pardes; consistent she-; Aramaisms). Held by: Named holders not secured in Pass 1. Basis: Linguistic features; nothing is attributed to a named scholar here.",
+    "link": "https://www.biblicaltraining.org/library/song-of-songs",
+    "verified": "fetched; reference article (BiblicalTraining Encyclopedia, 'Song of Songs', unsigned) confirming the position but naming no holder"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The heading associates the Song with Solomon.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Solomon wrote the Song.: confidence Contested; Inference from one reading of 1:1; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Hezekiah and his colleagues wrote it.: confidence Low; Direct (Baba Bathra), no support in scripture; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "pardes is a Persian loanword implying a post-exilic date.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "The Song's status was debated in the late 1st century AD.: confidence High as a record of opinions; Direct (Mishnah Yadayim 3:5), with Akiva denying any dispute; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Unknown; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of events: Setting the text names: King Solomon (3:7-11; 8:11-12), within poems that may or may not intend a historical setting. Years are conventional (analyst's reckoning). One reading takes the poems as lyric without a historical setting, so the lane is open. Positions: Solomon's reign, as named within the poems (3:7-11; 8:11-12); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); Lyric poems without a historical setting (one reading) (not established; scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions from Solomon's reign (one reading of the heading) to a post-exilic position whose upper bound is closed by the earliest secured attestation, the debate in Mishnah Yadayim 3:5 (c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1. Positions: Solomon, by one reading of 1:1; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); First Temple period (Rabin 1973) (970–586 BC; modern critical scholarship); Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah) (715–686 BC; early versions and Jewish tradition); Post-exilic, if pardes is Persian (Rabin's stated consequence; named holders not secured). Upper bound: earliest attestation, the debate recorded in Mishnah Yadayim 3:5 (set at Eleazar ben Azariah's appointment), c. AD 100 (538 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. The read lane mirrors the written positions. The sages' debate in Mishnah Yadayim 3:5 is attestation, recorded under timeline.attested, not first reception. Positions: Solomon's court, if Solomonic (inference); years: analyst's reckoning (970–931 BC; scripture (inference)); First Temple audience (Rabin 1973) (970–586 BC; modern critical scholarship); Hezekiah's circle, if Baba Bathra 15a is followed (inference); years: analyst's reckoning (715–686 BC; early versions and Jewish tradition); Post-exilic audience, if pardes is Persian (named holders not secured); upper bound as for the written position (c. AD 100) (538 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for internal addressees (2:7 etc.); first audience is inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

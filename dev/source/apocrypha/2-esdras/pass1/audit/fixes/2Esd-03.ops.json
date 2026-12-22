@@ -1,0 +1,628 @@
+{
+ "unit": "2Esd-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Esd.12.1a",
+   "field": "claim",
+   "value": "Ezra reports that while the lion spoke, the remaining head and wings vanished, the two set themselves up to reign, their kingdom small and full of uproar, then the whole eagle's body was burnt and the earth feared; he woke in great fear.",
+   "reason": "12.2 says only that 'their kingdom was small, and fill of uproar'; it says nothing of a brief reign."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.12.10a",
+   "ref": "Dan.7.23",
+   "reason": "The shared words 'upon earth' stand in 12.13, outside this entry's range (12.10-12); 12.10-12 shares no wording with Dan 7:23, and the reference to Daniel's vision is already carried by the link to Dan 7:7."
+  },
+  {
+   "op": "retarget",
+   "id": "2Esd.12.50a",
+   "ref": "2Esd.9.26",
+   "new": "2Esd.9.24",
+   "note": "eating 'of the flowers of the field' (12.51) as the angel commanded: 'eat only the flowers of the field' (9.24)",
+   "reason": "The quoted words 'the flowers of the field' stand in 9.24 (the angel's command); 9.26 reads 'sat among the flowers, and did eat of the herbs of the field'."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.1a",
+   "field": "divergence",
+   "value": "Unverified: other versions are reported to contain, before 'that man' (13.3), a vision of a figure like a man coming up out of the sea; whether the Latin has it or has a lacuna at this point has not been checked.",
+   "reason": "The previous note asserted that the Latin includes the figure, which is doubtful (the Latin is often described as having a lacuna here); neither claim could be checked, so the note now states only what is reported and marks it unverified."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.14.3a",
+   "ref": "Exod.24.18",
+   "reason": "'a long season' (14.4) and Exod 24:18 (forty days and forty nights) share only the theme of a long stay on the mountain, with no shared wording."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.27a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): Esdras gathers all the people and addresses them (14.27), as the voice from the bush commanded.",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.33a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): Esdras's address to the gathered people (14.27-36).",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.37a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): Esdras goes with the five men into the field (14.37); on the next day a voice gives him the cup to drink.",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.42a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): in the field with the five men, during the forty days of writing (14.42-44).",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.45a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): in the field, when the forty days were filled (14.45).",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.48a",
+   "field": "setting",
+   "value": "Seventh episode (the restoration of the books): in the field, at the close of the forty days (14.48).",
+   "reason": "The setting was copied from 14.1 ('under an oak; the voice from the bush'), but these verses take place among the gathered people (14.27) and then in the field with the five men (14.37)."
+  },
+  {
+   "op": "renote",
+   "id": "2Esd.14.37a",
+   "ref": "2Esd.14.25",
+   "note": "'my heart uttered understanding' (14.40) ~ 'a candle of understanding in thine heart' (14.25)",
+   "reason": "The note quoted 'candle of understanding', which is absent from 14.37-41; the wording the two verses actually share ('understanding', 'heart') is now quoted."
+  },
+  {
+   "op": "retype",
+   "id": "2Esd.14.37a",
+   "ref": "2Esd.14.25",
+   "type": "callback",
+   "reason": "The text does not mark 14.40 as the fulfilment of the promise in 14.25; it records obedience ('as he commanded me') and the outcome, so the link is a callback."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.15.10a",
+   "ref": "Exod.9.14",
+   "reason": "'as before' (15.11) and Exod 9:14 share no wording; the link to the plagues on Egypt was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.16.21a",
+   "field": "claim",
+   "value": "The prophet foretells that after a time of cheap food evils will spring up, famine and sword will kill most, the dead will be cast out as dung with no one to comfort them, no one will be left to farm or harvest, and of a city only ten and of the field two will remain hiding in groves and rocks.",
+   "reason": "16.23 says the dead 'shall be cast out as dung, and there shall be no man to comfort them'; 'unburied' was the analyst's addition."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.16.68a",
+   "finding": "Speaker typed prophet although 16.73 has God's first person ('my chosen'), whereas 2Esd.16.40a is typed god.",
+   "reason": "16.68-72 speaks of 'the Lord' in the third person ('those that fear the Lord', 16.70-71), so the prophet's voice governs the range and only 16.73 shifts; 16.40-46 is in the first person from its opening ('O my people, hear my word'). The two cases differ, and the shift is disclosed in the ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.1a",
+   "field": "flag",
+   "value": {
+    "reason": "14.2 reads 'Here am I, Lord And I stood up' (a stop is missing in the file); reading unaffected."
+   },
+   "reason": "The slip in 14.2 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.42a",
+   "field": "flag",
+   "value": {
+    "reason": "The number 'two hundred and four' is a disputed reading. 14.43 has a stray full stop ('As for me. I spake') in the file."
+   },
+   "reason": "The slip in 14.43 was not flagged."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.12.1a",
+   "finding": "ORIG source defects: 12.2 'fill of uproar', 12.34 'the the', 14.4 'the mount of where', 15.32 'troubled bled', 13.5 missing final stop, 13.12 'Multitude' capitalised.",
+   "reason": "Source-edition slips; 12.2, 12.34, 14.4 and 15.32 are already flagged on 2Esd.12.1a, 2Esd.12.31a, 2Esd.14.3a and 2Esd.15.28a, and the missing stop at 13.5 and the capital at 13.12 do not affect the reading. The ORIG column is not altered by correction operations."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.4a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.7a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.10a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.13a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.17a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.22a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.26a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.31a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.35a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.40a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the people",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.40a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.46a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.50a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.5a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.9a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.12a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.14a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.21a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.25a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.29a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.32a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.37a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.39a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.46a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.51a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.54a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.57a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.3a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.7a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.10a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.13a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.16a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.19a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.23a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.27a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.33a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.37a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.42a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.45a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.48a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.26a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.31a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.12.46a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.25a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.29a",
+   "field": "priority",
+   "value": null,
+   "reason": "'most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.39a",
+   "field": "priority",
+   "value": null,
+   "reason": "'most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.46a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.54a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.13.57a",
+   "field": "priority",
+   "value": null,
+   "reason": "'most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.42a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.14.45a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.16.57a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Almighty' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  }
+ ],
+ "unitemised": []
+}

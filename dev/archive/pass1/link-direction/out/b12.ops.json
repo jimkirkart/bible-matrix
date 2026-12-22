@@ -1,0 +1,1055 @@
+[
+ {
+  "unit": "2Kgs.25.22a>Jer.40.9a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.40.9a",
+  "to": "2Kgs.25.22a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 40.9 repeats the oath of 2 Kgs 25.24 almost word for word (אַל־תִּירְאוּ ... שְׁבוּ בָאָרֶץ וְעִבְדוּ אֶת־מֶלֶךְ בָּבֶל וְיִטַב לָכֶם); the existing repetition link already quotes this wording, so nothing is lost."
+ },
+ {
+  "unit": "2Kgs.25.25a>Jer.41.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.41.1a",
+  "to": "2Kgs.25.25a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 41.1-2 and 2 Kgs 25.25 share בַּחֹדֶשׁ הַשְּׁבִיעִי בָּא יִשְׁמָעֵאל בֶּן־נְתַנְיָה ... מִזֶּרַע הַמְּלוּכָה and the killing of Gedaliah (וַיַּכּוּ אֶת־גְּדַלְיָהוּ); the existing repetition link already quotes this wording."
+ },
+ {
+  "unit": "2Kgs.25.27a>Jer.52.31a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.52.31a",
+  "to": "2Kgs.25.27a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 52.31-34 repeats 2 Kgs 25.27-30 nearly verbatim (נָשָׂא אֱוִיל מְרֹדַךְ מֶלֶךְ בָּבֶל ... אֶת־רֹאשׁ יְהוֹיָכִין ... וַיִּתֵּן אֶת־כִּסְאוֹ); the existing repetition link states this already."
+ },
+ {
+  "unit": "Isa.1.1a>Isa.2.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.2.1a",
+  "to": "Isa.1.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "The superscription of Isa 2.1 repeats אֲשֶׁר חָזָה יְשַׁעְיָהוּ בֶּן־אָמוֹץ עַל־יְהוּדָה וִירוּשָׁלִָם from Isa 1.1; the existing formula link records the same wording."
+ },
+ {
+  "unit": "Isa.1.1a>Isa.13.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.13.1a",
+  "to": "Isa.1.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "The superscription of Isa 13.1 repeats אֲשֶׁר חָזָה יְשַׁעְיָהוּ בֶּן־אָמוֹץ from Isa 1.1; the existing formula link records the same wording."
+ },
+ {
+  "unit": "Isa.1.5a>Rom.9.27a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.9.27a",
+  "to": "Isa.1.5a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 9.29 quotes Isa 1.9 (Εἰ μὴ κύριος Σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σόδομα ἂν ἐγενήθημεν ~ לוּלֵי יְהוָה צְבָאוֹת הוֹתִיר לָנוּ שָׂרִיד כִּמְעָט כִּסְדֹם הָיִינוּ); the existing quotation link records the same wording."
+ },
+ {
+  "unit": "Isa.1.18a>Isa.40.3a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Isa.40.3a",
+  "to": "Isa.1.18a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "The only shared wording is the stock closing formula כִּי פִּי יְהוָה דִּבֵּר, which recurs in independent oracles; Isa 40.3-5 does not otherwise take up Isa 1.18-20."
+ },
+ {
+  "unit": "Isa.1.18a>Isa.58.13a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Isa.58.13a",
+  "to": "Isa.1.18a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 58.14 and Isa 1.20 share only the stock closing formula כִּי פִּי יְהוָה דִּבֵּר; the conditional pattern אִם ... is common and the passages do not otherwise take each other up."
+ },
+ {
+  "unit": "Isa.2.2a>Mic.4.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Mic.4.1a",
+  "to": "Isa.2.2a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Mic 4.1-3 and Isa 2.2-4 are near-verbatim parallels (וְהָיָה בְּאַחֲרִית הַיָּמִים ... הַר בֵּית־יְהוָה נָכוֹן בְּרֹאשׁ הֶהָרִים); the existing repetition link already records this wording."
+ },
+ {
+  "unit": "Isa.2.2a>Joel.4.9a>callback",
+  "outcome": "confirmed",
+  "from": "Joel.4.9a",
+  "to": "Isa.2.2a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Joel 4.10 inverts the oracle of Isa 2.4: כֹּתּוּ אִתֵּיכֶם לַחֲרָבוֹת וּמַזְמְרֹתֵיכֶם לִרְמָחִים against וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתוֹתֵיהֶם לְמַזְמֵרוֹת; the reversal presupposes the earlier saying."
+ },
+ {
+  "unit": "Isa.2.10a>Isa.2.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.2.12a",
+  "to": "Isa.2.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 2.17 repeats the refrain of Isa 2.11, וְנִשְׂגַּב יְהוָה לְבַדּוֹ בַּיּוֹם הַהוּא, together with וְשַׁח גַּבְהוּת הָאָדָם; the existing repetition link already records the refrain."
+ },
+ {
+  "unit": "Isa.2.10a>Isa.2.19a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.2.19a",
+  "to": "Isa.2.10a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 2.19 takes up the refrain of Isa 2.10, מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאֹנוֹ, with the same image of entering the rocks (בַּצּוּר / בִּמְעָרוֹת צֻרִים) within one poem."
+ },
+ {
+  "unit": "Isa.5.24a>Isa.9.7a>formula",
+  "outcome": "confirmed",
+  "from": "Isa.9.7a",
+  "to": "Isa.5.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 9.11 repeats the refrain of Isa 5.25 verbatim, בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה, a structural refrain that binds the later strophe to the earlier."
+ },
+ {
+  "unit": "Isa.5.24a>Isa.9.12a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.9.12a",
+  "to": "Isa.5.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 9.16 repeats the refrain בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה of Isa 5.25; the existing formula link records the refrain."
+ },
+ {
+  "unit": "Isa.5.24a>Isa.9.17a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.9.17a",
+  "to": "Isa.5.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 9.20 repeats the refrain בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה of Isa 5.25; the existing formula link records the refrain."
+ },
+ {
+  "unit": "Isa.5.24a>Isa.10.1a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.10.1a",
+  "to": "Isa.5.24a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 10.4 closes with the refrain בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה of Isa 5.25; the existing formula link records the refrain."
+ },
+ {
+  "unit": "Isa.6.1a>Rev.4.8a>callback",
+  "outcome": "merge confirmed",
+  "from": "Rev.4.8a",
+  "to": "Isa.6.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Rev 4.8 takes up the threefold sanctus of Isa 6.3 (Ἅγιος ἅγιος ἅγιος κύριος ~ קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת) and the six wings (שֵׁשׁ כְּנָפַיִם); the existing quotation and callback links record both, so nothing is lost."
+ },
+ {
+  "unit": "Isa.6.1a>John.12.37a>back_reference",
+  "outcome": "confirmed",
+  "from": "John.12.37a",
+  "to": "Isa.6.1a",
+  "type": "back_reference",
+  "keep_note": null,
+  "reason": "John 12.41 refers explicitly to Isaiah's vision: ταῦτα εἶπεν Ἠσαΐας ὅτι εἶδεν τὴν δόξαν αὐτοῦ, recalling וָאֶרְאֶה אֶת־אֲדֹנָי ... מְלֹא כָל־הָאָרֶץ כְּבוֹדוֹ in Isa 6.1-3."
+ },
+ {
+  "unit": "Isa.6.1a>Isa.14.28a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.14.28a",
+  "to": "Isa.6.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 14.28 repeats the dating formula בִּשְׁנַת־מוֹת הַמֶּלֶךְ of Isa 6.1; the existing formula link records the same wording."
+ },
+ {
+  "unit": "Isa.6.8a>Matt.13.13a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.13.13a",
+  "to": "Isa.6.8a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 13.14-15 quotes Isa 6.9-10 under a fulfilment formula (ἡ προφητεία Ἠσαΐου ἡ λέγουσα· Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε); the existing quotation links record the wording."
+ },
+ {
+  "unit": "Isa.6.8a>Mark.4.10a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Mark.4.10a",
+  "to": "Isa.6.8a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Mark 4.12 renders Isa 6.9-10 (βλέποντες βλέπωσι καὶ μὴ ἴδωσιν ... μήποτε ἐπιστρέψωσιν ~ שִׁמְעוּ שָׁמוֹעַ ... וּרְאוּ רָאוֹ ... וָשָׁב וְרָפָא לוֹ); the existing quotation link records this wording and its divergences."
+ },
+ {
+  "unit": "Isa.6.8a>John.12.37a>quotation",
+  "outcome": "merge confirmed",
+  "from": "John.12.37a",
+  "to": "Isa.6.8a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "John 12.40 quotes Isa 6.10 (Τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς ... ἰάσομαι αὐτούς ~ הַשְׁמֵן לֵב־הָעָם הַזֶּה ... וָשָׁב וְרָפָא לוֹ); the existing quotation link records the same wording."
+ },
+ {
+  "unit": "Isa.6.8a>Acts.28.25a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Acts.28.25a",
+  "to": "Isa.6.8a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Acts 28.25-27 quotes Isa 6.9-10 under an explicit attribution (ἐλάλησεν διὰ Ἠσαΐου τοῦ προφήτου ... Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε); the existing quotation links record the wording."
+ },
+ {
+  "unit": "Isa.7.3a>Isa.36.1a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Isa.36.1a",
+  "to": "Isa.7.3a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 36.2 and Isa 7.3 share the topographical phrase בִּתְעָלַת הַבְּרֵכָה הָעֶלְיוֹנָה בִּמְסִלַּת שְׂדֵה כוֹבֵס, which names the same place; the Rabshakeh narrative does not otherwise refer to the meeting with Ahaz, so the texts show a shared location rather than dependence."
+ },
+ {
+  "unit": "Isa.7.3a>Isa.10.20a>callback",
+  "outcome": "merge confirmed",
+  "from": "Isa.10.20a",
+  "to": "Isa.7.3a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Isa 10.21-22 takes up the name of Isaiah's son in Isa 7.3, שְׁאָר יָשׁוּב; the existing callback link records the same name."
+ },
+ {
+  "unit": "Isa.7.14a>Matt.1.22a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.1.22a",
+  "to": "Isa.7.14a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 1.23 quotes Isa 7.14 under a fulfilment formula (Ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει ... Ἐμμανουήλ ~ הִנֵּה הָעַלְמָה הָרָה ... עִמָּנוּ אֵל); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.7.14a>Isa.8.5a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.8.5a",
+  "to": "Isa.7.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 8.8 addresses the land as עִמָּנוּ אֵל, taking up the name given to the child in Isa 7.14 (וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל)."
+ },
+ {
+  "unit": "Isa.7.14a>Isa.8.1a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.8.1a",
+  "to": "Isa.7.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 8.4 repeats the time-sign formula of Isa 7.16, כִּי בְּטֶרֶם יֵדַע הַנַּעַר, applying it to the second sign-child with the same prediction against Damascus and Samaria."
+ },
+ {
+  "unit": "Isa.8.11a>Rom.9.30a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.9.30a",
+  "to": "Isa.8.11a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 9.33 quotes Isa 8.14 (λίθον προσκόμματος καὶ πέτραν σκανδάλου ~ לְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל) under καθὼς γέγραπται; the existing quotation link records the same wording."
+ },
+ {
+  "unit": "Isa.8.11a>1Pet.2.6a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Pet.2.6a",
+  "to": "Isa.8.11a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Pet 2.8 quotes Isa 8.14 (λίθος προσκόμματος καὶ πέτρα σκανδάλου ~ לְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל); the existing quotation link records the same wording."
+ },
+ {
+  "unit": "Isa.8.11a>1Pet.3.13a>quotation",
+  "outcome": "confirmed",
+  "from": "1Pet.3.13a",
+  "to": "Isa.8.11a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Pet 3.14-15 quotes Isa 8.12-13: τὸν δὲ φόβον αὐτῶν μὴ φοβηθῆτε μηδὲ ταραχθῆτε, κύριον δὲ ... ἁγιάσατε renders וְאֶת־מוֹרָאוֹ לֹא־תִירְאוּ וְלֹא תַעֲרִיצוּ אֶת־יְהוָה צְבָאוֹת אֹתוֹ תַקְדִּישׁוּ."
+ },
+ {
+  "unit": "Isa.8.16a>Heb.2.12a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.2.12a",
+  "to": "Isa.8.16a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 2.13 quotes Isa 8.17-18 (Ἰδοὺ ἐγὼ καὶ τὰ παιδία ἅ μοι ἔδωκεν ὁ θεός ~ הִנֵּה אָנֹכִי וְהַיְלָדִים אֲשֶׁר נָתַן־לִי יְהוָה); the existing quotation links record this wording."
+ },
+ {
+  "unit": "Isa.8.23a>Matt.4.12a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.4.12a",
+  "to": "Isa.8.23a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 4.15-16 quotes Isa 8.23-9.1 under a fulfilment formula (Γῆ Ζαβουλὼν καὶ γῆ Νεφθαλίμ ... φῶς εἶδεν μέγα ~ אַרְצָה זְבֻלוּן וְאַרְצָה נַפְתָּלִי ... רָאוּ אוֹר גָּדוֹל); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.9.5a>Isa.10.20a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.10.20a",
+  "to": "Isa.9.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 10.21 declares that the remnant will return אֶל־אֵל גִּבּוֹר, taking up the throne name אֵל גִּבּוֹר of Isa 9.5."
+ },
+ {
+  "unit": "Isa.9.5a>Isa.37.30a>formula",
+  "outcome": "confirmed",
+  "from": "Isa.37.30a",
+  "to": "Isa.9.5a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 37.32 closes with the same rare formula as Isa 9.6, קִנְאַת יְהוָה צְבָאוֹת תַּעֲשֶׂה־זֹּאת, applying the guarantee of the earlier oracle to the surviving remnant."
+ },
+ {
+  "unit": "Isa.9.12a>Isa.19.11a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.19.11a",
+  "to": "Isa.9.12a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 19.15 reuses the word pairs of Isa 9.13, רֹאשׁ וְזָנָב כִּפָּה וְאַגְמוֹן, applying the image of head and tail cut off to Egypt's leaders."
+ },
+ {
+  "unit": "Isa.10.20a>Rom.9.27a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.9.27a",
+  "to": "Isa.10.20a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 9.27-28 quotes Isa 10.22-23 (ὡς ἡ ἄμμος τῆς θαλάσσης, τὸ ὑπόλειμμα σωθήσεται ~ כְּחוֹל הַיָּם שְׁאָר יָשׁוּב בּוֹ); the existing quotation links record this wording."
+ },
+ {
+  "unit": "Isa.10.20a>Isa.28.18a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.28.18a",
+  "to": "Isa.10.20a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 28.22 repeats כִּי־כָלָה וְנֶחֱרָצָה ... מֵאֵת אֲדֹנָי יְהוִה צְבָאוֹת from Isa 10.23 (כִּי כָלָה וְנֶחֱרָצָה אֲדֹנָי יְהוִה צְבָאוֹת עֹשֶׂה), and introduces it with שָׁמַעְתִּי as a decree already heard."
+ },
+ {
+  "unit": "Isa.11.1a>Isa.11.10a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.11.10a",
+  "to": "Isa.11.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 11.10 takes up the Jesse imagery of Isa 11.1 (שֹׁרֶשׁ יִשַׁי ~ מִגֵּזַע יִשָׁי ... מִשָּׁרָשָׁיו); the existing repetition link records the same connection."
+ },
+ {
+  "unit": "Isa.11.1a>2Thess.2.8a>callback",
+  "outcome": "merge confirmed",
+  "from": "2Thess.2.8a",
+  "to": "Isa.11.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "2 Thess 2.8 alludes to Isa 11.4 (ἀνελεῖ τῷ πνεύματι τοῦ στόματος αὐτοῦ ~ וּבְרוּחַ שְׂפָתָיו יָמִית רָשָׁע); the existing callback link records the same allusion."
+ },
+ {
+  "unit": "Isa.11.6a>Isa.65.24a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.65.24a",
+  "to": "Isa.11.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 65.25 repeats Isa 11.6-9 (וְאַרְיֵה כַּבָּקָר יֹאכַל־תֶּבֶן ... לֹא־יָרֵעוּ וְלֹא־יַשְׁחִיתוּ בְּכָל־הַר קָדְשִׁי); the existing repetition links record both phrases."
+ },
+ {
+  "unit": "Isa.11.6a>Hab.2.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Hab.2.12a",
+  "to": "Isa.11.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Hab 2.14 repeats Isa 11.9 nearly verbatim (כִּי תִּמָּלֵא הָאָרֶץ לָדַעַת ... כַּמַּיִם יְכַסּוּ עַל־יָם ~ כִּי־מָלְאָה הָאָרֶץ דֵּעָה ... כַּמַּיִם לַיָּם מְכַסִּים); the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.11.10a>Rom.15.9a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.15.9a",
+  "to": "Isa.11.10a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 15.12 quotes Isa 11.10 with attribution to Isaiah (Ἔσται ἡ ῥίζα τοῦ Ἰεσσαί ... ἐπ’ αὐτῷ ἔθνη ἐλπιοῦσιν ~ שֹׁרֶשׁ יִשַׁי ... אֵלָיו גּוֹיִם יִדְרֹשׁוּ); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.12.1a>Ps.118.10a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.118.10a",
+  "to": "Isa.12.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 118.14 and Isa 12.2 share עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה, which is the wording of the Song of the Sea (Exod 15.2); each takes it up independently, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Isa.12.4a>Ps.105.1a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Ps.105.1a",
+  "to": "Isa.12.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Ps 105.1 and Isa 12.4 share the hymnic summons הוֹדוּ לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילֹתָיו, a liturgical call (also 1 Chr 16.8); neither text shows which borrowed it."
+ },
+ {
+  "unit": "Isa.12.4a>1Chr.16.8a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "1Chr.16.8a",
+  "to": "Isa.12.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "1 Chr 16.8 and Isa 12.4 share the summons הוֹדוּ לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילֹתָיו; the Chronicles song continues as Ps 105, so it takes the line from the psalm, and neither text shows dependence on Isa 12.4."
+ },
+ {
+  "unit": "Isa.13.6a>Joel.1.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Joel.1.15a",
+  "to": "Isa.13.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Joel 1.15 repeats Isa 13.6 almost verbatim (כִּי קָרוֹב יוֹם יְהוָה וּכְשֹׁד מִשַׁדַּי יָבוֹא); the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.13.9a>Matt.24.29a>callback",
+  "outcome": "confirmed",
+  "from": "Matt.24.29a",
+  "to": "Isa.13.9a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Matt 24.29 takes up Isa 13.10 (ὁ ἥλιος σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς, καὶ οἱ ἀστέρες ~ כִּי־כוֹכְבֵי הַשָּׁמַיִם ... חָשַׁךְ הַשֶּׁמֶשׁ ... וְיָרֵחַ לֹא־יַגִּיהַּ אוֹרוֹ)."
+ },
+ {
+  "unit": "Isa.13.9a>Mark.13.24a>callback",
+  "outcome": "merge confirmed",
+  "from": "Mark.13.24a",
+  "to": "Isa.13.9a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Mark 13.24 takes up Isa 13.10 (ὁ ἥλιος σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς ~ חָשַׁךְ הַשֶּׁמֶשׁ ... וְיָרֵחַ לֹא־יַגִּיהַּ אוֹרוֹ); the existing callback link records this wording."
+ },
+ {
+  "unit": "Isa.13.19a>Amos.4.6a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Amos.4.6a",
+  "to": "Isa.13.19a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Amos 4.11 and Isa 13.19 share only the stock simile כְּמַהְפֵּכַת אֱלֹהִים אֶת־סְדֹם וְאֶת־עֲמֹרָה, which recurs independently (Deut 29.22, Jer 49.18, 50.40); Amos applies it to Israel, Isaiah to Babylon, and nothing else is shared."
+ },
+ {
+  "unit": "Isa.13.19a>Jer.50.39a>repetition",
+  "outcome": "confirmed",
+  "from": "Jer.50.39a",
+  "to": "Isa.13.19a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 50.39-40 takes up a cluster from Isa 13.19-21 against Babylon: כְּמַהְפֵּכַת אֱלֹהִים אֶת־סְדֹם וְאֶת־עֲמֹרָה, וְלֹא־תֵשֵׁב עוֹד לָנֶצַח וְלֹא תִשְׁכּוֹן עַד־דּוֹר וָדוֹר (~ לֹא־תֵשֵׁב לָנֶצַח וְלֹא תִשְׁכֹּן עַד־דּוֹר וָדוֹר), צִיִּים and בְּנוֹת יַעֲנָה."
+ },
+ {
+  "unit": "Isa.14.12a>Luke.10.13a>callback",
+  "outcome": "merge confirmed",
+  "from": "Luke.10.13a",
+  "to": "Isa.14.12a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Luke 10.15 takes up Isa 14.13-15 (μὴ ἕως οὐρανοῦ ὑψωθήσῃ; ἕως τοῦ ᾅδου καταβιβασθήσῃ ~ הַשָּׁמַיִם אֶעֱלֶה ... אַךְ אֶל־שְׁאוֹל תּוּרָד); the existing callback link records this wording."
+ },
+ {
+  "unit": "Isa.15.1a>Jer.48.37a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.48.37a",
+  "to": "Isa.15.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 48.37-38 repeats Isa 15.2-3 (כָל־רֹאשׁ קָרְחָה וְכָל־זָקָן גְּרֻעָה; עַל כָּל־גַּגּוֹת מוֹאָב וּבִרְחֹבֹתֶיהָ); the two existing repetition links record both phrases."
+ },
+ {
+  "unit": "Isa.16.6a>Jer.48.29a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.48.29a",
+  "to": "Isa.16.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 48.29-30 repeats Isa 16.6 (שָׁמַעְנוּ גְאוֹן־מוֹאָב גֵּאֶה מְאֹד ... עֶבְרָתוֹ וְלֹא־כֵן בַּדָּיו); the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.16.6a>Jer.48.31a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.48.31a",
+  "to": "Isa.16.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 48.32-33 repeats Isa 16.9-10 (מִבְּכִי יַעְזֵר אֶבְכֶּה־לָּךְ הַגֶּפֶן שִׂבְמָה ~ אֶבְכֶּה בִּבְכִי יַעְזֵר גֶּפֶן שִׂבְמָה); the existing repetition links record this and the vintage lines."
+ },
+ {
+  "unit": "Isa.21.6a>Rev.14.8a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rev.14.8a",
+  "to": "Isa.21.6a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rev 14.8 takes up Isa 21.9 (Ἔπεσεν, ἔπεσεν Βαβυλὼν ~ נָפְלָה נָפְלָה בָּבֶל); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.21.6a>Rev.18.1a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rev.18.1a",
+  "to": "Isa.21.6a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rev 18.2 takes up Isa 21.9 (Ἔπεσεν, ἔπεσεν Βαβυλὼν ~ נָפְלָה נָפְלָה בָּבֶל); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.21.6a>Jer.51.7a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Jer.51.7a",
+  "to": "Isa.21.6a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Jer 51.8 (פִּתְאֹם נָפְלָה בָבֶל וַתִּשָּׁבֵר) and Isa 21.9 (נָפְלָה נָפְלָה בָּבֶל) share only the two-word announcement of Babylon's fall; Jeremiah lacks the doubling and the shattered images and develops a different image (the golden cup), so neither text shows dependence."
+ },
+ {
+  "unit": "Isa.22.12a>1Cor.15.29a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Cor.15.29a",
+  "to": "Isa.22.12a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 15.32 quotes Isa 22.13 (Φάγωμεν καὶ πίωμεν, αὔριον γὰρ ἀποθνῄσκομεν ~ אָכוֹל וְשָׁתוֹ כִּי מָחָר נָמוּת); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.22.20a>Rev.3.7a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rev.3.7a",
+  "to": "Isa.22.20a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rev 3.7 takes up Isa 22.22 (ὁ ἔχων τὴν κλεῖν Δαυίδ, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει ~ מַפְתֵּחַ בֵּית־דָּוִד ... וּפָתַח וְאֵין סֹגֵר); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.22.20a>Isa.36.1a>callback",
+  "outcome": "confirmed",
+  "from": "Isa.36.1a",
+  "to": "Isa.22.20a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Isa 36.3 names אֶלְיָקִים בֶּן־חִלְקִיָּהוּ אֲשֶׁר עַל־הַבָּיִת with שֶׁבְנָא הַסֹּפֵר, the office that Isa 22.15-21 announces will pass from שֶׁבְנָא אֲשֶׁר עַל־הַבָּיִת to לְעַבְדִּי לְאֶלְיָקִים בֶּן־חִלְקִיָּהוּ; within the book the narrative shows the transfer in effect."
+ },
+ {
+  "unit": "Isa.23.1a>Isa.23.13a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.23.13a",
+  "to": "Isa.23.1a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 23.14 repeats the opening summons of Isa 23.1, הֵילִילוּ אֳנִיּוֹת תַּרְשִׁישׁ כִּי שֻׁדַּד, as an inclusio; the existing repetition link records the refrain."
+ },
+ {
+  "unit": "Isa.25.6a>1Cor.15.54a>quotation",
+  "outcome": "confirmed",
+  "from": "1Cor.15.54a",
+  "to": "Isa.25.6a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 15.54 cites Isa 25.8 as ὁ λόγος ὁ γεγραμμένος: Κατεπόθη ὁ θάνατος εἰς νῖκος renders בִּלַּע הַמָּוֶת לָנֶצַח."
+ },
+ {
+  "unit": "Isa.25.6a>Rev.21.3a>callback",
+  "outcome": "confirmed",
+  "from": "Rev.21.3a",
+  "to": "Isa.25.6a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Rev 21.4 takes up Isa 25.8: ἐξαλείψει πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν, καὶ ὁ θάνατος οὐκ ἔσται ἔτι ~ וּמָחָה אֲדֹנָי יְהוִה דִּמְעָה מֵעַל כָּל־פָּנִים with בִּלַּע הַמָּוֶת לָנֶצַח."
+ },
+ {
+  "unit": "Isa.27.7a>Rom.11.25a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.11.25a",
+  "to": "Isa.27.7a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 11.27 draws its closing clause from Isa 27.9 (ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν ~ הָסִר חַטָּאתוֹ); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.28.11a>1Cor.14.21a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Cor.14.21a",
+  "to": "Isa.28.11a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 14.21 quotes Isa 28.11-12 as written in the law (ἐν ἑτερογλώσσοις ... οὐδ’ οὕτως εἰσακούσονταί μου ~ בְּלַעֲגֵי שָׂפָה וּבְלָשׁוֹן אַחֶרֶת ... וְלֹא אָבוּא שְׁמוֹעַ); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.28.16a>Rom.9.30a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.9.30a",
+  "to": "Isa.28.16a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 9.33 quotes Isa 28.16 under καθὼς γέγραπται (Ἰδοὺ τίθημι ἐν Σιὼν λίθον ... ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται ~ הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן ... הַמַּאֲמִין לֹא יָחִישׁ); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.28.16a>1Pet.2.6a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Pet.2.6a",
+  "to": "Isa.28.16a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Pet 2.6 quotes Isa 28.16 as scripture (Ἰδοὺ τίθημι ἐν Σιὼν λίθον ἀκρογωνιαῖον ἐκλεκτὸν ἔντιμον ~ אֶבֶן בֹּחַן פִּנַּת יִקְרַת); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.28.18a>1Chr.14.13a>callback",
+  "outcome": "direction restored",
+  "from": "Isa.28.18a",
+  "to": "1Chr.14.13a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Isa 28.21 compares YHWH's coming action to past events, כְהַר־פְּרָצִים ... כְּעֵמֶק בְּגִבְעוֹן, which are David's victories narrated in 1 Chr 14.11-16 (בַּעַל־פְּרָצִים ... מִגִּבְעוֹן וְעַד־גָּזְרָה); the simile presupposes the narrated events, so Isaiah refers and the narrative is referred to."
+ },
+ {
+  "unit": "Isa.29.9a>Rom.11.7a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.11.7a",
+  "to": "Isa.29.9a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 11.8 cites as written the spirit of stupor of Isa 29.10 (πνεῦμα κατανύξεως ~ רוּחַ תַּרְדֵּמָה); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.29.13a>Mark.7.6a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Mark.7.6a",
+  "to": "Isa.29.13a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Mark 7.6-7 quotes Isa 29.13 under ὡς γέγραπται (Οὗτος ὁ λαὸς τοῖς χείλεσίν με τιμᾷ ... μάτην δὲ σέβονταί με ~ בִּשְׂפָתָיו כִּבְּדוּנִי וְלִבּוֹ רִחַק מִמֶּנִּי); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.29.13a>1Cor.1.18a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Cor.1.18a",
+  "to": "Isa.29.13a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 1.19 quotes Isa 29.14 under γέγραπται γάρ (Ἀπολῶ τὴν σοφίαν τῶν σοφῶν ~ וְאָבְדָה חָכְמַת חֲכָמָיו); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.29.15a>Rom.9.19a>quotation",
+  "outcome": "confirmed",
+  "from": "Rom.9.19a",
+  "to": "Isa.29.15a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 9.20 takes up Isa 29.16: μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι Τί με ἐποίησας οὕτως; renders כִּי־יֹאמַר מַעֲשֶׂה לְעֹשֵׂהוּ לֹא עָשָׂנִי וְיֵצֶר אָמַר לְיוֹצְרוֹ, with the potter and clay (κεραμεὺς τοῦ πηλοῦ ~ כְּחֹמֶר הַיֹּצֵר)."
+ },
+ {
+  "unit": "Isa.29.17a>Isa.32.15a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.32.15a",
+  "to": "Isa.29.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 32.15 repeats the transformation formula of Isa 29.17, וְכַרְמֶל לַיַּעַר יֵחָשֵׁב; the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.33.13a>Ps.15.1a>formula",
+  "outcome": "removed",
+  "from": "Ps.15.1a",
+  "to": "Isa.33.13a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps.15.1a holds only the superscription מִזְמוֹר לְדָוִד, which shares no wording with Isa 33.13-16; the question מִי־יָגוּר belongs to Ps.15.1b, which carries its own link to Isa 33."
+ },
+ {
+  "unit": "Isa.33.13a>Ps.15.1b>formula",
+  "outcome": "parallel, no direction",
+  "from": "Ps.15.1b",
+  "to": "Isa.33.13a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Ps 15.1-2, 5 and Isa 33.14-15 share the entrance-question form מִי־יָגוּר ... answered by a portrait of the righteous (הוֹלֵךְ תָּמִים ... וְדֹבֵר אֱמֶת ~ הֹלֵךְ צְדָקוֹת וְדֹבֵר מֵישָׁרִים; וְשֹׁחַד ... לֹא לָקָח ~ נֹעֵר כַּפָּיו מִתְּמֹךְ בַּשֹּׁחַד); this is a shared liturgical pattern and neither text shows which depends on the other."
+ },
+ {
+  "unit": "Isa.34.1a>Rev.6.12a>callback",
+  "outcome": "merge confirmed",
+  "from": "Rev.6.12a",
+  "to": "Isa.34.1a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Rev 6.13-14 takes up Isa 34.4 (ὁ οὐρανὸς ἀπεχωρίσθη ὡς βιβλίον ἑλισσόμενον ~ וְנָגֹלּוּ כַסֵּפֶר הַשָּׁמָיִם, with the falling figs); the existing callback link records both images."
+ },
+ {
+  "unit": "Isa.35.3a>Heb.12.12a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Heb.12.12a",
+  "to": "Isa.35.3a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Heb 12.12 takes up Isa 35.3 (τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα ἀνορθώσατε ~ חַזְּקוּ יָדַיִם רָפוֹת וּבִרְכַּיִם כֹּשְׁלוֹת); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.35.8a>Isa.51.9a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.51.9a",
+  "to": "Isa.35.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 51.11 repeats Isa 35.10 verbatim (וּפְדוּיֵי יְהוָה יְשׁוּבוּן וּבָאוּ צִיּוֹן בְּרִנָּה ... נָסוּ יָגוֹן וַאֲנָחָה); the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.36.4a>Ezek.29.6a>callback",
+  "outcome": "confirmed",
+  "from": "Ezek.29.6a",
+  "to": "Isa.36.4a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Ezek 29.6-7 takes up the image of Isa 36.6 for Egypt: מִשְׁעֶנֶת קָנֶה ... בַכַּף תֵּרוֹץ ... וּבְהִשָּׁעֲנָם עָלֶיךָ ~ מִשְׁעֶנֶת הַקָּנֶה הָרָצוּץ ... אֲשֶׁר יִסָּמֵךְ אִישׁ עָלָיו וּבָא בְכַפּוֹ."
+ },
+ {
+  "unit": "Isa.37.5a>Isa.37.36a>fulfillment",
+  "outcome": "merge confirmed",
+  "from": "Isa.37.36a",
+  "to": "Isa.37.5a",
+  "type": "fulfillment",
+  "keep_note": null,
+  "reason": "Isa 37.38 narrates the fulfilment of Isa 37.7 (וְהִפַּלְתִּיו בַּחֶרֶב בְּאַרְצוֹ ~ בָּנָיו הִכֻּהוּ בַחֶרֶב); the existing fulfilment link records this."
+ },
+ {
+  "unit": "Isa.40.3a>Matt.3.3a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Matt.3.3a",
+  "to": "Isa.40.3a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Matt 3.3 quotes Isa 40.3 under ὁ ῥηθεὶς διὰ Ἠσαΐου (Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου ~ קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.40.6a>1Pet.1.22a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Pet.1.22a",
+  "to": "Isa.40.6a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Pet 1.24-25 quotes Isa 40.6-8 (πᾶσα σὰρξ ὡς χόρτος ... τὸ δὲ ῥῆμα κυρίου μένει εἰς τὸν αἰῶνα ~ כָּל־הַבָּשָׂר חָצִיר ... וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.40.9a>Isa.62.10a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.62.10a",
+  "to": "Isa.40.9a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 62.11 repeats Isa 40.10 verbatim, הִנֵּה שְׂכָרוֹ אִתּוֹ וּפְעֻלָּתוֹ לְפָנָיו, within a passage that also echoes פַּנּוּ דֶּרֶךְ and מְסִלָּה of Isa 40.3."
+ },
+ {
+  "unit": "Isa.40.12a>Rom.11.33a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.11.33a",
+  "to": "Isa.40.12a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 11.34 quotes Isa 40.13 (Τίς γὰρ ἔγνω νοῦν κυρίου; ἢ τίς σύμβουλος αὐτοῦ ἐγένετο; ~ מִי־תִכֵּן אֶת־רוּחַ יְהוָה וְאִישׁ עֲצָתוֹ יוֹדִיעֶנּוּ); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Isa.41.1a>Isa.44.6a>formula",
+  "outcome": "confirmed",
+  "from": "Isa.44.6a",
+  "to": "Isa.41.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 44.6 restates the self-predication of Isa 41.4 (אֲנִי יְהוָה רִאשׁוֹן וְאֶת־אַחֲרֹנִים אֲנִי־הוּא) as אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן, a formula distinctive to this section of the book."
+ },
+ {
+  "unit": "Isa.41.1a>Isa.48.12a>formula",
+  "outcome": "confirmed",
+  "from": "Isa.48.12a",
+  "to": "Isa.41.1a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 48.12 restates the self-predication of Isa 41.4 as אֲנִי־הוּא אֲנִי רִאשׁוֹן אַף אֲנִי אַחֲרוֹן, keeping אֲנִי־הוּא and the first-and-last pair."
+ },
+ {
+  "unit": "Isa.41.8a>2Chr.20.5a>repetition",
+  "outcome": "merge confirmed",
+  "from": "2Chr.20.5a",
+  "to": "Isa.41.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "2 Chr 20.7 and Isa 41.8 share the epithet זֶרַע אַבְרָהָם אֹהַבְךָ / זֶרַע אַבְרָהָם אֹהֲבִי; the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Isa.41.8a>Jas.2.21a>callback",
+  "outcome": "merge confirmed",
+  "from": "Jas.2.21a",
+  "to": "Isa.41.8a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Jas 2.23 calls Abraham φίλος θεοῦ, recalling אַבְרָהָם אֹהֲבִי of Isa 41.8; the existing callback link records the same connection."
+ },
+ {
+  "unit": "Isa.42.5a>Isa.49.8a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.49.8a",
+  "to": "Isa.42.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 49.8 repeats Isa 42.6 verbatim, וְאֶצָּרְךָ וְאֶתֶּנְךָ לִבְרִית עָם, applying the same commission to the servant."
+ },
+ {
+  "unit": "Isa.42.5a>Isa.49.4a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.49.4a",
+  "to": "Isa.42.5a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 49.6 renews the servant's commission of Isa 42.6 with the same phrase, וּנְתַתִּיךָ לְאוֹר גּוֹיִם ~ וְאֶתֶּנְךָ ... לְאוֹר גּוֹיִם."
+ },
+ {
+  "unit": "Isa.42.8a>Isa.48.9a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.48.9a",
+  "to": "Isa.42.8a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 48.11 repeats Isa 42.8 verbatim, וּכְבוֹדִי לְאַחֵר לֹא־אֶתֵּן, in the same argument about YHWH's name."
+ },
+ {
+  "unit": "Isa.44.6a>Isa.48.12a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.48.12a",
+  "to": "Isa.44.6a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 48.12 repeats אֲנִי רִאשׁוֹן ... אַחֲרוֹן from Isa 44.6; the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Isa.44.23a>Isa.49.13a>formula",
+  "outcome": "merge confirmed",
+  "from": "Isa.49.13a",
+  "to": "Isa.44.23a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 49.13 repeats the hymnic summons of Isa 44.23, רָנּוּ שָׁמַיִם ... פִּצְחוּ הָרִים רִנָּה; the existing formula link records the same wording."
+ },
+ {
+  "unit": "Isa.48.22a>Isa.57.20a>formula",
+  "outcome": "confirmed",
+  "from": "Isa.57.20a",
+  "to": "Isa.48.22a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Isa 57.21 repeats the refrain of Isa 48.22, אֵין שָׁלוֹם אָמַר יְהוָה לָרְשָׁעִים, with only אֱלֹהַי for יְהוָה."
+ },
+ {
+  "unit": "Isa.49.17a>Isa.60.4a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.60.4a",
+  "to": "Isa.49.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 60.4 repeats Isa 49.18 verbatim, שְׂאִי־סָבִיב עֵינַיִךְ וּרְאִי כֻּלָּם נִקְבְּצוּ בָאוּ־לָךְ, again of Zion's returning children."
+ },
+ {
+  "unit": "Isa.49.24a>Isa.60.15a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.60.15a",
+  "to": "Isa.49.24a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 60.16 repeats Isa 49.26 verbatim, וְיָדַעַתְּ כִּי אֲנִי יְהוָה מוֹשִׁיעֵךְ וְגֹאֲלֵךְ אֲבִיר יַעֲקֹב, together with the nursing image of Isa 49.23."
+ },
+ {
+  "unit": "Isa.50.2a>Isa.59.1a>callback",
+  "outcome": "confirmed",
+  "from": "Isa.59.1a",
+  "to": "Isa.50.2a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Isa 59.1 answers the question of Isa 50.2 in the same construction: הֵן לֹא־קָצְרָה יַד־יְהוָה מֵהוֹשִׁיעַ ~ הֲקָצוֹר קָצְרָה יָדִי מִפְּדוּת, with the unanswered calling (מִשְּׁמוֹעַ / וְאֵין עוֹנֶה)."
+ },
+ {
+  "unit": "Isa.51.15a>Jer.31.35a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.31.35a",
+  "to": "Isa.51.15a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 31.35 shares the doxology of Isa 51.15 verbatim, רֹגַע הַיָּם וַיֶּהֱמוּ גַלָּיו יְהוָה צְבָאוֹת שְׁמוֹ; the existing repetition link records this wording."
+ },
+ {
+  "unit": "Isa.51.15a>Isa.59.18a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "Isa.59.18a",
+  "to": "Isa.51.15a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 59.21 (וּדְבָרַי אֲשֶׁר־שַׂמְתִּי בְּפִיךָ) and Isa 51.16 (וָאָשִׂים דְּבָרַי בְּפִיךָ) share the commissioning idiom of putting words in the mouth, which recurs widely (Num 22.38, Deut 18.18, Jer 1.9); neither text shows that one takes up the other."
+ },
+ {
+  "unit": "Isa.52.7a>Nah.2.1a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Nah.2.1a",
+  "to": "Isa.52.7a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Nah 2.1 shares with Isa 52.7 the line עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם; the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Isa.55.3a>2Chr.6.40a>repetition",
+  "outcome": "parallel, no direction",
+  "from": "2Chr.6.40a",
+  "to": "Isa.55.3a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "2 Chr 6.42 (זָכְרָה לְחַסְדֵי דָּוִיד עַבְדֶּךָ) and Isa 55.3 (חַסְדֵי דָוִד הַנֶּאֱמָנִים) share the phrase חַסְדֵי דָוִד; Solomon's prayer closes with a psalm (cf. Ps 132.8-10) and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Isa.55.3a>Isa.60.8a>repetition",
+  "outcome": "confirmed",
+  "from": "Isa.60.8a",
+  "to": "Isa.55.3a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 60.9 repeats the closing of Isa 55.5, לְשֵׁם יְהוָה אֱלֹהַיִךְ וְלִקְדוֹשׁ יִשְׂרָאֵל כִּי פֵאֲרָךְ ~ לְמַעַן יְהוָה אֱלֹהֶיךָ וְלִקְדוֹשׁ יִשְׂרָאֵל כִּי פֵאֲרָךְ, again of nations coming to Zion."
+ },
+ {
+  "unit": "Isa.57.14a>Isa.62.10a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.62.10a",
+  "to": "Isa.57.14a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 62.10 repeats the road-building summons of Isa 57.14, סֹלּוּ סֹלּוּ ... פַּנּוּ דֶּרֶךְ; the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Isa.63.10a>Ps.51.12a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Ps.51.12a",
+  "to": "Isa.63.10a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Ps 51.13 (וְרוּחַ קָדְשְׁךָ אַל־תִּקַּח מִמֶּנִּי) and Isa 63.10-11 (וְעִצְּבוּ אֶת־רוּחַ קָדְשׁוֹ) share the rare phrase רוּחַ קֹדֶשׁ, but in unrelated settings, a personal plea and a national history, and neither text shows dependence."
+ },
+ {
+  "unit": "Isa.64.1a>1Cor.2.9a>quotation",
+  "outcome": "merge confirmed",
+  "from": "1Cor.2.9a",
+  "to": "Isa.64.1a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "1 Cor 2.9 cites under καθὼς γέγραπται a saying close to Isa 64.3 (ὀφθαλμὸς οὐκ εἶδεν καὶ οὖς οὐκ ἤκουσεν ~ לֹא־שָׁמְעוּ לֹא הֶאֱזִינוּ עַיִן לֹא־רָאָתָה); the existing quotation link records this wording and its divergence."
+ },
+ {
+  "unit": "Isa.65.1a>Rom.10.18a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Rom.10.18a",
+  "to": "Isa.65.1a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Rom 10.20-21 quotes Isa 65.1-2 by name (Εὑρέθην ἐν τοῖς ἐμὲ μὴ ζητοῦσιν ~ נִמְצֵאתִי לְלֹא בִקְשֻׁנִי; ἐξεπέτασα τὰς χεῖράς μου ~ פֵּרַשְׂתִּי יָדַי); the existing quotation links record both clauses."
+ },
+ {
+  "unit": "Isa.65.8a>Hos.2.16a>callback",
+  "outcome": "parallel, no direction",
+  "from": "Hos.2.16a",
+  "to": "Isa.65.8a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Hos 2.17 (וְאֶת־עֵמֶק עָכוֹר לְפֶתַח תִּקְוָה) and Isa 65.10 (וְעֵמֶק עָכוֹר לְרֵבֶץ בָּקָר) each turn the valley of Achor into a place of blessing with different predicates; both look back to the Achor tradition, and neither text shows dependence on the other."
+ },
+ {
+  "unit": "Isa.65.11a>Isa.66.3a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.66.3a",
+  "to": "Isa.65.11a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 66.4 repeats the reason clause of Isa 65.12 nearly verbatim (קָרָאתִי ... דִּבַּרְתִּי וְלֹא שָׁמְעוּ וַיַּעֲשׂוּ הָרַע בְּעֵינַי וּבַאֲשֶׁר לֹא־חָפַצְתִּי); the existing repetition link records this."
+ },
+ {
+  "unit": "Isa.65.17a>Isa.66.22a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Isa.66.22a",
+  "to": "Isa.65.17a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Isa 66.22 takes up הַשָּׁמַיִם הַחֳדָשִׁים וְהָאָרֶץ הַחֲדָשָׁה from Isa 65.17 (שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה); the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Isa.66.1a>Acts.7.48a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Acts.7.48a",
+  "to": "Isa.66.1a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Acts 7.49-50 quotes Isa 66.1-2 as the prophet's words (Ὁ οὐρανός μοι θρόνος ... ποῖον οἶκον οἰκοδομήσετέ μοι ~ הַשָּׁמַיִם כִּסְאִי ... אֵי־זֶה בַיִת אֲשֶׁר תִּבְנוּ־לִי); the existing quotation links record this wording."
+ },
+ {
+  "unit": "Isa.66.22a>Dan.12.2a>callback",
+  "outcome": "merge confirmed",
+  "from": "Dan.12.2a",
+  "to": "Isa.66.22a",
+  "type": "callback",
+  "keep_note": null,
+  "reason": "Dan 12.2 uses לְדִרְאוֹן עוֹלָם, the rare noun found elsewhere only in Isa 66.24 (וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר), in the same setting of the fate of the dead; the existing callback link records this."
+ },
+ {
+  "unit": "Isa.66.22a>Mark.9.42a>quotation",
+  "outcome": "merge confirmed",
+  "from": "Mark.9.42a",
+  "to": "Isa.66.22a",
+  "type": "quotation",
+  "keep_note": null,
+  "reason": "Mark 9.48 takes up Isa 66.24 (ὁ σκώληξ αὐτῶν οὐ τελευτᾷ καὶ τὸ πῦρ οὐ σβέννυται ~ תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה); the existing quotation link records this wording."
+ },
+ {
+  "unit": "Jer.2.4a>Jer.2.9a>repetition",
+  "outcome": "confirmed",
+  "from": "Jer.2.9a",
+  "to": "Jer.2.4a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 2.11 (וְעַמִּי הֵמִיר כְּבוֹדוֹ בְּלוֹא יוֹעִיל) takes up the catchword for idols from Jer 2.8 (וְאַחֲרֵי לֹא־יוֹעִלוּ הָלָכוּ) within the same speech."
+ },
+ {
+  "unit": "Jer.3.16a>Jer.7.24a>formula",
+  "outcome": "parallel, no direction",
+  "from": "Jer.7.24a",
+  "to": "Jer.3.16a",
+  "type": "formula",
+  "keep_note": null,
+  "reason": "Jer 7.24 and Jer 3.17 share שְׁרִרוּת לִבָּם הָרָע, a stock phrase that recurs throughout Jeremiah (Jer 9.13, 11.8, 13.10, 16.12, 18.12); neither passage takes up the other."
+ },
+ {
+  "unit": "Jer.4.3a>Hos.10.11a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Hos.10.11a",
+  "to": "Jer.4.3a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Hos 10.12 and Jer 4.3 share the exhortation נִירוּ לָכֶם נִיר verbatim; the existing repetition link records the same wording."
+ },
+ {
+  "unit": "Jer.4.27a>Jer.5.18a>repetition",
+  "outcome": "merge confirmed",
+  "from": "Jer.5.18a",
+  "to": "Jer.4.27a",
+  "type": "repetition",
+  "keep_note": null,
+  "reason": "Jer 5.18 repeats the qualification of Jer 4.27 (לֹא־אֶעֱשֶׂה אִתְּכֶם כָּלָה ~ וְכָלָה לֹא אֶעֱשֶׂה); the existing repetition link records the same wording."
+ }
+]

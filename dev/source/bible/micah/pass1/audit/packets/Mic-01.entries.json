@@ -1,0 +1,1786 @@
+[
+{
+"id": "Mic.1.1a",
+"ref": "Mic.1.1",
+"end": "Mic.1.1",
+"heb": "דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־מִיכָה הַמֹּרַשְׁתִּי בִּימֵי יוֹתָם אָחָז יְחִזְקִיָּה מַלְכֵי יְהוּדָה אֲשֶׁר־חָזָה עַל־שֹׁמְרוֹן וִירוּשָׁלִָם",
+"gloss": "The word of YHWH which came to Micah the Morashtite in the days of Jotham, Ahaz, Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem",
+"claim": "The superscription states that what follows is the word of YHWH that came to Micah of Moresheth in the reigns of Jotham, Ahaz and Hezekiah of Judah, which he 'saw' concerning Samaria and Jerusalem.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription",
+"criterion": "word-event formula with dating and object"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Jer.26.18",
+"type": "quotation",
+"note": "elders cite מִיכָה הַמּוֹרַשְׁתִּי ... בִּימֵי חִזְקִיָּהוּ and quote Mic 3.12",
+"to": [
+"Jer.26.17a"
+]
+},
+{
+"ref": "Hos.1.1",
+"type": "formula",
+"note": "בִּימֵי ... יוֹתָם אָחָז יְחִזְקִיָּה מַלְכֵי יְהוּדָה",
+"to": [
+"Hos.1.1a"
+]
+}
+],
+"metaCandidate": "Reigns of Jotham, Ahaz, Hezekiah; Moresheth-gath in the Shephelah",
+"keyTerms": [
+{
+"lemma": "דְּבַר־יְהוָה",
+"gloss": "word of YHWH"
+},
+{
+"lemma": "חָזָה",
+"gloss": "see (in vision)"
+}
+]
+},
+{
+"id": "Mic.1.2a",
+"ref": "Mic.1.2",
+"end": "Mic.1.4",
+"heb": "שִׁמְעוּ עַמִּים כֻּלָּם הַקְשִׁיבִי אֶרֶץ וּמְלֹאָהּ וִיהִי אֲדֹנָי יְהוִה בָּכֶם לְעֵד אֲדֹנָי מֵהֵיכַל קָדְשׁוֹ … כִּי־הִנֵּה יְהוָה יֹצֵא מִמְּקוֹמוֹ וְיָרַד וְדָרַךְ עַל־במותי אָרֶץ … וְנָמַסּוּ הֶהָרִים תַּחְתָּיו וְהָעֲמָקִים יִתְבַּקָּעוּ כַּדּוֹנַג מִפְּנֵי הָאֵשׁ כְּמַיִם מֻגָּרִים בְּמוֹרָד",
+"gloss": "Hear, peoples, all of them; give heed, earth and what fills it; and let the Lord YHWH be against you as witness, the Lord from his holy temple; for behold, YHWH is going out from his place, and he will come down and tread upon the high places of the earth; and the mountains will melt under him and the valleys split open, like wax before the fire, like waters poured down a slope",
+"claim": "Micah summons all peoples and the earth to hear, with the Lord YHWH as witness from His holy temple, for YHWH is coming out from His place to tread on the heights of the earth, and mountains melt and valleys split before Him.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "all peoples; the earth",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "summons and theophany",
+"criterion": "universal call שִׁמְעוּ ... הַקְשִׁיבִי; כִּי־הִנֵּה + participle; similes"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "1Kgs.22.28",
+"type": "repetition",
+"note": "שִׁמְעוּ עַמִּים כֻּלָּם (words of Micaiah son of Imlah)",
+"to": [
+"1Kgs.22.24a"
+]
+},
+{
+"ref": "Amos.4.13",
+"type": "repetition",
+"note": "דֹּרֵךְ עַל־בָּמֳתֵי אָרֶץ",
+"to": [
+"Amos.4.12a"
+]
+}
+],
+"divergence": "Ketiv במותי / qere בָּמֳתֵי (1.3). Unverified.",
+"keyTerms": [
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "דָּרַךְ",
+"gloss": "tread"
+},
+{
+"lemma": "מָסַס",
+"gloss": "melt"
+}
+]
+},
+{
+"id": "Mic.1.5a",
+"ref": "Mic.1.5",
+"end": "Mic.1.7",
+"heb": "בְּפֶשַׁע יַעֲקֹב כָּל־זֹאת וּבְחַטֹּאות בֵּית יִשְׂרָאֵל מִי־פֶשַׁע יַעֲקֹב הֲלוֹא שֹׁמְרוֹן וּמִי בָּמוֹת יְהוּדָה הֲלוֹא יְרוּשָׁלִָם … וְשַׂמְתִּי שֹׁמְרוֹן לְעִי הַשָּׂדֶה לְמַטָּעֵי כָרֶם וְהִגַּרְתִּי לַגַּי אֲבָנֶיהָ וִיסֹדֶיהָ אֲגַלֶּה … שְׁמָמָה כִּי מֵאֶתְנַן זוֹנָה קִבָּצָה וְעַד־אֶתְנַן זוֹנָה",
+"gloss": "For the transgression of Jacob is all this, and for the sins of the house of Israel; what is the transgression of Jacob? is it not Samaria? and what are the high places of Judah? are they not Jerusalem? And I will make Samaria a ruin-heap of the field, plantings of a vineyard, and I will pour down her stones into the valley and uncover her foundations … for from the hire of a harlot she gathered them, and to the hire of a harlot they shall return",
+"claim": "YHWH declares that all this is for Jacob's transgression and Israel's sins, identified with Samaria and Jerusalem; He will make Samaria a heap, pour its stones into the valley, smash its images, burn its hire, for it gathered them from a harlot's hire and they will return to it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "Samaria and Jerusalem",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Samaria",
+"ref": "Mic.1.5",
+"note": "the transgression of Jacob"
+},
+{
+"evaluator": "God",
+"of": "Jerusalem",
+"ref": "Mic.1.5",
+"note": "the high places of Judah"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "rhetorical question-answer; first-person weqatal verbs; כִּי motivation"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"divergence": "LXX reads 'the sin of the house of Judah' for 'the high places of Judah' (1.5). Unverified.",
+"metaCandidate": "Assyrian conquest of Samaria (722/720), Sargon II annals",
+"keyTerms": [
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+},
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "אֶתְנַן",
+"gloss": "harlot's hire"
+},
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+}
+]
+},
+{
+"id": "Mic.1.8a",
+"ref": "Mic.1.8",
+"end": "Mic.1.9",
+"heb": "עַל־זֹאת אֶסְפְּדָה וְאֵילִילָה אֵילְכָה שילל וְעָרוֹם אֶעֱשֶׂה מִסְפֵּד כַּתַּנִּים וְאֵבֶל כִּבְנוֹת",
+"gloss": "For this I will lament and wail, I will go barefoot and naked; I will make lamentation like the jackals and mourning like the ostriches",
+"claim": "Micah declares that he will lament and go stripped and barefoot, wailing like jackals and ostriches, because Samaria's wound is incurable and has reached Judah, to the gate of his people, to Jerusalem.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "lament",
+"criterion": "first-person cohortatives of mourning; כִּי motivation"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"divergence": "Ketiv שילל / qere שׁוֹלָל ('barefoot/stripped'). Unverified.",
+"keyTerms": [
+{
+"lemma": "סָפַד",
+"gloss": "lament"
+},
+{
+"lemma": "יָלַל",
+"gloss": "wail"
+},
+{
+"lemma": "מַכָּה",
+"gloss": "wound"
+},
+{
+"lemma": "שַׁעַר",
+"gloss": "gate"
+}
+]
+},
+{
+"id": "Mic.1.10a",
+"ref": "Mic.1.10",
+"end": "Mic.1.16",
+"heb": "בְּגַת אַל־תַּגִּידוּ בָּכוֹ … רְתֹם הַמֶּרְכָּבָה לָרֶכֶשׁ יוֹשֶׁבֶת לָכִישׁ רֵאשִׁית חַטָּאת הִיא לְבַת־צִיּוֹן כִּי־בָךְ נִמְצְאוּ פִּשְׁעֵי … עֹד הַיֹּרֵשׁ אָבִי לָךְ יוֹשֶׁבֶת מָרֵשָׁה עַד־עֲדֻּלָּם יָבוֹא כְּבוֹד … קָרְחִי וָגֹזִּי עַל־בְּנֵי תַּעֲנוּגָיִךְ הַרְחִבִי קָרְחָתֵךְ כַּנֶּשֶׁר כִּי גָלוּ",
+"gloss": "In Gath do not tell … harness the chariot to the steed, inhabitant of Lachish; she was the beginning of sin for the daughter of Zion, for in you were found the transgressions of Israel … again I will bring the dispossessor to you, inhabitant of Mareshah; to Adullam shall come the glory of Israel; make yourself bald and shave for the sons of your delight; widen your baldness like the vulture, for they have gone into exile from you",
+"claim": "Micah laments over a series of Judean towns (Gath, Beth-leaphrah, Shaphir, Zaanan, Beth-ezel, Maroth, Lachish, Moresheth-gath, Achzib, Mareshah, Adullam) with wordplays on their names, declaring that evil has come down from YHWH to Jerusalem's gate, that Lachish was the beginning of sin for daughter Zion, and that their children go into exile.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "towns of the Shephelah",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament with place-name wordplay",
+"criterion": "series of town names with punning imperatives/descriptions"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "רֵאשִׁית חַטָּאת הִיא",
+"note": "Lachish is called \"the beginning (רֵאשִׁית) of sin\" for daughter Zion — first in sequence/precedence."
+},
+"links": [
+{
+"ref": "2Sam.1.20",
+"type": "repetition",
+"note": "בְּגַת אַל־תַּגִּידוּ (David's lament)",
+"to": [
+"2Sam.1.19a"
+]
+}
+],
+"divergence": "Ketiv התפלשתי / qere הִתְפַּלָּשִׁי (1.10). Unverified.",
+"metaCandidate": "Sennacherib's 701 campaign in the Shephelah (Lachish reliefs; Sennacherib Prism); sites Lachish, Mareshah, Achzib, Moresheth-gath",
+"flag": {
+"reason": "Many lines (1.10-1.15) are textually difficult; several renderings of the wordplays are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "רֵאשִׁית",
+"gloss": "beginning"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "גָּלָה",
+"gloss": "go into exile"
+}
+]
+},
+{
+"id": "Mic.2.1a",
+"ref": "Mic.2.1",
+"end": "Mic.2.5",
+"heb": "הוֹי חֹשְׁבֵי־אָוֶן וּפֹעֲלֵי רָע עַל־מִשְׁכְּבוֹתָם בְּאוֹר הַבֹּקֶר יַעֲשׂוּהָ כִּי יֶשׁ־לְאֵל יָדָם … וְחָמְדוּ שָׂדוֹת וְגָזָלוּ וּבָתִּים וְנָשָׂאוּ וְעָשְׁקוּ גֶּבֶר וּבֵיתוֹ וְאִישׁ וְנַחֲלָתוֹ … לָכֵן כֹּה אָמַר יְהוָה הִנְנִי חֹשֵׁב עַל־הַמִּשְׁפָּחָה הַזֹּאת רָעָה אֲשֶׁר לֹא־תָמִישׁוּ מִשָּׁם צַוְּארֹתֵיכֶם וְלֹא תֵלְכוּ רוֹמָה כִּי עֵת רָעָה הִיא … לָכֵן לֹא־יִהְיֶה לְךָ מַשְׁלִיךְ חֶבֶל בְּגוֹרָל בִּקְהַל יְהוָה",
+"gloss": "Woe to those who devise iniquity and work evil on their beds; in the light of morning they do it, for it is in the power of their hand; and they covet fields and seize them, and houses and take them, and they oppress a man and his house, a man and his inheritance. Therefore thus says YHWH: behold, I am devising against this family an evil from which you shall not remove your necks, and you shall not walk haughtily, for it is an evil time … therefore you shall have no one casting the line by lot in the assembly of YHWH",
+"claim": "Micah pronounces woe on those who plan evil at night and seize fields and houses by force, oppressing a man and his inheritance; YHWH declares He is devising evil against this family from which they cannot escape, a taunt will be raised over them, their fields will be divided to others, and they will have no one to cast the measuring line in YHWH's assembly.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "land-grabbers in Judah",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "land-grabbers",
+"ref": "Mic.2.1",
+"note": "devise iniquity, covet and seize fields and houses"
+}
+],
+"subject": [
+"law",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "woe oracle with judgment",
+"criterion": "הוֹי + participles; לָכֵן כֹּה אָמַר; correspondence חֹשְׁבֵי / חֹשֵׁב"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Exod.20.17",
+"type": "callback",
+"note": "לֹא תַחְמֹד בֵּית רֵעֶךָ / וְחָמְדוּ ... וּבָתִּים",
+"to": [
+"Exod.20.17a"
+]
+},
+{
+"ref": "Amos.5.13",
+"type": "repetition",
+"note": "כִּי עֵת רָעָה הִיא",
+"to": [
+"Amos.5.10a"
+]
+}
+],
+"flag": {
+"reason": "2.4 (the taunt-song) is syntactically difficult; לְשׁוֹבֵב ('to an apostate'/'in return') uncertain."
+},
+"keyTerms": [
+{
+"lemma": "חָמַד",
+"gloss": "covet"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "חָשַׁב",
+"gloss": "devise"
+},
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mic.2.1a -> Exod.20.17: וְחָמְדוּ",
+"link_words_not_in_target: Mic.2.1a -> Exod.20.17: וּבָתִּים"
+]
+},
+{
+"id": "Mic.2.6a",
+"ref": "Mic.2.6",
+"end": "Mic.2.11",
+"heb": "אַל־תַּטִּפוּ יַטִּיפוּן לֹא־יַטִּפוּ לָאֵלֶּה לֹא יִסַּג כְּלִמּוֹת … הֶאָמוּר בֵּית־יַעֲקֹב הֲקָצַר רוּחַ יְהוָה אִם־אֵלֶּה מַעֲלָלָיו הֲלוֹא דְבָרַי יֵיטִיבוּ עִם הַיָּשָׁר הוֹלֵךְ … קוּמוּ וּלְכוּ כִּי לֹא־זֹאת הַמְּנוּחָה בַּעֲבוּר טָמְאָה תְּחַבֵּל וְחֶבֶל נִמְרָץ … לוּ־אִישׁ הֹלֵךְ רוּחַ וָשֶׁקֶר כִּזֵּב אַטִּף לְךָ לַיַּיִן וְלַשֵּׁכָר וְהָיָה מַטִּיף הָעָם הַזֶּה",
+"gloss": "Do not preach! they preach; they shall not preach of these things; reproaches will not depart … is it being said, house of Jacob: is the spirit of YHWH impatient? are these his deeds? do not my words do good to the one who walks uprightly? … arise and go, for this is not the resting place, because of uncleanness that destroys with a grievous destruction … if a man walking in wind and falsehood lied: I will preach to you of wine and strong drink, he would be the preacher of this people",
+"claim": "Micah reports opponents who forbid him to preach and deny that YHWH would act so, and YHWH answers that His words do good to the upright, while His people rise as an enemy, strip peaceful passers-by and evict women and children; He tells them to leave because the land is not a resting place, on account of uncleanness, and remarks that a liar preaching wine and strong drink would be this people's preacher.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "house of Jacob",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "my people",
+"ref": "Mic.2.8",
+"note": "\"rises up as an enemy\""
+},
+{
+"evaluator": "Micah",
+"of": "the preacher of this people",
+"ref": "Mic.2.11",
+"note": "one walking in wind and falsehood, preaching wine and strong drink"
+}
+],
+"subject": [
+"the_text",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "disputation",
+"criterion": "quoted opponents' speech; rhetorical questions; divine reply with indictment and imperatives"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר טָמְאָה",
+"gloss": "because of uncleanness",
+"class": "causal",
+"who": "YHWH (reason for expulsion)"
+}
+],
+"links": [
+{
+"ref": "Amos.7.16",
+"type": "callback",
+"note": "וְלֹא תַטִּיף עַל־בֵּית יִשְׂחָק / אַל־תַּטִּפוּ",
+"to": [
+"Amos.7.14a"
+]
+},
+{
+"ref": "Deut.12.9",
+"type": "callback",
+"note": "הַמְּנוּחָה (the resting place)",
+"to": [
+"Deut.12.8a"
+]
+}
+],
+"ambiguity": "Speakers in 2.6-2.7 shift without markers; who says 'do not preach' and who answers is not stated explicitly.",
+"flag": {
+"reason": "2.6-2.9 contain several obscure phrases (אֶתְמוּל, מִמּוּל שַׂלְמָה אֶדֶר); the speaker allocation and reading are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "נָטַף",
+"gloss": "drip/preach"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "מְנוּחָה",
+"gloss": "resting place"
+},
+{
+"lemma": "טֻמְאָה",
+"gloss": "uncleanness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Mic.2.6a -> Amos.7.16: אַל־תַּטִּפוּ"
+]
+},
+{
+"id": "Mic.2.12a",
+"ref": "Mic.2.12",
+"end": "Mic.2.13",
+"heb": "אָסֹף אֶאֱסֹף יַעֲקֹב כֻּלָּךְ קַבֵּץ אֲקַבֵּץ שְׁאֵרִית יִשְׂרָאֵל יַחַד אֲשִׂימֶנּוּ כְּצֹאן בָּצְרָה כְּעֵדֶר בְּתוֹךְ הַדָּבְרוֹ תְּהִימֶנָה מֵאָדָם … עָלָה הַפֹּרֵץ לִפְנֵיהֶם פָּרְצוּ וַיַּעֲבֹרוּ שַׁעַר וַיֵּצְאוּ בוֹ וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם וַיהוָה בְּרֹאשָׁם",
+"gloss": "I will surely gather Jacob, all of you; I will surely assemble the remnant of Israel; together I will set them like sheep of Bozrah, like a flock in the midst of its pasture; they will be noisy with people. The breaker goes up before them; they break through and pass the gate and go out by it; and their king passes on before them, and YHWH at their head",
+"claim": "YHWH declares that He will gather all Jacob and the remnant of Israel like a flock in its fold; the breaker goes up before them, they break out through the gate, and their king passes before them with YHWH at their head.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "Jacob/Israel",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "emphatic infinitive absolute + first-person yiqtol; pastoral simile; perfect-tense depiction"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"ambiguity": "Whether 'the breaker' and 'their king' are YHWH or another figure is not stated.",
+"flag": {
+"reason": "Relation of this salvation oracle to the surrounding judgment speech (whether it is quoted from false prophets) is unclear."
+},
+"keyTerms": [
+{
+"lemma": "אָסַף",
+"gloss": "gather"
+},
+{
+"lemma": "קָבַץ",
+"gloss": "assemble"
+},
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "פֹּרֵץ",
+"gloss": "breaker"
+}
+]
+},
+{
+"id": "Mic.3.1a",
+"ref": "Mic.3.1",
+"end": "Mic.3.4",
+"heb": "וָאֹמַר שִׁמְעוּ־נָא רָאשֵׁי יַעֲקֹב וּקְצִינֵי בֵּית יִשְׂרָאֵל הֲלוֹא לָכֶם לָדַעַת אֶת־הַמִּשְׁפָּט … שֹׂנְאֵי טוֹב וְאֹהֲבֵי רעה גֹּזְלֵי עוֹרָם מֵעֲלֵיהֶם וּשְׁאֵרָם מֵעַל עַצְמוֹתָם … וַאֲשֶׁר אָכְלוּ שְׁאֵר עַמִּי וְעוֹרָם מֵעֲלֵיהֶם הִפְשִׁיטוּ וְאֶת־עַצְמֹתֵיהֶם פִּצֵּחוּ וּפָרְשׂוּ כַּאֲשֶׁר בַּסִּיר וּכְבָשָׂר בְּתוֹךְ קַלָּחַת … אָז יִזְעֲקוּ אֶל־יְהוָה וְלֹא יַעֲנֶה אוֹתָם וְיַסְתֵּר פָּנָיו מֵהֶם בָּעֵת הַהִיא כַּאֲשֶׁר הֵרֵעוּ מַעַלְלֵיהֶם",
+"gloss": "And I said: hear, please, heads of Jacob and rulers of the house of Israel: is it not for you to know justice? haters of good and lovers of evil, who tear their skin from upon them and their flesh from upon their bones; and who eat the flesh of my people and strip their skin from upon them and break their bones and spread them as in the pot and as flesh in the midst of the cauldron; then they will cry to YHWH and he will not answer them, and he will hide his face from them at that time, as they have made their deeds evil",
+"claim": "Micah charges the heads and rulers of Israel, whose duty is to know justice, with hating good and loving evil and devouring the people like meat in a pot; he declares that when they cry to YHWH He will not answer but hide His face, according to their evil deeds.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "heads of Jacob and rulers of the house of Israel",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "heads of Jacob",
+"ref": "Mic.3.2",
+"note": "\"haters of good and lovers of evil\" who devour the people"
+}
+],
+"subject": [
+"law",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "judgment speech",
+"criterion": "first-person וָאֹמַר; summons; rhetorical question; participial indictment; אָז announcement"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"divergence": "Ketiv רעה / qere רָע (3.2). Unverified.",
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "קָצִין",
+"gloss": "ruler"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "Mic.3.5a",
+"ref": "Mic.3.5",
+"end": "Mic.3.7",
+"heb": "כֹּה אָמַר יְהוָה עַל־הַנְּבִיאִים הַמַּתְעִים אֶת־עַמִּי הַנֹּשְׁכִים בְּשִׁנֵּיהֶם וְקָרְאוּ שָׁלוֹם וַאֲשֶׁר לֹא־יִתֵּן עַל־פִּיהֶם וְקִדְּשׁוּ עָלָיו מִלְחָמָה … לָכֵן לַיְלָה לָכֶם מֵחָזוֹן וְחָשְׁכָה לָכֶם מִקְּסֹם וּבָאָה הַשֶּׁמֶשׁ עַל־הַנְּבִיאִים וְקָדַר עֲלֵיהֶם הַיּוֹם … וּבֹשׁוּ הַחֹזִים וְחָפְרוּ הַקֹּסְמִים וְעָטוּ עַל־שָׂפָם כֻּלָּם כִּי אֵין מַעֲנֵה אֱלֹהִים",
+"gloss": "Thus says YHWH concerning the prophets who lead my people astray, who bite with their teeth and cry peace, and whoever does not put into their mouths, they sanctify war against him; therefore it shall be night to you without vision, and darkness to you without divination, and the sun shall go down on the prophets and the day grow dark over them; and the seers shall be ashamed and the diviners disgraced, and they shall all cover their lip, for there is no answer of God",
+"claim": "YHWH declares that the prophets who mislead His people, proclaiming peace to those who feed them and war against those who do not, will have night without vision and darkness without divination, and seers and diviners will be shamed because there is no answer from God.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "the prophets",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the prophets",
+"ref": "Mic.3.5",
+"note": "\"who lead my people astray\", proclaim peace for food"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "judgment oracle against prophets",
+"criterion": "messenger formula + participial indictment; לָכֵן announcement"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Jer.6.14",
+"type": "callback",
+"note": "prophets saying שָׁלוֹם",
+"to": [
+"Jer.6.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "חָזוֹן",
+"gloss": "vision"
+},
+{
+"lemma": "קֶסֶם",
+"gloss": "divination"
+},
+{
+"lemma": "מַעֲנֶה",
+"gloss": "answer"
+}
+]
+},
+{
+"id": "Mic.3.8a",
+"ref": "Mic.3.8",
+"end": "Mic.3.8",
+"heb": "וְאוּלָם אָנֹכִי מָלֵאתִי כֹחַ אֶת־רוּחַ יְהוָה וּמִשְׁפָּט וּגְבוּרָה לְהַגִּיד לְיַעֲקֹב פִּשְׁעוֹ וּלְיִשְׂרָאֵל חַטָּאתוֹ",
+"gloss": "But as for me, I am filled with power, with the spirit of YHWH, and justice and might, to declare to Jacob his transgression and to Israel his sin",
+"claim": "Micah declares that he, in contrast to those prophets, is filled with power, with the spirit of YHWH, justice and might, in order to declare to Jacob his transgression and to Israel his sin.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "hearers in Israel",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "himself",
+"ref": "Mic.3.8",
+"note": "\"filled with power, with the spirit of YHWH, justice and might\""
+}
+],
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "prophetic self-description",
+"criterion": "adversative וְאוּלָם + first-person verbal clause with purpose infinitives"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"flag": {
+"reason": "אֶת־רוּחַ יְהוָה may be an accusative of means ('by the spirit of YHWH') or a gloss; syntax uncertain."
+},
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "כֹּחַ",
+"gloss": "power"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+},
+{
+"lemma": "פֶּשַׁע",
+"gloss": "transgression"
+}
+]
+},
+{
+"id": "Mic.3.9a",
+"ref": "Mic.3.9",
+"end": "Mic.3.12",
+"heb": "שִׁמְעוּ־נָא זֹאת רָאשֵׁי בֵּית יַעֲקֹב וּקְצִינֵי בֵּית יִשְׂרָאֵל הַמֲתַעֲבִים מִשְׁפָּט וְאֵת כָּל־הַיְשָׁרָה … רָאשֶׁיהָ בְּשֹׁחַד יִשְׁפֹּטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסֹמוּ וְעַל־יְהוָה יִשָּׁעֵנוּ לֵאמֹר הֲלוֹא יְהוָה בְּקִרְבֵּנוּ לֹא־תָבוֹא עָלֵינוּ … לָכֵן בִּגְלַלְכֶם צִיּוֹן שָׂדֶה תֵחָרֵשׁ וִירוּשָׁלִַם עִיִּין תִּהְיֶה וְהַר הַבַּיִת לְבָמוֹת",
+"gloss": "Hear this, please, heads of the house of Jacob and rulers of the house of Israel, who abhor justice and pervert all that is straight … her heads judge for a bribe, and her priests teach for a price, and her prophets divine for silver, and on YHWH they lean, saying: is not YHWH in our midst? no evil shall come upon us. Therefore on account of you Zion shall be ploughed as a field and Jerusalem shall become heaps and the mountain of the house high places of a forest",
+"claim": "Micah charges the rulers who build Zion with bloodshed and judge for bribes, priests who teach for pay and prophets who divine for silver while claiming YHWH is among them so no evil will come, and declares that because of them Zion will be ploughed as a field, Jerusalem become heaps and the temple mount a wooded height.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "heads and rulers of Israel",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "heads, priests and prophets of Jerusalem",
+"ref": "Mic.3.11",
+"note": "judge for bribes, teach for price, divine for silver"
+}
+],
+"subject": [
+"god_purposes",
+"law",
+"history_geography"
+],
+"form": {
+"label": "judgment speech",
+"criterion": "summons with participial indictment; quotation of accused; לָכֵן announcement"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Jer.26.18",
+"type": "quotation",
+"note": "verbatim: צִיּוֹן שָׂדֶה תֵחָרֵשׁ וִירוּשָׁלַיִם עִיִּים תִּהְיֶה וְהַר הַבַּיִת לְבָמוֹת יָעַר, quoted as Micah's prophecy in Hezekiah's days",
+"to": [
+"Jer.26.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+},
+{
+"lemma": "קָסַם",
+"gloss": "divine"
+},
+{
+"lemma": "עִי",
+"gloss": "heap of ruins"
+}
+]
+},
+{
+"id": "Mic.4.1a",
+"ref": "Mic.4.1",
+"end": "Mic.4.4",
+"heb": "וְהָיָה בְּאַחֲרִית הַיָּמִים יִהְיֶה הַר בֵּית־יְהוָה נָכוֹן בְּרֹאשׁ הֶהָרִים וְנִשָּׂא הוּא מִגְּבָעוֹת וְנָהֲרוּ עָלָיו … וְהָלְכוּ גּוֹיִם רַבִּים וְאָמְרוּ לְכוּ וְנַעֲלֶה אֶל־הַר־יְהוָה וְאֶל־בֵּית אֱלֹהֵי יַעֲקֹב וְיוֹרֵנוּ מִדְּרָכָיו וְנֵלְכָה בְּאֹרְחֹתָיו כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר־יְהוָה … וְכִתְּתוּ חַרְבֹתֵיהֶם לְאִתִּים וַחֲנִיתֹתֵיהֶם לְמַזְמֵרוֹת לֹא־יִשְׂאוּ גּוֹי אֶל־גּוֹי חֶרֶב וְלֹא־יִלְמְדוּן עוֹד … וְאֵין מַחֲרִיד כִּי־פִי יְהוָה צְבָאוֹת",
+"gloss": "And it shall be in the latter part of the days, the mountain of the house of YHWH shall be established at the head of the mountains and lifted up above the hills, and peoples shall flow to it; and many nations shall go and say: come, let us go up to the mountain of YHWH and to the house of the God of Jacob, that he may teach us of his ways and we may walk in his paths, for from Zion shall go forth instruction, and the word of YHWH from Jerusalem … and they shall beat their swords into ploughshares and their spears into pruning hooks; nation shall not lift sword against nation, and they shall not learn war any more … and none shall make them afraid, for the mouth of YHWH of hosts has spoken",
+"claim": "Micah declares that in the latter days the mountain of YHWH's house will be established as chief of the mountains, nations will stream to it to be taught YHWH's ways since torah goes out from Zion, YHWH will judge between many peoples, they will beat swords into ploughshares and no longer learn war, and each will sit under his vine and fig tree unafraid, for YHWH's mouth has spoken.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "hearers in Judah",
+"subject": [
+"god_purposes",
+"the_text",
+"law"
+],
+"form": {
+"label": "eschatological oracle",
+"criterion": "temporal formula וְהָיָה בְּאַחֲרִית הַיָּמִים; quoted pilgrim speech; closing כִּי־פִי יְהוָה צְבָאוֹת דִּבֵּר"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "הַר בֵּית־יְהוָה נָכוֹן בְּרֹאשׁ הֶהָרִים וְנִשָּׂא הוּא",
+"note": "The mountain of YHWH's house is set \"at the head of the mountains\" (בְּרֹאשׁ הֶהָרִים) and \"lifted above the hills\" (נִשָּׂא ... מִגְּבָעוֹת)."
+},
+"links": [
+{
+"ref": "Isa.2.2",
+"type": "repetition",
+"note": "near-verbatim parallel Isa 2.2-4: וְהָיָה בְּאַחֲרִית הַיָּמִים נָכוֹן יִהְיֶה הַר בֵּית־יְהוָה בְּרֹאשׁ הֶהָרִים",
+"to": [
+"Isa.2.2a"
+]
+},
+{
+"ref": "Joel.4.10",
+"type": "callback",
+"note": "reversal: כֹּתּוּ אִתֵּיכֶם לַחֲרָבוֹת",
+"to": [
+"Joel.4.9a"
+]
+},
+{
+"ref": "1Kgs.5.5",
+"type": "formula",
+"note": "אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ",
+"to": [
+"1Kgs.5.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אַחֲרִית הַיָּמִים",
+"gloss": "latter part of the days"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+},
+{
+"lemma": "יָרָה",
+"gloss": "teach"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Mic.4.5a",
+"ref": "Mic.4.5",
+"end": "Mic.4.5",
+"heb": "כִּי כָּל־הָעַמִּים יֵלְכוּ אִישׁ בְּשֵׁם אֱלֹהָיו וַאֲנַחְנוּ נֵלֵךְ בְּשֵׁם־יְהוָה אֱלֹהֵינוּ לְעוֹלָם וָעֶד",
+"gloss": "For all the peoples walk each in the name of his god, but we will walk in the name of YHWH our God forever and ever",
+"claim": "A communal voice declares that while all peoples walk each in the name of its god, 'we' will walk in the name of YHWH our God forever.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "communal confession",
+"criterion": "first-person plural cohortative contrasted with כִּי clause"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"ambiguity": "The 'we' is not identified.",
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "הָלַךְ",
+"gloss": "walk"
+},
+{
+"lemma": "עוֹלָם",
+"gloss": "forever"
+}
+]
+},
+{
+"id": "Mic.4.6a",
+"ref": "Mic.4.6",
+"end": "Mic.4.8",
+"heb": "בַּיּוֹם הַהוּא נְאֻם־יְהוָה אֹסְפָה הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּצָה וַאֲשֶׁר … וְשַׂמְתִּי אֶת־הַצֹּלֵעָה לִשְׁאֵרִית וְהַנַּהֲלָאָה לְגוֹי עָצוּם וּמָלַךְ יְהוָה עֲלֵיהֶם בְּהַר צִיּוֹן מֵעַתָּה וְעַד־עוֹלָם … וְאַתָּה מִגְדַּל־עֵדֶר עֹפֶל בַּת־צִיּוֹן עָדֶיךָ תֵּאתֶה וּבָאָה הַמֶּמְשָׁלָה הָרִאשֹׁנָה מַמְלֶכֶת לְבַת־יְרוּשָׁלִָם",
+"gloss": "On that day, declares YHWH, I will gather the lame, and the outcast I will assemble, and whom I have afflicted; and I will make the lame a remnant and the cast-off a mighty nation, and YHWH will reign over them on Mount Zion from now and forever. And you, tower of the flock, hill of the daughter of Zion, to you it shall come, and the former dominion shall come, the kingdom to the daughter of Jerusalem",
+"claim": "YHWH declares that on that day He will gather the lame, the outcast and those He afflicted, make them a remnant and a mighty nation, and reign over them on Mount Zion forever; to the tower of the flock, the hill of daughter Zion, the former dominion and kingdom will return.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "daughter Zion",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "YHWH",
+"ref": "Mic.4.6",
+"note": "\"whom I have afflicted\" (אֲשֶׁר הֲרֵעֹתִי) — YHWH names Himself as the one who afflicted them"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "salvation oracle",
+"criterion": "בַּיּוֹם הַהוּא נְאֻם־יְהוָה + first-person cohortatives; address וְאַתָּה"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "וּבָאָה הַמֶּמְשָׁלָה הָרִאשֹׁנָה מַמְלֶכֶת",
+"note": "\"the first/former dominion\" (הַמֶּמְשָׁלָה הָרִאשֹׁנָה) is to return — precedence in time."
+},
+"links": [
+{
+"ref": "Zeph.3.19",
+"type": "repetition",
+"note": "וְהוֹשַׁעְתִּי אֶת־הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ",
+"to": [
+"Zeph.3.18a"
+]
+},
+{
+"ref": "Gen.35.21",
+"type": "callback",
+"note": "מִגְדַּל־עֵדֶר as a place-name",
+"to": [
+"Gen.35.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צֹלֵעָה",
+"gloss": "lame"
+},
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "מֶמְשָׁלָה",
+"gloss": "dominion"
+}
+]
+},
+{
+"id": "Mic.4.9a",
+"ref": "Mic.4.9",
+"end": "Mic.4.10",
+"heb": "עַתָּה לָמָּה תָרִיעִי רֵעַ הֲמֶלֶךְ אֵין־בָּךְ אִם־יוֹעֲצֵךְ אָבָד כִּי־הֶחֱזִיקֵךְ חִיל כַּיּוֹלֵדָה … חוּלִי וָגֹחִי בַּת־צִיּוֹן כַּיּוֹלֵדָה כִּי־עַתָּה תֵצְאִי מִקִּרְיָה וְשָׁכַנְתְּ בַּשָּׂדֶה וּבָאת עַד־בָּבֶל שָׁם תִּנָּצֵלִי שָׁם יִגְאָלֵךְ יְהוָה מִכַּף אֹיְבָיִךְ",
+"gloss": "Now why do you cry aloud? is there no king in you? has your counsellor perished, that pangs have seized you like a woman giving birth? Writhe and burst forth, daughter of Zion, like a woman giving birth, for now you shall go out from the city and dwell in the field, and you shall come to Babylon; there you shall be rescued, there YHWH will redeem you from the hand of your enemies",
+"claim": "Micah addresses daughter Zion in labour-like anguish without king or counsellor: she will leave the city, live in the open field and go to Babylon, and there YHWH will rescue and redeem her from her enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "daughter Zion",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of distress and deliverance",
+"criterion": "עַתָּה + rhetorical questions; imperatives; כִּי + future announcement with repeated שָׁם"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Isa.39.6",
+"type": "callback",
+"note": "exile to בָּבֶל announced in Hezekiah's time",
+"to": [
+"Isa.39.5a"
+]
+}
+],
+"metaCandidate": "Babylonian exile of Judah (597/586); Babylon's relation to Judah in Hezekiah's era (Merodach-baladan)",
+"keyTerms": [
+{
+"lemma": "יוֹלֵדָה",
+"gloss": "woman in labour"
+},
+{
+"lemma": "בָּבֶל",
+"gloss": "Babylon"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "נָצַל",
+"gloss": "rescue"
+}
+]
+},
+{
+"id": "Mic.4.11a",
+"ref": "Mic.4.11",
+"end": "Mic.4.13",
+"heb": "וְעַתָּה נֶאֶסְפוּ עָלַיִךְ גּוֹיִם רַבִּים הָאֹמְרִים תֶּחֱנָף וְתַחַז בְּצִיּוֹן עֵינֵינוּ … וְהֵמָּה לֹא יָדְעוּ מַחְשְׁבוֹת יְהוָה וְלֹא הֵבִינוּ עֲצָתוֹ כִּי קִבְּצָם כֶּעָמִיר גֹּרְנָה … קוּמִי וָדוֹשִׁי בַת־צִיּוֹן כִּי־קַרְנֵךְ אָשִׂים בַּרְזֶל וּפַרְסֹתַיִךְ אָשִׂים נְחוּשָׁה וַהֲדִקּוֹת עַמִּים רַבִּים וְהַחֲרַמְתִּי לַיהוָה בִּצְעָם וְחֵילָם לַאֲדוֹן כָּל־הָאָרֶץ",
+"gloss": "And now many nations are gathered against you who say: let her be profaned, and let our eyes gaze upon Zion; but they do not know the thoughts of YHWH and do not understand his counsel, for he has gathered them like sheaves to the threshing floor; arise and thresh, daughter of Zion, for your horn I will make iron and your hoofs I will make bronze, and you shall crush many peoples, and I will devote their gain to YHWH and their wealth to the Lord of all the earth",
+"claim": "Micah declares that many nations gathered to see Zion defiled do not know YHWH's thoughts or counsel, for He has gathered them like sheaves for threshing; YHWH tells daughter Zion to rise and thresh, giving her iron horn and bronze hoofs to crush peoples and devote their spoil to the Lord of all the earth.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "daughter Zion",
+"evaluations": [
+{
+"evaluator": "Micah",
+"of": "the nations",
+"ref": "Mic.4.12",
+"note": "do not know YHWH's thoughts nor understand His counsel"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "oracle of reversal",
+"criterion": "וְעַתָּה + quotation of enemies; וְהֵמָּה לֹא יָדְעוּ; imperatives with first-person divine promises"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"flag": {
+"reason": "The speaker shifts from prophet (4.12, YHWH in third person) to YHWH (4.13 first person) and back ('to YHWH', 'Lord of all the earth')."
+},
+"keyTerms": [
+{
+"lemma": "מַחֲשָׁבָה",
+"gloss": "thought"
+},
+{
+"lemma": "עֵצָה",
+"gloss": "counsel"
+},
+{
+"lemma": "דּוּשׁ",
+"gloss": "thresh"
+},
+{
+"lemma": "חָרַם",
+"gloss": "devote"
+}
+]
+},
+{
+"id": "Mic.4.14a",
+"ref": "Mic.4.14",
+"end": "Mic.5.2",
+"heb": "עַתָּה תִּתְגֹּדְדִי בַת־גְּדוּד מָצוֹר שָׂם עָלֵינוּ בַּשֵּׁבֶט יַכּוּ עַל־הַלְּחִי אֵת שֹׁפֵט … וְאַתָּה בֵּית־לֶחֶם אֶפְרָתָה צָעִיר לִהְיוֹת בְּאַלְפֵי יְהוּדָה מִמְּךָ לִי יֵצֵא לִהְיוֹת מוֹשֵׁל בְּיִשְׂרָאֵל וּמוֹצָאֹתָיו מִקֶּדֶם מִימֵי … לָכֵן יִתְּנֵם עַד־עֵת יוֹלֵדָה יָלָדָה וְיֶתֶר אֶחָיו יְשׁוּבוּן עַל־בְּנֵי",
+"gloss": "Now gash yourself, daughter of troops; a siege he has laid against us; with the rod they strike on the cheek the judge of Israel. And you, Bethlehem Ephrathah, small to be among the clans of Judah, from you for me one shall go forth to be ruler in Israel, and his goings forth are from of old, from days of antiquity; therefore he will give them up until the time that she who is in labour has given birth, and the rest of his brothers shall return to the sons of Israel",
+"claim": "YHWH declares that while Israel's judge is struck on the cheek in siege, from Bethlehem Ephrathah, small among Judah's clans, one will come forth for Him to be ruler in Israel, whose origins are from of old; Israel will be given up until she in labour has given birth, and the rest of his brothers will return.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "Bethlehem Ephrathah; Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of a coming ruler",
+"criterion": "address וְאַתָּה + verbless description; first-person לִי; לָכֵן consequence"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "צָעִיר לִהְיוֹת בְּאַלְפֵי",
+"note": "Bethlehem is \"small to be among the clans of Judah\" (צָעִיר לִהְיוֹת בְּאַלְפֵי יְהוּדָה), yet the ruler comes from it."
+},
+"links": [
+{
+"ref": "Matt.2.6",
+"type": "quotation",
+"note": "Matthew quotes καὶ σὺ Βηθλέεμ ... οὐδαμῶς ἐλαχίστη εἶ ... ἐκ σοῦ γὰρ ἐξελεύσεται ἡγούμενος",
+"to": [
+"Matt.2.3a"
+]
+},
+{
+"ref": "Ruth.4.11",
+"type": "callback",
+"note": "אֶפְרָתָה ... בֵּית לָחֶם",
+"to": [
+"Ruth.4.11a"
+]
+},
+{
+"ref": "Mic.4.10",
+"type": "callback",
+"note": "יוֹלֵדָה woman in labour",
+"to": [
+"Mic.4.9a"
+]
+}
+],
+"divergence": "Matthew 2.6 renders 'by no means least'; LXX reads 'small among the thousands'. Unverified.",
+"ambiguity": "The one who 'gives them up', the woman in labour, and the referent of 'his brothers' are not identified.",
+"flag": {
+"reason": "Meaning of בַת־גְּדוּד and the verb תִּתְגֹּדְדִי in 4.14 is uncertain ('gash yourself' / 'gather in troops')."
+},
+"keyTerms": [
+{
+"lemma": "מוֹשֵׁל",
+"gloss": "ruler"
+},
+{
+"lemma": "צָעִיר",
+"gloss": "small/least"
+},
+{
+"lemma": "אֶלֶף",
+"gloss": "clan"
+},
+{
+"lemma": "מוֹצָאָה",
+"gloss": "going forth/origin"
+}
+]
+},
+{
+"id": "Mic.5.3a",
+"ref": "Mic.5.3",
+"end": "Mic.5.5",
+"heb": "וְעָמַד וְרָעָה בְּעֹז יְהוָה בִּגְאוֹן שֵׁם יְהוָה אֱלֹהָיו וְיָשָׁבוּ כִּי־עַתָּה יִגְדַּל … וְהָיָה זֶה שָׁלוֹם אַשּׁוּר כִּי־יָבוֹא בְאַרְצֵנוּ וְכִי יִדְרֹךְ בְּאַרְמְנֹתֵינוּ וַהֲקֵמֹנוּ עָלָיו שִׁבְעָה רֹעִים וּשְׁמֹנָה נְסִיכֵי … וְהִצִּיל מֵאַשּׁוּר כִּי־יָבוֹא בְאַרְצֵנוּ וְכִי יִדְרֹךְ בִּגְבוּלֵנוּ",
+"gloss": "And he shall stand and shepherd in the strength of YHWH, in the majesty of the name of YHWH his God, and they shall dwell, for now he shall be great to the ends of the earth; and this one shall be peace: Assyria, when it comes into our land and when it treads in our citadels, we will raise against it seven shepherds and eight princes of humanity … and he shall rescue from Assyria when it comes into our land and when it treads within our border",
+"claim": "Micah declares that the coming ruler will shepherd in YHWH's strength and majesty, will be great to the ends of the earth and be 'peace'; when Assyria invades, seven shepherds and eight princes will be raised against it, will shepherd Assyria with the sword, and he will deliver from Assyria.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of the ruler",
+"criterion": "weqatal future verbs; nominal וְהָיָה זֶה שָׁלוֹם; graded numerical saying seven/eight"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"metaCandidate": "Assyrian invasions of Judah (Sennacherib 701); 'land of Nimrod'",
+"flag": {
+"reason": "Graded numerical saying 'seven shepherds and eight princes' is formulaic; וְהָיָה זֶה שָׁלוֹם may mean 'this one shall be peace' or 'this shall be (the) peace'."
+},
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+},
+{
+"lemma": "עֹז",
+"gloss": "strength"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "אַשּׁוּר",
+"gloss": "Assyria"
+}
+]
+},
+{
+"id": "Mic.5.6a",
+"ref": "Mic.5.6",
+"end": "Mic.5.8",
+"heb": "וְהָיָה שְׁאֵרִית יַעֲקֹב בְּקֶרֶב עַמִּים רַבִּים כְּטַל מֵאֵת יְהוָה כִּרְבִיבִים עֲלֵי־עֵשֶׂב אֲשֶׁר לֹא־יְקַוֶּה לְאִישׁ וְלֹא יְיַחֵל לִבְנֵי … וְהָיָה שְׁאֵרִית יַעֲקֹב בַּגּוֹיִם בְּקֶרֶב עַמִּים רַבִּים כְּאַרְיֵה בְּבַהֲמוֹת יַעַר כִּכְפִיר בְּעֶדְרֵי צֹאן אֲשֶׁר אִם עָבַר וְרָמַס וְטָרַף וְאֵין … תָּרֹם יָדְךָ עַל־צָרֶיךָ וְכָל־אֹיְבֶיךָ יִכָּרֵתוּ",
+"gloss": "And the remnant of Jacob shall be in the midst of many peoples like dew from YHWH, like showers upon grass, which does not wait for man nor hope for the sons of humanity; and the remnant of Jacob shall be among the nations in the midst of many peoples like a lion among the beasts of the forest, like a young lion among flocks of sheep, which, if it passes through, tramples and tears, and there is none to rescue; let your hand be lifted over your adversaries, and all your enemies be cut off",
+"claim": "Micah declares that the remnant of Jacob among many peoples will be like dew from YHWH that waits on no human, and like a lion among sheep that tears with none to rescue, and prays that its hand be raised over all its enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "remnant of Jacob",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle with paired similes",
+"criterion": "repeated וְהָיָה שְׁאֵרִית יַעֲקֹב + simile; jussive wish"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Mic.5.6",
+"type": "formula",
+"note": "וְהָיָה שְׁאֵרִית יַעֲקֹב בְּקֶרֶב עַמִּים רַבִּים repeated in 5.7",
+"to": []
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁאֵרִית",
+"gloss": "remnant"
+},
+{
+"lemma": "טַל",
+"gloss": "dew"
+},
+{
+"lemma": "אַרְיֵה",
+"gloss": "lion"
+},
+{
+"lemma": "טָרַף",
+"gloss": "tear"
+}
+]
+},
+{
+"id": "Mic.5.9a",
+"ref": "Mic.5.9",
+"end": "Mic.5.14",
+"heb": "וְהָיָה בַיּוֹם־הַהוּא נְאֻם־יְהוָה וְהִכְרַתִּי סוּסֶיךָ מִקִּרְבֶּךָ וְהַאֲבַדְתִּי מַרְכְּבֹתֶיךָ … וְהִכְרַתִּי כְשָׁפִים מִיָּדֶךָ וּמְעוֹנְנִים לֹא יִהְיוּ־לָךְ … וְהִכְרַתִּי פְסִילֶיךָ וּמַצֵּבוֹתֶיךָ מִקִּרְבֶּךָ וְלֹא־תִשְׁתַּחֲוֶה עוֹד לְמַעֲשֵׂה יָדֶיךָ … וְעָשִׂיתִי בְּאַף וּבְחֵמָה נָקָם אֶת־הַגּוֹיִם אֲשֶׁר לֹא שָׁמֵעוּ",
+"gloss": "And it shall be on that day, declares YHWH, I will cut off your horses from your midst and destroy your chariots … and I will cut off sorceries from your hand, and soothsayers you shall not have; and I will cut off your carved images and your pillars from your midst, and you shall no longer bow down to the work of your hands … and I will execute in anger and wrath vengeance on the nations which did not listen",
+"claim": "YHWH declares that on that day He will remove Israel's horses, chariots, cities, fortresses, sorceries, soothsayers, carved images, pillars and Asherim so that they no longer worship the work of their hands, and will execute vengeance in anger on the nations that did not obey.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "salvation-purification oracle",
+"criterion": "בַיּוֹם־הַהוּא נְאֻם + repeated first-person וְהִכְרַתִּי"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Deut.17.16",
+"type": "callback",
+"note": "king not to multiply horses (סוּסִים)",
+"to": [
+"Deut.17.16a"
+]
+},
+{
+"ref": "Deut.18.10",
+"type": "callback",
+"note": "מְעוֹנֵן ... מְכַשֵּׁף forbidden practitioners",
+"to": [
+"Deut.18.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+},
+{
+"lemma": "כֶּשֶׁף",
+"gloss": "sorcery"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "pillar"
+},
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+}
+]
+},
+{
+"id": "Mic.6.1a",
+"ref": "Mic.6.1",
+"end": "Mic.6.5",
+"heb": "שִׁמְעוּ־נָא אֵת אֲשֶׁר־יְהוָה אֹמֵר קוּם רִיב אֶת־הֶהָרִים וְתִשְׁמַעְנָה הַגְּבָעוֹת … שִׁמְעוּ הָרִים אֶת־רִיב יְהוָה וְהָאֵתָנִים מֹסְדֵי אָרֶץ כִּי רִיב לַיהוָה עִם־עַמּוֹ וְעִם־יִשְׂרָאֵל יִתְוַכָּח … עַמִּי מֶה־עָשִׂיתִי לְךָ וּמָה הֶלְאֵתִיךָ עֲנֵה בִּי … כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ וָאֶשְׁלַח לְפָנֶיךָ אֶת־מֹשֶׁה אַהֲרֹן וּמִרְיָם … עַמִּי זְכָר־נָא מַה־יָּעַץ בָּלָק מֶלֶךְ מוֹאָב וּמֶה־עָנָה אֹתוֹ בִּלְעָם בֶּן־בְּעוֹר מִן־הַשִּׁטִּים עַד־הַגִּלְגָּל לְמַעַן דַּעַת צִדְקוֹת יְהוָה",
+"gloss": "Hear, please, what YHWH is saying: arise, contend before the mountains, and let the hills hear your voice; hear, mountains, the lawsuit of YHWH, and enduring foundations of the earth, for YHWH has a lawsuit with his people, and with Israel he will argue. My people, what have I done to you, and how have I wearied you? answer against me. For I brought you up from the land of Egypt and from the house of slaves I redeemed you, and I sent before you Moses, Aaron and Miriam. My people, remember, please, what Balak king of Moab counselled, and what Balaam son of Beor answered him, from Shittim to Gilgal, in order that you may know the righteous acts of YHWH",
+"claim": "YHWH brings a lawsuit against His people before the mountains as witnesses, asking what He has done to weary them and recalling that He brought them out of Egypt, redeemed them from slavery, sent Moses, Aaron and Miriam, and turned Balak's and Balaam's plan, from Shittim to Gilgal, so that they might know YHWH's righteous acts.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "my people / Israel, with mountains as witnesses",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Moses, Aaron and Miriam",
+"ref": "Mic.6.4",
+"note": "sent by YHWH before His people"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "covenant lawsuit (rîb)",
+"criterion": "summons of witnesses (mountains, foundations); divine first-person questions; historical recital; imperative זְכָר"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן דַּעַת צִדְקוֹת",
+"gloss": "in order that (you may) know the righteous acts of YHWH",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.22.5",
+"type": "back_reference",
+"note": "Balak and בִּלְעָם בֶּן־בְּעֹר",
+"to": [
+"Num.22.5a"
+]
+},
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים",
+"to": [
+"Exod.20.2a"
+]
+},
+{
+"ref": "Josh.3.1",
+"type": "callback",
+"note": "from Shittim (הַשִּׁטִּים) to Gilgal: crossing route",
+"to": [
+"Josh.3.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רִיב",
+"gloss": "lawsuit"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteous act"
+}
+]
+},
+{
+"id": "Mic.6.6a",
+"ref": "Mic.6.6",
+"end": "Mic.6.8",
+"heb": "בַּמָּה אֲקַדֵּם יְהוָה אִכַּף לֵאלֹהֵי מָרוֹם הַאֲקַדְּמֶנּוּ בְעוֹלוֹת בַּעֲגָלִים בְּנֵי שָׁנָה … הֲיִרְצֶה יְהוָה בְּאַלְפֵי אֵילִים בְּרִבְבוֹת נַחֲלֵי־שָׁמֶן הַאֶתֵּן בְּכוֹרִי פִּשְׁעִי פְּרִי בִטְנִי חַטַּאת … הִגִּיד לְךָ אָדָם מַה־טּוֹב וּמָה־יְהוָה דּוֹרֵשׁ מִמְּךָ כִּי אִם־עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד וְהַצְנֵעַ לֶכֶת עִם־אֱלֹהֶיךָ",
+"gloss": "With what shall I come before YHWH, bow myself to the God of the height? shall I come before him with burnt offerings, with calves a year old? Will YHWH be pleased with thousands of rams, with myriads of rivers of oil? shall I give my firstborn for my transgression, the fruit of my body for the sin of my soul? He has told you, man, what is good, and what YHWH seeks from you: only to do justice and to love loyalty and to walk humbly with your God",
+"claim": "A worshipper asks whether YHWH wants burnt offerings, thousands of rams, rivers of oil or even his firstborn for his sin; the reply states that YHWH has told humanity what is good and what He requires: only to do justice, love loyalty and walk humbly with God.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "man (אָדָם); Israel",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "torah-liturgy / disputation",
+"criterion": "rhetorical questions in first person singular; answer with הִגִּיד + כִּי אִם restrictive"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "מַה־טּוֹב וּמָה־יְהוָה דּוֹרֵשׁ מִמְּךָ כִּי אִם־עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד וְהַצְנֵעַ לֶכֶת",
+"note": "The text sets \"only\" (כִּי אִם) justice, loyalty and humble walking with God against escalating offerings (6.6-7) as what YHWH seeks."
+},
+"links": [
+{
+"ref": "Deut.10.12",
+"type": "callback",
+"note": "מָה יְהוָה אֱלֹהֶיךָ שֹׁאֵל מֵעִמָּךְ כִּי אִם־לְיִרְאָה ... לָלֶכֶת",
+"to": [
+"Deut.10.12a"
+]
+},
+{
+"ref": "Hos.6.6",
+"type": "callback",
+"note": "כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח",
+"to": [
+"Hos.6.4a"
+]
+}
+],
+"ambiguity": "The speaker of 6.6-7 and of 6.8 (prophet, people, or YHWH) is not marked.",
+"flag": {
+"reason": "Subject of הִגִּיד ('he has told') is unstated; אָדָם may be vocative or subject."
+},
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "צָנַע",
+"gloss": "be humble/circumspect"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "seek/require"
+}
+]
+},
+{
+"id": "Mic.6.9a",
+"ref": "Mic.6.9",
+"end": "Mic.6.16",
+"heb": "קוֹל יְהוָה לָעִיר יִקְרָא וְתוּשִׁיָּה יִרְאֶה … עוֹד הַאִשׁ בֵּית רָשָׁע אֹצְרוֹת רֶשַׁע וְאֵיפַת רָזוֹן … הַאֶזְכֶּה בְּמֹאזְנֵי רֶשַׁע וּבְכִיס אַבְנֵי מִרְמָה … וְגַם־אֲנִי הֶחֱלֵיתִי הַכּוֹתֶךָ הַשְׁמֵם עַל־חַטֹּאתֶךָ … וְיִשְׁתַּמֵּר חֻקּוֹת עָמְרִי וְכֹל מַעֲשֵׂה בֵית־אַחְאָב וַתֵּלְכוּ בְּמֹעֲצוֹתָם לְמַעַן תִּתִּי אֹתְךָ לְשַׁמָּה וְיֹשְׁבֶיהָ לִשְׁרֵקָה וְחֶרְפַּת עַמִּי",
+"gloss": "The voice of YHWH calls to the city, and wisdom sees your name … are there yet in the house of the wicked treasures of wickedness, and the scant ephah that is accursed? shall I be pure with wicked scales and with a bag of deceitful weights? … and I also have begun to strike you, making you desolate on account of your sins … and the statutes of Omri are kept, and all the work of the house of Ahab, and you walk in their counsels, so that I give you over to desolation and her inhabitants to hissing, and the reproach of my people you shall bear",
+"claim": "YHWH calls to the city, charging it with wicked treasures, short measures, false scales, rich men full of violence and lying tongues; He has begun to strike it for its sins with futility curses (eating without satisfaction, sowing without reaping), because it keeps the statutes of Omri and the works of Ahab's house, with the result that He gives it to desolation and scorn.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Micah"
+},
+"addressee": "the city and its tribe",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the city's rich",
+"ref": "Mic.6.12",
+"note": "full of violence; inhabitants speak falsehood"
+},
+{
+"evaluator": "God",
+"of": "Omri and the house of Ahab",
+"ref": "Mic.6.16",
+"note": "their statutes and counsels lead to desolation"
+}
+],
+"subject": [
+"law",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "judgment oracle",
+"criterion": "opening קוֹל יְהוָה; rhetorical questions; first-person וְגַם־אֲנִי; futility curses אַתָּה ... וְלֹא"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּתִּי אֹתְךָ לְשַׁמָּה וְיֹשְׁבֶיהָ",
+"gloss": "so that I give you over to desolation",
+"class": "result",
+"who": "YHWH (consequence of following Omri's statutes)"
+}
+],
+"links": [
+{
+"ref": "Amos.8.5",
+"type": "callback",
+"note": "false אֵיפָה and מֹאזְנֵי מִרְמָה",
+"to": [
+"Amos.8.4a"
+]
+},
+{
+"ref": "Deut.28.38",
+"type": "callback",
+"note": "futility curse: זֶרַע ... תּוֹצִיא ... וּמְעַט תֶּאֱסֹף / אַתָּה תִזְרַע וְלֹא תִקְצוֹר",
+"to": [
+"Deut.28.38a"
+]
+},
+{
+"ref": "1Kgs.16.25",
+"type": "back_reference",
+"note": "Omri did evil; 16.30-33 Ahab",
+"to": [
+"1Kgs.16.25a"
+]
+}
+],
+"metaCandidate": "Omride dynasty (Mesha Stele 'Omri king of Israel'; Assyrian 'house of Omri')",
+"flag": {
+"reason": "6.9 is obscure (וְתוּשִׁיָּה יִרְאֶה שְׁמֶךָ; שִׁמְעוּ מַטֶּה וּמִי יְעָדָהּ); 6.14 (וְיֶשְׁחֲךָ, וְתַסֵּג) has rare words."
+},
+"keyTerms": [
+{
+"lemma": "מֹאזְנַיִם",
+"gloss": "scales"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+},
+{
+"lemma": "שַׁמָּה",
+"gloss": "desolation"
+},
+{
+"lemma": "חֶרְפָּה",
+"gloss": "reproach"
+}
+]
+},
+{
+"id": "Mic.7.1a",
+"ref": "Mic.7.1",
+"end": "Mic.7.6",
+"heb": "אַלְלַי לִי כִּי הָיִיתִי כְּאָסְפֵּי־קַיִץ כְּעֹלְלֹת בָּצִיר אֵין־אֶשְׁכּוֹל לֶאֱכוֹל בִּכּוּרָה אִוְּתָה … אָבַד חָסִיד מִן־הָאָרֶץ וְיָשָׁר בָּאָדָם אָיִן כֻּלָּם לְדָמִים יֶאֱרֹבוּ אִישׁ אֶת־אָחִיהוּ יָצוּדוּ … טוֹבָם כְּחֵדֶק יָשָׁר מִמְּסוּכָה יוֹם מְצַפֶּיךָ פְּקֻדָּתְךָ בָאָה עַתָּה תִהְיֶה … כִּי־בֵן מְנַבֵּל אָב בַּת קָמָה בְאִמָּהּ כַּלָּה בַּחֲמֹתָהּ אֹיְבֵי אִישׁ אַנְשֵׁי",
+"gloss": "Woe is me, for I have become like the gatherings of summer fruit, like the gleanings of the vintage; there is no cluster to eat, no early fig which my soul desires; the faithful one has perished from the land, and the upright among humanity there is none; all of them lie in wait for blood, each hunts his brother with a net … the best of them is like a brier, the most upright of them than a thorn hedge; the day of your watchmen, your visitation, has come; now shall be their confusion … for son treats father with contempt, daughter rises against her mother, daughter-in-law against her mother-in-law; a man's enemies are the men of his house",
+"claim": "The speaker laments that the faithful and upright have vanished from the land; all lie in wait for blood, officials and judges ask for bribes, the great speak their desire, the best of them is like a brier; friends and intimates cannot be trusted and a man's enemies are his own household; the day of visitation has come.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "hearers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "lament",
+"criterion": "אַלְלַי לִי + simile; descriptions of social collapse; prohibitions"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "טוֹבָם כְּחֵדֶק יָשָׁר מִמְּסוּכָה",
+"note": "Superlative/comparative: \"the best of them (טוֹבָם) is like a brier, the most upright than a thorn hedge\" (יָשָׁר מִמְּסוּכָה)."
+},
+"links": [
+{
+"ref": "Matt.10.35",
+"type": "quotation",
+"note": "Jesus: ἦλθον γὰρ διχάσαι ἄνθρωπον κατὰ τοῦ πατρὸς αὐτοῦ καὶ θυγατέρα κατὰ τῆς μητρὸς αὐτῆς καὶ νύμφην κατὰ τῆς πενθερᾶς αὐτῆς",
+"to": [
+"Matt.10.34a"
+]
+},
+{
+"ref": "Ps.12.2",
+"type": "callback",
+"note": "כִּי־גָמַר חָסִיד",
+"to": [
+"Ps.12.2a"
+]
+}
+],
+"ambiguity": "The lamenting 'I' may be the prophet or personified Zion.",
+"flag": {
+"reason": "7.3-7.4 contain difficult syntax (וַיְעַבְּתוּהָ; טוֹבָם ... מִמְּסוּכָה)."
+},
+"keyTerms": [
+{
+"lemma": "חָסִיד",
+"gloss": "faithful one"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "פְּקֻדָּה",
+"gloss": "visitation"
+}
+]
+},
+{
+"id": "Mic.7.7a",
+"ref": "Mic.7.7",
+"end": "Mic.7.10",
+"heb": "וַאֲנִי בַּיהוָה אֲצַפֶּה אוֹחִילָה לֵאלֹהֵי יִשְׁעִי יִשְׁמָעֵנִי אֱלֹהָי … אַל־תִּשְׂמְחִי אֹיַבְתִּי לִי כִּי נָפַלְתִּי קָמְתִּי כִּי־אֵשֵׁב בַּחֹשֶׁךְ יְהוָה אוֹר לִי … זַעַף יְהוָה אֶשָּׂא כִּי חָטָאתִי לוֹ עַד אֲשֶׁר יָרִיב רִיבִי וְעָשָׂה מִשְׁפָּטִי יוֹצִיאֵנִי לָאוֹר אֶרְאֶה בְּצִדְקָתוֹ … וְתֵרֶא אֹיַבְתִּי וּתְכַסֶּהָ בוּשָׁה הָאֹמְרָה אֵלַי אַיּוֹ יְהוָה אֱלֹהָיִךְ עֵינַי תִּרְאֶינָּה בָּהּ עַתָּה תִּהְיֶה לְמִרְמָס כְּטִיט",
+"gloss": "But I will watch for YHWH, I will wait for the God of my salvation; my God will hear me. Do not rejoice over me, my enemy; when I fall I rise; when I sit in darkness YHWH is a light to me. The rage of YHWH I will bear, for I have sinned against him, until he pleads my case and executes justice for me; he will bring me out to the light, I will see his righteousness. And my enemy will see, and shame will cover her who said to me: where is YHWH your God? my eyes will look on her; now she will be trampled like the mud of the streets",
+"claim": "A first-person voice declares that it will watch and wait for YHWH, the God of its salvation, who will hear; it tells its enemy not to rejoice, for though it falls it will rise and YHWH is its light; it will bear YHWH's anger because it has sinned until He pleads its case and brings it to light, and the enemy who asked 'where is YHWH your God?' will be shamed and trampled.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "YHWH; the (female) enemy",
+"evaluations": [
+{
+"evaluator": "speaker",
+"of": "himself/herself",
+"ref": "Mic.7.9",
+"note": "\"I have sinned against him\""
+},
+{
+"evaluator": "the enemy",
+"of": "speaker",
+"ref": "Mic.7.10",
+"note": "\"where is YHWH your God?\""
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "song of confidence",
+"criterion": "first-person cohortatives and imperfects; address to enemy; confession of sin"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Ps.42.4",
+"type": "repetition",
+"note": "אַיֵּה אֱלֹהֶיךָ / אַיּוֹ יְהוָה אֱלֹהָיִךְ",
+"to": [
+"Ps.42.2a"
+]
+},
+{
+"ref": "Joel.2.17",
+"type": "repetition",
+"note": "אַיֵּה אֱלֹהֵיהֶם",
+"to": [
+"Joel.2.15a"
+]
+}
+],
+"ambiguity": "The first-person speaker (prophet or personified Zion, feminine enemy) is not identified; the marker 'I ... YHWH' in 7.7 is the speaker's confession (וַאֲנִי בַּיהוָה), not divine self-identification.",
+"keyTerms": [
+{
+"lemma": "צָפָה",
+"gloss": "watch"
+},
+{
+"lemma": "יָחַל",
+"gloss": "wait"
+},
+{
+"lemma": "יֶשַׁע",
+"gloss": "salvation"
+},
+{
+"lemma": "רִיב",
+"gloss": "case/plea"
+}
+]
+},
+{
+"id": "Mic.7.11a",
+"ref": "Mic.7.11",
+"end": "Mic.7.13",
+"heb": "יוֹם לִבְנוֹת גְּדֵרָיִךְ יוֹם הַהוּא יִרְחַק־חֹק … יוֹם הוּא וְעָדֶיךָ יָבוֹא לְמִנִּי אַשּׁוּר וְעָרֵי מָצוֹר וּלְמִנִּי מָצוֹר וְעַד־נָהָר וְיָם מִיָּם וְהַר הָהָר … וְהָיְתָה הָאָרֶץ לִשְׁמָמָה עַל־יֹשְׁבֶיהָ מִפְּרִי מַעַלְלֵיהֶם",
+"gloss": "A day for building your walls; that day the boundary shall be far; that day, and to you they shall come, from Assyria and the cities of Egypt, and from Egypt to the River, and sea from sea and mountain to mountain; and the land shall become a desolation on account of its inhabitants, from the fruit of their deeds",
+"claim": "The speaker announces a day for rebuilding Zion's walls and extending its boundary, when people will come to her from Assyria and Egypt, from sea to sea and mountain to mountain, while the earth becomes desolate because of its inhabitants' deeds.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "daughter Zion",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of restoration",
+"criterion": "nominal day-clauses יוֹם ... ; geographic merisms"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"flag": {
+"reason": "יִרְחַק־חֹק ('the boundary shall be far' or 'the decree be removed') and מָצוֹר (Egypt or 'siege') are ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "גָּדֵר",
+"gloss": "wall"
+},
+{
+"lemma": "חֹק",
+"gloss": "boundary/decree"
+},
+{
+"lemma": "שְׁמָמָה",
+"gloss": "desolation"
+}
+]
+},
+{
+"id": "Mic.7.14a",
+"ref": "Mic.7.14",
+"end": "Mic.7.17",
+"heb": "רְעֵה עַמְּךָ בְשִׁבְטֶךָ צֹאן נַחֲלָתֶךָ שֹׁכְנִי לְבָדָד יַעַר בְּתוֹךְ כַּרְמֶל יִרְעוּ בָשָׁן וְגִלְעָד כִּימֵי … כִּימֵי צֵאתְךָ מֵאֶרֶץ מִצְרָיִם אַרְאֶנּוּ … יִרְאוּ גוֹיִם וְיֵבֹשׁוּ מִכֹּל גְּבוּרָתָם יָשִׂימוּ יָד עַל־פֶּה אָזְנֵיהֶם … יְלַחֲכוּ עָפָר כַּנָּחָשׁ כְּזֹחֲלֵי אֶרֶץ יִרְגְּזוּ מִמִּסְגְּרֹתֵיהֶם אֶל־יְהוָה אֱלֹהֵינוּ יִפְחָדוּ וְיִרְאוּ",
+"gloss": "Shepherd your people with your staff, the flock of your inheritance, dwelling alone in a forest in the midst of Carmel; let them pasture in Bashan and Gilead as in days of old. As in the days of your coming out from the land of Egypt I will show him wonders. Nations shall see and be ashamed of all their might; they shall put hand on mouth, their ears shall be deaf; they shall lick dust like the serpent, like crawlers of the earth; they shall come trembling from their strongholds to YHWH our God; they shall be in dread and fear of you",
+"claim": "The prophet prays YHWH to shepherd His people, the flock of His inheritance, in Bashan and Gilead as of old; YHWH answers that as in the days of the exodus He will show wonders; nations will be ashamed, lick dust like the serpent, and come trembling to YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Micah",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer with divine response",
+"criterion": "imperative petition; first-person divine reply (7.15); jussive/imperfect description of nations"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"links": [
+{
+"ref": "Gen.3.14",
+"type": "callback",
+"note": "serpent eats dust: וְעָפָר תֹּאכַל / יְלַחֲכוּ עָפָר כַּנָּחָשׁ",
+"to": [
+"Gen.3.14a"
+]
+},
+{
+"ref": "Ps.72.9",
+"type": "repetition",
+"note": "וְאֹיְבָיו עָפָר יְלַחֵכוּ",
+"to": [
+"Ps.72.8a"
+]
+}
+],
+"ambiguity": "The 'I' of 7.15 (YHWH answering) is not marked by a speech formula.",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "פָּחַד",
+"gloss": "dread"
+}
+]
+},
+{
+"id": "Mic.7.18a",
+"ref": "Mic.7.18",
+"end": "Mic.7.20",
+"heb": "מִי־אֵל כָּמוֹךָ נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע לִשְׁאֵרִית נַחֲלָתוֹ לֹא־הֶחֱזִיק לָעַד אַפּוֹ כִּי־חָפֵץ חֶסֶד … יָשׁוּב יְרַחֲמֵנוּ יִכְבֹּשׁ עֲוֺנֹתֵינוּ וְתַשְׁלִיךְ בִּמְצֻלוֹת יָם … תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם אֲשֶׁר־נִשְׁבַּעְתָּ לַאֲבֹתֵינוּ מִימֵי",
+"gloss": "Who is a God like you, bearing iniquity and passing over transgression for the remnant of his inheritance? He does not hold his anger forever, for he delights in loyalty. He will again have compassion on us; he will tread down our iniquities, and you will cast into the depths of the sea all their sins. You will give truth to Jacob, loyalty to Abraham, as you swore to our fathers from days of old",
+"claim": "The closing hymn declares that no god is like YHWH, who bears iniquity and passes over transgression for the remnant of His inheritance, does not keep anger forever because He delights in loyalty, will again show compassion, subdue iniquities and cast sins into the sea, and will give truth to Jacob and loyalty to Abraham as sworn to the fathers.",
+"speaker": {
+"type": "collective",
+"name": null,
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn of praise",
+"criterion": "incomparability question מִי־אֵל כָּמוֹךָ; participles; second- and third-person alternation"
+},
+"setting": "Word of YHWH to Micah the Morashtite in the days of Jotham, Ahaz and Hezekiah kings of Judah, concerning Samaria and Jerusalem (Mic 1.1).",
+"priority": {
+"kind": "ranking",
+"heb": "מִי־אֵל כָּמוֹךָ",
+"note": "Incomparability: \"Who is a God like you?\" (מִי־אֵל כָּמוֹךָ) — YHWH surpasses all gods in bearing iniquity."
+},
+"links": [
+{
+"ref": "Exod.15.11",
+"type": "formula",
+"note": "מִי־כָמֹכָה בָּאֵלִם יְהוָה",
+"to": [
+"Exod.15.11a"
+]
+},
+{
+"ref": "Exod.34.7",
+"type": "callback",
+"note": "נֹשֵׂא עָוֹן וָפֶשַׁע",
+"to": [
+"Exod.34.6a"
+]
+},
+{
+"ref": "Gen.22.16",
+"type": "back_reference",
+"note": "oath to Abraham (בִּי נִשְׁבַּעְתִּי); אֲשֶׁר־נִשְׁבַּעְתָּ לַאֲבֹתֵינוּ",
+"to": [
+"Gen.22.15a"
+]
+}
+],
+"ambiguity": "The 'we' speaking is not identified; there is a play on מִיכָה ('who is like YH') possible but not stated.",
+"keyTerms": [
+{
+"lemma": "נָשָׂא עָוֹן",
+"gloss": "bear iniquity"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "רִחַם",
+"gloss": "have compassion"
+},
+{
+"lemma": "אֱמֶת",
+"gloss": "truth/faithfulness"
+}
+]
+}
+]

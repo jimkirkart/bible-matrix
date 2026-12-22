@@ -1,0 +1,132 @@
+{
+ "unit": "Judg-03",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Judg.13.3a",
+   "ref": "Num.6.5",
+   "note": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ כִּי־נְזִיר אֱלֹהִים (Judg 13:5) / נִזְרוֹ תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ (Num 6:5): shared עַל־רֹאשׁוֹ with a negated razor clause, and shared root נזר (נְזִיר / נִזְרוֹ)",
+   "reason": "נְזִיר is not in Num 6:5, which has נִזְרוֹ; the note now quotes both forms as a shared root and quotes the razor clause of each verse."
+  },
+  {
+   "op": "set",
+   "id": "Judg.13.22a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "Manoah and his wife",
+    "mediator": null
+   },
+   "reason": "Manoah speaks in 13:22 and his wife answers in 13:23, so the speaker field names both."
+  },
+  {
+   "op": "set",
+   "id": "Judg.13.22a",
+   "field": "addressee",
+   "value": "each other (Manoah to his wife in 13:22; his wife to Manoah in 13:23)",
+   "reason": "The addressee follows the two turns of the exchange."
+  },
+  {
+   "op": "renote",
+   "id": "Judg.13.22a",
+   "ref": "Judg.6.22",
+   "note": "כִּי אֱלֹהִים רָאִינוּ (Judg 13:22) / כִּי־עַל־כֵּן רָאִיתִי מַלְאַךְ יְהוָה (Judg 6:22): shared root ראה after the messenger's appearance; the fear of death answered by לֹא תָּמוּת follows in Judg 6:23 (shared root מות with מוֹת נָמוּת)",
+   "reason": "The previous note named a motif only; it now quotes the shared roots in both passages."
+  },
+  {
+   "op": "set",
+   "id": "Judg.14.4a",
+   "field": "claim",
+   "value": "The narrator states that Samson's parents did not know that the matter was from YHWH, for \"he\" was seeking an occasion against the Philistines (YHWH or Samson), at a time when the Philistines ruled Israel.",
+   "reason": "The claim had resolved the subject of הוּא־מְבַקֵּשׁ as YHWH, which the entry's own ambiguity field leaves open."
+  },
+  {
+   "op": "set",
+   "id": "Judg.15.4a",
+   "field": "claim",
+   "value": "The narrator states that Samson tied three hundred foxes tail to tail with torches and burned the Philistines' sheaves, standing grain and olive orchards.",
+   "reason": "כֶּרֶם זָיִת is read as a construct phrase, \"olive orchard\", not as two items."
+  },
+  {
+   "op": "set",
+   "id": "Judg.15.4a",
+   "field": "gloss",
+   "value": "and he caught three hundred foxes … and he sent them into the standing grain of the Philistines and burned from shock to standing grain to olive orchard",
+   "reason": "The gloss now renders כֶּרֶם זָיִת as one phrase."
+  },
+  {
+   "op": "set",
+   "id": "Judg.15.4a",
+   "field": "ambiguity",
+   "value": "וְעַד־כֶּרֶם זָיִת is read as \"olive orchard\"; an asyndetic \"vineyard (and) olive\" is also possible, since כֶּרֶם has the same form in construct and absolute.",
+   "reason": "The alternative reading is recorded rather than adopted silently."
+  },
+  {
+   "op": "rmlink",
+   "id": "Judg.18.1a",
+   "ref": "Judg.1.34",
+   "reason": "Judg 18:1 shares no wording with Judg 1:34 and does not refer to the Amorite pressure; the link rests on theme only."
+  },
+  {
+   "op": "set",
+   "id": "Judg.20.14a",
+   "field": "claim",
+   "value": "The narrator states that Benjamin mustered twenty-six thousand swordsmen from the towns, besides the inhabitants of Gibeah, who mustered seven hundred chosen men; that out of all this people were seven hundred chosen left-handed men, each able to sling a stone at a hair without missing; and that Israel apart from Benjamin mustered four hundred thousand.",
+   "reason": "The text does not say that the seven hundred of Gibeah (20:15) and the seven hundred left-handed men \"from all this people\" (20:16) are the same group; the claim now keeps them apart."
+  },
+  {
+   "op": "set",
+   "id": "Judg.20.14a",
+   "field": "ambiguity",
+   "value": "Whether the seven hundred left-handed men of 20:16 are the seven hundred of Gibeah in 20:15 is not stated.",
+   "reason": "The identification left open by the text is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.20.26a",
+   "finding": "EX6: metaCandidate names no external evidence.",
+   "reason": "The meta and metaCandidate fields are not settable through the ops format; the point is reported for the matrix thread."
+  },
+  {
+   "op": "set",
+   "id": "Judg.20.47a",
+   "field": "gloss",
+   "value": "six hundred men, and they stayed at the rock of Rimmon four months … and they struck them with the edge of the sword, from the city entire to beast … they set on fire",
+   "reason": "מְתֹם means \"entirety, soundness\"; \"men\" silently adopted the emended reading מְתִם."
+  },
+  {
+   "op": "set",
+   "id": "Judg.20.47a",
+   "field": "ambiguity",
+   "value": "The MT reads מֵעִיר מְתֹם (\"from the city entire\"); the vocalisation מְתִם (\"men\") would give \"from city, men, to beast\".",
+   "reason": "The gloss follows the printed text and the alternative vocalisation is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Judg.21.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַשְּׁבוּעָה הַגְּדוֹלָה is an adjective with no comparison, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Judg.21.19a",
+   "field": "claim",
+   "value": "The elders state that there is a yearly feast of YHWH at Shiloh, which, they add, lies north of Bethel, east of the highway that goes up from Bethel to Shechem, and south of Lebonah.",
+   "reason": "The directional notice stands inside the elders' speech introduced by וַיֹּאמְרוּ, not in the narrator's voice."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.13.8a",
+   "finding": "EX10: Judg 13:8 ENG \"Oh, LORD\" for בִּי אֲדוֹנָי (Adonai).",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.20.3a",
+   "finding": "EX11: Judg 20:7 ENG \"advice and council\" for \"counsel\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  }
+ ],
+ "unitemised": []
+}

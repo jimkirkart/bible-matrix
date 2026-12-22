@@ -1,0 +1,618 @@
+{
+ "book": "1Thess",
+ "name": "1 Thessalonians",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 Thess 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+1%3A1&version=NASB",
+   "states": "'Paul and Silvanus and Timothy, to the church of the Thessalonians in God the Father and the Lord Jesus Christ'",
+   "bearing": "Three named senders; addressees the Thessalonian church."
+  },
+  {
+   "ref": "1 Thess 1:9",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+1%3A9&version=NASB",
+   "states": "'how you turned to God from idols to serve a living and true God'",
+   "bearing": "Addressees are former idolaters (Gentiles)."
+  },
+  {
+   "ref": "1 Thess 2:2",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A2&version=NASB",
+   "states": "'after we had already suffered and been mistreated in Philippi'",
+   "bearing": "Founding visit followed Philippi."
+  },
+  {
+   "ref": "1 Thess 2:14-16",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-16&version=NASB",
+   "states": "'you also endured the same sufferings at the hands of your own countrymen, even as they did from the Jews ... wrath has come upon them to the utmost'",
+   "bearing": "Persecution of the addressees; the authenticity of 2:15-16 is debated in scholarship."
+  },
+  {
+   "ref": "1 Thess 2:17-3:6",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A17-3%3A6&version=NASB",
+   "states": "Paul, left alone at Athens, sent Timothy; 'now that Timothy has come to us from you'",
+   "bearing": "Fixes the occasion: Timothy's return with good news."
+  },
+  {
+   "ref": "1 Thess 4:13",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A13&version=NASB",
+   "states": "'we do not want you to be uninformed ... about those who are asleep'",
+   "bearing": "A question from the addressees about the dead."
+  },
+  {
+   "ref": "1 Thess 5:27",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+5%3A27&version=NASB",
+   "states": "'I adjure you by the Lord to have this letter read to all the brethren'",
+   "bearing": "Instruction for public reading of the letter."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Acts 17:1-10",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+17%3A1-10&version=NASB",
+   "states": "Paul and Silas found the church at Thessalonica; opposition; departure by night to Berea",
+   "bearing": "Founding narrative."
+  },
+  {
+   "ref": "Acts 17:14-16",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+17%3A14-16&version=NASB",
+   "states": "Silas and Timothy remain at Berea; Paul waits at Athens",
+   "bearing": "Compare 1 Thess 3:1-2 (Timothy sent from Athens)."
+  },
+  {
+   "ref": "Acts 18:5",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+18%3A5&version=NASB",
+   "states": "'when Silas and Timothy came down from Macedonia' to Corinth",
+   "bearing": "Commonly taken (inference) as the occasion of 1 Thess 3:6."
+  },
+  {
+   "ref": "Phil 4:16",
+   "link": "https://www.biblegateway.com/passage/?search=Philippians+4%3A16&version=NASB",
+   "states": "'even in Thessalonica you sent a gift more than once'",
+   "bearing": "Paul's stay at Thessalonica."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters",
+   "tier": 2,
+   "date": "dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)",
+   "states": "Contains part of 1 Thessalonians (two chapters survive), placed after Colossians.",
+   "direct_or_inference": "Direct (contents); inference (lost ending)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Names the Thessalonians sixth in its seven-church sequence.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5",
+   "tier": 4,
+   "date": "Marcion fl. c. AD 140; Tertullian writing c. AD 207-208",
+   "states": "Tertullian works through Marcion's edited Pauline letters one by one in book 5; 1 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, and that Marcion rejected the two epistles to Timothy and the one to Titus (5.21).",
+   "direct_or_inference": "Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched",
+   "link_note": "Link (Against Marcion 5.21, CCEL) attached in the verification pass on 2026-12-11 after the former Wikisource link proved dead. It confirms the Philemon and Timothy-Titus statements; the chapter of book 5 that treats this letter was not opened."
+  },
+  {
+   "witness": "Polycarp, To the Philippians 11",
+   "tier": 4,
+   "date": "first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship",
+   "states": "Contains wording matching 1 Thess 5:22 (as identified in the fetched annotation).",
+   "direct_or_inference": "Inference (allusion)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Delphi (Gallio) inscription",
+   "tier": 2,
+   "date": "AD 52 (letter's date)",
+   "states": "Names Gallio as proconsul; with Acts 18:5, 12 used to date Paul's Corinthian stay, during which 1 Thessalonians is commonly placed.",
+   "direct_or_inference": "Inference",
+   "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 5.6.1",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus cites 1 Thess 5:23 as the apostle's, 'saying thus in the first Epistle to the Thessalonians'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103506.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Pauline authorship is undisputed; commonly regarded as Paul's earliest extant letter.",
+   "holders": "Mainstream critical and conservative scholarship; Ehrman counts 1 Thessalonians among the seven undisputed letters.",
+   "basis": "Self-claim; personal narrative; cohesion with Acts 17-18.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "position": "Written from Corinth c. AD 50-51.",
+   "holders": "Widely held reckoning.",
+   "basis": "1 Thess 3:1-6 with Acts 18:5 and the Gallio anchor.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "1 Thess 3:1-2 says Timothy was sent from Athens; Acts 17:14-16 has Silas and Timothy remaining at Berea while Paul waits at Athens, and Acts 18:5 has them rejoining Paul at Corinth. The accounts are recorded without harmonization.",
+  "Three senders are named (1:1) and the first person plural predominates, with occasional singular (2:18; 3:5; 5:27). The relative roles of Silvanus and Timothy are not stated."
+ ],
+ "author": {
+  "summary": "Paul, Silvanus and Timothy (1:1); Pauline authorship undisputed.",
+  "detail": "The prescript names three senders and the letter uses 'we' predominantly, with Paul's singular voice at 2:18, 3:5 and 5:27. External witnesses consulted (P46, Muratorian Fragment, Marcion via Tertullian, Eusebius) include it among Paul's letters."
+ },
+ "composition_date": {
+  "summary": "Shortly after Timothy's return (3:6), commonly placed at Corinth c. AD 50-51.",
+  "detail": "The letter places itself soon after the founding visit (2:17) and after Timothy's return (3:6). Acts 18:5 places the reunion with Silas and Timothy at Corinth, and the Gallio inscription anchors Paul's Corinthian stay. The resulting date is a scholarly reckoning; the year and city are not stated in the letter."
+ },
+ "original_audience": {
+  "summary": "The church of the Thessalonians (1:1), recent converts from idolatry (1:9), suffering from their countrymen (2:14).",
+  "detail": "The addressees turned 'from idols' (1:9), which marks them as Gentiles; Acts 17:4 also mentions Jews and God-fearing Greeks. The letter is to be read to all the brethren (5:27).",
+  "basis": "direct: 1 Thess 1:1, 1:9, 2:14, 5:27; Acts 17:1-4"
+ },
+ "purpose_then": {
+  "summary": "From its own statements: to express thanks and longing after separation (2:17-3:10), to supply what is lacking in their faith (3:10), to instruct on conduct (4:1-12), and to comfort concerning the dead and the Lord's coming (4:13-18; 5:1-11).",
+  "detail": "The letter states: 'we do not want you to be uninformed ... about those who are asleep' (4:13) and 'comfort one another with these words' (4:18)."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name elsewhere in the canon; 2 Thess 2:15 refers to tradition taught 'by letter from us'; 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "detail": "2 Thessalonians refers to an earlier letter or letters to the same church (2:15; cf. 2:2). The canon gives no further explicit indication of 1 Thessalonians' function within the whole."
+ },
+ "certainty": [
+  {
+   "claim": "Senders Paul, Silvanus, Timothy",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Written from Corinth c. AD 50-51",
+   "tiers": "scripture; material evidence; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Authenticity of 2:15-16",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Interpolation hypothesis for 2:15-16 (e.g. B. Pearson): open the literature; manuscript evidence for the passage to be checked.",
+  "Relation of the Thessalonian correspondence to Acts 17:14-18:5 (Timothy's movements).",
+  "Pauline chronology: name the holders of the Acts-based reckoning, and verify and enter as separate positions the letters-first chronologies reported by the auditor (J. Knox; G. Lüdemann, founding visit at Corinth c. AD 41; R. Jewett), widening the envelope accordingly.",
+  "Verify the auditor's report of Irenaeus, Against Heresies 5.6.1: Irenaeus cites 1 Thess 5:23 as from Paul's 'first Epistle to the Thessalonians'"
+ ],
+ "books_json": {
+  "author": "Paul with co-senders Silvanus and Timothy (1:1); undisputed",
+  "certainty": "High (authorship); Moderate (Corinth, c. AD 50-51)",
+  "basis": "Self-claim 1:1; Timothy's return 3:6; read to all 5:27. Acts 17:1-10, 18:5 and the Gallio inscription give Corinth c. AD 50-51 by inference. P46, Muratorian Fragment, Marcion, Eusebius.",
+  "audience": "The church of the Thessalonians (1:1), recent converts from idols (1:9), suffering from their countrymen (2:14)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains part of 1 Thessalonians (two chapters survive), placed after Colossians. Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Thessalonians sixth in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; 1 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains wording matching 1 Thess 5:22 (as identified in the fetched annotation). Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Delphi (Gallio) inscription (AD 52 (letter's date)). Source type: material evidence. Names Gallio as proconsul; with Acts 18:5, 12 used to date Paul's Corinthian stay, during which 1 Thessalonians is commonly placed. Evidence: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.6.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus cites 1 Thess 5:23 as the apostle's, 'saying thus in the first Epistle to the Thessalonians'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103506.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Pauline authorship is undisputed; commonly regarded as Paul's earliest extant letter. Held by: Mainstream critical and conservative scholarship; Ehrman counts 1 Thessalonians among the seven undisputed letters.. Basis: Self-claim; personal narrative; cohesion with Acts 17-18.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Written from Corinth c. AD 50-51. Held by: Widely held reckoning.. Basis: 1 Thess 3:1-6 with Acts 18:5 and the Gallio anchor.",
+    "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Senders Paul, Silvanus, Timothy: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence High; Direct; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Written from Corinth c. AD 50-51: confidence Moderate; Inference; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Authenticity of 2:15-16: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The letter's named setting; absolute dates by inference. Positions: founding visit (Acts 17:1-10) to Timothy's return (3:6), scholarly reckoning; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 49–51; scripture; material evidence; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Inference; not stated. Only the Acts-based reckoning is entered. Alternative chronologies that date Paul's letters independently of the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles, reported by the auditor to date the founding visit to Corinth c. AD 41) were not examined in this pass; the envelope may therefore be narrower than the scholarship. Positions: analyst's reckoning from 1 Thess 3:1-6 and Acts 17:1-10, 18:5 on the Acts sequence with the Gallio anchor (Delphi inscription), as summarized in standard reference works (scholarship[1]); individual holders not named in this pass (AD 50–51; scripture; material evidence; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Interval not stated. Positions: read to all the brethren at Thessalonica (5:27); interval not stated; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 50–51; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Thess 1:1, 1:9, 2:14, 5:27; Acts 17:1-4",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 49–51. Written: AD 50–51. First received: AD 50–51."
+ },
+ "timeline": {
+  "then": {
+   "from": 49,
+   "to": 51,
+   "basis": "The letter's named setting; absolute dates by inference.",
+   "positions": [
+    {
+     "label": "founding visit (Acts 17:1-10) to Timothy's return (3:6), scholarly reckoning; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 49,
+     "to": 51,
+     "tiers": "scripture; material evidence; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 50,
+   "to": 51,
+   "basis": "Inference; not stated. Only the Acts-based reckoning is entered. Alternative chronologies that date Paul's letters independently of the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles, reported by the auditor to date the founding visit to Corinth c. AD 41) were not examined in this pass; the envelope may therefore be narrower than the scholarship.",
+   "positions": [
+    {
+     "label": "analyst's reckoning from 1 Thess 3:1-6 and Acts 17:1-10, 18:5 on the Acts sequence with the Gallio anchor (Delphi inscription), as summarized in standard reference works (scholarship[1]); individual holders not named in this pass",
+     "from": 50,
+     "to": 51,
+     "tiers": "scripture; material evidence; modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": 50,
+   "to": 51,
+   "basis": "Interval not stated.",
+   "positions": [
+    {
+     "label": "read to all the brethren at Thessalonica (5:27); interval not stated; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 50,
+     "to": 51,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Wikipedia, 'Papyrus 46' (summary of datings by Sanders, Kenyon, Kim, Griffin, Comfort and Barrett, Orsini and Clarysse; Duff; Nongbri)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tertullian, Against Marcion book 5 (ANF 3, Wikisource index)",
+   "link": null,
+   "verified": "none",
+   "link_note": "The former Wikisource link was tried in the verification pass on 2026-12-11 and returned 'not found' (no such page). The statement is unverified; Tertullian, Against Marcion book 5 is available in ANF 3 at ccel.org (work page https://ccel.org/ccel/tertullian/against_marcion/anf03.v.iv.html, opened as a table-of-contents page only; the Book 5 chapters were not reached)."
+  },
+  {
+   "title": "Polycarp, Epistle to the Philippians (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Gallio inscription' (Delphi letter of Claudius naming L. Junius Gallio as proconsul)",
+   "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+   "verified": "fetched"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major); brief rule 3e",
+   "field": "timeline.written.positions[0].label; timeline.written.basis",
+   "change": "position marked as the analyst's reckoning from named references; basis states that alternative chronologies were not examined",
+   "reason": "A single unattributed reckoning must be labelled as such, and the narrowness of the envelope stated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[6]",
+   "change": "added witness: Irenaeus, Against Heresies 5.6.1",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "7 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "2 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2].link",
+   "change": "link attached: https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html; verified 'none' -> 'fetched'",
+   "reason": "Opened (Tertullian, Against Marcion 5.21, 'The Epistle to Philemon', ANF 3, CCEL): 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion'; Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Attached in place of the dead Wikisource link. It supports the Philemon and Timothy-Titus statements; the treatment of each other letter lies in the earlier chapters of book 5 (5.2-5.20), which were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103506.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 5.6, New Advent): the apostle is 'saying thus in the first Epistle to the Thessalonians', followed by 1 Thess 5:23."
+  }
+ ],
+ "display": {
+  "author": "Paul, Silvanus and Timothy (1:1); Pauline authorship undisputed.",
+  "audience": "The church of the Thessalonians (1:1), recent converts from idolatry (1:9), suffering from their countrymen (2:14).",
+  "purpose": "From its own statements: to express thanks and longing after separation (2:17-3:10), to supply what is lacking in their faith (3:10), to instruct on conduct (4:1-12), and to comfort concerning the dead and the Lord's coming (4:13-18; 5:1-11).",
+  "function": "Not cited by name elsewhere in the canon; 2 Thess 2:15 refers to tradition taught 'by letter from us'; 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "dates": "Events: AD 49–51. Written: AD 50–51. First received: AD 50–51.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains part of 1 Thessalonians (two chapters survive), placed after Colossians. Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Thessalonians sixth in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; 1 Thessalonians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 11 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains wording matching 1 Thess 5:22 (as identified in the fetched annotation). Evidence: Inference (allusion).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Delphi (Gallio) inscription (AD 52 (letter's date)). Source type: material evidence. Names Gallio as proconsul; with Acts 18:5, 12 used to date Paul's Corinthian stay, during which 1 Thessalonians is commonly placed. Evidence: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.6.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus cites 1 Thess 5:23 as the apostle's, 'saying thus in the first Epistle to the Thessalonians'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103506.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Pauline authorship is undisputed; commonly regarded as Paul's earliest extant letter. Held by: Mainstream critical and conservative scholarship; Ehrman counts 1 Thessalonians among the seven undisputed letters.. Basis: Self-claim; personal narrative; cohesion with Acts 17-18.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Written from Corinth c. AD 50-51. Held by: Widely held reckoning.. Basis: 1 Thess 3:1-6 with Acts 18:5 and the Gallio anchor.",
+    "link": "https://en.wikipedia.org/wiki/Gallio_inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Senders Paul, Silvanus, Timothy: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence High; Direct; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Written from Corinth c. AD 50-51: confidence Moderate; Inference; supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Authenticity of 2:15-16: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The letter's named setting; absolute dates by inference. Positions: founding visit (Acts 17:1-10) to Timothy's return (3:6), scholarly reckoning; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 49–51; scripture; material evidence; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Inference; not stated. Only the Acts-based reckoning is entered. Alternative chronologies that date Paul's letters independently of the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles, reported by the auditor to date the founding visit to Corinth c. AD 41) were not examined in this pass; the envelope may therefore be narrower than the scholarship. Positions: analyst's reckoning from 1 Thess 3:1-6 and Acts 17:1-10, 18:5 on the Acts sequence with the Gallio anchor (Delphi inscription), as summarized in standard reference works (scholarship[1]); individual holders not named in this pass (AD 50–51; scripture; material evidence; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: Interval not stated. Positions: read to all the brethren at Thessalonica (5:27); interval not stated; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 50–51; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Thess 1:1, 1:9, 2:14, 5:27; Acts 17:1-4",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

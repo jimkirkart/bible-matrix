@@ -1,0 +1,245 @@
+{
+ "unit": "Deut-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Deut.1.9a",
+   "ref": "Gen.22.17",
+   "note": "הִרְבָּה אֶתְכֶם ... כְּכוֹכְבֵי הַשָּׁמַיִם (Deut 1:10) / וְהַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם (Gen 22:17): shared root רבה with the same simile of the stars of heaven.",
+   "reason": "The former note attached 'as he spoke to you' to the stars statement; כַּאֲשֶׁר דִּבֶּר לָכֶם belongs to the wish for blessing in Deut 1:11, not to Deut 1:10, which carries the shared wording."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.1.9a",
+   "ref": "Gen.22.17",
+   "type": "callback",
+   "reason": "Deut 1:10 states that Israel is now as the stars of heaven but does not mark this as the fulfilment of the promise in Gen 22:17; the link rests on shared wording only."
+  },
+  {
+   "op": "set",
+   "id": "Deut.1.13a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Israel",
+     "of": "Moses' proposal",
+     "ref": "Deut.1.14",
+     "note": "Israel evaluates Moses' proposal: טוֹב־הַדָּבָר אֲשֶׁר־דִּבַּרְתָּ"
+    }
+   ],
+   "reason": "At Deut 1:14 Israel answers Moses, טוֹב־הַדָּבָר אֲשֶׁר־דִּבַּרְתָּ; the evaluator is Israel and the thing evaluated is Moses' proposal, as the note itself states."
+  },
+  {
+   "op": "set",
+   "id": "Deut.1.22a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel's proposal",
+     "ref": "Deut.1.23",
+     "note": "Moses evaluates Israel's proposal: וַיִּיטַב בְּעֵינַי הַדָּבָר"
+    }
+   ],
+   "reason": "At Deut 1:23 Moses says וַיִּיטַב בְּעֵינַי הַדָּבָר; Moses is the evaluator and Israel's proposal is what is evaluated."
+  },
+  {
+   "op": "retarget",
+   "id": "Deut.1.22a",
+   "ref": "Num.13.27",
+   "new": "Num.13.26",
+   "note": "וַיָּשִׁבוּ אֹתָנוּ דָבָר ... מִפְּרִי הָאָרֶץ (Deut 1:25) / וַיָּשִׁיבוּ אוֹתָם דָּבָר ... אֶת־פְּרִי הָאָרֶץ (Num 13:26): the scouts bring back word and the fruit of the land.",
+   "reason": "The former note ('report on the land') quoted no wording; the shared wording (השׁיבו ... דבר, פרי הארץ) stands in Num 13:26, within the same target entry."
+  },
+  {
+   "op": "set",
+   "id": "Deut.1.26a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel",
+     "ref": "Deut.1.26",
+     "note": "Moses characterizes this speech as rebellion against the mouth of YHWH (וַתַּמְרוּ אֶת־פִּי יְהוָה) and as unbelief (1:32)"
+    }
+   ],
+   "reason": "At Deut 1:26 it is Moses who calls Israel's refusal rebellion (וַתַּמְרוּ אֶת־פִּי יְהוָה); the evaluator is Moses and the evaluated party Israel."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.1.26a",
+   "ref": "Deut.9.28",
+   "note": "בְּשִׂנְאַת יְהוָה אֹתָנוּ הוֹצִיאָנוּ (Deut 1:27) / וּמִשִּׂנְאָתוֹ אוֹתָם הוֹצִיאָם (Deut 9:28): shared root שׂנא with הוצִיא, the charge that YHWH brought Israel out from hatred, here on Israel's lips, there on the nations'.",
+   "reason": "The former note quoted the lemma שִׂנְאָה, a form that stands in neither verse; the note now quotes the forms printed in each verse and names the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Deut.2.20a",
+   "field": "flag",
+   "value": {
+    "reason": "Speaker uncertain (parenthetical note within divine speech); here YHWH is said to have destroyed the earlier peoples for Ammon and Esau. Deut 2:23 names the Caphtorim from Caphtor but does not call them Philistines; the identification in the attached evidence note rests on Gen 10:14 and Amos 9:7, not on this passage."
+   },
+   "reason": "The meta note equates the Caphtorim with the Philistines, which Deut 2:23 does not do; the flag records that the identification is imported from other passages. The existing flag is kept."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.2.20a",
+   "ref": "Amos.9.7",
+   "note": "מִכַּפְתּוֹר (Deut 2:23; Amos 9:7): the same origin 'from Caphtor'; Amos names the Philistines as the people brought from there, Deut 2:23 the Caphtorim.",
+   "reason": "The former note quoted פְלִשְׁתִּיִּים, which is not in Deut 2:20-23; the shared word is מִכַּפְתּוֹר."
+  },
+  {
+   "op": "set",
+   "id": "Deut.2.32a",
+   "field": "flag",
+   "value": {
+    "reason": "Deut 2:33 Ketiv בנו ('his son') / Qere בָּנָיו ('his sons'); the claim follows the Qere."
+   },
+   "reason": "A Ketiv/Qere divergence is recorded, but no flag was set and the claim silently followed the Qere."
+  },
+  {
+   "op": "set",
+   "id": "Deut.2.32a",
+   "field": "claim",
+   "value": "Moses tells Israel that Sihon came out to battle at Jahaz, that YHWH gave him over and they struck him, his sons (Qere; Ketiv 'his son') and his people, captured all his cities, devoted every city's men, women and little ones to destruction, kept the livestock and spoil, and that from Aroer on the Arnon to Gilead no town was too high for them because YHWH gave all.",
+   "reason": "The claim followed the Qere בָּנָיו without notice; the Ketiv בנו reads 'his son', and both readings are now stated."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.3.8a",
+   "ref": "Deut.4.48",
+   "note": "נַחַל אַרְנֹן עַד־הַר חֶרְמוֹן (Deut 3:8) / נַחַל אַרְנֹן וְעַד־הַר שִׂיאֹן הוּא חֶרְמוֹן (Deut 4:48): the same span from the Wadi Arnon to Mount Hermon.",
+   "reason": "The former note quoted מֵעֲרֹעֵר, which stands in Deut 4:48 but not in Deut 3:8-10 (which reads מִנַּחַל אַרְנֹן); the note now quotes wording found in both."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.3.18a",
+   "ref": "Josh.1.14",
+   "note": "תַּעַבְרוּ לִפְנֵי אֲחֵיכֶם (Deut 3:18; Josh 1:14) and נְשֵׁיכֶם וְטַפְּכֶם וּמִקְנֵכֶם ... יֵשְׁבוּ (Deut 3:19) / נְשֵׁיכֶם טַפְּכֶם וּמִקְנֵיכֶם יֵשְׁבוּ (Josh 1:14): the same instruction to the Transjordan tribes; Deut 3:18 has חֲלוּצִים where Josh 1:14 has חֲמֻשִׁים.",
+   "reason": "The former note quoted חֲמֻשִׁים as shared, though it is only in Josh 1:14, and quoted עַד אֲשֶׁר־יָנִיחַ, which stands in Josh 1:15, not 1:14."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.4.15a",
+   "ref": "Gen.1.26",
+   "note": "בְּהֵמָה ... תָּעוּף בַּשָּׁמָיִם ... רֹמֵשׂ ... דָּגָה (Deut 4:17-18) / וּבַבְּהֵמָה ... וּבְעוֹף הַשָּׁמַיִם ... הָרֹמֵשׂ ... בִדְגַת (Gen 1:26): the same classes of creatures, with shared roots עוף and דגה.",
+   "reason": "The former note listed צִפּוֹר and זָכָר ... נְקֵבָה as shared, but these are not in Gen 1:26; the note now quotes only what stands in both verses."
+  },
+  {
+   "op": "retarget",
+   "id": "Deut.4.25a",
+   "ref": "Ps.115.5",
+   "new": "Ps.115.4",
+   "note": "מַעֲשֵׂה יְדֵי אָדָם (Deut 4:28; Ps 115:4): gods that are the work of human hands, which in both passages neither see nor hear nor smell (Deut 4:28; Ps 115:5-6).",
+   "reason": "The former note quoted לֹא יִשְׁמָעוּ … לֹא יְרִיחוּן as in Ps 115:5, but they stand in Ps 115:6; the exact shared phrase מַעֲשֵׂה יְדֵי אָדָם stands in Ps 115:4, within the same target entry."
+  },
+  {
+   "op": "set",
+   "id": "Deut.4.32a",
+   "field": "gloss",
+   "value": "Has there been anything like this great thing … Has a people heard the voice of God speaking from the midst of the fire … and lived? Or has God (or: a god) tried to come to take for himself a nation from the midst of a nation",
+   "reason": "אֱלֹהִים in הֲנִסָּה אֱלֹהִים (Deut 4:34) may be read 'God' or 'a god'; the gloss silently chose one reading."
+  },
+  {
+   "op": "set",
+   "id": "Deut.4.32a",
+   "field": "claim",
+   "value": "Moses challenges Israel to search all past days since God created man on the earth and from one end of heaven to the other: no people ever heard God's voice from fire and lived, and no deity (אֱלֹהִים, 'God' or 'a god') ever took a nation from within another by trials, signs, wonders, war, strong hand, outstretched arm and great terrors as YHWH did for them in Egypt.",
+   "reason": "The claim rendered אֱלֹהִים in Deut 4:34 as 'no god', resolving without notice an ambiguity the text leaves open."
+  },
+  {
+   "op": "set",
+   "id": "Deut.4.32a",
+   "field": "ambiguity",
+   "value": "אֱלֹהִים in הֲנִסָּה אֱלֹהִים (4:34) may be read as 'God' or as 'a god'; the rhetorical question denies the deed either way.",
+   "reason": "The ambiguity of אֱלֹהִים in Deut 4:34 was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Deut.4.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֵין עוֹד מִלְבַדּוֹ is a statement of exclusivity, not a comparison; Deut 4:35 sets YHWH over no other named party in comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Deut.4.39a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֵין עוֹד states that there is no other; it is an exclusivity statement without comparative wording and is not a ranking."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.4.35a",
+   "finding": "Deut.4.35 (ENG): 'that thou mightiest know' for JPS 'mightest'.",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 4:35 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.5.12a",
+   "finding": "Deut.5.15 (ENG): 'thou was a servant' for JPS 'thou wast'.",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 5:15 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "set",
+   "id": "Deut.5.7a",
+   "field": "flag",
+   "value": {
+    "reason": "Deut 5:10 Ketiv מצותו ('his commandments') / Qere מִצְוֺתָי ('my commandments'); Exod 20:6 reads מִצְוֺתָי."
+   },
+   "reason": "The entry records a Ketiv/Qere divergence but carried no flag."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.5.7a",
+   "ref": "Exod.20.3",
+   "note": "לֹא־יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָיַ (Deut 5:7) / לֹא יִהְיֶה־לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָיַ (Exod 20:3): the same prohibition.",
+   "reason": "The former note printed עַל־פָּנָי, a pointing found in neither verse; both read עַל־פָּנָיַ."
+  },
+  {
+   "op": "set",
+   "id": "Deut.5.21a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that the Samaritan Pentateuch adds a command to build an altar on Mount Gerizim after this commandment has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.5.23a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "Israel's tribal heads and elders (quoted by Moses)",
+     "ref": "Deut.5.28",
+     "note": "YHWH evaluates their speech: הֵיטִיבוּ כָּל־אֲשֶׁר דִּבֵּרוּ"
+    }
+   ],
+   "reason": "At Deut 5:28 it is YHWH who says הֵיטִיבוּ כָּל־אֲשֶׁר דִּבֵּרוּ; the evaluator is YHWH, not an unnamed 'text'."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.5.23a",
+   "ref": "Deut.4.33",
+   "note": "שָׁמַע קוֹל אֱלֹהִים חַיִּים מְדַבֵּר מִתּוֹךְ־הָאֵשׁ ... וַיֶּחִי (Deut 5:26) / הֲשָׁמַע עָם קוֹל אֱלֹהִים מְדַבֵּר מִתּוֹךְ־הָאֵשׁ ... וַיֶּחִי (Deut 4:33): the same claim that a people heard God's voice from the fire and lived.",
+   "reason": "The former note described the parallel in English only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.5.23a",
+   "ref": "Exod.24.7",
+   "note": "וְשָׁמַעְנוּ וְעָשִׂינוּ (Deut 5:27) / נַעֲשֶׂה וְנִשְׁמָע (Exod 24:7): shared roots עשׂה and שׁמע in the people's pledge, in reverse order.",
+   "reason": "The former note quoted only the Exodus wording as though it stood in Deut 5:27; the forms in each verse are now quoted and the shared roots named."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.5.17a",
+   "ref": "Exod.20.13",
+   "note": "לֹא תִּרְצָח (Deut 5:17; Exod 20:13): the same prohibition opens the series; in Deut 5:18-20 each following prohibition is joined by וְ, which the Exodus series lacks.",
+   "reason": "The former note quoted עֵד שָׁקֶר, which stands in Exod 20:16, not in Exod 20:13 or Deut 5:17; the note now quotes the wording shared by the cited verses."
+  }
+ ],
+ "unitemised": []
+}

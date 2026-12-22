@@ -1,0 +1,4246 @@
+{
+ "batch": "r15",
+ "complete": true,
+ "passages": {
+  "Mark.1.1a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 1:1 the SBLGNT reads Ἰησοῦ χριστοῦ ('of Jesus Christ') and ends the verse there, agreeing with Westcott and Hort. Tregelles and NA28 add υἱοῦ θεοῦ ('Son of God'), and the Robinson-Pierpont Byzantine text adds υἱοῦ τοῦ θεοῦ ('the Son of God'). The distribution of the addition among individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "χριστοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "χριστοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "χριστοῦ υἱοῦ θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "χριστοῦ υἱοῦ θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "χριστοῦ υἱοῦ τοῦ θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Sinaiticus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition of 'Son of God' in Tregelles, NA28 and (with the article) Robinson-Pierpont against SBLGNT and Westcott-Hort; the note was restated in terms of editions and the Byzantine form with the article was added."
+  },
+  "Mark.1.2a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 1:2 the SBLGNT reads ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ ('in Isaiah the prophet'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads ἐν τοῖς προφήταις ('in the prophets'). In the same verse Robinson-Pierpont also reads Ὡς for Καθὼς, adds ἐγὼ after Ἰδοὺ, and adds ἔμπροσθέν σου after τὴν ὁδόν σου. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐν τοῖς προφήταις",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that the Robinson-Pierpont Byzantine text reads 'in the prophets' against the other four editions; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.1.32a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 1:34 the SBLGNT ends with ᾔδεισαν αὐτόν ('they knew him'), agreeing with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort add χριστὸν εἶναι ('to be the Christ'). In 1:32 the SBLGNT and NA28 and Robinson-Pierpont read ἔδυ ('set'), while Westcott and Hort and Tregelles read ἔδυσεν. Manuscript support cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ᾔδεισαν αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ᾔδεισαν αὐτόν χριστὸν εἶναι",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ᾔδεισαν αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ᾔδεισαν αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ᾔδεισαν αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that the addition χριστὸν εἶναι in 1:34 is read by Westcott and Hort only among the five editions; the note was confirmed and made specific."
+  },
+  "Mark.1.40a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 1:41 the SBLGNT reads ὀργισθεὶς ('becoming angry'), following Holmes and the margin of Westcott and Hort. Westcott and Hort (text), Tregelles, NA28 and Robinson-Pierpont all read σπλαγχνισθεὶς ('moved with compassion'). The SBLGNT is thus alone among the editions compared in printing ὀργισθεὶς. In the same verse Robinson-Pierpont reads Ὁ δὲ Ἰησοῦς for καὶ and ἥψατο αὐτοῦ for αὐτοῦ ἥψατο. The manuscript support for each reading cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὀργισθεὶς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "σπλαγχνισθεὶς (ὀργισθεὶς in the margin)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "σπλαγχνισθεὶς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "σπλαγχνισθεὶς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "σπλαγχνισθεὶς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Bezae)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms σπλαγχνισθεὶς in every other edition compared and shows that the SBLGNT's ὀργισθεὶς rests on Holmes and the Westcott-Hort margin; the note was confirmed and made specific."
+  },
+  "Mark.3.13a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 3:14 the SBLGNT reads ἐποίησεν δώδεκα ('he appointed twelve') without further words, agreeing with Tregelles and Robinson-Pierpont; Westcott and Hort and NA28 add οὓς καὶ ἀποστόλους ὠνόμασεν ('whom he also named apostles'). In 3:15 Robinson-Pierpont adds θεραπεύειν τὰς νόσους καὶ ('to heal sicknesses and') before ἐκβάλλειν. Manuscript support cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "δώδεκα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "δώδεκα οὓς καὶ ἀποστόλους ὠνόμασεν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "δώδεκα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "δώδεκα οὓς καὶ ἀποστόλους ὠνόμασεν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "δώδεκα",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'whom he also named apostles' in Westcott-Hort and NA28 against SBLGNT, Tregelles and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.3.28a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 3:29 the SBLGNT reads ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος ('is guilty of an eternal sin'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads αἰωνίου κρίσεως ('of eternal judgement'). In 3:28 Robinson-Pierpont also places τὰ ἁμαρτήματα before τοῖς υἱοῖς τῶν ἀνθρώπων and reads βλασφημίαι ὅσας ἂν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "αἰωνίου ἁμαρτήματος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "αἰωνίου ἁμαρτήματος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "αἰωνίου ἁμαρτήματος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "αἰωνίου ἁμαρτήματος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "αἰωνίου κρίσεως",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms κρίσεως in the Robinson-Pierpont Byzantine text against ἁμαρτήματος in the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.5.1a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 5:1 the SBLGNT reads τῶν Γερασηνῶν ('of the Gerasenes'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads Γαδαρηνῶν ('of the Gadarenes'). The form Γεργεσηνῶν ('of the Gergesenes') is not printed by any of the five editions compared and is not reported in the SBLGNT apparatus at this verse; its attestation in manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Γαδαρηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for Γεργεσηνῶν)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms Γαδαρηνῶν in Robinson-Pierpont against Γερασηνῶν in the other editions; the third form Γεργεσηνῶν could not be checked and is stated as unchecked."
+  },
+  "Mark.5.41a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 5:41 the SBLGNT reads Ταλιθα κουμ, with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads κοῦμι. In the same verse Robinson-Pierpont reads ἔγειραι for ἔγειρε ('arise'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "κουμ … ἔγειρε",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "κουμ … ἔγειρε",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "κουμ … ἔγειρε",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "κουμ … ἔγειρε",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "κοῦμι … ἔγειραι",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms κοῦμι in Robinson-Pierpont against κουμ in the other editions; the note was confirmed and the related variant ἔγειραι was added."
+  },
+  "Mark.6.1a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 6:3 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read ὁ τέκτων, ὁ υἱὸς ('the carpenter, the son'); the SBLGNT apparatus reports no edition reading τοῦ τέκτονος υἱός ('the son of the carpenter'), and the manuscripts said to carry that reading cannot be checked here. For the brother's name the SBLGNT reads Ἰωσῆτος with Westcott and Hort, Tregelles and NA28, while the Robinson-Pierpont Byzantine text reads Ἰωσῆ (not Ἰωσήφ); a form Ἰωσήφ is not reported by any of the editions compared. Robinson-Pierpont also omits the article in ὁ υἱὸς τῆς Μαρίας and reads ἀδελφὸς δὲ for καὶ ἀδελφὸς.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ τέκτων, ὁ υἱὸς τῆς Μαρίας καὶ ἀδελφὸς … Ἰωσῆτος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὁ τέκτων … Ἰωσῆτος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ τέκτων … Ἰωσῆτος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ τέκτων … Ἰωσῆτος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ τέκτων, ὁ υἱὸς Μαρίας, ἀδελφὸς δὲ … Ἰωσῆ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for τοῦ τέκτονος υἱός and Ἰωσήφ)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all editions agreeing on 'the carpenter' and shows the Byzantine form of the name as Ἰωσῆ; the note was corrected from Ἰωσήφ to Ἰωσῆ for the editions, and the reading 'son of the carpenter' is stated as unchecked."
+  },
+  "Mark.6.21a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 6:22 the SBLGNT reads τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος ('the daughter of Herodias herself'), with Tregelles and Robinson-Pierpont; Westcott and Hort and NA28 read τῆς θυγατρὸς αὐτοῦ Ἡρῳδιάδος ('his daughter Herodias'). In the same verse the SBLGNT and Robinson-Pierpont read καὶ ἀρεσάσης where Westcott and Hort, Tregelles and NA28 read ἤρεσεν. In 6:23 NA28 adds πολλά after ὤμοσεν αὐτῇ. Manuscript support cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τῆς θυγατρὸς αὐτοῦ Ἡρῳδιάδος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τῆς θυγατρὸς αὐτοῦ Ἡρῳδιάδος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the reading αὐτοῦ ('his daughter Herodias') in Westcott-Hort and NA28 against SBLGNT, Tregelles and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.7.1a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 7:4 the SBLGNT reads βαπτίσωνται ('they wash', literally 'immerse themselves'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort read ῥαντίσωνται ('they sprinkle themselves'). The words καὶ κλινῶν ('and dining couches') are printed by the SBLGNT, Tregelles, NA28 and Robinson-Pierpont and are absent from Westcott and Hort and the Greek text behind the NIV; the NIV text also adds ὅταν ἔλθωσιν ('when they come') after ἀγορᾶς. At 7:3 the apparatus reports no difference among the editions, all of which read πυγμῇ; the variant πυκνά ('often') belongs to manuscripts that cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "βαπτίσωνται … καὶ κλινῶν; 7:3 πυγμῇ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ῥαντίσωνται … (καὶ κλινῶν absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "βαπτίσωνται … καὶ κλινῶν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "βαπτίσωνται … καὶ κλινῶν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "βαπτίσωνται … καὶ κλινῶν",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "(καὶ κλινῶν absent)",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for πυκνά in 7:3)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms ῥαντίσωνται in Westcott-Hort and the omission of καὶ κλινῶν in Westcott-Hort and the NIV text; the variant πυκνά in 7:3 is not reported for any edition and is stated as unchecked."
+  },
+  "Mark.7.14a": {
+   "status": "verified with sources",
+   "divergence": "Verse 7:16, Εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω ('If anyone has ears to hear, let him hear'), is absent from the SBLGNT, Westcott and Hort and NA28, and is printed by Tregelles and Robinson-Pierpont. In 7:14 Robinson-Pierpont also reads πάντα for πάλιν, Ἀκούετέ for Ἀκούσατέ and συνίετε for σύνετε. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(7:16 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(7:16 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(7:16 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that 7:16 is printed by Tregelles and Robinson-Pierpont and absent from SBLGNT, Westcott-Hort and NA28; the note was confirmed and made specific."
+  },
+  "Mark.7.17a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 7:19 the SBLGNT reads καθαρίζων ('cleansing', masculine, grammatically referring to Jesus as speaker), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads καθαρίζον (neuter, most naturally referring to the process of elimination). In 7:17 the Greek text behind the NIV reads εἰς τὸν οἶκον and Robinson-Pierpont reads περὶ τῆς παραβολῆς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καθαρίζων",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "καθαρίζων",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καθαρίζων",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καθαρίζων",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καθαρίζον",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms καθαρίζον in Robinson-Pierpont against καθαρίζων in the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.7.24a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 7:24 the SBLGNT reads εἰς τὰ ὅρια Τύρου ('to the region of Tyre'), agreeing only with NA28; Westcott and Hort, Tregelles and Robinson-Pierpont add καὶ Σιδῶνος ('and Sidon'). Robinson-Pierpont also reads μεθόρια for ὅρια. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Τύρου",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Τύρου καὶ Σιδῶνος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Τύρου καὶ Σιδῶνος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Τύρου",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "μεθόρια Τύρου καὶ Σιδῶνος",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition καὶ Σιδῶνος and shows it is printed by Westcott-Hort, Tregelles and Robinson-Pierpont, leaving SBLGNT and NA28 alone in omitting it; the note was confirmed and made specific."
+  },
+  "Mark.7.31a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 7:31 the SBLGNT reads ἐκ τῶν ὁρίων Τύρου ἦλθεν διὰ Σιδῶνος εἰς τὴν θάλασσαν ('from the region of Tyre he went through Sidon to the sea'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads ἐκ τῶν ὁρίων Τύρου καὶ Σιδῶνος ἦλθεν πρὸς τὴν θάλασσαν ('from the region of Tyre and Sidon he came to the sea'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἦλθεν διὰ Σιδῶνος εἰς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἦλθεν διὰ Σιδῶνος εἰς",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἦλθεν διὰ Σιδῶνος εἰς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἦλθεν διὰ Σιδῶνος εἰς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ Σιδῶνος ἦλθεν πρὸς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the reading 'of Tyre and Sidon he came to' in Robinson-Pierpont against the other editions; the note was confirmed and the Greek of the variant supplied."
+  },
+  "Mark.8.8a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Mark 8:10 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read εἰς τὰ μέρη Δαλμανουθά ('to the district of Dalmanutha'); the SBLGNT apparatus reports no variant for the place name. The forms Μαγαδά and Μαγδαλά are said to occur in individual manuscripts, but those manuscripts are not available here and the claim cannot be checked. The only reported difference in 8:8-10 among the editions concerns other words (Tregelles and Robinson-Pierpont add οἱ φαγόντες in 8:9; Robinson-Pierpont reads εὐθέως for εὐθὺς in 8:10).",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Δαλμανουθά",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Δαλμανουθά",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Δαλμανουθά",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Δαλμανουθά",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Δαλμανουθά",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for Μαγαδά, Μαγδαλά)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions agreeing on Δαλμανουθά; the reported manuscript variants Μαγαδά and Μαγδαλά could not be checked and are stated as unchecked."
+  },
+  "Mark.9.25a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 9:29 the SBLGNT reads εἰ μὴ ἐν προσευχῇ ('except by prayer'), agreeing with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont add καὶ νηστείᾳ ('and fasting'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐν προσευχῇ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐν προσευχῇ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐν προσευχῇ καὶ νηστείᾳ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐν προσευχῇ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐν προσευχῇ καὶ νηστείᾳ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'and fasting' in Tregelles and Robinson-Pierpont against SBLGNT, Westcott-Hort and NA28; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.9.42a": {
+   "status": "verified with sources",
+   "divergence": "Verses 9:44 and 9:46, ὅπου ὁ σκώληξ αὐτῶν οὐ τελευτᾷ καὶ τὸ πῦρ οὐ σβέννυται ('where their worm does not die and the fire is not quenched', repeating 9:48), are absent from the SBLGNT, Westcott and Hort and NA28, and are printed by Tregelles and Robinson-Pierpont; at 9:45 these two editions also add εἰς τὸ πῦρ τὸ ἄσβεστον ('into the unquenchable fire') before 9:46. In 9:42 Westcott and Hort omit εἰς ἐμέ ('in me'), and Robinson-Pierpont reads λίθος μυλικὸς for μύλος ὀνικὸς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(9:44 and 9:46 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(9:44 and 9:46 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "9:44 and 9:46 present",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(9:44 and 9:46 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "9:44 and 9:46 present",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that 9:44 and 9:46 are printed by Tregelles and Robinson-Pierpont and absent from SBLGNT, Westcott-Hort and NA28; the note was confirmed and made specific."
+  },
+  "Mark.9.49a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 9:49 the SBLGNT reads Πᾶς γὰρ πυρὶ ἁλισθήσεται ('For everyone will be salted with fire'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont add καὶ πᾶσα θυσία ἁλὶ ἁλισθήσεται ('and every sacrifice will be salted with salt'). In 9:50 Robinson-Pierpont reads ἅλας for ἅλα. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἁλισθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἁλισθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἁλισθήσεται καὶ πᾶσα θυσία ἁλὶ ἁλισθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἁλισθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἁλισθήσεται καὶ πᾶσα θυσία ἁλὶ ἁλισθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'and every sacrifice will be salted with salt' in Tregelles and Robinson-Pierpont; the note was confirmed and the Greek of the addition supplied."
+  },
+  "Mark.10.1a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 10:2 the SBLGNT reads Καὶ ἐπηρώτων αὐτὸν ('And they asked him') with no expressed subject, following Holmes and the margin of Westcott and Hort. Westcott and Hort (text), Tregelles, NA28 and Robinson-Pierpont all add προσελθόντες Φαρισαῖοι ('Pharisees came and'); the SBLGNT is thus alone among the editions compared. Robinson-Pierpont also reads ἐπηρώτησαν for ἐπηρώτων, and in 10:1 διὰ τοῦ πέραν for καὶ πέραν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Καὶ ἐπηρώτων",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Καὶ προσελθόντες Φαρισαῖοι ἐπηρώτων (margin without)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Καὶ προσελθόντες Φαρισαῖοι ἐπηρώτων",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Καὶ προσελθόντες Φαρισαῖοι ἐπηρώτων",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Καὶ προσελθόντες Φαρισαῖοι ἐπηρώτησαν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that every other edition compared reads προσελθόντες Φαρισαῖοι and that the SBLGNT's shorter text rests on Holmes and the Westcott-Hort margin; the note was confirmed and made specific."
+  },
+  "Mark.10.5a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 10:7 the SBLGNT prints καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ ('and shall be joined to his wife'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort omit the clause. In 10:6 Robinson-Pierpont adds ὁ θεός ('God') after ἐποίησεν αὐτούς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(clause absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Sinaiticus, Codex Vaticanus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the omission of 'and shall be joined to his wife' in Westcott-Hort alone among the editions; the note was confirmed and made specific."
+  },
+  "Mark.11.20a": {
+   "status": "verified with sources",
+   "divergence": "Verse 11:26, Εἰ δὲ ὑμεῖς οὐκ ἀφίετε, οὐδὲ ὁ πατὴρ ὑμῶν ὁ ἐν τοῖς οὐρανοῖς ἀφήσει τὰ παραπτώματα ὑμῶν ('But if you do not forgive, neither will your Father in heaven forgive your trespasses'), is absent from the SBLGNT, Westcott and Hort, Tregelles and NA28 and is printed only by Robinson-Pierpont. In 11:24 Robinson-Pierpont also reads λαμβάνετε ('you receive') for ἐλάβετε ('you received'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(11:26 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(11:26 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(11:26 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(11:26 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Εἰ δὲ ὑμεῖς οὐκ ἀφίετε … ἀφήσει τὰ παραπτώματα ὑμῶν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that 11:26 is printed only by Robinson-Pierpont among the five editions; the note was confirmed and made specific."
+  },
+  "Mark.12.20a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 12:23 the SBLGNT prints ἐν τῇ ἀναστάσει ὅταν ἀναστῶσιν ('in the resurrection, when they rise'), with NA28 and Robinson-Pierpont; Westcott and Hort, Tregelles and the Greek text behind the NIV omit ὅταν ἀναστῶσιν. The manuscripts that lack the phrase cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὅταν ἀναστῶσιν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(absent)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὅταν ἀναστῶσιν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὅταν ἀναστῶσιν",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "(absent)",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that ὅταν ἀναστῶσιν is absent from Westcott-Hort, Tregelles and the NIV text and present in SBLGNT, NA28 and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.12.35a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 12:36 the SBLGNT reads ὑποκάτω τῶν ποδῶν σου ('under your feet'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read ὑποπόδιον τῶν ποδῶν σου ('a footstool for your feet'), the wording of Psalm 109:1 in the Greek Psalter. In the same verse Tregelles and Robinson-Pierpont read Λέγει for Εἶπεν and add γὰρ after αὐτὸς, Robinson-Pierpont reads ὁ κύριος, and Tregelles reads Κάθισον for Κάθου. The comparison with the Greek Psalter was not separately checked here against the Septuagint file, since the note concerns the Gospel text.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὑποκάτω",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὑποκάτω",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὑποπόδιον",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὑποκάτω",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὑποπόδιον",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms ὑποπόδιον in Tregelles and Robinson-Pierpont against ὑποκάτω in SBLGNT, Westcott-Hort and NA28; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.13.14a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 13:14 the SBLGNT reads τὸ βδέλυγμα τῆς ἐρημώσεως ἑστηκότα ('the abomination of desolation standing'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads τὸ ῥηθὲν ὑπὸ Δανιὴλ τοῦ προφήτου ἑστὼς ('which was spoken of by Daniel the prophet, standing'), with the neuter participle ἑστὼς in place of ἑστηκότα. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἑστηκότα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἑστηκότα",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἑστηκότα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἑστηκότα",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τὸ ῥηθὲν ὑπὸ Δανιὴλ τοῦ προφήτου ἑστὼς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition naming Daniel in Robinson-Pierpont alone among the editions and shows its accompanying change to ἑστὼς; the note was confirmed and made specific."
+  },
+  "Mark.13.32a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 13:33 the SBLGNT reads βλέπετε ἀγρυπνεῖτε ('take heed, keep awake'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont add καὶ προσεύχεσθε ('and pray'). In 13:32 Robinson-Pierpont omits τῆς before ὥρας and reads οἱ ἐν οὐρανῷ. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἀγρυπνεῖτε",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἀγρυπνεῖτε",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἀγρυπνεῖτε καὶ προσεύχεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἀγρυπνεῖτε",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἀγρυπνεῖτε καὶ προσεύχεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'and pray' in Tregelles and Robinson-Pierpont against SBLGNT, Westcott-Hort and NA28; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.14.22a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 14:24 the SBLGNT reads τὸ αἷμά μου τῆς διαθήκης ('my blood of the covenant'), with Westcott and Hort and NA28; Tregelles reads τὸ τῆς διαθήκης, and the Robinson-Pierpont Byzantine text reads τὸ τῆς καινῆς διαθήκης ('of the new covenant'). In 14:22 Tregelles, the Greek text behind the NIV and Robinson-Pierpont add ὁ Ἰησοῦς after λαβὼν, and Robinson-Pierpont adds φάγετε ('eat') after Λάβετε. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τῆς διαθήκης",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τῆς διαθήκης",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τὸ τῆς διαθήκης",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τῆς διαθήκης",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τὸ τῆς καινῆς διαθήκης",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms καινῆς before διαθήκης in Robinson-Pierpont alone among the editions; the note was confirmed and made specific."
+  },
+  "Mark.14.29a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Mark 14:30 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) print πρὶν ἢ δὶς ἀλέκτορα φωνῆσαι ('before the cock crows twice'); the SBLGNT apparatus reports no variant for δὶς. The manuscripts said to omit δὶς are not available here, so the omission cannot be checked. The editions differ in this verse only in word order (Robinson-Pierpont reads ἐν τῇ νυκτὶ ταύτῃ and ἀπαρνήσῃ με).",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "δὶς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "δὶς",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "δὶς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "δὶς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "δὶς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Sinaiticus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions printing δὶς; the reported omission in manuscripts could not be checked and is stated as unchecked."
+  },
+  "Mark.14.60a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Mark 14:62 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read Ἐγώ εἰμι ('I am'); the SBLGNT apparatus reports no unit at this verse. The longer reading Σὺ εἶπας ὅτι ἐγώ εἰμι ('You have said that I am') is said to occur in a small number of manuscripts, which are not available here, so it cannot be checked. The only reported difference in 14:60-62 is word order in 14:61 (Robinson-Pierpont οὐδὲν ἀπεκρίνατο).",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Ἐγώ εἰμι",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Ἐγώ εἰμι",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Ἐγώ εἰμι",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Ἐγώ εἰμι",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Ἐγώ εἰμι",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for Σὺ εἶπας ὅτι ἐγώ εἰμι)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions reading Ἐγώ εἰμι; the reported manuscript reading Σὺ εἶπας ὅτι ἐγώ εἰμι could not be checked and is stated as unchecked."
+  },
+  "Mark.14.66a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 14:68 the SBLGNT prints καὶ ἀλέκτωρ ἐφώνησεν ('and a cock crowed'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort and the Greek text behind the NIV omit the words. In the same verse Robinson-Pierpont reads Οὐκ οἶδα οὐδὲ ἐπίσταμαι τί σὺ λέγεις. The manuscripts that lack the words cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καὶ ἀλέκτωρ ἐφώνησεν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ ἀλέκτωρ ἐφώνησεν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καὶ ἀλέκτωρ ἐφώνησεν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ ἀλέκτωρ ἐφώνησεν",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "(absent)",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the omission of καὶ ἀλέκτωρ ἐφώνησεν in Westcott-Hort and the NIV text; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.15.25a": {
+   "status": "verified with sources",
+   "divergence": "Verse 15:28, Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη ('And the scripture was fulfilled which says, And he was numbered with the lawless', cf. Isa 53:12), is absent from the SBLGNT, Westcott and Hort and NA28, and is printed by Tregelles and Robinson-Pierpont. The statement that the verse is absent from important early manuscripts and present in many later ones cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(15:28 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(15:28 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(15:28 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that 15:28 is printed by Tregelles and Robinson-Pierpont and absent from SBLGNT, Westcott-Hort and NA28; the manuscript claim is stated as unchecked."
+  },
+  "Mark.15.33a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Mark 15:34 all five editions compared read ἐγκατέλιπές με ('have you forsaken me'), differing only in word order (Robinson-Pierpont με ἐγκατέλιπες); the SBLGNT apparatus reports no edition reading ὠνείδισάς με ('have you reproached me'), which is said to occur in a few manuscripts not available here and cannot be checked. The editions do differ on the Aramaic word: the SBLGNT and NA28 read λεμὰ, Westcott and Hort and Tregelles read λαμὰ, and Robinson-Pierpont reads λιμὰ.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "λεμὰ … ἐγκατέλιπές με",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "λαμὰ … ἐγκατέλιπές με",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "λαμὰ … ἐγκατέλιπές με",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "λεμὰ … ἐγκατέλιπές με",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "λιμὰ … με ἐγκατέλιπες",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for ὠνείδισάς με)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all editions reading ἐγκατέλιπές με; the reported manuscript reading ὠνείδισάς με could not be checked, and the edition differences in λεμὰ/λαμὰ/λιμὰ were added."
+  },
+  "Mark.15.37a": {
+   "status": "verified with sources",
+   "divergence": "At Mark 15:39 the SBLGNT reads ὅτι οὕτως ἐξέπνευσεν ('that he thus breathed his last'), with Westcott and Hort and NA28; Tregelles, the Greek text behind the NIV and Robinson-Pierpont add κράξας ('having cried out') after οὕτως. In the same verse Tregelles and Robinson-Pierpont read ἦν θεοῦ, and Robinson-Pierpont reads ὁ ἄνθρωπος οὗτος. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "οὕτως ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "οὕτως ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "οὕτως κράξας ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "οὕτως ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "οὕτως κράξας ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "οὕτως κράξας ἐξέπνευσεν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms κράξας in Tregelles, the NIV text and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Mark.16.8a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT ends Mark 16:8 at ἐφοβοῦντο γάρ ('for they were afraid') and then prints both the shorter ending and the longer ending (16:9-20), each within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as continuing with 16:9-20, and the Greek text behind the NIV as continuing with the shorter (intermediate) ending followed by 16:9-20. In the same verse Robinson-Pierpont reads εἶχεν δὲ for εἶχεν γὰρ. The statements about Codex Sinaiticus, Codex Vaticanus and the distribution of the endings in manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐφοβοῦντο γάρ. ⟦shorter ending⟧ ⟦16:9-20⟧",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐφοβοῦντο γάρ (16:9-20 in double brackets)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐφοβοῦντο γάρ + 16:9-20",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐφοβοῦντο γάρ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐφοβοῦντο γάρ + 16:9-20",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "ἐφοβοῦντο γάρ + intermediate ending + 16:9-20",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that this edition prints both endings in double brackets and that the editions divide over whether the Gospel continues after ἐφοβοῦντο γάρ; the manuscript statements were left as unchecked."
+  },
+  "Mark.16.8b": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints the shorter ending, Πάντα δὲ τὰ παρηγγελμένα τοῖς περὶ τὸν Πέτρον συντόμως ἐξήγγειλαν … τῆς αἰωνίου σωτηρίας. ἀμήν ('They reported briefly to Peter's companions all that had been commanded … of eternal salvation. Amen'), within double brackets after 16:8. Among the other editions only the Greek text behind the NIV is recorded in the SBLGNT apparatus as including this 'intermediate ending', which it places before 16:9-20; Tregelles and Robinson-Pierpont pass directly from 16:8 to 16:9-20, and Westcott and Hort and NA28 are recorded as ending at ἐφοβοῦντο γάρ. The statements that the shorter ending is lacking in Codex Sinaiticus and Codex Vaticanus and is found in a minority of manuscripts, usually with the longer ending, cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "⟦Πάντα δὲ τὰ παρηγγελμένα … ἀμήν⟧",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ends at ἐφοβοῦντο γάρ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(shorter ending absent; 16:9-20 follows)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ends at ἐφοβοῦντο γάρ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "(shorter ending absent; 16:9-20 follows)",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "intermediate ending + 16:9-20",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that the shorter ending is printed in double brackets and, among the other editions, included only in the NIV text; the manuscript statements were left as unchecked."
+  },
+  "Mark.16.9a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints Mark 16:9-20 (the longer ending) within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as adding 16:9-20, and the Greek text behind the NIV as adding the shorter (intermediate) ending and 16:9-20; within 16:9-20 the apparatus cites Westcott and Hort in double brackets (⟦WH⟧), showing that Westcott and Hort print the passage set apart. Within 16:9 the only edition difference reported is Robinson-Pierpont ἀφ’ ἧς for παρ’ ἧς ('from whom'). The statements that the passage is lacking in Codex Sinaiticus and Codex Vaticanus and present in most manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "⟦Ἀναστὰς δὲ … παρ’ ἧς ἐκβεβλήκει ἑπτὰ δαιμόνια",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦παρ’ ἧς⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "παρ’ ἧς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "παρ’ ἧς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἀφ’ ἧς",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that 16:9-20 is printed in double brackets in this edition and in Westcott-Hort and is printed as text by Tregelles and Robinson-Pierpont; the manuscript statements were left as unchecked."
+  },
+  "Mark.16.12a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints Mark 16:9-20 (the longer ending) within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as adding 16:9-20, and the Greek text behind the NIV as adding the shorter (intermediate) ending and 16:9-20; within 16:9-20 the apparatus cites Westcott and Hort in double brackets (⟦WH⟧), showing that Westcott and Hort print the passage set apart. The SBLGNT apparatus reports no edition difference within 16:12-13. The statements that the passage is lacking in Codex Sinaiticus and Codex Vaticanus and present in most manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "⟦Μετὰ δὲ ταῦτα δυσὶν ἐξ αὐτῶν … ἐφανερώθη ἐν ἑτέρᾳ μορφῇ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(in double brackets)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(printed as text)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(see 16:8 unit)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "(printed as text)",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm the bracketed status of 16:9-20 in this edition and its printing as text in Tregelles and Robinson-Pierpont; the manuscript statements were left as unchecked."
+  },
+  "Mark.16.14a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints Mark 16:9-20 (the longer ending) within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as adding 16:9-20, and the Greek text behind the NIV as adding the shorter (intermediate) ending and 16:9-20; within 16:9-20 the apparatus cites Westcott and Hort in double brackets (⟦WH⟧), showing that Westcott and Hort print the passage set apart. Within 16:14 Westcott and Hort add ἐκ νεκρῶν ('from the dead') after ἐγηγερμένον, and Robinson-Pierpont omits δὲ after Ὕστερον. The statements that the passage is lacking in Codex Sinaiticus and Codex Vaticanus and present in most manuscripts cannot be checked here. The additional passage after 16:14 attributed to Codex Washingtonianus (the 'Freer Logion') is not printed or reported by any of the editions compared and cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "⟦Ὕστερον δὲ … ἐγηγερμένον οὐκ ἐπίστευσαν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦ἐγηγερμένον ἐκ νεκρῶν⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐγηγερμένον",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐγηγερμένον",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Ὕστερον ἀνακειμένοις … ἐγηγερμένον",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Washingtonianus (Freer Logion)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm the bracketed status of 16:9-20 and add the Westcott-Hort reading ἐκ νεκρῶν; the statements about Sinaiticus, Vaticanus and the Freer Logion in Codex Washingtonianus were left as unchecked."
+  },
+  "Mark.16.17a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints Mark 16:9-20 (the longer ending) within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as adding 16:9-20, and the Greek text behind the NIV as adding the shorter (intermediate) ending and 16:9-20; within 16:9-20 the apparatus cites Westcott and Hort in double brackets (⟦WH⟧), showing that Westcott and Hort print the passage set apart. Within 16:17-18 the editions also differ: the SBLGNT, NA28 and Robinson-Pierpont read ταῦτα παρακολουθήσει and γλώσσαις λαλήσουσιν καιναῖς ('they will speak in new tongues'), whereas Westcott and Hort and Tregelles read ἀκολουθήσει ταῦτα and omit καιναῖς ('new'); in 16:18 Westcott and Hort, Tregelles and NA28 read καὶ ἐν ταῖς χερσὶν ὄφεις ἀροῦσιν ('and with their hands they will pick up serpents') where the SBLGNT and Robinson-Pierpont read ὄφεις ἀροῦσιν. The statements that the passage is lacking in Codex Sinaiticus and Codex Vaticanus and present in most manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ταῦτα παρακολουθήσει … γλώσσαις λαλήσουσιν καιναῖς … ὄφεις",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦ἀκολουθήσει ταῦτα … γλώσσαις λαλήσουσιν … καὶ ἐν ταῖς χερσὶν ὄφεις⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἀκολουθήσει ταῦτα … γλώσσαις λαλήσουσιν … καὶ ἐν ταῖς χερσὶν ὄφεις",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ταῦτα παρακολουθήσει … καιναῖς … καὶ ἐν ταῖς χερσὶν ὄφεις",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ταῦτα παρακολουθήσει … καιναῖς … ὄφεις",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm the bracketed status of 16:9-20 and add the edition differences over καιναῖς and 'with their hands' in 16:17-18; the manuscript statements were left as unchecked."
+  },
+  "Mark.16.19a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT prints Mark 16:9-20 (the longer ending) within double brackets ⟦ ⟧. The SBLGNT apparatus at 16:8 records Westcott and Hort and NA28 as ending the text at ἐφοβοῦντο γάρ, Tregelles and Robinson-Pierpont as adding 16:9-20, and the Greek text behind the NIV as adding the shorter (intermediate) ending and 16:9-20; within 16:9-20 the apparatus cites Westcott and Hort in double brackets (⟦WH⟧), showing that Westcott and Hort print the passage set apart. Within 16:19-20 Robinson-Pierpont omits Ἰησοῦς after ὁ κύριος and adds Ἀμήν at the end of 16:20. The statements that the passage is lacking in Codex Sinaiticus and Codex Vaticanus and present in most manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Ὁ μὲν οὖν κύριος Ἰησοῦς … σημείων.⟧",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦κύριος Ἰησοῦς … σημείων⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "κύριος Ἰησοῦς … σημείων",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "κύριος Ἰησοῦς … σημείων",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "κύριος … σημείων. Ἀμήν",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek manuscript tradition generally (count of manuscripts)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Mark (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Mark.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm the bracketed status of 16:9-20 and add the Robinson-Pierpont differences in 16:19-20; the manuscript statements were left as unchecked."
+  },
+  "Luke.1.76a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 1:78 the SBLGNT reads the future ἐπισκέψεται ('will visit'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read the aorist ἐπεσκέψατο ('has visited'). In 1:76 Robinson-Pierpont omits δέ, and Tregelles and Robinson-Pierpont read πρὸ προσώπου for ἐνώπιον ('before'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐπισκέψεται",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐπισκέψεται",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐπεσκέψατο",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐπισκέψεται",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐπεσκέψατο",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the aorist ἐπεσκέψατο in Tregelles and Robinson-Pierpont against the future in SBLGNT, Westcott-Hort and NA28; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.2.13a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 2:14 the SBLGNT reads ἐν ἀνθρώποις εὐδοκίας ('among people of [his] good pleasure'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads the nominative εὐδοκία ('goodwill among people'). In 2:13 Tregelles reads οὐρανοῦ for οὐρανίου. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "εὐδοκίας",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "εὐδοκίας",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "εὐδοκίας",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "εὐδοκίας",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "εὐδοκία",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the nominative εὐδοκία in Robinson-Pierpont against the genitive in the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.3.3a": {
+   "status": "verified with sources",
+   "divergence": "Luke 3:6 reads καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ ('and all flesh shall see the salvation of God'). Brenton's Septuagint at Isaiah 40:5 reads καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ Θεοῦ, ὅτι Κύριος ἐλάλησε, whereas the Masoretic Text reads וְרָאוּ כָל־בָּשָׂר יַחְדָּו כִּי פִּי יְהוָה דִּבֵּר ('and all flesh shall see [it] together, for the mouth of the LORD has spoken'), with no word for 'salvation'. Luke thus agrees with the Greek against the Hebrew at this point; Luke does not reproduce the preceding clause of Isaiah 40:5 ('the glory of the LORD shall be revealed'). The Septuagint also stands closer to Luke in 3:5 (πληρωθήσεται 'shall be filled' against MT יִנָּשֵׂא 'shall be lifted up'). The five New Testament editions report no variant at 3:6.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ Θεοῦ (Isa 40:5)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְרָאוּ כָל־בָּשָׂר יַחְדָּו (Isa 40:5)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    },
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton Septuagint, Greek text (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton Septuagint, English translation (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and Brenton's Septuagint of Isaiah 40:5 were compared with Luke 3:6, confirming that Luke follows the Greek wording 'the salvation of God', which the Hebrew lacks; the note was confirmed and the readings supplied."
+  },
+  "Luke.3.21a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Luke 3:22 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα ('You are my beloved Son; in you I am well pleased'); the SBLGNT apparatus reports no edition reading Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε ('You are my son, today I have begotten you', Ps 2:7). The Western reading attributed to Codex Bezae and other witnesses is not available here and cannot be checked. The only edition differences reported in 3:22 are Robinson-Pierpont ὡσεὶ for ὡς and the addition of λέγουσαν.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions agreeing on 'You are my beloved Son'; the Western reading from Psalm 2:7 rests on witnesses not available here and is stated as unchecked."
+  },
+  "Luke.3.23a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 3:36 all five New Testament editions compared print τοῦ Καϊνὰμ τοῦ Ἀρφαξὰδ ('son of Cainan, son of Arphaxad'); the SBLGNT apparatus reports no variant there. The Masoretic Text of Genesis 11:12-13 has Arpachshad beget Shelah directly (וַיּוֹלֶד אֶת־שָׁלַח), whereas Brenton's Septuagint at Genesis 11:12-13 reads ἐγέννησε τὸν Καϊνᾶν ('begot Cainan') and then Καϊνᾶν … ἐγέννησε τὸν Σαλά ('Cainan … begot Shelah'), so the extra generation is confirmed for the Greek against the Hebrew; Brenton's Greek at 1 Chronicles 1:24 (Ἀρφαξὰδ, Σάλα) lacks Cainan. At 3:33 the editions differ: the SBLGNT reads τοῦ Ἀμιναδὰβ τοῦ Ἀδμὶν τοῦ Ἀρνὶ with NA28, Westcott and Hort read τοῦ Ἀδμὶν τοῦ Ἀρνὶ (without Aminadab), and Tregelles, the Greek text behind the NIV and Robinson-Pierpont read τοῦ Ἀμιναδάβ τοῦ Ἀράμ. At 3:32 the SBLGNT reads Σαλὰ with Westcott and Hort and NA28, while Tregelles, the NIV text and Robinson-Pierpont read Σαλμών. The editions also differ at 3:26 (Robinson-Pierpont Ἰωσήφ for Ἰωσὴχ) and 3:29 (Robinson-Pierpont Ἰωσή for Ἰησοῦ).",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "3:36 τοῦ Καϊνὰμ τοῦ Ἀρφαξὰδ; 3:33 τοῦ Ἀμιναδὰβ τοῦ Ἀδμὶν τοῦ Ἀρνὶ; 3:32 Σαλὰ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "3:33 τοῦ Ἀδμὶν τοῦ Ἀρνὶ; 3:32 Σαλὰ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "3:33 τοῦ Ἀμιναδάβ τοῦ Ἀράμ; 3:32 Σαλμών",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "3:33 τοῦ Ἀμιναδὰβ τοῦ Ἀδμὶν τοῦ Ἀρνὶ; 3:32 Σαλὰ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "3:33 τοῦ Ἀμιναδάβ τοῦ Ἀράμ; 3:32 Σαλμών",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "3:33 τοῦ Ἀμιναδάβ τοῦ Ἀράμ; 3:32 Σαλμών",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Gen 11:12 וַיּוֹלֶד אֶת־שָׁלַח",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Gen 11:12-13 ἐγέννησε τὸν Καϊνᾶν … Καϊνᾶν … ἐγέννησε τὸν Σαλά",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    },
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton Septuagint, Greek text (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton Septuagint, English translation (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and Brenton's Septuagint of Genesis 11:12-13 and the SBLGNT apparatus were checked, confirming Cainan in the Greek only and correcting the note's account of 3:33, where the SBLGNT reads Aminadab, Admin and Arni with NA28 and the Aram reading belongs to Tregelles, the NIV text and Robinson-Pierpont."
+  },
+  "Luke.4.16a": {
+   "status": "verified with sources",
+   "divergence": "Luke 4:18-19 follows the Greek of Isaiah 61:1-2 with one line from Isaiah 58:6. Brenton's Septuagint at Isaiah 61:1 reads Πνεῦμα Κυρίου ἐπ’ ἐμὲ, οὗ εἵνεκε ἔχρισέν με, εὐαγγελίσασθαι πτωχοῖς ἀπέσταλκέ με, ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν, κηρῦξαι αἰχμαλώτοις ἄφεσιν, καὶ τυφλοῖς ἀνάβλεψιν; 'recovery of sight to the blind' agrees with the Greek, while the Masoretic Text reads וְלַאֲסוּרִים פְּקַח־קוֹחַ ('and release to the prisoners'). The line ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει ('to send away the oppressed in release') corresponds to Brenton's Isaiah 58:6 ἀπόστελλε τεθραυσμένους ἐν ἀφέσει. Luke 4:19 reads κηρύξαι ἐνιαυτὸν κυρίου δεκτόν where the Septuagint of 61:2 has καλέσαι, and Luke stops before 'and the day of recompense'. The clause ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν ('to heal the broken-hearted'; MT לַחֲבֹשׁ לְנִשְׁבְּרֵי־לֵב, 'to bind up the broken-hearted') is absent from the SBLGNT, Westcott and Hort, Tregelles and NA28 at Luke 4:18 and is added by the Robinson-Pierpont Byzantine text.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἀπέσταλκέν με κηρύξαι αἰχμαλώτοις ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἀπέσταλκέν με κηρύξαι",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἀπέσταλκέν με κηρύξαι",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἀπέσταλκέν με κηρύξαι",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἀπέσταλκέν με ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν κηρύξαι",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Isa 61:1 ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν … τυφλοῖς ἀνάβλεψιν; Isa 58:6 ἀπόστελλε τεθραυσμένους ἐν ἀφέσει",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Isa 61:1 לַחֲבֹשׁ לְנִשְׁבְּרֵי־לֵב … וְלַאֲסוּרִים פְּקַח־קוֹחַ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    },
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton Septuagint, Greek text (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton Septuagint, English translation (eBible)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and Brenton's Septuagint of Isaiah 61:1-2 and 58:6 and the SBLGNT apparatus were checked, confirming the combination of passages and showing that the clause on the broken-hearted is printed at Luke 4:18 only by Robinson-Pierpont among the editions."
+  },
+  "Luke.4.42a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 4:44 the SBLGNT reads εἰς τὰς συναγωγὰς τῆς Ἰουδαίας ('in the synagogues of Judea'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read Γαλιλαίας ('of Galilee'). Robinson-Pierpont also reads ἐν ταῖς συναγωγαῖς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Ἰουδαίας",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Ἰουδαίας",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Γαλιλαίας",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Ἰουδαίας",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Γαλιλαίας",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms Γαλιλαίας in Tregelles and Robinson-Pierpont against Ἰουδαίας in SBLGNT, Westcott-Hort and NA28; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.5.17a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 5:17 the SBLGNT reads δύναμις κυρίου ἦν εἰς τὸ ἰᾶσθαι αὐτόν ('the power of the Lord was with him to heal', αὐτόν as subject of the infinitive), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read αὐτούς ('to heal them'). In 5:18 Westcott and Hort and NA28 add αὐτὸν after θεῖναι, and in 5:20 Robinson-Pierpont adds αὐτῷ after εἶπεν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "αὐτούς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "αὐτόν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "αὐτούς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms αὐτούς in Tregelles and Robinson-Pierpont against αὐτόν in the other editions; the note was confirmed and made specific."
+  },
+  "Luke.5.36a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 5:39 the SBLGNT reads Ὁ παλαιὸς χρηστός ἐστιν ('The old is good'), with Westcott and Hort, Tregelles and NA28; the Greek text behind the NIV and Robinson-Pierpont read χρηστότερός ('better'). Westcott and Hort omit the opening καὶ of 5:39, and Robinson-Pierpont adds εὐθέως after παλαιὸν; in 5:38 Tregelles and Robinson-Pierpont add καὶ ἀμφότεροι συντηροῦνται ('and both are preserved'). All five editions print 5:39; the statement that the verse is absent from some Western witnesses rests on witnesses not available here and cannot be checked.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "χρηστός",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "χρηστός (without initial καὶ)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "χρηστός",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "χρηστός",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "χρηστότερός",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "χρηστότερός",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms χρηστότερός in the NIV text and Robinson-Pierpont; the omission of 5:39 in Western witnesses could not be checked and is stated as unchecked."
+  },
+  "Luke.7.1a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 7:1 the SBLGNT reads Ἐπειδὴ ('When'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads Ἐπεὶ δὲ ('And when'). This is the only edition difference reported in 7:1-3. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Ἐπειδὴ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Ἐπειδὴ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Ἐπειδὴ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Ἐπειδὴ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Ἐπεὶ δὲ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms Ἐπεὶ δὲ in Robinson-Pierpont against Ἐπειδὴ in the other editions; the note was confirmed and the supporting edition named."
+  },
+  "Luke.7.11a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 7:11 the SBLGNT reads ἐπορεύθη ('he went'), with Westcott and Hort and NA28, where Tregelles and Robinson-Pierpont read ἐπορεύετο; Robinson-Pierpont also adds ἱκανοί ('many') after οἱ μαθηταὶ αὐτοῦ. At 7:12 Robinson-Pierpont reads υἱὸς μονογενὴς for μονογενὴς υἱὸς and omits both occurrences of ἦν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐπορεύθη … οἱ μαθηταὶ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐπορεύθη … οἱ μαθηταὶ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐπορεύετο … οἱ μαθηταὶ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐπορεύθη … οἱ μαθηταὶ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐπορεύετο … οἱ μαθηταὶ αὐτοῦ ἱκανοί",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the variants at 7:11-12 and identifies the editions supporting each; the note was confirmed and made specific."
+  },
+  "Luke.8.26a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 8:26 the SBLGNT reads τῶν Γερασηνῶν ('of the Gerasenes'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads Γαδαρηνῶν ('of the Gadarenes'). The form Γεργεσηνῶν ('of the Gergesenes') is not printed by any of the five editions compared and is not reported in the SBLGNT apparatus; its manuscript attestation cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Γερασηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Γαδαρηνῶν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for Γεργεσηνῶν)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms Γαδαρηνῶν in Robinson-Pierpont against Γερασηνῶν in the other editions; Γεργεσηνῶν could not be checked and is stated as unchecked."
+  },
+  "Luke.8.43a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 8:43 the SBLGNT prints ἰατροῖς προσαναλώσασα ὅλον τὸν βίον ('having spent all her living on physicians'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort and the Greek text behind the NIV omit the clause. Robinson-Pierpont also reads ὑπ’ οὐδενὸς for ἀπ’ οὐδενὸς. The SBLGNT prints the clause without brackets. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(clause absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "(clause absent)",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the omission of the clause in Westcott-Hort and the NIV text; the note was corrected to state that the SBLGNT prints the clause unbracketed."
+  },
+  "Luke.9.34a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 9:35 the SBLGNT reads ὁ υἱός μου ὁ ἐκλελεγμένος ('my Son, the Chosen One'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads ὁ ἀγαπητός ('the Beloved'). In 9:34 Robinson-Pierpont also reads ἐπεσκίασεν and ἐκείνους εἰσελθεῖν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ ἐκλελεγμένος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὁ ἐκλελεγμένος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ ἐκλελεγμένος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ ἐκλελεγμένος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ ἀγαπητός",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms ὁ ἀγαπητός in Robinson-Pierpont against ὁ ἐκλελεγμένος in the other editions; the note was confirmed and the supporting edition named."
+  },
+  "Luke.9.54a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 9:54-56 the SBLGNT, Westcott and Hort, Tregelles and NA28 read the short text. The Robinson-Pierpont Byzantine text adds ὡς καὶ Ἠλίας ἐποίησεν ('as Elijah also did') at the end of 9:54; adds καὶ εἶπεν, Οὐκ οἴδατε οἵου πνεύματός ἐστε ὑμεῖς ('and he said, You do not know of what spirit you are') in 9:55; and adds ὁ γὰρ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν ψυχὰς ἀνθρώπων ἀπολέσαι, ἀλλὰ σῶσαι ('for the Son of Man did not come to destroy people's lives but to save them') at the beginning of 9:56. Tregelles and Robinson-Pierpont also add αὐτοῦ after μαθηταὶ in 9:54. The distribution of these additions in manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἀναλῶσαι αὐτούς; … ἐπετίμησεν αὐτοῖς. καὶ ἐπορεύθησαν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(short text)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(short text)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(short text)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὡς καὶ Ἠλίας ἐποίησεν … Οὐκ οἴδατε οἵου πνεύματός ἐστε ὑμεῖς … ὁ γὰρ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν ψυχὰς ἀνθρώπων ἀπολέσαι, ἀλλὰ σῶσαι",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the three additions in 9:54-56 and shows that among the editions only Robinson-Pierpont prints them; the note was confirmed and made specific."
+  },
+  "Luke.10.1a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 10:1 the SBLGNT reads ἑβδομήκοντα δύο ('seventy-two') and ἀνὰ δύο δύο ('two by two'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read ἑβδομήκοντα ('seventy') and ἀνὰ δύο. The same division recurs at 10:17. In 10:1 Tregelles and Robinson-Pierpont also read καὶ ἑτέρους, which Westcott and Hort and NA28 lack. The SBLGNT prints δύο without brackets; the bracketing in Westcott and Hort or NA28 is not shown by the apparatus. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἑβδομήκοντα δύο … ἀνὰ δύο δύο",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα δύο … ἀνὰ δύο δύο",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα … ἀνὰ δύο",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα δύο … ἀνὰ δύο δύο",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα … ἀνὰ δύο",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the division between seventy-two (SBLGNT, Westcott-Hort, NA28) and seventy (Tregelles, Robinson-Pierpont) at 10:1 and 10:17; the note was confirmed and corrected to state that the SBLGNT does not bracket δύο."
+  },
+  "Luke.10.17a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 10:17 the SBLGNT reads οἱ ἑβδομήκοντα δύο ('the seventy-two'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read οἱ ἑβδομήκοντα ('the seventy'), as they also do at 10:1. In 10:19 Robinson-Pierpont reads δίδωμι for δέδωκα, and in 10:20 ἐγράφη for ἐγγέγραπται. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἑβδομήκοντα δύο",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα δύο",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα δύο",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἑβδομήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms 'seventy' in Tregelles and Robinson-Pierpont against 'seventy-two' in the other editions at 10:17; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.10.21a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 10:21 the SBLGNT reads ἠγαλλιάσατο τῷ πνεύματι τῷ ἁγίῳ ('he rejoiced in the Holy Spirit'), with Westcott and Hort and Tregelles; NA28 reads ἐν τῷ πνεύματι τῷ ἁγίῳ, and the Robinson-Pierpont Byzantine text reads τῷ πνεύματι ὁ Ἰησοῦς ('Jesus rejoiced in spirit'), without τῷ ἁγίῳ. Robinson-Pierpont also reads ἐγένετο εὐδοκία for εὐδοκία ἐγένετο. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τῷ πνεύματι τῷ ἁγίῳ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τῷ πνεύματι τῷ ἁγίῳ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τῷ πνεύματι τῷ ἁγίῳ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐν τῷ πνεύματι τῷ ἁγίῳ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τῷ πνεύματι ὁ Ἰησοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that the editions differ on ἐν and on 'holy' against 'Jesus' after τῷ πνεύματι; the note was confirmed and the readings supplied."
+  },
+  "Luke.10.41a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 10:42 the SBLGNT reads ὀλίγων δέ ἐστιν χρεία ἢ ἑνός ('but few things are needed, or one'), agreeing with Westcott and Hort only; Tregelles, NA28 and Robinson-Pierpont read ἑνὸς δέ ἐστιν χρεία ('but one thing is needed'). In the same verse the SBLGNT, Westcott and Hort and NA28 read Μαριὰμ γὰρ and αὐτῆς, while Tregelles and Robinson-Pierpont read Μαρία δὲ and ἀπ’ αὐτῆς; in 10:41 Tregelles and Robinson-Pierpont read Ἰησοῦς for κύριος, and Robinson-Pierpont reads τυρβάζῃ for θορυβάζῃ. Shorter forms of the saying, reported in some manuscripts, are not printed by any of the editions compared and cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὀλίγων δέ ἐστιν χρεία ἢ ἑνός",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὀλίγων δέ ἐστιν χρεία ἢ ἑνός",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἑνὸς δέ ἐστιν χρεία",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἑνὸς δέ ἐστιν χρεία",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἑνὸς δέ ἐστιν χρεία",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for shorter forms)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that the SBLGNT follows Westcott-Hort in 'few things … or one' against 'one thing' in Tregelles, NA28 and Robinson-Pierpont; the shorter manuscript forms are stated as unchecked."
+  },
+  "Luke.11.1a": {
+   "status": "verified with sources",
+   "divergence": "In the Lord's Prayer at Luke 11:2-4 the SBLGNT, Westcott and Hort, Tregelles and NA28 print the short form. The Robinson-Pierpont Byzantine text adds ἡμῶν ὁ ἐν τοῖς οὐρανοῖς ('our … who is in heaven') after Πάτερ, adds Γενηθήτω τὸ θέλημά σου ὡς ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς ('your will be done, as in heaven, so on earth') after ἐλθέτω ἡ βασιλεία σου, and adds ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ ('but deliver us from evil') after εἰς πειρασμόν. The distribution of these expansions in manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Πάτερ … ἐλθέτω ἡ βασιλεία σου … εἰς πειρασμόν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(short form)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(short form)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(short form)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς … Γενηθήτω τὸ θέλημά σου … ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the three expansions of the prayer and shows that among the editions only Robinson-Pierpont prints them; the note was confirmed and made specific."
+  },
+  "Luke.11.11a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 11:11 the SBLGNT reads αἰτήσει ὁ υἱὸς ἰχθύν, καὶ ἀντὶ ἰχθύος ὄφιν ('the son will ask for a fish, and instead of a fish [give him] a snake'), following NA28 for καὶ. Westcott and Hort and NA28 lack the bread-and-stone question; Tregelles and Robinson-Pierpont add after υἱὸς the words ἄρτον μὴ λίθον ἐπιδώσει αὐτῷ ἢ καὶ ('[for] bread, will he give him a stone? Or also …'). Westcott and Hort, Tregelles and Robinson-Pierpont read μὴ for καὶ before ἀντὶ ἰχθύος; at 11:12 Tregelles and Robinson-Pierpont read μὴ ἐπιδώσει, and Robinson-Pierpont reads ἐὰν αἰτήσῃ. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ υἱὸς ἰχθύν, καὶ ἀντὶ ἰχθύος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὁ υἱὸς ἰχθύν, μὴ ἀντὶ ἰχθύος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ υἱὸς ἄρτον μὴ λίθον ἐπιδώσει αὐτῷ ἢ καὶ ἰχθύν, μὴ ἀντὶ ἰχθύος",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ υἱὸς ἰχθύν, καὶ ἀντὶ ἰχθύος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ υἱὸς ἄρτον μὴ λίθον ἐπιδώσει αὐτῷ ἢ καὶ ἰχθύν, μὴ ἀντὶ ἰχθύος",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the bread-and-stone addition in Tregelles and Robinson-Pierpont and the related differences in καὶ/μὴ; the note was confirmed and made specific."
+  },
+  "Luke.12.22a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 12:25 the SBLGNT reads ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι πῆχυν ('add a cubit to his span of life'), with Westcott and Hort and NA28. Tregelles and Robinson-Pierpont place προσθεῖναι before ἐπὶ τὴν ἡλικίαν αὐτοῦ, and Tregelles, the Greek text behind the NIV and Robinson-Pierpont add ἕνα ('one') after πῆχυν. In 12:22 Robinson-Pierpont adds ὑμῶν after ψυχῇ and Westcott and Hort add ὑμῶν after σώματι. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι πῆχυν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι πῆχυν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐπὶ τὴν ἡλικίαν αὐτοῦ προσθεῖναι πῆχυν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "πῆχυν ἕνα",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms both the word-order variant and the addition of ἕνα at 12:25, with the supporting editions named; the note was confirmed and made specific."
+  },
+  "Luke.12.29a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 12:31 the SBLGNT reads ζητεῖτε τὴν βασιλείαν αὐτοῦ ('seek his kingdom'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads τὴν βασιλείαν τοῦ θεοῦ ('the kingdom of God') and adds πάντα after ταῦτα. In 12:29 Robinson-Pierpont reads ἢ for καὶ, and in 12:30 ἐπιζητεῖ for ἐπιζητοῦσιν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τὴν βασιλείαν αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τὴν βασιλείαν αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τὴν βασιλείαν αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τὴν βασιλείαν αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τὴν βασιλείαν τοῦ θεοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms τοῦ θεοῦ in Robinson-Pierpont against αὐτοῦ in the other editions; the note was confirmed and the supporting edition named."
+  },
+  "Luke.12.39a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 12:39 the SBLGNT reads οὐκ ἂν ἀφῆκεν ('he would not have let [his house] be broken into'), agreeing with NA28 only. Westcott and Hort and Tregelles read ἐγρηγόρησεν ἂν καὶ οὐκ ἀφῆκεν ('he would have watched and not let'), and Robinson-Pierpont reads ἐγρηγόρησεν ἂν καὶ οὐκ ἂν ἀφῆκεν. Tregelles and Robinson-Pierpont also read διορυγῆναι for διορυχθῆναι. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "οὐκ ἂν ἀφῆκεν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐγρηγόρησεν ἂν καὶ οὐκ ἀφῆκεν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐγρηγόρησεν ἂν καὶ οὐκ ἀφῆκεν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "οὐκ ἂν ἀφῆκεν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐγρηγόρησεν ἂν καὶ οὐκ ἂν ἀφῆκεν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'he would have watched and' and shows it is printed by Westcott-Hort, Tregelles and Robinson-Pierpont, leaving SBLGNT and NA28 alone in omitting it; the note was confirmed and made specific."
+  },
+  "Luke.13.34a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 13:35 the SBLGNT reads ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν ('your house is left to you'), with Westcott and Hort, Tregelles and NA28; the Greek text behind the NIV and Robinson-Pierpont add ἔρημος ('desolate'). In the same verse the editions also differ over ἥξει ὅτε: Tregelles and NA28 print it with the SBLGNT, Westcott and Hort and the NIV text omit it, and Robinson-Pierpont reads ἂν ἥξει ὅτε; the NIV text omits δὲ, and Robinson-Pierpont adds ὅτι after λέγω ὑμῖν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ οἶκος ὑμῶν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὁ οἶκος ὑμῶν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ οἶκος ὑμῶν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ οἶκος ὑμῶν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ οἶκος ὑμῶν ἔρημος",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "ὁ οἶκος ὑμῶν ἔρημος",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms ἔρημος in the NIV text and Robinson-Pierpont against the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.14.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Luke 14:5 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read υἱὸς ἢ βοῦς ('a son or an ox'); the SBLGNT apparatus reports no edition reading ὄνος ('donkey') or πρόβατον ('sheep'). Those readings are said to occur in individual manuscripts that are not available here, and they cannot be checked. The editions differ in 14:5 only on other words: Robinson-Pierpont adds ἀποκριθεὶς and reads ἐμπεσεῖται, and Tregelles and Robinson-Pierpont read τῇ / ἐν τῇ ἡμέρᾳ.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "υἱὸς ἢ βοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "υἱὸς ἢ βοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "υἱὸς ἢ βοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "υἱὸς ἢ βοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "υἱὸς ἢ βοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for ὄνος and πρόβατον)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions reading υἱὸς ἢ βοῦς; the readings ὄνος and πρόβατον rest on manuscripts not available here and are stated as unchecked."
+  },
+  "Luke.14.21a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 14:24 the SBLGNT ends with γεύσεταί μου τοῦ δείπνου ('shall taste my banquet'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text adds Πολλοὶ γάρ εἰσιν κλητοί, ὀλίγοι δὲ ἐκλεκτοί ('For many are called, but few are chosen'). In 14:21 Robinson-Pierpont also adds ἐκεῖνος after δοῦλος and reads χωλοὺς καὶ τυφλοὺς, and in 14:22 reads ὡς for ὃ. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τοῦ δείπνου.",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τοῦ δείπνου.",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τοῦ δείπνου.",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τοῦ δείπνου.",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τοῦ δείπνου. Πολλοὶ γάρ εἰσιν κλητοί, ὀλίγοι δὲ ἐκλεκτοί",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'many are called, but few are chosen' in Robinson-Pierpont alone among the editions; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.15.20a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 15:21 the SBLGNT ends the son's speech with οὐκέτι εἰμὶ ἄξιος κληθῆναι υἱός σου ('I am no longer worthy to be called your son'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort add ποίησόν με ὡς ἕνα τῶν μισθίων σου ('make me as one of your hired servants', repeating 15:19). Robinson-Pierpont reads καὶ οὐκέτι. The early manuscripts said to carry the addition cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "υἱός σου.",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "υἱός σου· ποίησόν με ὡς ἕνα τῶν μισθίων σου",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "υἱός σου.",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "υἱός σου.",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ οὐκέτι … υἱός σου.",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Sinaiticus, Codex Vaticanus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that the addition from 15:19 is printed by Westcott-Hort alone among the editions; the manuscript claim is stated as unchecked."
+  },
+  "Luke.16.19a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 16:21 the SBLGNT reads χορτασθῆναι ἀπὸ τῶν πιπτόντων ('to be fed from what fell'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read ἀπὸ τῶν ψιχίων τῶν πιπτόντων ('from the crumbs that fell'). Robinson-Pierpont also reads ἀπέλειχον for ἐπέλειχον, and in 16:20 adds ἦν after τις and ὃς after Λάζαρος. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἀπὸ τῶν πιπτόντων",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἀπὸ τῶν πιπτόντων",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἀπὸ τῶν ψιχίων τῶν πιπτόντων",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἀπὸ τῶν πιπτόντων",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἀπὸ τῶν ψιχίων τῶν πιπτόντων",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms τῶν ψιχίων in Tregelles and Robinson-Pierpont against the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.17.22a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 17:24 the SBLGNT prints ἐν τῇ ἡμέρᾳ αὐτοῦ ('in his day'), with Tregelles, NA28 and Robinson-Pierpont; Westcott and Hort omit the phrase. Tregelles and Robinson-Pierpont also read ἡ ἀστραπὴ ἡ ἀστράπτουσα, and Robinson-Pierpont reads ὑπ’ for ὑπὸ τὸν. At 17:23 the editions differ in the form of the cry 'Look there! Look here!'. The early manuscripts said to lack the phrase cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐν τῇ ἡμέρᾳ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(phrase absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐν τῇ ἡμέρᾳ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐν τῇ ἡμέρᾳ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐν τῇ ἡμέρᾳ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the omission of ἐν τῇ ἡμέρᾳ αὐτοῦ in Westcott-Hort alone among the editions; the manuscript claim is stated as unchecked."
+  },
+  "Luke.17.34a": {
+   "status": "verified with sources",
+   "divergence": "Verse 17:36, δύο ἐν ἀγρῷ· εἷς παραλημφθήσεται καὶ ὁ ἕτερος ἀφεθήσεται ('two in the field: one will be taken and the other left'), is absent from all five editions compared, including the Robinson-Pierpont Byzantine text; the SBLGNT apparatus cites it only from the Textus Receptus. The statement that it is absent from many early manuscripts and present in others cannot be checked here. Within 17:34-35 Tregelles and Robinson-Pierpont omit ὁ before εἷς, and Robinson-Pierpont reads Δύο ἔσονται, omits ἡ before μία and reads καὶ ἡ for ἡ δὲ.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(17:36 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(17:36 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(17:36 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(17:36 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "(17:36 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Textus Receptus (as cited in SBLGNT apparatus)",
+     "reading": "δύο ἐν ἀγρῷ· εἷς παραλημφθήσεται καὶ ὁ ἕτερος ἀφεθήσεται",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows 17:36 absent from all five editions, including Robinson-Pierpont, and cited only from the Textus Receptus; the note was made specific on that point and its manuscript claim stated as unchecked."
+  },
+  "Luke.18.9a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 18:11 the SBLGNT reads σταθεὶς πρὸς ἑαυτὸν ταῦτα προσηύχετο ('standing, prayed these things to/by himself'), with NA28 and Robinson-Pierpont; Westcott and Hort and Tregelles read σταθεὶς ταῦτα πρὸς ἑαυτὸν προσηύχετο, an order that more naturally attaches πρὸς ἑαυτὸν to the praying. No edition compared omits πρὸς ἑαυτὸν; the omission said to occur in some manuscripts cannot be checked here. Tregelles also reads ὡς for ὥσπερ in 18:11, and Westcott and Hort read ἀποδεκατεύω in 18:12.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "πρὸς ἑαυτὸν ταῦτα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ταῦτα πρὸς ἑαυτὸν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ταῦτα πρὸς ἑαυτὸν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "πρὸς ἑαυτὸν ταῦτα",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "πρὸς ἑαυτὸν ταῦτα",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for the omission of πρὸς ἑαυτὸν)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the word-order variant at 18:11 and the editions supporting each order; the reported omission of πρὸς ἑαυτὸν is stated as unchecked."
+  },
+  "Luke.19.35a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 19:38 all five editions compared include βασιλεὺς ('king') in the same position, after ὁ ἐρχόμενος: the SBLGNT, Tregelles and Robinson-Pierpont read ὁ ἐρχόμενος βασιλεὺς, while Westcott and Hort and NA28 read ὁ ἐρχόμενος ὁ βασιλεὺς ('the one who comes, the king'). Robinson-Pierpont also reads εἰρήνη ἐν οὐρανῷ for ἐν οὐρανῷ εἰρήνη. Manuscripts that place βασιλεὺς elsewhere or omit it are not reported for any edition and cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ ἐρχόμενος βασιλεὺς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὁ ἐρχόμενος ὁ βασιλεὺς",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ ἐρχόμενος βασιλεὺς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ ἐρχόμενος ὁ βασιλεὺς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ ἐρχόμενος βασιλεὺς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (for other positions or omission of βασιλεὺς)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows the editions differing only on the article before βασιλεὺς; the note was made specific, and the reported differences of position and presence in manuscripts are stated as unchecked."
+  },
+  "Luke.20.9a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 20:10 the SBLGNT reads ἵνα … δώσουσιν αὐτῷ (ἵνα with the future indicative, 'that they should give him'), with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text reads the aorist subjunctive δῶσιν. Robinson-Pierpont also reads ἐν καιρῷ, and in 20:9 NA28 adds τις after Ἄνθρωπος. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "δώσουσιν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "δώσουσιν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "δώσουσιν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "δώσουσιν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "δῶσιν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms δῶσιν in Robinson-Pierpont against δώσουσιν in the other editions; the note was confirmed and the supporting edition named."
+  },
+  "Luke.21.16a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 21:19 the SBLGNT reads the imperative κτήσασθε ('gain [your lives]'), with NA28 and Robinson-Pierpont; Westcott and Hort and Tregelles read the future κτήσεσθε ('you will gain'). In 21:16 Robinson-Pierpont reads συγγενῶν καὶ φίλων καὶ ἀδελφῶν. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "κτήσασθε",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "κτήσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "κτήσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "κτήσασθε",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "κτήσασθε",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the future κτήσεσθε in Westcott-Hort and Tregelles against the imperative in SBLGNT, NA28 and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.22.14a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 22:16 the SBLGNT reads ὅτι οὐ μὴ φάγω αὐτὸ ('that I will not eat it'), with Westcott and Hort and NA28. Tregelles and Robinson-Pierpont add οὐκέτι ('no longer') after ὅτι, so that they read ὅτι οὐκέτι οὐ μὴ φάγω; the word is an addition, not a replacement of οὐ μὴ. Robinson-Pierpont also reads ἐξ αὐτοῦ ('of it') for αὐτὸ. In 22:14 Robinson-Pierpont adds δώδεκα before ἀπόστολοι. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὅτι οὐ μὴ φάγω αὐτὸ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ὅτι οὐ μὴ φάγω αὐτὸ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὅτι οὐκέτι οὐ μὴ φάγω αὐτὸ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὅτι οὐ μὴ φάγω αὐτὸ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὅτι οὐκέτι οὐ μὴ φάγω ἐξ αὐτοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms οὐκέτι in Tregelles and Robinson-Pierpont and ἐξ αὐτοῦ in Robinson-Pierpont; the note was corrected to state that οὐκέτι is added after ὅτι rather than substituted for it."
+  },
+  "Luke.22.19a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 22:19b-20 the SBLGNT prints τὸ ὑπὲρ ὑμῶν διδόμενον … τὸ ὑπὲρ ὑμῶν ἐκχυννόμενον ('which is given for you … which is poured out for you') within single square brackets. Tregelles, NA28 and Robinson-Pierpont print the passage as text, and Westcott and Hort enclose it in double brackets ⟦ ⟧. Robinson-Pierpont also reads ὡσαύτως καὶ τὸ ποτήριον for καὶ τὸ ποτήριον ὡσαύτως. The statement that the passage is absent from Codex Bezae and some Old Latin witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "[τὸ ὑπὲρ ὑμῶν διδόμενον … ἐκχυννόμενον]",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦τὸ ὑπὲρ ὑμῶν διδόμενον … ἐκχυννόμενον⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τὸ ὑπὲρ ὑμῶν διδόμενον … ἐκχυννόμενον",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τὸ ὑπὲρ ὑμῶν διδόμενον … ἐκχυννόμενον",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τὸ ὑπὲρ ὑμῶν διδόμενον … ἐκχυννόμενον",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that the SBLGNT brackets 22:19b-20 and Westcott-Hort double-brackets it, while Tregelles, NA28 and Robinson-Pierpont print it as text; the Bezae and Old Latin claim is stated as unchecked."
+  },
+  "Luke.22.28a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 22:30 the SBLGNT reads καθήσεσθε ἐπὶ θρόνων ('you will sit on thrones', future indicative), with Tregelles and NA28; Westcott and Hort read καθῆσθε (present subjunctive) and Robinson-Pierpont reads καθίσεσθε (future of καθίζω). In the same verse Robinson-Pierpont reads ἐσθίητε for ἔσθητε and omits ἐν τῇ βασιλείᾳ μου, and Tregelles and Robinson-Pierpont read κρίνοντες τὰς δώδεκα φυλὰς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καθήσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "καθῆσθε",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καθήσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καθήσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καθίσεσθε",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the three forms καθήσεσθε, καθῆσθε and καθίσεσθε and the editions supporting each; the note was confirmed and made specific."
+  },
+  "Luke.22.43a": {
+   "status": "verified with sources",
+   "divergence": "Luke 22:43-44 (the angel strengthening Jesus and the sweat like drops of blood) is enclosed in the SBLGNT within variant markers ⸂ ⸃ but printed without brackets. Tregelles, NA28 and Robinson-Pierpont print the verses as text, and Westcott and Hort enclose them in double brackets ⟦ ⟧. Within the passage the editions also differ: ἀπ’ οὐρανοῦ (SBLGNT, NA28, Robinson-Pierpont) against ἀπὸ τοῦ οὐρανοῦ (Westcott and Hort, Tregelles), and καὶ ἐγένετο (SBLGNT, Westcott and Hort, NA28) against ἐγένετο δὲ (Tregelles, Robinson-Pierpont). The statements about P75, Codex Sinaiticus (original and corrected), Codex Vaticanus, Codex Bezae and the majority of manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὤφθη δὲ αὐτῷ ἄγγελος ἀπ’ οὐρανοῦ … ἐπὶ τὴν γῆν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦ὤφθη δὲ … ἀπὸ τοῦ οὐρανοῦ … ἐπὶ τὴν γῆν⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὤφθη δὲ … ἀπὸ τοῦ οὐρανοῦ … ἐγένετο δὲ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὤφθη δὲ … ἀπ’ οὐρανοῦ … καὶ ἐγένετο",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὤφθη δὲ … ἀπ’ οὐρανοῦ … ἐγένετο δὲ",
+     "checked": true
+    },
+    {
+     "witness": "Papyrus 75",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that Westcott-Hort double-brackets 22:43-44 and the other editions print it; the individual manuscript claims are stated as unchecked."
+  },
+  "Luke.22.61a": {
+   "status": "unresolved, stated openly",
+   "divergence": "All five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) print Luke 22:62, καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς ('and he went out and wept bitterly'); the only edition difference reported is Robinson-Pierpont's addition of ὁ Πέτρος after ἔξω. The statement that the verse is lacking in some Old Latin manuscripts rests on witnesses not available here and cannot be checked. In 22:61 Westcott and Hort and NA28 read ῥήματος for λόγου, and Robinson-Pierpont omits σήμερον.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ ἐξελθὼν ἔξω ὁ Πέτρος ἔκλαυσεν πικρῶς",
+     "checked": true
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions printing 22:62; the reported omission in Old Latin manuscripts rests on witnesses not available here and is stated as unchecked."
+  },
+  "Luke.23.13a": {
+   "status": "verified with sources",
+   "divergence": "The SBLGNT has no verse 23:17, agreeing with Westcott and Hort, Tregelles and NA28; the Robinson-Pierpont Byzantine text prints it after 23:16: Ἀνάγκην δὲ εἶχεν ἀπολύειν αὐτοῖς κατὰ ἑορτὴν ἕνα ('Now he was obliged to release one man to them at the feast'). In 23:15 Tregelles and Robinson-Pierpont read ἀνέπεμψα γὰρ ὑμᾶς πρὸς αὐτόν ('for I sent you to him') for ἀνέπεμψεν γὰρ αὐτὸν πρὸς ἡμᾶς ('for he sent him back to us'). Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "(23:17 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "(23:17 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "(23:17 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "(23:17 absent)",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Ἀνάγκην δὲ εἶχεν ἀπολύειν αὐτοῖς κατὰ ἑορτὴν ἕνα",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms that 23:17 is printed only by Robinson-Pierpont among the five editions; the note was confirmed and the Greek of the verse supplied."
+  },
+  "Luke.23.34a": {
+   "status": "verified with sources",
+   "divergence": "Luke 23:34a, ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς, οὐ γὰρ οἴδασιν τί ποιοῦσιν ('And Jesus said, Father, forgive them, for they do not know what they are doing'), is enclosed in the SBLGNT within variant markers ⸂ ⸃ but printed without brackets. Tregelles, NA28 and Robinson-Pierpont print it as text, and Westcott and Hort enclose it in double brackets ⟦ ⟧. Later in the verse NA28 reads κλήρους ('lots') with the SBLGNT, where Westcott and Hort, Tregelles and Robinson-Pierpont read κλῆρον. The statements about P75, Codex Vaticanus and Codex Bezae cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς …",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς …⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς …",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς …",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ὁ δὲ Ἰησοῦς ἔλεγεν· Πάτερ, ἄφες αὐτοῖς …",
+     "checked": true
+    },
+    {
+     "witness": "Papyrus 75",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Vaticanus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that Westcott-Hort double-brackets 23:34a and the other editions print it; the individual manuscript claims are stated as unchecked."
+  },
+  "Luke.23.35a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 23:38 the SBLGNT reads ἦν δὲ καὶ ἐπιγραφὴ ἐπ’ αὐτῷ· Ὁ βασιλεὺς τῶν Ἰουδαίων οὗτος ('There was also an inscription over him: This is the King of the Jews'), with Westcott and Hort and NA28. The Robinson-Pierpont Byzantine text reads ἐπιγραφὴ γεγραμμένη ἐπ’ αὐτῷ γράμμασιν Ἑλληνικοῖς καὶ Ῥωμαϊκοῖς καὶ Ἑβραϊκοῖς, Οὗτός ἐστιν ὁ βασιλεὺς τῶν Ἰουδαίων ('written over him in Greek and Latin and Hebrew letters'); Tregelles adds ἐπιγεγραμμένη but not the languages. In 23:35 Tregelles and Robinson-Pierpont read ὁ τοῦ θεοῦ ἐκλεκτός, and Robinson-Pierpont adds σὺν αὐτοῖς after ἄρχοντες. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐπιγραφὴ ἐπ’ αὐτῷ",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐπιγραφὴ ἐπ’ αὐτῷ",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐπιγραφὴ ἐπιγεγραμμένη ἐπ’ αὐτῷ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐπιγραφὴ ἐπ’ αὐτῷ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐπιγραφὴ γεγραμμένη ἐπ’ αὐτῷ γράμμασιν Ἑλληνικοῖς καὶ Ῥωμαϊκοῖς καὶ Ἑβραϊκοῖς",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the reference to Greek, Latin and Hebrew letters in Robinson-Pierpont alone among the editions; the note was confirmed and made specific."
+  },
+  "Luke.23.42a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 23:42 the SBLGNT reads ὅταν ἔλθῃς ἐν τῇ βασιλείᾳ σου ('when you come in your kingdom'), with Tregelles and Robinson-Pierpont; Westcott and Hort and NA28 read εἰς τὴν βασιλείαν σου ('into your kingdom'). Robinson-Pierpont also reads ἔλεγεν τῷ Ἰησοῦ, μνήσθητί μου, κύριε, and in 23:43 Tregelles and Robinson-Pierpont add ὁ Ἰησοῦς after αὐτῷ. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐν τῇ βασιλείᾳ σου",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "εἰς τὴν βασιλείαν σου",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐν τῇ βασιλείᾳ σου",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "εἰς τὴν βασιλείαν σου",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐν τῇ βασιλείᾳ σου",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms εἰς τὴν βασιλείαν in Westcott-Hort and NA28 against ἐν τῇ βασιλείᾳ in SBLGNT, Tregelles and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.23.44a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 23:45 the SBLGNT reads τοῦ ἡλίου ἐκλιπόντος ('the sun's light failing'), with Westcott and Hort and NA28; Tregelles and Robinson-Pierpont read καὶ ἐσκοτίσθη ὁ ἥλιος καὶ ('and the sun was darkened, and') and omit δὲ after ἐσχίσθη. In 23:44 Robinson-Pierpont reads Ἦν δὲ and omits ἤδη. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τοῦ ἡλίου ἐκλιπόντος",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τοῦ ἡλίου ἐκλιπόντος",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ ἐσκοτίσθη ὁ ἥλιος καὶ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τοῦ ἡλίου ἐκλιπόντος",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ ἐσκοτίσθη ὁ ἥλιος καὶ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms 'the sun was darkened' in Tregelles and Robinson-Pierpont against 'the sun's light failing' in the other editions; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.24.1a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 24:3 the SBLGNT reads οὐχ εὗρον τὸ σῶμα ('they did not find the body'), agreeing with Westcott and Hort only; Tregelles, NA28 and Robinson-Pierpont add τοῦ κυρίου Ἰησοῦ ('of the Lord Jesus'). In 24:1 Robinson-Pierpont adds καί τινες σὺν αὐταῖς ('and some with them') after ἀρώματα, and Tregelles and Robinson-Pierpont read ἦλθον ἐπὶ τὸ μνῆμα. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "τὸ σῶμα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "τὸ σῶμα",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "τὸ σῶμα τοῦ κυρίου Ἰησοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "τὸ σῶμα τοῦ κυρίου Ἰησοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "τὸ σῶμα τοῦ κυρίου Ἰησοῦ",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Bezae)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'of the Lord Jesus' and shows it is printed by Tregelles, NA28 and Robinson-Pierpont, leaving SBLGNT and Westcott-Hort alone in omitting it; the note was confirmed and made specific."
+  },
+  "Luke.24.4a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 24:6 the words οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη ('He is not here, but has been raised') are enclosed in the SBLGNT within variant markers ⸂ ⸃ but printed without brackets. Tregelles, NA28 and Robinson-Pierpont print them as text, and Westcott and Hort enclose them in double brackets ⟦ ⟧. In 24:4 Robinson-Pierpont reads διαπορεῖσθαι and ἐσθήσεσιν ἀστραπτούσαις, and in 24:5 τὸ πρόσωπον. The statement about Codex Bezae and Old Latin witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that Westcott-Hort double-brackets 24:6a and the other editions print it; the Bezae and Old Latin claim is stated as unchecked."
+  },
+  "Luke.24.12a": {
+   "status": "verified with sources",
+   "divergence": "Luke 24:12, Ὁ δὲ Πέτρος ἀναστὰς ἔδραμεν ἐπὶ τὸ μνημεῖον … θαυμάζων τὸ γεγονός ('But Peter rose and ran to the tomb … wondering at what had happened'), is enclosed in the SBLGNT within variant markers ⸂ ⸃ but printed without brackets. Tregelles, NA28 and Robinson-Pierpont print it as text, and Westcott and Hort enclose it in double brackets ⟦ ⟧. Within the verse Robinson-Pierpont adds κείμενα ('lying') after ὀθόνια, and the editions differ on the reflexive: αὑτὸν (SBLGNT, Westcott and Hort), αὐτὸν (Tregelles), ἑαυτὸν (NA28, Robinson-Pierpont). The statement about Codex Bezae and Old Latin witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "Ὁ δὲ Πέτρος ἀναστὰς … πρὸς αὑτὸν θαυμάζων τὸ γεγονός",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦Ὁ δὲ Πέτρος … πρὸς αὑτὸν …⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "Ὁ δὲ Πέτρος … πρὸς αὐτὸν …",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "Ὁ δὲ Πέτρος … πρὸς ἑαυτὸν …",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "Ὁ δὲ Πέτρος … τὰ ὀθόνια κείμενα μόνα … πρὸς ἑαυτὸν …",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that Westcott-Hort double-brackets 24:12 and the other editions print it; the Bezae and Old Latin claim is stated as unchecked."
+  },
+  "Luke.24.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Luke 24:13 all five editions compared (SBLGNT, Westcott and Hort, Tregelles, NA28, Robinson-Pierpont) read σταδίους ἑξήκοντα ('sixty stadia'); the SBLGNT apparatus reports no edition reading ἑκατὸν ἑξήκοντα ('one hundred and sixty'). The reading attributed to Codex Sinaiticus and other manuscripts cannot be checked here. The only edition difference reported in 24:13 is word order (Tregelles and Robinson-Pierpont ἦσαν πορευόμενοι ἐν αὐτῇ τῇ ἡμέρᾳ).",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "σταδίους ἑξήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "σταδίους ἑξήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "σταδίους ἑξήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "σταδίους ἑξήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "σταδίους ἑξήκοντα",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus shows all five editions reading 'sixty stadia'; the reading 'one hundred and sixty' rests on manuscripts not available here and is stated as unchecked."
+  },
+  "Luke.24.36a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 24:36 the SBLGNT reads αὐτὸς ἔστη ἐν μέσῳ αὐτῶν ('he himself stood among them') and stops there, agreeing with Westcott and Hort only; Tregelles, NA28 and Robinson-Pierpont add καὶ λέγει αὐτοῖς· Εἰρήνη ὑμῖν ('and he said to them, Peace to you'). Robinson-Pierpont also adds ὁ Ἰησοῦς after αὐτὸς. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "ἐν μέσῳ αὐτῶν.",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "ἐν μέσῳ αὐτῶν.",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "ἐν μέσῳ αὐτῶν καὶ λέγει αὐτοῖς· Εἰρήνη ὑμῖν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "ἐν μέσῳ αὐτῶν καὶ λέγει αὐτοῖς· Εἰρήνη ὑμῖν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "ἐν μέσῳ αὐτῶν καὶ λέγει αὐτοῖς· Εἰρήνη ὑμῖν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts (e.g. Codex Bezae)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms the addition 'Peace to you' and shows it is printed by Tregelles, NA28 and Robinson-Pierpont, leaving SBLGNT and Westcott-Hort alone in omitting it; the note was confirmed and made specific."
+  },
+  "Luke.24.39a": {
+   "status": "verified with sources",
+   "divergence": "Luke 24:40, καὶ τοῦτο εἰπὼν ἔδειξεν αὐτοῖς τὰς χεῖρας καὶ τοὺς πόδας ('And having said this he showed them his hands and his feet'), is printed in the SBLGNT within square brackets. Tregelles, NA28 and Robinson-Pierpont print it as text, and Westcott and Hort enclose it in double brackets ⟦ ⟧; Robinson-Pierpont reads ἐπέδειξεν for ἔδειξεν. The statement about Codex Bezae and Old Latin and Syriac witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "[καὶ τοῦτο εἰπὼν ἔδειξεν αὐτοῖς τὰς χεῖρας καὶ τοὺς πόδας.]",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦καὶ τοῦτο εἰπὼν ἔδειξεν …⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ τοῦτο εἰπὼν ἔδειξεν …",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καὶ τοῦτο εἰπὼν ἔδειξεν …",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ τοῦτο εἰπὼν ἐπέδειξεν …",
+     "checked": true
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Syriac versions",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that the SBLGNT brackets 24:40 and Westcott-Hort double-brackets it, while the other editions print it; the Bezae, Old Latin and Syriac claim is stated as unchecked."
+  },
+  "Luke.24.45a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 24:47 the SBLGNT reads μετάνοιαν καὶ ἄφεσιν ἁμαρτιῶν ('repentance and forgiveness of sins'), with Tregelles, the Greek text behind the NIV and Robinson-Pierpont; Westcott and Hort and NA28 read μετάνοιαν εἰς ἄφεσιν ἁμαρτιῶν ('repentance for the forgiveness of sins'). Robinson-Pierpont also reads ἀρξάμενον for ἀρξάμενοι, adds καὶ οὕτως ἔδει ('and thus it was necessary') in 24:46, and reads ὑμεῖς δέ ἐστε in 24:48, where Westcott and Hort and NA28 lack ἐστε. Individual manuscripts cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "μετάνοιαν καὶ ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "μετάνοιαν εἰς ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "μετάνοιαν καὶ ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "μετάνοιαν εἰς ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "μετάνοιαν καὶ ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Greek text behind the NIV (per SBLGNT apparatus)",
+     "reading": "μετάνοιαν καὶ ἄφεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Individual Greek manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT apparatus confirms εἰς ἄφεσιν in Westcott-Hort and NA28 against καὶ ἄφεσιν in SBLGNT, Tregelles, the NIV text and Robinson-Pierpont; the note was confirmed and restated in terms of editions."
+  },
+  "Luke.24.50a": {
+   "status": "verified with sources",
+   "divergence": "At Luke 24:51 the words καὶ ἀνεφέρετο εἰς τὸν οὐρανόν ('and he was carried up into heaven') and at 24:52 the words προσκυνήσαντες αὐτὸν ('having worshipped him') are printed in the SBLGNT within square brackets. Tregelles, NA28 and Robinson-Pierpont print both as text, and Westcott and Hort enclose both in double brackets ⟦ ⟧. In 24:53 Tregelles and Robinson-Pierpont read αἰνοῦντες καὶ εὐλογοῦντες ('praising and blessing') for εὐλογοῦντες, and Robinson-Pierpont adds Ἀμήν; in 24:50 Robinson-Pierpont and NA28 read ἔξω ἕως. The statements about Codex Sinaiticus (original hand), Codex Bezae and Old Latin witnesses cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "SBLGNT (text of this edition)",
+     "reading": "[καὶ ἀνεφέρετο εἰς τὸν οὐρανόν] … [προσκυνήσαντες αὐτὸν]",
+     "checked": true
+    },
+    {
+     "witness": "Westcott and Hort 1881 (per SBLGNT apparatus)",
+     "reading": "⟦καὶ ἀνεφέρετο εἰς τὸν οὐρανόν⟧ … ⟦προσκυνήσαντες αὐτὸν⟧",
+     "checked": true
+    },
+    {
+     "witness": "Tregelles (per SBLGNT apparatus)",
+     "reading": "καὶ ἀνεφέρετο εἰς τὸν οὐρανόν … προσκυνήσαντες αὐτὸν",
+     "checked": true
+    },
+    {
+     "witness": "Nestle-Aland 28th edition (as reported in SBLGNT apparatus)",
+     "reading": "καὶ ἀνεφέρετο εἰς τὸν οὐρανόν … προσκυνήσαντες αὐτὸν",
+     "checked": true
+    },
+    {
+     "witness": "Robinson-Pierpont Byzantine text (per SBLGNT apparatus)",
+     "reading": "καὶ ἀνεφέρετο εἰς τὸν οὐρανόν … προσκυνήσαντες αὐτὸν",
+     "checked": true
+    },
+    {
+     "witness": "Codex Sinaiticus",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Codex Bezae",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Latin",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Luke (CC BY 4.0)",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "The SBLGNT text and apparatus confirm that the SBLGNT brackets both phrases and Westcott-Hort double-brackets them, while the other editions print them; the manuscript claims are stated as unchecked."
+  }
+ }
+}

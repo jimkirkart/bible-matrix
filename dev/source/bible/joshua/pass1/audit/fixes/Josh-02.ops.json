@@ -1,0 +1,188 @@
+{
+ "unit": "Josh-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Josh.11.21a",
+   "field": "claim",
+   "value": "The narrator states that Joshua cut off the Anakim from the hill country, from Hebron, Debir and Anab, and from all the hill country of Judah and of Israel, devoting them together with their cities, so that none remained in Israel's land except in Gaza, Gath and Ashdod.",
+   "reason": "עִם־עָרֵיהֶם הֶחֱרִימָם makes the Anakim the object of the ban together with their cities, and Hebron, Debir and Anab are listed separately from \"the hill country\"."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.14.10a",
+   "ref": "Num.13.33",
+   "note": "עֲנָקִים (Josh 14:12) / בְּנֵי עֲנָק (Num 13:33): shared name עֲנָק; the cities עָרִים גְּדֹלוֹת בְּצֻרוֹת (Josh 14:12) echo וְהֶעָרִים בְּצֻרוֹת גְּדֹלֹת in Num 13:28",
+   "reason": "The note quoted עֲנָקִים and the fortified cities as if both stood in Num 13:33; each phrase is now assigned to its verse."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.14.6a",
+   "ref": "Num.13.17",
+   "note": "בִּשְׁלֹחַ מֹשֶׁה ... אֹתִי מִקָּדֵשׁ בַּרְנֵעַ לְרַגֵּל אֶת־הָאָרֶץ (Josh 14:7) / וַיִּשְׁלַח אֹתָם מֹשֶׁה לָתוּר אֶת־אֶרֶץ כְּנָעַן (Num 13:17): shared root שׁלח with Moses as subject; the purpose verbs differ (לְרַגֵּל / לָתוּר)",
+   "reason": "לְרַגֵּל is the wording of Josh 14:7, not of Num 13:17; the note now quotes each verse separately."
+  },
+  {
+   "op": "set",
+   "id": "Josh.17.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "בְּכוֹר יוֹסֵף states birth order and carries no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Josh.21.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַגּוֹרָל רִיאשֹׁנָה states the sequence of the lots and carries no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.18.1a",
+   "ref": "Gen.1.28",
+   "reason": "The link rests on the common verb כבש with הָאָרֶץ in a different construction; the exact phrase וְנִכְבְּשָׁה הָאָרֶץ is carried by the Num 32:22 link."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.19.1a",
+   "ref": "Josh.15.28",
+   "note": "חֲצַר שׁוּעָל, בְּאֵר שֶׁבַע (Josh 19:2-3 / Josh 15:28): Simeon's towns also in Judah's list; חָרְמָה and צִקְלַג follow in Josh 15:30-31",
+   "reason": "צִקְלַג and חָרְמָה stand in Josh 15:30-31, not in the target verse; the note now names only the towns of 15:28 as in the target."
+  },
+  {
+   "op": "set",
+   "id": "Josh.22.7a",
+   "field": "claim",
+   "value": "Joshua, sending the eastern tribes home with a blessing (the narrator noting that Moses gave half-Manasseh land in Bashan and Joshua gave the other half land west of the Jordan), tells them to return with much wealth, livestock, silver, gold, bronze, iron and clothing, and to divide the spoil of their enemies with their brothers.",
+   "reason": "The speech of 22:8 is Joshua's and the notice of 22:7 is its narrative frame; the claim now presents Joshua as speaker with the frame subordinate."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.22.7a",
+   "ref": "Num.31.27",
+   "reason": "חִלְקוּ שְׁלַל (Josh 22:8) and וְחָצִיתָ אֶת־הַמַּלְקוֹחַ (Num 31:27) use different roots and nouns; the link rests on theme only."
+  },
+  {
+   "op": "rmlink",
+   "id": "Josh.22.19a",
+   "ref": "Lev.17.8",
+   "reason": "Lev 17:8 shares no wording with Josh 22:19-20; the link rests on theme only."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.24.5a",
+   "ref": "Exod.14.20",
+   "type": "back_reference",
+   "reason": "Josh 24:7 recounts the event narrated in Exod 14:20, which is a back reference rather than a verbal callback."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.24.5a",
+   "ref": "Exod.14.20",
+   "note": "מַאֲפֵל בֵּינֵיכֶם וּבֵין הַמִּצְרִים (Josh 24:7) / בֵּין מַחֲנֵה מִצְרַיִם וּבֵין מַחֲנֵה יִשְׂרָאֵל ... וְהַחֹשֶׁךְ (Exod 14:20): shared בֵּין ... וּבֵין with מִצְרַיִם; the nouns for darkness differ (מַאֲפֵל / חֹשֶׁךְ)",
+   "reason": "The note implied a shared word for darkness; it now quotes the actual common wording and states that the darkness nouns differ."
+  },
+  {
+   "op": "retype",
+   "id": "Josh.19.49a",
+   "ref": "Judg.2.9",
+   "type": "callback",
+   "reason": "The place name differs (תִּמְנַת־סֶרַח / תִּמְנַת־חֶרֶס), so the link is not a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.19.49a",
+   "ref": "Judg.2.9",
+   "note": "אֶת־תִּמְנַת־סֶרַח בְּהַר אֶפְרָיִם (Josh 19:50) / בְּתִמְנַת־חֶרֶס בְּהַר אֶפְרָיִם (Judg 2:9): the same holding of Joshua under a variant name, the letters of the second element reversed (סרח / חרס)",
+   "reason": "The note now quotes both forms of the name and the shared בְּהַר אֶפְרָיִם."
+  },
+  {
+   "op": "set",
+   "id": "Josh.22.26a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי עֵד הוּא בֵּינֵינוּ וּבֵינֵיכֶם",
+     "gloss": "for it is a witness between us and you",
+     "class": "causal",
+     "who": "the eastern tribes' stated function of the altar"
+    }
+   ],
+   "reason": "כִּי עֵד הוּא gives the ground for the denial that the altar is for offerings, which is causal, not a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "Josh.13.14a",
+   "field": "claim",
+   "value": "The narrator states that Levi received no land inheritance; the fire-offerings of YHWH God of Israel are its inheritance, as He had said to it.",
+   "reason": "The text juxtaposes the lack of land and the fire-offerings as inheritance without a causal particle, so the claim no longer supplies \"because\"."
+  },
+  {
+   "op": "set",
+   "id": "Josh.15.13a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The Judg 1:10 parallel is inner-biblical, not a textual divergence, and is already carried by the Judg.1.10 link."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.15.13a",
+   "ref": "Judg.1.10",
+   "note": "וַיֹּרֶשׁ מִשָּׁם כָּלֵב אֶת־שְׁלוֹשָׁה בְּנֵי הָעֲנָק אֶת־שֵׁשַׁי וְאֶת־אֲחִימַן וְאֶת־תַּלְמַי (Josh 15:14) / וַיֵּלֶךְ יְהוּדָה ... וַיַּכּוּ אֶת־שֵׁשַׁי וְאֶת־אֲחִימַן וְאֶת־תַּלְמָי (Judg 1:10): the same three names, with Judah rather than Caleb as subject in Judges",
+   "reason": "The difference of subject formerly placed in the divergence field is now stated in the link note, quoting both verses."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.15.16a",
+   "ref": "Judg.1.12",
+   "note": "אֲשֶׁר־יַכֶּה אֶת־קִרְיַת־סֵפֶר וּלְכָדָהּ וְנָתַתִּי לוֹ אֶת־עַכְסָה בִתִּי לְאִשָּׁה (Josh 15:16 = Judg 1:12): verbatim parallel of Caleb's offer; the parallel runs through Judg 1:15 (גֻּלֹּת עִלִּית וְאֵת גֻּלֹּת תַּחְתִּית)",
+   "reason": "גֻּלֹּת עִלִּיּוֹת ... תַּחְתִּיּוֹת is not in Judg 1:12; the note now quotes the offer shared with 1:12 and cites the springs at Judg 1:15 in its own spelling."
+  },
+  {
+   "op": "set",
+   "id": "Josh.20.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַכֹּהֵן הַגָּדוֹל is an office title with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Josh.20.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX shortening of 20:4-6 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "set",
+   "id": "Josh.22.24a",
+   "field": "claim",
+   "value": "The eastern tribes state that they built the altar from anxiety that in future the western tribes' sons would say to theirs, \"What have you to do with YHWH God of Israel? YHWH set the Jordan as a border between us and you; you have no portion in YHWH,\" and so make their sons cease fearing YHWH.",
+   "reason": "The claim now reports the feared question of 22:24 and the words of 22:25 as the tribes frame them, rather than paraphrasing them as the Jordan itself excluding them."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.24.11a",
+   "ref": "Deut.6.10",
+   "note": "עָרִים אֲשֶׁר לֹא־בְנִיתֶם (Josh 24:13) / עָרִים גְּדֹלֹת וְטֹבֹת אֲשֶׁר לֹא־בָנִיתָ (Deut 6:10): shared root בנה with negated relative; כְּרָמִים וְזֵיתִים אֲשֶׁר לֹא־נָטָעְתָּ follows in Deut 6:11",
+   "reason": "The vineyards and olive trees clause stands in Deut 6:11, not 6:10; the note now assigns each phrase to its verse."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.24.11a",
+   "ref": "Josh.6.2",
+   "note": "וָאֶתֵּן אוֹתָם בְּיֶדְכֶם (Josh 24:11) / נָתַתִּי בְיָדְךָ אֶת־יְרִיחוֹ (Josh 6:2): shared נתן ב־יד for the handing over of Jericho",
+   "reason": "The note now quotes the shared wording in both verses."
+  },
+  {
+   "op": "renote",
+   "id": "Josh.22.16a",
+   "ref": "Num.25.3",
+   "note": "עֲוֺן פְּעוֹר ... וַיְהִי הַנֶּגֶף (Josh 22:17) / וַיִּצָּמֶד יִשְׂרָאֵל לְבַעַל פְּעוֹר (Num 25:3): shared name פְּעוֹר; the plague, בַּמַּגֵּפָה (shared root נגף), follows in Num 25:9",
+   "reason": "Doubtful link: הַמַּגֵּפָה is not in Num 25:3 and Josh 22:17 has הַנֶּגֶף; the note now quotes the shared name in the target and places the plague at Num 25:9 as a shared root."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,467 @@
+{
+ "unit": "2Esd-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Esd.7.36a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Abraham prayed first' places Abraham at the head of a sequence of intercessors; sequence is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.7.62a",
+   "field": "priority",
+   "value": null,
+   "reason": "'he multiplieth more and more mercies' (7.66) describes increase, not a comparison of one thing with another, and 'most High' is a divine title, which is not recorded as a ranking unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.8.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'this world for many, but the world to come for few' contrasts many and few and contains no comparative or superlative; 'most High' is a divine title."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.8.1a",
+   "ref": "Matt.22.14",
+   "reason": "2 Esd 8.1-3 and Matt 22:14 share only a many/few pattern; the text does not point to the Gospel and the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.6.29a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "I shall tell thee greater things by day than I have heard",
+    "note": "Greater things are promised than those already heard."
+   },
+   "reason": "The note added 'also most High', a divine title, which is not recorded as a ranking unless the text compares."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.6.49a",
+   "ref": "Job.40.15",
+   "reason": "The displayed text of 6.49 names the creature 'Enoch', not Behemoth, so it shares no wording with Job 40:15; the link rested on a variant reading, which the entry's divergence and flag already record."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.19a",
+   "field": "metaCandidate",
+   "value": "Destruction of the Jerusalem temple (narrative setting: the Babylonian destruction of 587/586 BCE)",
+   "reason": "The clause comparing the book's frame with the Roman destruction of 70 CE imported a scholarly framing that the text does not state."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Esd.10.1a",
+   "ref": "2Esd.9.43",
+   "reason": "10.1-4 continues the same speech as 9.43-47; mere continuation is not a link of shared wording."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.1a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "the mourning woman",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.1a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.5a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.9a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.15a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.18a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "the mourning woman",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.18a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.19a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.24a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.25a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.28a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.33a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.38a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.38a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.40a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.40a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.49a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.49a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.55a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.55a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.58a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "Uriel (the angel)",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.58a",
+   "field": "addressee",
+   "value": "Esdras",
+   "reason": "Naming made consistent with the seer's name 'Esdras' used in the speaker fields and in the text (14.1)."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.7a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.12a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.20a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.29a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.36a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Esdras",
+    "mediator": null
+   },
+   "reason": "Naming made consistent across 2 Esdras: the seer is 'Esdras' (the form the text uses, e.g. 14.1 'Esdras, Esdras') and the angel 'Uriel (the angel)', as in the entries of 3.1-9.47; reported human speech carries no mediator, as at 2Esd.9.43a."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.8.46a",
+   "field": "flag",
+   "value": {
+    "reason": "8.46 reads 'things to cometh' (for 'things to come'); slip of the source edition, reading unaffected."
+   },
+   "reason": "The slip in 8.46 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.8.55a",
+   "field": "flag",
+   "value": {
+    "reason": "8.59 reads 'shalt receive you' where the sense requires 'shall receive you'; probable slip of the source edition, unverified against the 1611 print."
+   },
+   "reason": "The slip in 8.59 was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.7.10a",
+   "field": "flag",
+   "value": {
+    "reason": "7.12 has stray punctuation 'full of perils,: and' in the file; reading unaffected."
+   },
+   "reason": "The slip in 7.12 was not flagged."
+  },
+  {
+   "op": "nochange",
+   "id": "2Esd.6.41a",
+   "finding": "ORIG slips already flagged: 6.42 'six pats', 8.35 'them is no man', 9.44 'make my, prayer', 10.20 'counselled. by me', 11.13 'stood up. and reigned', 11.36 'I head a voice'.",
+   "reason": "Source-edition slips, each already flagged on the covering entry (2Esd.6.41a, 2Esd.8.31a, 2Esd.9.43a, 2Esd.10.19a, 2Esd.11.12a, 2Esd.11.36a); the ORIG column of English-only 2 Esdras is not altered by correction operations."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.6.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "'before the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.7.30a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the most High shall appear upon the seat of judgment' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.8.55a",
+   "field": "priority",
+   "value": null,
+   "reason": "'they despised the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.9.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the Highest will begin to visit' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.9.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the times also of the Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.9.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "'pray unto the Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.9.26a",
+   "field": "priority",
+   "value": null,
+   "reason": "'before the most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.9.43a",
+   "field": "priority",
+   "value": null,
+   "reason": "'make my, prayer to the Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.38a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.49a",
+   "field": "priority",
+   "value": null,
+   "reason": "'most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.10.58a",
+   "field": "priority",
+   "value": null,
+   "reason": "'most High' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "set",
+   "id": "2Esd.11.36a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Highest' is a divine title; the text compares God with nothing here, and divine titles are not recorded as rankings unless the text compares."
+  }
+ ],
+ "unitemised": []
+}

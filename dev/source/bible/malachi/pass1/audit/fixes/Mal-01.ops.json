@@ -1,0 +1,73 @@
+{
+ "unit": "Mal-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Mal.1.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "יִגְדַּל יְהוָה מֵעַל לִגְבוּל יִשְׂרָאֵל is spatial ('beyond the border of Israel'), as the old note and the ambiguity field concede; it compares nothing and is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Mal.1.9a",
+   "field": "claim",
+   "value": "YHWH of hosts urges the priests to entreat God's favour, that he may be gracious, asks whether he will show favour to any of them given what they have done, wishes someone among them would shut the temple doors so that his altar is not lit in vain, and declares he has no delight in them and will not accept an offering from their hand.",
+   "reason": "The text gives no marker of irony; 'ironically' was an inference about tone, while the question of voice is already disclosed in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "Mal.2.10a",
+   "field": "form",
+   "value": {
+    "label": "prophetic accusation",
+    "criterion": "rhetorical questions in the first person plural (הֲלוֹא … לְכֻלָּנוּ), accusation בָּגְדָה יְהוּדָה, and jussive imprecation יַכְרֵת יְהוָה"
+   },
+   "reason": "Mal 2.10-12 contains no quoted objection and no אָמַר יְהוָה צְבָאוֹת formula, and the speaker is typed prophet; the unit-wide criterion of divine assertion and quoted objection did not fit."
+  },
+  {
+   "op": "set",
+   "id": "Mal.2.13a",
+   "field": "form",
+   "value": {
+    "label": "prophetic disputation",
+    "criterion": "accusation in the prophet's voice followed by quoted objection 'וַאֲמַרְתֶּם עַל־מָה' and rebuttal, with divine sayings marked 'אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל' and 'אָמַר יְהוָה צְבָאוֹת'"
+   },
+   "reason": "The criterion spoke of a 'divine assertion' while the entry types the speaker as the prophet; the objection here is עַל־מָה, not בַּמֶּה."
+  },
+  {
+   "op": "set",
+   "id": "Mal.2.17a",
+   "field": "form",
+   "value": {
+    "label": "prophetic disputation",
+    "criterion": "accusation in the prophet's voice (הוֹגַעְתֶּם יְהוָה) followed by quoted objection 'וַאֲמַרְתֶּם בַּמָּה' and rebuttal quoting the people's words"
+   },
+   "reason": "Mal 2.17 has neither a divine assertion nor the אָמַר יְהוָה צְבָאוֹת formula, and the speaker is typed prophet; the criterion now describes the verse."
+  },
+  {
+   "op": "set",
+   "id": "Mal.3.8a",
+   "field": "claim",
+   "value": "YHWH of hosts charges the whole nation with robbing him in tithe and contribution, and says that they are cursed with a curse and that they rob him; he commands them to bring the full tithe to the storehouse so there is food in his house, invites them to test him in this, and promises to open the windows of heaven and pour out blessing, rebuke the devourer, keep vines fruitful, and make them a land of delight that all nations call blessed.",
+   "reason": "Mal 3.9 sets בַּמְּאֵרָה אַתֶּם נֵאָרִים beside וְאֹתִי אַתֶּם קֹבְעִים without stating a causal link; 'and so' was supplied by the old claim."
+  },
+  {
+   "op": "set",
+   "id": "Mal.3.19a",
+   "field": "form",
+   "value": {
+    "label": "prophetic oracle (day-of-YHWH announcement)",
+    "criterion": "'כִּי־הִנֵּה הַיּוֹם בָּא' and 'בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה' introducing future announcements with weqatal chains, with 'אָמַר יְהוָה צְבָאוֹת'"
+   },
+   "reason": "The criterion cited a בַּיּוֹם הַהוּא formula that does not occur in 3.19-21; the text has הִנֵּה הַיּוֹם בָּא and בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה."
+  },
+  {
+   "op": "rmlink",
+   "id": "Mal.3.23a",
+   "ref": "Zech.14.11",
+   "reason": "Mal 3.24 and Zech 14.11 share only the common word חֵרֶם; neither refers to the other, so the link rested on a single common word."
+  }
+ ],
+ "unitemised": []
+}

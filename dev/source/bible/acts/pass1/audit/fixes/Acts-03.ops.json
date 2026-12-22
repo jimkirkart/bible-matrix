@@ -1,0 +1,165 @@
+{
+ "unit": "Acts-03",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Acts.16.16a",
+   "finding": "16.17 θεοῦ τοῦ ὑψίστου ('Most High') is a superlative the owner's rule records as ranking, but no priority is recorded.",
+   "reason": "Under the governing rule, divine titles are not recorded as rankings unless the text itself compares; θεοῦ τοῦ ὑψίστου is a title of God in the slave girl's cry, and nothing is set beside it for comparison. The absence of a priority record is correct."
+  },
+  {
+   "op": "set",
+   "id": "Acts.21.10a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ἡμέρας πλείους",
+    "note": "comparative of duration only ('more days'); ranks nothing"
+   },
+   "reason": "ἡμέρας πλείους (21:10) is a comparative form; the unit records other comparatives of duration (ἐπὶ πλείονα χρόνον in Acts.18.19a, ἐπὶ πλεῖον in Acts.20.7a, ἐπὶ πλείονας ἡμέρας in Acts.27.18a) in the same way, and this entry is aligned with them."
+  },
+  {
+   "op": "set",
+   "id": "Acts.21.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ μόνον δεθῆναι ἀλλὰ καὶ ἀποθανεῖν is an additive escalation ('not only … but also') with no comparative or superlative wording; the note's 'greater readiness' supplied a comparison the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "Acts.16.29a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "Paul and Silas",
+    "mediator": null
+   },
+   "reason": "The words are spoken jointly by Paul and Silas (οἱ δὲ εἶπαν, 16:31), and the text does not call Silas an apostle; the joint speech is typed human rather than apostle."
+  },
+  {
+   "op": "set",
+   "id": "Acts.17.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "men of the marketplace",
+     "ref": "Acts.17.5",
+     "note": "ἄνδρας τινὰς πονηρούς: wicked men"
+    },
+    {
+     "evaluator": "narrator",
+     "of": "the Jews",
+     "ref": "Acts.17.5",
+     "note": "ζηλώσαντες: acting from jealousy"
+    },
+    {
+     "evaluator": "the Jews and the men they gathered (βοῶντες)",
+     "of": "Paul and companions",
+     "ref": "Acts.17.6",
+     "note": "those who have upset the inhabited world"
+    }
+   ],
+   "reason": "The subject of βοῶντες (17:6) is the jealous Jews with the men of the marketplace whom they gathered (17:5), not 'the crowd', which is named only as troubled by them in 17:8."
+  },
+  {
+   "op": "set",
+   "id": "Acts.17.26a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "ζητεῖν τὸν ⸀θεὸν",
+     "gloss": "to seek God (infinitive of purpose)",
+     "class": "purpose",
+     "who": "every nation of humanity (subject of ζητεῖν)"
+    }
+   ],
+   "reason": "The infinitive ζητεῖν τὸν θεόν states what the nations God made were to do; the seekers are the nations of humanity (πᾶν ἔθνος ἀνθρώπων … ψηλαφήσειαν αὐτὸν καὶ εὕροιεν), not God."
+  },
+  {
+   "op": "set",
+   "id": "Acts.20.25a",
+   "field": "purposes",
+   "value": [],
+   "reason": "διότι μαρτύρομαι ὑμῖν (20:26) draws an inference from the preceding statement, as the entry's own gloss ('therefore') shows; it states neither a purpose nor a cause, so the record classed 'causal' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Acts.19.13a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate states that no high priest Sceva appears in Josephus' lists; this is asserted from memory and is unverified."
+   },
+   "reason": "The metaCandidate field cannot be corrected by these operations, and its claim about Josephus cannot be checked here; the entry is flagged so that the claim is not relied on."
+  },
+  {
+   "op": "set",
+   "id": "Acts.18.22a",
+   "field": "ambiguity",
+   "value": "The church greeted after ἀναβάς (18:22) is not named in the text.",
+   "reason": "The note added 'often taken as Jerusalem', which imports an interpretive tradition the text does not state; only what the text leaves open is recorded."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.18.9a",
+   "ref": "Jer.1.8",
+   "note": "Acts 18:9-10 Μὴ φοβοῦ … διότι ἐγώ εἰμι μετὰ σοῦ; Jer 1:8 אַל־תִּירָא מִפְּנֵיהֶם כִּי־אִתְּךָ אֲנִי, the assurance 'do not fear, for I am with you'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (μετὰ σοῦ ἐγώ εἰμι) that stands in neither passage as held, and the audit reports that the Greek of Jer 1:8 reads differently; the note now compares Acts 18:9-10 with the Hebrew of Jer 1:8 only."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.18.9a",
+   "ref": "Isa.43.5",
+   "note": "Acts 18:9-10 Μὴ φοβοῦ … διότι ἐγώ εἰμι μετὰ σοῦ; Isa 43:5 אַל־תִּירָא כִּי אִתְּךָ־אָנִי, the assurance 'do not fear, for I am with you'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording that stands in neither passage as held and was not verified; the note now compares Acts 18:9-10 with the Hebrew of Isa 43:5 only."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.15.19a",
+   "ref": "Lev.17.10",
+   "note": "Acts 15:20 ἀπέχεσθαι … καὶ τοῦ αἵματος; Lev 17:10 וּמִן־הַגֵּר הַגָּר בְּתוֹכָם אֲשֶׁר יֹאכַל כָּל־דָּם, the prohibition of blood that extends to the sojourner. James grounds the ruling in Moses being read every sabbath (15:21) without naming the passage.",
+   "reason": "The audit judged the link thematic because only 'blood' is shared; the text itself, however, grounds the ruling in the reading of Moses (Μωϋσῆς γὰρ … ἀναγινωσκόμενος, 15:21), and Lev 17:10 applies the blood prohibition to the sojourner among Israel. The link is kept with the actual forms quoted and the Greek Old Testament form removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Acts.15.15a",
+   "ref": "Isa.45.21",
+   "reason": "The link rested only on the phrase ἀπ’ αἰῶνος against a reported Greek Old Testament ἀπ’ ἀρχῆς, which stands in neither passage as held; the Hebrew of Isa 45:21 (מִקֶּדֶם מֵאָז) shares no wording with Acts 15:18, and James cites only the prophets' words of Amos."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.15.15a",
+   "ref": "Amos.9.11",
+   "note": "Acts 15:16 ἀνοικοδομήσω τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν; Amos 9:11 אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת. τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν corresponds to סֻכַּת דָּוִיד הַנֹּפֶלֶת; Acts opens Μετὰ ταῦτα ἀναστρέψω where the Hebrew has בַּיּוֹם הַהוּא. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (ἐν τῇ ἡμέρᾳ ἐκείνῃ) that stands in neither passage as held and was not verified; the note now compares Acts 15:16 with the Hebrew of Amos 9:11, and James marks the citation (καθὼς γέγραπται)."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.15.15a",
+   "ref": "Amos.9.12",
+   "note": "Acts 15:17 ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον, καὶ πάντα τὰ ἔθνη ἐφ’ οὓς ἐπικέκληται τὸ ὄνομά μου; Amos 9:12 לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם. The second clause corresponds; the first differs, the Hebrew reading 'that they may possess the remnant of Edom'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note asserted agreement with the Greek Old Testament, which cannot be verified here; the note now compares Acts 15:17 with the Hebrew of Amos 9:12, as the entry's divergence already does."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.15.15a",
+   "finding": "Acts.15.17-18 (ENG): ASV verse boundary differs; ENG 15.17 lacks 'saith the Lord, who maketh these things', which ENG 15.18 carries.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.21.4a",
+   "finding": "Acts.21.5-6 (ENG): ENG 21.5 includes 'and bade each other farewell', which ORIG places at 21.6.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.16.4a",
+   "ref": "Acts.15.29",
+   "note": "Acts 16:4 τὰ δόγματα τὰ κεκριμένα ὑπὸ τῶν ἀποστόλων καὶ πρεσβυτέρων refers back to the decisions of the Jerusalem letter, whose requirements stand in Acts 15:29 (ἀπέχεσθαι εἰδωλοθύτων καὶ αἵματος καὶ πνικτῶν καὶ πορνείας)",
+   "reason": "The note quoted the lemma κρίνω from Acts 15:19, which is neither the cited verse nor a printed form; the note now quotes Acts 16:4 and the requirements of Acts 15:29 to which it refers."
+  }
+ ],
+ "unitemised": []
+}

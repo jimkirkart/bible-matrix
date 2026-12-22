@@ -1,0 +1,119 @@
+{
+ "unit": "2Tim-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Tim.1.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐνῴκησεν πρῶτον marks temporal sequence ('dwelt first'), as the entry's own note says, and does not qualify as a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Tim.1.3a",
+   "ref": "Acts.16.1",
+   "reason": "The passages share no wording (2 Timothy names Lois and Eunice; Acts 16:1 names neither), and 2 Timothy draws no connection to the Acts narrative; the link rested on identifying the persons from outside the text."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.1.3a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the removed Acts 16:1 link and no longer applies."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.2.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "δεῖ πρῶτον τῶν καρπῶν μεταλαμβάνειν uses 'first' of sequence, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.1.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ κατὰ τὰ ἔργα ἡμῶν ἀλλὰ κατὰ ἰδίαν πρόθεσιν καὶ χάριν is a plain 'not X but Y' correction with no comparative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.2.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἃ μὲν εἰς τιμὴν ἃ δὲ εἰς ἀτιμίαν is a μέν … δέ contrast of uses with no comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.1.15a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "βέλτιον σὺ γινώσκεις",
+    "note": "Timothy knows Onesiphorus' service in Ephesus 'better' (βέλτιον); the comparand is not stated"
+   },
+   "reason": "βέλτιον is a comparative, but the note supplied an unstated comparand ('than Paul could tell'); the note now leaves the comparand open."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.1.15a",
+   "field": "ambiguity",
+   "value": "ὁ κύριος ... παρὰ κυρίου in 1.18: whether both refer to the same figure is left open. βέλτιον (1:18) may be a true comparative ('better') or elative ('very well').",
+   "reason": "The possible elative sense of βέλτιον was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.2.19a",
+   "field": "claim",
+   "value": "Paul states that God's firm foundation stands, bearing a seal with two inscriptions: that the Lord knew those who are his, and that everyone naming the Lord's name must turn away from wrongdoing.",
+   "reason": "Ἔγνω is aorist ('knew'), as the entry's gloss renders it; the claim had the present 'knows'."
+  },
+  {
+   "op": "renote",
+   "id": "2Tim.2.19a",
+   "ref": "Isa.52.11",
+   "note": "Ἀποστήτω ἀπὸ ἀδικίας (2 Tim 2:19) ~ סוּרוּ סוּרוּ צְאוּ מִשָּׁם (Isa 52:11): a call to depart. The shared element is a single verb of departing across languages; the second saying matches no OT text exactly; unverified.",
+   "reason": "The note quoted the form ἀπόστητε, which stands in neither passage as held in the matrix; it now quotes the printed forms in both and states how slight the shared wording is."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.3.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Paul",
+     "of": "people in the last days",
+     "ref": "2Tim.3.2",
+     "note": "φίλαυτοι, φιλάργυροι … φιλήδονοι μᾶλλον ἢ φιλόθεοι: self-loving, money-loving, pleasure-loving rather than God-loving"
+    },
+    {
+     "evaluator": "Paul",
+     "of": "people in the last days",
+     "ref": "2Tim.3.5",
+     "note": "having a form of godliness but having denied its power; Timothy is to turn away from them (καὶ τούτους ἀποτρέπου)"
+    }
+   ],
+   "reason": "Paul's vice list explicitly evaluates the people of the last days and directs Timothy to turn away from them; the entry recorded no evaluation."
+  },
+  {
+   "op": "set",
+   "id": "2Tim.4.16a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Paul",
+     "of": "those present at his first defence",
+     "ref": "2Tim.4.16",
+     "note": "no one stood with him, all deserted him (πάντες με ἐγκατέλιπον); he prays it not be counted against them"
+    },
+    {
+     "evaluator": "Paul",
+     "of": "the Lord",
+     "ref": "2Tim.4.17",
+     "note": "stood by him and strengthened him (ὁ δὲ κύριός μοι παρέστη καὶ ἐνεδυνάμωσέν με)"
+    }
+   ],
+   "reason": "Paul states that all deserted him at his first defence and that the Lord stood by him; the entry recorded no evaluation."
+  }
+ ],
+ "unitemised": []
+}

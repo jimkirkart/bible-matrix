@@ -1,0 +1,3767 @@
+[
+{
+"id": "Exod.1.1a",
+"ref": "Exod.1.1",
+"end": "Exod.1.5",
+"heb": "וְאֵלֶּה שְׁמוֹת בְּנֵי יִשְׂרָאֵל הַבָּאִים מִצְרָיְמָה אֵת יַעֲקֹב אִישׁ וּבֵיתוֹ בָּאוּ … וַיְהִי כָּל־נֶפֶשׁ יֹצְאֵי יֶרֶךְ־יַעֲקֹב שִׁבְעִים נָפֶשׁ וְיוֹסֵף הָיָה בְמִצְרָיִם",
+"gloss": "And these are the names of the sons of Israel who were coming to Egypt; with Jacob each man and his household came … And all the souls going out of the thigh of Jacob were seventy souls, and Joseph was in Egypt",
+"claim": "The narrator lists the sons of Jacob (Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Benjamin, Dan, Naphtali, Gad, Asher) who came to Egypt with their households and states that the persons descended from Jacob numbered seventy, Joseph already being in Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "list",
+"criterion": "verbless 've'elleh shemot' heading followed by name list and summary count"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.46.8",
+"type": "repetition",
+"note": "shares the heading 'ואלה שמות בני ישראל הבאים מצרימה'",
+"to": [
+"Gen.46.8a"
+]
+},
+{
+"ref": "Gen.46.27",
+"type": "repetition",
+"note": "shares the count 'כל הנפש ... שבעים'",
+"to": [
+"Gen.46.26a"
+]
+}
+],
+"divergence": "LXX and 4QExod-b are known to read seventy-five persons (unverified)",
+"flag": {
+"reason": "known numerical divergence for the count of persons (70 vs 75)"
+},
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "household"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "person"
+}
+]
+},
+{
+"id": "Exod.1.6a",
+"ref": "Exod.1.6",
+"end": "Exod.1.7",
+"heb": "וַיָּמָת יוֹסֵף וְכָל־אֶחָיו וְכֹל הַדּוֹר הַהוּא … וּבְנֵי יִשְׂרָאֵל פָּרוּ וַיִּשְׁרְצוּ וַיִּרְבּוּ וַיַּעַצְמוּ בִּמְאֹד מְאֹד וַתִּמָּלֵא הָאָרֶץ אֹתָם",
+"gloss": "And Joseph died and all his brothers and all that generation … And the sons of Israel were fruitful and swarmed and multiplied and grew mighty exceedingly, and the land was filled with them",
+"claim": "The narrator states that Joseph, his brothers and that generation died, and that the sons of Israel were fruitful, swarmed, multiplied and became exceedingly strong so that the land was filled with them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.1.28",
+"type": "callback",
+"note": "shares the verbs 'פרו ... ורבו ... ומלאו (את) הארץ'",
+"to": [
+"Gen.1.28a"
+]
+},
+{
+"ref": "Gen.50.26",
+"type": "back_reference",
+"note": "'וימת יוסף' resumes the death of Joseph",
+"to": [
+"Gen.50.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּרָה",
+"gloss": "be fruitful"
+},
+{
+"lemma": "שָׁרַץ",
+"gloss": "swarm"
+},
+{
+"lemma": "עָצַם",
+"gloss": "be mighty"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Exod.1.8a",
+"ref": "Exod.1.8",
+"end": "Exod.1.8",
+"heb": "וַיָּקָם מֶלֶךְ־חָדָשׁ עַל־מִצְרָיִם אֲשֶׁר לֹא־יָדַע אֶת־יוֹסֵף",
+"gloss": "And a new king arose over Egypt who did not know Joseph",
+"claim": "The narrator states that a new king arose over Egypt who did not know Joseph.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian king lists and dynastic transitions of the New Kingdom (no king is named)",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ",
+"gloss": "king"
+},
+{
+"lemma": "חָדָשׁ",
+"gloss": "new"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Exod.1.9a",
+"ref": "Exod.1.9",
+"end": "Exod.1.10",
+"heb": "הִנֵּה עַם בְּנֵי יִשְׂרָאֵל רַב וְעָצוּם מִמֶּנּוּ … הָבָה נִתְחַכְּמָה לוֹ פֶּן־יִרְבֶּה",
+"gloss": "Behold, the people of the sons of Israel is more numerous and mightier than we … Come, let us deal wisely with it lest it multiply",
+"claim": "The king of Egypt tells his people that the people of Israel is more numerous and mightier than the Egyptians and proposes to deal shrewdly with it lest it multiply, join enemies in war and go up from the land.",
+"speaker": {
+"type": "human",
+"name": "the king of Egypt",
+"mediator": null
+},
+"addressee": "his people (the Egyptians)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יִרְבֶּה",
+"gloss": "lest it multiply",
+"class": "negative_purpose",
+"who": "the king of Egypt"
+}
+],
+"priority": {
+"heb": "רַב וְעָצוּם מִמֶּנּוּ",
+"note": "the king ranks Israel as more numerous and mightier than Egypt (comparative min)",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "רַב",
+"gloss": "numerous"
+},
+{
+"lemma": "עָצוּם",
+"gloss": "mighty"
+},
+{
+"lemma": "חָכַם",
+"gloss": "deal shrewdly"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Exod.1.11a",
+"ref": "Exod.1.11",
+"end": "Exod.1.11",
+"heb": "וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים לְמַעַן עַנֹּתוֹ בְּסִבְלֹתָם וַיִּבֶן עָרֵי מִסְכְּנוֹת לְפַרְעֹה אֶת־פִּתֹם וְאֶת־רַעַמְסֵס",
+"gloss": "And they set over it chiefs of forced labor in order to afflict it with their burdens, and it built store-cities for Pharaoh, Pithom and Raamses",
+"claim": "The narrator states that the Egyptians set taskmasters over Israel in order to afflict it with burdens, and that Israel built the store-cities Pithom and Raamses for Pharaoh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן עַנֹּתוֹ בְּסִבְלֹתָם",
+"gloss": "in order to afflict it with their burdens",
+"class": "purpose",
+"who": "the Egyptians"
+}
+],
+"links": [
+{
+"ref": "Gen.15.13",
+"type": "callback",
+"note": "shares the verb 'ענו' (afflict) predicted of Abram's offspring in a foreign land",
+"to": [
+"Gen.15.12a"
+]
+}
+],
+"metaCandidate": "Location and date of Pithom (Tell el-Maskhuta / Tell er-Retaba) and Raamses (Pi-Ramesses, Qantir); Egyptian corvée (mas) labour",
+"meta": [
+{
+"key": "pi_ramesses",
+"relation": "corroborates",
+"note": "Pi-Ramesses at Qantir was built by Ramesses II in the 13th century BCE, corroborating Raamses as a royal Delta city of that period; Papyrus Leiden I 348 mentions 'apiru hauling stone for its construction. The witness bears on dating the tradition to the 13th century or later and does not attest Israelite labour.",
+"basis": "direct",
+"uncertain": false,
+"name": "Pi-Ramesses (Qantir)",
+"tier": 2
+},
+{
+"key": "pithom_wadi_tumilat",
+"relation": "corroborates",
+"note": "Per-Atum is attested in Ramesside texts (e.g. Papyrus Anastasi VI) in the Wadi Tumilat, corroborating the toponym. Tell el-Maskhuta, often identified as Pithom, shows no New Kingdom occupation before the 7th century, while Tell el-Retabeh has Ramesside remains; the identification is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Pithom and the Wadi Tumilat (Tell el-Maskhuta, Tell er-Retaba, Tjeku)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מַס",
+"gloss": "forced labour"
+},
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "סִבְלָה",
+"gloss": "burden"
+},
+{
+"lemma": "מִסְכְּנוֹת",
+"gloss": "store-cities"
+}
+]
+},
+{
+"id": "Exod.1.12a",
+"ref": "Exod.1.12",
+"end": "Exod.1.14",
+"heb": "וְכַאֲשֶׁר יְעַנּוּ אֹתוֹ כֵּן יִרְבֶּה וְכֵן יִפְרֹץ וַיָּקֻצוּ מִפְּנֵי בְּנֵי יִשְׂרָאֵל … וַיְמָרְרוּ אֶת־חַיֵּיהֶם בַּעֲבֹדָה קָשָׁה בְּחֹמֶר וּבִלְבֵנִים",
+"gloss": "And as they afflicted it, so it multiplied and so it broke out, and they dreaded the sons of Israel … and they made their lives bitter with hard labor, in mortar and in bricks",
+"claim": "The narrator states that the more Israel was afflicted the more it multiplied, that the Egyptians dreaded Israel and made them serve with rigor in mortar, bricks and field work.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian depictions of foreign brickmakers (tomb of Rekhmire, TT100); brick-production records",
+"meta": [
+{
+"key": "rekhmire",
+"relation": "corroborates",
+"note": "The tomb of Rekhmire (TT 100) depicts foreign captives making bricks under overseers with rods, corroborating foreign forced labour in brickmaking in 15th-century Egypt. Israelites are not identified.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tomb of Rekhmire (TT 100) and the Duties of the Vizier",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "קוּץ",
+"gloss": "dread"
+},
+{
+"lemma": "פֶּרֶךְ",
+"gloss": "rigour"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "labour"
+}
+]
+},
+{
+"id": "Exod.1.15a",
+"ref": "Exod.1.15",
+"end": "Exod.1.16",
+"heb": "בְּיַלֶּדְכֶן אֶת־הָעִבְרִיּוֹת וּרְאִיתֶן עַל־הָאָבְנָיִם אִם־בֵּן הוּא וַהֲמִתֶּן אֹתוֹ וְאִם־בַּת הִיא וָחָיָה",
+"gloss": "When you deliver the Hebrew women and see upon the two stones: if it is a son, you shall kill him, and if a daughter, she shall live",
+"claim": "The king of Egypt orders the Hebrew midwives, named Shiphrah and Puah, to kill male infants at birth and to let females live.",
+"speaker": {
+"type": "human",
+"name": "the king of Egypt",
+"mediator": null
+},
+"addressee": "the Hebrew midwives Shiphrah and Puah",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"metaCandidate": "Shiphrah attested as a Northwest Semitic female name (Brooklyn Papyrus 35.1446 slave list)",
+"flag": {
+"reason": "'הָאָבְנָיִם' (dual 'two stones', likely a birthing stool) is a rare word; also 'midwives of the Hebrews' may be Hebrew midwives or midwives to the Hebrews"
+},
+"meta": [
+{
+"key": "papyrus_brooklyn",
+"relation": "corroborates",
+"note": "Papyrus Brooklyn 35.1446 records the name Shiphrah (Spr) among Asiatic servants, corroborating it as a Northwest Semitic woman's name in Egypt in the late Middle Kingdom. The midwives and the royal order are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Papyrus Brooklyn 35.1446",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מְיַלֶּדֶת",
+"gloss": "midwife"
+},
+{
+"lemma": "אָבְנַיִם",
+"gloss": "birthstool"
+},
+{
+"lemma": "מוּת",
+"gloss": "kill"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "Exod.1.17a",
+"ref": "Exod.1.17",
+"end": "Exod.1.17",
+"heb": "וַתִּירֶאןָ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים וְלֹא עָשׂוּ כַּאֲשֶׁר דִּבֶּר אֲלֵיהֶן מֶלֶךְ מִצְרָיִם וַתְּחַיֶּיןָ אֶת־הַיְלָדִים",
+"gloss": "And the midwives feared God and did not do as the king of Egypt had spoken to them, and they let the boys live",
+"claim": "The narrator states that the midwives feared God, did not obey the king, and kept the male children alive.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "מְיַלֶּדֶת",
+"gloss": "midwife"
+},
+{
+"lemma": "חָיָה",
+"gloss": "let live"
+}
+]
+},
+{
+"id": "Exod.1.18a",
+"ref": "Exod.1.18",
+"end": "Exod.1.19",
+"heb": "כִּי לֹא כַנָּשִׁים הַמִּצְרִיֹּת הָעִבְרִיֹּת כִּי־חָיוֹת הֵנָּה בְּטֶרֶם תָּבוֹא אֲלֵהֶן הַמְיַלֶּדֶת וְיָלָדוּ",
+"gloss": "For not like the Egyptian women are the Hebrew women, for they are lively; before the midwife comes to them they have given birth",
+"claim": "Questioned by the king, the midwives tell Pharaoh that Hebrew women are not like Egyptian women but are vigorous and give birth before the midwife arrives.",
+"speaker": {
+"type": "human",
+"name": "the midwives",
+"mediator": null
+},
+"addressee": "Pharaoh, king of Egypt",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'חָיוֹת' may mean 'lively/vigorous' or 'like animals'; the text does not state whether the midwives' account is true"
+},
+"keyTerms": [
+{
+"lemma": "חָיֶה",
+"gloss": "vigorous"
+},
+{
+"lemma": "מְיַלֶּדֶת",
+"gloss": "midwife"
+},
+{
+"lemma": "יָלַד",
+"gloss": "give birth"
+}
+]
+},
+{
+"id": "Exod.1.20a",
+"ref": "Exod.1.20",
+"end": "Exod.1.21",
+"heb": "וַיֵּיטֶב אֱלֹהִים לַמְיַלְּדֹת וַיִּרֶב הָעָם וַיַּעַצְמוּ מְאֹד … וַיְהִי כִּי־יָרְאוּ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים וַיַּעַשׂ לָהֶם בָּתִּים",
+"gloss": "And God did good to the midwives, and the people multiplied and became very mighty … And it was, because the midwives feared God, that he made for them houses",
+"claim": "The narrator states that God dealt well with the midwives and the people multiplied, and that because the midwives feared God he made households for them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "וַיְהִי כִּי־יָרְאוּ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים",
+"gloss": "because the midwives feared God",
+"class": "causal",
+"who": "God"
+}
+],
+"flag": {
+"reason": "subject of 'וַיַּעַשׂ' (God or Pharaoh) and referent of masculine 'לָהֶם' are not explicit"
+},
+"keyTerms": [
+{
+"lemma": "יָטַב",
+"gloss": "deal well"
+},
+{
+"lemma": "בַּיִת",
+"gloss": "household"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+}
+]
+},
+{
+"id": "Exod.1.22a",
+"ref": "Exod.1.22",
+"end": "Exod.1.22",
+"heb": "וַיְצַו פַּרְעֹה לְכָל־עַמּוֹ לֵאמֹר כָּל־הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ וְכָל־הַבַּת תְּחַיּוּן",
+"gloss": "And Pharaoh commanded all his people, saying: Every son that is born you shall cast into the Nile, and every daughter you shall let live",
+"claim": "Pharaoh commands all his people to throw every newborn son into the Nile and to let every daughter live.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "all his people",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"divergence": "SP, LXX and Targums are known to add 'to the Hebrews' after 'that is born' (unverified)",
+"flag": {
+"reason": "known textual plus 'to the Hebrews'"
+},
+"keyTerms": [
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+},
+{
+"lemma": "שָׁלַךְ",
+"gloss": "throw"
+},
+{
+"lemma": "צָוָה",
+"gloss": "command"
+}
+]
+},
+{
+"id": "Exod.2.1a",
+"ref": "Exod.2.1",
+"end": "Exod.2.2",
+"heb": "וַיֵּלֶךְ אִישׁ מִבֵּית לֵוִי וַיִּקַּח אֶת־בַּת־לֵוִי … וַתַּהַר הָאִשָּׁה וַתֵּלֶד בֵּן וַתֵּרֶא אֹתוֹ כִּי־טוֹב הוּא וַתִּצְפְּנֵהוּ שְׁלֹשָׁה יְרָחִים",
+"gloss": "And a man from the house of Levi went and took a daughter of Levi; and the woman conceived and bore a son, and she saw him that he was good, and she hid him three months",
+"claim": "The narrator states that a Levite man married a Levite woman, who bore a son, saw that he was good, and hid him three months.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.1.4",
+"type": "formula",
+"note": "shares 'וירא ... כי טוב'",
+"to": [
+"Gen.1.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "הָרָה",
+"gloss": "conceive"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+},
+{
+"lemma": "צָפַן",
+"gloss": "hide"
+}
+]
+},
+{
+"id": "Exod.2.3a",
+"ref": "Exod.2.3",
+"end": "Exod.2.4",
+"heb": "וַתִּקַּח־לוֹ תֵּבַת גֹּמֶא וַתַּחְמְרָה בַחֵמָר וּבַזָּפֶת וַתָּשֶׂם בָּהּ אֶת־הַיֶּלֶד וַתָּשֶׂם בַּסּוּף עַל־שְׂפַת הַיְאֹר",
+"gloss": "and she took for him an ark of papyrus and daubed it with bitumen and with pitch, and put the child in it and put it among the reeds at the bank of the Nile",
+"claim": "The narrator states that when she could no longer hide him, the mother placed the child in a papyrus ark sealed with bitumen and pitch among the reeds of the Nile, and his sister stood at a distance to see what would happen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.6.14",
+"type": "callback",
+"note": "the rare word 'תֵּבָה' (ark) is used only here and of Noah's ark",
+"to": [
+"Gen.6.14a"
+]
+}
+],
+"metaCandidate": "Sargon of Akkad birth legend (infant set in a reed basket sealed with bitumen on the river)",
+"meta": [
+{
+"key": "sargon_birth_legend",
+"relation": "corroborates",
+"note": "The Sargon Birth Legend (Neo-Assyrian copies) has Sargon placed by his mother in a reed basket sealed with bitumen and set on the river, corroborating this literary motif; that is the extent of it. Whether Exodus 2 depends on it is debated.",
+"basis": "direct",
+"uncertain": false,
+"name": "Sargon of Akkad Birth Legend",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "תֵּבָה",
+"gloss": "ark, basket"
+},
+{
+"lemma": "גֹּמֶא",
+"gloss": "papyrus"
+},
+{
+"lemma": "זֶפֶת",
+"gloss": "pitch"
+},
+{
+"lemma": "סוּף",
+"gloss": "reeds"
+}
+]
+},
+{
+"id": "Exod.2.5a",
+"ref": "Exod.2.5",
+"end": "Exod.2.6",
+"heb": "וַתִּפְתַּח וַתִּרְאֵהוּ אֶת־הַיֶּלֶד וְהִנֵּה־נַעַר בֹּכֶה וַתַּחְמֹל עָלָיו וַתֹּאמֶר מִיַּלְדֵי הָעִבְרִים זֶה",
+"gloss": "And she opened and saw him, the child, and behold, a boy weeping; and she had pity on him and said: This is one of the children of the Hebrews",
+"claim": "The narrator states that Pharaoh's daughter, coming to bathe, found the ark, pitied the weeping boy, and recognised him as a Hebrew child.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "רָחַץ",
+"gloss": "bathe"
+},
+{
+"lemma": "חָמַל",
+"gloss": "pity"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "Exod.2.7a",
+"ref": "Exod.2.7",
+"end": "Exod.2.9",
+"heb": "וַתֹּאמֶר לָהּ בַּת־פַּרְעֹה הֵילִיכִי אֶת־הַיֶּלֶד הַזֶּה וְהֵינִקִהוּ לִי וַאֲנִי אֶתֵּן אֶת־שְׂכָרֵךְ",
+"gloss": "And Pharaoh's daughter said to her: Take this child and nurse him for me, and I will give your wages",
+"claim": "The narrator states that the child's sister offered to fetch a Hebrew nurse, called the child's mother, and that Pharaoh's daughter hired her to nurse the child.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "יָנַק",
+"gloss": "nurse"
+},
+{
+"lemma": "מֵינֶקֶת",
+"gloss": "nurse"
+},
+{
+"lemma": "שָׂכָר",
+"gloss": "wages"
+}
+]
+},
+{
+"id": "Exod.2.10a",
+"ref": "Exod.2.10",
+"end": "Exod.2.10",
+"heb": "וַיִגְדַּל הַיֶּלֶד וַתְּבִאֵהוּ לְבַת־פַּרְעֹה וַיְהִי־לָהּ לְבֵן וַתִּקְרָא שְׁמוֹ מֹשֶׁה וַתֹּאמֶר כִּי מִן־הַמַּיִם מְשִׁיתִהוּ",
+"gloss": "And the child grew and she brought him to Pharaoh's daughter and he became her son, and she called his name Moses and said: For from the water I drew him",
+"claim": "The narrator states that the child became the son of Pharaoh's daughter, who named him Moses, explaining the name by 'I drew him from the water'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with naming etiology",
+"criterion": "wayyiqtol chain ending in name-giving with ki-explanation"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian name element ms(i) 'born of' in royal and private names (e.g. Ramesses, Thutmose)",
+"flag": {
+"reason": "the Egyptian princess explains the name with the Hebrew verb משה; the form 'מֹשֶׁה' is active ('drawer'), not passive"
+},
+"keyTerms": [
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "מֹשֶׁה",
+"gloss": "Moses"
+},
+{
+"lemma": "מָשָׁה",
+"gloss": "draw out"
+}
+]
+},
+{
+"id": "Exod.2.11a",
+"ref": "Exod.2.11",
+"end": "Exod.2.12",
+"heb": "וַיַּרְא אִישׁ מִצְרִי מַכֶּה אִישׁ־עִבְרִי מֵאֶחָיו … וַיַּךְ אֶת־הַמִּצְרִי וַיִּטְמְנֵהוּ בַּחוֹל",
+"gloss": "and he saw an Egyptian man striking a Hebrew man of his brothers … and he struck the Egyptian and hid him in the sand",
+"claim": "The narrator states that the grown Moses went out to his brothers, saw their burdens, saw an Egyptian striking a Hebrew, looked around, killed the Egyptian and hid him in the sand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "סִבְלָה",
+"gloss": "burden"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "טָמַן",
+"gloss": "hide"
+},
+{
+"lemma": "חוֹל",
+"gloss": "sand"
+}
+]
+},
+{
+"id": "Exod.2.13a",
+"ref": "Exod.2.13",
+"end": "Exod.2.13",
+"heb": "וַיֹּאמֶר לָרָשָׁע לָמָּה תַכֶּה רֵעֶךָ",
+"gloss": "And he said to the wicked one: Why do you strike your fellow?",
+"claim": "The narrator states that on the next day Moses found two Hebrews fighting and asked the one in the wrong, whom the narrator calls 'the wicked one', why he struck his fellow.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "רָשָׁע",
+"gloss": "wicked"
+},
+{
+"lemma": "נָצָה",
+"gloss": "fight"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "fellow"
+}
+]
+},
+{
+"id": "Exod.2.14a",
+"ref": "Exod.2.14",
+"end": "Exod.2.14",
+"heb": "מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ הַלְהָרְגֵנִי אַתָּה אֹמֵר כַּאֲשֶׁר הָרַגְתָּ אֶת־הַמִּצְרִי וַיִּירָא מֹשֶׁה וַיֹּאמַר אָכֵן נוֹדַע הַדָּבָר",
+"gloss": "Who set you as a man, prince and judge over us? Is it to kill me you are saying, as you killed the Egyptian? And Moses feared and said: Surely the matter is known",
+"claim": "The Hebrew man in the wrong challenges Moses' authority as prince and judge and asks whether he intends to kill him as he killed the Egyptian; Moses fears and says that the matter is known.",
+"speaker": {
+"type": "human",
+"name": "the Hebrew man in the wrong",
+"mediator": null
+},
+"addressee": "Moses",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "the Hebrew man in the wrong",
+"ref": "Exod.2.13",
+"note": "the narrator designates this speaker 'הָרָשָׁע' (the wicked / guilty one)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "שַׂר",
+"gloss": "prince"
+},
+{
+"lemma": "שֹׁפֵט",
+"gloss": "judge"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Exod.2.15a",
+"ref": "Exod.2.15",
+"end": "Exod.2.15",
+"heb": "וַיִּשְׁמַע פַּרְעֹה אֶת־הַדָּבָר הַזֶּה וַיְבַקֵּשׁ לַהֲרֹג אֶת־מֹשֶׁה וַיִּבְרַח מֹשֶׁה מִפְּנֵי פַרְעֹה וַיֵּשֶׁב בְּאֶרֶץ־מִדְיָן",
+"gloss": "And Pharaoh heard this matter and sought to kill Moses, and Moses fled from before Pharaoh and dwelt in the land of Midian",
+"claim": "The narrator states that Pharaoh sought to kill Moses, who fled to the land of Midian and sat by a well.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt; Midian",
+"metaCandidate": "Location of Midian (northwest Arabia; Qurayyah ware)",
+"meta": [
+{
+"key": "qurayyah",
+"relation": "corroborates",
+"note": "Qurayyah ware of the 13th-12th centuries attests a settled culture in north-west Arabia often identified with Midian, corroborating the existence of a people in that region in the period. The identification is inferential and Moses' flight is not attested.",
+"basis": "inference",
+"uncertain": true,
+"name": "Qurayyah and Qurayyah (Midianite) painted ware",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "בְּאֵר",
+"gloss": "well"
+}
+]
+},
+{
+"id": "Exod.2.16a",
+"ref": "Exod.2.16",
+"end": "Exod.2.20",
+"heb": "וּלְכֹהֵן מִדְיָן שֶׁבַע בָּנוֹת … וַתֹּאמַרְןָ אִישׁ מִצְרִי הִצִּילָנוּ מִיַּד הָרֹעִים",
+"gloss": "And the priest of Midian had seven daughters … And they said: An Egyptian man delivered us from the hand of the shepherds",
+"claim": "The narrator states that Moses rescued the seven daughters of the priest of Midian from shepherds and watered their flock; the daughters report to their father Reuel that an Egyptian man delivered them, and he invites Moses to eat.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Midian",
+"flag": {
+"reason": "the priest of Midian is named Reuel here, Jethro in 3.1 and 18.1, and Jether in 4.18"
+},
+"keyTerms": [
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "נָצַל",
+"gloss": "rescue"
+},
+{
+"lemma": "רֹעֶה",
+"gloss": "shepherd"
+},
+{
+"lemma": "שָׁקָה",
+"gloss": "water"
+}
+]
+},
+{
+"id": "Exod.2.21a",
+"ref": "Exod.2.21",
+"end": "Exod.2.22",
+"heb": "וַיִּתֵּן אֶת־צִפֹּרָה בִתּוֹ לְמֹשֶׁה … וַתֵּלֶד בֵּן וַיִּקְרָא אֶת־שְׁמוֹ גֵּרְשֹׁם כִּי אָמַר גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה",
+"gloss": "and he gave Zipporah his daughter to Moses … And she bore a son and he called his name Gershom, for he said: A sojourner I have been in a foreign land",
+"claim": "The narrator states that Moses agreed to dwell with the man, married his daughter Zipporah, and named their son Gershom, explaining 'I have been a sojourner in a foreign land'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with naming etiology",
+"criterion": "wayyiqtol chain ending in name-giving with ki-amar explanation"
+},
+"setting": "Midian",
+"links": [
+{
+"ref": "Exod.18.3",
+"type": "repetition",
+"note": "verbatim 'גרשם כי אמר גר הייתי בארץ נכריה'",
+"to": [
+"Exod.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+},
+{
+"lemma": "גֵּרְשֹׁם",
+"gloss": "Gershom"
+},
+{
+"lemma": "יָשַׁב",
+"gloss": "dwell"
+}
+]
+},
+{
+"id": "Exod.2.23a",
+"ref": "Exod.2.23",
+"end": "Exod.2.25",
+"heb": "וַיִּשְׁמַע אֱלֹהִים אֶת־נַאֲקָתָם וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ אֶת־אַבְרָהָם אֶת־יִצְחָק וְאֶת־יַעֲקֹב … וַיַּרְא אֱלֹהִים אֶת־בְּנֵי יִשְׂרָאֵל וַיֵּדַע אֱלֹהִים",
+"gloss": "And God heard their groaning, and God remembered his covenant with Abraham, with Isaac and with Jacob; and God saw the sons of Israel, and God knew",
+"claim": "The narrator states that after the king of Egypt died, Israel groaned and cried out from the labor, their cry went up to God, and God heard, remembered his covenant with Abraham, Isaac and Jacob, saw Israel and knew.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.5",
+"type": "repetition",
+"note": "shares 'נאקת/נאקתם' and 'ואזכר/ויזכר ... בריתי/בריתו'",
+"to": [
+"Exod.6.4a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "back_reference",
+"note": "the covenant with Abraham, Isaac and Jacob",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"divergence": "LXX is known to read 'and he was made known to them' for 'וַיֵּדַע אֱלֹהִים' (unverified)",
+"flag": {
+"reason": "'וַיֵּדַע אֱלֹהִים' has no object; meaning elliptical"
+},
+"keyTerms": [
+{
+"lemma": "נְאָקָה",
+"gloss": "groaning"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "bondage"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.2.23a -> Exod.6.5: נאקתם",
+"link_words_not_in_target: Exod.2.23a -> Exod.6.5: ויזכר",
+"link_words_not_in_target: Exod.2.23a -> Exod.6.5: בריתו"
+]
+},
+{
+"id": "Exod.3.1a",
+"ref": "Exod.3.1",
+"end": "Exod.3.1",
+"heb": "וּמֹשֶׁה הָיָה רֹעֶה אֶת־צֹאן יִתְרוֹ חֹתְנוֹ כֹּהֵן מִדְיָן וַיִּנְהַג אֶת־הַצֹּאן אַחַר הַמִּדְבָּר וַיָּבֹא אֶל־הַר הָאֱלֹהִים חֹרֵבָה",
+"gloss": "And Moses was shepherding the flock of Jethro his father-in-law, priest of Midian, and he led the flock behind the wilderness and came to the mountain of God, to Horeb",
+"claim": "The narrator states that Moses, shepherding Jethro's flock, came to the mountain of God, Horeb.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"metaCandidate": "Location of Horeb / mountain of God (Sinai peninsula or northwest Arabia)",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "shepherd"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "חֹרֵב",
+"gloss": "Horeb"
+}
+]
+},
+{
+"id": "Exod.3.2a",
+"ref": "Exod.3.2",
+"end": "Exod.3.3",
+"heb": "וַיֵּרָא מַלְאַךְ יְהֹוָה אֵלָיו בְּלַבַּת־אֵשׁ מִתּוֹךְ הַסְּנֶה וַיַּרְא וְהִנֵּה הַסְּנֶה בֹּעֵר בָּאֵשׁ וְהַסְּנֶה אֵינֶנּוּ אֻכָּל",
+"gloss": "And the messenger of YHWH appeared to him in a flame of fire from the midst of the bush, and he saw, and behold, the bush was burning with fire and the bush was not consumed",
+"claim": "The narrator states that the messenger of YHWH appeared to Moses in a flame of fire from a bush that burned without being consumed, and Moses turned aside to see the great sight.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"flag": {
+"reason": "the one appearing is called 'messenger of YHWH' (3.2), 'YHWH' and 'Elohim' (3.4); relation not specified"
+},
+"keyTerms": [
+{
+"lemma": "לַבָּה",
+"gloss": "flame"
+},
+{
+"lemma": "סְנֶה",
+"gloss": "bush"
+},
+{
+"lemma": "בָּעַר",
+"gloss": "burn"
+},
+{
+"lemma": "אֻכָּל",
+"gloss": "be consumed"
+}
+]
+},
+{
+"id": "Exod.3.4a",
+"ref": "Exod.3.4",
+"end": "Exod.3.5",
+"heb": "אַל־תִּקְרַב הֲלֹם שַׁל־נְעָלֶיךָ מֵעַל רַגְלֶיךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת־קֹדֶשׁ הוּא",
+"gloss": "Do not come near here; take off your sandals from your feet, for the place on which you are standing is holy ground",
+"claim": "God calls Moses from the bush and tells him not to come near and to remove his sandals because the place where he stands is holy ground.",
+"speaker": {
+"type": "god",
+"name": "YHWH/Elohim",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת־קֹדֶשׁ הוּא",
+"gloss": "for the place on which you stand is holy ground",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Josh.5.15",
+"type": "repetition",
+"note": "near-verbatim 'של נעלך מעל רגלך כי המקום אשר אתה עמד עליו קדש הוא'",
+"to": [
+"Josh.5.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+},
+{
+"lemma": "נַעַל",
+"gloss": "sandal"
+},
+{
+"lemma": "אֲדָמָה",
+"gloss": "ground"
+}
+]
+},
+{
+"id": "Exod.3.6a",
+"ref": "Exod.3.6",
+"end": "Exod.3.6",
+"heb": "אָנֹכִי אֱלֹהֵי אָבִיךָ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב וַיַּסְתֵּר מֹשֶׁה פָּנָיו כִּי יָרֵא מֵהַבִּיט אֶל־הָאֱלֹהִים",
+"gloss": "I am the God of your father, the God of Abraham, the God of Isaac and the God of Jacob; and Moses hid his face, for he was afraid to look at God",
+"claim": "God identifies himself to Moses as the God of his father, of Abraham, Isaac and Jacob; the narrator states that Moses hid his face because he feared to look at God.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Gen.26.24",
+"type": "formula",
+"note": "self-identification 'אנכי אלהי אברהם אביך'",
+"to": [
+"Gen.26.23a"
+]
+},
+{
+"ref": "Gen.28.13",
+"type": "formula",
+"note": "self-identification 'אני יהוה אלהי אברהם אביך ואלהי יצחק'",
+"to": [
+"Gen.28.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סָתַר",
+"gloss": "hide"
+},
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אָב",
+"gloss": "father"
+}
+]
+},
+{
+"id": "Exod.3.7a",
+"ref": "Exod.3.7",
+"end": "Exod.3.9",
+"heb": "רָאֹה רָאִיתִי אֶת־עֳנִי עַמִּי … כִּי יָדַעְתִּי אֶת־מַכְאֹבָיו … וָאֵרֵד לְהַצִּילוֹ מִיַּד מִצְרַיִם וּלְהַעֲלֹתוֹ … אֶל־אֶרֶץ זָבַת חָלָב וּדְבָשׁ",
+"gloss": "Seeing I have seen the affliction of my people … for I know its pains … and I have come down to deliver it from the hand of Egypt and to bring it up … to a land flowing with milk and honey",
+"claim": "YHWH declares that he has seen the affliction of his people, heard their cry, knows their pains, and has come down to deliver them from Egypt and bring them to a good, broad land flowing with milk and honey, the place of the Canaanite, Hittite, Amorite, Perizzite, Hivite and Jebusite.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "וָאֵרֵד לְהַצִּילוֹ מִיַּד מִצְרַיִם וּלְהַעֲלֹתוֹ",
+"gloss": "and I have come down to deliver it ... and to bring it up",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.3.17",
+"type": "repetition",
+"note": "shares the six-people list and 'ארץ זבת חלב ודבש'",
+"to": [
+"Exod.3.16a"
+]
+},
+{
+"ref": "Gen.15.20",
+"type": "repetition",
+"note": "shares the peoples list (Hittite, Perizzite, Amorite, Canaanite, Jebusite)",
+"to": [
+"Gen.15.17a"
+]
+},
+{
+"ref": "Exod.2.24",
+"type": "back_reference",
+"note": "God's seeing and hearing the cry",
+"to": [
+"Exod.2.23a"
+]
+}
+],
+"metaCandidate": "Canaanite, Hittite, Amorite, Perizzite, Hivite and Jebusite as population groups in Late Bronze Age records (Amarna letters, Hittite and Egyptian sources)",
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "The Amarna letters attest Canaan (Kinahhi), Amurru (cf. Amorite) and Jerusalem (Urusalim), corroborating several of the names of the land's inhabitants in the 14th century. Perizzites, Hivites and Jebusites as peoples are not attested, and Hatti refers to the Anatolian kingdom rather than a Canaanite population.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "צְעָקָה",
+"gloss": "cry"
+},
+{
+"lemma": "מַכְאוֹב",
+"gloss": "pain"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Exod.3.10a",
+"ref": "Exod.3.10",
+"end": "Exod.3.10",
+"heb": "וְעַתָּה לְכָה וְאֶשְׁלָחֲךָ אֶל־פַּרְעֹה וְהוֹצֵא אֶת־עַמִּי בְנֵי־יִשְׂרָאֵל מִמִּצְרָיִם",
+"gloss": "And now go, and I will send you to Pharaoh, and bring out my people the sons of Israel from Egypt",
+"claim": "God commissions Moses, sending him to Pharaoh to bring his people Israel out of Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+},
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+},
+{
+"lemma": "עַם",
+"gloss": "people"
+}
+]
+},
+{
+"id": "Exod.3.11a",
+"ref": "Exod.3.11",
+"end": "Exod.3.11",
+"heb": "מִי אָנֹכִי כִּי אֵלֵךְ אֶל־פַּרְעֹה",
+"gloss": "Who am I that I should go to Pharaoh",
+"claim": "Moses asks God who he is that he should go to Pharaoh and bring Israel out of Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "מִי",
+"gloss": "who"
+},
+{
+"lemma": "הָלַךְ",
+"gloss": "go"
+}
+]
+},
+{
+"id": "Exod.3.12a",
+"ref": "Exod.3.12",
+"end": "Exod.3.12",
+"heb": "כִּי־אֶהְיֶה עִמָּךְ וְזֶה־לְּךָ הָאוֹת כִּי אָנֹכִי שְׁלַחְתִּיךָ בְּהוֹצִיאֲךָ אֶת־הָעָם מִמִּצְרַיִם תַּעַבְדוּן אֶת־הָאֱלֹהִים עַל הָהָר הַזֶּה",
+"gloss": "For I will be with you, and this is the sign for you that I have sent you: when you bring the people out of Egypt you will serve God on this mountain",
+"claim": "God answers that he will be with Moses and gives as the sign of his sending that, after bringing the people out, they will serve God on this mountain.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.3.14",
+"type": "repetition",
+"note": "shares the first-person form 'אֶהְיֶה'",
+"to": [
+"Exod.3.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Exod.3.13a",
+"ref": "Exod.3.13",
+"end": "Exod.3.14",
+"heb": "אֶהְיֶה אֲשֶׁר אֶהְיֶה וַיֹּאמֶר כֹּה תֹאמַר לִבְנֵי יִשְׂרָאֵל אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם",
+"gloss": "I will be who I will be … Thus you shall say to the sons of Israel: 'I will be' has sent me to you",
+"claim": "When Moses asks what to answer if Israel asks the name of the God of their fathers, God says 'Ehyeh asher ehyeh' and tells him to say 'Ehyeh has sent me to you'.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"flag": {
+"reason": "meaning and tense of 'אֶהְיֶה אֲשֶׁר אֶהְיֶה' (I will be what I will be / I am who I am) are not determinable from syntax alone"
+},
+"keyTerms": [
+{
+"lemma": "אֶהְיֶה",
+"gloss": "I will be"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Exod.3.15a",
+"ref": "Exod.3.15",
+"end": "Exod.3.15",
+"heb": "יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם … שְׁלָחַנִי אֲלֵיכֶם זֶה־שְּׁמִי לְעֹלָם וְזֶה זִכְרִי לְדֹר דֹּר",
+"gloss": "YHWH, the God of your fathers … has sent me to you; this is my name forever and this my remembrance for generation and generation",
+"claim": "God tells Moses to say that YHWH, God of their fathers, God of Abraham, Isaac and Jacob, has sent him, and declares that this is his name forever and his memorial for all generations.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Moses (for the sons of Israel)",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.3.6",
+"type": "repetition",
+"note": "shares 'אלהי אברהם אלהי יצחק ואלהי יעקב'",
+"to": [
+"Exod.3.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יְהוָה",
+"gloss": "YHWH"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "זֵכֶר",
+"gloss": "memorial"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Exod.3.16a",
+"ref": "Exod.3.16",
+"end": "Exod.3.17",
+"heb": "יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם נִרְאָה אֵלַי … פָּקֹד פָּקַדְתִּי אֶתְכֶם וְאֶת־הֶעָשׂוּי לָכֶם בְּמִצְרָיִם",
+"gloss": "YHWH the God of your fathers has appeared to me … visiting I have visited you and what is done to you in Egypt",
+"claim": "God instructs Moses to tell the elders that YHWH appeared to him and said he has surely visited them and will bring them up from the affliction of Egypt to the land of the Canaanites, a land flowing with milk and honey.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for the elders of Israel)",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Gen.50.24",
+"type": "callback",
+"note": "Joseph's 'פקד יפקד אלהים אתכם' echoed by 'פָּקֹד פָּקַדְתִּי'",
+"to": [
+"Gen.50.24a"
+]
+},
+{
+"ref": "Exod.4.31",
+"type": "fulfillment",
+"note": "'כי פקד יהוה את בני ישראל'",
+"to": [
+"Exod.4.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+}
+]
+},
+{
+"id": "Exod.3.18a",
+"ref": "Exod.3.18",
+"end": "Exod.3.18",
+"heb": "יְהוָה אֱלֹהֵי הָעִבְרִיִּים נִקְרָה עָלֵינוּ וְעַתָּה נֵלֲכָה־נָּא דֶּרֶךְ שְׁלֹשֶׁת יָמִים בַּמִּדְבָּר וְנִזְבְּחָה לַיהוָה אֱלֹהֵינוּ",
+"gloss": "YHWH the God of the Hebrews has met with us; and now, let us go a three days' journey in the wilderness that we may sacrifice to YHWH our God",
+"claim": "God predicts that the elders will listen and tells Moses and the elders to say to the king of Egypt that YHWH the God of the Hebrews met them and to request a three-day journey to sacrifice in the wilderness.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.5.3",
+"type": "repetition",
+"note": "near-verbatim 'אלהי העברים נקרא עלינו נלכה נא דרך שלשת ימים במדבר ונזבחה'",
+"to": [
+"Exod.5.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "קָרָה",
+"gloss": "meet"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "Exod.3.19a",
+"ref": "Exod.3.19",
+"end": "Exod.3.20",
+"heb": "וַאֲנִי יָדַעְתִּי כִּי לֹא־יִתֵּן אֶתְכֶם מֶלֶךְ מִצְרַיִם לַהֲלֹךְ וְלֹא בְּיָד חֲזָקָה … וְשָׁלַחְתִּי אֶת־יָדִי וְהִכֵּיתִי אֶת־מִצְרַיִם בְּכֹל נִפְלְאֹתַי … וְאַחֲרֵי־כֵן יְשַׁלַּח אֶתְכֶם",
+"gloss": "And I know that the king of Egypt will not give you to go, and not by a strong hand; and I will send my hand and strike Egypt with all my wonders … and after that he will send you",
+"claim": "God declares that he knows the king of Egypt will not let them go, and that he will stretch out his hand and strike Egypt with all his wonders, after which the king will send them out.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"divergence": "LXX is known to read 'except by a strong hand' for 'וְלֹא בְּיָד חֲזָקָה' (unverified)",
+"flag": {
+"reason": "'וְלֹא בְּיָד חֲזָקָה' may mean 'not even by a strong hand' or 'unless by a strong hand'"
+},
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "חָזָק",
+"gloss": "strong"
+},
+{
+"lemma": "נִפְלָאוֹת",
+"gloss": "wonders"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Exod.3.21a",
+"ref": "Exod.3.21",
+"end": "Exod.3.22",
+"heb": "וְנָתַתִּי אֶת־חֵן הָעָם־הַזֶּה בְּעֵינֵי מִצְרָיִם וְהָיָה כִּי תֵלֵכוּן לֹא תֵלְכוּ רֵיקָם … וְנִצַּלְתֶּם אֶת־מִצְרָיִם",
+"gloss": "And I will give this people favor in the eyes of Egypt, and it shall be, when you go, you will not go empty … and you shall plunder Egypt",
+"claim": "God declares that he will give the people favor with the Egyptians so that they do not leave empty-handed; each woman shall ask her neighbour for silver, gold and clothing, and they shall plunder Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.12.36",
+"type": "fulfillment",
+"note": "shares 'נתן את חן העם בעיני מצרים' and 'ונצלתם/וינצלו את מצרים'",
+"to": [
+"Exod.12.33a"
+]
+},
+{
+"ref": "Exod.11.3",
+"type": "fulfillment",
+"note": "'ויתן יהוה את חן העם בעיני מצרים'",
+"to": [
+"Exod.11.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵן",
+"gloss": "favour"
+},
+{
+"lemma": "רֵיקָם",
+"gloss": "empty-handed"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "ask"
+},
+{
+"lemma": "נִצֵּל",
+"gloss": "plunder"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.3.21a -> Exod.12.36: ונצלתם"
+]
+},
+{
+"id": "Exod.4.1a",
+"ref": "Exod.4.1",
+"end": "Exod.4.1",
+"heb": "וְהֵן לֹא־יַאֲמִינוּ לִי וְלֹא יִשְׁמְעוּ בְּקֹלִי כִּי יֹאמְרוּ לֹא־נִרְאָה אֵלֶיךָ יְהוָה",
+"gloss": "But behold, they will not believe me and will not listen to my voice, for they will say: YHWH has not appeared to you",
+"claim": "Moses objects that the Israelites will not believe him and will say that YHWH did not appear to him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "רָאָה",
+"gloss": "appear"
+}
+]
+},
+{
+"id": "Exod.4.2a",
+"ref": "Exod.4.2",
+"end": "Exod.4.5",
+"heb": "לְמַעַן יַאֲמִינוּ כִּי־נִרְאָה אֵלֶיךָ יְהוָה אֱלֹהֵי אֲבֹתָם אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב",
+"gloss": "in order that they may believe that YHWH the God of their fathers has appeared to you, the God of Abraham, the God of Isaac and the God of Jacob",
+"claim": "YHWH turns Moses' staff into a serpent and back into a staff, stating that this is so that the people will believe that YHWH, God of their fathers, appeared to him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יַאֲמִינוּ כִּי־נִרְאָה אֵלֶיךָ יְהוָה",
+"gloss": "so that they may believe that YHWH appeared to you",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.4.1",
+"type": "back_reference",
+"note": "answers 'לא נראה אליך יהוה' with 'כי נראה אליך יהוה'",
+"to": [
+"Exod.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+},
+{
+"lemma": "נָחָשׁ",
+"gloss": "serpent"
+},
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "Exod.4.6a",
+"ref": "Exod.4.6",
+"end": "Exod.4.9",
+"heb": "וְהִנֵּה יָדוֹ מְצֹרַעַת כַּשָּׁלֶג … וְהָיָה אִם־לֹא יַאֲמִינוּ לָךְ וְלֹא יִשְׁמְעוּ לְקֹל הָאֹת הָרִאשׁוֹן וְהֶאֱמִינוּ לְקֹל הָאֹת הָאַחֲרוֹן",
+"gloss": "and behold, his hand was leprous like snow … And it shall be, if they do not believe you and do not listen to the voice of the first sign, they will believe the voice of the latter sign",
+"claim": "YHWH makes Moses' hand leprous and restores it, and says that if the people do not believe the first sign they will believe the second, and if neither, Nile water poured on dry ground will become blood.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.7.19",
+"type": "fulfillment",
+"note": "Nile water becoming 'דם'",
+"to": [
+"Exod.7.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָרַע",
+"gloss": "be leprous"
+},
+{
+"lemma": "שֶׁלֶג",
+"gloss": "snow"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "Exod.4.10a",
+"ref": "Exod.4.10",
+"end": "Exod.4.10",
+"heb": "בִּי אֲדֹנָי לֹא אִישׁ דְּבָרִים אָנֹכִי … כִּי כְבַד־פֶּה וּכְבַד לָשׁוֹן אָנֹכִי",
+"gloss": "Please, my Lord, I am not a man of words … for heavy of mouth and heavy of tongue am I",
+"claim": "Moses tells YHWH that he is not a man of words but heavy of mouth and tongue, from the past and since YHWH spoke to him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "heavy"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "לָשׁוֹן",
+"gloss": "tongue"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Exod.4.11a",
+"ref": "Exod.4.11",
+"end": "Exod.4.12",
+"heb": "מִי שָׂם פֶּה לָאָדָם אוֹ מִי־יָשׂוּם אִלֵּם אוֹ חֵרֵשׁ אוֹ פִקֵּחַ אוֹ עִוֵּר הֲלֹא אָנֹכִי יְהוָה … וְאָנֹכִי אֶהְיֶה עִם־פִּיךָ וְהוֹרֵיתִיךָ אֲשֶׁר תְּדַבֵּר",
+"gloss": "Who has set a mouth for man, or who makes mute or deaf or seeing or blind? Is it not I, YHWH? … and I will be with your mouth and teach you what you shall speak",
+"claim": "YHWH declares that it is he who gives humans a mouth and makes them mute, deaf, seeing or blind, and promises to be with Moses' mouth and teach him what to speak.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+},
+{
+"lemma": "אִלֵּם",
+"gloss": "mute"
+},
+{
+"lemma": "חֵרֵשׁ",
+"gloss": "deaf"
+},
+{
+"lemma": "עִוֵּר",
+"gloss": "blind"
+}
+]
+},
+{
+"id": "Exod.4.13a",
+"ref": "Exod.4.13",
+"end": "Exod.4.13",
+"heb": "בִּי אֲדֹנָי שְׁלַח־נָא בְּיַד־תִּשְׁלָח",
+"gloss": "Please, my Lord, send by the hand of whom you will send",
+"claim": "Moses asks YHWH to send someone else.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Exod.4.14",
+"note": "the narrator states that YHWH's anger burned against Moses (וַיִּחַר־אַף יְהוָה בְּמֹשֶׁה)"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Exod.4.14a",
+"ref": "Exod.4.14",
+"end": "Exod.4.17",
+"heb": "וַיִּחַר־אַף יְהוָה בְּמֹשֶׁה וַיֹּאמֶר הֲלֹא אַהֲרֹן אָחִיךָ הַלֵּוִי יָדַעְתִּי כִּי־דַבֵּר יְדַבֵּר הוּא … וְהָיָה הוּא יִהְיֶה־לְּךָ לְפֶה וְאַתָּה תִּהְיֶה־לּוֹ לֵאלֹהִים",
+"gloss": "And the anger of YHWH burned against Moses and he said: Is there not Aaron your brother the Levite? I know that he can surely speak … he will be a mouth for you and you will be God for him",
+"claim": "YHWH, angry with Moses, appoints Aaron the Levite, who speaks well and is coming to meet him, to speak for Moses to the people; Aaron will be his mouth and Moses will be as God to him, and Moses is to take the staff for the signs.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"links": [
+{
+"ref": "Exod.7.1",
+"type": "repetition",
+"note": "Moses as 'אלהים' with Aaron as his spokesman/prophet",
+"to": [
+"Exod.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָרָה",
+"gloss": "burn (anger)"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+},
+{
+"lemma": "פֶּה",
+"gloss": "mouth"
+}
+]
+},
+{
+"id": "Exod.4.18a",
+"ref": "Exod.4.18",
+"end": "Exod.4.18",
+"heb": "וַיֵּלֶךְ מֹשֶׁה וַיָּשָׁב אֶל־יֶתֶר חֹתְנוֹ וַיֹּאמֶר לוֹ אֵלֲכָה נָּא וְאָשׁוּבָה אֶל־אַחַי אֲשֶׁר־בְּמִצְרַיִם וְאֶרְאֶה הַעוֹדָם חַיִּים וַיֹּאמֶר יִתְרוֹ לְמֹשֶׁה לֵךְ לְשָׁלוֹם",
+"gloss": "And Moses went and returned to Jether his father-in-law and said to him: Let me go, please, and return to my brothers who are in Egypt and see whether they are still alive; and Jethro said to Moses: Go in peace",
+"claim": "The narrator states that Moses asked leave of his father-in-law to return to his brothers in Egypt and that Jethro dismissed him in peace.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Midian",
+"keyTerms": [
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+}
+]
+},
+{
+"id": "Exod.4.19a",
+"ref": "Exod.4.19",
+"end": "Exod.4.20",
+"heb": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה בְּמִדְיָן לֵךְ שֻׁב מִצְרָיִם כִּי־מֵתוּ כָּל־הָאֲנָשִׁים הַמְבַקְשִׁים אֶת־נַפְשֶׁךָ",
+"gloss": "And YHWH said to Moses in Midian: Go, return to Egypt, for all the men who were seeking your life have died",
+"claim": "YHWH tells Moses in Midian to return to Egypt because those who sought his life are dead; Moses sets out with his wife and sons and the staff of God.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Midian",
+"links": [
+{
+"ref": "Exod.2.15",
+"type": "back_reference",
+"note": "'ויבקש להרג את משה' answered by 'המבקשים את נפשך'",
+"to": [
+"Exod.2.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "return"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.4.19a -> Exod.2.15: המבקשים את נפשך"
+]
+},
+{
+"id": "Exod.4.21a",
+"ref": "Exod.4.21",
+"end": "Exod.4.21",
+"heb": "רְאֵה כָּל־הַמֹּפְתִים אֲשֶׁר־שַׂמְתִּי בְיָדֶךָ וַעֲשִׂיתָם לִפְנֵי פַרְעֹה וַאֲנִי אֲחַזֵּק אֶת־לִבּוֹ וְלֹא יְשַׁלַּח אֶת־הָעָם",
+"gloss": "See all the wonders that I have put in your hand and do them before Pharaoh; and I will strengthen his heart and he will not send the people",
+"claim": "YHWH tells Moses to perform the wonders before Pharaoh and declares that he will strengthen Pharaoh's heart so that he will not let the people go.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "on the way from Midian to Egypt",
+"links": [
+{
+"ref": "Exod.9.12",
+"type": "fulfillment",
+"note": "'ויחזק יהוה את לב פרעה ... כאשר דבר יהוה'",
+"to": [
+"Exod.9.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Exod.4.22a",
+"ref": "Exod.4.22",
+"end": "Exod.4.23",
+"heb": "כֹּה אָמַר יְהוָה בְּנִי בְכֹרִי יִשְׂרָאֵל … וָאֹמַר אֵלֶיךָ שַׁלַּח אֶת־בְּנִי וְיַעַבְדֵנִי וַתְּמָאֵן לְשַׁלְּחוֹ הִנֵּה אָנֹכִי הֹרֵג אֶת־בִּנְךָ בְּכֹרֶךָ",
+"gloss": "Thus says YHWH: My son, my firstborn, is Israel; and I say to you: Send my son that he may serve me; and you have refused to send him; behold, I am killing your son, your firstborn",
+"claim": "YHWH, through Moses to Pharaoh, declares Israel his firstborn son and announces that because Pharaoh refuses to send Israel to serve him, he will kill Pharaoh's firstborn son.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "on the way from Midian to Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "וַתְּמָאֵן לְשַׁלְּחוֹ",
+"gloss": "and you have refused to send him",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.12.29",
+"type": "fulfillment",
+"note": "death of 'בכור פרעה'",
+"to": [
+"Exod.12.29a"
+]
+}
+],
+"flag": {
+"reason": "'וָאֹמַר' and 'וַתְּמָאֵן' may be read as already past or as anticipated"
+},
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "הָרַג",
+"gloss": "kill"
+}
+]
+},
+{
+"id": "Exod.4.24a",
+"ref": "Exod.4.24",
+"end": "Exod.4.26",
+"heb": "וַיְהִי בַדֶּרֶךְ בַּמָּלוֹן וַיִּפְגְּשֵׁהוּ יְהוָה וַיְבַקֵּשׁ הֲמִיתוֹ … וַיִּרֶף מִמֶּנּוּ אָז אָמְרָה חֲתַן דָּמִים לַמּוּלֹת",
+"gloss": "And it was on the way, at the lodging place, that YHWH met him and sought to kill him … And he let go of him; then she said: A bridegroom of blood, for the circumcisions",
+"claim": "The narrator states that YHWH met him at a lodging place and sought to kill him, that Zipporah cut off her son's foreskin, touched it to his feet and spoke of a 'bridegroom of blood', and that he then let him go.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "on the way to Egypt, at a lodging place",
+"flag": {
+"reason": "referents of 'him' and 'his feet' and the meaning of 'חֲתַן דָּמִים לַמּוּלֹת' are not explicit"
+},
+"keyTerms": [
+{
+"lemma": "מָלוֹן",
+"gloss": "lodging place"
+},
+{
+"lemma": "עָרְלָה",
+"gloss": "foreskin"
+},
+{
+"lemma": "חֲתַן דָּמִים",
+"gloss": "bridegroom of blood"
+},
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+}
+]
+},
+{
+"id": "Exod.4.27a",
+"ref": "Exod.4.27",
+"end": "Exod.4.28",
+"heb": "וַיֹּאמֶר יְהוָה אֶל־אַהֲרֹן לֵךְ לִקְרַאת מֹשֶׁה הַמִּדְבָּרָה … וַיַּגֵּד מֹשֶׁה לְאַהֲרֹן אֵת כָּל־דִּבְרֵי יְהוָה אֲשֶׁר שְׁלָחוֹ",
+"gloss": "And YHWH said to Aaron: Go to meet Moses into the wilderness … And Moses told Aaron all the words of YHWH who had sent him",
+"claim": "The narrator states that YHWH sent Aaron to meet Moses, who met him at the mountain of God and told him all the words of YHWH and the signs.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God, Horeb, in the wilderness",
+"keyTerms": [
+{
+"lemma": "פָּגַשׁ",
+"gloss": "meet"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Exod.4.29a",
+"ref": "Exod.4.29",
+"end": "Exod.4.31",
+"heb": "וַיַּאֲמֵן הָעָם וַיִּשְׁמְעוּ כִּי־פָקַד יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל וְכִי רָאָה אֶת־עָנְיָם וַיִּקְּדוּ וַיִּשְׁתַּחֲוּוּ",
+"gloss": "And the people believed, and they heard that YHWH had visited the sons of Israel and that he had seen their affliction, and they bowed and prostrated",
+"claim": "The narrator states that Aaron spoke YHWH's words and did the signs before the elders and the people, who believed that YHWH had visited Israel and seen their affliction, and worshipped.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.3.16",
+"type": "fulfillment",
+"note": "'פקד' of 3.16 is reported as heard",
+"to": [
+"Exod.3.16a"
+]
+},
+{
+"ref": "Exod.4.5",
+"type": "fulfillment",
+"note": "'ויאמן העם' answers 'למען יאמינו'",
+"to": [
+"Exod.4.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+},
+{
+"lemma": "עֳנִי",
+"gloss": "affliction"
+},
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.4.29a -> Exod.4.5: ויאמן העם"
+]
+},
+{
+"id": "Exod.5.1a",
+"ref": "Exod.5.1",
+"end": "Exod.5.1",
+"heb": "כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל שַׁלַּח אֶת־עַמִּי וְיָחֹגּוּ לִי בַּמִּדְבָּר",
+"gloss": "Thus says YHWH the God of Israel: Send my people, that they may hold a feast for me in the wilderness",
+"claim": "Moses and Aaron deliver to Pharaoh YHWH's demand that he send his people to hold a feast for him in the wilderness.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses and Aaron)",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "חָגַג",
+"gloss": "hold a feast"
+},
+{
+"lemma": "שִׁלַּח",
+"gloss": "send"
+},
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+}
+]
+},
+{
+"id": "Exod.5.2a",
+"ref": "Exod.5.2",
+"end": "Exod.5.2",
+"heb": "מִי יְהוָה אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ לְשַׁלַּח אֶת־יִשְׂרָאֵל לֹא יָדַעְתִּי אֶת־יְהוָה וְגַם אֶת־יִשְׂרָאֵל לֹא אֲשַׁלֵּחַ",
+"gloss": "Who is YHWH that I should listen to his voice to send Israel? I do not know YHWH, and also Israel I will not send",
+"claim": "Pharaoh replies that he does not know YHWH and will not send Israel.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.7.17",
+"type": "callback",
+"note": "'בזאת תדע כי אני יהוה' answers 'לא ידעתי את יהוה'",
+"to": [
+"Exod.7.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+},
+{
+"lemma": "שִׁלַּח",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Exod.5.3a",
+"ref": "Exod.5.3",
+"end": "Exod.5.3",
+"heb": "אֱלֹהֵי הָעִבְרִים נִקְרָא עָלֵינוּ … פֶּן־יִפְגָּעֵנוּ בַּדֶּבֶר אוֹ בֶחָרֶב",
+"gloss": "The God of the Hebrews has met with us … lest he fall upon us with pestilence or with the sword",
+"claim": "Moses and Aaron tell Pharaoh that the God of the Hebrews met them and ask to go a three-day journey to sacrifice to YHWH lest he strike them with pestilence or sword.",
+"speaker": {
+"type": "prophet",
+"name": "Moses and Aaron",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יִפְגָּעֵנוּ בַּדֶּבֶר אוֹ בֶחָרֶב",
+"gloss": "lest he fall upon us with pestilence or sword",
+"class": "negative_purpose",
+"who": "Moses and Aaron (for Israel)"
+}
+],
+"links": [
+{
+"ref": "Exod.3.18",
+"type": "repetition",
+"note": "near-verbatim 'אלהי העברים נקרה/נקרא עלינו ... דרך שלשת ימים'",
+"to": [
+"Exod.3.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "דֶּבֶר",
+"gloss": "pestilence"
+},
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "journey"
+}
+]
+},
+{
+"id": "Exod.5.4a",
+"ref": "Exod.5.4",
+"end": "Exod.5.5",
+"heb": "לָמָּה מֹשֶׁה וְאַהֲרֹן תַּפְרִיעוּ אֶת־הָעָם מִמַּעֲשָׂיו לְכוּ לְסִבְלֹתֵיכֶם",
+"gloss": "Why, Moses and Aaron, do you loosen the people from its works? Go to your burdens",
+"claim": "The king of Egypt rebukes Moses and Aaron for distracting the people from their work and says the people of the land are now many.",
+"speaker": {
+"type": "human",
+"name": "the king of Egypt",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"divergence": "SP is known to read 'they are now more numerous than the people of the land' in 5.5 (unverified)",
+"keyTerms": [
+{
+"lemma": "פָּרַע",
+"gloss": "let loose"
+},
+{
+"lemma": "סִבְלָה",
+"gloss": "burden"
+}
+]
+},
+{
+"id": "Exod.5.6a",
+"ref": "Exod.5.6",
+"end": "Exod.5.9",
+"heb": "לֹא תֹאסִפוּן לָתֵת תֶּבֶן לָעָם לִלְבֹּן הַלְּבֵנִים … תִּכְבַּד הָעֲבֹדָה עַל־הָאֲנָשִׁים וְיַעֲשׂוּ־בָהּ וְאַל־יִשְׁעוּ בְּדִבְרֵי־שָׁקֶר",
+"gloss": "You shall no longer give straw to the people to make bricks … Let the work be heavy on the men and let them do it, and let them not regard lying words",
+"claim": "Pharaoh orders the taskmasters and officers to stop supplying straw while keeping the brick quota, calls the people idle, and says they should not heed lying words.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "the taskmasters and the officers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian brick quotas and straw-tempered mud brick (Papyrus Anastasi; Louvre Leather Roll)",
+"flag": {
+"reason": "Pharaoh characterises the words of Moses and Aaron as 'דִבְרֵי־שָׁקֶר' (lying words); this is a character's evaluation, not the narrator's"
+},
+"meta": [
+{
+"key": "papyrus_anastasi_vi",
+"relation": "corroborates",
+"note": "Ramesside documents (the Louvre leather roll E 3226 with brick quotas, and Papyrus Anastasi IV 12.6 complaining of no straw) corroborate brick quotas and straw supply as concerns of Egyptian building administration. Anastasi VI itself does not treat bricks, and Israelite labour is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Papyrus Anastasi VI and Ramesside model letters (Shasu of Edom)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "תֶּבֶן",
+"gloss": "straw"
+},
+{
+"lemma": "לְבֵנָה",
+"gloss": "brick"
+},
+{
+"lemma": "נֹגֵשׂ",
+"gloss": "taskmaster"
+},
+{
+"lemma": "שֹׁטֵר",
+"gloss": "officer"
+}
+]
+},
+{
+"id": "Exod.5.10a",
+"ref": "Exod.5.10",
+"end": "Exod.5.14",
+"heb": "כֹּה אָמַר פַּרְעֹה אֵינֶנִּי נֹתֵן לָכֶם תֶּבֶן … וַיֻּכּוּ שֹׁטְרֵי בְּנֵי יִשְׂרָאֵל",
+"gloss": "Thus says Pharaoh: I am not giving you straw … And the officers of the sons of Israel were beaten",
+"claim": "The narrator states that the taskmasters announced Pharaoh's order, the people scattered to gather stubble, the quota was enforced, and the Israelite officers were beaten.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.5.1",
+"type": "formula",
+"note": "'כה אמר פרעה' mirrors 'כה אמר יהוה'",
+"to": [
+"Exod.5.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תֶּבֶן",
+"gloss": "straw"
+},
+{
+"lemma": "קַשׁ",
+"gloss": "stubble"
+},
+{
+"lemma": "נָכָה",
+"gloss": "beat"
+},
+{
+"lemma": "שֹׁטֵר",
+"gloss": "officer"
+}
+]
+},
+{
+"id": "Exod.5.15a",
+"ref": "Exod.5.15",
+"end": "Exod.5.16",
+"heb": "תֶּבֶן אֵין נִתָּן לַעֲבָדֶיךָ וּלְבֵנִים אֹמְרִים לָנוּ עֲשׂוּ וְהִנֵּה עֲבָדֶיךָ מֻכִּים וְחָטָאת עַמֶּךָ",
+"gloss": "Straw is not given to your servants, and bricks they say to us: Make! And behold, your servants are beaten, and the sin is your people's",
+"claim": "The Israelite officers complain to Pharaoh that no straw is given yet bricks are demanded, that they are beaten, and that the fault lies with his people.",
+"speaker": {
+"type": "human",
+"name": "the officers of the sons of Israel",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'וְחָטָאת עַמֶּךָ' is syntactically difficult (noun with verbal sense; 'the fault is your people's')"
+},
+"keyTerms": [
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "תֶּבֶן",
+"gloss": "straw"
+},
+{
+"lemma": "נָכָה",
+"gloss": "beat"
+},
+{
+"lemma": "חָטָא",
+"gloss": "be at fault"
+}
+]
+},
+{
+"id": "Exod.5.17a",
+"ref": "Exod.5.17",
+"end": "Exod.5.18",
+"heb": "וַיֹּאמֶר נִרְפִּים אַתֶּם נִרְפִּים",
+"gloss": "And he said: Idle you are, idle",
+"claim": "Pharaoh answers the officers that they are idle and that is why they ask to sacrifice to YHWH, and orders them to work with no straw but full quota.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "the officers of the sons of Israel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "רָפָה",
+"gloss": "be idle"
+},
+{
+"lemma": "תֶּבֶן",
+"gloss": "straw"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Exod.5.19a",
+"ref": "Exod.5.19",
+"end": "Exod.5.21",
+"heb": "יֵרֶא יְהוָה עֲלֵיכֶם וְיִשְׁפֹּט אֲשֶׁר הִבְאַשְׁתֶּם אֶת־רֵיחֵנוּ בְּעֵינֵי פַרְעֹה וּבְעֵינֵי עֲבָדָיו לָתֶת־חֶרֶב בְּיָדָם לְהָרְגֵנוּ",
+"gloss": "May YHWH look upon you and judge, for you have made our smell stink in the eyes of Pharaoh and in the eyes of his servants, to put a sword in their hand to kill us",
+"claim": "The Israelite officers, meeting Moses and Aaron, call on YHWH to judge them for making Israel odious to Pharaoh and his servants.",
+"speaker": {
+"type": "human",
+"name": "the officers of the sons of Israel",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "בָּאַשׁ",
+"gloss": "make odious"
+},
+{
+"lemma": "רֵיחַ",
+"gloss": "odour"
+}
+]
+},
+{
+"id": "Exod.5.22a",
+"ref": "Exod.5.22",
+"end": "Exod.5.23",
+"heb": "אֲדֹנָי לָמָה הֲרֵעֹתָה לָעָם הַזֶּה לָמָּה זֶּה שְׁלַחְתָּנִי … וְהַצֵּל לֹא־הִצַּלְתָּ אֶת־עַמֶּךָ",
+"gloss": "My Lord, why have you done evil to this people? Why is it that you sent me? … and delivering you have not delivered your people",
+"claim": "Moses asks YHWH why he has done evil to this people and why he sent him, since Pharaoh has done evil to the people and YHWH has not delivered them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "רָעַע",
+"gloss": "do evil"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+},
+{
+"lemma": "שָׁלַח",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Exod.6.1a",
+"ref": "Exod.6.1",
+"end": "Exod.6.1",
+"heb": "עַתָּה תִרְאֶה אֲשֶׁר אֶעֱשֶׂה לְפַרְעֹה כִּי בְיָד חֲזָקָה יְשַׁלְּחֵם וּבְיָד חֲזָקָה יְגָרְשֵׁם מֵאַרְצוֹ",
+"gloss": "Now you will see what I will do to Pharaoh, for with a strong hand he will send them, and with a strong hand he will drive them out of his land",
+"claim": "YHWH tells Moses that he will now see what YHWH does to Pharaoh, who by a strong hand will send Israel and drive them from his land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.12.33",
+"type": "fulfillment",
+"note": "Egypt urges the people out ('לשלחם')",
+"to": [
+"Exod.12.33a"
+]
+},
+{
+"ref": "Exod.11.1",
+"type": "repetition",
+"note": "'גרש יגרש אתכם'",
+"to": [
+"Exod.11.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "חָזָק",
+"gloss": "strong"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.6.2a",
+"ref": "Exod.6.2",
+"end": "Exod.6.3",
+"heb": "אֲנִי יְהוָה … וָאֵרָא אֶל־אַבְרָהָם אֶל־יִצְחָק וְאֶל־יַעֲקֹב בְּאֵל שַׁדָּי וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם",
+"gloss": "I am YHWH. And I appeared to Abraham, to Isaac and to Jacob as El Shaddai, and by my name YHWH I was not known to them",
+"claim": "God declares to Moses that he is YHWH, that he appeared to Abraham, Isaac and Jacob as El Shaddai, and that by his name YHWH he did not make himself known to them.",
+"speaker": {
+"type": "god",
+"name": "Elohim/YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.17.1",
+"type": "back_reference",
+"note": "'אני אל שדי' to Abram",
+"to": [
+"Gen.17.1a"
+]
+},
+{
+"ref": "Gen.35.11",
+"type": "back_reference",
+"note": "'אני אל שדי' to Jacob",
+"to": [
+"Gen.35.11a"
+]
+}
+],
+"flag": {
+"reason": "'וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם' may be read as a statement or a rhetorical question; relation to the use of the name YHWH in Genesis is not stated"
+},
+"keyTerms": [
+{
+"lemma": "אֵל שַׁדַּי",
+"gloss": "El Shaddai"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "יָדַע",
+"gloss": "make known"
+}
+]
+},
+{
+"id": "Exod.6.4a",
+"ref": "Exod.6.4",
+"end": "Exod.6.5",
+"heb": "וְגַם הֲקִמֹתִי אֶת־בְּרִיתִי אִתָּם לָתֵת לָהֶם אֶת־אֶרֶץ כְּנָעַן אֵת אֶרֶץ מְגֻרֵיהֶם … וָאֶזְכֹּר אֶת־בְּרִיתִי",
+"gloss": "And also I established my covenant with them, to give them the land of Canaan, the land of their sojournings … and I remembered my covenant",
+"claim": "God declares that he established his covenant with the patriarchs to give them Canaan, the land of their sojourning, and that he has heard Israel's groaning under Egyptian bondage and remembered his covenant.",
+"speaker": {
+"type": "god",
+"name": "Elohim/YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.17.8",
+"type": "repetition",
+"note": "near-verbatim 'את ארץ מגריך את כל ארץ כנען'",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Exod.2.24",
+"type": "repetition",
+"note": "'נאקה' and 'זכר ... ברית'",
+"to": [
+"Exod.2.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "מָגוּר",
+"gloss": "sojourning"
+},
+{
+"lemma": "נְאָקָה",
+"gloss": "groaning"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Exod.6.4a -> Exod.2.24: נאקה"
+]
+},
+{
+"id": "Exod.6.6a",
+"ref": "Exod.6.6",
+"end": "Exod.6.7",
+"heb": "אֲנִי יְהוָה וְהוֹצֵאתִי אֶתְכֶם מִתַּחַת סִבְלֹת מִצְרַיִם … וְלָקַחְתִּי אֶתְכֶם לִי לְעָם וְהָיִיתִי לָכֶם לֵאלֹהִים וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "I am YHWH, and I will bring you out from under the burdens of Egypt … and I will take you to me for a people and I will be to you for God, and you shall know that I am YHWH your God",
+"claim": "YHWH declares through Moses that he is YHWH and will bring Israel out from Egyptian burdens, deliver and redeem them with outstretched arm and great judgments, take them as his people and be their God, so that they will know that he is YHWH their God who brought them out.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech with covenant formula",
+"criterion": "first-person 'ani YHWH' speech containing 'take you as a people ... be your God'"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "and you shall know that I am YHWH your God",
+"class": "result",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.17.7",
+"type": "formula",
+"note": "'להיות לך לאלהים'",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Lev.26.12",
+"type": "formula",
+"note": "'והייתי לכם לאלהים ואתם תהיו לי לעם'",
+"to": [
+"Lev.26.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "זְרוֹעַ",
+"gloss": "arm"
+},
+{
+"lemma": "שֶׁפֶט",
+"gloss": "judgement"
+},
+{
+"lemma": "סִבְלָה",
+"gloss": "burden"
+}
+]
+},
+{
+"id": "Exod.6.8a",
+"ref": "Exod.6.8",
+"end": "Exod.6.8",
+"heb": "וְהֵבֵאתִי אֶתְכֶם אֶל־הָאָרֶץ אֲשֶׁר נָשָׂאתִי אֶת־יָדִי לָתֵת אֹתָהּ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב וְנָתַתִּי אֹתָהּ לָכֶם מוֹרָשָׁה אֲנִי יְהוָה",
+"gloss": "And I will bring you to the land which I lifted my hand to give to Abraham, to Isaac and to Jacob, and I will give it to you as a possession; I am YHWH",
+"claim": "YHWH declares that he will bring Israel to the land he swore with raised hand to give to Abraham, Isaac and Jacob, and give it to them as a possession, concluding 'I am YHWH'.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "the sons of Israel (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.4",
+"type": "repetition",
+"note": "land promised to the three patriarchs",
+"to": [
+"Exod.6.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָשָׂא יָד",
+"gloss": "raise the hand"
+},
+{
+"lemma": "מוֹרָשָׁה",
+"gloss": "possession"
+}
+]
+},
+{
+"id": "Exod.6.9a",
+"ref": "Exod.6.9",
+"end": "Exod.6.9",
+"heb": "וַיְדַבֵּר מֹשֶׁה כֵּן אֶל־בְּנֵי יִשְׂרָאֵל וְלֹא שָׁמְעוּ אֶל־מֹשֶׁה מִקֹּצֶר רוּחַ וּמֵעֲבֹדָה קָשָׁה",
+"gloss": "And Moses spoke so to the sons of Israel, and they did not listen to Moses because of shortness of spirit and because of hard labor",
+"claim": "The narrator states that Moses delivered the message but the Israelites did not listen because of shortness of spirit and hard labor.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "קֹצֶר רוּחַ",
+"gloss": "shortness of spirit"
+},
+{
+"lemma": "עֲבֹדָה",
+"gloss": "labour"
+},
+{
+"lemma": "קָשֶׁה",
+"gloss": "hard"
+}
+]
+},
+{
+"id": "Exod.6.10a",
+"ref": "Exod.6.10",
+"end": "Exod.6.11",
+"heb": "בֹּא דַבֵּר אֶל־פַּרְעֹה מֶלֶךְ מִצְרָיִם וִישַׁלַּח אֶת־בְּנֵי־יִשְׂרָאֵל מֵאַרְצוֹ",
+"gloss": "Go in, speak to Pharaoh king of Egypt, that he send the sons of Israel out of his land",
+"claim": "YHWH commands Moses to tell Pharaoh to send the Israelites out of his land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "שִׁלַּח",
+"gloss": "send"
+},
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Exod.6.12a",
+"ref": "Exod.6.12",
+"end": "Exod.6.12",
+"heb": "הֵן בְּנֵי־יִשְׂרָאֵל לֹא־שָׁמְעוּ אֵלַי וְאֵיךְ יִשְׁמָעֵנִי פַרְעֹה וַאֲנִי עֲרַל שְׂפָתָיִם",
+"gloss": "Behold, the sons of Israel have not listened to me, and how will Pharaoh hear me, and I am uncircumcised of lips",
+"claim": "Moses objects to YHWH that since Israel did not listen to him, Pharaoh will not, as he is of uncircumcised lips.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "עָרֵל",
+"gloss": "uncircumcised"
+},
+{
+"lemma": "שָׂפָה",
+"gloss": "lip"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Exod.6.13a",
+"ref": "Exod.6.13",
+"end": "Exod.6.13",
+"heb": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן וַיְצַוֵּם אֶל־בְּנֵי יִשְׂרָאֵל וְאֶל־פַּרְעֹה מֶלֶךְ מִצְרָיִם לְהוֹצִיא אֶת־בְּנֵי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם",
+"gloss": "And YHWH spoke to Moses and to Aaron and commanded them to the sons of Israel and to Pharaoh king of Egypt, to bring out the sons of Israel from the land of Egypt",
+"claim": "The narrator states that YHWH charged Moses and Aaron concerning Israel and Pharaoh to bring Israel out of Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+}
+]
+},
+{
+"id": "Exod.6.14a",
+"ref": "Exod.6.14",
+"end": "Exod.6.19",
+"heb": "אֵלֶּה רָאשֵׁי בֵית־אֲבֹתָם בְּנֵי רְאוּבֵן בְּכֹר יִשְׂרָאֵל … וְאֵלֶּה שְׁמוֹת בְּנֵי־לֵוִי לְתֹלְדֹתָם גֵּרְשׁוֹן וּקְהָת וּמְרָרִי וּשְׁנֵי חַיֵּי לֵוִי שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה",
+"gloss": "These are the heads of their fathers' houses: the sons of Reuben the firstborn of Israel … And these are the names of the sons of Levi by their generations, Gershon and Kohath and Merari, and the years of the life of Levi were a hundred and thirty-seven years",
+"claim": "The narrator lists the clans of Reuben and Simeon and the sons and grandsons of Levi (Gershon, Kohath, Merari), giving Levi's lifespan as 137 years and Kohath's as 133 years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "name list with 'these are the names/sons of' and family (mishpachot) formula"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.46.9",
+"type": "repetition",
+"note": "the sons of Reuben 'חנוך ופלוא חצרון וכרמי'",
+"to": [
+"Gen.46.8a"
+]
+},
+{
+"ref": "Gen.46.11",
+"type": "repetition",
+"note": "'גרשון קהת ומררי'",
+"to": [
+"Gen.46.8a"
+]
+},
+{
+"ref": "Num.3.17",
+"type": "repetition",
+"note": "sons of Levi list",
+"to": [
+"Num.3.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+},
+{
+"lemma": "בֵּית אָב",
+"gloss": "father's house"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+},
+{
+"lemma": "תּוֹלְדוֹת",
+"gloss": "generations"
+}
+]
+},
+{
+"id": "Exod.6.20a",
+"ref": "Exod.6.20",
+"end": "Exod.6.20",
+"heb": "וַיִּקַּח עַמְרָם אֶת־יוֹכֶבֶד דֹּדָתוֹ לוֹ לְאִשָּׁה וַתֵּלֶד לוֹ אֶת־אַהֲרֹן וְאֶת־מֹשֶׁה וּשְׁנֵי חַיֵּי עַמְרָם שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה",
+"gloss": "And Amram took Jochebed his aunt to himself as wife, and she bore him Aaron and Moses, and the years of the life of Amram were a hundred and thirty-seven years",
+"claim": "The narrator states that Amram married Jochebed, his father's sister, who bore him Aaron and Moses, and that Amram lived 137 years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "genealogy",
+"criterion": "name list with 'these are the names/sons of' and family (mishpachot) formula"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Lev.18.12",
+"type": "callback",
+"note": "the relation 'דודתו/אחות אביך' later prohibited",
+"to": [
+"Lev.18.7a"
+]
+}
+],
+"divergence": "LXX is known to render 'דֹּדָתוֹ' as 'daughter of his father's brother'; SP and LXX are known to add 'and Miriam their sister' (unverified)",
+"flag": {
+"reason": "known divergence on Jochebed's relation and on Miriam's inclusion"
+},
+"keyTerms": [
+{
+"lemma": "דֹּדָה",
+"gloss": "aunt"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "יָלַד",
+"gloss": "bear"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Exod.6.20a -> Lev.18.12: דודתו"
+]
+},
+{
+"id": "Exod.6.21a",
+"ref": "Exod.6.21",
+"end": "Exod.6.25",
+"heb": "וַיִּקַּח אַהֲרֹן אֶת־אֱלִישֶׁבַע בַּת־עַמִּינָדָב אֲחוֹת נַחְשׁוֹן … וְאֶלְעָזָר בֶּן־אַהֲרֹן לָקַח־לוֹ מִבְּנוֹת פּוּטִיאֵל לוֹ לְאִשָּׁה וַתֵּלֶד לוֹ אֶת־פִּינְחָס אֵלֶּה רָאשֵׁי אֲבוֹת הַלְוִיִּם לְמִשְׁפְּחֹתָם",
+"gloss": "And Aaron took Elisheba daughter of Amminadab, sister of Nahshon … And Eleazar son of Aaron took for himself one of the daughters of Putiel as wife, and she bore him Phinehas; these are the heads of the fathers of the Levites by their families",
+"claim": "The narrator lists the sons of Izhar and Uzziel, Aaron's marriage to Elisheba and his sons Nadab, Abihu, Eleazar and Ithamar, the sons of Korah, and Eleazar's son Phinehas, as the heads of the Levite families.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "genealogy",
+"criterion": "name list with 'these are the names/sons of' and family (mishpachot) formula"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian derivation of the names Phinehas (pꜣ-nḥsy) and Putiel",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "מִשְׁפָּחָה",
+"gloss": "clan"
+},
+{
+"lemma": "בֵּית אָב",
+"gloss": "father's house"
+}
+]
+},
+{
+"id": "Exod.6.26a",
+"ref": "Exod.6.26",
+"end": "Exod.6.27",
+"heb": "הוּא אַהֲרֹן וּמֹשֶׁה אֲשֶׁר אָמַר יְהוָה לָהֶם הוֹצִיאוּ אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם עַל־צִבְאֹתָם",
+"gloss": "This is Aaron and Moses to whom YHWH said: Bring out the sons of Israel from the land of Egypt by their hosts",
+"claim": "The narrator identifies the Aaron and Moses of the genealogy as those whom YHWH told to bring Israel out of Egypt and who spoke to Pharaoh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "resumptive identification",
+"criterion": "verbless 'hu Aharon u-Moshe' clauses closing the genealogy"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.13",
+"type": "back_reference",
+"note": "resumes the commission of 6.13",
+"to": [
+"Exod.6.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָבָא",
+"gloss": "host"
+},
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+}
+]
+},
+{
+"id": "Exod.6.28a",
+"ref": "Exod.6.28",
+"end": "Exod.6.29",
+"heb": "אֲנִי יְהוָה דַּבֵּר אֶל־פַּרְעֹה מֶלֶךְ מִצְרַיִם אֵת כָּל־אֲשֶׁר אֲנִי דֹּבֵר אֵלֶיךָ",
+"gloss": "I am YHWH; speak to Pharaoh king of Egypt all that I am speaking to you",
+"claim": "YHWH, on the day he spoke to Moses in Egypt, declares 'I am YHWH' and commands Moses to speak to Pharaoh all that he tells him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.2",
+"type": "repetition",
+"note": "'אני יהוה'",
+"to": [
+"Exod.6.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Exod.6.30a",
+"ref": "Exod.6.30",
+"end": "Exod.6.30",
+"heb": "הֵן אֲנִי עֲרַל שְׂפָתַיִם וְאֵיךְ יִשְׁמַע אֵלַי פַּרְעֹה",
+"gloss": "Behold, I am uncircumcised of lips, and how will Pharaoh listen to me",
+"claim": "Moses repeats to YHWH that he is of uncircumcised lips and Pharaoh will not listen to him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.12",
+"type": "repetition",
+"note": "'ואני ערל שפתים ... ישמעני פרעה'",
+"to": [
+"Exod.6.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָרֵל",
+"gloss": "uncircumcised"
+},
+{
+"lemma": "שָׂפָה",
+"gloss": "lip"
+}
+]
+},
+{
+"id": "Exod.7.1a",
+"ref": "Exod.7.1",
+"end": "Exod.7.2",
+"heb": "רְאֵה נְתַתִּיךָ אֱלֹהִים לְפַרְעֹה וְאַהֲרֹן אָחִיךָ יִהְיֶה נְבִיאֶךָ … אַתָּה תְדַבֵּר אֵת כָּל־אֲשֶׁר אֲצַוֶּךָּ",
+"gloss": "See, I have made you God to Pharaoh, and Aaron your brother shall be your prophet … You shall speak all that I command you",
+"claim": "YHWH tells Moses that he has made him God to Pharaoh and that Aaron will be his prophet, Moses speaking all YHWH commands and Aaron speaking to Pharaoh.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.4.16",
+"type": "repetition",
+"note": "Moses as 'אלהים' and Aaron as his mouth/prophet",
+"to": [
+"Exod.4.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֱלֹהִים",
+"gloss": "god"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "דִּבֶּר",
+"gloss": "speak"
+}
+]
+},
+{
+"id": "Exod.7.3a",
+"ref": "Exod.7.3",
+"end": "Exod.7.5",
+"heb": "וַאֲנִי אַקְשֶׁה אֶת־לֵב פַּרְעֹה וְהִרְבֵּיתִי אֶת־אֹתֹתַי וְאֶת־מוֹפְתַי בְּאֶרֶץ מִצְרָיִם … וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה בִּנְטֹתִי אֶת־יָדִי עַל־מִצְרָיִם",
+"gloss": "And I will make hard the heart of Pharaoh and multiply my signs and my wonders in the land of Egypt … And Egypt shall know that I am YHWH when I stretch out my hand over Egypt",
+"claim": "YHWH declares that he will harden Pharaoh's heart and multiply his signs and wonders, that Pharaoh will not listen, that he will bring out his hosts with great judgments, and that Egypt will know that he is YHWH when he stretches out his hand.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה",
+"gloss": "and Egypt shall know that I am YHWH",
+"class": "result",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.6.6",
+"type": "repetition",
+"note": "'בשפטים גדלים'",
+"to": [
+"Exod.6.6a"
+]
+},
+{
+"ref": "Exod.14.4",
+"type": "formula",
+"note": "'וידעו מצרים כי אני יהוה'",
+"to": [
+"Exod.14.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָשָׁה",
+"gloss": "harden"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "Exod.7.6a",
+"ref": "Exod.7.6",
+"end": "Exod.7.7",
+"heb": "וּמֹשֶׁה בֶּן־שְׁמֹנִים שָׁנָה וְאַהֲרֹן בֶּן־שָׁלֹשׁ וּשְׁמֹנִים שָׁנָה בְּדַבְּרָם אֶל־פַּרְעֹה",
+"gloss": "And Moses was eighty years old and Aaron eighty-three years old when they spoke to Pharaoh",
+"claim": "The narrator states that Moses and Aaron did as YHWH commanded and that Moses was eighty and Aaron eighty-three when they spoke to Pharaoh.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "שָׁנָה",
+"gloss": "year"
+}
+]
+}
+]

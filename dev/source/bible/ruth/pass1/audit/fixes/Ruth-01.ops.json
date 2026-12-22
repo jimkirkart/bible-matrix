@@ -1,0 +1,135 @@
+{
+ "unit": "Ruth-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ruth.1.14a",
+   "field": "claim",
+   "value": "The narrator states that they wept again and Orpah kissed her mother-in-law while Ruth clung to her; Naomi tells Ruth that her sister-in-law has returned to her people and to her god(s) and urges her to return after her.",
+   "reason": "The claim said Orpah 'left' in 1.14, which only Naomi's words in 1.15 state, and resolved אֱלֹהֶיהָ as plural."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.1.14a",
+   "field": "ambiguity",
+   "value": "אֱלֹהֶיהָ (1.15) may be rendered 'her gods' or 'her god' (JPS 'her god'; cf. 1.16 אֱלֹהַיִךְ, 'your God').",
+   "reason": "The plural rendering 'her gods' was given without noting that the singular sense is equally possible."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.1.14a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "דָּבַק",
+     "gloss": "cling"
+    },
+    {
+     "lemma": "יְבֶמֶת",
+     "gloss": "sister-in-law"
+    },
+    {
+     "lemma": "אֱלֹהִים",
+     "gloss": "god(s)"
+    }
+   ],
+   "reason": "The keyTerm glossed אֱלֹהִים only as 'gods'; the sense here may be singular."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.2.10a",
+   "field": "claim",
+   "value": "Ruth asks why Boaz notices her, a foreigner; Boaz answers that he has been told all she did for her mother-in-law after her husband's death, leaving her parents and homeland for a people she did not know, and wishes that YHWH the God of Israel, under whose wings she came to take refuge, repay her fully; Ruth answers that he has comforted her and spoken to her heart, though she is not as one of his maidservants.",
+   "reason": "The claim omitted Ruth's self-lowering clause in 2.13, וְאָנֹכִי לֹא אֶהְיֶה כְּאַחַת שִׁפְחֹתֶיךָ."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.2.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Naomi",
+     "of": "the man who took notice of Ruth (Boaz)",
+     "ref": "Ruth.2.19",
+     "note": "יְהִי מַכִּירֵךְ בָּרוּךְ (may the one who took notice of you be blessed)"
+    }
+   ],
+   "reason": "Naomi's blessing on Ruth's benefactor in 2.19 was not recorded in evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.3.10a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "הֵיטַבְתְּ חַסְדֵּךְ הָאַחֲרוֹן מִן־הָרִאשׁוֹן",
+    "note": "Boaz ranks Ruth's latter kindness above the first (comparative מִן־הָרִאשׁוֹן); the text does not identify either kindness. The 'poor or rich' pair is a merism, not a ranking."
+   },
+   "reason": "The note identified the first kindness as toward Naomi 'per 2.11' and the latter as 'seeking him', which the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.3.14a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading וַתָּבֹא ('she came') at 3.15 attributed to Hebrew manuscripts and versions is stated from recall and has not been checked against an edition."
+   },
+   "reason": "The divergence is hedged as 'reportedly' but carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.4.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְאָנֹכִי אַחֲרֶיךָ states the order of the redemption right (sequence: 'I am after you'), not a comparison."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.4.3a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading תִגְאַל for MT יִגְאַל at 4.4 attributed to manuscripts and versions is stated from recall and has not been checked against an edition."
+   },
+   "reason": "The versional variant is stated without a flag."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.4.5a",
+   "field": "divergence",
+   "value": "4.5 ketiv קניתי ('I acquire'), qere קָנִיתָה ('you acquire'); 4.6 ketiv לגאול, qere לִגְאָל (OSHB WLC).",
+   "reason": "The note imported a scholarly emendation ('וּמֵאֵת רוּת is often read as גַּם אֶת־רוּת') that is not a manuscript reading; it is removed, and the ketiv/qere has been checked against OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Ruth.4.7a",
+   "field": "subject",
+   "value": [
+    "law",
+    "history_geography"
+   ],
+   "reason": "'the_text' was assigned to a narrator's aside about a former custom; the aside makes no statement about the text or writing."
+  },
+  {
+   "op": "retype",
+   "id": "Ruth.4.9a",
+   "ref": "Deut.25.6",
+   "type": "callback",
+   "reason": "The passages share wording (root קום with שֵׁם and הַמֵּת) but no fixed formula; the verbs of the negative clause differ (יִמָּחֶה against יִכָּרֵת)."
+  },
+  {
+   "op": "renote",
+   "id": "Ruth.4.9a",
+   "ref": "Deut.25.6",
+   "note": "Deut 25.6 יָקוּם עַל־שֵׁם אָחִיו הַמֵּת ... וְלֹא־יִמָּחֶה שְׁמוֹ; Ruth 4.10 לְהָקִים שֵׁם־הַמֵּת ... וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת (shared root קום with שֵׁם and הַמֵּת)",
+   "reason": "The note quoted only the differing negative clauses; the passages also share the root קום with שֵׁם and הַמֵּת, which the note now quotes."
+  },
+  {
+   "op": "renote",
+   "id": "Ruth.3.6a",
+   "ref": "Ruth.2.12",
+   "note": "כְנָפֶךָ (3.9, Ruth to Boaz) and כְּנָפָיו (2.12, Boaz of YHWH): the shared noun כָּנָף in different forms",
+   "reason": "The note led with the lexical form כָּנָף, which stands in neither verse; the actual forms כְנָפֶךָ and כְּנָפָיו are now quoted."
+  }
+ ],
+ "unitemised": []
+}

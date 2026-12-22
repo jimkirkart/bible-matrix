@@ -1,0 +1,326 @@
+[
+ {
+  "id": "1Chr|witnesses|3",
+  "outcome": "verified",
+  "link": "https://www.britannica.com/topic/biblical-literature/Ezra-Nehemiah-and-Chronicles",
+  "verified": "fetched; reference article (Encyclopaedia Britannica) confirming the Greek title",
+  "correction": null,
+  "note": "Britannica gives the Greek title as 'Paraleipomena' ('Things Omitted'), explained as material omitted from the parallel accounts in earlier books; the Jewish Encyclopedia article (also fetched) gives the Septuagint/Vulgate title 'Paralipomenon' and uses 'Dibre ha-Yamim'. The division into two books was not separately confirmed on either page, and no primary Septuagint text was opened."
+ },
+ {
+  "id": "1Chr|witnesses|4",
+  "outcome": "verified",
+  "link": "https://www.jewishencyclopedia.com/articles/4371-chronicles-books-of.html",
+  "verified": "fetched",
+  "correction": null,
+  "note": "The article discusses authorship and date: 'The author's name is unknown'; he 'seems to have been a Levite, possibly one of the Temple choir'; the Peshitta ascription to 'Johanan the priest' 'can have no weight'; the book 'is usually assigned to the period B.C. 300-250'. The entry's words 'returned by search; not opened' are now out of date."
+ },
+ {
+  "id": "1Chr|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Chr|scholarship|3",
+  "outcome": "verified",
+  "link": "https://www.britannica.com/topic/biblical-literature/Ezra-Nehemiah-and-Chronicles",
+  "verified": "fetched; reference article",
+  "correction": null,
+  "note": "The article surveys Ezra, Nehemiah and Chronicles, covering structure, sources, theology, authorship and date. It reports that Jewish tradition names Ezra as author, that some critics see a Levite cantor in Jerusalem, and that most commentators favour a fourth-century date, while some put it at about 200 BC or slightly later. The basis's words 'not opened' are now out of date."
+ },
+ {
+  "id": "1En|witnesses|3",
+  "outcome": "verified",
+  "link": "https://www.newadvent.org/fathers/0124.htm",
+  "verified": "fetched; ANF translation (Roberts-Donaldson) at a project-verified host",
+  "correction": null,
+  "note": "In chapter 4 the saying 'For for this end the Lord has cut short the times and the days' is introduced as Enoch's. In chapter 16 the epistle cites Scripture that 'the Lord will deliver up the sheep of His pasture, and their sheep-fold and tower, to destruction'. The page has no verse numbers, so 4:3 and 16:5 are taken from the entry. The witness can now be classed as Direct."
+ },
+ {
+  "id": "1En|witnesses|4",
+  "outcome": "verified",
+  "link": "https://bkv.unifr.ch/en/works/cpg-1476/versions/origen-against-celsus/divisions/397",
+  "verified": "fetched; ANF translation of Contra Celsum 5.54 (Bibliothek der Kirchenväter, Fribourg); 5.55 and De Principiis 4.4.8 not opened",
+  "correction": null,
+  "note": "Contra Celsum 5.54 says that the books of Enoch 'do not at all circulate in the Churches as divine', and that Celsus drew on them without understanding them. Contra Celsum 5.55 and De Principiis 4.4.8 were not checked because the budget ran out; candidate pages from the search are newadvent.org/fathers/04165.htm (Contra Celsum Book V) and newadvent.org/fathers/04124.htm (De Principiis)."
+ },
+ {
+  "id": "1En|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted; a search returned the candidate https://intertextual.bible/text/1-enoch-8.1/clement-of-alexandria-selections-from-the-prophets-53.4, which was not opened",
+  "correction": null,
+  "note": "Not checked: the WebFetch budget was exhausted. A search result (intertextual.bible, linking 1 Enoch 8:1 with Clement's Selections from the Prophets 53.4) is the next page to open."
+ },
+ {
+  "id": "1En|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1En|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1En|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1En|scholarship|0",
+  "outcome": "corrected",
+  "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+  "verified": "fetched; reference article (P. W. Skehan, New Catholic Encyclopedia), which reports J. T. Milik's datings, not the position as stated",
+  "correction": {
+   "field": "holders",
+   "new": "G. W. E. Nickelsburg (Hermeneia 1 Enoch 1). Not verified this pass. The Encyclopedia.com article 'Enoch Literature' (P. W. Skehan, New Catholic Encyclopedia) is removed from this group: it reports Milik's datings, including the Parables at about AD 270.",
+   "reason": "The page dates the Astronomical Book to the Persian period ('fifth-fourth centuries b.c.'), the Book of Watchers to the third century BC, the Dream Visions to '164 b.c. (according to Milik)', the Epistle to 'not later than 100 b.c.', and the Parables, following Milik, to 'about a.d. 270', 'written originally in Greek'. It does not mention Nickelsburg and does not support a late first-century BC to first-century AD date for the Parables."
+  },
+  "note": "The article sets out the five-part structure and the Aramaic, Greek and Ethiopic transmission, but its datings follow Milik. It therefore supports the next entry (Milik) rather than this one."
+ },
+ {
+  "id": "1En|scholarship|1",
+  "outcome": "verified",
+  "link": "https://archive.org/details/MILIKEnochInAramaicQumranCave4",
+  "verified": "fetched; archive.org scan of the work itself (only the description page was read). The position is confirmed by a reference article: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-literature",
+  "correction": null,
+  "note": "The archive.org page holds Milik's 1976 volume, but its description does not mention the Parables. P. W. Skehan's New Catholic Encyclopedia article confirms that Milik dates the Parables 'about a.d. 270', 'written originally in Greek', and adds that 'This evaluation will no doubt be controverted'. Neither page confirmed the words 'Christian composition' or pp. 89-98."
+ },
+ {
+  "id": "1En|scholarship|2",
+  "outcome": "not_found",
+  "link": "https://cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/j-t-milik-ed-the-books-of-enoch-aramaic-fragments-of-qumran-cave-4-with-the-collaboration-of-matthew-black-xv-439-pp-32-plates-oxford-clarendon-press-1976-30/5B0C73B7138E0007ACD5ECCE3E2D8C92",
+  "verified": "none: WebFetch refused the URL as longer than the maximum fetchable length; a repeat search returned only the same URL",
+  "correction": null,
+  "note": "The page could not be opened, so the reviewer, volume and year are unconfirmed. Orion bibliography records (orion-bibliography.huji.ac.il) appeared in the search and might give the details."
+ },
+ {
+  "id": "1Esd|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Esd|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1John|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|11",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|12",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|witnesses|13",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|3",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|4",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|5",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|9",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Kgs|scholarship|10",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Macc|witnesses|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Macc|witnesses|6",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Macc|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Macc|witnesses|8",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: WebFetch budget exhausted before a search was made",
+  "correction": null,
+  "note": "Not checked: the shared WebFetch budget was exhausted (HTTP 403, 100 per hour) before this item was reached."
+ },
+ {
+  "id": "1Macc|scholarship|1",
+  "outcome": "verified",
+  "link": "https://jewishvirtuallibrary.org/religion-wing/judaism/other-62/maccabees-first-book-of",
+  "verified": "fetched; Encyclopaedia Judaica (2007, Gale) entry reproduced by the Jewish Virtual Library",
+  "correction": null,
+  "note": "The entry says the author's 'name is unknown' but he was 'almost certainly ... an eyewitness', and that the book is the work of a single author. It says the original language was Hebrew and that the author wrote 'at the beginning of John Hyrcanus' rule', covering 175-135 BCE. It does not say that Josephus used 1 Maccabees."
+ }
+]

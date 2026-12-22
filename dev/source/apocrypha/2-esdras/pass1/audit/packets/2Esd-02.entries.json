@@ -1,0 +1,3743 @@
+[
+{
+"id": "2Esd.6.17a",
+"ref": "2Esd.6.17",
+"end": "2Esd.6.20",
+"heb": "there was a voice that spake, and the sound of it was like the sound of many waters. … Behold, the days come, that I will begin to draw nigh, and to visit them that dwell upon the earth … the books shall be opened before the firmament, and they shall see all together:",
+"claim": "Esdras hears a voice like many waters, which says that the days are coming when it will draw near, visit and examine earth's inhabitants, when Zion's affliction is fulfilled, and that the books will be opened before the firmament.",
+"speaker": {
+"type": "god",
+"name": "the voice (speaking for God)",
+"mediator": "a voice"
+},
+"addressee": "earth's inhabitants / Esdras",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "audition report with divine speech",
+"criterion": "first-person report of a voice speaking in the first person 'I will ... visit'"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"links": [
+{
+"ref": "Ezek.43.2",
+"type": "callback",
+"note": "voice 'like a noise of many waters'",
+"to": [
+"Ezek.43.1a"
+]
+},
+{
+"ref": "Dan.7.10",
+"type": "callback",
+"note": "'the books were opened'",
+"to": [
+"Dan.7.9a"
+]
+}
+],
+"ambiguity": "The voice is not named; its first-person 'I will visit' implies God.",
+"keyTerms": [
+{
+"lemma": "voice",
+"gloss": "English (translation)"
+},
+{
+"lemma": "books",
+"gloss": "English (translation)"
+},
+{
+"lemma": "visit",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.21a",
+"ref": "2Esd.6.21",
+"end": "2Esd.6.24",
+"heb": "the children of a year old shall speak with their voices … And the trumpet shall give a sound … the springs of the fountains shall stand still",
+"claim": "The voice foretells year-old children speaking, premature births living, sown fields appearing unsown and storehouses empty, a trumpet causing terror, friends fighting as enemies and springs ceasing for three hours.",
+"speaker": {
+"type": "god",
+"name": "the voice (speaking for God)",
+"mediator": "a voice"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "future signs 'shall'"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"keyTerms": [
+{
+"lemma": "trumpet",
+"gloss": "English (translation)"
+},
+{
+"lemma": "signs",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.25a",
+"ref": "2Esd.6.25",
+"end": "2Esd.6.28",
+"heb": "Whosoever remaineth from all these that I have told thee shall escape, and see my salvation … who have not tasted death from their birth … For evil shall be put out, and deceit shall be quenched. … the truth, which hath been so long without fruit, shall be declared.",
+"claim": "The voice says whoever survives these things will see 'my salvation' and the end of the world, along with those taken up who never tasted death; hearts will be changed, evil and deceit put out, faith will flourish and truth be declared.",
+"speaker": {
+"type": "god",
+"name": "the voice (speaking for God)",
+"mediator": "a voice"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "future 'shall' statements"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"ambiguity": "'the men that are received ... who have not tasted death' are not named.",
+"keyTerms": [
+{
+"lemma": "salvation",
+"gloss": "English (translation)"
+},
+{
+"lemma": "faith",
+"gloss": "English (translation)"
+},
+{
+"lemma": "truth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.29a",
+"ref": "2Esd.6.29",
+"end": "2Esd.6.34",
+"heb": "I am come to shew thee the time of the night to come. … For thy voice is heard before the most High: for the Mighty hath seen thy righteous dealing, he hath seen also thy chastity … that thou mayest not hasten from the latter times.",
+"claim": "The angel says he has come to show the coming night's time, that if Esdras fasts seven more days he will hear greater things, for his voice is heard before the most High, who has seen his righteousness and chastity; he tells him to take comfort and not hasten.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Esdras",
+"ref": "2Esd.6.32",
+"note": "the Mighty has seen his righteous dealing and chastity since youth"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for the Mighty hath seen thy righteous dealing",
+"gloss": "",
+"class": "causal",
+"who": "the angel / the most High"
+},
+{
+"marker": "other",
+"heb": "And therefore hath he sent me to shew thee all these things",
+"gloss": "",
+"class": "causal",
+"who": "the most High"
+},
+{
+"marker": "other",
+"heb": "that thou mayest not hasten from the latter times",
+"gloss": "",
+"class": "negative_purpose",
+"who": "the angel"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "I shall tell thee greater things by day than I have heard",
+"note": "greater things are promised than those already heard; also 'most High'"
+},
+"flag": {
+"reason": "'greater things ... than I have heard' (6.31) is odd in the angel's mouth; likely a translation slip for 'thou hast heard'."
+},
+"keyTerms": [
+{
+"lemma": "most High",
+"gloss": "English (translation)"
+},
+{
+"lemma": "chastity",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteous dealing",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.35a",
+"ref": "2Esd.6.35",
+"end": "2Esd.6.37",
+"heb": "I wept again, and fasted seven days in like manner, that I might fulfil the three weeks which he told me. … in the eighth night was my heart vexed within me again",
+"claim": "Esdras fasts seven more days to complete the three weeks, and on the eighth night, distressed, begins to speak before the most High.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense report of the seer"
+},
+"setting": "Third vision period begins.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that I might fulfil the three weeks which he told me",
+"gloss": "",
+"class": "purpose",
+"who": "Esdras"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "before the most High",
+"note": "'most High' as a superlative divine title"
+},
+"keyTerms": [
+{
+"lemma": "fasted",
+"gloss": "English (translation)"
+},
+{
+"lemma": "three weeks",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.38a",
+"ref": "2Esd.6.38",
+"end": "2Esd.6.40",
+"heb": "Let heaven and earth be made; and thy word was a perfect work. … the sound of man’s voice was not yet formed. … Then commandedst thou a fair light to come forth of thy treasures, that thy work might appear.",
+"claim": "Esdras recounts that at creation God said 'Let heaven and earth be made' and his word was a perfect work; spirit, darkness and silence were around; then God commanded light from his treasures so his work might appear.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thy work might appear",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.1.1",
+"type": "back_reference",
+"note": "creation of heaven and earth",
+"to": [
+"Gen.1.1a"
+]
+},
+{
+"ref": "Gen.1.3",
+"type": "back_reference",
+"note": "command for light",
+"to": [
+"Gen.1.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "word",
+"gloss": "English (translation)"
+},
+{
+"lemma": "light",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heaven and earth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.41a",
+"ref": "2Esd.6.41",
+"end": "2Esd.6.44",
+"heb": "Upon the second day thou madest the spirit of the firmament … to the intent that of these some being planted of God and tilled might serve thee. … For as soon as thy word went forth the work was made.",
+"claim": "Esdras recounts that on the second day God made the firmament dividing the waters, and on the third gathered the waters into a seventh part and dried six parts so they might be planted and serve him; at his word fruit, flowers and fragrances appeared.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that the one part might go up, and the other remain beneath",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "to the intent that of these some being planted of God and tilled might serve thee",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.1.6",
+"type": "back_reference",
+"note": "firmament dividing waters",
+"to": [
+"Gen.1.6a"
+]
+},
+{
+"ref": "Gen.1.9",
+"type": "back_reference",
+"note": "waters gathered, dry land",
+"to": [
+"Gen.1.9a"
+]
+}
+],
+"metaCandidate": "Ancient geography: land six parts to water one",
+"flag": {
+"reason": "'six pats' in 6.42 is a typographical error for 'six parts'."
+},
+"keyTerms": [
+{
+"lemma": "firmament",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seventh part",
+"gloss": "English (translation)"
+},
+{
+"lemma": "word",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.45a",
+"ref": "2Esd.6.45",
+"end": "2Esd.6.48",
+"heb": "Upon the fourth day thou commandedst that the sun should shine … Upon the fifth day thou saidst unto the seventh part … that all people might praise thy wondrous works.",
+"claim": "Esdras recounts that on the fourth day God ordered sun, moon and stars to serve man, and on the fifth commanded the waters to bring forth birds and fish so that all peoples might praise his works.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that all people might praise thy wondrous works",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Gen.1.14",
+"type": "back_reference",
+"note": "lights in the firmament",
+"to": [
+"Gen.1.14a"
+]
+},
+{
+"ref": "Gen.1.20",
+"type": "back_reference",
+"note": "waters bring forth living creatures",
+"to": [
+"Gen.1.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sun",
+"gloss": "English (translation)"
+},
+{
+"lemma": "moon",
+"gloss": "English (translation)"
+},
+{
+"lemma": "stars",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.49a",
+"ref": "2Esd.6.49",
+"end": "2Esd.6.52",
+"heb": "Then didst thou ordain two living creatures, the one thou calledst Enoch, and the other Leviathan; … wherein are a thousand hills: … hast kept him to be devoured of whom thou wilt, and when.",
+"claim": "Esdras says God made two creatures, Enoch and Leviathan, separating them because the water could not hold both, giving Enoch the dry land of a thousand hills and Leviathan the seas, keeping them to be devoured by whom and when he wills.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"links": [
+{
+"ref": "Job.40.15",
+"type": "callback",
+"note": "the land creature (Behemoth)",
+"to": [
+"Job.40.15a"
+]
+},
+{
+"ref": "Ps.50.10",
+"type": "callback",
+"note": "'cattle upon a thousand hills'",
+"to": [
+"Ps.50.8a"
+]
+},
+{
+"ref": "Isa.27.1",
+"type": "callback",
+"note": "Leviathan",
+"to": [
+"Isa.27.1a"
+]
+}
+],
+"divergence": "Latin and Syriac 4 Ezra name the first creature Behemoth ('Behemoth'/'Enoch' variation in Latin manuscripts); the file reads 'Enoch' (unverified).",
+"flag": {
+"reason": "'Enoch' as the name of the land monster is a known textual corruption for Behemoth."
+},
+"keyTerms": [
+{
+"lemma": "Enoch",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Leviathan",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.53a",
+"ref": "2Esd.6.53",
+"end": "2Esd.6.54",
+"heb": "thou gavest commandment unto the earth, that before thee it should bring forth beasts … Adam also, whom thou madest lord of all thy creatures: of him come we all",
+"claim": "Esdras recounts that on the sixth day God ordered the earth to bring forth beasts and made Adam lord of all creatures, from whom all, including the chosen people, come.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"links": [
+{
+"ref": "Gen.1.24",
+"type": "back_reference",
+"note": "earth bringing forth beasts",
+"to": [
+"Gen.1.24a"
+]
+},
+{
+"ref": "Gen.1.26",
+"type": "back_reference",
+"note": "dominion over creatures",
+"to": [
+"Gen.1.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Adam",
+"gloss": "English (translation)"
+},
+{
+"lemma": "lord",
+"gloss": "English (translation)"
+},
+{
+"lemma": "creatures",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.55a",
+"ref": "2Esd.6.55",
+"end": "2Esd.6.59",
+"heb": "because thou madest the world for our sakes … thou hast said that they are nothing, but be like unto spittle … thy firstborn, thy only begotten, and thy fervent lover … If the world now be made for our sakes, why do we not possess an inheritance with the world?",
+"claim": "Esdras says he has recited this because God made the world for Israel's sake, while saying other peoples are nothing, like spittle and a drop; yet these nations rule and devour Israel, his firstborn and only begotten; he asks why Israel does not possess the world and how long this will last.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "the heathen",
+"ref": "2Esd.6.57",
+"note": "reputed as nothing yet devouring Israel"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "complaint",
+"criterion": "conclusion of the recital with 'why' and 'how long' questions"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because thou madest the world for our sakes",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"links": [
+{
+"ref": "Isa.40.15",
+"type": "callback",
+"note": "nations as 'a drop of a bucket'",
+"to": [
+"Isa.40.15a"
+]
+},
+{
+"ref": "Exod.4.22",
+"type": "callback",
+"note": "'Israel is my son, even my firstborn'",
+"to": [
+"Exod.4.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "firstborn",
+"gloss": "English (translation)"
+},
+{
+"lemma": "only begotten",
+"gloss": "English (translation)"
+},
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.1a",
+"ref": "2Esd.7.1",
+"end": "2Esd.7.5",
+"heb": "Up, Esdras, and hear the words that I am come to tell thee. … Speak on, my God. … The sea is set in a wide place, that it might be deep and great. … if he went not through the narrow, how could he come into the broad?",
+"claim": "The angel returns and gives a parable: the sea is wide and deep, but if its entrance were narrow like a river, none could reach the broad sea without passing the narrow.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "parable",
+"criterion": "extended comparison 'put the case ...'"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that it might be deep and great",
+"gloss": "",
+"class": "purpose",
+"who": "(unstated)"
+}
+],
+"ambiguity": "Esdras addresses the angel as 'my God'.",
+"keyTerms": [
+{
+"lemma": "narrow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "broad",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sea",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.6a",
+"ref": "2Esd.7.6",
+"end": "2Esd.7.9",
+"heb": "A city is builded, and set upon a broad field, and is full of all good things: … And one only path between them both, even between the fire and the water … how shall he receive this inheritance?",
+"claim": "The angel gives a second parable: a city full of good things has a narrow entrance between fire and deep water, wide enough for one person; an heir who never passes the danger cannot receive the inheritance.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "parable",
+"criterion": "hypothetical case 'If this city now were given'"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"keyTerms": [
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "path",
+"gloss": "English (translation)"
+},
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.10a",
+"ref": "2Esd.7.10",
+"end": "2Esd.7.14",
+"heb": "Even so also is Israel’s portion. … Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done. … For the entrances of the elder world were wide and sure, and brought immortal fruit.",
+"claim": "The angel, in God's first person, says Israel's portion is like this: God made the world for their sake, and when Adam transgressed, it was decreed that this world's entrances be narrow and painful; the living must pass these to receive what is laid up.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "Because for their sakes I made the world",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"ambiguity": "'the elder world' and its relation to the present and coming worlds is not defined.",
+"keyTerms": [
+{
+"lemma": "portion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "statutes",
+"gloss": "English (translation)"
+},
+{
+"lemma": "entrances",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.15a",
+"ref": "2Esd.7.15",
+"end": "2Esd.7.16",
+"heb": "seeing thou art but a corruptible man? … Why hast thou not considered in thy mind this thing that is to come, rather than that which is present?",
+"claim": "The angel asks why Esdras, a corruptible mortal, is disturbed and has not considered what is to come rather than the present.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "this thing that is to come, rather than that which is present",
+"note": "the future world to be considered above the present"
+},
+"keyTerms": [
+{
+"lemma": "corruptible",
+"gloss": "English (translation)"
+},
+{
+"lemma": "to come",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.17a",
+"ref": "2Esd.7.17",
+"end": "2Esd.7.18",
+"heb": "thou hast ordained in thy law, that the righteous should inherit these things, but that the ungodly should perish. … Nevertheless the righteous shall suffer strait things, and hope for wide",
+"claim": "Esdras says God's law ordains that the righteous inherit and the ungodly perish, but the righteous suffer narrow things hoping for wide while the wicked suffer and will not see the wide.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteous",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ungodly",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.19a",
+"ref": "2Esd.7.19",
+"end": "2Esd.7.25",
+"heb": "There is no judge above God, and none that hath understanding above the Highest. … For there be many that perish in this life, because they despise the law of God that is set before them. … said of the most High, that he is not … for the empty are empty things, and for the full are the full things.",
+"claim": "The angel says no judge is above God; many perish because they despise God's law, though he commanded them how to live; they disobeyed, said the most High does not exist, and denied his covenants; so empty things are for the empty and full for the full.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "the angel",
+"of": "those who perish",
+"ref": "2Esd.7.23",
+"note": "they deceived themselves, denied the most High, despised his law"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because they despise the law of God that is set before them",
+"gloss": "",
+"class": "causal",
+"who": "the angel"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "There is no judge above God, and none that hath understanding above the Highest",
+"note": "God ranked above every judge and understanding"
+},
+"keyTerms": [
+{
+"lemma": "judge",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "covenants",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.26a",
+"ref": "2Esd.7.26",
+"end": "2Esd.7.27",
+"heb": "the bride shall appear, and she coming forth shall be seen, that now is withdrawn from the earth. … shall see my wonders.",
+"claim": "The angel, in God's voice, says the time will come when the signs happen and the hidden bride appears, and whoever is delivered will see 'my wonders'.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "'Behold, the time shall come' with future statements"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"ambiguity": "The bride is not identified in the text.",
+"keyTerms": [
+{
+"lemma": "bride",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wonders",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.28a",
+"ref": "2Esd.7.28",
+"end": "2Esd.7.29",
+"heb": "For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years. … After these years shall my son Christ die, and all men that have life.",
+"claim": "The angel, speaking for God, says 'my son Jesus' will be revealed with his companions and the survivors will rejoice four hundred years, after which 'my son Christ' and all living people will die.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "future-tense sequence 'shall be revealed ... After these years shall ... die'"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"divergence": "The Latin reads 'filius meus Iesus'; the Syriac and other versions read 'my son the Messiah' (anointed) at 7.28 and other numbers of years in some versions (unverified).",
+"flag": {
+"reason": "The name 'Jesus' in 7.28 is a known variant against the other versions; the reading is text-critically uncertain."
+},
+"keyTerms": [
+{
+"lemma": "my son",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Jesus",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Christ",
+"gloss": "English (translation)"
+},
+{
+"lemma": "four hundred years",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.30a",
+"ref": "2Esd.7.30",
+"end": "2Esd.7.35",
+"heb": "the world shall be turned into the old silence seven days … And the earth shall restore those that are asleep in her … And the most High shall appear upon the seat of judgment … the good deeds shall be of force, and wicked deeds shall bear no rule.",
+"claim": "The angel says the world will return to primeval silence seven days, then the corruptible will die, the earth and dust will give up the dead, the most High will appear on the judgment seat, long-suffering will end, and reward will follow works.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "future 'shall' sequence"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "the most High shall appear upon the seat of judgment",
+"note": "'most High' as a superlative divine title"
+},
+"links": [
+{
+"ref": "Dan.12.2",
+"type": "callback",
+"note": "the dead sleeping in the dust awake",
+"to": [
+"Dan.12.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "silence",
+"gloss": "English (translation)"
+},
+{
+"lemma": "judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "restore",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.36a",
+"ref": "2Esd.7.36",
+"end": "2Esd.7.40",
+"heb": "Abraham prayed first for the Sodomites, and Moses for the fathers that sinned in the wilderness: … And Jesus after him for Israel in the time of Achan: … And Ezechias for the people in the time of Sennacherib: and many for many.",
+"claim": "Esdras lists intercessors: Abraham for Sodom, Moses for the wilderness generation, Joshua in Achan's time, Samuel and David, Solomon for the sanctuary, Elijah for rain and the dead, Hezekiah in Sennacherib's time, and many others.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the angel",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "list (historical recital)",
+"criterion": "enumeration of named figures with occasions"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "Abraham prayed first",
+"note": "Abraham named as first in the line of intercessors"
+},
+"links": [
+{
+"ref": "Gen.18.23",
+"type": "back_reference",
+"note": "Abraham's plea for Sodom",
+"to": [
+"Gen.18.22a"
+]
+},
+{
+"ref": "Exod.32.11",
+"type": "back_reference",
+"note": "Moses's plea after the calf",
+"to": [
+"Exod.32.11a"
+]
+},
+{
+"ref": "Josh.7.7",
+"type": "back_reference",
+"note": "Joshua's prayer at Achan's sin",
+"to": [
+"Josh.7.6a"
+]
+},
+{
+"ref": "1Sam.7.5",
+"type": "back_reference",
+"note": "Samuel prays for Israel",
+"to": [
+"1Sam.7.5a"
+]
+},
+{
+"ref": "2Sam.24.17",
+"type": "back_reference",
+"note": "David's plea at the plague",
+"to": [
+"2Sam.24.17a"
+]
+},
+{
+"ref": "1Kgs.8.30",
+"type": "back_reference",
+"note": "Solomon's prayer for the sanctuary",
+"to": [
+"1Kgs.8.28a"
+]
+},
+{
+"ref": "1Kgs.18.42",
+"type": "back_reference",
+"note": "Elijah prays for rain",
+"to": [
+"1Kgs.18.41a"
+]
+},
+{
+"ref": "1Kgs.17.21",
+"type": "back_reference",
+"note": "Elijah prays for the dead child",
+"to": [
+"1Kgs.17.19a"
+]
+},
+{
+"ref": "2Kgs.19.15",
+"type": "back_reference",
+"note": "Hezekiah's prayer against Sennacherib",
+"to": [
+"2Kgs.19.14a"
+]
+}
+],
+"divergence": "The file lacks the 'missing fragment' (about 70 verses on the intermediate state and judgment) found in Latin manuscripts and modern editions; this file's 7.36 corresponds to 7.106 in modern numbering (unverified).",
+"metaCandidate": "Sennacherib's campaign against Judah (701 BCE)",
+"ambiguity": "'Jesus' in 7.37 is Joshua son of Nun.",
+"keyTerms": [
+{
+"lemma": "prayed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Achan",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sennacherib",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.41a",
+"ref": "2Esd.7.41",
+"end": "2Esd.7.45",
+"heb": "wherefore shall it not be so now also? … This present life is not the end where much glory doth abide; therefore have they prayed for the weak. … But the day of doom shall be the end of this time, and the beginning of the immortality for to come … Then shall no man be able to save him that is destroyed",
+"claim": "Esdras asks why intercession should not avail now; the angel says intercession belonged to this present life, but the day of judgment ends this time and begins immortality, and then no one can save the condemned or harm the victor.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "therefore have they prayed for the weak",
+"gloss": "",
+"class": "causal",
+"who": "the angel"
+}
+],
+"keyTerms": [
+{
+"lemma": "day of doom",
+"gloss": "English (translation)"
+},
+{
+"lemma": "immortality",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.46a",
+"ref": "2Esd.7.46",
+"end": "2Esd.7.47",
+"heb": "This is my first and last saying, that it had been better not to have given the earth unto Adam: or else, when it was given him, to have restrained him from sinning.",
+"claim": "Esdras says his first and last word is that it would have been better not to give the earth to Adam or else to restrain him from sinning, for what profit is life in sorrow followed by punishment.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the angel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "it had been better not to have given the earth unto Adam",
+"note": "not giving the earth to Adam ranked above the actual outcome"
+},
+"keyTerms": [
+{
+"lemma": "Adam",
+"gloss": "English (translation)"
+},
+{
+"lemma": "better",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.48a",
+"ref": "2Esd.7.48",
+"end": "2Esd.7.56",
+"heb": "O thou Adam, what hast thou done? for though it was thou that sinned, thou art not fallen alone, but we all that come of thee. … shall shine above the stars, whereas our faces shall be blacker than darkness? … (For we have walked in unpleasant places.)",
+"claim": "Esdras laments to Adam that his fall is shared by all his descendants, and asks what profit there is in promises of immortality, hope, dwellings, paradise and shining faces when 'we' have done deeds of death and will be darker than darkness.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "Adam / the angel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "apostrophe 'O thou Adam' and series of 'what profit' questions"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "the faces of them which have used abstinence shall shine above the stars, whereas our faces shall be blacker than darkness",
+"note": "contrasts the righteous above the stars with the wicked below darkness; also 'most wicked', 'most High'"
+},
+"links": [
+{
+"ref": "Dan.12.3",
+"type": "callback",
+"note": "the righteous shining as the stars",
+"to": [
+"Dan.12.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Adam",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fallen",
+"gloss": "English (translation)"
+},
+{
+"lemma": "paradise",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.57a",
+"ref": "2Esd.7.57",
+"end": "2Esd.7.61",
+"heb": "This is the condition of the battle, which man that is born upon the earth shall fight; … Choose thee life, that thou mayest live. … Nevertheless they believed not him, nor yet the prophets after him, no nor me which have spoken unto them,",
+"claim": "The angel says life is a contest: the overcome suffer and the victorious receive the reward; this is the life of which Moses said 'Choose life that thou mayest live', but they believed neither Moses, the prophets nor 'me'.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "the angel / God",
+"of": "the people",
+"ref": "2Esd.7.60",
+"note": "they believed neither Moses, the prophets, nor God"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thou mayest live",
+"gloss": "",
+"class": "purpose",
+"who": "Moses (quoted)"
+},
+{
+"marker": "other",
+"heb": "That there should not be such heaviness in their destruction, as shall be joy over them that are persuaded to salvation",
+"gloss": "",
+"class": "result",
+"who": "God (obscure)"
+}
+],
+"links": [
+{
+"ref": "Deut.30.19",
+"type": "quotation",
+"note": "'choose life, that ... thou ... mayest live'",
+"to": [
+"Deut.30.19a"
+]
+}
+],
+"flag": {
+"reason": "7.61 is syntactically obscure in this English text; the classification of its 'That' clause is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "battle",
+"gloss": "English (translation)"
+},
+{
+"lemma": "choose life",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Moses",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.62a",
+"ref": "2Esd.7.62",
+"end": "2Esd.7.66",
+"heb": "I know, Lord, that the most High is called merciful … And that he is patient, and long suffereth those that have sinned, as his creatures; … for he multiplieth more and more mercies",
+"claim": "Esdras says the most High is called merciful to those not yet born and those who turn to his law, patient and long-suffering toward sinners as his creatures, bountiful, and of great mercy, multiplying mercies to past, present and future.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the angel / the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "confession of divine attributes",
+"criterion": "series 'that he is ...' clauses"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"priority": {
+"kind": "ranking",
+"heb": "he multiplieth more and more mercies",
+"note": "increasing mercy; also 'most High'"
+},
+"links": [
+{
+"ref": "Exod.34.6",
+"type": "callback",
+"note": "merciful, longsuffering, abundant in mercy",
+"to": [
+"Exod.34.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "merciful",
+"gloss": "English (translation)"
+},
+{
+"lemma": "long suffereth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "bountiful",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.7.67a",
+"ref": "2Esd.7.67",
+"end": "2Esd.7.70",
+"heb": "For if he shall not multiply his mercies, the world would not continue … the ten thousandth part of men should not remain living. … There should be very few left peradventure in an innumerable multitude.",
+"claim": "Esdras argues that without God's multiplied mercies and pardon the world would not continue and hardly a ten-thousandth of humanity would survive.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the angel / the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "argument",
+"criterion": "conditional 'if he ... not' sentences"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they which have committed iniquities might be eased of them",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "mercies",
+"gloss": "English (translation)"
+},
+{
+"lemma": "pardoneth",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.1a",
+"ref": "2Esd.8.1",
+"end": "2Esd.8.3",
+"heb": "The most High hath made this world for many, but the world to come for few. … but little dust that gold cometh of … There be many created, but few shall be saved.",
+"claim": "The angel says the most High made this world for many but the world to come for few; as the earth gives much clay and little gold-dust, many are created but few will be saved.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "similitude",
+"criterion": "comparison 'As ... even so is the course of this present world'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "this world for many, but the world to come for few",
+"note": "contrasts many and few; 'most High'"
+},
+"links": [
+{
+"ref": "Matt.22.14",
+"type": "callback",
+"note": "many called/created, few chosen/saved",
+"to": [
+"Matt.22.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "world to come",
+"gloss": "English (translation)"
+},
+{
+"lemma": "few",
+"gloss": "English (translation)"
+},
+{
+"lemma": "saved",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.4a",
+"ref": "2Esd.8.4",
+"end": "2Esd.8.5",
+"heb": "Swallow then down, O my soul, understanding, and devour wisdom. … For thou hast agreed to give ear, and art willing to prophesy",
+"claim": "Esdras urges his soul to take in understanding and wisdom, since it has agreed to listen and is willing to prophesy, having no longer span than life.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "his own soul",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "self-address",
+"criterion": "apostrophe 'O my soul'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"keyTerms": [
+{
+"lemma": "understanding",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wisdom",
+"gloss": "English (translation)"
+},
+{
+"lemma": "prophesy",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.6a",
+"ref": "2Esd.8.6",
+"end": "2Esd.8.11",
+"heb": "give us seed unto our heart, and culture to our understanding, that there may come fruit of it … For thou art alone, and we all one workmanship of thine hands … That the thing which is fashioned may be nourished for a time",
+"claim": "Esdras prays that God give seed and cultivation to their hearts so fruit may come, since all are the work of his hands; he describes God forming the body in the womb and providing milk so it may be nourished.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address with petitions and recital"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that we may pray before thee",
+"gloss": "",
+"class": "purpose",
+"who": "Esdras"
+},
+{
+"marker": "other",
+"heb": "that there may come fruit of it",
+"gloss": "",
+"class": "purpose",
+"who": "Esdras"
+},
+{
+"marker": "other",
+"heb": "That the thing which is fashioned may be nourished for a time",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "seed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "workmanship",
+"gloss": "English (translation)"
+},
+{
+"lemma": "womb",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.12a",
+"ref": "2Esd.8.12",
+"end": "2Esd.8.14",
+"heb": "Thou broughtest it up with thy righteousness, and nurturedst it in thy law … If therefore thou shalt destroy him which with so great labour was fashioned",
+"claim": "Esdras says God raised his creature with righteousness and law and will put it to death and revive it; he questions God's destroying what was so laboriously made when preservation is easy by his command.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer",
+"criterion": "second-person address"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that the thing which was made might be preserved",
+"gloss": "",
+"class": "content",
+"who": "Esdras"
+}
+],
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "destroy",
+"gloss": "English (translation)"
+},
+{
+"lemma": "preserved",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.15a",
+"ref": "2Esd.8.15",
+"end": "2Esd.8.19",
+"heb": "touching man in general, thou knowest best … Therefore will I begin to pray before thee for myself and for them … This is the beginning of the words of Esdras, before he was taken up: and I said,",
+"claim": "Esdras says God knows best about humanity in general, but he grieves for God's people and inheritance, and will pray for himself and them; a heading then marks the beginning of the words of Esdras before he was taken up.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "prayer introduction with heading",
+"criterion": "first-person announcement and a third-person title 'This is the beginning of the words of Esdras'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for whose sake I am sorry",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+},
+{
+"marker": "other",
+"heb": "for I see the falls of us that dwell in the land",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "thou knowest best",
+"note": "God's knowledge of humanity ranked best"
+},
+"ambiguity": "The heading in 8.19 shifts to the third person; whether it belongs to the author or an editor is not stated.",
+"flag": {
+"reason": "The heading 'before he was taken up' presupposes an assumption of Esdras reported elsewhere; its place in the text is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "pray",
+"gloss": "English (translation)"
+},
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "taken up",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.20a",
+"ref": "2Esd.8.20",
+"end": "2Esd.8.23",
+"heb": "O Lord, thou that dwellest in everlastingness … before whom the hosts of angels stand with trembling, … whose word is true, and sayings constant … which the truth witnesseth:",
+"claim": "Esdras addresses the Lord as dwelling in eternity, beholding heaven and air, with an inestimable throne and incomprehensible glory, before whom angels tremble, whose word is true and command strong, whose look dries the depths and wrath melts mountains.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymnic invocation",
+"criterion": "series of relative clauses 'whose ...' in address to God"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"links": [
+{
+"ref": "Mic.1.4",
+"type": "callback",
+"note": "mountains melting before God",
+"to": [
+"Mic.1.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "throne",
+"gloss": "English (translation)"
+},
+{
+"lemma": "glory",
+"gloss": "English (translation)"
+},
+{
+"lemma": "word",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.24a",
+"ref": "2Esd.8.24",
+"end": "2Esd.8.30",
+"heb": "O hear the prayer of thy servant, and give ear to the petition of thy creature. … O look not upon the sins of thy people; but on them which serve thee in truth. … Take thou no indignation at them which are deemed worse than beasts",
+"claim": "Esdras asks God to hear him, to look not on the people's sins but on those who serve him in truth, keep his testimonies, know his fear and teach his law, and not to be angry with those worse than beasts but love those who trust his righteousness.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "petition",
+"criterion": "imperatives and prohibitions 'O look not ... but'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "them which are deemed worse than beasts",
+"note": "some people ranked worse than beasts"
+},
+"keyTerms": [
+{
+"lemma": "prayer",
+"gloss": "English (translation)"
+},
+{
+"lemma": "testimonies",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.31a",
+"ref": "2Esd.8.31",
+"end": "2Esd.8.36",
+"heb": "but because of us sinners thou shalt be called merciful. … For what is man, that thou shouldest take displeasure at him? … them is no man among them that be born, but he hath dealt wickedly … if thou be merciful unto them which have not the confidence of good works.",
+"claim": "Esdras says God will be called merciful because of sinners who lack works of righteousness, the just being rewarded from their own deeds; no one born is without sin, and God's righteousness and goodness will be shown in mercy to those without good works.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "petition with reasons",
+"criterion": "'For' clauses grounding the appeal"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because of us sinners thou shalt be called merciful",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"links": [
+{
+"ref": "Ps.8.5",
+"type": "callback",
+"note": "'What is man, that thou art mindful of him'",
+"to": [
+"Ps.8.4a"
+]
+},
+{
+"ref": "1Kgs.8.46",
+"type": "callback",
+"note": "'there is no man that sinneth not'",
+"to": [
+"1Kgs.8.46a"
+]
+}
+],
+"flag": {
+"reason": "'them is no man' in 8.35 is an evident misprint for 'there is no man'."
+},
+"keyTerms": [
+{
+"lemma": "merciful",
+"gloss": "English (translation)"
+},
+{
+"lemma": "works of righteousness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.37a",
+"ref": "2Esd.8.37",
+"end": "2Esd.8.41",
+"heb": "Some things hast thou spoken aright, and according unto thy words it shall be. … But I will rejoice over the disposition of the righteous … even so is it of them that are sown in the world; they shall not all be saved.",
+"claim": "The angel, speaking for God, says some of Esdras's words are right; he will not consider the sinners but rejoice over the righteous and their reward; as not all a farmer's seed grows, not all sown in the world will be saved.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "God (through the angel)",
+"of": "Esdras",
+"ref": "2Esd.8.37",
+"note": "'Some things hast thou spoken aright'"
+}
+],
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "similitude",
+"criterion": "comparison 'as the husbandman ... even so'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"keyTerms": [
+{
+"lemma": "righteous",
+"gloss": "English (translation)"
+},
+{
+"lemma": "husbandman",
+"gloss": "English (translation)"
+},
+{
+"lemma": "saved",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.42a",
+"ref": "2Esd.8.42",
+"end": "2Esd.8.45",
+"heb": "Even so perisheth man also, which is formed with thy hands, and is called thine own image … have mercy upon thine own inheritance: for thou art merciful unto thy creature.",
+"claim": "Esdras answers that seed perishes without rain or with too much, but man, formed by God's hands and called his image, should not be like seed; he asks God to spare his people because he is merciful.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "petition",
+"criterion": "comparison followed by imperatives 'Be not wroth ... spare'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for thou art merciful unto thy creature",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"links": [
+{
+"ref": "Gen.1.27",
+"type": "callback",
+"note": "man made in God's image",
+"to": [
+"Gen.1.27a"
+]
+}
+],
+"flag": {
+"reason": "8.44 'because thou art like unto him' is obscure in this English text."
+},
+"keyTerms": [
+{
+"lemma": "image",
+"gloss": "English (translation)"
+},
+{
+"lemma": "inheritance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "merciful",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.46a",
+"ref": "2Esd.8.46",
+"end": "2Esd.8.49",
+"heb": "Things present are for the present, and things to cometh for such as be to come. … For thou comest far short that thou shouldest be able to love my creature more than I … In this also thou art marvellous before the most High:",
+"claim": "The angel, in God's voice, says present things are for the present and future for the future; Esdras falls far short of loving 'my creature' more than God; God has drawn near to him but never to the unrighteous, and he is marvellous before the most High for his humility.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "the angel (for God)",
+"of": "Esdras",
+"ref": "2Esd.8.48",
+"note": "marvellous before the most High for humbling himself"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "to love my creature more than I",
+"note": "God's love for creation ranked above Esdras's"
+},
+"keyTerms": [
+{
+"lemma": "creature",
+"gloss": "English (translation)"
+},
+{
+"lemma": "marvellous",
+"gloss": "English (translation)"
+},
+{
+"lemma": "humbled",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.50a",
+"ref": "2Esd.8.50",
+"end": "2Esd.8.54",
+"heb": "because they have walked in great pride. … For unto you is paradise opened, the tree of life is planted … in the end is shewed the treasure of immortality.",
+"claim": "The angel says miseries will come on those in the last time for their pride, but for Esdras and those like him paradise is opened, the tree of life planted, a city built, rest granted, evil sealed up and immortality shown.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because they have walked in great pride",
+"gloss": "",
+"class": "causal",
+"who": "the angel"
+}
+],
+"links": [
+{
+"ref": "Gen.2.9",
+"type": "callback",
+"note": "'tree of life'",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "paradise",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tree of life",
+"gloss": "English (translation)"
+},
+{
+"lemma": "immortality",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.55a",
+"ref": "2Esd.8.55",
+"end": "2Esd.8.61",
+"heb": "ask thou no more questions concerning the multitude of them that perish. … And said in their heart, that there is no God … for it was not his will that men should come to nought: … And therefore is my judgment now at hand.",
+"claim": "The angel tells Esdras to stop asking about the perishing, who despised the most High and his law, trampled the righteous and said there is no God; it was not God's will that people perish, but they defiled their maker's name, and therefore 'my judgment' is at hand.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "the angel",
+"of": "those who perish",
+"ref": "2Esd.8.56",
+"note": "they despised the most High and his law, trampled his righteous"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "For when they had taken liberty, they despised the most High",
+"gloss": "",
+"class": "causal",
+"who": "the angel"
+},
+{
+"marker": "other",
+"heb": "And therefore is my judgment now at hand",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "they despised the most High",
+"note": "'most High' as a superlative divine title"
+},
+"links": [
+{
+"ref": "Ps.14.1",
+"type": "callback",
+"note": "said in his heart, 'there is no God'",
+"to": [
+"Ps.14.1a",
+"Ps.14.1b"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "no God",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.8.62a",
+"ref": "2Esd.8.62",
+"end": "2Esd.8.63",
+"heb": "These things have I not shewed unto all men, but unto thee, and a few like thee. … but at what time, thou hast not shewed me.",
+"claim": "The angel says these things are shown only to Esdras and a few like him; Esdras says the wonders of the last times have been shown but not their time.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "the angel",
+"of": "Esdras",
+"ref": "2Esd.8.62",
+"note": "among the few to whom these things are shown"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"keyTerms": [
+{
+"lemma": "shewed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "last times",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.1a",
+"ref": "2Esd.9.1",
+"end": "2Esd.9.4",
+"heb": "Measure thou the time diligently in itself … wherein the Highest will begin to visit the world which he made. … the most High spake of those things from the days that were before thee, even from the beginning.",
+"claim": "The angel says that when part of the signs has passed, and earthquakes and tumults are seen, Esdras will know it is the time when the Highest begins to visit the world and that the most High spoke of these things from the beginning.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "the Highest will begin to visit",
+"note": "'most High' as a superlative divine title"
+},
+"keyTerms": [
+{
+"lemma": "signs",
+"gloss": "English (translation)"
+},
+{
+"lemma": "visit",
+"gloss": "English (translation)"
+},
+{
+"lemma": "from the beginning",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.5a",
+"ref": "2Esd.9.5",
+"end": "2Esd.9.6",
+"heb": "For like as all that is made in the world hath a beginning and an end … Even so the times also of the Highest have plain beginnings in wonder and powerful works, and endings in effects and signs.",
+"claim": "The angel says that as everything made has a beginning and end, so the times of the Highest begin in wonders and end in signs.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "the times also of the Highest",
+"note": "'most High' as a superlative divine title"
+},
+"keyTerms": [
+{
+"lemma": "beginning",
+"gloss": "English (translation)"
+},
+{
+"lemma": "end",
+"gloss": "English (translation)"
+},
+{
+"lemma": "times",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.7a",
+"ref": "2Esd.9.7",
+"end": "2Esd.9.9",
+"heb": "every one that shall be saved, and shall be able to escape by his works, and by faith … shall see my salvation in my land, and within my borders: for I have sanctified them for me from the beginning. … they that have cast them away despitefully shall dwell in torments.",
+"claim": "The angel, in God's voice, says everyone saved by works and faith will be kept from the perils and see 'my salvation in my land', for God sanctified them from the beginning, while those who abused his ways will dwell in torment.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for I have sanctified them for me from the beginning",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"keyTerms": [
+{
+"lemma": "works",
+"gloss": "English (translation)"
+},
+{
+"lemma": "faith",
+"gloss": "English (translation)"
+},
+{
+"lemma": "salvation",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.10a",
+"ref": "2Esd.9.10",
+"end": "2Esd.9.13",
+"heb": "And they that have loathed my law … when as yet place of repentance was open unto them … The same must know it after death by pain. … enquire how the righteous shall be saved, whose the world is, and for whom the world is created.",
+"claim": "The angel, for God, says those who received benefits but did not know him and loathed his law while repentance was open must know it after death through pain; Esdras should ask not how the ungodly will be punished but how the righteous, for whom the world was created, will be saved.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "repentance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "after death",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.14a",
+"ref": "2Esd.9.14",
+"end": "2Esd.9.16",
+"heb": "there be many more of them which perish, than of them which shall be saved: … Like as a wave is greater than a drop.",
+"claim": "Esdras repeats that many more perish than are saved, as a wave is greater than a drop.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the angel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "many more of them which perish, than of them which shall be saved: Like as a wave is greater than a drop",
+"note": "the perishing outnumber the saved"
+},
+"keyTerms": [
+{
+"lemma": "perish",
+"gloss": "English (translation)"
+},
+{
+"lemma": "saved",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.17a",
+"ref": "2Esd.9.17",
+"end": "2Esd.9.22",
+"heb": "Like as the field is, so is also the seed … when I prepared the world, which was not yet made … have kept me a grape of the cluster, and a plant of a great people. … Let the multitude perish then, which was born in vain",
+"claim": "The angel, for God, says the work matches the worker; when God prepared the world no one opposed him, but now created people are corrupted; seeing the peril he spared it and kept a grape from the cluster and a plant from a great people; let the multitude born in vain perish but his grape and plant be kept.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for with great labour have I made it perfect",
+"gloss": "",
+"class": "causal",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Isa.65.8",
+"type": "callback",
+"note": "grape/new wine kept in the cluster",
+"to": [
+"Isa.65.8a"
+]
+}
+],
+"flag": {
+"reason": "9.19 'by a law which is unsearchable rid themselves' is obscure in this English text."
+},
+"keyTerms": [
+{
+"lemma": "grape",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cluster",
+"gloss": "English (translation)"
+},
+{
+"lemma": "plant",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.23a",
+"ref": "2Esd.9.23",
+"end": "2Esd.9.25",
+"heb": "go into a field of flowers, where no house is builded, and eat only the flowers of the field … And pray unto the Highest continually, then will I come and talk with thee.",
+"claim": "The angel tells Esdras to wait seven more days without fasting, going to a field of flowers with no house, eating only flowers without meat or wine, and praying to the Highest, after which he will come again.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "imperatives with prohibitions 'taste no flesh, drink no wine'"
+},
+"setting": "Continuation of the third vision period (chapters 8-9): Esdras's prayer for Israel and the angel's answers; then the instruction to go to the field Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "pray unto the Highest",
+"note": "'most High' as a superlative divine title"
+},
+"flag": {
+"reason": "The parenthesis in 9.23-24 is in the English text; its bounds may be the translator's."
+},
+"keyTerms": [
+{
+"lemma": "field",
+"gloss": "English (translation)"
+},
+{
+"lemma": "flowers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seven days",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.26a",
+"ref": "2Esd.9.26",
+"end": "2Esd.9.28",
+"heb": "So I went my way into the field which is called Ardath … After seven days I sat upon the grass, and my heart was vexed within me … began to talk before the most High",
+"claim": "Esdras goes to the field called Ardath as commanded, eats herbs, and after seven days, troubled, speaks before the most High.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense report"
+},
+"setting": "Field of Ardath, start of the fourth vision period.",
+"priority": {
+"kind": "ranking",
+"heb": "before the most High",
+"note": "'most High' as a superlative divine title"
+},
+"divergence": "The place-name varies in the versions (Ardat, Arphad, etc.) (unverified).",
+"metaCandidate": "Location of the field Ardath",
+"keyTerms": [
+{
+"lemma": "Ardath",
+"gloss": "English (translation)"
+},
+{
+"lemma": "field",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.29a",
+"ref": "2Esd.9.29",
+"end": "2Esd.9.31",
+"heb": "thou wast shewed unto our fathers in the wilderness … Hear me, O Israel; and mark my words, thou seed of Jacob. … For, behold, I sow my law in you, and it shall bring fruit in you, and ye shall be honoured in it for ever.",
+"claim": "Esdras says God appeared to the fathers in the barren wilderness after Egypt and said 'Hear me, O Israel ... I sow my law in you, and it shall bring fruit in you, and ye shall be honoured in it for ever'.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "prayer with quoted divine speech",
+"criterion": "second-person address quoting God's words"
+},
+"setting": "Field of Ardath.",
+"links": [
+{
+"ref": "Deut.6.4",
+"type": "callback",
+"note": "'Hear, O Israel'",
+"to": [
+"Deut.6.4a"
+]
+}
+],
+"ambiguity": "The quoted divine words are not a verbatim citation of a known passage.",
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Israel",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.32a",
+"ref": "2Esd.9.32",
+"end": "2Esd.9.37",
+"heb": "But our fathers, which received the law, kept it not … For we that have received the law perish by sin … Notwithstanding the law perisheth not, but remaineth in his force.",
+"claim": "Esdras says the fathers who received the law did not keep it and perished, though the law did not perish because it was God's; unlike other vessels whose contents perish with them, Israel perishes by sin while the law remains in force.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "the fathers",
+"ref": "2Esd.9.32",
+"note": "they received the law and kept it not"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "argument within prayer",
+"criterion": "comparison 'it is a custom ... but with us it hath not happened so'"
+},
+"setting": "Field of Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for it was thine",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+},
+{
+"marker": "other",
+"heb": "because they kept not the thing that was sown in them",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"flag": {
+"reason": "9.36 ends without completing its sentence in this text."
+},
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "perish",
+"gloss": "English (translation)"
+},
+{
+"lemma": "force",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.38a",
+"ref": "2Esd.9.38",
+"end": "2Esd.9.42",
+"heb": "upon the right side I saw a woman, and, behold, she mourned and wept with a loud voice … Sir, let me alone, that I may bewail myself",
+"claim": "Esdras sees a mourning woman with torn clothes and ashes on her head; he asks why she weeps and she asks to be left alone to lament.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "vision report with dialogue",
+"criterion": "'I saw ... behold' followed by exchange"
+},
+"setting": "Field of Ardath.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that I may bewail myself, and add unto my sorrow",
+"gloss": "",
+"class": "purpose",
+"who": "the woman"
+}
+],
+"ambiguity": "The woman is not identified at this point in the unit.",
+"keyTerms": [
+{
+"lemma": "woman",
+"gloss": "English (translation)"
+},
+{
+"lemma": "mourned",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ashes",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.9.43a",
+"ref": "2Esd.9.43",
+"end": "2Esd.9.47",
+"heb": "I thy servant have been barren, and had no child, though I had an husband thirty years … After thirty years God heard me thine handmaid, looked upon my misery … So when he grew up, and came to the time that he should have a wife, I made a feast.",
+"claim": "The woman says she was barren thirty years and prayed constantly to the Highest; God heard her and gave her a son, whom she raised with labour, and when he was of age to marry she made a feast.",
+"speaker": {
+"type": "human",
+"name": "the mourning woman",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative speech",
+"criterion": "first-person account by a character"
+},
+"setting": "Field of Ardath.",
+"priority": {
+"kind": "ranking",
+"heb": "make my, prayer to the Highest",
+"note": "'most High' as a superlative divine title"
+},
+"links": [
+{
+"ref": "1Sam.1.11",
+"type": "callback",
+"note": "barren woman whose misery God looks upon and who is given a son",
+"to": [
+"1Sam.1.9a"
+]
+}
+],
+"flag": {
+"reason": "'make my, prayer' (9.44) has a stray comma in the file."
+},
+"keyTerms": [
+{
+"lemma": "barren",
+"gloss": "English (translation)"
+},
+{
+"lemma": "handmaid",
+"gloss": "English (translation)"
+},
+{
+"lemma": "son",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.1a",
+"ref": "2Esd.10.1",
+"end": "2Esd.10.4",
+"heb": "And it so came to pass, that when my son was entered into his wedding chamber, he fell down, and died. … And I do now purpose not to return into the city, but here to stay, and neither to eat nor drink, but continually to mourn and to fast until I die",
+"claim": "The woman, as reported by Ezra, tells that her son died on entering his wedding chamber, that she fled to this field after her neighbours' comfort ceased, and that she intends to stay there fasting and mourning until she dies.",
+"speaker": {
+"type": "human",
+"name": "the mourning woman",
+"mediator": "Ezra (report)"
+},
+"addressee": "Ezra",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "first-person speech of the woman continuing from 2Esd.9, embedded in Ezra's report"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "to the end I might be quiet",
+"gloss": "",
+"class": "purpose",
+"who": "the neighbours' ceasing (or the woman's own aim); the clause's subject is left open"
+}
+],
+"links": [
+{
+"ref": "2Esd.9.43",
+"type": "back_reference",
+"note": "continues the woman's story of her son begun in the preceding chapter (same speech)",
+"to": [
+"2Esd.9.43a"
+]
+}
+],
+"ambiguity": "Whose purpose 'to the end I might be quiet' expresses is not fixed by the syntax.",
+"keyTerms": [
+{
+"lemma": "wedding chamber",
+"gloss": "English (translation)"
+},
+{
+"lemma": "mourn",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.5a",
+"ref": "2Esd.10.5",
+"end": "2Esd.10.8",
+"heb": "Then left I the meditations wherein I was, and spake to her in anger, saying, … Thou foolish woman above all other, seest thou not our mourning, and what happeneth unto us? … How that Sion our mother is full of all heaviness, and much humbled, mourning very sore?",
+"claim": "Ezra reports that he rebuked the woman in anger, calling her foolish above all others for grieving one son while Sion their mother mourns in heaviness.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "the mourning woman",
+"evaluations": [
+{
+"evaluator": "Ezra",
+"of": "the mourning woman",
+"ref": "2Esd.10.6",
+"note": "called 'foolish woman above all other' for mourning one son amid Sion's grief"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "seer's report introducing his own rhetorical questions to the woman"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"priority": {
+"kind": "ranking",
+"heb": "Thou foolish woman above all other",
+"note": "Ezra ranks the woman's folly above that of all other women."
+},
+"ambiguity": "'Sion our mother' is personified; the referent (city or people) is left open here and resolved only in 10.44.",
+"keyTerms": [
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "foolish",
+"gloss": "English (translation)"
+},
+{
+"lemma": "mourning",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.9a",
+"ref": "2Esd.10.9",
+"end": "2Esd.10.14",
+"heb": "For ask the earth, and she shall tell thee, that it is she which ought to mourn for the fall of so many that grow upon her. … Who then should make more mourning than she, that hath lost so great a multitude; and not thou, which art sorry but for one? … even so the earth also hath given her fruit, namely, man, ever since the beginning unto him that made her.",
+"claim": "Ezra argues that the earth, from which all came and from which all others shall come, and of whose offspring most walk into destruction, has more reason to mourn than the woman who lost one son.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "the mourning woman",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "disputation",
+"criterion": "argument from the greater to the lesser with hypothetical objection ('if thou sayest ... then say I')"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because I have lost the fruit of my womb",
+"gloss": "",
+"class": "causal",
+"who": "the woman (hypothetical objection)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Who then should make more mourning than she",
+"note": "The earth's cause for mourning is ranked above the woman's, because of the multitude lost."
+},
+"keyTerms": [
+{
+"lemma": "earth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fruit",
+"gloss": "English (translation)"
+},
+{
+"lemma": "destruction",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.15a",
+"ref": "2Esd.10.15",
+"end": "2Esd.10.17",
+"heb": "Now therefore keep thy sorrow to thyself, and bear with a good courage that which hath befallen thee. … For if thou shalt acknowledge the determination of God to be just, thou shalt both receive thy son in time, and shalt be commended among women. … Go thy way then into the city to thine husband.",
+"claim": "Ezra counsels the woman to bear her sorrow, telling her that if she acknowledges God's determination as just she will receive her son in time and be commended among women, and sends her back to her husband.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "the mourning woman",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperatives followed by a conditional promise"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "if thou shalt acknowledge the determination of God to be just",
+"gloss": "",
+"class": "condition",
+"who": "the woman"
+}
+],
+"keyTerms": [
+{
+"lemma": "determination",
+"gloss": "English (translation)"
+},
+{
+"lemma": "just",
+"gloss": "English (translation)"
+},
+{
+"lemma": "receive",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.18a",
+"ref": "2Esd.10.18",
+"end": "2Esd.10.18",
+"heb": "And she said unto me, That will I not do: I will not go into the city, but here will I die.",
+"claim": "The woman refuses to go into the city and declares that she will die in the field.",
+"speaker": {
+"type": "human",
+"name": "the mourning woman",
+"mediator": "Ezra (report)"
+},
+"addressee": "Ezra",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "reported refusal in first person"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"keyTerms": [
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "die",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.19a",
+"ref": "2Esd.10.19",
+"end": "2Esd.10.23",
+"heb": "be comforted in regard of the sorrow of Jerusalem. … For thou seest that our sanctuary is laid waste, our altar broken down, our temple destroyed; … the ark of our covenant is spoiled, our holy things are defiled, and the name that is called upon us is almost profaned: our children are put to shame, our priests are burnt … And, which is the greatest of all, the seal of Sion hath now lost her honour; for she is delivered into the hands of them that hate us.",
+"claim": "Ezra urges the woman to be comforted in view of Jerusalem's sorrow, listing the waste of the sanctuary, altar and temple, the spoiling of the ark, the burning of priests and captivity of Levites, and, greatest of all, that the seal of Sion has lost her honour into the hands of enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "the mourning woman",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "lament",
+"criterion": "catalogue of first-person-plural losses ('our sanctuary ... our altar ... our temple')"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"priority": {
+"kind": "ranking",
+"heb": "which is the greatest of all, the seal of Sion hath now lost her honour",
+"note": "Ezra ranks the loss of the 'seal of Sion' above all the other listed losses."
+},
+"metaCandidate": "Destruction of the Jerusalem temple (narrative setting: Babylonian destruction of 587/586 BCE; the book's own frame is often compared with the Roman destruction of 70 CE)",
+"flag": {
+"reason": "'the seal of Sion' is an opaque translator's rendering (Latin signaculum); its referent depends on the version. In 10.20 the file reads 'be counselled. by me' with a stray full stop (typographical fault in the KJV text as digitised)."
+},
+"keyTerms": [
+{
+"lemma": "sanctuary",
+"gloss": "English (translation)"
+},
+{
+"lemma": "temple",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ark",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seal",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.24a",
+"ref": "2Esd.10.24",
+"end": "2Esd.10.24",
+"heb": "And therefore shake off thy great heaviness, and put away the multitude of sorrows, that the Mighty may be merciful unto thee again, and the Highest shall give thee rest and ease from thy labour.",
+"claim": "Ezra tells the woman to put away her sorrows so that the Mighty may be merciful to her again and the Highest give her rest.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "the mourning woman",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative with final clause"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that the Mighty may be merciful unto thee again",
+"gloss": "",
+"class": "purpose",
+"who": "Ezra's aim for the woman (the Mighty's mercy)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Highest",
+"note": "divine title in superlative form ('Highest'): the text ranks God above all; nothing else is compared here."
+},
+"keyTerms": [
+{
+"lemma": "Mighty",
+"gloss": "English (translation)"
+},
+{
+"lemma": "merciful",
+"gloss": "English (translation)"
+},
+{
+"lemma": "rest",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.25a",
+"ref": "2Esd.10.25",
+"end": "2Esd.10.27",
+"heb": "her face upon a sudden shined exceedingly, and her countenance glistered, so that I was afraid of her, and mused what it might be. … And, behold, suddenly she made a great cry very fearful: so that the earth shook at the noise of the woman. … the woman appeared unto me no more, but there was a city builded, and a large place shewed itself from the foundations",
+"claim": "Ezra reports that the woman's face suddenly shone, she uttered a great cry that shook the earth, and she vanished, and in her place a city appeared built from its foundations, so that he cried out in fear.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\")"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that I was afraid of her",
+"gloss": "",
+"class": "result",
+"who": "—"
+},
+{
+"marker": "other",
+"heb": "so that the earth shook at the noise of the woman",
+"gloss": "",
+"class": "result",
+"who": "—"
+}
+],
+"links": [
+{
+"ref": "2Esd.13.36",
+"type": "callback",
+"note": "'builded' city reappears: Sion 'prepared and builded'",
+"to": [
+"2Esd.13.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "builded",
+"gloss": "English (translation)"
+},
+{
+"lemma": "shined",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.28a",
+"ref": "2Esd.10.28",
+"end": "2Esd.10.32",
+"heb": "Where is Uriel the angel, who came unto me at the first? for he hath caused me to fall into many trances, and mine end is turned into corruption, and my prayer to rebuke. … he took me by the right hand, and comforted me, and set me upon my feet, and said unto me, … Because thou hast forsaken me, and yet I did according to thy words, and I went into the field, and, lo, I have seen, and yet see, that I am not able to express.",
+"claim": "Ezra calls for Uriel, who had come to him at first, complaining that the angel has brought him into trances; Uriel comes, raises him and asks his trouble, and Ezra says the angel forsook him though he obeyed and went into the field, where he saw what he cannot express.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "Uriel",
+"evaluations": [
+{
+"evaluator": "Ezra",
+"of": "Uriel",
+"ref": "2Esd.10.32",
+"note": "accuses the angel of having forsaken him"
+}
+],
+"subject": [
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "seer's narrative with dialogue"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"links": [
+{
+"ref": "2Esd.4.1",
+"type": "back_reference",
+"note": "'Uriel the angel, who came unto me at the first' refers to the angel's first appearance",
+"to": [
+"2Esd.4.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Uriel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "trance",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.33a",
+"ref": "2Esd.10.33",
+"end": "2Esd.10.37",
+"heb": "Stand up manfully, and I will advise thee. … only forsake me not, lest I die frustrate of my hope. … Or is my sense deceived, or my soul in a dream? … Now therefore I beseech thee that thou wilt shew thy servant of this vision.",
+"claim": "Uriel bids Ezra stand up manfully; Ezra begs not to be forsaken, wonders whether his sense is deceived or he dreams, and asks to be shown the meaning of the vision.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"addressee": "Uriel",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "dialogue introduced by 'he said ... Then said I'"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "lest I die frustrate of my hope",
+"gloss": "",
+"class": "negative_purpose",
+"who": "Ezra"
+}
+],
+"keyTerms": [
+{
+"lemma": "vision",
+"gloss": "English (translation)"
+},
+{
+"lemma": "dream",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.38a",
+"ref": "2Esd.10.38",
+"end": "2Esd.10.39",
+"heb": "the Highest will reveal many secret things unto thee. … He hath seen that thy way is right: for that thou sorrowest continually for thy people, and makest great lamentation for Sion.",
+"claim": "Uriel tells Ezra that the Highest will reveal many secret things to him because the Highest has seen that his way is right, since he sorrows continually for his people and laments for Sion.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel",
+"mediator": null
+},
+"addressee": "Ezra",
+"evaluations": [
+{
+"evaluator": "the Highest (reported by Uriel)",
+"of": "Ezra",
+"ref": "2Esd.10.39",
+"note": "'thy way is right' because he sorrows for his people and Sion"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "angel's speech with causal clauses"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for that thou sorrowest continually for thy people",
+"gloss": "",
+"class": "causal",
+"who": "the Highest (reason for revealing)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Highest",
+"note": "divine title in superlative form ('Highest'): the text ranks God above all; nothing else is compared here."
+},
+"keyTerms": [
+{
+"lemma": "reveal",
+"gloss": "English (translation)"
+},
+{
+"lemma": "secret",
+"gloss": "English (translation)"
+},
+{
+"lemma": "right",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.40a",
+"ref": "2Esd.10.40",
+"end": "2Esd.10.48",
+"heb": "This woman, whom thou sawest is Sion: and whereas she said unto thee, even she whom thou seest as a city builded, … those are the thirty years wherein there was no offering made in her. … But after thirty years Solomon builded the city and offered offerings: and then bare the barren a son. … this was the destruction that came to Jerusalem.",
+"claim": "Uriel interprets the vision: the woman is Sion; her thirty barren years are the years without offering; the son born after them is Solomon's building of the city and offering; her nurturing is the dwelling in Jerusalem; and the son's death in his marriage chamber is the destruction of Jerusalem.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel",
+"mediator": null
+},
+"addressee": "Ezra",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "vision interpretation",
+"criterion": "point-by-point decoding ('whereas ... this is the solution')"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"links": [
+{
+"ref": "1Kgs.8.63",
+"type": "back_reference",
+"note": "Solomon builds and 'offered offerings' (retelling the dedication sacrifices)",
+"to": [
+"1Kgs.8.62a"
+]
+},
+{
+"ref": "2Esd.9.43",
+"type": "back_reference",
+"note": "interprets the woman's report of thirty barren years",
+"to": [
+"2Esd.9.43a"
+]
+}
+],
+"divergence": "Unverified: the length 'thirty years' is reported to differ in some versions and has been emended by editors (e.g. to 'three thousand years').",
+"metaCandidate": "Solomonic building of Jerusalem and temple (archaeology of 10th-century Jerusalem)",
+"flag": {
+"reason": "The chronology (thirty years without offering before Solomon) is obscure in this rendering; uncertain whether the figure reflects the original."
+},
+"keyTerms": [
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "offering",
+"gloss": "English (translation)"
+},
+{
+"lemma": "destruction",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.49a",
+"ref": "2Esd.10.49",
+"end": "2Esd.10.54",
+"heb": "For now the most High seeth that thou art grieved unfeignedly, and sufferest from thy whole heart for her, so hath he shewed thee the brightness of her glory, and the comeliness of her beauty: … And therefore I bade thee remain in the field where no house was builded: … For I knew that the Highest would shew this unto thee. … For in the place wherein the Highest beginneth to shew his city, there can no man’s building be able to stand.",
+"claim": "Uriel explains that because the most High saw Ezra grieving unfeignedly for Sion he showed him her glory, and that the angel had sent him to an unbuilt field because no human building can stand where the Highest begins to show his city.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel",
+"mediator": null
+},
+"addressee": "Ezra",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "direct speech",
+"criterion": "explanatory discourse with causal and 'therefore' clauses"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"purposes": [
+{
+"marker": "other",
+"heb": "For now the most High seeth that thou art grieved unfeignedly",
+"gloss": "",
+"class": "causal",
+"who": "the most High"
+},
+{
+"marker": "other",
+"heb": "For I knew that the Highest would shew this unto thee",
+"gloss": "",
+"class": "causal",
+"who": "Uriel"
+},
+{
+"marker": "other",
+"heb": "For in the place wherein the Highest beginneth to shew his city, there can no man’s building be able to stand",
+"gloss": "",
+"class": "causal",
+"who": "Uriel / the Highest"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "most High",
+"note": "divine title in superlative form ('most High'): the text ranks God above all; nothing else is compared here."
+},
+"keyTerms": [
+{
+"lemma": "glory",
+"gloss": "English (translation)"
+},
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "building",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.55a",
+"ref": "2Esd.10.55",
+"end": "2Esd.10.57",
+"heb": "go thy way in, and see the beauty and greatness of the building, as much as thine eyes be able to see: … For thou art blessed above many other, and art called with the Highest; and so are but few.",
+"claim": "Uriel bids Ezra enter and see the building as far as his eyes can, telling him that he is blessed above many and called with the Highest, as few are.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel",
+"mediator": null
+},
+"addressee": "Ezra",
+"evaluations": [
+{
+"evaluator": "Uriel",
+"of": "Ezra",
+"ref": "2Esd.10.57",
+"note": "'blessed above many other' and 'called with the Highest'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperatives followed by a declaration of status"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"priority": {
+"kind": "ranking",
+"heb": "thou art blessed above many other",
+"note": "Ezra's blessedness is ranked above that of many others; few share it."
+},
+"keyTerms": [
+{
+"lemma": "blessed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "called",
+"gloss": "English (translation)"
+},
+{
+"lemma": "building",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.10.58a",
+"ref": "2Esd.10.58",
+"end": "2Esd.10.59",
+"heb": "And so shall the Highest shew thee visions of the high things, which the most High will do unto them that dwell upon the earth in the last days. So I slept that night and another, like as he commanded me.",
+"claim": "Uriel tells Ezra to remain the next night, when the Highest will show him visions of what the most High will do to earth's inhabitants in the last days; Ezra reports he slept that night and another as commanded.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel",
+"mediator": null
+},
+"addressee": "Ezra",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "direct speech",
+"criterion": "angel's instruction with closing narrative sentence"
+},
+"setting": "Fourth vision of the book's chapters 3-14 (4 Ezra): Ezra, in a field outside the city where he had been told to wait, meets a mourning woman; the book's frame (2Esd.3.1, outside this unit) places the seer in Babylon thirty years after the city's ruin.",
+"priority": {
+"kind": "ranking",
+"heb": "most High",
+"note": "divine title in superlative form ('most High'): the text ranks God above all; nothing else is compared here."
+},
+"keyTerms": [
+{
+"lemma": "last days",
+"gloss": "English (translation)"
+},
+{
+"lemma": "visions",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.1a",
+"ref": "2Esd.11.1",
+"end": "2Esd.11.6",
+"heb": "Then saw I a dream, and, behold, there came up from the sea an eagle, which had twelve feathered wings, and three heads. … Moreover I beheld, and, lo, the eagle flew with her feathers, and reigned upon earth, and over them that dwelt therein. … And I saw that all things under heaven were subject unto her, and no man spake against her, no, not one creature upon earth.",
+"claim": "Ezra reports a dream of an eagle rising from the sea with twelve feathered wings and three heads, which spread over the earth and reigned over it, with all things under heaven subject to her.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\")"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"links": [
+{
+"ref": "Dan.7.3",
+"type": "callback",
+"note": "a ruling beast 'came up from the sea' (Aramaic סָלְקָן מִן־יַמָּא); interpreted in 2Esd.12.11 as Daniel's kingdom",
+"to": [
+"Dan.7.2a"
+]
+},
+{
+"ref": "2Esd.12.11",
+"type": "back_reference",
+"note": "the interpretation of this eagle",
+"to": [
+"2Esd.12.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "eagle",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wings",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heads",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.7a",
+"ref": "2Esd.11.7",
+"end": "2Esd.11.11",
+"heb": "the eagle rose upon her talons, and spake to her feathers, saying, … Watch not all at once: sleep every one in his own place, and watch by course: … But let the heads be preserved for the last. … And I beheld, and, lo, the voice went not out of her heads, but from the midst of her body. … And I numbered her contrary feathers, and, behold, there were eight of them.",
+"claim": "Ezra reports that the eagle told her feathers to watch by turns and keep the heads for last, that the voice came from her body not her heads, and that she had eight contrary feathers.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\"); embeds the eagle's speech"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"keyTerms": [
+{
+"lemma": "feathers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heads",
+"gloss": "English (translation)"
+},
+{
+"lemma": "voice",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.12a",
+"ref": "2Esd.11.12",
+"end": "2Esd.11.19",
+"heb": "And I looked, and, behold, on the right side there arose one feather, and reigned over all the earth; … so the next following stood up. and reigned, and had a great time; … There shall none after thee attain unto thy time, neither unto the half thereof. … So went it with all the residue one after another, as that every one reigned, and then appeared no more.",
+"claim": "Ezra reports that the feathers on the right side reigned one after another and vanished, and that a voice told the second it had ruled so long that none after it would reach half its time.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\"); embeds a voice's address to the second feather"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"priority": {
+"kind": "ranking",
+"heb": "There shall none after thee attain unto thy time, neither unto the half thereof",
+"note": "The second feather's reign is ranked longest; none after it reaches half its length."
+},
+"flag": {
+"reason": "11.13 has 'stood up. and reigned' with a stray full stop in the file (typographical)."
+},
+"keyTerms": [
+{
+"lemma": "reigned",
+"gloss": "English (translation)"
+},
+{
+"lemma": "time",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.20a",
+"ref": "2Esd.11.20",
+"end": "2Esd.11.28",
+"heb": "the feathers that followed stood up upon the right side, that they might rule also; and some of them ruled, but within a while they appeared no more: … For some of them were set up, but ruled not. … And there was no more upon the eagle’s body, but three heads that rested, and six little wings. … And I beheld, and, lo, there was one set up, but shortly it appeared no more. … And the second was sooner away than the first.",
+"claim": "Ezra reports that later feathers rose to rule, some briefly and some never ruling, until only three resting heads and six little wings remained, and that of the under-wing feathers one rose briefly and the second vanished sooner still.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\")"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they might rule also",
+"gloss": "",
+"class": "purpose",
+"who": "the feathers"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "the second was sooner away than the first",
+"note": "The second under-wing feather is ranked shorter in duration than the first."
+},
+"keyTerms": [
+{
+"lemma": "feathers",
+"gloss": "English (translation)"
+},
+{
+"lemma": "rule",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.29a",
+"ref": "2Esd.11.29",
+"end": "2Esd.11.35",
+"heb": "there awaked one of the heads that were at rest, namely, it that was in the midst; for that was greater than the two other heads. … But this head put the whole earth in fear, and bare rule in it over all those that dwelt upon the earth with much oppression; and it had the governance of the world more than all the wings that had been. … And after this I beheld, and, lo, the head that was in the midst suddenly appeared no more, like as the wings. … And I beheld, and, lo, the head upon the right side devoured it that was upon the left side.",
+"claim": "Ezra reports that the middle head, greater than the others, awoke, joined the two heads, devoured the two feathers and ruled the earth with oppression beyond all the wings, then vanished; the right head devoured the left.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\")"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"priority": {
+"kind": "ranking",
+"heb": "it had the governance of the world more than all the wings that had been",
+"note": "The middle head's rule is ranked above all the wings' (it is also 'greater than the two other heads', 11.4, 11.29)."
+},
+"keyTerms": [
+{
+"lemma": "head",
+"gloss": "English (translation)"
+},
+{
+"lemma": "oppression",
+"gloss": "English (translation)"
+},
+{
+"lemma": "rule",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.36a",
+"ref": "2Esd.11.36",
+"end": "2Esd.11.38",
+"heb": "Look before thee, and consider the thing that thou seest. … as it were a roaring lion chased out of the wood: and I saw that he sent out a man’s voice unto the eagle, and said, … Hear thou, I will talk with thee, and the Highest shall say unto thee,",
+"claim": "Ezra reports that a voice bade him look, and he saw a roaring lion come from the wood and address the eagle with a man's voice, announcing that the Highest speaks to it.",
+"speaker": {
+"type": "prophet",
+"name": "Ezra (Esdras), the first-person seer",
+"mediator": null
+},
+"subject": [
+"reality"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person past narrative of what the seer saw and heard (\"I beheld, and, lo\")"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"priority": {
+"kind": "ranking",
+"heb": "Highest",
+"note": "divine title in superlative form ('Highest'): the text ranks God above all; nothing else is compared here."
+},
+"flag": {
+"reason": "11.36 reads 'Then I head a voice' (for 'heard'), a typographical fault in the file."
+},
+"keyTerms": [
+{
+"lemma": "lion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Highest",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.11.39a",
+"ref": "2Esd.11.39",
+"end": "2Esd.11.40",
+"heb": "Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them? … And the fourth came, and overcame all the beasts that were past, and had power over the world with great fearfulness, and over the whole compass of the earth with much wicked oppression; and so long time dwelt he upon the earth with deceit.",
+"claim": "The Highest, speaking through the lion, asks whether the eagle is not the remaining one of the four beasts he made to reign in his world so that the end of their times might come through them, and states that the fourth overcame all the earlier beasts and held the world with oppression and deceit.",
+"speaker": {
+"type": "god",
+"name": "the Highest",
+"mediator": "the lion"
+},
+"addressee": "the eagle",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle",
+"criterion": "speech introduced 'the Highest shall say unto thee' with first-person divine claim ('whom I made to reign in my world')"
+},
+"setting": "Fifth vision (the eagle), the second night after 10.59, in the field.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that the end of their times might come through them",
+"gloss": "",
+"class": "purpose",
+"who": "the Highest"
+}
+],
+"links": [
+{
+"ref": "Dan.7.7",
+"type": "callback",
+"note": "'four beasts' and a fourth that overcomes the rest (Aramaic חֵיוָה רְבִיעָיָה)",
+"to": [
+"Dan.7.7a"
+]
+},
+{
+"ref": "Dan.7.23",
+"type": "callback",
+"note": "the fourth beast/kingdom devouring the whole earth",
+"to": [
+"Dan.7.23a"
+]
+}
+],
+"ambiguity": "Whether 'thou' in 11.39 is the fourth beast itself or a remnant of it is left open by 'it that remainest of the four beasts'.",
+"keyTerms": [
+{
+"lemma": "four beasts",
+"gloss": "English (translation)"
+},
+{
+"lemma": "reign",
+"gloss": "English (translation)"
+},
+{
+"lemma": "end",
+"gloss": "English (translation)"
+}
+]
+}
+]

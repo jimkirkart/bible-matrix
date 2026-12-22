@@ -1,0 +1,4323 @@
+[
+ {
+  "id": "Lev.1.1a",
+  "ref": "Lev.1.1",
+  "end": "Lev.1.1",
+  "heb": "וַיִּקְרָא אֶל־מֹשֶׁה וַיְדַבֵּר יְהוָה אֵלָיו מֵאֹהֶל מוֹעֵד לֵאמֹר",
+  "gloss": "And he called to Moses, and YHWH spoke to him from the tent of meeting, saying",
+  "claim": "The narrator states that YHWH called to Moses and spoke to him from the tent of meeting.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol opening chain introducing divine speech with לֵאמֹר"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.24.16",
+    "type": "formula",
+    "note": "shares וַיִּקְרָא אֶל־מֹשֶׁה as opening of divine address"
+   },
+   {
+    "ref": "Exod.40.35",
+    "type": "callback",
+    "note": "Moses unable to enter אֹהֶל מוֹעֵד; here YHWH speaks from it"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The subject of וַיִּקְרָא is unexpressed and is supplied only by the following clause (YHWH)."
+  }
+ },
+ {
+  "id": "Lev.1.2a",
+  "ref": "Lev.1.2",
+  "end": "Lev.1.2",
+  "heb": "אָדָם כִּי־יַקְרִיב מִכֶּם קָרְבָּן לַיהוָה מִן־הַבְּהֵמָה מִן־הַבָּקָר וּמִן־הַצֹּאן תַּקְרִיבוּ אֶת־קָרְבַּנְכֶם",
+  "gloss": "A person, when one of you brings near an offering to YHWH, from the livestock, from the herd and from the flock you shall bring near your offering",
+  "claim": "YHWH tells Moses to tell the Israelites that when any person among them brings an offering (qorban) to YHWH from livestock, it is to be from the herd or the flock.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.1.3a",
+  "ref": "Lev.1.3",
+  "end": "Lev.1.9",
+  "heb": "אִם־עֹלָה קָרְבָּנוֹ מִן־הַבָּקָר זָכָר תָּמִים … לִרְצֹנוֹ לִפְנֵי יְהוָה וְסָמַךְ יָדוֹ עַל רֹאשׁ הָעֹלָה וְנִרְצָה לוֹ לְכַפֵּר עָלָיו",
+  "gloss": "If his offering is a burnt offering from the herd, an unblemished male… for his acceptance before YHWH; and he shall lean his hand on the head of the burnt offering and it will be accepted for him to make atonement for him",
+  "claim": "YHWH prescribes that a burnt offering from the herd be an unblemished male brought to the entrance of the tent of meeting; the offerer leans his hand on it, it is accepted for him to atone for him, the sons of Aaron toss its blood around the altar, and the whole is burned as a fire-offering of soothing aroma to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עָלָיו",
+   "gloss": "to make atonement for him",
+   "class": "purpose",
+   "who": "the offerer, via the accepted offering (prescribed by YHWH)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Ugaritic ritual texts (e.g. KTU 1.119) and other ANE cultic texts attesting burnt, grain and shared-meal offerings",
+  "flag": null
+ },
+ {
+  "id": "Lev.1.10a",
+  "ref": "Lev.1.10",
+  "end": "Lev.1.13",
+  "heb": "וְאִם־מִן־הַצֹּאן קָרְבָּנוֹ … זָכָר תָּמִים יַקְרִיבֶנּוּ וְשָׁחַט אֹתוֹ עַל יֶרֶךְ הַמִּזְבֵּחַ צָפֹנָה",
+  "gloss": "And if his offering is from the flock… an unblemished male he shall bring; and he shall slaughter it on the side of the altar northward",
+  "claim": "YHWH prescribes that a burnt offering from the flock (sheep or goats) be an unblemished male, slaughtered on the north side of the altar, its blood tossed and the whole burned as a soothing aroma to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.1.14a",
+  "ref": "Lev.1.14",
+  "end": "Lev.1.17",
+  "heb": "וְאִם מִן־הָעוֹף עֹלָה קָרְבָּנוֹ … מִן־הַתֹּרִים אוֹ מִן־בְּנֵי הַיּוֹנָה … וּמָלַק אֶת־רֹאשׁוֹ",
+  "gloss": "And if his offering is a burnt offering from the birds… from the turtledoves or from the young of the dove… and he shall pinch off its head",
+  "claim": "YHWH prescribes that a bird burnt offering be a turtledove or young pigeon; the priest wrings its head, drains its blood on the altar wall, discards the crop beside the altar to the east at the ash place, tears it by its wings without separating it, and burns it as a soothing aroma to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "מֻרְאָתוֹ בְּנֹצָתָהּ (1.16) is of uncertain sense (crop with its feathers / its contents); the gender shift of the suffix is unexplained."
+  }
+ },
+ {
+  "id": "Lev.2.1a",
+  "ref": "Lev.2.1",
+  "end": "Lev.2.3",
+  "heb": "וְנֶפֶשׁ כִּי־תַקְרִיב קָרְבַּן מִנְחָה לַיהוָה סֹלֶת יִהְיֶה קָרְבָּנוֹ … וְהַנּוֹתֶרֶת מִן־הַמִּנְחָה לְאַהֲרֹן וּלְבָנָיו קֹדֶשׁ קָדָשִׁים מֵאִשֵּׁי יְהוָה",
+  "gloss": "And a person, when she brings near a grain-offering to YHWH, fine flour shall be his offering… and the remainder of the grain-offering is for Aaron and his sons, holiness of holinesses from the fire-offerings of YHWH",
+  "claim": "YHWH prescribes that a grain offering (minchah) be of fine flour with oil and frankincense; a handful is burned as its memorial portion (azkarah), and the remainder belongs to Aaron and his sons as most holy.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct: the remainder is designated the highest grade of holiness among YHWH's fire-offerings."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ugaritic ritual texts (e.g. KTU 1.119) and other ANE cultic texts attesting burnt, grain and shared-meal offerings",
+  "flag": null
+ },
+ {
+  "id": "Lev.2.4a",
+  "ref": "Lev.2.4",
+  "end": "Lev.2.10",
+  "heb": "וְכִי תַקְרִב קָרְבַּן מִנְחָה מַאֲפֵה תַנּוּר … וְאִם־מִנְחָה עַל־הַמַּחֲבַת … וְאִם־מִנְחַת מַרְחֶשֶׁת",
+  "gloss": "And when you bring near a grain-offering baked in an oven… and if a grain-offering on the griddle… and if a grain-offering of the pan",
+  "claim": "YHWH prescribes unleavened grain offerings baked in an oven, made on a griddle, or in a pan, with oil; the priest burns the memorial portion and the remainder is most holy, for Aaron and his sons.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct ranking the remainder as most holy (2.10)."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "מַרְחֶשֶׁת (2.7) is a rare utensil term of uncertain identification."
+  }
+ },
+ {
+  "id": "Lev.2.11a",
+  "ref": "Lev.2.11",
+  "end": "Lev.2.12",
+  "heb": "לֹא תֵעָשֶׂה חָמֵץ כִּי כָל־שְׂאֹר וְכָל־דְּבַשׁ לֹא־תַקְטִירוּ מִמֶּנּוּ אִשֶּׁה לַיהוָה",
+  "gloss": "It shall not be made leavened, for any leaven and any honey you shall not burn of it as a fire-offering to YHWH",
+  "claim": "YHWH forbids leavened grain offerings and the burning of any leaven or honey as a fire-offering; such may be brought as an offering of first produce but shall not go up on the altar for a soothing aroma.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "apodictic prohibition",
+   "criterion": "לֹא + yiqtol second-person prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי כָל־שְׂאֹר וְכָל־דְּבַשׁ לֹא־תַקְטִירוּ",
+   "gloss": "for any leaven and any honey you shall not burn",
+   "class": "causal",
+   "who": "YHWH (grounding of the prohibition)"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.2.13a",
+  "ref": "Lev.2.13",
+  "end": "Lev.2.13",
+  "heb": "וְלֹא תַשְׁבִּית מֶלַח בְּרִית אֱלֹהֶיךָ מֵעַל מִנְחָתֶךָ עַל כָּל־קָרְבָּנְךָ תַּקְרִיב מֶלַח",
+  "gloss": "And you shall not let the salt of the covenant of your God cease from your grain-offering; on all your offerings you shall bring salt",
+  "claim": "YHWH commands that every grain offering be salted, calling the salt 'the salt of the covenant of your God', and that salt accompany every offering.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "apodictic command",
+   "criterion": "second-person yiqtol commands and prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.18.19",
+    "type": "callback",
+    "note": "בְּרִית מֶלַח"
+   },
+   {
+    "ref": "2Chr.13.5",
+    "type": "callback",
+    "note": "בְּרִית מֶלַח"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "ANE use of salt in covenant meals and offerings (e.g. Mesopotamian ritual texts)",
+  "flag": null
+ },
+ {
+  "id": "Lev.2.14a",
+  "ref": "Lev.2.14",
+  "end": "Lev.2.16",
+  "heb": "וְאִם־תַּקְרִיב מִנְחַת בִּכּוּרִים לַיהוָה אָבִיב קָלוּי בָּאֵשׁ גֶּרֶשׂ כַּרְמֶל",
+  "gloss": "And if you bring near a grain-offering of first-ripe produce to YHWH: green ears roasted in fire, groats of fresh grain",
+  "claim": "YHWH prescribes a grain offering of first-ripe produce consisting of roasted fresh ears and groats with oil and frankincense, of which the priest burns the memorial portion as a fire-offering to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "גֶּרֶשׂ כַּרְמֶל is a rare expression (crushed/groats of fresh grain); exact sense uncertain."
+  }
+ },
+ {
+  "id": "Lev.3.1a",
+  "ref": "Lev.3.1",
+  "end": "Lev.3.5",
+  "heb": "וְאִם־זֶבַח שְׁלָמִים קָרְבָּנוֹ אִם מִן־הַבָּקָר … אִם־זָכָר אִם־נְקֵבָה תָּמִים",
+  "gloss": "And if his offering is a sacrifice of peace-offerings, if from the herd… whether male or female, unblemished",
+  "claim": "YHWH prescribes that a peace-offering (zevach shelamim) from the herd may be male or female, unblemished; after hand-leaning and slaughter, the fat covering the entrails, the kidneys and the lobe of the liver are burned on the altar as a soothing aroma.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Ugaritic ritual texts (e.g. KTU 1.119) and other ANE cultic texts attesting burnt, grain and shared-meal offerings",
+  "flag": null
+ },
+ {
+  "id": "Lev.3.6a",
+  "ref": "Lev.3.6",
+  "end": "Lev.3.11",
+  "heb": "חֶלְבּוֹ הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה יְסִירֶנָּה … וְהִקְטִירוֹ הַכֹּהֵן הַמִּזְבֵּחָה לֶחֶם אִשֶּׁה לַיהוָה",
+  "gloss": "Its fat, the whole fat tail, close to the backbone he shall remove it… and the priest shall burn it on the altar, food of a fire-offering to YHWH",
+  "claim": "YHWH prescribes that a peace-offering of a sheep include the whole fat tail among the fat portions, which the priest burns on the altar, called 'food (lechem) of a fire-offering to YHWH'.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "הֶעָצֶה (3.9) is a hapax (backbone/sacrum, uncertain); לֶחֶם אִשֶּׁה is rendered literally as 'food of a fire-offering'."
+  }
+ },
+ {
+  "id": "Lev.3.12a",
+  "ref": "Lev.3.12",
+  "end": "Lev.3.16",
+  "heb": "וְהִקְטִירָם הַכֹּהֵן הַמִּזְבֵּחָה לֶחֶם אִשֶּׁה לְרֵיחַ נִיחֹחַ כָּל־חֵלֶב לַיהוָה",
+  "gloss": "And the priest shall burn them on the altar, food of a fire-offering for a soothing aroma; all fat belongs to YHWH",
+  "claim": "YHWH prescribes the same procedure for a goat peace-offering and declares that all fat belongs to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.3.17a",
+  "ref": "Lev.3.17",
+  "end": "Lev.3.17",
+  "heb": "חֻקַּת עוֹלָם לְדֹרֹתֵיכֶם בְּכֹל מוֹשְׁבֹתֵיכֶם כָּל־חֵלֶב וְכָל־דָּם לֹא תֹאכֵלוּ",
+  "gloss": "A perpetual statute for your generations in all your dwellings: all fat and all blood you shall not eat",
+  "claim": "YHWH declares it a perpetual statute in all Israel's dwellings that no fat and no blood be eaten.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "apodictic prohibition",
+   "criterion": "לֹא + yiqtol second-person prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.7.23",
+    "type": "repetition",
+    "note": "כָּל־חֵלֶב … לֹא תֹאכֵלוּ"
+   },
+   {
+    "ref": "Lev.7.26",
+    "type": "repetition",
+    "note": "וְכָל־דָּם לֹא תֹאכְלוּ בְּכֹל מוֹשְׁבֹתֵיכֶם"
+   },
+   {
+    "ref": "Gen.9.4",
+    "type": "callback",
+    "note": "prohibition of eating blood (דָּמוֹ לֹא תֹאכֵלוּ)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.4.1a",
+  "ref": "Lev.4.1",
+  "end": "Lev.4.2",
+  "heb": "נֶפֶשׁ כִּי־תֶחֱטָא בִשְׁגָגָה מִכֹּל מִצְוֺת יְהוָה אֲשֶׁר לֹא תֵעָשֶׂינָה וְעָשָׂה מֵאַחַת מֵהֵנָּה",
+  "gloss": "A person, when she sins in error against any of the commandments of YHWH which are not to be done, and does one of them",
+  "claim": "Following the narrator's speech formula, YHWH tells Moses to address the Israelites concerning any person who sins inadvertently (bishgagah) by doing one of the things YHWH's commandments say not to do.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.4.3a",
+  "ref": "Lev.4.3",
+  "end": "Lev.4.12",
+  "heb": "אִם הַכֹּהֵן הַמָּשִׁיחַ יֶחֱטָא לְאַשְׁמַת הָעָם וְהִקְרִיב … פַּר בֶּן־בָּקָר תָּמִים לַיהוָה לְחַטָּאת",
+  "gloss": "If the anointed priest sins, to the guilt of the people, then he shall bring near… an unblemished young bull to YHWH as a purification offering",
+  "claim": "YHWH prescribes that if the anointed priest sins, bringing guilt on the people, he brings an unblemished bull as a purification offering (chattat); its blood is sprinkled seven times before the veil, put on the horns of the incense altar and poured at the base of the burnt-offering altar, its fat burned, and the rest of the bull burned outside the camp at a clean place where ashes are poured.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "לְאַשְׁמַת הָעָם may mean the priest's sin brings guilt on the people, or that he sins as the people do; syntax ambiguous."
+  }
+ },
+ {
+  "id": "Lev.4.13a",
+  "ref": "Lev.4.13",
+  "end": "Lev.4.21",
+  "heb": "וְאִם כָּל־עֲדַת יִשְׂרָאֵל יִשְׁגּוּ … וְכִפֶּר עֲלֵהֶם הַכֹּהֵן וְנִסְלַח לָהֶם",
+  "gloss": "And if the whole congregation of Israel errs… then the priest shall make atonement for them and it will be forgiven them",
+  "claim": "YHWH prescribes that if the whole congregation errs and the matter is hidden from the assembly, once it becomes known they bring a bull; the elders lean their hands on it, the anointed priest performs the blood rite as for his own sin, and the priest makes atonement for them and they are forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.4.12",
+    "type": "back_reference",
+    "note": "כַּאֲשֶׁר שָׂרַף אֵת הַפָּר הָרִאשׁוֹן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.4.22a",
+  "ref": "Lev.4.22",
+  "end": "Lev.4.26",
+  "heb": "אֲשֶׁר נָשִׂיא יֶחֱטָא … וְהֵבִיא אֶת־קָרְבָּנוֹ שְׂעִיר עִזִּים זָכָר תָּמִים",
+  "gloss": "When a chieftain sins… he shall bring his offering, a he-goat, an unblemished male",
+  "claim": "YHWH prescribes that when a chieftain (nasi) sins inadvertently against the commandments of YHWH his God and it is made known to him, he brings an unblemished male goat; its blood goes on the horns of the burnt-offering altar and the priest atones for him and he is forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "אֲשֶׁר opening a case (4.22) functions as 'when/if', an unusual conditional use."
+  }
+ },
+ {
+  "id": "Lev.4.27a",
+  "ref": "Lev.4.27",
+  "end": "Lev.4.31",
+  "heb": "וְאִם־נֶפֶשׁ אַחַת תֶּחֱטָא בִשְׁגָגָה מֵעַם הָאָרֶץ … שְׂעִירַת עִזִּים תְּמִימָה נְקֵבָה",
+  "gloss": "And if one person of the people of the land sins in error… an unblemished female goat",
+  "claim": "YHWH prescribes that when an individual of the people of the land sins inadvertently, he brings an unblemished female goat; after the blood rite its fat is burned for a soothing aroma to YHWH and the priest atones for him and he is forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.8.21",
+    "type": "formula",
+    "note": "shares רֵיחַ (הַ)נִּיחֹחַ, 'soothing aroma' perceived by YHWH"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.4.32a",
+  "ref": "Lev.4.32",
+  "end": "Lev.4.35",
+  "heb": "וְאִם־כֶּבֶשׂ יָבִיא קָרְבָּנוֹ לְחַטָּאת נְקֵבָה תְמִימָה יְבִיאֶנָּה",
+  "gloss": "And if he brings a lamb as his offering for a purification offering, an unblemished female he shall bring",
+  "claim": "YHWH prescribes that the individual may alternatively bring an unblemished female lamb as purification offering, with the same procedure, after which the priest atones for him and he is forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.5.1a",
+  "ref": "Lev.5.1",
+  "end": "Lev.5.4",
+  "heb": "וְנֶפֶשׁ כִּי־תֶחֱטָא וְשָׁמְעָה קוֹל אָלָה וְהוּא עֵד אוֹ רָאָה אוֹ יָדָע אִם־לוֹא יַגִּיד וְנָשָׂא עֲוֺנוֹ",
+  "gloss": "And a person, when she sins and hears the voice of an imprecation, and he is a witness, whether he saw or knew, if he does not tell, he shall bear his iniquity",
+  "claim": "YHWH defines cases of guilt: a witness who hears a public imprecation and does not testify bears his iniquity; one who unknowingly touches anything unclean (animal carcasses, swarming things, human uncleanness); and one who swears rashly to do harm or good and forgets, becomes guilty when he knows.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "ANE legal procedure on witnesses and adjurations (e.g. Laws of Hammurabi 1-4 on witnesses)",
+  "flag": null
+ },
+ {
+  "id": "Lev.5.5a",
+  "ref": "Lev.5.5",
+  "end": "Lev.5.6",
+  "heb": "וְהָיָה כִי־יֶאְשַׁם לְאַחַת מֵאֵלֶּה וְהִתְוַדָּה אֲשֶׁר חָטָא עָלֶיהָ",
+  "gloss": "And when he becomes guilty in one of these, he shall confess that in which he sinned",
+  "claim": "YHWH prescribes that one guilty in any of these cases confesses his sin and brings a female sheep or goat as purification offering, and the priest atones for him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.5.7a",
+  "ref": "Lev.5.7",
+  "end": "Lev.5.10",
+  "heb": "וְאִם־לֹא תַגִּיע יָדוֹ דֵּי שֶׂה וְהֵבִיא … שְׁתֵּי תֹרִים אוֹ־שְׁנֵי בְנֵי־יוֹנָה",
+  "gloss": "And if his hand does not reach the sufficiency of a sheep, he shall bring… two turtledoves or two young doves",
+  "claim": "YHWH prescribes that one who cannot afford a sheep brings two turtledoves or young pigeons, one as purification offering and one as burnt offering according to the ordinance, and the priest atones for him and he is forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.5.11a",
+  "ref": "Lev.5.11",
+  "end": "Lev.5.13",
+  "heb": "וְאִם־לֹא תַשִּׂיג יָדוֹ … עֲשִׂירִת הָאֵפָה סֹלֶת לְחַטָּאת לֹא־יָשִׂים עָלֶיהָ שֶׁמֶן … כִּי חַטָּאת הִיא",
+  "gloss": "And if his hand cannot attain… a tenth of an ephah of fine flour as a purification offering; he shall not put oil on it… for it is a purification offering",
+  "claim": "YHWH prescribes that one who cannot afford two birds brings a tenth of an ephah of fine flour without oil or frankincense, because it is a purification offering; the priest burns a handful, atones for him, he is forgiven, and the remainder belongs to the priest as with the grain offering.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי חַטָּאת הִיא",
+   "gloss": "for it is a purification offering",
+   "class": "causal",
+   "who": "YHWH (grounding of the omission of oil and frankincense)"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Ephah as dry measure; Iron Age measuring vessels and inscribed jars",
+  "flag": null
+ },
+ {
+  "id": "Lev.5.14a",
+  "ref": "Lev.5.14",
+  "end": "Lev.5.16",
+  "heb": "נֶפֶשׁ כִּי־תִמְעֹל מַעַל וְחָטְאָה בִּשְׁגָגָה מִקָּדְשֵׁי יְהוָה … אַיִל תָּמִים … בְּעֶרְכְּךָ כֶּסֶף־שְׁקָלִים בְּשֶׁקֶל־הַקֹּדֶשׁ",
+  "gloss": "A person, when she commits a trespass and sins in error in the holy things of YHWH… an unblemished ram… by your valuation in silver shekels by the shekel of the holy place",
+  "claim": "YHWH prescribes that one who inadvertently trespasses (ma'al) against YHWH's holy things brings an unblemished ram valued in silver shekels by the sanctuary shekel as a guilt offering (asham), repays what he took plus a fifth to the priest, and is atoned for and forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Sanctuary shekel weight standard; Iron Age inscribed shekel weights",
+  "flag": null
+ },
+ {
+  "id": "Lev.5.17a",
+  "ref": "Lev.5.17",
+  "end": "Lev.5.19",
+  "heb": "וְלֹא־יָדַע וְאָשֵׁם וְנָשָׂא עֲוֺנוֹ … אָשָׁם הוּא אָשֹׁם אָשַׁם לַיהוָה",
+  "gloss": "And he did not know, yet he is guilty and shall bear his iniquity… It is a guilt offering; he has surely become guilty to YHWH",
+  "claim": "YHWH declares that one who does what the commandments forbid without knowing it is still guilty and bears his iniquity; he brings a ram as guilt offering, the priest atones for his error, and he is forgiven, for he has indeed incurred guilt to YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "5.19 אָשֹׁם אָשַׁם לַיהוָה: infinitive absolute construction; reading as 'he has surely become guilty to YHWH' versus 'he has made reparation to YHWH' is uncertain."
+  }
+ },
+ {
+  "id": "Lev.5.20a",
+  "ref": "Lev.5.20",
+  "end": "Lev.5.26",
+  "heb": "נֶפֶשׁ כִּי תֶחֱטָא וּמָעֲלָה מַעַל בַּיהוָה וְכִחֵשׁ בַּעֲמִיתוֹ בְּפִקָּדוֹן … וְשִׁלַּם אֹתוֹ בְּרֹאשׁוֹ וַחֲמִשִׁתָיו יֹסֵף עָלָיו",
+  "gloss": "A person, when she sins and commits a trespass against YHWH and deceives his fellow about a deposit… he shall repay it in its principal and add its fifth to it",
+  "claim": "YHWH declares that deceiving a fellow about a deposit, a pledge, robbery, extortion or a found lost object, with a false oath, is a trespass against YHWH; the offender restores the principal plus a fifth to the owner on the day of his guilt, then brings a ram as guilt offering, and the priest atones for him and he is forgiven.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Laws of Hammurabi 9-13, 120-126 (lost property and deposits); Laws of Eshnunna 36-37; Hittite Laws on found property",
+  "flag": {
+   "reason": "Hebrew 5.20-26 corresponds to 6.1-7 in common English versification."
+  }
+ },
+ {
+  "id": "Lev.6.1a",
+  "ref": "Lev.6.1",
+  "end": "Lev.6.6",
+  "heb": "זֹאת תּוֹרַת הָעֹלָה … אֵשׁ תָּמִיד תּוּקַד עַל־הַמִּזְבֵּחַ לֹא תִכְבֶה",
+  "gloss": "This is the instruction of the burnt offering… A fire continually shall be kept burning on the altar; it shall not go out",
+  "claim": "YHWH commands Moses to command Aaron and his sons in the instruction (torah) of the burnt offering: it stays on the hearth all night; the priest in linen removes the ash and, in other garments, carries it outside the camp to a clean place; the altar fire must burn continually and never go out.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to command Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription with heading",
+   "criterion": "heading זֹאת תּוֹרַת followed by weqatal procedure and apodictic לֹא תִכְבֶּה"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.24",
+    "type": "callback",
+    "note": "fire on the altar (אֵשׁ … עַל־הַמִּזְבֵּחַ) and the burnt offering consumed"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.6.7a",
+  "ref": "Lev.6.7",
+  "end": "Lev.6.11",
+  "heb": "חֶלְקָם נָתַתִּי אֹתָהּ מֵאִשָּׁי קֹדֶשׁ קָדָשִׁים הִוא כַּחַטָּאת וְכָאָשָׁם",
+  "gloss": "As their portion I have given it from my fire-offerings; it is holiness of holinesses, like the purification offering and like the guilt offering",
+  "claim": "In the instruction of the grain offering YHWH declares in the first person that He has given the remainder of the grain offering to the priests as their portion from His fire-offerings; it is most holy, eaten unleavened by males of Aaron's sons in the court of the tent of meeting, a perpetual due, and whatever touches it becomes holy.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to command Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature",
+   "god_purposes",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct: the grain-offering remainder is ranked most holy, equal to purification and guilt offerings."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "יִקְדָּשׁ (6.11) may mean 'becomes holy' or 'must be holy'; the scope of the contagion (person or object) is uncertain."
+  }
+ },
+ {
+  "id": "Lev.6.12a",
+  "ref": "Lev.6.12",
+  "end": "Lev.6.16",
+  "heb": "זֶה קָרְבַּן אַהֲרֹן וּבָנָיו … בְּיוֹם הִמָּשַׁח אֹתוֹ … מִנְחָה תָּמִיד מַחֲצִיתָהּ בַּבֹּקֶר וּמַחֲצִיתָהּ בָּעָרֶב",
+  "gloss": "This is the offering of Aaron and his sons… on the day he is anointed… a continual grain-offering, half of it in the morning and half of it in the evening",
+  "claim": "YHWH prescribes the grain offering of Aaron and his sons from the day of anointing: a tenth of an ephah of fine flour, half morning and half evening, made with oil on a griddle, offered by each successor anointed priest as a perpetual due and burned entirely; every priest's grain offering is wholly burned and not eaten.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "תֻּפִינֵי (6.14) is a hapax of uncertain meaning; בְּיוֹם הִמָּשַׁח אֹתוֹ may mean 'on the day' or 'from the day' of anointing."
+  }
+ },
+ {
+  "id": "Lev.6.17a",
+  "ref": "Lev.6.17",
+  "end": "Lev.6.23",
+  "heb": "זֹאת תּוֹרַת הַחַטָּאת … קֹדֶשׁ קָדָשִׁים הִוא … וְכָל־חַטָּאת אֲשֶׁר יוּבָא מִדָּמָהּ אֶל־אֹהֶל מוֹעֵד לְכַפֵּר בַּקֹּדֶשׁ לֹא תֵאָכֵל בָּאֵשׁ תִּשָּׂרֵף",
+  "gloss": "This is the instruction of the purification offering… it is holiness of holinesses… and any purification offering of whose blood is brought into the tent of meeting to make atonement in the holy place shall not be eaten; in fire it shall be burned",
+  "claim": "YHWH gives the instruction of the purification offering: it is slaughtered where the burnt offering is, it is most holy, eaten by the officiating priest and male priests in the holy place; whatever touches its flesh becomes holy, spattered garments are washed, earthen pots used are broken and bronze ones scoured; but a purification offering whose blood is brought into the tent to atone is not eaten but burned.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to speak to Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct ranking the purification offering most holy."
+  },
+  "links": [
+   {
+    "ref": "Lev.10.17",
+    "type": "callback",
+    "note": "Moses invokes eating the חַטָּאת בִּמְקוֹם הַקֹּדֶשׁ, קֹדֶשׁ קָדָשִׁים הִוא"
+   },
+   {
+    "ref": "Lev.10.18",
+    "type": "back_reference",
+    "note": "הֵן לֹא־הוּבָא אֶת־דָּמָהּ אֶל־הַקֹּדֶשׁ applies the rule of 6.23"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.1a",
+  "ref": "Lev.7.1",
+  "end": "Lev.7.7",
+  "heb": "וְזֹאת תּוֹרַת הָאָשָׁם קֹדֶשׁ קָדָשִׁים הוּא … כַּחַטָּאת כָּאָשָׁם תּוֹרָה אַחַת לָהֶם",
+  "gloss": "And this is the instruction of the guilt offering; it is holiness of holinesses… As the purification offering, so the guilt offering: one instruction for them",
+  "claim": "YHWH gives the instruction of the guilt offering: most holy, slaughtered where the burnt offering is, its blood tossed, its fat portions burned, eaten by male priests in a holy place; the purification and guilt offerings share one rule, and the atoning priest receives it.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, for Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct ranking the guilt offering most holy."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.8a",
+  "ref": "Lev.7.8",
+  "end": "Lev.7.10",
+  "heb": "עוֹר הָעֹלָה אֲשֶׁר הִקְרִיב לַכֹּהֵן לוֹ יִהְיֶה … לְכָל־בְּנֵי אַהֲרֹן תִּהְיֶה אִישׁ כְּאָחִיו",
+  "gloss": "The skin of the burnt offering which he brought near, to the priest it shall belong… to all the sons of Aaron it shall belong, each like his brother",
+  "claim": "YHWH assigns priestly portions: the skin of a burnt offering to the officiating priest; oven-, pan- and griddle-baked grain offerings to the officiating priest; grain offerings mixed with oil or dry to all sons of Aaron equally.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, for Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.11a",
+  "ref": "Lev.7.11",
+  "end": "Lev.7.15",
+  "heb": "וְזֹאת תּוֹרַת זֶבַח הַשְּׁלָמִים … אִם עַל־תּוֹדָה יַקְרִיבֶנּוּ … בְּיוֹם קָרְבָּנוֹ יֵאָכֵל לֹא־יַנִּיחַ מִמֶּנּוּ עַד־בֹּקֶר",
+  "gloss": "And this is the instruction of the sacrifice of peace-offerings… if he brings it for thanksgiving… on the day of his offering it shall be eaten; he shall not leave any of it until morning",
+  "claim": "YHWH gives the instruction of the peace offering: if offered for thanksgiving (todah), it is accompanied by unleavened cakes and wafers and leavened bread, one of each given as a contribution to the priest who tosses the blood, and its meat is eaten the same day with none left until morning.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, for Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.16a",
+  "ref": "Lev.7.16",
+  "end": "Lev.7.18",
+  "heb": "וְאִם הֵאָכֹל יֵאָכֵל … בַּיּוֹם הַשְּׁלִישִׁי לֹא יֵרָצֶה … פִּגּוּל יִהְיֶה וְהַנֶּפֶשׁ הָאֹכֶלֶת מִמֶּנּוּ עֲוֺנָהּ תִּשָּׂא",
+  "gloss": "And if it is indeed eaten… on the third day, it will not be accepted… it shall be refuse, and the person eating of it shall bear her iniquity",
+  "claim": "YHWH prescribes that a vow or freewill peace offering may be eaten on the day and the next day, the remainder burned on the third day; if eaten on the third day it is not accepted nor credited to the offerer, it is piggul, and the eater bears his iniquity.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, for Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "פִּגּוּל is a rare technical term (spoiled/abhorrent sacrificial meat); exact sense uncertain."
+  }
+ },
+ {
+  "id": "Lev.7.19a",
+  "ref": "Lev.7.19",
+  "end": "Lev.7.21",
+  "heb": "וְהַנֶּפֶשׁ אֲשֶׁר־תֹּאכַל בָּשָׂר מִזֶּבַח הַשְּׁלָמִים אֲשֶׁר לַיהוָה וְטֻמְאָתוֹ עָלָיו וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ",
+  "gloss": "And the person who eats flesh from the sacrifice of peace-offerings which belongs to YHWH while his uncleanness is on him, that person shall be cut off from her kin",
+  "claim": "YHWH declares that meat touching anything unclean is burned, only the clean may eat, and a person who eats peace-offering meat while unclean, or after touching uncleanness, is cut off from his people.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, for Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": "Some Hebrew MSS / SP / versions reportedly read שֶׁרֶץ for שֶׁקֶץ in 7.21 (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "שֶׁקֶץ טָמֵא (7.21): some Hebrew manuscripts, SP and versions read שֶׁרֶץ; unverified."
+  }
+ },
+ {
+  "id": "Lev.7.22a",
+  "ref": "Lev.7.22",
+  "end": "Lev.7.25",
+  "heb": "כָּל־חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז לֹא תֹאכֵלוּ … כִּי כָּל־אֹכֵל חֵלֶב … וְנִכְרְתָה",
+  "gloss": "All fat of ox and sheep and goat you shall not eat… for anyone eating fat… shall be cut off",
+  "claim": "YHWH commands the Israelites not to eat the fat of ox, sheep or goat; fat of a carcass or torn animal may be used for any work but not eaten, because whoever eats fat of an animal offered as fire-offering is cut off from his people.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "apodictic prohibition",
+   "criterion": "לֹא + yiqtol second-person prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי כָּל־אֹכֵל חֵלֶב … וְנִכְרְתָה",
+   "gloss": "for anyone eating fat… shall be cut off",
+   "class": "causal",
+   "who": "YHWH (grounding of the prohibition)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.3.17",
+    "type": "repetition",
+    "note": "כָּל־חֵלֶב … לֹא תֹאכֵלוּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.26a",
+  "ref": "Lev.7.26",
+  "end": "Lev.7.27",
+  "heb": "וְכָל־דָּם לֹא תֹאכְלוּ בְּכֹל מוֹשְׁבֹתֵיכֶם לָעוֹף וְלַבְּהֵמָה",
+  "gloss": "And any blood you shall not eat in all your dwellings, of bird or of beast",
+  "claim": "YHWH forbids eating any blood of bird or beast in all Israel's dwellings; whoever eats blood is cut off from his people.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "apodictic prohibition",
+   "criterion": "לֹא + yiqtol second-person prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.3.17",
+    "type": "repetition",
+    "note": "כָּל־דָּם … בְּכֹל מוֹשְׁבֹתֵיכֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.28a",
+  "ref": "Lev.7.28",
+  "end": "Lev.7.34",
+  "heb": "כִּי אֶת־חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה לָקַחְתִּי מֵאֵת בְּנֵי־יִשְׂרָאֵל … וָאֶתֵּן אֹתָם לְאַהֲרֹן הַכֹּהֵן וּלְבָנָיו לְחָק־עוֹלָם",
+  "gloss": "For the breast of the wave-offering and the thigh of the contribution I have taken from the sons of Israel… and I have given them to Aaron the priest and to his sons as a perpetual due",
+  "claim": "YHWH commands that the offerer of a peace offering bring its fat and breast with his own hands to be waved before YHWH; the fat is burned, the breast goes to Aaron and his sons and the right thigh to the officiating priest, because YHWH declares He has taken these from Israel and given them to the priests as a perpetual due.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_purposes",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי … לָקַחְתִּי … וָאֶתֵּן",
+   "gloss": "for I have taken… and I have given",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.10.14",
+    "type": "repetition",
+    "note": "חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה"
+   },
+   {
+    "ref": "Exod.29.27",
+    "type": "repetition",
+    "note": "חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.7.35a",
+  "ref": "Lev.7.35",
+  "end": "Lev.7.36",
+  "heb": "זֹאת מִשְׁחַת אַהֲרֹן וּמִשְׁחַת בָּנָיו מֵאִשֵּׁי יְהוָה … אֲשֶׁר צִוָּה יְהוָה לָתֵת לָהֶם בְּיוֹם מָשְׁחוֹ אֹתָם",
+  "gloss": "This is the portion of Aaron and the portion of his sons from the fire-offerings of YHWH… which YHWH commanded to give them on the day of his anointing them",
+  "claim": "The text states that these are the portions of Aaron and his sons from YHWH's fire-offerings from the day they were presented to serve as priests, which YHWH commanded the Israelites to give them on the day He anointed them, a perpetual statute.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "verbless זֹאת + noun with relative clause אֲשֶׁר צִוָּה יְהוָה"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "מִשְׁחָה here may mean 'portion' or 'anointing'; the speaker shifts from YHWH's first person (7.34) to third person about YHWH, so speaker attribution (YHWH or narrator) is uncertain."
+  }
+ },
+ {
+  "id": "Lev.7.37a",
+  "ref": "Lev.7.37",
+  "end": "Lev.7.38",
+  "heb": "זֹאת הַתּוֹרָה לָעֹלָה לַמִּנְחָה וְלַחַטָּאת וְלָאָשָׁם וְלַמִּלּוּאִים וּלְזֶבַח הַשְּׁלָמִים אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה בְּהַר סִינָי",
+  "gloss": "This is the instruction for the burnt offering, for the grain-offering and for the purification offering and for the guilt offering and for the ordination and for the sacrifice of peace-offerings, which YHWH commanded Moses on Mount Sinai",
+  "claim": "The narrator states that this is the instruction (torah) for the burnt, grain, purification, guilt, ordination and peace offerings, which YHWH commanded Moses at Mount Sinai on the day He commanded the Israelites to bring their offerings to YHWH in the wilderness of Sinai.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "the_text",
+   "law",
+   "history_geography"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "verbless זֹאת הַתּוֹרָה + list + relative clause of command"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.22",
+    "type": "callback",
+    "note": "מִלֻּאִים (אֵיל מִלֻּאִים)"
+   },
+   {
+    "ref": "Lev.1.1",
+    "type": "callback",
+    "note": "place of speech: 1.1 מֵאֹהֶל מוֹעֵד, here בְּהַר סִינָי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Location of Mount Sinai / wilderness of Sinai (geographic identification)",
+  "flag": {
+   "reason": "'Ordination' (מִּלּוּאִים) is listed though no ordination torah appears in chs. 6-7 (unless 6.12-16 is meant); and the location בְּהַר סִינָי stands beside 1.1's אֹהֶל מוֹעֵד."
+  }
+ },
+ {
+  "id": "Lev.8.1a",
+  "ref": "Lev.8.1",
+  "end": "Lev.8.3",
+  "heb": "קַח אֶת־אַהֲרֹן וְאֶת־בָּנָיו אִתּוֹ וְאֵת הַבְּגָדִים וְאֵת שֶׁמֶן הַמִּשְׁחָה … וְאֵת כָּל־הָעֵדָה הַקְהֵל אֶל־פֶּתַח אֹהֶל מוֹעֵד",
+  "gloss": "Take Aaron and his sons with him and the garments and the anointing oil… and assemble all the congregation at the entrance of the tent of meeting",
+  "claim": "YHWH commands Moses to take Aaron and his sons, the garments, the anointing oil, the bull of purification, two rams and the basket of unleavened bread, and to assemble the whole congregation at the entrance of the tent of meeting.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "divine command",
+   "criterion": "imperatives קַח … הַקְהֵל after speech formula"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.1",
+    "type": "back_reference",
+    "note": "Exod 29 commands the same items: פַּר … אֵילִם … סַל מַצּוֹת for consecration of Aaron and sons"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.4a",
+  "ref": "Lev.8.4",
+  "end": "Lev.8.4",
+  "heb": "וַיַּעַשׂ מֹשֶׁה כַּאֲשֶׁר צִוָּה יְהוָה אֹתוֹ וַתִּקָּהֵל הָעֵדָה",
+  "gloss": "And Moses did as YHWH commanded him, and the congregation assembled",
+  "claim": "The narrator states that Moses did as YHWH commanded and the congregation assembled at the entrance of the tent of meeting.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.5a",
+  "ref": "Lev.8.5",
+  "end": "Lev.8.5",
+  "heb": "זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה לַעֲשׂוֹת",
+  "gloss": "This is the thing which YHWH commanded to do",
+  "claim": "Moses tells the congregation that what follows is what YHWH commanded to be done.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses"
+  },
+  "addressee": "the congregation",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "speech introduced by וַיֹּאמֶר with imperatives/yiqtol"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.6",
+    "type": "repetition",
+    "note": "זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.6a",
+  "ref": "Lev.8.6",
+  "end": "Lev.8.9",
+  "heb": "וַיָּשֶׂם עָלָיו אֶת־הַחֹשֶׁן וַיִּתֵּן אֶל־הַחֹשֶׁן אֶת־הָאוּרִים וְאֶת־הַתֻּמִּים … צִיץ הַזָּהָב נֵזֶר הַקֹּדֶשׁ כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "And he put on him the breastpiece and put into the breastpiece the Urim and the Thummim… the golden plate, the holy diadem, as YHWH commanded Moses",
+  "claim": "The narrator states that Moses washed Aaron and his sons and clothed Aaron with tunic, sash, robe, ephod, breastpiece with Urim and Thummim, turban and the golden plate, the holy diadem, as YHWH commanded Moses.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.28.30",
+    "type": "callback",
+    "note": "אֶת־הָאוּרִים וְאֶת־הַתֻּמִּים in the חֹשֶׁן"
+   },
+   {
+    "ref": "Exod.29.5",
+    "type": "repetition",
+    "note": "dressing sequence כֻּתֹּנֶת … מְעִיל … אֵפֹד … חֹשֶׁן"
+   },
+   {
+    "ref": "Exod.29.6",
+    "type": "repetition",
+    "note": "נֵזֶר הַקֹּדֶשׁ on the מִצְנֶפֶת"
+   },
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The nature and function of הָאוּרִים וְהַתֻּמִּים are not described in this text."
+  }
+ },
+ {
+  "id": "Lev.8.10a",
+  "ref": "Lev.8.10",
+  "end": "Lev.8.13",
+  "heb": "וַיִּמְשַׁח אֶת־הַמִּשְׁכָּן וְאֶת־כָּל־אֲשֶׁר־בּוֹ וַיְקַדֵּשׁ אֹתָם … וַיִּצֹק מִשֶּׁמֶן הַמִּשְׁחָה עַל רֹאשׁ אַהֲרֹן וַיִּמְשַׁח אֹתוֹ לְקַדְּשׁוֹ",
+  "gloss": "And he anointed the tabernacle and all that was in it and consecrated them… and he poured some of the anointing oil on Aaron's head and anointed him to consecrate him",
+  "claim": "The narrator states that Moses anointed the tabernacle and its contents, sprinkled the altar seven times and anointed it, its vessels and the laver to consecrate them, poured oil on Aaron's head to consecrate him, and clothed Aaron's sons, as YHWH commanded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְקַדְּשָׁם … לְקַדְּשׁוֹ",
+   "gloss": "to consecrate them… to consecrate him",
+   "class": "purpose",
+   "who": "Moses, executing YHWH's command"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.30.26",
+    "type": "back_reference",
+    "note": "command to anoint אֹהֶל מוֹעֵד and its vessels with שֶׁמֶן מִשְׁחַת"
+   },
+   {
+    "ref": "Exod.29.7",
+    "type": "repetition",
+    "note": "וְיָצַקְתָּ עַל־רֹאשׁוֹ … שֶׁמֶן הַמִּשְׁחָה"
+   },
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.14a",
+  "ref": "Lev.8.14",
+  "end": "Lev.8.17",
+  "heb": "וַיִּקַּח מֹשֶׁה אֶת־הַדָּם … וַיְחַטֵּא אֶת־הַמִּזְבֵּחַ … וַיְקַדְּשֵׁהוּ לְכַפֵּר עָלָיו",
+  "gloss": "And Moses took the blood… and purified the altar… and consecrated it to make atonement on it",
+  "claim": "The narrator states that Aaron and his sons leaned their hands on the bull of purification, Moses put its blood on the altar's horns, purified the altar, poured the blood at its base and consecrated it to make atonement on it, burned the fat, and burned the bull outside the camp, as YHWH commanded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עָלָיו",
+   "gloss": "to make atonement on it",
+   "class": "purpose",
+   "who": "Moses, executing YHWH's command"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.12",
+    "type": "repetition",
+    "note": "blood on קַרְנֹת הַמִּזְבֵּחַ and poured אֶל־יְסוֹד הַמִּזְבֵּחַ"
+   },
+   {
+    "ref": "Exod.29.14",
+    "type": "repetition",
+    "note": "burning the bull מִחוּץ לַמַּחֲנֶה"
+   },
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.18a",
+  "ref": "Lev.8.18",
+  "end": "Lev.8.21",
+  "heb": "וַיַּקְטֵר מֹשֶׁה אֶת־כָּל־הָאַיִל הַמִּזְבֵּחָה עֹלָה הוּא לְרֵיחַ־נִיחֹחַ אִשֶּׁה הוּא לַיהוָה כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "And Moses burned the whole ram on the altar; it was a burnt offering for a soothing aroma, it was a fire-offering to YHWH, as YHWH commanded Moses",
+  "claim": "The narrator states that Moses offered the ram of the burnt offering after hand-leaning, tossed its blood, and burned it whole as a soothing aroma to YHWH, as YHWH commanded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.18",
+    "type": "repetition",
+    "note": "עֹלָה הוּא לַיהוָה רֵיחַ נִיחוֹחַ אִשֶּׁה"
+   },
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.22a",
+  "ref": "Lev.8.22",
+  "end": "Lev.8.29",
+  "heb": "וַיִּתֵּן עַל־תְּנוּךְ אֹזֶן־אַהֲרֹן הַיְמָנִית וְעַל־בֹּהֶן יָדוֹ הַיְמָנִית וְעַל־בֹּהֶן רַגְלוֹ הַיְמָנִית",
+  "gloss": "And he put it on the lobe of Aaron's right ear and on the thumb of his right hand and on the big toe of his right foot",
+  "claim": "The narrator states that Moses slaughtered the ram of ordination (millu'im), put its blood on the right ear lobe, right thumb and right big toe of Aaron and his sons, tossed the blood, placed the fat, right thigh and bread on their palms and waved them, burned them as ordination offering, and took the breast as his own portion, as YHWH commanded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.20",
+    "type": "repetition",
+    "note": "תְּנוּךְ אֹזֶן … בֹּהֶן יָדָם … בֹּהֶן רַגְלָם"
+   },
+   {
+    "ref": "Lev.14.14",
+    "type": "repetition",
+    "note": "same triad תְּנוּךְ אֹזֶן … בֹּהֶן יָדוֹ … בֹּהֶן רַגְלוֹ הַיְמָנִית"
+   },
+   {
+    "ref": "Exod.29.26",
+    "type": "repetition",
+    "note": "breast of the ram of ordination לְמָנָה for Moses"
+   },
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.30a",
+  "ref": "Lev.8.30",
+  "end": "Lev.8.30",
+  "heb": "וַיַּז עַל־אַהֲרֹן עַל־בְּגָדָיו וְעַל־בָּנָיו … וַיְקַדֵּשׁ אֶת־אַהֲרֹן אֶת־בְּגָדָיו",
+  "gloss": "And he sprinkled on Aaron, on his garments and on his sons… and he consecrated Aaron, his garments",
+  "claim": "The narrator states that Moses sprinkled anointing oil and blood from the altar on Aaron, his sons and their garments, and so consecrated them.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.21",
+    "type": "repetition",
+    "note": "מִן־הַדָּם אֲשֶׁר עַל־הַמִּזְבֵּחַ וּמִשֶּׁמֶן הַמִּשְׁחָה … וְקָדַשׁ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.8.31a",
+  "ref": "Lev.8.31",
+  "end": "Lev.8.35",
+  "heb": "כִּי שִׁבְעַת יָמִים יְמַלֵּא אֶת־יֶדְכֶם כַּאֲשֶׁר עָשָׂה בַּיּוֹם הַזֶּה צִוָּה יְהוָה לַעֲשֹׂת לְכַפֵּר עֲלֵיכֶם … וְלֹא תָמוּתוּ כִּי־כֵן צֻוֵּיתִי",
+  "gloss": "For seven days he will fill your hand. As he has done this day YHWH commanded to do, to make atonement for you… and you will not die, for so I was commanded",
+  "claim": "Moses tells Aaron and his sons to cook and eat the ordination meat and bread at the entrance, burn the leftovers, and not leave the entrance of the tent for seven days, for the ordination lasts seven days; YHWH commanded what was done that day to make atonement for them, and they must keep YHWH's charge so as not to die, for so Moses was commanded.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses"
+  },
+  "addressee": "Aaron and his sons",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "direct speech",
+   "criterion": "speech introduced by וַיֹּאמֶר with imperatives/yiqtol"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עֲלֵיכֶם",
+   "gloss": "to make atonement for you",
+   "class": "purpose",
+   "who": "YHWH (who commanded the rite)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.35",
+    "type": "repetition",
+    "note": "שִׁבְעַת יָמִים תְּמַלֵּא יָדָם"
+   }
+  ],
+  "divergence": "8.31 MT צִוֵּיתִי ('I commanded') vs. 8.35 צֻוֵּיתִי ('I was commanded'); LXX reportedly renders 8.31 passively, implying צֻוֵּיתִי (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Vocalisation of צִוֵּיתִי in 8.31 (Piel, Moses as commander) may be read as Pual; subject of יְמַלֵּא (8.33) and עָשָׂה (8.34) is unexpressed."
+  }
+ },
+ {
+  "id": "Lev.8.36a",
+  "ref": "Lev.8.36",
+  "end": "Lev.8.36",
+  "heb": "וַיַּעַשׂ אַהֲרֹן וּבָנָיו אֵת כָּל־הַדְּבָרִים אֲשֶׁר־צִוָּה יְהוָה בְּיַד־מֹשֶׁה",
+  "gloss": "And Aaron and his sons did all the things which YHWH commanded by the hand of Moses",
+  "claim": "The narrator states that Aaron and his sons did everything YHWH commanded through Moses.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "entrance of the tent of meeting; ordination of the priests (Lev 8)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.9.1a",
+  "ref": "Lev.9.1",
+  "end": "Lev.9.4",
+  "heb": "וַיְהִי בַּיּוֹם הַשְּׁמִינִי … כִּי הַיּוֹם יְהוָה נִרְאָה אֲלֵיכֶם",
+  "gloss": "And it was on the eighth day… for today YHWH appears to you",
+  "claim": "The narrator states that on the eighth day Moses summoned Aaron, his sons and the elders; Moses tells Aaron to take a calf for purification and a ram for burnt offering, and to tell Israel to take a goat, a calf, a lamb, an ox, a ram and a grain offering, because today YHWH will appear to them.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses"
+  },
+  "addressee": "Aaron; the Israelites through Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame וַיְהִי … וַיֹּאמֶר followed by imperatives"
+  },
+  "setting": "the eighth day after the ordination, at the tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי הַיּוֹם יְהוָה נִרְאָה אֲלֵיכֶם",
+   "gloss": "for today YHWH appears to you",
+   "class": "causal",
+   "who": "Moses (grounding the offerings)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.23",
+    "type": "fulfillment",
+    "note": "וַיֵּרָא כְבוֹד־יְהוָה אֶל־כָּל־הָעָם"
+   }
+  ],
+  "divergence": "SP and LXX reportedly read the future/imperfect 'will appear' in 9.4 (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "נִרְאָה may be participle ('is appearing / about to appear') or perfect ('has appeared'); the eighth day is reckoned from the seven days of 8.33."
+  }
+ },
+ {
+  "id": "Lev.9.5a",
+  "ref": "Lev.9.5",
+  "end": "Lev.9.7",
+  "heb": "זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה תַּעֲשׂוּ וְיֵרָא אֲלֵיכֶם כְּבוֹד יְהוָה … וְכַפֵּר בַּעַדְךָ וּבְעַד הָעָם",
+  "gloss": "This is the thing which YHWH commanded you shall do, and the glory of YHWH will appear to you… and make atonement for yourself and for the people",
+  "claim": "The narrator states that the people brought what Moses commanded and stood before YHWH; Moses tells them that doing what YHWH commanded will lead to the appearing of YHWH's glory, and tells Aaron to approach the altar and make atonement for himself and the people, as YHWH commanded.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses"
+  },
+  "addressee": "the congregation; Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative with direct speech",
+   "criterion": "wayyiqtol frame with imperatives and weyiqtol"
+  },
+  "setting": "the eighth day after the ordination, at the tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְיֵרָא אֲלֵיכֶם כְּבוֹד יְהוָה",
+   "gloss": "and the glory of YHWH will appear to you",
+   "class": "result",
+   "who": "Moses (stated outcome of obeying YHWH's command)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.8.5",
+    "type": "repetition",
+    "note": "זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה"
+   },
+   {
+    "ref": "Lev.9.23",
+    "type": "fulfillment",
+    "note": "וַיֵּרָא כְבוֹד־יְהוָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "וְיֵרָא after a yiqtol command may be read as purpose ('so that it may appear') or as result/prediction; classified as result."
+  }
+ },
+ {
+  "id": "Lev.9.8a",
+  "ref": "Lev.9.8",
+  "end": "Lev.9.14",
+  "heb": "וַיִּשְׁחַט אֶת־עֵגֶל הַחַטָּאת אֲשֶׁר־לוֹ … כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "And he slaughtered the calf of purification which was his… as YHWH commanded Moses",
+  "claim": "The narrator states that Aaron slaughtered his own purification calf, his sons brought him the blood, he put it on the altar horns and burned the fat as YHWH commanded, burned the flesh and skin outside the camp, and offered his burnt offering.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "the eighth day after the ordination, at the tent of meeting",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.9.15a",
+  "ref": "Lev.9.15",
+  "end": "Lev.9.21",
+  "heb": "וַיַּקְרֵב אֶת־הַמִּנְחָה … מִלְּבַד עֹלַת הַבֹּקֶר … הֵנִיף אַהֲרֹן תְּנוּפָה לִפְנֵי יְהוָה כַּאֲשֶׁר צִוָּה מֹשֶׁה",
+  "gloss": "And he brought near the grain-offering… besides the burnt offering of the morning… Aaron waved as a wave-offering before YHWH as Moses commanded",
+  "claim": "The narrator states that Aaron offered the people's purification goat, burnt offering, grain offering (in addition to the morning burnt offering) and the peace offerings of ox and ram, burning the fats and waving the breasts and right thigh as Moses commanded.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "the eighth day after the ordination, at the tent of meeting",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.38",
+    "type": "callback",
+    "note": "עֹלַת הַבֹּקֶר: the morning lamb of the תָּמִיד"
+   }
+  ],
+  "divergence": "9.21 MT כַּאֲשֶׁר צִוָּה מֹשֶׁה; SP, LXX and some MSS reportedly read 'as YHWH commanded Moses' (unverified).",
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.9.22a",
+  "ref": "Lev.9.22",
+  "end": "Lev.9.24",
+  "heb": "וַיֵּרָא כְבוֹד־יְהוָה אֶל־כָּל־הָעָם וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל עַל־הַמִּזְבֵּחַ אֶת־הָעֹלָה … וַיָּרֹנּוּ וַיִּפְּלוּ עַל־פְּנֵיהֶם",
+  "gloss": "And the glory of YHWH appeared to all the people, and fire went out from before YHWH and consumed on the altar the burnt offering… and they shouted and fell on their faces",
+  "claim": "The narrator states that Aaron lifted his hands and blessed the people and came down; Moses and Aaron entered the tent, came out and blessed the people; the glory of YHWH appeared to all the people, fire came out from before YHWH and consumed the burnt offering and fats on the altar, and the people saw, shouted and fell on their faces.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "the eighth day after the ordination, at the tent of meeting",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.6",
+    "type": "fulfillment",
+    "note": "וְיֵרָא אֲלֵיכֶם כְּבוֹד יְהוָה → וַיֵּרָא כְבוֹד־יְהוָה"
+   },
+   {
+    "ref": "Lev.9.4",
+    "type": "fulfillment",
+    "note": "הַיּוֹם יְהוָה נִרְאָה"
+   },
+   {
+    "ref": "Lev.10.2",
+    "type": "repetition",
+    "note": "וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל"
+   },
+   {
+    "ref": "Num.6.23",
+    "type": "callback",
+    "note": "Aaron blesses the people (בָּרֵךְ)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "9.22 ketiv ידו (his hand) / qere ידיו (his hands); 'Aaron came down' implies an elevated altar, unspecified."
+  }
+ },
+ {
+  "id": "Lev.10.1a",
+  "ref": "Lev.10.1",
+  "end": "Lev.10.2",
+  "heb": "וַיַּקְרִבוּ לִפְנֵי יְהוָה אֵשׁ זָרָה אֲשֶׁר לֹא צִוָּה אֹתָם וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל אוֹתָם וַיָּמֻתוּ לִפְנֵי יְהוָה",
+  "gloss": "And they brought near before YHWH strange fire which he had not commanded them, and fire went out from before YHWH and consumed them, and they died before YHWH",
+  "claim": "The narrator states that Nadab and Abihu, sons of Aaron, put fire and incense in their firepans and offered before YHWH unauthorised ('strange') fire which He had not commanded them, and fire came out from before YHWH, consumed them, and they died before YHWH.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography",
+   "god_nature"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "before YHWH at the tent of meeting, on the eighth day (continuing Lev 9)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.9.24",
+    "type": "repetition",
+    "note": "וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל"
+   },
+   {
+    "ref": "Num.3.4",
+    "type": "back_reference",
+    "note": "בְּהַקְרִבָם אֵשׁ זָרָה לִפְנֵי יְהוָה"
+   },
+   {
+    "ref": "Lev.16.1",
+    "type": "back_reference",
+    "note": "אַחֲרֵי מוֹת שְׁנֵי בְּנֵי אַהֲרֹן"
+   },
+   {
+    "ref": "Exod.30.9",
+    "type": "callback",
+    "note": "קְטֹרֶת זָרָה forbidden on the incense altar"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The precise fault in אֵשׁ זָרָה is not specified beyond 'which he had not commanded them'; the narrator's clause is the text's own evaluation of the act."
+  }
+ },
+ {
+  "id": "Lev.10.3a",
+  "ref": "Lev.10.3",
+  "end": "Lev.10.3",
+  "heb": "הוּא אֲשֶׁר־דִּבֶּר יְהוָה לֵאמֹר בִּקְרֹבַי אֶקָּדֵשׁ וְעַל־פְּנֵי כָל־הָעָם אֶכָּבֵד וַיִּדֹּם אַהֲרֹן",
+  "gloss": "This is what YHWH spoke, saying: Among those near me I will be shown holy, and before all the people I will be glorified. And Aaron was silent",
+  "claim": "Moses tells Aaron that the event is what YHWH had spoken: YHWH will be shown holy among those near Him and glorified before all the people; the narrator states that Aaron was silent.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses (quoting YHWH)"
+  },
+  "addressee": "Aaron",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "direct speech with embedded divine quotation",
+   "criterion": "וַיֹּאמֶר … הוּא אֲשֶׁר־דִּבֶּר יְהוָה לֵאמֹר + poetic bicolon in first person"
+  },
+  "setting": "at the tent of meeting, after the death of Nadab and Abihu",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.29.43",
+    "type": "back_reference",
+    "note": "Moses cites a prior word of YHWH; closest earlier wording וְנִקְדַּשׁ בִּכְבֹדִי (roots קדשׁ, כבד); the exact saying is not found verbatim earlier"
+   },
+   {
+    "ref": "Ezek.28.22",
+    "type": "formula",
+    "note": "וְנִקְדַּשְׁתִּי … וְנִכְבַּדְתִּי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The quoted divine saying has no verbatim antecedent in the preceding text; whether 'those near me' denotes priests specifically is not stated."
+  }
+ },
+ {
+  "id": "Lev.10.4a",
+  "ref": "Lev.10.4",
+  "end": "Lev.10.5",
+  "heb": "וַיִּקְרָא מֹשֶׁה אֶל־מִישָׁאֵל וְאֶל אֶלְצָפָן בְּנֵי עֻזִּיאֵל דֹּד אַהֲרֹן … וַיִּשָּׂאֻם בְּכֻתֳּנֹתָם אֶל־מִחוּץ לַמַּחֲנֶה",
+  "gloss": "And Moses called to Mishael and to Elzaphan, sons of Uzziel, uncle of Aaron… and they carried them in their tunics to outside the camp",
+  "claim": "The narrator states that Moses told Mishael and Elzaphan, sons of Aaron's uncle Uzziel, to carry their kinsmen from before the sanctuary outside the camp, and they carried them out in their tunics as Moses said.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "the sanctuary and outside the camp",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.6.22",
+    "type": "callback",
+    "note": "וּבְנֵי עֻזִּיאֵל מִישָׁאֵל וְאֶלְצָפָן"
+   },
+   {
+    "ref": "Exod.6.18",
+    "type": "callback",
+    "note": "Uzziel son of Kohath, brother of Amram"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.10.6a",
+  "ref": "Lev.10.6",
+  "end": "Lev.10.7",
+  "heb": "רָאשֵׁיכֶם אַל־תִּפְרָעוּ וּבִגְדֵיכֶם לֹא־תִפְרֹמוּ וְלֹא תָמֻתוּ וְעַל כָּל־הָעֵדָה יִקְצֹף … כִּי־שֶׁמֶן מִשְׁחַת יְהוָה עֲלֵיכֶם",
+  "gloss": "Your heads do not let loose and your garments do not tear, so that you will not die and he be angry with all the congregation… for the anointing oil of YHWH is upon you",
+  "claim": "Moses tells Aaron, Eleazar and Ithamar not to perform mourning rites (loosening hair, tearing garments) lest they die and YHWH be angry with the whole congregation; the whole house of Israel may weep for the burning YHWH caused; they must not leave the tent's entrance lest they die, because YHWH's anointing oil is on them; and they did as Moses said.",
+  "speaker": {
+   "type": "human",
+   "name": "Moses"
+  },
+  "addressee": "Aaron, Eleazar and Ithamar",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "direct speech (prohibitions)",
+   "criterion": "אַל/לֹא + yiqtol prohibitions with וְלֹא / פֶּן consequence clauses"
+  },
+  "setting": "entrance of the tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְלֹא תָמֻתוּ … פֶּן־תָּמֻתוּ",
+   "gloss": "and you will not die… lest you die",
+   "class": "negative_purpose",
+   "who": "Moses (for the priests' preservation)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.21.10",
+    "type": "callback",
+    "note": "high priest אֶת־רֹאשׁוֹ לֹא יִפְרָע וּבְגָדָיו לֹא יִפְרֹם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Moses does not here state that these words come from YHWH; the subject of יִקְצֹף is unexpressed (YHWH implied)."
+  }
+ },
+ {
+  "id": "Lev.10.8a",
+  "ref": "Lev.10.8",
+  "end": "Lev.10.11",
+  "heb": "יַיִן וְשֵׁכָר אַל־תֵּשְׁתְּ … וְלֹא תָמֻתוּ … וּלֲהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר וּלְהוֹרֹת אֶת־בְּנֵי יִשְׂרָאֵל אֵת כָּל־הַחֻקִּים אֲשֶׁר דִּבֶּר יְהוָה אֲלֵיהֶם בְּיַד־מֹשֶׁה",
+  "gloss": "Wine and strong drink do not drink… so that you will not die… and to distinguish between the holy and the common and between the unclean and the clean, and to teach the sons of Israel all the statutes which YHWH spoke to them by the hand of Moses",
+  "claim": "The narrator states that YHWH spoke directly to Aaron; YHWH forbids Aaron and his sons to drink wine or strong drink when entering the tent of meeting, lest they die, as a perpetual statute, so that they may distinguish holy from common and unclean from clean, and teach Israel all the statutes YHWH spoke through Moses.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "apodictic prohibition with purpose infinitives",
+   "criterion": "אַל + yiqtol, followed by ל + infinitive construct clauses"
+  },
+  "setting": "tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "וּלֲהַבְדִּיל … וּלְהוֹרֹת",
+   "gloss": "and to distinguish… and to teach",
+   "class": "purpose",
+   "who": "YHWH, for the priests' function"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.11.47",
+    "type": "repetition",
+    "note": "לְהַבְדִּיל בֵּין הַטָּמֵא וּבֵין הַטָּהֹר"
+   },
+   {
+    "ref": "Lev.14.57",
+    "type": "repetition",
+    "note": "לְהוֹרֹת"
+   },
+   {
+    "ref": "Ezek.44.23",
+    "type": "repetition",
+    "note": "בֵּין קֹדֶשׁ לְחֹל … בֵּין־טָמֵא לְטָהוֹר יוֹדִעֻם"
+   },
+   {
+    "ref": "Ezek.44.21",
+    "type": "repetition",
+    "note": "וְיַיִן לֹא־יִשְׁתּוּ … בְּבוֹאָם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Syntactic link of 10.10-11 infinitives to v.9 (purpose of abstention vs. a separate charge) is uncertain; 10.10 has the anomalous vocalisation וּלֲהַבְדִּיל."
+  }
+ },
+ {
+  "id": "Lev.10.12a",
+  "ref": "Lev.10.12",
+  "end": "Lev.10.15",
+  "heb": "קְחוּ אֶת־הַמִּנְחָה הַנּוֹתֶרֶת … כִּי קֹדֶשׁ קָדָשִׁים הִוא … כִּי חָקְךָ וְחָק־בָּנֶיךָ הִוא מֵאִשֵּׁי יְהוָה כִּי־כֵן צֻוֵּיתִי",
+  "gloss": "Take the remaining grain-offering… for it is holiness of holinesses… for it is your due and your sons' due from YHWH's fire-offerings, for so I was commanded",
+  "claim": "Moses tells Aaron and his remaining sons to eat the remaining grain offering unleavened beside the altar because it is most holy and their due, for so he was commanded; and to eat the wave breast and contribution thigh in a clean place, with sons and daughters, as their perpetual due as YHWH commanded.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Moses"
+  },
+  "addressee": "Aaron, Eleazar and Ithamar",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "direct speech (instruction)",
+   "criterion": "וַיְדַבֵּר מֹשֶׁה with imperatives and כִּי grounding clauses"
+  },
+  "setting": "tent of meeting, same day",
+  "purpose": null,
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct ranking the grain-offering remainder most holy."
+  },
+  "links": [
+   {
+    "ref": "Lev.6.9",
+    "type": "back_reference",
+    "note": "מַצּוֹת … בְּמָקוֹם קָדֹשׁ"
+   },
+   {
+    "ref": "Lev.7.34",
+    "type": "repetition",
+    "note": "חֲזֵה הַתְּנוּפָה … שׁוֹק הַתְּרוּמָה … לְחָק־עוֹלָם"
+   },
+   {
+    "ref": "Lev.8.35",
+    "type": "repetition",
+    "note": "כִּי־כֵן צֻוֵּיתִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.10.16a",
+  "ref": "Lev.10.16",
+  "end": "Lev.10.18",
+  "heb": "מַדּוּעַ לֹא־אֲכַלְתֶּם אֶת־הַחַטָּאת בִּמְקוֹם הַקֹּדֶשׁ … וְאֹתָהּ נָתַן לָכֶם לָשֵׂאת אֶת־עֲוֺן הָעֵדָה לְכַפֵּר עֲלֵיהֶם לִפְנֵי יְהוָה",
+  "gloss": "Why have you not eaten the purification offering in the holy place… and it he gave to you to bear the iniquity of the congregation, to make atonement for them before YHWH",
+  "claim": "The narrator states that Moses searched for the purification goat, found it burned, and was angry with Eleazar and Ithamar; Moses asks why they did not eat it in the holy place, stating it is most holy and was given them to bear the congregation's iniquity and atone for them before YHWH, and that since its blood was not brought inside they should have eaten it as he commanded.",
+  "speaker": {
+   "type": "human",
+   "name": "Moses"
+  },
+  "addressee": "Eleazar and Ithamar",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "narrative with direct speech (rebuke)",
+   "criterion": "wayyiqtol frame וַיִּקְצֹף … לֵאמֹר + rhetorical question מַדּוּעַ"
+  },
+  "setting": "tent of meeting, same day",
+  "purpose": {
+   "marker": "other",
+   "heb": "לָשֵׂאת אֶת־עֲוֺן הָעֵדָה לְכַפֵּר עֲלֵיהֶם",
+   "gloss": "to bear the iniquity of the congregation, to make atonement for them",
+   "class": "purpose",
+   "who": "YHWH (giver of the offering to the priests)"
+  },
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Moses invokes the superlative 'most holy' to ground the requirement to eat it."
+  },
+  "links": [
+   {
+    "ref": "Lev.6.19",
+    "type": "back_reference",
+    "note": "יֹאכֲלֶנָּה בְּמָקוֹם קָדֹשׁ"
+   },
+   {
+    "ref": "Lev.6.23",
+    "type": "back_reference",
+    "note": "blood not brought אֶל־אֹהֶל מוֹעֵד, so it is to be eaten"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "דָּרֹשׁ דָּרַשׁ (10.16) marks the Masoretic mid-point of Torah words in tradition (not used here as a category); the subject of נָתַן (10.17) is unexpressed (YHWH implied); כַּאֲשֶׁר צִוֵּיתִי (10.18) may be vocalised as passive."
+  }
+ },
+ {
+  "id": "Lev.10.19a",
+  "ref": "Lev.10.19",
+  "end": "Lev.10.19",
+  "heb": "הֵן הַיּוֹם הִקְרִיבוּ אֶת־חַטָּאתָם וְאֶת־עֹלָתָם לִפְנֵי יְהוָה וַתִּקְרֶאנָה אֹתִי כָּאֵלֶּה וְאָכַלְתִּי חַטָּאת הַיּוֹם הַיִּיטַב בְּעֵינֵי יְהוָה",
+  "gloss": "Behold, today they brought near their purification offering and their burnt offering before YHWH, and such things as these befell me; and had I eaten a purification offering today, would it have been good in the eyes of YHWH?",
+  "claim": "Aaron answers Moses that, though his sons offered their purification and burnt offerings that day, such things befell him, and asks whether his eating purification offering that day would have been good in YHWH's eyes.",
+  "speaker": {
+   "type": "human",
+   "name": "Aaron"
+  },
+  "addressee": "Moses",
+  "speakerEval": {
+   "ref": "Lev.10.20",
+   "note": "Moses hears and 'it was good in his eyes' (וַיִּיטַב בְּעֵינָיו); the evaluation is Moses', reported by the narrator"
+  },
+  "subject": [
+   "law",
+   "god_nature"
+  ],
+  "form": {
+   "label": "direct speech (rhetorical question)",
+   "criterion": "וַיְדַבֵּר אַהֲרֹן + הֵן clause + interrogative הֲ"
+  },
+  "setting": "tent of meeting, same day",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Referent of 'they' (his sons or the people) and the logic of Aaron's argument are not made explicit."
+  }
+ },
+ {
+  "id": "Lev.10.20a",
+  "ref": "Lev.10.20",
+  "end": "Lev.10.20",
+  "heb": "וַיִּשְׁמַע מֹשֶׁה וַיִּיטַב בְּעֵינָיו",
+  "gloss": "And Moses heard, and it was good in his eyes",
+  "claim": "The narrator states that Moses heard Aaron's answer and accepted it as good.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "tent of meeting, same day",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.10.19",
+    "type": "repetition",
+    "note": "הַיִּיטַב בְּעֵינֵי יְהוָה → וַיִּיטַב בְּעֵינָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.1a",
+  "ref": "Lev.11.1",
+  "end": "Lev.11.8",
+  "heb": "זֹאת הַחַיָּה אֲשֶׁר תֹּאכְלוּ … כֹּל מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע פְּרָסֹת מַעֲלַת גֵּרָה … אֶת־הַגָּמָל … וְאֶת־הַשָּׁפָן … וְאֶת־הָאַרְנֶבֶת … וְאֶת־הַחֲזִיר",
+  "gloss": "This is the living creature which you may eat… every one parting the hoof and cleaving the cleft of hoofs, bringing up cud… the camel… and the shaphan… and the hare… and the pig",
+  "claim": "YHWH tells Moses and Aaron to tell Israel that land animals that have a split, cloven hoof and chew the cud may be eaten, but the camel, shaphan and hare (which chew cud but lack the hoof) and the pig (cloven hoof but no cud) are unclean to them; they must not eat their flesh or touch their carcasses.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "list law",
+   "criterion": "criterion clause followed by enumerated exceptions with כִּי grounding and verdict טָמֵא הוּא לָכֶם"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.14.6",
+    "type": "repetition",
+    "note": "מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע … מַעֲלַת גֵּרָה"
+   },
+   {
+    "ref": "Deut.14.7",
+    "type": "repetition",
+    "note": "הַגָּמָל וְאֶת־הָאַרְנֶבֶת וְאֶת־הַשָּׁפָן"
+   },
+   {
+    "ref": "Deut.14.8",
+    "type": "repetition",
+    "note": "הַחֲזִיר … טָמֵא הוּא לָכֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Zooarchaeology of pig consumption/avoidance in Iron Age Levantine sites; identification of שָׁפָן and אַרְנֶבֶת",
+  "flag": {
+   "reason": "Identification of שָׁפָן and אַרְנֶבֶת is uncertain; the text classifies them as cud-chewers by its own criteria."
+  }
+ },
+ {
+  "id": "Lev.11.9a",
+  "ref": "Lev.11.9",
+  "end": "Lev.11.12",
+  "heb": "כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת בַּמַּיִם … אֹתָם תֹּאכֵלוּ … שֶׁקֶץ הֵם לָכֶם",
+  "gloss": "Everything that has fin and scale in the water… them you may eat… they are a detestation to you",
+  "claim": "YHWH permits water creatures with fins and scales in seas and streams and declares all others a detestation (sheqets), whose flesh may not be eaten and whose carcasses are to be detested.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "list law",
+   "criterion": "criterion clause with verdict שֶׁקֶץ הֵם לָכֶם"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.14.9",
+    "type": "repetition",
+    "note": "כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת תֹּאכֵלוּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.13a",
+  "ref": "Lev.11.13",
+  "end": "Lev.11.19",
+  "heb": "וְאֶת־אֵלֶּה תְּשַׁקְּצוּ מִן־הָעוֹף לֹא יֵאָכְלוּ שֶׁקֶץ הֵם אֶת־הַנֶּשֶׁר … וְאֶת־הַדּוּכִיפַת וְאֶת־הָעֲטַלֵּף",
+  "gloss": "And these you shall detest among the birds; they shall not be eaten; they are a detestation: the nesher… and the dukhiphat and the bat",
+  "claim": "YHWH lists twenty kinds of flying creatures (from the nesher to the bat) that Israel must detest and not eat.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "list law",
+   "criterion": "heading verdict followed by enumerated את-marked nouns, some with לְמִינוֹ"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.14.12",
+    "type": "repetition",
+    "note": "הַנֶּשֶׁר וְהַפֶּרֶס וְהָעָזְנִיָּה … parallel bird list"
+   }
+  ],
+  "divergence": "The Deut 14 list differs (ראה, דַּיָּה); LXX order and number of birds reportedly differ (unverified).",
+  "metaCandidate": "Ornithological identification of the listed birds",
+  "flag": {
+   "reason": "Most bird names are of uncertain identification; הָעֲטַלֵּף (bat) is classed with עוֹף by the text."
+  }
+ },
+ {
+  "id": "Lev.11.20a",
+  "ref": "Lev.11.20",
+  "end": "Lev.11.23",
+  "heb": "כֹּל שֶׁרֶץ הָעוֹף הַהֹלֵךְ עַל־אַרְבַּע שֶׁקֶץ הוּא לָכֶם … אַךְ אֶת־זֶה תֹּאכְלוּ … אֲשֶׁר־לא כְרָעַיִם מִמַּעַל לְרַגְלָיו לְנַתֵּר בָּהֵן",
+  "gloss": "Every winged swarmer that goes on four is a detestation to you; only this you may eat… which have jointed legs above its feet to leap with them",
+  "claim": "YHWH declares winged swarming creatures that walk on four a detestation, except those with leaping legs above their feet: the arbeh, sal'am, chargol and chagav, each by its kind, which may be eaten.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "list law",
+   "criterion": "general verdict with אַךְ exception list"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Deut.14.19",
+    "type": "repetition",
+    "note": "וְכֹל שֶׁרֶץ הָעוֹף טָמֵא הוּא לָכֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Identification of locust/grasshopper species; ANE locust consumption (e.g. Assyrian reliefs of locusts on skewers)",
+  "flag": {
+   "reason": "11.21 ketiv לא ('not') / qere לוֹ ('to it'); species names סָלְעָם, חַרְגֹּל, חָגָב are of uncertain identification."
+  }
+ },
+ {
+  "id": "Lev.11.24a",
+  "ref": "Lev.11.24",
+  "end": "Lev.11.28",
+  "heb": "וּלְאֵלֶּה תִּטַּמָּאוּ כָּל־הַנֹּגֵעַ בְּנִבְלָתָם יִטְמָא עַד־הָעָרֶב וְכָל־הַנֹּשֵׂא מִנִּבְלָתָם יְכַבֵּס בְּגָדָיו",
+  "gloss": "And by these you will become unclean: everyone touching their carcass will be unclean until evening, and everyone carrying of their carcass shall wash his garments",
+  "claim": "YHWH declares that touching the carcass of these unclean animals (including hoofed animals lacking cleft hoof or cud and four-footed animals walking on paws) makes one unclean until evening, and carrying it requires washing garments.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "casuistic purity law",
+   "criterion": "participial subject הַנֹּגֵעַ / הַנֹּשֵׂא with yiqtol verdict יִטְמָא עַד־הָעָרֶב"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.29a",
+  "ref": "Lev.11.29",
+  "end": "Lev.11.31",
+  "heb": "וְזֶה לָכֶם הַטָּמֵא בַּשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ הַחֹלֶד וְהָעַכְבָּר וְהַצָּב לְמִינֵהוּ",
+  "gloss": "And this is the unclean to you among the swarmers swarming on the earth: the weasel and the mouse and the tsav by its kind",
+  "claim": "YHWH lists eight ground swarming creatures (choled, mouse, tsav, anaqah, koach, leta'ah, chomet, tinshemet) as unclean, whose dead bodies make one who touches them unclean until evening.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "list law",
+   "criterion": "heading וְזֶה לָכֶם הַטָּמֵא + enumerated nouns + summary אֵלֶּה הַטְּמֵאִים"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "Identification of most of the eight names is uncertain; תִּנְשֶׁמֶת also appears among birds (11.18)."
+  }
+ },
+ {
+  "id": "Lev.11.32a",
+  "ref": "Lev.11.32",
+  "end": "Lev.11.38",
+  "heb": "וְכָל־כְּלִי־חֶרֶשׂ אֲשֶׁר־יִפֹּל מֵהֶם אֶל־תּוֹכוֹ … וְאֹתוֹ תִשְׁבֹּרוּ … אַךְ מַעְיָן וּבוֹר מִקְוֵה־מַיִם יִהְיֶה טָהוֹר",
+  "gloss": "And any earthen vessel into which any of them falls… it you shall break… but a spring and a cistern, a gathering of water, shall be clean",
+  "claim": "YHWH declares that objects of wood, cloth, skin or sack on which a dead swarmer falls are unclean until evening and washed; an earthen vessel is broken; moistened food and drink become unclean; oven and stove are smashed; but a spring or cistern stays clean, and dry seed for sowing stays clean while wetted seed becomes unclean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.39a",
+  "ref": "Lev.11.39",
+  "end": "Lev.11.40",
+  "heb": "וְכִי יָמוּת מִן־הַבְּהֵמָה אֲשֶׁר־הִיא לָכֶם לְאָכְלָה הַנֹּגֵעַ בְּנִבְלָתָהּ יִטְמָא עַד־הָעָרֶב",
+  "gloss": "And when one of the beasts which is for you to eat dies, the one touching its carcass will be unclean until evening",
+  "claim": "YHWH declares that the carcass of a permitted animal that dies makes one who touches it unclean until evening, and one who eats of it or carries it must wash his garments and is unclean until evening.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.41a",
+  "ref": "Lev.11.41",
+  "end": "Lev.11.43",
+  "heb": "וְכָל־הַשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ שֶׁקֶץ הוּא לֹא יֵאָכֵל … אַל־תְּשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם",
+  "gloss": "And every swarmer swarming on the earth is a detestation; it shall not be eaten… do not make yourselves detestable",
+  "claim": "YHWH forbids eating any ground swarmer, whether going on its belly, on four, or many-footed, and commands Israel not to make themselves detestable or unclean through them.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "apodictic prohibition",
+   "criterion": "לֹא + yiqtol second-person prohibition"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.11.44a",
+  "ref": "Lev.11.44",
+  "end": "Lev.11.45",
+  "heb": "כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי … כִּי אֲנִי יְהוָה הַמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיֹת לָכֶם לֵאלֹהִים",
+  "gloss": "For I am YHWH your God; and you shall sanctify yourselves and be holy, for I am holy… For I am YHWH who brings you up from the land of Egypt to be God to you",
+  "claim": "YHWH grounds the prohibitions in His identity: He is YHWH their God and is holy, so Israel must sanctify themselves and be holy and not defile themselves with swarmers; He is YHWH who brought them up from Egypt in order to be their God.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "divine self-identification with motive clauses",
+   "criterion": "כִּי אֲנִי יְהוָה formula, weqatal commands, כִּי קָדוֹשׁ אָנִי"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לִהְיֹת לָכֶם לֵאלֹהִים",
+   "gloss": "to be God to you",
+   "class": "purpose",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.19.2",
+    "type": "repetition",
+    "note": "קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי יְהוָה"
+   },
+   {
+    "ref": "Lev.20.26",
+    "type": "repetition",
+    "note": "וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי"
+   },
+   {
+    "ref": "Lev.22.33",
+    "type": "formula",
+    "note": "הַמּוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיוֹת לָכֶם לֵאלֹהִים אֲנִי יְהוָה"
+   },
+   {
+    "ref": "Exod.6.7",
+    "type": "formula",
+    "note": "וְהָיִיתִי לָכֶם לֵאלֹהִים"
+   },
+   {
+    "ref": "Exod.20.2",
+    "type": "formula",
+    "note": "אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Egyptian records relevant to an Israelite exodus from Egypt",
+  "flag": {
+   "reason": "Participle הַמַּעֲלֶה ('who brings up') is used instead of the more frequent הַמּוֹצִיא; tense (past/ongoing) is not marked."
+  }
+ },
+ {
+  "id": "Lev.11.46a",
+  "ref": "Lev.11.46",
+  "end": "Lev.11.47",
+  "heb": "זֹאת תּוֹרַת הַבְּהֵמָה וְהָעוֹף … לְהַבְדִּיל בֵּין הַטָּמֵא וּבֵין הַטָּהֹר וּבֵין הַחַיָּה הַנֶּאֱכֶלֶת וּבֵין הַחַיָּה אֲשֶׁר לֹא תֵאָכֵל",
+  "gloss": "This is the instruction of the beast and the bird… to distinguish between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten",
+  "claim": "The text states that this is the instruction (torah) concerning land animals, birds, water creatures and ground swarmers, whose purpose is to distinguish unclean from clean and edible from inedible creatures.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "זֹאת תּוֹרַת + list + ל + infinitive"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְהַבְדִּיל",
+   "gloss": "to distinguish",
+   "class": "purpose",
+   "who": "the instruction / Israel"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.10.10",
+    "type": "repetition",
+    "note": "לְהַבְדִּיל … בֵּין הַטָּמֵא וּבֵין הַטָּהוֹר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.12.1a",
+  "ref": "Lev.12.1",
+  "end": "Lev.12.5",
+  "heb": "אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָמְאָה שִׁבְעַת יָמִים … וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עָרְלָתוֹ",
+  "gloss": "A woman, when she conceives and bears a male, shall be unclean seven days… and on the eighth day the flesh of his foreskin shall be circumcised",
+  "claim": "YHWH prescribes that a woman who bears a son is unclean seven days as in menstruation, the boy is circumcised on the eighth day, and she remains 33 days in blood of purification, touching nothing holy and not entering the sanctuary; for a daughter the periods are two weeks and 66 days.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.17.12",
+    "type": "callback",
+    "note": "בֶן־שְׁמֹנַת יָמִים יִמּוֹל"
+   },
+   {
+    "ref": "Gen.21.4",
+    "type": "callback",
+    "note": "circumcision בֶּן־שְׁמֹנַת יָמִים"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "ANE birth-impurity and post-partum rites (Hittite birth rituals)",
+  "flag": {
+   "reason": "תַזְרִיעַ (Hiphil of זרע, 'produce seed / conceive') is unusual of a woman."
+  }
+ },
+ {
+  "id": "Lev.12.6a",
+  "ref": "Lev.12.6",
+  "end": "Lev.12.8",
+  "heb": "וְכִפֶּר עָלֶיהָ וְטָהֲרָה מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָה",
+  "gloss": "And he shall make atonement for her and she will be clean from the source of her blood; this is the instruction of the one bearing a male or a female",
+  "claim": "YHWH prescribes that at the end of her purification the mother brings a yearling lamb for burnt offering and a pigeon or turtledove for purification offering, the priest atones for her and she is clean; if she cannot afford a lamb, two birds suffice. This is the instruction for a woman giving birth.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.5.7",
+    "type": "formula",
+    "note": "inability clause אִם־לֹא תַגִּיעַ / תִמְצָא יָדוֹ דֵּי שֶׂה … שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְנֵי־יוֹנָה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.13.1a",
+  "ref": "Lev.13.1",
+  "end": "Lev.13.8",
+  "heb": "אָדָם כִּי־יִהְיֶה בְעוֹר־בְּשָׂרוֹ שְׂאֵת אוֹ־סַפַּחַת אוֹ בַהֶרֶת וְהָיָה בְעוֹר־בְּשָׂרוֹ לְנֶגַע צָרָעַת",
+  "gloss": "A person, when there is in the skin of his flesh a swelling or a scab or a bright spot, and it becomes in the skin of his flesh a lesion of tsara'at",
+  "claim": "YHWH tells Moses and Aaron that a person with a skin swelling, scab or bright spot is brought to a priest; if hair in it has turned white and it appears deeper than the skin, it is tsara'at and the priest declares him unclean; otherwise he is quarantined seven days, and again seven; if it fades and has not spread he is declared clean, but if it spreads he is unclean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Diagnostic omen/medical series (Mesopotamian SA.GIG diagnostic handbook) on skin conditions",
+  "flag": {
+   "reason": "צָרַעַת and the terms שְׂאֵת, סַפַּחַת, בַּהֶרֶת are of uncertain medical identification."
+  }
+ },
+ {
+  "id": "Lev.13.9a",
+  "ref": "Lev.13.9",
+  "end": "Lev.13.17",
+  "heb": "צָרַעַת נוֹשֶׁנֶת הִוא … וְהִנֵּה כִסְּתָה הַצָּרַעַת אֶת־כָּל־בְּשָׂרוֹ וְטִהַר אֶת־הַנָּגַע כֻּלּוֹ הָפַךְ לָבָן טָהוֹר הוּא",
+  "gloss": "It is a chronic tsara'at… and behold the tsara'at has covered all his flesh, then he shall declare the lesion clean; it has all turned white, he is clean",
+  "claim": "YHWH declares that a white swelling with white hair and raw flesh is chronic tsara'at and unclean without quarantine; but if the condition covers the whole body and has all turned white, the person is clean; if raw flesh appears he is unclean, and if it turns white again he is clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Diagnostic omen/medical series (Mesopotamian SA.GIG diagnostic handbook) on skin conditions",
+  "flag": null
+ },
+ {
+  "id": "Lev.13.18a",
+  "ref": "Lev.13.18",
+  "end": "Lev.13.23",
+  "heb": "וּבָשָׂר כִּי־יִהְיֶה בוֹ־בְעֹרוֹ שְׁחִין וְנִרְפָּא … צָרֶבֶת הַשְּׁחִין הִוא וְטִהֲרוֹ הַכֹּהֵן",
+  "gloss": "And flesh, when there is in it, in its skin, a boil and it is healed… it is the scar of the boil, and the priest shall declare him clean",
+  "claim": "YHWH prescribes that a white or reddish-white spot at the site of a healed boil is examined: if lower than the skin with white hair it is tsara'at; otherwise it is quarantined seven days, and if it spreads it is unclean, if it stays it is the boil's scar and clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.13.24a",
+  "ref": "Lev.13.24",
+  "end": "Lev.13.28",
+  "heb": "אוֹ בָשָׂר כִּי־יִהְיֶה בְעֹרוֹ מִכְוַת־אֵשׁ … כִּי־צָרֶבֶת הַמִּכְוָה הִוא",
+  "gloss": "Or flesh, when there is in its skin a burn of fire… for it is the scar of the burn",
+  "claim": "YHWH prescribes the same examination for a spot on a fire burn: white hair and depth mean tsara'at; otherwise quarantine seven days, spreading means unclean, a stable faded spot is the burn's scar and clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.13.29a",
+  "ref": "Lev.13.29",
+  "end": "Lev.13.37",
+  "heb": "וְאִישׁ אוֹ אִשָּׁה כִּי־יִהְיֶה בוֹ נָגַע בְּרֹאשׁ אוֹ בְזָקָן … נֶתֶק הוּא צָרַעַת הָרֹאשׁ אוֹ הַזָּקָן הוּא",
+  "gloss": "And a man or a woman, when there is in him a lesion on the head or on the beard… it is a scall, the tsara'at of the head or of the beard",
+  "claim": "YHWH prescribes that a lesion on the head or beard that is deeper than the skin with thin yellow hair is netek, tsara'at of head or beard, and unclean; otherwise the person is quarantined, shaved around the lesion, and re-examined; if it spreads he is unclean regardless of yellow hair, but if it stays and black hair grows, it is healed and he is clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "נֶתֶק is a rare technical term of uncertain identification."
+  }
+ },
+ {
+  "id": "Lev.13.38a",
+  "ref": "Lev.13.38",
+  "end": "Lev.13.39",
+  "heb": "בֹּהַק הוּא פָּרַח בָּעוֹר טָהוֹר הוּא",
+  "gloss": "It is bohaq, it has broken out in the skin; he is clean",
+  "claim": "YHWH declares that dull white spots on the skin are bohaq and the person is clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "בֹּהַק is a hapax of uncertain identification."
+  }
+ },
+ {
+  "id": "Lev.13.40a",
+  "ref": "Lev.13.40",
+  "end": "Lev.13.44",
+  "heb": "וְאִישׁ כִּי יִמָּרֵט רֹאשׁוֹ קֵרֵחַ הוּא טָהוֹר הוּא … אִישׁ־צָרוּעַ הוּא טָמֵא הוּא",
+  "gloss": "And a man, when the hair of his head falls out, he is bald; he is clean… he is a man with tsara'at; he is unclean",
+  "claim": "YHWH declares that a man who loses the hair of his head, at the back or the front, is clean, but a reddish-white lesion on the bald area that looks like skin tsara'at makes him a person with tsara'at whom the priest must declare unclean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.13.45a",
+  "ref": "Lev.13.45",
+  "end": "Lev.13.46",
+  "heb": "בְּגָדָיו יִהְיוּ פְרֻמִים וְרֹאשׁוֹ יִהְיֶה פָרוּעַ וְעַל־שָׂפָם יַעְטֶה וְטָמֵא טָמֵא יִקְרָא … בָּדָד יֵשֵׁב מִחוּץ לַמַּחֲנֶה מוֹשָׁבוֹ",
+  "gloss": "His garments shall be torn and his head loose, and he shall cover over the upper lip and cry 'Unclean, unclean'… alone he shall dwell; outside the camp is his dwelling",
+  "claim": "YHWH prescribes that the person with tsara'at wear torn garments and loose hair, cover his upper lip, cry 'Unclean, unclean', and dwell alone outside the camp as long as the lesion is on him.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "apodictic regulation",
+   "criterion": "yiqtol prescriptions with subject הַצָּרוּעַ"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.5.2",
+    "type": "callback",
+    "note": "וִישַׁלְּחוּ מִן־הַמַּחֲנֶה כָּל־צָרוּעַ"
+   },
+   {
+    "ref": "Lev.10.6",
+    "type": "callback",
+    "note": "same mourning acts פרע ראש / פרם בגדים forbidden to priests"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.13.47a",
+  "ref": "Lev.13.47",
+  "end": "Lev.13.52",
+  "heb": "וְהַבֶּגֶד כִּי־יִהְיֶה בוֹ נֶגַע צָרָעַת … יְרַקְרַק אוֹ אֲדַמְדָּם … כִּי־צָרַעַת מַמְאֶרֶת הִוא בָּאֵשׁ תִּשָּׂרֵף",
+  "gloss": "And the garment, when there is in it a lesion of tsara'at… greenish or reddish… for it is a malignant tsara'at; it shall be burned in fire",
+  "claim": "YHWH prescribes that a greenish or reddish lesion in a wool or linen garment, warp or woof, or leather is tsara'at to be shown to the priest and quarantined seven days; if it has spread it is malignant and the item is burned.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "שְׁתִי / עֵרֶב (warp/woof) and מַמְאֶרֶת are rare technical terms; the nature of a 'lesion' in fabric is not further described."
+  }
+ },
+ {
+  "id": "Lev.13.53a",
+  "ref": "Lev.13.53",
+  "end": "Lev.13.58",
+  "heb": "וְצִוָּה הַכֹּהֵן וְכִבְּסוּ אֵת אֲשֶׁר־בּוֹ הַנָּגַע … פְּחֶתֶת הִוא בְּקָרַחְתּוֹ אוֹ בְגַבַּחְתּוֹ",
+  "gloss": "And the priest shall command and they shall wash that in which the lesion is… it is a corrosion in its back or in its front",
+  "claim": "YHWH prescribes that if the lesion has not spread, the item is washed and quarantined again; if it is unchanged it is unclean and burned; if it has faded the affected part is torn out, if it recurs the item is burned, and if washing removes it the item is washed again and is clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "פְּחֶתֶת (hapax) and קָרַחְתּוֹ / גַבַּחְתּוֹ applied to fabric are of uncertain sense."
+  }
+ },
+ {
+  "id": "Lev.13.59a",
+  "ref": "Lev.13.59",
+  "end": "Lev.13.59",
+  "heb": "זֹאת תּוֹרַת נֶגַע־צָרַעַת בֶּגֶד הַצֶּמֶר … לְטַהֲרוֹ אוֹ לְטַמְּאוֹ",
+  "gloss": "This is the instruction of the lesion of tsara'at of a garment of wool… to declare it clean or to declare it unclean",
+  "claim": "The text states that this is the instruction for tsara'at in garments of wool or linen, warp or woof, or leather, for declaring them clean or unclean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "זֹאת תּוֹרַת + ל + infinitive"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְטַהֲרוֹ אוֹ לְטַמְּאוֹ",
+   "gloss": "to declare it clean or to declare it unclean",
+   "class": "purpose",
+   "who": "the priest applying the instruction"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.1a",
+  "ref": "Lev.14.1",
+  "end": "Lev.14.9",
+  "heb": "זֹאת תִּהְיֶה תּוֹרַת הַמְּצֹרָע בְּיוֹם טָהֳרָתוֹ … שְׁתֵּי־צִפֳּרִים חַיּוֹת טְהֹרוֹת וְעֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב … וְשִׁלַּח אֶת־הַצִּפֹּר הַחַיָּה עַל־פְּנֵי הַשָּׂדֶה",
+  "gloss": "This shall be the instruction of the one with tsara'at on the day of his cleansing… two living clean birds and cedar wood and scarlet thread and hyssop… and he shall send the living bird over the face of the field",
+  "claim": "YHWH prescribes that on the day of cleansing the priest goes outside the camp and, if the lesion is healed, has two live clean birds, cedar, scarlet and hyssop taken; one bird is slaughtered over living water in an earthen vessel, the living bird and materials are dipped in its blood, the person is sprinkled seven times and declared clean, the live bird released over the open field; the person washes, shaves, bathes, enters the camp but stays outside his tent seven days, then shaves all hair and bathes again.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "outside the camp",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.14.49",
+    "type": "repetition",
+    "note": "שְׁתֵּי צִפֳּרִים וְעֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב"
+   },
+   {
+    "ref": "Num.19.6",
+    "type": "callback",
+    "note": "עֵץ אֶרֶז וְאֵזוֹב וּשְׁנִי תוֹלָעַת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "ANE elimination rites releasing live birds or animals (Hittite rituals; Mesopotamian purification texts)",
+  "flag": null
+ },
+ {
+  "id": "Lev.14.10a",
+  "ref": "Lev.14.10",
+  "end": "Lev.14.13",
+  "heb": "וּבַיּוֹם הַשְּׁמִינִי יִקַּח שְׁנֵי־כְבָשִׂים תְּמִימִים … כִּי כַּחַטָּאת הָאָשָׁם הוּא לַכֹּהֵן קֹדֶשׁ קָדָשִׁים הוּא",
+  "gloss": "And on the eighth day he shall take two unblemished male lambs… for like the purification offering the guilt offering belongs to the priest; it is holiness of holinesses",
+  "claim": "YHWH prescribes that on the eighth day the person brings two male lambs, a yearling ewe, three tenths of fine flour and a log of oil; the priest presents him before YHWH, offers one lamb as guilt offering with the oil as a wave offering, slaughtered in the holy place, because the guilt offering, like the purification offering, belongs to the priest and is most holy.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "entrance of the tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי כַּחַטָּאת הָאָשָׁם הוּא לַכֹּהֵן",
+   "gloss": "for like the purification offering the guilt offering belongs to the priest",
+   "class": "causal",
+   "who": "YHWH (grounding of place of slaughter)"
+  },
+  "priority": {
+   "heb": "קֹדֶשׁ קָדָשִׁים",
+   "note": "Superlative construct ranking the guilt offering most holy."
+  },
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Log as liquid measure; Iron Age measuring vessels",
+  "flag": {
+   "reason": "לֹג (14.10) is a liquid measure of uncertain volume."
+  }
+ },
+ {
+  "id": "Lev.14.14a",
+  "ref": "Lev.14.14",
+  "end": "Lev.14.20",
+  "heb": "וְנָתַן הַכֹּהֵן עַל־תְּנוּךְ אֹזֶן הַמִּטַּהֵר הַיְמָנִית … וְכִפֶּר עָלָיו הַכֹּהֵן וְטָהֵר",
+  "gloss": "And the priest shall put it on the lobe of the right ear of the one being cleansed… and the priest shall make atonement for him and he will be clean",
+  "claim": "YHWH prescribes that the priest puts guilt-offering blood and then oil on the right ear lobe, thumb and big toe of the one being cleansed, sprinkles oil seven times before YHWH, puts the rest on his head, offers the purification, burnt and grain offerings, and atones for him, and he is clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "entrance of the tent of meeting",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.8.23",
+    "type": "repetition",
+    "note": "תְּנוּךְ אֹזֶן … בֹּהֶן יָדוֹ … בֹּהֶן רַגְלוֹ הַיְמָנִית"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.21a",
+  "ref": "Lev.14.21",
+  "end": "Lev.14.29",
+  "heb": "וְאִם־דַּל הוּא וְאֵין יָדוֹ מַשֶּׂגֶת וְלָקַח כֶּבֶשׂ אֶחָד אָשָׁם לִתְנוּפָה לְכַפֵּר עָלָיו",
+  "gloss": "And if he is poor and his hand does not attain, he shall take one lamb as a guilt offering for waving, to make atonement for him",
+  "claim": "YHWH prescribes that a poor person brings one lamb as guilt offering, one tenth of flour, a log of oil and two birds, and the priest performs the same blood and oil applications to atone for him before YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "entrance of the tent of meeting",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עָלָיו",
+   "gloss": "to make atonement for him",
+   "class": "purpose",
+   "who": "the one being cleansed, via the priest"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.30a",
+  "ref": "Lev.14.30",
+  "end": "Lev.14.32",
+  "heb": "זֹאת תּוֹרַת אֲשֶׁר־בּוֹ נֶגַע צָרָעַת אֲשֶׁר לֹא־תַשִּׂיג יָדוֹ בְּטָהֳרָתוֹ",
+  "gloss": "This is the instruction of the one in whom is a lesion of tsara'at whose hand cannot attain at his cleansing",
+  "claim": "YHWH prescribes that the poor person's two birds serve as purification and burnt offerings with the grain offering, and the priest atones for him; this is the instruction for one with tsara'at who cannot afford the full offering.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "the_text"
+  ],
+  "form": {
+   "label": "ritual prescription with subscription",
+   "criterion": "weqatal procedure closed by זֹאת תּוֹרַת"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.33a",
+  "ref": "Lev.14.33",
+  "end": "Lev.14.34",
+  "heb": "כִּי תָבֹאוּ אֶל־אֶרֶץ כְּנַעַן אֲשֶׁר אֲנִי נֹתֵן לָכֶם לַאֲחֻזָּה וְנָתַתִּי נֶגַע צָרַעַת בְּבֵית אֶרֶץ אֲחֻזַּתְכֶם",
+  "gloss": "When you come to the land of Canaan which I am giving to you as a possession, and I put a lesion of tsara'at in a house of the land of your possession",
+  "claim": "YHWH tells Moses and Aaron that He is giving Israel the land of Canaan as a possession, and speaks of Himself as the one who puts a lesion of tsara'at in a house there.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "history_geography",
+   "law"
+  ],
+  "form": {
+   "label": "casuistic law with first-person divine clauses",
+   "criterion": "כִּי protasis with first-person participle and weqatal"
+  },
+  "setting": "anticipated: houses in the land of Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Gen.17.8",
+    "type": "callback",
+    "note": "אֶרֶץ כְּנַעַן לַאֲחֻזַּת עוֹלָם"
+   },
+   {
+    "ref": "Lev.25.38",
+    "type": "formula",
+    "note": "לָתֵת לָכֶם אֶת־אֶרֶץ כְּנַעַן"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "Late Bronze/Iron Age Canaan (Amarna letters, Egyptian topographical lists) as the named territory",
+  "flag": null
+ },
+ {
+  "id": "Lev.14.35a",
+  "ref": "Lev.14.35",
+  "end": "Lev.14.42",
+  "heb": "כְּנֶגַע נִרְאָה לִי בַּבָּיִת … וּפִנּוּ אֶת־הַבַּיִת בְּטֶרֶם יָבֹא הַכֹּהֵן … וְלֹא יִטְמָא כָּל־אֲשֶׁר בַּבָּיִת",
+  "gloss": "Something like a lesion has appeared to me in the house… and they shall clear the house before the priest comes… so that all that is in the house will not become unclean",
+  "claim": "YHWH prescribes that the house owner reports a lesion-like appearance to the priest; the house is emptied before inspection so its contents do not become unclean; greenish or reddish depressions in the walls lead to seven days' closure; if spread, the affected stones are removed to an unclean place outside the city, the house scraped, and new stones and plaster applied.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "anticipated: houses in the land of Canaan",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְלֹא יִטְמָא כָּל־אֲשֶׁר בַּבָּיִת",
+   "gloss": "so that all that is in the house will not become unclean",
+   "class": "negative_purpose",
+   "who": "the priest"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "Iron Age domestic architecture (stone walls, mud plaster)",
+  "flag": {
+   "reason": "שְׁקַעֲרוּרֹת (14.37) is a hapax of uncertain meaning."
+  }
+ },
+ {
+  "id": "Lev.14.43a",
+  "ref": "Lev.14.43",
+  "end": "Lev.14.47",
+  "heb": "צָרַעַת מַמְאֶרֶת הִוא בַּבַּיִת טָמֵא הוּא וְנָתַץ אֶת־הַבַּיִת",
+  "gloss": "It is a malignant tsara'at in the house; it is unclean; and he shall tear down the house",
+  "claim": "YHWH declares that if the lesion returns and spreads after re-plastering, it is malignant; the house is torn down and its materials taken to an unclean place outside the city; anyone entering it during closure is unclean until evening, and one who lies or eats in it washes his garments.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription (diagnostic)",
+   "criterion": "casuistic כִּי / אִם protasis, weqatal וְרָאָה הַכֹּהֵן … וְהִנֵּה … declaratory verdict טָמֵא/טָהוֹר הוּא"
+  },
+  "setting": "anticipated: houses in the land of Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.48a",
+  "ref": "Lev.14.48",
+  "end": "Lev.14.53",
+  "heb": "וְטִהַר הַכֹּהֵן אֶת־הַבַּיִת כִּי נִרְפָּא הַנָּגַע … וְכִפֶּר עַל־הַבַּיִת וְטָהֵר",
+  "gloss": "And the priest shall declare the house clean, for the lesion is healed… and he shall make atonement for the house and it will be clean",
+  "claim": "YHWH prescribes that if the lesion has not spread after re-plastering, the priest declares the house clean because it is healed, and purifies it with the two-bird rite of cedar, scarlet, hyssop and living water, releasing the live bird outside the city, so atoning for the house, which becomes clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "anticipated: houses in the land of Canaan",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.14.4",
+    "type": "repetition",
+    "note": "שְׁתֵּי צִפֳּרִים … עֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב"
+   },
+   {
+    "ref": "Lev.14.7",
+    "type": "repetition",
+    "note": "וְשִׁלַּח אֶת־הַצִּפֹּר הַחַיָּה … עַל־פְּנֵי הַשָּׂדֶה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.14.54a",
+  "ref": "Lev.14.54",
+  "end": "Lev.14.57",
+  "heb": "זֹאת הַתּוֹרָה לְכָל־נֶגַע הַצָּרַעַת … לְהוֹרֹת בְּיוֹם הַטָּמֵא וּבְיוֹם הַטָּהֹר זֹאת תּוֹרַת הַצָּרָעַת",
+  "gloss": "This is the instruction for every lesion of tsara'at… to teach on the day of the unclean and on the day of the clean; this is the instruction of tsara'at",
+  "claim": "The text states that this is the instruction for every kind of tsara'at lesion, scall, garment and house tsara'at, swelling, scab and bright spot, given to teach when a thing is unclean and when clean.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "זֹאת הַתּוֹרָה + list + ל + infinitive, repeated זֹאת תּוֹרַת"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְהוֹרֹת",
+   "gloss": "to teach",
+   "class": "purpose",
+   "who": "the instruction / the priests"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.10.11",
+    "type": "repetition",
+    "note": "לְהוֹרֹת"
+   },
+   {
+    "ref": "Lev.13.2",
+    "type": "repetition",
+    "note": "שְׂאֵת … סַפַּחַת … בַהֶרֶת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.1a",
+  "ref": "Lev.15.1",
+  "end": "Lev.15.3",
+  "heb": "אִישׁ אִישׁ כִּי יִהְיֶה זָב מִבְּשָׂרוֹ זוֹבוֹ טָמֵא הוּא",
+  "gloss": "Any man, when he has a discharge from his flesh, his discharge is unclean",
+  "claim": "YHWH tells Moses and Aaron to tell Israel that a man with a discharge from his flesh is unclean, whether the flesh runs with the discharge or is blocked by it.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": "LXX and 11QpaleoLev reportedly contain an additional clause in 15.3 (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "רָר (15.3) is a hapax; בְּשָׂרוֹ likely a euphemism, not explicitly defined."
+  }
+ },
+ {
+  "id": "Lev.15.4a",
+  "ref": "Lev.15.4",
+  "end": "Lev.15.12",
+  "heb": "כָּל־הַמִּשְׁכָּב אֲשֶׁר יִשְׁכַּב עָלָיו הַזָּב יִטְמָא … וּכְלִי־חֶרֶשׂ אֲשֶׁר־יִגַּע־בּוֹ הַזָּב יִשָּׁבֵר",
+  "gloss": "Every bed on which the one with discharge lies will be unclean… and an earthen vessel which the one with discharge touches shall be broken",
+  "claim": "YHWH declares that the man with a discharge renders unclean the bed, seat and saddle he uses; those who touch these or him, or whom he spits on or touches without rinsing his hands, wash, bathe and are unclean until evening; an earthen vessel he touches is broken and a wooden one rinsed.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "casuistic purity law",
+   "criterion": "participial/relative subject + yiqtol verdict יִטְמָא, weqatal washing"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.13a",
+  "ref": "Lev.15.13",
+  "end": "Lev.15.15",
+  "heb": "וְכִי־יִטְהַר הַזָּב מִזּוֹבוֹ וְסָפַר לוֹ שִׁבְעַת יָמִים … וְכִפֶּר עָלָיו הַכֹּהֵן לִפְנֵי יְהוָה מִזּוֹבוֹ",
+  "gloss": "And when the one with discharge becomes clean from his discharge, he shall count for himself seven days… and the priest shall make atonement for him before YHWH from his discharge",
+  "claim": "YHWH prescribes that when the man's discharge ceases he counts seven days, washes and bathes in living water, and on the eighth day brings two birds to the priest for purification and burnt offering, and the priest atones for him before YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.16a",
+  "ref": "Lev.15.16",
+  "end": "Lev.15.18",
+  "heb": "וְאִישׁ כִּי־תֵצֵא מִמֶּנּוּ שִׁכְבַת־זָרַע וְרָחַץ בַּמַּיִם … וְאִשָּׁה אֲשֶׁר יִשְׁכַּב אִישׁ אֹתָהּ שִׁכְבַת־זָרַע וְרָחֲצוּ בַמַּיִם וְטָמְאוּ עַד־הָעָרֶב",
+  "gloss": "And a man, when an emission of seed goes out from him, he shall bathe in water… and a woman with whom a man lies with emission of seed, they shall bathe in water and be unclean until evening",
+  "claim": "YHWH declares that a man with an emission of semen bathes and is unclean until evening, garments or skins it touches are washed, and a man and woman who have intercourse both bathe and are unclean until evening.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.19a",
+  "ref": "Lev.15.19",
+  "end": "Lev.15.24",
+  "heb": "וְאִשָּׁה כִּי־תִהְיֶה זָבָה דָּם יִהְיֶה זֹבָהּ בִּבְשָׂרָהּ שִׁבְעַת יָמִים תִּהְיֶה בְנִדָּתָהּ",
+  "gloss": "And a woman, when she has a discharge, her discharge in her flesh being blood, seven days she shall be in her menstrual separation",
+  "claim": "YHWH declares that a menstruating woman is in her separation (niddah) seven days; whoever touches her, her bed or her seat is unclean until evening and washes; a man who lies with her takes on her impurity and is unclean seven days.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "reality"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.12.2",
+    "type": "back_reference",
+    "note": "כִּימֵי נִדַּת דְּוֺתָהּ relies on the niddah rule"
+   },
+   {
+    "ref": "Lev.18.19",
+    "type": "callback",
+    "note": "prohibition of approaching a woman בְּנִדַּת טֻמְאָתָהּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.25a",
+  "ref": "Lev.15.25",
+  "end": "Lev.15.30",
+  "heb": "וְאִשָּׁה כִּי־יָזוּב זוֹב דָּמָהּ יָמִים רַבִּים בְּלֹא עֶת־נִדָּתָהּ … וְכִפֶּר עָלֶיהָ הַכֹּהֵן לִפְנֵי יְהוָה מִזּוֹב טֻמְאָתָהּ",
+  "gloss": "And a woman, when the discharge of her blood flows many days not at the time of her menstruation… and the priest shall make atonement for her before YHWH from the discharge of her uncleanness",
+  "claim": "YHWH declares that a woman with prolonged or irregular bleeding is unclean as in menstruation for its duration, with the same contagion; when it ceases she counts seven days and on the eighth brings two birds, and the priest atones for her before YHWH.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron, to relay to the Israelites",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity"
+  ],
+  "form": {
+   "label": "casuistic law",
+   "criterion": "protasis with כִּי / אִם followed by weqatal apodosis"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.15.31a",
+  "ref": "Lev.15.31",
+  "end": "Lev.15.31",
+  "heb": "וְהִזַּרְתֶּם אֶת־בְּנֵי־יִשְׂרָאֵל מִטֻּמְאָתָם וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי אֲשֶׁר בְּתוֹכָם",
+  "gloss": "And you shall separate the sons of Israel from their uncleanness, so that they not die in their uncleanness by defiling my tabernacle which is in their midst",
+  "claim": "YHWH tells Moses and Aaron to keep Israel separate from their uncleanness so that they do not die by defiling His tabernacle, which is in their midst.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "law"
+  ],
+  "form": {
+   "label": "divine motive statement",
+   "criterion": "weqatal command with וְלֹא + yiqtol consequence and first-person suffix מִשְׁכָּנִי"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְלֹא יָמֻתוּ בְּטֻמְאָתָם",
+   "gloss": "so that they not die in their uncleanness",
+   "class": "negative_purpose",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.19.13",
+    "type": "callback",
+    "note": "אֶת־מִשְׁכַּן יְהוָה טִמֵּא"
+   }
+  ],
+  "divergence": "SP reportedly reads וְהִזְהַרְתֶּם ('you shall warn') for MT וְהִזַּרְתֶּם (unverified).",
+  "metaCandidate": null,
+  "flag": {
+   "reason": "וְהִזַּרְתֶּם (Hiphil of נזר, 'separate') is rare; reading uncertain."
+  }
+ },
+ {
+  "id": "Lev.15.32a",
+  "ref": "Lev.15.32",
+  "end": "Lev.15.33",
+  "heb": "זֹאת תּוֹרַת הַזָּב וַאֲשֶׁר תֵּצֵא מִמֶּנּוּ שִׁכְבַת־זֶרַע לְטָמְאָה־בָהּ",
+  "gloss": "This is the instruction of the one with discharge and of him from whom an emission of seed goes out, becoming unclean by it",
+  "claim": "The text states that this is the instruction for the man with discharge, the man with emission, the menstruant, anyone with discharge male or female, and a man who lies with an unclean woman.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses and Aaron",
+  "speakerEval": null,
+  "subject": [
+   "the_text",
+   "law"
+  ],
+  "form": {
+   "label": "subscription formula",
+   "criterion": "זֹאת תּוֹרַת + list of cases"
+  },
+  "setting": "tent of meeting (אֹהֶל מוֹעֵד), wilderness of Sinai (per Lev.1.1; Lev.7.38)",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.16.1a",
+  "ref": "Lev.16.1",
+  "end": "Lev.16.2",
+  "heb": "אַחֲרֵי מוֹת שְׁנֵי בְּנֵי אַהֲרֹן … וְאַל־יָבֹא בְכָל־עֵת אֶל־הַקֹּדֶשׁ … וְלֹא יָמוּת כִּי בֶּעָנָן אֵרָאֶה עַל־הַכַּפֹּרֶת",
+  "gloss": "After the death of the two sons of Aaron… and let him not come at any time into the holy place… so that he not die, for in the cloud I appear over the kapporet",
+  "claim": "The narrator dates this speech after the death of Aaron's two sons when they drew near before YHWH; YHWH tells Moses to tell Aaron not to enter the holy place inside the veil before the kapporet at any time, so that he does not die, because YHWH appears in the cloud over the kapporet.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "god_nature",
+   "god_purposes",
+   "law",
+   "history_geography"
+  ],
+  "form": {
+   "label": "divine prohibition with motive clause",
+   "criterion": "narrative heading + אַל + yiqtol + וְלֹא יָמוּת + כִּי clause"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": {
+   "marker": "other",
+   "heb": "כִּי בֶּעָנָן אֵרָאֶה עַל־הַכַּפֹּרֶת",
+   "gloss": "for in the cloud I appear over the kapporet",
+   "class": "causal",
+   "who": "YHWH"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.10.2",
+    "type": "back_reference",
+    "note": "death of Nadab and Abihu לִפְנֵי יְהוָה"
+   },
+   {
+    "ref": "Exod.25.22",
+    "type": "callback",
+    "note": "וְנוֹעַדְתִּי לְךָ שָׁם … מֵעַל הַכַּפֹּרֶת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "אֵרָאֶה may be present or future; whether הֶעָנָן is the divine cloud or the incense cloud (16.13) is not stated; the clause also carries a negative-purpose element (וְלֹא יָמוּת)."
+  }
+ },
+ {
+  "id": "Lev.16.3a",
+  "ref": "Lev.16.3",
+  "end": "Lev.16.5",
+  "heb": "בְּזֹאת יָבֹא אַהֲרֹן אֶל־הַקֹּדֶשׁ בְּפַר בֶּן־בָּקָר לְחַטָּאת וְאַיִל לְעֹלָה כְּתֹנֶת־בַּד קֹדֶשׁ יִלְבָּשׁ",
+  "gloss": "With this Aaron shall come into the holy place: with a young bull for a purification offering and a ram for a burnt offering; a holy linen tunic he shall wear",
+  "claim": "YHWH prescribes that Aaron enters the holy place with a bull for purification and a ram for burnt offering, wearing holy linen garments after bathing, and takes from the congregation two male goats for purification and one ram for burnt offering.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.16.6a",
+  "ref": "Lev.16.6",
+  "end": "Lev.16.10",
+  "heb": "גּוֹרָל אֶחָד לַיהוָה וְגוֹרָל אֶחָד לַעֲזָאזֵל … יָעֳמַד־חַי לִפְנֵי יְהוָה לְכַפֵּר עָלָיו לְשַׁלַּח אֹתוֹ לַעֲזָאזֵל הַמִּדְבָּרָה",
+  "gloss": "One lot for YHWH and one lot for Azazel… it shall be stood alive before YHWH to make atonement on it, to send it to Azazel into the wilderness",
+  "claim": "YHWH prescribes that Aaron offers his own bull to atone for himself and his house, sets the two goats before YHWH and casts lots, one for YHWH and one for Azazel; the goat for YHWH becomes a purification offering, and the goat for Azazel is stood alive before YHWH to make atonement on it and to be sent to Azazel into the wilderness.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עָלָיו לְשַׁלַּח אֹתוֹ לַעֲזָאזֵל",
+   "gloss": "to make atonement on it, to send it to Azazel",
+   "class": "purpose",
+   "who": "Aaron, under YHWH's prescription"
+  },
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "ANE elimination rites with animals sent away (Hittite rituals of Ashella and Uhhamuwa; Ebla ritual texts sending a goat away)",
+  "flag": {
+   "reason": "עֲזָאזֵל is of uncertain meaning (name of a being, a place, or a term for removal); the sense of לְכַפֵּר עָלָיו for the live goat is unclear."
+  }
+ },
+ {
+  "id": "Lev.16.11a",
+  "ref": "Lev.16.11",
+  "end": "Lev.16.14",
+  "heb": "וְכִסָּה עֲנַן הַקְּטֹרֶת אֶת־הַכַּפֹּרֶת אֲשֶׁר עַל־הָעֵדוּת וְלֹא יָמוּת",
+  "gloss": "And the cloud of incense shall cover the kapporet which is over the testimony, so that he not die",
+  "claim": "YHWH prescribes that Aaron slaughters his bull, brings a pan of altar coals and fine incense inside the veil, puts the incense on the fire so the cloud covers the kapporet over the testimony so that he does not die, and sprinkles the bull's blood on the front of the kapporet and seven times before it.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": {
+   "marker": "other",
+   "heb": "וְלֹא יָמוּת",
+   "gloss": "so that he not die",
+   "class": "negative_purpose",
+   "who": "Aaron (under YHWH's prescription)"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.16.2",
+    "type": "repetition",
+    "note": "וְלֹא יָמוּת … הַכַּפֹּרֶת"
+   },
+   {
+    "ref": "Exod.25.21",
+    "type": "callback",
+    "note": "הָעֵדֻת placed in the ark under the כַּפֹּרֶת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.16.15a",
+  "ref": "Lev.16.15",
+  "end": "Lev.16.19",
+  "heb": "וְכִפֶּר עַל־הַקֹּדֶשׁ מִטֻּמְאֹת בְּנֵי יִשְׂרָאֵל וּמִפִּשְׁעֵיהֶם לְכָל־חַטֹּאתָם וְכֵן יַעֲשֶׂה לְאֹהֶל מוֹעֵד הַשֹּׁכֵן אִתָּם בְּתוֹךְ טֻמְאֹתָם",
+  "gloss": "And he shall make atonement for the holy place from the uncleannesses of the sons of Israel and from their transgressions, for all their sins; and so he shall do for the tent of meeting which dwells with them in the midst of their uncleannesses",
+  "claim": "YHWH prescribes that Aaron treats the people's goat's blood as the bull's inside the veil, so atoning for the holy place from Israel's uncleannesses, transgressions and sins, and likewise for the tent of meeting that dwells among them amid their uncleanness; no one may be in the tent while he does so; he then atones for the altar with the blood of bull and goat, cleansing and consecrating it from Israel's uncleannesses.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "god_nature"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The text asserts that Israel's uncleanness and transgressions affect the sanctuary, tent and altar; 'the altar before YHWH' (16.18) is not further specified (incense or outer altar)."
+  }
+ },
+ {
+  "id": "Lev.16.20a",
+  "ref": "Lev.16.20",
+  "end": "Lev.16.22",
+  "heb": "וְהִתְוַדָּה עָלָיו אֶת־כָּל־עֲוֺנֹת בְּנֵי יִשְׂרָאֵל … וְנָשָׂא הַשָּׂעִיר עָלָיו אֶת־כָּל־עֲוֺנֹתָם אֶל־אֶרֶץ גְּזֵרָה",
+  "gloss": "And he shall confess over it all the iniquities of the sons of Israel… and the goat shall bear on itself all their iniquities to a land cut off",
+  "claim": "YHWH prescribes that after atoning for the sanctuary Aaron lays both hands on the live goat's head, confesses over it all Israel's iniquities, transgressions and sins, puts them on its head and sends it by a designated man into the wilderness, and the goat bears all their iniquities to a cut-off land.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "humanity",
+   "reality"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": null,
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": "ANE elimination rites (Hittite scapegoat rituals; Ebla ritual sending a goat to the steppe)",
+  "flag": {
+   "reason": "16.21 ketiv ידו / qere ידיו; אִישׁ עִתִּי (hapax, 'a man ready/appointed') and אֶרֶץ גְּזֵרָה are of uncertain sense."
+  }
+ },
+ {
+  "id": "Lev.16.23a",
+  "ref": "Lev.16.23",
+  "end": "Lev.16.28",
+  "heb": "וּפָשַׁט אֶת־בִּגְדֵי הַבָּד … וְאֵת פַּר הַחַטָּאת וְאֵת שְׂעִיר הַחַטָּאת אֲשֶׁר הוּבָא אֶת־דָּמָם לְכַפֵּר בַּקֹּדֶשׁ יוֹצִיא אֶל־מִחוּץ לַמַּחֲנֶה",
+  "gloss": "And he shall strip off the linen garments… and the bull of purification and the goat of purification whose blood was brought in to make atonement in the holy place, he shall take outside the camp",
+  "claim": "YHWH prescribes that Aaron removes the linen garments in the tent, bathes in a holy place, dresses, offers his and the people's burnt offerings to atone, burns the purification fat; the one who sent the goat washes and bathes before re-entering the camp; the bull and goat are burned outside the camp and the burner washes and bathes.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Moses, to relay to Aaron",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "ritual prescription",
+   "criterion": "weqatal/yiqtol chain of third-person procedural clauses under a casuistic protasis (כִּי / אִם)"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Lev.6.23",
+    "type": "repetition",
+    "note": "אֲשֶׁר יוּבָא מִדָּמָהּ … לְכַפֵּר בַּקֹּדֶשׁ … בָּאֵשׁ תִּשָּׂרֵף"
+   },
+   {
+    "ref": "Lev.4.12",
+    "type": "repetition",
+    "note": "burning outside the camp: עוֹר, בָּשָׂר, פֶּרֶשׁ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.16.29a",
+  "ref": "Lev.16.29",
+  "end": "Lev.16.31",
+  "heb": "בַּחֹדֶשׁ הַשְּׁבִיעִי בֶּעָשׂוֹר לַחֹדֶשׁ תְּעַנּוּ אֶת־נַפְשֹׁתֵיכֶם … כִּי־בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהוָה תִּטְהָרוּ שַׁבַּת שַׁבָּתוֹן הִיא לָכֶם",
+  "gloss": "In the seventh month, on the tenth of the month, you shall afflict yourselves… for on this day he will make atonement for you to cleanse you from all your sins; before YHWH you will be clean. It is a sabbath of sabbaths for you",
+  "claim": "YHWH declares a perpetual statute that on the tenth of the seventh month native and sojourner afflict themselves and do no work, because on that day atonement is made for them to cleanse them from all their sins before YHWH; it is a sabbath of complete rest.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Israel (second-person plural), through Moses",
+  "speakerEval": null,
+  "subject": [
+   "law",
+   "god_purposes"
+  ],
+  "form": {
+   "label": "calendrical statute",
+   "criterion": "חֻקַּת עוֹלָם + date formula + second-person yiqtol commands + כִּי motive"
+  },
+  "setting": "annual: tenth day of the seventh month",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם",
+   "gloss": "to cleanse you from all your sins",
+   "class": "purpose",
+   "who": "YHWH's statute (atonement for Israel)"
+  },
+  "priority": {
+   "heb": "שַׁבַּת שַׁבָּתוֹן",
+   "note": "Superlative construct: the day is ranked as a sabbath of complete rest."
+  },
+  "links": [
+   {
+    "ref": "Lev.23.27",
+    "type": "repetition",
+    "note": "בֶּעָשׂוֹר לַחֹדֶשׁ הַשְּׁבִיעִי … וְעִנִּיתֶם אֶת־נַפְשֹׁתֵיכֶם"
+   },
+   {
+    "ref": "Lev.23.32",
+    "type": "repetition",
+    "note": "שַׁבַּת שַׁבָּתוֹן הוּא לָכֶם"
+   },
+   {
+    "ref": "Num.29.7",
+    "type": "repetition",
+    "note": "וּבֶעָשׂוֹר לַחֹדֶשׁ הַשְּׁבִיעִי … וְעִנִּיתֶם"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": "ANE calendars and annual temple purification rites (Babylonian akitu-festival kuppuru of the Esagil)",
+  "flag": {
+   "reason": "Subject of יְכַפֵּר is unexpressed (the priest, cf. 16.32); 'afflict yourselves' is not further defined."
+  }
+ },
+ {
+  "id": "Lev.16.32a",
+  "ref": "Lev.16.32",
+  "end": "Lev.16.34",
+  "heb": "וְכִפֶּר הַכֹּהֵן אֲשֶׁר־יִמְשַׁח אֹתוֹ … וְהָיְתָה־זֹּאת לָכֶם לְחֻקַּת עוֹלָם לְכַפֵּר עַל־בְּנֵי יִשְׂרָאֵל מִכָּל־חַטֹּאתָם אַחַת בַּשָּׁנָה",
+  "gloss": "And the priest whom he anoints… shall make atonement… and this shall be for you a perpetual statute, to make atonement for the sons of Israel from all their sins once in the year",
+  "claim": "YHWH declares that the anointed priest succeeding his father performs this atonement in linen garments for the sanctuary, tent, altar, priests and people, as a perpetual statute to atone for Israel from all their sins once a year.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH"
+  },
+  "addressee": "Israel, through Moses",
+  "speakerEval": null,
+  "subject": [
+   "law"
+  ],
+  "form": {
+   "label": "calendrical statute",
+   "criterion": "weqatal prescription + חֻקַּת עוֹלָם + ל + infinitive"
+  },
+  "setting": "annual",
+  "purpose": {
+   "marker": "other",
+   "heb": "לְכַפֵּר עַל־בְּנֵי יִשְׂרָאֵל מִכָּל־חַטֹּאתָם",
+   "gloss": "to make atonement for the sons of Israel from all their sins",
+   "class": "purpose",
+   "who": "YHWH's statute"
+  },
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.30.10",
+    "type": "repetition",
+    "note": "אַחַת בַּשָּׁנָה … יְכַפֵּר"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": null
+ },
+ {
+  "id": "Lev.16.34a",
+  "ref": "Lev.16.34",
+  "end": "Lev.16.34",
+  "heb": "וַיַּעַשׂ כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה",
+  "gloss": "And he did as YHWH commanded Moses",
+  "claim": "The narrator states that he (unnamed; Aaron or Moses) did as YHWH commanded Moses.",
+  "speaker": {
+   "type": "narrator",
+   "name": null
+  },
+  "addressee": "unspecified readers",
+  "speakerEval": null,
+  "subject": [
+   "history_geography"
+  ],
+  "form": {
+   "label": "narrative of execution",
+   "criterion": "wayyiqtol chain with compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה"
+  },
+  "setting": "the holy place inside the veil (מִבֵּית לַפָּרֹכֶת) and the tent of meeting; after the death of Aaron's two sons",
+  "purpose": null,
+  "priority": null,
+  "links": [
+   {
+    "ref": "Exod.39.43",
+    "type": "formula",
+    "note": "compliance formula כַּאֲשֶׁר צִוָּה יְהוָה (אֶת־מֹשֶׁה)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "flag": {
+   "reason": "The subject of וַיַּעַשׂ is unexpressed (Aaron or Moses); the clause may report execution or compliance in transmission."
+  }
+ }
+]

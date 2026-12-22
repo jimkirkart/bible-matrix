@@ -1,0 +1,5162 @@
+[
+{
+"id": "Deut.5.32a",
+"ref": "Deut.5.32",
+"end": "Deut.5.33",
+"heb": "לֹא תָסֻרוּ יָמִין וּשְׂמֹאל בְּכָל־הַדֶּרֶךְ … תֵּלֵכוּ לְמַעַן תִּחְיוּן וְטוֹב לָכֶם וְהַאֲרַכְתֶּם יָמִים",
+"gloss": "You shall not turn aside right or left; in all the way … you shall walk, in order that you may live and it may be good for you and you may prolong days",
+"claim": "Moses commands Israel to do as YHWH commanded without turning right or left and to walk in all the way YHWH commanded, so that they may live, prosper and live long in the land they will possess.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "paraenetic command with purpose clause",
+"criterion": "weqatal command; lo' + yiqtol; lema'an clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּחְיוּן וְטוֹב לָכֶם וְהַאֲרַכְתֶּם יָמִים",
+"gloss": "so that you may live and it be good for you and you prolong days",
+"class": "purpose",
+"who": "Israel (aim of obedience)"
+}
+],
+"links": [
+{
+"ref": "Josh.1.7",
+"type": "repetition",
+"note": "אַל־תָּסוּר מִמֶּנּוּ יָמִין וּשְׂמֹאול",
+"to": [
+"Josh.1.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סוּר",
+"gloss": "turn aside"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Deut.6.1a",
+"ref": "Deut.6.1",
+"end": "Deut.6.3",
+"heb": "וְזֹאת הַמִּצְוָה הַחֻקִּים וְהַמִּשְׁפָּטִים … לְמַעַן תִּירָא אֶת־יְהוָה אֱלֹהֶיךָ … וּלְמַעַן יַאֲרִכֻן יָמֶיךָ",
+"gloss": "And this is the commandment, the statutes and the judgments … in order that you may fear YHWH your God … and in order that your days may be long",
+"claim": "Moses states that this is the commandment, statutes and judgments YHWH commanded him to teach Israel to do in the land, so that they, their children and grandchildren may fear YHWH and keep his statutes all their days and live long, and that if they hear and keep them it will go well with them and they will multiply greatly as YHWH promised, in a land flowing with milk and honey.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "superscription with paraenesis",
+"criterion": "verbless heading we-zo't ha-mitswah with lema'an clauses and weqatal exhortation"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּירָא … וּלְמַעַן יַאֲרִכֻן יָמֶיךָ",
+"gloss": "so that you may fear … and so that your days may be long",
+"class": "purpose",
+"who": "YHWH (aim of the commanded teaching) and Israel"
+}
+],
+"links": [
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "אֶרֶץ זָבַת חָלָב וּדְבָשׁ",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"flag": {
+"reason": "אֶרֶץ זָבַת חָלָב וּדְבָשׁ in v.3 stands without preposition; its syntactic link (place of multiplying, or object of the promise) is unclear."
+},
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אָרַךְ",
+"gloss": "prolong"
+}
+]
+},
+{
+"id": "Deut.6.4a",
+"ref": "Deut.6.4",
+"end": "Deut.6.4",
+"heb": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+"gloss": "Hear, Israel: YHWH our God, YHWH one",
+"claim": "Moses declares to Israel that YHWH their God is YHWH, one (or: YHWH alone).",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "confessional proclamation",
+"criterion": "imperative shema' + vocative followed by verbless clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Zech.14.9",
+"type": "callback",
+"note": "יְהוָה אֶחָד",
+"to": [
+"Zech.14.9a"
+]
+},
+{
+"ref": "Deut.5.1",
+"type": "formula",
+"note": "שְׁמַע יִשְׂרָאֵל",
+"to": [
+"Deut.5.1a"
+]
+}
+],
+"divergence": "LXX is reported to preface 6:4 with an additional heading ('and these are the statutes and judgments...'), and the Nash Papyrus places the Decalogue and Shema together (unverified).",
+"metaCandidate": "Nash Papyrus; Qumran tefillin containing Deut 6:4-9",
+"flag": {
+"reason": "Verbless syntax admits several readings: 'YHWH our God, YHWH is one', 'YHWH is our God, YHWH alone', 'YHWH our God is one YHWH'."
+},
+"meta": [
+{
+"key": "nash_qumran_phylacteries",
+"relation": "corroborates",
+"note": "The Nash Papyrus (second-first century BCE) contains the Decalogue followed by Deut 6:4-5, and Qumran tefillin (e.g. 4Q128-4Q148) contain Deut 6:4-9, directly attesting the text and its liturgical or devotional use in the late Second Temple period; they do not date its composition.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nash Papyrus and Qumran tefillin and mezuzot",
+"tier": 5
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁמַע",
+"gloss": "hear"
+},
+{
+"lemma": "אֶחָד",
+"gloss": "one"
+}
+]
+},
+{
+"id": "Deut.6.5a",
+"ref": "Deut.6.5",
+"end": "Deut.6.5",
+"heb": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ",
+"gloss": "And you shall love YHWH your God with all your heart and with all your soul and with all your muchness",
+"claim": "Moses commands Israel to love YHWH their God with all their heart, soul and strength.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "weqatal we'ahavta with triple bekhol"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "2Kgs.23.25",
+"type": "repetition",
+"note": "בְּכָל־לְבָבוֹ וּבְכָל־נַפְשׁוֹ וּבְכָל־מְאֹדוֹ (of Josiah)",
+"to": [
+"2Kgs.23.24a"
+]
+},
+{
+"ref": "Deut.11.13",
+"type": "repetition",
+"note": "לְאַהֲבָה אֶת־יְהוָה … בְּכָל־לְבַבְכֶם וּבְכָל־נַפְשְׁכֶם",
+"to": [
+"Deut.11.13a"
+]
+}
+],
+"metaCandidate": "'Love' as loyalty term in ANE treaties (Amarna letters; Esarhaddon's Succession Treaty)",
+"flag": {
+"reason": "מְאֹד as noun ('might/muchness') is rare."
+},
+"meta": [
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 §24 (lines 266-268) requires the vassals to love Ashurbanipal as themselves, corroborating 'love' as a covenantal term for exclusive loyalty in seventh-century treaty language (Moran 1963).",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+},
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "Amarna letters use 'love' for political loyalty between king and vassal or between allied kings (e.g. EA 53, EA 121, EA 138, the Rib-Hadda letters), corroborating the same usage in the Late Bronze Age.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "soul"
+},
+{
+"lemma": "מְאֹד",
+"gloss": "strength"
+}
+]
+},
+{
+"id": "Deut.6.6a",
+"ref": "Deut.6.6",
+"end": "Deut.6.9",
+"heb": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה … עַל־לְבָבֶךָ וְשִׁנַּנְתָּם לְבָנֶיךָ … וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ … וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ",
+"gloss": "And these words … shall be upon your heart, and you shall repeat them to your sons … and you shall bind them as a sign on your hand … and you shall write them on the doorposts of your house",
+"claim": "Moses commands that these words he commands today be on Israel's heart, taught diligently to their children and spoken of at home, on the road, lying down and rising, bound as a sign on the hand and as frontlets between the eyes, and written on the doorposts of their houses and gates.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "apodictic commands (ritual of the word)",
+"criterion": "weqatal chain wehayu … weshinnantam … uqshartam … ukhtavtam"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.11.18",
+"type": "repetition",
+"note": "וּקְשַׁרְתֶּם אֹתָם לְאוֹת עַל־יֶדְכֶם וְהָיוּ לְטוֹטָפֹת בֵּין עֵינֵיכֶם",
+"to": [
+"Deut.11.18a"
+]
+},
+{
+"ref": "Deut.11.20",
+"type": "repetition",
+"note": "וּכְתַבְתָּם עַל־מְזוּזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ",
+"to": [
+"Deut.11.18a"
+]
+},
+{
+"ref": "Exod.13.9",
+"type": "formula",
+"note": "לְאוֹת עַל־יָדְךָ",
+"to": [
+"Exod.13.9a"
+]
+}
+],
+"metaCandidate": "Qumran tefillin and mezuzot; Ketef Hinnom amulets as written texts worn on the body; inscribed doorposts in the ANE",
+"flag": {
+"reason": "Rare word טֹטָפֹת ('frontlets'); and whether binding/writing is literal or figurative is not decided by the text."
+},
+"meta": [
+{
+"key": "ketef_hinnom_amulets",
+"relation": "corroborates",
+"note": "The Ketef Hinnom silver amulets (late seventh or early sixth century BCE) are rolled inscribed texts of a blessing worn on the body, corroborating that wearing written sacred words was practised in Iron Age Judah; they are amulets with Num 6:24-26, not tefillin, so the parallel is one of practice only.",
+"basis": "inference",
+"uncertain": false,
+"name": "Ketef Hinnom silver amulets",
+"tier": 2
+},
+{
+"key": "nash_qumran_phylacteries",
+"relation": "corroborates",
+"note": "Qumran tefillin and mezuzot (second century BCE to first century CE) contain passages including Deut 6:4-9, directly attesting a literal practice of binding the words on the body and writing them for doorposts in the late Second Temple period.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nash Papyrus and Qumran tefillin and mezuzot",
+"tier": 5
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "שִׁנֵּן",
+"gloss": "teach diligently"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מְזוּזָה",
+"gloss": "doorpost"
+}
+]
+},
+{
+"id": "Deut.6.10a",
+"ref": "Deut.6.10",
+"end": "Deut.6.12",
+"heb": "עָרִים גְּדֹלֹת וְטֹבֹת אֲשֶׁר לֹא־בָנִיתָ … כְּרָמִים וְזֵיתִים אֲשֶׁר לֹא־נָטָעְתָּ … הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח אֶת־יְהוָה",
+"gloss": "great and good cities which you did not build … vineyards and olive trees which you did not plant … guard yourself lest you forget YHWH",
+"claim": "Moses warns that when YHWH brings Israel into the land sworn to Abraham, Isaac and Jacob, with great cities they did not build, houses full of goods they did not fill, hewn cisterns, vineyards and olive groves they did not plant, and they eat and are satisfied, they must beware not to forget YHWH who brought them out of Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "conditional warning",
+"criterion": "wehayah ki temporal protasis + hishamer lekha pen"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Josh.24.13",
+"type": "fulfillment",
+"note": "עָרִים אֲשֶׁר לֹא־בְנִיתֶם … כְּרָמִים וְזֵיתִים אֲשֶׁר לֹא־נְטַעְתֶּם",
+"to": [
+"Josh.24.11a"
+]
+},
+{
+"ref": "Deut.8.11",
+"type": "repetition",
+"note": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח אֶת־יְהוָה",
+"to": [
+"Deut.8.11a"
+]
+}
+],
+"metaCandidate": "Late Bronze Canaanite cities, cisterns and agriculture (archaeology of Canaanite urban sites)",
+"keyTerms": [
+{
+"lemma": "עִיר",
+"gloss": "city"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "שָׂבַע",
+"gloss": "be satisfied"
+},
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+}
+]
+},
+{
+"id": "Deut.6.13a",
+"ref": "Deut.6.13",
+"end": "Deut.6.15",
+"heb": "אֶת־יְהוָה אֱלֹהֶיךָ תִּירָא וְאֹתוֹ תַעֲבֹד וּבִשְׁמוֹ תִּשָּׁבֵעַ … כִּי אֵל קַנָּא יְהוָה אֱלֹהֶיךָ בְּקִרְבֶּךָ",
+"gloss": "YHWH your God you shall fear and him you shall serve and by his name you shall swear … for a jealous God is YHWH your God in your midst",
+"claim": "Moses commands Israel to fear and serve YHWH and swear by his name and not to follow the gods of surrounding peoples, because YHWH their God in their midst is a jealous God whose anger would burn and destroy them from the land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command with motive clause",
+"criterion": "fronted objects with yiqtol commands; lo' + yiqtol; ki-clause and pen"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אֵל קַנָּא יְהוָה אֱלֹהֶיךָ בְּקִרְבֶּךָ פֶּן־יֶחֱרֶה אַף־יְהוָה אֱלֹהֶיךָ בָּךְ",
+"gloss": "for a jealous God is YHWH your God in your midst, lest the anger burn",
+"class": "causal",
+"who": "Moses (ground of the command)"
+}
+],
+"links": [
+{
+"ref": "Deut.10.20",
+"type": "repetition",
+"note": "אֶת־יְהוָה אֱלֹהֶיךָ תִּירָא … וּבִשְׁמוֹ תִּשָּׁבֵעַ",
+"to": [
+"Deut.10.20a"
+]
+},
+{
+"ref": "Exod.34.14",
+"type": "formula",
+"note": "אֵל קַנָּא",
+"to": [
+"Exod.34.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "קַנָּא",
+"gloss": "jealous"
+}
+]
+},
+{
+"id": "Deut.6.16a",
+"ref": "Deut.6.16",
+"end": "Deut.6.19",
+"heb": "לֹא תְנַסּוּ אֶת־יְהוָה … כַּאֲשֶׁר נִסִּיתֶם בַּמַּסָּה … וְעָשִׂיתָ הַיָּשָׁר וְהַטּוֹב בְּעֵינֵי יְהוָה לְמַעַן יִיטַב לָךְ",
+"gloss": "You shall not test YHWH … as you tested at Massah … and you shall do the upright and the good in the eyes of YHWH, in order that it may go well with you",
+"claim": "Moses commands Israel not to test YHWH as they did at Massah, to keep his commandments, testimonies and statutes, and to do what is right and good in YHWH's eyes, so that it may go well with them and they may possess the good land sworn to their fathers, YHWH thrusting out their enemies as he said.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic commands with purpose clause",
+"criterion": "lo' + yiqtol; infinitive absolute shamor tishmerun; lema'an clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִיטַב לָךְ וּבָאתָ וְיָרַשְׁתָּ אֶת־הָאָרֶץ",
+"gloss": "so that it may go well with you and you may enter and possess the land",
+"class": "purpose",
+"who": "Israel (aim of obedience)"
+}
+],
+"links": [
+{
+"ref": "Exod.17.7",
+"type": "back_reference",
+"note": "מַסָּה … עַל נַסֹּתָם אֶת־יְהוָה",
+"to": [
+"Exod.17.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נִסָּה",
+"gloss": "test"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+}
+]
+},
+{
+"id": "Deut.6.20a",
+"ref": "Deut.6.20",
+"end": "Deut.6.23",
+"heb": "כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר … עֲבָדִים הָיִינוּ לְפַרְעֹה בְּמִצְרָיִם … וְאוֹתָנוּ הוֹצִיא מִשָּׁם לְמַעַן הָבִיא אֹתָנוּ לָתֶת לָנוּ אֶת־הָאָרֶץ",
+"gloss": "When your son asks you tomorrow … We were slaves to Pharaoh in Egypt … and us he brought out from there in order to bring us, to give us the land",
+"claim": "Moses instructs that when a son asks the meaning of the testimonies, statutes and judgments, the father is to answer that they were Pharaoh's slaves in Egypt, that YHWH brought them out with a strong hand and did great and terrible signs and wonders against Egypt, Pharaoh and his house before their eyes, and brought them out in order to bring them in and give them the land sworn to their fathers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (parents)",
+"subject": [
+"history_geography",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "catechetical instruction (question and answer)",
+"criterion": "ki-protasis with quoted question and prescribed answer we'amarta"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הָבִיא אֹתָנוּ לָתֶת לָנוּ אֶת־הָאָרֶץ",
+"gloss": "in order to bring us, to give us the land",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.13.14",
+"type": "repetition",
+"note": "כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר",
+"to": [
+"Exod.13.14a"
+]
+},
+{
+"ref": "Exod.12.26",
+"type": "formula",
+"note": "child's question about the rite",
+"to": [
+"Exod.12.24a"
+]
+}
+],
+"metaCandidate": "Egyptian records relevant to Semitic slaves and corvée labour in the Delta",
+"keyTerms": [
+{
+"lemma": "שָׁאַל",
+"gloss": "ask"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Deut.6.24a",
+"ref": "Deut.6.24",
+"end": "Deut.6.25",
+"heb": "וַיְצַוֵּנוּ יְהוָה לַעֲשׂוֹת אֶת־כָּל־הַחֻקִּים הָאֵלֶּה לְיִרְאָה … לְטוֹב לָנוּ כָּל־הַיָּמִים … וּצְדָקָה תִּהְיֶה־לָּנוּ כִּי־נִשְׁמֹר לַעֲשׂוֹת",
+"gloss": "And YHWH commanded us to do all these statutes, to fear … for good to us all the days … and righteousness it will be for us if we keep to do",
+"claim": "The prescribed answer continues that YHWH commanded them to do all these statutes in order to fear him, for their good always and to keep them alive, and that it will be righteousness for them if they carefully do all this commandment before YHWH as he commanded.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (parents to children)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "catechetical answer",
+"criterion": "wayyiqtol wayetsawwenu with purpose infinitives; verbless/yiqtol clause with ki"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְיִרְאָה אֶת־יְהוָה … לְטוֹב לָנוּ כָּל־הַיָּמִים לְחַיֹּתֵנוּ",
+"gloss": "to fear YHWH … for our good all the days, to keep us alive",
+"class": "purpose",
+"who": "YHWH (aims of the statutes)"
+}
+],
+"links": [
+{
+"ref": "Deut.10.13",
+"type": "repetition",
+"note": "לְטוֹב לָךְ",
+"to": [
+"Deut.10.12a"
+]
+}
+],
+"flag": {
+"reason": "צְדָקָה here ('righteousness/merit') and the force of ki ('if/when/because') are uncertain."
+},
+"keyTerms": [
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "Deut.7.1a",
+"ref": "Deut.7.1",
+"end": "Deut.7.2",
+"heb": "הַחִתִּי וְהַגִּרְגָּשִׁי וְהָאֱמֹרִי וְהַכְּנַעֲנִי וְהַפְּרִזִּי וְהַחִוִּי וְהַיְבוּסִי שִׁבְעָה גוֹיִם … הַחֲרֵם תַּחֲרִים אֹתָם לֹא־תִכְרֹת לָהֶם בְּרִית",
+"gloss": "the Hittite and the Girgashite and the Amorite and the Canaanite and the Perizzite and the Hivite and the Jebusite, seven nations … you shall utterly devote them; you shall not cut a covenant with them",
+"claim": "Moses tells Israel that when YHWH brings them into the land and clears away seven nations greater and mightier than they (Hittite, Girgashite, Amorite, Canaanite, Perizzite, Hivite, Jebusite) and gives them over, Israel is to strike and utterly devote them, make no covenant with them and show them no favour.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "conditional law (war prescription)",
+"criterion": "ki-protasis followed by infinitive absolute herem command and lo' prohibitions"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"priority": {
+"heb": "שִׁבְעָה גוֹיִם רַבִּים וַעֲצוּמִים מִמֶּךָּ",
+"note": "the seven nations are greater and mightier than Israel",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.34.12",
+"type": "repetition",
+"note": "פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "list of peoples of the land",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Josh.3.10",
+"type": "repetition",
+"note": "seven-nation list including הַגִּרְגָּשִׁי",
+"to": [
+"Josh.3.9a"
+]
+}
+],
+"metaCandidate": "Hittites, Amorites, Hivites, Jebusites in Egyptian, Hittite and Amarna sources; herem in the Mesha Stele",
+"meta": [
+{
+"key": "amarna_letters",
+"relation": "corroborates",
+"note": "The Amarna letters attest Canaan, Amurru, Hatti and Jerusalem (Urusalim) in the Late Bronze Age, corroborating some of the ethnic and regional names; Girgashites, Perizzites and Hivites do not appear, Hatti denotes the Anatolian empire rather than a local people, and the name Jebus/Jebusite is absent.",
+"basis": "direct",
+"uncertain": false,
+"name": "Amarna letters",
+"tier": 2
+},
+{
+"key": "mesha_stele",
+"relation": "corroborates",
+"note": "Mesha Stele lines 14-17 record the devotion (hrm) and killing of Nebo's population, corroborating herem as a practice of total destruction in ninth-century Transjordan; this concerns the practice, not the nations listed.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesha Stele (Moabite Stone)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "חָנַן",
+"gloss": "show mercy"
+}
+]
+},
+{
+"id": "Deut.7.3a",
+"ref": "Deut.7.3",
+"end": "Deut.7.4",
+"heb": "וְלֹא תִתְחַתֵּן בָּם … כִּי־יָסִיר אֶת־בִּנְךָ מֵאַחֲרַי וְעָבְדוּ אֱלֹהִים אֲחֵרִים",
+"gloss": "And you shall not intermarry with them … for he will turn your son away from after me and they will serve other gods",
+"claim": "Moses forbids Israel to intermarry with these nations, giving daughters to their sons or taking their daughters for Israel's sons, because this would turn their sons from following YHWH to serve other gods, and YHWH's anger would burn and destroy them quickly.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition with motive clause",
+"criterion": "lo' + yiqtol with ki-motive clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־יָסִיר אֶת־בִּנְךָ מֵאַחֲרַי",
+"gloss": "for he will turn your son from after me",
+"class": "causal",
+"who": "Moses / YHWH (ground of the prohibition)"
+}
+],
+"links": [
+{
+"ref": "Exod.34.16",
+"type": "repetition",
+"note": "daughters leading sons after their gods",
+"to": [
+"Exod.34.15a"
+]
+},
+{
+"ref": "1Kgs.11.2",
+"type": "callback",
+"note": "לֹא־תָבֹאוּ בָהֶם … אָכֵן יַטּוּ אֶת־לְבַבְכֶם אַחֲרֵי אֱלֹהֵיהֶם",
+"to": [
+"1Kgs.11.1a"
+]
+}
+],
+"flag": {
+"reason": "First-person מֵאַחֲרַי ('from after me') inside Moses' speech implies YHWH as speaker; subject of יָסִיר is unspecified (the foreign in-law)."
+},
+"keyTerms": [
+{
+"lemma": "חָתַן",
+"gloss": "intermarry"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+}
+]
+},
+{
+"id": "Deut.7.5a",
+"ref": "Deut.7.5",
+"end": "Deut.7.5",
+"heb": "מִזְבְּחֹתֵיהֶם תִּתֹּצוּ וּמַצֵּבֹתָם תְּשַׁבֵּרוּ וַאֲשֵׁירֵהֶם תְּגַדֵּעוּן וּפְסִילֵיהֶם תִּשְׂרְפוּן בָּאֵשׁ",
+"gloss": "their altars you shall tear down and their pillars you shall shatter and their Asherim you shall hew down and their carved images you shall burn with fire",
+"claim": "Moses commands Israel to tear down the nations' altars, shatter their standing stones, cut down their Asherim and burn their carved images.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command (cult destruction list)",
+"criterion": "ki-'im koh ta'asu + fronted objects with yiqtol commands"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Exod.34.13",
+"type": "repetition",
+"note": "אֶת־מִזְבְּחֹתָם תִּתֹּצוּן וְאֶת־מַצֵּבֹתָם תְּשַׁבֵּרוּן וְאֶת־אֲשֵׁרָיו תִּכְרֹתוּן",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Deut.12.3",
+"type": "repetition",
+"note": "altars, pillars, Asherim, images",
+"to": [
+"Deut.12.2a"
+]
+}
+],
+"metaCandidate": "Canaanite cult installations: massebot (Arad, Hazor), Asherah (Kuntillet Ajrud and Khirbet el-Qom inscriptions)",
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "corroborates",
+"note": "Inscriptions at Kuntillet 'Ajrud (pithoi A and B: 'YHWH of Samaria/Teman and his asherah') and Khirbet el-Qom inscription 3 corroborate the cult of asherah in Iron II, but associate it with YHWH worship among Israelites and Judahites rather than with dispossessed nations; scholars are divided whether 'his asherah' denotes the goddess or a cult object.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+},
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad sanctuary contained standing stones (massebot) and altars, corroborating such cult installations in Iron II, though in a Judahite Yahwistic shrine rather than a Canaanite one; Herzog dates its dismantling to the late eighth century, a date others dispute.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+},
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+},
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+}
+]
+},
+{
+"id": "Deut.7.6a",
+"ref": "Deut.7.6",
+"end": "Deut.7.6",
+"heb": "כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ בְּךָ בָּחַר יְהוָה … לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"gloss": "For a holy people are you to YHWH your God; you YHWH your God chose to be to him a people of treasured possession out of all the peoples",
+"claim": "Moses tells Israel that they are a people holy to YHWH their God, whom YHWH chose out of all peoples on the earth to be his treasured people.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "motive clause (status declaration)",
+"criterion": "ki + verbless clause; qatal bahar with purpose infinitive"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִהְיוֹת לוֹ לְעַם סְגֻלָּה",
+"gloss": "to be to him a treasured people",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"note": "Israel is chosen out of (min) all peoples as YHWH's treasured possession",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.19.5",
+"type": "repetition",
+"note": "סְגֻלָּה מִכָּל־הָעַמִּים",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Deut.14.2",
+"type": "repetition",
+"note": "verbatim formula עַם קָדוֹשׁ … סְגֻלָּה מִכֹּל הָעַמִּים",
+"to": [
+"Deut.14.1a"
+]
+}
+],
+"metaCandidate": "Akkadian sikiltu / Ugaritic sglt (treasured possession of a king, e.g. RS 18.38)",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "RS 18.38 (KTU 2.39), a letter from the Hittite king to Ammurapi of Ugarit, calls the vassal the overlord's sglt, 'treasured possession', corroborating the term (cognate of segullah) as a designation of a favoured subordinate in a covenant relationship.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "סְגֻלָּה",
+"gloss": "treasured possession"
+}
+]
+},
+{
+"id": "Deut.7.7a",
+"ref": "Deut.7.7",
+"end": "Deut.7.8",
+"heb": "לֹא מֵרֻבְּכֶם מִכָּל־הָעַמִּים חָשַׁק יְהוָה בָּכֶם … כִּי־אַתֶּם הַמְעַט מִכָּל־הָעַמִּים כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה",
+"gloss": "Not because of your being more than all the peoples did YHWH set his desire on you … for you are the fewest of all the peoples; but because of YHWH's love for you and his keeping the oath",
+"claim": "Moses tells Israel that YHWH did not set his desire on them and choose them because they were more numerous than other peoples, for they were the fewest, but because YHWH loved them and kept the oath sworn to their fathers, and so he brought them out with a strong hand and redeemed them from slavery under Pharaoh.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "explanatory statement (motive)",
+"criterion": "lo' min … ki min contrastive causal clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה",
+"gloss": "because of YHWH's love for you and his keeping the oath",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "לֹא מֵרֻבְּכֶם מִכָּל־הָעַמִּים … כִּי־אַתֶּם הַמְעַט מִכָּל־הָעַמִּים",
+"note": "the text ranks Israel as the fewest of all peoples and denies numbers as the ground of election",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.10.15",
+"type": "repetition",
+"note": "חָשַׁק יְהוָה … וַיִּבְחַר",
+"to": [
+"Deut.10.14a"
+]
+},
+{
+"ref": "Deut.4.37",
+"type": "repetition",
+"note": "love of the fathers as ground of the exodus",
+"to": [
+"Deut.4.37a"
+]
+}
+],
+"flag": {
+"reason": "Vocalization וּמִשָּׁמְרוּ (with shureq) for the infinitive + suffix is anomalous; read as 'his keeping'."
+},
+"keyTerms": [
+{
+"lemma": "חָשַׁק",
+"gloss": "set desire"
+},
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+},
+{
+"lemma": "שְׁבוּעָה",
+"gloss": "oath"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+}
+]
+},
+{
+"id": "Deut.7.9a",
+"ref": "Deut.7.9",
+"end": "Deut.7.11",
+"heb": "הָאֵל הַנֶּאֱמָן שֹׁמֵר הַבְּרִית וְהַחֶסֶד לְאֹהֲבָיו … לְאֶלֶף דּוֹר וּמְשַׁלֵּם לְשֹׂנְאָיו אֶל־פָּנָיו לְהַאֲבִידוֹ",
+"gloss": "the faithful God, keeping the covenant and the loyal-love for those who love him … to a thousand generations, and repaying those who hate him to his face, to destroy him",
+"claim": "Moses tells Israel to know that YHWH their God is the God, the faithful God who keeps covenant and loyal love to a thousand generations of those who love him and keep his commandments, and repays those who hate him to their face to destroy them without delay; therefore they are to keep the commandment, statutes and judgments.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "confessional exhortation",
+"criterion": "weqatal weyada'ta with ki object clause and participial predicates"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.5.10",
+"type": "repetition",
+"note": "חֶסֶד … לְאֹהֲבַי וּלְשֹׁמְרֵי מִצְוֺתָי",
+"to": [
+"Deut.5.7a"
+]
+},
+{
+"ref": "Neh.1.5",
+"type": "repetition",
+"note": "שֹׁמֵר הַבְּרִית וָחֶסֶד לְאֹהֲבָיו וּלְשֹׁמְרֵי מִצְוֺתָיו",
+"to": [
+"Neh.1.5a"
+]
+},
+{
+"ref": "Exod.34.7",
+"type": "callback",
+"note": "נֹצֵר חֶסֶד לָאֲלָפִים",
+"to": [
+"Exod.34.6a"
+]
+}
+],
+"divergence": "7:9 Ketiv מצותו / Qere מִצְוֺתָיו.",
+"metaCandidate": "Treaty language of loyalty and retribution (Hittite and Neo-Assyrian treaties)",
+"flag": {
+"reason": "Shift from plural 'those who hate him' to singular 'to his face … to destroy him'; distributive sense assumed."
+},
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties demand loyalty, invoke divine punishment on the violator and his descendants, and promise divine protection to the faithful, corroborating the treaty form of loyalty and retribution; the parallel is of form.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 binds the vassals and their descendants to loyalty and threatens destruction for breach, corroborating the form of covenant loyalty with retribution extending across generations in the seventh century BCE.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶאֱמָן",
+"gloss": "faithful"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+}
+]
+},
+{
+"id": "Deut.7.12a",
+"ref": "Deut.7.12",
+"end": "Deut.7.15",
+"heb": "וְהָיָה עֵקֶב תִּשְׁמְעוּן … וְשָׁמַר יְהוָה אֱלֹהֶיךָ לְךָ אֶת־הַבְּרִית … בָּרוּךְ תִּהְיֶה מִכָּל־הָעַמִּים … וְהֵסִיר יְהוָה מִמְּךָ כָּל־חֹלִי",
+"gloss": "And it will be, as a consequence of your hearing … YHWH your God will keep for you the covenant … Blessed you will be above all the peoples … and YHWH will remove from you all sickness",
+"claim": "Moses promises that if Israel hears and keeps these judgments, YHWH will keep the covenant and loyal love sworn to their fathers, will love, bless and multiply them, blessing the fruit of womb and ground, grain, wine, oil, calves and lambs; they will be blessed above all peoples with no barren male or female among them or their beasts, and YHWH will remove all sickness and the evil diseases of Egypt and put them on their enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"law",
+"reality"
+],
+"form": {
+"label": "conditional blessing",
+"criterion": "wehayah 'eqev + yiqtol protasis with weqatal apodosis list of blessings"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "עֵקֶב תִּשְׁמְעוּן",
+"gloss": "as a consequence of your hearing",
+"class": "causal",
+"who": "YHWH (condition/ground of blessing)"
+}
+],
+"priority": {
+"heb": "בָּרוּךְ תִּהְיֶה מִכָּל־הָעַמִּים",
+"note": "Israel to be blessed above all peoples",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.23.26",
+"type": "repetition",
+"note": "לֹא תִהְיֶה מְשַׁכֵּלָה וַעֲקָרָה",
+"to": [
+"Exod.23.24a"
+]
+},
+{
+"ref": "Exod.23.25",
+"type": "repetition",
+"note": "וַהֲסִרֹתִי מַחֲלָה מִקִּרְבֶּךָ",
+"to": [
+"Exod.23.24a"
+]
+},
+{
+"ref": "Exod.15.26",
+"type": "repetition",
+"note": "כָּל־הַמַּחֲלָה אֲשֶׁר־שַׂמְתִּי בְמִצְרַיִם לֹא־אָשִׂים עָלֶיךָ",
+"to": [
+"Exod.15.26a"
+]
+},
+{
+"ref": "Deut.28.4",
+"type": "repetition",
+"note": "פְּרִי־בִטְנְךָ … שְׁגַר אֲלָפֶיךָ וְעַשְׁתְּרוֹת צֹאנֶךָ",
+"to": [
+"Deut.28.3a"
+]
+}
+],
+"metaCandidate": "Deir Alla inscription (deity names Shagar and Ashtar); Egyptian endemic diseases",
+"flag": {
+"reason": "Rare terms שְׁגַר ('offspring' of cattle) and עַשְׁתְּרֹת ('increase' of flock) are cognate with divine names; sense uncertain."
+},
+"meta": [
+{
+"key": "deir_alla_inscription",
+"relation": "corroborates",
+"note": "Deir 'Alla Combination I names the deities sgr and 'str (Shagar and Ashtar), which most scholars connect with the phrase segar 'alafeka we'ashterot so'neka ('offspring of your cattle and young of your flock') in Deut 7:13, corroborating these as divine names of fertility in Iron Age Transjordan; the derivation is an inference, and the text bears not at all on the diseases of Egypt.",
+"basis": "inference",
+"uncertain": false,
+"name": "Deir 'Alla plaster inscription (Balaam text)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "עָקָר",
+"gloss": "barren"
+},
+{
+"lemma": "חֳלִי",
+"gloss": "sickness"
+}
+]
+},
+{
+"id": "Deut.7.16a",
+"ref": "Deut.7.16",
+"end": "Deut.7.16",
+"heb": "וְאָכַלְתָּ אֶת־כָּל־הָעַמִּים … לֹא־תָחֹס עֵינְךָ עֲלֵיהֶם וְלֹא תַעֲבֹד אֶת־אֱלֹהֵיהֶם כִּי־מוֹקֵשׁ הוּא לָךְ",
+"gloss": "And you shall consume all the peoples … your eye shall not pity them, and you shall not serve their gods, for that is a snare to you",
+"claim": "Moses commands Israel to consume all the peoples YHWH gives them, not to pity them and not to serve their gods, because that would be a snare to them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command with motive clause",
+"criterion": "weqatal command, lo' prohibitions, ki-clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־מוֹקֵשׁ הוּא לָךְ",
+"gloss": "for it is a snare to you",
+"class": "causal",
+"who": "Moses (ground of the prohibition)"
+}
+],
+"links": [
+{
+"ref": "Exod.23.33",
+"type": "repetition",
+"note": "כִּי־יִהְיֶה לְךָ לְמוֹקֵשׁ",
+"to": [
+"Exod.23.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חוּס",
+"gloss": "pity"
+},
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+},
+{
+"lemma": "אָכַל",
+"gloss": "consume"
+}
+]
+},
+{
+"id": "Deut.7.17a",
+"ref": "Deut.7.17",
+"end": "Deut.7.21",
+"heb": "כִּי תֹאמַר בִּלְבָבְךָ רַבִּים הַגּוֹיִם הָאֵלֶּה מִמֶּנִּי … לֹא תִירָא מֵהֶם זָכֹר תִּזְכֹּר … וְגַם אֶת־הַצִּרְעָה יְשַׁלַּח יְהוָה … כִּי־יְהוָה אֱלֹהֶיךָ בְּקִרְבֶּךָ אֵל גָּדוֹל וְנוֹרָא",
+"gloss": "If you say in your heart, These nations are more than I … you shall not fear them; remember well … and also the hornet YHWH will send … for YHWH your God is in your midst, a great and fearful God",
+"claim": "Moses tells Israel that if they think the nations are too many to dispossess, they must not fear but remember what YHWH did to Pharaoh and Egypt by trials, signs, wonders, strong hand and outstretched arm, for he will do the same to all the peoples they fear and will send the hornet until the survivors perish; they must not dread, because YHWH their God is among them, a great and fearful God.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.7.18",
+"note": "the anticipated inner speech is answered with 'do not fear them' and the reminder of Egypt"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "paraenesis answering anticipated objection",
+"criterion": "ki-protasis with quoted inner speech, followed by prohibition lo' tira' and infinitive absolute zakhor"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"priority": {
+"heb": "רַבִּים הַגּוֹיִם הָאֵלֶּה מִמֶּנִּי",
+"note": "the imagined speaker ranks the nations as more numerous than Israel; the text counters it",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.23.28",
+"type": "repetition",
+"note": "וְשָׁלַחְתִּי אֶת־הַצִּרְעָה",
+"to": [
+"Exod.23.27a"
+]
+},
+{
+"ref": "Josh.24.12",
+"type": "fulfillment",
+"note": "וָאֶשְׁלַח לִפְנֵיכֶם אֶת־הַצִּרְעָה",
+"to": [
+"Josh.24.11a"
+]
+},
+{
+"ref": "Deut.10.17",
+"type": "formula",
+"note": "הָאֵל הַגָּדֹל … וְהַנּוֹרָא",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"flag": {
+"reason": "Meaning of צִרְעָה (hornet, or panic/plague) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "Deut.7.22a",
+"ref": "Deut.7.22",
+"end": "Deut.7.24",
+"heb": "וְנָשַׁל יְהוָה … מְעַט מְעָט לֹא תוּכַל כַּלֹּתָם מַהֵר פֶּן־תִּרְבֶּה עָלֶיךָ חַיַּת הַשָּׂדֶה",
+"gloss": "And YHWH will clear away … little by little; you will not be able to finish them quickly, lest the beast of the field become many against you",
+"claim": "Moses tells Israel that YHWH will clear the nations away little by little, not quickly, lest wild animals multiply against them, and that he will give them over and throw them into great confusion until destroyed, give their kings into Israel's hand and blot out their name, so that no one can stand before Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "promise with explanatory clause",
+"criterion": "weqatal future chain with pen negative purpose clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־תִּרְבֶּה עָלֶיךָ חַיַּת הַשָּׂדֶה",
+"gloss": "lest the beast of the field multiply against you",
+"class": "negative_purpose",
+"who": "YHWH (reason for gradual clearance)"
+}
+],
+"links": [
+{
+"ref": "Exod.23.29",
+"type": "repetition",
+"note": "פֶּן־תִּהְיֶה הָאָרֶץ שְׁמָמָה וְרַבָּה עָלֶיךָ חַיַּת הַשָּׂדֶה",
+"to": [
+"Exod.23.27a"
+]
+},
+{
+"ref": "Exod.23.30",
+"type": "repetition",
+"note": "מְעַט מְעַט",
+"to": [
+"Exod.23.27a"
+]
+},
+{
+"ref": "Deut.9.3",
+"type": "callback",
+"note": "וְהַאֲבַדְתָּם מַהֵר (contrasting 'quickly')",
+"to": [
+"Deut.9.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְעַט מְעַט",
+"gloss": "little by little"
+},
+{
+"lemma": "חַיַּת הַשָּׂדֶה",
+"gloss": "wild beast"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Deut.7.25a",
+"ref": "Deut.7.25",
+"end": "Deut.7.26",
+"heb": "לֹא־תַחְמֹד כֶּסֶף וְזָהָב עֲלֵיהֶם … כִּי תוֹעֲבַת יְהוָה אֱלֹהֶיךָ הוּא וְלֹא־תָבִיא תוֹעֵבָה אֶל־בֵּיתֶךָ וְהָיִיתָ חֵרֶם כָּמֹהוּ",
+"gloss": "You shall not covet the silver and gold on them … for it is an abomination of YHWH your God; and you shall not bring an abomination into your house and become devoted like it",
+"claim": "Moses commands Israel to burn the nations' carved images and not covet or take the silver and gold on them, lest they be snared, because it is an abomination to YHWH; they must not bring an abomination into their house and so become devoted to destruction like it, but utterly detest it, because it is herem.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition with motive clauses",
+"criterion": "fronted object with yiqtol; lo' prohibitions; ki and pen clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי תוֹעֲבַת יְהוָה אֱלֹהֶיךָ הוּא … כִּי־חֵרֶם הוּא",
+"gloss": "for it is an abomination of YHWH … for it is herem",
+"class": "causal",
+"who": "Moses (ground of the prohibition)"
+}
+],
+"links": [
+{
+"ref": "Josh.7.21",
+"type": "callback",
+"note": "Achan: וָאֶחְמְדֵם … silver and gold from the herem",
+"to": [
+"Josh.7.19a"
+]
+}
+],
+"metaCandidate": "Precious-metal overlay on cult statues in ANE temples",
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "חָמַד",
+"gloss": "covet"
+},
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "חֵרֶם",
+"gloss": "devoted thing"
+}
+]
+},
+{
+"id": "Deut.8.1a",
+"ref": "Deut.8.1",
+"end": "Deut.8.1",
+"heb": "כָּל־הַמִּצְוָה … תִּשְׁמְרוּן לַעֲשׂוֹת לְמַעַן תִּחְיוּן וּרְבִיתֶם וּבָאתֶם וִירִשְׁתֶּם אֶת־הָאָרֶץ",
+"gloss": "All the commandment … you shall keep to do, in order that you may live and multiply and enter and possess the land",
+"claim": "Moses commands Israel to keep all the commandment he commands today, so that they may live, multiply and enter and possess the land YHWH swore to their fathers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "paraenetic command with purpose clause",
+"criterion": "fronted object with yiqtol and lema'an clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּחְיוּן וּרְבִיתֶם וּבָאתֶם וִירִשְׁתֶּם",
+"gloss": "so that you may live and multiply and enter and possess",
+"class": "purpose",
+"who": "Israel (aim of obedience)"
+}
+],
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+}
+]
+},
+{
+"id": "Deut.8.2a",
+"ref": "Deut.8.2",
+"end": "Deut.8.2",
+"heb": "וְזָכַרְתָּ אֶת־כָּל־הַדֶּרֶךְ … לְמַעַן עַנֹּתְךָ לְנַסֹּתְךָ לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ הֲתִשְׁמֹר מצותו אִם־לֹא",
+"gloss": "And you shall remember all the way … in order to afflict you, to test you, to know what was in your heart, whether you would keep his commandments or not",
+"claim": "Moses tells Israel to remember the whole forty-year way through the wilderness on which YHWH led them, in order to humble and test them and to know what was in their heart, whether they would keep his commandments or not.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "paraenesis with explanatory purpose",
+"criterion": "weqatal wezakharta with lema'an + infinitives"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן עַנֹּתְךָ לְנַסֹּתְךָ לָדַעַת",
+"gloss": "in order to afflict you, to test you, to know",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.16.4",
+"type": "repetition",
+"note": "לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא",
+"to": [
+"Exod.16.4a"
+]
+},
+{
+"ref": "Deut.8.16",
+"type": "repetition",
+"note": "לְמַעַן עַנֹּתְךָ וּלְמַעַן נַסֹּתֶךָ",
+"to": [
+"Deut.8.15a"
+]
+}
+],
+"divergence": "Ketiv מצותו / Qere מִצְוֺתָיו.",
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "עִנָּה",
+"gloss": "humble"
+},
+{
+"lemma": "נִסָּה",
+"gloss": "test"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Deut.8.3a",
+"ref": "Deut.8.3",
+"end": "Deut.8.3",
+"heb": "וַיַּאֲכִלְךָ אֶת הַמָּן … לְמַעַן הוֹדִעֲךָ כִּי לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה יִחְיֶה הָאָדָם",
+"gloss": "and he fed you the manna … in order to make you know that not on bread alone does man live, but on everything that goes out of the mouth of YHWH does man live",
+"claim": "Moses tells Israel that YHWH humbled them, let them hunger and fed them manna unknown to them and their fathers, in order to teach them that man does not live by bread alone but by everything that comes from YHWH's mouth.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"humanity",
+"reality"
+],
+"form": {
+"label": "retrospective explanation with aphorism",
+"criterion": "wayyiqtol chain with lema'an + infinitive and ki lo' … ki contrast"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הוֹדִעֲךָ",
+"gloss": "in order to make you know",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "לֹא עַל־הַלֶּחֶם לְבַדּוֹ … כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה",
+"note": "what comes from YHWH's mouth is set above bread alone as that by which man lives",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.16.15",
+"type": "back_reference",
+"note": "manna unknown: לֹא יָדְעוּ מַה־הוּא",
+"to": [
+"Exod.16.13a"
+]
+},
+{
+"ref": "Deut.8.16",
+"type": "repetition",
+"note": "הַמַּאֲכִלְךָ מָן … אֲשֶׁר לֹא־יָדְעוּן אֲבֹתֶיךָ",
+"to": [
+"Deut.8.15a"
+]
+}
+],
+"flag": {
+"reason": "מוֹצָא פִי־יְהוָה: 'what goes out of YHWH's mouth' may mean his word or anything he decrees (such as manna)."
+},
+"keyTerms": [
+{
+"lemma": "מָן",
+"gloss": "manna"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "רָעֵב",
+"gloss": "hunger"
+},
+{
+"lemma": "מוֹצָא פִּי",
+"gloss": "what comes from the mouth"
+}
+]
+},
+{
+"id": "Deut.8.4a",
+"ref": "Deut.8.4",
+"end": "Deut.8.6",
+"heb": "שִׂמְלָתְךָ לֹא בָלְתָה מֵעָלֶיךָ וְרַגְלְךָ לֹא בָצֵקָה … כִּי כַּאֲשֶׁר יְיַסֵּר אִישׁ אֶת־בְּנוֹ יְהוָה אֱלֹהֶיךָ מְיַסְּרֶךָּ",
+"gloss": "Your garment did not wear out from upon you and your foot did not swell … that as a man disciplines his son, YHWH your God disciplines you",
+"claim": "Moses tells Israel that their clothing did not wear out nor their feet swell for forty years, that they should know in their heart that YHWH disciplines them as a man disciplines his son, and that they should keep his commandments, walk in his ways and fear him.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "retrospective statement and exhortation",
+"criterion": "negated qatal clauses; weqatal weyada'ta with ki comparison"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.29.4",
+"type": "repetition",
+"note": "לֹא־בָלוּ שַׂלְמֹתֵיכֶם",
+"to": [
+"Deut.29.4a"
+]
+},
+{
+"ref": "Neh.9.21",
+"type": "repetition",
+"note": "שַׂלְמֹתֵיהֶם לֹא בָלוּ וְרַגְלֵיהֶם לֹא בָצֵקוּ",
+"to": [
+"Neh.9.19a"
+]
+},
+{
+"ref": "Deut.1.31",
+"type": "callback",
+"note": "כַּאֲשֶׁר יִשָּׂא־אִישׁ אֶת־בְּנוֹ (father-son comparison)",
+"to": [
+"Deut.1.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׂמְלָה",
+"gloss": "garment"
+},
+{
+"lemma": "יִסֵּר",
+"gloss": "discipline"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Deut.8.7a",
+"ref": "Deut.8.7",
+"end": "Deut.8.10",
+"heb": "אֶל־אֶרֶץ טוֹבָה אֶרֶץ נַחֲלֵי מָיִם … אֶרֶץ חִטָּה וּשְׂעֹרָה וְגֶפֶן וּתְאֵנָה וְרִמּוֹן … אֶרֶץ אֲשֶׁר אֲבָנֶיהָ בַרְזֶל וּמֵהֲרָרֶיהָ תַּחְצֹב נְחֹשֶׁת",
+"gloss": "a good land, a land of streams of water … a land of wheat and barley and vine and fig and pomegranate … a land whose stones are iron and from whose hills you will dig copper",
+"claim": "Moses tells Israel that YHWH is bringing them into a good land of streams, springs and deeps, of wheat, barley, vines, figs, pomegranates, olive oil and honey, where they will eat bread without scarcity and lack nothing, whose stones are iron and from whose hills they will mine copper, and that when they eat and are satisfied they shall bless YHWH for the good land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography",
+"reality",
+"law"
+],
+"form": {
+"label": "descriptive list (land catalogue) with command",
+"criterion": "repeated 'erets + genitive list; weqatal uverakhta"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"metaCandidate": "Iron and copper mining in the southern Levant (Faynan/Wadi Arabah, Timna); 'seven species' agriculture of Iron Age Israel",
+"meta": [
+{
+"key": "timna",
+"relation": "corroborates",
+"note": "Timna attests copper mining and smelting in the Arabah in the New Kingdom (thirteenth-twelfth centuries BCE) and in the eleventh-ninth centuries, corroborating copper extraction in the southern Levant; Timna lies in the Arabah rather than in the hill country of the promised land.",
+"basis": "direct",
+"uncertain": false,
+"name": "Timna Valley copper mines and Hathor shrine",
+"tier": 2
+},
+{
+"key": "faynan",
+"relation": "corroborates",
+"note": "Faynan was the largest copper-producing district of the southern Levant, intensively worked in the eleventh-ninth centuries BCE, corroborating copper mining in the region; it lies in Edomite territory, not in the hill country, and iron ores are not its feature.",
+"basis": "direct",
+"uncertain": false,
+"name": "Faynan (Feinan / biblical Punon) copper district",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "נַחַל",
+"gloss": "stream"
+},
+{
+"lemma": "חִטָּה",
+"gloss": "wheat"
+},
+{
+"lemma": "נְחֹשֶׁת",
+"gloss": "copper"
+}
+]
+},
+{
+"id": "Deut.8.11a",
+"ref": "Deut.8.11",
+"end": "Deut.8.14",
+"heb": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח אֶת־יְהוָה אֱלֹהֶיךָ לְבִלְתִּי שְׁמֹר מִצְוֺתָיו … וְרָם לְבָבֶךָ וְשָׁכַחְתָּ אֶת־יְהוָה",
+"gloss": "Guard yourself lest you forget YHWH your God by not keeping his commandments … and your heart be lifted up and you forget YHWH",
+"claim": "Moses warns Israel not to forget YHWH by failing to keep his commandments, lest when they have eaten, built good houses and multiplied herds, flocks, silver and gold, their heart be lifted up and they forget YHWH who brought them out of Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic warning",
+"criterion": "hishamer lekha pen with lebilti infinitive and extended pen-sequence"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי שְׁמֹר מִצְוֺתָיו",
+"gloss": "by not keeping his commandments",
+"class": "result",
+"who": "Israel (what forgetting consists in)"
+}
+],
+"links": [
+{
+"ref": "Deut.6.12",
+"type": "repetition",
+"note": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח אֶת־יְהוָה",
+"to": [
+"Deut.6.10a"
+]
+},
+{
+"ref": "Hos.13.6",
+"type": "callback",
+"note": "וַיִּשְׂבְּעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי",
+"to": [
+"Hos.13.4a"
+]
+}
+],
+"flag": {
+"reason": "לְבִלְתִּי here is epexegetical ('by not keeping' / 'so as not to keep'); classified as result as nearest schema class."
+},
+"keyTerms": [
+{
+"lemma": "שָׁכַח",
+"gloss": "forget"
+},
+{
+"lemma": "רוּם",
+"gloss": "be lifted up"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Deut.8.15a",
+"ref": "Deut.8.15",
+"end": "Deut.8.16",
+"heb": "הַמּוֹלִיכֲךָ בַּמִּדְבָּר הַגָּדֹל וְהַנּוֹרָא נָחָשׁ שָׂרָף וְעַקְרָב … הַמַּאֲכִלְךָ מָן … לְמַעַן עַנֹּתְךָ וּלְמַעַן נַסֹּתֶךָ לְהֵיטִבְךָ בְּאַחֲרִיתֶךָ",
+"gloss": "who led you through the great and fearful wilderness, serpent, saraph and scorpion … who fed you manna … in order to afflict you and in order to test you, to do you good in your latter end",
+"claim": "Moses describes YHWH as the one who led Israel through the great and fearful wilderness of fiery serpents, scorpions and thirst, brought water from flint rock and fed them manna, in order to humble and test them so as to do them good in the end.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "participial descriptions with purpose clauses",
+"criterion": "string of articular participles hammolikhakha, hammotsi', hamma'akhilkha with lema'an"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן עַנֹּתְךָ וּלְמַעַן נַסֹּתֶךָ לְהֵיטִבְךָ בְּאַחֲרִיתֶךָ",
+"gloss": "in order to afflict you and in order to test you, to do you good at your end",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.21.6",
+"type": "back_reference",
+"note": "הַנְּחָשִׁים הַשְּׂרָפִים",
+"to": [
+"Num.21.4a"
+]
+},
+{
+"ref": "Exod.17.6",
+"type": "back_reference",
+"note": "water from the rock (צּוּר)",
+"to": [
+"Exod.17.4a"
+]
+},
+{
+"ref": "Ps.114.8",
+"type": "repetition",
+"note": "חַלָּמִישׁ לְמַעְיְנוֹ־מָיִם",
+"to": [
+"Ps.114.7a"
+]
+}
+],
+"metaCandidate": "Fauna of the Sinai and Negev (venomous snakes, scorpions)",
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "נָחָשׁ",
+"gloss": "serpent"
+},
+{
+"lemma": "עַקְרָב",
+"gloss": "scorpion"
+},
+{
+"lemma": "צוּר",
+"gloss": "rock"
+}
+]
+},
+{
+"id": "Deut.8.17a",
+"ref": "Deut.8.17",
+"end": "Deut.8.18",
+"heb": "וְאָמַרְתָּ בִּלְבָבֶךָ כֹּחִי וְעֹצֶם יָדִי עָשָׂה לִי אֶת־הַחַיִל הַזֶּה וְזָכַרְתָּ … כִּי הוּא הַנֹּתֵן לְךָ כֹּחַ לַעֲשׂוֹת חָיִל לְמַעַן הָקִים אֶת־בְּרִיתוֹ",
+"gloss": "and you say in your heart, My strength and the might of my hand made for me this wealth; but you shall remember … that he is the one giving you strength to make wealth, in order to establish his covenant",
+"claim": "Moses warns Israel against saying in their heart that their own strength made them wealthy, and commands them to remember that YHWH gives them strength to make wealth in order to confirm the covenant he swore to their fathers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.8.18",
+"note": "the anticipated inner speech 'my strength … made me this wealth' is countered: YHWH gives the strength"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "anticipated speech and rebuttal",
+"criterion": "weqatal we'amarta with quoted inner speech, answered by weqatal wezakharta + ki"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הָקִים אֶת־בְּרִיתוֹ",
+"gloss": "in order to establish his covenant",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.9.5",
+"type": "repetition",
+"note": "לְמַעַן הָקִים אֶת־הַדָּבָר אֲשֶׁר נִשְׁבַּע",
+"to": [
+"Deut.9.4a"
+]
+},
+{
+"ref": "Gen.17.7",
+"type": "formula",
+"note": "וַהֲקִמֹתִי אֶת־בְּרִיתִי",
+"to": [
+"Gen.17.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֹּחַ",
+"gloss": "strength"
+},
+{
+"lemma": "חַיִל",
+"gloss": "wealth"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "Deut.8.19a",
+"ref": "Deut.8.19",
+"end": "Deut.8.20",
+"heb": "הַעִדֹתִי בָכֶם הַיּוֹם כִּי אָבֹד תֹּאבֵדוּן כַּגּוֹיִם … כֵּן תֹאבֵדוּן עֵקֶב לֹא תִשְׁמְעוּן בְּקוֹל יְהוָה",
+"gloss": "I testify against you today that you will surely perish; like the nations … so you will perish, because you will not listen to the voice of YHWH",
+"claim": "Moses testifies against Israel that if they forget YHWH and follow, serve and bow to other gods, they will surely perish like the nations YHWH destroys before them, because they would not listen to YHWH's voice.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "conditional warning with witness formula",
+"criterion": "wehayah 'im + infinitive absolute protasis; ha'idoti; 'eqev causal clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "עֵקֶב לֹא תִשְׁמְעוּן בְּקוֹל יְהוָה",
+"gloss": "because you do not listen to the voice of YHWH",
+"class": "causal",
+"who": "Moses / YHWH (ground of destruction)"
+}
+],
+"links": [
+{
+"ref": "Deut.4.26",
+"type": "repetition",
+"note": "הַעִידֹתִי בָכֶם הַיּוֹם … כִּי־אָבֹד תֹּאבֵדוּן",
+"to": [
+"Deut.4.25a"
+]
+},
+{
+"ref": "Deut.30.18",
+"type": "repetition",
+"note": "הִגַּדְתִּי לָכֶם הַיּוֹם כִּי אָבֹד תֹּאבֵדוּן",
+"to": [
+"Deut.30.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "הֵעִיד",
+"gloss": "testify"
+},
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+}
+]
+},
+{
+"id": "Deut.9.1a",
+"ref": "Deut.9.1",
+"end": "Deut.9.3",
+"heb": "אַתָּה עֹבֵר הַיּוֹם אֶת־הַיַּרְדֵּן לָבֹא לָרֶשֶׁת גּוֹיִם גְּדֹלִים וַעֲצֻמִים מִמֶּךָּ … כִּי יְהוָה אֱלֹהֶיךָ הוּא־הָעֹבֵר לְפָנֶיךָ אֵשׁ אֹכְלָה",
+"gloss": "You are crossing the Jordan today to go in to dispossess nations greater and mightier than you … that YHWH your God, he is the one crossing before you, a consuming fire",
+"claim": "Moses tells Israel that they are crossing the Jordan today to dispossess nations greater and mightier than they, with great cities fortified to heaven and the tall Anakim of whom it is said 'who can stand before the sons of Anak?', and that they should know YHWH crosses before them as a consuming fire to destroy and subdue them, so that Israel will dispossess and destroy them quickly as YHWH said.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "paraenesis (assurance)",
+"criterion": "shema' yisra'el + participle; weqatal weyada'ta with ki and pronoun-focused clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"priority": {
+"heb": "גּוֹיִם גְּדֹלִים וַעֲצֻמִים מִמֶּךָּ",
+"note": "the nations are ranked greater and mightier than Israel",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.1.28",
+"type": "repetition",
+"note": "עָרִים גְּדֹלֹת וּבְצוּרֹת בַּשָּׁמַיִם … בְּנֵי עֲנָקִים",
+"to": [
+"Deut.1.26a"
+]
+},
+{
+"ref": "Deut.4.24",
+"type": "repetition",
+"note": "אֵשׁ אֹכְלָה",
+"to": [
+"Deut.4.23a"
+]
+},
+{
+"ref": "Num.13.33",
+"type": "callback",
+"note": "בְּנֵי עֲנָק",
+"to": [
+"Num.13.31a"
+]
+}
+],
+"metaCandidate": "Fortified Canaanite cities (Middle/Late Bronze rampart fortifications); Anakim in Egyptian Execration Texts",
+"flag": {
+"reason": "'Quickly' (מַהֵר) in 9:3 stands beside 'not quickly' in 7:22; recorded as an internal tension."
+},
+"meta": [
+{
+"key": "execration_texts",
+"relation": "corroborates",
+"note": "The Berlin Execration Texts (c. nineteenth century BCE) name a people or land 'Iy-'anaq with several rulers, which Albright and others connected with the Anakim; this corroborates the name only by an inference that is not universally accepted, and the texts say nothing of stature.",
+"basis": "inference",
+"uncertain": true,
+"name": "Egyptian Execration Texts",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גּוֹי",
+"gloss": "nation"
+},
+{
+"lemma": "עֲנָקִים",
+"gloss": "Anakim"
+},
+{
+"lemma": "אֵשׁ אֹכְלָה",
+"gloss": "consuming fire"
+}
+]
+},
+{
+"id": "Deut.9.4a",
+"ref": "Deut.9.4",
+"end": "Deut.9.6",
+"heb": "אַל־תֹּאמַר בִּלְבָבְךָ … בְּצִדְקָתִי הֱבִיאַנִי יְהוָה … לֹא בְצִדְקָתְךָ … כִּי בְּרִשְׁעַת הַגּוֹיִם הָאֵלֶּה … וּלְמַעַן הָקִים אֶת־הַדָּבָר",
+"gloss": "Do not say in your heart … 'Because of my righteousness YHWH brought me in' … Not because of your righteousness … but because of the wickedness of these nations … and in order to establish the word",
+"claim": "Moses tells Israel not to think YHWH brought them in because of their righteousness; it is not for their righteousness or uprightness that they possess the land, but because of the wickedness of these nations that YHWH dispossesses them, and in order to fulfil the word sworn to Abraham, Isaac and Jacob, for Israel is a stiff-necked people.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses",
+"ref": "Deut.9.5",
+"note": "the anticipated speech 'because of my righteousness' is declared false: לֹא בְצִדְקָתְךָ"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "anticipated speech and rebuttal",
+"criterion": "'al to'mar bilvavkha with quoted inner speech, then lo' … ki contrast and lema'an clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "כִּי בְּרִשְׁעַת הַגּוֹיִם הָאֵלֶּה … וּלְמַעַן הָקִים אֶת־הַדָּבָר אֲשֶׁר נִשְׁבַּע",
+"gloss": "because of the wickedness of these nations … and in order to establish the word he swore",
+"class": "purpose",
+"who": "YHWH (purpose clause joined to a causal one)"
+}
+],
+"links": [
+{
+"ref": "Gen.15.16",
+"type": "callback",
+"note": "עֲוֺן הָאֱמֹרִי (iniquity of the land's inhabitants)",
+"to": [
+"Gen.15.12a"
+]
+},
+{
+"ref": "Exod.32.9",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף",
+"to": [
+"Exod.32.9a"
+]
+},
+{
+"ref": "Deut.8.18",
+"type": "repetition",
+"note": "לְמַעַן הָקִים",
+"to": [
+"Deut.8.17a"
+]
+}
+],
+"flag": {
+"reason": "In 9:4 the clause 'and because of the wickedness of these nations YHWH dispossesses them' may belong to the forbidden inner speech or be Moses' own statement (it recurs in 9:5)."
+},
+"keyTerms": [
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "רִשְׁעָה",
+"gloss": "wickedness"
+},
+{
+"lemma": "יֹשֶׁר",
+"gloss": "uprightness"
+}
+]
+},
+{
+"id": "Deut.9.7a",
+"ref": "Deut.9.7",
+"end": "Deut.9.8",
+"heb": "זְכֹר אַל־תִּשְׁכַּח אֵת אֲשֶׁר־הִקְצַפְתָּ אֶת־יְהוָה … מַמְרִים הֱיִיתֶם עִם־יְהוָה וּבְחֹרֵב הִקְצַפְתֶּם אֶת־יְהוָה",
+"gloss": "Remember, do not forget, how you provoked YHWH … rebellious you have been with YHWH; and at Horeb you provoked YHWH",
+"claim": "Moses tells Israel to remember how they provoked YHWH in the wilderness, being rebellious from the day they left Egypt until arriving here, and that at Horeb they provoked YHWH so that he was angry enough to destroy them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "paraenetic indictment",
+"criterion": "imperatives zekhor 'al tishkah with periphrastic participle mamrim heyitem"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.9.24",
+"type": "repetition",
+"note": "מַמְרִים הֱיִיתֶם עִם־יְהוָה",
+"to": [
+"Deut.9.22a"
+]
+},
+{
+"ref": "Deut.31.27",
+"type": "repetition",
+"note": "מַמְרִים הֱיִתֶם עִם־יְהוָה",
+"to": [
+"Deut.31.27a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָצַף",
+"gloss": "provoke"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+},
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+}
+]
+},
+{
+"id": "Deut.9.9a",
+"ref": "Deut.9.9",
+"end": "Deut.9.11",
+"heb": "וָאֵשֵׁב בָּהָר אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה לֶחֶם לֹא אָכַלְתִּי … לוּחֹת הָאֲבָנִים כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"gloss": "and I stayed on the mountain forty days and forty nights; bread I did not eat … the tablets of stone written with the finger of God",
+"claim": "Moses tells Israel that when he went up to receive the stone tablets of the covenant he stayed on the mountain forty days and nights without bread or water, and that YHWH gave him the two stone tablets written by the finger of God containing all the words YHWH spoke from the fire on the day of the assembly.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "retrospective narrative",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa')"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Exod.31.18",
+"type": "repetition",
+"note": "לֻחֹת אֶבֶן כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"to": [
+"Exod.31.18a"
+]
+},
+{
+"ref": "Exod.34.28",
+"type": "repetition",
+"note": "אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה לֶחֶם לֹא אָכַל וּמַיִם לֹא שָׁתָה",
+"to": [
+"Exod.34.28a"
+]
+},
+{
+"ref": "Exod.24.18",
+"type": "back_reference",
+"note": "forty days and nights on the mountain",
+"to": [
+"Exod.24.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "אַרְבָּעִים",
+"gloss": "forty"
+}
+]
+},
+{
+"id": "Deut.9.12a",
+"ref": "Deut.9.12",
+"end": "Deut.9.14",
+"heb": "קוּם רֵד מַהֵר מִזֶּה כִּי שִׁחֵת עַמְּךָ … רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא הֶרֶף מִמֶּנִּי וְאַשְׁמִידֵם",
+"gloss": "Arise, go down quickly from here, for your people … has acted corruptly … I have seen this people, and behold it is a stiff-necked people; let me alone and I will destroy them",
+"claim": "YHWH (quoted by Moses) tells Moses to descend quickly because the people he brought out of Egypt have corrupted themselves, turned quickly from the commanded way and made a molten image; he declares them stiff-necked and asks Moses to let him destroy them, blot out their name and make Moses a nation mightier and greater than they.",
+"speaker": {
+"type": "god",
+"name": "YHWH (quoted by Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "quoted divine speech (verdict and proposal)",
+"criterion": "wayyomer YHWH 'elay; imperatives with ki clause; cohortatives we'ashmidem"
+},
+"setting": "Horeb (recalled)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי שִׁחֵת עַמְּךָ",
+"gloss": "for your people has acted corruptly",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "לְגוֹי־עָצוּם וָרָב מִמֶּנּוּ",
+"note": "YHWH proposes a nation from Moses mightier and greater than Israel",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.32.7",
+"type": "repetition",
+"note": "לֶךְ־רֵד כִּי שִׁחֵת עַמְּךָ אֲשֶׁר הֶעֱלֵיתָ",
+"to": [
+"Exod.32.7a"
+]
+},
+{
+"ref": "Exod.32.8",
+"type": "repetition",
+"note": "סָרוּ מַהֵר מִן־הַדֶּרֶךְ אֲשֶׁר צִוִּיתִם עָשׂוּ לָהֶם",
+"to": [
+"Exod.32.7a"
+]
+},
+{
+"ref": "Exod.32.9",
+"type": "repetition",
+"note": "רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא",
+"to": [
+"Exod.32.9a"
+]
+},
+{
+"ref": "Exod.32.10",
+"type": "repetition",
+"note": "וְאֶעֱשֶׂה אוֹתְךָ לְגוֹי גָּדוֹל",
+"to": [
+"Exod.32.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁחֵת",
+"gloss": "act corruptly"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "molten image"
+},
+{
+"lemma": "קְשֵׁה עֹרֶף",
+"gloss": "stiff-necked"
+}
+]
+},
+{
+"id": "Deut.9.15a",
+"ref": "Deut.9.15",
+"end": "Deut.9.17",
+"heb": "וָאֵרֶא וְהִנֵּה חֲטָאתֶם … עֲשִׂיתֶם לָכֶם עֵגֶל מַסֵּכָה … וָאַשְׁלִכֵם מֵעַל שְׁתֵּי יָדָי וָאֲשַׁבְּרֵם לְעֵינֵיכֶם",
+"gloss": "and I saw, and behold you had sinned … you had made for yourselves a molten calf … and I threw them from upon my two hands and shattered them before your eyes",
+"claim": "Moses tells Israel that he came down from the burning mountain with the two tablets of the covenant in his hands, saw that they had sinned by making a molten calf and turning quickly from the way, and threw down the tablets and broke them before their eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "retrospective narrative",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa')"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Exod.32.15",
+"type": "repetition",
+"note": "descent with two tablets",
+"to": [
+"Exod.32.15a"
+]
+},
+{
+"ref": "Exod.32.19",
+"type": "repetition",
+"note": "breaking of the tablets",
+"to": [
+"Exod.32.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "מַסֵּכָה",
+"gloss": "molten image"
+},
+{
+"lemma": "שָׁבַר",
+"gloss": "break"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Deut.9.18a",
+"ref": "Deut.9.18",
+"end": "Deut.9.20",
+"heb": "וָאֶתְנַפַּל לִפְנֵי יְהוָה כָּרִאשֹׁנָה אַרְבָּעִים יוֹם … וַיִּשְׁמַע יְהוָה אֵלַי גַּם בַּפַּעַם הַהִוא וּבְאַהֲרֹן הִתְאַנַּף יְהוָה מְאֹד לְהַשְׁמִידוֹ",
+"gloss": "And I fell down before YHWH as at the first, forty days … and YHWH listened to me also that time; and with Aaron YHWH was very angry, to destroy him",
+"claim": "Moses tells Israel that he lay prostrate before YHWH forty days and nights without food or water because of their sin, fearing the wrath with which YHWH meant to destroy them, that YHWH listened to him that time too, and that YHWH was angry enough with Aaron to destroy him, so Moses prayed for Aaron as well.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "retrospective narrative of intercession",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa'); ki-clause of motive"
+},
+"setting": "Horeb (recalled)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי יָגֹרְתִּי מִפְּנֵי הָאַף וְהַחֵמָה",
+"gloss": "for I was afraid of the anger and the wrath",
+"class": "causal",
+"who": "Moses (reason for his intercession)"
+}
+],
+"links": [
+{
+"ref": "Exod.32.11",
+"type": "back_reference",
+"note": "Moses' intercession",
+"to": [
+"Exod.32.11a"
+]
+},
+{
+"ref": "Deut.10.10",
+"type": "repetition",
+"note": "וַיִּשְׁמַע יְהוָה אֵלַי גַּם בַּפַּעַם הַהִוא",
+"to": [
+"Deut.10.10a"
+]
+}
+],
+"flag": {
+"reason": "Sequence of the two forty-day periods (9:9, 9:18, 9:25, 10:10) is not clearly ordered; whether 'as at the first' refers to 9:9 is a reading decision."
+},
+"keyTerms": [
+{
+"lemma": "הִתְנַפֵּל",
+"gloss": "lie prostrate"
+},
+{
+"lemma": "אַף",
+"gloss": "anger"
+},
+{
+"lemma": "חֵמָה",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Deut.9.21a",
+"ref": "Deut.9.21",
+"end": "Deut.9.21",
+"heb": "וְאֶת־חַטַּאתְכֶם אֲשֶׁר־עֲשִׂיתֶם אֶת־הָעֵגֶל לָקַחְתִּי וָאֶשְׂרֹף אֹתוֹ בָּאֵשׁ … עַד אֲשֶׁר־דַּק לְעָפָר",
+"gloss": "And your sin which you made, the calf, I took and burned it with fire … until it was fine as dust",
+"claim": "Moses tells Israel that he took the calf, their sin, burned it, crushed and ground it until fine as dust, and threw the dust into the brook coming down from the mountain.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "retrospective narrative",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa')"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Exod.32.20",
+"type": "repetition",
+"note": "וַיִּשְׂרֹף בָּאֵשׁ וַיִּטְחַן עַד אֲשֶׁר־דָּק",
+"to": [
+"Exod.32.19a"
+]
+}
+],
+"metaCandidate": "Destruction of cult images by burning and grinding (Ugaritic Baal cycle: Anat's destruction of Mot)",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "In the Baal Cycle Anat seizes Mot, splits him with a blade, winnows, burns and grinds him and scatters him on the field (KTU 1.6 II 30-37), corroborating the literary motif of total annihilation by burning, grinding and scattering; the parallel is of motif only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+},
+{
+"lemma": "שָׂרַף",
+"gloss": "burn"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "נַחַל",
+"gloss": "brook"
+}
+]
+},
+{
+"id": "Deut.9.22a",
+"ref": "Deut.9.22",
+"end": "Deut.9.24",
+"heb": "וּבְתַבְעֵרָה וּבְמַסָּה וּבְקִבְרֹת הַתַּאֲוָה מַקְצִפִים הֱיִיתֶם … וַתַּמְרוּ אֶת־פִּי יְהוָה … מַמְרִים הֱיִיתֶם עִם־יְהוָה מִיּוֹם דַּעְתִּי אֶתְכֶם",
+"gloss": "And at Taberah and at Massah and at Kibroth-hattaavah you were provoking … and you rebelled against the mouth of YHWH … rebellious you have been with YHWH from the day I knew you",
+"claim": "Moses tells Israel that they provoked YHWH at Taberah, Massah and Kibroth-hattaavah, rebelled and did not trust or obey when YHWH sent them from Kadesh-barnea to possess the land, and have been rebellious against YHWH since the day he knew them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "indictment list",
+"criterion": "place-name list with periphrastic participle maqtsifim heyitem; wayyiqtol"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Num.11.3",
+"type": "back_reference",
+"note": "תַּבְעֵרָה",
+"to": [
+"Num.11.1a"
+]
+},
+{
+"ref": "Exod.17.7",
+"type": "back_reference",
+"note": "מַסָּה",
+"to": [
+"Exod.17.7a"
+]
+},
+{
+"ref": "Num.11.34",
+"type": "back_reference",
+"note": "קִבְרוֹת הַתַּאֲוָה",
+"to": [
+"Num.11.33a"
+]
+},
+{
+"ref": "Deut.1.26",
+"type": "repetition",
+"note": "וַתַּמְרוּ אֶת־פִּי יְהוָה",
+"to": [
+"Deut.1.26a"
+]
+},
+{
+"ref": "Deut.9.7",
+"type": "repetition",
+"note": "מַמְרִים הֱיִיתֶם עִם־יְהוָה",
+"to": [
+"Deut.9.7a"
+]
+}
+],
+"divergence": "LXX is reported to read 'from the day he (YHWH) became known to you' in 9:24 (unverified).",
+"keyTerms": [
+{
+"lemma": "קָצַף",
+"gloss": "provoke"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+},
+{
+"lemma": "אָמַן",
+"gloss": "trust"
+}
+]
+},
+{
+"id": "Deut.9.25a",
+"ref": "Deut.9.25",
+"end": "Deut.9.29",
+"heb": "אַל־תַּשְׁחֵת עַמְּךָ וְנַחֲלָתְךָ … זְכֹר לַעֲבָדֶיךָ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב … פֶּן־יֹאמְרוּ הָאָרֶץ … מִבְּלִי יְכֹלֶת יְהוָה",
+"gloss": "Do not destroy your people and your inheritance … Remember your servants, Abraham, Isaac and Jacob … lest the land say … 'From lack of YHWH's ability'",
+"claim": "Moses tells Israel that he lay prostrate forty days and nights because YHWH said he would destroy them, and prayed that YHWH not destroy his people and inheritance whom he redeemed and brought out of Egypt, that he remember Abraham, Isaac and Jacob and not regard the people's stubbornness and sin, lest Egypt say YHWH could not bring them into the promised land or brought them out out of hatred to kill them in the wilderness.",
+"speaker": {
+"type": "human",
+"name": "Moses (in prayer, quoted by himself)",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Moses (in prayer, quoted by himself)",
+"ref": "Deut.9.28",
+"note": "the hypothetical speech of Egypt is presented by Moses as a false judgment on YHWH to be avoided"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "intercessory prayer",
+"criterion": "vocative 'adonai YHWH, prohibitions 'al, imperative zekhor, pen-clause with quoted hypothetical speech"
+},
+"setting": "Horeb (recalled)",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יֹאמְרוּ הָאָרֶץ אֲשֶׁר הוֹצֵאתָנוּ מִשָּׁם",
+"gloss": "lest the land from which you brought us out say",
+"class": "negative_purpose",
+"who": "Moses (argument presented to YHWH)"
+}
+],
+"links": [
+{
+"ref": "Exod.32.11",
+"type": "repetition",
+"note": "הוֹצֵאתָ מֵאֶרֶץ מִצְרַיִם … וּבְיָד חֲזָקָה",
+"to": [
+"Exod.32.11a"
+]
+},
+{
+"ref": "Exod.32.13",
+"type": "repetition",
+"note": "זְכֹר לְאַבְרָהָם לְיִצְחָק וּלְיִשְׂרָאֵל עֲבָדֶיךָ",
+"to": [
+"Exod.32.11a"
+]
+},
+{
+"ref": "Num.14.16",
+"type": "repetition",
+"note": "מִבִּלְתִּי יְכֹלֶת יְהוָה לְהָבִיא",
+"to": [
+"Num.14.13a"
+]
+},
+{
+"ref": "Deut.1.27",
+"type": "callback",
+"note": "בְּשִׂנְאַת יְהוָה אֹתָנוּ הוֹצִיאָנוּ (hatred motif)",
+"to": [
+"Deut.1.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁחֵת",
+"gloss": "destroy"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "קְשִׁי",
+"gloss": "stubbornness"
+}
+]
+},
+{
+"id": "Deut.10.1a",
+"ref": "Deut.10.1",
+"end": "Deut.10.2",
+"heb": "פְּסָל־לְךָ שְׁנֵי־לֻוחֹת אֲבָנִים כָּרִאשֹׁנִים … וְעָשִׂיתָ לְּךָ אֲרוֹן עֵץ וְאֶכְתֹּב עַל־הַלֻּחֹת אֶת־הַדְּבָרִים",
+"gloss": "Carve for yourself two tablets of stone like the first … and make for yourself an ark of wood, and I will write on the tablets the words",
+"claim": "Moses tells Israel that YHWH told him to carve two stone tablets like the first, come up the mountain and make a wooden ark, and that YHWH would write on them the words that were on the first tablets he broke, to be placed in the ark.",
+"speaker": {
+"type": "god",
+"name": "YHWH (quoted by Moses)",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "quoted divine command",
+"criterion": "imperatives pesol, 'aleh with first-person cohortative/yiqtol we'ekhtov"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Exod.34.1",
+"type": "repetition",
+"note": "פְּסָל־לְךָ שְׁנֵי־לֻחֹת אֲבָנִים כָּרִאשֹׁנִים וְכָתַבְתִּי עַל־הַלֻּחֹת אֶת־הַדְּבָרִים אֲשֶׁר הָיוּ עַל־הַלֻּחֹת הָרִאשֹׁנִים אֲשֶׁר שִׁבַּרְתָּ",
+"to": [
+"Exod.34.1a"
+]
+},
+{
+"ref": "Exod.25.10",
+"type": "callback",
+"note": "אֲרוֹן עֲצֵי שִׁטִּים",
+"to": [
+"Exod.25.10a"
+]
+}
+],
+"metaCandidate": "Deposit of treaty documents in sanctuaries (Hittite treaties placed before deities)",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties stipulate that copies be deposited before deities, e.g. the Suppiluliuma I-Shattiwaza treaty (CTH 51) placed before the Sun-goddess of Arinna and before Teshub in Kahat, corroborating the practice of depositing treaty documents in sanctuaries; the parallel is of practice.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּסַל",
+"gloss": "carve"
+},
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+}
+]
+},
+{
+"id": "Deut.10.3a",
+"ref": "Deut.10.3",
+"end": "Deut.10.5",
+"heb": "וַיִּכְתֹּב עַל־הַלֻּחֹת כַּמִּכְתָּב הָרִאשׁוֹן אֵת עֲשֶׂרֶת הַדְּבָרִים … וָאָשִׂם אֶת־הַלֻּחֹת בָּאָרוֹן אֲשֶׁר עָשִׂיתִי וַיִּהְיוּ שָׁם",
+"gloss": "And he wrote on the tablets according to the first writing the ten words … and I put the tablets in the ark which I had made, and they have been there",
+"claim": "Moses tells Israel that he made an ark of acacia wood, carved two tablets and went up, that YHWH wrote on them the ten words as in the first writing, those spoken from the fire on the day of the assembly, and gave them to him, and that he came down and placed them in the ark where they are, as YHWH commanded.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "retrospective narrative",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa')"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Exod.34.28",
+"type": "repetition",
+"note": "וַיִּכְתֹּב עַל־הַלֻּחֹת … עֲשֶׂרֶת הַדְּבָרִים",
+"to": [
+"Exod.34.28a"
+]
+},
+{
+"ref": "1Kgs.8.9",
+"type": "fulfillment",
+"note": "אֵין בָּאָרוֹן רַק שְׁנֵי לֻחוֹת הָאֲבָנִים",
+"to": [
+"1Kgs.8.9a"
+]
+},
+{
+"ref": "Exod.40.20",
+"type": "repetition",
+"note": "placing the testimony in the ark",
+"to": [
+"Exod.40.20a"
+]
+}
+],
+"flag": {
+"reason": "In Exod 37:1 the ark is made by Bezalel later; here Moses makes an ark before ascending. Recorded only."
+},
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "עֲשֶׂרֶת הַדְּבָרִים",
+"gloss": "ten words"
+}
+]
+},
+{
+"id": "Deut.10.6a",
+"ref": "Deut.10.6",
+"end": "Deut.10.7",
+"heb": "וּבְנֵי יִשְׂרָאֵל נָסְעוּ מִבְּאֵרֹת בְּנֵי־יַעֲקָן מוֹסֵרָה שָׁם מֵת אַהֲרֹן … וַיְכַהֵן אֶלְעָזָר בְּנוֹ תַּחְתָּיו",
+"gloss": "And the sons of Israel journeyed from Beeroth Bene-jaakan to Moserah; there Aaron died … and Eleazar his son served as priest in his place",
+"claim": "The text states that Israel journeyed from Beeroth Bene-jaakan to Moserah, where Aaron died and was buried and his son Eleazar became priest in his place, and from there to Gudgodah and Jotbathah, a land of streams of water.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary note",
+"criterion": "third-person qatal itinerary (nas'u … mi- … -ah) interrupting first-person speech"
+},
+"setting": "wilderness itinerary",
+"links": [
+{
+"ref": "Num.33.31",
+"type": "repetition",
+"note": "מוֹסֵרוֹת … בְּנֵי יַעֲקָן (order reversed)",
+"to": [
+"Num.33.16a"
+]
+},
+{
+"ref": "Num.33.33",
+"type": "repetition",
+"note": "חֹר הַגִּדְגָּד … יָטְבָתָה",
+"to": [
+"Num.33.16a"
+]
+},
+{
+"ref": "Num.20.28",
+"type": "callback",
+"note": "Aaron dies and Eleazar succeeds (there on Mount Hor)",
+"to": [
+"Num.20.27a"
+]
+}
+],
+"divergence": "SP is reported to give a longer itinerary at 10:6-7 harmonized with Num 33 (unverified).",
+"metaCandidate": "Wilderness station identifications (Jotbathah, Moserah)",
+"flag": {
+"reason": "Speaker shift: third-person narrative inserted into Moses' first-person speech; Aaron's death at Moserah vs Mount Hor (Num 20:28; 33:38) and reversed station order vs Num 33:31-33."
+},
+"keyTerms": [
+{
+"lemma": "נָסַע",
+"gloss": "journey"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "כִּהֵן",
+"gloss": "serve as priest"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Deut.10.6a -> Num.33.31: מוֹסֵרוֹת"
+]
+},
+{
+"id": "Deut.10.8a",
+"ref": "Deut.10.8",
+"end": "Deut.10.9",
+"heb": "בָּעֵת הַהִוא הִבְדִּיל יְהוָה אֶת־שֵׁבֶט הַלֵּוִי לָשֵׂאת אֶת־אֲרוֹן בְּרִית־יְהוָה … יְהוָה הוּא נַחֲלָתוֹ כַּאֲשֶׁר דִּבֶּר יְהוָה אֱלֹהֶיךָ לוֹ",
+"gloss": "At that time YHWH separated the tribe of Levi to carry the ark of the covenant of YHWH … YHWH is his inheritance, as YHWH your God spoke to him",
+"claim": "Moses tells Israel that at that time YHWH set apart the tribe of Levi to carry the ark of YHWH's covenant, to stand before YHWH to serve him and to bless in his name to this day, and that therefore Levi has no portion or inheritance with his brothers, YHWH being his inheritance as he promised.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "aetiological statement",
+"criterion": "temporal ba'et hahi' + qatal with purpose infinitives; 'al ken"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "לָשֵׂאת אֶת־אֲרוֹן … לַעֲמֹד לִפְנֵי יְהוָה לְשָׁרְתוֹ וּלְבָרֵךְ בִּשְׁמוֹ",
+"gloss": "to carry the ark … to stand before YHWH to serve him and to bless in his name",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Num.18.20",
+"type": "back_reference",
+"note": "אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ",
+"to": [
+"Num.18.19a"
+]
+},
+{
+"ref": "Deut.18.2",
+"type": "repetition",
+"note": "יְהוָה הוּא נַחֲלָתוֹ כַּאֲשֶׁר דִּבֶּר־לוֹ",
+"to": [
+"Deut.18.1a"
+]
+}
+],
+"flag": {
+"reason": "Speaker uncertain: whether Moses resumes here after the narrator's itinerary in 10:6-7 ('YHWH your God' suggests Moses)."
+},
+"keyTerms": [
+{
+"lemma": "הִבְדִּיל",
+"gloss": "set apart"
+},
+{
+"lemma": "אָרוֹן",
+"gloss": "ark"
+},
+{
+"lemma": "בֵּרַךְ",
+"gloss": "bless"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Deut.10.10a",
+"ref": "Deut.10.10",
+"end": "Deut.10.11",
+"heb": "וְאָנֹכִי עָמַדְתִּי בָהָר … וַיִּשְׁמַע יְהוָה אֵלַי גַּם בַּפַּעַם הַהִוא לֹא־אָבָה יְהוָה הַשְׁחִיתֶךָ … קוּם לֵךְ לְמַסַּע לִפְנֵי הָעָם",
+"gloss": "And I stood on the mountain … and YHWH listened to me also that time; YHWH was not willing to destroy you … Arise, go for the journey before the people",
+"claim": "Moses tells Israel that he stayed on the mountain forty days and nights as before, that YHWH listened to him again and was unwilling to destroy them, and that YHWH told him to set out leading the people so they could enter and possess the land he swore to their fathers.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "retrospective narrative with quoted divine command",
+"criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (va'omar/vanissa'); fronted we'anokhi"
+},
+"setting": "Horeb (recalled)",
+"links": [
+{
+"ref": "Deut.9.19",
+"type": "repetition",
+"note": "וַיִּשְׁמַע יְהוָה אֵלַי גַּם בַּפַּעַם הַהִוא",
+"to": [
+"Deut.9.18a"
+]
+},
+{
+"ref": "Exod.33.1",
+"type": "repetition",
+"note": "לֵךְ עֲלֵה … אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "שִׁחֵת",
+"gloss": "destroy"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+}
+]
+},
+{
+"id": "Deut.10.12a",
+"ref": "Deut.10.12",
+"end": "Deut.10.13",
+"heb": "מָה יְהוָה אֱלֹהֶיךָ שֹׁאֵל מֵעִמָּךְ כִּי אִם־לְיִרְאָה … לָלֶכֶת בְּכָל־דְּרָכָיו וּלְאַהֲבָה אֹתוֹ … לְטוֹב לָךְ",
+"gloss": "What is YHWH your God asking from you except to fear … to walk in all his ways and to love him … for good to you",
+"claim": "Moses tells Israel that what YHWH asks of them is only to fear him, walk in all his ways, love him, serve him with all heart and soul and keep his commandments and statutes, for their own good.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "rhetorical question summarizing obligation",
+"criterion": "we'attah + vocative; mah … ki 'im with infinitive series"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְטוֹב לָךְ",
+"gloss": "for good to you",
+"class": "purpose",
+"who": "YHWH (aim of the requirements)"
+}
+],
+"priority": {
+"heb": "מָה יְהוָה אֱלֹהֶיךָ שֹׁאֵל מֵעִמָּךְ כִּי אִם־לְיִרְאָה",
+"note": "the text presents these requirements as the whole of what YHWH asks ('what … except')",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Mic.6.8",
+"type": "formula",
+"note": "וּמָה־יְהוָה דּוֹרֵשׁ מִמְּךָ כִּי אִם",
+"to": [
+"Mic.6.6a"
+]
+},
+{
+"ref": "Deut.6.24",
+"type": "repetition",
+"note": "לְטוֹב לָנוּ",
+"to": [
+"Deut.6.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "way"
+}
+]
+},
+{
+"id": "Deut.10.14a",
+"ref": "Deut.10.14",
+"end": "Deut.10.15",
+"heb": "הֵן לַיהוָה אֱלֹהֶיךָ הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמָיִם הָאָרֶץ וְכָל־אֲשֶׁר־בָּהּ רַק בַּאֲבֹתֶיךָ חָשַׁק יְהוָה",
+"gloss": "Behold, to YHWH your God belong the heavens and the heavens of the heavens, the earth and all that is in it; only on your fathers YHWH set his desire",
+"claim": "Moses tells Israel that heaven, the highest heaven, the earth and all in it belong to YHWH, yet YHWH set his desire on their fathers alone to love them and chose their descendants, Israel, from all peoples, as is the case today.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymnic assertion",
+"criterion": "presentative hen with verbless clause; contrastive raq + qatal"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"priority": {
+"heb": "רַק בַּאֲבֹתֶיךָ … בָּכֶם מִכָּל־הָעַמִּים",
+"note": "YHWH, owner of all, singled out Israel's fathers and Israel out of all peoples",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "1Kgs.8.27",
+"type": "repetition",
+"note": "הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמַיִם",
+"to": [
+"1Kgs.8.27a"
+]
+},
+{
+"ref": "Deut.7.7",
+"type": "repetition",
+"note": "חָשַׁק יְהוָה",
+"to": [
+"Deut.7.7a"
+]
+},
+{
+"ref": "Deut.4.37",
+"type": "repetition",
+"note": "וַיִּבְחַר בְּזַרְעוֹ אַחֲרָיו",
+"to": [
+"Deut.4.37a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַיִם",
+"gloss": "heaven"
+},
+{
+"lemma": "חָשַׁק",
+"gloss": "set desire"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+}
+]
+},
+{
+"id": "Deut.10.16a",
+"ref": "Deut.10.16",
+"end": "Deut.10.16",
+"heb": "וּמַלְתֶּם אֵת עָרְלַת לְבַבְכֶם וְעָרְפְּכֶם לֹא תַקְשׁוּ עוֹד",
+"gloss": "And you shall circumcise the foreskin of your heart, and your neck you shall not stiffen any longer",
+"claim": "Moses commands Israel to circumcise the foreskin of their heart and to stiffen their neck no longer.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic command (figurative)",
+"criterion": "weqatal command + lo' + yiqtol"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Jer.4.4",
+"type": "repetition",
+"note": "וְהָסִרוּ עָרְלוֹת לְבַבְכֶם",
+"to": [
+"Jer.4.3a"
+]
+},
+{
+"ref": "Deut.30.6",
+"type": "repetition",
+"note": "וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ",
+"to": [
+"Deut.30.6a"
+]
+},
+{
+"ref": "Deut.9.6",
+"type": "repetition",
+"note": "עַם־קְשֵׁה־עֹרֶף",
+"to": [
+"Deut.9.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+},
+{
+"lemma": "עָרְלָה",
+"gloss": "foreskin"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "עֹרֶף",
+"gloss": "neck"
+}
+]
+},
+{
+"id": "Deut.10.17a",
+"ref": "Deut.10.17",
+"end": "Deut.10.18",
+"heb": "כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהֵי הָאֱלֹהִים וַאֲדֹנֵי הָאֲדֹנִים הָאֵל הַגָּדֹל הַגִּבֹּר וְהַנּוֹרָא אֲשֶׁר לֹא־יִשָּׂא פָנִים",
+"gloss": "For YHWH your God, he is God of the gods and Lord of the lords, the great, the mighty and the fearful God, who does not lift faces",
+"claim": "Moses grounds his command in the assertion that YHWH their God is God of gods and Lord of lords, the great, mighty and fearful God who shows no partiality and takes no bribe, executes justice for orphan and widow, and loves the sojourner, giving him food and clothing.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymnic motive clause",
+"criterion": "ki + verbless clause with superlative construct chains and participles"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהֵי הָאֱלֹהִים",
+"gloss": "for YHWH your God is God of the gods",
+"class": "causal",
+"who": "Moses (ground of the commands in 10:16)"
+}
+],
+"priority": {
+"heb": "אֱלֹהֵי הָאֱלֹהִים וַאֲדֹנֵי הָאֲדֹנִים",
+"note": "superlative construct: YHWH is supreme over all gods and lords",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Ps.136.2",
+"type": "repetition",
+"note": "לֵאלֹהֵי הָאֱלֹהִים … לַאֲדֹנֵי הָאֲדֹנִים",
+"to": [
+"Ps.136.1a"
+]
+},
+{
+"ref": "Neh.9.32",
+"type": "repetition",
+"note": "הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא",
+"to": [
+"Neh.9.32a"
+]
+},
+{
+"ref": "Deut.1.17",
+"type": "callback",
+"note": "impartiality: לֹא תַכִּירוּ פָנִים / לֹא־יִשָּׂא פָנִים",
+"to": [
+"Deut.1.16a"
+]
+}
+],
+"metaCandidate": "Royal ideology of care for orphan and widow (Laws of Hammurabi epilogue; Ugaritic Aqhat; Egyptian 'Eloquent Peasant')",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "The LH epilogue (xlvii 59-62) states the purpose 'that the strong may not oppress the weak, to provide justice for the orphan and the widow', corroborating the ideology of protecting these groups; it is attributed to the king rather than to the deity.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "In Aqhat Danel sits at the gate judging the cause of the widow and the case of the orphan (KTU 1.17 V 6-8), corroborating the same ideal in Late Bronze Canaanite literature.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+},
+{
+"key": "egyptian_instructions",
+"relation": "corroborates",
+"note": "The Eloquent Peasant addresses the official Rensi as 'father of the orphan, husband of the widow', and Amenemope (ch. 20) forbids accepting bribes in court, corroborating the ideals of care for the vulnerable and incorruptibility in Egyptian literature.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian wisdom instructions (Amenemope, Merikare, Ptahhotep, Eloquent Peasant)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵל",
+"gloss": "God"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+},
+{
+"lemma": "אַלְמָנָה",
+"gloss": "widow"
+}
+]
+},
+{
+"id": "Deut.10.19a",
+"ref": "Deut.10.19",
+"end": "Deut.10.19",
+"heb": "וַאֲהַבְתֶּם אֶת־הַגֵּר כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "And you shall love the sojourner, for sojourners you were in the land of Egypt",
+"claim": "Moses commands Israel to love the sojourner, because they themselves were sojourners in Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command with motive clause",
+"criterion": "weqatal command with ki motive"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "for you were sojourners in the land of Egypt",
+"class": "causal",
+"who": "Moses (ground of the command)"
+}
+],
+"links": [
+{
+"ref": "Exod.22.20",
+"type": "repetition",
+"note": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"to": [
+"Exod.22.20a"
+]
+},
+{
+"ref": "Lev.19.34",
+"type": "repetition",
+"note": "וְאָהַבְתָּ לוֹ כָּמוֹךָ כִּי־גֵרִים הֱיִיתֶם",
+"to": [
+"Lev.19.33a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "גֵּר",
+"gloss": "sojourner"
+}
+]
+},
+{
+"id": "Deut.10.20a",
+"ref": "Deut.10.20",
+"end": "Deut.10.22",
+"heb": "אֶת־יְהוָה אֱלֹהֶיךָ תִּירָא … הוּא תְהִלָּתְךָ … בְּשִׁבְעִים נֶפֶשׁ יָרְדוּ אֲבֹתֶיךָ מִצְרָיְמָהּ וְעַתָּה שָׂמְךָ יְהוָה … כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב",
+"gloss": "YHWH your God you shall fear … he is your praise … With seventy persons your fathers went down to Egypt, and now YHWH has made you like the stars of the heavens for multitude",
+"claim": "Moses commands Israel to fear YHWH, serve him, cling to him and swear by his name, declaring that he is their praise and their God who did the great and fearful things they saw, and that their fathers went down to Egypt seventy persons and YHWH has made them as numerous as the stars of heaven.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "apodictic commands with hymnic grounding",
+"criterion": "fronted objects with yiqtol commands; verbless hu' clauses; contrast be-shiv'im … we'attah"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.6.13",
+"type": "repetition",
+"note": "אֶת־יְהוָה אֱלֹהֶיךָ תִּירָא … וּבִשְׁמוֹ תִּשָּׁבֵעַ",
+"to": [
+"Deut.6.13a"
+]
+},
+{
+"ref": "Gen.46.27",
+"type": "back_reference",
+"note": "שִׁבְעִים souls who came to Egypt",
+"to": [
+"Gen.46.26a"
+]
+},
+{
+"ref": "Exod.1.5",
+"type": "back_reference",
+"note": "שִׁבְעִים נָפֶשׁ",
+"to": [
+"Exod.1.1a"
+]
+},
+{
+"ref": "Deut.1.10",
+"type": "repetition",
+"note": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב",
+"to": [
+"Deut.1.9a"
+]
+}
+],
+"divergence": "The LXX is reported to read 75 persons in Gen 46:27 and Exod 1:5 (unverified); MT here reads seventy.",
+"metaCandidate": "Population estimates for Iron Age Israel (archaeological demography)",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+},
+{
+"lemma": "תְּהִלָּה",
+"gloss": "praise"
+},
+{
+"lemma": "כּוֹכָב",
+"gloss": "star"
+}
+]
+},
+{
+"id": "Deut.11.1a",
+"ref": "Deut.11.1",
+"end": "Deut.11.1",
+"heb": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ וְשָׁמַרְתָּ מִשְׁמַרְתּוֹ וְחֻקֹּתָיו וּמִשְׁפָּטָיו וּמִצְוֺתָיו כָּל־הַיָּמִים",
+"gloss": "And you shall love YHWH your God and keep his charge and his statutes and his judgments and his commandments all the days",
+"claim": "Moses commands Israel to love YHWH and keep his charge, statutes, judgments and commandments always.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "weqatal commands"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.6.5",
+"type": "repetition",
+"note": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ",
+"to": [
+"Deut.6.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "charge"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "Deut.11.2a",
+"ref": "Deut.11.2",
+"end": "Deut.11.7",
+"heb": "כִּי לֹא אֶת־בְּנֵיכֶם אֲשֶׁר לֹא־יָדְעוּ … אֶת־מוּסַר יְהוָה … אֲשֶׁר פָּצְתָה הָאָרֶץ אֶת־פִּיהָ וַתִּבְלָעֵם … כִּי עֵינֵיכֶם הָרֹאֹת",
+"gloss": "for not with your sons who did not know … the discipline of YHWH … when the earth opened its mouth and swallowed them … for your eyes are the ones seeing",
+"claim": "Moses tells the present generation to know that it was they, not their children, who saw YHWH's discipline: his greatness and strong hand, his signs and deeds against Pharaoh and Egypt, how he overwhelmed Egypt's army, horses and chariots with the Red Sea waters, what he did for them in the wilderness, and how the earth swallowed Dathan and Abiram sons of Eliab with their households and tents in the midst of Israel.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (present generation)",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "paraenetic recital of witnessed acts",
+"criterion": "weqatal wida'tem with long series of 'et/'asher object clauses; closing ki-clause"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Exod.14.28",
+"type": "back_reference",
+"note": "waters cover chariots and horsemen",
+"to": [
+"Exod.14.26a"
+]
+},
+{
+"ref": "Exod.15.4",
+"type": "callback",
+"note": "יַם־סוּף and Pharaoh's army",
+"to": [
+"Exod.15.4a"
+]
+},
+{
+"ref": "Num.16.32",
+"type": "repetition",
+"note": "וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע אֹתָם וְאֶת־בָּתֵּיהֶם",
+"to": [
+"Num.16.31a"
+]
+},
+{
+"ref": "Deut.4.3",
+"type": "formula",
+"note": "עֵינֵיכֶם הָרֹאֹת",
+"to": [
+"Deut.4.3a"
+]
+}
+],
+"metaCandidate": "Egyptian chariotry (New Kingdom); Egyptian records bearing on an exodus (none direct)",
+"flag": {
+"reason": "Anacoluthon in 11:2: 'not with your children' lacks an explicit main verb; the list of objects runs to v.7. Korah is not named alongside Dathan and Abiram."
+},
+"keyTerms": [
+{
+"lemma": "מוּסָר",
+"gloss": "discipline"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "פָּצָה",
+"gloss": "open"
+}
+]
+},
+{
+"id": "Deut.11.8a",
+"ref": "Deut.11.8",
+"end": "Deut.11.9",
+"heb": "וּשְׁמַרְתֶּם אֶת־כָּל־הַמִּצְוָה … לְמַעַן תֶּחֶזְקוּ וּבָאתֶם וִירִשְׁתֶּם … וּלְמַעַן תַּאֲרִיכוּ יָמִים עַל־הָאֲדָמָה",
+"gloss": "And you shall keep all the commandment … in order that you may be strong and go in and possess … and in order that you may prolong days on the ground",
+"claim": "Moses commands Israel to keep all the commandment, so that they may be strong and enter and possess the land, and live long on the land YHWH swore to give their fathers and their descendants, a land flowing with milk and honey.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "paraenetic command with purpose clauses",
+"criterion": "weqatal command with double lema'an"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֶּחֶזְקוּ … וּלְמַעַן תַּאֲרִיכוּ יָמִים",
+"gloss": "so that you may be strong … and so that you prolong days",
+"class": "purpose",
+"who": "Israel (aim of obedience)"
+}
+],
+"links": [
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "אֶרֶץ זָבַת חָלָב וּדְבָשׁ",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+}
+]
+},
+{
+"id": "Deut.11.10a",
+"ref": "Deut.11.10",
+"end": "Deut.11.12",
+"heb": "לֹא כְאֶרֶץ מִצְרַיִם הִוא … וְהִשְׁקִיתָ בְרַגְלְךָ כְּגַן הַיָּרָק … לִמְטַר הַשָּׁמַיִם תִּשְׁתֶּה־מָּיִם אֶרֶץ אֲשֶׁר־יְהוָה אֱלֹהֶיךָ דֹּרֵשׁ אֹתָהּ תָּמִיד",
+"gloss": "it is not like the land of Egypt … and you watered with your foot like a garden of vegetables … by the rain of the heavens it drinks water; a land which YHWH your God seeks out continually",
+"claim": "Moses tells Israel that the land they are entering is unlike Egypt, where seed was sown and watered by foot like a vegetable garden; it is a land of hills and valleys that drinks rain from heaven, a land YHWH their God cares for, his eyes on it continually from the beginning to the end of the year.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"reality",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "descriptive contrast",
+"criterion": "ki + verbless negative comparison lo' ke-; appositional 'erets clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"metaCandidate": "Egyptian Nile irrigation (basin irrigation, shaduf, foot-operated channels) vs rain-fed agriculture of the Levantine highlands; Gezer Calendar",
+"flag": {
+"reason": "וְהִשְׁקִיתָ בְרַגְלְךָ is obscure: watering by foot-worked device, by opening channels with the foot, or by carrying water on foot."
+},
+"meta": [
+{
+"key": "gezer_calendar",
+"relation": "silent",
+"note": "The Gezer Calendar records a Levantine agricultural cycle of sowing, harvest and vintage keyed to the seasons, consistent with rain-fed farming, but it neither mentions rainfall nor compares Egypt; it is context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Gezer Calendar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "שָׁקָה",
+"gloss": "water"
+},
+{
+"lemma": "גַּן",
+"gloss": "garden"
+}
+]
+},
+{
+"id": "Deut.11.13a",
+"ref": "Deut.11.13",
+"end": "Deut.11.15",
+"heb": "אִם־שָׁמֹעַ תִּשְׁמְעוּ אֶל־מִצְוֺתַי … וְנָתַתִּי מְטַר־אַרְצְכֶם בְּעִתּוֹ יוֹרֶה וּמַלְקוֹשׁ … וְנָתַתִּי עֵשֶׂב בְּשָׂדְךָ",
+"gloss": "If you surely listen to my commandments … then I will give the rain of your land in its season, early rain and late rain … and I will give grass in your field",
+"claim": "The speech declares in the first person that if Israel faithfully listens to 'my commandments', loving and serving YHWH with all heart and soul, 'I' will give the land its rain in season, early and late, so they gather grain, wine and oil, and grass for their livestock, and they will eat and be satisfied.",
+"speaker": {
+"type": "god",
+"name": "YHWH (first-person voice within Moses' address)",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"law",
+"reality"
+],
+"form": {
+"label": "conditional blessing",
+"criterion": "wehayah 'im + infinitive absolute protasis with first-person weqatal apodosis"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "אִם־שָׁמֹעַ תִּשְׁמְעוּ אֶל־מִצְוֺתַי",
+"gloss": "if you surely listen to my commandments",
+"class": "causal",
+"who": "YHWH (condition for giving rain)"
+}
+],
+"links": [
+{
+"ref": "Lev.26.4",
+"type": "repetition",
+"note": "וְנָתַתִּי גִשְׁמֵיכֶם בְּעִתָּם",
+"to": [
+"Lev.26.3a"
+]
+},
+{
+"ref": "Jer.5.24",
+"type": "repetition",
+"note": "יֹרֶה וּמַלְקוֹשׁ בְּעִתּוֹ",
+"to": [
+"Jer.5.23a"
+]
+},
+{
+"ref": "Deut.6.11",
+"type": "formula",
+"note": "וְאָכַלְתָּ וְשָׂבָעְתָּ",
+"to": [
+"Deut.6.10a"
+]
+}
+],
+"divergence": "SP and LXX are reported to read third person ('he will give', 'his commandments') in 11:13-15 (unverified).",
+"metaCandidate": "Levantine rainfall regime (early rains Oct-Nov, late rains Mar-Apr); Gezer Calendar; Ugaritic Baal texts on rain",
+"flag": {
+"reason": "Speaker: first-person divine forms (מִצְוֺתַי, וְנָתַתִּי) inside Moses' address with 'YHWH your God' in the third person in v.13; class 'causal' used for a conditional."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "The Baal Cycle states that Baal will give his rain in its season (KTU 1.4 V 6-9), corroborating the motif of a deity granting seasonal rain in the Levant; here attributed to Baal, so the parallel is of motif.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+},
+{
+"key": "gezer_calendar",
+"relation": "silent",
+"note": "The Gezer Calendar's months of ingathering, sowing and harvest reflect the seasonal agricultural cycle presupposed by early and late rains, but it records nothing about rain or its divine source; context only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Gezer Calendar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "יוֹרֶה",
+"gloss": "early rain"
+},
+{
+"lemma": "מַלְקוֹשׁ",
+"gloss": "late rain"
+},
+{
+"lemma": "דָּגָן",
+"gloss": "grain"
+}
+]
+},
+{
+"id": "Deut.11.16a",
+"ref": "Deut.11.16",
+"end": "Deut.11.17",
+"heb": "הִשָּׁמְרוּ לָכֶם פֶּן יִפְתֶּה לְבַבְכֶם … וְחָרָה אַף־יְהוָה בָּכֶם וְעָצַר אֶת־הַשָּׁמַיִם וְלֹא־יִהְיֶה מָטָר",
+"gloss": "Guard yourselves lest your heart be enticed … and the anger of YHWH burn against you and he shut up the heavens and there be no rain",
+"claim": "Moses warns Israel not to be enticed to turn and serve other gods, lest YHWH's anger burn, he shut up the heavens so there is no rain and the ground yields no produce, and they perish quickly from the good land.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apodictic warning with threatened consequence",
+"criterion": "hishameru lakhem pen + weqatal consequence chain"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "1Kgs.8.35",
+"type": "repetition",
+"note": "בְּהֵעָצֵר שָׁמַיִם וְלֹא־יִהְיֶה מָטָר",
+"to": [
+"1Kgs.8.35a"
+]
+},
+{
+"ref": "Lev.26.20",
+"type": "callback",
+"note": "וְלֹא־תִתֵּן אַרְצְכֶם אֶת־יְבוּלָהּ",
+"to": [
+"Lev.26.18a"
+]
+}
+],
+"metaCandidate": "Drought records in the ANE; Baal as rain-giver in Ugaritic texts",
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "corroborates",
+"note": "In Aqhat Danel invokes seven or eight years in which Baal fails, without dew or rain (KTU 1.19 I 42-46), and Baal's death entails drought, corroborating the motif of divinely withheld rain; the parallel is of motif only.",
+"basis": "direct",
+"uncertain": false,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּתָה",
+"gloss": "entice"
+},
+{
+"lemma": "עָצַר",
+"gloss": "shut up"
+},
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+},
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+}
+]
+},
+{
+"id": "Deut.11.18a",
+"ref": "Deut.11.18",
+"end": "Deut.11.21",
+"heb": "וְשַׂמְתֶּם אֶת־דְּבָרַי אֵלֶּה עַל־לְבַבְכֶם … וּכְתַבְתָּם עַל־מְזוּזוֹת בֵּיתֶךָ … לְמַעַן יִרְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם",
+"gloss": "And you shall put these my words on your heart … and you shall write them on the doorposts of your house … in order that your days and the days of your sons may be many",
+"claim": "Moses commands Israel to set these words of his on heart and soul, bind them as a sign on the hand and frontlets between the eyes, teach them to their children speaking of them at all times, and write them on doorposts and gates, so that their days and their children's days may be many on the land sworn to their fathers, like the days of the heavens over the earth.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "apodictic commands with purpose clause",
+"criterion": "weqatal chain wesamtem … uqshartem … welimmadtem … ukhtavtam + lema'an"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִרְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם",
+"gloss": "so that your days and the days of your sons may multiply",
+"class": "purpose",
+"who": "Israel (aim of keeping the words)"
+}
+],
+"links": [
+{
+"ref": "Deut.6.6",
+"type": "repetition",
+"note": "words on the heart",
+"to": [
+"Deut.6.6a"
+]
+},
+{
+"ref": "Deut.6.8",
+"type": "repetition",
+"note": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ",
+"to": [
+"Deut.6.6a"
+]
+},
+{
+"ref": "Deut.6.9",
+"type": "repetition",
+"note": "וּכְתַבְתָּם עַל־מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ",
+"to": [
+"Deut.6.6a"
+]
+},
+{
+"ref": "Ps.89.30",
+"type": "formula",
+"note": "כִּימֵי שָׁמָיִם",
+"to": [
+"Ps.89.29a"
+]
+}
+],
+"metaCandidate": "Qumran tefillin and mezuzot containing Deut 11:13-21",
+"flag": {
+"reason": "דְּבָרַי ('my words') may be Moses' or YHWH's words."
+},
+"meta": [
+{
+"key": "nash_qumran_phylacteries",
+"relation": "corroborates",
+"note": "Qumran tefillin and mezuzot contain Deut 11:13-21 (e.g. 4Q128-4Q129, 8Q3), directly attesting the literal practice of binding and inscribing these words in the late Second Temple period.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nash Papyrus and Qumran tefillin and mezuzot",
+"tier": 5
+}
+],
+"keyTerms": [
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "מְזוּזָה",
+"gloss": "doorpost"
+},
+{
+"lemma": "לִמֵּד",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "Deut.11.22a",
+"ref": "Deut.11.22",
+"end": "Deut.11.25",
+"heb": "כִּי אִם־שָׁמֹר תִּשְׁמְרוּן … וְהוֹרִישׁ יְהוָה אֶת־כָּל־הַגּוֹיִם … כָּל־הַמָּקוֹם אֲשֶׁר תִּדְרֹךְ כַּף־רַגְלְכֶם בּוֹ לָכֶם יִהְיֶה",
+"gloss": "For if you surely keep … then YHWH will dispossess all these nations … every place on which the sole of your foot treads shall be yours",
+"claim": "Moses promises that if Israel keeps all this commandment, loving YHWH, walking in his ways and clinging to him, YHWH will dispossess all these nations greater and mightier than they; every place they tread will be theirs, from the wilderness and Lebanon, from the Euphrates to the western sea, and no one will stand before them, for YHWH will put dread of them on all the land as he promised.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "conditional promise",
+"criterion": "ki 'im + infinitive absolute protasis with weqatal apodosis and boundary list"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אִם־שָׁמֹר תִּשְׁמְרוּן",
+"gloss": "for if you surely keep",
+"class": "causal",
+"who": "YHWH (condition for dispossessing the nations)"
+}
+],
+"priority": {
+"heb": "גּוֹיִם גְּדֹלִים וַעֲצֻמִים מִכֶּם",
+"note": "nations greater and mightier than Israel",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Josh.1.3",
+"type": "fulfillment",
+"note": "כָּל־מָקוֹם אֲשֶׁר תִּדְרֹךְ כַּף־רַגְלְכֶם בּוֹ לָכֶם נְתַתִּיו",
+"to": [
+"Josh.1.3a"
+]
+},
+{
+"ref": "Josh.1.4",
+"type": "repetition",
+"note": "מֵהַמִּדְבָּר וְהַלְּבָנוֹן … עַד־הַנָּהָר הַגָּדוֹל נְהַר־פְּרָת … וְעַד־הַיָּם הַגָּדוֹל",
+"to": [
+"Josh.1.3a"
+]
+},
+{
+"ref": "Deut.2.25",
+"type": "back_reference",
+"note": "פַּחְדְּךָ … 'as he spoke to you'",
+"to": [
+"Deut.2.24a"
+]
+},
+{
+"ref": "Deut.1.7",
+"type": "repetition",
+"note": "נְהַר־פְּרָת and Lebanon",
+"to": [
+"Deut.1.6a"
+]
+}
+],
+"metaCandidate": "Euphrates as boundary in Egyptian and Assyrian geography ('Beyond the River'); extent of Iron Age Israelite territory",
+"flag": {
+"reason": "'Causal' class used for a conditional protasis."
+},
+"meta": [
+{
+"key": "assyrian_royal_inscriptions",
+"relation": "silent",
+"note": "Assyrian inscriptions use the Euphrates as the boundary of the west ('Beyond the River', ebir nari) and name Lebanon and the Upper/Western Sea, attesting the geographical terms; they show the area between the Euphrates and the sea divided among many kingdoms and give no evidence of Israelite rule reaching the Euphrates.",
+"basis": "direct",
+"uncertain": false,
+"name": "Neo-Assyrian royal inscriptions, annals and reliefs",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "dispossess"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "פַּחַד",
+"gloss": "dread"
+}
+]
+},
+{
+"id": "Deut.11.26a",
+"ref": "Deut.11.26",
+"end": "Deut.11.28",
+"heb": "רְאֵה אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה אֶת־הַבְּרָכָה אֲשֶׁר תִּשְׁמְעוּ … וְהַקְּלָלָה אִם־לֹא תִשְׁמְעוּ",
+"gloss": "See, I am setting before you today blessing and curse: the blessing, if you listen … and the curse, if you do not listen",
+"claim": "Moses declares that he sets before Israel today a blessing and a curse: the blessing if they obey YHWH's commandments he commands today, and the curse if they do not obey but turn from the way to follow other gods they have not known.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "blessing and curse formula",
+"criterion": "re'eh + participle noten with paired 'asher/'im conditional clauses"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.30.1",
+"type": "repetition",
+"note": "הַבְּרָכָה וְהַקְּלָלָה אֲשֶׁר נָתַתִּי לְפָנֶיךָ",
+"to": [
+"Deut.30.1a"
+]
+},
+{
+"ref": "Deut.30.19",
+"type": "repetition",
+"note": "הַבְּרָכָה וְהַקְּלָלָה נָתַתִּי לְפָנֶיךָ",
+"to": [
+"Deut.30.19a"
+]
+}
+],
+"metaCandidate": "Blessing and curse sections of ANE treaties and law collections (Hittite treaties; Esarhaddon's Succession Treaty; Laws of Hammurabi epilogue)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "The LH epilogue sets blessings for a ruler who heeds the laws against curses for one who disregards them, corroborating the blessing-and-curse sanction form; the parallel is of form.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties close with curses for breach and blessings for observance invoked from the witnessing gods, corroborating the paired blessing-and-curse form in Late Bronze treaties.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+},
+{
+"key": "esarhaddon_succession_treaty",
+"relation": "corroborates",
+"note": "SAA 2 6 sanctions its stipulations with extensive curses, corroborating the sanction form in seventh-century treaties; it has almost no blessing section, unlike Deut 11:26-28 and the Hittite treaties.",
+"basis": "direct",
+"uncertain": false,
+"name": "Esarhaddon's Succession Treaty (Vassal Treaties of Esarhaddon, SAA 2 6)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "קְלָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Deut.11.29a",
+"ref": "Deut.11.29",
+"end": "Deut.11.30",
+"heb": "וְנָתַתָּה אֶת־הַבְּרָכָה עַל־הַר גְּרִזִים וְאֶת־הַקְּלָלָה עַל־הַר עֵיבָל … מוּל הַגִּלְגָּל אֵצֶל אֵלוֹנֵי מֹרֶה",
+"gloss": "then you shall set the blessing on Mount Gerizim and the curse on Mount Ebal … opposite the Gilgal, beside the oaks of Moreh",
+"claim": "Moses commands that when YHWH brings Israel into the land they are to set the blessing on Mount Gerizim and the curse on Mount Ebal, which he locates beyond the Jordan westward, in the land of the Canaanites in the Arabah, opposite Gilgal, beside the oaks of Moreh.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "ritual prescription with geographical note",
+"criterion": "wehayah ki temporal protasis + weqatal command; rhetorical halo' with locative list"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.27.12",
+"type": "fulfillment",
+"note": "blessing on Gerizim, curse on Ebal (prescribed in detail)",
+"to": [
+"Deut.27.11a"
+]
+},
+{
+"ref": "Josh.8.33",
+"type": "fulfillment",
+"note": "מוּל הַר־גְּרִזִים … מוּל הַר־עֵיבָל",
+"to": [
+"Josh.8.33a"
+]
+},
+{
+"ref": "Gen.12.6",
+"type": "callback",
+"note": "אֵלוֹן מוֹרֶה",
+"to": [
+"Gen.12.6a"
+]
+}
+],
+"divergence": "SP is reported to add 'opposite Shechem' (מול שכם) in 11:30 (unverified).",
+"metaCandidate": "Mount Ebal site (Zertal excavation) and Mount Gerizim sanctuary; Shechem (Tell Balata)",
+"flag": {
+"reason": "Location 'opposite the Gilgal' and 'in the Arabah' is geographically difficult relative to Gerizim/Ebal; which Gilgal is meant is unclear."
+},
+"meta": [
+{
+"key": "tell_balata_shechem",
+"relation": "corroborates",
+"note": "Tell Balata lies in the pass between Mount Gerizim and Mount Ebal and was a major Middle and Late Bronze city (Shechem of the Amarna letters, ruled by Lab'ayu), corroborating the geography of the two mountains framing Shechem; the location 'opposite Gilgal' and 'in the Arabah' is not illuminated by the site.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tell Balata (Shechem)",
+"tier": 2
+},
+{
+"key": "mount_ebal",
+"relation": "corroborates",
+"note": "Zertal's excavation on Mount Ebal uncovered an Iron I (twelfth-century) stone structure with burnt animal bones that he interpreted as an Israelite altar; others interpret it as a watchtower or farmstead, and the recent 'curse tablet' claim is widely disputed, so any corroboration is inferential and contested.",
+"basis": "inference",
+"uncertain": true,
+"name": "Mount Ebal site (Zertal)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+},
+{
+"lemma": "קְלָלָה",
+"gloss": "curse"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Deut.11.31a",
+"ref": "Deut.11.31",
+"end": "Deut.11.32",
+"heb": "כִּי אַתֶּם עֹבְרִים אֶת־הַיַּרְדֵּן … וּשְׁמַרְתֶּם לַעֲשׂוֹת אֵת כָּל־הַחֻקִּים וְאֶת־הַמִּשְׁפָּטִים אֲשֶׁר אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם",
+"gloss": "For you are crossing the Jordan … and you shall keep to do all the statutes and the judgments which I am setting before you today",
+"claim": "Moses tells Israel that they are crossing the Jordan to possess the land YHWH gives them and will dwell in it, and commands them to keep and do all the statutes and judgments he sets before them today.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "paraenetic transition (summary command)",
+"criterion": "ki + participle; weqatal command with relative clause referring to the speaker's present giving"
+},
+"setting": "Transjordan, land of Moab, fortieth year (Deut 1:3-5); Moses' address",
+"links": [
+{
+"ref": "Deut.12.1",
+"type": "formula",
+"note": "אֵלֶּה הַחֻקִּים וְהַמִּשְׁפָּטִים אֲשֶׁר תִּשְׁמְרוּן לַעֲשׂוֹת",
+"to": [
+"Deut.12.1a"
+]
+},
+{
+"ref": "Deut.4.8",
+"type": "repetition",
+"note": "אֲשֶׁר אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם",
+"to": [
+"Deut.4.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָבַר",
+"gloss": "cross"
+},
+{
+"lemma": "יָרַשׁ",
+"gloss": "possess"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Deut.12.1a",
+"ref": "Deut.12.1",
+"end": "Deut.12.1",
+"heb": "אֵלֶּה הַחֻקִּים וְהַמִּשְׁפָּטִים אֲשֶׁר תִּשְׁמְרוּן לַעֲשׂוֹת בָּאָרֶץ אֲשֶׁר נָתַן יְהוָה אֱלֹהֵי אֲבֹתֶיךָ לְךָ לְרִשְׁתָּהּ",
+"gloss": "These are the statutes and the judgments which you shall keep to do in the land which YHWH the God of your fathers gave to you to possess it",
+"claim": "Moses states that what follows are the statutes and judgments Israel is to keep in the land YHWH, God of their fathers, has given them, for all the days they live on the ground.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "heading",
+"criterion": "demonstrative verbless clause 'elleh ...' introducing a body of law"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.26.16",
+"type": "formula",
+"note": "inclusio: הַחֻקִּים ... וְהַמִּשְׁפָּטִים at the close of the law corpus",
+"to": [
+"Deut.26.16a"
+]
+},
+{
+"ref": "Deut.11.32",
+"type": "repetition",
+"note": "אֶת־הַחֻקִּים וְאֶת־הַמִּשְׁפָּטִים immediately preceding",
+"to": [
+"Deut.11.31a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "אֲדָמָה",
+"gloss": "land"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Deut.12.1a -> Deut.26.16: וְהַמִּשְׁפָּטִים"
+]
+},
+{
+"id": "Deut.12.2a",
+"ref": "Deut.12.2",
+"end": "Deut.12.3",
+"heb": "אַבֵּד תְּאַבְּדוּן אֶת־כָּל־הַמְּקֹמוֹת אֲשֶׁר עָבְדוּ־שָׁם הַגּוֹיִם … וְאִבַּדְתֶּם אֶת־שְׁמָם מִן־הַמָּקוֹם הַהוּא",
+"gloss": "Utterly you shall destroy all the places where the nations served … and you shall destroy their name from that place",
+"claim": "Moses commands Israel to destroy all the places where the dispossessed nations served their gods on high mountains, hills and under every green tree, breaking their altars, pillars, Asherahs and carved images and destroying their name from that place.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.7.5",
+"type": "repetition",
+"note": "מִזְבְּחֹתֵיהֶם תִּתֹּצוּ וּמַצֵּבֹתָם תְּשַׁבֵּרוּ ... תִּשְׂרְפוּן בָּאֵשׁ",
+"to": [
+"Deut.7.5a"
+]
+},
+{
+"ref": "1Kgs.14.23",
+"type": "formula",
+"note": "גִּבְעָה ... וְתַחַת כָּל־עֵץ רַעֲנָן",
+"to": [
+"1Kgs.14.22a"
+]
+}
+],
+"metaCandidate": "Archaeology of Iron Age open-air cult sites and standing stones (Arad, Tel Dan); Asherah references in Kuntillet Ajrud and Khirbet el-Qom inscriptions",
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "corroborates",
+"note": "The Kuntillet 'Ajrud and Khirbet el-Qom inscriptions ('YHWH ... and his asherah') corroborate the cult of asherah in Iron II, but in association with YHWH among Israelites and Judahites; whether asherah there is a goddess or a cult object is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+},
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad sanctuary corroborates a local Iron II cult place with altar and standing stones outside Jerusalem, the type of installation Deut 12 targets, though it is Judahite and Yahwistic; Herzog dates its dismantling to the late eighth century, which is disputed.",
+"basis": "direct",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+},
+{
+"lemma": "אִבֵּד",
+"gloss": "destroy"
+},
+{
+"lemma": "עֵץ רַעֲנָן",
+"gloss": "green tree"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Deut.12.4a",
+"ref": "Deut.12.4",
+"end": "Deut.12.7",
+"heb": "לֹא־תַעֲשׂוּן כֵּן לַיהוָה אֱלֹהֵיכֶם כִּי אִם־אֶל־הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה אֱלֹהֵיכֶם מִכָּל־שִׁבְטֵיכֶם לָשׂוּם אֶת־שְׁמוֹ שָׁם",
+"gloss": "You shall not do so to YHWH your God, but to the place which YHWH your God will choose from all your tribes to put his name there",
+"claim": "Moses commands that Israel not worship YHWH in the manner of the nations but seek the place YHWH will choose out of all the tribes to put his name there, bring all offerings, tithes, vows and firstlings there, and eat and rejoice there before YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.12.11",
+"type": "formula",
+"note": "הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה ... שְׁמוֹ שָׁם",
+"to": [
+"Deut.12.8a"
+]
+},
+{
+"ref": "Deut.12.14",
+"type": "formula",
+"note": "chosen-place formula",
+"to": [
+"Deut.12.13a"
+]
+}
+],
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"flag": {
+"reason": "לְשִׁכְנוֹ in 12.5 is syntactically difficult (noun 'his dwelling' or infinitive); its attachment to the preceding or following clause is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "seek"
+}
+]
+},
+{
+"id": "Deut.12.8a",
+"ref": "Deut.12.8",
+"end": "Deut.12.12",
+"heb": "לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם אִישׁ כָּל־הַיָּשָׁר בְּעֵינָיו כִּי לֹא־בָּאתֶם עַד־עָתָּה אֶל־הַמְּנוּחָה וְאֶל־הַנַּחֲלָה",
+"gloss": "You shall not do according to all that we are doing here today, each man all that is right in his eyes, for you have not yet come to the rest and to the inheritance",
+"claim": "Moses states that at present Israel (including himself, 'we') does each what is right in his own eyes, because they have not yet reached the rest and inheritance; once YHWH gives rest from enemies across the Jordan, all offerings are to be brought to the place where YHWH causes his name to dwell, and the household with the Levite are to rejoice there, since the Levite has no portion.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"priority": {
+"heb": "וְכֹל מִבְחַר נִדְרֵיכֶם",
+"note": "the text designates 'the choicest of your vows' to be brought to the chosen place",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Judg.17.6",
+"type": "formula",
+"note": "אִישׁ הַיָּשָׁר בְּעֵינָיו",
+"to": [
+"Judg.17.6a"
+]
+},
+{
+"ref": "Judg.21.25",
+"type": "formula",
+"note": "אִישׁ הַיָּשָׁר בְּעֵינָיו יַעֲשֶׂה",
+"to": [
+"Judg.21.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "מְנוּחָה",
+"gloss": "rest"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+}
+]
+},
+{
+"id": "Deut.12.13a",
+"ref": "Deut.12.13",
+"end": "Deut.12.14",
+"heb": "הִשָּׁמֶר לְךָ פֶּן־תַּעֲלֶה עֹלֹתֶיךָ בְּכָל־מָקוֹם אֲשֶׁר תִּרְאֶה כִּי אִם־בַּמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה בְּאַחַד שְׁבָטֶיךָ",
+"gloss": "Guard yourself lest you offer up your burnt offerings in every place that you see, but in the place which YHWH will choose in one of your tribes",
+"claim": "Moses commands that burnt offerings be offered only at the place YHWH will choose in one of the tribes, not at any place one sees.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.20.24",
+"type": "callback",
+"note": "בְּכָל־הַמָּקוֹם ... עֹלֹתֶיךָ: Exod. speaks of altars 'in every place where I cause my name to be remembered'; here בְּכָל־מָקוֹם is forbidden",
+"to": [
+"Exod.20.24a"
+]
+}
+],
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+}
+]
+},
+{
+"id": "Deut.12.15a",
+"ref": "Deut.12.15",
+"end": "Deut.12.16",
+"heb": "רַק בְּכָל־אַוַּת נַפְשְׁךָ תִּזְבַּח וְאָכַלְתָּ בָשָׂר … רַק הַדָּם לֹא תֹאכֵלוּ עַל־הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם",
+"gloss": "Only, with all the desire of your soul you may slaughter and eat flesh … only the blood you shall not eat; on the ground you shall pour it out like water",
+"claim": "Moses permits slaughter and eating of meat in all towns according to YHWH's blessing, by unclean and clean alike as gazelle and deer, but forbids eating blood, which is to be poured on the ground like water.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Deut.12.24",
+"type": "repetition",
+"note": "עַל־הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם",
+"to": [
+"Deut.12.23a"
+]
+},
+{
+"ref": "Deut.15.23",
+"type": "repetition",
+"note": "עַל־הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם",
+"to": [
+"Deut.15.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "slaughter"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing"
+}
+]
+},
+{
+"id": "Deut.12.17a",
+"ref": "Deut.12.17",
+"end": "Deut.12.19",
+"heb": "לֹא־תוּכַל לֶאֱכֹל בִּשְׁעָרֶיךָ מַעְשַׂר דְּגָנְךָ … הִשָּׁמֶר לְךָ פֶּן־תַּעֲזֹב אֶת־הַלֵּוִי כָּל־יָמֶיךָ עַל־אַדְמָתֶךָ",
+"gloss": "You may not eat in your gates the tithe of your grain … guard yourself lest you forsake the Levite all your days on your ground",
+"claim": "Moses forbids eating tithes, firstlings, vows, freewill offerings and contributions in the towns; they are to be eaten before YHWH at the chosen place with household and Levite, and Israel is not to forsake the Levite.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"keyTerms": [
+{
+"lemma": "מַעֲשֵׂר",
+"gloss": "tithe"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstling"
+},
+{
+"lemma": "שָׂמַח",
+"gloss": "rejoice"
+},
+{
+"lemma": "לֵוִי",
+"gloss": "Levite"
+}
+]
+},
+{
+"id": "Deut.12.20a",
+"ref": "Deut.12.20",
+"end": "Deut.12.22",
+"heb": "כִּי־יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבוּלְךָ כַּאֲשֶׁר דִּבֶּר־לָךְ … וְזָבַחְתָּ מִבְּקָרְךָ וּמִצֹּאנְךָ … כַּאֲשֶׁר צִוִּיתִךָ",
+"gloss": "When YHWH your God enlarges your border as he spoke to you … then you shall slaughter from your herd and your flock … as I commanded you",
+"claim": "Moses states that YHWH will enlarge Israel's border as he promised, and that when the chosen place is far, Israel may slaughter herd and flock and eat in the towns 'as I commanded you', as with gazelle and deer, clean and unclean together.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/'im protasis stating a case, followed by weqatal or imperfect apodosis"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"links": [
+{
+"ref": "Exod.34.24",
+"type": "back_reference",
+"note": "וְהִרְחַבְתִּי אֶת־גְּבֻלֶךָ (YHWH's promise to enlarge the border)",
+"to": [
+"Exod.34.24a"
+]
+},
+{
+"ref": "Deut.19.8",
+"type": "repetition",
+"note": "יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ",
+"to": [
+"Deut.19.8a"
+]
+}
+],
+"flag": {
+"reason": "The referent of 'as I commanded you' (כַּאֲשֶׁר צִוִּיתִךָ) is not identified; no prior command to slaughter in the towns is cited, and the 'I' may be Moses or YHWH"
+},
+"keyTerms": [
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "אַוָּה",
+"gloss": "craving"
+}
+]
+},
+{
+"id": "Deut.12.23a",
+"ref": "Deut.12.23",
+"end": "Deut.12.24",
+"heb": "רַק חֲזַק לְבִלְתִּי אֲכֹל הַדָּם כִּי הַדָּם הוּא הַנָּפֶשׁ וְלֹא־תֹאכַל הַנֶּפֶשׁ עִם־הַבָּשָׂר",
+"gloss": "Only be strong so as not to eat the blood, for the blood, it is the life, and you shall not eat the life with the flesh",
+"claim": "Moses commands Israel to be firm in not eating blood, giving as reason that the blood is the life (nefesh), which is not to be eaten with the flesh.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "apodictic command/prohibition",
+"criterion": "direct address with 2nd-person imperfect/infinitive-absolute commands and lo' + imperfect prohibitions"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "חֲזַק לְבִלְתִּי אֲכֹל הַדָּם",
+"gloss": "be strong so as not to eat the blood",
+"class": "negative_purpose",
+"who": "Israel"
+}
+],
+"links": [
+{
+"ref": "Lev.17.11",
+"type": "repetition",
+"note": "נֶפֶשׁ הַבָּשָׂר בַּדָּם",
+"to": [
+"Lev.17.10a"
+]
+},
+{
+"ref": "Gen.9.4",
+"type": "repetition",
+"note": "בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ",
+"to": [
+"Gen.9.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+}
+]
+},
+{
+"id": "Deut.12.25a",
+"ref": "Deut.12.25",
+"end": "Deut.12.25",
+"heb": "לֹא תֹּאכְלֶנּוּ לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ כִּי־תַעֲשֶׂה הַיָּשָׁר בְּעֵינֵי יְהוָה",
+"gloss": "You shall not eat it, so that it may go well with you and with your sons after you, for you will do what is right in the eyes of YHWH",
+"claim": "Moses states that abstaining from blood is so that it may go well with Israel and its descendants, because it is doing what is right in YHWH's eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ",
+"gloss": "so that it may be good for you and your sons after you",
+"class": "purpose",
+"who": "Israel (the obeyer)"
+}
+],
+"links": [
+{
+"ref": "Deut.12.28",
+"type": "repetition",
+"note": "לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ ... הַיָּשָׁר בְּעֵינֵי יְהוָה",
+"to": [
+"Deut.12.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָטַב",
+"gloss": "go well"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Deut.12.26a",
+"ref": "Deut.12.26",
+"end": "Deut.12.27",
+"heb": "וְעָשִׂיתָ עֹלֹתֶיךָ הַבָּשָׂר וְהַדָּם עַל־מִזְבַּח יְהוָה אֱלֹהֶיךָ וְדַם־זְבָחֶיךָ יִשָּׁפֵךְ",
+"gloss": "And you shall make your burnt offerings, the flesh and the blood, on the altar of YHWH your God, and the blood of your sacrifices shall be poured out",
+"claim": "Moses commands that holy things and vows be brought to the chosen place, burnt offerings (flesh and blood) be made on YHWH's altar, the blood of sacrifices poured on the altar and their flesh eaten.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "2nd-person weqatal sequence prescribing cultic acts, place and time"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"divergence": "SP reads the perfect בָּחַר ('has chosen') where MT has יִבְחַר ('will choose') in the chosen-place formula (unverified)",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "שָׁפַךְ",
+"gloss": "pour out"
+}
+]
+},
+{
+"id": "Deut.12.28a",
+"ref": "Deut.12.28",
+"end": "Deut.12.28",
+"heb": "שְׁמֹר וְשָׁמַעְתָּ אֵת כָּל־הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוֶּךָּ לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ עַד־עוֹלָם",
+"gloss": "Keep and hear all these words which I am commanding you, so that it may go well with you and your sons after you forever",
+"claim": "Moses exhorts Israel to keep and heed all these words he commands, so that it may go well with them and their sons forever, because it is doing the good and right in YHWH's eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Israel (addressed in 2nd person singular/plural)",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "parenesis (exhortation)",
+"criterion": "direct address with imperatives and motive clauses (ki, lema'an, pen)"
+},
+"setting": "Moses' address to Israel before crossing the Jordan into the land (no place named within this chunk)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ עַד־עוֹלָם",
+"gloss": "so that it may be good for you and your sons after you forever",
+"class": "purpose",
+"who": "Israel (the obeyer)"
+}
+],
+"links": [
+{
+"ref": "Deut.12.25",
+"type": "repetition",
+"note": "לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ",
+"to": [
+"Deut.12.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "טוֹב",
+"gloss": "good"
+}
+]
+}
+]

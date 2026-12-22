@@ -1,0 +1,171 @@
+{
+ "unit": "Jas-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jas.1.19a",
+   "field": "divergence",
+   "value": "⸀ Ἴστε / ὥστε variant at 1.19; ⸂ ⸃ at 1.20: οὐκ ἐργάζεται (SBL) vs οὐ κατεργάζεται in other witnesses (a lexical variant); unverified.",
+   "reason": "The variant at 1:20 is lexical (οὐ κατεργάζεται), not one of word order."
+  },
+  {
+   "op": "set",
+   "id": "Jas.1.19a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence is recorded from memory and marked 'unverified' in the text, but the flag was never set."
+  },
+  {
+   "op": "set",
+   "id": "Jas.1.5a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence is recorded from memory and marked 'unverified' in the text, but the flag was never set."
+  },
+  {
+   "op": "set",
+   "id": "Jas.1.12a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence is recorded from memory and marked 'unverified' in the text, but the flag was never set."
+  },
+  {
+   "op": "set",
+   "id": "Jas.4.13a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence is recorded from memory and marked 'unverified' in the text, but the flag was never set."
+  },
+  {
+   "op": "set",
+   "id": "Jas.5.12a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence is recorded from memory and marked 'unverified' in the text, but the flag was never set."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.1a",
+   "field": "ambiguity",
+   "value": "SBLGNT punctuates 2:1 as a question (… τῆς δόξης;), while ἔχετε can also be read as an imperative prohibition, as the entry renders it.",
+   "reason": "The entry renders a plain prohibition without noting that the printed text punctuates 2:1 as a question."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "νόμον βασιλικόν is not comparative or superlative wording; the entry's own note says there is no ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.8a",
+   "field": "flag",
+   "value": {
+    "reason": "Decalogue order in the quotation unverified."
+   },
+   "reason": "The ranking question is resolved (no ranking) and the versification is now checked against the matrix text; only the order of the commandments remains unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Jas.2.8a",
+   "ref": "Exod.20.13",
+   "note": "Μὴ φονεύσῃς (Jas 2:11) = לֹא תִּרְצָח (Exod 20:13). James cites the adultery prohibition first (Μὴ μοιχεύσῃς), which in the Hebrew order follows at Exod 20:14. Agreement with the Greek OT order is judged from memory and is unverified.",
+   "reason": "The note quoted לֹא תִנְאָף, which stands at Exod 20:14, not at the cited Exod 20:13, and both Hebrew forms lacked the printed dagesh; the note now quotes only what stands in the cited verse."
+  },
+  {
+   "op": "renote",
+   "id": "Jas.2.8a",
+   "ref": "Deut.5.17",
+   "note": "Μὴ φονεύσῃς (Jas 2:11) = לֹא תִּרְצָח (Deut 5:17); the adultery prohibition follows at Deut 5:18.",
+   "reason": "The note quoted no wording; it now quotes the printed forms in both passages and places the adultery prohibition at its own verse."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐκ ἐκ πίστεως μόνον is a 'not … only' qualification with no comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "scripture (as cited by James)",
+     "of": "Abraham",
+     "ref": "Jas.2.23",
+     "note": "called φίλος θεοῦ; faith reckoned as righteousness"
+    },
+    {
+     "evaluator": "James",
+     "of": "Abraham",
+     "ref": "Jas.2.21",
+     "note": "ἐξ ἔργων ἐδικαιώθη: justified by works when he offered Isaac on the altar"
+    }
+   ],
+   "reason": "The text's verdict that Abraham ἐδικαιώθη by works (2:21) was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Jas.2.25a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "James",
+     "of": "Rahab",
+     "ref": "Jas.2.25",
+     "note": "Ῥαὰβ ἡ πόρνη … ἐξ ἔργων ἐδικαιώθη: the prostitute justified by works in receiving and sending out the messengers"
+    }
+   ],
+   "reason": "The text's verdict that Rahab was justified by works (2:25) was not recorded."
+  },
+  {
+   "op": "renote",
+   "id": "Jas.2.25a",
+   "ref": "Josh.2.1",
+   "note": "Ῥαὰβ ἡ πόρνη (Jas 2:25) ~ אִשָּׁה זוֹנָה וּשְׁמָהּ רָחָב (Josh 2:1): Rahab the prostitute, at whose house the spies lodged.",
+   "reason": "The note quoted הַזּוֹנָה, the form at Josh 6:17, against Josh 2:1, which has אִשָּׁה זוֹנָה; it now quotes the form printed in the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "Jas.3.17a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον μὲν … ἔπειτα marks a sequence in a list, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jas.3.17a",
+   "field": "ambiguity",
+   "value": "The dative τοῖς ποιοῦσιν εἰρήνην (3:18) may mean 'by' or 'for' those who make peace.",
+   "reason": "The claim resolves the dative to 'by' without noting the reading 'for'."
+  },
+  {
+   "op": "set",
+   "id": "Jas.5.13a",
+   "field": "claim",
+   "value": "James instructs the suffering to pray, the cheerful to sing, and the sick to call the elders of the assembly to pray over them and anoint them with oil in the Lord's name; the prayer of faith will save the sick, the Lord will raise him, and if he has committed sins, it will be forgiven him.",
+   "reason": "The text makes forgiveness conditional (κἂν ἁμαρτίας ᾖ πεποιηκώς, ἀφεθήσεται αὐτῷ); the claim had dropped the condition."
+  },
+  {
+   "op": "renote",
+   "id": "Jas.4.4a",
+   "ref": "Prov.3.34",
+   "note": "Ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν (Jas 4:6) ~ אִם־לַלֵּצִים הוּא־יָלִיץ ולעניים יִתֶּן־חֵן (Prov 3:34): the Hebrew speaks of scoffers and differs in wording; the reported agreement with the Greek OT is not held in the matrix text and is unverified.",
+   "reason": "The note referred to the Greek OT form κύριος, which does not stand in the cited verses, and pointed ולעניים where the matrix text prints it unpointed; it now quotes the printed forms."
+  }
+ ],
+ "unitemised": []
+}

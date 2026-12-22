@@ -1,0 +1,3736 @@
+[
+{
+"id": "Sir.31.8a",
+"ref": "Sir.31.8",
+"end": "Sir.31.11",
+"heb": "μακάριος πλούσιος ὅς εὑρέθη ἄμωμος, καὶ ὃς ὀπίσω χρυσίου οὐκ ἐπορεύθη· … τίς ἐδύνατο παραβῆναι καὶ οὐ παρέβη, καὶ ποιῆσαι κακὰ καὶ οὐκ ἐποίησεν;",
+"gloss": "Blessed [is] the rich man who was found blameless, and who did not go after gold. … Who was able to transgress and did not transgress, and to do evil things and did not do [them]?",
+"claim": "The sage pronounces blessed the rich man found blameless who did not chase gold, asks who such a one is that he may be called blessed, and says his goods will be established and the assembly will recount his alms.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the blameless rich man",
+"ref": "Sir.31.8",
+"note": "blessed; did wonders among his people; his alms recounted by the assembly"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "beatitude",
+"criterion": "μακάριος-formula pronouncing a person happy."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"keyTerms": [
+{
+"lemma": "ἄμωμος",
+"gloss": "blameless"
+},
+{
+"lemma": "μακαρίζω",
+"gloss": "call blessed"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "Sir.31.12a",
+"ref": "Sir.31.12",
+"end": "Sir.31.15",
+"heb": "Ἐπὶ τραπέζης μεγάλης ἐκάθισας· μὴ ἀνοίξῃς ἐπʼ αὐτῆς τὸν φάρυγγά σου. … μνήσθητι ὅτι κακὸν ὀφθαλμὸς πονηρός· (15)πονηρότερον ὀφθαλμοῦ τί ἔκτισται διὰ τοῦτο ἀπὸ παντὸς προσώπου δακρύει.",
+"gloss": "At a great table you have sat: do not open your throat upon it … Remember that an evil eye is a bad thing; what has been created more evil than an eye? Therefore from every face it weeps.",
+"claim": "The sage instructs a guest at a rich table not to gape or exclaim at its abundance nor reach where his host looks, reminds him that the greedy eye is evil and that nothing created is more evil than the eye, and tells him to judge his neighbour's feelings by his own.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "πονηρότερον ὀφθαλμοῦ τί ἔκτισται",
+"note": "nothing created is more evil than the (greedy) eye"
+},
+"metaCandidate": "Hellenistic banquet and symposium etiquette (Greek table-manner literature)",
+"flag": {
+"reason": "OCR: 31.14 οὑ, 31.15 υὁει (νόει); bracketed numerals (13), (15), (17) mark merged verses."
+},
+"keyTerms": [
+{
+"lemma": "τράπεζα",
+"gloss": "table"
+},
+{
+"lemma": "ὀφθαλμὸς πονηρός",
+"gloss": "evil (greedy) eye"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+}
+]
+},
+{
+"id": "Sir.31.16a",
+"ref": "Sir.31.16",
+"end": "Sir.31.21",
+"heb": "φάγε ὡς ἄνθρωπος τὰ παρακείμενά σοι. καὶ μὴ διαμασῶ, μὴ μισηθῇς· … παῦσαι πρῶτος χάριν παιδείας, καὶ μὴ ἀπληστεύου, μὴ ποτε προσκόψῃς·",
+"gloss": "Eat as a man the things set before you, and do not chew greedily, lest you be hated. Stop first for the sake of good manners, and do not be insatiable, lest you give offence.",
+"claim": "The sage commands eating moderately what is set before one, stopping first and not reaching first, says a little suffices the well-taught man who then sleeps soundly, while the glutton suffers sleeplessness and colic, and advises rising to vomit if forced to overeat.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μὴ μισηθῇς",
+"gloss": "lest you be hated",
+"class": "negative_purpose",
+"who": "the guest"
+},
+{
+"marker": "other",
+"heb": "μὴ ποτε προσκόψῃς",
+"gloss": "lest you give offence",
+"class": "negative_purpose",
+"who": "the guest"
+}
+],
+"flag": {
+"reason": "OCR: 31.20 μετρίαφ, αὐεοῦ. 31.21 ἀνάστα μεσοπορῶν is obscure ('get up in the middle', perhaps to vomit); reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀπληστεύομαι",
+"gloss": "be insatiable"
+},
+{
+"lemma": "παιδεία",
+"gloss": "discipline, manners"
+},
+{
+"lemma": "ὑγεία",
+"gloss": "health"
+}
+]
+},
+{
+"id": "Sir.31.22a",
+"ref": "Sir.31.22",
+"end": "Sir.31.24",
+"heb": "ἄκουσόν μου, τέκνον, καὶ μὴ ἐξουδενήσῃς με, καὶ ἐπʼ ἐσχάτῳ εὑρήκεις τοὺς λόγους μου. … λαμπρὸν ἐπʼ ἄρτοις εὐλογήσει χείλη,",
+"gloss": "Hear me, child, and do not despise me, and at the last you will find my words. … The one splendid at bread lips will bless.",
+"claim": "The sage calls his child to listen and not despise him, saying that in the end he will find his words true; he counsels diligence, and says the generous host is praised and the stingy host is grumbled at by the city, with reliable testimony.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ἐντρεχής",
+"gloss": "diligent"
+}
+]
+},
+{
+"id": "Sir.31.25a",
+"ref": "Sir.31.25",
+"end": "Sir.31.27",
+"heb": "Ἐν οἴνῳ μὴ ἀνδρίζου. πολλοὺς γὰρ ἀπὼλεσεν ὁ οἶνος· … καὶ αὐτὸς ἔκτισται εἰς εὐφροσύνην ἀνθρώποις.",
+"gloss": "In wine do not play the man, for wine has destroyed many. … and it has been created for gladness to men.",
+"claim": "The sage warns against showing prowess in drinking, since wine has destroyed many and tests hearts as a furnace tests steel, yet says wine drunk in measure is like life to men and was created for their gladness.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 31.27 'ἔφισον' (for ἴσον, 'equal [to] life') and 'ᵃ³τἰς' (τίς); numeral (35). The comparison 'wine is equal to life' depends on the emended reading."
+},
+"keyTerms": [
+{
+"lemma": "οἶνος",
+"gloss": "wine"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+},
+{
+"lemma": "εὐφροσύνη",
+"gloss": "gladness"
+}
+]
+},
+{
+"id": "Sir.31.28a",
+"ref": "Sir.31.28",
+"end": "Sir.31.31",
+"heb": "ἀγαλλίαμα καρδίας καὶ εὐφροσύνη ψυχῆς οἶνος πινόμενος ἐυ καιρῷ αὐτάρκης· … πικρία ψυχῆς οἶνος πινόμενος πολὺς ἐν ἐρεθισμῷ καὶ ἀντιπτώματι.",
+"gloss": "Exultation of heart and gladness of soul [is] wine drunk in season, sufficient; bitterness of soul [is] wine drunk much, in provocation and stumbling.",
+"claim": "The sage contrasts wine drunk in due measure, which gladdens, with much wine, which embitters, inflames the fool and wounds; he forbids rebuking or shaming a neighbour at a wine-feast.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"keyTerms": [
+{
+"lemma": "μέθη",
+"gloss": "drunkenness"
+},
+{
+"lemma": "συμπόσιον",
+"gloss": "drinking party"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "rebuke"
+}
+]
+},
+{
+"id": "Sir.32.1a",
+"ref": "Sir.32.1",
+"end": "Sir.32.2",
+"heb": "μὴ ἐπαίρου· γίνου ἐν αὐτοῖς ὡς εἰς ἐξ αὐτῶν, … ἵα εὐφρανθῇς δι᾿ αὐτούς, καὶ εὐκοσμίας χάριν λάβῃς στέφανον.",
+"gloss": "Do not be lifted up; be among them as one of them … that you may rejoice because of them, and for good order receive a crown.",
+"claim": "The sage instructs one made master of a feast not to exalt himself but to care for the guests first and then recline, so that he may rejoice in them and receive a crown for good conduct.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵα εὐφρανθῇς δι᾿ αὐτούς",
+"gloss": "that you may be gladdened on account of them",
+"class": "purpose",
+"who": "the master of the feast"
+}
+],
+"metaCandidate": "Greek symposiarch custom (master of the feast, crowning)",
+"flag": {
+"reason": "OCR: 32.2 'ἵα' for ἵνα (not in the markers file); 32.1 stray ';'."
+},
+"keyTerms": [
+{
+"lemma": "ἡγούμενος",
+"gloss": "leader"
+},
+{
+"lemma": "ἐπαίρομαι",
+"gloss": "be lifted up"
+},
+{
+"lemma": "στέφανος",
+"gloss": "crown"
+}
+]
+},
+{
+"id": "Sir.32.3a",
+"ref": "Sir.32.3",
+"end": "Sir.32.6",
+"heb": "Λάλησον, πρεσβύτερε, πρέπει γάρ σοι, … ἐν κατασκευάσματι χρυσῷ σφραγὶς σμαράγδου, μέλος μουσικῶν ἐφʼ ἡδεῖ οἴνῳ.",
+"gloss": "Speak, elder, for it befits you … In a setting of gold a seal of emerald, a melody of musicians over sweet wine.",
+"claim": "The sage tells the elder to speak with accurate knowledge but not to hinder the music or pour out talk during a performance, comparing a concert at a wine-feast to a gem set in gold.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"metaCandidate": "Hellenistic symposium music practice",
+"flag": {
+"reason": "OCR: 32.5 ἐυ ... οἴυου."
+},
+"keyTerms": [
+{
+"lemma": "πρεσβύτερος",
+"gloss": "elder"
+},
+{
+"lemma": "μουσικός",
+"gloss": "musician"
+},
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "Sir.32.7a",
+"ref": "Sir.32.7",
+"end": "Sir.32.10",
+"heb": "λάλησον, νεανίσκε, εί χρεία σου, … κεφαλαίωσον λόγον, ἐν ὀλίγοις πολλά·",
+"gloss": "Speak, young man, if there is need of you … Sum up the word: in few [words] much.",
+"claim": "The sage tells the young man to speak only if needed and hardly twice when asked, to be concise, to act as knowing yet silent, not to make himself equal among great men, and says grace goes before the modest as lightning before thunder.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐν μέσᾳῳ μεγιστάνων",
+"note": "superlative-based noun 'greatest men' (magnates) among whom the young man must not claim equality"
+},
+"flag": {
+"reason": "OCR: 32.9 μέσᾳῳ; 32.7 numeral (¹¹)."
+},
+"keyTerms": [
+{
+"lemma": "νεανίσκος",
+"gloss": "young man"
+},
+{
+"lemma": "κεφαλαιόω",
+"gloss": "sum up"
+},
+{
+"lemma": "αἰσχυντηρός",
+"gloss": "modest"
+}
+]
+},
+{
+"id": "Sir.32.11a",
+"ref": "Sir.32.11",
+"end": "Sir.32.13",
+"heb": "ἀπότρεχε εἰς οἶκον … καὶ ἐπὶ τούτοις εὐλόγησον τὸν ποιήσαντά σε καὶ μεθύσκοντά σε ἀπὸ τῶν ἀγαθῶν αὐτοῦ.",
+"gloss": "Run off to [your] house … And for these things bless the one who made you and who makes you drunk from his good things.",
+"claim": "The sage tells the guest to rise in time and go home, to take his pleasure there without proud speech, and for all this to bless his Maker who fills him with good things.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 32.11 ὸᾳθύμει (ῥᾳθύμει)."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "ποιέω",
+"gloss": "make"
+},
+{
+"lemma": "μεθύσκω",
+"gloss": "make drunk, satiate"
+}
+]
+},
+{
+"id": "Sir.32.14a",
+"ref": "Sir.32.14",
+"end": "Sir.32.17",
+"heb": "Ὁ φοβούμενος Κύριον ἐκδέξεται παιδίαν, … ὁ ζητῶν νόμον ἐμπλησθήσεται αὐτοῦ, καὶ ὁ ὑποκρινόμενος σκανδαλισθήσεται ἐν αὐτῷ·",
+"gloss": "The one fearing the Lord will receive discipline … The one seeking law will be filled with it, and the one playing the hypocrite will be caused to stumble in it.",
+"claim": "The sage says those who fear the Lord accept discipline and find favour, the seeker of the law is filled with it while the hypocrite stumbles by it, those who fear the Lord find justice, and the sinner shuns reproof.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the hypocrite",
+"ref": "Sir.32.15",
+"note": "will stumble by the law"
+},
+{
+"evaluator": "the sage",
+"of": "the sinner",
+"ref": "Sir.32.17",
+"note": "turns aside reproof"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 32.14 παιδίαν (παιδείαν); 32.16 είρήσουσιν (εὑρήσουσιν)."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ὑποκρίνομαι",
+"gloss": "play the hypocrite"
+},
+{
+"lemma": "παιδεία",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Sir.32.18a",
+"ref": "Sir.32.18",
+"end": "Sir.32.24",
+"heb": "ἄνευ βουλῆς μηθὲν ποιήσῃς. … ἐν παντὶ ἔργῳ πίστευε τῇ ψυχῇ σου, καὶ γὰρ τοῦτό ἐστιν τήρησις ἐντολῶν. … ὁ πιστεύων νόμῳ προσέχει ἐντολαῖς, καὶ ὁ πεποιθὰς Κυρίῳ οὐκ ἐλαττωθήσεται.",
+"gloss": "Without counsel do nothing … In every work trust your soul, for this too is keeping of commandments. The one trusting the law gives heed to commandments, and the one confiding in the Lord will not be diminished.",
+"claim": "The sage commands doing nothing without counsel, not trusting even a smooth road, guarding against one's own children, and trusting oneself in every deed as a keeping of the commandments; the one who trusts the law heeds the commandments, and the one who trusts the Lord will lack nothing.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "32.18 contains a displaced colon marked (23); 32.21 and 32.22 are single cola in the file (text apparently incomplete)."
+},
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "trust"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Sir.33.1a",
+"ref": "Sir.33.1",
+"end": "Sir.33.3",
+"heb": "τῷ φοβουμένῳ Κύριον οὐκ ἀπαντήσει κακόν, ἀλλʼ ἐν πειρασμῷ καὶ πάλιν ἐξελεῖται. … καὶ ὁ νόμος αὐτῷ πιστὸς (4)ὡς ἐρώτημα δικαίων.",
+"gloss": "To the one fearing the Lord evil will not happen, but in trial he will also again be delivered. … and the law [is] faithful to him as an inquiry of the righteous.",
+"claim": "The sage says no evil befalls the one who fears the Lord, and he is rescued in trial; the wise man does not hate the law, the hypocrite is tossed like a ship in a storm, and the man of understanding trusts the law, which is faithful to him like an oracle.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "33.3 ἐρώτημα δικαίων ('inquiry of the righteous', or 'of the Urim' in some readings) is obscure; OCR 33.3 ἄυθρωπος, ἐνπιστεύσει, numeral (4)."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἐρώτημα",
+"gloss": "inquiry, oracle"
+},
+{
+"lemma": "πειρασμός",
+"gloss": "trial"
+}
+]
+},
+{
+"id": "Sir.33.4a",
+"ref": "Sir.33.4",
+"end": "Sir.33.6",
+"heb": "ἑτοίμασον λόγον καὶ οὕτως ἀκουσθήσῃ, … τροχὸς ἁμάξης σπλάγχνα μωροῦ, καὶ ὡς ἄξων στρεφόμενος ὁ διαλογισμὸς αὐτοῦ.",
+"gloss": "Prepare a word, and so you will be heard … A wheel of a wagon [is] the inner parts of a fool, and like a turning axle his reasoning.",
+"claim": "The sage advises preparing one's speech and gathering instruction before answering, compares the fool's mind to a turning wheel and axle, and a mocking friend to a stallion neighing under every rider.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "comparison",
+"criterion": "Similes and comparisons (ὡς ... οὕτως) in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 33.6 ζππος (ἵππος)."
+},
+"keyTerms": [
+{
+"lemma": "μωρός",
+"gloss": "fool"
+},
+{
+"lemma": "τροχός",
+"gloss": "wheel"
+},
+{
+"lemma": "μῶκος",
+"gloss": "mocker"
+}
+]
+},
+{
+"id": "Sir.33.7a",
+"ref": "Sir.33.7",
+"end": "Sir.33.9",
+"heb": "διὰ τί ἡμέρα ἡμέρας ὑπερέχει, … ἐν γνώσει Κυρίου διεχωρίσθησαν, καὶ ἠλλοίωσεν καιροὺς καὶ ἑορτάς· … ἀπʼ αὐτῶν ἀνύψωσεν καὶ ἡγίασεν,",
+"gloss": "Why does a day excel a day … By the knowledge of the Lord they were distinguished, and he varied seasons and feasts; some of them he exalted and hallowed.",
+"claim": "The sage asks why one day surpasses another when all daylight comes from the sun, and answers that the Lord in his knowledge distinguished them, varied seasons and feasts, exalted and sanctified some, and set others among ordinary days.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"reality",
+"law"
+],
+"form": {
+"label": "rhetorical question",
+"criterion": "Interrogative sentences expecting a self-evident answer, within sapiential poetry."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ἡμέρα ἡμέρας ὑπερέχει … ἀνύψωσεν καὶ ἡγίασεν",
+"note": "some days surpass others: the Lord exalted and sanctified them above ordinary days"
+},
+"keyTerms": [
+{
+"lemma": "ἑορτή",
+"gloss": "feast"
+},
+{
+"lemma": "ἁγιάζω",
+"gloss": "sanctify"
+},
+{
+"lemma": "ὑπερέχω",
+"gloss": "excel"
+}
+]
+},
+{
+"id": "Sir.33.10a",
+"ref": "Sir.33.10",
+"end": "Sir.33.13",
+"heb": "καὶ ἄνθρωποι πάντες ἀπὸ ἐδάφους, καὶ ἐκ γῆς ἐκτἰσθη Ἀδάμ· … ἐν πλήθει ἐπιστήμης Κύριος διεχώρισεν αὐτούς, … ὡς πηλὸς κεραμέως ἐν χειρὶ αὐτοῦ,",
+"gloss": "And all men [are] from the ground, and from earth Adam was created; in the fullness of knowledge the Lord distinguished them … As clay of a potter in his hand.",
+"claim": "The sage states that all humans are from the ground and Adam was created from earth, that the Lord distinguished them and varied their ways, blessing and exalting some, sanctifying some and bringing them near, cursing and humbling others, and that humans are in their Maker's hand as clay in a potter's, to be repaid by his judgement.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἀποδοῦναι αὐτοῖς κατὰ τὴν κρίσιν αὐτοῦ",
+"gloss": "to repay them according to his judgement",
+"class": "purpose",
+"who": "God (the Maker)"
+}
+],
+"links": [
+{
+"ref": "Gen.2.7",
+"type": "back_reference",
+"note": "Adam formed from the earth: ἐκ γῆς ἐκτίσθη Ἀδάμ / עָפָר מִן־הָאֲדָמָה",
+"to": [
+"Gen.2.7a"
+]
+},
+{
+"ref": "Jer.18.6",
+"type": "callback",
+"note": "clay in the potter's hand: ὡς πηλὸς κεραμέως ἐν χειρί / כַחֹמֶר בְּיַד הַיּוֹצֵר",
+"to": [
+"Jer.18.5a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 33.10 ἐκτἰσθη; 33.12 εὺλόγησεν, ἤγισεν (ἤγγισεν); 33.13 numeral (14)."
+},
+"keyTerms": [
+{
+"lemma": "Ἀδάμ",
+"gloss": "Adam"
+},
+{
+"lemma": "πηλός",
+"gloss": "clay"
+},
+{
+"lemma": "κεραμεύς",
+"gloss": "potter"
+},
+{
+"lemma": "διαχωρίζω",
+"gloss": "distinguish"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.33.10a -> Gen.2.7: ἐκ γῆς ἐκτίσθη Ἀδάμ",
+"link_words_not_in_target: Sir.33.10a -> Jer.18.6: ὡς πηλὸς κεραμέως ἐν χειρί"
+]
+},
+{
+"id": "Sir.33.14a",
+"ref": "Sir.33.14",
+"end": "Sir.33.15",
+"heb": "ἀπέναντι τοῦ κακοῦ τὸ ἀγαθόν, καὶ ἀπέναντι τοῦ θανάτου ἡ ζωή· … ἔμβλεψον εἰς πάντα τὰ ἔργα τοῦ ὑψίστου, δύο δύο, ἕν κατέναντι τοῦ ἑνός.",
+"gloss": "Opposite the evil [is] the good, and opposite death life … look into all the works of the Most High, two by two, one opposite the other.",
+"claim": "The sage states that good stands over against evil, life over against death, the sinner over against the godly, and that all the works of the Most High are in pairs, one against the other.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ ὑψίστου",
+"note": "divine title 'Most High' (superlative)"
+},
+"keyTerms": [
+{
+"lemma": "ἀπέναντι",
+"gloss": "opposite"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "ὕψιστος",
+"gloss": "Most High"
+}
+]
+},
+{
+"id": "Sir.33.16aa",
+"ref": "Sir.33.16a",
+"end": "Sir.33.26",
+"heb": "Κἀγὼ ἔσχατος ἠγρύπνησα, … ὡς καλαμώμενος ὀπίσω τρυγητῶν· … ἐν εὐλογίᾳ Κυρίου ἔφθασα, καὶ ὡς τρυγῶν ἐπλήρωσα ληνόν. … κατανοήσατε ὅτι οὐκ ἐμοὶ μόνῳ ἐκοπίασα, ἀλλὰ πᾶσιν τοῖς ζητοῦσιν παιδείαν.",
+"gloss": "And I, last, kept watch … as one gleaning after the grape-gatherers … by the blessing of the Lord I came first, and as a grape-gatherer I filled the winepress. … Consider that not for myself alone did I labour, but for all who seek instruction.",
+"claim": "The sage states of himself that he came last, like a gleaner after the vintagers, but by the Lord's blessing went ahead and filled the winepress, and that he laboured not for himself only but for all who seek instruction.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the readers / those who seek instruction",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "autobiographical statement",
+"criterion": "First-person statement by the teacher about his own experience or labour."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "Κἀγὼ ἔσχατος … ἔφθασα",
+"note": "the author calls himself 'last' among those who laboured, yet by the Lord's blessing he 'arrived first' (or 'got ahead')"
+},
+"links": [
+{
+"ref": "Sir.24.34",
+"type": "repetition",
+"note": "the same formula 'not for myself alone did I labour, but for all who seek it' (οὐκ ἐμοὶ μόνῳ ἐκοπίασα)",
+"to": [
+"Sir.24.30a"
+]
+}
+],
+"divergence": "The file's order and numbering in chapters 30-36 follow a Greek sequence that differs from Hebrew and Latin (the displacement of 30.25-33.13a and 33.13b-36.16a); verse labels with letters mark the seams.",
+"flag": {
+"reason": "Numbering: the file jumps from 33.16a to a verse labelled 33.25 that carries 33.16b-17 material (bracketed (17)); verse labels here are unreliable. ἔφθασα may mean 'I arrived first' or 'I reached [the goal]'."
+},
+"keyTerms": [
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+},
+{
+"lemma": "καλαμάομαι",
+"gloss": "glean"
+},
+{
+"lemma": "παιδεία",
+"gloss": "instruction"
+}
+]
+},
+{
+"id": "Sir.33.27a",
+"ref": "Sir.33.27",
+"end": "Sir.33.27",
+"heb": "ἀκούσατέ μου, μεγιστᾶνες λαοῦ, καὶ οἱ ἡγούμενοι ἐκκλησίας, ἐναοτίσασθε.",
+"gloss": "Hear me, great ones of the people, and leaders of the assembly, give ear.",
+"claim": "The sage summons the magnates of the people and leaders of the assembly to listen to him.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the great ones of the people and leaders of the assembly",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "call to attention",
+"criterion": "Imperatives of hearing addressed to named audience."
+},
+"setting": "Ben Sira addresses the leaders of the people and of the assembly; the book states this audience.",
+"priority": {
+"kind": "ranking",
+"heb": "μεγιστᾶνες λαοῦ",
+"note": "superlative-based noun 'greatest ones' of the people"
+},
+"flag": {
+"reason": "OCR: 33.27 ἐναοτίσασθε."
+},
+"keyTerms": [
+{
+"lemma": "μεγιστάν",
+"gloss": "magnate"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "assembly"
+},
+{
+"lemma": "ἐνωτίζομαι",
+"gloss": "give ear"
+}
+]
+},
+{
+"id": "Sir.33.28a",
+"ref": "Sir.33.28",
+"end": "Sir.33.32",
+"heb": "καὶ μὴ δῷς ἑτέρῳ τὰ χρῆματά σου, ἵνα μὴ μεταμεληθεὶς δέῃ περὶ αὐτῶν. … κρεῖσσον γάρ ἐστιν τὰ τέκνα δεηθῆναί σου ἡ σὲ ἐμβλέπειν εἰς χεῖρας υἱῶν σου. … διάδος κληρονομίαν.",
+"gloss": "and do not give your goods to another, lest having repented you beg for them. … For it is better that the children beg from you than that you look to the hands of your sons. … distribute the inheritance.",
+"claim": "The sage tells the hearer not to give son, wife, brother or friend power over him while he lives nor hand over his property, so as not to have to beg it back; it is better that children ask of him than he of them; he should excel in all his works and distribute his inheritance at the end of his life.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ μεταμεληθεὶς δέῃ περὶ αὐτῶν",
+"gloss": "lest having changed your mind you must beg for them",
+"class": "negative_purpose",
+"who": "the property owner"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖσσον γάρ ἐστιν … ἐν πᾶσι τοῖς ἔργοις σου γίνου ὑπεράγαν",
+"note": "children depending on the father is better than the reverse; be pre-eminent in all one's works"
+},
+"metaCandidate": "Hellenistic and Jewish inheritance practice (gifts inter vivos vs testamentary distribution)",
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "power"
+},
+{
+"lemma": "κληρονομία",
+"gloss": "inheritance"
+},
+{
+"lemma": "χρῆμα",
+"gloss": "goods"
+}
+]
+},
+{
+"id": "Sir.33.33a",
+"ref": "Sir.33.33",
+"end": "Sir.33.38",
+"heb": "χορτάσματα καὶ ῥάβδος καὶ φορτία ὄνῳ, ἄρτος καὶ παιδεία καὶ ἔργον οἰκέτῃ. … μβαλε αὐτὸν εἰς ἐργασίαν, ἴνα μὴ ἀργῇ. … πολλὴν γαρ κακίαν ἐδίδαξεν ἡ ἀργία·",
+"gloss": "Fodder and a stick and burdens for an ass; bread and discipline and work for a household slave. … Put him to work, that he not be idle. For idleness has taught much evil.",
+"claim": "The sage prescribes food, discipline and work for a household slave, yoke and torture for a wicked one, and work to keep him from idleness, which teaches much evil; yet he forbids excess toward anyone and doing anything without judgement.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα μὴ ἀργῇ",
+"gloss": "that he not be idle",
+"class": "negative_purpose",
+"who": "the master"
+}
+],
+"metaCandidate": "Hellenistic/Ptolemaic slave law and practice (papyri)",
+"flag": {
+"reason": "OCR: 33.36 opens 'μβαλε' (ἔμβαλε) and has ἴνα (not ἵνα), so it is absent from the markers file."
+},
+"keyTerms": [
+{
+"lemma": "οἰκέτης",
+"gloss": "household slave"
+},
+{
+"lemma": "ἀργία",
+"gloss": "idleness"
+},
+{
+"lemma": "παιδεία",
+"gloss": "discipline"
+}
+]
+},
+{
+"id": "Sir.33.39a",
+"ref": "Sir.33.39",
+"end": "Sir.33.40",
+"heb": "τἰ ἔστιν σοι οἰκέτης, ἔστω ὡς σύ, ὅτι ἐν αἵματι ἐκτήσω αὐτόν· … ἐν ποἰᾳ ὁδῷ ζητήσεις αὐτόν;",
+"gloss": "If you have a slave, let him be as you, for with blood you acquired him … on what road will you seek him?",
+"claim": "The sage says one who has a single slave should treat him as himself, since he was acquired at the cost of blood and his master needs him as his own life; if mistreated he will run away and be lost.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐν αἵματι ἐκτήσω αὐτόν",
+"gloss": "because with blood you acquired him",
+"class": "causal",
+"who": "the master"
+}
+],
+"flag": {
+"reason": "OCR: 33.39 τἰ (εἰ); 33.40 ἀποδρῶ, ποἰᾳ. 'With blood' may mean 'at great cost'."
+},
+"keyTerms": [
+{
+"lemma": "οἰκέτης",
+"gloss": "household slave"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "ἀποδιδράσκω",
+"gloss": "run away"
+}
+]
+},
+{
+"id": "Sir.34.1a",
+"ref": "Sir.34.1",
+"end": "Sir.34.5",
+"heb": "Κεναὶ ἐλπίδες καὶ ψευδεῖς ἀσυνέτῳ ἀνδρί, καὶ ἐνύπνια ἀναπτεροῦσιν ἄφρονας. … μαντεῖαι καὶ οἰωνισμοὶ καὶ ἐνύπνια μάταιά ἐστιν,",
+"gloss": "Empty and false hopes [are] for a senseless man, and dreams give wings to fools. … Divinations and omens and dreams are vain.",
+"claim": "The sage says dreams lift up fools, that heeding dreams is like grasping a shadow or chasing wind, that a dream-vision is a mere reflection, and that divinations, omen-reading and dreams are vain fancies.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 34.2 ὁὡς; 34.3 ἁμοίαομα."
+},
+"keyTerms": [
+{
+"lemma": "ἐνύπνιον",
+"gloss": "dream"
+},
+{
+"lemma": "μαντεία",
+"gloss": "divination"
+},
+{
+"lemma": "οἰωνισμός",
+"gloss": "omen-reading"
+}
+]
+},
+{
+"id": "Sir.34.6a",
+"ref": "Sir.34.6",
+"end": "Sir.34.8",
+"heb": "ἐὰν μὴ παρὰ Ὑψίστου ἀποσταλῇ ἐν ἐπισκοπῇ, μὴ δῷς εἰς αὐτὰ τὴν καρδίαν σου· … ἄνευ ψεύδους συντελεσθήσεται νόμος, καὶ σοφία στόματι πιστῷ τελείωσις.",
+"gloss": "Unless it be sent from the Most High in a visitation, do not give your heart to them. … Without falsehood the law will be fulfilled, and wisdom [is] perfection to a faithful mouth.",
+"claim": "The sage excepts dreams sent from the Most High as a visitation, warns that dreams have misled many, and states that the law will be fulfilled without falsehood and that wisdom is complete in a faithful mouth.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"the_text",
+"law",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐὰν μὴ παρὰ Ὑψίστου ἀποσταλῇ ἐν ἐπισκοπῇ",
+"gloss": "unless it be sent from the Most High in a visitation",
+"class": "exceptive",
+"who": "God (the sender of true dreams)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Ὑψίστου",
+"note": "divine title 'Most High' (superlative)"
+},
+"keyTerms": [
+{
+"lemma": "ἐπισκοπή",
+"gloss": "visitation"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "συντελέω",
+"gloss": "fulfil"
+}
+]
+},
+{
+"id": "Sir.34.9a",
+"ref": "Sir.34.9",
+"end": "Sir.34.11",
+"heb": "Ἀνήρ πεπαιδευμένος ἔγνω πολλά, καὶ ὁ πολύπειρος ἐκδιηγήσεται σύνεσιν· … ὅς οὐκ ἐπειράθη ὀλίγα οἶδεν,",
+"gloss": "A man well-instructed knows many things, and the one of much experience will recount understanding. Who has not been tested knows little.",
+"claim": "The sage says the educated and much-travelled man knows much and speaks with understanding, while the untested knows little and the wanderer increases cleverness.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR/lineation: 34.11 begins 'δὲ πεπλανημένος' (the article ὁ is lost), and 34.10 is a single colon."
+},
+"keyTerms": [
+{
+"lemma": "πολύπειρος",
+"gloss": "much-experienced"
+},
+{
+"lemma": "πανουργία",
+"gloss": "cleverness"
+},
+{
+"lemma": "πλανάω",
+"gloss": "wander"
+}
+]
+},
+{
+"id": "Sir.34.12a",
+"ref": "Sir.34.12",
+"end": "Sir.34.13",
+"heb": "πολλὰ ἑώρακα ἐν τῇ ἀποπλανήσει μου, καὶ πλείονα τῶν λόγων μου σύνεσίς μου· … πλεονάκις ἕως θανάτου ἐκινδύνευσα, καὶ διεσώθην τούτων χάριν.",
+"gloss": "Many things I have seen in my wandering, and more than my words [is] my understanding. Often to the point of death I was in danger, and I was saved because of these things.",
+"claim": "The sage states of himself that he saw much in his travels, that his understanding exceeds his words, and that he was often in mortal danger and was preserved because of these things.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the readers",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "autobiographical statement",
+"criterion": "First-person statement by the teacher about his own experience or labour."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "πλείονα τῶν λόγων μου σύνεσίς μου",
+"note": "his understanding exceeds his words"
+},
+"ambiguity": "τούτων χάριν: 'because of these things' may mean his experience or (in context) his fear of the Lord.",
+"keyTerms": [
+{
+"lemma": "ἀποπλάνησις",
+"gloss": "wandering, travel"
+},
+{
+"lemma": "κινδυνεύω",
+"gloss": "be in danger"
+},
+{
+"lemma": "διασῴζω",
+"gloss": "save"
+}
+]
+},
+{
+"id": "Sir.34.14a",
+"ref": "Sir.34.14",
+"end": "Sir.34.20",
+"heb": "πνεῖμα φοβουμένων Κύριον ζήσεται, … ό φοβούμενος Κύριον οὐ μὴ εὐλαβηθήσεται, καὶ οὐ μὴ δειλιάσει, ὅτι αὐτὸς ἐλπὶς αὐτοῦ. … οἱ ὀφθαλμοὶ Κυρίου ἐπὶ τοὺς ἀγαπῶντας αὐτόν,",
+"gloss": "The spirit of those fearing the Lord will live … The one fearing the Lord will not be afraid and will not be cowardly, because he [is] his hope. … The eyes of the Lord [are] upon those loving him.",
+"claim": "The sage declares that those who fear the Lord will live, for their hope is in their saviour; such a one fears nothing and is blessed; the Lord's eyes are on those who love him as shield, shelter, guard and help, raising the soul and giving healing, life and blessing.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the one who fears the Lord",
+"ref": "Sir.34.17",
+"note": "his soul is blessed (μακαρία)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"links": [
+{
+"ref": "Ps.33.18",
+"type": "callback",
+"note": "'the eye of YHWH is on those who fear him' (עֵין יְהוָה אֶל־יְרֵאָיו); here οἱ ὀφθαλμοὶ Κυρίου ἐπὶ τοὺς ἀγαπῶντας αὐτόν",
+"to": [
+"Ps.33.16a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 34.14 πνεῖμα; 34.19 καύσαωνος; 34.18 is a bare question ('On whom does he rely, and who is his support?')."
+},
+"keyTerms": [
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+},
+{
+"lemma": "σκέπη",
+"gloss": "shelter"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.34.14a -> Ps.33.18: οἱ ὀφθαλμοὶ Κυρίου ἐπὶ τοὺς ἀγαπῶντας αὐ"
+]
+},
+{
+"id": "Sir.34.21a",
+"ref": "Sir.34.21",
+"end": "Sir.34.24",
+"heb": "οὐκ εὐδοκεῖ ὁ ὕψιστος ἐν προσφοραῖς ἀσεβῶν, οὐδὲ ἐν πλήθει θυσιῶν ἐξιλάσκεται ἁμαρτίας … υἱὸν ἔναντι τοῦ πατρὸς αὐτοῦ ὁ προσάγων θυσίαν ἐκ χρημάτων πενήτων.",
+"gloss": "The Most High is not pleased with the offerings of the ungodly, nor by a multitude of sacrifices does he atone for sins. … a son before his father [is] the one bringing a sacrifice from the goods of the poor.",
+"claim": "The sage declares that sacrifice from ill-gotten goods is blemished and mocking, that the Most High is not pleased with the offerings of the ungodly nor atones for sins by many sacrifices, and that offering from the property of the poor is like slaughtering a son before his father.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the ungodly who offer from unjust gain",
+"ref": "Sir.34.23",
+"note": "the Most High is not pleased with their offerings (per the sage)"
+}
+],
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ ὕψιστος",
+"note": "divine title 'Most High' (superlative)"
+},
+"flag": {
+"reason": "OCR: 34.21 'ᵇυσιάζων' (θυσιάζων), μεμαοκημένη (μεμωμημένη, 'blemished'); 34.24 'ἡύωυ' (θύων). The readings 'sacrificing'/'slaughtering' are emendations of OCR text."
+},
+"keyTerms": [
+{
+"lemma": "θυσία",
+"gloss": "sacrifice"
+},
+{
+"lemma": "προσφορά",
+"gloss": "offering"
+},
+{
+"lemma": "ἐξιλάσκομαι",
+"gloss": "atone"
+}
+]
+},
+{
+"id": "Sir.34.25a",
+"ref": "Sir.34.25",
+"end": "Sir.34.27",
+"heb": "ἄρτος ἐπιδεομένων ζωὴ πτωχῶν. ὁ ἀποστερῶν αὐτὴν ἄνθρωπος αἱμάτων· … καὶ ἐκχέων αἶμα ὁ ἀποστερῶν μισθὸν μισθίου.",
+"gloss": "Bread of the needy [is] the life of the poor; the one depriving them of it [is] a man of blood. … and pouring out blood [is] the one depriving a hired worker of wage.",
+"claim": "The sage declares that whoever takes the bread of the needy, deprives a neighbour of his living, or withholds a labourer's wages is a murderer and shedder of blood.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the one who withholds bread or wages",
+"ref": "Sir.34.25",
+"note": "a man of blood, a murderer"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"keyTerms": [
+{
+"lemma": "μισθός",
+"gloss": "wage"
+},
+{
+"lemma": "μίσθιος",
+"gloss": "hired worker"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "Sir.34.28a",
+"ref": "Sir.34.28",
+"end": "Sir.34.31",
+"heb": "εἴς οἰκοδομῶν καὶ εἶς καθαιρῶν, τί ὥφέλησαν πλεῖον ἦ κόπου; … βαπτιζόμενος ἀπὸ νεκροῦ καὶ πάλιν ἁπτόμενος αὐτοῦ, τί ὠφέλησεν τῷ λουτρῷ αὐτοῦ; … οὕτως ἄνθρωπος νηστεύων ἐπὶ τῶν ἁμαρτιῶν αὐτοῦ καὶ πάλιν πορευόμενος καὶ τὰ αὐτὰ ποιῶν·",
+"gloss": "One building and one tearing down: what have they profited more than toil? … Washing from a corpse and touching it again, what did he profit by his washing? So a man fasting for his sins and going again and doing the same things.",
+"claim": "The sage asks what one gains if one builds and another tears down, whose voice the Master will hear when one prays and another curses, and compares a man who fasts for his sins and repeats them to one who washes after touching a corpse and touches it again: his prayer is not heard.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "rhetorical question",
+"criterion": "Interrogative sentences expecting a self-evident answer, within sapiential poetry."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "τί ὥφέλησαν πλεῖον ἦ κόπου",
+"note": "comparative: they gained nothing more than toil"
+},
+"links": [
+{
+"ref": "Num.19.11",
+"type": "callback",
+"note": "purification after touching a corpse (הַנֹּגֵעַ בְּמֵת)",
+"to": [
+"Num.19.11a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 34.31 φέλησεν (ὠφέλησεν)."
+},
+"keyTerms": [
+{
+"lemma": "βαπτίζω",
+"gloss": "wash"
+},
+{
+"lemma": "νηστεύω",
+"gloss": "fast"
+},
+{
+"lemma": "προσευχή",
+"gloss": "prayer"
+}
+]
+},
+{
+"id": "Sir.35.1a",
+"ref": "Sir.35.1",
+"end": "Sir.35.5",
+"heb": "Ὁ συντηρῶν νόμον πλεονάζει συμφοράς, … θυσιάζων σαοτηρίου ὁ προσέχων ἐντολαῖς· … εὐδοκία Κυρίου ἀποστῆναι ἀπὸ πονηρίας, καὶ ἐξιλασμὸς ἀποστῆναι ἀπὸ ἀδικίας.",
+"gloss": "The one keeping the law multiplies offerings; one sacrificing a peace-offering [is] the one heeding commandments. … The good pleasure of the Lord [is] to depart from wickedness, and atonement [is] to depart from injustice.",
+"claim": "The sage equates keeping the law with multiplying offerings, heeding commandments with a peace-offering, returning a kindness with a grain-offering and almsgiving with a thank-offering, and says departing from evil is pleasing to the Lord and is atonement.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 35.1 συμφοράς (normally προσφοράς, 'offerings'); 35.2 σαοτηρίου."
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "θυσία σωτηρίου",
+"gloss": "peace-offering"
+},
+{
+"lemma": "ἐξιλασμός",
+"gloss": "atonement"
+}
+]
+},
+{
+"id": "Sir.35.6a",
+"ref": "Sir.35.6",
+"end": "Sir.35.9",
+"heb": "μὴ ὀφθῇς ἐν προσώπῳ Κυρίου κενός, … πάντα γὰρ ταῦτα χάριν ἐντολῆς. … θυσία ἀνδρὸς δικαίου δεκτή, καὶ τὸ μνημόσυνον αὐτῆς οὐκ ἐπιλησθήσεται.",
+"gloss": "Do not appear before the face of the Lord empty, for all these things [are] for the sake of the commandment. … The sacrifice of a just man [is] acceptable, and its memorial will not be forgotten.",
+"claim": "The sage commands not appearing empty-handed before the Lord, since offerings are commanded, and says the righteous man's offering enriches the altar, its fragrance rises before the Most High, and its memorial is not forgotten.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"law",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "Γψἰστου",
+"note": "divine title 'Most High' (superlative)"
+},
+"links": [
+{
+"ref": "Exod.23.15",
+"type": "repetition",
+"note": "'they shall not appear before me empty' (וְלֹא־יֵרָאוּ פָנַי רֵיקָם) / μὴ ὀφθῇς ἐν προσώπῳ Κυρίου κενός",
+"to": [
+"Exod.23.14a"
+]
+},
+{
+"ref": "Deut.16.16",
+"type": "repetition",
+"note": "'he shall not appear before YHWH empty' (רֵיקָם)",
+"to": [
+"Deut.16.16a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 35.8 Γψἰστου (Ὑψίστου)."
+},
+"keyTerms": [
+{
+"lemma": "προσφορά",
+"gloss": "offering"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.35.6a -> Exod.23.15: μὴ ὀφθῇς ἐν προσώπῳ Κυρίου κενός"
+]
+},
+{
+"id": "Sir.35.10a",
+"ref": "Sir.35.10",
+"end": "Sir.35.13",
+"heb": "ἐν ἀγαθῷ ὀφθαλμῷ δόξασον τὸν κύριον, καὶ μὴ μικρύνῃς ἀπαρχὴν χειρῶν σου· … ὅτι Κύριος ἀνταποδιδοὺς ἐστιν, καὶ ἑπταπλᾶ ἀνταποδώσει σοι.",
+"gloss": "With a good eye glorify the Lord, and do not diminish the first-fruits of your hands … for the Lord is one who repays, and sevenfold he will repay you.",
+"claim": "The sage commands giving to the Lord generously and gladly, first-fruits and tithe, to the Most High as he has given, because the Lord repays sevenfold.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι Κύριος ἀνταποδιδοὺς ἐστιν",
+"gloss": "because the Lord is one who repays",
+"class": "causal",
+"who": "the giver (motive)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "δὸς Γψίστῳ",
+"note": "divine title 'Most High' (superlative)"
+},
+"flag": {
+"reason": "OCR: 35.12 Γψίστῳ."
+},
+"keyTerms": [
+{
+"lemma": "ἀπαρχή",
+"gloss": "first-fruits"
+},
+{
+"lemma": "δεκάτη",
+"gloss": "tithe"
+},
+{
+"lemma": "ἀνταποδίδωμι",
+"gloss": "repay"
+}
+]
+},
+{
+"id": "Sir.35.14a",
+"ref": "Sir.35.14",
+"end": "Sir.35.17",
+"heb": "μὴ δωροκόπει, οὐ γὰρ προσδέξεται … ὅτι Κύριος κριτής ἐστιν, καὶ οὐκ ἔστιν παρʼ αὐτῷ δόξα προσώπου. … οὐ λήμψεται πρόσωπον ἐπὶ πτωχοί, καὶ δέησιν ἠδικημένου εἰσακούσεται·",
+"gloss": "Do not offer a bribe, for he will not accept [it] … for the Lord is judge, and there is not with him partiality. He will not show partiality against a poor man, and the petition of the wronged he will hear.",
+"claim": "The sage forbids bribing God or relying on an unjust sacrifice, because the Lord is judge without partiality, does not favour anyone against the poor, hears the prayer of the wronged, and does not ignore the orphan's supplication or the widow's complaint.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"links": [
+{
+"ref": "Deut.10.17",
+"type": "callback",
+"note": "God who 'does not lift up face and does not take a bribe' (לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד)",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κριτής",
+"gloss": "judge"
+},
+{
+"lemma": "πρόσωπον λαμβάνω",
+"gloss": "show partiality"
+},
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "ὀρφανός",
+"gloss": "orphan"
+}
+]
+},
+{
+"id": "Sir.35.18a",
+"ref": "Sir.35.18",
+"end": "Sir.35.21",
+"heb": "οὐχὶ δάκρυα χήρας ἐπὶ σιαγόνα καταβαίνει, … προσευχὴ ταπεινοῦ νεφέλας διῆλθεν,",
+"gloss": "Do not the tears of a widow run down on the cheek … The prayer of the humble has passed through the clouds.",
+"claim": "The sage says the widow's tears cry out against the one who caused them, the one who serves with good will is accepted, and the prayer of the humble pierces the clouds and does not rest until the Most High visits.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ ὕψιστος",
+"note": "divine title 'Most High' (superlative)"
+},
+"keyTerms": [
+{
+"lemma": "δάκρυον",
+"gloss": "tear"
+},
+{
+"lemma": "προσευχή",
+"gloss": "prayer"
+},
+{
+"lemma": "ταπεινός",
+"gloss": "humble"
+}
+]
+},
+{
+"id": "Sir.35.22a",
+"ref": "Sir.35.22",
+"end": "Sir.35.26",
+"heb": "καὶ ὁ κύριος οὐ μὴ βραδύνῃ οὐδὲ μὴ μακροθυμήσει ἐπʼ αὐτοῖς, ἕως ἂν συντρίψῃ ὀσφὺν ἀνελεημόνων, … καὶ τοῖς ἔθνεσιν ἀνταποδώσει ἐκδίκησιν· … ἕως κρίνῃ τὴν κρίσιν τοῦ λαοῦ αὐτοῦ καὶ εὐφρανεῖ αὐτοὺς ἐν τῷ ἐλέει αὐτοῦ.",
+"gloss": "And the Lord will not delay, nor be patient over them, until he crushes the loins of the unmerciful, and on the nations he will repay vengeance … until he judges the judgement of his people and gladdens them in his mercy.",
+"claim": "The sage declares that the Lord will judge justly and not delay, crushing the merciless, taking vengeance on the nations, removing the insolent, breaking the sceptres of the unjust, repaying each by his deeds, judging his people's cause and gladdening them with mercy, which is welcome as rain in drought.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"ambiguity": "The 'nations' and 'unjust sceptres' are unnamed.",
+"flag": {
+"reason": "OCR: 35.23 ἀδίκαων."
+},
+"keyTerms": [
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgement"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+}
+]
+},
+{
+"id": "Sir.36.1a",
+"ref": "Sir.36.1",
+"end": "Sir.36.5",
+"heb": "Ἐλέησον ἡμᾶς, δέσποτα ὁ θεὸς πάντων, … ἔπαρον τὴν χεῖρά σου ἐπὶ ἔθνη ἀλλότρια, καὶ ἰδέτωσαν τὴν δυναστείαν σου. … καὶ ἐπιγνώτωσάν σε καθάπερ καὶ ἡμεῖς ἐπέγνωμεν, ὅτι οὐκ ἔστιν θεὸς πλὴν σοῦ, Κύριε.",
+"gloss": "Have mercy on us, Master, the God of all … Lift up your hand over foreign nations, and let them see your might. … and let them know you, as we also have known, that there is no God except you, Lord.",
+"claim": "The praying community asks the Master, God of all, for mercy and to cast his fear on all nations, so that as he was sanctified in Israel before them he may be magnified among them before Israel, and they may know that there is no God but him.",
+"speaker": {
+"type": "collective",
+"name": "Israel at prayer (in the sage's voice, first person plural)",
+"mediator": "Ben Sira"
+},
+"addressee": "God (the Master, God of all)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prayer",
+"criterion": "Second-person address to God with imperatives of petition (ἐλέησον, ἐπίβλεψον ...)."
+},
+"setting": "A prayer inserted in Ben Sira's instruction; no occasion or date is stated; the speakers are 'we', the people called by God's name, under hostile nations.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐπιγνώτωσάν σε … ὅτι οὐκ ἔστιν θεὸς πλὴν σοῦ",
+"gloss": "let them know you … that there is no God but you",
+"class": "content",
+"who": "the praying community (for God's acts)"
+}
+],
+"links": [
+{
+"ref": "Ezek.36.23",
+"type": "callback",
+"note": "God sanctified 'in you before their eyes' (בְּהִקָּדְשִׁי בָכֶם לְעֵינֵיהֶם) / ἡγιάσθης ἐν ἡμῖν ... ἐνώπιον αὐτῶν",
+"to": [
+"Ezek.36.22a"
+]
+},
+{
+"ref": "2Sam.7.22",
+"type": "repetition",
+"note": "'there is no God except you' (וְאֵין אֱלֹהִים זוּלָתֶךָ) / οὐκ ἔστιν θεὸς πλὴν σοῦ",
+"to": [
+"2Sam.7.22a"
+]
+}
+],
+"divergence": "The Hebrew (Geniza MS B) of this prayer is extant and is the basis of the Rahlfs order 36.1-22 (Hebrew 36.1-17); unverified.",
+"metaCandidate": "Seleucid-era pressure on Judea (2nd c. BCE) is a possible setting, not stated in the text",
+"keyTerms": [
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+},
+{
+"lemma": "ἔθνος",
+"gloss": "nation"
+},
+{
+"lemma": "ἁγιάζω",
+"gloss": "sanctify"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.36.1a -> Ezek.36.23: ἡγιάσθης ἐν ἡμῖν",
+"link_words_not_in_target: Sir.36.1a -> Ezek.36.23: ἐνώπιον αὐτῶν",
+"link_words_not_in_target: Sir.36.1a -> 2Sam.7.22: οὐκ ἔστιν θεὸς πλὴν σοῦ"
+]
+},
+{
+"id": "Sir.36.6a",
+"ref": "Sir.36.6",
+"end": "Sir.36.12",
+"heb": "ἐγκαίνισον σημεῖα καὶ ἀλλοίωσον θαυμάσια, … σπεῦσον καιρὸν καὶ μνήσθητι ὁρκισμοῦ, … σύντριψον κεφαλὰς ἀρχόντων ἐχθρῶν, λεγόντων Οὐκ ἔστιν πλὴν ἡμῶν.",
+"gloss": "Renew signs and vary wonders … Hasten the time and remember the oath … Crush the heads of rulers of enemies, who say, 'There is none except us.'",
+"claim": "The praying community asks God to renew signs, glorify his hand and right arm, rouse anger, destroy the adversary, hasten the appointed time, remember the oath, let the survivors be consumed and the oppressors of his people perish, and crush enemy rulers who say there is none but them.",
+"speaker": {
+"type": "collective",
+"name": "Israel at prayer (in the sage's voice, first person plural)",
+"mediator": "Ben Sira"
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "Second-person address to God with imperatives of petition (ἐλέησον, ἐπίβλεψον ...)."
+},
+"setting": "A prayer inserted in Ben Sira's instruction; no occasion or date is stated; the speakers are 'we', the people called by God's name, under hostile nations.",
+"links": [
+{
+"ref": "Exod.15.6",
+"type": "callback",
+"note": "God's glorified right hand (יְמִינְךָ יְהוָה נֶאְדָּרִי בַּכֹּחַ) / δόξασον χεῖρα καὶ βραχίονα δεξιόν",
+"to": [
+"Exod.15.6a"
+]
+},
+{
+"ref": "Isa.47.8",
+"type": "callback",
+"note": "the boast 'I, and none besides me' (אֲנִי וְאַפְסִי עוֹד) / Οὐκ ἔστιν πλὴν ἡμῶν",
+"to": [
+"Isa.47.8a"
+]
+}
+],
+"ambiguity": "The 'oath' and the 'enemy rulers' are not specified.",
+"flag": {
+"reason": "OCR: 36.8 and 36.11 ἀργήν/ἀργῇ for ὀργήν/ὀργῇ ('anger'); 36.11 εῦροισαν. ὁ σωζόμενος ('the one being saved/escaping') of the enemy is unusual."
+},
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "ὁρκισμός",
+"gloss": "oath"
+},
+{
+"lemma": "ἐχθρός",
+"gloss": "enemy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.36.6a -> Exod.15.6: δόξασον χεῖρα καὶ βραχίονα δεξιόν",
+"link_words_not_in_target: Sir.36.6a -> Isa.47.8: Οὐκ ἔστιν πλὴν ἡμῶν"
+]
+},
+{
+"id": "Sir.36.13aa",
+"ref": "Sir.36.13a",
+"end": "Sir.36.16b",
+"heb": "σύναγε πάσας φυλὰς Ἰακώβ, … καὶ κατακληρονομήσεις αὐτοὺς καθὼς ἀπʼ ἀρχῆς.",
+"gloss": "Gather all the tribes of Jacob … and you will give them their inheritance as from the beginning.",
+"claim": "The praying community asks God to gather all the tribes of Jacob and give them their inheritance as at the beginning.",
+"speaker": {
+"type": "collective",
+"name": "Israel at prayer (in the sage's voice, first person plural)",
+"mediator": "Ben Sira"
+},
+"addressee": "God",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "Second-person address to God with imperatives of petition (ἐλέησον, ἐπίβλεψον ...)."
+},
+"setting": "A prayer inserted in Ben Sira's instruction; no occasion or date is stated; the speakers are 'we', the people called by God's name, under hostile nations.",
+"divergence": "Here the Greek order of chapters 33-36 switches (the file passes from 36.13a to 36.16b); Hebrew and Latin order differ.",
+"flag": {
+"reason": "Numbering: 36.13b-16a are absent from the file at this seam; the stray 'b' before καί is a label."
+},
+"keyTerms": [
+{
+"lemma": "φυλή",
+"gloss": "tribe"
+},
+{
+"lemma": "Ἰακώβ",
+"gloss": "Jacob"
+},
+{
+"lemma": "κατακληρονομέω",
+"gloss": "give as inheritance"
+}
+]
+},
+{
+"id": "Sir.36.17a",
+"ref": "Sir.36.17",
+"end": "Sir.36.19",
+"heb": "ἐλέησον λαόν, Κύριε, κεκλημένον ἐπʼ ὀνόματί σου, καὶ Ἰσραὴλ ὃν πρωτογόνῳ ὡμοίωσας. … οἰκτείρησον πόλιν ἁγιάσματός σου, Ἰερουσαλήμ, πόλιν καταπαύματός σου·",
+"gloss": "Have mercy on the people, Lord, called by your name, and Israel whom you likened to a firstborn. Have pity on the city of your sanctuary, Jerusalem, the city of your rest.",
+"claim": "The praying community asks the Lord to have mercy on the people called by his name, Israel whom he made like a firstborn, and on Jerusalem, city of his sanctuary and rest, filling Zion with his praise and his people with his glory.",
+"speaker": {
+"type": "collective",
+"name": "Israel at prayer (in the sage's voice, first person plural)",
+"mediator": "Ben Sira"
+},
+"addressee": "God",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "Second-person address to God with imperatives of petition (ἐλέησον, ἐπίβλεψον ...)."
+},
+"setting": "A prayer inserted in Ben Sira's instruction; no occasion or date is stated; the speakers are 'we', the people called by God's name, under hostile nations.",
+"links": [
+{
+"ref": "Exod.4.22",
+"type": "callback",
+"note": "'Israel is my firstborn son' (בְּנִי בְכֹרִי יִשְׂרָאֵל)",
+"to": [
+"Exod.4.22a"
+]
+},
+{
+"ref": "Ps.132.14",
+"type": "callback",
+"note": "Zion as God's resting-place (זֹאת־מְנוּחָתִי) / πόλιν καταπαύματός σου",
+"to": [
+"Ps.132.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "πρωτόγονος",
+"gloss": "firstborn"
+},
+{
+"lemma": "ἁγίασμα",
+"gloss": "sanctuary"
+},
+{
+"lemma": "κατάπαυμα",
+"gloss": "rest"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.36.17a -> Ps.132.14: πόλιν καταπαύματός σου"
+]
+},
+{
+"id": "Sir.36.20a",
+"ref": "Sir.36.20",
+"end": "Sir.36.22",
+"heb": "δὸς μαρτύριον τοῖς ἐν ἀρχῇ κτίσμασίν σου, καὶ ἔγειρον προφητείας τὰς ἐπʼ ὀνόματί σου· … δὸς μισθὸν τοῖς ὑπομένουσίν σε, καὶ οἱ προφῆταί σου ἐμπιστευθήταωσαν. … καὶ γνώσονται πάντες οἱ ἐπὶ τῆς γῆς ὅτι Κύριος εἶ, ὁ θεὸς τῶν αἰώνων.",
+"gloss": "Give testimony to those [who were] your creatures in the beginning, and raise up the prophecies [spoken] in your name. Give reward to those who wait for you, and let your prophets be found trustworthy. … and all those on the earth will know that you are the Lord, the God of the ages.",
+"claim": "The praying community asks God to bear witness to his first creatures, to fulfil the prophecies spoken in his name, to reward those who wait for him so that his prophets prove trustworthy, and to hear his suppliants according to Aaron's blessing, so that all on earth will know he is the Lord, God of the ages.",
+"speaker": {
+"type": "collective",
+"name": "Israel at prayer (in the sage's voice, first person plural)",
+"mediator": "Ben Sira"
+},
+"addressee": "God",
+"subject": [
+"the_text",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prayer",
+"criterion": "Second-person address to God with imperatives of petition (ἐλέησον, ἐπίβλεψον ...)."
+},
+"setting": "A prayer inserted in Ben Sira's instruction; no occasion or date is stated; the speakers are 'we', the people called by God's name, under hostile nations.",
+"purposes": [
+{
+"marker": "other",
+"heb": "καὶ γνώσονται πάντες οἱ ἐπὶ τῆς γῆς ὅτι Κύριος εἶ",
+"gloss": "and all on the earth will know that you are Lord",
+"class": "result",
+"who": "the praying community (for God's answer)"
+}
+],
+"links": [
+{
+"ref": "Num.6.24",
+"type": "back_reference",
+"note": "'according to the blessing of Aaron' refers to the priestly blessing given to Aaron (יְבָרֶכְךָ יְהוָה)",
+"to": [
+"Num.6.24a"
+]
+}
+],
+"ambiguity": "τοῖς ἐν ἀρχῇ κτίσμασίν σου ('your creatures in the beginning') is not specified (Israel's ancestors or first creation).",
+"flag": {
+"reason": "OCR: 36.21 ἐμπιστευθήταωσαν; 36.22 κἰσάκουσον, numeral (19)."
+},
+"keyTerms": [
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ἐμπιστεύω",
+"gloss": "prove trustworthy"
+},
+{
+"lemma": "μαρτύριον",
+"gloss": "testimony"
+}
+]
+},
+{
+"id": "Sir.36.23a",
+"ref": "Sir.36.23",
+"end": "Sir.36.25",
+"heb": "βρῶμα φάγεται κοιλία, ἔστιν δὲ βρῶμα βρώματος κάλλιον. … φάρυγξ γεύεται βρώματα θήρας. οὕτως καρδία συνετὴ λόγους ψευδεῖς.",
+"gloss": "… food the belly will eat, but there is food better than food. The throat tastes the foods of game; so a discerning heart [tastes] false words.",
+"claim": "The sage says the belly takes any food though some is better, and that as the palate discerns game a discerning heart discerns lying words; a perverse heart causes grief, and the experienced man repays it.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "comparison",
+"criterion": "Similes and comparisons (ὡς ... οὕτως) in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ἔστιν δὲ βρῶμα βρώματος κάλλιον",
+"note": "one food is better than another"
+},
+"flag": {
+"reason": "OCR: 36.23 Τᾶν (πᾶν)."
+},
+"keyTerms": [
+{
+"lemma": "βρῶμα",
+"gloss": "food"
+},
+{
+"lemma": "συνετός",
+"gloss": "discerning"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+}
+]
+},
+{
+"id": "Sir.36.26a",
+"ref": "Sir.36.26",
+"end": "Sir.36.31",
+"heb": "ἔστιν δὲ θυγάτηρ θυγατρὸς κρεῖσσον. … κάλλος γυναικὸς ἱλαρύνει πρόσωπον, καὶ ὑπέρ πᾶσαν ἐπιθυμίαν ἀνθρώπου ὑπεράγει· … ὁ κτώμενος γυναῖκα ἐνάρχεται κτήσεως, βοηθὸν κατʼ αὐτὸν καὶ στύλον ἀναπαύσεως.",
+"gloss": "… but there is a daughter better than a daughter. … The beauty of a wife brightens the face, and surpasses every desire of man. The one acquiring a wife begins a possession, a helper corresponding to him and a pillar of rest.",
+"claim": "The sage says one woman is better than another, that a wife's beauty surpasses every desire, that a husband whose wife has a kind tongue is above other men, and that acquiring a wife is the beginning of possession, a fitting helper and support; without a wife a man wanders and groans like a roving bandit with no nest.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "θυγάτηρ θυγατρὸς κρεῖσσον … ὑπέρ πᾶσαν ἐπιθυμίαν ἀνθρώπου ὑπεράγει",
+"note": "one daughter (woman) is better than another; a wife's beauty surpasses every desire"
+},
+"links": [
+{
+"ref": "Gen.2.18",
+"type": "callback",
+"note": "'a helper corresponding to him' (עֵזֶר כְּנֶגְדּוֹ) / βοηθὸν κατʼ αὐτόν",
+"to": [
+"Gen.2.18a"
+]
+}
+],
+"flag": {
+"reason": "OCR: 36.28 τἰ (εἰ); 36.30 nὗ; 36.31 οὄ."
+},
+"keyTerms": [
+{
+"lemma": "βοηθός",
+"gloss": "helper"
+},
+{
+"lemma": "κτῆσις",
+"gloss": "possession"
+},
+{
+"lemma": "στῦλος",
+"gloss": "pillar"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.36.26a -> Gen.2.18: βοηθὸν κατ",
+"link_words_not_in_target: Sir.36.26a -> Gen.2.18: αὐτόν"
+]
+},
+{
+"id": "Sir.37.1a",
+"ref": "Sir.37.1",
+"end": "Sir.37.6",
+"heb": "ἀλλʼ ἔστιν φίλος ὀνόματι μόνον φίλος. … οὐχὶ λύπη ἔνι ἕως θανάτου (2)ἔταῖρος καὶ φίλος τρεπόμενος εἰς ἔχθραν;",
+"gloss": "… but there is a friend in name only a friend. … Is it not grief unto death, a companion and friend turning into enmity?",
+"claim": "The sage says some friends are friends only in name, that a friend turned enemy is grief to death, apostrophises the evil intent that covers the land with deceit, contrasts companions who share joys but desert in trouble with those who fight beside a friend, and commands remembering one's friend.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"ambiguity": "37.3 addresses 'evil intent' directly (πόθεν ἐνεκυλίσθης), an apostrophe whose referent is a personified inclination.",
+"flag": {
+"reason": "OCR: 37.1 Τᾶς (πᾶς); 37.3 lacks a question mark; reading of 37.3 is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "φίλος",
+"gloss": "friend"
+},
+{
+"lemma": "ἑταῖρος",
+"gloss": "companion"
+},
+{
+"lemma": "ἔχθρα",
+"gloss": "enmity"
+}
+]
+},
+{
+"id": "Sir.37.7a",
+"ref": "Sir.37.7",
+"end": "Sir.37.11",
+"heb": "πᾶς σύμβουλος ἐξαίρει βουλήν, ἀλλʼ ἔστιν συμβουλεύων εἰς αὐτόν. … ἀπὸ συμβούλου φύλαξον τὴν ψυχήν σου, καὶ γνῶθι πρότερον τίς αὐτοῦ χρεία·",
+"gloss": "Every counsellor extols counsel, but there is one counselling for himself. From a counsellor guard your soul, and know first what his need is.",
+"claim": "The sage warns that some counsellors advise in their own interest, tells the hearer to learn first what a counsellor wants, lest he cast lots against him, and lists people not to consult: the jealous, the coward, the merchant, the buyer, the envious, the merciless, the lazy, the hired man, the idle slave.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μή ποτε βάλῃ ἐπὶ σοὶ κλῆρον",
+"gloss": "lest he cast a lot against you",
+"class": "negative_purpose",
+"who": "the hearer"
+}
+],
+"keyTerms": [
+{
+"lemma": "σύμβουλος",
+"gloss": "counsellor"
+},
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "χρεία",
+"gloss": "need"
+}
+]
+},
+{
+"id": "Sir.37.12a",
+"ref": "Sir.37.12",
+"end": "Sir.37.15",
+"heb": "καὶ βουλὴν καρδίας στῆσον, οὐ γάρ ἐστίν σοι πιστότερος αὐτῆς· … ψυχὴ γὰρ ἀνδρὸς ἀπαγγέλλειν ἐνίοτε εἴωθεν ἤ ἑπτὰ σκοποὶ ἐπὶ μετεώρου καθήμενοι ἐπὶ σκοπῆς. … καὶ ἐπὶ πᾶσι τούτοις δεήθητι Ὑψίστου ἴνα εὐθύνῃ ἐν ἀληθείᾳ τὴν ὁδόν σου",
+"gloss": "And establish the counsel of [your] heart, for there is none more faithful to you than it; for a man's soul is wont sometimes to report more than seven watchmen sitting on high upon a watchtower. And besides all these, pray to the Most High that he direct your way in truth.",
+"claim": "The sage commands keeping company with a godly man who keeps the commandments, trusting the counsel of one's own heart above seven watchmen, and above all praying to the Most High to direct one's way in truth.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἴνα εὐθύνῃ ἐν ἀληθείᾳ τὴν ὁδόν σου",
+"gloss": "that he direct your way in truth",
+"class": "content",
+"who": "the one praying"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "οὐ γάρ ἐστίν σοι πιστότερος αὐτῆς … ἤ ἑπτὰ σκοποὶ … Ὑψίστου",
+"note": "nothing more faithful than one's heart's counsel; one's soul reports more than seven watchmen; above all ('ἐπὶ πᾶσι τούτοις') prayer to the 'Most High'"
+},
+"flag": {
+"reason": "37.15 ἴνα (not ἵνα) is not in the markers file; 37.14 'ἤ' read as 'than' with an implied comparative."
+},
+"keyTerms": [
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "σκοπός",
+"gloss": "watchman"
+},
+{
+"lemma": "εὐθύνω",
+"gloss": "direct"
+}
+]
+},
+{
+"id": "Sir.37.16a",
+"ref": "Sir.37.16",
+"end": "Sir.37.18",
+"heb": "ἀρχὴ παντὸς ἔργου λόγος. καὶ πρὸ πάσης πράξεως βουλή. … καὶ κυριεύουσα ἐνδελεχῶς αὐτῶν γλῶσσά ἐστιν.",
+"gloss": "The beginning of every work [is] a word, and before every action counsel. … and the one ruling them continually is the tongue.",
+"claim": "The sage says speech begins every work and counsel precedes every action, that the heart is the root of change from which four things spring, good and evil, life and death, and that the tongue continually rules them.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ἀρχὴ παντὸς ἔργου λόγος. καὶ πρὸ πάσης πράξεως βουλή",
+"note": "word and counsel come first, before every deed"
+},
+"flag": {
+"reason": "37.17 is a fragment ('a trace of change [is] in the heart'); text appears incomplete."
+},
+"keyTerms": [
+{
+"lemma": "ἀρχή",
+"gloss": "beginning"
+},
+{
+"lemma": "βουλή",
+"gloss": "counsel"
+},
+{
+"lemma": "γλῶσσα",
+"gloss": "tongue"
+}
+]
+},
+{
+"id": "Sir.37.19a",
+"ref": "Sir.37.19",
+"end": "Sir.37.22",
+"heb": "ἔστιν ἀνὴρ πανοῖργος καὶ πολλῶν παιδευτής, καὶ τῆ ἰδίᾳ ψυχῇ ἐστιν ἄχρηστος … οὐ γὰρ ἐδόθη αὐτῷ παρὰ Κυρίου χάρς, ὅτι πάσης σοφίας ἐστερήθη.",
+"gloss": "There is a man shrewd and a teacher of many, and to his own soul he is useless. … for grace was not given to him from the Lord, because he was deprived of all wisdom.",
+"claim": "The sage describes one who teaches many but is useless to himself, a hated sophist who lacks all sustenance because the Lord did not give him grace, and one wise for himself whose understanding bears fruit in his speech.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the clever sophist",
+"ref": "Sir.37.20",
+"note": "hated; not given grace by the Lord"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 37.19 πανοῖργος; 37.21 χάρς; 37.22 'ατιν' (ἔστιν)."
+},
+"keyTerms": [
+{
+"lemma": "σοφίζομαι",
+"gloss": "be clever"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "ἄχρηστος",
+"gloss": "useless"
+}
+]
+},
+{
+"id": "Sir.37.23a",
+"ref": "Sir.37.23",
+"end": "Sir.37.26",
+"heb": "ἀνὴρ σοφὸς τὸν ἑαυτοῦ λαὸν παιδεύσει, … ζωὴ ἀνδρὸς ἐν ἀριθμῷ ἡμερῶν. καὶ αἱ ἡμέραι τοῦ Ἰσραὴλ ἀναρίθμητοι. … ὁ σοφὸς ἐν τῷ λαῷ αὐτοῦ κληρονομήσει πίστιν, καὶ τὸ ὄνομα αὐτοῦ ζήσεται εἰς τὸν αἰῶνα.",
+"gloss": "A wise man will instruct his own people … The life of a man [is] in a number of days, and the days of Israel [are] innumerable. The wise man among his people will inherit trust, and his name will live forever.",
+"claim": "The sage says the wise man instructs his people, is filled with blessing and called blessed by all, and, though a man's days are numbered while Israel's days are countless, he will inherit honour among his people and his name will live forever.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the wise man who teaches his people",
+"ref": "Sir.37.24",
+"note": "filled with blessing; called blessed by all; his name lives forever"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"keyTerms": [
+{
+"lemma": "σοφός",
+"gloss": "wise"
+},
+{
+"lemma": "Ἰσραήλ",
+"gloss": "Israel"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Sir.37.27a",
+"ref": "Sir.37.27",
+"end": "Sir.37.31",
+"heb": "τέκνον, ἐν τῇ ζωῇ σου πείρασον τὴν ψυχὴν σου, … μὴ ἀπληστεύου ἐν πάσῃ τρυφῇ, καὶ μὴ ἐκχυθῇς ἐπὶ ἐδεσμάτων· … δἰ ἀπληστίαν πολλοὶ ἐτελεύτησαν, ὁ δὲ προσέχων προσθήσει ζωήν.",
+"gloss": "Child, in your life test your soul … Do not be insatiable in every luxury, and do not pour yourself out upon foods. … Because of insatiability many have died, but the one who takes heed will add life.",
+"claim": "The sage tells his child to test what is bad for himself and not give it, since not everything suits everyone, not to be greedy for delicacies, for overeating brings sickness and has killed many, while the careful man prolongs his life.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 37.28 reads 'σὺ γὰρ πάντα πᾶσιν συμφέρει' where the sense requires οὐ ('not everything profits everyone'); the reading follows the evident οὐ."
+},
+"keyTerms": [
+{
+"lemma": "ἀπληστία",
+"gloss": "insatiability"
+},
+{
+"lemma": "τρυφή",
+"gloss": "luxury"
+},
+{
+"lemma": "χολέρα",
+"gloss": "nausea"
+}
+]
+},
+{
+"id": "Sir.38.1a",
+"ref": "Sir.38.1",
+"end": "Sir.38.3",
+"heb": "πρὸς τὰς χρείας τιμαίς αὐτοῦ, καὶ γὰρ αὐτὸν ἔκτισεν Κύριος· … παρὰ γὰρ Γψἰστου ἐστὶν ἴασις,",
+"gloss": "… according to need honour him with honours, for indeed the Lord created him; for from the Most High is healing.",
+"claim": "The sage commands honouring the physician as needed because the Lord created him and healing comes from the Most High; the physician receives gifts from the king and is admired before great men.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "Γψἰστου … μεγιστάνων",
+"note": "divine title 'Most High'; 'greatest men' (magnates) admiring the physician"
+},
+"divergence": "Hebrew Ben Sira (Cairo Geniza manuscripts) is extant for parts of this section and differs from the Greek in places; unverified.",
+"metaCandidate": "Hellenistic medical profession and royal physicians (Ptolemaic court)",
+"flag": {
+"reason": "OCR: 38.1 opens 'ίμα 1Τἰατρὸν' (τίμα ἰατρόν); 38.2 Γψἰστου."
+},
+"keyTerms": [
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+},
+{
+"lemma": "ἴασις",
+"gloss": "healing"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+}
+]
+},
+{
+"id": "Sir.38.4a",
+"ref": "Sir.38.4",
+"end": "Sir.38.8",
+"heb": "Κύριος ἔκτισεν ἐκ γῆς φάρμακα. καὶ ἀνὴρ φρόνιμος οὐ προσοχθιεῖ αὐτοῖς. … οὐκ ἀπὸ ξύλου ἐγλυκάνθη ὕδωρ (6)εἰς τὸ γνωσθῆναι τὴν ἰσχὺν αὐτοῦ; … καὶ αὐτὸς ἔδωκεν ἀνθρώποις ἐπιστήμην ἐνδοξάζεσθαι ἐν τοῖς θαυμασίοις αὐτοῦ·",
+"gloss": "The Lord created medicines from the earth, and a sensible man will not loathe them. Was not water made sweet from wood, so that his power might be known? And he gave men skill to be glorified in his marvels.",
+"claim": "The sage declares that the Lord created medicines from the earth, which the sensible do not despise, recalls that water was sweetened by wood to make his power known, and says he gave men skill so that he would be glorified in his wonders, by which the physician heals and the pharmacist mixes.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ γνωσθῆναι τὴν ἰσχὺν αὐτοῦ",
+"gloss": "so that his power might be known",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "other",
+"heb": "ἐνδοξάζεσθαι ἐν τοῖς θαυμασίοις αὐτοῦ",
+"gloss": "to be glorified in his marvels",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.15.25",
+"type": "back_reference",
+"note": "the wood thrown into the water that became sweet (וַיִּמְתְּקוּ הַמָּיִם / ἐγλυκάνθη ὕδωρ)",
+"to": [
+"Exod.15.25a"
+]
+}
+],
+"ambiguity": "ἰσχὺν αὐτοῦ: 'its power' (the wood's) or 'his power' (God's); ἐνδοξάζεσθαι: God glorified or men gaining glory.",
+"keyTerms": [
+{
+"lemma": "φάρμακον",
+"gloss": "medicine"
+},
+{
+"lemma": "ἐπιστήμη",
+"gloss": "skill"
+},
+{
+"lemma": "ἰσχύς",
+"gloss": "power"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.38.4a -> Exod.15.25: ἐγλυκάνθη ὕδωρ"
+]
+},
+{
+"id": "Sir.38.9a",
+"ref": "Sir.38.9",
+"end": "Sir.38.11",
+"heb": "τέκνον, ἐν ἀρρωστήματί σου μὴ παράβλεπε, ἀλλ εδξαι Κυρίῳ, … καὶ αὐτὸς ἰάσεταί σε",
+"gloss": "Child, in your sickness do not be negligent, but pray to the Lord, and he will heal you.",
+"claim": "The sage tells his child, when sick, to pray to the Lord, who will heal him, to put away fault, cleanse his heart from sin, and offer fragrant grain-offering and a rich sacrifice.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 38.9 εδξαι (εὖξαι); 38.10 εδθυνον; 38.11 ὑπάρχαον ('as one not existing'? obscure)."
+},
+"keyTerms": [
+{
+"lemma": "ἀρρώστημα",
+"gloss": "sickness"
+},
+{
+"lemma": "εὔχομαι",
+"gloss": "pray"
+},
+{
+"lemma": "ἰάομαι",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Sir.38.12a",
+"ref": "Sir.38.12",
+"end": "Sir.38.15",
+"heb": "καὶ ἰατρῷ δὸς τόπον, (12)καὶ γὰρ αὐτὸν ἔκτισεν Κύριος. … καὶ γὰρ αὐτοὶ Κυρίὰυ δεηθήσονται, ἵνα εὐοδώσῃ αὐτοῖς ἀνάπαυσιν καὶ ἴασιν χάριν ἐμβιώσεαος. … ὁ ἁμαρτάνων ἔναντι τοῦ ποιῆσαντος αὐτὸν ἐμπέσοι εἰς χεῖρας ἰατροῦ",
+"gloss": "And to a physician give place, for indeed the Lord created him. … For they too will pray to the Lord, that he may prosper for them relief and healing for the sake of preserving life. The one sinning before the one who made him, may he fall into the hands of a physician.",
+"claim": "The sage tells the hearer to give the physician place, since the Lord created him and there are times when success is in physicians' hands, for they too pray to the Lord for success in healing; the one who sins against his Maker will fall into a physician's hands.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εὐοδώσῃ αὐτοῖς ἀνάπαυσιν καὶ ἴασιν",
+"gloss": "that he may grant them success in relief and healing",
+"class": "content",
+"who": "the physicians who pray"
+}
+],
+"ambiguity": "38.15 ἐμπέσοι (optative) may be a wish or a curse; whether falling into a physician's hands is punishment or remedy is left open.",
+"flag": {
+"reason": "OCR: 38.14 Κυρίὰυ, ἐμβιώσεαος."
+},
+"keyTerms": [
+{
+"lemma": "ἰατρός",
+"gloss": "physician"
+},
+{
+"lemma": "εὐοδόω",
+"gloss": "prosper"
+},
+{
+"lemma": "ἐμβίωσις",
+"gloss": "preservation of life"
+}
+]
+},
+{
+"id": "Sir.38.16a",
+"ref": "Sir.38.16",
+"end": "Sir.38.17",
+"heb": "τέκνον, ἐπὶ νεκρῷ κατάγαγε δάκρυα, … καὶ μὴ ὑπερίδῃς τὴν ταφὴν αὐτοῦ.",
+"gloss": "Child, over a dead man let fall tears … and do not neglect his burial.",
+"claim": "The sage commands weeping and lamenting for the dead, wrapping the body as is due, not neglecting burial, and mourning bitterly for a day or two as he deserves, to avoid reproach, then taking comfort.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "χάριν διαβολῆς",
+"gloss": "on account of slander (to avoid reproach)",
+"class": "causal",
+"who": "the mourner"
+},
+{
+"marker": "other",
+"heb": "λύπης ἕνεκα",
+"gloss": "because of grief",
+"class": "causal",
+"who": "the mourner"
+}
+],
+"metaCandidate": "Jewish and Hellenistic mourning customs (duration of mourning)",
+"keyTerms": [
+{
+"lemma": "νεκρός",
+"gloss": "dead man"
+},
+{
+"lemma": "θρῆνος",
+"gloss": "lament"
+},
+{
+"lemma": "ταφή",
+"gloss": "burial"
+}
+]
+},
+{
+"id": "Sir.38.18a",
+"ref": "Sir.38.18",
+"end": "Sir.38.23",
+"heb": "ὰπὸ λύπης γὰρ ἐκβαίνει θάνατος. … μὴ ἐπιλάθῃ, οὐ γάρ ἐστιν ἐπάνοδος, … μνήσθητι ὅτι τὸ κρίμα αὐτοῦ οὕτω ὡς καὶ τὸ σόν· ἐμοὶ ἐχθὲς καὶ σοὶ σήμερον.",
+"gloss": "… from grief comes death. … Do not forget, for there is no return … Remember that his judgement [is] thus as also yours: to me yesterday, and to you today.",
+"claim": "The sage warns that grief leads to death and saps strength, tells the mourner to turn grief away and remember the end, since the dead do not return and grief helps him not; the dead man's lot will be the mourner's, 'mine yesterday, yours today', and when the dead is at rest his memory should rest.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "instruction",
+"criterion": "Second-person imperatives and prohibitions (μή + subjunctive/imperative) to a learner, with motive clauses (γάρ, ὅτι, ἵνα)."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"ambiguity": "38.22 'ἐμοὶ ἐχθὲς καὶ σοὶ σήμερον' is spoken in the voice of the dead man, without an introductory formula.",
+"flag": {
+"reason": "OCR: 38.18 ὰπὸ; 38.19 ἐν ἀπαγωγῇ ('in leading away'?) is obscure; 38.21 ἁφελήσεις; 38.23 ἐμ."
+},
+"keyTerms": [
+{
+"lemma": "λύπη",
+"gloss": "grief"
+},
+{
+"lemma": "ἐπάνοδος",
+"gloss": "return"
+},
+{
+"lemma": "κρίμα",
+"gloss": "judgement, lot"
+}
+]
+},
+{
+"id": "Sir.38.24a",
+"ref": "Sir.38.24",
+"end": "Sir.38.26",
+"heb": "Σοφία γραμματέως ἐν εὐκαιρίᾳ σχολῆς, καὶ ὁ ἐλασσούμενος πράξει αὐτοῦ σοφισθήσεται. … τί σοφισθήσεται (26)ὁ κρατῶν ἀρότρου,",
+"gloss": "The wisdom of a scribe [is] in the opportunity of leisure, and the one who has little business will become wise. How will he become wise who holds the plough …",
+"claim": "The sage states that a scribe's wisdom depends on leisure and that one with little business becomes wise, and asks how the ploughman, absorbed with oxen and furrows, can gain wisdom.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "rhetorical question",
+"criterion": "Interrogative sentences expecting a self-evident answer, within sapiential poetry."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"metaCandidate": "Egyptian 'Satire of the Trades' (Papyrus Sallier II) comparing the scribe with other trades",
+"flag": {
+"reason": "OCR: 38.26 αδλακας (αὔλακας); 38.25 numeral (26)."
+},
+"keyTerms": [
+{
+"lemma": "γραμματεύς",
+"gloss": "scribe"
+},
+{
+"lemma": "σχολή",
+"gloss": "leisure"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+}
+]
+},
+{
+"id": "Sir.38.27a",
+"ref": "Sir.38.27",
+"end": "Sir.38.30",
+"heb": "οὕτως πᾶς τέκτων καὶ ἀρχιτέκτων, ὅστις νύκτωρ ὡς ἡμέρᾳ διάγει· … οὕτως χαλκεὺς καθήμενος ἐγγὺς ἄκμονος … οὕτως κεραμεὺς καθήμενος ἐν ἔργῳ αὐτοῦ",
+"gloss": "So every craftsman and master-builder, who spends night as day … So the smith sitting near the anvil … So the potter sitting at his work.",
+"claim": "The sage describes the engraver of seals, the smith at the anvil and furnace, and the potter at his wheel, each setting his heart on finishing his work and staying awake over it.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "comparison",
+"criterion": "Similes and comparisons (ὡς ... οὕτως) in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"metaCandidate": "Egyptian 'Satire of the Trades'; Hellenistic craft practices (seal-engraving, smithing, pottery)",
+"flag": {
+"reason": "OCR: 38.30 opens 'Τἐν'; numerals (30), (31), (34) embedded."
+},
+"keyTerms": [
+{
+"lemma": "τέκτων",
+"gloss": "craftsman"
+},
+{
+"lemma": "χαλκεύς",
+"gloss": "smith"
+},
+{
+"lemma": "κεραμεύς",
+"gloss": "potter"
+}
+]
+},
+{
+"id": "Sir.38.31a",
+"ref": "Sir.38.31",
+"end": "Sir.38.34",
+"heb": "ἄυευ αὐτῶν οὐκ οἰκισθήσεται πόλις, … καὶ ἐν ἐκκλησίᾳ οὐχ ὑπεραλοῦνται, … ἀλλὰ κτίσμα αἰῶνος τηρήσουσιν, καὶ ἡ δέησις αὐτῶν ἐν ἐργασίᾳ τέχνης.",
+"gloss": "Without them a city will not be inhabited … and in the assembly they will not leap above [others] … but they will maintain the fabric of the age, and their prayer [is] in the work of [their] craft.",
+"claim": "The sage says craftsmen trust their hands and each is skilled in his work, that no city can be inhabited without them, yet they do not hold office in the assembly or sit as judges or speak in proverbs; they sustain the fabric of the world, and their prayer is in their craft.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"metaCandidate": "Egyptian 'Satire of the Trades'",
+"flag": {
+"reason": "OCR: 38.32 ἄυευ; 38.33 'ἐs ὶ' and ἐκφάναοσιν."
+},
+"keyTerms": [
+{
+"lemma": "τέχνη",
+"gloss": "craft"
+},
+{
+"lemma": "κτίσμα",
+"gloss": "created order, fabric"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "assembly"
+}
+]
+},
+{
+"id": "Sir.38.34a",
+"ref": "Sir.38.34",
+"end": "Sir.39.3",
+"heb": "Πλὴν τοῦ ἐπιδόντος τὴν ψυχὴν αὐτοῦ καὶ διανοουμένου ἐν νόμῳ Ὑψίστου, … σοφίαν πάντων ἀρχαίων ἐκζητήσει, καὶ ἐν προφητείαις ἀσχοληθήσεται· … ἀπόκρυφα παροιμιῶν ἐκζητήσει, καὶ ἐν αἰνίγμασι παραβολῶν ἀναστραφήσεται.",
+"gloss": "But the one who gives his soul and meditates in the law of the Most High will seek out the wisdom of all the ancients, and will be occupied with prophecies … He will seek out the hidden things of proverbs, and will be conversant with the riddles of parables.",
+"claim": "The sage states that the one who devotes himself to the law of the Most High seeks out the wisdom of the ancients and is occupied with prophecies, preserves the discourse of renowned men, and penetrates the subtleties and hidden meanings of proverbs and parables.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "the sage",
+"of": "the scribe devoted to the law",
+"ref": "Sir.38.34",
+"note": "contrasted favourably with the craftsmen"
+}
+],
+"subject": [
+"the_text",
+"law",
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "νόμῳ Ὑψίστου",
+"note": "divine title 'Most High' (superlative); the scribe is set apart (Πλήν) from the craftsmen"
+},
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "παραβολή",
+"gloss": "parable"
+},
+{
+"lemma": "παροιμία",
+"gloss": "proverb"
+}
+]
+},
+{
+"id": "Sir.39.4a",
+"ref": "Sir.39.4",
+"end": "Sir.39.5",
+"heb": "ἀνὰ μέσον μεγιστάνων ὑπηρετήσει, καὶ ἔναντι ἡγουμένου ὀφθήσεται· … ἐν γῇ ἀλλοτρίων ἐθνῶν δωλεύσεται, ἀγαθὰ γὰρ καὶ κακὰ ἐν ἀνθρώποις ἐπείρασεν. … τὴν καρδίαν αὐτοῦ ἐπιδώσει ὀρθρίσαι πρὸς Κύριον τὸν ποιήσαντα αὐτόν,",
+"gloss": "Among great men he will serve, and before a ruler he will appear … in a land of foreign nations he will travel through, for good and evil things among men he has tested. … He will give his heart to rise early to the Lord who made him.",
+"claim": "The sage says the scribe serves among great men, appears before rulers, travels in foreign lands and learns good and evil among men, and rises early to pray to the Lord his Maker and to entreat the Most High for his sins.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "μεγιστάνων … Ὑψίστου",
+"note": "'greatest men' (magnates) whom he serves; divine title 'Most High'"
+},
+"flag": {
+"reason": "OCR: 39.4 δωλεύσεται (likely διελεύσεται, 'travel through'); 39.5 σροσευχῆ."
+},
+"keyTerms": [
+{
+"lemma": "ὑπηρετέω",
+"gloss": "serve"
+},
+{
+"lemma": "ἀλλότριος",
+"gloss": "foreign"
+},
+{
+"lemma": "ὀρθρίζω",
+"gloss": "rise early"
+}
+]
+},
+{
+"id": "Sir.39.6a",
+"ref": "Sir.39.6",
+"end": "Sir.39.8",
+"heb": "ἐὰν Κύριος ὁ μέγας θελήσῃ, πνεύματι συνέσεως ἐμπλησθήσεται· … ἀνομβρήσει ῥήματα σοφίας αὐτός, … καὶ ἐυ νόμῳ διαθήκης Κυρίου καυχήσεται.",
+"gloss": "If the Lord, the great one, wills, he will be filled with a spirit of understanding; he will pour forth words of wisdom … and in the law of the covenant of the Lord he will boast.",
+"claim": "The sage says that if the great Lord wills, the scribe will be filled with a spirit of understanding, pour out words of wisdom, give thanks in prayer, have his counsel and knowledge directed, meditate on hidden things, make his teaching shine, and boast in the law of the Lord's covenant.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"the_text",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐὰν Κύριος ὁ μέγας θελήσῃ",
+"gloss": "if the great Lord wills",
+"class": "condition",
+"who": "God"
+}
+],
+"ambiguity": "39.7 αὐτός may be the Lord directing the scribe's counsel, or the scribe directing his own.",
+"flag": {
+"reason": "OCR: 39.7 ρὐτὸς, ἐυ, διαοοηθήσεται; 39.8 παιδείαο διδασααλίας."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα συνέσεως",
+"gloss": "spirit of understanding"
+},
+{
+"lemma": "ῥῆμα σοφίας",
+"gloss": "word of wisdom"
+},
+{
+"lemma": "νόμος διαθήκης",
+"gloss": "law of the covenant"
+}
+]
+},
+{
+"id": "Sir.39.9a",
+"ref": "Sir.39.9",
+"end": "Sir.39.11",
+"heb": "αἰνέσουσιν τὴυ σύνεσιν αὐτοῦ πολλοί, … τὴν σοφίαυ αὐτοῦ διηγήσονται ἔθνη, καὶ τὸυ ἔπαινου αὐτοῦ ἐξαγγελεῖ ἐκκλησία· … ἐὰν ἐμμείνῃ, ὄνομα καταλείψει ἡ χίλιοι,",
+"gloss": "Many will praise his understanding … The nations will recount his wisdom, and the assembly will proclaim his praise. If he remains, he will leave a name [greater] than a thousand.",
+"claim": "The sage says many will praise the scribe's understanding, it will never be blotted out, his memory and name will live for generations, nations will tell of his wisdom and the assembly proclaim his praise, and if he lives long he leaves a name above a thousand, and if he dies that suffices him.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"evaluations": [
+{
+"evaluator": "many / the nations / the assembly",
+"of": "the scribe",
+"ref": "Sir.39.9",
+"note": "praise his understanding and wisdom"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "proverb",
+"criterion": "Self-contained sapiential sayings in bicola with synonymous or antithetic parallelism, gnomic present/future verbs."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ὄνομα καταλείψει ἡ χίλιοι",
+"note": "his name will exceed that of a thousand"
+},
+"flag": {
+"reason": "39.11 'ἡ χίλιοι' (ἤ, 'than a thousand') with no comparative and 'ἐμποιεῖ αὐτῷ' (sense 'it suffices him'?) are obscure; OCR ὄυομα, μνημοσύνου."
+},
+"keyTerms": [
+{
+"lemma": "σύνεσις",
+"gloss": "understanding"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "μνημόσυνον",
+"gloss": "memorial"
+}
+]
+},
+{
+"id": "Sir.39.12a",
+"ref": "Sir.39.12",
+"end": "Sir.39.15",
+"heb": "Ἔτι διανοηθεὶς ἐκδιηγήσομαι, καὶ ὡς διχομηνία ἐπληρώθην. … εἰσακούσατέ μου, υἱὰρὶ ὅσιοι, … καὶ οὕτως ἐρεῖτε ἐν ἐξομολογήσει",
+"gloss": "Yet, having reflected, I will recount, and like the full moon I have been filled. Hear me, holy sons … And thus you will say in thanksgiving:",
+"claim": "The sage says he will speak further of what he has pondered, being full like the full moon, calls his holy sons to listen and flourish like rose, incense and lily, to bless the Lord for all his works and magnify his name with song and lyre, and gives them the words to say.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the 'holy sons' (the sage's pupils)",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "autobiographical statement",
+"criterion": "First-person statement by the teacher about his own experience or labour."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"flag": {
+"reason": "OCR: 39.13 υἱὰρὶ, όεύματος; 39.14 Κύριρν."
+},
+"keyTerms": [
+{
+"lemma": "ἐκδιηγέομαι",
+"gloss": "recount"
+},
+{
+"lemma": "διχομηνία",
+"gloss": "full moon"
+},
+{
+"lemma": "ἐξομολόγησις",
+"gloss": "thanksgiving"
+}
+]
+},
+{
+"id": "Sir.39.16a",
+"ref": "Sir.39.16",
+"end": "Sir.39.18",
+"heb": "Τὰ ἔργα Κυρίου πάντα ὅτι καλὰ σφόδρα, καὶ πᾶν πρόσταγμα ἐν καιρῷ αὐτοῦ ἔσται· … ἐν λόγῳ αὐτοῦ ἔστη ὡς θιμωνιὰ ὕδωρ,",
+"gloss": "The works of the Lord all are very good, and every command will be in its time. … By his word the water stood as a heap.",
+"claim": "In the hymn the sage gives, the Lord's works are all very good and every command comes in its time; none should ask 'what is this?', since all will be sought out in its time; by his word the water stood as a heap, all his will is done at his command, and none can diminish his salvation.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"reality",
+"history_geography"
+],
+"form": {
+"label": "hymn",
+"criterion": "Call to praise followed by praise of the works of the Lord in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"links": [
+{
+"ref": "Gen.1.31",
+"type": "callback",
+"note": "all that God made 'very good' (טוֹב מְאֹד) / καλὰ σφόδρα",
+"to": [
+"Gen.1.31a"
+]
+},
+{
+"ref": "Exod.15.8",
+"type": "callback",
+"note": "waters standing as a heap (נִצְּבוּ כְמוֹ־נֵד נֹזְלִים) / ἔστη ὡς θιμωνιὰ ὕδωρ",
+"to": [
+"Exod.15.6a"
+]
+}
+],
+"flag": {
+"reason": "The link to Exod.15.8 rests on 'heap' (θιμωνιά, here rendering what may be Hebrew נֵד); unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἔργον",
+"gloss": "work"
+},
+{
+"lemma": "καλός",
+"gloss": "good"
+},
+{
+"lemma": "πρόσταγμα",
+"gloss": "command"
+},
+{
+"lemma": "θιμωνιά",
+"gloss": "heap"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.39.16a -> Gen.1.31: καλὰ σφόδρα",
+"link_words_not_in_target: Sir.39.16a -> Exod.15.8: ἔστη ὡς θιμωνιὰ ὕδωρ"
+]
+},
+{
+"id": "Sir.39.19a",
+"ref": "Sir.39.19",
+"end": "Sir.39.21",
+"heb": "ἔργα πάσης σαρκὸς ἐνώπιον αὐτοῦ, καὶ οὐκ ἔστιν κρυβῆοαι ἀπὸ τῶν ὀφθαλμῶν αὐτοῦ· … ἀπὸ τοῦ αἰῶνος εἰς τὸν αἰῶνα ἐπέβλεψεν, καὶ οὐθέν ἐστιν θαυμάσιον ἐναντίον αὐτοῦ. … πάντα γὰρ εἰς χρείας αὐτῶν ἔκτισται.",
+"gloss": "The works of all flesh [are] before him, and there is no hiding from his eyes. From age to age he has looked, and nothing is marvellous before him. … for all things have been created for their uses.",
+"claim": "The hymn declares that all human works are before the Lord and nothing is hidden from him, that he sees from eternity to eternity and nothing is astonishing to him, and that everything was created for its purpose.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "Call to praise followed by praise of the works of the Lord in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "πάντα γὰρ εἰς χρείας αὐτῶν ἔκτισται",
+"gloss": "for all things were created for their uses",
+"class": "purpose",
+"who": "God (the Creator)"
+}
+],
+"flag": {
+"reason": "OCR: 39.19 κρυβῆοαι; 39.21 τοῦτος."
+},
+"keyTerms": [
+{
+"lemma": "αἰών",
+"gloss": "age"
+},
+{
+"lemma": "θαυμάσιος",
+"gloss": "marvellous"
+},
+{
+"lemma": "χρεία",
+"gloss": "use"
+}
+]
+},
+{
+"id": "Sir.39.22a",
+"ref": "Sir.39.22",
+"end": "Sir.39.25",
+"heb": "ἡ εὐλογία αὐτοῦ ὡς ποταμὸς ἐπεκάλυψεν, … οὕτως ὀργὴν αὐτοῦ ἔθνη κληρονομήσει, (29)ὡς μετέστρεψεν ὕδατα εἰς ἅλμην. … ἀγαθὰ τοῖς ἀγαθοῖς ἔκτισται ἀπʼ ἀρχῆς. οὕτως τοῖς ἁμαρτωλοῖς κακά.",
+"gloss": "His blessing covered like a river … so the nations will inherit his wrath, as he turned waters into salt. … Good things for the good were created from the beginning, so for the sinners evil things.",
+"claim": "The hymn says the Lord's blessing overflows like a river and floods dry land, while the nations inherit his wrath as when he turned waters to salt; his ways are straight for the holy and stumbling-blocks for the lawless, good things being created from the beginning for the good and evil things for sinners.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "Call to praise followed by praise of the works of the Lord in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"links": [
+{
+"ref": "Ps.107.34",
+"type": "callback",
+"note": "fruitful land turned to salt (לִמְלֵחָה) / μετέστρεψεν ὕδατα εἰς ἅλμην",
+"to": [
+"Ps.107.33a"
+]
+}
+],
+"ambiguity": "Which event 'turned waters into salt' is not stated.",
+"flag": {
+"reason": "OCR: 39.24 'ρἱ ὀδοὶ' (αἱ ὁδοί)."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογία",
+"gloss": "blessing"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "ἅλμη",
+"gloss": "salt water"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.39.22a -> Ps.107.34: μετέστρεψεν ὕδατα εἰς ἅλμην"
+]
+},
+{
+"id": "Sir.39.26a",
+"ref": "Sir.39.26",
+"end": "Sir.39.27",
+"heb": "ἁρχὴ πάσης χρείας εἰς ζωὴν ἀνθρώπου. … ταῦτα πάντα τοῖς εὐσεβέσιν εἰς ἀγαθά, οὕτως τοῖς ἁμαρτωλοῖς τραπήσεται εἰς κακά.",
+"gloss": "Chief of every need for the life of man … All these for the godly [are] for good; so for the sinners they will be turned to evil.",
+"claim": "The hymn lists the chief necessities of human life (water, fire, iron, salt, wheat flour, honey, milk, the blood of the grape, oil, clothing) and says they are good for the godly but turn to evil for sinners.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "Call to praise followed by praise of the works of the Lord in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"priority": {
+"kind": "ranking",
+"heb": "ἁρχὴ πάσης χρείας",
+"note": "the listed goods are the 'chief' (beginning) of every need of human life"
+},
+"divergence": "Hebrew Ben Sira for 39.27 onward is also attested at Masada (MasSir); unverified.",
+"keyTerms": [
+{
+"lemma": "χρεία",
+"gloss": "need"
+},
+{
+"lemma": "εὐσεβής",
+"gloss": "godly"
+},
+{
+"lemma": "ἁμαρτωλός",
+"gloss": "sinner"
+}
+]
+},
+{
+"id": "Sir.39.28a",
+"ref": "Sir.39.28",
+"end": "Sir.39.31",
+"heb": "ἔοτιν πνεύματα ἄ εἰς ἐκδίκησιν ἔκτισται, … πῦρ καὶ χάλαζα καὶ λιμὸς καὶ θάνατος, πάντα ταῦτα εἰς ἐκδίκησιν ἔκτισται· … ἐν τῇ ἐντολῇ αὐτοῦ εὐφρανθήσονται,",
+"gloss": "There are winds which for vengeance have been created … Fire and hail and famine and death, all these for vengeance have been created … In his command they will rejoice.",
+"claim": "The hymn declares that certain winds (spirits), fire, hail, famine, death, wild beasts, scorpions, vipers and the avenging sword were created for vengeance on the ungodly; at the time of the end they pour out their strength and appease their Maker's anger, and they rejoice in his command and do not transgress his word.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the pupil/hearer of the instruction ('child')",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "Call to praise followed by praise of the works of the Lord in parallel cola."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς ἐκδίκησιν ἔκτισται",
+"gloss": "created for vengeance",
+"class": "purpose",
+"who": "God (the Creator)"
+}
+],
+"ambiguity": "πνεύματα may be 'winds' or 'spirits'.",
+"flag": {
+"reason": "OCR: 39.28 ἔοτιν; 39.30 εἰο."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "wind, spirit"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+},
+{
+"lemma": "ἀσεβής",
+"gloss": "ungodly"
+}
+]
+},
+{
+"id": "Sir.39.32a",
+"ref": "Sir.39.32",
+"end": "Sir.39.35",
+"heb": "διὰ τοῦτο ἐξ ἀρχῆς ἐστηρίχθην καὶ διενοήθην καὶ ἐν γραφῇ ἀφῆκα. … καὶ οὐκ ἔστιν εἰπεῖν Τοῦτο τούτου πονηρότερον, πάντα γὰρ ἐν καιρῷ εὐδοκιμηθήσεται. … καὶ νῦν ἐν πάσῃ καρδίᾳ καὶ στόματι ὑμνήσαμεν. καὶ εὐλογήσατε τὸ ὄνομα Κυρίου.",
+"gloss": "Because of this from the beginning I was resolved and I pondered, and in writing I left [it]. … And it is not possible to say, 'This is worse than that,' for all things in their time will be approved. And now with all heart and mouth sing hymns, and bless the name of the Lord.",
+"claim": "The sage states that he was convinced from the beginning and set this down in writing: the Lord's works are all good, supplying every need in its hour, none worse than another, all approved in their time; he closes with a call to praise and bless the Lord's name.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (the sage-teacher of the book)",
+"mediator": null
+},
+"addressee": "the 'holy sons' and readers",
+"subject": [
+"the_text",
+"god_nature",
+"reality"
+],
+"form": {
+"label": "autobiographical statement",
+"criterion": "First-person statement by the teacher about his own experience or labour."
+},
+"setting": "Wisdom instruction of Ben Sira; no narrative setting stated; addressed to a learner and, by the book's own frame, to Jewish readers.",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτο",
+"gloss": "because of this",
+"class": "causal",
+"who": "the author (reason for writing)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Τοῦτο τούτου πονηρότερον",
+"note": "a comparison the text forbids: no work of the Lord is worse than another"
+},
+"links": [
+{
+"ref": "Sir.39.16",
+"type": "repetition",
+"note": "τὰ ἔργα Κυρίου πάντα (ἀγαθά / καλὰ σφόδρα) resumes the hymn's opening",
+"to": [
+"Sir.39.16a"
+]
+},
+{
+"ref": "Sir.39.17",
+"type": "repetition",
+"note": "οὐκ ἔστιν εἰπεῖν ... ἐν καιρῷ formula",
+"to": [
+"Sir.39.16a"
+]
+}
+],
+"flag": {
+"reason": "39.35 ὑμνήσαμεν (aorist indicative 'we sang') where an imperative is expected; read as a call to praise."
+},
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "writing"
+},
+{
+"lemma": "ἀγαθός",
+"gloss": "good"
+},
+{
+"lemma": "εὐδοκιμέω",
+"gloss": "be approved"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.39.32a -> Sir.39.16: ἀγαθά"
+]
+},
+{
+"id": "Sir.40.1a",
+"ref": "Sir.40.1",
+"end": "Sir.40.7",
+"heb": "Ἀσχολία μεγάλη ἔκτισται παντὶ ἀνθρώπαῳ, καὶ ζυγὸς βαρὺς ἐπὶ υἱοὺς Ἀδάμ, … ὕπνος νυκτὸς ἀλλοιοῖ γνῶσιν",
+"gloss": "Great occupation has been created for every human, and a heavy yoke upon the sons of Adam, … sleep of night alters his knowledge",
+"claim": "Ben Sira states that toil and a heavy yoke were created for every human from the day of leaving the womb to burial in the mother of all, for the enthroned and the lowly alike, and that anxiety, fear of death and troubled dreams disturb even a person's rest.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "sapiential saying",
+"criterion": "Bicola in synonymous/antithetic parallelism with gnomic present/future verbs, no narrative chain."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"flag": {
+"reason": "OCR damage in Swete text affects wording: 'ἀνθρώπαῳ' (40.1), 'εἰς.' (40.1), 'ἁπ' (40.6), 'πολέsμοο' (40.6); verses 40.5-6 carry inline earlier verse numbers '(5)', '(7)', so the verse division is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀσχολία",
+"gloss": "occupation, business"
+},
+{
+"lemma": "ζυγός",
+"gloss": "yoke"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+}
+]
+},
+{
+"id": "Sir.40.8a",
+"ref": "Sir.40.8",
+"end": "Sir.40.11",
+"heb": "καὶ ἐπὶ ἁμαρτωλῶν ἑπταπλάσια πρὸς ταῦτα· … ἐπὶ τοὺς ἀνόμους ἐκτίσθη ταῦτα πάντα, καὶ δι᾿ αὐτοὺς ἐγένετο ὁ κατακλυσμός.",
+"gloss": "and upon sinners sevenfold beyond these … for the lawless all these things were created, and because of them the flood came.",
+"claim": "Ben Sira states that these afflictions fall on all flesh, human and beast, sevenfold upon sinners; that death, blood, strife and sword were created for the lawless, and that the flood came because of them; and that all that is from earth returns to earth.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity",
+"history_geography",
+"reality"
+],
+"form": {
+"label": "sapiential saying",
+"criterion": "Bicola in synonymous/antithetic parallelism with gnomic present/future verbs, no narrative chain."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"priority": {
+"kind": "ranking",
+"heb": "καὶ ἐπὶ ἁμαρτωλῶν ἑπταπλάσια πρὸς ταῦτα·",
+"note": "Sinners receive sevenfold the afflictions common to all flesh."
+},
+"links": [
+{
+"ref": "Gen.7.17",
+"type": "back_reference",
+"note": "'ὁ κατακλυσμός' names the flood of Genesis (Hebrew הַמַּבּוּל)",
+"to": [
+"Gen.7.17a"
+]
+}
+],
+"flag": {
+"reason": "OCR 'όομφαία' (40.9) for ῥομφαία."
+},
+"keyTerms": [
+{
+"lemma": "ἄνομος",
+"gloss": "lawless"
+},
+{
+"lemma": "κατακλυσμός",
+"gloss": "flood"
+},
+{
+"lemma": "ἑπταπλάσιος",
+"gloss": "sevenfold"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Sir.40.8a -> Gen.7.17: ὁ κατακλυσμός"
+]
+},
+{
+"id": "Sir.40.12a",
+"ref": "Sir.40.12",
+"end": "Sir.40.17",
+"heb": "πᾶν δῶρον καὶ ἀδικία ἐξαλειφθήσεται, καὶ πίστις εἰς τὸν αἰῶνα στήσεται. … χρήματα ἀδίκων ὡς ποταμὸς ξηρανθήσεται, … χάρις ὡς παράδεισος ἐν εὐλογίαις, καὶ ἐλεημοσύνη εἰς τὸν αἰῶνα διαμενεῖ.",
+"gloss": "Every gift and injustice will be wiped out, and faithfulness will stand for ever. … The goods of the unjust will dry up like a river, … Grace is like a garden in blessings, and almsgiving will remain for ever.",
+"claim": "Ben Sira states that bribery and injustice will be wiped out while faithfulness stands for ever, that the wealth of the unjust will vanish like a dried river and the offspring of the ungodly will not spread, while kindness and almsgiving endure for ever.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "sapiential saying",
+"criterion": "Bicola in synonymous/antithetic parallelism with gnomic present/future verbs, no narrative chain."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"flag": {
+"reason": "OCR 'ὸίζαι' (40.15) for ῥίζαι; syntax of 40.13-14 (subject of 'when he opens his hands he will rejoice') is unclear."
+},
+"keyTerms": [
+{
+"lemma": "δῶρον",
+"gloss": "gift, bribe"
+},
+{
+"lemma": "πίστις",
+"gloss": "faithfulness"
+},
+{
+"lemma": "ἐλεημοσύνη",
+"gloss": "almsgiving, mercy"
+}
+]
+},
+{
+"id": "Sir.40.18a",
+"ref": "Sir.40.18",
+"end": "Sir.40.25",
+"heb": "ζωὴ αὐτάρκους ἐργάτου γλυκανθήσεται, καὶ ὑπέρ ἀμφότερα ὁ εὑρίσκων θησαυρόν. … οἶνος καὶ μουσικὰ εὐφραίνουσιν καρδίαν, καὶ ὑπέρ ἀμφότερα ἀγάπησις σοφίας.",
+"gloss": "The life of a self-sufficient worker will be made sweet, and above both is the one who finds a treasure. … Wine and music gladden the heart, and above both is love of wisdom.",
+"claim": "Ben Sira lists pairs of goods and names one that surpasses both in each: finding treasure, a blameless wife, love of wisdom, a pleasant tongue, green growth of seed, a wife with her husband, almsgiving, and a wife esteemed above gold and silver.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "numerical/comparative saying series",
+"criterion": "Repeated formula 'A and B ..., and above both C' (καὶ ὑπέρ ἀμφότερα) in each bicolon."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"priority": {
+"kind": "ranking",
+"heb": "καὶ ὑπέρ ἀμφότερα ἀγάπησις σοφίας.",
+"note": "Each verse ranks a third good above two named goods (e.g. love of wisdom above wine and music; almsgiving above brothers and help; a wife above gold and silver)."
+},
+"flag": {
+"reason": "Stray OCR in 40.24 'δύσεται' (sense 'will rescue', ῥύσεται); 40.22 'χλόην σπόρου' as object of desire is odd."
+},
+"keyTerms": [
+{
+"lemma": "ὑπέρ",
+"gloss": "above, beyond"
+},
+{
+"lemma": "ἀμφότεροι",
+"gloss": "both"
+},
+{
+"lemma": "σοφία",
+"gloss": "wisdom"
+}
+]
+},
+{
+"id": "Sir.40.26a",
+"ref": "Sir.40.26",
+"end": "Sir.40.27",
+"heb": "χρήματα καὶ ἰσχὺς ἀνυψώσουσιν καρδίαν, καὶ ὑπέρ ἀμφότερα φόβος Κυρίου· … φόβος Κυρίου ὡς παράδεισος εὐλογίας, καὶ ὑπέρ πᾶσαν δόξαν ἐκάλυψαν αὐτόν.",
+"gloss": "Goods and strength lift up the heart, and above both is the fear of the Lord; … The fear of the Lord is like a garden of blessing, and above all glory they covered him.",
+"claim": "Ben Sira states that the fear of the Lord surpasses wealth and strength, that it lacks nothing and needs no seeking of help, and that it is like a garden of blessing covering above all glory.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "comparative saying",
+"criterion": "Climactic member of the 'above both' (ὑπέρ ἀμφότερα) series, in parallel bicola."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"priority": {
+"kind": "ranking",
+"heb": "καὶ ὑπέρ ἀμφότερα φόβος Κυρίου·",
+"note": "The fear of the Lord is ranked above wealth and strength, and 'above all glory' (ὑπέρ πᾶσαν δόξαν)."
+},
+"flag": {
+"reason": "40.27 'ἐκάλυψαν' (they covered) has no clear plural subject; the referent of 'him' is unclear."
+},
+"keyTerms": [
+{
+"lemma": "φόβος Κυρίου",
+"gloss": "fear of the Lord"
+},
+{
+"lemma": "ἐλάττωσις",
+"gloss": "diminution, lack"
+},
+{
+"lemma": "παράδεισος",
+"gloss": "garden"
+}
+]
+},
+{
+"id": "Sir.40.28a",
+"ref": "Sir.40.28",
+"end": "Sir.40.31",
+"heb": "τέκνον, ζωὴν ἐπαιτήσεως μὴ βιώσῃς· κρεῖσσον ἀποθανεῖν ἡ ἐπαιτεῖν. … ἐν στόματι ἀναιδοῦς γλυκανθήσεται ἐπαίτησις, καὶ ἐν κοιλίᾳ αὐτοῦ πῦρ καήσεται.",
+"gloss": "Child, do not live a life of begging; better to die than to beg. … In the mouth of the shameless begging will be sweet, and in his belly fire will burn.",
+"claim": "Ben Sira warns his pupil not to live by begging, declaring it better to die than to beg, that one who looks to another's table defiles himself with others' food, while a knowing and instructed man will guard himself.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "'child' (τέκνον), the pupil",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "admonition with comparative saying",
+"criterion": "Vocative 'τέκνον' with prohibitive subjunctive, followed by a 'better ... than' (κρεῖσσον ... ἤ) clause."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"priority": {
+"kind": "ranking",
+"heb": "κρεῖσσον ἀποθανεῖν ἡ ἐπαιτεῖν.",
+"note": "Dying is ranked better than begging."
+},
+"flag": {
+"reason": "OCR in 40.28 'ἡ' for ἤ and 40.29 'ἀὴρ' for ἀνήρ, 'βἰος'; verse 40.30 is absorbed into 40.29 by the inline marker '(31)'."
+},
+"keyTerms": [
+{
+"lemma": "ἐπαίτησις",
+"gloss": "begging"
+},
+{
+"lemma": "κρείσσων",
+"gloss": "better"
+},
+{
+"lemma": "ἀλλότριος",
+"gloss": "another's"
+}
+]
+},
+{
+"id": "Sir.41.1a",
+"ref": "Sir.41.1",
+"end": "Sir.41.4",
+"heb": "θάνατε, ὡς πικρόν σου τὸ μνημόσυνόν ἐστιν ἀνθρώπῳ … ὦ θανατε, καλ0ν σου τὸ κρίμα ἐστὶν ἀνθρώπῳ ἐπιδεομένῳ … τοῦτο τὸ κρίμα παρὰ Κυρίου πάσῃ σαρκί, … (7)οὐκ ἔστιν ἐν 4δοῦ ἐλεγμὸς ζωῆς.",
+"gloss": "O death, how bitter is your remembrance to a man … O death, good is your sentence to a man in need … This is the sentence from the Lord for all flesh, … (7) there is not in Hades a reproof of life.",
+"claim": "Ben Sira addresses death as bitter to the prosperous and welcome to the needy and aged, tells his hearer not to fear death's sentence, since it is from the Lord for all flesh by the good pleasure of the Most High, and states that in Hades there is no reproof concerning the length of life.",
+"speaker": {
+"type": "human",
+"name": "Ben Sira (Iēsous son of Sirach)",
+"mediator": null
+},
+"addressee": "the pupil/reader",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "apostrophe and admonition",
+"criterion": "Vocative address to death (θάνατε) in parallel bicola, then prohibitive imperative to the hearer."
+},
+"setting": "Wisdom instruction of Iēsous son of Sirach the Jerusalemite (so named at Sir.50.27), addressed to pupils ('child', 'children') and readers of the book.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐν εὐδοκίὰ Ὑψίστου;",
+"note": "God is named 'the Most High' (Ὕψιστος), a superlative title."
+},
+"flag": {
+"reason": "OCR damage: 'καλ0ν' and 'θανατε' (41.2), 'εὗτε' (41.4), '4δοῦ' for ᾅδου (41.4), stray 'Ἰᵇ' (41.1); inline verse markers make the division uncertain."
+},
+"keyTerms": [
+{
+"lemma": "θάνατος",
+"gloss": "death"
+},
+{
+"lemma": "κρίμα",
+"gloss": "sentence, judgment"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+}
+]
+}
+]

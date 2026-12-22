@@ -1,0 +1,858 @@
+[
+{
+"book": "1Chr",
+"key": "1.43",
+"before": "Now these are the kings that reigned in the land of Edom, before their reigned any king over the children of Israel: Bela the son of Beor; and the name of his city was Dinhabah.",
+"after": "Now these are the kings that reigned in the land of Edom, before there reigned any king over the children of Israel: Bela the son of Beor; and the name of his city was Dinhabah. [wording corrected; the digital source text reads \"before their reigned\"]",
+"unit": "S001",
+"reason": "The possessive 'their' for the adverb 'there' is an evident transcription slip; the Hebrew לִפְנֵי מְלָךְ־מֶלֶךְ requires 'before there reigned any king', the wording of the parallel Gen 36:31 in the same edition."
+},
+{
+"book": "1Chr",
+"key": "19.2",
+"before": "And David said: 'l will show kindness unto Hanun the son of Nahash, because his father showed kindness to me.' So David sent messengers to comfort him concerning his father. And David's servants came into the land of the children of Ammon to Hanun, to comfort him.",
+"after": "And David said: 'I will show kindness unto Hanun the son of Nahash, because his father showed kindness to me.' So David sent messengers to comfort him concerning his father. And David's servants came into the land of the children of Ammon to Hanun, to comfort him. [wording corrected; the digital source text reads \"'l will\"]",
+"unit": "S004",
+"reason": "The lower-case 'l' for the pronoun 'I' is an evident digitisation slip; the Hebrew אֶעֱשֶׂה is first person singular."
+},
+{
+"book": "1Chr",
+"key": "22.6",
+"before": "Then He called for Solomon his son, and charged him to build a house for the LORD, the God of Israel.",
+"after": "Then he called for Solomon his son, and charged him to build a house for the LORD, the God of Israel. [wording corrected; the digital source text reads \"Then He called\"]",
+"unit": "S005",
+"reason": "The subject is David (named in 22:5 and 22:7), not God; the edition capitalises pronouns only of the Deity, so the capital is an evident transcription slip."
+},
+{
+"book": "1Kgs",
+"key": "8.65",
+"before": "So Solomon held the feast at that time, and all Israel with him, a great congregation, from the entrance Hamath unto the Brook of Egypt, before the LORD our God, seven days and seven days, even fourteen days.",
+"after": "So Solomon held the feast at that time, and all Israel with him, a great congregation, from the entrance of Hamath unto the Brook of Egypt, before the LORD our God, seven days and seven days, even fourteen days. [wording corrected; the digital source text reads \"from the entrance Hamath\"]",
+"unit": "S010",
+"reason": "The construct מִלְּבוֹא חֲמָת requires 'of', and the same edition reads 'entrance of Hamath' at its eight other occurrences; the dropped function word is an evident transcription slip."
+},
+{
+"book": "1Kgs",
+"key": "9.7",
+"before": "then will I cut off Israel out of the land which I have given them; and this house, which I have hallowed for My name, will I cast out of My sight; and Israel shall be a proverb and a by word among all peoples;",
+"after": "then will I cut off Israel out of the land which I have given them; and this house, which I have hallowed for My name, will I cast out of My sight; and Israel shall be a proverb and a byword among all peoples; [wording corrected; the digital source text reads \"a by word\"]",
+"unit": "S011",
+"reason": "The edition reads 'a byword' at its eight other occurrences; the split word is an evident digitisation slip (a broken word)."
+},
+{
+"book": "1Kgs",
+"key": "12.21",
+"before": "And when Rehoboam was come to Jerusalem, be assembled all the house of Judah, and the tribe of Benjamin, a hundred and fourscore thousand chosen men that were warriors, to fight against the house of Israel, to bring the kingdom back to Rehoboam the son of Solomon.",
+"after": "And when Rehoboam was come to Jerusalem, he assembled all the house of Judah, and the tribe of Benjamin, a hundred and fourscore thousand chosen men that were warriors, to fight against the house of Israel, to bring the kingdom back to Rehoboam the son of Solomon. [wording corrected; the digital source text reads \"be assembled\"]",
+"unit": "S012",
+"reason": "The Hebrew וַיַּקְהֵל is active, with Rehoboam as subject; 'be' for 'he' is an evident optical slip."
+},
+{
+"book": "1Kgs",
+"key": "18.18",
+"before": "And be answered: 'I have not troubled Israel; but thou, and thy father's house, in that ye have forsaken the commandments of the LORD, and thou hast followed the Baalim.",
+"after": "And he answered: 'I have not troubled Israel; but thou, and thy father's house, in that ye have forsaken the commandments of the LORD, and thou hast followed the Baalim. [wording corrected; the digital source text reads \"And be answered\"]",
+"unit": "S014",
+"reason": "The Hebrew וַיֹּאמֶר has Elijah as subject; 'be' for 'he' is an evident optical slip."
+},
+{
+"book": "1Kgs",
+"key": "18.29",
+"before": "And it was so, when midday was past, that they prophesied until the time of the offering of the evening offering; but their was neither voice, nor any to answer, nor any that regarded.",
+"after": "And it was so, when midday was past, that they prophesied until the time of the offering of the evening offering; but there was neither voice, nor any to answer, nor any that regarded. [wording corrected; the digital source text reads \"but their was\"]",
+"unit": "S014",
+"reason": "The possessive 'their' for the existential 'there' (Hebrew וְאֵין) is an evident transcription slip."
+},
+{
+"book": "1Kgs",
+"key": "20.36",
+"before": "Then said he unto him: 'Because thou hast not heartened to the voice of the LORD, behold, as soon as thou art departed from me, a lion shall slay thee.' And as soon as he was departed from him, a lion found him; and slew him.",
+"after": "Then said he unto him: 'Because thou hast not hearkened to the voice of the LORD, behold, as soon as thou art departed from me, a lion shall slay thee.' And as soon as he was departed from him, a lion found him; and slew him. [wording corrected; the digital source text reads \"hast not heartened to\"]",
+"unit": "S014",
+"reason": "The Hebrew לֹא־שָׁמַעְתָּ בְּקוֹל is rendered 'hearkened to the voice' throughout the edition; 'heartened' is an evident optical slip."
+},
+{
+"book": "1Kgs",
+"key": "21.19",
+"before": "And thou shalt speak unto him, saying: Thus saith the LORD: Hast thou killed, and also taken possessions? and thou shalt speak unto him, saying: Thus saith the LORD: In the place where dogs licked the blood of Naboth shall dogs lick thy blood, even thine.'",
+"after": "And thou shalt speak unto him, saying: Thus saith the LORD: Hast thou killed, and also taken possession? and thou shalt speak unto him, saying: Thus saith the LORD: In the place where dogs licked the blood of Naboth shall dogs lick thy blood, even thine.' [wording corrected; the digital source text reads \"taken possessions?\"]",
+"unit": "S014",
+"reason": "The Hebrew יָרָשְׁתָּ means 'taken possession'; the plural is an evident transcription slip."
+},
+{
+"book": "1Kgs",
+"key": "21.27",
+"before": "And it came to pass, when Ahab heard those words, that he rent his clothes, and put sackcloth upon his flesh, and fasted, and lay in sackcloth, and went softy.",
+"after": "And it came to pass, when Ahab heard those words, that he rent his clothes, and put sackcloth upon his flesh, and fasted, and lay in sackcloth, and went softly. [wording corrected; the digital source text reads \"went softy.\"]",
+"unit": "S014",
+"reason": "The Hebrew אַט is adverbial ('softly'); 'softy' is a broken word."
+},
+{
+"book": "1Kgs",
+"key": "22.24",
+"before": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah on the check, and said: 'Which way went the spirit of the LORD from me to speak unto thee?'",
+"after": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah on the cheek, and said: 'Which way went the spirit of the LORD from me to speak unto thee?' [wording corrected; the digital source text reads \"on the check,\"]",
+"unit": "S014",
+"reason": "The Hebrew עַל־הַלֶּחִי means 'on the cheek'; 'check' is an evident optical slip."
+},
+{
+"book": "1Sam",
+"key": "2.13",
+"before": "And the custom of the priests with the people was, that, when any man offered sacrifice, the priest's servant came, while the flesh was in seething, with a flesh-hook of three teeth in his band;",
+"after": "And the custom of the priests with the people was, that, when any man offered sacrifice, the priest's servant came, while the flesh was in seething, with a flesh-hook of three teeth in his hand; [wording corrected; the digital source text reads \"in his band;\"]",
+"unit": "S020",
+"reason": "The Hebrew בְּיָדוֹ means 'in his hand'; 'band' is an evident optical slip."
+},
+{
+"book": "1Sam",
+"key": "17.54",
+"before": "And David took the head of the philistine, and brought it to Jerusalem; but he put his armour in his tent.",
+"after": "And David took the head of the Philistine, and brought it to Jerusalem; but he put his armour in his tent. [wording corrected; the digital source text reads \"the philistine,\"]",
+"unit": "S021",
+"reason": "The edition capitalises the gentilic 'Philistine' throughout 1 Sam 17; the lower-case form is an evident transcription slip."
+},
+{
+"book": "1Sam",
+"key": "31.3",
+"before": "And the battle went sore against Saul, an the archers overtook him; and he was in great anguish by reason of the archers.",
+"after": "And the battle went sore against Saul, and the archers overtook him; and he was in great anguish by reason of the archers. [wording corrected; the digital source text reads \"Saul, an the archers\"]",
+"unit": "S023",
+"reason": "The conjunction of וַיִּמְצָאֻהוּ is required; 'an' for 'and' is an evident transcription slip."
+},
+{
+"book": "2Chr",
+"key": "6.32",
+"before": "Moreover concerning the stranger, that is not of Thy people Israel, when be shall come out of a far country for Thy great name's sake, and Thy mighty hand, and Thine outstretched arm; when they shall come and pray toward this house;",
+"after": "Moreover concerning the stranger, that is not of Thy people Israel, when he shall come out of a far country for Thy great name's sake, and Thy mighty hand, and Thine outstretched arm; when they shall come and pray toward this house; [wording corrected; the digital source text reads \"when be shall come\"]",
+"unit": "S027",
+"reason": "The Hebrew וּבָא refers to the stranger; 'be' for 'he' is an evident optical slip."
+},
+{
+"book": "2Chr",
+"key": "24.6",
+"before": "And the king called for Jehoiada the chief, and unto him: 'Why hast thou not required of the Levites to bring in out of Judah and out of Jerusalem the tax of Moses the servant of the LORD, and of the congregation of Israel, for the tent of the testimony?'",
+"after": "And the king called for Jehoiada the chief, and said unto him: 'Why hast thou not required of the Levites to bring in out of Judah and out of Jerusalem the tax of Moses the servant of the LORD, and of the congregation of Israel, for the tent of the testimony?' [wording corrected; the digital source text reads \"and unto him\"]",
+"unit": "S028",
+"reason": "The verb 'said' has dropped from the digital text; the Hebrew has וַיֹּאמֶר לוֹ and the sentence is ungrammatical without it, so the printed JPS 1917 evidently reads 'and said unto him'."
+},
+{
+"book": "2Chr",
+"key": "18.23",
+"before": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah upon the check, and said: 'Which way went the spirit of the LORD from me to speak unto thee?'",
+"after": "Then Zedekiah the son of Chenaanah came near, and smote Micaiah upon the cheek, and said: 'Which way went the spirit of the LORD from me to speak unto thee?' [wording corrected; the digital source text reads \"upon the check\"]",
+"unit": "S029",
+"reason": "'check' is a digitisation slip for 'cheek' (Hebrew עַל־הַלֶּחִי); the printed edition cannot have read 'check'."
+},
+{
+"book": "2Chr",
+"key": "18.28",
+"before": "So the king of Israel and Jehoshaphat the kind of Judah went up to Ramoth-gilead.",
+"after": "So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth-gilead. [wording corrected; the digital source text reads \"the kind of Judah\"]",
+"unit": "S030",
+"reason": "'kind' is a digitisation slip for 'king' (Hebrew מֶלֶךְ־יְהוּדָה); the printed edition cannot have read 'the kind of Judah'."
+},
+{
+"book": "2Chr",
+"key": "26.10",
+"before": "And be built towers in the wilderness, and hewed out many cisterns, for he had much cattle; in the Lowland also, and in the table-land; and he had husbandmen and vinedressers in the mountains and in the fruitful fields; for he loved husbandry.",
+"after": "And he built towers in the wilderness, and hewed out many cisterns, for he had much cattle; in the Lowland also, and in the table-land; and he had husbandmen and vinedressers in the mountains and in the fruitful fields; for he loved husbandry. [wording corrected; the digital source text reads \"And be built\"]",
+"unit": "S031",
+"reason": "'be' is a digitisation slip for 'he' (Hebrew וַיִּבֶן, third person masculine singular); the printed edition cannot have read 'And be built'."
+},
+{
+"book": "2Kgs",
+"key": "4.27",
+"before": "And when she came to the man of God to the hill, she caught hold of his feet. And Gehazi came near to thrust her away; but the man of God said: 'Let her alone; for her soul is bitter within her; and the LORD hath hid it from me, and hath not told Me.'",
+"after": "And when she came to the man of God to the hill, she caught hold of his feet. And Gehazi came near to thrust her away; but the man of God said: 'Let her alone; for her soul is bitter within her; and the LORD hath hid it from me, and hath not told me.' [wording corrected; the digital source text reads \"hath not told Me\"]",
+"unit": "S034",
+"reason": "The pronoun is Elisha's own (Hebrew לִי, parallel to the lower-case 'from me' in the same clause); JPS 1917 capitalises only divine pronouns, so the capital is a digitisation slip."
+},
+{
+"book": "2Kgs",
+"key": "12.17",
+"before": "The forfeit money, and the sin money, was not brought into the house of the LORD; it was the priests.",
+"after": "The forfeit money, and the sin money, was not brought into the house of the LORD; it was the priests'. [wording corrected; the digital source text reads \"it was the priests.\"]",
+"unit": "S034",
+"reason": "Without the possessive apostrophe the clause misstates the Hebrew לַכֹּהֲנִים יִהְיוּ ('it belonged to the priests'); the edition's wording, as in the KJV it follows here, is 'it was the priests''."
+},
+{
+"book": "2Kgs",
+"key": "12.19",
+"before": "And Jehoash king Judah took all the hallowed things that Jehoshaphat, and Jehoram, and Ahaziah, his fathers, kings of Judah, had dedicated, and his own hallowed things, and all the gold that was found in the treasures of the house of the LORD, and of the king's house, and sent it to Hazael king of Aram; and he went away from Jerusalem.",
+"after": "And Jehoash king of Judah took all the hallowed things that Jehoshaphat, and Jehoram, and Ahaziah, his fathers, kings of Judah, had dedicated, and his own hallowed things, and all the gold that was found in the treasures of the house of the LORD, and of the king's house, and sent it to Hazael king of Aram; and he went away from Jerusalem. [wording corrected; the digital source text reads \"Jehoash king Judah\"]",
+"unit": "S034",
+"reason": "The function word 'of' has dropped (Hebrew מֶלֶךְ־יְהוּדָה; the same verse reads 'kings of Judah'); the printed edition cannot have read 'king Judah'."
+},
+{
+"book": "2Kgs",
+"key": "1.16",
+"before": "And he said unto him: 'Thus saith the LORD: Forasmuch as thou hast sent messengers to inquire of Baal-zebub the god of Ekron, is it because there is no God in Israel to inquire of His word? therefore thou shalt not come down from the bed whether thou art gone up, but shalt surely die.'",
+"after": "And he said unto him: 'Thus saith the LORD: Forasmuch as thou hast sent messengers to inquire of Baal-zebub the god of Ekron, is it because there is no God in Israel to inquire of His word? therefore thou shalt not come down from the bed whither thou art gone up, but shalt surely die.' [wording corrected; the digital source text reads \"whether thou art gone up\"]",
+"unit": "S035",
+"reason": "'whether' is a digitisation slip for 'whither' (Hebrew אֲשֶׁר־עָלִיתָ שָּׁם, 'to which thou art gone up'), the reading of 2 Kgs 1:4 and 1:6 in the same edition; 'whether' yields no sense."
+},
+{
+"book": "2Kgs",
+"key": "2.11",
+"before": "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, which parted them both assunder; and Elijah went up by a whirlwind into heaven.",
+"after": "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, which parted them both asunder; and Elijah went up by a whirlwind into heaven. [wording corrected; the digital source text reads \"assunder\"]",
+"unit": "S035",
+"reason": "'assunder' is a misspelling introduced in digitisation; the printed edition reads 'asunder'."
+},
+{
+"book": "2Kgs",
+"key": "18.24",
+"before": "How then canst thou turn away the face of one captain, even of the least of my masters servants? and yet thou puttest thy trust on Egypt for chariots and for horsemen!",
+"after": "How then canst thou turn away the face of one captain, even of the least of my master's servants? and yet thou puttest thy trust on Egypt for chariots and for horsemen! [wording corrected; the digital source text reads \"my masters servants\"]",
+"unit": "S036",
+"reason": "The possessive apostrophe has dropped in digitisation (Hebrew עַבְדֵי אֲדֹנִי); the parallel Isa 36:9 in the same source reads 'my master's servants'."
+},
+{
+"book": "2Sam",
+"key": "24.13",
+"before": "So Gad came to David, and told him, and said unto him: 'Shall seven years of famine come unto thee in thy land? or wilt thou flee three months before thy foes while they pursue thee? or shall there be three days' pestilence in thy land? now advise thee, and consider what answer I shall return to Him that sent Me.'",
+"after": "So Gad came to David, and told him, and said unto him: 'Shall seven years of famine come unto thee in thy land? or wilt thou flee three months before thy foes while they pursue thee? or shall there be three days' pestilence in thy land? now advise thee, and consider what answer I shall return to Him that sent me.' [wording corrected; the digital source text reads \"Him that sent Me\"]",
+"unit": "S040",
+"reason": "The pronoun 'me' is Gad's own (Hebrew שֹׁלְחִי); JPS 1917 capitalises divine pronouns only, so 'Him' (God) stands and the capital of 'Me' is a digitisation slip."
+},
+{
+"book": "2Sam",
+"key": "15.33",
+"before": "And David said unto him: 'If thou passest on with me, then thou wilt be a burden unto Me;",
+"after": "And David said unto him: 'If thou passest on with me, then thou wilt be a burden unto me; [wording corrected; the digital source text reads \"a burden unto Me\"]",
+"unit": "S041",
+"reason": "The pronoun is David's own (Hebrew עָלַי), written lower case earlier in the same clause ('with me'); JPS 1917 capitalises divine pronouns only, so the capital is a digitisation slip."
+},
+{
+"book": "2Sam",
+"key": "22.27",
+"before": "With the pure Thou dost show myself pure; and with the crooked Thou dost show Thyself subtle.",
+"after": "With the pure Thou dost show Thyself pure; and with the crooked Thou dost show Thyself subtle. [wording corrected; the digital source text reads \"Thou dost show myself pure\"]",
+"unit": "S042",
+"reason": "'myself' is a slip for 'Thyself': the Hebrew תִּתָּבָר is second person, the parallel half-verse reads 'Thou dost show Thyself subtle', and the same edition at Ps 18:27 reads 'With the pure Thou dost show Thyself pure'."
+},
+{
+"book": "2Sam",
+"key": "14.28",
+"before": "And Absalom dwelt two full years in Jerusalem; and he saw not the kings face.",
+"after": "And Absalom dwelt two full years in Jerusalem; and he saw not the king's face. [wording corrected; the digital source text reads \"the kings face\"]",
+"unit": "S044",
+"reason": "The possessive apostrophe has dropped in digitisation (Hebrew פְּנֵי הַמֶּלֶךְ); the same source reads 'the king's face' at 14:24 and 14:32."
+},
+{
+"book": "Acts",
+"key": "4.28",
+"before": "to do whatsoever thy hand and thy council foreordained to come to pass.",
+"after": "to do whatsoever thy hand and thy counsel foreordained to come to pass. [wording corrected; the digital source text reads \"thy council\"]",
+"unit": "S054",
+"reason": "'council' is a digitisation slip for 'counsel': the Greek is ἡ βουλή (God's purpose), which the ASV renders 'counsel' throughout Acts (2:23 'determinate counsel', 13:36, 20:27 'the whole counsel of God'), and 'thy hand and thy council foreordained' yields no sense."
+},
+{
+"book": "Dan",
+"key": "7.26",
+"before": "But the judgment shall sit, and his dominions shall be taken away, to be consumed and to be destroy unto the end.",
+"after": "But the judgment shall sit, and his dominion shall be taken away, to be consumed and to be destroyed unto the end. [wording corrected; the digital source text reads \"But the judgment shall sit, and his dominions shall be taken away, to be consumed and to be destroy unto the end.\"]",
+"unit": "S064",
+"reason": "'to be destroy' is a broken participle that the printed JPS 1917 cannot have read (parallel 'to be consumed'); 'dominions' is corrected to 'dominion' because the Aramaic שָׁלְטָנֵהּ is singular and the JPS 1917 reading is 'his dominion'."
+},
+{
+"book": "Deut",
+"key": "4.35",
+"before": "Unto thee it was shown, that thou mightiest know that the LORD, He is God; there is none else beside Him.",
+"after": "Unto thee it was shown, that thou mightest know that the LORD, He is God; there is none else beside Him. [wording corrected; the digital source text reads \"Unto thee it was shown, that thou mightiest know that the LORD, He is God; there is none else beside Him.\"]",
+"unit": "S067",
+"reason": "'mightiest' is not a verb form; the printed JPS 1917 reads 'that thou mightest know' (Hebrew לָדַעַת), so the digital line carries a typographic slip."
+},
+{
+"book": "Deut",
+"key": "5.15",
+"before": "And thou shalt remember that thou was a servant in the land of Egypt, and the LORD thy God brought thee out thence by a mighty hand and by an outstretched arm; therefore the LORD thy God commanded thee to keep the sabbath day.",
+"after": "And thou shalt remember that thou wast a servant in the land of Egypt, and the LORD thy God brought thee out thence by a mighty hand and by an outstretched arm; therefore the LORD thy God commanded thee to keep the sabbath day. [wording corrected; the digital source text reads \"And thou shalt remember that thou was a servant in the land of Egypt, and the LORD thy God brought thee out thence by a mighty hand and by an outstretched arm; therefore the LORD thy God commanded thee to keep the sabbath day.\"]",
+"unit": "S068",
+"reason": "'thou was' is ungrammatical in the archaic second person singular used throughout the edition; the printed JPS 1917 reads 'thou wast a servant' (Hebrew הָיִיתָ)."
+},
+{
+"book": "Deut",
+"key": "6.11",
+"before": "and houses full of all good things, which thou didst not fill, and cisterns hewn out, which thou the didst not hew, vineyards and olive-trees, which thou didst not plant, and thou shalt eat and be satisfied —",
+"after": "and houses full of all good things, which thou didst not fill, and cisterns hewn out, which thou didst not hew, vineyards and olive-trees, which thou didst not plant, and thou shalt eat and be satisfied — [wording corrected; the digital source text reads \"and houses full of all good things, which thou didst not fill, and cisterns hewn out, which thou the didst not hew, vineyards and olive-trees, which thou didst not plant, and thou shalt eat and be satisfied —\"]",
+"unit": "S069",
+"reason": "The stray article in 'which thou the didst not hew' breaks the clause, which parallels 'which thou didst not fill' and 'which thou didst not plant'; the printed edition cannot have read so."
+},
+{
+"book": "Deut",
+"key": "12.9",
+"before": "for ye are not as yet come to the rest and to the inheritance, which the LORD your God giveth thee.",
+"after": "for ye are not as yet come to the rest and to the inheritance, which the LORD thy God giveth thee. [wording corrected; the digital source text reads \"for ye are not as yet come to the rest and to the inheritance, which the LORD your God giveth thee.\"]",
+"unit": "S070",
+"reason": "The Hebrew אֱלֹהֶיךָ and the following 'giveth thee' are singular; the mixed 'your God giveth thee' occurs nowhere else in the JPS source, whereas 'the LORD thy God giveth thee' is the edition's constant rendering, so the digital line carries a slip for the printed 'thy God'."
+},
+{
+"book": "Deut",
+"key": "16.4",
+"before": "And there shall be no leaven seen with thee in all they borders seven days; neither shall any of the flesh, which thou sacrificest the first day at even, remain all night until the morning.",
+"after": "And there shall be no leaven seen with thee in all thy borders seven days; neither shall any of the flesh, which thou sacrificest the first day at even, remain all night until the morning. [wording corrected; the digital source text reads \"And there shall be no leaven seen with thee in all they borders seven days; neither shall any of the flesh, which thou sacrificest the first day at even, remain all night until the morning.\"]",
+"unit": "S071",
+"reason": "'they borders' is a typographic slip for 'thy borders' (Hebrew בְּכָל־גְּבֻלְךָ); the printed edition cannot have read so."
+},
+{
+"book": "Deut",
+"key": "16.11",
+"before": "And thou shalt rejoice before the LORD thy God, thou, and thy son, and thy daughter, and thy man-servant, and thy maid-servant, and the Levite that is within they gates, and the stranger, and the fatherless, and the widow, that are in the midst of thee, in the place which the LORD thy God shall choose to cause His name to dwell there.",
+"after": "And thou shalt rejoice before the LORD thy God, thou, and thy son, and thy daughter, and thy man-servant, and thy maid-servant, and the Levite that is within thy gates, and the stranger, and the fatherless, and the widow, that are in the midst of thee, in the place which the LORD thy God shall choose to cause His name to dwell there. [wording corrected; the digital source text reads \"And thou shalt rejoice before the LORD thy God, thou, and thy son, and thy daughter, and thy man-servant, and thy maid-servant, and the Levite that is within they gates, and the stranger, and the fatherless, and the widow, that are in the midst of thee, in the place which the LORD thy God shall choose to cause His name to dwell there.\"]",
+"unit": "S072",
+"reason": "'they gates' is a typographic slip for 'thy gates' (Hebrew בִּשְׁעָרֶיךָ); the printed edition cannot have read so."
+},
+{
+"book": "Deut",
+"key": "17.9",
+"before": "And thou shall come unto the priests the Levites, and unto the judge that shall be in those days; and thou shalt inquire; and they shall declare unto thee the sentence of judgment.",
+"after": "And thou shalt come unto the priests the Levites, and unto the judge that shall be in those days; and thou shalt inquire; and they shall declare unto thee the sentence of judgment. [wording corrected; the digital source text reads \"And thou shall come unto the priests the Levites, and unto the judge that shall be in those days; and thou shalt inquire; and they shall declare unto thee the sentence of judgment.\"]",
+"unit": "S073",
+"reason": "'thou shall' is ungrammatical in the edition's archaic second person singular (the same verse has 'thou shalt inquire'); the printed JPS 1917 reads 'thou shalt come'."
+},
+{
+"book": "Deut",
+"key": "19.2",
+"before": "thou shalt separate three cities for thee in the midst of thy land, which the LORD thy GOD giveth thee to possess it.",
+"after": "thou shalt separate three cities for thee in the midst of thy land, which the LORD thy God giveth thee to possess it. [wording corrected; the digital source text reads \"thou shalt separate three cities for thee in the midst of thy land, which the LORD thy GOD giveth thee to possess it.\"]",
+"unit": "S074",
+"reason": "JPS 1917 prints 'GOD' in capitals only for the Tetragrammaton after 'Lord'; here the Hebrew is אֱלֹהֶיךָ, which the edition renders 'thy God', so the capitals are a digitisation slip."
+},
+{
+"book": "Deut",
+"key": "19.15",
+"before": "One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be establishment",
+"after": "One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established. [wording corrected; the digital source text reads \"One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be establishment\"]",
+"unit": "S075",
+"reason": "'be establishment' is a broken word for 'be established' (Hebrew יָקוּם), and the verse lacks its closing full stop; the printed JPS 1917 reads 'shall a matter be established.'"
+},
+{
+"book": "Deut",
+"key": "28.33",
+"before": "The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed away:",
+"after": "The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway: [wording corrected; the digital source text reads \"The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed away:\"]",
+"unit": "S076",
+"reason": "The Hebrew כָּל־הַיָּמִים ('all the days') requires 'alway', which the printed JPS 1917 reads (as does the KJV); 'away' is a dropped-letter digitisation slip."
+},
+{
+"book": "Deut",
+"key": "28.68",
+"before": "And the LORD shall bring thee back into Egypt in ships, by the way whereof I said unto thee: 'Thou shalt see it no more again'; and there ye shall sell yourselves unto your enemies for bondmen and for bondwoman, and no man shall buy you.",
+"after": "And the LORD shall bring thee back into Egypt in ships, by the way whereof I said unto thee: 'Thou shalt see it no more again'; and there ye shall sell yourselves unto your enemies for bondmen and for bondwomen, and no man shall buy you. [wording corrected; the digital source text reads \"And the LORD shall bring thee back into Egypt in ships, by the way whereof I said unto thee: 'Thou shalt see it no more again'; and there ye shall sell yourselves unto your enemies for bondmen and for bondwoman, and no man shall buy you.\"]",
+"unit": "S077",
+"reason": "The Hebrew וְלִשְׁפָחוֹת is plural and parallels 'bondmen'; the printed JPS 1917 reads 'bondwomen', so 'bondwoman' is a typographic slip."
+},
+{
+"book": "Eccl",
+"key": "1.1",
+"before": "THE WORDS OF the Koheleth, the son of David, king in Jerusalem.",
+"after": "THE WORDS OF Koheleth, the son of David, king in Jerusalem. [wording corrected; the digital source text reads \"THE WORDS OF the Koheleth, the son of David, king in Jerusalem.\"]",
+"unit": "S078",
+"reason": "The Hebrew דִּבְרֵי קֹהֶלֶת has no article and the edition writes 'saith Koheleth' without one at 1:2; 'the Koheleth' is a digitisation slip (of the kind produced by article restoration in the source tooling), and the printed JPS 1917 reads 'of Koheleth'."
+},
+{
+"book": "Esth",
+"key": "2.12",
+"before": "Now when the turn of every maiden was come to go in to king Ahasuerus, after that it had been done to her according to the law for the women, twelve months — for so were the days of their anointing accomplished, to wit, six months with oil of myrrh, and six month with sweet odours, and with other ointments of the women —",
+"after": "Now when the turn of every maiden was come to go in to king Ahasuerus, after that it had been done to her according to the law for the women, twelve months — for so were the days of their anointing accomplished, to wit, six months with oil of myrrh, and six months with sweet odours, and with other ointments of the women — [wording corrected; the digital source text reads \"six month with sweet odours\"]",
+"unit": "S082",
+"reason": "The Hebrew has the plural שִׁשָּׁה חֳדָשִׁים, and the parallel phrase in the same sentence reads 'six months'; the singular 'six month' is an evident dropped letter in the digital text, which the printed edition cannot have intended."
+},
+{
+"book": "Esth",
+"key": "8.15",
+"before": "And Mordecai went forth from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a rob of fine linen and purple; and the city of Shushan shouted and was glad.",
+"after": "And Mordecai went forth from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a robe of fine linen and purple; and the city of Shushan shouted and was glad. [wording corrected; the digital source text reads \"a rob of fine linen\"]",
+"unit": "S083",
+"reason": "'Rob' is a broken word for 'robe' (Hebrew תַּכְרִיךְ, a wrap or mantle); the printed edition cannot have read so."
+},
+{
+"book": "Exod",
+"key": "16.29",
+"before": "See that the LORD hath given you the sabbath; therefore He giveth you on the sixth day the bread of two days; abide ye every man in his place, let no man go out of his place on the seventh clay.'",
+"after": "See that the LORD hath given you the sabbath; therefore He giveth you on the sixth day the bread of two days; abide ye every man in his place, let no man go out of his place on the seventh day.'",
+"unit": "S085",
+"reason": "The Hebrew reads בַּיּוֹם הַשְּׁבִיעִי ('on the seventh day'); 'clay' is a one-letter corruption. The digital source (jps.tsv EXO 16:29) already reads 'seventh day', so the slip arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+},
+{
+"book": "Ezek",
+"key": "37.19",
+"before": "say into them: Thus saith the Lord GOD: Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel his companions; and I will put them unto him together with the stick of Judah, and make them one stick, and they shall be one in My hand.",
+"after": "say unto them: Thus saith the Lord GOD: Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel his companions; and I will put them unto him together with the stick of Judah, and make them one stick, and they shall be one in My hand. [wording corrected; the digital source text reads \"say into them\"]",
+"unit": "S088",
+"reason": "The Hebrew דַּבֵּר אֲלֵהֶם and the edition's uniform idiom 'say unto them' require 'unto'; 'into' is a one-letter slip which the printed edition cannot have read."
+},
+{
+"book": "Ezra",
+"key": "8.27",
+"before": "and twenty bowels of gold, of a thousand darics; and two vessels of fine bright brass, precious as gold.",
+"after": "and twenty bowls of gold, of a thousand darics; and two vessels of fine bright brass, precious as gold. [wording corrected; the digital source text reads \"twenty bowels of gold\"]",
+"unit": "S093",
+"reason": "The Hebrew כְפֹרֵי זָהָב denotes bowls; 'bowels' is an evident digitisation slip which the printed edition cannot have read."
+},
+{
+"book": "Gen",
+"key": "16.14",
+"before": "Wherefore the well was called 'Beer-lahai-roi; behold, it is between Kadesh and Bered.",
+"after": "Wherefore the well was called Beer-lahai-roi; behold, it is between Kadesh and Bered. [wording corrected; the digital source text reads \"Wherefore the well was called 'Beer-lahai-roi;\"]",
+"unit": "S095",
+"reason": "The opening quotation mark has no closing mark and stands where JPS 1917 places a footnote reference on the name; it is a residue of digitisation, not a quotation, and the printed text cannot have read so."
+},
+{
+"book": "Gen",
+"key": "19.25",
+"before": "and He overthrow those cities, and all the Plain, and all the inhabitants of the cities, and that which grew upon the ground.",
+"after": "and He overthrew those cities, and all the Plain, and all the inhabitants of the cities, and that which grew upon the ground. [wording corrected; the digital source text reads \"He overthrow those cities\"]",
+"unit": "S096",
+"reason": "The Hebrew וַיַּהֲפֹךְ is a past narrative form and the sentence requires 'overthrew'; 'overthrow' is an evident one-letter slip."
+},
+{
+"book": "Gen",
+"key": "29.35",
+"before": "And she conceived again, and bore a son; and she said: 'This time will I praise the LORD.' Therefore she called his name Judah;Heb. and she left off bearing.",
+"after": "And she conceived again, and bore a son; and she said: 'This time will I praise the LORD.' Therefore she called his name Judah; and she left off bearing.",
+"unit": "S099",
+"reason": "'Heb.' is the opening of the printed footnote on the name Judah, absorbed into the line without a following space. The digital source (jps.tsv GEN 29:35) already reads 'Judah; and she left off bearing', so the fragment arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+},
+{
+"book": "Gen",
+"key": "36.9",
+"before": "And these are the generations of Esau the father of a the Edomites in the mountain-land of Seir.",
+"after": "And these are the generations of Esau the father of the Edomites in the mountain-land of Seir. [wording corrected; the digital source text reads \"the father of a the Edomites\"]",
+"unit": "S100",
+"reason": "The isolated 'a' before 'the Edomites' is a footnote reference letter carried into the running text (the printed footnote gives the Hebrew 'Edom'); the printed text cannot have read 'of a the'."
+},
+{
+"book": "Gen",
+"key": "42.5",
+"before": "And the sons of Israel came to buy among those that came; for the famine was in the land of Caanan.",
+"after": "And the sons of Israel came to buy among those that came; for the famine was in the land of Canaan. [wording corrected; the digital source text reads \"the land of Caanan\"]",
+"unit": "S101",
+"reason": "The name is spelled 'Canaan' throughout the edition (for example Gen 49:30) and the Hebrew is כְּנָעַן; 'Caanan' is a transposition slip."
+},
+{
+"book": "Gen",
+"key": "49.29",
+"before": "And be charged them, and said unto them: 'I am to be gathered unto my people; bury me with my fathers in the cave that is in the field of Ephron the Hittite,",
+"after": "And he charged them, and said unto them: 'I am to be gathered unto my people; bury me with my fathers in the cave that is in the field of Ephron the Hittite,",
+"unit": "S102",
+"reason": "The Hebrew וַיְצַו אוֹתָם requires 'he charged'; 'be' is a one-letter slip. The digital source (jps.tsv GEN 49:29) already reads 'And he charged them', so the slip arose in the matrix build; the line is restored to the source wording and no bracketed source note is added, because the source does not carry the slip."
+},
+{
+"book": "Isa",
+"key": "12.1",
+"before": "And in that day thou shalt say: 'I will give thanks unto Thee, O LORD; for though Thou was angry with me, Thine anger is turned away, and Thou comfortest me.",
+"after": "And in that day thou shalt say: 'I will give thanks unto Thee, O LORD; for though Thou wast angry with me, Thine anger is turned away, and Thou comfortest me. [wording corrected; the digital source text reads \"though Thou was angry\"]",
+"unit": "S106",
+"reason": "The archaic second-person singular past of the edition is 'wast' (Hebrew אָנַפְתָּ); 'Thou was' is ungrammatical in the edition's idiom and is a dropped-letter slip."
+},
+{
+"book": "Isa",
+"key": "22.18",
+"before": "He will violently roll and toss thee like a ball into a large country; there shalt thou die, and there shall be the chariots of thy glory, thou shame of the lord's house.",
+"after": "He will violently roll and toss thee like a ball into a large country; there shalt thou die, and there shall be the chariots of thy glory, thou shame of thy lord's house. [wording corrected; the digital source text reads \"thou shame of the lord's house\"]",
+"unit": "S107",
+"reason": "The Hebrew בֵּית אֲדֹנֶיךָ carries the second-person suffix ('thy lord's house'), which the edition renders throughout, and the English versions on which JPS 1917 draws read 'thy lord's house'; 'the' for 'thy' is a one-letter slip in the digital text."
+},
+{
+"book": "Isa",
+"key": "47.11",
+"before": "Yet shall evil came upon thee; thou shalt not know how to charm it away; and calamity shall fall upon thee; thou shalt not be able to put it away; and ruin shall come upon thee suddenly, before thou knowest.",
+"after": "Yet shall evil come upon thee; thou shalt not know how to charm it away; and calamity shall fall upon thee; thou shalt not be able to put it away; and ruin shall come upon thee suddenly, before thou knowest. [wording corrected; the digital source text reads \"Yet shall evil came upon thee\"]",
+"unit": "S108",
+"reason": "After the auxiliary 'shall' the grammar requires the infinitive 'come', as in the parallel 'ruin shall come upon thee' in the same verse; 'came' is an evident slip."
+},
+{
+"book": "Isa",
+"key": "50.6",
+"before": "I gave my back to the smiters, and my checks to them that plucked off the hair; I hid not my face from shame and spitting.",
+"after": "I gave my back to the smiters, and my cheeks to them that plucked off the hair; I hid not my face from shame and spitting. [wording corrected; the digital source text reads \"my checks\"]",
+"unit": "S109",
+"reason": "'Checks' is a one-letter digitisation slip; the Hebrew וּלְחָיַי ('and my cheeks') and the sense require 'cheeks', which the printed JPS 1917 evidently reads."
+},
+{
+"book": "Jdt",
+"key": "2.23",
+"before": "And destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Israel, which were toward the wilderness at the south of the land of the Chellians.",
+"after": "And destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Ismael, which were toward the wilderness at the south of the land of the Chellians. [wording corrected; the digital source text reads \"the children of Israel\"]",
+"unit": "S110",
+"reason": "The Greek reads υἱοὺς Ἰσμαήλ and the printed KJV Apocrypha renders 'the children of Ismael'; 'Israel' is a digitisation substitution of a similar name, which also contradicts the context of a campaign against Israel's neighbours."
+},
+{
+"book": "Jdt",
+"key": "7.14",
+"before": "So they and their wives and their children shall be consumed with fire, and before the sword come against them, they shall be overthrown in the streets where they dwell.",
+"after": "So they and their wives and their children shall be consumed with famine, and before the sword come against them, they shall be overthrown in the streets where they dwell. [wording corrected; the digital source text reads \"consumed with fire\"]",
+"unit": "S111",
+"reason": "The Greek τακήσονται ἐν τῷ λιμῷ ('they shall waste away in the famine') stands in a siege context of cutting off water, and the printed KJV reads 'consumed with famine'; 'fire' is a digitisation substitution."
+},
+{
+"book": "Jer",
+"key": "3.7",
+"before": "And I said: After she hath done all these things, she will return unto me; but she returned not. And her treacherous sister Judah saw it.",
+"after": "And I said: After she hath done all these things, she will return unto Me; but she returned not. And her treacherous sister Judah saw it. [wording corrected; the digital source text reads \"she will return unto me\"]",
+"unit": "S117",
+"reason": "The speaker is God (אֵלַי), and JPS 1917 capitalises pronouns referring to God throughout; the lower-case 'me' is a digitisation slip. Only the pronoun is changed."
+},
+{
+"book": "Jer",
+"key": "5.19",
+"before": "And it shall come to pass, when ye shall say: 'Wherefore hath the LORD our God done all these things unto us?' then shalt Thou say unto them: 'Like as ye have forsaken Me, and served strange gods in your land, so shall ye serve strangers in a land that is not yours.'",
+"after": "And it shall come to pass, when ye shall say: 'Wherefore hath the LORD our God done all these things unto us?' then shalt thou say unto them: 'Like as ye have forsaken Me, and served strange gods in your land, so shall ye serve strangers in a land that is not yours.' [wording corrected; the digital source text reads \"then shalt Thou say unto them\"]",
+"unit": "S118",
+"reason": "The verb וְאָמַרְתָּ addresses the prophet, and JPS 1917 capitalises only pronouns referring to God; the capital 'Thou' is a digitisation slip."
+},
+{
+"book": "Jer",
+"key": "1.16",
+"before": "And I will utter My judgments against them touching all their wickedness; in that they have forsaken me, and have offered unto other gods, and worshipped the work of their own hands.",
+"after": "And I will utter My judgments against them touching all their wickedness; in that they have forsaken Me, and have offered unto other gods, and worshipped the work of their own hands. [wording corrected; the digital source text reads \"they have forsaken me\"]",
+"unit": "S119",
+"reason": "The pronoun (עֲזָבוּנִי) refers to God, and the same line already prints 'My judgments'; JPS 1917 capitalises divine pronouns, so the lower-case 'me' is a digitisation slip."
+},
+{
+"book": "Jer",
+"key": "5.17",
+"before": "And they shall eat up thy harvest, and thy bread, they shall eat up thy sons and thy daughters, they shall eat up thy flocks and thy herds, they shall eat up thy vines and thy fig-trees; they shall batter thy fortified cities, wherein thou trusteth, with the sword.",
+"after": "And they shall eat up thy harvest, and thy bread, they shall eat up thy sons and thy daughters, they shall eat up thy flocks and thy herds, they shall eat up thy vines and thy fig-trees; they shall batter thy fortified cities, wherein thou trustest, with the sword. [wording corrected; the digital source text reads \"wherein thou trusteth\"]",
+"unit": "S120",
+"reason": "'Thou trusteth' is ungrammatical in the edition's archaic English, which pairs 'thou' with the -est ending; the printed text evidently reads 'thou trustest'."
+},
+{
+"book": "Jer",
+"key": "15.2",
+"before": "And it shall come to pass, when they say unto thee: Whither shall we go forth? then thou shall tell them: Thus saith the LORD: Such as are for death, to death; and such as are for the sword, to the sword; and such as are for the famine, to the famine; and such as are for captivity, to captivity.",
+"after": "And it shall come to pass, when they say unto thee: Whither shall we go forth? then thou shalt tell them: Thus saith the LORD: Such as are for death, to death; and such as are for the sword, to the sword; and such as are for the famine, to the famine; and such as are for captivity, to captivity. [wording corrected; the digital source text reads \"then thou shall tell them\"]",
+"unit": "S121",
+"reason": "'Thou shall' is ungrammatical in the edition's archaic English, which uses 'thou shalt' throughout; the printed text evidently reads 'thou shalt'."
+},
+{
+"book": "Jer",
+"key": "23.31",
+"before": "Behold, I am against the prophets, saith the LORD, that use there tongues and say: 'He saith.'",
+"after": "Behold, I am against the prophets, saith the LORD, that use their tongues and say: 'He saith.' [wording corrected; the digital source text reads \"that use there tongues\"]",
+"unit": "S123",
+"reason": "'There' for the possessive is a homophone slip; the Hebrew לְשׁוֹנָם ('their tongue') requires 'their', and the eBible JPS source file (src/jps.tsv, JER 23:31) itself reads 'their'."
+},
+{
+"book": "Job",
+"key": "3.20",
+"before": "Wherewith is light given to him that is in misery, and life unto the bitter in soul —",
+"after": "Wherefore is light given to him that is in misery, and life unto the bitter in soul — [wording corrected; the digital source text reads \"Wherewith is light given\"]",
+"unit": "S125",
+"reason": "The Hebrew לָמָּה ('why') requires 'Wherefore', which the printed JPS 1917 reads; 'Wherewith' is a digitisation misreading that yields no sense in the clause."
+},
+{
+"book": "Job",
+"key": "21.6",
+"before": "Even when I remember I am affrighted, and horror hath taketh hold on my flesh.",
+"after": "Even when I remember I am affrighted, and horror hath taken hold on my flesh. [wording corrected; the digital source text reads \"hath taketh hold\"]",
+"unit": "S126",
+"reason": "'Hath taketh' is ungrammatical; the perfect requires the participle, and the printed edition evidently reads 'hath taken hold'."
+},
+{
+"book": "Job",
+"key": "37.11",
+"before": "Yea, He ladeth the thick cloud with moister, He spreadeth abroad the cloud of His lightning;",
+"after": "Yea, He ladeth the thick cloud with moisture, He spreadeth abroad the cloud of His lightning; [wording corrected; the digital source text reads \"with moister\"]",
+"unit": "S128",
+"reason": "'Moister' is a comparative adjective and cannot stand as the object of 'with'; the Hebrew בְּרִי ('moisture') and the printed JPS 1917 read 'moisture'."
+},
+{
+"book": "Joel",
+"key": "2.17",
+"before": "Let the priests, the ministers of the LORD, weep between the porch and the altar, and let them say: 'Spare thy people, O LORD, and give not Thy heritage to reproach, that the nations should make them a byword: wherefore should they say among the peoples: Where is their God?'",
+"after": "Let the priests, the ministers of the LORD, weep between the porch and the altar, and let them say: 'Spare Thy people, O LORD, and give not Thy heritage to reproach, that the nations should make them a byword: wherefore should they say among the peoples: Where is their God?' [wording corrected; the digital source text reads \"Spare thy people\"]",
+"unit": "S129",
+"reason": "The pronoun addresses God (עַל־עַמֶּךָ), and the same clause already prints 'Thy heritage'; JPS 1917 capitalises divine pronouns, so the lower-case 'thy' is a digitisation slip."
+},
+{
+"book": "Josh",
+"key": "1.13",
+"before": "'Remember the word which Moses the servant of the LORD commanded, you, saying: The LORD your God giveth you rest, and will give you this land.",
+"after": "'Remember the word which Moses the servant of the LORD commanded you, saying: The LORD your God giveth you rest, and will give you this land. [wording corrected; the digital source text reads \"commanded, you, saying\"]",
+"unit": "S133",
+"reason": "The comma between 'commanded' and its object 'you' is a stray punctuation mark that the printed edition cannot have; only that comma is removed."
+},
+{
+"book": "Judg",
+"key": "7.13",
+"before": "And when Gideon was come, behold, there was a man telling a dream unto his follow, and saying: 'Behold, I dreamed a dream, and, lo, a cake of barley bread tumbled into the camp of Midian, and came unto the tent, and smote it that it fell, and turned it upside down, that the tent lay flat.'",
+"after": "And when Gideon was come, behold, there was a man telling a dream unto his fellow, and saying: 'Behold, I dreamed a dream, and, lo, a cake of barley bread tumbled into the camp of Midian, and came unto the tent, and smote it that it fell, and turned it upside down, that the tent lay flat.' [wording corrected; the digital source text reads \"unto his follow\"]",
+"unit": "S136",
+"reason": "The Hebrew לְרֵעֵהוּ requires 'his fellow', as the edition renders the same word in 7:14 and 7:22; 'follow' is not a noun in this sense and is a transcription slip, so the printed edition cannot have read so."
+},
+{
+"book": "Judg",
+"key": "7.22",
+"before": "And they blew the three hundred horns, and the LORD set every man's sword a against his fellow, even throughout all the host; and the host fled as far as Beth-shittah toward Zererah, as far as the border of Abel-meholah, by Tabbath.",
+"after": "And they blew the three hundred horns, and the LORD set every man's sword against his fellow, even throughout all the host; and the host fled as far as Beth-shittah toward Zererah, as far as the border of Abel-meholah, by Tabbath. [wording corrected; the digital source text reads \"sword a against\"]",
+"unit": "S137",
+"reason": "The isolated 'a' before 'against' has no counterpart in the Hebrew (חֶרֶב אִישׁ בְּרֵעֵהוּ) and breaks the grammar; it is a stray character of the transcription."
+},
+{
+"book": "Judg",
+"key": "13.8",
+"before": "Then Manoah entreated the LORD, and said: 'Oh, LORD, I pray Thee, let the man of God whom Thou didst send come again unto us, and teach us what we shall do unto the child that shall be born.'",
+"after": "Then Manoah entreated the LORD, and said: 'Oh, Lord, I pray Thee, let the man of God whom Thou didst send come again unto us, and teach us what we shall do unto the child that shall be born.' [wording corrected; the digital source text reads \"Oh, LORD\"]",
+"unit": "S138",
+"reason": "The Hebrew has בִּי אֲדוֹנָי (Adonai), not the Tetragrammaton; JPS 1917 reserves small-capital LORD for יהוה and renders the vocative אֲדֹנָי addressed to God as 'Oh, Lord' or 'Oh Lord' (Josh 7:8; Exod 4:10, 13), and 'Oh, LORD' occurs nowhere else in the source text, so the capitalised form is a capitalisation slip of the transcription."
+},
+{
+"book": "Judg",
+"key": "20.7",
+"before": "Behold, ye are all here, children of Israel, give here your advice and council.'",
+"after": "Behold, ye are all here, children of Israel, give here your advice and counsel.' [wording corrected; the digital source text reads \"advice and council\"]",
+"unit": "S139",
+"reason": "The Hebrew וְעֵצָה means 'counsel'; 'council' (an assembly) is a homophone substitution of the transcription and cannot be the edition's rendering of עֵצָה."
+},
+{
+"book": "Lev",
+"key": "4.9",
+"before": "and the two kidneys, and the fat that is upon them, which is by the loins, and the lobe above the liver, which he shall take away by kidneys,",
+"after": "and the two kidneys, and the fat that is upon them, which is by the loins, and the lobe above the liver, which he shall take away by the kidneys, [wording corrected; the digital source text reads \"take away by kidneys\"]",
+"unit": "S141",
+"reason": "The Hebrew עַל־הַכְּלָיוֹת carries the article and the JPS source text (LEV 4:9) itself reads 'by the kidneys'; the matrix display has dropped the article, so the display is restored to the edition's wording."
+},
+{
+"book": "Lev",
+"key": "11.26",
+"before": "Every beast which parteth the hoof, but is not cloven footed, nor cheweth the cud, is unclean unto you; every one that to toucheth them shall be unclean.",
+"after": "Every beast which parteth the hoof, but is not cloven footed, nor cheweth the cud, is unclean unto you; every one that toucheth them shall be unclean. [wording corrected; the digital source text reads \"every one that to toucheth them\"]",
+"unit": "S142",
+"reason": "The stray 'to' before 'toucheth' is ungrammatical and absent from the JPS source text (LEV 11:26), which reads 'every one that toucheth them'."
+},
+{
+"book": "Lev",
+"key": "18.14",
+"before": "Thou shalt not uncover the nakedness of thy fathers brother, thou shalt not approach to his wife: she is thine aunt.",
+"after": "Thou shalt not uncover the nakedness of thy father's brother, thou shalt not approach to his wife: she is thine aunt. [wording corrected; the digital source text reads \"thy fathers brother\"]",
+"unit": "S144",
+"reason": "The genitive אֲחִי־אָבִיךָ requires the possessive 'father's'; the edition prints the apostrophe in the parallel phrases of Lev 18 ('thy father's wife', 18:8; 'thy father's sister', 18:12), so the missing apostrophe is a transcription slip."
+},
+{
+"book": "Lev",
+"key": "18.15",
+"before": "Thou shalt not uncover the nakedness of thy daughter-in-law: she is thy son' wife; thou shalt not uncover her nakedness.",
+"after": "Thou shalt not uncover the nakedness of thy daughter-in-law: she is thy son's wife; thou shalt not uncover her nakedness. [wording corrected; the digital source text reads \"thy son' wife\"]",
+"unit": "S145",
+"reason": "'son' wife' is a broken word (אֵשֶׁת בִּנְךָ, 'thy son's wife'); the printed edition cannot have read so, and the dropped 's' is a transcription slip."
+},
+{
+"book": "Num",
+"key": "1.1",
+"before": "AND THE LORD spoke unto Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after the were come out of the land of Egypt, saying:",
+"after": "AND THE LORD spoke unto Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying: [wording corrected; the digital source text reads \"after the were come out\"]",
+"unit": "S152",
+"reason": "'after the were come out' is ungrammatical (לְצֵאתָם, 'their going out'); the JPS source text (NUM 1:1) reads 'after they were come out', as does Num 9:1."
+},
+{
+"book": "Num",
+"key": "7.59",
+"before": "and for the sacrifice of peace-offerings, two oxen, five rams, five he-goats, five he-lamb of the first year. This was the offering of Gamaliel the son of Pedahzur.",
+"after": "and for the sacrifice of peace-offerings, two oxen, five rams, five he-goats, five he-lambs of the first year. This was the offering of Gamaliel the son of Pedahzur. [wording corrected; the digital source text reads \"five he-lamb\"]",
+"unit": "S153",
+"reason": "'five he-lamb' is ungrammatical after a numeral (כְּבָשִׂים חֲמִשָּׁה, plural), and all eleven parallel verses of Num 7 in the same source read 'five he-lambs'; the dropped final 's' is a transcription slip of the same kind as 'son' wife', though only the printed page could exclude a misprint in the edition itself."
+},
+{
+"book": "Num",
+"key": "16.6",
+"before": "This do: take you censors, Korah, and all his company;",
+"after": "This do: take you censers, Korah, and all his company; [wording corrected; the digital source text reads \"take you censors\"]",
+"unit": "S154",
+"reason": "The Hebrew מַחְתּוֹת denotes fire-pans or censers; 'censors' (officials) is a homophone substitution of the transcription and cannot be the edition's rendering."
+},
+{
+"book": "Prov",
+"key": "16.4",
+"before": "The LORD hath made every things for His own purpose, yea, even the wicked for the day of evil.",
+"after": "The LORD hath made every thing for His own purpose, yea, even the wicked for the day of evil. [wording corrected; the digital source text reads \"every things\"]",
+"unit": "S161",
+"reason": "'every things' is ungrammatical (כֹּל, singular collective); the stray final 's' is a transcription slip, and the edition elsewhere writes 'every thing' (e.g. Gen 1:25, 1:31)."
+},
+{
+"book": "Prov",
+"key": "17.4",
+"before": "A evil-doer giveth heed to wicked lips; and a liar giveth ear to a mischievous tongue.",
+"after": "An evil-doer giveth heed to wicked lips; and a liar giveth ear to a mischievous tongue. [wording corrected; the digital source text reads \"A evil-doer\"]",
+"unit": "S162",
+"reason": "'A evil-doer' violates the edition's consistent use of 'an' before a vowel; the dropped 'n' is a transcription slip."
+},
+{
+"book": "Prov",
+"key": "17.11",
+"before": "An rebellious man seeketh only evil; therefore a cruel messenger shall be sent against him.",
+"after": "A rebellious man seeketh only evil; therefore a cruel messenger shall be sent against him. [wording corrected; the digital source text reads \"An rebellious man\"]",
+"unit": "S163",
+"reason": "The indefinite article 'An' before a consonant is a slip introduced in the build, since the JPS source file (PRO 17:11) itself reads 'A rebellious man'; the line is corrected to that reading."
+},
+{
+"book": "Prov",
+"key": "18.1",
+"before": "He that separateth himself seeketh his own desire, and snarlest against all sound wisdom.",
+"after": "He that separateth himself seeketh his own desire, and snarleth against all sound wisdom. [wording corrected; the digital source text reads \"snarlest\"]",
+"unit": "S164",
+"reason": "The subject 'He that separateth himself' is third person, so the second-person form 'snarlest' cannot stand in the printed edition; the verb is corrected to 'snarleth' (יִתְגַּלָּע, third person)."
+},
+{
+"book": "Ps",
+"key": "8.7",
+"before": "Thou hast made him to have dominion over the works of Thy hands; Thou hast put all things under His feet:",
+"after": "Thou hast made him to have dominion over the works of Thy hands; Thou hast put all things under his feet: [wording corrected; the digital source text reads \"under His feet\"]",
+"unit": "S165",
+"reason": "The pronoun refers to man (רַגְלָיו), the referent of 'him' earlier in the same verse, and the JPS 1917 convention capitalises only divine pronouns; the capital is a digitisation slip and is lowered."
+},
+{
+"book": "Ps",
+"key": "9.11",
+"before": "And they that know Thy name will put their trust in Thee; for thou, LORD, hast not forsaken them that seek Thee.",
+"after": "And they that know Thy name will put their trust in Thee; for Thou, LORD, hast not forsaken them that seek Thee. [wording corrected; the digital source text reads \"for thou, LORD\"]",
+"unit": "S166",
+"reason": "The pronoun addresses God, and the same verse prints 'Thy' and 'Thee' under the edition's convention of capitalised divine pronouns; the lowercase 'thou' is a digitisation slip and is capitalised."
+},
+{
+"book": "Ps",
+"key": "25.9",
+"before": "He guideth The humble in justice; and He teacheth the humble His way.",
+"after": "He guideth the humble in justice; and He teacheth the humble His way. [wording corrected; the digital source text reads \"He guideth The humble\"]",
+"unit": "S169",
+"reason": "A capital on the article in mid-sentence cannot stand in the printed edition, and the parallel clause prints 'the humble'; the stray capital is lowered."
+},
+{
+"book": "Ps",
+"key": "41.14",
+"before": "Blessed be the LORD, the God of Israel, from everlasting and to everlasting. Amen, and Amen. BOOK II",
+"after": "Blessed be the LORD, the God of Israel, from everlasting and to everlasting. Amen, and Amen. [wording corrected; the digital source text reads \"Amen, and Amen. BOOK II\"]",
+"unit": "S171",
+"reason": "The book heading 'BOOK II' is a section heading of the edition that has been carried onto the verse line (the JPS source file ends the verse at 'Amen, and Amen.'); it is removed from the verse."
+},
+{
+"book": "Ps",
+"key": "56.9",
+"before": "Thou has counted my wanderings; put Thou my tears into Thy bottle; are they not in Thy book?",
+"after": "Thou hast counted my wanderings; put Thou my tears into Thy bottle; are they not in Thy book? [wording corrected; the digital source text reads \"Thou has counted\"]",
+"unit": "S172",
+"reason": "The second-person subject 'Thou' requires 'hast', and the edition uses 'hast' throughout; 'has' is a transcription slip and is corrected."
+},
+{
+"book": "Ps",
+"key": "72.20",
+"before": "The prayers of David the son of Jesse are ended. BOOK III",
+"after": "The prayers of David the son of Jesse are ended. [wording corrected; the digital source text reads \"are ended. BOOK III\"]",
+"unit": "S173",
+"reason": "The book heading 'BOOK III' is a section heading of the edition carried onto the verse line (the JPS source file ends the verse at 'are ended.'); it is removed from the verse."
+},
+{
+"book": "Ps",
+"key": "77.2",
+"before": "I will lift up my voice unto God, an cry; I will lift up my voice unto God, that He may give ear unto me.",
+"after": "I will lift up my voice unto God, and cry; I will lift up my voice unto God, that He may give ear unto me. [wording corrected; the digital source text reads \"an cry\"]",
+"unit": "S174",
+"reason": "The conjunction of וְאֶצְעָקָה is required, and the JPS source file itself reads 'and cry'; 'an cry' is a broken word and is corrected."
+},
+{
+"book": "Ps",
+"key": "78.31",
+"before": "When the anger of God went up against them, and slew of the lustieth among them, and smote down the young men of Israel.",
+"after": "When the anger of God went up against them, and slew of the lustiest among them, and smote down the young men of Israel. [wording corrected; the digital source text reads \"lustieth\"]",
+"unit": "S175",
+"reason": "'Lustieth' is not an English word; the superlative 'lustiest' renders בְּמִשְׁמַנֵּיהֶם, and the slip is corrected."
+},
+{
+"book": "Ps",
+"key": "78.72",
+"before": "So he shepherded them according to the integrity of his heart; and lead them by the skilfulness of his hands.",
+"after": "So he shepherded them according to the integrity of his heart; and led them by the skilfulness of his hands. [wording corrected; the digital source text reads \"lead them\"]",
+"unit": "S176",
+"reason": "The clause continues the past 'he shepherded them', and a present 'lead' with the third-person subject 'he' is ungrammatical in the edition's idiom (which would require 'leadeth'); the past 'led' is restored."
+},
+{
+"book": "Ps",
+"key": "89.11",
+"before": "Thou didst crush Rahab, as one that is slain; Thou didst scattered Thine enemies with the arm of Thy strength.",
+"after": "Thou didst crush Rahab, as one that is slain; Thou didst scatter Thine enemies with the arm of Thy strength. [wording corrected; the digital source text reads \"Thou didst scattered\"]",
+"unit": "S177",
+"reason": "'Didst' requires the bare infinitive, and the JPS source file itself reads 'Thou didst scatter'; the slip is corrected."
+},
+{
+"book": "Ps",
+"key": "89.53",
+"before": "Blessed be the LORD for evermore. Amen, and Amen. BOOK IV",
+"after": "Blessed be the LORD for evermore. Amen, and Amen. [wording corrected; the digital source text reads \"Amen, and Amen. BOOK IV\"]",
+"unit": "S178",
+"reason": "The book heading 'BOOK IV' is a section heading of the edition carried onto the verse line (the JPS source file ends the verse at 'Amen, and Amen.'); it is removed from the verse."
+},
+{
+"book": "Ps",
+"key": "100.3",
+"before": "Know ye that the LORD He is God; it is He that hath made us, and we our His, His people, and the flock of His pasture.",
+"after": "Know ye that the LORD He is God; it is He that hath made us, and we are His, His people, and the flock of His pasture. [wording corrected; the digital source text reads \"we our His\"]",
+"unit": "S179",
+"reason": "'We our His' is ungrammatical; the edition renders the qere וְלוֹ as 'and we are His', and the slip is corrected."
+},
+{
+"book": "Ps",
+"key": "91.7",
+"before": "A thousand may fall at Thy side, and ten thousand at Thy right hand; it shall not come nigh thee.",
+"after": "A thousand may fall at thy side, and ten thousand at thy right hand; it shall not come nigh thee. [wording corrected; the digital source text reads \"at Thy side ... at Thy right hand\"]",
+"unit": "S180",
+"reason": "The addressee is the human hearer, who is addressed as 'thee' in the same verse; the capitalised 'Thy' (twice, both governed by the same finding) contradicts the edition's convention for divine pronouns and is lowered."
+},
+{
+"book": "Ps",
+"key": "91.16",
+"before": "With long life will I satisfy him, and make Him to behold My salvation.'",
+"after": "With long life will I satisfy him, and make him to behold My salvation.' [wording corrected; the digital source text reads \"make Him to behold\"]",
+"unit": "S181",
+"reason": "The object is the human devotee, already 'him' in the same verse (אַרְאֵהוּ parallels אַשְׂבִּיעֵהוּ); the capital is a digitisation slip and is lowered."
+},
+{
+"book": "Ps",
+"key": "106.48",
+"before": "Blessed be the LORD, the God of Israel, from everlasting even to everlasting, and let all the people say: 'Amen.' Hallelujah. BOOK V",
+"after": "Blessed be the LORD, the God of Israel, from everlasting even to everlasting, and let all the people say: 'Amen.' Hallelujah. [wording corrected; the digital source text reads \"Hallelujah. BOOK V\"]",
+"unit": "S182",
+"reason": "The book heading 'BOOK V' is a section heading carried onto the verse line and is removed; the acrostic headings 'ALEPH.', 'BETH.', 'GIMEL.' at Ps 119:1, 9 and 17 are kept, since the edition prints them as stanza headings at the head of those verses and they mark the Hebrew acrostic."
+},
+{
+"book": "Ps",
+"key": "116.7",
+"before": "Return, O my soul, unto Thy rest; for the LORD hath dealt bountifully with thee.",
+"after": "Return, O my soul, unto thy rest; for the LORD hath dealt bountifully with thee. [wording corrected; the digital source text reads \"unto Thy rest\"]",
+"unit": "S183",
+"reason": "The verse addresses the soul, which is 'thee' in the same verse, so the capital 'Thy' is lowered; the lowercase divine pronouns at Ps 116:8 ('For thou hast delivered') and 116:17 ('to thee') appear equally to be slips for 'Thou' and 'Thee', but this unit admits one operation, so they are referred for parallel settext operations."
+},
+{
+"book": "Ps",
+"key": "119.100",
+"before": "I understand more than mine elders, because I have keep Thy precepts.",
+"after": "I understand more than mine elders, because I have kept Thy precepts. [wording corrected; the digital source text reads \"have keep\"]",
+"unit": "S184",
+"reason": "The perfect requires the participle 'kept' (נָצָרְתִּי); 'have keep' is a transcription slip and is corrected."
+},
+{
+"book": "Zech",
+"key": "8.14",
+"before": "For thus saith the LORD of host: As I purposed to do evil unto you, when your fathers provoked Me, saith the LORD of hosts, and I repented not;",
+"after": "For thus saith the LORD of hosts: As I purposed to do evil unto you, when your fathers provoked Me, saith the LORD of hosts, and I repented not; [wording corrected; the digital source text reads \"the LORD of host\"]",
+"unit": "S209",
+"reason": "The digital source drops the final 's' of 'hosts' (צְבָאוֹת), a form the JPS 1917 never prints and which the same verse gives correctly later; corrected to 'LORD of hosts'."
+},
+{
+"book": "Zech",
+"key": "14.4",
+"before": "And His feet shall stand in that day upon the mount of Olives, which is before Jerusalem on the east, and the mount of Olives shall cleft in the midst thereof toward the east and toward the west, so that there shall be a very great valley; and half of the mountain shall remove toward the north, and half of it toward the south.",
+"after": "And His feet shall stand in that day upon the mount of Olives, which is before Jerusalem on the east, and the mount of Olives shall be cleft in the midst thereof toward the east and toward the west, so that there shall be a very great valley; and half of the mountain shall remove toward the north, and half of it toward the south. [wording corrected; the digital source text reads \"shall cleft\"]",
+"unit": "S210",
+"reason": "The digital source drops 'be' before the participle 'cleft' (Hebrew niphal וְנִבְקַע), which grammar requires; corrected to 'shall be cleft', the JPS 1917 printed wording."
+},
+{
+"book": "Zeph",
+"key": "1.18",
+"before": "Neither their silver nor their gold shall be able to deliver them in the day of the LORD'S wrath; but the whole earth shall be devoured by the fire of His jealousy; for He will make and end, yea, a terrible end, of all them that dwell in the earth.",
+"after": "Neither their silver nor their gold shall be able to deliver them in the day of the LORD'S wrath; but the whole earth shall be devoured by the fire of His jealousy; for He will make an end, yea, a terrible end, of all them that dwell in the earth. [wording corrected; the digital source text reads \"make and end\"]",
+"unit": "S211",
+"reason": "The digital source reads 'make and end' for 'make an end' (כָלָה), a broken phrase the printed edition cannot have read; corrected to 'make an end'."
+}
+]

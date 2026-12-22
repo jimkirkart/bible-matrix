@@ -1,0 +1,117 @@
+[
+ {
+  "id": "2Esd|witnesses|2",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 2,
+  "entry": {
+   "witness": "Latin manuscripts (e.g. Codex Sangermanensis, AD 822) and the Syriac (Ambrosian codex)",
+   "tier": 2,
+   "date": "9th century AD and earlier (dates not verified)",
+   "states": "Reported by the auditor as the material basis of the versional statements the record makes (via Stone). Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch02.json: No search or fetch could be made for this item before the budget ran out. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: Not reached in round 4; a catalogue or reference page for Codex Sangermanensis and the Ambrosian Syriac codex of 4 Ezra is still needed. link:None"
+ },
+ {
+  "id": "3Macc|witnesses|3",
+  "book": "3Macc",
+  "kind": "witnesses",
+  "index": 3,
+  "entry": {
+   "witness": "Syriac (Peshitta) transmission",
+   "tier": 5,
+   "date": "date not established",
+   "states": "Reported by the auditor as a transmission witness. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch03.json: Not reached: the shared web-fetch budget was exhausted. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3 (fetch allotment used). link:None | r4_1.json: Not reached in round 4; a reference page on the Syriac (Peshitta) transmission of 3 Maccabees is still needed. link:None"
+ },
+ {
+  "id": "Dan|witnesses|9",
+  "book": "Dan",
+  "kind": "witnesses",
+  "index": 9,
+  "entry": {
+   "witness": "Qumran 4QFlorilegium (4Q174)",
+   "tier": 2,
+   "date": "1st c. BC (not verified)",
+   "states": "Cites a passage 'as it is written in the book of Daniel the prophet'. Recorded from the analyst's knowledge; not located by search or opened in this pass.",
+   "direct_or_inference": "Direct (to be verified)",
+   "link": null,
+   "verified": null
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_2.json: Two 4Q174 pages were opened (virtualreligion.net/iho/4Qflor.html, intertextual.bible/book/4q174/chapter/1); neither contains the column citing 'the book of Daniel the prophet'. link:None | r4_2.json: Pages opened in round 3 (virtualreligion.net/iho/4Qflor.html; intertextual.bible/book/4q174/chapter/1) lack the column citing 'the book of Daniel the prophet'; a fuller edition of 4Q174 (fragments 1-3 column ii) should be sought. link:None"
+ },
+ {
+  "id": "Jdt|witnesses|10",
+  "book": "Jdt",
+  "kind": "witnesses",
+  "index": 10,
+  "entry": {
+   "witness": "Josephus, Jewish Antiquities (silence on Judith)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Reported by the auditor: the Antiquities do not narrate the Judith story. Not verified in this pass.",
+   "direct_or_inference": "Not established (an argument from silence)",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch05.json: Not checked in this pass; the existing entry is unchanged. link:None | r2_wit_b.json: Not resolved in round 2; Not checked in this pass; the existing entry is unchanged. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: Ant. 10.219-281 (https://lexundria.com/j_aj/10.219-11.0/wst) was opened and contains no Judith or Holofernes, but silence over the whole Antiquities is not shown by one page; the Catholic Encyclopedia article on Judith (https://www.newadvent.org/cathen/08554a.htm) was opened and does not state that Josephus omits Judith. Search also returned the Encyclopedia of the Bible article (https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Book-Judith), not yet opened. link:None"
+ },
+ {
+  "id": "Jude|scholarship|0",
+  "book": "Jude",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Written by Jude the brother of Jesus and of James; Jewish-Christian, apocalyptic; possibly early; 2 Peter dependent on Jude",
+   "holders": "R. J. Bauckham, Jude, 2 Peter (WBC 50, 1983)",
+   "basis": "Self-designation 'brother of James' without claim to apostleship (an unusual choice for a pseudepigrapher); exegetical use of 1 Enoch and other Jewish traditions in Palestinian Jewish-Christian style.",
+   "tier": 6,
+   "link": "https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter",
+   "verified": "search"
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; the existing link remains unopened. link:https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: Not verified in round 4; untried candidates from search are https://faithlife.com/store/product/1316 and https://ccu.marmot.org/Record/.b30694413 (library catalogue). link:https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter"
+ },
+ {
+  "id": "Judg|scholarship|2",
+  "book": "Judg",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "Judges 17-21 is a pro-monarchic (and, in some readings, pro-Judahite / anti-Saulide) appendix.",
+   "holders": "Marc Brettler, The Book of Judges (2002); Robert G. Boling, Judges (Anchor Bible, 1975) on the refrain",
+   "basis": "The refrain 'no king'; Gibeah of Benjamin (Saul's town) as the site of the outrage in Judg 19; Bethlehem of Judah in 17-19. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: Not verified in round 4; untried candidates from search are the Routledge page https://www.routledge.com/The-Book-of-Judges/Brettler/p/book/9780415162173 and the JHS review at https://jhsonline.org/index.php/jhs/article/download/5956/5009?inline=1 (not confirmed to concern Brettler). link:None"
+ },
+ {
+  "id": "Ps151|witnesses|1",
+  "book": "Ps151",
+  "kind": "witnesses",
+  "index": 1,
+  "entry": {
+   "witness": "Greek codices Sinaiticus, Alexandrinus and Vaticanus",
+   "tier": 2,
+   "date": "4th-5th century AD (not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to carry the psalm with its 'outside the number' superscription. Not verified in this pass; no facsimile or description opened.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch08.json: Not checked in this pass. link:None | r2_wit_b.json: Not resolved in round 2; Not checked in this pass. link:None | r3_4.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_4.json: Still unverified; a later round should open a codex facsimile or catalogue description (e.g. codexsinaiticus.org, or a manuscript description of Alexandrinus or Vaticanus at the end of the Psalter) found by search. link:None"
+ }
+]

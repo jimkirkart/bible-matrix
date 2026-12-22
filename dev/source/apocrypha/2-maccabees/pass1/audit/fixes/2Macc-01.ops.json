@@ -1,0 +1,526 @@
+{
+ "unit": "2Macc-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2Macc.1.11a",
+   "field": "claim",
+   "value": "The senders say they were saved by God from great dangers and thank him greatly, since he himself cast out into Persia those who were drawn up in battle array in the holy city.",
+   "reason": "1.12 reads 'ἐξέβρασεν τοὺς παρατασσομένους ἐν τῇ ἁγίᾳ πόλει': those arrayed for battle in the holy city, not 'those who fought against' it."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Macc.1.13a",
+   "ref": "2Macc.9.1",
+   "reason": "The link rested on the theme of another account of Antiochus' death; 2 Macc 9:1 shares no phrase with 1:13-16 beyond the region name, and the ambiguity field already records that the accounts differ. Theme-only links are removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Macc.1.13a",
+   "ref": "1Macc.6.1",
+   "reason": "The link rested on the theme of a differing account of Antiochus' end; 1 Macc 6:1 shares no phrase with 2 Macc 1:13-16 beyond the region name (Περσίδι), and the ambiguity field already records the difference. Theme-only links are removed."
+  },
+  {
+   "op": "renote",
+   "id": "2Macc.1.18a",
+   "ref": "Neh.2.5",
+   "note": "'Νεεμίας, ὁ οἰκοδομήσας τότε τὸ ἱερὸν' (1.18) ~ 'וְאֶבְנֶנָּה' ('that I may build it'), shared root: Nehemiah's building; Neh 2:5 does not itself name Nehemiah.",
+   "reason": "The note gave the name Νεεμίας as if it stood in Neh 2:5; the verse has only the verb of building, and the note now quotes both texts as printed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.1.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὁ μόνος βασιλεὺς … ὁ μόνος χορηγός, ὁ μόνος δίκαιος' predicates exclusivity ('the only'); it is neither a comparative nor a superlative, and 'setting him above all others' is not the text's wording. The priority entry is removed."
+  },
+  {
+   "op": "retarget",
+   "id": "2Macc.2.1a",
+   "ref": "EpJer.1.4",
+   "new": "EpJer.1.3",
+   "note": "'ἀγάλματα χρυσᾶ καὶ ἀργυρᾶ' (2.2) ~ EpJer 1.3 'θεοὺς ἀργυροῦς καὶ χρυσοῦς καὶ ξυλίνους', shared root: Jeremiah's warning to the exiles about gold and silver images.",
+   "reason": "The note quoted 'θεοὺς χρυσοῦς καὶ ἀργυροῦς'; the matrix text has the order 'ἀργυροῦς καὶ χρυσοῦς', and in the matrix's numbering the phrase stands at EpJer 1.3, not 1.4 (1.4 begins 'εὐλαβήθητε οὗν'). The link moves to the verse with the wording and quotes it as printed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.2.16a",
+   "field": "claim",
+   "value": "The senders urge the Egyptian Jews to keep the days of purification, recall that God saved all his people and restored the inheritance, kingdom, priesthood and sanctification as he promised through the law, and state their hope in God that he will soon have mercy on them and gather them into the holy place, since he rescued them from great evils and purified the place.",
+   "reason": "2.18 frames the mercy as hope ('ἐλπίζομεν γὰρ ἐπὶ τῷ θεῷ, ὅτι ταχέως ἡμᾶς ἐλεήσει'); the claim had stated it as fact."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.2.28a",
+   "field": "priority",
+   "value": null,
+   "reason": "The architect and decorator comparison is a simile ('καθάπερ'), not a comparative or superlative; the priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.4a",
+   "field": "divergence",
+   "value": "Latin and Armenian witnesses read Bilgah (a priestly course) for Benjamin; Greek support for that reading is doubtful (unverified).",
+   "reason": "The divergence ascribed the Bilgah reading to 'some Greek witnesses'; it is known from the Latin and Armenian, and Greek support is doubtful."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.13a",
+   "field": "claim",
+   "value": "The narrator states that through the surpassing impurity of Jason, impious and no high priest, Hellenism reached a peak, so that the priests neglected the altar and sacrifices to share in the unlawful provision in the palaestra after the call of the discus, setting the ancestral honours at nothing and esteeming the Greek glories finest.",
+   "reason": "4.14 reads 'μετὰ τὴν τοῦ δίσκου πρόσκλησιν' (after the call of the discus); 'at the gong' is a modern rendering not in the text."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.43a",
+   "field": "priority",
+   "value": null,
+   "reason": "'εἰ καὶ ἐπὶ Σκυθῶν' ('even before Scythians') is a concessive clause, not a comparative or superlative; an 'implied comparison' is not a ranking the text makes. The priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.5.8a",
+   "field": "gloss",
+   "value": "So he met an end of an evil downfall, shut in before Aretas the tyrant of the Arabs … hated as an apostate from the laws and abhorred as executioner of fatherland and citizens … he who had exiled many from the fatherland perished in exile, having gone to the Lacedaemonians as though to obtain shelter because of kinship … and he who had cast out a multitude unburied went unmourned, and had no funeral of any kind nor share in the ancestral law",
+   "reason": "5.10 in this text reads 'οὔτε πατρῴου νόμου μετέσχεν'; the gloss had followed the standard reading 'τάφου' ('tomb') without disclosure. It now renders the Greek as it stands, and the flag records the other reading."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.5.8a",
+   "field": "flag",
+   "value": {
+    "reason": "ἐγκλεισθείς ('shut in') vs. ἐγκληθείς ('accused') is a known variant here; reading of the phrase πρὸς Ἀρέταν uncertain. 5.10 reads 'πατρῴου νόμου' (ancestral law), where Brenton's Septuagint prints 'πατρῴου τάφου' (ancestral tomb), as the English renders."
+   },
+   "reason": "The difference between the file's 'νόμου' and the printed 'τάφου' at 5.10 was not disclosed."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.6.7a",
+   "finding": "metaCandidate cites the Ptolemaic Canopus decree (OGIS 56) as evidence for Seleucid monthly birthday rites",
+   "reason": "The finding is sound, but metaCandidate lies outside the settable fields, so the matrix thread must amend it."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Macc.6.10a",
+   "ref": "1Macc.2.38",
+   "reason": "The note quoted 'ἐν τῷ σαββάτῳ', which is in neither text: 1 Macc 2:38 reads 'τοῖς σάββασιν' and 2 Macc 6:11 'τὴν ἑβδομάδα'. With no shared wording the link rests on the theme of sabbath-keepers killed without resistance, and theme-only links are removed."
+  },
+  {
+   "op": "renote",
+   "id": "2Macc.6.10a",
+   "ref": "1Macc.1.60",
+   "note": "'περιτετμηκυῖαι τὰ τέκνα … κρεμάσαντες τὰ βρέφη' (6.10) ~ 1 Macc 1:60-61 'τὰς γυναῖκας τὰς περιτετμηκυίας τὰ τέκνα … ἐκρέμασαν τὰ βρέφη' (the second phrase stands in 1:61): the same episode in near-verbatim wording.",
+   "reason": "The note quoted 'ἐκρέμασαν τὰ βρέφη' as if in 1 Macc 1:60; it stands in 1:61. The note now says so."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.6.23a",
+   "field": "claim",
+   "value": "The narrator states that Eleazar took up a noble reasoning, worthy of his age, the eminence of his old age, his acquired and distinguished citizenship (πολιτείας), his excellent conduct from childhood and above all the holy and God-given law, and replied at once that they should send him to Hades.",
+   "reason": "6.23 in this text reads 'τῆς ἐπικτήτου καὶ ἐπιφανοῦς πολιτείας'; the claim had used 'grey hairs' from the standard reading πολιᾶς without disclosure. The claim now follows the Greek as it stands, and the flag records the other reading."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.6.23a",
+   "field": "flag",
+   "value": {
+    "reason": "6.23 reads 'ἐπιφανοῦς πολιτείας' (distinguished citizenship), where Brenton's Septuagint prints 'ἐπιφανοῦς πολιᾶς' (grey hairs), as the English renders."
+   },
+   "reason": "The difference between the file's 'πολιτείας' and the printed 'πολιᾶς' was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "2Macc.7.1a",
+   "ref": "4Macc.8.3",
+   "note": "'ἑπτὰ ἀδελφοὺς μετὰ τῆς μητρὸς' (7.1) ~ 4 Macc 8:3 'μετὰ γεραις μητρὸς ἑπτὰ ἀδελφοί' (Brenton's Septuagint 'μετὰ γηραιᾶς μητρὸς'): the same episode retold, the seven brothers with their mother compelled to eat swine's flesh.",
+   "reason": "The note gave the 4 Maccabees wording as 'σὺν τῇ μητρί', which is not in 4 Macc 8:3; the note now quotes the verse as printed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.7.10a",
+   "field": "gloss",
+   "value": "From heaven these have been called (κέκληται), and because of his laws I disregard them, and from him I hope to receive them back again; so that the king himself and those with him were astonished at the young man's spirit, since he counted the sufferings as nothing",
+   "reason": "7.11 in this text reads 'Ἐξ οὐρανοῦ ταῦτα κέκληται'; the gloss 'I received' followed the standard reading κέκτημαι without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.7.10a",
+   "field": "claim",
+   "value": "The narrator states that the third brother readily offered tongue and hands, declaring that these came from heaven, that he disregards them for God's laws and hopes to receive them back from him; the king and his men were amazed at his courage.",
+   "reason": "The claim now states only what both readings share ('Ἐξ οὐρανοῦ ταῦτα'), without the standard text's 'I possess'."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.7.10a",
+   "field": "flag",
+   "value": {
+    "reason": "7.11 reads 'κέκληται' ('have been called'), where Brenton's Septuagint prints 'κέκτημαι' ('I possess'), as the English renders ('These I had from heaven')."
+   },
+   "reason": "The difference between the file's 'κέκληται' and the printed 'κέκτημαι' was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.7.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "'Ὑπεραγόντως' is an intensifier ('exceedingly'), a ὑπερ-compound, not a comparative or superlative; 'ranks the mother above the others' is not the text's wording. The priority entry is removed."
+  },
+  {
+   "op": "renote",
+   "id": "2Macc.8.5a",
+   "ref": "2Macc.7.38",
+   "note": "'τῆς ὀργῆς τοῦ κυρίου εἰς ἔλεον τραπείσης' (8.5) ~ 7.38 'στῆσαι τὴν τοῦ παντοκράτορος ὀρχὴνμ' (OCR; Brenton's Septuagint 'ὀργὴν'): the youngest brother's prayer that the Almighty's wrath be stayed is answered as the Lord's wrath turns to mercy.",
+   "reason": "The note quoted 'ὀργήν' as the target wording; the matrix text of 7.38 reads the OCR form 'ὀρχὴνμ'. The note now quotes the verse as it stands and gives the printed form."
+  },
+  {
+   "op": "renote",
+   "id": "2Macc.8.12a",
+   "ref": "Deut.28.10",
+   "note": "'ἕνεκα τῆς ἐπʼ αὐτοὺς ἐπικλήσεως τοῦ σεμνοῦ καὶ μεγαλοπρεποῦς ὀνόματος αὐτοῦ' (8.15) ~ 'שֵׁם יְהוָה נִקְרָא עָלֶיךָ' (LXX 'τὸ ὄνομα Κυρίου ἐπικέκληταί σοι', Brenton's Septuagint), shared root: the Lord's name called upon the people.",
+   "reason": "The note gave the noun 'ἐπίκλησις' as shared wording; Deut 28:10 has the verb ('ἐπικέκληταί' in the LXX, 'נִקְרָא' in the MT), and 2 Maccabees the genitive 'ἐπικλήσεως'. The note now quotes each text as printed and marks the relation as shared root."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.14a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.27a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.35a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.3.40a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.16a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.18a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.21a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.27a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.30a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.35a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.39a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.43a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "set",
+   "id": "2Macc.4.48a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Third-person narration in chapters 3-4 is labelled 'the epitomist' while the same narration from chapter 5 on has name null; the name is kept only for the first-person passages (the preface 2.19-32 and the asides), so this entry now matches the neighbouring narrative entries."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "3.15",
+   "english": "But the priests, prostrating themselves before the altar in their priests’ vestments, called unto heaven upon him that made a law concerning things given to be kept, that they should safely be preserved for such as had committed them to be kept. [wording corrected; the digital source text reads \"given to he kept\"]",
+   "reason": "Transcription slip; the KJV reads 'things given to be kept'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "3.37",
+   "english": "And when the king asked Heliodorus, who might be a fit man to be sent yet once again to Jerusalem, he said, [wording corrected; the digital source text reads \"when the king Heliodorus\"]",
+   "reason": "A word has dropped out; the KJV reads 'when the king asked Heliodorus' (Greek 'ἐπερωτήσαντος')."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "4.18",
+   "english": "Now when the game that was used every fifth year was kept at Tyrus, the king being present, [wording corrected; the digital source text reads \"every faith year\"]",
+   "reason": "Transcription slip; the KJV reads 'every fifth year' (Greek 'πενταετηρικοῦ')."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "4.30",
+   "english": "While those things were in doing, they of Tarsus and Mallos made insurrection, because they were given to the king’s concubine, called Antiochis. [wording corrected; the digital source text reads \"called Antiochus\"]",
+   "reason": "Transcription slip; the KJV reads 'called Antiochis' (Greek 'Ἀντιοχίδι')."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "5.11",
+   "english": "Now when this that was done came to the king’s ear, he thought that Judea had revolted: whereupon removing out of Egypt in a furious mind, he took the city by force of arms, [wording corrected; the digital source text reads \"king’s car\"]",
+   "reason": "Transcription slip; the KJV reads 'came to the king's ear'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "5.19",
+   "english": "Nevertheless God did not choose the people for the place’s sake, but the place for the people’s sake. [wording corrected; the digital source text reads \"the place far the people’s sake\"]",
+   "reason": "Transcription slip; the KJV reads 'the place for the people's sake'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "6.10",
+   "english": "For there were two women brought, who had circumcised their children; whom when they had openly led round about the city, the babes hanging at their breasts, they cast them down headlong from the wall. [wording corrected; the digital source text reads \"the babes handing\"]",
+   "reason": "Transcription slip; the KJV reads 'the babes hanging at their breasts'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "6.17",
+   "english": "But let this that we have spoken be for a warning unto us. And now will we come to the declaring of the matter in a few words. [wording corrected; the digital source text reads \"that we at spoken\"]",
+   "reason": "Transcription slip; the KJV reads 'this that we have spoken'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "7.7",
+   "english": "So when the first was dead after this manner, they brought the second to make him a mocking stock: and when they had pulled off the skin of his head with the hair, they asked him, Wilt thou eat, before thou be punished throughout every member of thy body? [wording corrected; the digital source text reads \"after this number\"]",
+   "reason": "Transcription slip; the KJV reads 'after this manner'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "7.27",
+   "english": "But she bowing herself toward him, laughing the cruel tyrant to scorn, spake in her country language on this manner; O my son, have pity upon me that bare thee nine months in my womb, and gave thee suck three years, and nourished thee, and brought thee up unto this age, and endured the troubles of education. [wording corrected; the digital source text reads \"gave thee such three years\"]",
+   "reason": "Transcription slip; the KJV reads 'gave thee suck three years'."
+  },
+  {
+   "op": "settext",
+   "book": "2Macc",
+   "key": "7.39",
+   "english": "Then the king, being in a rage, handled him worse than all the rest, and took it grievously that he was mocked. [wording corrected; the digital source text reads \"handed him worse\"]",
+   "reason": "Transcription slip; the KJV reads 'handled him worse than all the rest'."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.4.18a",
+   "finding": "Greek text of 4.19-4.20 looks truncated (lacks 'διὰ τὸ μὴ καθήκειν …' and 'ἐγένετο μὲν διὰ τὸν ἀποστείλαντα …')",
+   "reason": "A defect of the digital Greek source; the Greek column is not settable here, so it is referred to the source-text layer."
+  },
+  {
+   "op": "nochange",
+   "id": "2Macc.1.19a",
+   "finding": "KJV half-verse divisions at 1.20/1.21 and 4.27/4.28 put part of the next Greek verse in the preceding English line",
+   "reason": "This follows the KJV verse division; the wording is not at fault, and the clause-boundary shift is referred to the display layer."
+  }
+ ],
+ "unitemised": []
+}

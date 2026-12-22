@@ -1,0 +1,151 @@
+{
+ "unit": "Tob-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Tob.1.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "τοῦ ὑψίστου is a divine title used without comparison, and Jerusalem 'chosen ἀπὸ πασῶν τῶν φυλῶν' is election out of a group, not comparative wording; neither qualifies as a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Tob.1.16a",
+   "ref": "2Kgs.19.36",
+   "reason": "The note quoted Tobit's own words (ἦλθεν φεύγων ἐκ τῆς Ἰουδαίας), which are not shared with 2 Kgs 19:36, and the Greek names the king Ἀχηρεὶλ, not Sennacherib; the link rested on an identification the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "Tob.2.9a",
+   "field": "gloss",
+   "value": "I slept defiled by the wall of the courtyard, and my face was uncovered … the sparrows dropped warm [dung] into my eyes, and white films came into my eyes; and I went to physicians, and they did not help me; and Achiacharus fed me until I went into Elymais",
+   "reason": "ἐπορεύθην (2:10) is first person singular; the gloss must keep 'I went', with the contextual question left in the ambiguity field."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.3.10a",
+   "ref": "Gen.42.38",
+   "note": "τὸ γῆρας αὐτοῦ κατάξω μετʼ ὀδύνης εἰς ἄδου (Tob 3:10) ~ וְהוֹרַדְתֶּם אֶת־שֵׂיבָתִי בְּיָגוֹן שְׁאוֹלָה (Gen 42:38): bringing a father's old age down in grief to Sheol/Hades.",
+   "reason": "The note gave the Hebrew as לְשְׁאוֹל, which does not stand in Gen 42:38 (the MT reads שְׁאוֹלָה); it now quotes the printed forms in both passages."
+  },
+  {
+   "op": "set",
+   "id": "Tob.4.5a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The note on the Sinaiticus lacuna at 4:7-19 concerns verses outside this entry's range (4:5-6) and is moved to Tob.4.7a."
+  },
+  {
+   "op": "set",
+   "id": "Tob.4.7a",
+   "field": "divergence",
+   "value": "Sinaiticus lacks Tob 4:7-19 in large part (a lacuna); Swete's B/A text is the main witness here. Unverified.",
+   "reason": "The note on the Sinaiticus lacuna at 4:7-19 belongs to the entry that begins at 4:7; it is moved here from Tob.4.5a."
+  },
+  {
+   "op": "set",
+   "id": "Tob.4.7a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The moved divergence is unverified."
+  },
+  {
+   "op": "set",
+   "id": "Tob.5.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι has no comparative or superlative wording; the note built 'child above silver' from it."
+  },
+  {
+   "op": "set",
+   "id": "Tob.7.13a",
+   "field": "gloss",
+   "value": "and taking a scroll he wrote a contract and they sealed it … Take courage, child; may the Lord of heaven and earth give you favour in place of this grief of yours; take courage, daughter",
+   "reason": "The text before the analyst reads χάριν ('favour, grace'); 'joy' adopted the Sinaiticus reading χαράν, which belongs in the flag, not the gloss."
+  },
+  {
+   "op": "set",
+   "id": "Tob.7.13a",
+   "field": "claim",
+   "value": "The narrator states that Raguel wrote and sealed a marriage contract, and that Edna prepared the chamber and, as Sarah wept, prayed that the Lord of heaven and earth give her favour instead of grief.",
+   "reason": "The text reads χάριν ('favour'); the claim had adopted the variant χαράν ('joy')."
+  },
+  {
+   "op": "set",
+   "id": "Tob.9.1a",
+   "field": "gloss",
+   "value": "take with you a servant and two camels, and go to Rages of Media to Gabael, and bring me the silver and bring him to the wedding; for Raguel has sworn that I am not to leave … and Raphael went and lodged with Gabael and gave him the handwritten bond; and he brought out the bags with their seals and gave them to him … and Gobeias blessed his wife",
+   "reason": "The text names Γωβείας as subject of εὐλόγησεν in 9:6; supplying '[Gabael]' replaced a name the text gives. The identity of Γωβείας remains in the ambiguity field."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.12.16a",
+   "ref": "Judg.13.16",
+   "note": "οὐκ ἔφαγον οὐδὲ ἔπιον (Tob 12:19) ~ לֹא־אֹכַל בְּלַחְמֶךָ (Judg 13:16): an angel who does not eat. Unmarked; the shared wording is the verb of eating across languages.",
+   "reason": "The note quoted no wording from either passage; it now quotes the printed forms in both and states how slight the shared wording is."
+  },
+  {
+   "op": "set",
+   "id": "Tob.14.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐχ οἷος ὁ πρότερος negates likeness to the former house; πρότερος here marks sequence, and the text states no ranking."
+  },
+  {
+   "op": "set",
+   "id": "Tob.14.10a",
+   "field": "claim",
+   "value": "Tobit tells Tobias to bury him and his mother well and no longer stay in Nineveh, citing what Adam did to Achiacharus who reared him, bringing him from light into darkness, and how Achiacharus was saved while Adam was repaid and went down into darkness; Manasses did alms and was saved from the snare of death set for him, while Adam fell into the snare and perished. He dies at 158 and is buried with honour.",
+   "reason": "The claim inserted 'Aman' and 'Manasses' as parenthetical identifications drawn from other traditions; it now follows the Greek names as printed, whose identities remain flagged."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.1.7",
+   "finding": "ENG 1.7 stops at the second tithe while Greek 1.7 includes verse 8.",
+   "reason": "The English display line for 1.7 now carries the third tithe and Deborah's command and is marked '[English 1:7, 1:8]'; the finding is already resolved."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.4.20",
+   "finding": "ENG 4.20 'I signify this to they' and ENG 10.12 'where are do not entreat her evil' are garbled.",
+   "reason": "The English display lines now read 'I signify this to thee' (4:20) and 'wherefore do not entreat her evil' (10:12), the printed KJV wording; the finding is already resolved."
+  },
+  {
+   "op": "nochange",
+   "id": "Tob.1.15",
+   "finding": "ENG at 1.15/1.18/1.21/11.17/13.8/14.14 follows a different recension from the Greek.",
+   "reason": "The KJV English follows a different Greek recension from the printed text; this is the known recension difference of the display, not a digital typo, and no entry relies on the English wording."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.1.1a",
+   "ref": "Tob.12.20",
+   "note": "BΙBΛΟΣ λόγων Τωβεὶτ (Tob 1:1) ~ γράψατε πάντα τὰ συντελεσθέντα εἰς βιβλίον (Tob 12:20): the book and the command to write in a book; shared root (βίβλος / βιβλίον).",
+   "reason": "The note cited the lexical form βίβλος, which is not printed in either verse (Tob 1:1 prints BΙBΛΟΣ with OCR letters); it now quotes the printed forms in both and says 'shared root'."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.1.5a",
+   "ref": "1Kgs.12.28",
+   "note": "τῇ Βάαλ τῇ δαμάλει (Tob 1:5) ~ שְׁנֵי עֶגְלֵי זָהָב (1 Kgs 12:28): the calves of the secession. The Greek OT wording of 1 Kgs 12:28 is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form δαμάλεις χρυσᾶς, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.4.14a",
+   "ref": "Lev.19.13",
+   "note": "μισθὸς παντὸς ἀνθρώπου … μὴ αὐλισθήτω (Tob 4:14) ~ לֹא־תָלִין פְּעֻלַּת שָׂכִיר אִתְּךָ עַד־בֹּקֶר (Lev 19:13): the hired man's wage not to stay overnight.",
+   "reason": "The note quoted the Greek OT form οὐ μὴ κοιμηθήσεται, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Tob.13.15a",
+   "ref": "Isa.54.11",
+   "note": "οἰκοδομηθήσεται Ἰερουσαλὴμ σαπφείρῳ (Tob 13:16) ~ וִיסַדְתִּיךְ בַּסַּפִּירִים (Isa 54:11): Jerusalem founded with sapphires.",
+   "reason": "The note quoted the form σάπφειρον, which stands in neither passage; it now quotes the actual forms in both."
+  }
+ ],
+ "unitemised": []
+}

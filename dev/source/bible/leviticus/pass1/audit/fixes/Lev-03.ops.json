@@ -1,0 +1,143 @@
+{
+ "unit": "Lev-03",
+ "ops": [
+  {
+   "op": "retarget",
+   "id": "Lev.21.5a",
+   "ref": "Lev.19.27",
+   "new": "Lev.19.28",
+   "note": "shared root: וּבִבְשָׂרָם לֹא יִשְׂרְטוּ שָׂרָטֶת (21:5) / וְשֶׂרֶט לָנֶפֶשׁ לֹא תִתְּנוּ בִּבְשַׂרְכֶם (19:28)",
+   "reason": "The note quoted שֶׂרֶט, which stands in Lev 19:28, not 19:27; the link now points to the verse that holds the cutting prohibition and quotes the actual forms of both verses."
+  },
+  {
+   "op": "set",
+   "id": "Lev.21.10a",
+   "field": "priority",
+   "value": {
+    "heb": "הַכֹּהֵן הַגָּדוֹל מֵאֶחָיו",
+    "note": "The text sets this priest as greater than his brothers (comparative מִן).",
+    "kind": "ranking"
+   },
+   "reason": "The note added that the greatness grounds his stricter rules, an inference the text does not state; the note now records only the comparative."
+  },
+  {
+   "op": "set",
+   "id": "Lev.21.10a",
+   "field": "claim",
+   "value": "YHWH prescribes that the high priest, anointed and invested, must not dishevel his hair or tear his garments, must not approach any dead even father or mother, nor leave the sanctuary, because the consecration of his God's anointing oil is on him, closing with 'I am YHWH' (אֲנִי יְהוָה).",
+   "reason": "The excerpt ends with the self-identification formula of 21:12, which the claim omitted."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.23.1a",
+   "finding": "Lev.23.1a: 'שַׁבַּת שַׁבָּתוֹן' (23.3) not recorded in priority although the brief names 'sabbath of sabbaths' as a gradation example, while 'קֹדֶשׁ קָדָשִׁים' is recorded elsewhere in the unit (inconsistent).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.23.26a",
+   "finding": "Lev.23.26a: same omission of priority for 'שַׁבַּת שַׁבָּתוֹן' (23.32).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.25.1a",
+   "finding": "Lev.25.1a: same omission of priority for 'שַׁבַּת שַׁבָּתוֹן' (25.4).",
+   "reason": "שַׁבַּת שַׁבָּתוֹן is an intensifying construct ('a sabbath of complete rest'), not a comparison of one sabbath with others; the brief excludes intensifiers from rankings, and the same judgement was applied at Exod.35.2a. No priority is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Lev.23.15a",
+   "field": "claim",
+   "value": "YHWH prescribes counting seven sabbaths (fifty days) from the sheaf, then offering a new grain offering of two leavened loaves of firstfruits with lambs, a bull, rams, a goat for purification offering and two lambs for peace offering, waved by the priest, holy to YHWH for the priest (קֹדֶשׁ יִהְיוּ לַיהוָה לַכֹּהֵן), with a holy convocation and no laborious work, as an eternal statute.",
+   "reason": "Lev 23:20 reads קֹדֶשׁ יִהְיוּ לַיהוָה לַכֹּהֵן; the claim's 'holy to him' made the priest the one to whom they are holy."
+  },
+  {
+   "op": "set",
+   "id": "Lev.23.39a",
+   "field": "keyTerms",
+   "value": [
+    {
+     "lemma": "אָסַף",
+     "gloss": "gather"
+    },
+    {
+     "lemma": "חַג",
+     "gloss": "feast"
+    },
+    {
+     "lemma": "שָׂמַח",
+     "gloss": "rejoice"
+    },
+    {
+     "lemma": "כַּף",
+     "gloss": "frond (כַּפֹּת תְּמָרִים, palm fronds)"
+    }
+   ],
+   "reason": "The lemma לוּלָב does not occur in the passage; it is replaced by the passage's own term כַּפֹּת תְּמָרִים (23:40)."
+  },
+  {
+   "op": "renote",
+   "id": "Lev.24.5a",
+   "ref": "Exod.25.30",
+   "note": "לֶחֶם פָּנִים לְפָנַי תָּמִיד (Exod 25:30) / יַעַרְכֶנּוּ לִפְנֵי יְהוָה תָּמִיד (Lev 24:8)",
+   "reason": "The quoted לְפָנַי תָּמִיד stands only in Exod 25:30; the note now gives the actual forms of both passages."
+  },
+  {
+   "op": "set",
+   "id": "Lev.24.13a",
+   "field": "claim",
+   "value": "YHWH rules that the curser be taken outside the camp, that the hearers lay hands on his head and the congregation stone him, and declares generally that whoever curses his God bears his sin and whoever pronounces (or blasphemes; נֹקֵב) YHWH's name, sojourner or native, is put to death.",
+   "reason": "The verb נקב in 24:16 may mean 'pronounce' or 'blaspheme', as the flag records; the claim now keeps both senses open instead of resolving the ambiguity."
+  },
+  {
+   "op": "rmlink",
+   "id": "Lev.25.39a",
+   "ref": "Exod.21.2",
+   "reason": "The link rests on the theme of servant release and quotes no wording shared with Exod 21:2 beyond the common root עבד; theme-only links are removed."
+  },
+  {
+   "op": "nochange",
+   "id": "Lev.25.44a",
+   "finding": "Lev.25.44a: meta says LH §280-281 let foreign-born slaves 'be kept'; §281 actually has the original owner redeem them by repaying the merchant's price; imprecise but relation unaffected.",
+   "reason": "The finding is correct: LH §281 provides for redemption of foreign-born slaves at the merchant's price rather than their being kept. The meta field is not settable by these operations, so the matrix thread must correct the Hammurabi description; the entry's relations are unaffected."
+  },
+  {
+   "op": "set",
+   "id": "Lev.26.23a",
+   "field": "purposes",
+   "value": [],
+   "reason": "חֶרֶב נֹקֶמֶת נְקַם־בְּרִית is a noun phrase with a participle, not a causal or purpose clause; the entry has no purpose construction."
+  },
+  {
+   "op": "set",
+   "id": "Lev.26.40a",
+   "field": "claim",
+   "value": "YHWH declares that the survivors will confess their and their fathers' iniquity and treachery, and that He also will walk contrary to them and bring them into the land of their enemies; that their uncircumcised heart will be humbled and they will accept their punishment, and that He will remember His covenant with Jacob, Isaac and Abraham and will remember the land.",
+   "reason": "The claim omitted 26:41a (אַף־אֲנִי אֵלֵךְ עִמָּם בְּקֶרִי וְהֵבֵאתִי אֹתָם בְּאֶרֶץ אֹיְבֵיהֶם), which lies in the range."
+  },
+  {
+   "op": "set",
+   "id": "Lev.26.44a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם",
+     "gloss": "for I am YHWH their God",
+     "class": "causal",
+     "who": "YHWH (ground of not destroying them)"
+    },
+    {
+     "marker": "other",
+     "heb": "לִהְיֹת לָהֶם לֵאלֹהִים",
+     "gloss": "to be God to them",
+     "class": "purpose",
+     "who": "YHWH (purpose of the exodus)"
+    }
+   ],
+   "reason": "The single entry merged the causal כִּי clause of 26:44 and the purpose infinitive of 26:45 under one class; they are split into a causal and a purpose entry."
+  }
+ ],
+ "unitemised": []
+}

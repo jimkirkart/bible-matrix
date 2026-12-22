@@ -1,0 +1,60 @@
+{
+ "unit": "2Pet-01",
+ "entries_examined": 23,
+ "verses_examined": 61,
+ "verdicts": {
+  "2Pet.1.1a": "ok",
+  "2Pet.1.3a": "ok",
+  "2Pet.1.5a": "ok",
+  "2Pet.1.8a": "minor",
+  "2Pet.1.12a": "ok",
+  "2Pet.1.16a": "ok",
+  "2Pet.1.19a": "ok",
+  "2Pet.2.1a": "ok",
+  "2Pet.2.4a": "major",
+  "2Pet.2.9a": "minor",
+  "2Pet.2.11a": "ok",
+  "2Pet.2.13a": "minor",
+  "2Pet.2.15a": "major",
+  "2Pet.2.17a": "minor",
+  "2Pet.2.20a": "ok",
+  "2Pet.3.1a": "ok",
+  "2Pet.3.3a": "ok",
+  "2Pet.3.5a": "minor",
+  "2Pet.3.8a": "ok",
+  "2Pet.3.10a": "ok",
+  "2Pet.3.11a": "ok",
+  "2Pet.3.14a": "ok",
+  "2Pet.3.17a": "ok"
+ },
+ "issues": [
+  {
+   "id": "2Pet.2.4a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The link to Gen.7.13 cites κατακλυσμός as shared wording, but Gen 7:13 has no word for the flood in either the Hebrew (no מַבּוּל) or the LXX; the verse only lists Noah, his sons and the wives. The flood word occurs in Gen 7:6-7, 7:10 and 7:17, so this link should have pointed there or been noted as resting on the name and the count of eight.",
+   "evidence": "link note: \"Noah preserved with his household in the flood; Νῶε, κατακλυσμός; 'eighth' (ὄγδοον) presupposes the eight persons of Gen.7.13\"; mechanical candidate link_words_in_neither / not_in_target",
+   "source": "2Pet-01.entries.json, 2Pet.2.4a links[0]; Gen 7:13 MT/LXX from auditor knowledge (target text not in packet)",
+   "confidence": "medium"
+  },
+  {
+   "id": "2Pet.2.15a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The link to Num.22.28 gives ὑποζύγιον as shared wording, but Num 22:28 has אָתוֹן in the Hebrew and ὄνος in the LXX, not ὑποζύγιον. The callback itself is legitimate (Balaam is named and the donkey speaks); only the quoted shared word is not in the target.",
+   "evidence": "link note: \"the donkey speaks to Balaam (וַיִּפְתַּח יְהוָה אֶת־פִּי הָאָתוֹן); Βαλαάμ, ὑποζύγιον\"",
+   "source": "2Pet-01.entries.json, 2Pet.2.15a links[0]; Num 22:28 MT/LXX from auditor knowledge",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 5,
+ "minor_examples": [
+  "2Pet.1.8a: the priority note supplies a comparison the text does not state for μᾶλλον (\"over against blindness\"); recording it as ranking is otherwise correct under the owner's rule.",
+  "2Pet.2.9a: the claim says \"keep the unrighteous for punishment on the day of judgment\", but κολαζομένους is a present passive participle (V--PPPAPM-), i.e. kept while being punished until the day. The gloss is correct; the claim silently resolves the known ambiguity.",
+  "2Pet.2.13a: the claim says \"receiving the wage of wrongdoing\", which is the sense of the variant κομιούμενοι; the SBLGNT text ἀδικούμενοι means 'suffering wrong (as) the wage', and the entry's gloss renders it that way.",
+  "2Pet.2.17a: the claim says \"entice those barely escaping error\", but the Greek is ὀλίγως ἀποφεύγοντας τοὺς ἐν πλάνῃ ἀναστρεφομένους, i.e. barely escaping those who live in error.",
+  "2Pet.3.5a: the link to Gen.1.6 is thematic. It shares only 'water' and God's speech (λόγος in 2 Peter, וַיֹּאמֶר in Genesis); Gen 1:6 does not mention 'heavens and earth', although the note implies it does."
+ ],
+ "unit_observations": "All 23 heb excerpts are verbatim from SBLGNT after NFC normalisation, all 61 verses are covered, and both ἵνα clauses (1.4, 3.17) are recorded. The divergence notes (Σίμων/Συμεών, ἅγιοι θεοῦ, σιροῖς, παρὰ κυρίῳ, κομιούμενοι/ἀγάπαις, Βεώρ, εἰς αἰῶνα, κατακαήσεται, ἀμήν) correspond to real variants and are all flagged as unverified; πρῶτον, μᾶλλον, μάλιστα, μείζονες, μέγιστα, βεβαιότερον, κρεῖττον and χείρονα are handled consistently as ranking. The only weakness in the unit is the link notes to Old Testament narratives, which list Greek words as shared when the targets (in Hebrew or LXX) do not contain them; the English column shows only the known ASV base-text differences (2.4 'pits', 2.11 'before the Lord', 3.10 'burned up'), and no entry builds on them.",
+ "auditor_uncertainty": "The two major findings depend on my recollection of Gen 7:13 and Num 22:28 in the MT and LXX (target texts are not in the packet), and on reading the link note's word list as an assertion of shared wording; if the project counts proper names and theme-level callbacks as sufficient, both would drop to minor. The claim that the divergence notes are real also rests on my knowledge of the NA/SBL apparatus; I did not check it against the web."
+}

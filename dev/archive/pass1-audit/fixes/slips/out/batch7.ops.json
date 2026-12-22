@@ -1,0 +1,218 @@
+[
+ {
+  "unit": "S163",
+  "op": "settext",
+  "book": "Prov",
+  "key": "17.11",
+  "english": "A rebellious man seeketh only evil; therefore a cruel messenger shall be sent against him. [wording corrected; the digital source text reads \"An rebellious man\"]",
+  "reason": "The indefinite article 'An' before a consonant is a slip introduced in the build, since the JPS source file (PRO 17:11) itself reads 'A rebellious man'; the line is corrected to that reading."
+ },
+ {
+  "unit": "S164",
+  "op": "settext",
+  "book": "Prov",
+  "key": "18.1",
+  "english": "He that separateth himself seeketh his own desire, and snarleth against all sound wisdom. [wording corrected; the digital source text reads \"snarlest\"]",
+  "reason": "The subject 'He that separateth himself' is third person, so the second-person form 'snarlest' cannot stand in the printed edition; the verb is corrected to 'snarleth' (יִתְגַּלָּע, third person)."
+ },
+ {
+  "unit": "S165",
+  "op": "settext",
+  "book": "Ps",
+  "key": "8.7",
+  "english": "Thou hast made him to have dominion over the works of Thy hands; Thou hast put all things under his feet: [wording corrected; the digital source text reads \"under His feet\"]",
+  "reason": "The pronoun refers to man (רַגְלָיו), the referent of 'him' earlier in the same verse, and the JPS 1917 convention capitalises only divine pronouns; the capital is a digitisation slip and is lowered."
+ },
+ {
+  "unit": "S166",
+  "op": "settext",
+  "book": "Ps",
+  "key": "9.11",
+  "english": "And they that know Thy name will put their trust in Thee; for Thou, LORD, hast not forsaken them that seek Thee. [wording corrected; the digital source text reads \"for thou, LORD\"]",
+  "reason": "The pronoun addresses God, and the same verse prints 'Thy' and 'Thee' under the edition's convention of capitalised divine pronouns; the lowercase 'thou' is a digitisation slip and is capitalised."
+ },
+ {
+  "unit": "S167",
+  "op": "nochange",
+  "id": "Ps.11.1a",
+  "finding": "Ps.11.1 and Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+  "status": "left uncertain, reason stated",
+  "reason": "The JPS 1917 marks words supplied in translation with square brackets (as '[A Psalm] of David'), but the digital source file carries no brackets anywhere, so their loss is a systematic transcription convention rather than a slip in this line; the printed page of Ps 11:1 would settle whether the brackets stand there, and restoring them would be a corpus-wide display decision rather than a correction of this verse."
+ },
+ {
+  "unit": "S168",
+  "op": "nochange",
+  "id": "Ps.14.1a",
+  "finding": "Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+  "status": "left uncertain, reason stated",
+  "reason": "As with Ps 11:1, the digital source file carries no square brackets anywhere, so the loss of the supplied-word marking in 'A Psalm of David' is systematic rather than a slip in this line; the printed page of Ps 14:1 would settle whether the edition brackets the words there."
+ },
+ {
+  "unit": "S169",
+  "op": "settext",
+  "book": "Ps",
+  "key": "25.9",
+  "english": "He guideth the humble in justice; and He teacheth the humble His way. [wording corrected; the digital source text reads \"He guideth The humble\"]",
+  "reason": "A capital on the article in mid-sentence cannot stand in the printed edition, and the parallel clause prints 'the humble'; the stray capital is lowered."
+ },
+ {
+  "unit": "S170",
+  "op": "nochange",
+  "id": "Ps.37.23a",
+  "finding": "Ps.37.23 (ENG): 'He delighted in his way' renders an imperfect (יֶחְפָּץ).",
+  "status": "left uncertain, reason stated",
+  "reason": "The line agrees with the digital JPS source, and 'He delighted' is grammatical English, although the imperfect יֶחְפָּץ and the present 'are established' in the same verse suggest the printed 'delighteth'; the JPS 1917 printed page of Ps 37:23 would settle the reading."
+ },
+ {
+  "unit": "S171",
+  "op": "settext",
+  "book": "Ps",
+  "key": "41.14",
+  "english": "Blessed be the LORD, the God of Israel, from everlasting and to everlasting. Amen, and Amen. [wording corrected; the digital source text reads \"Amen, and Amen. BOOK II\"]",
+  "reason": "The book heading 'BOOK II' is a section heading of the edition that has been carried onto the verse line (the JPS source file ends the verse at 'Amen, and Amen.'); it is removed from the verse."
+ },
+ {
+  "unit": "S172",
+  "op": "settext",
+  "book": "Ps",
+  "key": "56.9",
+  "english": "Thou hast counted my wanderings; put Thou my tears into Thy bottle; are they not in Thy book? [wording corrected; the digital source text reads \"Thou has counted\"]",
+  "reason": "The second-person subject 'Thou' requires 'hast', and the edition uses 'hast' throughout; 'has' is a transcription slip and is corrected."
+ },
+ {
+  "unit": "S173",
+  "op": "settext",
+  "book": "Ps",
+  "key": "72.20",
+  "english": "The prayers of David the son of Jesse are ended. [wording corrected; the digital source text reads \"are ended. BOOK III\"]",
+  "reason": "The book heading 'BOOK III' is a section heading of the edition carried onto the verse line (the JPS source file ends the verse at 'are ended.'); it is removed from the verse."
+ },
+ {
+  "unit": "S174",
+  "op": "settext",
+  "book": "Ps",
+  "key": "77.2",
+  "english": "I will lift up my voice unto God, and cry; I will lift up my voice unto God, that He may give ear unto me. [wording corrected; the digital source text reads \"an cry\"]",
+  "reason": "The conjunction of וְאֶצְעָקָה is required, and the JPS source file itself reads 'and cry'; 'an cry' is a broken word and is corrected."
+ },
+ {
+  "unit": "S175",
+  "op": "settext",
+  "book": "Ps",
+  "key": "78.31",
+  "english": "When the anger of God went up against them, and slew of the lustiest among them, and smote down the young men of Israel. [wording corrected; the digital source text reads \"lustieth\"]",
+  "reason": "'Lustieth' is not an English word; the superlative 'lustiest' renders בְּמִשְׁמַנֵּיהֶם, and the slip is corrected."
+ },
+ {
+  "unit": "S176",
+  "op": "settext",
+  "book": "Ps",
+  "key": "78.72",
+  "english": "So he shepherded them according to the integrity of his heart; and led them by the skilfulness of his hands. [wording corrected; the digital source text reads \"lead them\"]",
+  "reason": "The clause continues the past 'he shepherded them', and a present 'lead' with the third-person subject 'he' is ungrammatical in the edition's idiom (which would require 'leadeth'); the past 'led' is restored."
+ },
+ {
+  "unit": "S177",
+  "op": "settext",
+  "book": "Ps",
+  "key": "89.11",
+  "english": "Thou didst crush Rahab, as one that is slain; Thou didst scatter Thine enemies with the arm of Thy strength. [wording corrected; the digital source text reads \"Thou didst scattered\"]",
+  "reason": "'Didst' requires the bare infinitive, and the JPS source file itself reads 'Thou didst scatter'; the slip is corrected."
+ },
+ {
+  "unit": "S178",
+  "op": "settext",
+  "book": "Ps",
+  "key": "89.53",
+  "english": "Blessed be the LORD for evermore. Amen, and Amen. [wording corrected; the digital source text reads \"Amen, and Amen. BOOK IV\"]",
+  "reason": "The book heading 'BOOK IV' is a section heading of the edition carried onto the verse line (the JPS source file ends the verse at 'Amen, and Amen.'); it is removed from the verse."
+ },
+ {
+  "unit": "S179",
+  "op": "settext",
+  "book": "Ps",
+  "key": "100.3",
+  "english": "Know ye that the LORD He is God; it is He that hath made us, and we are His, His people, and the flock of His pasture. [wording corrected; the digital source text reads \"we our His\"]",
+  "reason": "'We our His' is ungrammatical; the edition renders the qere וְלוֹ as 'and we are His', and the slip is corrected."
+ },
+ {
+  "unit": "S180",
+  "op": "settext",
+  "book": "Ps",
+  "key": "91.7",
+  "english": "A thousand may fall at thy side, and ten thousand at thy right hand; it shall not come nigh thee. [wording corrected; the digital source text reads \"at Thy side ... at Thy right hand\"]",
+  "reason": "The addressee is the human hearer, who is addressed as 'thee' in the same verse; the capitalised 'Thy' (twice, both governed by the same finding) contradicts the edition's convention for divine pronouns and is lowered."
+ },
+ {
+  "unit": "S181",
+  "op": "settext",
+  "book": "Ps",
+  "key": "91.16",
+  "english": "With long life will I satisfy him, and make him to behold My salvation.' [wording corrected; the digital source text reads \"make Him to behold\"]",
+  "reason": "The object is the human devotee, already 'him' in the same verse (אַרְאֵהוּ parallels אַשְׂבִּיעֵהוּ); the capital is a digitisation slip and is lowered."
+ },
+ {
+  "unit": "S182",
+  "op": "settext",
+  "book": "Ps",
+  "key": "106.48",
+  "english": "Blessed be the LORD, the God of Israel, from everlasting even to everlasting, and let all the people say: 'Amen.' Hallelujah. [wording corrected; the digital source text reads \"Hallelujah. BOOK V\"]",
+  "reason": "The book heading 'BOOK V' is a section heading carried onto the verse line and is removed; the acrostic headings 'ALEPH.', 'BETH.', 'GIMEL.' at Ps 119:1, 9 and 17 are kept, since the edition prints them as stanza headings at the head of those verses and they mark the Hebrew acrostic."
+ },
+ {
+  "unit": "S183",
+  "op": "settext",
+  "book": "Ps",
+  "key": "116.7",
+  "english": "Return, O my soul, unto thy rest; for the LORD hath dealt bountifully with thee. [wording corrected; the digital source text reads \"unto Thy rest\"]",
+  "reason": "The verse addresses the soul, which is 'thee' in the same verse, so the capital 'Thy' is lowered; the lowercase divine pronouns at Ps 116:8 ('For thou hast delivered') and 116:17 ('to thee') appear equally to be slips for 'Thou' and 'Thee', but this unit admits one operation, so they are referred for parallel settext operations."
+ },
+ {
+  "unit": "S184",
+  "op": "settext",
+  "book": "Ps",
+  "key": "119.100",
+  "english": "I understand more than mine elders, because I have kept Thy precepts. [wording corrected; the digital source text reads \"have keep\"]",
+  "reason": "The perfect requires the participle 'kept' (נָצָרְתִּי); 'have keep' is a transcription slip and is corrected."
+ },
+ {
+  "unit": "S185",
+  "op": "nochange",
+  "id": "Ps151.1.6a",
+  "finding": "The packet places verse 6 before verse 1 and the English column was absent.",
+  "status": "outside scope, reason stated",
+  "reason": "The display English is now present for every verse, and the irregular order (the superscription stored under key 1.6, verse 6 missing) is a key-numbering defect of the Swete source file for Ps 151, already recorded in the textfix README as remaining; it belongs to the source-key layer of the matrix text build, not to the English display."
+ },
+ {
+  "unit": "S186",
+  "op": "nochange",
+  "id": "Rev.2.27",
+  "finding": "ASV places 'as I also have received of my Father' in 2:27 while SBLGNT has it in 2:28.",
+  "status": "kept: printed edition's wording",
+  "reason": "The ASV prints 'as I also have received of my Father' within Rev 2:27; the English line follows the edition's own verse division, which differs from the SBLGNT, and is not a slip."
+ },
+ {
+  "unit": "S187",
+  "op": "nochange",
+  "id": "Rom.9.10a",
+  "finding": "Rom.9.11/9.12 (ENG): ENG 9.11 includes 'not of works, but of him that calleth', which ORIG places in 9.12.",
+  "status": "kept: printed edition's wording",
+  "reason": "The ASV prints 'not of works, but of him that calleth' at the end of Rom 9:11; the English line follows the edition's own verse division, which differs from the SBLGNT, and is not a slip."
+ },
+ {
+  "unit": "S188",
+  "op": "nochange",
+  "id": "Sir.5.1a",
+  "finding": "Sir.5.1 ENG 'Set thy heart upon thy goods' reverses the prohibition μὴ ἔπεχε.",
+  "status": "kept: printed edition's wording",
+  "reason": "The English line of Sir 5.1 already reads 'Set not thy heart upon thy goods', the printed KJV wording, with a note recording the digital reading; no further change is needed."
+ },
+ {
+  "unit": "S189",
+  "op": "nochange",
+  "id": "Sir.3.3a",
+  "finding": "Sir.3.5 ORIG repeats the 3.4 line (source/OCR doublet).",
+  "status": "outside scope, reason stated",
+  "reason": "The doublet is in the Greek line of Sir 3.5, a defect of the original-language digital source already flagged by entry Sir.3.3a; it belongs to the original-text layer, and the English line is unaffected."
+ }
+]

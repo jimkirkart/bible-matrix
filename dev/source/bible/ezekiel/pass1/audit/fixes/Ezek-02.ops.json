@@ -1,0 +1,126 @@
+{
+ "unit": "Ezek-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ezek.17.1a",
+   "field": "claim",
+   "value": "YHWH commands Ezekiel to pose a riddle to the house of Israel: a great eagle with great wings and rich plumage came to Lebanon, took the top of the cedar, plucked its topmost shoot and brought it to 'אֶרֶץ כְּנַעַן' (the land of Canaan, or a land of trade), setting it in a city of merchants, then took seed of the land and planted it by abundant waters, where it became a low spreading vine whose branches turned toward him.",
+   "reason": "The claim rendered 'אֶרֶץ כְּנַעַן' (17:4) only as 'a land of trade', silently resolving between the proper name and the trade sense; both are now stated."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.17.1a",
+   "field": "ambiguity",
+   "value": "'אֶרֶץ כְּנַעַן' (17:4) may be the proper name Canaan or 'a land of trade', in parallel with 'עִיר רֹכְלִים'.",
+   "reason": "The double sense of the phrase is a genuine ambiguity of the text and is now recorded rather than resolved silently."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.17.19a",
+   "field": "divergence",
+   "value": "Ketiv מברחו / qere מִבְרָחָיו in 17.21; some manuscripts and versions reportedly read מִבְחָרָיו 'his choice troops' (unverified).",
+   "reason": "The ketiv/qere pair is confirmed by the OSHB WLC; only the versional reading remains unverified, and it is now marked as reported."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.17.19a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading מִבְחָרָיו attributed to manuscripts and versions in 17:21 has not been verified."
+   },
+   "reason": "The divergence calls the versional reading unverified, so the entry is flagged to match."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.19.5a",
+   "field": "claim",
+   "value": "The lament continues: when her hope was lost the lioness made another cub a young lion; he prowled among lions, devoured men, 'וַיֵּדַע אַלְמְנוֹתָיו' (he knew his widows; sense uncertain) and laid waste their cities, terrified the land with his roar, until the nations caught him in their net, caged him with hooks and brought him to the king of Babylon, so that his voice would no longer be heard on the mountains of Israel.",
+   "reason": "The claim's 'ravaged widows' strongholds' merged the received text of 19:7 with a conjectured reading; it now follows the received text and marks the sense as uncertain, as the flag does."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.20.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'צְבִי הִיא לְכָל־הָאֲרָצוֹת' (20:6) is an epithet of the land without explicit comparative or superlative wording, so it is not a ranking; the removal also brings the entry into line with Ezek.20.13a, which records none for the same phrase in 20:15."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.20.13a",
+   "finding": "The phrase 'צְבִי הִיא לְכָל־הָאֲרָצוֹת' (20:15) gets no priority here, while Ezek.20.5a records it as a ranking.",
+   "reason": "The phrase carries no explicit comparative or superlative wording, so the absence of a priority here is correct; the inconsistency is resolved by removing the priority from Ezek.20.5a."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.20.27a",
+   "ref": "Deut.12.2",
+   "note": "'כָל־גִּבְעָה רָמָה וְכָל־עֵץ עָבֹת' (Ezek 20:28) / 'וְעַל־הַגְּבָעוֹת וְתַחַת כָּל־עֵץ רַעֲנָן' (Deut 12:2), hills and trees as worship sites",
+   "reason": "The note quoted a phrase as if shared, but Deuteronomy 12:2 has a different wording; both forms are now quoted."
+  },
+  {
+   "op": "retarget",
+   "id": "Ezek.22.6a",
+   "ref": "Exod.22.20",
+   "new": "Exod.22.21",
+   "note": "'יָתוֹם וְאַלְמָנָה' (Ezek 22:7) / 'כָּל־אַלְמָנָה וְיָתוֹם' (Exod 22:21)",
+   "reason": "Widow and orphan stand in Exodus 22:21, not in 22:20, which names only the sojourner; the link is moved to the verse that contains the quoted pair."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.22.23a",
+   "field": "divergence",
+   "value": "LXX reportedly reads 'whose princes' (אֲשֶׁר נְשִׂיאֶיהָ) for קֶשֶׁר נְבִיאֶיהָ in 22.25, and 'not rained on' in 22.24 for MT 'לֹא גֻשְׁמָהּ' (unverified).",
+   "reason": "The divergence mixed a point of the received vocalization into the versional statement; the received form is now quoted as such."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.23.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אָהֳלָה הַגְּדוֹלָה' (23:4) states the elder sister's seniority, which the governing rule excludes from rankings."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.23.11a",
+   "field": "claim",
+   "value": "YHWH declares that Oholibah (Jerusalem) saw, yet became more corrupt in her lust than her sister and in her harlotries than her sister's harlotries, lusting after Assyria, and that both sisters took one way.",
+   "reason": "The claim supplied an object ('her sister's fate') to 'וַתֵּרֶא' (23:11), which has none."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.24.13a",
+   "field": "claim",
+   "value": "YHWH declares to the city that because he cleansed her and she did not become clean from her uncleanness, she will not be clean again until his wrath rests on her; he, YHWH, has spoken and will act without letting go, sparing or relenting; according to her ways and deeds they have judged her.",
+   "reason": "The claim rendered 'טִהַרְתִּיךְ' (24:13) as an attempt ('sought to cleanse') and made YHWH the subject of 'שְׁפָטוּךְ' (24:14), which is third plural; both now follow the text."
+  },
+  {
+   "op": "retype",
+   "id": "Ezek.24.25a",
+   "ref": "Ezek.33.21",
+   "type": "callback",
+   "reason": "Ezekiel 33:21-22 reports the fugitive's arrival and the opening of the prophet's mouth without wording that marks them as fulfilment of 24:26-27, so the link is typed callback."
+  },
+  {
+   "op": "retarget",
+   "id": "Ezek.24.25a",
+   "ref": "Ezek.33.21",
+   "new": "Ezek.33.22",
+   "note": "'יָבוֹא הַפָּלִיט' and 'יִפָּתַח פִּיךָ ... וְלֹא תֵאָלֵם עוֹד' (Ezek 24:26-27) / 'בּוֹא הַפָּלִיט' and 'וַיִּפָּתַח פִּי וְלֹא נֶאֱלַמְתִּי עוֹד' (Ezek 33:22)",
+   "reason": "The quoted words 'וַיִּפָּתַח פִּי וְלֹא נֶאֱלַמְתִּי עוֹד' stand in Ezekiel 33:22, not 33:21; the link is moved to that verse, which also names the fugitive."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.21.13a",
+   "finding": "The English line of Ezek 21:14 reads 'Thus saith the LORD' where the Hebrew has 'כֹּה אָמַר אֲדֹנָי'.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "nochange",
+   "id": "Ezek.25.12a",
+   "finding": "The English line of Ezek 25:14 has 'my vengeance' with a lowercase divine pronoun.",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  }
+ ],
+ "unitemised": []
+}

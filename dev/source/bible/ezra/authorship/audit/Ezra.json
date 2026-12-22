@@ -1,0 +1,28 @@
+{
+ "book": "Ezra",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses (missing)",
+   "problem": "Major witnesses bearing on the book's identity and unity are missing. Origen's list (EH 6.25: 'Esdras, first and second in one, Ezra') counts Ezra-Nehemiah as one book; it is on the project-verified page and appears only under unresolved. Melito lists 'Esdras'. b. Sanhedrin 93b asks why the book was not named after Nehemiah and answers that he claimed credit for himself ('Remember me, O my God, for good') and disparaged his predecessors; this implies one book under Ezra's name. Jerome's preface to Ezra also treats Ezra and Nehemiah as one book.",
+   "evidence": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html; https://bible-researcher.com/melito.html; Sanhedrin 93b and Jerome (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Add Origen and Melito (tier 4), and b. Sanhedrin 93b and Jerome (tier 5), with links. Update conflicts[3] to state that the one-book count is direct in Origen and implied in Sanhedrin 93b."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions",
+   "problem": "internal_testimony[1] records opposition 'in the reign of Ahasuerus' (4:6) and correspondence under Artaxerxes (4:7-23), but no then-position covers these events. On the common identifications they fall within 486-424 BC; the Artaxerxes I position ends at -457.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Ezra.json 4.6-4.23.",
+   "proposed_fix": "Add a position: {\"label\": \"Opposition under Ahasuerus and Artaxerxes (4:6-23); identification of the kings is inference\", \"from\": -486, \"to\": -424, \"tiers\": \"1, 6\"}. The envelope is unaffected."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[3]",
+   "problem": "Josephus, Ant. 11.120-183 has no link (lexundria pattern verified). To the auditor's knowledge the content (Ezra and Nehemiah under Xerxes) is accurate.",
+   "evidence": "BRIEF.md; (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add a lexundria link after fetching."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

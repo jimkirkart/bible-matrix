@@ -1,0 +1,28 @@
+{
+ "book": "2Sam",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Ps 51:1 superscription clause 'when Nathan the prophet came' (MT 51:2); Ps 89:3-4 (MT 89:4-5). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[13].bearing",
+   "problem": "2 Cor 6:18 is listed as canonical testimony to 2 Sam 7:14; the bearing 'adapts 2 Sam 7:14 (with other texts)' is fair, but the connection is an inferred allusion (no citation formula naming Samuel); per the project's cross-reference rule it needs a stated argument.",
+   "evidence": "Local 2Cor 6:18 vs 2Sam 7:14.",
+   "proposed_fix": "Add to bearing: 'allusion, not a named citation; the link rests on the shared Father/son formula (inference).'"
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[*].link; witnesses (Melito, Origen, Jerome, LXX, Qumran, inscriptions).link",
+   "problem": "All scholarship entries and the tier-2/4/5 list witnesses carry link null with verified 'none'. The record acknowledges this (unresolved: budgets exhausted), so it is not a fabrication, but the brief requires a checkable link for each source.",
+   "evidence": "Record fields; unresolved list.",
+   "proposed_fix": "Attach links in Pass 2 (Eusebius EH via newadvent.org/fathers/250104.htm and 250106.htm once found by search; Prologus Galeatus; DJD editions); until then keep verified 'none' as is."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

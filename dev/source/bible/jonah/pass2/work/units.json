@@ -1,0 +1,616 @@
+{
+ "passages": [
+  {
+   "range": "1.1-1.3",
+   "point": "YHWH sends Jonah to cry against Nineveh because their evil has come up before Him, and Jonah rises to flee to Tarshish from before YHWH.",
+   "boundaryWording": "וַיהוָה הֵטִיל רוּחַ־גְּדוֹלָה אֶל־הַיָּם",
+   "pass1": [
+    "Jonah.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.1.1a"
+  },
+  {
+   "range": "1.4-1.6",
+   "point": "YHWH's wind endangers the ship; the sailors fear and cry each to his god while Jonah goes down and sleeps, and the captain bids him call to his god that they may not perish.",
+   "boundaryWording": "וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ לְכוּ וְנַפִּילָה גוֹרָלוֹת",
+   "pass1": [
+    "Jonah.1.4a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.1.4a"
+  },
+  {
+   "range": "1.7-1.10",
+   "point": "The lot singles out Jonah, who names himself a Hebrew who fears YHWH the God of heaven, maker of sea and dry land, and the men, learning he flees from YHWH, fear greatly.",
+   "boundaryWording": "וַיֹּאמְרוּ אֵלָיו מַה־נַּעֲשֶׂה לָּךְ",
+   "pass1": [
+    "Jonah.1.7a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.1.7a"
+  },
+  {
+   "range": "1.11-1.16",
+   "point": "At Jonah's word, after their rowing fails and they pray to YHWH not to be held guilty, the sailors cast him into the sea; the sea stands still and they fear YHWH greatly, sacrifice and vow.",
+   "boundaryWording": "וַיְמַן יְהוָה דָּג גָּדוֹל",
+   "pass1": [
+    "Jonah.1.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.1.11a"
+  },
+  {
+   "range": "2.1-2.2",
+   "point": "YHWH appoints a great fish to swallow Jonah, who is in it three days and three nights and prays to YHWH his God from within it.",
+   "boundaryWording": "וַיֹּאמֶר קָרָאתִי מִצָּרָה לִי",
+   "pass1": [
+    "Jonah.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.2.1a"
+  },
+  {
+   "range": "2.3-2.10",
+   "point": "Jonah declares that he called from distress and YHWH answered, bringing his life up from the pit into which YHWH cast him; he will sacrifice and pay his vow, for salvation belongs to YHWH.",
+   "boundaryWording": "יְשׁוּעָתָה לַיהוָה ׃ {ס}, then 2.11 וַיֹּאמֶר יְהוָה לַדָּג",
+   "pass1": [
+    "Jonah.2.3a",
+    "Jonah.2.8a"
+   ],
+   "change": "split+join",
+   "reason": "Pass 1 divided Jonah's prayer at 2.7/2.8 and joined its close to the narrated release (2.11). The prayer makes one point: 2.8 \"וַתָּבוֹא אֵלֶיךָ תְּפִלָּתִי\" restates 2.3 \"קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי\", and 2.8-10 complete it with the vow and \"יְשׁוּעָתָה לַיהוָה\", after which the Masoretic text has a setumah. Jonah.2.3a is joined with 2.8-10 of Jonah.2.8a; new id Jonah.2.3b.",
+   "id": "Jonah.2.3b"
+  },
+  {
+   "range": "2.11",
+   "point": "YHWH speaks to the fish and it vomits Jonah onto the dry land.",
+   "boundaryWording": "{פ}, then 3.1 וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית לֵאמֹר",
+   "pass1": [
+    "Jonah.2.8a"
+   ],
+   "change": "split",
+   "reason": "2.11 is the narrator's report of YHWH's command to the fish and Jonah's release, a different speaker and a different point from the prayer; it ends the first half (petuchah). Split from Jonah.2.8a; new id Jonah.2.11a.",
+   "id": "Jonah.2.11a"
+  },
+  {
+   "range": "3.1-3.4",
+   "point": "YHWH sends Jonah a second time; he goes according to YHWH's word and cries in the great city that in forty days Nineveh will be overturned.",
+   "boundaryWording": "וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים",
+   "pass1": [
+    "Jonah.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.3.1a"
+  },
+  {
+   "range": "3.5-3.9",
+   "point": "The men of Nineveh believe God and fast, and the king decrees sackcloth, crying to God and turning from evil and violence, in the hope that God may turn and relent and they not perish.",
+   "boundaryWording": "וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם",
+   "pass1": [
+    "Jonah.3.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.3.5a"
+  },
+  {
+   "range": "3.10",
+   "point": "God sees that they turned from their evil way and relents of the evil He said He would do to them, and does not do it.",
+   "boundaryWording": "וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה",
+   "pass1": [
+    "Jonah.3.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.3.10a"
+  },
+  {
+   "range": "4.1-4.4",
+   "point": "Jonah, greatly displeased and angry, prays that he fled because he knew YHWH gracious and relenting of evil, and asks to die; YHWH asks whether his anger is right.",
+   "boundaryWording": "וַיֵּצֵא יוֹנָה מִן־הָעִיר",
+   "pass1": [
+    "Jonah.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.4.1a"
+  },
+  {
+   "range": "4.5-4.9",
+   "point": "God appoints a plant to shade Jonah, then a worm and an east wind to take it away; Jonah, who rejoiced over the plant, asks to die and insists his anger over it is right, to death.",
+   "boundaryWording": "וַיֹּאמֶר יְהוָה אַתָּה חַסְתָּ",
+   "pass1": [
+    "Jonah.4.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.4.5a"
+  },
+  {
+   "range": "4.10-4.11",
+   "point": "YHWH asks: if Jonah pitied the plant he neither laboured for nor grew, should not YHWH pity Nineveh, the great city of more than 120,000 persons and many animals.",
+   "boundaryWording": "End of the book; the question \"וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה\" receives no answer.",
+   "pass1": [
+    "Jonah.4.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Jonah.4.10a"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Jonah.S1",
+   "range": "1.1-2.11",
+   "parent": null,
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.1.4a",
+    "Jonah.1.7a",
+    "Jonah.1.11a",
+    "Jonah.2.1a",
+    "Jonah.2.3b",
+    "Jonah.2.11a"
+   ],
+   "boundaryWording": "Opens with the commission formula \"וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה בֶן־אֲמִתַּי לֵאמֹר\"; closes with \"וַיָּקֵא אֶת־יוֹנָה אֶל־הַיַּבָּשָׁה\" and a petuchah; the next section restarts the formula with \"שֵׁנִית\".",
+   "speakers": "Narrator to the reader; YHWH to Jonah (1.2); the captain to Jonah (1.6); the sailors to one another, to Jonah and to YHWH (1.7-14); Jonah to the sailors (1.9, 1.12); Jonah to YHWH in prayer (2.3-10); YHWH to the fish, words not given (2.11).",
+   "intent": {
+    "withinSection": {
+     "statement": "The section sets Jonah's flight \"from before YHWH\" against YHWH's acts (the wind, the lot, the stilled sea, the appointed fish, the word to the fish) which bring him back to dry land; on the way the foreign sailors come to fear YHWH, and Jonah confesses in prayer that deliverance is YHWH's.",
+     "basis": "inferred",
+     "evidence": "Arrangement and repetition: \"מִלִּפְנֵי יְהוָה\" (twice, and 1.10); YHWH as subject of the decisive acts (\"וַיהוָה הֵטִיל\", \"וַיְמַן יְהוָה\", \"וַיֹּאמֶר יְהוָה לַדָּג\"); the close of the prayer \"יְשׁוּעָתָה לַיהוָה\"."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text: the book names no audience and states no purpose. Hearers who knew Jonah son of Amittai as the prophet of 2 Kings 14.25 would hear of a prophet of YHWH who fled his commission and was brought back by YHWH.",
+     "basis": "inferred",
+     "evidence": "Jonah 1.1 with 2 Kings 14.25; authorship record (/mnt/project-files/matrix/books-research/Jonah.json): audience 'not stated'."
+    },
+    "withinWhole": {
+     "statement": "The section names the prophet of 2 Kings 14.25; its prayer repeats lines of Psalms 42.8, 120.1, 31.7 and 31.23; later texts cite its events: Matthew 12.40 quotes 2.1 in its Greek form, and 3 Maccabees 6.8 recalls Jonah in the sea creature.",
+     "basis": "stated",
+     "evidence": "The links recorded on Jonah.1.1a, Jonah.2.1a and Jonah.2.3b, each with both texts quoted."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Jonah.S1a",
+   "range": "1.1-1.16",
+   "parent": "Jonah.S1",
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.1.4a",
+    "Jonah.1.7a",
+    "Jonah.1.11a"
+   ],
+   "boundaryWording": "Closes with the sailors' worship \"וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים\"; the next unit opens with a new act of YHWH, \"וַיְמַן יְהוָה דָּג גָּדוֹל\".",
+   "speakers": "As for Jonah.S1, chapter 1.",
+   "intent": {
+    "withinSection": {
+     "statement": "The prophet's flight and the sailors' fear: the narrative moves from the sailors' fear of the storm to their great fear of YHWH, through Jonah's own confession of YHWH as maker of the sea.",
+     "basis": "inferred",
+     "evidence": "\"וַיִּירְאוּ הַמַּלָּחִים\" → \"וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה\" → \"וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה\"; Jonah 1.9."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text.",
+     "basis": "inferred",
+     "evidence": "No audience named."
+    },
+    "withinWhole": {
+     "statement": "In Greek, the stilling of the sea and the men's great fear are matched in the Gospel accounts of the storm (Mark 4.35-41; Matthew 8.23-27); held as a structural observation.",
+     "basis": "inferred",
+     "evidence": "See the structural relation below."
+    }
+   },
+   "relations": [
+    {
+     "to": "Mark.4.35a",
+     "type": "structural",
+     "foundBy": "reading",
+     "quotes": {
+      "here": "Swete Jonah 1.10 'ἐφοβήθησαν οἱ ἄνδρες φόβον μέγαν'; 1.5 'ἐκάθευδεν'; 1.6 'μὴ ἀπολώμεθα'; 1.12 'κοπάσει ἡ θάλασσα'",
+      "there": "Mark 4.41 \"ἐφοβήθησαν φόβον μέγαν\"; 4.38 \"καθεύδων\"; 4.38 \"ἀπολλύμεθα\"; 4.39 \"ἐκόπασεν ὁ ἄνεμος\""
+     },
+     "argument": "Points of correspondence, each quoted from the Greek of both: (1) a great storm on the sea endangers the boat (Swete 1.4 'ἐγένετο κλύδων μέγας ἐν τῇ θαλάσσῃ'; Mark 4.37 'λαῖλαψ μεγάλη ἀνέμου'); (2) one person sleeps in the boat during the storm (1.5; 4.38); (3) he is roused with words of perishing (1.6; 4.38); (4) the sea is stilled, with the same verb κοπάζω (1.11-12; 4.39); (5) the men 'feared a great fear' (1.10, 1.16; 4.41). The sequence of five points is specific, but storm language and the cognate accusative of fear are common in Greek; the Gospels do not name Jonah here. Held as an observation for a second analyst.",
+     "status": "observation"
+    },
+    {
+     "to": "Matt.8.23a",
+     "type": "structural",
+     "foundBy": "reading",
+     "quotes": {
+      "here": "Swete Jonah 1.4 'ἐγένετο κλύδων μέγας ἐν τῇ θαλάσσῃ'; 1.5 'ἐκάθευδεν'",
+      "there": "Matthew 8.24 \"σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ\"; \"αὐτὸς δὲ ἐκάθευδεν\""
+     },
+     "argument": "The same correspondences as for Mark 4.35-41 (storm on the sea, the sleeper, the appeal 'ἀπολλύμεθα', the calm); the Matthew analyst records the same observation from the other end.",
+     "status": "observation"
+    }
+   ]
+  },
+  {
+   "id": "Jonah.S1b",
+   "range": "2.1-2.11",
+   "parent": "Jonah.S1",
+   "passages": [
+    "Jonah.2.1a",
+    "Jonah.2.3b",
+    "Jonah.2.11a"
+   ],
+   "boundaryWording": "Framed by the fish: \"וַיְמַן יְהוָה דָּג גָּדוֹל\" and \"וַיֹּאמֶר יְהוָה לַדָּג\"; closes with a petuchah.",
+   "speakers": "Narrator (2.1-2, 2.11); Jonah to YHWH (2.3-10).",
+   "intent": {
+    "withinSection": {
+     "statement": "YHWH appoints the fish, Jonah prays from within it a prayer of thanks for being answered and brought up from the pit, and YHWH has the fish put him on dry land.",
+     "basis": "stated",
+     "evidence": "\"לִבְלֹעַ אֶת־יוֹנָה\"; \"וַיַּעֲנֵנִי\"; \"וַתַּעַל מִשַּׁחַת חַיַּי\"; \"אֶל־הַיַּבָּשָׁה\"."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text. The prayer is in the language of Israel's psalms of thanksgiving, which hearers who used those psalms would recognise.",
+     "basis": "inferred",
+     "evidence": "The repetitions of Psalms 42.8, 120.1, 31.7 and 31.23."
+    },
+    "withinWhole": {
+     "statement": "Matthew 12.40 quotes 2.1 in its Greek form as the sign of Jonah; 3 Maccabees 6.8 recalls the event as a deliverance.",
+     "basis": "stated",
+     "evidence": "Links on Jonah.2.1a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Jonah.S2",
+   "range": "3.1-4.11",
+   "parent": null,
+   "passages": [
+    "Jonah.3.1a",
+    "Jonah.3.5a",
+    "Jonah.3.10a",
+    "Jonah.4.1a",
+    "Jonah.4.5a",
+    "Jonah.4.10a"
+   ],
+   "boundaryWording": "Opens \"וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית לֵאמֹר\"; ends with YHWH's question (4.11), the end of the book.",
+   "speakers": "Narrator; YHWH to Jonah (3.2, 4.4, 4.9a, 4.10-11); Jonah to Nineveh (3.4); the king and his great men by decree to the city (3.7-9); Jonah to YHWH (4.2-3, 4.9b); Jonah of himself (4.8).",
+   "intent": {
+    "withinSection": {
+     "statement": "The commission is renewed and obeyed; the city turns and God relents; Jonah is angry precisely because God is gracious and relents of evil, and YHWH, by the plant, brings him to the question whether He should not pity the great city. The text ranks the city's claim to pity above the plant's by an argument from lesser to greater.",
+     "basis": "stated",
+     "evidence": "\"וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה\"; \"עַל־כֵּן קִדַּמְתִּי לִבְרֹחַ\"; \"אַתָּה חַסְתָּ עַל־הַקִּיקָיוֹן\" / \"וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה\"."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text; the book addresses no audience and ends with a question left to the hearer as well as to Jonah. That the question is left open is stated by the form; what the first hearers were meant to answer is not said.",
+     "basis": "inferred",
+     "evidence": "The book's last verse is YHWH's question; no reply follows."
+    },
+    "withinWhole": {
+     "statement": "The section repeats the formula of YHWH's name (Exodus 34.6) in Jonah's mouth, shares two consecutive sentences with Joel 2.13-14, takes up Moses' plea and YHWH's relenting (Exodus 32.12, 32.14), and has Jonah ask for death in Elijah's words (1 Kings 19.4). Later, Matthew 12.41 and Luke 11.32 name the men of Nineveh who repented at Jonah's proclamation, and Tobit 14.4 cites Jonah's word against Nineveh.",
+     "basis": "stated",
+     "evidence": "Links recorded on Jonah.3.5a, Jonah.3.10a, Jonah.4.1a, Jonah.4.5a, Jonah.3.1a, with both texts quoted."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Jonah.S2a",
+   "range": "3.1-3.10",
+   "parent": "Jonah.S2",
+   "passages": [
+    "Jonah.3.1a",
+    "Jonah.3.5a",
+    "Jonah.3.10a"
+   ],
+   "boundaryWording": "Ends with \"וְלֹא עָשָׂה\"; the next unit turns to Jonah: \"וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה\".",
+   "speakers": "Narrator; YHWH to Jonah (3.2); Jonah to the city (3.4); the king and great men by decree (3.7-9).",
+   "intent": {
+    "withinSection": {
+     "statement": "Jonah proclaims the overthrow; the city believes God and turns from its evil way; God sees and relents of the evil He had spoken.",
+     "basis": "stated",
+     "evidence": "\"עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת\"; \"וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים\"; \"כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה\"."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text.",
+     "basis": "inferred",
+     "evidence": "No audience named."
+    },
+    "withinWhole": {
+     "statement": "See Jonah.S2; Tobit 14.4 cites the proclamation of 3.4; Matthew 12.41 and Luke 11.32 recall the city's response.",
+     "basis": "stated",
+     "evidence": "Inbound links on Jonah.3.1a and Jonah.3.5a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Jonah.S2b",
+   "range": "4.1-4.11",
+   "parent": "Jonah.S2",
+   "passages": [
+    "Jonah.4.1a",
+    "Jonah.4.5a",
+    "Jonah.4.10a"
+   ],
+   "boundaryWording": "Opens \"וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ\"; ends with the book.",
+   "speakers": "Narrator; Jonah to YHWH; YHWH and God to Jonah; Jonah of himself (4.8).",
+   "intent": {
+    "withinSection": {
+     "statement": "Jonah's anger at YHWH's mercy is questioned twice in the same words, and YHWH answers it with the plant and the closing question.",
+     "basis": "stated",
+     "evidence": "\"הַהֵיטֵב חָרָה לָךְ\" = 4.9; \"טוֹב מוֹתִי מֵחַיָּי\" = 4.8; 4.10-11."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text.",
+     "basis": "inferred",
+     "evidence": "No audience named."
+    },
+    "withinWhole": {
+     "statement": "Exodus 34.6 and Joel 2.13 (4.2); 1 Kings 19.4 (4.3, 4.8); Joel 2.17 (4.11, observation).",
+     "basis": "stated",
+     "evidence": "Links on Jonah.4.1a, Jonah.4.5a, Jonah.4.10a."
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.3.1a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.1 / 3.1",
+     "wording": "וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה / וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית"
+    },
+    {
+     "ref": "Jonah 1.2 / 3.2",
+     "wording": "קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ / קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וִּקְרָא אֵלֶיהָ"
+    },
+    {
+     "ref": "Jonah 1.3 / 3.3",
+     "wording": "וַיָּקָם יוֹנָה לִבְרֹחַ / וַיָּקָם יוֹנָה וַיֵּלֶךְ אֶל־נִינְוֶה כִּדְבַר יְהוָה"
+    }
+   ],
+   "status": "finding",
+   "note": "The two halves of the book open with the same formula and command, marked by \"שֵׁנִית\"; the response differs (flight / going according to YHWH's word)."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Jonah.1.4a",
+    "Jonah.1.11a",
+    "Jonah.2.1a",
+    "Jonah.3.5a",
+    "Jonah.3.10a",
+    "Jonah.4.1a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.5 / 3.8",
+     "wording": "וַיִּזְעֲקוּ אִישׁ אֶל־אֱלֹהָיו / וְיִקְרְאוּ אֶל־אֱלֹהִים בְּחָזְקָה"
+    },
+    {
+     "ref": "Jonah 1.6 / 3.9",
+     "wording": "אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ וְלֹא נֹאבֵד / מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים וְשָׁב מֵחֲרוֹן אַפּוֹ וְלֹא נֹאבֵד"
+    },
+    {
+     "ref": "Jonah 1.14 / 4.2",
+     "wording": "אָנָּה יְהוָה / אָנָּה יְהוָה"
+    },
+    {
+     "ref": "Jonah 2.2 / 4.2",
+     "wording": "וַיִּתְפַּלֵּל יוֹנָה אֶל־יְהוָה / וַיִּתְפַּלֵּל אֶל־יְהוָה"
+    }
+   ],
+   "status": "observation",
+   "note": "In each half, foreign people in danger (the sailors; the city) act and hope in nearly the same words (\"וְלֹא נֹאבֵד\"), and in each half Jonah prays to YHWH; the first prayer gives thanks for deliverance, the second asks for death. The correspondence is held as an observation for a second analyst."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Jonah.4.1a",
+    "Jonah.4.5a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 4.3",
+     "wording": "כִּי טוֹב מוֹתִי מֵחַיָּי"
+    },
+    {
+     "ref": "Jonah 4.8",
+     "wording": "טוֹב מוֹתִי מֵחַיָּי"
+    },
+    {
+     "ref": "Jonah 4.4",
+     "wording": "הַהֵיטֵב חָרָה לָךְ"
+    },
+    {
+     "ref": "Jonah 4.9",
+     "wording": "הַהֵיטֵב חָרָה־לְךָ עַל־הַקִּיקָיוֹן"
+    }
+   ],
+   "status": "finding",
+   "note": "Jonah's wish and YHWH's question each recur once, in the same words."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Jonah.2.1a",
+    "Jonah.4.5a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 2.1",
+     "wording": "וַיְמַן יְהוָה דָּג גָּדוֹל"
+    },
+    {
+     "ref": "Jonah 4.6",
+     "wording": "וַיְמַן יְהוָה־אֱלֹהִים קִיקָיוֹן"
+    },
+    {
+     "ref": "Jonah 4.7",
+     "wording": "וַיְמַן הָאֱלֹהִים תּוֹלַעַת"
+    },
+    {
+     "ref": "Jonah 4.8",
+     "wording": "וַיְמַן אֱלֹהִים רוּחַ קָדִים"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key verb: God 'appoints' (מנה, piel) the fish, the plant, the worm and the wind."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Jonah.1.4a",
+    "Jonah.1.7a",
+    "Jonah.1.11a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.5",
+     "wording": "וַיִּירְאוּ הַמַּלָּחִים"
+    },
+    {
+     "ref": "Jonah 1.10",
+     "wording": "וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה"
+    },
+    {
+     "ref": "Jonah 1.16",
+     "wording": "וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key phrase, extended at each step; with Jonah's \"וְאֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲנִי יָרֵא\" between."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.1.4a",
+    "Jonah.2.3b"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.3",
+     "wording": "וַיֵּרֶד יָפוֹ"
+    },
+    {
+     "ref": "Jonah 1.3",
+     "wording": "וַיֵּרֶד בָּהּ"
+    },
+    {
+     "ref": "Jonah 1.5",
+     "wording": "וְיוֹנָה יָרַד אֶל־יַרְכְּתֵי הַסְּפִינָה"
+    },
+    {
+     "ref": "Jonah 2.7",
+     "wording": "לְקִצְבֵי הָרִים יָרַדְתִּי"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key verb of descent (ירד), reversed by \"וַתַּעַל מִשַּׁחַת חַיַּי\"."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.1.7a",
+    "Jonah.3.5a",
+    "Jonah.3.10a",
+    "Jonah.4.1a",
+    "Jonah.4.5a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.2",
+     "wording": "רָעָתָם"
+    },
+    {
+     "ref": "Jonah 1.7",
+     "wording": "הָרָעָה הַזֹּאת"
+    },
+    {
+     "ref": "Jonah 3.8",
+     "wording": "מִדַּרְכּוֹ הָרָעָה"
+    },
+    {
+     "ref": "Jonah 3.10",
+     "wording": "וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה"
+    },
+    {
+     "ref": "Jonah 4.1",
+     "wording": "וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה"
+    },
+    {
+     "ref": "Jonah 4.2",
+     "wording": "וְנִחָם עַל־הָרָעָה"
+    },
+    {
+     "ref": "Jonah 4.6",
+     "wording": "לְהַצִּיל לוֹ מֵרָעָתוֹ"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key word רָעָה, applied in turn to Nineveh's wickedness, the peril at sea, the city's way, the evil God did not do, and Jonah's displeasure."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Jonah.1.4a",
+    "Jonah.1.11a",
+    "Jonah.3.5a",
+    "Jonah.4.10a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.6",
+     "wording": "וְלֹא נֹאבֵד"
+    },
+    {
+     "ref": "Jonah 1.14",
+     "wording": "אַל־נָא נֹאבְדָה"
+    },
+    {
+     "ref": "Jonah 3.9",
+     "wording": "וְלֹא נֹאבֵד"
+    },
+    {
+     "ref": "Jonah 4.10",
+     "wording": "וּבִן־לַיְלָה אָבָד"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key verb אבד: the fear of perishing (sailors, city) and the plant that perished."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Jonah.1.1a",
+    "Jonah.4.10a"
+   ],
+   "points": [
+    {
+     "ref": "Jonah 1.2",
+     "wording": "אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה"
+    },
+    {
+     "ref": "Jonah 4.11",
+     "wording": "עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה"
+    }
+   ],
+   "status": "observation",
+   "note": "YHWH's first and last words in the book name \"נִינְוֵה הָעִיר הַגְּדוֹלָה\"; the phrase also stands in 3.2 (and 3.3 in another form), so the frame is not exclusive. Observation."
+  }
+ ],
+ "note": "Draft written at the end of step 1; Pass 1 ids, section records and structures are completed after the review, with reasons.",
+ "passages_note": "Each passage carries the id it has after this pass. Boundary wordings quote the first words of the next unit (or the closing mark) where the author moves on."
+}

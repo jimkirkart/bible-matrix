@@ -1,0 +1,206 @@
+{
+ "unit": "4Macc-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "4Macc.11.1a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hopos",
+     "heb": "ὅπως κἀμέ κατακτείνας … ὄφιλήσῃς τῇ οὐρανίῳ δίκῃ τιμαωρίαν",
+     "gloss": "so that, killing me also, you may owe the heavenly justice punishment",
+     "class": "purpose",
+     "who": "the fifth brother (his own purpose in coming forward)"
+    }
+   ],
+   "reason": "The excerpt normalised the printed 'ὄφιλήσῃς' (11.3) to 'ὀφιλήσῃς'; it now stands verbatim."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.11.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "'νεώτερος' states birth order, which is sequence, not a ranking; the eldest's 'πρεσβύτατον' at 9.11 is likewise not recorded."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.12.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πάντων νεώτερος' states birth order, which is sequence, not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.10.17a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "πανμιερώτατος",
+    "note": "Superlative epithet 'πανμιερώτατος' ('most utterly defiled') applied by the narrator to Antiochus, as the superlative 'μιερώτατε' is recorded at 4Macc.10.9a."
+   },
+   "reason": "The superlative 'πανμιερώτατος' (10.17) was not recorded, while the same epithet in the superlative is recorded at 10.9a."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.10.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the king's guards",
+     "of": "the fourth brother's brothers",
+     "ref": "4Macc.10.13",
+     "note": "their stand called μανίαν, madness"
+    }
+   ],
+   "reason": "The guards' evaluation 'τὴν αὐτὴν μανίαν' (10.13) was not recorded, whereas the tyrant's comparable 'ἀπονοίας' is recorded at 4Macc.12.1a."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.12.6a",
+   "field": "claim",
+   "value": "The narrator reports the tyrant summoned the mother to persuade the last son; she exhorted him in Hebrew (the narrator promises to report this later), and the boy asked to be released to speak to the king, and they, rejoicing, quickly released him.",
+   "reason": "12.9 has a plural subject ('ἐπιχαρέντες ... ταχέως ἔλυσαν αὐτόν'); the release is not attributed to the king."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.12.16a",
+   "field": "gloss",
+   "value": "I do not desert the witness of my brothers … I call upon the ancestral God that he may become merciful to my race … he threw himself onto the pans",
+   "reason": "12.20 has 'κατὰ τῶν τηγάναον' (τήγανον, 'frying pan'), not braziers."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.12.16a",
+   "field": "claim",
+   "value": "The seventh brother declares he will not desert his brothers' witness, invokes the ancestral God to be merciful to his nation and to punish the tyrant in this life and after death, and then throws himself onto the pans and dies.",
+   "reason": "12.20 has 'τηγάναον' (pans), not braziers."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.13.23a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "συνπαθέστερον … μᾶλλον … ποθεινοτέραν",
+    "note": "Comparatives: the brothers held their mutual concord 'συνπαθέστερον' (the more sympathetically), and the text adds 'μᾶλλον' and 'ποθεινοτέραν'; it names no comparand."
+   },
+   "reason": "The note supplied a comparand ('than ordinary kinship affection') that the text does not state."
+  },
+  {
+   "op": "rmlink",
+   "id": "4Macc.14.20a",
+   "ref": "Gen.22.10",
+   "reason": "4 Macc 14.20 shares only the name Abraham with Gen 22:10 and quotes none of its wording; the link was thematic only."
+  },
+  {
+   "op": "rmlink",
+   "id": "4Macc.15.24a",
+   "ref": "Gen.22.10",
+   "reason": "'καρτερία' (15.28) does not stand in Gen 22:10, and the passages share no wording; the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.15.24a",
+   "field": "ambiguity",
+   "value": "'ἐξέλυσεν' (15.24) has no expressed object: it may mean that the mother released (gave up) her sons, or that she loosed or set aside her feelings, as the English column takes it.",
+   "reason": "The alternative sense of 'ἐξέλυσεν' was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.16.20a",
+   "field": "claim",
+   "value": "The mother tells her sons that for God Abraham hastened to sacrifice Isaac and, seeing the father's hand with the sword coming down on him, did not cower, that righteous Daniel was thrown to the lions and Hananiah, Azariah and Mishael into the furnace, enduring for God; having the same faith they must not be distressed, since it is irrational for those who know piety not to withstand pain.",
+   "reason": "In 16.20 the participle 'ὁρῶν οὐκ ἔπτηξεν' grammatically continues the subject Abraham; the claim had silently assigned it to Isaac."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.16.20a",
+   "field": "ambiguity",
+   "value": "'ὁρῶν οὐκ ἔπτηξεν' (16.20) grammatically continues Abraham as subject; a reading with Isaac as the one who did not cower at the sword coming down on him is also possible.",
+   "reason": "The ambiguity of subject in 16.20 was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.16.20a",
+   "ref": "Dan.3.21",
+   "note": "cast into the furnace: 'εἰς κάμινον πυρὸς ἀπεσφενδονήθησαν' (16.21) ~ 'וּרְמִיו לְגוֹא־אַתּוּן נוּרָא' (Dan 3:21); Dan 3:21 does not name the three",
+   "reason": "The note cited names that Dan 3:21 does not contain; it now quotes the wording the two verses share, the casting into the fiery furnace."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.18.5a",
+   "ref": "2Macc.9.1",
+   "note": "Antiochus and Persia: 'ἐστρατοπέδευσεν ἐπὶ Πέρσας' (18.6) ~ 'ἐκ τῶν περὶ τὴν Περσίδα τόπων' (2 Macc 9.1), where 2 Maccabees has him withdrawing in disorder from the region of Persia",
+   "reason": "2 Macc 9:1 has Antiochus retreating from the region of Persia ('ἀναλελυκὼς ἀκόσμως ἐκ τῶν περὶ τὴν Περσίδα τόπων'), not withdrawing toward it."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.13.1a",
+   "ref": "4Macc.1.1",
+   "note": "repeats the thesis formula verbatim: 'αὐτοδέσποτός ἐστιν τῶν παθῶν ὁ εὐσεβὴς λογισμός' (13.1; 1.1)",
+   "reason": "The note listed lemma alternatives ('αὐτοδέσποτος/αὐτοκράτωρ/δεσπότης'), of which 'αὐτοκράτωρ' and 'δεσπότης' stand in neither verse; 13.1 repeats the exact clause of 1.1, which is now quoted."
+  },
+  {
+   "op": "retarget",
+   "id": "4Macc.16.1a",
+   "ref": "4Macc.1.1",
+   "new": "4Macc.1.7",
+   "note": "repeats the thesis formula verbatim: 'αὐτοκράτωρ ἐστὶν τῶν παθῶν ὁ εὐσεβὴς λογισμός' (16.1; 1.7)",
+   "reason": "16.1 uses 'αὐτοκράτωρ', which is absent from 1.1 ('αὐτοδέσποτός'); 1.7 states the thesis in exactly the words of 16.1, so the link is moved there."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.18.1a",
+   "ref": "4Macc.1.1",
+   "note": "restates the thesis: 'τῶν παθῶν δεσπότης ἐστὶν ὁ εὐσεβὴς λογισμός' (18.2) ~ 'αὐτοδέσποτός ἐστιν τῶν παθῶν ὁ εὐσεβὴς λογισμός' (1.1), shared root δεσπότ- and the shared words 'τῶν παθῶν' and 'ὁ εὐσεβὴς λογισμός'",
+   "reason": "The note listed lemma alternatives not found in either verse; it now quotes the actual forms of both and states that 'δεσπότης' and 'αὐτοδέσποτος' share a root."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.16.3a",
+   "finding": "Doubtful link 4Macc.16.3a -> Dan.3.20: 'מִישָׁאֵל'",
+   "reason": "Already resolved by the major-finding pass: the note no longer quotes 'מִישָׁאֵל' and now quotes 'אַתּוּן נוּרָא', which stands in Dan 3:20 ('לְאַתּוּן נוּרָא יָקִדְתָּא'), and it states that Mishael is named at Dan 1:6-7."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.18.6a",
+   "ref": "Gen.2.22",
+   "note": "the rib built into the woman: 'τὴν ᾠκοδομημένην πλευράν' (18.7) ~ 'וַיִּבֶן ... אֶת־הַצֵּלָע' (Gen 2:22)",
+   "reason": "The note cited the LXX form 'ᾠκοδόμησεν', which stands in neither passage of the matrix; it now quotes the printed forms of both verses."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.18.10a",
+   "ref": "Num.25.11",
+   "note": "'τὸν ζηλωτὴν Φινεές' (18.12) ~ 'פִּינְחָס ... בְּקַנְאוֹ אֶת־קִנְאָתִי' (Num 25:11), shared root of zeal",
+   "reason": "The note quoted the dictionary form 'ζηλωτής'; it now quotes the inflected form in 18.12 and the Hebrew of Num 25:11."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.18.10a",
+   "ref": "Dan.6.17",
+   "note": "'τὸν ἐν λάκκῳ λεόντων Δανιὴλ' (18.13) ~ 'לְגֻבָּא דִּי אַרְיָוָתָא' (Dan 6:17)",
+   "reason": "The note quoted the dictionary form 'λάκκος'; it now quotes the inflected form printed in 18.13 beside the Aramaic of Dan 6:17."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.11.1a",
+   "finding": "English omissions: 11.12 omits ἄκων, 16.14 omits 'than a man', 16.24 omits 'rather to die', 13.9 reads 'Assyria' for Συρίας.",
+   "reason": "Whether these readings are in the printed English edition or arose in digitisation cannot be verified here; the English column is corrected only to the printed edition's wording, so these lines are left unverified and unchanged."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.17.7a",
+   "finding": "ORIG 17.9-17.10 shows the literal string 'U+03F2' for lunate sigma.",
+   "reason": "This is a conversion defect in the Greek display text, which correction operations on entries cannot alter; it is left for the text build to repair."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.12.1a",
+   "finding": "ORIG OCR source defects (9.15 'Γύραννε', 18.16 'Ξλον', 18.17 'Εἰζήσεται', 12.1 stray '⁷').",
+   "reason": "Source defects, flagged consistently by the entries; no entry builds on a misread word."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,1569 @@
+{
+ "book": "Eccl",
+ "date": "2026-12-16",
+ "note": "Final passage ids: an unchanged passage keeps its Pass 1 id; joined passages are Eccl.2.1b (2.1-11), Eccl.2.12b (2.12-17), Eccl.2.18a (2.18-23), Eccl.12.1b (12.1-7). 1.1 (superscription) stands outside the sections.",
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "The narrator titles what follows as the words of Qohelet, son of David, king in Jerusalem.",
+   "boundaryWording": "הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת",
+   "boundaryRef": "1.2",
+   "pass1": [
+    "Eccl.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.2-1.2",
+   "point": "The narrator gives, as Qohelet's saying, the verdict that everything is utter הֶבֶל.",
+   "boundaryWording": "מַה־יִּתְרוֹן לָאָדָם",
+   "boundaryRef": "1.3",
+   "pass1": [
+    "Eccl.1.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.3-1.8",
+   "point": "Man gains nothing from all his toil under the sun, for generations, sun, wind and streams go round without arriving, and no eye or ear is filled.",
+   "boundaryWording": "מַה־שֶּׁהָיָה הוּא שֶׁיִּהְיֶה",
+   "boundaryRef": "1.9",
+   "pass1": [
+    "Eccl.1.3a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept with a doubt: 1.9 may conclude the cycles of 1.4-7 rather than open a new point; the new terms חָדָשׁ and זִכָּרוֹן in 1.9-11 justify leaving the Pass 1 line."
+  },
+  {
+   "range": "1.9-1.11",
+   "point": "Nothing is new under the sun: what will be has been, and neither former nor later things are remembered.",
+   "boundaryWording": "אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ",
+   "boundaryRef": "1.12",
+   "pass1": [
+    "Eccl.1.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.12-1.15",
+   "point": "Qohelet, as king, set his heart to search by wisdom all that is done under heaven and found it הֶבֶל, a grievous task God gave to men, with the crooked beyond straightening.",
+   "boundaryWording": "דִּבַּרְתִּי אֲנִי עִם־לִבִּי",
+   "boundaryRef": "1.16",
+   "pass1": [
+    "Eccl.1.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "1.16-1.18",
+   "point": "Qohelet's surpassing wisdom taught him that wisdom and knowledge, and madness and folly, are a striving after wind, for more wisdom brings more vexation and pain.",
+   "boundaryWording": "אָמַרְתִּי אֲנִי בְּלִבִּי לְכָה־נָּא אֲנַסְּכָה בְשִׂמְחָה",
+   "boundaryRef": "2.1",
+   "pass1": [
+    "Eccl.1.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.1-2.11",
+   "point": "Qohelet tested pleasure and great works to see what is good for men, carried the test out in full, and found it all הֶבֶל with no gain under the sun.",
+   "boundaryWording": "וּפָנִיתִי אֲנִי לִרְאוֹת חָכְמָה",
+   "boundaryRef": "2.12",
+   "pass1": [
+    "Eccl.2.1a",
+    "Eccl.2.4a",
+    "Eccl.2.9a"
+   ],
+   "change": "join",
+   "reason": "One experiment: 2.1 announces it (אֲנַסְּכָה בְשִׂמְחָה וּרְאֵה בְטוֹב), 2.3 states its method and aim (עַד אֲשֶׁר־אֶרְאֶה אֵי־זֶה טוֹב לִבְנֵי הָאָדָם), 2.4-10 carry it out, and 2.11 gives its result (וְהִנֵּה הַכֹּל הֶבֶל ... וְאֵין יִתְרוֹן). 2.4-8 alone is a list with no point of its own; 2.10 (לֹא־מָנַעְתִּי אֶת־לִבִּי מִכָּל־שִׂמְחָה) returns to the שִׂמְחָה of 2.1."
+  },
+  {
+   "range": "2.12-2.17",
+   "point": "Wisdom excels folly as light excels darkness, yet one fate and one forgetting meet the wise and the fool, so Qohelet hated life.",
+   "boundaryWording": "וְשָׂנֵאתִי אֲנִי אֶת־כָּל־עֲמָלִי",
+   "boundaryRef": "2.18",
+   "pass1": [
+    "Eccl.2.12a",
+    "Eccl.2.15a",
+    "Eccl.2.17a"
+   ],
+   "change": "split+join",
+   "reason": "The same-fate point begins inside 2.14 (וְיָדַעְתִּי גַם־אָנִי שֶׁמִּקְרֶה אֶחָד יִקְרֶה אֶת־כֻּלָּם), so the Pass 1 line at 2.15 divides one point; 2.17 (וְשָׂנֵאתִי אֶת־הַחַיִּים ... כִּי־הַכֹּל הֶבֶל) is Qohelet's response to that point and is split from 2.18-19, which opens the new point of the inheritance of toil."
+  },
+  {
+   "range": "2.18-2.23",
+   "point": "Qohelet hated his toil because he must leave it to one who did not toil for it and may be a fool, and the toiler gains nothing but pain and sleepless nights.",
+   "boundaryWording": "אֵין־טוֹב בָּאָדָם",
+   "boundaryRef": "2.24",
+   "pass1": [
+    "Eccl.2.17a",
+    "Eccl.2.20a"
+   ],
+   "change": "split+join",
+   "reason": "2.18-19 and 2.20-23 develop one point: 2.18 שֶׁאַנִּיחֶנּוּ לָאָדָם שֶׁיִּהְיֶה אַחֲרָי and 2.19 וְיִשְׁלַט בְּכָל־עֲמָלִי are restated in 2.21 וּלְאָדָם שֶׁלֹּא עָמַל־בּוֹ יִתְּנֶנּוּ חֶלְקוֹ; the point closes at 2.23 גַּם־זֶה הֶבֶל הוּא. 2.17 is split off to the preceding passage."
+  },
+  {
+   "range": "2.24-2.26",
+   "point": "Nothing is better for man than to eat, drink and see good in his toil, and this is from the hand of God, who gives wisdom, knowledge and joy to the one good before him and to the sinner the task of gathering for that one.",
+   "boundaryWording": "לַכֹּל זְמָן",
+   "boundaryRef": "3.1",
+   "pass1": [
+    "Eccl.2.24a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.1-3.8",
+   "point": "For everything there is an appointed time and a time for every matter under heaven, set out in fourteen pairs from birth and death to war and peace.",
+   "boundaryWording": "מַה־יִּתְרוֹן הָעוֹשֶׂה",
+   "boundaryRef": "3.9",
+   "pass1": [
+    "Eccl.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.9-3.11",
+   "point": "The worker gains nothing by his toil; God has made everything beautiful in its time and set הָעֹלָם in men's heart, yet man cannot find out the work God has done from beginning to end.",
+   "boundaryWording": "יָדַעְתִּי כִּי אֵין טוֹב בָּם",
+   "boundaryRef": "3.12",
+   "pass1": [
+    "Eccl.3.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.12-3.13",
+   "point": "Qohelet knows there is nothing good for men but to rejoice and do good in life, and that to eat, drink and see good in all toil is the gift of God.",
+   "boundaryWording": "יָדַעְתִּי כִּי כָּל־אֲשֶׁר יַעֲשֶׂה הָאֱלֹהִים",
+   "boundaryRef": "3.14",
+   "pass1": [
+    "Eccl.3.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.14-3.15",
+   "point": "Whatever God does stands for ever with nothing to add or subtract, and God has done it so that men fear before him; what is has already been, and God seeks what is pursued.",
+   "boundaryWording": "וְעוֹד רָאִיתִי",
+   "boundaryRef": "3.16",
+   "pass1": [
+    "Eccl.3.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.16-3.17",
+   "point": "Wickedness stands in the place of judgment and righteousness, but God will judge the righteous and the wicked, for there is a time for every matter and every deed.",
+   "boundaryWording": "אָמַרְתִּי אֲנִי בְּלִבִּי עַל־דִּבְרַת בְּנֵי הָאָדָם",
+   "boundaryRef": "3.18",
+   "pass1": [
+    "Eccl.3.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.18-3.21",
+   "point": "God tests men so that they see they are beasts: man and beast share one fate, one breath and one place, both from dust and returning to dust, and none knows whether man's spirit goes upward.",
+   "boundaryWording": "וְרָאִיתִי כִּי אֵין טוֹב",
+   "boundaryRef": "3.22",
+   "pass1": [
+    "Eccl.3.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.22-3.22",
+   "point": "Nothing is better than that a man rejoice in his works, for that is his portion, since no one can bring him to see what will be after him.",
+   "boundaryWording": "וְשַׁבְתִּי אֲנִי וָאֶרְאֶה אֶת־כָּל־הָעֲשֻׁקִים",
+   "boundaryRef": "4.1",
+   "pass1": [
+    "Eccl.3.22a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.1-4.3",
+   "point": "The oppressed weep with no comforter while power is in the oppressors' hand, so Qohelet praises the dead above the living and the unborn above both.",
+   "boundaryWording": "וְרָאִיתִי אֲנִי אֶת־כָּל־עָמָל",
+   "boundaryRef": "4.4",
+   "pass1": [
+    "Eccl.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.4-4.6",
+   "point": "All toil and skill spring from a man's rivalry with his neighbour, and one handful with quiet is better than two fists full of toil and striving after wind.",
+   "boundaryWording": "וְשַׁבְתִּי אֲנִי וָאֶרְאֶה הֶבֶל",
+   "boundaryRef": "4.7",
+   "pass1": [
+    "Eccl.4.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.7-4.8",
+   "point": "A man alone, with no son or brother, toils without end, his eye never satisfied with riches, never asking for whom he deprives himself of good.",
+   "boundaryWording": "טוֹבִים הַשְּׁנַיִם מִן־הָאֶחָד",
+   "boundaryRef": "4.9",
+   "pass1": [
+    "Eccl.4.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.9-4.12",
+   "point": "Two are better than one, for they have good reward for their toil, lift each other, keep each other warm and stand together, and a threefold cord is not quickly broken.",
+   "boundaryWording": "טוֹב יֶלֶד מִסְכֵּן וְחָכָם",
+   "boundaryRef": "4.13",
+   "pass1": [
+    "Eccl.4.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.13-4.16",
+   "point": "A poor and wise youth is better than an old and foolish king, yet the youth who comes to rule is followed by a people without end, and those who come later do not rejoice in him.",
+   "boundaryWording": "שְׁמֹר רגליך",
+   "boundaryRef": "4.17",
+   "pass1": [
+    "Eccl.4.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.17-5.2",
+   "point": "Guard your step when you go to the house of God, draw near to listen rather than offer the sacrifice of fools, and let your words be few, for God is in heaven and you on earth.",
+   "boundaryWording": "כַּאֲשֶׁר תִּדֹּר נֶדֶר",
+   "boundaryRef": "5.3",
+   "pass1": [
+    "Eccl.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.3-5.6",
+   "point": "Pay a vow to God without delay, for it is better not to vow than to vow and not pay; do not let your mouth bring sin on you or call it an error before the messenger, but fear God.",
+   "boundaryWording": "אִם־עֹשֶׁק רָשׁ",
+   "boundaryRef": "5.7",
+   "pass1": [
+    "Eccl.5.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.7-5.8",
+   "point": "Do not be astonished at oppression of the poor and robbery of justice in the province, for one high official watches over another and higher ones over them; and the profit of the land is, in all, a king for the tilled field.",
+   "boundaryWording": "אֹהֵב כֶּסֶף",
+   "boundaryRef": "5.9",
+   "pass1": [
+    "Eccl.5.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.9-5.11",
+   "point": "The lover of silver is never satisfied with silver; as goods increase so do those who eat them, the owner only looks on, and the rich man's surfeit does not let him sleep.",
+   "boundaryWording": "יֵשׁ רָעָה חוֹלָה",
+   "boundaryRef": "5.12",
+   "pass1": [
+    "Eccl.5.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.12-5.16",
+   "point": "Riches kept by their owner to his hurt are lost in a bad venture, and he goes as he came, naked, carrying nothing of his toil, having eaten all his days in darkness and vexation.",
+   "boundaryWording": "הִנֵּה אֲשֶׁר־רָאִיתִי אָנִי טוֹב",
+   "boundaryRef": "5.17",
+   "pass1": [
+    "Eccl.5.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.17-5.19",
+   "point": "It is good and fitting to eat, drink and see good in one's toil the few days God gives, for that is one's portion; the power to enjoy wealth is the gift of God, who keeps a man occupied with the joy of his heart.",
+   "boundaryWording": "יֵשׁ רָעָה אֲשֶׁר רָאִיתִי",
+   "boundaryRef": "6.1",
+   "pass1": [
+    "Eccl.5.17a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.1-6.2",
+   "point": "It is a heavy evil that God gives a man wealth, possessions and honour but not the power to eat of them, and a stranger eats them.",
+   "boundaryWording": "אִם־יוֹלִיד אִישׁ מֵאָה",
+   "boundaryRef": "6.3",
+   "pass1": [
+    "Eccl.6.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.3-6.6",
+   "point": "A man who has a hundred children and many years but whose soul is not satisfied with good, and has no burial, is worse off than a stillborn child, for all go to one place.",
+   "boundaryWording": "כָּל־עֲמַל הָאָדָם לְפִיהוּ",
+   "boundaryRef": "6.7",
+   "pass1": [
+    "Eccl.6.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.7-6.9",
+   "point": "All a man's toil is for his mouth, yet the appetite is not filled; the wise has no advantage over the fool, and what the eyes see is better than the roving of desire.",
+   "boundaryWording": "מַה־שֶּׁהָיָה כְּבָר נִקְרָא שְׁמוֹ",
+   "boundaryRef": "6.10",
+   "pass1": [
+    "Eccl.6.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "6.10-6.12",
+   "point": "What is has already been named and man cannot contend with one stronger than he; many words increase הֶבֶל, and no one knows what is good for man in his shadow-like days or can tell him what will be after him.",
+   "boundaryWording": "טוֹב שֵׁם מִשֶּׁמֶן טוֹב",
+   "boundaryRef": "7.1",
+   "pass1": [
+    "Eccl.6.10a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.1-7.4",
+   "point": "A good name is better than good oil, the day of death than the day of birth, and the house of mourning than the house of feasting, because death is the end of every man and the living will take it to heart.",
+   "boundaryWording": "טוֹב לִשְׁמֹעַ גַּעֲרַת חָכָם",
+   "boundaryRef": "7.5",
+   "pass1": [
+    "Eccl.7.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.5-7.7",
+   "point": "It is better to hear the rebuke of the wise than the song of fools, whose laughter is like thorns crackling under a pot; and oppression makes even the wise man mad and a gift destroys the heart.",
+   "boundaryWording": "טוֹב אַחֲרִית דָּבָר",
+   "boundaryRef": "7.8",
+   "pass1": [
+    "Eccl.7.5a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept with a doubt: the link of 7.7 to 7.5-6 is not stated beyond כִּי."
+  },
+  {
+   "range": "7.8-7.10",
+   "point": "The end of a matter is better than its beginning and patience than pride; do not be quick to anger, and do not ask why former days were better.",
+   "boundaryWording": "טוֹבָה חָכְמָה עִם־נַחֲלָה",
+   "boundaryRef": "7.11",
+   "pass1": [
+    "Eccl.7.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.11-7.12",
+   "point": "Wisdom is good with an inheritance and an advantage to those who see the sun, for wisdom shelters as money shelters, and knowledge has the advantage that wisdom gives life to its possessor.",
+   "boundaryWording": "רְאֵה אֶת־מַעֲשֵׂה הָאֱלֹהִים",
+   "boundaryRef": "7.13",
+   "pass1": [
+    "Eccl.7.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.13-7.14",
+   "point": "Consider the work of God, for no one can straighten what he has made crooked; be glad on the good day and consider on the evil day that God has made the one as well as the other, so that man cannot find out anything after him.",
+   "boundaryWording": "אֶת־הַכֹּל רָאִיתִי בִּימֵי הֶבְלִי",
+   "boundaryRef": "7.15",
+   "pass1": [
+    "Eccl.7.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.15-7.18",
+   "point": "Since a righteous man may perish in his righteousness and a wicked man live long in his evil, be not overly righteous or overly wicked, but take hold of the one without letting go of the other, for whoever fears God comes out of them all.",
+   "boundaryWording": "הַחָכְמָה תָּעֹז לֶחָכָם",
+   "boundaryRef": "7.19",
+   "pass1": [
+    "Eccl.7.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.19-7.20",
+   "point": "Wisdom makes the wise stronger than ten rulers in a city, for there is no righteous man on earth who does good and never sins.",
+   "boundaryWording": "גַּם לְכָל־הַדְּבָרִים",
+   "boundaryRef": "7.21",
+   "pass1": [
+    "Eccl.7.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.21-7.22",
+   "point": "Do not take to heart every word people speak, lest you hear your servant cursing you, for your heart knows you have often cursed others.",
+   "boundaryWording": "כָּל־זֹה נִסִּיתִי בַחָכְמָה",
+   "boundaryRef": "7.23",
+   "pass1": [
+    "Eccl.7.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.23-7.24",
+   "point": "Qohelet tested all this by wisdom and said he would be wise, but wisdom was far from him; what is, is far off and exceedingly deep, and no one can find it.",
+   "boundaryWording": "סַבּוֹתִי אֲנִי וְלִבִּי",
+   "boundaryRef": "7.25",
+   "pass1": [
+    "Eccl.7.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.25-7.26",
+   "point": "Turning to know and seek wisdom and the reckoning, and to know wickedness as folly, Qohelet found more bitter than death the woman who is snares and nets, from whom the one good before God escapes while the sinner is caught.",
+   "boundaryWording": "רְאֵה זֶה מָצָאתִי",
+   "boundaryRef": "7.27",
+   "pass1": [
+    "Eccl.7.25a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "7.27-7.29",
+   "point": "Adding one thing to another to find the reckoning, Qohelet found one man in a thousand but no woman among them, and this alone: God made man upright, but they have sought many devices.",
+   "boundaryWording": "מִי כְּהֶחָכָם",
+   "boundaryRef": "8.1",
+   "pass1": [
+    "Eccl.7.27a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.1-8.4",
+   "point": "Wisdom lights a man's face; keep the king's command because of the oath of God, do not hasten from his presence or persist in an evil matter, for the king does what he pleases and no one can say to him, What are you doing?",
+   "boundaryWording": "שׁוֹמֵר מִצְוָה",
+   "boundaryRef": "8.5",
+   "pass1": [
+    "Eccl.8.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.5-8.8",
+   "point": "Whoever keeps the command knows no evil thing and the wise heart knows time and judgment, yet man's evil lies heavy on him, for he does not know what will be and has no power over the spirit, the day of death or release in war.",
+   "boundaryWording": "אֶת־כָּל־זֶה רָאִיתִי",
+   "boundaryRef": "8.9",
+   "pass1": [
+    "Eccl.8.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.9-8.10",
+   "point": "Qohelet saw a time when man rules man to his hurt, and saw the wicked buried, who had come and gone from the holy place, and forgotten in the city where they had so done; this too is הֶבֶל.",
+   "boundaryWording": "אֲשֶׁר אֵין־נַעֲשָׂה פִתְגָם",
+   "boundaryRef": "8.11",
+   "pass1": [
+    "Eccl.8.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.11-8.13",
+   "point": "Because sentence on an evil deed is not carried out quickly, men's hearts are set to do evil; yet Qohelet knows that it will be well with those who fear God and not with the wicked, who will not prolong his days.",
+   "boundaryWording": "יֶשׁ־הֶבֶל",
+   "boundaryRef": "8.14",
+   "pass1": [
+    "Eccl.8.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.14-8.15",
+   "point": "There are righteous men who receive what the deeds of the wicked deserve and wicked men who receive what the righteous deserve, so Qohelet commends joy, for man has nothing better than to eat, drink and rejoice in the days God gives.",
+   "boundaryWording": "כַּאֲשֶׁר נָתַתִּי אֶת־לִבִּי",
+   "boundaryRef": "8.16",
+   "pass1": [
+    "Eccl.8.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "8.16-8.17",
+   "point": "However much man toils to seek, without sleep day or night, he cannot find out the work of God done under the sun, even if the wise man says he knows.",
+   "boundaryWording": "כִּי אֶת־כָּל־זֶה נָתַתִּי אֶל־לִבִּי",
+   "boundaryRef": "9.1",
+   "pass1": [
+    "Eccl.8.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.1-9.3",
+   "point": "The righteous, the wise and their deeds are in the hand of God, man knows neither love nor hate ahead, and one fate befalls all, which is an evil in all that is done, since men's hearts are full of evil and afterward they go to the dead.",
+   "boundaryWording": "כִּי־מִי אֲשֶׁר יבחר",
+   "boundaryRef": "9.4",
+   "pass1": [
+    "Eccl.9.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.4-9.6",
+   "point": "Whoever is joined to the living has hope, for a living dog is better than a dead lion: the living know they will die, but the dead know nothing, have no reward, and have no more portion in anything done under the sun.",
+   "boundaryWording": "לֵךְ אֱכֹל בְּשִׂמְחָה",
+   "boundaryRef": "9.7",
+   "pass1": [
+    "Eccl.9.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.7-9.10",
+   "point": "Go, eat your bread with joy and drink your wine with a glad heart, for God has already accepted your works; enjoy life with the wife you love and do with your might what your hand finds, for there is no work or knowledge in Sheol.",
+   "boundaryWording": "שַׁבְתִּי וְרָאֹה",
+   "boundaryRef": "9.11",
+   "pass1": [
+    "Eccl.9.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.11-9.12",
+   "point": "The race is not to the swift nor the battle to the strong nor bread or riches or favour to the wise and skilled, for time and chance befall them all, and man, not knowing his time, is caught like fish and birds.",
+   "boundaryWording": "גַּם־זֹה רָאִיתִי חָכְמָה",
+   "boundaryRef": "9.13",
+   "pass1": [
+    "Eccl.9.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.13-9.16",
+   "point": "A poor wise man delivered a small besieged city by his wisdom, yet no one remembered him; wisdom is better than might, but the poor man's wisdom is despised and his words not heard.",
+   "boundaryWording": "דִּבְרֵי חֲכָמִים בְּנַחַת",
+   "boundaryRef": "9.17",
+   "pass1": [
+    "Eccl.9.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "9.17-9.18",
+   "point": "The quiet words of the wise are heard above the shout of a ruler among fools, and wisdom is better than weapons of war, but one sinner destroys much good.",
+   "boundaryWording": "זְבוּבֵי מָוֶת",
+   "boundaryRef": "10.1",
+   "pass1": [
+    "Eccl.9.17a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept with a doubt: 10.1 may complete the point of 9.18b."
+  },
+  {
+   "range": "10.1-10.3",
+   "point": "As dead flies make perfume stink, a little folly outweighs wisdom and honour; the wise man's heart inclines to his right and the fool's to his left, and the fool shows everyone he is a fool.",
+   "boundaryWording": "אִם־רוּחַ הַמּוֹשֵׁל",
+   "boundaryRef": "10.4",
+   "pass1": [
+    "Eccl.10.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.4-10.7",
+   "point": "If the ruler's anger rises against you, do not leave your place, for calmness allays great offences; Qohelet saw the evil of an error from the ruler, by which folly is set on high and princes walk like slaves.",
+   "boundaryWording": "חֹפֵר גּוּמָּץ",
+   "boundaryRef": "10.8",
+   "pass1": [
+    "Eccl.10.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.8-10.11",
+   "point": "Each work carries its own hazard, and skill in wisdom gives the advantage, but the charmer's skill gains nothing if the snake bites before the charm.",
+   "boundaryWording": "דִּבְרֵי פִי־חָכָם חֵן",
+   "boundaryRef": "10.12",
+   "pass1": [
+    "Eccl.10.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.12-10.15",
+   "point": "The words of a wise man's mouth win favour but the fool's lips swallow him; he multiplies words though no man knows what will be, and the toil of fools wearies one who does not know the way to the city.",
+   "boundaryWording": "אִי־לָךְ אֶרֶץ",
+   "boundaryRef": "10.16",
+   "pass1": [
+    "Eccl.10.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.16-10.17",
+   "point": "Woe to the land whose king is a youth and whose princes feast in the morning; happy the land whose king is a son of nobles and whose princes eat at the proper time, for strength and not for drunkenness.",
+   "boundaryWording": "בַּעֲצַלְתַּיִם",
+   "boundaryRef": "10.18",
+   "pass1": [
+    "Eccl.10.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "10.18-10.20",
+   "point": "Through sloth the roof sinks and the house leaks; bread is made for laughter and wine gladdens life and money answers all; do not curse the king or the rich even in thought or in your bedroom, for a bird will carry the sound.",
+   "boundaryWording": "שַׁלַּח לַחְמְךָ",
+   "boundaryRef": "11.1",
+   "pass1": [
+    "Eccl.10.18a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept with a doubt: 10.18-19 may continue 10.16-17 while 10.20 is a separate warning."
+  },
+  {
+   "range": "11.1-11.2",
+   "point": "Send your bread upon the waters, for after many days you will find it; give a portion to seven and even to eight, for you do not know what evil will come on the earth.",
+   "boundaryWording": "אִם־יִמָּלְאוּ הֶעָבִים",
+   "boundaryRef": "11.3",
+   "pass1": [
+    "Eccl.11.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.3-11.6",
+   "point": "Clouds and fallen trees go their way, and one who watches the wind will not sow; as you do not know the way of the spirit or the bones in the womb, so you do not know the work of God, therefore sow morning and evening.",
+   "boundaryWording": "וּמָתוֹק הָאוֹר",
+   "boundaryRef": "11.7",
+   "pass1": [
+    "Eccl.11.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.7-11.8",
+   "point": "The light is sweet and it is good to see the sun; however many years a man lives let him rejoice in them all and remember that the days of darkness will be many.",
+   "boundaryWording": "שְׂמַח בָּחוּר",
+   "boundaryRef": "11.9",
+   "pass1": [
+    "Eccl.11.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "11.9-11.10",
+   "point": "Rejoice, young man, in your youth and walk in the ways of your heart and the sight of your eyes, but know that for all these God will bring you into judgment; put away vexation and evil, for youth is הֶבֶל.",
+   "boundaryWording": "וּזְכֹר אֶת־בּוֹרְאֶיךָ",
+   "boundaryRef": "12.1",
+   "pass1": [
+    "Eccl.11.9a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept with a doubt: 12.1 opens with וּ and picks up בְּחוּרוֹת, but its imperative זְכֹר and its governing עַד אֲשֶׁר לֹא make a new point."
+  },
+  {
+   "range": "12.1-12.7",
+   "point": "Remember your Creator in the days of your youth before the evil days come, before light darkens, the house's keepers tremble and the grinders cease, before man goes to his eternal home and the silver cord snaps, and the dust returns to the earth and the spirit to God who gave it.",
+   "boundaryWording": "הֲבֵל הֲבָלִים אָמַר הַקּוֹהֶלֶת",
+   "boundaryRef": "12.8",
+   "pass1": [
+    "Eccl.12.1a",
+    "Eccl.12.3a",
+    "Eccl.12.6a"
+   ],
+   "change": "join",
+   "reason": "One sentence-complex governed by וּזְכֹר אֶת־בּוֹרְאֶיךָ (12.1) and the repeated עַד אֲשֶׁר לֹא (12.1, 12.2, 12.6); 12.3-5 describes בַּיּוֹם of that decline (12.3) and makes no point of its own, and 12.6-7 completes the last עַד אֲשֶׁר לֹא clause. The Pass 1 lines at 12.3 and 12.6 cut one point in three."
+  },
+  {
+   "range": "12.8-12.8",
+   "point": "The narrator repeats Qohelet's verdict that everything is הֶבֶל.",
+   "boundaryWording": "וְיֹתֵר שֶׁהָיָה קֹהֶלֶת חָכָם",
+   "boundaryRef": "12.9",
+   "pass1": [
+    "Eccl.12.8a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.9-12.10",
+   "point": "The narrator says that Qohelet, besides being wise, taught the people knowledge, weighed, searched out and arranged many proverbs, and sought pleasing words and wrote words of truth uprightly.",
+   "boundaryWording": "דִּבְרֵי חֲכָמִים כַּדָּרְבֹנוֹת",
+   "boundaryRef": "12.11",
+   "pass1": [
+    "Eccl.12.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.11-12.12",
+   "point": "The words of the wise are like goads and like firmly set nails, given by one shepherd; beyond these, my son, take warning: making many books has no end and much study wearies the flesh.",
+   "boundaryWording": "סוֹף דָּבָר",
+   "boundaryRef": "12.13",
+   "pass1": [
+    "Eccl.12.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "12.13-12.14",
+   "point": "The end of the matter, all having been heard: fear God and keep his commandments, for this is the whole of man, since God will bring every deed into judgment, with every hidden thing, good or evil.",
+   "boundaryWording": "כִּי אֶת־כָּל־מַעֲשֶׂה הָאֱלֹהִים יָבִא בְמִשְׁפָּט",
+   "boundaryRef": "12.14",
+   "pass1": [
+    "Eccl.12.13a"
+   ],
+   "change": "unchanged",
+   "reason": "Last passage; the boundary wording quoted is its closing clause, since the book ends here."
+  }
+ ],
+ "sections": [
+  {
+   "id": "Eccl.S1",
+   "range": "1.2-12.8",
+   "parent": null,
+   "boundaryWording": "Opens 1.2 \"הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת\" and closes 12.8 \"הֲבֵל הֲבָלִים אָמַר הַקּוֹהֶלֶת הַכֹּל הָבֶל\"; outside it stand the title 1.1 and the epilogue 12.9-14.",
+   "speakers": "The narrator reports Qohelet (1.2, 7.27, 12.8); within, Qohelet speaks in the first person (1.12 \"אֲנִי קֹהֶלֶת\") to an unnamed hearer, addressed in the second person from 4.17 and called \"בָּחוּר\" in 11.9.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet sets out what he saw and tested under the sun, judges it הֶבֶל, and counsels joy in God's gifts, the fear of God, and remembrance of the Creator before death.",
+     "basis": "stated",
+     "evidence": "1.2 \"הַכֹּל הָבֶל\"; 1.13 \"וְנָתַתִּי אֶת־לִבִּי לִדְרוֹשׁ וְלָתוּר בַּחָכְמָה\"; 2.24 \"מִיַּד הָאֱלֹהִים הִיא\"; 5.6 \"כִּי אֶת־הָאֱלֹהִים יְרָא\"; 12.1 \"וּזְכֹר אֶת־בּוֹרְאֶיךָ\""
+    },
+    "towardFirstAudience": {
+     "statement": "The narrator presents Qohelet's words to hearers who are taught as 'the people' and as a 'son' (12.9, 12.12); the first readers' date and place are not disclosed by the text.",
+     "basis": "stated",
+     "evidence": "12.9 \"לִמַּד־דַּעַת אֶת־הָעָם\"; 12.12 \"בְּנִי\""
+    },
+    "withinWhole": {
+     "statement": "The words echo the dust-to-dust sentence of Gen 3.19 at 3.20 and 12.7, the vow law of Deut 23.22-23 at 5.3-4, and Job 1.21 at 5.14; these relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": "See the passage links of Eccl.3.18a, Eccl.12.1b, Eccl.5.3a, Eccl.5.12a."
+    }
+   },
+   "relations": [
+    {
+     "to": "Eccl.S1",
+     "kind": "inclusio",
+     "quotes": {
+      "1.2": "הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת",
+      "12.8": "הֲבֵל הֲבָלִים אָמַר הַקּוֹהֶלֶת הַכֹּל הָבֶל"
+     },
+     "status": "finding"
+    }
+   ]
+  },
+  {
+   "id": "Eccl.S2",
+   "range": "1.3-1.11",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens with the question \"מַה־יִּתְרוֹן לָאָדָם בְּכָל־עֲמָלוֹ\" (1.3); closes \"עִם שֶׁיִּהְיוּ לָאַחֲרֹנָה\" (1.11) with a paragraph mark {פ}; the speech moves on to the first-person report at 1.12 \"אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ\".",
+   "speakers": "Qohelet (by the narrator's frame, 1.2) to an unnamed hearer; the voice is not yet first person.",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that man's toil yields no lasting gain because the world repeats itself and forgets.",
+     "basis": "stated",
+     "evidence": "1.3 \"מַה־יִּתְרוֹן\"; 1.9 \"וְאֵין כָּל־חָדָשׁ\"; 1.11 \"אֵין זִכְרוֹן\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the book's frame.",
+     "basis": "inferred",
+     "evidence": "No addressee is named in 1.3-11."
+    },
+    "withinWhole": {
+     "statement": "No relation shown by the wording is recorded at this level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S3",
+   "range": "1.12-2.26",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ עַל־יִשְׂרָאֵל\" (1.12); closes \"גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ\" (2.26) before the change of form at 3.1 \"לַכֹּל זְמָן\".",
+   "speakers": "Qohelet in the first person, presenting himself as king over Israel in Jerusalem; no addressee named.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet reports his royal search by wisdom, pleasure and works and concludes that nothing is better than eating, drinking and seeing good in toil, which comes from God's hand.",
+     "basis": "stated",
+     "evidence": "1.13 \"לִדְרוֹשׁ וְלָתוּר בַּחָכְמָה\"; 2.3 \"עַד אֲשֶׁר־אֶרְאֶה אֵי־זֶה טוֹב לִבְנֵי הָאָדָם\"; 2.24 \"כִּי מִיַּד הָאֱלֹהִים הִיא\""
+    },
+    "towardFirstAudience": {
+     "statement": "The royal persona gives the search the authority of one who had every means to test it; the text does not say more about the hearers.",
+     "basis": "inferred",
+     "evidence": "1.16 \"הִגְדַּלְתִּי וְהוֹסַפְתִּי חָכְמָה עַל כָּל־אֲשֶׁר־הָיָה לְפָנַי\"; 2.9"
+    },
+    "withinWhole": {
+     "statement": "The royal portrait shares wording with the account of Solomon's greatness (1 Kgs 10.7, 10.23); recorded as an observation at Eccl.1.16a and Eccl.2.1b.",
+     "basis": "inferred",
+     "evidence": "1.16 \"וְהוֹסַפְתִּי חָכְמָה\" / 1 Kgs 10.7 \"הוֹסַפְתָּ חָכְמָה\""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S4",
+   "range": "3.1-3.15",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ\" (3.1); closes \"וְהָאֱלֹהִים יְבַקֵּשׁ אֶת־נִרְדָּף\" (3.15); a new observation begins 3.16 \"וְעוֹד רָאִיתִי\".",
+   "speakers": "Qohelet in the first person (\"רָאִיתִי\" 3.10, \"יָדַעְתִּי\" 3.12, 3.14); no addressee named.",
+   "intent": {
+    "withinSection": {
+     "statement": "To set every human act within times God has appointed, whose whole man cannot find out, so that man receives joy as God's gift and fears before him.",
+     "basis": "stated",
+     "evidence": "3.11 \"אֶת־הַכֹּל עָשָׂה יָפֶה בְעִתּוֹ\"; 3.13 \"מַתַּת אֱלֹהִים הִיא\"; 3.14 \"וְהָאֱלֹהִים עָשָׂה שֶׁיִּרְאוּ מִלְּפָנָיו\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "3.14's \"אֵין לְהוֹסִיף וּמִמֶּנּוּ אֵין לִגְרֹעַ\" shares the add/subtract formula of Deut 4.2; recorded as an observation at Eccl.3.14a.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S5",
+   "range": "3.16-4.16",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"וְעוֹד רָאִיתִי תַּחַת הַשָּׁמֶשׁ\" (3.16); each observation is opened by a verb of seeing (4.1 \"וְשַׁבְתִּי אֲנִי וָאֶרְאֶה\", 4.4 \"וְרָאִיתִי אֲנִי\", 4.7, 4.15 \"רָאִיתִי\"); closes \"כִּי־גַם־זֶה הֶבֶל וְרַעְיוֹן רוּחַ\" (4.16) before the change to command at 4.17.",
+   "speakers": "Qohelet in the first person; no addressee named.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet reports injustice, the shared death of man and beast, oppression, rivalry, solitary toil and the fickleness of popular favour, and weighs each.",
+     "basis": "stated",
+     "evidence": "3.16 \"שָׁמָּה הָרֶשַׁע\"; 4.1 \"וְאֵין לָהֶם מְנַחֵם\"; 4.16 \"גַם־זֶה הֶבֶל\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level (Eccl.3.18a with Gen 3.19 and Ps 49.13; Eccl.4.4a with Prov 6.10).",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S6",
+   "range": "4.17-5.6",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens with the first command \"שְׁמֹר רגליך ... כַּאֲשֶׁר תֵּלֵךְ אֶל־בֵּית הָאֱלֹהִים\" (4.17); closes \"כִּי אֶת־הָאֱלֹהִים יְרָא\" (5.6).",
+   "speakers": "Qohelet to a second-person singular hearer.",
+   "intent": {
+    "withinSection": {
+     "statement": "To govern the hearer's speech and vows before God by the fear of God.",
+     "basis": "stated",
+     "evidence": "5.1 \"כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ עַל־כֵּן יִהְיוּ דְבָרֶיךָ מְעַטִּים\"; 5.6 \"כִּי אֶת־הָאֱלֹהִים יְרָא\""
+    },
+    "towardFirstAudience": {
+     "statement": "The hearer is one who goes to the house of God, offers sacrifice and makes vows; the counsel assumes that practice.",
+     "basis": "stated",
+     "evidence": "4.17 \"אֶל־בֵּית הָאֱלֹהִים\", \"זָבַח\"; 5.3 \"נֶדֶר\""
+    },
+    "withinWhole": {
+     "statement": "5.3-4 restates the vow law of Deut 23.22-23 (recorded at Eccl.5.3a).",
+     "basis": "stated",
+     "evidence": "5.3 \"אַל־תְּאַחֵר לְשַׁלְּמוֹ\" / Deut 23.22 \"לֹא תְאַחֵר לְשַׁלְּמוֹ\""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S7",
+   "range": "5.7-6.9",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"אִם־עֹשֶׁק רָשׁ ... תִּרְאֶה בַמְּדִינָה\" (5.7); closes with the last occurrence of the refrain, \"גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ\" (6.9). Whether 5.7-8 belongs here or with 4.17-5.6 is uncertain (it keeps the second person of 4.17-5.6 but turns to wealth and the land, which 5.9 continues).",
+   "speakers": "Qohelet; second person in 5.7, first person (\"רָאִיתִי\") in 5.12, 5.17, 6.1.",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that wealth does not satisfy and may be lost or left unenjoyed, while the power to enjoy one's portion is God's gift.",
+     "basis": "stated",
+     "evidence": "5.9 \"אֹהֵב כֶּסֶף לֹא־יִשְׂבַּע כֶּסֶף\"; 5.18 \"זֹה מַתַּת אֱלֹהִים הִיא\"; 6.2 \"וְלֹא־יַשְׁלִיטֶנּוּ הָאֱלֹהִים לֶאֱכֹל מִמֶּנּוּ\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "5.14 shares the wording of Job 1.21 (recorded at Eccl.5.12a).",
+     "basis": "stated",
+     "evidence": "5.14 \"מִבֶּטֶן אִמּוֹ עָרוֹם יָשׁוּב\" / Job 1.21 \"עָרֹם יצתי ... מִבֶּטֶן אִמִּי וְעָרֹם אָשׁוּב\""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S8",
+   "range": "6.10-7.14",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"מַה־שֶּׁהָיָה כְּבָר נִקְרָא שְׁמוֹ\" (6.10) and the questions \"מִי־יוֹדֵעַ מַה־טּוֹב לָאָדָם\" and \"מַה־יִּהְיֶה אַחֲרָיו\" (6.12); closes \"שֶׁלֹּא יִמְצָא הָאָדָם אַחֲרָיו מְאוּמָה\" (7.14). A new report begins 7.15 \"אֶת־הַכֹּל רָאִיתִי\".",
+   "speakers": "Qohelet; sayings in the third person with second-person commands in 7.9-10, 7.13-14.",
+   "intent": {
+    "withinSection": {
+     "statement": "After asking who knows what is good for man, Qohelet sets out what is 'better' in a series of sayings and ends by stating that God made good and evil days alike so that man cannot find out what comes after him.",
+     "basis": "stated",
+     "evidence": "6.12 \"מִי־יוֹדֵעַ מַה־טּוֹב לָאָדָם\"; 7.1-11 \"טוֹב ... מִ\"; 7.14 \"עַל־דִּבְרַת שֶׁלֹּא יִמְצָא הָאָדָם אַחֲרָיו מְאוּמָה\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "6.12 shares הֶבֶל and the shadow image with Ps 144.4 and Ps 39.6-7 (observation at Eccl.6.10a).",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S9",
+   "range": "7.15-7.29",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"אֶת־הַכֹּל רָאִיתִי בִּימֵי הֶבְלִי\" (7.15); the search is marked by \"נִסִּיתִי בַחָכְמָה\" (7.23) and the repeated verb מצא (7.24-29); closes \"וְהֵמָּה בִקְשׁוּ חִשְּׁבֹנוֹת רַבִּים\" (7.29). 8.1 turns to the wise man and the king.",
+   "speakers": "Qohelet; the narrator interjects \"אָמְרָה קֹהֶלֶת\" (7.27); second-person counsel in 7.16-18, 7.21-22.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet weighs righteousness and wickedness and reports that his search by wisdom found wisdom far off and found only that God made man upright but men sought many devices.",
+     "basis": "stated",
+     "evidence": "7.23 \"וְהִיא רְחוֹקָה מִמֶּנִּי\"; 7.29 \"לְבַד רְאֵה־זֶה מָצָאתִי\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "7.20 shares the wording of 1 Kgs 8.46 (recorded at Eccl.7.19a).",
+     "basis": "stated",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S10",
+   "range": "8.1-8.17",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"מִי כְּהֶחָכָם וּמִי יוֹדֵעַ פֵּשֶׁר דָּבָר\" (8.1); closes \"וְגַם אִם־יֹאמַר הֶחָכָם לָדַעַת לֹא יוּכַל לִמְצֹא\" (8.17). 9.1 restarts with \"כִּי אֶת־כָּל־זֶה נָתַתִּי אֶל־לִבִּי\".",
+   "speakers": "Qohelet; second person in 8.2-3.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet counsels submission to the king and the fear of God, holds that it will be well with those who fear God while reporting that the righteous and the wicked are not dealt with by their deeds, commends joy, and concludes that even the wise cannot find out the work of God.",
+     "basis": "stated",
+     "evidence": "8.2 \"פִּי־מֶלֶךְ שְׁמוֹר\"; 8.12 \"יִהְיֶה־טּוֹב לְיִרְאֵי הָאֱלֹהִים\"; 8.14; 8.15 \"וְשִׁבַּחְתִּי אֲנִי אֶת־הַשִּׂמְחָה\"; 8.17"
+    },
+    "towardFirstAudience": {
+     "statement": "The hearer lives under a king whose word is power.",
+     "basis": "stated",
+     "evidence": "8.4 \"בַּאֲשֶׁר דְּבַר־מֶלֶךְ שִׁלְטוֹן\""
+    },
+    "withinWhole": {
+     "statement": "8.4 shares an expression with Job 9.12 (observation at Eccl.8.1a).",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S11",
+   "range": "9.1-9.10",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"כִּי אֶת־כָּל־זֶה נָתַתִּי אֶל־לִבִּי\" (9.1); closes \"בִּשְׁאוֹל אֲשֶׁר אַתָּה הֹלֵךְ שָׁמָּה\" (9.10) with a paragraph mark {ס}; 9.11 opens \"שַׁבְתִּי וְרָאֹה\".",
+   "speakers": "Qohelet; second person from 9.7.",
+   "intent": {
+    "withinSection": {
+     "statement": "Because one fate comes to all and the dead have no portion, Qohelet commands the living to eat, drink, enjoy life with the wife he loves and work with all his might.",
+     "basis": "stated",
+     "evidence": "9.2 \"מִקְרֶה אֶחָד\"; 9.6 \"וְחֵלֶק אֵין־לָהֶם עוֹד\"; 9.7 \"לֵךְ אֱכֹל בְּשִׂמְחָה\"; 9.10 \"כִּי אֵין מַעֲשֶׂה ... בִּשְׁאוֹל\""
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the frame.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "No relation shown by the wording is recorded at this level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S12",
+   "range": "9.11-10.20",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"שַׁבְתִּי וְרָאֹה תַחַת־הַשֶּׁמֶשׁ\" (9.11); closes \"יַגֵּיד דָּבָר\" (10.20) before the second-person counsels of 11.1.",
+   "speakers": "Qohelet; first person in 9.11-16, 10.5-7; sayings; second person in 10.4, 10.20.",
+   "intent": {
+    "withinSection": {
+     "statement": "Qohelet shows that time and chance govern outcomes and that wisdom, though better than strength, is easily despised and spoiled by folly, and gives counsel on rulers and speech.",
+     "basis": "stated",
+     "evidence": "9.11 \"כִּי־עֵת וָפֶגַע יִקְרֶה אֶת־כֻּלָּם\"; 9.16 \"טוֹבָה חָכְמָה מִגְּבוּרָה\"; 10.1 \"יָקָר מֵחָכְמָה מִכָּבוֹד סִכְלוּת מְעָט\""
+    },
+    "towardFirstAudience": {
+     "statement": "The hearer lives among rulers, princes and the rich.",
+     "basis": "stated",
+     "evidence": "10.4, 10.16-17, 10.20"
+    },
+    "withinWhole": {
+     "statement": "Relations are recorded at passage level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S13",
+   "range": "9.11-9.18",
+   "parent": "Eccl.S12",
+   "boundaryWording": "Opens \"שַׁבְתִּי וְרָאֹה\" (9.11); closes \"וְחוֹטֶא אֶחָד יְאַבֵּד טוֹבָה הַרְבֵּה\" (9.18); 10.1 begins the sayings on folly.",
+   "speakers": "Qohelet in the first person (\"וְאָמַרְתִּי אָנִי\" 9.16).",
+   "intent": {
+    "withinSection": {
+     "statement": "Wisdom is better than might and weapons, yet it does not guarantee success and is not remembered or heeded.",
+     "basis": "stated",
+     "evidence": "9.15 \"וְאָדָם לֹא זָכַר\"; 9.16; 9.18"
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "No relation shown by the wording is recorded at this level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S14",
+   "range": "10.1-10.20",
+   "parent": "Eccl.S12",
+   "boundaryWording": "Opens \"זְבוּבֵי מָוֶת\" (10.1); closes \"יַגֵּיד דָּבָר\" (10.20).",
+   "speakers": "Qohelet; sayings with second-person counsel (10.4, 10.20) and a first-person report (10.5-7).",
+   "intent": {
+    "withinSection": {
+     "statement": "Sayings contrasting the wise and the fool in action, speech and government, with counsel to keep one's place before rulers and guard one's tongue.",
+     "basis": "stated",
+     "evidence": "10.2, 10.12, 10.16-17, 10.20"
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "Relations recorded at passage level (Prov 26.27 at Eccl.10.8a).",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S15",
+   "range": "11.1-11.6",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"שַׁלַּח לַחְמְךָ\" (11.1); closes \"וְאִם־שְׁנֵיהֶם כְּאֶחָד טוֹבִים\" (11.6); the repeated \"לֹא תֵדַע\" / \"אֵינְךָ יוֹדֵעַ\" (11.2, 11.5, 11.6) binds it.",
+   "speakers": "Qohelet to a second-person singular hearer.",
+   "intent": {
+    "withinSection": {
+     "statement": "Because the hearer does not know what will come or the work of God, he is to give and sow without waiting for certainty.",
+     "basis": "stated",
+     "evidence": "11.5 \"כָּכָה לֹא תֵדַע אֶת־מַעֲשֵׂה הָאֱלֹהִים\"; 11.6 \"בַּבֹּקֶר זְרַע אֶת־זַרְעֶךָ\""
+    },
+    "towardFirstAudience": {
+     "statement": "The images assume farming and trading life.",
+     "basis": "inferred",
+     "evidence": "11.1, 11.4, 11.6"
+    },
+    "withinWhole": {
+     "statement": "No relation shown by the wording is recorded at this level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S16",
+   "range": "11.7-12.7",
+   "parent": "Eccl.S1",
+   "boundaryWording": "Opens \"וּמָתוֹק הָאוֹר\" (11.7); closes \"וְהָרוּחַ תָּשׁוּב אֶל־הָאֱלֹהִים אֲשֶׁר נְתָנָהּ\" (12.7) before the closing motto 12.8.",
+   "speakers": "Qohelet; third person in 11.7-8, then to \"בָּחוּר\" (11.9) in the second person.",
+   "intent": {
+    "withinSection": {
+     "statement": "The young man is to rejoice in the light while he lives, knowing God's judgment, and remember his Creator before age and death.",
+     "basis": "stated",
+     "evidence": "11.9 \"וְדָע כִּי עַל־כָּל־אֵלֶּה יְבִיאֲךָ הָאֱלֹהִים בַּמִּשְׁפָּט\"; 12.1 \"וּזְכֹר אֶת־בּוֹרְאֶיךָ\""
+    },
+    "towardFirstAudience": {
+     "statement": "Addressed to a young man.",
+     "basis": "stated",
+     "evidence": "11.9 \"שְׂמַח בָּחוּר בְּיַלְדוּתֶיךָ\""
+    },
+    "withinWhole": {
+     "statement": "12.7 answers Gen 3.19 and Gen 2.7 (recorded at Eccl.12.1b).",
+     "basis": "stated",
+     "evidence": "12.7 \"וְיָשֹׁב הֶעָפָר עַל־הָאָרֶץ\""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Eccl.S17",
+   "range": "12.9-12.14",
+   "parent": null,
+   "boundaryWording": "Opens \"וְיֹתֵר שֶׁהָיָה קֹהֶלֶת חָכָם\" (12.9), the narrator speaking of Qohelet in the third person after the closing motto; ends the book.",
+   "speakers": "The narrator, addressing \"בְּנִי\" (12.12).",
+   "intent": {
+    "withinSection": {
+     "statement": "The narrator commends Qohelet's work as true and given by one shepherd, warns against endless books, and gives the end of the matter: fear God and keep his commandments, for God will judge every deed.",
+     "basis": "stated",
+     "evidence": "12.10 \"וְכָתוּב יֹשֶׁר דִּבְרֵי אֱמֶת\"; 12.11 \"נִתְּנוּ מֵרֹעֶה אֶחָד\"; 12.13-14"
+    },
+    "towardFirstAudience": {
+     "statement": "Addressed to a 'son' under instruction.",
+     "basis": "stated",
+     "evidence": "12.12 \"בְּנִי\""
+    },
+    "withinWhole": {
+     "statement": "12.13 joins fearing God and keeping his commandments in the order of Deut 13.5 (recorded at Eccl.12.13a).",
+     "basis": "stated",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Eccl.1.2a",
+    "Eccl.12.8a"
+   ],
+   "points": [
+    {
+     "ref": "1.2",
+     "wording": "הֲבֵל הֲבָלִים אָמַר קֹהֶלֶת"
+    },
+    {
+     "ref": "1.2",
+     "wording": "הַכֹּל הָבֶל"
+    },
+    {
+     "ref": "12.8",
+     "wording": "הֲבֵל הֲבָלִים אָמַר הַקּוֹהֶלֶת הַכֹּל הָבֶל"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "note": "'striving after (or desire of) wind' joined to הֶבֶל",
+   "passages": [
+    "Eccl.1.12a",
+    "Eccl.1.16a",
+    "Eccl.2.1b",
+    "Eccl.2.12b",
+    "Eccl.2.24a",
+    "Eccl.4.4a",
+    "Eccl.4.13a",
+    "Eccl.6.7a"
+   ],
+   "points": [
+    {
+     "ref": "1.14",
+     "wording": "הַכֹּל הֶבֶל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "1.17",
+     "wording": "רַעְיוֹן רוּחַ"
+    },
+    {
+     "ref": "2.11",
+     "wording": "הַכֹּל הֶבֶל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "2.17",
+     "wording": "כִּי־הַכֹּל הֶבֶל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "2.26",
+     "wording": "גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "4.4",
+     "wording": "גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "4.6",
+     "wording": "עָמָל וּרְעוּת רוּחַ"
+    },
+    {
+     "ref": "4.16",
+     "wording": "כִּי־גַם־זֶה הֶבֶל וְרַעְיוֹן רוּחַ"
+    },
+    {
+     "ref": "6.9",
+     "wording": "גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "note": "nothing better than to eat, drink and rejoice, tied to God's giving",
+   "passages": [
+    "Eccl.2.24a",
+    "Eccl.3.12a",
+    "Eccl.3.22a",
+    "Eccl.5.17a",
+    "Eccl.8.14a",
+    "Eccl.9.7a"
+   ],
+   "points": [
+    {
+     "ref": "2.24",
+     "wording": "אֵין־טוֹב בָּאָדָם שֶׁיֹּאכַל וְשָׁתָה"
+    },
+    {
+     "ref": "2.24",
+     "wording": "מִיַּד הָאֱלֹהִים הִיא"
+    },
+    {
+     "ref": "3.12",
+     "wording": "אֵין טוֹב בָּם כִּי אִם־לִשְׂמוֹחַ"
+    },
+    {
+     "ref": "3.13",
+     "wording": "שֶׁיֹּאכַל וְשָׁתָה וְרָאָה טוֹב בְּכָל־עֲמָלוֹ מַתַּת אֱלֹהִים הִיא"
+    },
+    {
+     "ref": "3.22",
+     "wording": "אֵין טוֹב מֵאֲשֶׁר יִשְׂמַח הָאָדָם בְּמַעֲשָׂיו כִּי־הוּא חֶלְקוֹ"
+    },
+    {
+     "ref": "5.17",
+     "wording": "טוֹב אֲשֶׁר־יָפֶה לֶאֶכוֹל־וְלִשְׁתּוֹת"
+    },
+    {
+     "ref": "8.15",
+     "wording": "אֵין־טוֹב לָאָדָם תַּחַת הַשֶּׁמֶשׁ כִּי אִם־לֶאֱכוֹל וְלִשְׁתּוֹת וְלִשְׂמוֹחַ"
+    },
+    {
+     "ref": "9.7",
+     "wording": "לֵךְ אֱכֹל בְּשִׂמְחָה לַחְמֶךָ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "note": "no one can tell man what will be after him",
+   "passages": [
+    "Eccl.3.22a",
+    "Eccl.6.10a",
+    "Eccl.8.5a",
+    "Eccl.10.12a"
+   ],
+   "points": [
+    {
+     "ref": "3.22",
+     "wording": "כִּי מִי יְבִיאֶנּוּ לִרְאוֹת בְּמֶה שֶׁיִּהְיֶה אַחֲרָיו"
+    },
+    {
+     "ref": "6.12",
+     "wording": "מִי־יַגִּיד לָאָדָם מַה־יִּהְיֶה אַחֲרָיו"
+    },
+    {
+     "ref": "8.7",
+     "wording": "כִּי־אֵינֶנּוּ יֹדֵעַ מַה־שֶּׁיִּהְיֶה"
+    },
+    {
+     "ref": "10.14",
+     "wording": "וַאֲשֶׁר יִהְיֶה מֵאַחֲרָיו מִי יַגִּיד לוֹ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "note": "one fate befalls all",
+   "passages": [
+    "Eccl.2.12b",
+    "Eccl.3.18a",
+    "Eccl.9.1a"
+   ],
+   "points": [
+    {
+     "ref": "2.14",
+     "wording": "שֶׁמִּקְרֶה אֶחָד יִקְרֶה אֶת־כֻּלָּם"
+    },
+    {
+     "ref": "3.19",
+     "wording": "וּמִקְרֶה אֶחָד לָהֶם"
+    },
+    {
+     "ref": "9.2",
+     "wording": "מִקְרֶה אֶחָד לַצַּדִּיק וְלָרָשָׁע"
+    },
+    {
+     "ref": "9.3",
+     "wording": "כִּי־מִקְרֶה אֶחָד לַכֹּל"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "note": "the question of gain",
+   "passages": [
+    "Eccl.1.3a",
+    "Eccl.3.9a",
+    "Eccl.5.12a"
+   ],
+   "points": [
+    {
+     "ref": "1.3",
+     "wording": "מַה־יִּתְרוֹן לָאָדָם בְּכָל־עֲמָלוֹ"
+    },
+    {
+     "ref": "3.9",
+     "wording": "מַה־יִּתְרוֹן הָעוֹשֶׂה בַּאֲשֶׁר הוּא עָמֵל"
+    },
+    {
+     "ref": "5.15",
+     "wording": "וּמַה־יִּתְרוֹן לוֹ שֶׁיַּעֲמֹל לָרוּחַ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "repetition of the saying on the crooked that cannot be straightened",
+   "passages": [
+    "Eccl.1.12a",
+    "Eccl.7.13a"
+   ],
+   "points": [
+    {
+     "ref": "1.15",
+     "wording": "מְעֻוָּת לֹא־יוּכַל לִתְקֹן"
+    },
+    {
+     "ref": "7.13",
+     "wording": "כִּי מִי יוּכַל לְתַקֵּן אֵת אֲשֶׁר עִוְּתוֹ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "repetition: what has been is what will be",
+   "passages": [
+    "Eccl.1.9a",
+    "Eccl.3.14a",
+    "Eccl.6.10a"
+   ],
+   "points": [
+    {
+     "ref": "1.9",
+     "wording": "מַה־שֶּׁהָיָה הוּא שֶׁיִּהְיֶה"
+    },
+    {
+     "ref": "3.15",
+     "wording": "מַה־שֶּׁהָיָה כְּבָר הוּא"
+    },
+    {
+     "ref": "6.10",
+     "wording": "מַה־שֶּׁהָיָה כְּבָר נִקְרָא שְׁמוֹ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "repetition: dust returns",
+   "passages": [
+    "Eccl.3.18a",
+    "Eccl.12.1b"
+   ],
+   "points": [
+    {
+     "ref": "3.20",
+     "wording": "הַכֹּל הָיָה מִן־הֶעָפָר וְהַכֹּל שָׁב אֶל־הֶעָפָר"
+    },
+    {
+     "ref": "12.7",
+     "wording": "וְיָשֹׁב הֶעָפָר עַל־הָאָרֶץ כְּשֶׁהָיָה"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "note": "repetition: God brings into judgment",
+   "passages": [
+    "Eccl.3.16a",
+    "Eccl.11.9a",
+    "Eccl.12.13a"
+   ],
+   "points": [
+    {
+     "ref": "3.17",
+     "wording": "יִשְׁפֹּט הָאֱלֹהִים"
+    },
+    {
+     "ref": "11.9",
+     "wording": "יְבִיאֲךָ הָאֱלֹהִים בַּמִּשְׁפָּט"
+    },
+    {
+     "ref": "12.14",
+     "wording": "הָאֱלֹהִים יָבִא בְמִשְׁפָּט"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "note": "dreams and many words enclose the vow counsel",
+   "passages": [
+    "Eccl.4.17a",
+    "Eccl.5.3a"
+   ],
+   "points": [
+    {
+     "ref": "5.2",
+     "wording": "כִּי בָּא הַחֲלוֹם בְּרֹב עִנְיָן וְקוֹל כְּסִיל בְּרֹב דְּבָרִים"
+    },
+    {
+     "ref": "5.6",
+     "wording": "כִּי בְרֹב חֲלֹמוֹת וַהֲבָלִים וּדְבָרִים הַרְבֵּה"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "inclusio",
+   "note": "what comes after him: the question of 6.12 and the statement of 7.14 frame the 'better' sayings",
+   "passages": [
+    "Eccl.6.10a",
+    "Eccl.7.13a"
+   ],
+   "points": [
+    {
+     "ref": "6.12",
+     "wording": "מִי־יַגִּיד לָאָדָם מַה־יִּהְיֶה אַחֲרָיו"
+    },
+    {
+     "ref": "7.14",
+     "wording": "שֶׁלֹּא יִמְצָא הָאָדָם אַחֲרָיו מְאוּמָה"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "inclusio",
+   "note": "the wise man's knowing opens and closes chapter 8",
+   "passages": [
+    "Eccl.8.1a",
+    "Eccl.8.16a"
+   ],
+   "points": [
+    {
+     "ref": "8.1",
+     "wording": "מִי כְּהֶחָכָם וּמִי יוֹדֵעַ"
+    },
+    {
+     "ref": "8.17",
+     "wording": "וְגַם אִם־יֹאמַר הֶחָכָם לָדַעַת לֹא יוּכַל לִמְצֹא"
+    }
+   ],
+   "status": "observation"
+  }
+ ]
+}

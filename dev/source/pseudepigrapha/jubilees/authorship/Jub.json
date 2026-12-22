@@ -1,0 +1,773 @@
+{
+ "book": "Jub",
+ "name": "Jubilees",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Jub 1:1-4",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/1.htm",
+   "states": "In the first year of the exodus, third month, sixteenth day, God told Moses, 'Come up to Me on the Mount, and I will give thee two tables of stone of the law and of the commandment'; Moses was on the Mount forty days and forty nights, and God taught him the earlier and later history of the division of all the days (Charles 1913).",
+   "bearing": "The book sets its own revelation at Sinai and names Moses as recipient."
+  },
+  {
+   "ref": "Jub 1:5-6",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/1.htm",
+   "states": "God tells Moses to write in a book all the words, so that their generations may see that He has not forsaken them.",
+   "bearing": "Stated purpose: for later generations of Israel."
+  },
+  {
+   "ref": "Jub 1:25 (project key 1.25)",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/1.htm",
+   "states": "God to Moses: 'And do thou write down for thyself all these words which I declare unto thee on this mountain, the first and the last ...' (project English text).",
+   "bearing": "Moses is commanded to write; relevant to the record's 'who writes' conflict."
+  },
+  {
+   "ref": "Jub 1:27-29 (Charles numbering; project keys 1.26-1.28)",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/1.htm",
+   "states": "God tells the angel of the presence, 'Write for Moses from the beginning of creation till My sanctuary has been built among them for all eternity'; the angel of the presence who went before the camp of Israel took the tables of the divisions of the years.",
+   "bearing": "Two-tier transmission: God commands, the angel writes/dictates, Moses receives."
+  },
+  {
+   "ref": "Jub 2:1",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+   "states": "The angel of the presence spake to Moses according to the word of the Lord, saying: Write the complete history of the creation.",
+   "bearing": "From ch. 2 the narrator is the angel addressing Moses."
+  },
+  {
+   "ref": "Jub 23:32; 50:13",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+   "states": "'Moses, write down these words; for thus are they written ... on the heavenly tablets'; 'as it is written in the tablets ... herewith is completed the account of the division of the days'.",
+   "bearing": "Claims of heavenly-tablet authority; colophon-like closing at 50:13."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Gen 1:1-Exod 24:18",
+   "link": "https://www.biblegateway.com/passage/?search=Exodus+24%3A18&version=NASB",
+   "states": "Moses on the mountain forty days and forty nights (Exod 24:18).",
+   "bearing": "Jubilees retells Genesis-Exodus and sets itself at Exod 24. Its relation is retelling, not citation of Jubilees by the canon."
+  },
+  {
+   "ref": "Acts 7:53; Gal 3:19; Heb 2:2",
+   "link": "https://www.biblegateway.com/passage/?search=Galatians+3%3A19&version=NASB",
+   "states": "The law was ordained through angels.",
+   "bearing": "A motif shared with Jubilees' angelic mediation; no citation of Jubilees. Allusion is not established."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Damascus Document (CD) 16:2-4",
+   "tier": 2,
+   "date": "Qumran copies 1st c. BC; Cairo Genizah copy medieval (reported)",
+   "states": "The exact times of Israel's blindness 'is set out precisely in the Book of the Divisions of the Times according to their Jubilees and their Weeks.'",
+   "direct_or_inference": "Direct citation of a book by a title matching Jubilees' self-description; identification with Jubilees is strong inference. Line numbering differs between editions (the fetched page places it at line 2).",
+   "link": "https://learnofchrist.com/ancient-writings/damascus-document/16",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Qumran Hebrew manuscripts of Jubilees (e.g. 4Q216)",
+   "tier": 2,
+   "date": "oldest copy reported late 2nd c. BC",
+   "states": "About fourteen to fifteen Hebrew copies of Jubilees reported from Qumran caves 1, 2, 3, 4 and 11; 4Q216 preserves Jub 1-2.",
+   "direct_or_inference": "Direct manuscript evidence (reported); not opened this pass.",
+   "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+   "verified": "fetched; reference article (the existing mfopen link redirects to an unreadable JavaScript page)"
+  },
+  {
+   "witness": "Ethiopic (Ge'ez) manuscripts of Jubilees",
+   "tier": 2,
+   "date": "15th-16th centuries AD (four complete Ge'ez texts, per reference article); translation into Ge'ez before the 6th century",
+   "states": "The only complete text (as stated in the record's scholarship); manuscripts not identified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+   "verified": "fetched; reference article",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Latin palimpsest and Greek fragments of Jubilees",
+   "tier": 2,
+   "date": "Latin palimpsest copied in the 5th century AD (Milan, Biblioteca Ambrosiana, Cod. C 73 inf.), erased and overwritten in the 8th century; Greek fragments not established",
+   "states": "Named in the record's scholarship; not opened or identified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://palimpsest.stmarytx.edu/aboutjubpal.html",
+   "verified": "fetched; project page of the Jubilees Palimpsest Project (St Mary's University)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Jerome, Letter 78 to Fabiola ('Little Genesis', Leptogenesis)",
+   "tier": 5,
+   "date": "c. AD 400 (post-AD 300 reception)",
+   "states": "Reported by the auditor to cite the book as 'Little Genesis'. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://romanletters.org/letters/jerome/78/",
+   "verified": "fetched; English translation with Latin text",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Epiphanius, Panarion (cites Jubilees repeatedly; the specific section 39.6 is reported but not confirmed)",
+   "tier": 5,
+   "date": "c. AD 375 (post-AD 300 reception)",
+   "states": "Reported by the auditor to cite the book. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.cambridge.org/core/journals/church-history/article/from-jewish-apocrypha-to-christian-tradition-citations-of-jubilees-in-epiphaniuss-panarion/67C96456FC25D3BDD567406F31D758C0",
+   "verified": "fetched; journal abstract (Anne Kreps, Church History 87.2, 2018, 345-370)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Qumran 4Q228",
+   "tier": 2,
+   "date": "date not verified",
+   "states": "Reported by the auditor as a further Qumran text citing or depending on Jubilees. Not verified in this pass.",
+   "direct_or_inference": "Inference, if verified",
+   "link": "https://orion-bibliography.huji.ac.il/node/67867",
+   "verified": "fetched; Orion Center bibliography record of the critical edition",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Written in Hebrew by an anonymous priestly-oriented Jewish author, c. 170-140 BC in VanderKam's ABD article (opened: 'probably between about 170 and 140 BCE', no later than c. 150-140 on the Qumran evidence); other proposals within the 2nd century BC; complete only in Ge'ez (Ethiopic), with Latin and Greek fragments and Qumran Hebrew copies.",
+   "holders": "J. C. VanderKam (Anchor Bible Dictionary 'Jubilees, Book of', 1992; Hermeneia commentary 2018); G. W. E. Nickelsburg; O. S. Wintermute in J. H. Charlesworth (ed.), OTP vol. 2. Per-scholar specifics not verified this pass.",
+   "basis": "Qumran palaeography; allusions to Maccabean events; dependence on Enochic booklets; calendar polemic.",
+   "tier": 6,
+   "link": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york_1992/",
+   "verified": "fetched"
+  },
+  {
+   "position": "4Q216 and the state of Jubilees at Qumran.",
+   "holders": "Matthew P. Monger, '4Q216 and the State of Jubilees at Qumran', Revue de Qumrân 26/4 (no. 104, 2014) 595-612",
+   "basis": "Manuscript study",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/68710",
+   "verified": "fetched; Orion bibliography catalogue entry with abstract (the existing mfopen PDF link redirects to a JavaScript-only archive page that could not be read)"
+  },
+  {
+   "position": "Jubilees was written between 109 and 105 BC (within a wider range from c. 153 BC to Hyrcanus' breach with the Pharisees), by a Pharisaic supporter of the Maccabean priesthood.",
+   "holders": "R. H. Charles, introduction to The Book of Jubilees (1902/1913), section 9 (CCEL)",
+   "basis": "Levi called 'priest of the Most High God', a Maccabean title (not before Jonathan's high priesthood); Pharisaic outlook before the Pharisees' breach with Hyrcanus; the destruction of Shechem read as Hyrcanus' destruction of Samaria; Hyrcanus' conquest of Edom.",
+   "tier": 6,
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Self-presentation: revelation to Moses on Sinai through the angel of the presence (1:1-2:1) vs scholarship's 2nd-century BC anonymous composition. Recorded without harmonizing.",
+  "Jubilees' 364-day calendar and its chronology by jubilees differ from the calendar implied elsewhere; and it narrates differently from Genesis-Exodus in many details. Not catalogued in this pass.",
+  "Who writes: 1:25 (project 1.25) and 23:32 have Moses write; 1:27 (Charles numbering; project 1.26) has the angel write for Moses; 50:6, 13 have the angel state that he wrote for Moses. Recorded as the text gives it."
+ ],
+ "author": {
+  "summary": "Self-presented as revelation to Moses on Sinai, written/dictated by the angel of the presence (1:1-2:1); actual author anonymous (scholarship).",
+  "detail": "The book presents God commanding the angel of the presence to write for Moses (1:27, Charles numbering; project key 1.26) and the angel telling Moses to write (2:1; 23:32). The Damascus Document cites a 'Book of the Divisions of the Times according to their Jubilees and their Weeks' as authoritative, without naming an author. Scholarship attributes the composition to an anonymous Jewish author of the 2nd century BC."
+ },
+ "composition_date": {
+  "summary": "Scholarship: c. 170-140 BC (VanderKam, ABD 1992); latest bound from Qumran copies (late 2nd c. BC) and CD citation. Charles: 109-105 BC.",
+  "detail": "No date in the text beyond its Sinai setting. The oldest Qumran copy (reported late 2nd c. BC) and CD's citation give a latest-possible date. VanderKam's Anchor Bible Dictionary article (1992; opened in the verification pass) dates the book 'probably between about 170 and 140 BCE', with the Qumran evidence implying no later than c. 150-140 BCE; a narrower c. 160-150 BC attributed to his later work is reported, not verified. R. H. Charles (introduction, section 9; fetched in this pass) dates the book between 109 and 105 BC."
+ },
+ "original_audience": {
+  "summary": "Self-stated: Israel's future generations (1:5-6); within the frame, Moses. Historical first audience: Judean Jews of the 2nd c. BC, including the circles that copied it at Qumran (inference).",
+  "detail": "The book is addressed to Moses and, through him, to the generations of Israel, so that they may see God has not forsaken them (1:5-6). Its preservation at Qumran and its citation in CD show it was authoritative for that community; the first audience beyond that is inferred.",
+  "basis": "direct: 1:5-6; 1:27; 2:1; witness: CD 16; inference for historical audience"
+ },
+ "purpose_then": {
+  "summary": "Stated: that later generations see God has not forsaken them and recognize His righteousness (1:5-6); to set out 'the division of the days' (1:4; 50:13).",
+  "detail": "The book declares it records the division of the days of the law and testimony (1:4), written so that Israel's generations may know God's faithfulness despite their covenant breaking (1:5-6), and gives laws (e.g. sabbath, 50:6-13) as written on heavenly tablets."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; Jubilees retells Genesis-Exodus and is cited at Qumran (CD 16), not in the canon.",
+  "detail": "No canonical book cites Jubilees. It is a retelling of Gen 1-Exod 24 framed at Sinai. Within the expanded corpus it testifies to Enoch's writings (4:17-23). The Ethiopian Orthodox Church includes it in its canon (reception; citable source not verified this pass)."
+ },
+ "certainty": [
+  {
+   "claim": "The book frames itself as Sinai revelation via the angel of the presence.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "CD 16 cites Jubilees.",
+   "tiers": "material evidence",
+   "direct_or_inference": "Strong inference from title",
+   "confidence": "High"
+  },
+  {
+   "claim": "Composition c. 170-140 BC (VanderKam, ABD 1992)",
+   "tiers": "material evidence, modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Mosaic or angelic authorship.",
+   "tiers": "scripture vs modern critical scholarship",
+   "direct_or_inference": "Self-claim vs scholarship",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Verify the palaeographic date and contents of 4Q216 and the count of Qumran copies.",
+  "Verify CD 16:3-4 line numbering and Hebrew wording in a critical edition.",
+  "Verify Ethiopian Orthodox canon listing with a citable source.",
+  "Verify the auditor-reported witnesses: the Ethiopic manuscripts, the Latin palimpsest and Greek fragments, Jerome's Letter 78 ('Little Genesis'), Epiphanius' Panarion 39.6 and 4Q228.",
+  "Name the holders of other dating proposals (e.g. pre-Maccabean) and record each as a position; note that Charles' 109-105 BC sits close to or after the reported date of the oldest Qumran copy (to be verified)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -1446,
+   "to": -1200,
+   "basis": "Frame: Sinai in the first year of the exodus (1:1); narrated content from creation to Sinai. Absolute exodus date depends on chronology.",
+   "positions": [
+    {
+     "label": "Sinai frame, exodus date by 1 Kgs 6:1 read literally",
+     "from": -1446,
+     "to": -1446,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "Sinai frame, 13th-c. BC exodus (critical scholarship; prior knowledge, unverified; holders to be named, cf. the project's Exodus record)",
+     "from": -1300,
+     "to": -1200,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": -100,
+   "basis": "Positions: VanderKam (c. 170-140 BC, ABD 1992), Charles (109-105 BC), and the oldest Qumran copy as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Other proposals within the 2nd century BC are reported but their holders are not yet named.",
+   "positions": [
+    {
+     "label": "J. C. VanderKam, Anchor Bible Dictionary (1992): 'probably between about 170 and 140 BCE' (opened); his later dating c. 160-150 BC is reported, not verified",
+     "from": -170,
+     "to": -140,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "R. H. Charles: 109-105 BC (introduction, section 9; fetched)",
+     "from": -109,
+     "to": -105,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest attestation, oldest Qumran copy, late 2nd c. BC (reported, not verified); no lower bound",
+     "from": null,
+     "to": -100,
+     "tiers": "material evidence"
+    }
+   ]
+  },
+  "read": {
+   "from": -160,
+   "to": -105,
+   "basis": "First readers inferred from the composition positions. The Qumran copies are attestation, not reception, and are recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Judean readers including Qumran circles (analyst's reckoning, mirroring the composition positions of VanderKam and Charles)",
+     "from": -160,
+     "to": -105,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": -100,
+   "witness": "oldest Qumran copy of Jubilees, late 2nd c. BC (reported, not verified)"
+  }
+ },
+ "books_json": {
+  "author": "Self-presented: angel of the presence dictating to Moses at Sinai (1:27-2:1); actual author anonymous",
+  "certainty": "Self-claim contested; c. 170-140 BC (VanderKam) or 109-105 BC (Charles); not established",
+  "basis": "Jub 1:1-4, 1:25-2:1 frame the book as Sinai revelation via the angel of the presence. CD 16 cites 'the Book of the Divisions of the Times according to their Jubilees and their Weeks'. Hebrew copies at Qumran (4Q216 etc.). VanderKam: c. 170-140 BC; Charles: 109-105 BC.",
+  "audience": "Self-stated: Israel's later generations (1:5-6), through Moses",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Damascus Document (CD) 16:2-4 (Qumran copies 1st c. BC; Cairo Genizah copy medieval (reported)). Source type: material evidence. The exact times of Israel's blindness 'is set out precisely in the Book of the Divisions of the Times according to their Jubilees and their Weeks.' Evidence: Direct citation of a book by a title matching Jubilees' self-description; identification with Jubilees is strong inference. Line numbering differs between editions (the fetched page places it at line 2)..",
+    "link": "https://learnofchrist.com/ancient-writings/damascus-document/16",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Qumran Hebrew manuscripts of Jubilees (e.g. 4Q216) (oldest copy reported late 2nd c. BC). Source type: material evidence. About fourteen to fifteen Hebrew copies of Jubilees reported from Qumran caves 1, 2, 3, 4 and 11; 4Q216 preserves Jub 1-2. Evidence: Direct manuscript evidence (reported); not opened this pass..",
+    "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+    "verified": "fetched; reference article (the existing mfopen link redirects to an unreadable JavaScript page)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Ethiopic (Ge'ez) manuscripts of Jubilees (15th-16th centuries AD (four complete Ge'ez texts, per reference article); translation into Ge'ez before the 6th century). Source type: material evidence. The only complete text (as stated in the record's scholarship); manuscripts not identified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Latin palimpsest and Greek fragments of Jubilees (Latin palimpsest copied in the 5th century AD (Milan, Biblioteca Ambrosiana, Cod. C 73 inf.), erased and overwritten in the 8th century; Greek fragments not established). Source type: material evidence. Named in the record's scholarship; not opened or identified in this pass. Evidence: Not established.",
+    "link": "https://palimpsest.stmarytx.edu/aboutjubpal.html",
+    "verified": "fetched; project page of the Jubilees Palimpsest Project (St Mary's University)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Letter 78 to Fabiola ('Little Genesis', Leptogenesis) (c. AD 400 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to cite the book as 'Little Genesis'. Not verified in this pass. Evidence: Not established.",
+    "link": "https://romanletters.org/letters/jerome/78/",
+    "verified": "fetched; English translation with Latin text"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Epiphanius, Panarion (cites Jubilees repeatedly; the specific section 39.6 is reported but not confirmed) (c. AD 375 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to cite the book. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.cambridge.org/core/journals/church-history/article/from-jewish-apocrypha-to-christian-tradition-citations-of-jubilees-in-epiphaniuss-panarion/67C96456FC25D3BDD567406F31D758C0",
+    "verified": "fetched; journal abstract (Anne Kreps, Church History 87.2, 2018, 345-370)"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Qumran 4Q228 (date not verified). Source type: material evidence. Reported by the auditor as a further Qumran text citing or depending on Jubilees. Not verified in this pass. Evidence: Inference, if verified.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67867",
+    "verified": "fetched; Orion Center bibliography record of the critical edition"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Written in Hebrew by an anonymous priestly-oriented Jewish author, c. 170-140 BC in VanderKam's ABD article (opened: 'probably between about 170 and 140 BCE', no later than c. 150-140 on the Qumran … Held by: J. C. VanderKam (Anchor Bible Dictionary 'Jubilees, Book of', 1992; Hermeneia commentary 2018); G. W. E. Nickelsburg; O. S. Wintermute in J. H. …. Basis: Qumran palaeography; allusions to Maccabean events; dependence on Enochic booklets; calendar polemic.",
+    "link": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york_1992/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 4Q216 and the state of Jubilees at Qumran. Held by: Matthew P. Monger, '4Q216 and the State of Jubilees at Qumran', Revue de Qumrân 26/4 (no. 104, 2014) 595-612. Basis: Manuscript study",
+    "link": "https://orion-bibliography.huji.ac.il/node/68710",
+    "verified": "fetched; Orion bibliography catalogue entry with abstract (the existing mfopen PDF link redirects to a JavaScript-only archive page that could not be read)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Jubilees was written between 109 and 105 BC (within a wider range from c. 153 BC to Hyrcanus' breach with the Pharisees), by a Pharisaic supporter of the Maccabean priesthood. Held by: R. H. Charles, introduction to The Book of Jubilees (1902/1913), section 9 (CCEL). Basis: Levi called 'priest of the Most High God', a Maccabean title (not before Jonathan's high priesthood); Pharisaic outlook before the Pharisees' breach with Hyrcanus; the destruction of Shechem read as …",
+    "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book frames itself as Sinai revelation via the angel of the presence.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "CD 16 cites Jubilees.: confidence High; Strong inference from title; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Composition c. 170-140 BC (VanderKam, ABD 1992): confidence Moderate; Inference; supported by material evidence, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Mosaic or angelic authorship.: confidence Contested; Self-claim vs scholarship; supported by scripture vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Frame: Sinai in the first year of the exodus (1:1); narrated content from creation to Sinai. Absolute exodus date depends on chronology. Positions: Sinai frame, exodus date by 1 Kgs 6:1 read literally (c. 1446 BC; scripture, modern critical scholarship); Sinai frame, 13th-c. BC exodus (critical scholarship; prior knowledge, unverified; holders to be named, cf. the project's Exodus record) (1300–1200 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Positions: VanderKam (c. 170-140 BC, ABD 1992), Charles (109-105 BC), and the oldest Qumran copy as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Other proposals within the 2nd century BC are reported but their holders are not yet named. Positions: J. C. VanderKam, Anchor Bible Dictionary (1992): 'probably between about 170 and 140 BCE' (opened); his later dating c. 160-150 BC is reported, not verified (170–140 BC; modern critical scholarship); R. H. Charles: 109-105 BC (introduction, section 9; fetched) (109–105 BC; modern critical scholarship); upper bound: earliest attestation, oldest Qumran copy, late 2nd c. BC (reported, not verified); no lower bound (by 100 BC (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: First readers inferred from the composition positions. The Qumran copies are attestation, not reception, and are recorded under timeline.attested. Positions: Judean readers including Qumran circles (analyst's reckoning, mirroring the composition positions of VanderKam and Charles) (160–105 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:5-6; 1:27; 2:1; witness: CD 16; inference for historical audience",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 1446–1200 BC. Written: by 100 BC (earlier limit not established). First received: 160–105 BC."
+ },
+ "sources": [
+  {
+   "title": "Charles, Jubilees ch. 1 (CCEL)",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/1.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Charles, Jubilees index (CCEL)",
+   "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+   "verified": "search"
+  },
+  {
+   "title": "Damascus Document page 16 (learnofchrist)",
+   "link": "https://learnofchrist.com/ancient-writings/damascus-document/16",
+   "verified": "fetched"
+  },
+  {
+   "title": "VanderKam, 'Jubilees, Book of', ABD (cojs.org)",
+   "link": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york_1992/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Monger, 4Q216 (PDF)",
+   "link": "https://mfopen.mf.no/mf-xmlui/bitstream/handle/11250/2491963/Monger_4Q216Free.pdf?sequence=1",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "internal_testimony; author.detail; conflicts[2]",
+   "change": "Added project keys to Jub 1:27-29 (1.26-1.28); added Jub 1:25 (Moses commanded to write) to internal_testimony and to the conflict.",
+   "reason": "The project numbering is one less than Charles' printed numbering; 1:25 bears on the conflict."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added the Ethiopic manuscripts, Latin and Greek fragments, Jerome Ep. 78, Epiphanius Panarion 39.6 and 4Q228 as unverified entries.",
+   "reason": "Major ancient and material witnesses were missing; their content rests on the auditor's memory."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "scholarship; timeline.written",
+   "change": "Added R. H. Charles' dating (109-105 BC), verified at the CCEL introduction, as a scholarship entry and a written position; recomputed the envelope.",
+   "reason": "The lane rested on one scholar's date while the record reports a range of proposals."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "timeline.then.positions[1].label",
+   "change": "Marked the critical exodus-date position as prior knowledge with holders to be named.",
+   "reason": "No holder or source was given in the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3c, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lower bound set to null (the Qumran position is open below); read lane now mirrors the composition positions (-160 to -105), with the Qumran copies recorded under timeline.attested; holders named.",
+   "reason": "Attestation is not reception; a one-sided figure may not serve as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (10 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (J. C. VanderKam, 'Jubilees, Book of', Anchor Bible Dictionary 3, 1992, reproduced by COJS). Written in Hebrew (commonly accepted), probably by a priest, perhaps of the movement later called Essene; date 'probably between about 170 and 140 BCE', the Qumran evidence implying no later than c. 150-140 BCE; 'the entire text is preserved only in Ethiopic' (27 copies), a Latin palimpsest with over a quarter of the text, Greek lost except in citations. The record's 'c. 160-150 BC' is narrower than VanderKam's range in this article; corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[3]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (J. C. VanderKam, 'Jubilees, Book of', Anchor Bible Dictionary 3, 1992, reproduced by COJS). Written in Hebrew (commonly accepted), probably by a priest, perhaps of the movement later called Essene; date 'probably between about 170 and 140 BCE', the Qumran evidence implying no later than c. 150-140 BCE; 'the entire text is preserved only in Ethiopic' (27 copies), a Latin palimpsest with over a quarter of the text, Greek lost except in citations. The record's 'c. 160-150 BC' is narrower than VanderKam's range in this article; corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "timeline.written.positions[0]",
+   "change": "VanderKam position changed from -160/-150 ('not verified') to -170/-140, as stated in his ABD article (opened)",
+   "reason": "COJS reproduction of VanderKam, 'Jubilees, Book of', ABD 3 (1992): 'probably between about 170 and 140 BCE'. The lane envelope is unaffected (lower bound open; upper bound -100)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "composition_date, certainty[2], timeline.written.basis, books_json",
+   "change": "VanderKam's date aligned to his ABD article (c. 170-140 BC)",
+   "reason": "VanderKam, 'Jubilees, Book of', ABD 3 (1992), opened via COJS."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].link",
+   "change": "\"https://mfopen.mf.no/mf-xmlui/bitstream/handle/11250/2491963/Monger_4Q216Free.pdf?sequence=1\" -> \"https://en.wikipedia.org/wiki/Book_of_Jubilees\"",
+   "reason": "The article states that 'approximately fifteen scrolls of Jubilees were found in five caves at Qumran' and dates the oldest by handwriting to about 100 BC; it does not mention 4Q216, whose content (Jub 1-2) is supported only by Monger's catalogue entry listing Jub 1:27 and 2:17 as texts treated, and Monger argues that there were likely not fourteen complete manuscripts."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[1].verified",
+   "change": "\"search\" -> \"fetched; reference article (the existing mfopen link redirects to an unreadable JavaScript page)\"",
+   "reason": "The article states that 'approximately fifteen scrolls of Jubilees were found in five caves at Qumran' and dates the oldest by handwriting to about 100 BC; it does not mention 4Q216, whose content (Jub 1-2) is supported only by Monger's catalogue entry listing Jub 1:27 and 2:17 as texts treated, and Monger argues that there were likely not fourteen complete manuscripts."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Book_of_Jubilees\"",
+   "reason": "The reference article confirms that the Ethiopic is the only complete text and gives the date of the complete manuscripts; individual manuscripts are not identified on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; reference article\"",
+   "reason": "The reference article confirms that the Ethiopic is the only complete text and gives the date of the complete manuscripts; individual manuscripts are not identified on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].date",
+   "change": "\"dates not verified\" -> \"15th-16th centuries AD (four complete Ge'ez texts, per reference article); translation into Ge'ez before the 6th century\"",
+   "reason": "The article states there are 'four complete Ge'ez texts dating to the 15th and 16th centuries' and that no complete Hebrew, Greek or Latin version survives."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://palimpsest.stmarytx.edu/aboutjubpal.html\"",
+   "reason": "The page confirms and dates the Latin palimpsest; the Greek fragments remain unverified, and the reference article (Wikipedia) adds only that the Latin preserves about a quarter of the work."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"none\" -> \"fetched; project page of the Jubilees Palimpsest Project (St Mary's University)\"",
+   "reason": "The page confirms and dates the Latin palimpsest; the Greek fragments remain unverified, and the reference article (Wikipedia) adds only that the Latin preserves about a quarter of the work."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].date",
+   "change": "\"dates not verified\" -> \"Latin palimpsest copied in the 5th century AD (Milan, Biblioteca Ambrosiana, Cod. C 73 inf.), erased and overwritten in the 8th century; Greek fragments not established\"",
+   "reason": "The page states the Latin Jubilees and Testament of Moses 'were copied in the fifth century' and the parchment was erased in the eighth century, probably at Bobbio; it says nothing about Greek fragments."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://romanletters.org/letters/jerome/78/\"",
+   "reason": "At the eighteenth station (Ressa) Jerome cites 'the apocryphal book the Greeks call Leptē, that is, Little Genesis' (Latin 'a Graecis λεπτή, id est parua, Genesis appellatur'), and refers to it again at the twenty-fourth station; the page dates the letter c. AD 396, within the record's 'c. AD 400'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; English translation with Latin text\"",
+   "reason": "At the eighteenth station (Ressa) Jerome cites 'the apocryphal book the Greeks call Leptē, that is, Little Genesis' (Latin 'a Graecis λεπτή, id est parua, Genesis appellatur'), and refers to it again at the twenty-fourth station; the page dates the letter c. AD 396, within the record's 'c. AD 400'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].link",
+   "change": "null -> \"https://www.cambridge.org/core/journals/church-history/article/from-jewish-apocrypha-to-christian-tradition-citations-of-jubilees-in-epiphaniuss-panarion/67C96456FC25D3BDD567406F31D758C0\"",
+   "reason": "The article confirms that the Panarion cites Jubilees, but no fetched page confirms the passage number 39.6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].verified",
+   "change": "\"none\" -> \"fetched; journal abstract (Anne Kreps, Church History 87.2, 2018, 345-370)\"",
+   "reason": "The article confirms that the Panarion cites Jubilees, but no fetched page confirms the passage number 39.6."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].witness",
+   "change": "\"Epiphanius, Panarion 39.6\" -> \"Epiphanius, Panarion (cites Jubilees repeatedly; the specific section 39.6 is reported but not confirmed)\"",
+   "reason": "Kreps's abstract states that Epiphanius 'frequently cites Jubilees in his Panarion'; the page does not name 39.6, and the Greek text at 39.6.4 could not be opened (robots refusal)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "\"https://mfopen.mf.no/mf-xmlui/bitstream/handle/11250/2491963/Monger_4Q216Free.pdf?sequence=1\" -> \"https://orion-bibliography.huji.ac.il/node/68710\"",
+   "reason": "The catalogue confirms the article and its argument that 4Q216 calls into question the count of complete Qumran copies and the textual stability between the Hebrew and Ethiopic forms; the existing link should be replaced, since it now redirects to an unreadable page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Orion bibliography catalogue entry with abstract (the existing mfopen PDF link redirects to a JavaScript-only archive page that could not be read)\"",
+   "reason": "The catalogue confirms the article and its argument that 4Q216 calls into question the count of complete Qumran copies and the textual stability between the Hebrew and Ethiopic forms; the existing link should be replaced, since it now redirects to an unreadable page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"M. Monger\" -> \"Matthew P. Monger, '4Q216 and the State of Jubilees at Qumran', Revue de Qumrân 26/4 (no. 104, 2014) 595-612\"",
+   "reason": "Orion lists the article as Revue de Qumran 104 (26/4), 2014, pp. 595-612; abstract: 'there were likely not 14 complete manuscripts of Jubilees at Qumran'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://orion-bibliography.huji.ac.il/node/67867\"",
+   "reason": "The Orion record lists \"228. 4QText with a Citation of Jubilees\", ed. J. VanderKam and J. T. Milik, DJD 13 (Oxford: Clarendon, 1994), pp. 177-185, confirming 4Q228 as a Qumran text citing Jubilees; the manuscript date is not given on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; Orion Center bibliography record of the critical edition\"",
+   "reason": "The Orion record lists \"228. 4QText with a Citation of Jubilees\", ed. J. VanderKam and J. T. Milik, DJD 13 (Oxford: Clarendon, 1994), pp. 177-185, confirming 4Q228 as a Qumran text citing Jubilees; the manuscript date is not given on the page."
+  }
+ ],
+ "display": {
+  "author": "Self-presented as revelation to Moses on Sinai, written/dictated by the angel of the presence (1:1-2:1); actual author anonymous (scholarship).",
+  "audience": "Self-stated: Israel's future generations (1:5-6); within the frame, Moses. Historical first audience: Judean Jews of the 2nd c. BC, including the circles that copied it at Qumran (inference).",
+  "purpose": "Stated: that later generations see God has not forsaken them and recognize His righteousness (1:5-6); to set out 'the division of the days' (1:4; 50:13).",
+  "function": "The canon gives no explicit indication; Jubilees retells Genesis-Exodus and is cited at Qumran (CD 16), not in the canon.",
+  "dates": "Events: 1446–1200 BC. Written: by 100 BC (earlier limit not established). First received: 160–105 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Damascus Document (CD) 16:2-4 (Qumran copies 1st c. BC; Cairo Genizah copy medieval (reported)). Source type: material evidence. The exact times of Israel's blindness 'is set out precisely in the Book of the Divisions of the Times according to their Jubilees and their Weeks.' Evidence: Direct citation of a book by a title matching Jubilees' self-description; identification with Jubilees is strong inference. Line numbering differs between editions (the fetched page places it at line 2)..",
+    "link": "https://learnofchrist.com/ancient-writings/damascus-document/16",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Qumran Hebrew manuscripts of Jubilees (e.g. 4Q216) (oldest copy reported late 2nd c. BC). Source type: material evidence. About fourteen to fifteen Hebrew copies of Jubilees reported from Qumran caves 1, 2, 3, 4 and 11; 4Q216 preserves Jub 1-2. Evidence: Direct manuscript evidence (reported); not opened this pass..",
+    "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+    "verified": "fetched; reference article (the existing mfopen link redirects to an unreadable JavaScript page)"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Ethiopic (Ge'ez) manuscripts of Jubilees (15th-16th centuries AD (four complete Ge'ez texts, per reference article); translation into Ge'ez before the 6th century). Source type: material evidence. The only complete text (as stated in the record's scholarship); manuscripts not identified in this pass. Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Book_of_Jubilees",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Latin palimpsest and Greek fragments of Jubilees (Latin palimpsest copied in the 5th century AD (Milan, Biblioteca Ambrosiana, Cod. C 73 inf.), erased and overwritten in the 8th century; Greek fragments not established). Source type: material evidence. Named in the record's scholarship; not opened or identified in this pass. Evidence: Not established.",
+    "link": "https://palimpsest.stmarytx.edu/aboutjubpal.html",
+    "verified": "fetched; project page of the Jubilees Palimpsest Project (St Mary's University)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Jerome, Letter 78 to Fabiola ('Little Genesis', Leptogenesis) (c. AD 400 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to cite the book as 'Little Genesis'. Not verified in this pass. Evidence: Not established.",
+    "link": "https://romanletters.org/letters/jerome/78/",
+    "verified": "fetched; English translation with Latin text"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Epiphanius, Panarion (cites Jubilees repeatedly; the specific section 39.6 is reported but not confirmed) (c. AD 375 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to cite the book. Not verified in this pass. Evidence: Not established.",
+    "link": "https://www.cambridge.org/core/journals/church-history/article/from-jewish-apocrypha-to-christian-tradition-citations-of-jubilees-in-epiphaniuss-panarion/67C96456FC25D3BDD567406F31D758C0",
+    "verified": "fetched; journal abstract (Anne Kreps, Church History 87.2, 2018, 345-370)"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Qumran 4Q228 (date not verified). Source type: material evidence. Reported by the auditor as a further Qumran text citing or depending on Jubilees. Not verified in this pass. Evidence: Inference, if verified.",
+    "link": "https://orion-bibliography.huji.ac.il/node/67867",
+    "verified": "fetched; Orion Center bibliography record of the critical edition"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Written in Hebrew by an anonymous priestly-oriented Jewish author, c. 170-140 BC in VanderKam's ABD article (opened: 'probably between about 170 and 140 BCE', no later than c. 150-140 on the Qumran … Held by: J. C. VanderKam (Anchor Bible Dictionary 'Jubilees, Book of', 1992; Hermeneia commentary 2018); G. W. E. Nickelsburg; O. S. Wintermute in J. H. …. Basis: Qumran palaeography; allusions to Maccabean events; dependence on Enochic booklets; calendar polemic.",
+    "link": "https://cojs.org/jubilees-_book_of-_james_vanderkam-_anchor_bible_dictionary_-ed-_david_noel_freedman-_doubleday-_new_york_1992/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: 4Q216 and the state of Jubilees at Qumran. Held by: Matthew P. Monger, '4Q216 and the State of Jubilees at Qumran', Revue de Qumrân 26/4 (no. 104, 2014) 595-612. Basis: Manuscript study",
+    "link": "https://orion-bibliography.huji.ac.il/node/68710",
+    "verified": "fetched; Orion bibliography catalogue entry with abstract (the existing mfopen PDF link redirects to a JavaScript-only archive page that could not be read)"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Jubilees was written between 109 and 105 BC (within a wider range from c. 153 BC to Hyrcanus' breach with the Pharisees), by a Pharisaic supporter of the Maccabean priesthood. Held by: R. H. Charles, introduction to The Book of Jubilees (1902/1913), section 9 (CCEL). Basis: Levi called 'priest of the Most High God', a Maccabean title (not before Jonathan's high priesthood); Pharisaic outlook before the Pharisees' breach with Hyrcanus; the destruction of Shechem read as …",
+    "link": "https://ccel.org/c/charles/otpseudepig/jubilee/index.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book frames itself as Sinai revelation via the angel of the presence.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "CD 16 cites Jubilees.: confidence High; Strong inference from title; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Composition c. 170-140 BC (VanderKam, ABD 1992): confidence Moderate; Inference; supported by material evidence, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Mosaic or angelic authorship.: confidence Contested; Self-claim vs scholarship; supported by scripture vs modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Frame: Sinai in the first year of the exodus (1:1); narrated content from creation to Sinai. Absolute exodus date depends on chronology. Positions: Sinai frame, exodus date by 1 Kgs 6:1 read literally (c. 1446 BC; scripture, modern critical scholarship); Sinai frame, 13th-c. BC exodus (critical scholarship; prior knowledge, unverified; holders to be named, cf. the project's Exodus record) (1300–1200 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Positions: VanderKam (c. 170-140 BC, ABD 1992), Charles (109-105 BC), and the oldest Qumran copy as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Other proposals within the 2nd century BC are reported but their holders are not yet named. Positions: J. C. VanderKam, Anchor Bible Dictionary (1992): 'probably between about 170 and 140 BCE' (opened); his later dating c. 160-150 BC is reported, not verified (170–140 BC; modern critical scholarship); R. H. Charles: 109-105 BC (introduction, section 9; fetched) (109–105 BC; modern critical scholarship); upper bound: earliest attestation, oldest Qumran copy, late 2nd c. BC (reported, not verified); no lower bound (by 100 BC (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: First readers inferred from the composition positions. The Qumran copies are attestation, not reception, and are recorded under timeline.attested. Positions: Judean readers including Qumran circles (analyst's reckoning, mirroring the composition positions of VanderKam and Charles) (160–105 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:5-6; 1:27; 2:1; witness: CD 16; inference for historical audience",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

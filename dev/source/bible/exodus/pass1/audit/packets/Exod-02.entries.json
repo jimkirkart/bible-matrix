@@ -1,0 +1,3724 @@
+[
+{
+"id": "Exod.7.8a",
+"ref": "Exod.7.8",
+"end": "Exod.7.9",
+"heb": "כִּי יְדַבֵּר אֲלֵכֶם פַּרְעֹה לֵאמֹר תְּנוּ לָכֶם מוֹפֵת וְאָמַרְתָּ אֶל־אַהֲרֹן קַח אֶת־מַטְּךָ וְהַשְׁלֵךְ לִפְנֵי־פַרְעֹה יְהִי לְתַנִּין",
+"gloss": "When Pharaoh speaks to you saying 'Give a wonder for yourselves', you shall say to Aaron: Take your staff and throw it before Pharaoh; let it become a serpent",
+"claim": "YHWH instructs Moses and Aaron that when Pharaoh asks for a wonder, Aaron is to cast his staff down to become a serpent (tannin).",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'תַּנִּין' here differs from 'נָחָשׁ' in 4.3 and 7.15; species or creature not specified"
+},
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+},
+{
+"lemma": "תַּנִּין",
+"gloss": "serpent"
+}
+]
+},
+{
+"id": "Exod.7.10a",
+"ref": "Exod.7.10",
+"end": "Exod.7.12",
+"heb": "וַיַּעֲשׂוּ גַם־הֵם חַרְטֻמֵּי מִצְרַיִם בְּלַהֲטֵיהֶם כֵּן … וַיַּשְׁלִיכוּ אִישׁ מַטֵּהוּ וַיִּהְיוּ לְתַנִּינִם וַיִּבְלַע מַטֵּה־אַהֲרֹן אֶת־מַטֹּתָם",
+"gloss": "and they also, the magicians of Egypt, did so with their secret arts; and they threw each his staff and they became serpents, and Aaron's staff swallowed their staffs",
+"claim": "The narrator states that Aaron's staff became a serpent before Pharaoh, that Pharaoh's wise men and sorcerers, the magicians of Egypt, did the same by their secret arts, and that Aaron's staff swallowed their staffs.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt, before Pharaoh",
+"metaCandidate": "Egyptian lector-priest magicians (ḥry-tp; Hebrew חַרְטֹם as loanword); Westcar Papyrus wonder tales; snake-charming",
+"meta": [
+{
+"key": "egyptian_papyri_other",
+"relation": "corroborates",
+"note": "Papyrus Westcar narrates court magicians performing wonders (e.g. a wax crocodile brought to life), corroborating the tradition of Egyptian magicians performing transformations before the king; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Other Egyptian papyri (dream book, Ipuwer, Leiden I 348, Westcar, d'Orbiney, Ebers, Wilbour)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "חַרְטֹם",
+"gloss": "magician"
+},
+{
+"lemma": "לַהַט",
+"gloss": "secret art"
+},
+{
+"lemma": "מְכַשֵּׁף",
+"gloss": "sorcerer"
+},
+{
+"lemma": "בָּלַע",
+"gloss": "swallow"
+}
+]
+},
+{
+"id": "Exod.7.13a",
+"ref": "Exod.7.13",
+"end": "Exod.7.13",
+"heb": "וַיֶּחֱזַק לֵב פַּרְעֹה וְלֹא שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה",
+"gloss": "And the heart of Pharaoh was strong and he did not listen to them, as YHWH had spoken",
+"claim": "The narrator states that Pharaoh's heart was strong and he did not listen, as YHWH had said.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"links": [
+{
+"ref": "Exod.7.4",
+"type": "fulfillment",
+"note": "'ולא ישמע אלכם פרעה' answered by 'ולא שמע אלהם כאשר דבר יהוה'",
+"to": [
+"Exod.7.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Exod.7.14a",
+"ref": "Exod.7.14",
+"end": "Exod.7.16",
+"heb": "כָּבֵד לֵב פַּרְעֹה מֵאֵן לְשַׁלַּח הָעָם … יְהוָה אֱלֹהֵי הָעִבְרִים שְׁלָחַנִי אֵלֶיךָ לֵאמֹר שַׁלַּח אֶת־עַמִּי וְיַעַבְדֻנִי בַּמִּדְבָּר",
+"gloss": "Heavy is the heart of Pharaoh; he refuses to send the people … YHWH the God of the Hebrews has sent me to you, saying: Send my people that they may serve me in the wilderness",
+"claim": "YHWH tells Moses that Pharaoh's heart is heavy and he refuses, and instructs him to meet Pharaoh at the Nile with the staff and tell him that YHWH the God of the Hebrews demands the release of his people, which Pharaoh has not heeded.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt, at the bank of the Nile",
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "heavy"
+},
+{
+"lemma": "מֵאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.7.17a",
+"ref": "Exod.7.17",
+"end": "Exod.7.18",
+"heb": "כֹּה אָמַר יְהוָה בְּזֹאת תֵּדַע כִּי אֲנִי יְהוָה הִנֵּה אָנֹכִי מַכֶּה בַּמַּטֶּה אֲשֶׁר־בְּיָדִי עַל־הַמַּיִם אֲשֶׁר בַּיְאֹר וְנֶהֶפְכוּ לְדָם",
+"gloss": "Thus says YHWH: By this you shall know that I am YHWH: behold, I am striking with the staff that is in my hand upon the waters that are in the Nile, and they shall turn to blood",
+"claim": "YHWH, through Moses, declares to Pharaoh that by this he will know that he is YHWH: the Nile water will be struck and turn to blood, its fish will die, the Nile will stink, and Egypt will be unable to drink.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt, at the bank of the Nile",
+"purposes": [
+{
+"marker": "other",
+"heb": "בְּזֹאת תֵּדַע כִּי אֲנִי יְהוָה",
+"gloss": "by this you shall know that I am YHWH",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.5.2",
+"type": "callback",
+"note": "answers 'לא ידעתי את יהוה'",
+"to": [
+"Exod.5.2a"
+]
+}
+],
+"flag": {
+"reason": "'the staff that is in my hand' within YHWH's first-person speech: the striking agent (YHWH or Moses) shifts"
+},
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+},
+{
+"lemma": "דָּגָה",
+"gloss": "fish"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "Exod.7.19a",
+"ref": "Exod.7.19",
+"end": "Exod.7.19",
+"heb": "קַח מַטְּךָ וּנְטֵה־יָדְךָ עַל־מֵימֵי מִצְרַיִם … וְיִהְיוּ־דָם וְהָיָה דָם בְּכָל־אֶרֶץ מִצְרַיִם וּבָעֵצִים וּבָאֲבָנִים",
+"gloss": "Take your staff and stretch out your hand over the waters of Egypt … and they shall become blood, and there shall be blood in all the land of Egypt, both in wood and in stone",
+"claim": "YHWH tells Moses to have Aaron stretch his staff over all the waters of Egypt so that they become blood, even in vessels of wood and stone.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for Aaron)",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'וּבָעֵצִים וּבָאֲבָנִים' (in wood and in stone) is elliptical; vessels are implied"
+},
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+},
+{
+"lemma": "נָטָה",
+"gloss": "stretch out"
+}
+]
+},
+{
+"id": "Exod.7.20a",
+"ref": "Exod.7.20",
+"end": "Exod.7.21",
+"heb": "וַיַּעֲשׂוּ־כֵן מֹשֶׁה וְאַהֲרֹן כַּאֲשֶׁר צִוָּה יְהוָה וַיָּרֶם בַּמַּטֶּה וַיַּךְ אֶת־הַמַּיִם אֲשֶׁר בַּיְאֹר … וַיֵּהָפְכוּ כָּל־הַמַּיִם אֲשֶׁר־בַּיְאֹר לְדָם",
+"gloss": "And Moses and Aaron did so as YHWH commanded, and he lifted up the staff and struck the water that was in the Nile … and all the water that was in the Nile was turned to blood",
+"claim": "The narrator states that Moses and Aaron did as commanded, the Nile water turned to blood before Pharaoh and his servants, the fish died, the Nile stank, and there was blood throughout Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt, before Pharaoh",
+"links": [
+{
+"ref": "Exod.7.17",
+"type": "fulfillment",
+"note": "'ונהפכו לדם' realised as 'ויהפכו ... לדם'",
+"to": [
+"Exod.7.17a"
+]
+}
+],
+"metaCandidate": "Admonitions of Ipuwer ('the river is blood'); natural explanations (red algae, red sediment in the Nile flood)",
+"meta": [
+{
+"key": "egyptian_papyri_other",
+"relation": "corroborates",
+"note": "The Admonitions of Ipuwer (Papyrus Leiden I 344, 2.10) states 'the river is blood', corroborating the image in Egyptian literature. The text is a literary lament about social disorder and is not generally accepted as an account of the plague.",
+"basis": "direct",
+"uncertain": true,
+"name": "Other Egyptian papyri (dream book, Ipuwer, Leiden I 348, Westcar, d'Orbiney, Ebers, Wilbour)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "יְאֹר",
+"gloss": "Nile"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "בָּאַשׁ",
+"gloss": "stink"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.7.20a -> Exod.7.17: ויהפכו"
+]
+},
+{
+"id": "Exod.7.22a",
+"ref": "Exod.7.22",
+"end": "Exod.7.25",
+"heb": "וַיַּעֲשׂוּ־כֵן חַרְטֻמֵּי מִצְרַיִם בְּלָטֵיהֶם וַיֶּחֱזַק לֵב־פַּרְעֹה וְלֹא־שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה",
+"gloss": "And the magicians of Egypt did so with their secret arts, and the heart of Pharaoh was strong and he did not listen to them, as YHWH had spoken",
+"claim": "The narrator states that the magicians did likewise, Pharaoh's heart was strong and he went home unconcerned, the Egyptians dug around the Nile for water, and seven days passed after YHWH struck the Nile.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "חַרְטֹם",
+"gloss": "magician"
+},
+{
+"lemma": "לָט",
+"gloss": "secret art"
+},
+{
+"lemma": "חָפַר",
+"gloss": "dig"
+},
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+}
+]
+},
+{
+"id": "Exod.7.26a",
+"ref": "Exod.7.26",
+"end": "Exod.7.29",
+"heb": "כֹּה אָמַר יְהוָה שַׁלַּח אֶת־עַמִּי וְיַעַבְדֻנִי … וְאִם־מָאֵן אַתָּה לְשַׁלֵּחַ הִנֵּה אָנֹכִי נֹגֵף אֶת־כָּל־גְּבוּלְךָ בַּצְפַרְדְּעִים",
+"gloss": "Thus says YHWH: Send my people that they may serve me; and if you refuse to send, behold, I am striking all your territory with frogs",
+"claim": "YHWH, through Moses, warns Pharaoh that if he refuses to send the people, frogs will swarm from the Nile into his house, bed, ovens and kneading bowls, and on him, his people and his servants.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "צְפַרְדֵּעַ",
+"gloss": "frog"
+},
+{
+"lemma": "מֵאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "שָׁרַץ",
+"gloss": "swarm"
+},
+{
+"lemma": "מִשְׁאֶרֶת",
+"gloss": "kneading trough"
+}
+]
+},
+{
+"id": "Exod.8.1a",
+"ref": "Exod.8.1",
+"end": "Exod.8.3",
+"heb": "וַיֵּט אַהֲרֹן אֶת־יָדוֹ עַל מֵימֵי מִצְרָיִם וַתַּעַל הַצְּפַרְדֵּעַ וַתְּכַס אֶת־אֶרֶץ מִצְרָיִם … וַיַּעֲשׂוּ־כֵן הַחֲרְטֻמִּים בְּלָטֵיהֶם",
+"gloss": "And Aaron stretched out his hand over the waters of Egypt, and the frog came up and covered the land of Egypt; and the magicians did so with their secret arts",
+"claim": "The narrator states that at YHWH's command Aaron stretched out his hand, frogs covered Egypt, and the magicians also brought up frogs by their arts.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "צְפַרְדֵּעַ",
+"gloss": "frog"
+},
+{
+"lemma": "נָטָה",
+"gloss": "stretch out"
+},
+{
+"lemma": "חַרְטֹם",
+"gloss": "magician"
+}
+]
+},
+{
+"id": "Exod.8.4a",
+"ref": "Exod.8.4",
+"end": "Exod.8.4",
+"heb": "הַעְתִּירוּ אֶל־יְהוָה וְיָסֵר הַצְפַרְדְּעִים מִמֶּנִּי וּמֵעַמִּי וַאֲשַׁלְּחָה אֶת־הָעָם וְיִזְבְּחוּ לַיהוָה",
+"gloss": "Entreat YHWH that he remove the frogs from me and from my people, and I will send the people that they may sacrifice to YHWH",
+"claim": "Pharaoh asks Moses and Aaron to pray to YHWH to remove the frogs and promises to let the people go to sacrifice.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+},
+{
+"lemma": "צְפַרְדֵּעַ",
+"gloss": "frog"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "Exod.8.5a",
+"ref": "Exod.8.5",
+"end": "Exod.8.7",
+"heb": "וַיֹּאמֶר מֹשֶׁה לְפַרְעֹה הִתְפָּאֵר עָלַי … וַיֹּאמֶר לְמָחָר וַיֹּאמֶר כִּדְבָרְךָ לְמַעַן תֵּדַע כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ",
+"gloss": "And Moses said to Pharaoh: Have the glory over me … And he said: For tomorrow. And he said: According to your word, in order that you may know that there is none like YHWH our God",
+"claim": "Moses lets Pharaoh set the time; Pharaoh says 'tomorrow', and Moses says it will be as he said, so that Pharaoh may know there is none like YHWH their God, the frogs remaining only in the Nile.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדַע כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ",
+"gloss": "in order that you may know that there is none like YHWH our God",
+"class": "purpose",
+"who": "Moses (for YHWH's action)"
+}
+],
+"priority": {
+"heb": "כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ",
+"note": "Moses declares YHWH incomparable: there is none like him",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.9.14",
+"type": "formula",
+"note": "incomparability 'אין כמני/כיהוה'",
+"to": [
+"Exod.9.13a"
+]
+}
+],
+"flag": {
+"reason": "'הִתְפָּאֵר עָלַי' (glorify yourself over me) is idiomatically uncertain"
+},
+"keyTerms": [
+{
+"lemma": "פָּאַר",
+"gloss": "glorify"
+},
+{
+"lemma": "מָחָר",
+"gloss": "tomorrow"
+},
+{
+"lemma": "כְּמוֹ",
+"gloss": "like"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.8.5a -> Exod.9.14: כיהוה"
+]
+},
+{
+"id": "Exod.8.8a",
+"ref": "Exod.8.8",
+"end": "Exod.8.11",
+"heb": "וַיַּעַשׂ יְהוָה כִּדְבַר מֹשֶׁה … וַיַּרְא פַּרְעֹה כִּי הָיְתָה הָרְוָחָה וְהַכְבֵּד אֶת־לִבּוֹ וְלֹא שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה",
+"gloss": "And YHWH did according to the word of Moses … And Pharaoh saw that there was relief, and he made his heart heavy and did not listen to them, as YHWH had spoken",
+"claim": "The narrator states that Moses cried to YHWH, YHWH did as Moses asked and the frogs died and were heaped up so the land stank, but when Pharaoh saw relief he made his heart heavy and did not listen, as YHWH had said.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "רְוָחָה",
+"gloss": "relief"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "make heavy"
+},
+{
+"lemma": "בָּאַשׁ",
+"gloss": "stink"
+}
+]
+},
+{
+"id": "Exod.8.12a",
+"ref": "Exod.8.12",
+"end": "Exod.8.13",
+"heb": "כָּל־עֲפַר הָאָרֶץ הָיָה כִנִּים בְּכָל־אֶרֶץ מִצְרָיִם",
+"gloss": "all the dust of the land became gnats in all the land of Egypt",
+"claim": "The narrator states that at YHWH's command Aaron struck the dust with his staff and all the dust of the land became gnats on man and beast throughout Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'כִּנִּם/כִּנִּים' (gnats or lice) is of uncertain identification"
+},
+"keyTerms": [
+{
+"lemma": "כִּנִּים",
+"gloss": "gnats"
+},
+{
+"lemma": "עָפָר",
+"gloss": "dust"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.8.14a",
+"ref": "Exod.8.14",
+"end": "Exod.8.15",
+"heb": "וַיַּעֲשׂוּ־כֵן הַחַרְטֻמִּים בְּלָטֵיהֶם לְהוֹצִיא אֶת־הַכִּנִּים וְלֹא יָכֹלוּ … וַיֹּאמְרוּ הַחַרְטֻמִּים אֶל־פַּרְעֹה אֶצְבַּע אֱלֹהִים הִוא",
+"gloss": "And the magicians did so with their secret arts to bring forth the gnats, and they could not … And the magicians said to Pharaoh: It is the finger of God",
+"claim": "The narrator states that the magicians could not produce gnats; the magicians tell Pharaoh 'this is the finger of God', yet Pharaoh's heart was strong as YHWH had said.",
+"speaker": {
+"type": "human",
+"name": "the magicians of Egypt",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"links": [
+{
+"ref": "Exod.31.18",
+"type": "callback",
+"note": "'אצבע אלהים' recurs of the writing of the tablets",
+"to": [
+"Exod.31.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חַרְטֹם",
+"gloss": "magician"
+},
+{
+"lemma": "אֶצְבַּע",
+"gloss": "finger"
+},
+{
+"lemma": "כִּנִּים",
+"gloss": "gnats"
+},
+{
+"lemma": "חָזַק",
+"gloss": "be strong"
+}
+]
+},
+{
+"id": "Exod.8.16a",
+"ref": "Exod.8.16",
+"end": "Exod.8.17",
+"heb": "כִּי אִם־אֵינְךָ מְשַׁלֵּחַ אֶת־עַמִּי הִנְנִי מַשְׁלִיחַ בְּךָ וּבַעֲבָדֶיךָ וּבְעַמְּךָ וּבְבָתֶּיךָ אֶת־הֶעָרֹב",
+"gloss": "For if you are not sending my people, behold, I am sending against you and your servants and your people and your houses the swarm",
+"claim": "YHWH, through Moses, warns Pharaoh that if he does not send his people he will send swarms ('arov) into Egypt's houses and land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt, at the water",
+"flag": {
+"reason": "'עָרֹב' (mixed swarm, flies or wild beasts) is of uncertain identification"
+},
+"keyTerms": [
+{
+"lemma": "עָרֹב",
+"gloss": "swarm"
+},
+{
+"lemma": "שִׁלַּח",
+"gloss": "send"
+}
+]
+},
+{
+"id": "Exod.8.18a",
+"ref": "Exod.8.18",
+"end": "Exod.8.18",
+"heb": "וְהִפְלֵיתִי בַיּוֹם הַהוּא אֶת־אֶרֶץ גֹּשֶׁן אֲשֶׁר עַמִּי עֹמֵד עָלֶיהָ לְבִלְתִּי הֱיוֹת־שָׁם עָרֹב",
+"gloss": "And I will set apart on that day the land of Goshen, on which my people stands, so that there be no swarm there",
+"claim": "YHWH declares that he will set apart the land of Goshen, where his people live, so that no swarm will be there.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי הֱיוֹת־שָׁם עָרֹב",
+"gloss": "so that there be no swarm there",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Location of the land of Goshen (Wadi Tumilat, eastern Delta)",
+"meta": [
+{
+"key": "pithom_wadi_tumilat",
+"relation": "silent",
+"note": "The Wadi Tumilat is commonly identified with Goshen, but the witness neither attests nor conflicts with the exemption from the swarms. The identification is inferential.",
+"basis": "inference",
+"uncertain": true,
+"name": "Pithom and the Wadi Tumilat (Tell el-Maskhuta, Tell er-Retaba, Tjeku)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּלָה",
+"gloss": "set apart"
+},
+{
+"lemma": "גֹּשֶׁן",
+"gloss": "Goshen"
+},
+{
+"lemma": "עָרֹב",
+"gloss": "swarm"
+}
+]
+},
+{
+"id": "Exod.8.18b",
+"ref": "Exod.8.18",
+"end": "Exod.8.19",
+"heb": "לְמַעַן תֵּדַע כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ … וְשַׂמְתִּי פְדֻת בֵּין עַמִּי וּבֵין עַמֶּךָ",
+"gloss": "in order that you may know that I am YHWH in the midst of the land; and I will set a redemption between my people and your people",
+"claim": "YHWH declares that the distinction is so that Pharaoh will know that he is YHWH in the midst of the land, and that he will set a 'redemption' between his people and Pharaoh's people, the sign occurring tomorrow.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדַע כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ",
+"gloss": "in order that you may know that I am YHWH in the midst of the land",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"divergence": "LXX is known to read 'distinction' for 'פְדֻת' (often taken as פְלֻת); unverified",
+"flag": {
+"reason": "'פְדֻת' (redemption) is syntactically odd in context; possible textual corruption"
+},
+"keyTerms": [
+{
+"lemma": "פְּדוּת",
+"gloss": "redemption"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Exod.8.20a",
+"ref": "Exod.8.20",
+"end": "Exod.8.20",
+"heb": "וַיַּעַשׂ יְהוָה כֵּן וַיָּבֹא עָרֹב כָּבֵד בֵּיתָה פַרְעֹה וּבֵית עֲבָדָיו וּבְכָל־אֶרֶץ מִצְרַיִם תִּשָּׁחֵת הָאָרֶץ מִפְּנֵי הֶעָרֹב",
+"gloss": "And YHWH did so, and a heavy swarm came into the house of Pharaoh and the house of his servants, and in all the land of Egypt the land was ruined because of the swarm",
+"claim": "The narrator states that YHWH sent heavy swarms into Pharaoh's house and all Egypt and the land was ruined.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.8.17",
+"type": "fulfillment",
+"note": "'הנני משליח ... את הערב' realised",
+"to": [
+"Exod.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָרֹב",
+"gloss": "swarm"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "heavy"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "be ruined"
+}
+]
+},
+{
+"id": "Exod.8.21a",
+"ref": "Exod.8.21",
+"end": "Exod.8.23",
+"heb": "לֹא נָכוֹן לַעֲשׂוֹת כֵּן כִּי תּוֹעֲבַת מִצְרַיִם נִזְבַּח לַיהוָה אֱלֹהֵינוּ הֵן נִזְבַּח אֶת־תּוֹעֲבַת מִצְרַיִם לְעֵינֵיהֶם וְלֹא יִסְקְלֻנוּ",
+"gloss": "It is not right to do so, for the abomination of Egypt we sacrifice to YHWH our God; behold, if we sacrifice the abomination of Egypt before their eyes, will they not stone us?",
+"claim": "When Pharaoh permits sacrifice within the land, Moses replies that Israel's sacrifices are an abomination to Egypt and would provoke stoning, so they must go three days into the wilderness as YHWH says.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"links": [
+{
+"ref": "Gen.46.34",
+"type": "callback",
+"note": "'תועבת מצרים' (abomination of Egypt)",
+"to": [
+"Gen.46.31a"
+]
+}
+],
+"metaCandidate": "Egyptian animal cults and sacred animals (e.g. Apis bull, sacred rams)",
+"keyTerms": [
+{
+"lemma": "תּוֹעֵבָה",
+"gloss": "abomination"
+},
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Exod.8.24a",
+"ref": "Exod.8.24",
+"end": "Exod.8.24",
+"heb": "אָנֹכִי אֲשַׁלַּח אֶתְכֶם וּזְבַחְתֶּם לַיהוָה אֱלֹהֵיכֶם בַּמִּדְבָּר רַק הַרְחֵק לֹא־תַרְחִיקוּ לָלֶכֶת הַעְתִּירוּ בַּעֲדִי",
+"gloss": "I will send you, and you shall sacrifice to YHWH your God in the wilderness; only you shall not go very far; entreat for me",
+"claim": "Pharaoh says he will let them sacrifice in the wilderness if they do not go far, and asks Moses to pray for him.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "רָחַק",
+"gloss": "go far"
+},
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+}
+]
+},
+{
+"id": "Exod.8.25a",
+"ref": "Exod.8.25",
+"end": "Exod.8.25",
+"heb": "וְהַעְתַּרְתִּי אֶל־יְהוָה וְסָר הֶעָרֹב … מָחָר רַק אַל־יֹסֵף פַּרְעֹה הָתֵל לְבִלְתִּי שַׁלַּח אֶת־הָעָם לִזְבֹּחַ לַיהוָה",
+"gloss": "and I will entreat YHWH, and the swarm will depart … tomorrow; only let Pharaoh not again deal falsely, in not sending the people to sacrifice to YHWH",
+"claim": "Moses says he will entreat YHWH and the swarm will depart tomorrow, and warns Pharaoh not to deceive again by not letting the people go.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי שַׁלַּח אֶת־הָעָם לִזְבֹּחַ לַיהוָה",
+"gloss": "in not sending the people to sacrifice to YHWH",
+"class": "result",
+"who": "Pharaoh (as Moses anticipates)"
+}
+],
+"flag": {
+"reason": "'לְבִלְתִּי שַׁלַּח' after 'הָתֵל' expresses the content or consequence of the deception rather than an intended goal; classification uncertain. Moses here characterises Pharaoh's prior word as deceit ('הָתֵל')"
+},
+"keyTerms": [
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+},
+{
+"lemma": "הָתַל",
+"gloss": "deceive"
+},
+{
+"lemma": "עָרֹב",
+"gloss": "swarm"
+}
+]
+},
+{
+"id": "Exod.8.26a",
+"ref": "Exod.8.26",
+"end": "Exod.8.28",
+"heb": "וַיַּעַשׂ יְהוָה כִּדְבַר מֹשֶׁה … וַיַּכְבֵּד פַּרְעֹה אֶת־לִבּוֹ גַּם בַּפַּעַם הַזֹּאת וְלֹא שִׁלַּח אֶת־הָעָם",
+"gloss": "And YHWH did according to the word of Moses … And Pharaoh made his heart heavy this time also, and he did not send the people",
+"claim": "The narrator states that Moses entreated YHWH, YHWH removed every swarm as Moses asked, and Pharaoh again made his heart heavy and did not send the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "make heavy"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Exod.9.1a",
+"ref": "Exod.9.1",
+"end": "Exod.9.5",
+"heb": "הִנֵּה יַד־יְהוָה הוֹיָה בְּמִקְנְךָ … וְהִפְלָה יְהוָה בֵּין מִקְנֵה יִשְׂרָאֵל וּבֵין מִקְנֵה מִצְרָיִם וְלֹא יָמוּת מִכָּל־לִבְנֵי יִשְׂרָאֵל דָּבָר",
+"gloss": "Behold, the hand of YHWH is about to be on your livestock … And YHWH will make a distinction between the livestock of Israel and the livestock of Egypt, and nothing of all that belongs to the sons of Israel will die",
+"claim": "YHWH, through Moses, warns that if Pharaoh refuses, the hand of YHWH will strike Egypt's livestock in the field with a very heavy pestilence, distinguishing Israel's livestock, at a time set for tomorrow.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "דֶּבֶר",
+"gloss": "pestilence"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "פָּלָה",
+"gloss": "set apart"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "Exod.9.6a",
+"ref": "Exod.9.6",
+"end": "Exod.9.7",
+"heb": "וַיַּעַשׂ יְהוָה אֶת־הַדָּבָר הַזֶּה מִמָּחֳרָת וַיָּמָת כֹּל מִקְנֵה מִצְרָיִם וּמִמִּקְנֵה בְנֵי־יִשְׂרָאֵל לֹא־מֵת אֶחָד",
+"gloss": "And YHWH did this thing on the morrow, and all the livestock of Egypt died, and of the livestock of the sons of Israel not one died",
+"claim": "The narrator states that YHWH did this the next day, all the Egyptian livestock died and none of Israel's, and Pharaoh, having sent to check, still made his heart heavy.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.9.4",
+"type": "fulfillment",
+"note": "'לא ימות ... דבר' realised as 'לא מת אחד'",
+"to": [
+"Exod.9.1a"
+]
+}
+],
+"flag": {
+"reason": "'כֹּל מִקְנֵה מִצְרָיִם' (all livestock) while Egyptian livestock appear again in 9.19-25; scope of 'all' (cf. 'in the field' 9.3) not specified"
+},
+"keyTerms": [
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "be heavy"
+}
+]
+},
+{
+"id": "Exod.9.8a",
+"ref": "Exod.9.8",
+"end": "Exod.9.11",
+"heb": "וַיִּזְרֹק אֹתוֹ מֹשֶׁה הַשָּׁמָיְמָה וַיְהִי שְׁחִין אֲבַעְבֻּעֹת פֹּרֵחַ בָּאָדָם וּבַבְּהֵמָה … וְלֹא־יָכְלוּ הַחַרְטֻמִּים לַעֲמֹד לִפְנֵי מֹשֶׁה מִפְּנֵי הַשְּׁחִין",
+"gloss": "and Moses threw it toward the heavens, and it became boils breaking out in blisters on man and beast; and the magicians could not stand before Moses because of the boils",
+"claim": "The narrator states that at YHWH's command Moses threw furnace soot toward the sky, boils broke out on man and beast throughout Egypt, and the magicians could not stand before Moses because of the boils.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "פִּיחַ",
+"gloss": "soot"
+},
+{
+"lemma": "שְׁחִין",
+"gloss": "boil"
+},
+{
+"lemma": "אֲבַעְבֻּעֹת",
+"gloss": "blisters"
+},
+{
+"lemma": "כִּבְשָׁן",
+"gloss": "furnace"
+}
+]
+},
+{
+"id": "Exod.9.12a",
+"ref": "Exod.9.12",
+"end": "Exod.9.12",
+"heb": "וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה וְלֹא שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה אֶל־מֹשֶׁה",
+"gloss": "And YHWH strengthened the heart of Pharaoh, and he did not listen to them, as YHWH had spoken to Moses",
+"claim": "The narrator states that YHWH strengthened Pharaoh's heart and he did not listen, as YHWH had told Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"links": [
+{
+"ref": "Exod.4.21",
+"type": "fulfillment",
+"note": "'ואני אחזק את לבו' realised as 'ויחזק יהוה את לב פרעה'",
+"to": [
+"Exod.4.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "Exod.9.13a",
+"ref": "Exod.9.13",
+"end": "Exod.9.14",
+"heb": "כִּי בַּפַּעַם הַזֹּאת אֲנִי שֹׁלֵחַ אֶת־כָּל־מַגֵּפֹתַי אֶל־לִבְּךָ וּבַעֲבָדֶיךָ וּבְעַמֶּךָ בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ",
+"gloss": "For this time I am sending all my plagues to your heart and on your servants and on your people, so that you may know that there is none like me in all the earth",
+"claim": "YHWH, through Moses, tells Pharaoh that this time he will send all his plagues upon him, his servants and his people so that he will know there is none like YHWH in all the earth.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ",
+"gloss": "so that you may know that there is none like me in all the earth",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "אֵין כָּמֹנִי בְּכָל־הָאָרֶץ",
+"note": "YHWH declares himself without equal in all the earth",
+"kind": "ranking"
+},
+"flag": {
+"reason": "'אֶל־לִבְּךָ' (to your heart) is unusual as the target of plagues"
+},
+"keyTerms": [
+{
+"lemma": "מַגֵּפָה",
+"gloss": "plague"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "כָּמֹנִי",
+"gloss": "like me"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Exod.9.15a",
+"ref": "Exod.9.15",
+"end": "Exod.9.16",
+"heb": "כִּי עַתָּה שָׁלַחְתִּי אֶת־יָדִי וָאַךְ אוֹתְךָ וְאֶת־עַמְּךָ בַּדָּבֶר וַתִּכָּחֵד מִן־הָאָרֶץ … וְאוּלָם בַּעֲבוּר זֹאת הֶעֱמַדְתִּיךָ",
+"gloss": "For now I could have sent my hand and struck you and your people with pestilence, and you would have been cut off from the earth; but indeed, for this I have made you stand",
+"claim": "YHWH tells Pharaoh that he could already have destroyed him and his people by pestilence, but that he has kept him standing for a stated reason.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "וְאוּלָם בַּעֲבוּר זֹאת הֶעֱמַדְתִּיךָ",
+"gloss": "but indeed, for this I have made you stand",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "'בַּעֲבוּר זֹאת' is 'on account of this', pointing forward to the purpose clauses; the perfects in 9.15 are read as unreal ('I could have')"
+},
+"keyTerms": [
+{
+"lemma": "דֶּבֶר",
+"gloss": "pestilence"
+},
+{
+"lemma": "כָּחַד",
+"gloss": "be cut off"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "Exod.9.16a",
+"ref": "Exod.9.16",
+"end": "Exod.9.16",
+"heb": "בַּעֲבוּר הַרְאֹתְךָ אֶת־כֹּחִי",
+"gloss": "to show you my power",
+"claim": "YHWH states that he has kept Pharaoh standing in order to show him his power.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר הַרְאֹתְךָ אֶת־כֹּחִי",
+"gloss": "in order to show you my power",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"divergence": "LXX is known to read 'to show in you my power' (unverified)",
+"keyTerms": [
+{
+"lemma": "כֹּחַ",
+"gloss": "power"
+},
+{
+"lemma": "רָאָה",
+"gloss": "show"
+},
+{
+"lemma": "עָמַד",
+"gloss": "stand"
+}
+]
+},
+{
+"id": "Exod.9.16b",
+"ref": "Exod.9.16",
+"end": "Exod.9.16",
+"heb": "וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ",
+"gloss": "and in order that my name be recounted in all the earth",
+"claim": "YHWH states that he has kept Pharaoh standing so that his name may be declared in all the earth.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ",
+"gloss": "and in order that my name be recounted in all the earth",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.10.2",
+"type": "callback",
+"note": "'ספר' (recount) of YHWH's deeds",
+"to": [
+"Exod.10.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סִפֵּר",
+"gloss": "declare"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "אֶרֶץ",
+"gloss": "earth"
+}
+]
+},
+{
+"id": "Exod.9.17a",
+"ref": "Exod.9.17",
+"end": "Exod.9.19",
+"heb": "עוֹדְךָ מִסְתּוֹלֵל בְּעַמִּי לְבִלְתִּי שַׁלְּחָם … הִנְנִי מַמְטִיר כָּעֵת מָחָר בָּרָד כָּבֵד מְאֹד אֲשֶׁר לֹא־הָיָה כָמֹהוּ בְּמִצְרַיִם לְמִן־הַיּוֹם הִוָּסְדָה וְעַד־עָתָּה",
+"gloss": "Still you are exalting yourself against my people so as not to send them; behold, I am raining about this time tomorrow a very heavy hail, such as has not been in Egypt from the day it was founded until now",
+"claim": "YHWH, through Moses, charges Pharaoh with still exalting himself against his people by not sending them, announces an unprecedented hail for tomorrow, and advises bringing livestock and people in from the field.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי שַׁלְּחָם",
+"gloss": "so as not to send them",
+"class": "negative_purpose",
+"who": "Pharaoh (as YHWH describes him)"
+}
+],
+"priority": {
+"heb": "אֲשֶׁר לֹא־הָיָה כָמֹהוּ בְּמִצְרַיִם לְמִן־הַיּוֹם הִוָּסְדָה וְעַד־עָתָּה",
+"note": "the hail is ranked above any hail in Egypt since its founding",
+"kind": "ranking"
+},
+"flag": {
+"reason": "'מִסְתּוֹלֵל' (exalting oneself / obstructing) is a rare form"
+},
+"keyTerms": [
+{
+"lemma": "סָלַל",
+"gloss": "exalt oneself"
+},
+{
+"lemma": "בָּרָד",
+"gloss": "hail"
+},
+{
+"lemma": "מָטַר",
+"gloss": "rain down"
+}
+]
+},
+{
+"id": "Exod.9.20a",
+"ref": "Exod.9.20",
+"end": "Exod.9.21",
+"heb": "הַיָּרֵא אֶת־דְּבַר יְהוָה מֵעַבְדֵי פַּרְעֹה הֵנִיס אֶת־עֲבָדָיו וְאֶת־מִקְנֵהוּ אֶל־הַבָּתִּים … וַאֲשֶׁר לֹא־שָׂם לִבּוֹ אֶל־דְּבַר יְהוָה",
+"gloss": "He who feared the word of YHWH among the servants of Pharaoh made his servants and his livestock flee into the houses; and he who did not set his heart to the word of YHWH",
+"claim": "The narrator states that those of Pharaoh's servants who feared the word of YHWH brought their servants and livestock indoors, while those who disregarded it left them in the field.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "נוּס",
+"gloss": "bring to shelter"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+}
+]
+},
+{
+"id": "Exod.9.22a",
+"ref": "Exod.9.22",
+"end": "Exod.9.26",
+"heb": "הַבָּרָד כָּבֵד מְאֹד אֲשֶׁר לֹא־הָיָה כָמֹהוּ בְּכָל־אֶרֶץ מִצְרַיִם מֵאָז הָיְתָה לְגוֹי … רַק בְּאֶרֶץ גֹּשֶׁן אֲשֶׁר־שָׁם בְּנֵי יִשְׂרָאֵל לֹא הָיָה בָּרָד",
+"gloss": "the hail, very heavy, such as there had not been in all the land of Egypt since it became a nation … Only in the land of Goshen, where the sons of Israel were, there was no hail",
+"claim": "The narrator states that when Moses stretched out his staff YHWH sent thunder, hail and fire, a hail unprecedented since Egypt became a nation, striking man, beast, plants and trees throughout Egypt except Goshen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"priority": {
+"heb": "אֲשֶׁר לֹא־הָיָה כָמֹהוּ בְּכָל־אֶרֶץ מִצְרַיִם מֵאָז הָיְתָה לְגוֹי",
+"note": "the hail is ranked above any in Egypt since it became a nation",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.9.18",
+"type": "fulfillment",
+"note": "'ברד כבד מאד אשר לא היה כמהו'",
+"to": [
+"Exod.9.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרָד",
+"gloss": "hail"
+},
+{
+"lemma": "קֹלוֹת",
+"gloss": "thunder"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.9.27a",
+"ref": "Exod.9.27",
+"end": "Exod.9.28",
+"heb": "חָטָאתִי הַפָּעַם יְהוָה הַצַּדִּיק וַאֲנִי וְעַמִּי הָרְשָׁעִים",
+"gloss": "I have sinned this time; YHWH is the righteous one, and I and my people are the wicked",
+"claim": "Pharaoh tells Moses and Aaron that he has sinned this time, that YHWH is in the right and he and his people in the wrong, and asks them to entreat YHWH, promising to send them.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Pharaoh",
+"ref": "Exod.9.34",
+"note": "the narrator states that afterward Pharaoh 'continued to sin and made his heart heavy'; Moses (9.30) says Pharaoh and his servants do not yet fear YHWH"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "in the right"
+},
+{
+"lemma": "רָשָׁע",
+"gloss": "in the wrong"
+},
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+}
+]
+},
+{
+"id": "Exod.9.29a",
+"ref": "Exod.9.29",
+"end": "Exod.9.30",
+"heb": "הַקֹּלוֹת יֶחְדָּלוּן וְהַבָּרָד לֹא יִהְיֶה־עוֹד לְמַעַן תֵּדַע כִּי לַיהוָה הָאָרֶץ … וְאַתָּה וַעֲבָדֶיךָ יָדַעְתִּי כִּי טֶרֶם תִּירְאוּן מִפְּנֵי יְהוָה אֱלֹהִים",
+"gloss": "the thunders will cease and the hail will be no more, in order that you may know that the earth is YHWH's; and you and your servants, I know that you do not yet fear YHWH God",
+"claim": "Moses tells Pharaoh he will spread his hands to YHWH and the thunder and hail will cease so that Pharaoh will know that the earth belongs to YHWH, yet says he knows Pharaoh and his servants do not yet fear YHWH God.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדַע כִּי לַיהוָה הָאָרֶץ",
+"gloss": "in order that you may know that the earth is YHWH's",
+"class": "purpose",
+"who": "Moses (for YHWH's action)"
+}
+],
+"links": [
+{
+"ref": "Ps.24.1",
+"type": "repetition",
+"note": "'ליהוה הארץ'",
+"to": [
+"Ps.24.1a",
+"Ps.24.1b"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כַּף",
+"gloss": "palm"
+},
+{
+"lemma": "חָדַל",
+"gloss": "cease"
+},
+{
+"lemma": "אֶרֶץ",
+"gloss": "earth"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Exod.9.31a",
+"ref": "Exod.9.31",
+"end": "Exod.9.32",
+"heb": "וְהַפִּשְׁתָּה וְהַשְּׂעֹרָה נֻכָּתָה כִּי הַשְּׂעֹרָה אָבִיב וְהַפִּשְׁתָּה גִּבְעֹל … וְהַחִטָּה וְהַכֻּסֶּמֶת לֹא נֻכּוּ כִּי אֲפִילֹת הֵנָּה",
+"gloss": "And the flax and the barley were struck, for the barley was in the ear and the flax was in bud; and the wheat and the spelt were not struck, for they are late",
+"claim": "The narrator explains that the flax and barley were destroyed because they were in ear and bud, while wheat and spelt were not because they ripen late.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"reality"
+],
+"form": {
+"label": "narrator's explanatory aside",
+"criterion": "qatal and verbless clauses with ki-explanations interrupting the wayyiqtol chain"
+},
+"setting": "Egypt",
+"metaCandidate": "Egyptian agricultural calendar (barley and flax mature before wheat and emmer)",
+"flag": {
+"reason": "'כֻּסֶּמֶת' (spelt/emmer) and 'אֲפִילֹת' (late) are rare words"
+},
+"keyTerms": [
+{
+"lemma": "פִּשְׁתָּה",
+"gloss": "flax"
+},
+{
+"lemma": "שְׂעֹרָה",
+"gloss": "barley"
+},
+{
+"lemma": "חִטָּה",
+"gloss": "wheat"
+},
+{
+"lemma": "אָבִיב",
+"gloss": "ear (of grain)"
+}
+]
+},
+{
+"id": "Exod.9.33a",
+"ref": "Exod.9.33",
+"end": "Exod.9.35",
+"heb": "וַיַּרְא פַּרְעֹה כִּי־חָדַל הַמָּטָר וְהַבָּרָד וְהַקֹּלֹת וַיֹּסֶף לַחֲטֹא וַיַּכְבֵּד לִבּוֹ הוּא וַעֲבָדָיו … כַּאֲשֶׁר דִּבֶּר יְהוָה בְּיַד־מֹשֶׁה",
+"gloss": "And Pharaoh saw that the rain and the hail and the thunders had ceased, and he continued to sin, and he made his heart heavy, he and his servants … as YHWH had spoken by the hand of Moses",
+"claim": "The narrator states that Moses spread his hands and the storm ceased, but Pharaoh sinned again, made his heart heavy with his servants, and did not send Israel, as YHWH had spoken through Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "חָדַל",
+"gloss": "cease"
+},
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "make heavy"
+},
+{
+"lemma": "מָטָר",
+"gloss": "rain"
+}
+]
+},
+{
+"id": "Exod.10.1a",
+"ref": "Exod.10.1",
+"end": "Exod.10.1",
+"heb": "בֹּא אֶל־פַּרְעֹה כִּי־אֲנִי הִכְבַּדְתִּי אֶת־לִבּוֹ וְאֶת־לֵב עֲבָדָיו לְמַעַן שִׁתִי אֹתֹתַי אֵלֶּה בְּקִרְבּוֹ",
+"gloss": "Go in to Pharaoh, for I have made heavy his heart and the heart of his servants, in order that I may set these my signs in his midst",
+"claim": "YHWH tells Moses that he has made Pharaoh's and his servants' hearts heavy in order to place these signs among them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן שִׁתִי אֹתֹתַי אֵלֶּה בְּקִרְבּוֹ",
+"gloss": "in order that I may set these my signs in his midst",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "make heavy"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+}
+]
+},
+{
+"id": "Exod.10.2a",
+"ref": "Exod.10.2",
+"end": "Exod.10.2",
+"heb": "וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ וּבֶן־בִּנְךָ אֵת אֲשֶׁר הִתְעַלַּלְתִּי בְּמִצְרַיִם וְאֶת־אֹתֹתַי אֲשֶׁר־שַׂמְתִּי בָם וִידַעְתֶּם כִּי־אֲנִי יְהוָה",
+"gloss": "and in order that you may recount in the ears of your son and your son's son what I dealt ruthlessly with Egypt and my signs which I set among them, and you shall know that I am YHWH",
+"claim": "YHWH states that he acts so that Moses may recount to his son and grandson how YHWH dealt with Egypt and the signs he did, and so that Israel will know that he is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ וּבֶן־בִּנְךָ אֵת אֲשֶׁר הִתְעַלַּלְתִּי בְּמִצְרַיִם",
+"gloss": "in order that you may recount in the ears of your son and your son's son",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.12.26",
+"type": "callback",
+"note": "transmission to sons",
+"to": [
+"Exod.12.24a"
+]
+},
+{
+"ref": "Exod.13.8",
+"type": "callback",
+"note": "'והגדת לבנך'",
+"to": [
+"Exod.13.8a"
+]
+}
+],
+"flag": {
+"reason": "'הִתְעַלַּלְתִּי' (dealt harshly / made sport of) is semantically uncertain"
+},
+"keyTerms": [
+{
+"lemma": "סִפֵּר",
+"gloss": "recount"
+},
+{
+"lemma": "הִתְעַלֵּל",
+"gloss": "deal harshly"
+},
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Exod.10.3a",
+"ref": "Exod.10.3",
+"end": "Exod.10.6",
+"heb": "כֹּה־אָמַר יְהוָה אֱלֹהֵי הָעִבְרִים עַד־מָתַי מֵאַנְתָּ לֵעָנֹת מִפָּנָי שַׁלַּח עַמִּי וְיַעַבְדֻנִי … אֲשֶׁר לֹא־רָאוּ אֲבֹתֶיךָ וַאֲבוֹת אֲבֹתֶיךָ מִיּוֹם הֱיוֹתָם עַל־הָאֲדָמָה עַד הַיּוֹם הַזֶּה",
+"gloss": "Thus says YHWH the God of the Hebrews: How long will you refuse to humble yourself before me? Send my people that they may serve me … which your fathers and your fathers' fathers have not seen from the day they were on the ground until this day",
+"claim": "YHWH, through Moses and Aaron, asks Pharaoh how long he will refuse to humble himself and announces locusts that will cover the land, eat what the hail left, and fill houses as never seen by his ancestors.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses and Aaron)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt, before Pharaoh",
+"priority": {
+"heb": "אֲשֶׁר לֹא־רָאוּ אֲבֹתֶיךָ וַאֲבוֹת אֲבֹתֶיךָ מִיּוֹם הֱיוֹתָם עַל־הָאֲדָמָה",
+"note": "the locust plague is ranked as unseen by any previous generation",
+"kind": "ranking"
+},
+"keyTerms": [
+{
+"lemma": "עָנָה",
+"gloss": "humble oneself"
+},
+{
+"lemma": "מֵאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+}
+]
+},
+{
+"id": "Exod.10.7a",
+"ref": "Exod.10.7",
+"end": "Exod.10.7",
+"heb": "עַד־מָתַי יִהְיֶה זֶה לָנוּ לְמוֹקֵשׁ שַׁלַּח אֶת־הָאֲנָשִׁים וְיַעַבְדוּ אֶת־יְהוָה אֱלֹהֵיהֶם הֲטֶרֶם תֵּדַע כִּי אָבְדָה מִצְרָיִם",
+"gloss": "How long will this be a snare to us? Send the men that they may serve YHWH their God; do you not yet know that Egypt is lost?",
+"claim": "Pharaoh's servants urge him to let the men go to serve YHWH, saying Egypt is ruined.",
+"speaker": {
+"type": "human",
+"name": "the servants of Pharaoh",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+},
+{
+"lemma": "אָבַד",
+"gloss": "perish"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Exod.10.8a",
+"ref": "Exod.10.8",
+"end": "Exod.10.9",
+"heb": "בִּנְעָרֵינוּ וּבִזְקֵנֵינוּ נֵלֵךְ בְּבָנֵינוּ וּבִבְנוֹתֵנוּ בְּצֹאנֵנוּ וּבִבְקָרֵנוּ נֵלֵךְ כִּי חַג־יְהוָה לָנוּ",
+"gloss": "With our young and with our old we will go, with our sons and with our daughters, with our flocks and with our herds we will go, for it is a feast of YHWH for us",
+"claim": "When Pharaoh asks who will go, Moses answers that all will go, young and old, sons and daughters, flocks and herds, because it is a feast of YHWH.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "נַעַר",
+"gloss": "youth"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "old"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "בָּקָר",
+"gloss": "herd"
+}
+]
+},
+{
+"id": "Exod.10.10a",
+"ref": "Exod.10.10",
+"end": "Exod.10.11",
+"heb": "יְהִי כֵן יְהוָה עִמָּכֶם כַּאֲשֶׁר אֲשַׁלַּח אֶתְכֶם וְאֶת־טַפְּכֶם רְאוּ כִּי רָעָה נֶגֶד פְּנֵיכֶם",
+"gloss": "So may YHWH be with you, as I will send you and your little ones! See, for evil is before your faces",
+"claim": "Pharaoh retorts that YHWH would have to be with them if he let them and their children go, warns that evil is before them, permits only the men to go, and drives Moses and Aaron out.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"flag": {
+"reason": "'כִּי רָעָה נֶגֶד פְּנֵיכֶם' is ambiguous (evil intent on your part, or harm awaiting you); Pharaoh's 'YHWH be with you' is ironic in context"
+},
+"keyTerms": [
+{
+"lemma": "טַף",
+"gloss": "little ones"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.10.12a",
+"ref": "Exod.10.12",
+"end": "Exod.10.15",
+"heb": "וַיַּעַל הָאַרְבֶּה עַל כָּל־אֶרֶץ מִצְרַיִם וַיָּנַח בְּכֹל גְּבוּל מִצְרָיִם כָּבֵד מְאֹד לְפָנָיו לֹא־הָיָה כֵן אַרְבֶּה כָּמֹהוּ וְאַחֲרָיו לֹא יִהְיֶה־כֵּן",
+"gloss": "And the locust came up over all the land of Egypt and settled in all the territory of Egypt, very heavy; before it there was not such locust as it, and after it there will not be such",
+"claim": "The narrator states that at Moses' stretching out his staff YHWH drove an east wind that brought locusts over all Egypt, unprecedented before and after, which darkened the land and ate every plant and fruit left by the hail.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"priority": {
+"heb": "לְפָנָיו לֹא־הָיָה כֵן אַרְבֶּה כָּמֹהוּ וְאַחֲרָיו לֹא יִהְיֶה־כֵּן",
+"note": "the locust plague is ranked as unequalled before or after",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Joel.2.2",
+"type": "repetition",
+"note": "near-verbatim 'כמהו לא נהיה ... ואחריו לא יוסף'",
+"to": [
+"Joel.2.1a"
+]
+},
+{
+"ref": "Exod.10.5",
+"type": "fulfillment",
+"note": "covering the eye of the land and eating what the hail left",
+"to": [
+"Exod.10.3a"
+]
+}
+],
+"metaCandidate": "Desert locust (Schistocerca gregaria) swarms in Egypt carried by easterly winds",
+"keyTerms": [
+{
+"lemma": "אַרְבֶּה",
+"gloss": "locust"
+},
+{
+"lemma": "קָדִים",
+"gloss": "east wind"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.10.16a",
+"ref": "Exod.10.16",
+"end": "Exod.10.17",
+"heb": "חָטָאתִי לַיהוָה אֱלֹהֵיכֶם וְלָכֶם … וְעַתָּה שָׂא נָא חַטָּאתִי אַךְ הַפַּעַם",
+"gloss": "I have sinned against YHWH your God and against you; and now, forgive please my sin only this time",
+"claim": "Pharaoh hastily summons Moses and Aaron, confesses sin against YHWH and them, and asks forgiveness and prayer to remove 'this death'.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "Pharaoh",
+"ref": "Exod.10.20",
+"note": "the narrator reports that YHWH again strengthened Pharaoh's heart and he did not send Israel"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "נָשָׂא",
+"gloss": "forgive"
+},
+{
+"lemma": "עָתַר",
+"gloss": "entreat"
+},
+{
+"lemma": "מָוֶת",
+"gloss": "death"
+}
+]
+},
+{
+"id": "Exod.10.18a",
+"ref": "Exod.10.18",
+"end": "Exod.10.20",
+"heb": "וַיַּהֲפֹךְ יְהוָה רוּחַ־יָם חָזָק מְאֹד וַיִּשָּׂא אֶת־הָאַרְבֶּה וַיִּתְקָעֵהוּ יָמָּה סּוּף … וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה וְלֹא שִׁלַּח אֶת־בְּנֵי יִשְׂרָאֵל",
+"gloss": "And YHWH turned a very strong sea wind and it lifted the locust and drove it into the Sea of Reeds … And YHWH strengthened the heart of Pharaoh, and he did not send the sons of Israel",
+"claim": "The narrator states that Moses entreated YHWH, who turned a strong west wind that drove the locusts into the Sea of Reeds leaving none, and that YHWH strengthened Pharaoh's heart so he did not send Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'יַם־סוּף' (Sea of Reeds) identification is not specified"
+},
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "יַם סוּף",
+"gloss": "Sea of Reeds"
+},
+{
+"lemma": "תָּקַע",
+"gloss": "drive"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+}
+]
+},
+{
+"id": "Exod.10.21a",
+"ref": "Exod.10.21",
+"end": "Exod.10.23",
+"heb": "וַיְהִי חֹשֶׁךְ־אֲפֵלָה בְּכָל־אֶרֶץ מִצְרַיִם שְׁלֹשֶׁת יָמִים … וּלְכָל־בְּנֵי יִשְׂרָאֵל הָיָה אוֹר בְּמוֹשְׁבֹתָם",
+"gloss": "and there was thick darkness in all the land of Egypt three days … and for all the sons of Israel there was light in their dwellings",
+"claim": "The narrator states that when Moses stretched his hand to the sky there was thick darkness in Egypt for three days so that no one saw another or rose from his place, but the Israelites had light in their dwellings.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"metaCandidate": "Khamsin sandstorms in Egypt",
+"flag": {
+"reason": "'וְיָמֵשׁ חֹשֶׁךְ' (darkness that can be felt) is a rare expression"
+},
+"keyTerms": [
+{
+"lemma": "חֹשֶׁךְ",
+"gloss": "darkness"
+},
+{
+"lemma": "אֲפֵלָה",
+"gloss": "gloom"
+},
+{
+"lemma": "אוֹר",
+"gloss": "light"
+},
+{
+"lemma": "מוֹשָׁב",
+"gloss": "dwelling"
+}
+]
+},
+{
+"id": "Exod.10.24a",
+"ref": "Exod.10.24",
+"end": "Exod.10.24",
+"heb": "לְכוּ עִבְדוּ אֶת־יְהוָה רַק צֹאנְכֶם וּבְקַרְכֶם יֻצָּג גַּם־טַפְּכֶם יֵלֵךְ עִמָּכֶם",
+"gloss": "Go, serve YHWH; only your flocks and your herds shall be left behind; your little ones also may go with you",
+"claim": "Pharaoh permits all the people, including children, to go and serve YHWH but requires that flocks and herds stay.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "צֹאן",
+"gloss": "flock"
+},
+{
+"lemma": "יָצַג",
+"gloss": "leave behind"
+},
+{
+"lemma": "טַף",
+"gloss": "little ones"
+}
+]
+},
+{
+"id": "Exod.10.25a",
+"ref": "Exod.10.25",
+"end": "Exod.10.26",
+"heb": "וְגַם־מִקְנֵנוּ יֵלֵךְ עִמָּנוּ לֹא תִשָּׁאֵר פַּרְסָה … וַאֲנַחְנוּ לֹא־נֵדַע מַה־נַּעֲבֹד אֶת־יְהוָה עַד־בֹּאֵנוּ שָׁמָּה",
+"gloss": "And also our livestock will go with us; not a hoof will be left … and we do not know with what we shall serve YHWH until we come there",
+"claim": "Moses insists that Pharaoh must provide sacrifices and that all livestock go, since they do not know what they must offer to YHWH until they arrive.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "פַּרְסָה",
+"gloss": "hoof"
+},
+{
+"lemma": "מִקְנֶה",
+"gloss": "livestock"
+}
+]
+},
+{
+"id": "Exod.10.27a",
+"ref": "Exod.10.27",
+"end": "Exod.10.27",
+"heb": "וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה וְלֹא אָבָה לְשַׁלְּחָם",
+"gloss": "And YHWH strengthened the heart of Pharaoh, and he was not willing to send them",
+"claim": "The narrator states that YHWH strengthened Pharaoh's heart and he was unwilling to send them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'heart of Pharaoh was strong/heavy' clause closing a plague episode"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "אָבָה",
+"gloss": "be willing"
+}
+]
+},
+{
+"id": "Exod.10.28a",
+"ref": "Exod.10.28",
+"end": "Exod.10.29",
+"heb": "לֵךְ מֵעָלָי הִשָּׁמֶר לְךָ אֶל־תֹּסֶף רְאוֹת פָּנַי כִּי בְּיוֹם רְאֹתְךָ פָנַי תָּמוּת … וַיֹּאמֶר מֹשֶׁה כֵּן דִּבַּרְתָּ לֹא־אֹסִף עוֹד רְאוֹת פָּנֶיךָ",
+"gloss": "Go from me; guard yourself, do not see my face again, for on the day you see my face you shall die … And Moses said: You have spoken rightly; I will not see your face again",
+"claim": "Pharaoh dismisses Moses, threatening death if he sees his face again; Moses replies that it will be as Pharaoh said and he will not see his face again.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"flag": {
+"reason": "Moses continues speaking to Pharaoh in 11.4-8 and then departs (11.8); the sequence relative to 10.29 is not stated"
+},
+"keyTerms": [
+{
+"lemma": "פָּנִים",
+"gloss": "face"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "take heed"
+}
+]
+},
+{
+"id": "Exod.11.1a",
+"ref": "Exod.11.1",
+"end": "Exod.11.2",
+"heb": "עוֹד נֶגַע אֶחָד אָבִיא עַל־פַּרְעֹה וְעַל־מִצְרַיִם אַחֲרֵי־כֵן יְשַׁלַּח אֶתְכֶם מִזֶּה כְּשַׁלְּחוֹ כָּלָה גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה",
+"gloss": "One more plague I will bring upon Pharaoh and upon Egypt; after that he will send you from here; when he sends, completely he will surely drive you out from here",
+"claim": "YHWH tells Moses that he will bring one more plague after which Pharaoh will send them out completely, and that the people should ask their neighbours for silver and gold.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.6.1",
+"type": "repetition",
+"note": "'יגרשם/גרש יגרש'",
+"to": [
+"Exod.6.1a"
+]
+},
+{
+"ref": "Exod.3.22",
+"type": "repetition",
+"note": "asking for 'כלי כסף וכלי זהב'",
+"to": [
+"Exod.3.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶגַע",
+"gloss": "plague"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "article"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "ask"
+}
+]
+},
+{
+"id": "Exod.11.3a",
+"ref": "Exod.11.3",
+"end": "Exod.11.3",
+"heb": "וַיִּתֵּן יְהוָה אֶת־חֵן הָעָם בְּעֵינֵי מִצְרָיִם גַּם הָאִישׁ מֹשֶׁה גָּדוֹל מְאֹד בְּאֶרֶץ מִצְרַיִם בְּעֵינֵי עַבְדֵי־פַרְעֹה וּבְעֵינֵי הָעָם",
+"gloss": "And YHWH gave the favor of the people in the eyes of Egypt; also the man Moses was very great in the land of Egypt, in the eyes of the servants of Pharaoh and in the eyes of the people",
+"claim": "The narrator states that YHWH gave the people favor with the Egyptians and that Moses was very great in Egypt in the eyes of Pharaoh's servants and the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with evaluative verbless clause",
+"criterion": "wayyiqtol followed by verbless 'gam ha'ish Moshe gadol me'od'"
+},
+"setting": "Egypt",
+"priority": {
+"heb": "הָאִישׁ מֹשֶׁה גָּדוֹל מְאֹד",
+"note": "the narrator ranks Moses as very great in Egypt",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.3.21",
+"type": "fulfillment",
+"note": "'ונתתי את חן העם הזה בעיני מצרים'",
+"to": [
+"Exod.3.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵן",
+"gloss": "favour"
+},
+{
+"lemma": "גָּדוֹל",
+"gloss": "great"
+}
+]
+},
+{
+"id": "Exod.11.4a",
+"ref": "Exod.11.4",
+"end": "Exod.11.6",
+"heb": "כֹּה אָמַר יְהוָה כַּחֲצֹת הַלַּיְלָה אֲנִי יוֹצֵא בְּתוֹךְ מִצְרָיִם … וּמֵת כָּל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם … אֲשֶׁר כָּמֹהוּ לֹא נִהְיָתָה וְכָמֹהוּ לֹא תֹסִף",
+"gloss": "Thus says YHWH: About midnight I am going out in the midst of Egypt, and every firstborn in the land of Egypt shall die … such as there has not been and such as there shall not be again",
+"claim": "Moses announces YHWH's word that at midnight YHWH will go out through Egypt and every firstborn will die, from Pharaoh's to the slave-girl's and the cattle's, with an unprecedented great cry.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt, before Pharaoh",
+"priority": {
+"heb": "אֲשֶׁר כָּמֹהוּ לֹא נִהְיָתָה וְכָמֹהוּ לֹא תֹסִף",
+"note": "the cry is ranked as unequalled before or after",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.12.29",
+"type": "fulfillment",
+"note": "'מבכור פרעה הישב על כסאו'",
+"to": [
+"Exod.12.29a"
+]
+},
+{
+"ref": "Exod.4.23",
+"type": "fulfillment",
+"note": "death of Pharaoh's firstborn",
+"to": [
+"Exod.4.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֲצוֹת",
+"gloss": "midnight"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "צְעָקָה",
+"gloss": "cry"
+}
+]
+},
+{
+"id": "Exod.11.7a",
+"ref": "Exod.11.7",
+"end": "Exod.11.7",
+"heb": "וּלְכֹל בְּנֵי יִשְׂרָאֵל לֹא יֶחֱרַץ־כֶּלֶב לְשֹׁנוֹ לְמֵאִישׁ וְעַד־בְּהֵמָה לְמַעַן תֵּדְעוּן אֲשֶׁר יַפְלֶה יְהוָה בֵּין מִצְרַיִם וּבֵין יִשְׂרָאֵל",
+"gloss": "And against all the sons of Israel not a dog shall sharpen its tongue, from man to beast, in order that you may know that YHWH distinguishes between Egypt and Israel",
+"claim": "YHWH's word through Moses states that no dog will growl against any Israelite, so that Pharaoh may know that YHWH makes a distinction between Egypt and Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Pharaoh (through Moses)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic messenger speech",
+"criterion": "koh amar YHWH formula: God's first-person words delivered through a messenger"
+},
+"setting": "Egypt, before Pharaoh",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תֵּדְעוּן אֲשֶׁר יַפְלֶה יְהוָה בֵּין מִצְרַיִם וּבֵין יִשְׂרָאֵל",
+"gloss": "in order that you may know that YHWH distinguishes between Egypt and Israel",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.9.4",
+"type": "repetition",
+"note": "'והפלה יהוה בין ... ובין'",
+"to": [
+"Exod.9.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כֶּלֶב",
+"gloss": "dog"
+},
+{
+"lemma": "חָרַץ",
+"gloss": "sharpen (tongue)"
+},
+{
+"lemma": "פָּלָה",
+"gloss": "set apart"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "Exod.11.8a",
+"ref": "Exod.11.8",
+"end": "Exod.11.8",
+"heb": "וְיָרְדוּ כָל־עֲבָדֶיךָ אֵלֶּה אֵלַי וְהִשְׁתַּחֲוּוּ־לִי לֵאמֹר צֵא אַתָּה וְכָל־הָעָם אֲשֶׁר־בְּרַגְלֶיךָ וְאַחֲרֵי־כֵן אֵצֵא וַיֵּצֵא מֵעִם־פַּרְעֹה בָּחֳרִי־אָף",
+"gloss": "And all these your servants shall come down to me and bow to me, saying: Go out, you and all the people at your feet; and after that I will go out. And he went out from Pharaoh in hot anger",
+"claim": "Moses tells Pharaoh that his servants will bow to him and ask Israel to leave, after which he will go out; the narrator states that Moses left Pharaoh in great anger.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Pharaoh",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt, before Pharaoh",
+"keyTerms": [
+{
+"lemma": "הִשְׁתַּחֲוָה",
+"gloss": "bow down"
+},
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "חֳרִי אַף",
+"gloss": "burning anger"
+}
+]
+},
+{
+"id": "Exod.11.9a",
+"ref": "Exod.11.9",
+"end": "Exod.11.9",
+"heb": "לֹא־יִשְׁמַע אֲלֵיכֶם פַּרְעֹה לְמַעַן רְבוֹת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם",
+"gloss": "Pharaoh will not listen to you, in order that my wonders may be multiplied in the land of Egypt",
+"claim": "YHWH tells Moses that Pharaoh will not listen to them so that his wonders may be multiplied in Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH or koh amar YHWH"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן רְבוֹת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם",
+"gloss": "in order that my wonders may be multiplied in the land of Egypt",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.7.3",
+"type": "repetition",
+"note": "'והרביתי את אתתי ואת מופתי'",
+"to": [
+"Exod.7.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "רָבָה",
+"gloss": "multiply"
+}
+]
+},
+{
+"id": "Exod.11.10a",
+"ref": "Exod.11.10",
+"end": "Exod.11.10",
+"heb": "וּמֹשֶׁה וְאַהֲרֹן עָשׂוּ אֶת־כָּל־הַמֹּפְתִים הָאֵלֶּה לִפְנֵי פַרְעֹה וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה וְלֹא־שִׁלַּח אֶת־בְּנֵי־יִשְׂרָאֵל מֵאַרְצוֹ",
+"gloss": "And Moses and Aaron did all these wonders before Pharaoh, and YHWH strengthened the heart of Pharaoh, and he did not send the sons of Israel out of his land",
+"claim": "The narrator summarises that Moses and Aaron did all these wonders before Pharaoh, but YHWH strengthened his heart and he did not send Israel out.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "qatal summary clause followed by hardening wayyiqtol"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "מוֹפֵת",
+"gloss": "wonder"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Exod.12.1a",
+"ref": "Exod.12.1",
+"end": "Exod.12.2",
+"heb": "הַחֹדֶשׁ הַזֶּה לָכֶם רֹאשׁ חֳדָשִׁים רִאשׁוֹן הוּא לָכֶם לְחָדְשֵׁי הַשָּׁנָה",
+"gloss": "This month shall be for you the head of months; it is first for you of the months of the year",
+"claim": "YHWH declares to Moses and Aaron in Egypt that this month shall be the first of the months of the year for Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "calendrical decree",
+"criterion": "verbless declarative clauses in divine speech to Moses and Aaron"
+},
+"setting": "Egypt",
+"priority": {
+"heb": "רֹאשׁ חֳדָשִׁים רִאשׁוֹן הוּא לָכֶם",
+"note": "this month is ranked first and head of the months",
+"kind": "ranking"
+},
+"metaCandidate": "Ancient Near Eastern spring-new-year calendars (Babylonian Nisannu)",
+"keyTerms": [
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "month"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "beginning"
+},
+{
+"lemma": "רִאשׁוֹן",
+"gloss": "first"
+}
+]
+},
+{
+"id": "Exod.12.3a",
+"ref": "Exod.12.3",
+"end": "Exod.12.6",
+"heb": "בֶּעָשֹׂר לַחֹדֶשׁ הַזֶּה וְיִקְחוּ לָהֶם אִישׁ שֶׂה לְבֵית־אָבֹת שֶׂה לַבָּיִת … שֶׂה תָמִים זָכָר בֶּן־שָׁנָה … וְשָׁחֲטוּ אֹתוֹ כֹּל קְהַל עֲדַת־יִשְׂרָאֵל בֵּין הָעַרְבָּיִם",
+"gloss": "On the tenth of this month let them take for themselves each a lamb for a father's house, a lamb for a house … a lamb without blemish, male, a year old … and all the assembly of the congregation of Israel shall slaughter it between the evenings",
+"claim": "YHWH prescribes that each household take an unblemished yearling male lamb or kid on the tenth of the month, sharing with a neighbour if small, keep it until the fourteenth, and slaughter it at twilight.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for the congregation of Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'בֵּין הָעַרְבָּיִם' (between the two evenings) is a time expression of uncertain extent"
+},
+"keyTerms": [
+{
+"lemma": "שֶׂה",
+"gloss": "lamb"
+},
+{
+"lemma": "בֵּית אָב",
+"gloss": "father's house"
+},
+{
+"lemma": "תָּמִים",
+"gloss": "unblemished"
+},
+{
+"lemma": "שָׁחַט",
+"gloss": "slaughter"
+}
+]
+},
+{
+"id": "Exod.12.7a",
+"ref": "Exod.12.7",
+"end": "Exod.12.7",
+"heb": "וְלָקְחוּ מִן־הַדָּם וְנָתְנוּ עַל־שְׁתֵּי הַמְּזוּזֹת וְעַל־הַמַּשְׁקוֹף עַל הַבָּתִּים אֲשֶׁר־יֹאכְלוּ אֹתוֹ בָּהֶם",
+"gloss": "And they shall take of the blood and put it on the two doorposts and on the lintel, on the houses in which they eat it",
+"claim": "YHWH prescribes that the blood be put on the doorposts and lintel of the houses where the lamb is eaten.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "מְזוּזָה",
+"gloss": "doorpost"
+},
+{
+"lemma": "מַשְׁקוֹף",
+"gloss": "lintel"
+}
+]
+},
+{
+"id": "Exod.12.8a",
+"ref": "Exod.12.8",
+"end": "Exod.12.10",
+"heb": "וְאָכְלוּ אֶת־הַבָּשָׂר בַּלַּיְלָה הַזֶּה צְלִי־אֵשׁ וּמַצּוֹת עַל־מְרֹרִים יֹאכְלֻהוּ … וְלֹא־תוֹתִירוּ מִמֶּנּוּ עַד־בֹּקֶר",
+"gloss": "And they shall eat the flesh in this night, roasted with fire, and unleavened bread with bitter herbs they shall eat it … and you shall not leave any of it until morning",
+"claim": "YHWH prescribes that the meat be eaten that night roasted, with unleavened bread and bitter herbs, not raw or boiled, head, legs and innards together, and that nothing remain till morning, leftovers being burned.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "מָרוֹר",
+"gloss": "bitter herbs"
+},
+{
+"lemma": "צָלִי",
+"gloss": "roasted"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+}
+]
+},
+{
+"id": "Exod.12.11a",
+"ref": "Exod.12.11",
+"end": "Exod.12.11",
+"heb": "וְכָכָה תֹּאכְלוּ אֹתוֹ מָתְנֵיכֶם חֲגֻרִים נַעֲלֵיכֶם בְּרַגְלֵיכֶם וּמַקֶּלְכֶם בְּיֶדְכֶם וַאֲכַלְתֶּם אֹתוֹ בְּחִפָּזוֹן פֶּסַח הוּא לַיהוָה",
+"gloss": "And thus you shall eat it: your loins girded, your sandals on your feet and your staff in your hand, and you shall eat it in haste; it is YHWH's passover",
+"claim": "YHWH prescribes that the meal be eaten in haste, dressed for travel, and names it the passover of YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'פֶּסַח' etymology and meaning ('passing over' / 'protecting') given only by the play in 12.13, 23, 27"
+},
+"keyTerms": [
+{
+"lemma": "פֶּסַח",
+"gloss": "passover"
+},
+{
+"lemma": "חִפָּזוֹן",
+"gloss": "haste"
+},
+{
+"lemma": "מָתְנַיִם",
+"gloss": "loins"
+},
+{
+"lemma": "מַקֵּל",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.12.12a",
+"ref": "Exod.12.12",
+"end": "Exod.12.13",
+"heb": "וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם בַּלַּיְלָה הַזֶּה וְהִכֵּיתִי כָל־בְּכוֹר … וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים אֲנִי יְהוָה … וְרָאִיתִי אֶת־הַדָּם וּפָסַחְתִּי עֲלֵכֶם",
+"gloss": "And I will pass through the land of Egypt in this night and strike every firstborn … and on all the gods of Egypt I will execute judgments; I am YHWH … and I will see the blood and pass over you",
+"claim": "YHWH declares that he will pass through Egypt that night, strike every firstborn of man and beast, execute judgments on all the gods of Egypt, and, seeing the blood as a sign, pass over Israel so no plague destroys them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"god_nature",
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Num.33.4",
+"type": "repetition",
+"note": "'ובאלהיהם עשה יהוה שפטים'",
+"to": [
+"Num.33.3a"
+]
+},
+{
+"ref": "Exod.12.23",
+"type": "repetition",
+"note": "'ופסח ... וראה את הדם'",
+"to": [
+"Exod.12.21a"
+]
+}
+],
+"metaCandidate": "Egyptian pantheon and cults (gods of Egypt as objects of judgment)",
+"keyTerms": [
+{
+"lemma": "עָבַר",
+"gloss": "pass through"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "שְׁפָטִים",
+"gloss": "judgements"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+}
+]
+},
+{
+"id": "Exod.12.14a",
+"ref": "Exod.12.14",
+"end": "Exod.12.14",
+"heb": "וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן וְחַגֹּתֶם אֹתוֹ חַג לַיהוָה לְדֹרֹתֵיכֶם חֻקַּת עוֹלָם תְּחָגֻּהוּ",
+"gloss": "And this day shall be for you a memorial, and you shall celebrate it as a feast to YHWH; throughout your generations as an eternal statute you shall celebrate it",
+"claim": "YHWH ordains that this day be a memorial and a feast to YHWH, kept as an eternal statute through the generations.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "זִכָּרוֹן",
+"gloss": "memorial"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Exod.12.15a",
+"ref": "Exod.12.15",
+"end": "Exod.12.16",
+"heb": "שִׁבְעַת יָמִים מַצּוֹת תֹּאכֵלוּ אַךְ בַּיּוֹם הָרִאשׁוֹן תַּשְׁבִּיתוּ שְּׂאֹר מִבָּתֵּיכֶם כִּי כָּל־אֹכֵל חָמֵץ וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִיִּשְׂרָאֵל",
+"gloss": "Seven days you shall eat unleavened bread; only on the first day you shall remove leaven from your houses, for anyone eating leavened food, that soul shall be cut off from Israel",
+"claim": "YHWH prescribes seven days of unleavened bread, removal of leaven on the first day, cutting off for anyone who eats leaven, and holy convocations without work on the first and seventh days except food preparation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "lo/al + yiqtol prohibition, with karet penalty clause"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "שְׂאֹר",
+"gloss": "leaven"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "Exod.12.17a",
+"ref": "Exod.12.17",
+"end": "Exod.12.17",
+"heb": "וּשְׁמַרְתֶּם אֶת־הַמַּצּוֹת כִּי בְּעֶצֶם הַיּוֹם הַזֶּה הוֹצֵאתִי אֶת־צִבְאוֹתֵיכֶם מֵאֶרֶץ מִצְרָיִם",
+"gloss": "And you shall keep the unleavened bread, for on this very day I brought your hosts out of the land of Egypt",
+"claim": "YHWH commands that the feast of unleavened bread be kept as an eternal statute because on this very day he brought Israel's hosts out of Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בְּעֶצֶם הַיּוֹם הַזֶּה הוֹצֵאתִי אֶת־צִבְאוֹתֵיכֶם מֵאֶרֶץ מִצְרָיִם",
+"gloss": "for on this very day I brought your hosts out of the land of Egypt",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "the perfect 'הוֹצֵאתִי' speaks of the exodus as accomplished before it is narrated"
+},
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "חֻקָּה",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Exod.12.18a",
+"ref": "Exod.12.18",
+"end": "Exod.12.20",
+"heb": "שִׁבְעַת יָמִים שְׂאֹר לֹא יִמָּצֵא בְּבָתֵּיכֶם כִּי כָּל־אֹכֵל מַחְמֶצֶת וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעֲדַת יִשְׂרָאֵל בַּגֵּר וּבְאֶזְרַח הָאָרֶץ",
+"gloss": "Seven days leaven shall not be found in your houses, for anyone eating what is leavened, that soul shall be cut off from the congregation of Israel, whether sojourner or native of the land",
+"claim": "YHWH prescribes unleavened bread from the evening of the fourteenth to the evening of the twenty-first of the first month, with no leaven in houses, the penalty of cutting off applying to sojourner and native alike.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron (for Israel)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "lo/al + yiqtol prohibition, with karet penalty clause"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "שְׂאֹר",
+"gloss": "leaven"
+},
+{
+"lemma": "מַחְמֶצֶת",
+"gloss": "leavened food"
+}
+]
+},
+{
+"id": "Exod.12.21a",
+"ref": "Exod.12.21",
+"end": "Exod.12.23",
+"heb": "וְעָבַר יְהוָה לִנְגֹּף אֶת־מִצְרַיִם וְרָאָה אֶת־הַדָּם … וּפָסַח יְהוָה עַל־הַפֶּתַח וְלֹא יִתֵּן הַמַּשְׁחִית לָבֹא אֶל־בָּתֵּיכֶם לִנְגֹּף",
+"gloss": "And YHWH will pass through to strike Egypt and will see the blood … and YHWH will pass over the door and will not let the destroyer come into your houses to strike",
+"claim": "Moses instructs the elders to slaughter the passover, apply the blood with hyssop to lintel and doorposts, and stay indoors till morning, because YHWH will pass through to strike Egypt and will pass over the marked doors, not letting the destroyer enter.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the elders of Israel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'הַמַּשְׁחִית' (the destroyer) is distinguished from YHWH in 12.23 but YHWH is the striker in 12.12-13; relation not specified"
+},
+"keyTerms": [
+{
+"lemma": "פֶּסַח",
+"gloss": "passover"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "מַשְׁחִית",
+"gloss": "destroyer"
+}
+]
+},
+{
+"id": "Exod.12.24a",
+"ref": "Exod.12.24",
+"end": "Exod.12.27",
+"heb": "וּשְׁמַרְתֶּם אֶת־הַדָּבָר הַזֶּה לְחָק־לְךָ וּלְבָנֶיךָ עַד־עוֹלָם … וַאֲמַרְתֶּם זֶבַח־פֶּסַח הוּא לַיהוָה אֲשֶׁר פָּסַח עַל־בָּתֵּי בְנֵי־יִשְׂרָאֵל בְּמִצְרַיִם",
+"gloss": "And you shall keep this word as a statute for you and for your sons forever … and you shall say: It is the sacrifice of passover to YHWH, who passed over the houses of the sons of Israel in Egypt",
+"claim": "Moses commands that this rite be kept forever, also in the promised land, and that when children ask its meaning, the answer be that it is YHWH's passover sacrifice because he passed over Israel's houses when striking Egypt; the people bow down.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the elders of Israel (for the people)",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "catechetical instruction",
+"criterion": "'when your son asks ... you shall say' formula"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.13.14",
+"type": "formula",
+"note": "'והיה כי ישאלך בנך ... ואמרת'",
+"to": [
+"Exod.13.14a"
+]
+},
+{
+"ref": "Deut.6.20",
+"type": "formula",
+"note": "son's question and prescribed answer",
+"to": [
+"Deut.6.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּסַח",
+"gloss": "passover"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Exod.12.28a",
+"ref": "Exod.12.28",
+"end": "Exod.12.28",
+"heb": "וַיֵּלְכוּ וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וְאַהֲרֹן כֵּן עָשׂוּ",
+"gloss": "And the sons of Israel went and did as YHWH had commanded Moses and Aaron; so they did",
+"claim": "The narrator states that the Israelites did as YHWH commanded Moses and Aaron.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "compliance formula",
+"criterion": "wayyiqtol with 'ka'asher tsivvah YHWH ... ken asu'"
+},
+"setting": "Egypt",
+"keyTerms": [
+{
+"lemma": "צָוָה",
+"gloss": "command"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Exod.12.29a",
+"ref": "Exod.12.29",
+"end": "Exod.12.30",
+"heb": "וַיְהִי בַּחֲצִי הַלַּיְלָה וַיהוָה הִכָּה כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם … וַתְּהִי צְעָקָה גְדֹלָה בְּמִצְרָיִם כִּי־אֵין בַּיִת אֲשֶׁר אֵין־שָׁם מֵת",
+"gloss": "And it was at midnight, and YHWH struck every firstborn in the land of Egypt … and there was a great cry in Egypt, for there was no house where there was not one dead",
+"claim": "The narrator states that at midnight YHWH struck every firstborn in Egypt, from Pharaoh's to the captive's and the cattle's, and there was a great cry because every house had a dead person.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.11.5",
+"type": "fulfillment",
+"note": "near-verbatim 'מבכור פרעה הישב על כסאו'",
+"to": [
+"Exod.11.4a"
+]
+},
+{
+"ref": "Exod.11.6",
+"type": "fulfillment",
+"note": "'צעקה גדלה'",
+"to": [
+"Exod.11.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "צְעָקָה",
+"gloss": "outcry"
+}
+]
+},
+{
+"id": "Exod.12.31a",
+"ref": "Exod.12.31",
+"end": "Exod.12.32",
+"heb": "קוּמוּ צְּאוּ מִתּוֹךְ עַמִּי גַּם־אַתֶּם גַּם־בְּנֵי יִשְׂרָאֵל וּלְכוּ עִבְדוּ אֶת־יְהוָה כְּדַבֶּרְכֶם … וָלֵכוּ וּבֵרַכְתֶּם גַּם־אֹתִי",
+"gloss": "Rise, go out from the midst of my people, both you and the sons of Israel, and go, serve YHWH as you have spoken … and go, and bless me also",
+"claim": "Pharaoh summons Moses and Aaron by night and tells them to leave with the Israelites and their flocks and herds to serve YHWH as they said, and to bless him also.",
+"speaker": {
+"type": "human",
+"name": "Pharaoh",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.10.29",
+"type": "callback",
+"note": "Pharaoh summons Moses after 'לא אסף עוד ראות פניך'",
+"to": [
+"Exod.10.28a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Exod.12.33a",
+"ref": "Exod.12.33",
+"end": "Exod.12.36",
+"heb": "וַתֶּחֱזַק מִצְרַיִם עַל־הָעָם לְמַהֵר לְשַׁלְּחָם מִן־הָאָרֶץ כִּי אָמְרוּ כֻּלָּנוּ מֵתִים … וַיהוָה נָתַן אֶת־חֵן הָעָם בְּעֵינֵי מִצְרַיִם וַיַּשְׁאִלוּם וַיְנַצְּלוּ אֶת־מִצְרָיִם",
+"gloss": "And Egypt was urgent upon the people to send them quickly from the land, for they said: We are all dead … and YHWH gave the people favor in the eyes of Egypt, and they lent to them, and they plundered Egypt",
+"claim": "The narrator states that the Egyptians urged Israel to leave quickly, fearing death; the people carried unleavened dough, asked the Egyptians for silver, gold and clothing as Moses had said, and YHWH gave them favor so that they plundered Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.3.22",
+"type": "fulfillment",
+"note": "'ונצלתם את מצרים' realised as 'וינצלו את מצרים'",
+"to": [
+"Exod.3.21a"
+]
+},
+{
+"ref": "Exod.11.2",
+"type": "fulfillment",
+"note": "asking for silver and gold",
+"to": [
+"Exod.11.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send away"
+},
+{
+"lemma": "בָּצֵק",
+"gloss": "dough"
+},
+{
+"lemma": "נָצַל",
+"gloss": "plunder"
+}
+]
+},
+{
+"id": "Exod.12.37a",
+"ref": "Exod.12.37",
+"end": "Exod.12.38",
+"heb": "וַיִּסְעוּ בְנֵי־יִשְׂרָאֵל מֵרַעְמְסֵס סֻכֹּתָה כְּשֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי הַגְּבָרִים לְבַד מִטָּף … וְגַם־עֵרֶב רַב עָלָה אִתָּם",
+"gloss": "And the sons of Israel journeyed from Raamses to Succoth, about six hundred thousand on foot, the men, besides little ones; and also a great mixed multitude went up with them",
+"claim": "The narrator states that Israel journeyed from Raamses to Succoth, about six hundred thousand men on foot besides children, with a mixed multitude and very many livestock.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary with census figure",
+"criterion": "wayyisu 'from X to Y' formula with numerical summary"
+},
+"setting": "from Raamses to Succoth",
+"links": [
+{
+"ref": "Num.11.21",
+"type": "repetition",
+"note": "'שש מאות אלף רגלי'",
+"to": [
+"Num.11.21a"
+]
+}
+],
+"metaCandidate": "Population figures and demography of Late Bronze Age Egypt and Sinai; location of Raamses (Pi-Ramesses) and Succoth (Tjeku, Wadi Tumilat)",
+"flag": {
+"reason": "'אֶלֶף' may denote a numeral or a military/clan unit; '600,000' read at face value"
+},
+"meta": [
+{
+"key": "pi_ramesses",
+"relation": "corroborates",
+"note": "Pi-Ramesses corroborates the starting point Raamses as a 13th-century Delta city. The figure of about six hundred thousand men lacks external attestation.",
+"basis": "direct",
+"uncertain": false,
+"name": "Pi-Ramesses (Qantir)",
+"tier": 2
+},
+{
+"key": "pithom_wadi_tumilat",
+"relation": "corroborates",
+"note": "Egyptian Tjeku (Tkw) in the Wadi Tumilat, attested in Papyrus Anastasi VI, is generally equated with Succoth, corroborating the toponym and its frontier location. The scale of the departure is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Pithom and the Wadi Tumilat (Tell el-Maskhuta, Tell er-Retaba, Tjeku)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָסַע",
+"gloss": "journey"
+},
+{
+"lemma": "רַגְלִי",
+"gloss": "footman"
+},
+{
+"lemma": "עֵרֶב",
+"gloss": "mixed multitude"
+}
+]
+},
+{
+"id": "Exod.12.39a",
+"ref": "Exod.12.39",
+"end": "Exod.12.39",
+"heb": "וַיֹּאפוּ אֶת־הַבָּצֵק אֲשֶׁר הוֹצִיאוּ מִמִּצְרַיִם עֻגֹת מַצּוֹת כִּי לֹא חָמֵץ כִּי־גֹרְשׁוּ מִמִּצְרַיִם וְלֹא יָכְלוּ לְהִתְמַהְמֵהַּ",
+"gloss": "And they baked the dough which they brought out of Egypt as cakes of unleavened bread, for it was not leavened, because they were driven out of Egypt and could not delay",
+"claim": "The narrator explains that they baked unleavened cakes because the dough had not risen, as they had been driven out and could not delay or prepare provisions.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with explanatory ki-clause",
+"criterion": "wayyiqtol plus causal ki-clauses"
+},
+"setting": "Succoth",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־גֹרְשׁוּ מִמִּצְרַיִם",
+"gloss": "because they were driven out of Egypt",
+"class": "causal",
+"who": "the narrator's explanation"
+}
+],
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "בָּצֵק",
+"gloss": "dough"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.12.40a",
+"ref": "Exod.12.40",
+"end": "Exod.12.41",
+"heb": "וּמוֹשַׁב בְּנֵי יִשְׂרָאֵל אֲשֶׁר יָשְׁבוּ בְּמִצְרָיִם שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה … וַיְהִי בְּעֶצֶם הַיּוֹם הַזֶּה יָצְאוּ כָּל־צִבְאוֹת יְהוָה מֵאֶרֶץ מִצְרָיִם",
+"gloss": "And the dwelling of the sons of Israel which they dwelt in Egypt was four hundred and thirty years … and it was on this very day that all the hosts of YHWH went out from the land of Egypt",
+"claim": "The narrator states that Israel dwelt in Egypt 430 years and that at the end of 430 years, on that very day, all the hosts of YHWH left Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "chronological notice",
+"criterion": "verbless/qatal chronological statement with 'be'etsem hayyom hazzeh'"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Gen.15.13",
+"type": "callback",
+"note": "'ארבע מאות שנה' of affliction in a land not theirs",
+"to": [
+"Gen.15.12a"
+]
+}
+],
+"divergence": "SP and LXX are known to read 'in the land of Egypt and in the land of Canaan' (unverified)",
+"metaCandidate": "Chronology of Israel in Egypt (Hyksos period, New Kingdom)",
+"flag": {
+"reason": "known textual divergence on what the 430 years cover"
+},
+"meta": [
+{
+"key": "tell_el_daba_avaris",
+"relation": "silent",
+"note": "Tell el-Dab'a attests Levantine settlement in the eastern Delta for about 250 years until the Hyksos expulsion c. 1550 BCE, but does not attest an Israelite sojourn of 430 years or an exodus. The 400-Year Stela of Ramesses II, a separate witness, has been compared without consensus.",
+"basis": "inference",
+"uncertain": true,
+"name": "Tell el-Dab'a (Avaris), Hyksos capital",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מוֹשָׁב",
+"gloss": "dwelling"
+},
+{
+"lemma": "שָׁנָה",
+"gloss": "year"
+},
+{
+"lemma": "צָבָא",
+"gloss": "host"
+}
+]
+},
+{
+"id": "Exod.12.42a",
+"ref": "Exod.12.42",
+"end": "Exod.12.42",
+"heb": "לֵיל שִׁמֻּרִים הוּא לַיהוָה לְהוֹצִיאָם מֵאֶרֶץ מִצְרָיִם הוּא־הַלַּיְלָה הַזֶּה לַיהוָה שִׁמֻּרִים לְכָל־בְּנֵי יִשְׂרָאֵל לְדֹרֹתָם",
+"gloss": "It is a night of watching for YHWH, to bring them out of the land of Egypt; this night is YHWH's, a watching for all the sons of Israel throughout their generations",
+"claim": "The narrator states that this night was one of watching by YHWH to bring Israel out, and is to be a night of watching to YHWH for all Israel through their generations.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "narrator's statute declaration",
+"criterion": "verbless clauses with 'ledorotam'"
+},
+"setting": "Egypt",
+"flag": {
+"reason": "'שִׁמֻּרִים' (vigil/keeping) is a rare word"
+},
+"keyTerms": [
+{
+"lemma": "לַיִל",
+"gloss": "night"
+},
+{
+"lemma": "שִׁמֻּרִים",
+"gloss": "watching"
+},
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+}
+]
+}
+]

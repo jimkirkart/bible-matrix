@@ -1,0 +1,115 @@
+{
+ "unit": "1Kgs-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "1Kgs.1.5a",
+   "ref": "2Sam.15.1",
+   "note": "וַיַּעַשׂ לוֹ רֶכֶב וּפָרָשִׁים וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו (1 Kgs 1:5) / וַיַּעַשׂ לוֹ אַבְשָׁלוֹם מֶרְכָּבָה וְסֻסִים וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו (2 Sam 15:1): shared וַיַּעַשׂ לוֹ and וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו; the chariot nouns differ (רֶכֶב / מֶרְכָּבָה, shared root רכב)",
+   "reason": "רֶכֶב is not in 2 Sam 15:1, which has מֶרְכָּבָה; both forms are now quoted."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Kgs.1.49a",
+   "ref": "Exod.21.14",
+   "reason": "The passages share only the word for altar; the link rests on the theme of refuge, which the text does not connect to Exod 21:14."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.1.49a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the removed Exod 21:14 link."
+  },
+  {
+   "op": "retarget",
+   "id": "1Kgs.2.3a",
+   "ref": "Josh.1.8",
+   "new": "Josh.1.7",
+   "note": "לְמַעַן תַּשְׂכִּיל (1 Kgs 2:3 and Josh 1:7), with the torah of Moses: כַּכָּתוּב בְּתוֹרַת מֹשֶׁה (1 Kgs 2:3) / כְּכָל־הַתּוֹרָה אֲשֶׁר צִוְּךָ מֹשֶׁה (Josh 1:7)",
+   "reason": "Josh 1:8 has neither תּוֹרַת מֹשֶׁה nor לְמַעַן תַּשְׂכִּיל; Josh 1:7 has לְמַעַן תַּשְׂכִּיל verbatim and names Moses, so the link is moved there."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.2.19a",
+   "field": "claim",
+   "value": "The narrator states that Solomon rose, bowed to his mother and seated her at his right; when she asks that Abishag be given to Adonijah, Solomon replies that she might as well ask the kingship for him, since he is his elder brother, and for Abiathar the priest and Joab son of Zeruiah.",
+   "reason": "וְלוֹ וּלְאֶבְיָתָר הַכֹּהֵן וּלְיוֹאָב continues \"ask the kingship for him\": for him and for Abiathar and Joab, not \"he has them with him\"."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.2.42a",
+   "field": "gloss",
+   "value": "did I not make you swear by YHWH … and why did you not keep the oath of YHWH … and YHWH will return your evil on your head, and King Solomon is blessed",
+   "reason": "וְהֵשִׁיב is a sequential perfect and is rendered with future reference, in line with the claim."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.3.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַבָּמָה הַגְּדוֹלָה is a positive adjective with no comparison, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.5.4a",
+   "field": "flag",
+   "value": {
+    "reason": "עֵבֶר הַנָּהָר ('Beyond the River') here names the region west of the Euphrates, from Tiphsah to Gaza, as seen from the east; the perspective of the phrase is uncertain."
+   },
+   "reason": "The flag relied on an outside administrative framework stated from memory; it now rests on what the verse itself says."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.6.1a",
+   "field": "divergence",
+   "value": "LXX (3 Kingdoms 6:1) is reported to read the 440th year and to arrange the surrounding material differently, with material corresponding to MT 5:31-32 following 6:1.",
+   "reason": "The earlier wording (\"after other material\") inverted or blurred the reported order; the description is corrected and remains unverified."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.6.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX number (440) and the LXX order at 6:1 have not been checked against an edition."
+   },
+   "reason": "The flag now covers both parts of the unverified divergence."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.6.8a",
+   "field": "claim",
+   "value": "The narrator states that the entrance to the middle side-chamber was at the right shoulder of the house (כֶּתֶף הַבַּיִת הַיְמָנִית), with לוּלִּים (stairs or trapdoors) going up to the middle and third storeys; that the house was finished and roofed with cedar beams and planks; and that the side structure was five cubits high and joined to the house with cedar.",
+   "reason": "The claim had read \"right shoulder\" as \"south side\" without saying so and dropped הַצֵּלָע הַתִּיכֹנָה; it now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.6.8a",
+   "field": "divergence",
+   "value": "6:8 LXX reportedly reads \"lower\" for הַתִּיכֹנָה; 6:10 ketiv היצוע / qere הַיָּצִיעַ.",
+   "reason": "The ketiv/qere at 6:10 has been checked against OSHB and its qere supplied; the LXX reading remains unchecked and is flagged."
+  },
+  {
+   "op": "set",
+   "id": "1Kgs.6.8a",
+   "field": "flag",
+   "value": {
+    "reason": "לוּלִּים (stair? trapdoor?) is a hapax; reading uncertain. The reported LXX \"lower\" at 6:8 has not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag now records that status."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.3.10a",
+   "finding": "EX9: 1 Kgs 3:10 and 3:15 ENG \"LORD\" where the Hebrew has אֲדֹנָי.",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  },
+  {
+   "op": "nochange",
+   "id": "1Kgs.4.14a",
+   "finding": "EX10: 1 Kgs 4:19 ENG adds \"over all the officers\".",
+   "reason": "The wording may be the source edition's own rendering and is in a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,139 @@
+{
+ "unit": "Acts-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Acts.21.37a",
+   "field": "claim",
+   "value": "The tribune asks Paul whether he knows Greek and whether he is not then the Egyptian who earlier stirred up and led four thousand sicarii into the desert; Paul declares he is a Jew of Tarsus in Cilicia, citizen of no insignificant city, and asks to speak; permitted, he motioned to the people and addressed them in the Hebrew dialect.",
+   "reason": "The text gives only the question Ἑλληνιστὶ γινώσκεις; followed by οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος; the tribune's surprise is an inference the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Acts.24.14a",
+   "field": "ambiguity",
+   "value": "Whether αὐτοὶ οὗτοι (24:15) includes all the accusers or the Pharisee party only is left open.",
+   "reason": "The note cited ἡμεῖς in 24:15, which does not stand in the verse; only αὐτοὶ οὗτοι is printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.25.1a",
+   "ref": "Acts.23.16",
+   "note": "Acts 25:3 ἐνέδραν ποιοῦντες ἀνελεῖν αὐτὸν; Acts 23:16 ἀκούσας … τὴν ἐνέδραν, the earlier ambush plot against Paul (same noun, different case)",
+   "reason": "The note quoted ἀνελεῖν αὐτόν as standing in Acts 23:16, but those words are in 23:15; only the noun ἐνέδρα is shared with the cited verse, and the note now quotes the forms as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.25.9a",
+   "ref": "Acts.24.27",
+   "note": "Acts 25:9 χάριν καταθέσθαι (Festus); Acts 24:27 χάριτα καταθέσθαι (Felix): the same expression with a different form of the noun",
+   "reason": "The note quoted Acts 24:27 as χάριν καταθέσθαι, but the verse reads χάριτα καταθέσθαι; both forms are now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "Acts.26.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον in 26:20 orders the places of proclamation (Damascus first, then Jerusalem, Judea and the nations), as the note itself says; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.26.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτος ἐξ ἀναστάσεως νεκρῶν (26:23) states that the Christ is first in order from the resurrection of the dead; it has no comparative or superlative of rank, and sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.27.42a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρώτους in 27:43 orders who should go to land first, as the note itself says; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.28.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "τῷ πρώτῳ τῆς νήσου is Publius' title ('the first man of the island'); a title used without comparison is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.28.11a",
+   "field": "claim",
+   "value": "The narrator states that after three months they sailed in an Alexandrian ship with the Dioscuri emblem, put in at Syracuse three days, reached Rhegium, and, after a day there when a south wind sprang up, came to Puteoli on the second day, found brothers there and stayed seven days, and so came to Rome.",
+   "reason": "The text reads μετὰ μίαν ἡμέραν ἐπιγενομένου νότου δευτεραῖοι ἤλθομεν εἰς Ποτιόλους: they reached Puteoli on the second day, after a day at Rhegium, not 'the next day'."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.28.25a",
+   "ref": "Isa.6.10",
+   "note": "Acts 28:27 ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου … καὶ ἰάσομαι αὐτούς; Isa 6:10 הַשְׁמֵן לֵב־הָעָם הַזֶּה … וָשָׁב וְרָפָא לוֹ. Where the Hebrew opens with the imperative הַשְׁמֵן ('make fat'), Acts has the passive ἐπαχύνθη; for the waw-consecutive perfect וְרָפָא לוֹ ('and one heal him') Acts has the first-person future ἰάσομαι αὐτούς. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note called וְרָפָא לוֹ an imperative; it is a waw-consecutive perfect, and only the opening verbs (הַשְׁמֵן and the following) are imperatives. The note now states the forms correctly and leaves the Greek Old Testament unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.22.12a",
+   "ref": "Acts.9.17",
+   "note": "Acts 22:13 Σαοὺλ ἀδελφέ, ἀνάβλεψον; Acts 9:17 Σαοὺλ ἀδελφέ … ὅπως ἀναβλέψῃς (the same address verbatim, and a shared root in ἀνάβλεψον / ἀναβλέψῃς)",
+   "reason": "The note quoted the lemma ἀναβλέπω, which stands as printed in neither verse; it now quotes the actual forms and marks the shared root."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.24.14a",
+   "ref": "Acts.24.5",
+   "note": "Acts 24:14 τὴν ὁδὸν ἣν λέγουσιν αἵρεσιν; Acts 24:5 τῆς τῶν Ναζωραίων αἱρέσεως (same noun, different case), taking up the accusers' word",
+   "reason": "The note quoted the lemma αἵρεσις, which stands as printed in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.24.14a",
+   "ref": "Acts.23.1",
+   "note": "Acts 24:16 ἀπρόσκοπον συνείδησιν ἔχειν πρὸς τὸν θεὸν; Acts 23:1 πάσῃ συνειδήσει ἀγαθῇ πεπολίτευμαι τῷ θεῷ (same noun, different case, with reference to God)",
+   "reason": "The note quoted the lemma συνείδησις, which stands as printed in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.26.16a",
+   "ref": "Jer.1.8",
+   "note": "Acts 26:17 ἐξαιρούμενός σε; Jer 1:8 כִּי־אִתְּךָ אֲנִי לְהַצִּלֶךָ, 'to deliver you', in a commissioning to speak. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament ἐξαιρεῖσθαί σε, which stands in neither passage as held and was not verified; the note now quotes Acts 26:17 and the Hebrew of Jer 1:8."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.27.9a",
+   "ref": "Acts.27.21",
+   "note": "Acts 27:10 μετὰ ὕβρεως καὶ πολλῆς ζημίας; Acts 27:21 τὴν ὕβριν ταύτην καὶ τὴν ζημίαν (same nouns, different case), Paul recalling his warning",
+   "reason": "The note quoted the lemma ὕβρις, which stands as printed in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "retype",
+   "id": "Acts.27.9a",
+   "ref": "Acts.27.21",
+   "type": "repetition",
+   "reason": "Acts 27:21 lies later in the text than this entry; a back_reference must point to an earlier passage, so the forward link is typed as a repetition (the converse back_reference is recorded on Acts.27.21a)."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.27.21a",
+   "ref": "Acts.27.10",
+   "note": "Acts 27:21 τὴν ὕβριν ταύτην καὶ τὴν ζημίαν; Acts 27:10 μετὰ ὕβρεως καὶ πολλῆς ζημίας (same nouns, different case), Paul's earlier warning",
+   "reason": "The note quoted the lemmas ὕβρις and ζημία, which stand as printed in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.28.17a",
+   "ref": "Acts.26.6",
+   "note": "Acts 28:20 ἕνεκεν γὰρ τῆς ἐλπίδος τοῦ Ἰσραὴλ; Acts 26:6 ἐπ’ ἐλπίδι τῆς εἰς τοὺς πατέρας ἡμῶν ἐπαγγελίας (same noun, different case)",
+   "reason": "The note quoted the lemma ἐλπίς, which stands as printed in neither verse; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.28.21a",
+   "ref": "Acts.24.5",
+   "note": "Acts 28:22 περὶ μὲν γὰρ τῆς αἱρέσεως ταύτης; Acts 24:5 τῆς τῶν Ναζωραίων αἱρέσεως (same noun and case)",
+   "reason": "The note quoted the lemma αἵρεσις, which stands as printed in neither verse; it now quotes the actual forms in both."
+  }
+ ],
+ "unitemised": []
+}

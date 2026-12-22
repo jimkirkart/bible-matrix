@@ -1,0 +1,6483 @@
+{
+"batch": "k04",
+"complete": true,
+"new_kinds": [
+{
+"kind": "taunt",
+"definition": "Taunt or mock song: derisive speech that ridicules an enemy, oppressor or idol, often in the form of a mock lament (mashal) over its fall or a satirical description; not the speaker's own grief and not a sober judicial sentence.",
+"markers": "וְנָשָׂאתָ הַמָּשָׁל; mock-dirge אֵיךְ over an enemy; ironic imperatives (רֹעוּ … עֻצוּ, יַעַמְדוּ־נָא וְיוֹשִׁיעֻךְ); בָּזָה … לָעֲגָה; satire of idol-making"
+}
+],
+"claims": {
+"1Kgs.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports David's old age and Abishag"
+},
+"1Kgs.1.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/participle narrative",
+"basis": "narrator reports Adonijah's self-exaltation"
+},
+"1Kgs.1.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports factions"
+},
+"1Kgs.1.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּזְבַּח wayyiqtol",
+"basis": "narrator reports Adonijah's feast"
+},
+"1Kgs.1.11a": {
+"kind": "command",
+"also": [
+"assertion",
+"question"
+],
+"marker": "לְכִי imperative; הֲלוֹא",
+"basis": "Nathan's counsel and instruction to Bathsheba, with report and rhetorical question"
+},
+"1Kgs.1.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "אַתָּה נִשְׁבַּעְתָּ perfect",
+"basis": "Bathsheba's testimony to the oath and present events"
+},
+"1Kgs.1.22a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "interrogative אִם",
+"basis": "Nathan asks whether David decreed Adonijah's reign, with report"
+},
+"1Kgs.1.28a": {
+"kind": "promise",
+"also": [],
+"marker": "חַי־יְהוָה oath; כֵּן אֶעֱשֶׂה",
+"basis": "David's oath to enthrone Solomon that day"
+},
+"1Kgs.1.32a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "weqatal imperatival וּמָשַׁח",
+"basis": "David orders the anointing"
+},
+"1Kgs.1.36a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "אָמֵן; jussive יְהִי / וִיגַדֵּל",
+"basis": "Benaiah's wish of blessing on Solomon"
+},
+"1Kgs.1.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports the anointing at Gihon"
+},
+"1Kgs.1.41a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect הִמְלִיךְ in report",
+"basis": "Jonathan reports Solomon's enthronement"
+},
+"1Kgs.1.46a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "perfect report; בָּרוּךְ יְהוָה quoted",
+"basis": "Jonathan's report including quoted blessing"
+},
+"1Kgs.1.49a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Adonijah's flight and Solomon's conditional assurance"
+},
+"1Kgs.2.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְחָזַקְתָּ imperatival weqatal",
+"basis": "David's charge to be strong"
+},
+"1Kgs.2.3a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְשָׁמַרְתָּ imperatival weqatal; לְמַעַן",
+"basis": "David's charge to keep the Torah, with the dynastic promise"
+},
+"1Kgs.2.5a": {
+"kind": "command",
+"also": [],
+"marker": "וְלֹא־תוֹרֵד; imperatival instruction",
+"basis": "David's charge concerning Joab"
+},
+"1Kgs.2.7a": {
+"kind": "command",
+"also": [],
+"marker": "תַּעֲשֶׂה־חֶסֶד yiqtol of instruction",
+"basis": "David's charge concerning Barzillai's sons"
+},
+"1Kgs.2.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְהוֹרַדְתָּ imperatival weqatal",
+"basis": "David's charge concerning Shimei"
+},
+"1Kgs.2.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשְׁכַּב death-burial formula",
+"basis": "regnal death notice"
+},
+"1Kgs.2.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "כִּי־לִי הָיְתָה perfect; jussive request",
+"basis": "Adonijah's claim about the kingship and his request"
+},
+"1Kgs.2.19a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "וְלָמָה; ironic imperative שַׁאֲלִי",
+"basis": "Solomon's rhetorical rebuke of the request"
+},
+"1Kgs.2.23a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "כֹּה יַעֲשֶׂה־לִּי אֱלֹהִים oath; חַי־יְהוָה",
+"basis": "Solomon's oath that Adonijah will die that day"
+},
+"1Kgs.2.26a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "אִישׁ מָוֶת אָתָּה; לְמַלֵּא fulfilment",
+"basis": "Solomon's sentence on Abiathar and narrator's fulfilment notice"
+},
+"1Kgs.2.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Joab's flight to the altar"
+},
+"1Kgs.2.31a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "imperative פְּגַע; צַדִּקִים וְטֹבִים מִמֶּנּוּ",
+"basis": "Solomon's order to strike Joab with judgement on his bloodguilt"
+},
+"1Kgs.2.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Joab's death and appointments"
+},
+"1Kgs.2.36a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "imperative בְּנֵה; מוֹת תָּמוּת",
+"basis": "Solomon's order to Shimei with death warning"
+},
+"1Kgs.2.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Shimei's journey to Gath"
+},
+"1Kgs.2.42a": {
+"kind": "verdict",
+"also": [
+"question",
+"blessing_curse"
+],
+"marker": "הֲלוֹא; וּמַדּוּעַ; בָּרוּךְ",
+"basis": "Solomon's judicial charge and sentence on Shimei"
+},
+"1Kgs.2.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Shimei's death"
+},
+"1Kgs.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports the marriage alliance and high places"
+},
+"1Kgs.3.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיֶּאֱהַב; רַק qualifier",
+"basis": "narrator states Solomon's love with qualification"
+},
+"1Kgs.3.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "נִרְאָה; imperative שְׁאַל",
+"basis": "narrator reports the Gibeon dream and God's invitation"
+},
+"1Kgs.3.6a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "vocative address; וְנָתַתָּ request",
+"basis": "Solomon's prayer for a listening heart"
+},
+"1Kgs.3.10a": {
+"kind": "verdict",
+"also": [],
+"marker": "וַיִּיטַב בְּעֵינֵי אֲדֹנָי",
+"basis": "evaluation of Solomon's request"
+},
+"1Kgs.3.11a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "יַעַן אֲשֶׁר; הִנֵּה נָתַתִּי performative perfect",
+"basis": "God's grant of wisdom grounded in the request"
+},
+"1Kgs.3.13a": {
+"kind": "promise",
+"also": [],
+"marker": "נָתַתִּי; conditional אִם with weqatal וְהַאַרַכְתִּי",
+"basis": "God's grant of riches and conditional promise of long life"
+},
+"1Kgs.3.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Solomon's waking and offerings"
+},
+"1Kgs.3.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect/wayyiqtol testimony",
+"basis": "the first woman's account"
+},
+"1Kgs.3.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal clause בְּנִי הַחַי",
+"basis": "conflicting claims restated"
+},
+"1Kgs.3.24a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "imperative גִּזְרוּ; תְּנוּ…הִיא אִמּוֹ",
+"basis": "Solomon's orders and ruling"
+},
+"1Kgs.3.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative",
+"basis": "narrator reports Israel's awe at the judgement"
+},
+"1Kgs.4.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "list of officials"
+},
+"1Kgs.4.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "list of prefects"
+},
+"1Kgs.4.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator: completes the list of prefects: Ahinadab at Mahanaim, Ahimaa"
+},
+"1Kgs.4.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Judah and Israel were as numerous as the sand by"
+},
+"1Kgs.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Solomon ruled over all the kingdoms from the Riv"
+},
+"1Kgs.5.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator: lists Solomon's daily provisions: thirty kor of fine flour, "
+},
+"1Kgs.5.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Solomon ruled all the region beyond the River fr"
+},
+"1Kgs.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator: states that Solomon had forty thousand horse stalls and twel"
+},
+"1Kgs.5.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that God gave Solomon very great wisdom, understandin"
+},
+"1Kgs.5.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Solomon spoke three thousand proverbs and compos"
+},
+"1Kgs.5.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Hiram king of Tyre sent servants to Solomon on h"
+},
+"1Kgs.5.16a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "לֹא יָכֹל; הִנְנִי אֹמֵר לִבְנוֹת",
+"basis": "Solomon informs Hiram of his purpose to build"
+},
+"1Kgs.5.20a": {
+"kind": "command",
+"also": [],
+"marker": "jussive וְיִכְרְתוּ; וְעַתָּה צַוֵּה",
+"basis": "Solomon requests cedars"
+},
+"1Kgs.5.21a": {
+"kind": "blessing_curse",
+"also": [
+"promise"
+],
+"marker": "בָּרוּךְ יְהוָה; אֲנִי אֶעֱשֶׂה",
+"basis": "Hiram blesses YHWH and undertakes to supply timber"
+},
+"1Kgs.5.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Hiram supplied all the cedar and cypress Solomon"
+},
+"1Kgs.5.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that YHWH gave Solomon wisdom as he had promised him,"
+},
+"1Kgs.5.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator: states that Solomon raised a levy of thirty thousand men fro"
+},
+"1Kgs.5.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that at the king's command great costly hewn stones w"
+},
+"1Kgs.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated notice",
+"basis": "narrator: dates the start of building the house of YHWH to the 480th y"
+},
+"1Kgs.6.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the house was sixty cubits long, twenty wide and"
+},
+"1Kgs.6.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that a three-storeyed side structure was built around"
+},
+"1Kgs.6.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the house was built of stone dressed at the quar"
+},
+"1Kgs.6.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the entrance to the middle side-chamber was at t"
+},
+"1Kgs.6.11a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "conditional אִם with weqatal וַהֲקִמֹתִי",
+"basis": "YHWH conditional promise to dwell among Israel"
+},
+"1Kgs.6.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that Solomon finished the house, lined its interior w"
+},
+"1Kgs.6.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the inner sanctuary was prepared to hold the ark"
+},
+"1Kgs.6.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that two cherubim of olive wood, each ten cubits high"
+},
+"1Kgs.6.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that all the walls of the house were carved with cher"
+},
+"1Kgs.6.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the entrance of the inner sanctuary had olive-wo"
+},
+"1Kgs.6.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "dated notice",
+"basis": "narrator: states that the inner court was built of three courses of he"
+},
+"1Kgs.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Solomon spent thirteen years building his own ho"
+},
+"1Kgs.7.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: describes the House of the Forest of Lebanon: one hundred by"
+},
+"1Kgs.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that Solomon made the Hall of Pillars (fifty by thirt"
+},
+"1Kgs.7.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that all these buildings were of costly sawn ashlar f"
+},
+"1Kgs.7.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Solomon brought Hiram from Tyre, the son of a wi"
+},
+"1Kgs.7.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: describes the two cast bronze pillars, eighteen cubits high "
+},
+"1Kgs.7.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator: states that Hiram set up the pillars at the porch of the nav"
+},
+"1Kgs.7.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that the cast Sea was round, ten cubits across, five "
+},
+"1Kgs.7.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: describes ten bronze stands, four cubits long and wide and t"
+},
+"1Kgs.7.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: continues describing the stands' openings, wheels (like char"
+},
+"1Kgs.7.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/nominal description",
+"basis": "narrator: states that ten bronze basins holding forty baths each were "
+},
+"1Kgs.7.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator: states that Hiram finished all his work for the house of YHW"
+},
+"1Kgs.7.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the king cast these in the clay ground of the Jordan plain between Suc"
+},
+"1Kgs.7.48a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator reports: lists the gold furnishings Solomon made for the house of YHWH: the gol"
+},
+"1Kgs.7.51a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: all the work for the house of YHWH was completed and that Solomon brou"
+},
+"1Kgs.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon assembled the elders, tribal heads and fathers' chiefs in Jeru"
+},
+"1Kgs.8.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the priests and Levites brought up the ark, the tent of meeting and al"
+},
+"1Kgs.8.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the priests set the ark in the inner sanctuary under the cherubim's wi"
+},
+"1Kgs.8.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the ark contained nothing but the two stone tablets that Moses placed "
+},
+"1Kgs.8.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: when the priests came out of the holy place a cloud filled the house o"
+},
+"1Kgs.8.12a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "perfect אָמַר; בָּנֹה בָנִיתִי addressed לָךְ",
+"basis": "Solomon's declaration addressed to YHWH about the house"
+},
+"1Kgs.8.14a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "בָּרוּךְ יְהוָה",
+"basis": "Solomon blesses YHWH for fulfilling his word to David"
+},
+"1Kgs.8.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect report; quoted divine speech",
+"basis": "Solomon reports YHWH's word to David"
+},
+"1Kgs.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּקֶם יְהוָה perfect of fulfilment",
+"basis": "Solomon declares YHWH's word fulfilled"
+},
+"1Kgs.8.22a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "vocative; אֵין־כָּמוֹךָ",
+"basis": "Solomon's praise of YHWH's incomparability in prayer"
+},
+"1Kgs.8.25a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "imperative שְׁמֹר addressed to YHWH",
+"basis": "Solomon's petition that YHWH keep his promise"
+},
+"1Kgs.8.27a": {
+"kind": "question",
+"also": [
+"prayer_praise"
+],
+"marker": "interrogative הַאֻמְנָם",
+"basis": "Solomon's rhetorical question whether God will dwell on earth"
+},
+"1Kgs.8.28a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְשָׁמַעְתָּ וְסָלָחְתָּ petition",
+"basis": "Solomon's petition that YHWH hear prayer toward the house"
+},
+"1Kgs.8.31a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַתָּה תִּשְׁמַע casuistic petition",
+"basis": "petition for judgement in oath cases"
+},
+"1Kgs.8.33a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַתָּה תִּשְׁמַע casuistic petition",
+"basis": "petition for restoration after defeat"
+},
+"1Kgs.8.35a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַתָּה תִּשְׁמַע casuistic petition",
+"basis": "petition for rain"
+},
+"1Kgs.8.37a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַתָּה תִּשְׁמַע casuistic petition",
+"basis": "petition in famine and plague"
+},
+"1Kgs.8.41a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְאַתָּה תִּשְׁמַע casuistic petition",
+"basis": "petition for the foreigner"
+},
+"1Kgs.8.44a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְשָׁמַעְתָּ casuistic petition",
+"basis": "petition for war"
+},
+"1Kgs.8.46a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "כִּי אֵין אָדָם אֲשֶׁר לֹא־יֶחֱטָא; casuistic petition",
+"basis": "petition for captives, with statement of universal sin"
+},
+"1Kgs.8.49a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "וְסָלַחְתָּ petition",
+"basis": "petition for forgiveness and compassion"
+},
+"1Kgs.8.52a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "לִהְיוֹת עֵינֶיךָ פְתֻחֹת petition with כִּי ground",
+"basis": "petition grounded in Israel's election"
+},
+"1Kgs.8.54a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "בָּרוּךְ יְהוָה; לֹא־נָפַל דָּבָר אֶחָד",
+"basis": "Solomon blesses YHWH and declares all his word fulfilled"
+},
+"1Kgs.8.57a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "jussive יְהִי; אַל־יַעַזְבֵנוּ",
+"basis": "Solomon's wish of blessing on Israel"
+},
+"1Kgs.8.59a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "jussive וְיִהְיוּ; וְהָיָה לְבַבְכֶם שָׁלֵם",
+"basis": "Solomon's wish with charge to whole-hearted obedience"
+},
+"1Kgs.8.62a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the king and all Israel sacrificed, Solomon offering 22,000 cattle and"
+},
+"1Kgs.8.65a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon and a great assembly from Lebo-hamath to the Brook of Egypt he"
+},
+"1Kgs.9.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: when Solomon had finished building the house of YHWH and the royal hou"
+},
+"1Kgs.9.3a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "שָׁמַעְתִּי הִקְדַּשְׁתִּי perfects; וְהָיוּ עֵינַי",
+"basis": "YHWH declares the house consecrated and his abiding regard"
+},
+"1Kgs.9.4a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "conditional אִם with weqatal וַהֲקִמֹתִי",
+"basis": "YHWH's conditional promise of the throne"
+},
+"1Kgs.9.6a": {
+"kind": "warning",
+"also": [],
+"marker": "conditional אִם־שׁוֹב תְּשֻׁבוּן with weqatal וְהִכְרַתִּי",
+"basis": "YHWH's threat of exile and rejection of the house"
+},
+"1Kgs.9.8a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "weyiqtol וְאָמְרוּ; anticipated dialogue",
+"basis": "YHWH foretells the nations' verdict on the ruined house"
+},
+"1Kgs.9.10a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol narrative; quoted מָה",
+"basis": "narrator reports the gift of the Galilean cities"
+},
+"1Kgs.9.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon levied forced labour to build the temple, his palace, the Mill"
+},
+"1Kgs.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator reports: lists further building by Solomon: Gezer, Lower Beth-horon, Baalath, T"
+},
+"1Kgs.9.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon conscripted the remaining Amorites, Hittites, Perizzites, Hivi"
+},
+"1Kgs.9.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Pharaoh's daughter moved from the city of David to the house Solomon b"
+},
+"1Kgs.9.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon built a fleet at Ezion-geber near Elath on the Reed Sea in Edo"
+},
+"1Kgs.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the queen of Sheba heard Solomon's fame in connection with the name of"
+},
+"1Kgs.10.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the queen saw Solomon's wisdom, his house, his table, the seating of h"
+},
+"1Kgs.10.6a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "אֱמֶת הָיָה הַדָּבָר",
+"basis": "the queen affirms the report of Solomon's wisdom true"
+},
+"1Kgs.10.8a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "אַשְׁרֵי; יְהִי יְהוָה … בָּרוּךְ",
+"basis": "the queen pronounces beatitude and blesses YHWH"
+},
+"1Kgs.10.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the queen gave Solomon 120 talents of gold, very many spices and preci"
+},
+"1Kgs.10.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon gave the queen all she asked besides gifts from his royal boun"
+},
+"1Kgs.10.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon's annual gold income was 666 talents besides revenue from trad"
+},
+"1Kgs.10.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: describes Solomon's great ivory throne overlaid with gold, with six st"
+},
+"1Kgs.10.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: all Solomon's drinking vessels and the vessels of the House of the For"
+},
+"1Kgs.10.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon exceeded all kings of the earth in riches and wisdom, that all"
+},
+"1Kgs.10.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon had 1,400 chariots and 12,000 horsemen, made silver as common "
+},
+"1Kgs.11.1a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "wayyiqtol narrative; quoted לֹא־תָבֹאוּ",
+"basis": "narrator reports Solomon's foreign marriages, citing the prohibition"
+},
+"1Kgs.11.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וְלֹא־הָיָה לְבָבוֹ שָׁלֵם",
+"basis": "narrator reports the wives turning his heart, with evaluation"
+},
+"1Kgs.11.5a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ … הָרַע בְּעֵינֵי יְהוָה",
+"basis": "narrator's evaluation of Solomon's idolatry"
+},
+"1Kgs.11.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon built high places for Chemosh of Moab and Molech of Ammon on t"
+},
+"1Kgs.11.9a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיִּתְאַנַּף יְהוָה; כִּי causal",
+"basis": "narrator reports YHWH's anger and its ground"
+},
+"1Kgs.11.11a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן אֲשֶׁר; קָרֹעַ אֶקְרַע",
+"basis": "divine sentence on Solomon for covenant breach"
+},
+"1Kgs.11.12a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "לֹא אֶעֱשֶׂנָּה; אֶתֵּן first-person commitment",
+"basis": "YHWH's mitigation: one tribe kept for David's sake"
+},
+"1Kgs.11.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: YHWH raised up Hadad the Edomite, of Edom's royal line, as an adversar"
+},
+"1Kgs.11.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Hadad, as a young boy, fled with his father's Edomite servants through"
+},
+"1Kgs.11.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: when Hadad heard that David and Joab were dead he asked Pharaoh to let"
+},
+"1Kgs.11.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: God raised up Rezon son of Eliada, a fugitive from Hadadezer of Zobah,"
+},
+"1Kgs.11.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam son of Nebat, an Ephraimite from Zeredah whose mother Zeruah "
+},
+"1Kgs.11.29a": {
+"kind": "promise",
+"also": [
+"assertion",
+"command"
+],
+"marker": "הִנְנִי קֹרֵעַ … וְנָתַתִּי לְךָ; imperative קַח",
+"basis": "Ahijah's sign-act and YHWH's grant of ten tribes to Jeroboam"
+},
+"1Kgs.11.32a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "יִהְיֶה־לּוֹ; יַעַן אֲשֶׁר עֲזָבוּנִי",
+"basis": "one tribe kept, with the ground of judgement"
+},
+"1Kgs.11.34a": {
+"kind": "promise",
+"also": [],
+"marker": "אֲשִׁתֶנּוּ; אֶתֵּן first-person future",
+"basis": "YHWH's commitment on the division of the kingdom"
+},
+"1Kgs.11.37a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וְאֹתְךָ אֶקַּח; conditional אִם with weqatal וְהָיִיתִי",
+"basis": "YHWH's conditional promise to Jeroboam"
+},
+"1Kgs.11.39a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "וַאעַנֶּה; אַךְ לֹא כָל־הַיָּמִים",
+"basis": "YHWH announces humbling of David's line, but not forever"
+},
+"1Kgs.11.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Solomon sought to kill Jeroboam, who fled to Shishak king of Egypt and"
+},
+"1Kgs.11.41a": {
+"kind": "assertion",
+"also": [],
+"marker": "הֲלוֹא־הֵם כְּתֻבִים regnal formula",
+"basis": "regnal source citation and death notice"
+},
+"1Kgs.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Rehoboam went to Shechem where all Israel had come to make him king, a"
+},
+"1Kgs.12.3a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "imperative הָקֵל; וְנַעַבְדֶךָּ",
+"basis": "the assembly's request with offer to serve"
+},
+"1Kgs.12.6a": {
+"kind": "command",
+"also": [
+"question",
+"prediction"
+],
+"marker": "conditional אִם with weqatal וְהָיוּ; אֵיךְ",
+"basis": "the elders' counsel to Rehoboam"
+},
+"1Kgs.12.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "counsel כֹּה תֹאמַר; quoted אֲיַסֵּר",
+"basis": "the young men's counsel to answer harshly"
+},
+"1Kgs.12.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: on the third day, as appointed, Rehoboam answered the people harshly a"
+},
+"1Kgs.12.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי־הָיְתָה סִבָּה מֵעִם יְהוָה; לְמַעַן",
+"basis": "narrator's comment on divine causation and fulfilment"
+},
+"1Kgs.12.16a": {
+"kind": "question",
+"also": [
+"command",
+"assertion"
+],
+"marker": "מַה־לָּנוּ חֵלֶק; imperative רְאֵה",
+"basis": "Israel's rhetorical repudiation of David's house"
+},
+"1Kgs.12.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Israel stoned Adoram, overseer of forced labour, Rehoboam fled to Jeru"
+},
+"1Kgs.12.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Rehoboam mustered 180,000 chosen warriors of Judah and Benjamin to fig"
+},
+"1Kgs.12.22a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא־תַעֲלוּ וְלֹא־תִלָּחֲמוּן",
+"basis": "YHWH forbids war against Israel"
+},
+"1Kgs.12.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam fortified Shechem and Penuel and reasoned privately that if t"
+},
+"1Kgs.12.28a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol narrative; וַיְהִי … לְחַטָּאת",
+"basis": "narrator reports the golden calves and judges it sin"
+},
+"1Kgs.12.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam made a house of high places, appointed non-Levite priests fro"
+},
+"1Kgs.13.1a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "הִנֵּה־בֵן נוֹלָד; weqatal וְזָבַח",
+"basis": "oracle of Josiah against the altar"
+},
+"1Kgs.13.3a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "זֶה הַמּוֹפֵת; הִנֵּה … נִקְרָע",
+"basis": "announced sign and its fulfilment"
+},
+"1Kgs.13.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam asked the man of God to entreat YHWH for him, the man of God "
+},
+"1Kgs.13.7a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "אִם־תִּתֶּן… לֹא אָבֹא; quoted לֹא־תֹאכַל",
+"basis": "the man of God refuses, citing YHWH's prohibition"
+},
+"1Kgs.13.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: an old prophet in Bethel, told by his son(s) of the man of God's deeds"
+},
+"1Kgs.13.15a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol narrative; כִּחֵשׁ לוֹ",
+"basis": "narrator reports the old prophet's deceit"
+},
+"1Kgs.13.20a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן כִּי מָרִיתָ; לֹא־תָבוֹא נִבְלָתְךָ",
+"basis": "divine sentence on the disobedient man of God"
+},
+"1Kgs.13.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: after eating, the man of God set out, a lion killed him on the road, a"
+},
+"1Kgs.13.26a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "אִישׁ הָאֱלֹהִים הוּא אֲשֶׁר מָרָה",
+"basis": "the old prophet's interpretation of the death as judgement"
+},
+"1Kgs.13.29a": {
+"kind": "prediction",
+"also": [
+"lament",
+"command"
+],
+"marker": "הָיֹה יִהְיֶה הַדָּבָר; הוֹי אָחִי",
+"basis": "the old prophet affirms the Bethel oracle will come to pass"
+},
+"1Kgs.13.33a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "לֹא־שָׁב … מִדַּרְכּוֹ הָרָעָה; לְחַטַּאת",
+"basis": "narrator's evaluation of Jeroboam's persistence"
+},
+"1Kgs.14.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: when Jeroboam's son Abijah fell ill, Jeroboam sent his wife disguised "
+},
+"1Kgs.14.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect report; אָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה",
+"basis": "narrator reports YHWH's forewarning and Ahijah's greeting"
+},
+"1Kgs.14.7a": {
+"kind": "verdict",
+"also": [],
+"marker": "יַעַן אֲשֶׁר accusation",
+"basis": "divine indictment of Jeroboam"
+},
+"1Kgs.14.10a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "לָכֵן הִנְנִי מֵבִיא רָעָה",
+"basis": "announcement of disaster on Jeroboam's house"
+},
+"1Kgs.14.12a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "weqatal וּמֵת; יַעַן נִמְצָא־בוֹ",
+"basis": "prediction of the child's death and burial"
+},
+"1Kgs.14.14a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "weqatal וְהֵקִים; יַעַן אֲשֶׁר",
+"basis": "prediction of dynastic end and exile of Israel"
+},
+"1Kgs.14.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam's wife returned to Tirzah, the boy died as she crossed the th"
+},
+"1Kgs.14.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jeroboam's other acts are written in the Book of the Chronicles of the"
+},
+"1Kgs.14.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Rehoboam began to reign in Judah at forty-one and reigned seventeen ye"
+},
+"1Kgs.14.22a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ יְהוּדָה הָרַע בְּעֵינֵי יְהוָה",
+"basis": "narrator's evaluation of Judah under Rehoboam"
+},
+"1Kgs.14.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in Rehoboam's fifth year Shishak king of Egypt came against Jerusalem "
+},
+"1Kgs.14.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Rehoboam's other acts are written in the Book of the Chronicles of the"
+},
+"1Kgs.15.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Abijam became king of Judah in Jeroboam's eighteenth year and reigned "
+},
+"1Kgs.15.3a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְלֹא־הָיָה לְבָבוֹ שָׁלֵם",
+"basis": "regnal evaluation of Abijam"
+},
+"1Kgs.15.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: there was war between Rehoboam and Jeroboam all his life and between A"
+},
+"1Kgs.15.9a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "regnal formula; וַיַּעַשׂ … הַיָּשָׁר",
+"basis": "Asa's accession and positive evaluation"
+},
+"1Kgs.15.13a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; לְבַב־אָסָא הָיָה שָׁלֵם",
+"basis": "Asa's reform with qualified evaluation"
+},
+"1Kgs.15.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Asa and Baasha were at war all their days, and that Baasha invaded Jud"
+},
+"1Kgs.15.18a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; imperative לְכָה הָפֵרָה",
+"basis": "Asa's embassy and request to Ben-Hadad"
+},
+"1Kgs.15.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ben-Hadad struck Ijon, Dan, Abel-beth-maacah, Kinneroth and all Naphta"
+},
+"1Kgs.15.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Asa's acts, might and cities are written in the Book of the Chronicles"
+},
+"1Kgs.15.25a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הָרַע",
+"basis": "regnal evaluation of Nadab"
+},
+"1Kgs.15.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Baasha son of Ahijah of Issachar conspired against Nadab and killed hi"
+},
+"1Kgs.15.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּדְבַר יְהוָה fulfilment",
+"basis": "fulfilment notice on Jeroboam's house"
+},
+"1Kgs.15.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Nadab's acts are written in the Book of the Chronicles of the Kings of"
+},
+"1Kgs.15.33a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הָרַע",
+"basis": "regnal evaluation of Baasha"
+},
+"1Kgs.16.1a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן אֲשֶׁר; הִנְנִי מַבְעִיר",
+"basis": "divine sentence on Baasha's house"
+},
+"1Kgs.16.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Baasha's acts and might are written in the Book of the Chronicles of t"
+},
+"1Kgs.16.7a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "perfect report; עַל כָּל־הָרָעָה",
+"basis": "narrator summarises the oracle and its grounds"
+},
+"1Kgs.16.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elah reigned two years in Tirzah, and that Zimri, commander of half th"
+},
+"1Kgs.16.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Zimri, on taking the throne, killed the whole house of Baasha, every m"
+},
+"1Kgs.16.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Zimri reigned seven days; the army besieging Gibbethon, hearing of the"
+},
+"1Kgs.16.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "עַל־חַטֹּאתוֹ … לַעֲשׂוֹת הָרַע",
+"basis": "narrator ascribes Zimri's death to his sin"
+},
+"1Kgs.16.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Israel split, half following Tibni son of Ginath and half Omri, that O"
+},
+"1Kgs.16.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Omri reigned twelve years over Israel from Asa's thirty-first year, si"
+},
+"1Kgs.16.25a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעֲשֶׂה … הָרַע … וַיָּרַע מִכֹּל",
+"basis": "regnal evaluation of Omri"
+},
+"1Kgs.16.29a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "הָרַע בְּעֵינֵי יְהוָה מִכֹּל אֲשֶׁר לְפָנָיו",
+"basis": "regnal evaluation of Ahab"
+},
+"1Kgs.16.32a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיּוֹסֶף … לְהַכְעִיס",
+"basis": "narrator's evaluation of Ahab's Baal cult"
+},
+"1Kgs.16.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in Ahab's days Hiel of Bethel built Jericho, laying its foundation wit"
+},
+"1Kgs.17.1a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "חַי־יְהוָה oath; אִם־יִהְיֶה … כִּי אִם־לְפִי דְבָרִי",
+"basis": "Elijah's oath that no rain will fall except at his word"
+},
+"1Kgs.17.2a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "imperative לֵךְ; צִוִּיתִי לְכַלְכֶּלְךָ",
+"basis": "YHWH sends Elijah to Cherith with provision"
+},
+"1Kgs.17.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elijah obeyed, ravens brought him bread and meat morning and evening a"
+},
+"1Kgs.17.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "imperative קוּם לֵךְ; הִנֵּה צִוִּיתִי",
+"basis": "YHWH sends Elijah to Zarephath"
+},
+"1Kgs.17.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol narrative; חַי־יְהוָה; imperative קְחִי",
+"basis": "Elijah's request and the widow's sworn statement of want"
+},
+"1Kgs.17.13a": {
+"kind": "promise",
+"also": [
+"prohibition",
+"command"
+],
+"marker": "כֹּה אָמַר יְהוָה; לֹא תִכְלָה; אַל־תִּירְאִי",
+"basis": "YHWH's word that the flour and oil will not fail"
+},
+"1Kgs.17.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the widow did according to Elijah's word, that she, Elijah and her hou"
+},
+"1Kgs.17.17a": {
+"kind": "question",
+"also": [
+"lament"
+],
+"marker": "מַה־לִּי וָלָךְ",
+"basis": "the widow's reproachful question"
+},
+"1Kgs.17.19a": {
+"kind": "prayer_praise",
+"also": [
+"lament",
+"question"
+],
+"marker": "vocative יְהוָה אֱלֹהָי; הֲגַם; jussive תָּשָׁב נָא",
+"basis": "Elijah's prayer for the boy"
+},
+"1Kgs.17.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative; רְאִי חַי בְּנֵךְ",
+"basis": "narrator reports the boy's revival"
+},
+"1Kgs.17.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַתָּה זֶה יָדַעְתִּי כִּי",
+"basis": "the widow's confession of Elijah's prophetic truth"
+},
+"1Kgs.18.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "imperative לֵךְ הֵרָאֵה; cohortative וְאֶתְּנָה מָטָר",
+"basis": "YHWH sends Elijah to Ahab with promise of rain"
+},
+"1Kgs.18.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Obadiah, over Ahab's house, greatly feared YHWH and had hidden and fed"
+},
+"1Kgs.18.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "חַי יְהוָה; perfect report",
+"basis": "Obadiah's protest about Ahab's search"
+},
+"1Kgs.18.15a": {
+"kind": "promise",
+"also": [],
+"marker": "חַי יְהוָה צְבָאוֹת oath; כִּי הַיּוֹם אֵרָאֶה",
+"basis": "Elijah's oath to appear to Ahab"
+},
+"1Kgs.18.17a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "הַאַתָּה זֶה; לֹא עָכַרְתִּי … כִּי אִם־אַתָּה",
+"basis": "Elijah's counter-accusation of Ahab"
+},
+"1Kgs.18.19a": {
+"kind": "command",
+"also": [],
+"marker": "imperative קְבֹץ",
+"basis": "Elijah orders the Carmel assembly"
+},
+"1Kgs.18.21a": {
+"kind": "command",
+"also": [
+"question",
+"assertion"
+],
+"marker": "עַד־מָתַי; imperative לְכוּ אַחֲרָיו",
+"basis": "Elijah's challenge to choose and proposal of the fire test"
+},
+"1Kgs.18.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative; quoted עֲנֵנוּ",
+"basis": "narrator reports the Baal prophets' failure and Elijah's mockery"
+},
+"1Kgs.18.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elijah repaired the torn-down altar of YHWH with twelve stones for the"
+},
+"1Kgs.18.36a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "vocative יְהוָה אֱלֹהֵי אַבְרָהָם; עֲנֵנִי",
+"basis": "Elijah's prayer at the sacrifice"
+},
+"1Kgs.18.38a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "wayyiqtol; quoted יְהוָה הוּא הָאֱלֹהִים",
+"basis": "narrator reports the fire and the people's confession"
+},
+"1Kgs.18.41a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol narrative; imperative עֲלֵה",
+"basis": "narrator reports the coming of rain"
+},
+"1Kgs.19.1a": {
+"kind": "warning",
+"also": [
+"promise"
+],
+"marker": "כֹּה־יַעֲשׂוּן אֱלֹהִים oath",
+"basis": "Jezebel's sworn threat against Elijah"
+},
+"1Kgs.19.4a": {
+"kind": "lament",
+"also": [
+"assertion",
+"command"
+],
+"marker": "רַב עַתָּה; קַח נַפְשִׁי",
+"basis": "Elijah's death-wish and the angelic feeding"
+},
+"1Kgs.19.9a": {
+"kind": "lament",
+"also": [
+"question",
+"assertion"
+],
+"marker": "מַה־לְּךָ פֹה; וָאִוָּתֵר אֲנִי לְבַדִּי",
+"basis": "Elijah's complaint at Horeb"
+},
+"1Kgs.19.11a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "הִנֵּה יְהוָה עֹבֵר; לֹא בָרוּחַ יְהוָה",
+"basis": "theophany report at Horeb"
+},
+"1Kgs.19.15a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "weqatal וּמָשַׁחְתָּ; yiqtol תִּמְשַׁח",
+"basis": "YHWH commissions three anointings"
+},
+"1Kgs.19.18a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "weqatal וְהִשְׁאַרְתִּי",
+"basis": "YHWH's commitment to a remnant of seven thousand"
+},
+"1Kgs.19.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elijah found Elisha plowing with twelve yoke of oxen and threw his man"
+},
+"1Kgs.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol narrative; messenger speech",
+"basis": "narrator reports the siege and Ahab's submission"
+},
+"1Kgs.20.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; אַל־תִּשְׁמַע",
+"basis": "Ben-hadad's escalation and Ahab's refusal on counsel"
+},
+"1Kgs.20.10a": {
+"kind": "warning",
+"also": [
+"prohibition"
+],
+"marker": "jussive אַל־יִתְהַלֵּל; oath כֹּה־יַעֲשׂוּן",
+"basis": "Ahab's proverbial retort to Ben-hadad's sworn threat"
+},
+"1Kgs.20.13a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "הִנְנִי נֹתְנוֹ בְיָדְךָ; הְרָאִיתָ",
+"basis": "YHWH's promise of victory over Aram"
+},
+"1Kgs.20.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ahab mustered 232 young men and 7,000 Israelites, attacked at noon whi"
+},
+"1Kgs.20.22a": {
+"kind": "command",
+"also": [
+"warning",
+"assertion"
+],
+"marker": "cohortative נִלָּחֵם; imperative עֲשֵׂה",
+"basis": "the servants' counsel to fight on the plain, after the prophet's warning"
+},
+"1Kgs.20.26a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "יַעַן אֲשֶׁר; weqatal וְנָתַתִּי",
+"basis": "YHWH's promise of victory grounded in Aram's slur"
+},
+"1Kgs.20.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: after seven days Israel struck 100,000 Aramean foot soldiers in one da"
+},
+"1Kgs.20.31a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol narrative; אֲשַׁלְּחֶךָּ בַּבְּרִית",
+"basis": "narrator reports Ben-hadad's plea and Ahab's treaty"
+},
+"1Kgs.20.35a": {
+"kind": "verdict",
+"also": [
+"command",
+"prediction"
+],
+"marker": "יַעַן אֲשֶׁר לֹא־שָׁמַעְתָּ; וְהִכְּךָ הָאַרְיֵה",
+"basis": "prophet's sentence on the disobedient companion"
+},
+"1Kgs.20.38a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "כֵּן מִשְׁפָּטֶךָ; יַעַן שִׁלַּחְתָּ",
+"basis": "judicial parable and sentence on Ahab"
+},
+"1Kgs.21.1a": {
+"kind": "assertion",
+"also": [
+"command",
+"promise"
+],
+"marker": "imperative תְּנָה־לִּי; חָלִילָה לִּי מֵיהוָה",
+"basis": "Ahab's request and Naboth's sworn refusal"
+},
+"1Kgs.21.5a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "אֲנִי אֶתֵּן לְךָ; מַה־זֶּה",
+"basis": "Jezebel's taunt and promise of the vineyard"
+},
+"1Kgs.21.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jezebel wrote and sealed letters in Ahab's name ordering the elders to"
+},
+"1Kgs.21.15a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperative קוּם רֵשׁ; כִּי־מֵת",
+"basis": "Jezebel bids Ahab take the vineyard"
+},
+"1Kgs.21.17a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ; יָלֹקּוּ",
+"basis": "YHWH's indictment and sentence on Ahab"
+},
+"1Kgs.21.20a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן הִתְמַכֶּרְךָ; הִנְנִי מֵבִיא",
+"basis": "divine sentence on Ahab's house"
+},
+"1Kgs.21.23a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יֹאכְלוּ",
+"basis": "prediction of Jezebel's and Ahab's dead devoured"
+},
+"1Kgs.21.25a": {
+"kind": "verdict",
+"also": [],
+"marker": "לֹא־הָיָה כְאַחְאָב; הִתְמַכֵּר לַעֲשׂוֹת הָרַע",
+"basis": "narrator's evaluation of Ahab"
+},
+"1Kgs.21.27a": {
+"kind": "prediction",
+"also": [
+"verdict",
+"assertion"
+],
+"marker": "יַעַן כִּי־נִכְנַע; לֹא־אָבִיא … אָבִיא",
+"basis": "YHWH defers the evil to Ahab's son for his humbling"
+},
+"1Kgs.22.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; כָּמוֹנִי כָמוֹךָ",
+"basis": "the kings' proposal and Jehoshaphat's pledge"
+},
+"1Kgs.22.5a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "imperative דְּרָשׁ־נָא; perfect report",
+"basis": "inquiry of the prophets and Ahab's hatred of Micaiah"
+},
+"1Kgs.22.10a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "כֹּה־אָמַר יְהוָה; yiqtol תְּנַגַּח",
+"basis": "Zedekiah's sign-act oracle of victory"
+},
+"1Kgs.22.13a": {
+"kind": "promise",
+"also": [],
+"marker": "חַי־יְהוָה oath",
+"basis": "Micaiah's oath to speak only YHWH's word"
+},
+"1Kgs.22.15a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "רָאִיתִי vision report; לֹא־אֲדֹנִים לָאֵלֶּה",
+"basis": "Micaiah's vision of Israel scattered"
+},
+"1Kgs.22.19a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "רָאִיתִי אֶת־יְהוָה; וַיהוָה דִּבֶּר עָלֶיךָ רָעָה",
+"basis": "Micaiah's report of the heavenly council"
+},
+"1Kgs.22.24a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "הִנְּךָ רֹאֶה; אִם־שׁוֹב תָּשׁוּב",
+"basis": "Micaiah's predictions to Zedekiah and the king"
+},
+"1Kgs.22.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the king of Israel went into battle disguised while Jehoshaphat wore r"
+},
+"1Kgs.22.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּדְבַר יְהוָה fulfilment",
+"basis": "fulfilment notice of the dogs licking Ahab's blood"
+},
+"1Kgs.22.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the rest of Ahab's acts, the ivory house and the cities he built are w"
+},
+"1Kgs.22.41a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; לַעֲשׂוֹת הַיָּשָׁר; אַךְ הַבָּמוֹת",
+"basis": "regnal evaluation of Jehoshaphat"
+},
+"1Kgs.22.45a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehoshaphat made peace with the king of Israel, that his might and war"
+},
+"1Kgs.22.48a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Edom had no king but a deputy, that Jehoshaphat's Tarshish ships for O"
+},
+"1Kgs.22.52a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה",
+"basis": "regnal evaluation of Ahaziah"
+},
+"2Kgs.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Moab rebelled after Ahab's death and that Ahaziah, injured by a fall t"
+},
+"2Kgs.1.3a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "הַמִבְּלִי אֵין־אֱלֹהִים; לָכֵן … מוֹת תָּמוּת",
+"basis": "YHWH's sentence of death on Ahaziah for consulting Baal-zebub"
+},
+"2Kgs.1.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect report; nominal identification",
+"basis": "messengers report and the king identifies Elijah"
+},
+"2Kgs.1.9a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "wayyiqtol; conditional אִם … תֵּרֶד אֵשׁ",
+"basis": "narrator reports fire falling on the captains at Elijah's word"
+},
+"2Kgs.1.13a": {
+"kind": "verdict",
+"also": [
+"command",
+"prediction"
+],
+"marker": "יַעַן אֲשֶׁר־שָׁלַחְתָּ; imperative רֵד",
+"basis": "YHWH's sentence on Ahaziah repeated, with command to Elijah"
+},
+"2Kgs.1.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ahaziah died according to YHWH's word spoken by Elijah, that Jehoram r"
+},
+"2Kgs.2.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol narrative; חַי־יְהוָה … אִם־אֶעֶזְבֶךָּ",
+"basis": "narrator reports the journey and Elisha's oaths"
+},
+"2Kgs.2.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; jussive וִיהִי־נָא",
+"basis": "narrator reports the Jordan parting and Elisha's request"
+},
+"2Kgs.2.11a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "wayyiqtol; אָבִי אָבִי; אַיֵּה",
+"basis": "narrator reports Elijah's ascent and Elisha's cry"
+},
+"2Kgs.2.15a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "perfect נָחָה; imperative",
+"basis": "the prophets' recognition and their search"
+},
+"2Kgs.2.19a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "כֹּה־אָמַר יְהוָה רִפִּאתִי performative perfect; לֹא־יִהְיֶה",
+"basis": "YHWH's declaration that the waters are healed"
+},
+"2Kgs.2.23a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "wayyiqtol; וַיְקַלְלֵם",
+"basis": "narrator reports Elisha's curse and the bears"
+},
+"2Kgs.3.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעֲשֶׂה הָרַע … רַק לֹא כְאָבִיו",
+"basis": "regnal evaluation of Jehoram son of Ahab"
+},
+"2Kgs.3.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Mesha king of Moab, a sheep-breeder, rendered to the king of Israel a "
+},
+"2Kgs.3.9a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "אֲהָהּ כִּי־קָרָא יְהוָה",
+"basis": "the king of Israel's lament and Jehoshaphat's inquiry"
+},
+"2Kgs.3.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperative לֵךְ; oath חַי־יְהוָה … לוּלֵי",
+"basis": "Elisha's sworn rebuff of the king of Israel"
+},
+"2Kgs.3.16a": {
+"kind": "promise",
+"also": [
+"command",
+"prediction"
+],
+"marker": "כֹּה אָמַר יְהוָה; weqatal וְנָתַן",
+"basis": "YHWH's word of water and victory over Moab"
+},
+"2Kgs.3.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: at the morning offering water came from Edom and filled the land; Moab"
+},
+"2Kgs.3.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the king of Moab, failing to break through to the king of Edom with 70"
+},
+"2Kgs.4.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol narrative; imperatives מִכְרִי וְשַׁלְּמִי",
+"basis": "narrator reports the widow's oil"
+},
+"2Kgs.4.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "הִנֵּה־נָא יָדַעְתִּי; cohortative נַעֲשֶׂה",
+"basis": "the Shunammite's recognition and proposal"
+},
+"2Kgs.4.11a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "לַמּוֹעֵד הַזֶּה … אַתְּ חֹבֶקֶת בֵּן",
+"basis": "Elisha's announcement of a son, fulfilled"
+},
+"2Kgs.4.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the grown child, out with his father at harvest, cried of his head, wa"
+},
+"2Kgs.4.22a": {
+"kind": "assertion",
+"also": [
+"question",
+"lament"
+],
+"marker": "wayyiqtol; הֲשָׁאַלְתִּי בֵן; מָרָה־לָהּ",
+"basis": "the mother's coming and bitter protest"
+},
+"2Kgs.4.29a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; imperatives; oath חַי־יְהוָה",
+"basis": "Elisha sends Gehazi and the mother swears to stay"
+},
+"2Kgs.4.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elisha found the boy dead on his bed, shut the door, prayed to YHWH, l"
+},
+"2Kgs.4.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: during famine at Gilgal one of the sons of the prophets gathered wild "
+},
+"2Kgs.4.42a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "כֹּה אָמַר יְהוָה אָכֹל וְהוֹתֵר",
+"basis": "YHWH's word of plenty, fulfilled"
+},
+"2Kgs.5.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Naaman, Aram's army commander, was great and esteemed before his king "
+},
+"2Kgs.5.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: an Israelite girl taken captive by Aramean raiders served Naaman's wif"
+},
+"2Kgs.5.5a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; הַאֱלֹהִים אָנִי",
+"basis": "the Aramean letter and the king's alarm"
+},
+"2Kgs.5.8a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; jussive יָבֹא־נָא; imperative רָחַצְתָּ",
+"basis": "Elisha's summons and instruction to Naaman"
+},
+"2Kgs.5.11a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; הֲלֹא טוֹב",
+"basis": "Naaman's anger and his servants' counsel"
+},
+"2Kgs.5.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol; הִנֵּה־נָא יָדַעְתִּי כִּי אֵין אֱלֹהִים",
+"basis": "Naaman's cleansing and confession"
+},
+"2Kgs.5.16a": {
+"kind": "promise",
+"also": [],
+"marker": "חַי־יְהוָה … אִם־אֶקָּח oath",
+"basis": "Elisha's sworn refusal of the gift"
+},
+"2Kgs.5.17a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "jussive יֻתַּן־נָא; לֹא־יַעֲשֶׂה עוֹד",
+"basis": "Naaman's requests and vow of exclusive worship"
+},
+"2Kgs.5.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Gehazi pursued Naaman, falsely claimed Elisha had sent him to request "
+},
+"2Kgs.5.25a": {
+"kind": "verdict",
+"also": [
+"blessing_curse",
+"question"
+],
+"marker": "הַעֵת לָקַחַת; jussive תִּדְבַּק",
+"basis": "Elisha's sentence of leprosy on Gehazi"
+},
+"2Kgs.6.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: while the sons of the prophets cut timber at the Jordan to enlarge the"
+},
+"2Kgs.6.8a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "wayyiqtol; הִשָּׁמֶר",
+"basis": "narrator reports Elisha's warnings to the king"
+},
+"2Kgs.6.13a": {
+"kind": "assertion",
+"also": [
+"prohibition",
+"prayer_praise"
+],
+"marker": "wayyiqtol; אַל־תִּירָא; פְּקַח־נָא",
+"basis": "narrator reports the servant's eyes opened at Elisha's prayer"
+},
+"2Kgs.6.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: YHWH struck the Aramean force with blindness at Elisha's prayer, Elish"
+},
+"2Kgs.6.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ben-Hadad besieged Samaria, causing a famine with extreme prices; a wo"
+},
+"2Kgs.6.30a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "wayyiqtol; כֹּה־יַעֲשֶׂה־לִּי אֱלֹהִים oath",
+"basis": "the king's sworn threat and Elisha's response"
+},
+"2Kgs.7.1a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "כֹּה אָמַר יְהוָה כָּעֵת מָחָר; הִנְּכָה רֹאֶה",
+"basis": "YHWH's prediction of plenty and the officer's fate"
+},
+"2Kgs.7.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: four lepers went to the Aramean camp and found it empty, because the L"
+},
+"2Kgs.7.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: The lepers decide they would incur guilt by keeping silent and report "
+},
+"2Kgs.7.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the prices fell exactly according to the word of YHWH, and that the of"
+},
+"2Kgs.8.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Elisha told the woman whose son he had revived that YHWH had summoned "
+},
+"2Kgs.8.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: as Gehazi recounted Elisha's great deeds to the king, the woman whose "
+},
+"2Kgs.8.7a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "wayyiqtol; חָיֹה תִחְיֶה … מוֹת יָמוּת",
+"basis": "Hazael's inquiry and Elisha's double answer"
+},
+"2Kgs.8.11a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "כִּי־יָדַעְתִּי אֵת אֲשֶׁר־תַּעֲשֶׂה; וַיֵּבְךְּ",
+"basis": "Elisha foretells Hazael's atrocities and kingship, weeping"
+},
+"2Kgs.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Hazael reported to Ben-Hadad only 'you shall surely live', and the nex"
+},
+"2Kgs.8.16a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיֵּלֶךְ בְּדֶרֶךְ מַלְכֵי יִשְׂרָאֵל; וַיַּעַשׂ הָרַע",
+"basis": "regnal formula with evaluation of Jehoram of Judah"
+},
+"2Kgs.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Edom revolted from Judah and set up its own king, that Joram's night a"
+},
+"2Kgs.8.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: refers the reader to the book of the chronicles of the kings of Judah "
+},
+"2Kgs.8.25a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הָרַע",
+"basis": "regnal formula with evaluation of Ahaziah of Judah"
+},
+"2Kgs.8.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ahaziah joined Joram of Israel against Hazael at Ramoth-gilead, that J"
+},
+"2Kgs.9.1a": {
+"kind": "command",
+"also": [],
+"marker": "imperatives חֲגֹר … וְקַח … וְלֵךְ",
+"basis": "Elisha's commission to anoint Jehu"
+},
+"2Kgs.9.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "כֹּה־אָמַר יְהוָה … מְשַׁחְתִּיךָ performative perfect",
+"basis": "the anointing of Jehu in YHWH's name"
+},
+"2Kgs.9.7a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "weqatal וְהִכִּיתָה; וְנִקַּמְתִּי",
+"basis": "YHWH charges Jehu to strike Ahab's house and announces its end"
+},
+"2Kgs.9.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the young prophet fled; one of Jehu's fellow officers asked whether al"
+},
+"2Kgs.9.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu conspired against Joram, sealed off news, and rode to Jezreel; th"
+},
+"2Kgs.9.21a": {
+"kind": "verdict",
+"also": [
+"question",
+"assertion"
+],
+"marker": "מָה הַשָּׁלוֹם עַד־זְנוּנֵי אִיזֶבֶל; נְאֻם־יְהוָה",
+"basis": "Jehu's indictment and execution of Joram citing the oracle"
+},
+"2Kgs.9.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu had Ahaziah of Judah shot near Ibleam, that he died at Megiddo, w"
+},
+"2Kgs.9.30a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; imperative שִׁמְטוּהָ",
+"basis": "narrator reports Jezebel's death"
+},
+"2Kgs.9.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "דְּבַר־יְהוָה הוּא אֲשֶׁר דִּבֶּר fulfilment",
+"basis": "Jehu declares fulfilment of Elijah's word"
+},
+"2Kgs.10.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu wrote letters challenging the leaders of Samaria to enthrone one "
+},
+"2Kgs.10.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: at Jehu's second letter the Samarian leaders slaughtered Ahab's sevent"
+},
+"2Kgs.10.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "דְּעוּ אֵפוֹא כִּי לֹא יִפֹּל",
+"basis": "Jehu declares YHWH's word against Ahab's house fulfilled"
+},
+"2Kgs.10.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: on the way to Samaria Jehu met forty-two kinsmen of Ahaziah of Judah c"
+},
+"2Kgs.10.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu took Jehonadab son of Rechab into his chariot to witness his 'zea"
+},
+"2Kgs.10.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu falsely announced he would serve Baal more than Ahab and summoned"
+},
+"2Kgs.10.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehu excluded YHWH's servants, set eighty men outside under pain of de"
+},
+"2Kgs.10.28a": {
+"kind": "assertion",
+"also": [
+"verdict",
+"promise"
+],
+"marker": "wayyiqtol; רַק … לֹא־סָר; יַעַן אֲשֶׁר … בְּנֵי רְבִעִים",
+"basis": "Jehu's purge, its limit, and YHWH's dynastic promise"
+},
+"2Kgs.10.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: YHWH began to reduce Israel, Hazael conquering all Transjordanian terr"
+},
+"2Kgs.10.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: cites the book of the chronicles of the kings of Israel for Jehu's act"
+},
+"2Kgs.11.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Athaliah destroyed the royal offspring after Ahaziah's death, but Jeho"
+},
+"2Kgs.11.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehoiada made a sworn covenant with the guard commanders in the house "
+},
+"2Kgs.11.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the commanders followed Jehoiada's orders, armed with King David's wea"
+},
+"2Kgs.11.13a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; וַיְצַו; quoted קֶשֶׁר",
+"basis": "narrator reports Athaliah's cry and execution"
+},
+"2Kgs.11.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehoiada made a covenant between YHWH, the king and the people that th"
+},
+"2Kgs.12.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ … הַיָּשָׁר … רַק הַבָּמוֹת",
+"basis": "regnal formula with evaluation of Jehoash"
+},
+"2Kgs.12.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "יִקְחוּ jussive instruction; וַיֹּאמֶר",
+"basis": "Jehoash's order on the temple silver and its neglect"
+},
+"2Kgs.12.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehoiada set a collection chest by the altar, that the king's scribe a"
+},
+"2Kgs.12.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the collected silver went only to the workmen and not for temple vesse"
+},
+"2Kgs.12.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: after Hazael captured Gath and turned toward Jerusalem, Jehoash sent h"
+},
+"2Kgs.12.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: cites the book of the chronicles of the kings of Judah for Joash's act"
+},
+"2Kgs.13.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע; וַיִּחַר־אַף יְהוָה",
+"basis": "regnal evaluation of Jehoahaz and YHWH's anger"
+},
+"2Kgs.13.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: YHWH heard Jehoahaz's entreaty because he saw Israel's oppression by A"
+},
+"2Kgs.13.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: cites the book of the chronicles of the kings of Israel for Jehoahaz's"
+},
+"2Kgs.13.10a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעֲשֶׂה הָרַע … לֹא סָר",
+"basis": "regnal evaluation of Jehoash of Israel"
+},
+"2Kgs.13.14a": {
+"kind": "prediction",
+"also": [
+"command",
+"lament"
+],
+"marker": "חֵץ־תְּשׁוּעָה לַיהוָה; imperatives פְּתַח … יְרֵה",
+"basis": "Elisha's sign-act declaring victory over Aram"
+},
+"2Kgs.13.18a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "אָז הִכִּיתָ; וְעַתָּה שָׁלֹשׁ פְּעָמִים תַּכֶּה",
+"basis": "Elisha's angry word limiting the victories to three"
+},
+"2Kgs.13.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: after Elisha's death and burial, a dead man thrown hastily into his to"
+},
+"2Kgs.13.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיָּחָן; לְמַעַן בְּרִיתוֹ",
+"basis": "narrator's comment on YHWH's covenant grace"
+},
+"2Kgs.13.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: after Hazael's death Jehoash defeated Ben-Hadad three times and recove"
+},
+"2Kgs.14.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הַיָּשָׁר … רַק לֹא כְדָוִד",
+"basis": "regnal evaluation of Amaziah"
+},
+"2Kgs.14.5a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "כַּכָּתוּב; quoted לֹא־יוּמְתוּ",
+"basis": "narrator reports Amaziah's executions in line with the cited law"
+},
+"2Kgs.14.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Amaziah killed ten thousand Edomites in the Valley of Salt, took Sela "
+},
+"2Kgs.14.8a": {
+"kind": "warning",
+"also": [
+"question",
+"command"
+],
+"marker": "fable; הִכָּבֵד וְשֵׁב; לָמָּה תִתְגָּרֶה",
+"basis": "Jehoash's fable warning Amaziah"
+},
+"2Kgs.14.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Jehoash defeated Judah at Beth-shemesh, captured Amaziah, breached fou"
+},
+"2Kgs.14.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: again cites the chronicles of the kings of Israel for Jehoash's deeds "
+},
+"2Kgs.14.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Amaziah outlived Jehoash by fifteen years, cites the chronicles of the"
+},
+"2Kgs.14.23a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הָרַע",
+"basis": "regnal evaluation of Jeroboam II"
+},
+"2Kgs.14.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּדְבַר יְהוָה fulfilment; כִּי־רָאָה יְהוָה",
+"basis": "Jeroboam II's restoration as fulfilment of Jonah's word"
+},
+"2Kgs.14.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: cites the chronicles of the kings of Israel for Jeroboam's deeds, incl"
+},
+"2Kgs.15.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הַיָּשָׁר … רַק הַבָּמוֹת",
+"basis": "regnal evaluation of Azariah"
+},
+"2Kgs.15.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְנַגַּע יְהוָה",
+"basis": "narrator reports Azariah's affliction and regnal close"
+},
+"2Kgs.15.8a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע; הוּא דְבַר־יְהוָה fulfilment",
+"basis": "regnal evaluation of Zechariah and fulfilment"
+},
+"2Kgs.15.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: records Shallum's one-month reign, his killing by Menahem of Tirzah, t"
+},
+"2Kgs.15.17a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע … לֹא סָר",
+"basis": "regnal evaluation of Menahem with tribute report"
+},
+"2Kgs.15.23a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע",
+"basis": "regnal evaluation of Pekahiah"
+},
+"2Kgs.15.27a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע",
+"basis": "regnal evaluation of Pekah and the Assyrian deportation"
+},
+"2Kgs.15.32a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הַיָּשָׁר … רַק הַבָּמוֹת",
+"basis": "regnal evaluation of Jotham"
+},
+"2Kgs.15.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "regnal formula; הֵחֵל יְהוָה לְהַשְׁלִיחַ",
+"basis": "source citation and YHWH's sending of enemies"
+},
+"2Kgs.16.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְלֹא־עָשָׂה הַיָּשָׁר",
+"basis": "regnal evaluation of Ahaz"
+},
+"2Kgs.16.3a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "כְּתֹעֲבוֹת הַגּוֹיִם",
+"basis": "narrator's evaluation of Ahaz's child sacrifice and high places"
+},
+"2Kgs.16.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Rezin king of Aram and Pekah of Israel besieged Ahaz in Jerusalem but "
+},
+"2Kgs.16.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; imperative עֲלֵה וְהוֹשִׁעֵנִי",
+"basis": "Ahaz's appeal and bribe to Assyria"
+},
+"2Kgs.16.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ahaz, seeing an altar at Damascus, had Uriah the priest build a copy i"
+},
+"2Kgs.16.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Ahaz dismantled the temple stands, lowered the bronze sea from its oxe"
+},
+"2Kgs.16.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: refers readers to the written Chronicles of the Kings of Judah for Aha"
+},
+"2Kgs.17.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע … רַק לֹא כְּמַלְכֵי",
+"basis": "regnal evaluation of Hoshea"
+},
+"2Kgs.17.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Hoshea became Shalmaneser's tributary, conspired with So king of Egypt"
+},
+"2Kgs.17.7a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיְהִי כִּי־חָטְאוּ",
+"basis": "narrator's judgement on the cause of exile"
+},
+"2Kgs.17.13a": {
+"kind": "assertion",
+"also": [
+"warning",
+"verdict"
+],
+"marker": "וַיָּעַד יְהוָה; quoted שֻׁבוּ; וְלֹא שָׁמֵעוּ",
+"basis": "YHWH's prophetic warnings and Israel's refusal"
+},
+"2Kgs.17.16a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַזְבוּ; וַיִּתְמַכְּרוּ לַעֲשׂוֹת הָרַע",
+"basis": "narrator's catalogue of Israel's apostasy"
+},
+"2Kgs.17.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "גַּם־יְהוּדָה לֹא שָׁמַר; וַיִּמְאַס יְהוָה",
+"basis": "narrator's judgement on Judah and YHWH's rejection"
+},
+"2Kgs.17.21a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְהֶחֱטֵיאָם חֲטָאָה גְדוֹלָה",
+"basis": "narrator traces Israel's sin to Jeroboam"
+},
+"2Kgs.17.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the Assyrian king resettled Samaria with people from Babylon, Cuthah, "
+},
+"2Kgs.17.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: reports that the Assyrian king ordered an exiled priest returned to te"
+},
+"2Kgs.17.29a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol list; אֶת־יְהוָה הָיוּ יְרֵאִים וְאֶת־אֱלֹהֵיהֶם הָיוּ עֹבְדִים",
+"basis": "the settlers' gods and mixed worship"
+},
+"2Kgs.17.34a": {
+"kind": "verdict",
+"also": [
+"prohibition"
+],
+"marker": "אֵינָם יְרֵאִים; quoted לֹא תִירְאוּ",
+"basis": "narrator's judgement on the settlers, quoting the covenant prohibitions"
+},
+"2Kgs.18.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "regnal formula; וַיַּעַשׂ הַיָּשָׁר … כְּכֹל אֲשֶׁר־עָשָׂה דָּוִד",
+"basis": "regnal evaluation of Hezekiah"
+},
+"2Kgs.18.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Hezekiah removed the high places, broke the pillars, cut down the Ashe"
+},
+"2Kgs.18.5a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְאַחֲרָיו לֹא־הָיָה כָמֹהוּ",
+"basis": "narrator's incomparability evaluation of Hezekiah"
+},
+"2Kgs.18.9a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; עַל אֲשֶׁר לֹא־שָׁמְעוּ",
+"basis": "fall of Samaria with stated cause"
+},
+"2Kgs.18.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Sennacherib took Judah's fortified cities; Hezekiah sent to him at Lac"
+},
+"2Kgs.18.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Sennacherib sent three officials (Tartan, Rab-saris, Rabshakeh) with a"
+},
+"2Kgs.18.19a": {
+"kind": "question",
+"also": [
+"assertion",
+"warning"
+],
+"marker": "מָה הַבִּטָּחוֹן הַזֶּה; עַל־מִי בָטַחְתָּ",
+"basis": "the Rabshakeh's disputation against Hezekiah's trust"
+},
+"2Kgs.18.26a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; דַּבֶּר־נָא … וְאַל־תְּדַבֵּר",
+"basis": "the officials' request and the Rabshakeh's refusal"
+},
+"2Kgs.18.28a": {
+"kind": "prohibition",
+"also": [
+"promise",
+"question"
+],
+"marker": "אַל־יַשִּׁיא לָכֶם; אַל־יַבְטַח; הַהַצֵּל הִצִּילוּ",
+"basis": "the Rabshakeh forbids trust in Hezekiah and YHWH, offering terms"
+},
+"2Kgs.18.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the people kept silent at Hezekiah's command, and that the three offic"
+},
+"2Kgs.19.1a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "wayyiqtol; יוֹם־צָרָה … כִּי בָאוּ בָנִים עַד־מַשְׁבֵּר",
+"basis": "Hezekiah's mourning and message to Isaiah"
+},
+"2Kgs.19.5a": {
+"kind": "promise",
+"also": [
+"prohibition",
+"prediction"
+],
+"marker": "אַל־תִּירָא; הִנְנִי נֹתֵן בּוֹ רוּחַ",
+"basis": "YHWH's assurance and the Assyrian king's downfall"
+},
+"2Kgs.19.8a": {
+"kind": "warning",
+"also": [
+"prohibition",
+"question"
+],
+"marker": "אַל־יַשִּׁאֲךָ אֱלֹהֶיךָ; הַהִצִּילוּ",
+"basis": "Sennacherib's second threat against Hezekiah"
+},
+"2Kgs.19.14a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "vocative יְהוָה אֱלֹהֵי יִשְׂרָאֵל; הוֹשִׁיעֵנוּ",
+"basis": "Hezekiah's prayer confessing YHWH alone God"
+},
+"2Kgs.19.20a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "כֹּה־אָמַר יְהוָה … שָׁמָעְתִּי",
+"basis": "YHWH declares that he has heard Hezekiah's prayer"
+},
+"2Kgs.19.21a": {
+"kind": "taunt",
+"also": [
+"question",
+"verdict"
+],
+"marker": "בָּזָה לְךָ לָעֲגָה לְךָ; אֶת־מִי חֵרַפְתָּ",
+"basis": "YHWH's taunt against the Assyrian blasphemer"
+},
+"2Kgs.19.25a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "הֲלֹא־שָׁמַעְתָּ; יַעַן הִתְרַגֶּזְךָ … וְשַׂמְתִּי חַחִי",
+"basis": "YHWH's claim of sovereignty and sentence on Assyria"
+},
+"2Kgs.19.29a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וְזֶה־לְּךָ הָאוֹת; קִנְאַת יְהוָה תַּעֲשֶׂה־זֹּאת",
+"basis": "sign and promise of a remnant"
+},
+"2Kgs.19.32a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "לֹא יָבֹא; וְגַנּוֹתִי אֶל־הָעִיר",
+"basis": "YHWH's promise to defend Jerusalem"
+},
+"2Kgs.19.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: that night the messenger of YHWH struck 185,000 in the Assyrian camp, "
+},
+"2Kgs.20.1a": {
+"kind": "prediction",
+"also": [
+"command",
+"prayer_praise"
+],
+"marker": "כִּי מֵת אַתָּה; צַו; אָנָּה יְהוָה זְכָר־נָא",
+"basis": "announcement of Hezekiah's death and his prayer"
+},
+"2Kgs.20.4a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנְנִי רֹפֵא לָךְ; וְהֹסַפְתִּי",
+"basis": "YHWH's promise of healing and fifteen years"
+},
+"2Kgs.20.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "wayyiqtol; מָה אוֹת",
+"basis": "the fig cake and the sign of the shadow"
+},
+"2Kgs.20.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: envoys of Berodach-baladan king of Babylon brought letters and a gift "
+},
+"2Kgs.20.16a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יָמִים בָּאִים",
+"basis": "prediction of the Babylonian plunder"
+},
+"2Kgs.20.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: refers to the written Chronicles of the Kings of Judah for Hezekiah's "
+},
+"2Kgs.21.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע … כְּתוֹעֲבֹת הַגּוֹיִם",
+"basis": "regnal evaluation of Manasseh"
+},
+"2Kgs.21.4a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "הִרְבָּה לַעֲשׂוֹת הָרַע",
+"basis": "narrator's catalogue of Manasseh's abominations"
+},
+"2Kgs.21.7a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּתְעֵם מְנַשֶּׁה לַעֲשׂוֹת אֶת־הָרָע מִן־הַגּוֹיִם",
+"basis": "Manasseh's Asherah against YHWH's promise, with evaluation"
+},
+"2Kgs.21.10a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן אֲשֶׁר עָשָׂה; לָכֵן … הִנְנִי מֵבִיא רָעָה",
+"basis": "prophetic sentence on Judah for Manasseh's sins"
+},
+"2Kgs.21.16a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "דָּם נָקִי שָׁפַךְ; לַעֲשׂוֹת הָרַע",
+"basis": "narrator's evaluation of Manasseh's bloodshed and regnal close"
+},
+"2Kgs.21.19a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע; וַיַּעֲזֹב אֶת־יְהוָה",
+"basis": "regnal evaluation of Amon"
+},
+"2Kgs.21.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Amon's servants killed him in his house, that the people of the land k"
+},
+"2Kgs.22.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הַיָּשָׁר … וְלֹא־סָר יָמִין וּשְׂמֹאול",
+"basis": "regnal evaluation of Josiah"
+},
+"2Kgs.22.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperative עֲלֵה; jussive וְיַתֵּם",
+"basis": "Josiah's order for the temple repairs"
+},
+"2Kgs.22.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: reports that Hilkiah the high priest told Shaphan he had found 'the sc"
+},
+"2Kgs.22.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperative לְכוּ דִרְשׁוּ; כִּי־גְדוֹלָה חֲמַת יְהוָה",
+"basis": "Josiah orders inquiry of YHWH over the scroll"
+},
+"2Kgs.22.14a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "הִנְנִי מֵבִיא רָעָה; תַּחַת אֲשֶׁר עֲזָבוּנִי",
+"basis": "YHWH's sentence on Jerusalem through Huldah"
+},
+"2Kgs.22.18a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "יַעַן רַךְ־לְבָבְךָ; הִנְנִי אֹסִפְךָ",
+"basis": "YHWH's promise of a peaceful death to Josiah"
+},
+"2Kgs.23.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah assembled all Judah, Jerusalem, priests, prophets and people at"
+},
+"2Kgs.23.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah had the vessels of Baal, Asherah and the host of heaven removed"
+},
+"2Kgs.23.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah brought the priests of Judah's towns to Jerusalem, defiled the "
+},
+"2Kgs.23.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah defiled the Topheth in the Hinnom valley so that no one would m"
+},
+"2Kgs.23.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah defiled the high places facing Jerusalem, on the right of the M"
+},
+"2Kgs.23.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah destroyed Jeroboam's altar and high place at Bethel and burned "
+},
+"2Kgs.23.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Josiah removed the high-place shrines in the cities of Samaria made by"
+},
+"2Kgs.23.21a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol וַיְצַו; imperative עֲשׂוּ פֶסַח; לֹא נַעֲשָׂה כַּפֶּסַח",
+"basis": "Josiah's Passover and its uniqueness"
+},
+"2Kgs.23.24a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "בִּעֵר יֹאשִׁיָּהוּ; וְכָמֹהוּ לֹא־הָיָה",
+"basis": "Josiah's purge and incomparability"
+},
+"2Kgs.23.26a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "לֹא־שָׁב יְהוָה מֵחֲרוֹן אַפּוֹ; quoted אָסִיר",
+"basis": "YHWH's unrelenting anger and announced removal of Judah"
+},
+"2Kgs.23.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: refers to the written Chronicles for Josiah's acts and states that whe"
+},
+"2Kgs.23.31a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; וַיַּעַשׂ הָרַע",
+"basis": "Jehoahaz's brief reign and deposition"
+},
+"2Kgs.23.36a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע; וַיִּמְרָד־בּוֹ",
+"basis": "Jehoiakim's evaluation and rebellion"
+},
+"2Kgs.24.2a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיְשַׁלַּח יְהוָה; כִּדְבַר יְהוָה; עַל־פִּי יְהוָה",
+"basis": "YHWH's sending of raiders in fulfilment, for Manasseh's sins"
+},
+"2Kgs.24.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: refers to the written Chronicles for Jehoiakim's acts, reports Jehoiac"
+},
+"2Kgs.24.8a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "wayyiqtol; וַיַּעַשׂ הָרַע",
+"basis": "Jehoiachin's reign and surrender"
+},
+"2Kgs.24.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "כַּאֲשֶׁר דִּבֶּר יְהוָה fulfilment",
+"basis": "plunder and deportation of 597"
+},
+"2Kgs.24.17a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיַּעַשׂ הָרַע; כִּי עַל־אַף יְהוָה",
+"basis": "Zedekiah's evaluation and YHWH's anger"
+},
+"2Kgs.25.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Nebuchadnezzar besieged Jerusalem from Zedekiah's ninth year, tenth mo"
+},
+"2Kgs.25.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in Nebuchadnezzar's nineteenth year, fifth month, seventh day, Nebuzar"
+},
+"2Kgs.25.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal list",
+"basis": "narrator reports: the Chaldeans broke up the temple's bronze pillars, stands and sea and"
+},
+"2Kgs.25.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Nebuzaradan took the chief priest Seraiah, the second priest Zephaniah"
+},
+"2Kgs.25.22a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "wayyiqtol; וַיִּשָּׁבַע … וְיִיטַב לָכֶם",
+"basis": "Gedaliah's appointment and sworn assurance"
+},
+"2Kgs.25.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in the seventh month Ishmael son of Nethaniah, of royal descent, with "
+},
+"2Kgs.25.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in the thirty-seventh year of Jehoiachin's exile Evil-merodach king of"
+},
+"Isa.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "חֲזוֹן superscription",
+"basis": "superscription of Isaiah's vision"
+},
+"Isa.1.2a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "שִׁמְעוּ שָׁמַיִם; וְהֵם פָּשְׁעוּ בִי",
+"basis": "YHWH's indictment of rebellious sons before heaven and earth"
+},
+"Isa.1.4a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "הוֹי גּוֹי חֹטֵא",
+"basis": "woe pronounced on the sinful nation"
+},
+"Isa.1.5a": {
+"kind": "assertion",
+"also": [
+"question",
+"lament"
+],
+"marker": "עַל מֶה תֻכּוּ עוֹד; אַרְצְכֶם שְׁמָמָה",
+"basis": "description of the beaten people and desolate land, with remnant"
+},
+"Isa.1.10a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "לָמָּה־לִּי רֹב־זִבְחֵיכֶם; יְדֵיכֶם דָּמִים מָלֵאוּ",
+"basis": "YHWH's rejection of the cult of bloodstained hands"
+},
+"Isa.1.16a": {
+"kind": "command",
+"also": [],
+"marker": "imperatives רַחֲצוּ הִזַּכּוּ … שִׁפְטוּ",
+"basis": "YHWH's call to cleanse and do justice"
+},
+"Isa.1.18a": {
+"kind": "command",
+"also": [
+"promise",
+"warning"
+],
+"marker": "לְכוּ־נָא וְנִוָּכְחָה; conditional אִם … אִם",
+"basis": "YHWH's summons with conditional good and sword"
+},
+"Isa.1.21a": {
+"kind": "lament",
+"also": [
+"verdict"
+],
+"marker": "אֵיכָה הָיְתָה לְזוֹנָה",
+"basis": "lament over the faithless city"
+},
+"Isa.1.24a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "הוֹי אֶנָּחֵם מִצָּרַי; וְאָשִׁיבָה שֹׁפְטַיִךְ",
+"basis": "YHWH's commitment to purge and restore Zion"
+},
+"Isa.1.27a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "yiqtol תִּפָּדֶה; וְשֶׁבֶר פֹּשְׁעִים",
+"basis": "prediction of Zion redeemed and rebels broken"
+},
+"Isa.2.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "superscription הַדָּבָר אֲשֶׁר חָזָה",
+"basis": "superscription"
+},
+"Isa.2.2a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בְּאַחֲרִית הַיָּמִים",
+"basis": "prediction of the nations' pilgrimage to Zion"
+},
+"Isa.2.5a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "לְכוּ וְנֵלְכָה; כִּי נָטַשְׁתָּה עַמְּךָ",
+"basis": "exhortation to walk in YHWH's light and charge of syncretism"
+},
+"Isa.2.10a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperative בּוֹא … וְהִטָּמֵן; וְנִשְׂגַּב יְהוָה לְבַדּוֹ",
+"basis": "call to hide and announcement of YHWH's sole exaltation"
+},
+"Isa.2.12a": {
+"kind": "prediction",
+"also": [],
+"marker": "כִּי יוֹם לַיהוָה צְבָאוֹת עַל",
+"basis": "the day of YHWH against all that is lofty"
+},
+"Isa.2.19a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "weqatal וּבָאוּ; חִדְלוּ לָכֶם מִן־הָאָדָם",
+"basis": "flight before YHWH's terror and admonition to cease trusting man"
+},
+"Isa.3.1a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "הִנֵּה … מֵסִיר participle; וְנָתַתִּי",
+"basis": "announcement of the removal of every support"
+},
+"Isa.3.8a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "כִּי כָשְׁלָה יְרוּשָׁלִַם; אוֹי לְרָשָׁע",
+"basis": "indictment of Jerusalem with wisdom sayings"
+},
+"Isa.3.13a": {
+"kind": "verdict",
+"also": [],
+"marker": "נִצָּב לָרִיב יְהוָה; וְאַתֶּם בִּעַרְתֶּם",
+"basis": "YHWH's lawsuit against the elders and princes"
+},
+"Isa.3.16a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן כִּי גָבְהוּ; וְשִׂפַּח אֲדֹנָי",
+"basis": "sentence on the haughty daughters of Zion"
+},
+"Isa.3.18a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יָסִיר",
+"basis": "catalogue of ornaments the Lord will remove"
+},
+"Isa.3.24a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה … יִהְיֶה; בַּיּוֹם הַהוּא",
+"basis": "reversal of beauty and loss of men"
+},
+"Isa.4.2a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יִהְיֶה צֶמַח יְהוָה",
+"basis": "salvation oracle of the sprout and the cloud over Zion"
+},
+"Isa.5.1a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "שִׁפְטוּ־נָא בֵּינִי; מַה־לַּעֲשׂוֹת עוֹד; וְאֲשִׁיתֵהוּ בָתָה",
+"basis": "juridical parable of the vineyard with sentence"
+},
+"Isa.5.7a": {
+"kind": "verdict",
+"also": [],
+"marker": "כִּי כֶרֶם יְהוָה … וְהִנֵּה מִשְׂפָּח",
+"basis": "interpretation indicting Israel and Judah"
+},
+"Isa.5.8a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הוֹי מַגִּיעֵי; oath אִם־לֹא",
+"basis": "woe on land-grabbers with sworn desolation"
+},
+"Isa.5.11a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הוֹי מַשְׁכִּימֵי; לָכֵן גָּלָה עַמִּי",
+"basis": "woe on revellers and announced exile"
+},
+"Isa.5.18a": {
+"kind": "warning",
+"also": [],
+"marker": "הוֹי מֹשְׁכֵי הֶעָוֺן",
+"basis": "woe on those who taunt YHWH's counsel"
+},
+"Isa.5.20a": {
+"kind": "warning",
+"also": [],
+"marker": "הוֹי הָאֹמְרִים … הוֹי חֲכָמִים",
+"basis": "woe series on moral inverters"
+},
+"Isa.5.24a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "לָכֵן כֶּאֱכֹל קַשׁ; כִּי מָאֲסוּ",
+"basis": "judgement announced for rejecting YHWH's torah"
+},
+"Isa.5.26a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְנָשָׂא־נֵס; הִנֵּה … יָבוֹא",
+"basis": "announcement of the invading nation"
+},
+"Isa.6.1a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "וָאֶרְאֶה vision report; קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ",
+"basis": "Isaiah's throne vision with the seraphim's praise"
+},
+"Isa.6.5a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "וָאֹמַר אוֹי־לִי; וְסָר עֲוֺנֶךָ",
+"basis": "Isaiah's cry of woe and the seraph's absolution"
+},
+"Isa.6.8a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "מִי אֶשְׁלַח; imperatives לֵךְ … הַשְׁמֵן",
+"basis": "Isaiah's commission to harden the people"
+},
+"Isa.6.11a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "עַד־מָתַי; עַד אֲשֶׁר אִם־שָׁאוּ",
+"basis": "the Lord foretells desolation until a holy seed remains"
+},
+"Isa.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in Ahaz's days Rezin of Aram and Pekah of Israel came up against Jerus"
+},
+"Isa.7.3a": {
+"kind": "prohibition",
+"also": [
+"prediction",
+"warning"
+],
+"marker": "אַל־תִּירָא; לֹא תָקוּם; אִם לֹא תַאֲמִינוּ",
+"basis": "YHWH's word to Ahaz not to fear the coalition"
+},
+"Isa.7.10a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "imperative שְׁאַל; הַמְעַט מִכֶּם",
+"basis": "offer of a sign, Ahaz's refusal, and rebuke"
+},
+"Isa.7.14a": {
+"kind": "prediction",
+"also": [],
+"marker": "לָכֵן יִתֵּן אֲדֹנָי … אוֹת; הִנֵּה הָעַלְמָה הָרָה",
+"basis": "the Immanuel sign"
+},
+"Isa.7.18a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יִשְׁרֹק; בַּיּוֹם הַהוּא",
+"basis": "YHWH will summon Egypt and Assyria"
+},
+"Isa.7.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא",
+"basis": "the land reduced to pasture and thorns"
+},
+"Isa.8.1a": {
+"kind": "prediction",
+"also": [
+"command",
+"assertion"
+],
+"marker": "imperative קַח … וּכְתֹב; כִּי בְּטֶרֶם יֵדַע הַנַּעַר",
+"basis": "Maher-shalal-hash-baz sign of Aram's and Samaria's plunder"
+},
+"Isa.8.5a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן כִּי מָאַס; וְלָכֵן הִנֵּה … מַעֲלֶה",
+"basis": "sentence on the people who rejected Shiloah"
+},
+"Isa.8.9a": {
+"kind": "taunt",
+"also": [
+"prediction"
+],
+"marker": "ironic imperatives רֹעוּ … עֻצוּ; וְלֹא יָקוּם כִּי עִמָּנוּ אֵל",
+"basis": "defiant challenge to the peoples: their plans will fail"
+},
+"Isa.8.11a": {
+"kind": "prohibition",
+"also": [
+"command",
+"prediction"
+],
+"marker": "לֹא־תֹאמְרוּן קֶשֶׁר; אֹתוֹ תַקְדִּישׁוּ; וְהָיָה לְמִקְדָּשׁ",
+"basis": "YHWH warns Isaiah not to fear as the people fear but to sanctify YHWH"
+},
+"Isa.8.16a": {
+"kind": "command",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "imperatives צוֹר … חֲתוֹם; וְחִכִּיתִי",
+"basis": "Isaiah seals the testimony and resolves to wait for YHWH"
+},
+"Isa.8.19a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "הֲלוֹא־עַם אֶל־אֱלֹהָיו יִדְרֹשׁ; לְתוֹרָה וְלִתְעוּדָה",
+"basis": "disputation against necromancy"
+},
+"Isa.8.23a": {
+"kind": "prediction",
+"also": [
+"prayer_praise"
+],
+"marker": "prophetic perfect רָאוּ אוֹר גָּדוֹל; הִרְבִּיתָ addressed to God",
+"basis": "announcement of light and deliverance for the north"
+},
+"Isa.9.5a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "perfect יֻלַּד; קִנְאַת יְהוָה … תַּעֲשֶׂה־זֹּאת",
+"basis": "birth announcement of the royal child and his endless reign"
+},
+"Isa.9.7a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "דָּבָר שָׁלַח אֲדֹנָי; refrain וְעוֹד יָדוֹ נְטוּיָה",
+"basis": "judgement on Ephraim's pride with threatening refrain"
+},
+"Isa.9.12a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "וְהָעָם לֹא־שָׁב; refrain",
+"basis": "judgement on the unrepentant people and misleading leaders"
+},
+"Isa.9.17a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "כִּי־בָעֲרָה כָאֵשׁ רִשְׁעָה; refrain",
+"basis": "judgement of wickedness and civil strife"
+},
+"Isa.10.1a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "הוֹי הַחֹקְקִים; וּמַה־תַּעֲשׂוּ לְיוֹם פְּקֻדָּה",
+"basis": "woe on unjust legislators"
+},
+"Isa.10.5a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "הוֹי אַשּׁוּר שֵׁבֶט אַפִּי",
+"basis": "woe on Assyria, YHWH's rod that overreaches"
+},
+"Isa.10.12a": {
+"kind": "verdict",
+"also": [
+"prediction",
+"question"
+],
+"marker": "אֶפְקֹד עַל־פְּרִי־גֹדֶל; כִּי אָמַר; הֲיִתְפָּאֵר הַגַּרְזֶן",
+"basis": "sentence on Assyria's arrogance"
+},
+"Isa.10.16a": {
+"kind": "prediction",
+"also": [],
+"marker": "לָכֵן יְשַׁלַּח; וְהָיָה אוֹר־יִשְׂרָאֵל לְאֵשׁ",
+"basis": "wasting fire on Assyria"
+},
+"Isa.10.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא; שְׁאָר יָשׁוּב",
+"basis": "the remnant will return and rely on YHWH"
+},
+"Isa.10.24a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "כֹּה־אָמַר … אַל־תִּירָא עַמִּי; וְכָלָה זַעַם",
+"basis": "YHWH assures Zion of Assyria's coming punishment"
+},
+"Isa.10.28a": {
+"kind": "prediction",
+"also": [],
+"marker": "perfect בָּא עַל־עַיַּת itinerary",
+"basis": "the enemy's advance on Jerusalem"
+},
+"Isa.10.33a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה … מְסָעֵף participle",
+"basis": "the Lord will hew down the lofty"
+},
+"Isa.11.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְיָצָא חֹטֶר",
+"basis": "the shoot of Jesse and his righteous rule"
+},
+"Isa.11.6a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְגָר זְאֵב",
+"basis": "peace in the animal world and knowledge of YHWH"
+},
+"Isa.11.10a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא",
+"basis": "the root of Jesse as banner for the nations"
+},
+"Isa.11.11a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol יוֹסִיף אֲדֹנָי",
+"basis": "the second ingathering of the remnant"
+},
+"Isa.12.1a": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "אוֹדְךָ יְהוָה; וּשְׁאַבְתֶּם",
+"basis": "song of thanksgiving for that day"
+},
+"Isa.12.4a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "הוֹדוּ לַיהוָה; צַהֲלִי וָרֹנִּי",
+"basis": "call to praise YHWH among the peoples"
+},
+"Isa.13.1a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "מַשָּׂא בָּבֶל; אֲנִי צִוֵּיתִי; מְפַקֵּד צְבָא",
+"basis": "YHWH musters his host against Babylon"
+},
+"Isa.13.6a": {
+"kind": "command",
+"also": [
+"prediction",
+"lament"
+],
+"marker": "imperative הֵילִילוּ; כִּי קָרוֹב יוֹם יְהוָה",
+"basis": "call to wail at the near day of YHWH"
+},
+"Isa.13.9a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יוֹם־יְהוָה בָּא; וּפָקַדְתִּי",
+"basis": "the cruel day of YHWH and cosmic darkening"
+},
+"Isa.13.14a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנְנִי מֵעִיר עֲלֵיהֶם אֶת־מָדָי",
+"basis": "YHWH stirs up the Medes"
+},
+"Isa.13.19a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיְתָה בָבֶל … לֹא־תֵשֵׁב לָנֶצַח",
+"basis": "Babylon overthrown like Sodom"
+},
+"Isa.14.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "כִּי יְרַחֵם יְהוָה; weqatal וְהִנִּיחָם",
+"basis": "YHWH's compassion and Israel's restoration"
+},
+"Isa.14.3a": {
+"kind": "taunt",
+"also": [
+"command"
+],
+"marker": "וְנָשָׂאתָ הַמָּשָׁל; אֵיךְ שָׁבַת נֹגֵשׂ",
+"basis": "taunt over the fallen king of Babylon"
+},
+"Isa.14.9a": {
+"kind": "taunt",
+"also": [],
+"marker": "גַּם־אַתָּה חֻלֵּיתָ כָמוֹנוּ",
+"basis": "Sheol's mocking welcome of the king"
+},
+"Isa.14.12a": {
+"kind": "taunt",
+"also": [],
+"marker": "אֵיךְ נָפַלְתָּ מִשָּׁמַיִם; quoted boast",
+"basis": "taunt on the fallen Shining One"
+},
+"Isa.14.16a": {
+"kind": "taunt",
+"also": [
+"verdict"
+],
+"marker": "הֲזֶה הָאִישׁ; כִּי־אַרְצְךָ שִׁחַתָּ",
+"basis": "taunt on the unburied king"
+},
+"Isa.14.22a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְקַמְתִּי … וְהִכְרַתִּי; נְאֻם יְהוָה",
+"basis": "YHWH will cut off Babylon's name"
+},
+"Isa.14.24a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "נִשְׁבַּע יְהוָה צְבָאוֹת; אִם־לֹא",
+"basis": "YHWH's oath to break Assyria"
+},
+"Isa.14.28a": {
+"kind": "warning",
+"also": [
+"prohibition",
+"prediction"
+],
+"marker": "אַל־תִּשְׂמְחִי פְלֶשֶׁת; הֵילִילִי",
+"basis": "oracle against Philistia"
+},
+"Isa.15.1a": {
+"kind": "lament",
+"also": [
+"prediction"
+],
+"marker": "מַשָּׂא מוֹאָב; כִּי בְּלֵיל שֻׁדַּד; יְיֵלִיל",
+"basis": "dirge over Moab's devastation"
+},
+"Isa.15.5a": {
+"kind": "lament",
+"also": [
+"prediction"
+],
+"marker": "לִבִּי לְמוֹאָב יִזְעָק",
+"basis": "the speaker's grief over Moab and further disaster"
+},
+"Isa.16.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperative שִׁלְחוּ־כַר; וְהוּכַן בַּחֶסֶד כִּסֵּא",
+"basis": "call to Moab to send tribute and shelter, with promise of a just throne"
+},
+"Isa.16.6a": {
+"kind": "lament",
+"also": [
+"verdict"
+],
+"marker": "עַל־כֵּן אֶבְכֶּה; שָׁמַעְנוּ גְאוֹן־מוֹאָב",
+"basis": "the speaker weeps over Moab, whose pride is judged"
+},
+"Isa.16.13a": {
+"kind": "prediction",
+"also": [],
+"marker": "בְּשָׁלֹשׁ שָׁנִים … וְנִקְלָה",
+"basis": "postscript: Moab disgraced within three years"
+},
+"Isa.17.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה דַמֶּשֶׂק מוּסָר מֵעִיר",
+"basis": "Damascus to become a ruin"
+},
+"Isa.17.4a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא יִדַּל",
+"basis": "Jacob's glory dwindles to gleanings"
+},
+"Isa.17.7a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "בַּיּוֹם הַהוּא יִשְׁעֶה; כִּי שָׁכַחַתְּ",
+"basis": "people will look to their Maker; Israel forgot its God"
+},
+"Isa.17.12a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הוֹי הֲמוֹן עַמִּים; וְגָעַר בּוֹ",
+"basis": "woe on the roaring nations rebuked by God"
+},
+"Isa.18.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "הוֹי; imperative לְכוּ; תִּרְאוּ … תִּשְׁמָעוּ",
+"basis": "address to Cush and call to the world to watch the signal"
+},
+"Isa.18.4a": {
+"kind": "prediction",
+"also": [],
+"marker": "כֹּה אָמַר יְהוָה … אֶשְׁקוֹטָה; יוּבַל־שַׁי",
+"basis": "YHWH waits, then cuts off; Cush brings tribute to Zion"
+},
+"Isa.19.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יְהוָה רֹכֵב; וְסִכַּרְתִּי",
+"basis": "YHWH comes against Egypt and its idols"
+},
+"Isa.19.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְנִשְּׁתוּ; yiqtol יֶחֱרַב",
+"basis": "the Nile dries and its workers mourn"
+},
+"Isa.19.11a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "אַךְ־אֱוִלִים שָׂרֵי צֹעַן; אַיָּם אֵפוֹא חֲכָמֶיךָ",
+"basis": "judgement on Egypt's foolish counsellors"
+},
+"Isa.19.16a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יִהְיֶה מִצְרַיִם כַּנָּשִׁים",
+"basis": "Egypt will tremble before YHWH's hand"
+},
+"Isa.19.18a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יִהְיוּ; יִהְיֶה מִזְבֵּחַ",
+"basis": "Egypt will swear to and worship YHWH"
+},
+"Isa.19.23a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "תִּהְיֶה מְסִלָּה; בָּרוּךְ עַמִּי מִצְרַיִם",
+"basis": "highway and worship of Egypt, Assyria and Israel, with YHWH's blessing"
+},
+"Isa.20.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol narrative; imperative לֵךְ וּפִתַּחְתָּ",
+"basis": "narrator reports the naked-and-barefoot sign-act"
+},
+"Isa.20.3a": {
+"kind": "prediction",
+"also": [],
+"marker": "כַּאֲשֶׁר … כֵּן יִנְהַג",
+"basis": "interpretation: Egypt and Cush led captive"
+},
+"Isa.21.1a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "חָזוּת קָשָׁה הֻגַּד־לִי; מָלְאוּ מָתְנַי חַלְחָלָה",
+"basis": "vision of the attack on Babylon and the seer's anguish"
+},
+"Isa.21.6a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "נָפְלָה נָפְלָה בָּבֶל; imperative לֵךְ הַעֲמֵד",
+"basis": "watchman's announcement of Babylon's fall"
+},
+"Isa.21.11a": {
+"kind": "prediction",
+"also": [
+"question",
+"command"
+],
+"marker": "שֹׁמֵר מַה־מִלַּיְלָה; אָתָה בֹקֶר וְגַם־לָיְלָה",
+"basis": "the Dumah dialogue and the watchman's answer"
+},
+"Isa.21.13a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "imperatives הֵתָיוּ … קַדְּמוּ; בְּעוֹד שָׁנָה … וְכָלָה",
+"basis": "oracle on Arabia: Kedar's glory ends within a year"
+},
+"Isa.22.1a": {
+"kind": "lament",
+"also": [
+"question",
+"verdict"
+],
+"marker": "מַה־לָּךְ אֵפוֹא; אֲמָרֵר בַּבֶּכִי",
+"basis": "lament over the exulting city of the Valley of Vision"
+},
+"Isa.22.5a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "כִּי יוֹם מְהוּמָה; וְלֹא הִבַּטְתֶּם אֶל־עֹשֶׂיהָ",
+"basis": "indictment of reliance on defences rather than YHWH"
+},
+"Isa.22.12a": {
+"kind": "verdict",
+"also": [],
+"marker": "וְהִנֵּה שָׂשׂוֹן; אִם־יְכֻפַּר הֶעָוֺן oath form",
+"basis": "sentence that the feasting city's iniquity will not be atoned"
+},
+"Isa.22.15a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "מַה־לְּךָ פֹה; הִנֵּה יְהוָה מְטַלְטֶלְךָ",
+"basis": "sentence on Shebna"
+},
+"Isa.22.20a": {
+"kind": "promise",
+"also": [],
+"marker": "וְקָרָאתִי … וְנָתַתִּי first-person weqatal",
+"basis": "YHWH's investiture of Eliakim"
+},
+"Isa.22.25a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא … תָּמוּשׁ הַיָּתֵד",
+"basis": "the peg will give way"
+},
+"Isa.23.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "הֵילִילוּ אֳנִיּוֹת תַּרְשִׁישׁ; כִּי־שֻׁדַּד",
+"basis": "summons to wail over Tyre's devastation"
+},
+"Isa.23.4a": {
+"kind": "command",
+"also": [
+"question",
+"lament"
+],
+"marker": "בּוֹשִׁי צִידוֹן; עִבְרוּ … הֵילִילוּ; הֲזֹאת לָכֶם עַלִּיזָה",
+"basis": "summons to shame and wailing, with the sea's bereavement"
+},
+"Isa.23.8a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מִי יָעַץ זֹאת; יְהוָה צְבָאוֹת יְעָצָהּ",
+"basis": "question and answer on who planned Tyre's fall"
+},
+"Isa.23.10a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "perfects נָטָה … צִוָּה; לֹא־תוֹסִיפִי",
+"basis": "YHWH's decree against Canaan's strongholds and Sidon"
+},
+"Isa.23.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הֵן אֶרֶץ כַּשְׂדִּים; הֵילִילוּ",
+"basis": "the Chaldean example and refrain to wail"
+},
+"Isa.23.15a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "וְהָיָה … וְנִשְׁכַּחַת צֹר שִׁבְעִים שָׁנָה",
+"basis": "Tyre forgotten seventy years, then the harlot's song"
+},
+"Isa.23.17a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה מִקֵּץ … יִפְקֹד יְהוָה",
+"basis": "Tyre's restored trade dedicated to YHWH"
+},
+"Isa.24.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יְהוָה בּוֹקֵק; הִבּוֹק תִּבּוֹק",
+"basis": "YHWH will lay waste the earth"
+},
+"Isa.24.4a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "כִּי־עָבְרוּ תוֹרֹת; עַל־כֵּן אָלָה אָכְלָה",
+"basis": "indictment of the earth's inhabitants for breaking the covenant"
+},
+"Isa.24.7a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "perfects אָבַל … אֻמְלְלָה",
+"basis": "description of the end of joy"
+},
+"Isa.24.10a": {
+"kind": "prediction",
+"also": [
+"lament"
+],
+"marker": "נִשְׁבְּרָה קִרְיַת־תֹּהוּ",
+"basis": "the city of chaos broken"
+},
+"Isa.24.13a": {
+"kind": "prediction",
+"also": [
+"lament",
+"prayer_praise"
+],
+"marker": "כִּי כֹה יִהְיֶה; זְמִרֹת שָׁמַעְנוּ; רָזִי־לִי",
+"basis": "gleanings, songs of the remnant, and the prophet's cry of grief"
+},
+"Isa.24.17a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "פַּחַד וָפַחַת וָפָח עָלֶיךָ",
+"basis": "terror on the earth's inhabitants"
+},
+"Isa.24.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא יִפְקֹד; כִּי־מָלַךְ יְהוָה",
+"basis": "YHWH punishes the hosts and reigns on Zion"
+},
+"Isa.25.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative יְהוָה אֱלֹהַי; אֲרוֹמִמְךָ אוֹדֶה",
+"basis": "hymn praising YHWH's wonders"
+},
+"Isa.25.4a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "כִּי־הָיִיתָ מָעוֹז addressed to YHWH",
+"basis": "praise of YHWH as refuge of the poor"
+},
+"Isa.25.6a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְעָשָׂה; בִּלַּע הַמָּוֶת לָנֶצַח",
+"basis": "the feast for all peoples and the end of death"
+},
+"Isa.25.9a": {
+"kind": "prediction",
+"also": [
+"prayer_praise"
+],
+"marker": "וְאָמַר בַּיּוֹם הַהוּא; הִנֵּה אֱלֹהֵינוּ זֶה",
+"basis": "foretold confession of salvation and Moab trampled"
+},
+"Isa.26.1a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "יוּשַׁר הַשִּׁיר; בִּטְחוּ בַיהוָה",
+"basis": "song of the strong city and call to trust"
+},
+"Isa.26.5a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "כִּי הֵשַׁח … יַשְׁפִּילֶנָּה",
+"basis": "hymnic celebration of the lofty city laid low"
+},
+"Isa.26.7a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative יְהוָה קִוִּינוּךָ",
+"basis": "communal prayer of longing for YHWH's judgements"
+},
+"Isa.26.12a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "vocative יְהוָה אֱלֹהֵינוּ; תִּשְׁפֹּת שָׁלוֹם",
+"basis": "petition for peace and confession of YHWH alone"
+},
+"Isa.26.16a": {
+"kind": "prediction",
+"also": [
+"lament",
+"command"
+],
+"marker": "הָרִינוּ חַלְנוּ; יִחְיוּ מֵתֶיךָ; הָקִיצוּ",
+"basis": "confession of failure and declaration that YHWH's dead will rise"
+},
+"Isa.26.20a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperative לֵךְ עַמִּי בֹּא; כִּי־הִנֵּה יְהוָה יֹצֵא",
+"basis": "call to hide until the wrath passes"
+},
+"Isa.27.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יִפְקֹד",
+"basis": "YHWH will slay Leviathan"
+},
+"Isa.27.2a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "אֲנִי יְהוָה נֹצְרָהּ … אֶצֳּרֶנָּה",
+"basis": "YHWH's commitment to guard his vineyard"
+},
+"Isa.27.7a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "הַכְּמַכַּת מַכֵּהוּ הִכָּהוּ; לָכֵן בְּזֹאת יְכֻפַּר",
+"basis": "Jacob's measured chastening and the atonement of his iniquity"
+},
+"Isa.27.10a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "כִּי לֹא עַם־בִּינוֹת הוּא; לֹא־יְרַחֲמֶנּוּ",
+"basis": "the desolate city and its people without understanding"
+},
+"Isa.27.12a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה בַּיּוֹם הַהוּא; יִתָּקַע בְּשׁוֹפָר",
+"basis": "gathering of the scattered at the great shofar"
+},
+"Isa.28.1a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הוֹי עֲטֶרֶת גֵּאוּת",
+"basis": "woe on Ephraim's drunken crown"
+},
+"Isa.28.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "בַּיּוֹם הַהוּא יִהְיֶה יְהוָה … לַעֲטֶרֶת",
+"basis": "YHWH as crown of the remnant"
+},
+"Isa.28.7a": {
+"kind": "verdict",
+"also": [],
+"marker": "perfects שָׁגוּ … תָּעוּ",
+"basis": "indictment of drunken priest and prophet"
+},
+"Isa.28.9a": {
+"kind": "question",
+"also": [
+"taunt"
+],
+"marker": "אֶת־מִי יוֹרֶה דֵעָה; צַו לָצָו",
+"basis": "the drunkards' mocking question at the prophet"
+},
+"Isa.28.11a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "כִּי בְּלַעֲגֵי שָׂפָה … יְדַבֵּר; וְלֹא אָבוּא שְׁמוֹעַ",
+"basis": "foreign speech as judgement on those who refused rest"
+},
+"Isa.28.14a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "לָכֵן שִׁמְעוּ; כִּי אֲמַרְתֶּם כָּרַתְנוּ בְרִית אֶת־מָוֶת",
+"basis": "summons and indictment of the scoffing rulers"
+},
+"Isa.28.16a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן; הַמַּאֲמִין לֹא יָחִישׁ",
+"basis": "YHWH lays the tested cornerstone in Zion"
+},
+"Isa.28.18a": {
+"kind": "prediction",
+"also": [
+"prohibition",
+"warning"
+],
+"marker": "וְכֻפַּר בְּרִיתְכֶם; אַל־תִּתְלוֹצָצוּ",
+"basis": "the covenant with death annulled; warning not to scoff"
+},
+"Isa.28.23a": {
+"kind": "assertion",
+"also": [
+"question",
+"command"
+],
+"marker": "הַאֲזִינוּ; הֲכֹל הַיּוֹם יַחֲרֹשׁ; אֱלֹהָיו יוֹרֶנּוּ",
+"basis": "parable of the ploughman taught by God"
+},
+"Isa.28.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "גַּם־זֹאת מֵעִם יְהוָה … יָצָאָה",
+"basis": "threshing parable: YHWH's wonderful counsel"
+},
+"Isa.29.1a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הוֹי אֲרִיאֵל; וַהֲצִיקוֹתִי",
+"basis": "woe on Ariel and YHWH's siege"
+},
+"Isa.29.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol/weqatal וְהָיָה … תִּפָּקֵד",
+"basis": "sudden visitation and the foes vanishing like a dream"
+},
+"Isa.29.9a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "ironic imperatives הִתְמַהְמְהוּ … הִשְׁתַּעַשְׁעוּ; כִּי־נָסַךְ … רוּחַ תַּרְדֵּמָה",
+"basis": "judicial stupor poured on the people and the sealed book"
+},
+"Isa.29.13a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן כִּי נִגַּשׁ; לָכֵן הִנְנִי יוֹסִף",
+"basis": "sentence on lip-service worship"
+},
+"Isa.29.15a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "הוֹי הַמַּעֲמִיקִים; הַפְכְּכֶם",
+"basis": "woe on those hiding plans from YHWH"
+},
+"Isa.29.17a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "הֲלוֹא־עוֹד מְעַט; וְשָׁמְעוּ … הַחֵרְשִׁים",
+"basis": "transformation: the deaf hear and the humble rejoice"
+},
+"Isa.29.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "כִּי־אָפֵס עָרִיץ; וְנִכְרְתוּ",
+"basis": "the ruthless and scoffers cut off"
+},
+"Isa.29.22a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "כֹּה־אָמַר יְהוָה; לֹא־עַתָּה יֵבוֹשׁ; מַעֲשֵׂה יָדַי",
+"basis": "YHWH's word that Jacob will no longer be ashamed"
+},
+"Isa.30.1a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "הוֹי בָּנִים סוֹרְרִים",
+"basis": "woe on the rebels who go down to Egypt"
+},
+"Isa.30.3a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "וְהָיָה לָכֶם … לְבֹשֶׁת",
+"basis": "Egypt's protection will become shame"
+},
+"Isa.30.6a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "מִצְרַיִם הֶבֶל וָרִיק; רַהַב הֵם שָׁבֶת",
+"basis": "the envoys' futile journey and Egypt named Rahab sitting still"
+},
+"Isa.30.8a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "imperative בּוֹא כָתְבָהּ; כִּי עַם מְרִי הוּא",
+"basis": "command to write a witness against a rebellious people"
+},
+"Isa.30.12a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "יַעַן מָאָסְכֶם; לָכֵן יִהְיֶה לָכֶם … כְּפֶרֶץ",
+"basis": "sentence for rejecting the word"
+},
+"Isa.30.15a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "בְּשׁוּבָה וָנַחַת תִּוָּשֵׁעוּן … וְלֹא אֲבִיתֶם",
+"basis": "refused offer of rest and the resulting flight"
+},
+"Isa.30.18a": {
+"kind": "assertion",
+"also": [
+"blessing_curse",
+"prediction"
+],
+"marker": "לָכֵן יְחַכֶּה יְהוָה לַחֲנַנְכֶם; אַשְׁרֵי",
+"basis": "YHWH waits to be gracious; beatitude on those who wait"
+},
+"Isa.30.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְהָיוּ עֵינֶיךָ רֹאוֹת; וְטִמֵּאתֶם",
+"basis": "the hidden teacher revealed and idols cast away"
+},
+"Isa.30.23a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְנָתַן מְטַר; וְהָיָה אוֹר־הַלְּבָנָה",
+"basis": "abundance and sevenfold light on the day of healing"
+},
+"Isa.30.27a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה שֵׁם־יְהוָה בָּא",
+"basis": "theophany of YHWH's name coming to sift the nations"
+},
+"Isa.30.31a": {
+"kind": "prediction",
+"also": [],
+"marker": "כִּי־מִקּוֹל יְהוָה יֵחַת אַשּׁוּר; עָרוּךְ … תָּפְתֶּה",
+"basis": "Assyria shattered at YHWH's voice"
+},
+"Isa.31.1a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "הוֹי הַיֹּרְדִים מִצְרַיִם; וּמִצְרַיִם אָדָם וְלֹא־אֵל",
+"basis": "woe on those who trust Egypt"
+},
+"Isa.31.4a": {
+"kind": "promise",
+"also": [],
+"marker": "כֹּה אָמַר־יְהוָה … כֵּן יָגֵן יְהוָה",
+"basis": "YHWH will shield and deliver Jerusalem"
+},
+"Isa.31.6a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperative שׁוּבוּ; כִּי בַּיּוֹם הַהוּא יִמְאָסוּן",
+"basis": "call to return, with idols to be rejected"
+},
+"Isa.31.8a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְנָפַל אַשּׁוּר; נְאֻם־יְהוָה",
+"basis": "Assyria will fall by a sword not of man"
+},
+"Isa.32.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "הֵן לְצֶדֶק יִמְלָךְ־מֶלֶךְ",
+"basis": "a righteous king and princes of justice"
+},
+"Isa.32.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי נָבָל נְבָלָה יְדַבֵּר",
+"basis": "wisdom characterisation of fool, scoundrel and noble"
+},
+"Isa.32.9a": {
+"kind": "command",
+"also": [
+"prediction",
+"lament"
+],
+"marker": "imperatives קֹמְנָה שְׁמַעְנָה; כִּי כָּלָה בָצִיר",
+"basis": "summons to complacent women to mourn"
+},
+"Isa.32.13a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol תַּעֲלֶה; כִּי־אַרְמוֹן נֻטָּשׁ",
+"basis": "thorns over the land and the forsaken city"
+},
+"Isa.32.15a": {
+"kind": "prediction",
+"also": [],
+"marker": "עַד־יֵעָרֶה עָלֵינוּ רוּחַ; וְהָיָה",
+"basis": "the spirit poured out and the fruit of righteousness"
+},
+"Isa.32.19a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "וּבָרַד; אַשְׁרֵיכֶם זֹרְעֵי",
+"basis": "hail on the forest and beatitude on the sowers"
+},
+"Isa.33.1a": {
+"kind": "warning",
+"also": [],
+"marker": "הוֹי שׁוֹדֵד; תּוּשַּׁד",
+"basis": "woe on the destroyer who will be destroyed"
+},
+"Isa.33.2a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "vocative יְהוָה חָנֵּנוּ; נִשְׂגָּב יְהוָה",
+"basis": "communal prayer and confession of YHWH's exaltation"
+},
+"Isa.33.7a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "צָעֲקוּ … מַר יִבְכָּיוּן; אָבַל אֻמְלְלָה אָרֶץ",
+"basis": "description of weeping envoys and withering land"
+},
+"Isa.33.10a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "עַתָּה אָקוּם יֹאמַר יְהוָה; רוּחֲכֶם אֵשׁ תֹּאכַלְכֶם",
+"basis": "YHWH's resolve to arise against the adversaries"
+},
+"Isa.33.13a": {
+"kind": "command",
+"also": [
+"question",
+"promise"
+],
+"marker": "שִׁמְעוּ … וּדְעוּ; מִי יָגוּר לָנוּ; הוּא מְרוֹמִים יִשְׁכֹּן",
+"basis": "entrance liturgy: who may dwell with the devouring fire"
+},
+"Isa.33.17a": {
+"kind": "prediction",
+"also": [],
+"marker": "yiqtol תֶּחֱזֶינָה עֵינֶיךָ",
+"basis": "the hearer will see the king in his beauty"
+},
+"Isa.33.20a": {
+"kind": "prayer_praise",
+"also": [
+"command",
+"prediction"
+],
+"marker": "חֲזֵה צִיּוֹן; כִּי יְהוָה שֹׁפְטֵנוּ … מַלְכֵּנוּ",
+"basis": "song of Zion confessing YHWH as judge, lawgiver and king"
+},
+"Isa.33.23a": {
+"kind": "prediction",
+"also": [],
+"marker": "אָז חֻלַּק; וּבַל־יֹאמַר שָׁכֵן חָלִיתִי",
+"basis": "spoil divided and iniquity forgiven"
+},
+"Isa.34.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperatives קִרְבוּ … הַקְשִׁיבוּ; כִּי קֶצֶף לַיהוָה",
+"basis": "summons to the nations to hear of YHWH's wrath"
+},
+"Isa.34.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "כִּי־רִוְּתָה … חַרְבִּי הִנֵּה עַל־אֱדוֹם תֵּרֵד",
+"basis": "YHWH's sword descends on Edom"
+},
+"Isa.34.9a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וְנֶהֶפְכוּ; לֹא תִכְבֶּה",
+"basis": "Edom burns forever"
+},
+"Isa.34.11a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וִירֵשׁוּהָ; וְנָטָה עָלֶיהָ קַו־תֹהוּ",
+"basis": "Edom possessed by wild creatures"
+},
+"Isa.34.16a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperatives דִּרְשׁוּ … וּקְרָאוּ; כִּי־פִי הוּא צִוָּה",
+"basis": "appeal to the book of YHWH that none will be missing"
+},
+"Isa.35.1a": {
+"kind": "prediction",
+"also": [],
+"marker": "jussive/yiqtol יְשֻׂשׂוּם; הֵמָּה יִרְאוּ",
+"basis": "the wilderness will rejoice and see YHWH's glory"
+},
+"Isa.35.3a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperatives חַזְּקוּ … אִמְרוּ; אַל־תִּירָאוּ; הִנֵּה אֱלֹהֵיכֶם",
+"basis": "call to strengthen the fearful: God comes to save"
+},
+"Isa.35.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "אָז תִּפָּקַחְנָה",
+"basis": "the blind see and the lame leap"
+},
+"Isa.35.8a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה־שָׁם מַסְלוּל",
+"basis": "the Way of Holiness and the return of the ransomed"
+},
+"Isa.36.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: in Hezekiah's fourteenth year Sennacherib took all the fortified citie"
+},
+"Isa.36.4a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מָה הַבִּטָּחוֹן הַזֶּה",
+"basis": "the Rabshakeh questions Hezekiah's trust"
+},
+"Isa.36.8a": {
+"kind": "taunt",
+"also": [
+"question",
+"assertion"
+],
+"marker": "וְאֵיךְ תָּשִׁיב; יְהוָה אָמַר אֵלַי עֲלֵה",
+"basis": "the Rabshakeh's mockery and claim of YHWH's commission"
+},
+"Isa.36.11a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "wayyiqtol; דַּבֶּר־נָא … וְאַל־תְּדַבֵּר",
+"basis": "the officials' request and the Rabshakeh's coarse reply"
+},
+"Isa.36.13a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "אַל־יַשִּׁא לָכֶם; עֲשׂוּ־אִתִּי בְרָכָה",
+"basis": "the Rabshakeh forbids trust in Hezekiah and urges surrender"
+},
+"Isa.36.18a": {
+"kind": "question",
+"also": [
+"taunt"
+],
+"marker": "אַיֵּה אֱלֹהֵי חֲמָת; מִי בְּכָל־אֱלֹהֵי",
+"basis": "the Rabshakeh's argument that no god delivered its land"
+},
+"Isa.36.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: they kept silent and did not answer the Rabshakeh a word, for the king"
+},
+"Isa.37.1a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "wayyiqtol; יוֹם־צָרָה",
+"basis": "Hezekiah's mourning and message to Isaiah"
+},
+"Isa.37.5a": {
+"kind": "promise",
+"also": [
+"prohibition",
+"prediction"
+],
+"marker": "אַל־תִּירָא; הִנְנִי נוֹתֵן בּוֹ רוּחַ",
+"basis": "YHWH's word not to fear and the Assyrian's fall"
+},
+"Isa.37.8a": {
+"kind": "warning",
+"also": [
+"prohibition",
+"question"
+],
+"marker": "אַל־יַשִּׁאֲךָ אֱלֹהֶיךָ; הַהִצִּילוּ",
+"basis": "Sennacherib's second threatening message to Hezekiah"
+},
+"Isa.37.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Hezekiah took the letter from the messengers, read it, went up to YHWH"
+},
+"Isa.37.16a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "vocative יְהוָה צְבָאוֹת; אַתָּה־הוּא הָאֱלֹהִים לְבַדְּךָ; הוֹשִׁיעֵנוּ",
+"basis": "Hezekiah's prayer confessing YHWH alone God"
+},
+"Isa.37.21a": {
+"kind": "taunt",
+"also": [
+"question",
+"verdict"
+],
+"marker": "בָּזָה לָךְ לָעֲגָה לָךְ; אֶת־מִי חֵרַפְתָּ",
+"basis": "YHWH's taunt against the Assyrian blasphemer"
+},
+"Isa.37.26a": {
+"kind": "verdict",
+"also": [
+"question",
+"prediction"
+],
+"marker": "הֲלוֹא־שָׁמַעְתָּ; יַעַן הִתְרַגֶּזְךָ … וְשַׂמְתִּי חַחִי",
+"basis": "YHWH's sovereignty over Assyria and its sentence"
+},
+"Isa.37.30a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וְזֶה־לְּךָ הָאוֹת; קִנְאַת יְהוָה תַּעֲשֶׂה־זֹּאת",
+"basis": "sign and promise of a remnant"
+},
+"Isa.37.33a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "לֹא יָבוֹא; וְגַנּוֹתִי עַל־הָעִיר",
+"basis": "YHWH will defend Jerusalem"
+},
+"Isa.37.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: the messenger of YHWH struck 185,000 in the Assyrian camp, found dead "
+},
+"Isa.38.1a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "imperative צַו לְבֵיתֶךָ; כִּי מֵת אַתָּה",
+"basis": "announcement of Hezekiah's death"
+},
+"Isa.38.2a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "אָנָּה יְהוָה זְכָר־נָא; וַיֵּבְךְּ",
+"basis": "Hezekiah's tearful prayer"
+},
+"Isa.38.4a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנְנִי יוֹסִף עַל־יָמֶיךָ",
+"basis": "YHWH adds fifteen years and promises deliverance"
+},
+"Isa.38.7a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "וְזֶה־לְּךָ הָאוֹת; הִנְנִי מֵשִׁיב",
+"basis": "sign of the shadow's return, fulfilled"
+},
+"Isa.38.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "superscription מִכְתָּב",
+"basis": "superscription of Hezekiah's writing"
+},
+"Isa.38.10a": {
+"kind": "lament",
+"also": [],
+"marker": "אֲנִי אָמַרְתִּי … אֵלֵכָה בְּשַׁעֲרֵי שְׁאוֹל; עָשְׁקָה־לִּי",
+"basis": "Hezekiah's recollected lament in sickness"
+},
+"Isa.38.15a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "וְאַתָּה חָשַׁקְתָּ נַפְשִׁי; הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ",
+"basis": "thanksgiving for deliverance and forgiveness"
+},
+"Isa.38.18a": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "חַי חַי הוּא יוֹדֶךָ; וּנְגִנוֹתַי נְנַגֵּן",
+"basis": "praise of the living and vow of song"
+},
+"Isa.38.21a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "jussive יִשְׂאוּ … וְיִמְרְחוּ; מָה אוֹת",
+"basis": "Isaiah's prescription and Hezekiah's request for a sign"
+},
+"Isa.39.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol/qatal narrative",
+"basis": "narrator reports: Merodach-baladan king of Babylon sent letters and a gift to Hezekiah a"
+},
+"Isa.39.3a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מָה אָמְרוּ … וּמֵאַיִן",
+"basis": "Isaiah's interrogation and Hezekiah's admission"
+},
+"Isa.39.5a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יָמִים בָּאִים",
+"basis": "prediction of the Babylonian plunder"
+},
+"Isa.39.8a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "טוֹב דְּבַר־יְהוָה",
+"basis": "Hezekiah's evaluation of the word as good"
+},
+"Isa.40.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperatives נַחֲמוּ … דַּבְּרוּ … וְקִרְאוּ; כִּי מָלְאָה צְבָאָהּ",
+"basis": "God's command to comfort Jerusalem, her iniquity pardoned"
+},
+"Isa.40.3a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperatives פַּנּוּ … יַשְּׁרוּ; וְנִגְלָה כְּבוֹד יְהוָה",
+"basis": "the voice calls to prepare YHWH's way"
+},
+"Isa.40.6a": {
+"kind": "assertion",
+"also": [
+"command",
+"question"
+],
+"marker": "כָּל־הַבָּשָׂר חָצִיר; וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם",
+"basis": "all flesh is grass; the word of God stands"
+},
+"Isa.40.9a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "imperatives עֲלִי … הָרִימִי; הִנֵּה אֱלֹהֵיכֶם",
+"basis": "herald's proclamation of God's coming"
+},
+"Isa.40.12a": {
+"kind": "question",
+"also": [],
+"marker": "מִי־מָדַד; מִי־תִכֵּן",
+"basis": "rhetorical questions on YHWH's incomparable wisdom"
+},
+"Isa.40.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "הֵן גּוֹיִם כְּמַר מִדְּלִי",
+"basis": "the nations as nothing before YHWH"
+},
+"Isa.40.18a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "וְאֶל־מִי תְּדַמְּיוּן אֵל; idol-making described",
+"basis": "incomparability and idol satire"
+},
+"Isa.40.21a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "הֲלוֹא תֵדְעוּ; הַיֹּשֵׁב עַל־חוּג הָאָרֶץ",
+"basis": "YHWH enthroned above the earth, bringing rulers to nothing"
+},
+"Isa.40.25a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "וְאֶל־מִי תְדַמְּיוּנִי; שְׂאוּ־מָרוֹם עֵינֵיכֶם",
+"basis": "the Holy One's challenge to compare him; creator of the stars"
+},
+"Isa.40.27a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "לָמָּה תֹאמַר יַעֲקֹב; אֱלֹהֵי עוֹלָם … לֹא יִיעַף",
+"basis": "answer to Jacob's complaint: the tireless Creator"
+},
+"Isa.40.29a": {
+"kind": "assertion",
+"also": [],
+"marker": "participle נֹתֵן לַיָּעֵף כֹּחַ; וְקוֹיֵ יְהוָה יַחֲלִיפוּ",
+"basis": "YHWH strengthens the faint; those who wait renew strength"
+},
+"Isa.41.1a": {
+"kind": "assertion",
+"also": [
+"question",
+"command"
+],
+"marker": "מִי הֵעִיר; אֲנִי יְהוָה רִאשׁוֹן",
+"basis": "YHWH's self-declaration as First and Last in the trial"
+},
+"Isa.41.5a": {
+"kind": "assertion",
+"also": [
+"taunt"
+],
+"marker": "perfects רָאוּ … וַיְחַזֵּק; satire of idol-makers",
+"basis": "the coastlands' fear and idol-making"
+},
+"Isa.41.8a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא כִּי עִמְּךָ־אָנִי; אִמַּצְתִּיךָ",
+"basis": "oracle of salvation to Israel the servant"
+},
+"Isa.41.11a": {
+"kind": "promise",
+"also": [],
+"marker": "הֵן יֵבֹשׁוּ; אֲנִי עֲזַרְתִּיךָ",
+"basis": "YHWH's assurance that Israel's foes will vanish"
+},
+"Isa.41.14a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירְאִי; הִנֵּה שַׂמְתִּיךְ לְמוֹרַג",
+"basis": "worm Jacob made a threshing sledge"
+},
+"Isa.41.17a": {
+"kind": "promise",
+"also": [],
+"marker": "אֲנִי יְהוָה אֶעֱנֵם; אֶפְתַּח",
+"basis": "YHWH will answer the thirsty poor"
+},
+"Isa.41.21a": {
+"kind": "command",
+"also": [
+"verdict",
+"question"
+],
+"marker": "imperatives קָרְבוּ … הַגִּישׁוּ … הַגִּידוּ; הֵן־אַתֶּם מֵאַיִן",
+"basis": "YHWH's trial challenge to the gods"
+},
+"Isa.41.25a": {
+"kind": "verdict",
+"also": [
+"assertion",
+"question"
+],
+"marker": "הַעִירֹתִי; מִי־הִגִּיד; הֵן כֻּלָּם אָוֶן",
+"basis": "YHWH's verdict that the gods are nothing"
+},
+"Isa.41.28a": {
+"kind": "verdict",
+"also": [],
+"marker": "הֵן כֻּלָּם אָוֶן אֶפֶס מַעֲשֵׂיהֶם",
+"basis": "YHWH's verdict that the gods are nothing"
+},
+"Isa.42.1a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "הֵן עַבְדִּי אֶתְמָךְ־בּוֹ; מִשְׁפָּט לַגּוֹיִם יוֹצִיא",
+"basis": "YHWH presents his chosen servant and his mission"
+},
+"Isa.42.5a": {
+"kind": "promise",
+"also": [],
+"marker": "אֲנִי יְהוָה קְרָאתִיךָ … וְאֶתֶּנְךָ לִבְרִית עָם",
+"basis": "YHWH commissions the servant as covenant and light"
+},
+"Isa.42.8a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "אֲנִי יְהוָה הוּא שְׁמִי; חֲדָשׁוֹת אֲנִי מַגִּיד",
+"basis": "YHWH's self-declaration and announcement of new things"
+},
+"Isa.42.10a": {
+"kind": "prayer_praise",
+"also": [
+"command",
+"prediction"
+],
+"marker": "שִׁירוּ לַיהוָה שִׁיר חָדָשׁ; יְהוָה כַּגִּבּוֹר יֵצֵא",
+"basis": "call to sing a new song to the warrior YHWH"
+},
+"Isa.42.14a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "אֶפְעֶה … וְהוֹלַכְתִּי עִוְרִים; נָסֹגוּ … יֵבֹשׁוּ",
+"basis": "YHWH will break silence, lead the blind, and shame idolaters"
+},
+"Isa.42.18a": {
+"kind": "verdict",
+"also": [
+"command",
+"question"
+],
+"marker": "הַחֵרְשִׁים שְׁמָעוּ; מִי עִוֵּר כִּי אִם־עַבְדִּי",
+"basis": "YHWH's indictment of his blind and deaf servant"
+},
+"Isa.42.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "perfect יְהוָה חָפֵץ … יַגְדִּיל תּוֹרָה",
+"basis": "YHWH pleased to magnify the torah"
+},
+"Isa.42.22a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "מִי־נָתַן … הֲלוֹא יְהוָה זוּ חָטָאנוּ לוֹ",
+"basis": "the plundered people: YHWH gave them up for their sin"
+},
+"Isa.43.1a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא כִּי גְאַלְתִּיךָ; עִמְּךָ־אָנִי",
+"basis": "salvation oracle: YHWH redeems and accompanies Israel"
+},
+"Isa.43.5a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא; אָבִיא … אֲקַבְּצֶךָּ",
+"basis": "YHWH will gather Israel's offspring"
+},
+"Isa.43.8a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "imperative הוֹצִיא; מִי בָהֶם יַגִּיד",
+"basis": "summons of the nations to trial"
+},
+"Isa.43.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אַתֶּם עֵדַי; כִּי־אֲנִי הוּא … וְאֵין מִבַּלְעָדַי מוֹשִׁיעַ",
+"basis": "YHWH's claim to be the only God and saviour"
+},
+"Isa.43.14a": {
+"kind": "promise",
+"also": [],
+"marker": "לְמַעַנְכֶם שִׁלַּחְתִּי בָבֶלָה וְהוֹרַדְתִּי",
+"basis": "YHWH acts against Babylon for Israel's sake"
+},
+"Isa.43.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "participles הַנּוֹתֵן בַּיָּם דָּרֶךְ",
+"basis": "YHWH identified as maker of the way through the sea"
+},
+"Isa.43.18a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּזְכְּרוּ; הִנְנִי עֹשֶׂה חֲדָשָׁה",
+"basis": "YHWH's new thing: a way and rivers in the desert"
+},
+"Isa.43.22a": {
+"kind": "verdict",
+"also": [],
+"marker": "וְלֹא־אֹתִי קָרָאתָ; הוֹגַעְתַּנִי בַּעֲוֺנֹתֶיךָ",
+"basis": "YHWH's accusation that Israel wearied him with sins"
+},
+"Isa.43.25a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אָנֹכִי … מֹחֶה פְשָׁעֶיךָ; וְחַטֹּאתֶיךָ לֹא אֶזְכֹּר; הַזְכִּירֵנִי",
+"basis": "YHWH blots out transgressions and summons Israel to plead"
+},
+"Isa.43.27a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "אָבִיךָ הָרִאשׁוֹן חָטָא; וַאֲחַלֵּל … וְאֶתְּנָה לַחֵרֶם",
+"basis": "Israel's ancestral sin and its consignment to the ban"
+},
+"Isa.44.1a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירָא; אֶצֹּק רוּחִי",
+"basis": "YHWH will pour his spirit on Jacob's offspring"
+},
+"Isa.44.6a": {
+"kind": "assertion",
+"also": [
+"prohibition",
+"question"
+],
+"marker": "אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן; הֲיֵשׁ אֱלוֹהַּ מִבַּלְעָדַי",
+"basis": "YHWH's claim to be First and Last, with no god besides him"
+},
+"Isa.44.9a": {
+"kind": "verdict",
+"also": [
+"taunt"
+],
+"marker": "יֹצְרֵי־פֶסֶל כֻּלָּם תֹּהוּ",
+"basis": "judgement that idol-makers and idols are nothing"
+},
+"Isa.44.12a": {
+"kind": "taunt",
+"also": [
+"assertion"
+],
+"marker": "satirical description חָרַשׁ בַּרְזֶל … חָרַשׁ עֵצִים",
+"basis": "satire on the smith and carpenter making an idol"
+},
+"Isa.44.15a": {
+"kind": "taunt",
+"also": [
+"assertion"
+],
+"marker": "חֶצְיוֹ שָׂרַף … וּשְׁאֵרִיתוֹ לְאֵל עָשָׂה",
+"basis": "satire: half for fire, the rest a god"
+},
+"Isa.44.18a": {
+"kind": "verdict",
+"also": [
+"taunt"
+],
+"marker": "לֹא יָדְעוּ וְלֹא יָבִינוּ; לֵב הוּתַל הִטָּהוּ",
+"basis": "judgement on the idolater's deluded heart"
+},
+"Isa.44.21a": {
+"kind": "command",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "זְכָר־אֵלֶּה; מָחִיתִי כָעָב פְּשָׁעֶיךָ; שׁוּבָה אֵלַי",
+"basis": "call to remember and return, sins blotted out"
+},
+"Isa.44.23a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "רָנּוּ שָׁמַיִם כִּי־עָשָׂה יְהוָה",
+"basis": "call to creation to sing for Jacob's redemption"
+},
+"Isa.44.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָנֹכִי יְהוָה עֹשֶׂה כֹּל",
+"basis": "YHWH's self-declaration as sole creator who frustrates diviners"
+},
+"Isa.44.26a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "הָאֹמֵר לִירוּשָׁלִַם תּוּשָׁב; הָאֹמֵר לְכוֹרֶשׁ רֹעִי",
+"basis": "YHWH decrees Jerusalem's rebuilding through Cyrus"
+},
+"Isa.45.1a": {
+"kind": "promise",
+"also": [],
+"marker": "כֹּה־אָמַר יְהוָה לִמְשִׁיחוֹ; וְנָתַתִּי לְךָ",
+"basis": "YHWH's commitment to Cyrus his anointed"
+},
+"Isa.45.4a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "וָאֶקְרָא לְךָ בִּשְׁמֶךָ; אֲנִי יְהוָה וְאֵין עוֹד",
+"basis": "YHWH called Cyrus for Israel's sake; he alone is God"
+},
+"Isa.45.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֲנִי יְהוָה וְאֵין עוֹד; יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ",
+"basis": "YHWH's sole sovereignty over light and darkness"
+},
+"Isa.45.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "imperative הַרְעִיפוּ; אֲנִי יְהוָה בְּרָאתִיו",
+"basis": "YHWH bids heaven rain righteousness"
+},
+"Isa.45.9a": {
+"kind": "warning",
+"also": [
+"question"
+],
+"marker": "הוֹי רָב אֶת־יֹצְרוֹ; הֲיֹאמַר חֹמֶר",
+"basis": "woe on the one who contends with his maker"
+},
+"Isa.45.11a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "הָאֹתִיּוֹת שְׁאָלוּנִי; הוּא־יִבְנֶה עִירִי",
+"basis": "YHWH rebukes questioning and announces Cyrus will rebuild"
+},
+"Isa.45.14a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "יְגִיעַ מִצְרַיִם … עָלַיִךְ יַעֲבֹרוּ",
+"basis": "the nations' wealth comes to Zion confessing her God"
+},
+"Isa.45.15a": {
+"kind": "prayer_praise",
+"also": [
+"assertion",
+"prediction"
+],
+"marker": "אָכֵן אַתָּה אֵל מִסְתַּתֵּר; יִשְׂרָאֵל נוֹשַׁע",
+"basis": "confession of the hidden saving God and Israel's everlasting salvation"
+},
+"Isa.45.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֲנִי יְהוָה וְאֵין עוֹד; לֹא בַסֵּתֶר דִּבַּרְתִּי",
+"basis": "YHWH created the earth to be inhabited and speaks openly"
+},
+"Isa.45.20a": {
+"kind": "assertion",
+"also": [
+"command",
+"question"
+],
+"marker": "הִקָּבְצוּ; מִי הִשְׁמִיעַ זֹאת; הֲלוֹא אֲנִי יְהוָה",
+"basis": "trial: YHWH alone foretold and saves"
+},
+"Isa.45.22a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "פְּנוּ־אֵלַי וְהִוָּשְׁעוּ; בִּי נִשְׁבַּעְתִּי",
+"basis": "call to all the earth to turn and be saved, with YHWH's oath"
+},
+"Isa.46.1a": {
+"kind": "taunt",
+"also": [
+"prediction"
+],
+"marker": "כָּרַע בֵּל קֹרֵס נְבוֹ",
+"basis": "mockery of Bel and Nebo carried into captivity"
+},
+"Isa.46.3a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אֲנִי אֶסְבֹּל … וַאֲמַלֵּט",
+"basis": "YHWH has carried Israel and will bear them to old age"
+},
+"Isa.46.5a": {
+"kind": "question",
+"also": [
+"taunt"
+],
+"marker": "לְמִי תְדַמְיוּנִי; satire of the carried idol",
+"basis": "incomparability and idol satire"
+},
+"Isa.46.8a": {
+"kind": "assertion",
+"also": [
+"command",
+"promise"
+],
+"marker": "זִכְרוּ; כִּי אָנֹכִי אֵל וְאֵין עוֹד; עֲצָתִי תָקוּם",
+"basis": "YHWH alone God, foretelling the end and calling the bird of prey"
+},
+"Isa.46.12a": {
+"kind": "promise",
+"also": [],
+"marker": "קֵרַבְתִּי צִדְקָתִי … לֹא תְאַחֵר",
+"basis": "YHWH brings near his salvation to Zion"
+},
+"Isa.47.1a": {
+"kind": "taunt",
+"also": [
+"command",
+"prediction"
+],
+"marker": "רְדִי וּשְׁבִי עַל־עָפָר; נָקָם אֶקָּח",
+"basis": "taunt commanding daughter Babylon into the dust"
+},
+"Isa.47.4a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "גֹּאֲלֵנוּ יְהוָה צְבָאוֹת שְׁמוֹ",
+"basis": "doxological confession of 'our redeemer'"
+},
+"Isa.47.5a": {
+"kind": "taunt",
+"also": [
+"verdict"
+],
+"marker": "שְׁבִי דוּמָם; לֹא־שַׂמְתְּ לָהֶם רַחֲמִים",
+"basis": "taunt on Babylon's lost mastery and mercilessness"
+},
+"Isa.47.8a": {
+"kind": "prediction",
+"also": [
+"verdict",
+"taunt"
+],
+"marker": "וְתָבֹאנָה לָּךְ שְׁתֵּי־אֵלֶּה רֶגַע",
+"basis": "widowhood and bereavement will come on proud Babylon"
+},
+"Isa.47.12a": {
+"kind": "taunt",
+"also": [
+"prediction"
+],
+"marker": "ironic יַעַמְדוּ־נָא וְיוֹשִׁיעֻךְ; הִנֵּה הָיוּ כְקַשׁ",
+"basis": "mock challenge to Babylon's astrologers"
+},
+"Isa.48.1a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "שִׁמְעוּ־זֹאת; לֹא בֶאֱמֶת וְלֹא בִצְדָקָה",
+"basis": "indictment of Jacob's insincere invocation"
+},
+"Isa.48.3a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "הָרִאשֹׁנוֹת מֵאָז הִגַּדְתִּי; מִדַּעְתִּי כִּי קָשֶׁה אָתָּה",
+"basis": "YHWH foretold the former things because of Israel's obstinacy"
+},
+"Isa.48.6a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "הִשְׁמַעְתִּיךָ חֲדָשׁוֹת; בָּגוֹד תִּבְגּוֹד",
+"basis": "YHWH announces new things to a treacherous people"
+},
+"Isa.48.9a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "לְמַעַן שְׁמִי אַאֲרִיךְ אַפִּי; לְמַעֲנִי אֶעֱשֶׂה",
+"basis": "YHWH restrains his anger for his name's sake"
+},
+"Isa.48.12a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "שְׁמַע אֵלַי; אֲנִי רִאשׁוֹן אַף אֲנִי אַחֲרוֹן",
+"basis": "YHWH First and Last, founder of the earth"
+},
+"Isa.48.14a": {
+"kind": "prediction",
+"also": [
+"question",
+"command"
+],
+"marker": "הִקָּבְצוּ; מִי בָהֶם הִגִּיד; יַעֲשֶׂה חֶפְצוֹ בְּבָבֶל",
+"basis": "the one YHWH loves will act against Babylon"
+},
+"Isa.48.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "קִרְבוּ … שִׁמְעוּ; וְעַתָּה אֲדֹנָי יְהוִה שְׁלָחַנִי",
+"basis": "the speaker declares he is sent with YHWH's spirit"
+},
+"Isa.48.17a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "אֲנִי יְהוָה … מְלַמֶּדְךָ; לוּא הִקְשַׁבְתָּ",
+"basis": "YHWH teaches Israel and laments its unheeding"
+},
+"Isa.48.20a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "imperatives צְאוּ … בִּרְחוּ … הַגִּידוּ; גָּאַל יְהוָה",
+"basis": "call to leave Babylon proclaiming redemption"
+},
+"Isa.48.22a": {
+"kind": "verdict",
+"also": [
+"warning"
+],
+"marker": "אֵין שָׁלוֹם … לָרְשָׁעִים",
+"basis": "no peace for the wicked"
+},
+"Isa.49.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "שִׁמְעוּ אִיִּים; יְהוָה מִבֶּטֶן קְרָאָנִי",
+"basis": "the servant's account of his call"
+},
+"Isa.49.4a": {
+"kind": "assertion",
+"also": [
+"lament",
+"promise"
+],
+"marker": "לְרִיק יָגַעְתִּי; וּנְתַתִּיךָ לְאוֹר גּוֹיִם",
+"basis": "the servant's discouragement and YHWH's wider commission"
+},
+"Isa.49.7a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "מְלָכִים יִרְאוּ וָקָמוּ",
+"basis": "kings will bow to the despised servant"
+},
+"Isa.49.8a": {
+"kind": "promise",
+"also": [],
+"marker": "עֲנִיתִיךָ … וְאֶתֶּנְךָ לִבְרִית עָם",
+"basis": "YHWH makes the servant a covenant to restore the land"
+},
+"Isa.49.11a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וְשַׂמְתִּי כָל־הָרַי לַדָּרֶךְ",
+"basis": "YHWH makes a road for the returning"
+},
+"Isa.49.13a": {
+"kind": "prayer_praise",
+"also": [
+"command"
+],
+"marker": "רָנּוּ שָׁמַיִם; כִּי־נִחַם יְהוָה",
+"basis": "call to sing for YHWH's comfort"
+},
+"Isa.49.14a": {
+"kind": "promise",
+"also": [
+"lament",
+"question"
+],
+"marker": "עֲזָבַנִי יְהוָה; הֲתִשְׁכַּח אִשָּׁה; וְאָנֹכִי לֹא אֶשְׁכָּחֵךְ",
+"basis": "YHWH answers Zion's complaint: he will not forget her"
+},
+"Isa.49.17a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "חַי־אָנִי נְאֻם־יְהוָה oath; שְׂאִי … וּרְאִי",
+"basis": "YHWH swears that Zion's children return"
+},
+"Isa.49.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "עוֹד יֹאמְרוּ בְאָזְנַיִךְ",
+"basis": "Zion's children will crowd her"
+},
+"Isa.49.22a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנֵּה אֶשָּׂא אֶל־גּוֹיִם יָדִי",
+"basis": "YHWH will signal the nations to bring back Zion's children"
+},
+"Isa.49.24a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "הֲיֻקַּח מִגִּבּוֹר; אָנֹכִי אָרִיב … אוֹשִׁיעַ",
+"basis": "YHWH will contend for Zion and save her sons"
+},
+"Isa.50.1a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "אֵי זֶה סֵפֶר כְּרִיתוּת; הֵן בַּעֲוֺנֹתֵיכֶם נִמְכַּרְתֶּם",
+"basis": "sold for their iniquities, not divorced"
+},
+"Isa.50.2a": {
+"kind": "assertion",
+"also": [
+"question",
+"verdict"
+],
+"marker": "הֲקָצוֹר קָצְרָה יָדִי; הֵן בְּגַעֲרָתִי אַחֲרִיב",
+"basis": "YHWH's power to redeem, against the unanswering people"
+},
+"Isa.50.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֲדֹנָי יְהוִה נָתַן לִי; גֵּוִי נָתַתִּי לְמַכִּים",
+"basis": "the servant's obedience under suffering"
+},
+"Isa.50.7a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "אֲדֹנָי יְהוִה יַעֲזָר־לִי; מִי־הוּא יַרְשִׁיעֵנִי",
+"basis": "the servant's confidence of vindication"
+},
+"Isa.50.10a": {
+"kind": "command",
+"also": [
+"warning",
+"question"
+],
+"marker": "מִי בָכֶם יְרֵא יְהוָה; jussive יִבְטַח; לְמַעֲצֵבָה תִּשְׁכָּבוּן",
+"basis": "exhortation to trust and warning to fire-kindlers"
+},
+"Isa.51.1a": {
+"kind": "command",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "imperatives שִׁמְעוּ … הַבִּיטוּ; כִּי־נִחַם יְהוָה צִיּוֹן",
+"basis": "look to Abraham; YHWH comforts Zion"
+},
+"Isa.51.4a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "הַקְשִׁיבוּ; תּוֹרָה מֵאִתִּי תֵצֵא; קָרוֹב צִדְקִי",
+"basis": "YHWH's justice going out as light to the peoples"
+},
+"Isa.51.6a": {
+"kind": "prediction",
+"also": [
+"promise",
+"command"
+],
+"marker": "שְׂאוּ … עֵינֵיכֶם; שָׁמַיִם כֶּעָשָׁן נִמְלָחוּ; וִישׁוּעָתִי לְעוֹלָם",
+"basis": "heavens vanish but YHWH's salvation endures"
+},
+"Isa.51.7a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירְאוּ חֶרְפַּת אֱנוֹשׁ; וְצִדְקָתִי לְעוֹלָם",
+"basis": "do not fear reproach; YHWH's righteousness endures"
+},
+"Isa.51.9a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "עוּרִי עוּרִי … זְרוֹעַ יְהוָה; הֲלוֹא אַתְּ־הִיא",
+"basis": "appeal to the arm of YHWH to awake as of old"
+},
+"Isa.51.12a": {
+"kind": "assertion",
+"also": [
+"question",
+"promise"
+],
+"marker": "אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם; מִי־אַתְּ וַתִּירְאִי",
+"basis": "YHWH the comforter rebukes fear of mortals"
+},
+"Isa.51.15a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "וְאָנֹכִי יְהוָה אֱלֹהֶיךָ; וָאָשִׂים דְּבָרַי בְּפִיךָ",
+"basis": "YHWH stirs the sea and has put his words in the servant's mouth"
+},
+"Isa.51.17a": {
+"kind": "command",
+"also": [
+"lament"
+],
+"marker": "הִתְעוֹרְרִי … קוּמִי; מִי יָנוּד לָךְ",
+"basis": "call to Jerusalem who drank the cup of wrath"
+},
+"Isa.51.21a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנֵּה לָקַחְתִּי מִיָּדֵךְ אֶת־כּוֹס",
+"basis": "YHWH takes the cup of wrath from Jerusalem"
+},
+"Isa.52.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "עוּרִי עוּרִי לִבְשִׁי; כִּי לֹא יוֹסִיף יָבֹא־בָךְ",
+"basis": "call to Zion to awake and rise"
+},
+"Isa.52.3a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "חִנָּם נִמְכַּרְתֶּם וְלֹא בְכֶסֶף תִּגָּאֵלוּ; לָכֵן יֵדַע עַמִּי שְׁמִי",
+"basis": "redemption without money; the people will know YHWH's name"
+},
+"Isa.52.7a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "מַה־נָּאווּ … אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ",
+"basis": "herald's proclamation that Zion's God reigns"
+},
+"Isa.52.11a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "סוּרוּ סוּרוּ צְאוּ; כִּי־הֹלֵךְ לִפְנֵיכֶם יְהוָה",
+"basis": "call to depart in purity under YHWH's escort"
+},
+"Isa.52.13a": {
+"kind": "prediction",
+"also": [],
+"marker": "הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם",
+"basis": "the servant's exaltation after disfigurement"
+},
+"Isa.53.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "מִי הֶאֱמִין לִשְׁמֻעָתֵנוּ; נִבְזֶה וַחֲדַל אִישִׁים",
+"basis": "confession of the despised servant"
+},
+"Isa.53.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָכֵן חֳלָיֵנוּ הוּא נָשָׂא",
+"basis": "confession that he bore our sins"
+},
+"Isa.53.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "נִגַּשׂ וְהוּא נַעֲנֶה; עַל לֹא־חָמָס עָשָׂה",
+"basis": "the silent suffering and death of the innocent servant"
+},
+"Isa.53.10a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "וַיהוָה חָפֵץ דַּכְּאוֹ; יִרְאֶה זֶרַע",
+"basis": "YHWH's will to crush him and the promise of offspring"
+},
+"Isa.53.11a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "יַצְדִּיק צַדִּיק עַבְדִּי; לָכֵן אֲחַלֶּק־לוֹ",
+"basis": "YHWH's vindication and reward of his righteous servant"
+},
+"Isa.54.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "רָנִּי עֲקָרָה; הַרְחִיבִי; כִּי־רַבִּים בְּנֵי־שׁוֹמֵמָה",
+"basis": "the barren woman told to sing and enlarge her tent"
+},
+"Isa.54.4a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "אַל־תִּירְאִי כִּי־לֹא תֵבוֹשִׁי; כִּי בֹעֲלַיִךְ עֹשַׂיִךְ",
+"basis": "YHWH as Zion's husband and redeemer"
+},
+"Isa.54.7a": {
+"kind": "promise",
+"also": [],
+"marker": "וּבְרַחֲמִים גְּדֹלִים אֲקַבְּצֵךְ",
+"basis": "brief abandonment, everlasting compassion"
+},
+"Isa.54.9a": {
+"kind": "promise",
+"also": [],
+"marker": "כֵּן נִשְׁבַּעְתִּי; וְחַסְדִּי מֵאִתֵּךְ לֹא־יָמוּשׁ",
+"basis": "YHWH's Noah-like oath of unfailing kindness"
+},
+"Isa.54.11a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנֵּה אָנֹכִי מַרְבִּיץ … וִיסַדְתִּיךְ",
+"basis": "Zion rebuilt with jewels; children taught by YHWH"
+},
+"Isa.54.15a": {
+"kind": "promise",
+"also": [],
+"marker": "כָּל־כְּלִי יוּצַר עָלַיִךְ לֹא יִצְלָח",
+"basis": "no weapon against Zion will prosper"
+},
+"Isa.55.1a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "הוֹי כָּל־צָמֵא לְכוּ; לָמָּה תִשְׁקְלוּ־כֶסֶף",
+"basis": "invitation to the thirsty to come and eat freely"
+},
+"Isa.55.3a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "שִׁמְעוּ וּתְחִי; וְאֶכְרְתָה לָכֶם בְּרִית עוֹלָם",
+"basis": "everlasting covenant of David's faithful kindnesses"
+},
+"Isa.55.6a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "דִּרְשׁוּ יְהוָה; jussive יַעֲזֹב; כִּי־יַרְבֶּה לִסְלוֹחַ",
+"basis": "call to seek YHWH and return for pardon"
+},
+"Isa.55.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי לֹא מַחְשְׁבוֹתַי מַחְשְׁבוֹתֵיכֶם",
+"basis": "YHWH's ways higher than human ways"
+},
+"Isa.55.10a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "כֵּן יִהְיֶה דְבָרִי … לֹא־יָשׁוּב אֵלַי רֵיקָם",
+"basis": "YHWH's word will accomplish its purpose"
+},
+"Isa.55.12a": {
+"kind": "promise",
+"also": [],
+"marker": "כִּי־בְשִׂמְחָה תֵצֵאוּ",
+"basis": "joyful exodus and an everlasting sign"
+},
+"Isa.56.1a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "שִׁמְרוּ מִשְׁפָּט; אַשְׁרֵי אֱנוֹשׁ",
+"basis": "keep justice; beatitude on the sabbath-keeper"
+},
+"Isa.56.3a": {
+"kind": "promise",
+"also": [
+"prohibition"
+],
+"marker": "וְאַל־יֹאמַר בֶּן־הַנֵּכָר; וְנָתַתִּי לָהֶם … יָד וָשֵׁם",
+"basis": "foreigner and eunuch given a name in YHWH's house"
+},
+"Isa.56.6a": {
+"kind": "promise",
+"also": [],
+"marker": "וַהֲבִיאוֹתִים אֶל־הַר קָדְשִׁי",
+"basis": "foreigners brought to the house of prayer for all peoples"
+},
+"Isa.56.9a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "צֹפָיו עִוְרִים כֻּלָּם; כְּלָבִים אִלְּמִים",
+"basis": "invective against blind watchmen and greedy shepherds"
+},
+"Isa.57.1a": {
+"kind": "lament",
+"also": [
+"assertion"
+],
+"marker": "הַצַּדִּיק אָבָד וְאֵין אִישׁ שָׂם עַל־לֵב",
+"basis": "the righteous perish unnoticed"
+},
+"Isa.57.3a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "קִרְבוּ־הֵנָּה בְּנֵי עֹנְנָה; שֹׁחֲטֵי הַיְלָדִים",
+"basis": "indictment of sorcery and child sacrifice"
+},
+"Isa.57.7a": {
+"kind": "verdict",
+"also": [],
+"marker": "שַׂמְתְּ מִשְׁכָּבֵךְ; כִּי מֵאִתִּי גִּלִּית",
+"basis": "indictment of Zion's cultic adultery"
+},
+"Isa.57.11a": {
+"kind": "verdict",
+"also": [
+"question",
+"promise"
+],
+"marker": "וְאֶת־מִי דָּאַגְתְּ; וְאוֹתִי לֹא זָכַרְתְּ; וְהַחוֹסֶה בִי יִנְחַל־אֶרֶץ",
+"basis": "YHWH exposes false righteousness; promise to those who trust"
+},
+"Isa.57.14a": {
+"kind": "command",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "סֹלּוּ־סֹלּוּ; מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן וְאֶת־דַּכָּא",
+"basis": "the high and holy One dwells with the contrite"
+},
+"Isa.57.17a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "קָצַפְתִּי וְאַכֵּהוּ; וְאֶרְפָּאֵהוּ",
+"basis": "YHWH will heal and comfort the people he struck"
+},
+"Isa.57.20a": {
+"kind": "verdict",
+"also": [],
+"marker": "אֵין שָׁלוֹם … לָרְשָׁעִים",
+"basis": "no peace for the wicked"
+},
+"Isa.58.1a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "קְרָא בְגָרוֹן; וְהַגֵּד לְעַמִּי פִּשְׁעָם",
+"basis": "commission to declare the people's sins"
+},
+"Isa.58.3a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "לָמָּה צַּמְנוּ; הֵן בְּיוֹם צֹמְכֶם",
+"basis": "YHWH's rebuttal of the people's fasting"
+},
+"Isa.58.6a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "הֲלוֹא זֶה צוֹם אֶבְחָרֵהוּ; infinitives פַּתֵּחַ … פָרֹס",
+"basis": "the fast YHWH chooses: justice and care for the needy"
+},
+"Isa.58.8a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אָז יִבָּקַע … אוֹרֶךָ; אִם־תָּסִיר",
+"basis": "conditional promise of light and answered prayer"
+},
+"Isa.58.10a": {
+"kind": "promise",
+"also": [],
+"marker": "weqatal וְזָרַח … וְנָחֲךָ יְהוָה",
+"basis": "conditional promise of light, guidance and rebuilding"
+},
+"Isa.58.13a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "אִם־תָּשִׁיב מִשַּׁבָּת; אָז תִּתְעַנַּג … וְהִרְכַּבְתִּיךָ",
+"basis": "conditional promise for sabbath-keeping"
+},
+"Isa.59.1a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "הֵן לֹא־קָצְרָה יַד־יְהוָה; כִּי אִם־עֲוֺנֹתֵיכֶם",
+"basis": "YHWH able to save; iniquities have separated them"
+},
+"Isa.59.5a": {
+"kind": "verdict",
+"also": [],
+"marker": "בֵּיצֵי צִפְעוֹנִי בִּקֵּעוּ; רַגְלֵיהֶם לָרַע יָרֻצוּ",
+"basis": "indictment of the wrongdoers' violence"
+},
+"Isa.59.9a": {
+"kind": "lament",
+"also": [],
+"marker": "עַל־כֵּן רָחַק מִשְׁפָּט מִמֶּנּוּ; נְגַשְׁשָׁה כַעִוְרִים",
+"basis": "communal lament of darkness and distance from justice"
+},
+"Isa.59.12a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "כִּי־רַבּוּ פְשָׁעֵינוּ נֶגְדֶּךָ",
+"basis": "communal confession of sin addressed to God"
+},
+"Isa.59.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol וַיַּרְא יְהוָה … וַתּוֹשַׁע לוֹ זְרֹעוֹ",
+"basis": "YHWH saw no justice and his own arm brought salvation"
+},
+"Isa.59.18a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "יְשַׁלֵּם; וּבָא לְצִיּוֹן גּוֹאֵל; וַאֲנִי זֹאת בְּרִיתִי",
+"basis": "repayment of foes, a redeemer to Zion, and YHWH's covenant"
+},
+"Isa.60.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "קוּמִי אוֹרִי כִּי בָא אוֹרֵךְ; וְהָלְכוּ גוֹיִם",
+"basis": "call to Zion to arise and shine"
+},
+"Isa.60.4a": {
+"kind": "prediction",
+"also": [
+"command"
+],
+"marker": "שְׂאִי … וּרְאִי; בָּנַיִךְ מֵרָחוֹק יָבֹאוּ",
+"basis": "Zion's children and the nations' wealth come to her"
+},
+"Isa.60.6a": {
+"kind": "promise",
+"also": [],
+"marker": "יָבֹאוּ … וּבֵית תִּפְאַרְתִּי אֲפָאֵר",
+"basis": "caravans and flocks accepted on YHWH's altar"
+},
+"Isa.60.8a": {
+"kind": "promise",
+"also": [
+"question"
+],
+"marker": "מִי־אֵלֶּה כָּעָב; כִּי־לִי אִיִּים יְקַוּוּ",
+"basis": "ships of Tarshish bring Zion's sons"
+},
+"Isa.60.10a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "וּבָנוּ בְנֵי־נֵכָר; וּבִרְצוֹנִי רִחַמְתִּיךְ; יֹאבֵדוּ",
+"basis": "foreigners rebuild Zion; nations that refuse perish"
+},
+"Isa.60.13a": {
+"kind": "promise",
+"also": [],
+"marker": "מְקוֹם רַגְלַי אֲכַבֵּד; וְקָרְאוּ לָךְ עִיר יְהוָה",
+"basis": "Lebanon's glory adorns the sanctuary; Zion named City of YHWH"
+},
+"Isa.60.15a": {
+"kind": "promise",
+"also": [],
+"marker": "וְשַׂמְתִּיךְ לִגְאוֹן עוֹלָם",
+"basis": "forsaken Zion made an everlasting pride"
+},
+"Isa.60.17a": {
+"kind": "promise",
+"also": [],
+"marker": "אָבִיא זָהָב; וְשַׂמְתִּי פְקֻדָּתֵךְ שָׁלוֹם",
+"basis": "better materials and peace as Zion's overseer"
+},
+"Isa.60.19a": {
+"kind": "promise",
+"also": [],
+"marker": "וְהָיָה־לָךְ יְהוָה לְאוֹר עוֹלָם",
+"basis": "YHWH as Zion's everlasting light"
+},
+"Isa.60.21a": {
+"kind": "promise",
+"also": [],
+"marker": "אֲנִי יְהוָה בְּעִתָּהּ אֲחִישֶׁנָּה",
+"basis": "a righteous people and YHWH's hastening"
+},
+"Isa.61.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "רוּחַ אֲדֹנָי יְהוִה עָלָי יַעַן מָשַׁח",
+"basis": "the anointed speaker's declaration of his mission"
+},
+"Isa.61.4a": {
+"kind": "prediction",
+"also": [],
+"marker": "weqatal וּבָנוּ; תִּקָּרֵאוּ",
+"basis": "rebuilding and the people named priests of YHWH"
+},
+"Isa.61.8a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "אֲנִי יְהוָה אֹהֵב מִשְׁפָּט; וּבְרִית עוֹלָם אֶכְרוֹת",
+"basis": "YHWH's everlasting covenant and blessed offspring"
+},
+"Isa.61.10a": {
+"kind": "prayer_praise",
+"also": [
+"prediction"
+],
+"marker": "שׂוֹשׂ אָשִׂישׂ בַּיהוָה",
+"basis": "song of rejoicing in YHWH's salvation"
+},
+"Isa.62.1a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "לֹא אֶחֱשֶׁה … לֹא אֶשְׁקוֹט",
+"basis": "the speaker's resolve not to be silent for Zion"
+},
+"Isa.62.3a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיִיתְ עֲטֶרֶת; לֹא־יֵאָמֵר לָךְ עוֹד עֲזוּבָה",
+"basis": "Zion's new names"
+},
+"Isa.62.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הִפְקַדְתִּי שֹׁמְרִים; אַל־דֳּמִי לָכֶם",
+"basis": "watchmen set, and those who remind YHWH told to give him no rest"
+},
+"Isa.62.8a": {
+"kind": "promise",
+"also": [],
+"marker": "נִשְׁבַּע יְהוָה … אִם־אֶתֵּן oath",
+"basis": "YHWH's oath that Zion's harvest will not go to enemies"
+},
+"Isa.62.10a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "עִבְרוּ … פַּנּוּ … סֹלּוּ; הִנֵּה יִשְׁעֵךְ בָּא",
+"basis": "call to prepare the way; Zion's salvation comes"
+},
+"Isa.63.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "מִי־זֶה בָּא מֵאֱדוֹם; פּוּרָה דָּרַכְתִּי לְבַדִּי",
+"basis": "the warrior from Edom declares his solitary vengeance"
+},
+"Isa.63.7a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "חַסְדֵי יְהוָה אַזְכִּיר תְּהִלֹּת יְהוָה",
+"basis": "recital of YHWH's kindnesses and saving presence"
+},
+"Isa.63.10a": {
+"kind": "lament",
+"also": [
+"assertion",
+"question"
+],
+"marker": "וְהֵמָּה מָרוּ; אַיֵּה הַמַּעֲלֵם",
+"basis": "recital of rebellion and the question where YHWH is"
+},
+"Isa.63.15a": {
+"kind": "lament",
+"also": [
+"prayer_praise",
+"question"
+],
+"marker": "הַבֵּט מִשָּׁמַיִם; לָמָּה תַתְעֵנוּ; כִּי־אַתָּה אָבִינוּ",
+"basis": "communal petition and complaint"
+},
+"Isa.64.1a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "אֱלֹהִים זוּלָתְךָ; לְהוֹדִיעַ שִׁמְךָ",
+"basis": "plea for YHWH's coming and confession of his incomparability"
+},
+"Isa.64.4a": {
+"kind": "lament",
+"also": [
+"prayer_praise"
+],
+"marker": "הֵן־אַתָּה קָצַפְתָּ וַנֶּחֱטָא; וּכְבֶגֶד עִדִּים",
+"basis": "communal confession of uncleanness"
+},
+"Isa.64.7a": {
+"kind": "prayer_praise",
+"also": [
+"lament"
+],
+"marker": "אָבִינוּ אָתָּה; אַל־תִּקְצֹף יְהוָה עַד־מְאֹד",
+"basis": "plea to the Father-potter not to remember iniquity"
+},
+"Isa.64.9a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "עָרֵי קָדְשְׁךָ הָיוּ מִדְבָּר; הַעַל־אֵלֶּה תִתְאַפַּק",
+"basis": "complaint over the burned temple and desolate Zion"
+},
+"Isa.65.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "נִדְרַשְׁתִּי לְלוֹא שָׁאָלוּ; עַם סוֹרֵר",
+"basis": "YHWH was ready to be found by a rebellious people"
+},
+"Isa.65.3a": {
+"kind": "verdict",
+"also": [],
+"marker": "הָעָם הַמַּכְעִיסִים אוֹתִי",
+"basis": "indictment of the provocative cultic practices"
+},
+"Isa.65.6a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "לֹא אֶחֱשֶׁה כִּי אִם־שִׁלַּמְתִּי",
+"basis": "YHWH will repay their iniquities"
+},
+"Isa.65.8a": {
+"kind": "promise",
+"also": [],
+"marker": "כֵּן אֶעֱשֶׂה לְמַעַן עֲבָדַי; וְהוֹצֵאתִי",
+"basis": "YHWH will spare his servants and bring forth an heir"
+},
+"Isa.65.11a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "וּמָנִיתִי אֶתְכֶם לַחֶרֶב; יַעַן קָרָאתִי וְלֹא עֲנִיתֶם",
+"basis": "sentence on those who forsake YHWH for Gad and Meni"
+},
+"Isa.65.13a": {
+"kind": "prediction",
+"also": [
+"blessing_curse",
+"warning"
+],
+"marker": "הִנֵּה עֲבָדַי יֹאכֵלוּ וְאַתֶּם תִּרְעָבוּ; לִשְׁבוּעָה",
+"basis": "contrast of the servants' joy and the apostates' shame"
+},
+"Isa.65.17a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנְנִי בוֹרֵא שָׁמַיִם חֲדָשִׁים",
+"basis": "new heavens, new earth, and Jerusalem a joy"
+},
+"Isa.65.20a": {
+"kind": "promise",
+"also": [],
+"marker": "לֹא־יִהְיֶה מִשָּׁם עוֹד; וּבָנוּ … וְיָשָׁבוּ",
+"basis": "long life and secure labour in the new Jerusalem"
+},
+"Isa.65.24a": {
+"kind": "promise",
+"also": [],
+"marker": "טֶרֶם־יִקְרָאוּ וַאֲנִי אֶעֱנֶה; זְאֵב וְטָלֶה",
+"basis": "YHWH answers before they call; peace on the holy mountain"
+},
+"Isa.66.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "הַשָּׁמַיִם כִּסְאִי; אֵי־זֶה בַיִת; וְאֶל־זֶה אַבִּיט",
+"basis": "heaven YHWH's throne; he regards the humble"
+},
+"Isa.66.3a": {
+"kind": "verdict",
+"also": [
+"prediction"
+],
+"marker": "שׁוֹחֵט הַשּׁוֹר מַכֵּה־אִישׁ; גַּם־אֲנִי אֶבְחַר … אָבִיא",
+"basis": "YHWH's rejection of hypocritical sacrifice and their judgement"
+},
+"Isa.66.5a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "שִׁמְעוּ דְּבַר־יְהוָה; וְהֵם יֵבֹשׁוּ",
+"basis": "word to the faithful who tremble: their haters will be shamed"
+},
+"Isa.66.7a": {
+"kind": "question",
+"also": [
+"promise"
+],
+"marker": "מִי־שָׁמַע כָּזֹאת; הַאֲנִי אַשְׁבִּיר וְלֹא אוֹלִיד",
+"basis": "Zion's sudden birth; YHWH will not fail to deliver"
+},
+"Isa.66.10a": {
+"kind": "command",
+"also": [],
+"marker": "שִׂמְחוּ אֶת־יְרוּשָׁלִַם וְגִילוּ",
+"basis": "call to rejoice with Jerusalem"
+},
+"Isa.66.12a": {
+"kind": "promise",
+"also": [],
+"marker": "הִנְנִי נֹטֶה־אֵלֶיהָ כְּנָהָר שָׁלוֹם; אֲנַחֶמְכֶם",
+"basis": "YHWH will comfort his people like a mother"
+},
+"Isa.66.15a": {
+"kind": "prediction",
+"also": [
+"warning"
+],
+"marker": "כִּי־הִנֵּה יְהוָה בָּאֵשׁ יָבוֹא",
+"basis": "YHWH comes in fire to judge all flesh"
+},
+"Isa.66.18a": {
+"kind": "promise",
+"also": [],
+"marker": "לְקַבֵּץ אֶת־כָּל־הַגּוֹיִם; וְשַׂמְתִּי בָהֶם אוֹת",
+"basis": "YHWH gathers the nations to see his glory"
+},
+"Isa.66.22a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "כֵּן יַעֲמֹד זַרְעֲכֶם; יָבוֹא כָל־בָּשָׂר לְהִשְׁתַּחֲוֺת",
+"basis": "enduring seed, universal worship, and the fate of rebels"
+}
+}
+}

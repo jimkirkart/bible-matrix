@@ -1,0 +1,35 @@
+{
+ "book": "Song",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "witnesses (missing)",
+   "problem": "Early witnesses on the Song's status and reading are absent. Tosefta Yadayim 2:14: R. Simeon b. Menasya says the Song defiles the hands because it was spoken by the Holy Spirit, while Ecclesiastes does not because it is Solomon's own wisdom; this is a direct attribution and evaluation. Hippolytus' Commentary on the Song (early 3rd century) is the earliest Christian commentary. Origen's Commentary and t. Sanhedrin 12:10 are listed under unresolved, but the Tosefta Yadayim passage is not.",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Add Tosefta Yadayim 2:14 and Hippolytus as witnesses (tier 5 and tier 4) with links once located."
+  },
+  {
+   "severity": "minor",
+   "field": "function_in_corpus; conflicts[4]",
+   "problem": "The negative claim that the Song is not alluded to anywhere in the canon should mention the candidate allusions in the project's own canon: 2 Esd 5:24-26 ('one lily', 'one dove', cf. Song 2:2; 6:9). The project's local 2Esd text is empty, so the analyst's search could not have found it.",
+   "evidence": "Local file local text /mnt/project-files/matrix/v2/data/text/2Esd.json returns no text for 5.24 or 12.11. Content (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online).",
+   "proposed_fix": "Add to unresolved: 'Candidate allusions in 2 Esd 5:24-26 (lily, dove); local 2Esd text is empty, so check it in NRSVUE.' Qualify the negative as 'on the searchable texts'."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[1]",
+   "problem": "1 Kgs 16:23-24 (Tirzah as the capital before Omri) is recorded, but its bearing on Song 6:4 (the pairing of Tirzah with Jerusalem, used in dating arguments) is not stated anywhere in the record.",
+   "evidence": "Record: canonical_testimony[1], internal_testimony[7].",
+   "proposed_fix": "State the bearing, attributing the dating argument to a named holder, or remove the entry."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[4]",
+   "problem": "The Mishnah Yadayim debate (AD 80-100) is a terminus for the book's existence, not a composition position. It sets the envelope's upper bound at AD 100, although the record's own text mentions Qumran copies that are earlier.",
+   "evidence": "Record: composition_date.detail.",
+   "proposed_fix": "Keep the position but label it 'terminus ad quem only (not a proposed composition date)'. Replace it with the Qumran palaeographic dates once verified."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

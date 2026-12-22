@@ -1,0 +1,28 @@
+{
+ "book": "Lam",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony (missing)",
+   "problem": "1 Esd 1:32 (local key 1.30; the project's own canon) parallels 2 Chr 35:25: 'Jeremy the prophet lamented for Josias', made 'an ordinance'. It bears on the Jeremiah-lament tradition and is not recorded.",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/1Esd.json 1.30 (note '[KJV 1:34]' on the following verse indicates offset numbering).",
+   "proposed_fix": "Add 1 Esd 1:32 (NRSVUE numbering to be checked) with an NRSVUE link and a bearing parallel to 2 Chr 35:25."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[0]",
+   "problem": "R. Judah's dating to Jehoiakim's reign concerns when the book was written (identifying it with the scroll of Jer 36), not when the mourned events occurred. As a 'then' position it widens the events lane to -609 without any event the poems describe.",
+   "evidence": "Record: composition_date.detail ('dates the whole book to Jehoiakim's reign').",
+   "proposed_fix": "Remove it from 'then' (keep it in 'written' and 'read'), or relabel it 'events foreseen, if R. Judah is followed'. The then envelope becomes -598 to -538."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions[2]",
+   "problem": "The Zech 7:3-5 fasting position (to -518) is used to extend the reading lane, but Zechariah does not name the book; the basis says so, but the label does not.",
+   "evidence": "Record: read.basis.",
+   "proposed_fix": "Label: \"Mourning in the fifth month (Zech 7:3-5); the book is not named (inference)\"."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

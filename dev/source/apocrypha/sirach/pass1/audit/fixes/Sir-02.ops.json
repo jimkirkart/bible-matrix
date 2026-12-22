@@ -1,0 +1,153 @@
+{
+ "unit": "Sir-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Sir.13.24a",
+   "field": "gloss",
+   "value": "good is wealth in which there is no sin, and poverty is evil in the mouths of the godly ... and the finding of parables is reasonings with toil",
+   "reason": "The file's 13.24 reads 'εὐσεβοῦς' ('godly'); the gloss rendered 'ungodly', silently emending the Greek it quotes, and now renders the text as printed."
+  },
+  {
+   "op": "set",
+   "id": "Sir.13.24a",
+   "field": "flag",
+   "value": {
+    "reason": "13.24 the file reads 'ἐν στόμασιν εὐσεβοῦς' ('in the mouths of the godly'), which sits oddly with 'evil poverty'; Brenton's Septuagint reads 'ἀσεβοῦς' ('ungodly'), which the English column follows. Whether 'εὐσεβοῦς' is Swete's reading or an OCR fault is unverified; the gloss renders the file."
+   },
+   "reason": "The flag called the reading odd but did not say that the English follows a different printed reading, nor what the gloss renders."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.15.14a",
+   "ref": "Gen.1.27",
+   "note": "'αὐτὸς ἐξ ἀρχῆς ἐποίησεν ἄνθρωπον' ~ LXX Gen 1:27 'Καὶ ἐποιήσεν ὁ Θεὸς τὸν ἄνθρωπον' (Brenton's Septuagint); shared wording ἐποίησεν … ἄνθρωπον ('ἐξ ἀρχῆς' is Sirach's own). MT reads 'וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם'.",
+   "reason": "The note rested the link on 'ἐξ ἀρχῆς', which Gen 1:27 does not contain; the shared wording is the making of man, and the note now quotes it from both passages."
+  },
+  {
+   "op": "retarget",
+   "id": "Sir.16.7a",
+   "ref": "Gen.19.24",
+   "new": "Gen.19.23",
+   "note": "'οὐκ ἐφείσατο περὶ τῆς παροικίας Λώτ' (16.8) names Lot, whom Gen 19:23 names as the cities are destroyed: 'וְלוֹט בָּא צֹעֲרָה' (LXX 'καὶ Λὼτ εἰσῆλθεν εἰς Σηγώρ', Brenton's Septuagint).",
+   "reason": "Lot is not named in Gen 19:24 but in 19:23; the shared name, the only shared wording, stands there, so the link moves to 19:23 (covered by Gen.19.23a)."
+  },
+  {
+   "op": "set",
+   "id": "Sir.12.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὁ ὕψιστος' is a divine title used without any comparison, and 'διπλάσια κακά' ('double evils') is a measure of loss that ranks nothing; neither is a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.16.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "κρείσσων γὰρ εἰς ἡ χίλιοι, (4)καὶ ἀποθανεῖν ἄτεκνον ἡ ἔχειν τέκνα ἀσεβθῆ",
+    "note": "one is better than a thousand; dying childless is better than having ungodly children"
+   },
+   "reason": "16.3 says only 'εἰς' ('one'); 'godly child' was the analyst's addition to the note."
+  },
+  {
+   "op": "set",
+   "id": "Sir.13.8a",
+   "field": "flag",
+   "value": {
+    "reason": "The file has no line for 13.14. The divergence note's statement that the verse(s) belong to the expanded Greek (GII) and Latin tradition is unverified."
+   },
+   "reason": "The divergence field says '(flagged, unverified)', but the entry carried no flag; the unverified statement now has one."
+  },
+  {
+   "op": "set",
+   "id": "Sir.17.15a",
+   "field": "flag",
+   "value": {
+    "reason": "The file has no line for 17.16, 17.18 and 17.21. The divergence note's statement that the verse(s) belong to the expanded Greek (GII) and Latin tradition is unverified."
+   },
+   "reason": "The divergence field says '(flagged, unverified)', but the entry carried no flag; the unverified statement now has one."
+  },
+  {
+   "op": "set",
+   "id": "Sir.19.13a",
+   "field": "flag",
+   "value": {
+    "reason": "The file has no line for 19.18-19. The divergence note's statement that the verse(s) belong to the expanded Greek (GII) and Latin tradition is unverified."
+   },
+   "reason": "The divergence field says '(flagged, unverified)', but the entry carried no flag; the unverified statement now has one."
+  },
+  {
+   "op": "set",
+   "id": "Sir.19.20a",
+   "field": "flag",
+   "value": {
+    "reason": "The file has no line for 19.21. The divergence note's statement that the verse(s) belong to the expanded Greek (GII) and Latin tradition is unverified."
+   },
+   "reason": "The divergence field says '(flagged, unverified)', but the entry carried no flag; the unverified statement now has one."
+  },
+  {
+   "op": "set",
+   "id": "Sir.20.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The file has no line for 20.3. The divergence note's statement that the verse(s) belong to the expanded Greek (GII) and Latin tradition is unverified."
+   },
+   "reason": "The divergence field says '(flagged, unverified)', but the entry carried no flag; the unverified statement now has one."
+  },
+  {
+   "op": "rmlink",
+   "id": "Sir.17.11a",
+   "ref": "Deut.5.3",
+   "reason": "Sir 17:12 'διαθήκην αἰῶνος ἔστησεν μετʼ αὐτῶν' shares only the common noun διαθήκη with LXX Deut 5:3 'διέθετο Κύριος τὴν διαθήκην ταύτην … πρὸς ὑμᾶς' (MT 'כָּרַת יְהוָה אֶת־הַבְּרִית הַזֹּאת … אִתָּנוּ'); Sirach's 'everlasting covenant' is not that wording and the text does not point to Deut 5:3."
+  },
+  {
+   "op": "set",
+   "id": "Sir.18.1a",
+   "field": "claim",
+   "value": "The sage states that the ever-living one created all things together, that the Lord alone will be justified, that no one has been enabled to declare his works or trace out his mighty deeds and mercies, that nothing can be taken from or added to them, and that when a man finishes he is only beginning.",
+   "reason": "18.2 reads the future passive 'Κύριος μόνος δικαιωθήσεται' ('the Lord alone will be justified'), as the entry's gloss renders it; the claim had turned it into 'the Lord alone is righteous'."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "16.24",
+   "english": "My son, hearken unto me, and learn knowledge, and mark my words with thy heart. [wording corrected; the digital source text reads \"by son\"]",
+   "reason": "Digital slip 'by son'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'My son, hearken unto me' (Greek Ἄκουσόν μου, τέκνον)."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "11.18",
+   "english": "There is that waxeth rich by his wariness and pinching, and this is the portion of his reward: [wording corrected; the digital source text reads \"this his the portion\"]",
+   "reason": "Digital slip 'this his'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And this is the portion of his reward'."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "19.1",
+   "english": "A labouring man that is given to drunkenness shall not be rich: and he that contemneth small things shall fall by little and little. [wording corrected; the digital source text reads \"that A is given\"]",
+   "reason": "A stray letter in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'A laboring man that is given to drunkenness'."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.17.6a",
+   "finding": "Sir.17.9/17.10: the packet prints 17.10 before 17.9; the English stays aligned with the Greek.",
+   "reason": "The order is that of the source text, and the English is aligned by content; no entry misreads the verses, so nothing needs correction."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.16.7a",
+   "finding": "Many ORIG lines have OCR defects (e.g. υόησον, ἔητιν, πταχεία, δοῦ, τοὕτη ἐπείυασαν οὔτη, stray verse numbers).",
+   "reason": "These are defects of the digital source text, and the entries flag them consistently; excerpts must reproduce the file as printed, so no entry field needs correction."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.16.7a",
+   "ref": "Gen.6.4",
+   "note": "'περὶ τῶν ἀρχαίων γιγάντων' shares the noun of LXX Gen 6:4 'Οἱ δὲ γίγαντες ἦσαν ἐπὶ τῆς γῆς' (Brenton's Septuagint), shared root; MT reads 'הַנְּפִלִים … הֵמָּה הַגִּבֹּרִים אֲשֶׁר מֵעוֹלָם'.",
+   "reason": "The quoted 'οἱ γίγαντες' stands in neither passage as printed (Sirach 'γιγάντων', Brenton 'Οἱ δὲ γίγαντες'); the note now quotes the printed forms and the MT and states the shared-root basis."
+  }
+ ],
+ "unitemised": []
+}

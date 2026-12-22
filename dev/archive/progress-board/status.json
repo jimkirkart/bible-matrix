@@ -1,0 +1,362 @@
+{
+ "board_updated": "2026-12-15T20:50:23Z",
+ "rows": [
+  {
+   "id": "form-content",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Categorization of every passage by Form and Content",
+   "unit": "batches",
+   "done": 28,
+   "total": 28,
+   "status": "complete",
+   "updated": "2026-12-11T23:20:00Z",
+   "started": "2026-12-11T23:20:00Z",
+   "next": "Analysts read every passage in all 86 books, in 14 batches.",
+   "in_progress": "Aligning the glossary with the approved list of 10 Forms and 14 Contents before the first batch.",
+   "note": "",
+   "detail": {
+    "scope": "Every passage of all 86 books: one Form each, and a Content where one applies, otherwise blank.",
+    "method": "Only the approved categories (10 Forms, 14 Contents), with no additions or renaming. Analysts read every passage, one at a time, and report any passage that fits no category.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "graph-fixes",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Graph: free drag of single nodes and a spread-out starting layout",
+   "unit": "fixes",
+   "done": 2,
+   "total": 2,
+   "status": "complete",
+   "updated": "2026-12-11T23:35:00Z",
+   "next": "Free drag of single nodes; spread-out starting layout.",
+   "in_progress": "Under way in the matrix thread.",
+   "note": "",
+   "detail": {
+    "scope": "The network graph of the matrix.",
+    "method": "Interface changes only.",
+    "completed": [],
+    "remaining": [
+     "Free drag of a single node",
+     "Spread-out starting layout"
+    ],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-direction",
+   "section": "done",
+   "thread": "matrix",
+   "label": "TOP PRIORITY: direction of cross-reference links (earlier text to later)",
+   "unit": "links",
+   "done": 11105,
+   "total": 11105,
+   "status": "complete",
+   "updated": "2026-12-11T23:36:00Z",
+   "next": "Starts as soon as the work now in progress is complete (jim, 23:34 UTC).",
+   "in_progress": "",
+   "note": "jim: paramount.",
+   "detail": {
+    "scope": "Every cross-reference link in the matrix, the network graph and the arc diagram.",
+    "method": "Each link must run from the earlier text to the later text that reuses it; reversed links are corrected.",
+    "completed": [],
+    "remaining": [
+     "All links"
+    ],
+    "findings": [
+     "Isaiah was shown citing Hebrews."
+    ],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "variants",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Textual variants with sourced scholarship",
+   "unit": "passages",
+   "done": 2384,
+   "total": 2384,
+   "status": "complete",
+   "updated": "2026-12-12T00:19:36Z",
+   "next": "Verify each variant against manuscripts and editions, with linked scholarship.",
+   "note": "",
+   "items": "items/variants.json",
+   "detail": {
+    "scope": "Every passage carrying a textual-divergence note.",
+    "method": "Verify against the manuscripts and critical editions; add sourced commentary with links; state the variant on the entry.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "defects",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Source-defect resolution",
+   "unit": "defects",
+   "done": 525,
+   "total": 525,
+   "status": "complete",
+   "updated": "2026-12-11T23:30:00Z",
+   "next": "Resolve each defect per verse against other witnesses and critical editions.",
+   "note": "",
+   "items": "items/defects.json",
+   "detail": {
+    "scope": "Scanning and similar errors in the source texts.",
+    "method": "Handled like textual variants, with sources.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-argument",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Stated argument for every cross-reference",
+   "unit": "links",
+   "done": 11105,
+   "total": 11105,
+   "status": "complete",
+   "updated": "2026-12-11T23:30:00Z",
+   "next": "Applied and published (matrix version 1797041293-f820).",
+   "note": "",
+   "items": "items/link-argument.json",
+   "detail": {
+    "scope": "Every cross-reference in the matrix.",
+    "method": "Each link carries its argument; where there is doubt, the reason the link is kept.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "glossary",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Glossary of rare words",
+   "unit": "words",
+   "done": 995,
+   "total": 995,
+   "status": "complete",
+   "updated": "2026-12-12T01:07:40Z",
+   "next": "Published (matrix version 1797038664-85f5): 666 entries on words.html, linked from 590 passages.",
+   "note": "",
+   "items": "items/glossary.json",
+   "detail": {
+    "scope": "Key terms occurring once in the Hebrew Bible or the Greek New Testament (676), plus 319 unmatched key terms checked by reading. Deuterocanon, 1 Enoch and Jubilees are not covered: no openly licensed lemmatized text is held.",
+    "method": "Lexicons, scholarship and other ancient texts using the word, all linked.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "provenance",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Provenance per field",
+   "unit": "books",
+   "done": 86,
+   "total": 86,
+   "status": "complete",
+   "updated": "2026-12-12T01:26:50Z",
+   "next": "Published (matrix version 1797038805-93a6): a provenance footnote on every field of every passage.",
+   "note": "",
+   "items": "items/provenance.json",
+   "detail": {
+    "scope": "Every field of every passage.",
+    "method": "Method or procedure per field (morphology lookup, speech dataset, alignment script, source checked); no agent names.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-slips",
+   "section": "done",
+   "thread": "matrix",
+   "label": "English display slips",
+   "unit": "slips",
+   "done": 150,
+   "total": 150,
+   "status": "complete",
+   "updated": "2026-12-11T23:30:00Z",
+   "next": "Correct each slip against the printed edition.",
+   "note": "Total approximate.",
+   "detail": {
+    "scope": "English lines displayed in the matrix that are misaligned or mis-transcribed.",
+    "method": "Correction against the printed edition, logged on the entry.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reread",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Re-reading of passages repaired in the source-defect work",
+   "unit": "passages",
+   "done": 23,
+   "total": 23,
+   "status": "complete",
+   "updated": "2026-12-12T00:55:23Z",
+   "next": "Applied and published (matrix version 1797037480-e376).",
+   "note": "",
+   "detail": {
+    "scope": "Wisdom 1 and 3, Bel 33–42, and the Judith, Greek Esther, Maccabees and 1 Enoch passages whose text changed in the defect repair.",
+    "method": "Analysts re-read the restored text in full.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   },
+   "items": "items/reread.json"
+  },
+  {
+   "id": "authorship-links",
+   "section": "todo",
+   "thread": "authorship",
+   "label": "Remaining authorship links",
+   "unit": "entries",
+   "done": 0,
+   "total": 358,
+   "status": "queued",
+   "updated": "2026-12-11T23:30:00Z",
+   "next": "Verify the 3 unverified witnesses, link the 135 unlinked witnesses and open the 223 scholarship entries.",
+   "note": "Counted from books-research/links2/.",
+   "detail": {
+    "scope": "Sources in the authorship records not yet verified or linked.",
+    "method": "Each source opened and verified, or left openly unlinked.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "glossary2",
+   "section": "done",
+   "thread": "matrix",
+   "label": "Glossary of rare words, part 2: Greek deuterocanon",
+   "unit": "words",
+   "done": 2068,
+   "total": 2068,
+   "status": "complete",
+   "updated": "2026-12-12T18:08:54Z",
+   "next": "Published (matrix version 1797100493-a06c): 221 entries on words2.html with the appendix.",
+   "note": "",
+   "items": "items/glossary2.json",
+   "detail": {
+    "scope": "Key terms of the 17 deuterocanonical books held in Greek; a word is rare when it occurs once in the Greek Old Testament (Swete). Appendix: 1 Enoch, Jubilees and 2 Esdras are not covered (English translations only).",
+    "method": "Analysts search and read every occurrence in Swete's Septuagint.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Self-testimony matrix",
+      "url": "https://claude.ai/artifact/5sGz7d3ECLxMHxnxtHDL5d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pass2-teaching",
+   "section": "todo",
+   "thread": "pass2",
+   "label": "Pass 2, final work item: teaching illustrations",
+   "unit": "passages",
+   "done": 0,
+   "total": 922,
+   "status": "queued",
+   "updated": "2026-12-13T16:55:00Z",
+   "next": "Begins after all other Pass 2 work is complete.",
+   "note": "Approved by jim on 13 December 2026. Total provisional.",
+   "items": "items/pass2-teaching.json",
+   "detail": {
+    "scope": "Wisdom and teaching texts of all 86 books. Each receives a separate kind of entry, kept distinct from textual links.",
+    "method": "Each entry gives (1) the sense of the saying from its original wording; (2) scriptural illustrations, chiefly narratives, in which the teaching is seen at work, each admitted only where its own text supports it; (3) received application from the church fathers, Jewish reception and commentators, cited with links and used for application only, never for interpretation.",
+    "completed": [],
+    "remaining": [],
+    "findings": [],
+    "links": [
+     {
+      "title": "Pass 2 instructions",
+      "url": "https://claude.ai/artifact/V4m5xGhhxS5d9sh8JgowT7"
+     }
+    ]
+   }
+  }
+ ]
+}

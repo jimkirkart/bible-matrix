@@ -1,0 +1,4501 @@
+[
+{
+"id": "2Macc.8.19a",
+"ref": "2Macc.8.19",
+"end": "2Macc.8.20",
+"heb": "τὴν ἐπὶ Σενναχηρείμ, ἑκατὸν ὀγδοήκοντα πέντε χιλιάδες ὡς ἀπώλοντο … οἱ ἑξακισχιλιοι τὰς δώδεκα μυριάδας ἀπώλεσαν διὰ τὴν γινομένην αὐτοῖς ἀπʼ οὐρανοῦ βοήθειαν",
+"gloss": "the one under Sennacherib, how one hundred and eighty-five thousand perished … the six thousand destroyed the hundred and twenty thousand because of the help that came to them from heaven",
+"claim": "The narrator states that Judas recounted the help given to their ancestors: the destruction of 185,000 under Sennacherib, and a battle in Babylonia against the Galatians where Jews with Macedonian allies, the Macedonians being at a loss, destroyed 120,000 through help from heaven and took much booty.",
+"speaker": {
+"type": "human",
+"name": "Judas Maccabeus",
+"mediator": null
+},
+"addressee": "his men",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "reported speech (historical recital)",
+"criterion": "participle προσαναλεξάμενος introducing summary of examples"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"links": [
+{
+"ref": "2Kgs.19.35",
+"type": "back_reference",
+"note": "185,000 under Sennacherib: ἑκατὸν ὀγδοήκοντα πέντε χιλιάδες; 2 Kgs 19.35 מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף",
+"to": [
+"2Kgs.19.35a"
+]
+},
+{
+"ref": "Isa.37.36",
+"type": "back_reference",
+"note": "same figure, מֵאָה וּשְׁמֹנִים וַחֲמִשָּׁה אָלֶף",
+"to": [
+"Isa.37.36a"
+]
+}
+],
+"metaCandidate": "Sennacherib's 701 BCE campaign (Sennacherib Prism); Jewish soldiers with Macedonians against Galatians in Babylonia (otherwise unattested; Seleucid wars with Galatians, 3rd century BCE)",
+"flag": {
+"reason": "Numbers inconsistent in the text: 8000 Jews (ὀκτακισχίλιοι) are said to go to battle but 'the six thousand' (οἱ ἑξακισχιλιοι, unaccented) destroy 120,000."
+},
+"keyTerms": [
+{
+"lemma": "ἀντίλημψις",
+"gloss": "help"
+},
+{
+"lemma": "βοήθεια",
+"gloss": "help"
+},
+{
+"lemma": "Σενναχηρείμ",
+"gloss": "Sennacherib"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.8.19a -> 2Kgs.19.35: ἑκατὸν ὀγδοήκοντα πέντε χιλιάδες"
+]
+},
+{
+"id": "2Macc.8.21a",
+"ref": "2Macc.8.21",
+"end": "2Macc.8.23",
+"heb": "ἑτοίμους ὑπέρ τῶν νόμων καὶ τῆς πατρίδος ἀποθνήσκειν … παραναγνοὺς τὴν ἱερὰν βίβλον, καὶ δοὺς σύνθημα ΘεοΥ ΒΟΗΘεαc, τῆς πρώτης σπείρης αὐτὸς προηγούμενος συνέβαλε τῷ Νικάνορι",
+"gloss": "ready to die for the laws and the fatherland … having read aloud the holy book and having given the watchword 'Help of God', himself leading the first division, he engaged Nicanor",
+"claim": "The narrator states that Judas made his men courageous and ready to die for the laws and fatherland, divided the army into four under his brothers Simon, Joseph and Jonathan (1500 each), and Eleazar; the holy book was read aloud, the watchword 'God's help' given, and Judas leading the first division attacked Nicanor.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"metaCandidate": "Names of Judas' brothers (Joseph here vs. John in 1 Macc 2.2)",
+"ambiguity": "The punctuation 'Ἐλεάζαρον· παραναγνούς' leaves unclear whether Judas or Eleazar read the holy book; the book is not identified; a brother 'Joseph' (Ἰώσηπον) is named.",
+"flag": {
+"reason": "OCR damage in the watchword 'ΘεοΥ ΒΟΗΘεαc' (mixed case and Latin c, for Θεοῦ βοηθείας); the excerpt copies it verbatim."
+},
+"keyTerms": [
+{
+"lemma": "ἱερὰ βίβλος",
+"gloss": "holy book"
+},
+{
+"lemma": "ἀναγινώσκω",
+"gloss": "read aloud"
+},
+{
+"lemma": "σύνθημα",
+"gloss": "watchword"
+},
+{
+"lemma": "βοήθεια",
+"gloss": "help"
+}
+]
+},
+{
+"id": "2Macc.8.24a",
+"ref": "2Macc.8.24",
+"end": "2Macc.8.26",
+"heb": "γενομένου δὲ αὐτοῖς τοῦ παντοκράτορος συμμάχου κατέσφαξαν τῶν πολεμίων ὑπέρ τοὺς ἐννακισχιλίους … ἦν γὰρ ἡ πρὸ τοῦ σαββάτου δίκη, δι᾿ ἣν αἰτίαν οὐκ ἐμακροτόνησαν κατατρέχοντες αὐτούς",
+"gloss": "the Almighty having become their ally, they slaughtered of the enemies more than nine thousand … for it was the day before the sabbath, for which reason they did not prolong pursuing them",
+"claim": "The narrator states that with the Almighty as ally they killed over 9000, wounded most of Nicanor's army and put all to flight, seized the money of the slave-buyers, and stopped pursuit because the sabbath was approaching.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"law",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"purposes": [
+{
+"marker": "other",
+"heb": "δι᾿ ἣν αἰτίαν οὐκ ἐμακροτόνησαν κατατρέχοντες αὐτούς",
+"gloss": "for which reason they did not prolong pursuing them",
+"class": "causal",
+"who": "Judas' army (sabbath as reason)"
+}
+],
+"flag": {
+"reason": "8.26 reads ἡ πρὸ τοῦ σαββάτου δίκη ('the penalty/judgment before the sabbath'), where 'day' is expected; and 8.25 ἀπὸ τῆς χώρας συνκλειόμενοι may stand for τῆς ὥρας ('constrained by the hour'); text or OCR uncertain."
+},
+"keyTerms": [
+{
+"lemma": "σύμμαχος",
+"gloss": "ally"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+},
+{
+"lemma": "παντοκράτωρ",
+"gloss": "Almighty"
+}
+]
+},
+{
+"id": "2Macc.8.27a",
+"ref": "2Macc.8.27",
+"end": "2Macc.8.29",
+"heb": "περισσῶς εὐλογοῦντες καὶ ἐξομολογούμενοι τῷ κυρίῳ τῷ διασώσαντι εἰς τὴν ἡμέραν ταύτην, ἀρχὴν ἐλέους τάξαντος αὐτοῖς … τοῖς ᾐκισμένοις καὶ ταῖς χήραις καὶ τοῖς ὀρφανοῖς μερίσαντες ἀπὸ τῶν σκύλων … τὸν ἐλεήμονα κύριον ἠξίουν εἰς τέλος καταλλαγῆναι τοῖς αὐτοῦ δούλοις",
+"gloss": "blessing exceedingly and giving thanks to the Lord who had saved them for this day, having appointed for them a beginning of mercy … to the tortured and the widows and the orphans distributing from the spoils … they asked the merciful Lord to be reconciled completely with his servants",
+"claim": "The narrator states that after collecting arms and spoils they kept the sabbath, blessing and thanking the Lord who saved them and began His mercy toward them; after the sabbath they shared the spoils with the tortured, widows and orphans before themselves and their children, and prayed the merciful Lord to be fully reconciled with His servants.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"links": [
+{
+"ref": "2Macc.7.33",
+"type": "repetition",
+"note": "καταλλαγῆναι τοῖς αὐτοῦ δούλοις (8.29) echoes καταλλαγήσεται τοῖς ἑαυτοῦ δούλοις (7.33)",
+"to": [
+"2Macc.7.30a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐξομολογέομαι",
+"gloss": "give thanks"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "χήρα",
+"gloss": "widow"
+},
+{
+"lemma": "ὀρφανός",
+"gloss": "orphan"
+}
+]
+},
+{
+"id": "2Macc.8.30a",
+"ref": "2Macc.8.30",
+"end": "2Macc.8.33",
+"heb": "καὶ τοῖς περὶ Τιμόθεον καὶ Βακχίδην συνερείσαντες ὑπέρ τοὺς δισμυρίους αὐτῶν ἀνεῖλον … τὸν δὲ φυλάρχην τῶν περὶ Τιμοθεον ἀνεῖλον, ἀνοσιώτατον ἄνδρα καὶ πολλὰ τοὺς Ἰουδαίους ἐπιλελυπηκότα … τοὺς ἐμπρήσαντας τοὺς ἱεροὺς πυλῶνας καὶ Καλλισθένην ὑφῆψαν εἰς ἐνοίκιον πεφευγότα· καὶ τὸν ἄξιον τῆς δυσσεβείας ἐκομίσατο μισθόν",
+"gloss": "and engaging with those around Timothy and Bacchides they killed more than twenty thousand of them … they killed the phylarch of Timothy's men, a most unholy man who had greatly grieved the Jews … those who had burned the sacred gates, and Callisthenes, who had fled into a small house, they burned; and he received the reward worthy of his impiety",
+"claim": "The narrator states that fighting Timothy's and Bacchides' forces they killed over 20,000, took high strongholds, shared the plunder equally with the tortured, orphans, widows and elders, stored arms and brought the rest to Jerusalem, killed Timothy's phylarch, a most unholy man, and at the victory celebration burned those who had set fire to the sacred gates, including Callisthenes, who got the reward his impiety deserved.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the phylarch of Timothy",
+"ref": "2Macc.8.32",
+"note": "ἀνοσιώτατον ἄνδρα, most unholy"
+},
+{
+"evaluator": "narrator",
+"of": "Callisthenes",
+"ref": "2Macc.8.33",
+"note": "received the wage worthy of his impiety"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"priority": {
+"kind": "ranking",
+"heb": "ἀνοσιώτατον ἄνδρα καὶ πολλὰ τοὺς Ἰουδαίους ἐπιλελυπηκότα",
+"note": "Superlative: the phylarch called 'most unholy'."
+},
+"keyTerms": [
+{
+"lemma": "φύλαρχος",
+"gloss": "phylarch"
+},
+{
+"lemma": "δυσσέβεια",
+"gloss": "impiety"
+},
+{
+"lemma": "μισθός",
+"gloss": "reward, wages"
+}
+]
+},
+{
+"id": "2Macc.8.34a",
+"ref": "2Macc.8.34",
+"end": "2Macc.8.36",
+"heb": "ὁ δὲ τρισαλιτήριος Νικάνωρ, ὁ τρισχιλίους ἐμπόρους ἐπὶ τὴν πρᾶσιν τῶν Ἰουδαίων ἀγαγών … ταπεινωθεὶς ὑπὸ τῶν καθʼ αὑτὸν νομιζομένων ἐλαχίστων εἶναι, τῇ τοῦ κυρίου βοηθείᾳ … κατήγγελλεν ὑπέρμαχον ἔχειν τοὺς Ἰουδαίους, καὶ διὰ τὸν τρόπον τοῦτον ἀτρώτους εἶναι τοὺς Ἰουδαίους, διὰ τὸ ἀκολουθεῖν τοῖς ἑαυτοῦ προστεταγμένοις νόμοις",
+"gloss": "the thrice-accursed Nicanor, who brought the three thousand merchants for the sale of the Jews … humbled by those he reckoned to be least, with the help of the Lord … proclaimed that the Jews had a champion, and in this way the Jews were invulnerable, because they followed the laws ordained by him",
+"claim": "The narrator states that Nicanor, who had brought merchants to buy Jews, was humbled with the Lord's help by those he thought least, fled alone like a runaway to Antioch, and he who had promised Rome the tribute proclaimed that the Jews had a Defender and were invulnerable because they followed the laws He had ordained.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.8.34",
+"note": "τρισαλιτήριος, thrice-accursed"
+},
+{
+"evaluator": "Nicanor",
+"of": "the Jews",
+"ref": "2Macc.8.36",
+"note": "invulnerable because they follow the laws ordained by their champion"
+}
+],
+"subject": [
+"god_nature",
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Judea, Judas Maccabeus' campaigns against Seleucid commanders (c. 166-164 BCE).",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τὸν τρόπον τοῦτον ἀτρώτους εἶναι τοὺς Ἰουδαίους, διὰ τὸ ἀκολουθεῖν τοῖς ἑαυτοῦ προστεταγμένοις νόμοις",
+"gloss": "because they followed the laws ordained by him",
+"class": "causal",
+"who": "Nicanor's stated reason for Jewish invulnerability"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ταπεινωθεὶς ὑπὸ τῶν καθʼ αὑτὸν νομιζομένων ἐλαχίστων",
+"note": "Superlative: Nicanor humbled by those he reckoned 'least' (ἐλαχίστων)."
+},
+"ambiguity": "ὑπέρ ἅπαν εὐημερηκώς ('having succeeded beyond all') is ironic or corrupt; the antecedent of ἑαυτοῦ in 8.36 (the champion, God) is implied.",
+"flag": {
+"reason": "8.35 εὐημερηκώς ('having prospered') is unexpected in context (δυσημερηκώς would fit); reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "τρισαλιτήριος",
+"gloss": "thrice-accursed"
+},
+{
+"lemma": "ὑπέρμαχος",
+"gloss": "champion"
+},
+{
+"lemma": "ἄτρωτος",
+"gloss": "invulnerable"
+}
+]
+},
+{
+"id": "2Macc.9.1a",
+"ref": "2Macc.9.1",
+"end": "2Macc.9.4",
+"heb": "εἰσεληλύθει γὰρ εἰς τὴν λεγομένην Περσέπολιν, καὶ ἐπεχείρησεν ἱεροσυλεῖν καὶ τὴν πόλιν συνέχειν … τῆς ἐξ οὐρανοῦ δὴ κρίσεως συνούσης αὐτῷ· οὕτως γὰρ ὑπερηφάνως εἶπεν Πολυάνδροιν Ἰουδαίων Ἰεροσόλυμα ποιήσω, παραγενόμενος ἐκεῖ",
+"gloss": "he had entered the city called Persepolis and attempted to rob the temples and to hold the city … the judgment from heaven accompanying him; for thus he arrogantly said: A common graveyard of Jews I will make Jerusalem, when I arrive there",
+"claim": "The narrator states that Antiochus, after a failed attempt to rob temples and seize Persepolis, retreated in disgrace; hearing at Ecbatana of Nicanor's and Timothy's defeats, he resolved to take out his humiliation on the Jews, drove on without rest, with judgment from heaven following him, and boasted he would make Jerusalem a graveyard of Jews.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.9.4",
+"note": "spoke arrogantly (ὑπερηφάνως)"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative with quoted boast",
+"criterion": "pluperfect background, aorist chain, direct speech introduced by εἶπεν"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"metaCandidate": "Antiochus IV's eastern campaign and death 164 BCE (Polybius 31.9 on the Elymais temple; Babylonian king list/astronomical diaries); Persepolis vs. Elymais in 1 Macc 6.1",
+"keyTerms": [
+{
+"lemma": "ἱεροσυλέω",
+"gloss": "rob temples"
+},
+{
+"lemma": "πολυάνδριον",
+"gloss": "common grave"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "2Macc.9.5a",
+"ref": "2Macc.9.5",
+"end": "2Macc.9.6",
+"heb": "ὁ δὲ παντεπόπτης κύριος ὁ θεὸς τοῦ Ἰσραὴλ ἐπάταξεν αὐτὸν ἀνιάτῳ καὶ ἀοράτῳ πληγῇ … πάνυ δικαίως, τὸν πολλαῖς καὶ ξενιζούσαις συμφοραῖς ἑτέρων σπλάγχνα βασανίσαντα",
+"gloss": "But the all-seeing Lord, the God of Israel, struck him with an incurable and invisible blow … quite justly, since he had tortured the bowels of others with many and strange calamities",
+"claim": "The narrator states that the all-seeing Lord God of Israel struck Antiochus with an incurable, unseen blow; as soon as he finished speaking he was seized with pain in his bowels, quite justly, since he had tortured others' bowels.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"purposes": [
+{
+"marker": "other",
+"heb": "πάνυ δικαίως, τὸν πολλαῖς καὶ ξενιζούσαις συμφοραῖς ἑτέρων σπλάγχνα βασανίσαντα",
+"gloss": "quite justly, as one who had tortured the bowels of others",
+"class": "causal",
+"who": "God (reason for the punishment, stated by the narrator)"
+}
+],
+"links": [
+{
+"ref": "2Macc.7.17",
+"type": "callback",
+"note": "the fifth brother's warning that God will torment him (βασανιεῖ); here ἑτέρων σπλάγχνα βασανίσαντα and τῶν ἔνδον βάσανοι",
+"to": [
+"2Macc.7.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "παντεπόπτης",
+"gloss": "all-seeing"
+},
+{
+"lemma": "πατάσσω",
+"gloss": "strike"
+},
+{
+"lemma": "σπλάγχνον",
+"gloss": "bowels"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.9.5a -> 2Macc.7.17: ἑτέρων σπλάγχνα βασανίσαντα"
+]
+},
+{
+"id": "2Macc.9.7a",
+"ref": "2Macc.9.7",
+"end": "2Macc.9.10",
+"heb": "ὁ δʼ ἀντιδοκῶν τοῖς τῆς θαλάσσης κύμασιν διὰ τὴν ὑπέρ ἀνθρώπων ὑπερηφανίαν, καὶ πλάστιγγι τῶν ὀρέων οἰόμενος ὕψη στήσειν … φανερὰν τοῦ θεοῦ πᾶσιν τὴν δύναμιν ἐνδεικνύμενος … ὥἐστε καὶ ἐκ τοῦ σώματος τοῦ δυσσεβοῦς σκώληκας ἀναζεῖν",
+"gloss": "he who thought he could command the waves of the sea in his more-than-human arrogance and imagined he could weigh the heights of the mountains in a balance … making the power of God manifest to all … so that worms swarmed out of the impious man's body",
+"claim": "The narrator states that Antiochus, still arrogant, fell from his chariot and was racked in every limb; the man who imagined he could command the sea and weigh mountains was carried on a litter, displaying God's power to all; worms swarmed from his body, his flesh rotted, and the stench made him unbearable to his army.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.9.9",
+"note": "τοῦ δυσσεβοῦς, the impious man"
+},
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.9.10",
+"note": "thought he could touch the stars"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"priority": {
+"kind": "ranking",
+"heb": "διὰ τὴν ὑπέρ ἀνθρώπων ὑπερηφανίαν",
+"note": "ὑπὲρ ἀνθρώπων: his arrogance surpassing the human."
+},
+"links": [
+{
+"ref": "2Macc.5.21",
+"type": "callback",
+"note": "his presumption over land and sea: 5.21 τὴν γῆν πλωτὴν καὶ τὸ πέλαγος πορευτόν; 9.8 τοῖς τῆς θαλάσσης κύμασιν, both with ὑπερηφανία",
+"to": [
+"2Macc.5.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑπερηφανία",
+"gloss": "arrogance"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "σκώληξ",
+"gloss": "worm"
+}
+]
+},
+{
+"id": "2Macc.9.11a",
+"ref": "2Macc.9.11",
+"end": "2Macc.9.12",
+"heb": "εἰς ἐπίγνωσιν ἔρχεσθαι θείᾳ μάστιγι … Δίκαιον ὑποτάσσεσθαι τῷ θεῷ, καὶ μὴ θνητὸν ὄντα ὑπερήφανα φρονεῖν",
+"gloss": "to come to knowledge by the divine scourge … It is right to be subject to God, and, being mortal, not to think arrogantly",
+"claim": "The narrator states that, broken in spirit and in growing pain, Antiochus began to lose his arrogance and come to knowledge under God's scourge; Antiochus declares that it is right to submit to God and that a mortal should not think arrogantly.",
+"speaker": {
+"type": "human",
+"name": "Antiochus IV",
+"mediator": null
+},
+"addressee": "those present (unspecified)",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "ἔφη introducing a maxim-like sentence"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"keyTerms": [
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "ὑποτάσσω",
+"gloss": "subject"
+},
+{
+"lemma": "θνητός",
+"gloss": "mortal"
+}
+]
+},
+{
+"id": "2Macc.9.13a",
+"ref": "2Macc.9.13",
+"end": "2Macc.9.17",
+"heb": "ηὔχετο δὲ ὁ μιερὸς πρὸς τὸν οὐκέτι αὐτὸν ἐλεήσοντα δεσπότην, οὕτως λέγων … τὴν μέν ἁγίαν πόλιν, ἣν σπεύδων παρεγίνετο ἰσόπεδον ποιῆσαι καὶ πολυάνδριον οἰκοδομῆσαι, ἐλευθέραν ἀναδεῖξαι … ὂν δὲ πρότερον ἐσκύλευσεν ἅγιον νεὼ καλλίστοις ἀναθήμασιν κοσμήσειν … πρὸς δὲ τούτοις καὶ Ἰουδαῖος ἔσεσθαι, καὶ πάντα τόπον οἰκητὸν ἐπελεύσεσθαι καταγγέλλοντα τὸ τοῦ θεοῦ κράτος",
+"gloss": "The polluted man prayed to the Master who would no longer have mercy on him, speaking thus … the holy city … to declare free … the holy temple which he had earlier plundered he would adorn with the finest offerings … and besides these he would become a Jew and go to every inhabited place proclaiming the power of God",
+"claim": "The narrator states that the polluted Antiochus prayed to the Master, who would no longer have mercy on him, vowing to make the holy city free, make the Jews equal to Athenians, adorn the temple with the finest gifts and restore its vessels many times over, pay for the sacrifices, and even become a Jew and proclaim God's power everywhere.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.9.13",
+"note": "ὁ μιερός, the polluted one"
+},
+{
+"evaluator": "narrator",
+"of": "God",
+"ref": "2Macc.9.13",
+"note": "would no longer have mercy on him"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative reporting a vow",
+"criterion": "ηὔχετο … οὕτως λέγων followed by infinitives of promise"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"priority": {
+"kind": "ranking",
+"heb": "καλλίστοις ἀναθήμασιν κοσμήσειν",
+"note": "Superlative καλλίστοις ('finest') offerings and πολυπλάσια ('many times over'), ranking the promised restitution above what was taken."
+},
+"links": [
+{
+"ref": "2Macc.9.4",
+"type": "repetition",
+"note": "Jerusalem to be made a common grave (9.4 file spelling Πολυάνδροιν) is now to be declared free (9.14 πολυάνδριον οἰκοδομῆσαι)",
+"to": [
+"2Macc.9.1a"
+]
+}
+],
+"ambiguity": "The narrator's οὐκέτι αὐτὸν ἐλεήσοντα asserts God would not show mercy; whether the vow was sincere is not stated.",
+"keyTerms": [
+{
+"lemma": "δεσπότης",
+"gloss": "Master"
+},
+{
+"lemma": "Ἰουδαῖος",
+"gloss": "Jew"
+},
+{
+"lemma": "ἀνάθημα",
+"gloss": "votive offering"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.9.13a -> 2Macc.9.4: πολυάνδριον οἰκοδομῆσαι"
+]
+},
+{
+"id": "2Macc.9.18a",
+"ref": "2Macc.9.18",
+"end": "2Macc.9.18",
+"heb": "οὺδαμῶς δὲ ληγόντων τῶν πόνων, ἐπεληλύθει γὰρ ἐπʼ αὐτὸν δικαία ἡ τοῦ θεοῦ κρίσις, τὰ κατʼ αὐτὸν ἀπελπίσας ἔγραψεν πρὸς τοὺς Ἰουδαίους τὴν ὑπογεγραμμένην ἐπιστολήν, ἔχουσαν ἱκετηρίας τάξιν, περιέχουσαν δὲ οὕτως",
+"gloss": "The pains in no way ceasing, for the just judgment of God had come upon him, despairing of his condition he wrote to the Jews the letter written below, having the form of a supplication, containing as follows",
+"claim": "The narrator states that, since God's just judgment had come upon him and his pains did not cease, Antiochus in despair wrote to the Jews the letter copied below, in the manner of a supplication.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "narrative introducing an embedded document",
+"criterion": "ὑπογεγραμμένην ἐπιστολήν … περιέχουσαν δὲ οὕτως, a document-citation formula"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐπεληλύθει γὰρ ἐπʼ αὐτὸν δικαία ἡ τοῦ θεοῦ κρίσις",
+"gloss": "for the just judgment of God had come upon him",
+"class": "causal",
+"who": "God (reason the pains did not cease)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "ἱκετηρία",
+"gloss": "supplication"
+},
+{
+"lemma": "κρίσις",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "2Macc.9.19a",
+"ref": "2Macc.9.19",
+"end": "2Macc.9.22",
+"heb": "Τοῖς χρηστοῖς Ἰουδαίοις τοῖς πολίταις πολλὰ χαίρειν καὶ ὑγιαίνειν καὶ εὖ πράττειν βασιλεὺς Ἀντίοχος καὶ στρατηγός … ὑμῶν τὴν τιμὴν καὶ τὴν εὔνοιαν ἐμνημόνευον φιλοστόργως ἐπαναγαγὼν ἐκ τῶν κατὰ τὴν Περσίδα τόπαων, καὶ περιπεσὼν ἀσθενείᾳ δυσχερίαν ἐχούσῃ, ἀναγκαῖον ἡγησάμην φροντίσαι τῆς κοινῆς πάντων ὑμῶν ἀσφαλείας … οὐκ ἀπογινώσκων τὰ κατ᾿ ἐμαυτόν, ἀλλὰ ἔχων πολλὴν ἐλπίδα ἐκφεύξεσθαι τὴν ἀσθένειαν",
+"gloss": "To the worthy Jews, the citizens, much greeting and health and prosperity, King Antiochus and general … I remembered with affection your honour and goodwill … I thought it necessary to take thought for the common security of you all; not despairing of my condition, but having much hope to escape the illness",
+"claim": "The letter of Antiochus greets the 'worthy Jewish citizens', recalls their esteem and goodwill, reports his illness on returning from Persia, and states he thought it necessary to provide for their common security, while hoping to recover.",
+"speaker": {
+"type": "human",
+"name": "Antiochus IV (letter)",
+"mediator": null
+},
+"addressee": "the Jews",
+"evaluations": [
+{
+"evaluator": "Antiochus IV",
+"of": "the Jews",
+"ref": "2Macc.9.19",
+"note": "τοῖς χρηστοῖς Ἰουδαίοις τοῖς πολίταις"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "letter opening",
+"criterion": "epistolary prescript 'To X … χαίρειν … sender' with health wish"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"divergence": "9.20: other witnesses/editions read 'εἰ ἔρρωσθε … εὐχαριστῶ … τῷ θεῷ'; the file omits this (unverified).",
+"metaCandidate": "Seleucid royal correspondence formulae (C. B. Welles, Royal Correspondence); authenticity of this letter",
+"flag": {
+"reason": "9.20 is defective in the file: 'ἔρρωσθε, καὶ τὰ τέκνα· καὶ τὰ ἴδια κατὰ γνώμην ἔσται ὑμῖν. εἰς οὐρανὸν τὴν ἐλπίδα ἔχων' lacks the conditional εἰ and the main verb (thanks to God) known in other editions; also 9.21 'τόπαων' OCR. The sender formula 'βασιλεὺς … καὶ στρατηγός' is unusual."
+},
+"keyTerms": [
+{
+"lemma": "χρηστός",
+"gloss": "worthy, good"
+},
+{
+"lemma": "πολίτης",
+"gloss": "citizen"
+},
+{
+"lemma": "ἀσφάλεια",
+"gloss": "security"
+}
+]
+},
+{
+"id": "2Macc.9.23a",
+"ref": "2Macc.9.23",
+"end": "2Macc.9.25",
+"heb": "θεωρῶν δὲ ὅτι καὶ ὁ πατήρ, καθʼ οὓς καιροὺς εἰς τοὺς ἄνω τόπους ἐστρατοπέδευσεν, ἀνέδειξεν τὸν διαδεξάμενον … ὅπως ἐάν τι παράδοξον ἀποβαίη καὶ προσαπέλθῃ τι δυσχερές, εἰδότες οἱ κατὰ τὴν χώραν ᾦ καταλέλειπται τὰ πράγματα, μὴ ἐπιταράσσωνται … ἀναδέδειχα τὸν υἱὸν Ἀντίοχον βασιλέα",
+"gloss": "observing that my father also, at the times when he campaigned in the upper regions, designated his successor, so that, if anything unexpected should happen or some hardship be announced, those in the country, knowing to whom affairs had been left, might not be troubled … I have designated my son Antiochus king",
+"claim": "The letter states that, following his father's practice of naming a successor when campaigning in the east so that the people would not be disturbed if something unexpected happened, and aware of neighbouring rulers waiting for their chance, Antiochus has appointed his son Antiochus king, whom he had often commended to them, and has written to him the letter below.",
+"speaker": {
+"type": "human",
+"name": "Antiochus IV (letter)",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter body",
+"criterion": "first-person epistolary narration with ὅπως clause"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἐάν τι παράδοξον ἀποβαίη καὶ προσαπέλθῃ τι δυσχερές, εἰδότες οἱ κατὰ τὴν χώραν ᾦ καταλέλειπται τὰ πράγματα, μὴ ἐπιταράσσωνται",
+"gloss": "so that, if anything unexpected should turn out … those in the country, knowing to whom affairs have been left, might not be troubled",
+"class": "purpose",
+"who": "Antiochus III (the father) in designating a successor, adduced by Antiochus IV"
+}
+],
+"metaCandidate": "Appointment of Antiochus V Eupator; Antiochus III's eastern anabasis (212-205 BCE)",
+"ambiguity": "γέγραφα δὲ πρὸς αὐτὸν τὰ ὑπογεγραμμένα refers to an appended letter to the son that is not given in the text.",
+"keyTerms": [
+{
+"lemma": "ἀναδείκνυμι",
+"gloss": "designate"
+},
+{
+"lemma": "διαδέχομαι",
+"gloss": "succeed"
+},
+{
+"lemma": "βασιλεύς",
+"gloss": "king"
+}
+]
+},
+{
+"id": "2Macc.9.26a",
+"ref": "2Macc.9.26",
+"end": "2Macc.9.27",
+"heb": "παρακαλῶ οὖν ὑμᾶς καὶ ἀξιῶ, μεμνημένους τῶν εὐεργεσιῶν κοινῇ καὶ κατʼ ἰδίαν, ἕκαστον συντηρεῖν τὴν οὖσαν εὔνοιαν εἰς ἐμέ καὶ τὸν υἱόν … πέπεισμαι γὰρ αὐτὸν ἐπιεικῶς καὶ φιλανθρώπως συωσταθένται τῇ ἐμῇ προαιρέσει συνπεριενεχθήσεσθαι ὑμῖν",
+"gloss": "I urge and ask you therefore, remembering the benefits in common and individually, each to keep the existing goodwill toward me and my son; for I am persuaded that he … will follow my policy and deal with you equitably and humanely",
+"claim": "The letter asks the Jews to remember his benefactions and maintain their goodwill to him and his son, expressing confidence that the son will continue his policy with fairness and kindness.",
+"speaker": {
+"type": "human",
+"name": "Antiochus IV (letter)",
+"mediator": null
+},
+"addressee": "the Jews",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter exhortation",
+"criterion": "παρακαλῶ … ἀξιῶ formula of request with γάρ ground"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"flag": {
+"reason": "OCR 'συωσταθένται' (9.27) for a form of συνίστημι/ἐπισταθέντα; excerpt includes the broken word."
+},
+"keyTerms": [
+{
+"lemma": "εὔνοια",
+"gloss": "goodwill"
+},
+{
+"lemma": "εὐεργεσία",
+"gloss": "benefit"
+},
+{
+"lemma": "φιλανθρώπως",
+"gloss": "humanely"
+}
+]
+},
+{
+"id": "2Macc.9.28a",
+"ref": "2Macc.9.28",
+"end": "2Macc.9.29",
+"heb": "Ὁ μέν οὗν ἀνδροφόνος καὶ βλάσφημος τὰ χείριστα παθών, ὡς ἑτέρους διέθηκεν, ἐπὶ ξένης ἐν τοῖς ὄρεσιν οἰκτίστῳ μόρῳ κατέστρεψεν τὸν βίον … παρεκομίζετο δὲ τὸ σῶμα Φίλιππος ὁ σύντροφος αὐτοῦ· ὃς καὶ εὐλαβηθεὶς τὸν υἱὸν Ἀντιόχου πρὸς Πτολεμαῖον τὸν Φιλομήτορα εἰς Αἴγυπτον διεκομίσθη",
+"gloss": "So the murderer and blasphemer, having suffered the worst things, as he had treated others, in a foreign land among the mountains ended his life by a most pitiable fate … Philip his foster-brother conveyed the body … crossed over to Ptolemy Philometor in Egypt",
+"claim": "The narrator states that the murderer and blasphemer, suffering the worst as he had made others suffer, died a most pitiable death in the mountains of a foreign land; Philip his companion brought back the body and, fearing Antiochus' son, went over to Ptolemy Philometor in Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.9.28",
+"note": "ἀνδροφόνος καὶ βλάσφημος"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Antiochus IV in Persia and Media; his death (c. 164 BCE).",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ χείριστα παθών, ὡς ἑτέρους διέθηκεν, ἐπὶ ξένης ἐν τοῖς ὄρεσιν οἰκτίστῳ μόρῳ",
+"note": "Superlatives: he suffered 'the worst things' and died 'the most pitiable' death."
+},
+"metaCandidate": "Death of Antiochus IV 164 BCE (Polybius 31.9; Babylonian king list); Ptolemy VI Philometor; Philip the syntrophos (cf. 1 Macc 6.14-15, 55)",
+"keyTerms": [
+{
+"lemma": "ἀνδροφόνος",
+"gloss": "murderer"
+},
+{
+"lemma": "βλάσφημος",
+"gloss": "blasphemer"
+},
+{
+"lemma": "σύντροφος",
+"gloss": "foster-brother, companion"
+}
+]
+},
+{
+"id": "2Macc.10.1a",
+"ref": "2Macc.10.1",
+"end": "2Macc.10.4",
+"heb": "Μακκαβαῖος δὲ καὶ οἱ σὺν αὐτῷ, τοῦ κυρίου προάγοντος αὐτούς, τὸ μέν ἱερὸν ἐκομίσαντο καὶ τὴν πόλιν … καὶ τὸν νεὼ καθαρίσαντες, ἕτερον θυσιαστήριον ἐποίησαν· καὶ πυρώσαντες λίθους, καὶ πῦρ ἐκ τούτων λαβόντες, ἀνήνεγκαν θυσίας μετὰ διετῆ χρόνον … ἡξίωσαν τὸν κύριον πεσόντες ἐπὶ κοιλίαν, μηκέτι παραπεσεῖν τοιούτοις κακοῖς, ἀλλʼ ἐάν ποτε καὶ ἁμάρτωσιν, ὑπʼ αὐτοῦ μετὰ ἐπιεικείας, μὴ βλασφήμοις καὶ βαρβάροις ἔθνεσιν παραδίδοσθαι",
+"gloss": "Maccabeus and those with him, the Lord leading them, recovered the temple and the city … and having purified the sanctuary they made another altar … they offered sacrifices after an interval of two years … they asked the Lord, falling on their bellies, no longer to fall into such evils, but if ever they should sin, to be disciplined by him with forbearance, and not be handed over to blasphemous and barbarous nations",
+"claim": "The narrator states that with the Lord leading them Judas and his men recovered the temple and city, destroyed foreign altars and precincts, purified the sanctuary, built a new altar, struck fire from stones and resumed sacrifice, incense, lamps and showbread after two years; prostrate, they asked the Lord never again to let them fall into such evils, and if they sinned to discipline them Himself with forbearance rather than hand them to blasphemous gentiles.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"metaCandidate": "Rededication of the temple, Chislev 164 BCE; cf. 1 Macc 4.36-59 (interval of three years, 4.52-54); Josephus Ant. 12.316-325",
+"ambiguity": "The interval 'two years' (μετὰ διετῆ χρόνον) is stated without reckoning point.",
+"keyTerms": [
+{
+"lemma": "καθαρίζω",
+"gloss": "purify"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+},
+{
+"lemma": "ἐπιείκεια",
+"gloss": "forbearance"
+}
+]
+},
+{
+"id": "2Macc.10.5a",
+"ref": "2Macc.10.5",
+"end": "2Macc.10.8",
+"heb": "ἐν ἧ δὲ ἡμέρᾳ ὁ νεὼς ὑπὸ ἀλλοφύλων ἐβεβηλώθη, συνέβη κατὰ τὴν αὐτὴν ἡμέραν τὸν καθαρισμὸν γενέσθαι τοῦ ναοῦ, τῇ πέμπτῃ καὶ εἰκάδι τοῦ οὐτοῦ μηνός, τοῦ Χασελεύ … καὶ μετʼ εὐφροσύνης ἦγον ἡμέρας ὁκτὼ σκηνωμάτων τρόπον, μνημονεύοντες ὡς πρὸ μικροῦ χρόνου τὴν τῶν σκηνῶν ἑορτὴν ἐν τοῖς ὄρεσιν καὶ ἐν τοῖς σπηλαίοις θηρίων τρόπον ἧσαν νεμόμενοι … ἐδογμάτισάν τε μετὰ κοινοῦ προστάγματος καὶ ψηφίσματος παντὶ τῷ τῶν Ἰουδαίων ἔθνει κατʼ ἐνιαυτὸν ἅγειν τὰς δεκάτας ἡμέρας",
+"gloss": "On the same day on which the sanctuary had been profaned by foreigners, it came about that on that very day the purification of the temple took place, on the twenty-fifth of the same month, which is Chislev … and they kept eight days with gladness in the manner of the feast of booths, remembering how a short time before they had spent the feast of booths in the mountains and in the caves like wild beasts … they decreed by public ordinance and vote for the whole nation of the Jews to keep the tenth days every year",
+"claim": "The narrator states that the purification took place on the same date the temple had been profaned, the 25th of Chislev; they celebrated eight days with joy like the feast of Booths, remembering that they had spent Booths shortly before in the mountains and caves, carried wands, branches and palms, gave thanks to Him who had brought about the purification of His own place, and decreed annual observance for the whole nation.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"links": [
+{
+"ref": "2Macc.5.27",
+"type": "repetition",
+"note": "ἐν τοῖς ὄρεσιν θηρίων τρόπον (5.27) / ἐν τοῖς ὄρεσιν … θηρίων τρόπον (10.6)",
+"to": [
+"2Macc.5.27a"
+]
+},
+{
+"ref": "2Macc.1.9",
+"type": "callback",
+"note": "the festival described as booths in the month Chislev (τὰς ἡμέρας τῆς σκηνοπηγίας τοῦ Χασελευ)",
+"to": [
+"2Macc.1.9a"
+]
+},
+{
+"ref": "1Macc.4.59",
+"type": "repetition",
+"note": "annual eight-day observance from the 25th of Chislev decreed for Israel",
+"to": [
+"1Macc.4.59a"
+]
+}
+],
+"metaCandidate": "Origins of Hanukkah; Josephus Ant. 12.323-325 ('Lights')",
+"flag": {
+"reason": "10.8 'τὰς δεκάτας ἡμέρας' ('the tenth days') makes poor sense; probably a corruption/OCR fault for τάσδε τὰς ἡμέρας ('these days'); also 10.5 'τοῦ οὐτοῦ μηνός' for αὐτοῦ."
+},
+"keyTerms": [
+{
+"lemma": "καθαρισμός",
+"gloss": "purification"
+},
+{
+"lemma": "σκηνή",
+"gloss": "booth, tent"
+},
+{
+"lemma": "Χασελεῦ",
+"gloss": "Chislev"
+},
+{
+"lemma": "δόγμα",
+"gloss": "decree"
+}
+]
+},
+{
+"id": "2Macc.10.9a",
+"ref": "2Macc.10.9",
+"end": "2Macc.10.10",
+"heb": "Καὶτὰ μέν τῆς Ἀντιόχου τοῦ προσαγορευθέντος Ἐπιφανοῦς τελευτῆς οὕτως εἶχεν … νυνὶ δὲ τὰ κατὰ τὸν ὕπατον Ἀντίοχον, υἱὸν δὲ τοῦ ἀσεβοῦς γενόμενον, δηλώσομεν αὐτά, συντέμνοντες τὰ συνέχοντα τῶν πόλεων κακά",
+"gloss": "And the matters of the death of Antiochus who was called Epiphanes stood thus. Now we shall set out the matters concerning Antiochus the hypatos, who was son of the impious man, summarising the chief evils of the wars",
+"claim": "The epitomist states that the account of the death of Antiochus called Epiphanes is complete and that he will now relate the affairs of his son, the impious man's son, abridging the evils of the wars.",
+"speaker": {
+"type": "narrator",
+"name": "narrator (first person, the epitomist)",
+"mediator": null
+},
+"addressee": "readers of the book",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Antiochus IV",
+"ref": "2Macc.10.10",
+"note": "τοῦ ἀσεβοῦς, the impious one"
+}
+],
+"subject": [
+"the_text"
+],
+"form": {
+"label": "authorial transition",
+"criterion": "first-person plural future δηλώσομεν with summary of the preceding section"
+},
+"setting": "Transition between reigns.",
+"flag": {
+"reason": "10.10 'τὸν ὕπατον Ἀντίοχον' ('the consul'?) is almost certainly a corruption/OCR fault for τὸν Εὐπάτορα Ἀντίοχον; 10.9 'Καὶτὰ' run together; 10.10 'τῶν πόλεων κακά' where 'wars' (πολέμων) is expected."
+},
+"keyTerms": [
+{
+"lemma": "δηλόω",
+"gloss": "make clear"
+},
+{
+"lemma": "συντέμνω",
+"gloss": "abridge"
+},
+{
+"lemma": "Ἐπιφανής",
+"gloss": "Epiphanes"
+}
+]
+},
+{
+"id": "2Macc.10.11a",
+"ref": "2Macc.10.11",
+"end": "2Macc.10.13",
+"heb": "ἀνέδειξεν ἐπὶ τῶν πραγμάτων Λυσίαν τινά, Κοίλης δὲ Συρίας καὶ Φοινίκης στρατηγὸν πρώταρχον … Πτολεμαῖιος γὰρ ὁ καλούμενος Μάκρων, τὸ δίκαιον συντηρεῖν προηγούμενος πρὸς τοὺς Ἰουδαίους διὰ τὴν γεγονυῖαν πρὸς αὐτοὺς ἀδικίαν, ἐπειρᾶτο τὰ πρὸς αὐτοὺς εἰρηνικῶς διεξάγειν … φαρμακεύσας ἑαυτὸν ἐξέλειπεν τὸν βίον",
+"gloss": "he appointed over affairs a certain Lysias, and chief governor of Coele-Syria and Phoenicia; for Ptolemy called Macron, taking the lead in maintaining justice toward the Jews because of the wrong that had been done to them, tried to conduct matters with them peaceably … having poisoned himself he ended his life",
+"claim": "The narrator states that the new king appointed Lysias over affairs and as chief governor of Coele-Syria and Phoenicia; Ptolemy Macron, who had tried to deal justly and peaceably with the Jews because of the wrong done them, was accused before Eupator as a traitor for having abandoned Cyprus, entrusted to him by Philometor, for Antiochus Epiphanes, and took poison.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Ptolemy Macron",
+"ref": "2Macc.10.12",
+"note": "sought to maintain justice toward the Jews"
+},
+{
+"evaluator": "friends of Eupator",
+"of": "Ptolemy Macron",
+"ref": "2Macc.10.13",
+"note": "called traitor"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"metaCandidate": "Ptolemy Macron, governor of Cyprus who went over to Antiochus IV (Polybius 27.13); Lysias' office",
+"flag": {
+"reason": "OCR 'Πτολεμαῖιος' (10.12) and 'εὐγενναίσας' (10.13), the latter obscuring the clause on his office; ambiguity of whether 10.12 belongs with Lysias' appointment (γάρ) or begins a new episode."
+},
+"keyTerms": [
+{
+"lemma": "δίκαιος",
+"gloss": "just"
+},
+{
+"lemma": "προδότης",
+"gloss": "traitor"
+},
+{
+"lemma": "φαρμακεύω",
+"gloss": "poison"
+}
+]
+},
+{
+"id": "2Macc.10.14a",
+"ref": "2Macc.10.14",
+"end": "2Macc.10.15",
+"heb": "Γοργίας δὲ γενόμενος στρατηγὸς τῶν τόπων, ἐξενοτρόφει, καὶ παρʼ ἕκαστα πρὸς τοὺς ἰδίους ἐπολεμοτρόφει … οἱ Ἰδουμαῖοι ἐγκρατεῖς ἐπικαίρων ὁχυρωμάτων ὄντες, ἐγύμναζον τοὺς Ἰουδαίους, καὶ τοὺς φυγαδεύσαντας ἀπὸ Ἰεροσολύμων προσλαβόμενοι πολεμοτροφεῖν ἐπεχείρουν",
+"gloss": "Gorgias, having become governor of the region, maintained mercenaries and at every turn kept up war against the Jews … the Idumeans, being masters of strategic strongholds, harassed the Jews, and receiving those who had been banished from Jerusalem, tried to keep up war",
+"claim": "The narrator states that Gorgias, governor of the region, hired mercenaries and kept up war against the Jews, and the Idumeans, holding strongholds, harassed them and took in fugitives from Jerusalem to prolong the war.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"metaCandidate": "Idumean expansion into southern Judea, 2nd century BCE (Marisa excavations)",
+"ambiguity": "πρὸς τοὺς ἰδίους ('against his own'?) in 10.14 is unclear; it may refer to the Jews or to his own subjects.",
+"keyTerms": [
+{
+"lemma": "Ἰδουμαῖος",
+"gloss": "Idumean"
+},
+{
+"lemma": "πολεμοτροφέω",
+"gloss": "keep up war"
+},
+{
+"lemma": "ξενοτροφέω",
+"gloss": "maintain mercenaries"
+}
+]
+},
+{
+"id": "2Macc.10.16a",
+"ref": "2Macc.10.16",
+"end": "2Macc.10.19",
+"heb": "οἱ δὲ περὶ τὸν Μακκαβαῖον, ποιησάμενοι λιτανίαν καὶ ἀξιώσαντες τὸν θεὸν σύμμαχον αὐτοῖς γενέσθαι, ἐπὶ τὰ τῶν Ἰδουμαίων ἀχυρώματα ὥρμησαν … ἀνεῖλον δὲ οὐχ ἧττον τῶν δισμυρίων",
+"gloss": "Those with Maccabeus, having made supplication and asked God to become their ally, rushed against the strongholds of the Idumeans … they killed no fewer than twenty thousand",
+"claim": "The narrator states that after prayer asking God to be their ally Judas' men stormed the Idumean strongholds, killed at least 20,000, and when over 9000 fled into two strong towers Judas left Simon, Joseph and Zacchaeus to besiege them and went elsewhere.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"keyTerms": [
+{
+"lemma": "λιτανεία",
+"gloss": "supplication"
+},
+{
+"lemma": "σύμμαχος",
+"gloss": "ally"
+},
+{
+"lemma": "πύργος",
+"gloss": "tower"
+}
+]
+},
+{
+"id": "2Macc.10.20a",
+"ref": "2Macc.10.20",
+"end": "2Macc.10.23",
+"heb": "οἱ δὲ περὶ τὸν Σίμωνα φιλαργυρήσαντες ὑπό τινων τῶν ἐν τοῖς πύργοις ἐπείσθησαν ἀργυρίῳ· ἑπτάκις δὲ μυρίας δραχμὰς λαβόντες, εἴασάν τινας διαρρυῆναι … κατηγόρησεν ὡς ἀργυρίου πέπρακαν τοὺς ἀδελφούς, τοὺς πολεμίους κατʼ αὐτῶν ἀπολύσαντες … τούτους μέν οὖν προδότας γενομένους ἀπέκτεινεν, καὶ παραχρῆμα τοὺς δύο πύργους κατελάβετο",
+"gloss": "Those with Simon, being lovers of money, were persuaded with silver by some of those in the towers; and receiving seventy thousand drachmas, let some slip away … he accused them of having sold their brothers for money, setting their enemies free against them; these therefore, having become traitors, he killed, and immediately took the two towers",
+"claim": "The narrator states that Simon's men, out of love of money, took 70,000 drachmas to let some escape; Judas gathered the leaders, accused them of selling their brothers for silver, executed them as traitors, took the two towers, and destroyed over 20,000 there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the men with Simon",
+"ref": "2Macc.10.20",
+"note": "φιλαργυρήσαντες, lovers of money"
+},
+{
+"evaluator": "Judas Maccabeus",
+"of": "the men with Simon",
+"ref": "2Macc.10.21",
+"note": "sold their brothers for money"
+},
+{
+"evaluator": "narrator",
+"of": "the men with Simon",
+"ref": "2Macc.10.22",
+"note": "traitors"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"ambiguity": "Whether Simon himself is implicated (οἱ περὶ τὸν Σίμωνα) is left open.",
+"keyTerms": [
+{
+"lemma": "φιλαργυρέω",
+"gloss": "love money"
+},
+{
+"lemma": "δραχμή",
+"gloss": "drachma"
+},
+{
+"lemma": "προδότης",
+"gloss": "traitor"
+}
+]
+},
+{
+"id": "2Macc.10.24a",
+"ref": "2Macc.10.24",
+"end": "2Macc.10.26",
+"heb": "Τιμόθεος δὲ ὁ πρῶτον ἡττηθεὶς ὑπὸ τῶν Ἰουδαίων … πρὸς ἱκεσίαν τοῦ θεοῦ γῇ τὰς κεφαλὰς καταπάσαντες καὶ τὰς ὀσφύας σάκκοις ζώσαντες … ἠξίουν ἵλεων αὐτοῖς γενόμενον ἐχθρεῦσαι τοῖς ἐχθροῖς αὐτῶν, καὶ ἀντικεῖσθαι τοῖς ἀντικειμένοις, καθὼς καὶ ὁ νόμος διασαφεῖ",
+"gloss": "Timothy, who had earlier been defeated by the Jews … in supplication to God, sprinkling earth on their heads and girding their loins with sackcloth … they asked him, becoming gracious to them, to be an enemy to their enemies and an adversary to their adversaries, as the law also declares",
+"claim": "The narrator states that Timothy, previously defeated, gathered large foreign forces and Asian cavalry to take Judea; Judas' men, with earth on their heads and sackcloth, fell before the altar and asked God to be gracious to them and to be enemy to their enemies and adversary to their adversaries, as the law declares.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"the_text",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative reporting prayer with scriptural citation",
+"criterion": "ἠξίουν + infinitives and the formula καθὼς καὶ ὁ νόμος διασαφεῖ"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"links": [
+{
+"ref": "Exod.23.22",
+"type": "back_reference",
+"note": "'as the law declares': ἐχθρεῦσαι τοῖς ἐχθροῖς … ἀντικεῖσθαι τοῖς ἀντικειμένοις; Exod 23.22 וְאָיַבְתִּי אֶת־אֹיְבֶיךָ וְצַרְתִּי אֶת־צֹרְרֶיךָ",
+"to": [
+"Exod.23.22a"
+]
+}
+],
+"ambiguity": "ὁ πρῶτον ἡττηθείς ('who had earlier been defeated') may refer to 8.30-33; the relation to Timothy's death in 10.37 and reappearance elsewhere is not explained.",
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἐχθρεύω",
+"gloss": "be an enemy"
+},
+{
+"lemma": "ἀντίκειμαι",
+"gloss": "oppose"
+},
+{
+"lemma": "ἵλεως",
+"gloss": "gracious"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.10.24a -> Exod.23.22: ἐχθρεῦσαι τοῖς ἐχθροῖς",
+"link_words_not_in_target: 2Macc.10.24a -> Exod.23.22: ἀντικεῖσθαι τοῖς ἀντικειμένοις"
+]
+},
+{
+"id": "2Macc.10.27a",
+"ref": "2Macc.10.27",
+"end": "2Macc.10.28",
+"heb": "οἱ μέν οὖν ἔγγυον ἔχοντες εὐημερίας καὶ νίκης μετὰ ἀρετῆς τὴν ἐπὶ τὸν κύριον καταφυγήν, οἱ δὲ καθηγεμόνα τῶν ἀγώνων ταττόμενοι τὸν θυμόν",
+"gloss": "the one side having as pledge of success and victory, with valour, their refuge in the Lord, the other taking their rage as leader of the contests",
+"claim": "The narrator states that after prayer they advanced from the city, and at dawn both sides engaged: the Jews having their refuge in the Lord as pledge of success and victory together with courage, the enemy taking fury as their guide.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the Jews",
+"ref": "2Macc.10.28",
+"note": "refuge in the Lord"
+},
+{
+"evaluator": "narrator",
+"of": "Timothy's army",
+"ref": "2Macc.10.28",
+"note": "led by rage"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative with antithesis",
+"criterion": "μέν … δέ antithesis characterising the two armies"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"keyTerms": [
+{
+"lemma": "καταφυγή",
+"gloss": "refuge"
+},
+{
+"lemma": "ἔγγυος",
+"gloss": "pledge"
+},
+{
+"lemma": "θυμός",
+"gloss": "rage"
+}
+]
+},
+{
+"id": "2Macc.10.29a",
+"ref": "2Macc.10.29",
+"end": "2Macc.10.31",
+"heb": "ἐφάνησαν τοῖς ὑπεναντίοις ἐξ οὐρανοῦ ἐφʼ ἵππων χρυσοχαλίνων πέντε ἄνδρες διαπρεπεῖς … καὶ τὸν Μακκαβαῖον μέσον λαβόντες, καὶ σκεπάζοντες ταῖς ἑαυτῶν πανοπλίαις, ἄτρωτον διεφύλασσον",
+"gloss": "there appeared to the adversaries from heaven, upon horses with golden bridles, five resplendent men … and taking Maccabeus in their midst and shielding him with their own armour, they kept him unwounded",
+"claim": "The narrator states that during the fierce battle five splendid men on golden-bridled horses appeared from heaven to the enemy, two leading the Jews; they surrounded Judas, protected him with their armour, shot arrows and thunderbolts at the enemy, who were blinded and cut down: 20,500 infantry and 600 cavalry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"ambiguity": "The five horsemen are not identified; the text says only they came ἐξ οὐρανοῦ. οἱ δύο ('the two') of 10.29 is syntactically loose.",
+"keyTerms": [
+{
+"lemma": "οὐρανός",
+"gloss": "heaven"
+},
+{
+"lemma": "ἐπιφαίνομαι",
+"gloss": "appear"
+},
+{
+"lemma": "κεραυνός",
+"gloss": "thunderbolt"
+}
+]
+},
+{
+"id": "2Macc.10.32a",
+"ref": "2Macc.10.32",
+"end": "2Macc.10.36",
+"heb": "Αὐτὸς δὲ ὁ Τιμόθεος συνέφυγεν εἰς Γάζαρα λεγόμενον ὁχύρωμα, εὖ μάλα φρούριον, στρατηγοῦντος ἐκεῖ Χαιρέου … οἱ δὲ ἔνδον τῇ ἐρυμνότητι τοῦ τοπου πεποιθότες, ὑπεράγαν ἐβλασφήμουν, καὶ λόγους ἀθεμίτους προιέντες … ζῶντας τοὺς βλασφήμους κατέκαιον",
+"gloss": "Timothy himself fled to the stronghold called Gazara, a very strong fortress, Chaereas being in command there … Those inside, trusting in the strength of the place, blasphemed exceedingly and uttered unlawful words … they burned the blasphemers alive",
+"claim": "The narrator states that Timothy fled to the fortress of Gazara under Chaereas; after a forty-day siege, during which the defenders blasphemed, young men enraged by the blasphemies stormed the wall on the 25th day, burned towers and the blasphemers alive, broke the gates and took the town.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the defenders of Gazara",
+"ref": "2Macc.10.34",
+"note": "blasphemed exceedingly, uttering unlawful words"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"metaCandidate": "Gazara/Gezer (Tel Gezer excavations, Hellenistic fortifications)",
+"ambiguity": "The siege lasted 'forty days' (10.33) yet the assault came at the dawn of 'the twenty-fifth day' (10.35); whether a day of the siege or of the month is not said.",
+"keyTerms": [
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+},
+{
+"lemma": "ὀχύρωμα",
+"gloss": "stronghold"
+},
+{
+"lemma": "Γάζαρα",
+"gloss": "Gazara"
+}
+]
+},
+{
+"id": "2Macc.10.37a",
+"ref": "2Macc.10.37",
+"end": "2Macc.10.38",
+"heb": "καὶ τὸν Τιμόθεον ἀποκεκρυμμένον ἔν τινι λάκκῳ κατέσφαξαν καὶ τὸν τούτου ἀδελφὸν Χαιρέαν καὶ τὸν Ἀπολλοφάνην … ταῦτα δὲ διαπραξάμενοι, μεθʼ ὕμνων καὶ ἐξομολογήσεως εὐλόγουν τῷ κυρίῳ τῷ μεγάλως εὐεργετοῦντι τὸν Ἰσραὴλ καὶ τὸ νῖκος αὐτοῖς διδόντι",
+"gloss": "and Timothy, hidden in a certain cistern, they slaughtered, and his brother Chaereas, and Apollophanes. Having accomplished these things, with hymns and thanksgivings they blessed the Lord who greatly benefits Israel and gives them the victory",
+"claim": "The narrator states that they killed Timothy, found hiding in a cistern, with his brother Chaereas and Apollophanes, and then blessed the Lord with hymns and thanksgiving as the one who greatly benefits Israel and gives the victory.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Jerusalem and Judea after the death of Antiochus IV, under Antiochus V Eupator and Lysias (164-163 BCE).",
+"ambiguity": "Timothy is said to be killed here; a Timothy appears again later in the book (outside this unit) without explanation.",
+"keyTerms": [
+{
+"lemma": "ὕμνος",
+"gloss": "hymn"
+},
+{
+"lemma": "εὐεργετέω",
+"gloss": "benefit"
+},
+{
+"lemma": "νῖκος",
+"gloss": "victory"
+}
+]
+},
+{
+"id": "2Macc.11.1a",
+"ref": "2Macc.11.1",
+"end": "2Macc.11.4",
+"heb": "συναθροίσας περὶ τὰς ὀκτὼ μυριάδας καὶ τὴν ἵππον ἅπασαν παρεγίνετο ἐπὶ τοὺς Ἰουδαίους, λογιζόμενος τὴν μὲν πόλιν Ἕλλησιν οἰκητήριον ποιήσειν … τὸ δὲ ἱερὸν ἀργυρολόγητον, καθὼς τὰ λοιπὰ τῶν ἐθνῶν τεμένη, πρατὴν δὲ κατὰ ἔτος τὴν ἀρχιερωσύνην ποιήσειν … οὐδαμῶς ἐπιλογιζόμενος τὸ τοῦ θεοῦ κράτος, πεφρενωμένος δὲ ταῖς μυριάσιν τῶν πεζῶν καὶ ταῖς χιλιάσιν τῶν ἱππέων καὶ τοῖς ἐλέφασιν τοῖς ὀγδοήκοντα",
+"gloss": "having gathered about eighty thousand and all the cavalry, he came against the Jews, reckoning to make the city a dwelling for Greeks, and the temple subject to tax like the other shrines of the nations, and to put the high priesthood up for sale every year, in no way taking into account the might of God, but puffed up by his myriads of infantry and thousands of cavalry and his eighty elephants",
+"claim": "The narrator states that Lysias, guardian and kinsman of the king, vexed by events, came against the Jews with about 80,000 men, all his cavalry and eighty elephants, intending to make Jerusalem a Greek settlement, tax the temple like gentile shrines and sell the high priesthood yearly, not reckoning with God's might.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Lysias",
+"ref": "2Macc.11.4",
+"note": "did not reckon with God's might; puffed up by his forces"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Lysias' campaign against Judea (164/163 BCE).",
+"purposes": [
+{
+"marker": "other",
+"heb": "λογιζόμενος τὴν μὲν πόλιν Ἕλλησιν οἰκητήριον ποιήσειν",
+"gloss": "reckoning to make the city a dwelling for Greeks",
+"class": "purpose",
+"who": "Lysias"
+}
+],
+"metaCandidate": "Lysias' campaign and Beth-zur (cf. 1 Macc 4.26-35); Seleucid war elephants (Peace of Apamea restrictions)",
+"keyTerms": [
+{
+"lemma": "ἀρχιερωσύνη",
+"gloss": "high priesthood"
+},
+{
+"lemma": "κράτος",
+"gloss": "might"
+},
+{
+"lemma": "ἐλέφας",
+"gloss": "elephant"
+}
+]
+},
+{
+"id": "2Macc.11.5a",
+"ref": "2Macc.11.5",
+"end": "2Macc.11.7",
+"heb": "συνεγγίσας Βεθσουρών, ὄντι μὲν ἐρυμνῷ χωρίῳ, Ἰεροσολύμων δὲ ἀπέχοντι ὡσεὶ σχοίνους πέντε … μετὰ ὀδυρμῶν καὶ δακρύων ἱκέτευον σὺν τοῖς ὄχλοις τὸν κύριον ἀγαθὸν ἄγγελον ἀποστεῖλαι πρὸς σωτηρίαν τῷ Ἰσραήλ",
+"gloss": "approaching Beth-zur, a fortified place about five schoinoi distant from Jerusalem … with laments and tears they besought the Lord, together with the crowds, to send a good angel for the deliverance of Israel",
+"claim": "The narrator states that Lysias besieged Beth-zur, a stronghold about five schoinoi from Jerusalem; Judas' men with the people prayed with tears that the Lord send a good angel to save Israel, and Judas, first to take up arms, urged the others to risk themselves to help their brothers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas Maccabeus",
+"ref": "2Macc.11.7",
+"note": "first to take up arms"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Beth-zur and Jerusalem.",
+"metaCandidate": "Beth-zur (Khirbet et-Tubeiqa) excavations; its distance from Jerusalem (5 schoinoi) vs. actual c. 28 km",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel, messenger"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "deliverance"
+},
+{
+"lemma": "σχοῖνος",
+"gloss": "schoinos (measure)"
+}
+]
+},
+{
+"id": "2Macc.11.8a",
+"ref": "2Macc.11.8",
+"end": "2Macc.11.12",
+"heb": "αὐτόθι δὲ πρὸς τοῖς Ἰεροσολύμοις ὄντων, ἐφάνη προηγούμενος αὐτῶν ἔφιππος ἐν λευκῇ ἐσθῆτι πανοπλίαν χρυσῆν κραδαίνων … ὁμοῦ δὲ πάντες εὐλόγησαν τὸν ἐλεήμονα θεόν … προῆγον ἐν διασκευῇ τὸν ἀπʼ οὐρανοῦ σύμμαχον ἔχοντες, ἐλεήσαντος αὐτοὺς τοῦ κυρίου",
+"gloss": "there appeared leading them a horseman in white clothing brandishing golden armour … all together blessed the merciful God … they advanced in battle order, having the ally from heaven, the Lord having had mercy on them",
+"claim": "The narrator states that near Jerusalem a horseman in white with golden weapons appeared leading them; all blessed the merciful God, were strengthened to face even the wildest beasts and iron walls, advanced with their heavenly ally, killed 11,000 infantry and 1600 cavalry, and Lysias fled in shame.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Lysias",
+"ref": "2Macc.11.12",
+"note": "escaped by shameful flight"
+}
+],
+"subject": [
+"reality",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "Near Jerusalem, battle with Lysias.",
+"priority": {
+"kind": "ranking",
+"heb": "θῆρας δὲ τοὺς ἀγριωτάτους",
+"note": "Superlative: ready to wound 'the wildest' beasts, set above wounding men (οὐ μόνον ἀνθρώπους)."
+},
+"links": [
+{
+"ref": "2Macc.11.6",
+"type": "callback",
+"note": "the prayer for ἀγαθὸν ἄγγελον (11.6) followed by the appearance of the horseman (ἐφάνη … ἔφιππος) and τὸν ἀπʼ οὐρανοῦ σύμμαχον",
+"to": [
+"2Macc.11.5a"
+]
+}
+],
+"ambiguity": "The horseman is not identified; the prayer for 'a good angel' precedes, but the text does not call him an angel.",
+"keyTerms": [
+{
+"lemma": "ἔφιππος",
+"gloss": "horseman"
+},
+{
+"lemma": "σύμμαχος",
+"gloss": "ally"
+},
+{
+"lemma": "ἐλεήμων",
+"gloss": "merciful"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.11.8a -> 2Macc.11.6: οὐρανοῦ σύμμαχον"
+]
+},
+{
+"id": "2Macc.11.13a",
+"ref": "2Macc.11.13",
+"end": "2Macc.11.15",
+"heb": "συννοήσας ἀνικήτους εἶναι τοὺς Ἐβραίους, τοῦ δυναμένου θεοῦ συμμαχοῦντος αὐτοῖς … ἐπένευσεν δὲ ὁ Μακκαβαῖος ἐπὶ πᾶσιν οἷς ὁ Λυσίας παρεκάλει, τοῦ συμφέροντος φροντίζων· ὅσα γὰρ ὁ Μακκαβαῖος ἐπέδωκεν τῷ Λυσίᾳ διὰ γραπτῶν περὶ τῶν Ἰουδαίων, συνεχώρησεν ὁ γραμματεύς",
+"gloss": "having realised that the Hebrews were invincible, the mighty God fighting on their side … Maccabeus agreed to all that Lysias urged, considering the advantage; for whatever Maccabeus delivered to Lysias in writing about the Jews, the scribe granted",
+"claim": "The narrator states that Lysias, no fool, reflected on his defeat, concluded that the Hebrews were invincible because the mighty God fought for them, and proposed a settlement on just terms, promising to persuade the king; Judas agreed for the common good, and what he submitted in writing concerning the Jews was granted.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Lysias",
+"ref": "2Macc.11.13",
+"note": "οὐκ ἄνους, not foolish"
+},
+{
+"evaluator": "Lysias",
+"of": "the Hebrews",
+"ref": "2Macc.11.13",
+"note": "invincible because God fights for them"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "third-person aorist/imperfect narrative chain with participial clauses"
+},
+"setting": "After the battle; negotiations.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τοῦ δυναμένου θεοῦ συμμαχοῦντος αὐτοῖς",
+"gloss": "the mighty God fighting on their side",
+"class": "causal",
+"who": "Lysias' inference (ground of Jewish invincibility)"
+}
+],
+"flag": {
+"reason": "11.15 'ὁ γραμματεύς' ('the scribe') where 'the king' (ὁ βασιλεύς) is expected by sense; corruption or OCR uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀνίκητος",
+"gloss": "invincible"
+},
+{
+"lemma": "συμμαχέω",
+"gloss": "fight as ally"
+},
+{
+"lemma": "γραπτός",
+"gloss": "written"
+}
+]
+},
+{
+"id": "2Macc.11.16a",
+"ref": "2Macc.11.16",
+"end": "2Macc.11.18",
+"heb": "Λυσίας τῷ πλήθει τῶν Ἰουδαίων χαίρειν … Ἰωάννης καὶ Ἀβεσσαλὼμ οἱ πεμφθέντες παρʼ ὑμῶν, ἐπιδόντες τὸν ὑπογεγραμμένον χρηματισμόν, ἠξίουν περὶ τῶν δι᾿ αὐτοῦ σημαινομένων … ὅσα μὲν οὖν ἔδει καὶ τῷ βασιλεῖ προσενεχθῆναι διεσάφησα, ἃ δὲ ἦν ἐνδεχόμενα συνεχώρησεν",
+"gloss": "Lysias to the people of the Jews, greeting. John and Absalom, who were sent by you, having delivered the document written below, made request concerning the things indicated by it. Whatever then had to be referred to the king I made clear, and what was admissible he granted",
+"claim": "The narrator introduces the letters; Lysias' letter greets the Jewish people, states that their envoys John and Absalom presented a document, and that he referred what was needed to the king, who granted what was possible.",
+"speaker": {
+"type": "human",
+"name": "Lysias (letter)",
+"mediator": null
+},
+"addressee": "the people of the Jews",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "embedded letter",
+"criterion": "prescript 'X τῷ πλήθει … χαίρειν' after the introduction ἦσαν γὰρ γεγραμμέναι … ἐπιστολαί"
+},
+"setting": "Correspondence of 164 BCE (dated year 148 of the Seleucid era).",
+"metaCandidate": "Authenticity and dating of the four letters of 2 Macc 11 (Seleucid royal correspondence); envoys John and Absalom",
+"ambiguity": "'the document written below' (τὸν ὑπογεγραμμένον χρηματισμόν) is not reproduced in the text.",
+"keyTerms": [
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+},
+{
+"lemma": "χρηματισμός",
+"gloss": "document, petition"
+},
+{
+"lemma": "συγχωρέω",
+"gloss": "grant"
+}
+]
+},
+{
+"id": "2Macc.11.19a",
+"ref": "2Macc.11.19",
+"end": "2Macc.11.21",
+"heb": "ἐὰν μὲν οὖν συντηρήσητε τὴν εἰς τὰ πράγματα εὔνοιαν, καὶ εἰς τὸ λοιπὸν πειράσομαι παραίτιος ἀγαθῶν γενέσθαι … ἔρρωσθε. ἔτους ἑκατοστοῦ τεσσερακοστοῦ ὀγδόου, Διὸς Κορινθίου τετράδι καὶ εἰκάδι",
+"gloss": "If then you maintain your goodwill toward the government, for the future also I shall try to become a cause of good for you … Farewell. In the year one hundred forty-eight, Dios Corinthios twenty-fourth",
+"claim": "Lysias' letter promises to further their good if they keep their goodwill toward the government, says his envoys will confer on details, and is dated the 24th of Dios Corinthios, year 148.",
+"speaker": {
+"type": "human",
+"name": "Lysias (letter)",
+"mediator": null
+},
+"addressee": "the people of the Jews",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "letter closing",
+"criterion": "conditional promise, farewell formula ἔρρωσθε and date"
+},
+"setting": "Same correspondence.",
+"purposes": [
+{
+"marker": "other",
+"heb": "ἐὰν μὲν οὖν συντηρήσητε τὴν εἰς τὰ πράγματα εὔνοιαν, καὶ εἰς τὸ λοιπὸν πειράσομαι παραίτιος ἀγαθῶν γενέσθαι",
+"gloss": "if you maintain your goodwill toward the government",
+"class": "condition",
+"who": "Lysias (condition of his future benefits)"
+}
+],
+"metaCandidate": "Seleucid era year 148 (165/164 BCE); the month name 'Dios Corinthios' otherwise unknown",
+"flag": {
+"reason": "The month 'Διὸς Κορινθίου' is not a known Macedonian month; text possibly corrupt."
+},
+"keyTerms": [
+{
+"lemma": "εὔνοια",
+"gloss": "goodwill"
+},
+{
+"lemma": "ἔρρωσθε",
+"gloss": "farewell"
+},
+{
+"lemma": "ἔτος",
+"gloss": "year"
+}
+]
+},
+{
+"id": "2Macc.11.22a",
+"ref": "2Macc.11.22",
+"end": "2Macc.11.24",
+"heb": "Βασιλεὺς Ἀντίοχος τῷ ἀδελφῷ Λυσίᾳ χαίρειν … τοῦ πατρὸς ἡμῶν εἰς θεοὺς μεταστάντος … ἀκηκοότες τοὺς Ἰουδαίους μὴ συνευδοκοῦντας τῇ τοῦ πατρὸς εἰς τὰ Ἑλληνικὰ μεταθέσει, ἀλλὰ τὴν ἑαυτῶν ἀγωγὴν αἱρετίζοντας ἀξιοῦν συνχωρηθῆναι αὐτοῖς τὰ νόμιμα",
+"gloss": "King Antiochus to his brother Lysias, greeting. Our father having passed over to the gods … having heard that the Jews do not consent to our father's change to Greek ways, but preferring their own way of life ask that their customs be allowed to them",
+"claim": "King Antiochus' letter to Lysias states that, his father having passed to the gods, he wishes the subjects of the kingdom to be undisturbed in their affairs, and that he has heard the Jews reject his father's change to Greek ways and ask to keep their own customs.",
+"speaker": {
+"type": "human",
+"name": "Antiochus V (letter)",
+"mediator": null
+},
+"addressee": "Lysias",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "embedded royal letter",
+"criterion": "prescript 'Βασιλεὺς Ἀντίοχος τῷ ἀδελφῷ Λυσίᾳ χαίρειν' with genitive absolutes"
+},
+"setting": "Royal correspondence after Antiochus IV's death.",
+"metaCandidate": "Royal letter of Antiochus V restoring Jewish customs (Seleucid chancery forms; ἀδελφός as court title)",
+"ambiguity": "εἰς θεοὺς μεταστάντος: royal idiom for the king's death, reported as the writer's phrasing.",
+"keyTerms": [
+{
+"lemma": "μεθίστημι",
+"gloss": "pass over"
+},
+{
+"lemma": "Ἑλληνικός",
+"gloss": "Greek"
+},
+{
+"lemma": "νόμιμα",
+"gloss": "customs"
+}
+]
+},
+{
+"id": "2Macc.11.25a",
+"ref": "2Macc.11.25",
+"end": "2Macc.11.26",
+"heb": "αἱρούμενοι οὖν καὶ τοῦτο τὸ ἔθνος ἐκτὸς ταραχῆς εἶναι, κρίνομεν τό τε ἱερὸν ἀποκατασταθῆναι αὐτοῖς, καὶ πολιτεύεσθαι κατὰ τὰ ἐπὶ τῶν προγόνων αὐτῶν ἔθη … εὖ οὖν ποιήσεις διαπεμψάμενός πρὸς αὐτοὺς καὶ δοὺς δεξιάς, ὅπως εἰδότες τὴν ἡμετέραν προαίρεσιν εὔθυμοί τε ᾦσιν, καὶ ἡδέως διαγίνωνται πρὸς τῇ τῶν ἰδίων ἀντιλήμψει",
+"gloss": "Choosing therefore that this nation also be free from disturbance, we decide that the temple be restored to them and that they live according to the customs of their ancestors. You will do well therefore to send to them and give pledges, so that, knowing our policy, they may be of good cheer and gladly go on attending to their own affairs",
+"claim": "The king decides that the temple be restored to the Jews and that they live by ancestral customs, and asks Lysias to send pledges to them so that, knowing his intention, they may be content and attend to their affairs.",
+"speaker": {
+"type": "human",
+"name": "Antiochus V (letter)",
+"mediator": null
+},
+"addressee": "Lysias",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "royal decision in letter",
+"criterion": "κρίνομεν decision formula, εὖ ποιήσεις request and ὅπως clause"
+},
+"setting": "Same letter.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως εἰδότες τὴν ἡμετέραν προαίρεσιν εὔθυμοί τε ᾦσιν, καὶ ἡδέως διαγίνωνται πρὸς τῇ τῶν ἰδίων ἀντιλήμψει",
+"gloss": "so that, knowing our intention, they may be of good cheer and gladly attend to their own affairs",
+"class": "purpose",
+"who": "Antiochus V"
+}
+],
+"metaCandidate": "Restoration of the temple and ancestral law under Antiochus V (cf. 1 Macc 6.57-61; Josephus Ant. 12.379-382)",
+"keyTerms": [
+{
+"lemma": "ἀποκαθίστημι",
+"gloss": "restore"
+},
+{
+"lemma": "ἔθος",
+"gloss": "custom"
+},
+{
+"lemma": "προαίρεσις",
+"gloss": "policy, intention"
+}
+]
+},
+{
+"id": "2Macc.11.27a",
+"ref": "2Macc.11.27",
+"end": "2Macc.11.29",
+"heb": "Βασιλεὺς Ἀντίοχος τῇ γερουσίᾳ τῶν Ἰουδαίων καὶ τοῖς ἄλλοις Ἰουδαίοις χαίρειν … ἐνεφάνισεν ἡμῖν Μενέλαος βουλόμενος κατελθόντας ὑμᾶς γίνεσθαι πρὸς τοῖς ἰδίοις. 30τοῖς οὖν καταπορευομένοις μέχρι τριακάδος Ξανθικοῦ ὑπάρξει δεξιὰ μετὰ τῆς ἀδείας",
+"gloss": "King Antiochus to the senate of the Jews and to the other Jews, greeting … Menelaus has informed us that you wish to come down and be about your own affairs. 30 To those therefore who go home until the thirtieth of Xanthicus there will be a pledge with immunity",
+"claim": "The king's letter to the Jewish senate and people greets them, says Menelaus reported their wish to return home to their affairs, and grants a pledge of safety to those returning by the 30th of Xanthicus.",
+"speaker": {
+"type": "human",
+"name": "Antiochus (letter)",
+"mediator": null
+},
+"addressee": "the senate of the Jews and the other Jews",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "embedded royal letter",
+"criterion": "prescript with health formula and first-person plural"
+},
+"setting": "Royal correspondence, year 148.",
+"metaCandidate": "Jewish γερουσία under Seleucid rule; Menelaus' role; amnesty letter (Seleucid chancery)",
+"ambiguity": "Which Antiochus (IV or V) writes is not stated; the date (148) would fit Antiochus IV's lifetime.",
+"flag": {
+"reason": "Versification: the file's 2Macc.11.29 contains the text of 11.30 after an inline '30'; there is no separate 11.30. 11.28 'ἔρρωσθε, εἴη ἂν' lacks the expected conditional εἰ."
+},
+"keyTerms": [
+{
+"lemma": "γερουσία",
+"gloss": "senate, council of elders"
+},
+{
+"lemma": "ἄδεια",
+"gloss": "immunity"
+},
+{
+"lemma": "Ξανθικός",
+"gloss": "Xanthicus"
+}
+]
+},
+{
+"id": "2Macc.11.31a",
+"ref": "2Macc.11.31",
+"end": "2Macc.11.33",
+"heb": "χρῆσθαι τοὺς Ἰουδαίους τοῖς ἑαυτῶν δαπανήμασιν καὶ νόμοις καθὰ καὶ τὸ πρότερον· καὶ οὐδεὶς αὐτῶν κατʼ οὐδένα τρόπον παρενοχληθήσεται περὶ τῶν ἠγνοημένων … πέπομφα δὲ καὶ τὸν Μενέλαον παρακαλέσοντα ὑμᾶς … ἔρρωσθε. ἔτους ἑκατοστοῦ τεσσερακοστοῦ ὀγδόου, Ξανθικοῦ πεντεκαιδεκάτῃ",
+"gloss": "that the Jews use their own foods and laws as also before, and none of them in any way shall be troubled concerning things done in ignorance. I have sent also Menelaus to encourage you. Farewell. In the year one hundred forty-eight, Xanthicus fifteenth",
+"claim": "The king's letter permits the Jews to use their own food and laws as before, promises that none will be troubled for things done in ignorance, says Menelaus is sent to reassure them, and is dated 15 Xanthicus, year 148.",
+"speaker": {
+"type": "human",
+"name": "Antiochus (letter)",
+"mediator": null
+},
+"addressee": "the senate of the Jews and the other Jews",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "letter body and closing",
+"criterion": "infinitive of grant, future passive promise, farewell and date"
+},
+"setting": "Same letter.",
+"metaCandidate": "Date 15 Xanthicus 148 SE (March 164 BCE)",
+"ambiguity": "δαπανήμασιν may mean 'foods' or 'expenses/means'.",
+"keyTerms": [
+{
+"lemma": "δαπάνημα",
+"gloss": "food, expense"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "ἀγνοέω",
+"gloss": "do in ignorance"
+}
+]
+},
+{
+"id": "2Macc.11.34a",
+"ref": "2Macc.11.34",
+"end": "2Macc.11.36",
+"heb": "Κόιντος Μέμμιος, Τίτος Μάνιος, πρεσβῦται Ῥωμαίων, τῷ δήμῳ τῶν Ἰουδαίων χαίρειν … ὑπὲρ ὧν Λυσίας ὁ συγγενὴς τοῦ βασιλέως συνεχώρησεν ὑμῖν, καὶ ἡμεῖς συνευδοκοῦμεν … ἃ δὲ ἔκρινεν προσανενηνέχθαι τῷ βασιλεῖ, πέμψατέ τινα παραχρῆμα ἐπισκεψάμενοι περὶ τούτων, ἵνʼ ἔχωμεν ὡς καθήκει ἡμῖν· ἡμεῖς γὰρ προσάγομεν πρὸς Ἀντιοχίαν",
+"gloss": "Quintus Memmius, Titus Manius, envoys of the Romans, to the people of the Jews, greeting. Concerning the things Lysias, the king's kinsman, granted you, we also consent. But the things he judged should be referred to the king, after examining them, send someone at once, so that we may present them as befits you; for we are proceeding to Antioch",
+"claim": "The narrator states that the Romans also wrote; the letter of the Roman envoys Quintus Memmius and Titus Manius to the Jewish people endorses Lysias' concessions and asks them to send someone quickly about matters referred to the king, so that the envoys may act appropriately, since they are going to Antioch.",
+"speaker": {
+"type": "human",
+"name": "Quintus Memmius and Titus Manius (letter)",
+"mediator": null
+},
+"addressee": "the people of the Jews",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "embedded letter",
+"criterion": "prescript naming senders 'πρεσβῦται Ῥωμαίων' and recipients with χαίρειν"
+},
+"setting": "Correspondence of year 148.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνʼ ἔχωμεν ὡς καθήκει ἡμῖν",
+"gloss": "so that we may have (it) as is fitting for us",
+"class": "purpose",
+"who": "the Roman envoys"
+}
+],
+"divergence": "11.36: ἔχωμεν … ἡμῖν (file) vs. ἐκθῶμεν … ὑμῖν in other witnesses (unverified).",
+"metaCandidate": "Roman legates in the East 164 BCE; names Q. Memmius and T. Manius unattested in Roman records (Polybius 31; Broughton, Magistrates)",
+"flag": {
+"reason": "The ἵνʼ at 11.36 is not listed in the markers file. 'ἵνʼ ἔχωμεν ὡς καθήκει ἡμῖν' reads oddly ('that we may have as befits us'); other texts read ἐκθῶμεν … ὑμῖν ('present as befits you'); text uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πρεσβύτης",
+"gloss": "envoy, elder"
+},
+{
+"lemma": "Ῥωμαῖος",
+"gloss": "Roman"
+},
+{
+"lemma": "συνευδοκέω",
+"gloss": "consent"
+}
+]
+},
+{
+"id": "2Macc.11.37a",
+"ref": "2Macc.11.37",
+"end": "2Macc.11.38",
+"heb": "διὸ σπεύσατε, καὶ πέμψατέ τινας, ὅπως καὶ ἡμεῖς ἐπιγνῶμεν ὁποίας ἐστὲ γνώμης … ὑγιαίνετε. ἔτους ἑκατοστοῦ τεσσερακοστοῦ ὀγδόου, Ξανθικοῦ πεντεκαιδεκάτῃ",
+"gloss": "Therefore hasten and send some, so that we also may know what your mind is. Farewell. In the year one hundred forty-eight, Xanthicus fifteenth",
+"claim": "The Roman envoys urge the Jews to send messengers quickly so that they may know the Jews' intention; the letter is dated 15 Xanthicus, year 148.",
+"speaker": {
+"type": "human",
+"name": "Quintus Memmius and Titus Manius (letter)",
+"mediator": null
+},
+"addressee": "the people of the Jews",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing",
+"criterion": "imperatives with ὅπως clause, farewell and date"
+},
+"setting": "Same letter.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως καὶ ἡμεῖς ἐπιγνῶμεν ὁποίας ἐστὲ γνώμης",
+"gloss": "so that we also may know of what mind you are",
+"class": "purpose",
+"who": "the Roman envoys"
+}
+],
+"metaCandidate": "Date identical to the royal letter (15 Xanthicus 148 SE); Roman diplomatic activity in Syria 164-162 BCE",
+"keyTerms": [
+{
+"lemma": "σπεύδω",
+"gloss": "hasten"
+},
+{
+"lemma": "γνώμη",
+"gloss": "mind, opinion"
+},
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be well"
+}
+]
+},
+{
+"id": "2Macc.12.1a",
+"ref": "2Macc.12.1",
+"end": "2Macc.12.2",
+"heb": "οἱ δὲ Ἰουδαῖοι περὶ τὴν γεωργίαν ἐγίνοντο … οὐκ εἴων αὐτοὺς εὐσταθεῖν καὶ τὰς ἡσυχίας ἄγειν",
+"gloss": "but the Jews were about farming … did not allow them to be settled and to keep quiet",
+"claim": "The narrator states that after the treaty Lysias returned to the king and the Jews turned to farming, but local commanders (Timothy, Apollonius son of Gennaeus, Hieronymus, Demophon, Nicanor the Cypriarch) would not let them live in peace.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea after the treaty with Lysias (2 Macc 11), in the reign of Antiochus V.",
+"metaCandidate": "Seleucid local administration under Antiochus V (Polybius); office of Cypriarch",
+"keyTerms": [
+{
+"lemma": "συνθήκη",
+"gloss": "treaty"
+},
+{
+"lemma": "γεωργία",
+"gloss": "farming"
+}
+]
+},
+{
+"id": "2Macc.12.3a",
+"ref": "2Macc.12.3",
+"end": "2Macc.12.4",
+"heb": "Ἰοπποῖται δὲ τηλικοῦτο συνετελέσαντο δυσσέβημα … ἀχθέντας αὐτους ἐβύθισαν ὄντας οὐκ ἔλαττον τῶν διακοσίων",
+"gloss": "the Joppites committed so great an impiety … having led them out they sank them, being not fewer than two hundred",
+"claim": "The narrator states that the people of Joppa, by a public decree, invited their Jewish residents with wives and children onto boats as if in friendship and drowned at least two hundred of them, calling the act an impiety.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the people of Joppa",
+"ref": "2Macc.12.3",
+"note": "their act is called τηλικοῦτο δυσσέβημα (so great an impiety)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Joppa, coastal city with a Jewish minority.",
+"metaCandidate": "Joppa (Jaffa) under Seleucid rule; civic decree (ψήφισμα) practice",
+"keyTerms": [
+{
+"lemma": "δυσσέβημα",
+"gloss": "impious deed"
+},
+{
+"lemma": "ψήφισμα",
+"gloss": "decree"
+}
+]
+},
+{
+"id": "2Macc.12.5a",
+"ref": "2Macc.12.5",
+"end": "2Macc.12.7",
+"heb": "ἐπικαλεσάμενος τὸν δίκαιον κριτὴν θεόν … τὸν μὲν λιμένα νύκτωρ ἐνέπρησεν καὶ τὰ σκάφη κατέφλεξεν",
+"gloss": "having called upon the righteous judge, God … he set fire to the harbour by night and burned up the boats",
+"claim": "The narrator states that Judas, learning of the cruelty, called on God the righteous judge, attacked the murderers by night, burned the harbour and boats, killed those who fled there, and withdrew intending to return and uproot the whole citizen body of Joppa.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the people of Joppa",
+"ref": "2Macc.12.6",
+"note": "called μιαιφόνους τῶν ἀδελφῶν (murderers of the brothers)"
+},
+{
+"evaluator": "narrator",
+"of": "the people of Joppa",
+"ref": "2Macc.12.5",
+"note": "their act called ὠμότητα (cruelty)"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Joppa harbour, night.",
+"links": [
+{
+"ref": "Ps.7.12",
+"type": "formula",
+"note": "God as righteous judge: τὸν δίκαιον κριτὴν θεόν; Ps 7.12 (MT) אֱלֹהִים שׁוֹפֵט צַדִּיק",
+"to": [
+"Ps.7.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κριτής",
+"gloss": "judge"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "μιαιφόνος",
+"gloss": "bloodstained"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.12.5a -> Ps.7.12: τὸν δίκαιον κριτὴν θεόν"
+]
+},
+{
+"id": "2Macc.12.8a",
+"ref": "2Macc.12.8",
+"end": "2Macc.12.9",
+"heb": "ὑφῆψεν τὸν λιμένα σὺν τῷ στόλῳ … ὥστε ἐπιφαίνεσθαι τὰς αὐγὰς τοῦ φέγγους εἰς τὰ Ἰεροσόλυμα, σταδίων ὄντων διακοσίων τεσσεράκοντα",
+"gloss": "he set fire to the harbour with the fleet, so that the gleams of the light appeared at Jerusalem, it being two hundred forty stadia",
+"claim": "The narrator states that Judas, learning that Jamnia planned the same against its Jews, burned Jamnia's harbour and fleet by night, so that the glow was seen in Jerusalem, 240 stadia away.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Jamnia (Yavneh) on the coastal plain.",
+"metaCandidate": "Jamnia/Yavneh-Yam harbour and its distance from Jerusalem",
+"keyTerms": [
+{
+"lemma": "λιμήν",
+"gloss": "harbour"
+},
+{
+"lemma": "στάδιον",
+"gloss": "stade"
+}
+]
+},
+{
+"id": "2Macc.12.10a",
+"ref": "2Macc.12.10",
+"end": "2Macc.12.12",
+"heb": "διὰ τὴν παρὰ τοῦ θεοῦ βοήθειαν εὐημερησάντων … ὑπεχώρησεν εἰρήνην ἄξειν πρὸς αὐτούς",
+"gloss": "on account of the help from God having prospered … he agreed to keep peace with them",
+"claim": "The narrator states that Arabs (at least 5,000 foot and 500 horse) attacked Judas's force on the march; Judas's men prevailed through God's help, and Judas granted the defeated nomads peace, judging them useful, and they returned to their tents.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "On the march toward Timothy, nine stadia from Jamnia.",
+"metaCandidate": "Nabataean or other Arab groups in Transjordan, 2nd c. BCE",
+"keyTerms": [
+{
+"lemma": "βοήθεια",
+"gloss": "help"
+},
+{
+"lemma": "νομάς",
+"gloss": "nomad"
+},
+{
+"lemma": "δεξιά",
+"gloss": "right hand, pledge"
+}
+]
+},
+{
+"id": "2Macc.12.13a",
+"ref": "2Macc.12.13",
+"end": "2Macc.12.16",
+"heb": "ἐπικαλεσάμενοι τὸν μέγαν τοῦ κόσμου δυνάστην, τὸν ἄτερ κριῶν καὶ μηχανῶν ὀργανικῶν κατακρημνίσαντα τὴν Ἰεριχὼ κατὰ τοὺς Ἰησοῦ χρόνους … τῇ τοῦ θεοῦ θελήσει ἀμυθήτους ἐποιήσαντο σφαγάς",
+"gloss": "having called upon the great sovereign of the world, who without rams and engines of war threw down Jericho in the times of Joshua … by the will of God they made unspeakable slaughters",
+"claim": "The narrator states that the walled city of Caspin, whose people trusted in their walls and blasphemed, was taken by Judas's men after they called on the great sovereign of the world who threw down Jericho in Joshua's time; by God's will they killed so many that a nearby lake two stadia wide appeared full of blood.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the inhabitants of Caspin",
+"ref": "2Macc.12.14",
+"note": "they reviled and blasphemed, saying ἃ μὴ θέμις (what is not lawful)"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Caspin (Kaspin), a fortified city of mixed peoples in Transjordan.",
+"links": [
+{
+"ref": "Josh.6.20",
+"type": "back_reference",
+"note": "names τὴν Ἰεριχὼ κατὰ τοὺς Ἰησοῦ χρόνους, the fall of Jericho's wall without siege engines (MT וַתִּפֹּל הַחוֹמָה)",
+"to": [
+"Josh.6.20a"
+]
+}
+],
+"metaCandidate": "Caspin/Chaspho (cf. 1 Macc 5.36), Hauran; identification uncertain",
+"keyTerms": [
+{
+"lemma": "δυνάστης",
+"gloss": "sovereign"
+},
+{
+"lemma": "βλασφημέω",
+"gloss": "blaspheme"
+},
+{
+"lemma": "θέλησις",
+"gloss": "will"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.12.13a -> Josh.6.20: τὴν Ἰεριχὼ κατὰ τοὺς Ἰησοῦ χρόνους"
+]
+},
+{
+"id": "2Macc.12.17a",
+"ref": "2Macc.12.17",
+"end": "2Macc.12.19",
+"heb": "σταδίους ἑπτακοσίους πεντήκοντα διήνυσαν εἰς τὸν Χάρακα καὶ πρὸς τοὺς λεγομένους Τουβεινοὺς Ἰουδαίους … ἀπώλεσαν καταλειφθέντας ἐν τῷ ὀχυρώματι, πλείους τῶν μυρίων ἀνδρῶν",
+"gloss": "seven hundred fifty stadia they went to the Charax and to the Jews called Toubianoi … they destroyed those left in the stronghold, more than ten thousand men",
+"claim": "The narrator states that Judas's force went 750 stadia to Charax and the Jews called Tubiani; Timothy had left, but Dositheus and Sosipater, Maccabeus's officers, destroyed his garrison of over ten thousand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Transjordan, the Tobiad region.",
+"metaCandidate": "Tobiads/Tubiani in Ammonitis (Iraq al-Amir, Zenon papyri)",
+"keyTerms": [
+{
+"lemma": "χάραξ",
+"gloss": "palisade, Charax"
+},
+{
+"lemma": "ὀχύρωμα",
+"gloss": "stronghold"
+}
+]
+},
+{
+"id": "2Macc.12.20a",
+"ref": "2Macc.12.20",
+"end": "2Macc.12.23",
+"heb": "φόβου τε ἐκ τῆς τοῦ τὰ πάντα ἐφορῶντος ἐπιφανίας γενομένης ἐπʼ αὐτούς … ἐποιεῖτο δὲ τὸν διωγμὸν εὐτονώτερον Ἰούδας, συνκεντῶν τοὺς ἀλιτηρίους, διέφθειρεν δὲ εἰς μυριάδας τρεῖς ἀνδρῶν",
+"gloss": "and fear from the manifestation of the one who oversees all things having come upon them … Judas made the pursuit more vigorously … he destroyed about thirty thousand men",
+"claim": "The narrator states that Timothy, with 120,000 foot and 2,500 horse, sent the women and baggage to Carnion; when Judas's first company appeared, terror arising from the manifestation of the all-seeing one fell on the enemy, who fled and wounded one another, and Judas killed about thirty thousand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Timothy's troops",
+"ref": "2Macc.12.23",
+"note": "called τοὺς ἀλιτηρίους (the accursed)"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Near Carnion (Karnaim), Transjordan.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐποιεῖτο δὲ τὸν διωγμὸν εὐτονώτερον",
+"note": "comparative: Judas pursued more vigorously (than ordinarily, implied); describes intensity, no thing set over another"
+},
+"metaCandidate": "Carnaim (Sheikh Saad?) and Seleucid army sizes",
+"flag": {
+"reason": "Army numbers (120,000 foot) are very large; reading certain but recorded as given. 12.20 'κατέστησεν αὐτοὺς ἐπὶ τῶν σπειρῶν' leaves the appointees unnamed."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "manifestation"
+},
+{
+"lemma": "ἐφοράω",
+"gloss": "oversee"
+}
+]
+},
+{
+"id": "2Macc.12.24a",
+"ref": "2Macc.12.24",
+"end": "2Macc.12.25",
+"heb": "ἠξίου μετὰ πολλῆς γοητίας ἐξαφεῖναι ὡς σῷον αὐτόν … ἀπέλυσαν αὐτὸν ἕνεκα τῆς τῶν ἀδελφῶν σωτηρίας",
+"gloss": "he asked with much trickery to release him as safe … they released him for the sake of the safety of the brothers",
+"claim": "The narrator states that Timothy, captured by Dositheus and Sosipater, deceitfully begged release, claiming he held parents and brothers of many Jews who would otherwise be disregarded; after he pledged to restore them unharmed, they let him go for their brothers' safety.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Timothy",
+"ref": "2Macc.12.24",
+"note": "his plea is made μετὰ πολλῆς γοητίας (with much trickery)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Battlefield near Carnion.",
+"flag": {
+"reason": "Syntax of 12.24 (διὰ τὸ πλειόνων μὲν γονεῖς, ὧν δὲ ἀδελφοὺς ἔχειν ... συμβήσεται) is elliptic; rendering of the hostage claim is approximate."
+},
+"keyTerms": [
+{
+"lemma": "γοητεία",
+"gloss": "trickery"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "safety"
+}
+]
+},
+{
+"id": "2Macc.12.26a",
+"ref": "2Macc.12.26",
+"end": "2Macc.12.28",
+"heb": "κατέσφαξεν μυριάδας σωμάτων δύο πεντακισχιλίους … ἐπικαλεσάμενοι δὲ τὸν δυνάστην τὸν μετὰ κράτους συντρίβοντα τὰς τῶν πολεμίων ὁλκάς",
+"gloss": "he slaughtered twenty-five thousand bodies … having called upon the sovereign who with might shatters the strengths of the enemies",
+"claim": "The narrator states that Judas went against Carnion and the Atergateion and killed 25,000, then took the fortified city of Ephron after calling on the sovereign who shatters the enemies' strength, killing 25,000 inside.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Carnion, the Atargatis shrine, Ephron in Transjordan.",
+"metaCandidate": "Temple of Atargatis at Carnaim; Ephron (cf. 1 Macc 5.46-51)",
+"keyTerms": [
+{
+"lemma": "δυνάστης",
+"gloss": "sovereign"
+},
+{
+"lemma": "κράτος",
+"gloss": "might"
+},
+{
+"lemma": "Ἀτεργάτιον",
+"gloss": "shrine of Atargatis"
+}
+]
+},
+{
+"id": "2Macc.12.29a",
+"ref": "2Macc.12.29",
+"end": "2Macc.12.31",
+"heb": "ἀπομαρτυρησάντων δὲ τῶν ἐκεῖ καθεστώτων Ἰουδαίων ἣν οἱ Σκυθοπολεῖται ἔσχον πρὸς αὐτοὺς εὔνοιαν … παρεγενήθησαν εἰς Ἰεροσόλυμα, τῆς τῶν ἑβδομάδων ἑορτῆς οὔσης ὑπογύου",
+"gloss": "the Jews settled there having testified to the goodwill the Scythopolitans had toward them … they came to Jerusalem, the feast of weeks being near",
+"claim": "The narrator states that at Scythopolis, 600 stadia from Jerusalem, the local Jews testified to the citizens' goodwill in hard times, so Judas's men thanked them, urged continued kindness, and went up to Jerusalem as the feast of weeks approached.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "the Jews of Scythopolis",
+"of": "the Scythopolitans",
+"ref": "2Macc.12.30",
+"note": "the local Jews testify to their εὔνοιαν and ἥμερον ἀπάντησιν (kindly treatment)"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Scythopolis (Beth-shean), before Shavuot.",
+"metaCandidate": "Scythopolis/Beth-shean (Tel Beth-Shean, Nysa-Scythopolis) and its distance from Jerusalem",
+"keyTerms": [
+{
+"lemma": "εὔνοια",
+"gloss": "goodwill"
+},
+{
+"lemma": "ἑβδομάς",
+"gloss": "week"
+}
+]
+},
+{
+"id": "2Macc.12.32a",
+"ref": "2Macc.12.32",
+"end": "2Macc.12.35",
+"heb": "Μετὰ δὲ τὴν λεγομένην πεντηκοστὴν ὥρμησαν ἐπὶ Γοργίαν τὸν τῆς Ἰδουμαίας στρατηγόν … βουλομένου τὸν κατάρατον λαβεῖν ζωγρείαν … διέφυγεν Γοργίας εἰς Μαρισά",
+"gloss": "after the so-called Pentecost they set out against Gorgias the commander of Idumea … wishing to take the accursed one alive … Gorgias escaped to Marisa",
+"claim": "The narrator states that after Pentecost Judas's men marched against Gorgias, commander of Idumea (3,000 foot, 400 horse); a few Jews fell; Dositheus, a horseman of Bacenor's men, seized Gorgias to take him alive, but a Thracian horseman cut off his arm and Gorgias escaped to Marisa.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Gorgias",
+"ref": "2Macc.12.35",
+"note": "called τὸν κατάρατον (the accursed)"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Idumea, after Pentecost.",
+"metaCandidate": "Marisa (Tel Maresha) and Idumean administration; Thracian mercenaries",
+"keyTerms": [
+{
+"lemma": "πεντηκοστή",
+"gloss": "Pentecost"
+},
+{
+"lemma": "κατάρατος",
+"gloss": "accursed"
+}
+]
+},
+{
+"id": "2Macc.12.36a",
+"ref": "2Macc.12.36",
+"end": "2Macc.12.37",
+"heb": "ἐπικαλεσάμενος Ἰούδας τὸν κύριον σύμμαχον φανῆναι καὶ προοδηγὸν φανῆναι τοῦ πολέμου … καταρξάμενος τῇ πατρίῳ φωνῇ τὴν μεθʼ ὕμνων κραυγήν",
+"gloss": "Judas having called upon the Lord to appear as ally and leader of the battle … having begun in the ancestral tongue the shout with hymns",
+"claim": "The narrator states that when Esdris's men were exhausted, Judas called on the Lord to appear as their ally and leader in the war, raised the battle cry with hymns in the ancestral language, and routed Gorgias's men by a sudden charge.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Battle with Gorgias in Idumea.",
+"ambiguity": "Who Esdris is (Jewish commander or other) the text does not say.",
+"keyTerms": [
+{
+"lemma": "σύμμαχος",
+"gloss": "ally"
+},
+{
+"lemma": "πάτριος",
+"gloss": "ancestral"
+},
+{
+"lemma": "ὕμνος",
+"gloss": "hymn"
+}
+]
+},
+{
+"id": "2Macc.12.38a",
+"ref": "2Macc.12.38",
+"end": "2Macc.12.38",
+"heb": "κατὰ τὸν ἐθισμὸν ἁγνισθέντες αὐτόθι τὸ σάββατον διῆγεν",
+"gloss": "having been purified according to the custom, they kept the sabbath there",
+"claim": "The narrator states that Judas brought the army to the city of Adullam and, as the seventh day came, they purified themselves according to custom and kept the sabbath there.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Adullam, at the week's end.",
+"metaCandidate": "Adullam (Khirbet esh-Sheikh Madhkur)",
+"keyTerms": [
+{
+"lemma": "ἁγνίζω",
+"gloss": "purify"
+},
+{
+"lemma": "σάββατον",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "2Macc.12.39a",
+"ref": "2Macc.12.39",
+"end": "2Macc.12.40",
+"heb": "εὗρον δὲ ἑκάστου τῶν τεθνηκότων ὑπὸ τοὺς χιτῶνας ἱερώματα τῶν ἀπὸ Ἰαμνίας εἰδώλων … ἀφʼ ὧν ὁ νόμος ἀπήργει τοὺς Ἰουδαίους … τοῖς δὲ πᾶσι σαφὲς ἐγένετο διὰ τήνδε τὴν αἰτίαν τούσδε πεπτωκέναι",
+"gloss": "they found under the tunics of each of the dead sacred objects of the idols from Jamnia … from which the law kept the Jews away … to all it became clear that for this cause these had fallen",
+"claim": "The narrator states that when Judas's men went to bring back the bodies of the fallen for burial in their ancestral tombs, they found under each one's tunic amulets of the idols of Jamnia, which the law forbids to Jews, and it became clear to all that this was why they had fallen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the fallen Jewish soldiers",
+"ref": "2Macc.12.40",
+"note": "they wore idol amulets forbidden by the law; their death attributed to this"
+}
+],
+"subject": [
+"law",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "The day after the sabbath, the battlefield in Idumea.",
+"metaCandidate": "Amulets/votives of Jamnia cults",
+"ambiguity": "The text cites 'the law' without naming the statute.",
+"keyTerms": [
+{
+"lemma": "ἱέρωμα",
+"gloss": "sacred object, amulet"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+}
+]
+},
+{
+"id": "2Macc.12.41a",
+"ref": "2Macc.12.41",
+"end": "2Macc.12.42",
+"heb": "τοῦ δικαιοκρίτου κυρίου τοῦ τὰ κεκρυμμένα φανερὰ ποιοῦντος … ἀξιώσαντες τὸ γεγονὸς ἁμάρτημα τελείως ἐξαλειφθῆναι … ὁ δὲ γενναῖος Ἰούδας παρεκάλεσε τὸ πλῆθος συντηρεῖν αὑτοὺς ἀναμαρτήτους εἶναι",
+"gloss": "of the righteous-judging Lord who makes hidden things manifest … asking that the sin that had occurred be wholly blotted out … the noble Judas exhorted the people to keep themselves sinless",
+"claim": "The narrator states that all blessed the ways of the Lord, the righteous judge who makes hidden things manifest, and turned to supplication asking that the sin be wholly blotted out; Judas exhorted the people to keep themselves free of sin, having seen what happened because of the sin of the fallen.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas",
+"ref": "2Macc.12.42",
+"note": "called ὁ γενναῖος (the noble)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "The army after discovering the amulets.",
+"keyTerms": [
+{
+"lemma": "δικαιοκρίτης",
+"gloss": "righteous judge"
+},
+{
+"lemma": "ἁμάρτημα",
+"gloss": "sin"
+},
+{
+"lemma": "ἐξαλείφω",
+"gloss": "blot out"
+}
+]
+},
+{
+"id": "2Macc.12.43a",
+"ref": "2Macc.12.43",
+"end": "2Macc.12.45",
+"heb": "ἀπέστειλεν εἰς Ἰεροσόλυμα προσαγαγεῖν περὶ ἁμαρτίας θυσίαν, πάνυ καλῶς καὶ ἀστείως πράττων, ὑπὲρ ἀναστάσεως ἀναλογιζόμενος … εἰ μὴ γὰρ τοὺς προπεπτωκότας ἀναστῆναι προσεδόκα, περισσὸν καὶ ληρῶδες ὑπὲρ νεκρῶν εὔχεσθαι … ὅθεν περὶ τῶν τεθνηκότων τὸν ἐξιλασμὸν ἐποιήσατο, τῆς ἁμαρτίας ἀπολυθῆναι",
+"gloss": "he sent to Jerusalem to offer a sacrifice for sin, acting very well and honourably, taking account of the resurrection … for if he had not expected the fallen to rise, it would be superfluous and foolish to pray for the dead … therefore he made the atonement for the dead, to be released from the sin",
+"claim": "The narrator states that Judas collected two thousand drachmas from the men and sent them to Jerusalem for a sin offering, and approves the act as fine and honourable because Judas reckoned with the resurrection: praying for the dead would be pointless unless they would rise, and a splendid reward is laid up for those who fall asleep in piety; so he made atonement for the dead that they be released from their sin.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas",
+"ref": "2Macc.12.43",
+"note": "his act is πάνυ καλῶς καὶ ἀστείως (very well and honourably); ὁσία καὶ εὐσεβὴς ἡ ἐπίνοια (a holy and pious thought)"
+}
+],
+"subject": [
+"reality",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "narrative with narratorial comment",
+"criterion": "aorist narrative followed by explanatory γάρ clause and evaluative nominal sentence"
+},
+"setting": "Jerusalem temple sacrifice ordered from the field.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τῆς ἁμαρτίας ἀπολυθῆναι",
+"gloss": "to be released from the sin",
+"class": "purpose",
+"who": "Judas (atonement for the dead)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "κάλλιστον ἀποκείμενον εὐχαριστήριον",
+"note": "superlative: the reward laid up for those who die in piety is called most beautiful"
+},
+"flag": {
+"reason": "12.44-45 syntax (εἰ μὴ γάρ ... εἴτε ἐμβλέπων ...) is anacoluthic; the relation of the εἴτε clause is uncertain. 12.45 infinitive ἀπολυθῆναι read as purpose."
+},
+"keyTerms": [
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+},
+{
+"lemma": "ἐξιλασμός",
+"gloss": "atonement"
+},
+{
+"lemma": "εὐχαριστήριον",
+"gloss": "reward, thank-gift"
+}
+]
+},
+{
+"id": "2Macc.13.1a",
+"ref": "2Macc.13.1",
+"end": "2Macc.13.2",
+"heb": "Τῷ δὲ ἐνάτῳ καὶ τεσσερακοστῷ καὶ ἑκατοστῷ ἔτει προσέπεσεν τοῖς περὶ τὸν Ἰούδαν Ἀντίοχον τὸν Εὐπάτορα παραγενέσθαι σὺν πλήθεσιν ἐπὶ τὴν Ἰουδαίαν … πεζῶν μυριάδας ἕνδεκα καὶ ἱππέων πεντακισχιλίους τριακοσίους καὶ ἐλεφάντας εἴκοσι δύο, ἅρματα δὲ δρεπανηφόρα τριακόσια",
+"gloss": "in the hundred and forty-ninth year it was reported to Judas's men that Antiochus Eupator was coming with multitudes against Judea … of foot eleven myriads … scythe-bearing chariots three hundred",
+"claim": "The narrator states that in year 149 news came that Antiochus Eupator with Lysias, his guardian and chief minister, was invading Judea, each with a Greek force of 110,000 foot, 5,300 horse, 22 elephants and 300 scythed chariots.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Year 149 of the Seleucid era.",
+"metaCandidate": "Seleucid era 149 (c. 164/163 BCE); campaign of Antiochus V and Lysias (cf. 1 Macc 6; Josephus Ant. 12.9)",
+"keyTerms": [
+{
+"lemma": "ἔτος",
+"gloss": "year"
+},
+{
+"lemma": "ἐπίτροπος",
+"gloss": "guardian"
+}
+]
+},
+{
+"id": "2Macc.13.3a",
+"ref": "2Macc.13.3",
+"end": "2Macc.13.4",
+"heb": "παρεκάλει μετὰ πολλῆς εἰρωνίας τὸν Ἀντίοχον, οὐκ ἐπὶ σωτηρίας τῆς πατρίδος, οἰόμενος δὲ ἐπὶ τῆς ἀρχῆς κατασταθήσεσθαι … ὁ δὲ βασιλεὺς τῶν βασιλέων ἐξήγειρεν τὸν θυμὸν τοῦ Ἀντιόχου ἐπὶ τὸν ἀλιτήριον",
+"gloss": "he urged Antiochus with much dissembling, not for the safety of the fatherland but thinking he would be established in office … but the King of kings stirred up the anger of Antiochus against the wretch",
+"claim": "The narrator states that Menelaus joined the king and urged him on hypocritically, seeking his own office rather than his country's safety, but the King of kings roused Antiochus's anger against him; when Lysias showed him to be the cause of all the evils, the king ordered him taken to Beroea and executed by the local custom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Menelaus",
+"ref": "2Macc.13.3",
+"note": "acts μετὰ πολλῆς εἰρωνίας, οὐκ ἐπὶ σωτηρίας τῆς πατρίδος"
+},
+{
+"evaluator": "narrator; Lysias",
+"of": "Menelaus",
+"ref": "2Macc.13.4",
+"note": "called τὸν ἀλιτήριον; Lysias declares him αἴτιον τῶν κακῶν"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Seleucid court on campaign; Beroea (Aleppo).",
+"priority": {
+"kind": "ranking",
+"heb": "ὁ βασιλεὺς τῶν βασιλέων",
+"note": "God is called King of kings, set over the earthly king Antiochus whose anger he directs"
+},
+"keyTerms": [
+{
+"lemma": "βασιλεὺς τῶν βασιλέων",
+"gloss": "King of kings"
+},
+{
+"lemma": "εἰρωνεία",
+"gloss": "dissembling"
+},
+{
+"lemma": "ἀλιτήριος",
+"gloss": "wretch, sinner"
+}
+],
+"_mechanical_candidates": [
+"priority_heb_not_in_range: 2Macc.13.3a: ὁ βασιλεὺς τῶν βασιλέων"
+]
+},
+{
+"id": "2Macc.13.5a",
+"ref": "2Macc.13.5",
+"end": "2Macc.13.8",
+"heb": "πύργος πεντήκοντα πήχεων πλήρης σποδοῦ … τοιούτῳ μόρῳ τὸν παράνομον συνέβη θανεῖν, μηδὲ τῆς γῆς τυγχάνοντα Μενέλαον … πάνυ δικαίως· ἐπεὶ γὰρ συνετελέσατο πολλὰ περὶ τὸν βωμὸν ἁμαρτήματα, οὗ τὸ πῦρ ἁγνὸν ἦν καὶ ἡ σποδός, ἐν σποδῷ τὸν θάνατον ἐκομίσατο",
+"gloss": "a tower of fifty cubits full of ash … by such a fate it befell the lawless one to die, Menelaus, not even obtaining earth … very justly; for since he had committed many sins around the altar, whose fire and ash were holy, in ash he received his death",
+"claim": "The narrator states that at Beroea there is a fifty-cubit tower full of ash with a device for pushing down those guilty of sacrilege or outstanding crimes, that Menelaus died there without burial, and that this was entirely just, since he who sinned against the altar of pure fire and ash met death in ash.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Menelaus",
+"ref": "2Macc.13.7",
+"note": "called τὸν παράνομον; his death πάνυ δικαίως (wholly just)"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with aetiological description and narratorial verdict",
+"criterion": "present-tense description (ἔστιν) of a local custom, then aorist report and verdict πάνυ δικαίως with γάρ clause"
+},
+"setting": "Beroea, Syria.",
+"priority": {
+"kind": "ranking",
+"heb": "τινων ἄλλων κακῶν ὑπεροχὴν πεποιημένον",
+"note": "those who have committed an excess (pre-eminence) of other crimes are named with the sacrilegious as liable to the tower"
+},
+"metaCandidate": "Persian/Seleucid ash-tower execution (cf. Ctesias, Valerius Maximus); Beroea (Aleppo)",
+"keyTerms": [
+{
+"lemma": "σποδός",
+"gloss": "ash"
+},
+{
+"lemma": "παράνομος",
+"gloss": "lawless"
+},
+{
+"lemma": "ἱεροσυλία",
+"gloss": "sacrilege"
+}
+]
+},
+{
+"id": "2Macc.13.9a",
+"ref": "2Macc.13.9",
+"end": "2Macc.13.12",
+"heb": "τὰ χείριστα τῶν ἐπὶ τοῦ πατρὸς αὐτοῦ γεγονότων ἐνδειξόμενος τοῖς Ἰουδαίοις … παρήγγειλεν τῷ πλήθει δι᾿ ἡμέρας καὶ νυκτὸς ἐπικαλέσασθαι τὸν κύριον, εἴ ποτε καὶ ἄλλοτε, καὶ νῦν ἐπιβοηθεῖυ … τοῖς τοῦ νόμου καὶ πατρίδος καὶ ἱεροῦ ἁγίου στερεῖσθαι μέλλουσιν",
+"gloss": "intending to show the Jews the worst of the things done under his father … he commanded the people day and night to call upon the Lord, if ever before, now also to help … those about to be deprived of the law and fatherland and holy temple",
+"claim": "The narrator states that the king came with barbarous intentions to do worse to the Jews than his father; Judas ordered the people to call on the Lord day and night to help those about to lose law, country and holy temple, and after three days of weeping, fasting and prostration to the merciful Lord he told them to stand ready.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "Judas (reported)",
+"of": "the gentiles",
+"ref": "2Macc.13.11",
+"note": "called τοῖς δυσφήμοις ἔθνεσιν (blasphemous nations)"
+}
+],
+"subject": [
+"humanity",
+"god_nature",
+"law"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea before the royal invasion.",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ χείριστα τῶν ἐπὶ τοῦ πατρὸς αὐτοῦ γεγονότων",
+"note": "superlative: the king intends the worst of what happened under his father"
+},
+"flag": {
+"reason": "OCR fault: 13.10 ends 'ἐπιβοηθεῖυ' (for ἐπιβοηθεῖν); excerpt copied as printed."
+},
+"keyTerms": [
+{
+"lemma": "ἐπικαλέω",
+"gloss": "call upon"
+},
+{
+"lemma": "ἐλεήμων",
+"gloss": "merciful"
+},
+{
+"lemma": "νηστεία",
+"gloss": "fasting"
+}
+]
+},
+{
+"id": "2Macc.13.13a",
+"ref": "2Macc.13.13",
+"end": "2Macc.13.14",
+"heb": "ἐξελθόντας κρῖναι τὰ πράγματα τῇ τοῦ θεοῦ βοηθείᾳ … δοὺς δὲ τὴν ἐπιτροπὴν τῷ κυρίῳ τοῦ κόσμου, παρακαλέσας τοὺς σὺν αὐτῷ γενναίως ἀγωνίσασθαι μέχρι θανάτου περὶ νόμων, ἱεροῦ, πόλεως, πατρίδος, πολιτίας",
+"gloss": "going out to decide the matter by the help of God … having given the decision to the Lord of the world, having exhorted those with him to contend nobly to death for laws, temple, city, fatherland, constitution",
+"claim": "The narrator states that Judas, consulting privately with the elders, resolved to march out and decide the matter by God's help before the king could take the city, committed the outcome to the Lord of the world, urged his men to fight nobly to death for laws, temple, city, country and constitution, and camped near Modein.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea; Modein.",
+"metaCandidate": "Modein (Mod'in) location",
+"keyTerms": [
+{
+"lemma": "ἐπιτροπή",
+"gloss": "commission, decision"
+},
+{
+"lemma": "πολιτεία",
+"gloss": "constitution, citizenship"
+}
+]
+},
+{
+"id": "2Macc.13.15a",
+"ref": "2Macc.13.15",
+"end": "2Macc.13.17",
+"heb": "ἀναδοὺς δὲ τοῖς περὶ αὐτὸν σύνθημα ΘΕΟΥ ΝΙΚΗΝ … μετὰ νεανίσκων ἀρίστων κεκριμένων ἐπιβαλὼν νύκτωρ ἐπὶ τὴν βασιλικὴν αὐλήν, τὴν παρεμβολὴν ἀνεῖλεν εἰς ἄνδρας δισχιλίους … διὰ τὴν ἐπαρήγουσαν αὐτῷ τοῦ κυρίου σκέπην",
+"gloss": "having given to those around him the watchword GOD'S VICTORY … with the best picked young men, attacking at night the royal quarters, he slew of the camp about two thousand men … on account of the protection of the Lord that aided him",
+"claim": "The narrator states that Judas gave the watchword 'God's victory', attacked the royal camp by night with picked young men, killed about two thousand and the leading elephant with its rider, filled the camp with terror and withdrew at dawn successfully, through the Lord's protection.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Royal camp near Modein, night to dawn.",
+"priority": {
+"kind": "ranking",
+"heb": "μετὰ νεανίσκων ἀρίστων κεκριμένων",
+"note": "superlative: the young men chosen are the best"
+},
+"flag": {
+"reason": "13.15 'τὸν πρωτεύοντα τῶν ἐλεφάντων σὺν τῷ κατʼ οἰκίαν ὄντι συνέθηκεν' is obscure (συνέθηκεν, κατʼ οἰκίαν); 'killed the lead elephant with its rider' is a conjectural reading."
+},
+"keyTerms": [
+{
+"lemma": "σύνθημα",
+"gloss": "watchword"
+},
+{
+"lemma": "νίκη",
+"gloss": "victory"
+},
+{
+"lemma": "σκέπη",
+"gloss": "shelter, protection"
+}
+]
+},
+{
+"id": "2Macc.13.18a",
+"ref": "2Macc.13.18",
+"end": "2Macc.13.22",
+"heb": "προσῆγεν, ἐτροποῦτο, προσενέκρουσεν, ἠλαττονοῦτο … προσήγγειλεν δὲ τὰ μυστήρια τοῖς πολεμίοις Ῥόδοκος ἐκ τῆς Ἰουδαικῆς τάξεως … δεξιὰν ἔδωκεν, ἔλαβεν, ἀπῄει",
+"gloss": "he advanced, was turned back, attacked, was worsted … Rhodocus from the Jewish ranks reported the secrets to the enemies … he gave a pledge, took one, departed",
+"claim": "The narrator states that the king, having tasted Jewish daring, tried the strongholds by stratagem, attacked Bethsura and was repulsed; Judas supplied the garrison; Rhodocus of the Jewish ranks betrayed secrets and was found and imprisoned; the king negotiated with Bethsura, exchanged pledges and withdrew.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative, asyndetic",
+"criterion": "short asyndetic verb series (προσῆγεν, ἐτροποῦτο, προσενέκρουσεν, ἠλαττονοῦτο)"
+},
+"setting": "Bethsura (Beth-zur).",
+"metaCandidate": "Beth-zur fortress (Khirbet et-Tubeiqa excavations)",
+"keyTerms": [
+{
+"lemma": "φρούριον",
+"gloss": "fortress"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "secret"
+}
+]
+},
+{
+"id": "2Macc.13.23a",
+"ref": "2Macc.13.23",
+"end": "2Macc.13.26",
+"heb": "μετέλαβεν ἀπονενοῆσθαι τὸν Φίλιππον ἐν Ἀντιοχίᾳ τὸν ἀπολελιμμένον ἐπὶ τῶν πραγμάτων … ὤμοσεν ἐπὶ πᾶσι τοῖς δικαίοις, συνελύθη καὶ θυσίαν προσήγαγεν, ἐτίμησεν τὸν νεὼ καὶ τὸν τόπον … οὕτω τὰ τῆς ἐφόδου τοῦ βασιλέως καὶ τῆς ἀναζυγῆς ἐχώρησεν",
+"gloss": "he learned that Philip, left in charge of affairs in Antioch, had gone mad … he swore to all the just terms, was reconciled, and offered sacrifice, honoured the temple and the place … thus went the matters of the king's invasion and withdrawal",
+"claim": "The narrator states that the king, defeated by Judas and learning that Philip had rebelled in Antioch, yielded to the Jews, swore to all just terms, offered sacrifice and honoured the temple, received Maccabeus, appointed Hegemonides governor from Ptolemais to the Gerrenians, and when Ptolemais resented the treaty Lysias defended it publicly and returned to Antioch; so ended the invasion.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Philip",
+"ref": "2Macc.13.23",
+"note": "said to have ἀπονενοῆσθαι (gone mad, revolted)"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea, Ptolemais, Antioch.",
+"metaCandidate": "Philip's revolt in Antioch (1 Macc 6.55-63; Josephus); Ptolemais (Akko)",
+"flag": {
+"reason": "13.24 'ἀπὸ Πτολεμαίδος ἕως τῶν Γεννήρων' (Gerrenians) place name uncertain; 13.23 ἀπονενοῆσθαι rendered 'gone mad/desperate'."
+},
+"keyTerms": [
+{
+"lemma": "ὄμνυμι",
+"gloss": "swear"
+},
+{
+"lemma": "νεώς",
+"gloss": "temple"
+},
+{
+"lemma": "συνθήκη",
+"gloss": "treaty"
+}
+]
+},
+{
+"id": "2Macc.14.1a",
+"ref": "2Macc.14.1",
+"end": "2Macc.14.2",
+"heb": "Μετὰ δὲ τριετῆ χρόνον προσέπεσεν τοῖς π ερὶ τὸν Ἰούδαν … Δημήτριον τὸν τοῦ Σελεύκου διὰ τοῦ κατὰ Τρίπολιν λιμένος εἰσπλεύσαντα μετὰ πλήθους ἰσχυροῦ καὶ στόλου … κεκρατηκέναι τῆς χώρας, ἐπανελόμενον Ἀντίοχον καὶ τὸν τούτου ἐπίτροπον Λυσίαν",
+"gloss": "after a period of three years it was reported to Judas's men … that Demetrius son of Seleucus, having sailed in through the harbour at Tripolis with a strong force and fleet, had seized the country, having done away with Antiochus and his guardian Lysias",
+"claim": "The narrator states that three years later Judas's men learned that Demetrius son of Seleucus had landed at Tripolis with a strong army and fleet, taken the country and killed Antiochus and his guardian Lysias.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "c. three years after 13.1; Syria.",
+"metaCandidate": "Demetrius I Soter's escape from Rome and accession (Polybius 31.11-15); Tripolis",
+"flag": {
+"reason": "OCR fault: 14.1 'π ερὶ' split word; excerpt avoids it but reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "Δημήτριος",
+"gloss": "Demetrius"
+},
+{
+"lemma": "ἐπίτροπος",
+"gloss": "guardian"
+}
+]
+},
+{
+"id": "2Macc.14.3a",
+"ref": "2Macc.14.3",
+"end": "2Macc.14.4",
+"heb": "Ἄλκιμος δέ τις προγεγονὼς ἀρχιερεύς, ἑκουσίως δὲ μεμολυσμένος ἐν τοῖς τῆς ἀμιξίας χρόνοις … ἦλθεν πρὸς τὸν βασιλέα Δημήτριον ὡς πρώτῳ καὶ ἑκατοστῷ καὶ πεντηκοστῷ ἔτει",
+"gloss": "a certain Alcimus, formerly high priest, but having willingly defiled himself in the times of separation … came to king Demetrius about the hundred and fifty-first year",
+"claim": "The narrator states that Alcimus, a former high priest who had willingly defiled himself in the time of separation and saw no safety or access to the altar for himself, came to Demetrius in year 151 bringing a gold crown, a palm and temple olive branches, and kept quiet that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Alcimus",
+"ref": "2Macc.14.3",
+"note": "ἑκουσίως μεμολυσμένος (willingly defiled)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Year 151 of the Seleucid era, court of Demetrius.",
+"metaCandidate": "Alcimus high priest (1 Macc 7; Josephus Ant. 12.385-413); Seleucid year 151 (c. 161 BCE)",
+"ambiguity": "'Times of separation' (ἀμιξίας) is not further defined in the passage.",
+"keyTerms": [
+{
+"lemma": "ἀρχιερεύς",
+"gloss": "high priest"
+},
+{
+"lemma": "μολύνω",
+"gloss": "defile"
+},
+{
+"lemma": "ἀμιξία",
+"gloss": "separation"
+}
+]
+},
+{
+"id": "2Macc.14.5a",
+"ref": "2Macc.14.5",
+"end": "2Macc.14.10",
+"heb": "Οἱ λεγόμενοι τῶν Ἰουδαίων Ἁσιδαῖοι, ὧν ἀφηγεῖται Ἰούδας ὁ Μακκαβαῖος, πολεμοτροφοῦσιν καὶ στασιάζουσιν, οὐκ ἐῶντες τὴν βασιλείαν εὐσταθείας τυχεῖν … πρῶτον μὲν ὑπὲρ τῶν ἀνηκόντων τῷ βασιλεῖ γνησίως φρονῶν, δεύτερον δὲ καὶ τῶν ἰδίων πολιτῶν στοχασάμενος … ἄχρι γὰρ Ἰούδας περίεστιν, ἀδύνατον εἰρήνης τυχεῖν τὰ πράγματα",
+"gloss": "Those of the Jews called Hasidaeans, whom Judas Maccabeus leads, keep up war and are seditious, not letting the kingdom find stability … first caring genuinely for the king's interests, and second also having regard to my own fellow citizens … for as long as Judas survives it is impossible for affairs to obtain peace",
+"claim": "Alcimus tells Demetrius in council that the Hasidaeans led by Judas keep war and sedition alive, that he himself, deprived of his ancestral glory, the high priesthood, has come out of concern first for the king and second for his people, and asks the king to act, since there can be no peace while Judas lives.",
+"speaker": {
+"type": "human",
+"name": "Alcimus",
+"mediator": null
+},
+"addressee": "King Demetrius I and his council",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Alcimus",
+"ref": "2Macc.14.5",
+"note": "he takes καιρὸν τῆς ἰδίας ἀνοίας συνεργόν (an occasion furthering his own folly)"
+},
+{
+"evaluator": "Alcimus",
+"of": "the Hasidaeans and Judas",
+"ref": "2Macc.14.6",
+"note": "accused of war-making and sedition"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by πρὸς ταῦτα ἔφη, first-person verbs (ἐλήλυθα)"
+},
+"setting": "Council of Demetrius.",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτον μὲν ὑπὲρ τῶν ἀνηκόντων τῷ βασιλεῖ … δεύτερον δὲ καὶ τῶν ἰδίων πολιτῶν",
+"note": "Alcimus ranks the king's interests first and his fellow citizens second"
+},
+"metaCandidate": "Hasidaeans (cf. 1 Macc 2.42; 7.13)",
+"keyTerms": [
+{
+"lemma": "Ἁσιδαῖοι",
+"gloss": "Hasidaeans"
+},
+{
+"lemma": "ἀρχιερωσύνη",
+"gloss": "high priesthood"
+},
+{
+"lemma": "στασιάζω",
+"gloss": "rebel"
+}
+]
+},
+{
+"id": "2Macc.14.11a",
+"ref": "2Macc.14.11",
+"end": "2Macc.14.14",
+"heb": "προχειρισάμενος δὲ εὐθέως τὸν Νικάνορα τὸν γενόμενον ἐλεφαντάρχην, καὶ στρατηγὸν ἀναδείξας τῆς Ἰουδαίας, ἐξαπέστειλεν … αὐτὸν μὲν τὸν Ἰουδὰ ἐπανελέσθαι, τοὺς δὲ σὺν αὐτῷ σκορπίσαι, καταστῆσαι δὲ Ἄλκιμον ἀρχιερέα τοῦ μεγίστου ἱεροῦ",
+"gloss": "having appointed at once Nicanor, who had been master of the elephants, and having proclaimed him commander of Judea, he sent him out … to do away with Judas himself, to scatter those with him, and to install Alcimus as high priest of the greatest temple",
+"claim": "The narrator states that the king's other friends, hostile to Judas, inflamed Demetrius, who sent Nicanor, former master of elephants, as governor of Judea with letters to kill Judas, scatter his followers and install Alcimus as high priest of the greatest temple; gentiles who had fled Judas joined Nicanor in flocks, expecting Jewish misfortune to be their gain.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the king's friends",
+"ref": "2Macc.14.11",
+"note": "δυσμενῶς ἔχοντες (hostile) toward Judas"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Antioch; Judea.",
+"priority": {
+"kind": "ranking",
+"heb": "τοῦ μεγίστου ἱεροῦ",
+"note": "superlative: the Jerusalem temple is called the greatest temple"
+},
+"metaCandidate": "Nicanor's appointment (1 Macc 7.26; Josephus)",
+"keyTerms": [
+{
+"lemma": "στρατηγός",
+"gloss": "commander"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+}
+]
+},
+{
+"id": "2Macc.14.15a",
+"ref": "2Macc.14.15",
+"end": "2Macc.14.17",
+"heb": "καταπασάμενοι γῆν ἐλιτάνευσαν τὸν ἄχρι αἰῶνος συστήσαντα τὸν αὑτοῦ λαόν, ἀεὶ δὲ μετʼ ἐπιφανείας ἀντιλαμβανόμενον τῆς ἑαυτοῦ μερίδος … Σίμων δὲ ὁ ἀδελφὸς Ἰούδα συμβεβληκὼς ἦν τῷ Νικάνορι, βραδέως δέ, διὰ τὴν ἐφνίδιον τῶν ἀντιπάλων ἀφασίαν ἐπταικώς",
+"gloss": "having sprinkled earth on themselves they prayed to the one who established his own people forever and always with manifestation helps his own portion … Simon the brother of Judas had engaged Nicanor, but slowly, having been checked through the sudden dismay of the opponents",
+"claim": "The narrator states that the Jews, hearing of Nicanor's advance, put earth on their heads and prayed to the one who established his people forever and always aids his portion with manifestations; at their leader's command they moved to the village of Lessau, where Simon, Judas's brother, engaged Nicanor and suffered a check.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea; village of Lessau.",
+"flag": {
+"reason": "14.16 subject and object unclear (who 'joined them at Lessau'); 14.17 'ἀφασίαν' ('speechlessness, dismay') of the opponents is difficult and may be corrupt; reading uncertain."
+},
+"keyTerms": [
+{
+"lemma": "μερίς",
+"gloss": "portion"
+},
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "manifestation"
+},
+{
+"lemma": "λιτανεύω",
+"gloss": "pray"
+}
+]
+},
+{
+"id": "2Macc.14.18a",
+"ref": "2Macc.14.18",
+"end": "2Macc.14.22",
+"heb": "ὑπευλαβεῖτο τὴν κρίσιν δι᾿ αἱμάτων ποιήσασθαι … ἐπένευσαν ταῖς συνθήκαις … μή ποτε ἐκ τῶν πολεμίων ἐφνιδίως κακουργία γένηται",
+"gloss": "he was cautious about making the decision through bloodshed … they agreed to the treaty … lest some treachery should suddenly occur from the enemies",
+"claim": "The narrator states that Nicanor, hearing of the courage of Judas's men, shrank from a decision by bloodshed and sent Posidonius, Theodotus and Mattathias to exchange pledges; after deliberation the people agreed to the treaty, a meeting was arranged with seats set out, and Judas posted armed men against treachery before they held a fitting conference.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "Nicanor (reported)",
+"of": "Judas's men",
+"ref": "2Macc.14.18",
+"note": "Nicanor hears of their ἀνδραγαθίαν and εὐψυχίαν (bravery, courage)"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Judea, negotiations with Nicanor.",
+"purposes": [
+{
+"marker": "other",
+"heb": "μή ποτε ἐκ τῶν πολεμίων ἐφνιδίως κακουργία γένηται",
+"gloss": "lest treachery suddenly occur from the enemies",
+"class": "negative_purpose",
+"who": "Judas"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀνδραγαθία",
+"gloss": "bravery"
+},
+{
+"lemma": "συνθήκη",
+"gloss": "treaty"
+}
+]
+},
+{
+"id": "2Macc.14.23a",
+"ref": "2Macc.14.23",
+"end": "2Macc.14.25",
+"heb": "ἔπραττεν οὐθὲν ἄτοπον … ψυχικῶς τῷ ἀνδρὶ προσεκέκλιτο … παρεκάλεσεν αὐτὸν γῆμαι καὶ παιδοποιήσασθαι· ἐγάμησεν, εὐστάθησεν, ἐκοινώνησεν βίου",
+"gloss": "he did nothing improper … he was attached to the man from the heart … he urged him to marry and have children; he married, settled down, shared in life",
+"claim": "The narrator states that Nicanor stayed in Jerusalem doing nothing improper, dismissed the crowds he had gathered, kept Judas constantly with him and was attached to him, and urged him to marry and have children; Judas married, settled down and took part in ordinary life.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.14.23",
+"note": "ἔπραττεν οὐθὲν ἄτοπον (did nothing out of place)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative, asyndetic",
+"criterion": "asyndetic aorists ἐγάμησεν, εὐστάθησεν, ἐκοινώνησεν"
+},
+"setting": "Jerusalem, during the truce.",
+"keyTerms": [
+{
+"lemma": "γαμέω",
+"gloss": "marry"
+},
+{
+"lemma": "παιδοποιέω",
+"gloss": "beget children"
+}
+]
+},
+{
+"id": "2Macc.14.26a",
+"ref": "2Macc.14.26",
+"end": "2Macc.14.30",
+"heb": "ἔλεγεν τὸν Νικάνορα ἀλλότρια φρονεῖν τῶν πραγμάτων· τὸν γὰρ ἐπίβουλον τῆς βασιλείας αὐτοῦ Ἰούδαν διάδοχον ἀπέδειξεν … ἐρεθισθείς, ἔγραψεν Νικάνορι ὑπὲρ μὲν τῶν συνθηκῶν φάσκων βαρέως φέρειν, κελεύων δὲ τὸν Μακκαβαῖον δέσμιον ἐξαποστέλλειν εἰς Ἀντιοχίαν ταχέως … νοήσας οὐκ ἀπὸ τοῦ βελτίστου τὴν αὐστηρίαν εἶναι",
+"gloss": "he said that Nicanor was thinking things contrary to the government; for he had appointed Judas, the plotter against his kingdom, as his successor … provoked, he wrote to Nicanor … ordering him to send the Maccabee in chains to Antioch quickly … perceiving that the harshness was not from the best motive",
+"claim": "The narrator states that Alcimus, seeing their goodwill, accused Nicanor before Demetrius of disloyalty for naming Judas his successor; the king, provoked by these slanders, ordered Nicanor to send Judas in chains to Antioch; Nicanor, distressed at breaking the agreement with a man who had done no wrong, looked for a stratagem, and Judas, noticing his new harshness, gathered many men and hid from him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Alcimus",
+"ref": "2Macc.14.27",
+"note": "called τοῦ πανπονήρου (the utterly wicked) and his words διαβολαῖς (slanders)"
+},
+{
+"evaluator": "narrator (Nicanor's view)",
+"of": "Judas",
+"ref": "2Macc.14.28",
+"note": "μηδὲν τἀνδρὸς ἠδικηκότος (the man had done no wrong)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Antioch and Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "οὐκ ἀπὸ τοῦ βελτίστου",
+"note": "superlative in Judas's perception: Nicanor's harshness did not come from the best motive"
+},
+"keyTerms": [
+{
+"lemma": "διαβολή",
+"gloss": "slander"
+},
+{
+"lemma": "δέσμιος",
+"gloss": "prisoner"
+},
+{
+"lemma": "αὐστηρία",
+"gloss": "harshness"
+}
+]
+},
+{
+"id": "2Macc.14.31a",
+"ref": "2Macc.14.31",
+"end": "2Macc.14.33",
+"heb": "παραγενόμενος ἐπὶ τὸ μέγιστον καὶ ἅγιον ἱερόν, τῶν ἱερέων τὰς καθηκούσας θυσίας προσαγόντων, ἐκέλευσεν παραδιδόναι τὸν ἄνδρα … Ἐὰν μὴ δέσμιόν μοι τὸν Ἰούδαν παραδῶτε, τόνδε τὸν τοῦ θεοῦ σηκὸν εἰς πεδίον ποιήσω, καὶ τὸ θυσιαστήριον κατασκάψω, καὶ ἱερὸν ἐνταῦθα τῷ Διονύσῳ ἐπιφανὲς ἀναστήσω",
+"gloss": "having come to the greatest and holy temple … he commanded them to hand over the man … If you do not hand Judas over to me as a prisoner, I will make this shrine of God level with the plain, and I will dig down the altar, and I will raise up here a conspicuous temple to Dionysus",
+"claim": "The narrator states that Nicanor, outmanoeuvred, came to the temple while the priests offered sacrifices and demanded Judas; when they swore they did not know where he was, he stretched out his right hand toward the sanctuary and swore to level it, tear down the altar and build a temple to Dionysus unless Judas was handed over.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome; within the scene, the priests",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded direct speech (oath)",
+"criterion": "aorist narrative; oath ὤμοσεν ταῦτα + conditional ἐὰν μή with first-person futures"
+},
+"setting": "Jerusalem temple during sacrifices.",
+"priority": {
+"kind": "ranking",
+"heb": "τὸ μέγιστον καὶ ἅγιον ἱερόν",
+"note": "superlative: the temple is called the greatest"
+},
+"links": [
+{
+"ref": "2Macc.15.32",
+"type": "callback",
+"note": "Nicanor's hand: προτείνας τὴν δεξιὰν ἐπὶ τὸν νεώ (14.33) answered by τὴν χεῖρα ... ἣν ἐκτείνας ἐπὶ τὸν ἅγιον ... οἶκον (15.32)",
+"to": [
+"2Macc.15.30a"
+]
+},
+{
+"ref": "2Macc.15.6",
+"type": "callback",
+"note": "Nicanor's threat followed by his further boasting",
+"to": [
+"2Macc.15.6a"
+]
+}
+],
+"ambiguity": "Nicanor's oath is a character's speech within the narrator's account.",
+"keyTerms": [
+{
+"lemma": "σηκός",
+"gloss": "shrine"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+},
+{
+"lemma": "Διόνυσος",
+"gloss": "Dionysus"
+}
+]
+},
+{
+"id": "2Macc.14.34a",
+"ref": "2Macc.14.34",
+"end": "2Macc.14.36",
+"heb": "Σύ, Κύριε, τῶν ὅλων ἀπροσδεὴς ὑπάρχων, ηὐδόκησας ναὸν τῆς σῆς σκηνώσεως ἐν ἡμῖν γενέσθαι … καὶ νῦν, ἅγιε παντὸς ἁγιασμοῦ κύριε, διατήρησον εἰς αἰῶνα ἀμίαντον τόνδε τὸν προσφάτως κεκαθερισμένον οἶκον",
+"gloss": "You, Lord, being without need of anything, were pleased that a temple of your dwelling should be among us … and now, holy Lord of all holiness, keep undefiled forever this house that has recently been cleansed",
+"claim": "The priests, stretching their hands to heaven, call on the perpetual defender of the nation, confessing that the Lord, who needs nothing, was pleased to have a temple of his dwelling among them, and ask him to keep the newly cleansed house undefiled forever.",
+"speaker": {
+"type": "collective",
+"name": "the priests",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prayer",
+"criterion": "vocative address Σύ, Κύριε, confession then imperative petition διατήρησον"
+},
+"setting": "Jerusalem temple after Nicanor's threat.",
+"priority": {
+"kind": "ranking",
+"heb": "ἅγιε παντὸς ἁγιασμοῦ κύριε",
+"note": "the Lord is called holy of all holiness, set over every holy thing"
+},
+"links": [
+{
+"ref": "2Macc.15.34",
+"type": "callback",
+"note": "petition διατήρησον ... ἀμίαντον answered in the praise ὁ διατηρήσας τὸν ἑαυτοῦ τόπον ἀμίαντον",
+"to": [
+"2Macc.15.34a"
+]
+},
+{
+"ref": "2Macc.10.3",
+"type": "back_reference",
+"note": "'recently cleansed house' (προσφάτως κεκαθερισμένον) refers back to the purification of the temple (2 Macc 10.1-8)",
+"to": [
+"2Macc.10.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀπροσδεής",
+"gloss": "without need"
+},
+{
+"lemma": "σκήνωσις",
+"gloss": "dwelling"
+},
+{
+"lemma": "ἀμίαντος",
+"gloss": "undefiled"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.14.34a -> 2Macc.15.34: διατήρησον",
+"link_words_not_in_target: 2Macc.14.34a -> 2Macc.10.3: προσφάτως κεκαθερισμένον"
+]
+},
+{
+"id": "2Macc.14.37a",
+"ref": "2Macc.14.37",
+"end": "2Macc.14.40",
+"heb": "Ῥαζεὶς δέ τις τῶν ἀπὸ Ἰεροσολύμων πρεσβυτέρων ἐμηνύθη τῷ Νικάνορι ἀνὴρ φιλοπολίτης καὶ σφόδρα καλῶς ἀκούων, καὶ κατὰ τὴν εὔνοιαν πατὴρ τῶν Ἰουδαίων προσαγορευόμενος … καὶ σῶμα καὶ ψυχὴν ὑπέρ τοῦ Ἰουδαισμοῦ παραβεβλημένος μετὰ πάσης ἐκτενίας",
+"gloss": "a certain Razis, one of the elders from Jerusalem, was denounced to Nicanor, a man who loved his fellow citizens and was very well spoken of, and for his goodwill called father of the Jews … and had risked body and soul for Judaism with all zeal",
+"claim": "The narrator states that Razis, a Jerusalem elder, lover of his fellow citizens, of very good repute and called father of the Jews, who earlier in the time of separation had been tried for Judaism and had risked body and soul for it, was denounced to Nicanor, who sent more than five hundred soldiers to arrest him to show his hostility to the Jews.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Razis",
+"ref": "2Macc.14.37",
+"note": "ἀνὴρ φιλοπολίτης καὶ σφόδρα καλῶς ἀκούων; πατὴρ τῶν Ἰουδαίων"
+},
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.14.39",
+"note": "seeks to make evident his δυσμενίαν toward the Jews"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Jerusalem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "βουλόμενος δὲ Νικάνωρ πρόδηλον ποιῆσαι ἣν εἶχεν πρὸς τοὺς Ἰουδαίους δυσμενίαν",
+"gloss": "Nicanor wishing to make evident the hostility he had toward the Jews",
+"class": "purpose",
+"who": "Nicanor"
+}
+],
+"keyTerms": [
+{
+"lemma": "Ἰουδαϊσμός",
+"gloss": "Judaism"
+},
+{
+"lemma": "φιλοπολίτης",
+"gloss": "lover of fellow citizens"
+}
+]
+},
+{
+"id": "2Macc.14.41a",
+"ref": "2Macc.14.41",
+"end": "2Macc.14.46",
+"heb": "εὐγενῶς θέλων ἀποθανεῖν ἤπερ τοῖς ἀλιτηρίοις ὑποχείριος γενέσθαι, καὶ τῆς ἰδίας εὐγενείας ἀναξίως ὑβρισθῆναι … ἐπικαλεσάμενος τὸν δεσπόζοντα τῆς ζωῆς καὶ τοῦ πνεύματος τὰ αὐτὰ αὐτῷ πάλιν ἀποδοῦναι, τόνδε τὸν τρόπον μετήλλαξεν",
+"gloss": "wishing to die nobly rather than to come under the hands of the sinners and be outraged unworthily of his own nobility … having called upon the one who is master of life and spirit to give these back to him again, in this manner he died",
+"claim": "The narrator states that Razis, surrounded, fell on his sword, preferring a noble death to falling into sinners' hands; failing in haste, he threw himself from the wall into the crowd, then, still alive and bleeding, ran through them, stood on a steep rock, tore out his entrails, hurled them at the crowd, and calling on the master of life and spirit to give these back to him again, so died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Razis",
+"ref": "2Macc.14.42",
+"note": "dies εὐγενῶς, γενναίως, ἀνδρωδῶς (nobly, bravely, manfully)"
+},
+{
+"evaluator": "narrator",
+"of": "Nicanor's troops",
+"ref": "2Macc.14.42",
+"note": "called τοῖς ἀλιτηρίοις (the sinners)"
+}
+],
+"subject": [
+"humanity",
+"reality",
+"god_nature"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Razis's tower, Jerusalem.",
+"purposes": [
+{
+"marker": "other",
+"heb": "τὰ αὐτὰ αὐτῷ πάλιν ἀποδοῦναι",
+"gloss": "to give these back to him again",
+"class": "content",
+"who": "Razis (content of his invocation)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "εὐγενῶς θέλων ἀποθανεῖν ἤπερ τοῖς ἀλιτηρίοις ὑποχείριος γενέσθαι",
+"note": "Razis prefers a noble death over falling into sinners' hands and being outraged"
+},
+"links": [
+{
+"ref": "2Macc.7.23",
+"type": "callback",
+"note": "same book: the mother says the creator τὸ πνεῦμα καὶ τὴν ζωὴν ὑμῖν πάλιν ἀποδίδωσιν; here τὸν δεσπόζοντα τῆς ζωῆς καὶ τοῦ πνεύματος τὰ αὐτὰ αὐτῷ πάλιν ἀποδοῦναι",
+"to": [
+"2Macc.7.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "εὐγενῶς",
+"gloss": "nobly"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+},
+{
+"lemma": "ἀποδίδωμι",
+"gloss": "give back"
+}
+]
+},
+{
+"id": "2Macc.15.1a",
+"ref": "2Macc.15.1",
+"end": "2Macc.15.2",
+"heb": "ἐβουλεύσατο τῇ τῆς καταπαύσεως ἡμέρᾳ μετὰ πάσης ἀσφαλείας αὐτοῖς ἐπιβαλεῖν … Μηδαμῶς οὕτως ἀγρίως καὶ βαρβάρως ἀπολέσῃς, δόξαν δὲ ἀπομέρισον τῇ προτετιμημένῃ ὑπὸ τοῦ πάντα ἐφορῶντος μεθʼ ἁγιότητος ἡμέρᾳ",
+"gloss": "he resolved to attack them on the day of rest with all security … By no means destroy so savagely and barbarously, but give glory to the day honoured beforehand with holiness by the one who oversees all",
+"claim": "The narrator states that Nicanor, learning that Judas's men were in Samaria, planned to attack them on the day of rest; Jews forced to accompany him urged him not to destroy so savagely but to honour the day that the all-seeing one had preferred with holiness.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers; within the scene, Nicanor",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded direct speech",
+"criterion": "aorist narrative; quoted plea Μηδαμῶς ... ἀπομέρισον"
+},
+"setting": "Region of Samaria.",
+"priority": {
+"kind": "ranking",
+"heb": "τῇ προτετιμημένῃ ὑπὸ τοῦ πάντα ἐφορῶντος μεθʼ ἁγιότητος ἡμέρᾳ",
+"note": "the sabbath is the day honoured above (προ-τετιμημένη) by God with holiness"
+},
+"ambiguity": "The plea is spoken by Jews compelled to follow Nicanor; the text does not name them.",
+"keyTerms": [
+{
+"lemma": "κατάπαυσις",
+"gloss": "rest"
+},
+{
+"lemma": "προτιμάω",
+"gloss": "honour above"
+}
+]
+},
+{
+"id": "2Macc.15.3a",
+"ref": "2Macc.15.3",
+"end": "2Macc.15.5",
+"heb": "ὁ δὲ τρισαλιτήριος ἐπηρώτησεν εἰ ἔστιν ἐν οὐρανῷ ὁ δυνάστης ὁ προστεταχὼς ἄγειν τὴν τῶν σαβάτων ἡμέραν … Ἔστιν ὁ κύριος ζῶν αὐτὸς ἐν οὐρανῷ δυνάστης ὁ κελεύσας ἀσκεῖν τὴν ἑβδομάδα … Κἀγώ, φησίν, δυνάστης ἐπὶ τῆς γῆς, ὁ προστάσσων αἴρειν τὰ ὅπλα καὶ τὰς βασιλικὰς χρείας ἐπιτελεῖν … ὅμως οὐ κατέσχεν ἐπιτελέσαι τὸ σχέτλιον αὐτοῦ βούλημα",
+"gloss": "the thrice-sinful one asked whether there is a sovereign in heaven who has commanded to keep the day of the sabbaths … There is the Lord, living, himself sovereign in heaven, who ordered to observe the seventh day … And I, he says, am sovereign on earth, who order to take up arms and fulfil the king's business … nevertheless he did not succeed in carrying out his cruel plan",
+"claim": "Nicanor asks whether there is a sovereign in heaven who commanded the sabbath; the Jews answer that the living Lord himself is sovereign in heaven and ordered the seventh day kept; Nicanor replies that he is sovereign on earth commanding arms; the narrator states that he still did not achieve his cruel purpose.",
+"speaker": {
+"type": "human",
+"name": "Nicanor and the compelled Jews (dialogue)",
+"mediator": null
+},
+"addressee": "each other; reported for readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.15.3",
+"note": "called ὁ τρισαλιτήριος (the thrice-sinful); his plan τὸ σχέτλιον αὐτοῦ βούλημα (cruel)"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "dialogue in narrative",
+"criterion": "alternating reported question and direct replies (Ἔστιν ..., Κἀγώ, φησίν ...)"
+},
+"setting": "Samaria, before the planned sabbath attack.",
+"links": [
+{
+"ref": "Exod.20.8",
+"type": "back_reference",
+"note": "the Jews refer to the command of the Lord ὁ κελεύσας ἀσκεῖν τὴν ἑβδομάδα; Exod 20.8 זָכוֹר אֶת־יוֹם הַשַּׁבָּת (LXX τὴν ἡμέραν τῶν σαββάτων ~ τὴν τῶν σαβάτων ἡμέραν)",
+"to": [
+"Exod.20.8a"
+]
+}
+],
+"ambiguity": "Speakers alternate: Nicanor (15.3, 15.5) and the compelled Jews (15.4); the narrator's verdict closes 15.5.",
+"keyTerms": [
+{
+"lemma": "δυνάστης",
+"gloss": "sovereign"
+},
+{
+"lemma": "ἑβδομάς",
+"gloss": "seventh day, week"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.15.3a -> Exod.20.8: ὁ κελεύσας ἀσκεῖν τὴν ἑβδομάδα",
+"link_words_not_in_target: 2Macc.15.3a -> Exod.20.8: τὴν ἡμέραν τῶν σαββάτων",
+"link_words_not_in_target: 2Macc.15.3a -> Exod.20.8: τὴν τῶν σαβάτων ἡμέραν"
+]
+},
+{
+"id": "2Macc.15.6a",
+"ref": "2Macc.15.6",
+"end": "2Macc.15.6",
+"heb": "διεγνώκει κοινὸν τῶν περὶ τὸν Ἰούδαν συστήσασθαι τρόπον",
+"gloss": "he had determined to set up a public monument (?) of Judas's men",
+"claim": "The narrator states that Nicanor, carrying his neck high in complete confidence, had determined to set up a public memorial of victory over Judas's men.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.15.6",
+"note": "μετὰ πάσης ἀσφαλείας ὑψαυχενῶν (arrogant, in full confidence)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Nicanor's camp before the battle.",
+"flag": {
+"reason": "The file reads 'κοινὸν ... συστήσασθαι τρόπον' where the sense requires 'τρόπαιον' (trophy); likely OCR or edition error; gloss follows the required sense."
+},
+"keyTerms": [
+{
+"lemma": "ὑψαυχενέω",
+"gloss": "carry the neck high"
+},
+{
+"lemma": "τρόπαιον",
+"gloss": "trophy"
+}
+]
+},
+{
+"id": "2Macc.15.7a",
+"ref": "2Macc.15.7",
+"end": "2Macc.15.10",
+"heb": "ὁ δὲ Μακκαβαῖος ἦν ἀδιαλείπτως πεποιθὼς μετὰ πάσης ἐλπίδος ἀντιλήμψεως τεύξασθαι παρὰ τοῦ κυρίου … τὰ νῦν προσδοκᾷν τὴν παρὰ τοῦ παντοκράτορος ἐσομένην αὐτοῖς νίκην … παραμυθούμενος αὐτοὺς ἐκ τοῦ νόμου καὶ τῶν προφητῶν",
+"gloss": "the Maccabee was unceasingly confident with all hope of obtaining help from the Lord … and now to expect the victory that would come to them from the Almighty … encouraging them from the law and the prophets",
+"claim": "The narrator states that Maccabeus trusted unceasingly that he would obtain help from the Lord, urged his men not to fear but to remember past help from heaven and expect victory from the Almighty, encouraged them from the law and the prophets, reminded them of their past struggles, and showed them the gentiles' perfidy and oath-breaking.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "Judas (reported)",
+"of": "the gentiles",
+"ref": "2Macc.15.10",
+"note": "Judas exposes τὴν τῶν ἐθνῶν ἀθεσίαν καὶ τὴν τῶν ὅρκων παράβασιν (perfidy and oath-breaking)"
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Before the battle with Nicanor.",
+"priority": {
+"kind": "ranking",
+"heb": "προθυμοτέρους αὐτοὺς κατέστησεν",
+"note": "comparative: Judas made them more eager (than before)"
+},
+"ambiguity": "'The law and the prophets' are named as a body of writings without specifying passages.",
+"keyTerms": [
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "παντοκράτωρ",
+"gloss": "Almighty"
+}
+]
+},
+{
+"id": "2Macc.15.11a",
+"ref": "2Macc.15.11",
+"end": "2Macc.15.13",
+"heb": "οὐ τὴν ἀσπίδων καὶ λογχῶν ἀσφαλίαν, ὡς τὴν ἐν τοῖς ἀγαθοῖς λόγοις παράκλησιν … ὄνειρον ἀξιόπιστον ὑπέρ τι πάντας ηὔφρανεν … Ὀνίαν τὸν γενόμενον ἀρχιερέα ἄνδρα καλὸν καὶ ἀγαθόν, αἰδήμονα μὲν τὴν ἀπάντησιν, πρᾷον δὲ τὸν τρόπον, καὶ λαλιὰν προιέμενον πρεπόντως καὶ ἐκ παιδὸς ἐκμεμελετηκότα πάντα τὰ τῆς ἀρετῆς ἴδια",
+"gloss": "not the security of shields and spears so much as the exhortation in good words … a dream worthy of belief, he gladdened them all beyond measure … Onias, who had been high priest, a man noble and good, modest in bearing, gentle in manner, speaking fittingly and from childhood practised in all that belongs to virtue",
+"claim": "The narrator states that Judas armed each man less with shields and spears than with encouraging words, and told them a trustworthy dream: the former high priest Onias, a noble and virtuous man, praying with outstretched hands for the whole Jewish people, and then a man of grey hair and glory, of marvellous and most majestic eminence, appearing.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Onias",
+"ref": "2Macc.15.12",
+"note": "ἄνδρα καλὸν καὶ ἀγαθόν ... πάντα τὰ τῆς ἀρετῆς ἴδια"
+},
+{
+"evaluator": "narrator",
+"of": "Judas's dream",
+"ref": "2Macc.15.11",
+"note": "called ὄνειρον ἀξιόπιστον (trustworthy)"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dream report within narrative",
+"criterion": "θεωρία introduced by ἦν δὲ ἡ τούτου θεωρία τοιάδε, accusative-infinitive report"
+},
+"setting": "Before the battle; Judas's report to his men.",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ τὴν ἀσπίδων καὶ λογχῶν ἀσφαλίαν, ὡς τὴν ἐν τοῖς ἀγαθοῖς λόγοις παράκλησιν",
+"note": "the exhortation of good words is set above the security of shields and spears; also 15.13 μεγαλοπρεπεστάτην (most majestic) of the appearing figure"
+},
+"links": [
+{
+"ref": "2Macc.3.1",
+"type": "callback",
+"note": "Onias the high priest of 2 Macc 3-4 (Ὀνίαν ... ἀρχιερέα)",
+"to": [
+"2Macc.3.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὄνειρος",
+"gloss": "dream"
+},
+{
+"lemma": "ἀξιόπιστος",
+"gloss": "trustworthy"
+},
+{
+"lemma": "ἀρετή",
+"gloss": "virtue"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.15.11a -> 2Macc.3.1: Ὀνίαν",
+"link_words_not_in_target: 2Macc.15.11a -> 2Macc.3.1: ἀρχιερέα"
+]
+},
+{
+"id": "2Macc.15.14a",
+"ref": "2Macc.15.14",
+"end": "2Macc.15.16",
+"heb": "Ὁ φιλάδελφος οὗτός ἐστιν ὁ πολλὰ προσευχόμενος περὶ τοῦ λαοῦ καὶ τῆς ἁγίας πόλεως Ἰερεμίας ὁ τοῦ θεοῦ προφήτης … Λάβε τὴν ἁγίαν ῥομφαίαν δῶρον παρὰ τοῦ θεοῦ, δι᾿ ἧς θραύσεις τοὺς ὑπεναντίους",
+"gloss": "This is the lover of the brothers, who prays much for the people and the holy city, Jeremiah the prophet of God … Take the holy sword, a gift from God, with which you will shatter the adversaries",
+"claim": "In Judas's dream Onias identifies the figure as Jeremiah the prophet of God, lover of his brothers, who prays much for the people and the holy city; Jeremiah gives Judas a golden sword, telling him to take the holy sword as a gift from God with which he will shatter his adversaries.",
+"speaker": {
+"type": "human",
+"name": "Onias; Jeremiah",
+"mediator": null
+},
+"addressee": "Judas (in the dream)",
+"evaluations": [
+{
+"evaluator": "Onias",
+"of": "Jeremiah",
+"ref": "2Macc.15.14",
+"note": "ὁ φιλάδελφος ... ὁ πολλὰ προσευχόμενος περὶ τοῦ λαοῦ ... ὁ τοῦ θεοῦ προφήτης"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "dream report with embedded speech",
+"criterion": "direct speech of dream figures within accusative-infinitive report"
+},
+"setting": "Judas's dream as told before the battle.",
+"links": [
+{
+"ref": "2Macc.2.1",
+"type": "callback",
+"note": "Ἰερεμίας ὁ προφήτης named earlier in the same book",
+"to": [
+"2Macc.2.1a"
+]
+},
+{
+"ref": "Jer.1.1",
+"type": "back_reference",
+"note": "Jeremiah identified as prophet (MT דִּבְרֵי יִרְמְיָהוּ)",
+"to": [
+"Jer.1.1a"
+]
+}
+],
+"ambiguity": "Jeremiah speaks in his own voice but presents the sword as a gift from God; speaker typed human per dream-report framing.",
+"flag": {
+"reason": "Speaker classification uncertain: Jeremiah is called prophet; the speech is his own voice within a dream report narrated by Judas."
+},
+"keyTerms": [
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+},
+{
+"lemma": "ῥομφαία",
+"gloss": "sword"
+},
+{
+"lemma": "δῶρον",
+"gloss": "gift"
+}
+]
+},
+{
+"id": "2Macc.15.17a",
+"ref": "2Macc.15.17",
+"end": "2Macc.15.19",
+"heb": "διέγνωσαν μὴ στρατεύεσθαι, γενναίως δὲ ἐνφέρεσθαι, καὶ μετὰ πάσης εὐανδρείας ἐμπλακέντες κρῖναι τὰ πράγματα … ἦν γὰρ ὁ περὶ γυναικῶν καὶ τέκνων, ἔτι δὲ ἀδελφῶν καὶ συγγενῶν, ἐν ἥττονι μέρει κείμενος αὐτοῖς, μέγιστος δὲ καὶ πρῶτος ὁ περὶ τοῦ καθηγιασμένου ναοῦ φόβος",
+"gloss": "they decided not to encamp but to charge nobly and, engaging with all manliness, to decide the matter … for the fear for wives and children, and also brothers and kinsmen, lay with them in a lesser place, but greatest and first was the fear for the consecrated sanctuary",
+"claim": "The narrator states that encouraged by Judas's words the men decided not to hold back but to attack and decide the matter, since city, sanctuary and temple were in danger; their fear for wives, children and kin counted less than their greatest and first fear, for the consecrated temple, while those left in the city were in anguish over the battle in the open.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas's words",
+"ref": "2Macc.15.17",
+"note": "πάνυ καλοῖς καὶ δυναμένοις ἐπʼ ἀρετὴν παρορμῆσαι"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Before the battle; also those in Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐν ἥττονι μέρει κείμενος αὐτοῖς, μέγιστος δὲ καὶ πρῶτος ὁ περὶ τοῦ καθηγιασμένου ναοῦ φόβος",
+"note": "fear for the consecrated sanctuary is greatest and first; fear for wives, children, brothers and kin is lesser"
+},
+"flag": {
+"reason": "15.17 'μὴ στρατεύεσθαι' (not to campaign) is odd; other editions read στρατοπεδεύεσθαι (not to encamp); gloss follows the expected sense."
+},
+"keyTerms": [
+{
+"lemma": "ναός",
+"gloss": "sanctuary"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+},
+{
+"lemma": "καθαγιάζω",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "2Macc.15.20a",
+"ref": "2Macc.15.20",
+"end": "2Macc.15.21",
+"heb": "ἐπεκαλέσατο τὸν τερατοποιὸν κύριον, γινώσκων ὅτι οὐκ ἔστιν δι᾿ ὅπλων, καθὼς δὲ ἐὰν αὐτῷ κριθῇ, τοῖς ἀξίοις περιποιεῖται τὴν νίκην",
+"gloss": "he called upon the wonder-working Lord, knowing that it is not through weapons, but as it is decided by him, he gains the victory for those who are worthy",
+"claim": "The narrator states that as the armies were drawn up with beasts and cavalry, Maccabeus, seeing the multitude and their arms, stretched his hands to heaven and called on the wonder-working Lord, knowing that victory is not by arms but is granted to the worthy as the Lord decides.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Battlefield, armies drawn up.",
+"ambiguity": "The subject of περιποιεῖται (the Lord) is implied.",
+"keyTerms": [
+{
+"lemma": "τερατοποιός",
+"gloss": "wonder-working"
+},
+{
+"lemma": "νίκη",
+"gloss": "victory"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+}
+]
+},
+{
+"id": "2Macc.15.22a",
+"ref": "2Macc.15.22",
+"end": "2Macc.15.24",
+"heb": "Σύ, δέσποτα, ἀπέστειλας τὸν ἄγγελόν σου ἐπὶ Ἑζεκίου τοῦ βασιλέως τῆς Ἰουδαίας, καὶ ἀνεῖλεν ἐκ τῆς παρεμβολῆς Σενναχηρεὶμ εἰς ἑκατὸν ὀγδοήκοντα πέντε χιλιάδας … καὶ νῦν, δυνάστα τῶν οὐρανῶν, ἀπόστειλον ἄγγελον ἀγαθὸν ἔμπροσθεν ἡμῶν εἰς δέος καὶ τρόμον",
+"gloss": "You, Master, sent your angel in the time of Hezekiah king of Judea, and he killed from the camp of Sennacherib a hundred eighty-five thousand … and now, Sovereign of the heavens, send a good angel before us for fear and trembling",
+"claim": "Judas prays that as the Master sent his angel in Hezekiah's time and killed 185,000 of Sennacherib's camp, so now the Sovereign of the heavens should send a good angel before them to spread fear and strike down those who come with blasphemy against his holy people.",
+"speaker": {
+"type": "human",
+"name": "Judas Maccabeus",
+"mediator": null
+},
+"addressee": "the Lord (Master, Sovereign of the heavens)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prayer",
+"criterion": "vocative Σύ, δέσποτα, historical anamnesis then imperative and optative petitions"
+},
+"setting": "Battle against Nicanor.",
+"links": [
+{
+"ref": "2Kgs.19.35",
+"type": "back_reference",
+"note": "angel killing Sennacherib's camp: ἑκατὸν ὀγδοήκοντα πέντε χιλιάδας ~ מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף",
+"to": [
+"2Kgs.19.35a"
+]
+},
+{
+"ref": "Isa.37.36",
+"type": "back_reference",
+"note": "same event and number",
+"to": [
+"Isa.37.36a"
+]
+},
+{
+"ref": "2Macc.8.19",
+"type": "callback",
+"note": "same book recalls the destruction of Sennacherib's 185,000",
+"to": [
+"2Macc.8.19a"
+]
+}
+],
+"metaCandidate": "Sennacherib Prism (701 BCE campaign against Hezekiah)",
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "Master"
+},
+{
+"lemma": "βραχίων",
+"gloss": "arm"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.15.22a -> 2Kgs.19.35: ἑκατὸν ὀγδοήκοντα πέντε χιλιάδας"
+]
+},
+{
+"id": "2Macc.15.25a",
+"ref": "2Macc.15.25",
+"end": "2Macc.15.29",
+"heb": "ταῖς δὲ καρδίαις πρὸς τὸν θεὸν εὐχόμενοι, κατέστρωσαν οὐδὲν ἧττον μυριάδων τριῶν καὶ πεντακισχιλίων, τῇ τοῦ θεοῦ μεγάλως εὐφρανθέντες … ἐπέγνωσαν προπεπτωκότα Νικάνορα σὺν τῇ πανοπλίᾳ … εὐλόγουν τὸν δυνάστην τῇ πατρίῳ φωνῇ",
+"gloss": "with their hearts praying to God they laid low no less than thirty-five thousand, greatly gladdened by the manifestation of God … they recognised Nicanor fallen in his full armour … they blessed the Sovereign in the ancestral tongue",
+"claim": "The narrator states that Nicanor's men advanced with trumpets and war songs, Judas's with invocation and prayers; fighting with hands and praying with hearts they killed no fewer than 35,000, gladdened by God's intervention, then found Nicanor dead in his armour and blessed the Sovereign in their ancestral language.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Battlefield (Adasa in 1 Macc 7.40, not named here).",
+"metaCandidate": "Death of Nicanor (1 Macc 7.43; Josephus Ant. 12.409)",
+"flag": {
+"reason": "15.27 'ἐπιμελείᾳ' in the file vs 'ἐπιφανείᾳ' in other editions; read here as God's care/intervention."
+},
+"keyTerms": [
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "manifestation"
+},
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "πάτριος",
+"gloss": "ancestral"
+}
+]
+},
+{
+"id": "2Macc.15.30a",
+"ref": "2Macc.15.30",
+"end": "2Macc.15.33",
+"heb": "ὁ καθʼ ἅπαν σώματι καὶ ψυχῇ πρωταγωνιστὴς ὑπέρ τῶν πολιτῶν, ὁ τὴν τῆς ἡλικίας εὔνοιαν εἰς ὁμοεθνεῖς διαφυλάξας … τὴν χεῖρα τοῦ δυσφήμου, ἣν ἐκτείνας ἐπὶ τὸν ἅγιον τοῦ παντοκράτορος οἶκον ἐμεγαλαύχησεν … τὰ δʼ ἐπίχειρα τῆς ἀνοίας κατέναντι τοῦ ναοῦ κρεμάσαι",
+"gloss": "the one who was in every way, in body and soul, the foremost champion for the citizens, who had kept the goodwill of his youth toward his compatriots … the hand of the blasphemer, which he had stretched out against the holy house of the Almighty and boasted … and to hang up the wages of his folly opposite the sanctuary",
+"claim": "The narrator states that Judas ordered Nicanor's head and arm cut off and brought to Jerusalem, assembled the people and priests before the altar, summoned those from the citadel, showed the head and the hand Nicanor had stretched against the Almighty's house, cut out his tongue to give to the birds, and hung the wages of his folly opposite the sanctuary.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Judas",
+"ref": "2Macc.15.30",
+"note": "ὁ καθʼ ἅπαν σώματι καὶ ψυχῇ πρωταγωνιστὴς ὑπὲρ τῶν πολιτῶν"
+},
+{
+"evaluator": "narrator",
+"of": "Nicanor",
+"ref": "2Macc.15.32",
+"note": "called μιεροῦ, δυσφήμου, δυσσεβοῦς (polluted, blasphemer, impious); his act τῆς ἀνοίας (folly)"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "historical narrative",
+"criterion": "third-person narrative chain of aorist indicatives and participles"
+},
+"setting": "Jerusalem, before the altar.",
+"priority": {
+"kind": "ranking",
+"heb": "πρωταγωνιστὴς",
+"note": "Judas is called first champion for the citizens"
+},
+"links": [
+{
+"ref": "2Macc.14.33",
+"type": "callback",
+"note": "the hand Nicanor stretched toward the temple (προτείνας τὴν δεξιὰν ἐπὶ τὸν νεώ) is cut off: τὴν χεῖρα ... ἣν ἐκτείνας",
+"to": [
+"2Macc.14.31a"
+]
+}
+],
+"flag": {
+"reason": "15.33 'ἔφη μετὰ μέρος τοῖς ὀρνέοις' is elliptic (ordered it given piecemeal to the birds?); reading approximate. 15.32 'μιεροῦ' as printed."
+},
+"keyTerms": [
+{
+"lemma": "πρωταγωνιστής",
+"gloss": "foremost champion"
+},
+{
+"lemma": "δύσφημος",
+"gloss": "blasphemer"
+},
+{
+"lemma": "ἐπίχειρα",
+"gloss": "wages"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.15.30a -> 2Macc.14.33: ἣν ἐκτείνας"
+]
+},
+{
+"id": "2Macc.15.34a",
+"ref": "2Macc.15.34",
+"end": "2Macc.15.35",
+"heb": "Εὐλογητὸς ὁ διατηρήσας τὸν ἑαυτοῦ τόπον ἀμίαντον … ἐξέδησεν δὲ τὴν τοῦ Νικάνορος προτομὴν ἐκ τῆς ἄκρας ἐπίδηλον πᾶσιν, καὶ φανερὸν τῆς τοῦ κυρίου βοηθείας σημεῖον",
+"gloss": "Blessed be he who has kept his own place undefiled … he fastened Nicanor's head from the citadel, plain to all and a manifest sign of the help of the Lord",
+"claim": "All bless the Lord who appeared, saying 'Blessed is he who kept his own place undefiled'; the narrator states that Judas hung Nicanor's head from the citadel as a clear sign to all of the Lord's help.",
+"speaker": {
+"type": "collective",
+"name": "all the people",
+"mediator": null
+},
+"addressee": "the Lord; readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "blessing formula in narrative",
+"criterion": "εὐλογητὸς + substantival participle; narrative aorist"
+},
+"setting": "Jerusalem.",
+"links": [
+{
+"ref": "2Macc.14.36",
+"type": "callback",
+"note": "the priests' petition διατήρησον ... ἀμίαντον answered: ὁ διατηρήσας ... ἀμίαντον",
+"to": [
+"2Macc.14.34a"
+]
+}
+],
+"ambiguity": "15.35 shifts back to the narrator's voice; the subject of ἐξέδησεν is implied (Judas).",
+"keyTerms": [
+{
+"lemma": "εὐλογητός",
+"gloss": "blessed"
+},
+{
+"lemma": "ἀμίαντος",
+"gloss": "undefiled"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Macc.15.34a -> 2Macc.14.36: ὁ διατηρήσας"
+]
+},
+{
+"id": "2Macc.15.36a",
+"ref": "2Macc.15.36",
+"end": "2Macc.15.36",
+"heb": "ἐδογμάτισαν δὲ πάντες μετὰ κοινοῦ ψηφίσματος μηδαμῶς ἐᾶσαι ἀπαρασήμαντον τήνδε τὴν ἡμέραν … ἔχειν δὲ ἐπίσημον τὴν τρισκαιδεκάτην τοῦ δωδεκάτου μηνός … πρὸ μιᾶς ἡμέρας τῆς Μαρδοχαικῆς ἡμέρας.",
+"gloss": "they all decreed by common vote by no means to let this day go unmarked … to keep as a notable day the thirteenth of the twelfth month … the day before the day of Mordecai",
+"claim": "The narrator states that all decreed by common vote never to let this day pass unmarked but to celebrate the thirteenth of the twelfth month, called Adar in the Syrian language, the day before Mordecai's day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the epitome",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "historical narrative with festival decree",
+"criterion": "aorist ἐδογμάτισαν with infinitive content clauses"
+},
+"setting": "Jerusalem; institution of Nicanor's Day.",
+"links": [
+{
+"ref": "EsthGk.9.21",
+"type": "back_reference",
+"note": "Μαρδοχαικῆς ἡμέρας: the feast of Mordecai (Purim, 14-15 Adar) in Esther",
+"to": [
+"EsthGk.9.20a"
+]
+},
+{
+"ref": "1Macc.7.49",
+"type": "callback",
+"note": "1 Macc also decrees the 13th of Adar as the day of Nicanor (τὴν ιγ' τοῦ Αδαρ)",
+"to": [
+"1Macc.7.48a"
+]
+}
+],
+"metaCandidate": "Nicanor's Day in Megillat Ta'anit; Purim",
+"flag": {
+"reason": "The file embeds '(37)' inside 2Macc.15.36, so the decree spills over a verse marker; the file's 15.37 nonetheless continues with the epilogue. 'τῇ κυριακῇ φωνῇ' as printed (other editions: Συριακῇ, 'Syrian language'); OCR or edition reading, gloss follows the Syrian sense."
+},
+"keyTerms": [
+{
+"lemma": "ψήφισμα",
+"gloss": "vote, decree"
+},
+{
+"lemma": "ἐπίσημος",
+"gloss": "notable"
+},
+{
+"lemma": "Ἀδάρ",
+"gloss": "Adar"
+}
+]
+},
+{
+"id": "2Macc.15.37a",
+"ref": "2Macc.15.37",
+"end": "2Macc.15.39",
+"heb": "καὶ αὐτὸς αὐτόθι τὸν λόγον καταπαύσω … καὶ εἰ μὲν καλῶς, εὐθίκτως τῇ συντάξει, τοῦτο καὶ αὐτὸς ἤθελον· εἰ δὲ εὐτελῶς καὶ μετρίως, τοῦτο ἐφικτὸν ἦν μοι … οὕτως καὶ τὸ τῆς κατασκευῆς τοῦ λόγου τέρπει τὰς ἀκοὰς τῶν ἐντυγχανόντων τῇ συντάξει. Ἐνταῦθα δὲ ἔσται ἡ τελευτή",
+"gloss": "I also will here end the account … and if well, aptly in the composition, this I myself wished; but if poorly and moderately, this was what I could attain … so also the style of the composition of the account delights the ears of those who read the work. And here shall be the end",
+"claim": "The author states in the first person that since the affairs of Nicanor turned out so, and the city was held by the Hebrews from that time, he will end his account; if it is well composed that was his wish, if poorly it was what he could manage; as wine mixed with water is pleasant, so a varied composition pleases readers; here is the end.",
+"speaker": {
+"type": "narrator",
+"name": "the epitomist (first person)",
+"mediator": null
+},
+"addressee": "readers of the work",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "authorial epilogue",
+"criterion": "first-person future καταπαύσω, conditional self-assessment, simile καθάπερ ... οὕτως"
+},
+"setting": "End of the epitome; the city held by the Hebrews from that time.",
+"links": [
+{
+"ref": "2Macc.2.25",
+"type": "callback",
+"note": "the preface's concern for those who read (τοῖς ἐντυγχάνουσιν) matched by τῶν ἐντυγχανόντων τῇ συντάξει; unverified wording",
+"to": [
+"2Macc.2.24a"
+]
+}
+],
+"metaCandidate": "Claim that the city remained in Hebrew hands from that time (cf. 1 Macc 9; Seleucid Akra until 141 BCE)",
+"flag": {
+"reason": "15.38 'καλῶς, εὐθίκτως' asyndeton as printed; 2Macc.2.25 wording cited from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "σύνταξις",
+"gloss": "composition"
+},
+{
+"lemma": "λόγος",
+"gloss": "account"
+},
+{
+"lemma": "τελευτή",
+"gloss": "end"
+}
+]
+}
+]

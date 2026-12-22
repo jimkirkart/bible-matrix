@@ -1,0 +1,159 @@
+{
+ "unit": "1Chr-03",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "1Chr.19.16a",
+   "ref": "2Sam.10.15",
+   "note": "Parallels 2Sam 10:15-19 ('וַיַּרְא אֲרָם כִּי נִגַּף לִפְנֵי יִשְׂרָאֵל', where Chronicles has 'נִגְּפוּ'); at 10:18 Samuel gives seven hundred chariots and forty thousand horsemen and names the commander Shobach, and 10:16-17 name Helam.",
+   "reason": "The quoted figures stand in 2Sam 10:18, not in the cited 10:15; the note now quotes 10:15 verbatim and describes 10:16-18."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.20.1a",
+   "ref": "2Sam.11.1",
+   "note": "20:1 parallels 2Sam 11:1 ('לְעֵת צֵאת הַמַּלְאֿכִים', where Chronicles has 'הַמְּלָכִים'; 'וְדָוִד יוֹשֵׁב בִּירוּשָׁלִָם'); the episode of 2Sam 11:2-12:25 is absent.",
+   "reason": "2Sam 11:1 reads הַמַּלְאֿכִים in the consonantal text, not הַמְּלָכִים as the note quoted; the note now quotes the verse as printed and records the Chronicles form."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.20.1a",
+   "field": "claim",
+   "value": "The narrator states that at the return of the year, at the time kings go out, Joab ravaged Ammon and besieged and destroyed Rabbah while David remained in Jerusalem; David took the crown of 'malkam', a talent of gold with a precious stone, set it on his own head, took much spoil, put the people to saws, iron picks and axes, did likewise to all Ammonite cities, and returned to Jerusalem.",
+   "reason": "1Chr 20:1 says לְעֵת תְּשׁוּבַת הַשָּׁנָה ('at the time of the return of the year'); 'in spring' is an interpretation the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.21.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "כָּהֵם מֵאָה פְעָמִים is a multiplier in Joab's wish for the people's increase; it sets nothing above anything else."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.21.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "David states a choice (אֶפְּלָה־נָּא בְיַד־יְהוָה … וּבְיַד־אָדָם אַל־אֶפֹּל) in a 'this, not that' form without comparative wording; a stated preference is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.21.13a",
+   "ref": "2Sam.24.14",
+   "note": "Parallels 2Sam 24:14-16 ('נִפְּלָה־נָּא בְיַד־יְהוָה כִּי־רַבִּים רחמו', where Chronicles has 'אֶפְּלָה־נָּא' and 'רַחֲמָיו מְאֹד'); at 24:16 Samuel has the same command to the destroying messenger and names the threshing floor of Araunah, where Chronicles has 'אָרְנָן'.",
+   "reason": "The note quoted 'רַחֲמָו', which does not stand in 2Sam 24:14 (the verse has the unpointed ketiv רחמו), and 'אֲרַוְנָה', which stands in neither passage (2Sam 24:16 has the ketiv האורנה); the note now quotes 24:14 as printed and describes 24:16."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.22.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "לְהַגְדִּיל לְמַעְלָה is an intensifier ('to make exceedingly great'); it compares the house with nothing, and 'surpassing' went beyond the text."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.22.6a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "David"
+   },
+   "reason": "The entry's excerpt centres on the word of YHWH that David reports (וַיְהִי עָלַי דְּבַר־יְהוָה … לֹא־תִבְנֶה בַיִת לִשְׁמִי); the same reported oracle in 1Chr.28.3a is typed god with mediator David, and typing is made consistent."
+  },
+  {
+   "op": "nochange",
+   "id": "1Chr.22.6a",
+   "finding": "ENG 22:6 'Then He called' capitalises He as if God",
+   "reason": "The capital stands in the JPS 1917 source edition; it is a display matter of a Hebrew Bible book, for which no settext operation is provided, and it does not affect the entry."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.22.9a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "David"
+   },
+   "reason": "The excerpt is YHWH's first-person oracle quoted by David (הוּא־יִבְנֶה בַיִת לִשְׁמִי); 1Chr.28.3a and 1Chr.28.6a type the same reported speech god with mediator David."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.23.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "וַיְהִי־יַחַת הָרֹאשׁ וְזִיזָה הַשֵּׁנִי is an ordinal sequence and לֹא־הִרְבּוּ בָנִים a statement of number; neither is comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.23.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "יְרִיָּהוּ הָרֹאשׁ אֲמַרְיָה הַשֵּׁנִי … is a sequence fixed by lot or birth order, not comparative wording; an ordinal list is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.24.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "וַיֵּצֵא הַגּוֹרָל הָרִאשׁוֹן … is a sequence fixed by lot or birth order, not comparative wording; an ordinal list is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.24.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "אָבוֹת הָרֹאשׁ לְעֻמַּת אָחִיו הַקָּטָן states that the head and the youngest cast lots alike; it denies precedence rather than ranking, and 1Chr.25.7a and 1Chr.26.12a treat the parallel formula without a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.25.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "וַיֵּצֵא הַגּוֹרָל הָרִאשׁוֹן לְאָסָף … is a sequence fixed by lot or birth order, not comparative wording; an ordinal list is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.26.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "שִׁמְרִי הָרֹאשׁ … וַיְשִׂימֵהוּ אָבִיהוּ לְרֹאשׁ reports an appointment to headship; no comparative wording sets him over his brothers."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.26.20a",
+   "field": "claim",
+   "value": "The narrator states that of the Levites, Ahijah (so the Hebrew; see flag) was over the treasuries of the house of God and the treasuries of the dedicated things, and that the sons of Ladan the Gershonite, heads of fathers' houses, the Jehielites Zetham and Joel his brother, were over the treasuries of the house of YHWH.",
+   "reason": "The claim omitted the first clause of 1Chr 26:20 (וְהַלְוִיִּם אֲחִיָּה עַל־אוֹצְרוֹת בֵּית הָאֱלֹהִים וּלְאֹצְרוֹת הַקֳּדָשִׁים), which the excerpt quotes; it is now included with reference to the existing flag on the reading אֲחִיָּה."
+  },
+  {
+   "op": "set",
+   "id": "1Chr.27.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "הָרֹאשׁ לְכָל־שָׂרֵי הַצְּבָאוֹת names a headship; it is an office, not comparative wording."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.27.7a",
+   "ref": "1Chr.11.26",
+   "note": "Name shared with David's mighty men: 'עֲשָׂה־אֵל אֲחִי יוֹאָב' (11:26); Ira son of Ikkesh the Tekoite (27:9) appears at 11:28.",
+   "reason": "The note quoted 'עִירָא בֶן־עִקֵּשׁ הַתְּקוֹעִי' under the link to 1Chr 11:26, but that wording stands in 11:28; the note now quotes only 11:26 and describes 11:28."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Chr.27.16a",
+   "ref": "1Sam.16.6",
+   "reason": "1Chr 27:18 has אֱלִיהוּ מֵאֲחֵי דָוִיד and 1Sam 16:6 has אֱלִיאָב; the passages share neither wording nor a connection the text draws, and the identification rests on an assumption the entry's own ambiguity field says the text does not state."
+  },
+  {
+   "op": "renote",
+   "id": "1Chr.28.19a",
+   "ref": "Exod.32.16",
+   "note": "Shared root: 'בִּכְתָב מִיַּד יְהוָה' (1Chr 28:19) and 'וְהַמִּכְתָּב מִכְתַּב אֱלֹהִים' (Exod 32:16): a writing from God.",
+   "reason": "The note quoted only the Exodus form; a link resting on a shared root must quote the forms in both passages and say so."
+  }
+ ],
+ "unitemised": []
+}

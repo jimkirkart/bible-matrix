@@ -1,0 +1,214 @@
+{
+ "unit": "Num-03",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Num.18.14a",
+   "field": "claim",
+   "value": "YHWH gives Aaron every devoted thing and every firstborn offered to YHWH, human or animal; the firstborn of humans and of unclean animals must be redeemed, and 'its redeemed' (פְדוּיָו) are redeemed from a month old at five sanctuary shekels of twenty gerahs; the firstborn of cattle, sheep and goats are holy and not redeemed: their blood is dashed on the altar, their fat burned, and their meat belongs to the priest like the wave breast and right thigh.",
+   "reason": "Num 18:16 sets the price for פְדוּיָו without saying whether it covers unclean animals as well as humans; the claim no longer extends the five-shekel price to animals."
+  },
+  {
+   "op": "set",
+   "id": "Num.19.7a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag named a difficulty of sense (handlers of the purification material become unclean), not an uncertainty of reading, syntax or text; the pass-1 brief excludes flags for difficulty alone."
+  },
+  {
+   "op": "set",
+   "id": "Num.20.2a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the people",
+    "mediator": null
+   },
+   "reason": "The complaint of 20:3-5 is voiced by the people as a group; the schema types a people or crowd voice as collective."
+  },
+  {
+   "op": "set",
+   "id": "Num.20.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Moses",
+     "ref": "Num.20.12",
+     "note": "YHWH says to Moses and Aaron לֹא־הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי; Num 20:24 says they rebelled against his mouth (מְרִיתֶם אֶת־פִּי)."
+    }
+   ],
+   "reason": "The verdict in 20:12 and 20:24 is spoken by YHWH, so the evaluator is God rather than 'text'."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.20.14a",
+   "ref": "Gen.25.30",
+   "reason": "Gen 25:30 shares only the name Edom with Num 20:14; the word אָחִיךָ does not stand there, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.20.14a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "Israel (message sent by Moses)",
+    "mediator": null
+   },
+   "reason": "The message is framed כֹּה אָמַר אָחִיךָ יִשְׂרָאֵל and speaks in the first person plural of Israel; Moses sends the messengers but is not the voice of the message."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.20.18a",
+   "ref": "Deut.2.4",
+   "reason": "Deut 2:4 quotes no wording shared with Num 20:18-21 and gives a differing account; the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Num.21.16a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "Israel (singing)",
+    "mediator": null
+   },
+   "reason": "Num 21:17 has אָז יָשִׁיר יִשְׂרָאֵל; the song is a collective voice, typed collective."
+  },
+  {
+   "op": "renote",
+   "id": "Num.21.27a",
+   "ref": "Jer.48.45",
+   "note": "כִּי־אֵשׁ יָצְאָה מֵחֶשְׁבּוֹן (Num 21:28) / כִּי־אֵשׁ יָצָא מֵחֶשְׁבּוֹן (Jer 48:45); the woe אוֹי־לְךָ מוֹאָב אָבַד עַם־כְּמוֹשׁ follows in Jer 48:46 (Num 21:29 אָבַדְתָּ)",
+   "reason": "The note quoted the woe clause as standing in Jer 48:45, but it stands in 48:46; the note now quotes the wording each verse holds."
+  },
+  {
+   "op": "set",
+   "id": "Num.21.27a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the moshlim (makers of sayings)",
+    "mediator": null
+   },
+   "reason": "הַמֹּשְׁלִים is an anonymous group of speakers, typed collective."
+  },
+  {
+   "op": "set",
+   "id": "Num.21.21a",
+   "field": "flag",
+   "value": {
+    "reason": "LXX reportedly reads Jazer (יעזר) for MT עַז in 21:24 (unverified)."
+   },
+   "reason": "The entry records a divergence without a flag; the divergence has not been checked against an edition, so it is flagged as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Num.22.21a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי־הוֹלֵךְ הוּא",
+     "gloss": "because he was going",
+     "class": "causal",
+     "who": "God"
+    }
+   ],
+   "reason": "לְשָׂטָן לוֹ states the role in which the messenger stands ('as an adversary to him'), not a cause; it is removed and only the causal כִּי clause is kept."
+  },
+  {
+   "op": "set",
+   "id": "Num.22.35a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "messenger of YHWH"
+   },
+   "reason": "The messenger speaks the formula אֶת־הַדָּבָר אֲשֶׁר־אֲדַבֵּר אֵלֶיךָ אֹתוֹ, which God speaks in 22:20 and which is typed god there; divine speech relayed by a messenger is typed god with the messenger as mediator."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.22.36a",
+   "ref": "Deut.18.18",
+   "reason": "Num 22:38 (יָשִׂים אֱלֹהִים בְּפִי) and Deut 18:18 (וְנָתַתִּי דְבָרַי בְּפִיו) share only the noun 'mouth' with different verbs; the link is thematic and is removed."
+  },
+  {
+   "op": "retarget",
+   "id": "Num.23.13a",
+   "ref": "Num.23.4",
+   "new": "Num.23.5",
+   "note": "וַיִּקָּר יְהוָה אֶל־בִּלְעָם וַיָּשֶׂם דָּבָר בְּפִיו וַיֹּאמֶר שׁוּב אֶל־בָּלָק וְכֹה תְדַבֵּר (23:16) / וַיָּשֶׂם יְהוָה דָּבָר בְּפִי בִלְעָם וַיֹּאמֶר שׁוּב אֶל־בָּלָק וְכֹה תְדַבֵּר (23:5)",
+   "reason": "The quoted wording stands in Num 23:5, not 23:4 (which has only וַיִּקָּר); the link now points to 23:5 and quotes both verses."
+  },
+  {
+   "op": "set",
+   "id": "Num.24.18a",
+   "field": "claim",
+   "value": "Balaam declares that Edom will be a possession and Seir, his enemies (אֹיְבָיו), will be a possession, while Israel acts valiantly, and that one from Jacob will rule and destroy the survivor from the city.",
+   "reason": "The claim resolved the apposition שֵׂעִיר אֹיְבָיו as 'possessions of their enemies'; it now keeps the Hebrew construction open."
+  },
+  {
+   "op": "set",
+   "id": "Num.24.18a",
+   "field": "ambiguity",
+   "value": "שֵׂעִיר אֹיְבָיו: אֹיְבָיו may stand in apposition to Seir ('Seir, his enemies') or name those who take possession.",
+   "reason": "The apposition is left open by the text and is now recorded."
+  },
+  {
+   "op": "set",
+   "id": "Num.24.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית גּוֹיִם may mean first in time or foremost in rank, as the note itself admitted; the text sets no explicit comparison, so the priority is removed and the open meaning recorded in ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Num.24.20a",
+   "field": "ambiguity",
+   "value": "רֵאשִׁית גּוֹיִם may mean first of the nations in time or foremost in rank.",
+   "reason": "The two readings are recorded here instead of in a priority."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.24.20a",
+   "ref": "Exod.17.14",
+   "reason": "Exod 17:14 (מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק) shares only the name Amalek with Num 24:20 (וְאַחֲרִיתוֹ עֲדֵי אֹבֵד); the link is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Num.24.8a",
+   "ref": "Gen.12.3",
+   "note": "shared root: מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר (Num 24:9) / וַאֲבָרֲכָה מְבָרְכֶיךָ וּמְקַלֶּלְךָ אָאֹר (Gen 12:3)",
+   "reason": "The note named roots only; both verses share the participle of ברך with suffix and the root ארר, now quoted in their actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "Num.25.4a",
+   "ref": "2Sam.21.6",
+   "note": "shared root: וְהוֹקַע אוֹתָם לַיהוָה (Num 25:4) / וְהוֹקַעֲנוּם לַיהוָה (2 Sam 21:6)",
+   "reason": "The link is kept because both verses use the rare Hiphil of יקע with לַיהוָה; the note now quotes the actual forms instead of the unpointed root."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.25.10a",
+   "ref": "Exod.20.5",
+   "reason": "Num 25:11 (בְּקַנְאוֹ אֶת־קִנְאָתִי) and Exod 20:5 (אֵל קַנָּא) share only the root קנא in different constructions, and no formula is repeated; the link is removed, as other single-root links in this batch were."
+  },
+  {
+   "op": "renote",
+   "id": "Num.25.19a",
+   "ref": "Num.1.2",
+   "note": "שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל (Num 1:2 and Num 26:2); the clause מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כָּל־יֹצֵא צָבָא בְּיִשְׂרָאֵל stands in Num 1:3 and Num 26:2",
+   "reason": "The note quoted unpointed wording, part of which stands in Num 1:3 rather than 1:2; it now gives the pointed forms and places each phrase."
+  },
+  {
+   "op": "set",
+   "id": "Num.26.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "רְאוּבֵן בְּכוֹר יִשְׂרָאֵל states birth order and the head of a list without comparison; the priority is removed, as at Num.1.20a."
+  }
+ ],
+ "unitemised": []
+}

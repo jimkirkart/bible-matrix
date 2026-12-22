@@ -1,0 +1,136 @@
+{
+ "unit": "3Macc-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "3Macc.6.37a",
+   "field": "priority",
+   "value": null,
+   "reason": "'μεγαλοδόξως' (6.39, 'gloriously') is an adverb of manner, neither comparative nor superlative, and compares nothing."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.6.37a",
+   "field": "flag",
+   "value": null,
+   "reason": "6.38 counts 'ἀπὸ πέμπτης καὶ εἰκάδος τοῦ Παχὼν ἕως τῆς τετάρτης τοῦ Ἐπιφί' as forty days; counted inclusively (6 days of Pachon, 30 of Payni, 4 of Epiphi) the figures agree, so the doubt recorded in the flag is unfounded."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.6.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὁ μεγαλόδοξος' (6.18, 'of great glory') is a divine epithet, not a superlative, and the text compares God with no one here."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.6.36a",
+   "field": "priority",
+   "value": null,
+   "reason": "'οὐ πότου χάριν καὶ λιχνείας, σωτηρίας δὲ' is a plain 'not X but Y' statement of the festival's reason and contains no comparative or superlative."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.6.9a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'μὴ τοῖς ματαίοις οἱ ματαιόφρονες εὐλογησάτωσαν' is a jussive prohibition addressed in prayer, not a purpose clause; it was misclassed as a negative purpose."
+  },
+  {
+   "op": "rmlink",
+   "id": "3Macc.6.9a",
+   "ref": "Ps.79.10",
+   "reason": "The taunt in 3 Macc 6.11 ('Οὐδὲ ὁ θεὸς αὐτῶν ἐρύσατο αὐτούς') and Ps 79:10 ('אַיֵּה אֱלֹהֵיהֶם') share a theme but no wording, and the text does not point to the psalm."
+  },
+  {
+   "op": "retarget",
+   "id": "3Macc.2.4a",
+   "ref": "Gen.7.17",
+   "new": "Gen.6.17",
+   "note": "the flood brought to destroy: 'ἐπαγαγὼν αὐτοῖς ἀμέτρητον ὕδωρ ... διέφθειρας' (3 Macc 2.4) ~ 'מֵבִיא אֶת־הַמַּבּוּל מַיִם ... לְשַׁחֵת' (Gen 6:17)",
+   "reason": "The note quoted only the source's words and Gen 7:17 shares no corresponding wording; Gen 6:17 has the matching sequence of bringing water to destroy (מֵבִיא ~ ἐπαγαγών, מַיִם ~ ὕδωρ, לְשַׁחֵת ~ διέφθειρας)."
+  },
+  {
+   "op": "rmlink",
+   "id": "3Macc.2.6a",
+   "ref": "Exod.15.1",
+   "reason": "'ἤνεσάν σε τὸν παντοκράτορα' (2.8) and 'אָז יָשִׁיר־מֹשֶׁה' (Exod 15:1) share a theme of praise but no wording; the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.2.6a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'ἐγνώρισας τὴν σὴν δύναμιν' is the main verb of the clause, not a result clause, so it is not recorded under purposes."
+  },
+  {
+   "op": "renote",
+   "id": "3Macc.7.21a",
+   "ref": "3Macc.2.29",
+   "note": "'ἐξ ἀπογραφῆς' (7.22) and 'τούς τε ἀπογραφομένους' (2.29), shared root: the goods are restored according to the registration first ordered against the Jews",
+   "reason": "The note quoted the lemma 'ἀπογράφω', which stands in neither passage; it now quotes the actual forms in both verses and states that the connection rests on a shared root."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.1.8a",
+   "finding": "μᾶλλον and ὡς τάχιστα in 1.8 are not recorded as rankings.",
+   "reason": "'συνέβη μᾶλλον αὐτὸν προθυμηθῆναι, ὡς τάχιστα ... παραγενέσθαι' intensifies the king's eagerness and haste and sets nothing above anything else; intensifiers are not recorded as rankings."
+  },
+  {
+   "op": "set",
+   "id": "3Macc.5.42a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ἀτελέστατον … ὅρκον",
+    "note": "The oath is called 'most unfulfilled' (superlative), i.e. never to be carried out. The same passage also uses the superlative 'τοὺς εὐκαιροτάτους τόπους' (5.44, 'the most convenient places'), recorded in the same way as 'εὐκαιροτάτῳ' at 3Macc.4.11a."
+   },
+   "reason": "The superlative in 5.44 was not recorded, although the comparable 'εὐκαιροτάτῳ' at 4.11 is recorded."
+  },
+  {
+   "op": "settext",
+   "book": "3Macc",
+   "key": "5.9",
+   "english": "Their litany so earnest went up to heaven. [English 5:9] [wording corrected; the digital source text reads \"[Included in the English given at v. 5:8]\"]",
+   "reason": "The 5.9 line pointed to the English of 5.8, but the English for 'τούτων μὲν οὖν ἡ λιτανία ἐκτενῶς ἀνέβαινεν εἰς τὸν οὐρανόν' stood at the start of the 5.10 line; it is placed on its own line without change of wording."
+  },
+  {
+   "op": "settext",
+   "book": "3Macc",
+   "key": "5.10",
+   "english": "Then Hermon, who had filled his merciless elephants with copious draughts of mingled wine and frankincense, came early to the palace to certify the king thereof. [English 5:10] [wording corrected; the digital source text reads \"Their litany so earnest went up to heaven. Then Hermon, who had filled his merciless elephants with copious draughts of mingled wine and frankincense, came early to the palace to certify the king thereof. [English 5:9, 5:10]\"]",
+   "reason": "The English of 5.9 is moved to the 5.9 line; the remaining wording of the 5.10 line is unchanged."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.6.1a",
+   "finding": "The English of 6.1 reads 'an illustrious priest' where the Greek has 'τῶν ἀπὸ τῆς χώρας Ἰουδαίων'.",
+   "reason": "The English follows a base text with a different reading and is not a digital slip; the entry follows the Greek and does not call Eleazar a priest."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.1.8a",
+   "finding": "The English of 1.9 reads 'the Greatest God' where the Greek has 'τῷ πιστῷ θεῷ'.",
+   "reason": "This is a base-text difference in the English edition, not a digital slip; the entry follows the Greek."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.7.16a",
+   "finding": "Words are missing from the Greek of 7.16 between 'ἐκ τῆς πόλεως' and 'βοῆς'.",
+   "reason": "Source defect, already flagged on 3Macc.7.16a; the printed Greek is not altered by correction operations."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.7.19a",
+   "finding": "Words are lost at the join of 7.20 and 7.21.",
+   "reason": "Source defect, already flagged on 3Macc.7.19a."
+  },
+  {
+   "op": "nochange",
+   "id": "3Macc.2.2a",
+   "finding": "Greek 2.1 is missing; the name Simon in the speaker field comes from outside the file.",
+   "reason": "The absence of 2.1 is disclosed and flagged on 3Macc.2.2a; the finding itself records no entry error."
+  }
+ ],
+ "unitemised": []
+}

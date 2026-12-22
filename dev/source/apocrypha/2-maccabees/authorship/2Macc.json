@@ -1,0 +1,704 @@
+{
+ "book": "2Macc",
+ "name": "2 Maccabees",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "2 Macc 1:1-9",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+1%3A1&version=NRSVUE",
+   "states": "Letter from the Jews in Jerusalem and Judea to their brothers the Jews in Egypt, recalling an earlier letter of year 169 under Demetrius (1:7) and urging them to keep the days of tabernacles in Chislev (1:9); the dating 'year 188' stands at 1:9/1:10 (placement differs between editions).",
+   "bearing": "Prefixed letter with its own senders, addressees and date; year 188 of the Seleucid era is conventionally 124 BC (tier-6 conversion)."
+  },
+  {
+   "ref": "2 Macc 1:10-2:18",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+1%3A10&version=NRSVUE",
+   "states": "Second letter: those in Jerusalem and Judea and the senate and Judas to Aristobulus, teacher of King Ptolemy, of the family of the anointed priests, and to the Jews in Egypt, urging the purification festival of 25 Chislev (1:18).",
+   "bearing": "A second prefixed letter claiming Judas among its senders; undated in itself."
+  },
+  {
+   "ref": "2 Macc 2:13-15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A13&version=NRSVUE",
+   "states": "Nehemiah founded a library and collected books about kings and prophets, the writings of David and letters of kings about votive offerings; Judas likewise collected the books lost in the war.",
+   "bearing": "A claim about book collection; relevant to canon formation, not to this book's authorship."
+  },
+  {
+   "ref": "2 Macc 2:19-32",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A19&version=NRSVUE",
+   "states": "The epitomist states that the history of Judas Maccabeus and his brothers, the purification of the temple and the appearances from heaven, set forth by Jason of Cyrene in five books, he will try to abridge into a single book, for the pleasure, ease of memory and profit of readers, leaving precise detail to the original historian.",
+   "bearing": "Direct self-testimony: the book is an epitome by an unnamed abridger of a five-volume work by Jason of Cyrene."
+  },
+  {
+   "ref": "2 Macc 15:37-39",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+15%3A37&version=NRSVUE",
+   "states": "Since Nicanor's affairs turned out so and the city was held by the Hebrews from that time, the author ends his account; if well composed that was his wish, if poorly, that was the best he could do.",
+   "bearing": "First-person epilogue by the epitomist; marks the narrative end at Nicanor's defeat."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Heb 11:35",
+   "link": "https://www.biblegateway.com/passage/?search=Hebrews+11%3A35&version=NASB",
+   "states": "Others were tortured, not accepting their release, so that they might obtain a better resurrection.",
+   "bearing": "Possible allusion to the martyrdoms of 2 Macc 6:18-7:42 (which stress resurrection, 7:9, 7:14). The book is not named; the allusion is an inference and is contested only in degree. Scholarly support not verified this pass."
+  },
+  {
+   "ref": "4 Macc 1:7-12; 5-18",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+1%3A7&version=NRSVUE",
+   "states": "4 Maccabees proves its thesis from Eleazar, the seven brothers and their mother.",
+   "bearing": "Retells the martyrdoms narrated in 2 Macc 6:18-7:42; dependence on 2 Maccabees is a scholarly inference (the source is not named)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Jerome, Prologus Galeatus",
+   "tier": 5,
+   "date": "c. AD 391-392",
+   "states": "The second book of Maccabees is Greek, which can be shown from its style; books outside the Hebrew list are among the apocrypha.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, in Eusebius EH 6.25",
+   "tier": 4,
+   "date": "Origen d. c. AD 254",
+   "states": "'Besides these there are the Maccabees' (plural), outside the 22 books.",
+   "direct_or_inference": "Direct for 'the Maccabees' outside the 22; whether 2 Maccabees is included in Origen's phrase is inference. The Semitic title Origen gives (Sarbeth Sabanaiel) suits a Hebrew book; whether 2 Maccabees is included in his phrase is doubtful (inference).",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit as books 'not indeed included in the Canon, but appointed by the Fathers to be read'. Maccabees is not mentioned anywhere in the letter. Bearing: Maccabees is neither in the canon nor among the books to be read.",
+   "direct_or_inference": "Direct as to the letter; absence of Maccabees",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical books; which two is not stated (Inference: 1 and 2 Maccabees).",
+   "direct_or_inference": "Direct as to the list; identification of the two books is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 5.14",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Refers to Aristobulus as one 'who is mentioned by the composer of the epitome of the books of the Maccabees' (Stromata 5.14, ANF translation), which is direct early testimony to the book's self-description as an epitome (cf. 2 Macc 1:10; 2:23-28).",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": "https://ccel.org/ccel/schaff/anf02.vi.iv.v.xiv.html",
+   "verified": "fetched; CCEL, Ante-Nicene Fathers vol. 2, Stromata Book V chapter XIV",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Origen, De Principiis 2.1.5; Exhortation to Martyrdom 22-27",
+   "tier": 4,
+   "date": "c. AD 220-235",
+   "states": "Origen, De Principiis 2.1.5, cites the mother of the seven martyrs urging her son to 'look at the heaven and the earth' (2 Macc 7:28), naming the source as 'the book of Maccabees'. Exhortation to Martyrdom 22-27 not checked in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/en/works/cpg-1482-1/versions/origen-de-principiis/divisions/80",
+   "verified": "fetched; English translation of De Principiis 2.1.5 (BKV, Fribourg)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Cyprian; Hippolytus (use of the martyr narrative)",
+   "tier": 4,
+   "date": "c. AD 200-258",
+   "states": "Cyprian, Ad Fortunatum (Exhortation to Martyrdom) 11, retells the martyrdom of the seven brothers and their mother under Antiochus (2 Macc 7) as an exemplum (Direct). Hippolytus' use of the martyr narrative is not verified: the passage of his On Daniel opened (BKV division 35, section 32, on Dan 11) names Mattathias and Judas Maccabaeus and cites 1 Macc 2 only.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/works/cpl-45-1/versions/exhortation-to-martyrdom-addressed-to-fortunatus/divisions/31",
+   "verified": "fetched; BKV English text of Cyprian, Ad Fortunatum (Exhortation to Martyrdom) ch. 11",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Augustine, City of God 18.36",
+   "tier": 5,
+   "date": "c. AD 420 (post-AD 300 reception)",
+   "states": "Reported by the auditor to say that the books of the Maccabees are accepted by the Church, not by the Jews. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/552",
+   "verified": "fetched; English translation of City of God 18.36 on the Bibliothek der Kirchenväter site",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The book is an epitome (2:23) of Jason of Cyrene's five books, composed in Greek; the prefixed letters (1:1-2:18) are separate documents; the first letter is dated SE 188 = 124 BC by Abel and Habicht (Schwartz: 143 BC, per Doran's introduction, opened); the epitome is variously dated from the later 2nd century BC to before the Roman period.",
+   "holders": "Hermeneia commentary on 2 Maccabees (R. Doran, Fortress Press introduction); D. R. Schwartz (Commentaries on Early Jewish Literature) reviewed in BMCR 2009.05.51. Specific dates per scholar not verified this pass.",
+   "basis": "2:19-32; 1:1-10; Greek rhetorical style.",
+   "tier": 6,
+   "link": "https://ms.fortresspress.com/downloads/9780800660505kIntro.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Review of Schwartz, 2 Maccabees.",
+   "holders": "BMCR 2009.05.51",
+   "basis": "Review",
+   "tier": 6,
+   "link": "https://bmcr.brynmawr.edu/?p=26793",
+   "verified": "fetched; BMCR review page"
+  }
+ ],
+ "conflicts": [
+  "Two authorial layers are stated by the text itself (Jason of Cyrene, 2:23; the epitomist, 2:19-32, 15:37-39) and the prefixed letters name yet other senders (1:1, 1:10). These are not to be collapsed into one author.",
+  "The second letter (1:10-2:18) relates the death of Antiochus in a temple of Nanea (1:13-16); 2 Macc 9 narrates his death by disease on the way from Persia; 1 Macc 6:1-16 narrates his death in Babylon/Persia from grief. Three accounts, recorded without harmonizing.",
+  "2 Macc 2:21 and 3:24-28 narrate heavenly apparitions; 1 Maccabees narrates none. Different registers."
+ ],
+ "author": {
+  "summary": "Epitomist unnamed (2:19-32; 15:37-39), abridging Jason of Cyrene's five books (2:23); prefixed letters from Jerusalem Jews.",
+  "detail": "The book testifies directly to its own composite origin: an unnamed epitomist abridged into one book a five-volume history by Jason of Cyrene (2:23), and speaks in the first person in the preface (2:19-32) and epilogue (15:37-39). Two letters from the Jews of Jerusalem and Judea to the Jews of Egypt (1:1-9; 1:10-2:18) stand before the preface; the second names Judas among its senders. Who joined the letters to the epitome is not stated. Jason of Cyrene is otherwise unknown to the witnesses consulted."
+ },
+ "composition_date": {
+  "summary": "Jason's work: after 161 BC (Nicanor), otherwise unknown. Letters: 143/142 BC recalled, 124 BC dated. Epitome: not established; scholarship later 2nd to 1st c. BC.",
+  "detail": "The narrative ends with Nicanor's defeat on 13 Adar (15:36), conventionally 161 BC, giving a terminus post quem for Jason and the epitomist. The first letter cites an earlier letter of year 169 (1:7) and is itself dated year 188 (conventionally 124 BC). If Heb 11:35 alludes to 2 Macc 7, the martyr narrative was known by the date of Hebrews (itself not established); 4 Maccabees' retelling likewise gives a later bound if dependence is accepted."
+ },
+ "original_audience": {
+  "summary": "Letters: the Jews in Egypt (1:1, 1:10) and Aristobulus. Epitome: unnamed 'those who wish to read' (2:25).",
+  "detail": "The prefixed letters are addressed directly to the Jews of Egypt and, in the second, to Aristobulus, teacher of King Ptolemy (1:10). The epitomist addresses readers in general: those who wish to read, those who wish to memorize, and all who come upon the book (2:25). That the epitome's first readers were Greek-speaking diaspora Jews is inference from the language and the letters' address.",
+  "basis": "direct: 1:1, 1:10, 2:25; inference: Greek composition"
+ },
+ "purpose_then": {
+  "summary": "Letters: to urge Egyptian Jews to keep the Chislev festival (1:9, 1:18). Epitome: to give readers pleasure, ease of memory and profit (2:25).",
+  "detail": "The letters state their purpose: that the Jews in Egypt keep the days of tabernacles in Chislev, i.e. the purification of the temple (1:9, 1:18). The epitomist states his own: to abridge for readers' enjoyment, ease of memorizing and benefit (2:24-25). The narrative also institutes the day of Nicanor (15:36). The epitomist's theological comments (e.g. 6:12-17, that punishments are for discipline) are his own statements of how to read the events."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name; Heb 11:35 possibly alludes to 2 Macc 7; 4 Maccabees retells its martyrdoms.",
+  "detail": "No canonical book names 2 Maccabees. Heb 11:35 describes those tortured who refused release to obtain a better resurrection, which matches 2 Macc 6-7; this is an allusion by inference, not a citation. 4 Maccabees builds its argument on the martyrs of 2 Macc 6:18-7:42. 2 Macc 2:13-15 itself contributes a statement about collecting the books of kings, prophets and David."
+ },
+ "certainty": [
+  {
+   "claim": "The book is an abridgement of Jason of Cyrene's five books.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (2:23)",
+   "confidence": "High"
+  },
+  {
+   "claim": "The first prefixed letter is dated SE 188 (124 BC).",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Direct date; conversion inference; placement of the date between 1:9 and 1:10 is debated",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Heb 11:35 alludes to 2 Macc 7.",
+   "tiers": "scripture",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Date of the epitome.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Whether 'year 188' belongs to the first letter's end (1:9) or the second letter's opening (1:10a): the analyst's source text places it at the head of 1:10; editions differ.",
+  "Authenticity of the second letter (Judas as sender) is not assessed.",
+  "Dates of Jason of Cyrene and of the epitomist: open Doran (Hermeneia) and Schwartz in Pass 2.",
+  "Scholarly literature on Heb 11:35 and 2 Macc 7 was not consulted (search budget exhausted).",
+  "Verify the auditor-reported witnesses: Clement of Alexandria, Stromata 5.14 ('the compiler of the epitome'); Origen, De Principiis 2.1.5 and Exhortation to Martyrdom 22-27; Cyprian and Hippolytus; Augustine, City of God 18.36. If Clement or Origen is confirmed, the written lane's upper bound moves to c. AD 200 or c. 235."
+ ],
+ "timeline": {
+  "then": {
+   "from": -187,
+   "to": -124,
+   "basis": "Narrative from Seleucus IV (3:1) to Nicanor's defeat (15:36); prefixed letters set 143/142-124 BC. BC conversions are tier-6.",
+   "positions": [
+    {
+     "label": "narrative: Heliodorus under Seleucus IV to Nicanor's day",
+     "from": -187,
+     "to": -161,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "prefixed letters: year 169 recalled to year 188",
+     "from": -143,
+     "to": -124,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -161,
+   "to": 392,
+   "basis": "Terminus post quem 161 BC (direct); first letter dated 124 BC; the epitome's upper bound is closed only by the earliest verified attestation that distinguishes the second book (Jerome, c. 392). Earlier citations (Clement, Origen) are reported by the auditor and would lower it if verified. Origen's 'the Maccabees' (EH 6.25) is not used, since whether it includes this book is doubtful.",
+   "positions": [
+    {
+     "label": "Jason's history and the epitome: after Nicanor's defeat (15:36); upper bound: earliest verified attestation naming the second book, Jerome, Prologus Galeatus ('the Second is Greek'), c. AD 391-392",
+     "from": -161,
+     "to": 392,
+     "tiers": "scripture, early versions and Jewish tradition"
+    },
+    {
+     "label": "first prefixed letter, year 188",
+     "from": -124,
+     "to": -124,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "scholarly window for the epitome (Doran; Schwartz; reported, not verified)",
+     "from": -150,
+     "to": -63,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -150,
+   "to": -63,
+   "basis": "Letters received by Egyptian Jews (direct); epitome readership not dated.",
+   "positions": [
+    {
+     "label": "Egyptian Jews receive the letters",
+     "from": -143,
+     "to": -124,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "epitome readership (analyst's reckoning from the scholarly window of Doran and Schwartz)",
+     "from": -150,
+     "to": -63,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Unnamed epitomist abridging Jason of Cyrene's five books (2:19-32); prefixed letters from Jerusalem",
+  "certainty": "Composite origin direct; epitomist and date not established",
+  "basis": "2 Macc 2:23 names Jason of Cyrene's five books as the source; the epitomist speaks in 2:19-32 and 15:37-39. Letters 1:1-2:18 address Egyptian Jews; first dated SE 188 (124 BC). Jerome: written in Greek. Heb 11:35 possibly alludes to ch. 7.",
+  "audience": "Letters: Jews in Egypt and Aristobulus (1:1, 1:10); epitome: 'those who wish to read' (2:25)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (c. AD 391-392). Source type: early versions and Jewish tradition. The second book of Maccabees is Greek, which can be shown from its style; books outside the Hebrew list are among the apocrypha. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, in Eusebius EH 6.25 (Origen d. c. AD 254). Source type: early Christian writers to c. AD 300. 'Besides these there are the Maccabees' (plural), outside the 22 books. Evidence: Direct for 'the Maccabees' outside the 22; whether 2 Maccabees is included in Origen's phrase is inference. The Semitic title Origen gives (Sarbeth Sabanaiel) suits a Hebrew book; whether 2 Maccabees is included in his phrase is doubtful (inference)..",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the letter; absence of Maccabees.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical … Evidence: Direct as to the list; identification of the two books is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 5.14 (c. AD 200). Source type: early Christian writers to c. AD 300. Refers to Aristobulus as one 'who is mentioned by the composer of the epitome of the books of the Maccabees' (Stromata 5.14, ANF translation), which is direct early testimony to the book's self-description as an epitome (cf. 2 Macc 1:10; 2:23-28). Evidence: Not established (Direct if verified).",
+    "link": "https://ccel.org/ccel/schaff/anf02.vi.iv.v.xiv.html",
+    "verified": "fetched; CCEL, Ante-Nicene Fathers vol. 2, Stromata Book V chapter XIV"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, De Principiis 2.1.5; Exhortation to Martyrdom 22-27 (c. AD 220-235). Source type: early Christian writers to c. AD 300. Origen, De Principiis 2.1.5, cites the mother of the seven martyrs urging her son to 'look at the heaven and the earth' (2 Macc 7:28), naming the source as 'the book of Maccabees'. Exhortation to Martyrdom 22-27 not checked in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1482-1/versions/origen-de-principiis/divisions/80",
+    "verified": "fetched; English translation of De Principiis 2.1.5 (BKV, Fribourg)"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Cyprian; Hippolytus (use of the martyr narrative) (c. AD 200-258). Source type: early Christian writers to c. AD 300. Cyprian, Ad Fortunatum (Exhortation to Martyrdom) 11, retells the martyrdom of the seven brothers and their mother under Antiochus (2 Macc 7) as an exemplum (Direct). Hippolytus' use of the martyr narrative is not verified: the passage of his On Daniel opened … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpl-45-1/versions/exhortation-to-martyrdom-addressed-to-fortunatus/divisions/31",
+    "verified": "fetched; BKV English text of Cyprian, Ad Fortunatum (Exhortation to Martyrdom) ch. 11"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Augustine, City of God 18.36 (c. AD 420 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to say that the books of the Maccabees are accepted by the Church, not by the Jews. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/552",
+    "verified": "fetched; English translation of City of God 18.36 on the Bibliothek der Kirchenväter site"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: The book is an epitome (2:23) of Jason of Cyrene's five books, composed in Greek; the prefixed letters (1:1-2:18) are separate documents; the first letter is dated SE 188 = 124 BC by Abel and Habicht … Held by: Hermeneia commentary on 2 Maccabees (R. Doran, Fortress Press introduction); D. R. Schwartz (Commentaries on Early Jewish Literature) reviewed in …. Basis: 2:19-32; 1:1-10; Greek rhetorical style.",
+    "link": "https://ms.fortresspress.com/downloads/9780800660505kIntro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Review of Schwartz, 2 Maccabees. Held by: BMCR 2009.05.51. Basis: Review",
+    "link": "https://bmcr.brynmawr.edu/?p=26793",
+    "verified": "fetched; BMCR review page"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book is an abridgement of Jason of Cyrene's five books.: confidence High; Direct (2:23); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The first prefixed letter is dated SE 188 (124 BC).: confidence Moderate; Direct date; conversion inference; placement of the date between 1:9 and 1:10 is debated; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Heb 11:35 alludes to 2 Macc 7.: confidence Moderate; Inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Date of the epitome.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Narrative from Seleucus IV (3:1) to Nicanor's defeat (15:36); prefixed letters set 143/142-124 BC. BC conversions are tier-6. Positions: narrative: Heliodorus under Seleucus IV to Nicanor's day (187–161 BC; scripture, modern critical scholarship); prefixed letters: year 169 recalled to year 188 (143–124 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Terminus post quem 161 BC (direct); first letter dated 124 BC; the epitome's upper bound is closed only by the earliest verified attestation that distinguishes the second book (Jerome, c. 392). Earlier citations (Clement, Origen) are reported by the auditor and would lower it if verified. Origen's 'the Maccabees' (EH 6.25) is not used, since whether it includes this book is doubtful. Positions: Jason's history and the epitome: after Nicanor's defeat (15:36); upper bound: earliest verified attestation naming the second book, Jerome, Prologus Galeatus ('the Second is Greek'), c. AD 391-392 (161 BC – AD 392; scripture, early versions and Jewish tradition); first prefixed letter, year 188 (c. 124 BC; scripture, modern critical scholarship); scholarly window for the epitome (Doran; Schwartz; reported, not verified) (150–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Letters received by Egyptian Jews (direct); epitome readership not dated. Positions: Egyptian Jews receive the letters (143–124 BC; scripture, modern critical scholarship); epitome readership (analyst's reckoning from the scholarly window of Doran and Schwartz) (150–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1, 1:10, 2:25; inference: Greek composition",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 187–124 BC. Written: 161 BC – AD 392. First received: 150–63 BC."
+ },
+ "sources": [
+  {
+   "title": "Jerome, Prologus Galeatus",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius EH 6.25",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Doran, 2 Maccabees (Hermeneia), introduction PDF",
+   "link": "https://ms.fortresspress.com/downloads/9780800660505kIntro.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "BMCR 2009.05.51 (review of Schwartz, 2 Maccabees)",
+   "link": "https://bmcr.brynmawr.edu/?p=26793",
+   "verified": "search"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Athanasius FL 39 (Maccabees not mentioned) and Carthage 397 (two books of Maccabees), both fetched; added Clement of Alexandria Strom. 5.14, Origen De Principiis and Exhortation to Martyrdom, Cyprian/Hippolytus and Augustine City of God 18.36 as unverified entries.",
+   "reason": "Major pre-300 witnesses and reception lists were missing; the pre-300 citations rest on the auditor's memory."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor); corpus-wide dating rule 3a, 3b",
+   "field": "timeline.written",
+   "change": "The open upper bound of the post-161 position closed by the earliest verified attestation (Jerome, c. 392) and the lane envelope recomputed (formerly -63, resting on an unverified scholarly window used as the lane's upper bound). The auditor's proposed Clement position (c. 200) is not entered because Clement is unverified; carried to unresolved.",
+   "reason": "The lane's upper bound rested solely on an unverified scholarly window, and one position had an open upper bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[1].direct_or_inference",
+   "change": "Added the note on the Semitic title.",
+   "reason": "The title appears to belong to a Semitic-titled book, probably not the Greek-composed 2 Maccabees."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (11 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (introduction to R. Doran, 2 Maccabees, Hermeneia, Fortress; the author is identified from internal references). The narrative is an epitome of Jason of Cyrene, whose work 'cannot be reclaimed'; Bunge's suggestion of five volumes is called 'not convincing' (the five books are the epitomist's own statement at 2:23); written in Greek; two prefixed letters ('basic consensus', after Bickermann); Abel and Habicht date the first letter to 124 BC, D. R. Schwartz to 143 BC. Position amended accordingly."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (introduction to R. Doran, 2 Maccabees, Hermeneia, Fortress; the author is identified from internal references). The narrative is an epitome of Jason of Cyrene, whose work 'cannot be reclaimed'; Bunge's suggestion of five volumes is called 'not convincing' (the five books are the epitomist's own statement at 2:23); written in Greek; two prefixed letters ('basic consensus', after Bickermann); Abel and Habicht date the first letter to 124 BC, D. R. Schwartz to 143 BC. Position amended accordingly."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].link",
+   "change": "null -> \"https://bkv.unifr.ch/en/works/cpg-1482-1/versions/origen-de-principiis/divisions/80\"",
+   "reason": "De Principiis 2.1.5 is confirmed; the Exhortation to Martyrdom passages remain unchecked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].verified",
+   "change": "\"none\" -> \"fetched; English translation of De Principiis 2.1.5 (BKV, Fribourg)\"",
+   "reason": "De Principiis 2.1.5 is confirmed; the Exhortation to Martyrdom passages remain unchecked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].states",
+   "change": "\"Reported by the auditor to cite 2 Maccabees by name, including 7:28. Not verified in this pass.\" -> \"Origen, De Principiis 2.1.5, cites the mother of the seven martyrs urging her son to 'look at the heaven and the earth' (2 Macc 7:28), naming the source as 'the book of Maccabees'. Exhortation to Martyrdom 22-27 not checked in this pass.\"",
+   "reason": "The translation names 'the book of Maccabees' and its footnote identifies the passage as 2 Mac. vii. 28."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; BMCR review page\"",
+   "reason": "BMCR 2009.05.51, review by Frank Shaw of Daniel R. Schwartz, 2 Maccabees (Commentaries on Early Jewish Literature; Berlin/New York: Walter de Gruyter, 2008)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/552\"",
+   "reason": "Chapter 36 ('About Esdras and the Books of the Maccabees') says of the books of the Maccabees: 'These are held as canonical, not by the Jews, but by the Church.'"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; English translation of City of God 18.36 on the Bibliothek der Kirchenväter site\"",
+   "reason": "Chapter 36 ('About Esdras and the Books of the Maccabees') says of the books of the Maccabees: 'These are held as canonical, not by the Jews, but by the Church.'"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://ccel.org/ccel/schaff/anf02.vi.iv.v.xiv.html\"",
+   "reason": "The CCEL chapter page for Stromata 5.14 contains the reference to Aristobulus as mentioned by the composer of the epitome of the books of the Maccabees."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; CCEL, Ante-Nicene Fathers vol. 2, Stromata Book V chapter XIV\"",
+   "reason": "The CCEL chapter page for Stromata 5.14 contains the reference to Aristobulus as mentioned by the composer of the epitome of the books of the Maccabees."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].states",
+   "change": "\"Reported by the auditor to refer to 'the compiler of the epitome of the Maccabean affairs', which would be direct early testimony to the book's self-description as an epitome. Not verified in this pass.\" -> \"Refers to Aristobulus as one 'who is mentioned by the composer of the epitome of the books of the Maccabees' (Stromata 5.14, ANF translation), which is direct early testimony to the book's self-description as an epitome (cf. 2 Macc 1:10; 2:23-28).\"",
+   "reason": "The ANF translation of Stromata 5.14 reads 'who is mentioned by the composer of the epitome of the books of the Maccabees'; the reference is confirmed and the 'Not verified' wording should be removed (direct_or_inference may now read 'Direct')."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://bkv.unifr.ch/works/cpl-45-1/versions/exhortation-to-martyrdom-addressed-to-fortunatus/divisions/31\"",
+   "reason": "Cyprian's use of 2 Macc 7 is confirmed at Ad Fortunatum 11; no passage of Hippolytus using 2 Macc 6-7 was found, so that half of the entry stays unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; BKV English text of Cyprian, Ad Fortunatum (Exhortation to Martyrdom) ch. 11\"",
+   "reason": "Cyprian's use of 2 Macc 7 is confirmed at Ad Fortunatum 11; no passage of Hippolytus using 2 Macc 6-7 was found, so that half of the entry stays unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].states",
+   "change": "\"Reported by the auditor to use the martyr narrative of 2 Macc 6-7. Passages not identified; not verified.\" -> \"Cyprian, Ad Fortunatum (Exhortation to Martyrdom) 11, retells the martyrdom of the seven brothers and their mother under Antiochus (2 Macc 7) as an exemplum (Direct). Hippolytus' use of the martyr narrative is not verified: the passage of his On Daniel opened (BKV division 35, section 32, on Dan 11) names Mattathias and Judas Maccabaeus and cites 1 Macc 2 only.\"",
+   "reason": "Ch. 11 reads \"Seven brethren were thus associating in martyrdom\" and \"After this the mother also dies with her children\", with footnotes to 2 Macc 7; the Hippolytus section cites 1 Maccabees, not 2 Macc 6-7."
+  }
+ ],
+ "display": {
+  "author": "Epitomist unnamed (2:19-32; 15:37-39), abridging Jason of Cyrene's five books (2:23); prefixed letters from Jerusalem Jews.",
+  "audience": "Letters: the Jews in Egypt (1:1, 1:10) and Aristobulus. Epitome: unnamed 'those who wish to read' (2:25).",
+  "purpose": "Letters: to urge Egyptian Jews to keep the Chislev festival (1:9, 1:18). Epitome: to give readers pleasure, ease of memory and profit (2:25).",
+  "function": "Not cited by name; Heb 11:35 possibly alludes to 2 Macc 7; 4 Maccabees retells its martyrdoms.",
+  "dates": "Events: 187–124 BC. Written: 161 BC – AD 392. First received: 150–63 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (c. AD 391-392). Source type: early versions and Jewish tradition. The second book of Maccabees is Greek, which can be shown from its style; books outside the Hebrew list are among the apocrypha. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, in Eusebius EH 6.25 (Origen d. c. AD 254). Source type: early Christian writers to c. AD 300. 'Besides these there are the Maccabees' (plural), outside the 22 books. Evidence: Direct for 'the Maccabees' outside the 22; whether 2 Maccabees is included in Origen's phrase is inference. The Semitic title Origen gives (Sarbeth Sabanaiel) suits a Hebrew book; whether 2 Maccabees is included in his phrase is doubtful (inference)..",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Athanasius' list of twenty-two Old Testament books counts 'Ezra, the first and second' as 'similarly one book' and 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4); sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, … Evidence: Direct as to the letter; absence of Maccabees.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. The list of canonical Scriptures includes 'Esdrae libri duo' ('two books of Esdras'; the page's footnote identifies them as Ezra and Nehemiah) and 'Machabaeorum libri duo' ('two books of the Maccabees'). Bearing: two books of Maccabees among the canonical … Evidence: Direct as to the list; identification of the two books is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 5.14 (c. AD 200). Source type: early Christian writers to c. AD 300. Refers to Aristobulus as one 'who is mentioned by the composer of the epitome of the books of the Maccabees' (Stromata 5.14, ANF translation), which is direct early testimony to the book's self-description as an epitome (cf. 2 Macc 1:10; 2:23-28). Evidence: Not established (Direct if verified).",
+    "link": "https://ccel.org/ccel/schaff/anf02.vi.iv.v.xiv.html",
+    "verified": "fetched; CCEL, Ante-Nicene Fathers vol. 2, Stromata Book V chapter XIV"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, De Principiis 2.1.5; Exhortation to Martyrdom 22-27 (c. AD 220-235). Source type: early Christian writers to c. AD 300. Origen, De Principiis 2.1.5, cites the mother of the seven martyrs urging her son to 'look at the heaven and the earth' (2 Macc 7:28), naming the source as 'the book of Maccabees'. Exhortation to Martyrdom 22-27 not checked in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpg-1482-1/versions/origen-de-principiis/divisions/80",
+    "verified": "fetched; English translation of De Principiis 2.1.5 (BKV, Fribourg)"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Cyprian; Hippolytus (use of the martyr narrative) (c. AD 200-258). Source type: early Christian writers to c. AD 300. Cyprian, Ad Fortunatum (Exhortation to Martyrdom) 11, retells the martyrdom of the seven brothers and their mother under Antiochus (2 Macc 7) as an exemplum (Direct). Hippolytus' use of the martyr narrative is not verified: the passage of his On Daniel opened … Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/works/cpl-45-1/versions/exhortation-to-martyrdom-addressed-to-fortunatus/divisions/31",
+    "verified": "fetched; BKV English text of Cyprian, Ad Fortunatum (Exhortation to Martyrdom) ch. 11"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Augustine, City of God 18.36 (c. AD 420 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to say that the books of the Maccabees are accepted by the Church, not by the Jews. Not verified in this pass. Evidence: Not established.",
+    "link": "https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/552",
+    "verified": "fetched; English translation of City of God 18.36 on the Bibliothek der Kirchenväter site"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: The book is an epitome (2:23) of Jason of Cyrene's five books, composed in Greek; the prefixed letters (1:1-2:18) are separate documents; the first letter is dated SE 188 = 124 BC by Abel and Habicht … Held by: Hermeneia commentary on 2 Maccabees (R. Doran, Fortress Press introduction); D. R. Schwartz (Commentaries on Early Jewish Literature) reviewed in …. Basis: 2:19-32; 1:1-10; Greek rhetorical style.",
+    "link": "https://ms.fortresspress.com/downloads/9780800660505kIntro.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Review of Schwartz, 2 Maccabees. Held by: BMCR 2009.05.51. Basis: Review",
+    "link": "https://bmcr.brynmawr.edu/?p=26793",
+    "verified": "fetched; BMCR review page"
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "The book is an abridgement of Jason of Cyrene's five books.: confidence High; Direct (2:23); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "The first prefixed letter is dated SE 188 (124 BC).: confidence Moderate; Direct date; conversion inference; placement of the date between 1:9 and 1:10 is debated; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Heb 11:35 alludes to 2 Macc 7.: confidence Moderate; Inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Date of the epitome.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: Narrative from Seleucus IV (3:1) to Nicanor's defeat (15:36); prefixed letters set 143/142-124 BC. BC conversions are tier-6. Positions: narrative: Heliodorus under Seleucus IV to Nicanor's day (187–161 BC; scripture, modern critical scholarship); prefixed letters: year 169 recalled to year 188 (143–124 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Terminus post quem 161 BC (direct); first letter dated 124 BC; the epitome's upper bound is closed only by the earliest verified attestation that distinguishes the second book (Jerome, c. 392). Earlier citations (Clement, Origen) are reported by the auditor and would lower it if verified. Origen's 'the Maccabees' (EH 6.25) is not used, since whether it includes this book is doubtful. Positions: Jason's history and the epitome: after Nicanor's defeat (15:36); upper bound: earliest verified attestation naming the second book, Jerome, Prologus Galeatus ('the Second is Greek'), c. AD 391-392 (161 BC – AD 392; scripture, early versions and Jewish tradition); first prefixed letter, year 188 (c. 124 BC; scripture, modern critical scholarship); scholarly window for the epitome (Doran; Schwartz; reported, not verified) (150–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Letters received by Egyptian Jews (direct); epitome readership not dated. Positions: Egyptian Jews receive the letters (143–124 BC; scripture, modern critical scholarship); epitome readership (analyst's reckoning from the scholarly window of Doran and Schwartz) (150–63 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1:1, 1:10, 2:25; inference: Greek composition",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

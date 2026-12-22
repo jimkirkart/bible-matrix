@@ -1,0 +1,1487 @@
+{
+ "book": "1Kgs",
+ "name": "1 Kings",
+ "corpus": "fp",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "note": "1-2 Kings are one book in the Hebrew reckoning (Baba Bathra 15a; Origen at EH 6.25). Authorship, composition and audience findings are shared between 1Kgs and 2Kgs; the 'then' lane differs.",
+ "internal_testimony": [
+  {
+   "ref": "1Kgs 11:41",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A41&version=NASB",
+   "states": "'The rest of the acts of Solomon ... are they not written in the book of the acts of Solomon?'",
+   "bearing": "First cited source."
+  },
+  {
+   "ref": "1Kgs 14:19",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+14%3A19&version=NASB",
+   "states": "Jeroboam's acts 'are written in the book of the chronicles of the kings of Israel'.",
+   "bearing": "First of 18 citations of the Israelite annals (1 Kgs 14:19; 15:31; 16:5, 14, 20, 27; 22:39; 2 Kgs 1:18; 10:34; 13:8, 12; 14:15, 28; 15:11, 15, 21, 26, 31)."
+  },
+  {
+   "ref": "1Kgs 14:29",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+14%3A29&version=NASB",
+   "states": "Rehoboam's acts 'are they not written in the book of the chronicles of the kings of Judah?'",
+   "bearing": "First of 15 citations of the Judahite annals (1 Kgs 14:29; 15:7, 23; 22:45; 2 Kgs 8:23; 12:19; 14:18; 15:6, 36; 16:19; 20:20; 21:17, 25; 23:28; 24:5)."
+  },
+  {
+   "ref": "1Kgs 6:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+6%3A1&version=NASB",
+   "states": "Solomon began the temple 'in the four hundred and eightieth year after the children of Israel were come out of the land of Egypt, in the fourth year of Solomon's reign'.",
+   "bearing": "The text's master chronological figure for the period from the Exodus; basis of the text-chronology positions in Josh-Judg."
+  },
+  {
+   "ref": "1Kgs 8:8",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+8%3A8&version=NASB",
+   "states": "The ark's staves 'are there unto this day'.",
+   "bearing": "Presupposes the temple standing: pre-586 material (source or edition)."
+  },
+  {
+   "ref": "1Kgs 9:13; 9:21; 10:12; 12:19",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+9%3A13&version=NASB",
+   "states": "Narrator's 'unto this day' notes (Cabul; Solomon's levy; the almug wood; Israel's rebellion against David's house).",
+   "bearing": "12:19 presupposes the two kingdoms still existing, i.e. before 722 BC, if contemporaneous with the writer."
+  },
+  {
+   "ref": "1Kgs 8:46-53",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+8%3A46-53&version=NASB",
+   "states": "Solomon prays that if Israel is carried captive 'unto the land of the enemy' and repents there, the LORD will hear and give them compassion before their captors.",
+   "bearing": "Envisions exile and repentance in exile; the strongest internal indicator of the audience addressed."
+  },
+  {
+   "ref": "1Kgs 13:2",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+13%3A2&version=NASB",
+   "states": "A man of God foretells that 'Josiah by name' will burn the priests' bones on the Bethel altar.",
+   "bearing": "Fulfilled in 2 Kgs 23:16; joins the two halves of the book."
+  },
+  {
+   "ref": "1Kgs 16:34",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+16%3A34&version=NASB",
+   "states": "Jericho rebuilt by Hiel 'according to the word of the LORD, which He spoke by the hand of Joshua'.",
+   "bearing": "Cites Josh 6:26 as fulfilled."
+  },
+  {
+   "ref": "1Kgs 2:27",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A27&version=NASB",
+   "states": "Abiathar removed 'that the word of the LORD might be fulfilled ... concerning the house of Eli'.",
+   "bearing": "Cites 1 Sam 2:27-36."
+  },
+  {
+   "ref": "1Kgs 11:36; 15:4",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A36&version=NASB",
+   "states": "A 'lamp' left to David in Jerusalem.",
+   "bearing": "The Davidic promise as a governing theme."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2Chr 9:29",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+9%3A29&version=NASB",
+   "states": "Solomon's acts 'are they not written in the words of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer concerning Jeroboam?'",
+   "bearing": "Chronicles names prophetic writers for Solomon's reign, where Kings cites 'the book of the acts of Solomon' (1 Kgs 11:41)."
+  },
+  {
+   "ref": "2Chr 12:15",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+12%3A15&version=NASB",
+   "states": "Rehoboam's acts are written 'in the histories of Shemaiah the prophet and of Iddo the seer'.",
+   "bearing": "Prophetic records of the reign."
+  },
+  {
+   "ref": "2Chr 13:22",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+13%3A22&version=NASB",
+   "states": "Abijah's acts are written 'in the commentary (midrash) of the prophet Iddo'.",
+   "bearing": "Prophetic record."
+  },
+  {
+   "ref": "2Chr 20:34",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+20%3A34&version=NASB",
+   "states": "Jehoshaphat's acts are written 'in the words of Jehu the son of Hanani, which is inserted in the book of the kings of Israel'.",
+   "bearing": "A prophet's record incorporated into a royal book: the canon's own description of how such books were compiled."
+  },
+  {
+   "ref": "2Chr 26:22",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+26%3A22&version=NASB",
+   "states": "'The rest of the acts of Uzziah ... did Isaiah the prophet, the son of Amoz, write.'",
+   "bearing": "A named prophet as historian of a reign."
+  },
+  {
+   "ref": "2Chr 32:32",
+   "link": "https://www.biblegateway.com/passage/?search=2+Chronicles+32%3A32&version=NASB",
+   "states": "Hezekiah's acts are written 'in the vision of Isaiah the prophet ... and in the book of the kings of Judah and Israel'.",
+   "bearing": "Links Isaiah's writing with the royal book; cf. Isa 36-39 = 2 Kgs 18-20."
+  },
+  {
+   "ref": "1Chr 9:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A1&version=NASB",
+   "states": "'All Israel were reckoned by genealogies; and, behold, they are written in the book of the kings of Israel.'",
+   "bearing": "Chronicles cites a 'book of the kings'."
+  },
+  {
+   "ref": "Jer 52:1-34",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+52%3A1-34&version=NASB",
+   "states": "Reproduces 2 Kgs 24:18-25:30 with small differences (e.g. 52:31 '25th day' vs 2 Kgs 25:27 '27th').",
+   "bearing": "Textual connection between Kings and Jeremiah, relevant to Baba Bathra's attribution; direction of dependence not stated."
+  },
+  {
+   "ref": "Sir 47:12-25",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+47%3A12-25&version=NRSVUE",
+   "states": "Solomon's wisdom and fall; the kingdom divided; Jeroboam 'who caused Israel to sin'.",
+   "bearing": "c. 190-180 BC; summary of 1 Kgs 3-12."
+  },
+  {
+   "ref": "Sir 48:1-25",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+48%3A1-25&version=NRSVUE",
+   "states": "Elijah, Elisha, Hezekiah, Isaiah; the people were 'carried out of their land'.",
+   "bearing": "Summary of 1 Kgs 17 - 2 Kgs 20."
+  },
+  {
+   "ref": "Sir 49:1-7",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+49%3A1-7&version=NRSVUE",
+   "states": "Josiah; 'all, except David and Hezekiah and Josiah, were defective'; the chosen city burned according to Jeremiah's prophecy.",
+   "bearing": "Evaluation of the kings in terms closely matching Kings' formulas; links the fall to Jeremiah."
+  },
+  {
+   "ref": "2Macc 2:13",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A13&version=NRSVUE",
+   "states": "Nehemiah founded a library and collected 'the books about the kings and prophets, and the writings of David'.",
+   "bearing": "Second/first-century BC witness to a collection including books about the kings; does not name Kings or its author."
+  },
+  {
+   "ref": "1Esd 1:33 (KJV/NRSV numbering; Greek and the project's local text 1:31)",
+   "link": "https://www.biblegateway.com/passage/?search=1+Esdras+1%3A33&version=NRSVUE",
+   "states": "Josiah's acts are written in the book of the histories of the kings of Judah, and what he did is reported in the book of the kings of Israel and Judah (paraphrase).",
+   "bearing": "Parallel to 2 Chr 35:27."
+  },
+  {
+   "ref": "Neh 13:26",
+   "link": "https://www.biblegateway.com/passage/?search=Nehemiah+13%3A26&version=NASB",
+   "states": "'Did not Solomon king of Israel sin by these things? ... even him did the foreign women cause to sin.'",
+   "bearing": "Cites 1 Kgs 3:12-13 and 11:1-8 as a warning."
+  },
+  {
+   "ref": "Mal 4:5 (MT 3:23)",
+   "link": "https://www.biblegateway.com/passage/?search=Malachi+4%3A5&version=NASB",
+   "states": "'Behold, I will send you Elijah the prophet before the coming of the great and terrible day of the LORD.'",
+   "bearing": "Elijah of 1 Kgs 17-2 Kgs 2 as an expected figure."
+  },
+  {
+   "ref": "Matt 12:42",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+12%3A42&version=NASB",
+   "states": "'The queen of the south ... came from the ends of the earth to hear the wisdom of Solomon.'",
+   "bearing": "Cites 1 Kgs 10:1-13; also Luke 11:31."
+  },
+  {
+   "ref": "Matt 6:29",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew+6%3A29&version=NASB",
+   "states": "'Even Solomon in all his glory was not arrayed like one of these.'",
+   "bearing": "Allusion to 1 Kgs 10."
+  },
+  {
+   "ref": "Luke 4:25-26",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+4%3A25-26&version=NASB",
+   "states": "'There were many widows in Israel in the days of Elijah, when the sky was shut up three years and six months ... but unto none of them was Elijah sent, save unto Zarephath, in the land of Sidon.'",
+   "bearing": "Jesus cites 1 Kgs 17:8-24; the duration differs from 1 Kgs 18:1."
+  },
+  {
+   "ref": "Rom 11:2-4",
+   "link": "https://www.biblegateway.com/passage/?search=Romans+11%3A2-4&version=NASB",
+   "states": "'Wot ye not what the scripture saith of Elijah?' (Gk. en Ēlia, 'in [the passage on] Elijah'), quoting 1 Kgs 19:10, 14, 18.",
+   "bearing": "Paul cites a section of Kings by its subject, a canonical way of referring to the book."
+  },
+  {
+   "ref": "Jas 5:17-18",
+   "link": "https://www.biblegateway.com/passage/?search=James+5%3A17-18&version=NASB",
+   "states": "Elijah prayed that it might not rain, and it rained not 'for three years and six months'; he prayed again and the heaven gave rain.",
+   "bearing": "Cites 1 Kgs 17-18 as example of prayer."
+  },
+  {
+   "ref": "Acts 7:47",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+7%3A47&version=NASB",
+   "states": "'But Solomon built Him a house.'",
+   "bearing": "Cites 1 Kgs 6-8."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a (baraita)",
+   "tier": 5,
+   "date": "baraita (Tannaitic attribution), compiled c. AD 500",
+   "states": "'Jeremiah wrote the book which bears his name, the Book of Kings, and Lamentations.'",
+   "direct_or_inference": "Direct (attribution); no reasoning given.",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b",
+   "tier": 5,
+   "date": "compiled c. AD 500",
+   "states": "Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah. Kings is placed next to Jeremiah because 'the Book of Kings ends with a record of destruction and Jeremiah speaks throughout of destruction'.",
+   "direct_or_inference": "Direct (arrangement and its stated reason)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name.",
+   "direct_or_inference": "Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170, quoted c. AD 325",
+   "states": "Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also', then Ecclesiastes, the Song of Songs and Job; of the prophets, Isaiah and Jeremiah; the twelve prophets in one book; Daniel, Ezekiel, Esdras.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "c. AD 230-250, quoted c. AD 325",
+   "states": "Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, that is, \"The kingdom of David\"'; it continues with Chronicles, Esdras, Psalms, Proverbs, Ecclesiastes, the Song of Songs, 'Isaiah, Jessia; Jeremiah, with Lamentations and the epistle in one, Jeremia; Daniel, Daniel; Ezekiel, Jezekiel; Job, Job; Esther, Esther', and places 'the Maccabees' outside these. No book of the Twelve Prophets is named.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391",
+   "states": "Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called among them Joshua benNum'; 'Then they append Sopthim, that is the book of Judges; and they attach Ruth to the same'; 'Samuel follows third, which we call First and Second Kingdoms'; 'Fourth is Malachim, that is Kings, which book contains Third and Fourth Kingdoms'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Septuagint (Old Greek) 3-4 Kingdoms (= 1-2 Kings)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the third and fourth books of 'Kingdoms', continuous with Samuel. The Greek of 3 Kingdoms differs from MT in order and content, including additional summary passages on Solomon (the so-called miscellanies after 1 Kgs 2:35 and 2:46) and an alternative account of Jeroboam's rise (after 1 Kgs 12:24).",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": "https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db",
+   "verified": "fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Qumran manuscripts of Kings (4QKgs, 5QKgs, 6QpapKgs)",
+   "tier": 2,
+   "date": "Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates)",
+   "states": "Fragmentary copies; give a latest possible date for the text they preserve.",
+   "direct_or_inference": "Direct (existence)",
+   "link": "https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls",
+   "verified": "fetched; reference article (Wikipedia list of Dead Sea Scrolls)",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Mesha Stele (Moabite Stone)",
+   "tier": 2,
+   "date": "c. 840 BC (editors' dating)",
+   "states": "Mesha king of Moab records that Omri king of Israel had oppressed Moab and that Mesha later threw off Israel's rule.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 3:4-5 (Mesha's rebellion after Ahab's death); does not bear on authorship.",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Kurkh Monolith of Shalmaneser III",
+   "tier": 2,
+   "date": "853 BC (battle of Qarqar)",
+   "states": "Lists 'Ahab the Israelite' among the coalition at Qarqar.",
+   "direct_or_inference": "Direct for Ahab's reign at 853 BC; an anchor of the absolute chronology of Kings. Kings does not mention Qarqar.",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Black Obelisk of Shalmaneser III",
+   "tier": 2,
+   "date": "c. 841 BC",
+   "states": "Depicts tribute of 'Jehu son of Omri'.",
+   "direct_or_inference": "Direct for Jehu (2 Kgs 9-10); anchor for the absolute chronology.",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Annals of Sennacherib (Taylor and Chicago prisms)",
+   "tier": 2,
+   "date": "701 BC campaign",
+   "states": "Sennacherib records shutting up Hezekiah of Judah in Jerusalem and receiving tribute.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 18:13-16; the accounts differ in outcome emphasis (2 Kgs 19:35-37).",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Babylonian Chronicle (ABC 5) and Jehoiachin ration tablets",
+   "tier": 2,
+   "date": "597 BC capture of Jerusalem; ration tablets from Babylon in the 590s-580s BC",
+   "states": "The Chronicle records Nebuchadnezzar's capture of 'the city of Judah' and appointment of a king of his choice; ration tablets list rations for 'Ya'ukin, king of Judah' and his sons in Babylon.",
+   "direct_or_inference": "Direct correspondence with 2 Kgs 24:10-17 and 25:27-30 (Jehoiachin as a royal captive in Babylon).",
+   "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+   "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "witness": "Babylonian king lists and documents for Amel-Marduk (Evil-merodach)",
+   "tier": 2,
+   "date": "reign 562-560 BC (conventional chronology)",
+   "states": "Amel-Marduk's accession in 562 BC.",
+   "direct_or_inference": "Direct anchor for 2 Kgs 25:27 'in the year that he began to reign': the release of Jehoiachin falls in 562/561 BC.",
+   "link": "https://www.livius.org/articles/person/amel-marduk/",
+   "verified": "fetched; reference article (Livius) confirming the reign dates, not the Babylonian documents themselves",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Kings was composed by one author in the Babylonian exile after 561 BC (the last event), using official annals that the book cites by name; the Jeremianic tradition is possible but not demonstrable.",
+   "holders": "Gleason L. Archer, A Survey of Old Testament Introduction; C. F. Keil (Keil & Delitzsch, Commentary on Kings)",
+   "basis": "2 Kgs 25:27-30; the source citations; the uniform evaluative formulas; absence of any reference to the return under Cyrus. INFERENCE.",
+   "tier": 6,
+   "link": "https://archive.org/details/surveyofoldtesta0000arch",
+   "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "The absolute chronology of the kings can be reconciled with Assyrian and Babylonian synchronisms by co-regencies, accession- and non-accession-year reckoning, and differing new-year reckonings in Israel and Judah; division of the kingdom 931/930 BC.",
+   "holders": "Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings (1951; 3rd ed. 1983)",
+   "basis": "Kings' synchronisms (e.g. 1 Kgs 15:1, 9; 22:51) with Assyrian eponym lists and the Kurkh and Black Obelisk inscriptions. INFERENCE (reconstruction).",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/The_Mysterious_Numbers_of_the_Hebrew_Kings",
+   "verified": "fetched; reference article",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Alternative absolute chronology: Solomon's accession c. 961, division 922 BC.",
+   "holders": "William F. Albright (1945)",
+   "basis": "Different treatment of the regnal data, with emendations. INFERENCE.",
+   "tier": 6,
+   "link": "https://biblicalstudies.org.uk/chrono_ot.php",
+   "verified": "fetched; bibliography page confirming the article (BASOR 100 [1945], pp. 16-22); the dates 961 and 922 BC are not stated on that page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to explain the fall of Israel and Judah as the just outcome of disobedience to the law of Deuteronomy.",
+   "holders": "Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981)",
+   "basis": "Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; the ending in exile. INFERENCE from literary features; no source names the author.",
+   "tier": 6,
+   "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of Jehoiachin.",
+   "holders": "Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History (1981)",
+   "basis": "Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and kingdom. INFERENCE.",
+   "tier": 6,
+   "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+   "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN).",
+   "holders": "Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school')",
+   "basis": "Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+   "tier": 6,
+   "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+   "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff).",
+   "holders": "Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks')",
+   "basis": "2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+   "tier": 6,
+   "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+   "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book.",
+   "holders": "Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard G. Kratz, The Composition of the Narrative Books of the Old Testament (2000; Eng. 2005); Ernst Axel Knauf",
+   "basis": "Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+   "tier": 6,
+   "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+   "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions.",
+   "holders": "Thomas Römer, The So-Called Deuteronomistic History (2005)",
+   "basis": "Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+   "tier": 6,
+   "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+   "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles.",
+   "holders": "A. Graeme Auld, Kings Without Privilege (1994)",
+   "basis": "Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+   "tier": 6,
+   "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+   "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  {
+   "position": "Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from the Masoretic Text.",
+   "holders": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999)",
+   "basis": "Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+   "tier": 6,
+   "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+   "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  }
+ ],
+ "conflicts": [
+  "Authorship: Baba Bathra 15a (early versions and Jewish tradition) attributes Kings to Jeremiah; the book is anonymous (scripture); Jer 52 reproduces 2 Kgs 24:18-25:30 almost verbatim, so the canon connects the two books textually but does not say which depends on which or who wrote either. Critical scholarship (modern critical scholarship) assigns Kings to the Deuteronomistic History (Noth: exilic; Cross: Josianic first edition with exilic supplement). Recorded without reconciliation.",
+  "The last event (2 Kgs 25:27-30, c. 562/561 BC) falls about 66 years after Jeremiah's call in Josiah's 13th year (Jer 1:2, c. 627 BC); Jeremiah's last datable appearance is in Egypt after 586 (Jer 43-44). Baba Bathra's attribution thus requires Jeremiah to have lived to c. 561 or another hand to have added the ending; no source states either.",
+  "'Unto this day' notes presuppose conditions that ended in 586 BC: the ark's staves still in the temple (1 Kgs 8:8); Israel's rebellion against David's house (1 Kgs 12:19); Edom's revolt from Judah (2 Kgs 8:22). These sit beside an ending in exile. Cross and others read them as evidence of a pre-exilic edition or of pre-exilic sources copied verbatim; the text does not decide.",
+  "2 Kgs 25:27 dates Jehoiachin's release to the 27th day of the 12th month; Jer 52:31 gives the 25th day.",
+  "Sources: Kings cites 'the book of the acts of Solomon' (1 Kgs 11:41), 'the book of the chronicles of the kings of Israel' (18 times) and 'of the kings of Judah' (15 times). Chronicles cites for the same reigns prophetic works (Nathan, Ahijah, Iddo, 2 Chr 9:29; Shemaiah and Iddo, 12:15; Iddo, 13:22; Jehu son of Hanani 'inserted in the book of the kings of Israel', 20:34; Isaiah, 26:22 and 32:32) and 'the book of the kings of Judah and Israel'. The relation between the annals Kings cites, the prophetic works Chronicles cites, and canonical Kings is not stated.",
+  "Luke 4:25 and Jas 5:17 give 'three years and six months' for the drought; 1 Kgs 18:1 has the word come 'in the third year'.",
+  "Regnal chronology: the synchronisms and reign lengths, added consecutively, do not agree with each other or with Assyrian synchronisms without assumptions (co-regencies, reckoning systems); Thiele and Albright reach different absolute dates.",
+  "Textual form: MT and the Old Greek of 3 Kingdoms differ in order and content (Solomon miscellanies; alternative Jeroboam account)."
+ ],
+ "author": {
+  "summary": "Not named in the book; Baba Bathra 15a: Jeremiah; critical: Deuteronomistic History (Josianic and/or exilic); conservative: one exilic author after 561 BC",
+  "detail": "1-2 Kings (one book in Baba Bathra and in Origen's report of the Hebrew reckoning) does not name its author. It repeatedly refers its readers to written sources for further detail: 'the book of the acts of Solomon' (1 Kgs 11:41), 'the book of the chronicles of the kings of Israel' (18 times, 1 Kgs 14:19 - 2 Kgs 15:31) and 'the book of the chronicles of the kings of Judah' (15 times, 1 Kgs 14:29 - 2 Kgs 24:5). The writer therefore presents himself as a compiler and evaluator of earlier records, not as an eyewitness. Baba Bathra 15a (early versions and Jewish tradition) states that Jeremiah wrote Kings, and 14b gives the thematic reason for placing Kings before Jeremiah (both concern the destruction); Jer 52 reproduces 2 Kgs 24:18-25:30. Josephus (first-century writers) classes the post-Mosaic histories as written by prophets but names no author. Conservative scholars (Archer; Keil) posit one author writing in exile after 561 BC; critical scholarship assigns the book to the Deuteronomistic History (Noth: one exilic author; Cross: a Josianic edition with an exilic supplement; the Göttingen school: layered redactions)."
+ },
+ "composition_date": {
+  "summary": "Final form not before c. 561 BC (2 Kgs 25:27-30); no mention of the return under Cyrus (538 BC). Cross: first edition under Josiah (c. 622-609 BC). Persian-period revision proposed (Römer). Latest possible: Sirach 47-49 (c. 180 BC).",
+  "detail": "Internal limits: the last event narrated is Evil-merodach's release of Jehoiachin 'in the year that he began to reign' (2 Kgs 25:27), which Babylonian records place in 562/561 BC; 25:30 speaks of Jehoiachin's allowance 'all the days of his life', which may presuppose his death (Jer 52:34 adds 'until the day of his death'), but no date is given. The book does not mention the fall of Babylon (539) or Cyrus' decree (538; 2 Chr 36:22-23; Ezra 1). 'Unto this day' notes that presuppose a standing temple and kingdom (1 Kgs 8:8; 12:19; 2 Kgs 8:22) indicate pre-586 material, whether an earlier edition (Cross) or copied sources. External latest dates: Sirach 47:12-49:7 (c. 190-180 BC) summarizes the book; 2 Macc 2:13 refers to the 'acts of the kings' in Nehemiah's library; Qumran copies (2nd-1st c. BC). The analysts do not choose a position in Pass 1."
+ },
+ "original_audience": {
+  "summary": "Not named. Inferred: Israelites/Judahites in exile or after the fall of Jerusalem (1 Kgs 8:46-53; 2 Kgs 17:7-23; 25:27-30); on the Josianic model, Judah under Josiah for a first edition.",
+  "detail": "The book addresses no reader, but it repeatedly sends its readers to sources 'written' elsewhere ('are they not written ...?'), assuming an audience with access to or knowledge of those records. Solomon's prayer (1 Kgs 8:46-53) envisages Israel carried captive 'unto the land of the enemy' praying toward the land, the city and the house, and asks that they be heard and given compassion before their captors; the explanation of Israel's fall (2 Kgs 17:7-23) and the closing notice of Jehoiachin in Babylon (2 Kgs 25:27-30) address readers who know the exile. 'Unto this day' notes on Israel's exile (2 Kgs 17:23) and Samarian practice (17:34, 41) presuppose readers after 722 BC. Identification of the first audience as the Babylonian exiles is inference from these passages.",
+  "basis": "Inference from 1 Kgs 8:46-53; 2 Kgs 17:7-23, 34, 41; 25:27-30; source-citation formulas."
+ },
+ "purpose_then": {
+  "summary": "From its own statements: to explain the loss of the northern kingdom (2 Kgs 17:7-23) and of Judah (2 Kgs 21:10-15; 23:26-27; 24:3-4) as the LORD's response to disobedience despite the warnings of the prophets (17:13), while recording the promise to David (1 Kgs 11:36; 15:4; 2 Kgs 8:19).",
+  "detail": "Kings gives no purpose clause for the whole book. Its explicit interpretive passages are: Solomon's prayer, including the exile and repentance petition (1 Kgs 8:22-53); the LORD's conditional answer (9:1-9); the 'lamp' for David preserving Judah (1 Kgs 11:36; 15:4; 2 Kgs 8:19); the extended explanation of Samaria's fall - 'because the children of Israel had sinned' and had not heeded 'every prophet, and every seer' (2 Kgs 17:7-23); the prophecies against Judah for Manasseh's sins (21:10-15; 23:26-27; 24:3-4); and the evaluative formula applied to every king ('did that which was right/evil in the sight of the LORD'). Prophecy-and-fulfilment notices (e.g. 1 Kgs 13:2 / 2 Kgs 23:16; Josh 6:26 / 1 Kgs 16:34) present the history as governed by the prophetic word. These are the book's own indications; the analysts do not supply a further purpose."
+ },
+ "function_in_corpus": {
+  "summary": "Fourth of the Prophets, placed beside Jeremiah because both concern the destruction (Baba Bathra 14b); the canon reuses it (Isa 36-39; Jer 52; Chronicles) and draws on Elijah, Elisha and Solomon as precedents (Mal 4:5 (MT 3:23); Luke 4:25-27; Rom 11:2-4; Jas 5:17-18; Matt 12:42).",
+  "detail": "Canonical arrangement: Baba Bathra 14b places Kings after Samuel and before Jeremiah, giving the shared theme of destruction as the reason; Origen (EH 6.25, checked: 'the Third and Fourth of Kings in one, Wammelch David') and Jerome (reported in paraphrase, link pending) report Kings as one book in Hebrew reckoning, the Greek tradition as 3-4 Kingdoms. Canonical reuse: Isa 36-39 parallels 2 Kgs 18:13-20:19; Jer 52 parallels 2 Kgs 24:18-25:30; Chronicles parallels much of Kings for Judah and cites 'the book of the kings of Judah and Israel'; Neh 13:26 cites Solomon's sin as a warning. Later use: Mal 4:5 (MT 3:23) promises Elijah's return; Sirach 47:12-49:7 surveys Solomon to Josiah; 2 Macc 2:13 refers to the 'acts of the kings' collected by Nehemiah; Luke 4:25-27 cites the widow of Zarephath (1 Kgs 17) and Naaman (2 Kgs 5) to show God's favour to outsiders; Rom 11:2-4 cites 'what the Scripture saith of Elijah' (1 Kgs 19:10, 14, 18) for a remnant; Jas 5:17-18 cites Elijah's prayer; Matt 12:42 and Luke 11:31 cite the queen of the south (1 Kgs 10); Matt 6:29 cites Solomon's glory; Matt 1:7-11 follows the Judahite kings (omitting three)."
+ },
+ "certainty": [
+  {
+   "claim": "1 Kings does not name its author.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "The writer compiled from named written sources (acts of Solomon; annals of Israel and Judah).",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Jeremiah wrote Kings.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Direct statement of tradition, without stated basis",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Final form after c. 561 BC.",
+   "tiers": "scripture; material evidence",
+   "direct_or_inference": "Inference from 2 Kgs 25:27 with Babylonian dating of Amel-Marduk",
+   "confidence": "High"
+  },
+  {
+   "claim": "A Josianic first edition existed.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Absolute dates of the reigns in 1 Kings (c. 971-853 BC on Thiele).",
+   "tiers": "scripture; material evidence; modern critical scholarship",
+   "direct_or_inference": "Inference (reconstruction anchored on Assyrian synchronisms)",
+   "confidence": "Moderate"
+  }
+ ],
+ "unresolved": [
+  "Relation of the annals cited in Kings to the prophetic writings cited in Chronicles (2 Chr 9:29; 12:15; 13:22; 20:34; 26:22; 32:32; 33:19) and to canonical Kings.",
+  "Direction of dependence between 2 Kgs 18-20 and Isa 36-39, and between 2 Kgs 24-25 and Jer 52; bears on the Jeremianic attribution.",
+  "Whether 2 Kgs 25:30 ('all the days of his life') presupposes Jehoiachin's death, which would move the earliest date of the ending later than 561 BC by an unknown span.",
+  "Reconciliation of the regnal chronology (Thiele vs. Albright vs. later proposals); not attempted in Pass 1.",
+  "Luke 4:25 / Jas 5:17 'three years and six months' vs. 1 Kgs 18:1 'in the third year'.",
+  "Links for Jerome, LXX/Qumran editions, all inscriptions (Mesha, Kurkh, Black Obelisk, Sennacherib, Babylonian Chronicle, Jehoiachin tablets) and all scholarship entries were not obtained (Melito and Origen were attached and checked on 2026-12-11)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -971,
+   "to": -850,
+   "basis": "From David's old age and Solomon's accession to the death of Ahab and accession of Ahaziah of Israel (1 Kgs 22:51, MT 22:52). Absolute dates are reconstructions; no position privileged.",
+   "positions": [
+    {
+     "label": "Thiele: Solomon's accession c. 970 (David's last days c. 971); Ahab's death and Ahaziah's accession 853 (anchored by the Kurkh Monolith)",
+     "from": -971,
+     "to": -853,
+     "tiers": "scripture; material evidence; modern critical scholarship"
+    },
+    {
+     "label": "Albright: Solomon's accession c. 961; Ahab's death c. 850",
+     "from": -961,
+     "to": -850,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -627,
+   "to": null,
+   "basis": "Final form not before c. 561 BC (2 Kgs 25:27-30). The cited annals (pre-586) are sources and are not plotted. The lane is open at the upper end because the Baba Bathra (Jeremiah) position has no stated end; Qumran copies (4QKgs, 5QKgs, 6QpapKgs; editors' dates not verified) and Sirach 47-49 (c. 190-180 BC) presuppose the book.",
+   "positions": [
+    {
+     "label": "Baba Bathra 15a: Jeremiah. Lower bound: his ministry began c. 627 BC (Jer 1:2; analyst's reckoning on the common chronology); upper bound open, since his death is not recorded; the book's last event (c. 561) requires him or a later hand to have written the ending",
+     "from": -627,
+     "to": null,
+     "tiers": "scripture; early versions and Jewish tradition"
+    },
+    {
+     "label": "Josianic first edition (Cross; Nelson)",
+     "from": -622,
+     "to": -609,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exilic composition or completion after the last event and before any notice of Cyrus (Noth; Cross's second edition; Archer; Keil)",
+     "from": -561,
+     "to": -538,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Persian-period revision (Römer; Kratz)",
+     "from": -539,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -627,
+   "to": null,
+   "basis": "Not established. Inferred from 1 Kgs 8:46-53 and 2 Kgs 17; 25:27-30: readers who know the exile. Open at the upper end on the Baba Bathra position.",
+   "positions": [
+    {
+     "label": "Judah and the exiles in Jeremiah's time and after, mirroring the Baba Bathra (Jeremiah) position (inference); upper end open",
+     "from": -627,
+     "to": null,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Judah under Josiah, for a first edition (Cross)",
+     "from": -622,
+     "to": -609,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Exiles in Babylon and Judahites after 586 (Noth; inference from 1 Kgs 8:46-53; 2 Kgs 25:27-30)",
+     "from": -561,
+     "to": -538,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Persian-period Yehud (Römer)",
+     "from": -539,
+     "to": -332,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Not named. Baba Bathra 15a: Jeremiah. Critical: Deuteronomistic History (Josianic and/or exilic)",
+  "certainty": "Contested authorship; final form of Kings is securely after c. 561 BC (2 Kgs 25:27-30)",
+  "basis": "Cited sources (1 Kgs 11:41; Israel annals 18x; Judah annals 15x); 1 Kgs 8:46-53 exile prayer; 'unto this day' 8:8, 12:19; 2 Kgs 25:27-30; Jer 52; 2 Chr 9:29 etc.; Baba Bathra 14b-15a; Noth 1943; Cross 1973; Thiele chronology.",
+  "audience": "Not named. Inferred: readers who know the exile (1 Kgs 8:46-53; 2 Kgs 17; 25:27-30); on Cross's model, Judah under Josiah for a first edition.",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'Jeremiah wrote the book which bears his name, the Book of Kings, and Lamentations.' Evidence: Direct (attribution); no reasoning given..",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah. Kings is placed next to Jeremiah because 'the Book of Kings ends with a record of destruction and Jeremiah speaks throughout of destruction'. Evidence: Direct (arrangement and its stated reason).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name. Evidence: Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391). Source type: early versions and Jewish tradition. Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Septuagint (Old Greek) 3-4 Kingdoms (= 1-2 Kings) (translation, date not verified in this pass). Source type: material evidence. Titles the work as the third and fourth books of 'Kingdoms', continuous with Samuel. The Greek of 3 Kingdoms differs from MT in order and content, including additional summary passages on Solomon (the so-called miscellanies after 1 Kgs 2:35 and 2:46) and an … Evidence: Direct (different textual form).",
+    "link": "https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db",
+    "verified": "fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of Kings (4QKgs, 5QKgs, 6QpapKgs) (Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates)). Source type: material evidence. Fragmentary copies; give a latest possible date for the text they preserve. Evidence: Direct (existence).",
+    "link": "https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls",
+    "verified": "fetched; reference article (Wikipedia list of Dead Sea Scrolls)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Mesha Stele (Moabite Stone) (c. 840 BC (editors' dating)). Source type: material evidence. Mesha king of Moab records that Omri king of Israel had oppressed Moab and that Mesha later threw off Israel's rule. Evidence: Direct correspondence with 2 Kgs 3:4-5 (Mesha's rebellion after Ahab's death); does not bear on authorship..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Kurkh Monolith of Shalmaneser III (853 BC (battle of Qarqar)). Source type: material evidence. Lists 'Ahab the Israelite' among the coalition at Qarqar. Evidence: Direct for Ahab's reign at 853 BC; an anchor of the absolute chronology of Kings. Kings does not mention Qarqar..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Black Obelisk of Shalmaneser III (c. 841 BC). Source type: material evidence. Depicts tribute of 'Jehu son of Omri'. Evidence: Direct for Jehu (2 Kgs 9-10); anchor for the absolute chronology..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Annals of Sennacherib (Taylor and Chicago prisms) (701 BC campaign). Source type: material evidence. Sennacherib records shutting up Hezekiah of Judah in Jerusalem and receiving tribute. Evidence: Direct correspondence with 2 Kgs 18:13-16; the accounts differ in outcome emphasis (2 Kgs 19:35-37)..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Babylonian Chronicle (ABC 5) and Jehoiachin ration tablets (597 BC capture of Jerusalem; ration tablets from Babylon in the 590s-580s BC). Source type: material evidence. The Chronicle records Nebuchadnezzar's capture of 'the city of Judah' and appointment of a king of his choice; ration tablets list rations for 'Ya'ukin, king of Judah' and his sons in Babylon. Evidence: Direct correspondence with 2 Kgs 24:10-17 and 25:27-30 (Jehoiachin as a royal captive in Babylon)..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Babylonian king lists and documents for Amel-Marduk (Evil-merodach) (reign 562-560 BC (conventional chronology)). Source type: material evidence. Amel-Marduk's accession in 562 BC. Evidence: Direct anchor for 2 Kgs 25:27 'in the year that he began to reign': the release of Jehoiachin falls in 562/561 BC..",
+    "link": "https://www.livius.org/articles/person/amel-marduk/",
+    "verified": "fetched; reference article (Livius) confirming the reign dates, not the Babylonian documents themselves"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Kings was composed by one author in the Babylonian exile after 561 BC (the last event), using official annals that the book cites by name; the Jeremianic tradition is possible but not demonstrable. Held by: Gleason L. Archer, A Survey of Old Testament Introduction; C. F. Keil (Keil & Delitzsch, Commentary on Kings). Basis: 2 Kgs 25:27-30; the source citations; the uniform evaluative formulas; absence of any reference to the return under Cyrus. INFERENCE.",
+    "link": "https://archive.org/details/surveyofoldtesta0000arch",
+    "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The absolute chronology of the kings can be reconciled with Assyrian and Babylonian synchronisms by co-regencies, accession- and non-accession-year reckoning, and differing new-year reckonings in … Held by: Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings (1951; 3rd ed. 1983). Basis: Kings' synchronisms (e.g. 1 Kgs 15:1, 9; 22:51) with Assyrian eponym lists and the Kurkh and Black Obelisk inscriptions. INFERENCE (reconstruction).",
+    "link": "https://en.wikipedia.org/wiki/The_Mysterious_Numbers_of_the_Hebrew_Kings",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Alternative absolute chronology: Solomon's accession c. 961, division 922 BC. Held by: William F. Albright (1945). Basis: Different treatment of the regnal data, with emendations. INFERENCE.",
+    "link": "https://biblicalstudies.org.uk/chrono_ot.php",
+    "verified": "fetched; bibliography page confirming the article (BASOR 100 [1945], pp. 16-22); the dates 961 and 922 BC are not stated on that page"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to … Held by: Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981). Basis: Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; …",
+    "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+    "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of … Held by: Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History …. Basis: Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and …",
+    "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+    "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN). Held by: Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school'). Basis: Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff). Held by: Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks'). Basis: 2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book. Held by: Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard …. Basis: Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+    "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+    "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened"
+   },
+   {
+    "n": 23,
+    "attach": "author",
+    "text": "Scholarly position: Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions. Held by: Thomas Römer, The So-Called Deuteronomistic History (2005). Basis: Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+    "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+    "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model"
+   },
+   {
+    "n": 24,
+    "attach": "author",
+    "text": "Scholarly position: Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles. Held by: A. Graeme Auld, Kings Without Privilege (1994). Basis: Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+    "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+    "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there"
+   },
+   {
+    "n": 25,
+    "attach": "author",
+    "text": "Scholarly position: Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from … Held by: Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999). Basis: Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+    "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+    "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened"
+   },
+   {
+    "n": 26,
+    "attach": "certainty",
+    "text": "1 Kings does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "certainty",
+    "text": "The writer compiled from named written sources (acts of Solomon; annals of Israel and Judah).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Jeremiah wrote Kings.: confidence Contested; Direct statement of tradition, without stated basis; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "certainty",
+    "text": "Final form after c. 561 BC.: confidence High; Inference from 2 Kgs 25:27 with Babylonian dating of Amel-Marduk; supported by scripture; material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "certainty",
+    "text": "A Josianic first edition existed.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "certainty",
+    "text": "Absolute dates of the reigns in 1 Kings (c. 971-853 BC on Thiele).: confidence Moderate; Inference (reconstruction anchored on Assyrian synchronisms); supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "date",
+    "text": "Dates of events: From David's old age and Solomon's accession to the death of Ahab and accession of Ahaziah of Israel (1 Kgs 22:51, MT 22:52). Absolute dates are reconstructions; no position privileged. Positions: Thiele: Solomon's accession c. 970 (David's last days c. 971); Ahab's death and Ahaziah's accession 853 (anchored by the Kurkh Monolith) (971–853 BC; scripture; material evidence; modern critical scholarship); Albright: Solomon's accession c. 961; Ahab's death c. 850 (961–850 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 33,
+    "attach": "date",
+    "text": "Dates of composition: Final form not before c. 561 BC (2 Kgs 25:27-30). The cited annals (pre-586) are sources and are not plotted. The lane is open at the upper end because the Baba Bathra (Jeremiah) position has no stated end; Qumran copies (4QKgs, 5QKgs, 6QpapKgs; editors' dates not verified) and Sirach 47-49 (c. 190-180 BC) presuppose the book. Positions: Baba Bathra 15a: Jeremiah. Lower bound: his ministry began c. 627 BC (Jer 1:2; analyst's reckoning on the common chronology); upper bound open, since his death is not recorded; the book's last event (c. 561) requires him or a later hand to have written the ending (from 627 BC (later limit not established); scripture; early versions and Jewish tradition); Josianic first edition (Cross; Nelson) (622–609 BC; modern critical scholarship); Exilic composition or completion after the last event and before any notice of Cyrus (Noth; Cross's second edition; Archer; Keil) (561–538 BC; scripture; modern critical scholarship); Persian-period revision (Römer; Kratz) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 34,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Inferred from 1 Kgs 8:46-53 and 2 Kgs 17; 25:27-30: readers who know the exile. Open at the upper end on the Baba Bathra position. Positions: Judah and the exiles in Jeremiah's time and after, mirroring the Baba Bathra (Jeremiah) position (inference); upper end open (from 627 BC (later limit not established); early versions and Jewish tradition); Judah under Josiah, for a first edition (Cross) (622–609 BC; modern critical scholarship); Exiles in Babylon and Judahites after 586 (Noth; inference from 1 Kgs 8:46-53; 2 Kgs 25:27-30) (561–538 BC; scripture; modern critical scholarship); Persian-period Yehud (Römer) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 35,
+    "attach": "audience",
+    "text": "Basis for the first audience: Inference from 1 Kgs 8:46-53; 2 Kgs 17:7-23, 34, 41; 25:27-30; source-citation formulas.",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 971–850 BC. Written: from 627 BC (later limit not established). First received: from 627 BC (later limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (Soncino translation), halakhah.com",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino translation), halakhah.com",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston), lexundria.com",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "canonical_testimony[14].ref; function_in_corpus.summary; function_in_corpus.detail",
+   "change": "'Mal 4:5' marked as 'Mal 4:5 (MT 3:23)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide rule (fix brief 4, verse numbering)",
+   "field": "timeline.then.basis",
+   "change": "'1 Kgs 22:51' marked as '1 Kgs 22:51 (MT 22:52)'",
+   "reason": "English and Masoretic verse numbering differ; the project's local text uses the Masoretic numbering."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "canonical_testimony[12].ref",
+   "change": "'1Esd 1:33' -> '1Esd 1:33 (KJV/NRSV numbering; Greek and the project's local text 1:31)'",
+   "reason": "The analyst confirmed the local key 1.31 holds this verse (marked [KJV 1:33])."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.read.positions",
+   "change": "Added a read position mirroring the Baba Bathra (Jeremiah) written position.",
+   "reason": "The read lane normally mirrors the composition positions."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a, 3e)",
+   "field": "timeline.written.positions[0]; bases",
+   "change": "Baba Bathra position relabelled to show which bound is the analyst's reckoning and that the upper bound is open.",
+   "reason": "An open bound leaves the lane open; computed dates are the analyst's."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.written.from/to",
+   "change": "-627..-332 -> -627..None",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule (fix brief 3a)",
+   "field": "timeline.read.from/to",
+   "change": "-622..-332 -> -627..None",
+   "reason": "Each lane is the envelope of its positions; an open bound in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[3]",
+   "change": "Paraphrase replaced by the wording of the fetched NPNF translation; link attached; verified set to fetched.",
+   "reason": "The page was opened and checked in this correction pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[4]",
+   "change": "Paraphrase replaced by the wording of the fetched NPNF translation (corrects the transliteration 'Sophtim' to 'Saphateim' as printed there); link attached; verified set to fetched.",
+   "reason": "The page was opened and checked in this correction pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "unresolved[5]; function_in_corpus.detail",
+   "change": "Melito and Origen removed from the list of missing links; Origen cited from the fetched page.",
+   "reason": "Links attached."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief 7 (tier names)",
+   "field": "all human-readable strings",
+   "change": "Bare tier numbers replaced by the names of the source classes (scripture; material evidence; first-century writers; early Christian writers to c. AD 300; early versions and Jewish tradition; modern critical scholarship).",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_kings.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Prologus Galeatus, tr. K. P. Edgecomb, tertullian.org; already cited and fetched in other records). The second order, the Prophets, 'begins with Jesus son of Nave, which is called among them Joshua benNum'; 'Then they append Sopthim, that is the book of Judges; and they attach Ruth to the same'; 'Samuel follows third, which we call First and Second Kingdoms'; 'Fourth is Malachim, that is Kings, which book contains Third and Fourth Kingdoms'. Confirms the paraphrase; quotations added."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].link",
+   "change": "null -> \"https://archive.org/details/surveyofoldtesta0000arch\"",
+   "reason": "The record confirms Archer, A Survey of Old Testament Introduction (Moody, 1985), with a chapter on 1 and 2 Samuel and 1 and 2 Kings, but no text on date or authorship was visible."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"none\" -> \"fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page\"",
+   "reason": "The record confirms Archer, A Survey of Old Testament Introduction (Moody, 1985), with a chapter on 1 and 2 Samuel and 1 and 2 Kings, but no text on date or authorship was visible."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/The_Mysterious_Numbers_of_the_Hebrew_Kings\"",
+   "reason": "The article confirms editions of 1951 (Chicago), 1965 and 1983, Thiele's use of coregencies, accession and non-accession reckoning, Nisan (Israel) and Tishri (Judah) years, and a division date of 931/930 BCE."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"none\" -> \"fetched; reference article\"",
+   "reason": "The article confirms editions of 1951 (Chicago), 1965 and 1983, Thiele's use of coregencies, accession and non-accession reckoning, Nisan (Israel) and Tishri (Judah) years, and a division date of 931/930 BCE."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "null -> \"https://biblicalstudies.org.uk/chrono_ot.php\"",
+   "reason": "The bibliography lists W. F. Albright, 'The Chronology of the Divided Monarchy of Israel', BASOR 100 (1945) 16-22."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"none\" -> \"fetched; bibliography page confirming the article (BASOR 100 [1945], pp. 16-22); the dates 961 and 922 BC are not stated on that page\"",
+   "reason": "The bibliography lists W. F. Albright, 'The Chronology of the Divided Monarchy of Israel', BASOR 100 (1945) 16-22."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].link",
+   "change": "null -> \"https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "Gordon's review describes Noth's history (Joshua-2 Kings with Deuteronomy as preface) as written by 'a single Deuteronomistic author who remained in Judah during the exilic period', c. 550 BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"none\" -> \"fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis\"",
+   "reason": "Gordon's review describes Noth's history (Joshua-2 Kings with Deuteronomy as preface) as written by 'a single Deuteronomistic author who remained in Judah during the exilic period', c. 550 BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].link",
+   "change": "null -> \"https://catalog.lib.msu.edu/Record/folio.in00000789840/Description\"",
+   "reason": "The catalogue confirms Nelson's book bibliographically, and Gordon's Themelios review states that Cross argued for a pre-exilic first edition under Josiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"none\" -> \"fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "The catalogue confirms Nelson's book bibliographically, and Gordon's Themelios review states that Cross argued for a pre-exilic first edition under Josiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].link",
+   "change": "null -> \"https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth\"",
+   "reason": "The page attributes the three-redaction model to Smend, 'Das Gesetz und die Völker' (1971), with DtrG/DtrH as the basic history, DtrP credited to Dietrich, Prophetie und Geschichte (1972), DtrN as a nomistic layer, and discusses Veijola's work on the monarchy."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].verified",
+   "change": "\"none\" -> \"fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page\"",
+   "reason": "The page attributes the three-redaction model to Smend, 'Das Gesetz und die Völker' (1971), with DtrG/DtrH as the basic history, DtrP credited to Dietrich, Prophetie und Geschichte (1972), DtrN as a nomistic layer, and discusses Veijola's work on the monarchy."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].link",
+   "change": "null -> \"https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth\"",
+   "reason": "The page states that von Rad stressed the promise to David (2 Sam 7) and read Jehoiachin's release as leaving history open, and that Wolff (1961) read the work as a call to repentance; both disputed Noth's wholly negative reading."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].verified",
+   "change": "\"none\" -> \"fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/\"",
+   "reason": "The page states that von Rad stressed the promise to David (2 Sam 7) and read Jehoiachin's release as leaving history open, and that Wolff (1961) read the work as a call to repentance; both disputed Noth's wholly negative reading."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[7].link",
+   "change": "null -> \"https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205\"",
+   "reason": "Blackwell's confirms Kratz, The Composition of the Narrative Books of the Old Testament (T&T Clark, 2005), whose synopsis speaks of a 'Deuteronomistic revision of Joshua-2 Kings'; the study wiki cites Knauf, 'Does \"Deuteronomistic Historiography\" (DtrH) Exist?' (1996)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[7].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened\"",
+   "reason": "Blackwell's confirms Kratz, The Composition of the Narrative Books of the Old Testament (T&T Clark, 2005), whose synopsis speaks of a 'Deuteronomistic revision of Joshua-2 Kings'; the study wiki cites Knauf, 'Does \"Deuteronomistic Historiography\" (DtrH) Exist?' (1996)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[8].link",
+   "change": "null -> \"https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345\"",
+   "reason": "The table of contents lists chapters on Deuteronomistic editing in the Assyrian period, the constitution of the history in the Neo-Babylonian period, and its editing in the Persian period."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[8].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model\"",
+   "reason": "The table of contents lists chapters on Deuteronomistic editing in the Assyrian period, the constitution of the history in the Neo-Babylonian period, and its editing in the Persian period."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[9].link",
+   "change": "null -> \"https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/\"",
+   "reason": "The page confirms Auld, Kings Without Privilege: David and Moses in the Story of the Bible's Kings (T&T Clark, 1994), described as 'a major study exploring the sources of Samuel, Kings and Chronicles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[9].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there\"",
+   "reason": "The page confirms Auld, Kings Without Privilege: David and Moses in the Story of the Bible's Kings (T&T Clark, 1994), described as 'a major study exploring the sources of Samuel, Kings and Chronicles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[10].link",
+   "change": "null -> \"https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112\"",
+   "reason": "The page states that several essays present Ulrich's theory of 'multiple literary editions' and that the Scrolls show a period of pluriformity in the biblical text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[10].verified",
+   "change": "\"none\" -> \"fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened\"",
+   "reason": "The page states that several essays present Ulrich's theory of 'multiple literary editions' and that the Scrolls show a period of pluriformity in the biblical text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list dates the Mesha Stele c. 850 BC (Louvre) and says it 'Describes the victories of Moabite king Mesha over the House of Omri (kingdom of Israel)'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text\"",
+   "reason": "The list dates the Mesha Stele c. 850 BC (Louvre) and says it 'Describes the victories of Moabite king Mesha over the House of Omri (kingdom of Israel)'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list says Shalmaneser III's Kurkh monolith describes the Battle of Qarqar and contains 'A-ha-ab-bu Sir-ila-a-a', generally accepted as Ahab of Israel, though some scholars dispute the identification."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text\"",
+   "reason": "The list says Shalmaneser III's Kurkh monolith describes the Battle of Qarqar and contains 'A-ha-ab-bu Sir-ila-a-a', generally accepted as Ahab of Israel, though some scholars dispute the identification."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list dates the Black Obelisk c. 825 BC and describes the kneeling figure as 'possibly Jehu son Omri' or Jehu's ambassador, a qualification the entry may wish to note."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text\"",
+   "reason": "The list dates the Black Obelisk c. 825 BC and describes the kneeling figure as 'possibly Jehu son Omri' or Jehu's ambassador, a qualification the entry may wish to note."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list says Sennacherib's Annals (British Museum, Oriental Institute of Chicago, Israel Museum) describe his siege of Jerusalem in 701 BC during the reign of Hezekiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page\"",
+   "reason": "The list says Sennacherib's Annals (British Museum, Oriental Institute of Chicago, Israel Museum) describe his siege of Jerusalem in 701 BC during the reign of Hezekiah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[12].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology\"",
+   "reason": "The list says the Nebuchadnezzar Chronicle describes 'Nebuchadnezzar's first siege of Jerusalem in 597 BC' and that Jehoiachin's Rations Tablets record rations for 'a royal captive identified with Jehoiachin, king of Judah'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[12].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording\"",
+   "reason": "The list says the Nebuchadnezzar Chronicle describes 'Nebuchadnezzar's first siege of Jerusalem in 597 BC' and that Jehoiachin's Rations Tablets record rations for 'a royal captive identified with Jehoiachin, king of Judah'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].link",
+   "change": "null -> \"https://www.livius.org/articles/person/amel-marduk/\"",
+   "reason": "Livius gives Amel-Marduk's reign as 562-560 (\"562: Becomes king after the death of his father\") and records his release of Jehoiachin (2 Kgs 25:27-30); the page cites no king list or chronicle, so the primary Babylonian documents remain unopened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].verified",
+   "change": "\"none\" -> \"fetched; reference article (Livius) confirming the reign dates, not the Babylonian documents themselves\"",
+   "reason": "Livius gives Amel-Marduk's reign as 562-560 (\"562: Becomes king after the death of his father\") and records his release of Jehoiachin (2 Kgs 25:27-30); the page cites no king list or chronicle, so the primary Babylonian documents remain unopened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls\"",
+   "reason": "The list records three Qumran manuscripts of Kings, 4QKgs (Herodian), 5QKgs (Hasmonean) and 6QpapKgs (Hasmonean, 94 fragments covering 1 and 2 Kings), so the Herodian copy extends the date range beyond the 1st century BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of Dead Sea Scrolls)\"",
+   "reason": "The list records three Qumran manuscripts of Kings, 4QKgs (Herodian), 5QKgs (Hasmonean) and 6QpapKgs (Hasmonean, 94 fragments covering 1 and 2 Kings), so the Herodian copy extends the date range beyond the 1st century BC."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].date",
+   "change": "\"2nd-1st century BC (editors' dates, not verified in this pass)\" -> \"Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates)\"",
+   "reason": "The list gives 4QKgs (4Q54, 1 Kgs 7:31-41; 8:1-9,16-18) as \"Herodian\", and 5QKgs (5Q2) and 6QpapKgs (6Q4) as \"Hasmonean\"."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db\"",
+   "reason": "Joosten's abstract describes \"the 'miscellanies' appended to 3 Rgs (1 Kgs) 2:35, 46 in the Septuagint\" as missing in all other witnesses, and the 1 Kings 12 article states that Codex Vaticanus has \"an addition before verse 25, numbered as 24a to 24z\" on Jeroboam; the translation date remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition\"",
+   "reason": "Joosten's abstract describes \"the 'miscellanies' appended to 3 Rgs (1 Kgs) 2:35, 46 in the Septuagint\" as missing in all other witnesses, and the 1 Kings 12 article states that Codex Vaticanus has \"an addition before verse 25, numbered as 24a to 24z\" on Jeroboam; the translation date remains unverified."
+  }
+ ],
+ "display": {
+  "author": "Not named in the book; Baba Bathra 15a: Jeremiah; critical: Deuteronomistic History (Josianic and/or exilic); conservative: one exilic author after 561 BC",
+  "audience": "Not named. Inferred: Israelites/Judahites in exile or after the fall of Jerusalem (1 Kgs 8:46-53; 2 Kgs 17:7-23; 25:27-30); on the Josianic model, Judah under Josiah for a first edition.",
+  "purpose": "From its own statements: to explain the loss of the northern kingdom (2 Kgs 17:7-23) and of Judah (2 Kgs 21:10-15; 23:26-27; 24:3-4) as the LORD's response to disobedience despite the warnings of the prophets (17:13), while recording the promise to David (1 Kgs 11:36; 15:4; 2 Kgs 8:19).",
+  "function": "Fourth of the Prophets, placed beside Jeremiah because both concern the destruction (Baba Bathra 14b); the canon reuses it (Isa 36-39; Jer 52; Chronicles) and draws on Elijah, Elisha and Solomon as precedents (Mal 4:5 (MT 3:23); Luke 4:25-27; Rom 11:2-4; Jas 5:17-18; Matt 12:42).",
+  "dates": "Events: 971–850 BC. Written: from 627 BC (later limit not established). First received: from 627 BC (later limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita (Tannaitic attribution), compiled c. AD 500). Source type: early versions and Jewish tradition. 'Jeremiah wrote the book which bears his name, the Book of Kings, and Lamentations.' Evidence: Direct (attribution); no reasoning given..",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Prophets: Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah. Kings is placed next to Jeremiah because 'the Book of Kings ends with a record of destruction and Jeremiah speaks throughout of destruction'. Evidence: Direct (arrangement and its stated reason).",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. The prophets after Moses wrote what was done in their times in thirteen books; the twenty-two books cover the time from the death of Moses to Artaxerxes; prophets wrote the 'original and earliest accounts'. Josephus does not list the thirteen by name. Evidence: Direct (for the category and the principle that prophets wrote the history of their own times); Inference (that this book is among the thirteen).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Melito of Sardis, list of the Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito writes that he has 'learned accurately the books of the Old Testament' and lists (NPNF translation, as fetched): 'Of Moses, five books: Genesis, Exodus, Numbers, Leviticus, Deuteronomy; Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25 (c. AD 230-250, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list (NPNF translation, as fetched) gives: 'Jesus, the son of Nave, Josoue ben Noun; Judges and Ruth, among them in one book, Saphateim; the First and Second of Kings, among them one, Samouel ...; the Third and Fourth of Kings in one, Wammelch David, … Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391). Source type: early versions and Jewish tradition. Places Joshua (Iosue Ben Nun), Judges (Sophtim, with Ruth attached), Samuel (1-2 Kingdoms) and Kings (Malachim, 3-4 Kingdoms) at the head of the second order of the Hebrew canon, the Prophets; opened: the order 'begins with Jesus son of Nave, which is called … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Septuagint (Old Greek) 3-4 Kingdoms (= 1-2 Kings) (translation, date not verified in this pass). Source type: material evidence. Titles the work as the third and fourth books of 'Kingdoms', continuous with Samuel. The Greek of 3 Kingdoms differs from MT in order and content, including additional summary passages on Solomon (the so-called miscellanies after 1 Kgs 2:35 and 2:46) and an … Evidence: Direct (different textual form).",
+    "link": "https://ora.ox.ac.uk/objects/uuid:04d6ab1b-8364-4150-a0ef-02fd0c3c64db",
+    "verified": "fetched; Oxford ORA record of J. Joosten, 'Textual plurality at the margins of Biblical texts: The miscellanies in 3 Reigns 2:35, 46', Revue de Qumran 30.2 (2019) 293-307; also fetched https://en.wikipedia.org/wiki/1_Kings_12 for the 12:24a-z addition"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of Kings (4QKgs, 5QKgs, 6QpapKgs) (Hasmonean script (5QKgs, 6QpapKgs) and Herodian script (4QKgs), i.e. 2nd-1st century BC to 1st century AD (palaeographic dates)). Source type: material evidence. Fragmentary copies; give a latest possible date for the text they preserve. Evidence: Direct (existence).",
+    "link": "https://en.wikipedia.org/wiki/List_of_Dead_Sea_Scrolls",
+    "verified": "fetched; reference article (Wikipedia list of Dead Sea Scrolls)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Mesha Stele (Moabite Stone) (c. 840 BC (editors' dating)). Source type: material evidence. Mesha king of Moab records that Omri king of Israel had oppressed Moab and that Mesha later threw off Israel's rule. Evidence: Direct correspondence with 2 Kgs 3:4-5 (Mesha's rebellion after Ahab's death); does not bear on authorship..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Kurkh Monolith of Shalmaneser III (853 BC (battle of Qarqar)). Source type: material evidence. Lists 'Ahab the Israelite' among the coalition at Qarqar. Evidence: Direct for Ahab's reign at 853 BC; an anchor of the absolute chronology of Kings. Kings does not mention Qarqar..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Black Obelisk of Shalmaneser III (c. 841 BC). Source type: material evidence. Depicts tribute of 'Jehu son of Omri'. Evidence: Direct for Jehu (2 Kgs 9-10); anchor for the absolute chronology..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Annals of Sennacherib (Taylor and Chicago prisms) (701 BC campaign). Source type: material evidence. Sennacherib records shutting up Hezekiah of Judah in Jerusalem and receiving tribute. Evidence: Direct correspondence with 2 Kgs 18:13-16; the accounts differ in outcome emphasis (2 Kgs 19:35-37)..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the wording 'shut up' and the tribute are not quoted on this page"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Babylonian Chronicle (ABC 5) and Jehoiachin ration tablets (597 BC capture of Jerusalem; ration tablets from Babylon in the 590s-580s BC). Source type: material evidence. The Chronicle records Nebuchadnezzar's capture of 'the city of Judah' and appointment of a king of his choice; ration tablets list rations for 'Ya'ukin, king of Judah' and his sons in Babylon. Evidence: Direct correspondence with 2 Kgs 24:10-17 and 25:27-30 (Jehoiachin as a royal captive in Babylon)..",
+    "link": "https://en.wikipedia.org/wiki/List_of_artifacts_in_biblical_archaeology",
+    "verified": "fetched; reference article (Wikipedia list of artifacts in biblical archaeology), not the primary text; the page does not use the designation ABC 5 or quote the chronicle's wording"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Babylonian king lists and documents for Amel-Marduk (Evil-merodach) (reign 562-560 BC (conventional chronology)). Source type: material evidence. Amel-Marduk's accession in 562 BC. Evidence: Direct anchor for 2 Kgs 25:27 'in the year that he began to reign': the release of Jehoiachin falls in 562/561 BC..",
+    "link": "https://www.livius.org/articles/person/amel-marduk/",
+    "verified": "fetched; reference article (Livius) confirming the reign dates, not the Babylonian documents themselves"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Kings was composed by one author in the Babylonian exile after 561 BC (the last event), using official annals that the book cites by name; the Jeremianic tradition is possible but not demonstrable. Held by: Gleason L. Archer, A Survey of Old Testament Introduction; C. F. Keil (Keil & Delitzsch, Commentary on Kings). Basis: 2 Kgs 25:27-30; the source citations; the uniform evaluative formulas; absence of any reference to the return under Cyrus. INFERENCE.",
+    "link": "https://archive.org/details/surveyofoldtesta0000arch",
+    "verified": "fetched; Internet Archive catalogue record confirming Archer's work (Moody Press, 1985 printing); the position and Keil's commentary are not confirmed by the page"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The absolute chronology of the kings can be reconciled with Assyrian and Babylonian synchronisms by co-regencies, accession- and non-accession-year reckoning, and differing new-year reckonings in … Held by: Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings (1951; 3rd ed. 1983). Basis: Kings' synchronisms (e.g. 1 Kgs 15:1, 9; 22:51) with Assyrian eponym lists and the Kurkh and Black Obelisk inscriptions. INFERENCE (reconstruction).",
+    "link": "https://en.wikipedia.org/wiki/The_Mysterious_Numbers_of_the_Hebrew_Kings",
+    "verified": "fetched; reference article"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Alternative absolute chronology: Solomon's accession c. 961, division 922 BC. Held by: William F. Albright (1945). Basis: Different treatment of the regnal data, with emendations. INFERENCE.",
+    "link": "https://biblicalstudies.org.uk/chrono_ot.php",
+    "verified": "fetched; bibliography page confirming the article (BASOR 100 [1945], pp. 16-22); the dates 961 and 922 BC are not stated on that page"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Deuteronomy through Kings form one Deuteronomistic History composed by a single author in the Babylonian exile, after the last event narrated (2 Kgs 25:27-30, c. 561 BC), using older sources, to … Held by: Martin Noth, Überlieferungsgeschichtliche Studien (1943; Eng. The Deuteronomistic History, 1981). Basis: Shared language and theology with Deuteronomy; programmatic speeches and summary reflections at turning points (Josh 1; 12; 23; Judg 2:6-3:6; 1 Sam 12; 1 Kgs 8; 2 Kgs 17); a continuous chronology; …",
+    "link": "https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/",
+    "verified": "fetched; Themelios 9.1 review by R. P. Gordon confirming the work and Noth's thesis"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Double redaction: a first edition under Josiah (late 7th century BC) climaxing in his reform (2 Kgs 23:25), and an exilic supplement that extended the work to the fall of Jerusalem and the release of … Held by: Frank Moore Cross, Canaanite Myth and Hebrew Epic (1973), ch. 10; developed by Richard D. Nelson, The Double Redaction of the Deuteronomistic History …. Basis: Two themes running to Josiah (the sin of Jeroboam; the promise to David) contrasted with the terse, differently-toned final chapters; 'to this day' notes that presuppose a standing temple and …",
+    "link": "https://catalog.lib.msu.edu/Record/folio.in00000789840/Description",
+    "verified": "fetched; Michigan State University library catalogue record confirming Nelson's work (JSOT Supplement 18, JSOT Press, Sheffield, 1981); Cross's Josianic first edition (Canaanite Myth and Hebrew Epic, 1973, pp. 274-89) confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: Layered exilic and post-exilic redaction: a basic history (DtrG/DtrH), a prophetic layer (DtrP) and a nomistic, law-centred layer (DtrN). Held by: Rudolf Smend (1971); Walter Dietrich, Prophetie und Geschichte (1972); Timo Veijola (1975, 1977) ('Göttingen school'). Basis: Distinguishable strata of prophetic-fulfilment notices and law-observance language within the same books. INFERENCE.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki) summarising the model; a student study aid, not a publisher page"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: The purpose of the Deuteronomistic work is not only to justify judgment (Noth) but to hold out the Davidic promise (von Rad) or a call to repentance (Wolff). Held by: Gerhard von Rad (1947, Deuteronomium-Studien); Hans Walter Wolff (1961, 'Das Kerygma des deuteronomistischen Geschichtswerks'). Basis: 2 Sam 7; 1 Kgs 8:46-53; 2 Kgs 25:27-30 read as open-ended hope; the repeated 'turn' (šûb) language. INFERENCE about purpose.",
+    "link": "https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth",
+    "verified": "fetched; reference page (UT-Austin Hebrew Bible comprehensive-examination study wiki); Wolff's view also confirmed by the Themelios review at https://www.thegospelcoalition.org/themelios/review/the-deuteronomistic-history/"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Critique of the unified Deuteronomistic History: the books arose separately and do not form one planned work; deuteronomistic editing differs from book to book. Held by: Claus Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (1994); Ernst Würthwein (1994); Reinhard …. Basis: Uneven distribution of deuteronomistic language (e.g. sparse in Samuel); distinct literary profiles of each book. INFERENCE.",
+    "link": "https://blackwells.co.uk/bookshop/product/The-Composition-of-the-Narrative-Books-of-the-Old-Testament-by-Reinhard-Gregor-Kratz/9780567089205",
+    "verified": "fetched; bookseller's page confirming Kratz's work (T&T Clark, 2005); Knauf's critique confirmed by the reference page https://utexashb-comps.fandom.com/wiki/48._Development_of_DH_since_Noth; Westermann and Würthwein (1994) not confirmed by any page opened"
+   },
+   {
+    "n": 23,
+    "attach": "author",
+    "text": "Scholarly position: Modified model: the 'so-called' Deuteronomistic History grew in stages from an Assyrian-period (Josianic) library of scribal works through Babylonian-exilic and Persian-period revisions. Held by: Thomas Römer, The So-Called Deuteronomistic History (2005). Basis: Combination of redaction-critical observations with a sociology of scribal schools. INFERENCE.",
+    "link": "https://www.barnesandnoble.com/w/the-so-called-deuteronomistic-history-thomas-romer/1129818345",
+    "verified": "fetched; bookseller's page (Bloomsbury/T&T Clark paperback, 2007) whose contents confirm the staged model"
+   },
+   {
+    "n": 24,
+    "attach": "author",
+    "text": "Scholarly position: Samuel-Kings and Chronicles both draw on an earlier shared narrative of the Judahite kings; Samuel-Kings has no priority over Chronicles. Held by: A. Graeme Auld, Kings Without Privilege (1994). Basis: Synoptic comparison of Samuel-Kings with Chronicles. INFERENCE; minority position.",
+    "link": "https://www.schweitzer-online.de/en/buch/Auld/Kings-Without-Privilege/9780567096395/A2537403/",
+    "verified": "fetched; bookseller's page confirming the work (T&T Clark, Edinburgh, 1994); the shared-source position is not stated in detail there"
+   },
+   {
+    "n": 25,
+    "attach": "author",
+    "text": "Scholarly position: Textual evidence shows more than one literary edition of these books circulating in antiquity: the Old Greek (LXX) and certain Qumran manuscripts preserve forms that differ in length and order from … Held by: Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed. 2012); Eugene Ulrich, The Dead Sea Scrolls and the Origins of the Bible (1999). Basis: Comparison of MT, LXX and Qumran copies (see the book-specific entries). DIRECT for the existence of the variant forms; INFERENCE as to which is earlier.",
+    "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+    "verified": "fetched; bookseller's page confirming Ulrich's work (Eerdmans/Brill) and his theory of multiple literary editions; Tov's handbook not opened"
+   },
+   {
+    "n": 26,
+    "attach": "certainty",
+    "text": "1 Kings does not name its author.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "certainty",
+    "text": "The writer compiled from named written sources (acts of Solomon; annals of Israel and Judah).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Jeremiah wrote Kings.: confidence Contested; Direct statement of tradition, without stated basis; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "certainty",
+    "text": "Final form after c. 561 BC.: confidence High; Inference from 2 Kgs 25:27 with Babylonian dating of Amel-Marduk; supported by scripture; material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "certainty",
+    "text": "A Josianic first edition existed.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "certainty",
+    "text": "Absolute dates of the reigns in 1 Kings (c. 971-853 BC on Thiele).: confidence Moderate; Inference (reconstruction anchored on Assyrian synchronisms); supported by scripture; material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "date",
+    "text": "Dates of events: From David's old age and Solomon's accession to the death of Ahab and accession of Ahaziah of Israel (1 Kgs 22:51, MT 22:52). Absolute dates are reconstructions; no position privileged. Positions: Thiele: Solomon's accession c. 970 (David's last days c. 971); Ahab's death and Ahaziah's accession 853 (anchored by the Kurkh Monolith) (971–853 BC; scripture; material evidence; modern critical scholarship); Albright: Solomon's accession c. 961; Ahab's death c. 850 (961–850 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 33,
+    "attach": "date",
+    "text": "Dates of composition: Final form not before c. 561 BC (2 Kgs 25:27-30). The cited annals (pre-586) are sources and are not plotted. The lane is open at the upper end because the Baba Bathra (Jeremiah) position has no stated end; Qumran copies (4QKgs, 5QKgs, 6QpapKgs; editors' dates not verified) and Sirach 47-49 (c. 190-180 BC) presuppose the book. Positions: Baba Bathra 15a: Jeremiah. Lower bound: his ministry began c. 627 BC (Jer 1:2; analyst's reckoning on the common chronology); upper bound open, since his death is not recorded; the book's last event (c. 561) requires him or a later hand to have written the ending (from 627 BC (later limit not established); scripture; early versions and Jewish tradition); Josianic first edition (Cross; Nelson) (622–609 BC; modern critical scholarship); Exilic composition or completion after the last event and before any notice of Cyrus (Noth; Cross's second edition; Archer; Keil) (561–538 BC; scripture; modern critical scholarship); Persian-period revision (Römer; Kratz) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 34,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. Inferred from 1 Kgs 8:46-53 and 2 Kgs 17; 25:27-30: readers who know the exile. Open at the upper end on the Baba Bathra position. Positions: Judah and the exiles in Jeremiah's time and after, mirroring the Baba Bathra (Jeremiah) position (inference); upper end open (from 627 BC (later limit not established); early versions and Jewish tradition); Judah under Josiah, for a first edition (Cross) (622–609 BC; modern critical scholarship); Exiles in Babylon and Judahites after 586 (Noth; inference from 1 Kgs 8:46-53; 2 Kgs 25:27-30) (561–538 BC; scripture; modern critical scholarship); Persian-period Yehud (Römer) (539–332 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 35,
+    "attach": "audience",
+    "text": "Basis for the first audience: Inference from 1 Kgs 8:46-53; 2 Kgs 17:7-23, 34, 41; 25:27-30; source-citation formulas.",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

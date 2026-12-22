@@ -1,0 +1,28 @@
+{
+ "book": "Eph",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "The earliest explicit naming of the letter as Paul's 'Epistle to the Ephesians' after Marcion is missing: Irenaeus, Against Heresies 5.2.3 (and 5.8.1, 5.14.3). Clement of Alexandria (Stromata 4.8) also names it. These are central to C0 (the title tradition versus the missing 'in Ephesus').",
+   "evidence": "witnesses[] holds Ignatius (inference), Polycarp (citations without title), Tertullian, Muratorian, P46, Eusebius.",
+   "proposed_fix": "Add Irenaeus (tier 4, link found by search) and Clement; cite them in conflicts[0]."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[3]",
+   "problem": "The pseudonymous position's lower bound is left null ('Paul's death not established'), while the same analyst uses Paul's death under Nero (AD 68) as a firm upper bound for the Pauline positions in 1Tim, 2Tim and Titus. The convention is applied in one direction only.",
+   "evidence": "1Tim.json timeline.written.positions[0] = 62..68; Eph.json positions[3] = None..140.",
+   "proposed_fix": "Either set the pseudonymous lower bound to the same reckoning of Paul's death (with its tradition marked unverified) or leave 68 unstated in the Pastorals; apply one rule across Eph, Col, 2Thess and the Pastorals."
+  },
+  {
+   "severity": "minor",
+   "field": "sources[]",
+   "problem": "Link host or path is malformed or non-canonical: https://Www.Wikipedia.org/wiki/Deutero-Pauline; https://wikipedia.com/wiki/Forged_(book).",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

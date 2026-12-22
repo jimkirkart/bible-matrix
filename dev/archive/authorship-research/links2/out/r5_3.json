@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2Esd|witnesses|0",
+  "outcome": "verified",
+  "link": "https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362",
+  "verified": "fetched; EWTN text of Stromata Books III-V, Book III chapter 16 (read at offset 100000, as the page exceeds 100,000 characters)",
+  "correction": null,
+  "note": "In Book III chapter 16 the page gives the question 'Why was not my mother's womb my grave, that I might not see the affliction of Jacob and the toil of Israel?' followed by 'ait Esdras propheta' ('says Esdras the prophet'), which corresponds to 4 Ezra 5:35."
+ },
+ {
+  "id": "Ps|scholarship|2",
+  "outcome": "verified",
+  "link": "https://evangelicaltextualcriticism.blogspot.com/2019/01/anthony-ferguson-on-texts-preserving.html",
+  "verified": "fetched; reference page: guest post by Anthony Ferguson summarising his doctoral research on the Qumran Psalms texts (Evangelical Textual Criticism, 14 January 2019); corroborated by https://en.wikipedia.org/wiki/Great_Psalms_Scroll (Sanders: first part of the Psalter fixed, second half 'quite fluid'; Skehan: secondary liturgical collection) and by the Orion catalogue entry for Flint's book, https://orion-bibliography.huji.ac.il/node/62003 (P. W. Flint, The Dead Sea Psalms Scrolls and the Book of Psalms, STDJ 17, Brill 1997)",
+  "correction": null,
+  "note": "The post classes the scrolls 'as an alternative tradition or edition of the Psalter (e.g., Sanders, Ulrich, and Flint)' against the view that they are 'liturgical texts (e.g., Talmon, Gottstein, Skehan, and Tov)', which supports both sides and all four holders named in the entry."
+ },
+ {
+  "id": "Esth|scholarship|1",
+  "outcome": "verified",
+  "link": "https://mail.biblicalstudies.org.uk/pdf/evangel/03-4_017.pdf",
+  "verified": "fetched; review page: A. R. Millard, review of Joyce G. Baldwin, Esther (Tyndale Old Testament Commentaries, Inter-Varsity Press, 1984), Evangel 3.4 (1985), 17; bibliographic details also confirmed by the Logos product page https://www.logos.com/product/48765/esther",
+  "correction": null,
+  "note": "The review reports that in Baldwin's commentary 'Ahasuerus is identified with Xerxes of the Greek historians beyond doubt' and that she does not accept the fiction or historical-novel readings, adding 'Where points can be checked it stands up well'; it does not address the date of composition or a contemporary author, so that clause of the position remains unconfirmed by this page."
+ },
+ {
+  "id": "Josh|scholarship|0",
+  "outcome": "verified",
+  "link": "https://sacred-texts.com/bib/cmt/kad/jos000.htm",
+  "verified": "fetched; full text of C. F. Keil's introduction to Joshua (Keil and Delitzsch, Biblical Commentary on the Old Testament); Archer's Survey was not located on a page that could be opened and is not confirmed here",
+  "correction": null,
+  "note": "Keil concludes that the book was written 'not later than twenty or twenty-five years after the death of Joshua', 'in all probability by one of the elders who crossed the Jordan with Joshua' (not by Joshua himself), says the Rahab remark at 6:25 'was certainly written during her lifetime', dates the book before David and Solomon from 15:63 and 16:10, and cites the first-person 'until we were passed over' at 5:1 (with 5:6); the page does not discuss 24:26."
+ },
+ {
+  "id": "Judg|scholarship|1",
+  "outcome": "verified",
+  "link": "https://openlibrary.org/books/OL18701800M",
+  "verified": "fetched; library-catalogue record (Open Library) confirming the work, with the position confirmed by M. Rehm's review of Richter's sequel volume in MThZ 1966, https://mthz.ub.uni-muenchen.de/MThZ/article/download/1966H1_2S125/1418/2024; Noth (1943) not checked in this round",
+  "correction": null,
+  "note": "The catalogue gives W. Richter, Traditionsgeschichtliche Untersuchungen zum Richterbuch (Bonner biblische Beitraege 18; Bonn: P. Hanstein, 1963), and Rehm's review of Richter's Die Bearbeitungen des 'Retterbuches' in der deuteronomistischen Epoche (BBB 21, 1964) describes the Retterbuch (Judg 3-8) as having existed 'bereits als abgeschlossenes Buch' before the five-part framework was added and the whole was incorporated into the deuteronomistic history."
+ },
+ {
+  "id": "Col|scholarship|2",
+  "outcome": "corrected",
+  "link": "https://find.library.upenn.edu/catalog/9931331463503681",
+  "verified": "fetched; library-catalogue record (University of Pennsylvania Libraries) with contents note and summary; publisher description also seen at https://www.christianbook.com/examining-pauls-letters-history-pauline-correspondence/bo-reicke/9781563383502/pd/83519",
+  "correction": {
+   "field": "holders",
+   "new": "Conservative scholarship; Bo Reicke, Re-examining Paul's Letters: The History of the Pauline Correspondence, ed. D. P. Moessner and I. Reicke (Harrisburg, PA: Trinity Press International, 2001), ch. 10 'Colossians' and 'The Historical Setting of Colossians' [1973]",
+   "reason": "The catalogue lists chapters '10. Colossians' and 'The Historical Setting of Colossians [1973]' and summarises Reicke as fitting 'the Pastorals and the \"deutero-Paulines\" seamlessly into Paul's work', holding that their post-Pauline dating 'presents too many inconsistencies when viewed historically'."
+  },
+  "note": "The record identifies Reicke's publication and supports the position that Colossians belongs to Paul's lifetime and work, though the summary frames this within a 'Pauline school' that includes Paul's colleagues."
+ },
+ {
+  "id": "2Sam|witnesses|7",
+  "outcome": "verified",
+  "link": "https://thetorah.com/article/why-is-david-and-goliaths-story-40-longer-in-the-mt-than-in-the-lxx",
+  "verified": "fetched; reference article by Jeremy M. Hutton (University of Wisconsin-Madison) on TheTorah.com; the project's own src/lxxup.tsv was also checked locally and is blank at 1SA 13:1, 17:12-13, 17:41, 17:50 and 17:55-58",
+  "correction": null,
+  "note": "Hutton lists the MT pluses absent from the Septuagint as '17:12-31, 41, 48b, 50, 55-58; 18:1-5, 6a*, 8*, 9-11, 12b, 17-19, 21b, 26b, 27*, 29b-30' and calls the Greek books '1-4 Reigns (= the books of Samuel and Kings)', which supports the shorter text and the continuous Kingdoms titling; note that the ebible.org Brenton edition (https://ebible.org/eng-Brenton/1SA17.htm) does print 17:12-31 while footnoting 17:55-58 as absent from the Vatican codex, so the entry's statement should continue to cite the project's src/lxxup.tsv specifically rather than Brenton in general; the translation date remains unverified."
+ }
+]

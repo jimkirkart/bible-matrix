@@ -1,0 +1,172 @@
+{
+ "unit": "1Sam-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Sam.1.17a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "Eli",
+    "mediator": null
+   },
+   "reason": "The text never calls Eli a prophet and the entry itself says his role as God's spokesman is not stated; Eli is typed human, as in 1Sam.3.15a."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.1.17a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX plus at 1:18 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.1.9a",
+   "ref": "Num.6.5",
+   "note": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ (1 Sam 1:11) / תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ (Num 6:5): shared negated clause with עַל־רֹאשׁוֹ; the nouns for the razor (מוֹרָה / תַּעַר) and the verbs differ",
+   "reason": "The note now quotes both verses and states that only the negated clause with עַל־רֹאשׁוֹ is shared."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.1.9a",
+   "field": "flag",
+   "value": {
+    "reason": "The reported LXX and 4QSam(a) nazirite pluses have not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.2.6a",
+   "ref": "Ps.113.7",
+   "note": "מֵקִים מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן (1 Sam 2:8) / מְקִימִי מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן (Ps 113:7): near-verbatim, the Psalm's participle carrying a final yod; לְהוֹשִׁיב עִם־נְדִיבִים / לְהוֹשִׁיבִי עִם־נְדִיבִים follows in Ps 113:8",
+   "reason": "The note had quoted the Psalm's forms as shared and run into Ps 113:8; each verse's forms are now quoted."
+  },
+  {
+   "op": "nochange",
+   "id": "1Sam.2.13a",
+   "finding": "EX3: 1 Sam 2:13 ENG \"in his band\" for \"hand\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.2.13a",
+   "field": "divergence",
+   "value": "Ketiv לו / qere לֹא (2:16).",
+   "reason": "The ketiv/qere at 2:16 has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.2.27a",
+   "field": "gloss",
+   "value": "Thus says YHWH: Did I indeed reveal myself to the house of your father when they were in Egypt ... and chose him out of all the tribes of Israel for myself as priest",
+   "reason": "הֲנִגְלֹה נִגְלֵיתִי has the interrogative he without לֹא, so the gloss no longer adds a negation."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.3.11a",
+   "ref": "2Kgs.21.12",
+   "note": "כָּל־שֹׁמְעוֹ תְּצִלֶּינָה שְׁתֵּי אָזְנָיו (1 Sam 3:11) / כָּל־שמעיו תִּצַּלְנָה שְׁתֵּי אָזְנָיו (2 Kgs 21:12, qere שֹׁמְעָהּ): shared שְׁתֵּי אָזְנָיו with shared roots שׁמע and צלל",
+   "reason": "The note quoted the Jer 19:3 form; it now quotes the forms printed in each verse, with the 2 Kgs qere checked against OSHB."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.4.12a",
+   "ref": "1Sam.2.29",
+   "note": "וְכָבֵד (1 Sam 4:18) / וַתְּכַבֵּד אֶת־בָּנֶיךָ (1 Sam 2:29): shared root כבד; the play between \"heavy\" and \"honour\" is an interpretive reading",
+   "reason": "The note now quotes both forms and says \"shared root\", with the wordplay marked as interpretation."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.4.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The callback via כָּבֵד is a wordplay judgment; recorded only as a shared root. 4:13 'by the side of the road watching' depends on the ketiv/qere (ketiv יך, qere יַד, checked against OSHB). The reported LXX 'twenty years' at 4:18 has not been checked against an edition."
+   },
+   "reason": "The flag now separates the ketiv/qere, checked against OSHB, from the unchecked LXX figure."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Sam.5.1a",
+   "ref": "Zeph.1.9",
+   "reason": "The only shared word is מִפְתָּן; the leaping over the threshold quoted from Zephaniah is not in MT 1 Sam 5:5, and the text draws no connection."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.5.1a",
+   "field": "flag",
+   "value": {
+    "reason": "רַק דָּגוֹן נִשְׁאַר עָלָיו (5:4) is elliptical ('only Dagon was left on him'), perhaps 'only the trunk'. The reported LXX pluses at 5:4-6 have not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.9.18a",
+   "ref": "Judg.6.15",
+   "type": "callback",
+   "reason": "Only the root צער is shared, so the link is a callback rather than a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.9.18a",
+   "ref": "Judg.6.15",
+   "note": "וּמִשְׁפַּחְתִּי הַצְּעִרָה מִכָּל־מִשְׁפְּחוֹת (1 Sam 9:21) / וְאָנֹכִי הַצָּעִיר בְּבֵית אָבִי (Judg 6:15): shared root צער in a self-deprecating answer to a call",
+   "reason": "The note quoted only Judges; it now quotes both forms and says \"shared root\"."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.9.22a",
+   "field": "claim",
+   "value": "The narrator states that Samuel seated Saul and his servant at the head of about thirty guests and told the cook to bring the reserved portion; the cook set the thigh before Saul, and a speech (by the cook or by Samuel) tells Saul it had been kept for him for this occasion; Saul ate with Samuel that day.",
+   "reason": "After וַיָּרֶם הַטַּבָּח the next וַיֹּאמֶר has no named subject, so the claim no longer assigns the 9:24 speech to Samuel."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.9.22a",
+   "field": "ambiguity",
+   "value": "The speaker of 9:24b (וַיֹּאמֶר הִנֵּה הַנִּשְׁאָר) is unnamed: the cook, subject of the preceding verbs, or Samuel.",
+   "reason": "The open attribution is recorded."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.9.22a",
+   "field": "flag",
+   "value": {
+    "reason": "לֵאמֹר הָעָם קָרָאתִי (9:24) is obscure ('saying, the people I have invited'). The reported LXX 'seventy' at 9:22 has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in prose, and the flag now records that status."
+  },
+  {
+   "op": "retype",
+   "id": "1Sam.10.7a",
+   "ref": "1Sam.13.8",
+   "type": "callback",
+   "reason": "The link points forward from Samuel's instruction to 13:8, which recalls it; it is not a back reference from this entry."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.10.7a",
+   "ref": "1Sam.13.8",
+   "note": "שִׁבְעַת יָמִים תּוֹחֵל (1 Sam 10:8) / וייחל שִׁבְעַת יָמִים לַמּוֹעֵד אֲשֶׁר שְׁמוּאֵל (1 Sam 13:8): shared שִׁבְעַת יָמִים and root יחל; 13:8 refers back to this appointment",
+   "reason": "The note now quotes both verses and states the direction of the reference."
+  },
+  {
+   "op": "set",
+   "id": "1Sam.10.7a",
+   "field": "divergence",
+   "value": "Ketiv תבאינה / qere תָבֹאנָה (10:7).",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "renote",
+   "id": "1Sam.10.25a",
+   "ref": "Deut.17.18",
+   "note": "וַיִּכְתֹּב בַּסֵּפֶר (1 Sam 10:25) / וְכָתַב לוֹ ... עַל־סֵפֶר (Deut 17:18): shared root כתב with סֵפֶר; Deut 17:18 concerns the king's copy of \"this torah\", 1 Sam 10:25 the rule of the kingship",
+   "reason": "The note had called Deut 17:18 \"the law of the king\"; it now quotes the shared wording and states what each text is about."
+  }
+ ],
+ "unitemised": []
+}

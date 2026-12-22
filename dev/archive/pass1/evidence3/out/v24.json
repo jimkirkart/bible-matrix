@@ -1,0 +1,2865 @@
+{
+ "batch": "v24",
+ "complete": true,
+ "booksDone": [
+  "Sir",
+  "Bar",
+  "EpJer",
+  "PrAzar"
+ ],
+ "passages": {
+  "Sir.0.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.0.1b": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hebrew_ben_sira_manuscripts",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Hebrew manuscripts of the book survive independently of the Greek: a scroll from Masada (early first century BCE) containing parts of chapters 39-44, small fragments from Qumran Cave 2 (2Q18), and medieval copies from the Cairo Genizah (manuscripts A-F). This corroborates the translator's statement that the work was composed in Hebrew by an earlier author and existed before his Greek rendering.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.0.1c": {
+   "historical": true,
+   "records": [
+    {
+     "key": "early_greek_scripture_manuscripts",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Greek manuscripts of the Pentateuch from the second and first centuries BCE (Papyrus Rylands 458 of Deuteronomy; the Greek Leviticus and Deuteronomy fragments from Qumran Cave 4, 4Q119 and 4Q122), and the use of Greek Genesis by the Jewish chronographer Demetrius in the late third century BCE, show that the law existed in Greek translation before the grandson wrote. Greek manuscripts of the prophets survive only from the late first century BCE (the Greek Minor Prophets scroll from Nahal Hever), so for 'the prophets and the rest of the books' the material evidence is later than the prologue.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "qumran_4qjerb_4qjerd",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Hebrew fragments of Jeremiah from Qumran Cave 4 (4QJer b and 4QJer d) preserve a shorter text and a different arrangement that agree with the Greek translation against the later standard Hebrew text. This corroborates the statement that the prophets in Greek differ considerably from the Hebrew as read in the translator's day, although the cause there is a different Hebrew original rather than translation alone, a distinction the prologue does not make.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.0.1d": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemy_viii_regnal_dating",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Ptolemaic documents count the regnal years of Ptolemy VIII Euergetes II from 170 BCE, when he became co-ruler, and run to his 54th year (116 BCE); his 38th year is 132/131 BCE. Ptolemy III Euergetes reigned only some twenty-five years (246-222 BCE), so the only king Euergetes with a 38th year is Ptolemy VIII. The date is therefore consistent with documentary chronology; that the translator reckons by the king's regnal years rather than his own age is the reading adopted by most scholars.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "herakleopolis_politeuma_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek papyri from Herakleopolis in Middle Egypt, dated between 144/3 and 133/2 BCE, document an organized Jewish community (politeuma) with its own officials, who heard cases and drew on ancestral law. This corroborates the presence in Egypt, at the very time of the translator's arrival, of Jews living abroad who sought to order their lives by the law.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.1.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.2.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.3.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.4.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.5.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.5.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.5.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.5.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.6.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.7.29a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.7.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.8.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.9.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.10.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.11.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.12.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.13.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.14.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.14.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.14.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.14.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.14.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.15.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.15.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.15.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.15.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.15.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "bab_edh_dhra",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Bab edh-Dhra and Numeira, Early Bronze Age towns on the south-eastern plain of the Dead Sea, were abandoned or destroyed (Numeira by fire) around 2350-2300 BCE, and some excavators have proposed identifying them with the cities of the plain. Others point to Tall el-Hammam in the Jordan Valley, where a destruction has been attributed to a cosmic airburst, a claim strongly contested in subsequent scholarship. Neither identification is established, and the dates do not fit the biblical chronology of Lot without adjustment; the evidence therefore bears on the claim of the destruction of Lot's neighbours without confirming it.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.16.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.16.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.17.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.18.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.19.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.20.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.21.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus records that Archelaus observed seven days of mourning for his father Herod before attending to public affairs (Antiquities 17.200; Jewish War 2.1). This corroborates a seven-day period of mourning for the dead as Jewish custom in the late Second Temple period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.22.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.22.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.23.27b": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.24.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.25.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.26.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.27.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.28.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.29.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.29.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.29.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.29.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_documentary_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Loan contracts among the Greek papyri of Ptolemaic Egypt regularly name guarantors (engyoi) who become liable for the debt and subject to execution against their persons and property, and the same documents attest the flight of debtors from their homes (anachoresis) to escape such liability. This corroborates suretyship as an ordinary and hazardous institution in the Hellenistic world of the author, and the ruin and displacement he ascribes to it.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.29.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.29.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.30.13ba": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.31.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.32.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_symposium_sources",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek writers describe the appointment of a master of the drinking party (symposiarch) from among the guests to regulate the mixing of wine and the conduct of the company (Plato, Laws 1.640-641; Plutarch, Table-Talk 1.4), and the wearing of garlands at symposia is widely attested in literature and vase painting. This corroborates the institution and the crown to which the passage refers; its adoption at Jewish banquets in Jerusalem is inferred from the passage itself.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.32.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "greek_symposium_sources",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Greek literary and artistic sources attest musical performance, especially by pipe-players and lyre-players, as a regular part of the symposium after the meal (for example Plato, Symposium 176e; Xenophon, Symposium 2-3). This corroborates the custom of music at the wine-feast that the passage assumes.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.32.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.32.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.32.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.32.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.16aa": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.33.39a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ptolemaic_documentary_papyri",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Ptolemaic papyri include official notices for runaway slaves, among them a notice from Alexandria of 156 BCE describing two fugitives and offering a reward for their return (P.Paris 10 = UPZ I 121). This corroborates the flight of household slaves and the difficulty of recovering them, which the passage invokes.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.34.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.34.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.34.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.35.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.35.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.35.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.35.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.35.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.35.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.13aa": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.36.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.37.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.38.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hellenistic_court_physicians",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Hellenistic sources describe physicians at royal courts and in public service: Erasistratus attended the court of Seleucus I (Plutarch, Demetrius 38), Herophilus worked at Alexandria under the early Ptolemies, and numerous Greek civic decrees honour public physicians with crowns, privileges and gifts. This corroborates the esteem and royal rewards that the passage ascribes to the physician.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.38.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.38.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.38.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.38.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.38.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.38.24a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "satire_of_the_trades",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Egyptian Instruction of Khety (the 'Satire of the Trades'), a Middle Kingdom composition preserved in New Kingdom copies such as Papyrus Sallier II (British Museum EA 10182), commends the scribal profession by contrasting it with the toil of other trades. The passage makes the same contrast between the scribe and manual workers.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "Both texts set the learned scribe above farmers and craftsmen and describe the labour that occupies the others.",
+     "differs": "The Egyptian text mocks the trades to persuade a boy to study, whereas Ben Sira grants that craftsmen sustain the city and pray through their work; Ben Sira's scribe studies the law of the Most High rather than the administrative skills of the Egyptian scribe.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.38.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "satire_of_the_trades",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "The Instruction of Khety describes, among other trades, the metalworker at the mouth of his furnace and the potter labouring in the clay, in images close to those of the passage.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "Both describe the smith at his furnace and the potter at his clay, stressing heat, dirt and unremitting labour.",
+     "differs": "The Egyptian text treats these trades with ridicule; Ben Sira describes their diligence and skill without contempt.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.38.31a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.38.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.39.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.39.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.40.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.41.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.41.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.41.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.41.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.41.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.42.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.43.33b": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.44.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.44.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.44.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.44.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.44.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gilgamesh_xi",
+     "relation": "cultural_parallel",
+     "claimKind": "historical",
+     "note": "The Standard Babylonian Epic of Gilgamesh, Tablet XI (British Museum K.3375), tells of a flood in which one man, Utnapishtim, survives with his family and living creatures by divine warning.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "A single favoured man survives a universal flood and a remnant of life is preserved through him.",
+     "differs": "In the Babylonian epic the flood is decided by the assembly of the gods and the survivor is granted immortality; Ben Sira ascribes Noah's survival to his righteousness and speaks of an everlasting covenant that all flesh will not again be destroyed by a flood.",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.44.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.44.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.44.23b": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.45.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "letter_of_aristeas",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Letter of Aristeas (probably second century BCE, §§96-99) describes the vestments of the high priest Eleazar: a robe hung with golden bells and pomegranates, a breastplate set with twelve stones for the tribes, and a tiara bearing the name of God on a gold plate. This independently attests that the high priest of the Second Temple wore vestments of the kind the passage describes.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus describes the high priest's garments in detail, including the robe with bells and pomegranates, the ephod, the breastplate with twelve engraved stones, and the golden plate inscribed with the name of God (Antiquities 3.159-178; compare Jewish War 5.231-236). This corroborates the description as an account of Second Temple practice.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.45.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus states that a lamb was offered as a whole burnt offering each morning and evening at public expense (Antiquities 3.237), and records that the priests continued the daily sacrifices during Pompey's siege of the Temple in 63 BCE (Antiquities 14.65-66). This corroborates the twice-daily offering as Second Temple practice.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.45.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.45.23a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.45.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_dan_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Aramaic stele from Tel Dan (ninth century BCE) refers to a king of the 'House of David' (bytdwd), showing that the Judahite dynasty was known by David's name within about a century and a half of his reign. This corroborates a royal line descended from David; it does not bear on the covenant itself.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.46.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jericho_tell_es_sultan",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Excavations at Tell es-Sultan (Jericho), especially those of Kathleen Kenyon in the 1950s, found that the Middle Bronze Age fortified city was destroyed in the sixteenth century BCE and that the site was at most thinly occupied in the Late Bronze Age, with no city wall of that period identified. This raises a difficulty for a conquest of a walled Jericho in the thirteenth century; a minority of scholars redate the Middle Bronze destruction to about 1400 BCE, which most reject on ceramic and radiocarbon grounds.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "ai_et_tell",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Et-Tell, the usual identification of Ai, was unoccupied from the end of the Early Bronze Age (about 2400 BCE) until a small Iron Age I village, so that no city existed there to be taken in the Late Bronze Age. Some scholars propose other sites for Ai, such as Khirbet el-Maqatir, but these identifications are disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "merneptah_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The victory stele of Merneptah (Egyptian Museum, Cairo, JE 31408), about 1208 BCE, names Israel as a people in Canaan. This corroborates the presence of Israel in the land in the period to which the settlement is assigned, though it says nothing of a conquest under Joshua.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.46.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.46.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.46.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.46.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.46.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philistines_caphtor",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Egyptian records of the Sea Peoples (notably the reliefs and texts of Ramesses III at Medinet Habu) and excavations at Ashdod, Ashkelon, Ekron and Gath show Philistine city-states established on the southern coast from the twelfth century BCE. This corroborates Philistine rulers as Israel's adversaries in the period of Samuel; no external source bears on the defeat itself, and the 'Tyrians' of the Greek may reflect a misreading of the Hebrew word for 'enemy'.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.46.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.47.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.47.2a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_dan_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Tel Dan stele's reference to the 'House of David' corroborates David as the founder of the Judahite dynasty; no external source bears on his youthful exploits.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tell_es_safi_gath",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations at Tell es-Safi have identified Philistine Gath, Goliath's city in the biblical account, as one of the largest cities of the region in the tenth and ninth centuries BCE, until its destruction in the late ninth century. An inscribed sherd from the site bears two names (ALWT and WLT) that the excavators compared with the name Goliath, though it does not refer to the biblical figure. This corroborates Gath as a major Philistine centre in David's time.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.47.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.47.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.47.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.47.19a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mesha_stele",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Moabite stele of Mesha (Louvre AO 5066), about 840 BCE, names 'Omri king of Israel' and his son as rulers of a kingdom distinct from Judah. This corroborates the existence of a separate northern kingdom of Israel after the division.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.47.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.47.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Inscriptions of Tiglath-pileser III record the deportation of people from the territory of Israel, and those of Sargon II claim the capture of Samaria and the deportation of some 27,290 of its inhabitants (27,280 in another version). This corroborates the removal of the northern Israelites from their land.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.48.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus cites the Tyrian historian Menander for a drought lasting a year in the reign of Ithobalos of Tyre, father of Ahab's wife Jezebel, and relates it to the famine of Elijah's time (Antiquities 8.324). This is an independent tradition of a drought in that generation, though transmitted through a later writer and linked to Elijah by Josephus himself.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.48.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.48.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.48.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.48.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Sargon II's inscriptions claim the conquest of Samaria and the deportation of some 27,290 Israelites, and Assyrian records place deportees from the west across the empire. This corroborates the carrying away of the northern population, while Sennacherib's annals show Judah still ruled by Hezekiah, consistent with the 'small people' left under a Davidic ruler.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.48.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "siloam_tunnel_inscription",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Hebrew inscription from the Siloam tunnel (Istanbul Archaeology Museums), of the late eighth century BCE, records how two teams of hewers cut through the rock with picks until they met and the water flowed from the spring to the pool. Radiometric dating of material in the tunnel places it about 700 BCE. This corroborates the rock-cut water channel into Jerusalem ascribed to Hezekiah.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "sennacherib_prism",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Sennacherib's annals, preserved on prisms (British Museum, the Taylor Prism; Oriental Institute Museum, Chicago), record his campaign of 701 BCE against Hezekiah of Judah, the capture of forty-six walled towns, and the shutting up of Hezekiah in Jerusalem 'like a bird in a cage'. This corroborates that Sennacherib came up against Hezekiah and threatened Jerusalem.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "sennacherib_prism",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The same annals end the campaign with Hezekiah sending heavy tribute to Nineveh and mention no setback to the Assyrian army. Some scholars take the silence as expected in royal propaganda and see the tribute and the withdrawal without taking the city as consistent with a reverse; others see the deliverance account as a theological interpretation of a negotiated withdrawal.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "greek_historians_egypt",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Herodotus (2.141) preserves an Egyptian tradition that the army of 'Sanacharib, king of the Arabians and Assyrians' withdrew from Pelusium after mice gnawed its quivers and bowstrings in the night. This is an independent tradition of a sudden disaster to Sennacherib's army, though it is set on the Egyptian frontier, not before Jerusalem, and its relation to the biblical account is debated.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "neo_assyrian_administrative_texts",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Assyrian title rab šāqê ('chief cupbearer'), the source of 'Rabshakeh', is attested in Neo-Assyrian eponym lists and administrative letters as a high officer of state who could command troops. This corroborates the office of the envoy named in the passage.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.48.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.48.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.49.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tel_arad",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "At Arad the Iron Age sanctuary with its altar and standing stone was decommissioned and buried, and at Beersheba a horned altar was dismantled and its stones reused; these have been linked to royal cult reforms in Judah. The Arad decommissioning has been dated by different excavators to the reign of Hezekiah or of Josiah, so it may corroborate, but does not securely attest, the removal of cult places under Josiah.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.49.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Babylonian chronicle (ABC 5, British Museum 21946) records that Nebuchadnezzar seized 'the city of Judah' on 2 Adar of his seventh year (March 597 BCE), captured its king and appointed a king of his choice. This corroborates the passing of Judah's kingship into the power of a foreign nation.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "jerusalem_586_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations in the City of David and on the western hill of Jerusalem have exposed a destruction layer of the early sixth century BCE with burnt buildings (the 'Burnt Room' and 'House of the Bullae'), collapsed debris and arrowheads. This corroborates the burning of the city and the desolation of its streets.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.49.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.49.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.49.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A petition from the Jewish garrison at Elephantine to Bagavahya, governor of Judah, in 407 BCE (TAD A4.7) mentions an earlier appeal to Johanan the high priest and his colleagues the priests in Jerusalem. This corroborates a functioning temple and priesthood in Jerusalem under Persian rule, the outcome credited to Zerubbabel and Jeshua; it does not name them.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "jerusalem_persian_period",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Excavations indicate that Persian-period Jerusalem was a small settlement largely confined to the City of David ridge. A wall segment in the City of David was attributed by Eilat Mazar to Nehemiah, but others date it to the Hasmonean period, and some scholars argue that no Persian-period city wall has been found. The archaeological evidence for Nehemiah's rebuilding of the walls is therefore disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.49.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.50.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus reproduces a letter of Antiochus III (about 200 BCE) granting provisions for the temple in Jerusalem and ordering that the work on the temple, including its porticoes, be completed (Antiquities 12.138-146), and he names a high priest Simon son of Onias (Antiquities 12.224). This corroborates temple repairs in the time of a high priest Simon; Josephus elsewhere gives the epithet 'the Just' to an earlier Simon (Antiquities 12.43), and which Simon Ben Sira praises is debated, though most identify him with Simon II (about 219-196 BCE).",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.50.5a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.50.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "letter_of_aristeas",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Letter of Aristeas (§§92-99) describes the priests serving at the altar in Jerusalem in silence and with great skill, and the awe inspired by the high priest's appearance in his vestments during the service. This independently corroborates the kind of temple service led by the high priest that the passage describes.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.50.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus describes the silver trumpets used by the priests in the temple service (Antiquities 3.291). This corroborates the priestly sounding of silver trumpets in the Second Temple liturgy.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.50.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.50.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.50.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mount_gerizim_excavations",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Excavations on Mount Gerizim above Shechem have uncovered a sacred precinct built in the fifth century BCE, enlarged in the early second century BCE and destroyed about 111-110 BCE, with dedicatory inscriptions; inscriptions from Delos mention 'Israelites who make offerings to holy Argarizein'. This corroborates a rival Yahwistic community and sanctuary at Shechem in Ben Sira's time, the object of his hostility; the Hebrew text reads 'Seir' where the Greek has 'Samaria'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus relates the building of the Gerizim temple, the hostility between Jews and the people of Shechem, their petition to Antiochus IV, and the destruction of Shechem and the temple by John Hyrcanus (Antiquities 11.310-347; 12.257-264; 13.254-256). This corroborates the enmity toward 'the foolish people that dwell in Shechem' as a feature of the Hellenistic period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.50.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "hebrew_ben_sira_manuscripts",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Hebrew Genizah manuscript B gives the author's name in the colophon as Simeon son of Jeshua son of Eleazar son of Sira, whereas the Greek reads Jesus son of Sirach Eleazar of Jerusalem. Scholars generally regard the Greek as preserving the author's name as Jeshua (Jesus) and explain 'Simeon' as a scribal confusion with the high priest of chapter 50, but the difference is unresolved.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.50.29b": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.51.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Sir.51.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.51.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "psalms_scroll_11q5",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Great Psalms Scroll from Qumran Cave 11 (11Q5, first half of the first century CE), columns 21-22, contains the Hebrew text of this poem (Sir 51:13-20 and 30b) as an alphabetic acrostic among psalms ascribed to David, without reference to Ben Sira. This raises the question whether the poem was composed by Ben Sira or was an independent composition later appended to his book; scholars are divided.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Sir.51.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.51.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Sir.51.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.1.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_586_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The destruction layer of the early sixth century BCE in Jerusalem, with burnt buildings and arrowheads in the City of David and on the western hill, corroborates that the Chaldeans took the city and burned it.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "babylonian_chronicles",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The Babylonian chronicle ABC 5 dates the capture of Jerusalem to 2 Adar of Nebuchadnezzar's seventh year (597 BCE) and records no burning, while the burning belongs to the second capture in 587/586 BCE. 'The fifth year' with no month and no era cannot be placed securely against either event: if reckoned from 597 it falls about 593/592, before the burning; if from 586, about 582, four years after it. Proposed resolutions include reading the date as the fifth year of Jehoiachin's exile and treating the reference to burning as the writer's summary, or reading it as an anniversary of the destruction; neither is settled.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "baruch_bulla",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Two unprovenanced bullae read 'belonging to Berekhyahu son of Neriyahu the scribe', matching the name and patronym of Baruch son of Neriah. If genuine they attest the scribe as a historical person of the period, but their authenticity has been questioned and they say nothing of this book.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.1.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jehoiachin_ration_tablets",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Babylonian administrative tablets from the Southern Palace at Babylon, dated around 592 BCE, record oil rations for Ya'u-kinu, king of Judah, his five sons and other Judeans. This corroborates the presence of Jehoiachin with members of the royal house in Babylon. No river Sud is known from Babylonian sources, and the name remains unidentified.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.1.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Babylonian chronicle ABC 5 (British Museum 21946) records that in his seventh year Nebuchadnezzar besieged and seized the city of Judah, captured its king, appointed a king of his own choice and took heavy tribute to Babylon. This corroborates the deportation of Jechonias by Nebuchadnezzar; no external source bears on the collection or on the return of temple vessels made by Zedekiah.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.1.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "nabonidus_inscriptions",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Cylinders of Nabonidus from Ur (British Museum 91128) contain a prayer for Bel-shar-usur (Belshazzar), 'my firstborn son', and the Nabonidus Chronicle shows the crown prince governing in Babylonia during his father's absence. Belshazzar was therefore the son of Nabonidus, not of Nebuchadnezzar, and was not a contemporary heir of Nebuchadnezzar. Proposed resolutions include a loose use of 'son' for successor, a possible descent through a daughter of Nebuchadnezzar (unattested), and dependence of Baruch on Daniel 5.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.1.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Bar.1.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.1.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Bar.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.24a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_586_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The early sixth-century destruction layer in Jerusalem corroborates the laying waste of the city and its temple in the Babylonian conquest; the temple itself has not been excavated. No external source bears on the exposure of the bones of kings.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.2.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.2.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.20a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "nabonidus_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Harran stelae of Nabonidus and the Nabonidus Chronicle record the king's ten-year residence at Tema (Tayma) in north-western Arabia, a major caravan oasis. If 'Theman' here denotes Tema rather than the Edomite Teman, this corroborates its standing as a centre of Arabian trade; the identification is uncertain, and 'Merran' has not been identified.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tiglath_pileser_iii_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Inscriptions of Tiglath-pileser III list the Hagaranu among the tribal peoples of the Syrian and north Arabian steppe, which corroborates the Hagarenes as a known people of the region; their identity with the 'sons of Hagar' of the biblical tradition is probable but not certain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.3.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.3.36a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Bar.4.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.4.30a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "If 'the city' that received Jerusalem's children is Babylon, the Nabonidus Chronicle (ABC 7) records that in 539 BCE the army of Cyrus entered Babylon without battle, and the city continued as a major centre under the Persians and Seleucids; its decline came gradually, after the foundation of Seleucia on the Tigris. No burning of Babylon is recorded at its fall.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Bar.4.36a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.5.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.5.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Bar.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.0a": {
+   "historical": true,
+   "records": []
+  },
+  "EpJer.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_akitu_texts",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Ritual texts for the Babylonian New Year festival describe the statues of Marduk (Bel), Nabu and other gods brought out and carried in procession before crowds. This corroborates the carrying of divine images in Babylon that the letter describes.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Nabonidus Chronicle records for several years that 'Nabu did not come to Babylon and Bel did not come out' because the king was absent, referring to the processions of the divine statues at the New Year festival. This corroborates the custom.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Assyrian palace reliefs show soldiers carrying the statues of the gods of conquered cities on their shoulders. This corroborates that divine images were borne on shoulders.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.6a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "neo_babylonian_temple_archives",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The temple archives of Uruk (Eanna) and Sippar (Ebabbar) record craftsmen making and repairing gold ornaments, tiaras and garments for the divine statues, and periodic ceremonies of clothing the gods (lubuštu). This corroborates the crafting, crowning and dressing of images. Records of legal proceedings over the theft of temple property, including by temple staff, are also attested, though not the gifts to prostitutes alleged here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "neo_babylonian_temple_archives",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Neo-Babylonian temple records list garments of red-purple wool among the vestments of the divine statues. This corroborates the purple clothing of the images.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "mesopotamian_divine_iconography",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Mesopotamian seals, stelae and reliefs show gods holding rod and ring, mace, scimitar or axe as insignia of rule and power. This corroborates images of gods equipped with sceptre and weapons.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.15a": {
+   "historical": true,
+   "records": []
+  },
+  "EpJer.1.19a": {
+   "historical": true,
+   "records": []
+  },
+  "EpJer.1.23a": {
+   "historical": true,
+   "records": []
+  },
+  "EpJer.1.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "neo_babylonian_temple_archives",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Neo-Babylonian temple records show that food offered to the gods was afterwards distributed to holders of temple prebends, who could transfer and sell their shares. This corroborates the priests' use of the sacrificial food for themselves; the role of wives and the touching of offerings by women are not attested in these records.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.29a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_kalu_lament_rituals",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Babylonian ritual texts describe the lamentation priest (kalû) chanting laments before the gods, and texts on priestly consecration require the shaving of the priest's body. This corroborates shaven priests and wailing before the gods; the torn garments and uncovered heads are the letter's polemical description and are not directly attested.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.33a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.40a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "herodotus_histories_book1",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Herodotus (1.199) describes Babylonian women sitting in the precinct of Aphrodite (Mylitta) with cords around their heads until a stranger chose one, a custom close to that described in the letter. Herodotus wrote in the fifth century BCE, no cuneiform source confirms such a practice, and many scholars regard his account as unreliable; the agreement may reflect a shared Greek-period tradition rather than independent attestation.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.45a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "babylonian_chronicles",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Nabonidus Chronicle records that before Cyrus' invasion in 539 BCE the gods of Marad, Kish, Hursagkalama and other cities were brought into Babylon, and the Cyrus tradition records their return. This corroborates the removal of divine images to safety in time of war.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.50a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.52a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.57a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "assyrian_royal_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Assyrian royal inscriptions repeatedly record the carrying off of the gods of conquered cities with their treasure, including Sennacherib's removal of statues from Babylon in 689 BCE. This corroborates the plundering of divine images by stronger powers.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "EpJer.1.59a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.64a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.69a": {
+   "historical": false,
+   "records": []
+  },
+  "EpJer.1.72a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.24a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.26a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.28a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.29a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.32a": {
+   "historical": true,
+   "records": []
+  },
+  "PrAzar.3.34a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_586_destruction",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Babylonian destruction layer in Jerusalem corroborates the loss of the temple and of the monarchy in the exile setting of the prayer. Many scholars read the absence of 'prince, prophet, leader' and sacrifice as reflecting the suspension of the temple cult in 167-164 BCE instead, so the period the passage reflects is uncertain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "PrAzar.3.39a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.42a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.46a": {
+   "historical": true,
+   "records": []
+  },
+  "PrAzar.3.49a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.51a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.54a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.57a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.64a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.74a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.82a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.88a": {
+   "historical": false,
+   "records": []
+  },
+  "PrAzar.3.89a": {
+   "historical": false,
+   "records": []
+  }
+ },
+ "newSources": [
+  {
+   "key": "hebrew_ben_sira_manuscripts",
+   "name": "Hebrew manuscripts of Ben Sira (Masada scroll, Qumran 2Q18, Cairo Genizah MSS A-F)",
+   "date": "Masada scroll early 1st century BCE; 2Q18 1st century BCE; Genizah copies c. 10th-12th century CE",
+   "what": "Hebrew copies of the Wisdom of Ben Sira: a scroll from Masada with parts of chapters 39-44, fragments from Qumran Cave 2, and six medieval manuscripts from the Cairo Genizah covering about two-thirds of the book.",
+   "urls": []
+  },
+  {
+   "key": "early_greek_scripture_manuscripts",
+   "name": "Early Greek manuscripts of the Jewish scriptures (Papyrus Rylands 458; 4Q119, 4Q122; 8HevXIIgr)",
+   "date": "2nd century BCE to late 1st century BCE",
+   "what": "The oldest Greek manuscripts of the Pentateuch (Papyrus Rylands 458 of Deuteronomy, mid-second century BCE; Greek Leviticus and Deuteronomy fragments from Qumran Cave 4) and of the Minor Prophets (the Nahal Hever scroll, late first century BCE).",
+   "urls": []
+  },
+  {
+   "key": "qumran_4qjerb_4qjerd",
+   "name": "Qumran Hebrew manuscripts of Jeremiah 4QJer b and 4QJer d",
+   "date": "2nd century BCE",
+   "what": "Fragments of Jeremiah from Qumran Cave 4 whose shorter text and order agree with the Greek translation against the later Masoretic text.",
+   "urls": []
+  },
+  {
+   "key": "ptolemy_viii_regnal_dating",
+   "name": "Ptolemaic regnal chronology of Ptolemy VIII Euergetes II",
+   "date": "170-116 BCE",
+   "what": "Documentary papyri and inscriptions dated by the regnal years of Ptolemy VIII, which were counted from his co-regency in 170 BCE and reached year 54 at his death in 116 BCE.",
+   "urls": []
+  },
+  {
+   "key": "herakleopolis_politeuma_papyri",
+   "name": "Papyri of the Jewish politeuma of Herakleopolis (P.Polit.Iud.)",
+   "date": "144/3-133/2 BCE",
+   "what": "Twenty Greek papyri from Herakleopolis in Egypt, edited by J. M. S. Cowey and K. Maresch (2001), documenting the officials and legal business of an organized Jewish community.",
+   "urls": []
+  },
+  {
+   "key": "ptolemaic_documentary_papyri",
+   "name": "Greek documentary papyri of Ptolemaic Egypt (loan contracts, guarantees, runaway-slave notices)",
+   "date": "3rd-1st century BCE",
+   "what": "Contracts, petitions and official notices from Ptolemaic Egypt, including loans secured by guarantors and notices for runaway slaves such as P.Paris 10 (UPZ I 121) of 156 BCE.",
+   "urls": []
+  },
+  {
+   "key": "greek_symposium_sources",
+   "name": "Greek literary sources on the symposium (Plato, Xenophon, Plutarch)",
+   "date": "4th century BCE to early 2nd century CE",
+   "what": "Plato's Symposium and Laws, Xenophon's Symposium and Plutarch's Table-Talk describe the conventions of the Greek drinking party: the appointed master of the feast, garlands, and musical entertainment.",
+   "urls": []
+  },
+  {
+   "key": "hellenistic_court_physicians",
+   "name": "Hellenistic court and public physicians (literary sources and honorary decrees)",
+   "date": "3rd-1st century BCE",
+   "what": "Accounts of physicians at the Seleucid and Ptolemaic courts, such as Erasistratus and Herophilus, and Greek civic decrees honouring public physicians with crowns and privileges.",
+   "urls": []
+  },
+  {
+   "key": "satire_of_the_trades",
+   "name": "Instruction of Khety ('Satire of the Trades')",
+   "date": "Middle Kingdom composition (c. 1900 BCE); New Kingdom copies, e.g. Papyrus Sallier II (British Museum EA 10182)",
+   "what": "Egyptian instruction in which a father urges his son to become a scribe by describing the hardships of other occupations.",
+   "urls": []
+  },
+  {
+   "key": "letter_of_aristeas",
+   "name": "Letter of Aristeas",
+   "date": "probably 2nd century BCE",
+   "what": "Jewish Greek work narrating the translation of the law in Alexandria, with a description of Jerusalem, its temple service and the vestments of the high priest Eleazar (§§83-120).",
+   "urls": []
+  },
+  {
+   "key": "jericho_tell_es_sultan",
+   "name": "Tell es-Sultan (Jericho) excavations",
+   "date": "Neolithic to Iron Age; excavations 1907-1911, 1930-1936, 1952-1958 and later",
+   "what": "Excavations by Sellin and Watzinger, Garstang and Kenyon, among others, at the mound of ancient Jericho, whose Late Bronze Age occupation and fortification are the subject of long debate.",
+   "urls": []
+  },
+  {
+   "key": "ai_et_tell",
+   "name": "Et-Tell (proposed Ai) excavations",
+   "date": "Early Bronze Age city; Iron Age I village",
+   "what": "Excavations by Marquet-Krause (1933-1935) and Callaway (1964-1972) showing a large Early Bronze Age city abandoned about 2400 BCE and a small Iron Age I village.",
+   "urls": []
+  },
+  {
+   "key": "tell_es_safi_gath",
+   "name": "Tell es-Safi (Philistine Gath) excavations",
+   "date": "Iron Age I-IIA; excavations from 1996",
+   "what": "Excavations directed by A. M. Maeir at the site identified as Philistine Gath, a major city until its destruction in the late ninth century BCE, including an inscribed sherd with the names ALWT and WLT.",
+   "urls": []
+  },
+  {
+   "key": "siloam_tunnel_inscription",
+   "name": "Siloam tunnel inscription",
+   "date": "late 8th century BCE",
+   "what": "Hebrew inscription cut in the wall of the tunnel that carries water from the Gihon spring to the Siloam pool in Jerusalem, now in the Istanbul Archaeology Museums.",
+   "urls": []
+  },
+  {
+   "key": "sennacherib_prism",
+   "name": "Annals of Sennacherib (Taylor and Chicago prisms)",
+   "date": "c. 691-689 BCE",
+   "what": "Clay prisms inscribed with Sennacherib's annals, including the account of his third campaign (701 BCE) against the Levant and Hezekiah of Judah.",
+   "urls": []
+  },
+  {
+   "key": "neo_assyrian_administrative_texts",
+   "name": "Neo-Assyrian administrative texts and eponym lists",
+   "date": "9th-7th century BCE",
+   "what": "Letters, administrative records and eponym lists of the Assyrian state (published in the State Archives of Assyria series) naming officials such as the rab šāqê.",
+   "urls": []
+  },
+  {
+   "key": "babylonian_chronicles",
+   "name": "Babylonian chronicles (ABC 5, Jerusalem Chronicle; ABC 7, Nabonidus Chronicle)",
+   "date": "composed in the Neo-Babylonian to Hellenistic periods; ABC 5 covers 605-594 BCE, ABC 7 covers 556-539 BCE",
+   "what": "Babylonian chronicle tablets in the British Museum recording, among other events, Nebuchadnezzar's capture of Jerusalem in 597 BCE and the fall of Babylon to Cyrus in 539 BCE.",
+   "urls": []
+  },
+  {
+   "key": "jerusalem_586_destruction",
+   "name": "Babylonian destruction layer in Jerusalem",
+   "date": "early 6th century BCE",
+   "what": "Burnt buildings, collapsed debris and arrowheads found in the City of David (including the 'Burnt Room' and 'House of the Bullae') and on Mount Zion, attributed to the Babylonian destruction.",
+   "urls": []
+  },
+  {
+   "key": "jerusalem_persian_period",
+   "name": "Persian-period Jerusalem (archaeological evidence)",
+   "date": "late 6th-4th century BCE",
+   "what": "Excavated remains of Jerusalem under Persian rule, indicating a small settlement on the City of David ridge, and the debate over walls attributed to Nehemiah.",
+   "urls": []
+  },
+  {
+   "key": "mount_gerizim_excavations",
+   "name": "Mount Gerizim sacred precinct excavations and the Delos inscriptions",
+   "date": "5th century BCE to c. 110 BCE; Delos inscriptions 3rd-2nd century BCE",
+   "what": "Excavations by Y. Magen of the Samaritan sacred precinct on Mount Gerizim, with hundreds of inscriptions, and two inscriptions from Delos naming Israelites who offer to 'holy Argarizein'.",
+   "urls": []
+  },
+  {
+   "key": "psalms_scroll_11q5",
+   "name": "Great Psalms Scroll from Qumran (11Q5, 11QPs a)",
+   "date": "first half of the 1st century CE",
+   "what": "Psalms scroll from Qumran Cave 11 containing biblical and non-biblical psalms, including in columns 21-22 the Hebrew acrostic poem of Sir 51:13-30.",
+   "urls": []
+  },
+  {
+   "key": "baruch_bulla",
+   "name": "Clay bullae inscribed 'Berekhyahu son of Neriyahu the scribe'",
+   "date": "attributed to the late 7th-early 6th century BCE",
+   "what": "Two unprovenanced seal impressions bearing the name of Berekhyahu son of Neriyahu the scribe, published by N. Avigad (1978) and later; their authenticity has been questioned.",
+   "urls": []
+  },
+  {
+   "key": "jehoiachin_ration_tablets",
+   "name": "Babylonian ration tablets naming Jehoiachin",
+   "date": "c. 592 BCE (years 10-35 of Nebuchadnezzar II)",
+   "what": "Cuneiform administrative tablets from the Southern Palace at Babylon (Vorderasiatisches Museum, Berlin) recording oil rations for Ya'u-kinu, king of Judah, his five sons and other foreign captives.",
+   "urls": []
+  },
+  {
+   "key": "nabonidus_inscriptions",
+   "name": "Inscriptions of Nabonidus (Ur cylinders, Harran stelae)",
+   "date": "556-539 BCE",
+   "what": "Royal inscriptions of the last Neo-Babylonian king, including the cylinders from Ur (British Museum 91128) with a prayer for his eldest son Belshazzar and the Harran stelae recounting his ten-year stay at Tema in Arabia.",
+   "urls": []
+  },
+  {
+   "key": "tiglath_pileser_iii_inscriptions",
+   "name": "Royal inscriptions of Tiglath-pileser III",
+   "date": "744-727 BCE",
+   "what": "Annals and summary inscriptions of the Assyrian king, listing conquered peoples, among them Aramaean and Arab tribes such as the Hagaranu, and deportations from the west.",
+   "urls": []
+  },
+  {
+   "key": "babylonian_akitu_texts",
+   "name": "Babylonian New Year (akitu) festival texts",
+   "date": "Seleucid-period copies of older rituals",
+   "what": "Ritual tablets from Babylon describing the New Year festival, in which the statues of Marduk (Bel), Nabu and other gods were carried in procession.",
+   "urls": []
+  },
+  {
+   "key": "neo_babylonian_temple_archives",
+   "name": "Neo-Babylonian temple archives of Uruk (Eanna) and Sippar (Ebabbar)",
+   "date": "7th-5th century BCE",
+   "what": "Tens of thousands of administrative and legal tablets recording the clothing and ornaments of divine statues, the distribution of offerings to prebend-holders, and proceedings over temple property.",
+   "urls": []
+  },
+  {
+   "key": "mesopotamian_divine_iconography",
+   "name": "Mesopotamian representations of gods with weapons and insignia",
+   "date": "2nd-1st millennium BCE",
+   "what": "Cylinder seals, stelae and reliefs showing Babylonian and Assyrian gods holding rod, ring, mace, scimitar or axe as symbols of rule and power.",
+   "urls": []
+  },
+  {
+   "key": "babylonian_kalu_lament_rituals",
+   "name": "Babylonian lamentation-priest (kalû) rituals and priestly consecration texts",
+   "date": "1st millennium BCE",
+   "what": "Ritual and liturgical texts for the kalû, who performed laments before the gods, and texts on the consecration of priests, including their shaving.",
+   "urls": []
+  },
+  {
+   "key": "herodotus_histories_book1",
+   "name": "Herodotus, Histories Book 1",
+   "date": "c. 430 BCE",
+   "what": "Herodotus' account of Babylon and its customs (1.178-200), including the description of women sitting in the precinct of Aphrodite (Mylitta) with cords on their heads (1.199).",
+   "urls": []
+  }
+ ]
+}

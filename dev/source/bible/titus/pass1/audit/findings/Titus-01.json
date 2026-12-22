@@ -1,0 +1,39 @@
+{
+ "unit": "Titus-01",
+ "entries_examined": 18,
+ "verses_examined": 46,
+ "verdicts": {
+  "Titus.1.1a": "minor",
+  "Titus.1.5a": "ok",
+  "Titus.1.7a": "minor",
+  "Titus.1.10a": "ok",
+  "Titus.1.12a": "ok",
+  "Titus.1.15a": "minor",
+  "Titus.2.1a": "ok",
+  "Titus.2.3a": "ok",
+  "Titus.2.6a": "minor",
+  "Titus.2.9a": "ok",
+  "Titus.2.11a": "ok",
+  "Titus.2.15a": "ok",
+  "Titus.3.1a": "ok",
+  "Titus.3.3a": "minor",
+  "Titus.3.8a": "minor",
+  "Titus.3.9a": "minor",
+  "Titus.3.12a": "minor",
+  "Titus.3.15a": "ok"
+ },
+ "issues": [],
+ "minor_count": 8,
+ "minor_examples": [
+  "Titus.1.1a: claim drops the source of the grace-and-peace greeting ('from God the Father and Christ Jesus our Saviour', 1.4) and the title 'God our Saviour' (1.3); evaluation note cites γνήσιον τέκνον where the text has dative γνησίῳ τέκνῳ.",
+  "Titus.1.7a: link to 1Tim.3.2 quotes 'μὴ πάροινον, μὴ πλήκτην', which stands in 1Tim.3.3 (inside the linked entry 1Tim.3.2a, so the wording is shared, but the verse cited is imprecise).",
+  "Titus.1.15a: claim renders ἀλλὰ μεμίανται as causal ('since their mind and conscience are defiled'), and attaches the unexpressed subject of 1.16 ('they profess') to 'the defiled and unbelieving' without noting it may be the opponents of 1.10.",
+  "Titus.2.6a: claim says the opponent will have 'nothing bad to say about them', but the text has περὶ ἡμῶν ('about us'); the SBL-marked variant at this phrase is not recorded.",
+  "Titus.3.3a: priority kind 'ranking' given to the antithesis οὐκ ἐξ ἔργων ... ἀλλὰ κατὰ τὸ αὐτοῦ ἔλεος, which is a contrast, not a comparative or superlative; note does not build on it.",
+  "Titus.3.8a: claim resolves ταῦτά ἐστιν καλὰ καὶ ὠφέλιμα as referring to good works, whereas ταῦτα may refer to the things Titus is to insist on; not disclosed as ambiguity.",
+  "Titus.3.9a: priority 'ranking' assigned to μετὰ μίαν καὶ δευτέραν νουθεσίαν, a sequence (first and second warning), which by the calibration is not a ranking; the normalization note itself admits the reader recorded it otherwise.",
+  "Titus.3.12a: links to 2Tim.4.12 and Acts.18.24 rest on a shared personal name only (Τυχικόν, Ἀπολλῶς) with no explicit callback in the text; metaCandidate asserts 'likely Actium/Epirus' from memory."
+ ],
+ "unit_observations": "All 18 heb excerpts and every purpose/priority excerpt are verbatim substrings of the SBLGNT text after NFC normalisation, all 46 verses are covered, and all 46 ASV lines correspond to the right verse with no altered wording beyond expected ASV base-text differences. Divergence recording is inconsistent: SBL variant markers are recorded for 2.3-5, 3.1 and 3.15 (all real variants: σωφρονίζουσι, οἰκουρούς, ἀρχαῖς καὶ ἐξουσίαις, added ἀμήν) but the many other marked variants (e.g. 1.4 καὶ/ἔλεος, 1.10, 2.8 περὶ ἡμῶν/ὑμῶν, 2.10, 2.11, 2.13, 3.5, 3.7, 3.9, 3.13) are left unrecorded. The priority field twice labels non-comparative constructions (an antithesis and a sequence) as 'ranking', while μάλιστα in 1.10 is correctly treated as a superlative.",
+ "auditor_uncertainty": "OT link targets (Ps.130.8, Deut.14.2) and NT link targets (1Tim, 2Tim, Acts) were checked from my own knowledge of the Hebrew, LXX and SBLGNT, not from packet text; I believe Ps 129:8 LXX reads λυτρώσεται ... ἐκ πασῶν τῶν ἀνομιῶν αὐτοῦ and Deut 14:2 LXX λαὸν περιούσιον, so the flagged mechanical candidates were judged acceptable. The metaCandidate on Titus.1.12a (Epimenides attribution; Callimachus, Hymn to Zeus 8) matches my knowledge but was not web-verified. Whether μάλιστα ('especially') should count as a ranking is a calibration judgement; I accepted it as a superlative form."
+}

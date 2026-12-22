@@ -1,0 +1,363 @@
+{
+ "unit": "Rom-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Rom.8.31a",
+   "field": "priority",
+   "value": null,
+   "reason": "μᾶλλον δέ in 8.34 corrects and amplifies the preceding participle ('who died, or rather was raised') rather than comparing two things for priority; as a corrective it falls under the 'not X but Y' class, which is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.8.35a",
+   "field": "priority",
+   "value": null,
+   "reason": "ὑπερνικῶμεν is an intensified verb ('more than conquer') and compares nothing; intensifiers are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Rom.10.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτος Μωϋσῆς λέγει orders the citations in a sequence (Moses, then Isaiah); sequence words are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "ὃ μὲν εἰς τιμὴν σκεῦος ὃ δὲ εἰς ἀτιμίαν contrasts two vessels made from one lump without comparative or superlative wording; a contrast is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "τίς ἡ πρόσλημψις εἰ μὴ ζωὴ ἐκ νεκρῶν is a rhetorical question with no comparative wording; the note's 'set beyond' supplied a ranking the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "μὴ ὑψηλὰ φρόνει, ἀλλὰ φοβοῦ is a plain 'not X but Y' command with no comparative wording; under the project's rule it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.12.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "μὴ τὰ ὑψηλὰ φρονοῦντες ἀλλὰ τοῖς ταπεινοῖς συναπαγόμενοι is a plain 'not X but Y' command with no comparative wording; under the project's rule it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.13.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐξουσίαις ὑπερεχούσαις describes the authorities with a participle ('governing', 'being over') and compares nothing; a descriptive participle is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.13.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐ μόνον διὰ τὴν ὀργὴν ἀλλὰ καὶ διὰ τὴν συνείδησιν adds a second reason ('not only … but also') without comparative wording; the construction is not a ranking, and the same construction is not recorded elsewhere in the letter."
+  },
+  {
+   "op": "set",
+   "id": "Rom.13.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἀνακεφαλαιοῦται states that the commandments are summed up in the love command; summation is not comparative or superlative wording and sets nothing over another, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.14a",
+   "field": "speaker",
+   "value": {
+    "type": "apostle",
+    "name": "Paul",
+    "mediator": null
+   },
+   "reason": "Paul speaks the entry and cites God's word to Moses within his argument; neighbouring entries that cite God's first-person words in the same way (Rom.9.6a, Rom.10.18a, Rom.12.19a, Rom.14.10a) are typed apostle, and Moses, given as mediator, is the addressee of the cited word, not its mediator."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.17a",
+   "field": "speaker",
+   "value": {
+    "type": "apostle",
+    "name": "Paul",
+    "mediator": null
+   },
+   "reason": "Paul speaks the entry and cites scripture's words to Pharaoh within his argument; the entry is typed as the neighbouring entries that cite God's first-person words (Rom.9.6a, Rom.10.18a, Rom.12.19a, Rom.14.10a) are typed."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.17a",
+   "ref": "Exod.9.16",
+   "note": "Rom 9:17 Εἰς αὐτὸ τοῦτο ἐξήγειρά σε ὅπως ἐνδείξωμαι ἐν σοὶ τὴν δύναμίν μου, καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ; Exod 9:16 בַּעֲבוּר זֹאת הֶעֱמַדְתִּיךָ בַּעֲבוּר הַרְאֹתְךָ אֶת־כֹּחִי וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ. The clauses correspond in order. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (διετηρήθης, ἰσχύν, and ὅπως as the first conjunction) that stands in neither passage as held and was not verified, and its Hebrew was unpointed; the note now quotes Paul's citation and the Hebrew of Exod 9:16 as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.17a",
+   "ref": "Exod.4.21",
+   "note": "Rom 9:17-18 τῷ Φαραὼ … ὃν δὲ θέλει σκληρύνει; Exod 4:21 לִפְנֵי פַרְעֹה … וַאֲנִי אֲחַזֵּק אֶת־לִבּוֹ, God's hardening of Pharaoh's heart. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form σκληρυνῶ, which stands in neither passage as held and was not verified; Paul's conclusion about hardening follows his citation of God's word to Pharaoh, so the link is kept and the note now quotes the actual forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.10.18a",
+   "ref": "Isa.65.1",
+   "note": "Rom 10:20 Εὑρέθην ἐν τοῖς ἐμὲ μὴ ζητοῦσιν, ἐμφανὴς ἐγενόμην τοῖς ἐμὲ μὴ ἐπερωτῶσιν; Isa 65:1 נִדְרַשְׁתִּי לְלוֹא שָׁאָלוּ נִמְצֵאתִי לְלֹא בִקְשֻׁנִי. Paul's two clauses stand in the reverse order of the Hebrew clauses. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note gave a Greek Old Testament wording that pairs the verbs and participles differently from any verified source and stands in neither passage as held; the note now quotes Paul's citation (Ἠσαΐας … λέγει) and the Hebrew of Isa 65:1."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.10.18a",
+   "ref": "Rom.11.11",
+   "note": "Rom 10:19 Ἐγὼ παραζηλώσω ὑμᾶς; Rom 11:11 εἰς τὸ παραζηλῶσαι αὐτούς (shared root).",
+   "reason": "The note quoted the lemma παραζηλόω, which stands in neither verse as printed; it now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.10.14a",
+   "ref": "Isa.52.7",
+   "note": "Rom 10:15 Ὡς ὡραῖοι οἱ πόδες τῶν εὐαγγελιζομένων τὰ ἀγαθά; Isa 52:7 מַה־נָּאווּ עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר … מְבַשֵּׂר טוֹב. Paul has the plural participle and lacks 'upon the mountains'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted ὡς ὡραῖοι … πόδες εὐαγγελιζομένου, which does not stand in Rom 10:15 as printed (τῶν εὐαγγελιζομένων), and compared it with an unverified Greek Old Testament reading; the note now quotes Paul's citation and the Hebrew of Isa 52:7."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.30a",
+   "ref": "Isa.28.16",
+   "note": "Rom 9:33 Ἰδοὺ τίθημι ἐν Σιὼν λίθον … ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται; Isa 28:16 הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן … הַמַּאֲמִין לֹא יָחִישׁ. Paul's 'shall not be put to shame' does not render the Hebrew 'shall not make haste'; the words λίθον προσκόμματος καὶ πέτραν σκανδάλου correspond to Isa 8:14 (linked separately). The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted οὐ μὴ καταισχυνθῇ, which does not stand in Rom 9:33 as printed, and compared it with an unverified Greek Old Testament reading; the note now quotes Paul's conflated citation and the Hebrew of Isa 28:16."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.30a",
+   "ref": "Isa.8.14",
+   "note": "Rom 9:33 λίθον προσκόμματος καὶ πέτραν σκανδάλου; Isa 8:14 וּלְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל, 'a stone of stumbling and a rock of offence'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (λίθου προσκόμματι … πέτρας πτώματι) that stands in neither passage as held and was not verified, and its Hebrew was unpointed; the note now quotes Rom 9:33 and the Hebrew of Isa 8:14 as printed."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.30a",
+   "field": "form",
+   "value": {
+    "label": "diatribe",
+    "criterion": "rhetorical question (Τί οὖν ἐροῦμεν;) answered with a ὅτι-statement, with citation formula"
+   },
+   "reason": "The criterion said the question is answered with μὴ γένοιτο, which does not occur in 9.30-33; the question is answered by the ὅτι-statement of 9.30."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.27a",
+   "field": "claim",
+   "value": "Paul cites Isaiah crying out concerning Israel that though their number be as the sand of the sea the remnant will be saved, for the Lord will carry out his word on the earth, completing and cutting short; and, as Isaiah foretold, unless the Lord of Sabaoth had left them a seed they would have become like Sodom and Gomorrah.",
+   "reason": "'Only' is not in τὸ ὑπόλειμμα σωθήσεται; the claim now follows the wording and leaves open whether the statement is restrictive or hopeful."
+  },
+  {
+   "op": "set",
+   "id": "Rom.9.27a",
+   "field": "ambiguity",
+   "value": "Whether τὸ ὑπόλειμμα σωθήσεται restricts salvation to the remnant or promises that a remnant will be saved is not stated.",
+   "reason": "The removed 'only' had resolved silently a question the text leaves open; the ambiguity is now recorded."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rom.9.27a",
+   "ref": "Gen.19.24",
+   "reason": "The link rested only on the names Sodom and Gomorrah; Paul cites Isaiah (καθὼς προείρηκεν Ἠσαΐας), which is linked separately (Isa 1:9), and draws no connection to the narrative of Gen 19:24."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rom.8.18a",
+   "ref": "Gen.3.17",
+   "reason": "Rom 8:20 ὑπετάγη shares no wording with Gen 3:17 (אֲרוּרָה הָאֲדָמָה), and the text does not name or cite the cursing of the ground; the link was thematic only, as the entry's flag recorded."
+  },
+  {
+   "op": "set",
+   "id": "Rom.8.18a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag recorded only the doubtful Gen 3:17 link, which has been removed."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.10a",
+   "ref": "Gen.25.21",
+   "note": "Rom 9:10 Ῥεβέκκα ἐξ ἑνὸς κοίτην ἔχουσα, Ἰσαὰκ τοῦ πατρὸς ἡμῶν; Gen 25:21 וַיֶּעְתַּר יִצְחָק … וַתַּהַר רִבְקָה אִשְׁתּוֹ, Rebekah's conception by Isaac.",
+   "reason": "The audit judged the link a proper-name callback; Paul, however, narrates Rebekah's conception by Isaac, the event of Gen 25:21, and then cites Gen 25:23, so the link rests on a connection the text draws. It is kept and the note now quotes the actual forms in both passages."
+  },
+  {
+   "op": "nochange",
+   "id": "Rom.9.10a",
+   "finding": "Rom.9.11/9.12 (ENG): ENG 9.11 includes 'not of works, but of him that calleth', which ORIG places in 9.12.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "set",
+   "id": "Rom.10.6a",
+   "field": "form",
+   "value": {
+    "label": "letter discourse",
+    "criterion": "citation segments each followed by τοῦτ’ ἔστιν explanation"
+   },
+   "reason": "The label 'pesher-style interpretation' imported a category from modern scholarship on the Qumran texts; the criterion, which describes what the text does, is kept under the unit's ordinary label."
+  },
+  {
+   "op": "set",
+   "id": "Rom.10.6a",
+   "field": "claim",
+   "value": "Paul has the personified righteousness from faith speak: do not say in your heart 'who will ascend to heaven?' (that is, to bring Christ down) or 'who will descend into the abyss?' (that is, to bring Christ up from the dead); the word is near, in your mouth and heart, which Paul identifies as the word of faith that 'we' preach.",
+   "reason": "The text does not name Deuteronomy or use a citation formula; the claim now records only what the text says, and the wording's source is left to the entry's links."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.5a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual variant recorded in divergence (11.6 added clause); manuscript evidence unverified."
+   },
+   "reason": "The entry records a real textual divergence but carried no flag; the project's practice flags entries whose divergence is unverified."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.28a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual variant recorded in divergence (11.31 second νῦν); manuscript evidence unverified."
+   },
+   "reason": "The entry records a real textual divergence but carried no flag; the project's practice flags entries whose divergence is unverified."
+  },
+  {
+   "op": "set",
+   "id": "Rom.12.9a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual variant recorded in divergence (12.11 κυρίῳ or καιρῷ); manuscript evidence unverified."
+   },
+   "reason": "The entry records a real textual divergence but carried no flag; the project's practice flags entries whose divergence is unverified."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.13a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "εἴ πως παραζηλώσω μου τὴν σάρκα καὶ σώσω τινὰς ἐξ αὐτῶν",
+     "gloss": "if somehow I may make my flesh jealous and save some of them",
+     "class": "condition",
+     "who": "Paul"
+    }
+   ],
+   "reason": "εἴ πως παραζηλώσω … is a conditional clause of hope ('if somehow I may provoke'), not a purpose clause; the class is corrected to condition."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.16a",
+   "field": "ambiguity",
+   "value": "The referents of firstfruit and root are not stated.",
+   "reason": "The ambiguity offered candidate referents (patriarchs, Christ, remnant) that the text does not raise; it now records only that the referents are unstated."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.11.16a",
+   "ref": "Num.15.20",
+   "note": "Rom 11:16 ἡ ἀπαρχὴ … τὸ φύραμα; Num 15:20 רֵאשִׁית עֲרִסֹתֵכֶם, 'the first of your dough'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted ἀπαρχὴν φυράματος, a Greek Old Testament wording that stands in neither passage as held and was not verified; the note now quotes the actual forms in Rom 11:16 and the Hebrew of Num 15:20, and the entry's flag continues to record that the allusion is unmarked."
+  },
+  {
+   "op": "set",
+   "id": "Rom.11.33a",
+   "field": "addressee",
+   "value": "the believers in Rome",
+   "reason": "The exclamation speaks of God in the third person (θεοῦ, αὐτοῦ, αὐτῷ) and does not address him; the addressee is the letter's readers, as in the neighbouring entries."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.13.8a",
+   "ref": "Exod.20.13",
+   "note": "Rom 13:9 Οὐ μοιχεύσεις, Οὐ φονεύσεις, Οὐ κλέψεις; Exod 20:13 לֹא תִּרְצָח. In the Hebrew the prohibition of murder (20:13) precedes those of adultery (20:14) and theft (20:15); Paul places adultery first. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note stated that Paul's order agrees with the Greek Old Testament of both Exod 20 and Deut 5, which the audit disputes for Exod 20 and which cannot be verified here; the note now states only the order of the Hebrew, which can be checked."
+  },
+  {
+   "op": "set",
+   "id": "Rom.16.1a",
+   "field": "setting",
+   "value": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+   "reason": "The setting asserted that Phoebe was apparently the letter's bearer, which the text does not say and the entry's ambiguity concedes; the setting now matches the unit's other entries."
+  },
+  {
+   "op": "set",
+   "id": "Rom.16.1a",
+   "field": "form",
+   "value": {
+    "label": "letter of commendation",
+    "criterion": "συνίστημι formula with ἵνα request"
+   },
+   "reason": "The criterion appealed to ancient commendation letters, which is outside knowledge; it now cites only the wording of the text."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.8.31a",
+   "ref": "Ps.110.1",
+   "note": "Rom 8:34 ἐν δεξιᾷ τοῦ θεοῦ; Ps 110:1 שֵׁב לִימִינִי, 'sit at my right hand'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament κάθου ἐκ δεξιῶν μου, which stands in neither passage as held and was not verified; the note now quotes Rom 8:34 and the Hebrew of Ps 110:1, and the entry's flag continues to record that the allusion is unmarked."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.8.31a",
+   "ref": "Isa.50.8",
+   "note": "Rom 8:33-34 θεὸς ὁ δικαιῶν· τίς ὁ κατακρινῶν; Isa 50:8 קָרוֹב מַצְדִּיקִי מִי־יָרִיב אִתִּי, 'he who justifies me is near; who will contend with me?' The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (ὁ δικαιώσας … τίς ὁ κρινόμενός μοι) that stands in neither passage as held and was not verified; the note now quotes Rom 8:33-34 and the Hebrew of Isa 50:8, which share the sequence of the one who justifies and the challenge 'who'."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.9.19a",
+   "ref": "Jer.18.6",
+   "note": "Rom 9:21 ὁ κεραμεὺς τοῦ πηλοῦ; Jer 18:6 כַחֹמֶר בְּיַד הַיּוֹצֵר, 'as the clay in the potter's hand'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the lemmas κεραμεύς and πηλός, which do not stand as printed; it now quotes the actual forms in Rom 9:21 and the Hebrew of Jer 18:6."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.11.1a",
+   "ref": "1Kgs.19.10",
+   "note": "Rom 11:3 τοὺς προφήτας σου ἀπέκτειναν, τὰ θυσιαστήριά σου κατέσκαψαν, κἀγὼ ὑπελείφθην μόνος, καὶ ζητοῦσιν τὴν ψυχήν μου; 1 Kgs 19:10 אֶת־מִזְבְּחֹתֶיךָ הָרָסוּ וְאֶת־נְבִיאֶיךָ הָרְגוּ בֶחָרֶב וָאִוָּתֵר אֲנִי לְבַדִּי וַיְבַקְשׁוּ אֶת־נַפְשִׁי. Paul abridges the complaint and places the killing of the prophets before the destruction of the altars. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament forms (ὑπολέλειμμαι, μονώτατος) that stand in neither passage as held and were not verified; the note now quotes Paul's citation and the Hebrew of 1 Kgs 19:10."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.11.11a",
+   "ref": "Rom.10.19",
+   "note": "Rom 11:11 εἰς τὸ παραζηλῶσαι αὐτούς; Rom 10:19 Ἐγὼ παραζηλώσω ὑμᾶς (shared root), in the citation of Deut 32:21.",
+   "reason": "The note quoted the lemma παραζηλόω, which stands in neither verse as printed; it now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.11.11a",
+   "ref": "Deut.32.21",
+   "note": "Rom 11:11 εἰς τὸ παραζηλῶσαι αὐτούς; Deut 32:21 וַאֲנִי אַקְנִיאֵם בְּלֹא־עָם, the verse Paul has cited at Rom 10:19. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form παραζηλώσω, which does not stand in Rom 11:11 and was not verified for Deut 32:21; the note now quotes the actual forms, and the connection rests on Paul's citation of the verse at 10:19."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.12.14a",
+   "ref": "Prov.3.7",
+   "note": "Rom 12:16 μὴ γίνεσθε φρόνιμοι παρ’ ἑαυτοῖς; Prov 3:7 אַל־תְּהִי חָכָם בְּעֵינֶיךָ, 'be not wise in your own eyes'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ) that stands in neither passage as held and was not verified; the note now quotes Rom 12:16 and the Hebrew of Prov 3:7, and the entry's flag continues to record that the allusion is unmarked."
+  },
+  {
+   "op": "renote",
+   "id": "Rom.15.9a",
+   "ref": "Ps.18.50",
+   "note": "Rom 15:9 Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσι, καὶ τῷ ὀνόματί σου ψαλῶ; Ps 18:50 עַל־כֵּן אוֹדְךָ בַגּוֹיִם יְהוָה וּלְשִׁמְךָ אֲזַמֵּרָה. Paul lacks the vocative יְהוָה of the Hebrew. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted ἐν ἔθνεσιν, which does not stand in Rom 15:9 as printed (ἐν ἔθνεσι), and asserted an unverified Greek Old Testament reading with κύριε; the note now quotes Paul's citation and the full Hebrew, whose vocative can be checked."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,366 @@
+{
+ "unit": "Exod-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Exod.7.10a",
+   "finding": "Exod.7.10a: meta labels Papyrus Westcar 'corroborates' though it only attests Egyptian court-magic tales in general, not this episode",
+   "reason": "The finding is correct: Papyrus Westcar attests Egyptian tales of court magic in general, not this episode, so 'corroborates' overstates it. The meta field lies outside the fields these operations may set, so the matrix thread must weaken the item's relation."
+  },
+  {
+   "op": "set",
+   "id": "Exod.11.4a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (11:4 וַיֹּאמֶר מֹשֶׁה כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.11.4a",
+   "ref": "Exod.4.23",
+   "note": "הִנֵּה אָנֹכִי הֹרֵג אֶת־בִּנְךָ בְּכֹרֶךָ (4:23) / וּמֵת כָּל־בְּכוֹר … מִבְּכוֹר פַּרְעֹה (11:5)",
+   "reason": "The note gave only a theme; it now quotes the shared word בְּכוֹר as it stands in both passages."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.11.4a",
+   "ref": "Exod.4.23",
+   "type": "callback",
+   "reason": "Exod 11:4-6 announces the death of the firstborn again; it is not itself the fulfilment of 4:23 (the death is narrated in 12:29), so the link is a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.12.24a",
+   "ref": "Deut.6.20",
+   "note": "כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם מָה … (Exod 12:26) / כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר מָה … (Deut 6:20)",
+   "reason": "The note described the motif of the son's question without quoting; it now quotes the shared formula (כִּי + son + מָה) as it stands in each passage."
+  },
+  {
+   "op": "set",
+   "id": "Exod.10.16a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "Pharaoh",
+     "ref": "Exod.10.16",
+     "note": "Pharaoh confesses: חָטָאתִי לַיהוָה אֱלֹהֵיכֶם וְלָכֶם."
+    }
+   ],
+   "reason": "YHWH's hardening of Pharaoh's heart (10:20) is an act, not a verdict on Pharaoh; the evaluation the text gives here is Pharaoh's own confession in the excerpt."
+  },
+  {
+   "op": "set",
+   "id": "Exod.11.7a",
+   "field": "claim",
+   "value": "YHWH's word through Moses states that no dog will growl against any Israelite, man or beast, so that you (plural, תֵּדְעוּן) may know that YHWH makes a distinction between Egypt and Israel.",
+   "reason": "תֵּדְעוּן is second masculine plural (morphology HVqi2mp); the claim narrowed the addressees to Pharaoh alone."
+  },
+  {
+   "op": "set",
+   "id": "Exod.11.7a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (11:4 וַיֹּאמֶר מֹשֶׁה כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.12a",
+   "field": "claim",
+   "value": "YHWH declares that he will pass through Egypt that night, strike every firstborn of man and beast, and execute judgments on all the gods of Egypt, saying 'I am YHWH' (אֲנִי יְהוָה); seeing the blood as a sign, he will pass over Israel so no plague destroys them.",
+   "reason": "The claim omitted the self-identification אֲנִי יְהוָה, which the claims of 7.17a, 8.18b and 10.2a record."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.1a",
+   "field": "claim",
+   "value": "YHWH, through Moses, warns that if Pharaoh refuses, the hand of YHWH will strike Egypt's livestock in the field with a very heavy pestilence, distinguishing Israel's livestock; the narrator adds that YHWH set a time, saying that tomorrow YHWH would do this in the land.",
+   "reason": "The time-setting in 9:5 (וַיָּשֶׂם יְהוָה מוֹעֵד) is the narrator's report, not part of the message Moses is to speak; the claim had folded it into YHWH's speech."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.1a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:1 בֹּא אֶל־פַּרְעֹה וְדִבַּרְתָּ אֵלָיו), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.8.21a",
+   "field": "claim",
+   "value": "When Pharaoh permits sacrifice within the land, Moses replies that Israel's sacrifices are an abomination to Egypt and would provoke stoning, so they must go three days into the wilderness and sacrifice to YHWH as he will tell them (כַּאֲשֶׁר יֹאמַר אֵלֵינוּ).",
+   "reason": "כַּאֲשֶׁר יֹאמַר אֵלֵינוּ is future ('as he will tell us'); the claim rendered it as present."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.17a",
+   "field": "claim",
+   "value": "YHWH commands that the unleavened bread (הַמַּצּוֹת) be kept as an eternal statute because on this very day he brought Israel's hosts out of Egypt.",
+   "reason": "The text reads וּשְׁמַרְתֶּם אֶת־הַמַּצּוֹת ('you shall keep the unleavened bread'); 'feast of' was the analyst's addition."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.42a",
+   "field": "claim",
+   "value": "The narrator states that this night was a night of watching לַיהוָה ('for' or 'by' YHWH) to bring Israel out, and is to be a night of watching to YHWH for all Israel through their generations.",
+   "reason": "לַיהוָה may mean 'for YHWH' or 'by/of YHWH'; the claim's 'watching by YHWH' resolved the ambiguity without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.42a",
+   "field": "flag",
+   "value": {
+    "reason": "'שִׁמֻּרִים' (vigil/keeping) is a rare word; the first לַיהוָה may mean that the night was kept by YHWH or kept for YHWH."
+   },
+   "reason": "The ambiguity of לַיהוָה is now disclosed in the flag alongside the existing note on שִׁמֻּרִים."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.17a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "lebilti",
+     "heb": "לְבִלְתִּי שַׁלְּחָם",
+     "gloss": "so as not to send them",
+     "class": "result",
+     "who": "Pharaoh (as YHWH describes him)"
+    }
+   ],
+   "reason": "After מִסְתּוֹלֵל, לְבִלְתִּי שַׁלְּחָם states the content or consequence of Pharaoh's self-exaltation rather than an intended goal; it is classed result, as the parallel construction in 8.25a is."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.17a",
+   "field": "flag",
+   "value": {
+    "reason": "'מִסְתּוֹלֵל' (exalting oneself / obstructing) is a rare form; לְבִלְתִּי שַׁלְּחָם may express content or consequence rather than purpose, so its classification is uncertain."
+   },
+   "reason": "The classification of לְבִלְתִּי is uncertain, as it is flagged in the parallel 8.25a; the flag now says so."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Pharaoh",
+     "ref": "Exod.9.17",
+     "note": "YHWH charges Pharaoh: עוֹדְךָ מִסְתּוֹלֵל בְּעַמִּי ('you still exalt yourself against my people')."
+    }
+   ],
+   "reason": "YHWH's charge that Pharaoh exalts himself against his people is a verdict on Pharaoh and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.17a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:13 וְהִתְיַצֵּב לִפְנֵי פַרְעֹה וְאָמַרְתָּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.12.37a",
+   "finding": "Exod.12.37a: meta equates Succoth with Tjeku as basis 'direct', uncertain:false; the identification is a scholarly inference",
+   "reason": "The finding is correct: the item's own note says Tjeku is 'generally equated' with Succoth, which is a scholarly inference, yet its basis is 'direct' and uncertain false. The meta field lies outside the fields these operations may set, so the matrix thread must set basis 'inference' and uncertain true."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.15a",
+   "field": "form",
+   "value": {
+    "label": "cultic prescription",
+    "criterion": "second-person yiqtol commands (מַצּוֹת תֹּאכֵלוּ, תַּשְׁבִּיתוּ) with karet penalty clause"
+   },
+   "reason": "The unit consists mainly of positive commands (eat unleavened bread, remove leaven, hold holy convocations); 'apodictic prohibition' described only one element."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.10.12a",
+   "ref": "Joel.2.2",
+   "note": "כָּמֹהוּ … וְאַחֲרָיו לֹא: לֹא־הָיָה כֵן אַרְבֶּה כָּמֹהוּ וְאַחֲרָיו לֹא יִהְיֶה־כֵּן (Exod 10:14) / כָּמֹהוּ לֹא נִהְיָה מִן־הָעוֹלָם וְאַחֲרָיו לֹא יוֹסֵף (Joel 2:2)",
+   "reason": "The note called the wording near-verbatim and quoted it unpointed; the passages share a formula of incomparability (כָּמֹהוּ … וְאַחֲרָיו לֹא) with different verbs, and the note now quotes both as printed."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.10.12a",
+   "ref": "Joel.2.2",
+   "type": "formula",
+   "reason": "The two passages share a formula of incomparability rather than near-verbatim wording; formula is the accurate type."
+  },
+  {
+   "op": "set",
+   "id": "Exod.7.17a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (7:16-17 וְאָמַרְתָּ אֵלָיו … כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.7.26a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (7:26 בֹּא אֶל־פַּרְעֹה וְאָמַרְתָּ אֵלָיו כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.8.16a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (8:16 וְאָמַרְתָּ אֵלָיו כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.8.18a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (8:16 וְאָמַרְתָּ אֵלָיו כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.8.18b",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (8:16 וְאָמַרְתָּ אֵלָיו כֹּה אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.13a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:13 וְאָמַרְתָּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.15a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:13 וְאָמַרְתָּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.16a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:13 וְאָמַרְתָּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.16b",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry is YHWH's first-person message relayed to Pharaoh by Moses (9:13 וְאָמַרְתָּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying prophet is recorded as mediator rather than only in the addressee."
+  },
+  {
+   "op": "set",
+   "id": "Exod.10.3a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses and Aaron"
+   },
+   "reason": "The entry is YHWH's first-person message delivered to Pharaoh by Moses and Aaron (10:3 וַיָּבֹא מֹשֶׁה וְאַהֲרֹן … וַיֹּאמְרוּ אֵלָיו כֹּה־אָמַר יְהוָה), as its addressee field states; the relaying speakers are recorded as mediator."
+  },
+  {
+   "op": "nochange",
+   "id": "Exod.7.17a",
+   "finding": "(systemic) messenger-formula entries (e.g. 7.17a, 7.26a, 9.13a, 10.3a, 11.4a) set speaker.mediator null and put the mediator only in addressee, contrary to the schema",
+   "reason": "Applied to every messenger-formula entry of the unit addressed to Pharaoh through Moses or through Moses and Aaron: 7.17a, 7.26a, 8.16a, 8.18a, 8.18b, 9.1a, 9.13a, 9.15a, 9.16a, 9.16b, 9.17a, 10.3a, 11.4a and 11.7a now carry the mediator. Instructions addressed to Moses and Aaron themselves (12.1a-12.18a) are YHWH's direct speech to them and keep mediator null."
+  },
+  {
+   "op": "set",
+   "id": "Exod.9.27a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "Pharaoh and his people; YHWH",
+     "ref": "Exod.9.27",
+     "note": "Pharaoh confesses: חָטָאתִי הַפָּעַם יְהוָה הַצַּדִּיק וַאֲנִי וְעַמִּי הָרְשָׁעִים."
+    },
+    {
+     "evaluator": "Moses",
+     "of": "Pharaoh and his servants",
+     "ref": "Exod.9.30",
+     "note": "Moses says that Pharaoh and his servants do not yet fear YHWH God (טֶרֶם תִּירְאוּן מִפְּנֵי יְהוָה אֱלֹהִים)."
+    },
+    {
+     "evaluator": "narrator",
+     "of": "Pharaoh",
+     "ref": "Exod.9.34",
+     "note": "The narrator states that Pharaoh sinned yet more and made his heart heavy (וַיֹּסֶף לַחֲטֹא וַיַּכְבֵּד לִבּוֹ)."
+    }
+   ],
+   "reason": "The single evaluation had evaluator 'text' while combining the narrator's verdict (9:34) and Moses' (9:30), and it omitted the explicit verdict in the excerpt itself, Pharaoh's confession that YHWH is righteous and he and his people wicked; the three verdicts are now recorded each under its own evaluator."
+  },
+  {
+   "op": "set",
+   "id": "Exod.12.3a",
+   "field": "claim",
+   "value": "YHWH prescribes, for Moses and Aaron to speak to the congregation, that on the tenth of the month each household take an unblemished yearling male lamb or kid, sharing with a neighbour if the household is small, keep it until the fourteenth, and that the whole assembly of the congregation of Israel slaughter it בֵּין הָעַרְבָּיִם ('between the two evenings').",
+   "reason": "The claim rendered בֵּין הָעַרְבָּיִם as 'at twilight', resolving a time expression that the entry's flag declares uncertain, and omitted that the slaughter is assigned to the whole assembly (כֹּל קְהַל עֲדַת־יִשְׂרָאֵל)."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.12.40a",
+   "ref": "Gen.15.13",
+   "note": "אַרְבַּע מֵאוֹת שָׁנָה (Gen 15:13) / שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה (Exod 12:40)",
+   "reason": "The note quoted the number unpointed, a form that stands in neither verse as printed; it now quotes the pointed forms of both."
+  }
+ ],
+ "unitemised": []
+}

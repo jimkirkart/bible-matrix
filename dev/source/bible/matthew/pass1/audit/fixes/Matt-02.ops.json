@@ -1,0 +1,249 @@
+{
+ "unit": "Matt-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Matt.10.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτος Σίμων heads a list of names; the note itself admitted that the text does not say whether this is order or rank, and a list position is not comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Matt.12.29a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτος/πρῶτον here marks order in a list or in time; a sequence word is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.13.27a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτος/πρῶτον here marks order in a list or in time; a sequence word is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Matt.13.27a",
+   "field": "form",
+   "value": {
+    "label": "parable",
+    "criterion": "dialogue between the householder and his slaves within the parable of the weeds (13:24-30), which opens at 13:24 with ὡμοιώθη"
+   },
+   "reason": "The former criterion cited ὁμοία ἐστίν/ὡμοιώθη, which does not occur in 13:27-30."
+  },
+  {
+   "op": "set",
+   "id": "Matt.13.3a",
+   "field": "form",
+   "value": {
+    "label": "parable",
+    "criterion": "narrative image of a sower, introduced as one of the things Jesus spoke ἐν παραβολαῖς (13:3), closing with ὁ ἔχων ὦτα ἀκουέτω"
+   },
+   "reason": "The former criterion cited ὁμοία ἐστίν/ὡμοιώθη, which does not occur in the sower parable (13:3-9)."
+  },
+  {
+   "op": "set",
+   "id": "Matt.12.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "Ἔλεος θέλω καὶ οὐ θυσίαν is a 'this and not that' antithesis without comparative wording; the parallel Matt.9.10a was corrected on the same ground."
+  },
+  {
+   "op": "retarget",
+   "id": "Matt.11.23a",
+   "ref": "Isa.14.13",
+   "new": "Isa.14.15",
+   "note": "Descent to the realm of the dead: Hebrew 'אַךְ אֶל־שְׁאוֹל תּוּרָד'; Greek OT (Swete) 'εἰς ᾅδην καταβήσῃ', where Matthew has 'ἕως ᾅδου καταβήσῃ'. The ascent to heaven that Matthew denies (μὴ ἕως οὐρανοῦ ὑψωθήσῃ) stands at Isa 14:13.",
+   "reason": "The shared verb stands in Isa 14:15, not the cited 14:13, and the Septuagint of Swete reads εἰς ᾅδην καταβήσῃ, not εἰς ᾅδου καταβήσῃ as the former note said; the link is moved to 14:15 and the checked wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.23a",
+   "ref": "Gen.19.24",
+   "note": "Matthew names Sodom ('ἐν Σοδόμοις', 'γῇ Σοδόμων') and says it would have remained 'μέχρι τῆς σήμερον', presupposing the destruction recorded at Gen 19:24 ('עַל־סְדֹם').",
+   "reason": "The note ('destruction of Sodom presupposed') quoted no wording; the link rests on the name and on the text's own statement that Sodom did not remain, and both are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.23a",
+   "field": "flag",
+   "value": {
+    "reason": "Divergence at 11:23 recorded from the apparatus sign; unverified."
+   },
+   "reason": "The Old Testament wording has now been checked in the Septuagint of Swete; only the textual divergence remains unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.4a",
+   "ref": "Isa.35.5",
+   "note": "Blind seeing and deaf hearing: Hebrew 'עֵינֵי עִוְרִים' and 'אָזְנֵי חֵרְשִׁים'; Greek OT (Swete) 'ὀφθαλμοὶ τυφλῶν' and 'ὦτα κωφῶν ἀκούσονται', as Matthew 'τυφλοὶ ἀναβλέπουσιν' and 'κωφοὶ ἀκούουσιν'. The lame (χωλός) follow at Isa 35:6.",
+   "reason": "The note listed the lame among the words of Isa 35:5, but they stand in 35:6; the note now quotes 35:5 and describes 35:6."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.4a",
+   "ref": "Isa.61.1",
+   "note": "'πτωχοὶ εὐαγγελίζονται'; Greek OT (Swete) 'εὐαγγελίσασθαι πτωχοῖς', Hebrew 'לְבַשֵּׂר עֲנָוִים'; Matthew is closer to the Greek vocabulary.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.4a",
+   "field": "flag",
+   "value": null,
+   "reason": "Both Old Testament comparisons of the entry have now been checked in the Hebrew and in the Septuagint of Swete; nothing else in the entry was flagged."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.10.11a",
+   "ref": "Gen.19.24",
+   "note": "Matthew names 'γῇ Σοδόμων καὶ Γομόρρων' as a standard of judgment, presupposing the destruction 'עַל־סְדֹם וְעַל־עֲמֹרָה' (Gen 19:24).",
+   "reason": "The note quoted סְדֹם וַעֲמֹרָה, but Gen 19:24 reads עַל־סְדֹם וְעַל־עֲמֹרָה; the link rests on the names and the text's own use of them as a standard of judgment, now quoted verbatim."
+  },
+  {
+   "op": "rmlink",
+   "id": "Matt.11.2a",
+   "ref": "Matt.4.12",
+   "reason": "Matt 4:12 (παρεδόθη) and 11:2 (ἐν τῷ δεσμωτηρίῳ) share no wording; the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.2a",
+   "field": "claim",
+   "value": "John, in prison, having heard of the works of the Christ, sends through his disciples to ask Jesus whether he is the coming one or whether they should expect another.",
+   "reason": "The entry is typed with John as speaker and his disciples as mediators; the claim, which opened 'The narrator states', now reports John's question in line with that typing."
+  },
+  {
+   "op": "rmlink",
+   "id": "Matt.12.3a",
+   "ref": "Lev.24.9",
+   "reason": "Matt 12:4 (εἰ μὴ τοῖς ἱερεῦσιν μόνοις) and Lev 24:9 (לְאַהֲרֹן וּלְבָנָיו) share no wording, and Jesus names no passage of the law; the link rested on the idea only."
+  },
+  {
+   "op": "rmlink",
+   "id": "Matt.14.3a",
+   "ref": "Lev.18.16",
+   "reason": "John's words Οὐκ ἔξεστίν σοι ἔχειν αὐτήν cite no passage and share no wording with Lev 18:16; the entry's own flag concedes that the link was inferred."
+  },
+  {
+   "op": "set",
+   "id": "Matt.14.3a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the inferred link to Lev 18:16, which is removed."
+  },
+  {
+   "op": "set",
+   "id": "Matt.12.17a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry is the narrator's fulfilment citation (ἵνα πληρωθῇ τὸ ῥηθὲν διὰ Ἠσαΐου), as the claim states; the parallel formula at Matt.13.34a is typed narrator, and the typing is made consistent."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.12.17a",
+   "ref": "Isa.42.1",
+   "note": "Matthew 'Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου … εὐδόκησεν ἡ ψυχή μου'; Greek OT (Swete) 'Ἰακὼβ ὁ παῖς μου … Ἰσραὴλ ὁ ἐκλεκτός μου'; Hebrew 'הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי'. Matthew agrees with neither throughout.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.12.17a",
+   "ref": "Isa.42.4",
+   "note": "'καὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν' agrees with the Greek OT (Swete) 'καὶ ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν' against the Hebrew 'וּלְתוֹרָתוֹ אִיִּים יְיַחֵילוּ'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Matt.12.17a",
+   "field": "flag",
+   "value": null,
+   "reason": "The Old Testament wording of both quotation links has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.10a",
+   "field": "claim",
+   "value": "Jesus declares that John is the one about whom it is written: 'Behold, I send my messenger before your face, who will prepare your way before you'; the citation names neither the sender nor the one addressed.",
+   "reason": "Matt 11:10 leaves the quoted 'I' unnamed (Ἰδοὺ ἐγὼ ἀποστέλλω); 'God sends' supplied an identification from the context of Malachi and Exodus that the verse does not state."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.10a",
+   "ref": "Mal.3.1",
+   "note": "Hebrew 'הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי'; Greek OT (Swete) 'Ἰδοὺ ἐξαποστέλλω τὸν ἄγγελόν μου, καὶ ἐπιβλέψεται ὁδὸν πρὸ προσώπου μου'. Matthew has 'your face/your way' where both have 'before me', and 'κατασκευάσει' agrees with neither the Greek 'ἐπιβλέψεται' nor exactly the Hebrew.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.10a",
+   "ref": "Exod.23.20",
+   "note": "Matthew 'Ἰδοὺ ἐγὼ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου' agrees with the Greek OT (Swete) 'ἰδοὺ ἐγὼ ἀποστέλλω' … 'μου πρὸ προσώπου σου'; Hebrew 'הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ'.",
+   "reason": "The agreement, formerly marked unverified, has been checked in the Septuagint of Swete (whose digital text misprints the noun by OCR, so only the surrounding words are quoted)."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.10a",
+   "field": "flag",
+   "value": null,
+   "reason": "Both quotation links have now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "set",
+   "id": "Matt.13.24a",
+   "field": "claim",
+   "value": "Jesus likens the kingdom of the heavens to a man who sowed good seed in his field, after which an enemy sowed weeds among the wheat while people slept, and the weeds appeared when the crop bore grain.",
+   "reason": "Matt 13:25 says ἐν δὲ τῷ καθεύδειν τοὺς ἀνθρώπους ('while the people slept'); 'by night' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "Matt.12.41a",
+   "field": "claim",
+   "value": "Jesus declares that the men of Nineveh will rise in the judgment with this generation and condemn it, because they repented at Jonah's proclamation, and the queen of the south will rise and condemn it, because she came from the ends of the earth to hear Solomon's wisdom; and he says that something more than Jonah, and more than Solomon, is here.",
+   "reason": "In 12:41-42 the ὅτι clauses give the Ninevites' repentance and the queen's coming as the grounds of condemnation; καὶ ἰδοὺ πλεῖον … ὧδε is a separate statement, which the former claim had made the ground."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.11.28a",
+   "ref": "Jer.6.16",
+   "note": "'εὑρήσετε ἀνάπαυσιν ταῖς ψυχαῖς ὑμῶν' (Matt 11:29) = Hebrew 'וּמִצְאוּ מַרְגּוֹעַ לְנַפְשְׁכֶם'; it agrees with the Hebrew rather than the Greek OT (Swete) 'εὑρήσετε ἁγνισμὸν ταῖς ψυχαῖς ὑμῶν'.",
+   "reason": "The note quoted the Greek noun in a form (ἁγνισμόν) not printed in the verse; the Septuagint of Swete has been checked and is quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "Matt.11.28a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only Old Testament comparison of the entry has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.13.34a",
+   "ref": "Ps.78.2",
+   "note": "The first line agrees with the Greek OT (Swete, Ps 77:2) 'ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, φθέγξομαι προβλήματα ἀπʼ ἀρχῆς' in 'ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου'; the second line 'ἐρεύξομαι κεκρυμμένα ἀπὸ καταβολῆς' differs from the Greek and is nearer the Hebrew 'אַבִּיעָה חִידוֹת מִנִּי־קֶדֶם'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Matt.13.34a",
+   "field": "flag",
+   "value": {
+    "reason": "The cited words are from a psalm yet introduced as spoken 'through the prophet'; textual divergences recorded from apparatus signs are unverified."
+   },
+   "reason": "The Old Testament wording has now been checked in the Septuagint of Swete; the remaining points of the flag stand."
+  },
+  {
+   "op": "renote",
+   "id": "Matt.15.3a",
+   "ref": "Exod.20.12",
+   "note": "Hebrew 'כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ'; Greek OT (Swete) 'Τίμα τὸν πατέρα σου καὶ τὴν μητέρα'; Matthew 'Τίμα τὸν πατέρα καὶ τὴν μητέρα' omits σου.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  }
+ ],
+ "unitemised": []
+}

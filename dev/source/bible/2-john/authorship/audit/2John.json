@@ -1,0 +1,21 @@
+{
+ "book": "2John",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Irenaeus, Against Heresies 1.16.3 (quoting 2 John 11) and 3.16.8 (quoting 2 John 7-8 as John's), the earliest explicit citations, are flagged but not recorded; the attestation chain begins with Origen and the Muratorian Fragment's ambiguous 'two'.",
+   "evidence": "witnesses[]; unresolved[0].",
+   "proposed_fix": "Add Irenaeus with link; note Irenaeus' apparent merging of 1 and 2 John as a matter of inference."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.to",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: Irenaeus (c. 180), once recorded, and Origen (EH 6.25) would bound the late position; the Gospels records use Irenaeus numerically (to 180). The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

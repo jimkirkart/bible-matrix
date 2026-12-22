@@ -1,0 +1,77 @@
+{
+ "unit": "Hag-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Hag.1.7a",
+   "field": "flag",
+   "value": {
+    "reason": "ketiv ואכבד with qere וְאִכָּבְדָה in 1.8 (the ketiv is confirmed in the printed text)"
+   },
+   "reason": "The divergence field records a ketiv/qere difference but no flag was set; a recorded divergence must carry a flag."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.10a",
+   "field": "ambiguity",
+   "value": "The span mixes voices: YHWH's instruction to ask the priests (2.11-12a), Haggai's own question (2.13, וַיֹּאמֶר חַגַּי), and the priests' answers in their own voices (2.12b, 2.13b).",
+   "reason": "The whole span is typed god with mediator Haggai, although 2.13 is Haggai's own question and the priests answer in their own voices; the typing is kept for the framing divine instruction, and the shifts are now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.10a",
+   "field": "setting",
+   "value": "Jerusalem, the twenty-fourth day of the ninth month in the second year of Darius (Hag.2.10); a ruling (תּוֹרָה) requested of the priests",
+   "reason": "The boilerplate setting named Zerubbabel, Joshua and the people as addressees and the temple as lying in ruins, while this entry is addressed to the priests and dated by the text itself."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.15a",
+   "field": "claim",
+   "value": "YHWH tells the people to consider the time before stone was laid on stone in his temple, when one came to a heap of twenty and there were ten, and to a wine-vat to draw fifty and there were twenty, and states that he struck them with blight, mildew and hail, yet they were not toward him.",
+   "reason": "The figures are twenty to ten and fifty to twenty, so 'half' misstated the second; and וְאֵין־אֶתְכֶם אֵלַי is elliptical (flagged), so the claim now follows its wording rather than 'did not turn'."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "the people",
+     "ref": "Hag.2.17",
+     "note": "וְאֵין־אֶתְכֶם אֵלַי: you were not toward me"
+    }
+   ],
+   "reason": "YHWH's reproach וְאֵין־אֶתְכֶם אֵלַי is a verdict on the people and was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.18a",
+   "field": "setting",
+   "value": "Jerusalem, the twenty-fourth day of the ninth month in the second year of Darius, 'the day that the temple of YHWH was founded' (Hag.2.18); addressed to the people",
+   "reason": "The boilerplate setting said the temple was lying in ruins, but this entry itself records the day the temple was founded."
+  },
+  {
+   "op": "set",
+   "id": "Hag.2.20a",
+   "field": "claim",
+   "value": "The narrator records a second word on the twenty-fourth of the month, in which YHWH tells Zerubbabel he will shake heaven and earth, overturn the throne of kingdoms, destroy the strength of the kingdoms of the nations, and overthrow chariots and riders, each by the sword of his brother.",
+   "reason": "כִּסֵּא מַמְלָכוֹת is singular, 'the throne of kingdoms', as the gloss has it; the claim said 'thrones'."
+  },
+  {
+   "op": "renote",
+   "id": "Hag.2.23a",
+   "ref": "Jer.22.24",
+   "note": "Jer 22.24 כָּנְיָהוּ … חוֹתָם עַל־יַד יְמִינִי; Hag 2.23 וְשַׂמְתִּיךָ כַּחוֹתָם (a named man as YHWH's signet)",
+   "reason": "The label 'a Davidide' brought in genealogical knowledge that neither verse states; the link is kept because both passages use חוֹתָם for a named man as YHWH's signet, and the note now quotes both."
+  },
+  {
+   "op": "nochange",
+   "id": "Hag.2.14a",
+   "finding": "Hag.2.14 (ENG): 'before me' is lower-case where JPS 1917 capitalises divine pronouns.",
+   "reason": "The entry's own fields are unaffected; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+  }
+ ],
+ "unitemised": []
+}

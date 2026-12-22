@@ -1,0 +1,162 @@
+{
+ "unit": "Zech-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Zech.1.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְקֶצֶף גָּדוֹל … קָצַפְתִּי מְּעָט contrasts degrees of wrath with no comparative wording; under the binding rule it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Zech.3.4a",
+   "field": "divergence",
+   "value": "The versions are reported to differ from MT וָאֹמַר ('and I said') at 3.5, some with a third-person verb (unverified)",
+   "reason": "The old field said the LXX reads 'and he said', but the audit reports that the Greek has an imperative with no verb of saying; since the versions could not be checked here, the specific attribution is removed and the reported difference is kept as unverified."
+  },
+  {
+   "op": "set",
+   "id": "Zech.3.6a",
+   "field": "ambiguity",
+   "value": "In 3.7 the clauses וְגַם־אַתָּה תָּדִין אֶת־בֵּיתִי וְגַם תִּשְׁמֹר אֶת־חֲצֵרָי may be the apodosis ('then you will judge my house') or may continue the condition ('and if you also judge my house ...'), with the apodosis beginning at וְנָתַתִּי.",
+   "reason": "The gloss and claim made 'you will judge my house and keep my courts' the apodosis without disclosing that the clauses can continue the protasis."
+  },
+  {
+   "op": "set",
+   "id": "Zech.4.1a",
+   "field": "claim",
+   "value": "Zechariah reports that the messenger woke him and he saw a golden lampstand with a bowl on its top and seven lamps on it, with שִׁבְעָה וְשִׁבְעָה מוּצָקוֹת ('seven and seven spouts') for the lamps, and two olive trees beside it, and that he did not know what they were.",
+   "reason": "The phrase שִׁבְעָה וְשִׁבְעָה מוּצָקוֹת is flagged as unclear, but the claim stated 'seven spouts each' as fact; the claim now quotes the phrase."
+  },
+  {
+   "op": "set",
+   "id": "Zech.4.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "לֹא בְחַיִל וְלֹא בְכֹחַ כִּי אִם־בְּרוּחִי is an antithesis ('not ... but'), which the binding rule excludes from rankings."
+  },
+  {
+   "op": "set",
+   "id": "Zech.4.6a",
+   "field": "claim",
+   "value": "The messenger tells Zechariah that YHWH's word to Zerubbabel is 'not by might and not by power, but by my spirit', that the great mountain will become level before Zerubbabel, and that he will bring out the top stone amid shouts of 'grace, grace'.",
+   "reason": "The text does not name a subject such as 'the work'; the claim now quotes the saying as it stands."
+  },
+  {
+   "op": "set",
+   "id": "Zech.6.4a",
+   "field": "claim",
+   "value": "The messenger explains that these are the four winds of heaven going out from standing before the Lord of all the earth: the black horses go to the north country, the white go out אֶל־אַחֲרֵיהֶם ('after them'), the dappled to the south country, and the strong ones seek to patrol the earth; then one cries to Zechariah that those going north have set his spirit at rest in the north country.",
+   "reason": "MT reads וְהַלְּבָנִים יָצְאוּ אֶל־אַחֲרֵיהֶם, 'after them'; the old claim resolved the flagged phrase as 'to the west'."
+  },
+  {
+   "op": "set",
+   "id": "Zech.8.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְעַתָּה לֹא כַיָּמִים הָרִאשֹׁנִים is a temporal contrast with no comparative ranking; it is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Zech.9.9a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Zechariah"
+   },
+   "reason": "9.10 has the divine first person וְהִכְרַתִּי, and the neighbouring entries of the same oracle with the same shift (9.5a, 9.11a) are typed god with mediator Zechariah; the typing is made consistent."
+  },
+  {
+   "op": "set",
+   "id": "Zech.9.9a",
+   "field": "claim",
+   "value": "Zion is called to rejoice because her king comes to her, righteous, saved and humble, riding on a donkey's colt; YHWH will cut off chariot, horse and bow from Ephraim and Jerusalem, and the king will speak peace to the nations and rule from sea to sea and from the River to the ends of the earth.",
+   "reason": "With the speaker typed god, the claim no longer attributes the call of 9.9 to 'the prophet'; the content is unchanged."
+  },
+  {
+   "op": "set",
+   "id": "Zech.9.9a",
+   "field": "ambiguity",
+   "value": "9.9 speaks of 'your king' without marking the speaker; the divine first person appears in 9.10 (וְהִכְרַתִּי).",
+   "reason": "Records the unmarked voice of 9.9 within an entry typed god."
+  },
+  {
+   "op": "set",
+   "id": "Zech.10.11a",
+   "field": "claim",
+   "value": "It is declared that 'he' (the subject is not stated) will pass through the sea of distress and strike its waves, the Nile's depths will dry, Assyria's pride will be brought down and Egypt's sceptre depart; and YHWH will strengthen his people in YHWH so that they walk in his name.",
+   "reason": "The entry's own ambiguity field says the subject of וְעָבַר is not stated; the old claim made YHWH the subject."
+  },
+  {
+   "op": "set",
+   "id": "Zech.11.7a",
+   "field": "claim",
+   "value": "Zechariah reports that he shepherded the flock of slaughter with two staffs named Favour and Union, destroyed three shepherds in one month, grew impatient with 'them', who loathed him, and renounced shepherding the flock, leaving the dying to die and the rest to devour one another.",
+   "reason": "In 11.8 the suffix of בָּהֶם and the subject נַפְשָׁם may refer to the three shepherds or to the flock; the old claim resolved them to the flock without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Zech.11.7a",
+   "field": "ambiguity",
+   "value": "The three shepherds are not named. In 11.8 'them' (בָּהֶם) and 'their soul' (נַפְשָׁם) may refer to the three shepherds or to the flock.",
+   "reason": "Records the open referent of 11.8."
+  },
+  {
+   "op": "renote",
+   "id": "Zech.11.12a",
+   "ref": "Matt.27.9",
+   "note": "Matt 27.9 Καὶ ἔλαβον τὰ τριάκοντα ἀργύρια, τὴν τιμὴν τοῦ τετιμημένου, attributed to Jeremiah; the potter follows in Matt 27.10",
+   "reason": "τοῦ κεραμέως stands in Matt 27.10, not 27.9; the note now quotes only the wording of the cited verse."
+  },
+  {
+   "op": "set",
+   "id": "Zech.11.12a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "those who paid the wage",
+     "ref": "Zech.11.13",
+     "note": "valued him at אֶדֶר הַיְקָר ('the magnificent price'): thirty of silver"
+    }
+   ],
+   "reason": "The label '(ironic)' was the analyst's interpretation; the text gives only אֶדֶר הַיְקָר אֲשֶׁר יָקַרְתִּי מֵעֲלֵיהֶם."
+  },
+  {
+   "op": "retype",
+   "id": "Zech.12.10a",
+   "ref": "Rev.1.7",
+   "type": "callback",
+   "reason": "Revelation has no quotation formula, and the link's own note says Revelation 'alludes'; the link is typed callback, not quotation."
+  },
+  {
+   "op": "set",
+   "id": "Zech.14.3a",
+   "field": "ambiguity",
+   "value": "Location of 'אָצַל' (Azal) is not stated; 'עִמָּךְ' (14.5) is second person feminine singular ('with you'), an addressee not otherwise marked in the passage.",
+   "reason": "עִמָּךְ is 2fs (2ms would be עִמְּךָ); the old note called it masculine."
+  },
+  {
+   "op": "set",
+   "id": "Zech.14.3a",
+   "field": "claim",
+   "value": "The prophet announces that YHWH will go out and fight the nations, his feet standing on the Mount of Olives east of Jerusalem, which splits east-west into a great valley with halves moving north and south; the people will flee through the valley as they fled the earthquake in Uzziah's days, and YHWH his God will come, all the holy ones with you (עִמָּךְ).",
+   "reason": "The claim dropped 'with you' and said YHWH comes 'with all the holy ones'; the text reads כָּל־קְדֹשִׁים עִמָּךְ."
+  },
+  {
+   "op": "nochange",
+   "id": "Zech.8.14a",
+   "finding": "Zech.8.14 (ENG): English reads 'LORD of host' for 'LORD of hosts'.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Zech.14.3a",
+   "finding": "Zech.14.4 (ENG): English reads 'shall cleft' with 'be' missing.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread."
+  }
+ ],
+ "unitemised": []
+}

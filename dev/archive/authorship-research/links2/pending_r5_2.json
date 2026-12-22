@@ -1,0 +1,129 @@
+[
+ {
+  "id": "1Sam|witnesses|7",
+  "book": "1Sam",
+  "kind": "witnesses",
+  "index": 7,
+  "entry": {
+   "witness": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings. The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Brenton's translation in the project (src/lxxup.tsv) has no text at 1 Sam 17:12 (the second introduction of David) and none at 13:1 (the defective regnal formula).",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch02.json: No search or fetch could be made for this item before the budget ran out. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: Not reached in round 4; a page on the shorter Old Greek of 1 Sam 17-18 and the Kingdoms titling is still needed. link:None"
+ },
+ {
+  "id": "2Macc|witnesses|6",
+  "book": "2Macc",
+  "kind": "witnesses",
+  "index": 6,
+  "entry": {
+   "witness": "Cyprian; Hippolytus (use of the martyr narrative)",
+   "tier": 4,
+   "date": "c. AD 200-258",
+   "states": "Reported by the auditor to use the martyr narrative of 2 Macc 6-7. Passages not identified; not verified.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch03.json: Not reached: the shared web-fetch budget was exhausted. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: Not reached in round 4; the entry names no passages in Cyprian or Hippolytus, so a passage (for example in Cyprian's Exhortation to Martyrdom) must be identified first. link:None"
+ },
+ {
+  "id": "Bel|witnesses|8",
+  "book": "Bel",
+  "kind": "witnesses",
+  "index": 8,
+  "entry": {
+   "witness": "Hippolytus, Commentary on Daniel",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to use the Bel episodes. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_2.json: The BKV text of Hippolytus On Daniel (https://bkv.unifr.ch/works/cpg-1873/versions/on-daniel/divisions) was opened at its preface only, which names Susanna but not Bel; later divisions not opened. link:None | r4_2.json: The divisions index (https://bkv.unifr.ch/works/cpg-1873/versions/on-daniel/divisions) shows only the preface, and division 35 (https://bkv.unifr.ch/en/works/cpg-1873/versions/on-daniel/divisions/35) treats Dan 11:33; a search also returned divisions 4 and 26 and an archive.org PDF (https://ia800801.us.archive.org/16/items/partofcommentary00hipp/partofcommentary00hipp.pdf), not yet opened. link:None"
+ },
+ {
+  "id": "Eccl|scholarship|6",
+  "book": "Eccl",
+  "kind": "scholarship",
+  "index": 6,
+  "entry": {
+   "position": "Hellenistic (3rd century BC) dating.",
+   "holders": "Named holders not secured in Pass 1",
+   "basis": "Widely discussed; nothing is attributed to a named scholar here.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: not located in Pass 1"
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_schol_a.json: Pending for a later round. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: No named holder or candidate URL is on record. link:None"
+ },
+ {
+  "id": "Job|scholarship|0",
+  "book": "Job",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Dating of the book's composition by named critical and conservative scholars (positions ranging from a patriarchal or Mosaic setting with early composition, through Solomonic, to 7th-4th century BC composition).",
+   "holders": "Not secured in Pass 1",
+   "basis": "Positions are known to exist but no named holder with a checkable link was obtained before the search budget ran out; nothing is attributed here.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: not located in Pass 1"
+  },
+  "round1_note": " | batch05.json: Not checked in this pass; the existing entry is unchanged. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: No named holder or candidate URL is on record. link:None"
+ },
+ {
+  "id": "Judg|scholarship|0",
+  "book": "Judg",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Judges was written early in the monarchy, before David's capture of Jerusalem.",
+   "holders": "C. F. Keil (Keil & Delitzsch, Commentary on Judges); Gleason L. Archer, A Survey of Old Testament Introduction",
+   "basis": "The refrain 'no king in Israel' (presupposes a king); Judg 1:21 (Jebusites still in Jerusalem); 18:30 read with 18:31 as referring to the Philistine capture of the ark rather than the Assyrian exile. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: Not searched or opened in round 4; no candidate URL is known and none is guessed. link:None"
+ },
+ {
+  "id": "Prov|scholarship|4",
+  "book": "Prov",
+  "kind": "scholarship",
+  "index": 4,
+  "entry": {
+   "position": "Dating of the final compilation (e.g. Persian-period dating of chs. 1-9) by named scholars.",
+   "holders": "Not secured in Pass 1",
+   "basis": "No named holder with a checkable link was obtained; nothing is attributed here.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: not located in Pass 1"
+  },
+  "round1_note": " | batch08.json: Not checked in this pass. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_4.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_4.json: The entry names no holder; a later round should search for a named scholar (commentary or reference article) holding the stated dating and open a page confirming it. link:None"
+ },
+ {
+  "id": "Wis|scholarship|1",
+  "book": "Wis",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "Range of scholarly dating from c. 220 BC to c. AD 50, with most placing it in the first century BC or early first century AD; pseudonymous Solomonic attribution.",
+   "holders": "deSilva, Introducing the Apocrypha (2002; not opened; the range as stated is the analyst's prior knowledge, unverified)",
+   "basis": "As above; relation to Philo; absence of any Hebrew text.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: the former link (en.wikipedia.com, a miscopied host) was removed; Wikipedia is not a named scholar or standard reference work; no link to deSilva found in this pass"
+  },
+  "round1_note": " | batch09.json: No link searched or opened; the entry stands as before. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_4.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_4.json: A page for deSilva, Introducing the Apocrypha (2002) confirming the stated dating range is still needed; newadvent.org/cathen/15666a.htm (Gigot, 1912, opened in round 4 for Wis|scholarship|2) offers an alternative dated range, placing the book in the reign of Ptolemy IV (221-204 BC) or Ptolemy VII (145-117 BC) or after, which a later round may use as a separate holder. link:None"
+ }
+]

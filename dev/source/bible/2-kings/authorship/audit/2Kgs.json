@@ -1,0 +1,35 @@
+{
+ "book": "2Kgs",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Mal 4:5 (MT 3:23; absent from local Mal.json as 4.5); 1 Esd 1:33 (NRSV/KJV numbering; local Greek-based key 1.31). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The read lane has no position for the Baba Bathra (Jeremiah) position (-627..), although the written lane records it; first reception on that position is therefore not plotted.",
+   "evidence": "Comparison of timeline.written and timeline.read positions.",
+   "proposed_fix": "Add the corresponding read position(s) with the same range and tiers as the written position(s), marked as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[*].link; witnesses (Melito, Origen, Jerome, LXX, Qumran, inscriptions).link",
+   "problem": "All scholarship entries and the tier-2/4/5 list witnesses carry link null with verified 'none'. The record acknowledges this (unresolved: budgets exhausted), so it is not a fabrication, but the brief requires a checkable link for each source.",
+   "evidence": "Record fields; unresolved list.",
+   "proposed_fix": "Attach links in Pass 2 (Eusebius EH via newadvent.org/fathers/250104.htm and 250106.htm once found by search; Prologus Galeatus; DJD editions); until then keep verified 'none' as is."
+  },
+  {
+   "severity": "minor",
+   "field": "canonical_testimony[7].states",
+   "problem": "Jer 52 is described as reproducing 2 Kgs 24:18-25:30 'with small differences'; it omits the Gedaliah account (2 Kgs 25:22-26) and adds the deportation figures (Jer 52:28-30), which are more than small differences.",
+   "evidence": "Local Jer 52:28-30 present; no Gedaliah narrative in Jer 52.",
+   "proposed_fix": "Write: 'Reproduces 2 Kgs 24:18-25:30, omitting 25:22-26 (Gedaliah), adding 52:28-30 (deportation numbers), with small differences elsewhere (52:31 25th day vs 2 Kgs 25:27 27th).'"
+  }
+ ],
+ "verdict": "sound with corrections"
+}

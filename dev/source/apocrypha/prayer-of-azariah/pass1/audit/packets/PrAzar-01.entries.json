@@ -1,0 +1,923 @@
+[
+{
+"id": "PrAzar.3.24a",
+"ref": "PrAzar.3.24",
+"end": "PrAzar.3.25",
+"heb": "Καὶ περιεπάτουν ἐν μέσῳ τῆς φλογὸς ὑμνοῦντες τὸν θεὸν καὶ εὐλογοῦντες τὸν κύριον.…καὶ συνστὰς Ἀζαρίας προσηύξατο οὕτως",
+"gloss": "And they were walking about in the midst of the flame, hymning God and blessing the Lord … and standing up Azariah prayed thus",
+"claim": "The narrator states that the youths walked in the midst of the flame praising God, and that Azariah stood and prayed aloud in the midst of the fire.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of past-tense narration introducing direct speech"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Dan.3.23",
+"type": "callback",
+"note": "continues the MT scene in which the three fell bound into the furnace of burning fire (אתון נורא יקדתא)",
+"to": [
+"Dan.3.19a"
+]
+}
+],
+"divergence": "Swete prints this Theodotion text alongside the Old Greek (Septuagint) Daniel; the prayer and song are absent from the Masoretic Daniel 3; wording differs between the two Greek versions (unverified detail).",
+"flag": {
+"reason": "OCR fault in 3.25: εἶπευ for εἶπεν; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "περιπατέω",
+"gloss": "walk about"
+},
+{
+"lemma": "προσεύχομαι",
+"gloss": "pray"
+}
+]
+},
+{
+"id": "PrAzar.3.26a",
+"ref": "PrAzar.3.26",
+"end": "PrAzar.3.27",
+"heb": "Εὐλογητὸς εἶ, Κύριε ὁ θεὸς τῶν πατέρων ἡμῶν…ὅτι δίκαιος εἶ ἐπὶ πᾶσιν οἷς ἐποίησας, καὶ πάντα τὰ ἔργα σου ἀληθινά",
+"gloss": "Blessed are you, Lord the God of our fathers … because you are righteous in all that you have done, and all your works are true",
+"claim": "Azariah blesses the Lord, God of the fathers, whose name is glorified forever, and declares Him righteous in all He has done, His works true, His ways straight and His judgments truth.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer (hymnic opening)",
+"criterion": "second-person address to God with εὐλογητὸς εἶ formula and ὅτι-motivation"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"keyTerms": [
+{
+"lemma": "εὐλογητός",
+"gloss": "blessed"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "ἀληθινός",
+"gloss": "true"
+}
+]
+},
+{
+"id": "PrAzar.3.28a",
+"ref": "PrAzar.3.28",
+"end": "PrAzar.3.28",
+"heb": "καὶ κρίματα ἀληθείας ἐποίησας…ὅτι ἐν ἀληθείᾳ καὶ κρίσει ἐπήγαγες πάντα ταῦτα διὰ τὰς ἁμαρτίας ἡμῶν.",
+"gloss": "and judgments of truth you have made … because in truth and judgment you brought all these things on account of our sins",
+"claim": "Azariah declares that all God brought upon the people and upon Jerusalem, the holy city of the fathers, were true judgments, brought because of their sins.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer (confession)",
+"criterion": "second-person address with ὅτι/διά causal clauses"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths. The prayer refers to the calamities on Jerusalem.",
+"keyTerms": [
+{
+"lemma": "κρίμα",
+"gloss": "judgment"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "PrAzar.3.29a",
+"ref": "PrAzar.3.29",
+"end": "PrAzar.3.31",
+"heb": "καὶ τῶν ἐντολῶν σου οὐκ ἠκούσαμεν οὐδὲ συνετηρήσαμεν, οὐδὲ ἐποιήσαμεν καθὼς ἐνετείλω ἡμῖν ἵνα εὗ ἡμῖν γένηται.",
+"gloss": "and your commandments we did not hear nor keep, nor did we do as you commanded us in order that it might go well with us",
+"claim": "Azariah confesses that the people sinned and departed from God and did not keep the commandments He gave so that it might be well with them, and that all He did to them He did in true judgment.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "prayer (confession)",
+"criterion": "first-person plural confession addressed to God"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εὗ ἡμῖν γένηται",
+"gloss": "in order that it might go well with us",
+"class": "purpose",
+"who": "God, in commanding (the commandments were given for the people's good)"
+}
+],
+"links": [
+{
+"ref": "Deut.4.40",
+"type": "formula",
+"note": "purpose formula attached to the commandments: אשר ייטב לך / ἵνα εὖ σοι γένηται",
+"to": [
+"Deut.4.40a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "ἁμαρτάνω",
+"gloss": "sin"
+},
+{
+"lemma": "ἀνομέω",
+"gloss": "act lawlessly"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: PrAzar.3.29a -> Deut.4.40: ἵνα εὖ σοι γένηται"
+]
+},
+{
+"id": "PrAzar.3.32a",
+"ref": "PrAzar.3.32",
+"end": "PrAzar.3.33",
+"heb": "καὶ παρέδωκας ἡμᾶς εἰς χεῖρας ἐχθρῶν ἀνόμων καὶ ἐχθίστων ἀποστατῶν, καὶ βασιλεῖ ἀδίκῳ καὶ πονηροτάτῳ παρὰ πᾶσαν τὴν γῆν.",
+"gloss": "and you handed us over into the hands of lawless enemies and most hateful apostates, and to a king unjust and most wicked beyond all the earth",
+"claim": "Azariah states that God handed the people over to lawless enemies and to an unjust king, most wicked in all the earth, and that shame now belongs to God's servants so that they cannot open their mouths.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Azariah",
+"of": "the king (unnamed; in context Nebuchadnezzar)",
+"ref": "PrAzar.3.32",
+"note": "unjust and most wicked beyond all the earth"
+},
+{
+"evaluator": "Azariah",
+"of": "the enemies",
+"ref": "PrAzar.3.32",
+"note": "lawless, most hateful apostates"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "complaint addressed to God in second person"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐχθίστων … πονηροτάτῳ παρὰ πᾶσαν τὴν γῆν",
+"note": "superlatives: the enemies most hateful; the king most wicked compared with all the earth"
+},
+"ambiguity": "The king is unnamed in the prayer; the frame story's king is Nebuchadnezzar.",
+"keyTerms": [
+{
+"lemma": "παραδίδωμι",
+"gloss": "hand over"
+},
+{
+"lemma": "ἄνομος",
+"gloss": "lawless"
+},
+{
+"lemma": "αἰσχύνη",
+"gloss": "shame"
+}
+]
+},
+{
+"id": "PrAzar.3.34a",
+"ref": "PrAzar.3.34",
+"end": "PrAzar.3.36",
+"heb": "μὴ δὴ παραδοῖς ἡμᾶς εἰς τέλος διὰ τὸ ὄνομά σου, καὶ μὴ διασκεδάσῃς τὴν διαθήκην σου,…πληθῦναι τὸ σπέρμα αὐτῶν ὡς τὰ ἄστρα τοῦ οὐρανοῦ καὶ ὡς τὴν ἄμμον τὴν παρὰ τὸ χεῖλος τῆς θαλάσσης.",
+"gloss": "Do not hand us over to the end for your name's sake, and do not break your covenant … to multiply their seed as the stars of heaven and as the sand at the lip of the sea",
+"claim": "Azariah asks God not to abandon the people utterly, for His name's sake, nor to annul His covenant or withdraw His mercy, for the sake of Abraham His beloved, Isaac His servant and Israel His holy one, to whom He spoke of multiplying their seed as the stars and the sand.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "negated aorist subjunctive petitions with motivation by God's name and past promise"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Gen.22.17",
+"type": "back_reference",
+"note": "the promise to multiply seed 'as the stars of heaven and as the sand on the lip of the sea' (ככוכבי השמים וכחול אשר על שפת הים)",
+"to": [
+"Gen.22.15a"
+]
+},
+{
+"ref": "Isa.41.8",
+"type": "callback",
+"note": "Abraham as the one loved by God (אברהם אהבי / ἠγαπημένον)",
+"to": [
+"Isa.41.8a"
+]
+}
+],
+"flag": {
+"reason": "OCR faults: ὄι (for διά) in 3.35 and οἶς (for οἷς) in 3.36; reading taken as διά and relative οἷς."
+},
+"keyTerms": [
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: PrAzar.3.34a -> Isa.41.8: ἠγαπημένον"
+]
+},
+{
+"id": "PrAzar.3.37a",
+"ref": "PrAzar.3.37",
+"end": "PrAzar.3.38",
+"heb": "ἐσμικρύνθημεν παρὰ πάντα τὰ ἔθνη…καὶ οὐκ ἔστιν ἐν τῷ καιρῷ τούτῳ ἄρχων καὶ προφήτης καὶ ἡγούμενος, οὐδὲ ὁλοκαύτωσις οὐδὲ θυσία",
+"gloss": "we have been made smaller than all the nations … and there is not at this time ruler and prophet and leader, nor whole burnt offering nor sacrifice",
+"claim": "Azariah states that the people have become fewer than all nations and humbled in all the earth because of their sins, and that at this time there is no ruler, prophet or leader, and no burnt offering, sacrifice, oblation, incense or place to offer before God and find mercy.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord (δέσποτα)",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prayer (lament)",
+"criterion": "ὅτι-clause complaint to God with negated existential list"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "ἐσμικρύνθημεν παρὰ πάντα τὰ ἔθνη",
+"note": "comparative: Israel made smaller than all the nations"
+},
+"links": [
+{
+"ref": "Hos.3.4",
+"type": "callback",
+"note": "list of absences 'no king, no prince, no sacrifice' (אין מלך ואין שר ואין זבח)",
+"to": [
+"Hos.3.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σμικρύνω",
+"gloss": "make small"
+},
+{
+"lemma": "θυσία",
+"gloss": "sacrifice"
+},
+{
+"lemma": "προφήτης",
+"gloss": "prophet"
+}
+]
+},
+{
+"id": "PrAzar.3.39a",
+"ref": "PrAzar.3.39",
+"end": "PrAzar.3.41",
+"heb": "ἀλλʼ ἐυ ψυχῇ συντετριμμένῃ καὶ πνεύματι ταπεινώσεως προσδεχθείημεν·…οὕτως γενέσθω θυσία ἡμῶν ἐνώπιόν σου σήμερον",
+"gloss": "but with a crushed soul and a spirit of humbling may we be accepted … so let our sacrifice be before you today",
+"claim": "Azariah asks that the people be accepted with a crushed soul and humbled spirit as if with burnt offerings of rams, bulls and fat lambs, and states that those who trust in God will not be shamed, and that they now follow Him with the whole heart, fear Him and seek His face.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "optative and imperative petitions with ὡς ... οὕτως comparison"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Ps.51.19",
+"type": "callback",
+"note": "a broken spirit as the sacrifice God accepts (זבחי אלהים רוח נשברה)",
+"to": [
+"Ps.51.18a"
+]
+}
+],
+"flag": {
+"reason": "OCR faults: ἐυ for ἐν (3.39, 3.40); the clause καὶ ἐκτελέσαι ὄπισθέν σου in 3.40 is obscure in syntax."
+},
+"keyTerms": [
+{
+"lemma": "συντρίβω",
+"gloss": "crush"
+},
+{
+"lemma": "ταπείνωσις",
+"gloss": "humbling"
+},
+{
+"lemma": "θυσία",
+"gloss": "sacrifice"
+}
+]
+},
+{
+"id": "PrAzar.3.42a",
+"ref": "PrAzar.3.42",
+"end": "PrAzar.3.45",
+"heb": "καὶ ἐξελοῦ ἡμᾶς κατὰ τὰ θαυμάσιαά σου, καὶ δὸς δόξαν τῷ ὀνόματι σου, Κύριε.…γνώτωσαν ὅτι σὺ κἶ Κύριος θεὸς μόνος καὶ ἔνδοξος ἐφʼ ὅλην τὴν οἰκουμένην.",
+"gloss": "and deliver us according to your wonders, and give glory to your name, Lord … let them know that you are Lord, God alone, and glorious over the whole inhabited world",
+"claim": "Azariah asks God to deal with them by His gentleness and mercy, to deliver them and glorify His name, and to shame those who harm His servants so that they know He alone is Lord God, glorious over the whole world.",
+"speaker": {
+"type": "human",
+"name": "Azariah",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prayer (petition)",
+"criterion": "imperative and optative petitions closing with jussive γνώτωσαν"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"flag": {
+"reason": "OCR faults: καταισ χύνῃς, ποί ησον, πλῖθος, θαυμάσιαά, κἶ (for εἶ); reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "ἐξαιρέω",
+"gloss": "deliver"
+},
+{
+"lemma": "μόνος",
+"gloss": "alone"
+},
+{
+"lemma": "ἔνδοξος",
+"gloss": "glorious"
+}
+]
+},
+{
+"id": "PrAzar.3.46a",
+"ref": "PrAzar.3.46",
+"end": "PrAzar.3.48",
+"heb": "καὶ διεχεῖτο ἡ φλὸξ ἐπάνω τῆς καμίνου ἐπὶ πήχεις τεσσεράκοντα ἐννέα,",
+"gloss": "and the flame poured out above the furnace to forty-nine cubits",
+"claim": "The narrator states that the king's servants kept feeding the furnace with naphtha, pitch, tow and brushwood, that the flame rose forty-nine cubits above it and burned the Chaldeans it found around the furnace.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "καί-chain of past-tense narration"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Dan.3.22",
+"type": "callback",
+"note": "the flame killing those who handled the furnace (שביבא די נורא)",
+"to": [
+"Dan.3.19a"
+]
+}
+],
+"divergence": "Swete prints this Theodotion text alongside the Old Greek (Septuagint) Daniel; the prayer and song are absent from the Masoretic Daniel 3; wording differs between the two Greek versions (unverified detail).",
+"keyTerms": [
+{
+"lemma": "κάμινος",
+"gloss": "furnace"
+},
+{
+"lemma": "φλόξ",
+"gloss": "flame"
+}
+]
+},
+{
+"id": "PrAzar.3.49a",
+"ref": "PrAzar.3.49",
+"end": "PrAzar.3.50",
+"heb": "ὁ δὲ ἄγγελος Κυρίου συνκατέβη ἄμα τοῖς περὶ τὸν Ἀζαρίαν εἰς τὴν κάμινον…καὶ οὐχ ἥψατο αὐτῶν τὸ καθόλου τὸ πῦρ",
+"gloss": "but the angel of the Lord came down together with those around Azariah into the furnace … and the fire did not touch them at all",
+"claim": "The narrator states that the angel of the Lord came down with Azariah and his companions, drove the flame out of the furnace and made its midst like a whistling moist breeze, so that the fire did not touch or harm them at all.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "past-tense narration with ὁ δέ switch of subject"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Dan.3.28",
+"type": "callback",
+"note": "God sent His angel (שלח מלאכה) and delivered His servants from the fire",
+"to": [
+"Dan.3.28a"
+]
+},
+{
+"ref": "Dan.3.25",
+"type": "callback",
+"note": "a fourth figure walking in the fire unharmed",
+"to": [
+"Dan.3.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄγγελος",
+"gloss": "messenger, angel"
+},
+{
+"lemma": "δρόσος",
+"gloss": "dew"
+}
+]
+},
+{
+"id": "PrAzar.3.51a",
+"ref": "PrAzar.3.51",
+"end": "PrAzar.3.53",
+"heb": "Τότε οἱ τρεῖς ὡς ἐξ ἑνὸς στόματος ὕμνουν…εὐλογημένος εἶ ἐν τῷ ναῷ τῆς ἁγίας δόξης σου, καὶ ὑπερυμνητὸς καὶ ὑπερένδοξος εἰς τοὺς αἰῶνας.",
+"gloss": "Then the three as from one mouth were hymning … blessed are you in the temple of your holy glory, and highly hymned and highly glorious forever",
+"claim": "The narrator states that the three sang as with one mouth in the furnace; they bless the Lord God of the fathers, His holy and glorious name, and bless Him in the temple of His holy glory.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "narrative introduction followed by litany of εὐλογητὸς/εὐλογημένος εἶ lines with refrain εἰς τοὺς αἰῶνας"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπερυψούμενος … ὑπεραινετὸν … ὑπερυμνητὸς καὶ ὑπερένδοξος",
+"note": "ὑπερ-compounds: the Lord and His name exalted, praised and glorified above all"
+},
+"flag": {
+"reason": "OCR fault θ??ὸς (for θεὸς) in 3.52; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "ὑμνέω",
+"gloss": "hymn"
+},
+{
+"lemma": "ὑπερυψόω",
+"gloss": "exalt above all"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+}
+]
+},
+{
+"id": "PrAzar.3.54a",
+"ref": "PrAzar.3.54",
+"end": "PrAzar.3.56",
+"heb": "εὐλογημένος εἶ ὁ ἐπιβλέπων ἀβύσσους, καθήμενος ἐπὶ χερουβείν",
+"gloss": "blessed are you who look upon the abysses, sitting upon the cherubim",
+"claim": "The three bless the Lord who looks upon the abysses and sits upon the cherubim, upon the throne of His kingdom, and in the firmament of heaven.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "parallel εὐλογημένος εἶ lines with fixed refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπερυψαωμένος … ὑπερυμνητὸς",
+"note": "ὑπερ-compounds: the Lord exalted and hymned above all"
+},
+"links": [
+{
+"ref": "Ps.80.2",
+"type": "callback",
+"note": "God sitting upon the cherubim (ישב הכרובים)",
+"to": [
+"Ps.80.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄβυσσος",
+"gloss": "abyss"
+},
+{
+"lemma": "χερουβίν",
+"gloss": "cherubim"
+},
+{
+"lemma": "στερέωμα",
+"gloss": "firmament"
+}
+]
+},
+{
+"id": "PrAzar.3.57a",
+"ref": "PrAzar.3.57",
+"end": "PrAzar.3.63",
+"heb": "εὐλογεῖτε, πάντα τὰ ἔργα Κυρίου, τὸν κύριον· ὑμνεῖτε καὶ ὑπερυψοῦτε αὐτὸν εἰς τοὺς αἰῶνας.",
+"gloss": "Bless the Lord, all works of the Lord; hymn and exalt him above all forever",
+"claim": "The three call on all the works of the Lord, the heavens, the angels of the Lord, the waters above heaven, every power, sun and moon and the stars to bless, hymn and exalt the Lord forever.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "the works of the Lord: heavens, angels, waters above heaven, powers, sun, moon, stars",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "hymn (summons to praise)",
+"criterion": "imperative εὐλογεῖτε litany with identical refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπερυψοῦτε αὐτὸν",
+"note": "the Lord to be exalted above all"
+},
+"links": [
+{
+"ref": "Ps.148.2",
+"type": "callback",
+"note": "summons to angels, hosts, sun, moon and stars to praise (הללוהו כל מלאכיו ... שמש וירח)",
+"to": [
+"Ps.148.1a"
+]
+}
+],
+"flag": {
+"reason": "OCR faults: stray verse numerals in 3.59 and 3.60 (0χὐλογεῖτε)."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+}
+]
+},
+{
+"id": "PrAzar.3.64a",
+"ref": "PrAzar.3.64",
+"end": "PrAzar.3.73",
+"heb": "εὐλογείτω πᾶς ὄμβρος καὶ δρόσος τὸν κύριον…εὐλογεῖτε, ἀστραπαὶ καὶ νεφέλαι, τὸν κύριον",
+"gloss": "Let every shower and dew bless the Lord … bless the Lord, lightnings and clouds",
+"claim": "The three call on rain and dew, winds, fire and heat, nights and days, light and darkness, cold and heat, frost and snows, lightnings and clouds to bless and exalt the Lord.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "weather and times: rain, dew, winds, fire, nights, days, light, darkness, frost, snow, lightning, clouds",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "hymn (summons to praise)",
+"criterion": "imperative litany with refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"divergence": "The file passes from 3.70 to 3.73; verses 3.71-72 (in other editions: ice and cold, frosts and snows / nights and days ordering differs) are absent here; Theodotion and Old Greek orders of this litany differ (unverified).",
+"flag": {
+"reason": "Verses 3.71-3.72 missing from the file; stray numerals and OCR (τὐλογεῖτε, 67εὺλογεῖτε) in 3.64-3.69."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "δρόσος",
+"gloss": "dew"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "wind, spirit"
+}
+]
+},
+{
+"id": "PrAzar.3.74a",
+"ref": "PrAzar.3.74",
+"end": "PrAzar.3.81",
+"heb": "εὐλογείτω ἡ γῆ τὸν κύριον· ὑμνείτω καὶ ὑπερυψούτω αὐτὸν εἰς τοὺς αἰῶνας.",
+"gloss": "Let the earth bless the Lord; let it hymn and exalt him above all forever",
+"claim": "The three call on the earth, mountains and hills, all that grows, springs, seas and rivers, sea creatures, birds, wild beasts and cattle to bless the Lord.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "the earth and its creatures",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "hymn (summons to praise)",
+"criterion": "imperative litany with refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"flag": {
+"reason": "In the file 3.78 precedes 3.77 (order as transmitted); OCR numerals and κὺλογεῖτε in 3.76-3.81."
+},
+"keyTerms": [
+{
+"lemma": "γῆ",
+"gloss": "earth"
+},
+{
+"lemma": "κῆτος",
+"gloss": "sea monster"
+},
+{
+"lemma": "θηρίον",
+"gloss": "wild beast"
+}
+]
+},
+{
+"id": "PrAzar.3.82a",
+"ref": "PrAzar.3.82",
+"end": "PrAzar.3.87",
+"heb": "εὐλογεῖτε, Ἰσραήλ, τὸν κύριον…εὐλογεῖτε, ἱερεῖς, τὸν κύριον",
+"gloss": "Bless the Lord, Israel … bless the Lord, priests",
+"claim": "The three call on the sons of men, Israel, priests, servants, the spirits and souls of the righteous, and the holy and humble of heart to bless the Lord.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "humans: sons of men, Israel, priests, servants, the righteous, the humble",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "hymn (summons to praise)",
+"criterion": "imperative litany with refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"flag": {
+"reason": "OCR superscript numerals and τὐλογεῖτε/κὺλογεῖτε at line starts; reading unaffected."
+},
+"keyTerms": [
+{
+"lemma": "ψυχή",
+"gloss": "soul"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+},
+{
+"lemma": "ὅσιος",
+"gloss": "holy, devout"
+}
+]
+},
+{
+"id": "PrAzar.3.88a",
+"ref": "PrAzar.3.88",
+"end": "PrAzar.3.88",
+"heb": "ὅτι ἐξείλατο ἡμᾶς ἐξ ᾄδου, καὶ ἐκ χειρὸς θανάτου ἔσωσεν ἡμᾶς. καὶ ἐρύσατο ἡμᾶς ἐκ μέσου καμίνου καιομένης φλογός",
+"gloss": "because he delivered us from Hades, and from the hand of death he saved us, and rescued us from the midst of the furnace of burning flame",
+"claim": "The three call on Ananias, Azariah and Misael to bless the Lord because He delivered them from Hades and the hand of death and rescued them from the midst of the burning furnace and the fire.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "Ananias, Azariah and Misael",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "hymn (summons with motive)",
+"criterion": "imperative with ὅτι-clause of reason"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"links": [
+{
+"ref": "Dan.1.7",
+"type": "callback",
+"note": "the names Hananiah, Azariah, Mishael (חנניה מישאל ועזריה)",
+"to": [
+"Dan.1.6a"
+]
+},
+{
+"ref": "1Macc.2.59",
+"type": "callback",
+"note": "Ἀνανίας, Ἀζαρίας, Μισαήλ saved from flame (ἐκ φλογός)",
+"to": [
+"1Macc.2.59a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐξαιρέω",
+"gloss": "deliver"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+}
+]
+},
+{
+"id": "PrAzar.3.89a",
+"ref": "PrAzar.3.89",
+"end": "PrAzar.3.90",
+"heb": "ὅτι χρηστός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.…εὐλογεῖτε, πάντες οἱ σεβόμενοι τὸν κύριον, τὸν θεὸν τῶν θεῶν",
+"gloss": "for he is good, for forever is his mercy … bless, all who revere the Lord, the God of gods",
+"claim": "The three call for thanksgiving to the Lord because He is good and His mercy is forever, and call all who revere Him to bless the God of gods.",
+"speaker": {
+"type": "collective",
+"name": "Ananias, Azariah and Misael",
+"mediator": null
+},
+"addressee": "all who revere the Lord",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn (closing doxology)",
+"criterion": "imperative summons with ὅτι refrain"
+},
+"setting": "In the burning furnace of Nebuchadnezzar in Babylon (Theodotion Daniel 3), within the story of the three Judean youths.",
+"priority": {
+"kind": "ranking",
+"heb": "τὸν θεὸν τῶν θεῶν",
+"note": "superlative genitive: the Lord as God of gods"
+},
+"links": [
+{
+"ref": "Ps.136.1",
+"type": "formula",
+"note": "refrain כי טוב כי לעולם חסדו / ὅτι χρηστός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ",
+"to": [
+"Ps.136.1a"
+]
+},
+{
+"ref": "Ps.136.2",
+"type": "quotation",
+"note": "God of gods (לאלהי האלהים / τῷ θεῷ τῶν θεῶν)",
+"to": [
+"Ps.136.1a"
+]
+}
+],
+"flag": {
+"reason": "OCR fault ἐξομολοόεῖσθε τῷ κυρίᾳ (for ἐξομολογεῖσθε τῷ κυρίῳ) in 3.89."
+},
+"keyTerms": [
+{
+"lemma": "ἐξομολογέομαι",
+"gloss": "give thanks"
+},
+{
+"lemma": "χρηστός",
+"gloss": "good"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: PrAzar.3.89a -> Ps.136.1: ὅτι χρηστός",
+"link_words_not_in_target: PrAzar.3.89a -> Ps.136.1: ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ",
+"link_words_not_in_target: PrAzar.3.89a -> Ps.136.2: τῷ θεῷ τῶν θεῶν"
+]
+}
+]

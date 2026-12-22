@@ -1,0 +1,806 @@
+{
+ "book": "Col",
+ "name": "Colossians",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Col 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+1%3A1-2&version=NASB",
+   "states": "'Paul, an apostle ... and Timothy our brother, to the saints and faithful brethren in Christ who are at Colossae'",
+   "bearing": "Two named senders; addressees at Colossae."
+  },
+  {
+   "ref": "Col 1:7",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+1%3A7&version=NASB",
+   "states": "'just as you learned it from Epaphras, our beloved fellow bond-servant'",
+   "bearing": "The church was taught by Epaphras, not by Paul."
+  },
+  {
+   "ref": "Col 2:1",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+2%3A1&version=NASB",
+   "states": "'for you and for those who are at Laodicea, and for all those who have not personally seen my face'",
+   "bearing": "Paul had not visited Colossae."
+  },
+  {
+   "ref": "Col 4:3, 4:10, 4:18",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A3%2C4%3A10%2C4%3A18&version=NASB",
+   "states": "'for which I have also been imprisoned'; 'Aristarchus, my fellow prisoner'; 'Remember my imprisonment'",
+   "bearing": "Imprisonment setting."
+  },
+  {
+   "ref": "Col 4:7-9",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A7-9&version=NASB",
+   "states": "Tychicus is sent, with Onesimus, 'our faithful and beloved brother, who is one of your number'",
+   "bearing": "Couriers; Onesimus links Colossians to Philemon."
+  },
+  {
+   "ref": "Col 4:10-14",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A10-14&version=NASB",
+   "states": "Greetings from Aristarchus, Mark, Jesus called Justus, Epaphras, Luke and Demas",
+   "bearing": "Names largely shared with Phlm 23-24."
+  },
+  {
+   "ref": "Col 4:16",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A16&version=NASB",
+   "states": "'When this letter is read among you, have it also read in the church of the Laodiceans; and you, for your part read my letter that is coming from Laodicea'",
+   "bearing": "Instruction for public reading and exchange of letters; mentions a letter 'from Laodicea'."
+  },
+  {
+   "ref": "Col 4:17",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A17&version=NASB",
+   "states": "'Say to Archippus, \"Take heed to the ministry\"'",
+   "bearing": "Archippus, also addressed in Phlm 2."
+  },
+  {
+   "ref": "Col 4:18",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A18&version=NASB",
+   "states": "'I, Paul, write this greeting with my own hand'",
+   "bearing": "Autograph close; implies an amanuensis for the body."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Phlm 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A1-2&version=NASB",
+   "states": "Paul and Timothy to Philemon, Apphia, Archippus and the church in your house",
+   "bearing": "Same co-sender and Archippus."
+  },
+  {
+   "ref": "Phlm 1:23-24",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+1%3A23-24&version=NASB",
+   "states": "Epaphras, Mark, Aristarchus, Demas, Luke send greetings",
+   "bearing": "Same circle of companions as Col 4:10-14."
+  },
+  {
+   "ref": "Eph 6:21-22",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+6%3A21-22&version=NASB",
+   "states": "Tychicus sent 'for this very purpose'",
+   "bearing": "Verbal parallel with Col 4:7-8."
+  },
+  {
+   "ref": "Rev 3:14-22",
+   "link": "https://www.biblegateway.com/passage/?search=Revelation+3%3A14-22&version=NASB",
+   "states": "Message to the church in Laodicea",
+   "bearing": "Laodicea, named with Colossae in Col 2:1 and 4:13-16."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters",
+   "tier": 2,
+   "date": "dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)",
+   "states": "Contains Colossians, after Philippians and before 1 Thessalonians.",
+   "direct_or_inference": "Direct (contents); inference (lost ending)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Names the Colossians fourth in its seven-church sequence.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5",
+   "tier": 4,
+   "date": "Marcion fl. c. AD 140; Tertullian writing c. AD 207-208",
+   "states": "Tertullian works through Marcion's edited Pauline letters one by one in book 5; Colossians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, and that Marcion rejected the two epistles to Timothy and the one to Titus (5.21).",
+   "direct_or_inference": "Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched",
+   "link_note": "Link (Against Marcion 5.21, CCEL) attached in the verification pass on 2026-12-11 after the former Wikisource link proved dead. It confirms the Philemon and Timothy-Titus statements; the chapter of book 5 that treats this letter was not opened."
+  },
+  {
+   "witness": "Tacitus, Annals 14.27",
+   "tier": 3,
+   "date": "early 2nd century, reporting AD 60",
+   "states": "Reports that Laodicea was overthrown by an earthquake and restored from its own resources (as summarized in the search result); Colossae is not named in the summary.",
+   "direct_or_inference": "Direct (earthquake); inference (bearing on Colossians, which does not mention it)",
+   "link": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+   "verified": "fetched; Church and Brodribb translation of Annals 14 (Internet Classics Archive)",
+   "note": "The previous link pointed to a modern year article (wikipedia, 'AD 60'), not to the Annals; no URL for Annals 14 appeared in a search result in this pass."
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 5",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, two to Timothy, one to Titus and one to Philemon; Hebrews is not considered his because of its style and language; a letter to the Laodiceans is rejected by all.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.14.1",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus quotes Col 4:14 as Paul's words, naming the letter: 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103314.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Colossians was written during Paul's lifetime by Timothy (or another associate) with Paul's approval.",
+   "holders": "J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, 1996).",
+   "basis": "Style and theology differ from the undisputed letters, while the personal details overlap closely with Philemon; Timothy is co-sender (1:1).",
+   "tier": 6,
+   "link": "https://bestcommentaries.com/book/3703",
+   "verified": "fetched; commentary-listing page with quoted reviews confirming the work and Dunn's position"
+  },
+  {
+   "position": "Colossians is pseudonymous.",
+   "holders": "B. D. Ehrman (counts it among six forged letters; suggests the autograph note 4:18 was added to make readers think it authentic).",
+   "basis": "Style, vocabulary, theology (cosmic Christology, realized eschatology); the autograph claim regarded as part of the fiction.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "position": "Colossians is by Paul.",
+   "holders": "Conservative scholarship; Bo Reicke, Re-examining Paul's Letters: The History of the Pauline Correspondence, ed. D. P. Moessner and I. Reicke (Harrisburg, PA: Trinity Press International, 2001), ch. 10 'Colossians' and 'The Historical Setting of Colossians' [1973]",
+   "basis": "Self-claim; personal links with Philemon; early attestation.",
+   "tier": 6,
+   "link": "https://find.library.upenn.edu/catalog/9931331463503681",
+   "verified": "fetched; library-catalogue record (University of Pennsylvania Libraries) with contents note and summary; publisher description also seen at https://www.christianbook.com/examining-pauls-letters-history-pauline-correspondence/bo-reicke/9781563383502/pd/83519",
+   "note": "Previously sourced to a personal blog summary, removed as a scholarship source."
+  },
+  {
+   "position": "The Laodicean earthquake of AD 60 (attributed to Tacitus, Annals 14.27, by the analyst; the year page linked lists the earthquake without citation) bears on the date, since Colossians does not mention it.",
+   "holders": "Discussed in the scholarship on dating (holders not verified in this pass).",
+   "basis": "Argument from silence; Colossae's fate after AD 60 is not established from the fetched sources.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/AD_60",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Authorship: the self-claim, the co-sender and the autograph note (1:1; 4:18) versus scholarly arguments from style and theology. Dunn proposes a mediating position (associate during Paul's lifetime); Ehrman regards the letter as forged.",
+  "The 'letter from Laodicea' (4:16) is not identified in the canon. Marcion's title for Ephesians, a lost letter, and the later Latin 'Laodiceans' are proposals; the Muratorian Fragment names a letter to the Laodiceans forged in Paul's name. None of these is established as the letter of Col 4:16."
+ ],
+ "author": {
+  "summary": "Paul with Timothy (1:1); autograph close (4:18). Attributed to Paul by all early witnesses consulted; authorship contested in modern scholarship.",
+  "detail": "The letter names Paul and Timothy, closes with Paul's own-hand greeting (4:18), and shares its circle of companions with Philemon. External witnesses consulted (P46, Muratorian Fragment, Marcion via Tertullian, Eusebius) include it among Paul's letters. Modern scholarship is divided: Pauline; by an associate during Paul's lifetime (Dunn); or pseudonymous (Ehrman)."
+ },
+ "composition_date": {
+  "summary": "Written during an imprisonment (4:3, 18); place not stated. Pauline positions c. AD 53-62; pseudonymous positions later. Envelope not closed.",
+  "detail": "The letter does not name the place of Paul's imprisonment. Three scholarly positions: Rome (Acts 28:16, 30-31; traditional), Caesarea (Acts 23:33-26:32), and Ephesus (an imprisonment not narrated in Acts, inferred from 1 Cor 15:32, 2 Cor 1:8-10, 2 Cor 11:23). If the letter is post-Pauline, its date is not stated or fixed by the evidence consulted. The Laodicean earthquake of AD 60 is used by some as a dating datum."
+ },
+ "original_audience": {
+  "summary": "The saints and faithful brethren at Colossae (1:2), taught by Epaphras (1:7), who had not seen Paul (2:1); to be shared with Laodicea (4:16).",
+  "detail": "The addressees are a church Paul had not visited, founded through Epaphras (1:7; 4:12-13), with Gentile background (1:21, 1:27; 2:13). The letter is to be read also at Laodicea (4:16).",
+  "basis": "direct: Col 1:2, 1:7, 2:1, 4:16"
+ },
+ "purpose_then": {
+  "summary": "From its own statements: that the readers be filled with knowledge of God's will (1:9-10), not be deluded by persuasive argument or taken captive by philosophy (2:4, 8), and walk in Christ as they received him (2:6); Tychicus sent to inform and encourage (4:7-8).",
+  "detail": "The letter states that Paul writes 'so that no one will delude you with persuasive argument' (2:4), warns against 'philosophy and empty deception' (2:8), against judgement in food, drink, festivals and sabbaths (2:16), and against the worship of angels (2:18). The precise teaching opposed is not named and is reconstructed in scholarship by inference."
+ },
+ "function_in_corpus": {
+  "summary": "The canon's own instruction for public reading and exchange of Paul's letters among churches (4:16); 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "detail": "Colossians 4:16 is the canon's direct evidence for the circulation of Paul's letters beyond their first addressees. No other canonical book cites Colossians. Arrangement: fourth in the Muratorian Fragment's seven-church list; after Philippians in P46."
+ },
+ "certainty": [
+  {
+   "claim": "Senders Paul and Timothy; autograph close",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct (self-claim) vs inference (style)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Place and date",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Open Tacitus, Annals 14.27 directly and determine whether Colossae is named; consult Eusebius' Chronicle and Orosius on the earthquake.",
+  "Identity of the 'letter from Laodicea'.",
+  "Earliest explicit patristic citations of Colossians by name (Irenaeus, Against Heresies 3.14.1 reportedly), to be verified.",
+  "Read Dunn's introduction directly; the link in this pass is a catalogue entry.",
+  "Name the holders of the Ephesian, Caesarean and Roman imprisonment positions from the commentaries themselves.",
+  "Link a text of Tacitus, Annals 14.27, found by search; verify and enter Orosius, Histories 7.7.12 (reported by the auditor to name Colossae with Laodicea and Hierapolis in the earthquake).",
+  "Identify B. Reicke's own publication on Colossians (or a standard commentary) for scholarship[2].",
+  "Verify the auditor's report of Irenaeus, Against Heresies 3.14.1: Irenaeus quotes Col 4:14 ('Luke, the beloved physician') as Paul's words"
+ ],
+ "books_json": {
+  "author": "Paul with co-sender Timothy (1:1); own hand 4:18; modern scholarship divided (Dunn: associate)",
+  "certainty": "Contested (authorship, place, date)",
+  "basis": "Self-claim 1:1, autograph 4:18; companions shared with Philemon; letter exchange with Laodicea 4:16. Imprisonment, place not stated. Dunn: Timothy in Paul's lifetime; Ehrman: forged. P46, Muratorian Fragment, Marcion, Eusebius.",
+  "audience": "Saints at Colossae (1:2), taught by Epaphras (1:7), not visited by Paul (2:1); to be read also at Laodicea (4:16)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains Colossians, after Philippians and before 1 Thessalonians. Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Colossians fourth in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; Colossians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, and … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Tacitus, Annals 14.27 (early 2nd century, reporting AD 60). Source type: first-century writers. Reports that Laodicea was overthrown by an earthquake and restored from its own resources (as summarized in the search result); Colossae is not named in the summary. Evidence: Direct (earthquake); inference (bearing on Colossians, which does not mention it).",
+    "link": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+    "verified": "fetched; Church and Brodribb translation of Annals 14 (Internet Classics Archive)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.14.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes Col 4:14 as Paul's words, naming the letter: 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103314.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Colossians was written during Paul's lifetime by Timothy (or another associate) with Paul's approval. Held by: J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, 1996).. Basis: Style and theology differ from the undisputed letters, while the personal details overlap closely with Philemon; Timothy is co-sender (1:1).",
+    "link": "https://bestcommentaries.com/book/3703",
+    "verified": "fetched; commentary-listing page with quoted reviews confirming the work and Dunn's position"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Colossians is pseudonymous. Held by: B. D. Ehrman (counts it among six forged letters; suggests the autograph note 4:18 was added to make readers think it authentic).. Basis: Style, vocabulary, theology (cosmic Christology, realized eschatology); the autograph claim regarded as part of the fiction.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Colossians is by Paul. Held by: Conservative scholarship; Bo Reicke, Re-examining Paul's Letters: The History of the Pauline Correspondence, ed. D. P. Moessner and I. Reicke …. Basis: Self-claim; personal links with Philemon; early attestation.",
+    "link": "https://find.library.upenn.edu/catalog/9931331463503681",
+    "verified": "fetched; library-catalogue record (University of Pennsylvania Libraries) with contents note and summary; publisher description also seen at https://www.christianbook.com/examining-pauls-letters-history-pauline-correspondence/bo-reicke/9781563383502/pd/83519"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: The Laodicean earthquake of AD 60 (attributed to Tacitus, Annals 14.27, by the analyst; the year page linked lists the earthquake without citation) bears on the date, since Colossians does not … Held by: Discussed in the scholarship on dating (holders not verified in this pass).. Basis: Argument from silence; Colossae's fate after AD 60 is not established from the fetched sources.",
+    "link": "https://en.wikipedia.org/wiki/AD_60",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Senders Paul and Timothy; autograph close: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim) vs inference (style); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Place and date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter names; place and date not stated. Positions: Paul's imprisonment named in the letter, on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline (or associate) imprisonment positions and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140). Positions: Pauline or associate in Paul's lifetime (J. D. G. Dunn): Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship); pseudonymous (B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5) (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; delivery by Tychicus and Onesimus (4:7-9) under the Pauline positions. Positions: received at Colossae via Tychicus and Onesimus (4:7-9), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5)); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Col 1:2, 1:7, 2:1, 4:16",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 53–62. Written: AD 53–140. First received: AD 53–140."
+ },
+ "timeline": {
+  "then": {
+   "from": 53,
+   "to": 62,
+   "basis": "The setting the letter names; place and date not stated.",
+   "positions": [
+    {
+     "label": "Paul's imprisonment named in the letter, on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 53,
+   "to": 140,
+   "basis": "Not stated. Envelope of the Pauline (or associate) imprisonment positions and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140).",
+   "positions": [
+    {
+     "label": "Pauline or associate in Paul's lifetime (J. D. G. Dunn): Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor",
+     "from": 53,
+     "to": 55,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass",
+     "from": 57,
+     "to": 59,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass",
+     "from": 60,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous (B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5)",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  },
+  "read": {
+   "from": 53,
+   "to": 140,
+   "basis": "Follows the composition positions; delivery by Tychicus and Onesimus (4:7-9) under the Pauline positions.",
+   "positions": [
+    {
+     "label": "received at Colossae via Tychicus and Onesimus (4:7-9), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5)); analyst's reckoning, no interval stated",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Wikipedia, 'Papyrus 46' (summary of datings by Sanders, Kenyon, Kim, Griffin, Comfort and Barrett, Orsini and Clarysse; Duff; Nongbri)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tertullian, Against Marcion book 5 (ANF 3, Wikisource index)",
+   "link": null,
+   "verified": "none",
+   "link_note": "The former Wikisource link was tried in the verification pass on 2026-12-11 and returned 'not found' (no such page). The statement is unverified; Tertullian, Against Marcion book 5 is available in ANF 3 at ccel.org (work page https://ccel.org/ccel/tertullian/against_marcion/anf03.v.iv.html, opened as a table-of-contents page only; the Book 5 chapters were not reached)."
+  },
+  {
+   "title": "Wikipedia, 'AD 60' (lists the earthquake at Laodicea, without citation)",
+   "link": "https://en.wikipedia.org/wiki/AD_60",
+   "verified": "fetched",
+   "note": "modern year article; not a text of Tacitus"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, 1996), BestCommentaries entry",
+   "link": "https://bestcommentaries.com/book/3703",
+   "verified": "search"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "title": "'Bo Reicke on Authorship of Colossians' (blog summary)",
+   "link": null,
+   "verified": "search",
+   "note": "personal blog removed as a source"
+  },
+  {
+   "title": "'Colossians and Philemon', in The Cambridge Companion to St Paul (author not confirmed in this pass)",
+   "link": "https://www.cambridge.org/core/books/cambridge-companion-to-st-paul/colossians-and-philemon/C1B92DFB196B3E3B0FA134E46AC9A3D7",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, 'Epistle to the Laodiceans'",
+   "link": "https://en.wikipedia.org/wiki/Epistle_to_the_Laodiceans",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "witnesses[5]",
+   "change": "added witness: Jerome, De viris illustribus 5",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline.written.positions (imprisonment positions)",
+   "change": "3 labels rewritten to mark the years as the analyst's reckoning and the holders as not named",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning (rule 3e)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor); brief rule 3b; coordinator's instruction on pseudonymity bounds",
+   "field": "timeline.written/read pseudonymous positions",
+   "change": "lower bound null -> 67 (Paul's death, Jerome, De vir. ill. 5, fetched); upper bound 140 (earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5))",
+   "reason": "The position's own logic (written after Paul's death) fixes a lower bound once a source for the date of Paul's death is cited; the upper bound is the earliest direct attestation recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[3].link",
+   "change": "year-article link -> null with note",
+   "reason": "The link did not point to the work; a URL for Annals 14 is not constructed by guess."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "scholarship[2]",
+   "change": "blog link removed; Reicke's publication marked as not identified",
+   "reason": "A personal blog is not a scholarship source."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "witnesses[6]",
+   "change": "added witness: Irenaeus, Against Heresies 3.14.1",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "links",
+   "change": "scholarship[3]: https://EN.wikipedia.com/wiki/AD_60 -> https://en.wikipedia.org/wiki/AD_60; sources[3]: https://EN.wikipedia.com/wiki/AD_60 -> https://en.wikipedia.org/wiki/AD_60",
+   "reason": "Non-canonical host or unencoded space; host normalised to en.wikipedia.org (same article path as returned by search) or space encoded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "8 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..None -> 53..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..None -> 53..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "2 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "link https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Anti-Marcion/The_Five_Books_Against_Marcion/Book_V removed (set to null)",
+   "reason": "WebFetch reported url_not_found (page does not exist at this address). Link set to null on all records; the statements are unchanged and unverified. The CCEL work pages for Against Marcion were opened but their chapter links for Book 5 could not be reached within the budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2].link",
+   "change": "link attached: https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html; verified 'none' -> 'fetched'",
+   "reason": "Opened (Tertullian, Against Marcion 5.21, 'The Epistle to Philemon', ANF 3, CCEL): 'To this epistle alone did its brevity avail to protect it against the falsifying hands of Marcion'; Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Attached in place of the dead Wikisource link. It supports the Philemon and Timothy-Titus statements; the treatment of each other letter lies in the earlier chapters of book 5 (5.2-5.20), which were not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103314.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 3.14, ANF 1, New Advent; URL taken from the New Advent index of the work, also opened). Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', argued from the 'we' narratives (e.g. 'we came to Troas'), which Luke 'carefully noted ... down in writing'; 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'. The chapter does not use the title 'Acts of the Apostles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[3]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'AD 60'). Lists 'The city of Laodicea on the Lycus is destroyed by an earthquake' under AD 60, without a citation; the Tacitus references on the page (Annals 14.30-31) belong to other entries. The page therefore does not itself cite Tacitus, Annals 14.27 for the earthquake; the record's attribution to Tacitus rests on the analyst's knowledge and is so marked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[3]",
+   "change": "verified 'search' -> 'fetched'; title corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'AD 60'). Lists 'The city of Laodicea on the Lycus is destroyed by an earthquake' under AD 60, without a citation; the Tacitus references on the page (Annals 14.30-31) belong to other entries. The page therefore does not itself cite Tacitus, Annals 14.27 for the earthquake; the record's attribution to Tacitus rests on the analyst's knowledge and is so marked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; commentary-listing page with quoted reviews confirming the work and Dunn's position\"",
+   "reason": "The page lists Dunn, The Epistles to the Colossians and to Philemon (NIGTC, Eerdmans, 1996) and quotes the RBL review: Colossians 'was written by Timothy under Paul's direction (from either Rome or Ephesus in the mid-50s)'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].link",
+   "change": "null -> \"https://classics.mit.edu/Tacitus/annals.10.xiv.html\"",
+   "reason": "The translation reads 'One of the famous cities of Asia, Laodicea, was that same year overthrown by an earthquake' and says it recovered from its own resources without Roman aid; only Laodicea is named, under the year preceding the consulship of Caesonius Paetus and Petronius Turpilianus (AD 61), that is AD 60."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[3].verified",
+   "change": "\"search\" -> \"fetched; Church and Brodribb translation of Annals 14 (Internet Classics Archive)\"",
+   "reason": "The translation reads 'One of the famous cities of Asia, Laodicea, was that same year overthrown by an earthquake' and says it recovered from its own resources without Roman aid; only Laodicea is named, under the year preceding the consulship of Caesonius Paetus and Petronius Turpilianus (AD 61), that is AD 60."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].link",
+   "change": "null -> \"https://find.library.upenn.edu/catalog/9931331463503681\"",
+   "reason": "The record identifies Reicke's publication and supports the position that Colossians belongs to Paul's lifetime and work, though the summary frames this within a 'Pauline school' that includes Paul's colleagues."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; library-catalogue record (University of Pennsylvania Libraries) with contents note and summary; publisher description also seen at https://www.christianbook.com/examining-pauls-letters-history-pauline-correspondence/bo-reicke/9781563383502/pd/83519\"",
+   "reason": "The record identifies Reicke's publication and supports the position that Colossians belongs to Paul's lifetime and work, though the summary frames this within a 'Pauline school' that includes Paul's colleagues."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Conservative scholarship; B. Reicke (his own publication not identified in this pass)\" -> \"Conservative scholarship; Bo Reicke, Re-examining Paul's Letters: The History of the Pauline Correspondence, ed. D. P. Moessner and I. Reicke (Harrisburg, PA: Trinity Press International, 2001), ch. 10 'Colossians' and 'The Historical Setting of Colossians' [1973]\"",
+   "reason": "The catalogue lists chapters '10. Colossians' and 'The Historical Setting of Colossians [1973]' and summarises Reicke as fitting 'the Pastorals and the \"deutero-Paulines\" seamlessly into Paul's work', holding that their post-Pauline dating 'presents too many inconsistencies when viewed historically'."
+  }
+ ],
+ "display": {
+  "author": "Paul with Timothy (1:1); autograph close (4:18). Attributed to Paul by all early witnesses consulted; authorship contested in modern scholarship.",
+  "audience": "The saints and faithful brethren at Colossae (1:2), taught by Epaphras (1:7), who had not seen Paul (2:1); to be shared with Laodicea (4:16).",
+  "purpose": "From its own statements: that the readers be filled with knowledge of God's will (1:9-10), not be deluded by persuasive argument or taken captive by philosophy (2:4, 8), and walk in Christ as they received him (2:6); Tychicus sent to inform and encourage (4:7-8).",
+  "function": "The canon's own instruction for public reading and exchange of Paul's letters among churches (4:16); 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "dates": "Events: AD 53–62. Written: AD 53–140. First received: AD 53–140.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains Colossians, after Philippians and before 1 Thessalonians. Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Colossians fourth in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Marcion's collection (Apostolikon), as reported by Tertullian, Against Marcion book 5 (Marcion fl. c. AD 140; Tertullian writing c. AD 207-208). Source type: early Christian writers to c. AD 300. Tertullian works through Marcion's edited Pauline letters one by one in book 5; Colossians is among the letters he treats as part of Marcion's collection. Tertullian states of Philemon that its brevity alone protected it from Marcion's falsifying hands, and … Evidence: Direct (inclusion); the specific chapter for this letter is from the book's chapter sequence and was not opened in this pass.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Tacitus, Annals 14.27 (early 2nd century, reporting AD 60). Source type: first-century writers. Reports that Laodicea was overthrown by an earthquake and restored from its own resources (as summarized in the search result); Colossae is not named in the summary. Evidence: Direct (earthquake); inference (bearing on Colossians, which does not mention it).",
+    "link": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+    "verified": "fetched; Church and Brodribb translation of Annals 14 (Internet Classics Archive)"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.14.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes Col 4:14 as Paul's words, naming the letter: 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103314.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Colossians was written during Paul's lifetime by Timothy (or another associate) with Paul's approval. Held by: J. D. G. Dunn, The Epistles to the Colossians and to Philemon (NIGTC, 1996).. Basis: Style and theology differ from the undisputed letters, while the personal details overlap closely with Philemon; Timothy is co-sender (1:1).",
+    "link": "https://bestcommentaries.com/book/3703",
+    "verified": "fetched; commentary-listing page with quoted reviews confirming the work and Dunn's position"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Colossians is pseudonymous. Held by: B. D. Ehrman (counts it among six forged letters; suggests the autograph note 4:18 was added to make readers think it authentic).. Basis: Style, vocabulary, theology (cosmic Christology, realized eschatology); the autograph claim regarded as part of the fiction.",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: Colossians is by Paul. Held by: Conservative scholarship; Bo Reicke, Re-examining Paul's Letters: The History of the Pauline Correspondence, ed. D. P. Moessner and I. Reicke …. Basis: Self-claim; personal links with Philemon; early attestation.",
+    "link": "https://find.library.upenn.edu/catalog/9931331463503681",
+    "verified": "fetched; library-catalogue record (University of Pennsylvania Libraries) with contents note and summary; publisher description also seen at https://www.christianbook.com/examining-pauls-letters-history-pauline-correspondence/bo-reicke/9781563383502/pd/83519"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: The Laodicean earthquake of AD 60 (attributed to Tacitus, Annals 14.27, by the analyst; the year page linked lists the earthquake without citation) bears on the date, since Colossians does not … Held by: Discussed in the scholarship on dating (holders not verified in this pass).. Basis: Argument from silence; Colossae's fate after AD 60 is not established from the fetched sources.",
+    "link": "https://en.wikipedia.org/wiki/AD_60",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Senders Paul and Timothy; autograph close: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim) vs inference (style); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Place and date: confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter names; place and date not stated. Positions: Paul's imprisonment named in the letter, on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline (or associate) imprisonment positions and the pseudonymous position, whose lower bound is Paul's death as dated by Jerome (De vir. ill. 5) and whose upper bound is Marcion's collection (c. 140). Positions: Pauline or associate in Paul's lifetime (J. D. G. Dunn): Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship); pseudonymous (B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5) (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; delivery by Tychicus and Onesimus (4:7-9) under the Pauline positions. Positions: received at Colossae via Tychicus and Onesimus (4:7-9), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Marcion's collection (c. AD 140, as reported by Tertullian, Against Marcion 5)); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Col 1:2, 1:7, 2:1, 4:16",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

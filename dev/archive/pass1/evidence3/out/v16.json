@@ -1,0 +1,1898 @@
+{
+ "batch": "v16",
+ "complete": true,
+ "booksDone": [
+  "Mark"
+ ],
+ "passages": {
+  "Mark.1.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish Antiquities 18.116-119) independently attests John 'surnamed the Baptist', a good man who exhorted Jews to practise virtue and come to baptism, and records that great crowds gathered to him; the authenticity of this passage is generally accepted.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "customary",
+     "note": "Josephus (Antiquities 18.117) explains John's baptism differently: it was not to be used for the remission of sins but for the purification of the body, the soul having already been cleansed by righteousness. Mark describes 'a baptism of repentance for the forgiveness of sins'. Scholars differ on whether Josephus has recast John's rite for a Greco-Roman audience or reflects a distinct understanding.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "damascus_document",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Damascus Document (CD 12.14-15, with Qumran copies 4Q266-273) regulates how locusts are to be prepared for eating, showing that locusts were eaten as food by Jews of the period, as Mark states of John's diet.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "nazareth_excavations",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Excavation beside the Basilica of the Annunciation (Yardenna Alexandre, Israel Antiquities Authority, 2009) uncovered a modest Early Roman house with early Roman pottery, consistent with a small Jewish village at Nazareth in the first century. No non-Christian text names Nazareth before a Hebrew priestly-courses inscription from Caesarea (late 3rd or early 4th century CE); the town is absent from Josephus and earlier Jewish sources, an absence discussed in scholarship.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.116-119) attests that Herod the tetrarch (Antipas) seized John and had him put to death, which agrees with Mark's statement that John was 'handed over' before Jesus' Galilean ministry; Josephus gives no relative chronology with Jesus.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "galilee_boat_ginosar",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Sea of Galilee (Ginosar) boat, recovered in 1986 and dated by pottery, nails and radiocarbon to roughly 50 BCE-50 CE, is a wooden working boat about 8.2 m long, worked by four rowers and a sail; it shows the kind of craft on which a family crew with hired men, such as Zebedee's, could work nets on the lake. It does not attest the persons named.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "capernaum_excavations",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Excavations at Capernaum (Kohl and Watzinger; Corbo and Loffreda; Tzaferis) show a lakeside Jewish village occupied in the first century. The standing white limestone synagogue dates to the 4th or 5th century CE; Loffreda assigned the basalt foundations and floor beneath it to a first-century synagogue, but others interpret the paved surface as an open market area, so a first-century synagogue building at Capernaum is not securely demonstrated.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "magdala_synagogue",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The synagogue excavated at Migdal (Magdala) in 2009, a few kilometres from Capernaum and dated before 70 CE, shows that Galilean lakeside settlements had synagogue buildings in this period, consistent with Mark's setting.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.29a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "capernaum_excavations",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "At Capernaum a first-century house in the so-called insula sacra was given communal use from the late first century and later enclosed by a 5th-century octagonal church; Christian tradition identified it as Peter's house. The identification as a house church and the reading of graffiti said to name Peter are disputed; the archaeology attests a house venerated by later Christians, not the ownership Mark states.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.1.35a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "magdala_synagogue",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The pre-70 CE synagogue at Migdal (Magdala), excavated in 2009, attests synagogue buildings in Galilee in the period, consistent with Mark's statement that Jesus taught 'in their synagogues throughout all Galilee'.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.1.40a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.2.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "capernaum_excavations",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The basalt houses excavated at Capernaum were roofed, on the excavators' reconstruction, with light wooden beams covered with branches and packed mud, reached by outside stairs; such a roof could be dug through, as Mark 2:4 describes ('having dug it out').",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.2.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.2.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.2.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.2.15a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.2.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.2.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.2.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "damascus_document",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Damascus Document (CD 10.22-23) forbids eating on the sabbath anything not prepared beforehand and eating what lies in the field. It attests that contemporary Jewish sabbath law debated eating produce from the field on the sabbath, the issue Mark depicts; it is sectarian law, not the Pharisaic rule Mark attributes to Jesus' opponents.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.2.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "damascus_document",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "The Damascus Document (CD 11.13-14) forbids helping an animal give birth on the sabbath or lifting it out of a pit, showing that what may be done on the sabbath to preserve life was a live question of Jewish law in the period, as in Mark 3:4. The text is sectarian and stricter than later rabbinic rulings.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.3.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus speaks of partisans of Herod (those 'who favoured Herod's cause', e.g. Antiquities 14.450, of the 30s BCE), but no group called 'Herodians' is attested outside the Gospels in the time of Antipas. Scholars variously take Mark's Herodians as courtiers or supporters of Antipas, or as a literary construct; the term cannot be independently confirmed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.3.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus (Jewish War 3.35-58) describes Galilee, Peraea ('beyond the Jordan'), Judaea and Idumaea as the districts of the Jewish land, with Tyre and Sidon as neighbouring Phoenician territory; the regions Mark lists are those of the period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.3.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.3.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.3.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.3.31a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.4.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.4.35a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "galilee_boat_ginosar",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Sea of Galilee (Ginosar) boat of roughly 50 BCE-50 CE, about 8.2 m long, illustrates the size of lake craft of the period able to carry a group of a dozen or more; its excavator (S. Wachsmann) related its stern construction to Mark's mention of Jesus sleeping 'in the stern on the cushion'. This bears only on the vessel, not on the events narrated.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.4.40a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "gerasa_jerash",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Gerasa (Jerash), a city of the Decapolis, lies far from the Sea of Galilee (well over twice the distance of Gadara, which is about 10 km south-east of the lake), which does not suit pigs rushing from its territory into the sea. Manuscripts of Mark vary between 'Gerasenes', 'Gadarenes' and 'Gergesenes'; Matthew reads 'Gadarenes', and Origen proposed a Gergesa on the shore, sometimes identified with Kursi. Scholars resolve the difficulty variously: a wide use of 'region', a lakeside place of similar name, or imprecise geography in Mark.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.5.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.5.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_natural_history",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Pliny the Elder (Natural History 5.16.74) names the Decapolis as a region of Greek cities east of the Jordan and lists them (including Gadara, Hippos, Scythopolis, Pella and Gerasa), while noting that authors' lists differ; the region Mark names is independently attested.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.5.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "theodotus_inscription",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Greek Theodotus inscription from the Ophel in Jerusalem (found by R. Weill in 1913; Israel Antiquities Authority S-842) names Theodotus, priest and archisynagogos, son and grandson of archisynagogoi, who built a synagogue for the reading of the law. It attests the office of synagogue ruler that Mark gives Jairus. Most scholars date it before 70 CE; a minority argue for a later date.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.5.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.5.41a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 20.200) records that the high priest Ananus had 'the brother of Jesus who was called Christ, whose name was James' stoned in 62 CE, independently attesting a brother of Jesus named James as Mark lists. Most scholars accept the passage as genuine; a minority suspect the phrase as a Christian addition.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus calls Herod Antipas 'tetrarch' of Galilee and Peraea, not king (e.g. Antiquities 18.27, 18.36, 18.109); Augustus refused Archelaus' sons the royal title, and Antipas was later exiled after seeking it (Antiquities 18.240-255). Mark calls him 'King Herod'; Matthew and Luke use 'tetrarch'. Scholars take Mark's title as popular usage or irony.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.116-119) attests that Antipas put John the Baptist to death, as Herod's words in Mark presuppose; Josephus does not specify the manner of death.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.109-110, 136) states that Herodias was first married to Herod, son of Herod the Great by Mariamne II, and left him to marry Antipas; it was Philip the tetrarch who married Herodias' daughter Salome. Mark calls Herodias the wife of 'his brother Philip'. Some scholars propose that her first husband bore both names ('Herod Philip'), a name Josephus never uses; others see a confusion in Mark.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.116-119) gives Antipas' motive for arresting John as fear that John's influence over the crowds might lead to revolt, not John's rebuke of the marriage. Josephus does connect the marriage with Antipas' war with Aretas IV, whose daughter Antipas had divorced. Scholars regard the political and the moral motives as compatible or as competing accounts.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.136) names Herodias' daughter by her first husband as Salome; he does not mention a banquet or dance. Several important manuscripts of Mark 6:22 read 'his daughter Herodias', making the dancer Antipas' daughter named Herodias, which conflicts with Josephus; other manuscripts read 'the daughter of Herodias herself'.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.26a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Josephus (Antiquities 18.119) states that John was sent as a prisoner to the fortress of Machaerus, east of the Dead Sea in Peraea, and put to death there. Mark sets the execution during a banquet for the leading men of Galilee without naming the place; scholars debate whether a banquet at Machaerus, far from Galilee, fits Mark's account.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.35a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.6.39a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.45a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "bethsaida_excavations",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Two sites near the entry of the Jordan into the Sea of Galilee are proposed for Bethsaida: et-Tell (excavated by R. Arav) and el-Araj (excavated by M. Aviam and R. S. Notley, where Roman-period remains including a bathhouse were found from 2017). The place is attested, but its exact location is disputed.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus (Antiquities 18.28) states that Philip the tetrarch raised the village of Bethsaida on the lake to the rank of a city and named it Julias, independently attesting the place by the lake.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.6.47a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.51a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.6.53a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus (Jewish War 3.516-521) describes the fertile plain of Gennesar along the Sea of Galilee, independently attesting the district at which Mark has the boat land.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.7.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "stone_vessels_miqvaot",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Chalk-stone vessels and stepped immersion pools are common at Jewish sites in Judaea and Galilee from the late first century BCE, and many scholars (e.g. Y. Adler) read them as evidence of widespread concern for ritual purity, including vessels and immersion, consistent with Mark 7:3-4. Others interpret the pools partly as adopted Greco-Roman bathing; and whether hand-washing before ordinary meals was general practice among 'all the Jews' before 70 CE is disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.7.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.7.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "korban_vow_formula",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus explains korban as an oath term meaning 'a gift to God' (Antiquities 4.73; Against Apion 1.167), and an ossuary lid from Jebel Hallet et-Turi near Jerusalem (published by J. T. Milik, 1956) declares its contents qrbn, an offering to God, to bar profane use. Both attest the dedicatory formula Mark describes; neither attests its use to evade support of parents.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.7.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.7.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.7.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.7.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.7.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.7.31a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_natural_history",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Sidon lies north of Tyre, and most Decapolis cities named by Pliny (Natural History 5.16.74) lie south-east of the Sea of Galilee, so a journey from Tyre 'through Sidon' to the sea 'through the midst of the borders of the Decapolis' is a wide circuit. Scholars variously treat it as a deliberate roundabout journey, a schematic itinerary, or evidence of the author's limited knowledge of the region's geography.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.7.36a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "silent",
+     "claimKind": "geographic",
+     "note": "No ancient source outside the Gospel tradition names Dalmanutha; it is absent from Josephus' detailed accounts of the lakeside towns of Galilee (Jewish War 3; Life), and the parallel Matthew 15:39 reads 'Magadan'. Scholars have proposed a location near Magdala or a corruption of the name, without consensus.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.8.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Mark calls Bethsaida a 'village' (8:23, 26), whereas Josephus (Antiquities 18.28) states that Philip raised it to the rank of a city named Julias. Scholars note that the refoundation may have changed little on the ground or that Mark uses older or local usage.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.8.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus (Antiquities 18.28; Jewish War 2.168) records that Philip the tetrarch founded Caesarea at Paneas, at the sources of the Jordan, independently attesting the Caesarea Philippi whose villages Mark names.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.8.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.8.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.2a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.42a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.9.49a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.10.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "Josephus (Antiquities 15.259-260) states that when Salome, sister of Herod, sent her husband a bill of divorce, she acted contrary to Jewish law, under which only a husband could divorce. Mark 10:12 envisages a woman divorcing her husband. Josephus also reports that Herodias divorced her husband (Antiquities 18.136), so the practice occurred among the Herodian elite; scholars debate whether Mark 10:12 adapts the saying to Roman law, which allowed wives to divorce.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "elephantine_papyri",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Marriage contracts of the Jewish community at Elephantine (5th century BCE) allow either the husband or the wife to declare a divorce, showing that a Jewish wife could initiate divorce in at least one earlier Jewish community.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.10.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.41a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.10.46a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.10.49a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.11.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.11.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.11.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.11.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.11.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus (Antiquities 15.411-416) describes the Royal Stoa, a great basilica along the southern side of Herod's temple court, the outer court open to all, where commercial activity of the kind Mark describes is commonly located by scholars.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tyrian_shekels",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Tyrian silver shekels and half-shekels (minted from 126 BCE to 56 CE) were the coinage required for payment of the temple tax, which explains the presence of money-changers at the temple.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.11.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.11.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.11.27a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.11.31a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.1-10; Jewish War 2.117-118) records that when Judaea was made a Roman province and assessed under Quirinius (6 CE), Judas the Galilean urged Jews not to pay tribute to the Romans, showing that the lawfulness of paying the census tax to Caesar was a contested question in the period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.12.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tiberius_denarius",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The silver denarius of Tiberius bore his laureate head and the legend TI CAESAR DIVI AVG F AVGVSTVS, an image and inscription of Caesar as Mark 12:16 describes. Some scholars doubt that Roman denarii circulated widely in Judaea in the 20s-30s CE and propose other coins.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.12.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Jewish War 2.165; also Antiquities 18.16) states that the Sadducees deny the persistence of the soul after death and punishments and rewards in Hades, independently attesting the Sadducean denial of resurrection that Mark reports.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.12.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.12.41a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus refers to the treasuries (gazophylakia) within the temple (Jewish War 5.200; 6.282), consistent with Mark's mention of the treasury where offerings were cast. Mark's equation of two lepta with a quadrans uses a Roman coin denomination.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.13.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "herodian_temple_masonry",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Herodian retaining walls of the Temple Mount include very large ashlars, among them the so-called Western Stone in the Western Wall Tunnel, about 13 m long; the great stones Mark's disciple admires are attested.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Jewish War 6.249-266; 7.1-3) narrates the burning of the temple in 70 CE and Titus' order to raze the city and temple. Parts of the platform's retaining walls nevertheless survive. Whether Mark was written before or after 70 CE, and hence how this saying relates to the event, is disputed in scholarship.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.13.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.13.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.12a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Jewish War 6.423-424) describes the Passover sacrifice at the temple, slaughtered from the ninth to the eleventh hour, with companies of not fewer than ten eating each victim; he also refers to the 14th of the month as 'the day of unleavened bread' (War 5.99), matching Mark's loose identification of the day of the sacrifice as the first day of Unleavened Bread.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.14.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.32a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.37a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.41a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.43a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.47a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.51a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.53a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.14.55a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mishnah_sanhedrin",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "The Mishnah (Sanhedrin 4.1, compiled c. 200 CE) requires capital cases to be tried by day, forbids conviction on the day of the trial and therefore trials on the eve of a sabbath or festival, and requires witnesses to agree (cf. Deuteronomy 19:15). Mark describes a night session before Passover. Scholars dispute whether the Mishnah's idealized rules applied to the high priest's council before 70 CE; some regard Mark's scene as an informal hearing.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.14.60a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.63a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "mishnah_sanhedrin",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "The Mishnah (Sanhedrin 7.5, c. 200 CE) holds that a blasphemer is not culpable unless he pronounces the divine Name, and prescribes that the judges rend their garments on hearing it. Jesus' reply in Mark uses 'the Power' rather than the Name. Scholars debate whether a broader notion of blasphemy applied before 70 CE and whether the Mishnah reflects earlier practice.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.14.66a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.14.69a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.15.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pilate_stone",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Latin dedicatory inscription found at Caesarea Maritima in 1961 (AE 1963, 104) records a Tiberieum dedicated by [Ponti]us Pilatus, [praef]ectus Iuda[ea]e, contemporary evidence for Pilate as Roman governor of Judaea under Tiberius.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus (Annals 15.44, c. 116 CE) states that Christus suffered the extreme penalty in the reign of Tiberius at the hands of the procurator Pontius Pilatus, independently attesting Jesus' execution under Pilate.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus (Antiquities 18.55-64) narrates Pilate's governorship and, in the Testimonium Flavianum (18.63-64), states that Pilate condemned Jesus to the cross on the accusation of leading men among the Jews. The passage has been interpolated by Christian hands; most scholars hold that a shorter authentic core mentioned the execution under Pilate.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.6a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "silent",
+     "claimKind": "customary",
+     "note": "Josephus, who narrates Pilate's governorship and several disturbances under him (Antiquities 18.55-62; Jewish War 2.169-177), records no custom of releasing a prisoner at the feast; no source outside the Gospels attests the custom, a silence much discussed in scholarship.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "papyrus_florence_61",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "A papyrus record of proceedings before the prefect of Egypt, G. Septimius Vegetus (P.Flor. 61, 85 CE), has the prefect tell an accused man that he deserved scourging but that he grants him to the crowds; it shows a Roman governor releasing an accused man to popular demand, though not an annual festival custom.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.12a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus records Roman governors and commanders scourging men before crucifying them (Jewish War 2.306-308 under Florus; 5.449 under Titus), corroborating the sequence of scourging and crucifixion in Mark 15:15.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.16a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philo_in_flaccum",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Philo (In Flaccum 36-39) describes the Alexandrian crowd in 38 CE dressing a simple-minded man named Carabas as a mock king, with a papyrus crown, a rug for a robe and a reed for a sceptre, and hailing him; it attests the kind of mock royal investiture Mark describes, though by a crowd rather than soldiers.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Jewish War 2.301) reports the governor Florus lodging at the royal palace in Jerusalem and holding a tribunal there, supporting the view that Mark's praetorium was the governor's residence in the city; whether this was Herod's palace or the Antonia fortress is disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "alexander_simon_ossuary",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "An ossuary from a burial cave in the Kidron Valley (published by N. Avigad, 1962; Inscriptions of Israel/Palestine JERU0489) is inscribed 'Alexander son of Simon' in Greek and 'Alexander QRNYT' in Hebrew, the latter possibly 'the Cyrenian'. It attests a Cyrenian Jewish family in first-century Jerusalem with these names; identification with Mark's Simon and Alexander is possible but unproven.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "yehohanan_ossuary",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The ossuary of Yehohanan from Giv'at ha-Mivtar, Jerusalem (found 1968), held a right heel bone pierced by an iron nail 11.5 cm long with wood at both ends, direct material evidence of Roman crucifixion at Jerusalem in the first century CE.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "holy_sepulchre_quarry",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Excavations beneath and around the Church of the Holy Sepulchre show that the area was a disused quarry outside the city wall in the early first century, with rock-cut Jewish tombs of the period nearby; this fits an execution site outside the city with tombs close by, but whether it is Golgotha rests on the fourth-century tradition and is disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "suetonius_lives",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Suetonius (Caligula 32.2) describes a condemned slave led about preceded by a placard giving the reason for his punishment, attesting the Roman practice of publishing the charge that Mark records for Jesus ('The King of the Jews').",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus reports Roman governors crucifying large numbers of 'brigands' (lestai), for example Felix (Jewish War 2.253), the same term Mark uses for the two men crucified with Jesus.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.15.33a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "thallus_phlegon_africanus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Julius Africanus (early 3rd century, preserved in George Syncellus) reports that the historian Thallus explained a darkness as an eclipse of the sun, and that Phlegon recorded an eclipse under Tiberius; Africanus objects that a solar eclipse cannot occur at the Passover full moon. Thallus' text is lost, his date and whether he referred to Jesus' death are disputed, and no total eclipse is calculated for Jerusalem at Passover in the relevant years. The reports do not independently corroborate Mark's darkness.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus (Jewish War 5.212-214) describes the great embroidered Babylonian curtain hanging before the doors of the sanctuary (and an inner curtain before the holy of holies, 5.219), attesting the curtain Mark mentions. Josephus records no tearing of it, though he lists other portents before 70 CE (War 6.288-300).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.40a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.15.42a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus (Jewish War 4.317) states that Jews took such care for burial that even those condemned and crucified were taken down and buried before sunset, consistent with the urgency Mark ascribes to Joseph of Arimathea on the eve of the sabbath.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "philo_in_flaccum",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Philo (In Flaccum 83) says that on festivals he had known crucified men to be taken down and given to their relatives for burial, attesting that Roman governors could release the bodies of the crucified, as Pilate does in Mark.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "yehohanan_ossuary",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The crucified man Yehohanan from Giv'at ha-Mivtar was given burial in a family tomb with his bones later placed in an ossuary, showing that a victim of crucifixion in Jerusalem could receive proper burial.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.15.46a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "jerusalem_rock_cut_tombs",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Rock-hewn family tombs closed by blocking stones are well attested around first-century Jerusalem. A. Kloner (Biblical Archaeology Review 1999) observed that round rolling stones were rare in this period and found chiefly in tombs of the wealthy, and concluded that the stone of Jesus' tomb was more probably square, pulled or pushed rather than rolled; others reply that the Greek verb can describe moving such a stone and that Joseph was a wealthy man.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Mark.16.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Mark.16.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.8b": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Mark.16.19a": {
+   "historical": false,
+   "records": []
+  }
+ },
+ "newSources": [
+  {
+   "key": "josephus_war",
+   "name": "Flavius Josephus, The Jewish War",
+   "date": "c. 75-79 CE",
+   "what": "Greek history of the Jewish revolt against Rome by a Jewish commander and eyewitness, with descriptions of Galilee, Jerusalem, the temple and Roman governors of Judaea.",
+   "urls": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/2850",
+     "label": "Project Gutenberg: The Wars of the Jews (W. Whiston translation)"
+    }
+   ]
+  },
+  {
+   "key": "nazareth_excavations",
+   "name": "Nazareth, Early Roman-period remains",
+   "date": "Excavated 2009 (Early Roman house)",
+   "what": "Remains of a modest Early Roman house excavated by Yardenna Alexandre beside the Basilica of the Annunciation, with early Roman pottery; Nazareth first appears in a non-Christian text in a Caesarea priestly-courses inscription of the late 3rd or early 4th century CE.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Nazareth",
+     "label": "Wikipedia: Nazareth (archaeology section)"
+    }
+   ]
+  },
+  {
+   "key": "capernaum_excavations",
+   "name": "Capernaum (Kfar Nahum) excavations",
+   "date": "1st century BCE-7th century CE remains; excavated 1905 onward",
+   "what": "Lakeside village with basalt houses, a 4th-5th century limestone synagogue over earlier basalt foundations, and a first-century house later enclosed by an octagonal church.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Capernaum",
+     "label": "Wikipedia: Capernaum (archaeology)"
+    }
+   ]
+  },
+  {
+   "key": "magdala_synagogue",
+   "name": "Migdal (Magdala) synagogue and Magdala Stone",
+   "date": "Before 70 CE; excavated 2009",
+   "what": "A Second Temple-period synagogue excavated at Migdal on the Sea of Galilee, containing the carved Magdala Stone.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Magdala_stone",
+     "label": "Wikipedia: Magdala stone"
+    }
+   ]
+  },
+  {
+   "key": "galilee_boat_ginosar",
+   "name": "Sea of Galilee (Ginosar) boat",
+   "date": "c. 50 BCE-50 CE; found 1986",
+   "what": "Wooden fishing and transport boat, about 8.2 m by 2.3 m, worked by four rowers and a sail, preserved in the Yigal Allon Centre, Ginosar.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+     "label": "Wikipedia: Sea of Galilee Boat"
+    }
+   ]
+  },
+  {
+   "key": "damascus_document",
+   "name": "Damascus Document (CD and Qumran copies 4Q266-273)",
+   "date": "Composed c. 100 BCE; Qumran copies 1st century BCE-1st century CE",
+   "what": "Sectarian legal and exhortatory text found in the Cairo Genizah and at Qumran, with detailed sabbath regulations (CD 10.14-11.18) and food laws.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Damascus_Document",
+     "label": "Wikipedia: Damascus Document"
+    }
+   ]
+  },
+  {
+   "key": "pliny_natural_history",
+   "name": "Pliny the Elder, Natural History",
+   "date": "c. 77 CE",
+   "what": "Roman encyclopaedic work whose geographical books (3-6) describe the regions of the empire, including the Decapolis (5.16.74).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Decapolis",
+     "label": "Wikipedia: Decapolis (cites Pliny, Natural History 5.16.74)"
+    }
+   ]
+  },
+  {
+   "key": "gerasa_jerash",
+   "name": "Gerasa (Jerash), city of the Decapolis",
+   "date": "Hellenistic and Roman periods",
+   "what": "Greco-Roman city in Gilead, attached to the Decapolis after 63 BCE, lying far to the south-east of the Sea of Galilee.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jerash",
+     "label": "Wikipedia: Jerash"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac",
+     "label": "Wikipedia: Gerasene demoniac (place-name variants and distances)"
+    }
+   ]
+  },
+  {
+   "key": "theodotus_inscription",
+   "name": "Theodotus synagogue inscription (Jerusalem)",
+   "date": "Probably before 70 CE (disputed)",
+   "what": "Greek building inscription from the Ophel naming Theodotus, priest and archisynagogos, builder of a synagogue for reading the law; Israel Antiquities Authority S-842.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Theodotos_inscription",
+     "label": "Wikipedia: Theodotos inscription"
+    }
+   ]
+  },
+  {
+   "key": "bethsaida_excavations",
+   "name": "Bethsaida (et-Tell and el-Araj excavations)",
+   "date": "Hellenistic and Roman periods",
+   "what": "Rival candidate sites for Bethsaida-Julias near the Jordan inflow to the Sea of Galilee, excavated by R. Arav (et-Tell) and M. Aviam and R. S. Notley (el-Araj).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Bethsaida",
+     "label": "Wikipedia: Bethsaida"
+    }
+   ]
+  },
+  {
+   "key": "stone_vessels_miqvaot",
+   "name": "Chalk-stone vessels and stepped immersion pools (miqva'ot)",
+   "date": "Late 1st century BCE-2nd century CE",
+   "what": "Archaeological evidence from Judaea and Galilee widely read as evidence of Jewish ritual purity practice in the period.",
+   "urls": [
+    {
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/archaeology-and-jewish-purity-practices/",
+     "label": "Biblical Archaeology Society: Archaeology and Jewish purity practices"
+    }
+   ]
+  },
+  {
+   "key": "korban_vow_formula",
+   "name": "Korban dedicatory formula (Josephus; Jebel Hallet et-Turi ossuary)",
+   "date": "1st century CE",
+   "what": "Josephus' explanation of korban as an oath meaning a gift to God (Antiquities 4.73; Against Apion 1.167) and an ossuary lid near Jerusalem declaring its contents qrbn (J. T. Milik 1956).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Korban",
+     "label": "Wikipedia: Korban (Josephus' usage; ossuary not covered)"
+    }
+   ]
+  },
+  {
+   "key": "tiberius_denarius",
+   "name": "Denarius of Tiberius (\"tribute penny\")",
+   "date": "14-37 CE",
+   "what": "Silver denarius with the laureate head of Tiberius and the legend TI CAESAR DIVI AVG F AVGVSTVS, commonly identified as the coin of Mark 12:15-16.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tribute_penny",
+     "label": "Wikipedia: Tribute penny"
+    }
+   ]
+  },
+  {
+   "key": "tyrian_shekels",
+   "name": "Tyrian shekels and half-shekels",
+   "date": "126 BCE-56 CE",
+   "what": "High-purity silver coinage of Tyre required for payment of the Jerusalem temple tax.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tyrian_shekel",
+     "label": "Wikipedia: Tyrian shekel"
+    }
+   ]
+  },
+  {
+   "key": "herodian_temple_masonry",
+   "name": "Herodian masonry of the Temple Mount retaining walls",
+   "date": "Late 1st century BCE-1st century CE",
+   "what": "Monumental ashlars of Herod's temple platform, including the c. 13 m Western Stone in the Western Wall Tunnel.",
+   "urls": []
+  },
+  {
+   "key": "mishnah_sanhedrin",
+   "name": "Mishnah, tractate Sanhedrin",
+   "date": "Compiled c. 200 CE",
+   "what": "Rabbinic code of court procedure, including rules for capital trials (4.1) and the definition of blasphemy (7.5); its applicability before 70 CE is disputed.",
+   "urls": [
+    {
+     "url": "https://sacred-texts.com/jud/tsa/tsa11.htm",
+     "label": "Sacred-texts: Tractate Sanhedrin, H. Danby translation (ch. 4)"
+    }
+   ]
+  },
+  {
+   "key": "pilate_stone",
+   "name": "Pilate Stone (Caesarea Maritima)",
+   "date": "26-36 CE",
+   "what": "Latin dedicatory inscription naming Pontius Pilatus, prefect of Judaea, found at Caesarea in 1961 (AE 1963, 104), now in the Israel Museum.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+     "label": "Wikipedia: Pilate stone"
+    }
+   ]
+  },
+  {
+   "key": "tacitus_annals",
+   "name": "Tacitus, Annals",
+   "date": "c. 116 CE",
+   "what": "Roman history of the Julio-Claudian emperors; Annals 15.44 records Christus executed by Pontius Pilatus under Tiberius.",
+   "urls": [
+    {
+     "url": "https://earlychristianwritings.com/tacitus.html",
+     "label": "Early Christian Writings: Tacitus, Annals 15.44"
+    }
+   ]
+  },
+  {
+   "key": "papyrus_florence_61",
+   "name": "Papyrus Florence 61 (P.Flor. 61)",
+   "date": "85 CE",
+   "what": "Record of proceedings before the prefect of Egypt, G. Septimius Vegetus, who releases an accused man to the crowds.",
+   "urls": []
+  },
+  {
+   "key": "philo_in_flaccum",
+   "name": "Philo of Alexandria, In Flaccum",
+   "date": "c. 38-41 CE",
+   "what": "Philo's account of the governor Flaccus and the Alexandrian riots of 38 CE, including the mock-king Carabas episode (36-39) and the release of crucified bodies to relatives at festivals (83).",
+   "urls": [
+    {
+     "url": "https://cts.perseids.org/read/greekLit/tlg0018/tlg030/1st1K-eng1/81-84",
+     "label": "Perseids: Philo, In Flaccum 81-84 (Yonge translation)"
+    }
+   ]
+  },
+  {
+   "key": "yehohanan_ossuary",
+   "name": "Ossuary of Yehohanan, Giv'at ha-Mivtar (crucified heel bone)",
+   "date": "1st century CE; found 1968",
+   "what": "Ossuary of a crucified man whose right heel bone remains pierced by an 11.5 cm iron nail with wood fragments, Israel Museum.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jehohanan",
+     "label": "Wikipedia: Jehohanan"
+    }
+   ]
+  },
+  {
+   "key": "alexander_simon_ossuary",
+   "name": "Kidron Valley ossuary of Alexander son of Simon",
+   "date": "1st century CE",
+   "what": "Ossuary inscribed 'Alexander son of Simon' (Greek) and 'Alexander QRNYT' (Hebrew, possibly Cyrenian), from a burial cave in the Kidron Valley (N. Avigad, IEJ 12, 1962).",
+   "urls": [
+    {
+     "url": "https://search.inscriptionsisraelpalestine.org/inscriptions/jeru0489",
+     "label": "Inscriptions of Israel/Palestine: JERU0489"
+    }
+   ]
+  },
+  {
+   "key": "holy_sepulchre_quarry",
+   "name": "Church of the Holy Sepulchre: quarry and tombs beneath",
+   "date": "Iron Age quarry; 1st-century tombs",
+   "what": "Excavations showing the site of the church was a disused quarry outside the early first-century city wall, with nearby kokhim tombs.",
+   "urls": []
+  },
+  {
+   "key": "suetonius_lives",
+   "name": "Suetonius, Lives of the Caesars",
+   "date": "c. 121 CE",
+   "what": "Roman imperial biographies; Caligula 32.2 describes a condemned man preceded by a placard giving the reason for his punishment.",
+   "urls": [
+    {
+     "url": "https://lexundria.com/suet_cal/32/r",
+     "label": "Lexundria: Suetonius, Caligula 32 (Rolfe translation)"
+    }
+   ]
+  },
+  {
+   "key": "thallus_phlegon_africanus",
+   "name": "Thallus and Phlegon as reported by Julius Africanus",
+   "date": "Thallus 1st-2nd century CE (disputed); Africanus c. 221 CE",
+   "what": "Fragments preserved by George Syncellus in which Africanus reports Thallus calling a darkness an eclipse and cites Phlegon's eclipse under Tiberius.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
+     "label": "Wikipedia: Thallus (historian)"
+    }
+   ]
+  },
+  {
+   "key": "jerusalem_rock_cut_tombs",
+   "name": "Second Temple rock-cut tombs of Jerusalem and their blocking stones",
+   "date": "1st century BCE-1st century CE",
+   "what": "Rock-hewn family tombs around Jerusalem, mostly closed by square blocking stones, with a few round rolling stones (A. Kloner, BAR 25:5, 1999).",
+   "urls": [
+    {
+     "url": "https://library.biblicalarchaeology.org/article/did-a-rolling-stone-close-jesus-tomb/",
+     "label": "BAS Library: A. Kloner, Did a Rolling Stone Close Jesus' Tomb?"
+    }
+   ]
+  }
+ ]
+}

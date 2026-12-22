@@ -1,0 +1,127 @@
+{
+ "unit": "Nah-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Nah.3.4a",
+   "field": "claim",
+   "value": "Nineveh is described as a harlot, mistress of sorceries, who sold nations by her harlotries and clans by her sorceries (3.4); YHWH of hosts then declares that he is against her and will expose her shame to the nations, cast filth on her and make her a spectacle, so that all who see her will say Nineveh is devastated, with none to mourn.",
+   "reason": "Divine first person begins only at 3.5 (הִנְנִי אֵלַיִךְ נְאֻם יְהוָה); 3.4 speaks of the harlot in the third person and may continue the prophet's scene of 3.3. The old claim made 3.4 YHWH's speech and tied its מֵרֹב clause to the verdict of 3.5."
+  },
+  {
+   "op": "set",
+   "id": "Nah.3.4a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the speaker of 3.4 (not marked; divine first person begins at 3.5)",
+     "of": "Nineveh",
+     "ref": "Nah.3.4",
+     "note": "harlot, mistress of sorceries, selling nations"
+    }
+   ],
+   "reason": "The evaluation was attributed to YHWH, although the divine first person begins only in 3.5."
+  },
+  {
+   "op": "set",
+   "id": "Nah.3.4a",
+   "field": "ambiguity",
+   "value": "3.4 is in the third person and is not marked as divine speech; it may continue the prophet's description of 3.1-3, with YHWH's first-person speech beginning at 3.5.",
+   "reason": "The speaker shift between 3.4 and 3.5 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.2a",
+   "field": "claim",
+   "value": "The prophet tells the city that a scatterer has come up against it and bids it guard the rampart, watch the way, strengthen its loins and fortify its power, because YHWH is restoring the pride of Jacob, which plunderers had laid waste.",
+   "reason": "The text gives no marker of irony; 'ironically' added a reading of tone."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.2a",
+   "field": "addressee",
+   "value": "the besieged city (פָּנַיִךְ is feminine singular; the imperatives צַפֵּה, חַזֵּק, אַמֵּץ are masculine singular)",
+   "reason": "The morphology parses the imperatives of 2.2 as masculine singular, while only פָּנַיִךְ is feminine; the addressee was typed feminine singular without noting the mix."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.2a",
+   "field": "ambiguity",
+   "value": "The 2fs addressee of 2.2 is unnamed; Nineveh is named at 2.9. The imperatives צַפֵּה, חַזֵּק and אַמֵּץ are masculine singular, unlike the feminine suffix of פָּנַיִךְ.",
+   "reason": "Records the gender mix of the address."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.4a",
+   "field": "claim",
+   "value": "The prophet describes warriors with red shields and scarlet dress, chariots flashing like torches and lightning in the streets, and nobles stumbling as they hasten to the wall where the mantelet is set up.",
+   "reason": "The entry's own ambiguity field states that the text does not say whether the warriors are attackers or defenders; the old claim called them 'attacking'."
+  },
+  {
+   "op": "set",
+   "id": "Nah.1.7a",
+   "field": "ambiguity",
+   "value": "וְאֹיְבָיו יְרַדֶּף־חֹשֶׁךְ (1.8) may mean 'darkness will pursue his enemies' or 'he will pursue his enemies into darkness'. 'Her place' (מְקוֹמָהּ) has no antecedent in the immediate text; Nineveh of 1.1 is the nearest named feminine referent.",
+   "reason": "The gloss and claim take חֹשֶׁךְ as subject without disclosing that YHWH may be the subject; the existing ambiguity is kept."
+  },
+  {
+   "op": "set",
+   "id": "Nah.1.2a",
+   "field": "claim",
+   "value": "The prophet declares that YHWH is a jealous and avenging God who keeps wrath for his enemies, is slow to anger and great in power, and will by no means clear (וְנַקֵּה לֹא יְנַקֶּה).",
+   "reason": "The clause וְנַקֵּה לֹא יְנַקֶּה has no object in the Hebrew; the old claim supplied 'the guilty'."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.7a",
+   "field": "claim",
+   "value": "The prophet describes the river gates opened, the palace dissolving, the city's deportation and her maids moaning, and Nineveh like a pool of water whose people flee though bidden to stand.",
+   "reason": "The text has כִבְרֵכַת־מַיִם, 'like a pool of water'; 'draining' was added."
+  },
+  {
+   "op": "set",
+   "id": "Nah.2.7a",
+   "field": "flag",
+   "value": {
+    "reason": "וְהֻצַּב (2.8) is obscure: verb ('it is decreed') or a name; מִימֵי הִיא (2.9), glossed 'all her days', is also obscure; renderings uncertain"
+   },
+   "reason": "The flag covered only הֻצַּב, while the equally obscure מִימֵי הִיא was glossed without a flag."
+  },
+  {
+   "op": "set",
+   "id": "Nah.1.9a",
+   "field": "claim",
+   "value": "The prophet asks what is plotted against YHWH, declares that he makes a full end so that trouble will not arise twice, and that though they are like tangled thorns and drunk as with their drink they are devoured like dry stubble; and says that from the addressed city came one who plotted evil against YHWH, a counsellor of belial.",
+   "reason": "The claim left out the content of 1.10, which is inside the entry's range; it is now summarised, with the obscurity already flagged."
+  },
+  {
+   "op": "set",
+   "id": "Nah.1.14a",
+   "field": "claim",
+   "value": "It is declared that YHWH has commanded concerning the addressee that no more of his name will be sown; YHWH then speaks in the first person: he will cut off carved and cast images from the house of the addressee's gods and make his grave, because he is worthless.",
+   "reason": "The opening clause וְצִוָּה עָלֶיךָ יְהוָה is a third-person report about YHWH, and the divine first person begins with אַכְרִית; the old claim rendered it 'YHWH commands that'."
+  },
+  {
+   "op": "set",
+   "id": "Nah.1.14a",
+   "field": "ambiguity",
+   "value": "The 2ms addressee is not named; the house of 'your gods' implies the Assyrian ruler. The opening clause (וְצִוָּה עָלֶיךָ יְהוָה) speaks of YHWH in the third person; first-person divine speech begins with אַכְרִית.",
+   "reason": "The entry is typed god throughout; the third-person opening is now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Nah.3.12a",
+   "field": "claim",
+   "value": "The prophet tells Nineveh that her fortresses are like fig trees with first-ripe figs that fall into the eater's mouth when shaken, that her people in her midst are women, her gates open to enemies, and that though she prepares for siege, fire and sword will consume her.",
+   "reason": "The text reads הִנֵּה עַמֵּךְ נָשִׁים, 'your people are women'; the old claim said 'her troops are like women'."
+  },
+  {
+   "op": "set",
+   "id": "Nah.3.15a",
+   "field": "claim",
+   "value": "The prophet tells Nineveh to multiply like the locust; she multiplied her merchants more than the stars of heaven; the locust spreads its wings and flies away, and her guards and scribes are like locusts that settle on walls in the cold but flee when the sun rises, and their place is not known.",
+   "reason": "In 3.16 it is the merchants whom Nineveh multiplied beyond the stars; the locust simile is separate. The old claim said the locusts multiply beyond the stars."
+  }
+ ],
+ "unitemised": []
+}

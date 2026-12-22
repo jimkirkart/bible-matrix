@@ -1,0 +1,202 @@
+[
+ {
+  "id": "Mal|scholarship|4",
+  "outcome": "corrected",
+  "link": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full",
+  "verified": "fetched; institutional repository metadata record (no abstract or full text)",
+  "correction": {
+   "field": "holders",
+   "new": "E. Ben Zvi (\"Twelve Prophetic Books or \\\"The Twelve\\\"\", 1996) and others; the problem is surveyed in Aaron Schart, \"Reconstructing the Redaction History of the Twelve Prophets: Problems and Models\", in Reading and Hearing the Book of the Twelve (SBL, 2000), pp. 34-48",
+   "reason": "The linked Tübingen record identifies the study as Aaron Schart, \"Reconstructing the redaction history of the Twelve Prophets: problems and models\" (2000), a chapter, pp. 34-48, in Reading and Hearing the Book of the Twelve (Society of Biblical Literature); the entry did not name the author or title."
+  },
+  "note": "The repository record confirms the bibliographic details of the Schart chapter but carries no abstract, so it neither shows nor contradicts the position as stated; Ben Zvi's essay itself is not linked."
+ },
+ {
+  "id": "PrAzar|witnesses|0",
+  "outcome": "verified",
+  "link": "https://lexundria.com/j_aj/10.214/wst",
+  "verified": "fetched; project-verified Antiquities host, sections 10.213 and 10.214 opened",
+  "correction": null,
+  "note": "Ant. 10.213-214 narrates the golden image and states only that Daniel's kinsmen were \"cast immediately into the fire, but were saved by Divine Providence\", with no prayer or song in the fire; the absence of Susanna and Bel elsewhere in 10.186-281 was not separately checked in this round."
+ },
+ {
+  "id": "Matt|witnesses|10",
+  "outcome": "verified",
+  "link": "https://www.magd.ox.ac.uk/blog/the-magdalen-papyrus-p64-possibly-the-earliest-known-fragments-of-the-new-testament-or-of-a-book/",
+  "verified": "fetched; Magdalen College institutional article (30 October 2013)",
+  "correction": null,
+  "note": "The college page describes P64 (Magd. MS. Gr. 17), fragments of Matthew 26 given in 1901, and records the debated dating (Hunt fourth century, Roberts later second century, Thiede first century, most scholars late second century or c. 200 following Head 1995)."
+ },
+ {
+  "id": "Jub|witnesses|6",
+  "outcome": "verified",
+  "link": "https://orion-bibliography.huji.ac.il/node/67867",
+  "verified": "fetched; Orion Center bibliography record of the critical edition",
+  "correction": null,
+  "note": "The Orion record lists \"228. 4QText with a Citation of Jubilees\", ed. J. VanderKam and J. T. Milik, DJD 13 (Oxford: Clarendon, 1994), pp. 177-185, confirming 4Q228 as a Qumran text citing Jubilees; the manuscript date is not given on the page."
+ },
+ {
+  "id": "Phlm|witnesses|4",
+  "outcome": "corrected",
+  "link": "https://bkv.unifr.ch/en/works/npnf2-06/versions/the-commentaries/divisions/8",
+  "verified": "fetched; NPNF 2nd series vol. 6 editorial summary of Jerome's commentaries (summary, not the full Latin preface)",
+  "correction": {
+   "field": "states",
+   "new": "Jerome's preface (AD 387) defends the letter against those who thought its subject beneath the dignity of inspiration, arguing that there are many degrees of inspiration and that Marcion left Philemon untouched; the further report that some denied Pauline authorship is not shown on this page and remains to be checked against the Latin preface.",
+   "reason": "The NPNF summary says the preface defends the letter \"against those who thought its subject beneath the dignity of inspiration\" and does not mention any denial that the letter was Paul's."
+  },
+  "note": "The NPNF summary confirms the preface, its date (AD 387) and Jerome's defence of the letter's worth, but not the authorship objection, which needs the Latin text (PL 26) or a full translation."
+ },
+ {
+  "id": "Jude|witnesses|8",
+  "outcome": "corrected",
+  "link": "https://www.newadvent.org/fathers/02093.htm",
+  "verified": "fetched; ANF translation of Paedagogus Book 3 (New Advent); Stromata 3.2.11 not opened",
+  "correction": {
+   "field": "states",
+   "new": "Clement quotes Jude 5-6 and Jude 11 by name (\"says Jude\") in Paedagogus 3.8; the further citation at Stromata 3.2.11 was not verified in this pass.",
+   "reason": "In Paedagogus Book 3, chapter 8, Clement introduces the quotation with \"says Jude\" and quotes Jude 5-6 (\"For I would have you know\") and Jude 11 (\"Woe unto them, for they have gone in the way of Cain\")."
+  },
+  "note": "The Paedagogus half of the auditor's report is confirmed directly; the Stromata reference (Book 3 is not translated into English in ANF) remains unchecked."
+ },
+ {
+  "id": "PrAzar|witnesses|6",
+  "outcome": "pending",
+  "link": "https://en.wikipedia.org/wiki/Papyrus_967",
+  "verified": "none: the Wikipedia article was opened but does not mention the furnace additions",
+  "correction": null,
+  "note": "The Wikipedia article dates P967 to the 3rd century and confirms Old Greek Daniel with Susanna placed after Bel and the Dragon, but says nothing of the Prayer of Azariah or Song of the Three; candidate for a later round: the ZPE article found by search, https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1990/081pdf/081275.pdf, or the papyri.info record (TM 61933) cited by Wikipedia."
+ },
+ {
+  "id": "Josh|scholarship|4",
+  "outcome": "verified",
+  "link": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg",
+  "verified": "fetched; reference article (WiBiLex, Deutsche Bibelgesellschaft, S. Paganini, 2005)",
+  "correction": null,
+  "note": "The article reports that for von Rad the Deuteronomistic History offers more than \"eine Ätiologie des Gerichts\" because the close of 2 Kgs 25 \"sei nämlich positiv zu verstehen\", and that Wolff (1961) sees \"im Aufruf zur Umkehr die theologische Botschaft des DtrG\" (bibliography cites the 1973 reprint in Gesammelte Studien, ThB 22, 308-324); it does not name the Davidic promise explicitly."
+ },
+ {
+  "id": "Judg|scholarship|6",
+  "outcome": "verified",
+  "link": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg",
+  "verified": "fetched; reference article (WiBiLex, Deutsche Bibelgesellschaft, S. Paganini, 2005)",
+  "correction": null,
+  "note": "The article reports that for von Rad the Deuteronomistic History offers more than \"eine Ätiologie des Gerichts\" because the close of 2 Kgs 25 \"sei nämlich positiv zu verstehen\", and that Wolff (1961) sees \"im Aufruf zur Umkehr die theologische Botschaft des DtrG\" (bibliography cites the 1973 reprint in Gesammelte Studien, ThB 22, 308-324); it does not name the Davidic promise explicitly."
+ },
+ {
+  "id": "Josh|scholarship|5",
+  "outcome": "verified",
+  "link": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg",
+  "verified": "fetched; reference article (WiBiLex, Deutsche Bibelgesellschaft, S. Paganini, 2005)",
+  "correction": null,
+  "note": "The article lists Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (ThB 87, 1994) and Würthwein, Studien zum deuteronomistischen Geschichtswerk (BZAW 227, 1994), and states that the DtrG thesis is \"grundsätzlich in Frage gestellt\" (e.g. Kratz, Die Komposition der erzählenden Bücher, 2000); Knauf is not mentioned on the page."
+ },
+ {
+  "id": "Judg|scholarship|7",
+  "outcome": "verified",
+  "link": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg",
+  "verified": "fetched; reference article (WiBiLex, Deutsche Bibelgesellschaft, S. Paganini, 2005)",
+  "correction": null,
+  "note": "The article lists Westermann, Die Geschichtsbücher des Alten Testaments: Gab es ein deuteronomistisches Geschichtswerk? (ThB 87, 1994) and Würthwein, Studien zum deuteronomistischen Geschichtswerk (BZAW 227, 1994), and states that the DtrG thesis is \"grundsätzlich in Frage gestellt\" (e.g. Kratz, Die Komposition der erzählenden Bücher, 2000); Knauf is not mentioned on the page."
+ },
+ {
+  "id": "Josh|scholarship|8",
+  "outcome": "verified",
+  "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+  "verified": "fetched; bookseller page with publisher synopsis and review (Ulrich); Tov confirmed separately on the Fortress Press page https://fortresspress.com/store/product/9780800696641/Textual-Criticism-of-the-Hebrew-Bible",
+  "correction": null,
+  "note": "The Ulrich page describes \"his pioneering theory of 'multiple literary editions'\" and \"a period of pluriformity in the biblical text\", with a section on the Scrolls and the Septuagint; the Fortress page confirms Tov's third, revised and expanded edition but gives its publication date as 1 November 2011 (the entry has 2012, the usual copyright-year citation)."
+ },
+ {
+  "id": "Judg|scholarship|10",
+  "outcome": "verified",
+  "link": "https://www.powells.com/book/dead-sea-scrolls-the-origins-of-the-bible-9780802846112",
+  "verified": "fetched; bookseller page with publisher synopsis and review (Ulrich); Tov confirmed separately on the Fortress Press page https://fortresspress.com/store/product/9780800696641/Textual-Criticism-of-the-Hebrew-Bible",
+  "correction": null,
+  "note": "The Ulrich page describes \"his pioneering theory of 'multiple literary editions'\" and \"a period of pluriformity in the biblical text\", with a section on the Scrolls and the Septuagint; the Fortress page confirms Tov's third, revised and expanded edition but gives its publication date as 1 November 2011 (the entry has 2012, the usual copyright-year citation)."
+ },
+ {
+  "id": "Josh|scholarship|10",
+  "outcome": "verified",
+  "link": "https://www.thegospelcoalition.org/themelios/review/ancient-conquest-accounts-a-study-in-ancient-near-eastern-and-biblical-history-writing-jsot-supplement-98/",
+  "verified": "fetched; review of Younger (R. S. Hess, Themelios 18.2)",
+  "correction": null,
+  "note": "Hess reports that Younger treats phrases such as \"all the land\" and \"no survivors\" as \"hyperbolic\" rhetoric \"rather than indications of editorial additions\", on comparison with Assyrian, Hittite and Egyptian conquest accounts; Noth's source reading is not covered by this page."
+ },
+ {
+  "id": "Josh|scholarship|9",
+  "outcome": "verified",
+  "link": "https://www.simonandschuster.com/books/The-Bible-Unearthed/Israel-Finkelstein/9780743223386",
+  "verified": "fetched; publisher's page (Free Press/Simon & Schuster, 2002 paperback edition)",
+  "correction": null,
+  "note": "The publisher's description says stories including \"Joshua's conquest of Canaan\" \"reflect the world of the later authors rather than actual historical facts\"; it does not address indigenous origins, and the earlier models of Alt, Mendenhall and Gottwald are not covered by this page."
+ },
+ {
+  "id": "Mal|scholarship|2",
+  "outcome": "verified",
+  "link": "https://undpress.nd.edu/9780268015596/prophecy-and-canon",
+  "verified": "fetched; publisher's page (University of Notre Dame Press, by ISBN) confirming the work",
+  "correction": null,
+  "note": "The page confirms Blenkinsopp, Prophecy and Canon (August 1977), on \"the juxtaposition of law and prophecy\" and \"the formation of the tripartite canon\", but does not mention Malachi's closing verses specifically."
+ },
+ {
+  "id": "Mic|witnesses|0",
+  "outcome": "corrected",
+  "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_1",
+  "verified": "fetched; reference article (list of Cave 1 manuscripts, linking the Leon Levy Digital Library record for 1Q14)",
+  "correction": {
+   "field": "date",
+   "new": "Herodian script (late 1st century BC to 1st century AD)",
+   "reason": "The list gives 1QpMic (1Q14), \"Pesher on Micah\", with the date \"Herodian\", which does not fit a date confined to the 1st century BC."
+  },
+  "note": "The reference list confirms the existence of 1Q14 as a Qumran Pesher on Micah but gives no Micah passages and no DJD reference; the content claim remains unverified, and the Leon Levy record it links would be the better primary link in a later round."
+ },
+ {
+  "id": "Jude|scholarship|0",
+  "outcome": "pending",
+  "link": "https://www.logos.com/product/1316/word-biblical-commentary-volume-50-jude-2-peter",
+  "verified": "none: the Logos page redirects to a Faithlife sign-in; WorldCat (oclc 9335798) failed at its site; LibraryThing (work 56429) is disallowed by robots",
+  "correction": null,
+  "note": "Not verified in round 4; untried candidates from search are https://faithlife.com/store/product/1316 and https://ccu.marmot.org/Record/.b30694413 (library catalogue)."
+ },
+ {
+  "id": "Judg|scholarship|2",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: the Journal of Hebrew Scriptures review archived at Library and Archives Canada returned only an archive disclaimer",
+  "correction": null,
+  "note": "Not verified in round 4; untried candidates from search are the Routledge page https://www.routledge.com/The-Book-of-Judges/Brettler/p/book/9780415162173 and the JHS review at https://jhsonline.org/index.php/jhs/article/download/5956/5009?inline=1 (not confirmed to concern Brettler)."
+ },
+ {
+  "id": "Josh|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached within this analyst's round-4 fetch allocation of about 20",
+  "correction": null,
+  "note": "Not searched or opened in round 4; no candidate URL is known and none is guessed."
+ },
+ {
+  "id": "Judg|scholarship|0",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached within this analyst's round-4 fetch allocation of about 20",
+  "correction": null,
+  "note": "Not searched or opened in round 4; no candidate URL is known and none is guessed."
+ },
+ {
+  "id": "Judg|scholarship|1",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached within this analyst's round-4 fetch allocation of about 20",
+  "correction": null,
+  "note": "Not searched or opened in round 4; no candidate URL is known and none is guessed."
+ },
+ {
+  "id": "Judg|witnesses|7",
+  "outcome": "pending",
+  "link": null,
+  "verified": "none: not reached within this analyst's round-4 fetch allocation of about 20",
+  "correction": null,
+  "note": "Not searched or opened in round 4; no candidate URL is known and none is guessed."
+ }
+]

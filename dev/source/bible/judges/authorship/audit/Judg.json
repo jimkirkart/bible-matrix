@@ -1,0 +1,35 @@
+{
+ "book": "Judg",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Ps 83:9-11 (MT 83:10-12); Isa 9:4 (MT 9:3). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The read lane has no position for Baba Bathra's Samuel position (None..-1010) and the post-733 position (-733..), although the written lane records it; first reception on that position is therefore not plotted.",
+   "evidence": "Comparison of timeline.written and timeline.read positions.",
+   "proposed_fix": "Add the corresponding read position(s) with the same range and tiers as the written position(s), marked as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[0]",
+   "problem": "The Baba Bathra (Samuel) position has from null; written.from is set to -1050 from the next position. As in 1Sam's then lane, the lane's 'from' is narrowed by ignoring an open-ended position.",
+   "evidence": "tl check.",
+   "proposed_fix": "Either give the Samuel position an explicit range on the text's chronology (e.g. from Samuel's judgeship) or set written.from to null with basis 'open'."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[*].link; witnesses (Melito, Origen, Jerome, LXX, Qumran, inscriptions).link",
+   "problem": "All scholarship entries and the tier-2/4/5 list witnesses carry link null with verified 'none'. The record acknowledges this (unresolved: budgets exhausted), so it is not a fabrication, but the brief requires a checkable link for each source.",
+   "evidence": "Record fields; unresolved list.",
+   "proposed_fix": "Attach links in Pass 2 (Eusebius EH via newadvent.org/fathers/250104.htm and 250106.htm once found by search; Prologus Galeatus; DJD editions); until then keep verified 'none' as is."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,72 @@
+{
+ "unit": "Song-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Song.1.2a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the woman",
+     "of": "the man",
+     "ref": "Song.1.3",
+     "note": "His name is like poured oil; therefore maidens love him"
+    },
+    {
+     "evaluator": "the woman",
+     "of": "the man",
+     "ref": "Song.1.4",
+     "note": "rightly (מֵישָׁרִים) they love him"
+    }
+   ],
+   "reason": "מֵישָׁרִים stands in Song 1.4, not 1.3; the evaluation is split so that each part cites the verse that holds it."
+  },
+  {
+   "op": "set",
+   "id": "Song.2.10a",
+   "field": "speaker",
+   "value": {
+    "type": "human",
+    "name": "the man",
+    "mediator": "the woman (who quotes him, 2.10a)"
+   },
+   "reason": "The words of 2.10b-13 are the man's, but they stand inside the woman's quotation frame עָנָה דוֹדִי וְאָמַר לִי; the woman is now recorded as the one who relays them, consistent with the claim."
+  },
+  {
+   "op": "renote",
+   "id": "Song.4.1a",
+   "ref": "Song.7.4",
+   "note": "שְׁנֵי שָׁדַיִךְ כִּשְׁנֵי עֳפָרִים תָּאֳמֵי צְבִיָּה (7.4); Song 4.5 spells the same word תְּאוֹמֵי",
+   "reason": "The note quoted תְּאוֹמֵי צְבִיָּה, the spelling of 4.5; Song 7.4 reads תָּאֳמֵי צְבִיָּה."
+  },
+  {
+   "op": "set",
+   "id": "Song.6.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "אַחַת הִיא ('one is she') and בָּרָה ('choice') single her out but use no comparative or superlative form; a singling-out is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Song.6.8a",
+   "field": "claim",
+   "value": "The man states that there are sixty queens, eighty concubines and maidens without number, but his dove, his perfect one, is one, the only one of her mother, the choice of her who bore her; the daughters saw her and called her blessed, and queens and concubines praised her. The question follows: who is this who looks forth like the dawn, beautiful as the moon, clear as the sun, awesome as bannered hosts?",
+   "reason": "The claim assigned the question of 6.10 to the queens and concubines as their praise, although its speaker is unmarked."
+  },
+  {
+   "op": "set",
+   "id": "Song.6.8a",
+   "field": "ambiguity",
+   "value": "The speaker of the question in 6.10 (מִי־זֹאת הַנִּשְׁקָפָה) is not marked; it may be the words of the praising queens and concubines or the man's own.",
+   "reason": "The unmarked speaker of 6.10 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Song.8.8a",
+   "field": "claim",
+   "value": "A group says they have a little sister without breasts and asks what to do for her on the day she is spoken for, planning to build a silver battlement on her if she is a wall and to enclose her with cedar boards if she is a door; the woman answers that she is a wall and her breasts like towers, and that she was then in his eyes as one who finds peace.",
+   "reason": "The claim said 'she found peace in his eyes', whereas כְּמוֹצְאֵת שָׁלוֹם is a simile ('as one who finds peace'), as the gloss has it."
+  }
+ ],
+ "unitemised": []
+}

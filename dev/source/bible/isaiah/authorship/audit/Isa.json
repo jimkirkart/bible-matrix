@@ -1,0 +1,35 @@
+{
+ "book": "Isa",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "canonical_testimony / internal_testimony refs",
+   "problem": "References given in English versification without the Masoretic equivalent: Isa 9:1-2 as cited for Matt 4:14 (MT 8:23-9:1). The project's local text uses Masoretic numbering, so these references point to different verses (or to none) in the project's own data.",
+   "evidence": "Local text /mnt/project-files/matrix/v2/data/text/ (keys in MT numbering) checked for each verse.",
+   "proposed_fix": "Write each as 'English ref (MT ref)', e.g. as listed in the problem."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions[3]",
+   "problem": "Josephus' report that Cyrus read the book is plotted in the read lane while labelled 'reception, not first audience'. The read lane is defined as first reception; a later-reception item does not belong there.",
+   "evidence": "Record timeline.read.",
+   "proposed_fix": "Move the Cyrus item to the basis text or to a separate reception note; remove it from positions."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.read.positions",
+   "problem": "The read lane has no position for the critical latest additions (-400..-300), although the written lane records it; first reception on that position is therefore not plotted.",
+   "evidence": "Comparison of timeline.written and timeline.read positions.",
+   "proposed_fix": "Add the corresponding read position(s) with the same range and tiers as the written position(s), marked as inference."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "The Christian canon lists (Melito, EH 4.26.14; Origen, EH 6.25; Jerome's preface to Isaiah) are absent. They do not bear on authorship but on arrangement, which function_in_corpus discusses.",
+   "evidence": "Witness list.",
+   "proposed_fix": "Add with links in Pass 2."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,144 @@
+{
+ "unit": "Gen-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Gen.7.17a",
+   "field": "claim",
+   "value": "The narrator states that the flood lasted forty days, the waters increased and lifted the ark, and prevailed so greatly that all the high mountains under the whole heaven were covered; the waters prevailed fifteen cubits upward (מִלְמַעְלָה), and the mountains were covered.",
+   "reason": "Gen 7:20 says only חֲמֵשׁ עֶשְׂרֵה אַמָּה מִלְמַעְלָה ('fifteen cubits upward'); the claim's 'above them' resolved the very question the entry's flag declares open, so the claim now keeps the text's own wording."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.7.17a",
+   "finding": "Meta note gives the Gilgamesh flood as 'seven days' where 7.10a correctly says six days and seven nights.",
+   "reason": "The finding is correct: Gilgamesh XI.128 gives the storm six days and seven nights, and it ceases on the seventh day. The meta field lies outside the fields these operations may set, so the matrix thread must amend the note's 'seven days' to 'six days and seven nights'."
+  },
+  {
+   "op": "retarget",
+   "id": "Gen.9.5a",
+   "ref": "Gen.4.10",
+   "new": "Gen.4.11",
+   "note": "shared root: אֶת־דְּמֵי אָחִיךָ מִיָּדֶךָ (4:11) / אֶת־דִּמְכֶם … מִיַּד אִישׁ אָחִיו (9:5)",
+   "reason": "The note quoted דְּמֵי אָחִיךָ, but the wording shared with 9:5 is fuller in 4:11, where 'blood', 'brother' and 'from the hand' stand together (דְּמֵי אָחִיךָ מִיָּדֶךָ) as in 9:5 (דִּמְכֶם … מִיַּד … אָחִיו); the link now points to the verse that carries all three and quotes the actual forms."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.9.12a",
+   "finding": "Gilgamesh lapis-necklace meta is marked relation 'corroborates' although its own note calls the comparison inferential and disputed.",
+   "reason": "The finding is correct in substance: the item's own note and its basis 'inference' and uncertain true do not support 'corroborates'. The meta field lies outside the fields these operations may set, so the matrix thread must change this item's relation to 'silent' (or the weaker relation the schema provides)."
+  },
+  {
+   "op": "set",
+   "id": "Gen.9.20a",
+   "field": "flag",
+   "value": {
+    "reason": "The syntax of וַיָּחֶל נֹחַ אִישׁ הָאֲדָמָה ('began … man of the soil' or 'the man of the soil was first to') is uncertain; אָהֳלֹה (9:21) writes the third-masculine singular suffix with final he, an archaic spelling (morphology Sp3ms)."
+   },
+   "reason": "The flag called אָהֳלֹה a third-feminine suffix form; the morphology tags it Sp3ms, a third-masculine suffix in archaic spelling, as 13.1a correctly states."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.9.24a",
+   "finding": "עֶבֶד עֲבָדִים is a superlative construct of the 'holy of holies' type, which the brief classes as 'gradation', not 'ranking'.",
+   "reason": "Under the governing rules a ranking is recorded where the text uses superlative wording or explicitly sets one thing over another; עֶבֶד עֲבָדִים יִהְיֶה לְאֶחָיו is a superlative construct that expressly sets Kena'an beneath his brothers, so the ranking stands."
+  },
+  {
+   "op": "retarget",
+   "id": "Gen.9.28a",
+   "ref": "Gen.5.32",
+   "new": "Gen.5.5",
+   "note": "וַיִּהְיוּ כָּל־יְמֵי … וַיָּמֹת",
+   "reason": "Gen 5:32 does not contain the closing formula that the link claims 9:29 completes; the formula וַיִּהְיוּ כָּל־יְמֵי … וַיָּמֹת stands verbatim at its first occurrence in 5:5, so the link is moved there with the shared wording quoted."
+  },
+  {
+   "op": "set",
+   "id": "Gen.10.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "בְּכֹרוֹ designates Tsidon's birth order; the text sets him over no one by comparative or superlative wording, so birth order is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Gen.10.15a",
+   "ref": "Gen.9.18",
+   "note": "וְחָם הוּא אֲבִי כְנָעַן (9:18) / וּכְנַעַן יָלַד … אֵלֶּה בְנֵי־חָם (10:15, 10:20)",
+   "reason": "The note gave only an English paraphrase; it now quotes the wording both passages share (the names Kena'an and Cham in a father-son relation)."
+  },
+  {
+   "op": "set",
+   "id": "Gen.11.2a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the people of the one language (unnamed collective)",
+    "mediator": null
+   },
+   "reason": "The speakers are an unnamed group speaking together (וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ … וַיֹּאמְרוּ הָבָה נִבְנֶה־לָּנוּ); the schema's type collective fits group speech better than human."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.11.6a",
+   "ref": "Gen.1.26",
+   "reason": "The link rested on a shared grammatical feature, a divine first-person plural cohortative (נֵרְדָה / נַעֲשֶׂה); the passages share no word, and the reverse link Gen 1:26 to Gen 11:7 was removed on the same ground in the major pass."
+  },
+  {
+   "op": "set",
+   "id": "Gen.11.10a",
+   "field": "divergence",
+   "value": "SP adds the total years and 'and he died' to each entry in 11:10-26; LXX adds 'and he died' but not the totals (unverified).",
+   "reason": "The divergence credited the LXX with the added totals, which the audit reports it lacks; the statement now distinguishes SP from LXX and remains marked unverified, since no edition was checked."
+  },
+  {
+   "op": "retarget",
+   "id": "Gen.13.10a",
+   "ref": "Gen.19.24",
+   "new": "Gen.19.29",
+   "note": "שַׁחֵת יְהוָה אֶת־סְדֹם וְאֶת־עֲמֹרָה (13:10) / בְּשַׁחֵת אֱלֹהִים אֶת־עָרֵי הַכִּכָּר (19:29)",
+   "reason": "The quoted wording בְּשַׁחֵת אֱלֹהִים stands in Gen 19:29, not 19:24, which reads וַיהוָה הִמְטִיר; the link is moved to the verse that carries the shared infinitive שַׁחֵת."
+  },
+  {
+   "op": "set",
+   "id": "Gen.14.13a",
+   "field": "claim",
+   "value": "The narrator states that a fugitive told Abram the Hebrew, who lived by the oaks of Mamre the Amorite, brother of Eshcol and brother of Aner, who were Abram's covenant allies, that his kinsman was captured; Abram led out 318 trained men born in his house, pursued to Dan, attacked by night, pursued to Hobah north of Damascus, and recovered all the goods, Lot and his goods, the women and the people.",
+   "reason": "Gen 14:13 makes Mamre the brother of Eshcol and Aner (אֲחִי אֶשְׁכֹּל וַאֲחִי עָנֵר) and all of them Abram's covenant allies (וְהֵם בַּעֲלֵי בְרִית־אַבְרָם); the claim had Mamre allied with the other two and omitted the alliance with Abram."
+  },
+  {
+   "op": "rmlink",
+   "id": "Gen.14.21a",
+   "ref": "Deut.32.40",
+   "reason": "The two oaths share only the common noun יָדִי; the verbs differ (הֲרִימֹתִי in Gen 14:22, אֶשָּׂא in Deut 32:40) and the text draws no connection, so the 'formula' link rests on theme."
+  },
+  {
+   "op": "set",
+   "id": "Gen.16.4a",
+   "field": "flag",
+   "value": {
+    "reason": "The yod before the final kaf of וּבֵינֶיׄךָ (16:5) carries an extraordinary dot (puncta extraordinaria) in the Masoretic text."
+   },
+   "reason": "In the printed text the extraordinary dot stands on the yod before the final kaf (וּבֵינֶיׄךָ), not on the final letter as the flag stated."
+  },
+  {
+   "op": "set",
+   "id": "Gen.12.11a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Pharaoh",
+     "of": "Abram",
+     "ref": "Gen.12.18",
+     "note": "Pharaoh (a character) reproaches Abram for saying 'she is my sister' (לָמָה אָמַרְתָּ אֲחֹתִי הִוא); neither narrator nor God evaluates the speech here"
+    }
+   ],
+   "reason": "The evaluation's own note names Pharaoh as the one who reproaches Abram, so the evaluator is Pharaoh, not the text."
+  },
+  {
+   "op": "nochange",
+   "id": "Gen.12.11a",
+   "finding": "Gen.16.14 ENG has a stray opening quote mark ('Beer-lahai-roi).",
+   "reason": "The stray quotation mark is confirmed in the displayed English of Gen 16:14. The settext operation is confined to the deuterocanon, so the matrix thread must remove the mark from the Torah English display."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,131 @@
+{
+ "unit": "Job-03",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "Job.31.38a",
+   "ref": "Ps.72.20",
+   "reason": "Ps 72.20 shares no wording with Job 31.40 (תַּמּוּ דִּבְרֵי against כָּלּוּ תְפִלּוֹת); the similarity is structural only and the text draws no connection, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.32.2a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The note attributed the alternation of אֱלִיהוּא and אֱלִיהוּ to a 'Masoretic note' from memory. Both spellings stand in the Masoretic text itself (אֱלִיהוּא in 32.2, אֱלִיהוּ in 32.4 and 35.1), so this is not a divergence between witnesses and the unverified attribution is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.33.14a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading 'terrifies' for יַחְתֹּם (33.16) attributed to some versions is stated from recall and has not been checked against an edition."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "retype",
+   "id": "Job.34.1a",
+   "ref": "Job.12.11",
+   "type": "repetition",
+   "reason": "Elihu gives no quotation marker; the proverb of the ear testing words is repeated near-verbatim, which is a repetition, not a quotation."
+  },
+  {
+   "op": "set",
+   "id": "Job.36.13a",
+   "field": "claim",
+   "value": "Elihu states that the godless in heart lay up anger and do not cry for help when he binds them; their soul dies in youth and their life among the qedeshim (בַּקְּדֵשִׁים, sense disputed), while God delivers the afflicted through their affliction and opens their ear by oppression.",
+   "reason": "The claim stated as Elihu's assertion the contested rendering 'among the cult prostitutes'; the word is now reported as it stands, with its sense left to the ambiguity note."
+  },
+  {
+   "op": "set",
+   "id": "Job.36.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִי כָמֹהוּ מוֹרֶה is a rhetorical question of likeness with no comparative or superlative wording, and the note added 'God surpasses every teacher', an inference; the comparable 'who is like' wording at 34.7 and 40.9 is likewise not recorded as ranking."
+  },
+  {
+   "op": "set",
+   "id": "Job.37.21a",
+   "field": "claim",
+   "value": "Elihu states that men do not now see the light bright in the skies until the wind passes and clears them; that golden splendour comes from the north and awesome majesty is upon Eloah; that Shaddai, whom we cannot find, is great in power and justice and abundant in righteousness and does not oppress; therefore men fear him, and he does not regard any of the wise of heart.",
+   "reason": "37.22 says golden splendour comes from the north and majesty is upon Eloah, not that God comes from the north; the claim also narrowed כָּל־חַכְמֵי־לֵב ('any wise of heart') to 'the self-wise'."
+  },
+  {
+   "op": "set",
+   "id": "Job.38.12a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "לֶאֱחֹז בְּכַנְפוֹת הָאָרֶץ",
+     "gloss": "to take hold of the skirts of the earth",
+     "class": "purpose",
+     "who": "the one who commands the morning: in YHWH's rhetorical question, hypothetically Job"
+    }
+   ],
+   "reason": "In the rhetorical question הְמִיָּמֶיךָ צִוִּיתָ בֹּקֶר the one who commands the dawn is hypothetically Job, not YHWH."
+  },
+  {
+   "op": "set",
+   "id": "Job.40.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית דַּרְכֵי־אֵל ('first of the ways of El') is a sequence word with no comparative wording; the note 'ranking it among God's works' built a hierarchy the text does not state. The question of time or rank stays in the ambiguity note."
+  },
+  {
+   "op": "set",
+   "id": "Job.40.15a",
+   "field": "claim",
+   "value": "YHWH presents Behemoth, which he made along with Job, describing its strength in loins, belly, tail, sinews and bones, and states that it is the first of the ways of El and that its Maker brings near his sword.",
+   "reason": "הָעֹשׂוֹ יַגֵּשׁ חַרְבּוֹ says 'its Maker brings near his sword'; the claim had added 'only' ('approachable only by its Maker's sword')."
+  },
+  {
+   "op": "set",
+   "id": "Job.42.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "נִפְלָאוֹת מִמֶּנִּי",
+    "note": "Comparative min: things too wonderful for Job (נִפְלָאוֹת מִמֶּנִּי), beyond his understanding."
+   },
+   "reason": "The priority's heb 'הִגַּדְתִּי וְלֹא' did not contain the ranked words; it now quotes נִפְלָאוֹת מִמֶּנִּי, which the note describes."
+  },
+  {
+   "op": "set",
+   "id": "Job.42.1a",
+   "field": "claim",
+   "value": "Job answers YHWH that he knows YHWH can do everything and no purpose of his can be thwarted, admits he declared what he did not understand, things too wonderful for him, says he had heard of YHWH by the hearing of the ear but now his eye has seen him, and therefore rejects (the object is not stated) and repents on dust and ashes.",
+   "reason": "The claim's 'retracts' resolved the objectless אֶמְאַס, which the ambiguity field leaves open."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.42.10a",
+   "finding": "metaCandidate 'patriarchal-era exchange' imports a dating the text does not give.",
+   "reason": "The finding is correct, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread for removal of the phrase 'patriarchal-era exchange'."
+  },
+  {
+   "op": "set",
+   "id": "Job.42.12a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held a morphological remark (שִׁבְעָנָה is an unusual form), which is not a textual divergence between witnesses."
+  },
+  {
+   "op": "set",
+   "id": "Job.42.16a",
+   "field": "flag",
+   "value": {
+    "reason": "The longer LXX ending of Job 42.17 is stated from recall and has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.37.11",
+   "finding": "The English reads 'moister' for 'moisture'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, JOB 37:11); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  }
+ ],
+ "unitemised": []
+}

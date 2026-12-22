@@ -1,0 +1,35 @@
+{
+ "book": "1Pet",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Missing major witnesses: Polycarp, To the Philippians (1.3; 2.1; 8.1, close parallels), with Eusebius EH 4.14.9 stating explicitly that Polycarp used 'testimonies from the first Epistle of Peter'; Irenaeus, Against Heresies 4.9.2, 4.16.5 and 5.7.2, which quote it as Peter's; Clement of Alexandria and Tertullian (Scorpiace 12). The record's attribution chain jumps from Papias to Origen.",
+   "evidence": "witnesses[]; unresolved[1].",
+   "proposed_fix": "Add these witnesses with links; cite Polycarp and Irenaeus in author.detail and composition_date.detail."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written.positions[1]; timeline.read.positions[1]",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: the pseudonymous position (70..None) is open although witness W0 records Papias' use (early second century), and composition_date.detail itself calls Papias 'a terminus'. The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[0].tiers",
+   "problem": "Peter's death 'under Nero' (upper bound 68) is tiered '1, 4 (tradition)' but no tier-4 source for it appears in the record (unresolved[0]).",
+   "evidence": "witnesses[].",
+   "proposed_fix": "Add 1 Clement 5 and EH 2.25 (Dionysius of Corinth, Gaius) or mark the bound 'unverified'."
+  },
+  {
+   "severity": "minor",
+   "field": "conflicts[2]",
+   "problem": "'The Eastern witnesses accept it' does not name the witnesses.",
+   "evidence": "conflicts[2].",
+   "proposed_fix": "Name them (Papias, Origen, Eusebius)."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

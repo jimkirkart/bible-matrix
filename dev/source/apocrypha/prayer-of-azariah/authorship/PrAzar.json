@@ -1,0 +1,670 @@
+{
+ "book": "PrAzar",
+ "name": "Prayer of Azariah and the Song of the Three Jews (Greek Daniel 3:24-90)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "PrAzar 1-2 (Greek Dan 3:24-25; project PrAzar 3.24-3.25)",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Azariah+1%3A1&version=NRSVUE",
+   "states": "The three walked in the flame praising God; Azariah stood and prayed aloud in the fire.",
+   "bearing": "Places the composition inside the Daniel 3 narrative; it names its speakers (Azariah; then the three) but no writer."
+  },
+  {
+   "ref": "PrAzar 3-22 (Greek Dan 3:26-45; project PrAzar 3.26-3.45)",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Azariah+1%3A15&version=NRSVUE",
+   "states": "Azariah's prayer confesses Israel's sin and says (v. 15; project PrAzar 3.38 = KJV Song of the Three v. 15): 'Neither is there at this time prince, or prophet, or leader, or burnt offering, or sacrifice, or oblation, or incense, or place to sacrifice before thee, and to find mercy' (project English text; Greek καὶ οὐκ ἔστιν ἐν τῷ καιρῷ τούτῳ ἄρχων καὶ προφήτης καὶ ἡγούμενος ...).",
+   "bearing": "Describes a situation without temple worship; scholarship uses this for dating (inference)."
+  },
+  {
+   "ref": "PrAzar 23-27 (Greek Dan 3:46-50; project PrAzar 3.46-3.50)",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Azariah+1%3A23&version=NRSVUE",
+   "states": "Prose: the furnace heated, the angel of the Lord came down and drove out the flame.",
+   "bearing": "Narrative link adding an angelic deliverer."
+  },
+  {
+   "ref": "PrAzar 28-68 (Greek Dan 3:51-90; project PrAzar 3.51-3.90)",
+   "link": "https://www.biblegateway.com/passage/?search=Prayer+of+Azariah+1%3A28&version=NRSVUE",
+   "states": "The Song of the Three: a litany calling all creation to bless the Lord; v. 66 (Dan 3:88) names 'Hananiah, Azariah and Mishael'.",
+   "bearing": "Liturgical hymn; names its singers."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Dan 3:23-24 (Hebrew-Aramaic text)",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+3%3A23&version=NASB",
+   "states": "The three fell bound into the furnace; then Nebuchadnezzar rose in haste.",
+   "bearing": "The Masoretic text has no prayer or song between these verses (Origen, Letter to Africanus 2, says the same of the Hebrew of his day)."
+  },
+  {
+   "ref": "1 Macc 2:59-60",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+2%3A59&version=NRSVUE",
+   "states": "Mattathias: Hananiah, Azariah and Mishael believed and were saved from the flame; Daniel was delivered from the lions.",
+   "bearing": "Attests the furnace episode in the 2nd century BC (setting of 1 Maccabees); does not cite the prayer or song."
+  },
+  {
+   "ref": "4 Macc 16:21; 18:12",
+   "link": "https://www.biblegateway.com/passage/?search=4+Maccabees+16%3A21&version=NRSVUE",
+   "states": "Ananias, Azarias and Misael hurled into the fiery furnace endured through God; the father 'informed you of Ananias, Azarias, and Misael in the fire'.",
+   "bearing": "Attests the episode; does not cite the additions."
+  },
+  {
+   "ref": "Heb 11:34",
+   "link": "https://www.biblegateway.com/passage/?search=Hebrews+11%3A34&version=NASB",
+   "states": "'quenched the power of fire'.",
+   "bearing": "Probable reference to the furnace episode (inference); no citation of the additions."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Antiquities 10.186-281 (Daniel narrative)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's lexundria host (j_aj/<book>.<section>) should be used to verify.",
+   "direct_or_inference": "Argument from silence; Inference until verified",
+   "link": "https://lexundria.com/j_aj/10.214/wst",
+   "verified": "fetched; project-verified Antiquities host, sections 10.213 and 10.214 opened",
+   "note": "Pass 2: verify at lexundria.com/j_aj/10.213/wst (the furnace episode), the project-verified Antiquities host."
+  },
+  {
+   "witness": "Origen, Letter to Africanus 2",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, the prayer and song of 'Ananias, and Azarias, and Misael' being in the Greek copies.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface to Daniel",
+   "tier": 5,
+   "date": "c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)",
+   "states": "The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. He reports a Jewish teacher's mockery of Susanna's Greek tree-puns and answers with Latin puns; much of Daniel is in Chaldee (Aramaic).",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Hippolytus, Commentary on Daniel (book 2, on the furnace)",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "The surviving Scholia on Daniel (ANF V) comment on the furnace narrative in the Greek numbering, including verse 47 of the Greek chapter, where the flame 'was driven from within by the angel' and those within 'were besprinkled with a (cooling) dew by the angel'; the ANF note says the numbering follows the Greek, which includes the 'song of the three holy children'. Azariah's prayer itself is not discussed in this selection; assignment to book 2 not shown.",
+   "direct_or_inference": "Not established",
+   "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.iii.html",
+   "verified": "fetched; ANF V, Hippolytus, Scholia on Daniel, at CCEL",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Papyrus 967 (Old Greek Daniel)",
+   "tier": 2,
+   "date": "late 2nd or early 3rd century AD by common dating (not verified)",
+   "states": "The only pre-Hexaplaric manuscript of Old Greek Daniel; it contains Old Greek Daniel chapters 1-12 'with the additions', and so preserves the furnace additions in chapter 3 (Davis Bledsoe 2015, who dates it to around the late second century AD).",
+   "direct_or_inference": "Not established",
+   "link": "https://epub.ub.uni-muenchen.de/58706/1/Bledsoe_Relationship.pdf",
+   "verified": "fetched; reference article: A. M. Davis Bledsoe, 'The Relationship of the Different Editions of Daniel: A History of Scholarship', Currents in Biblical Research 13.2 (2015) 175-190 (repository PDF)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Qumran Daniel manuscripts (DJD 16; 1QDan, 4QDan a-e, 6QDan)",
+   "tier": 2,
+   "date": "2nd century BC to 1st century AD (not verified)",
+   "states": "The Cave 4 copies 4QDan a-e (4Q112-116) are listed with their contents in MT verse ranges; 4QDan-d (4Q115) preserves Dan 3:23-25, the point at which the Greek inserts the Prayer and Song, but the list does not state whether the additions are absent.",
+   "direct_or_inference": "Not established (negative evidence if verified)",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+   "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The prayer and song are additions to Daniel, probably composed in Hebrew or Aramaic and possibly existing independently before insertion; the prayer's lament over the lack of temple worship is often linked to the Antiochene crisis (167-164 BC); the additions are present in both the Old Greek and Theodotion.",
+   "holders": "C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "basis": "Hebraisms; liturgical form; the narrative seam at Dan 3:23-24; PrAzar 15.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "conflicts": [
+  "The Hebrew-Aramaic Daniel (and, according to the analyst's prior knowledge, the Qumran Daniel manuscripts) lacks the prayer and song; the Greek versions (Old Greek and Theodotion) contain them. Origen and Jerome both record the difference. Not harmonized.",
+  "Within the story the speakers are Azariah and the three in Nebuchadnezzar's furnace; PrAzar 15 describes a time with no prophet and no place of offering, which scholarship links to the 2nd century BC. Recorded.",
+  "Athanasius and Carthage name 'Daniel' without specifying whether the additions are included."
+ ],
+ "author": {
+  "summary": "Not named. Speakers named within the story: Azariah (prayer) and the three (song).",
+  "detail": "The text attributes the prayer to Azariah and the song to the three young men in the furnace; it does not name a writer, nor say who inserted the passages into Daniel. Origen and Jerome report that the passages were absent from the Hebrew. Scholarship regards them as anonymous Jewish compositions later inserted into Greek Daniel (prior knowledge, unverified)."
+ },
+ "composition_date": {
+  "summary": "Not stated. Scholarship: 2nd c. BC (prayer often linked to 167-164 BC). Latest attestation: Origen (c. AD 240) in Greek Daniel.",
+  "detail": "No date is given. The setting is Nebuchadnezzar's reign. Scholarship dates the compositions to the second century BC, linking PrAzar 15 to the Antiochene suppression of temple worship (prior knowledge). The Greek versions of Daniel contain them; the dates of the Old Greek and of Theodotion's Daniel were not verified in Pass 1. Origen (c. 240) attests them in the churches' Greek copies."
+ },
+ "original_audience": {
+  "summary": "Not named. Within the story the prayer and song are addressed to God, before the furnace witnesses; actual first readers not established.",
+  "detail": "The prayer is addressed to God; the song summons all creation, Israel, priests and servants of the Lord to bless him (vv. 35-66). No human addressee or first readership is named. Scholarship infers Jewish communities who used the texts liturgically before or after their insertion into Greek Daniel (inference).",
+  "basis": "direct for address to God (PrAzar 3, 35); readership inference"
+ },
+ "purpose_then": {
+  "summary": "Within the text: confession and petition for deliverance (vv. 3-22) and praise for deliverance (vv. 28-68).",
+  "detail": "The prayer confesses that God's judgments are just and asks him to deliver 'for thy name's sake' (vv. 11, 20). The song calls all creation to praise God and ends with thanks for rescue from the furnace (v. 66). In Greek Daniel the passages supply the piety and the means of rescue (the angel) that the Aramaic narrative leaves implicit."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites these passages. The episode itself is recalled (1 Macc 2:59; 4 Macc 16:21, 18:12; Heb 11:34).",
+  "detail": "Other books recall the furnace episode but not the prayer or song. Their position within Daniel 3 is attested only in the Greek manuscripts and in reception (Origen, Jerome)."
+ },
+ "certainty": [
+  {
+   "claim": "Absent from the Hebrew-Aramaic Daniel; present in the Greek versions.",
+   "tiers": "scripture, early Christian writers to c. AD 300, early versions and Jewish tradition",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Author identity.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "Composed in the 2nd c. BC.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  },
+  {
+   "claim": "Original language Hebrew or Aramaic.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify that no Qumran Daniel manuscript contains the additions (DJD 16; 1QDan, 4QDan a-e, 6QDan).",
+  "Verify the dates of the Old Greek Daniel and of Theodotion's version, and whether 'Theodotion' Daniel antedates Theodotion (proto-Theodotion readings in the NT).",
+  "Verify the Antiochene dating attributed to scholarship.",
+  "Verify Josephus' silence in Antiquities 10.",
+  "Verify Bible Gateway NRSVUE book name 'Prayer of Azariah' and verse numbering.",
+  "Verify Hippolytus' Commentary on Daniel (c. AD 204) and Papyrus 967 (date and contents). If either is confirmed, close the written lane's upper bound with the earlier of the two instead of Origen (c. 240)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -605,
+   "to": -562,
+   "basis": "Setting named by the text: the furnace episode under Nebuchadnezzar (Dan 3); the text gives no year. Envelope of Nebuchadnezzar II's reign on the conventional chronology.",
+   "positions": [
+    {
+     "label": "Nebuchadnezzar's reign (Dan 3; years conventional)",
+     "from": -605,
+     "to": -562,
+     "tiers": "scripture (years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 240,
+   "basis": "Not stated. Positions: scholarly dating and the earliest verified attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "scholarship: 2nd c. BC, prayer linked to 167-164 BC (Moore; Collins; prior knowledge, unverified)",
+     "from": -200,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest verified attestation, Origen, Letter to Africanus 2, c. AD 240 (no lower bound)",
+     "from": null,
+     "to": 240,
+     "tiers": "early Christian writers to c. AD 300"
+    }
+   ]
+  },
+  "read": {
+   "from": -200,
+   "to": -100,
+   "basis": "No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date)",
+     "from": -200,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 240,
+   "witness": "Origen, Letter to Africanus 2"
+  }
+ },
+ "books_json": {
+  "author": "Not named; prayer and song attributed within the text to Azariah and the three in the furnace",
+  "certainty": "Author unknown; absent from Hebrew Daniel; 2nd c. BC by inference",
+  "basis": "Greek Dan 3:24-90 (OG and Theodotion), absent from MT Dan 3:23-24; Origen to Africanus 2; Jerome's preface to Daniel (obelus); episode recalled in 1 Macc 2:59, 4 Macc 16:21; PrAzar 15 (no prophet, no place of offering).",
+  "audience": "Addressed to God within the story; first human readership not named (Jewish users of Greek Daniel by inference)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.214/wst",
+    "verified": "fetched; project-verified Antiquities host, sections 10.213 and 10.214 opened"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (book 2, on the furnace) (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. The surviving Scholia on Daniel (ANF V) comment on the furnace narrative in the Greek numbering, including verse 47 of the Greek chapter, where the flame 'was driven from within by the angel' and those within 'were besprinkled with a (cooling) dew by the … Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.iii.html",
+    "verified": "fetched; ANF V, Hippolytus, Scholia on Daniel, at CCEL"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. The only pre-Hexaplaric manuscript of Old Greek Daniel; it contains Old Greek Daniel chapters 1-12 'with the additions', and so preserves the furnace additions in chapter 3 (Davis Bledsoe 2015, who dates it to around the late second century AD). Evidence: Not established.",
+    "link": "https://epub.ub.uni-muenchen.de/58706/1/Bledsoe_Relationship.pdf",
+    "verified": "fetched; reference article: A. M. Davis Bledsoe, 'The Relationship of the Different Editions of Daniel: A History of Scholarship', Currents in Biblical Research 13.2 (2015) 175-190 (repository PDF)"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran Daniel manuscripts (DJD 16; 1QDan, 4QDan a-e, 6QDan) (2nd century BC to 1st century AD (not verified)). Source type: material evidence. The Cave 4 copies 4QDan a-e (4Q112-116) are listed with their contents in MT verse ranges; 4QDan-d (4Q115) preserves Dan 3:23-25, the point at which the Greek inserts the Prayer and Song, but the list does not state whether the additions are absent. Evidence: Not established (negative evidence if verified).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: The prayer and song are additions to Daniel, probably composed in Hebrew or Aramaic and possibly existing independently before insertion; the prayer's lament over the lack of temple worship is often … Held by: C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the …. Basis: Hebraisms; liturgical form; the narrative seam at Dan 3:23-24; PrAzar 15.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in the Greek versions.: confidence High; Direct; supported by scripture, early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Composed in the 2nd c. BC.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Original language Hebrew or Aramaic.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: the furnace episode under Nebuchadnezzar (Dan 3); the text gives no year. Envelope of Nebuchadnezzar II's reign on the conventional chronology. Positions: Nebuchadnezzar's reign (Dan 3; years conventional) (605–562 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Positions: scholarly dating and the earliest verified attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarship: 2nd c. BC, prayer linked to 167-164 BC (Moore; Collins; prior knowledge, unverified) (200–100 BC; modern critical scholarship); upper bound: earliest verified attestation, Origen, Letter to Africanus 2, c. AD 240 (no lower bound) (by AD 240 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for address to God (PrAzar 3, 35); readership inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 605–562 BC. Written: by AD 240 (earlier limit not established). First received: 200–100 BC."
+ },
+ "sources": [
+  {
+   "title": "Origen, Letter to Africanus 2",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to Daniel",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "internal_testimony[0-3].ref; internal_testimony[1].states; unresolved[2]",
+   "change": "Quoted PrAzar 15 from the project text (key 3.38); removed the false statement that the project text lacks the verses; added project keys to every internal reference; removed the wording item from unresolved.",
+   "reason": "The project text contains the whole of the additions under Greek Daniel keys 3.24-3.90."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Hippolytus, Papyrus 967 and the Qumran Daniel manuscripts as unverified entries; the latest-possible bound stays at Origen (verified) until they are confirmed.",
+   "reason": "Earlier witnesses than Origen are reported; their content rests on the auditor's memory and was not verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[0].note",
+   "change": "Recorded the Pass 2 check location for Josephus' silence.",
+   "reason": "Reported from prior knowledge without a link; not load-bearing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3c, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lower bound set to null; Origen labelled as the upper bound by earliest attestation; Origen removed from the read lane and recorded under timeline.attested; holders named.",
+   "reason": "A one-sided figure may not serve as the other bound; attestation is not reception."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (7 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[4].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4\"",
+   "reason": "The list confirms the Cave 4 Daniel copies and their contents, but does not itself state that they lack the Prayer and Song; that negative claim still needs the DJD edition."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page\"",
+   "reason": "The list confirms the Cave 4 Daniel copies and their contents, but does not itself state that they lack the Prayer and Song; that negative claim still needs the DJD edition."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].states",
+   "change": "\"Reported (by the analyst in Pass 1 and by the auditor) to lack the prayer and song. Not verified in this pass.\" -> \"The Cave 4 copies 4QDan a-e (4Q112-116) are listed with their contents in MT verse ranges; 4QDan-d (4Q115) preserves Dan 3:23-25, the point at which the Greek inserts the Prayer and Song, but the list does not state whether the additions are absent.\"",
+   "reason": "The list gives 4QDan-d as 'Daniel 3:8-10?, 23-25; 4:5-9, 12-16; 7:15-23', Herodian, and does not discuss the Greek additions."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].link",
+   "change": "null -> \"https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.iii.html\"",
+   "reason": "Hippolytus' Scholia on Daniel comment on the furnace addition (the angel and the dew, Greek 3:47), confirming use of the Greek form, though the prayer itself is not discussed in the ANF selection."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].verified",
+   "change": "\"none\" -> \"fetched; ANF V, Hippolytus, Scholia on Daniel, at CCEL\"",
+   "reason": "Hippolytus' Scholia on Daniel comment on the furnace addition (the angel and the dew, Greek 3:47), confirming use of the Greek form, though the prayer itself is not discussed in the ANF selection."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[5].states",
+   "change": "\"Reported by the auditor to comment on the furnace additions. Not verified in this pass; no link established.\" -> \"The surviving Scholia on Daniel (ANF V) comment on the furnace narrative in the Greek numbering, including verse 47 of the Greek chapter, where the flame 'was driven from within by the angel' and those within 'were besprinkled with a (cooling) dew by the angel'; the ANF note says the numbering follows the Greek, which includes the 'song of the three holy children'. Azariah's prayer itself is not discussed in this selection; assignment to book 2 not shown.\"",
+   "reason": "The page is headed 'Scholia on Daniel' and contains these comments; it does not name Azariah."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].link",
+   "change": "null -> \"https://lexundria.com/j_aj/10.214/wst\"",
+   "reason": "Ant. 10.213-214 narrates the golden image and states only that Daniel's kinsmen were \"cast immediately into the fire, but were saved by Divine Providence\", with no prayer or song in the fire; the absence of Susanna and Bel elsewhere in 10.186-281 was not separately checked in this round."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].verified",
+   "change": "\"none: not opened in Pass 1\" -> \"fetched; project-verified Antiquities host, sections 10.213 and 10.214 opened\"",
+   "reason": "Ant. 10.213-214 narrates the golden image and states only that Daniel's kinsmen were \"cast immediately into the fire, but were saved by Divine Providence\", with no prayer or song in the fire; the absence of Susanna and Bel elsewhere in 10.186-281 was not separately checked in this round."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://epub.ub.uni-muenchen.de/58706/1/Bledsoe_Relationship.pdf\"",
+   "reason": "A peer-reviewed survey article confirms that Papyrus 967 contains Old Greek Daniel 1-12 with the additions; it does not cite Dan 3:24-90 by verse."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; reference article: A. M. Davis Bledsoe, 'The Relationship of the Different Editions of Daniel: A History of Scholarship', Currents in Biblical Research 13.2 (2015) 175-190 (repository PDF)\"",
+   "reason": "A peer-reviewed survey article confirms that Papyrus 967 contains Old Greek Daniel 1-12 with the additions; it does not cite Dan 3:24-90 by verse."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].states",
+   "change": "\"Reported by the auditor to contain the furnace additions. Not verified in this pass; no link established.\" -> \"The only pre-Hexaplaric manuscript of Old Greek Daniel; it contains Old Greek Daniel chapters 1-12 'with the additions', and so preserves the furnace additions in chapter 3 (Davis Bledsoe 2015, who dates it to around the late second century AD).\"",
+   "reason": "The article states that P967 'contains material from the OG edition of Daniel chs. 1-12 with the additions', calls it 'the first—and only—pre-Hexaplaric manuscript of OG Daniel', and dates it 'around the late second century ce'; it does not name Dan 3:24-90 separately, and Wikipedia (fetched in round 4) gives the 3rd century, so the date field may read 'late 2nd to 3rd century AD (dating varies)'."
+  }
+ ],
+ "display": {
+  "author": "Not named. Speakers named within the story: Azariah (prayer) and the three (song).",
+  "audience": "Not named. Within the story the prayer and song are addressed to God, before the furnace witnesses; actual first readers not established.",
+  "purpose": "Within the text: confession and petition for deliverance (vv. 3-22) and praise for deliverance (vv. 28-68).",
+  "function": "The canon gives no explicit indication; no canonical book cites these passages. The episode itself is recalled (1 Macc 2:59; 4 Macc 16:21, 18:12; Heb 11:34).",
+  "dates": "Events: 605–562 BC. Written: by AD 240 (earlier limit not established). First received: 200–100 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.214/wst",
+    "verified": "fetched; project-verified Antiquities host, sections 10.213 and 10.214 opened"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (book 2, on the furnace) (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. The surviving Scholia on Daniel (ANF V) comment on the furnace narrative in the Greek numbering, including verse 47 of the Greek chapter, where the flame 'was driven from within by the angel' and those within 'were besprinkled with a (cooling) dew by the … Evidence: Not established.",
+    "link": "https://ccel.org/ccel/schaff/anf05.iii.iv.i.x.iii.html",
+    "verified": "fetched; ANF V, Hippolytus, Scholia on Daniel, at CCEL"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. The only pre-Hexaplaric manuscript of Old Greek Daniel; it contains Old Greek Daniel chapters 1-12 'with the additions', and so preserves the furnace additions in chapter 3 (Davis Bledsoe 2015, who dates it to around the late second century AD). Evidence: Not established.",
+    "link": "https://epub.ub.uni-muenchen.de/58706/1/Bledsoe_Relationship.pdf",
+    "verified": "fetched; reference article: A. M. Davis Bledsoe, 'The Relationship of the Different Editions of Daniel: A History of Scholarship', Currents in Biblical Research 13.2 (2015) 175-190 (repository PDF)"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran Daniel manuscripts (DJD 16; 1QDan, 4QDan a-e, 6QDan) (2nd century BC to 1st century AD (not verified)). Source type: material evidence. The Cave 4 copies 4QDan a-e (4Q112-116) are listed with their contents in MT verse ranges; 4QDan-d (4Q115) preserves Dan 3:23-25, the point at which the Greek inserts the Prayer and Song, but the list does not state whether the additions are absent. Evidence: Not established (negative evidence if verified).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates; 1QDan and 6QDan not covered by this page"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: The prayer and song are additions to Daniel, probably composed in Hebrew or Aramaic and possibly existing independently before insertion; the prayer's lament over the lack of temple worship is often … Held by: C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the …. Basis: Hebraisms; liturgical form; the narrative seam at Dan 3:23-24; PrAzar 15.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in the Greek versions.: confidence High; Direct; supported by scripture, early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Composed in the 2nd c. BC.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Original language Hebrew or Aramaic.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text: the furnace episode under Nebuchadnezzar (Dan 3); the text gives no year. Envelope of Nebuchadnezzar II's reign on the conventional chronology. Positions: Nebuchadnezzar's reign (Dan 3; years conventional) (605–562 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Positions: scholarly dating and the earliest verified attestation as an upper bound; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarship: 2nd c. BC, prayer linked to 167-164 BC (Moore; Collins; prior knowledge, unverified) (200–100 BC; modern critical scholarship); upper bound: earliest verified attestation, Origen, Letter to Africanus 2, c. AD 240 (no lower bound) (by AD 240 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct for address to God (PrAzar 3, 35); readership inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

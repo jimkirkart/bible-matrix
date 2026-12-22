@@ -1,0 +1,164 @@
+[
+ {
+  "unit": "S055",
+  "entry": "Acts.9.26a",
+  "finding": "Acts.9.28-29 (ENG): the ASV places 'preaching boldly in the name of the Lord' at the start of 9:29, whereas SBLGNT has it in 9:28.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S056",
+  "entry": "Acts.13.16a",
+  "finding": "Acts.13.19-20 (ENG): the ASV ends 13:19 with 'for about four hundred and fifty years', which SBLGNT has in 13:20.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S057",
+  "entry": "Acts.13.38a",
+  "finding": "Acts.13.38-39 (ENG): the ASV moves 'from all things, from which ye could not be justified by the law of Moses' into 13:39, whereas SBLGNT has it in 13:38.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S058",
+  "entry": "Acts.15.15a",
+  "finding": "Acts.15.17-18 (ENG): ASV verse boundary differs; ENG 15.17 lacks 'saith the Lord, who maketh these things', which ENG 15.18 carries.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S059",
+  "entry": "Acts.21.4a",
+  "finding": "Acts.21.5-6 (ENG): ENG 21.5 includes 'and bade each other farewell', which ORIG places at 21.6.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S060",
+  "entry": "Bel.1.23a",
+  "finding": "Bel.1.24 ENG adds 'Wilt thou also say that this is of brass? lo, he liveth…', absent from Swete's Theodotion.",
+  "referral": "The English is the KJV's own wording, translated from a different base text; it is not a typing slip, so settext does not apply, and no entry builds on it. The difference is referred to the display layer."
+ },
+ {
+  "unit": "S061",
+  "entry": "Bel.1.10a",
+  "finding": "Bel.1.3-29 OCR slips in ORIG (ἣν, ᾦ, εἶπ εν, ἐὸν, ἤσαν, οἰ, ψευδόμένος, θὑραν, ὤρθρίσεν, δι ὅν, οὺ, ΙΙαράδος, ἴδεν).",
+  "referral": "These are defects of the digital source text, mostly flagged in the entries, and no entry builds on a misread word; excerpts must reproduce the file as printed."
+ },
+ {
+  "unit": "S062",
+  "entry": "Dan.6.1a",
+  "finding": "metaCandidate asserts as fact that no extra-biblical 'Darius the Mede' is attested.",
+  "referral": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+ },
+ {
+  "unit": "S063",
+  "entry": "Dan.3.15",
+  "finding": "The English reads 'which I have made,well' without a space.",
+  "referral": "The matrix display line reads 'which I have made, well;' with the space, as the JPS source text does (matrix/src/jps.tsv, DAN 3:15); the finding does not match the data."
+ },
+ {
+  "unit": "S064",
+  "entry": "Dan.7.26",
+  "finding": "The English reads 'to be destroy unto the end' and 'his dominions'.",
+  "referral": "The wording stands in the JPS source text (matrix/src/jps.tsv, DAN 7:26); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S065",
+  "entry": "Dan.12.8",
+  "finding": "The English gives 'O my Lord' (capitalised) for אֲדֹנִי addressed to the man in linen.",
+  "referral": "The capitalisation stands in the JPS source text (matrix/src/jps.tsv, DAN 12:8); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S066",
+  "entry": "Dan.11.40a",
+  "finding": "metaCandidate states as fact, from memory, that the campaign is unattested.",
+  "referral": "The finding is correct in substance, but metaCandidate is outside the fields a correction op may set; it is referred to the matrix thread to mark the statement unverified."
+ },
+ {
+  "unit": "S067",
+  "entry": "Deut.4.35a",
+  "finding": "Deut.4.35 (ENG): 'that thou mightiest know' for JPS 'mightest'.",
+  "referral": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 4:35 is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S068",
+  "entry": "Deut.5.12a",
+  "finding": "Deut.5.15 (ENG): 'thou was a servant' for JPS 'thou wast'.",
+  "referral": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 5:15 is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S069",
+  "entry": "Deut.6.10a",
+  "finding": "Deut.6.11 (ENG): 'which thou the didst not hew' (stray 'the').",
+  "referral": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 6:11 is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S070",
+  "entry": "Deut.12.8a",
+  "finding": "Deut.12.9 (ENG): 'LORD your God giveth thee' where ORIG has אֱלֹהֶיךָ ('thy God').",
+  "referral": "ORIG reads אֱלֹהֶיךָ (singular 'thy'), so the English 'your God' does not match it; whether the printed JPS edition reads 'thy' could not be checked here, and the settext operation is in any case restricted to the deuterocanon. Left for the matrix thread to verify at source."
+ },
+ {
+  "unit": "S071",
+  "entry": "Deut.16.3a",
+  "finding": "Deut.16.4 (ENG): 'in all they borders' for 'thy borders'.",
+  "referral": "The finding is correct as to the digital English line for Deut 16:4, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S072",
+  "entry": "Deut.16.9a",
+  "finding": "Deut.16.11 (ENG): 'within they gates' for 'thy gates'.",
+  "referral": "The finding is correct as to the digital English line for Deut 16:11, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S073",
+  "entry": "Deut.17.8a",
+  "finding": "Deut.17.9 (ENG): 'thou shall come' for 'thou shalt come'.",
+  "referral": "The finding is correct as to the digital English line for Deut 17:9, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S074",
+  "entry": "Deut.19.1a",
+  "finding": "Deut.19.2 (ENG): 'the LORD thy GOD' with GOD in capitals.",
+  "referral": "The finding is correct as to the digital English line for Deut 19:2, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S075",
+  "entry": "Deut.19.15a",
+  "finding": "Deut.19.15 (ENG): 'shall a matter be establishment' for 'established', with final punctuation missing.",
+  "referral": "The finding is correct as to the digital English line for Deut 19:15, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S076",
+  "entry": "Deut.28.30a",
+  "finding": "Deut.28.33 (ENG): 'crushed away:' for JPS 'crushed alway'.",
+  "referral": "The finding is correct as to the digital English line for Deut 28:33, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S077",
+  "entry": "Deut.28.68a",
+  "finding": "Deut.28.68 (ENG): 'for bondmen and for bondwoman' for JPS 'bondwomen'.",
+  "referral": "The finding is correct as to the digital English line for Deut 28:68, but the settext operation is restricted to the deuterocanon; the slip is left for the matrix thread to correct at source."
+ },
+ {
+  "unit": "S078",
+  "entry": "Eccl.1.1",
+  "finding": "The English reads 'THE WORDS OF the Koheleth' with an article.",
+  "referral": "The wording stands in the JPS source text (matrix/src/jps.tsv, ECC 1:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S079",
+  "entry": "Eccl.11.8",
+  "finding": "The English has a lower-case sentence start 'all that cometh is vanity'.",
+  "referral": "The matrix display line reads 'All that cometh is vanity.' with a capital, as the JPS source text does (matrix/src/jps.tsv, ECC 11:8); the finding does not match the data."
+ },
+ {
+  "unit": "S080",
+  "entry": "EpJer.1.3a",
+  "finding": "EpJer.1.4-1.5, 1.25-1.26, 1.46-1.47, 1.53-1.54, 1.55-1.56 (ENG): clauses of one Greek verse are shown with the neighbouring English line.",
+  "referral": "The English column follows the verse division of the KJV (Baruch 6), which places these clauses at the neighbouring verse; this is not a typing slip, so settext (confined to printed wording) does not apply, and the entries render the Greek. The clause placement is referred to the display layer."
+ },
+ {
+  "unit": "S081",
+  "entry": "EpJer.1.33a",
+  "finding": "Pervasive OCR defects in the Swete text (e.g. 'ἁχόησομένους' 1.0, 'Μνθρωπον τυφλὸυ' 1.36, 'ζώστε' 1.58, 'χ ό τε' 1.62, 'φελῆσαι' 1.67).",
+  "referral": "These are defects of the digital source text, flagged by the entries and built upon by none; excerpts must reproduce the file as printed, so no entry field needs correction."
+ }
+]

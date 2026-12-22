@@ -1,0 +1,124 @@
+{
+ "unit": "Ps-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ps.16.1b",
+   "field": "divergence",
+   "value": "MT אָמַרְתְּ is pointed as second person feminine singular ('you said'); the versions are reported to read the first person ('I said'); unverified.",
+   "reason": "WLC carries no qere at 16.2, so calling אָמַרְתְּ a 'Ketiv' was inaccurate; the difference is between the MT form and a reported versional reading."
+  },
+  {
+   "op": "set",
+   "id": "Ps.16.1b",
+   "field": "claim",
+   "value": "The psalmist asks God to keep him because he has taken refuge in him; the words 'You are my Lord; my good is not beyond you' are spoken to YHWH, introduced by אָמַרְתְּ ('you said', second feminine singular, the addressee unnamed; the first person 'I said' is a reported versional reading).",
+   "reason": "The gloss ('You said') and the old claim ('declares to YHWH', first person) resolved the person of אָמַרְתְּ differently without saying so."
+  },
+  {
+   "op": "set",
+   "id": "Ps.16.3a",
+   "field": "claim",
+   "value": "The psalmist states his delight is in the holy ones in the land, and that the sorrows of those who hasten after another (אַחֵר מָהָרוּ, the referent unnamed) multiply; he refuses to pour their blood libations or to take their names on his lips.",
+   "reason": "The text has only אַחֵר מָהָרוּ; 'another god' supplied a referent that the entry's own ambiguity note leaves open."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.16.5a",
+   "ref": "Num.18.20",
+   "note": "Num 18.20 אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ, said by YHWH to Aaron; Ps 16.5-6 מְנָת־חֶלְקִי … נַחֲלָת (shared nouns חֵלֶק and נַחֲלָה)",
+   "reason": "Num 18.20 is spoken to Aaron, not to 'the Levites'; the shared nouns are real, and the note now quotes both passages and names the addressee correctly."
+  },
+  {
+   "op": "set",
+   "id": "Ps.18.12a",
+   "field": "claim",
+   "value": "David states that YHWH, hidden in dark clouds, thundered with hail and fire, sent out his arrows and scattered them and routed them with lightning, and laid bare the channels of water and the foundations of the world by his rebuke.",
+   "reason": "Ps 18.16 has אֲפִיקֵי מַיִם, 'channels of water'; 'sea' belongs to 2Sam 22.16. The suffix of וַיְפִיצֵם has no stated referent, so 'the enemy' is no longer supplied."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.18.47a",
+   "ref": "2Sam.7.12",
+   "note": "2Sam 7.12 וַהֲקִימֹתִי אֶת־זַרְעֲךָ אַחֲרֶיךָ; Ps 18.51 לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם (shared noun זֶרַע for David's line)",
+   "reason": "עַד־עוֹלָם stands in 2Sam 7.13 and 7.16, not 7.12; the note now quotes only the wording of the cited verse beside the Psalm's."
+  },
+  {
+   "op": "set",
+   "id": "Ps.22.7a",
+   "field": "claim",
+   "value": "The psalmist describes himself as a worm, scorned and mocked by all who see him, who taunt: 'Roll it to YHWH; let him deliver him, let him rescue him, for he delights in him.'",
+   "reason": "The mockers' clause is כִּי חָפֵץ בּוֹ, which the gloss renders 'for he delights in him'; the old claim turned it into a condition ('if he delights in him')."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.22.26a",
+   "ref": "Lev.7.16",
+   "reason": "Lev 7.16 and Ps 22.26 share only the common noun נֶדֶר (Ps נְדָרַי); the link rested on the theme of eating a vow sacrifice."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.22.28a",
+   "ref": "Gen.12.3",
+   "note": "Gen 12.3 כֹּל מִשְׁפְּחֹת הָאֲדָמָה; Ps 22.28 כָּל־מִשְׁפְּחוֹת גּוֹיִם (shared phrase 'all the families of', with different nouns)",
+   "reason": "The passages share the phrase כֹּל/כָּל מִשְׁפְּחֹת in a statement about all peoples, which is wording rather than theme alone; the link is kept, and the note now gives both forms and states the difference."
+  },
+  {
+   "op": "set",
+   "id": "Ps.23.5a",
+   "field": "claim",
+   "value": "The psalmist states that YHWH prepares a table and anoints him before his foes, and that goodness and steadfast love will pursue him all his days and he will return (וְשַׁבְתִּי; or 'dwell') to the house of YHWH for length of days.",
+   "reason": "The gloss reads 'I will return' for וְשַׁבְתִּי while the old claim said 'dwell'; the claim now gives the pointed form and both senses."
+  },
+  {
+   "op": "set",
+   "id": "Ps.23.5a",
+   "field": "ambiguity",
+   "value": "וְשַׁבְתִּי is pointed as from שׁוב ('I will return'), but with בְּבֵית־יְהוָה it may be read as from ישׁב ('I will dwell'); the text does not settle which.",
+   "reason": "The entry resolved this silently, with gloss and claim disagreeing."
+  },
+  {
+   "op": "set",
+   "id": "Ps.23.5a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek 'to dwell' for MT וְשַׁבְתִּי in 23.6 (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag."
+  },
+  {
+   "op": "set",
+   "id": "Ps.25.12a",
+   "field": "ambiguity",
+   "value": "The subject of יִבְחָר in בְּדֶרֶךְ יִבְחָר (25.12) may be the man who fears YHWH ('the way he should choose') or YHWH ('the way he chooses').",
+   "reason": "The open subject of יִבְחָר was not recorded."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.26.6a",
+   "ref": "Deut.21.6",
+   "reason": "Ps 26.6 has אֶרְחַץ … כַּפָּי and Deut 21.6 יִרְחֲצוּ אֶת־יְדֵיהֶם; they share only the root רחץ, and the psalm does not refer to the Deuteronomy rite, so the link rested on the theme of washing hands."
+  },
+  {
+   "op": "set",
+   "id": "Ps.27.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "אַחַת שָׁאַלְתִּי ('one thing I asked') singles out a request but compares it with nothing; the note's 'above any other' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "Ps.27.7a",
+   "field": "claim",
+   "value": "The psalmist asks YHWH to hear and answer him, says that his heart has said to YHWH 'Seek my face' and that he will seek YHWH's face, asks not to be forsaken, and declares that his father and mother have forsaken him but YHWH will take him in.",
+   "reason": "'As bidden' settled who speaks בַּקְּשׁוּ פָנָי, which the entry's ambiguity field leaves open, and the perfect עֲזָבוּנִי ('have forsaken', as glossed) was turned into a hypothetical."
+  },
+  {
+   "op": "nochange",
+   "id": "Ps.25.8a",
+   "finding": "Ps.25.9 (verse): the English line reads 'He guideth The humble in justice', with a stray capital 'The'.",
+   "reason": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+  }
+ ],
+ "unitemised": []
+}

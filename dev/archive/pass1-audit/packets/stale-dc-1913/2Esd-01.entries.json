@@ -1,0 +1,3609 @@
+[
+{
+"id": "2Esd.1.1a",
+"ref": "2Esd.1.1",
+"end": "2Esd.1.3",
+"heb": "The second book of the prophet Esdras, the son of Saraias … The son of Aaron, of the tribe of Levi; which was captive in the land of the Medes, in the reign of Artexerxes king of the Persians.",
+"claim": "The superscription names the book as the second book of the prophet Esdras, traces his descent from Saraias back to Aaron of the tribe of Levi, and states that he was a captive in the land of the Medes in the reign of Artaxerxes king of the Persians.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the book",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "superscription with genealogy",
+"criterion": "book title followed by a chain of 'the son of' ancestors"
+},
+"setting": "Book heading; places the prophet in captivity in Media under a Persian king.",
+"links": [
+{
+"ref": "Ezra.7.1",
+"type": "back_reference",
+"note": "same descent line: 'Ezra the son of Seraiah, the son of Azariah, the son of Hilkiah ... the son of Aaron'",
+"to": [
+"Ezra.7.1a"
+]
+}
+],
+"divergence": "The genealogy differs from Ezra 7:1-5 in several names; Latin manuscript traditions of 5 Ezra vary in the list (unverified).",
+"metaCandidate": "Persian chronology (reign of Artaxerxes); Median deportation of Israelites",
+"flag": {
+"reason": "Verse 1.2 of the file is corrupt: 'the son of And he spake unto the of Borith' contains intruded words; the genealogy cannot be read securely at that point."
+},
+"keyTerms": [
+{
+"lemma": "book",
+"gloss": "English (translation)"
+},
+{
+"lemma": "prophet",
+"gloss": "English (translation)"
+},
+{
+"lemma": "captive",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.4a",
+"ref": "2Esd.1.4",
+"end": "2Esd.1.6",
+"heb": "And the word of the Lord came unto me, saying, … Go thy way, and shew my people their sinful deeds … that they may tell their children’s children: … for they have forgotten me, and have offered unto strange gods.",
+"claim": "Esdras reports that the word of the Lord came to him, commissioning him to show the people their sins so that they may tell their descendants, because the sins of the fathers have increased in them and they have forgotten the Lord and sacrificed to strange gods.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.1.6",
+"note": "they have forgotten God and offered to strange gods"
+}
+],
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic commission",
+"criterion": "word-event formula 'the word of the Lord came unto me' followed by imperative charge"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they may tell their children’s children",
+"gloss": "",
+"class": "purpose",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "Because the sins of their fathers are increased in them",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "word",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sin",
+"gloss": "English (translation)"
+},
+{
+"lemma": "strange gods",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.7a",
+"ref": "2Esd.1.7",
+"end": "2Esd.1.8",
+"heb": "Am not I even he that brought them out of the land of Egypt, from the house of bondage? … for they have not been obedient unto my law, but it is a rebellious people.",
+"claim": "The Lord identifies himself as the one who brought them out of Egypt, the house of bondage, says they have provoked him and despised his counsels, and orders Esdras to pull off his hair and cast evil upon them because they are a rebellious people disobedient to his law.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.1.8",
+"note": "a rebellious people"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for they have not been obedient unto my law",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "'brought thee out of the land of Egypt, out of the house of bondage'",
+"to": [
+"Exod.20.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Egypt",
+"gloss": "English (translation)"
+},
+{
+"lemma": "bondage",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.9a",
+"ref": "2Esd.1.9",
+"end": "2Esd.1.11",
+"heb": "How long shall I forbear them, into whom I have done so much good? … Pharaoh with his servants and all his power have I smitten down. … even of Tyrus and Sidon",
+"claim": "The Lord asks how long he must bear with a people to whom he has done so much good, and recounts that he destroyed many kings for their sake, struck down Pharaoh and his army, destroyed nations before them and scattered Tyre and Sidon.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Exod.14.28",
+"type": "back_reference",
+"note": "Pharaoh and his host overthrown",
+"to": [
+"Exod.14.26a"
+]
+}
+],
+"metaCandidate": "Phoenician city-states Tyre and Sidon",
+"keyTerms": [
+{
+"lemma": "Pharaoh",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Tyre",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sidon",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.12a",
+"ref": "2Esd.1.12",
+"end": "2Esd.1.14",
+"heb": "Speak thou therefore unto them, saying, Thus saith the Lord, … I gave you Moses for a leader, and Aaron for a priest. … I gave you light in a pillar of fire … yet have ye forgotten me, saith the Lord.",
+"claim": "The Lord, through Esdras, says he led them through the sea, gave Moses as leader and Aaron as priest, gave light in a pillar of fire and did wonders, yet they forgot him.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.1.14",
+"note": "'ye have forgotten me'"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Exod.13.21",
+"type": "back_reference",
+"note": "'pillar of fire, to give them light'",
+"to": [
+"Exod.13.20a"
+]
+},
+{
+"ref": "Exod.14.22",
+"type": "back_reference",
+"note": "passage through the sea",
+"to": [
+"Exod.14.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sea",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Moses",
+"gloss": "English (translation)"
+},
+{
+"lemma": "pillar of fire",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.15a",
+"ref": "2Esd.1.15",
+"end": "2Esd.1.16",
+"heb": "Thus saith the Almighty Lord, The quails were as a token to you … nevertheless ye murmured there, … but ever to this day do ye yet murmur.",
+"claim": "The Almighty Lord says the quails were a sign to them and he gave them tents for protection, yet they murmured and did not glory in his name for the destruction of their enemies, and murmur still to this day.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Exod.16.13",
+"type": "back_reference",
+"note": "quails in the wilderness",
+"to": [
+"Exod.16.13a"
+]
+},
+{
+"ref": "Exod.16.2",
+"type": "back_reference",
+"note": "the people murmured",
+"to": [
+"Exod.16.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "quails",
+"gloss": "English (translation)"
+},
+{
+"lemma": "murmur",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.17a",
+"ref": "2Esd.1.17",
+"end": "2Esd.1.19",
+"heb": "Where are the benefits that I have done for you? … it had been better for us to have served the Egyptians, than to die in this wilderness. … gave you manna to eat; so ye did eat angels’ bread.",
+"claim": "The Lord recalls that, hungry and thirsty in the wilderness, they cried that it had been better to serve the Egyptians than to die there, and that he pitied them and gave them manna, the bread of angels.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"priority": {
+"kind": "ranking",
+"heb": "it had been better for us to have served the Egyptians, than to die in this wilderness",
+"note": "the people (quoted by the Lord) rank serving the Egyptians above dying in the wilderness"
+},
+"links": [
+{
+"ref": "Exod.14.12",
+"type": "quotation",
+"note": "'better for us to serve the Egyptians, than that we should die in the wilderness'",
+"to": [
+"Exod.14.10a"
+]
+},
+{
+"ref": "Ps.78.25",
+"type": "callback",
+"note": "'angels' bread' (bread of the mighty) for the manna",
+"to": [
+"Ps.78.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "manna",
+"gloss": "English (translation)"
+},
+{
+"lemma": "angels' bread",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.20a",
+"ref": "2Esd.1.20",
+"end": "2Esd.1.21",
+"heb": "did I not cleave the rock, and waters flowed out to your fill? … I cast out the Canaanites, the Pherezites, and the Philistines, before you: what shall I yet do more for you? saith the Lord.",
+"claim": "The Lord says he split the rock for water, shaded them with leaves, divided a fruitful land among them and drove out the Canaanites, Perizzites and Philistines, and asks what more he could do.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Exod.17.6",
+"type": "back_reference",
+"note": "water from the smitten rock",
+"to": [
+"Exod.17.4a"
+]
+},
+{
+"ref": "Isa.5.4",
+"type": "callback",
+"note": "'what could have been done more ... that I have not done'",
+"to": [
+"Isa.5.1a"
+]
+}
+],
+"metaCandidate": "Settlement of Canaan; Philistine presence",
+"keyTerms": [
+{
+"lemma": "rock",
+"gloss": "English (translation)"
+},
+{
+"lemma": "land",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Canaanites",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.22a",
+"ref": "2Esd.1.22",
+"end": "2Esd.1.23",
+"heb": "When ye were in the wilderness, in the river of the Amorites, being athirst, and blaspheming my name, … cast a tree in the water, and made the river sweet.",
+"claim": "The Almighty Lord says that when they were thirsty and blaspheming at the river of the Amorites he did not send fire for their blasphemies but cast a tree into the water and made it sweet.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Exod.15.25",
+"type": "back_reference",
+"note": "a tree cast into the waters made them sweet",
+"to": [
+"Exod.15.25a"
+]
+}
+],
+"ambiguity": "'river of the Amorites' as the place of the sweetened water differs from the Marah account; the text does not explain it.",
+"keyTerms": [
+{
+"lemma": "tree",
+"gloss": "English (translation)"
+},
+{
+"lemma": "river",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blaspheme",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.24a",
+"ref": "2Esd.1.24",
+"end": "2Esd.1.24",
+"heb": "What shall I do unto thee, O Jacob? thou, Juda, wouldest not obey me: I will turn me to other nations, and unto those will I give my name, that they may keep my statutes.",
+"claim": "The Lord says that since Jacob and Judah would not obey him, he will turn to other nations and give them his name so that they may keep his statutes.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Jacob / Judah",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Judah",
+"ref": "2Esd.1.24",
+"note": "'wouldest not obey me'"
+}
+],
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they may keep my statutes",
+"gloss": "",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "nations",
+"gloss": "English (translation)"
+},
+{
+"lemma": "name",
+"gloss": "English (translation)"
+},
+{
+"lemma": "statutes",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.25a",
+"ref": "2Esd.1.25",
+"end": "2Esd.1.27",
+"heb": "Seeing ye have forsaken me, I will forsake you also … for ye have defiled your hands with blood, and your feet are swift to commit manslaughter. … Ye have not as it were forsaken me, but your own selves, saith the Lord.",
+"claim": "The Lord says that because they forsook him he will forsake them and not hear them, for their hands are defiled with blood and their feet swift to kill; they have forsaken not him but themselves.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.1.26",
+"note": "defiled with blood, swift to commit manslaughter"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "Seeing ye have forsaken me",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "for ye have defiled your hands with blood",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Isa.59.7",
+"type": "callback",
+"note": "feet 'swift' / running to shed blood",
+"to": [
+"Isa.59.5a"
+]
+},
+{
+"ref": "Isa.1.15",
+"type": "callback",
+"note": "refusal to hear; hands full of blood",
+"to": [
+"Isa.1.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "forsake",
+"gloss": "English (translation)"
+},
+{
+"lemma": "blood",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.28a",
+"ref": "2Esd.1.28",
+"end": "2Esd.1.30",
+"heb": "Have I not prayed you as a father his sons, as a mother her daughters, and a nurse her young babes, … That ye would be my people, and I should be your God … I gathered you together, as a hen gathereth her chickens under her wings … I will cast you out from my face.",
+"claim": "The Almighty Lord says he entreated them as a father, mother and nurse that they would be his people and he their God, gathered them as a hen gathers her chicks, and now will cast them out from his face.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "That ye would be my people, and I should be your God",
+"gloss": "",
+"class": "content",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Matt.23.37",
+"type": "callback",
+"note": "'as a hen gathereth her chickens under her wings'",
+"to": [
+"Matt.23.37a"
+]
+},
+{
+"ref": "Jer.7.23",
+"type": "formula",
+"note": "'ye shall be my people, and I will be your God'",
+"to": [
+"Jer.7.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "people",
+"gloss": "English (translation)"
+},
+{
+"lemma": "God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "hen",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.31a",
+"ref": "2Esd.1.31",
+"end": "2Esd.1.32",
+"heb": "your solemn feastdays, your new moons, and your circumcisions, have I forsaken. … I sent unto you my servants the prophets, whom ye have taken and slain … whose blood I will require of your hands, saith the Lord.",
+"claim": "The Lord says he will turn his face from their offerings and has forsaken their feasts, new moons and circumcisions, and that he will require from them the blood of his servants the prophets whom they killed.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.1.32",
+"note": "killers of the prophets"
+}
+],
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Isa.1.13",
+"type": "callback",
+"note": "rejection of new moons and appointed feasts",
+"to": [
+"Isa.1.10a"
+]
+},
+{
+"ref": "Matt.23.34",
+"type": "callback",
+"note": "prophets sent and killed; their blood required",
+"to": [
+"Matt.23.34a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "feastdays",
+"gloss": "English (translation)"
+},
+{
+"lemma": "new moons",
+"gloss": "English (translation)"
+},
+{
+"lemma": "circumcision",
+"gloss": "English (translation)"
+},
+{
+"lemma": "prophets",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.33a",
+"ref": "2Esd.1.33",
+"end": "2Esd.1.34",
+"heb": "Your house is desolate, I will cast you out as the wind doth stubble. … for they have despised my commandment, and done the thing that is an evil before me.",
+"claim": "The Almighty Lord says their house is desolate, he will drive them out like stubble before the wind, and their children will not be fruitful because they despised his commandment and did evil.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for they have despised my commandment",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Matt.23.38",
+"type": "callback",
+"note": "'your house is left unto you desolate'",
+"to": [
+"Matt.23.37a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "house",
+"gloss": "English (translation)"
+},
+{
+"lemma": "desolate",
+"gloss": "English (translation)"
+},
+{
+"lemma": "stubble",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.35a",
+"ref": "2Esd.1.35",
+"end": "2Esd.1.37",
+"heb": "Your houses will I give to a people that shall come; which not having heard of me yet shall believe me … They have seen no prophets, yet they shall call their sins to remembrance … though they have not seen me with bodily eyes, yet in spirit they believe the thing that I say.",
+"claim": "The Lord says he will give their houses to a people to come who, without having heard him, seen signs or prophets, will believe him, do what he commanded and acknowledge their sins; he calls the grace of that people to witness.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the people",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people to come",
+"ref": "2Esd.1.37",
+"note": "they believe in spirit without seeing"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"ambiguity": "The identity of 'a people that shall come' is not named.",
+"keyTerms": [
+{
+"lemma": "believe",
+"gloss": "English (translation)"
+},
+{
+"lemma": "people to come",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.1.38a",
+"ref": "2Esd.1.38",
+"end": "2Esd.1.40",
+"heb": "And now, brother, behold what glory; and see the people that come from the east: … Unto whom I will give for leaders, Abraham, Isaac, and Jacob … Malachy, which is called also an angel of the Lord.",
+"claim": "The speaker tells 'brother' to see the people coming from the east, to whom he will give as leaders Abraham, Isaac and Jacob and the twelve minor prophets, Hosea to Malachi; Malachi is said to be called also an angel of the Lord.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras ('brother')",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "oracle (vision of a people)",
+"criterion": "direct address 'behold' with a list of named leaders"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Mal.1.1",
+"type": "callback",
+"note": "the name Malachi read as 'angel' (messenger) of the Lord",
+"to": [
+"Mal.1.1a"
+]
+},
+{
+"ref": "Hos.1.1",
+"type": "back_reference",
+"note": "list of the twelve prophets by name",
+"to": [
+"Hos.1.1a"
+]
+}
+],
+"ambiguity": "The voice addressing Esdras as 'brother' is not identified; it may be God or the prophet's own voice.",
+"flag": {
+"reason": "Addressing the prophet as 'brother' sits oddly with divine speech; speaker classification uncertain."
+},
+"keyTerms": [
+{
+"lemma": "leaders",
+"gloss": "English (translation)"
+},
+{
+"lemma": "angel of the Lord",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.1a",
+"ref": "2Esd.2.1",
+"end": "2Esd.2.1",
+"heb": "Thus saith the Lord, I brought this people out of bondage, and I gave them my commandments by menservants the prophets; whom they would not hear, but despised my counsels.",
+"claim": "The Lord says he brought this people out of bondage and gave them his commandments through his servants the prophets, whom they would not hear.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras / hearers",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "the people",
+"ref": "2Esd.2.1",
+"note": "they would not hear, despised his counsels"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"keyTerms": [
+{
+"lemma": "bondage",
+"gloss": "English (translation)"
+},
+{
+"lemma": "commandments",
+"gloss": "English (translation)"
+},
+{
+"lemma": "prophets",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.2a",
+"ref": "2Esd.2.2",
+"end": "2Esd.2.4",
+"heb": "The mother that bare them saith unto them, Go your way, ye children; for I am a widow and forsaken. … for ye have sinned before the Lord your God … go your way, O my children, and ask mercy of the Lord.",
+"claim": "The mother who bore the people says to her children that she is a widow and forsaken, that she lost them because they sinned before the Lord, and tells them to go and ask mercy of the Lord.",
+"speaker": {
+"type": "collective",
+"name": "the mother of the people (personified)",
+"mediator": "the Lord / Esdras"
+},
+"addressee": "her children (the people)",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "lament speech within oracle",
+"criterion": "quoted first-person speech of a personified mother: 'I am a widow and forsaken'"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for ye have sinned before the Lord your God",
+"gloss": "",
+"class": "causal",
+"who": "the mother"
+}
+],
+"links": [
+{
+"ref": "Lam.1.1",
+"type": "callback",
+"note": "the city as a widow",
+"to": [
+"Lam.1.1a"
+]
+},
+{
+"ref": "Bar.4.12",
+"type": "callback",
+"note": "'Let no man rejoice over me, a widow, and forsaken'",
+"to": [
+"Bar.4.9a"
+]
+}
+],
+"ambiguity": "The mother is not named; she stands for the community or city that bore the people.",
+"keyTerms": [
+{
+"lemma": "mother",
+"gloss": "English (translation)"
+},
+{
+"lemma": "widow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "mercy",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.5a",
+"ref": "2Esd.2.5",
+"end": "2Esd.2.7",
+"heb": "As for me, O father, I call upon thee for a witness over the mother of these children, which would not keep my covenant, … let their names be put out of the earth: for they have despised my covenant.",
+"claim": "A speaker calls on 'father' as witness against the mother of these children who did not keep 'my covenant', asking that they be brought to confusion, scattered among the nations and their names blotted out, because they despised the covenant.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras (probable)",
+"mediator": null
+},
+"addressee": "God as father",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "imprecation",
+"criterion": "first-person appeal to a witness with jussive curses 'let them be scattered'"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "That thou bring them to confusion",
+"gloss": "",
+"class": "content",
+"who": "the speaker"
+},
+{
+"marker": "other",
+"heb": "that there may be no offspring of them",
+"gloss": "",
+"class": "result",
+"who": "the speaker"
+},
+{
+"marker": "other",
+"heb": "for they have despised my covenant",
+"gloss": "",
+"class": "causal",
+"who": "the speaker"
+}
+],
+"ambiguity": "The speaker of 2.5-7 is not marked: 'my covenant' suggests God, 'O father' suggests the prophet addressing God.",
+"flag": {
+"reason": "Speaker of 2.5-7 uncertain (prophet or God)."
+},
+"keyTerms": [
+{
+"lemma": "covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "witness",
+"gloss": "English (translation)"
+},
+{
+"lemma": "father",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.8a",
+"ref": "2Esd.2.8",
+"end": "2Esd.2.9",
+"heb": "Woe be unto thee, Assur, thou that hidest the unrighteous in thee! … remember what I did unto Sodom and Gomorrha; … even so also will I do unto them that hear me not, saith the Almighty Lord.",
+"claim": "The Almighty Lord pronounces woe on Assur for hiding the unrighteous and warns that, as he did to Sodom and Gomorrah whose land lies in pitch and ashes, he will do to those who do not hear him.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Assur",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "woe oracle",
+"criterion": "'Woe be unto thee' with messenger formula 'saith the Almighty Lord'"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Gen.19.24",
+"type": "back_reference",
+"note": "Sodom and Gomorrah destroyed",
+"to": [
+"Gen.19.23a"
+]
+},
+{
+"ref": "Isa.10.5",
+"type": "callback",
+"note": "woe to Assyria",
+"to": [
+"Isa.10.5a"
+]
+}
+],
+"metaCandidate": "Dead Sea region (bitumen, ashes)",
+"keyTerms": [
+{
+"lemma": "Assur",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sodom",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Gomorrha",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.10a",
+"ref": "2Esd.2.10",
+"end": "2Esd.2.12",
+"heb": "Thus saith the Lord unto Esdras, Tell my people that I will give them the kingdom of Jerusalem, which I would have given unto Israel. … give these the everlasting tabernacles … They shall have the tree of life for an ointment of sweet savour",
+"claim": "The Lord tells Esdras to say to 'my people' that he will give them the kingdom of Jerusalem which he would have given to Israel, with everlasting tabernacles and the tree of life, and they shall not labour or be weary.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "Esdras, for 'my people'",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"links": [
+{
+"ref": "Gen.2.9",
+"type": "callback",
+"note": "'tree of life'",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"ambiguity": "'My people' here is distinct from Israel; which group is meant is not specified.",
+"keyTerms": [
+{
+"lemma": "kingdom",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tabernacles",
+"gloss": "English (translation)"
+},
+{
+"lemma": "tree of life",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.13a",
+"ref": "2Esd.2.13",
+"end": "2Esd.2.14",
+"heb": "Go, and ye shall receive: pray for few days unto you, that they may be shortened: the kingdom is already prepared for you: watch. … for I have broken the evil in pieces, and created the good: for I live, saith the Lord.",
+"claim": "The Lord tells them to go and receive, to pray that the days be shortened, and to watch, for the kingdom is prepared; he calls heaven and earth to witness that he has broken evil and created good, declaring 'I live'.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "'my people'",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that they may be shortened",
+"gloss": "",
+"class": "purpose",
+"who": "the Lord's people (praying)"
+},
+{
+"marker": "other",
+"heb": "for I have broken the evil in pieces, and created the good",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Deut.32.40",
+"type": "formula",
+"note": "oath formula 'I live'",
+"to": [
+"Deut.32.40a"
+]
+},
+{
+"ref": "Deut.30.19",
+"type": "formula",
+"note": "calling heaven and earth to witness",
+"to": [
+"Deut.30.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "kingdom",
+"gloss": "English (translation)"
+},
+{
+"lemma": "watch",
+"gloss": "English (translation)"
+},
+{
+"lemma": "I live",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.15a",
+"ref": "2Esd.2.15",
+"end": "2Esd.2.17",
+"heb": "Mother, embrace thy children, and bring them up with gladness … for I have chosen thee, saith the Lord. … And those that be dead will I raise up again from their places, and bring them out of the graves",
+"claim": "The Lord tells the mother to embrace and raise her children with gladness because he has chosen her, promises to raise the dead from their graves, and tells her not to fear.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the mother",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for I have chosen thee",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "for I have known my name in Israel",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Ezek.37.12",
+"type": "callback",
+"note": "'bring you up out of your graves'",
+"to": [
+"Ezek.37.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "chosen",
+"gloss": "English (translation)"
+},
+{
+"lemma": "graves",
+"gloss": "English (translation)"
+},
+{
+"lemma": "raise",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.18a",
+"ref": "2Esd.2.18",
+"end": "2Esd.2.19",
+"heb": "For thy help will I send my servants Esau and Jeremy … twelve trees laden with divers fruits, … whereby I will fill thy children with joy.",
+"claim": "The Lord promises to send his servants 'Esau' and Jeremiah to help the mother and says he has prepared twelve fruit-laden trees, as many fountains of milk and honey and seven mountains with roses and lilies to fill her children with joy.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the mother",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "whereby I will fill thy children with joy",
+"gloss": "",
+"class": "purpose",
+"who": "the Lord"
+}
+],
+"links": [
+{
+"ref": "Exod.3.8",
+"type": "formula",
+"note": "'flowing with milk and honey'",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"divergence": "Latin 5 Ezra reads Isaiah ('Isaiam') with Jeremiah; the file's 'Esau' appears to be an error in the English text (unverified).",
+"flag": {
+"reason": "'Esau' as a servant sent with Jeremiah is very probably a textual error for Isaiah."
+},
+"keyTerms": [
+{
+"lemma": "servants",
+"gloss": "English (translation)"
+},
+{
+"lemma": "twelve trees",
+"gloss": "English (translation)"
+},
+{
+"lemma": "milk and honey",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.20a",
+"ref": "2Esd.2.20",
+"end": "2Esd.2.23",
+"heb": "Do right to the widow, judge for the fatherless, give to the poor, defend the orphan, clothe the naked, … Wheresoever thou findest the dead, take them and bury them, and I will give thee the first place in my resurrection.",
+"claim": "The Lord commands justice for widow and fatherless, gifts to the poor, clothing the naked, healing and protecting the weak, keeping old and young, and burying the dead, promising the first place in his resurrection to the one who buries the dead.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the mother / people",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic commands",
+"criterion": "series of imperatives 'Do right ... judge ... give ... clothe'"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"priority": {
+"kind": "ranking",
+"heb": "I will give thee the first place in my resurrection",
+"note": "the one who buries the dead is promised the first place in the resurrection"
+},
+"links": [
+{
+"ref": "Isa.1.17",
+"type": "callback",
+"note": "'judge the fatherless, plead for the widow'",
+"to": [
+"Isa.1.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "widow",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fatherless",
+"gloss": "English (translation)"
+},
+{
+"lemma": "bury",
+"gloss": "English (translation)"
+},
+{
+"lemma": "resurrection",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.24a",
+"ref": "2Esd.2.24",
+"end": "2Esd.2.27",
+"heb": "Abide still, O my people, and take thy rest … Nourish thy children, O thou good nurse … there shall not one of them perish … others shall weep and be sorrowful, but thou shalt be merry and have abundance.",
+"claim": "The Lord tells his people to rest and the good nurse to nourish her children, promises that none of the servants given her shall perish, and that in the day of trouble others will weep but she will rejoice.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "'my people' / the nurse",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "for I will require them from among thy number",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "rest",
+"gloss": "English (translation)"
+},
+{
+"lemma": "nurse",
+"gloss": "English (translation)"
+},
+{
+"lemma": "day of trouble",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.28a",
+"ref": "2Esd.2.28",
+"end": "2Esd.2.32",
+"heb": "The heathen shall envy thee, but they shall be able to do nothing against thee … so that thy children shall not see hell. … for I am merciful, saith the Lord Almighty. … for my wells run over, and my grace shall not fail.",
+"claim": "The Lord says the heathen will envy the mother but be powerless against her, his hands will cover her so her children do not see hell, and he will bring her sleeping children out of the earth and show mercy, declaring 'I am merciful'.",
+"speaker": {
+"type": "god",
+"name": "the Lord",
+"mediator": "Esdras"
+},
+"addressee": "the mother",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "first-person divine speech introduced by 'Thus saith the Lord' / 'saith the Lord' and transmitted by the prophet"
+},
+"setting": "Opening oracle collection of the book (chapters 1-2, the part known as 5 Ezra); Esdras, a captive in Media under Artaxerxes, receives the word of the Lord against his people.",
+"purposes": [
+{
+"marker": "other",
+"heb": "so that thy children shall not see hell",
+"gloss": "",
+"class": "result",
+"who": "the Lord"
+},
+{
+"marker": "other",
+"heb": "for I am merciful",
+"gloss": "",
+"class": "causal",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "merciful",
+"gloss": "English (translation)"
+},
+{
+"lemma": "hell",
+"gloss": "English (translation)"
+},
+{
+"lemma": "grace",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.33a",
+"ref": "2Esd.2.33",
+"end": "2Esd.2.33",
+"heb": "I Esdras received a charge of the Lord upon the mount Oreb, that I should go unto Israel; but when I came unto them, they set me at nought, and despised the commandment of the Lord.",
+"claim": "Esdras states that he received a charge from the Lord on Mount Horeb to go to Israel, but they despised him and the Lord's commandment.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the heathen (hearers)",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "Israel",
+"ref": "2Esd.2.33",
+"note": "they set him at nought and despised the Lord's commandment"
+}
+],
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "first-person prophetic report",
+"criterion": "'I Esdras' self-naming with past-tense account of commission"
+},
+"setting": "Esdras speaking in his own voice after the oracles; place of commission given as Mount Horeb.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that I should go unto Israel",
+"gloss": "",
+"class": "content",
+"who": "the Lord"
+}
+],
+"keyTerms": [
+{
+"lemma": "charge",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Oreb",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.34a",
+"ref": "2Esd.2.34",
+"end": "2Esd.2.37",
+"heb": "And therefore I say unto you, O ye heathen, that hear and understand, look for your Shepherd, he shall give you everlasting rest … I testify my Saviour openly. … giving thanks unto him that hath led you to the heavenly kingdom.",
+"claim": "Esdras tells the heathen to look for their Shepherd who will give everlasting rest and is near, to be ready for the kingdom, flee the shadow of this world, and receive the gift; he says he testifies his Saviour openly.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the heathen",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic exhortation",
+"criterion": "imperatives to an addressed group 'O ye heathen ... look for ... be ready ... flee'"
+},
+"setting": "Esdras turns from rejecting Israel to the nations.",
+"purposes": [
+{
+"marker": "other",
+"heb": "And therefore I say unto you",
+"gloss": "",
+"class": "causal",
+"who": "Esdras"
+}
+],
+"ambiguity": "The Shepherd and Saviour are not named in this passage.",
+"keyTerms": [
+{
+"lemma": "Shepherd",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Saviour",
+"gloss": "English (translation)"
+},
+{
+"lemma": "kingdom",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.38a",
+"ref": "2Esd.2.38",
+"end": "2Esd.2.41",
+"heb": "behold the number of those that be sealed in the feast of the Lord; … which have fulfilled the law of the Lord. … beseech the power of the Lord, that thy people, which have been called from the beginning, may be hallowed.",
+"claim": "Esdras tells his hearers to see the number of those sealed at the feast of the Lord, who have left the shadow of the world and received glorious garments, tells Zion to take its number of those clothed in white, and to pray that its people called from the beginning may be hallowed.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the heathen; Sion",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic exhortation",
+"criterion": "imperatives 'Arise ... behold ... take thy number'"
+},
+"setting": "Continuation of Esdras's address.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thy people, which have been called from the beginning, may be hallowed",
+"gloss": "",
+"class": "purpose",
+"who": "Sion (praying)"
+}
+],
+"links": [
+{
+"ref": "Rev.7.4",
+"type": "callback",
+"note": "the number of those sealed",
+"to": [
+"Rev.7.4a"
+]
+},
+{
+"ref": "Rev.6.11",
+"type": "callback",
+"note": "white robes; the number to be fulfilled",
+"to": [
+"Rev.6.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "sealed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "white",
+"gloss": "English (translation)"
+},
+{
+"lemma": "number",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.42a",
+"ref": "2Esd.2.42",
+"end": "2Esd.2.43",
+"heb": "I Esdras saw upon the mount Sion a great people, whom I could not number … a young man of a high stature, taller than all the rest, and upon every one of their heads he set crowns",
+"claim": "Esdras reports seeing on Mount Zion an innumerable people praising the Lord with songs, and in their midst a tall young man who set crowns on each of their heads and was more exalted.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "vision report",
+"criterion": "first-person 'I Esdras saw' with description"
+},
+"setting": "Vision on Mount Zion.",
+"priority": {
+"kind": "ranking",
+"heb": "taller than all the rest ... and was more exalted",
+"note": "the young man is ranked above all the crowd in stature and exaltation"
+},
+"links": [
+{
+"ref": "Rev.7.9",
+"type": "callback",
+"note": "'a great multitude, which no man could number'",
+"to": [
+"Rev.7.9a"
+]
+},
+{
+"ref": "Rev.14.1",
+"type": "callback",
+"note": "a company on Mount Zion",
+"to": [
+"Rev.14.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "crowns",
+"gloss": "English (translation)"
+},
+{
+"lemma": "young man",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.44a",
+"ref": "2Esd.2.44",
+"end": "2Esd.2.47",
+"heb": "These be they that have put off the mortal clothing, and put on the immortal, and have confessed the name of God … It is the Son of God, whom they have confessed in the world. … Then began I greatly to commend them that stood so stiffly for the name of the Lord.",
+"claim": "The angel explains that the crowd are those who put off mortal clothing, put on immortal, and confessed the name of God, now crowned and given palms, and that the young man is the Son of God whom they confessed; Esdras then praises them.",
+"speaker": {
+"type": "other_being",
+"name": "the angel",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "those crowned",
+"ref": "2Esd.2.47",
+"note": "he commends them for standing firm for the name of the Lord"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "vision interpretation dialogue",
+"criterion": "question 'what are these?' and angelic answer"
+},
+"setting": "Vision on Mount Zion.",
+"links": [
+{
+"ref": "1Cor.15.53",
+"type": "callback",
+"note": "mortal putting on immortality",
+"to": [
+"1Cor.15.51a"
+]
+},
+{
+"ref": "Rev.7.9",
+"type": "callback",
+"note": "palms in their hands",
+"to": [
+"Rev.7.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "immortal",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Son of God",
+"gloss": "English (translation)"
+},
+{
+"lemma": "palms",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.2.48a",
+"ref": "2Esd.2.48",
+"end": "2Esd.2.48",
+"heb": "Then the angel said unto me, Go thy way, and tell my people what manner of things, and how great wonders of the Lord thy God, thou hast seen.",
+"claim": "The angel commissions Esdras to tell 'my people' what he has seen and the great wonders of the Lord.",
+"speaker": {
+"type": "other_being",
+"name": "the angel",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "commission",
+"criterion": "imperative 'Go thy way, and tell'"
+},
+"setting": "End of the Zion vision.",
+"keyTerms": [
+{
+"lemma": "tell",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wonders",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.1a",
+"ref": "2Esd.3.1",
+"end": "2Esd.3.3",
+"heb": "In the thirtieth year after the ruin of the city I was in Babylon, and lay troubled upon my bed … For I saw the desolation of Sion, and the wealth of them that dwelt at Babylon. … I began to speak words full of fear to the most High",
+"claim": "The seer states that in the thirtieth year after the ruin of the city he was in Babylon, troubled on his bed at the desolation of Zion and the wealth of Babylon's inhabitants, and began to speak to the most High.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "first-person narrative frame",
+"criterion": "dated first-person report 'In the thirtieth year ... I was in Babylon'"
+},
+"setting": "Babylon, thirtieth year after the destruction of Jerusalem.",
+"priority": {
+"kind": "ranking",
+"heb": "to the most High",
+"note": "'most High' as a superlative divine title"
+},
+"divergence": "Latin and other versions of 4 Ezra here read 'I, Salathiel, who am also Ezra'; the file's text lacks the name (unverified).",
+"metaCandidate": "Babylonian destruction of Jerusalem (586 BCE) and the exile",
+"keyTerms": [
+{
+"lemma": "Babylon",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "most High",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.4a",
+"ref": "2Esd.3.4",
+"end": "2Esd.3.6",
+"heb": "thou spakest at the beginning, when thou didst plant the earth, and that thyself alone … gavest a body unto Adam without soul … didst breathe into him the breath of life, and he was made living before thee. … thou leadest him into paradise",
+"claim": "Esdras says to the Lord that he spoke at the beginning and alone planted the earth, gave Adam a lifeless body, breathed into him the breath of life, and led him into paradise, planted before the earth came forward.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"links": [
+{
+"ref": "Gen.2.7",
+"type": "back_reference",
+"note": "breath of life breathed into the man",
+"to": [
+"Gen.2.7a"
+]
+},
+{
+"ref": "Gen.2.8",
+"type": "back_reference",
+"note": "God planted a garden and put the man there",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Adam",
+"gloss": "English (translation)"
+},
+{
+"lemma": "breath of life",
+"gloss": "English (translation)"
+},
+{
+"lemma": "paradise",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.7a",
+"ref": "2Esd.3.7",
+"end": "2Esd.3.8",
+"heb": "unto him thou gavest commandment to love thy way: which he transgressed, and immediately thou appointedst death in him and in his generations … And every people walked after their own will",
+"claim": "Esdras says God gave Adam a commandment which he transgressed, and God at once appointed death for him and his descendants; every people from him followed its own will and despised God's commandments.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"links": [
+{
+"ref": "Gen.2.17",
+"type": "back_reference",
+"note": "death decreed for transgressing the command",
+"to": [
+"Gen.2.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "commandment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "transgressed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "death",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.9a",
+"ref": "2Esd.3.9",
+"end": "2Esd.3.11",
+"heb": "thou broughtest the flood upon those that dwelt in the world, and destroyedst them. … as death was to Adam, so was the flood to these. … namely, Noah with his household, of whom came all righteous men.",
+"claim": "Esdras says God brought the flood on the world's inhabitants, which was to them as death was to Adam, but left Noah and his household, from whom came all the righteous.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"links": [
+{
+"ref": "Gen.7.23",
+"type": "back_reference",
+"note": "all destroyed, only Noah and those with him left",
+"to": [
+"Gen.7.21a"
+]
+}
+],
+"metaCandidate": "Mesopotamian flood traditions",
+"keyTerms": [
+{
+"lemma": "flood",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Noah",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.12a",
+"ref": "2Esd.3.12",
+"end": "2Esd.3.16",
+"heb": "they began again to be more ungodly than the first. … thou didst choose thee a man from among them, whose name was Abraham. … madest an everlasting covenant with him … thou didst choose him to thee, and put by Esau",
+"claim": "Esdras says that when people multiplied they became more ungodly than the first, and God chose Abraham, loved him, showed him his will, made an everlasting covenant never to forsake his seed, gave him Isaac and Isaac Jacob and Esau, chose Jacob and set aside Esau.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "more ungodly than the first",
+"note": "post-flood humanity ranked more ungodly than the pre-flood generation"
+},
+"links": [
+{
+"ref": "Gen.17.7",
+"type": "back_reference",
+"note": "'an everlasting covenant ... to thy seed'",
+"to": [
+"Gen.17.3a"
+]
+},
+{
+"ref": "Mal.1.2",
+"type": "callback",
+"note": "Jacob loved/chosen, Esau set aside",
+"to": [
+"Mal.1.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Abraham",
+"gloss": "English (translation)"
+},
+{
+"lemma": "everlasting covenant",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Jacob",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.17a",
+"ref": "2Esd.3.17",
+"end": "2Esd.3.19",
+"heb": "thou broughtest them up to the mount Sinai. … And thy glory went through four gates, of fire, and of earthquake, and of wind, and of cold; that thou mightest give the law unto the seed of Jacob",
+"claim": "Esdras says God led Jacob's seed out of Egypt to Mount Sinai, bowed the heavens, shook the earth, and his glory passed through four gates of fire, earthquake, wind and cold so that he might give the law to Jacob's seed.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thou mightest give the law unto the seed of Jacob",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.19.18",
+"type": "back_reference",
+"note": "Sinai in fire and quaking",
+"to": [
+"Exod.19.18a"
+]
+},
+{
+"ref": "1Kgs.19.11",
+"type": "callback",
+"note": "wind, earthquake, fire",
+"to": [
+"1Kgs.19.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Sinai",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "glory",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.20a",
+"ref": "2Esd.3.20",
+"end": "2Esd.3.22",
+"heb": "yet tookest thou not away from them a wicked heart, that thy law might bring forth fruit in them. … For the first Adam bearing a wicked heart transgressed, and was overcome … Thus infirmity was made permanent",
+"claim": "Esdras says God did not take away their wicked heart so that the law might bear fruit; the first Adam, bearing a wicked heart, transgressed and was overcome, as are all born of him, so infirmity became permanent with the law in the heart along with the root's malignity.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thy law might bring forth fruit in them",
+"gloss": "",
+"class": "purpose",
+"who": "God"
+}
+],
+"flag": {
+"reason": "The purpose clause in 3.20 is syntactically unclear (the law's bearing fruit is what the retained wicked heart prevented); the parenthetical '(also)' in 3.22 is a translator's insertion."
+},
+"keyTerms": [
+{
+"lemma": "wicked heart",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "infirmity",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.23a",
+"ref": "2Esd.3.23",
+"end": "2Esd.3.27",
+"heb": "then didst thou raise thee up a servant, called David: … Whom thou commandedst to build a city unto thy name … they that inhabited the city forsook thee … thou gavest thy city over into the hands of thine enemies.",
+"claim": "Esdras says God raised up his servant David and commanded him to build a city for his name and offer there; after many years the inhabitants forsook God, having a wicked heart like Adam, and God gave the city to its enemies.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "prayer/complaint (historical recital)",
+"criterion": "second-person address to God 'thou ...' recounting past acts"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"links": [
+{
+"ref": "2Sam.7.13",
+"type": "callback",
+"note": "build a house for my name",
+"to": [
+"2Sam.7.12a"
+]
+}
+],
+"metaCandidate": "Destruction of Jerusalem by Babylon",
+"keyTerms": [
+{
+"lemma": "David",
+"gloss": "English (translation)"
+},
+{
+"lemma": "city",
+"gloss": "English (translation)"
+},
+{
+"lemma": "enemies",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.28a",
+"ref": "2Esd.3.28",
+"end": "2Esd.3.31",
+"heb": "Are their deeds then any better that inhabit Babylon, that they should therefore have the dominion over Sion? … For I have seen how thou sufferest them sinning, and hast spared wicked doers: and hast destroyed thy people … Are they then of Babylon better than they of Sion?",
+"claim": "Esdras asks whether Babylon's inhabitants act any better that they should rule Zion, saying he has seen countless impieties there and that God spares the wicked and destroys his people.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "inhabitants of Babylon",
+"ref": "2Esd.3.29",
+"note": "impieties without number, evildoers"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "complaint",
+"criterion": "rhetorical questions to God"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "Are they then of Babylon better than they of Sion?",
+"note": "asks whether Babylon is morally better than Zion"
+},
+"keyTerms": [
+{
+"lemma": "Babylon",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "better",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.3.32a",
+"ref": "2Esd.3.32",
+"end": "2Esd.3.36",
+"heb": "Or is there any other people that knoweth thee beside Israel? … Weigh thou therefore our wickedness now in the balance … Thou shalt find that Israel by name hath kept thy precepts; but not the heathen.",
+"claim": "Esdras asks whether any people knows God besides Israel, notes that the heathen prosper without regard to his commandments, and asks God to weigh both in the balance, asserting that Israel has kept his precepts but the heathen have not.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "the heathen",
+"ref": "2Esd.3.33",
+"note": "they flow in wealth and do not think on God's commandments"
+},
+{
+"evaluator": "Esdras",
+"of": "Israel",
+"ref": "2Esd.3.36",
+"note": "Israel by name kept God's precepts"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "complaint",
+"criterion": "rhetorical questions and appeal to weigh"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "Israel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "balance",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heathen",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.1a",
+"ref": "2Esd.4.1",
+"end": "2Esd.4.4",
+"heb": "the angel that was sent unto me, whose name was Uriel … Thy heart hath gone to far in this world, and thinkest thou to comprehend the way of the most High? … I am sent to shew thee three ways, and to set forth three similitudes before thee",
+"claim": "The angel Uriel, sent to Esdras, asks whether he thinks to comprehend the way of the most High and says he is sent to show three ways and three similitudes; if Esdras answers one, he will show him whence the wicked heart comes.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "the way of the most High",
+"note": "'most High' as a superlative divine title"
+},
+"keyTerms": [
+{
+"lemma": "Uriel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "way of the most High",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.5a",
+"ref": "2Esd.4.5",
+"end": "2Esd.4.9",
+"heb": "weigh me the weight of the fire, or measure me the blast of the wind, or call me again the day that is past. … What man is able to do that … and yet canst thou give me no answer of them.",
+"claim": "Uriel challenges Esdras to weigh fire, measure wind or recall a past day; Esdras says no man can, and Uriel observes that he cannot answer even about things from which he is inseparable, let alone the deep, hell, heaven or paradise.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "fire",
+"gloss": "English (translation)"
+},
+{
+"lemma": "wind",
+"gloss": "English (translation)"
+},
+{
+"lemma": "day",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.10a",
+"ref": "2Esd.4.10",
+"end": "2Esd.4.11",
+"heb": "Thine own things, and such as are grown up with thee, canst thou not know; … How should thy vessel then be able to comprehend the way of the Highest",
+"claim": "Uriel says Esdras cannot know his own things, so his vessel cannot comprehend the way of the Highest or the corruption evident in his sight.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "the way of the Highest",
+"note": "'most High' as a superlative divine title"
+},
+"ambiguity": "'in my sight' may mark Uriel speaking for God.",
+"keyTerms": [
+{
+"lemma": "vessel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "way of the Highest",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.12a",
+"ref": "2Esd.4.12",
+"end": "2Esd.4.12",
+"heb": "It were better that we were not at all, than that we should live still in wickedness, and to suffer, and not to know wherefore.",
+"claim": "Esdras says it would be better not to exist than to live in wickedness and suffer without knowing why.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "Uriel",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "It were better that we were not at all, than that we should live still in wickedness",
+"note": "non-existence ranked above living in wickedness and uncomprehended suffering"
+},
+"keyTerms": [
+{
+"lemma": "better",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.13a",
+"ref": "2Esd.4.13",
+"end": "2Esd.4.18",
+"heb": "I went into a forest into a plain, and the trees took counsel, … Come, let us go and make war against the sea that it may depart away before us … The thought of the wood was in vain, for the fire came and consumed it. … If thou wert judge now betwixt these two, whom wouldest thou begin to justify?",
+"claim": "Uriel tells a fable in which the trees plan war on the sea and the sea on the forest; fire consumes the wood and sand stops the sea, and he asks Esdras whom he would justify.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "fable",
+"criterion": "plants and sea personified as taking counsel and speaking"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that it may depart away before us, and that we may make us more woods",
+"gloss": "",
+"class": "purpose",
+"who": "the trees (in the fable)"
+},
+{
+"marker": "other",
+"heb": "that there also we may make us another country",
+"gloss": "",
+"class": "purpose",
+"who": "the sea (in the fable)"
+}
+],
+"links": [
+{
+"ref": "Judg.9.8",
+"type": "callback",
+"note": "trees taking counsel in a fable",
+"to": [
+"Judg.9.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "forest",
+"gloss": "English (translation)"
+},
+{
+"lemma": "sea",
+"gloss": "English (translation)"
+},
+{
+"lemma": "counsel",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.19a",
+"ref": "2Esd.4.19",
+"end": "2Esd.4.21",
+"heb": "for the ground is given unto the wood, and the sea also hath his place to bear his floods. … they that dwell upon the earth may understand nothing but that which is upon the earth",
+"claim": "Esdras judges both plans foolish; Uriel says he judged rightly and applies it: earth-dwellers understand only earthly things, and only he who dwells above the heavens understands what is above.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "Uriel",
+"of": "Esdras",
+"ref": "2Esd.4.20",
+"note": "'Thou hast given a right judgment' but does not judge himself"
+}
+],
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "earth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heavens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "understand",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.22a",
+"ref": "2Esd.4.22",
+"end": "2Esd.4.25",
+"heb": "wherefore Israel is given up as a reproach to the heathen … why the law of our forefathers is brought to nought, and the written covenants come to none effect, … What will he then do unto his name whereby we are called?",
+"claim": "Esdras asks not about high things but why Israel is made a reproach to the nations, the beloved people handed over, the ancestral law brought to nothing and the written covenants made void, why Israel passes away like locusts, and what God will do for his name.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "Uriel / the Lord",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "law",
+"gloss": "English (translation)"
+},
+{
+"lemma": "written covenants",
+"gloss": "English (translation)"
+},
+{
+"lemma": "name",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.26a",
+"ref": "2Esd.4.26",
+"end": "2Esd.4.27",
+"heb": "The more thou searchest, the more thou shalt marvel; for the world hasteth fast to pass away … for this world is full of unrighteousness and infirmities.",
+"claim": "Uriel says the more Esdras searches the more he will marvel, because the world is hastening to pass away and, full of unrighteousness, cannot hold what is promised to the righteous.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "The more thou searchest, the more thou shalt marvel",
+"note": "proportional comparison of searching and wonder"
+},
+"keyTerms": [
+{
+"lemma": "world",
+"gloss": "English (translation)"
+},
+{
+"lemma": "pass away",
+"gloss": "English (translation)"
+},
+{
+"lemma": "promised",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.28a",
+"ref": "2Esd.4.28",
+"end": "2Esd.4.32",
+"heb": "for the evil is sown, but the destruction thereof is not yet come. … For the grain of evil seed hath been sown in the heart of Adam from the beginning … until the time of threshing come?",
+"claim": "Uriel says evil has been sown but its destruction has not come; the field of evil must pass before good can be sown; a grain of evil seed sown in Adam's heart has produced much ungodliness and will produce more until threshing.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "evil seed",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heart",
+"gloss": "English (translation)"
+},
+{
+"lemma": "threshing",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.33a",
+"ref": "2Esd.4.33",
+"end": "2Esd.4.37",
+"heb": "Do not thou hasten above the most Highest … Did not the souls also of the righteous ask question of these things in their chambers … Uriel the archangel gave them answer … By measure hath he measured the times; and by number hath he numbered the times",
+"claim": "Asked when these things will be, Uriel tells Esdras not to hasten above the most Highest; the souls of the righteous in their chambers asked the same and were answered by Uriel the archangel that it is when the number of seeds is filled, for God has weighed, measured and numbered the times.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "Do not thou hasten above the most Highest",
+"note": "double superlative 'most Highest'; human haste must not be above God"
+},
+"flag": {
+"reason": "4.36 narrates Uriel in the third person within Uriel's own speech; the speaker frame is unclear in this text."
+},
+"keyTerms": [
+{
+"lemma": "times",
+"gloss": "English (translation)"
+},
+{
+"lemma": "measure",
+"gloss": "English (translation)"
+},
+{
+"lemma": "chambers",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.38a",
+"ref": "2Esd.4.38",
+"end": "2Esd.4.39",
+"heb": "even we all are full of impiety. … And for our sakes peradventure it is that the floors of the righteous are not filled, because of the sins of them that dwell upon the earth.",
+"claim": "Esdras confesses all are full of impiety and suggests that perhaps for their sake the floors of the righteous are not filled, because of the sins of earth's inhabitants.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "Uriel / the Lord",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"purposes": [
+{
+"marker": "other",
+"heb": "because of the sins of them that dwell upon the earth",
+"gloss": "",
+"class": "causal",
+"who": "Esdras (conjecture)"
+}
+],
+"keyTerms": [
+{
+"lemma": "impiety",
+"gloss": "English (translation)"
+},
+{
+"lemma": "floors",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.40a",
+"ref": "2Esd.4.40",
+"end": "2Esd.4.43",
+"heb": "Go thy way to a woman with child … In the grave the chambers of souls are like the womb of a woman … even so do these places haste to deliver those things that are committed unto them.",
+"claim": "Uriel compares the chambers of souls in the grave to a womb at term which cannot hold the birth longer; these places hasten to give up what is committed to them.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "chambers of souls",
+"gloss": "English (translation)"
+},
+{
+"lemma": "womb",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.44a",
+"ref": "2Esd.4.44",
+"end": "2Esd.4.46",
+"heb": "Shew me then whether there be more to come than is past, or more past than is to come. … What is past I know, but what is for to come I know not.",
+"claim": "Esdras asks whether more time is to come than has passed, saying he knows the past but not the future.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "Uriel",
+"subject": [
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "whether there be more to come than is past, or more past than is to come",
+"note": "compares the amount of time remaining with the time elapsed"
+},
+"keyTerms": [
+{
+"lemma": "past",
+"gloss": "English (translation)"
+},
+{
+"lemma": "to come",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.47a",
+"ref": "2Esd.4.47",
+"end": "2Esd.4.50",
+"heb": "behold, an hot burning oven passed by before me … as the rain is more than the drops, and as the fire is greater than the smoke … so the quantity which is past did more exceed.",
+"claim": "Esdras sees a burning oven pass leaving smoke and a rain cloud leaving drops; Uriel explains that as rain exceeds drops and fire smoke, so the time past exceeds what remains.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "symbolic vision with interpretation",
+"criterion": "seen tokens ('behold') followed by angelic explanation 'Consider ...'"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "as the rain is more than the drops, and as the fire is greater than the smoke ... so the quantity which is past did more exceed",
+"note": "the time past is greater than the time to come"
+},
+"keyTerms": [
+{
+"lemma": "oven",
+"gloss": "English (translation)"
+},
+{
+"lemma": "cloud",
+"gloss": "English (translation)"
+},
+{
+"lemma": "exceed",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.4.51a",
+"ref": "2Esd.4.51",
+"end": "2Esd.4.52",
+"heb": "May I live, thinkest thou, until that time? … as touching thy life, I am not sent to shew thee; for I do not know it.",
+"claim": "Esdras asks whether he will live to that time; Uriel says he may tell some of the signs but is not sent to tell of his life, which he does not know.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "tokens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "life",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.1a",
+"ref": "2Esd.5.1",
+"end": "2Esd.5.3",
+"heb": "the way of truth shall be hidden, and the land shall be barren of faith. … But iniquity shall be increased above that which now thou seest … And the land, that thou seest now to have root, shalt thou see wasted suddenly.",
+"claim": "Uriel foretells days when earth's inhabitants will be seized in great number, truth hidden, the land barren of faith, iniquity increased beyond the present, and the land suddenly wasted.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "future-tense signs introduced 'behold, the days shall come'"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "iniquity shall be increased above that which now thou seest",
+"note": "future iniquity will exceed present"
+},
+"links": [
+{
+"ref": "Jer.7.32",
+"type": "formula",
+"note": "'behold, the days come'",
+"to": [
+"Jer.7.32a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "tokens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "truth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "faith",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.4a",
+"ref": "2Esd.5.4",
+"end": "2Esd.5.8",
+"heb": "after the third trumpet that the sun shall suddenly shine again in the night … And blood shall drop out of wood, and the stone shall give his voice … And even he shall rule, whom they look not for … And the Sodomitish sea shall cast out fish",
+"claim": "Uriel foretells after the third trumpet the sun shining at night and the moon by day, blood from wood, a speaking stone, the rule of one unexpected, birds fleeing, the Sodomite sea casting out fish, fire, wandering beasts and monstrous births.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "list of future signs 'shall'"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "if the most High grant thee to live",
+"note": "'most High' as a superlative divine title"
+},
+"links": [
+{
+"ref": "Hab.2.11",
+"type": "callback",
+"note": "the stone crying out",
+"to": [
+"Hab.2.9a"
+]
+}
+],
+"ambiguity": "'he shall rule, whom they look not for' is not identified.",
+"keyTerms": [
+{
+"lemma": "trumpet",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sodomitish sea",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.9a",
+"ref": "2Esd.5.9",
+"end": "2Esd.5.12",
+"heb": "And salt waters shall be found in the sweet, and all friends shall destroy one another … Is righteousness that maketh a man righteous gone through thee? And it shall say, No. … they shall labour, but their ways shall not prosper.",
+"claim": "Uriel foretells salt in fresh water, friends destroying one another, wisdom hidden, unrighteousness multiplied, one land asking another whether righteousness has passed through it and being told no, and futile hope and labour.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic prediction",
+"criterion": "list of future signs 'shall'"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "wit",
+"gloss": "English (translation)"
+},
+{
+"lemma": "understanding",
+"gloss": "English (translation)"
+},
+{
+"lemma": "righteousness",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.13a",
+"ref": "2Esd.5.13",
+"end": "2Esd.5.15",
+"heb": "To shew thee such tokens I have leave; and if thou wilt pray again, and weep as now, and fast even days, thou shalt hear yet greater things. … Then I awaked, and an extreme fearfulness went through all my body … So the angel that was come to talk with me held me, comforted me",
+"claim": "Uriel says he is permitted to show these signs and that if Esdras prays, weeps and fasts seven days he will hear greater things; Esdras wakes in terror and the angel holds and comforts him.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "vision closure narrative",
+"criterion": "first-person report of waking 'Then I awaked'"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "thou shalt hear yet greater things",
+"note": "what is to come is greater than what has been shown"
+},
+"divergence": "'fast even days' in the file corresponds to 'seven days' in other editions; the word appears lost (unverified).",
+"flag": {
+"reason": "'fast even days' is likely a defect for 'fast seven days'."
+},
+"keyTerms": [
+{
+"lemma": "tokens",
+"gloss": "English (translation)"
+},
+{
+"lemma": "fast",
+"gloss": "English (translation)"
+},
+{
+"lemma": "greater things",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.16a",
+"ref": "2Esd.5.16",
+"end": "2Esd.5.19",
+"heb": "Salathiel the captain of the people came unto me … Knowest thou not that Israel is committed unto thee in the land of their captivity? … as the shepherd that leaveth his flock in the hands of cruel wolves. … Go thy ways from me, and come not nigh me.",
+"claim": "On the second night Salathiel, captain of the people, asks Esdras where he has been, reminds him that Israel in captivity is committed to him, and urges him not to abandon them like a shepherd leaving his flock to wolves; Esdras sends him away.",
+"speaker": {
+"type": "human",
+"name": "Salathiel",
+"mediator": null
+},
+"addressee": "Esdras",
+"evaluations": [
+{
+"evaluator": "Salathiel",
+"of": "Esdras",
+"ref": "2Esd.5.17",
+"note": "implicitly reproaches him as a shepherd neglecting the flock"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "first-person narration framing another's speech"
+},
+"setting": "Second night of the first vision period, in captivity.",
+"divergence": "Latin 4 Ezra names this leader Phaltiel; 'Salathiel' here differs (unverified).",
+"keyTerms": [
+{
+"lemma": "Salathiel",
+"gloss": "English (translation)"
+},
+{
+"lemma": "captain",
+"gloss": "English (translation)"
+},
+{
+"lemma": "shepherd",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.20a",
+"ref": "2Esd.5.20",
+"end": "2Esd.5.22",
+"heb": "And so I fasted seven days, mourning and weeping, like as Uriel the angel commanded me. … I began to talk with the most High again",
+"claim": "Esdras fasts seven days as Uriel commanded and, his spirit of understanding restored, speaks again to the most High.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "first-person narrative",
+"criterion": "past-tense report of the seer's actions"
+},
+"setting": "Start of the second vision period.",
+"priority": {
+"kind": "ranking",
+"heb": "talk with the most High",
+"note": "'most High' as a superlative divine title"
+},
+"keyTerms": [
+{
+"lemma": "fasted",
+"gloss": "English (translation)"
+},
+{
+"lemma": "seven days",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.23a",
+"ref": "2Esd.5.23",
+"end": "2Esd.5.27",
+"heb": "of all the trees thereof, thou hast chosen thee one only vine … of all builded cities thou hast hallowed Sion unto thyself … among all the multitudes of people thou hast gotten thee one people … thou gavest a law that is approved of all.",
+"claim": "Esdras says to the Lord that from all trees he chose one vine, from all lands one pit, from flowers one lily, from depths one river, from cities Zion, from birds one dove, from cattle one sheep, and from all peoples one people, to whom he gave a law approved by all.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"evaluations": [
+{
+"evaluator": "Esdras",
+"of": "the law",
+"ref": "2Esd.5.27",
+"note": "'a law that is approved of all'"
+}
+],
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "prayer (series of parallel images)",
+"criterion": "repeated 'of all ... thou hast chosen thee one' parallel lines"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"links": [
+{
+"ref": "Song.6.9",
+"type": "callback",
+"note": "'my dove ... is but one'",
+"to": [
+"Song.6.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "vine",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Sion",
+"gloss": "English (translation)"
+},
+{
+"lemma": "one people",
+"gloss": "English (translation)"
+},
+{
+"lemma": "law",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.28a",
+"ref": "2Esd.5.28",
+"end": "2Esd.5.30",
+"heb": "why hast thou given this one people over unto many? … If thou didst so much hate thy people, yet shouldest thou punish them with thine own hands.",
+"claim": "Esdras asks why God handed his one people over to many who denied his promises, and says that if he hated them he should punish them with his own hands.",
+"speaker": {
+"type": "prophet",
+"name": "Esdras",
+"mediator": null
+},
+"addressee": "the Lord",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "complaint",
+"criterion": "question 'why hast thou' addressed to God"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "one people",
+"gloss": "English (translation)"
+},
+{
+"lemma": "scattered",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.31a",
+"ref": "2Esd.5.31",
+"end": "2Esd.5.35",
+"heb": "lovest thou that people better than he that made them? … for my reins pain me every hour, while I labour to comprehend the way of the most High … or why was not my mother’s womb then my grave",
+"claim": "The angel asks whether Esdras loves the people more than their maker; Esdras says no, but he speaks from grief, laboring to understand the most High's way, and asks why he was born to see Israel's travail.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "lovest thou that people better than he that made them?",
+"note": "compares Esdras's love with the maker's love for the people"
+},
+"links": [
+{
+"ref": "Jer.20.17",
+"type": "callback",
+"note": "the mother's womb as grave",
+"to": [
+"Jer.20.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "love",
+"gloss": "English (translation)"
+},
+{
+"lemma": "maker",
+"gloss": "English (translation)"
+},
+{
+"lemma": "womb",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.36a",
+"ref": "2Esd.5.36",
+"end": "2Esd.5.40",
+"heb": "Number me the things that are not yet come … shew me the image of a voice … Like as thou canst do none of these things that I have spoken of, even so canst thou not find out my judgment, or in the end the love that I have promised unto my people.",
+"claim": "The angel sets impossible tasks and says that as Esdras cannot do them, he cannot find out 'my judgment' or the love promised to 'my people'.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"ambiguity": "The angel speaks of 'my judgment' and 'my people', i.e. in God's first person.",
+"keyTerms": [
+{
+"lemma": "judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "love",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.41a",
+"ref": "2Esd.5.41",
+"end": "2Esd.5.42",
+"heb": "what shall they do that have been before me, or we that be now, or they that shall come after us? … I will liken my judgment unto a ring: like as there is no slackness of the last, even so there is no swiftness of the first.",
+"claim": "Esdras asks about those before, present and after; the angel likens 'my judgment' to a ring, without lateness for the last or earliness for the first.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "judgment",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ring",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.43a",
+"ref": "2Esd.5.43",
+"end": "2Esd.5.45",
+"heb": "Couldest thou not make those that have been made, and be now, and that are for to come, at once … The creature may not haste above the maker",
+"claim": "Esdras asks why all generations could not be made at once to hasten judgment; the angel replies that the creature may not hasten above the maker nor the world hold all at once.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"purposes": [
+{
+"marker": "other",
+"heb": "that thou mightest shew thy judgment the sooner",
+"gloss": "",
+"class": "purpose",
+"who": "Esdras (proposed for God)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "The creature may not haste above the maker",
+"note": "the maker ranks above the creature"
+},
+"keyTerms": [
+{
+"lemma": "creature",
+"gloss": "English (translation)"
+},
+{
+"lemma": "maker",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.46a",
+"ref": "2Esd.5.46",
+"end": "2Esd.5.49",
+"heb": "If thou bringest forth children, why dost thou it not together, but one after another? … Even so have I given the womb of the earth to those that be sown in it in their times. … even so have I disposed the world which I created.",
+"claim": "The angel compares the earth to a womb that brings forth in succession and says, in the first person, 'I have given the womb of the earth' and 'disposed the world which I created'.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"keyTerms": [
+{
+"lemma": "womb of the earth",
+"gloss": "English (translation)"
+},
+{
+"lemma": "created",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.50a",
+"ref": "2Esd.5.50",
+"end": "2Esd.5.55",
+"heb": "our mother, of whom thou hast told me that she is young, draweth now nigh unto age. … They that be born in the the strength of youth are of one fashion … how that ye are less of stature than those that were before you.",
+"claim": "Esdras says their mother is aging; the angel answers that children of a woman's youth differ from those of her age, and so present generations are smaller than earlier ones and later ones smaller still, as creation is growing old.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "First vision (chapters 3-5): Esdras in Babylon thirty years after the city's ruin, disputing with the most High and the angel Uriel.",
+"priority": {
+"kind": "ranking",
+"heb": "ye are less of stature than those that were before you",
+"note": "present generations are smaller than earlier"
+},
+"ambiguity": "'our mother' is not named; the context points to the earth.",
+"keyTerms": [
+{
+"lemma": "mother",
+"gloss": "English (translation)"
+},
+{
+"lemma": "stature",
+"gloss": "English (translation)"
+},
+{
+"lemma": "age",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.5.56a",
+"ref": "2Esd.5.56",
+"end": "2Esd.6.6",
+"heb": "shew thy servant by whom thou visitest thy creature. … In the beginning, when the earth was made … Then did I consider these things, and they all were made through me alone, and through none other: by me also they shall be ended, and by none other.",
+"claim": "Esdras asks by whom God visits his creation; the angel, speaking in God's first person, says that before the world's foundations, angels, firmament and sinners existed, he considered these things and all were made through him alone and will be ended by him alone.",
+"speaker": {
+"type": "god",
+"name": "the most High",
+"mediator": "Uriel (the angel)"
+},
+"addressee": "Esdras",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second vision period.",
+"links": [
+{
+"ref": "Isa.44.24",
+"type": "callback",
+"note": "'that maketh all things ... alone'",
+"to": [
+"Isa.44.24a"
+]
+}
+],
+"ambiguity": "The first-person 'through me alone' is spoken by the angel but refers to God.",
+"keyTerms": [
+{
+"lemma": "made",
+"gloss": "English (translation)"
+},
+{
+"lemma": "alone",
+"gloss": "English (translation)"
+},
+{
+"lemma": "ended",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.7a",
+"ref": "2Esd.6.7",
+"end": "2Esd.6.10",
+"heb": "What shall be the parting asunder of the times? … Jacob’s hand held first the heel of Esau. … For Esau is the end of the world, and Jacob is the beginning of it that followeth. … other question, Esdras, ask thou not.",
+"claim": "Asked where the times divide, the angel says that Jacob's hand held Esau's heel at birth: Esau is the end of this world and Jacob the beginning of the next, and Esdras should ask no further.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"links": [
+{
+"ref": "Gen.25.26",
+"type": "back_reference",
+"note": "Jacob's hand holding Esau's heel",
+"to": [
+"Gen.25.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "Jacob",
+"gloss": "English (translation)"
+},
+{
+"lemma": "Esau",
+"gloss": "English (translation)"
+},
+{
+"lemma": "heel",
+"gloss": "English (translation)"
+}
+]
+},
+{
+"id": "2Esd.6.11a",
+"ref": "2Esd.6.11",
+"end": "2Esd.6.16",
+"heb": "shew thy servant the end of thy tokens … Stand up upon thy feet, and hear a mighty sounding voice. … for the word is of the end, and the foundation of the earth is understood.",
+"claim": "Esdras asks to see the end of the signs; the angel tells him to stand and hear a mighty voice, not to fear when the place shakes, because the word concerns the end and the earth's foundation trembles knowing its end must change.",
+"speaker": {
+"type": "other_being",
+"name": "Uriel (the angel)",
+"mediator": null
+},
+"addressee": "Esdras",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating 'And I said ... Then said he' speech between seer and angel"
+},
+"setting": "Second and third vision periods (chapters 6-7): Esdras, after fasting, questions the angel about the end and the world to come.",
+"keyTerms": [
+{
+"lemma": "voice",
+"gloss": "English (translation)"
+},
+{
+"lemma": "end",
+"gloss": "English (translation)"
+},
+{
+"lemma": "foundation",
+"gloss": "English (translation)"
+}
+]
+}
+]

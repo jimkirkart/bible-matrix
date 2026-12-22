@@ -1,0 +1,153 @@
+{
+ "unit": "2Sam-01",
+ "ops": [
+  {
+   "op": "retype",
+   "id": "2Sam.3.6a",
+   "ref": "1Sam.15.28",
+   "type": "callback",
+   "reason": "The passages share only the noun for kingdom; Abner cites an unspecified oath of YHWH, not this verse, so the link is a callback rather than a back reference."
+  },
+  {
+   "op": "renote",
+   "id": "2Sam.3.6a",
+   "ref": "1Sam.15.28",
+   "note": "לְהַעֲבִיר הַמַּמְלָכָה מִבֵּית שָׁאוּל (2 Sam 3:10) / קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ ... וּנְתָנָהּ לְרֵעֲךָ (1 Sam 15:28): shared root מלך in the kingdom taken from Saul; the verbs differ",
+   "reason": "The note now quotes both verses and says \"shared root\"."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.5.1a",
+   "field": "claim",
+   "value": "All the tribes of Israel come to David at Hebron, declaring themselves his bone and flesh, that he led Israel even under Saul, and that YHWH told him he would shepherd his people and be leader over Israel; all the elders of Israel come to the king at Hebron, King David makes a covenant with them before YHWH, and they anoint him king over Israel.",
+   "reason": "In 5:3 the subject of וַיִּכְרֹת לָהֶם ... בְּרִית is King David, not the elders."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.5.1a",
+   "field": "divergence",
+   "value": "5:2 ketiv הייתה מוציא והמבי vs qere הָיִיתָ הַמּוֹצִיא וְהַמֵּבִיא.",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "renote",
+   "id": "2Sam.5.1a",
+   "ref": "Gen.2.23",
+   "note": "עַצְמְךָ וּבְשָׂרְךָ אֲנָחְנוּ (2 Sam 5:1) / עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי (Gen 2:23): shared nouns עֶצֶם and בָּשָׂר for kinship",
+   "reason": "The note quoted the nouns unpointed; both forms are now quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "2Sam.5.1a",
+   "ref": "1Sam.25.30",
+   "note": "וְאַתָּה תִּהְיֶה לְנָגִיד עַל־יִשְׂרָאֵל (2 Sam 5:2) / וְצִוְּךָ לְנָגִיד עַל־יִשְׂרָאֵל (1 Sam 25:30): shared לְנָגִיד עַל־יִשְׂרָאֵל",
+   "reason": "The note quoted the phrase unpointed; it is now quoted as printed in both verses."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.5.6a",
+   "field": "claim",
+   "value": "The narrator states that David marched on the Jebusites at Jerusalem, who taunted that even the blind and lame could repel him; David captured the stronghold of Zion, the city of David, ordered attack via the water channel, which the narrator connects with the saying excluding the blind and lame from the house; David built around from the Millo and went on growing great, and YHWH God of hosts was with him.",
+   "reason": "The clause וַיהוָה אֱלֹהֵי צְבָאוֹת עִמּוֹ is joined by simple waw; the claim no longer makes it a stated cause."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.5.6a",
+   "field": "divergence",
+   "value": "Ketiv שנאו vs qere שְׂנֻאֵי (5:8).",
+   "reason": "The ketiv/qere has been checked against the Westminster Leningrad Codex (OSHB), so the \"Unverified\" tag is removed."
+  },
+  {
+   "op": "renote",
+   "id": "2Sam.7.8a",
+   "ref": "1Sam.16.11",
+   "note": "מֵאַחַר הַצֹּאן (2 Sam 7:8) / רֹעֶה בַּצֹּאן (1 Sam 16:11): shared noun צֹאן for David taken from the flock",
+   "reason": "The note now quotes each verse's own wording; only צֹאן is shared."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.10.6a",
+   "field": "divergence",
+   "value": "v.9 ketiv בישראל / qere יִשְׂרָאֵל (without the preposition).",
+   "reason": "The qere at 10:9 is יִשְׂרָאֵל without the preposition, as checked against OSHB; a qere with the same consonants as the ketiv was misdescribed."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.11.1a",
+   "field": "divergence",
+   "value": "v.1 הַמַּלְאֿכִים is written with an aleph, as for \"messengers\", where the context (the time when kings go out) suggests \"kings\"; WLC marks it as a Leningrad Codex form, not as a ketiv/qere pair.",
+   "reason": "WLC records no qere at 11:1, only a note on the Leningrad form; the description as written/qere is corrected."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.11.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The reading \"kings\" for הַמַּלְאֿכִים and any versional support have not been checked against an edition."
+   },
+   "reason": "The interpretation of the form remains unchecked, and the flag records that status."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.11.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Bathsheba",
+     "ref": "2Sam.11.2",
+     "note": "טוֹבַת מַרְאֶה מְאֹד"
+    }
+   ],
+   "reason": "וְדָוִד יוֹשֵׁב בִּירוּשָׁלִָם is a circumstantial clause, and the text states no evaluation of David here."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.12.15a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "אֵשֶׁת־אוּרִיָּה is a designation of Bathsheba, not an evaluation."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.12.26a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "Most of the entry (12:26, 12:29-31) is narrator report, with Joab's message embedded; the claim already reads as the narrator's statement."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.12.26a",
+   "field": "addressee",
+   "value": null,
+   "reason": "The narrator's report has no addressee, as in neighbouring narrator entries such as 2Sam.10.6a."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.12.26a",
+   "field": "divergence",
+   "value": "מַלְכָּם, LXX \"Milcom their king/god\"; ketiv במלכן, qere בַּמַּלְבֵּן.",
+   "reason": "The ketiv/qere has been checked against OSHB; the LXX reading remains unchecked and is flagged."
+  },
+  {
+   "op": "set",
+   "id": "2Sam.12.26a",
+   "field": "flag",
+   "value": {
+    "reason": "מַלְכָּם may be the god Milcom; treatment of the people (labour or execution) is syntactically uncertain. The reported LXX reading at 12:30 has not been checked against an edition."
+   },
+   "reason": "The LXX part of the divergence remains unchecked, and the flag now records that status."
+  },
+  {
+   "op": "nochange",
+   "id": "2Sam.7.22a",
+   "finding": "EX8: 2 Sam 7:22 ENG \"O LORD God\" for אֲדֹנָי יְהוִה.",
+   "reason": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+  }
+ ],
+ "unitemised": []
+}

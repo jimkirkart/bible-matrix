@@ -1,0 +1,413 @@
+{
+ "book": "Phlm",
+ "date": "2026-12-15",
+ "note": "Written at the end of step 1. The Pass 1 boundaries were listed (ids and ranges only) after the reading notes were written. My reading in notes.md judged 1.8-1.16 possibly one point (the appeal deferred to 1.17); because 1.13-14 and 1.15-16 each also give a distinct reason, I am unsure, and by the brief's rule the Pass 1 passages are left as they are, with the doubt recorded on each and the larger movement recorded as section Phlm.S4.",
+ "passages": [
+  {
+   "range": "1.1-1.3",
+   "point": "Paul, a prisoner of Christ Jesus, with Timothy, addresses Philemon, Apphia, Archippus and the church in the house, and greets them with grace and peace from God the Father and the Lord Jesus Christ.",
+   "boundaryWording": "Εὐχαριστῶ τῷ θεῷ μου",
+   "pass1": [
+    "Phlm.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": "The address and greeting form one unit; the thanksgiving begins at 1.4."
+  },
+  {
+   "range": "1.4-1.7",
+   "point": "Paul thanks God for Philemon's love and faith, prays that the fellowship of his faith become effective, and rejoices that the hearts of the saints have been refreshed through him.",
+   "boundaryWording": "Διό, πολλὴν ἐν Χριστῷ παρρησίαν ἔχων",
+   "pass1": [
+    "Phlm.1.4a"
+   ],
+   "change": "unchanged",
+   "reason": "One thanksgiving with its ground (γάρ, 1.7); Διό at 1.8 draws a consequence and turns to the appeal."
+  },
+  {
+   "range": "1.8-1.12",
+   "point": "Though free to command, Paul appeals through love on behalf of Onesimus, his child begotten in his bonds, once useless and now useful, whom he sends back as his own heart.",
+   "boundaryWording": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν",
+   "pass1": [
+    "Phlm.1.8a"
+   ],
+   "change": "unchanged",
+   "reason": "Left as Pass 1 has it, with a recorded doubt: the clauses of 1.13-16 continue the relative chain on Onesimus and the request is deferred to 1.17, so 1.8-1.16 may be one point. At 1.13 Paul turns from who Onesimus is to why he is sent back rather than kept."
+  },
+  {
+   "range": "1.13-1.14",
+   "point": "Paul would have kept Onesimus to serve him on Philemon's behalf, but would do nothing without Philemon's consent, so that his good deed be voluntary and not compelled.",
+   "boundaryWording": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη",
+   "pass1": [
+    "Phlm.1.13a"
+   ],
+   "change": "unchanged",
+   "reason": "A distinct reason (Philemon's consent); 1.15 gives a further reason (τάχα γάρ) of another kind. Same doubt as 1.8-1.12."
+  },
+  {
+   "range": "1.15-1.16",
+   "point": "Perhaps Onesimus was separated for an hour so that Philemon might have him back forever, no longer as a slave but more than a slave, a beloved brother, both in the flesh and in the Lord.",
+   "boundaryWording": "Εἰ οὖν με ἔχεις κοινωνόν",
+   "pass1": [
+    "Phlm.1.15a"
+   ],
+   "change": "unchanged",
+   "reason": "Its own point (the separation read as having a purpose); οὖν at 1.17 turns to the request itself."
+  },
+  {
+   "range": "1.17-1.20",
+   "point": "Paul asks Philemon to receive Onesimus as he would Paul, pledges in his own hand to repay any wrong or debt, and asks Philemon to refresh his heart.",
+   "boundaryWording": "πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι",
+   "pass1": [
+    "Phlm.1.17a"
+   ],
+   "change": "unchanged",
+   "reason": "The request and pledge form one point, closed by the plea ἀνάπαυσόν μου τὰ σπλάγχνα; 1.21 reflects on the writing as a whole."
+  },
+  {
+   "range": "1.21-1.22",
+   "point": "Paul writes confident that Philemon will obey and do more than asked, and asks for lodging, hoping through their prayers to be granted to them.",
+   "boundaryWording": "Ἀσπάζεταί σε Ἐπαφρᾶς",
+   "pass1": [
+    "Phlm.1.21a"
+   ],
+   "change": "unchanged",
+   "reason": "Confidence and announced visit; the greetings begin at 1.23."
+  },
+  {
+   "range": "1.23-1.25",
+   "point": "Paul conveys the greetings of Epaphras, his fellow prisoner, and of Mark, Aristarchus, Demas and Luke, and closes with the grace of the Lord Jesus Christ.",
+   "boundaryWording": "(end of book)",
+   "pass1": [
+    "Phlm.1.23a"
+   ],
+   "change": "unchanged",
+   "reason": "The closing of the letter. Doubt recorded: the grace (1.25) is a distinct act and might stand as its own passage; kept with 1.23-24 as the closing, as the greeting 1.3 stands with the address."
+  }
+ ],
+ "sections": [
+  {
+   "id": "Phlm.S1",
+   "range": "1.1-1.25",
+   "parent": null,
+   "boundaryWording": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ (1.1) ... Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν (1.25)",
+   "speakers": "Paul (with Timothy named as co-sender) to Philemon, Apphia, Archippus and the church in the house; singular address to Philemon 1.4-1.21; plural address 1.3, 1.22, 1.25.",
+   "intent": {
+    "withinPassage": {
+     "statement": "Paul writes to have Onesimus received by Philemon as Paul himself, no longer as a slave but as a beloved brother.",
+     "basis": "stated",
+     "evidence": "Phlm 1.17: προσλαβοῦ αὐτὸν ὡς ἐμέ; Phlm 1.16: οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν"
+    },
+    "towardFirstAudience": {
+     "statement": "Philemon, with Apphia, Archippus and the church that meets at the house, would hear a personal appeal made openly before the assembly, framed by grace (1.3, 1.25), resting on Philemon's known love, and backed by Paul's pledge and coming visit.",
+     "basis": "inferred",
+     "evidence": "Plural addressees (1.2-3, 1.22, 1.25) with singular address in the body (1.4-1.21). Their town is not named; Colossae is inferred from Col 4.9, 4.17 (authorship record)."
+    },
+    "withinWhole": {
+     "statement": "The letter names the circle of Col 4.7-17 (Onesimus, Archippus, Epaphras, Mark, Aristarchus, Demas, Luke), and Col 4.9 sends Onesimus as 'the faithful and beloved brother'; its thanksgiving, autograph and closing grace repeat Paul's wording elsewhere. No text of Scripture is quoted or cited.",
+     "basis": "stated",
+     "evidence": "Links on the entries; no citation formula in the book (candidates Phlm: none)."
+    }
+   },
+   "relations": [
+    {
+     "other": "Col.4.7a",
+     "note": "The whole letter concerns the Onesimus whom Col 4.9 names as sent with Tychicus; the relation is recorded at passage level (Phlm.1.8a), where the name stands."
+    }
+   ]
+  },
+  {
+   "id": "Phlm.S2",
+   "range": "1.1-1.7",
+   "parent": "Phlm.S1",
+   "boundaryWording": "opens Παῦλος δέσμιος; closes ἀναπέπαυται διὰ σοῦ, ἀδελφέ; Διό (1.8) begins the next",
+   "speakers": "Paul (with Timothy) to all the addressees (1.1-3), then to Philemon in the singular (1.4-7).",
+   "intent": {
+    "withinPassage": {
+     "statement": "Paul greets the household church and gives thanks for Philemon's love and faith, through which the hearts of the saints have been refreshed.",
+     "basis": "stated",
+     "evidence": "Phlm 1.7: ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ"
+    },
+    "towardFirstAudience": {
+     "statement": "The opening sets before Philemon and the church the love already shown, on which the appeal will draw (Διό, 1.8).",
+     "basis": "inferred",
+     "evidence": "Repeated wording 1.7 / 1.20; 1.6 / 1.14; 1.6 / 1.17."
+    },
+    "withinWhole": {
+     "statement": "Repeats Paul's opening formula and thanksgiving wording (Col 1.1-4; Eph 1.15-16; 2 Cor 7.13).",
+     "basis": "stated",
+     "evidence": "Links on Phlm.1.1a and Phlm.1.4a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Phlm.S3",
+   "range": "1.8-1.20",
+   "parent": "Phlm.S1",
+   "boundaryWording": "Διό ... παρακαλῶ (1.8-9) ... ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ (1.20); πεποιθὼς ... ἔγραψά σοι (1.21) begins the next",
+   "speakers": "Paul to Philemon (singular).",
+   "intent": {
+    "withinPassage": {
+     "statement": "Paul appeals, in love and not by command, that Philemon receive Onesimus as Paul himself, taking any debt on himself, and so refresh Paul's heart.",
+     "basis": "stated",
+     "evidence": "Phlm 1.9: διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ; Phlm 1.17: προσλαβοῦ αὐτὸν ὡς ἐμέ; Phlm 1.20: ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ"
+    },
+    "towardFirstAudience": {
+     "statement": "Philemon is left free (1.14) but given every ground to consent: partnership, Paul's pledge, his own debt to Paul, and the a fortiori of 1.16.",
+     "basis": "inferred",
+     "evidence": "1.14, 1.16, 1.17-19."
+    },
+    "withinWhole": {
+     "statement": "Paul's figure of begetting converts (1 Cor 4.15) and his autograph formula (Gal 6.11; Col 4.18) recur here; Colossians speaks of slaves and masters in the flesh and in the Lord (Col 3.22-24; observation).",
+     "basis": "stated",
+     "evidence": "Links on Phlm.1.8a, Phlm.1.17a, Phlm.1.15a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Phlm.S4",
+   "range": "1.8-1.16",
+   "parent": "Phlm.S3",
+   "boundaryWording": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου (1.10) ... ἀδελφὸν ἀγαπητόν ... ἐν κυρίῳ (1.16); Εἰ οὖν (1.17) begins the request",
+   "speakers": "Paul to Philemon (singular).",
+   "intent": {
+    "withinPassage": {
+     "statement": "Paul gives the grounds of his appeal: who Onesimus now is to Paul, why he is sent back, and what his separation may have been for.",
+     "basis": "stated",
+     "evidence": "Phlm 1.10: παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου; Phlm 1.14: ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ; Phlm 1.15: ἵνα αἰώνιον αὐτὸν ἀπέχῃς"
+    },
+    "towardFirstAudience": {
+     "statement": "Philemon hears the case before the request, so that when it comes (1.17) it follows (οὖν) from what he has heard.",
+     "basis": "inferred",
+     "evidence": "Phlm 1.17: Εἰ οὖν"
+    },
+    "withinWhole": {
+     "statement": "See the passage links (1 Cor 4.15; Col 4.9; Col 3.22 observation).",
+     "basis": "stated",
+     "evidence": "Entries Phlm.1.8a, 1.13a, 1.15a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Phlm.S5",
+   "range": "1.21-1.25",
+   "parent": "Phlm.S1",
+   "boundaryWording": "πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι (1.21) ... end of book",
+   "speakers": "Paul to Philemon (1.21-22a, 1.23), to all the addressees in the plural (1.22b, 1.25).",
+   "intent": {
+    "withinPassage": {
+     "statement": "Paul states his confidence that Philemon will do more than asked, announces his hoped-for visit, and closes with greetings and grace.",
+     "basis": "stated",
+     "evidence": "Phlm 1.21: εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις; Phlm 1.22: ἑτοίμαζέ μοι ξενίαν"
+    },
+    "towardFirstAudience": {
+     "statement": "The household would know Paul expects to come and see the outcome, and would hear the greetings of men they knew.",
+     "basis": "inferred",
+     "evidence": "1.22; Col 4.12 (Epaphras ὁ ἐξ ὑμῶν)."
+    },
+    "withinWhole": {
+     "statement": "Closing names and grace shared with Col 4.10-14, Gal 6.18, Phil 4.23; three names recur at 2 Tim 4.10-11 (observation).",
+     "basis": "stated",
+     "evidence": "Links on Phlm.1.23a."
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "refrain",
+   "passages": [
+    "Phlm.1.4a",
+    "Phlm.1.8a",
+    "Phlm.1.17a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.7",
+     "wording": "τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ"
+    },
+    {
+     "ref": "Phlm 1.12",
+     "wording": "τοῦτ’ ἔστιν τὰ ἐμὰ σπλάγχνα"
+    },
+    {
+     "ref": "Phlm 1.20",
+     "wording": "ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ"
+    }
+   ],
+   "status": "finding",
+   "note": "σπλάγχνα three times, the only uses of the word in the letter: the saints' hearts refreshed by Philemon, Onesimus as Paul's heart, Paul's heart to be refreshed."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Phlm.1.4a",
+    "Phlm.1.8a",
+    "Phlm.1.13a",
+    "Phlm.1.15a",
+    "Phlm.1.17a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.7",
+     "wording": "τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ"
+    },
+    {
+     "ref": "Phlm 1.20",
+     "wording": "ναί, ἀδελφέ"
+    },
+    {
+     "ref": "Phlm 1.20",
+     "wording": "ἀνάπαυσόν μου τὰ σπλάγχνα"
+    }
+   ],
+   "status": "observation",
+   "note": "The same three words (σπλάγχνα, ἀναπαύω, vocative ἀδελφέ) end the thanksgiving and the appeal, so that the appeal (1.8-1.20) stands between them. The repetition is plain; that it is meant as a frame is an inference."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Phlm.1.1a",
+    "Phlm.1.23a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.3",
+     "wording": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ"
+    },
+    {
+     "ref": "Phlm 1.25",
+     "wording": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν"
+    }
+   ],
+   "status": "finding",
+   "note": "The letter opens and closes with grace from / of the Lord Jesus Christ, both addressed to all in the plural; this is Paul's letter formula."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Phlm.1.1a",
+    "Phlm.1.8a",
+    "Phlm.1.13a",
+    "Phlm.1.23a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.1",
+     "wording": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ"
+    },
+    {
+     "ref": "Phlm 1.9",
+     "wording": "νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ"
+    },
+    {
+     "ref": "Phlm 1.10",
+     "wording": "ὃν ἐγέννησα ἐν τοῖς δεσμοῖς"
+    },
+    {
+     "ref": "Phlm 1.13",
+     "wording": "ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου"
+    },
+    {
+     "ref": "Phlm 1.23",
+     "wording": "ὁ συναιχμάλωτός μου"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key word: Paul's bonds named at the opening, in the appeal and in the greetings."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Phlm.1.4a",
+    "Phlm.1.13a",
+    "Phlm.1.17a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.6",
+     "wording": "ἡ κοινωνία τῆς πίστεώς σου"
+    },
+    {
+     "ref": "Phlm 1.6",
+     "wording": "παντὸς ἀγαθοῦ"
+    },
+    {
+     "ref": "Phlm 1.14",
+     "wording": "τὸ ἀγαθόν σου"
+    },
+    {
+     "ref": "Phlm 1.17",
+     "wording": "Εἰ οὖν με ἔχεις κοινωνόν"
+    }
+   ],
+   "status": "observation",
+   "note": "Words of the prayer (κοινωνία, ἀγαθόν) return in the appeal (κοινωνός, τὸ ἀγαθόν σου). The repetition is plain; that the appeal names the 'good' and the 'fellowship' the prayer asked for is an inference."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Phlm.1.8a",
+    "Phlm.1.17a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.10",
+     "wording": "Ὀνήσιμον"
+    },
+    {
+     "ref": "Phlm 1.11",
+     "wording": "τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον"
+    },
+    {
+     "ref": "Phlm 1.20",
+     "wording": "ἐγώ σου ὀναίμην ἐν κυρίῳ"
+    }
+   ],
+   "status": "observation",
+   "note": "Play on the name Ὀνήσιμος ('beneficial', from ὀνίνημι): useless / useful, and ὀναίμην. Not stated by the text."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Phlm.1.1a",
+    "Phlm.1.4a",
+    "Phlm.1.8a",
+    "Phlm.1.15a"
+   ],
+   "points": [
+    {
+     "ref": "Phlm 1.1",
+     "wording": "Φιλήμονι τῷ ἀγαπητῷ"
+    },
+    {
+     "ref": "Phlm 1.5",
+     "wording": "ἀκούων σου τὴν ἀγάπην"
+    },
+    {
+     "ref": "Phlm 1.7",
+     "wording": "ἐπὶ τῇ ἀγάπῃ σου"
+    },
+    {
+     "ref": "Phlm 1.9",
+     "wording": "διὰ τὴν ἀγάπην"
+    },
+    {
+     "ref": "Phlm 1.16",
+     "wording": "ἀδελφὸν ἀγαπητόν"
+    }
+   ],
+   "status": "finding",
+   "note": "Repeated key word ἀγάπη / ἀγαπητός: Philemon beloved and loving; Paul appeals through love; Onesimus a beloved brother."
+  }
+ ],
+ "revisions": [
+  {
+   "date": "2026-12-16",
+   "reason": "After step 5: section intents and relations filled in, and the structures recorded, from the finished review and entries. Passage boundaries unchanged."
+  }
+ ]
+}

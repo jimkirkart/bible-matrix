@@ -1,0 +1,53 @@
+{
+ "unit": "2John-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "2John.1.1a",
+   "field": "claim",
+   "value": "The elder writes to an elect lady and her children, whom he and all who know the truth love in truth because of the truth that abides in 'us' and will be with 'us' forever, and declares that grace, mercy and peace will be with 'us' from God the Father and from Jesus Christ the Son of the Father, in truth and love.",
+   "reason": "The text has first-person plurals (ἐν ἡμῖν; μεθ’ ἡμῶν ἔσται; ἔσται μεθ’ ἡμῶν), including the writer, as the gloss renders them; the claim had 'them'."
+  },
+  {
+   "op": "set",
+   "id": "2John.1.7a",
+   "field": "claim",
+   "value": "The elder states that many deceivers have gone out into the world who do not confess Jesus Christ coming in flesh, and that such a one is the deceiver and the antichrist; he warns the readers to watch themselves so as not to lose what 'we' have worked for but to receive a full reward.",
+   "reason": "ἃ εἰργασάμεθα is first-person plural (V-1AMI-P), as the gloss renders it; the claim dropped the subject."
+  },
+  {
+   "op": "set",
+   "id": "2John.1.7a",
+   "field": "divergence",
+   "value": "ἐξῆλθον (1.7) carries the edition's variant siglum (some witnesses εἰσῆλθον, 'entered'); ἀπολέσητε, εἰργασάμεθα and ἀπολάβητε carry variant sigla (some witnesses first-person plural ἀπολέσωμεν / ἀπολάβωμεν, or second-person εἰργάσασθε). Unverified.",
+   "reason": "The siglum on ἐξῆλθον in 1:7 was not listed with the other sigla in the range."
+  },
+  {
+   "op": "set",
+   "id": "2John.1.9a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the elder",
+     "of": "everyone who goes ahead and does not abide in the teaching of the Christ",
+     "ref": "2John.1.9",
+     "note": "θεὸν οὐκ ἔχει: does not have God"
+    },
+    {
+     "evaluator": "the elder",
+     "of": "one who abides in the teaching",
+     "ref": "2John.1.9",
+     "note": "has both the Father and the Son"
+    },
+    {
+     "evaluator": "the elder",
+     "of": "one who comes and does not bring this teaching",
+     "ref": "2John.1.10-11",
+     "note": "is not to be received or greeted; his works are evil (τοῖς ἔργοις αὐτοῦ τοῖς πονηροῖς)"
+    }
+   ],
+   "reason": "The note described the visitor as bringing 'another teaching', whereas 1:10 says only ταύτην τὴν διδαχὴν οὐ φέρει; the elder's verdicts in 1:9 (θεὸν οὐκ ἔχει; has the Father and the Son) were not recorded."
+  }
+ ],
+ "unitemised": []
+}

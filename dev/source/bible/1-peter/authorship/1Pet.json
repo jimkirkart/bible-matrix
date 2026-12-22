@@ -1,0 +1,853 @@
+{
+ "book": "1Pet",
+ "name": "1 Peter",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 Peter 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A1&version=NASB",
+   "states": "'Peter, an apostle of Jesus Christ, To those who reside as aliens, scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, who are chosen'.",
+   "bearing": "Claims authorship by Peter the apostle; names five regions of Asia Minor."
+  },
+  {
+   "ref": "1 Peter 1:14-18",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A14-18&version=NASB",
+   "states": "'Do not be conformed to the former lusts which were yours in your ignorance' ... 'redeemed from your futile way of life inherited from your forefathers'.",
+   "bearing": "Read by many as indicating Gentile converts among the addressees (inference)."
+  },
+  {
+   "ref": "1 Peter 2:10",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A10&version=NASB",
+   "states": "'You once were not a people, but now you are the people of God'.",
+   "bearing": "Same bearing (Hos 1-2 applied to the addressees)."
+  },
+  {
+   "ref": "1 Peter 4:3-4",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+4%3A3-4&version=NASB",
+   "states": "'The time already past is sufficient for you to have carried out the desire of the Gentiles' ... they are surprised you do not run with them.",
+   "bearing": "Same bearing."
+  },
+  {
+   "ref": "1 Peter 4:12-16",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+4%3A12-16&version=NASB",
+   "states": "'Do not be surprised at the fiery ordeal among you' ... 'if anyone suffers as a Christian'.",
+   "bearing": "Suffering for the name 'Christian'; character of the persecution (local or official) not stated."
+  },
+  {
+   "ref": "1 Peter 5:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+5%3A1&version=NASB",
+   "states": "'I exhort the elders among you, as your fellow elder and witness of the sufferings of Christ'.",
+   "bearing": "Claims eyewitness standing."
+  },
+  {
+   "ref": "1 Peter 5:12",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+5%3A12&version=NASB",
+   "states": "'Through Silvanus, our faithful brother (for so I regard him), I have written to you briefly'.",
+   "bearing": "Silvanus' role (secretary, courier or both) is not specified by the phrase dia Silouanou."
+  },
+  {
+   "ref": "1 Peter 5:13",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+5%3A13&version=NASB",
+   "states": "'She who is in Babylon, chosen together with you, sends you greetings, and so does my son, Mark.'",
+   "bearing": "Place of writing named as 'Babylon'; whether Rome (figurative), Mesopotamian Babylon or Babylon in Egypt is not stated."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Peter 3:1",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A1&version=NASB",
+   "states": "'This is now, beloved, the second letter I am writing to you'.",
+   "bearing": "Presupposes an earlier letter from 'Peter' to the same readers; commonly identified with 1 Peter (inference)."
+  },
+  {
+   "ref": "Acts 15:22",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+15%3A22&version=NASB",
+   "states": "Silas is among the leading men sent from Jerusalem with the council's letter.",
+   "bearing": "Silas/Silvanus in the Jerusalem circle; identity with the Silvanus of 1 Pet 5:12 is an inference."
+  },
+  {
+   "ref": "1 Thessalonians 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Thessalonians+1%3A1&version=NASB",
+   "states": "'Paul and Silvanus and Timothy'.",
+   "bearing": "Silvanus as a co-sender of Pauline letters."
+  },
+  {
+   "ref": "Acts 12:12",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+12%3A12&version=NASB",
+   "states": "The house of Mary, mother of John called Mark, where Peter went.",
+   "bearing": "Associates Mark with Peter (cf. 1 Pet 5:13)."
+  },
+  {
+   "ref": "Revelation 17:5",
+   "link": "https://www.biblegateway.com/passage/?search=Revelation+17%3A5&version=NASB",
+   "states": "'Babylon the great, the mother of harlots'.",
+   "bearing": "A figurative 'Babylon' within the canon; identification with Rome is a matter of interpretation (cf. Rev 17:9, 18)."
+  },
+  {
+   "ref": "John 21:18-19",
+   "link": "https://www.biblegateway.com/passage/?search=John+21%3A18-19&version=NASB",
+   "states": "Jesus signifies 'by what kind of death [Peter] would glorify God'.",
+   "bearing": "Peter's death foretold; no date or place."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Papias, reported by Eusebius EH 3.39",
+   "tier": 4,
+   "date": "Papias early 2nd century; reported c. 311-325",
+   "states": "Papias 'uses testimonies from the first Epistle of John and from that of Peter likewise'.",
+   "direct_or_inference": "Direct (Eusebius' report of use)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'One epistle of Peter, that called the first, is acknowledged as genuine.'",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.25",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "1 Peter among the acknowledged books (homologoumena).",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, quoted in Eusebius EH 6.25",
+   "tier": 4,
+   "date": "first half of 3rd century",
+   "states": "Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'.",
+   "direct_or_inference": "Direct",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment",
+   "tier": 4,
+   "date": "commonly dated c. AD 170; debated",
+   "states": "Neither epistle of Peter is mentioned in the surviving text (an Apocalypse of Peter is).",
+   "direct_or_inference": "Direct (silence)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 72 (Bodmer VIII)",
+   "tier": 2,
+   "date": "3rd-4th century (palaeographic)",
+   "states": "Contains 1 Peter 1:1-5:14 complete, copied by the same scribe as Jude and 2 Peter, within a composite miscellaneous codex.",
+   "direct_or_inference": "Direct (manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 1",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Simon Peter, after being bishop of Antioch and preaching to the Dispersion, went to Rome in the second year of Claudius and held the see there twenty-five years, until the last, the fourteenth, year of Nero, when he was crucified head downward. He wrote two catholic epistles, the second of which is considered by many not to be his because of its difference in style from the first. The Gospel of Mark is ascribed to him; the Acts, Gospel, Preaching, Revelation and Judgment under his name are rejected as apocryphal.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7",
+   "tier": 4,
+   "date": "Irenaeus c. AD 180; Eusebius c. 311-325",
+   "states": "Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'.",
+   "direct_or_inference": "Direct (Eusebius' report of Irenaeus' use)",
+   "link": "https://newadvent.org/fathers/250105.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Polycarp, To the Philippians 1.3, 2.1, 8.1; with Eusebius, Ecclesiastical History 4.14.9",
+   "tier": 4,
+   "date": "first half of 2nd century; Eusebius c. 311-325",
+   "states": "Close parallels to 1 Peter, Peter not named: 1.3 'rejoice with joy unspeakable and full of glory' (1 Pet 1:8); 2.1 'girding up your loins' (1 Pet 1:13); 8.1 'who bore our sins in His own body on the tree' (1 Pet 2:24). Eusebius (EH 4.14.9) is reported to state that Polycarp used 'testimonies from the first Epistle of Peter'; that report was not opened in this pass.",
+   "direct_or_inference": "Inference (verbal parallels in Polycarp); the Eusebius report remains to be verified",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched",
+   "note": "Polycarp text verified; Eusebius EH 4.14.9 to be verified"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 4.9.2, 4.16.5, 5.7.2",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus quotes 1 Peter as Peter's: 'and Peter says in his Epistle: \"Whom, not seeing, you love; in whom, though now you see Him not, you have believed\"' (4.9.2; 1 Pet 1:8; New Advent 0103409.htm, opened) and 'for this reason Peter says' with 1 Pet 2:16 (4.16.5; linked page, opened). 5.7.2 was not opened.",
+   "direct_or_inference": "Direct (attribution to Peter at 4.9.2 and 4.16.5); 5.7.2 not opened",
+   "link": "https://www.newadvent.org/fathers/0103416.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, Scorpiace 12",
+   "tier": 4,
+   "date": "c. AD 200-210",
+   "states": "Tertullian and Clement quote 1 Peter as Peter's [reported by auditor, to be verified]",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://www.newadvent.org/fathers/0318.htm",
+   "verified": "fetched; ANF translation of Tertullian, Scorpiace",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Written by Peter (perhaps through Silvanus as secretary) from Rome before his death",
+   "holders": "Conservative scholarship; e.g. the case argued in the linked BYU Religious Studies Center study",
+   "basis": "Self-claim (1:1; 5:1); early and uncontested reception (Papias; EH 3.3); 'Babylon' read as Rome; Silvanus accounting for the Greek style.",
+   "tier": 6,
+   "link": "https://rsc.byu.edu/ministry-peter-chief-apostle/case-petrine-authorship-1-peter",
+   "verified": "fetched; chapter in an edited volume (BYU Religious Studies Center)"
+  },
+  {
+   "position": "Pseudonymous, written in Peter's name in Rome after his death, late first century",
+   "holders": "Most critical scholars, per the linked survey (opened), which also reports G. Stanton dating it under Domitian (c. AD 81) and notes that authorship 'remains contested' (R. Carrier: the 60s; T. Williams: the persecution does not exclude an early date)",
+   "basis": "Polished Greek and use of the Septuagint judged unlike a Galilean fisherman; 'Babylon' as a name for Rome argued to be attested chiefly after AD 70; situation of suffering read as later; Pauline character of the theology.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "The text claims Peter as author (1:1; 5:1); a strand of tier-6 scholarship judges it pseudonymous. Ancient witnesses (Papias via EH 3.39; Origen; Eusebius) treat 1 Peter as genuine and do not record dispute.",
+  "'Babylon' (5:13) is read as Rome by most interpreters; the text does not say so, and literal Babylon has also been proposed. Not resolved by the ancient sources (scripture, material evidence, first-century writers, early Christian writers, early versions and Jewish tradition) examined.",
+  "The Muratorian Fragment, as preserved, omits 1 Peter, while Papias (EH 3.39), Irenaeus (EH 5.8.7), Origen (EH 6.25) and Eusebius (EH 3.3, 3.25) accept it."
+ ],
+ "author": {
+  "summary": "'Peter, an apostle of Jesus Christ' (1:1), writing 'through Silvanus' (5:12). Accepted as Peter's in antiquity (Papias via EH 3.39; EH 3.3); modern scholarship divided.",
+  "detail": "The letter names Peter as apostle (1:1), 'fellow elder and witness of the sufferings of Christ' (5:1), writing 'through Silvanus' (5:12), with Mark 'my son' sending greetings from 'Babylon' (5:13). Papias used it (EH 3.39); Origen and Eusebius count it the acknowledged epistle of Peter (EH 6.25; 3.3; 3.25). 2 Pet 3:1 presupposes an earlier letter of Peter. Modern scholarship is divided between Petrine authorship (with or without Silvanus as secretary) and pseudonymity. Finding: named author Peter; the claim is unchallenged in the ancient witnesses examined and contested in modern scholarship. Irenaeus is reported by Eusebius (EH 5.8.7, fetched) to have taken proofs from 1 Peter; Polycarp's use (EH 4.14.9) and Irenaeus' direct quotations as Peter's are entered on the auditor's report, to be verified."
+ },
+ "composition_date": {
+  "summary": "Not established. If Petrine: before Peter's death (tradition places it under Nero, d. AD 68). If pseudonymous: commonly after 70. Used by Papias (early 2nd century).",
+  "detail": "The letter contains no datable reference. Peter's death is foretold in John 21:18-19 but not dated in the canon; Jerome (De vir. ill. 1) places it in the fourteenth year of Nero (AD 67/68); 1 Clement 5 and EH 2.25 were not opened. Papias' use (EH 3.39) gives a terminus in the early second century (c. 110-130); Polycarp's use (to be verified) would be of similar date; P72 is a later manuscript terminus. No ancient source examined states the year of writing."
+ },
+ "original_audience": {
+  "summary": "'Elect exiles of the dispersion' in Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1): communities suffering 'as Christians' (4:16), including converts from Gentile life (1:14, 18; 4:3).",
+  "detail": "The addressees are named by region (1:1). They are called 'aliens' and 'dispersion' (1:1; 2:11), which some read ethnically (Jewish believers) and others theologically. The text's references to their former 'ignorance', 'futile way of life inherited from your forefathers' and Gentile practices (1:14, 1:18, 4:3-4) and to their having 'once' not been a people (2:10) point to many having been Gentiles; this is inference from direct statements.",
+  "basis": "direct: 1 Pet 1:1, 2:11, 4:12-16; inference: ethnic composition from 1:14, 1:18, 2:10, 4:3-4"
+ },
+ "purpose_then": {
+  "summary": "'Exhorting and testifying that this is the true grace of God. Stand firm in it!' (5:12): to strengthen suffering believers in hope and holy conduct.",
+  "detail": "The letter states its purpose at 5:12: 'exhorting and testifying that this is the true grace of God. Stand firm in it!' It grounds a living hope in the resurrection (1:3), calls for holiness (1:15-16, quoting Lev 11:44), good conduct among the Gentiles (2:12), household and civic order (2:13-3:7), and endurance of suffering as sharing Christ's sufferings (4:12-19)."
+ },
+ "function_in_corpus": {
+  "summary": "2 Pet 3:1 presents itself as a 'second letter', presupposing a first. 1 Peter itself reads Isa 53 (2:22-25), Hos 1-2 (2:10) and Exod 19:6 (2:9) of its addressees.",
+  "detail": "The canon's only reference to 1 Peter is the implied one in 2 Pet 3:1. Internally it applies the scriptures of Israel to its addressees: Exod 19:5-6 (2:9), Hos 1:10, 2:23 (2:10), Isa 53 (2:22-25), Ps 34 (3:10-12), Gen 6-8 (3:20). Among the witnesses it is an acknowledged book (EH 3.3; 3.25)."
+ },
+ "certainty": [
+  {
+   "claim": "The letter claims Peter as author",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Peter is the actual author",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Self-claim and tradition vs critical inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "In use by Papias (early 2nd century)",
+   "tiers": "early Christian writers to c. AD 300",
+   "direct_or_inference": "Direct (Eusebius' report)",
+   "confidence": "High"
+  },
+  {
+   "claim": "'Babylon' denotes Rome",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Date of composition",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Patristic testimony on the place and date of Peter's death: 1 Clement 5 and Dionysius of Corinth and Gaius in EH 2.25 to be read directly in Pass 2 (Jerome, De vir. ill. 1, now cited).",
+  "Polycarp's Letter to the Philippians and its use of 1 Peter (EH 4.14.9), entered on the auditor's report, to be verified.",
+  "Meaning of 'through Silvanus' (5:12): secretary, courier, or both.",
+  "Whether 'Babylon' as a code for Rome is attested before AD 70 (bears on date); Jewish sources cited by scholarship not verified in this pass.",
+  "Verify the auditor's report of Polycarp, To the Philippians 1.3, 2.1, 8.1; with Eusebius, Ecclesiastical History 4.14.9: Close parallels to 1 Peter; Eusebius states that Polycarp used 'testimonies from the first Epistle of Peter'",
+  "Verify the auditor's report of Irenaeus, Against Heresies 4.9.2, 4.16.5, 5.7.2: Irenaeus quotes 1 Peter as Peter's",
+  "Verify the auditor's report of Tertullian, Scorpiace 12; Clement of Alexandria: Tertullian and Clement quote 1 Peter as Peter's"
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Not established. The letter narrates no datable events; its setting is the writing occasion ('Babylon', 5:13).",
+   "positions": []
+  },
+  "written": {
+   "from": null,
+   "to": 130,
+   "basis": "Not established. Lower bound open (the Petrine position has no lower figure). Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: Nero's fourteenth year, AD 67/68); pseudonymous position after 70, bounded above by Papias' use (EH 3.39, c. 110-130).",
+   "positions": [
+    {
+     "label": "Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68)",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130",
+     "from": 70,
+     "to": 130,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "read": {
+   "from": null,
+   "to": 130,
+   "basis": "Received by the churches of the five regions (1:1) after dispatch (analyst's reckoning); same positions as composition.",
+   "positions": [
+    {
+     "label": "Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68); received by the churches of the five regions after dispatch (analyst's reckoning)",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; received after dispatch (analyst's reckoning)",
+     "from": 70,
+     "to": 130,
+     "tiers": "modern critical scholarship; early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "attested": {
+   "year": 130,
+   "witness": "Papias (EH 3.39, c. 110-130) used testimonies from 1 Peter; Irenaeus (EH 5.8.7, c. 180) took proofs from it; Polycarp's use (EH 4.14.9) reported, to be verified"
+  }
+ },
+ "books_json": {
+  "author": "'Peter, an apostle' (1:1), 'through Silvanus' (5:12); accepted anciently (Papias, EH 3.3); modern view divided",
+  "certainty": "Self-claim High; Petrine authorship Contested; date Unknown",
+  "basis": "1 Pet 1:1; 5:1 (fellow elder, witness of Christ's sufferings); 5:12 (through Silvanus); 5:13 (Babylon; Mark). 2 Pet 3:1 presupposes it. Papias used it (EH 3.39); Origen and Eusebius: acknowledged (EH 6.25; 3.3; 3.25). P72 (3rd-4th c.). Not in the Muratorian Fragment as preserved.",
+  "audience": "Elect exiles in Pontus, Galatia, Cappadocia, Asia, Bithynia (1:1), suffering as Christians (4:16), many apparently former Gentiles (1:18; 4:3).",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papias, reported by Eusebius EH 3.39 (Papias early 2nd century; reported c. 311-325). Source type: early Christian writers to c. AD 300. Papias 'uses testimonies from the first Epistle of John and from that of Peter likewise'. Evidence: Direct (Eusebius' report of use).",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'One epistle of Peter, that called the first, is acknowledged as genuine.' Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 1 Peter among the acknowledged books (homologoumena). Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. Neither epistle of Peter is mentioned in the surviving text (an Apocalypse of Peter is). Evidence: Direct (silence).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VIII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains 1 Peter 1:1-5:14 complete, copied by the same scribe as Jude and 2 Peter, within a composite miscellaneous codex. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 1 (AD 392-393). Source type: early versions and Jewish tradition. Simon Peter, after being bishop of Antioch and preaching to the Dispersion, went to Rome in the second year of Claudius and held the see there twenty-five years, until the last, the fourteenth, year of Nero, when he was crucified head downward. He wrote two … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7 (Irenaeus c. AD 180; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'. Evidence: Direct (Eusebius' report of Irenaeus' use).",
+    "link": "https://newadvent.org/fathers/250105.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 1.3, 2.1, 8.1; with Eusebius, Ecclesiastical History 4.14.9 (first half of 2nd century; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Close parallels to 1 Peter, Peter not named: 1.3 'rejoice with joy unspeakable and full of glory' (1 Pet 1:8); 2.1 'girding up your loins' (1 Pet 1:13); 8.1 'who bore our sins in His own body on the tree' (1 Pet 2:24). Eusebius (EH 4.14.9) is reported to … Evidence: Inference (verbal parallels in Polycarp); the Eusebius report remains to be verified.",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.9.2, 4.16.5, 5.7.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes 1 Peter as Peter's: 'and Peter says in his Epistle: \"Whom, not seeing, you love; in whom, though now you see Him not, you have believed\"' (4.9.2; 1 Pet 1:8; New Advent 0103409.htm, opened) and 'for this reason Peter says' with 1 Pet 2:16 … Evidence: Direct (attribution to Peter at 4.9.2 and 4.16.5); 5.7.2 not opened.",
+    "link": "https://www.newadvent.org/fathers/0103416.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Tertullian, Scorpiace 12 (c. AD 200-210). Source type: early Christian writers to c. AD 300. Tertullian and Clement quote 1 Peter as Peter's [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/0318.htm",
+    "verified": "fetched; ANF translation of Tertullian, Scorpiace"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Written by Peter (perhaps through Silvanus as secretary) from Rome before his death Held by: Conservative scholarship; e.g. the case argued in the linked BYU Religious Studies Center study. Basis: Self-claim (1:1; 5:1); early and uncontested reception (Papias; EH 3.3); 'Babylon' read as Rome; Silvanus accounting for the Greek style.",
+    "link": "https://rsc.byu.edu/ministry-peter-chief-apostle/case-petrine-authorship-1-peter",
+    "verified": "fetched; chapter in an edited volume (BYU Religious Studies Center)"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous, written in Peter's name in Rome after his death, late first century Held by: Most critical scholars, per the linked survey (opened), which also reports G. Stanton dating it under Domitian (c. AD 81) and notes that authorship …. Basis: Polished Greek and use of the Septuagint judged unlike a Galilean fisherman; 'Babylon' as a name for Rome argued to be attested chiefly after AD 70; situation of suffering read as later; Pauline …",
+    "link": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The letter claims Peter as author: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Peter is the actual author: confidence Contested; Self-claim and tradition vs critical inference; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "In use by Papias (early 2nd century): confidence High; Direct (Eusebius' report); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "'Babylon' denotes Rome: confidence Moderate; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date of composition: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events; its setting is the writing occasion ('Babylon', 5:13). Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open (the Petrine position has no lower figure). Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: Nero's fourteenth year, AD 67/68); pseudonymous position after 70, bounded above by Papias' use (EH 3.39, c. 110-130). Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130 (AD 70–130; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Received by the churches of the five regions (1:1) after dispatch (analyst's reckoning); same positions as composition. Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68); received by the churches of the five regions after dispatch (analyst's reckoning) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; received after dispatch (analyst's reckoning) (AD 70–130; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Pet 1:1, 2:11, 4:12-16; inference: ethnic composition from 1:14, 1:18, 2:10, 4:3-4",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: by AD 130 (earlier limit not established). First received: by AD 130 (earlier limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Eusebius, Ecclesiastical History 3.39 (BKV, Fribourg)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book III (NPNF2 vol. 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History, Book VI (New Advent)",
+   "link": "https://newadvent.org/fathers/250106.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, tr. B. M. Metzger (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Papyrus 72 (Wikipedia summary of the manuscript)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+   "verified": "fetched"
+  },
+  {
+   "title": "'The Case for Petrine Authorship of 1 Peter' (BYU Religious Studies Center)",
+   "link": "https://rsc.byu.edu/ministry-peter-chief-apostle/case-petrine-authorship-1-peter",
+   "verified": "search"
+  },
+  {
+   "title": "First Epistle of Peter (Wikipedia survey)",
+   "link": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "witnesses[6]",
+   "change": "added witness: Jerome, De viris illustribus 1",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "timeline.written/read.positions[0]",
+   "change": "Peter's death under Nero now sourced to Jerome, De vir. ill. 1 (fetched); tiers named",
+   "reason": "The bound was unsourced."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major); brief rule 3b",
+   "field": "timeline.written/read.positions[1]",
+   "change": "70..None -> 70..130",
+   "reason": "The open upper bound is closed by the earliest direct attestation recorded (Papias' use, EH 3.39), labelled as such."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[7]",
+   "change": "added witness: Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[8]",
+   "change": "added witness: Polycarp, To the Philippians 1.3, 2.1, 8.1; with Eusebius, Ecclesiastical History 4.14.9",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[9]",
+   "change": "added witness: Irenaeus, Against Heresies 4.9.2, 4.16.5, 5.7.2",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[10]",
+   "change": "added witness: Tertullian, Scorpiace 12; Clement of Alexandria",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "author.detail; composition_date.detail",
+   "change": "Irenaeus (fetched) and Polycarp (to be verified) cited; Jerome cited for Peter's death",
+   "reason": "Auditor finding; kept consistent with the timeline."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "conflicts[2]",
+   "change": "the accepting witnesses named",
+   "reason": "Auditor finding."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "prose (summaries, details, basis, conflicts, labels)",
+   "change": "1 bare tier-number phrases replaced by tier names",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "5 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..None -> None..130",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..None -> None..130",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[8]",
+   "change": "verified 'none' -> 'fetched'; direct_or_inference, note, states corrected from the opened page",
+   "reason": "Polycarp opened: 1.3 'rejoice with joy unspeakable and full of glory' (cf. 1 Pet 1:8); 2.1 'Wherefore, girding up your loins' (cf. 1 Pet 1:13); 8.1 'who bore our sins in His own body on the tree' (cf. 1 Pet 2:24). The Polycarp parallels are confirmed; Eusebius 4.14.9 was not opened in this pass and remains to be verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103416.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 4.16, New Advent). 4.16.2: Enoch, 'pleasing God, without circumcision, discharged the office of God's legate to the angels', 'was translated' and is preserved 'as a witness'. 4.16.5: 'for this reason Peter says' with 1 Pet 2:16 ('not ... liberty as a cloak of maliciousness'). AH 4.9.2 and 5.7.2 were not opened (fetch budget refused)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9].states",
+   "change": "4.9.2 confirmed and quoted from https://www.newadvent.org/fathers/0103409.htm (opened); states updated",
+   "reason": "Opened New Advent AH 4.9: 'and Peter says in his Epistle' with 1 Pet 1:8."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'First Epistle of Peter'). Most scholars consider it pseudonymous and postapostolic, expressing the Roman tradition associated with Peter; authorship 'remains contested' (R. Carrier among those allowing authenticity, dating to the 60s); 'Babylon' (5:13) generally read as Rome; G. Stanton ties it to Domitian, c. AD 81; T. Williams argues the persecution does not exclude an early date. 'Late first century' matches only in general; holders given from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[6]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'First Epistle of Peter'). Most scholars consider it pseudonymous and postapostolic, expressing the Roman tradition associated with Peter; authorship 'remains contested' (R. Carrier among those allowing authenticity, dating to the 60s); 'Babylon' (5:13) generally read as Rome; G. Stanton ties it to Domitian, c. AD 81; T. Williams argues the persecution does not exclude an early date. 'Late first century' matches only in general; holders given from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; chapter in an edited volume (BYU Religious Studies Center)\"",
+   "reason": "The page is Frank F. Judd Jr., 'The Case for Petrine Authorship of 1 Peter', in The Ministry of Peter, the Chief Apostle (Provo: Religious Studies Center, 2014), 247-65; it concludes that 'a satisfactory case can be made in favor of Petrine authorship', reads 'Babylon' as 'very likely a code name for Rome', and treats a scribe as only possible ('Peter may have also used a scribe but did not identify him by name'); it cites Papias via Eusebius EH 3.39.15 (on Mark), not EH 3.3, so the EH 3.3 reference in the basis is not supported by this page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/0318.htm\"",
+   "reason": "Tertullian, Scorpiace 12, quotes 1 Peter 2:20 as Peter's words to the Christians of Pontus; the Clement half of the entry remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Tertullian, Scorpiace\"",
+   "reason": "Tertullian, Scorpiace 12, quotes 1 Peter 2:20 as Peter's words to the Christians of Pontus; the Clement half of the entry remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].witness",
+   "change": "\"Tertullian, Scorpiace 12; Clement of Alexandria\" -> \"Tertullian, Scorpiace 12\"",
+   "reason": "Scorpiace 12 introduces Peter's words to the Christians of Pontus ('How great indeed is the glory, if you suffer patiently, without being punished as evildoers', 1 Pet 2:20); no passage of Clement was identified or opened, so Clement should be removed from this entry or entered separately with a passage."
+  }
+ ],
+ "display": {
+  "author": "'Peter, an apostle of Jesus Christ' (1:1), writing 'through Silvanus' (5:12). Accepted as Peter's in antiquity (Papias via EH 3.39; EH 3.3); modern scholarship divided.",
+  "audience": "'Elect exiles of the dispersion' in Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1): communities suffering 'as Christians' (4:16), including converts from Gentile life (1:14, 18; 4:3).",
+  "purpose": "'Exhorting and testifying that this is the true grace of God. Stand firm in it!' (5:12): to strengthen suffering believers in hope and holy conduct.",
+  "function": "2 Pet 3:1 presents itself as a 'second letter', presupposing a first. 1 Peter itself reads Isa 53 (2:22-25), Hos 1-2 (2:10) and Exod 19:6 (2:9) of its addressees.",
+  "dates": "Events: not established. Written: by AD 130 (earlier limit not established). First received: by AD 130 (earlier limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Papias, reported by Eusebius EH 3.39 (Papias early 2nd century; reported c. 311-325). Source type: early Christian writers to c. AD 300. Papias 'uses testimonies from the first Epistle of John and from that of Peter likewise'. Evidence: Direct (Eusebius' report of use).",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/83/",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'One epistle of Peter, that called the first, is acknowledged as genuine.' Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.25 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 1 Peter among the acknowledged books (homologoumena). Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, quoted in Eusebius EH 6.25 (first half of 3rd century). Source type: early Christian writers to c. AD 300. Peter 'has left one acknowledged epistle; perhaps also a second, but this is doubtful'. Evidence: Direct.",
+    "link": "https://newadvent.org/fathers/250106.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Muratorian Fragment (commonly dated c. AD 170; debated). Source type: early Christian writers to c. AD 300. Neither epistle of Peter is mentioned in the surviving text (an Apocalypse of Peter is). Evidence: Direct (silence).",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Papyrus 72 (Bodmer VIII) (3rd-4th century (palaeographic)). Source type: material evidence. Contains 1 Peter 1:1-5:14 complete, copied by the same scribe as Jude and 2 Peter, within a composite miscellaneous codex. Evidence: Direct (manuscript).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 1 (AD 392-393). Source type: early versions and Jewish tradition. Simon Peter, after being bishop of Antioch and preaching to the Dispersion, went to Rome in the second year of Claudius and held the see there twenty-five years, until the last, the fourteenth, year of Nero, when he was crucified head downward. He wrote two … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Irenaeus, as reported in Eusebius, Ecclesiastical History 5.8.7 (Irenaeus c. AD 180; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Irenaeus 'mentions the first Epistle of John, taking many proofs from it, and likewise the first Epistle of Peter'. Evidence: Direct (Eusebius' report of Irenaeus' use).",
+    "link": "https://newadvent.org/fathers/250105.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 1.3, 2.1, 8.1; with Eusebius, Ecclesiastical History 4.14.9 (first half of 2nd century; Eusebius c. 311-325). Source type: early Christian writers to c. AD 300. Close parallels to 1 Peter, Peter not named: 1.3 'rejoice with joy unspeakable and full of glory' (1 Pet 1:8); 2.1 'girding up your loins' (1 Pet 1:13); 8.1 'who bore our sins in His own body on the tree' (1 Pet 2:24). Eusebius (EH 4.14.9) is reported to … Evidence: Inference (verbal parallels in Polycarp); the Eusebius report remains to be verified.",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.9.2, 4.16.5, 5.7.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes 1 Peter as Peter's: 'and Peter says in his Epistle: \"Whom, not seeing, you love; in whom, though now you see Him not, you have believed\"' (4.9.2; 1 Pet 1:8; New Advent 0103409.htm, opened) and 'for this reason Peter says' with 1 Pet 2:16 … Evidence: Direct (attribution to Peter at 4.9.2 and 4.16.5); 5.7.2 not opened.",
+    "link": "https://www.newadvent.org/fathers/0103416.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Tertullian, Scorpiace 12 (c. AD 200-210). Source type: early Christian writers to c. AD 300. Tertullian and Clement quote 1 Peter as Peter's [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/0318.htm",
+    "verified": "fetched; ANF translation of Tertullian, Scorpiace"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Written by Peter (perhaps through Silvanus as secretary) from Rome before his death Held by: Conservative scholarship; e.g. the case argued in the linked BYU Religious Studies Center study. Basis: Self-claim (1:1; 5:1); early and uncontested reception (Papias; EH 3.3); 'Babylon' read as Rome; Silvanus accounting for the Greek style.",
+    "link": "https://rsc.byu.edu/ministry-peter-chief-apostle/case-petrine-authorship-1-peter",
+    "verified": "fetched; chapter in an edited volume (BYU Religious Studies Center)"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous, written in Peter's name in Rome after his death, late first century Held by: Most critical scholars, per the linked survey (opened), which also reports G. Stanton dating it under Domitian (c. AD 81) and notes that authorship …. Basis: Polished Greek and use of the Septuagint judged unlike a Galilean fisherman; 'Babylon' as a name for Rome argued to be attested chiefly after AD 70; situation of suffering read as later; Pauline …",
+    "link": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "The letter claims Peter as author: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Peter is the actual author: confidence Contested; Self-claim and tradition vs critical inference; supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "In use by Papias (early 2nd century): confidence High; Direct (Eusebius' report); supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "'Babylon' denotes Rome: confidence Moderate; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date of composition: confidence Unknown; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: Not established. The letter narrates no datable events; its setting is the writing occasion ('Babylon', 5:13). Positions: ",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Lower bound open (the Petrine position has no lower figure). Petrine position bounded above by Peter's death (Jerome, De vir. ill. 1: Nero's fourteenth year, AD 67/68); pseudonymous position after 70, bounded above by Papias' use (EH 3.39, c. 110-130). Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130 (AD 70–130; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Received by the churches of the five regions (1:1) after dispatch (analyst's reckoning); same positions as composition. Positions: Petrine position: before Peter's death, which Jerome (De vir. ill. 1) places in the fourteenth year of Nero (AD 67/68); received by the churches of the five regions after dispatch (analyst's reckoning) (by AD 68 (earlier limit not established); scripture; early versions and Jewish tradition (Jerome, De vir. ill. 1, year of Peter's death); modern critical scholarship); pseudonymous position (critical scholars surveyed in scholarship[1]; named holders not established in this pass): after 70; upper bound: earliest attestation, Papias' use (EH 3.39; Papias c. 110-130), taken at 130; received after dispatch (analyst's reckoning) (AD 70–130; modern critical scholarship; early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Pet 1:1, 2:11, 4:12-16; inference: ethnic composition from 1:14, 1:18, 2:10, 4:3-4",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

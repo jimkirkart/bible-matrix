@@ -1,0 +1,243 @@
+{
+ "unit": "2Chr-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "2Chr.1.2a",
+   "ref": "Exod.38.1",
+   "note": "Chronicles refers back to the altar Bezalel made ('וּמִזְבַּח הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה בְּצַלְאֵל', 2Chr 1:5); Exod 38:1 records its making ('וַיַּעַשׂ אֶת־מִזְבַּח הָעֹלָה') and 38:2 its bronze overlay.",
+   "reason": "The note quoted Bezalel's full name formula, which stands in Exod 31:2 and 38:22 but not in the cited Exod 38:1; the note now quotes 38:1 and the source verse verbatim."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.2.2a",
+   "field": "claim",
+   "value": "Solomon sends word to Huram king of Tyre, recalling his help to David with cedars, that he is building a house for YHWH's name for incense, the continual showbread and the burnt offerings of morning, evening, sabbaths, new moons and appointed feasts, which are Israel's perpetual obligation.",
+   "reason": "2Chr 2:2 has וַיִּשְׁלַח שְׁלֹמֹה אֶל־חוּרָם … לֵאמֹר; the text does not say that Solomon wrote (only Huram's reply is said to be בִּכְתָב, 2:10)."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.2.2a",
+   "ref": "Num.28.2",
+   "reason": "2Chr 2:3 has וּלְמוֹעֲדֵי and Num 28:2 בְּמוֹעֲדוֹ; the shared common noun 'appointed time' is no link the text itself draws, and the note quoted no shared wording, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.2.4a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "כִּי־גָדוֹל אֱלֹהֵינוּ מִכָּל־הָאֱלֹהִים",
+    "note": "Comparative מִן: Solomon says that 'our God' is greater than all gods."
+   },
+   "reason": "Only כִּי־גָדוֹל אֱלֹהֵינוּ מִכָּל־הָאֱלֹהִים is comparative; 'the heavens and the heavens of heavens cannot contain him' compares nothing, and 'the house is subordinate' was an added inference."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.2.4a",
+   "field": "claim",
+   "value": "Solomon says in his message that the house he is building is great because his God is greater than all gods, yet no one can build God a house since the heavens and highest heavens cannot contain him; Solomon builds only to burn offerings before him.",
+   "reason": "2Chr 2:4 states וְהַבַּיִת אֲשֶׁר־אֲנִי בוֹנֶה גָּדוֹל ('the house I am building is great'), not that it must be; and the message is sent (וַיִּשְׁלַח, 2:2), not said to be written."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.2.12a",
+   "ref": "Exod.31.6",
+   "reason": "2Chr 2:13 (מִן־בְּנוֹת דָּן) and Exod 31:6 (לְמַטֵּה־דָן) share only the tribal name; the text draws no connection between Huram-abi and Oholiab, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.3.1a",
+   "field": "claim",
+   "value": "The narrator states that Solomon began building YHWH's house on Mount Moriah, where there was an appearance to David (נִרְאָה, with no subject named), at the place David prepared on Ornan's threshing floor, in the second month of his fourth year.",
+   "reason": "2Chr 3:1 has אֲשֶׁר נִרְאָה לְדָוִיד אָבִיהוּ without a named subject, as the entry's ambiguity field states; the claim supplied YHWH as subject."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.3.10a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "בְּבֵית־קֹדֶשׁ הַקֳּדָשִׁים",
+    "note": "The superlative 'holy of holies' names the inner room in which the cherubim are made."
+   },
+   "reason": "The superlative קֹדֶשׁ הַקֳּדָשִׁים is recorded as a ranking in 2Chr.3.8a, 2Chr.4.19a and 2Chr.5.7a; the same wording here is recorded in the same way."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.3.10a",
+   "ref": "1Kgs.6.23",
+   "note": "Parallels 1Kgs 6:23-27 ('שְׁנֵי כְרוּבִים'); Kings adds that they were of olive wood and gives their height ('עֶשֶׂר אַמּוֹת קוֹמָתוֹ'), which Chronicles does not state.",
+   "reason": "The note quoted Kings' height clause as though it were shared, but 2Chr 3:10-13 has no height; the note now says the wording belongs to Kings only."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.5.2a",
+   "field": "claim",
+   "value": "The narrator states that Solomon assembled Israel's elders and leaders in Jerusalem at the feast of the seventh month, that the Levites carried the ark and הַכֹּהֲנִים הַלְוִיִּם (the Levitical priests, or the priests and Levites) brought up the ark, the tent of meeting and the holy vessels, while the king and congregation sacrificed innumerable sheep and oxen before the ark.",
+   "reason": "2Chr 5:5 reads הַכֹּהֲנִים הַלְוִיִּם without the conjunction that 1Kgs 8:4 has (וְהַלְוִיִּם); the claim silently followed one reading."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.5.2a",
+   "field": "ambiguity",
+   "value": "הַכֹּהֲנִים הַלְוִיִּם (5:5) may be read 'the Levitical priests' or, as in 1Kgs 8:4 (הַכֹּהֲנִים וְהַלְוִיִּם), 'the priests and the Levites'.",
+   "reason": "The two readings of 5:5 were not disclosed."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.3a",
+   "finding": "speaker typed god/mediator Solomon for the whole entry, though vv.3-4 are Solomon's own blessing",
+   "reason": "The entry's excerpt and most of its range (6:5-6) are YHWH's first-person words quoted by Solomon, which the governing rule types god with the human relayer as mediator; the entry's ambiguity field already records that 6:3-4 are Solomon's own blessing, and the claim attributes them to him."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.7a",
+   "finding": "speaker typed god/mediator Solomon though v.7 is Solomon's own statement",
+   "reason": "The excerpt (6:8-9) is wholly YHWH's first-person word quoted by Solomon, so the god typing with mediator Solomon stands; the point about 6:7 is now recorded in the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.6.7a",
+   "field": "ambiguity",
+   "value": "2Chr 6:7 is Solomon's own statement; the divine words he quotes begin at 6:8.",
+   "reason": "Records that the entry's range opens with Solomon's own words before the quoted divine speech."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.6.22a",
+   "ref": "Exod.22.10",
+   "reason": "2Chr 6:22 has אָלָה and Exod 22:10 שְׁבֻעַת; the passages share no wording and the text draws no connection, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.6.22a",
+   "field": "claim",
+   "value": "Solomon asks that when a man sins against his neighbour and an oath is laid on him and he comes and swears before YHWH's altar in this house, YHWH hear from heaven, act and judge his servants, requiting the wicked by bringing his way on his head and vindicating the righteous according to his righteousness.",
+   "reason": "The former claim was ungrammatical ('when a man sworn by oath') and omitted the altar and the requital clauses of 6:22-23."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.7.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֲשֶׁר הָיָה עֶלְיוֹן describes the house as exalted and sets it against nothing by comparative wording; the reading is flagged as difficult, and the note's contrast with future desolation was an interpretation."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.7.19a",
+   "ref": "Deut.29.23",
+   "note": "'עַל־מֶה עָשָׂה יְהוָה כָּכָה לָאָרֶץ הַזֹּאת' (Deut 29:23), where Chronicles has 'בַּמֶּה עָשָׂה יְהוָה כָּכָה לָאָרֶץ הַזֹּאת'; the answer that they forsook YHWH follows at Deut 29:24 and 2Chr 7:22.",
+   "reason": "The note quoted עַל אֲשֶׁר עָזְבוּ אֶת־בְּרִית יְהוָה, which stands in Deut 29:24, not the cited 29:23; the note now quotes 29:23 verbatim and describes 29:24."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.8.1a",
+   "ref": "1Kgs.9.17",
+   "note": "'וַיִּבֶן שְׁלֹמֹה … וְאֶת־בֵּית חֹרֹן תַּחְתּוֹן' (1Kgs 9:17), where Chronicles has 'וְאֶת־בֵּית חוֹרוֹן הַתַּחְתּוֹן'; Kings continues at 9:18 with Baalath and Tamar (ketiv) in the wilderness.",
+   "reason": "The note quoted וְאֶת־בַּעֲלָת וְאֶת־תמר בַּמִּדְבָּר, which stands in 1Kgs 9:18, not the cited 9:17; the note now quotes 9:17 and describes 9:18."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.1.7",
+   "finding": "ENG stray comma 'did God, appear'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.2.2",
+   "finding": "ENG missing space 'therein,even'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "nochange",
+   "id": "2Chr.6.32",
+   "finding": "ENG 'when be shall come' for 'he'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.8.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "2Chr 8:11 is the narrator's report of Solomon's act, with his reason quoted inside it (כִּי אָמַר); the claim itself begins 'The narrator states', and the entry is typed accordingly."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.8.11a",
+   "field": "addressee",
+   "value": "readers of the record",
+   "reason": "With the speaker typed narrator, the addressee follows the neighbouring narrator entries of the unit (for example 2Chr.8.1a)."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.9.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֵין כֶּסֶף נֶחְשָׁב … לִמְאוּמָה says silver was reckoned as nothing; it contains no comparative wording, and the note's 'gold so outweighed silver' was an inference."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.9.25a",
+   "ref": "Gen.15.18",
+   "reason": "2Chr 9:26 (מִן־הַנָּהָר) and Gen 15:18 (עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת) share only the common noun 'river'; the text draws no connection to the promise to Abram, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.9.25a",
+   "field": "claim",
+   "value": "The narrator states that Solomon had 4,000 stalls for horses and chariots and 12,000 horsemen, ruled over all kings from the River to the land of the Philistines and the Egyptian border, made silver as common as stones and cedar as sycomores in Jerusalem, and imported horses from Egypt and all lands.",
+   "reason": "2Chr 9:26 says מִן־הַנָּהָר ('from the River') without naming the Euphrates; the claim now keeps the text's wording."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.10.12a",
+   "ref": "1Kgs.12.12",
+   "note": "Parallel account: 'יָרָבְעָם וְכָל־הָעָם אֶל־רְחַבְעָם בַּיּוֹם הַשְּׁלִישִׁי' (1Kgs 12:12), where Chronicles writes 'הַשְּׁלִשִׁי'.",
+   "reason": "The note ('parallel account') quoted no shared wording; it now quotes the shared wording verbatim."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.11.18a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וַיֶּאֱהַב רְחַבְעָם אֶת־מַעֲכָה בַת־אַבְשָׁלוֹם מִכָּל־נָשָׁיו וּפִילַגְשָׁיו",
+    "note": "Comparative מִן: Rehoboam loved Maacah more than all his wives and concubines."
+   },
+   "reason": "The comparative stands, but the note added that Abijah's appointment followed 'in consequence', a causal link the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.12.7a",
+   "field": "claim",
+   "value": "YHWH tells Shemaiah that because the leaders humbled themselves he will not destroy them nor pour out his wrath on Jerusalem by Shishak, but they will become Shishak's servants so that they may know his service and the service of the kingdoms of the lands.",
+   "reason": "2Chr 12:8 reads וְיֵדְעוּ עֲבוֹדָתִי וַעֲבוֹדַת מַמְלְכוֹת הָאֲרָצוֹת; 'the difference between' is an interpretation the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.12.13a",
+   "field": "priority",
+   "value": null,
+   "reason": "אֲשֶׁר־בָּחַר יְהוָה … מִכֹּל שִׁבְטֵי יִשְׂרָאֵל is a partitive of election (chosen out of all the tribes), not comparative wording."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.13.4a",
+   "ref": "2Chr.10.19",
+   "reason": "2Chr 13:6 has וַיִּמְרֹד עַל־אֲדֹנָיו and 10:19 וַיִּפְשְׁעוּ יִשְׂרָאֵל בְּבֵית דָּוִיד; the passages share no wording and the link rested on theme only."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.8.14a",
+   "ref": "1Chr.24.1",
+   "note": "David's divisions of the priests ('מַחְלְקוֹתָם', 1Chr 24:1), recalled in 'אֶת־מַחְלְקוֹת הַכֹּהֲנִים' set up 'כְּמִשְׁפַּט דָּוִיד־אָבִיו' (2Chr 8:14); shared root.",
+   "reason": "The quoted 'לְמַחְלְקוֹתָם' stands in neither passage (1Chr 24:1 has מַחְלְקוֹתָם, 2Chr 8:14 מַחְלְקוֹת and בְּמַחְלְקוֹתָם); the note now quotes the actual forms in both passages."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,200 @@
+{
+ "unit": "Luke-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Luke.21.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); temporal precedence is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.21.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "Πρὸ δὲ τούτων πάντων marks temporal precedence; it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Luke.22.3a",
+   "ref": "Luke.4.13",
+   "reason": "Luke 4:13 (ὁ διάβολος ἀπέστη ἀπ’ αὐτοῦ ἄχρι καιροῦ) and 22:3 (Εἰσῆλθεν δὲ Σατανᾶς) share no wording, and the text does not draw the connection; the link rested on narrative sequence only."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.3a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter was the removed Luke 4:13 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "Luke.22.31a",
+   "ref": "Job.1.11",
+   "reason": "Job 1:11 contains neither the Hebrew הַשָּׂטָן (which stands in 1:9 and 1:12) nor wording shared with Luke 22:31, and the Greek OT names the adversary ὁ διάβολος, not Σατανᾶς; the link was thematic."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.31a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter was the removed Job link."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.22.35a",
+   "ref": "Luke.9.3",
+   "note": "Shared lemma: 'πήρας' (22:35) and 'μήτε πήραν' (9:3), at the sending of the twelve ('ἀπέστειλα' in 22:35; the sending verb stands in 9:2). The full set of purse, bag and sandals matches Luke 10:4, not 9:3.",
+   "reason": "The note assigned the three items of 22:35 to Luke 9:3, which lacks purse and sandals; the shared word is now quoted and the closer match in 10:4 is stated."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.22.35a",
+   "ref": "Isa.53.12",
+   "note": "Luke 'Καὶ μετὰ ἀνόμων ἐλογίσθη'; Hebrew 'וְאֶת־פֹּשְׁעִים נִמְנָה'; Greek OT (Swete) 'καὶ ἐν τοῖς ἀνόμοις ἐλογίσθη'. Luke is closer to the Greek but agrees with neither exactly.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.35a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the quotation wording, has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.41a",
+   "field": "priority",
+   "value": null,
+   "reason": "μὴ τὸ θέλημά μου ἀλλὰ τὸ σόν is a 'not X but Y' antithesis; it contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.49a",
+   "field": "claim",
+   "value": "Those around Jesus ask whether to strike with the sword; one of them cuts off the right ear of the high priest's slave; Jesus says 'Ἐᾶτε ἕως τούτου' (either 'No more of this' to the disciples or 'Permit this much' to the captors) and, touching the ear, heals him.",
+   "reason": "Ἐᾶτε ἕως τούτου may be addressed to the disciples or to the captors; the claim chose one sense without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.49a",
+   "field": "gloss",
+   "value": "Lord, shall we strike with the sword? … one of them struck the slave of the high priest and took off his right ear … Let it be, no more of this (or: permit this much); and touching the ear he healed him.",
+   "reason": "The gloss now discloses the second sense of Ἐᾶτε ἕως τούτου."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.49a",
+   "field": "ambiguity",
+   "value": "The disciple who strikes is not named. Ἐᾶτε ἕως τούτου (22.51) may be addressed to the disciples ('stop, no more') or to the captors ('permit this much').",
+   "reason": "The recognised ambiguity of the saying was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.23.27a",
+   "ref": "Hos.10.8",
+   "note": "Luke 23:30 'ἄρξονται λέγειν τοῖς ὄρεσιν· Πέσετε ἐφ’ ἡμᾶς, καὶ τοῖς βουνοῖς· Καλύψατε ἡμᾶς'; Greek OT (Swete) 'καὶ ἐροῦσιν τοῖς ὄρεσιν Καλύψατε ἡμᾶς, καὶ τοῖς βουνοῖς Πέσατε ἐφʼ ἡμᾶς'; Hebrew 'וְאָמְרוּ לֶהָרִים כַּסּוּנוּ וְלַגְּבָעוֹת נִפְלוּ עָלֵינוּ'. Luke reverses the two verbs relative to both.",
+   "reason": "The former note presented ἐροῦσιν τοῖς ὄρεσιν as Luke's wording, but Luke 23:30 reads ἄρξονται λέγειν; Luke's wording is now quoted, and the Greek, checked in the Septuagint of Swete, is quoted as printed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Luke.23.27a",
+   "ref": "Luke.21.23",
+   "reason": "Luke 21:23 (ταῖς θηλαζούσαις) and 23:29 (μαστοὶ οἳ οὐκ ἔθρεψαν) share a theme, not wording, and the text does not draw the connection."
+  },
+  {
+   "op": "set",
+   "id": "Luke.23.27a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the Hosea comparison, has now been checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "retarget",
+   "id": "Luke.24.4a",
+   "ref": "Luke.18.32",
+   "new": "Luke.18.33",
+   "note": "Shared wording: 'τῇ τρίτῃ ἡμέρᾳ ἀναστῆναι' (24:7) and 'τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστήσεται' (18:33); the handing over stands in 18:32.",
+   "reason": "The note quoted τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστήσεται, which stands in 18:33, not 18:32; the link is moved to the verse that holds the quoted words."
+  },
+  {
+   "op": "set",
+   "id": "Luke.24.4a",
+   "field": "flag",
+   "value": {
+    "reason": "Variant at 24:6a (οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη) unverified."
+   },
+   "reason": "The divergence field records a real variant, and every stated variant is flagged as unverified."
+  },
+  {
+   "op": "rmlink",
+   "id": "Luke.24.50a",
+   "ref": "Luke.1.9",
+   "reason": "Luke 1:9 and 24:53 share only the temple setting (ναόν / ἱερῷ, different nouns) and no wording; the link was structural and thematic."
+  },
+  {
+   "op": "set",
+   "id": "Luke.24.50a",
+   "field": "flag",
+   "value": {
+    "reason": "Ascension clause and worship clause (24:51-52) textually disputed; unverified."
+   },
+   "reason": "The Luke 1:9 link has been removed; the textual matter remains."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.22.19a",
+   "ref": "Jer.31.31",
+   "note": "Luke 'ἡ καινὴ διαθήκη'; Hebrew 'בְּרִית חֲדָשָׁה'; Greek OT (Swete, Jer 38:31) 'διαθήκην καινήν'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 38:31 in Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.22.19a",
+   "ref": "Exod.24.8",
+   "note": "Shared lemmas: Luke 'ἡ καινὴ διαθήκη ἐν τῷ αἵματί μου'; Hebrew 'הִנֵּה דַם־הַבְּרִית'; Greek OT (Swete) 'τὸ αἷμα τῆς' followed by διαθήκης (split by a line break in the digital text).",
+   "reason": "The wording has been checked in the Hebrew and in the Septuagint of Swete; the shared lemmas are now quoted in both passages."
+  },
+  {
+   "op": "set",
+   "id": "Luke.22.19a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual uncertainty of 22:19b-20 (the 'longer text'); unverified."
+   },
+   "reason": "The OT comparisons have now been checked in the Hebrew and in the Septuagint of Swete; the textual uncertainty remains."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.23.35a",
+   "ref": "Ps.22.8",
+   "note": "Shared lemma: Luke 'ἐξεμυκτήριζον'; Greek OT (Swete, Ps 21:8) 'ἐξεμυκτήρισάν με'; Hebrew 'יַלְעִגוּ לִי'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 21:8 in Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.23.35a",
+   "ref": "Ps.69.22",
+   "note": "Shared lemma: Luke 23:36 'ὄξος προσφέροντες αὐτῷ'; Greek OT (Swete, Ps 68:22) 'ἐπότισάν με ὄξος'; Hebrew 'חֹמֶץ'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 68:22 in Swete."
+  },
+  {
+   "op": "set",
+   "id": "Luke.23.35a",
+   "field": "flag",
+   "value": {
+    "reason": "Psalm links rest on single shared words; the variant at 23:38 is unverified."
+   },
+   "reason": "The Psalm wording has now been checked in the Hebrew and in the Septuagint of Swete; the slightness of the links and the variant remain."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.24.22a",
+   "ref": "Luke.24.4",
+   "note": "The women report 'ὀπτασίαν ἀγγέλων ἑωρακέναι' (24:23), retelling the scene of 24:4, where the figures are 'ἄνδρες δύο'.",
+   "reason": "The note quoted the nominative ἄγγελοι, which stands in neither verse; the forms actually printed in both passages are now quoted, and the connection is the one the text draws in the report."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,5987 @@
+{
+ "batch": "k07",
+ "complete": true,
+ "new_kinds": [
+  {
+   "kind": "wish",
+   "definition": "Optative expression of the speaker's desire or longing, not addressed to God as a prayer, not a blessing or curse pronounced on another, and not a command to the hearer",
+   "markers": "מִי יִתֵּן; לוּ; jussive or cohortative of desire without vocative address to God"
+  },
+  {
+   "kind": "oath_of_clearance",
+   "definition": "Sworn declaration of past innocence under conditional self-imprecation: the speaker invokes a penalty on himself if he has committed a named wrong",
+   "markers": "אִם + qatal/yiqtol of the offence followed by a jussive or yiqtol penalty on the speaker (Job 31)"
+  }
+ ],
+ "claims": {
+  "Job.1.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אִישׁ הָיָה; תָּם וְיָשָׁר evaluative predicates",
+   "basis": "narrator introduces Job and characterises him"
+  },
+  "Job.1.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּוָּלְדוּ wayyiqtol; numbers",
+   "basis": "report of family and wealth"
+  },
+  "Job.1.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְהֶעֱלָה עֹלוֹת; כִּי אָמַר אִיּוֹב",
+   "basis": "report of Job's habitual sacrifices"
+  },
+  "Job.1.6a": {
+   "kind": "verdict",
+   "also": [
+    "assertion",
+    "question"
+   ],
+   "marker": "כִּי אֵין כָּמֹהוּ בָּאָרֶץ תָּם וְיָשָׁר; הֲשַׂמְתָּ לִבְּךָ",
+   "basis": "YHWH's commendation of Job within the narrated council"
+  },
+  "Job.1.9a": {
+   "kind": "question",
+   "also": [
+    "assertion",
+    "command"
+   ],
+   "marker": "הַחִנָּם יָרֵא; שְׁלַח־נָא יָדְךָ; אִם־לֹא ... יְבָרֲכֶךָּ",
+   "basis": "the satan's challenge in question form"
+  },
+  "Job.1.12a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "הִנֵּה ... בְּיָדֶךָ; אַל־תִּשְׁלַח יָדֶךָ",
+   "basis": "YHWH's grant and limit"
+  },
+  "Job.1.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "messenger's report qatal וַתִּפֹּל שְׁבָא",
+   "basis": "messenger report of disaster"
+  },
+  "Job.1.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֵשׁ אֱלֹהִים נָפְלָה",
+   "basis": "messenger reports of disaster"
+  },
+  "Job.1.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְהִנֵּה רוּחַ גְּדוֹלָה בָּאָה",
+   "basis": "report of children's death"
+  },
+  "Job.1.20a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יְהִי שֵׁם יְהוָה מְבֹרָךְ",
+   "basis": "Job's blessing of YHWH's name in grief"
+  },
+  "Job.1.22a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "לֹא־חָטָא אִיּוֹב",
+   "basis": "narrator's judgement on Job"
+  },
+  "Job.2.1a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְעֹדֶנּוּ מַחֲזִיק בְּתֻמָּתוֹ; חִנָּם",
+   "basis": "YHWH's renewed commendation"
+  },
+  "Job.2.4a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "עוֹר בְּעַד־עוֹר; הִנּוֹ בְיָדֶךָ אַךְ ... שְׁמֹר",
+   "basis": "satan's claim; YHWH's grant with restriction"
+  },
+  "Job.2.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיַּךְ wayyiqtol",
+   "basis": "report of the affliction"
+  },
+  "Job.2.9a": {
+   "kind": "question",
+   "also": [
+    "verdict",
+    "command"
+   ],
+   "marker": "בָּרֵךְ אֱלֹהִים וָמֻת; הֲ...נְקַבֵּל; לֹא־חָטָא",
+   "basis": "Job's rhetorical question in reply to his wife; narrator's verdict"
+  },
+  "Job.2.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּשְׁמְעוּ ... וַיֵּשְׁבוּ",
+   "basis": "report of friends' arrival"
+  },
+  "Job.3.1a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "וַיְקַלֵּל אֶת־יוֹמוֹ",
+   "basis": "narrated introduction to Job's curse"
+  },
+  "Job.3.3a": {
+   "kind": "blessing_curse",
+   "also": [
+    "lament"
+   ],
+   "marker": "יֹאבַד יוֹם jussive; יְהִי חֹשֶׁךְ",
+   "basis": "curse on the day of birth"
+  },
+  "Job.3.8a": {
+   "kind": "blessing_curse",
+   "also": [
+    "lament"
+   ],
+   "marker": "יִקְּבֻהוּ אֹרְרֵי־יוֹם jussive",
+   "basis": "curse on the night"
+  },
+  "Job.3.11a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "לָמָּה לֹּא מֵרֶחֶם אָמוּת",
+   "basis": "why-lament"
+  },
+  "Job.3.17a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שָׁם ... יָנוּחוּ",
+   "basis": "lament depicting rest in death"
+  },
+  "Job.3.20a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "לָמָּה יִתֵּן לְעָמֵל אוֹר",
+   "basis": "why-lament on life given to the miserable"
+  },
+  "Job.3.24a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "פַחַד פָּחַדְתִּי; לֹא שָׁלַוְתִּי",
+   "basis": "first-person complaint"
+  },
+  "Job.4.1a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הֲלֹא יִרְאָתְךָ כִּסְלָתֶךָ",
+   "basis": "Eliphaz's rebuke by rhetorical question"
+  },
+  "Job.4.7a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "זְכָר־נָא מִי הוּא נָקִי אָבָד; כַּאֲשֶׁר רָאִיתִי",
+   "basis": "rhetorical claim that the innocent do not perish"
+  },
+  "Job.4.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְאֵלַי דָּבָר יְגֻנָּב",
+   "basis": "vision report"
+  },
+  "Job.4.17a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַאֱנוֹשׁ מֵאֱלוֹהַ יִצְדָּק",
+   "basis": "oracle content in rhetorical question"
+  },
+  "Job.5.1a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "question"
+   ],
+   "marker": "קְרָא־נָא הֲיֵשׁ עוֹנֶךָּ; כִּי־אָדָם לְעָמָל יוּלָּד",
+   "basis": "challenge followed by doctrine of retribution"
+  },
+  "Job.5.8a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "אֲנִי אֶדְרֹשׁ אֶל־אֵל; עֹשֶׂה גְדֹלוֹת participial hymn",
+   "basis": "counsel by example with hymnic predication of God"
+  },
+  "Job.5.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מֵפֵר מַחְשְׁבוֹת participial predication",
+   "basis": "statement of God's acts"
+  },
+  "Job.5.17a": {
+   "kind": "blessing_curse",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "אַשְׁרֵי אֱנוֹשׁ; אַל־תִּמְאָס",
+   "basis": "beatitude on the disciplined and prohibition"
+  },
+  "Job.5.19a": {
+   "kind": "promise",
+   "also": [
+    "prediction"
+   ],
+   "marker": "יַצִּילֶךָּ yiqtol; בְּשֵׁשׁ ... וּבְשֶׁבַע",
+   "basis": "assurances of God's deliverance; Eliphaz commits God, not himself"
+  },
+  "Job.5.27a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "כֶּן־הִיא; שְׁמָעֶנָּה וְאַתָּה דַע־לָךְ",
+   "basis": "attestation that the teaching is true"
+  },
+  "Job.6.1a": {
+   "kind": "lament",
+   "also": [
+    "wish"
+   ],
+   "marker": "לוּ שָׁקוֹל יִשָּׁקֵל; חִצֵּי שַׁדַּי עִמָּדִי",
+   "basis": "complaint of anguish"
+  },
+  "Job.6.8a": {
+   "kind": "wish",
+   "also": [
+    "lament"
+   ],
+   "marker": "מִי־יִתֵּן תָּבוֹא שֶׁאֱלָתִי",
+   "basis": "wish that God crush him"
+  },
+  "Job.6.14a": {
+   "kind": "verdict",
+   "also": [
+    "lament"
+   ],
+   "marker": "אַחַי בָּגְדוּ כְמוֹ־נָחַל",
+   "basis": "charge that friends are treacherous"
+  },
+  "Job.6.24a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "הוֹרוּנִי; הֲיֵשׁ־בִּלְשׁוֹנִי עַוְלָה",
+   "basis": "demand to be shown his error"
+  },
+  "Job.7.1a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "הֲלֹא־צָבָא לֶאֱנוֹשׁ; יָמַי קַלּוּ",
+   "basis": "complaint on human toil and his days"
+  },
+  "Job.7.7a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament"
+   ],
+   "marker": "זְכֹר כִּי־רוּחַ חַיָּי",
+   "basis": "plea to God to remember"
+  },
+  "Job.7.11a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "לֹא אֶחֱשָׂךְ פִּי; הֲיָם־אָנִי",
+   "basis": "complaint addressed to God"
+  },
+  "Job.7.17a": {
+   "kind": "question",
+   "also": [
+    "lament"
+   ],
+   "marker": "מָה־אֱנוֹשׁ כִּי תְגַדְּלֶנּוּ; לָמָּה",
+   "basis": "complaint in questions to God"
+  },
+  "Job.8.1a": {
+   "kind": "question",
+   "also": [
+    "assertion",
+    "promise"
+   ],
+   "marker": "הַאֵל יְעַוֵּת מִשְׁפָּט; וְהָיָה ... יִשְׂגֶּה",
+   "basis": "rhetorical defence of God's justice with conditional assurance"
+  },
+  "Job.8.8a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שְׁאַל־נָא לְדֹר רִישׁוֹן",
+   "basis": "instruction to consult the ancients"
+  },
+  "Job.8.11a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הֲיִגְאֶה־גֹּמֶא; כֵּן אָרְחוֹת",
+   "basis": "analogy on the fate of the godless"
+  },
+  "Job.8.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רָטֹב הוּא descriptive simile",
+   "basis": "plant analogy on the wicked"
+  },
+  "Job.8.20a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "הֶן־אֵל לֹא יִמְאַס־תָּם; עַד־יְמַלֵּה",
+   "basis": "statement of God's justice with forecast for Job"
+  },
+  "Job.9.1a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וּמַה־יִּצְדַּק אֱנוֹשׁ עִם־אֵל",
+   "basis": "rhetorical question on contending with God"
+  },
+  "Job.9.5a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "הַמַּעְתִּיק הָרִים participial hymn",
+   "basis": "hymnic description of God's power"
+  },
+  "Job.9.11a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "הֵן יַעֲבֹר עָלַי; מִי־יֹאמַר אֵלָיו",
+   "basis": "statement of God's unopposable power"
+  },
+  "Job.9.14a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְהִרְבָּה פְצָעַי חִנָּם; פִּי יַרְשִׁיעֵנִי",
+   "basis": "complaint that he cannot answer God"
+  },
+  "Job.9.21a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "תָּם־אָנִי; תָּם וְרָשָׁע הוּא מְכַלֶּה",
+   "basis": "self-declaration of innocence and charge against God's governance"
+  },
+  "Job.9.25a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "יָמַי קַלּוּ; יָדַעְתִּי כִּי־לֹא תְנַקֵּנִי",
+   "basis": "complaint of fleeting days and no acquittal"
+  },
+  "Job.9.32a": {
+   "kind": "lament",
+   "also": [
+    "wish"
+   ],
+   "marker": "לֹא יֵשׁ־בֵּינֵינוּ מוֹכִיחַ; יָסֵר jussive",
+   "basis": "complaint of no arbiter, wish rod removed"
+  },
+  "Job.10.1a": {
+   "kind": "prayer_praise",
+   "also": [
+    "question",
+    "lament"
+   ],
+   "marker": "אַל־תַּרְשִׁיעֵנִי הוֹדִיעֵנִי; הַעֵינֵי בָשָׂר לָךְ",
+   "basis": "complaint-prayer: plea not to be condemned and questions to God"
+  },
+  "Job.10.8a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "יָדֶיךָ עִצְּבוּנִי; זְכָר־נָא; וַתְּבַלְּעֵנִי",
+   "basis": "complaint addressed to God that his maker now destroys him"
+  },
+  "Job.10.13a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אִם־רָשַׁעְתִּי אַלְלַי לִי; תָּצוּדֵנִי",
+   "basis": "complaint of God's hostile purpose"
+  },
+  "Job.10.18a": {
+   "kind": "lament",
+   "also": [
+    "question",
+    "command"
+   ],
+   "marker": "וְלָמָּה מֵרֶחֶם הֹצֵאתָנִי; שִׁית מִמֶּנִּי",
+   "basis": "why-lament with plea to be left alone"
+  },
+  "Job.11.1a": {
+   "kind": "verdict",
+   "also": [
+    "wish"
+   ],
+   "marker": "וַתֹּאמֶר זַךְ לִקְחִי; מִי־יִתֵּן אֱלוֹהַּ דַּבֵּר; יַשֶּׁה לְךָ אֱלוֹהַּ מֵעֲוֺנֶךָ",
+   "basis": "Zophar's rebuke and judgement that God exacts less than Job's guilt"
+  },
+  "Job.11.7a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַחֵקֶר אֱלוֹהַּ תִּמְצָא",
+   "basis": "rhetorical questions on God's unsearchability"
+  },
+  "Job.11.13a": {
+   "kind": "promise",
+   "also": [
+    "prediction"
+   ],
+   "marker": "אִם־אַתָּה הֲכִינוֹתָ ... כִּי־אָז תִּשָּׂא פָנֶיךָ",
+   "basis": "conditional assurance of restoration (not Zophar's own act)"
+  },
+  "Job.12.1a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "אָמְנָם כִּי אַתֶּם־עָם irony; שְׂחוֹק צַדִּיק תָּמִים",
+   "basis": "sarcastic retort and complaint of being mocked"
+  },
+  "Job.12.7a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "question"
+   ],
+   "marker": "שְׁאַל־נָא בְהֵמוֹת; כִּי יַד־יְהוָה עָשְׂתָה זֹּאת",
+   "basis": "summons to ask creation, which knows YHWH's hand"
+  },
+  "Job.12.13a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "עִמּוֹ חָכְמָה וּגְבוּרָה nominal clause",
+   "basis": "hymnic statement of God's might"
+  },
+  "Job.12.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מוֹלִיךְ יוֹעֲצִים שׁוֹלָל participial predication",
+   "basis": "statement of God's overturning of leaders"
+  },
+  "Job.12.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מְגַלֶּה עֲמֻקוֹת participial predication",
+   "basis": "statement of God's rule over nations"
+  },
+  "Job.13.1a": {
+   "kind": "verdict",
+   "also": [
+    "assertion",
+    "wish"
+   ],
+   "marker": "אַתֶּם טֹפְלֵי־שָׁקֶר רֹפְאֵי אֱלִל; מִי־יִתֵּן הַחֲרֵשׁ",
+   "basis": "denunciation of friends with claim to equal knowledge"
+  },
+  "Job.13.6a": {
+   "kind": "question",
+   "also": [
+    "warning"
+   ],
+   "marker": "הַלְאֵל תְּדַבְּרוּ עַוְלָה; הוֹכֵחַ יוֹכִיחַ אֶתְכֶם",
+   "basis": "rhetorical questions and warning of God's rebuke"
+  },
+  "Job.13.13a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "הַחֲרִישׁוּ; אַךְ־דְּרָכַי אֶל־פָּנָיו אוֹכִיחַ; יָדַעְתִּי כִּי־אֲנִי אֶצְדָּק",
+   "basis": "resolve and declaration of coming vindication"
+  },
+  "Job.13.20a": {
+   "kind": "prayer_praise",
+   "also": [
+    "question",
+    "lament"
+   ],
+   "marker": "אַל־תַּעַשׂ; כַּמָּה לִי עֲוֺנוֹת; לָמָּה־פָנֶיךָ תַסְתִּיר",
+   "basis": "plea and complaint addressed to God"
+  },
+  "Job.14.1a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "אָדָם יְלוּד אִשָּׁה קְצַר יָמִים; שְׁעֵה מֵעָלָיו",
+   "basis": "lament on human brevity with plea"
+  },
+  "Job.14.7a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "יֵשׁ לָעֵץ תִּקְוָה; וְאִישׁ שָׁכַב וְלֹא־יָקוּם",
+   "basis": "statement contrasting tree and man"
+  },
+  "Job.14.13a": {
+   "kind": "wish",
+   "also": [
+    "question"
+   ],
+   "marker": "מִי יִתֵּן בִּשְׁאוֹל תַּצְפִּנֵנִי; אִם־יָמוּת גֶּבֶר הֲיִחְיֶה",
+   "basis": "wish to be hidden in Sheol and question of life again"
+  },
+  "Job.14.18a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "וְתִקְוַת אֱנוֹשׁ הֶאֱבַדְתָּ",
+   "basis": "complaint that God destroys hope"
+  },
+  "Job.15.1a": {
+   "kind": "question",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הֶחָכָם יַעֲנֶה; יַרְשִׁיעֲךָ פִיךָ",
+   "basis": "rebuke and judgement that Job's mouth condemns him"
+  },
+  "Job.15.7a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲרִאישׁוֹן אָדָם תִּוָּלֵד",
+   "basis": "rhetorical questions against Job's claim to wisdom"
+  },
+  "Job.15.14a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מָה־אֱנוֹשׁ כִּי־יִזְכֶּה",
+   "basis": "rhetorical assertion that no mortal is pure"
+  },
+  "Job.15.17a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "אֲחַוְךָ שְׁמַע־לִי",
+   "basis": "announcement of his teaching"
+  },
+  "Job.15.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כָּל־יְמֵי רָשָׁע הוּא מִתְחוֹלֵל",
+   "basis": "description of the wicked man's torment"
+  },
+  "Job.15.27a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לֹא־יֶעְשַׁר ... וְיָסוּר בְּרוּחַ פִּיו",
+   "basis": "forecast of the wicked man's end"
+  },
+  "Job.15.31a": {
+   "kind": "warning",
+   "also": [
+    "prediction"
+   ],
+   "marker": "אַל־יַאֲמֵן בַּשָּׁו נִתְעָה",
+   "basis": "warning against trust in emptiness"
+  },
+  "Job.16.1a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "מְנַחֲמֵי עָמָל כֻּלְּכֶם; הֲקֵץ לְדִבְרֵי־רוּחַ",
+   "basis": "judgement on the friends as troublesome comforters"
+  },
+  "Job.16.7a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אַפּוֹ טָרַף וַיִּשְׂטְמֵנִי",
+   "basis": "complaint of God's assault"
+  },
+  "Job.16.15a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שַׂק תָּפַרְתִּי; עַל לֹא־חָמָס בְּכַפָּי",
+   "basis": "mourning with protestation of innocence"
+  },
+  "Job.16.18a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "אֶרֶץ אַל־תְּכַסִּי דָמִי; הִנֵּה־בַשָּׁמַיִם עֵדִי",
+   "basis": "appeal to earth and declaration of a heavenly witness"
+  },
+  "Job.17.1a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "רוּחִי חֻבָּלָה; שִׂימָה־נָּא עָרְבֵנִי עִמָּךְ",
+   "basis": "complaint with plea to God for a pledge"
+  },
+  "Job.17.6a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְהִצִּגַנִי לִמְשֹׁל עַמִּים; וְיֹאחֵז צַדִּיק דַּרְכּוֹ",
+   "basis": "complaint of being a byword, with statement on the righteous"
+  },
+  "Job.17.10a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "לֹא־אֶמְצָא בָכֶם חָכָם; וְאַיֵּה אֵפוֹ תִקְוָתִי",
+   "basis": "complaint of hope going down to Sheol"
+  },
+  "Job.18.1a": {
+   "kind": "question",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מַדּוּעַ נֶחְשַׁבְנוּ; הַלְמַעַנְךָ תֵּעָזַב אָרֶץ",
+   "basis": "Bildad's rebuking questions"
+  },
+  "Job.18.5a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "גַּם אוֹר רְשָׁעִים יִדְעָךְ yiqtol gnomic",
+   "basis": "description of the wicked man's fate"
+  },
+  "Job.18.11a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "סָבִיב בִּעֲתֻהוּ בַלָּהוֹת; זִכְרוֹ־אָבַד",
+   "basis": "description of terrors overtaking the wicked"
+  },
+  "Job.18.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "לֹא נִין לוֹ; זֶה מְקוֹם לֹא־יָדַע־אֵל",
+   "basis": "conclusion on the dwelling of the godless"
+  },
+  "Job.19.1a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "עַד־אָנָה תּוֹגְיוּן נַפְשִׁי; דְּעוּ־אֵפוֹ כִּי־אֱלוֹהַּ עִוְּתָנִי",
+   "basis": "complaint against friends and charge that God wronged him"
+  },
+  "Job.19.7a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "הֵן אֶצְעַק חָמָס וְלֹא אֵעָנֶה",
+   "basis": "complaint of unanswered cry and God's siege"
+  },
+  "Job.19.13a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אַחַי מֵעָלַי הִרְחִיק",
+   "basis": "complaint of estrangement"
+  },
+  "Job.19.21a": {
+   "kind": "command",
+   "also": [
+    "lament",
+    "question"
+   ],
+   "marker": "חָנֻּנִי חָנֻּנִי imperatives; לָמָּה תִּרְדְּפֻנִי",
+   "basis": "plea for pity from friends"
+  },
+  "Job.19.23a": {
+   "kind": "assertion",
+   "also": [
+    "wish"
+   ],
+   "marker": "מִי־יִתֵּן ... וַאֲנִי יָדַעְתִּי גֹּאֲלִי חָי; אֶחֱזֶה אֱלוֹהַּ",
+   "basis": "declaration of confidence in a living redeemer, after a wish for inscription"
+  },
+  "Job.19.28a": {
+   "kind": "warning",
+   "also": [],
+   "marker": "גּוּרוּ לָכֶם מִפְּנֵי־חֶרֶב",
+   "basis": "warning to the friends"
+  },
+  "Job.20.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לָכֵן שְׂעִפַּי יְשִׁיבוּנִי",
+   "basis": "Zophar states his compulsion to answer"
+  },
+  "Job.20.4a": {
+   "kind": "question",
+   "also": [
+    "assertion",
+    "prediction"
+   ],
+   "marker": "הֲזֹאת יָדַעְתָּ מִנִּי־עַד; לָנֶצַח יֹאבֵד",
+   "basis": "rhetorical question introducing the doctrine of the wicked's brief joy"
+  },
+  "Job.20.12a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "יוֹרִשֶׁנּוּ אֵל; כִּי־רִצַּץ עָזַב דַּלִּים",
+   "basis": "description of the wicked man's retribution"
+  },
+  "Job.20.20a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יְשַׁלַּח־בּוֹ חֲרוֹן אַפּוֹ",
+   "basis": "forecast of God's wrath on the greedy"
+  },
+  "Job.20.24a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "זֶה חֵלֶק־אָדָם רָשָׁע מֵאֱלֹהִים",
+   "basis": "summary statement of the portion of the wicked"
+  },
+  "Job.21.1a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "שִׁמְעוּ שָׁמוֹעַ; פְּנוּ־אֵלַי וְהָשַׁמּוּ",
+   "basis": "demand to listen"
+  },
+  "Job.21.7a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מַדּוּעַ רְשָׁעִים יִחְיוּ",
+   "basis": "question challenging retribution"
+  },
+  "Job.21.14a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וַיֹּאמְרוּ לָאֵל סוּר מִמֶּנּוּ; עֲצַת רְשָׁעִים רָחֲקָה מֶנִּי",
+   "basis": "report of the wicked's words and Job's disavowal"
+  },
+  "Job.21.17a": {
+   "kind": "question",
+   "also": [
+    "wish"
+   ],
+   "marker": "כַּמָּה נֵר־רְשָׁעִים יִדְעָךְ; יְשַׁלֵּם אֵלָיו וְיֵדָע jussive",
+   "basis": "question and demand that the wicked himself be repaid"
+  },
+  "Job.21.22a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַלְאֵל יְלַמֶּד־דָּעַת; זֶה יָמוּת ... וְזֶה יָמוּת",
+   "basis": "rhetorical question and observation of equal death"
+  },
+  "Job.21.27a": {
+   "kind": "verdict",
+   "also": [
+    "assertion",
+    "question"
+   ],
+   "marker": "הֲלֹא שְׁאֶלְתֶּם; וּתְשׁוּבֹתֵיכֶם נִשְׁאַר־מָעַל",
+   "basis": "refutation ending in judgement on the friends' answers"
+  },
+  "Job.22.1a": {
+   "kind": "question",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הַלְאֵל יִסְכָּן־גָּבֶר; הֲלֹא רָעָתְךָ רַבָּה",
+   "basis": "rhetorical questions culminating in accusation"
+  },
+  "Job.22.6a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי־תַחְבֹּל אַחֶיךָ חִנָּם; עַל־כֵּן סְבִיבוֹתֶיךָ פַחִים",
+   "basis": "Eliphaz's charges against Job"
+  },
+  "Job.22.12a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "הֲלֹא־אֱלוֹהַּ גֹּבַהּ שָׁמָיִם; וְאָמַרְתָּ",
+   "basis": "statement of God's height and charge of Job's words"
+  },
+  "Job.22.15a": {
+   "kind": "question",
+   "also": [
+    "warning"
+   ],
+   "marker": "הַאֹרַח עוֹלָם תִּשְׁמֹר",
+   "basis": "warning question about the path of the wicked"
+  },
+  "Job.22.21a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "הַסְכֶּן־נָא; קַח־נָא; אִם־תָּשׁוּב ... תִּבָּנֶה",
+   "basis": "exhortation to reconcile with God"
+  },
+  "Job.22.26a": {
+   "kind": "promise",
+   "also": [
+    "prediction"
+   ],
+   "marker": "כִּי־אָז ... תִּתְעַנָּג; תַּעְתִּיר ... וְיִשְׁמָעֶךָּ",
+   "basis": "assurance of restoration on repentance"
+  },
+  "Job.23.1a": {
+   "kind": "wish",
+   "also": [
+    "lament"
+   ],
+   "marker": "מִי־יִתֵּן יָדַעְתִּי וְאֶמְצָאֵהוּ",
+   "basis": "wish to find God and argue his case"
+  },
+  "Job.23.8a": {
+   "kind": "assertion",
+   "also": [
+    "lament"
+   ],
+   "marker": "וְאֵינֶנּוּ; בְּחָנַנִי כַּזָּהָב אֵצֵא; מִצְוַת שְׂפָתָיו וְלֹא אָמִישׁ",
+   "basis": "God's hiddenness and declaration of his integrity"
+  },
+  "Job.23.13a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְהוּא בְאֶחָד וּמִי יְשִׁיבֶנּוּ; עַל־כֵּן מִפָּנָיו אֶבָּהֵל",
+   "basis": "terror before God's unalterable decree"
+  },
+  "Job.24.1a": {
+   "kind": "question",
+   "also": [
+    "lament"
+   ],
+   "marker": "מַדּוּעַ מִשַּׁדַּי לֹא־נִצְפְּנוּ עִתִּים",
+   "basis": "question on God's inaction amid oppression"
+  },
+  "Job.24.5a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וֶאֱלוֹהַּ לֹא־יָשִׂים תִּפְלָה",
+   "basis": "description of the destitute ending in complaint"
+  },
+  "Job.24.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הֵמָּה הָיוּ בְּמֹרְדֵי־אוֹר",
+   "basis": "description of rebels against light"
+  },
+  "Job.24.18a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "תְּקֻלַּל חֶלְקָתָם; שְׁאוֹל חָטָאוּ",
+   "basis": "statement on the fate of the wicked"
+  },
+  "Job.24.21a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "מְּעַט וְאֵינֶנּוּ; וְאִם־לֹא אֵפוֹ מִי יַכְזִיבֵנִי",
+   "basis": "statement on oppressors' brief exaltation with challenge"
+  },
+  "Job.25.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "הַמְשֵׁל וָפַחַד עִמּוֹ; וּמַה־יִּצְדַּק אֱנוֹשׁ",
+   "basis": "statement of God's dominion and human impurity"
+  },
+  "Job.26.1a": {
+   "kind": "question",
+   "also": [],
+   "marker": "מֶה־עָזַרְתָּ לְלֹא־כֹחַ",
+   "basis": "sarcastic questions"
+  },
+  "Job.26.5a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "עָרוֹם שְׁאוֹל נֶגְדּוֹ; תֹּלֶה אֶרֶץ עַל־בְּלִי־מָה participles",
+   "basis": "hymnic statement of God's power over the deep"
+  },
+  "Job.26.11a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "בְּכֹחוֹ רָגַע הַיָּם; וּמַה־שֵּׁמֶץ דָּבָר",
+   "basis": "hymnic statement and question on the unsearchable"
+  },
+  "Job.27.1a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חַי־אֵל oath; חָלִילָה לִּי אִם; לֹא־אָסִיר תֻּמָּתִי",
+   "basis": "Job's oath to hold to integrity until death"
+  },
+  "Job.27.7a": {
+   "kind": "wish",
+   "also": [
+    "question"
+   ],
+   "marker": "יְהִי כְרָשָׁע אֹיְבִי jussive; כִּי מַה־תִּקְוַת חָנֵף",
+   "basis": "imprecatory wish on his enemy with questions"
+  },
+  "Job.27.13a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "זֶה חֵלֶק־אָדָם רָשָׁע עִם־אֵל",
+   "basis": "statement of the portion of the wicked"
+  },
+  "Job.27.18a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "עָשִׁיר יִשְׁכַּב וְלֹא יֵאָסֵף; תַּשִּׂיגֵהוּ ... בַּלָּהוֹת",
+   "basis": "forecast of the wicked man's ruin"
+  },
+  "Job.28.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי יֵשׁ לַכֶּסֶף מוֹצָא",
+   "basis": "description of mining"
+  },
+  "Job.28.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נָתִיב לֹא־יְדָעוֹ עָיִט",
+   "basis": "description of human search under the earth"
+  },
+  "Job.28.12a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְהַחָכְמָה מֵאַיִן תִּמָּצֵא; לֹא־תְסֻלֶּה",
+   "basis": "question of wisdom's place and statements of its inaccessibility"
+  },
+  "Job.28.20a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "אֱלֹהִים הֵבִין דַּרְכָּהּ וְהוּא יָדַע אֶת־מְקוֹמָהּ",
+   "basis": "God alone knows wisdom's way"
+  },
+  "Job.28.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הֵן יִרְאַת אֲדֹנָי הִיא חָכְמָה nominal clause",
+   "basis": "God's definition of wisdom"
+  },
+  "Job.29.1a": {
+   "kind": "wish",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי־יִתְּנֵנִי כְיַרְחֵי־קֶדֶם",
+   "basis": "wish for former days"
+  },
+  "Job.29.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּצֵאתִי שַׁעַר; רָאוּנִי ... וְנֶחְבָּאוּ",
+   "basis": "recollection of former honour"
+  },
+  "Job.29.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי־אֲמַלֵּט עָנִי; צֶדֶק לָבַשְׁתִּי",
+   "basis": "recollection of his righteous deeds"
+  },
+  "Job.29.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וָאֹמַר עִם־קִנִּי אֶגְוָע",
+   "basis": "recollection of former expectation"
+  },
+  "Job.29.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לִי־שָׁמְעוּ וְיִחֵלּוּ",
+   "basis": "recollection of his authority"
+  },
+  "Job.30.1a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "וְעַתָּה שָׂחֲקוּ עָלַי",
+   "basis": "complaint of present mockery"
+  },
+  "Job.30.9a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "וְעַתָּה נְגִינָתָם הָיִיתִי",
+   "basis": "complaint of being a taunt-song"
+  },
+  "Job.30.16a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "וְעַתָּה עָלַי תִּשְׁתַּפֵּךְ נַפְשִׁי",
+   "basis": "complaint of affliction"
+  },
+  "Job.30.20a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אֲשַׁוַּע אֵלֶיךָ וְלֹא תַעֲנֵנִי",
+   "basis": "complaint addressed to God"
+  },
+  "Job.30.24a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "כִּי טוֹב קִוִּיתִי וַיָּבֹא רָע",
+   "basis": "complaint of evil in place of good"
+  },
+  "Job.30.27a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "וַיְהִי לְאֵבֶל כִּנֹּרִי",
+   "basis": "complaint of mourning"
+  },
+  "Job.31.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "בְּרִית כָּרַתִּי לְעֵינָי; הֲלֹא־הוּא יִרְאֶה דְרָכָי",
+   "basis": "declaration of his covenant with his eyes"
+  },
+  "Job.31.5a": {
+   "kind": "oath_of_clearance",
+   "also": [
+    "wish"
+   ],
+   "marker": "אִם־הָלַכְתִּי עִם־שָׁוְא ... אֶזְרְעָה וְאַחֵר יֹאכֵל; יִשְׁקְלֵנִי jussive",
+   "basis": "conditional self-imprecation on falsehood"
+  },
+  "Job.31.9a": {
+   "kind": "oath_of_clearance",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אִם־נִפְתָּה לִבִּי ... תִּטְחַן לְאַחֵר אִשְׁתִּי; כִּי־הוּא זִמָּה",
+   "basis": "self-imprecation on adultery, with verdict on the act"
+  },
+  "Job.31.13a": {
+   "kind": "oath_of_clearance",
+   "also": [
+    "question"
+   ],
+   "marker": "אִם־אֶמְאַס מִשְׁפַּט עַבְדִּי; הֲלֹא־בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ",
+   "basis": "exculpatory oath on servants' cause"
+  },
+  "Job.31.16a": {
+   "kind": "oath_of_clearance",
+   "also": [],
+   "marker": "אִם־אֶמְנַע מֵחֵפֶץ דַּלִּים",
+   "basis": "exculpatory oath on care of the poor"
+  },
+  "Job.31.21a": {
+   "kind": "oath_of_clearance",
+   "also": [],
+   "marker": "אִם־הֲנִיפוֹתִי ... כְּתֵפִי מִשִּׁכְמָה תִפּוֹל",
+   "basis": "self-imprecation on oppressing the orphan"
+  },
+  "Job.31.24a": {
+   "kind": "oath_of_clearance",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אִם־שַׂמְתִּי זָהָב כִּסְלִי; גַּם־הוּא עָוֺן פְּלִילִי",
+   "basis": "exculpatory oath on trust in wealth and astral worship"
+  },
+  "Job.31.29a": {
+   "kind": "oath_of_clearance",
+   "also": [],
+   "marker": "אִם־אֶשְׂמַח בְּפִיד מְשַׂנְאִי",
+   "basis": "exculpatory oath on enemy, sojourner and concealment"
+  },
+  "Job.31.35a": {
+   "kind": "wish",
+   "also": [
+    "command"
+   ],
+   "marker": "מִי יִתֶּן־לִי שֹׁמֵעַ; שַׁדַּי יַעֲנֵנִי jussive",
+   "basis": "wish for a hearing and demand that Shaddai answer"
+  },
+  "Job.31.38a": {
+   "kind": "oath_of_clearance",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אִם־עָלַי אַדְמָתִי תִזְעָק ... תַּחַת חִטָּה יֵצֵא חוֹחַ; תַּמּוּ דִּבְרֵי אִיּוֹב",
+   "basis": "final self-imprecation and colophon"
+  },
+  "Job.32.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וַיִּשְׁבְּתוּ; כִּי הוּא צַדִּיק בְּעֵינָיו",
+   "basis": "narrated end of the friends' speeches"
+  },
+  "Job.32.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּחַר אַף אֱלִיהוּא",
+   "basis": "narrated introduction of Elihu's anger"
+  },
+  "Job.32.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וֶאֱלִיהוּ חִכָּה",
+   "basis": "narrated reason for Elihu's delay"
+  },
+  "Job.32.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אָכֵן רוּחַ־הִיא בֶאֱנוֹשׁ",
+   "basis": "Elihu's claim that the spirit gives understanding"
+  },
+  "Job.32.11a": {
+   "kind": "verdict",
+   "also": [
+    "warning"
+   ],
+   "marker": "אֵין לְאִיּוֹב מוֹכִיחַ; פֶּן־תֹּאמְרוּ",
+   "basis": "judgement that friends failed, with caution"
+  },
+  "Job.32.15a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "כִּי מָלֵתִי מִלִּים; אַל־נָא אֶשָּׂא פְנֵי־אִישׁ",
+   "basis": "declaration of compulsion to speak and impartiality"
+  },
+  "Job.33.1a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שְׁמַע־נָא אִיּוֹב ... הַאֲזִינָה",
+   "basis": "summons to Job to hear"
+  },
+  "Job.33.8a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "הֶן־זֹאת לֹא־צָדַקְתָּ",
+   "basis": "Elihu quotes Job and judges him wrong"
+  },
+  "Job.33.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי־בְאַחַת יְדַבֶּר־אֵל",
+   "basis": "statement of how God speaks"
+  },
+  "Job.33.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְהוּכַח בְּמַכְאוֹב",
+   "basis": "statement of God's chastening through pain"
+  },
+  "Job.33.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אִם־יֵשׁ עָלָיו מַלְאָךְ מֵלִיץ",
+   "basis": "statement of mediated deliverance"
+  },
+  "Job.33.29a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "הֶן־כָּל־אֵלֶּה יִפְעַל־אֵל; שְׁמַע־לִי הַחֲרֵשׁ",
+   "basis": "summary of God's purpose and call to listen"
+  },
+  "Job.34.1a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שִׁמְעוּ חֲכָמִים ... הַאֲזִינוּ; נִבְחֲרָה cohortative",
+   "basis": "summons to the wise to hear and judge"
+  },
+  "Job.34.5a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי־אָמַר אִיּוֹב צָדַקְתִּי; מִי־גֶבֶר כְּאִיּוֹב יִשְׁתֶּה־לַּעַג",
+   "basis": "Elihu quotes Job and condemns him"
+  },
+  "Job.34.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "חָלִלָה לָאֵל מֵרֶשַׁע; פֹעַל אָדָם יְשַׁלֶּם־לוֹ",
+   "basis": "statement of God's justice"
+  },
+  "Job.34.16a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַאַף שׂוֹנֵא מִשְׁפָּט יַחֲבוֹשׁ; לֹא־נָשָׂא פְּנֵי שָׂרִים",
+   "basis": "rhetorical question and statement of God's impartiality"
+  },
+  "Job.34.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי־עֵינָיו עַל־דַּרְכֵי־אִישׁ",
+   "basis": "statement of God's omniscient judgement"
+  },
+  "Job.34.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תַּחַת־רְשָׁעִים סְפָקָם",
+   "basis": "statement of God's public punishment of the wicked"
+  },
+  "Job.34.31a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "אִיּוֹב לֹא־בְדַעַת יְדַבֵּר; יִבָּחֵן אִיּוֹב jussive",
+   "basis": "judgement that Job speaks without knowledge"
+  },
+  "Job.35.1a": {
+   "kind": "question",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הֲזֹאת חָשַׁבְתָּ לְמִשְׁפָּט",
+   "basis": "rhetorical question exposing Job's claim"
+  },
+  "Job.35.5a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "question"
+   ],
+   "marker": "הַבֵּט שָׁמַיִם וּרְאֵה; אִם־חָטָאתָ מַה־תִּפְעָל־בּוֹ",
+   "basis": "call to look up, arguing God is unaffected"
+  },
+  "Job.35.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אַךְ־שָׁוְא לֹא־יִשְׁמַע אֵל",
+   "basis": "statement on unanswered cries"
+  },
+  "Job.35.14a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְאִיּוֹב הֶבֶל יִפְצֶה־פִּיהוּ",
+   "basis": "judgement on Job's empty words"
+  },
+  "Job.36.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "כַּתַּר־לִי זְעֵיר; לֹא־שֶׁקֶר מִלָּי",
+   "basis": "request to wait and claim of truthful speech"
+  },
+  "Job.36.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הֶן־אֵל כַּבִּיר וְלֹא יִמְאָס",
+   "basis": "statement of God's care for the righteous"
+  },
+  "Job.36.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּגֶל אָזְנָם לַמּוּסָר; אִם־יִשְׁמְעוּ ... וְאִם־לֹא",
+   "basis": "statement of God's disciplinary instruction"
+  },
+  "Job.36.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְחַנְפֵי־לֵב יָשִׂימוּ אָף; יְחַלֵּץ עָנִי בְעָנְיוֹ",
+   "basis": "statement contrasting godless and afflicted"
+  },
+  "Job.36.16a": {
+   "kind": "warning",
+   "also": [
+    "prohibition",
+    "verdict"
+   ],
+   "marker": "הִשָּׁמֶר אַל־תֵּפֶן אֶל־אָוֶן",
+   "basis": "warning to Job against turning to iniquity"
+  },
+  "Job.36.22a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "question"
+   ],
+   "marker": "הֶן־אֵל יַשְׂגִּיב; מִי כָמֹהוּ מוֹרֶה; זְכֹר כִּי־תַשְׂגִּיא פָעֳלוֹ",
+   "basis": "statement of God's exaltation with call to extol"
+  },
+  "Job.36.26a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "הֶן־אֵל שַׂגִּיא וְלֹא נֵדָע",
+   "basis": "hymnic statement of God's greatness in rain"
+  },
+  "Job.36.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הֵן־פָּרַשׂ עָלָיו אוֹרוֹ",
+   "basis": "hymnic statement of storm"
+  },
+  "Job.37.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "שִׁמְעוּ שָׁמוֹעַ; יַרְעֵם אֵל בְּקוֹלוֹ",
+   "basis": "description of God's thunder"
+  },
+  "Job.37.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי לַשֶּׁלַג יֹאמַר הֱוֵא אָרֶץ",
+   "basis": "statement of God's command over weather"
+  },
+  "Job.37.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לְפָעֳלָם כֹּל אֲשֶׁר יְצַוֵּם",
+   "basis": "statement of clouds doing God's command"
+  },
+  "Job.37.14a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "הַאֲזִינָה זֹּאת ... הִתְבּוֹנֵן; הֲתֵדַע",
+   "basis": "interrogation on God's wonders"
+  },
+  "Job.37.21a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "שַׁדַּי לֹא־מְצָאנֻהוּ שַׂגִּיא־כֹחַ; לָכֵן יְרֵאוּהוּ",
+   "basis": "closing statement of God's majesty and justice"
+  },
+  "Job.38.1a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "מִי זֶה מַחְשִׁיךְ עֵצָה; אֱזָר־נָא ... וְהוֹדִיעֵנִי",
+   "basis": "YHWH's challenge from the storm"
+  },
+  "Job.38.4a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "אֵיפֹה הָיִיתָ בְּיָסְדִי־אָרֶץ; הַגֵּד",
+   "basis": "interrogation on creation"
+  },
+  "Job.38.8a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וַיָּסֶךְ ... יָם (continuing מִי); וָאֹמַר עַד־פֹּה תָבוֹא",
+   "basis": "question on the sea with YHWH's account of its bounds"
+  },
+  "Job.38.12a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הְמִיָּמֶיךָ צִוִּיתָ בֹּקֶר",
+   "basis": "interrogation on dawn"
+  },
+  "Job.38.16a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲבָאתָ עַד־נִבְכֵי־יָם",
+   "basis": "interrogation on the deep and death"
+  },
+  "Job.38.22a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲבָאתָ אֶל־אֹצְרוֹת שָׁלֶג",
+   "basis": "interrogation on snow, hail and rain"
+  },
+  "Job.38.28a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲיֵשׁ־לַמָּטָר אָב",
+   "basis": "interrogation on rain and ice"
+  },
+  "Job.38.31a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הַתְקַשֵּׁר מַעֲדַנּוֹת כִּימָה",
+   "basis": "interrogation on constellations"
+  },
+  "Job.38.34a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הַתְשַׁלַּח בְּרָקִים; מִי־שָׁת בַּטֻּחוֹת חָכְמָה",
+   "basis": "interrogation on lightning and wisdom"
+  },
+  "Job.38.39a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲתָצוּד לְלָבִיא טָרֶף; מִי יָכִין לָעֹרֵב",
+   "basis": "interrogation on providing food"
+  },
+  "Job.39.1a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲיָדַעְתָּ עֵת לֶדֶת",
+   "basis": "interrogation on births in the wild"
+  },
+  "Job.39.5a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי־שִׁלַּח פֶּרֶא חָפְשִׁי; אֲשֶׁר־שַׂמְתִּי עֲרָבָה בֵיתוֹ",
+   "basis": "question on the wild ass with YHWH's claim to have housed it"
+  },
+  "Job.39.9a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲיֹאבֶה רֵּים עָבְדֶךָ",
+   "basis": "interrogation on the wild ox"
+  },
+  "Job.39.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי־הִשָּׁהּ אֱלוֹהַּ חָכְמָה",
+   "basis": "description of the ostrich"
+  },
+  "Job.39.19a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הֲתִתֵּן לַסּוּס גְּבוּרָה",
+   "basis": "question with description of the war horse"
+  },
+  "Job.39.26a": {
+   "kind": "question",
+   "also": [],
+   "marker": "הֲמִבִּינָתְךָ יַאֲבֶר־נֵץ",
+   "basis": "interrogation on hawk and eagle"
+  },
+  "Job.40.1a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "הֲרֹב עִם־שַׁדַּי יִסּוֹר; יַעֲנֶנָּה",
+   "basis": "challenge to answer"
+  },
+  "Job.40.3a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "הֵן קַלֹּתִי; וְלֹא אוֹסִיף",
+   "basis": "Job's admission and undertaking to speak no more"
+  },
+  "Job.40.6a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "הַאַף תָּפֵר מִשְׁפָּטִי; אֱזָר־נָא",
+   "basis": "challenge on condemning God"
+  },
+  "Job.40.9a": {
+   "kind": "command",
+   "also": [
+    "question",
+    "promise"
+   ],
+   "marker": "עֲדֵה נָא גָאוֹן; הַכְנִיעֵהוּ; וְגַם־אֲנִי אוֹדֶךָּ",
+   "basis": "ironic imperatives to rule as God, with conditional concession"
+  },
+  "Job.40.15a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "הִנֵּה־נָא בְהֵמוֹת אֲשֶׁר־עָשִׂיתִי",
+   "basis": "presentation of Behemoth as YHWH's work"
+  },
+  "Job.40.20a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "תַּחַת־צֶאֱלִים יִשְׁכָּב",
+   "basis": "description of Behemoth"
+  },
+  "Job.40.25a": {
+   "kind": "question",
+   "also": [
+    "warning"
+   ],
+   "marker": "תִּמְשֹׁךְ לִוְיָתָן בְּחַכָּה; זְכֹר מִלְחָמָה אַל־תּוֹסַף",
+   "basis": "interrogation on Leviathan with warning"
+  },
+  "Job.41.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "מִי הוּא לְפָנַי יִתְיַצָּב; לִי־הוּא",
+   "basis": "YHWH's declaration that all under heaven is his"
+  },
+  "Job.41.5a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "דַּלְתֵי פָנָיו מִי פִתֵּחַ; descriptive clauses",
+   "basis": "description of Leviathan"
+  },
+  "Job.41.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מִשֵּׂתוֹ יָגוּרוּ אֵלִים",
+   "basis": "description of Leviathan's strength"
+  },
+  "Job.41.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הוּא מֶלֶךְ עַל־כָּל־בְּנֵי־שָׁחַץ",
+   "basis": "description of Leviathan as king of the proud"
+  },
+  "Job.42.1a": {
+   "kind": "assertion",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "יָדַעְתָּ כִּי־כֹל תּוּכָל; עַל־כֵּן אֶמְאַס וְנִחַמְתִּי",
+   "basis": "Job's confession of YHWH's power and his own retraction"
+  },
+  "Job.42.7a": {
+   "kind": "verdict",
+   "also": [
+    "command"
+   ],
+   "marker": "כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב; קְחוּ",
+   "basis": "YHWH's verdict on the friends with command to sacrifice"
+  },
+  "Job.42.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיהוָה שָׁב אֶת־שְׁבוּת אִיּוֹב",
+   "basis": "report of restoration"
+  },
+  "Job.42.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיהוָה בֵּרַךְ אֶת־אַחֲרִית אִיּוֹב",
+   "basis": "report of YHWH's blessing"
+  },
+  "Job.42.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּקְרָא שֵׁם; וַיִּתֵּן לָהֶם ... נַחֲלָה",
+   "basis": "report of daughters' names and inheritance"
+  },
+  "Job.42.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיְחִי אִיּוֹב; וַיָּמָת ... זָקֵן",
+   "basis": "report of Job's long life and death"
+  },
+  "Prov.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מִשְׁלֵי שְׁלֹמֹה superscription; לָדַעַת purpose infinitives",
+   "basis": "title and statement of purpose"
+  },
+  "Prov.1.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יִרְאַת יְהוָה רֵאשִׁית דָּעַת nominal clause",
+   "basis": "motto: fear of YHWH is the beginning of knowledge"
+  },
+  "Prov.1.8a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "שְׁמַע בְּנִי; וְאַל־תִּטֹּשׁ",
+   "basis": "exhortation to heed parents"
+  },
+  "Prov.1.10a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אִם־יְפַתּוּךָ ... אַל־תֹּבֵא",
+   "basis": "prohibition against consenting to sinners"
+  },
+  "Prov.1.15a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תֵּלֵךְ בְּדֶרֶךְ אִתָּם; מְנַע רַגְלְךָ",
+   "basis": "prohibition with motive that greed takes life"
+  },
+  "Prov.1.20a": {
+   "kind": "question",
+   "also": [
+    "promise",
+    "command"
+   ],
+   "marker": "עַד־מָתַי פְּתָיִם; תָּשׁוּבוּ; הִנֵּה אַבִּיעָה לָכֶם רוּחִי",
+   "basis": "Wisdom's reproachful question and offer"
+  },
+  "Prov.1.24a": {
+   "kind": "warning",
+   "also": [
+    "promise"
+   ],
+   "marker": "יַעַן קָרָאתִי וַתְּמָאֵנוּ ... אָז יִקְרָאֻנְנִי וְלֹא אֶעֱנֶה; וְשֹׁמֵעַ לִי יִשְׁכָּן־בֶּטַח",
+   "basis": "Wisdom's threat of abandonment with promise to the listener"
+  },
+  "Prov.2.1a": {
+   "kind": "promise",
+   "also": [
+    "command"
+   ],
+   "marker": "אִם־תִּקַּח אֲמָרָי ... אָז תָּבִין",
+   "basis": "conditional assurance that seeking yields the fear of YHWH"
+  },
+  "Prov.2.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי־יְהוָה יִתֵּן חָכְמָה",
+   "basis": "statement of YHWH as giver and guardian"
+  },
+  "Prov.2.9a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אָז תָּבִין; לְהַצִּילְךָ",
+   "basis": "assurance of wisdom's protection"
+  },
+  "Prov.2.16a": {
+   "kind": "warning",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לְהַצִּילְךָ מֵאִשָּׁה זָרָה; כִּי שָׁחָה אֶל־מָוֶת בֵּיתָהּ",
+   "basis": "warning description of the strange woman"
+  },
+  "Prov.2.20a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי־יְשָׁרִים יִשְׁכְּנוּ אָרֶץ; וּרְשָׁעִים ... יִכָּרֵתוּ",
+   "basis": "outcome statement for upright and wicked"
+  },
+  "Prov.3.1a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "promise"
+   ],
+   "marker": "תּוֹרָתִי אַל־תִּשְׁכָּח; קָשְׁרֵם; כִּי אֹרֶךְ יָמִים",
+   "basis": "exhortation with promised life"
+  },
+  "Prov.3.5a": {
+   "kind": "command",
+   "also": [
+    "prohibition",
+    "promise"
+   ],
+   "marker": "בְּטַח אֶל־יְהוָה; אַל־תִּשָּׁעֵן; וְהוּא יְיַשֵּׁר",
+   "basis": "command to trust YHWH"
+  },
+  "Prov.3.9a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "כַּבֵּד אֶת־יְהוָה; וְיִמָּלְאוּ אֲסָמֶיךָ",
+   "basis": "command to honour YHWH with promised plenty"
+  },
+  "Prov.3.11a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תִּמְאָס; כִּי אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ",
+   "basis": "prohibition grounded in YHWH's loving reproof"
+  },
+  "Prov.3.13a": {
+   "kind": "blessing_curse",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אַשְׁרֵי אָדָם מָצָא חָכְמָה; כִּי טוֹב סַחְרָהּ",
+   "basis": "beatitude on finding wisdom"
+  },
+  "Prov.3.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יְהוָה בְּחָכְמָה יָסַד־אָרֶץ",
+   "basis": "statement of creation by wisdom"
+  },
+  "Prov.3.21a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "נְצֹר תֻּשִׁיָּה; אָז תֵּלֵךְ לָבֶטַח",
+   "basis": "exhortation with promised security"
+  },
+  "Prov.3.27a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תִּמְנַע; אַל־תֹּאמַר; אַל־תַּחֲרֹשׁ; אַל־תָּרִיב",
+   "basis": "series of prohibitions"
+  },
+  "Prov.3.31a": {
+   "kind": "prohibition",
+   "also": [
+    "verdict",
+    "assertion"
+   ],
+   "marker": "אַל־תְּקַנֵּא; כִּי תוֹעֲבַת יְהוָה נָלוֹז; מְאֵרַת יְהוָה",
+   "basis": "prohibition grounded in YHWH's judgement"
+  },
+  "Prov.4.1a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שִׁמְעוּ בָנִים; כִּי־בֵן הָיִיתִי לְאָבִי",
+   "basis": "summons with autobiographical recollection"
+  },
+  "Prov.4.5a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "קְנֵה חָכְמָה; אַל־תִּשְׁכַּח; תְּרוֹמְמֶךָּ",
+   "basis": "command to acquire wisdom with promises"
+  },
+  "Prov.4.10a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "שְׁמַע בְּנִי; וְיִרְבּוּ לְךָ שְׁנוֹת חַיִּים",
+   "basis": "exhortation with promise of life"
+  },
+  "Prov.4.14a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "בְּאֹרַח רְשָׁעִים אַל־תָּבֹא",
+   "basis": "prohibition with contrast of two paths"
+  },
+  "Prov.4.20a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "הַקְשִׁיבָה; נְצֹר לִבֶּךָ; אַל־תֵּט",
+   "basis": "exhortation to guard the heart"
+  },
+  "Prov.5.1a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "הַקְשִׁיבָה; כִּי נֹפֶת תִּטֹּפְנָה שִׂפְתֵי זָרָה",
+   "basis": "exhortation with warning about the strange woman"
+  },
+  "Prov.5.7a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "הַרְחֵק; וְאַל־תִּקְרַב; פֶּן־תִּתֵּן",
+   "basis": "prohibition with 'lest' consequence"
+  },
+  "Prov.5.15a": {
+   "kind": "command",
+   "also": [
+    "blessing_curse",
+    "question"
+   ],
+   "marker": "שְׁתֵה־מַיִם מִבּוֹרֶךָ; יְהִי־מְקוֹרְךָ בָרוּךְ; וְלָמָּה תִשְׁגֶּה",
+   "basis": "command to delight in one's wife"
+  },
+  "Prov.5.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי נֹכַח עֵינֵי יְהוָה דַּרְכֵי־אִישׁ",
+   "basis": "statement of YHWH's oversight and the sinner's self-entrapment"
+  },
+  "Prov.6.1a": {
+   "kind": "command",
+   "also": [],
+   "marker": "עֲשֵׂה זֹאת אֵפוֹא בְּנִי וְהִנָּצֵל",
+   "basis": "instruction to escape a surety pledge"
+  },
+  "Prov.6.6a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "לֵךְ־אֶל־נְמָלָה ... רְאֵה ... וַחֲכָם; וּבָא־כִמְהַלֵּךְ רֵאשֶׁךָ",
+   "basis": "instruction to learn from the ant with warning"
+  },
+  "Prov.6.12a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "עַל־כֵּן פִּתְאֹם יָבוֹא אֵידוֹ",
+   "basis": "portrait of the worthless man and his sudden ruin"
+  },
+  "Prov.6.16a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "שֶׁשׁ־הֵנָּה שָׂנֵא יְהוָה; תּוֹעֲבוֹת נַפְשׁוֹ",
+   "basis": "numerical saying of what YHWH hates"
+  },
+  "Prov.6.20a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "נְצֹר בְּנִי; וְאַל־תִּטֹּשׁ; קָשְׁרֵם",
+   "basis": "exhortation to keep teaching"
+  },
+  "Prov.6.25a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תַּחְמֹד יָפְיָהּ; לֹא יִנָּקֶה",
+   "basis": "prohibition against desiring the adulteress"
+  },
+  "Prov.6.30a": {
+   "kind": "warning",
+   "also": [
+    "verdict"
+   ],
+   "marker": "נֹאֵף אִשָּׁה חֲסַר־לֵב מַשְׁחִית נַפְשׁוֹ; לֹא־יַחְמוֹל בְּיוֹם נָקָם",
+   "basis": "warning on the adulterer's ruin"
+  },
+  "Prov.7.1a": {
+   "kind": "command",
+   "also": [],
+   "marker": "שְׁמֹר אֲמָרָי; קָשְׁרֵם; אֱמֹר לַחָכְמָה",
+   "basis": "exhortation to keep commands"
+  },
+  "Prov.7.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נִשְׁקָפְתִּי; וָאֵרֶא first-person narrative",
+   "basis": "the father's observed example"
+  },
+  "Prov.7.14a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "quoted speech שִׁלַּמְתִּי נְדָרָי; לְכָה נִרְוֶה",
+   "basis": "the woman's seductive speech reported"
+  },
+  "Prov.7.21a": {
+   "kind": "warning",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "כְּשׁוֹר אֶל־טָבַח; אַל־יֵשְׂטְ; דַּרְכֵי שְׁאוֹל בֵּיתָהּ",
+   "basis": "outcome of the example with warning"
+  },
+  "Prov.8.1a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "הֲלֹא־חָכְמָה תִקְרָא; הָבִינוּ פְתָאיִם",
+   "basis": "Wisdom's public call"
+  },
+  "Prov.8.6a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "verdict"
+   ],
+   "marker": "שִׁמְעוּ; קְחוּ־מוּסָרִי; כִּי־טוֹבָה חָכְמָה מִפְּנִינִים",
+   "basis": "summons with claim of truthful speech"
+  },
+  "Prov.8.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֲנִי־חָכְמָה שָׁכַנְתִּי עָרְמָה",
+   "basis": "Wisdom's self-description"
+  },
+  "Prov.8.17a": {
+   "kind": "promise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מְשַׁחֲרַי יִמְצָאֻנְנִי; לְהַנְחִיל אֹהֲבַי",
+   "basis": "Wisdom's commitment to those who love her"
+  },
+  "Prov.8.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יְהוָה קָנָנִי רֵאשִׁית דַּרְכּוֹ qatal",
+   "basis": "Wisdom's account of her origin before creation"
+  },
+  "Prov.8.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בַּהֲכִינוֹ שָׁמַיִם שָׁם אָנִי; וָאֶהְיֶה אֶצְלוֹ אָמוֹן",
+   "basis": "Wisdom's presence at creation"
+  },
+  "Prov.8.32a": {
+   "kind": "command",
+   "also": [
+    "blessing_curse",
+    "warning"
+   ],
+   "marker": "שִׁמְעוּ־לִי; וְאַשְׁרֵי דְּרָכַי יִשְׁמֹרוּ; כָּל־מְשַׂנְאַי אָהֲבוּ מָוֶת",
+   "basis": "summons with beatitude and warning"
+  },
+  "Prov.9.1a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לְכוּ לַחֲמוּ; עִזְבוּ פְתָאיִם וִחְיוּ",
+   "basis": "Wisdom's invitation within the allegory"
+  },
+  "Prov.9.7a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תּוֹכַח לֵץ פֶּן־יִשְׂנָאֶךָּ; הוֹכַח לְחָכָם",
+   "basis": "counsel on whom to reprove"
+  },
+  "Prov.9.10a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "תְּחִלַּת חָכְמָה יִרְאַת יְהוָה; כִּי־בִי יִרְבּוּ יָמֶיךָ",
+   "basis": "statement on the beginning of wisdom with assurance"
+  },
+  "Prov.9.13a": {
+   "kind": "warning",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אֵשֶׁת כְּסִילוּת; וְלֹא־יָדַע כִּי־רְפָאִים שָׁם",
+   "basis": "portrait of Folly ending in warning of death"
+  },
+  "Prov.10.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בֵּן חָכָם יְשַׂמַּח־אָב antithetic proverb",
+   "basis": "heading and saying on wise and foolish son"
+  },
+  "Prov.10.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֹא־יוֹעִילוּ ... וּצְדָקָה תַּצִּיל; לֹא־יַרְעִיב יְהוָה",
+   "basis": "sayings on righteousness and YHWH's provision"
+  },
+  "Prov.10.4a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "יַד חָרוּצִים תַּעֲשִׁיר; בֵּן מַשְׂכִּיל ... בֵּן מֵבִישׁ",
+   "basis": "sayings on diligence, with evaluation of sons"
+  },
+  "Prov.10.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּרָכוֹת לְרֹאשׁ צַדִּיק; זֵכֶר צַדִּיק לִבְרָכָה",
+   "basis": "sayings on blessing of the righteous"
+  },
+  "Prov.10.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "חֲכַם־לֵב יִקַּח מִצְוֺת",
+   "basis": "antithetic sayings on wise and fool"
+  },
+  "Prov.10.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שִׂנְאָה תְּעוֹרֵר מְדָנִים",
+   "basis": "antithetic sayings on hatred and love"
+  },
+  "Prov.10.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הוֹן עָשִׁיר קִרְיַת עֻזּוֹ",
+   "basis": "sayings on wealth and the way to life"
+  },
+  "Prov.10.18a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וּמוֹצִא דִבָּה הוּא כְסִיל; חֹשֵׂךְ שְׂפָתָיו מַשְׂכִּיל",
+   "basis": "evaluations of speech conduct"
+  },
+  "Prov.10.20a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כֶּסֶף נִבְחָר לְשׁוֹן צַדִּיק; לֵב רְשָׁעִים כִּמְעָט",
+   "basis": "valuation of the righteous tongue"
+  },
+  "Prov.10.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בִּרְכַּת יְהוָה הִיא תַעֲשִׁיר",
+   "basis": "statement of YHWH's enriching blessing"
+  },
+  "Prov.10.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מְגוֹרַת רָשָׁע הִיא תְבוֹאֶנּוּ",
+   "basis": "sayings on outcomes"
+  },
+  "Prov.10.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יִרְאַת יְהוָה תּוֹסִיף יָמִים; כַּחֹמֶץ לַשִּׁנַּיִם",
+   "basis": "sayings on the sluggard and fear of YHWH"
+  },
+  "Prov.10.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מָעוֹז לַתֹּם דֶּרֶךְ יְהוָה",
+   "basis": "sayings on YHWH's way and the righteous"
+  },
+  "Prov.11.1a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "מֹאזְנֵי מִרְמָה תּוֹעֲבַת יְהוָה וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ",
+   "basis": "YHWH's verdict on false and true weights"
+  },
+  "Prov.11.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בָּא־זָדוֹן וַיָּבֹא קָלוֹן",
+   "basis": "saying on insolence and modesty"
+  },
+  "Prov.11.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֹא־יוֹעִיל הוֹן בְּיוֹם עֶבְרָה",
+   "basis": "saying on righteousness delivering"
+  },
+  "Prov.11.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "צַדִּיק מִצָּרָה נֶחֱלָץ",
+   "basis": "saying on rescue of the righteous"
+  },
+  "Prov.11.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּבִרְכַּת יְשָׁרִים תָּרוּם קָרֶת",
+   "basis": "saying on the city's fortunes"
+  },
+  "Prov.11.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הוֹלֵךְ רָכִיל מְגַלֶּה־סּוֹד",
+   "basis": "saying on gossip and trustworthiness"
+  },
+  "Prov.11.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּאֵין תַּחְבֻּלוֹת יִפָּל־עָם",
+   "basis": "saying on counsel and surety"
+  },
+  "Prov.11.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גֹּמֵל נַפְשׁוֹ אִישׁ חָסֶד",
+   "basis": "saying on kindness and cruelty"
+  },
+  "Prov.11.19a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "תּוֹעֲבַת יְהוָה עִקְּשֵׁי־לֵב וּרְצוֹנוֹ תְּמִימֵי דָרֶךְ",
+   "basis": "YHWH's verdict on crooked and blameless"
+  },
+  "Prov.11.22a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "נֶזֶם זָהָב בְּאַף חֲזִיר אִשָּׁה יָפָה וְסָרַת טָעַם",
+   "basis": "evaluative comparison"
+  },
+  "Prov.11.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יֵשׁ מְפַזֵּר וְנוֹסָף עוֹד",
+   "basis": "saying on generosity"
+  },
+  "Prov.11.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בּוֹטֵחַ בְּעָשְׁרוֹ הוּא יִפֹּל",
+   "basis": "saying on trust in wealth"
+  },
+  "Prov.11.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם אַף כִּי־רָשָׁע",
+   "basis": "qal wa-homer saying on recompense"
+  },
+  "Prov.12.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "טוֹב יָפִיק רָצוֹן מֵיְהוָה וְאִישׁ מְזִמּוֹת יַרְשִׁיעַ",
+   "basis": "sayings on YHWH's favour and condemnation"
+  },
+  "Prov.12.4a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "אֵשֶׁת־חַיִל עֲטֶרֶת בַּעְלָהּ; כְּרָקָב בְּעַצְמוֹתָיו",
+   "basis": "evaluation of capable and shameful wife"
+  },
+  "Prov.12.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הָפוֹךְ רְשָׁעִים וְאֵינָם",
+   "basis": "sayings on fate of wicked and righteous"
+  },
+  "Prov.12.8a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹב נִקְלֶה ... מִמְּתַכַּבֵּד",
+   "basis": "better-saying with saying on praise"
+  },
+  "Prov.12.10a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "עֹבֵד אַדְמָתוֹ יִשְׂבַּע־לָחֶם; חֲסַר־לֵב",
+   "basis": "sayings on work and the righteous"
+  },
+  "Prov.12.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מִפְּרִי פִי־אִישׁ יִשְׂבַּע־טוֹב",
+   "basis": "saying on speech and recompense"
+  },
+  "Prov.12.15a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "דֶּרֶךְ אֱוִיל יָשָׁר בְּעֵינָיו וְשֹׁמֵעַ לְעֵצָה חָכָם",
+   "basis": "evaluation of fool and wise"
+  },
+  "Prov.12.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שְׂפַת־אֱמֶת תִּכּוֹן לָעַד",
+   "basis": "sayings on truthful and lying speech"
+  },
+  "Prov.12.20a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "תּוֹעֲבַת יְהוָה שִׂפְתֵי־שָׁקֶר וְעֹשֵׂי אֱמוּנָה רְצוֹנוֹ",
+   "basis": "YHWH's verdict on lying lips"
+  },
+  "Prov.12.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יַד־חָרוּצִים תִּמְשׁוֹל",
+   "basis": "sayings on diligence and anxiety"
+  },
+  "Prov.12.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְדֶרֶךְ רְשָׁעִים תַּתְעֵם",
+   "basis": "sayings on the way of righteousness"
+  },
+  "Prov.13.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נֹצֵר פִּיו שֹׁמֵר נַפְשׁוֹ",
+   "basis": "sayings on guarding speech"
+  },
+  "Prov.13.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נֶפֶשׁ חָרֻצִים תְּדֻשָּׁן",
+   "basis": "sayings on diligence and righteousness"
+  },
+  "Prov.13.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יֵשׁ מִתְעַשֵּׁר וְאֵין כֹּל",
+   "basis": "observation on feigned wealth"
+  },
+  "Prov.13.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אוֹר־צַדִּיקִים יִשְׂמָח וְנֵר רְשָׁעִים יִדְעָךְ",
+   "basis": "sayings on outcomes"
+  },
+  "Prov.13.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תּוֹרַת חָכָם מְקוֹר חַיִּים",
+   "basis": "sayings on hope, the word and torah of the wise"
+  },
+  "Prov.13.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מַלְאָךְ רָשָׁע יִפֹּל בְּרָע",
+   "basis": "sayings on insight and messengers"
+  },
+  "Prov.13.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רֵישׁ וְקָלוֹן פּוֹרֵעַ מוּסָר",
+   "basis": "sayings on discipline and companions"
+  },
+  "Prov.13.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְצָפוּן לַצַּדִּיק חֵיל חוֹטֵא",
+   "basis": "sayings on recompense and inheritance"
+  },
+  "Prov.13.24a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חוֹשֵׂךְ שִׁבְטוֹ שׂוֹנֵא בְנוֹ",
+   "basis": "evaluation of withholding discipline as hatred"
+  },
+  "Prov.14.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הוֹלֵךְ בְּיָשְׁרוֹ יְרֵא יְהוָה",
+   "basis": "sayings identifying conduct with fear or contempt of YHWH"
+  },
+  "Prov.14.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּאֵין אֲלָפִים אֵבוּס בָּר",
+   "basis": "sayings on speech and the ox's yield"
+  },
+  "Prov.14.5a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "עֵד אֱמוּנִים לֹא יְכַזֵּב; לֵךְ מִנֶּגֶד לְאִישׁ כְּסִיל",
+   "basis": "sayings on witnesses with admonition to leave the fool"
+  },
+  "Prov.14.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֵב יוֹדֵעַ מָרַּת נַפְשׁוֹ",
+   "basis": "sayings on the heart's privacy"
+  },
+  "Prov.14.11a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "יֵשׁ דֶּרֶךְ יָשָׁר לִפְנֵי־אִישׁ וְאַחֲרִיתָהּ דַּרְכֵי־מָוֶת",
+   "basis": "saying on deceptive ways"
+  },
+  "Prov.14.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "פֶּתִי יַאֲמִין לְכָל־דָּבָר",
+   "basis": "sayings on simple and prudent"
+  },
+  "Prov.14.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שַׁחוּ רָעִים לִפְנֵי טוֹבִים",
+   "basis": "sayings on outcomes of character"
+  },
+  "Prov.14.20a": {
+   "kind": "blessing_curse",
+   "also": [
+    "verdict"
+   ],
+   "marker": "בָּז־לְרֵעֵהוּ חוֹטֵא וּמְחוֹנֵן עֲנָיִים אַשְׁרָיו",
+   "basis": "beatitude on the gracious, verdict on the despiser"
+  },
+  "Prov.14.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּכָל־עֶצֶב יִהְיֶה מוֹתָר",
+   "basis": "sayings on toil and talk"
+  },
+  "Prov.14.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּיִרְאַת יְהוָה מִבְטַח־עֹז",
+   "basis": "sayings on the fear of YHWH as refuge"
+  },
+  "Prov.14.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּרָב־עָם הַדְרַת־מֶלֶךְ",
+   "basis": "sayings on king, temper and heart"
+  },
+  "Prov.14.31a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "עֹשֵׁק דָּל חֵרֵף עֹשֵׂהוּ",
+   "basis": "evaluation of oppressing the poor as reproach of the Maker"
+  },
+  "Prov.14.32a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּרָעָתוֹ יִדָּחֶה רָשָׁע",
+   "basis": "saying on the end of wicked and righteous"
+  },
+  "Prov.14.34a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "צְדָקָה תְרוֹמֵם־גּוֹי וְחֶסֶד לְאֻמִּים חַטָּאת",
+   "basis": "evaluation of righteousness and sin in nations"
+  },
+  "Prov.15.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מַעֲנֶה־רַּךְ יָשִׁיב חֵמָה",
+   "basis": "sayings on speech"
+  },
+  "Prov.15.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּכָל־מָקוֹם עֵינֵי יְהוָה צֹפוֹת",
+   "basis": "statement of YHWH's omniscience"
+  },
+  "Prov.15.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בֵּית צַדִּיק חֹסֶן רָב",
+   "basis": "sayings on speech, discipline and treasure"
+  },
+  "Prov.15.8a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "זֶבַח רְשָׁעִים תּוֹעֲבַת יְהוָה וּתְפִלַּת יְשָׁרִים רְצוֹנוֹ",
+   "basis": "YHWH's verdict on sacrifice and prayer"
+  },
+  "Prov.15.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שְׁאוֹל וַאֲבַדּוֹן נֶגֶד יְהוָה",
+   "basis": "sayings on discipline and YHWH's knowledge of hearts"
+  },
+  "Prov.15.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֵב שָׂמֵחַ יֵיטִב פָּנִים",
+   "basis": "sayings on the heart"
+  },
+  "Prov.15.16a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב־מְעַט בְּיִרְאַת יְהוָה מֵאוֹצָר רָב",
+   "basis": "better-saying"
+  },
+  "Prov.15.17a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב אֲרֻחַת יָרָק ... מִשּׁוֹר אָבוּס",
+   "basis": "better-saying"
+  },
+  "Prov.15.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אִישׁ חֵמָה יְגָרֶה מָדוֹן",
+   "basis": "sayings on temper and sloth"
+  },
+  "Prov.15.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בֵּן חָכָם יְשַׂמַּח־אָב",
+   "basis": "sayings on wise son and folly"
+  },
+  "Prov.15.22a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הָפֵר מַחֲשָׁבוֹת בְּאֵין סוֹד; מַה־טּוֹב",
+   "basis": "sayings on counsel and a timely word"
+  },
+  "Prov.15.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֹרַח חַיִּים לְמַעְלָה לְמַשְׂכִּיל",
+   "basis": "saying on the upward path of life"
+  },
+  "Prov.15.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "בֵּית גֵּאִים יִסַּח יְהוָה; תּוֹעֲבַת יְהוָה מַחְשְׁבוֹת רָע",
+   "basis": "YHWH's acts toward proud and widow"
+  },
+  "Prov.15.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֹכֵר בֵּיתוֹ בּוֹצֵעַ בָּצַע",
+   "basis": "sayings on greed and bribes"
+  },
+  "Prov.15.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רָחוֹק יְהוָה מֵרְשָׁעִים וּתְפִלַּת צַדִּיקִים יִשְׁמָע",
+   "basis": "statement of YHWH's hearing the righteous"
+  },
+  "Prov.15.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֹזֶן שֹׁמַעַת תּוֹכַחַת חַיִּים",
+   "basis": "sayings on heeding reproof"
+  },
+  "Prov.15.33a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יִרְאַת יְהוָה מוּסַר חָכְמָה",
+   "basis": "saying on fear of YHWH and humility"
+  },
+  "Prov.16.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "וּמֵיְהוָה מַעֲנֵה לָשׁוֹן; גֹּל אֶל־יְהוָה מַעֲשֶׂיךָ",
+   "basis": "sayings on YHWH's sovereignty, with admonition to commit works"
+  },
+  "Prov.16.4a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "כֹּל פָּעַל יְהוָה לַמַּעֲנֵהוּ; תּוֹעֲבַת יְהוָה כָּל־גְּבַהּ־לֵב",
+   "basis": "statement of YHWH's purpose and verdict on arrogance"
+  },
+  "Prov.16.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּחֶסֶד וֶאֱמֶת יְכֻפַּר עָוֺן; בִּרְצוֹת יְהוָה",
+   "basis": "sayings on atonement and YHWH's favour"
+  },
+  "Prov.16.8a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב־מְעַט בִּצְדָקָה",
+   "basis": "better-saying"
+  },
+  "Prov.16.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֵב אָדָם יְחַשֵּׁב דַּרְכּוֹ וַיהוָה יָכִין צַעֲדוֹ",
+   "basis": "statement of YHWH directing steps"
+  },
+  "Prov.16.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "פֶּלֶס וּמֹאזְנֵי מִשְׁפָּט לַיהוָה",
+   "basis": "sayings on king's judgment and YHWH's weights"
+  },
+  "Prov.16.12a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "תּוֹעֲבַת מְלָכִים עֲשׂוֹת רֶשַׁע",
+   "basis": "evaluation of wickedness by kings"
+  },
+  "Prov.16.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּאוֹר־פְּנֵי־מֶלֶךְ חַיִּים",
+   "basis": "sayings on royal wrath and favour"
+  },
+  "Prov.16.16a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "קְנֹה־חָכְמָה מַה־טּוֹב מֵחָרוּץ",
+   "basis": "better-saying on wisdom"
+  },
+  "Prov.16.17a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "לִפְנֵי־שֶׁבֶר גָּאוֹן",
+   "basis": "saying on pride before a fall"
+  },
+  "Prov.16.19a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב שְׁפַל־רוּחַ",
+   "basis": "better-saying"
+  },
+  "Prov.16.20a": {
+   "kind": "blessing_curse",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וּבוֹטֵחַ בַּיהוָה אַשְׁרָיו",
+   "basis": "beatitude on trusting YHWH, with sayings on speech"
+  },
+  "Prov.16.25a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "יֵשׁ דֶּרֶךְ יָשָׁר לִפְנֵי־אִישׁ",
+   "basis": "saying on deceptive ways"
+  },
+  "Prov.16.27a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אִישׁ תַּהְפֻּכוֹת יְשַׁלַּח מָדוֹן",
+   "basis": "portraits of the worthless and perverse"
+  },
+  "Prov.16.31a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "עֲטֶרֶת תִּפְאֶרֶת שֵׂיבָה",
+   "basis": "evaluation of grey hair"
+  },
+  "Prov.16.32a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב אֶרֶךְ אַפַּיִם מִגִּבּוֹר",
+   "basis": "better-saying"
+  },
+  "Prov.16.33a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וּמֵיְהוָה כָּל־מִשְׁפָּטוֹ",
+   "basis": "statement that YHWH decides the lot"
+  },
+  "Prov.17.1a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב פַּת חֲרֵבָה ... מִבַּיִת מָלֵא",
+   "basis": "better-saying"
+  },
+  "Prov.17.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וּבֹחֵן לִבּוֹת יְהוָה",
+   "basis": "sayings on servant and YHWH testing hearts"
+  },
+  "Prov.17.4a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לֹעֵג לָרָשׁ חֵרֵף עֹשֵׂהוּ; לֹא יִנָּקֶה",
+   "basis": "evaluation of mocking the poor"
+  },
+  "Prov.17.7a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "לֹא־נָאוָה לְנָבָל שְׂפַת־יֶתֶר",
+   "basis": "judgement of what is unfitting"
+  },
+  "Prov.17.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֶבֶן־חֵן הַשֹּׁחַד בְּעֵינֵי בְעָלָיו",
+   "basis": "observations on bribe and covering offence"
+  },
+  "Prov.17.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תֵּחַת גְּעָרָה בְמֵבִין",
+   "basis": "sayings on rebuke and rebellion"
+  },
+  "Prov.17.12a": {
+   "kind": "verdict",
+   "also": [
+    "warning"
+   ],
+   "marker": "פָּגוֹשׁ דֹּב שַׁכּוּל ... וְאַל־כְּסִיל",
+   "basis": "evaluative comparison and warning on repaying evil"
+  },
+  "Prov.17.14a": {
+   "kind": "verdict",
+   "also": [
+    "command"
+   ],
+   "marker": "מַצְדִּיק רָשָׁע וּמַרְשִׁיעַ צַדִּיק תּוֹעֲבַת יְהוָה; נְטוֹשׁ",
+   "basis": "YHWH's verdict on perverted justice, with admonition"
+  },
+  "Prov.17.16a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "בְּכָל־עֵת אֹהֵב הָרֵעַ",
+   "basis": "sayings on friendship and surety"
+  },
+  "Prov.17.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֹהֵב פֶּשַׁע אֹהֵב מַצָּה",
+   "basis": "sayings on strife and folly"
+  },
+  "Prov.17.22a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "שֹׁחַד מֵחֵיק רָשָׁע יִקָּח",
+   "basis": "sayings on heart, bribe and wisdom"
+  },
+  "Prov.17.25a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כַּעַס לְאָבִיו בֵּן כְּסִיל; לֹא־טוֹב",
+   "basis": "evaluations of foolish son and punishing the righteous"
+  },
+  "Prov.17.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גַּם אֱוִיל מַחֲרִישׁ חָכָם יֵחָשֵׁב",
+   "basis": "sayings on restraint of speech"
+  },
+  "Prov.18.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֹא־יַחְפֹּץ כְּסִיל בִּתְבוּנָה",
+   "basis": "sayings on the fool and the wicked"
+  },
+  "Prov.18.4a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מַיִם עֲמֻקִּים דִּבְרֵי פִי־אִישׁ; לֹא־טוֹב",
+   "basis": "saying on words and verdict on partiality"
+  },
+  "Prov.18.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "פִּי־כְסִיל מְחִתָּה־לוֹ",
+   "basis": "sayings on the fool's speech"
+  },
+  "Prov.18.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מִגְדַּל־עֹז שֵׁם יְהוָה",
+   "basis": "statement of YHWH's name as refuge"
+  },
+  "Prov.18.12a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "לִפְנֵי־שֶׁבֶר יִגְבַּהּ לֵב־אִישׁ",
+   "basis": "sayings on pride and hasty answer"
+  },
+  "Prov.18.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רוּחַ־אִישׁ יְכַלְכֵּל מַחֲלֵהוּ",
+   "basis": "sayings on the spirit and knowledge"
+  },
+  "Prov.18.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "צַדִּיק הָרִאשׁוֹן בְּרִיבוֹ",
+   "basis": "sayings on gifts, pleading and the lot"
+  },
+  "Prov.18.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אָח נִפְשָׁע מִקִּרְיַת־עֹז",
+   "basis": "saying on an offended brother"
+  },
+  "Prov.18.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מָוֶת וְחַיִּים בְּיַד־לָשׁוֹן",
+   "basis": "saying on the power of the tongue"
+  },
+  "Prov.18.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מָצָא אִשָּׁה מָצָא טוֹב",
+   "basis": "saying on finding a wife as YHWH's favour"
+  },
+  "Prov.18.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְיֵשׁ אֹהֵב דָּבֵק מֵאָח",
+   "basis": "sayings on poor, rich and friendship"
+  },
+  "Prov.19.1a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב־רָשׁ הוֹלֵךְ בְּתֻמּוֹ",
+   "basis": "better-saying"
+  },
+  "Prov.19.2a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אִוֶּלֶת אָדָם תְּסַלֵּף דַּרְכּוֹ; לֹא־טוֹב",
+   "basis": "sayings on folly raging against YHWH"
+  },
+  "Prov.19.4a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "עֵד שְׁקָרִים לֹא יִנָּקֶה",
+   "basis": "sayings on wealth and the false witness"
+  },
+  "Prov.19.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כָּל אֲחֵי־רָשׁ שְׂנֵאֻהוּ",
+   "basis": "observation on the poor man's isolation"
+  },
+  "Prov.19.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "קֹנֶה־לֵּב אֹהֵב נַפְשׁוֹ",
+   "basis": "sayings on sense and false witness"
+  },
+  "Prov.19.10a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "לֹא־נָאוֶה לִכְסִיל תַּעֲנוּג",
+   "basis": "judgement of what is unfitting"
+  },
+  "Prov.19.11a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "שֵׂכֶל אָדָם הֶאֱרִיךְ אַפּוֹ; וְתִפְאַרְתּוֹ",
+   "basis": "sayings on patience and the king"
+  },
+  "Prov.19.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וּמֵיְהוָה אִשָּׁה מַשְׂכָּלֶת",
+   "basis": "sayings on son and wife"
+  },
+  "Prov.19.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שֹׁמֵר מִצְוָה שֹׁמֵר נַפְשׁוֹ",
+   "basis": "sayings on sloth and keeping the commandment"
+  },
+  "Prov.19.17a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "מַלְוֵה יְהוָה חוֹנֵן דָּל וּגְמֻלוֹ יְשַׁלֶּם־לוֹ",
+   "basis": "statement that YHWH repays kindness to the poor"
+  },
+  "Prov.19.18a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "יַסֵּר בִּנְךָ; אַל־תִּשָּׂא נַפְשֶׁךָ",
+   "basis": "admonition to discipline a son"
+  },
+  "Prov.19.20a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שְׁמַע עֵצָה וְקַבֵּל מוּסָר; וַעֲצַת יְהוָה הִיא תָקוּם",
+   "basis": "admonition with saying on YHWH's counsel"
+  },
+  "Prov.19.22a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "יִרְאַת יְהוָה לְחַיִּים; וְטוֹב־רָשׁ מֵאִישׁ כָּזָב",
+   "basis": "sayings on loyalty and fear of YHWH"
+  },
+  "Prov.19.24a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "טָמַן עָצֵל יָדוֹ; לֵץ תַּכֶּה",
+   "basis": "sayings on sluggard and reproof"
+  },
+  "Prov.19.26a": {
+   "kind": "command",
+   "also": [
+    "verdict"
+   ],
+   "marker": "חֲדַל־בְּנִי לִשְׁמֹעַ; בֵּן מֵבִישׁ וּמַחְפִּיר",
+   "basis": "admonition with verdict on the abusive son"
+  },
+  "Prov.19.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֵד בְּלִיַּעַל יָלִיץ מִשְׁפָּט",
+   "basis": "sayings on worthless witness and judgments"
+  },
+  "Prov.20.1a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לֵץ הַיַּיִן; לֹא יֶחְכָּם; כָּבוֹד לָאִישׁ",
+   "basis": "evaluations of wine and strife"
+  },
+  "Prov.20.4a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְאִישׁ אֱמוּנִים מִי יִמְצָא",
+   "basis": "sayings ending in rhetorical question"
+  },
+  "Prov.20.7a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי־יֹאמַר זִכִּיתִי לִבִּי",
+   "basis": "rhetorical question on universal sin"
+  },
+  "Prov.20.10a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "תּוֹעֲבַת יְהוָה גַּם־שְׁנֵיהֶם; יְהוָה עָשָׂה גַם־שְׁנֵיהֶם",
+   "basis": "YHWH's verdict on false measures; YHWH made ear and eye"
+  },
+  "Prov.20.13a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "verdict"
+   ],
+   "marker": "אַל־תֶּאֱהַב שֵׁנָה; פְּקַח עֵינֶיךָ; וּכְלִי יְקָר שִׂפְתֵי־דָעַת",
+   "basis": "admonitions with valuation of knowledgeable lips"
+  },
+  "Prov.20.16a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לְקַח־בִּגְדוֹ ... חַבְלֵהוּ imperatives",
+   "basis": "instruction to take a pledge, with saying on deceit"
+  },
+  "Prov.20.18a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "עֲשֵׂה מִלְחָמָה; לֹא תִתְעָרָב",
+   "basis": "counsel on planning and avoiding slanderers"
+  },
+  "Prov.20.20a": {
+   "kind": "warning",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מְקַלֵּל אָבִיו וְאִמּוֹ יִדְעַךְ נֵרוֹ",
+   "basis": "threat of consequence to one who curses parents"
+  },
+  "Prov.20.22a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "promise"
+   ],
+   "marker": "אַל־תֹּאמַר אֲשַׁלְּמָה־רָע; קַוֵּה לַיהוָה וְיֹשַׁע לָךְ",
+   "basis": "prohibition of revenge with assurance"
+  },
+  "Prov.20.23a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "תּוֹעֲבַת יְהוָה אֶבֶן וָאָבֶן; מַה־יָּבִין",
+   "basis": "YHWH's verdict with rhetorical question"
+  },
+  "Prov.20.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מוֹקֵשׁ אָדָם יָלַע קֹדֶשׁ",
+   "basis": "sayings on rash vows and the wise king"
+  },
+  "Prov.20.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נֵר יְהוָה נִשְׁמַת אָדָם",
+   "basis": "saying on human breath as YHWH's lamp"
+  },
+  "Prov.20.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תִּפְאֶרֶת בַּחוּרִים כֹּחָם",
+   "basis": "sayings on glory of young and old"
+  },
+  "Prov.21.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֶב־מֶלֶךְ בְּיַד־יְהוָה",
+   "basis": "statement of YHWH's control of the king's heart"
+  },
+  "Prov.21.3a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "נִבְחָר לַיהוָה מִזָּבַח",
+   "basis": "evaluation of justice over sacrifice"
+  },
+  "Prov.21.4a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "רוּם־עֵינַיִם ... חַטָּאת",
+   "basis": "evaluation of pride as sin, with sayings on diligence"
+  },
+  "Prov.21.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שֹׁד־רְשָׁעִים יְגוֹרֵם",
+   "basis": "sayings on violence and the guilty"
+  },
+  "Prov.21.9a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב לָשֶׁבֶת עַל־פִּנַּת־גָּג",
+   "basis": "better-saying"
+  },
+  "Prov.21.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בַּעְנָשׁ־לֵץ יֶחְכַּם־פֶּתִי",
+   "basis": "sayings on punishment and instruction"
+  },
+  "Prov.21.13a": {
+   "kind": "warning",
+   "also": [
+    "assertion"
+   ],
+   "marker": "גַּם־הוּא יִקְרָא וְלֹא יֵעָנֶה",
+   "basis": "consequence for ignoring the poor"
+  },
+  "Prov.21.15a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "בִּקְהַל רְפָאִים יָנוּחַ",
+   "basis": "sayings on justice and straying"
+  },
+  "Prov.21.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כֹּפֶר לַצַּדִּיק רָשָׁע",
+   "basis": "sayings on pleasure and ransom"
+  },
+  "Prov.21.19a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב שֶׁבֶת בְּאֶרֶץ־מִדְבָּר",
+   "basis": "better-saying"
+  },
+  "Prov.21.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רֹדֵף צְדָקָה וָחָסֶד יִמְצָא חַיִּים",
+   "basis": "sayings on wisdom and pursuit of righteousness"
+  },
+  "Prov.21.22a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "עִיר גִּבֹּרִים עָלָה חָכָם; זֵד יָהִיר לֵץ שְׁמוֹ",
+   "basis": "sayings on wisdom, speech and the proud"
+  },
+  "Prov.21.25a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תַּאֲוַת עָצֵל תְּמִיתֶנּוּ",
+   "basis": "saying on the sluggard"
+  },
+  "Prov.21.27a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "זֶבַח רְשָׁעִים תּוֹעֵבָה",
+   "basis": "verdict on the sacrifice of the wicked"
+  },
+  "Prov.21.28a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֵד־כְּזָבִים יֹאבֵד",
+   "basis": "sayings on lying witness"
+  },
+  "Prov.21.30a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֵין חָכְמָה ... לְנֶגֶד יְהוָה; וְלַיהוָה הַתְּשׁוּעָה",
+   "basis": "statement of YHWH's supremacy"
+  },
+  "Prov.22.1a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "נִבְחָר שֵׁם מֵעֹשֶׁר רָב",
+   "basis": "better-saying"
+  },
+  "Prov.22.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֹשֵׂה כֻלָּם יְהוָה",
+   "basis": "sayings on YHWH maker of all, prudence and humility"
+  },
+  "Prov.22.5a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חֲנֹךְ לַנַּעַר imperative; לֹא־יָסוּר",
+   "basis": "admonition to train a youth"
+  },
+  "Prov.22.7a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "עָשִׁיר בְּרָשִׁים יִמְשׁוֹל; טוֹב־עַיִן הוּא יְבֹרָךְ",
+   "basis": "sayings on rich, injustice and the generous"
+  },
+  "Prov.22.10a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "עֵינֵי יְהוָה נָצְרוּ דָעַת; גָּרֵשׁ לֵץ",
+   "basis": "sayings with admonition to drive out the scoffer"
+  },
+  "Prov.22.13a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "אָמַר עָצֵל אֲרִי בַחוּץ; זְעוּם יְהוָה יִפָּל־שָׁם",
+   "basis": "sayings on sluggard and strange woman"
+  },
+  "Prov.22.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אִוֶּלֶת קְשׁוּרָה בְלֶב־נָעַר",
+   "basis": "sayings on discipline and oppression"
+  },
+  "Prov.22.17a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַט אָזְנְךָ וּשְׁמַע; לִהְיוֹת בַּיהוָה מִבְטַחֶךָ",
+   "basis": "prologue exhortation to hear the words of the wise"
+  },
+  "Prov.22.22a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תִּגְזָל־דָּל; כִּי־יְהוָה יָרִיב רִיבָם",
+   "basis": "prohibition grounded in YHWH's defence of the poor"
+  },
+  "Prov.22.24a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תִּתְרַע ... לֹא תָבוֹא; פֶּן־תֶּאֱלַף",
+   "basis": "prohibition with 'lest'"
+  },
+  "Prov.22.26a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תְּהִי בְתֹקְעֵי־כָף",
+   "basis": "prohibition of surety"
+  },
+  "Prov.22.28a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תַּסֵּג גְּבוּל עוֹלָם",
+   "basis": "prohibition of moving boundaries"
+  },
+  "Prov.22.29a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "חָזִיתָ אִישׁ מָהִיר ... לִפְנֵי־מְלָכִים יִתְיַצָּב",
+   "basis": "observation that the skilled serve kings"
+  },
+  "Prov.23.1a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "בִּין תָּבִין; אַל־תִּתְאָו לְמַטְעַמּוֹתָיו",
+   "basis": "counsel on dining with a ruler"
+  },
+  "Prov.23.4a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל־תִּיגַע לְהַעֲשִׁיר; חֲדָל",
+   "basis": "prohibition on toiling for wealth"
+  },
+  "Prov.23.6a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תִּלְחַם אֶת־לֶחֶם רַע עָיִן",
+   "basis": "prohibition on eating with the stingy"
+  },
+  "Prov.23.9a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "בְּאָזְנֵי כְסִיל אַל־תְּדַבֵּר",
+   "basis": "prohibition on speaking to a fool"
+  },
+  "Prov.23.10a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תַּסֵּג; כִּי־גֹאֲלָם חָזָק",
+   "basis": "prohibition grounded in the orphans' redeemer"
+  },
+  "Prov.23.12a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל־תִּמְנַע מִנַּעַר מוּסָר",
+   "basis": "admonition on disciplining a youth"
+  },
+  "Prov.23.15a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "אִם־חָכַם לִבֶּךָ יִשְׂמַח לִבִּי",
+   "basis": "teacher's conditional statement of joy"
+  },
+  "Prov.23.17a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "promise"
+   ],
+   "marker": "אַל־יְקַנֵּא לִבְּךָ; כִּי אִם־יֵשׁ אַחֲרִית",
+   "basis": "prohibition of envy with assurance of a future"
+  },
+  "Prov.23.19a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "warning"
+   ],
+   "marker": "שְׁמַע ... וַחֲכָם; אַל־תְּהִי בְסֹבְאֵי־יָיִן",
+   "basis": "admonition against drunkenness"
+  },
+  "Prov.23.22a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "שְׁמַע לְאָבִיךָ; אֱמֶת קְנֵה וְאַל־תִּמְכֹּר",
+   "basis": "admonition to heed parents and acquire truth"
+  },
+  "Prov.23.26a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "תְּנָה־בְנִי לִבְּךָ; כִּי־שׁוּחָה עֲמֻקָּה זוֹנָה",
+   "basis": "admonition with warning on the harlot"
+  },
+  "Prov.23.29a": {
+   "kind": "warning",
+   "also": [
+    "question",
+    "prohibition"
+   ],
+   "marker": "לְמִי אוֹי לְמִי אֲבוֹי; אַל־תֵּרֶא יַיִן",
+   "basis": "riddle-warning against wine"
+  },
+  "Prov.24.1a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תְּקַנֵּא בְּאַנְשֵׁי רָעָה",
+   "basis": "prohibition of envy"
+  },
+  "Prov.24.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּחָכְמָה יִבָּנֶה בָּיִת",
+   "basis": "saying on wisdom building a house"
+  },
+  "Prov.24.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גֶּבֶר־חָכָם בַּעוֹז; כִּי בְתַחְבֻּלוֹת",
+   "basis": "saying on wisdom's strength in war"
+  },
+  "Prov.24.7a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "זִמַּת אִוֶּלֶת חַטָּאת וְתוֹעֲבַת לְאָדָם לֵץ",
+   "basis": "evaluation of folly and the scoffer"
+  },
+  "Prov.24.10a": {
+   "kind": "command",
+   "also": [
+    "warning",
+    "question"
+   ],
+   "marker": "הַצֵּל לְקֻחִים לַמָּוֶת; הֲלֹא־תֹכֵן לִבּוֹת הוּא־יָבִין",
+   "basis": "admonition to rescue, with warning of divine scrutiny"
+  },
+  "Prov.24.13a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "אֱכָל־בְּנִי דְבַשׁ; כֵּן דְּעֶה חָכְמָה; וְיֵשׁ אַחֲרִית",
+   "basis": "admonition to know wisdom with assurance"
+  },
+  "Prov.24.15a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תֶּאֱרֹב רָשָׁע; כִּי שֶׁבַע יִפּוֹל צַדִּיק וָקָם",
+   "basis": "prohibition grounded in the righteous man's rising"
+  },
+  "Prov.24.17a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תִּשְׂמָח; פֶּן־יִרְאֶה יְהוָה",
+   "basis": "prohibition of gloating"
+  },
+  "Prov.24.19a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תִּתְחַר; כִּי לֹא־תִהְיֶה אַחֲרִית לָרָע",
+   "basis": "prohibition of fretting over evildoers"
+  },
+  "Prov.24.21a": {
+   "kind": "command",
+   "also": [
+    "prohibition",
+    "warning"
+   ],
+   "marker": "יְרָא־אֶת־יְהוָה בְּנִי וָמֶלֶךְ; אַל־תִּתְעָרָב",
+   "basis": "command to fear YHWH and the king"
+  },
+  "Prov.24.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גַּם־אֵלֶּה לַחֲכָמִים superscription",
+   "basis": "heading"
+  },
+  "Prov.24.23b": {
+   "kind": "verdict",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "הַכֵּר־פָּנִים בְּמִשְׁפָּט בַּל־טוֹב; יִקְּבֻהוּ עַמִּים; בִּרְכַּת־טוֹב",
+   "basis": "verdict on partiality with curse and blessing"
+  },
+  "Prov.24.26a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הָכֵן בַּחוּץ מְלַאכְתֶּךָ",
+   "basis": "admonition on order of work"
+  },
+  "Prov.24.28a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תְּהִי עֵד־חִנָּם; אַל־תֹּאמַר",
+   "basis": "prohibitions on false witness and revenge"
+  },
+  "Prov.24.30a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "עָבַרְתִּי ... וָאֶחֱזֶה ... לָקַחְתִּי מוּסָר",
+   "basis": "first-person example story with lesson"
+  },
+  "Prov.25.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גַּם־אֵלֶּה מִשְׁלֵי שְׁלֹמֹה superscription",
+   "basis": "heading on Hezekiah's men"
+  },
+  "Prov.25.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כְּבֹד אֱלֹהִים הַסְתֵּר דָּבָר",
+   "basis": "saying on God's and kings' glory"
+  },
+  "Prov.25.4a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "הָגוֹ רָשָׁע לִפְנֵי־מֶלֶךְ inf. abs.",
+   "basis": "comparison on removing the wicked"
+  },
+  "Prov.25.6a": {
+   "kind": "prohibition",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אַל־תִּתְהַדַּר; כִּי טוֹב אֲמָר־לְךָ",
+   "basis": "prohibition with better-saying"
+  },
+  "Prov.25.8a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "warning"
+   ],
+   "marker": "אַל־תֵּצֵא לָרִב מַהֵר; רִיבְךָ רִיב; סוֹד אַחֵר אַל־תְּגָל",
+   "basis": "counsel on disputes"
+  },
+  "Prov.25.11a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "תַּפּוּחֵי זָהָב ... דָּבָר דָּבֻר עַל־אָפְנָיו",
+   "basis": "evaluative comparison of a fit word"
+  },
+  "Prov.25.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כְּצִנַּת־שֶׁלֶג ... צִיר נֶאֱמָן",
+   "basis": "comparisons on messenger and boaster"
+  },
+  "Prov.25.15a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "לָשׁוֹן רַכָּה תִּשְׁבָּר־גָּרֶם; הֹקַר רַגְלְךָ",
+   "basis": "sayings with counsel on honey and visits"
+  },
+  "Prov.25.18a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "מֵפִיץ וְחֶרֶב ... אִישׁ עֹנֶה בְרֵעֵהוּ עֵד שָׁקֶר",
+   "basis": "evaluative comparisons"
+  },
+  "Prov.25.21a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "הַאֲכִלֵהוּ; הַשְׁקֵהוּ; וַיהוָה יְשַׁלֶּם־לָךְ",
+   "basis": "command to feed an enemy with assurance of YHWH's reward"
+  },
+  "Prov.25.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רוּחַ צָפוֹן תְּחוֹלֵל גָּשֶׁם",
+   "basis": "comparison on secretive tongue"
+  },
+  "Prov.25.24a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב שֶׁבֶת עַל־פִּנַּת־גָּג",
+   "basis": "better-saying"
+  },
+  "Prov.25.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מַיִם קָרִים ... שְׁמוּעָה טוֹבָה; מַעְיָן נִרְפָּשׂ",
+   "basis": "comparisons on good news and the yielding righteous"
+  },
+  "Prov.25.27a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "אָכֹל דְּבַשׁ הַרְבּוֹת לֹא־טוֹב; עִיר פְּרוּצָה",
+   "basis": "evaluations on excess and lack of self-control"
+  },
+  "Prov.26.1a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לֹא־נָאוֶה לִכְסִיל כָּבוֹד; קִלְלַת חִנָּם לֹא תָבֹא",
+   "basis": "judgement that honour does not fit a fool"
+  },
+  "Prov.26.4a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל־תַּעַן כְּסִיל; עֲנֵה כְסִיל",
+   "basis": "paired admonitions on answering a fool"
+  },
+  "Prov.26.6a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "מְקַצֶּה רַגְלַיִם; כֵּן־נוֹתֵן לִכְסִיל כָּבוֹד",
+   "basis": "evaluative comparisons on fools"
+  },
+  "Prov.26.10a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "כְּכֶלֶב שָׁב עַל־קֵאוֹ כְּסִיל שׁוֹנֶה בְאִוַּלְתּוֹ",
+   "basis": "evaluative comparison of the fool"
+  },
+  "Prov.26.12a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "רָאִיתָ אִישׁ חָכָם בְּעֵינָיו תִּקְוָה לִכְסִיל מִמֶּנּוּ",
+   "basis": "judgement on the self-wise"
+  },
+  "Prov.26.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אָמַר עָצֵל שַׁחַל בַּדָּרֶךְ; הַדֶּלֶת תִּסּוֹב",
+   "basis": "portrait of the sluggard"
+  },
+  "Prov.26.16a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "חָכָם עָצֵל בְּעֵינָיו",
+   "basis": "saying on the sluggard's conceit"
+  },
+  "Prov.26.17a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "מַחֲזִיק בְּאָזְנֵי־כָלֶב; כֵּן־אִישׁ רִמָּה",
+   "basis": "evaluative comparisons"
+  },
+  "Prov.26.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּאֶפֶס עֵצִים תִּכְבֶּה־אֵשׁ",
+   "basis": "sayings on whispering and strife"
+  },
+  "Prov.26.23a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי־יְחַנֵּן קוֹלוֹ אַל־תַּאֲמֶן־בּוֹ",
+   "basis": "warning not to trust the hater's speech"
+  },
+  "Prov.26.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כֹּרֶה־שַּׁחַת בָּהּ יִפֹּל",
+   "basis": "saying on self-entrapment"
+  },
+  "Prov.27.1a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל־תִּתְהַלֵּל בְּיוֹם מָחָר; יְהַלֶּלְךָ זָר",
+   "basis": "admonitions against boasting"
+  },
+  "Prov.27.3a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "כַעַס אֱוִיל כָּבֵד מִשְּׁנֵיהֶם",
+   "basis": "evaluative comparison"
+  },
+  "Prov.27.4a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וּמִי יַעֲמֹד לִפְנֵי קִנְאָה",
+   "basis": "saying ending in rhetorical question"
+  },
+  "Prov.27.5a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹבָה תּוֹכַחַת מְגֻלָּה",
+   "basis": "better-saying"
+  },
+  "Prov.27.6a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "נֶאֱמָנִים פִּצְעֵי אוֹהֵב",
+   "basis": "sayings on friend's wounds and appetite"
+  },
+  "Prov.27.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כְּצִפּוֹר נוֹדֶדֶת",
+   "basis": "comparisons on wandering and friendship"
+  },
+  "Prov.27.10a": {
+   "kind": "prohibition",
+   "also": [
+    "verdict"
+   ],
+   "marker": "אַל־תַּעֲזֹב; אַל־תָּבוֹא; טוֹב שָׁכֵן קָרוֹב",
+   "basis": "admonition with better-saying"
+  },
+  "Prov.27.11a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חֲכַם בְּנִי וְשַׂמַּח לִבִּי; קַח־בִּגְדוֹ",
+   "basis": "appeal to the son with sayings"
+  },
+  "Prov.27.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "קְלָלָה תֵּחָשֶׁב לוֹ; דֶּלֶף טוֹרֵד",
+   "basis": "sayings on loud blessing and the contentious woman"
+  },
+  "Prov.27.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בַּרְזֶל בְּבַרְזֶל יָחַד",
+   "basis": "comparisons on mutual sharpening"
+  },
+  "Prov.27.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שְׁאוֹל וַאֲבַדּוֹן לֹא תִשְׂבַּעְנָה",
+   "basis": "sayings on insatiability and testing"
+  },
+  "Prov.27.23a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יָדֹעַ תֵּדַע פְּנֵי צֹאנֶךָ; כִּי לֹא לְעוֹלָם חֹסֶן",
+   "basis": "instruction to tend the flock"
+  },
+  "Prov.28.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נָסוּ וְאֵין־רֹדֵף רָשָׁע",
+   "basis": "sayings on wicked and righteous"
+  },
+  "Prov.28.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֹזְבֵי תוֹרָה יְהַלְלוּ רָשָׁע; וּמְבַקְשֵׁי יְהוָה יָבִינוּ כֹל",
+   "basis": "sayings on torah and justice"
+  },
+  "Prov.28.6a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב־רָשׁ הוֹלֵךְ בְּתֻמּוֹ",
+   "basis": "better-saying"
+  },
+  "Prov.28.7a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "גַּם־תְּפִלָּתוֹ תּוֹעֵבָה",
+   "basis": "sayings ending in verdict on the one deaf to torah"
+  },
+  "Prov.28.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "חָכָם בְּעֵינָיו אִישׁ עָשִׁיר",
+   "basis": "sayings on the rich, the upright and rule"
+  },
+  "Prov.28.13a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "מְכַסֶּה פְשָׁעָיו לֹא יַצְלִיחַ; אַשְׁרֵי אָדָם מְפַחֵד תָּמִיד",
+   "basis": "saying on confession with beatitude"
+  },
+  "Prov.28.15a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אֲרִי־נֹהֵם ... מֹשֵׁל רָשָׁע",
+   "basis": "evaluative comparison of the wicked ruler"
+  },
+  "Prov.28.17a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־יִתְמְכוּ־בוֹ jussive",
+   "basis": "saying on bloodguilt with prohibition of help"
+  },
+  "Prov.28.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֹבֵד אַדְמָתוֹ יִשְׂבַּע־לָחֶם",
+   "basis": "sayings on work and haste"
+  },
+  "Prov.28.21a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַכֵּר־פָּנִים לֹא־טוֹב",
+   "basis": "verdict on partiality"
+  },
+  "Prov.28.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מוֹכִיחַ אָדָם אַחֲרַי חֵן יִמְצָא",
+   "basis": "saying on rebuke and flattery"
+  },
+  "Prov.28.24a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וּבוֹטֵחַ עַל־יְהוָה יְדֻשָּׁן; בּוֹטֵחַ בְּלִבּוֹ הוּא כְסִיל",
+   "basis": "sayings on trust"
+  },
+  "Prov.28.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נוֹתֵן לָרָשׁ אֵין מַחְסוֹר",
+   "basis": "sayings on giving to the poor"
+  },
+  "Prov.29.1a": {
+   "kind": "assertion",
+   "also": [
+    "warning"
+   ],
+   "marker": "פֶּתַע יִשָּׁבֵר; בִּרְבוֹת צַדִּיקִים יִשְׂמַח הָעָם",
+   "basis": "sayings on stubbornness and rule"
+  },
+  "Prov.29.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מֶלֶךְ בְּמִשְׁפָּט יַעֲמִיד אָרֶץ",
+   "basis": "sayings on king and flatterer"
+  },
+  "Prov.29.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יֹדֵעַ צַדִּיק דִּין דַּלִּים",
+   "basis": "sayings on the righteous and scoffers"
+  },
+  "Prov.29.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כָּל־רוּחוֹ יוֹצִיא כְסִיל",
+   "basis": "sayings on fool and wise"
+  },
+  "Prov.29.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מֵאִיר־עֵינֵי שְׁנֵיהֶם יְהוָה",
+   "basis": "sayings on ruler and YHWH giving light"
+  },
+  "Prov.29.15a": {
+   "kind": "command",
+   "also": [
+    "assertion",
+    "promise"
+   ],
+   "marker": "יַסֵּר בִּנְךָ וִינִיחֶךָ",
+   "basis": "admonition to discipline with sayings"
+  },
+  "Prov.29.18a": {
+   "kind": "blessing_curse",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְשֹׁמֵר תּוֹרָה אַשְׁרֵהוּ",
+   "basis": "beatitude on keeping torah"
+  },
+  "Prov.29.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בִּדְבָרִים לֹא־יִוָּסֶר עָבֶד",
+   "basis": "saying on correcting a servant"
+  },
+  "Prov.29.20a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "חָזִיתָ אִישׁ אָץ ... תִּקְוָה לִכְסִיל מִמֶּנּוּ",
+   "basis": "judgement on the hasty speaker"
+  },
+  "Prov.29.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אִישׁ־אַף יְגָרֶה מָדוֹן",
+   "basis": "sayings on servant and anger"
+  },
+  "Prov.29.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וּבוֹטֵחַ בַּיהוָה יְשֻׂגָּב",
+   "basis": "sayings on pride and trust in YHWH"
+  },
+  "Prov.29.26a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וּמֵיְהוָה מִשְׁפַּט־אִישׁ; תּוֹעֲבַת צַדִּיקִים",
+   "basis": "sayings on YHWH's judgment and mutual abhorrence"
+  },
+  "Prov.30.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "דִּבְרֵי אָגוּר superscription",
+   "basis": "heading of Agur's words"
+  },
+  "Prov.30.2a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי בַעַר אָנֹכִי; מִי עָלָה־שָׁמַיִם ... מַה־שְּׁמוֹ",
+   "basis": "confession of ignorance and questions on the Creator"
+  },
+  "Prov.30.5a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "כָּל־אִמְרַת אֱלוֹהַּ צְרוּפָה; אַל־תּוֹסְףְּ עַל־דְּבָרָיו",
+   "basis": "statement on God's word with prohibition of adding"
+  },
+  "Prov.30.7a": {
+   "kind": "prayer_praise",
+   "also": [],
+   "marker": "הַרְחֵק מִמֶּנִּי; אַל־תִּתֶּן־לִי; הַטְרִיפֵנִי imperatives to God",
+   "basis": "petition for neither poverty nor riches"
+  },
+  "Prov.30.10a": {
+   "kind": "prohibition",
+   "also": [
+    "warning"
+   ],
+   "marker": "אַל־תַּלְשֵׁן עֶבֶד; פֶּן־יְקַלֶּלְךָ",
+   "basis": "prohibition of slandering a servant"
+  },
+  "Prov.30.11a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "דּוֹר אָבִיו יְקַלֵּל",
+   "basis": "list characterising a wicked generation"
+  },
+  "Prov.30.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שָׁלוֹשׁ הֵנָּה לֹא תִשְׂבַּעְנָה",
+   "basis": "numerical saying on insatiable things"
+  },
+  "Prov.30.17a": {
+   "kind": "warning",
+   "also": [],
+   "marker": "עַיִן תִּלְעַג לְאָב ... יִקְּרוּהָ עֹרְבֵי־נַחַל",
+   "basis": "threat of consequence for despising parents"
+  },
+  "Prov.30.18a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "שְׁלֹשָׁה הֵמָּה נִפְלְאוּ מִמֶּנִּי",
+   "basis": "numerical saying on wonders and the adulteress"
+  },
+  "Prov.30.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "תַּחַת שָׁלוֹשׁ רָגְזָה אֶרֶץ",
+   "basis": "numerical saying on intolerable things"
+  },
+  "Prov.30.24a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אַרְבָּעָה הֵם קְטַנֵּי־אָרֶץ",
+   "basis": "numerical saying on wise small creatures"
+  },
+  "Prov.30.29a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שְׁלֹשָׁה הֵמָּה מֵיטִיבֵי צָעַד",
+   "basis": "numerical saying on stately things"
+  },
+  "Prov.30.32a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יָד לְפֶה imperative-sense; כִּי מִיץ חָלָב",
+   "basis": "admonition to silence with analogy"
+  },
+  "Prov.31.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "דִּבְרֵי לְמוּאֵל superscription",
+   "basis": "heading"
+  },
+  "Prov.31.2a": {
+   "kind": "prohibition",
+   "also": [],
+   "marker": "אַל־תִּתֵּן לַנָּשִׁים חֵילֶךָ",
+   "basis": "royal prohibition"
+  },
+  "Prov.31.4a": {
+   "kind": "prohibition",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל לַמְלָכִים שְׁתוֹ־יָיִן; תְּנוּ שֵׁכָר לְאוֹבֵד",
+   "basis": "prohibition of wine for kings"
+  },
+  "Prov.31.8a": {
+   "kind": "command",
+   "also": [],
+   "marker": "פְּתַח־פִּיךָ שְׁפָט־צֶדֶק",
+   "basis": "command to defend the poor"
+  },
+  "Prov.31.10a": {
+   "kind": "verdict",
+   "also": [
+    "question"
+   ],
+   "marker": "אֵשֶׁת־חַיִל מִי יִמְצָא; וְרָחֹק מִפְּנִינִים מִכְרָהּ",
+   "basis": "valuation of the woman of valour"
+  },
+  "Prov.31.13a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "דָּרְשָׁה צֶמֶר; וַתַּעַשׂ",
+   "basis": "description of her work"
+  },
+  "Prov.31.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "זָמְמָה שָׂדֶה וַתִּקָּחֵהוּ",
+   "basis": "description of her enterprise"
+  },
+  "Prov.31.20a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כַּפָּהּ פָּרְשָׂה לֶעָנִי",
+   "basis": "description of her charity"
+  },
+  "Prov.31.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נוֹדָע בַּשְּׁעָרִים בַּעְלָהּ",
+   "basis": "description of husband's standing and her trade"
+  },
+  "Prov.31.26a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "פִּיהָ פָּתְחָה בְחָכְמָה",
+   "basis": "description of her speech and diligence"
+  },
+  "Prov.31.28a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וַיְאַשְּׁרוּהָ; וְאַתְּ עָלִית עַל־כֻּלָּנָה",
+   "basis": "her family's praise and the husband's verdict"
+  },
+  "Prov.31.30a": {
+   "kind": "verdict",
+   "also": [
+    "command"
+   ],
+   "marker": "שֶׁקֶר הַחֵן וְהֶבֶל הַיֹּפִי; הִיא תִתְהַלָּל; תְּנוּ־לָהּ",
+   "basis": "evaluation of the God-fearing woman with call to praise her"
+  },
+  "Ruth.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיְהִי narrative wayyiqtol",
+   "basis": "narrator's report of famine and sojourn"
+  },
+  "Ruth.1.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיָּמָת wayyiqtol",
+   "basis": "narrator's report of deaths and marriages"
+  },
+  "Ruth.1.6a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַתָּשָׁב wayyiqtol; כִּי־פָקַד qatal",
+   "basis": "narrated return and report of YHWH's visitation"
+  },
+  "Ruth.1.8a": {
+   "kind": "command",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "לֵכְנָה שֹּׁבְנָה imperatives; יעשה jussive wish",
+   "basis": "Naomi's imperative to return, with jussive blessing"
+  },
+  "Ruth.1.11a": {
+   "kind": "command",
+   "also": [
+    "question",
+    "lament"
+   ],
+   "marker": "שֹׁבְנָה imperatives; interrogative הַ; כִּי־מַר־לִי",
+   "basis": "Naomi urges return by rhetorical questions and complains of YHWH's hand"
+  },
+  "Ruth.1.14a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "wayyiqtol; שׁוּבִי imperative",
+   "basis": "claim narrates Orpah's departure and Ruth's clinging; Naomi's urging secondary"
+  },
+  "Ruth.1.16a": {
+   "kind": "promise",
+   "also": [],
+   "marker": "כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף oath; first-person yiqtol אֵלֵךְ",
+   "basis": "Ruth's self-imprecating oath of commitment"
+  },
+  "Ruth.1.19a": {
+   "kind": "lament",
+   "also": [
+    "command"
+   ],
+   "marker": "אַל־תִּקְרֶאנָה...קְרֶאןָ; כִּי־הֵמַר שַׁדַּי לִי",
+   "basis": "Naomi's complaint that Shaddai has embittered her, framed with a renaming command"
+  },
+  "Ruth.1.22a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַתָּשָׁב wayyiqtol",
+   "basis": "narrative summary"
+  },
+  "Ruth.2.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "nominal clause; וַיִּקֶר מִקְרֶהָ",
+   "basis": "narrator introduces Boaz and reports Ruth's gleaning"
+  },
+  "Ruth.2.4a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "יְהוָה עִמָּכֶם; יְבָרֶכְךָ יְהוָה; overseer's report",
+   "basis": "exchange of greetings and the overseer's report about Ruth"
+  },
+  "Ruth.2.8a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "אַל־תֵּלְכִי; תִדְבָּקִין",
+   "basis": "Boaz instructs Ruth to keep to his field"
+  },
+  "Ruth.2.10a": {
+   "kind": "blessing_curse",
+   "also": [
+    "question",
+    "assertion"
+   ],
+   "marker": "יְשַׁלֵּם יְהוָה פָּעֳלֵךְ jussive; מַדּוּעַ",
+   "basis": "Ruth's question answered by Boaz's report and blessing"
+  },
+  "Ruth.2.14a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "תְּלַקֵּט; וְלֹא תַכְלִימוּהָ; שֹׁל־תָּשֹׁלּוּ inf. abs.",
+   "basis": "Boaz's orders to his young men"
+  },
+  "Ruth.2.17a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "וַתְּלַקֵּט wayyiqtol; יְהִי מַכִּירֵךְ בָּרוּךְ",
+   "basis": "narrated gleaning, Naomi's blessing secondary"
+  },
+  "Ruth.2.20a": {
+   "kind": "blessing_curse",
+   "also": [
+    "assertion"
+   ],
+   "marker": "בָּרוּךְ הוּא לַיהוָה",
+   "basis": "Naomi pronounces Boaz blessed and identifies him as redeemer"
+  },
+  "Ruth.2.21a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "wayyiqtol; טוֹב בִּתִּי",
+   "basis": "Ruth's report and Naomi's approval; narrated outcome"
+  },
+  "Ruth.3.1a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "imperatives וְרָחַצְתְּ וָסַכְתְּ weqatal of instruction",
+   "basis": "Naomi's instructions for the threshing floor"
+  },
+  "Ruth.3.6a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "wayyiqtol; וּפָרַשְׂתָּ request",
+   "basis": "narrated night scene with Ruth's request"
+  },
+  "Ruth.3.10a": {
+   "kind": "blessing_curse",
+   "also": [
+    "verdict",
+    "promise"
+   ],
+   "marker": "בְּרוּכָה אַתְּ לַיהוָה; אֵשֶׁת חַיִל אָתְּ",
+   "basis": "Boaz's blessing, praise of her conduct and pledge"
+  },
+  "Ruth.3.12a": {
+   "kind": "promise",
+   "also": [],
+   "marker": "וּגְאַלְתִּיךְ אָנֹכִי חַי־יְהוָה oath",
+   "basis": "Boaz's oath to redeem"
+  },
+  "Ruth.3.14a": {
+   "kind": "assertion",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "wayyiqtol; אַל־יִוָּדַע",
+   "basis": "narrated departure at dawn and gift of barley"
+  },
+  "Ruth.3.16a": {
+   "kind": "assertion",
+   "also": [
+    "command",
+    "prediction"
+   ],
+   "marker": "wayyiqtol; שְׁבִי בִתִּי; כִּי לֹא יִשְׁקֹט הָאִישׁ",
+   "basis": "Ruth's report; Naomi's instruction and forecast"
+  },
+  "Ruth.4.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "wayyiqtol; סוּרָה שְׁבָה־פֹּה",
+   "basis": "narrated gate scene"
+  },
+  "Ruth.4.3a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "מָכְרָה qatal; אִם־תִּגְאַל גְּאָל",
+   "basis": "Boaz informs the redeemer of the sale and offers him first right"
+  },
+  "Ruth.4.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּיוֹם־קְנוֹתְךָ ... ; לֹא אוּכַל",
+   "basis": "Boaz states the condition; the redeemer declines"
+  },
+  "Ruth.4.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְזֹאת לְפָנִים בְּיִשְׂרָאֵל",
+   "basis": "narrator's explanatory aside on custom"
+  },
+  "Ruth.4.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עֵדִים אַתֶּם הַיּוֹם כִּי קָנִיתִי performative qatal",
+   "basis": "Boaz's legal declaration of acquisition before witnesses"
+  },
+  "Ruth.4.11a": {
+   "kind": "blessing_curse",
+   "also": [],
+   "marker": "יִתֵּן יְהוָה jussive; וִיהִי בֵיתְךָ",
+   "basis": "blessing pronounced by the people and elders"
+  },
+  "Ruth.4.13a": {
+   "kind": "assertion",
+   "also": [
+    "blessing_curse",
+    "prayer_praise"
+   ],
+   "marker": "וַיִּתֵּן יְהוָה wayyiqtol; בָּרוּךְ יְהוָה",
+   "basis": "narrated birth; the women's blessing of YHWH secondary"
+  },
+  "Ruth.4.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "wayyiqtol; הוּא אֲבִי־יִשַׁי",
+   "basis": "narrated naming with genealogical note"
+  },
+  "Ruth.4.18a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְאֵלֶּה תּוֹלְדוֹת; הוֹלִיד",
+   "basis": "genealogy"
+  },
+  "Song.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "superscription nominal phrase אֲשֶׁר לִשְׁלֹמֹה",
+   "basis": "title ascribing the song"
+  },
+  "Song.1.2a": {
+   "kind": "wish",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יִשָּׁקֵנִי jussive of desire; כִּי־טוֹבִים דֹּדֶיךָ",
+   "basis": "the woman's longing for kisses with praise of his love"
+  },
+  "Song.1.5a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "שְׁחוֹרָה אֲנִי וְנָאוָה nominal clause; אַל־תִּרְאוּנִי",
+   "basis": "self-description and account of her brothers"
+  },
+  "Song.1.7a": {
+   "kind": "question",
+   "also": [
+    "command"
+   ],
+   "marker": "אֵיכָה תִרְעֶה; הַגִּידָה; צְאִי־לָךְ",
+   "basis": "her question about where he pastures, answered by instruction"
+  },
+  "Song.1.9a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "דִּמִּיתִיךְ qatal of comparison; נַעֲשֶׂה־לָּךְ",
+   "basis": "praise by simile with a pledge of ornaments"
+  },
+  "Song.1.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "nominal clause צְרוֹר הַמֹּר דּוֹדִי לִי",
+   "basis": "metaphorical statement of what her beloved is to her"
+  },
+  "Song.1.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הִנָּךְ יָפָה presentative nominal clause",
+   "basis": "mutual declaration of beauty"
+  },
+  "Song.2.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֲנִי חֲבַצֶּלֶת; כְּ...כֵּן comparisons",
+   "basis": "self-description and comparisons"
+  },
+  "Song.2.4a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הִשְׁבַּעְתִּי אֶתְכֶם אִם־תָּעִירוּ adjuration; סַמְּכוּנִי imperatives",
+   "basis": "adjuration of the daughters, after narration of the embrace"
+  },
+  "Song.2.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הִנֵּה־זֶה בָּא participle",
+   "basis": "announcement of the beloved's approach"
+  },
+  "Song.2.10a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "קוּמִי לָךְ ... וּלְכִי־לָךְ imperatives",
+   "basis": "the beloved's call to rise and come, motivated by spring"
+  },
+  "Song.2.14a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הַרְאִינִי הַשְׁמִיעִינִי; אֶחֱזוּ imperatives",
+   "basis": "requests to see and hear her; foxes to be caught"
+  },
+  "Song.2.16a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "דּוֹדִי לִי וַאֲנִי לוֹ nominal clause; סֹב דְּמֵה imperatives",
+   "basis": "declaration of mutual belonging with a bidding"
+  },
+  "Song.3.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "בִּקַּשְׁתִּי qatal narrative; הִשְׁבַּעְתִּי אֶתְכֶם",
+   "basis": "first-person narration of the night search, refrain adjuration secondary"
+  },
+  "Song.3.6a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי זֹאת עֹלָה; הִנֵּה מִטָּתוֹ",
+   "basis": "question about the procession and its announcement"
+  },
+  "Song.3.9a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "אַפִּרְיוֹן עָשָׂה qatal; צְאֶינָה וּרְאֶינָה",
+   "basis": "description of the palanquin with call to come and see"
+  },
+  "Song.4.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הִנָּךְ יָפָה; comparative nominal clauses",
+   "basis": "descriptive praise of her body"
+  },
+  "Song.4.6a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "אֵלֶךְ לִי cohortative-sense yiqtol; כֻּלָּךְ יָפָה",
+   "basis": "resolve to go and declaration of her flawlessness"
+  },
+  "Song.4.8a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אִתִּי ... תָּבוֹאִי; מַה־טֹּבוּ דֹדַיִךְ",
+   "basis": "call to come from Lebanon with praise"
+  },
+  "Song.4.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גַּן נָעוּל nominal metaphor",
+   "basis": "metaphorical description of the bride"
+  },
+  "Song.4.16a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "עוּרִי ... הָפִיחִי; יָבֹא jussive; בָּאתִי; אִכְלוּ שְׁתוּ",
+   "basis": "invitations and imperatives; his answer"
+  },
+  "Song.5.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "qatal first-person narration פָּתַחְתִּי ... חָמַק",
+   "basis": "narrated night episode"
+  },
+  "Song.5.7a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הִשְׁבַּעְתִּי אֶתְכֶם adjuration; מְצָאֻנִי qatal",
+   "basis": "adjuration to tell him she is lovesick, after narrating the assault"
+  },
+  "Song.5.9a": {
+   "kind": "question",
+   "also": [],
+   "marker": "מַה־דּוֹדֵךְ מִדּוֹד",
+   "basis": "the daughters' question"
+  },
+  "Song.5.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "nominal clauses דּוֹדִי צַח וְאָדוֹם",
+   "basis": "descriptive praise of the beloved"
+  },
+  "Song.6.1a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אָנָה הָלַךְ; דּוֹדִי יָרַד",
+   "basis": "question and answer; mutual belonging"
+  },
+  "Song.6.4a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "יָפָה אַתְּ nominal clause; הָסֵבִּי imperative",
+   "basis": "declaration of beauty with plea to turn her eyes"
+  },
+  "Song.6.8a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "nominal clauses; אַחַת הִיא; מִי־זֹאת",
+   "basis": "her uniqueness among queens; question of praise"
+  },
+  "Song.6.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "יָרַדְתִּי qatal",
+   "basis": "first-person account of going to the garden"
+  },
+  "Song.7.1a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "שׁוּבִי imperative; מַה־תֶּחֱזוּ",
+   "basis": "call to turn so they may gaze, with counter-question"
+  },
+  "Song.7.2a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מַה־יָּפוּ exclamatory; nominal comparisons",
+   "basis": "descriptive praise"
+  },
+  "Song.7.7a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "מַה־יָּפִית; אָמַרְתִּי אֶעֱלֶה",
+   "basis": "exclamation of delight and resolve to climb the palm"
+  },
+  "Song.7.11a": {
+   "kind": "command",
+   "also": [
+    "promise",
+    "assertion"
+   ],
+   "marker": "לְכָה נֵצֵא; שָׁם אֶתֵּן",
+   "basis": "invitation to the fields with promise of her love"
+  },
+  "Song.8.1a": {
+   "kind": "wish",
+   "also": [
+    "command"
+   ],
+   "marker": "מִי יִתֶּנְךָ optative; הִשְׁבַּעְתִּי אֶתְכֶם",
+   "basis": "wish that he were as a brother; refrain adjuration"
+  },
+  "Song.8.5a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי זֹאת עֹלָה; עוֹרַרְתִּיךָ",
+   "basis": "question about her approach, her statement"
+  },
+  "Song.8.6a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שִׂימֵנִי imperative; כִּי־עַזָּה כַמָּוֶת אַהֲבָה",
+   "basis": "plea to be set as a seal, grounded in aphorism on love"
+  },
+  "Song.8.8a": {
+   "kind": "question",
+   "also": [
+    "promise",
+    "assertion"
+   ],
+   "marker": "מַה־נַּעֲשֶׂה; נִבְנֶה; אֲנִי חוֹמָה",
+   "basis": "family's deliberation and resolve, her reply"
+  },
+  "Song.8.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כֶּרֶם הָיָה qatal; כָּרְמִי שֶׁלִּי לְפָנָי",
+   "basis": "contrast of Solomon's vineyard and her own"
+  },
+  "Song.8.13a": {
+   "kind": "command",
+   "also": [],
+   "marker": "הַשְׁמִיעִינִי; בְּרַח imperatives",
+   "basis": "closing requests of each lover"
+  },
+  "Eccl.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "superscription construct phrase דִּבְרֵי קֹהֶלֶת",
+   "basis": "title identifying the speaker"
+  },
+  "Eccl.1.2a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל evaluative nominal clause",
+   "basis": "Qohelet's judgement that all is vapour"
+  },
+  "Eccl.1.3a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מַה־יִּתְרוֹן; participial clauses דּוֹר הֹלֵךְ",
+   "basis": "rhetorical question on profit, supported by observation of cycles"
+  },
+  "Eccl.1.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "מַה־שֶּׁהָיָה הוּא שֶׁיִּהְיֶה; אֵין כָּל־חָדָשׁ",
+   "basis": "general statement that nothing is new"
+  },
+  "Eccl.1.12a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "הָיִיתִי מֶלֶךְ; וְהִנֵּה הַכֹּל הֶבֶל",
+   "basis": "autobiographical report concluding in a judgement"
+  },
+  "Eccl.1.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הִגְדַּלְתִּי qatal; כִּי בְּרֹב חָכְמָה רָב־כָּעַס",
+   "basis": "report of his inquiry and its result"
+  },
+  "Eccl.2.1a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "נִסִּיתִי; גַם־הוּא הָבֶל; לִשְׂחוֹק אָמַרְתִּי מְהוֹלָל",
+   "basis": "report of the test of pleasure with its verdict"
+  },
+  "Eccl.2.4a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בָּנִיתִי נָטַעְתִּי עָשִׂיתִי qatal list",
+   "basis": "catalogue of royal works"
+  },
+  "Eccl.2.9a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְהִנֵּה הַכֹּל הֶבֶל ... וְאֵין יִתְרוֹן",
+   "basis": "review of works ending in judgement of vapour"
+  },
+  "Eccl.2.12a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וְרָאִיתִי ... שֶׁיֵּשׁ יִתְרוֹן; וְיָדַעְתִּי",
+   "basis": "observation of wisdom's advantage and common fate"
+  },
+  "Eccl.2.15a": {
+   "kind": "question",
+   "also": [
+    "lament"
+   ],
+   "marker": "וְלָמָּה חָכַמְתִּי; וְאֵיךְ יָמוּת",
+   "basis": "rhetorical questions on the futility of wisdom"
+  },
+  "Eccl.2.17a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וְשָׂנֵאתִי אֶת־הַחַיִּים; מִי יוֹדֵעַ",
+   "basis": "first-person complaint of hating life and toil"
+  },
+  "Eccl.2.20a": {
+   "kind": "lament",
+   "also": [
+    "verdict"
+   ],
+   "marker": "לְיַאֵשׁ אֶת־לִבִּי; גַּם־זֶה הֶבֶל וְרָעָה רַבָּה",
+   "basis": "first-person despair with verdict"
+  },
+  "Eccl.2.24a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אֵין־טוֹב בָּאָדָם שֶׁ...; מִיַּד הָאֱלֹהִים הִיא",
+   "basis": "judgement of what is good, grounded in God's giving"
+  },
+  "Eccl.3.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לַכֹּל זְמָן; עֵת ל... nominal series",
+   "basis": "catalogue statement of appointed times"
+  },
+  "Eccl.3.9a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "מַה־יִּתְרוֹן; עָשָׂה יָפֶה בְעִתּוֹ",
+   "basis": "statement on God's work with question of profit"
+  },
+  "Eccl.3.12a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יָדַעְתִּי כִּי אֵין טוֹב בָּם כִּי אִם",
+   "basis": "judgement that nothing is better than rejoicing"
+  },
+  "Eccl.3.14a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כָּל־אֲשֶׁר יַעֲשֶׂה הָאֱלֹהִים הוּא יִהְיֶה לְעוֹלָם",
+   "basis": "statement on the permanence of God's works"
+  },
+  "Eccl.3.16a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "מְקוֹם הַמִּשְׁפָּט שָׁמָּה הָרֶשַׁע; יִשְׁפֹּט הָאֱלֹהִים",
+   "basis": "observation of injustice and conviction that God will judge"
+  },
+  "Eccl.3.18a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "לְבָרָם הָאֱלֹהִים; מוֹתַר הָאָדָם מִן־הַבְּהֵמָה אָיִן; מִי יוֹדֵעַ",
+   "basis": "statement of common fate of humans and beasts"
+  },
+  "Eccl.3.22a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "אֵין טוֹב מֵאֲשֶׁר יִשְׂמַח",
+   "basis": "judgement on the best course"
+  },
+  "Eccl.4.1a": {
+   "kind": "verdict",
+   "also": [
+    "lament"
+   ],
+   "marker": "וְשַׁבֵּחַ אֲנִי אֶת־הַמֵּתִים; וְטוֹב מִשְּׁנֵיהֶם",
+   "basis": "observation of oppression ending in evaluation of dead and unborn"
+  },
+  "Eccl.4.4a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹב מְלֹא כַף נָחַת מִמְּלֹא חָפְנַיִם",
+   "basis": "better-saying after observation on rivalry"
+  },
+  "Eccl.4.7a": {
+   "kind": "verdict",
+   "also": [
+    "assertion",
+    "question"
+   ],
+   "marker": "יֵשׁ אֶחָד וְאֵין שֵׁנִי; וּלְמִי אֲנִי עָמֵל; גַּם־זֶה הֶבֶל",
+   "basis": "case description judged vapour"
+  },
+  "Eccl.4.9a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹבִים הַשְּׁנַיִם מִן־הָאֶחָד",
+   "basis": "better-saying with grounds"
+  },
+  "Eccl.4.13a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹב יֶלֶד מִסְכֵּן וְחָכָם מִמֶּלֶךְ",
+   "basis": "better-saying with exemplary tale"
+  },
+  "Eccl.4.17a": {
+   "kind": "command",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "שְׁמֹר רַגְלְךָ imperative; אַל־תְּבַהֵל עַל־פִּיךָ",
+   "basis": "admonition on conduct in the house of God"
+  },
+  "Eccl.5.3a": {
+   "kind": "prohibition",
+   "also": [
+    "command",
+    "warning"
+   ],
+   "marker": "אַל־תְּאַחֵר לְשַׁלְּמוֹ; אֶת־הָאֱלֹהִים יְרָא; לָמָּה יִקְצֹף",
+   "basis": "vow to be paid without delay, fear God"
+  },
+  "Eccl.5.7a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תִּתְמַהּ עַל־הַחֵפֶץ",
+   "basis": "counsel not to wonder at oppression"
+  },
+  "Eccl.5.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֹהֵב כֶּסֶף לֹא־יִשְׂבַּע participial saying",
+   "basis": "general statements on wealth"
+  },
+  "Eccl.5.12a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "יֵשׁ רָעָה חוֹלָה רָאִיתִי",
+   "basis": "report of an observed grievous evil"
+  },
+  "Eccl.5.17a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הִנֵּה אֲשֶׁר־רָאִיתִי אָנִי טוֹב אֲשֶׁר־יָפֶה",
+   "basis": "judgement on what is good and fitting"
+  },
+  "Eccl.6.1a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יֵשׁ רָעָה; זֶה הֶבֶל וָחֳלִי רָע הוּא",
+   "basis": "case judged vapour and sickness"
+  },
+  "Eccl.6.3a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "אָמַרְתִּי טוֹב מִמֶּנּוּ הַנָּפֶל",
+   "basis": "evaluative judgement: stillborn better off"
+  },
+  "Eccl.6.7a": {
+   "kind": "assertion",
+   "also": [
+    "question",
+    "verdict"
+   ],
+   "marker": "כָּל־עֲמַל הָאָדָם לְפִיהוּ; מַה־יּוֹתֵר; טוֹב מַרְאֵה עֵינַיִם",
+   "basis": "sayings on appetite with rhetorical question"
+  },
+  "Eccl.6.10a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "נִקְרָא שְׁמוֹ; מִי־יוֹדֵעַ מַה־טּוֹב",
+   "basis": "statement on human limits ending in rhetorical question"
+  },
+  "Eccl.7.1a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹב ... מִן better-sayings",
+   "basis": "series of comparative evaluations"
+  },
+  "Eccl.7.5a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹב לִשְׁמֹעַ ... מֵ",
+   "basis": "better-saying with simile"
+  },
+  "Eccl.7.8a": {
+   "kind": "verdict",
+   "also": [
+    "prohibition"
+   ],
+   "marker": "טוֹב אַחֲרִית דָּבָר מֵרֵאשִׁיתוֹ; אַל־תְּבַהֵל; אַל־תֹּאמַר",
+   "basis": "better-sayings with prohibitions"
+  },
+  "Eccl.7.11a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹבָה חָכְמָה עִם־נַחֲלָה",
+   "basis": "evaluation of wisdom's worth"
+  },
+  "Eccl.7.13a": {
+   "kind": "command",
+   "also": [
+    "question"
+   ],
+   "marker": "רְאֵה imperative; מִי יוּכַל לְתַקֵּן",
+   "basis": "admonition to consider God's work"
+  },
+  "Eccl.7.15a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תְּהִי צַדִּיק הַרְבֵּה; יֵשׁ צַדִּיק אֹבֵד",
+   "basis": "observation followed by counsel against excess"
+  },
+  "Eccl.7.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הַחָכְמָה תָּעֹז; אָדָם אֵין צַדִּיק",
+   "basis": "statements on wisdom's strength and universal sin"
+  },
+  "Eccl.7.21a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תִּתֵּן לִבֶּךָ",
+   "basis": "counsel not to heed all words"
+  },
+  "Eccl.7.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נִסִּיתִי; וְהִיא רְחוֹקָה מִמֶּנִּי; מִי יִמְצָאֶנּוּ",
+   "basis": "report that wisdom eluded him"
+  },
+  "Eccl.7.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וּמוֹצֶא אֲנִי מַר מִמָּוֶת אֶת־הָאִשָּׁה",
+   "basis": "report of finding with evaluative comparison"
+  },
+  "Eccl.7.27a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "רְאֵה זֶה מָצָאתִי ... עָשָׂה הָאֱלֹהִים אֶת־הָאָדָם יָשָׁר",
+   "basis": "report of his finding about humankind"
+  },
+  "Eccl.8.1a": {
+   "kind": "command",
+   "also": [
+    "question",
+    "assertion"
+   ],
+   "marker": "מִי כְּהֶחָכָם; פִּי־מֶלֶךְ שְׁמוֹר; אַל־תִּבָּהֵל",
+   "basis": "counsel to keep the king's command"
+  },
+  "Eccl.8.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "שׁוֹמֵר מִצְוָה לֹא יֵדַע; אֵין אָדָם שַׁלִּיט",
+   "basis": "general statements on limits of power"
+  },
+  "Eccl.8.9a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "רָאִיתִי רְשָׁעִים קְבֻרִים; גַּם־זֶה הָבֶל",
+   "basis": "observation judged vapour"
+  },
+  "Eccl.8.11a": {
+   "kind": "assertion",
+   "also": [
+    "prediction"
+   ],
+   "marker": "יוֹדֵעַ אָנִי אֲשֶׁר יִהְיֶה־טּוֹב לְיִרְאֵי הָאֱלֹהִים",
+   "basis": "statement of what he knows about outcomes for the God-fearing and wicked"
+  },
+  "Eccl.8.14a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יֵשׁ צַדִּיקִים ... שֶׁגַּם־זֶה הֶבֶל; וְשִׁבַּחְתִּי אֲנִי אֶת־הַשִּׂמְחָה",
+   "basis": "observed inversion judged vapour; joy commended"
+  },
+  "Eccl.8.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְרָאִיתִי ... כִּי לֹא יוּכַל הָאָדָם לִמְצוֹא",
+   "basis": "observation of the unsearchability of God's work"
+  },
+  "Eccl.9.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בְּיַד הָאֱלֹהִים; מִקְרֶה אֶחָד",
+   "basis": "statement of one fate for all"
+  },
+  "Eccl.9.4a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "לְכֶלֶב חַי הוּא טוֹב מִן־הָאַרְיֵה הַמֵּת",
+   "basis": "better-saying with grounds about the dead"
+  },
+  "Eccl.9.7a": {
+   "kind": "command",
+   "also": [],
+   "marker": "לֵךְ אֱכֹל imperatives; רְאֵה חַיִּים; עֲשֵׂה",
+   "basis": "admonition to enjoy life"
+  },
+  "Eccl.9.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "לֹא לַקַּלִּים הַמֵּרוֹץ",
+   "basis": "observation of time and chance"
+  },
+  "Eccl.9.13a": {
+   "kind": "verdict",
+   "also": [
+    "assertion"
+   ],
+   "marker": "טוֹבָה חָכְמָה מִגְּבוּרָה",
+   "basis": "exemplary tale concluding in evaluation"
+  },
+  "Eccl.9.17a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "טוֹבָה חָכְמָה מִכְּלֵי קְרָב",
+   "basis": "better-sayings"
+  },
+  "Eccl.10.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "זְבוּבֵי מָוֶת יַבְאִישׁ",
+   "basis": "proverbial statement on folly"
+  },
+  "Eccl.10.4a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מְקוֹמְךָ אַל־תַּנַּח; רָאִיתִי עֲבָדִים עַל־סוּסִים",
+   "basis": "counsel with observation of disorder"
+  },
+  "Eccl.10.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "חֹפֵר גּוּמָּץ בּוֹ יִפּוֹל participial sayings",
+   "basis": "statements of hazards and wisdom's advantage"
+  },
+  "Eccl.10.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "דִּבְרֵי פִי־חָכָם חֵן",
+   "basis": "sayings contrasting wise and fool's speech"
+  },
+  "Eccl.10.16a": {
+   "kind": "warning",
+   "also": [
+    "blessing_curse"
+   ],
+   "marker": "אִי־לָךְ אֶרֶץ; אַשְׁרֵיךְ אֶרֶץ",
+   "basis": "woe and beatitude on lands"
+  },
+  "Eccl.10.18a": {
+   "kind": "prohibition",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אַל־תְּקַלֵּל; בַּעֲצַלְתַּיִם יִמַּךְ",
+   "basis": "sayings and a warning not to curse the king"
+  },
+  "Eccl.11.1a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "שַׁלַּח לַחְמְךָ; תֶּן־חֵלֶק imperatives; תִּמְצָאֶנּוּ",
+   "basis": "admonition with motivating outcome"
+  },
+  "Eccl.11.3a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "זְרַע אֶת־זַרְעֶךָ; אַל־תַּנַּח; שֹׁמֵר רוּחַ לֹא יִזְרָע",
+   "basis": "observations culminating in counsel to sow"
+  },
+  "Eccl.11.7a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "וּמָתוֹק הָאוֹר; יִשְׂמָח ... וְיִזְכֹּר jussives",
+   "basis": "light is sweet; one should rejoice and remember"
+  },
+  "Eccl.11.9a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "שְׂמַח בָּחוּר; וְדָע כִּי ... יְבִיאֲךָ הָאֱלֹהִים בַּמִּשְׁפָּט",
+   "basis": "admonition to rejoice under judgment"
+  },
+  "Eccl.12.1a": {
+   "kind": "command",
+   "also": [],
+   "marker": "וּזְכֹר אֶת־בּוֹרְאֶיךָ imperative",
+   "basis": "charge to remember the Creator"
+  },
+  "Eccl.12.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "בַּיּוֹם שֶׁיָּזֻעוּ; כִּי־הֹלֵךְ הָאָדָם",
+   "basis": "allegorical description of the day of decline and death"
+  },
+  "Eccl.12.6a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "עַד אֲשֶׁר לֹא continuing זְכֹר; וְהָרוּחַ תָּשׁוּב",
+   "basis": "continuation of charge, with statement of return of spirit to God"
+  },
+  "Eccl.12.8a": {
+   "kind": "verdict",
+   "also": [],
+   "marker": "הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל",
+   "basis": "repeated motto judgement"
+  },
+  "Eccl.12.9a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "שֶׁהָיָה קֹהֶלֶת חָכָם; כָּתוּב יֹשֶׁר דִּבְרֵי אֱמֶת",
+   "basis": "epilogist's report and assessment"
+  },
+  "Eccl.12.11a": {
+   "kind": "warning",
+   "also": [
+    "assertion"
+   ],
+   "marker": "בְּנִי הִזָּהֵר; דִּבְרֵי חֲכָמִים כַּדָּרְבֹנוֹת",
+   "basis": "saying on words of the wise and caution about many books"
+  },
+  "Eccl.12.13a": {
+   "kind": "command",
+   "also": [
+    "warning"
+   ],
+   "marker": "אֶת־הָאֱלֹהִים יְרָא ... שְׁמוֹר; יָבִא בְמִשְׁפָּט",
+   "basis": "concluding command with judgment motive"
+  },
+  "Lam.1.1a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אֵיכָה יָשְׁבָה בָדָד",
+   "basis": "qinah opening over the desolate city"
+  },
+  "Lam.1.3a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "גָּלְתָה יְהוּדָה; דַּרְכֵי צִיּוֹן אֲבֵלוֹת",
+   "basis": "mourning description of exile and desolate Zion"
+  },
+  "Lam.1.5a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּי־יְהוָה הוֹגָהּ עַל רֹב־פְּשָׁעֶיהָ",
+   "basis": "lament stating YHWH afflicted Zion for her transgressions"
+  },
+  "Lam.1.7a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "זָכְרָה יְרוּשָׁלִַם יְמֵי עָנְיָהּ",
+   "basis": "lament over lost treasures and mockery"
+  },
+  "Lam.1.8a": {
+   "kind": "lament",
+   "also": [
+    "verdict",
+    "prayer_praise"
+   ],
+   "marker": "חֵטְא חָטְאָה יְרוּשָׁלִַם; רְאֵה יְהוָה",
+   "basis": "lament naming Zion's sin, with plea to YHWH"
+  },
+  "Lam.1.10a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "גוֹיִם בָּאוּ מִקְדָּשָׁהּ; רְאֵה יְהוָה וְהַבִּיטָה",
+   "basis": "lament over profaned sanctuary with plea"
+  },
+  "Lam.1.12a": {
+   "kind": "lament",
+   "also": [
+    "command"
+   ],
+   "marker": "הַבִּיטוּ וּרְאוּ אִם־יֵשׁ מַכְאוֹב כְּמַכְאֹבִי",
+   "basis": "Zion's first-person complaint to passers-by"
+  },
+  "Lam.1.14a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "נְתָנַנִי אֲדֹנָי בִּידֵי",
+   "basis": "Zion's complaint of the Lord's acts against her"
+  },
+  "Lam.1.16a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "עַל־אֵלֶּה אֲנִי בוֹכִיָּה",
+   "basis": "Zion weeps with no comforter"
+  },
+  "Lam.1.18a": {
+   "kind": "verdict",
+   "also": [
+    "lament",
+    "command"
+   ],
+   "marker": "צַדִּיק הוּא יְהוָה כִּי פִיהוּ מָרִיתִי",
+   "basis": "Zion pronounces YHWH righteous and herself rebellious"
+  },
+  "Lam.1.20a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament",
+    "blessing_curse"
+   ],
+   "marker": "רְאֵה יְהוָה כִּי־צַר־לִי; תָּבֹא כָל־רָעָתָם jussive",
+   "basis": "plea to YHWH with confession and request against enemies"
+  },
+  "Lam.2.1a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אֵיכָה יָעִיב בְּאַפּוֹ אֲדֹנָי",
+   "basis": "lament over the Lord's anger against Zion"
+  },
+  "Lam.2.3a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "הָיָה אֲדֹנָי כְּאוֹיֵב",
+   "basis": "lament: the Lord acted as an enemy"
+  },
+  "Lam.2.6a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "שִׁכַּח יְהוָה בְּצִיּוֹן מוֹעֵד; זָנַח אֲדֹנָי מִזְבְּחוֹ",
+   "basis": "lament over the destroyed sanctuary and cult"
+  },
+  "Lam.2.8a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חָשַׁב יְהוָה לְהַשְׁחִית; אֵין תּוֹרָה",
+   "basis": "lament over walls, king and absent vision"
+  },
+  "Lam.2.10a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "כָּלוּ בַדְּמָעוֹת עֵינַי",
+   "basis": "mourning and the poet's own grief"
+  },
+  "Lam.2.13a": {
+   "kind": "lament",
+   "also": [
+    "question",
+    "verdict"
+   ],
+   "marker": "מָה אֲדַמֶּה־לָּךְ; מִי יִרְפָּא־לָךְ; נְבִיאַיִךְ חָזוּ לָךְ שָׁוְא",
+   "basis": "address to Jerusalem with rhetorical questions; verdict on false prophets"
+  },
+  "Lam.2.15a": {
+   "kind": "lament",
+   "also": [
+    "question"
+   ],
+   "marker": "הֲזֹאת הָעִיר quoted taunt",
+   "basis": "report of mockery"
+  },
+  "Lam.2.17a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עָשָׂה יְהוָה אֲשֶׁר זָמָם בִּצַּע אֶמְרָתוֹ",
+   "basis": "statement that YHWH fulfilled his word"
+  },
+  "Lam.2.18a": {
+   "kind": "command",
+   "also": [
+    "lament"
+   ],
+   "marker": "הוֹרִידִי ... שִׁפְכִי ... שְׂאִי imperatives",
+   "basis": "exhortation to cry out to the Lord"
+  },
+  "Lam.2.20a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament",
+    "question"
+   ],
+   "marker": "רְאֵה יְהוָה וְהַבִּיטָה; אִם־תֹּאכַלְנָה",
+   "basis": "complaint-prayer with questions to YHWH"
+  },
+  "Lam.3.1a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אֲנִי הַגֶּבֶר רָאָה עֳנִי",
+   "basis": "individual lament"
+  },
+  "Lam.3.4a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "בִּלָּה בְשָׂרִי ... שִׁבַּר עַצְמוֹתָי",
+   "basis": "individual complaint of God's blows"
+  },
+  "Lam.3.7a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "גָּדַר בַּעֲדִי; שָׂתַם תְּפִלָּתִי",
+   "basis": "complaint of being walled in"
+  },
+  "Lam.3.10a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "דֹּב אֹרֵב הוּא לִי",
+   "basis": "complaint with predator imagery"
+  },
+  "Lam.3.14a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "הָיִיתִי שְּׂחֹק; אָבַד נִצְחִי וְתוֹחַלְתִּי",
+   "basis": "complaint of lost hope"
+  },
+  "Lam.3.19a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament",
+    "assertion"
+   ],
+   "marker": "זְכָר־עָנְיִי imperative; עַל־כֵּן אוֹחִיל",
+   "basis": "plea to remember, turning to hope"
+  },
+  "Lam.3.22a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "חַסְדֵי יְהוָה כִּי לֹא־תָמְנוּ; רַבָּה אֱמוּנָתֶךָ address",
+   "basis": "confession of trust addressed to YHWH"
+  },
+  "Lam.3.25a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "טוֹב יְהוָה לְקוָֹו; טוֹב וְיָחִיל",
+   "basis": "wisdom statements on YHWH's goodness and good waiting"
+  },
+  "Lam.3.28a": {
+   "kind": "command",
+   "also": [],
+   "marker": "יֵשֵׁב ... וְיִדֹּם; יִתֵּן jussives",
+   "basis": "counsel to the afflicted"
+  },
+  "Lam.3.31a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי",
+   "basis": "statement on the Lord's compassion"
+  },
+  "Lam.3.34a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֲדֹנָי לֹא רָאָה",
+   "basis": "statement that the Lord does not approve injustice"
+  },
+  "Lam.3.37a": {
+   "kind": "question",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מִי זֶה אָמַר; מַה־יִּתְאוֹנֵן",
+   "basis": "rhetorical questions affirming divine sovereignty"
+  },
+  "Lam.3.40a": {
+   "kind": "command",
+   "also": [
+    "lament"
+   ],
+   "marker": "נַחְפְּשָׂה ... וְנָשׁוּבָה cohortatives; נַחְנוּ פָשַׁעְנוּ",
+   "basis": "self-exhortation to return with confession"
+  },
+  "Lam.3.43a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "סַכֹּתָה בָאַף; הָרַגְתָּ לֹא חָמָלְתָּ",
+   "basis": "communal complaint addressed to YHWH"
+  },
+  "Lam.3.46a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "פָּצוּ עָלֵינוּ; פַּלְגֵי־מַיִם תֵּרַד עֵינִי",
+   "basis": "complaint and weeping"
+  },
+  "Lam.3.49a": {
+   "kind": "lament",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "עֵינִי נִגְּרָה ... עַד־יַשְׁקִיף",
+   "basis": "weeping until YHWH looks down"
+  },
+  "Lam.3.52a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "צוֹד צָדוּנִי; אָמַרְתִּי נִגְזָרְתִּי",
+   "basis": "complaint of persecution"
+  },
+  "Lam.3.55a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "קָרָאתִי שִׁמְךָ יְהוָה ... קוֹלִי שָׁמָעְתָּ",
+   "basis": "thanksgiving address recalling YHWH's answer"
+  },
+  "Lam.3.58a": {
+   "kind": "prayer_praise",
+   "also": [
+    "assertion"
+   ],
+   "marker": "רַבְתָּ אֲדֹנָי; שָׁפְטָה מִשְׁפָּטִי",
+   "basis": "confession of deliverance and plea for judgment"
+  },
+  "Lam.3.61a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament"
+   ],
+   "marker": "שָׁמַעְתָּ חֶרְפָּתָם; הַבִּיטָה",
+   "basis": "plea to YHWH concerning enemies' taunts"
+  },
+  "Lam.3.64a": {
+   "kind": "blessing_curse",
+   "also": [
+    "prayer_praise"
+   ],
+   "marker": "תָּשִׁיב לָהֶם גְּמוּל; תַּאֲלָתְךָ לָהֶם",
+   "basis": "imprecation on enemies"
+  },
+  "Lam.4.1a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אֵיכָה יוּעַם זָהָב",
+   "basis": "qinah over dimmed gold and sons of Zion"
+  },
+  "Lam.4.3a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "בַּת־עַמִּי לְאַכְזָר; עוֹלָלִים שָׁאֲלוּ לֶחֶם",
+   "basis": "lament over famine and cruelty"
+  },
+  "Lam.4.6a": {
+   "kind": "lament",
+   "also": [
+    "verdict"
+   ],
+   "marker": "וַיִּגְדַּל עֲוֺן בַּת־עַמִּי מֵחַטַּאת סְדֹם",
+   "basis": "lament weighing guilt/punishment beyond Sodom"
+  },
+  "Lam.4.7a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "חָשַׁךְ מִשְּׁחוֹר תָּאֳרָם",
+   "basis": "lament over the disfigured nobles"
+  },
+  "Lam.4.9a": {
+   "kind": "lament",
+   "also": [
+    "verdict"
+   ],
+   "marker": "טוֹבִים הָיוּ חַלְלֵי־חֶרֶב",
+   "basis": "lament over famine and cannibalism"
+  },
+  "Lam.4.11a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּלָּה יְהוָה אֶת־חֲמָתוֹ",
+   "basis": "lament stating YHWH's wrath exhausted"
+  },
+  "Lam.4.13a": {
+   "kind": "lament",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מֵחַטֹּאת נְבִיאֶיהָ עֲוֺנוֹת כֹּהֲנֶיהָ",
+   "basis": "lament attributing disaster to prophets and priests"
+  },
+  "Lam.4.17a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "צִפִּינוּ אֶל־גּוֹי לֹא יוֹשִׁעַ; מְשִׁיחַ יְהוָה נִלְכַּד",
+   "basis": "communal lament over failed hope and captured king"
+  },
+  "Lam.4.21a": {
+   "kind": "prediction",
+   "also": [
+    "command"
+   ],
+   "marker": "שִׂישִׂי ironic imperative; גַּם־עָלַיִךְ תַּעֲבָר־כּוֹס; לֹא יוֹסִיף לְהַגְלוֹתֵךְ",
+   "basis": "announcement of Edom's coming judgment and end of Zion's punishment"
+  },
+  "Lam.5.1a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament"
+   ],
+   "marker": "זְכֹר יְהוָה ... הַבִּיטָה וּרְאֵה",
+   "basis": "plea to YHWH to remember their disgrace"
+  },
+  "Lam.5.4a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "מֵימֵינוּ בְּכֶסֶף שָׁתִינוּ",
+   "basis": "communal complaint of hardship"
+  },
+  "Lam.5.7a": {
+   "kind": "lament",
+   "also": [
+    "assertion"
+   ],
+   "marker": "אֲבֹתֵינוּ חָטְאוּ ... אֲנַחְנוּ עֲוֺנֹתֵיהֶם סָבָלְנוּ",
+   "basis": "complaint of bearing fathers' iniquity"
+  },
+  "Lam.5.9a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "בְּנַפְשֵׁנוּ נָבִיא לַחְמֵנוּ",
+   "basis": "complaint of famine"
+  },
+  "Lam.5.11a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "נָשִׁים בְּצִיּוֹן עִנּוּ",
+   "basis": "complaint of atrocities"
+  },
+  "Lam.5.15a": {
+   "kind": "lament",
+   "also": [],
+   "marker": "אוֹי־נָא לָנוּ כִּי חָטָאנוּ",
+   "basis": "woe over themselves with confession"
+  },
+  "Lam.5.19a": {
+   "kind": "prayer_praise",
+   "also": [
+    "question",
+    "lament"
+   ],
+   "marker": "אַתָּה יְהוָה לְעוֹלָם תֵּשֵׁב; לָמָּה לָנֶצַח תִּשְׁכָּחֵנוּ",
+   "basis": "praise of YHWH's eternal reign and question of forgetting"
+  },
+  "Lam.5.21a": {
+   "kind": "prayer_praise",
+   "also": [
+    "lament"
+   ],
+   "marker": "הֲשִׁיבֵנוּ יְהוָה ... חַדֵּשׁ imperatives",
+   "basis": "closing plea for restoration"
+  },
+  "Esth.1.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיְהִי בִּימֵי narrative opening",
+   "basis": "setting of the story"
+  },
+  "Esth.1.3a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עָשָׂה מִשְׁתֶּה qatal narrative",
+   "basis": "report of the 180-day display"
+  },
+  "Esth.1.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עָשָׂה הַמֶּלֶךְ ... מִשְׁתֶּה",
+   "basis": "report of the seven-day banquet"
+  },
+  "Esth.1.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַתְּמָאֵן הַמַּלְכָּה וַשְׁתִּי wayyiqtol",
+   "basis": "report of the summons and Vashti's refusal"
+  },
+  "Esth.1.13a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "וַיֹּאמֶר הַמֶּלֶךְ; כְּדָת מַה־לַּעֲשׂוֹת",
+   "basis": "narrated consultation; the king's question secondary"
+  },
+  "Esth.1.16a": {
+   "kind": "assertion",
+   "also": [
+    "verdict",
+    "prediction"
+   ],
+   "marker": "לֹא עַל־הַמֶּלֶךְ לְבַדּוֹ עָוְתָה; כִּי־יֵצֵא דְבַר־הַמַּלְכָּה",
+   "basis": "Memucan's charge that Vashti wronged all and forecast of its effect"
+  },
+  "Esth.1.19a": {
+   "kind": "command",
+   "also": [],
+   "marker": "יֵצֵא דְבַר־מַלְכוּת jussive; וְיִכָּתֵב",
+   "basis": "Memucan's proposed decree"
+  },
+  "Esth.1.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּשְׁלַח סְפָרִים wayyiqtol",
+   "basis": "report of the decree sent"
+  },
+  "Esth.2.1a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "זָכַר; יְבַקְשׁוּ jussive proposal",
+   "basis": "narrated proposal to gather virgins"
+  },
+  "Esth.2.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אִישׁ יְהוּדִי הָיָה; genealogy",
+   "basis": "introduction of Mordecai and Esther"
+  },
+  "Esth.2.8a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַתִּלָּקַח; וַתִּיטַב wayyiqtol",
+   "basis": "report of Esther's entry and favour"
+  },
+  "Esth.2.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כְּדָת הַנָּשִׁים descriptive participles",
+   "basis": "description of harem custom"
+  },
+  "Esth.2.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיֶּאֱהַב הַמֶּלֶךְ; וַיָּשֶׂם כֶּתֶר־מַלְכוּת",
+   "basis": "report of Esther made queen"
+  },
+  "Esth.2.19a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֵין אֶסְתֵּר מַגֶּדֶת",
+   "basis": "report of Esther's concealment"
+  },
+  "Esth.2.21a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּתָּלוּ ... וַיִּכָּתֵב",
+   "basis": "report of the plot and its record"
+  },
+  "Esth.3.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "גִּדַּל הַמֶּלֶךְ; לֹא יִכְרַע וְלֹא יִשְׁתַּחֲוֶה",
+   "basis": "report of Haman's promotion and Mordecai's refusal"
+  },
+  "Esth.3.3a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "מַדּוּעַ אַתָּה עוֹבֵר; וַיְבַקֵּשׁ הָמָן לְהַשְׁמִיד",
+   "basis": "narrated challenge and Haman's design"
+  },
+  "Esth.3.7a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הִפִּיל פּוּר הוּא הַגּוֹרָל",
+   "basis": "report of the casting of lots"
+  },
+  "Esth.3.8a": {
+   "kind": "verdict",
+   "also": [
+    "command"
+   ],
+   "marker": "יֶשְׁנוֹ עַם־אֶחָד ... אֵין־שֹׁוֶה; אִם־עַל־הַמֶּלֶךְ טוֹב יִכָּתֵב",
+   "basis": "Haman's accusation of the people and proposal of a decree"
+  },
+  "Esth.3.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיָּסַר הַמֶּלֶךְ אֶת־טַבַּעְתּוֹ; הַכֶּסֶף נָתוּן לָךְ",
+   "basis": "report of the king's grant"
+  },
+  "Esth.3.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּכָּתֵב כְּכָל־אֲשֶׁר־צִוָּה הָמָן",
+   "basis": "report of the decree of destruction"
+  },
+  "Esth.3.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "הָרָצִים יָצְאוּ; וְהָעִיר שׁוּשָׁן נָבוֹכָה",
+   "basis": "report of publication and confusion"
+  },
+  "Esth.4.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּקְרַע מָרְדֳּכַי; אֵבֶל גָּדוֹל",
+   "basis": "report of mourning"
+  },
+  "Esth.4.4a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "וַיַּגֶּד־לוֹ; וּלְצַוּוֹת עָלֶיהָ",
+   "basis": "report of Mordecai's message and charge"
+  },
+  "Esth.4.10a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אַחַת דָּתוֹ לְהָמִית",
+   "basis": "Esther states the law and her situation"
+  },
+  "Esth.4.13a": {
+   "kind": "warning",
+   "also": [
+    "prediction",
+    "question"
+   ],
+   "marker": "אַל־תְּדַמִּי; אַתְּ וּבֵית־אָבִיךְ תֹּאבֵדוּ; מִי יוֹדֵעַ",
+   "basis": "Mordecai's warning with forecast of deliverance"
+  },
+  "Esth.4.15a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "לֵךְ כְּנוֹס ... וְצוּמוּ; וּבְכֵן אָבוֹא",
+   "basis": "Esther's command to fast with her resolve to go in"
+  },
+  "Esth.5.1a": {
+   "kind": "assertion",
+   "also": [
+    "promise"
+   ],
+   "marker": "וַיּוֹשֶׁט הַמֶּלֶךְ; וְיִנָּתֵן לָךְ",
+   "basis": "report of favour; king's offer secondary"
+  },
+  "Esth.5.4a": {
+   "kind": "command",
+   "also": [
+    "promise"
+   ],
+   "marker": "יָבוֹא הַמֶּלֶךְ וְהָמָן jussive invitation; וּמָחָר אֶעֱשֶׂה",
+   "basis": "Esther's invitations and undertaking to state her request"
+  },
+  "Esth.5.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיֵּצֵא הָמָן ... שָׂמֵחַ; וַיְסַפֵּר",
+   "basis": "report of Haman's rage and boast"
+  },
+  "Esth.5.12a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אַף לֹא־הֵבִיאָה; אֵינֶנּוּ שֹׁוֶה לִי",
+   "basis": "Haman's boast and complaint"
+  },
+  "Esth.5.14a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "יַעֲשׂוּ־עֵץ jussive; אֱמֹר imperative",
+   "basis": "advice to build the gallows; Haman complies"
+  },
+  "Esth.6.1a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "נָדְדָה שְׁנַת הַמֶּלֶךְ; וַיִּמָּצֵא כָתוּב",
+   "basis": "report of the sleepless night and discovery"
+  },
+  "Esth.6.4a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "וְהָמָן בָּא; מַה־לַעֲשׂוֹת בָּאִישׁ",
+   "basis": "narrated encounter; the king's question"
+  },
+  "Esth.6.7a": {
+   "kind": "command",
+   "also": [],
+   "marker": "יָבִיאוּ jussive proposal",
+   "basis": "Haman proposes honours"
+  },
+  "Esth.6.10a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "מַהֵר קַח ... וַעֲשֵׂה־כֵן imperatives",
+   "basis": "king's order; narrated execution"
+  },
+  "Esth.6.12a": {
+   "kind": "prediction",
+   "also": [
+    "assertion"
+   ],
+   "marker": "נָפוֹל תִּפּוֹל לְפָנָיו inf. abs.",
+   "basis": "Zeresh and the wise men forecast Haman's fall"
+  },
+  "Esth.6.14a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "וְסָרִיסֵי הַמֶּלֶךְ הִגִּיעוּ; מַה־שְּׁאֵלָתֵךְ",
+   "basis": "narrated second banquet and repeated question"
+  },
+  "Esth.7.3a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "תִּנָּתֶן־לִי נַפְשִׁי jussive petition; כִּי נִמְכַּרְנוּ",
+   "basis": "Esther's petition for life"
+  },
+  "Esth.7.5a": {
+   "kind": "question",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מִי הוּא זֶה; אִישׁ צַר וְאוֹיֵב הָמָן הָרָע",
+   "basis": "king's question; Esther's denunciation"
+  },
+  "Esth.7.7a": {
+   "kind": "assertion",
+   "also": [
+    "question"
+   ],
+   "marker": "וְהַמֶּלֶךְ קָם בַּחֲמָתוֹ; הֲגַם לִכְבּוֹשׁ",
+   "basis": "narrated scene with the king's accusing question"
+  },
+  "Esth.7.9a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "הִנֵּה־הָעֵץ; תְּלֻהוּ; וַיִּתְלוּ",
+   "basis": "Harbona's report, the order and Haman's hanging"
+  },
+  "Esth.8.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "נָתַן הַמֶּלֶךְ; וַיָּסַר ... טַבַּעְתּוֹ",
+   "basis": "report of transfer to Esther and Mordecai"
+  },
+  "Esth.8.3a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "וַתִּתְחַנֶּן; יִכָּתֵב לְהָשִׁיב",
+   "basis": "narrated plea for revocation"
+  },
+  "Esth.8.7a": {
+   "kind": "command",
+   "also": [
+    "assertion"
+   ],
+   "marker": "כִּתְבוּ imperative; אֵין לְהָשִׁיב",
+   "basis": "king authorises writing, explaining irrevocability"
+  },
+  "Esth.8.9a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיִּכָּתֵב כְּכָל־אֲשֶׁר־צִוָּה מָרְדֳּכַי",
+   "basis": "report of the counter-decree"
+  },
+  "Esth.8.11a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "אֲשֶׁר נָתַן הַמֶּלֶךְ לַיְּהוּדִים",
+   "basis": "report of the decree's content"
+  },
+  "Esth.8.15a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וּמָרְדֳּכַי יָצָא; לַיְּהוּדִים הָיְתָה אוֹרָה",
+   "basis": "report of rejoicing"
+  },
+  "Esth.9.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וְנַהֲפוֹךְ הוּא",
+   "basis": "report of the reversal"
+  },
+  "Esth.9.5a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיַּכּוּ הַיְּהוּדִים",
+   "basis": "report of the killing"
+  },
+  "Esth.9.11a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "יִנָּתֵן גַּם־מָחָר jussive request",
+   "basis": "narrated second day; Esther's request secondary"
+  },
+  "Esth.9.16a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "עַל־כֵּן ... עֹשִׂים aetiology",
+   "basis": "report and aetiology of the fourteenth"
+  },
+  "Esth.9.20a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "וַיִּכְתֹּב מָרְדֳּכַי; לְקַיֵּם עֲלֵיהֶם",
+   "basis": "narrated ordinance"
+  },
+  "Esth.9.23a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "כִּי הָמָן ... חָשַׁב",
+   "basis": "recapitulation"
+  },
+  "Esth.9.26a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "עַל־כֵּן קָרְאוּ; קִיְּמוּ וְקִבְּלוּ",
+   "basis": "aetiology of Purim and its binding statute"
+  },
+  "Esth.9.29a": {
+   "kind": "assertion",
+   "also": [
+    "command"
+   ],
+   "marker": "וַתִּכְתֹּב אֶסְתֵּר; וּמַאֲמַר אֶסְתֵּר קִיַּם",
+   "basis": "report of the second Purim letter"
+  },
+  "Esth.10.1a": {
+   "kind": "assertion",
+   "also": [],
+   "marker": "וַיָּשֶׂם הַמֶּלֶךְ; הֲלוֹא־הֵם כְּתוּבִים",
+   "basis": "conclusion with source citation"
+  },
+  "Esth.10.3a": {
+   "kind": "assertion",
+   "also": [
+    "verdict"
+   ],
+   "marker": "מִשְׁנֶה לַמֶּלֶךְ ... דֹּרֵשׁ טוֹב לְעַמּוֹ",
+   "basis": "closing character summary"
+  }
+ }
+}

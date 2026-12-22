@@ -1,0 +1,130 @@
+{
+ "unit": "1En-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1En.90.9a",
+   "field": "metaCandidate",
+   "value": null,
+   "reason": "The identification with the Maccabean revolt is a scholarly reading that the text does not make; the field had imported it."
+  },
+  {
+   "op": "set",
+   "id": "1En.90.9a",
+   "field": "claim",
+   "value": "Enoch reports that horns grew on the lambs and were cast down by ravens, that a great horn sprouted on one sheep, opened their eyes and gathered the rams, that the birds of prey still kept tearing the sheep while the sheep remained silent and the rams lamented, and that the ravens could not prevail over the horn.",
+   "reason": "The claim omitted 90.11 (the sheep silent, the rams lamenting and crying out)."
+  },
+  {
+   "op": "set",
+   "id": "1En.93.8a",
+   "field": "metaCandidate",
+   "value": null,
+   "reason": "The identification of the sixth week with the destruction of 586 BCE is an outside historical reading that the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "1En.93.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "'sevenfold instruction' is a multiplier describing the instruction; nothing is compared."
+  },
+  {
+   "op": "set",
+   "id": "1En.90.37a",
+   "field": "priority",
+   "value": null,
+   "reason": "'the first among them' (90.38) may denote sequence or primacy and compares nothing explicitly; sequence words are not recorded as rankings."
+  },
+  {
+   "op": "set",
+   "id": "1En.91.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "'shall prevail in a twofold degree' (91.6) is a multiplier, not comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "1En.91.5a",
+   "field": "claim",
+   "value": "Enoch declares he knows that violence will increase and be cut off by a great chastisement, will then increase twofold with sin, blasphemy and apostasy, that a great chastisement shall come from heaven upon all these, and that the holy Lord will come forth with wrath and chastisement to execute judgement on earth.",
+   "reason": "91.7 says the chastisement comes 'from heaven' and the holy Lord 'will come forth'; the claim had conflated the two."
+  },
+  {
+   "op": "set",
+   "id": "1En.91.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "'sevenfold light' (91.16) is a multiplier; the text does not compare it with the light of the former heaven, as the note claimed."
+  },
+  {
+   "op": "renote",
+   "id": "1En.90.24a",
+   "ref": "1En.18.11",
+   "note": "the abyss 'full of pillars of fire' (90.24) recalls the abyss with 'columns of fire' shown at 18.11; the translation renders the feature as 'pillars' here and 'columns' there",
+   "reason": "The note implied that 18.11 reads 'pillars of fire'; it reads 'columns of heavenly fire' and 'columns of fire', and the note now quotes those words and states the difference of rendering."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.93.3a",
+   "ref": "Gen.5.18",
+   "reason": "Genesis does not call Enoch 'seventh', and Gen 5:18 shares no wording with 1 En 93.3 ('I was born the seventh in the first week'); the link was thematic."
+  },
+  {
+   "op": "rmlink",
+   "id": "1En.106.17a",
+   "ref": "1En.89.1",
+   "reason": "'his three children shall be saved with him' (106.16) and 'three bulls dwelt with him in that vessel' (89.1) share no wording; the link was not a repetition."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.106.17a",
+   "finding": "The end ref 106.16 precedes the ref 106.17 numerically.",
+   "reason": "The file prints 106.17 before 106.15-106.16 (Charles's order), so the range is contiguous in the file; the entry already flags the order."
+  },
+  {
+   "op": "set",
+   "id": "1En.96.4a",
+   "field": "claim",
+   "value": "Enoch pronounces woe on sinners whose riches make them seem righteous but whose hearts convict them, on those who feast and trample the lowly, who drink from every fountain having forsaken the fountain of life, who work deceit, and on the mighty who oppress the righteous, for the day of their destruction is coming, while many and good days shall come to the righteous in the day of their judgement.",
+   "reason": "The claim omitted 96.8b, the coming day of destruction and the good days promised to the righteous."
+  },
+  {
+   "op": "set",
+   "id": "1En.100.7a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "Who watch in order to devise wickedness",
+     "gloss": "",
+     "class": "purpose",
+     "who": "the obstinate"
+    }
+   ],
+   "reason": "The excerpt ran the purpose clause into the following consequence ('Therefore shall fear come upon you ...'); only 'in order to devise wickedness' is a purpose."
+  },
+  {
+   "op": "set",
+   "id": "1En.93.1a",
+   "field": "flag",
+   "value": {
+    "reason": "Charles's 93.2 has no line of its own in this file; its content ('Concerning the children of righteousness ...') is printed within the 93.1 line."
+   },
+   "reason": "93.2 is not absent: its content is merged into the 93.1 line."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.106.8a",
+   "finding": "106.8 ends in a dangling 'And'; Charles's verse continues with Enoch's reply.",
+   "reason": "A truncation of the source or build, which correction operations cannot restore; 1En.106.8a already flags the stray 'And'. Charles's continuation is not verified here."
+  },
+  {
+   "op": "nochange",
+   "id": "1En.91.12a",
+   "finding": "91.14 merged into 91.13 with markers; OCR slips at 90.29 'beer', 100.9 'as wrought', 103.14 'And are complained'.",
+   "reason": "No text is lost at 91.13-14, and the slips are flagged by the covering entries."
+  }
+ ],
+ "unitemised": []
+}

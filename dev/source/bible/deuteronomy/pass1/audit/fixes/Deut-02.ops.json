@@ -1,0 +1,481 @@
+{
+ "unit": "Deut-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Deut.7.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִכֹּל הָעַמִּים in לְעַם סְגֻלָּה מִכֹּל הָעַמִּים is partitive ('out of all peoples'): it states selection, not a comparison, so no ranking is expressed."
+  },
+  {
+   "op": "set",
+   "id": "Deut.10.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "בָּכֶם מִכָּל־הָעַמִּים (Deut 10:15) is partitive ('you, out of all peoples'): it states selection, not a comparison, so no ranking is expressed."
+  },
+  {
+   "op": "set",
+   "id": "Deut.8.3a",
+   "field": "priority",
+   "value": null,
+   "reason": "לֹא עַל־הַלֶּחֶם לְבַדּוֹ ... כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה is a 'not X but Y' correction, which does not of itself set one thing over another; the former note built a hierarchy the wording does not state."
+  },
+  {
+   "op": "set",
+   "id": "Deut.10.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "מָה ... שֹׁאֵל מֵעִמָּךְ כִּי אִם is an exceptive question stating what YHWH asks; it contains no comparative or superlative wording."
+  },
+  {
+   "op": "set",
+   "id": "Deut.12.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִבְחַר נִדְרֵיכֶם ('your choice vows') names a class of offerings to be brought; it sets nothing over anything else and is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.13a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "אִם־שָׁמֹעַ תִּשְׁמְעוּ אֶל־מִצְוֺתַי",
+     "gloss": "if you surely listen to my commandments",
+     "class": "condition",
+     "who": "YHWH (condition for giving rain)"
+    }
+   ],
+   "reason": "אִם־שָׁמֹעַ תִּשְׁמְעוּ is a conditional protasis; the schema has the class 'condition', so 'causal' was wrong."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.13a",
+   "field": "flag",
+   "value": {
+    "reason": "Speaker: first-person divine forms (מִצְוֺתַי, וְנָתַתִּי) inside Moses' address with 'YHWH your God' in the third person in v.13."
+   },
+   "reason": "The flag's remark that 'causal' was used for a conditional is resolved by reclassifying the clause as 'condition'; the remark on the speaker is kept."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.13a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The first-person divine forms (מִצְוֺתַי, וְנָתַתִּי) are YHWH's words relayed within Moses' address; by convention the relaying prophet is recorded as mediator."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.22a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי אִם־שָׁמֹר תִּשְׁמְרוּן",
+     "gloss": "for if you surely keep",
+     "class": "condition",
+     "who": "YHWH (condition for dispossessing the nations)"
+    }
+   ],
+   "reason": "כִּי אִם־שָׁמֹר תִּשְׁמְרוּן is a conditional protasis; the schema has the class 'condition', so 'causal' was wrong."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.22a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag stated only that 'causal' had been used for a conditional; with the clause reclassified as 'condition' nothing remains to flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.8.11a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "lebilti",
+     "heb": "לְבִלְתִּי שְׁמֹר מִצְוֺתָיו",
+     "gloss": "by not keeping his commandments",
+     "class": "epexegetical",
+     "who": "Israel (what forgetting consists in)"
+    }
+   ],
+   "reason": "לְבִלְתִּי שְׁמֹר מִצְוֺתָיו explains what forgetting YHWH consists in; the schema has the class 'epexegetical', which the former flag overlooked."
+  },
+  {
+   "op": "set",
+   "id": "Deut.8.11a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag stated only that no better class than 'result' existed; with the clause reclassified as 'epexegetical' nothing remains to flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.9a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative",
+    "criterion": "direct speech of Moses; first-person retrospective chain (בַּעֲלֹתִי ... וָאֵשֵׁב, 9:9) with third-person wayyiqtol וַיִּתֵּן (9:10)"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 9:9-11; the verbs actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.15a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative",
+    "criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (וָאֵפֶן וָאֵרֵד ... וָאֵרֶא ... וָאֶתְפֹּשׂ ... וָאַשְׁלִכֵם ... וָאֲשַׁבְּרֵם)"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 9:15-17; the verbs actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.18a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative of intercession",
+    "criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (וָאֶתְנַפַּל, 9:18; וָאֶתְפַּלֵּל, 9:20); ki-clause of motive"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 9:18-20; the verbs actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.21a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative",
+    "criterion": "direct speech of Moses; qatal לָקַחְתִּי followed by first-person wayyiqtol chain (וָאֶשְׂרֹף ... וָאֶכֹּת ... וָאַשְׁלִךְ)"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 9:21; the verbs actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.10.3a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative",
+    "criterion": "direct speech of Moses; first-person retrospective wayyiqtol chain (וָאַעַשׂ ... וָאֶפְסֹל ... וָאַעַל, 10:3; וָאֵפֶן וָאֵרֵד ... וָאָשִׂם, 10:5)"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 10:3-5; the verbs actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.10.10a",
+   "field": "form",
+   "value": {
+    "label": "retrospective narrative with quoted divine command",
+    "criterion": "direct speech of Moses; fronted וְאָנֹכִי with qatal עָמַדְתִּי, then third-person wayyiqtol (וַיִּשְׁמַע, וַיֹּאמֶר) introducing quoted divine command"
+   },
+   "reason": "The former criterion cited va'omar/vanissa', which do not occur in Deut 10:10-11; the constructions actually used are cited."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.22a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that LXX reads 'from the day he became known to you' at 9:24 has not been checked against an edition of the Greek text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.22a",
+   "field": "claim",
+   "value": "Moses tells Israel that they provoked YHWH at Taberah, Massah and Kibroth-hattaavah, rebelled and did not trust or obey when YHWH sent them from Kadesh-barnea to possess the land, and have been rebellious against YHWH since the day he, Moses, knew them (מִיּוֹם דַּעְתִּי אֶתְכֶם).",
+   "reason": "MT דַּעְתִּי is first person: Moses says Israel has been rebellious since the day he knew them; the former 'he' left the subject unclear and could be read as YHWH, which is the LXX reading."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.22a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel",
+     "ref": "Deut.9.24",
+     "note": "Moses says מַמְרִים הֱיִיתֶם עִם־יְהוָה: Israel has been rebellious against YHWH since the day he knew them"
+    }
+   ],
+   "reason": "At Deut 9:24 Moses explicitly judges Israel rebellious; the evaluation was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.7a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel",
+     "ref": "Deut.9.7",
+     "note": "Moses says מַמְרִים הֱיִיתֶם עִם־יְהוָה: Israel has been rebellious against YHWH from the day it left Egypt"
+    }
+   ],
+   "reason": "At Deut 9:7 Moses explicitly judges Israel rebellious; the evaluation was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Deut.9.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel",
+     "ref": "Deut.9.16",
+     "note": "Moses says וְהִנֵּה חֲטָאתֶם לַיהוָה אֱלֹהֵיכֶם ... סַרְתֶּם מַהֵר מִן־הַדֶּרֶךְ: Israel had sinned and turned quickly from the way"
+    }
+   ],
+   "reason": "At Deut 9:16 Moses explicitly judges that Israel had sinned; the evaluation was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Deut.12.13a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that the Samaritan Pentateuch reads בָּחַר ('has chosen') for MT יִבְחַר in the chosen-place formula has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.12.17a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that the Samaritan Pentateuch reads בָּחַר ('has chosen') for MT יִבְחַר in the chosen-place formula has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Deut.12.26a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that the Samaritan Pentateuch reads בָּחַר ('has chosen') for MT יִבְחַר in the chosen-place formula has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.10.1a",
+   "ref": "Exod.25.10",
+   "note": "וְעָשִׂיתָ לְּךָ אֲרוֹן עֵץ (Deut 10:1) / וְעָשׂוּ אֲרוֹן עֲצֵי שִׁטִּים (Exod 25:10): the command to make an ark of wood; shared root עשׂה with אֲרוֹן and the noun עֵץ.",
+   "reason": "The former note quoted אֲרוֹן עֲצֵי שִׁטִּים, which is not in Deut 10:1-2 (which reads אֲרוֹן עֵץ); עֲצֵי שִׁטִּים stands in Deut 10:3."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.10.17a",
+   "ref": "Ps.136.2",
+   "note": "אֱלֹהֵי הָאֱלֹהִים (Deut 10:17) / לֵאלֹהֵי הָאֱלֹהִים (Ps 136:2): the title 'God of gods'; the parallel title 'Lord of lords' follows in Ps 136:3.",
+   "reason": "The former note also quoted לַאֲדֹנֵי הָאֲדֹנִים, which stands in Ps 136:3, not in the cited Ps 136:2."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.10.3a",
+   "ref": "1Kgs.8.9",
+   "type": "back_reference",
+   "reason": "1 Kgs 8:9 refers back (אֲשֶׁר הִנִּחַ שָׁם מֹשֶׁה בְּחֹרֵב) to Moses placing the tablets in the ark; it does not mark the fulfilment of anything foretold in Deut 10:3-5."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.10.3a",
+   "ref": "1Kgs.8.9",
+   "note": "שְׁנֵי־לֻחֹת אֲבָנִים ... בָּאָרוֹן (Deut 10:3-5) / בָּאָרוֹן רַק שְׁנֵי לֻחוֹת הָאֲבָנִים אֲשֶׁר הִנִּחַ שָׁם מֹשֶׁה בְּחֹרֵב (1 Kgs 8:9): the later text refers back to the tablets Moses placed in the ark at Horeb.",
+   "reason": "The former note quoted only the wording of 1 Kgs 8:9; the forms in Deut 10:3-5 are now quoted beside it."
+  },
+  {
+   "op": "rmlink",
+   "id": "Deut.10.3a",
+   "ref": "Exod.40.20",
+   "reason": "Exod 40:20 (וַיִּתֵּן אֶת־הָעֵדֻת אֶל־הָאָרֹן) shares only the noun 'ark' with Deut 10:5 and narrates a different occasion, the erection of the tabernacle; the link rested on a theme."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.11.29a",
+   "ref": "Deut.27.12",
+   "type": "repetition",
+   "reason": "Deut 27:12 is a further prescription of the same rite, not a fulfilment; it narrates nothing as done."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.11.29a",
+   "ref": "Deut.27.12",
+   "note": "עַל־הַר גְּרִזִים (Deut 11:29; Deut 27:12): the blessing set on Mount Gerizim, prescribed in detail in Deut 27:12-13.",
+   "reason": "The former note described the parallel in English only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.11.29a",
+   "ref": "Josh.8.33",
+   "note": "הַר גְּרִזִים ... הַר עֵיבָל (Deut 11:29) / הַר־גְּרִזִים ... הַר־עֵיבָל (Josh 8:33), where the rite is done כַּאֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד־יְהוָה לְבָרֵךְ.",
+   "reason": "The former note quoted מוּל, which is not in Deut 11:29; the shared place names are quoted, with the wording by which Josh 8:33 marks the fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "Deut.11.29a",
+   "field": "flag",
+   "value": {
+    "reason": "Location 'opposite the Gilgal' and 'in the Arabah' is geographically difficult relative to Gerizim/Ebal; which Gilgal is meant is unclear. The report that the Samaritan Pentateuch adds מול שכם at 11:30 has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but was not flagged; the existing flag is kept and the textual point added."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.7.17a",
+   "ref": "Josh.24.12",
+   "type": "callback",
+   "reason": "Josh 24:12 reports that YHWH sent the hornet but does not mark this as the fulfilment of Deut 7:20; the link rests on shared wording."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.7.17a",
+   "ref": "Josh.24.12",
+   "note": "אֶת־הַצִּרְעָה יְשַׁלַּח (Deut 7:20) / וָאֶשְׁלַח ... אֶת־הַצִּרְעָה (Josh 24:12): shared root שׁלח with הַצִּרְעָה.",
+   "reason": "The former note quoted only the Joshua form; the forms in each verse are quoted and the shared root named."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.7.17a",
+   "ref": "Exod.23.28",
+   "note": "אֶת־הַצִּרְעָה יְשַׁלַּח (Deut 7:20) / וְשָׁלַחְתִּי אֶת־הַצִּרְעָה (Exod 23:28): shared root שׁלח with אֶת־הַצִּרְעָה.",
+   "reason": "The former note quoted only the Exodus form as though it stood in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.7.17a",
+   "ref": "Deut.10.17",
+   "note": "אֵל גָּדוֹל וְנוֹרָא (Deut 7:21) / הָאֵל הַגָּדֹל ... וְהַנּוֹרָא (Deut 10:17): the same divine epithet, with and without the article.",
+   "reason": "The former note quoted the Deut 10:17 form as though it stood in Deut 7:21, which reads אֵל גָּדוֹל וְנוֹרָא."
+  },
+  {
+   "op": "set",
+   "id": "Deut.7.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Israel (its anticipated inner speech)",
+     "ref": "Deut.7.18",
+     "note": "the anticipated inner speech is answered with 'do not fear them' and the reminder of Egypt"
+    }
+   ],
+   "reason": "It is Moses who answers Israel's anticipated inner speech with לֹא תִירָא מֵהֶם (Deut 7:18); the evaluator is Moses, not an unnamed 'text'. The correction of the evaluated party made in the major pass is kept."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.6.20a",
+   "ref": "Exod.12.26",
+   "note": "כִּי־יִשְׁאָלְךָ בִנְךָ ... מָה הָעֵדֹת (Deut 6:20) / כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם מָה הָעֲבֹדָה (Exod 12:26): the children's question formula, כִּי with the son(s) asking מָה, answered by the parent.",
+   "reason": "The former note ('child's question about the rite') quoted no wording; the shared formula is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.7.7a",
+   "ref": "Deut.4.37",
+   "note": "מֵאַהֲבַת ... וַיִּבְחַר בָּכֶם ... הוֹצִיא (Deut 7:7-8) / אָהַב ... וַיִּבְחַר בְּזַרְעוֹ ... וַיּוֹצִאֲךָ (Deut 4:37): love, choice (וַיִּבְחַר) and the bringing out of Egypt; shared roots אהב and יצא.",
+   "reason": "The former note described a theme only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.7.22a",
+   "ref": "Deut.9.3",
+   "note": "כַּלֹּתָם מַהֵר (Deut 7:22) / וְהַאַבַדְתָּם מַהֵר (Deut 9:3): מַהֵר, 'quickly', denied in 7:22 and affirmed in 9:3.",
+   "reason": "The former note printed וְהַאֲבַדְתָּם; Deut 9:3 reads וְהַאַבַדְתָּם. The note is re-quoted with the forms as printed."
+  },
+  {
+   "op": "set",
+   "id": "Deut.12.20a",
+   "field": "claim",
+   "value": "Moses states that when YHWH enlarges Israel's border as he promised and Israel craves meat, and when the chosen place is far, Israel may slaughter herd and flock and eat in the towns 'as I commanded you', as with gazelle and deer, clean and unclean together.",
+   "reason": "כִּי־יַרְחִיב (Deut 12:20) opens a temporal protasis ('when YHWH enlarges'); the former claim made it an independent assertion."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.12.20a",
+   "ref": "Exod.34.24",
+   "note": "יַרְחִיב ... אֶת־גְּבוּלְךָ כַּאֲשֶׁר דִּבֶּר־לָךְ (Deut 12:20) / וְהִרְחַבְתִּי אֶת־גְּבוּלֶךָ (Exod 34:24): shared root רחב with the border; Deut 12:20 refers to what YHWH spoke.",
+   "reason": "The former note printed גְּבֻלֶךָ; Exod 34:24 reads גְּבוּלֶךָ. The note is re-quoted with the forms as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.12.20a",
+   "ref": "Deut.19.8",
+   "note": "יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבוּלְךָ (Deut 12:20) / יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ (Deut 19:8): the same clause, spelled plene and defective.",
+   "reason": "The note quoted only the defective spelling of Deut 19:8; Deut 12:20 spells גְּבוּלְךָ."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.15a",
+   "ref": "Exod.32.15",
+   "note": "וָאֵפֶן וָאֵרֵד מִן־הָהָר ... וּשְׁנֵי לֻחֹת (Deut 9:15) / וַיִּפֶן וַיֵּרֶד מֹשֶׁה מִן־הָהָר וּשְׁנֵי לֻחֹת (Exod 32:15): the same descent with the two tablets.",
+   "reason": "The former note described the parallel in English only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.15a",
+   "ref": "Exod.32.19",
+   "note": "וָאַשְׁלִכֵם ... וָאֲשַׁבְּרֵם (Deut 9:17) / וַיַּשְׁלֵךְ ... וַיְשַׁבֵּר (Exod 32:19): shared roots שׁלך and שׁבר in the breaking of the tablets.",
+   "reason": "The former note described the parallel in English only; the shared roots are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.18a",
+   "ref": "Exod.32.11",
+   "note": "וָאֶתְנַפַּל לִפְנֵי יְהוָה ... הָאַף (Deut 9:18-19) / וַיְחַל מֹשֶׁה אֶת־פְּנֵי יְהוָה ... אַפְּךָ (Exod 32:11): Moses recalls his intercession before YHWH against his anger (אַף).",
+   "reason": "The former note ('Moses' intercession') quoted no wording; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.21a",
+   "ref": "Exod.32.20",
+   "note": "וָאֶשְׂרֹף אֹתוֹ בָּאֵשׁ ... טָחוֹן ... עַד אֲשֶׁר־דַּק (Deut 9:21) / וַיִּשְׂרֹף בָּאֵשׁ וַיִּטְחַן עַד אֲשֶׁר־דָּק (Exod 32:20): shared roots שׂרף and טחן with בָּאֵשׁ and עַד אֲשֶׁר־דַּק.",
+   "reason": "The former note quoted only the Exodus forms; the forms in each verse are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.10.10a",
+   "ref": "Exod.33.1",
+   "note": "לֵךְ ... אֶת־הָאָרֶץ אֲשֶׁר־נִשְׁבַּעְתִּי (Deut 10:11) / לֵךְ עֲלֵה ... אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי (Exod 33:1): the command to go to the land YHWH swore.",
+   "reason": "The former note quoted עֲלֵה, which is not in Deut 10:10-11."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.9a",
+   "ref": "Exod.24.18",
+   "note": "בָּהָר אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה (Deut 9:9) / בָּהָר אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה (Exod 24:18): the forty days and nights on the mountain.",
+   "reason": "The former note described the parallel in English only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.9.9a",
+   "ref": "Exod.31.18",
+   "note": "לוּחֹת הָאֲבָנִים כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים (Deut 9:10) / לֻחֹת אֶבֶן כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים (Exod 31:18): the stone tablets written by the finger of God.",
+   "reason": "The former note quoted only the Exodus form לֻחֹת אֶבֶן, which is not in Deut 9:9-11."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.10.6a",
+   "ref": "Num.33.31",
+   "note": "מִבְּאֵרֹת בְּנֵי־יַעֲקָן מוֹסֵרָה (Deut 10:6) / מִמֹּסֵרוֹת ... בִּבְנֵי יַעֲקָן (Num 33:31): the same two stations in reverse order, the name spelled מוֹסֵרָה / מֹסֵרוֹת.",
+   "reason": "The former note printed מוֹסֵרוֹת, a form found in neither verse (Deut 10:6 מוֹסֵרָה; Num 33:31 מִמֹּסֵרוֹת). The note is re-quoted with the forms as printed."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.6.10a",
+   "finding": "Deut.6.11 (ENG): 'which thou the didst not hew' (stray 'the').",
+   "reason": "The finding is correct as to the digital English line, but the settext operation is restricted to the deuterocanon; the slip in the JPS line for Deut 6:11 is left for the matrix thread to correct at source."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.12.8a",
+   "finding": "Deut.12.9 (ENG): 'LORD your God giveth thee' where ORIG has אֱלֹהֶיךָ ('thy God').",
+   "reason": "ORIG reads אֱלֹהֶיךָ (singular 'thy'), so the English 'your God' does not match it; whether the printed JPS edition reads 'thy' could not be checked here, and the settext operation is in any case restricted to the deuterocanon. Left for the matrix thread to verify at source."
+  }
+ ],
+ "unitemised": []
+}

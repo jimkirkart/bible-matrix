@@ -1,0 +1,1036 @@
+{
+ "book": "Eccl",
+ "name": "Ecclesiastes",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Eccl 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A1&version=NASB",
+   "states": "'The words of the Preacher (Qoheleth), the son of David, king in Jerusalem.'",
+   "bearing": "Heading in the third person. The speaker is named Qoheleth, not Solomon; 'son of David, king in Jerusalem' fits Solomon but does not name him."
+  },
+  {
+   "ref": "Eccl 1:12",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A12&version=NASB",
+   "states": "'I, the Preacher, have been (hayiti) king over Israel in Jerusalem.'",
+   "bearing": "First-person royal persona; the verb is perfect ('was/have been')."
+  },
+  {
+   "ref": "Eccl 1:16",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A16&version=NASB",
+   "states": "'I have magnified and increased wisdom more than all who were over Jerusalem before me.'",
+   "bearing": "Implies predecessors over Jerusalem. The only Israelite king in Jerusalem before Solomon was David, but the canon names earlier rulers of the city (Josh 10:1; Gen 14:18); whether they are meant is not stated (see conflicts)."
+  },
+  {
+   "ref": "Eccl 2:4",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+2%3A4&version=NASB",
+   "states": "2:4-9: the speaker built houses, planted vineyards, made 'gardens and parks (pardesim)', acquired slaves, silver, gold, singers and concubines.",
+   "bearing": "A royal experiment resembling 1 Kgs 10; contains the Persian loanword pardes (2:5)."
+  },
+  {
+   "ref": "Eccl 7:27",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A27&version=NASB",
+   "states": "'\"Behold, I have discovered this,\" says the Preacher.'",
+   "bearing": "A third-person 'says Qoheleth' inside the first-person discourse (also 1:2; 12:8): evidence of a framing voice."
+  },
+  {
+   "ref": "Eccl 8:11",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+8%3A11&version=NASB",
+   "states": "'Because the sentence (pitgam) against an evil deed is not executed quickly ...'",
+   "bearing": "pitgam is generally identified as a Persian loanword (also Esth 1:20; Dan 3:16; Ezra 4:17)."
+  },
+  {
+   "ref": "Eccl 12:9",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A9&version=NASB",
+   "states": "12:9-10: 'In addition to being a wise man, the Preacher also taught the people knowledge; and he pondered, searched out and arranged many proverbs. The Preacher sought to find delightful words and to write words of truth correctly.'",
+   "bearing": "A frame narrator speaks of Qoheleth in the third person and past tense: direct internal testimony that the book was framed by a second voice."
+  },
+  {
+   "ref": "Eccl 12:11",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A11&version=NASB",
+   "states": "'The words of wise men are like goads ... they are given by one Shepherd.'",
+   "bearing": "The frame's claim about the source of the sayings."
+  },
+  {
+   "ref": "Eccl 12:12",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A12&version=NASB",
+   "states": "'But beyond this, my son, be warned: the writing of many books is endless, and excessive devotion to books is wearying to the body.'",
+   "bearing": "The frame addresses 'my son'."
+  },
+  {
+   "ref": "Eccl 12:13",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A13&version=NASB",
+   "states": "12:13-14: 'The conclusion, when all has been heard, is: fear God and keep His commandments, because this applies to every person. For God will bring every act to judgment.'",
+   "bearing": "The frame's stated conclusion of the whole."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1Kgs 4:29 (MT 1 Kgs 5:9-14)",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A29&version=NASB",
+   "states": "1 Kgs 4:29-34; 10:14-29: Solomon's wisdom, proverbs, wealth, building and horses.",
+   "bearing": "The royal portrait that Eccl 1:12-2:11 resembles; the canon does not name Solomon as author of Ecclesiastes."
+  },
+  {
+   "ref": "Rom 8:20",
+   "link": "https://www.biblegateway.com/passage/?search=Romans+8%3A20&version=NASB",
+   "states": "'For the creation was subjected to futility (mataiotes) ...'",
+   "bearing": "Candidate link of shared vocabulary only: LXX Ecclesiastes renders hevel by mataiotes (e.g. 1:2), the noun Paul uses here; Paul neither quotes nor names Ecclesiastes. The link is uncertain and remains in unresolved."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a (baraita)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.'",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote Psalms; Moses wrote his book, the portion of Balaam and Job; Samuel wrote his book, Judges and Ruth; Hezekiah and his colleagues wrote Isaiah, Proverbs, Song of Songs and Ecclesiastes; Jeremiah wrote his book, Kings and Lamentations.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions)",
+   "tier": 5,
+   "date": "Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)",
+   "states": "R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School of Hillel. R. Simeon ben Azzai: a tradition from the seventy-two elders that on the day Eleazar ben Azariah was appointed it was decided that both defile the hands. R. Akiva: 'No one in Israel disputed about Song of Songs'; 'all the Writings are holy, but Song of Songs is the Holy of Holies'; any dispute concerned only Ecclesiastes. R. Johanan ben Joshua: the sages disputed and so decided.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=6798",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Shabbath 30a-30b",
+   "tier": 5,
+   "date": "compiled c. AD 500",
+   "states": "30a: Tanhum of Neway addresses Solomon over Eccl 4:2 against Ps 115:17: 'It is not enough for thee that thy words contradict the words of thy father David, but that they are self-contradictory!' ('Thy father David said, The dead praise not the Lord ... whilst thou saidest, Wherefore I praised the dead'). 30b: 'The Sages wished to hide the Book of Ecclesiastes, because its words are self-contradictory'; the same is said of Proverbs.",
+   "direct_or_inference": "Direct (treats the words of Ecclesiastes as Solomon's)",
+   "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.38-41",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named.",
+   "direct_or_inference": "Direct as to a group of four books of hymns and precepts; which books are meant is an inference",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "'Ecclesiastes, Koelth' (Hebrew Qoheleth transliterated).",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170",
+   "states": "Lists 'Ecclesiastes, Song of Songs, Job' after 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately.",
+   "direct_or_inference": "Direct",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Qumran manuscripts of Ecclesiastes (4QQoh a-b)",
+   "tier": 2,
+   "date": "4Q109 (4QQoh a): about 175-150 BC (USC West Semitic Research Project); the date of 4Q110 (4QQoh b) is not given on the page opened.",
+   "states": "Copies of Ecclesiastes among the scrolls; the earliest is commonly reported as 2nd century BC.",
+   "direct_or_inference": "Direct as to the copies; date as reported, not verified",
+   "link": "https://dornsife.usc.edu/wsrp/qohelet-ecclesiastes/",
+   "verified": "fetched; USC West Semitic Research Project page on 4Q109"
+  },
+  {
+   "witness": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus)",
+   "tier": 5,
+   "date": "c. AD 398",
+   "states": "Counts 'the three scrolls of Solomon': Masloth (Proverbs), Coeleth ('Ecclesiastes' in Greek, 'Preacher' in Latin) and Sirassirim (Song of Songs).",
+   "direct_or_inference": "Direct (attributes Ecclesiastes to Solomon)",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya)",
+   "tier": 5,
+   "date": "tannaitic (not verified)",
+   "states": "Ecclesiastes does not defile the hands because it is Solomon's own wisdom, whereas the Song was spoken by the Holy Spirit.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.)",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=8331",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Targum of Qoheleth",
+   "tier": 5,
+   "date": "not secured",
+   "states": "Reported by the auditor to open by naming Qoheleth as Solomon son of David. Text not yet opened.",
+   "direct_or_inference": "Direct (if verified)",
+   "link": "https://apcz.umk.pl/BPTh/article/download/36095/31074/89018",
+   "verified": "fetched; reference article giving a translation of Targum Qoheleth 1:1: A. Kuśmirek, 'Prorok Salomon i jego proroctwa w Targumie Koheleta', Biblica et Patristica Thoruniensia 14.4 (2021) 383-399"
+  },
+  {
+   "witness": "Jerome, Commentary on Ecclesiastes",
+   "tier": 5,
+   "date": "c. AD 388 (reported)",
+   "states": "Jerome's Commentary on Ecclesiastes survives; its preface, addressed to Paula and Eustochium from Bethlehem (dated AD 388 in NPNF), recalls reading the book with Blesilla at Rome about five years earlier. The preface says nothing on authorship; Jerome's statements in the commentary body have not been checked.",
+   "direct_or_inference": "Not yet assessed",
+   "link": "https://www.documentacatholicaomnia.eu/03d/0347-0420,_Hieronymus,_Preface_to_the_Commentary_on_Ecclesiastes_%5bSchaff%5d,_EN.pdf",
+   "verified": "fetched; NPNF 2nd series vol. 6 text of Jerome's Preface to the Commentary on Ecclesiastes (Documenta Catholica Omnia copy of the CCEL text); the commentary itself not opened"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Persian period (5th century BC), on the evidence of the two widely recognised Persian loanwords pardes (2:5) and pitgam (8:11), 'perhaps the most decisive factor for most scholars in dating Ecclesiastes to the postexilic period'; Kolia judges Seow's argument 'convincing' and proposes a diasporic setting.",
+   "holders": "Brian Fiu Kolia (Word & World 43, 2023), following C. L. Seow (Anchor Bible, 1997); the 5th-century characterization is Kolia's",
+   "basis": "Persian loanwords; comparison with Esther, Daniel, Ezra and Nehemiah. [Corrected 2026-12-11: the auditor reports, from prior knowledge and unverified, that Seow's own range is the second half of the 5th to the first half of the 4th century BC; Seow was not opened.]",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Solomonic origin with later scribal revision; linguistic arguments for a late date questioned.",
+   "holders": "D. C. Fredericks (as reported by Kolia)",
+   "basis": "Critique of linguistic dating.",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "'We cannot rule out linguistic updating.'",
+   "holders": "T. Longman III (as quoted by Kolia)",
+   "basis": "Language may reflect later transmission rather than composition.",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Most of Qohelet's language could plausibly be pre-exilic; pre-exilic setting with scribal updating.",
+   "holders": "I. Young (as reported by Kolia)",
+   "basis": "Linguistic analysis.",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Language alone is insufficient for dating; historical references must be sought.",
+   "holders": "M. A. Shields (as reported by Kolia)",
+   "basis": "Methodological.",
+   "tier": 6,
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "position": "Linguistic dating of biblical books is methodologically unreliable.",
+   "holders": "I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008)",
+   "basis": "Distributional analysis of early and late features.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/node/3398",
+   "verified": "fetched; essay by the three authors on Bible and Interpretation (July 2010) summarising their book"
+  },
+  {
+   "position": "Hellenistic (3rd century BC) dating.",
+   "holders": "Reported as the majority view by Craig Bartholomew, Themelios 24.3 (c. 1999); N. Lohfink (as reported there) places the book slightly later, c. 190-180 BC, just before the Maccabean revolt.",
+   "basis": "Widely discussed; nothing is attributed to a named scholar here.",
+   "tier": 6,
+   "link": "https://www.thegospelcoalition.org/themelios/article/qoheleth-in-the-canon-current-trends-in-the-interpretation-of-ecclesiastes/",
+   "verified": "fetched; reference article: Craig Bartholomew, \"Qoheleth in the Canon? Current Trends in the Interpretation of Ecclesiastes\", Themelios 24.3 (c. 1999), a survey of scholarship"
+  }
+ ],
+ "conflicts": [
+  "Ecclesiastes 1:1 and 1:12 present Qoheleth, 'son of David, king in Jerusalem', without naming Solomon; Baba Bathra 15a says Hezekiah and his colleagues wrote the book. Recorded side by side.",
+  "Eccl 1:16 ('all who were over Jerusalem before me') presupposes predecessors over Jerusalem. On the canon's account the only Israelite king in Jerusalem before Solomon was David, but the canon also names earlier rulers of the city (Adoni-zedek 'king of Jerusalem', Josh 10:1; Melchizedek 'king of Salem', Gen 14:18, Salem being paired with Zion in Ps 76:2 [MT 76:3]). Whether the phrase is meant to include them is not stated.",
+  "The first-person voice (1:12-12:7) is framed by a third-person narrator (1:1-2; 7:27; 12:8-14). The book thus has at least two voices; whether they are one author or an author and an editor is not stated.",
+  "Mishnah Yadayim 3:5 records disputes over Ecclesiastes (R. Jose: it does not defile the hands; R. Simeon: a Shammai/Hillel difference; R. Akiva: any dispute concerned only Ecclesiastes) and a decision that it does; Shabbath 30b records an attempt to withdraw it.",
+  "Scholarly dating ranges from Solomonic origin with updating (Fredericks; Young) through the Persian period (Seow; Kolia) to the Hellenistic period (holders not secured in Pass 1); the force of the linguistic evidence is itself disputed (Longman; Shields; Young-Rezetko-Ehrensvard)."
+ ],
+ "author": {
+  "summary": "'Qoheleth, son of David, king in Jerusalem' (1:1, 12), framed by an unnamed narrator; Solomon named in Jewish tradition and Jerome, not in the book; Baba Bathra 15a: Hezekiah and colleagues",
+  "detail": "The book attributes its words to Qoheleth, 'the son of David, king in Jerusalem' (1:1), who speaks as one who 'was king over Israel in Jerusalem' (1:12). Solomon is never named. A frame narrator speaks of Qoheleth in the third person (1:2; 7:27; 12:8) and closes with an account of his work as a teacher who arranged proverbs and wrote 'words of truth' (12:9-10), a warning to 'my son' (12:12) and a conclusion (12:13-14). No other canonical book names the author. Baba Bathra 15a: Hezekiah and his colleagues wrote Ecclesiastes. The identification of Qoheleth with Solomon is stated directly in Jewish tradition (b. Shabbath 30a addresses Solomon over Eccl 4:2; Tosefta Yadayim 2:14 and the Targum, as reported by the auditor, to be verified) and by Jerome ('the three scrolls of Solomon'). Finding: the speaker is Qoheleth, presented with a royal Davidic identity; the identification with Solomon is inferred in scripture from 1:1, 1:12 and 2:4-9 and stated directly in Jewish tradition and by Jerome; the frame narrator is unnamed; author Not established."
+ },
+ "composition_date": {
+  "summary": "Not established; positions from Solomon's reign (persona) and Hezekiah (Baba Bathra) to the Persian period (Kolia, following Seow) and the Hellenistic period; earliest secured attestation: Mishnah Yadayim 3:5 (late 1st c. AD)",
+  "detail": "The text gives no date. Its royal persona points to Solomon's reign (c. 970-931 BC, conventional) if taken as authorial. Baba Bathra 15a's Hezekiah attribution implies the late 8th-early 7th century BC. The Persian loanwords pardes (2:5) and pitgam (8:11) are taken by Kolia (2023), following Seow, as indicating the Persian period (Kolia: 5th century BC; Seow's own range not opened); Fredericks, Young and Longman allow pre-exilic origin with linguistic updating. Hellenistic dating is widely discussed but no named holder was secured in Pass 1. The latest secured terminus is the debate of Mishnah Yadayim 3:5 (late 1st century AD); the Qumran copies would give an earlier terminus but were not dated in Pass 1."
+ },
+ "original_audience": {
+  "summary": "The frame says Qoheleth 'taught the people knowledge' (12:9) and addresses 'my son' (12:12); the first readers of the framed book are Not established",
+  "detail": "Qoheleth's words are presented as teaching given to 'the people' (12:9). The frame narrator addresses 'my son' (12:12), the conventional address of wisdom instruction (cf. Prov 1:8). Within the discourse the young man is addressed (11:9-12:1). These are the audiences the text names; the identity and date of the first readers of the completed, framed book are Not established.",
+  "basis": "direct (12:9; 12:12; 11:9) for named addressees; identification of the first readers is inference"
+ },
+ "purpose_then": {
+  "summary": "The frame states the work's character (12:9-11: proverbs arranged, words of truth, goads from 'one Shepherd') and its conclusion (12:13-14: fear God, keep His commandments, God will judge every act)",
+  "detail": "Qoheleth states his own inquiry: 'I set my mind to seek and explore by wisdom concerning all that has been done under heaven' (1:13), with the refrain that all is hevel, 'vanity' or 'breath' (1:2; 12:8). The frame narrator describes his purpose as teaching the people knowledge and writing words of truth (12:9-10), presents the sayings as goads and nails given by one Shepherd (12:11), warns against endless books (12:12) and gives the conclusion: 'fear God and keep His commandments ... For God will bring every act to judgment' (12:13-14). These are the book's own statements of purpose; no further purpose is imputed here."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication beyond the book's own frame (12:9-14); no certain citation elsewhere in the canon",
+  "detail": "No other canonical book quotes or names Ecclesiastes on the evidence of Pass 1 (Rom 8:20 is only a candidate allusion). Its own frame (12:9-14) states how it is to be received: as words of the wise from 'one Shepherd', culminating in the fear of God and the keeping of His commandments. Its position is attested by later lists: after Proverbs and before Song of Songs in Baba Bathra's order of the Writings; among the Solomonic books in Melito; 'Koelth' in Origen. Shabbath 30b explains its retention by its beginning and end being 'words of Torah': later reception, not canonical testimony."
+ },
+ "certainty": [
+  {
+   "claim": "The speaker is Qoheleth, presented as son of David and king in Jerusalem.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Qoheleth is Solomon.",
+   "tiers": "scripture; early versions and Jewish tradition",
+   "direct_or_inference": "Inferred in scripture from 1:1, 1:12, 2:4-9; stated directly in Jewish tradition (b. Shabbath 30a) and by Jerome",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "A frame narrator distinct from the speaker shaped the book.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (12:9-14; 7:27) for a second voice; distinct authorship is inference",
+   "confidence": "High as to the second voice"
+  },
+  {
+   "claim": "The book contains Persian loanwords (pardes, pitgam).",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference (lexical identification)",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Date of composition.",
+   "tiers": "scripture; early versions and Jewish tradition; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Secure named Hellenistic-dating scholarship (e.g. standard commentaries) with links; open Seow (AB 18C, 1997) and record his own stated range as a separate position (the auditor reports c. 450-350 BC, unverified).",
+  "Dates of 4QQoh a-b (DJD / Muilenburg's first publication) with links.",
+  "Shabbath 30a-30b opened and quoted on 2026-12-11 (see witnesses); resolved.",
+  "Whether Sirach (early 2nd century BC) knows Ecclesiastes: named positions needed.",
+  "Rom 8:20 and LXX mataiotes: argue or drop the candidate link with named commentators.",
+  "Jerome's Commentary on Ecclesiastes (c. AD 388), the Targum of Qoheleth and Tosefta Yadayim 2:14 on authorship: entered as witnesses from the auditor's report; locate, quote and verify (search budget exhausted on 2026-12-11).",
+  "Grammatical form of 'Qoheleth' (feminine participle) and the feminine verb in 7:27: named grammatical positions."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Setting the text names: a son of David reigning as king over Israel in Jerusalem (1:1, 12), corresponding to Solomon's reign if the persona is taken literally. Conventional dates. One reading takes the persona as literary, without a historical setting, so the lane is open.",
+   "positions": [
+    {
+     "label": "Son of David, king in Jerusalem (1:1, 12): Solomon's reign, conventional; years: analyst's reckoning (conventional)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (inference from persona)"
+    },
+    {
+     "label": "No historical setting intended (literary persona) - one reading",
+     "from": null,
+     "to": null,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": -970,
+   "to": 100,
+   "basis": "Not established. Envelope of positions from Solomon's reign (persona, if authorial) to a Hellenistic position whose upper bound is the earliest secured attestation (Mishnah Yadayim 3:5, c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1.",
+   "positions": [
+    {
+     "label": "Solomon, if the persona is authorial; years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "Pre-exilic origin with later linguistic updating (Fredericks; Young)",
+     "from": -970,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah)",
+     "from": -715,
+     "to": -686,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Persian period, 5th c. BC (Kolia 2023, following Seow)",
+     "from": -500,
+     "to": -400,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hellenistic dating (named holders not secured in Pass 1). Lower bound: start of the Hellenistic period, 332 BC, by the position's own logic; upper bound: earliest attestation, the debate in Mishnah Yadayim 3:5, c. AD 100",
+     "from": -332,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -970,
+   "to": 100,
+   "basis": "Not established. 'The people' taught by Qoheleth (12:9) and 'my son' (12:12) are named; first readers of the framed book follow the date, which is Not established. The read lane mirrors the written positions; the sages' debate (Mishnah Yadayim 3:5) is attestation, recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Solomon's people, if the persona is authorial; years: analyst's reckoning",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "Pre-exilic audience, if pre-exilic origin with later updating (Fredericks; Young)",
+     "from": -970,
+     "to": -586,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hezekiah's circle (Baba Bathra 15a); years: analyst's reckoning",
+     "from": -715,
+     "to": -686,
+     "tiers": "early versions and Jewish tradition"
+    },
+    {
+     "label": "Persian-period (diaspora) readers (Kolia 2023, following Seow)",
+     "from": -500,
+     "to": -400,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Hellenistic-period readers, if Hellenistic (named holders not secured); bounds as for the written position",
+     "from": -332,
+     "to": 100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 100,
+   "witness": "Mishnah Yadayim 3:5: debate over Ecclesiastes' status (late 1st century AD). Qumran copies (4QQoh a-b) are reported as earlier but were not dated in Pass 1."
+  }
+ },
+ "books_json": {
+  "author": "Qoheleth, 'son of David, king in Jerusalem' (1:1); frame narrator (12:9-14); Solomon unnamed",
+  "certainty": "Speaker High; identity with Solomon: Jewish tradition, inferred in scripture; date Contested (Solomonic to Hellenistic)",
+  "basis": "Eccl 1:1, 1:12, 1:16, 2:5 (pardes), 7:27, 8:11 (pitgam), 12:9-14 (frame narrator); Baba Bathra 15a (Hezekiah and his colleagues); Shabbath 30a (Solomon addressed); Jerome (three scrolls of Solomon); Mishnah Yadayim 3:5 (status debated); Kolia following Seow (Persian period); Fredericks, Young, Longman (earlier origin possible).",
+  "audience": "'The people' taught by Qoheleth (12:9); 'my son' (12:12); first readers of the framed book Not established",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions) (Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)). Source type: early versions and Jewish tradition. R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School … Evidence: Direct.",
+    "link": "https://cojs.org/?p=6798",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Babylonian Talmud, Shabbath 30a-30b (compiled c. AD 500). Source type: early versions and Jewish tradition. 30a: Tanhum of Neway addresses Solomon over Eccl 4:2 against Ps 115:17: 'It is not enough for thee that thy words contradict the words of thy father David, but that they are self-contradictory!' ('Thy father David said, The dead praise not the Lord ... whilst … Evidence: Direct (treats the words of Ecclesiastes as Solomon's).",
+    "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Ecclesiastes, Koelth' (Hebrew Qoheleth transliterated). Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Ecclesiastes, Song of Songs, Job' after 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of Ecclesiastes (4QQoh a-b) (4Q109 (4QQoh a): about 175-150 BC (USC West Semitic Research Project); the date of 4Q110 (4QQoh b) is not given on the page opened.). Source type: material evidence. Copies of Ecclesiastes among the scrolls; the earliest is commonly reported as 2nd century BC. Evidence: Direct as to the copies; date as reported, not verified.",
+    "link": "https://dornsife.usc.edu/wsrp/qohelet-ecclesiastes/",
+    "verified": "fetched; USC West Semitic Research Project page on 4Q109"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus) (c. AD 398). Source type: early versions and Jewish tradition. Counts 'the three scrolls of Solomon': Masloth (Proverbs), Coeleth ('Ecclesiastes' in Greek, 'Preacher' in Latin) and Sirassirim (Song of Songs). Evidence: Direct (attributes Ecclesiastes to Solomon).",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya) (tannaitic (not verified)). Source type: early versions and Jewish tradition. Ecclesiastes does not defile the hands because it is Solomon's own wisdom, whereas the Song was spoken by the Holy Spirit.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.) Evidence: Direct.",
+    "link": "https://cojs.org/?p=8331",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Targum of Qoheleth (not secured). Source type: early versions and Jewish tradition. Reported by the auditor to open by naming Qoheleth as Solomon son of David. Text not yet opened. Evidence: Direct (if verified).",
+    "link": "https://apcz.umk.pl/BPTh/article/download/36095/31074/89018",
+    "verified": "fetched; reference article giving a translation of Targum Qoheleth 1:1: A. Kuśmirek, 'Prorok Salomon i jego proroctwa w Targumie Koheleta', Biblica et Patristica Thoruniensia 14.4 (2021) 383-399"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Jerome, Commentary on Ecclesiastes (c. AD 388 (reported)). Source type: early versions and Jewish tradition. Jerome's Commentary on Ecclesiastes survives; its preface, addressed to Paula and Eustochium from Bethlehem (dated AD 388 in NPNF), recalls reading the book with Blesilla at Rome about five years earlier. The preface says nothing on authorship; Jerome's … Evidence: Not yet assessed.",
+    "link": "https://www.documentacatholicaomnia.eu/03d/0347-0420,_Hieronymus,_Preface_to_the_Commentary_on_Ecclesiastes_%5bSchaff%5d,_EN.pdf",
+    "verified": "fetched; NPNF 2nd series vol. 6 text of Jerome's Preface to the Commentary on Ecclesiastes (Documenta Catholica Omnia copy of the CCEL text); the commentary itself not opened"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Persian period (5th century BC), on the evidence of the two widely recognised Persian loanwords pardes (2:5) and pitgam (8:11), 'perhaps the most decisive factor for most scholars in dating … Held by: Brian Fiu Kolia (Word & World 43, 2023), following C. L. Seow (Anchor Bible, 1997); the 5th-century characterization is Kolia's. Basis: Persian loanwords; comparison with Esther, Daniel, Ezra and Nehemiah. [Corrected 2026-12-11: the auditor reports, from prior knowledge and unverified, that Seow's own range is the second half of the …",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Solomonic origin with later scribal revision; linguistic arguments for a late date questioned. Held by: D. C. Fredericks (as reported by Kolia). Basis: Critique of linguistic dating.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: 'We cannot rule out linguistic updating.' Held by: T. Longman III (as quoted by Kolia). Basis: Language may reflect later transmission rather than composition.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: Most of Qohelet's language could plausibly be pre-exilic; pre-exilic setting with scribal updating. Held by: I. Young (as reported by Kolia). Basis: Linguistic analysis.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Language alone is insufficient for dating; historical references must be sought. Held by: M. A. Shields (as reported by Kolia). Basis: Methodological.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Linguistic dating of biblical books is methodologically unreliable. Held by: I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008). Basis: Distributional analysis of early and late features.",
+    "link": "https://bibleinterp.arizona.edu/node/3398",
+    "verified": "fetched; essay by the three authors on Bible and Interpretation (July 2010) summarising their book"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Hellenistic (3rd century BC) dating. Held by: Reported as the majority view by Craig Bartholomew, Themelios 24.3 (c. 1999); N. Lohfink (as reported there) places the book slightly later, c. …. Basis: Widely discussed; nothing is attributed to a named scholar here.",
+    "link": "https://www.thegospelcoalition.org/themelios/article/qoheleth-in-the-canon-current-trends-in-the-interpretation-of-ecclesiastes/",
+    "verified": "fetched; reference article: Craig Bartholomew, \"Qoheleth in the Canon? Current Trends in the Interpretation of Ecclesiastes\", Themelios 24.3 (c. 1999), a survey of scholarship"
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "The speaker is Qoheleth, presented as son of David and king in Jerusalem.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Qoheleth is Solomon.: confidence Contested; Inferred in scripture from 1:1, 1:12, 2:4-9; stated directly in Jewish tradition (b. Shabbath 30a) and by Jerome; supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "A frame narrator distinct from the speaker shaped the book.: confidence High as to the second voice; Direct (12:9-14; 7:27) for a second voice; distinct authorship is inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "certainty",
+    "text": "The book contains Persian loanwords (pardes, pitgam).: confidence Moderate; Inference (lexical identification); supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Contested; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of events: Setting the text names: a son of David reigning as king over Israel in Jerusalem (1:1, 12), corresponding to Solomon's reign if the persona is taken literally. Conventional dates. One reading takes the persona as literary, without a historical setting, so the lane is open. Positions: Son of David, king in Jerusalem (1:1, 12): Solomon's reign, conventional; years: analyst's reckoning (conventional) (970–931 BC; scripture (inference from persona)); No historical setting intended (literary persona) - one reading (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions from Solomon's reign (persona, if authorial) to a Hellenistic position whose upper bound is the earliest secured attestation (Mishnah Yadayim 3:5, c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1. Positions: Solomon, if the persona is authorial; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture (inference)); Pre-exilic origin with later linguistic updating (Fredericks; Young) (970–586 BC; modern critical scholarship); Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah) (715–686 BC; early versions and Jewish tradition); Persian period, 5th c. BC (Kolia 2023, following Seow) (500–400 BC; modern critical scholarship); Hellenistic dating (named holders not secured in Pass 1). Lower bound: start of the Hellenistic period, 332 BC, by the position's own logic; upper bound: earliest attestation, the debate in Mishnah Yadayim 3:5, c. AD 100 (332 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. 'The people' taught by Qoheleth (12:9) and 'my son' (12:12) are named; first readers of the framed book follow the date, which is Not established. The read lane mirrors the written positions; the sages' debate (Mishnah Yadayim 3:5) is attestation, recorded under timeline.attested. Positions: Solomon's people, if the persona is authorial; years: analyst's reckoning (970–931 BC; scripture (inference)); Pre-exilic audience, if pre-exilic origin with later updating (Fredericks; Young) (970–586 BC; modern critical scholarship); Hezekiah's circle (Baba Bathra 15a); years: analyst's reckoning (715–686 BC; early versions and Jewish tradition); Persian-period (diaspora) readers (Kolia 2023, following Seow) (500–400 BC; modern critical scholarship); Hellenistic-period readers, if Hellenistic (named holders not secured); bounds as for the written position (332 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (12:9; 12:12; 11:9) for named addressees; identification of the first readers is inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: 970 BC – AD 100. First received: 970 BC – AD 100."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Baba Bathra 14b-15a, The Order of Scripture (COJS)",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "title": "Mishnah Yadayim 3:5: The Debate Over the Biblical Canon (COJS)",
+   "link": "https://cojs.org/?p=6798",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston, Lexundria)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito's list (Eusebius, EH 4.26), bible-researcher.com",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Brian Fiu Kolia, Making a Case for a Diasporic Location for Qohelet through Persian Loanwords (Word & World, 2023)",
+   "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "The Biblical Books Nearly Suppressed (Shabbat 30b), Ezra Brand",
+   "link": "https://www.ezrabrand.com/p/pt2-the-biblical-books-nearly-suppressed",
+   "verified": "search"
+  },
+  {
+   "title": "Linguistic Dating of Biblical Texts (Bible and Interpretation)",
+   "link": "https://bibleinterp.arizona.edu/node/3398",
+   "verified": "search"
+  },
+  {
+   "title": "Babylonian Talmud, Shabbath 30 (Soncino, halakhah.com)",
+   "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to the Books of Solomon, tertullian.org",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[1]; internal_testimony[2].bearing",
+   "change": "'in the canon's account David alone ruled in Jerusalem before Solomon' replaced by the auditor's wording naming Adoni-zedek (Josh 10:1) and Melchizedek (Gen 14:18; Ps 76:2 [MT 76:3]).",
+   "reason": "The canon names earlier rulers of Jerusalem; Eccl 1:16 says 'over Jerusalem', not 'over Israel'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; author.summary; author.detail; certainty[1]; unresolved[2], [5]",
+   "change": "Shabbath 30a-30b opened and quoted (fetched); Jerome's preface to the books of Solomon added (fetched); Tosefta Yadayim 2:14, the Targum of Qoheleth and Jerome's Commentary added with verified 'none: reported by auditor, to be verified'. The Solomon identification is now recorded as direct in Jewish tradition and Jerome and inferred in scripture.",
+   "reason": "No witness identifying Qoheleth with Solomon had been recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (major)",
+   "field": "timeline.written.positions[3]; timeline.read.positions[2]; scholarship[0]",
+   "change": "Relabelled 'Persian period, 5th c. BC (Kolia 2023, following Seow)'; scholarship[0] holders state the range is Kolia's characterization; Seow's own range carried to unresolved.",
+   "reason": "The fifth-century range had been attributed to Seow on Kolia's report; Seow was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "canonical_testimony[1].bearing",
+   "change": "Argued the candidate link (shared LXX vocabulary only) and marked it uncertain.",
+   "reason": "The entry had no argued link."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor)",
+   "field": "canonical_testimony[0].ref",
+   "change": "Added '(MT 1 Kgs 5:9-14)'.",
+   "reason": "English and Masoretic numbering differ."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3c, 3e",
+   "field": "timeline (then, written, read)",
+   "change": "Mishnah Yadayim terminus removed as a composition position; the open Hellenistic position given a lower bound by its own logic (332 BC) and an upper bound by earliest attestation (c. AD 100); read now mirrors written, the 'sages debating' attestation moved to timeline.attested; conventional years marked as the analyst's reckoning.",
+   "reason": "Attestation is not composition or reception; open bounds may be closed only as rule 3b allows."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "tiers fields",
+   "change": "Bare tier numbers replaced by tier names in 17 tiers fields.",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.then.from/to",
+   "change": "-970..-931 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9].link",
+   "change": "link attached: https://cojs.org/?p=8331; verified 'none: reported by auditor, to be verified' -> 'fetched'",
+   "reason": "Opened (COJS, Tosefta Yadayim 2:14, after L. H. Schiffman, Texts and Traditions): R. Simeon b. Menasya holds that the Song of Songs defiles the hands because it was said under divine inspiration, while Ecclesiastes does not, since it is 'only the wisdom of Solomon'. Supports the auditor's report; caveat removed."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://dornsife.usc.edu/wsrp/qohelet-ecclesiastes/\"",
+   "reason": "The earliest Qumran copy of Ecclesiastes is dated to the first half of the 2nd century BC, which supports the entry's statement."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none: no link located in Pass 1 (search budget exhausted); statement from the analyst's prior knowledge, to be verified in Pass 2\" -> \"fetched; USC West Semitic Research Project page on 4Q109\"",
+   "reason": "The earliest Qumran copy of Ecclesiastes is dated to the first half of the 2nd century BC, which supports the entry's statement."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].date",
+   "change": "\"dates not secured in Pass 1\" -> \"4Q109 (4QQoh a): about 175-150 BC (USC West Semitic Research Project); the date of 4Q110 (4QQoh b) is not given on the page opened.\"",
+   "reason": "The page reads: 'This fragment is among the oldest of the Dead Sea Scrolls found at Qumran, dating from about 175-150 BCE', and says it contains text from chapters 5 to 7."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].verified",
+   "change": "\"search; page bearing that title returned by search, not opened; the summary of the position is the analyst's prior knowledge\" -> \"fetched; essay by the three authors on Bible and Interpretation (July 2010) summarising their book\"",
+   "reason": "Young, Rezetko and Ehrensvärd, summarising Linguistic Dating of Biblical Texts (Equinox, 2008), argue that Early and Late Biblical Hebrew are co-existing styles and that the texts do not permit 'any kind of linguistic dating', which confirms the stated position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].link",
+   "change": "null -> \"https://www.documentacatholicaomnia.eu/03d/0347-0420,_Hieronymus,_Preface_to_the_Commentary_on_Ecclesiastes_%5bSchaff%5d,_EN.pdf\"",
+   "reason": "The preface confirms the work and its date c. AD 388, but not any statement on authorship."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; NPNF 2nd series vol. 6 text of Jerome's Preface to the Commentary on Ecclesiastes (Documenta Catholica Omnia copy of the CCEL text); the commentary itself not opened\"",
+   "reason": "The preface confirms the work and its date c. AD 388, but not any statement on authorship."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[11].states",
+   "change": "\"Listed by the auditor as a witness on authorship; text not yet opened.\" -> \"Jerome's Commentary on Ecclesiastes survives; its preface, addressed to Paula and Eustochium from Bethlehem (dated AD 388 in NPNF), recalls reading the book with Blesilla at Rome about five years earlier. The preface says nothing on authorship; Jerome's statements in the commentary body have not been checked.\"",
+   "reason": "The page contains the preface only, headed 'Addressed to Paula and Eustochium, Bethlehem, a.d. 388', and it does not mention Solomon."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].link",
+   "change": "null -> \"https://apcz.umk.pl/BPTh/article/download/36095/31074/89018\"",
+   "reason": "The article translates Targum Qoheleth 1:1 (from MS Paris 110, ed. Clarke) as 'the words of prophecy which Qoheleth, [that is] Solomon, son of David the king, who was in Jerusalem, prophesied', confirming that the Targum names Qoheleth as Solomon son of David; the date of the Targum is not addressed and remains 'not secured'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[10].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; reference article giving a translation of Targum Qoheleth 1:1: A. Kuśmirek, 'Prorok Salomon i jego proroctwa w Targumie Koheleta', Biblica et Patristica Thoruniensia 14.4 (2021) 383-399\"",
+   "reason": "The article translates Targum Qoheleth 1:1 (from MS Paris 110, ed. Clarke) as 'the words of prophecy which Qoheleth, [that is] Solomon, son of David the king, who was in Jerusalem, prophesied', confirming that the Targum names Qoheleth as Solomon son of David; the date of the Targum is not addressed and remains 'not secured'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].link",
+   "change": "null -> \"https://www.thegospelcoalition.org/themelios/article/qoheleth-in-the-canon-current-trends-in-the-interpretation-of-ecclesiastes/\"",
+   "reason": "Bartholomew's survey attributes a late third-century BC date to the majority of scholars and reports Lohfink's date of 190-180 BC; it also notes Harrison's reading of the book against Ptolemaic economic policy, without a stated date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].verified",
+   "change": "\"none: not located in Pass 1\" -> \"fetched; reference article: Craig Bartholomew, \\\"Qoheleth in the Canon? Current Trends in the Interpretation of Ecclesiastes\\\", Themelios 24.3 (c. 1999), a survey of scholarship\"",
+   "reason": "Bartholomew's survey attributes a late third-century BC date to the majority of scholars and reports Lohfink's date of 190-180 BC; it also notes Harrison's reading of the book against Ptolemaic economic policy, without a stated date."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].holders",
+   "change": "\"Named holders not secured in Pass 1\" -> \"Reported as the majority view by Craig Bartholomew, Themelios 24.3 (c. 1999); N. Lohfink (as reported there) places the book slightly later, c. 190-180 BC, just before the Maccabean revolt.\"",
+   "reason": "The article states that \"most regard Ecclesiastes as written by an unknown Jew around the late third century bc\" and that \"Lohfink thinks that Ecclesiastes may have been written between 190 and 180 bc\"."
+  }
+ ],
+ "display": {
+  "author": "'Qoheleth, son of David, king in Jerusalem' (1:1, 12), framed by an unnamed narrator; Solomon named in Jewish tradition and Jerome, not in the book; Baba Bathra 15a: Hezekiah and colleagues",
+  "audience": "The frame says Qoheleth 'taught the people knowledge' (12:9) and addresses 'my son' (12:12); the first readers of the framed book are Not established",
+  "purpose": "The frame states the work's character (12:9-11: proverbs arranged, words of truth, goads from 'one Shepherd') and its conclusion (12:13-14: fear God, keep His commandments, God will judge every act)",
+  "function": "The canon gives no explicit indication beyond the book's own frame (12:9-14); no certain citation elsewhere in the canon",
+  "dates": "Events: not established. Written: 970 BC – AD 100. First received: 970 BC – AD 100.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Mishnah, Yadayim 3:5 (tr. S. Berrin in L. Schiffman, Texts and Traditions) (Mishnah redacted c. AD 200; tradition set on the day Eleazar ben Azariah was appointed head of the academy (late 1st century AD)). Source type: early versions and Jewish tradition. R. Judah: Song of Songs defiles the hands, Ecclesiastes is disputed. R. Jose: Ecclesiastes does not defile the hands, Song of Songs is disputed. R. Simeon: Ecclesiastes is among the lenient rulings of the School of Shammai and the strict rulings of the School … Evidence: Direct.",
+    "link": "https://cojs.org/?p=6798",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Babylonian Talmud, Shabbath 30a-30b (compiled c. AD 500). Source type: early versions and Jewish tradition. 30a: Tanhum of Neway addresses Solomon over Eccl 4:2 against Ps 115:17: 'It is not enough for thee that thy words contradict the words of thy father David, but that they are self-contradictory!' ('Thy father David said, The dead praise not the Lord ... whilst … Evidence: Direct (treats the words of Ecclesiastes as Solomon's).",
+    "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'Ecclesiastes, Koelth' (Hebrew Qoheleth transliterated). Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Ecclesiastes, Song of Songs, Job' after 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Qumran manuscripts of Ecclesiastes (4QQoh a-b) (4Q109 (4QQoh a): about 175-150 BC (USC West Semitic Research Project); the date of 4Q110 (4QQoh b) is not given on the page opened.). Source type: material evidence. Copies of Ecclesiastes among the scrolls; the earliest is commonly reported as 2nd century BC. Evidence: Direct as to the copies; date as reported, not verified.",
+    "link": "https://dornsife.usc.edu/wsrp/qohelet-ecclesiastes/",
+    "verified": "fetched; USC West Semitic Research Project page on 4Q109"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus) (c. AD 398). Source type: early versions and Jewish tradition. Counts 'the three scrolls of Solomon': Masloth (Proverbs), Coeleth ('Ecclesiastes' in Greek, 'Preacher' in Latin) and Sirassirim (Song of Songs). Evidence: Direct (attributes Ecclesiastes to Solomon).",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:14 (R. Simeon b. Menasya) (tannaitic (not verified)). Source type: early versions and Jewish tradition. Ecclesiastes does not defile the hands because it is Solomon's own wisdom, whereas the Song was spoken by the Holy Spirit.  (COJS translation, after L. H. Schiffman: Ecclesiastes is 'only the wisdom of Solomon'.) Evidence: Direct.",
+    "link": "https://cojs.org/?p=8331",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Targum of Qoheleth (not secured). Source type: early versions and Jewish tradition. Reported by the auditor to open by naming Qoheleth as Solomon son of David. Text not yet opened. Evidence: Direct (if verified).",
+    "link": "https://apcz.umk.pl/BPTh/article/download/36095/31074/89018",
+    "verified": "fetched; reference article giving a translation of Targum Qoheleth 1:1: A. Kuśmirek, 'Prorok Salomon i jego proroctwa w Targumie Koheleta', Biblica et Patristica Thoruniensia 14.4 (2021) 383-399"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Jerome, Commentary on Ecclesiastes (c. AD 388 (reported)). Source type: early versions and Jewish tradition. Jerome's Commentary on Ecclesiastes survives; its preface, addressed to Paula and Eustochium from Bethlehem (dated AD 388 in NPNF), recalls reading the book with Blesilla at Rome about five years earlier. The preface says nothing on authorship; Jerome's … Evidence: Not yet assessed.",
+    "link": "https://www.documentacatholicaomnia.eu/03d/0347-0420,_Hieronymus,_Preface_to_the_Commentary_on_Ecclesiastes_%5bSchaff%5d,_EN.pdf",
+    "verified": "fetched; NPNF 2nd series vol. 6 text of Jerome's Preface to the Commentary on Ecclesiastes (Documenta Catholica Omnia copy of the CCEL text); the commentary itself not opened"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Persian period (5th century BC), on the evidence of the two widely recognised Persian loanwords pardes (2:5) and pitgam (8:11), 'perhaps the most decisive factor for most scholars in dating … Held by: Brian Fiu Kolia (Word & World 43, 2023), following C. L. Seow (Anchor Bible, 1997); the 5th-century characterization is Kolia's. Basis: Persian loanwords; comparison with Esther, Daniel, Ezra and Nehemiah. [Corrected 2026-12-11: the auditor reports, from prior knowledge and unverified, that Seow's own range is the second half of the …",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Solomonic origin with later scribal revision; linguistic arguments for a late date questioned. Held by: D. C. Fredericks (as reported by Kolia). Basis: Critique of linguistic dating.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: 'We cannot rule out linguistic updating.' Held by: T. Longman III (as quoted by Kolia). Basis: Language may reflect later transmission rather than composition.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: Most of Qohelet's language could plausibly be pre-exilic; pre-exilic setting with scribal updating. Held by: I. Young (as reported by Kolia). Basis: Linguistic analysis.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Language alone is insufficient for dating; historical references must be sought. Held by: M. A. Shields (as reported by Kolia). Basis: Methodological.",
+    "link": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Making%20a%20Case%20for%20a%20Diasporic%20Location%20for%20Qohelet%20through%20Persian%20Loanwords.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Linguistic dating of biblical books is methodologically unreliable. Held by: I. Young, R. Rezetko and M. Ehrensvard, Linguistic Dating of Biblical Texts (2008). Basis: Distributional analysis of early and late features.",
+    "link": "https://bibleinterp.arizona.edu/node/3398",
+    "verified": "fetched; essay by the three authors on Bible and Interpretation (July 2010) summarising their book"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Hellenistic (3rd century BC) dating. Held by: Reported as the majority view by Craig Bartholomew, Themelios 24.3 (c. 1999); N. Lohfink (as reported there) places the book slightly later, c. …. Basis: Widely discussed; nothing is attributed to a named scholar here.",
+    "link": "https://www.thegospelcoalition.org/themelios/article/qoheleth-in-the-canon-current-trends-in-the-interpretation-of-ecclesiastes/",
+    "verified": "fetched; reference article: Craig Bartholomew, \"Qoheleth in the Canon? Current Trends in the Interpretation of Ecclesiastes\", Themelios 24.3 (c. 1999), a survey of scholarship"
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "The speaker is Qoheleth, presented as son of David and king in Jerusalem.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Qoheleth is Solomon.: confidence Contested; Inferred in scripture from 1:1, 1:12, 2:4-9; stated directly in Jewish tradition (b. Shabbath 30a) and by Jerome; supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "A frame narrator distinct from the speaker shaped the book.: confidence High as to the second voice; Direct (12:9-14; 7:27) for a second voice; distinct authorship is inference; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "certainty",
+    "text": "The book contains Persian loanwords (pardes, pitgam).: confidence Moderate; Inference (lexical identification); supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "certainty",
+    "text": "Date of composition.: confidence Contested; Inference; supported by scripture; early versions and Jewish tradition; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of events: Setting the text names: a son of David reigning as king over Israel in Jerusalem (1:1, 12), corresponding to Solomon's reign if the persona is taken literally. Conventional dates. One reading takes the persona as literary, without a historical setting, so the lane is open. Positions: Son of David, king in Jerusalem (1:1, 12): Solomon's reign, conventional; years: analyst's reckoning (conventional) (970–931 BC; scripture (inference from persona)); No historical setting intended (literary persona) - one reading (not established; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "date",
+    "text": "Dates of composition: Not established. Envelope of positions from Solomon's reign (persona, if authorial) to a Hellenistic position whose upper bound is the earliest secured attestation (Mishnah Yadayim 3:5, c. AD 100). The Qumran copies would give an earlier attestation but were not dated in Pass 1. Positions: Solomon, if the persona is authorial; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture (inference)); Pre-exilic origin with later linguistic updating (Fredericks; Young) (970–586 BC; modern critical scholarship); Hezekiah and his colleagues (Baba Bathra 15a); years: analyst's reckoning (conventional regnal dates of Hezekiah) (715–686 BC; early versions and Jewish tradition); Persian period, 5th c. BC (Kolia 2023, following Seow) (500–400 BC; modern critical scholarship); Hellenistic dating (named holders not secured in Pass 1). Lower bound: start of the Hellenistic period, 332 BC, by the position's own logic; upper bound: earliest attestation, the debate in Mishnah Yadayim 3:5, c. AD 100 (332 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 27,
+    "attach": "date",
+    "text": "Dates of first reception: Not established. 'The people' taught by Qoheleth (12:9) and 'my son' (12:12) are named; first readers of the framed book follow the date, which is Not established. The read lane mirrors the written positions; the sages' debate (Mishnah Yadayim 3:5) is attestation, recorded under timeline.attested. Positions: Solomon's people, if the persona is authorial; years: analyst's reckoning (970–931 BC; scripture (inference)); Pre-exilic audience, if pre-exilic origin with later updating (Fredericks; Young) (970–586 BC; modern critical scholarship); Hezekiah's circle (Baba Bathra 15a); years: analyst's reckoning (715–686 BC; early versions and Jewish tradition); Persian-period (diaspora) readers (Kolia 2023, following Seow) (500–400 BC; modern critical scholarship); Hellenistic-period readers, if Hellenistic (named holders not secured); bounds as for the written position (332 BC – AD 100; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 28,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (12:9; 12:12; 11:9) for named addressees; identification of the first readers is inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

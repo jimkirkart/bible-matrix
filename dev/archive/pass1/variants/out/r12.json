@@ -1,0 +1,3838 @@
+{
+ "batch": "r12",
+ "complete": true,
+ "passages": {
+  "Eccl.2.24a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 2.24 the Masoretic Text reads אֵין־טוֹב בָּאָדָם שֶׁיֹּאכַל וְשָׁתָה ('there is no good in man that he eat and drink'), without a comparative מִן before שֶׁיֹּאכַל; the Septuagint likewise has no comparative (Οὐκ ἔστιν ἀγαθὸν ἀνθρώπῳ, ὃ φάγεται καὶ ὃ πίεται, 'there is no good for a man, what he shall eat and drink'). The explanation that a מ was lost by haplography after בָּאָדָם is a conjecture reported in the literature, not a reading of any witness checked here. At 2.25 the Masoretic Text reads חוּץ מִמֶּנִּי ('apart from me'), whereas the Septuagint reads πάρεξ αὐτοῦ ('apart from him'). The Syriac reading was not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֵין־טוֹב בָּאָדָם שֶׁיֹּאכַל … (2.24); חוּץ מִמֶּנִּי (2.25)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Οὐκ ἔστιν ἀγαθὸν ἀνθρώπῳ, ὃ φάγεται … (2.24); πάρεξ αὐτοῦ (2.25)",
+     "checked": true
+    },
+    {
+     "witness": "Peshitta",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and Brenton's Septuagint were checked: both lack the comparative at 2.24, and at 2.25 the Septuagint's 'apart from him' against the Masoretic 'apart from me' was confirmed; the haplography explanation is marked as conjecture and the Syriac as not checked."
+  },
+  "Eccl.3.18a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 3.21 the Masoretic Text points the participles with the article, הָעֹלָה הִיא לְמָעְלָה … הַיֹּרֶדֶת הִיא לְמַטָּה ('the one which goes up … the one which goes down'); the Septuagint renders both as indirect questions, εἰ ἀναβαίνει αὐτὸ ἄνω … εἰ καταβαίνει αὐτὸ κάτω ('whether it goes upward … whether it goes downward'), which corresponds to the interrogative הֲ on the same consonants. Other ancient versions were not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הָעֹלָה … הַיֹּרֶדֶת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰ ἀναβαίνει … εἰ καταβαίνει",
+     "checked": true
+    },
+    {
+     "witness": "Other ancient versions (Peshitta, Vulgate, Targum)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic article pointing and the Septuagint's interrogative rendering 'whether' were both confirmed; the note's 'the versions' is narrowed to the Septuagint, the only version checked."
+  },
+  "Eccl.4.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants עיניו ('his eyes') unvocalised at Eccl 4.8, which marks a ketiv/qere point; the qere עֵינוֹ ('his eye') is not displayed in the local text and is reported, not checked here. The Septuagint has the singular ὀφθαλμὸς αὐτοῦ ('his eye'), in agreement with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "גַּם־עיניו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עֵינוֹ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὀφθαλμὸς αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv עיניו at 4.8 was confirmed in the local WLC text and the Septuagint's singular 'his eye' was found to agree with the reported qere."
+  },
+  "Eccl.4.17a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants רגליך ('your feet') unvocalised at Eccl 4.17, which marks a ketiv/qere point; the qere רַגְלְךָ ('your foot') is not displayed in the local text and is reported, not checked here. The Septuagint has the singular τὸν πόδα σου ('your foot'), in agreement with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שְׁמֹר רגליך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רַגְלְךָ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Φύλαξον τὸν πόδα σου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv רגליך at 4.17 was confirmed in the local WLC text and the Septuagint's singular 'your foot' was found to agree with the reported qere."
+  },
+  "Eccl.5.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants היא ('she/it', feminine form) unvocalised at Eccl 5.8, which marks a ketiv/qere point; the qere הוּא (masculine form) is not displayed in the local text and is reported, not checked here. The Septuagint (Καὶ περίσσεια γῆς ἐπὶ παντί ἐστι, 'the abundance of the earth is for everyone') renders the pronoun only by the copula and does not distinguish the two forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בַּכֹּל היא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הוּא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπὶ παντί ἐστι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv היא at 5.8 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Eccl.5.9a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants ראית unvocalised at Eccl 5.10, which marks a ketiv/qere point; the qere רְאוּת ('the seeing') is not displayed in the local text and is reported, not checked here. The Septuagint has an infinitive, ἀρχὴ τοῦ ὁρᾷν ὀφθαλμοῖς αὐτοῦ ('the right of seeing with his eyes'), consistent with the qere's verbal noun.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי אִם־ראית עֵינָיו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רְאוּת",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀρχὴ τοῦ ὁρᾷν ὀφθαλμοῖς αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv ראית at 5.10 was confirmed in the local WLC text and the Septuagint's infinitive rendering was found consistent with the reported qere."
+  },
+  "Eccl.5.17a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants חיו unvocalised at Eccl 5.17, which marks a ketiv/qere point; the qere חַיָּיו ('his life') is not displayed in the local text and is reported, not checked here. The difference is orthographic only; the Septuagint reads ἡμερῶν ζωῆς αὐτοῦ ('the days of his life'), which fits either form.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִסְפַּר יְמֵי־חיו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "חַיָּיו",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀριθμὸν ἡμερῶν ζωῆς αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv חיו at 5.17 was confirmed in the local WLC text; the Septuagint was checked and does not distinguish the orthographic variants."
+  },
+  "Eccl.6.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants שהתקיף unvocalised at Eccl 6.10, which marks a ketiv/qere point; the qere שֶׁתַּקִּיף ('who is stronger') is not displayed in the local text and is reported, not checked here. The Septuagint reads μετὰ τοῦ ἰσχυροτέρου ὑπὲρ αὐτόν ('with the one stronger than he'), which agrees in sense with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עִם שהתקיף מִמֶּנּוּ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "שֶׁתַּקִּיף",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "μετὰ τοῦ ἰσχυροτὲρου ὑπὲρ αὐτόν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv שהתקיף at 6.10 was confirmed in the local WLC text and the Septuagint's 'the one stronger than he' was found to agree in sense with the reported qere."
+  },
+  "Eccl.7.21a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants את unvocalised at Eccl 7.22, which marks a ketiv/qere point; the qere אַתָּה ('you', masculine) is not displayed in the local text and is reported, not checked here. The Septuagint reads σὺ κατηράσω ἑτέρους ('you have cursed others'), in agreement with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲשֶׁר גַּם־את קִלַּלְתָּ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אַתָּה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καί γε σὺ κατηράσω ἑτέρους",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv את at 7.22 was confirmed in the local WLC text and the Septuagint's 'you' was found to agree with the reported qere."
+  },
+  "Eccl.7.27a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 7.27 the Masoretic Text reads אָמְרָה קֹהֶלֶת ('Qohelet said', with a feminine verb and no article), whereas at 12.8 it reads אָמַר הַקּוֹהֶלֶת ('the Qohelet said', masculine verb with article). The Septuagint at 7.27 reads εἶπεν ὁ Ἐκκλησιαστής ('the Preacher said'), with the article, which agrees with the proposed redivision of the consonants as אָמַר הַקֹּהֶלֶת. The redivision itself is a scholarly proposal reported in the literature, not a reading of a Hebrew witness checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אָמְרָה קֹהֶלֶת (7.27); אָמַר הַקּוֹהֶלֶת (12.8)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἶπεν ὁ Ἐκκλησιαστής",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic feminine verb at 7.27 and the masculine form with article at 12.8 were confirmed, and the Septuagint's articular ὁ Ἐκκλησιαστής was found to support the proposed redivision."
+  },
+  "Eccl.8.9a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 8.10 the Masoretic Text reads וְיִשְׁתַּכְּחוּ בָעִיר ('and they were forgotten in the city'); the Septuagint reads καὶ ἐπῃνέθησαν ἐν τῇ πόλει ('and they were praised in the city'), which corresponds to Hebrew וְיִשְׁתַּבְּחוּ. The reported support of some Hebrew manuscripts for 'were praised' was not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְיִשְׁתַּכְּחוּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπῃνέθησαν",
+     "checked": true
+    },
+    {
+     "witness": "Medieval Hebrew manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic 'were forgotten' and the Septuagint's 'were praised' were both confirmed; the Hebrew manuscript support is reported, not checked here."
+  },
+  "Eccl.9.1a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 9.2 the Masoretic Text reads לַטּוֹב וְלַטָּהוֹר וְלַטָּמֵא ('to the good and to the clean and to the unclean'); the Septuagint reads τῷ ἀγαθῷ καὶ τῷ κακῷ, καὶ τῷ καθαρῷ καὶ τῷ ἀκαθάρτῳ ('to the good and to the bad, and to the clean and to the unclean'), adding 'and to the bad'. The Septuagint also opens 9.2 with Ματαιότης ἐν τοῖς πᾶσι ('vanity is in all') where the Masoretic Text has הַכֹּל כַּאֲשֶׁר לַכֹּל ('everything is as for everyone'). Versions other than the Septuagint were not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לַטּוֹב וְלַטָּהוֹר וְלַטָּמֵא",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῷ ἀγαθῷ καὶ τῷ κακῷ, καὶ τῷ καθαρῷ καὶ τῷ ἀκαθάρτῳ",
+     "checked": true
+    },
+    {
+     "witness": "Peshitta, Vulgate",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Septuagint's addition 'and to the bad' at 9.2 was confirmed against the Masoretic Text; the claim for 'other versions' is narrowed to the Septuagint, the only version checked."
+  },
+  "Eccl.9.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants יבחר ('chooses' or 'is chosen') unvocalised at Eccl 9.4, which marks a ketiv/qere point; the qere יְחֻבַּר ('is joined') is not displayed in the local text and is reported, not checked here. The Septuagint reads τίς ὃς κοινωνεῖ πρὸς πάντας τοὺς ζῶντας ('who is he that has fellowship with all the living'), in agreement with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲשֶׁר יבחר (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "יְחֻבַּר",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃς κοινωνεῖ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv יבחר at 9.4 was confirmed in the local WLC text and the Septuagint's 'has fellowship' was found to agree with the reported qere 'is joined'."
+  },
+  "Eccl.10.1a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants כשהסכל unvocalised at Eccl 10.3, which marks a ketiv/qere point; the qere כְּשֶׁסָּכָל ('when the fool') is not displayed in the local text and is reported, not checked here. The Septuagint reads ὅταν ἄφρων πορεύηται ('whenever a fool walks'), which does not distinguish the two forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כשהסכל הֹלֵךְ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כְּשֶׁסָּכָל",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅταν ἄφρων πορεύηται",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv כשהסכל at 10.3 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Eccl.10.8a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants הכשיר unvocalised at Eccl 10.10, which marks a ketiv/qere point; the qere הַכְשֵׁר is not displayed in the local text and is reported, not checked here. The Septuagint reads καὶ περίσσεια τῷ ἀνδρὶ οὐ σοφία ('and there is no advantage to the man in wisdom'), a rendering that departs from both forms and supports neither.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְיִתְרוֹן הכשיר חָכְמָה (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַכְשֵׁר",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "περίσσεια τῷ ἀνδρὶ οὐ σοφία",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv הכשיר at 10.10 was confirmed in the local WLC text; the Septuagint was checked and renders the clause differently, supporting neither ketiv nor qere."
+  },
+  "Eccl.10.18a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants הכנפים ('the wings', with the article) unvocalised at Eccl 10.20, which marks a ketiv/qere point; the qere כְּנָפַיִם ('wings', without the article) is not displayed in the local text and is reported, not checked here. The Septuagint reads ὁ ἔχων τὰς πτέρυγας ('that which has the wings'), with the article, which matches the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבַעַל הכנפים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כְּנָפַיִם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ ἔχων τὰς πτέρυγας",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv הכנפים at 10.20 was confirmed in the local WLC text, and the Septuagint's articular 'the wings' was found to match the ketiv rather than the reported qere."
+  },
+  "Eccl.12.1a": {
+   "status": "verified with sources",
+   "divergence": "At Eccl 12.1 the Masoretic Text reads בּוֹרְאֶיךָ, written with the suffix form ־ֶיךָ that is normal for plural nouns ('your creators' in form); whether a singular is meant is a matter of interpretation. The Septuagint renders it as singular, τοῦ κτίσαντός σε ('him who created you').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶת־בּוֹרְאֶיךָ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοῦ κτίσαντός σε",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The plural-form suffix of בּוֹרְאֶיךָ was confirmed in the Masoretic Text and the Septuagint was found to render it as a singular."
+  },
+  "Eccl.12.6a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants ירחק ('be removed, be far') unvocalised at Eccl 12.6, which marks a ketiv/qere point; the qere יֵרָתֵק ('be bound' or 'be snapped') is not displayed in the local text and is reported, not checked here. The Septuagint reads μὴ ἀνατραπῇ τὸ σχοινίον τοῦ ἀργυρίου ('before the silver cord is overturned'), which corresponds exactly to neither form.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לֹא־ירחק חֶבֶל הַכֶּסֶף (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "יֵרָתֵק",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "μὴ ἀνατραπῇ τὸ σχοινίον",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv ירחק at 12.6 was confirmed in the local WLC text; the Septuagint was checked and its 'be overturned' matches neither ketiv nor qere exactly."
+  },
+  "Lam.1.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The Masoretic Text of Lam 1.1 begins directly with אֵיכָה יָשְׁבָה בָדָד הָעִיר ('How the city sits alone') and has no introductory note. The note's claim that the Septuagint prefaces 1.1 with a narrative sentence naming Jeremiah as the one who sat weeping over Jerusalem after Israel's captivity could not be confirmed from the local copy of Brenton's Greek text, which begins Lam 1.1 with the letter-name ΑΛΕΦ and Πῶς ἐκάθισε μόνη ἡ πόλις ('How does the city sit alone') and contains no such preface; whether the transcription omitted a preface printed in Brenton's edition, and what the manuscripts of the Septuagint read, was not checked here. The presence of such a preface in the Septuagint tradition is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֵיכָה יָשְׁבָה בָדָד (no preface)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ΑΛΕΦ. Πῶς ἐκάθισε μόνη ἡ πόλις … (no preface in the local copy)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint manuscripts and the Göttingen edition",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text was confirmed to lack a preface, but the local copy of Brenton's Greek text also lacks it, so the claimed Septuagint preface could not be confirmed and remains unresolved."
+  },
+  "Lam.1.5a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants מן־בת unvocalised at Lam 1.6, which marks a ketiv/qere point; the qere מִבַּת ('from the daughter') is not displayed in the local text and is reported, not checked here. The difference is orthographic (separate מן against assimilated מִ־); the Septuagint ἐκ θυγατρὸς Σιὼν ('from the daughter of Zion') fits either.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֵּצֵא מן־בת־צִיּוֹן (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "מִבַּת",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐκ θυγατρὸς Σιὼν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv מן־בת at 1.6 was confirmed in the local WLC text; the Septuagint was checked and does not distinguish the orthographic variants."
+  },
+  "Lam.1.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants מחמודיהם ('their precious things') unvocalised at Lam 1.11, which marks a ketiv/qere point; the qere מַחֲמַדֵּיהֶם ('their precious things') is not displayed in the local text and is reported, not checked here. The difference is orthographic. The Septuagint reads τὰ ἐπιθυμήματα αὐτῆς ('her desirable things'), with a feminine singular possessive that differs from both Hebrew forms ('their').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נָתְנוּ מחמודיהם (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "מַחֲמַדֵּיהֶם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὰ ἐπιθυμήματα αὐτῆς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv מחמודיהם at 1.11 was confirmed in the local WLC text; the Septuagint was checked and reads 'her' desirable things, differing from both ketiv and qere in the suffix."
+  },
+  "Lam.1.18a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants עמים ('peoples', without the article) unvocalised at Lam 1.18, which marks a ketiv/qere point; the qere הָעַמִּים ('the peoples') is not displayed in the local text and is reported, not checked here. The Septuagint reads ἀκούσατε δὴ πάντες οἱ λαοὶ ('hear, all the peoples'); the Greek article is normal after πάντες and does not decide between ketiv and qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שִׁמְעוּ־נָא כָל־עמים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הָעַמִּים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πάντες οἱ λαοὶ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv עמים at 1.18 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Lam.2.1a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants לא ('not', without the conjunction) unvocalised at Lam 2.2, which marks a ketiv/qere point; the qere וְלֹא ('and not') is not displayed in the local text and is reported, not checked here. The Septuagint reads κατεπόντισε Κύριος, οὐ φεισάμενος ('the Lord overwhelmed, not sparing'), without a conjunction, which matches the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בִּלַּע אֲדֹנָי לא חָמַל (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְלֹא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐ φεισάμενος",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv לא at 2.2 was confirmed in the local WLC text and the Septuagint, without a conjunction, was found to match the ketiv."
+  },
+  "Lam.2.13a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants שביתך unvocalised at Lam 2.14, which marks a ketiv/qere point; the qere שְׁבוּתֵךְ ('your captivity' or 'your fortunes') is not displayed in the local text and is reported, not checked here. The Septuagint reads τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου ('to turn back your captivity'), which does not distinguish the two forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְהָשִׁיב שביתך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "שְׁבוּתֵךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv שביתך at 2.14 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Lam.2.18a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants בליל ('in night') unvocalised at Lam 2.19, which marks a ketiv/qere point; the qere בַּלַּיְלָה ('in the night') is not displayed in the local text and is reported, not checked here. The Septuagint reads ἀγαλλίασαι ἐν νυκτὶ ('rejoice in the night'), which does not distinguish the two forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קוּמִי רֹנִּי בליל (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "בַּלַּיְלָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐν νυκτὶ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv בליל at 2.19 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Lam.3.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants אריה ('lion', long form) unvocalised at Lam 3.10, which marks a ketiv/qere point; the qere אֲרִי ('lion', short form) is not displayed in the local text and is reported, not checked here. The two forms are synonyms; the Septuagint λέων ἐν κρυφαίοις ('a lion in secret places') fits either.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אריה בְּמִסְתָּרִים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אֲרִי",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "λέων ἐν κρυφαίοις",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv אריה at 3.10 was confirmed in the local WLC text; the Septuagint was checked and does not distinguish the two forms."
+  },
+  "Lam.3.14a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Lam 3.14 the Masoretic Text reads הָיִיתִי שְּׂחֹק לְכָל־עַמִּי ('I have become a laughing-stock to all my people'), and the Septuagint agrees, Ἐγενήθην γέλως παντὶ λαῷ μου ('to all my people'). The reading עַמִּים ('peoples') that the note attributes to some Hebrew manuscripts and versions is not found in either witness checked here; those manuscripts and versions were not available, and their reading is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְכָל־עַמִּי",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "παντὶ λαῷ μου",
+     "checked": true
+    },
+    {
+     "witness": "Medieval Hebrew manuscripts",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Peshitta",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and the Septuagint were both found to read 'my people'; the reported variant 'peoples' rests on witnesses not available here and remains unresolved."
+  },
+  "Lam.3.19a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants ותשיח unvocalised at Lam 3.20, which marks a ketiv/qere point; the qere וְתָשׁוֹחַ ('and it is bowed down') is not displayed in the local text and is reported, not checked here. The Septuagint reads καὶ καταδολεσχήσει ἐπʼ ἐμὲ ἡ ψυχή μου ('and my soul will meditate upon me'), a rendering of the verb שִׂיחַ ('to muse') on the consonants of the ketiv, and it reads 'my soul' with the Masoretic Text נַפְשִׁי. The tradition listing 3.20 among the scribal corrections (tiqqune sopherim), with an original 'your soul' referring to God, is a rabbinic and Masoretic tradition reported in the literature, not checked here; no checked witness reads 'your soul'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ותשיח עָלַי נַפְשִׁי (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְתָשׁוֹחַ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ καταδολεσχήσει ἐπʼ ἐμὲ ἡ ψυχή μου",
+     "checked": true
+    },
+    {
+     "witness": "Tiqqune sopherim lists (Masoretic and rabbinic tradition)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv ותשיח at 3.20 was confirmed and the Septuagint was found to read 'my soul' with a verb of musing; the tiqqun sopherim tradition is stated as reported, not checked."
+  },
+  "Lam.3.22a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Lam 3.22 the Masoretic Text reads חַסְדֵי יְהוָה כִּי לֹא־תָמְנוּ ('the steadfast love of the LORD, for we are not consumed'). The local copy of Brenton's Septuagint places 3.22-24 under the key of 3.21 and has a double rendering: Τὰ ἐλέη Κυρίου, ὅτι οὐκ ἐξέλιπέ με ('the mercies of the Lord, that he has not failed me') and later ὅτι οὐ συνετελέσθημεν ('for we were not brought to an end'), the second agreeing with the Masoretic first person plural. The readings attributed to the Targum and the Peshitta, reflecting תַּמּוּ ('they have not ceased'), were not checked here and are reported only.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי לֹא־תָמְנוּ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὅτι οὐκ ἐξέλιπέ με … ὅτι οὐ συνετελέσθημεν",
+     "checked": true
+    },
+    {
+     "witness": "Targum of Lamentations",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Peshitta",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Masoretic first person plural was confirmed and the Septuagint's double rendering recorded, but the claim rests on the Targum and the Peshitta, which are not available here, and remains unresolved."
+  },
+  "Lam.3.31a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants חסדו ('his steadfast love', singular) unvocalised at Lam 3.32, which marks a ketiv/qere point; the qere חֲסָדָיו ('his steadfast loves', plural) is not displayed in the local text and is reported, not checked here. The Septuagint has the singular τοῦ ἐλέους αὐτοῦ ('his mercy'), which agrees in number with the ketiv, although Greek regularly uses the singular of this noun.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כְּרֹב חסדו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "חֲסָדָיו",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "κατὰ τὸ πλῆθος τοῦ ἐλέους αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv חסדו at 3.32 was confirmed in the local WLC text and the Septuagint's singular was found to agree in number with the ketiv."
+  },
+  "Lam.3.37a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants חטאו ('his sin', singular) unvocalised at Lam 3.39, which marks a ketiv/qere point; the qere חֲטָאָיו ('his sins', plural) is not displayed in the local text and is reported, not checked here. The Septuagint has the singular περὶ τῆς ἁμαρτίας αὐτοῦ ('concerning his sin'), in agreement with the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "גֶּבֶר עַל־חטאו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "חֲטָאָיו",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "περὶ τῆς ἁμαρτίας αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv חטאו at 3.39 was confirmed in the local WLC text and the Septuagint's singular 'his sin' was found to agree with the ketiv."
+  },
+  "Lam.4.3a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints two unvocalised ketiv forms at Lam 4.3, גַּם־תנין ('even the sea-monster') and כי ענים, which mark ketiv/qere points; the qere forms תַּנִּים ('jackals') and כַּיְעֵנִים ('like ostriches') are not displayed in the local text and are reported, not checked here. The Septuagint reads δράκοντες ('serpents, dragons'), which follows the sense of the ketiv תנין, and ὡς στρουθίον ἐν ἐρήμῳ ('as an ostrich in the desert'), which follows the qere's comparison with ostriches (in the singular).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "גַּם־תנין … כי ענים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "תַּנִּים … כַּיְעֵנִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "δράκοντες … ὡς στρουθίον",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms at 4.3 were confirmed in the local WLC text, and the Septuagint was found to follow the ketiv in 'serpents' and the qere in 'as an ostrich'."
+  },
+  "Lam.4.11a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints וכל unvocalised at Lam 4.12, which marks a ketiv/qere point. The note gives the qere as וְכֹל, which has the same consonants as the ketiv and therefore cannot be the qere; the qere is reported in the literature as כֹּל ('all', without the conjunction), which is not displayed in the local text and was not checked here. The Septuagint reads πάντες οἱ κατοικοῦντες τὴν οἰκουμένην ('all who inhabit the world'), without a conjunction, which agrees with the reported qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וכל יֹשְׁבֵי תֵבֵל (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כֹּל",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πάντες οἱ κατοικοῦντες",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv וכל at 4.12 was confirmed, the note's qere וְכֹל was corrected because it repeats the ketiv's consonants, and the Septuagint was found to lack the conjunction."
+  },
+  "Lam.4.13a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants זקנים ('elders', without the conjunction) unvocalised at Lam 4.16, which marks a ketiv/qere point; the qere וּזְקֵנִים ('and elders') is not displayed in the local text and is reported, not checked here. The Septuagint departs from both forms, reading προφήτας οὐκ ἠλέησαν ('they did not pity prophets') where the Masoretic Text has 'elders'; it has no conjunction.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "זקנים לֹא חָנָנוּ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וּזְקֵנִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "προφήτας οὐκ ἠλέησαν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv זקנים at 4.16 was confirmed in the local WLC text, and the Septuagint was found to read 'prophets' instead of 'elders', a difference the note did not record and which has been added."
+  },
+  "Lam.4.17a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants עודינה unvocalised at Lam 4.17, which marks a ketiv/qere point; the qere עוֹדֵינוּ ('while we still') is not displayed in the local text and is reported, not checked here. The Septuagint reads Ἔτι ὄντων ἡμῶν ('while we were still'), with a first person plural that agrees with the qere.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עודינה תִּכְלֶינָה עֵינֵינוּ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עוֹדֵינוּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἔτι ὄντων ἡμῶν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv עודינה at 4.17 was confirmed in the local WLC text and the Septuagint's first person plural was found to agree with the reported qere."
+  },
+  "Lam.4.21a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants יושבתי unvocalised at Lam 4.21, which marks a ketiv/qere point; the qere יוֹשֶׁבֶת ('who dwells') is not displayed in the local text and is reported, not checked here. The ketiv has the archaic -י ending of the feminine participle. The Septuagint reads ἡ κατοικοῦσα ἐπὶ γῆς ('who dwells in the land'), which fits either form; it does not name Uz, and it adds Κυρίου ('of the Lord') to 'the cup'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יושבתי בְּאֶרֶץ עוּץ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "יוֹשֶׁבֶת",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἡ κατοικοῦσα ἐπὶ γῆς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv יושבתי at 4.21 was confirmed in the local WLC text; the Septuagint was checked, is neutral between ketiv and qere, and was found to lack 'Uz'."
+  },
+  "Lam.5.1a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints two unvocalised ketiv forms in Lam 5.1-3: הביט at 5.1 and אין at 5.3, marking ketiv/qere points; the qere forms הַבִּיטָה ('look', lengthened imperative) and וְאֵין ('and there is no') are not displayed in the local text and are reported, not checked here. The Septuagint reads ἐπίβλεψον ('look') at 5.1, which fits either form, and οὐχ ὑπάρχει πατὴρ ('there is no father') at 5.3 without a conjunction, which matches the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הביט (5.1); אין אָב (5.3) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַבִּיטָה; וְאֵין",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπίβλεψον; οὐχ ὑπάρχει πατὴρ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms at 5.1 and 5.3 were confirmed in the local WLC text; the Septuagint was found neutral at 5.1 and without the conjunction at 5.3, matching the ketiv."
+  },
+  "Lam.5.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants לא ('not', without the conjunction) unvocalised at Lam 5.5, which marks a ketiv/qere point; the qere וְלֹא ('and not') is not displayed in the local text and is reported, not checked here. The Septuagint reads ἐκοπιάσαμεν, οὐκ ἀνεπαύθημεν ('we laboured, we had no rest'), without a conjunction, which matches the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לא הוּנַח לָנוּ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְלֹא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐκ ἀνεπαύθημεν",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv לא at 5.5 was confirmed in the local WLC text and the Septuagint, without a conjunction, was found to match the ketiv."
+  },
+  "Lam.5.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants אינם אנחנו ('they are not; we') unvocalised at Lam 5.7, which marks a ketiv/qere point; the qere וְאֵינָם וַאֲנַחְנוּ ('and they are not, and we') is not displayed in the local text and is reported, not checked here. The Septuagint reads ἥμαρτον, οὐχ ὑπάρχουσιν, ἡμεῖς τὰ ἀνομήματα αὐτῶν ὑπέσχομεν ('they sinned, they are not; we have borne their iniquities'), without either conjunction, which matches the ketiv.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אינם אנחנו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְאֵינָם וַאֲנַחְנוּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐχ ὑπάρχουσιν, ἡμεῖς",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv אינם אנחנו at 5.7 was confirmed in the local WLC text and the Septuagint, without conjunctions, was found to match the ketiv."
+  },
+  "Lam.5.21a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants ונשוב unvocalised at Lam 5.21, which marks a ketiv/qere point; the qere וְנָשׁוּבָה ('and let us return', cohortative) is not displayed in the local text and is reported, not checked here. The Septuagint reads καὶ ἐπιστραφησόμεθα ('and we shall be turned'), which does not distinguish the two forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֵלֶיךָ ונשוב (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְנָשׁוּבָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐπιστραφησόμεθα",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv ונשוב at 5.21 was confirmed in the local WLC text; the Septuagint was checked and is neutral between ketiv and qere."
+  },
+  "Esth.1.1a": {
+   "status": "verified with sources",
+   "divergence": "At Esth 1.1 the Masoretic Text names the king אֲחַשְׁוֵרוֹשׁ ('Ahasuerus') and begins the narrative directly. Brenton's Greek Esther (ESG 1.1 in the local file) begins instead with Addition A, ἜΤΟΥΣ δευτέρου βασιλεύοντος Ἀρταξέρξου … ἐνύπνιον εἶδε Μαρδοχαῖος ('in the second year of the reign of Artaxerxes … Mordecai saw a dream'), which narrates Mordecai's dream and his discovery of the plot of the two eunuchs Gabatha and Tharra, and only then continues with the equivalent of 1.1, ἐν ταῖς ἡμέραις Ἀρταξέρξου ('in the days of Artaxerxes'). The Greek names the king Artaxerxes throughout. None of this addition stands in the Masoretic Text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיְהִי בִּימֵי אֲחַשְׁוֵרוֹשׁ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "ἜΤΟΥΣ δευτέρου βασιλεύοντος Ἀρταξέρξου … (Addition A) … ἐν ταῖς ἡμέραις Ἀρταξέρξου",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek Esther was found to open with Addition A (Mordecai's dream and the eunuchs' plot) and to name the king Artaxerxes, both absent from the Masoretic Text, confirming the note."
+  },
+  "Esth.1.16a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants מומכן unvocalised at Esth 1.16, which marks a ketiv/qere point; the qere מְמוּכָן ('Memucan') is not displayed in the local text and is reported, not checked here. The difference is in the spelling of the name only. Brenton's Greek (ESG 1.16) gives the name as ὁ Μουχαῖος ('Muchaeus'), which does not distinguish the two spellings. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֹּאמֶר מומכן (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "מְמוּכָן",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "ὁ Μουχαῖος",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv מומכן at 1.16 was confirmed in the local WLC text; the Greek name Μουχαῖος was checked and does not decide between the spellings."
+  },
+  "Esth.3.3a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants באמרם ('when they said') unvocalised at Esth 3.4, which marks a ketiv/qere point; the qere כְּאָמְרָם ('as they said') is not displayed in the local text and is reported, not checked here. Brenton's Greek (ESG 3.4) reads Καθʼ ἑκάστην ἡμέραν ἐλάλουν αὐτῷ ('every day they spoke to him') and does not render the preposition distinctly. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיְהִי באמרם (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כְּאָמְרָם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Καθʼ ἑκάστην ἡμέραν ἐλάλουν αὐτῷ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv באמרם at 3.4 was confirmed in the local WLC text; the Greek was checked and is neutral between ketiv and qere."
+  },
+  "Esth.3.7a": {
+   "status": "verified with sources",
+   "divergence": "At Esth 3.7 the Masoretic Text reads that the lot was cast מִיּוֹם לְיוֹם וּמֵחֹדֶשׁ לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר ('from day to day and from month to month, the twelfth, that is the month Adar'), without a clause stating on which day the lot fell. Brenton's Greek (ESG 3.7) adds ὥστε ἀπολέσαι ἐν μιᾷ ἡμέρᾳ τὸ γένος Μαρδοχαίου· καὶ ἔπεσεν ὁ κλῆρος εἰς τὴν τεσσαρεσκαιδεκάτην τοῦ μηνὸς ὅς ἐστιν Ἀδάρ ('so as to destroy in one day the race of Mordecai; and the lot fell on the fourteenth of the month, which is Adar'). Brenton's text reads the fourteenth; the reading 'thirteenth' mentioned in the note was not found in the witness checked here and, if it occurs in other Greek manuscripts, is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִיּוֹם לְיוֹם וּמֵחֹדֶשׁ לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "καὶ ἔπεσεν ὁ κλῆρος εἰς τὴν τεσσαρεσκαιδεκάτην τοῦ μηνὸς ὅς ἐστιν Ἀδάρ",
+     "checked": true
+    },
+    {
+     "witness": "Other Greek manuscripts of Esther",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Greek addition naming the day on which the lot fell was confirmed, and the note was made precise: Brenton's text reads the fourteenth of Adar, and the alternative 'thirteenth' was not found in the witness checked."
+  },
+  "Esth.3.12a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text of Esth 3.13 reports the dispatch of the letters and passes directly to 3.14 without giving their text. In Brenton's Greek (ESG 3.13) the equivalent of 3.13 is followed by Addition B, introduced Τῆς δὲ ἐπιστολῆς ἐστι τὸ ἀντίγραφον τόδε· Βασιλεὺς μέγας Ἀρταξέρξης … τάδε γράφει ('this is the copy of the letter: the great king Artaxerxes … writes thus'), the purported text of the king's decree against the Jews. The addition is absent from the Masoretic Text.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְנִשְׁלוֹחַ סְפָרִים בְּיַד הָרָצִים … (no letter text)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Τῆς δὲ ἐπιστολῆς ἐστι τὸ ἀντίγραφον τόδε … (Addition B)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek Esther was found to insert Addition B, the text of the king's letter, after the equivalent of 3.13, and the Masoretic Text to lack it, confirming the note."
+  },
+  "Esth.4.4a": {
+   "status": "verified with sources",
+   "divergence": "At Esth 4.4 the local WLC text prints the vocalised form וַתָּבוֹאינָה ('and they came'), which carries the vowels of the qere וַתָּבוֹאנָה on the consonants of the ketiv ותבואינה; the qere form itself is not displayed separately in the local text and is reported, not checked here. At 4.7 the local WLC text prints ביהודיים unvocalised, marking a ketiv/qere point; the qere בַּיְּהוּדִים ('against the Jews') is not displayed and is reported, not checked here. Both differences are orthographic. Brenton's Greek reads Καὶ εἰσῆλθον ('and they came in') at 4.4 and ἵνα ἀπολέσῃ τοὺς Ἰουδαίους ('to destroy the Jews') at 4.7 (ESG 4.8), neither of which distinguishes the forms. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַתָּבוֹאינָה (4.4); ביהודיים (4.7, ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וַתָּבוֹאנָה; בַּיְּהוּדִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Καὶ εἰσῆλθον (4.4); τοὺς Ἰουδαίους (4.7)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The mixed form at 4.4 and the ketiv ביהודיים at 4.7 were confirmed in the local WLC text; the Greek was checked and is neutral between the orthographic variants."
+  },
+  "Esth.4.15a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text of Esth 4.17 reads וַיַּעֲבֹר מָרְדֳּכָי וַיַּעַשׂ כְּכֹל אֲשֶׁר־צִוְּתָה עָלָיו אֶסְתֵּר ('Mordecai went away and did all that Esther commanded him') and then passes to 5.1. In Brenton's Greek (ESG 4.18 in the local file) the equivalent sentence is followed by Addition C: the prayer of Mordecai, beginning Κύριε Κύριε βασιλεῦ πάντων κρατῶν ('Lord, Lord, King who rules over all'), and the prayer of Esther, introduced Καὶ Ἐσθὴρ ἡ βασίλισσα κατέφυγεν ἐπὶ τὸν Κύριον ('and Esther the queen fled to the Lord'). Both prayers address God by name, whereas the Masoretic Text of Esther does not name God. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיַּעֲבֹר מָרְדֳּכָי וַיַּעַשׂ כְּכֹל אֲשֶׁר־צִוְּתָה עָלָיו אֶסְתֵּר (no prayers)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Κύριε Κύριε βασιλεῦ πάντων κρατῶν … Καὶ Ἐσθὴρ ἡ βασίλισσα κατέφυγεν ἐπὶ τὸν Κύριον (Addition C)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek Esther was found to insert Addition C, the prayers of Mordecai and Esther naming the Lord, after the equivalent of 4.17, and the Masoretic Text to lack it, confirming the note."
+  },
+  "Esth.5.1a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text of Esth 5.1-2 narrates briefly that on the third day Esther put on royal robes, stood in the inner court, and that the king, seeing her, held out the golden sceptre (וַיּוֹשֶׁט הַמֶּלֶךְ לְאֶסְתֵּר אֶת־שַׁרְבִיט הַזָּהָב). In Brenton's Greek these verses are replaced by Addition D (ESG 5.2-3 in the local file; ESG 5.1 is empty), an expanded audience scene in which Esther faints before the angry king and καὶ μετέβαλεν ὁ Θεὸς τὸ πνεῦμα τοῦ βασιλέως εἰς πραύτητα ('and God changed the spirit of the king to gentleness'), after which he lays the golden rod on her neck. The Masoretic Text has neither the expanded scene nor the reference to God. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי וַתִּלְבַּשׁ אֶסְתֵּר מַלְכוּת … (5.1-2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Καὶ μετέβαλεν ὁ Θεὸς τὸ πνεῦμα τοῦ βασιλέως εἰς πραύτητα (Addition D)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek Esther was found to replace 5.1-2 with Addition D, in which God changes the king's spirit, confirming the note."
+  },
+  "Esth.8.1a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants היהודיים unvocalised at Esth 8.1, which marks a ketiv/qere point; the qere הַיְּהוּדִים ('the Jews') is not displayed in the local text and is reported, not checked here. The difference is orthographic. Brenton's Greek (ESG 8.2) reads ὅσα ὑπῆρχεν Ἀμὰν τῷ διαβόλῳ ('all that belonged to Haman the slanderer') and does not render 'enemy of the Jews' at all, so it gives no evidence on the form. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "צֹרֵר היהודיים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַיְּהוּדִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Ἀμὰν τῷ διαβόλῳ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv היהודיים at 8.1 was confirmed in the local WLC text; the Greek was checked and lacks the phrase, so it gives no evidence on the form."
+  },
+  "Esth.8.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants ביהודיים unvocalised at Esth 8.7, which marks a ketiv/qere point; the qere בַּיְּהוּדִים ('against the Jews') is not displayed in the local text and is reported, not checked here. The difference is orthographic. Brenton's Greek (ESG 8.8) reads ὅτι τὰς χεῖρας ἐπήνεγκε τοῖς Ἰουδαίοις ('because he laid hands on the Jews'), which does not distinguish the forms. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שָׁלַח יָדוֹ ביהודיים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "בַּיְּהוּדִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "τοῖς Ἰουδαίοις",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv ביהודיים at 8.7 was confirmed in the local WLC text; the Greek was checked and does not distinguish the orthographic variants."
+  },
+  "Esth.8.11a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants היהודיים עתודים unvocalised at Esth 8.13, which marks a ketiv/qere point; the qere הַיְּהוּדִים עֲתִידִים ('the Jews ready') is not displayed in the local text and is reported, not checked here. Both differences are orthographic and the sense 'ready' is the same. Brenton's Greek (ESG 8.14) reads ἑτοίμους τε εἶναι πάντας τοὺς Ἰουδαίους ('that all the Jews be ready'), which fits either. In Brenton's Greek the equivalent of 8.12 (ESG 8.13) is followed by Addition E, introduced Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς τὰ ὑπογεγραμμένα· Βασιλεὺς μέγας Ἀρταξέρξης ('of which the copy of the letter is as follows: the great king Artaxerxes'), the purported text of the second royal letter; it is absent from the Masoretic Text. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְלִהְיוֹת היהודיים עתודים (8.13, ketiv, unvocalised); no letter text after 8.12",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַיְּהוּדִים עֲתִידִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "ἑτοίμους τε εἶναι πάντας τοὺς Ἰουδαίους (8.13); Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς … (Addition E after 8.12)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv forms at 8.13 were confirmed in the local WLC text and Addition E after the equivalent of 8.12 was confirmed in Brenton's Greek Esther."
+  },
+  "Esth.9.11a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants היהודיים unvocalised at Esth 9.15, which marks a ketiv/qere point; the qere הַיְּהוּדִים ('the Jews') is not displayed in the local text and is reported, not checked here. The difference is orthographic. Brenton's Greek (ESG 9.15) reads συνήχθησαν οἱ Ἰουδαῖοι ('the Jews gathered'), which does not distinguish the forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּקָּהֲלוּ היהודיים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַיְּהוּדִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "οἱ Ἰουδαῖοι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv היהודיים at 9.15 was confirmed in the local WLC text; the Greek was checked and does not distinguish the orthographic variants."
+  },
+  "Esth.9.16a": {
+   "status": "verified with sources",
+   "divergence": "At Esth 9.16 the Masoretic Text gives the number slain as חֲמִשָּׁה וְשִׁבְעִים אָלֶף ('seventy-five thousand'); Brenton's Greek (ESG 9.16) reads μυρίους πεντακισχιλίους ('fifteen thousand') and adds the date τῇ τρισκαιδεκάτῃ τοῦ Ἀδάρ ('on the thirteenth of Adar'). The local WLC text also prints two unvocalised ketiv forms, והיהודיים at 9.18 and הפרוזים at 9.19, marking ketiv/qere points; the qere forms וְהַיְּהוּדִים ('and the Jews') and הַפְּרָזִים ('those of the open villages') are not displayed and are reported, not checked here. Both are orthographic; the Greek renders them Οἱ δὲ Ἰουδαῖοι and οἱ διεσπαρμένοι ἐν πάσῃ χώρᾳ τῇ ἔξω ('those scattered in every outlying district'), which do not distinguish the forms.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חֲמִשָּׁה וְשִׁבְעִים אָלֶף (9.16); והיהודיים (9.18); הפרוזים (9.19)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְהַיְּהוּדִים; הַפְּרָזִים",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "μυρίους πεντακισχιλίους (9.16); Οἱ δὲ Ἰουδαῖοι (9.18); οἱ διεσπαρμένοι (9.19)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The Greek figure of fifteen thousand against the Masoretic seventy-five thousand at 9.16 and the ketiv forms at 9.18 and 9.19 were all confirmed."
+  },
+  "Esth.9.26a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants וקבל ('and he accepted', singular) unvocalised at Esth 9.27, which marks a ketiv/qere point; the qere וְקִבְּלוּ ('and they accepted', plural) is not displayed in the local text and is reported, not checked here. Brenton's Greek (ESG 9.27) reads καὶ ἔστησε· καὶ προσεδέχοντο οἱ Ἰουδαῖοι ('and he established; and the Jews accepted'), with a plural for the verb of accepting that agrees with the qere; its singular ἔστησε stands where the Masoretic Text has the plural קִיְּמוּ.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קִיְּמוּ וקבל הַיְּהוּדִים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְקִבְּלוּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "καὶ ἔστησε· καὶ προσεδέχοντο οἱ Ἰουδαῖοι",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv וקבל at 9.27 was confirmed in the local WLC text and the Greek plural προσεδέχοντο was found to agree with the reported qere."
+  },
+  "Esth.10.1a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the consonants אחשרש unvocalised at Esth 10.1, which marks a ketiv/qere point; the qere אֲחַשְׁוֵרוֹשׁ ('Ahasuerus') is not displayed in the local text and is reported, not checked here. The difference is in the spelling of the name only. Brenton's Greek (ESG 10.2) reads Ἔγραψε δὲ ὁ βασιλεὺς ('and the king wrote') without naming the king, so it gives no evidence on the spelling. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "הַמֶּלֶךְ אחשרש (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אֲחַשְׁוֵרוֹשׁ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "ὁ βασιλεὺς (no name)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "The ketiv אחשרש at 10.1 was confirmed in the local WLC text; the Greek was checked and does not name the king there."
+  },
+  "Esth.10.3a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text of Esther ends at 10.3 with Mordecai's greatness (דֹּרֵשׁ טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם לְכָל־זַרְעוֹ, 'seeking the good of his people and speaking peace to all his descendants'). In Brenton's Greek (ESG 10.4 in the local file) the equivalent verse is followed by Addition F, Καὶ εἶπε Μαρδοχαῖος, παρὰ τοῦ Θεοῦ ἐγένετο ταῦτα ('and Mordecai said, these things came from God'), the interpretation of Mordecai's dream, and by a colophon, Ἔτους τετάρτου βασιλεύοντος Πτολεμαίου καὶ Κλεοπάτρας, εἰσήνεγκε Δοσίθεος … τὴν προκειμένην ἐπιστολὴν τῶν Φρουραί ('in the fourth year of the reign of Ptolemy and Cleopatra, Dositheus … brought the foregoing letter of Purim'), which names Lysimachus of Jerusalem as translator. None of this stands in the Masoretic Text. The Greek Esther of the local Brenton file is held under the code ESG, whose verse numbering does not match the Hebrew; the passage was located by content.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דֹּרֵשׁ טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם לְכָל־זַרְעוֹ (end of book)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text, Greek Esther)",
+     "reading": "Καὶ εἶπε Μαρδοχαῖος … Ἔτους τετάρτου βασιλεύοντος Πτολεμαίου καὶ Κλεοπάτρας … (Addition F and colophon)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Addition F, with the dream interpretation and the colophon on the Greek translation, was confirmed after the equivalent of 10.3 in Brenton's Greek Esther and found absent from the Masoretic Text."
+  },
+  "Dan.1.3a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv מאום unvocalised at Dan 1.4, which marks ketiv/qere points; the qere מוּם ('blemish'), not displayed in the local text, is reported, not checked here. The ketiv spells the word with an aleph; the sense 'blemish' is the same. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כָּל־מאום (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "מוּם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv מאום at 1.4 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv לעבדיך ('to your servants', with the Hebrew-type suffix spelling) unvocalised at Dan 2.4, which marks ketiv/qere points; the qere לְעַבְדָךְ (Aramaic-type suffix), not displayed in the local text, is reported, not checked here. The local Masoretic Text confirms that the language changes at this point: the verse introduces the Chaldeans' reply with אֲרָמִית ('in Aramaic') and continues in Aramaic, מַלְכָּא לְעָלְמִין חֱיִי ('O king, live for ever'). The statement that the Qumran Daniel fragments attest the same switch at this word rests on the Dead Sea Scrolls, which are not available here; it is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲרָמִית מַלְכָּא לְעָלְמִין חֱיִי … לעבדיך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "לְעַבְדָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Dead Sea Scrolls (Qumran Daniel fragments)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv לעבדיך and the switch to Aramaic at 2.4 were confirmed in the local WLC text; the Qumran attestation is reported, not checked here."
+  },
+  "Dan.2.5a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms לכשדיא (2.5) and הזמנתון (2.9) unvocalised at Dan 2.5 and 2.9, which marks ketiv/qere points; the qere לְכַשְׂדָּאֵי (2.5) and הִזְדְּמִנְתּוּן (2.9, Hithpaal 'you have agreed'), not displayed in the local text, is reported, not checked here. The note's description of הזמנתון as Haphel against a Hithpaal qere concerns the vocalisation, which the local text does not supply for the ketiv. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לכשדיא (2.5); הזמנתון (2.9) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "לְכַשְׂדָּאֵי; הִזְדְּמִנְתּוּן",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms, לכשדיא at 2.5 and הזמנתון at 2.9, were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.2.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv כשדיא unvocalised at Dan 2.10, which marks ketiv/qere points; the qere כַּשְׂדָּאֵי ('the Chaldeans'), not displayed in the local text, is reported, not checked here. The difference is one of spelling of the gentilic plural. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עֲנוֹ כשדיא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כַּשְׂדָּאֵי",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv כשדיא at 2.10 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.20a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv ונהירא unvocalised at Dan 2.22, which marks ketiv/qere points; the qere וּנְהוֹרָא ('and the light'), not displayed in the local text, is reported, not checked here. The difference is one of spelling of the noun 'light'. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ונהירא עִמֵּהּ שְׁרֵא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וּנְהוֹרָא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv ונהירא at 2.22 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.24a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv האיתיך unvocalised at Dan 2.26, which marks ketiv/qere points; the qere הַאִיתָךְ ('are you'), not displayed in the local text, is reported, not checked here. The difference is in the spelling of the second person suffix. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "האיתיך כָּהֵל (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הַאִיתָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv האיתיך at 2.26 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.31a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv מנהון (twice: מנהון … ומנהון) unvocalised at Dan 2.33, which marks ketiv/qere points; the qere מִנְּהֵין ('some of them', feminine), not displayed in the local text, is reported, not checked here. The ketiv has the masculine suffix, the qere the feminine; the same ketiv recurs at 2.41 and 2.42. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "רַגְלוֹהִי מנהון … ומנהון (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "מִנְּהֵין",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv מנהון at 2.33 (twice) was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.36a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv דארין unvocalised at Dan 2.38, which marks ketiv/qere points; the qere דָּיְרִין ('dwelling'), not displayed in the local text, is reported, not checked here. The difference is one of spelling (aleph against yod). No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי דארין (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "דָּיְרִין",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv דארין at 2.38 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.39a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms ארעא and תליתיא unvocalised at Dan 2.39, which marks ketiv/qere points; the qere אֲרַע ('inferior') and תְּלִיתָאָה ('third'), not displayed in the local text, is reported, not checked here. The ketiv ארעא can be read as 'the earth', the qere אֲרַע as 'inferior'; תליתיא and תְּלִיתָאָה differ only in spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אָחֳרִי ארעא … תליתיא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אֲרַע; תְּלִיתָאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both ketiv forms ארעא and תליתיא at 2.39 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.2.40a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv רביעיה unvocalised at Dan 2.40, which marks ketiv/qere points; the qere רְבִיעָאָה ('fourth'), not displayed in the local text, is reported, not checked here. Within the passage the local text also prints the ketiv מנהון at 2.41 and 2.42 and די at 2.43 unvocalised. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּמַלְכוּ רביעיה (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רְבִיעָאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv רביעיה at 2.40 was confirmed in the local WLC text, with further unvocalised ketiv forms noted at 2.41-43; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms קיתרוס (3.5) and קיתרס (3.7, and again at 3.10 and 3.15) unvocalised at Dan 3.5 and 3.7, which marks ketiv/qere points; the qere קַתְרוֹס ('lyre'), not displayed in the local text, is reported, not checked here. The difference is one of spelling of the loanword. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קיתרוס (3.5); קיתרס (3.7) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "קַתְרוֹס",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv spellings קיתרוס at 3.5 and קיתרס at 3.7 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.8a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms עליך and לאלהיך unvocalised at Dan 3.12, which marks ketiv/qere points; the qere עֲלָךְ ('to you') and לֵאלָהָךְ ('your god'), not displayed in the local text, is reported, not checked here. The differences are in the spelling of the second person suffix. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לָא־שָׂמוּ עליך … לאלהיך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עֲלָךְ; לֵאלָהָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms עליך and לאלהיך at 3.12 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.16a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms לאלהיך and איתינא unvocalised at Dan 3.18, which marks ketiv/qere points; the qere לֵאלָהָךְ ('your god') and אִיתַנָא ('we are'), not displayed in the local text, is reported, not checked here. The differences are in spelling only. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי לאלהיך לָא־איתינא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "לֵאלָהָךְ; אִיתַנָא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms לאלהיך and איתינא at 3.18 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.19a": {
+   "status": "verified with sources",
+   "divergence": "The Masoretic Text of Daniel 3 passes from 3.23 (the three men fall bound into the furnace) directly to 3.24 (Nebuchadnezzar's astonishment) and has 33 verses in the chapter. Swete's Greek text of the Prayer of Azariah and the Song of the Three, held locally, is numbered as Dan 3.24-90 (65 verses) and opens Καὶ περιεπάτουν ἐν μέσῳ τῆς φλογὸς ὑμνοῦντες τὸν θεὸν ('and they walked in the midst of the flame, praising God'), so in that Greek text the long section stands after 3.23 and is absent from the Masoretic Text. The local file does not distinguish the Old Greek from Theodotion, so the note's claim for both Greek versions separately was not checked; Brenton's file holds no text for Daniel. The local WLC text prints the ketiv forms אשתנו (3.19) and פטישיהון (3.21) unvocalised at Dan 3.19 and 3.21, which marks ketiv/qere points; the qere אֶשְׁתַּנִּי ('was changed') and פַּטְּשֵׁיהוֹן ('their trousers' or 'tunics'), not displayed in the local text, is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "3.23 followed directly by 3.24; אשתנו (3.19); פטישיהון (3.21) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Swete's Greek text of the Prayer of Azariah and Song of the Three (local file)",
+     "reading": "Καὶ περιεπάτουν ἐν μέσῳ τῆς φλογὸς … (3.24-90)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אֶשְׁתַּנִּי; פַּטְּשֵׁיהוֹן",
+     "checked": false
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Theodotion's Greek Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Greek insertion after 3.23 was confirmed from Swete's Greek text numbered 3.24-90 against the Masoretic Text, and the ketiv forms at 3.19 and 3.21 were confirmed; the two Greek versions could not be checked separately."
+  },
+  "Dan.3.24a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv רביעיא unvocalised at Dan 3.25, which marks ketiv/qere points; the qere רְבִיעָאָה ('fourth'), not displayed in the local text, is reported, not checked here. The difference is one of spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי רביעיא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רְבִיעָאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv רביעיא at 3.25 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.26a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv עליא unvocalised at Dan 3.26, which marks ketiv/qere points; the qere עִלָּאָה ('Most High'), not displayed in the local text, is reported, not checked here. The difference is one of spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי־אֱלָהָא עליא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עִלָּאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv עליא at 3.26 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.28a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv גשמיהון unvocalised at Dan 3.28, which marks ketiv/qere points; the qere גֶשְׁמְהוֹן ('their bodies'), not displayed in the local text, is reported, not checked here. The ketiv has a plural-type spelling of the suffixed noun. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וִיהַבוּ גשמיהון (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "גֶשְׁמְהוֹן",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv גשמיהון at 3.28 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.29a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv שלה unvocalised at Dan 3.29, which marks ketiv/qere points; the qere שָׁלוּ ('anything amiss'), not displayed in the local text, is reported, not checked here. The difference is in the final letter. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי־יֵאמַר שלה (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "שָׁלוּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv שלה at 3.29 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.3.31a": {
+   "status": "verified with sources",
+   "divergence": "In the Masoretic Text chapter 3 has 33 verses, and 3.31-33 contain Nebuchadnezzar's proclamation (נְבוּכַדְנֶצַּר מַלְכָּא לְכָל־עַמְמַיָּא … שְׁלָמְכוֹן יִשְׂגֵּא, 'Nebuchadnezzar the king to all peoples … may your peace be great'); chapter 4 has 34 verses. These correspond to English 4.1-3 and 4.4-37 in the usual English numbering, which is stated here as the convention of English Bibles and was not checked against a local witness. The local WLC text prints the ketiv forms דארין (3.31) and עליא (3.32) unvocalised at Dan 3.31-32, which marks ketiv/qere points; the qere דָּיְרִין ('dwelling') and עִלָּאָה ('Most High'), not displayed in the local text, is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "3.31-33 (proclamation); דארין (3.31); עליא (3.32) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "דָּיְרִין; עִלָּאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Hebrew-Aramaic chapter division (3.31-33, chapter 4 of 34 verses) and the ketiv forms דארין and עליא were confirmed in the local WLC text; the English numbering is stated as convention."
+  },
+  "Dan.4.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms עללין and כשדיא unvocalised at Dan 4.4, which marks ketiv/qere points; the qere עָלִּין ('entering') and כַּשְׂדָּאֵי ('Chaldeans'), not displayed in the local text, is reported, not checked here. The differences are in spelling only. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֵּאדַיִן עללין … כשדיא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עָלִּין; כַּשְׂדָּאֵי",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms עללין and כשדיא at 4.4 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv ידרון unvocalised at Dan 4.9, which marks ketiv/qere points; the qere יְדוּרוּן ('they dwelt'), not displayed in the local text, is reported, not checked here. The difference is in spelling and vocalisation. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבְעַנְפוֹהִי ידרון (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "יְדוּרוּן",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv ידרון at 4.9 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv אנושא unvocalised at Dan 4.13, which marks ketiv/qere points; the qere אֱנָשָׁא ('mankind'), not displayed in the local text, is reported, not checked here. The difference is one of spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִן־אנושא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אֱנָשָׁא",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv אנושא at 4.13 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.14a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms עליא, אנושא and עליה unvocalised at Dan 4.14, which marks ketiv/qere points; the qere עִלָּאָה, אֱנָשָׁא and עֲלַהּ, not displayed in the local text, is reported, not checked here. The differences are in spelling only. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שַׁלִּיט עליא בְּמַלְכוּת אנושא … יְקִים עליה (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עִלָּאָה; אֱנָשָׁא; עֲלַהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The three ketiv forms at 4.14 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.15a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv ואנתה (twice) at 4.15 and the ketiv forms מראי, לשנאיך and לעריך at 4.16 unvocalised at Dan 4.15-16, which marks ketiv/qere points; the qere וְאַנְתְּ ('and you'), מָרִי ('my lord'), לְשָׂנְאָךְ ('to your enemies') and לְעָרָךְ ('to your adversaries'), not displayed in the local text, is reported, not checked here. The note placed all four forms together; ואנתה stands at 4.15 and the other three at 4.16. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ואנתה (4.15); מראי … לשנאיך … לעריך (4.16) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְאַנְתְּ; מָרִי; לְשָׂנְאָךְ; לְעָרָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv ואנתה at 4.15 and מראי, לשנאיך and לעריך at 4.16 were confirmed in the local WLC text, and the verse references were made precise; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.17a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv אנתה unvocalised at Dan 4.19, which marks ketiv/qere points; the qere אַנְתְּ ('you'), not displayed in the local text, is reported, not checked here. The difference is one of spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אנתה־הוּא מַלְכָּא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אַנְתְּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv אנתה at 4.19 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.20a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms עליא and מראי unvocalised at Dan 4.21, which marks ketiv/qere points; the qere עִלָּאָה ('Most High') and מָרִי ('my lord'), not displayed in the local text, is reported, not checked here. The differences are in spelling only. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּגְזֵרַת עליא … עַל־מראי (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עִלָּאָה; מָרִי",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms עליא and מראי at 4.21 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.24a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms עליך and וחטיך unvocalised at Dan 4.24, which marks ketiv/qere points; the qere עֲלָךְ ('to you') and וַחֲטָאָךְ ('and your sin', singular), not displayed in the local text, is reported, not checked here. The ketiv וחטיך can be read as a plural, 'your sins'. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יִשְׁפַּר עליך וחטיך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עֲלָךְ; וַחֲטָאָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms עליך and וחטיך at 4.24 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.28a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv עליך unvocalised at Dan 4.29, which marks ketiv/qere points; the qere עֲלָךְ ('over you'), not displayed in the local text, is reported, not checked here. The difference is one of spelling; the note's reference is made precise as 4.29. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יַחְלְפוּן עליך (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "עֲלָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv עליך at 4.29 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.4.30a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 4.30 the Masoretic Text narrates Nebuchadnezzar's affliction: וּמִן־אֲנָשָׁא טְרִיד וְעִשְׂבָּא כְתוֹרִין יֵאכֻל ('he was driven from mankind and ate grass like oxen'). The comparison with the Prayer of Nabonidus from Qumran (4Q242), which is reported to tell of an affliction of Nabonidus at Teima, rests on a Dead Sea Scrolls text that is not available here; it is reported, not checked here. That text is a separate composition, not a manuscript of Daniel, so it is not a variant reading of this verse.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּמִן־אֲנָשָׁא טְרִיד וְעִשְׂבָּא כְתוֹרִין יֵאכֻל",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4Q242, Prayer of Nabonidus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The Masoretic wording of 4.30 was confirmed, but the comparison with 4Q242 rests on a Qumran text not available here and remains unresolved."
+  },
+  "Dan.4.31a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv ולעליא at 4.31 and the ketiv דארי (twice) at 4.32 unvocalised at Dan 4.31-32, which marks ketiv/qere points; the qere וּלְעִלָּאָה ('and the Most High') and דָּיְרֵי ('the inhabitants of'), not displayed in the local text, is reported, not checked here. The note placed both forms together; דארי stands at 4.32. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ולעליא (4.31); דארי … ודארי (4.32) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וּלְעִלָּאָה; דָּיְרֵי",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv ולעליא at 4.31 and דארי at 4.32 were confirmed in the local WLC text, and the verse reference was made precise; the qere and the Greek were not available for checking."
+  },
+  "Dan.5.5a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv נפקו ('they came out', masculine plural) unvocalised at Dan 5.5, which marks ketiv/qere points; the qere נְפַקָה ('they came out', feminine plural, agreeing with אֶצְבְּעָן 'fingers'), not displayed in the local text, is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נפקו אֶצְבְּעָן (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "נְפַקָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv נפקו at 5.5 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.5.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms כשדיא and והמונכא (5.7) and עללין and ופשרא (5.8) unvocalised at Dan 5.7-8, which marks ketiv/qere points; the qere כַּשְׂדָּאֵי, וְהַמְנִיכָא ('and the necklace'), עָלִּין and וּפִשְׁרֵהּ ('and its interpretation'), not displayed in the local text, is reported, not checked here. The note left most of the qere forms unspecified; they are given here as reported. The ketiv ופשרא ('the interpretation') differs from the qere ('its interpretation') in the suffix. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כשדיא … והמונכא (5.7); עללין … ופשרא (5.8) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כַּשְׂדָּאֵי; וְהַמְנִיכָא; עָלִּין; וּפִשְׁרֵהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The four ketiv forms at 5.7-8 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.5.13a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv תוכל (twice) unvocalised at Dan 5.16, which marks ketiv/qere points; the qere תִכּוּל ('you are able'), not displayed in the local text, is reported, not checked here. Within the passage the local text also prints the ketiv forms אנתה (5.13), עליך (5.14, 5.16) and והמונכא (5.16) unvocalised. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי־תוכל … הֵן תוכל (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "תִכּוּל",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv תוכל at 5.16 was confirmed in the local WLC text, with further unvocalised ketiv forms noted at 5.13-16; the qere and the Greek were not available for checking."
+  },
+  "Dan.5.18a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms אנתה and עליא (5.18), זאעין (5.19), and שוי, עליא and עליה (5.21) unvocalised at Dan 5.18-21, which marks ketiv/qere points; the qere אַנְתְּ, עִלָּאָה, זָיְעִין ('trembling'), שַׁוִּיו ('they made like') and עֲלַהּ, not displayed in the local text, is reported, not checked here. The note gave no qere forms; they are given here as reported. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אנתה … עליא (5.18); זאעין (5.19); שוי … עליא … עליה (5.21) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אַנְתְּ; עִלָּאָה; זָיְעִין; שַׁוִּיו; עֲלַהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "All the ketiv forms named in the note were confirmed at 5.18, 5.19 and 5.21 in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.5.22a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv ואנתה (5.22, and again at 5.23) and the ketiv forms קדמיך and ורברבניך (5.23) unvocalised at Dan 5.22-23, which marks ketiv/qere points; the qere וְאַנְתְּ ('and you'), קֳדָמָךְ ('before you') and וְרַבְרְבָנָךְ ('and your nobles'), not displayed in the local text, is reported, not checked here. The note gave no qere forms; they are given here as reported. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ואנתה (5.22); קדמיך ואנתה ורברבניך (5.23) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְאַנְתְּ; קֳדָמָךְ; וְרַבְרְבָנָךְ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms ואנתה, קדמיך and ורברבניך at 5.22-23 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.5.24a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 5.25 the Masoretic Text gives the inscription as מְנֵא מְנֵא תְּקֵל וּפַרְסִין ('mene, mene, tekel and parsin'), and 5.26-28 interpret מְנֵא, תְּקֵל and פְּרֵס in turn. The note's statement that the Greek versions present the inscription and its order differently, with a prefatory summary in the Old Greek, could not be checked: the local copy of Brenton's Septuagint holds no text for Daniel, and the Old Greek and Theodotion are not otherwise available here. The Greek form is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מְנֵא מְנֵא תְּקֵל וּפַרְסִין (5.25)",
+     "checked": true
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Theodotion's Greek Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic wording of the inscription was confirmed, but the claim concerns the Greek versions, which are not available here, and remains unresolved."
+  },
+  "Dan.6.1a": {
+   "status": "verified with sources",
+   "divergence": "In the Masoretic Text chapter 5 has 30 verses and ends with 6.1 standing at the head of chapter 6: וְדָרְיָוֶשׁ מָדָיָא קַבֵּל מַלְכוּתָא ('and Darius the Mede received the kingdom'); chapter 6 has 29 verses. In the usual English numbering this verse is 5.31 and 6.2-29 are 6.1-28; the English numbering is stated as the convention of English Bibles and was not checked against a local witness. The note concerns versification, not a difference of reading.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְדָרְיָוֶשׁ מָדָיָא קַבֵּל מַלְכוּתָא (6.1); chapter 6 of 29 verses",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The Masoretic chapter division, with Darius's accession at 6.1 and 29 verses in chapter 6, was confirmed in the local WLC text; the English numbering is stated as convention."
+  },
+  "Dan.6.26a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv דארין (6.26) and זאעין (6.27) unvocalised at Dan 6.26-27, which marks ketiv/qere points; the qere דָּיְרִין ('dwelling') and זָיְעִין ('trembling'), not displayed in the local text, is reported, not checked here. The note gave no qere forms; they are given here as reported, and the reference of זאעין is made precise as 6.27. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "דִּי־דארין (6.26); זאעין (6.27) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "דָּיְרִין; זָיְעִין",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms דארין at 6.26 and זאעין at 6.27 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.6.29a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv פרסיא unvocalised at Dan 6.29, which marks ketiv/qere points; the qere פַּרְסָאָה ('the Persian'), not displayed in the local text, is reported, not checked here. The difference is one of spelling. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כּוֹרֶשׁ פרסיא (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "פַּרְסָאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv פרסיא at 6.29 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.7.4a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv שניה (7.5) and גביה (7.6) unvocalised at Dan 7.5-6, which marks ketiv/qere points; the qere שִׁנַּהּ ('its teeth') and גַּבַּהּ ('its back'), not displayed in the local text, is reported, not checked here. The ketiv forms have a plural-type spelling of the suffix; the references are made precise as 7.5 and 7.6. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֵּין שניה (7.5); עַל־גביה (7.6) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "שִׁנַּהּ; גַּבַּהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms שניה at 7.5 and גביה at 7.6 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.7.7a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms רביעיה and ברגליה (7.7) and ביניהון, אתעקרו and קדמיה (7.8) unvocalised at Dan 7.7-8, which marks ketiv/qere points; the qere רְבִיעָאָה, בְּרַגְלַהּ, בֵּינֵיהֵן, אֶתְעֲקַרָה and קֳדָמַהּ, not displayed in the local text, is reported, not checked here. The note gave no qere forms; they are given here as reported. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "רביעיה … ברגליה (7.7); ביניהון … אתעקרו … קדמיה (7.8) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רְבִיעָאָה; בְּרַגְלַהּ; בֵּינֵיהֵן; אֶתְעֲקַרָה; קֳדָמַהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "All five ketiv forms at 7.7-8 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.7.9a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms אלפים and רבון unvocalised at Dan 7.10, which marks ketiv/qere points; the qere אַלְפִין ('thousands') and רִבְבָן ('myriads'), not displayed in the local text, is reported, not checked here. The ketiv אלפים has the Hebrew plural ending, the qere the Aramaic. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶלֶף אלפים … וְרִבּוֹ רבון (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "אַלְפִין; רִבְבָן",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms אלפים and רבון at 7.10 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.7.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 7.13 the Masoretic Text reads כְּבַר אֱנָשׁ אָתֵה הֲוָה וְעַד־עַתִּיק יוֹמַיָּא מְטָה ('one like a son of man was coming, and he came to the Ancient of Days'). The note's statement that the Old Greek reads ὡς παλαιὸς ἡμερῶν ('as the Ancient of Days') instead of 'to the Ancient of Days' could not be checked: the local copy of Brenton's Septuagint holds no text for Daniel, and the Old Greek is not otherwise available here. The Old Greek reading is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְעַד־עַתִּיק יוֹמַיָּא מְטָה",
+     "checked": true
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic 'to the Ancient of Days' was confirmed, but the claimed Old Greek reading could not be checked here and remains unresolved."
+  },
+  "Dan.7.19a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms כלהון and שניה (7.19) and ונפלו and קדמיה (7.20) unvocalised at Dan 7.19-20, which marks ketiv/qere points; the qere כָּלְּהֵין, שִׁנַּהּ, וּנְפַלָה and קֳדָמַהּ, not displayed in the local text, is reported, not checked here. The note gave no qere forms; they are given here as reported. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כלהון … שניה (7.19); ונפלו … קדמיה (7.20) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "כָּלְּהֵין; שִׁנַּהּ; וּנְפַלָה; קֳדָמַהּ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The four ketiv forms at 7.19-20 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.7.23a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv רביעיא (7.23) and עליא (7.25) unvocalised at Dan 7.23 and 7.25, which marks ketiv/qere points; the qere רְבִיעָאָה ('fourth') and עִלָּאָה ('Most High'), not displayed in the local text, is reported, not checked here. The reference of עליא is made precise as 7.25. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מַלְכוּ רביעיא (7.23); לְצַד עליא (7.25) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "רְבִיעָאָה; עִלָּאָה",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv forms רביעיא at 7.23 and עליא at 7.25 were confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.8.9a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv הרים unvocalised at Dan 8.11, which marks ketiv/qere points; the qere הוּרַם ('was taken away', Hophal), not displayed in the local text, is reported, not checked here. The ketiv can be read as the Hiphil הֵרִים ('he took away'). No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּמִמֶּנּוּ הרים הַתָּמִיד (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "הוּרַם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv הרים at 8.11 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.9.5a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 9.5 the local WLC text prints והרשענו ('and we have acted wickedly') unvocalised between the vocalised חָטָאנוּ וְעָוִינוּ and וּמָרָדְנוּ, which marks a ketiv/qere point. The qere given in the note, וְהִרְשַׁעְנוּ, has the same consonants as the ketiv, so it cannot be the difference that the Masorah records; what the qere actually reads is not displayed in the local text and could not be determined here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "והרשענו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The unvocalised ketiv והרשענו at 9.5 was confirmed, but the note's qere repeats the ketiv's consonants and the actual qere could not be determined from the local text, so the point remains unresolved."
+  },
+  "Dan.9.12a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv דבריו ('his words') unvocalised at Dan 9.12, which marks ketiv/qere points; the qere דְּבָרוֹ ('his word'), not displayed in the local text, is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיָּקֶם אֶת־דבריו (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "דְּבָרוֹ",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv דבריו at 9.12 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.9.18a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv פקחה (lengthened imperative 'open') unvocalised at Dan 9.18, which marks ketiv/qere points; the qere פְּקַח ('open'), not displayed in the local text, is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "פקחה עֵינֶיךָ (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "פְּקַח",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv פקחה at 9.18 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.9.24a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv forms ולחתם חטאות ('and to seal sins') unvocalised at Dan 9.24, which marks ketiv/qere points; the qere וּלְהָתֵם חַטָּאת ('and to complete, or end, sin'), not displayed in the local text, is reported, not checked here. The note's further statement that the Greek versions differ substantially in 9.24-27 is reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ולחתם חטאות (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וּלְהָתֵם חַטָּאת",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv ולחתם חטאות at 9.24 was confirmed in the local WLC text; the qere and the claimed differences of the Greek versions were not available for checking."
+  },
+  "Dan.9.25a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 9.25 the Masoretic Text reads עַד־מָשִׁיחַ נָגִיד שָׁבֻעִים שִׁבְעָה וְשָׁבֻעִים שִׁשִּׁים וּשְׁנַיִם ('until an anointed one, a prince, seven weeks; and sixty-two weeks'). The local WLC text carries vowels but not the cantillation accents, so the claim that the Masoretic accentuation places a major disjunctive after שִׁבְעָה, separating the seven weeks from the sixty-two, could not be checked here; it is reported, not checked here. The claim that the Greek versions differ could not be checked either, because the local copy of Brenton's Septuagint holds no text for Daniel.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שָׁבֻעִים שִׁבְעָה וְשָׁבֻעִים שִׁשִּׁים וּשְׁנַיִם (accents not present in the local text)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic accentuation (cantillation)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Theodotion's Greek Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic wording of 9.25 was confirmed, but neither the accentuation nor the Greek versions are available here, and the note remains unresolved."
+  },
+  "Dan.9.26a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 9.26-27 the Masoretic Text reads יִכָּרֵת מָשִׁיחַ וְאֵין לוֹ ('an anointed one shall be cut off and shall have nothing') and continues with the covenant for one week and the cessation of sacrifice and offering. The statement that the Old Greek and Theodotion differ substantially in these verses could not be checked: the local copy of Brenton's Septuagint holds no text for Daniel, and neither Greek version is otherwise available here. The Greek form is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יִכָּרֵת מָשִׁיחַ וְאֵין לוֹ … (9.26-27)",
+     "checked": true
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Theodotion's Greek Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic wording of 9.26-27 was confirmed, but the claim concerns the Greek versions, which are not available here, and remains unresolved."
+  },
+  "Dan.11.10a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints four forms unvocalised in Dan 11.10-12, marking ketiv/qere points: ובנו at the opening of 11.10 ('and his son'), ויתגרו ('and they shall wage war') and מעזה ('his', or 'its, fortress') later in 11.10, and ירום ('he shall be lifted up') in 11.12. The qere forms given in the note, וּבָנָיו ('and his sons'), וְיִתְגָּרֶה ('and he shall wage war'), מָעֻזּוֹ ('his fortress') and וְרָם ('and shall be lifted up'), are not displayed in the local text and are reported, not checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "ובנו … ויתגרו עַד־מעזה (11.10); ירום (11.12) (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וּבָנָיו; וְיִתְגָּרֶה; מָעֻזּוֹ; וְרָם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "All four ketiv forms at 11.10 and 11.12 were confirmed in the local WLC text; the qere forms and the Greek were not available for checking."
+  },
+  "Dan.11.17a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv וישב ('and he shall turn') unvocalised at Dan 11.18, which marks ketiv/qere points; the qere וְיָשֵׂם ('and he shall set [his face]'), not displayed in the local text, is reported, not checked here. The same phrase is vocalised וְיָשֵׂם פָּנָיו at 11.17 and וְיָשֵׁב פָּנָיו at 11.19. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וישב פָּנָיו לְאִיִּים (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "וְיָשֵׂם",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv וישב at 11.18 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.11.28a": {
+   "status": "unresolved, stated openly",
+   "divergence": "At Dan 11.30 the Masoretic Text reads וּבָאוּ בוֹ צִיִּים כִּתִּים ('ships of Kittim shall come against him'). The statement that the Old Greek renders כִּתִּים as Ῥωμαῖοι ('Romans') could not be checked: the local copy of Brenton's Septuagint holds no text for Daniel, and the Old Greek is not otherwise available here. The Old Greek reading is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "צִיִּים כִּתִּים",
+     "checked": true
+    },
+    {
+     "witness": "Old Greek of Daniel",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic כִּתִּים at 11.30 was confirmed, but the claimed Old Greek rendering could not be checked here and remains unresolved."
+  },
+  "Dan.11.36a": {
+   "status": "verified with sources",
+   "divergence": "The local WLC text prints the ketiv הכיר unvocalised at Dan 11.39, which marks ketiv/qere points; the qere יַכִּיר ('he shall acknowledge'), not displayed in the local text, is reported, not checked here. The ketiv can be read as the perfect הִכִּיר ('he acknowledged'). No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲשֶׁר הכיר (ketiv, unvocalised)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic qere (marginal reading; not displayed in the local WLC text)",
+     "reading": "יַכִּיר",
+     "checked": false
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The ketiv הכיר at 11.39 was confirmed in the local WLC text; the qere and the Greek were not available for checking."
+  },
+  "Dan.12.13a": {
+   "status": "verified with sources",
+   "divergence": "At Dan 12.13 the Masoretic Text reads לְקֵץ הַיָּמִין ('at the end of the days'), fully vocalised and not marked as a ketiv/qere point, with the Aramaic-type plural ending ־ִין in place of Hebrew ־ִים. The alternative understanding 'the right hand' (Hebrew יָמִין) is an interpretation of the same consonants reported in the literature, not a variant reading of a witness checked here. No Greek witness to Daniel could be compared, because the local copy of Brenton's Septuagint holds no text for Daniel (every DAN key is empty).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְקֵץ הַיָּמִין",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text): Daniel not present in the local file",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The vocalised form הַיָּמִין at 12.13 was confirmed in the local WLC text, without a ketiv/qere mark, and the reading 'right hand' is stated as interpretation."
+  }
+ }
+}

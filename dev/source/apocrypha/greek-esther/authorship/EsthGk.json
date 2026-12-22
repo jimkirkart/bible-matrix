@@ -1,0 +1,825 @@
+{
+ "book": "EsthGk",
+ "name": "Esther (Greek, with Additions A-F)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "EsthGk Addition F 11 (colophon; NRSV 11:1; project EsthGk 10.11, English carried at 10.3a)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+11%3A1&version=NRSVUE",
+   "states": "'In the fourth year of the reign of Ptolemy and Cleopatra, Dositheus, who said that he was a priest and a Levite, and Ptolemy his son, brought in the published letter of Purim, which they said existed, and which Lysimachus the son of Ptolemy, who was in Jerusalem, had interpreted.' (project English text)",
+   "bearing": "Direct statement of translation (by Lysimachus, in Jerusalem) and of delivery to a destination (by implication Egypt, since dated by a Ptolemaic reign); the 'letter of Purim' is generally taken to be the Greek book. Gives no date by era; which Ptolemy and Cleopatra is not stated."
+  },
+  {
+   "ref": "EsthGk Addition A (NRSV 11:2-12:6; project EsthGk 0.1-0.17)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+11%3A2&version=NRSVUE",
+   "states": "Dated 'in the second year of the reign of Artaxerxes the great king, on the first day of Nisan': Mordecai's dream; Mordecai a captive of Nebuchadnezzar's deportation with Jechoniah; 'the king wrote these things for a memorial; also Mordecai wrote concerning these matters.'",
+   "bearing": "Names the king Artaxerxes (Hebrew text: Ahasuerus) and records writing by the king and by Mordecai within the story."
+  },
+  {
+   "ref": "EsthGk Addition F 1-10 (NRSV 10:4-13)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+10%3A4&version=NRSVUE",
+   "states": "Mordecai interprets his dream: 'These things have been done of God'; Purim to be kept on the 14th and 15th of Adar 'throughout the generations forever among his people Israel'.",
+   "bearing": "Purpose statement within the book: commemoration of Purim and acknowledgment of God's act."
+  },
+  {
+   "ref": "EsthGk Additions B and E (NRSV 13:1-7; 16:1-24)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+13%3A1&version=NRSVUE",
+   "states": "Texts of the king's two edicts (against the Jews; then in their favour).",
+   "bearing": "Presented as royal documents; scholarship regards them as composed in Greek (see scholarship)."
+  },
+  {
+   "ref": "EsthGk Additions C and D (NRSV 13:8-15:16)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+13%3A8&version=NRSVUE",
+   "states": "Prayers of Mordecai and Esther; Esther's audience with the king, where God changes the king's spirit.",
+   "bearing": "Adds explicit address to God, absent from the Hebrew Esther."
+  },
+  {
+   "ref": "Esth 9:20, 9:29-32 (Hebrew text)",
+   "link": "https://www.biblegateway.com/passage/?search=Esther+9%3A20&version=NASB",
+   "states": "Mordecai recorded these events and sent letters to all the Jews; Esther with Mordecai wrote with full authority to confirm Purim, and it was written in the book.",
+   "bearing": "The base text's own testimony to writing by Mordecai and Esther, carried over into the Greek."
+  },
+  {
+   "ref": "EsthGk 9:20 (Greek; project EsthGk 9.20)",
+   "link": "https://www.biblegateway.com/passage/?search=Greek+Esther+9%3A20&version=NRSVUE",
+   "states": "'And Mordecai wrote these things in a book (εἰς βιβλίον), and sent them to the Jews, as many as were in the kingdom of Artaxerxes, both them that were near and them that were afar off' (project text).",
+   "bearing": "The Greek specifies a book; it does not say the present book is that book."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No other canonical book cites Esther (Hebrew or Greek) by name or refers to its additions.",
+   "bearing": "No canonical testimony to the authorship or date of the Greek book."
+  },
+  {
+   "ref": "2 Macc 15:36",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+15%3A36&version=NRSVUE",
+   "states": "The day of Nicanor's defeat is fixed as the 13th of Adar, 'the day before Mordecai's day'.",
+   "bearing": "Earliest canonical reference to a festival associated with Mordecai; attests knowledge of Purim (by another name), not of the Greek additions."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether Esther falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 11.184-296 (Esther narrative)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Josephus' retelling names the king 'Asueros, whom the Greeks call Artaxerxes'. G. J. Goldberg's concordance (opened) identifies material corresponding to Greek Additions C (the prayers of Mordecai and Esther, which 'appear only in the Greek version'), D (Esther's audience) and E (the king's letter). Correspondence with Addition B was not confirmed on the opened page.",
+   "direct_or_inference": "Direct (Josephus' wording, as extracted on the concordance page); the identification of the Additions is Goldberg's comparison",
+   "link": "https://josephus.org/Esther.htm",
+   "verified": "fetched",
+   "note": "Opened 2026-12-11 in the verification pass. The Antiquities passages themselves (Lexundria) were not opened; Addition B remains to be checked."
+  },
+  {
+   "witness": "1 Clement 55:6",
+   "tier": 4,
+   "date": "c. AD 96 (traditional; date debated)",
+   "states": "Esther 'besought the all-seeing Master of the Ages, and he saw the meekness of her soul' and delivered the people.",
+   "direct_or_inference": "Direct as to citation; that it reflects Esther's prayer in Addition C (not in the Hebrew) is Inference",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 3",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "'Neither the prayer of Mardochaios nor that of Esther, both fitted to edify the reader, is found in the Hebrew', nor are the letters; Origen defends church use of the Greek form.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170, quoted c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Esther is not named.",
+   "direct_or_inference": "Direct as to the list; Esther is absent",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "'The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' Bears on the Hebrew base text; the Greek additions are not in view.",
+   "direct_or_inference": "Direct as to the Hebrew book; Inference as to the Greek",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched (wording as fetched for the project's Esther record; not reopened in this pass)"
+  },
+  {
+   "witness": "Jerome, notes on the additions to Esther (appended to his Latin translation of Esther from the Hebrew); not the Preface to Esther",
+   "tier": 5,
+   "date": "c. AD 400 (post-AD 300 reception)",
+   "states": "Reported by the auditor to mark the Greek additions as not in the Hebrew and to relegate them. Not verified in this pass; wording and link not established.",
+   "direct_or_inference": "Not established",
+   "link": "https://tertullian.org/fathers/jerome_preface_esther_notes.htm",
+   "verified": "fetched; Kevin P. Edgecomb's 2006 English translation of Jerome's notes on the additions to Esther",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The colophon's 'fourth year of Ptolemy and Cleopatra' is best taken as 78/77 BC (Ptolemy XII); the alternatives are 114/113 BC (Ptolemy IX Soter II and Cleopatra III) and 49/48 BC (Ptolemy XIII and Cleopatra VII).",
+   "holders": "E. J. Bickerman, 'The Colophon of the Greek Book of Esther' (JBL 63, 1944)",
+   "basis": "Ptolemaic regnal formulae naming a Ptolemy jointly with a Cleopatra.",
+   "tier": 6,
+   "link": "https://bigenc.ru/b/the-colophon-of-the-greek-book-of-esther-e18856",
+   "verified": "fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page"
+  },
+  {
+   "position": "Additions B and E (the edicts) were composed in Greek; A, C, D and F may derive from Semitic originals. Two Greek forms exist: the Septuagint (B-text) and the 'Alpha-text' (AT).",
+   "holders": "C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); deSilva, Introducing the Apocrypha",
+   "basis": "Style of the edicts (rhetorical Koine); Hebraisms in the other additions; comparison of the Greek forms.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "Older survey of the Greek Esther and its additions, their relation to Josephus and to Jewish tradition.",
+   "holders": "Jewish Encyclopedia (1906), 'Esther, Apocryphal Book of'",
+   "basis": "Comparison of the Greek, Josephus and rabbinic midrash.",
+   "tier": 6,
+   "link": "https://www.jewishencyclopedia.com/articles/5873-esther-apocryphal-book-of.html",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "The Greek names the king Artaxerxes (Addition A; throughout) where the Hebrew has Ahasuerus (usually identified with Xerxes I). Josephus also names Artaxerxes [prior knowledge]. Recorded without identification.",
+  "Addition A says Mordecai was deported with Jechoniah (597 BC) yet serves in the second year of Artaxerxes; the same tension is present in Hebrew Esth 2:5-6 depending on the antecedent of 'who'.",
+  "Origen (Letter to Africanus 3) states that the prayers and letters are not in the Hebrew; the colophon claims the letter of Purim was 'interpreted' (translated) by Lysimachus in Jerusalem. Whether the colophon covers the additions is not stated.",
+  "Melito's list (c. 170) omits Esther [prior knowledge, unverified]; Athanasius (367) places Esther among books to be read, outside his twenty-two; Carthage (397) lists Esther as canonical. Three different receptions, recorded as such.",
+  "The colophon reports the claims of Dositheus ('which they said existed', 'who said that he was a priest') with reserve; the text itself signals that the claims are the bearers', not the colophon-writer's."
+ ],
+ "author": {
+  "summary": "Translator named: Lysimachus son of Ptolemy, of Jerusalem (colophon, F 11). Authors of the additions not named.",
+  "detail": "The colophon states that Lysimachus son of Ptolemy, in Jerusalem, translated the 'letter of Purim', and that Dositheus, who said he was a priest and Levite, with his son Ptolemy, brought it in. Within the story Mordecai and the king write records (Addition A; Esth 9:20), and Mordecai and Esther write the Purim letters (Esth 9:29-32); the book does not say they wrote the book. The writers of Additions A-F are not named in any source consulted. Scholarship holds that the additions are of more than one origin (B and E composed in Greek; prior knowledge)."
+ },
+ "composition_date": {
+  "summary": "Translation delivered in 'the fourth year of Ptolemy and Cleopatra': 114/113, 78/77 or 49/48 BC (scholarly identifications). Additions: not independently dated.",
+  "detail": "The colophon dates the delivery, not the writing, by a joint reign of a Ptolemy and a Cleopatra, without an era. Scholarship identifies three possible fourth years: 114/113 BC, 78/77 BC (Bickerman's preference) and 49/48 BC (prior knowledge, to be verified). The translation precedes the delivery by an unstated interval. If Josephus' paraphrase includes Additions B-E (to be verified), they existed by c. AD 93-94."
+ },
+ "original_audience": {
+  "summary": "Direct: brought to Egypt by Dositheus and Ptolemy (colophon, by the Ptolemaic dating). Within the story: 'all the Jews' of the Persian empire (Esth 9:20, 30).",
+  "detail": "The colophon dates its delivery by a Ptolemaic reign and records that the letter was 'brought in', which implies its arrival in Ptolemaic territory (Egypt); the recipients are therefore Greek-speaking Jews there (direct as to delivery; the identity of the recipient community is inference). Within the narrative, Mordecai's and Esther's letters go to all the Jews in the king's provinces (Esth 9:20, 30), and Addition F calls Israel to keep the days 'throughout the generations'.",
+  "basis": "direct (colophon, Addition F 11) for delivery; inference for the recipient community"
+ },
+ "purpose_then": {
+  "summary": "To establish and authenticate Purim ('the letter of Purim', F 11) and to show that 'these things have been done of God' (F 1).",
+  "detail": "The colophon calls the document 'the letter of Purim' and stresses its authenticity ('which they said existed'), indicating that it was carried to Egypt to support observance of Purim. Addition F interprets the whole as God's deliverance and fixes the 14th and 15th of Adar for all generations. The prayers (C) and Esther's audience (D) make God's agency explicit."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; the Greek Esther is not cited by any canonical book.",
+  "detail": "No canonical text cites Esther in either form. 2 Macc 15:36 refers to 'Mordecai's day', attesting the festival rather than the book. Reception places the Greek Esther variously: omitted by Melito (to be verified), read but outside the canon in Athanasius, canonical at Carthage (397), and in Origen's defence of the church's Greek text against the Hebrew."
+ },
+ "certainty": [
+  {
+   "claim": "The Greek book was translated by Lysimachus son of Ptolemy in Jerusalem, per its colophon.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct (as the colophon's claim)",
+   "confidence": "High"
+  },
+  {
+   "claim": "Delivered to Egypt in 114/113, 78/77 or 49/48 BC.",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Direct for 'fourth year of Ptolemy and Cleopatra'; Inference for the year",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Additions B and E composed originally in Greek.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Authors of the additions.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "Josephus used a Greek Esther with additions.",
+   "tiers": "first-century writers",
+   "direct_or_inference": "Inference (unverified in Pass 1)",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify Bickerman's identification and the three possible dates against the 1944 article.",
+  "Verify, from the Greek of Antiquities 11, which additions Josephus paraphrases.",
+  "Determine whether the colophon refers to the whole Greek book (with additions) or a shorter form, and whether it applies to the Alpha-text.",
+  "Verify the Bible Gateway NRSVUE chapter numbering for the additions (the links use NRSV numbering; NRSVUE may use lettered chapters).",
+  "Identity of the king (Xerxes I or an Artaxerxes) for the 'then' lane remains open.",
+  "Locate and verify Jerome's preface to Esther and his treatment of the Greek additions (reported by the auditor)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -484,
+   "to": -453,
+   "basis": "The text names Artaxerxes' second year (Addition A) through the 13th/14th of Adar of his twelfth year (Esth 3:7; 9:1). The king's identity is not fixed; both common identifications are recorded.",
+   "positions": [
+    {
+     "label": "if the king is Xerxes I (Hebrew Ahasuerus): 2nd to 12th year",
+     "from": -484,
+     "to": -474,
+     "tiers": "scripture (identification and years, modern critical scholarship)"
+    },
+    {
+     "label": "if the king is Artaxerxes I (Greek naming): 2nd to 12th year",
+     "from": -463,
+     "to": -453,
+     "tiers": "scripture (identification and years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": -48,
+   "basis": "Composition of the additions and of the translation is not dated; the latest possible date is the year of delivery named by the colophon (fourth year of Ptolemy and Cleopatra), whose identification has three scholarly options. The Hebrew base text is earlier still. Lower bound open. The delivery years themselves stand in the read lane.",
+   "positions": [
+    {
+     "label": "translation and additions completed before delivery, if delivery was in 114/113 BC (Ptolemy IX and Cleopatra III); no lower bound stated",
+     "from": null,
+     "to": -113,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "translation and additions completed before delivery, if delivery was in 78/77 BC (Ptolemy XII and Cleopatra V; Bickerman); no lower bound stated",
+     "from": null,
+     "to": -77,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "translation and additions completed before delivery, if delivery was in 49/48 BC (Ptolemy XIII and Cleopatra VII); no lower bound stated",
+     "from": null,
+     "to": -48,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -114,
+   "to": -48,
+   "basis": "First reception named by the colophon: delivery in the fourth year of Ptolemy and Cleopatra.",
+   "positions": [
+    {
+     "label": "delivery to Egypt, if 114/113 BC",
+     "from": -114,
+     "to": -113,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "delivery to Egypt, if 78/77 BC",
+     "from": -78,
+     "to": -77,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "delivery to Egypt, if 49/48 BC",
+     "from": -49,
+     "to": -48,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Translator named: Lysimachus son of Ptolemy, of Jerusalem (colophon F 11); authors of Additions A-F not named",
+  "certainty": "Translator stated; delivery dated by colophon (3 options); composition and additions' authors undated, unknown",
+  "basis": "Colophon F 11: delivery in the fourth year of Ptolemy and Cleopatra (114/113, 78/77 or 49/48 BC), a latest date for translation and additions; Origen to Africanus 3 (prayers and letters not in Hebrew); 1 Clement 55 (Esther's prayer); Josephus Ant. 11 (unverified); Melito omits Esther; Baba Bathra 15a (Hebrew); Athanasius FL 39 (to be read); Carthage 397.",
+  "audience": "Greek-speaking Jews in Ptolemaic Egypt, to whom the 'letter of Purim' was brought (colophon); in the story, all the Jews of the empire",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Esther falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.184-296 (Esther narrative) (c. AD 93-94). Source type: first-century writers. Josephus' retelling names the king 'Asueros, whom the Greeks call Artaxerxes'. G. J. Goldberg's concordance (opened) identifies material corresponding to Greek Additions C (the prayers of Mordecai and Esther, which 'appear only in the Greek version'), D … Evidence: Direct (Josephus' wording, as extracted on the concordance page); the identification of the Additions is Goldberg's comparison.",
+    "link": "https://josephus.org/Esther.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "1 Clement 55:6 (c. AD 96 (traditional; date debated)). Source type: early Christian writers to c. AD 300. Esther 'besought the all-seeing Master of the Ages, and he saw the meekness of her soul' and delivered the people. Evidence: Direct as to citation; that it reflects Esther's prayer in Addition C (not in the Hebrew) is Inference.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 3 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Neither the prayer of Mardochaios nor that of Esther, both fitted to edify the reader, is found in the Hebrew', nor are the letters; Origen defends church use of the Greek form. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; Esther is absent.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' Bears on the Hebrew base text; the Greek additions are not in view. Evidence: Direct as to the Hebrew book; Inference as to the Greek.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched (wording as fetched for the project's Esther record; not reopened in this pass)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, notes on the additions to Esther (appended to his Latin translation of Esther from the Hebrew); not the Preface to Esther (c. AD 400 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to mark the Greek additions as not in the Hebrew and to relegate them. Not verified in this pass; wording and link not established. Evidence: Not established.",
+    "link": "https://tertullian.org/fathers/jerome_preface_esther_notes.htm",
+    "verified": "fetched; Kevin P. Edgecomb's 2006 English translation of Jerome's notes on the additions to Esther"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: The colophon's 'fourth year of Ptolemy and Cleopatra' is best taken as 78/77 BC (Ptolemy XII); the alternatives are 114/113 BC (Ptolemy IX Soter II and Cleopatra III) and 49/48 BC (Ptolemy XIII and … Held by: E. J. Bickerman, 'The Colophon of the Greek Book of Esther' (JBL 63, 1944). Basis: Ptolemaic regnal formulae naming a Ptolemy jointly with a Cleopatra.",
+    "link": "https://bigenc.ru/b/the-colophon-of-the-greek-book-of-esther-e18856",
+    "verified": "fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Additions B and E (the edicts) were composed in Greek; A, C, D and F may derive from Semitic originals. Two Greek forms exist: the Septuagint (B-text) and the 'Alpha-text' (AT). Held by: C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); deSilva, Introducing the Apocrypha. Basis: Style of the edicts (rhetorical Koine); Hebraisms in the other additions; comparison of the Greek forms.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Older survey of the Greek Esther and its additions, their relation to Josephus and to Jewish tradition. Held by: Jewish Encyclopedia (1906), 'Esther, Apocryphal Book of'. Basis: Comparison of the Greek, Josephus and rabbinic midrash.",
+    "link": "https://www.jewishencyclopedia.com/articles/5873-esther-apocryphal-book-of.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The Greek book was translated by Lysimachus son of Ptolemy in Jerusalem, per its colophon.: confidence High; Direct (as the colophon's claim); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Delivered to Egypt in 114/113, 78/77 or 49/48 BC.: confidence Moderate; Direct for 'fourth year of Ptolemy and Cleopatra'; Inference for the year; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Additions B and E composed originally in Greek.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Authors of the additions.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Josephus used a Greek Esther with additions.: confidence Low; Inference (unverified in Pass 1); supported by first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of events: The text names Artaxerxes' second year (Addition A) through the 13th/14th of Adar of his twelfth year (Esth 3:7; 9:1). The king's identity is not fixed; both common identifications are recorded. Positions: if the king is Xerxes I (Hebrew Ahasuerus): 2nd to 12th year (484–474 BC; scripture (identification and years, modern critical scholarship)); if the king is Artaxerxes I (Greek naming): 2nd to 12th year (463–453 BC; scripture (identification and years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of composition: Composition of the additions and of the translation is not dated; the latest possible date is the year of delivery named by the colophon (fourth year of Ptolemy and Cleopatra), whose identification has three scholarly options. The Hebrew base text is earlier still. Lower bound open. The delivery years themselves stand in the read lane. Positions: translation and additions completed before delivery, if delivery was in 114/113 BC (Ptolemy IX and Cleopatra III); no lower bound stated (by 113 BC (earlier limit not established); scripture, modern critical scholarship); translation and additions completed before delivery, if delivery was in 78/77 BC (Ptolemy XII and Cleopatra V; Bickerman); no lower bound stated (by 77 BC (earlier limit not established); scripture, modern critical scholarship); translation and additions completed before delivery, if delivery was in 49/48 BC (Ptolemy XIII and Cleopatra VII); no lower bound stated (by 48 BC (earlier limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of first reception: First reception named by the colophon: delivery in the fourth year of Ptolemy and Cleopatra. Positions: delivery to Egypt, if 114/113 BC (114–113 BC; scripture, modern critical scholarship); delivery to Egypt, if 78/77 BC (78–77 BC; scripture, modern critical scholarship); delivery to Egypt, if 49/48 BC (49–48 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (colophon, Addition F 11) for delivery; inference for the recipient community",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 484–453 BC. Written: by 48 BC (earlier limit not established). First received: 114–48 BC."
+ },
+ "sources": [
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 11.184-296 (Esther narrative)",
+   "link": "https://josephus.org/Esther.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "1 Clement 55:6",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, Letter to Africanus 3",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis' list (Eusebius, EH 4.26.13-14)",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "search"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "E. J. Bickerman, 'The Colophon of the Greek Book of Esther' (JBL 63, 1944)",
+   "link": "https://bigenc.ru/b/the-colophon-of-the-greek-book-of-esther-e18856",
+   "verified": "fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page"
+  },
+  {
+   "title": "C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Jewish Encyclopedia (1906), 'Esther, Apocryphal Book of'",
+   "link": "https://www.jewishencyclopedia.com/articles/5873-esther-apocryphal-book-of.html",
+   "verified": "search; found by search, not opened"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched (wording as fetched for the project's Esther record; not reopened in this pass)"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major); corpus-wide dating rule 3a",
+   "field": "timeline.written",
+   "change": "Each written position recast as a latest-possible date (from null, to the delivery year); lane from set to null.",
+   "reason": "The colophon dates delivery, not composition; using delivery years as the lower bound narrowed the range by presumption."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "internal_testimony[0].ref; internal_testimony[1].ref",
+   "change": "Project keys corrected (colophon 10.11 with English at 10.3a; Addition A 0.1-0.17).",
+   "reason": "The former project references did not match the project text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "internal_testimony",
+   "change": "Added the Greek of EsthGk 9:20 (Mordecai wrote these things in a book).",
+   "reason": "The Greek book's own testimony to writing was not recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "witnesses",
+   "change": "Added Baba Bathra 15a (Men of the Great Assembly wrote the Scroll of Esther) and, unverified, Jerome's preface to Esther.",
+   "reason": "Both bear on the Greek book's reception and its relation to the Hebrew."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor)",
+   "field": "witnesses[1].note",
+   "change": "Recorded the Pass 2 check of Antiquities 11 at the project-verified host.",
+   "reason": "The entry rests on a concordance page and prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "analyst verification in this pass",
+   "field": "witnesses[4]",
+   "change": "Melito's list opened (NPNF, EH 4.26): Esther is not named; entry changed from Inference to Direct and the unresolved item removed.",
+   "reason": "The list was fetched in this pass."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (12 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[0]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[1]",
+   "change": "verified 'search' -> 'fetched'; direct_or_inference, note, states corrected from the opened page",
+   "reason": "Opened (G. J. Goldberg, 'Esther: Her Point of View', Thematic Concordance to the Works of Josephus; extracts of Ant. 11.6 after Whiston). Josephus: 'his son Asueros, whom the Greeks call Artaxerxes'. Goldberg's commentary: the prayers of Mordecai and Esther 'appear only in the Greek version (Addition C)'; the audience follows 'extremely closely to Addition D'; the king's letter 'occurs in Addition E'. Addition B was not confirmed on the opened page. Statement corrected; the correspondences are Goldberg's identification (modern commentary on the Josephus text)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (G. J. Goldberg, 'Esther: Her Point of View', Thematic Concordance to the Works of Josephus; extracts of Ant. 11.6 after Whiston). Josephus: 'his son Asueros, whom the Greeks call Artaxerxes'. Goldberg's commentary: the prayers of Mordecai and Esther 'appear only in the Greek version (Addition C)'; the audience follows 'extremely closely to Addition D'; the king's letter 'occurs in Addition E'. Addition B was not confirmed on the opened page. Statement corrected; the correspondences are Goldberg's identification (modern commentary on the Josephus text)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1].verified",
+   "change": "'search; record found by search; positions as attributed are prior knowledge' -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[8].verified",
+   "change": "'search; record found by search; positions as attributed are prior knowledge' -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; the three options and Bickerman's preference are the analyst's prior knowledge\" -> \"fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page\"",
+   "reason": "Opened (bibliographic record of E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4 (1944) 339-362). The page does not discuss the regnal year or the alternative dates; the position attributed remains the analyst's prior knowledge, as the record already states."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7].verified",
+   "change": "\"search; record found by search; the three options and Bickerman's preference are the analyst's prior knowledge\" -> \"fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page\"",
+   "reason": "Opened (bibliographic record of E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4 (1944) 339-362). The page does not discuss the regnal year or the alternative dates; the position attributed remains the analyst's prior knowledge, as the record already states."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search; found by search, not opened\" -> \"fetched\"",
+   "reason": "The 1906 article by E. G. Hirsch and C. Siegfried surveys each Greek addition, notes 'Neither dream nor interpretation is found in Josephus', and dates the additions probably to the Maccabean period."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].link",
+   "change": "null -> \"https://tertullian.org/fathers/jerome_preface_esther_notes.htm\"",
+   "reason": "Jerome's notes mark the Greek additions as absent from the Hebrew and relegate them to the end of his Latin Esther."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"fetched; Kevin P. Edgecomb's 2006 English translation of Jerome's notes on the additions to Esther\"",
+   "reason": "Jerome's notes mark the Greek additions as absent from the Hebrew and relegate them to the end of his Latin Esther."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].witness",
+   "change": "\"Jerome, Preface to Esther\" -> \"Jerome, notes on the additions to Esther (appended to his Latin translation of Esther from the Hebrew); not the Preface to Esther\"",
+   "reason": "The Preface (https://tertullian.org/fathers/jerome_preface_esther.htm, also fetched) does not mention the additions; the notes say, e.g., that a passage is 'found neither in the Hebrew nor among any other translations', and that Jerome moved the additions to the end of the book, marking material with 'an obelus, that is, a spit'."
+  }
+ ],
+ "display": {
+  "author": "Translator named: Lysimachus son of Ptolemy, of Jerusalem (colophon, F 11). Authors of the additions not named.",
+  "audience": "Direct: brought to Egypt by Dositheus and Ptolemy (colophon, by the Ptolemaic dating). Within the story: 'all the Jews' of the Persian empire (Esth 9:20, 30).",
+  "purpose": "To establish and authenticate Purim ('the letter of Purim', F 11) and to show that 'these things have been done of God' (F 1).",
+  "function": "The canon gives no explicit indication; the Greek Esther is not cited by any canonical book.",
+  "dates": "Events: 484–453 BC. Written: by 48 BC (earlier limit not established). First received: 114–48 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Esther falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Antiquities 11.184-296 (Esther narrative) (c. AD 93-94). Source type: first-century writers. Josephus' retelling names the king 'Asueros, whom the Greeks call Artaxerxes'. G. J. Goldberg's concordance (opened) identifies material corresponding to Greek Additions C (the prayers of Mordecai and Esther, which 'appear only in the Greek version'), D … Evidence: Direct (Josephus' wording, as extracted on the concordance page); the identification of the Additions is Goldberg's comparison.",
+    "link": "https://josephus.org/Esther.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "1 Clement 55:6 (c. AD 96 (traditional; date debated)). Source type: early Christian writers to c. AD 300. Esther 'besought the all-seeing Master of the Ages, and he saw the meekness of her soul' and delivered the people. Evidence: Direct as to citation; that it reflects Esther's prayer in Addition C (not in the Hebrew) is Inference.",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1271/tlg001/perseus-eng1/55.4-56.1",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 3 (c. AD 240). Source type: early Christian writers to c. AD 300. 'Neither the prayer of Mardochaios nor that of Esther, both fitted to edify the reader, is found in the Hebrew', nor are the letters; Origen defends church use of the Greek form. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170, quoted c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; Esther is absent.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Men of the Great Assembly wrote (Mnemonic KNDG) Ezekiel, the Twelve Minor Prophets, Daniel and the Scroll of Esther.' Bears on the Hebrew base text; the Greek additions are not in view. Evidence: Direct as to the Hebrew book; Inference as to the Greek.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched (wording as fetched for the project's Esther record; not reopened in this pass)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, notes on the additions to Esther (appended to his Latin translation of Esther from the Hebrew); not the Preface to Esther (c. AD 400 (post-AD 300 reception)). Source type: early versions and Jewish tradition. Reported by the auditor to mark the Greek additions as not in the Hebrew and to relegate them. Not verified in this pass; wording and link not established. Evidence: Not established.",
+    "link": "https://tertullian.org/fathers/jerome_preface_esther_notes.htm",
+    "verified": "fetched; Kevin P. Edgecomb's 2006 English translation of Jerome's notes on the additions to Esther"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: The colophon's 'fourth year of Ptolemy and Cleopatra' is best taken as 78/77 BC (Ptolemy XII); the alternatives are 114/113 BC (Ptolemy IX Soter II and Cleopatra III) and 49/48 BC (Ptolemy XIII and … Held by: E. J. Bickerman, 'The Colophon of the Greek Book of Esther' (JBL 63, 1944). Basis: Ptolemaic regnal formulae naming a Ptolemy jointly with a Cleopatra.",
+    "link": "https://bigenc.ru/b/the-colophon-of-the-greek-book-of-esther-e18856",
+    "verified": "fetched; bibliographic record only (E. J. Bickerman, 'The Colophon of the Greek Book of Esther', JBL 63.4, 1944, 339-362): the three options and Bickerman's preference are not stated on the page"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Additions B and E (the edicts) were composed in Greek; A, C, D and F may derive from Semitic originals. Two Greek forms exist: the Septuagint (B-text) and the 'Alpha-text' (AT). Held by: C. A. Moore, Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44, 1977); deSilva, Introducing the Apocrypha. Basis: Style of the edicts (rhetorical Koine); Hebraisms in the other additions; comparison of the Greek forms.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Older survey of the Greek Esther and its additions, their relation to Josephus and to Jewish tradition. Held by: Jewish Encyclopedia (1906), 'Esther, Apocryphal Book of'. Basis: Comparison of the Greek, Josephus and rabbinic midrash.",
+    "link": "https://www.jewishencyclopedia.com/articles/5873-esther-apocryphal-book-of.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "The Greek book was translated by Lysimachus son of Ptolemy in Jerusalem, per its colophon.: confidence High; Direct (as the colophon's claim); supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Delivered to Egypt in 114/113, 78/77 or 49/48 BC.: confidence Moderate; Direct for 'fourth year of Ptolemy and Cleopatra'; Inference for the year; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Additions B and E composed originally in Greek.: confidence Moderate; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Authors of the additions.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Josephus used a Greek Esther with additions.: confidence Low; Inference (unverified in Pass 1); supported by first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of events: The text names Artaxerxes' second year (Addition A) through the 13th/14th of Adar of his twelfth year (Esth 3:7; 9:1). The king's identity is not fixed; both common identifications are recorded. Positions: if the king is Xerxes I (Hebrew Ahasuerus): 2nd to 12th year (484–474 BC; scripture (identification and years, modern critical scholarship)); if the king is Artaxerxes I (Greek naming): 2nd to 12th year (463–453 BC; scripture (identification and years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of composition: Composition of the additions and of the translation is not dated; the latest possible date is the year of delivery named by the colophon (fourth year of Ptolemy and Cleopatra), whose identification has three scholarly options. The Hebrew base text is earlier still. Lower bound open. The delivery years themselves stand in the read lane. Positions: translation and additions completed before delivery, if delivery was in 114/113 BC (Ptolemy IX and Cleopatra III); no lower bound stated (by 113 BC (earlier limit not established); scripture, modern critical scholarship); translation and additions completed before delivery, if delivery was in 78/77 BC (Ptolemy XII and Cleopatra V; Bickerman); no lower bound stated (by 77 BC (earlier limit not established); scripture, modern critical scholarship); translation and additions completed before delivery, if delivery was in 49/48 BC (Ptolemy XIII and Cleopatra VII); no lower bound stated (by 48 BC (earlier limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of first reception: First reception named by the colophon: delivery in the fourth year of Ptolemy and Cleopatra. Positions: delivery to Egypt, if 114/113 BC (114–113 BC; scripture, modern critical scholarship); delivery to Egypt, if 78/77 BC (78–77 BC; scripture, modern critical scholarship); delivery to Egypt, if 49/48 BC (49–48 BC; scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (colophon, Addition F 11) for delivery; inference for the recipient community",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

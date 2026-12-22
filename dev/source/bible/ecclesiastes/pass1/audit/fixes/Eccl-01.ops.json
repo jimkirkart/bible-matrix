@@ -1,0 +1,150 @@
+{
+ "unit": "Eccl-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Eccl.2.4a",
+   "field": "claim",
+   "value": "Qohelet lists his works: houses, vineyards, gardens, orchards, pools, servants, herds and flocks more than all before him in Jerusalem, silver and gold, royal treasure, singers, the delights of humankind, and שִׁדָּה וְשִׁדּוֹת (a hapax of uncertain sense).",
+   "reason": "The claim rendered the hapax שִׁדָּה וְשִׁדּוֹת confidently as 'many concubines', although the entry's own flag calls it uncertain."
+  },
+  {
+   "op": "renote",
+   "id": "Eccl.3.12a",
+   "ref": "Eccl.2.24",
+   "note": "שֶׁיֹּאכַל וְשָׁתָה ... טוֹב בַּעֲמָלוֹ (2.24); 3.13 שֶׁיֹּאכַל וְשָׁתָה וְרָאָה טוֹב בְּכָל־עֲמָלוֹ",
+   "reason": "The note cited אֹכֵל, which stands in neither verse; both verses have שֶׁיֹּאכַל וְשָׁתָה."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.4.7a",
+   "field": "claim",
+   "value": "Qohelet describes a solitary man without son or brother whose toil has no end and whose eye is not satisfied with riches, and records the question 'For whom am I toiling and depriving myself of good?', calling this vapour and an evil business.",
+   "reason": "The claim said the man is 'never asking' for whom he toils; the text poses the question (וּלְמִי אֲנִי עָמֵל) without a negation or speech frame."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.4.7a",
+   "field": "ambiguity",
+   "value": "The question וּלְמִי אֲנִי עָמֵל (4.8) has no speech frame; it may be the solitary man's own question (asked or unasked) or Qohelet's.",
+   "reason": "The supplied reading ('never asking') was not disclosed as one reading."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.5.3a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Qohelet",
+     "of": "fools",
+     "ref": "Eccl.5.3",
+     "note": "There is no delight in fools (אֵין חֵפֶץ בַּכְּסִילִים; the one who takes no delight is not named)"
+    }
+   ],
+   "reason": "The evaluation assigned 'no delight in fools' to God, although אֵין חֵפֶץ בַּכְּסִילִים states no subject; the gloss is neutral."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.5.3a",
+   "field": "ambiguity",
+   "value": "הַמַּלְאָךְ ('the messenger') may be a temple official or a divine messenger. אֵין חֵפֶץ בַּכְּסִילִים has no stated subject; God, the addressee of the vow, is the likeliest referent (JPS 'He hath no pleasure').",
+   "reason": "The unstated subject of אֵין חֵפֶץ was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.5.12a",
+   "field": "claim",
+   "value": "Qohelet describes a grievous evil: wealth kept by its owner to his harm and lost in a bad venture, so that when he has begotten a son there is nothing in his hand; as he came naked from his mother's womb so he returns, taking nothing of his toil, and spends his days in darkness, vexation and sickness.",
+   "reason": "The claim resolved the open referent of וְאֵין בְּיָדוֹ מְאוּמָה as the son ('so that his son has nothing'); the hand may be the father's or the son's."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.5.12a",
+   "field": "ambiguity",
+   "value": "The referent of בְּיָדוֹ in וְאֵין בְּיָדוֹ מְאוּמָה (5.13) may be the father or the son.",
+   "reason": "The open referent was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.7.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "יִתְרוֹן / יֹתֵר ('advantage') is used without a compared term, as in 1.3, 2.11, 3.9, 5.15 and 10.11, where it is not recorded as ranking."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.8.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִי כְּהֶחָכָם ('who is like the wise?') is a rhetorical question of likeness with no comparative or superlative form."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.10.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְיִתְרוֹן הכשיר חָכְמָה states an advantage without a compared term; the note supplied one ('over added strength') that the text does not state."
+  },
+  {
+   "op": "renote",
+   "id": "Eccl.10.12a",
+   "ref": "Eccl.8.7",
+   "note": "מַה־שֶּׁיִּהְיֶה ... מִי יַגִּיד לוֹ (8.7 אֵינֶנּוּ יֹדֵעַ; 10.14 לֹא־יֵדַע)",
+   "reason": "The note quoted לֹא ... יֹדֵעַ as standing in Eccl 8.7, which has אֵינֶנּוּ יֹדֵעַ; the note now quotes both forms."
+  },
+  {
+   "op": "rmlink",
+   "id": "Eccl.11.9a",
+   "ref": "Eccl.3.17",
+   "reason": "Eccl 3.17 shares only the root שפט (יִשְׁפֹּט against בַּמִּשְׁפָּט) with 11.9; the verbal link to divine judgment is carried by the Eccl 12.14 link."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.12.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "וְיֹתֵר מֵהֵמָּה may mean 'furthermore' (JPS) or 'beyond these'; the note read it as setting the words of the wise over book-making, one reading among several, so no ranking is recorded."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.12.11a",
+   "field": "ambiguity",
+   "value": "The 'one shepherd' (רֹעֶה אֶחָד) is not identified. וְיֹתֵר מֵהֵמָּה (12.12) may mean 'furthermore' or 'beyond these'; if the latter, the referent of 'these' and what lies beyond them are not stated.",
+   "reason": "The reading of וְיֹתֵר מֵהֵמָּה was presented without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.10.18a",
+   "field": "ambiguity",
+   "value": "יַעֲנֶה (10.19) may mean 'answers' or 'occupies'.",
+   "reason": "The note asserted from memory an alternative reading of מַדָּע as 'bedchamber' without source or flag; the unverified claim is removed."
+  },
+  {
+   "op": "set",
+   "id": "Eccl.7.19a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Qohelet",
+     "of": "humankind",
+     "ref": "Eccl.7.20",
+     "note": "there is no righteous man on earth who does good and does not sin"
+    }
+   ],
+   "reason": "7.20 is an explicit evaluation of humankind and was not entered in evaluations."
+  },
+  {
+   "op": "nochange",
+   "id": "Eccl.1.1",
+   "finding": "The English reads 'THE WORDS OF the Koheleth' with an article.",
+   "reason": "The wording stands in the JPS source text (matrix/src/jps.tsv, ECC 1:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "nochange",
+   "id": "Eccl.11.8",
+   "finding": "The English has a lower-case sentence start 'all that cometh is vanity'.",
+   "reason": "The matrix display line reads 'All that cometh is vanity.' with a capital, as the JPS source text does (matrix/src/jps.tsv, ECC 11:8); the finding does not match the data."
+  }
+ ],
+ "unitemised": []
+}

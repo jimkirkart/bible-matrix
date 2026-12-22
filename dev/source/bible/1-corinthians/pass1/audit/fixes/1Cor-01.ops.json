@@ -1,0 +1,246 @@
+{
+ "unit": "1Cor-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Cor.1.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The metaCandidate ties Sosthenes to the Gallio inscription at Delphi, which assumes an identification with the Sosthenes of Acts 18 that the text does not make; the reference is unverified."
+   },
+   "reason": "The metaCandidate field is not settable; the flag records that its reference imports an identification of Sosthenes that the letter does not state and that has not been verified."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.1.4a",
+   "field": "claim",
+   "value": "Paul thanks God for the grace given the Corinthians in Christ Jesus: they were enriched in all speech and knowledge, the testimony of Christ was confirmed among them, they lack no gift as they await the revelation of the Lord Jesus Christ, and they will be confirmed blameless to the end in the day of the Lord; God is faithful, by whom they were called into fellowship with his Son.",
+   "reason": "The claim made the Lord Jesus Christ the subject of βεβαιώσει, although the antecedent of ὃς in 1.8 is not fixed; the claim now leaves the agent unstated and the ambiguity records the question."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.1.4a",
+   "field": "ambiguity",
+   "value": "Whether ὃς in 1.8 ('who will also confirm you') refers to the Lord Jesus Christ (1.7) or to God (1.4, 1.9) is not stated.",
+   "reason": "The relative pronoun may take either antecedent, and the entry did not disclose the question."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.1.13a",
+   "field": "form",
+   "value": {
+    "label": "epistolary argument with rhetorical questions",
+    "criterion": "series of questions (μεμέρισται; μὴ …; ἢ …;) expecting a negative answer, in a letter body"
+   },
+   "reason": "The criterion cited οὐκ οἴδατε and τίς, neither of which occurs in 1.13-17; it now cites the questions the text contains."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.1.20a",
+   "field": "form",
+   "value": {
+    "label": "epistolary argument with rhetorical questions",
+    "criterion": "series of ποῦ-questions and an οὐχί-question expecting assent, in a letter body"
+   },
+   "reason": "The criterion cited οὐκ οἴδατε and τίς, neither of which occurs in 1.20-21; it now cites the questions the text contains."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.10.18a",
+   "field": "form",
+   "value": {
+    "label": "epistolary argument with rhetorical questions",
+    "criterion": "questions introduced by οὐχ, τί οὖν, ἢ and μή, in a letter body"
+   },
+   "reason": "The criterion carried the same boilerplate (οὐκ οἴδατε / τίς) as 1Cor.1.13a and 1Cor.1.20a, and neither form occurs in 10.18-22; it now cites the questions the text contains."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.4.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "ἐσχάτους ('last') places the apostles in a position or order of display and is not used in a comparison; positional and sequence terms are not rankings under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.4.8a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα καὶ ἡμεῖς ὑμῖν συμβασιλεύσωμεν",
+     "gloss": "that we too might reign with you",
+     "class": "purpose",
+     "who": "Paul (wish)"
+    }
+   ],
+   "reason": "The ἵνα clause after ὄφελον states what the wished-for reigning would serve ('that we too might reign with you'); it is a purpose clause within the wish, not a statement of result."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.5.3a",
+   "field": "claim",
+   "value": "Paul states that, absent in body but present in spirit, he has already judged the man who did this; in the name of the Lord Jesus, with the Corinthians and his spirit gathered together with the power of the Lord Jesus, such a one is to be handed over to Satan for the destruction of the flesh, so that the spirit may be saved in the day of the Lord.",
+   "reason": "The claim assigned the handing-over to the assembled Corinthians and attached 'in the name of the Lord Jesus' to their gathering, although κέκρικα with the infinitive παραδοῦναι leaves both points open; the claim now follows the order of the text without deciding them."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.5.3a",
+   "field": "ambiguity",
+   "value": "Whose 'spirit' (τὸ πνεῦμα) is saved is not specified. Whether ἐν τῷ ὀνόματι τοῦ κυρίου ἡμῶν Ἰησοῦ goes with κέκρικα, with συναχθέντων or with παραδοῦναι, and whether the handing over is Paul's act or the assembly's, is not fixed by the syntax of 5.3-5.",
+   "reason": "The open construction of 5.3-5 was not disclosed; it is added to the existing ambiguity."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Cor.7.10a",
+   "ref": "Mark.10.11",
+   "reason": "1 Cor 7:11 ἀφιέναι and Mark 10:11 ἀπολύσῃ share no wording, and the command Paul attributes to the Lord is not quoted, so no specific saying is identified by the text; the link was thematic only."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.7.10a",
+   "ref": "Mark.10.9",
+   "note": "1 Cor 7:10 μὴ χωρισθῆναι; Mark 10:9 μὴ χωριζέτω (shared root), in a command Paul attributes to the Lord (οὐκ ἐγὼ ἀλλὰ ὁ κύριος).",
+   "reason": "The note quoted the lemma χωρίζω, which stands in neither verse as printed; it now quotes the actual forms and states the attribution on which the link rests."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.7.10a",
+   "ref": "Matt.19.6",
+   "note": "1 Cor 7:10 μὴ χωρισθῆναι; Matt 19:6 μὴ χωριζέτω (shared root), in a command Paul attributes to the Lord (οὐκ ἐγὼ ἀλλὰ ὁ κύριος).",
+   "reason": "The note quoted only the Matthew form; it now quotes the actual forms in both passages and marks the shared root, consistent with the Mark 10:9 link."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Cor.9.12a",
+   "ref": "Luke.10.7",
+   "reason": "The note itself states that the passages share no wording; Paul does not quote the Lord's directive (9.14), so the link to Luke 10:7 (ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ) was thematic only."
+  },
+  {
+   "op": "rmlink",
+   "id": "1Cor.9.12a",
+   "ref": "Num.18.31",
+   "reason": "The note itself states that no shared wording was found; 1 Cor 9:13 does not cite or name Num 18:31, so the link was thematic only."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.9.12a",
+   "field": "flag",
+   "value": {
+    "reason": "The Lord's directive in 9.14 is not quoted, and no source passage is identified by shared wording."
+   },
+   "reason": "The flag referred to the Luke 10:7 link, which has been removed; it now records only the unquoted directive."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.9.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "φθαρτὸν στέφανον … ἄφθαρτον is an antithesis of two wreaths without comparative or superlative wording; a contrast is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.9.24a",
+   "field": "setting",
+   "value": "Letter to the church of God in Corinth.",
+   "reason": "The setting stated, without a flag, that Corinth hosted the Isthmian games, which the text does not say; the setting now matches the unit's other entries, and the games remain in the metaCandidate."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.10.11a",
+   "ref": "Rom.15.4",
+   "note": "1 Cor 10:11 ἐγράφη δὲ πρὸς νουθεσίαν ἡμῶν; Rom 15:4 εἰς τὴν ἡμετέραν διδασκαλίαν ἐγράφη. Both state that what was written was written for 'us', with ἐγράφη and a first-person-plural purpose phrase.",
+   "reason": "The audit judged the link to share only ἐγράφη; the two passages, however, make the same statement with the same verb and a parallel prepositional phrase, so the link is kept and the note now quotes the actual wording of both."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.10.18a",
+   "field": "claim",
+   "value": "Paul points to Israel, where those who eat the sacrifices share in the altar, and states that he does not claim an idol or idol food is anything, but that what they sacrifice they sacrifice to demons and not to God; he does not want them to be sharers with demons, for they cannot drink the cup or share the table of both the Lord and demons; he asks whether they provoke the Lord to jealousy, and whether they are stronger than he, a question introduced by μή that expects the answer no.",
+   "reason": "The claim merged the two questions and dropped the force of μή, which expects a negative answer; the claim now records both questions as the text frames them."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.10.18a",
+   "ref": "Deut.32.21",
+   "note": "1 Cor 10:22 ἢ παραζηλοῦμεν τὸν κύριον; Deut 32:21 הֵם קִנְאוּנִי בְלֹא־אֵל, 'they roused me to jealousy with a no-god'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form παρεζήλωσάν με, which stands in neither passage as held and was not verified; the note now quotes 1 Cor 10:22 and the Hebrew of Deut 32:21."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.5.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "οὐχὶ μᾶλλον ἐπενθήσατε",
+    "note": "Mourning is set over ('rather', μᾶλλον) being puffed up."
+   },
+   "reason": "μᾶλλον in 5.2 is comparative wording that prefers one response over another; the unit records μᾶλλον in 6.7, 9.12 and 9.15, and the project records every comparative."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.7.21a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "μᾶλλον χρῆσαι",
+    "note": "Comparative 'rather'; what is preferred, freedom or the slave condition, is not stated (see ambiguity)."
+   },
+   "reason": "μᾶλλον in 7.21 is comparative wording; the project records every comparative, and the note defers to the entry's ambiguity on the object of the preference."
+  },
+  {
+   "op": "set",
+   "id": "1Cor.9.19a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "ἵνα τοὺς πλείονας κερδήσω",
+    "note": "Comparative of number only ('the more'); ranks nothing."
+   },
+   "reason": "τοὺς πλείονας is a comparative; the project records every comparative, with a note where it ranks nothing."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.1.18a",
+   "ref": "Isa.29.14",
+   "note": "1 Cor 1:19 Ἀπολῶ τὴν σοφίαν τῶν σοφῶν, καὶ τὴν σύνεσιν τῶν συνετῶν ἀθετήσω; Isa 29:14 וְאָבְדָה חָכְמַת חֲכָמָיו וּבִינַת נְבֹנָיו תִּסְתַּתָּר. Paul has first-person verbs ('I will destroy … I will set aside'), where in the Hebrew the wisdom 'will perish' and the understanding 'will be hidden'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament form κρύψω, which stands in neither passage as held and was not verified; the note now quotes Paul's citation (γέγραπται) and the Hebrew of Isa 29:14."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.1.20a",
+   "ref": "Isa.19.12",
+   "note": "1 Cor 1:20 ποῦ σοφός; Isa 19:12 אַיָּם אֵפוֹא חֲכָמֶיךָ, 'where then are your wise men?'",
+   "reason": "The note quoted σοφοί, which does not stand in 1 Cor 1:20 as printed (σοφός); it now quotes the actual form."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.5.6a",
+   "ref": "Exod.12.15",
+   "note": "1 Cor 5:7 ἐκκαθάρατε τὴν παλαιὰν ζύμην … ἄζυμοι … τὸ πάσχα; Exod 12:15 מַצּוֹת תֹּאכֵלוּ … תַּשְׁבִּיתוּ שְּׂאֹר מִבָּתֵּיכֶם, the removal of leaven at the Passover feast.",
+   "reason": "The note quoted ἄζυμα, which does not stand in 1 Cor 5:6-8 as printed (ἄζυμοι, ἀζύμοις); it now quotes the actual forms, and the link rests on Paul's naming of the Passover."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.9.8a",
+   "ref": "Deut.25.4",
+   "note": "1 Cor 9:9 Οὐ κημώσεις βοῦν ἀλοῶντα; Deut 25:4 לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ. The wording corresponds clause by clause. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note asserted the Greek Old Testament form φιμώσεις, which was not verified; the note now compares Paul's citation (ἐν γὰρ τῷ Μωϋσέως νόμῳ γέγραπται) with the Hebrew of Deut 25:4, and the variant φιμώσεις in 1 Cor 9:9 remains in the entry's divergence."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.10.6a",
+   "ref": "Num.21.6",
+   "note": "1 Cor 10:9 ὑπὸ τῶν ὄφεων ἀπώλλυντο; Num 21:6 אֵת הַנְּחָשִׁים … וַיָּמָת עַם־רָב, the serpents by which the people died.",
+   "reason": "The note quoted ὄφεις, which does not stand in 1 Cor 10:9 as printed (ὄφεων); it now quotes the actual forms."
+  },
+  {
+   "op": "renote",
+   "id": "1Cor.10.6a",
+   "ref": "Exod.12.23",
+   "note": "1 Cor 10:10 ἀπώλοντο ὑπὸ τοῦ ὀλοθρευτοῦ; Exod 12:23 הַמַּשְׁחִית, 'the destroyer'. The events differ: Paul refers to those who grumbled, Exod 12:23 to the Passover night. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted ὁ ὀλοθρευτής, which does not stand in 1 Cor 10:10 as printed, and an unverified Greek Old Testament form; the note now quotes the actual forms and states that the passages share the term but not the event."
+  }
+ ],
+ "unitemised": []
+}

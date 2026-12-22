@@ -1,0 +1,4214 @@
+[
+ {
+  "id": "2Sam.18.1a",
+  "ref": "2Sam.18.1",
+  "end": "2Sam.18.5",
+  "heb": "וַיְשַׁלַּח דָּוִד אֶת־הָעָם הַשְּׁלִשִׁית בְּיַד־יוֹאָב וְהַשְּׁלִשִׁית בְּיַד אֲבִישַׁי בֶּן־צְרוּיָה אֲחִי יוֹאָב וְהַשְּׁלִשִׁת בְּיַד אִתַּי הַגִּתִּי … כִּי־עַתָּה כָמֹנוּ עֲשָׂרָה אֲלָפִים וְעַתָּה טוֹב כִּי־תִהְיֶה־לָּנוּ מֵעִיר לעזיר … לְאַט־לִי לַנַּעַר לְאַבְשָׁלוֹם",
+  "gloss": "David sent the people, a third in the hand of Joab and a third in the hand of Abishai son of Zeruiah, brother of Joab, and a third in the hand of Ittai the Gittite … for now like us are ten thousand; and now it is good that you be for us from the city to help … Gently for my sake with the young man, with Absalom",
+  "claim": "The narrator states that David mustered his people under commanders of thousands and hundreds in three divisions under Joab, Abishai and Ittai; the people refused to let him go out, saying he was worth ten thousand of them; David stood at the gate and commanded the three commanders, in the hearing of all the people, to deal gently with the young man Absalom.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "the people",
+    "of": "David",
+    "ref": "2Sam.18.3",
+    "note": "they value him as equal to ten thousand of them, so he must not go to battle"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "war",
+   "kingship",
+   "command"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "פָּקַד",
+    "gloss": "muster"
+   },
+   {
+    "lemma": "לְאַט",
+    "gloss": "gently"
+   },
+   {
+    "lemma": "נַעַר",
+    "gloss": "young man"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "Mahanaim, before the battle with Israel under Absalom; David's army at the city gate",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "כִּי־עַתָּה כָמֹנוּ עֲשָׂרָה אֲלָפִים",
+   "note": "the people rank the king's life as worth ten thousand of their own"
+  },
+  "links": [
+   {
+    "ref": "2Sam.18.12",
+    "type": "repetition",
+    "note": "the man repeats the command: צִוָּה הַמֶּלֶךְ אֹתְךָ וְאֶת־אֲבִישַׁי וְאֶת־אִתַּי"
+   }
+  ],
+  "divergence": "18.3 MT כִּי־עַתָּה כָמֹנוּ; LXX and some Hebrew MSS read 'for you (אַתָּה) are like ten thousand of us'. Ketiv לעזיר, qere לַעְזוֹר. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "MT עַתָּה versus probable אַתָּה in 18.3 affects the reading; ketiv/qere in same verse"
+  }
+ },
+ {
+  "id": "2Sam.18.6a",
+  "ref": "2Sam.18.6",
+  "end": "2Sam.18.8",
+  "heb": "וַתְּהִי הַמִּלְחָמָה בְּיַעַר אֶפְרָיִם … וַתְּהִי־שָׁם הַמַּגֵּפָה גְדוֹלָה בַּיּוֹם הַהוּא עֶשְׂרִים אָלֶף … וַיֶּרֶב הַיַּעַר לֶאֱכֹל בָּעָם מֵאֲשֶׁר אָכְלָה הַחֶרֶב בַּיּוֹם הַהוּא",
+  "gloss": "and the battle was in the forest of Ephraim … and there was there a great slaughter on that day, twenty thousand … and the forest devoured more among the people than the sword devoured on that day",
+  "claim": "The narrator states that the battle took place in the forest of Ephraim, that the people of Israel were struck before David's servants with twenty thousand slain, and that the forest consumed more of the people than the sword did that day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "forest",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "יַעַר",
+    "gloss": "forest"
+   },
+   {
+    "lemma": "מַגֵּפָה",
+    "gloss": "slaughter"
+   },
+   {
+    "lemma": "חֶרֶב",
+    "gloss": "sword"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "forest of Ephraim (east of the Jordan, near Mahanaim)",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "וַיֶּרֶב הַיַּעַר לֶאֱכֹל בָּעָם מֵאֲשֶׁר אָכְלָה הַחֶרֶב",
+   "note": "the text states the forest killed more than the sword"
+  },
+  "links": [],
+  "divergence": "18.8 ketiv נפצית, qere נְפוֹצֶת. Unverified.",
+  "metaCandidate": "location of the 'forest of Ephraim' in Transjordan (historical geography)",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.18.9a",
+  "ref": "2Sam.18.9",
+  "end": "2Sam.18.13",
+  "heb": "וַיֶּחֱזַק רֹאשׁוֹ בָאֵלָה וַיֻּתַּן בֵּין הַשָּׁמַיִם וּבֵין הָאָרֶץ וְהַפֶּרֶד אֲשֶׁר־תַּחְתָּיו עָבָר … לֹא־אֶשְׁלַח יָדִי אֶל־בֶּן־הַמֶּלֶךְ כִּי בְאָזְנֵינוּ צִוָּה הַמֶּלֶךְ אֹתְךָ וְאֶת־אֲבִישַׁי וְאֶת־אִתַּי לֵאמֹר שִׁמְרוּ־מִי בַּנַּעַר בְּאַבְשָׁלוֹם … וְאַתָּה תִּתְיַצֵּב מִנֶּגֶד",
+  "gloss": "and his head took hold in the terebinth and he was put between the heavens and the earth, and the mule that was under him passed on … I will not send my hand against the king's son, for in our ears the king commanded you and Abishai and Ittai saying: Guard, whoever, the young man Absalom … and you would have stood aloof",
+  "claim": "The narrator states that Absalom's head was caught in a great terebinth and he hung between heaven and earth; a man reported it to Joab, who asked why he had not struck him and offered ten silver and a belt; the man answers that even for a thousand silver he would not raise his hand against the king's son because of the king's public command, and that Joab himself would have stood aloof had he done so.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Joab (the man's speech)",
+  "evaluations": [
+   {
+    "evaluator": "the unnamed man",
+    "of": "Joab",
+    "ref": "2Sam.18.13",
+    "note": "he says Joab would have stood aloof and not protected him from the king"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "war",
+   "obedience",
+   "silver"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֵלָה",
+    "gloss": "terebinth"
+   },
+   {
+    "lemma": "תָּלָה",
+    "gloss": "hang"
+   },
+   {
+    "lemma": "שָׁמַר",
+    "gloss": "guard"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "forest of Ephraim, during the rout",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.18.5",
+    "type": "back_reference",
+    "note": "the man cites the command heard 'in our ears': צִוָּה הַמֶּלֶךְ ... לְאַט / שִׁמְרוּ ... בַּנַּעַר"
+   }
+  ],
+  "divergence": "18.12 ketiv ולא, qere וְלוּ; 18.12 מִי (many MSS/versions לִי); 18.13 ketiv בנפשו, qere בְנַפְשִׁי. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "שִׁמְרוּ־מִי in 18.12 and the ketiv/qere in 18.12-13 leave the syntax uncertain"
+  }
+ },
+ {
+  "id": "2Sam.18.14a",
+  "ref": "2Sam.18.14",
+  "end": "2Sam.18.17",
+  "heb": "וַיִּקַּח שְׁלֹשָׁה שְׁבָטִים בְּכַפּוֹ וַיִּתְקָעֵם בְּלֵב אַבְשָׁלוֹם עוֹדֶנּוּ חַי בְּלֵב הָאֵלָה … וַיַּשְׁלִיכוּ אֹתוֹ בַיַּעַר אֶל־הַפַּחַת הַגָּדוֹל וַיַּצִּבוּ עָלָיו גַּל־אֲבָנִים גָּדוֹל מְאֹד",
+  "gloss": "and he took three staffs in his palm and thrust them into the heart of Absalom while he was still alive in the heart of the terebinth … and they cast him in the forest into the great pit and set up over him a very great heap of stones",
+  "claim": "The narrator states that Joab thrust three staffs into Absalom while he was still alive, his ten armour-bearers struck and killed him, Joab blew the shofar to stop the pursuit, Absalom was thrown into a pit under a great heap of stones, and all Israel fled each to his tent.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "Joab",
+    "of": "the man",
+    "ref": "2Sam.18.14",
+    "note": "Joab dismisses his scruple: לֹא־כֵן אֹחִילָה לְפָנֶיךָ"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "death",
+   "burial",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שֵׁבֶט",
+    "gloss": "staff, rod"
+   },
+   {
+    "lemma": "גַּל",
+    "gloss": "heap"
+   },
+   {
+    "lemma": "שׁוֹפָר",
+    "gloss": "ram's horn"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "forest of Ephraim",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.7.26",
+    "type": "callback",
+    "note": "a great heap of stones raised over the dead: וַיָּקִימוּ עָלָיו גַּל־אֲבָנִים גָּדוֹל"
+   }
+  ],
+  "divergence": "18.17 ketiv לאהלו, qere לְאֹהָלָיו. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "שְׁבָטִים may be staffs or darts; the rare idiom אֹחִילָה לְפָנֶיךָ is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.18.18a",
+  "ref": "2Sam.18.18",
+  "end": "2Sam.18.18",
+  "heb": "וְאַבְשָׁלֹם לָקַח וַיַּצֶּב־לוֹ בחיו אֶת־מַצֶּבֶת אֲשֶׁר בְּעֵמֶק־הַמֶּלֶךְ כִּי אָמַר אֵין־לִי בֵן בַּעֲבוּר הַזְכִּיר שְׁמִי וַיִּקְרָא לַמַּצֶּבֶת עַל־שְׁמוֹ וַיִּקָּרֵא לָהּ יַד אַבְשָׁלֹם עַד הַיּוֹם הַזֶּה",
+  "gloss": "And Absalom had taken and set up for himself in his lifetime the pillar which is in the Valley of the King, for he said: I have no son in order to cause my name to be remembered; and he called the pillar by his name, and it is called Absalom's Hand until this day",
+  "claim": "The narrator states that Absalom had set up a pillar for himself in the King's Valley during his lifetime because he had no son to keep his name in remembrance, and that it is called Absalom's Monument until this day.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "memorial",
+   "name",
+   "son"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מַצֶּבֶת",
+    "gloss": "pillar"
+   },
+   {
+    "lemma": "זָכַר",
+    "gloss": "remember (hiphil: cause to be remembered)"
+   },
+   {
+    "lemma": "יָד",
+    "gloss": "hand, monument"
+   }
+  ],
+  "form": {
+   "label": "narrative aside",
+   "criterion": "disjunctive clause (waw + subject + qatal) with aetiological formula עַד הַיּוֹם הַזֶּה"
+  },
+  "setting": "the King's Valley; the narrator's own day",
+  "purposes": [
+   {
+    "marker": "baavur",
+    "heb": "בַּעֲבוּר הַזְכִּיר שְׁמִי",
+    "gloss": "in order to cause my name to be remembered",
+    "class": "purpose",
+    "who": "Absalom"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.14.27",
+    "type": "callback",
+    "note": "contrast with וַיִּוָּלְדוּ לְאַבְשָׁלוֹם שְׁלוֹשָׁה בָנִים"
+   }
+  ],
+  "divergence": "ketiv בחיו, qere בְחַיָּיו. Unverified.",
+  "metaCandidate": "the 'Yad Avshalom' tradition in the Kidron valley (location of the King's Valley)",
+  "ambiguity": "the text does not reconcile 'I have no son' with the three sons of 14.27",
+  "flag": null
+ },
+ {
+  "id": "2Sam.18.19a",
+  "ref": "2Sam.18.19",
+  "end": "2Sam.18.23",
+  "heb": "אָרוּצָה נָּא וַאֲבַשְּׂרָה אֶת־הַמֶּלֶךְ כִּי־שְׁפָטוֹ יְהוָה מִיַּד אֹיְבָיו … לֹא אִישׁ בְּשֹׂרָה אַתָּה הַיּוֹם הַזֶּה וּבִשַּׂרְתָּ בְּיוֹם אַחֵר וְהַיּוֹם הַזֶּה לֹא תְבַשֵּׂר כִּי־על בֶּן־הַמֶּלֶךְ מֵת … לֵךְ הַגֵּד לַמֶּלֶךְ אֲשֶׁר רָאִיתָה",
+  "gloss": "Let me run and bring the king good news, that YHWH has judged him from the hand of his enemies … You are not a man of good news this day … for the king's son is dead … Go, tell the king what you have seen",
+  "claim": "Ahimaaz son of Zadok asks to run with news that YHWH has vindicated the king from his enemies; Joab refuses because the king's son is dead and sends a Cushite; at Ahimaaz's insistence Joab lets him run, and he outruns the Cushite by the way of the plain.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "Joab",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "messenger",
+   "news",
+   "judgment"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בָּשַׂר",
+    "gloss": "bring news"
+   },
+   {
+    "lemma": "שָׁפַט",
+    "gloss": "judge, vindicate"
+   },
+   {
+    "lemma": "רוּץ",
+    "gloss": "run"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "battlefield to Mahanaim; Joab with the messengers",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.18.31",
+    "type": "repetition",
+    "note": "the Cushite uses the same words: כִּי־שְׁפָטְךָ יְהוָה ... מִיַּד"
+   }
+  ],
+  "divergence": "18.20 ketiv/qere around כִּי־על (qere adds כֵּן: עַל־כֵּן). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.18.24a",
+  "ref": "2Sam.18.24",
+  "end": "2Sam.18.27",
+  "heb": "וְדָוִד יוֹשֵׁב בֵּין־שְׁנֵי הַשְּׁעָרִים וַיֵּלֶךְ הַצֹּפֶה אֶל־גַּג הַשַּׁעַר אֶל־הַחוֹמָה וַיִּשָּׂא אֶת־עֵינָיו וַיַּרְא וְהִנֵּה־אִישׁ רָץ לְבַדּוֹ … וַיֹּאמֶר הַמֶּלֶךְ אִישׁ־טוֹב זֶה וְאֶל־בְּשׂוֹרָה טוֹבָה יָבוֹא",
+  "gloss": "And David was sitting between the two gates, and the watchman went to the roof of the gate on the wall … and behold, a man running alone … and the king said: This is a good man, and with good news he comes",
+  "claim": "The narrator states that David sat between the two gates while the watchman reported first one, then a second runner; the king reasons that a lone runner brings news and, when the first is identified as Ahimaaz by his running, says he is a good man coming with good news.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "Ahimaaz",
+    "ref": "2Sam.18.27",
+    "note": "אִישׁ־טוֹב זֶה: the king judges him a good man"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "messenger",
+   "news",
+   "gate"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צֹפֶה",
+    "gloss": "watchman"
+   },
+   {
+    "lemma": "בְּשׂוֹרָה",
+    "gloss": "news"
+   },
+   {
+    "lemma": "טוֹב",
+    "gloss": "good"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "gate of Mahanaim",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.18.28a",
+  "ref": "2Sam.18.28",
+  "end": "2Sam.18.30",
+  "heb": "בָּרוּךְ יְהוָה אֱלֹהֶיךָ אֲשֶׁר סִגַּר אֶת־הָאֲנָשִׁים אֲשֶׁר־נָשְׂאוּ אֶת־יָדָם בַּאדֹנִי הַמֶּלֶךְ … רָאִיתִי הֶהָמוֹן הַגָּדוֹל לִשְׁלֹחַ אֶת־עֶבֶד הַמֶּלֶךְ יוֹאָב וְאֶת־עַבְדֶּךָ וְלֹא יָדַעְתִּי מָה",
+  "gloss": "Blessed be YHWH your God, who has shut up the men who lifted their hand against my lord the king … I saw the great tumult when the king's servant Joab sent your servant, and I did not know what",
+  "claim": "Ahimaaz blesses YHWH for delivering up those who rebelled against the king; when David asks about Absalom's welfare, Ahimaaz says he saw a great commotion but did not know what it was, and is told to stand aside.",
+  "speaker": {
+   "type": "human",
+   "name": "Ahimaaz",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "history_geography"
+  ],
+  "topics": [
+   "blessing",
+   "news",
+   "rebellion"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בָּרוּךְ",
+    "gloss": "blessed"
+   },
+   {
+    "lemma": "סָגַר",
+    "gloss": "shut up, deliver over"
+   },
+   {
+    "lemma": "שָׁלוֹם",
+    "gloss": "peace, welfare"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "gate of Mahanaim",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "whether Ahimaaz knows of Absalom's death and withholds it is not stated by the narrator (cf. 18.20)",
+  "flag": null
+ },
+ {
+  "id": "2Sam.18.31a",
+  "ref": "2Sam.18.31",
+  "end": "2Sam.18.32",
+  "heb": "יִתְבַּשֵּׂר אֲדֹנִי הַמֶּלֶךְ כִּי־שְׁפָטְךָ יְהוָה הַיּוֹם מִיַּד כָּל־הַקָּמִים עָלֶיךָ … יִהְיוּ כַנַּעַר אֹיְבֵי אֲדֹנִי הַמֶּלֶךְ וְכֹל אֲשֶׁר־קָמוּ עָלֶיךָ לְרָעָה",
+  "gloss": "Let my lord the king receive good news, that YHWH has judged you today from the hand of all who rose against you … May the enemies of my lord the king be as the young man, and all who rose against you for evil",
+  "claim": "The Cushite announces that YHWH has vindicated the king that day against all who rose against him and, asked about Absalom, wishes that all the king's enemies be as the young man.",
+  "speaker": {
+   "type": "human",
+   "name": "the Cushite",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "news",
+   "judgment",
+   "enemy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שָׁפַט",
+    "gloss": "judge, vindicate"
+   },
+   {
+    "lemma": "קוּם עַל",
+    "gloss": "rise against"
+   },
+   {
+    "lemma": "אֹיֵב",
+    "gloss": "enemy"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "gate of Mahanaim",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.18.19",
+    "type": "repetition",
+    "note": "כִּי־שְׁפָטוֹ יְהוָה מִיַּד אֹיְבָיו"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.1a",
+  "ref": "2Sam.19.1",
+  "end": "2Sam.19.5",
+  "heb": "וַיִּרְגַּז הַמֶּלֶךְ וַיַּעַל עַל־עֲלִיַּת הַשַּׁעַר וַיֵּבְךְּ וְכֹה אָמַר בְּלֶכְתּוֹ בְּנִי אַבְשָׁלוֹם בְּנִי בְנִי … וַתְּהִי הַתְּשֻׁעָה בַּיּוֹם הַהוּא לְאֵבֶל לְכָל־הָעָם כִּי־שָׁמַע הָעָם בַּיּוֹם הַהוּא לֵאמֹר נֶעֱצַב הַמֶּלֶךְ עַל־בְּנוֹ",
+  "gloss": "And the king trembled and went up to the upper room of the gate and wept, and thus he said as he went: My son Absalom, my son, my son Absalom! Who would give my dying, I, in your place, Absalom my son, my son! … and the victory on that day became mourning for all the people, for the people heard on that day: The king is grieved over his son",
+  "claim": "The narrator states that David wept in the chamber over the gate, crying that he wished he had died in Absalom's place, and that the day's victory became mourning for all the people, who stole into the city like people ashamed after fleeing battle while the king covered his face and cried aloud.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "mourning",
+   "son",
+   "victory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בָּכָה",
+    "gloss": "weep"
+   },
+   {
+    "lemma": "אָבַל",
+    "gloss": "mourn"
+   },
+   {
+    "lemma": "תְּשׁוּעָה",
+    "gloss": "victory, deliverance"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "Mahanaim, upper room of the gate (19.1 = 18.33 in common English numbering)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.19.5",
+    "type": "repetition",
+    "note": "the cry בְּנִי אַבְשָׁלוֹם ... בְּנִי בְנִי is repeated within the passage"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.6a",
+  "ref": "2Sam.19.6",
+  "end": "2Sam.19.9",
+  "heb": "הֹבַשְׁתָּ הַיּוֹם אֶת־פְּנֵי כָל־עֲבָדֶיךָ … לְאַהֲבָה אֶת־שֹׂנְאֶיךָ וְלִשְׂנֹא אֶת־אֹהֲבֶיךָ … כִּי בַיהוָה נִשְׁבַּעְתִּי כִּי־אֵינְךָ יוֹצֵא אִם־יָלִין אִישׁ אִתְּךָ הַלַּיְלָה וְרָעָה לְךָ זֹאת מִכָּל־הָרָעָה אֲשֶׁר־בָּאָה עָלֶיךָ מִנְּעֻרֶיךָ עַד־עָתָּה",
+  "gloss": "You have shamed today the faces of all your servants … to love those who hate you and to hate those who love you … for by YHWH I swear that if you do not go out, not a man will lodge with you tonight, and this will be worse for you than all the evil that has come upon you from your youth until now",
+  "claim": "Joab tells David that by his mourning he has shamed the servants who saved his life and his family, loving his enemies and hating his friends, and swears by YHWH that unless he goes out to speak to them none will remain with him by night; the king rises and sits in the gate, the people come before him, and Israel flees each to his tent.",
+  "speaker": {
+   "type": "human",
+   "name": "Joab",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [
+   {
+    "evaluator": "Joab",
+    "of": "David",
+    "ref": "2Sam.19.7",
+    "note": "he says David loves those who hate him and hates those who love him, and would prefer all his men dead if Absalom lived"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "kingship",
+   "oath",
+   "shame"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בּוֹשׁ",
+    "gloss": "shame"
+   },
+   {
+    "lemma": "אָהֵב",
+    "gloss": "love"
+   },
+   {
+    "lemma": "שָׂנֵא",
+    "gloss": "hate"
+   },
+   {
+    "lemma": "שָׁבַע",
+    "gloss": "swear"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Mahanaim, the king's house and gate",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "וְרָעָה לְךָ זֹאת מִכָּל־הָרָעָה אֲשֶׁר־בָּאָה עָלֶיךָ מִנְּעֻרֶיךָ",
+   "note": "Joab ranks the coming desertion as worse than every evil since David's youth"
+  },
+  "links": [],
+  "divergence": "19.7 ketiv לא, qere לוּ. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.10a",
+  "ref": "2Sam.19.10",
+  "end": "2Sam.19.11",
+  "heb": "הַמֶּלֶךְ הִצִּילָנוּ מִכַּף אֹיְבֵינוּ וְהוּא מִלְּטָנוּ מִכַּף פְּלִשְׁתִּים וְעַתָּה בָּרַח מִן־הָאָרֶץ מֵעַל אַבְשָׁלוֹם … וְאַבְשָׁלוֹם אֲשֶׁר מָשַׁחְנוּ עָלֵינוּ מֵת בַּמִּלְחָמָה וְעַתָּה לָמָה אַתֶּם מַחֲרִשִׁים לְהָשִׁיב אֶת־הַמֶּלֶךְ",
+  "gloss": "The king delivered us from the hand of our enemies and he rescued us from the hand of the Philistines, and now he has fled from the land from Absalom … and Absalom whom we anointed over us is dead in the battle; and now why are you silent about bringing back the king?",
+  "claim": "The narrator reports that all the people throughout the tribes of Israel were disputing, saying that the king had delivered them from the Philistines but fled from Absalom, whom they had anointed and who was now dead, and asking why no one moved to bring the king back.",
+  "speaker": {
+   "type": "collective",
+   "name": "the people in all the tribes of Israel",
+   "mediator": null
+  },
+  "addressee": "one another",
+  "evaluations": [
+   {
+    "evaluator": "the people of Israel",
+    "of": "David",
+    "ref": "2Sam.19.10",
+    "note": "they credit the king with delivering them from enemies and Philistines"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "kingship",
+   "anointing",
+   "deliverance"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מָשַׁח",
+    "gloss": "anoint"
+   },
+   {
+    "lemma": "נָצַל",
+    "gloss": "deliver"
+   },
+   {
+    "lemma": "שׁוּב",
+    "gloss": "bring back"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "tribes of Israel after Absalom's death",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.12a",
+  "ref": "2Sam.19.12",
+  "end": "2Sam.19.15",
+  "heb": "לָמָּה תִהְיוּ אַחֲרֹנִים לְהָשִׁיב אֶת־הַמֶּלֶךְ אֶל־בֵּיתוֹ … אַחַי אַתֶּם עַצְמִי וּבְשָׂרִי אַתֶּם … כֹּה יַעֲשֶׂה־לִּי אֱלֹהִים וְכֹה יוֹסִיף אִם־לֹא שַׂר־צָבָא תִּהְיֶה לְפָנַי כָּל־הַיָּמִים תַּחַת יוֹאָב",
+  "gloss": "Why should you be last to bring back the king to his house? … You are my brothers, my bone and my flesh are you … So may God do to me and so may he add, if you are not commander of the army before me all the days in place of Joab",
+  "claim": "David sends word through the priests Zadok and Abiathar urging the elders of Judah, as his own bone and flesh, not to be last to bring him back, and swears to make Amasa army commander in place of Joab; the heart of the men of Judah turns as one man and they summon the king back.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": "Zadok and Abiathar"
+  },
+  "addressee": "elders of Judah; Amasa",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "kinship",
+   "kingship",
+   "oath"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עֶצֶם",
+    "gloss": "bone"
+   },
+   {
+    "lemma": "בָּשָׂר",
+    "gloss": "flesh"
+   },
+   {
+    "lemma": "שַׂר־צָבָא",
+    "gloss": "army commander"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "David at Mahanaim; message to Judah",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.5.1",
+    "type": "formula",
+    "note": "kinship formula עַצְמְךָ וּבְשָׂרְךָ אֲנָחְנוּ"
+   },
+   {
+    "ref": "Gen.29.14",
+    "type": "formula",
+    "note": "אַךְ עַצְמִי וּבְשָׂרִי אָתָּה"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "the subject of וַיַּט (19.15) who turned Judah's heart is not named (David or Amasa)",
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.16a",
+  "ref": "2Sam.19.16",
+  "end": "2Sam.19.19",
+  "heb": "וַיָּשָׁב הַמֶּלֶךְ וַיָּבֹא עַד־הַיַּרְדֵּן וִיהוּדָה בָּא הַגִּלְגָּלָה לָלֶכֶת לִקְרַאת הַמֶּלֶךְ לְהַעֲבִיר אֶת־הַמֶּלֶךְ אֶת־הַיַּרְדֵּן … וְאֶלֶף אִישׁ עִמּוֹ מִבִּנְיָמִן וְצִיבָא נַעַר בֵּית שָׁאוּל וַחֲמֵשֶׁת עָשָׂר בָּנָיו וְעֶשְׂרִים עֲבָדָיו אִתּוֹ וְצָלְחוּ הַיַּרְדֵּן לִפְנֵי הַמֶּלֶךְ",
+  "gloss": "And the king returned and came to the Jordan, and Judah came to Gilgal to go to meet the king, to bring the king over the Jordan … and a thousand men with him from Benjamin, and Ziba the servant of the house of Saul and his fifteen sons and his twenty servants with him, and they rushed over the Jordan before the king",
+  "claim": "The narrator states that the king came to the Jordan and Judah came to Gilgal to bring him across; Shimei son of Gera hurried down with a thousand Benjaminites, and Ziba with his fifteen sons and twenty servants crossed to bring the king's household over, and Shimei fell before the king as he crossed.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "jordan",
+   "kingship",
+   "return"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָבַר",
+    "gloss": "cross over"
+   },
+   {
+    "lemma": "יַרְדֵּן",
+    "gloss": "Jordan"
+   },
+   {
+    "lemma": "צָלַח",
+    "gloss": "rush"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "the Jordan crossing; Gilgal",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "19.19 ketiv בעינו, qere בְּעֵינָיו; וְעָבְרָה הָעֲבָרָה is obscure (ferry or crossing). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "meaning of הָעֲבָרָה (ferry boat or ford) in 19.19 is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.19.20a",
+  "ref": "2Sam.19.20",
+  "end": "2Sam.19.21",
+  "heb": "אַל־יַחֲשָׁב־לִי אֲדֹנִי עָוֺן וְאַל־תִּזְכֹּר אֵת אֲשֶׁר הֶעֱוָה עַבְדְּךָ בַּיּוֹם אֲשֶׁר־יָׄצָׄאׄ אֲדֹנִי־הַמֶּלֶךְ מִירוּשָׁלִָם … כִּי יָדַע עַבְדְּךָ כִּי אֲנִי חָטָאתִי וְהִנֵּה־בָאתִי הַיּוֹם רִאשׁוֹן לְכָל־בֵּית יוֹסֵף לָרֶדֶת לִקְרַאת אֲדֹנִי הַמֶּלֶךְ",
+  "gloss": "Let not my lord reckon iniquity to me, and do not remember what your servant did perversely on the day my lord the king went out from Jerusalem … for your servant knows that I have sinned, and behold I have come today first of all the house of Joseph to come down to meet my lord the king",
+  "claim": "Shimei asks the king not to count against him or remember the wrong he did when the king left Jerusalem, confessing that he has sinned and noting he has come first of all the house of Joseph to meet the king.",
+  "speaker": {
+   "type": "human",
+   "name": "Shimei son of Gera",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [
+   {
+    "evaluator": "Shimei",
+    "of": "Shimei",
+    "ref": "2Sam.19.21",
+    "note": "self-evaluation: אֲנִי חָטָאתִי"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography"
+  ],
+  "topics": [
+   "sin",
+   "forgiveness",
+   "confession"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "עָוֹן",
+    "gloss": "iniquity"
+   },
+   {
+    "lemma": "חָטָא",
+    "gloss": "sin"
+   },
+   {
+    "lemma": "חָשַׁב",
+    "gloss": "reckon"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "the Jordan crossing",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.16.5",
+    "type": "back_reference",
+    "note": "בַּיּוֹם אֲשֶׁר־יָצָא אֲדֹנִי־הַמֶּלֶךְ מִירוּשָׁלִַם recalls Shimei's cursing at Bahurim"
+   }
+  ],
+  "divergence": "19.20 יָצָא is marked in the text with extraordinary points (dotted letters). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.22a",
+  "ref": "2Sam.19.22",
+  "end": "2Sam.19.24",
+  "heb": "הֲתַחַת זֹאת לֹא יוּמַת שִׁמְעִי כִּי קִלֵּל אֶת־מְשִׁיחַ יְהוָה … מַה־לִּי וְלָכֶם בְּנֵי צְרוּיָה כִּי־תִהְיוּ־לִי הַיּוֹם לְשָׂטָן הַיּוֹם יוּמַת אִישׁ בְּיִשְׂרָאֵל כִּי הֲלוֹא יָדַעְתִּי כִּי הַיּוֹם אֲנִי־מֶלֶךְ עַל־יִשְׂרָאֵל … לֹא תָמוּת וַיִּשָּׁבַע לוֹ הַמֶּלֶךְ",
+  "gloss": "Shall not Shimei be put to death for this, because he cursed YHWH's anointed? … What have I to do with you, sons of Zeruiah, that you should be to me today an adversary? Shall a man be put to death today in Israel? For do I not know that today I am king over Israel? … You shall not die; and the king swore to him",
+  "claim": "Abishai urges that Shimei die for cursing YHWH's anointed; David rejects the sons of Zeruiah as adversaries to him that day, says no man shall be put to death in Israel on the day he knows he is king, and swears to Shimei that he will not die.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "Abishai and the sons of Zeruiah; Shimei",
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "Abishai and the sons of Zeruiah",
+    "ref": "2Sam.19.23",
+    "note": "they are לְשָׂטָן, an adversary, to him today"
+   },
+   {
+    "evaluator": "Abishai",
+    "of": "Shimei",
+    "ref": "2Sam.19.22",
+    "note": "he cursed YHWH's anointed and deserves death"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "law",
+   "history_geography"
+  ],
+  "topics": [
+   "oath",
+   "kingship",
+   "curse",
+   "mercy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מָשִׁיחַ",
+    "gloss": "anointed"
+   },
+   {
+    "lemma": "קָלַל",
+    "gloss": "curse"
+   },
+   {
+    "lemma": "שָׂטָן",
+    "gloss": "adversary"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "the Jordan crossing",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.16.10",
+    "type": "repetition",
+    "note": "מַה־לִּי וְלָכֶם בְּנֵי צְרֻיָה"
+   },
+   {
+    "ref": "1Kgs.2.8",
+    "type": "back_reference",
+    "note": "David later recalls this oath: וָאֶשָּׁבַע לוֹ בַיהוָה ... אִם־אֲמִיתְךָ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.25a",
+  "ref": "2Sam.19.25",
+  "end": "2Sam.19.31",
+  "heb": "וּמְפִבֹשֶׁת בֶּן־שָׁאוּל יָרַד לִקְרַאת הַמֶּלֶךְ וְלֹא־עָשָׂה רַגְלָיו וְלֹא־עָשָׂה שְׂפָמוֹ וְאֶת־בְּגָדָיו לֹא כִבֵּס לְמִן־הַיּוֹם לֶכֶת הַמֶּלֶךְ עַד־הַיּוֹם אֲשֶׁר־בָּא בְשָׁלוֹם … עַבְדִּי רִמָּנִי כִּי־אָמַר עַבְדְּךָ אֶחְבְּשָׁה־לִּי הַחֲמוֹר וְאֶרְכַּב עָלֶיהָ וְאֵלֵךְ אֶת־הַמֶּלֶךְ כִּי פִסֵּחַ עַבְדֶּךָ … וַאדֹנִי הַמֶּלֶךְ כְּמַלְאַךְ הָאֱלֹהִים וַעֲשֵׂה הַטּוֹב בְּעֵינֶיךָ … אָמַרְתִּי אַתָּה וְצִיבָא תַּחְלְקוּ אֶת־הַשָּׂדֶה",
+  "gloss": "And Mephibosheth son of Saul came down to meet the king, and he had not done his feet nor done his moustache, and his garments he had not washed from the day the king went until the day he came in peace … my servant deceived me, for your servant said: I will saddle the donkey for me and ride on it and go with the king, for your servant is lame … and my lord the king is as the messenger of God; so do what is good in your eyes … I say: you and Ziba shall divide the field",
+  "claim": "The narrator states that Mephibosheth had neglected his feet, beard and clothes from the king's departure to his return; Mephibosheth tells David that Ziba deceived and slandered him, calls the king like a messenger of God and acknowledges his house deserved death; David rules that he and Ziba divide the land, and Mephibosheth says Ziba may take all since the king has returned in peace.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": "David (Mephibosheth's speech)",
+  "evaluations": [
+   {
+    "evaluator": "Mephibosheth",
+    "of": "Ziba",
+    "ref": "2Sam.19.27",
+    "note": "he deceived and slandered him (רִמָּנִי ... וַיְרַגֵּל)"
+   },
+   {
+    "evaluator": "Mephibosheth",
+    "of": "David",
+    "ref": "2Sam.19.28",
+    "note": "כְּמַלְאַךְ הָאֱלֹהִים, like the messenger of God"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "Mephibosheth",
+    "ref": "2Sam.19.25",
+    "note": "his unkempt state from the king's departure to his return is reported"
+   }
+  ],
+  "subject": [
+   "humanity",
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "loyalty",
+   "slander",
+   "land",
+   "mourning"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָמָה",
+    "gloss": "deceive"
+   },
+   {
+    "lemma": "רָגַל",
+    "gloss": "slander"
+   },
+   {
+    "lemma": "מַלְאָךְ",
+    "gloss": "messenger"
+   },
+   {
+    "lemma": "שָׂדֶה",
+    "gloss": "field"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Jerusalem, on the king's return",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.16.3",
+    "type": "back_reference",
+    "note": "Ziba's earlier report about Mephibosheth"
+   },
+   {
+    "ref": "2Sam.14.17",
+    "type": "formula",
+    "note": "כְּמַלְאַךְ הָאֱלֹהִים כֵּן אֲדֹנִי הַמֶּלֶךְ"
+   },
+   {
+    "ref": "2Sam.9.7",
+    "type": "back_reference",
+    "note": "eating at the king's table: וְאַתָּה תֹּאכַל לֶחֶם עַל־שֻׁלְחָנִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "the text does not state whether Ziba or Mephibosheth spoke truly",
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.32a",
+  "ref": "2Sam.19.32",
+  "end": "2Sam.19.33",
+  "heb": "וּבַרְזִלַּי זָקֵן מְאֹד בֶּן־שְׁמֹנִים שָׁנָה וְהוּא־כִלְכַּל אֶת־הַמֶּלֶךְ בְּשִׁיבָתוֹ בְמַחֲנַיִם כִּי־אִישׁ גָּדוֹל הוּא מְאֹד",
+  "gloss": "And Barzillai was very old, a son of eighty years, and he had provided for the king during his stay in Mahanaim, for he was a very great man",
+  "claim": "The narrator states that Barzillai the Gileadite came down from Rogelim to escort the king over the Jordan; he was eighty years old, had provisioned the king at Mahanaim, and was a very great man.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Barzillai",
+    "ref": "2Sam.19.33",
+    "note": "כִּי־אִישׁ גָּדוֹל הוּא מְאֹד"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "hospitality",
+   "old age",
+   "wealth"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כּוּל",
+    "gloss": "provide, sustain"
+   },
+   {
+    "lemma": "זָקֵן",
+    "gloss": "old"
+   },
+   {
+    "lemma": "גָּדוֹל",
+    "gloss": "great"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "disjunctive clauses describing a character"
+  },
+  "setting": "the Jordan, from Rogelim",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.17.27",
+    "type": "back_reference",
+    "note": "וּבַרְזִלַּי הַגִּלְעָדִי מֵרֹגְלִים among those who supplied David at Mahanaim"
+   }
+  ],
+  "divergence": "19.32 ketiv בירדן, qere הַיַּרְדֵּן. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.34a",
+  "ref": "2Sam.19.34",
+  "end": "2Sam.19.40",
+  "heb": "כַּמָּה יְמֵי שְׁנֵי חַיַּי כִּי־אֶעֱלֶה אֶת־הַמֶּלֶךְ יְרוּשָׁלִָם … בֶּן־שְׁמֹנִים שָׁנָה אָנֹכִי הַיּוֹם הַאֵדַע בֵּין־טוֹב לְרָע אִם־יִטְעַם עַבְדְּךָ אֶת־אֲשֶׁר אֹכַל וְאֶת־אֲשֶׁר אֶשְׁתֶּה אִם־אֶשְׁמַע עוֹד בְּקוֹל שָׁרִים וְשָׁרוֹת … יָשָׁב־נָא עַבְדְּךָ וְאָמֻת בְּעִירִי עִם קֶבֶר אָבִי וְאִמִּי … אִתִּי יַעֲבֹר כִּמְהָם וַאֲנִי אֶעֱשֶׂה־לּוֹ אֶת־הַטּוֹב בְּעֵינֶיךָ וְכֹל אֲשֶׁר־תִּבְחַר עָלַי אֶעֱשֶׂה־לָּךְ",
+  "gloss": "How many are the days of the years of my life, that I should go up with the king to Jerusalem? … A son of eighty years am I today; can I know between good and evil? Can your servant taste what I eat and what I drink? Can I still hear the voice of singing men and singing women? … Let your servant return and I will die in my city by the grave of my father and my mother … With me Chimham shall cross over, and I will do for him what is good in your eyes, and all that you choose of me I will do for you",
+  "claim": "David invites Barzillai to live at his expense in Jerusalem; Barzillai declines because at eighty he can no longer discern, taste or hear singing and would be a burden, and asks to die in his own city by his parents' grave, offering Chimham in his place; the king agrees, kisses and blesses him, and he returns home.",
+  "speaker": {
+   "type": "human",
+   "name": "Barzillai",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "old age",
+   "hospitality",
+   "death",
+   "blessing"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "טָעַם",
+    "gloss": "taste"
+   },
+   {
+    "lemma": "קֶבֶר",
+    "gloss": "grave"
+   },
+   {
+    "lemma": "גָּמַל",
+    "gloss": "repay"
+   },
+   {
+    "lemma": "בָּרַךְ",
+    "gloss": "bless"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "the Jordan crossing",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.19.41a",
+  "ref": "2Sam.19.41",
+  "end": "2Sam.19.44",
+  "heb": "מַדּוּעַ גְּנָבוּךָ אַחֵינוּ אִישׁ יְהוּדָה וַיַּעֲבִרוּ אֶת־הַמֶּלֶךְ וְאֶת־בֵּיתוֹ אֶת־הַיַּרְדֵּן … כִּי־קָרוֹב הַמֶּלֶךְ אֵלַי וְלָמָּה זֶּה חָרָה לְךָ עַל־הַדָּבָר הַזֶּה הֶאָכוֹל אָכַלְנוּ מִן־הַמֶּלֶךְ אִם־נִשֵּׂאת נִשָּׂא לָנוּ … עֶשֶׂר־יָדוֹת לִי בַמֶּלֶךְ וְגַם־בְּדָוִד אֲנִי מִמְּךָ וּמַדּוּעַ הֱקִלֹּתַנִי וְלֹא־הָיָה דְבָרִי רִאשׁוֹן לִי לְהָשִׁיב אֶת־מַלְכִּי וַיִּקֶשׁ דְּבַר־אִישׁ יְהוּדָה מִדְּבַר אִישׁ יִשְׂרָאֵל",
+  "gloss": "Why have our brothers the men of Judah stolen you and brought the king and his house over the Jordan? … For the king is near to me; why is this anger to you? Have we eaten at all from the king, or has anything been carried to us? … I have ten hands in the king, and also in David I am more than you; why have you despised me, and was not my word first for me to bring back my king? And the word of the men of Judah was harder than the word of the men of Israel",
+  "claim": "The narrator reports that the men of Israel complained that Judah had 'stolen' the king; Judah answered that the king was their near kin and they had gained nothing; Israel replied that it had ten shares in the king and had spoken first, and Judah's words were harsher than Israel's.",
+  "speaker": {
+   "type": "collective",
+   "name": "the men of Israel and the men of Judah",
+   "mediator": null
+  },
+  "addressee": "each other and the king",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "kingship",
+   "tribe",
+   "quarrel"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גָּנַב",
+    "gloss": "steal"
+   },
+   {
+    "lemma": "קָרוֹב",
+    "gloss": "near (kin)"
+   },
+   {
+    "lemma": "יָד",
+    "gloss": "hand, share"
+   },
+   {
+    "lemma": "קָשָׁה",
+    "gloss": "be hard"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Gilgal, after the crossing",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "עֶשֶׂר־יָדוֹת לִי בַמֶּלֶךְ וְגַם־בְּדָוִד אֲנִי מִמְּךָ",
+   "note": "Israel claims ten shares in the king and a greater claim on David than Judah; the narrator adds that Judah's word was harder than Israel's"
+  },
+  "links": [],
+  "divergence": "19.41 ketiv ויעברו, qere הֶעֱבִירוּ; 19.44 LXX reflects 'firstborn' (בְּכוֹר) for בְּדָוִד. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.20.1a",
+  "ref": "2Sam.20.1",
+  "end": "2Sam.20.2",
+  "heb": "וְשָׁם נִקְרָא אִישׁ בְּלִיַּעַל וּשְׁמוֹ שֶׁבַע בֶּן־בִּכְרִי אִישׁ יְמִינִי וַיִּתְקַע בַּשֹּׁפָר וַיֹּאמֶר אֵין־לָנוּ חֵלֶק בְּדָוִד וְלֹא נַחֲלָה־לָנוּ בְּבֶן־יִשַׁי אִישׁ לְאֹהָלָיו יִשְׂרָאֵל … וְאִישׁ יְהוּדָה דָּבְקוּ בְמַלְכָּם מִן־הַיַּרְדֵּן וְעַד־יְרוּשָׁלִָם",
+  "gloss": "And there happened to be there a worthless man, and his name was Sheba son of Bichri, a Benjaminite, and he blew the shofar and said: We have no portion in David and no inheritance for us in the son of Jesse; every man to his tents, Israel … and the men of Judah clung to their king from the Jordan to Jerusalem",
+  "claim": "The narrator states that a worthless man, Sheba son of Bichri of Benjamin, blew the shofar and declared that Israel had no portion in David, so that all Israel went up from following David after Sheba, while Judah clung to its king from the Jordan to Jerusalem.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Sheba son of Bichri",
+    "ref": "2Sam.20.1",
+    "note": "אִישׁ בְּלִיַּעַל"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "rebellion",
+   "inheritance",
+   "kingship",
+   "tribe"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בְּלִיַּעַל",
+    "gloss": "worthlessness"
+   },
+   {
+    "lemma": "חֵלֶק",
+    "gloss": "portion"
+   },
+   {
+    "lemma": "נַחֲלָה",
+    "gloss": "inheritance"
+   },
+   {
+    "lemma": "דָּבַק",
+    "gloss": "cling"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "Gilgal, immediately after the dispute of 19.41-44",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Kgs.12.16",
+    "type": "repetition",
+    "note": "near-verbatim cry: אֵין־לָנוּ חֵלֶק בְּדָוִד וְלֹא־נַחֲלָה בְּבֶן־יִשַׁי לְאֹהָלֶיךָ יִשְׂרָאֵל"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.20.3a",
+  "ref": "2Sam.20.3",
+  "end": "2Sam.20.3",
+  "heb": "וַיִּקַּח הַמֶּלֶךְ אֵת עֶשֶׂר־נָשִׁים פִּלַגְשִׁים אֲשֶׁר הִנִּיחַ לִשְׁמֹר הַבַּיִת וַיִּתְּנֵם בֵּית־מִשְׁמֶרֶת וַיְכַלְכְּלֵם וַאֲלֵיהֶם לֹא־בָא וַתִּהְיֶינָה צְרֻרוֹת עַד־יוֹם מֻתָן אַלְמְנוּת חַיּוּת",
+  "gloss": "and the king took the ten women, concubines, whom he had left to keep the house, and put them in a house of guard and provided for them, but to them he did not go in; and they were shut up until the day of their death, in widowhood of life",
+  "claim": "The narrator states that on returning to Jerusalem David placed the ten concubines he had left to keep the house under guard, provided for them but did not go in to them, and they lived shut up as widows until their death.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "concubine",
+   "widowhood",
+   "marriage"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "פִּלֶגֶשׁ",
+    "gloss": "concubine"
+   },
+   {
+    "lemma": "אַלְמְנוּת",
+    "gloss": "widowhood"
+   },
+   {
+    "lemma": "צָרַר",
+    "gloss": "shut up"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "Jerusalem, the king's house",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.15.16",
+    "type": "back_reference",
+    "note": "אֵת עֶשֶׂר נָשִׁים פִּלַגְשִׁים לִשְׁמֹר הַבָּיִת"
+   },
+   {
+    "ref": "2Sam.16.22",
+    "type": "back_reference",
+    "note": "Absalom went in to his father's concubines"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "the hapax phrase אַלְמְנוּת חַיּוּת is uncertain in construction"
+  }
+ },
+ {
+  "id": "2Sam.20.4a",
+  "ref": "2Sam.20.4",
+  "end": "2Sam.20.7",
+  "heb": "הַזְעֶק־לִי אֶת־אִישׁ־יְהוּדָה שְׁלֹשֶׁת יָמִים … וַיֵּלֶךְ עֲמָשָׂא לְהַזְעִיק אֶת־יְהוּדָה וייחר מִן־הַמּוֹעֵד אֲשֶׁר יְעָדוֹ … עַתָּה יֵרַע לָנוּ שֶׁבַע בֶּן־בִּכְרִי מִן־אַבְשָׁלוֹם אַתָּה קַח אֶת־עַבְדֵי אֲדֹנֶיךָ וּרְדֹף אַחֲרָיו פֶּן־מָצָא לוֹ עָרִים בְּצֻרוֹת וְהִצִּיל עֵינֵנוּ",
+  "gloss": "Summon for me the men of Judah within three days … and Amasa went to summon Judah, and he delayed beyond the appointed time which he had appointed him … Now Sheba son of Bichri will do us more harm than Absalom; you, take your lord's servants and pursue after him, lest he find for himself fortified cities and snatch away our eye",
+  "claim": "David orders Amasa to muster Judah within three days; Amasa delays past the appointed time; David tells Abishai that Sheba will do more harm than Absalom and orders pursuit with Joab's men, the Cherethites, Pelethites and the mighty men.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "Amasa; Abishai",
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "rebellion",
+   "command"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "זָעַק",
+    "gloss": "summon"
+   },
+   {
+    "lemma": "מוֹעֵד",
+    "gloss": "appointed time"
+   },
+   {
+    "lemma": "רָדַף",
+    "gloss": "pursue"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Jerusalem",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "עַתָּה יֵרַע לָנוּ שֶׁבַע בֶּן־בִּכְרִי מִן־אַבְשָׁלוֹם",
+   "note": "David ranks Sheba's threat as worse than Absalom's"
+  },
+  "links": [],
+  "divergence": "20.5 ketiv וייחר, qere וַיּוֹחֶר. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "the idiom וְהִצִּיל עֵינֵנוּ (20.6) is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.20.8a",
+  "ref": "2Sam.20.8",
+  "end": "2Sam.20.13",
+  "heb": "הֲשָׁלוֹם אַתָּה אָחִי וַתֹּחֶז יַד־יְמִין יוֹאָב בִּזְקַן עֲמָשָׂא לִנְשָׁק־לוֹ … וַעֲמָשָׂא לֹא־נִשְׁמַר בַּחֶרֶב אֲשֶׁר בְּיַד־יוֹאָב וַיַּכֵּהוּ בָהּ אֶל־הַחֹמֶשׁ וַיִּשְׁפֹּךְ מֵעָיו אַרְצָה וְלֹא־שָׁנָה לוֹ וַיָּמֹת … מִי אֲשֶׁר חָפֵץ בְּיוֹאָב וּמִי אֲשֶׁר־לְדָוִד אַחֲרֵי יוֹאָב",
+  "gloss": "Is it peace with you, my brother? And Joab's right hand took hold of Amasa's beard to kiss him … and Amasa was not on guard against the sword which was in Joab's hand, and he struck him with it in the belly and poured out his innards to the ground and did not repeat it to him, and he died … Whoever delights in Joab and whoever is for David, after Joab!",
+  "claim": "The narrator states that at the great stone in Gibeon Joab, with a sword fastened at his waist that fell out, greeted Amasa as brother, took his beard as if to kiss him and killed him with a single stroke to the belly; one of Joab's young men rallied the troops to Joab, and once Amasa's body was moved from the road and covered, all passed on after Sheba.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "murder",
+   "war",
+   "deceit"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חֹמֶשׁ",
+    "gloss": "belly"
+   },
+   {
+    "lemma": "נָשַׁק",
+    "gloss": "kiss"
+   },
+   {
+    "lemma": "חֶרֶב",
+    "gloss": "sword"
+   },
+   {
+    "lemma": "מְסִלָּה",
+    "gloss": "highway"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "the great stone at Gibeon",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.3.27",
+    "type": "callback",
+    "note": "Joab struck Abner שָׁם הַחֹמֶשׁ, the same rare word for the fatal blow"
+   },
+   {
+    "ref": "2Sam.2.23",
+    "type": "callback",
+    "note": "אֶל־הַחֹמֶשׁ in the death of Asahel"
+   }
+  ],
+  "divergence": "20.8 ketiv ועלו, qere וְעָלָיו. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "the description of Joab's dress and the falling sword in 20.8 is syntactically difficult"
+  }
+ },
+ {
+  "id": "2Sam.20.14a",
+  "ref": "2Sam.20.14",
+  "end": "2Sam.20.15",
+  "heb": "וַיָּצֻרוּ עָלָיו בְּאָבֵלָה בֵּית הַמַּעֲכָה וַיִּשְׁפְּכוּ סֹלְלָה אֶל־הָעִיר וַתַּעֲמֹד בַּחֵל וְכָל־הָעָם אֲשֶׁר אֶת־יוֹאָב מַשְׁחִיתִם לְהַפִּיל הַחוֹמָה",
+  "gloss": "and they besieged him in Abel of Beth-maacah and poured out a siege ramp against the city, and it stood against the rampart, and all the people with Joab were battering to bring down the wall",
+  "claim": "The narrator states that Sheba passed through all the tribes of Israel to Abel Beth-maacah, and Joab's forces besieged him there with a siege ramp against the city and battered the wall.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "siege",
+   "city",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צוּר",
+    "gloss": "besiege"
+   },
+   {
+    "lemma": "סֹלְלָה",
+    "gloss": "siege ramp"
+   },
+   {
+    "lemma": "חוֹמָה",
+    "gloss": "wall"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "Abel Beth-maacah in the far north",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "20.14 ketiv ויקלהו, qere וַיִּקָּהֲלוּ; הַבֵּרִים is uncertain (LXX reflects 'Bichrites', הַבִּכְרִים). Unverified.",
+  "metaCandidate": "Tel Abel Beth Maacah (excavated site in the upper Hula valley)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "identity of וְכָל־הַבֵּרִים (20.14) is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.20.16a",
+  "ref": "2Sam.20.16",
+  "end": "2Sam.20.19",
+  "heb": "וַתִּקְרָא אִשָּׁה חֲכָמָה מִן־הָעִיר שִׁמְעוּ שִׁמְעוּ אִמְרוּ־נָא אֶל־יוֹאָב קְרַב עַד־הֵנָּה וַאֲדַבְּרָה אֵלֶיךָ … דַּבֵּר יְדַבְּרוּ בָרִאשֹׁנָה לֵאמֹר שָׁאֹל יְשָׁאֲלוּ בְּאָבֵל וְכֵן הֵתַמּוּ … אָנֹכִי שְׁלֻמֵי אֱמוּנֵי יִשְׂרָאֵל אַתָּה מְבַקֵּשׁ לְהָמִית עִיר וְאֵם בְּיִשְׂרָאֵל לָמָּה תְבַלַּע נַחֲלַת יְהוָה",
+  "gloss": "And a wise woman called from the city: Hear, hear … They used to say in former times: Let them surely ask in Abel, and so they finished … I am of the peaceable, the faithful of Israel; you seek to kill a city and a mother in Israel; why would you swallow up the inheritance of YHWH?",
+  "claim": "A wise woman of the city calls Joab, states that Abel was formerly known as a place where counsel was sought and disputes settled, identifies herself among the peaceable and faithful of Israel, and asks why he would destroy a mother-city in Israel and swallow up YHWH's inheritance.",
+  "speaker": {
+   "type": "human",
+   "name": "a wise woman of Abel",
+   "mediator": null
+  },
+  "addressee": "Joab",
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the woman of Abel",
+    "ref": "2Sam.20.16",
+    "note": "אִשָּׁה חֲכָמָה"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "wisdom",
+   "city",
+   "inheritance",
+   "peace"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָכָם",
+    "gloss": "wise"
+   },
+   {
+    "lemma": "אֵם",
+    "gloss": "mother"
+   },
+   {
+    "lemma": "נַחֲלָה",
+    "gloss": "inheritance"
+   },
+   {
+    "lemma": "בָּלַע",
+    "gloss": "swallow"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Abel Beth-maacah under siege",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": "20.18-19 LXX reflects a longer saying ('ask in Abel and in Dan whether what the faithful of Israel established has ceased'). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "the proverb in 20.18 is terse and its sense uncertain"
+  }
+ },
+ {
+  "id": "2Sam.20.20a",
+  "ref": "2Sam.20.20",
+  "end": "2Sam.20.22",
+  "heb": "חָלִילָה חָלִילָה לִי אִם־אֲבַלַּע וְאִם־אַשְׁחִית … כִּי אִישׁ מֵהַר אֶפְרַיִם שֶׁבַע בֶּן־בִּכְרִי שְׁמוֹ נָשָׂא יָדוֹ בַּמֶּלֶךְ בְּדָוִד תְּנוּ־אֹתוֹ לְבַדּוֹ וְאֵלְכָה מֵעַל הָעִיר וַתֹּאמֶר הָאִשָּׁה אֶל־יוֹאָב הִנֵּה רֹאשׁוֹ מֻשְׁלָךְ אֵלֶיךָ בְּעַד הַחוֹמָה … וַתָּבוֹא הָאִשָּׁה אֶל־כָּל־הָעָם בְּחָכְמָתָהּ וַיִּכְרְתוּ אֶת־רֹאשׁ שֶׁבַע בֶּן־בִּכְרִי וַיַּשְׁלִכוּ אֶל־יוֹאָב",
+  "gloss": "Far be it, far be it from me that I should swallow up or destroy … but a man from the hill country of Ephraim, Sheba son of Bichri his name, has lifted his hand against the king, against David; give him alone and I will go away from the city. And the woman said to Joab: Behold, his head will be thrown to you over the wall … and the woman went to all the people in her wisdom, and they cut off the head of Sheba son of Bichri and threw it to Joab",
+  "claim": "Joab disavows destroying the city and asks only for Sheba, who rebelled against King David; the woman promises his head, persuades the people by her wisdom, and they throw Sheba's head over the wall; Joab blows the shofar, the army disperses, and he returns to the king in Jerusalem.",
+  "speaker": {
+   "type": "human",
+   "name": "Joab",
+   "mediator": null
+  },
+  "addressee": "the wise woman",
+  "evaluations": [
+   {
+    "evaluator": "Joab",
+    "of": "Sheba son of Bichri",
+    "ref": "2Sam.20.21",
+    "note": "נָשָׂא יָדוֹ בַּמֶּלֶךְ, he lifted his hand against the king"
+   },
+   {
+    "evaluator": "narrator",
+    "of": "the woman of Abel",
+    "ref": "2Sam.20.22",
+    "note": "she acted בְּחָכְמָתָהּ"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "rebellion",
+   "wisdom",
+   "death"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָלִילָה",
+    "gloss": "far be it"
+   },
+   {
+    "lemma": "חָכְמָה",
+    "gloss": "wisdom"
+   },
+   {
+    "lemma": "רֹאשׁ",
+    "gloss": "head"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Abel Beth-maacah",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.20.23a",
+  "ref": "2Sam.20.23",
+  "end": "2Sam.20.26",
+  "heb": "וְיוֹאָב אֶל כָּל־הַצָּבָא יִשְׂרָאֵל וּבְנָיָה בֶּן־יְהוֹיָדָע עַל־הכרי וְעַל־הַפְּלֵתִי … וַאֲדֹרָם עַל־הַמַּס וִיהוֹשָׁפָט בֶּן־אֲחִילוּד הַמַּזְכִּיר … ושיא סֹפֵר וְצָדוֹק וְאֶבְיָתָר כֹּהֲנִים … וְגַם עִירָא הַיָּאִרִי הָיָה כֹהֵן לְדָוִד",
+  "gloss": "And Joab was over all the army of Israel, and Benaiah son of Jehoiada over the Cherethites and over the Pelethites … and Adoram over the forced labour, and Jehoshaphat son of Ahilud the recorder … and Sheva the scribe, and Zadok and Abiathar priests … and also Ira the Jairite was a priest to David",
+  "claim": "The narrator lists David's officials: Joab over the army, Benaiah over the Cherethites and Pelethites, Adoram over the forced labour, Jehoshaphat the recorder, Sheva the scribe, Zadok and Abiathar priests, and Ira the Jairite a priest to David.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "administration",
+   "priest",
+   "forced labour"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מַס",
+    "gloss": "forced labour"
+   },
+   {
+    "lemma": "מַזְכִּיר",
+    "gloss": "recorder"
+   },
+   {
+    "lemma": "סֹפֵר",
+    "gloss": "scribe"
+   },
+   {
+    "lemma": "כֹּהֵן",
+    "gloss": "priest"
+   }
+  ],
+  "form": {
+   "label": "list",
+   "criterion": "verbless clauses naming officials and offices"
+  },
+  "setting": "David's court after the restoration",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.8.16",
+    "type": "repetition",
+    "note": "parallel list: וְיוֹאָב ... עַל־הַצָּבָא וִיהוֹשָׁפָט בֶּן־אֲחִילוּד מַזְכִּיר"
+   },
+   {
+    "ref": "1Kgs.4.6",
+    "type": "repetition",
+    "note": "וַאֲדֹנִירָם ... עַל־הַמַּס"
+   }
+  ],
+  "divergence": "20.23 ketiv הכרי, qere הַכְּרֵתִי; 20.25 ketiv ושיא, qere שְׁוָא; 2Sam.8.17 has שְׂרָיָה. Unverified.",
+  "metaCandidate": "Near Eastern court titles (recorder, scribe, overseer of corvée) in Egyptian and Levantine administration",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.21.1a",
+  "ref": "2Sam.21.1",
+  "end": "2Sam.21.1",
+  "heb": "וַיְהִי רָעָב בִּימֵי דָוִד שָׁלֹשׁ שָׁנִים שָׁנָה אַחֲרֵי שָׁנָה וַיְבַקֵּשׁ דָּוִד אֶת־פְּנֵי יְהוָה  וַיֹּאמֶר יְהוָה אֶל־שָׁאוּל וְאֶל־בֵּית הַדָּמִים עַל־אֲשֶׁר־הֵמִית אֶת־הַגִּבְעֹנִים",
+  "gloss": "And there was a famine in the days of David three years, year after year, and David sought the face of YHWH; and YHWH said: Because of Saul and because of the house of blood, because he put the Gibeonites to death",
+  "claim": "The narrator states that a famine lasted three successive years in David's days; David sought YHWH's face, and YHWH declares that it is on account of Saul and his bloodguilty house, because he killed the Gibeonites.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [
+   {
+    "evaluator": "God",
+    "of": "Saul and his house",
+    "ref": "2Sam.21.1",
+    "note": "בֵּית הַדָּמִים: a house of bloodguilt, for killing the Gibeonites"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "famine",
+   "bloodguilt",
+   "oracle"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָעָב",
+    "gloss": "famine"
+   },
+   {
+    "lemma": "בִּקֵּשׁ פְּנֵי",
+    "gloss": "seek the face"
+   },
+   {
+    "lemma": "דָּמִים",
+    "gloss": "blood(guilt)"
+   }
+  ],
+  "form": {
+   "label": "narrative with divine oracle",
+   "criterion": "wayyiqtol chain; inquiry followed by divine speech"
+  },
+  "setting": "the days of David; time not specified",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "when Saul killed the Gibeonites is not narrated elsewhere in the text",
+  "flag": null
+ },
+ {
+  "id": "2Sam.21.2a",
+  "ref": "2Sam.21.2",
+  "end": "2Sam.21.6",
+  "heb": "וְהַגִּבְעֹנִים לֹא מִבְּנֵי יִשְׂרָאֵל הֵמָּה כִּי אִם־מִיֶּתֶר הָאֱמֹרִי וּבְנֵי יִשְׂרָאֵל נִשְׁבְּעוּ לָהֶם וַיְבַקֵּשׁ שָׁאוּל לְהַכֹּתָם בְּקַנֹּאתוֹ לִבְנֵי־יִשְׂרָאֵל וִיהוּדָה … מָה אֶעֱשֶׂה לָכֶם וּבַמָּה אֲכַפֵּר וּבָרְכוּ אֶת־נַחֲלַת יְהוָה … ינתן־לָנוּ שִׁבְעָה אֲנָשִׁים מִבָּנָיו וְהוֹקַעֲנוּם לַיהוָה בְּגִבְעַת שָׁאוּל בְּחִיר יְהוָה … וַיֹּאמֶר הַמֶּלֶךְ אֲנִי אֶתֵּן",
+  "gloss": "and the Gibeonites were not of the sons of Israel but of the remnant of the Amorite, and the sons of Israel had sworn to them, and Saul sought to strike them in his zeal for the sons of Israel and Judah … What shall I do for you, and with what shall I make atonement, that you may bless the inheritance of YHWH? … Let seven men of his sons be given to us and we will expose them to YHWH in Gibeah of Saul, the chosen of YHWH … and the king said: I will give",
+  "claim": "The narrator explains that the Gibeonites were Amorite remnant protected by Israel's oath, whom Saul sought to destroy in zeal; David asks how to make atonement so they will bless YHWH's inheritance; they refuse silver or gold or the death of any Israelite and ask for seven of Saul's sons to be exposed before YHWH at Gibeah of Saul, and the king agrees.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Saul",
+    "ref": "2Sam.21.2",
+    "note": "he sought to strike the Gibeonites בְּקַנֹּאתוֹ, in his zeal"
+   },
+   {
+    "evaluator": "the Gibeonites",
+    "of": "Saul",
+    "ref": "2Sam.21.5",
+    "note": "the man who consumed us and planned to destroy us"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "law",
+   "humanity"
+  ],
+  "topics": [
+   "atonement",
+   "oath",
+   "bloodguilt",
+   "execution"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "כִּפֶּר",
+    "gloss": "make atonement"
+   },
+   {
+    "lemma": "שְׁבוּעָה",
+    "gloss": "oath"
+   },
+   {
+    "lemma": "יָקַע",
+    "gloss": "expose, execute"
+   },
+   {
+    "lemma": "קִנְאָה",
+    "gloss": "zeal"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "David's court; Gibeah of Saul",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "וּבָרְכוּ אֶת־נַחֲלַת יְהוָה",
+    "gloss": "and (that you may) bless the inheritance of YHWH",
+    "class": "purpose",
+    "who": "David"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Josh.9.15",
+    "type": "back_reference",
+    "note": "the oath to the Gibeonites: וַיִּשָּׁבְעוּ לָהֶם נְשִׂיאֵי הָעֵדָה"
+   },
+   {
+    "ref": "1Sam.10.24",
+    "type": "callback",
+    "note": "Saul as בָּחַר־בּוֹ יְהוָה; here בְּחִיר יְהוָה"
+   }
+  ],
+  "divergence": "21.4 ketiv לי, qere לָנוּ; 21.6 ketiv ינתן, qere יֻתַּן; LXX reflects 'on the mountain of YHWH' (בְּהַר יְהוָה) for בְּחִיר יְהוָה. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "בְּחִיר יְהוָה in 21.6 is textually doubtful; meaning of יָקַע (expose, impale or dislocate) uncertain"
+  }
+ },
+ {
+  "id": "2Sam.21.7a",
+  "ref": "2Sam.21.7",
+  "end": "2Sam.21.9",
+  "heb": "וַיַּחְמֹל הַמֶּלֶךְ עַל־מְפִי־בֹשֶׁת בֶּן־יְהוֹנָתָן בֶּן־שָׁאוּל … וְאֶת־חֲמֵשֶׁת בְּנֵי מִיכַל בַּת־שָׁאוּל אֲשֶׁר יָלְדָה לְעַדְרִיאֵל בֶּן־בַּרְזִלַּי הַמְּחֹלָתִי … וַיֹּקִיעֻם בָּהָר לִפְנֵי יְהוָה וַיִּפְּלוּ שבעתים יָחַד והם הֻמְתוּ בִּימֵי קָצִיר בָּרִאשֹׁנִים תחלת קְצִיר שְׂעֹרִים",
+  "gloss": "And the king spared Mephibosheth son of Jonathan son of Saul because of the oath of YHWH that was between them, between David and Jonathan son of Saul … and the five sons of Michal daughter of Saul whom she bore to Adriel son of Barzillai the Meholathite … and they exposed them on the mountain before YHWH … in the first days of harvest, the beginning of barley harvest",
+  "claim": "The narrator states that David spared Mephibosheth because of the oath of YHWH between David and Jonathan, and handed over Rizpah's two sons by Saul and the five sons of Michal by Adriel, whom the Gibeonites executed before YHWH on the mountain at the beginning of barley harvest.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "oath",
+   "execution",
+   "harvest"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָמַל",
+    "gloss": "spare"
+   },
+   {
+    "lemma": "שְׁבוּעָה",
+    "gloss": "oath"
+   },
+   {
+    "lemma": "קָצִיר",
+    "gloss": "harvest"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "Gibeah/Gibeon, beginning of barley harvest",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Sam.20.42",
+    "type": "back_reference",
+    "note": "the oath: נִשְׁבַּעְנוּ שְׁנֵינוּ אֲנַחְנוּ בְּשֵׁם יְהוָה"
+   },
+   {
+    "ref": "1Sam.18.19",
+    "type": "callback",
+    "note": "Merab was given לְעַדְרִיאֵל הַמְּחֹלָתִי"
+   }
+  ],
+  "divergence": "21.8 MT 'Michal'; some Hebrew MSS and LXX witnesses read 'Merab' (cf. 1Sam.18.19); 21.9 ketiv שבעתים, qere שְׁבַעְתָּם; ketiv והם, qere וְהֵמָּה; ketiv תחלת, qere בִּתְחִלַּת. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "MT Michal versus Merab (married to Adriel in 1Sam.18.19)"
+  }
+ },
+ {
+  "id": "2Sam.21.10a",
+  "ref": "2Sam.21.10",
+  "end": "2Sam.21.14",
+  "heb": "וַתִּקַּח רִצְפָּה בַת־אַיָּה אֶת־הַשַּׂק וַתַּטֵּהוּ לָהּ אֶל־הַצּוּר מִתְּחִלַּת קָצִיר עַד נִתַּךְ־מַיִם עֲלֵיהֶם מִן־הַשָּׁמָיִם וְלֹא־נָתְנָה עוֹף הַשָּׁמַיִם לָנוּחַ עֲלֵיהֶם יוֹמָם וְאֶת־חַיַּת הַשָּׂדֶה לָיְלָה … וַיִּקַּח אֶת־עַצְמוֹת שָׁאוּל וְאֶת־עַצְמוֹת יְהוֹנָתָן בְּנוֹ מֵאֵת בַּעֲלֵי יָבֵישׁ גִּלְעָד אֲשֶׁר גָּנְבוּ אֹתָם מֵרְחֹב בֵּית־שַׁן אֲשֶׁר תלום שם הפלשתים בְּיוֹם הַכּוֹת פְּלִשְׁתִּים אֶת־שָׁאוּל בַּגִּלְבֹּעַ … וַיִּקְבְּרוּ אֶת־עַצְמוֹת־שָׁאוּל וִיהוֹנָתָן־בְּנוֹ בְּאֶרֶץ בִּנְיָמִן בְּצֵלָע בְּקֶבֶר קִישׁ אָבִיו וַיַּעֲשׂוּ כֹּל אֲשֶׁר־צִוָּה הַמֶּלֶךְ וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ אַחֲרֵי־כֵן",
+  "gloss": "And Rizpah daughter of Aiah took sackcloth and spread it for herself on the rock from the beginning of harvest until water poured on them from the heavens, and she did not let the birds of the heavens rest on them by day nor the beasts of the field by night … and he took the bones of Saul and the bones of Jonathan his son from the lords of Jabesh-gilead, who had stolen them from the square of Beth-shan where the Philistines had hung them on the day the Philistines struck Saul at Gilboa … and they buried the bones of Saul and Jonathan his son in the land of Benjamin in Zela in the grave of Kish his father, and they did all that the king commanded; and God was entreated for the land after that",
+  "claim": "The narrator states that Rizpah guarded the bodies from birds and beasts from harvest until the rain; when told, David retrieved the bones of Saul and Jonathan from Jabesh-gilead, gathered the bones of the executed, and buried Saul and Jonathan in Kish's tomb at Zela in Benjamin; after this God responded to prayer for the land.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "Rizpah",
+    "ref": "2Sam.21.10",
+    "note": "her vigil over the dead is narrated in detail and reported to David"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "burial",
+   "mourning",
+   "rain",
+   "famine"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שַׂק",
+    "gloss": "sackcloth"
+   },
+   {
+    "lemma": "עֶצֶם",
+    "gloss": "bone"
+   },
+   {
+    "lemma": "קֶבֶר",
+    "gloss": "grave"
+   },
+   {
+    "lemma": "עָתַר",
+    "gloss": "be entreated"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "Gibeah, Jabesh-gilead, Zela in Benjamin",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Sam.31.10",
+    "type": "back_reference",
+    "note": "the Philistines fastened Saul's body בְּחוֹמַת בֵּית שָׁן; Jabesh men took the bodies (1Sam.31.12)"
+   },
+   {
+    "ref": "2Sam.24.25",
+    "type": "formula",
+    "note": "וַיֵּעָתֵר יְהוָה לָאָרֶץ"
+   }
+  ],
+  "divergence": "21.12 ketiv תלום שם הפלשתים, qere תְּלָאוּם שָׁם פְּלִשְׁתִּים. Unverified.",
+  "metaCandidate": "Beth-shan (Tel Beth Shean) Iron Age strata; Jabesh-gilead location",
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.21.15a",
+  "ref": "2Sam.21.15",
+  "end": "2Sam.21.17",
+  "heb": "וישבו בְּנֹב אֲשֶׁר בִּילִידֵי הָרָפָה וּמִשְׁקַל קֵינוֹ שְׁלֹשׁ מֵאוֹת מִשְׁקַל נְחֹשֶׁת וְהוּא חָגוּר חֲדָשָׁה וַיֹּאמֶר לְהַכּוֹת אֶת־דָּוִד … אָז נִשְׁבְּעוּ אַנְשֵׁי־דָוִד לוֹ לֵאמֹר לֹא־תֵצֵא עוֹד אִתָּנוּ לַמִּלְחָמָה וְלֹא תְכַבֶּה אֶת־נֵר יִשְׂרָאֵל",
+  "gloss": "and Ishbi-benob, who was of the descendants of the Rapha, and the weight of his spear three hundred weight of bronze, and he was girded with a new (sword), and he said he would strike David … Then the men of David swore to him saying: You shall not go out again with us to battle, and you shall not quench the lamp of Israel",
+  "claim": "The narrator states that in another war with the Philistines David grew weary and Ishbi-benob, of the descendants of the Rapha, intended to kill him; Abishai came to his aid and killed the Philistine, and David's men swore that he would no longer go out with them to battle lest he quench the lamp of Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "David's men",
+    "of": "David",
+    "ref": "2Sam.21.17",
+    "note": "he is נֵר יִשְׂרָאֵל, the lamp of Israel"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "war",
+   "giant",
+   "oath",
+   "lamp"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָפָה",
+    "gloss": "Rapha"
+   },
+   {
+    "lemma": "נֵר",
+    "gloss": "lamp"
+   },
+   {
+    "lemma": "קַיִן",
+    "gloss": "spear"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "war with the Philistines",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.18.3",
+    "type": "callback",
+    "note": "again the men forbid the king to go out: לֹא תֵצֵא"
+   }
+  ],
+  "divergence": "21.16 ketiv וישבו, qere וְיִשְׁבִּי. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "חֲדָשָׁה ('new') in 21.16 lacks its noun; the object he was girded with is not stated"
+  }
+ },
+ {
+  "id": "2Sam.21.18a",
+  "ref": "2Sam.21.18",
+  "end": "2Sam.21.19",
+  "heb": "אָז הִכָּה סִבְּכַי הַחֻשָׁתִי אֶת־סַף אֲשֶׁר בִּילִדֵי הָרָפָה … וַיַּךְ אֶלְחָנָן בֶּן־יַעְרֵי אֹרְגִים בֵּית הַלַּחְמִי אֵת גָּלְיָת הַגִּתִּי וְעֵץ חֲנִיתוֹ כִּמְנוֹר אֹרְגִים",
+  "gloss": "then Sibbecai the Hushathite struck Saph, who was of the descendants of the Rapha … and Elhanan son of Jaare-oregim the Bethlehemite struck Goliath the Gittite, and the shaft of his spear was like a weavers' beam",
+  "claim": "The narrator states that in further battles at Gob Sibbecai the Hushathite killed Saph of the Rapha descendants, and Elhanan son of Jaare-oregim of Bethlehem killed Goliath the Gittite, whose spear shaft was like a weavers' beam.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "giant"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גָּלְיָת",
+    "gloss": "Goliath"
+   },
+   {
+    "lemma": "מְנוֹר",
+    "gloss": "beam"
+   },
+   {
+    "lemma": "אֹרֵג",
+    "gloss": "weaver"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "Gob, wars with the Philistines",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Sam.17.7",
+    "type": "repetition",
+    "note": "וְחֵץ חֲנִיתוֹ כִּמְנוֹר אֹרְגִים said of Goliath"
+   },
+   {
+    "ref": "1Chr.20.5",
+    "type": "repetition",
+    "note": "parallel: וַיַּךְ אֶלְחָנָן בֶּן־יעור אֶת־לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי"
+   }
+  ],
+  "divergence": "MT has Elhanan kill Goliath; 1Chr.20.5 reads 'Lahmi the brother of Goliath'; אֹרְגִים appears twice in the verse (likely dittography in the name). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "name יַעְרֵי אֹרְגִים and the relation to 1Sam.17 and 1Chr.20.5 are textually uncertain"
+  }
+ },
+ {
+  "id": "2Sam.21.20a",
+  "ref": "2Sam.21.20",
+  "end": "2Sam.21.22",
+  "heb": "וַיְהִי אִישׁ מדין וְאֶצְבְּעֹת יָדָיו וְאֶצְבְּעֹת רַגְלָיו שֵׁשׁ וָשֵׁשׁ עֶשְׂרִים וְאַרְבַּע מִסְפָּר וְגַם־הוּא יֻלַּד לְהָרָפָה … אֶת־אַרְבַּעַת אֵלֶּה יֻלְּדוּ לְהָרָפָה בְּגַת וַיִּפְּלוּ בְיַד־דָּוִד וּבְיַד עֲבָדָיו",
+  "gloss": "and there was a man of stature, and the fingers of his hands and the fingers of his feet six and six, twenty-four in number, and he too was born to the Rapha … These four were born to the Rapha in Gath, and they fell by the hand of David and by the hand of his servants",
+  "claim": "The narrator states that at Gath a man with six fingers and six toes on each hand and foot, also of the Rapha, taunted Israel and was killed by Jonathan son of David's brother Shimei, and summarizes that these four descendants of the Rapha in Gath fell by the hand of David and his servants.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "the man of Gath",
+    "ref": "2Sam.21.21",
+    "note": "וַיְחָרֵף אֶת־יִשְׂרָאֵל, he taunted Israel"
+   }
+  ],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "giant",
+   "body"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֶצְבַּע",
+    "gloss": "finger"
+   },
+   {
+    "lemma": "חֵרֵף",
+    "gloss": "taunt"
+   },
+   {
+    "lemma": "רָפָה",
+    "gloss": "Rapha"
+   }
+  ],
+  "form": {
+   "label": "narrative with summary",
+   "criterion": "wayyiqtol chain closed by summarizing clause אֶת־אַרְבַּעַת אֵלֶּה"
+  },
+  "setting": "Gath",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Sam.17.10",
+    "type": "callback",
+    "note": "the Philistine חֵרַפְתִּי אֶת־מַעַרְכוֹת יִשְׂרָאֵל"
+   },
+   {
+    "ref": "1Chr.20.6",
+    "type": "repetition",
+    "note": "parallel account of the six-fingered man"
+   }
+  ],
+  "divergence": "21.20 ketiv מדין, qere מָדוֹן; 21.21 ketiv שמעי, qere שִׁמְעָא. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.1a",
+  "ref": "2Sam.22.1",
+  "end": "2Sam.22.1",
+  "heb": "וַיְדַבֵּר דָּוִד לַיהוָה אֶת־דִּבְרֵי הַשִּׁירָה הַזֹּאת בְּיוֹם הִצִּיל יְהוָה אֹתוֹ מִכַּף כָּל־אֹיְבָיו וּמִכַּף שָׁאוּל",
+  "gloss": "And David spoke to YHWH the words of this song on the day YHWH delivered him from the hand of all his enemies and from the hand of Saul",
+  "claim": "The narrator states that David spoke the words of this song to YHWH on the day YHWH delivered him from all his enemies and from Saul.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "history_geography"
+  ],
+  "topics": [
+   "song",
+   "deliverance",
+   "enemy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שִׁירָה",
+    "gloss": "song"
+   },
+   {
+    "lemma": "נָצַל",
+    "gloss": "deliver"
+   }
+  ],
+  "form": {
+   "label": "superscription",
+   "criterion": "narrative heading naming speaker, genre (שִׁירָה) and occasion"
+  },
+  "setting": "after David's deliverance from his enemies and Saul",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.1",
+    "type": "repetition",
+    "note": "near-verbatim heading: אֲשֶׁר דִּבֶּר לַיהוָה אֶת־דִּבְרֵי הַשִּׁירָה הַזֹּאת בְּיוֹם הִצִּיל־יְהוָה אוֹתוֹ"
+   },
+   {
+    "ref": "Exod.15.1",
+    "type": "formula",
+    "note": "song-introduction formula with שִׁירָה הַזֹּאת"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.2a",
+  "ref": "2Sam.22.2",
+  "end": "2Sam.22.4",
+  "heb": "יְהוָה סַלְעִי וּמְצֻדָתִי וּמְפַלְטִי־לִי … אֱלֹהֵי צוּרִי אֶחֱסֶה־בּוֹ מָגִנִּי וְקֶרֶן יִשְׁעִי מִשְׂגַּבִּי וּמְנוּסִי מֹשִׁעִי מֵחָמָס תֹּשִׁעֵנִי … מְהֻלָּל אֶקְרָא יְהוָה וּמֵאֹיְבַי אִוָּשֵׁעַ",
+  "gloss": "YHWH is my crag and my stronghold and my deliverer for me … the God of my rock, I take refuge in him, my shield and the horn of my salvation, my high refuge and my place of flight, my saviour, from violence you save me … Worthy of praise, I call on YHWH, and from my enemies I am saved",
+  "claim": "David declares that YHWH is his crag, fortress, deliverer, rock, shield, horn of salvation and refuge who saves him from violence, and that calling on YHWH, who is to be praised, he is saved from his enemies.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "refuge",
+   "salvation",
+   "rock"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "סֶלַע",
+    "gloss": "crag"
+   },
+   {
+    "lemma": "צוּר",
+    "gloss": "rock"
+   },
+   {
+    "lemma": "מָגֵן",
+    "gloss": "shield"
+   },
+   {
+    "lemma": "יֶשַׁע",
+    "gloss": "salvation"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David (22.1)",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.3",
+    "type": "repetition",
+    "note": "יְהוָה סַלְעִי וּמְצוּדָתִי וּמְפַלְטִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.5a",
+  "ref": "2Sam.22.5",
+  "end": "2Sam.22.7",
+  "heb": "כִּי אֲפָפֻנִי מִשְׁבְּרֵי־מָוֶת נַחֲלֵי בְלִיַּעַל יְבַעֲתֻנִי … בַּצַּר־לִי אֶקְרָא יְהוָה וְאֶל־אֱלֹהַי אֶקְרָא וַיִּשְׁמַע מֵהֵיכָלוֹ קוֹלִי וְשַׁוְעָתִי בְּאָזְנָיו",
+  "gloss": "For the breakers of death surrounded me, the torrents of worthlessness terrified me … In my distress I call YHWH and to my God I call, and he heard from his temple my voice, and my cry was in his ears",
+  "claim": "David states that the waves of death, torrents of destruction and cords of Sheol surrounded him, that in distress he called to YHWH, and that YHWH heard his voice from his temple.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH (third person)",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "death",
+   "prayer",
+   "sheol"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מָוֶת",
+    "gloss": "death"
+   },
+   {
+    "lemma": "שְׁאוֹל",
+    "gloss": "Sheol"
+   },
+   {
+    "lemma": "הֵיכָל",
+    "gloss": "temple, palace"
+   },
+   {
+    "lemma": "שַׁוְעָה",
+    "gloss": "cry"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.5",
+    "type": "repetition",
+    "note": "parallel text (Ps.18 reads חֶבְלֵי־מָוֶת for מִשְׁבְּרֵי־מָוֶת)"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.8a",
+  "ref": "2Sam.22.8",
+  "end": "2Sam.22.13",
+  "heb": "ותגעש וַתִּרְעַשׁ הָאָרֶץ מוֹסְדוֹת הַשָּׁמַיִם יִרְגָּזוּ וַיִּתְגָּעֲשׁוּ כִּי־חָרָה לוֹ … וַיֵּט שָׁמַיִם וַיֵּרַד וַעֲרָפֶל תַּחַת רַגְלָיו … וַיִּרְכַּב עַל־כְּרוּב וַיָּעֹף וַיֵּרָא עַל־כַּנְפֵי־רוּחַ",
+  "gloss": "And the earth shook and quaked, the foundations of the heavens trembled and shook, for he was angry … and he bent the heavens and came down, and thick darkness under his feet … and he rode on a cherub and flew, and he was seen on the wings of the wind",
+  "claim": "David states that because YHWH was angry the earth quaked and the foundations of heaven shook; smoke and fire went from him, he bent the heavens and came down with thick darkness under his feet, rode on a cherub, appeared on the wings of the wind, and made darkness and dense clouds his canopy with coals of fire blazing from his brightness.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH (third person)",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "theophany",
+   "anger",
+   "cherub",
+   "darkness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָעַשׁ",
+    "gloss": "quake"
+   },
+   {
+    "lemma": "חָרָה",
+    "gloss": "burn (with anger)"
+   },
+   {
+    "lemma": "כְּרוּב",
+    "gloss": "cherub"
+   },
+   {
+    "lemma": "עֲרָפֶל",
+    "gloss": "thick darkness"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.8",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "Ps.18.11",
+    "type": "repetition",
+    "note": "וַיִּרְכַּב עַל־כְּרוּב וַיָּעֹף וַיֵּדֶא (Ps) / וַיֵּרָא (2Sam)"
+   }
+  ],
+  "divergence": "22.8 ketiv ותגעש, qere וַיִּתְגָּעַשׁ; 22.11 וַיֵּרָא versus Ps.18.11 וַיֵּדֶא ('swooped'); 22.12 סֻכּוֹת versus Ps.18.12 סֻכָּתוֹ. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.14a",
+  "ref": "2Sam.22.14",
+  "end": "2Sam.22.16",
+  "heb": "יַרְעֵם מִן־שָׁמַיִם יְהוָה וְעֶלְיוֹן יִתֵּן קוֹלוֹ … וַיֵּרָאוּ אֲפִקֵי יָם יִגָּלוּ מֹסְדוֹת תֵּבֵל בְּגַעֲרַת יְהוָה מִנִּשְׁמַת רוּחַ אַפּוֹ",
+  "gloss": "YHWH thundered from the heavens, and the Most High gave his voice … and the channels of the sea appeared, the foundations of the world were laid bare at the rebuke of YHWH, at the blast of the breath of his nostrils",
+  "claim": "David states that YHWH thundered from heaven, sent arrows and lightning that routed his enemies, and that at his rebuke the channels of the sea and the foundations of the world were laid bare.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH (third person)",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "reality"
+  ],
+  "topics": [
+   "theophany",
+   "thunder",
+   "sea"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָעַם",
+    "gloss": "thunder"
+   },
+   {
+    "lemma": "עֶלְיוֹן",
+    "gloss": "Most High"
+   },
+   {
+    "lemma": "גְּעָרָה",
+    "gloss": "rebuke"
+   },
+   {
+    "lemma": "תֵּבֵל",
+    "gloss": "world"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.14",
+    "type": "repetition",
+    "note": "parallel text"
+   }
+  ],
+  "divergence": "22.15 ketiv ויהמם, qere וַיָּהֹם; Ps.18.15 has וּבְרָקִים רָב. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.17a",
+  "ref": "2Sam.22.17",
+  "end": "2Sam.22.20",
+  "heb": "יִשְׁלַח מִמָּרוֹם יִקָּחֵנִי יַמְשֵׁנִי מִמַּיִם רַבִּים … יַצִּילֵנִי מֵאֹיְבִי עָז מִשֹּׂנְאַי כִּי אָמְצוּ מִמֶּנִּי … וַיֹּצֵא לַמֶּרְחָב אֹתִי יְחַלְּצֵנִי כִּי־חָפֵץ בִּי",
+  "gloss": "He sent from on high, he took me, he drew me out of many waters … he delivered me from my strong enemy, from those who hated me, for they were stronger than I … and he brought me out into a broad place, he rescued me because he delighted in me",
+  "claim": "David states that YHWH reached from on high and drew him out of many waters, delivered him from enemies stronger than he, became his support on the day of calamity, and rescued him because he delighted in him.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH (third person)",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature"
+  ],
+  "topics": [
+   "deliverance",
+   "enemy",
+   "water"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מָשָׁה",
+    "gloss": "draw out"
+   },
+   {
+    "lemma": "מֶרְחָב",
+    "gloss": "broad place"
+   },
+   {
+    "lemma": "חָפֵץ",
+    "gloss": "delight"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.17",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "Exod.2.10",
+    "type": "callback",
+    "note": "rare verb מָשָׁה: כִּי מִן־הַמַּיִם מְשִׁיתִהוּ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.21a",
+  "ref": "2Sam.22.21",
+  "end": "2Sam.22.25",
+  "heb": "יִגְמְלֵנִי יְהוָה כְּצִדְקָתִי כְּבֹר יָדַי יָשִׁיב לִי … כִּי שָׁמַרְתִּי דַּרְכֵי יְהוָה וְלֹא רָשַׁעְתִּי מֵאֱלֹהָי … וָאֶהְיֶה תָמִים לוֹ וָאֶשְׁתַּמְּרָה מֵעֲוֺנִי",
+  "gloss": "YHWH repaid me according to my righteousness, according to the cleanness of my hands he returned to me … for I kept the ways of YHWH and did not act wickedly away from my God … and I was blameless to him and kept myself from my iniquity",
+  "claim": "David states that YHWH rewarded him according to his righteousness and clean hands, because he kept YHWH's ways, kept his judgments before him, did not turn from his statutes, and was blameless before him.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH (third person)",
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "David",
+    "ref": "2Sam.22.24",
+    "note": "self-evaluation: וָאֶהְיֶה תָמִים לוֹ"
+   }
+  ],
+  "subject": [
+   "god_purposes",
+   "humanity",
+   "law"
+  ],
+  "topics": [
+   "righteousness",
+   "reward",
+   "statute"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "צְדָקָה",
+    "gloss": "righteousness"
+   },
+   {
+    "lemma": "תָּמִים",
+    "gloss": "blameless"
+   },
+   {
+    "lemma": "מִשְׁפָּט",
+    "gloss": "judgment"
+   },
+   {
+    "lemma": "חֻקָּה",
+    "gloss": "statute"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.21",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "2Sam.22.25",
+    "type": "repetition",
+    "note": "inclusio כְּצִדְקָתִי in 22.21 and 22.25"
+   }
+  ],
+  "divergence": "22.23 ketiv משפטו, qere מִשְׁפָּטָיו; 22.25 כְּבֹרִי versus Ps.18.25 כְּבֹר יָדַי. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.26a",
+  "ref": "2Sam.22.26",
+  "end": "2Sam.22.28",
+  "heb": "עִם־חָסִיד תִּתְחַסָּד עִם־גִּבּוֹר תָּמִים תִּתַּמָּם … עִם־נָבָר תִּתָּבָר וְעִם־עִקֵּשׁ תִּתַּפָּל … וְאֶת־עַם עָנִי תּוֹשִׁיעַ וְעֵינֶיךָ עַל־רָמִים תַּשְׁפִּיל",
+  "gloss": "With the loyal you show yourself loyal, with the blameless warrior you show yourself blameless … with the pure you show yourself pure, and with the crooked you show yourself tortuous … and the humble people you save, and your eyes are on the haughty, you bring low",
+  "claim": "David tells YHWH that he deals loyally with the loyal, blamelessly with the blameless, purely with the pure and tortuously with the crooked, saving the humble and bringing down the haughty.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "loyalty",
+   "humility",
+   "pride"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָסִיד",
+    "gloss": "loyal one"
+   },
+   {
+    "lemma": "עִקֵּשׁ",
+    "gloss": "crooked"
+   },
+   {
+    "lemma": "עָנִי",
+    "gloss": "humble, afflicted"
+   },
+   {
+    "lemma": "רָם",
+    "gloss": "haughty"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.26",
+    "type": "repetition",
+    "note": "parallel text"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.29a",
+  "ref": "2Sam.22.29",
+  "end": "2Sam.22.31",
+  "heb": "כִּי־אַתָּה נֵירִי יְהוָה וַיהוָה יַגִּיהַּ חָשְׁכִּי … הָאֵל תָּמִים דַּרְכּוֹ אִמְרַת יְהוָה צְרוּפָה מָגֵן הוּא לְכֹל הַחֹסִים בּוֹ",
+  "gloss": "For you are my lamp, YHWH, and YHWH lights up my darkness … God, his way is blameless; the word of YHWH is refined; a shield is he to all who take refuge in him",
+  "claim": "David declares that YHWH is his lamp who lights his darkness and by whom he can run against a troop and leap a wall, that God's way is blameless, that the word of YHWH is refined, and that he is a shield to all who take refuge in him.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "the_text"
+  ],
+  "topics": [
+   "lamp",
+   "word",
+   "refuge"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נֵר",
+    "gloss": "lamp"
+   },
+   {
+    "lemma": "אִמְרָה",
+    "gloss": "word, saying"
+   },
+   {
+    "lemma": "צָרַף",
+    "gloss": "refine"
+   },
+   {
+    "lemma": "חָסָה",
+    "gloss": "take refuge"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.29",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "Prov.30.5",
+    "type": "repetition",
+    "note": "כָּל־אִמְרַת אֱלוֹהַּ צְרוּפָה מָגֵן הוּא לַחֹסִים בּוֹ"
+   },
+   {
+    "ref": "Ps.12.7",
+    "type": "formula",
+    "note": "אִמֲרוֹת יְהוָה ... צָרוּף"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.32a",
+  "ref": "2Sam.22.32",
+  "end": "2Sam.22.37",
+  "heb": "כִּי מִי־אֵל מִבַּלְעֲדֵי יְהוָה וּמִי צוּר מִבַּלְעֲדֵי אֱלֹהֵינוּ … הָאֵל מָעוּזִּי חָיִל וַיַּתֵּר תָּמִים דרכו … מְלַמֵּד יָדַי לַמִּלְחָמָה וְנִחַת קֶשֶׁת־נְחוּשָׁה זְרֹעֹתָי",
+  "gloss": "For who is God besides YHWH, and who is a rock besides our God? … God is my strong refuge of might, and he sets free my way blameless … teaching my hands for war, and my arms bend a bow of bronze",
+  "claim": "David declares that there is no God besides YHWH and no rock besides our God, who is his strength, makes his way blameless, makes his feet like does', sets him on heights, trains his hands for war and gives him the shield of salvation.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_nature"
+  ],
+  "topics": [
+   "incomparability",
+   "war",
+   "strength"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֵל",
+    "gloss": "God"
+   },
+   {
+    "lemma": "בִּלְעֲדֵי",
+    "gloss": "besides"
+   },
+   {
+    "lemma": "מָעוֹז",
+    "gloss": "refuge, stronghold"
+   },
+   {
+    "lemma": "לָמַד",
+    "gloss": "teach"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.32",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "1Sam.2.2",
+    "type": "formula",
+    "note": "וְאֵין צוּר כֵּאלֹהֵינוּ"
+   }
+  ],
+  "divergence": "22.33 MT מָעוּזִּי חָיִל versus Ps.18.33 הַמְאַזְּרֵנִי חָיִל; ketiv דרכו, qere דַּרְכִּי; 22.34 ketiv רגליו, qere רַגְלַי; 22.36 וַעֲנֹתְךָ (Ps.18.36 וְעַנְוַתְךָ). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "22.33 וַיַּתֵּר and 22.36 וַעֲנֹתְךָ are uncertain in sense"
+  }
+ },
+ {
+  "id": "2Sam.22.38a",
+  "ref": "2Sam.22.38",
+  "end": "2Sam.22.43",
+  "heb": "אֶרְדְּפָה אֹיְבַי וָאַשְׁמִידֵם וְלֹא אָשׁוּב עַד־כַּלּוֹתָם … יִשְׁעוּ וְאֵין מֹשִׁיעַ אֶל־יְהוָה וְלֹא עָנָם … וְאֶשְׁחָקֵם כַּעֲפַר־אָרֶץ כְּטִיט־חוּצוֹת אֲדִקֵּם אֶרְקָעֵם",
+  "gloss": "I pursued my enemies and destroyed them, and I did not turn back until I had finished them … they looked, and there was no saviour; to YHWH, and he did not answer them … and I ground them like the dust of the earth, like the mud of the streets I crushed them, I stamped them",
+  "claim": "David states that he pursued and destroyed his enemies, that YHWH girded him with strength and made his foes bow and turn their backs, and that they cried to YHWH but he did not answer them, so David crushed them like dust.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "war",
+   "enemy",
+   "prayer"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רָדַף",
+    "gloss": "pursue"
+   },
+   {
+    "lemma": "כָּלָה",
+    "gloss": "finish off"
+   },
+   {
+    "lemma": "עָנָה",
+    "gloss": "answer"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.38",
+    "type": "repetition",
+    "note": "parallel text"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.44a",
+  "ref": "2Sam.22.44",
+  "end": "2Sam.22.46",
+  "heb": "וַתְּפַלְּטֵנִי מֵרִיבֵי עַמִּי תִּשְׁמְרֵנִי לְרֹאשׁ גּוֹיִם עַם לֹא־יָדַעְתִּי יַעַבְדֻנִי … בְּנֵי נֵכָר יִתְכַּחֲשׁוּ־לִי לִשְׁמוֹעַ אֹזֶן יִשָּׁמְעוּ לִי",
+  "gloss": "And you delivered me from the strivings of my people, you kept me as head of nations; a people I did not know serve me … sons of foreignness cringe before me; at the hearing of the ear they obey me",
+  "claim": "David tells YHWH that he delivered him from the strife of his people and kept him as head of nations, so that unknown peoples serve him and foreigners submit and come trembling from their strongholds.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "nation",
+   "kingship",
+   "foreigner"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גּוֹי",
+    "gloss": "nation"
+   },
+   {
+    "lemma": "נֵכָר",
+    "gloss": "foreignness"
+   },
+   {
+    "lemma": "עָבַד",
+    "gloss": "serve"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.44",
+    "type": "repetition",
+    "note": "parallel text (Ps: תְּשִׂימֵנִי לְרֹאשׁ גּוֹיִם)"
+   }
+  ],
+  "divergence": "22.44 תִּשְׁמְרֵנִי versus Ps.18.44 תְּשִׂימֵנִי; 22.46 וְיַחְגְּרוּ versus Ps.18.46 וְיַחְרְגוּ. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.22.47a",
+  "ref": "2Sam.22.47",
+  "end": "2Sam.22.51",
+  "heb": "חַי־יְהוָה וּבָרוּךְ צוּרִי וְיָרֻם אֱלֹהֵי צוּר יִשְׁעִי … עַל־כֵּן אוֹדְךָ יְהוָה בַּגּוֹיִם וּלְשִׁמְךָ אֲזַמֵּר … מגדיל יְשׁוּעוֹת מַלְכּוֹ וְעֹשֶׂה־חֶסֶד לִמְשִׁיחוֹ לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם",
+  "gloss": "YHWH lives, and blessed be my rock, and exalted be the God of the rock of my salvation … Therefore I will praise you, YHWH, among the nations, and to your name I will sing … making great the salvation of his king and doing loyal love to his anointed, to David and to his seed for ever",
+  "claim": "David declares that YHWH lives and is to be blessed and exalted as the God who gives him vengeance and subdues peoples under him, vows to praise him among the nations, and states that YHWH gives great salvation to his king and shows loyal love to his anointed, David, and his seed for ever.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [],
+  "subject": [
+   "god_nature",
+   "god_purposes"
+  ],
+  "topics": [
+   "praise",
+   "dynasty",
+   "anointing",
+   "loyalty"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חֶסֶד",
+    "gloss": "loyal love"
+   },
+   {
+    "lemma": "מָשִׁיחַ",
+    "gloss": "anointed"
+   },
+   {
+    "lemma": "זֶרַע",
+    "gloss": "seed"
+   },
+   {
+    "lemma": "יָדָה",
+    "gloss": "praise"
+   }
+  ],
+  "form": {
+   "label": "song of thanksgiving (poetry)",
+   "criterion": "parallel bicola in first person addressed to and about YHWH, within a song introduced by 22.1"
+  },
+  "setting": "song of David",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Ps.18.47",
+    "type": "repetition",
+    "note": "parallel text"
+   },
+   {
+    "ref": "Rom.15.9",
+    "type": "quotation",
+    "note": "διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν quotes עַל־כֵּן אוֹדְךָ יְהוָה בַּגּוֹיִם"
+   },
+   {
+    "ref": "2Sam.7.15",
+    "type": "callback",
+    "note": "חֶסֶד to David's seed, cf. וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ ... עַד־עוֹלָם (7.16)"
+   }
+  ],
+  "divergence": "22.51 ketiv מגדיל, qere מִגְדּוֹל ('tower of salvation'); Ps.18.51 מַגְדִּל. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.23.1a",
+  "ref": "2Sam.23.1",
+  "end": "2Sam.23.1",
+  "heb": "וְאֵלֶּה דִּבְרֵי דָוִד הָאַחֲרֹנִים נְאֻם דָּוִד בֶּן־יִשַׁי וּנְאֻם הַגֶּבֶר הֻקַם עָל מְשִׁיחַ אֱלֹהֵי יַעֲקֹב וּנְעִים זְמִרוֹת יִשְׂרָאֵל",
+  "gloss": "And these are the last words of David: utterance of David son of Jesse, and utterance of the man raised on high, the anointed of the God of Jacob, and the pleasant one of the songs of Israel",
+  "claim": "The narrator introduces David's last words, framed as an 'utterance' (נְאֻם) of David son of Jesse, the man raised up, the anointed of the God of Jacob and the pleasant one of Israel's songs.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "narrator",
+    "of": "David",
+    "ref": "2Sam.23.1",
+    "note": "the man raised up, anointed of the God of Jacob, pleasant one of Israel's songs"
+   }
+  ],
+  "subject": [
+   "the_text",
+   "humanity"
+  ],
+  "topics": [
+   "word",
+   "anointing",
+   "song"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נְאֻם",
+    "gloss": "utterance"
+   },
+   {
+    "lemma": "מָשִׁיחַ",
+    "gloss": "anointed"
+   },
+   {
+    "lemma": "זָמִיר",
+    "gloss": "song"
+   }
+  ],
+  "form": {
+   "label": "superscription",
+   "criterion": "heading with וְאֵלֶּה דִּבְרֵי and oracle formula נְאֻם"
+  },
+  "setting": "end of David's life",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "Num.24.3",
+    "type": "formula",
+    "note": "נְאֻם בִּלְעָם בְּנוֹ בְעֹר וּנְאֻם הַגֶּבֶר"
+   },
+   {
+    "ref": "Prov.30.1",
+    "type": "formula",
+    "note": "נְאֻם הַגֶּבֶר"
+   }
+  ],
+  "divergence": "עָל ('on high'); 4QSam(a) reportedly reads אֵל ('God raised up'). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "נְעִים זְמִרוֹת יִשְׂרָאֵל may mean 'pleasant one of Israel's songs' or 'favourite of the Strong One of Israel'"
+  }
+ },
+ {
+  "id": "2Sam.23.2a",
+  "ref": "2Sam.23.2",
+  "end": "2Sam.23.4",
+  "heb": "רוּחַ יְהוָה דִּבֶּר־בִּי וּמִלָּתוֹ עַל־לְשׁוֹנִי … אָמַר אֱלֹהֵי יִשְׂרָאֵל לִי דִבֶּר צוּר יִשְׂרָאֵל מוֹשֵׁל בָּאָדָם צַדִּיק מוֹשֵׁל יִרְאַת אֱלֹהִים … וּכְאוֹר בֹּקֶר יִזְרַח־שָׁמֶשׁ בֹּקֶר לֹא עָבוֹת מִנֹּגַהּ מִמָּטָר דֶּשֶׁא מֵאָרֶץ",
+  "gloss": "The Spirit of YHWH spoke by me, and his word is on my tongue … The God of Israel said, to me spoke the Rock of Israel: one ruling over humanity righteous, ruling in the fear of God … and like the light of morning the sun rises, a morning without clouds, from brightness, from rain, grass from the earth",
+  "claim": "David states that the Spirit of YHWH spoke through him and YHWH's word was on his tongue, and that the God of Israel told him that one who rules over men righteously, ruling in the fear of God, is like morning light at sunrise and like grass sprouting after rain.",
+  "speaker": {
+   "type": "prophet",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "the_text",
+   "god_nature",
+   "humanity"
+  ],
+  "topics": [
+   "spirit",
+   "word",
+   "kingship",
+   "righteousness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "רוּחַ",
+    "gloss": "spirit"
+   },
+   {
+    "lemma": "מִלָּה",
+    "gloss": "word"
+   },
+   {
+    "lemma": "מוֹשֵׁל",
+    "gloss": "ruler"
+   },
+   {
+    "lemma": "יִרְאָה",
+    "gloss": "fear"
+   }
+  ],
+  "form": {
+   "label": "oracle (poetry)",
+   "criterion": "נְאֻם-framed speech with report of divine speech אָמַר ... דִּבֶּר and parallel cola"
+  },
+  "setting": "David's last words",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.22.3",
+    "type": "repetition",
+    "note": "divine epithet צוּר (Rock), cf. אֱלֹהֵי צוּרִי"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "23.3b-4 may be the content of God's speech or David's development of it",
+  "flag": {
+   "reason": "23.4 is syntactically elliptical (מִנֹּגַהּ מִמָּטָר)"
+  }
+ },
+ {
+  "id": "2Sam.23.5a",
+  "ref": "2Sam.23.5",
+  "end": "2Sam.23.7",
+  "heb": "כִּי־לֹא־כֵן בֵּיתִי עִם־אֵל כִּי בְרִית עוֹלָם שָׂם לִי עֲרוּכָה בַכֹּל וּשְׁמֻרָה כִּי־כָל־יִשְׁעִי וְכָל־חֵפֶץ כִּי־לֹא יַצְמִיחַ … וּבְלִיַּעַל כְּקוֹץ מֻנָד כֻּלָּהַם כִּי־לֹא בְיָד יִקָּחוּ",
+  "gloss": "For is not my house so with God? For an everlasting covenant he has set for me, ordered in all and kept; for all my salvation and all delight, will he not cause it to sprout? … But worthlessness, like thorn thrust away are they all, for they are not taken by hand",
+  "claim": "David states that his house stands thus with God because God has made an everlasting covenant with him, ordered and secure, and will make his salvation sprout, whereas the worthless are like thorns cast away, handled only with iron and spear and burned in fire.",
+  "speaker": {
+   "type": "prophet",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "humanity"
+  ],
+  "topics": [
+   "covenant",
+   "dynasty",
+   "thorn",
+   "fire"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "בְּרִית",
+    "gloss": "covenant"
+   },
+   {
+    "lemma": "עוֹלָם",
+    "gloss": "everlasting"
+   },
+   {
+    "lemma": "צָמַח",
+    "gloss": "sprout"
+   },
+   {
+    "lemma": "בְּלִיַּעַל",
+    "gloss": "worthlessness"
+   }
+  ],
+  "form": {
+   "label": "oracle (poetry)",
+   "criterion": "continuation of David's last words, parallel cola with כִּי clauses"
+  },
+  "setting": "David's last words",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.7.16",
+    "type": "callback",
+    "note": "בֵּיתְךָ ... עַד־עוֹלָם, David's house established for ever"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "כִּי־לֹא־כֵן (23.5) may be a question or a negation; כִּי־לֹא יַצְמִיחַ likewise; בַּשָּׁבֶת (23.7) uncertain"
+  }
+ },
+ {
+  "id": "2Sam.23.8a",
+  "ref": "2Sam.23.8",
+  "end": "2Sam.23.8",
+  "heb": "אֵלֶּה שְׁמוֹת הַגִּבֹּרִים אֲשֶׁר לְדָוִד יֹשֵׁב בַּשֶּׁבֶת תַּחְכְּמֹנִי רֹאשׁ הַשָּׁלִשִׁי הוּא עֲדִינוֹ העצנו עַל־שְׁמֹנֶה מֵאוֹת חָלָל בְּפַעַם אחד",
+  "gloss": "These are the names of the mighty men who belonged to David: Josheb-basshebeth a Tahchemonite, head of the three; he was Adino the Eznite, over eight hundred slain at one time",
+  "claim": "The narrator introduces the list of David's mighty men and states that the first, Josheb-basshebeth the Tahchemonite, chief of the three, killed eight hundred at one time.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "warrior",
+   "war"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "גִּבּוֹר",
+    "gloss": "mighty man"
+   },
+   {
+    "lemma": "חָלָל",
+    "gloss": "slain"
+   }
+  ],
+  "form": {
+   "label": "list heading and entry",
+   "criterion": "heading אֵלֶּה שְׁמוֹת followed by name and exploit"
+  },
+  "setting": "David's reign",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.11.11",
+    "type": "repetition",
+    "note": "parallel: יָשָׁבְעָם בֶּן־חַכְמוֹנִי רֹאשׁ הַשָּׁלִישִׁים ... עַל־שְׁלֹשׁ־מֵאוֹת"
+   }
+  ],
+  "divergence": "1Chr.11.11 has Jashobeam and 300; ketiv העצנו, qere הָעֶצְנִי; הַשָּׁלִשִׁי (officer or 'of the three'). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "יֹשֵׁב בַּשֶּׁבֶת and עֲדִינוֹ הָעֶצְנִי are probably textually damaged"
+  }
+ },
+ {
+  "id": "2Sam.23.9a",
+  "ref": "2Sam.23.9",
+  "end": "2Sam.23.12",
+  "heb": "הוּא קָם וַיַּךְ בַּפְּלִשְׁתִּים עַד כִּי־יָגְעָה יָדוֹ וַתִּדְבַּק יָדוֹ אֶל־הַחֶרֶב וַיַּעַשׂ יְהוָה תְּשׁוּעָה גְדוֹלָה בַּיּוֹם הַהוּא וְהָעָם יָשֻׁבוּ אַחֲרָיו אַךְ־לְפַשֵּׁט … וַיִּתְיַצֵּב בְּתוֹךְ־הַחֶלְקָה וַיַּצִּילֶהָ וַיַּךְ אֶת־פְּלִשְׁתִּים וַיַּעַשׂ יְהוָה תְּשׁוּעָה גְדוֹלָה",
+  "gloss": "He arose and struck the Philistines until his hand grew weary and his hand clung to the sword, and YHWH worked a great victory on that day, and the people returned after him only to strip … and he took his stand in the middle of the plot and delivered it and struck the Philistines, and YHWH worked a great victory",
+  "claim": "The narrator states that Eleazar son of Dodo stood when Israel withdrew and struck the Philistines until his hand clung to the sword, and that Shammah son of Agee held a field of lentils when the people fled; in both cases YHWH worked a great victory.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "warrior",
+   "war",
+   "victory"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "תְּשׁוּעָה",
+    "gloss": "victory, salvation"
+   },
+   {
+    "lemma": "דָּבַק",
+    "gloss": "cling"
+   },
+   {
+    "lemma": "חֶלְקָה",
+    "gloss": "plot of land"
+   }
+  ],
+  "form": {
+   "label": "list with exploits",
+   "criterion": "list entries with wayyiqtol exploit narratives and refrain וַיַּעַשׂ יְהוָה תְּשׁוּעָה גְדוֹלָה"
+  },
+  "setting": "wars with the Philistines",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.11.12",
+    "type": "repetition",
+    "note": "parallel list"
+   },
+   {
+    "ref": "1Sam.19.5",
+    "type": "formula",
+    "note": "וַיַּעַשׂ יְהוָה תְּשׁוּעָה גְדוֹלָה"
+   }
+  ],
+  "divergence": "23.9 ketiv ואחרו, qere וְאַחֲרָיו; ketiv דדי, qere דֹּדוֹ; ketiv גברים, qere הַגִּבֹּרִים. 1Chr.11.13-14 assigns the lentil-field exploit (barley) to Eleazar. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.23.13a",
+  "ref": "2Sam.23.13",
+  "end": "2Sam.23.17",
+  "heb": "מִי יַשְׁקֵנִי מַיִם מִבֹּאר בֵּית־לֶחֶם אֲשֶׁר בַּשָּׁעַר … וְלֹא אָבָה לִשְׁתּוֹתָם וַיַּסֵּךְ אֹתָם לַיהוָה … חָלִילָה לִּי יְהוָה מֵעֲשֹׂתִי זֹאת הֲדַם הָאֲנָשִׁים הַהֹלְכִים בְּנַפְשׁוֹתָם",
+  "gloss": "Who will give me water to drink from the well of Bethlehem which is at the gate? … and he was not willing to drink it, and he poured it out to YHWH … Far be it from me, YHWH, that I should do this: the blood of the men who went at the risk of their lives?",
+  "claim": "The narrator states that when David was in the stronghold near the cave of Adullam with a Philistine garrison at Bethlehem, he longed for water from Bethlehem's well; three mighty men broke through the Philistine camp to bring it, but David refused to drink, poured it out to YHWH, and called it the blood of men who risked their lives.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "the three mighty men",
+    "ref": "2Sam.23.17",
+    "note": "their act is the risking of their lives; the water is their blood"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "water",
+   "libation",
+   "warrior",
+   "blood"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָסַךְ",
+    "gloss": "pour out"
+   },
+   {
+    "lemma": "דָּם",
+    "gloss": "blood"
+   },
+   {
+    "lemma": "נֶפֶשׁ",
+    "gloss": "life"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "cave of Adullam, harvest time; Philistines in the valley of Rephaim and at Bethlehem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.11.15",
+    "type": "repetition",
+    "note": "parallel account"
+   },
+   {
+    "ref": "1Sam.22.1",
+    "type": "callback",
+    "note": "מְעָרַת עֲדֻלָּם"
+   }
+  ],
+  "divergence": "23.13 ketiv שלשים, qere שְׁלֹשָׁה. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.23.18a",
+  "ref": "2Sam.23.18",
+  "end": "2Sam.23.19",
+  "heb": "וַאֲבִישַׁי אֲחִי יוֹאָב בֶּן־צְרוּיָה הוּא רֹאשׁ השלשי וְהוּא עוֹרֵר אֶת־חֲנִיתוֹ עַל־שְׁלֹשׁ מֵאוֹת חָלָל וְלוֹ־שֵׁם בַּשְּׁלֹשָׁה … מִן־הַשְּׁלֹשָׁה הֲכִי נִכְבָּד וַיְהִי לָהֶם לְשָׂר וְעַד־הַשְּׁלֹשָׁה לֹא־בָא",
+  "gloss": "And Abishai the brother of Joab son of Zeruiah, he was head of the three, and he brandished his spear over three hundred slain, and he had a name among the three … of the three was he not most honoured? and he became their commander, but to the three he did not come",
+  "claim": "The narrator states that Abishai, Joab's brother, was chief of the three, killed three hundred with his spear, had a name among the three and was most honoured of them and their commander, but did not attain to the three.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "warrior",
+   "honour"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שֵׁם",
+    "gloss": "name"
+   },
+   {
+    "lemma": "נִכְבָּד",
+    "gloss": "honoured"
+   },
+   {
+    "lemma": "חֲנִית",
+    "gloss": "spear"
+   }
+  ],
+  "form": {
+   "label": "list with exploits",
+   "criterion": "list entry with verbless and qatal clauses"
+  },
+  "setting": "David's reign",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "מִן־הַשְּׁלֹשָׁה הֲכִי נִכְבָּד ... וְעַד־הַשְּׁלֹשָׁה לֹא־בָא",
+   "note": "the text ranks Abishai as most honoured of a group yet below 'the three'"
+  },
+  "links": [
+   {
+    "ref": "1Chr.11.20",
+    "type": "repetition",
+    "note": "parallel list"
+   }
+  ],
+  "divergence": "23.18 ketiv השלשי, qere הַשְּׁלֹשָׁה (Syriac/some MSS 'thirty'). Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "the numbers 'three' and 'thirty' are confused in 23.18-19 (שְׁלֹשָׁה/שְׁלֹשִׁים)"
+  }
+ },
+ {
+  "id": "2Sam.23.20a",
+  "ref": "2Sam.23.20",
+  "end": "2Sam.23.23",
+  "heb": "וּבְנָיָהוּ בֶן־יְהוֹיָדָע בֶּן־אִישׁ־חי רַב־פְּעָלִים מִקַּבְצְאֵל הוּא הִכָּה אֵת שְׁנֵי אֲרִאֵל מוֹאָב וְהוּא יָרַד וְהִכָּה אֶת־האריה בְּתוֹךְ הַבֹּאר בְּיוֹם הַשָּׁלֶג … מִן־הַשְּׁלֹשִׁים נִכְבָּד וְאֶל־הַשְּׁלֹשָׁה לֹא־בָא וַיְשִׂמֵהוּ דָוִד אֶל־מִשְׁמַעְתּוֹ",
+  "gloss": "And Benaiah son of Jehoiada, son of a valiant man, great in deeds, from Kabzeel; he struck the two Ariel of Moab, and he went down and struck the lion in the middle of the pit on the day of snow … of the thirty he was honoured, but to the three he did not come; and David set him over his bodyguard",
+  "claim": "The narrator states that Benaiah son of Jehoiada of Kabzeel struck the two Ariels of Moab, killed a lion in a pit on a snowy day, and killed an imposing Egyptian with his own spear; he was honoured among the thirty but did not attain to the three, and David set him over his guard.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "warrior",
+   "lion",
+   "honour"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אֲרִיאֵל",
+    "gloss": "Ariel (obscure)"
+   },
+   {
+    "lemma": "אֲרִי",
+    "gloss": "lion"
+   },
+   {
+    "lemma": "מִשְׁמַעַת",
+    "gloss": "bodyguard"
+   }
+  ],
+  "form": {
+   "label": "list with exploits",
+   "criterion": "list entry with exploit narratives"
+  },
+  "setting": "David's reign",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "מִן־הַשְּׁלֹשִׁים נִכְבָּד וְאֶל־הַשְּׁלֹשָׁה לֹא־בָא",
+   "note": "Benaiah honoured above the thirty but below the three"
+  },
+  "links": [
+   {
+    "ref": "1Chr.11.22",
+    "type": "repetition",
+    "note": "parallel list"
+   },
+   {
+    "ref": "2Sam.8.18",
+    "type": "back_reference",
+    "note": "Benaiah over the Cherethites and Pelethites"
+   }
+  ],
+  "divergence": "23.20 ketiv חי, qere חַיִל; ketiv האריה, qere הָאֲרִי; 23.21 ketiv אשר, qere אִישׁ. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "meaning of אֲרִאֵל מוֹאָב is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.23.24a",
+  "ref": "2Sam.23.24",
+  "end": "2Sam.23.39",
+  "heb": "עֲשָׂה־אֵל אֲחִי־יוֹאָב בַּשְּׁלֹשִׁים … אֱלִיעָם בֶּן־אֲחִיתֹפֶל הַגִּלֹנִי … אוּרִיָּה הַחִתִּי כֹּל שְׁלֹשִׁים וְשִׁבְעָה",
+  "gloss": "Asahel brother of Joab was among the thirty … Eliam son of Ahithophel the Gilonite … Uriah the Hittite; all thirty-seven",
+  "claim": "The narrator lists the thirty, beginning with Asahel brother of Joab and including Eliam son of Ahithophel, Naharai armour-bearer of Joab, and ending with Uriah the Hittite, and gives the total as thirty-seven.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "warrior",
+   "genealogy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "שְׁלֹשִׁים",
+    "gloss": "thirty"
+   }
+  ],
+  "form": {
+   "label": "list",
+   "criterion": "name list with gentilics, closed by total כֹּל שְׁלֹשִׁים וְשִׁבְעָה"
+  },
+  "setting": "David's reign",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.11.26",
+    "type": "repetition",
+    "note": "parallel list of mighty men"
+   },
+   {
+    "ref": "2Sam.11.3",
+    "type": "callback",
+    "note": "אוּרִיָּה הַחִתִּי; Bathsheba בַּת־אֱלִיעָם"
+   },
+   {
+    "ref": "2Sam.2.18",
+    "type": "back_reference",
+    "note": "עֲשָׂה־אֵל, Asahel killed by Abner"
+   }
+  ],
+  "divergence": "numerous name differences from 1Chr.11.26-47; 23.32 בְּנֵי יָשֵׁן probably dittographic; 23.35 ketiv חצרו, qere חֶצְרַי; 23.37 ketiv נשאי, qere נֹשֵׂא. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": "how the total thirty-seven is reached is not stated",
+  "flag": {
+   "reason": "several names and the count are textually uncertain"
+  }
+ },
+ {
+  "id": "2Sam.24.1a",
+  "ref": "2Sam.24.1",
+  "end": "2Sam.24.1",
+  "heb": "וַיֹּסֶף אַף־יְהוָה לַחֲרוֹת בְּיִשְׂרָאֵל וַיָּסֶת אֶת־דָּוִד בָּהֶם לֵאמֹר לֵךְ מְנֵה אֶת־יִשְׂרָאֵל וְאֶת־יְהוּדָה",
+  "gloss": "And the anger of YHWH again burned against Israel, and he incited David against them, saying: Go, count Israel and Judah",
+  "claim": "The narrator states that YHWH's anger burned again against Israel and that he incited David against them, saying, 'Go, count Israel and Judah'.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "anger",
+   "census"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "אַף",
+    "gloss": "anger"
+   },
+   {
+    "lemma": "סוּת",
+    "gloss": "incite"
+   },
+   {
+    "lemma": "מָנָה",
+    "gloss": "count"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain"
+  },
+  "setting": "late in David's reign",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.21.1",
+    "type": "repetition",
+    "note": "parallel account: וַיַּעֲמֹד שָׂטָן עַל־יִשְׂרָאֵל וַיָּסֶת אֶת־דָּוִיד לִמְנוֹת אֶת־יִשְׂרָאֵל"
+   },
+   {
+    "ref": "2Sam.21.1",
+    "type": "callback",
+    "note": "וַיֹּסֶף ('again') may refer back to the earlier wrath shown in famine"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": "the text does not state the reason for YHWH's anger nor what 'again' refers to",
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.2a",
+  "ref": "2Sam.24.2",
+  "end": "2Sam.24.4",
+  "heb": "שׁוּט־נָא בְּכָל־שִׁבְטֵי יִשְׂרָאֵל מִדָּן וְעַד־בְּאֵר שֶׁבַע וּפִקְדוּ אֶת־הָעָם וְיָדַעְתִּי אֵת מִסְפַּר הָעָם … וְיוֹסֵף יְהוָה אֱלֹהֶיךָ אֶל־הָעָם כָּהֵם וְכָהֵם מֵאָה פְעָמִים וְעֵינֵי אֲדֹנִי־הַמֶּלֶךְ רֹאוֹת וַאדֹנִי הַמֶּלֶךְ לָמָּה חָפֵץ בַּדָּבָר הַזֶּה … וַיֶּחֱזַק דְּבַר־הַמֶּלֶךְ אֶל־יוֹאָב וְעַל שָׂרֵי הֶחָיִל",
+  "gloss": "Go about through all the tribes of Israel from Dan to Beersheba and muster the people, that I may know the number of the people … May YHWH your God add to the people as many as they are a hundred times, and the eyes of my lord the king see it; but my lord the king, why does he delight in this thing? … and the king's word prevailed over Joab and over the army commanders",
+  "claim": "David orders Joab to muster the people from Dan to Beersheba so that he may know their number; Joab wishes the people multiplied a hundredfold but asks why the king desires this; the king's word prevails and Joab and the commanders go out.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "Joab",
+  "evaluations": [
+   {
+    "evaluator": "Joab",
+    "of": "David",
+    "ref": "2Sam.24.3",
+    "note": "he questions the king's desire: לָמָּה חָפֵץ בַּדָּבָר הַזֶּה"
+   }
+  ],
+  "subject": [
+   "history_geography",
+   "humanity"
+  ],
+  "topics": [
+   "census",
+   "command"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "פָּקַד",
+    "gloss": "muster"
+   },
+   {
+    "lemma": "מִסְפָּר",
+    "gloss": "number"
+   },
+   {
+    "lemma": "חָפֵץ",
+    "gloss": "delight"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Jerusalem",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "וְיָדַעְתִּי אֵת מִסְפַּר הָעָם",
+    "gloss": "that I may know the number of the people",
+    "class": "purpose",
+    "who": "David"
+   }
+  ],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.21.3",
+    "type": "repetition",
+    "note": "parallel account of Joab's objection"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.5a",
+  "ref": "2Sam.24.5",
+  "end": "2Sam.24.9",
+  "heb": "וַיַּעַבְרוּ אֶת־הַיַּרְדֵּן וַיַּחֲנוּ בַעֲרוֹעֵר יְמִין הָעִיר אֲשֶׁר בְּתוֹךְ־הַנַּחַל הַגָּד וְאֶל־יַעְזֵר … וַיָּשֻׁטוּ בְּכָל־הָאָרֶץ וַיָּבֹאוּ מִקְצֵה תִשְׁעָה חֳדָשִׁים וְעֶשְׂרִים יוֹם יְרוּשָׁלִָם … וַתְּהִי יִשְׂרָאֵל שְׁמֹנֶה מֵאוֹת אֶלֶף אִישׁ־חַיִל שֹׁלֵף חֶרֶב וְאִישׁ יְהוּדָה חֲמֵשׁ־מֵאוֹת אֶלֶף אִישׁ",
+  "gloss": "And they crossed the Jordan and camped at Aroer, south of the city that is in the middle of the wadi, of Gad, and toward Jazer … and they went about through all the land and came at the end of nine months and twenty days to Jerusalem … and Israel was eight hundred thousand valiant men drawing the sword, and the men of Judah five hundred thousand men",
+  "claim": "The narrator traces the census route from Aroer and Jazer through Gilead, Dan, Sidon, Tyre and the Hivite and Canaanite cities to the Negev at Beersheba, states it took nine months and twenty days, and gives the totals: 800,000 sword-bearing men in Israel and 500,000 in Judah.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "history_geography"
+  ],
+  "topics": [
+   "census",
+   "itinerary",
+   "army"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מִפְקָד",
+    "gloss": "muster, census"
+   },
+   {
+    "lemma": "שָׁלַף",
+    "gloss": "draw (sword)"
+   },
+   {
+    "lemma": "שׁוּט",
+    "gloss": "go about"
+   }
+  ],
+  "form": {
+   "label": "itinerary and census report",
+   "criterion": "sequence of wayyiqtol movement verbs with place names, closed by figures"
+  },
+  "setting": "the land from Transjordan to Dan, Tyre and Sidon, and Beersheba",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.21.5",
+    "type": "repetition",
+    "note": "parallel figures: 1,100,000 for Israel and 470,000 for Judah"
+   }
+  ],
+  "divergence": "1Chr.21.5 gives different figures; 24.6 תַּחְתִּים חָדְשִׁי and דָּנָה יַּעַן are obscure (LXX reflects Kadesh of the Hittites and Dan-jaan). Unverified.",
+  "metaCandidate": "Aroer on the Arnon, Tyre, Sidon, Dan, Beersheba (Iron Age historical geography; census practice in ANE)",
+  "ambiguity": null,
+  "flag": {
+   "reason": "place names in 24.5-6 are textually uncertain"
+  }
+ },
+ {
+  "id": "2Sam.24.10a",
+  "ref": "2Sam.24.10",
+  "end": "2Sam.24.10",
+  "heb": "וַיַּךְ לֵב־דָּוִד אֹתוֹ אַחֲרֵי־כֵן סָפַר אֶת־הָעָם  וַיֹּאמֶר דָּוִד אֶל־יְהוָה חָטָאתִי מְאֹד אֲשֶׁר עָשִׂיתִי וְעַתָּה יְהוָה הַעֲבֶר־נָא אֶת־עֲוֺן עַבְדְּךָ כִּי נִסְכַּלְתִּי מְאֹד",
+  "gloss": "And the heart of David struck him after he had counted the people; and David said to YHWH: I have sinned greatly in what I have done; and now, YHWH, take away the iniquity of your servant, for I have acted very foolishly",
+  "claim": "The narrator states that David's heart struck him after the count, and David confesses to YHWH that he has sinned greatly and acted very foolishly and asks him to take away his servant's iniquity.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "David",
+    "ref": "2Sam.24.10",
+    "note": "self-evaluation: חָטָאתִי מְאֹד ... נִסְכַּלְתִּי מְאֹד"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "sin",
+   "confession",
+   "forgiveness"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָטָא",
+    "gloss": "sin"
+   },
+   {
+    "lemma": "עָוֹן",
+    "gloss": "iniquity"
+   },
+   {
+    "lemma": "סָכַל",
+    "gloss": "act foolishly"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "after the census",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Sam.24.6",
+    "type": "formula",
+    "note": "וַיַּךְ לֵב־דָּוִד אֹתוֹ"
+   }
+  ],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.11a",
+  "ref": "2Sam.24.11",
+  "end": "2Sam.24.14",
+  "heb": "וּדְבַר־יְהוָה הָיָה אֶל־גָּד הַנָּבִיא חֹזֵה דָוִד לֵאמֹר … כֹּה אָמַר יְהוָה שָׁלֹשׁ אָנֹכִי נוֹטֵל עָלֶיךָ בְּחַר־לְךָ אַחַת־מֵהֶם וְאֶעֱשֶׂה־לָּךְ … הֲתָבוֹא לְךָ שֶׁבַע שָׁנִים רָעָב בְּאַרְצֶךָ אִם־שְׁלֹשָׁה חֳדָשִׁים נֻסְךָ לִפְנֵי־צָרֶיךָ וְהוּא רֹדְפֶךָ וְאִם־הֱיוֹת שְׁלֹשֶׁת יָמִים דֶּבֶר בְּאַרְצֶךָ … נִפְּלָה־נָּא בְיַד־יְהוָה כִּי־רַבִּים רחמו וּבְיַד־אָדָם אַל־אֶפֹּלָה",
+  "gloss": "and the word of YHWH came to Gad the prophet, David's seer, saying … Thus says YHWH: Three things I lay upon you; choose for yourself one of them, and I will do it to you … Shall seven years of famine come to you in your land, or three months your fleeing before your foes while he pursues you, or three days of plague in your land? … Let us fall into the hand of YHWH, for great are his mercies, but into the hand of man let me not fall",
+  "claim": "The narrator states that the word of YHWH came to Gad the prophet, David's seer; YHWH, through Gad, offers David three punishments: seven years of famine, three months of flight before enemies, or three days of plague; David chooses to fall into the hand of YHWH because his mercies are great, rather than into human hands.",
+  "speaker": {
+   "type": "god",
+   "name": "YHWH",
+   "mediator": "Gad the prophet"
+  },
+  "addressee": "David",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "god_nature",
+   "the_text"
+  ],
+  "topics": [
+   "prophecy",
+   "punishment",
+   "mercy",
+   "plague"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "נָבִיא",
+    "gloss": "prophet"
+   },
+   {
+    "lemma": "חֹזֶה",
+    "gloss": "seer"
+   },
+   {
+    "lemma": "בָּחַר",
+    "gloss": "choose"
+   },
+   {
+    "lemma": "רַחֲמִים",
+    "gloss": "mercies"
+   }
+  ],
+  "form": {
+   "label": "prophetic oracle within narrative",
+   "criterion": "word-event formula וּדְבַר־יְהוָה הָיָה אֶל and messenger formula כֹּה אָמַר יְהוָה"
+  },
+  "setting": "the morning after David's confession",
+  "purposes": [],
+  "priority": {
+   "kind": "ranking",
+   "heb": "נִפְּלָה־נָּא בְיַד־יְהוָה כִּי־רַבִּים רחמו וּבְיַד־אָדָם אַל־אֶפֹּלָה",
+   "note": "David prefers the hand of YHWH to the hand of man because of YHWH's great mercies"
+  },
+  "links": [
+   {
+    "ref": "1Chr.21.12",
+    "type": "repetition",
+    "note": "parallel: אִם־שָׁלוֹשׁ שָׁנִים רָעָב"
+   },
+   {
+    "ref": "1Sam.22.5",
+    "type": "back_reference",
+    "note": "Gad the prophet first named: וַיֹּאמֶר גָּד הַנָּבִיא אֶל־דָּוִד"
+   }
+  ],
+  "divergence": "24.13 MT 'seven years'; 1Chr.21.12 and LXX 'three years'; 24.14 ketiv רחמו, qere רַחֲמָיו. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.15a",
+  "ref": "2Sam.24.15",
+  "end": "2Sam.24.16",
+  "heb": "וַיִּתֵּן יְהוָה דֶּבֶר בְּיִשְׂרָאֵל מֵהַבֹּקֶר וְעַד־עֵת מוֹעֵד וַיָּמָת מִן־הָעָם מִדָּן וְעַד־בְּאֵר שֶׁבַע שִׁבְעִים אֶלֶף אִישׁ … וַיִּנָּחֶם יְהוָה אֶל־הָרָעָה וַיֹּאמֶר לַמַּלְאָךְ הַמַּשְׁחִית בָּעָם רַב עַתָּה הֶרֶף יָדֶךָ וּמַלְאַךְ יְהוָה הָיָה עִם־גֹּרֶן האורנה הַיְבֻסִי",
+  "gloss": "And YHWH gave a plague in Israel from the morning until the appointed time, and there died of the people from Dan to Beersheba seventy thousand men … and YHWH relented concerning the evil and said to the messenger destroying among the people: Enough; now stay your hand; and the messenger of YHWH was by the threshing floor of Araunah the Jebusite",
+  "claim": "The narrator states that YHWH sent a plague from morning to the appointed time and seventy thousand died from Dan to Beersheba; when the messenger stretched out his hand toward Jerusalem to destroy it, YHWH relented of the evil and told the destroying messenger to stay his hand, while the messenger was at Araunah's threshing floor.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography"
+  ],
+  "topics": [
+   "plague",
+   "angel",
+   "repentance",
+   "threshing floor"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "דֶּבֶר",
+    "gloss": "plague"
+   },
+   {
+    "lemma": "נָחַם",
+    "gloss": "relent"
+   },
+   {
+    "lemma": "מַלְאָךְ",
+    "gloss": "messenger, angel"
+   },
+   {
+    "lemma": "גֹּרֶן",
+    "gloss": "threshing floor"
+   }
+  ],
+  "form": {
+   "label": "narrative",
+   "criterion": "wayyiqtol chain with embedded direct speech"
+  },
+  "setting": "Israel from Dan to Beersheba; Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "1Chr.21.15",
+    "type": "repetition",
+    "note": "parallel: וַיִּנָּחֶם עַל־הָרָעָה וַיֹּאמֶר לַמַּלְאָךְ הַמַּשְׁחִית רַב עַתָּה הֶרֶף יָדֶךָ"
+   },
+   {
+    "ref": "Exod.12.23",
+    "type": "callback",
+    "note": "הַמַּשְׁחִית, the destroyer among the people"
+   }
+  ],
+  "divergence": "24.16 ketiv האורנה, qere הָאֲרַוְנָה; 1Chr.21 Ornan; LXX expands 24.15. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": "the extent of עֵת מוֹעֵד ('the appointed time') is not defined",
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.17a",
+  "ref": "2Sam.24.17",
+  "end": "2Sam.24.17",
+  "heb": "הִנֵּה אָנֹכִי חָטָאתִי וְאָנֹכִי הֶעֱוֵיתִי וְאֵלֶּה הַצֹּאן מֶה עָשׂוּ תְּהִי נָא יָדְךָ בִּי וּבְבֵית אָבִי",
+  "gloss": "Behold, I have sinned and I have done iniquity, but these sheep, what have they done? Let your hand be against me and against my father's house",
+  "claim": "David, seeing the messenger striking the people, tells YHWH that he himself has sinned and done wrong while the people, like sheep, have done nothing, and asks that YHWH's hand be against him and his father's house.",
+  "speaker": {
+   "type": "human",
+   "name": "David",
+   "mediator": null
+  },
+  "addressee": "YHWH",
+  "evaluations": [
+   {
+    "evaluator": "David",
+    "of": "the people",
+    "ref": "2Sam.24.17",
+    "note": "וְאֵלֶּה הַצֹּאן מֶה עָשׂוּ: innocent like sheep"
+   },
+   {
+    "evaluator": "David",
+    "of": "David",
+    "ref": "2Sam.24.17",
+    "note": "אָנֹכִי חָטָאתִי וְאָנֹכִי הֶעֱוֵיתִי"
+   }
+  ],
+  "subject": [
+   "humanity"
+  ],
+  "topics": [
+   "sin",
+   "intercession",
+   "sheep"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חָטָא",
+    "gloss": "sin"
+   },
+   {
+    "lemma": "עָוָה",
+    "gloss": "do iniquity"
+   },
+   {
+    "lemma": "צֹאן",
+    "gloss": "sheep, flock"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Jerusalem, at the sight of the messenger",
+  "purposes": [],
+  "priority": null,
+  "links": [],
+  "divergence": null,
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.18a",
+  "ref": "2Sam.24.18",
+  "end": "2Sam.24.19",
+  "heb": "עֲלֵה הָקֵם לַיהוָה מִזְבֵּחַ בְּגֹרֶן ארניה הַיְבֻסִי … וַיַּעַל דָּוִד כִּדְבַר־גָּד כַּאֲשֶׁר צִוָּה יְהוָה",
+  "gloss": "Go up, raise an altar to YHWH on the threshing floor of Araunah the Jebusite … and David went up according to the word of Gad, as YHWH had commanded",
+  "claim": "Gad tells David to go up and erect an altar to YHWH on the threshing floor of Araunah the Jebusite, and the narrator states that David went up according to Gad's word, as YHWH commanded.",
+  "speaker": {
+   "type": "prophet",
+   "name": "Gad",
+   "mediator": null
+  },
+  "addressee": "David",
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "law"
+  ],
+  "topics": [
+   "altar",
+   "obedience",
+   "prophecy"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "מִזְבֵּחַ",
+    "gloss": "altar"
+   },
+   {
+    "lemma": "גֹּרֶן",
+    "gloss": "threshing floor"
+   },
+   {
+    "lemma": "צִוָּה",
+    "gloss": "command"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "Jerusalem, the same day",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Chr.3.1",
+    "type": "back_reference",
+    "note": "Solomon builds the house בְּגֹרֶן אָרְנָן הַיְבוּסִי, where YHWH appeared to David"
+   }
+  ],
+  "divergence": "24.18 ketiv ארניה, qere אֲרַוְנָה. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": null
+ },
+ {
+  "id": "2Sam.24.20a",
+  "ref": "2Sam.24.20",
+  "end": "2Sam.24.23",
+  "heb": "מַדּוּעַ בָּא אֲדֹנִי־הַמֶּלֶךְ אֶל־עַבְדּוֹ וַיֹּאמֶר דָּוִד לִקְנוֹת מֵעִמְּךָ אֶת־הַגֹּרֶן לִבְנוֹת מִזְבֵּחַ לַיהוָה וְתֵעָצַר הַמַּגֵּפָה מֵעַל הָעָם … יִקַּח וְיַעַל אֲדֹנִי הַמֶּלֶךְ הַטּוֹב בעינו רְאֵה הַבָּקָר לָעֹלָה וְהַמֹּרִגִּים וּכְלֵי הַבָּקָר לָעֵצִים … הַכֹּל נָתַן אֲרַוְנָה הַמֶּלֶךְ לַמֶּלֶךְ  וַיֹּאמֶר אֲרַוְנָה אֶל־הַמֶּלֶךְ יְהוָה אֱלֹהֶיךָ יִרְצֶךָ",
+  "gloss": "Why has my lord the king come to his servant? And David said: To buy from you the threshing floor, to build an altar to YHWH, so that the plague may be restrained from the people … Let my lord the king take and offer what is good in his eyes; see, the oxen for the burnt offering, and the threshing sledges and the oxen's gear for wood … all this Araunah the king gave to the king; and Araunah said to the king: May YHWH your God accept you",
+  "claim": "Araunah bows before David and asks why he has come; David says he will buy the threshing floor to build an altar to YHWH so that the plague may be stopped; Araunah offers the floor, oxen and wood freely and wishes that YHWH accept the king.",
+  "speaker": {
+   "type": "human",
+   "name": "David and Araunah",
+   "mediator": null
+  },
+  "addressee": "each other",
+  "evaluations": [],
+  "subject": [
+   "history_geography",
+   "god_purposes"
+  ],
+  "topics": [
+   "altar",
+   "plague",
+   "offering"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "קָנָה",
+    "gloss": "buy"
+   },
+   {
+    "lemma": "עֹלָה",
+    "gloss": "burnt offering"
+   },
+   {
+    "lemma": "רָצָה",
+    "gloss": "accept"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "threshing floor of Araunah the Jebusite, Jerusalem",
+  "purposes": [
+   {
+    "marker": "other",
+    "heb": "לִבְנוֹת מִזְבֵּחַ לַיהוָה וְתֵעָצַר הַמַּגֵּפָה מֵעַל הָעָם",
+    "gloss": "to build an altar to YHWH, that the plague may be restrained from the people",
+    "class": "purpose",
+    "who": "David"
+   }
+  ],
+  "priority": null,
+  "links": [],
+  "divergence": "24.22 ketiv בעינו, qere בְּעֵינָיו; 24.23 אֲרַוְנָה הַמֶּלֶךְ ('Araunah the king') is often read as vocative 'O king'. Unverified.",
+  "metaCandidate": null,
+  "ambiguity": null,
+  "flag": {
+   "reason": "whether 24.23 calls Araunah 'king' or addresses David as 'O king' is uncertain"
+  }
+ },
+ {
+  "id": "2Sam.24.24a",
+  "ref": "2Sam.24.24",
+  "end": "2Sam.24.25",
+  "heb": "לֹא כִּי־קָנוֹ אֶקְנֶה מֵאוֹתְךָ בִּמְחִיר וְלֹא אַעֲלֶה לַיהוָה אֱלֹהַי עֹלוֹת חִנָּם … וַיִּקֶן דָּוִד אֶת־הַגֹּרֶן וְאֶת־הַבָּקָר בְּכֶסֶף שְׁקָלִים חֲמִשִּׁים … וַיִּבֶן שָׁם דָּוִד מִזְבֵּחַ לַיהוָה וַיַּעַל עֹלוֹת וּשְׁלָמִים וַיֵּעָתֵר יְהוָה לָאָרֶץ וַתֵּעָצַר הַמַּגֵּפָה מֵעַל יִשְׂרָאֵל",
+  "gloss": "No, but I will surely buy it from you at a price, and I will not offer to YHWH my God burnt offerings for nothing … and David bought the threshing floor and the oxen for fifty shekels of silver … and David built there an altar to YHWH and offered burnt offerings and peace offerings, and YHWH was entreated for the land, and the plague was restrained from Israel",
+  "claim": "David refuses to offer YHWH burnt offerings that cost him nothing and buys the threshing floor and oxen for fifty shekels of silver; the narrator states that he built an altar there and offered burnt and peace offerings, YHWH responded to prayer for the land, and the plague was stopped from Israel.",
+  "speaker": {
+   "type": "narrator",
+   "name": null,
+   "mediator": null
+  },
+  "addressee": null,
+  "evaluations": [],
+  "subject": [
+   "god_purposes",
+   "history_geography",
+   "law"
+  ],
+  "topics": [
+   "altar",
+   "sacrifice",
+   "silver",
+   "plague"
+  ],
+  "keyTerms": [
+   {
+    "lemma": "חִנָּם",
+    "gloss": "for nothing"
+   },
+   {
+    "lemma": "שֶׁקֶל",
+    "gloss": "shekel"
+   },
+   {
+    "lemma": "שְׁלָמִים",
+    "gloss": "peace offerings"
+   },
+   {
+    "lemma": "עָתַר",
+    "gloss": "be entreated"
+   }
+  ],
+  "form": {
+   "label": "narrative with dialogue",
+   "criterion": "wayyiqtol speech frames introducing direct speech"
+  },
+  "setting": "threshing floor of Araunah, Jerusalem",
+  "purposes": [],
+  "priority": null,
+  "links": [
+   {
+    "ref": "2Sam.21.14",
+    "type": "formula",
+    "note": "וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ"
+   },
+   {
+    "ref": "1Chr.21.25",
+    "type": "repetition",
+    "note": "parallel price: שִׁקְלֵי זָהָב מִשְׁקַל שֵׁשׁ מֵאוֹת"
+   },
+   {
+    "ref": "2Sam.24.21",
+    "type": "repetition",
+    "note": "וְתֵעָצַר הַמַּגֵּפָה מֵעַל fulfils David's stated purpose"
+   }
+  ],
+  "divergence": "1Chr.21.25 gives six hundred shekels of gold for the site. Unverified.",
+  "metaCandidate": "Jerusalem temple mount / threshing-floor site; Iron Age silver shekel weights",
+  "ambiguity": null,
+  "flag": null
+ }
+]

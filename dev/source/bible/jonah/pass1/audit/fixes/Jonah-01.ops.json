@@ -1,0 +1,165 @@
+{
+ "unit": "Jonah-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jonah.3.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "מִגְּדוֹלָם וְעַד־קְטַנָּם ('from their greatest to their least') is a merism expressing totality; it compares nothing and is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.3.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the king of Nineveh",
+     "of": "the people of Nineveh",
+     "ref": "Jonah.3.8",
+     "note": "each is to turn מִדַּרְכּוֹ הָרָעָה וּמִן־הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם, from his evil way and the violence in their hands"
+    }
+   ],
+   "reason": "The king's decree characterises the people's conduct as דַּרְכּוֹ הָרָעָה and הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם, an evaluation that was not recorded."
+  },
+  {
+   "op": "nochange",
+   "id": "Jonah.3.5a",
+   "finding": "Jonah.3.5a: heb excerpt ends mid-clause at וְלֹא while the gloss continues.",
+   "reason": "The heb field is not among the fields a correction op may set; the excerpt is verbatim and the gloss renders the full clause of 3.9 correctly. The truncation is referred to the matrix thread, which may extend the excerpt to וְלֹא נֹאבֵד."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.3.10a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "the people of Nineveh",
+     "ref": "Jonah.3.10",
+     "note": "God saw אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה, that they turned from their evil way"
+    }
+   ],
+   "reason": "God's seeing that the Ninevites 'turned from their evil way' is a stated assessment of their deeds and belongs in the evaluations field."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.3a",
+   "field": "flag",
+   "value": {
+    "reason": "the reading אֵיךְ for MT אַךְ in 2.5 attributed to Theodotion and others (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.3a",
+   "field": "claim",
+   "value": "Jonah's psalm states that he called to YHWH from distress and the belly of Sheol and was answered; YHWH cast him into the deep and all YHWH's breakers and waves passed over him; he said he was driven out from before YHWH's eyes, yet would again look toward the holy temple; waters and weeds engulfed him, he went down to the roots of the mountains, yet YHWH brought his life up from the pit.",
+   "reason": "The claim omitted the statement of 2.5, וַאֲנִי אָמַרְתִּי נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ אַךְ אוֹסִיף לְהַבִּיט אֶל־הֵיכַל קָדְשֶׁךָ, which is part of the excerpt and gloss."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jonah.3.1a",
+   "ref": "Gen.19.25",
+   "reason": "Gen 19.25 וַיַּהֲפֹךְ and Jonah 3.4 נֶהְפָּכֶת share only the common root הפך, and Jonah does not refer to Sodom; the link rested on theme."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.8a",
+   "field": "gloss",
+   "value": "When my soul fainted upon me, YHWH I remembered, and my prayer came to you, to your holy temple; those who keep empty vanities forsake their loyalty; but I with a voice of thanksgiving will sacrifice to you; what I have vowed I will pay; salvation belongs to YHWH … and YHWH spoke to the fish, and it vomited Jonah onto the dry land",
+   "reason": "הַבְלֵי־שָׁוְא means 'empty vanities'; the rendering 'vain idols' imported a specific referent the text does not name."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.8a",
+   "field": "claim",
+   "value": "Jonah's psalm declares that he remembered YHWH when fainting and his prayer reached the holy temple, that those who keep empty vanities forsake their loyalty, and he vows thanksgiving sacrifice, saying salvation is YHWH's; the narrator states that YHWH spoke to the fish and it vomited Jonah onto dry land.",
+   "reason": "As for the gloss: הַבְלֵי־שָׁוְא is 'empty vanities', not 'vain idols'."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.8a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jonah",
+     "of": "those who keep הַבְלֵי־שָׁוְא",
+     "ref": "Jonah.2.9",
+     "note": "\"those who keep empty vanities forsake their loyalty\" (חַסְדָּם יַעֲזֹבוּ)"
+    }
+   ],
+   "reason": "The evaluation quoted the 'vain idols' rendering; it now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.2.8a",
+   "field": "ambiguity",
+   "value": "חַסְדָּם in 2.9 may mean their own loyalty or the loyalty (of God) due to them; the text does not say whose.",
+   "reason": "The suffix of חַסְדָּם was left without an ambiguity note."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.1.11a",
+   "field": "claim",
+   "value": "The narrator states that Jonah told the sailors to throw him into the sea, since the storm was on his account; the men rowed hard to return to land but could not, for the sea grew stormier; they prayed to YHWH, 'let us not perish for this man's life, and do not put innocent blood on us', threw Jonah overboard, the sea ceased raging, and they feared YHWH greatly, sacrificed and made vows.",
+   "reason": "The claim omitted the sailors' plea אַל־נָא נֹאבְדָה בְּנֶפֶשׁ הָאִישׁ הַזֶּה and only alluded to their failed rowing (וַיַּחְתְּרוּ … וְלֹא יָכֹלוּ)."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.4.10a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "Jonah",
+     "ref": "Jonah.4.10",
+     "note": "אַתָּה חַסְתָּ עַל־הַקִּיקָיוֹן אֲשֶׁר לֹא־עָמַלְתָּ בּוֹ: Jonah pitied a plant he did not labour for"
+    },
+    {
+     "evaluator": "YHWH",
+     "of": "the people of Nineveh",
+     "ref": "Jonah.4.11",
+     "note": "אֲשֶׁר לֹא־יָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹ: they do not know their right hand from their left"
+    }
+   ],
+   "reason": "YHWH's characterisation of Jonah's pity and of the Ninevites was not recorded in the evaluations field."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.4.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Jonah",
+     "of": "YHWH",
+     "ref": "Jonah.4.2",
+     "note": "\"a gracious and compassionate God, slow to anger, abundant in loyalty, relenting of evil\""
+    },
+    {
+     "evaluator": "YHWH",
+     "of": "Jonah",
+     "ref": "Jonah.4.4",
+     "note": "YHWH questions Jonah's anger: הַהֵיטֵב חָרָה לָךְ (whether it is right, or whether it is great)"
+    }
+   ],
+   "reason": "YHWH's question about Jonah's anger is an assessment of Jonah and was not recorded; the existing evaluation is kept."
+  },
+  {
+   "op": "set",
+   "id": "Jonah.4.5a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "God",
+     "of": "Jonah",
+     "ref": "Jonah.4.9",
+     "note": "God questions Jonah's anger over the plant: הַהֵיטֵב חָרָה־לְךָ עַל־הַקִּיקָיוֹן (whether it is right, or whether it is great)"
+    }
+   ],
+   "reason": "God's question about Jonah's anger over the plant is an assessment of Jonah and was not recorded."
+  }
+ ],
+ "unitemised": []
+}

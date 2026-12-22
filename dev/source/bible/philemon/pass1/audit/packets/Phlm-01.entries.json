@@ -1,0 +1,513 @@
+[
+{
+"id": "Phlm.1.1a",
+"ref": "Phlm.1.1",
+"end": "Phlm.1.3",
+"heb": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν … χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ",
+"gloss": "Paul, prisoner of Christ Jesus, and Timothy the brother, to Philemon the beloved and our fellow-worker … grace to you and peace from God our Father and the Lord Jesus Christ",
+"claim": "Paul, calling himself a prisoner of Christ Jesus, with Timothy, greets Philemon, Apphia, Archippus and the church meeting in Philemon's house, and wishes them grace and peace from God the Father and the Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon, with Apphia, Archippus and the church in his house",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Philemon",
+"ref": "Phlm.1.1",
+"note": "beloved and fellow-worker"
+},
+{
+"evaluator": "Paul",
+"of": "Archippus",
+"ref": "Phlm.1.2",
+"note": "fellow-soldier"
+},
+{
+"evaluator": "Paul",
+"of": "Apphia",
+"ref": "Phlm.1.2",
+"note": "the sister"
+}
+],
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"links": [
+{
+"ref": "Col.4.17",
+"type": "callback",
+"note": "the name Ἄρχιππος recurs in Colossians",
+"to": [
+"Col.4.17a"
+]
+},
+{
+"ref": "Col.1.1",
+"type": "formula",
+"note": "sender pair Παῦλος … καὶ Τιμόθεος ὁ ἀδελφός",
+"to": [
+"Col.1.1a"
+]
+}
+],
+"divergence": "Phlm 1.2: SBLGNT ἀδελφῇ; some manuscripts read ἀγαπητῇ (unverified).",
+"metaCandidate": "Roman imprisonment and house-church setting (Colossae/Lycus valley)",
+"keyTerms": [
+{
+"lemma": "δέσμιος",
+"gloss": "prisoner"
+},
+{
+"lemma": "ἐκκλησία",
+"gloss": "assembly"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Phlm.1.1a -> Col.4.17: Ἄρχιππος"
+]
+},
+{
+"id": "Phlm.1.4a",
+"ref": "Phlm.1.4",
+"end": "Phlm.1.7",
+"heb": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε μνείαν σου ποιούμενος … ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται … τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ",
+"gloss": "I give thanks to my God always, making mention of you … that the fellowship of your faith may become effective … the hearts of the saints have been refreshed through you",
+"claim": "Paul writes that he thanks God for Philemon's love and faith toward the Lord Jesus and all the saints, prays that the sharing of his faith become effective in knowledge of every good, and states that the saints' hearts have been refreshed through him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Philemon",
+"ref": "Phlm.1.5",
+"note": "love and faith toward the Lord Jesus and all the saints"
+},
+{
+"evaluator": "Paul",
+"of": "Philemon",
+"ref": "Phlm.1.7",
+"note": "the saints' hearts refreshed through him"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "letter thanksgiving",
+"criterion": "εὐχαριστῶ-period following the greeting"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται",
+"gloss": "that the fellowship of your faith may become effective",
+"class": "content",
+"who": "Paul's prayer for Philemon"
+}
+],
+"keyTerms": [
+{
+"lemma": "κοινωνία",
+"gloss": "fellowship, sharing"
+},
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "σπλάγχνον",
+"gloss": "inward parts, heart"
+}
+]
+},
+{
+"id": "Phlm.1.8a",
+"ref": "Phlm.1.8",
+"end": "Phlm.1.12",
+"heb": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ … περὶ τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς ⸀δεσμοῖς Ὀνήσιμον, τόν ποτέ σοι ἄχρηστον νυνὶ ⸀δὲ σοὶ καὶ ἐμοὶ εὔχρηστον",
+"gloss": "because of love I rather appeal … concerning my child, whom I begot in the bonds, Onesimus, once useless to you but now useful to you and to me",
+"claim": "Paul writes that though he has boldness in Christ to command what is fitting, he appeals on the basis of love, as an old man and prisoner, for Onesimus, whom he 'begot' in prison, formerly useless and now useful, and whom he has sent back as his own heart.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Onesimus",
+"ref": "Phlm.1.11",
+"note": "once useless, now useful to Philemon and Paul"
+},
+{
+"evaluator": "Paul",
+"of": "Onesimus",
+"ref": "Phlm.1.12",
+"note": "'my very heart'"
+},
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Phlm.1.9",
+"note": "an old man (or ambassador) and now a prisoner"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter",
+"criterion": "epistolary first-person address to a named recipient"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"priority": {
+"kind": "ranking",
+"heb": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ",
+"note": "appealing on the ground of love is preferred to commanding (ἐπιτάσσειν)"
+},
+"links": [
+{
+"ref": "Col.4.9",
+"type": "callback",
+"note": "the name Ὀνήσιμος recurs, sent with Tychicus",
+"to": [
+"Col.4.7a"
+]
+}
+],
+"metaCandidate": "Roman law and practice on runaway slaves and intercession (cf. Pliny the Younger, Ep. 9.21)",
+"ambiguity": "πρεσβύτης may mean 'old man' or (as an orthographic variant of πρεσβευτής) 'ambassador'. The wordplay on Ὀνήσιμος ('useful') with ἄχρηστον/εὔχρηστον is implicit.",
+"keyTerms": [
+{
+"lemma": "παρακαλέω",
+"gloss": "appeal"
+},
+{
+"lemma": "ἐπιτάσσω",
+"gloss": "command"
+},
+{
+"lemma": "τέκνον",
+"gloss": "child"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Phlm.1.8a -> Col.4.9: Ὀνήσιμος"
+]
+},
+{
+"id": "Phlm.1.13a",
+"ref": "Phlm.1.13",
+"end": "Phlm.1.14",
+"heb": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ ⸂μοι διακονῇ⸃ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου … ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον",
+"gloss": "whom I wished to keep with myself, that on your behalf he might serve me in the bonds of the gospel … so that your good might not be as by compulsion but voluntary",
+"claim": "Paul writes that he wished to keep Onesimus to serve him in prison on Philemon's behalf, but would do nothing without Philemon's consent, so that Philemon's good deed would be voluntary.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter",
+"criterion": "epistolary first-person address to a named recipient"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὑπὲρ σοῦ ⸂μοι διακονῇ",
+"gloss": "that he might serve me on your behalf",
+"class": "purpose",
+"who": "Paul's wish"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ",
+"gloss": "that your good might not be by compulsion",
+"class": "negative_purpose",
+"who": "Paul"
+}
+],
+"keyTerms": [
+{
+"lemma": "διακονέω",
+"gloss": "serve"
+},
+{
+"lemma": "γνώμη",
+"gloss": "consent"
+},
+{
+"lemma": "ἑκούσιος",
+"gloss": "voluntary"
+}
+]
+},
+{
+"id": "Phlm.1.15a",
+"ref": "Phlm.1.15",
+"end": "Phlm.1.16",
+"heb": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν ἵνα αἰώνιον αὐτὸν ἀπέχῃς, οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ",
+"gloss": "for perhaps for this reason he was separated for an hour, that you might have him back forever, no longer as a slave but beyond a slave, a beloved brother, most of all to me, but how much more to you",
+"claim": "Paul suggests that Onesimus was perhaps separated for a short time so that Philemon might have him forever, no longer as a slave but more than a slave, a beloved brother, especially to Paul and even more to Philemon, both in the flesh and in the Lord.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Onesimus",
+"ref": "Phlm.1.16",
+"note": "beloved brother, more than a slave"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter",
+"criterion": "epistolary first-person address to a named recipient"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αἰώνιον αὐτὸν ἀπέχῃς",
+"gloss": "that you might have him back forever",
+"class": "purpose",
+"who": "unstated agent behind the passive ἐχωρίσθη (hedged by τάχα)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ὑπὲρ δοῦλον … μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ",
+"note": "Onesimus is 'beyond a slave'; he is a brother most of all to Paul, and how much more to Philemon"
+},
+"ambiguity": "The passive ἐχωρίσθη leaves the agent of the separation unnamed; τάχα marks the purpose as conjecture.",
+"keyTerms": [
+{
+"lemma": "χωρίζω",
+"gloss": "separate"
+},
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "ἀδελφός",
+"gloss": "brother"
+}
+]
+},
+{
+"id": "Phlm.1.17a",
+"ref": "Phlm.1.17",
+"end": "Phlm.1.20",
+"heb": "προσλαβοῦ αὐτὸν ὡς ἐμέ … ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί, ἐγὼ ἀποτίσω· ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις",
+"gloss": "receive him as me … I Paul wrote with my own hand, I will repay; not to say to you that you owe me even your own self",
+"claim": "Paul asks Philemon to receive Onesimus as he would Paul, to charge any wrong or debt to Paul's account, attests in his own handwriting that he will repay, and notes that Philemon owes Paul his very self.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter",
+"criterion": "first-person request with autograph statement ἔγραψα τῇ ἐμῇ χειρί"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ λέγω σοι",
+"gloss": "not to say to you",
+"class": "negative_purpose",
+"who": "Paul (rhetorical: mentioning what he says he will not mention)"
+}
+],
+"links": [
+{
+"ref": "Gal.6.11",
+"type": "formula",
+"note": "autograph remark τῇ ἐμῇ χειρί / ἔγραψα",
+"to": [
+"Gal.6.11a"
+]
+},
+{
+"ref": "Col.4.18",
+"type": "formula",
+"note": "autograph τῇ ἐμῇ χειρὶ Παύλου",
+"to": [
+"Col.4.18a"
+]
+}
+],
+"metaCandidate": "Autograph subscriptions in ancient letters and debt acknowledgements (papyrus IOU formulae)",
+"keyTerms": [
+{
+"lemma": "προσλαμβάνω",
+"gloss": "receive"
+},
+{
+"lemma": "ἐλλογάω",
+"gloss": "charge to account"
+},
+{
+"lemma": "ἀποτίνω",
+"gloss": "repay"
+}
+]
+},
+{
+"id": "Phlm.1.21a",
+"ref": "Phlm.1.21",
+"end": "Phlm.1.22",
+"heb": "πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, εἰδὼς ὅτι καὶ ὑπὲρ ⸀ἃ λέγω ποιήσεις … ἑτοίμαζέ μοι ξενίαν",
+"gloss": "trusting your obedience I wrote to you, knowing that you will do even beyond what I say … prepare a guest room for me",
+"claim": "Paul writes that he has written confident of Philemon's obedience and that he will do more than asked, and asks him to prepare lodging, hoping through their prayers to be granted to them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon, with Apphia, Archippus and the church in his house",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Philemon",
+"ref": "Phlm.1.21",
+"note": "confidence in his obedience"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter",
+"criterion": "epistolary first-person address to a named recipient"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"keyTerms": [
+{
+"lemma": "ὑπακοή",
+"gloss": "obedience"
+},
+{
+"lemma": "ξενία",
+"gloss": "lodging"
+},
+{
+"lemma": "χαρίζομαι",
+"gloss": "grant"
+}
+]
+},
+{
+"id": "Phlm.1.23a",
+"ref": "Phlm.1.23",
+"end": "Phlm.1.25",
+"heb": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου … Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς, οἱ συνεργοί μου. Ἡ χάρις τοῦ ⸀κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ⸀ὑμῶν",
+"gloss": "Epaphras my fellow-captive greets you … Mark, Aristarchus, Demas, Luke, my fellow-workers. The grace of the Lord Jesus Christ be with your spirit",
+"claim": "Paul conveys greetings from Epaphras, his fellow-prisoner, and from Mark, Aristarchus, Demas and Luke, his fellow-workers, and closes with a grace-wish.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Philemon, with Apphia, Archippus and the church in his house",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Epaphras",
+"ref": "Phlm.1.23",
+"note": "fellow-captive in Christ Jesus"
+},
+{
+"evaluator": "Paul",
+"of": "Mark, Aristarchus, Demas, Luke",
+"ref": "Phlm.1.24",
+"note": "fellow-workers"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing",
+"criterion": "greetings list and grace benediction"
+},
+"setting": "Letter of Paul, a prisoner, with Timothy, to Philemon, Apphia, Archippus and the church in Philemon's house, concerning Onesimus.",
+"links": [
+{
+"ref": "Col.4.10",
+"type": "repetition",
+"note": "same circle: Ἀρίσταρχος ὁ συναιχμάλωτός μου, Μᾶρκος",
+"to": [
+"Col.4.10a"
+]
+},
+{
+"ref": "Col.4.12",
+"type": "repetition",
+"note": "Ἐπαφρᾶς",
+"to": [
+"Col.4.12a"
+]
+},
+{
+"ref": "Col.4.14",
+"type": "repetition",
+"note": "Λουκᾶς … Δημᾶς",
+"to": [
+"Col.4.14a"
+]
+}
+],
+"ambiguity": "In Colossians the title συναιχμάλωτος is given to Aristarchus; here to Epaphras.",
+"keyTerms": [
+{
+"lemma": "ἀσπάζομαι",
+"gloss": "greet"
+},
+{
+"lemma": "συναιχμάλωτος",
+"gloss": "fellow-captive"
+}
+]
+}
+]

@@ -1,0 +1,171 @@
+{
+ "unit": "Amos-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Amos.1.3a",
+   "field": "claim",
+   "value": "YHWH declares that for Damascus' repeated transgressions, specifically threshing Gilead with iron sledges, He will not revoke judgment: He will send fire on the house of Hazael, consume the citadels of Ben-hadad, break the bar of Damascus, cut off the יוֹשֵׁב ('inhabitant' or 'one enthroned') from Biq'at-Aven and the sceptre-holder from Beth-Eden, and Aram will go into exile to Kir.",
+   "reason": "The text has יוֹשֵׁב, which may mean 'inhabitant' or 'one who sits (enthroned)'; the old claim rendered it 'ruler' without disclosing the ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Amos.1.3a",
+   "field": "ambiguity",
+   "value": "The object suffix of אֲשִׁיבֶנּוּ ('I will not turn it back') has no stated antecedent. יוֹשֵׁב in 1.5 may mean 'inhabitant' or 'one who sits enthroned' (paired with תוֹמֵךְ שֵׁבֶט).",
+   "reason": "Records the two senses of יוֹשֵׁב alongside the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Amos.1.6a",
+   "field": "claim",
+   "value": "YHWH declares that because Gaza deported a whole population and handed it to Edom, He will send fire on Gaza's wall and citadels, cut off the יוֹשֵׁב ('inhabitant' or 'one enthroned') from Ashdod and the sceptre-holder from Ashkelon, turn His hand against Ekron, and the remnant of the Philistines will perish.",
+   "reason": "The text has יוֹשֵׁב, which may mean 'inhabitant' or 'one who sits (enthroned)'; the old claim rendered it 'ruler' without disclosing the ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Amos.1.6a",
+   "field": "ambiguity",
+   "value": "יוֹשֵׁב in 1.8 may mean 'inhabitant' or 'one who sits enthroned' (paired with תוֹמֵךְ שֵׁבֶט).",
+   "reason": "Records the open sense of יוֹשֵׁב, which the old claim resolved as 'rulers'."
+  },
+  {
+   "op": "renote",
+   "id": "Amos.2.9a",
+   "ref": "Num.6.3",
+   "note": "Num 6.3 מִיַּיִן וְשֵׁכָר יַזִּיר … לֹא יִשְׁתֶּה; Amos 2.12 וַתַּשְׁקוּ אֶת־הַנְּזִרִים יָיִן (shared root נזר with יַיִן and the verb of drinking)",
+   "reason": "The two passages share the root נזר together with יַיִן and the root שׁתה/שׁקה, a collocation and not theme alone; the link is kept, and the note now quotes the actual forms in both passages and states the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Amos.5.1a",
+   "field": "form",
+   "value": {
+    "label": "lament (qinah) with oracle",
+    "criterion": "self-description of the word as קִינָה (5.1); lament over בְּתוּלַת יִשְׂרָאֵל; כִּי כֹה אָמַר"
+   },
+   "reason": "The criterion cited '3+2 qinah meter', a scholarly metrical category the text does not state; the text itself names its form קִינָה."
+  },
+  {
+   "op": "rmlink",
+   "id": "Amos.5.16a",
+   "ref": "Exod.12.12",
+   "reason": "Exod 12.12 וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם and Amos 5.17 כִּי־אֶעֱבֹר בְּקִרְבְּךָ share only the common verb עבר, and Amos does not refer to the Exodus night; the link rested on theme."
+  },
+  {
+   "op": "set",
+   "id": "Amos.6.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "הֲטוֹבִים מִן־הַמַּמְלָכוֹת הָאֵלֶּה אִם־רַב גְּבוּלָם",
+    "note": "Rhetorical comparison with טוֹבִים מִן and רַב … מִגְּבֻלְכֶם: are they better than these kingdoms, or is their border greater than your border."
+   },
+   "reason": "The old note said the leaders 'style themselves' רֵאשִׁית הַגּוֹיִם; the epithet is the speaker's description, not their self-designation, and it is not a comparison. The comparative of 6.2 is kept."
+  },
+  {
+   "op": "set",
+   "id": "Amos.6.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "בְּרֹאשׁ גֹּלִים ('at the head of the exiles') states position in a sequence, and רֵאשִׁית שְׁמָנִים describes quality without comparison; neither is a ranking the text draws."
+  },
+  {
+   "op": "set",
+   "id": "Amos.6.4a",
+   "field": "claim",
+   "value": "Amos describes the luxury of those who lie on ivory beds, eat choice lambs and calves, strum on the harp and devise for themselves instruments of music like David, drink wine from bowls and anoint with the finest oils without grieving over Joseph's ruin, and announces that they will go into exile at the head of the exiles and the revelry (marzeah) of the sprawlers will end.",
+   "reason": "Amos 6.5 reads כְּדָוִיד חָשְׁבוּ לָהֶם כְּלֵי־שִׁיר, 'devise instruments of music'; the old claim said 'improvise songs'. 'First' for בְּרֹאשׁ גֹּלִים is replaced by the text's 'at the head of the exiles'."
+  },
+  {
+   "op": "set",
+   "id": "Amos.6.12a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field held a modern conjectural redivision of בַּבְּקָרִים, which is not a reading of any textual witness; the divergence field records witnesses only."
+  },
+  {
+   "op": "set",
+   "id": "Amos.6.12a",
+   "field": "ambiguity",
+   "value": "The second question, אִם־יַחֲרוֹשׁ בַּבְּקָרִים, has no stated object; 'the rock' of the first question is usually understood.",
+   "reason": "The difficulty that prompted the conjecture is recorded from the wording itself rather than as a textual variant."
+  },
+  {
+   "op": "set",
+   "id": "Amos.7.4a",
+   "field": "claim",
+   "value": "Amos reports a second vision of the Lord YHWH calling for a judgment by fire, which devoured the great deep and was devouring the portion (הַחֵלֶק); Amos asked Him to cease, and YHWH relented.",
+   "reason": "The weqatal וְאָכְלָה אֶת־הַחֵלֶק describes an action under way or unrealised, as the entry's own gloss has it; the old claim said the fire consumed the land."
+  },
+  {
+   "op": "set",
+   "id": "Amos.7.7a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Amos",
+    "mediator": null
+   },
+   "reason": "The entry is a first-person vision report (כֹּה הִרְאַנִי) like 7.1a and 7.4a, which are typed prophet Amos; the divine words are reported within Amos's account."
+  },
+  {
+   "op": "set",
+   "id": "Amos.7.7a",
+   "field": "addressee",
+   "value": "reader",
+   "reason": "Consistency with the parallel vision reports 7.1a and 7.4a."
+  },
+  {
+   "op": "set",
+   "id": "Amos.8.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Amos",
+    "mediator": null
+   },
+   "reason": "The entry is a first-person vision report (כֹּה הִרְאַנִי) like 7.1a and 7.4a, which are typed prophet Amos; the divine words are reported within Amos's account."
+  },
+  {
+   "op": "set",
+   "id": "Amos.8.1a",
+   "field": "addressee",
+   "value": "reader",
+   "reason": "Consistency with the parallel vision reports 7.1a and 7.4a."
+  },
+  {
+   "op": "set",
+   "id": "Amos.7.10a",
+   "field": "claim",
+   "value": "The narrator states that Amaziah priest of Bethel reported to Jeroboam that Amos was conspiring and that the land could not bear his words, quoting Amos as saying Jeroboam would die by the sword and Israel be exiled; Amaziah told Amos to flee to Judah, eat bread there and prophesy there, and not prophesy again at Bethel, the king's sanctuary.",
+   "reason": "The text reads וֶאֱכָל־שָׁם לֶחֶם, 'eat bread there'; 'earn his bread' added an interpretation. The command וְשָׁם תִּנָּבֵא is restored."
+  },
+  {
+   "op": "rmlink",
+   "id": "Amos.7.14a",
+   "ref": "Amos.1.1",
+   "reason": "Amos 1.1 בַנֹּקְדִים and 7.14 בוֹקֵר are different words, and the verses share no other wording; the link rested on the theme of Amos's occupation."
+  },
+  {
+   "op": "rmlink",
+   "id": "Amos.9.1a",
+   "ref": "Ps.139.8",
+   "reason": "Ps 139.8 and Amos 9.2 share only the common nouns שָׁמַיִם and שְׁאוֹל in a heaven/Sheol polarity; neither passage refers to the other, so the link rested on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Amos.9.5a",
+   "ref": "Amos.8.8",
+   "note": "8.8 וְעָלְתָה כָאֹר כֻּלָּהּ … כִּיאוֹר מִצְרָיִם; 9.5 וְעָלְתָה כַיְאֹר כֻּלָּהּ … כִּיאֹר מִצְרָיִם",
+   "reason": "The old note quoted כַיְאֹר, the form in 9.5; Amos 8.8 reads כָאֹר and כִּיאוֹר. The note now quotes each verse as printed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Amos.9.11a",
+   "ref": "Obad.1.19",
+   "reason": "Obad 1.19 has וְיָרְשׁוּ … אֶת־הַר עֵשָׂו and Amos 9.12 יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם; the passages share only the common root ירשׁ, and Obadiah does not name Edom in that verse."
+  }
+ ],
+ "unitemised": []
+}

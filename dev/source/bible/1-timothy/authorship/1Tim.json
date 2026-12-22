@@ -1,0 +1,725 @@
+{
+ "book": "1Tim",
+ "name": "1 Timothy",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "1 Tim 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+1%3A1-2&version=NASB",
+   "states": "'Paul, an apostle of Christ Jesus ... to Timothy, my true child in the faith'",
+   "bearing": "Sole named sender; a single named addressee."
+  },
+  {
+   "ref": "1 Tim 1:3",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+1%3A3&version=NASB",
+   "states": "'As I urged you upon my departure for Macedonia, remain on at Ephesus so that you may instruct certain men not to teach strange doctrines'",
+   "bearing": "Situation: Timothy left at Ephesus, Paul gone to Macedonia."
+  },
+  {
+   "ref": "1 Tim 1:4",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+1%3A4&version=NASB",
+   "states": "'nor to pay attention to myths and endless genealogies'",
+   "bearing": "The teaching opposed."
+  },
+  {
+   "ref": "1 Tim 3:14-15",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+3%3A14-15&version=NASB",
+   "states": "'I am writing these things to you, hoping to come to you before long; but in case I am delayed, I write so that you will know how one ought to conduct himself in the household of God'",
+   "bearing": "The letter's stated purpose."
+  },
+  {
+   "ref": "1 Tim 4:12",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+4%3A12&version=NASB",
+   "states": "'Let no one look down on your youthfulness'",
+   "bearing": "Characterizes the addressee."
+  },
+  {
+   "ref": "1 Tim 6:20-21",
+   "link": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A20-21&version=NASB",
+   "states": "'avoiding worldly and empty chatter and the opposing arguments of what is falsely called \"knowledge\" ... Grace be with you'",
+   "bearing": "Names the opposed teaching; the closing 'you' is plural in many manuscripts (not verified in an apparatus in this pass), implying a wider audience."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Acts 16:1-3",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+16%3A1-3&version=NASB",
+   "states": "Timothy of Lystra, son of a Jewish believer and a Greek father, circumcised by Paul",
+   "bearing": "Identity of the addressee."
+  },
+  {
+   "ref": "Acts 20:1",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+20%3A1&version=NASB",
+   "states": "Paul left Ephesus for Macedonia",
+   "bearing": "A departure for Macedonia; Acts 19:22 has Timothy already sent ahead to Macedonia, so the fit with 1 Tim 1:3 is disputed."
+  },
+  {
+   "ref": "Phil 2:19-22",
+   "link": "https://www.biblegateway.com/passage/?search=Philippians+2%3A19-22&version=NASB",
+   "states": "'I have no one else of kindred spirit ... he served with me in the furtherance of the gospel like a child serving his father'",
+   "bearing": "Paul's own description of Timothy."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Polycarp, To the Philippians 4",
+   "tier": 4,
+   "date": "first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship",
+   "states": "Contains 'the love of money is the root of all evils' and 'as we brought nothing into the world, so we can carry nothing out' (cf. 1 Tim 6:10, 6:7).",
+   "direct_or_inference": "Inference (verbal parallel; Paul not named at this point in the fetched summary)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.3.3-4",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "'Of this Linus, Paul makes mention in the Epistles to Timothy' (cf. 2 Tim 4:21); also quotes 'A man that is an heretic, after the first and second admonition, reject' (Titus 3:10) as Paul's.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103303.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'; the fragment adds (not verified verbatim in this pass) that these are held sacred for the ordering of ecclesiastical discipline.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, Against Marcion 5.21",
+   "tier": 4,
+   "date": "c. AD 207-208 (reporting Marcion, fl. c. AD 140)",
+   "states": "Says Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'.",
+   "direct_or_inference": "Direct (Tertullian's report of Marcion's rejection; Marcion's reason is not given by Tertullian in the fetched sentence)",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 46 (lost final leaves)",
+   "tier": 2,
+   "date": "c. AD 200 in much current literature (range discussed)",
+   "states": "The surviving leaves end in 1 Thessalonians; the final leaves are lost. Kenyon judged the remaining space too small for the Pastorals and Philemon; Duff (1998) argued that leaves were added; Nongbri (2022) holds that the question remains open. The University of Michigan reconstruction states that the remaining ten pages are too small to hold the Pastoral Epistles but that the true answer is unknown.",
+   "direct_or_inference": "Inference (from codicology)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 5",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, two to Timothy, one to Titus and one to Philemon; Hebrews is not considered his because of its style and language; a letter to the Laodiceans is rejected by all.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "The Pastoral Epistles (1-2 Timothy, Titus) are pseudonymous, written after Paul's death.",
+   "holders": "B. D. Ehrman (Forged; Forgery and Counterforgery); P. N. Harrison, The Problem of the Pastoral Epistles (1921), on vocabulary.",
+   "basis": "Vocabulary and style (Harrison's statistics), church order (overseers, elders, deacons, enrolled widows), the treatment of 'faith' as a body of teaching, and difficulty of fitting the itineraries into Acts.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "position": "Vocabulary argument against Pauline authorship.",
+   "holders": "P. N. Harrison (1921).",
+   "basis": "Proportion of words not found in the other Pauline letters and shared with second-century writers.",
+   "tier": 6,
+   "link": "https://archive.org/details/problemofpastora00harruoft",
+   "verified": "fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text"
+  },
+  {
+   "position": "1 and 2 Timothy are by Paul (with secretarial help), and the case against authenticity is weaker than usually presented.",
+   "holders": "L. T. Johnson, The First and Second Letters to Timothy (Anchor Bible 35A, 2001).",
+   "basis": "Each letter is to be read on its own rather than as a block; diversity of the undisputed letters; the role of secretaries and co-authors; external attestation.",
+   "tier": 6,
+   "link": "https://denverjournal.denverseminary.edu/?p=10325",
+   "verified": "fetched; review by Craig L. Blomberg confirming the work and its position"
+  },
+  {
+   "position": "P46's lost ending is not evidence for or against the Pastorals in the codex.",
+   "holders": "J. Duff (1998); B. Nongbri (2022), as summarized in the fetched P46 article.",
+   "basis": "Codicological reconstruction.",
+   "tier": 6,
+   "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+   "verified": "fetched; publisher's abstract page (the original resolve.cambridge.org link redirects here)"
+  }
+ ],
+ "conflicts": [
+  "Tertullian reports that Marcion rejected 1-2 Timothy and Titus; Irenaeus (c. AD 180), the Muratorian Fragment and Eusebius (EH 3.3.5, 'fourteen epistles') count them as Paul's. Whether Marcion knew and rejected them or did not know them is not decided by the evidence consulted.",
+  "P46's surviving leaves do not include the Pastorals; whether the original codex contained them is unresolved (Kenyon versus Duff and Nongbri).",
+  "Modern scholarship divides between pseudonymity (Harrison, Ehrman and many others) and Pauline authorship (Johnson and others); the self-claim (1:1) is direct testimony, the critical case is inference from style and content. Both recorded.",
+  "1 Tim 1:3 has Paul leaving Ephesus for Macedonia with Timothy remaining; Acts 19:22 and 20:1-4 have Timothy sent ahead and later travelling with Paul. Recorded without harmonization."
+ ],
+ "author": {
+  "summary": "Claims Paul (1:1); early witnesses (Irenaeus, Muratorian Fragment, Eusebius): Paul; Marcion rejected it (Tertullian); authorship contested in modern scholarship.",
+  "detail": "The letter names Paul as sole sender and Timothy as addressee. Irenaeus (c. AD 180) cites 'the Epistles to Timothy' as Paul's; the Muratorian Fragment lists two letters to Timothy; Eusebius includes them among Paul's fourteen. Tertullian says Marcion rejected them. P46's lost ending leaves its contents uncertain. Modern scholarship is divided: Harrison and Ehrman (pseudonymous) against Johnson (Pauline)."
+ },
+ "composition_date": {
+  "summary": "Not dated. Pauline positions: after release from Rome (c. AD 62-68) or within the Acts period; pseudonymous positions: after Paul, before Irenaeus (c. 180). Envelope open.",
+  "detail": "Pauline position A: after a release from the Roman imprisonment of Acts 28 and before Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68). Release and second imprisonment are reported in later tradition (Eusebius EH 2.22, not opened in this pass) and are not narrated in the canon. A further Pauline position placing the letter within the Ephesian period narrated in Acts (requiring 1:3 to be harmonized with Acts 19-20) is reported in the literature but its holders were not verified in this pass and it is not entered on the timeline. Pseudonymous position: after Paul's death, with a firm upper bound in Irenaeus (c. AD 180); Polycarp's parallels, if dependent, would set an earlier bound. No date is stated in the text."
+ },
+ "original_audience": {
+  "summary": "Timothy at Ephesus (1:2-3); the plural closing (6:21, in many manuscripts) and the church-order content imply that the church was also in view (inference).",
+  "detail": "The named addressee is Timothy, left at Ephesus (1:3). The content addresses conduct 'in the household of God' (3:15), overseers, deacons, widows and elders (3:1-13; 5:3-22). Under the pseudonymous position, the real first audience is later churches; this is inference.",
+  "basis": "direct: 1 Tim 1:2-3, 3:14-15; inference: wider audience"
+ },
+ "purpose_then": {
+  "summary": "From its own statement: 'I write so that you will know how one ought to conduct himself in the household of God' (3:15), and to instruct certain men not to teach strange doctrines (1:3).",
+  "detail": "The letter states its purpose at 1:3-5 and 3:14-15: to restrain false teaching ('myths and endless genealogies', 1:4; 'what is falsely called knowledge', 6:20) and to order the church (prayer, offices, widows, elders, slaves, the wealthy). The Muratorian Fragment and Tertullian both characterize the letters to Timothy and Titus as concerned with ecclesiastical discipline."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name elsewhere in the canon. 2 Pet 3:15-16 refers to Paul's letters as a group. Witnesses group it with 2 Timothy, Titus and Philemon as letters to individuals.",
+  "detail": "The Muratorian Fragment places the letters to individuals after those to the churches, and both the Fragment and Tertullian describe their subject as ecclesiastical discipline. The canon itself gives no explicit indication of 1 Timothy's function within the whole."
+ },
+ "certainty": [
+  {
+   "claim": "Claims Paul as sender, Timothy as addressee",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct (self-claim, Irenaeus) vs inference (style, Marcion's rejection)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date",
+   "tiers": "early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  }
+ ],
+ "unresolved": [
+  "Verify holders of an Acts-period date for 1 Timothy (e.g. J. A. T. Robinson, Redating the New Testament) before entering it on the timeline.",
+  "Locate and fetch Irenaeus, Against Heresies book 1 preface (reported citation of 1 Tim 1:4 and 6:20); no link found in this pass.",
+  "Verify the plural 'you' at 6:21 in a critical apparatus.",
+  "Polycarp 4: dependence on 1 Tim 6:7, 6:10 or common proverbial material.",
+  "Tatian's reported acceptance of Titus and rejection of 1 Timothy (via Jerome's preface to Titus) and Basilides: to be verified from primary texts; Ehrman's 'Early Doubts about the Pastorals' returned by search but not opened.",
+  "Open Johnson's commentary introduction directly; the link in this pass is a review.",
+  "Fetch Eusebius EH 2.22 on Paul's release and second imprisonment.",
+  "Witnesses reported by the auditor, to be verified and entered: Clement of Alexandria, Stromata 2.11 (heretics reject the letters to Timothy because of 1 Tim 6:20); Theophilus of Antioch, To Autolycus 3.14 (cites 1 Tim 2:1-2 and Titus 3:1 as 'the divine word'); Jerome's preface to Titus (Tatian accepted Titus; Marcion and Basilides rejected the Pastorals); 1 Clement 5.5-7 on Paul's end."
+ ],
+ "books_json": {
+  "author": "Claims Paul (1:1); Irenaeus, Muratorian Fragment, Eusebius: Paul; Marcion rejected; modern scholarship divided",
+  "certainty": "Contested (authorship and date)",
+  "basis": "Self-claim 1:1; Timothy left at Ephesus (1:3); purpose 3:14-15. Irenaeus AH 3.3.3 (c. 180) cites 'Epistles to Timothy'; Marcion rejected (Tertullian AM 5.21); absent from P46's surviving leaves (ending lost). Harrison, Ehrman: pseudonymous; Johnson: Pauline.",
+  "audience": "Timothy at Ephesus (1:2-3); church order content and plural closing (6:21) imply the church also in view",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 4 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains 'the love of money is the root of all evils' and 'as we brought nothing into the world, so we can carry nothing out' (cf. 1 Tim 6:10, 6:7). Evidence: Inference (verbal parallel; Paul not named at this point in the fetched summary).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.3.3-4 (c. AD 180). Source type: early Christian writers to c. AD 300. 'Of this Linus, Paul makes mention in the Epistles to Timothy' (cf. 2 Tim 4:21); also quotes 'A man that is an heretic, after the first and second admonition, reject' (Titus 3:10) as Paul's. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103303.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'; the fragment adds (not verified verbatim in this pass) that these are held sacred for the ordering of ecclesiastical discipline. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.21 (c. AD 207-208 (reporting Marcion, fl. c. AD 140)). Source type: early Christian writers to c. AD 300. Says Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Evidence: Direct (Tertullian's report of Marcion's rejection; Marcion's reason is not given by Tertullian in the fetched sentence).",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 46 (lost final leaves) (c. AD 200 in much current literature (range discussed)). Source type: material evidence. The surviving leaves end in 1 Thessalonians; the final leaves are lost. Kenyon judged the remaining space too small for the Pastorals and Philemon; Duff (1998) argued that leaves were added; Nongbri (2022) holds that the question remains open. The University … Evidence: Inference (from codicology).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: The Pastoral Epistles (1-2 Timothy, Titus) are pseudonymous, written after Paul's death. Held by: B. D. Ehrman (Forged; Forgery and Counterforgery); P. N. Harrison, The Problem of the Pastoral Epistles (1921), on vocabulary.. Basis: Vocabulary and style (Harrison's statistics), church order (overseers, elders, deacons, enrolled widows), the treatment of 'faith' as a body of teaching, and difficulty of fitting the itineraries …",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Vocabulary argument against Pauline authorship. Held by: P. N. Harrison (1921).. Basis: Proportion of words not found in the other Pauline letters and shared with second-century writers.",
+    "link": "https://archive.org/details/problemofpastora00harruoft",
+    "verified": "fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: 1 and 2 Timothy are by Paul (with secretarial help), and the case against authenticity is weaker than usually presented. Held by: L. T. Johnson, The First and Second Letters to Timothy (Anchor Bible 35A, 2001).. Basis: Each letter is to be read on its own rather than as a block; diversity of the undisputed letters; the role of secretaries and co-authors; external attestation.",
+    "link": "https://denverjournal.denverseminary.edu/?p=10325",
+    "verified": "fetched; review by Craig L. Blomberg confirming the work and its position"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: P46's lost ending is not evidence for or against the Pastorals in the codex. Held by: J. Duff (1998); B. Nongbri (2022), as summarized in the fetched P46 article.. Basis: Codicological reconstruction.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+    "verified": "fetched; publisher's abstract page (the original resolve.cambridge.org link redirects here)"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Claims Paul as sender, Timothy as addressee: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim, Irenaeus) vs inference (style, Marcion's rejection); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: The letter's named setting is undated; under the Pauline positions its upper bound is Paul's death, which Jerome (De vir. ill. 5) places in Nero's fourteenth year (AD 67/68). Positions: situation named: Paul gone to Macedonia, Timothy at Ephesus (1:3); absolute date depends on authorship position; upper bound Paul's death in Nero's fourteenth year (Jerome, De vir. ill. 5) (by AD 68 (earlier limit not established); scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline position (after release from Rome to Paul's death; the lower figure 62 is the analyst's reckoning from Acts 28:30, the upper is Paul's death in Nero's fourteenth year per Jerome, De vir. ill. 5) and the pseudonymous position (after Paul's death, AD 67/68 per Jerome, to Irenaeus, c. 180). An Acts-period Pauline position is reported but not entered pending verification of holders. Positions: Pauline (L. T. Johnson and others): after release from the Roman custody of Acts 28:30; Jerome (De vir. ill. 5) reports the release and Paul's death in the fourteenth year of Nero (AD 67/68); Eusebius EH 2.22 not opened. Lower figure 62 is the analyst's reckoning (two years from c. 60, Acts 28:30) (AD 62–68; scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship); pseudonymous (P. N. Harrison; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180) (AD 67–180; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; no delivery or interval is stated. Positions: Timothy (and the church at Ephesus), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 62–68; scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180)); analyst's reckoning, no interval stated (AD 67–180; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Tim 1:2-3, 3:14-15; inference: wider audience",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: by AD 68 (earlier limit not established). Written: AD 62–180. First received: AD 62–180."
+ },
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": 68,
+   "basis": "The letter's named setting is undated; under the Pauline positions its upper bound is Paul's death, which Jerome (De vir. ill. 5) places in Nero's fourteenth year (AD 67/68).",
+   "positions": [
+    {
+     "label": "situation named: Paul gone to Macedonia, Timothy at Ephesus (1:3); absolute date depends on authorship position; upper bound Paul's death in Nero's fourteenth year (Jerome, De vir. ill. 5)",
+     "from": null,
+     "to": 68,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 62,
+   "to": 180,
+   "basis": "Not stated. Envelope of the Pauline position (after release from Rome to Paul's death; the lower figure 62 is the analyst's reckoning from Acts 28:30, the upper is Paul's death in Nero's fourteenth year per Jerome, De vir. ill. 5) and the pseudonymous position (after Paul's death, AD 67/68 per Jerome, to Irenaeus, c. 180). An Acts-period Pauline position is reported but not entered pending verification of holders.",
+   "positions": [
+    {
+     "label": "Pauline (L. T. Johnson and others): after release from the Roman custody of Acts 28:30; Jerome (De vir. ill. 5) reports the release and Paul's death in the fourteenth year of Nero (AD 67/68); Eusebius EH 2.22 not opened. Lower figure 62 is the analyst's reckoning (two years from c. 60, Acts 28:30)",
+     "from": 62,
+     "to": 68,
+     "tiers": "scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous (P. N. Harrison; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180)",
+     "from": 67,
+     "to": 180,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  },
+  "read": {
+   "from": 62,
+   "to": 180,
+   "basis": "Follows the composition positions; no delivery or interval is stated.",
+   "positions": [
+    {
+     "label": "Timothy (and the church at Ephesus), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 62,
+     "to": 68,
+     "tiers": "scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180)); analyst's reckoning, no interval stated",
+     "from": 67,
+     "to": 180,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Polycarp, Epistle to the Philippians (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Irenaeus, Against Heresies 3.3 (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0103303.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tertullian, Against Marcion 5.21 (ANF 3, CCEL)",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Papyrus 46' (summary of datings by Sanders, Kenyon, Kim, Griffin, Comfort and Barrett, Orsini and Clarysse; Duff; Nongbri)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "title": "P. N. Harrison, The Problem of the Pastoral Epistles (Oxford, 1921), Internet Archive",
+   "link": "https://archive.org/details/problemofpastora00harruoft",
+   "verified": "fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text"
+  },
+  {
+   "title": "Review of L. T. Johnson, The First and Second Letters to Timothy (Anchor Bible 35A, 2001), Denver Journal",
+   "link": "https://denverjournal.denverseminary.edu/?p=10325",
+   "verified": "search"
+  },
+  {
+   "title": "J. Duff, 'P46 and the Pastorals: A Misleading Consensus?', New Testament Studies (1998)",
+   "link": "https://resolve.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+   "verified": "search"
+  },
+  {
+   "title": "University of Michigan Papyrology Collection, 'P46 contains the Epistles of Paul, in the following order'",
+   "link": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "B. D. Ehrman, 'Early Doubts about the Pastorals' (Ehrman Blog)",
+   "link": "https://ehrmanblog.org/early-doubts-about-the-pastorals/",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, 'Forged (book)' (B. D. Ehrman, 2011)",
+   "link": "https://wikipedia.com/wiki/Forged_(book)",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "witnesses[6]",
+   "change": "added witness: Jerome, De viris illustribus 5",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "timeline.written/read positions[0].tiers and label",
+   "change": "tiers now name scripture, Jerome and scholarship; label cites Jerome, De vir. ill. 5 (fetched) for the release and the year of Paul's death",
+   "reason": "The upper figure 68 was used as firm without an ancient source; Jerome supplies it. 1 Clement 5.7 was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3b; brief rule 3b; coordinator's instruction on pseudonymity bounds",
+   "field": "timeline.written/read pseudonymous positions",
+   "change": "lower bound null -> 67 (Paul's death, Jerome, De vir. ill. 5, fetched); upper bound 180 (earliest secure attestation, Irenaeus (AH 3.3.3, c. 180))",
+   "reason": "The position's own logic (written after Paul's death) fixes a lower bound once a source for the date of Paul's death is cited; the upper bound is the earliest direct attestation recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline.then",
+   "change": "upper bound 68 sourced to Jerome, De vir. ill. 5",
+   "reason": "Every bound must name its basis."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "timeline.written.basis",
+   "change": "omission of the Acts-period position stated",
+   "reason": "Auditor finding."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "unresolved",
+   "change": "further early witnesses deferred as open items",
+   "reason": "Reported from the auditor's knowledge; not verified within the web budget."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "4 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..180 -> 62..180",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..180 -> 62..180",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "1 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1].verified",
+   "change": "'search' -> 'fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text'",
+   "reason": "Opened (Internet Archive item: P. N. Harrison, The Problem of the Pastoral Epistles, London: Oxford University Press, 1921, 224 pp.). The item is the cited work; its description does not summarise the vocabulary argument or the fragment hypothesis, which were not checked in the scan."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7].verified",
+   "change": "'search' -> 'fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text'",
+   "reason": "Opened (Internet Archive item: P. N. Harrison, The Problem of the Pastoral Epistles, London: Oxford University Press, 1921, 224 pp.). The item is the cited work; its description does not summarise the vocabulary argument or the fragment hypothesis, which were not checked in the scan."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; review by Craig L. Blomberg confirming the work and its position\"",
+   "reason": "The review confirms L. T. Johnson, The First and Second Letters to Timothy (AB 35A, Doubleday, 2001), and lists 'a robust defense of Pauline authorship' among its distinctives, adding that recent scholarship 'has assumed rather than defended inauthenticity'; the review does not mention secretaries and only indirectly supports reading each letter on its own (earlier commentaries 'underplayed the distinctives of each')."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].link",
+   "change": "\"https://resolve.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E\" -> \"https://www.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E\"",
+   "reason": "The abstract confirms Jeremy Duff, 'P46 and the Pastorals: A Misleading Consensus?', NTS 44.4 (1998), 578-590, which argues the scribe compressed his writing and most likely intended to include the Pastorals but miscalculated, so P46 cannot be used as evidence for a Pauline corpus without them; Nongbri (2022) is not confirmed by this page, and the stored link should be updated to the cambridge.org URL."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search\" -> \"fetched; publisher's abstract page (the original resolve.cambridge.org link redirects here)\"",
+   "reason": "The abstract confirms Jeremy Duff, 'P46 and the Pastorals: A Misleading Consensus?', NTS 44.4 (1998), 578-590, which argues the scribe compressed his writing and most likely intended to include the Pastorals but miscalculated, so P46 cannot be used as evidence for a Pauline corpus without them; Nongbri (2022) is not confirmed by this page, and the stored link should be updated to the cambridge.org URL."
+  }
+ ],
+ "display": {
+  "author": "Claims Paul (1:1); early witnesses (Irenaeus, Muratorian Fragment, Eusebius): Paul; Marcion rejected it (Tertullian); authorship contested in modern scholarship.",
+  "audience": "Timothy at Ephesus (1:2-3); the plural closing (6:21, in many manuscripts) and the church-order content imply that the church was also in view (inference).",
+  "purpose": "From its own statement: 'I write so that you will know how one ought to conduct himself in the household of God' (3:15), and to instruct certain men not to teach strange doctrines (1:3).",
+  "function": "Not cited by name elsewhere in the canon. 2 Pet 3:15-16 refers to Paul's letters as a group. Witnesses group it with 2 Timothy, Titus and Philemon as letters to individuals.",
+  "dates": "Events: by AD 68 (earlier limit not established). Written: AD 62–180. First received: AD 62–180.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 4 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Contains 'the love of money is the root of all evils' and 'as we brought nothing into the world, so we can carry nothing out' (cf. 1 Tim 6:10, 6:7). Evidence: Inference (verbal parallel; Paul not named at this point in the fetched summary).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.3.3-4 (c. AD 180). Source type: early Christian writers to c. AD 300. 'Of this Linus, Paul makes mention in the Epistles to Timothy' (cf. 2 Tim 4:21); also quotes 'A man that is an heretic, after the first and second admonition, reject' (Titus 3:10) as Paul's. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103303.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Paul wrote 'out of affection and love one to Philemon, one to Titus, and two to Timothy'; the fragment adds (not verified verbatim in this pass) that these are held sacred for the ordering of ecclesiastical discipline. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.21 (c. AD 207-208 (reporting Marcion, fl. c. AD 140)). Source type: early Christian writers to c. AD 300. Says Marcion 'rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline'. Evidence: Direct (Tertullian's report of Marcion's rejection; Marcion's reason is not given by Tertullian in the fetched sentence).",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xxi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Papyrus 46 (lost final leaves) (c. AD 200 in much current literature (range discussed)). Source type: material evidence. The surviving leaves end in 1 Thessalonians; the final leaves are lost. Kenyon judged the remaining space too small for the Pastorals and Philemon; Duff (1998) argued that leaves were added; Nongbri (2022) holds that the question remains open. The University … Evidence: Inference (from codicology).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: The Pastoral Epistles (1-2 Timothy, Titus) are pseudonymous, written after Paul's death. Held by: B. D. Ehrman (Forged; Forgery and Counterforgery); P. N. Harrison, The Problem of the Pastoral Epistles (1921), on vocabulary.. Basis: Vocabulary and style (Harrison's statistics), church order (overseers, elders, deacons, enrolled widows), the treatment of 'faith' as a body of teaching, and difficulty of fitting the itineraries …",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Vocabulary argument against Pauline authorship. Held by: P. N. Harrison (1921).. Basis: Proportion of words not found in the other Pauline letters and shared with second-century writers.",
+    "link": "https://archive.org/details/problemofpastora00harruoft",
+    "verified": "fetched; catalogue page of the work itself (P. N. Harrison, The Problem of the Pastoral Epistles, Oxford University Press, 1921, 224 pp.); the argument was not checked in the scanned text"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Scholarly position: 1 and 2 Timothy are by Paul (with secretarial help), and the case against authenticity is weaker than usually presented. Held by: L. T. Johnson, The First and Second Letters to Timothy (Anchor Bible 35A, 2001).. Basis: Each letter is to be read on its own rather than as a block; diversity of the undisputed letters; the role of secretaries and co-authors; external attestation.",
+    "link": "https://denverjournal.denverseminary.edu/?p=10325",
+    "verified": "fetched; review by Craig L. Blomberg confirming the work and its position"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: P46's lost ending is not evidence for or against the Pastorals in the codex. Held by: J. Duff (1998); B. Nongbri (2022), as summarized in the fetched P46 article.. Basis: Codicological reconstruction.",
+    "link": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/46-and-the-pastorals-a-misleading-consensus/E75773B82A3DC25CE2937B48B518E08E",
+    "verified": "fetched; publisher's abstract page (the original resolve.cambridge.org link redirects here)"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Claims Paul as sender, Timothy as addressee: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim, Irenaeus) vs inference (style, Marcion's rejection); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of events: The letter's named setting is undated; under the Pauline positions its upper bound is Paul's death, which Jerome (De vir. ill. 5) places in Nero's fourteenth year (AD 67/68). Positions: situation named: Paul gone to Macedonia, Timothy at Ephesus (1:3); absolute date depends on authorship position; upper bound Paul's death in Nero's fourteenth year (Jerome, De vir. ill. 5) (by AD 68 (earlier limit not established); scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of the Pauline position (after release from Rome to Paul's death; the lower figure 62 is the analyst's reckoning from Acts 28:30, the upper is Paul's death in Nero's fourteenth year per Jerome, De vir. ill. 5) and the pseudonymous position (after Paul's death, AD 67/68 per Jerome, to Irenaeus, c. 180). An Acts-period Pauline position is reported but not entered pending verification of holders. Positions: Pauline (L. T. Johnson and others): after release from the Roman custody of Acts 28:30; Jerome (De vir. ill. 5) reports the release and Paul's death in the fourteenth year of Nero (AD 67/68); Eusebius EH 2.22 not opened. Lower figure 62 is the analyst's reckoning (two years from c. 60, Acts 28:30) (AD 62–68; scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship); pseudonymous (P. N. Harrison; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180) (AD 67–180; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; no delivery or interval is stated. Positions: Timothy (and the church at Ephesus), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 62–68; scripture (Acts 28:30); early versions and Jewish tradition (Jerome, De vir. ill. 5); modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest secure attestation, Irenaeus (AH 3.3.3, c. 180)); analyst's reckoning, no interval stated (AD 67–180; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: 1 Tim 1:2-3, 3:14-15; inference: wider audience",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

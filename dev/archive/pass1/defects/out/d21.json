@@ -1,0 +1,265 @@
+{
+ "batch": "d21",
+ "complete": true,
+ "booksDone": [
+  "Jub"
+ ],
+ "versesRead": {
+  "Jub": 450
+ },
+ "ops": [
+  {
+   "book": "Jub",
+   "key": "15.34",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And there will be great wrath from the Lord against the children of Israel. because they have forsaken His covenant and turned aside from His word, and provoked and blasphemed, inasmuch as they do not observe the ordinance of this law; for they have treated their members like the Gentiles, so that they may be removed and rooted out of the land. And there will no more be pardon or forgiveness unto them so that there should be forgiveness and pardon for all the sin of this eternal error.",
+   "corrected": "And there will be great wrath from the Lord against the children of Israel, because they have forsaken His covenant and turned aside from His word, and provoked and blasphemed, inasmuch as they do not observe the ordinance of this law; for they have treated their members like the Gentiles, so that they may be removed and rooted out of the land. And there will no more be pardon or forgiveness unto them so that there should be forgiveness and pardon for all the sin of this eternal error. [Punctuation misprint in the digitized Charles text (\"Israel. because\") corrected to \"Israel, because\"]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a full stop followed by a lower-case continuation within one clause, a digitization fault for a comma.",
+   "resolution": "The stray full stop before \"because\" has been corrected to a comma."
+  },
+  {
+   "book": "Jub",
+   "key": "19.24",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And in his seed shall my name be blessed, and the name of my fathers, Shem, and Noab, and Enoch, and Mahalalel, and Enos, and Seth, and Adam.",
+   "corrected": "And in his seed shall my name be blessed, and the name of my fathers, Shem, and Noah, and Enoch, and Mahalalel, and Enos, and Seth, and Adam. [Misprint in the digitized Charles text (Noab) corrected to Noah]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself spells the patriarch Noah in 19.27 and throughout; \"Noab\" is not a form of the name.",
+   "resolution": "The misprint \"Noab\" has been corrected to \"Noah\"."
+  },
+  {
+   "book": "Jub",
+   "key": "23.11",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And all the generations which shall arise from this time until the day of the great judgment shall grow old quickly, before they complete two jubilees, and their knowledge shall forsake them by reason of their old age Land all their know- ledge shall vanish away.",
+   "corrected": "And all the generations which shall arise from this time until the day of the great judgment shall grow old quickly, before they complete two jubilees, and their knowledge shall forsake them by reason of their old age and all their knowledge shall vanish away. [OCR fault in the digitized Charles text (\"Land all their know- ledge\") corrected to \"and all their knowledge\"]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows \"Land\" where the sense requires the conjunction \"and\" (the misread opening bracket of Charles's bracketed clause) and a line-end hyphen splitting \"knowledge\".",
+   "resolution": "The corrupt \"Land\" has been read as \"and\" and the split word \"know- ledge\" has been rejoined."
+  },
+  {
+   "book": "Jub",
+   "key": "23.31",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And their bones shall rest in the earth, and their spirits shall have much joy, and they shall know that it is the Lord who executes judgment, and shows mercy to hundreds and thousands and to all that love Him",
+   "corrected": "And their bones shall rest in the earth, and their spirits shall have much joy, and they shall know that it is the Lord who executes judgment, and shows mercy to hundreds and thousands and to all that love Him. [Terminal full stop lost in the digitized Charles text supplied]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself ends the verse without terminal punctuation, although 23.32 begins a new sentence.",
+   "resolution": "The missing full stop at the end of the verse has been supplied."
+  },
+  {
+   "book": "Jub",
+   "key": "24.1",
+   "slot": 0,
+   "kind": "other",
+   "current": "And it came to pass after the death of Abraham, that the Lord blessed Isaac his son, and he arose from Hebron and went and dwelt at the Well of the Vision in the first year of the third week [2073 A.M.] of this jubilee, seven years.",
+   "corrected": "And it came to pass after the death of Abraham, that the Lord blessed Isaac his son, and he arose from Hebron and went and dwelt at the Well of the Vision in the first year of the third week [2073 A.M.] of this jubilee, seven years.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for Jubilees; the bracketed date may be a marginal date of Charles's edition carried into the line, but it may equally be an annotation of the edition itself.",
+   "resolution": "The bracketed year-of-the-world date, found in no neighbouring verse, has been left in place because no witness shows whether it belongs to the edition's text."
+  },
+  {
+   "book": "Jub",
+   "key": "24.4",
+   "slot": 0,
+   "kind": "displaced",
+   "current": "And Esau said in his heart: 'I shall die; of what profit to me is this birthright?",
+   "corrected": "And Esau said in his heart: 'I shall die; of what profit to me is this birthright?' [Closing quotation mark displaced into 24.5 in the digitized Charles text restored here]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows Esau's speech left unclosed here and its closing quotation mark standing at the head of 24.5.",
+   "resolution": "The closing quotation mark displaced into 24.5 has been restored to the end of this verse."
+  },
+  {
+   "book": "Jub",
+   "key": "24.5",
+   "slot": 0,
+   "kind": "displaced",
+   "current": "'And he said to Jacob: 'I give it to thee.' And Jacob said: 'Swear to me, this day,' and he sware unto him.",
+   "corrected": "And he said to Jacob: 'I give it to thee.' And Jacob said: 'Swear to me, this day,' and he sware unto him. [Stray quotation mark, belonging to the end of 24.4, removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a stray quotation mark before the narrative \"And he said\", the closing mark of Esau's speech in 24.4.",
+   "resolution": "The stray quotation mark at the head of the verse has been removed and restored to 24.4."
+  },
+  {
+   "book": "Jub",
+   "key": "24.12",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And he dwelt in Gelar three weeks of years.",
+   "corrected": "And he dwelt in Gerar three weeks of years. [Misprint in the digitized Charles text (Gelar) corrected to Gerar, as in 24.8 and 24.17]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself names the place Gerar in 24.8 and 24.17; \"Gelar\" is a letter confusion.",
+   "resolution": "The misprint \"Gelar\" has been corrected to \"Gerar\"."
+  },
+  {
+   "book": "Jub",
+   "key": "24.26",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And he called the name of that place the Well of the Oath; for there he had sworn to Abimelech and Ahuzzath his friend and Phicol the prefect Or his host.",
+   "corrected": "And he called the name of that place the Well of the Oath; for there he had sworn to Abimelech and Ahuzzath his friend and Phicol the prefect of his host. [OCR error in the digitized Charles text (\"prefect Or his host\") corrected to \"prefect of his host\"]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself reads \"Or\" where the sense (Phicol, captain of Abimelech's host) requires \"of\".",
+   "resolution": "The OCR error \"Or\" has been corrected to \"of\"."
+  },
+  {
+   "book": "Jub",
+   "key": "26.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And in the seventh year of this week Isaac called Esau, his elder Son, and said unto him: ' I am old, my son, and behold my eyes are dim in seeing, and I know not the day of my death.",
+   "corrected": "And in the seventh year of this week Isaac called Esau, his elder Son, and said unto him: 'I am old, my son, and behold my eyes are dim in seeing, and I know not the day of my death. [Stray space in the digitized Charles text removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a space inside the opening quotation mark.",
+   "resolution": "The stray space after the opening quotation mark has been removed."
+  },
+  {
+   "book": "Jub",
+   "key": "26.5",
+   "slot": 0,
+   "kind": "split",
+   "current": "And Rebecca called Jacob, her son, and said unto him: 'Behold, I heard Isaac, thy father, speak unto Esau, thy brother, saying: \"Hunt for me, and make me savoury meat, and bring (it) to me that",
+   "corrected": "And Rebecca called Jacob, her son, and said unto him: 'Behold, I heard Isaac, thy father, speak unto Esau, thy brother, saying: \"Hunt for me, and make me savoury meat, and bring (it) to me that I may eat and bless thee before the Lord before I die.\" [English realigned: the digitized Charles text placed the end of this sentence under 26.6]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself breaks Isaac's quoted words mid-sentence (\"bring (it) to me that\" / \"I may eat\"), showing that the verse division has fallen within the sentence.",
+   "resolution": "The end of Isaac's quoted command, displaced into 26.6, has been restored to this verse."
+  },
+  {
+   "book": "Jub",
+   "key": "26.6",
+   "slot": 0,
+   "kind": "split",
+   "current": "I may eat and bless thee before the Lord before I die.\" And now, my son, obey my voice in that which I command thee: Go to thy flock and fetch me two good kids of the goats, and I will make them savoury meat for thy father, such as he loves, and thou shalt bring (it) to thy father that he may eat and bless thee before the Lord before he die, and that thou mayst be blessed.'",
+   "corrected": "And now, my son, obey my voice in that which I command thee: Go to thy flock and fetch me two good kids of the goats, and I will make them savoury meat for thy father, such as he loves, and thou shalt bring (it) to thy father that he may eat and bless thee before the Lord before he die, and that thou mayst be blessed.' [English realigned: the opening words of the digitized text of this verse belong to the sentence of 26.5 and have been moved there]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself begins the verse with the second half of a sentence begun in 26.5.",
+   "resolution": "The displaced end of the sentence of 26.5 has been removed from the head of this verse, which now begins \"And now, my son\"."
+  },
+  {
+   "book": "Jub",
+   "key": "26.11",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And Rebecca took the goodly rainment of Esau, her elder son, which was with her in the house, and she clothed Jacob, her younger son, (with them), and she put the skins of the kids upon his hands and on the exposed parts of his neck.",
+   "corrected": "And Rebecca took the goodly raiment of Esau, her elder son, which was with her in the house, and she clothed Jacob, her younger son, (with them), and she put the skins of the kids upon his hands and on the exposed parts of his neck. [Misprint in the digitized Charles text (rainment) corrected to raiment]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; \"rainment\" is not an English word; the held English itself has \"raiment\" in 26.22.",
+   "resolution": "The misprint \"rainment\" has been corrected to \"raiment\"."
+  },
+  {
+   "book": "Jub",
+   "key": "26.15",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "'And Jacob said: 'Because the Lord thy God caused me to find.'",
+   "corrected": "And Jacob said: 'Because the Lord thy God caused me to find.' [Stray quotation mark in the digitized Charles text removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a stray quotation mark before the narrative \"And Jacob said\"; 26.14 already closes Isaac's question.",
+   "resolution": "The stray quotation mark at the head of the verse has been removed."
+  },
+  {
+   "book": "Jub",
+   "key": "26.19",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And he said: 'Art thou my son Esau? ' and he said: 'I am thy son': and he said, 'Bring near to me that I may eat of that which thou hast caught, my son, that my soul may bless thee.'",
+   "corrected": "And he said: 'Art thou my son Esau?' and he said: 'I am thy son': and he said, 'Bring near to me that I may eat of that which thou hast caught, my son, that my soul may bless thee.' [Stray space in the digitized Charles text removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a space before the closing quotation mark.",
+   "resolution": "The stray space before the closing quotation mark has been removed."
+  },
+  {
+   "book": "Jub",
+   "key": "26.21",
+   "slot": 0,
+   "kind": "other",
+   "current": "And Isaac, his father, said unto him: 'Come near and kiss me, my son.",
+   "corrected": "And Isaac, his father, said unto him: 'Come near and kiss me, my son.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for Jubilees; Isaac's speech is left without a closing quotation mark, but the omission may stand in the printed edition, and no witness is held to show it.",
+   "resolution": "The unclosed quotation has been left as it stands because no witness shows whether the mark was lost in digitization."
+  },
+  {
+   "book": "Jub",
+   "key": "26.27",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And Isaac, his father, said unto him: 'Who art thou? 'And he said unto him: 'I am thy first born, thy son Esau: I have done as thou hast commanded me.'",
+   "corrected": "And Isaac, his father, said unto him: 'Who art thou?' And he said unto him: 'I am thy first born, thy son Esau: I have done as thou hast commanded me.' [Misplaced quotation mark in the digitized Charles text corrected]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows the closing quotation mark of Isaac's question displaced across the following space onto \"And\".",
+   "resolution": "The closing quotation mark has been restored to follow \"thou?\"."
+  },
+  {
+   "book": "Jub",
+   "key": "26.32",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And Esau said to Isaac, his father: 'Hast thou but one blessing, O father? Bless me, (even) me also, father: '",
+   "corrected": "And Esau said to Isaac, his father: 'Hast thou but one blessing, O father? Bless me, (even) me also, father.' [Punctuation misprint in the digitized Charles text (\"father: '\") corrected to \"father.'\"]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself ends Esau's speech with a colon and a detached quotation mark, a digitization fault for the closing full stop.",
+   "resolution": "The colon and detached quotation mark at the end of Esau's speech have been corrected to a full stop and closing mark."
+  },
+  {
+   "book": "Jub",
+   "key": "26.34",
+   "slot": 0,
+   "kind": "other",
+   "current": "And by thy sword wilt thou live, and thou wilt serve thy brother. and it shall come to pass when thou becomest great, and dost shake his yoke from off thy neck, thou shalt sin a complete sin unto death, and thy seed shall be rooted out from under heaven.'",
+   "corrected": "And by thy sword wilt thou live, and thou wilt serve thy brother. and it shall come to pass when thou becomest great, and dost shake his yoke from off thy neck, thou shalt sin a complete sin unto death, and thy seed shall be rooted out from under heaven.'",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for Jubilees; the lower-case \"and\" after a full stop may be a digitization fault for a colon or for a capital, and no witness shows which.",
+   "resolution": "The punctuation before \"and it shall come to pass\" has been left as it stands because the intended reading cannot be determined without a witness."
+  },
+  {
+   "book": "Jub",
+   "key": "26.35",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And Esau kept threatening Jacob because of the blessing wherewith his father blessed him, and he: said in his heart: 'May the days of mourning for my father now come, so that I may slay my brother Jacob.'",
+   "corrected": "And Esau kept threatening Jacob because of the blessing wherewith his father blessed him, and he said in his heart: 'May the days of mourning for my father now come, so that I may slay my brother Jacob.' [Stray character in the digitized Charles text removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a stray colon between subject and verb.",
+   "resolution": "The stray colon has been removed."
+  },
+  {
+   "book": "Jub",
+   "key": "28.19",
+   "slot": 0,
+   "kind": "other",
+   "current": "And Jacob went in again unto Bilhah a second time, and she conceived, and bare Jacob another son, and Rachel called his name Napthali, on the fifth of the seventh month, in the second year of the fourth week.",
+   "corrected": "And Jacob went in again unto Bilhah a second time, and she conceived, and bare Jacob another son, and Rachel called his name Napthali, on the fifth of the seventh month, in the second year of the fourth week.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for Jubilees; \"Napthali\" may be a transposition for \"Naphtali\" or the spelling of the edition, and no other occurrence in the batch decides it.",
+   "resolution": "The spelling \"Napthali\" has been left as it stands because it cannot be shown to be a digitization error rather than the edition's own form."
+  },
+  {
+   "book": "Jub",
+   "key": "31.1",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And on the new moon of the month Jacob spake to all the people of his house. saying: 'Purify yourselves and change your garments, and let us arise and go up to Bethel, where I vowed a vow to Him on the day when I fled from the face of Esau my brother, because he has been with me and brought me into this land in peace, and put ye away the strange gods that arc among you.'",
+   "corrected": "And on the new moon of the month Jacob spake to all the people of his house, saying: 'Purify yourselves and change your garments, and let us arise and go up to Bethel, where I vowed a vow to Him on the day when I fled from the face of Esau my brother, because he has been with me and brought me into this land in peace, and put ye away the strange gods that are among you.' [OCR errors in the digitized Charles text (\"house. saying\", \"arc\") corrected to \"house, saying\" and \"are\"]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows a full stop before the participle \"saying\" and the non-word \"arc\" where the sense requires \"are\".",
+   "resolution": "The stray full stop before \"saying\" has been corrected to a comma, and the OCR error \"arc\" to \"are\"."
+  },
+  {
+   "book": "Jub",
+   "key": "32.5",
+   "slot": 0,
+   "kind": "split",
+   "current": "This was his offering, in consequence of the vow which he had vowed that he would give a tenth, with their fruit-offerings and their drink- offerings.",
+   "corrected": "This was his offering, in consequence of the vow which he had vowed that he would give a tenth, with their fruit-offerings and their drink-offerings. [Word split in the digitized Charles text (\"drink- offerings\") rejoined]",
+   "status": "resolved",
+   "basis": "No second witness is held for Jubilees; the held English itself shows the compound split at a line-end hyphen; the same verse has \"fruit-offerings\".",
+   "resolution": "The split word \"drink- offerings\" has been rejoined."
+  }
+ ]
+}

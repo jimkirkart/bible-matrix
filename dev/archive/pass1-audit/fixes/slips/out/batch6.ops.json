@@ -1,0 +1,218 @@
+[
+ {
+  "unit": "S136",
+  "op": "settext",
+  "book": "Judg",
+  "key": "7.13",
+  "english": "And when Gideon was come, behold, there was a man telling a dream unto his fellow, and saying: 'Behold, I dreamed a dream, and, lo, a cake of barley bread tumbled into the camp of Midian, and came unto the tent, and smote it that it fell, and turned it upside down, that the tent lay flat.' [wording corrected; the digital source text reads \"unto his follow\"]",
+  "reason": "The Hebrew לְרֵעֵהוּ requires 'his fellow', as the edition renders the same word in 7:14 and 7:22; 'follow' is not a noun in this sense and is a transcription slip, so the printed edition cannot have read so."
+ },
+ {
+  "unit": "S137",
+  "op": "settext",
+  "book": "Judg",
+  "key": "7.22",
+  "english": "And they blew the three hundred horns, and the LORD set every man's sword against his fellow, even throughout all the host; and the host fled as far as Beth-shittah toward Zererah, as far as the border of Abel-meholah, by Tabbath. [wording corrected; the digital source text reads \"sword a against\"]",
+  "reason": "The isolated 'a' before 'against' has no counterpart in the Hebrew (חֶרֶב אִישׁ בְּרֵעֵהוּ) and breaks the grammar; it is a stray character of the transcription."
+ },
+ {
+  "unit": "S138",
+  "op": "settext",
+  "book": "Judg",
+  "key": "13.8",
+  "english": "Then Manoah entreated the LORD, and said: 'Oh, Lord, I pray Thee, let the man of God whom Thou didst send come again unto us, and teach us what we shall do unto the child that shall be born.' [wording corrected; the digital source text reads \"Oh, LORD\"]",
+  "reason": "The Hebrew has בִּי אֲדוֹנָי (Adonai), not the Tetragrammaton; JPS 1917 reserves small-capital LORD for יהוה and renders the vocative אֲדֹנָי addressed to God as 'Oh, Lord' or 'Oh Lord' (Josh 7:8; Exod 4:10, 13), and 'Oh, LORD' occurs nowhere else in the source text, so the capitalised form is a capitalisation slip of the transcription."
+ },
+ {
+  "unit": "S139",
+  "op": "settext",
+  "book": "Judg",
+  "key": "20.7",
+  "english": "Behold, ye are all here, children of Israel, give here your advice and counsel.' [wording corrected; the digital source text reads \"advice and council\"]",
+  "reason": "The Hebrew וְעֵצָה means 'counsel'; 'council' (an assembly) is a homophone substitution of the transcription and cannot be the edition's rendering of עֵצָה."
+ },
+ {
+  "unit": "S140",
+  "op": "nochange",
+  "id": "Lam.3.30",
+  "finding": "The English 'him that smiteth him let him be filled' lacks a comma.",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English already reads 'to him that smiteth him, let him be filled full with reproach', with the comma the finding asks for, identical to the JPS source text (LAM 3:30); there is no slip to correct."
+ },
+ {
+  "unit": "S141",
+  "op": "settext",
+  "book": "Lev",
+  "key": "4.9",
+  "english": "and the two kidneys, and the fat that is upon them, which is by the loins, and the lobe above the liver, which he shall take away by the kidneys, [wording corrected; the digital source text reads \"take away by kidneys\"]",
+  "reason": "The Hebrew עַל־הַכְּלָיוֹת carries the article and the JPS source text (LEV 4:9) itself reads 'by the kidneys'; the matrix display has dropped the article, so the display is restored to the edition's wording."
+ },
+ {
+  "unit": "S142",
+  "op": "settext",
+  "book": "Lev",
+  "key": "11.26",
+  "english": "Every beast which parteth the hoof, but is not cloven footed, nor cheweth the cud, is unclean unto you; every one that toucheth them shall be unclean. [wording corrected; the digital source text reads \"every one that to toucheth them\"]",
+  "reason": "The stray 'to' before 'toucheth' is ungrammatical and absent from the JPS source text (LEV 11:26), which reads 'every one that toucheth them'."
+ },
+ {
+  "unit": "S143",
+  "op": "nochange",
+  "id": "Lev.11.1a",
+  "finding": "Lev.11.6 ENG: the final full stop is missing.",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English of Lev 11:6 already ends with a full stop ('she is unclean unto you.'), identical to the JPS source text; the finding is already resolved and nothing is changed."
+ },
+ {
+  "unit": "S144",
+  "op": "settext",
+  "book": "Lev",
+  "key": "18.14",
+  "english": "Thou shalt not uncover the nakedness of thy father's brother, thou shalt not approach to his wife: she is thine aunt. [wording corrected; the digital source text reads \"thy fathers brother\"]",
+  "reason": "The genitive אֲחִי־אָבִיךָ requires the possessive 'father's'; the edition prints the apostrophe in the parallel phrases of Lev 18 ('thy father's wife', 18:8; 'thy father's sister', 18:12), so the missing apostrophe is a transcription slip."
+ },
+ {
+  "unit": "S145",
+  "op": "settext",
+  "book": "Lev",
+  "key": "18.15",
+  "english": "Thou shalt not uncover the nakedness of thy daughter-in-law: she is thy son's wife; thou shalt not uncover her nakedness. [wording corrected; the digital source text reads \"thy son' wife\"]",
+  "reason": "'son' wife' is a broken word (אֵשֶׁת בִּנְךָ, 'thy son's wife'); the printed edition cannot have read so, and the dropped 's' is a transcription slip."
+ },
+ {
+  "unit": "S146",
+  "op": "nochange",
+  "id": "Luke.6.17a",
+  "finding": "English 6.17 carries words that stand in Greek 6.18",
+  "status": "outside scope, reason stated",
+  "reason": "The English line of 6:17 ends with 'who came to hear him, and to be healed of their diseases', which the ASV 1901 prints within its v. 17 while the SBLGNT places οἳ ἦλθον ἀκοῦσαι αὐτοῦ in v. 18; this is a versification difference between the English and Greek editions, not a typographic slip, and belongs to the verse-alignment layer (versemap) of the NT display."
+ },
+ {
+  "unit": "S147",
+  "op": "nochange",
+  "id": "Luke.7.18a",
+  "finding": "English 7.18/7.19 boundary differs from the SBLGNT",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV 1901 begins v. 19 with 'And John calling unto him two of his disciples', which the SBLGNT places at the end of v. 18; the English wording is intact and the difference is one of versification, which belongs to the verse-alignment layer of the NT display rather than to the English text."
+ },
+ {
+  "unit": "S148",
+  "op": "nochange",
+  "id": "Mark.3.19-3.20",
+  "finding": "ENG line for 3.19 ends with 'And he cometh into a house.', the opening of SBL 3.20",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV 1901 prints 'And he cometh into a house' as the end of its v. 19, whereas the SBLGNT opens v. 20 with Καὶ ἔρχεται εἰς οἶκον; the wording is the edition's own and the difference is versification, which belongs to the verse-alignment layer of the NT display."
+ },
+ {
+  "unit": "S149",
+  "op": "nochange",
+  "id": "Mark.12.15",
+  "finding": "ASV line opens with 'Shall we give, or shall we not give?', which the SBLGNT places at the end of 12.14",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV 1901 opens v. 15 with 'Shall we give, or shall we not give?', which the SBLGNT places at the end of v. 14 (δῶμεν ἢ μὴ δῶμεν); the English wording is intact and the difference is versification, which belongs to the verse-alignment layer of the NT display."
+ },
+ {
+  "unit": "S150",
+  "op": "nochange",
+  "id": "Neh.3.1a",
+  "finding": "metaCandidate says the Elephantine papyri name Johanan as grandson of Eliashib.",
+  "status": "outside scope, reason stated",
+  "reason": "The finding concerns the entry's metaCandidate field, not the English display text; it belongs to the entry-correction (matrix) thread, which should note that the Elephantine papyri name Johanan as high priest while his descent from Eliashib rests on Neh 12:10-11, 22-23."
+ },
+ {
+  "unit": "S151",
+  "op": "nochange",
+  "id": "Neh.9.18",
+  "finding": "The English lacks a closing quotation mark after the calf speech.",
+  "status": "left uncertain, reason stated",
+  "reason": "The quotation opened before 'This is thy God' is not closed before 'and had wrought great provocations', both in the display and in the JPS source text (NEH 9:18); a missing closing mark may be the edition's own typesetting, and only the printed page of JPS 1917 at Neh 9:18 can settle whether the closing quotation mark stands there."
+ },
+ {
+  "unit": "S152",
+  "op": "settext",
+  "book": "Num",
+  "key": "1.1",
+  "english": "AND THE LORD spoke unto Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying: [wording corrected; the digital source text reads \"after the were come out\"]",
+  "reason": "'after the were come out' is ungrammatical (לְצֵאתָם, 'their going out'); the JPS source text (NUM 1:1) reads 'after they were come out', as does Num 9:1."
+ },
+ {
+  "unit": "S153",
+  "op": "settext",
+  "book": "Num",
+  "key": "7.59",
+  "english": "and for the sacrifice of peace-offerings, two oxen, five rams, five he-goats, five he-lambs of the first year. This was the offering of Gamaliel the son of Pedahzur. [wording corrected; the digital source text reads \"five he-lamb\"]",
+  "reason": "'five he-lamb' is ungrammatical after a numeral (כְּבָשִׂים חֲמִשָּׁה, plural), and all eleven parallel verses of Num 7 in the same source read 'five he-lambs'; the dropped final 's' is a transcription slip of the same kind as 'son' wife', though only the printed page could exclude a misprint in the edition itself."
+ },
+ {
+  "unit": "S154",
+  "op": "settext",
+  "book": "Num",
+  "key": "16.6",
+  "english": "This do: take you censers, Korah, and all his company; [wording corrected; the digital source text reads \"take you censors\"]",
+  "reason": "The Hebrew מַחְתּוֹת denotes fire-pans or censers; 'censors' (officials) is a homophone substitution of the transcription and cannot be the edition's rendering."
+ },
+ {
+  "unit": "S155",
+  "op": "nochange",
+  "id": "Num.16.28a",
+  "finding": "Num.16.29 (verse): ENG 'LORD hath not sent Me' capitalises Moses' own 'me' as a divine pronoun; possibly a slip in the source edition.",
+  "status": "left uncertain, reason stated",
+  "reason": "In Num 16:29 the display and the JPS source text both read 'the LORD hath not sent Me', capitalising Moses' own pronoun (שְׁלָחָנִי), contrary to the edition's practice of capitalising divine pronouns only; since capitalisation is a matter of the edition's typesetting and the error is not a broken word, only the printed page of JPS 1917 at Num 16:29 can settle whether it reads 'Me' or 'me'."
+ },
+ {
+  "unit": "S156",
+  "op": "nochange",
+  "id": "Num.26.28a",
+  "finding": "Num.26.34 (ENG): the JPS line ends with a stray closing quotation mark.",
+  "status": "kept: printed edition's wording",
+  "reason": "The displayed English of Num 26:34 ends '...fifty and two thousand and seven hundred.' with no stray quotation mark, identical to the JPS source text; the slip is absent and nothing is changed."
+ },
+ {
+  "unit": "S157",
+  "op": "nochange",
+  "id": "Phil.2.7",
+  "finding": "Verse-boundary difference between SBLGNT 2:7 and the ASV display line of 2:8.",
+  "status": "outside scope, reason stated",
+  "reason": "The ASV 1901 begins v. 8 with 'and being found in fashion as a man', which the SBLGNT places at the end of v. 7 (καὶ σχήματι εὑρεθεὶς ὡς ἄνθρωπος); the English wording is intact and the difference is versification, which belongs to the verse-alignment layer of the NT display."
+ },
+ {
+  "unit": "S158",
+  "op": "nochange",
+  "id": "PrAzar.3.42a",
+  "finding": "PrAzar.3.43/3.44 ENG: 'let all them that do thy servants hurt be ashamed' (Greek 3.44a) appears under 3.43.",
+  "status": "outside scope, reason stated",
+  "reason": "The English of 3.43 is the KJV's v. 20 of the Song of the Three, which includes 'and let all them that do thy servants hurt be ashamed'; the wording is intact and the placement follows the KJV verse division, so it is a matter of verse alignment between the KJV and Swete, not a typographic slip, and belongs to the DC alignment layer (align.json)."
+ },
+ {
+  "unit": "S159",
+  "op": "nochange",
+  "id": "Prov.3.18",
+  "finding": "The English reads 'every one that holdest her fast' for 'holdeth'.",
+  "status": "left uncertain, reason stated",
+  "reason": "'every one that holdest her fast' stands in the JPS source text (PRO 3:18); the -est for -eth form is a plausible misprint of the printed edition itself rather than a transcription slip, and only the printed page of JPS 1917 at Prov 3:18 can settle whether it reads 'holdest' or 'holdeth'."
+ },
+ {
+  "unit": "S160",
+  "op": "nochange",
+  "id": "Prov.6.8",
+  "finding": "The English reads 'and gatherest her food' for 'gathereth'.",
+  "status": "left uncertain, reason stated",
+  "reason": "'and gatherest her food' stands in the JPS source text (PRO 6:8); the -est for -eth form may be a misprint of the printed edition itself, and only the printed page of JPS 1917 at Prov 6:8 can settle whether it reads 'gatherest' or 'gathereth'."
+ },
+ {
+  "unit": "S161",
+  "op": "settext",
+  "book": "Prov",
+  "key": "16.4",
+  "english": "The LORD hath made every thing for His own purpose, yea, even the wicked for the day of evil. [wording corrected; the digital source text reads \"every things\"]",
+  "reason": "'every things' is ungrammatical (כֹּל, singular collective); the stray final 's' is a transcription slip, and the edition elsewhere writes 'every thing' (e.g. Gen 1:25, 1:31)."
+ },
+ {
+  "unit": "S162",
+  "op": "settext",
+  "book": "Prov",
+  "key": "17.4",
+  "english": "An evil-doer giveth heed to wicked lips; and a liar giveth ear to a mischievous tongue. [wording corrected; the digital source text reads \"A evil-doer\"]",
+  "reason": "'A evil-doer' violates the edition's consistent use of 'an' before a vowel; the dropped 'n' is a transcription slip."
+ }
+]

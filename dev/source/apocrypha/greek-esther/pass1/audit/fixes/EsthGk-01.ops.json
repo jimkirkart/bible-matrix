@@ -1,0 +1,143 @@
+{
+ "unit": "EsthGk-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "EsthGk.1.16a",
+   "field": "claim",
+   "value": "Mouchaios tells the king and rulers that Astin wronged all the rulers, that other noble women will dishonour their husbands, and proposes a written royal decree, according to the laws of the Medes and Persians, that the king act in no other way (μὴ ἄλλως χρησάσθω), removing her and giving her queenship to a better woman, so that all wives will honour their husbands.",
+   "reason": "1:19 says only μὴ ἄλλως χρησάσθω ('let him not act otherwise'); 'unalterable' carried over the irrevocability of MT 1:19, which the Greek does not state."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.3.8a",
+   "field": "divergence",
+   "value": "Greek dates the lot to 14 Adar (3.8) where MT 3:13 has the 13th of Adar (MT 3:7 names only the month Adar). Unverified.",
+   "reason": "MT 3:7 names only the month Adar; the 13th comes from MT 3:13 alone."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.4.13a",
+   "field": "claim",
+   "value": "Mordecai tells Esther not to expect to escape alone, that if she disregards this at this time (ἐὰν παρακούσῃς) help for the Jews will come from elsewhere while she and her father's house perish, and asks whether she became queen for this very time.",
+   "reason": "The Greek has ἐὰν παρακούσῃς ('if you disregard'), as the entry's gloss renders it; 'stays silent' carried over the wording of MT 4:14."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.4.14aa",
+   "field": "priority",
+   "value": null,
+   "reason": "σὺ εἶ μόνος states exclusivity without comparison; the same exclusive wording elsewhere in the unit (4.25a, 4.4a) is not ranked, and it does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.4.19aa",
+   "field": "claim",
+   "value": "Esther states that the enemies, not content with Israel's servitude, have set their hands (ἔθηκαν τὰς χεῖρας αὐτῶν) to annul the Lord's decree, destroy his inheritance, silence his praise, extinguish his house and altar, open the nations' mouths to praise of idols, and have a mortal king admired forever.",
+   "reason": "The printed text has only ἔθηκαν τὰς χεῖρας αὐτῶν with no oath; the entry flags the construction as uncertain but the claim stated an oath as fact."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.4.22aa",
+   "field": "priority",
+   "value": null,
+   "reason": "βασιλεῦ τῶν θεῶν is a divine title without comparative wording; titles are not recorded as rankings unless the text compares."
+  },
+  {
+   "op": "renote",
+   "id": "EsthGk.4.22aa",
+   "ref": "Deut.10.17",
+   "note": "βασιλεῦ τῶν θεῶν (EsthGk 4:23a) ~ אֱלֹהֵי הָאֱלֹהִים (Deut 10:17): a divine title over 'the gods'; the shared element is 'of the gods' only ('king' against 'God').",
+   "reason": "The note quoted the Hebrew unpointed (אלהי האלהים), which is not the form printed in Deut 10:17, and did not say how little is shared; it now quotes the printed forms in both."
+  },
+  {
+   "op": "rmlink",
+   "id": "EsthGk.4.25aa",
+   "ref": "EsthGk.2.20",
+   "reason": "προστάγματα and ἀγωγή, the words the note cites, do not occur in 4:25a-29a; the passages share no wording and the text draws no connection, so the link rested on theme only."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.4.8ba",
+   "field": "claim",
+   "value": "The narrator states that God changed the king's spirit to gentleness; the king leapt up, held Esther, and told her he is her brother, that she will not die, for 'our command is common' (κοινὸν τὸ πρόσταγμα ἡμῶν; the end of the clause is lost to OCR), and touched her neck with the golden sceptre.",
+   "reason": "The clause κοινὸν τὸ πρόσταγμα ἡμῶν ἐοτὰ is OCR-damaged and flagged as uncertain; the claim had settled it as 'the command applies to subjects' without saying so."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.6.4a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The narrator only reports Haman's inner thought (τίνα θέλει ὁ βασιλεὺς δοξάσαι εἰ μὴ ἐμέ;) and passes no verdict; 'exposes self-regard' was the analyst's judgement, not the text's."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.7.1a",
+   "field": "gloss",
+   "value": "let my life be given at my petition and my word (ὁ λόγος μου; probably an OCR slip for ὁ λαός μου, 'my people') at my request; for we have been sold, I and my people, for destruction and plunder and slavery ... for the slanderer is not worthy of the court of the king.",
+   "reason": "The printed text at 7:3 reads ὁ λόγος μου; the gloss silently emended it to 'my people'."
+  },
+  {
+   "op": "set",
+   "id": "EsthGk.7.1a",
+   "field": "flag",
+   "value": {
+    "reason": "καὶ παρήκουσα ('and I disregarded'?) in 7.4 is difficult in context. 7.3 ὁ λόγος μου is probably an OCR slip for ὁ λαός μου ('my people'); unverified."
+   },
+   "reason": "The probable OCR slip at 7:3 was emended without a flag."
+  },
+  {
+   "op": "rmlink",
+   "id": "EsthGk.8.7a",
+   "ref": "EsthGk.1.19",
+   "reason": "The passages share no wording (οὐκ ἔστιν αὐτοῖς ἀντειπεῖν / μὴ ἄλλως χρησάσθω) and the text draws no connection; the link rested on theme only."
+  },
+  {
+   "op": "renote",
+   "id": "EsthGk.8.15a",
+   "ref": "EsthGk.0.10",
+   "note": "ἐγένετο φῶς (EsthGk 8:16) ~ φῶς καὶ ὁ ἥλιος ἀνέτειλεν (EsthGk 0:10): light in the dream and light for the Jews; the shared word is φῶς only.",
+   "reason": "The note did not state that the link rests on the single word φῶς; it now quotes the printed forms in both passages and says so."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.6.13",
+   "finding": "ORIG 6.13 contains verse 14; no separate 6.14 line.",
+   "reason": "A defect of the source numbering; the finding records that the entry flags it, and no entry misstates the text."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.4.1a1",
+   "finding": "Verse label fault for 4.11a.",
+   "reason": "A defect of the source labelling; the finding records that the entry notes it, and no entry misstates the text."
+  },
+  {
+   "op": "nochange",
+   "id": "EsthGk.4.19a",
+   "finding": "Printed editions may continue ἔθηκαν τὰς χεῖρας αὐτῶν with words the OCR text lacks.",
+   "reason": "The auditor marks this low-confidence and unverified; it cannot be checked against the printed edition here, so nothing is supplied. The claim of EsthGk.4.19aa is corrected to follow the printed text, and the entry's flag already records the uncertainty."
+  },
+  {
+   "op": "renote",
+   "id": "EsthGk.0.1a",
+   "ref": "2Kgs.24.15",
+   "note": "ἐξ Ἰερουσαλὴμ μετὰ Ἰεχονίου τοῦ βασιλέως τῆς Ἰουδαίας (EsthGk 0:3) ~ וַיֶּגֶל אֶת־יְהוֹיָכִין בָּבֶלָה … מִירוּשָׁלִַם בָּבֶלָה (2 Kgs 24:15): the exile of Jehoiachin from Jerusalem to Babylon.",
+   "reason": "The note cited the nominative Ἰεχονίας, which stands in neither passage (the Greek has Ἰεχονίου); it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "EsthGk.4.8aa",
+   "ref": "Deut.9.26",
+   "note": "τὴν μερίδα σου ἣν σεαυτῷ ἐλυτρώσω ἐκ γῆς Αἰγύπτου (EsthGk 4:9a) ~ וְנַחֲלָתְךָ אֲשֶׁר פָּדִיתָ … אֲשֶׁר־הוֹצֵאתָ מִמִּצְרַיִם (Deut 9:26): a prayer for God's portion/inheritance which he redeemed from Egypt.",
+   "reason": "The note quoted μερίς and unpointed נחלה / פדית, none of which stands as printed in either passage; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "EsthGk.8.15aa",
+   "ref": "EsthGk.3.4a",
+   "note": "οὐ κακούργους ὄντας, δικαιοτάτοις δὲ πολιτευομένους νόμοις (EsthGk 8:15a) ~ δυσμενῆ λαόν τινα, τοῖς νόμοις ἀντίθετον (EsthGk 3:4a): the second letter reverses the first letter's charge about the Jews' laws; shared νόμοις.",
+   "reason": "The quoted words δυσμενῆ λαόν do stand verbatim in EsthGk 3:4a, so the link is sound; the note is re-quoted with the actual forms of both passages and the full phrase."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,28 @@
+{
+ "book": "Neh",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses (missing); conflicts[0]",
+   "problem": "conflicts[0] says Baba Bathra 15a does not name Nehemiah as the author of a book of Nehemiah, but the record omits b. Sanhedrin 93b. That passage asks why 'the book of Nehemiah son of Hachaliah' was not called by his name and answers that he claimed credit for himself ('Remember me, O my God, for good', Neh 5:19; 13:31) and spoke disparagingly of his predecessors (Neh 5:15). It is a direct tier-5 statement about the book's authorship and title, tied to the very verses the record cites. Origen's one-book count of Ezra-Nehemiah (EH 6.25) appears only under unresolved.",
+   "evidence": "b. Sanhedrin 93b (auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online); https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "proposed_fix": "Add b. Sanhedrin 93b (tier 5) and Origen's list (tier 4) as witnesses. Extend conflicts[0]: 'Sanhedrin 93b treats the Nehemiah material as Nehemiah's words carried under Ezra's name, and explains why.'"
+  },
+  {
+   "severity": "minor",
+   "field": "timeline.then.positions[0]",
+   "problem": "The end bound -430 for Nehemiah's second stay is not backed by the text. Neh 13:6 says only that he returned 'after some time' following Artaxerxes' 32nd year (433 BC).",
+   "evidence": "local text /mnt/project-files/matrix/v2/data/text/Neh.json 13.6.",
+   "proposed_fix": "Set to null and add the note 'second stay undated (13:6)', or label -430 as the analyst's conventional estimate."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[3], witnesses[6]",
+   "problem": "Josephus, Ant. 11.159-183 and 11.297-312 are unverified and without fetched links. To the auditor's knowledge the content is accurate (Nehemiah under Xerxes; Jaddua and Sanballat under Darius III).",
+   "evidence": "(auditor's prior knowledge; the shared search budget was exhausted during this audit, so not verified online)",
+   "proposed_fix": "Fetch the lexundria pages and quote them."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

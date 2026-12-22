@@ -1,0 +1,35 @@
+{
+ "unit": "Obad-01",
+ "entries_examined": 6,
+ "verses_examined": 21,
+ "verdicts": {
+  "Obad.1.1a": "ok",
+  "Obad.1.2a": "minor",
+  "Obad.1.5a": "minor",
+  "Obad.1.10a": "minor",
+  "Obad.1.15a": "ok",
+  "Obad.1.17a": "major"
+ },
+ "issues": [
+  {
+   "id": "Obad.1.17a",
+   "criterion": 3,
+   "severity": "major",
+   "what": "The claim misreports the territorial list of 1.19-20: it makes the Negev and Shephelah (subjects who possess) into lands possessed, turns Zarephath and Sepharad (places where the exiles are) into places possessed, and omits Mount Esau, the Philistines and Samaria as objects of possession.",
+   "evidence": "ORIG 1.19 וְיָרְשׁוּ הַנֶּגֶב אֶת־הַר עֵשָׂו וְהַשְּׁפֵלָה אֶת־פְּלִשְׁתִּים ... וְאֵת שְׂדֵה שֹׁמְרוֹן וּבִנְיָמִן אֶת־הַגִּלְעָד; 1.20 וְגָלֻת יְרוּשָׁלִַם אֲשֶׁר בִּסְפָרַד יִרְשׁוּ אֵת עָרֵי הַנֶּגֶב vs claim 'Israel's exiles will possess the Negev, Shephelah, Ephraim, Gilead and cities as far as Zarephath and Sepharad'",
+   "source": "Obad-01.text.tsv Obad.1.19-20 ORIG/MORPH (הַ/נֶּגֶב Td/Ncmsa as subject before אֶת; בִּ/סְפָרַד locative); Obad-01.entries.json Obad.1.17a claim",
+   "confidence": "high"
+  }
+ ],
+ "minor_count": 6,
+ "minor_examples": [
+  "Obad.1.2a: priority recorded as 'ranking' for קָטֹן ... בָּזוּי אַתָּה מְאֹד, which is a description with intensifier מְאֹד and no comparison; note 'YHWH ranks Edom low' is the analyst's framing.",
+  "Obad.1.5a: evaluation of 1.7 (אֵין תְּבוּנָה בּוֹ) attributed to evaluator 'Obadiah', while the entry's speaker is YHWH via Obadiah and Obad.1.2a uses evaluator 'God' for the same oracle.",
+  "Obad.1.10a: link to Amos.1.11 shares only the common word אח (Obadiah אָחִיךָ, Amos אָחִיו); thematic rather than visible shared wording.",
+  "Obad.1.10a: link note to Ps.137.7 quotes יוֹם יְרוּשָׁלִָם, a phrase not present as such in Obad 1.11 (only בְּיוֹם ... וְעַל־יְרוּשָׁלִַם separately); thematic link typed callback.",
+  "Obad.1.10a: ketiv/qere divergence (שערו / שְׁעָרָיו) recorded as unverified but no flag set, contrary to the brief's 'record it and flag it'; the divergence itself is real.",
+  "Obad.1.17a: claim 'the house of Jacob will repossess its inheritance' silently resolves מוֹרָשֵׁיהֶם ('their possessions', referent open) and adds 're-'."
+ ],
+ "unit_observations": "Excerpts are verbatim, coverage of all 21 verses is complete, and all ten link targets exist with the quoted wording (Jer 49, Amos 9.2, Joel 1.15, 3.5, 4.4, Ps 22.29 verified against the matrix chunk texts). The stated textual notes (LXX joining מִקָּטֶל to 1.10; ketiv שערו / qere שְׁעָרָיו) are real. The main weakness is the coarse final entry, whose one-sentence summary of 1.17-21 garbles the subject/object structure of the possession list.",
+ "auditor_uncertainty": "The Ps.137.7 link could be judged major under the calibration rule on quoted wording, but the note does not assert the phrase is in Obadiah, so I recorded it as minor; the 'ranking' for 'small among the nations' is borderline since בַּגּוֹיִם gives a relative frame. LXX and ketiv/qere confirmations rest on my own knowledge of the texts; no web lookup was made."
+}

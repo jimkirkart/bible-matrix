@@ -1,0 +1,967 @@
+{
+ "passages": [
+  {
+   "id": "Col.1.1a",
+   "range": "1.1-1.2",
+   "point": "The senders Paul, apostle by God's will, and Timothy greet the holy and faithful brothers at Colossae with grace and peace from God the Father.",
+   "boundaryWording": "Εὐχαριστοῦμεν τῷ θεῷ (1.3)",
+   "pass1": [
+    "Col.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.1.3b",
+   "range": "1.3-1.8",
+   "point": "Paul and Timothy give thanks to God for the readers' faith and love, which rest on the hope they heard in the word of the gospel, the gospel that bears fruit among them as in all the world, as they learned it from Epaphras.",
+   "boundaryWording": "Διὰ τοῦτο καὶ ἡμεῖς ... οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι (1.9)",
+   "pass1": [
+    "Col.1.3a",
+    "Col.1.6a"
+   ],
+   "change": "join",
+   "reason": "One sentence and one thanksgiving; the Pass 1 split at 1.6 divides 'τοῦ εὐαγγελίου' (1.5) from its participle 'τοῦ παρόντος εἰς ὑμᾶς' (1.6)."
+  },
+  {
+   "id": "Col.1.9b",
+   "range": "1.9-1.14",
+   "point": "Paul and Timothy pray without ceasing that the readers be filled with knowledge of God's will, so as to walk worthily of the Lord, strengthened and giving thanks to the Father who qualified them, rescued us from the authority of darkness and transferred us into the kingdom of his beloved Son, in whom we have redemption.",
+   "boundaryWording": "ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου (1.15)",
+   "pass1": [
+    "Col.1.9a",
+    "Col.1.12a"
+   ],
+   "change": "join",
+   "reason": "'εὐχαριστοῦντες τῷ πατρί' (1.12) is the last of the participles of the worthy walk requested in 1.9-11 (καρποφοροῦντες, αὐξανόμενοι, δυναμούμενοι, εὐχαριστοῦντες); one prayer report."
+  },
+  {
+   "id": "Col.1.15a",
+   "range": "1.15-1.17",
+   "point": "The Son is the image of the invisible God and firstborn of all creation, for in him, through him and for him all things in heaven and on earth, including every throne, lordship, ruler and authority, were created, and he is before all things and all things hold together in him.",
+   "boundaryWording": "καὶ αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας (1.18)",
+   "pass1": [
+    "Col.1.15a"
+   ],
+   "change": "unchanged",
+   "reason": "First panel (creation) of the parallel panels 1.15-17 / 1.18-20; the doubt whether 1.15-20 is one point is recorded on the section Col.S2c."
+  },
+  {
+   "id": "Col.1.18b",
+   "range": "1.18-1.20",
+   "point": "The Son is head of the body, the church, the beginning and firstborn from the dead, so that he may be first in all things, because all the fullness was pleased to dwell in him and through him to reconcile all things to him, making peace through the blood of his cross.",
+   "boundaryWording": "καὶ ὑμᾶς ποτε ὄντας ἀπηλλοτριωμένους (1.21)",
+   "pass1": [
+    "Col.1.18a",
+    "Col.1.19a"
+   ],
+   "change": "join",
+   "reason": "'ὅτι ἐν αὐτῷ εὐδόκησεν' (1.19) gives the ground of 'ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων' (1.18), as 'ὅτι ἐν αὐτῷ ἐκτίσθη' (1.16) grounds 1.15; 1.18-20 is the second panel."
+  },
+  {
+   "id": "Col.1.21a",
+   "range": "1.21-1.23",
+   "point": "The readers, once alienated and hostile, are now reconciled in his body of flesh through death, to be presented holy and blameless before him, provided they remain in the faith and are not moved from the hope of the gospel they heard, of which Paul became a servant.",
+   "boundaryWording": "Νῦν χαίρω ἐν τοῖς παθήμασιν ὑπὲρ ὑμῶν (1.24)",
+   "pass1": [
+    "Col.1.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.1.24b",
+   "range": "1.24-1.29",
+   "point": "Paul rejoices in his sufferings for the readers and the church, whose servant he became by God's stewardship to make the word of God fully known: the mystery hidden from the ages and now revealed, Christ in you, the hope of glory, whom he proclaims so as to present everyone mature in Christ, labouring by Christ's working in him.",
+   "boundaryWording": "Θέλω γὰρ ὑμᾶς εἰδέναι ἡλίκον ἀγῶνα ἔχω (2.1)",
+   "pass1": [
+    "Col.1.24a",
+    "Col.1.26a",
+    "Col.1.28a"
+   ],
+   "change": "join",
+   "reason": "'τὸ μυστήριον' (1.26) stands in apposition to 'τὸν λόγον τοῦ θεοῦ' (1.25), so the Pass 1 split at 1.26 cuts an apposition; 1.28 'ὃν ἡμεῖς καταγγέλλομεν' continues with Christ (1.27) as antecedent and states the purpose of the same ministry."
+  },
+  {
+   "id": "Col.2.1b",
+   "range": "2.1-2.5",
+   "point": "Paul wants the readers, who have not seen him, to know how great his struggle is for them, so that their hearts be encouraged and they reach knowledge of God's mystery, Christ, in whom all the treasures of wisdom and knowledge are hidden; he says this so that no one deludes them with persuasive argument, and rejoices to see their order and firmness of faith.",
+   "boundaryWording": "Ὡς οὖν παρελάβετε τὸν Χριστὸν Ἰησοῦν τὸν κύριον (2.6)",
+   "pass1": [
+    "Col.2.1a",
+    "Col.2.4a"
+   ],
+   "change": "join",
+   "reason": "'τοῦτο λέγω ἵνα μηδεὶς ὑμᾶς παραλογίζηται' (2.4) states the purpose of what 2.1-3 said, and 2.5 'γάρ' grounds it."
+  },
+  {
+   "id": "Col.2.6a",
+   "range": "2.6-2.7",
+   "point": "As the readers received Christ Jesus the Lord, so they are to walk in him, rooted, built up and established in the faith as they were taught, abounding in thanksgiving.",
+   "boundaryWording": "Βλέπετε μή τις ὑμᾶς ἔσται ὁ συλαγωγῶν (2.8)",
+   "pass1": [
+    "Col.2.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.2.8a",
+   "range": "2.8-2.10",
+   "point": "The readers are to see that no one carries them off through philosophy and empty deceit according to human tradition and the elements of the world and not according to Christ, because in him the whole fullness of deity dwells bodily and they are filled in him, the head of every ruler and authority.",
+   "boundaryWording": "ἐν ᾧ καὶ περιετμήθητε (2.11)",
+   "pass1": [
+    "Col.2.8a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept, with doubt: 2.8-15 may be one point (the warning with its grounds); Pass 1's three units are left as they are and grouped in section Col.S4a1."
+  },
+  {
+   "id": "Col.2.11a",
+   "range": "2.11-2.12",
+   "point": "In Christ the readers were circumcised with a circumcision not made with hands, in the stripping off of the body of the flesh, buried with him in baptism and raised with him through faith in God's working.",
+   "boundaryWording": "καὶ ὑμᾶς νεκροὺς ὄντας (2.13)",
+   "pass1": [
+    "Col.2.11a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept, with the doubt recorded at Col.2.8a."
+  },
+  {
+   "id": "Col.2.13a",
+   "range": "2.13-2.15",
+   "point": "God made the readers, dead in trespasses and uncircumcision, alive with Christ, forgiving all trespasses, wiping out the bond of decrees against them and nailing it to the cross, and stripping the rulers and authorities and leading them in triumph.",
+   "boundaryWording": "Μὴ οὖν τις ὑμᾶς κρινέτω (2.16)",
+   "pass1": [
+    "Col.2.13a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept, with the doubt recorded at Col.2.8a."
+  },
+  {
+   "id": "Col.2.16a",
+   "range": "2.16-2.17",
+   "point": "Therefore no one is to judge the readers in food, drink, feast, new moon or sabbaths, which are a shadow of what is to come, while the body is Christ's.",
+   "boundaryWording": "μηδεὶς ὑμᾶς καταβραβευέτω (2.18)",
+   "pass1": [
+    "Col.2.16a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept: 2.16-17 and 2.18-19 are two prohibitions on different matters; whether they make one point is doubtful."
+  },
+  {
+   "id": "Col.2.18a",
+   "range": "2.18-2.19",
+   "point": "No one is to disqualify the readers who delights in self-abasement and worship of angels, entering into what he has seen, puffed up and not holding the head from which the whole body grows with God's growth.",
+   "boundaryWording": "Εἰ ἀπεθάνετε σὺν Χριστῷ (2.20)",
+   "pass1": [
+    "Col.2.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.2.20a",
+   "range": "2.20-2.23",
+   "point": "If the readers died with Christ to the elements of the world, they should not submit to decrees such as 'do not handle, do not taste, do not touch', which concern things that perish in use and are human commands and teachings, having a show of wisdom but no value against the indulgence of the flesh.",
+   "boundaryWording": "Εἰ οὖν συνηγέρθητε τῷ Χριστῷ (3.1)",
+   "pass1": [
+    "Col.2.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.3.1a",
+   "range": "3.1-3.4",
+   "point": "If the readers were raised with Christ, they are to seek and set their minds on the things above, where Christ is seated at God's right hand, for they died and their life is hidden with Christ in God, to be revealed with him in glory when he is revealed.",
+   "boundaryWording": "Νεκρώσατε οὖν τὰ μέλη τὰ ἐπὶ τῆς γῆς (3.5)",
+   "pass1": [
+    "Col.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.3.5b",
+   "range": "3.5-3.11",
+   "point": "The readers are to put to death what is earthly in them and put away anger, malice, slander, foul speech and lying, because of which God's wrath comes and in which they once walked, since they have put off the old man and put on the new, renewed in knowledge after the image of its creator, where there is no Greek and Jew but Christ is all and in all.",
+   "boundaryWording": "Ἐνδύσασθε οὖν ὡς ἐκλεκτοὶ τοῦ θεοῦ (3.12)",
+   "pass1": [
+    "Col.3.5a",
+    "Col.3.8a",
+    "Col.3.11a"
+   ],
+   "change": "join",
+   "reason": "3.7 'ἐν οἷς καὶ ὑμεῖς περιεπατήσατέ ποτε' is answered by 3.8 'νυνὶ δὲ ἀπόθεσθε καὶ ὑμεῖς τὰ πάντα', so the split at 3.8 cuts the 'ποτε ... νυνὶ δέ' contrast; 3.11 'ὅπου' is a relative clause on 'τὸν νέον' (3.10) and makes no point of its own."
+  },
+  {
+   "id": "Col.3.12a",
+   "range": "3.12-3.14",
+   "point": "As God's chosen, holy and loved, the readers are to put on compassion, kindness, humility, gentleness and patience, bearing with and forgiving one another as the Lord forgave them, and over all these love, the bond of perfection.",
+   "boundaryWording": "καὶ ἡ εἰρήνη τοῦ Χριστοῦ βραβευέτω (3.15)",
+   "pass1": [
+    "Col.3.12a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept, with doubt whether 3.12-17 is one point; grouped in section Col.S4b1."
+  },
+  {
+   "id": "Col.3.15a",
+   "range": "3.15-3.17",
+   "point": "The peace of Christ is to rule in the readers' hearts and his word to dwell richly among them as they teach one another in song, and all they do is to be done in the name of the Lord Jesus with thanksgiving to God the Father.",
+   "boundaryWording": "Αἱ γυναῖκες, ὑποτάσσεσθε (3.18)",
+   "pass1": [
+    "Col.3.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.3.18a",
+   "range": "3.18-3.19",
+   "point": "Wives are to be subject to their husbands as is fitting in the Lord, and husbands are to love their wives and not be harsh with them.",
+   "boundaryWording": "Τὰ τέκνα, ὑπακούετε (3.20)",
+   "pass1": [
+    "Col.3.18a"
+   ],
+   "change": "unchanged",
+   "reason": "Each pair of the household code makes its own point; the step 1 single passage 3.18-4.1 is held instead as section Col.S4c."
+  },
+  {
+   "id": "Col.3.20a",
+   "range": "3.20-3.21",
+   "point": "Children are to obey their parents in everything, for this pleases in the Lord, and fathers are not to provoke their children, lest they lose heart.",
+   "boundaryWording": "οἱ δοῦλοι, ὑπακούετε (3.22)",
+   "pass1": [
+    "Col.3.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.3.22b",
+   "range": "3.22-4.1",
+   "point": "Slaves are to obey their earthly masters wholeheartedly as serving the Lord, from whom they will receive the inheritance as reward, since the wrongdoer will be repaid without partiality; and masters are to give their slaves what is just and fair, knowing they also have a Master in heaven.",
+   "boundaryWording": "Τῇ προσευχῇ προσκαρτερεῖτε (4.2)",
+   "pass1": [
+    "Col.3.22a",
+    "Col.4.1a"
+   ],
+   "change": "join",
+   "reason": "4.1 'εἰδότες ὅτι καὶ ὑμεῖς ἔχετε κύριον ἐν οὐρανῷ' answers 3.22-24 and its 'καὶ ὑμεῖς' depends on what was said to the slaves; the pair is divided in Pass 1 only by the chapter line, while the other pairs are kept whole."
+  },
+  {
+   "id": "Col.4.2a",
+   "range": "4.2-4.4",
+   "point": "The readers are to persevere in prayer with watchfulness and thanksgiving, praying also for Paul that God open a door for the word to speak the mystery of Christ, for which he is bound, and that he make it known as he ought.",
+   "boundaryWording": "Ἐν σοφίᾳ περιπατεῖτε πρὸς τοὺς ἔξω (4.5)",
+   "pass1": [
+    "Col.4.2a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.4.5a",
+   "range": "4.5-4.6",
+   "point": "The readers are to walk in wisdom toward outsiders, using the time, with speech always gracious and seasoned with salt, so as to know how to answer each one.",
+   "boundaryWording": "Τὰ κατ’ ἐμὲ πάντα γνωρίσει ὑμῖν Τυχικός (4.7)",
+   "pass1": [
+    "Col.4.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.4.7a",
+   "range": "4.7-4.9",
+   "point": "Paul sends Tychicus, with Onesimus, to make known his affairs and encourage the readers' hearts.",
+   "boundaryWording": "Ἀσπάζεται ὑμᾶς Ἀρίσταρχος (4.10)",
+   "pass1": [
+    "Col.4.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Col.4.10b",
+   "range": "4.10-4.14",
+   "point": "Paul conveys greetings from his companions Aristarchus, Mark, Jesus called Justus, Epaphras, Luke and Demas, commending the Jewish co-workers who comforted him and Epaphras's striving in prayer for the readers.",
+   "boundaryWording": "ἀσπάσασθε τοὺς ἐν Λαοδικείᾳ ἀδελφούς (4.15)",
+   "pass1": [
+    "Col.4.10a",
+    "Col.4.12a",
+    "Col.4.14a"
+   ],
+   "change": "split+join",
+   "reason": "The greetings sent by Paul's companions form one list ('Ἀσπάζεται ὑμᾶς' 4.10, 4.12, 4.14); Pass 1 Col.4.14a is split, its verse 4.14 joining this passage, its verse 4.15 the next."
+  },
+  {
+   "id": "Col.4.15a",
+   "range": "4.15-4.16",
+   "point": "The readers are to greet the brothers at Laodicea and Nympha with the church in her house, and to have this letter read in the Laodiceans' church and read the letter from Laodicea.",
+   "boundaryWording": "καὶ εἴπατε Ἀρχίππῳ (4.17)",
+   "pass1": [
+    "Col.4.14a",
+    "Col.4.16a"
+   ],
+   "change": "split+join",
+   "reason": "4.15 'ἀσπάσασθε τοὺς ἐν Λαοδικείᾳ ἀδελφούς' begins the greetings the readers are to give, a new point from the greetings sent (4.10-14); it is joined with 4.16, which also concerns Laodicea. Verse 4.15 comes from Pass 1 Col.4.14a."
+  },
+  {
+   "id": "Col.4.17a",
+   "range": "4.17",
+   "point": "The readers are to tell Archippus to see to the ministry he received in the Lord, that he fulfil it.",
+   "boundaryWording": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου (4.18)",
+   "pass1": [
+    "Col.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept as its own passage: a charge to one named person."
+  },
+  {
+   "id": "Col.4.18a",
+   "range": "4.18",
+   "point": "Paul signs the greeting with his own hand, asks the readers to remember his chains, and wishes them grace.",
+   "boundaryWording": "(end of the letter)",
+   "pass1": [
+    "Col.4.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "Col.S1",
+   "range": "1.1-1.2",
+   "parent": null,
+   "boundaryWording": "Παῦλος ἀπόστολος ... χάρις ὑμῖν καὶ εἰρήνη (1.1-2); the next unit opens Εὐχαριστοῦμεν (1.3)",
+   "speakers": "Paul and Timothy to the saints at Colossae",
+   "intent": {
+    "withinSection": {
+     "statement": "To name the senders and addressees and greet them.",
+     "basis": "stated",
+     "evidence": "τοῖς ἐν Κολοσσαῖς ἁγίοις ... χάρις ὑμῖν καὶ εἰρήνη"
+    },
+    "towardFirstAudience": {
+     "statement": "Paul writes to a church he has not visited (2.1) as an apostle 'διὰ θελήματος θεοῦ', presenting his standing to address them.",
+     "basis": "inferred",
+     "evidence": "1.1 with 2.1"
+    },
+    "withinWhole": {
+     "statement": "The same senders open Philemon (Phlm 1.1).",
+     "basis": "stated",
+     "evidence": "Phlm 1.1 Παῦλος ... καὶ Τιμόθεος ὁ ἀδελφός"
+    }
+   },
+   "relations": [
+    {
+     "to": "Phlm.1.1",
+     "kind": "parallel",
+     "note": "Same co-sender formula"
+    }
+   ]
+  },
+  {
+   "id": "Col.S2",
+   "range": "1.3-1.23",
+   "parent": null,
+   "boundaryWording": "opens Εὐχαριστοῦμεν τῷ θεῷ (1.3); closes on τῆς ἐλπίδος τοῦ εὐαγγελίου οὗ ἠκούσατε ... οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος (1.23), before Νῦν χαίρω (1.24)",
+   "speakers": "Paul and Timothy ('we', 1.3-1.9), Paul named at 1.23; to the Colossian believers",
+   "intent": {
+    "withinSection": {
+     "statement": "To thank God for the readers, pray for their knowledge and walk, set out who the Son is, and remind them that they are reconciled in him provided they remain in the hope of the gospel they heard.",
+     "basis": "stated",
+     "evidence": "Εὐχαριστοῦμεν (1.3); ἵνα πληρωθῆτε (1.9); ὅς ἐστιν εἰκών (1.15); εἴ γε ἐπιμένετε τῇ πίστει (1.23)"
+    },
+    "towardFirstAudience": {
+     "statement": "The readers would hear that the gospel Epaphras taught them is the true word that bears fruit in the whole world, and that nothing is lacking to them in the Son; the condition at 1.23 prepares the warning of 2.4-8.",
+     "basis": "inferred",
+     "evidence": "1.5-7, 1.23 with 2.4, 2.8"
+    },
+    "withinWhole": {
+     "statement": "The Son is described in wording shared with Gen 1.26-27 (εἰκών) and 2 Cor 4.4; see the passage entries.",
+     "basis": "inferred",
+     "evidence": "passage entries for 1.15-20"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S2a",
+   "range": "1.3-1.14",
+   "parent": "Col.S2",
+   "boundaryWording": "Εὐχαριστοῦμεν (1.3) ... ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν, τὴν ἄφεσιν τῶν ἁμαρτιῶν (1.14), before ὅς ἐστιν εἰκών (1.15)",
+   "speakers": "Paul and Timothy to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "Thanksgiving for the readers and a prayer that they be filled with knowledge of God's will and walk worthily, giving thanks to the Father for their rescue.",
+     "basis": "stated",
+     "evidence": "Εὐχαριστοῦμεν ... προσευχόμενοι (1.3); ἵνα πληρωθῆτε ... περιπατῆσαι ἀξίως (1.9-10)"
+    },
+    "towardFirstAudience": {
+     "statement": "The readers learn how the apostle regards them and what he asks for them; the words 'knowledge', 'wisdom', 'fill' are taken up again against the teaching of chapter 2.",
+     "basis": "inferred",
+     "evidence": "ἐπίγνωσιν ... σοφίᾳ (1.9) with 2.2-3, 2.8-10, 2.23"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S2b",
+   "range": "1.15-1.23",
+   "parent": "Col.S2",
+   "boundaryWording": "ὅς ἐστιν εἰκὼν τοῦ θεοῦ (1.15) ... οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος (1.23)",
+   "speakers": "Paul and Timothy to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "To state the Son's priority over creation and the church and the reconciliation of all things through him, and to apply that reconciliation to the readers.",
+     "basis": "stated",
+     "evidence": "ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων (1.18); καὶ ὑμᾶς ... νυνὶ δὲ ἀποκατηλλάγητε (1.21-22)"
+    },
+    "towardFirstAudience": {
+     "statement": "The readers, once alienated Gentiles, are told they are already reconciled and are to remain in the gospel heard.",
+     "basis": "stated",
+     "evidence": "1.21-23"
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S2c",
+   "range": "1.15-1.20",
+   "parent": "Col.S2b",
+   "boundaryWording": "ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου (1.15) ... εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς (1.20), before καὶ ὑμᾶς ποτε (1.21)",
+   "speakers": "Paul and Timothy to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "To set out the Son's priority in creation and in the church, so that he be first in all things.",
+     "basis": "stated",
+     "evidence": "ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων (1.18)"
+    },
+    "towardFirstAudience": {
+     "statement": "Readers pressed about rulers and authorities (2.10, 2.15) and angels (2.18) hear that every throne, lordship, ruler and authority was created in and for the Son.",
+     "basis": "inferred",
+     "evidence": "1.16 with 2.10, 2.15, 2.18"
+    },
+    "withinWhole": {
+     "statement": "Wording shared with 2 Cor 4.4 (εἰκὼν τοῦ θεοῦ), Rev 1.5 (firstborn of the dead) and Eph 1.20-23 (head, church, body, fullness).",
+     "basis": "inferred",
+     "evidence": "see Col.1.15a and Col.1.18b"
+    }
+   },
+   "relations": [],
+   "note": "Held as a section of two passages because its two panels make two points (creation; church and reconciliation); whether the author means one point is doubtful."
+  },
+  {
+   "id": "Col.S3",
+   "range": "1.24-2.5",
+   "parent": null,
+   "boundaryWording": "opens Νῦν χαίρω ἐν τοῖς παθήμασιν ὑπὲρ ὑμῶν (1.24); closes χαίρων καὶ βλέπων ὑμῶν τὴν τάξιν (2.5), before Ὡς οὖν παρελάβετε (2.6)",
+   "speakers": "Paul alone (first person singular, 'ἐγὼ Παῦλος' 1.23) to the Colossians and Laodiceans",
+   "intent": {
+    "withinSection": {
+     "statement": "Paul sets out his commission and his labour for churches that have not seen him, so that they reach full knowledge of the mystery, Christ, and are not deluded.",
+     "basis": "stated",
+     "evidence": "τοῦτο λέγω ἵνα μηδεὶς ὑμᾶς παραλογίζηται ἐν πιθανολογίᾳ (2.4)"
+    },
+    "towardFirstAudience": {
+     "statement": "Readers taught by Epaphras, not by Paul, are told that the apostle's commission and struggle reach them too.",
+     "basis": "stated",
+     "evidence": "ὅσοι οὐχ ἑόρακαν τὸ πρόσωπόν μου ἐν σαρκί (2.1); εἰς ὑμᾶς (1.25)"
+    },
+    "withinWhole": {
+     "statement": "The mystery hidden and now revealed (1.26) is spoken of in like wording at Rom 16.25-26 and Eph 3.5, 3.9.",
+     "basis": "inferred",
+     "evidence": "shared wording; see passage entry 1.24-29"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4",
+   "range": "2.6-4.6",
+   "parent": null,
+   "boundaryWording": "opens Ὡς οὖν παρελάβετε τὸν Χριστὸν Ἰησοῦν τὸν κύριον, ἐν αὐτῷ περιπατεῖτε (2.6); closes Ἐν σοφίᾳ περιπατεῖτε πρὸς τοὺς ἔξω ... (4.5-6), before Τὰ κατ’ ἐμὲ πάντα γνωρίσει ὑμῖν (4.7)",
+   "speakers": "Paul (with Timothy) to the Colossians; household groups addressed in turn 3.18-4.1; the decrees of others quoted at 2.21",
+   "intent": {
+    "withinSection": {
+     "statement": "To direct the readers to walk in Christ as they received him: not to be carried off by human tradition and regulations, but to live as those who died and were raised with him, in their community, households and dealings with outsiders.",
+     "basis": "stated",
+     "evidence": "ἐν αὐτῷ περιπατεῖτε (2.6); Βλέπετε μή τις (2.8); Εἰ οὖν συνηγέρθητε (3.1)"
+    },
+    "towardFirstAudience": {
+     "statement": "The readers, pressed by teaching about food, days, angels and decrees, are told that they lack nothing in Christ and that the life required of them follows from their union with him.",
+     "basis": "stated",
+     "evidence": "ἐστὲ ἐν αὐτῷ πεπληρωμένοι (2.10); 2.16-23; 3.1-4"
+    },
+    "withinWhole": {
+     "statement": "2.22 takes up the wording of Isa 29.13 LXX; 3.18-4.1 and 3.5-17 run parallel with Eph 4.22-6.9.",
+     "basis": "inferred",
+     "evidence": "see passage entries"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4a",
+   "range": "2.8-2.23",
+   "parent": "Col.S4",
+   "boundaryWording": "Βλέπετε μή τις ὑμᾶς ἔσται ὁ συλαγωγῶν (2.8) ... οὐκ ἐν τιμῇ τινι πρὸς πλησμονὴν τῆς σαρκός (2.23), before Εἰ οὖν συνηγέρθητε (3.1)",
+   "speakers": "Paul to the Colossians; the regulators' decrees quoted (2.21)",
+   "intent": {
+    "withinSection": {
+     "statement": "To warn against a teaching of human tradition, regulation of food and days, and angel worship, on the ground of what the readers have and are in Christ.",
+     "basis": "stated",
+     "evidence": "ὅτι ἐν αὐτῷ κατοικεῖ (2.9); Μὴ οὖν (2.16); Εἰ ἀπεθάνετε σὺν Χριστῷ (2.20)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4a1",
+   "range": "2.8-2.15",
+   "parent": "Col.S4a",
+   "boundaryWording": "Βλέπετε μή τις (2.8) ... θριαμβεύσας αὐτοὺς ἐν αὐτῷ (2.15), before Μὴ οὖν (2.16)",
+   "speakers": "Paul to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "Warning against being carried off, grounded in the fullness of deity in Christ and in what the readers have received in him.",
+     "basis": "stated",
+     "evidence": "ὅτι ἐν αὐτῷ κατοικεῖ (2.9); καὶ ἐστὲ ἐν αὐτῷ πεπληρωμένοι (2.10)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4a2",
+   "range": "2.16-2.23",
+   "parent": "Col.S4a",
+   "boundaryWording": "Μὴ οὖν τις ὑμᾶς κρινέτω (2.16) ... πρὸς πλησμονὴν τῆς σαρκός (2.23)",
+   "speakers": "Paul to the Colossians; the regulators' decrees quoted (2.21)",
+   "intent": {
+    "withinSection": {
+     "statement": "The consequences ('οὖν') for the readers: no one is to judge or disqualify them, and they are not to submit to human decrees.",
+     "basis": "stated",
+     "evidence": "Μὴ οὖν τις ὑμᾶς κρινέτω (2.16); μηδεὶς ὑμᾶς καταβραβευέτω (2.18); τί ... δογματίζεσθε (2.20)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4b",
+   "range": "3.1-3.17",
+   "parent": "Col.S4",
+   "boundaryWording": "Εἰ οὖν συνηγέρθητε τῷ Χριστῷ (3.1) ... εὐχαριστοῦντες τῷ θεῷ πατρὶ δι’ αὐτοῦ (3.17), before Αἱ γυναῖκες (3.18)",
+   "speakers": "Paul to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "To set out the life of those raised with Christ: minds on things above, the old ways put off, the new put on, in one body with thanksgiving.",
+     "basis": "stated",
+     "evidence": "τὰ ἄνω ζητεῖτε (3.1); ἀπεκδυσάμενοι ... ἐνδυσάμενοι (3.9-10); Ἐνδύσασθε οὖν (3.12)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4b1",
+   "range": "3.12-3.17",
+   "parent": "Col.S4b",
+   "boundaryWording": "Ἐνδύσασθε οὖν (3.12) ... εὐχαριστοῦντες τῷ θεῷ πατρὶ δι’ αὐτοῦ (3.17)",
+   "speakers": "Paul to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "What the new man puts on and how the community lives under Christ's peace and word.",
+     "basis": "stated",
+     "evidence": "Ἐνδύσασθε οὖν (3.12); ἡ εἰρήνη τοῦ Χριστοῦ βραβευέτω (3.15)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "Parallel wording at Eph 4.32 and Eph 5.19-20.",
+     "basis": "inferred",
+     "evidence": "passage links"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S4c",
+   "range": "3.18-4.1",
+   "parent": "Col.S4",
+   "boundaryWording": "Αἱ γυναῖκες, ὑποτάσσεσθε (3.18) ... ἔχετε κύριον ἐν οὐρανῷ (4.1), before Τῇ προσευχῇ προσκαρτερεῖτε (4.2)",
+   "speakers": "Paul to household groups by vocative",
+   "intent": {
+    "withinSection": {
+     "statement": "Household duties, each grounded in the Lord.",
+     "basis": "stated",
+     "evidence": "ἐν κυρίῳ (3.18, 3.20); ἔχετε κύριον ἐν οὐρανῷ (4.1)"
+    },
+    "towardFirstAudience": {
+     "statement": "Members of households in the church, including slaves and masters (Onesimus, 'ὅς ἐστιν ἐξ ὑμῶν', 4.9, is sent with the letter), are told that their duties to one another are owed as to the Lord.",
+     "basis": "inferred",
+     "evidence": "3.22-4.1 with 4.9"
+    },
+    "withinWhole": {
+     "statement": "Parallel with Eph 5.22-6.9.",
+     "basis": "inferred",
+     "evidence": "shared order and wording"
+    }
+   },
+   "relations": [
+    {
+     "to": "Eph.5.22a",
+     "kind": "parallel",
+     "note": "Eph 5.22-6.9 gives the same household pairs in the same order (wives/husbands, children/fathers, slaves/masters); the passage links carry the wording."
+    },
+    {
+     "to": "1Pet.3.1a",
+     "kind": "parallel",
+     "note": "1 Pet 2.18-3.7 addresses slaves, wives and husbands; wording at Col 3.18 / 1 Pet 3.1."
+    }
+   ]
+  },
+  {
+   "id": "Col.S4d",
+   "range": "4.2-4.6",
+   "parent": "Col.S4",
+   "boundaryWording": "Τῇ προσευχῇ προσκαρτερεῖτε (4.2) ... ἑνὶ ἑκάστῳ ἀποκρίνεσθαι (4.6)",
+   "speakers": "Paul to the Colossians",
+   "intent": {
+    "withinSection": {
+     "statement": "Closing exhortations to prayer, including for the apostle's proclamation, and to wise conduct and speech toward outsiders.",
+     "basis": "stated",
+     "evidence": "Τῇ προσευχῇ προσκαρτερεῖτε (4.2); Ἐν σοφίᾳ περιπατεῖτε πρὸς τοὺς ἔξω (4.5)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Col.S5",
+   "range": "4.7-4.18",
+   "parent": null,
+   "boundaryWording": "opens Τὰ κατ’ ἐμὲ πάντα γνωρίσει ὑμῖν Τυχικός (4.7); closes ἡ χάρις μεθ’ ὑμῶν (4.18)",
+   "speakers": "Paul to the Colossians; greetings from his companions; a message to Archippus (4.17)",
+   "intent": {
+    "withinSection": {
+     "statement": "To send news by Tychicus and Onesimus, convey and request greetings, arrange the reading of letters, charge Archippus, and close in Paul's own hand.",
+     "basis": "stated",
+     "evidence": "ἵνα γνῶτε τὰ περὶ ἡμῶν (4.8); ποιήσατε ἵνα (4.16); τῇ ἐμῇ χειρί (4.18)"
+    },
+    "towardFirstAudience": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": ""
+    },
+    "withinWhole": {
+     "statement": "Persons shared with Philemon and Acts; 4.7-8 parallels Eph 6.21-22.",
+     "basis": "inferred",
+     "evidence": "see passage entries"
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Col.1.15a",
+    "Col.1.18b"
+   ],
+   "points": [
+    {
+     "ref": "1.15",
+     "wording": "ὅς ἐστιν εἰκὼν ... πρωτότοκος πάσης κτίσεως"
+    },
+    {
+     "ref": "1.18",
+     "wording": "ὅς ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν"
+    },
+    {
+     "ref": "1.16",
+     "wording": "ὅτι ἐν αὐτῷ ἐκτίσθη"
+    },
+    {
+     "ref": "1.19",
+     "wording": "ὅτι ἐν αὐτῷ εὐδόκησεν"
+    },
+    {
+     "ref": "1.16",
+     "wording": "τὰ πάντα δι’ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται"
+    },
+    {
+     "ref": "1.20",
+     "wording": "δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν"
+    },
+    {
+     "ref": "1.16",
+     "wording": "ἐν τοῖς οὐρανοῖς καὶ ἐπὶ τῆς γῆς"
+    },
+    {
+     "ref": "1.20",
+     "wording": "εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς"
+    }
+   ],
+   "status": "finding",
+   "note": "Two panels, creation (1.15-17) and church and reconciliation (1.18-20), open with the same relative clause and title and repeat the same phrases in the same order; heaven and earth are named in reverse order in the second."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Col.1.3b",
+    "Col.1.21a"
+   ],
+   "points": [
+    {
+     "ref": "1.5",
+     "wording": "διὰ τὴν ἐλπίδα ... ἣν προηκούσατε ἐν τῷ λόγῳ τῆς ἀληθείας τοῦ εὐαγγελίου"
+    },
+    {
+     "ref": "1.6",
+     "wording": "καθὼς καὶ ἐν παντὶ τῷ κόσμῳ"
+    },
+    {
+     "ref": "1.23",
+     "wording": "ἀπὸ τῆς ἐλπίδος τοῦ εὐαγγελίου οὗ ἠκούσατε, τοῦ κηρυχθέντος ἐν πάσῃ κτίσει τῇ ὑπὸ τὸν οὐρανόν"
+    }
+   ],
+   "status": "finding",
+   "note": "Hope, gospel, hearing and universal reach frame 1.3-1.23."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Col.1.24b",
+    "Col.2.1b"
+   ],
+   "points": [
+    {
+     "ref": "1.24",
+     "wording": "Νῦν χαίρω ... ἐν τῇ σαρκί μου"
+    },
+    {
+     "ref": "2.5",
+     "wording": "εἰ γὰρ καὶ τῇ σαρκὶ ἄπειμι ... χαίρων"
+    }
+   ],
+   "status": "observation",
+   "note": "Rejoicing and flesh at both ends of 1.24-2.5; the words are common, so held as an observation."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Col.2.6a",
+    "Col.4.5a"
+   ],
+   "points": [
+    {
+     "ref": "2.6",
+     "wording": "ἐν αὐτῷ περιπατεῖτε"
+    },
+    {
+     "ref": "2.7",
+     "wording": "περισσεύοντες ἐν εὐχαριστίᾳ"
+    },
+    {
+     "ref": "4.2",
+     "wording": "γρηγοροῦντες ἐν αὐτῇ ἐν εὐχαριστίᾳ"
+    },
+    {
+     "ref": "4.5",
+     "wording": "Ἐν σοφίᾳ περιπατεῖτε πρὸς τοὺς ἔξω"
+    }
+   ],
+   "status": "observation",
+   "note": "The imperative περιπατεῖτε and ἐν εὐχαριστίᾳ open and close the exhortation 2.6-4.6."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Col.2.20a",
+    "Col.3.1a"
+   ],
+   "points": [
+    {
+     "ref": "2.20",
+     "wording": "Εἰ ἀπεθάνετε σὺν Χριστῷ"
+    },
+    {
+     "ref": "3.1",
+     "wording": "Εἰ οὖν συνηγέρθητε τῷ Χριστῷ"
+    },
+    {
+     "ref": "3.3",
+     "wording": "ἀπεθάνετε γάρ"
+    }
+   ],
+   "status": "finding",
+   "note": "Two conditions, died with Christ and raised with Christ, each followed by its consequence; they take up 2.12 συνταφέντες ... συνηγέρθητε."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Col.1.3b",
+    "Col.1.9b",
+    "Col.2.6a",
+    "Col.3.12a",
+    "Col.3.15a",
+    "Col.4.2a"
+   ],
+   "points": [
+    {
+     "ref": "1.3",
+     "wording": "Εὐχαριστοῦμεν"
+    },
+    {
+     "ref": "1.12",
+     "wording": "εὐχαριστοῦντες τῷ πατρί"
+    },
+    {
+     "ref": "2.7",
+     "wording": "περισσεύοντες ἐν εὐχαριστίᾳ"
+    },
+    {
+     "ref": "3.15",
+     "wording": "εὐχάριστοι γίνεσθε"
+    },
+    {
+     "ref": "3.17",
+     "wording": "εὐχαριστοῦντες τῷ θεῷ πατρί"
+    },
+    {
+     "ref": "4.2",
+     "wording": "ἐν εὐχαριστίᾳ"
+    }
+   ],
+   "status": "finding",
+   "note": "Thanksgiving recurs at each stage of the letter."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Col.1.21a",
+    "Col.3.5b"
+   ],
+   "points": [
+    {
+     "ref": "1.21",
+     "wording": "καὶ ὑμᾶς ποτε ὄντας"
+    },
+    {
+     "ref": "1.22",
+     "wording": "νυνὶ δέ"
+    },
+    {
+     "ref": "3.7",
+     "wording": "ἐν οἷς καὶ ὑμεῖς περιεπατήσατέ ποτε"
+    },
+    {
+     "ref": "3.8",
+     "wording": "νυνὶ δὲ ἀπόθεσθε καὶ ὑμεῖς"
+    }
+   ],
+   "status": "observation",
+   "note": "The readers' former and present state set side by side with 'ποτε ... νυνὶ δέ' at two points of the letter."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Col.1.24b",
+    "Col.2.1b",
+    "Col.3.1a",
+    "Col.4.2a"
+   ],
+   "points": [
+    {
+     "ref": "1.26",
+     "wording": "τὸ μυστήριον τὸ ἀποκεκρυμμένον ... νῦν δὲ ἐφανερώθη"
+    },
+    {
+     "ref": "2.3",
+     "wording": "θησαυροὶ τῆς σοφίας καὶ γνώσεως ἀπόκρυφοι"
+    },
+    {
+     "ref": "3.3",
+     "wording": "ἡ ζωὴ ὑμῶν κέκρυπται σὺν τῷ Χριστῷ"
+    },
+    {
+     "ref": "3.4",
+     "wording": "φανερωθῇ ... φανερωθήσεσθε"
+    },
+    {
+     "ref": "4.4",
+     "wording": "ἵνα φανερώσω αὐτό"
+    }
+   ],
+   "status": "observation",
+   "note": "Key-word pair hidden / revealed recurring across the letter."
+  }
+ ],
+ "revision": "2026-12-16: passages revised at the start of step 5 after comparing the step 1 boundaries with Pass 1. Where the step 1 reading had joined units that may make more than one point (1.15-20, 2.8-15, 2.16-19, 3.12-17, 3.18-4.1, 4.15-17), the Pass 1 units are kept, as the brief directs when unsure, and the larger unit is recorded as a section. Passage ids added."
+}

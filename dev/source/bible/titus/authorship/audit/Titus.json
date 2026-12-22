@@ -1,0 +1,28 @@
+{
+ "book": "Titus",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.written.positions[0].tiers",
+   "problem": "The Pauline position (62..68) is tiered '4, 6', but its lower figure derives from Acts 28:30 (tier 1, two years from c. 60) and its release-and-second-imprisonment premise from Eusebius EH 2.22, which was not opened. The upper figure (Nero's death, 68) is used as firm while unverified in tiers 1-5.",
+   "evidence": "composition_date.detail; unresolved.",
+   "proposed_fix": "Tier as '1, 4 (unverified), 6'; open EH 2.22 and 1 Clement 5.7 and cite them in the label."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Further early witnesses not recorded: Clement of Alexandria, Stromata 2.11 (heretics reject the letters to Timothy because of 1 Tim 6:20); Theophilus of Antioch, To Autolycus 3.14 (citing 1 Tim 2:1-2 and Titus 3:1 as 'the divine word'); Jerome's preface to Titus (Tatian accepted Titus; Marcion and Basilides rejected the Pastorals; flagged).",
+   "evidence": "witnesses[]; unresolved.",
+   "proposed_fix": "Add after verification."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[2]",
+   "problem": "Johnson is cited for a methodological point while his position on Titus is 'not verified'; the entry does not establish a holder for Pauline authorship of Titus.",
+   "evidence": "scholarship[2].holders.",
+   "proposed_fix": "Name a holder of Pauline authorship of Titus or mark the position as unattributed."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

@@ -1,0 +1,349 @@
+{
+ "unit": "Deut-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Deut.21.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "פִּי שְׁנַיִם states a quantity (a double share); the verse uses no comparative wording, and the note's 'relative to his brothers' added a comparison the text does not make."
+  },
+  {
+   "op": "rmlink",
+   "id": "Deut.21.15a",
+   "ref": "Gen.29.31",
+   "reason": "The only shared word is the common adjective שְׂנוּאָה; Deut 21:15-17 does not refer to Leah or the Jacob narrative, and the link imported that narrative into a general law."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.21.15a",
+   "ref": "Gen.49.3",
+   "note": "רֵאשִׁית אֹנוֹ (Deut 21:17) / וְרֵאשִׁית אוֹנִי (Gen 49:3): the firstborn as 'the first of his strength', said in Gen 49:3 of Reuben.",
+   "reason": "The former note printed only the Genesis form; the forms in each verse are quoted."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.21.22a",
+   "ref": "Josh.8.29",
+   "type": "callback",
+   "reason": "Josh 8:29 does not mark the taking down of the body as the fulfilment of Deut 21:22-23; the link rests on shared wording."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.21.22a",
+   "ref": "Josh.8.29",
+   "note": "וְתָלִיתָ אֹתוֹ עַל־עֵץ ... נִבְלָתוֹ עַל־הָעֵץ (Deut 21:22-23) / תָּלָה עַל־הָעֵץ ... וַיֹּרִידוּ אֶת־נִבְלָתוֹ מִן־הָעֵץ (Josh 8:29): the hanged body taken down before night; shared root תלה with נִבְלָתוֹ and הָעֵץ.",
+   "reason": "The former note printed הוֹרִידוּ, which stands in neither verse; Josh 8:29 reads וַיֹּרִידוּ."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.21.22a",
+   "ref": "Josh.10.27",
+   "type": "callback",
+   "reason": "Josh 10:27 does not mark the taking down of the bodies as the fulfilment of Deut 21:22-23; the link rests on shared wording."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.21.22a",
+   "ref": "Josh.10.27",
+   "note": "עַל־הָעֵץ ... בַּיּוֹם הַהוּא (Deut 21:23) / וַיֹּרִידוּם מֵעַל הָעֵצִים ... לְעֵת בּוֹא הַשֶּׁמֶשׁ (Josh 10:27): the hanged bodies taken down from the trees before night; shared noun עֵץ.",
+   "reason": "The former note printed וַיֹּרִדוּם; Josh 10:27 reads וַיֹּרִידוּם. The note is re-quoted with the forms as printed."
+  },
+  {
+   "op": "set",
+   "id": "Deut.22.15a",
+   "field": "divergence",
+   "value": "Ketiv הנער / Qere הַנַּעֲרָה ('the girl') in 22:15 (twice) and 22:16; 22:19 writes הַנַּעֲרָה in full. The Ketiv spelling recurs in 22:20-29.",
+   "reason": "The former note said the Ketiv runs 'throughout 22.15-29', but 22:19 reads הַנַּעֲרָה plene."
+  },
+  {
+   "op": "set",
+   "id": "Deut.22.15a",
+   "field": "flag",
+   "value": {
+    "reason": "Ketiv הנער / Qere הַנַּעֲרָה in 22:15-16."
+   },
+   "reason": "The entry records a Ketiv/Qere divergence but carried no flag."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.22.22a",
+   "ref": "Lev.20.10",
+   "note": "אִשָּׁה בְעֻלַת־בַּעַל וּמֵתוּ גַּם־שְׁנֵיהֶם (Deut 22:22) / אֵשֶׁת אִישׁ ... מוֹת־יוּמַת הַנֹּאֵף וְהַנֹּאָפֶת (Lev 20:10): death for both parties to adultery with a married woman; shared root מות.",
+   "reason": "The former note quoted הַנֹּאֵף וְהַנֹּאָפֶת, which is not in Deut 22:22; the forms in each verse are quoted and the shared root named."
+  },
+  {
+   "op": "retype",
+   "id": "Deut.22.22a",
+   "ref": "Lev.20.10",
+   "type": "repetition",
+   "reason": "The two verses state the same law; the link is a repetition, not a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.23.8a",
+   "ref": "Gen.25.30",
+   "note": "אֲדֹמִי כִּי אָחִיךָ הוּא (Deut 23:8) / עֵשָׂו ... קָרָא־שְׁמוֹ אֱדוֹם (Gen 25:30): shared root אדם in the gentilic and the name Edom; Deut 23:8 grounds the law in kinship, and Gen 25:30 gives Esau the name Edom.",
+   "reason": "The former note added '(Esau, the brother)', which is not in Gen 25:30; the note now quotes the forms in each verse and states the connection the text draws (אָחִיךָ)."
+  },
+  {
+   "op": "set",
+   "id": "Deut.24.7a",
+   "field": "gloss",
+   "value": "If a man is found stealing a person from his brothers the sons of Israel and deals harshly (or: as with merchandise) with him and sells him, that thief shall die",
+   "reason": "הִתְעַמֶּר is rare (only here and Deut 21:14) and its sense is uncertain; the gloss rendered it with confidence, inconsistently with Deut.21.10a, which flags it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.24.7a",
+   "field": "flag",
+   "value": {
+    "reason": "וְהִתְעַמֶּר־בּוֹ: the verb is rare (only here and 21:14); 'treat as merchandise' or 'deal harshly' is uncertain."
+   },
+   "reason": "The same rare verb is flagged at Deut.21.10a; the entry is brought into line."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.24.19a",
+   "ref": "Lev.19.9",
+   "note": "תִקְצֹר קְצִירְךָ בְשָׂדֶךָ (Deut 24:19) / וּבְקֻצְרְכֶם אֶת־קְצִיר ... קְצִירְךָ (Lev 19:9): harvest left behind; shared root קצר with קְצִירְךָ.",
+   "reason": "The former note quoted פְּאַת שָׂדְךָ and לֶעָנִי וְלַגֵּר; the first is not in Deut 24:19-22 and the second stands in Lev 19:10, not 19:9."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.24.19a",
+   "ref": "Lev.23.22",
+   "note": "קְצִירְךָ ... לַגֵּר (Deut 24:19) / קְצִירְךָ ... וְלַגֵּר (Lev 23:22): harvest gleanings left for the sojourner.",
+   "reason": "The former note quoted לֶעָנִי ... תַּעֲזֹב, which is not in Deut 24:19-22; the wording common to both verses is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.25.4a",
+   "ref": "1Cor.9.9",
+   "note": "Οὐ κημώσεις βοῦν ἀλοῶντα (1 Cor 9:9), introduced by ἐν γὰρ τῷ Μωϋσέως νόμῳ γέγραπται, renders לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ (Deut 25:4); the printed text marks a variant at κημώσεις.",
+   "reason": "The former note called the quotation verbatim in Greek; the Greek of 1 Cor 9:9 is a marked quotation of the prohibition, and the printed text itself marks a variant at the verb, so 'verbatim' was not supported."
+  },
+  {
+   "op": "set",
+   "id": "Deut.25.7a",
+   "field": "form",
+   "value": {
+    "label": "prescribed liturgical declaration",
+    "criterion": "weqatal וְאָמְרָה (25:7) and וְעָנְתָה וְאָמְרָה (25:9) introducing the widow's prescribed speech before the elders at the gate"
+   },
+   "reason": "The former criterion was boilerplate ('before YHWH or a priest'); in Deut 25:7-9 the widow speaks to the elders (אֶל־הַזְּקֵנִים, לְעֵינֵי הַזְּקֵנִים)."
+  },
+  {
+   "op": "set",
+   "id": "Deut.25.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Amalek",
+     "ref": "Deut.25.18",
+     "note": "וְלֹא יָרֵא אֱלֹהִים: Amalek did not fear God (the subject is most naturally Amalek; see flag)"
+    }
+   ],
+   "reason": "Deut 25:18 evaluates Amalek (וְלֹא יָרֵא אֱלֹהִים), as the flag itself states; the evaluation was not recorded."
+  },
+  {
+   "op": "set",
+   "id": "Deut.26.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that the Samaritan Pentateuch reads בָּחַר ('has chosen') for MT יִבְחַר in the chosen-place formula (26:2) has not been checked against an edition of the Samaritan text."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag."
+  },
+  {
+   "op": "rmlink",
+   "id": "Deut.26.5a",
+   "ref": "Gen.34.30",
+   "reason": "Deut 26:5 reads בִּמְתֵי מְעָט and Gen 34:30 מְתֵי מִסְפָּר; they share only the noun מְתֵי, not a fixed formula, and neither passage refers to the other."
+  },
+  {
+   "op": "nochange",
+   "id": "Deut.26.5a",
+   "finding": "Deut.26.5a: meta assigns Tiglath-pileser I (Middle Assyrian) to the Neo-Assyrian inscriptions key.",
+   "reason": "The meta field cannot be changed by these operations; the misfiled key (a Middle Assyrian king under a Neo-Assyrian key) is left for the matrix thread to correct."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.26.5a",
+   "ref": "Deut.10.22",
+   "note": "וַיֵּרֶד מִצְרַיְמָה ... בִּמְתֵי מְעָט (Deut 26:5) / בְּשִׁבְעִים נֶפֶשׁ יָרְדוּ אֲבֹתֶיךָ מִצְרָיְמָה (Deut 10:22): the descent to Egypt with few people; shared root ירד with מִצְרַיְמָה.",
+   "reason": "The former note quoted only Deut 10:22; the forms in each verse are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.26.5a",
+   "ref": "Exod.1.9",
+   "note": "עָצוּם וָרָב (Deut 26:5) / רַב וְעָצוּם (Exod 1:9): the same pair, in reverse order, for Israel's growth in Egypt.",
+   "reason": "The former note quoted only the Exodus order; the forms in each verse are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.27.16a",
+   "ref": "Lev.19.14",
+   "note": "מַשְׁגֶּה עִוֵּר בַּדָּרֶךְ (Deut 27:18) / וְלִפְנֵי עִוֵּר לֹא תִתֵּן מִכְשֹׁל (Lev 19:14): protection of the blind; the shared word is עִוֵּר, with different verbs.",
+   "reason": "The former note quoted מִכְשֹׁל, which is not in Deut 27:16-19; only עִוֵּר is shared."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.27.16a",
+   "ref": "Deut.19.14",
+   "note": "מַסִּיג גְּבוּל רֵעֵהוּ (Deut 27:17) / לֹא תַסִּיג גְּבוּל רֵעֲךָ (Deut 19:14): moving a neighbour's boundary; shared root נסג with גְּבוּל.",
+   "reason": "The former note quoted only the Deut 19:14 form; the forms in each verse are quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.27.16a",
+   "ref": "Deut.24.17",
+   "note": "מַטֶּה מִשְׁפַּט גֵּר־יָתוֹם (Deut 27:19) / לֹא תַטֶּה מִשְׁפַּט גֵּר יָתוֹם (Deut 24:17): perverting the justice of sojourner and orphan.",
+   "reason": "The former note quoted only the Deut 24:17 form; the forms in each verse are quoted."
+  },
+  {
+   "op": "retarget",
+   "id": "Deut.27.4a",
+   "ref": "Josh.8.30",
+   "new": "Josh.8.31",
+   "note": "מִזְבַּח אֲבָנִים לֹא־תָנִיף עֲלֵיהֶם בַּרְזֶל ... אֲבָנִים שְׁלֵמוֹת (Deut 27:5-6) / מִזְבַּח אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל (Josh 8:31), built כַּאֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד־יְהוָה.",
+   "reason": "The quoted wording stands in Josh 8:31, not 8:30, within the same target entry; Josh 8:31 also carries the wording that marks the fulfilment."
+  },
+  {
+   "op": "set",
+   "id": "Deut.27.1a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.27.2a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.27.4a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.27.8a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.27.11a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.1a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.3a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.7a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.12a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.15a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.20a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.25a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.27a",
+   "field": "evaluations",
+   "value": [],
+   "reason": "The evaluation (Deut 34:10, the narrator on Moses as prophet) is boilerplate copied across chs 27-28; it lies outside the entry's range and evaluates nothing said in it."
+  },
+  {
+   "op": "set",
+   "id": "Deut.28.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "לְרֹאשׁ וְלֹא לְזָנָב ... לְמַעְלָה וְלֹא ... לְמָטָּה is a positional contrast with no comparative wording; the note's 'relative to others' added a comparison the text does not make."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.27.2a",
+   "ref": "Josh.8.32",
+   "note": "וְכָתַבְתָּ עֲלֵיהֶן אֶת־כָּל־דִּבְרֵי הַתּוֹרָה (Deut 27:3) / וַיִּכְתָּב־שָׁם עַל־הָאֲבָנִים אֵת מִשְׁנֵה תּוֹרַת מֹשֶׁה (Josh 8:32): writing the torah on the stones; shared root כתב with תורה. Josh 8:31 marks the act כַּאֲשֶׁר צִוָּה מֹשֶׁה.",
+   "reason": "The former note was largely descriptive; the shared wording of the two verses is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.28.15a",
+   "ref": "Deut.28.3",
+   "note": "אָרוּר אַתָּה בָּעִיר וְאָרוּר אַתָּה בַּשָּׂדֶה (Deut 28:16) / בָּרוּךְ אַתָּה בָּעִיר וּבָרוּךְ אַתָּה בַּשָּׂדֶה (Deut 28:3): the curse list mirrors the blessing list word for word.",
+   "reason": "The former note ('mirror of the blessing list') quoted no wording."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.28.20a",
+   "ref": "Lev.26.19",
+   "note": "שָׁמֶיךָ ... נְחֹשֶׁת וְהָאָרֶץ ... בַּרְזֶל (Deut 28:23) / אֶת־שְׁמֵיכֶם כַּבַּרְזֶל וְאֶת־אַרְצְכֶם כַּנְּחֻשָׁה (Lev 26:19): heaven and earth as bronze and iron, with the metals reversed.",
+   "reason": "The former note quoted only the Leviticus forms as if shared."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.28.27a",
+   "ref": "Exod.9.9",
+   "note": "בִּשְׁחִין מִצְרַיִם (Deut 28:27) / לִשְׁחִין ... בְּכָל־אֶרֶץ מִצְרָיִם (Exod 9:9): the boil of Egypt.",
+   "reason": "The former note described the parallel in English only; the shared wording is quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Deut.28.27a",
+   "ref": "Deut.28.60",
+   "note": "בִּשְׁחִין מִצְרַיִם (Deut 28:27) / כָּל־מַדְוֵה מִצְרַיִם (Deut 28:60): disease 'of Egypt' brought on Israel.",
+   "reason": "The former note ('diseases of Egypt') quoted no wording."
+  }
+ ],
+ "unitemised": []
+}

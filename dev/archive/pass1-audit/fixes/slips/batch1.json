@@ -1,0 +1,164 @@
+[
+ {
+  "unit": "S001",
+  "entry": "1Chr.1.43",
+  "finding": "The English reads 'before their reigned any king' for 'there'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, 1CH 1:43); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S002",
+  "entry": "1Chr.9.41",
+  "finding": "ENG has \"Taharea,and Ahaz\"",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+ },
+ {
+  "unit": "S003",
+  "entry": "1Chr.15.19",
+  "finding": "ENG \"Ethan,were\" (missing space)",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+ },
+ {
+  "unit": "S004",
+  "entry": "1Chr.19.2",
+  "finding": "ENG \"'l will\" (lowercase L for I)",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book; the settext operation is reserved for the deuterocanon, so no entry correction applies and the display text is left for the source-text pass."
+ },
+ {
+  "unit": "S005",
+  "entry": "1Chr.22.6a",
+  "finding": "ENG 22:6 'Then He called' capitalises He as if God",
+  "referral": "The capital stands in the JPS 1917 source edition; it is a display matter of a Hebrew Bible book, for which no settext operation is provided, and it does not affect the entry."
+ },
+ {
+  "unit": "S006",
+  "entry": "1En.22.1a",
+  "finding": "Source text: merged verses (no lines for 10.7, 10.14, 10.16, 14.10, 16.3, 18.6, 22.4, 25.2-3; 5.6-7 and 39.6-7 folded in), editorial sigla '**E**'/'**Gg**', slips '(me) I' (13.8) and a leading '.' (30.1).",
+  "referral": "Source-file defects, not entry errors; the covering entries (e.g. 1En.5.5a, 1En.13.7a, 1En.22.1a, 1En.30.1a) already disclose them in flags."
+ },
+ {
+  "unit": "S007",
+  "entry": "1Esd.5.46a",
+  "finding": "Verse label '1Esd.5.145' for 5.47.",
+  "referral": "The label is a numbering fault in the source text file, which correction operations cannot re-key; 1Esd.5.46a covers the verse and already flags the fault."
+ },
+ {
+  "unit": "S008",
+  "entry": "1Kgs.3.10a",
+  "finding": "EX9: 1 Kgs 3:10 and 3:15 ENG \"LORD\" where the Hebrew has אֲדֹנָי.",
+  "referral": "The divine-name form is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+ },
+ {
+  "unit": "S009",
+  "entry": "1Kgs.4.14a",
+  "finding": "EX10: 1 Kgs 4:19 ENG adds \"over all the officers\".",
+  "referral": "The wording may be the source edition's own rendering and is in a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+ },
+ {
+  "unit": "S010",
+  "entry": "1Kgs.8.65a",
+  "finding": "EX13: 1 Kgs 8:65 ENG \"from the entrance Hamath\" drops \"of\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread, and the JPS 1917 wording has not been checked here."
+ },
+ {
+  "unit": "S011",
+  "entry": "1Kgs.9.6a",
+  "finding": "EX14: 1 Kgs 9:7 ENG \"a by word\" for \"a byword\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S012",
+  "entry": "1Kgs.12.21a",
+  "finding": "1Kgs.12.21 (verse): ENG reads 'be assembled' for 'he assembled'",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S013",
+  "entry": "1Kgs.22.5a",
+  "finding": "1Kgs.22.6 (ENG): 'LORD will deliver it' renders אֲדֹנָי",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change. The entry's gloss and claim are not affected."
+ },
+ {
+  "unit": "S014",
+  "entry": "1Kgs.18.17a",
+  "finding": "ENG transcription slips: 18:18 'be answered', 18:29 'their was', 20:36 'heartened', 21:19 'possessions', 21:27 'softy', 22:24 'check', 20:34 punctuation",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S015",
+  "entry": "1Macc.4.59a",
+  "finding": "OCR defects in the Greek of 4.57, 5.37, 5.40, 5.52, 5.65, 6.7, 6.31, 7.3, 8.14",
+  "referral": "These are faults of the digital source text, most already flagged by the entries and none built upon; the Greek text column is not settable here, so they are referred to the source-text layer."
+ },
+ {
+  "unit": "S016",
+  "entry": "1Macc.9.11a",
+  "finding": "English clause displacement at 9.12-13, 9.54-55 and 9.66-67",
+  "referral": "These are clause-boundary shifts between neighbouring verses in the English column, not errors of wording; they are referred to the display layer, as for the other versification shifts."
+ },
+ {
+  "unit": "S017",
+  "entry": "1Macc.11.1a",
+  "finding": "1Macc 11.2 English 'into Spain' for Greek Συρίαν",
+  "referral": "The English column appears to follow the KJV, which as far as can be determined reads 'into Spain' here (an error of the translation, not of transcription; not checked against a printed KJV); a settext may correct only to the printed edition's wording, so the line is left. Brenton's Septuagint English reads 'into Syria'. Referred to the display layer if a note is wanted."
+ },
+ {
+  "unit": "S018",
+  "entry": "1Macc.11.32a",
+  "finding": "OCR defects in the Greek (9.50 ἀχυράς, 10.23 στήριύμας, 11.34 θστάκαμεν, 11.39 Γρύφαων, 11.59 Ἰύρου)",
+  "referral": "Faults of the digital source text, flagged by the entries and not built upon; the Greek column is not settable here, so they are referred to the source-text layer."
+ },
+ {
+  "unit": "S019",
+  "entry": "1Macc.14.27a",
+  "finding": "English 14.26/14.27: the bronze-tablet clause of Greek 14.26 is shown under 14.27",
+  "referral": "This follows the KJV verse division; the wording is not at fault, and the clause-boundary shift is referred to the display layer."
+ },
+ {
+  "unit": "S020",
+  "entry": "1Sam.2.13a",
+  "finding": "EX3: 1 Sam 2:13 ENG \"in his band\" for \"hand\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S021",
+  "entry": "1Sam.17.54a",
+  "finding": "EX11: 1 Sam 17:54 ENG lowercase \"philistine\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S022",
+  "entry": "1Sam.17.38a",
+  "finding": "EX12: 1 Sam 17:39 ENG missing space \"go,but\".",
+  "referral": "The current English line reads \"to go, but could not\" with the space present; the slip is no longer there."
+ },
+ {
+  "unit": "S023",
+  "entry": "1Sam.31.1a",
+  "finding": "EX14: 1 Sam 31:3 ENG \"an the archers\" for \"and\".",
+  "referral": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+ },
+ {
+  "unit": "S024",
+  "entry": "1Thess.1.2",
+  "finding": "ASV verse-boundary shifts at 1:2-3, 2:6-7 and 2:11-12 relative to SBLGNT.",
+  "referral": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+ },
+ {
+  "unit": "S025",
+  "entry": "2Chr.1.7",
+  "finding": "ENG stray comma 'did God, appear'",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+ },
+ {
+  "unit": "S026",
+  "entry": "2Chr.2.2",
+  "finding": "ENG missing space 'therein,even'",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+ },
+ {
+  "unit": "S027",
+  "entry": "2Chr.6.32",
+  "finding": "ENG 'when be shall come' for 'he'",
+  "referral": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+ }
+]

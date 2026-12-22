@@ -1,0 +1,282 @@
+{
+ "unit": "Isa-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Isa.53.11a",
+   "field": "claim",
+   "value": "YHWH declares that after his soul's toil his righteous servant will see and be satisfied and will make many righteous, bearing their iniquities; therefore YHWH will give him a portion with the many (or: the great), because he poured out his life to death, was counted with transgressors, bore the sin of many and interceded for them.",
+   "reason": "The claim rendered 'בָרַבִּים' (53:12) 'with the great' while the gloss and purposes have 'with the many'; the claim now follows the gloss and keeps the alternative open."
+  },
+  {
+   "op": "set",
+   "id": "Isa.54.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'בְּרֶגַע קָטֹן ... וּבְרַחֲמִים גְּדֹלִים' (54:7) contrasts a small moment with great compassion by plain adjectives; there is no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.54.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "'הֶהָרִים יָמוּשׁוּ ... וְחַסְדִּי מֵאִתֵּךְ לֹא־יָמוּשׁ' (54:10) is a concessive contrast; the note 'more enduring than mountains' supplied a comparison the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Isa.54.11a",
+   "field": "form",
+   "value": {
+    "label": "salvation oracle",
+    "criterion": "address to afflicted Zion ('עֲנִיָּה סֹעֲרָה לֹא נֻחָמָה') followed by 'הִנֵּה אָנֹכִי' and first-person promises of rebuilding"
+   },
+   "reason": "The criterion cited 'אַל־תִּירָא', which does not occur in 54:11-14; it was copied from another entry."
+  },
+  {
+   "op": "set",
+   "id": "Isa.54.15a",
+   "field": "divergence",
+   "value": "Isa.54.16 ketiv הן vs qere הִנֵּה.",
+   "reason": "The unpointed ketiv 'הן' stands at the head of 54:16 and was not recorded; the qere 'הִנֵּה' is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Isa.55.10a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "כִּי אִם־עָשָׂה אֶת־אֲשֶׁר חָפַצְתִּי",
+     "gloss": "except it does what I desired",
+     "class": "exceptive",
+     "who": "YHWH"
+    }
+   ],
+   "reason": "'כִּי אִם' after the negated 'לֹא־יָשׁוּב אֵלַי רֵיקָם' (55:11) introduces an exception, not a purpose."
+  },
+  {
+   "op": "set",
+   "id": "Isa.55.12a",
+   "field": "purposes",
+   "value": [],
+   "reason": "'וְהָיָה לַיהוָה לְשֵׁם לְאוֹת עוֹלָם' (55:13) is a weqatal predicate stating what the growth will be, not a purpose clause; no purpose marker stands in 55:12-13."
+  },
+  {
+   "op": "set",
+   "id": "Isa.55.12a",
+   "field": "divergence",
+   "value": "Isa.55.13 ketiv תחת vs qere וְתַחַת.",
+   "reason": "The divergence noted only that the second 'תחת' is unpointed; it is a ketiv whose qere 'וְתַחַת' is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Isa.56.6a",
+   "field": "form",
+   "value": {
+    "label": "divine oracle",
+    "criterion": "divine first-person promises ('וַהֲבִיאוֹתִים', 'אֲקַבֵּץ') with the formula 'נְאֻם אֲדֹנָי יְהוִה' (56:8)"
+   },
+   "reason": "The criterion 'opens with כֹּה אָמַר יְהוָה' does not describe 56:6-8, which contains no messenger formula."
+  },
+  {
+   "op": "set",
+   "id": "Isa.56.9a",
+   "field": "priority",
+   "value": null,
+   "reason": "'גָּדוֹל יֶתֶר מְאֹד' (56:12) is an intensified description in the drinkers' quoted boast, not a comparative or superlative setting one thing above another, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Isa.56.9a",
+   "field": "flag",
+   "value": null,
+   "reason": "The ketiv 'צפו' stands in the text of 56:10 and the qere 'צֹפָיו' is confirmed by the OSHB WLC; the remaining note on the quoted speaker is moved to the ambiguity field."
+  },
+  {
+   "op": "set",
+   "id": "Isa.56.9a",
+   "field": "ambiguity",
+   "value": "'אֵתָיוּ אֶקְחָה־יַיִן' (56:12) is quoted speech without a speech formula; the speakers are understood to be the shepherds of 56:11.",
+   "reason": "The note on the unmarked quotation stood in the flag, which now carries no uncertainty."
+  },
+  {
+   "op": "set",
+   "id": "Isa.57.7a",
+   "field": "claim",
+   "value": "YHWH accuses the feminine addressee of setting her bed on a high mountain to sacrifice, placing her memorial behind the door, uncovering herself away from him, widening her bed and cutting for herself from them (the object is unexpressed), loving their bed, going to the king with oil and sending envoys as far as Sheol, wearied yet never saying it was hopeless.",
+   "reason": "'וַתִּכְרָת־לָךְ מֵהֶם' (57:8) has no expressed object; the claim supplied 'covenant' and 'lovers' without disclosing the ellipsis."
+  },
+  {
+   "op": "set",
+   "id": "Isa.57.7a",
+   "field": "ambiguity",
+   "value": "'The king' (לַמֶּלֶךְ, Isa.57.9) is not identified; the consonants also permit a divine name (Molech). 'וַתִּכְרָת־לָךְ מֵהֶם' (Isa.57.8) lacks an object, and what was cut is not stated.",
+   "reason": "The ellipsis in 57:8 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Isa.57.14a",
+   "field": "form",
+   "value": {
+    "label": "oracle with messenger formula",
+    "criterion": "call to prepare the way (57:14) followed by 'כִּי כֹה אָמַר רָם וְנִשָּׂא' (57:15), naming the speaker by epithet, and divine first-person speech"
+   },
+   "reason": "The criterion quoted 'כֹּה אָמַר יְהוָה'; 57:15 has 'כֹה אָמַר רָם וְנִשָּׂא' without the divine name."
+  },
+  {
+   "op": "set",
+   "id": "Isa.59.15a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "וַיֵּרַע בְּעֵינָיו כִּי־אֵין מִשְׁפָּט",
+     "gloss": "and it was evil in his eyes that there was no justice",
+     "class": "content",
+     "who": "YHWH"
+    }
+   ],
+   "reason": "'כִּי־אֵין מִשְׁפָּט' (59:15) states what was evil in YHWH's eyes, as the entry's own gloss renders ('that there was'); it is a content clause, not a cause."
+  },
+  {
+   "op": "set",
+   "id": "Isa.59.18a",
+   "field": "form",
+   "value": {
+    "label": "prophetic announcement closing in divine speech",
+    "criterion": "third-person announcement of recompense (59:18-19) followed by 'נְאֻם יְהוָה' (59:20) and first-person covenant speech marked 'אָמַר יְהוָה' (59:21)"
+   },
+   "reason": "The criterion 'opens with כֹּה אָמַר יְהוָה' is false for 59:18-21, which has no messenger formula at its head."
+  },
+  {
+   "op": "nochange",
+   "id": "Isa.59.18a",
+   "finding": "speaker typed god for a range whose first two verses the entry itself assigns to the prophetic voice",
+   "reason": "The range joins two verses of prophetic announcement to two verses marked 'נְאֻם יְהוָה' and 'אָמַר יְהוָה'; one speaker type must stand for the entry, and its ambiguity field already states that 59:18-19 is the prophetic voice."
+  },
+  {
+   "op": "set",
+   "id": "Isa.60.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְהָיָה־לָךְ יְהוָה לְאוֹר עוֹלָם' (60:19) states a replacement of sun and moon, not a comparison; the note 'set above sun and moon' added a ranking the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Isa.60.19a",
+   "field": "form",
+   "value": {
+    "label": "promise to Zion",
+    "criterion": "second-person feminine address with negated 'לֹא ... עוֹד' clauses and 'כִּי יְהוָה יִהְיֶה־לָּךְ לְאוֹר עוֹלָם'"
+   },
+   "reason": "The criterion 'YHWH speaks in the first person' does not fit 60:19-20, which speaks of YHWH in the third person."
+  },
+  {
+   "op": "set",
+   "id": "Isa.61.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'תַּחַת בָּשְׁתְּכֶם מִשְׁנֶה' (61:7) states a double portion in place of shame, a replacement with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.62.8a",
+   "ref": "Deut.28.33",
+   "note": "shared root: 'יָגַעַתְּ' (Isa 62:8) / 'יְגִיעֲךָ' (Deut 28:33), foreigners consuming the produce of one's labour",
+   "reason": "The note quoted only the Deuteronomy form; the forms differ, so both are quoted and the link is marked as resting on a shared root."
+  },
+  {
+   "op": "set",
+   "id": "Isa.63.1a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": null,
+    "mediator": "Isaiah"
+   },
+   "reason": "Divine speech in Isaiah chs. 53-62 is typed with the mediator 'Isaiah', while this entry in chs. 63-66 had none; relayed divine speech takes the prophet as mediator under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.63.1a",
+   "field": "flag",
+   "value": {
+    "reason": "The report that ancient versions read 'צֹעֶה' (63:1) differently names no witness and is unverified."
+   },
+   "reason": "The divergence carries an unverified and unspecific claim about the versions, and no flag marked it."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.63.1a",
+   "ref": "Isa.34.6",
+   "note": "the place names 'מֵאֱדוֹם' and 'מִבָּצְרָה' (Isa 63:1) / 'בְּבָצְרָה' and 'אֱדוֹם' (Isa 34:6), both in a context of slaughter",
+   "reason": "The note quoted the bare names, which stand in neither verse in that form; the forms of each verse are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Isa.65.1a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Isaiah"
+   },
+   "reason": "Divine speech in Isaiah chs. 53-62 is typed with the mediator 'Isaiah', while this entry in chs. 63-66 had none; relayed divine speech takes the prophet as mediator under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.65.6a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Isaiah"
+   },
+   "reason": "Divine speech in Isaiah chs. 53-62 is typed with the mediator 'Isaiah', while this entry in chs. 63-66 had none; relayed divine speech takes the prophet as mediator under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.65.6a",
+   "field": "divergence",
+   "value": "Isa.65.7 ketiv על vs qere אֶל.",
+   "reason": "The unpointed ketiv 'על' in 'על־חֵיקָם' (65:7) was not recorded; the qere 'אֶל' is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Isa.65.20a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Isaiah"
+   },
+   "reason": "Divine speech in Isaiah chs. 53-62 is typed with the mediator 'Isaiah', while this entry in chs. 63-66 had none; relayed divine speech takes the prophet as mediator under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.66.5a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Isaiah"
+   },
+   "reason": "Divine speech in Isaiah chs. 53-62 is typed with the mediator 'Isaiah', while this entry in chs. 63-66 had none; relayed divine speech takes the prophet as mediator under the governing rule."
+  },
+  {
+   "op": "set",
+   "id": "Isa.66.15a",
+   "field": "divergence",
+   "value": "66:17 ketiv אחד (masc.) vs qere אַחַת ('after one in the midst').",
+   "reason": "The ketiv 'אחד' stands in the text and the qere 'אַחַת' is confirmed by the OSHB WLC, so the word 'Unverified' is removed."
+  },
+  {
+   "op": "renote",
+   "id": "Isa.58.8a",
+   "ref": "Isa.52.12",
+   "note": "shared root: 'יַאַסְפֶךָ' (Isa 58:8) / 'וּמְאַסִּפְכֶם' (Isa 52:12), YHWH or his glory as rear guard after a going before ('וְהָלַךְ לְפָנֶיךָ' / 'הֹלֵךְ לִפְנֵיכֶם')",
+   "reason": "The note cited the lemma 'אָסַף', which stands in neither verse; it now quotes both forms, marks the shared root, and adds the matching 'go before' phrase that makes the link verbal rather than thematic."
+  }
+ ],
+ "unitemised": []
+}

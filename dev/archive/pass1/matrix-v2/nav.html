@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holy Bible matrix: find a passage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e6e6e3);--mute:light-dark(#5d626b,#9da2aa);--rule:light-dark(#dcdde0,#2c3036);--acc:light-dark(#2b3a67,#9fb0e6);--soft:light-dark(#f3f4f7,#1b1e23)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif}
+main{max-width:900px;margin:0 auto;padding:16px max(3vw,12px) 60px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.bar button,.bar a{font:600 16px "Source Sans 3",sans-serif;color:var(--acc);background:none;border:1px solid var(--rule);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+h1{font-weight:600;font-size:24px;margin:6px 0 12px}
+h2{font:600 15px "Source Sans 3",sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin:20px 0 8px}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.grid.n{grid-template-columns:repeat(auto-fill,minmax(56px,1fr))}
+.grid button{font:600 16px "Source Sans 3",sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--rule);border-radius:8px;min-height:52px;padding:8px;cursor:pointer}
+.grid button:active,.vs button:active{background:var(--rule)}
+.vs{display:flex;flex-direction:column;gap:6px}
+.vs button{display:flex;gap:12px;align-items:baseline;text-align:left;font:17px/1.5 "Source Serif 4",Georgia,serif;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:8px;padding:12px;cursor:pointer;min-height:52px}
+.vs b{font:600 15px "Source Sans 3",sans-serif;color:var(--acc);min-width:26px}
+.note{color:var(--mute);font:15px "Source Sans 3",sans-serif}
+</style></head><body><main>
+<div class="bar"><a href="index.html">Back to the matrix</a><button type="button" id="up" hidden>Back</button></div>
+<h1 id="ttl">Find a passage</h1>
+<div id="v"><p class="note">Loading.</p></div>
+</main><script>
+const NM={"Gen": "Genesis", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers", "Deut": "Deuteronomy", "Josh": "Joshua", "Judg": "Judges", "Ruth": "Ruth", "1Sam": "1 Samuel", "2Sam": "2 Samuel", "1Kgs": "1 Kings", "2Kgs": "2 Kings", "1Chr": "1 Chronicles", "2Chr": "2 Chronicles", "Ezra": "Ezra", "Neh": "Nehemiah", "Esth": "Esther", "Job": "Job", "Ps": "Psalms", "Prov": "Proverbs", "Eccl": "Ecclesiastes", "Song": "Song of Songs", "Isa": "Isaiah", "Jer": "Jeremiah", "Lam": "Lamentations", "Ezek": "Ezekiel", "Dan": "Daniel", "Hos": "Hosea", "Joel": "Joel", "Amos": "Amos", "Obad": "Obadiah", "Jonah": "Jonah", "Mic": "Micah", "Nah": "Nahum", "Hab": "Habakkuk", "Zeph": "Zephaniah", "Hag": "Haggai", "Zech": "Zechariah", "Mal": "Malachi", "Matt": "Matthew", "Mark": "Mark", "Luke": "Luke", "John": "John", "Acts": "Acts", "Rom": "Romans", "1Cor": "1 Corinthians", "2Cor": "2 Corinthians", "Gal": "Galatians", "Eph": "Ephesians", "Phil": "Philippians", "Col": "Colossians", "1Thess": "1 Thessalonians", "2Thess": "2 Thessalonians", "1Tim": "1 Timothy", "2Tim": "2 Timothy", "Titus": "Titus", "Phlm": "Philemon", "Heb": "Hebrews", "Jas": "James", "1Pet": "1 Peter", "2Pet": "2 Peter", "1John": "1 John", "2John": "2 John", "3John": "3 John", "Jude": "Jude", "Rev": "Revelation", "Tob": "Tobit", "Jdt": "Judith", "EsthGk": "Esther (Greek)", "Wis": "Wisdom", "Sir": "Sirach", "Bar": "Baruch", "EpJer": "Letter of Jeremiah", "PrAzar": "Prayer of Azariah", "Sus": "Susanna", "Bel": "Bel and the Dragon", "1Macc": "1 Maccabees", "2Macc": "2 Maccabees", "1Esd": "1 Esdras", "PrMan": "Prayer of Manasseh", "Ps151": "Psalm 151", "3Macc": "3 Maccabees", "4Macc": "4 Maccabees", "2Esd": "2 Esdras", "1En": "1 Enoch", "Jub": "Jubilees"};
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const hid=id=>'e-'+id.replace(/\./g,'-');let IX,MAP,TX={};
+function books(){$('ttl').textContent='Find a passage';$('up').hidden=true;
+ $('v').innerHTML=IX.corpora.map(k=>`<h2>${esc(k.name)}</h2><div class="grid">${k.books.map(b=>`<button type="button" data-h="b/${b}">${esc(NM[b]||b)}</button>`).join('')}</div>`).join('')}
+function chapters(b){$('ttl').textContent=NM[b]||b;$('up').hidden=false;$('up').dataset.h='';
+ $('v').innerHTML=`<h2>Chapter</h2><div class="grid n">${Object.keys(MAP[b]).sort((x,y)=>x-y).map(c=>`<button type="button" data-h="c/${b}/${c}">${c}</button>`).join('')}</div>`}
+async function verses(b,c){$('ttl').textContent=(NM[b]||b)+' '+c;$('up').hidden=false;$('up').dataset.h='b/'+b;
+ const vs=MAP[b][c]||[];$('v').innerHTML='<p class="note">Loading.</p>';
+ try{TX[b]=TX[b]||await fetch('data/text/'+b+'.json').then(r=>r.json())}catch(_){TX[b]={}}
+ const t=TX[b];$('v').innerHTML=`<p class="note">Select a verse to open its passage in the matrix. Verse numbers follow the original-language text.</p><div class="vs">${vs.map(([v,id])=>{const x=t[c+'.'+v]||[];const en=x[1]||x[0]||'';return `<button type="button" data-p="${esc(id)}"><b>${v}</b><span>${esc(en)}</span></button>`}).join('')}</div>`}
+function route(){const h=decodeURIComponent(location.hash.slice(1)).split('/');
+ if(h[0]==='c'&&MAP[h[1]]&&MAP[h[1]][h[2]])verses(h[1],h[2]);else if(h[0]==='b'&&MAP[h[1]])chapters(h[1]);else books();scrollTo(0,0)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-h]');if(a){location.hash=a.dataset.h;return}
+ const p=e.target.closest('[data-p]');if(p){const t=hid(p.dataset.p);try{sessionStorage.setItem('matrixTarget',t)}catch(_){}try{localStorage.setItem('matrixTarget',t)}catch(_){}location.href='index.html#'+t}});
+addEventListener('hashchange',route);
+(async()=>{try{[IX,MAP]=await Promise.all([fetch('data/index.json').then(r=>r.json()),fetch('data/navmap.json').then(r=>r.json())]);route()}catch(err){$('v').innerHTML='<p class="note">The data could not be loaded: '+esc(err.message)+'</p>'}})();
+</script></body></html>

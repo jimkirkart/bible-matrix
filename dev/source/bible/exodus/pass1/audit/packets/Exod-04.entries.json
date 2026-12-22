@@ -1,0 +1,4810 @@
+[
+{
+"id": "Exod.19.16a",
+"ref": "Exod.19.16",
+"end": "Exod.19.17",
+"heb": "וַיְהִי קֹלֹת וּבְרָקִים וְעָנָן כָּבֵד עַל־הָהָר וְקֹל שֹׁפָר חָזָק מְאֹד וַיֶּחֱרַד כָּל־הָעָם",
+"gloss": "And there were voices and lightnings and a heavy cloud upon the mountain, and a sound of a shofar very strong, and all the people trembled",
+"claim": "The narrator states that on the morning of the third day there were thunders, lightnings, a heavy cloud and a very loud shofar on the mountain; the people in the camp trembled, and Moses brought them out to meet God at the foot of the mountain.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "foot of Mount Sinai, third day",
+"links": [
+{
+"ref": "Exod.19.11",
+"type": "fulfillment",
+"note": "בַּיּוֹם הַשְּׁלִישִׁי",
+"to": [
+"Exod.19.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "thunder"
+},
+{
+"lemma": "בָּרָק",
+"gloss": "lightning"
+},
+{
+"lemma": "שׁוֹפָר",
+"gloss": "shofar"
+},
+{
+"lemma": "חָרַד",
+"gloss": "tremble"
+}
+]
+},
+{
+"id": "Exod.19.18a",
+"ref": "Exod.19.18",
+"end": "Exod.19.19",
+"heb": "וְהַר סִינַי עָשַׁן כֻּלּוֹ מִפְּנֵי אֲשֶׁר יָרַד עָלָיו יְהוָה בָּאֵשׁ … מֹשֶׁה יְדַבֵּר וְהָאֱלֹהִים יַעֲנֶנּוּ בְקוֹל",
+"gloss": "And Mount Sinai smoked, all of it, because YHWH had come down upon it in fire … Moses would speak and God would answer him with a voice",
+"claim": "The narrator states that the whole of Mount Sinai smoked like a kiln because YHWH descended on it in fire, that the mountain trembled greatly, and that as the shofar grew louder Moses spoke and God answered him with a voice.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Mount Sinai, third day",
+"flag": {
+"reason": "'בְקוֹל' may mean 'with a voice' (speech) or 'with thunder'; 'וַיֶּחֱרַד כָּל־הָהָר' (the mountain trembled) stands where 19:16 has the people trembling; no version checked."
+},
+"keyTerms": [
+{
+"lemma": "עָשַׁן",
+"gloss": "smoke"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Exod.19.20a",
+"ref": "Exod.19.20",
+"end": "Exod.19.22",
+"heb": "וַיֵּרֶד יְהוָה עַל־הַר סִינַי … רֵד הָעֵד בָּעָם פֶּן־יֶהֶרְסוּ אֶל־יְהוָה לִרְאוֹת וְנָפַל מִמֶּנּוּ רָב … פֶּן־יִפְרֹץ בָּהֶם יְהוָה",
+"gloss": "And YHWH came down upon Mount Sinai … Go down, warn the people lest they break through to YHWH to see, and many of them fall … lest YHWH break out against them",
+"claim": "The narrator states that YHWH descended to the top of Mount Sinai and called Moses up; YHWH tells Moses to warn the people not to break through to see, lest many die, and that the priests who approach YHWH must sanctify themselves lest YHWH break out against them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "summit of Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יֶהֶרְסוּ … פֶּן־יִפְרֹץ בָּהֶם יְהוָה",
+"gloss": "lest they break through … lest YHWH break out against them",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "'הַכֹּהֲנִים' are mentioned though no priestly appointment has yet been narrated; their identity is not specified in the text."
+},
+"keyTerms": [
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "עוּד",
+"gloss": "warn"
+},
+{
+"lemma": "הָרַס",
+"gloss": "break through"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+}
+]
+},
+{
+"id": "Exod.19.23a",
+"ref": "Exod.19.23",
+"end": "Exod.19.25",
+"heb": "לֹא־יוּכַל הָעָם לַעֲלֹת אֶל־הַר סִינָי כִּי־אַתָּה הַעֵדֹתָה בָּנוּ לֵאמֹר הַגְבֵּל אֶת־הָהָר וְקִדַּשְׁתּוֹ",
+"gloss": "The people cannot go up to Mount Sinai, for you yourself warned us, saying: Set bounds around the mountain and sanctify it",
+"claim": "Moses tells YHWH that the people cannot go up because YHWH already warned them to bound the mountain; YHWH replies that Moses should go down and come up with Aaron, while priests and people must not break through; Moses goes down and speaks to them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Exod.19.12",
+"type": "back_reference",
+"note": "וְהִגְבַּלְתָּ … / הַגְבֵּל אֶת־הָהָר",
+"to": [
+"Exod.19.10a"
+]
+}
+],
+"flag": {
+"reason": "19:25 'וַיֹּאמֶר אֲלֵהֶם' has no stated object of speech; what Moses said is not reported before 20:1."
+},
+"keyTerms": [
+{
+"lemma": "גָּבַל",
+"gloss": "set bounds"
+},
+{
+"lemma": "עוּד",
+"gloss": "warn"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+}
+]
+},
+{
+"id": "Exod.20.1a",
+"ref": "Exod.20.1",
+"end": "Exod.20.1",
+"heb": "וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה לֵאמֹר",
+"gloss": "And God spoke all these words, saying",
+"claim": "The narrator states that God (Elohim) spoke all the following words.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "narrative heading",
+"criterion": "wayyiqtol of speech + 'all these words' introducing direct speech"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.22",
+"type": "back_reference",
+"note": "אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה",
+"to": [
+"Deut.5.22a"
+]
+},
+{
+"ref": "Exod.34.28",
+"type": "callback",
+"note": "עֲשֶׂרֶת הַדְּבָרִים: the 'words' named as a set",
+"to": [
+"Exod.34.28a"
+]
+}
+],
+"flag": {
+"reason": "The addressee of 20:1-17 is not stated in 20:1; 19:25 leaves Moses with the people below while 20:19 implies the people heard God."
+},
+"keyTerms": [
+{
+"lemma": "דָּבַר",
+"gloss": "speak"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+}
+]
+},
+{
+"id": "Exod.20.2a",
+"ref": "Exod.20.2",
+"end": "Exod.20.2",
+"heb": "אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים",
+"gloss": "I am YHWH your God, who brought you out from the land of Egypt, from the house of slaves",
+"claim": "God identifies Himself as YHWH, the addressee's God, who brought the addressee out of Egypt, the house of slaves.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "self-identification formula",
+"criterion": "ʾanokhi + divine name + relative clause with first-person qatal"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.6",
+"type": "repetition",
+"note": "verbatim: אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים",
+"to": [
+"Deut.5.6a"
+]
+},
+{
+"ref": "Exod.29.46",
+"type": "formula",
+"note": "אֲנִי יְהוָה אֱלֹהֵיהֶם אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרַיִם",
+"to": [
+"Exod.29.43a"
+]
+},
+{
+"ref": "Exod.13.3",
+"type": "repetition",
+"note": "מִמִּצְרַיִם מִבֵּית עֲבָדִים",
+"to": [
+"Exod.13.3a"
+]
+}
+],
+"metaCandidate": "Egyptian evidence for Asiatic/Semitic forced labour in the New Kingdom; treaty preambles naming the suzerain (Hittite treaties)",
+"flag": {
+"reason": "Whether 'אָנֹכִי יְהוָה אֱלֹהֶיךָ' is 'I am YHWH your God' or 'I, YHWH, am your God' is syntactically ambiguous."
+},
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties open with the suzerain's self-identification and historical prologue ('Thus says ... the Great King'), corroborating the form of a self-introduction followed by past benefits; that is the extent of it. The dating significance of the form is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+},
+{
+"lemma": "בֵּית עֲבָדִים",
+"gloss": "house of slaves"
+}
+]
+},
+{
+"id": "Exod.20.3a",
+"ref": "Exod.20.3",
+"end": "Exod.20.3",
+"heb": "לֹא יִהְיֶה־לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָיַ",
+"gloss": "There shall not be to you other gods before my face",
+"claim": "God commands that the addressee shall have no other gods 'before/beside' Him.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.7",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.7a"
+]
+}
+],
+"flag": {
+"reason": "'עַל־פָּנָיַ' may mean 'in my presence', 'besides me', or 'in preference to me'; the sense is undecided."
+},
+"keyTerms": [
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+},
+{
+"lemma": "אַחֵר",
+"gloss": "other"
+}
+]
+},
+{
+"id": "Exod.20.4a",
+"ref": "Exod.20.4",
+"end": "Exod.20.4",
+"heb": "לֹא תַעֲשֶׂה־לְךָ פֶסֶל וְכָל־תְּמוּנָה אֲשֶׁר בַּשָּׁמַיִם מִמַּעַל וַאֲשֶׁר בָּאָרֶץ מִתָּחַת וַאֲשֶׁר בַּמַּיִם מִתַּחַת לָאָרֶץ",
+"gloss": "You shall not make for yourself a carved image or any likeness of what is in the heavens above or on the earth beneath or in the waters beneath the earth",
+"claim": "God prohibits making a carved image or any likeness of anything in the heavens, on the earth or in the waters under the earth.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.8",
+"type": "repetition",
+"note": "near-verbatim",
+"to": [
+"Deut.5.7a"
+]
+},
+{
+"ref": "Deut.4.16",
+"type": "callback",
+"note": "פֶּסֶל תְּמוּנַת כָּל־סָמֶל",
+"to": [
+"Deut.4.15a"
+]
+}
+],
+"metaCandidate": "Cult images and their absence in Iron Age Israelite sanctuaries (aniconism debate; Arad, Kuntillet Ajrud)",
+"meta": [
+{
+"key": "kuntillet_ajrud",
+"relation": "complicates",
+"note": "Pithos A from Kuntillet 'Ajrud bears figurative drawings (Bes-like figures, cow and calf) alongside blessings by 'YHWH and his asherah', which complicates any assumption that Yahwistic practice was uniformly aniconic in the 8th century. Whether the drawings relate to the inscriptions is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Kuntillet 'Ajrud and Khirbet el-Qom inscriptions",
+"tier": 2
+},
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad sanctuary contained standing stones and incense altars but no anthropomorphic cult statue, which Mettinger and others cite as evidence of aniconic worship in Judah. The number and meaning of the stelae, and the stratigraphy, are debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּסֶל",
+"gloss": "carved image"
+},
+{
+"lemma": "תְּמוּנָה",
+"gloss": "likeness"
+}
+]
+},
+{
+"id": "Exod.20.5a",
+"ref": "Exod.20.5",
+"end": "Exod.20.6",
+"heb": "לֹא־תִשְׁתַּחֲוֶה לָהֶם … כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא פֹּקֵד עֲוֺן אָבֹת עַל־בָּנִים עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים לְשֹׂנְאָי וְעֹשֶׂה חֶסֶד לַאֲלָפִים לְאֹהֲבַי",
+"gloss": "You shall not bow down to them … for I, YHWH your God, am a jealous God, visiting the iniquity of fathers upon sons, upon the third and the fourth, of those who hate me, and doing steadfast love to thousands, to those who love me",
+"claim": "God prohibits bowing to or serving images, giving as reason that He, YHWH, is a jealous God who visits fathers' iniquity on the third and fourth generation of those who hate Him and shows steadfast love to thousands of those who love Him and keep His commandments.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "apodictic law with motive clause",
+"criterion": "loʾ + yiqtol prohibition followed by ki + divine self-description"
+},
+"setting": "Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא",
+"gloss": "for I YHWH your God am a jealous God",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"priority": {
+"heb": "עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים … לַאֲלָפִים",
+"note": "The text sets visitation of iniquity to the third and fourth against steadfast love to thousands.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.5.9",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.7a"
+]
+},
+{
+"ref": "Exod.34.7",
+"type": "formula",
+"note": "פֹּקֵד עֲוֺן אָבוֹת עַל־בָּנִים … עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים",
+"to": [
+"Exod.34.6a"
+]
+},
+{
+"ref": "Exod.34.14",
+"type": "formula",
+"note": "אֵל קַנָּא",
+"to": [
+"Exod.34.14a"
+]
+}
+],
+"flag": {
+"reason": "'לַאֲלָפִים' may mean 'to thousands (of persons)' or 'to the thousandth (generation)'; 'לְשֹׂנְאָי' may qualify the fathers or the descendants."
+},
+"keyTerms": [
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+},
+{
+"lemma": "קַנָּא",
+"gloss": "jealous"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+}
+]
+},
+{
+"id": "Exod.20.7a",
+"ref": "Exod.20.7",
+"end": "Exod.20.7",
+"heb": "לֹא תִשָּׂא אֶת־שֵׁם־יְהוָה אֱלֹהֶיךָ לַשָּׁוְא כִּי לֹא יְנַקֶּה יְהוָה אֵת אֲשֶׁר־יִשָּׂא אֶת־שְׁמוֹ לַשָּׁוְא",
+"gloss": "You shall not lift up the name of YHWH your God to emptiness, for YHWH will not hold guiltless whoever lifts up his name to emptiness",
+"claim": "God prohibits lifting YHWH's name for emptiness, stating that YHWH will not acquit whoever does so.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic law with motive clause",
+"criterion": "loʾ + yiqtol with ki clause"
+},
+"setting": "Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא יְנַקֶּה יְהוָה",
+"gloss": "for YHWH will not hold guiltless",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.5.11",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.11a"
+]
+}
+],
+"flag": {
+"reason": "'לַשָּׁוְא' (for emptiness/falsehood) and 'נשׂא שֵׁם' (lift up the name: oath? invocation?) leave the precise act unspecified."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "שָׁוְא",
+"gloss": "emptiness"
+},
+{
+"lemma": "נָקָה",
+"gloss": "acquit"
+}
+]
+},
+{
+"id": "Exod.20.8a",
+"ref": "Exod.20.8",
+"end": "Exod.20.10",
+"heb": "זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ שֵׁשֶׁת יָמִים תַּעֲבֹד … וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַיהוָה אֱלֹהֶיךָ לֹא־תַעֲשֶׂה כָל־מְלָאכָה",
+"gloss": "Remember the sabbath day to keep it holy; six days you shall labour … and the seventh day is a sabbath to YHWH your God; you shall not do any work",
+"claim": "God commands remembering the sabbath to keep it holy: six days of labour, and on the seventh, a sabbath to YHWH, no work by the addressee, children, slaves, livestock or the sojourner within the gates.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "infinitive absolute command zakhor + loʾ + yiqtol prohibition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.12",
+"type": "repetition",
+"note": "with variation: שָׁמוֹר instead of זָכוֹר",
+"to": [
+"Deut.5.12a"
+]
+},
+{
+"ref": "Exod.16.23",
+"type": "callback",
+"note": "שַׁבָּת … לַיהוָה",
+"to": [
+"Exod.16.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "קָדַשׁ",
+"gloss": "keep holy"
+},
+{
+"lemma": "מְלָאכָה",
+"gloss": "work"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.20.8a -> Deut.5.12: זָכוֹר"
+]
+},
+{
+"id": "Exod.20.11a",
+"ref": "Exod.20.11",
+"end": "Exod.20.11",
+"heb": "כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ … וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ",
+"gloss": "For in six days YHWH made the heavens and the earth, the sea and all that is in them, and he rested on the seventh day; therefore YHWH blessed the sabbath day and made it holy",
+"claim": "God grounds the sabbath command in the claim that YHWH made heavens, earth, sea and all in them in six days and rested on the seventh, and that for this reason YHWH blessed and sanctified the sabbath day.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"god_nature",
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "motive clause",
+"criterion": "ki + qatal/wayyiqtol followed by ʿal-ken"
+},
+"setting": "Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת",
+"gloss": "therefore YHWH blessed the sabbath day",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.2.3",
+"type": "repetition",
+"note": "וַיְבָרֶךְ … אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ",
+"to": [
+"Gen.2.1a"
+]
+},
+{
+"ref": "Exod.31.17",
+"type": "repetition",
+"note": "כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ",
+"to": [
+"Exod.31.15a"
+]
+},
+{
+"ref": "Deut.5.15",
+"type": "callback",
+"note": "the parallel command gives a different motive (וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ)",
+"to": [
+"Deut.5.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "make"
+}
+]
+},
+{
+"id": "Exod.20.12a",
+"ref": "Exod.20.12",
+"end": "Exod.20.12",
+"heb": "כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ לְמַעַן יַאֲרִכוּן יָמֶיךָ עַל הָאֲדָמָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ",
+"gloss": "Honour your father and your mother, so that your days may be long upon the ground which YHWH your God is giving to you",
+"claim": "God commands honouring father and mother so that the addressee's days may be long on the land YHWH gives.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law with purpose clause",
+"criterion": "piel imperative + lemaʿan + yiqtol"
+},
+"setting": "Mount Sinai",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יַאֲרִכוּן יָמֶיךָ",
+"gloss": "so that your days may be long",
+"class": "purpose",
+"who": "the addressee (outcome on the land YHWH gives)"
+}
+],
+"links": [
+{
+"ref": "Deut.5.16",
+"type": "repetition",
+"note": "near-verbatim with additions: כַּאֲשֶׁר צִוְּךָ … וּלְמַעַן יִיטַב לָךְ",
+"to": [
+"Deut.5.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבֵד",
+"gloss": "honor"
+},
+{
+"lemma": "אָב",
+"gloss": "father"
+},
+{
+"lemma": "אֵם",
+"gloss": "mother"
+}
+]
+},
+{
+"id": "Exod.20.13a",
+"ref": "Exod.20.13",
+"end": "Exod.20.13",
+"heb": "לֹא תִּרְצָח",
+"gloss": "You shall not murder",
+"claim": "God prohibits murder (ratsaḥ).",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.17",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.17a"
+]
+}
+],
+"flag": {
+"reason": "'רצח' denotes some form of killing; its exact range is not defined here."
+},
+"keyTerms": [
+{
+"lemma": "רָצַח",
+"gloss": "murder"
+}
+]
+},
+{
+"id": "Exod.20.14a",
+"ref": "Exod.20.14",
+"end": "Exod.20.14",
+"heb": "לֹא תִּנְאָף",
+"gloss": "You shall not commit adultery",
+"claim": "God prohibits adultery.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.18",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.17a"
+]
+}
+],
+"divergence": "LXX order of the murder/adultery/theft prohibitions differs (unverified).",
+"keyTerms": [
+{
+"lemma": "נָאַף",
+"gloss": "commit adultery"
+}
+]
+},
+{
+"id": "Exod.20.15a",
+"ref": "Exod.20.15",
+"end": "Exod.20.15",
+"heb": "לֹא תִּגְנֹב",
+"gloss": "You shall not steal",
+"claim": "God prohibits stealing.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.19",
+"type": "repetition",
+"note": "verbatim",
+"to": [
+"Deut.5.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+}
+]
+},
+{
+"id": "Exod.20.16a",
+"ref": "Exod.20.16",
+"end": "Exod.20.16",
+"heb": "לֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר",
+"gloss": "You shall not answer against your neighbour as a witness of falsehood",
+"claim": "God prohibits testifying falsely against a neighbour.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.20",
+"type": "repetition",
+"note": "with variation: עֵד שָׁוְא",
+"to": [
+"Deut.5.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "שֶׁקֶר",
+"gloss": "falsehood"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "neighbor"
+}
+]
+},
+{
+"id": "Exod.20.17a",
+"ref": "Exod.20.17",
+"end": "Exod.20.17",
+"heb": "לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת רֵעֶךָ … וְכֹל אֲשֶׁר לְרֵעֶךָ",
+"gloss": "You shall not covet your neighbour's house; you shall not covet your neighbour's wife … or anything that belongs to your neighbour",
+"claim": "God prohibits coveting the neighbour's house, wife, slaves, ox, donkey or anything belonging to the neighbour.",
+"speaker": {
+"type": "god",
+"name": "Elohim",
+"mediator": null
+},
+"addressee": "Israel (second person singular)",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.21",
+"type": "repetition",
+"note": "with variation: wife listed first and תִתְאַוֶּה for the house",
+"to": [
+"Deut.5.21a"
+]
+}
+],
+"divergence": "SP adds after 20:17 a command to set up stones and an altar on Mount Gerizim (unverified).",
+"keyTerms": [
+{
+"lemma": "חָמַד",
+"gloss": "covet"
+},
+{
+"lemma": "רֵעַ",
+"gloss": "neighbor"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+}
+]
+},
+{
+"id": "Exod.20.18a",
+"ref": "Exod.20.18",
+"end": "Exod.20.19",
+"heb": "וְכָל־הָעָם רֹאִים אֶת־הַקּוֹלֹת וְאֶת־הַלַּפִּידִם … דַּבֵּר־אַתָּה עִמָּנוּ וְנִשְׁמָעָה וְאַל־יְדַבֵּר עִמָּנוּ אֱלֹהִים פֶּן־נָמוּת",
+"gloss": "And all the people were seeing the voices and the torches … Speak you with us and we will listen, and let not God speak with us, lest we die",
+"claim": "The narrator states that the people saw the thunders, flashes, shofar and smoking mountain, trembled and stood far off; the people ask Moses to speak to them instead of God, lest they die.",
+"speaker": {
+"type": "human",
+"name": "the people of Israel",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "participle + wayyiqtol chain, then imperative/jussive request with pen"
+},
+"setting": "foot of Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.25",
+"type": "repetition",
+"note": "וְעַתָּה לָמָּה נָמוּת",
+"to": [
+"Deut.5.23a"
+]
+},
+{
+"ref": "Deut.18.16",
+"type": "back_reference",
+"note": "the people's request at Horeb not to hear YHWH's voice",
+"to": [
+"Deut.18.16a"
+]
+}
+],
+"flag": {
+"reason": "'רֹאִים אֶת־הַקּוֹלֹת' (seeing the voices) pairs a visual verb with sound; 'וַיַּרְא הָעָם' may also be vocalised 'and the people feared' (ירא)."
+},
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "thunder"
+},
+{
+"lemma": "לַפִּיד",
+"gloss": "flash"
+},
+{
+"lemma": "נוּעַ",
+"gloss": "tremble"
+}
+]
+},
+{
+"id": "Exod.20.20a",
+"ref": "Exod.20.20",
+"end": "Exod.20.20",
+"heb": "אַל־תִּירָאוּ כִּי לְבַעֲבוּר נַסּוֹת אֶתְכֶם בָּא הָאֱלֹהִים",
+"gloss": "Do not fear, for in order to test you God has come",
+"claim": "Moses tells the people not to fear, stating that God came in order to test them.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "foot of Mount Sinai",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "לְבַעֲבוּר נַסּוֹת אֶתְכֶם",
+"gloss": "in order to test you",
+"class": "purpose",
+"who": "God (as stated by Moses)"
+}
+],
+"links": [
+{
+"ref": "Deut.8.2",
+"type": "callback",
+"note": "לְנַסֹּתְךָ: testing as the stated reason for divine action",
+"to": [
+"Deut.8.2a"
+]
+}
+],
+"flag": {
+"reason": "'אַל־תִּירָאוּ' and 'יִרְאָתוֹ' in the same verse: fear is both forbidden and stated as God's aim; the distinction is the text's own."
+},
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+}
+]
+},
+{
+"id": "Exod.20.20b",
+"ref": "Exod.20.20",
+"end": "Exod.20.20",
+"heb": "וּבַעֲבוּר תִּהְיֶה יִרְאָתוֹ עַל־פְּנֵיכֶם",
+"gloss": "and so that the fear of him may be upon your faces",
+"claim": "Moses states that God came so that the fear of Him would be before the people's faces.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "foot of Mount Sinai",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "וּבַעֲבוּר תִּהְיֶה יִרְאָתוֹ עַל־פְּנֵיכֶם",
+"gloss": "and so that his fear may be upon your faces",
+"class": "purpose",
+"who": "God (as stated by Moses)"
+}
+],
+"keyTerms": [
+{
+"lemma": "יִרְאָה",
+"gloss": "fear"
+}
+]
+},
+{
+"id": "Exod.20.20c",
+"ref": "Exod.20.20",
+"end": "Exod.20.20",
+"heb": "לְבִלְתִּי תֶחֱטָאוּ",
+"gloss": "so that you do not sin",
+"claim": "Moses states that the fear of God is to be on the people so that they will not sin.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "foot of Mount Sinai",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי תֶחֱטָאוּ",
+"gloss": "so as not to sin",
+"class": "negative_purpose",
+"who": "God (as stated by Moses), for the people"
+}
+],
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "Exod.20.21a",
+"ref": "Exod.20.21",
+"end": "Exod.20.21",
+"heb": "וַיַּעֲמֹד הָעָם מֵרָחֹק וּמֹשֶׁה נִגַּשׁ אֶל־הָעֲרָפֶל אֲשֶׁר־שָׁם הָאֱלֹהִים",
+"gloss": "And the people stood far off, and Moses drew near to the thick darkness where God was",
+"claim": "The narrator states that the people stood at a distance while Moses approached the thick darkness where God was.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "foot of Mount Sinai",
+"links": [
+{
+"ref": "Deut.5.22",
+"type": "repetition",
+"note": "הֶעָנָן וְהָעֲרָפֶל",
+"to": [
+"Deut.5.22a"
+]
+}
+],
+"divergence": "SP expands at 20:19-21 with material paralleling Deut 5:24-31 and 18:18-22 (unverified).",
+"keyTerms": [
+{
+"lemma": "עֲרָפֶל",
+"gloss": "thick darkness"
+},
+{
+"lemma": "נָגַשׁ",
+"gloss": "draw near"
+}
+]
+},
+{
+"id": "Exod.20.22a",
+"ref": "Exod.20.22",
+"end": "Exod.20.23",
+"heb": "אַתֶּם רְאִיתֶם כִּי מִן־הַשָּׁמַיִם דִּבַּרְתִּי עִמָּכֶם לֹא תַעֲשׂוּן אִתִּי אֱלֹהֵי כֶסֶף וֵאלֹהֵי זָהָב",
+"gloss": "You yourselves have seen that from the heavens I spoke with you; you shall not make with me gods of silver, and gods of gold you shall not make for yourselves",
+"claim": "YHWH tells Moses to tell Israel that they saw Him speak with them from heaven, and that they must not make gods of silver or gold alongside Him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, to relay to the sons of Israel",
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "apodictic law with retrospect",
+"criterion": "koh toʾmar + qatal retrospect + loʾ + yiqtol"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.4.36",
+"type": "repetition",
+"note": "מִן־הַשָּׁמַיִם הִשְׁמִיעֲךָ אֶת־קֹלוֹ",
+"to": [
+"Deut.4.35a"
+]
+},
+{
+"ref": "Exod.19.4",
+"type": "formula",
+"note": "אַתֶּם רְאִיתֶם",
+"to": [
+"Exod.19.3a"
+]
+}
+],
+"flag": {
+"reason": "20:22 says YHWH spoke 'from the heavens' while 19:18-20 has YHWH descend on the mountain; recorded as stated. 'אִתִּי' in 20:23 (with me / beside me) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שָׁמַיִם",
+"gloss": "heaven"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "זָהָב",
+"gloss": "gold"
+}
+]
+},
+{
+"id": "Exod.20.24a",
+"ref": "Exod.20.24",
+"end": "Exod.20.24",
+"heb": "מִזְבַּח אֲדָמָה תַּעֲשֶׂה־לִּי … בְּכָל־הַמָּקוֹם אֲשֶׁר אַזְכִּיר אֶת־שְׁמִי אָבוֹא אֵלֶיךָ וּבֵרַכְתִּיךָ",
+"gloss": "An altar of earth you shall make for me … in every place where I cause my name to be remembered I will come to you and bless you",
+"claim": "YHWH commands an altar of earth for burnt and peace offerings and promises that in every place where He causes His name to be remembered He will come and bless the addressee.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (via Moses)",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "altar law with promise",
+"criterion": "yiqtol command followed by first-person divine promise"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"divergence": "SP reads 'in the place where I have caused my name to be remembered' (perfect) (unverified).",
+"metaCandidate": "Earthen and unhewn-stone altars in Iron Age Israel (Arad, Mount Ebal structure, Tel Beersheba)",
+"flag": {
+"reason": "'בְּכָל־הַמָּקוֹם' (every place / the whole place) is ambiguous between plural sites and a single site."
+},
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad sanctuary's courtyard altar of earth and unhewn stones corroborates a local Judahite altar of earth and field stones outside Jerusalem. Its date (8th century in Herzog's revision) and its later decommissioning are debated.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+},
+{
+"key": "tel_beersheba",
+"relation": "corroborates",
+"note": "The horned altar reconstructed from Tel Beersheba attests a sacrificial altar in a provincial Judahite town, corroborating multiple altar sites. It was built of dressed ashlar rather than earth.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+},
+{
+"key": "mount_ebal",
+"relation": "corroborates",
+"note": "If Zertal's interpretation is accepted, the Iron I structure on Mount Ebal is an altar of unhewn stones with burnt animal bones, which would corroborate such an altar; others interpret it as a farmhouse or watchtower. The identification remains contested.",
+"basis": "inference",
+"uncertain": true,
+"name": "Mount Ebal site (Zertal)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "שְׁלָמִים",
+"gloss": "peace offering"
+},
+{
+"lemma": "זָכַר",
+"gloss": "cause to remember"
+}
+]
+},
+{
+"id": "Exod.20.25a",
+"ref": "Exod.20.25",
+"end": "Exod.20.26",
+"heb": "לֹא־תִבְנֶה אֶתְהֶן גָּזִית כִּי חַרְבְּךָ הֵנַפְתָּ עָלֶיהָ וַתְּחַלְלֶהָ … אֲשֶׁר לֹא־תִגָּלֶה עֶרְוָתְךָ עָלָיו",
+"gloss": "You shall not build them of hewn stone, for your sword you have wielded upon it and you have profaned it … so that your nakedness is not exposed upon it",
+"claim": "YHWH prohibits building a stone altar of hewn stones, stating that wielding a tool on it profanes it, and prohibits steps to His altar so that nakedness is not exposed on it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel (via Moses)",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic altar law with motive clauses",
+"criterion": "ʾim protasis + loʾ + yiqtol with ki and ʾasher-loʾ clauses"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "אֲשֶׁר לֹא־תִגָּלֶה עֶרְוָתְךָ עָלָיו",
+"gloss": "so that your nakedness is not exposed on it",
+"class": "negative_purpose",
+"who": "YHWH (as lawgiver)"
+}
+],
+"links": [
+{
+"ref": "Deut.27.5",
+"type": "repetition",
+"note": "לֹא־תָנִיף עֲלֵיהֶם בַּרְזֶל",
+"to": [
+"Deut.27.4a"
+]
+},
+{
+"ref": "Josh.8.31",
+"type": "fulfillment",
+"note": "אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל",
+"to": [
+"Josh.8.30a"
+]
+}
+],
+"metaCandidate": "Unhewn altars and altar steps/ramps in Levantine archaeology (Arad; Tel Beersheba horned altar of hewn stones)",
+"meta": [
+{
+"key": "tel_arad",
+"relation": "corroborates",
+"note": "The Arad altar was built of earth and unhewn field stones, corroborating the practice the law requires. Arad has no attested steps.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+},
+{
+"key": "tel_beersheba",
+"relation": "complicates",
+"note": "The Beersheba horned altar was built of dressed ashlar blocks (one bearing an incised serpent), conflicting with the prohibition of hewn stones. Its dismantling and reuse in a later wall is often linked to Hezekiah's reform, an inference.",
+"basis": "direct",
+"uncertain": false,
+"name": "Tel Beersheba (Tel Be'er Sheva)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּזִית",
+"gloss": "hewn stone"
+},
+{
+"lemma": "חָלַל",
+"gloss": "profane"
+},
+{
+"lemma": "מַעֲלָה",
+"gloss": "step"
+},
+{
+"lemma": "עֶרְוָה",
+"gloss": "nakedness"
+}
+]
+},
+{
+"id": "Exod.21.1a",
+"ref": "Exod.21.1",
+"end": "Exod.21.1",
+"heb": "וְאֵלֶּה הַמִּשְׁפָּטִים אֲשֶׁר תָּשִׂים לִפְנֵיהֶם",
+"gloss": "And these are the judgments which you shall set before them",
+"claim": "YHWH tells Moses that what follows are the judgments (mishpatim) he is to set before Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "heading",
+"criterion": "demonstrative ʾelleh + noun + relative clause introducing a collection"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.24.3",
+"type": "back_reference",
+"note": "וְאֵת כָּל־הַמִּשְׁפָּטִים",
+"to": [
+"Exod.24.3a"
+]
+}
+],
+"metaCandidate": "Law collections with headings and prologues (Laws of Hammurabi, Laws of Lipit-Ishtar)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH's prologue and epilogue present the laws as 'just judgments' (dinat misarim) given under divine sanction, corroborating the form of a casuistic law collection under divine-royal authority; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_lipit_ishtar",
+"relation": "corroborates",
+"note": "LL's prologue-laws-epilogue structure corroborates the form of a framed law collection; that is the extent of it.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Lipit-Ishtar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+}
+]
+},
+{
+"id": "Exod.21.2a",
+"ref": "Exod.21.2",
+"end": "Exod.21.4",
+"heb": "כִּי תִקְנֶה עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים יַעֲבֹד וּבַשְּׁבִעִת יֵצֵא לַחָפְשִׁי חִנָּם",
+"gloss": "If you acquire a Hebrew slave, six years he shall serve, and in the seventh he shall go out free, for nothing",
+"claim": "YHWH prescribes that a Hebrew slave serves six years and goes free in the seventh without payment; he leaves with a wife he brought, but a wife given by his master and her children remain the master's.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.15.12",
+"type": "repetition",
+"note": "הָעִבְרִי … וַעֲבָדְךָ שֵׁשׁ שָׁנִים וּבַשָּׁנָה הַשְּׁבִיעִת תְּשַׁלְּחֶנּוּ חָפְשִׁי",
+"to": [
+"Deut.15.12a"
+]
+},
+{
+"ref": "Jer.34.14",
+"type": "quotation",
+"note": "מִקֵּץ שֶׁבַע שָׁנִים … הָעִבְרִי … וְשִׁלַּחְתּוֹ חָפְשִׁי",
+"to": [
+"Jer.34.12a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 117 (debt-servant released in the fourth year); Nuzi ḫabiru service contracts",
+"flag": {
+"reason": "'עִבְרִי' may denote an ethnic Hebrew or a social status; the text does not define it."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §117 releases a wife, son or daughter sold for debt in the fourth year after three years' service, corroborating fixed-term debt servitude. The term differs (three years against six).",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi contracts record habiru entering household service voluntarily, which some link with the 'Hebrew' slave. The relationship of habiru to 'ibri is debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "חָפְשִׁי",
+"gloss": "free"
+},
+{
+"lemma": "חִנָּם",
+"gloss": "without payment"
+}
+]
+},
+{
+"id": "Exod.21.5a",
+"ref": "Exod.21.5",
+"end": "Exod.21.6",
+"heb": "אָהַבְתִּי אֶת־אֲדֹנִי … לֹא אֵצֵא חָפְשִׁי וְהִגִּישׁוֹ אֲדֹנָיו אֶל־הָאֱלֹהִים … וְרָצַע אֲדֹנָיו אֶת־אָזְנוֹ בַּמַּרְצֵעַ וַעֲבָדוֹ לְעֹלָם",
+"gloss": "I love my master … I will not go out free; then his master shall bring him to God … and his master shall pierce his ear with an awl, and he shall serve him forever",
+"claim": "YHWH prescribes that if the slave declares he loves his master, wife and children and will not go free, the master brings him to ha-elohim and to the door or doorpost, pierces his ear with an awl, and he serves him permanently.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.15.17",
+"type": "repetition",
+"note": "וְלָקַחְתָּ אֶת־הַמַּרְצֵעַ וְנָתַתָּה בְאָזְנוֹ … וְהָיָה לְךָ עֶבֶד עוֹלָם",
+"to": [
+"Deut.15.16a"
+]
+}
+],
+"divergence": "LXX renders 'to God' as 'to the tribunal of God' (unverified).",
+"metaCandidate": "Ear-marking of slaves in Laws of Hammurabi 282 and Old Babylonian practice",
+"flag": {
+"reason": "'הָאֱלֹהִים' here may mean God, a sanctuary, judges or household gods; the text does not specify."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §282 prescribes cutting off the ear of a slave who denies his master, corroborating the ear as a locus of slave marking or penalty. The settings differ: Exodus describes voluntary permanent service, LH a punitive response.",
+"basis": "inference",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "אָדוֹן",
+"gloss": "master"
+},
+{
+"lemma": "מַרְצֵעַ",
+"gloss": "awl"
+},
+{
+"lemma": "אֹזֶן",
+"gloss": "ear"
+}
+]
+},
+{
+"id": "Exod.21.7a",
+"ref": "Exod.21.7",
+"end": "Exod.21.11",
+"heb": "וְכִי־יִמְכֹּר אִישׁ אֶת־בִּתּוֹ לְאָמָה לֹא תֵצֵא כְּצֵאת הָעֲבָדִים … וְיָצְאָה חִנָּם אֵין כָּסֶף",
+"gloss": "And if a man sells his daughter as a maidservant, she shall not go out as the male slaves go out … then she shall go out for nothing, without money",
+"claim": "YHWH prescribes that a daughter sold as an amah does not go out like male slaves; if her master does not designate her he must let her be redeemed and may not sell her to a foreign people; if designated for his son she has a daughter's rights; if he takes another wife he may not reduce her food, clothing or ʿonah; failing these three she goes free without payment.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Nuzi daughter-sale/adoption contracts; Laws of Hammurabi 117, 170-171",
+"flag": {
+"reason": "21:8 ketiv 'לא' (not) vs qere 'לו' (for himself) changes the sense of 'אֲשֶׁר־לא יְעָדָהּ'; 'עֹנָתָהּ' (21:10) is a rare word of uncertain meaning (conjugal right, oil, or dwelling)."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §117-119 allow the sale of a daughter for debt and redemption of a slave woman who bore children, corroborating the sale and redemption of daughters. The marital protections of Exodus 21:10-11 have no counterpart.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "nuzi_texts",
+"relation": "corroborates",
+"note": "Nuzi 'daughtership and daughter-in-law' contracts (tuppi marti u kallatuti) record girls sold with stipulations to be married to the buyer or his son, corroborating the arrangement Exodus 21:7-9 envisages.",
+"basis": "direct",
+"uncertain": false,
+"name": "Nuzi tablets (Yorgan Tepe)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אָמָה",
+"gloss": "slave woman"
+},
+{
+"lemma": "מָכַר",
+"gloss": "sell"
+},
+{
+"lemma": "בַּת",
+"gloss": "daughter"
+},
+{
+"lemma": "יָעַד",
+"gloss": "designate"
+}
+]
+},
+{
+"id": "Exod.21.12a",
+"ref": "Exod.21.12",
+"end": "Exod.21.14",
+"heb": "מַכֵּה אִישׁ וָמֵת מוֹת יוּמָת וַאֲשֶׁר לֹא צָדָה וְהָאֱלֹהִים אִנָּה לְיָדוֹ וְשַׂמְתִּי לְךָ מָקוֹם אֲשֶׁר יָנוּס שָׁמָּה … מֵעִם מִזְבְּחִי תִּקָּחֶנּוּ לָמוּת",
+"gloss": "One who strikes a man so that he dies shall surely be put to death; but one who did not lie in wait, and God brought it to his hand, I will appoint for you a place where he may flee … from my altar you shall take him to die",
+"claim": "YHWH prescribes death for one who strikes a man fatally; for an unplanned killing, which the text attributes to God 'bringing it to his hand', YHWH will appoint a place of refuge; one who kills by premeditated cunning is to be taken even from YHWH's altar to die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "participial and casuistic law",
+"criterion": "participle + mot yumat, followed by ʾasher and ki clauses with first-person divine provision"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Num.35.11",
+"type": "fulfillment",
+"note": "עָרֵי מִקְלָט … וְנָס שָׁמָּה רֹצֵחַ",
+"to": [
+"Num.35.9a"
+]
+},
+{
+"ref": "Deut.19.3",
+"type": "repetition",
+"note": "לָנוּס שָׁמָּה כָּל־רֹצֵחַ",
+"to": [
+"Deut.19.1a"
+]
+},
+{
+"ref": "1Kgs.2.28",
+"type": "callback",
+"note": "fleeing to the horns of the altar",
+"to": [
+"1Kgs.2.28a"
+]
+}
+],
+"metaCandidate": "Homicide provisions in Laws of Hammurabi 206-207; sanctuary asylum practices in the ancient Near East",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §206-207 distinguish an unintentional blow in a brawl (the striker swears he did not strike intentionally and pays) from deliberate harm, corroborating the distinction between intentional and unintentional homicide. LH imposes payment and has no place of refuge.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "צָדָה",
+"gloss": "lie in wait"
+},
+{
+"lemma": "מָקוֹם",
+"gloss": "place"
+}
+]
+},
+{
+"id": "Exod.21.15a",
+"ref": "Exod.21.15",
+"end": "Exod.21.17",
+"heb": "וּמַכֵּה אָבִיו וְאִמּוֹ מוֹת יוּמָת וְגֹנֵב אִישׁ וּמְכָרוֹ … מוֹת יוּמָת וּמְקַלֵּל אָבִיו וְאִמּוֹ מוֹת יוּמָת",
+"gloss": "And one who strikes his father or his mother shall surely be put to death; and one who steals a man and sells him … shall surely be put to death; and one who curses his father or his mother shall surely be put to death",
+"claim": "YHWH prescribes the death penalty for striking a father or mother, for kidnapping a person (whether sold or still held), and for cursing a father or mother.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law (participial)",
+"criterion": "participle describing the offender + mot yumat"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Lev.20.9",
+"type": "repetition",
+"note": "אֲשֶׁר יְקַלֵּל אֶת־אָבִיו וְאֶת־אִמּוֹ מוֹת יוּמָת",
+"to": [
+"Lev.20.9a"
+]
+},
+{
+"ref": "Deut.24.7",
+"type": "repetition",
+"note": "גֹּנֵב נֶפֶשׁ … וּמְכָרוֹ",
+"to": [
+"Deut.24.7a"
+]
+}
+],
+"divergence": "LXX places the cursing law (21:17) before the kidnapping law (21:16) (unverified).",
+"metaCandidate": "Laws of Hammurabi 14 (kidnapping a child: death) and 195 (son striking father: hand cut off)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "complicates",
+"note": "LH §14 prescribes death for kidnapping a man's son, corroborating that provision, but LH §195 punishes a son who strikes his father by cutting off his hand, and LH §192-193 punish an adopted son's repudiation of parents by tongue or eye, not death. The outcomes thus differ for two of the three offences.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "קָלַל",
+"gloss": "curse"
+},
+{
+"lemma": "מוֹת יוּמָת",
+"gloss": "be put to death"
+}
+]
+},
+{
+"id": "Exod.21.18a",
+"ref": "Exod.21.18",
+"end": "Exod.21.19",
+"heb": "וְכִי־יְרִיבֻן אֲנָשִׁים וְהִכָּה־אִישׁ אֶת־רֵעֵהוּ … וְנִקָּה הַמַּכֶּה רַק שִׁבְתּוֹ יִתֵּן וְרַפֹּא יְרַפֵּא",
+"gloss": "And if men quarrel and a man strikes his neighbour … then the striker shall be clear; only he shall pay for his sitting idle, and shall surely have him healed",
+"claim": "YHWH prescribes that if a man injures another in a quarrel and the victim recovers enough to walk outside on his staff, the striker is free of liability except to pay for lost time and healing.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Hammurabi 206; Hittite Laws 10 (payment for physician and lost work)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §206 provides that one who injures another in a fight, swearing he did not do so intentionally, pays the physician, corroborating the rule closely. Compensation for lost time is not specified.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §10 require one who injures a person to provide a substitute worker until recovery and to pay the physician, corroborating compensation for lost time and healing.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רִיב",
+"gloss": "quarrel"
+},
+{
+"lemma": "שֶׁבֶת",
+"gloss": "loss of time"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Exod.21.20a",
+"ref": "Exod.21.20",
+"end": "Exod.21.21",
+"heb": "וְכִי־יַכֶּה אִישׁ אֶת־עַבְדּוֹ … וּמֵת תַּחַת יָדוֹ נָקֹם יִנָּקֵם אַךְ אִם־יוֹם אוֹ יוֹמַיִם יַעֲמֹד לֹא יֻקַּם כִּי כַסְפּוֹ הוּא",
+"gloss": "And if a man strikes his slave … and he dies under his hand, he shall surely be avenged; but if he stands a day or two, he shall not be avenged, for he is his money",
+"claim": "YHWH prescribes that a slave dying under the master's rod is to be avenged, but if the slave survives a day or two there is no vengeance, because the slave is the master's money.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Hammurabi 116, 199, 213-214 (injury/death of slaves)",
+"flag": {
+"reason": "'נָקֹם יִנָּקֵם' does not specify who avenges or what penalty is meant."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "complicates",
+"note": "LH treats injury to another man's slave as property loss (e.g. §199, §213-214) and has no provision protecting a slave from his own master, consistent with Exodus's 'he is his money' but differing from its provision that the slave be avenged. The outcome thus differs.",
+"basis": "inference",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "rod"
+},
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "money"
+}
+]
+},
+{
+"id": "Exod.21.22a",
+"ref": "Exod.21.22",
+"end": "Exod.21.22",
+"heb": "וְכִי־יִנָּצוּ אֲנָשִׁים וְנָגְפוּ אִשָּׁה הָרָה וְיָצְאוּ יְלָדֶיהָ וְלֹא יִהְיֶה אָסוֹן עָנוֹשׁ יֵעָנֵשׁ … וְנָתַן בִּפְלִלִים",
+"gloss": "And if men struggle and strike a pregnant woman and her children come out, and there is no harm, he shall surely be fined … and he shall give by the assessors",
+"claim": "YHWH prescribes that if fighting men strike a pregnant woman so that her children come out and there is no harm, the offender pays what the woman's husband imposes, through assessors.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"divergence": "LXX distinguishes a fetus 'not fully formed' from one 'fully formed' (unverified).",
+"metaCandidate": "Laws of Hammurabi 209-214; Middle Assyrian Laws A 50-52; Hittite Laws 17-18; Sumerian laws on striking a pregnant woman",
+"flag": {
+"reason": "'וְיָצְאוּ יְלָדֶיהָ' (miscarriage vs premature live birth) and 'אָסוֹן' (harm to whom) are ambiguous; 'בִּפְלִלִים' is a rare word."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §209-214 set payments for striking a woman and causing miscarriage, graded by her status, and §210 prescribes death of the striker's daughter if the woman dies, corroborating the provision.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §17-18 set payments for causing a woman to miscarry, varying with the month of pregnancy, corroborating monetary compensation for miscarriage.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §21 and §50-52 set penalties for striking a woman and causing miscarriage, ranging from fines and corporal punishment to death, corroborating the legal treatment of the case. The penalties are harsher in some cases.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+},
+{
+"key": "laws_ur_nammu",
+"relation": "corroborates",
+"note": "Sumerian law dealing with causing a miscarriage is attested in the Ur-Namma tradition and especially in the Sumerian Laws Exercise Tablet (YOS 1 28, §1-2, 10 shekels or one-third mina), corroborating monetary compensation. Attribution and numbering of these provisions are uncertain.",
+"basis": "direct",
+"uncertain": true,
+"name": "Laws of Ur-Namma (Ur-Nammu)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "אִשָּׁה הָרָה",
+"gloss": "pregnant woman"
+},
+{
+"lemma": "אָסוֹן",
+"gloss": "harm"
+},
+{
+"lemma": "עָנַשׁ",
+"gloss": "fine"
+}
+]
+},
+{
+"id": "Exod.21.23a",
+"ref": "Exod.21.23",
+"end": "Exod.21.25",
+"heb": "וְאִם־אָסוֹן יִהְיֶה וְנָתַתָּה נֶפֶשׁ תַּחַת נָפֶשׁ עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן",
+"gloss": "And if harm occurs, you shall give life for life, eye for eye, tooth for tooth",
+"claim": "YHWH prescribes that if harm occurs, the penalty is life for life, eye for eye, tooth for tooth, hand for hand, foot for foot, burn for burn, wound for wound, stripe for stripe.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law with talion formula",
+"criterion": "ʾim protasis + repeated X taḥat X list"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Lev.24.20",
+"type": "repetition",
+"note": "עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן",
+"to": [
+"Lev.24.17a"
+]
+},
+{
+"ref": "Deut.19.21",
+"type": "repetition",
+"note": "נֶפֶשׁ בְּנֶפֶשׁ עַיִן בְּעַיִן שֵׁן בְּשֵׁן",
+"to": [
+"Deut.19.20a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 196-201 (talion)",
+"flag": {
+"reason": "The shift to second person 'וְנָתַתָּה' in a third-person case law leaves the subject of payment unclear."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §196-197 and §200 prescribe eye for eye, bone for bone and tooth for tooth among awilum, corroborating the talion principle. LH differentiates by class, substituting payment for injury to commoners or slaves (§198-199).",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+},
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+},
+{
+"lemma": "שֵׁן",
+"gloss": "tooth"
+},
+{
+"lemma": "תַּחַת",
+"gloss": "in place of"
+}
+]
+},
+{
+"id": "Exod.21.26a",
+"ref": "Exod.21.26",
+"end": "Exod.21.27",
+"heb": "וְכִי־יַכֶּה אִישׁ אֶת־עֵין עַבְדּוֹ … לַחָפְשִׁי יְשַׁלְּחֶנּוּ תַּחַת עֵינוֹ … תַּחַת שִׁנּוֹ",
+"gloss": "And if a man strikes the eye of his slave … he shall send him out free in exchange for his eye … in exchange for his tooth",
+"claim": "YHWH prescribes that a master who destroys a slave's eye or knocks out a slave's tooth must release the slave free in compensation.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.21.24",
+"type": "callback",
+"note": "עַיִן … שֵׁן with תַּחַת reused: תַּחַת עֵינוֹ … תַּחַת שִׁנּוֹ",
+"to": [
+"Exod.21.23a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 199 (eye/bone of another's slave: half his value)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "complicates",
+"note": "LH §199 requires one who destroys another's slave's eye to pay half his value to the owner, a different outcome from the slave's freedom in Exodus 21:26-27. LH does not address injury by the slave's own master.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עַיִן",
+"gloss": "eye"
+},
+{
+"lemma": "שֵׁן",
+"gloss": "tooth"
+},
+{
+"lemma": "חָפְשִׁי",
+"gloss": "free"
+}
+]
+},
+{
+"id": "Exod.21.28a",
+"ref": "Exod.21.28",
+"end": "Exod.21.32",
+"heb": "וְכִי־יִגַּח שׁוֹר אֶת־אִישׁ … סָקוֹל יִסָּקֵל הַשּׁוֹר … וְאִם שׁוֹר נַגָּח הוּא מִתְּמֹל שִׁלְשֹׁם וְהוּעַד בִּבְעָלָיו … וְגַם־בְּעָלָיו יוּמָת",
+"gloss": "And if an ox gores a man … the ox shall surely be stoned … but if the ox was a gorer from yesterday and the day before, and its owner was warned … also its owner shall be put to death",
+"claim": "YHWH prescribes that an ox that kills a person is stoned and not eaten, the owner being clear; if the ox was known to gore and the owner was warned, the owner also dies or pays a ransom imposed; the same rule applies for a son or daughter; for a slave, the owner pays thirty shekels of silver and the ox is stoned.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Hammurabi 250-252; Laws of Eshnunna 54-55 (goring ox; 30 shekels for a slave in LH 252)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §250-252 corroborate the goring ox, the owner's prior warning and a fixed value for a slave (one-third mina). The outcome differs: LH imposes payment, not death of the owner or stoning of the ox.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_eshnunna",
+"relation": "corroborates",
+"note": "LE §54-55 provide that the owner of a known gorer who failed to guard it pays two-thirds mina for a man killed and 15 shekels for a slave, corroborating the case. Stoning and the owner's death are not prescribed.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+},
+{
+"lemma": "נָגַח",
+"gloss": "gore"
+},
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+},
+{
+"lemma": "כֹּפֶר",
+"gloss": "ransom"
+}
+]
+},
+{
+"id": "Exod.21.33a",
+"ref": "Exod.21.33",
+"end": "Exod.21.34",
+"heb": "וְכִי־יִפְתַּח אִישׁ בּוֹר … וְנָפַל־שָׁמָּה שּׁוֹר אוֹ חֲמוֹר בַּעַל הַבּוֹר יְשַׁלֵּם",
+"gloss": "And if a man opens a pit … and an ox or donkey falls into it, the owner of the pit shall pay",
+"claim": "YHWH prescribes that one who leaves a pit uncovered pays the owner for an animal that falls in, and keeps the dead animal.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Eshnunna 58 and Laws of Hammurabi 229-233 (negligence liability)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "silent",
+"note": "LH contains no provision on an uncovered pit. It neither attests nor conflicts with the claim.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_eshnunna",
+"relation": "silent",
+"note": "LE has no pit provision, but LE §58 (a warned owner of a collapsing wall is liable for death) shows liability for negligence after notice, a related principle. It neither attests nor conflicts with the specific rule.",
+"basis": "inference",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בּוֹר",
+"gloss": "pit"
+},
+{
+"lemma": "שִׁלֵּם",
+"gloss": "repay"
+}
+]
+},
+{
+"id": "Exod.21.35a",
+"ref": "Exod.21.35",
+"end": "Exod.21.36",
+"heb": "וְכִי־יִגֹּף שׁוֹר־אִישׁ אֶת־שׁוֹר רֵעֵהוּ וָמֵת וּמָכְרוּ אֶת־הַשּׁוֹר הַחַי וְחָצוּ אֶת־כַּסְפּוֹ וְגַם אֶת־הַמֵּת יֶחֱצוּן",
+"gloss": "And if a man's ox strikes his neighbour's ox and it dies, they shall sell the live ox and divide its money, and also the dead one they shall divide",
+"claim": "YHWH prescribes that when one ox kills another the owners sell the live ox and divide the price and the carcass; if the ox was known to gore and unguarded, its owner pays ox for ox and keeps the dead one.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Eshnunna 53 (ox goring ox: owners divide price of live ox and value of dead ox)",
+"meta": [
+{
+"key": "laws_eshnunna",
+"relation": "corroborates",
+"note": "LE §53 provides that when one ox gores another to death, the two owners divide the price of the living ox and the carcass, corroborating Exodus 21:35 nearly verbatim. The known-gorer clause has no exact counterpart in §53.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+},
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "חָצָה",
+"gloss": "divide"
+}
+]
+},
+{
+"id": "Exod.21.37a",
+"ref": "Exod.21.37",
+"end": "Exod.21.37",
+"heb": "כִּי יִגְנֹב־אִישׁ שׁוֹר אוֹ־שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחַת הַשּׁוֹר וְאַרְבַּע־צֹאן תַּחַת הַשֶּׂה",
+"gloss": "If a man steals an ox or a sheep and slaughters it or sells it, five cattle he shall pay for the ox and four sheep for the sheep",
+"claim": "YHWH prescribes fivefold restitution for a stolen ox and fourfold for a stolen sheep that has been slaughtered or sold.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "2Sam.12.6",
+"type": "callback",
+"note": "וְאֶת־הַכִּבְשָׂה יְשַׁלֵּם אַרְבַּעְתָּיִם",
+"to": [
+"2Sam.12.5a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 8 (thirtyfold/tenfold restitution); Hittite Laws 57-70",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §8 prescribes thirtyfold or tenfold restitution for theft of livestock, or death if the thief cannot pay, corroborating multiple restitution. The multiples differ from fivefold and fourfold.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §57-63 prescribe multiple restitution for stolen cattle and sheep (e.g. 'formerly thirty, now fifteen'), corroborating the practice. The multiples differ.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+},
+{
+"lemma": "שִׁלֵּם",
+"gloss": "repay"
+},
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+},
+{
+"lemma": "שֶׂה",
+"gloss": "sheep"
+}
+]
+},
+{
+"id": "Exod.22.1a",
+"ref": "Exod.22.1",
+"end": "Exod.22.2",
+"heb": "אִם־בַּמַּחְתֶּרֶת יִמָּצֵא הַגַּנָּב וְהֻכָּה וָמֵת אֵין לוֹ דָּמִים אִם־זָרְחָה הַשֶּׁמֶשׁ עָלָיו דָּמִים לוֹ",
+"gloss": "If the thief is found in the breaking-in and is struck and dies, there is no blood for him; if the sun has risen upon him, there is blood for him",
+"claim": "YHWH prescribes that killing a thief caught breaking in incurs no bloodguilt, but if the sun has risen on him there is bloodguilt; a thief must make restitution and, if he has nothing, be sold for his theft.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Eshnunna 12-13 (intruder by day vs by night); Laws of Hammurabi 21 (breaking in)",
+"flag": {
+"reason": "22:1-2 interrupts the theft-restitution sequence of 21:37 and 22:3; the subject of 'שַׁלֵּם יְשַׁלֵּם' in 22:2 is taken to be the thief."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §21 provides that a housebreaker is killed and hung before the breach, corroborating the lawful killing of a burglar. The day/night distinction is absent.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_eshnunna",
+"relation": "corroborates",
+"note": "LE §12-13 provide that a man caught in another's field or house by day pays ten shekels but caught at night shall die, corroborating the day/night distinction.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גַּנָּב",
+"gloss": "thief"
+},
+{
+"lemma": "מַחְתֶּרֶת",
+"gloss": "breaking in"
+},
+{
+"lemma": "דָּמִים",
+"gloss": "bloodguilt"
+}
+]
+},
+{
+"id": "Exod.22.3a",
+"ref": "Exod.22.3",
+"end": "Exod.22.3",
+"heb": "אִם־הִמָּצֵא תִמָּצֵא בְיָדוֹ הַגְּנֵבָה … חַיִּים שְׁנַיִם יְשַׁלֵּם",
+"gloss": "If the stolen thing is indeed found in his hand alive … he shall pay double",
+"claim": "YHWH prescribes double restitution when a stolen ox, donkey or sheep is found alive in the thief's possession.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Hammurabi 8-10 (stolen goods found in possession)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "complicates",
+"note": "LH has no rule of double restitution for stolen animals found alive; LH §8 sets tenfold or thirtyfold restitution. The outcome differs, though double payment appears for denial of deposits (§124).",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּנֵבָה",
+"gloss": "stolen thing"
+},
+{
+"lemma": "שִׁלֵּם",
+"gloss": "repay"
+}
+]
+},
+{
+"id": "Exod.22.4a",
+"ref": "Exod.22.4",
+"end": "Exod.22.5",
+"heb": "כִּי יַבְעֶר־אִישׁ שָׂדֶה אוֹ־כֶרֶם … מֵיטַב שָׂדֵהוּ וּמֵיטַב כַּרְמוֹ יְשַׁלֵּם כִּי־תֵצֵא אֵשׁ … שַׁלֵּם יְשַׁלֵּם הַמַּבְעִר אֶת־הַבְּעֵרָה",
+"gloss": "If a man causes a field or vineyard to be grazed … from the best of his field and the best of his vineyard he shall pay; if fire goes out … the one who kindled the burning shall surely pay",
+"claim": "YHWH prescribes that one whose livestock grazes another's field pays from the best of his own field and vineyard, and one whose fire spreads through thorns and consumes grain or field pays in full.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"divergence": "SP and 4QpaleoExod-m have a longer text in 22:4 distinguishing partial and total grazing (unverified).",
+"metaCandidate": "Laws of Hammurabi 57-58 (grazing on another's field); Hittite Laws 105-107",
+"flag": {
+"reason": "Ketiv 'בעירה' / qere 'בְּעִירוֹ' (22:4); the root bʿr serves for both grazing and burning, so whether 22:4 concerns grazing or burning is uncertain."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §57-58 require a shepherd who grazes sheep on another's field to pay in grain, corroborating liability for grazing damage.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §106 (fire in another's field) and §107 (sheep let into a vineyard) corroborate liability for fire damage and grazing in another's field. Remedies differ in detail.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׂדֶה",
+"gloss": "field"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+},
+{
+"lemma": "בָּעַר",
+"gloss": "graze/burn"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Exod.22.6a",
+"ref": "Exod.22.6",
+"end": "Exod.22.8",
+"heb": "כִּי־יִתֵּן אִישׁ אֶל־רֵעֵהוּ כֶּסֶף אוֹ־כֵלִים לִשְׁמֹר … וְנִקְרַב בַּעַל־הַבַּיִת אֶל־הָאֱלֹהִים … אֲשֶׁר יַרְשִׁיעֻן אֱלֹהִים יְשַׁלֵּם שְׁנַיִם לְרֵעֵהוּ",
+"gloss": "If a man gives his neighbour money or goods to keep … the owner of the house shall be brought near to God … whom God(s) condemn shall pay double to his neighbour",
+"claim": "YHWH prescribes that if deposited goods are stolen and the thief is found, he pays double; if not, the householder comes before ha-elohim; in any disputed claim the case of both parties comes before ha-elohim and the one condemned pays double.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"divergence": "LXX renders 'to God' in 22:7-8 with reference to the judgment/tribunal of God (unverified).",
+"metaCandidate": "Laws of Hammurabi 120-126; Laws of Eshnunna 36-37 (deposit and oath before the god)",
+"flag": {
+"reason": "'אֱלֹהִים' with plural verb 'יַרְשִׁיעֻן' may refer to God, judges, or a divine court; the text does not specify."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §120 and §124-126 require double restitution in disputes over deposits and refer cases before the god, corroborating double payment and divine adjudication in deposit cases.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_eshnunna",
+"relation": "corroborates",
+"note": "LE §36-37 provide that when deposited goods are lost through burglary together with the householder's own, he swears an oath at the gate of Tishpak and is free, corroborating oath before the deity in deposit cases.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "keep"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "goods"
+},
+{
+"lemma": "גַּנָּב",
+"gloss": "thief"
+}
+]
+},
+{
+"id": "Exod.22.9a",
+"ref": "Exod.22.9",
+"end": "Exod.22.12",
+"heb": "שְׁבֻעַת יְהוָה תִּהְיֶה בֵּין שְׁנֵיהֶם … אִם־טָרֹף יִטָּרֵף יְבִאֵהוּ עֵד הַטְּרֵפָה לֹא יְשַׁלֵּם",
+"gloss": "An oath of YHWH shall be between the two of them … if it is surely torn, let him bring it as evidence; the torn animal he shall not pay for",
+"claim": "YHWH prescribes that when a deposited animal dies, is injured or is captured unseen, an oath by YHWH settles the matter without payment; if stolen from the keeper he pays; if torn by beasts he brings it as evidence and does not pay.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Amos.3.12",
+"type": "callback",
+"note": "shepherd rescuing remains from the lion (כַּאֲשֶׁר יַצִּיל הָרֹעֶה)",
+"to": [
+"Amos.3.9a"
+]
+}
+],
+"metaCandidate": "Laws of Hammurabi 263-267 (herdsman's liability, loss by lion or 'touch of a god')",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §266 provides that if a plague of a god or a lion kills an animal in the fold, the shepherd clears himself before the god and the owner bears the loss, corroborating the rule.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שְׁבוּעָה",
+"gloss": "oath"
+},
+{
+"lemma": "טָרַף",
+"gloss": "tear"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+}
+]
+},
+{
+"id": "Exod.22.13a",
+"ref": "Exod.22.13",
+"end": "Exod.22.14",
+"heb": "וְכִי־יִשְׁאַל אִישׁ מֵעִם רֵעֵהוּ וְנִשְׁבַּר אוֹ־מֵת … שַׁלֵּם יְשַׁלֵּם אִם־בְּעָלָיו עִמּוֹ לֹא יְשַׁלֵּם אִם־שָׂכִיר הוּא בָּא בִּשְׂכָרוֹ",
+"gloss": "And if a man borrows from his neighbour and it is injured or dies … he shall surely pay; if its owner is with it he shall not pay; if it is hired, it came for its hire",
+"claim": "YHWH prescribes that a borrower pays for a borrowed animal injured or dead in the owner's absence, not if the owner was present, and that for a hired animal the hire covers the loss.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"metaCandidate": "Laws of Hammurabi 244-249 (hired oxen)",
+"flag": {
+"reason": "'בָּא בִּשְׂכָרוֹ' may mean the loss is covered by the hire fee or refer to a hired man; the referent of 'שָׂכִיר' is uncertain."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §244-249 regulate a hired ox or donkey killed by a lion (no liability) or through neglect (replacement), corroborating liability rules for animals in another's care. LH treats hiring rather than borrowing.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁאַל",
+"gloss": "borrow"
+},
+{
+"lemma": "שָׂכִיר",
+"gloss": "hired"
+},
+{
+"lemma": "שִׁלֵּם",
+"gloss": "repay"
+}
+]
+},
+{
+"id": "Exod.22.15a",
+"ref": "Exod.22.15",
+"end": "Exod.22.16",
+"heb": "וְכִי־יְפַתֶּה אִישׁ בְּתוּלָה אֲשֶׁר לֹא־אֹרָשָׂה וְשָׁכַב עִמָּהּ מָהֹר יִמְהָרֶנָּה לּוֹ לְאִשָּׁה",
+"gloss": "And if a man entices a virgin who is not betrothed and lies with her, he shall surely pay the bride-price for her as his wife",
+"claim": "YHWH prescribes that a man who seduces an unbetrothed virgin must pay the bride-price and take her as wife, and if her father refuses he pays silver equal to the bride-price of virgins.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.22.28",
+"type": "repetition",
+"note": "בְתוּלָה אֲשֶׁר לֹא־אֹרָשָׂה … וְשָׁכַב עִמָּהּ",
+"to": [
+"Deut.22.28a"
+]
+}
+],
+"metaCandidate": "Middle Assyrian Laws A 55-56 (deflowering an unbetrothed maiden)",
+"meta": [
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §55-56 allow the father of a violated unbetrothed virgin to give her to the offender with a triple bride-price, or refuse and take the silver, corroborating the father's discretion and payment. The amount differs (triple against equal).",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "פָּתָה",
+"gloss": "seduce"
+},
+{
+"lemma": "בְּתוּלָה",
+"gloss": "virgin"
+},
+{
+"lemma": "מֹהַר",
+"gloss": "bride-price"
+}
+]
+},
+{
+"id": "Exod.22.17a",
+"ref": "Exod.22.17",
+"end": "Exod.22.17",
+"heb": "מְכַשֵּׁפָה לֹא תְחַיֶּה",
+"gloss": "A sorceress you shall not let live",
+"claim": "YHWH commands that a sorceress is not to be allowed to live.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.18.10",
+"type": "callback",
+"note": "מְכַשֵּׁף among prohibited practitioners",
+"to": [
+"Deut.18.9a"
+]
+}
+],
+"metaCandidate": "Middle Assyrian Laws A 47; Laws of Hammurabi 2 (sorcery)",
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "corroborates",
+"note": "LH §2 makes an accusation of sorcery subject to river ordeal, with death for the guilty, corroborating capital liability for sorcery.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "middle_assyrian_laws",
+"relation": "corroborates",
+"note": "MAL A §47 provides that a man or woman found practising sorcery shall be put to death, corroborating the provision.",
+"basis": "direct",
+"uncertain": false,
+"name": "Middle Assyrian Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "מְכַשֵּׁפָה",
+"gloss": "sorceress"
+},
+{
+"lemma": "חָיָה",
+"gloss": "let live"
+}
+]
+},
+{
+"id": "Exod.22.18a",
+"ref": "Exod.22.18",
+"end": "Exod.22.18",
+"heb": "כָּל־שֹׁכֵב עִם־בְּהֵמָה מוֹת יוּמָת",
+"gloss": "Everyone who lies with a beast shall surely be put to death",
+"claim": "YHWH prescribes death for anyone who lies with an animal.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law (participial)",
+"criterion": "participle describing the offender + mot yumat"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Lev.20.15",
+"type": "repetition",
+"note": "בִּבְהֵמָה מוֹת יוּמָת",
+"to": [
+"Lev.20.10a"
+]
+}
+],
+"metaCandidate": "Hittite Laws 187-200 (bestiality)",
+"meta": [
+{
+"key": "hittite_laws",
+"relation": "corroborates",
+"note": "Hittite Laws §187-188 make sexual relations with a cow or sheep a capital offence (hurkel), corroborating the prohibition. Hittite Laws §199-200A exempt horses and mules, and the king may spare the offender.",
+"basis": "direct",
+"uncertain": false,
+"name": "Hittite Laws",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁכַב",
+"gloss": "lie"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "animal"
+}
+]
+},
+{
+"id": "Exod.22.19a",
+"ref": "Exod.22.19",
+"end": "Exod.22.19",
+"heb": "זֹבֵחַ לָאֱלֹהִים יָחֳרָם בִּלְתִּי לַיהוָה לְבַדּוֹ",
+"gloss": "One who sacrifices to the gods shall be devoted to destruction, except to YHWH alone",
+"claim": "YHWH prescribes that one who sacrifices to gods, other than to YHWH alone, is to be put under the ḥerem.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic law (participial)",
+"criterion": "participle describing the offender + mot yumat"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "בִּלְתִּי לַיהוָה לְבַדּוֹ",
+"gloss": "except to YHWH alone",
+"class": "negative_purpose",
+"who": "YHWH (restriction of sacrifice)"
+}
+],
+"divergence": "SP reads 'to other gods' (לאלהים אחרים) (unverified).",
+"flag": {
+"reason": "Here 'בִּלְתִּי' (without lamed) is exceptive ('except'), not a purpose, result or causal clause; the schema offers no exceptive class, so 'negative_purpose' is entered only as the nearest available label."
+},
+"keyTerms": [
+{
+"lemma": "זָבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "חָרַם",
+"gloss": "devote to destruction"
+}
+]
+},
+{
+"id": "Exod.22.20a",
+"ref": "Exod.22.20",
+"end": "Exod.22.20",
+"heb": "וְגֵר לֹא־תוֹנֶה וְלֹא תִלְחָצֶנּוּ כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "And a sojourner you shall not wrong and you shall not oppress him, for sojourners you were in the land of Egypt",
+"claim": "YHWH prohibits wronging or oppressing the sojourner, giving as reason that Israel were sojourners in Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "apodictic law with motive clause",
+"criterion": "loʾ + yiqtol + ki clause"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "for you were sojourners in the land of Egypt",
+"class": "causal",
+"who": "Israel (motive for compliance)"
+}
+],
+"links": [
+{
+"ref": "Exod.23.9",
+"type": "repetition",
+"note": "וְגֵר … כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"to": [
+"Exod.23.9a"
+]
+},
+{
+"ref": "Lev.19.34",
+"type": "repetition",
+"note": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"to": [
+"Lev.19.33a"
+]
+},
+{
+"ref": "Deut.10.19",
+"type": "repetition",
+"note": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"to": [
+"Deut.10.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "resident alien"
+},
+{
+"lemma": "יָנָה",
+"gloss": "wrong"
+},
+{
+"lemma": "לָחַץ",
+"gloss": "oppress"
+}
+]
+},
+{
+"id": "Exod.22.21a",
+"ref": "Exod.22.21",
+"end": "Exod.22.23",
+"heb": "כָּל־אַלְמָנָה וְיָתוֹם לֹא תְעַנּוּן … כִּי אִם־צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ וְחָרָה אַפִּי וְהָרַגְתִּי אֶתְכֶם בֶּחָרֶב",
+"gloss": "Any widow or orphan you shall not afflict … for if he cries out to me, I will surely hear his cry, and my anger will burn and I will kill you with the sword",
+"claim": "YHWH prohibits afflicting any widow or orphan and declares that if they cry to Him He will hear, His anger will burn, and He will kill the offenders by the sword so that their own wives become widows and their children orphans.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law with divine threat",
+"criterion": "loʾ + yiqtol, ʾim + infinitive absolute, first-person divine weqatal"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אִם־צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע",
+"gloss": "for if he cries to me I will surely hear",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.3.7",
+"type": "callback",
+"note": "וְאֶת־צַעֲקָתָם שָׁמַעְתִּי: YHWH hearing the cry",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Deut.10.18",
+"type": "callback",
+"note": "עֹשֶׂה מִשְׁפַּט יָתוֹם וְאַלְמָנָה",
+"to": [
+"Deut.10.17a"
+]
+}
+],
+"flag": {
+"reason": "The shift from plural 'תְעַנּוּן' to singular 'תְעַנֶּה אֹתוֹ' and 'צַעֲקָתוֹ' leaves the referent (widow, orphan, or each) grammatically loose."
+},
+"keyTerms": [
+{
+"lemma": "אַלְמָנָה",
+"gloss": "widow"
+},
+{
+"lemma": "יָתוֹם",
+"gloss": "orphan"
+},
+{
+"lemma": "עָנָה",
+"gloss": "afflict"
+},
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+}
+]
+},
+{
+"id": "Exod.22.24a",
+"ref": "Exod.22.24",
+"end": "Exod.22.26",
+"heb": "אִם־כֶּסֶף תַּלְוֶה אֶת־עַמִּי … לֹא־תְשִׂימוּן עָלָיו נֶשֶׁךְ … עַד־בֹּא הַשֶּׁמֶשׁ תְּשִׁיבֶנּוּ לוֹ … וְהָיָה כִּי־יִצְעַק אֵלַי וְשָׁמַעְתִּי כִּי־חַנּוּן אָנִי",
+"gloss": "If you lend money to my people, to the poor with you … you shall not put interest upon him … before the sun goes down you shall return it to him … and when he cries to me I will hear, for I am gracious",
+"claim": "YHWH prohibits charging interest to the poor among His people and requires a pledged cloak to be returned by sunset because it is the borrower's only covering; He declares He will hear the poor man's cry because He is gracious.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־חַנּוּן אָנִי",
+"gloss": "for I am gracious",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.24.13",
+"type": "repetition",
+"note": "הָשֵׁב תָּשִׁיב לוֹ אֶת־הַעֲבוֹט כְּבוֹא הַשֶּׁמֶשׁ",
+"to": [
+"Deut.24.10a"
+]
+},
+{
+"ref": "Lev.25.37",
+"type": "repetition",
+"note": "נֶשֶׁךְ",
+"to": [
+"Lev.25.35a"
+]
+},
+{
+"ref": "Exod.34.6",
+"type": "formula",
+"note": "אֵל רַחוּם וְחַנּוּן",
+"to": [
+"Exod.34.6a"
+]
+}
+],
+"metaCandidate": "Meṣad Ḥashavyahu (Yavneh-Yam) ostracon (confiscated garment); Laws of Eshnunna 18A and Laws of Hammurabi 88-90 (interest)",
+"flag": {
+"reason": "Ketiv 'כסותה' / qere 'כְּסוּתוֹ' (22:26)."
+},
+"meta": [
+{
+"key": "laws_hammurabi",
+"relation": "complicates",
+"note": "LH (§t-u, the gap provisions, and §88-90 in some editions) fixes maximum interest rates (20 percent on silver, 33 1/3 percent on grain), permitting interest rather than prohibiting it. LH §113-116 regulate distraint, without a return-by-sunset rule.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws (Code) of Hammurabi",
+"tier": 2
+},
+{
+"key": "laws_eshnunna",
+"relation": "complicates",
+"note": "LE §18A-21 fix interest rates on silver and grain loans, permitting interest. The difference with the prohibition on charging the poor interest is one of legal outcome.",
+"basis": "direct",
+"uncertain": false,
+"name": "Laws of Eshnunna",
+"tier": 2
+},
+{
+"key": "mesad_hashavyahu",
+"relation": "corroborates",
+"note": "The Mesad Hashavyahu ostracon (late 7th century BCE) records a harvest labourer petitioning an official for the return of his confiscated garment, corroborating concern over the seizure of a poor man's garment. It does not cite law and the grounds for the seizure are unclear.",
+"basis": "direct",
+"uncertain": false,
+"name": "Mesad Hashavyahu (Yavneh-Yam) ostracon",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "לָוָה",
+"gloss": "lend"
+},
+{
+"lemma": "נֶשֶׁךְ",
+"gloss": "interest"
+},
+{
+"lemma": "חָבַל",
+"gloss": "take in pledge"
+},
+{
+"lemma": "עָנִי",
+"gloss": "poor"
+}
+]
+},
+{
+"id": "Exod.22.27a",
+"ref": "Exod.22.27",
+"end": "Exod.22.27",
+"heb": "אֱלֹהִים לֹא תְקַלֵּל וְנָשִׂיא בְעַמְּךָ לֹא תָאֹר",
+"gloss": "God you shall not revile, and a chief among your people you shall not curse",
+"claim": "YHWH prohibits reviling elohim and cursing a chief (nasiʾ) of the people.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "1Kgs.21.10",
+"type": "callback",
+"note": "בֵּרַכְתָּ אֱלֹהִים וָמֶלֶךְ: charge pairing God and ruler",
+"to": [
+"1Kgs.21.8a"
+]
+}
+],
+"divergence": "LXX renders 'אֱלֹהִים' as plural 'gods' (unverified).",
+"flag": {
+"reason": "'אֱלֹהִים' may refer to God or to judges/rulers; the parallel with 'נָשִׂיא' leaves this open."
+},
+"keyTerms": [
+{
+"lemma": "קָלַל",
+"gloss": "curse"
+},
+{
+"lemma": "נָשִׂיא",
+"gloss": "chief"
+},
+{
+"lemma": "אָרַר",
+"gloss": "curse"
+}
+]
+},
+{
+"id": "Exod.22.28a",
+"ref": "Exod.22.28",
+"end": "Exod.22.29",
+"heb": "מְלֵאָתְךָ וְדִמְעֲךָ לֹא תְאַחֵר בְּכוֹר בָּנֶיךָ תִּתֶּן־לִּי כֵּן־תַּעֲשֶׂה לְשֹׁרְךָ לְצֹאנֶךָ … בַּיּוֹם הַשְּׁמִינִי תִּתְּנוֹ־לִי",
+"gloss": "Your fullness and your trickling you shall not delay; the firstborn of your sons you shall give to me; so you shall do with your ox, with your sheep … on the eighth day you shall give it to me",
+"claim": "YHWH commands that produce offerings not be delayed and that the firstborn of sons be given to Him, and likewise the firstborn of oxen and sheep, which stay seven days with the mother and are given on the eighth.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.13.2",
+"type": "repetition",
+"note": "קַדֶּשׁ־לִי כָל־בְּכוֹר",
+"to": [
+"Exod.13.1a"
+]
+},
+{
+"ref": "Lev.22.27",
+"type": "repetition",
+"note": "שִׁבְעַת יָמִים תַּחַת אִמּוֹ וּמִיּוֹם הַשְּׁמִינִי",
+"to": [
+"Lev.22.26a"
+]
+}
+],
+"flag": {
+"reason": "'מְלֵאָתְךָ וְדִמְעֲךָ' are rare terms (probably grain and liquid produce); the manner of 'giving' the firstborn son is not specified here."
+},
+"keyTerms": [
+{
+"lemma": "מְלֵאָה",
+"gloss": "full produce"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+}
+]
+},
+{
+"id": "Exod.22.30a",
+"ref": "Exod.22.30",
+"end": "Exod.22.30",
+"heb": "וְאַנְשֵׁי־קֹדֶשׁ תִּהְיוּן לִי וּבָשָׂר בַּשָּׂדֶה טְרֵפָה לֹא תֹאכֵלוּ לַכֶּלֶב תַּשְׁלִכוּן אֹתוֹ",
+"gloss": "And men of holiness you shall be to me; and flesh torn in the field you shall not eat; to the dog you shall throw it",
+"claim": "YHWH declares that Israel shall be holy people to Him and prohibits eating flesh torn by beasts in the field, which is to be thrown to the dogs.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.19.6",
+"type": "callback",
+"note": "גוֹי קָדוֹשׁ … לִי / אַנְשֵׁי־קֹדֶשׁ … לִי",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Lev.17.15",
+"type": "repetition",
+"note": "נְבֵלָה וּטְרֵפָה",
+"to": [
+"Lev.17.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+},
+{
+"lemma": "טְרֵפָה",
+"gloss": "torn animal"
+},
+{
+"lemma": "כֶּלֶב",
+"gloss": "dog"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.22.30a -> Exod.19.6: אַנְשֵׁי־קֹדֶשׁ"
+]
+},
+{
+"id": "Exod.23.1a",
+"ref": "Exod.23.1",
+"end": "Exod.23.3",
+"heb": "לֹא תִשָּׂא שֵׁמַע שָׁוְא … לֹא־תִהְיֶה אַחֲרֵי־רַבִּים לְרָעֹת … וְדָל לֹא תֶהְדַּר בְּרִיבוֹ",
+"gloss": "You shall not lift up a false report … you shall not be after the many to do evil … and a poor man you shall not favour in his dispute",
+"claim": "YHWH prohibits spreading false reports, joining the wicked as a malicious witness, following the majority to do evil or pervert judgment, and favouring the poor in his lawsuit.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Lev.19.15",
+"type": "repetition",
+"note": "לֹא־תִשָּׂא פְנֵי־דָל וְלֹא תֶהְדַּר פְּנֵי גָדוֹל",
+"to": [
+"Lev.19.15a"
+]
+}
+],
+"flag": {
+"reason": "The syntax of 23:2b ('וְלֹא־תַעֲנֶה עַל־רִב לִנְטֹת אַחֲרֵי רַבִּים לְהַטֹּת') is compressed and its construction uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שֵׁמַע",
+"gloss": "report"
+},
+{
+"lemma": "שָׁוְא",
+"gloss": "falsehood"
+},
+{
+"lemma": "עֵד",
+"gloss": "witness"
+},
+{
+"lemma": "רִיב",
+"gloss": "dispute"
+}
+]
+},
+{
+"id": "Exod.23.4a",
+"ref": "Exod.23.4",
+"end": "Exod.23.5",
+"heb": "כִּי תִפְגַּע שׁוֹר אֹיִבְךָ … הָשֵׁב תְּשִׁיבֶנּוּ לוֹ כִּי־תִרְאֶה חֲמוֹר שֹׂנַאֲךָ רֹבֵץ … עָזֹב תַּעֲזֹב עִמּוֹ",
+"gloss": "If you meet your enemy's ox … you shall surely return it to him; if you see the donkey of one who hates you lying under its load … you shall surely help with him",
+"claim": "YHWH commands returning an enemy's straying ox or donkey and helping to free a hater's donkey collapsed under its load.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/ʾim protasis followed by an apodosis stating the legal consequence"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Deut.22.1",
+"type": "repetition",
+"note": "הָשֵׁב תְּשִׁיבֵם (applied to the brother's ox)",
+"to": [
+"Deut.22.1a"
+]
+}
+],
+"flag": {
+"reason": "'עָזֹב תַּעֲזֹב עִמּוֹ' uses ʿzb, normally 'leave', in an apparent sense 'help/release'; a homonym is likely but the reading is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "אֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "שׁוֹר",
+"gloss": "ox"
+},
+{
+"lemma": "חֲמוֹר",
+"gloss": "donkey"
+},
+{
+"lemma": "שׂוֹנֵא",
+"gloss": "hater"
+}
+]
+},
+{
+"id": "Exod.23.6a",
+"ref": "Exod.23.6",
+"end": "Exod.23.8",
+"heb": "לֹא תַטֶּה מִשְׁפַּט אֶבְיֹנְךָ … וְנָקִי וְצַדִּיק אַל־תַּהֲרֹג כִּי לֹא־אַצְדִּיק רָשָׁע וְשֹׁחַד לֹא תִקָּח כִּי הַשֹּׁחַד יְעַוֵּר פִּקְחִים",
+"gloss": "You shall not pervert the judgment of your poor … and the innocent and righteous do not kill, for I will not justify the wicked; and a bribe you shall not take, for the bribe blinds the open-eyed",
+"claim": "YHWH prohibits perverting justice for the poor, false words, killing the innocent and righteous, and taking bribes, giving as reasons that He will not justify the wicked and that bribes blind the seeing and subvert the words of the righteous.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "apodictic law with motive clauses",
+"criterion": "loʾ/ʾal + yiqtol with ki clauses"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי לֹא־אַצְדִּיק רָשָׁע",
+"gloss": "for I will not justify the wicked",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.16.19",
+"type": "repetition",
+"note": "כִּי הַשֹּׁחַד יְעַוֵּר עֵינֵי חֲכָמִים וִיסַלֵּף דִּבְרֵי צַדִּיקִם",
+"to": [
+"Deut.16.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "justice"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "poor"
+},
+{
+"lemma": "שֹׁחַד",
+"gloss": "bribe"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "Exod.23.9a",
+"ref": "Exod.23.9",
+"end": "Exod.23.9",
+"heb": "וְגֵר לֹא תִלְחָץ וְאַתֶּם יְדַעְתֶּם אֶת־נֶפֶשׁ הַגֵּר כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "And a sojourner you shall not oppress; and you yourselves know the soul of the sojourner, for sojourners you were in the land of Egypt",
+"claim": "YHWH prohibits oppressing the sojourner, stating that Israel knows the sojourner's life because they were sojourners in Egypt.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "apodictic law with motive clause",
+"criterion": "loʾ + yiqtol + ki clause"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"gloss": "for you were sojourners in the land of Egypt",
+"class": "causal",
+"who": "Israel (motive for compliance)"
+}
+],
+"links": [
+{
+"ref": "Exod.22.20",
+"type": "repetition",
+"note": "וְגֵר … תִלְחָצֶנּוּ כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם",
+"to": [
+"Exod.22.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "resident alien"
+},
+{
+"lemma": "לָחַץ",
+"gloss": "oppress"
+},
+{
+"lemma": "נֶפֶשׁ",
+"gloss": "life"
+}
+]
+},
+{
+"id": "Exod.23.10a",
+"ref": "Exod.23.10",
+"end": "Exod.23.11",
+"heb": "וְשֵׁשׁ שָׁנִים תִּזְרַע אֶת־אַרְצֶךָ … וְהַשְּׁבִיעִת תִּשְׁמְטֶנָּה וּנְטַשְׁתָּהּ וְאָכְלוּ אֶבְיֹנֵי עַמֶּךָ",
+"gloss": "And six years you shall sow your land … and the seventh you shall release it and leave it, and the poor of your people shall eat",
+"claim": "YHWH commands sowing the land six years and releasing it in the seventh so that the poor eat and wild animals eat what remains; likewise vineyard and olive grove.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "yiqtol/weqatal commands with stated beneficiaries"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Lev.25.3",
+"type": "repetition",
+"note": "שֵׁשׁ שָׁנִים תִּזְרַע שָׂדֶךָ",
+"to": [
+"Lev.25.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָרַע",
+"gloss": "sow"
+},
+{
+"lemma": "שָׁמַט",
+"gloss": "release"
+},
+{
+"lemma": "אֶבְיוֹן",
+"gloss": "poor"
+},
+{
+"lemma": "כֶּרֶם",
+"gloss": "vineyard"
+}
+]
+},
+{
+"id": "Exod.23.12a",
+"ref": "Exod.23.12",
+"end": "Exod.23.12",
+"heb": "שֵׁשֶׁת יָמִים תַּעֲשֶׂה מַעֲשֶׂיךָ וּבַיּוֹם הַשְּׁבִיעִי תִּשְׁבֹּת לְמַעַן יָנוּחַ שׁוֹרְךָ וַחֲמֹרֶךָ וְיִנָּפֵשׁ בֶּן־אֲמָתְךָ וְהַגֵּר",
+"gloss": "Six days you shall do your work, and on the seventh day you shall cease, so that your ox and your donkey may rest, and the son of your maidservant and the sojourner may be refreshed",
+"claim": "YHWH commands working six days and ceasing on the seventh so that the ox and donkey may rest and the slave-woman's son and the sojourner may be refreshed.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law with purpose clause",
+"criterion": "yiqtol command + lemaʿan + yiqtol"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יָנוּחַ שׁוֹרְךָ וַחֲמֹרֶךָ וְיִנָּפֵשׁ",
+"gloss": "so that your ox and donkey may rest and … be refreshed",
+"class": "purpose",
+"who": "YHWH (as lawgiver), for animals, slaves and sojourners"
+}
+],
+"links": [
+{
+"ref": "Exod.20.9",
+"type": "repetition",
+"note": "שֵׁשֶׁת יָמִים … וּבַיּוֹם הַשְּׁבִיעִי",
+"to": [
+"Exod.20.8a"
+]
+},
+{
+"ref": "Deut.5.14",
+"type": "repetition",
+"note": "לְמַעַן יָנוּחַ עַבְדְּךָ וַאֲמָתְךָ",
+"to": [
+"Deut.5.12a"
+]
+},
+{
+"ref": "Exod.31.17",
+"type": "callback",
+"note": "rare verb: וְיִנָּפֵשׁ / וַיִּנָּפַשׁ",
+"to": [
+"Exod.31.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁבַת",
+"gloss": "cease"
+},
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+},
+{
+"lemma": "גֵּר",
+"gloss": "resident alien"
+}
+]
+},
+{
+"id": "Exod.23.13a",
+"ref": "Exod.23.13",
+"end": "Exod.23.13",
+"heb": "וּבְכֹל אֲשֶׁר־אָמַרְתִּי אֲלֵיכֶם תִּשָּׁמֵרוּ וְשֵׁם אֱלֹהִים אֲחֵרִים לֹא תַזְכִּירוּ לֹא יִשָּׁמַע עַל־פִּיךָ",
+"gloss": "And in all that I have said to you, take heed; and the name of other gods you shall not mention; it shall not be heard on your mouth",
+"claim": "YHWH commands care in all He has said and prohibits invoking or uttering the names of other gods.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Josh.23.7",
+"type": "repetition",
+"note": "וּבְשֵׁם אֱלֹהֵיהֶם לֹא־תַזְכִּירוּ",
+"to": [
+"Josh.23.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+},
+{
+"lemma": "זָכַר",
+"gloss": "invoke"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+}
+]
+},
+{
+"id": "Exod.23.14a",
+"ref": "Exod.23.14",
+"end": "Exod.23.17",
+"heb": "שָׁלֹשׁ רְגָלִים תָּחֹג לִי בַּשָּׁנָה אֶת־חַג הַמַּצּוֹת תִּשְׁמֹר … כַּאֲשֶׁר צִוִּיתִךָ לְמוֹעֵד חֹדֶשׁ הָאָבִיב כִּי־בוֹ יָצָאתָ מִמִּצְרָיִם … שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָּל־זְכוּרְךָ אֶל־פְּנֵי הָאָדֹן יְהוָה",
+"gloss": "Three times you shall hold a feast to me in the year: the feast of unleavened bread you shall keep … as I commanded you, at the appointed time of the month of Abib, for in it you came out of Egypt … three times in the year all your males shall appear before the Lord YHWH",
+"claim": "YHWH commands three annual feasts: unleavened bread for seven days in the month of Abib, as previously commanded, because Israel came out of Egypt in that month, with no one appearing before Him empty-handed; the harvest feast of firstfruits; and the ingathering feast at the year's end; all males are to appear before the Lord YHWH three times a year.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "calendar law",
+"criterion": "numbered list of feasts with yiqtol commands"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־בוֹ יָצָאתָ מִמִּצְרָיִם",
+"gloss": "for in it you came out of Egypt",
+"class": "causal",
+"who": "YHWH (ground of the date)"
+}
+],
+"links": [
+{
+"ref": "Exod.34.18",
+"type": "repetition",
+"note": "אֶת־חַג הַמַּצּוֹת תִּשְׁמֹר … כַּאֲשֶׁר צִוִּיתִךָ לְמוֹעֵד חֹדֶשׁ הָאָבִיב",
+"to": [
+"Exod.34.18a"
+]
+},
+{
+"ref": "Exod.13.4",
+"type": "back_reference",
+"note": "בְּחֹדֶשׁ הָאָבִיב: month of the exodus",
+"to": [
+"Exod.13.3a"
+]
+},
+{
+"ref": "Exod.12.15",
+"type": "back_reference",
+"note": "כַּאֲשֶׁר צִוִּיתִךָ refers to the earlier unleavened-bread command",
+"to": [
+"Exod.12.15a"
+]
+},
+{
+"ref": "Deut.16.16",
+"type": "repetition",
+"note": "שָׁלוֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָל־זְכוּרְךָ … רֵיקָם",
+"to": [
+"Deut.16.16a"
+]
+}
+],
+"metaCandidate": "Agricultural calendar of the Gezer Calendar inscription (harvest and ingathering seasons)",
+"flag": {
+"reason": "'וְלֹא־יֵרָאוּ פָנַי רֵיקָם' and 'יֵרָאֶה … אֶל־פְּנֵי': the niphal vocalisation ('be seen') with 'my face' suggests an underlying qal 'see my face'; reading uncertain."
+},
+"meta": [
+{
+"key": "gezer_calendar",
+"relation": "corroborates",
+"note": "The Gezer Calendar (10th century BCE) lists the agricultural months, including ingathering ('sp), barley harvest and harvest, corroborating the agricultural cycle on which the three feasts are framed. It does not mention festivals.",
+"basis": "inference",
+"uncertain": false,
+"name": "Gezer Calendar",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "רֶגֶל",
+"gloss": "time"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "קָצִיר",
+"gloss": "harvest"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.23.14a -> Exod.12.15: כַּאֲשֶׁר צִוִּיתִךָ"
+]
+},
+{
+"id": "Exod.23.18a",
+"ref": "Exod.23.18",
+"end": "Exod.23.19",
+"heb": "לֹא־תִזְבַּח עַל־חָמֵץ דַּם־זִבְחִי … רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית יְהוָה אֱלֹהֶיךָ לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"gloss": "You shall not sacrifice the blood of my sacrifice with leaven … the first of the firstfruits of your ground you shall bring to the house of YHWH your God; you shall not boil a kid in its mother's milk",
+"claim": "YHWH prohibits offering sacrificial blood with leavened bread and leaving the festal fat until morning, commands bringing the first of the firstfruits to the house of YHWH, and prohibits boiling a kid in its mother's milk.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic law",
+"criterion": "second-person loʾ + yiqtol prohibition or imperative, without condition"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"priority": {
+"heb": "רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ",
+"note": "The 'first/choicest' (reʾshit) of the firstfruits is designated for the house of YHWH.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.34.25",
+"type": "repetition",
+"note": "לֹא־תִשְׁחַט עַל־חָמֵץ דַּם־זִבְחִי",
+"to": [
+"Exod.34.25a"
+]
+},
+{
+"ref": "Exod.34.26",
+"type": "repetition",
+"note": "verbatim: רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ … לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Exod.34.25a"
+]
+},
+{
+"ref": "Deut.14.21",
+"type": "repetition",
+"note": "לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ",
+"to": [
+"Deut.14.21a",
+"Deut.14.21b"
+]
+}
+],
+"metaCandidate": "Ugaritic text KTU 1.23 (formerly read as cooking a kid in milk; reading disputed)",
+"flag": {
+"reason": "'בֵּית יְהוָה' is named though no house of YHWH exists in the narrative setting; recorded as stated."
+},
+"meta": [
+{
+"key": "ugaritic_texts",
+"relation": "silent",
+"note": "KTU 1.23.14 was once read as 'cook a kid in milk', supporting the view that Exodus prohibits a Canaanite rite, but the reading has been challenged (Ratner and Zuckerman 1986). The witness is relevant context but neither attests nor conflicts.",
+"basis": "inference",
+"uncertain": true,
+"name": "Ugaritic texts (KTU / Ras Shamra tablets)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "חָמֵץ",
+"gloss": "leavened bread"
+},
+{
+"lemma": "בִּכּוּרִים",
+"gloss": "firstfruits"
+},
+{
+"lemma": "גְּדִי",
+"gloss": "kid"
+}
+]
+},
+{
+"id": "Exod.23.20a",
+"ref": "Exod.23.20",
+"end": "Exod.23.21",
+"heb": "הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ לִשְׁמָרְךָ בַּדָּרֶךְ … אַל־תַּמֵּר בּוֹ כִּי לֹא יִשָּׂא לְפִשְׁעֲכֶם כִּי שְׁמִי בְּקִרְבּוֹ",
+"gloss": "Behold, I am sending a messenger before you to guard you on the way and to bring you to the place which I have prepared … do not rebel against him, for he will not bear your transgression, for my name is in him",
+"claim": "YHWH declares He is sending a messenger before Israel to guard them and bring them to the prepared place; they must heed and not rebel against him, because he will not forgive their transgression and YHWH's name is in him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"god_nature",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "divine promise",
+"criterion": "first-person divine participle/weqatal statements of future action"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "לִשְׁמָרְךָ בַּדָּרֶךְ וְלַהֲבִיאֲךָ אֶל־הַמָּקוֹם",
+"gloss": "to guard you on the way and to bring you to the place",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.32.34",
+"type": "callback",
+"note": "הִנֵּה מַלְאָכִי יֵלֵךְ לְפָנֶיךָ",
+"to": [
+"Exod.32.34a"
+]
+},
+{
+"ref": "Exod.33.2",
+"type": "callback",
+"note": "וְשָׁלַחְתִּי לְפָנֶיךָ מַלְאָךְ",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"flag": {
+"reason": "The identity of the 'מַלְאָךְ' (human or divine messenger) is not defined; 'שְׁמִי בְּקִרְבּוֹ' is not explained."
+},
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "שָׁמַר",
+"gloss": "guard"
+},
+{
+"lemma": "מָרָה",
+"gloss": "rebel"
+},
+{
+"lemma": "שֵׁם",
+"gloss": "name"
+}
+]
+},
+{
+"id": "Exod.23.22a",
+"ref": "Exod.23.22",
+"end": "Exod.23.23",
+"heb": "כִּי אִם־שָׁמֹעַ תִּשְׁמַע בְּקֹלוֹ … וְאָיַבְתִּי אֶת־אֹיְבֶיךָ … וֶהֱבִיאֲךָ אֶל־הָאֱמֹרִי וְהַחִתִּי וְהַפְּרִזִּי וְהַכְּנַעֲנִי הַחִוִּי וְהַיְבוּסִי וְהִכְחַדְתִּיו",
+"gloss": "For if you surely listen to his voice … then I will be an enemy to your enemies … and he will bring you to the Amorite, the Hittite, the Perizzite, the Canaanite, the Hivite and the Jebusite, and I will efface them",
+"claim": "YHWH promises that if Israel obeys the messenger and does all He says, He will be enemy to their enemies; the messenger will bring them to the Amorites, Hittites, Perizzites, Canaanites, Hivites and Jebusites, and YHWH will efface them.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "conditional divine promise",
+"criterion": "ki ʾim + infinitive absolute protasis, first-person weqatal apodosis"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.3.8",
+"type": "repetition",
+"note": "list of peoples: הַכְּנַעֲנִי וְהַחִתִּי וְהָאֱמֹרִי וְהַפְּרִזִּי וְהַחִוִּי וְהַיְבוּסִי",
+"to": [
+"Exod.3.7a"
+]
+},
+{
+"ref": "Exod.33.2",
+"type": "repetition",
+"note": "list of peoples with מַלְאָךְ",
+"to": [
+"Exod.33.1a"
+]
+}
+],
+"metaCandidate": "Attestation of Amorites (Amurru), Hittites, Jebusites and Canaanites in Egyptian, Hittite and Mesopotamian sources",
+"flag": {
+"reason": "23:22 'בְּקֹלוֹ' (his voice) then 'כֹּל אֲשֶׁר אֲדַבֵּר' (all I speak): the messenger's voice and YHWH's speech are identified; noted, not resolved."
+},
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "אֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "כָּחַד",
+"gloss": "annihilate"
+}
+]
+},
+{
+"id": "Exod.23.24a",
+"ref": "Exod.23.24",
+"end": "Exod.23.26",
+"heb": "לֹא־תִשְׁתַּחֲוֶה לֵאלֹהֵיהֶם … וְשַׁבֵּר תְּשַׁבֵּר מַצֵּבֹתֵיהֶם וַעֲבַדְתֶּם אֵת יְהוָה אֱלֹהֵיכֶם וּבֵרַךְ אֶת־לַחְמְךָ … וַהֲסִרֹתִי מַחֲלָה מִקִּרְבֶּךָ",
+"gloss": "You shall not bow down to their gods … and you shall surely shatter their standing stones; and you shall serve YHWH your God, and he will bless your bread and your water, and I will remove sickness from your midst",
+"claim": "YHWH prohibits worshipping or imitating the peoples' gods and commands demolishing them and shattering their standing stones; He promises that if Israel serves YHWH, He will bless their bread and water, remove sickness, prevent miscarriage and barrenness, and fill out their days.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "command with promise",
+"criterion": "loʾ + yiqtol prohibitions, then weqatal promises"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"links": [
+{
+"ref": "Exod.34.13",
+"type": "repetition",
+"note": "מַצֵּבֹתָם תְּשַׁבֵּרוּן",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Exod.15.26",
+"type": "callback",
+"note": "כָּל־הַמַּחֲלָה … לֹא־אָשִׂים עָלֶיךָ",
+"to": [
+"Exod.15.26a"
+]
+}
+],
+"divergence": "LXX reads first person 'and I will bless' in 23:25 (unverified).",
+"metaCandidate": "Standing stones (massebot) at Canaanite and Israelite sites (Hazor, Gezer, Arad)",
+"flag": {
+"reason": "23:25 shifts from third person 'וּבֵרַךְ' to first person 'וַהֲסִרֹתִי' within YHWH's speech."
+},
+"meta": [
+{
+"key": "tel_arad",
+"relation": "silent",
+"note": "Arad's sanctuary contained standing stones within a Yahwistic shrine that was later decommissioned, attesting the use of masseboth in Judahite cult. It neither attests nor conflicts with the command concerning foreign gods' standing stones; the dating of the decommissioning is debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Tel Arad (Iron Age fortress, sanctuary and ostraca)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+},
+{
+"lemma": "בָּרַךְ",
+"gloss": "bless"
+}
+]
+},
+{
+"id": "Exod.23.27a",
+"ref": "Exod.23.27",
+"end": "Exod.23.30",
+"heb": "אֶת־אֵימָתִי אֲשַׁלַּח לְפָנֶיךָ … וְשָׁלַחְתִּי אֶת־הַצִּרְעָה לְפָנֶיךָ … לֹא אֲגָרְשֶׁנּוּ מִפָּנֶיךָ בְּשָׁנָה אֶחָת פֶּן־תִּהְיֶה הָאָרֶץ שְׁמָמָה … מְעַט מְעַט אֲגָרְשֶׁנּוּ",
+"gloss": "My terror I will send before you … and I will send the hornet before you … I will not drive them out from before you in one year, lest the land become a desolation … little by little I will drive them out",
+"claim": "YHWH promises to send His terror and the hornet to throw the peoples into confusion and drive them out, but not in a single year, lest the land become desolate and wild animals multiply; He will drive them out gradually until Israel increases and possesses the land.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine promise",
+"criterion": "first-person divine yiqtol/weqatal statements of future action"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־תִּהְיֶה הָאָרֶץ שְׁמָמָה וְרַבָּה עָלֶיךָ חַיַּת הַשָּׂדֶה",
+"gloss": "lest the land become a desolation and the beasts of the field multiply against you",
+"class": "negative_purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.7.20",
+"type": "repetition",
+"note": "הַצִּרְעָה",
+"to": [
+"Deut.7.17a"
+]
+},
+{
+"ref": "Deut.7.22",
+"type": "repetition",
+"note": "מְעַט מְעָט … פֶּן־תִּרְבֶּה עָלֶיךָ חַיַּת הַשָּׂדֶה",
+"to": [
+"Deut.7.22a"
+]
+},
+{
+"ref": "Josh.24.12",
+"type": "fulfillment",
+"note": "וָאֶשְׁלַח לִפְנֵיכֶם אֶת־הַצִּרְעָה",
+"to": [
+"Josh.24.11a"
+]
+}
+],
+"flag": {
+"reason": "'הַצִּרְעָה' (hornet? panic? plague?) is a rare word of uncertain meaning."
+},
+"keyTerms": [
+{
+"lemma": "אֵימָה",
+"gloss": "terror"
+},
+{
+"lemma": "צִרְעָה",
+"gloss": "hornet"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.23.31a",
+"ref": "Exod.23.31",
+"end": "Exod.23.31",
+"heb": "וְשַׁתִּי אֶת־גְּבֻלְךָ מִיַּם־סוּף וְעַד־יָם פְּלִשְׁתִּים וּמִמִּדְבָּר עַד־הַנָּהָר כִּי אֶתֵּן בְּיֶדְכֶם אֵת יֹשְׁבֵי הָאָרֶץ",
+"gloss": "And I will set your border from the Sea of Reeds to the Sea of the Philistines, and from the wilderness to the River, for I will give into your hand the inhabitants of the land",
+"claim": "YHWH promises to set Israel's border from the Sea of Reeds to the Sea of the Philistines and from the wilderness to the River, and to give the land's inhabitants into their hand to be driven out.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine promise",
+"criterion": "first-person weqatal + ki clause"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אֶתֵּן בְּיֶדְכֶם אֵת יֹשְׁבֵי הָאָרֶץ",
+"gloss": "for I will give into your hand the inhabitants of the land",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Gen.15.18",
+"type": "callback",
+"note": "border to 'the river' (עַד־הַנָּהָר הַגָּדֹל)",
+"to": [
+"Gen.15.17a"
+]
+},
+{
+"ref": "Deut.11.24",
+"type": "repetition",
+"note": "מִן־הַמִּדְבָּר … מִן־הַנָּהָר",
+"to": [
+"Deut.11.22a"
+]
+}
+],
+"metaCandidate": "Philistine settlement chronology (Sea Peoples, Medinet Habu reliefs); extent of the territory compared with Iron Age borders",
+"flag": {
+"reason": "'הַנָּהָר' is not named; 'יַם־סוּף' and 'הַמִּדְבָּר' are not further located."
+},
+"meta": [
+{
+"key": "philistines_caphtor",
+"relation": "corroborates",
+"note": "Philistine settlement on the southern coastal plain from the 12th century BCE corroborates the association of the Mediterranean coast with the Philistines. The ideal border itself is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Philistines, Caphtor and the Sea Peoples (incl. Medinet Habu reliefs)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+},
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "גָּרַשׁ",
+"gloss": "drive out"
+}
+]
+},
+{
+"id": "Exod.23.32a",
+"ref": "Exod.23.32",
+"end": "Exod.23.33",
+"heb": "לֹא־תִכְרֹת לָהֶם וְלֵאלֹהֵיהֶם בְּרִית לֹא יֵשְׁבוּ בְּאַרְצְךָ פֶּן־יַחֲטִיאוּ אֹתְךָ לִי … כִּי־יִהְיֶה לְךָ לְמוֹקֵשׁ",
+"gloss": "You shall not cut a covenant with them or with their gods; they shall not dwell in your land, lest they make you sin against me … for it will be a snare to you",
+"claim": "YHWH prohibits making a covenant with the peoples or their gods and forbids them to dwell in Israel's land, lest they cause Israel to sin by serving their gods, which would be a snare.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, for Israel",
+"subject": [
+"law",
+"god_purposes"
+],
+"form": {
+"label": "apodictic law with motive clause",
+"criterion": "loʾ + yiqtol + pen + ki clauses"
+},
+"setting": "Sinai; YHWH speaking to Moses after Moses approached the thick darkness (20:21-22)",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יַחֲטִיאוּ אֹתְךָ לִי",
+"gloss": "lest they make you sin against me",
+"class": "negative_purpose",
+"who": "YHWH (as lawgiver)"
+}
+],
+"links": [
+{
+"ref": "Exod.34.12",
+"type": "repetition",
+"note": "פֶּן־תִּכְרֹת בְּרִית לְיוֹשֵׁב הָאָרֶץ … פֶּן־יִהְיֶה לְמוֹקֵשׁ",
+"to": [
+"Exod.34.12a"
+]
+},
+{
+"ref": "Deut.7.2",
+"type": "repetition",
+"note": "לֹא־תִכְרֹת לָהֶם בְּרִית",
+"to": [
+"Deut.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "חָטָא",
+"gloss": "cause to sin"
+},
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+}
+]
+},
+{
+"id": "Exod.24.1a",
+"ref": "Exod.24.1",
+"end": "Exod.24.2",
+"heb": "וְאֶל־מֹשֶׁה אָמַר עֲלֵה אֶל־יְהוָה אַתָּה וְאַהֲרֹן נָדָב וַאֲבִיהוּא וְשִׁבְעִים מִזִּקְנֵי יִשְׂרָאֵל … וְנִגַּשׁ מֹשֶׁה לְבַדּוֹ אֶל־יְהוָה",
+"gloss": "And to Moses he said: Come up to YHWH, you and Aaron, Nadab and Abihu and seventy of the elders of Israel … and Moses alone shall approach YHWH",
+"claim": "The narrator reports a command to Moses to come up to YHWH with Aaron, Nadab, Abihu and seventy elders and bow from afar, with only Moses approaching and the people not ascending.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "Sinai",
+"flag": {
+"reason": "The speaker of 24:1 is unnamed ('וְאֶל־מֹשֶׁה אָמַר') and refers to YHWH in the third person; attribution to YHWH is by context only."
+},
+"keyTerms": [
+{
+"lemma": "עָלָה",
+"gloss": "go up"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "שָׁחָה",
+"gloss": "bow down"
+}
+]
+},
+{
+"id": "Exod.24.3a",
+"ref": "Exod.24.3",
+"end": "Exod.24.3",
+"heb": "וַיְסַפֵּר לָעָם אֵת כָּל־דִּבְרֵי יְהוָה וְאֵת כָּל־הַמִּשְׁפָּטִים וַיַּעַן כָּל־הָעָם קוֹל אֶחָד … נַעֲשֶׂה",
+"gloss": "And he recounted to the people all the words of YHWH and all the judgments, and all the people answered with one voice … we will do",
+"claim": "The narrator states that Moses recounted to the people all YHWH's words and judgments, and the people answered with one voice that they would do all YHWH had spoken.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Sinai camp",
+"links": [
+{
+"ref": "Exod.19.8",
+"type": "repetition",
+"note": "כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה",
+"to": [
+"Exod.19.7a"
+]
+},
+{
+"ref": "Exod.21.1",
+"type": "back_reference",
+"note": "הַמִּשְׁפָּטִים",
+"to": [
+"Exod.21.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "judgment"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Exod.24.4a",
+"ref": "Exod.24.4",
+"end": "Exod.24.6",
+"heb": "וַיִּכְתֹּב מֹשֶׁה אֵת כָּל־דִּבְרֵי יְהוָה … וַיִּבֶן מִזְבֵּחַ תַּחַת הָהָר וּשְׁתֵּים עֶשְׂרֵה מַצֵּבָה לִשְׁנֵים עָשָׂר שִׁבְטֵי יִשְׂרָאֵל",
+"gloss": "And Moses wrote all the words of YHWH … and built an altar under the mountain and twelve standing stones for the twelve tribes of Israel",
+"claim": "The narrator states that Moses wrote all YHWH's words, built an altar below the mountain and twelve standing stones for the twelve tribes, sent young men to offer burnt and peace offerings of bulls, and set half the blood in basins and threw half on the altar.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "foot of Mount Sinai",
+"links": [
+{
+"ref": "Exod.17.14",
+"type": "callback",
+"note": "Moses commanded to write (כְּתֹב … בַּסֵּפֶר)",
+"to": [
+"Exod.17.14a"
+]
+},
+{
+"ref": "Exod.34.27",
+"type": "callback",
+"note": "כְּתָב־לְךָ אֶת־הַדְּבָרִים הָאֵלֶּה",
+"to": [
+"Exod.34.27a"
+]
+}
+],
+"divergence": "LXX reads 'twelve stones' for 'standing stones' (unverified).",
+"metaCandidate": "Standing-stone installations (massebot) in Bronze/Iron Age Levant; covenant ceremonies with sacrifice in ANE treaty practice",
+"keyTerms": [
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "מַצֵּבָה",
+"gloss": "standing stone"
+},
+{
+"lemma": "שֵׁבֶט",
+"gloss": "tribe"
+}
+]
+},
+{
+"id": "Exod.24.7a",
+"ref": "Exod.24.7",
+"end": "Exod.24.8",
+"heb": "וַיִּקַּח סֵפֶר הַבְּרִית וַיִּקְרָא בְּאָזְנֵי הָעָם וַיֹּאמְרוּ כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה וְנִשְׁמָע … הִנֵּה דַם־הַבְּרִית אֲשֶׁר כָּרַת יְהוָה עִמָּכֶם",
+"gloss": "And he took the book of the covenant and read in the ears of the people, and they said: All that YHWH has spoken we will do and we will hear … Behold the blood of the covenant which YHWH has cut with you",
+"claim": "The narrator states that Moses read the book of the covenant to the people, who pledged to do and obey all YHWH spoke; Moses threw the blood on the people and declared it the blood of the covenant YHWH made with them concerning all these words.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"the_text",
+"god_purposes",
+"law"
+],
+"form": {
+"label": "covenant ceremony narrative with direct speech",
+"criterion": "wayyiqtol chain + declaration hinneh dam-habberit"
+},
+"setting": "foot of Mount Sinai",
+"links": [
+{
+"ref": "Exod.19.8",
+"type": "repetition",
+"note": "כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה",
+"to": [
+"Exod.19.7a"
+]
+},
+{
+"ref": "Zech.9.11",
+"type": "callback",
+"note": "rare phrase דַם־בְּרִיתֵךְ",
+"to": [
+"Zech.9.11a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern treaty documents read publicly and deposited (Hittite treaty deposition and reading clauses)",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite treaties include deposition of the tablet before a deity and clauses requiring periodic public reading (e.g. Suppiluliuma I-Shattiwaza), corroborating the form of reading a covenant document; that is the extent of it. The blood rite is not attested, and the relevance of the Hittite form to Exodus is debated.",
+"basis": "direct",
+"uncertain": true,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "שָׁמַע",
+"gloss": "obey"
+}
+]
+},
+{
+"id": "Exod.24.9a",
+"ref": "Exod.24.9",
+"end": "Exod.24.11",
+"heb": "וַיִּרְאוּ אֵת אֱלֹהֵי יִשְׂרָאֵל וְתַחַת רַגְלָיו כְּמַעֲשֵׂה לִבְנַת הַסַּפִּיר … וְאֶל־אֲצִילֵי בְּנֵי יִשְׂרָאֵל לֹא שָׁלַח יָדוֹ וַיֶּחֱזוּ אֶת־הָאֱלֹהִים וַיֹּאכְלוּ וַיִּשְׁתּוּ",
+"gloss": "And they saw the God of Israel, and under his feet as the work of a pavement of sapphire and as the very heavens for purity … and against the nobles of the sons of Israel he did not send his hand; and they beheld God and ate and drank",
+"claim": "The narrator states that Moses, Aaron, Nadab, Abihu and seventy elders went up and saw the God of Israel, with something like a sapphire pavement under His feet, and that God did not lay His hand on these nobles; they beheld God and ate and drank.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "on Mount Sinai",
+"links": [
+{
+"ref": "Exod.24.1",
+"type": "fulfillment",
+"note": "מֹשֶׁה וְאַהֲרֹן נָדָב וַאֲבִיהוּא וְשִׁבְעִים מִזִּקְנֵי יִשְׂרָאֵל",
+"to": [
+"Exod.24.1a"
+]
+},
+{
+"ref": "Exod.33.20",
+"type": "callback",
+"note": "לֹא־יִרְאַנִי הָאָדָם וָחָי: seeing God and living",
+"to": [
+"Exod.33.20a"
+]
+}
+],
+"divergence": "LXX reads 'they saw the place where the God of Israel stood' and in 24:11 'they appeared in the place of God' (unverified).",
+"metaCandidate": "Lapis lazuli ('sappir') as a prestige material in Egyptian and Mesopotamian sources",
+"flag": {
+"reason": "'לִבְנַת הַסַּפִּיר' is rare (brick/pavement of lapis or sapphire); 'אֲצִילֵי' is a rare word; 'לֹא שָׁלַח יָדוֹ' implies a danger the text does not state."
+},
+"keyTerms": [
+{
+"lemma": "רָאָה",
+"gloss": "see"
+},
+{
+"lemma": "סַפִּיר",
+"gloss": "sapphire"
+},
+{
+"lemma": "חָזָה",
+"gloss": "behold"
+},
+{
+"lemma": "אָכַל",
+"gloss": "eat"
+}
+]
+},
+{
+"id": "Exod.24.12a",
+"ref": "Exod.24.12",
+"end": "Exod.24.12",
+"heb": "וְאֶתְּנָה לְךָ אֶת־לֻחֹת הָאֶבֶן וְהַתּוֹרָה וְהַמִּצְוָה אֲשֶׁר כָּתַבְתִּי לְהוֹרֹתָם",
+"gloss": "And I will give you the tablets of stone and the instruction and the commandment which I have written to teach them",
+"claim": "YHWH tells Moses to come up and remain on the mountain, and states that He will give him the stone tablets with the instruction and commandment that YHWH Himself has written for teaching the people.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "Mount Sinai",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהוֹרֹתָם",
+"gloss": "to teach them",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.31.18",
+"type": "fulfillment",
+"note": "לֻחֹת אֶבֶן כְּתֻבִים בְּאֶצְבַּע אֱלֹהִים",
+"to": [
+"Exod.31.18a"
+]
+},
+{
+"ref": "Exod.32.16",
+"type": "repetition",
+"note": "וְהַמִּכְתָּב מִכְתַּב אֱלֹהִים הוּא",
+"to": [
+"Exod.32.15a"
+]
+}
+],
+"flag": {
+"reason": "Whether 'וְהַתּוֹרָה וְהַמִּצְוָה' are on the tablets or additional to them is syntactically ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "לוּחַ",
+"gloss": "tablet"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "instruction"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "Exod.24.13a",
+"ref": "Exod.24.13",
+"end": "Exod.24.14",
+"heb": "וַיָּקָם מֹשֶׁה וִיהוֹשֻׁעַ מְשָׁרְתוֹ וַיַּעַל מֹשֶׁה אֶל־הַר הָאֱלֹהִים … וְהִנֵּה אַהֲרֹן וְחוּר עִמָּכֶם מִי־בַעַל דְּבָרִים יִגַּשׁ אֲלֵהֶם",
+"gloss": "And Moses arose with Joshua his attendant, and Moses went up to the mountain of God … and behold, Aaron and Hur are with you; whoever has a matter, let him approach them",
+"claim": "The narrator states that Moses rose with his attendant Joshua and went up the mountain of God, having told the elders to wait and to bring any disputes to Aaron and Hur.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the elders",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "Mount Sinai",
+"links": [
+{
+"ref": "Exod.17.10",
+"type": "callback",
+"note": "Aaron and Hur named together (אַהֲרֹן וְחוּר)",
+"to": [
+"Exod.17.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מְשָׁרֵת",
+"gloss": "attendant"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+}
+]
+}
+]

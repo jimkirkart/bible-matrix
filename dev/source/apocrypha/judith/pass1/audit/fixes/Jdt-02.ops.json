@@ -1,0 +1,86 @@
+{
+ "unit": "Jdt-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Jdt.9.7",
+   "finding": "ENG 9.7 ends with 'the Lord is thy name', which renders the opening of Greek 9.8.",
+   "reason": "The finding concerns the versification of the English display, not an entry; no entry misstates the text, and the English wording itself is not a digital typo."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.9.19",
+   "finding": "Source numbers the last verse of ch. 9 as 9.19 with no English shown.",
+   "reason": "This is a numbering defect of the source text; the finding records that Jdt.9.19a flags it, and no English can be supplied without inventing data."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.11.1",
+   "finding": "ENG 11.1 has content absent from the OCR-damaged Greek.",
+   "reason": "The Greek is lost to OCR in the source; the finding records that the entry flags it, and supplying the Greek from memory would be invented data."
+  },
+  {
+   "op": "settext",
+   "book": "Jdt",
+   "key": "11.13",
+   "english": "And are resolved to spend the firstfruits of the corn, and the tenths of wine and oil, which they had sanctified, and reserved for the priests that serve in Jerusalem before the face of our God; the which things it is not lawful for any of the people so much as to touch with their hands. [wording corrected; the digital source text reads \"the firstfruits of the the tenths of wine and oil\"]",
+   "reason": "The digital line has dropped 'corn, and' and doubled the article; the Greek τὰς ἀπαρχὰς τοῦ σίτου καὶ τὰς δεκάτας τοῦ οἴνου καὶ τοῦ ἐλαίου confirms the missing words. The printed KJV could not be consulted directly (host blocked), so the restoration rests on the Greek and the KJV's rendering pattern."
+  },
+  {
+   "op": "settext",
+   "book": "Jdt",
+   "key": "12.6",
+   "english": "And sent to Holofernes, saying, Let my lord now command that thine handmaid may go forth unto prayer. [wording corrected; the digital source text reads \"saving\"]",
+   "reason": "'saving' is a digital slip for 'saying' (Greek λέγουσα)."
+  },
+  {
+   "op": "settext",
+   "book": "Jdt",
+   "key": "12.15",
+   "english": "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on the ground for her over against Holofernes, which she had received of Bagoas for her daily use, that she might sit and eat upon them. [wording corrected; the digital source text reads \"far her daily use\"]",
+   "reason": "'far' is a digital slip for 'for' (Greek εἰς τὴν καθημερινὴν δίαιταν αὐτῆς)."
+  },
+  {
+   "op": "settext",
+   "book": "Jdt",
+   "key": "13.2",
+   "english": "And Judith was left alone in the tent, and Holofernes lying along upon his bed: for he was filled with wine. [wording corrected; the digital source text reads \"left along\"]",
+   "reason": "'left along' is a digital slip for 'left alone' (Greek ὑπελείφθη … μόνη); 'lying along' later in the line is the genuine KJV idiom and is kept. The printed KJV could not be consulted directly (host blocked)."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.11.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "σὺ μόνος ἀγαθός states exclusivity ('you alone are good') without comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.11.20a",
+   "field": "priority",
+   "value": null,
+   "reason": "Οὐκ ἔστιν τοιαύτη γυνὴ ἀπʼ ἄκρου ἕως ἄκρου τῆς γῆς denies that any woman is like her without comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Jdt.12.10a",
+   "field": "ambiguity",
+   "value": "οὐχ ὁμιλήσαντες αὐτῇ (12:12) may mean having sexual relations or only keeping company with her; the context of 12:16 supports the sexual sense.",
+   "reason": "The sexual sense of ὁμιλέω was adopted in gloss and claim without disclosing the wider sense 'keep company'."
+  },
+  {
+   "op": "retype",
+   "id": "Jdt.9.7a",
+   "ref": "Exod.15.3",
+   "type": "callback",
+   "reason": "The same unmarked use of Κύριος συντρίβων πολέμους is typed 'callback' at Jdt.16.1a; Judith carries no citation formula, so the type is aligned."
+  },
+  {
+   "op": "nochange",
+   "id": "Jdt.16.1a",
+   "finding": "Exod 15:3 link typed 'callback' here but 'quotation' at Jdt.9.7a.",
+   "reason": "Jdt.16.1a's typing ('callback') is correct for an unmarked use; the inconsistency is resolved by retyping the Jdt.9.7a link to 'callback'."
+  }
+ ],
+ "unitemised": []
+}

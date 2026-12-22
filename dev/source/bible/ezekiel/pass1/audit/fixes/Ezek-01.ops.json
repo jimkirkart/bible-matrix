@@ -1,0 +1,264 @@
+{
+ "unit": "Ezek-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Ezek.3.4a",
+   "field": "gloss",
+   "value": "For not to a people of deep lip ... surely, had I sent you to them, they would listen to you; but the house of Israel will not be willing to listen ... like adamant, harder than flint, I have made your forehead",
+   "reason": "'אִם־לֹא' (3:6) is the asseverative particle ('surely'); the gloss passed over it."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.3.4a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "כְּשָׁמִיר חָזָק מִצֹּר נָתַתִּי מִצְחֶךָ",
+    "note": "YHWH makes Ezekiel's forehead harder than flint ('חָזָק מִצֹּר')."
+   },
+   "reason": "The note added that foreign peoples are 'more willing to listen' than Israel, a comparison not worded in the text; it now states only the explicit comparative of 3:9."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.3.16a",
+   "field": "claim",
+   "value": "After seven days YHWH tells Ezekiel He has made him a watchman for Israel to warn them from Him: if he fails to warn the wicked, the wicked will die in his iniquity and YHWH will require his blood from Ezekiel; if he warns him and he does not turn, he dies but Ezekiel has saved his life; if a righteous man turns from his righteousness and does wrong, and YHWH puts a stumbling-block before him, he will die, his righteous deeds will not be remembered, and if Ezekiel did not warn him his blood will be required from him; but the righteous who heeds the warning not to sin will live.",
+   "reason": "The claim omitted that YHWH puts a stumbling-block before the righteous ('וְנָתַתִּי מִכְשׁוֹל לְפָנָיו') and that his righteous deeds will not be remembered ('וְלֹא תִזָּכַרְןָ צִדְקֹתָו'), both in 3:20."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.5.5a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וַתֶּמֶר אֶת־מִשְׁפָּטַי לְרִשְׁעָה מִן־הַגּוֹיִם",
+    "note": "Jerusalem's wickedness against YHWH's ordinances is said to exceed that of the surrounding nations."
+   },
+   "reason": "The note counted 'set in the midst of the nations' as part of the ranking; that phrase states position, not comparison."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.5.5a",
+   "field": "flag",
+   "value": {
+    "reason": "Textual divergence recorded from memory; unverified at this stage. 'הֲמָנְכֶם' (5.7) is a hard form whose rendering 'more turbulent than' is uncertain."
+   },
+   "reason": "The hard form 'הֲמָנְכֶם' was glossed confidently with no lexical flag."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.5.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "'אֵת אֲשֶׁר לֹא־עָשִׂיתִי וְאֵת אֲשֶׁר־לֹא־אֶעֱשֶׂה כָמֹהוּ עוֹד' (5:9) states that the judgement is unprecedented, without comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.6.11a",
+   "field": "ambiguity",
+   "value": "'מִמִּדְבַּר דִּבְלָתָה' (6:14) may mean 'from the wilderness to Diblah' or, with comparative 'מִן', 'more than the wilderness of Diblah'.",
+   "reason": "The gloss gave one reading without disclosing the comparative one."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezek.7.10a",
+   "ref": "Lev.25.13",
+   "reason": "The link rests on the common verb of returning ('יָשׁוּב' / 'תָּשֻׁבוּ') and the theme of the jubilee, which Ezek 7:10-13 does not name."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.8.1a",
+   "ref": "Ezek.1.27",
+   "note": "'מִמַּרְאֵה מָתְנָיו וּלְמַטָּה' in both; 'כְּעֵין הַחַשְׁמַלָה' (Ezek 8:2) / 'כְּעֵין חַשְׁמַל' (Ezek 1:27)",
+   "reason": "The note quoted 'כְּעֵין הַחַשְׁמַל', which stands in neither verse in that form (Ezek 1:27 has 'כְּעֵין חַשְׁמַל'); both forms are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.8.7a",
+   "ref": "Deut.4.18",
+   "note": "'כָל־תַּבְנִית רֶמֶשׂ' (Ezek 8:10) / 'תַּבְנִית כָּל־רֹמֵשׂ' (Deut 4:18), forms of creeping things as forbidden images",
+   "reason": "The note also quoted 'תַּבְנִית כָּל־בְּהֵמָה', which stands in Deut 4:17, not in the target 4:18."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.8.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "'תּוֹעֵבוֹת גְּדֹלוֹת' (8:13) uses the plain adjective 'great', not a comparative or superlative, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וּמִמִּקְדָּשִׁי תָּחֵלּוּ' (9:6) states where the slaughter begins, a sequence, which the governing rule excludes from rankings."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.4a",
+   "field": "divergence",
+   "value": "Ketiv אלו (qere אֵלָיו) in 9.4 and ketiv על/עיניכם (qere אַל/עֵינְכֶם) in 9.5.",
+   "reason": "The pairs are confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.4a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 9:4-5, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.8a",
+   "field": "priority",
+   "value": null,
+   "reason": "'גָּדוֹל בִּמְאֹד מְאֹד' (9:9) is an intensifier, not a superlative or comparison, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.8a",
+   "field": "divergence",
+   "value": "Ketiv כאשר in 9.11 (qere כְּכֹל אֲשֶׁר).",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.9.8a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged item, the ketiv/qere at 9:11, is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.11.1a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Ezekiel",
+    "mediator": null
+   },
+   "reason": "Ezekiel's first-person reports are typed prophet elsewhere in the unit (for example Ezek.8.1a); the narrator type is reserved for third-person narration, and this entry is a first-person report ('וַתָּבֵא אֹתִי')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.11.13a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Ezekiel",
+    "mediator": null
+   },
+   "reason": "Ezekiel's first-person reports are typed prophet elsewhere in the unit (for example Ezek.8.1a); the narrator type is reserved for third-person narration, and this entry is a first-person report ('כְּהִנָּבְאִי')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.11.22a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Ezekiel",
+    "mediator": null
+   },
+   "reason": "Ezekiel's first-person reports are typed prophet elsewhere in the unit (for example Ezek.8.1a); the narrator type is reserved for third-person narration, and this entry is a first-person report ('וָאֲדַבֵּר אֶל־הַגּוֹלָה')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.12.7a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Ezekiel",
+    "mediator": null
+   },
+   "reason": "Ezekiel's first-person reports are typed prophet elsewhere in the unit (for example Ezek.8.1a); the narrator type is reserved for third-person narration, and this entry is a first-person report ('וָאַעַשׂ כֵּן כַּאֲשֶׁר צֻוֵּיתִי')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.11.14a",
+   "field": "claim",
+   "value": "YHWH tells Ezekiel that the inhabitants of Jerusalem have said of his exiled kinsmen 'get far from YHWH; to us the land is given as a possession', and declares that although he removed them far among the nations and scattered them, he has been to them a sanctuary in small measure in the lands where they went.",
+   "reason": "'רַחֲקוּ' (11:15) is an imperative ('get far'), as the gloss renders; the claim turned it into a statement ('they are far')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.11.17a",
+   "field": "divergence",
+   "value": "Some Hebrew manuscripts, LXX and Syriac reportedly read לֵב אַחֵר 'another heart' or 'new heart' for לֵב אֶחָד in 11.19 (unverified).",
+   "reason": "The divergence was headed 'Ketiv/qere', but no ketiv/qere stands in 11:17-20; the variant reported is versional."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.11.17a",
+   "ref": "Ezek.36.26",
+   "note": "'רוּחַ חֲדָשָׁה', 'לֵב הָאֶבֶן' and 'לֵב בָּשָׂר' in both (Ezek 11:19; 36:26)",
+   "reason": "The note quoted 'הֲסִרֹתִי לֵב הָאֶבֶן', which stands in neither verse in that form (Ezek 36:26 has 'וַהֲסִרֹתִי אֶת־לֵב הָאֶבֶן'); it now quotes the phrases shared verbatim."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ezek.13.8a",
+   "ref": "Ezra.2.62",
+   "reason": "The link rests on the common noun for a writing ('וּבִכְתָב' / 'כְתָבָם') and the theme of exclusion from a register; Ezra 2:62 shares no phrase with Ezek 13:9."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.13.17a",
+   "field": "claim",
+   "value": "YHWH commands Ezekiel to prophesy against the daughters of his people who prophesy from their own heart, pronouncing woe on women who sew 'כְּסָתוֹת' on all the joints of the hands and make 'מִסְפָּחוֹת' for the head of every stature to hunt souls (the nature of both objects is uncertain), who profane him among his people for handfuls of barley and scraps of bread, putting to death souls that should not die and keeping alive souls that should not live by their lies.",
+   "reason": "The claim stated 'bands' and 'veils' as fact, although the entry's own flag calls the nature of 'כְּסָתוֹת' and 'מִסְפָּחוֹת' uncertain."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.14.6a",
+   "ref": "Lev.17.10",
+   "note": "'וְנָתַתִּי פָנַי בָּאִישׁ ... וְהִכְרַתִּיו מִתּוֹךְ עַמִּי' (Ezek 14:8) / 'וְנָתַתִּי פָנַי בַּנֶּפֶשׁ ... וְהִכְרַתִּי אֹתָהּ מִקֶּרֶב עַמָּהּ' (Lev 17:10)",
+   "reason": "The note gave a truncated form ('בָּ...') and only the Leviticus wording; both verses are now quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Ezek.14.9a",
+   "ref": "1Kgs.22.20",
+   "note": "shared root: 'יְפֻתֶּה' and 'פִּתֵּיתִי' (Ezek 14:9) / 'יְפַתֶּה' (1Kgs 22:20), YHWH and the enticing of a prophet",
+   "reason": "The note quoted 'פִּתָּה', which stands in neither verse; it now quotes the forms each verse has and marks the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.16.30a",
+   "field": "divergence",
+   "value": "Ketiv עשיתי / qere עָשִׂית and ketiv הייתי / qere הָיִית in 16.31.",
+   "reason": "The first qere was given as 'עֲשׂוֹתֵךְ'; the OSHB WLC gives 'עָשִׂית'. Both pairs are now confirmed."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.16.30a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "Jerusalem",
+     "ref": "Ezek.16.30",
+     "note": "heart sick; deeds of a domineering harlot; unlike a harlot she scorned payment and gave gifts to her lovers"
+    }
+   ],
+   "reason": "The note called her 'worse than an ordinary harlot', a comparison not worded in 16:30-34, which states a reversal ('הֵפֶךְ')."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.16.30a",
+   "field": "form",
+   "value": {
+    "label": "allegorical oracle (prophetic metaphor of marriage)",
+    "criterion": "exclamation (מָה) and accusation by contrast with the harlot and the adulterous wife ('הֵפֶךְ מִן־הַנָּשִׁים')"
+   },
+   "reason": "The criterion 'comparative accusation' implied comparative wording that the range does not contain."
+  },
+  {
+   "op": "set",
+   "id": "Ezek.16.44a",
+   "field": "priority",
+   "value": null,
+   "reason": "'הַגְּדוֹלָה' and 'הַקְּטַנָּה מִמֵּךְ' (16:46) state the sisters' seniority or size, which the governing rule excludes from rankings."
+  }
+ ],
+ "unitemised": []
+}

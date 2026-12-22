@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Record one finished unit of work on the progress board, then publish it.
+
+Call, the moment a unit (batch, book, item) is finished:
+  python3 /mnt/project-files/status/tools/report_done.py <row> <unit> [--status S] [--note TEXT] [--total N]
+
+  <row>   board row id, e.g. form-content, authorship-links, link-direction
+  <unit>  the id of the finished unit as listed in the row's item file (e.g. c07a, Gen, 1Chr|witnesses|3);
+          an unknown id is added as a new item
+  --status  the unit's new status (default "complete"); "pending", "in progress" and "waiting" count as not done
+  --note    one formal sentence on the result (shown as the item's resolution)
+  --total   the number of units in the row, if the item file does not yet list them all
+
+The script updates /mnt/project-files/status/items/<row>.json and progress/<row>.json under a lock,
+copies them to ~/board-report/<row>/, and prints the single publish_files call to make next.
+A row whose units are all done is marked complete and leaves the board."""
+import json,os,sys,time,argparse,datetime as dt,shutil
+S=os.environ.get('BOARD_STATUS_DIR','/mnt/project-files/status')
+SLUG='d29db5eb-5748-48df-b3e6-c61cfa0a79d1'
+NOTDONE={'pending','in progress','waiting',''}
+a=argparse.ArgumentParser();a.add_argument('row');a.add_argument('unit');a.add_argument('--status',default='complete');a.add_argument('--note',default='');a.add_argument('--total',type=int)
+x=a.parse_args()
+if not x.row.replace('-','').isalnum(): sys.exit('bad row id')
+now=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+lock=f'{S}/progress/.{x.row}.lock'
+for i in range(100):
+    try: fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY); os.close(fd); break
+    except FileExistsError:
+        if time.time()-os.path.getmtime(lock)>60: os.remove(lock)
+        time.sleep(0.3)
+else: sys.exit('board lock busy; retry')
+try:
+    ip=f'{S}/items/{x.row}.json'; pp=f'{S}/progress/{x.row}.json'
+    try: it=json.load(open(ip))
+    except Exception: it={"workstream":x.row,"unit":"units","statuses":["pending","complete"],"note":"","items":[]}
+    try: pr=json.load(open(pp))
+    except Exception: pr={}
+    items=it.setdefault('items',[])
+    u=next((i for i in items if i.get('id')==x.unit),None)
+    if u is None:
+        u=dict(id=x.unit,book='',ref=x.unit,target='',text='',status='pending',resolution='',link=''); items.append(u)
+    u['status']=x.status
+    if x.note: u['resolution']=x.note
+    u['reported']=now
+    if x.status not in it.get('statuses',[]): it.setdefault('statuses',[]).append(x.status)
+    done=sum(1 for i in items if i.get('status','') not in NOTDONE)
+    total=max(len(items),x.total or 0)
+    it['updated']=now
+    pr.update(done=done,total=total,updated=now,section='running',measured=False,
+              status='complete' if done>=total else 'in progress',
+              in_progress=f"{done} of {total} {it.get('unit','units')} done; last reported: {x.unit} ({x.status}) at {now[11:16]} UTC.")
+    for p,d in ((ip,it),(pp,pr)):
+        t=p+'.tmp'; json.dump(d,open(t,'w'),ensure_ascii=False,separators=(',',':')); os.replace(t,p)
+finally:
+    try: os.remove(lock)
+    except Exception: pass
+home=('/home/user' if os.path.isdir('/home/user') else os.path.expanduser('~'))+f'/board-report/{x.row}'; os.makedirs(home+'/items',exist_ok=True); os.makedirs(home+'/progress',exist_ok=True)
+shutil.copy(ip,f'{home}/items/{x.row}.json'); shutil.copy(pp,f'{home}/progress/{x.row}.json')
+print(f"Recorded: {x.row} / {x.unit} = {x.status} ({done} of {total}).")
+print("Now publish, in one call (get the live version first with mcp__claude-artifacts__get_artifact slug "+SLUG+"; on a version conflict, get it again and repeat the same call):")
+print(json.dumps({"tool":"mcp__claude-artifacts__publish_files","slug":SLUG,"base_version":"<version from get_artifact>",
+  "files":[{"as":f"progress/{x.row}.json","path":f"{home}/progress/{x.row}.json"},{"as":f"items/{x.row}.json","path":f"{home}/items/{x.row}.json"}]}))

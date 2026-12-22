@@ -1,0 +1,4111 @@
+[
+{
+"id": "1Sam.18.5a",
+"ref": "1Sam.18.5",
+"end": "1Sam.18.5",
+"heb": "וַיֵּצֵא דָוִד בְּכֹל אֲשֶׁר יִשְׁלָחֶנּוּ שָׁאוּל יַשְׂכִּיל … וַיִּיטַב בְּעֵינֵי כָל־הָעָם וְגַם בְּעֵינֵי עַבְדֵי שָׁאוּל",
+"gloss": "And David went out wherever Saul sent him and prospered … and it was good in the eyes of all the people and also in the eyes of Saul's servants",
+"claim": "The narrator states that David succeeded wherever Saul sent him, was set over the men of war, and pleased all the people and Saul's servants.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "David",
+"ref": "1Sam.18.5",
+"note": "he prospered and was good in the eyes of all"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's service",
+"keyTerms": [
+{
+"lemma": "הִשְׂכִּיל",
+"gloss": "prosper/act wisely"
+}
+]
+},
+{
+"id": "1Sam.18.6a",
+"ref": "1Sam.18.6",
+"end": "1Sam.18.9",
+"heb": "הִכָּה שָׁאוּל באלפו וְדָוִד בְּרִבְבֹתָיו … וְעוֹד לוֹ אַךְ הַמְּלוּכָה",
+"gloss": "Saul has struck his thousands, and David his ten thousands … and what more for him but the kingship?",
+"claim": "The narrator states that women came out singing that Saul struck thousands and David ten thousands; Saul, very angry, says only the kingship is left for David, and eyed David from that day.",
+"speaker": {
+"type": "collective",
+"name": "the women of Israel",
+"mediator": null
+},
+"addressee": "Saul and the returning army",
+"evaluations": [
+{
+"evaluator": "the women",
+"of": "Saul and David",
+"ref": "1Sam.18.7",
+"note": "credit David with ten thousands, Saul with thousands"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "victory song and narrative",
+"criterion": "antiphonal parallel couplet with narrative frame"
+},
+"setting": "return from the Philistine battle",
+"priority": {
+"kind": "ranking",
+"heb": "הִכָּה שָׁאוּל באלפו וְדָוִד בְּרִבְבֹתָיו",
+"note": "the song ascribes ten thousands to David against thousands to Saul, a ranking Saul himself draws out"
+},
+"links": [
+{
+"ref": "1Sam.21.12",
+"type": "repetition",
+"note": "הִכָּה שָׁאוּל באלפו וְדָוִד ברבבתו",
+"to": [
+"1Sam.21.11a"
+]
+},
+{
+"ref": "1Sam.29.5",
+"type": "repetition",
+"note": "the same song quoted by the Philistine commanders",
+"to": [
+"1Sam.29.1a"
+]
+}
+],
+"divergence": "Ketiv לשור / qere לָשִׁיר (18:6), ketiv באלפו / qere בַּאֲלָפָו (18:7), ketiv עון / qere עוֹיֵן (18:9); LXX (Vaticanus) lacks parts of 18:6-11; unverified",
+"keyTerms": [
+{
+"lemma": "אֶלֶף",
+"gloss": "thousand"
+},
+{
+"lemma": "רְבָבָה",
+"gloss": "ten thousand"
+},
+{
+"lemma": "מְלוּכָה",
+"gloss": "kingship"
+}
+]
+},
+{
+"id": "1Sam.18.10a",
+"ref": "1Sam.18.10",
+"end": "1Sam.18.11",
+"heb": "וַתִּצְלַח רוּחַ אֱלֹהִים רָעָה אֶל־שָׁאוּל וַיִּתְנַבֵּא בְתוֹךְ־הַבַּיִת … וַיָּטֶל שָׁאוּל אֶת־הַחֲנִית",
+"gloss": "and an evil spirit of God rushed upon Saul and he prophesied in the midst of the house … and Saul hurled the spear",
+"claim": "The narrator states that the next day an evil spirit of God rushed on Saul and he prophesied in the house while David played; Saul hurled his spear to pin David to the wall, and David evaded him twice.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's house",
+"links": [
+{
+"ref": "1Sam.19.9",
+"type": "repetition",
+"note": "evil spirit, spear in hand, David playing: וְדָוִד מְנַגֵּן בְּיָד",
+"to": [
+"1Sam.19.8a"
+]
+},
+{
+"ref": "1Sam.16.14",
+"type": "callback",
+"note": "רוּחַ־רָעָה מֵאֵת יְהוָה",
+"to": [
+"1Sam.16.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ רָעָה",
+"gloss": "evil spirit"
+},
+{
+"lemma": "הִתְנַבֵּא",
+"gloss": "prophesy"
+},
+{
+"lemma": "חֲנִית",
+"gloss": "spear"
+}
+]
+},
+{
+"id": "1Sam.18.12a",
+"ref": "1Sam.18.12",
+"end": "1Sam.18.16",
+"heb": "וַיִּרָא שָׁאוּל מִלִּפְנֵי דָוִד כִּי־הָיָה יְהוָה עִמּוֹ וּמֵעִם שָׁאוּל סָר … וַיְהִי דָוִד לְכָל־דָּרְכָו מַשְׂכִּיל וַיהוָה עִמּוֹ",
+"gloss": "And Saul was afraid of David because YHWH was with him and had departed from Saul … and David was prospering in all his ways, and YHWH was with him",
+"claim": "The narrator states that Saul feared David because YHWH was with David and had left Saul; Saul made him commander of a thousand, David succeeded in all his ways, Saul dreaded him, and all Israel and Judah loved him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "David",
+"ref": "1Sam.18.14",
+"note": "prospering in all his ways, YHWH with him"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's service",
+"links": [
+{
+"ref": "1Sam.16.18",
+"type": "repetition",
+"note": "וַיהוָה עִמּוֹ",
+"to": [
+"1Sam.16.17a"
+]
+},
+{
+"ref": "1Sam.16.14",
+"type": "callback",
+"note": "root סור: רוּחַ יְהוָה סָרָה מֵעִם שָׁאוּל",
+"to": [
+"1Sam.16.14a"
+]
+}
+],
+"divergence": "LXX (Vaticanus) lacks part of 18:12; unverified",
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "הִשְׂכִּיל",
+"gloss": "prosper"
+},
+{
+"lemma": "גּוּר",
+"gloss": "dread"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Sam.18.12a -> 1Sam.16.14: סור"
+]
+},
+{
+"id": "1Sam.18.17a",
+"ref": "1Sam.18.17",
+"end": "1Sam.18.19",
+"heb": "הִנֵּה בִתִּי הַגְּדוֹלָה מֵרַב אֹתָהּ אֶתֶּן־לְךָ לְאִשָּׁה … וְשָׁאוּל אָמַר אַל־תְּהִי יָדִי בּוֹ וּתְהִי־בוֹ יַד־פְּלִשְׁתִּים",
+"gloss": "Look, my elder daughter Merab, her I will give to you as wife … and Saul said, Let not my hand be on him, but let the hand of the Philistines be on him",
+"claim": "Saul offers Merab to David if he fights YHWH's battles, intending that the Philistines kill him; David asks who he is to become the king's son-in-law; Merab is given instead to Adriel the Meholathite.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Saul's court",
+"purposes": [
+{
+"marker": "other",
+"heb": "וּתְהִי־בוֹ יַד־פְּלִשְׁתִּים",
+"gloss": "but let the hand of the Philistines be on him",
+"class": "purpose",
+"who": "Saul"
+}
+],
+"divergence": "LXX (Vaticanus) lacks 18:17-19; unverified",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+},
+{
+"lemma": "חָתָן",
+"gloss": "son-in-law"
+},
+{
+"lemma": "מִלְחֲמוֹת יְהוָה",
+"gloss": "battles of YHWH"
+}
+]
+},
+{
+"id": "1Sam.18.20a",
+"ref": "1Sam.18.20",
+"end": "1Sam.18.21",
+"heb": "וַתֶּאֱהַב מִיכַל בַּת־שָׁאוּל אֶת־דָּוִד … אֶתְּנֶנָּה לּוֹ וּתְהִי־לוֹ לְמוֹקֵשׁ",
+"gloss": "And Michal daughter of Saul loved David … I will give her to him that she may be a snare to him",
+"claim": "The narrator states that Michal loved David, which pleased Saul, who planned to give her to David as a snare so the Philistines would kill him.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "himself; David",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with interior speech",
+"criterion": "וַיֹּאמֶר of Saul's intention"
+},
+"setting": "Saul's court",
+"purposes": [
+{
+"marker": "other",
+"heb": "וּתְהִי־לוֹ לְמוֹקֵשׁ",
+"gloss": "that she may be a snare to him",
+"class": "purpose",
+"who": "Saul"
+}
+],
+"flag": {
+"reason": "בִּשְׁתַּיִם תִּתְחַתֵּן בִּי (by two/a second time you will be my son-in-law) is obscure"
+},
+"keyTerms": [
+{
+"lemma": "אָהַב",
+"gloss": "love"
+},
+{
+"lemma": "מוֹקֵשׁ",
+"gloss": "snare"
+}
+]
+},
+{
+"id": "1Sam.18.22a",
+"ref": "1Sam.18.22",
+"end": "1Sam.18.24",
+"heb": "הַנְקַלָּה בְעֵינֵיכֶם הִתְחַתֵּן בַּמֶּלֶךְ וְאָנֹכִי אִישׁ־רָשׁ וְנִקְלֶה",
+"gloss": "Is it a light thing in your eyes to become son-in-law to the king, when I am a poor man and lightly esteemed?",
+"claim": "Saul's servants tell David privately that the king delights in him; David replies that becoming the king's son-in-law is no light thing for a poor, insignificant man; they report this to Saul.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Saul's servants",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Saul's court",
+"keyTerms": [
+{
+"lemma": "רָשׁ",
+"gloss": "poor"
+},
+{
+"lemma": "נִקְלֶה",
+"gloss": "lightly esteemed"
+},
+{
+"lemma": "הִתְחַתֵּן",
+"gloss": "become son-in-law"
+}
+]
+},
+{
+"id": "1Sam.18.25a",
+"ref": "1Sam.18.25",
+"end": "1Sam.18.27",
+"heb": "אֵין־חֵפֶץ לַמֶּלֶךְ בְּמֹהַר כִּי בְּמֵאָה עָרְלוֹת פְּלִשְׁתִּים לְהִנָּקֵם בְּאֹיְבֵי הַמֶּלֶךְ … וַיָּבֵא דָוִד אֶת־עָרְלֹתֵיהֶם",
+"gloss": "The king has no desire for bride-price but for a hundred foreskins of the Philistines, to be avenged on the king's enemies … and David brought their foreskins",
+"claim": "Saul asks as bride-price a hundred Philistine foreskins, ostensibly to take vengeance on his enemies but planning David's death; David kills two hundred, delivers them in full, and Saul gives him Michal as wife.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "David, via servants",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "כֹּה־תֹאמְרוּ message followed by wayyiqtol fulfilment"
+},
+"setting": "Saul's court",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְהִנָּקֵם בְּאֹיְבֵי הַמֶּלֶךְ",
+"gloss": "to be avenged on the king's enemies",
+"class": "purpose",
+"who": "Saul (stated)"
+},
+{
+"marker": "other",
+"heb": "וְשָׁאוּל חָשַׁב לְהַפִּיל אֶת־דָּוִד בְּיַד־פְּלִשְׁתִּים",
+"gloss": "and Saul planned to make David fall by the hand of the Philistines",
+"class": "purpose",
+"who": "Saul (actual, per narrator)"
+}
+],
+"divergence": "LXX reads one hundred for two hundred in 18:27; unverified",
+"flag": {
+"reason": "וְלֹא מָלְאוּ הַיָּמִים (and the days were not fulfilled) refers to an unstated deadline"
+},
+"keyTerms": [
+{
+"lemma": "מֹהַר",
+"gloss": "bride-price"
+},
+{
+"lemma": "עָרְלָה",
+"gloss": "foreskin"
+},
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+}
+]
+},
+{
+"id": "1Sam.18.28a",
+"ref": "1Sam.18.28",
+"end": "1Sam.18.30",
+"heb": "וַיַּרְא שָׁאוּל וַיֵּדַע כִּי יְהוָה עִם־דָּוִד … וַיְהִי שָׁאוּל אֹיֵב אֶת־דָּוִד כָּל־הַיָּמִים … שָׂכַל דָּוִד מִכֹּל עַבְדֵי שָׁאוּל",
+"gloss": "And Saul saw and knew that YHWH was with David … and Saul was an enemy to David all the days … David prospered more than all the servants of Saul",
+"claim": "The narrator states that Saul knew YHWH was with David and that Michal loved him, so he feared David more and was his enemy always; whenever the Philistine commanders came out, David succeeded more than all Saul's servants and his name became highly esteemed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Saul",
+"ref": "1Sam.18.29",
+"note": "Saul was David's enemy all the days"
+},
+{
+"evaluator": "narrator",
+"of": "David",
+"ref": "1Sam.18.30",
+"note": "his name was greatly esteemed"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's service",
+"priority": {
+"kind": "ranking",
+"heb": "שָׂכַל דָּוִד מִכֹּל עַבְדֵי שָׁאוּל",
+"note": "David's success is ranked above that of all Saul's servants"
+},
+"keyTerms": [
+{
+"lemma": "אֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "שָׂכַל",
+"gloss": "prosper"
+},
+{
+"lemma": "יָקַר",
+"gloss": "be esteemed"
+}
+]
+},
+{
+"id": "1Sam.19.1a",
+"ref": "1Sam.19.1",
+"end": "1Sam.19.3",
+"heb": "וַיְדַבֵּר שָׁאוּל אֶל־יוֹנָתָן בְּנוֹ וְאֶל־כָּל־עֲבָדָיו לְהָמִית אֶת־דָּוִד וִיהוֹנָתָן בֶּן־שָׁאוּל חָפֵץ בְּדָוִד מְאֹד",
+"gloss": "And Saul spoke to Jonathan his son and to all his servants to kill David, and Jonathan son of Saul delighted greatly in David",
+"claim": "The narrator states that Saul told Jonathan and his servants to kill David; Jonathan, who delighted in David, warned him to hide while he spoke to his father for him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's court",
+"keyTerms": [
+{
+"lemma": "הֵמִית",
+"gloss": "kill"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "delight"
+}
+]
+},
+{
+"id": "1Sam.19.4a",
+"ref": "1Sam.19.4",
+"end": "1Sam.19.7",
+"heb": "אַל־יֶחֱטָא הַמֶּלֶךְ בְּעַבְדּוֹ בְדָוִד כִּי לוֹא חָטָא לָךְ … וַיַּעַשׂ יְהוָה תְּשׁוּעָה גְדוֹלָה לְכָל־יִשְׂרָאֵל … וְלָמָּה תֶחֱטָא בְּדָם נָקִי",
+"gloss": "Let not the king sin against his servant David, for he has not sinned against you … and YHWH worked a great salvation for all Israel … why then would you sin against innocent blood?",
+"claim": "Jonathan urges Saul not to sin against David, who has not sinned and risked his life killing the Philistine when YHWH gave Israel great salvation; Saul swears by YHWH that David will not be killed, and David is restored to his presence.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "Jonathan",
+"of": "David",
+"ref": "1Sam.19.4",
+"note": "he has not sinned against you; his deeds are very good for you"
+},
+{
+"evaluator": "narrator",
+"of": "Jonathan",
+"ref": "1Sam.19.4",
+"note": "spoke good of David"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "the field, Saul's court",
+"links": [
+{
+"ref": "1Sam.14.45",
+"type": "callback",
+"note": "תְּשׁוּעָה/יְשׁוּעָה גְדוֹלָה ... בְּיִשְׂרָאֵל said of Jonathan's own victory",
+"to": [
+"1Sam.14.45a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "דָּם נָקִי",
+"gloss": "innocent blood"
+},
+{
+"lemma": "חִנָּם",
+"gloss": "without cause"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.19.4a -> 1Sam.14.45: תְּשׁוּעָה"
+]
+},
+{
+"id": "1Sam.19.8a",
+"ref": "1Sam.19.8",
+"end": "1Sam.19.10",
+"heb": "וַתְּהִי רוּחַ יְהוָה רָעָה אֶל־שָׁאוּל … וַיְבַקֵּשׁ שָׁאוּל לְהַכּוֹת בַּחֲנִית בְּדָוִד וּבַקִּיר",
+"gloss": "and an evil spirit of YHWH came upon Saul … and Saul sought to strike David and the wall with the spear",
+"claim": "The narrator states that after David again defeated the Philistines, an evil spirit of YHWH came on Saul; while David played, Saul tried to pin him to the wall with the spear, and David fled that night.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's house",
+"links": [
+{
+"ref": "1Sam.18.10",
+"type": "repetition",
+"note": "evil spirit, David playing, spear: אַכֶּה בְדָוִד וּבַקִּיר",
+"to": [
+"1Sam.18.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "רוּחַ רָעָה",
+"gloss": "evil spirit"
+},
+{
+"lemma": "חֲנִית",
+"gloss": "spear"
+},
+{
+"lemma": "נִמְלַט",
+"gloss": "escape"
+}
+]
+},
+{
+"id": "1Sam.19.11a",
+"ref": "1Sam.19.11",
+"end": "1Sam.19.12",
+"heb": "אִם־אֵינְךָ מְמַלֵּט אֶת־נַפְשְׁךָ הַלַּיְלָה מָחָר אַתָּה מוּמָת וַתֹּרֶד מִיכַל אֶת־דָּוִד בְּעַד הַחַלּוֹן",
+"gloss": "If you do not save your life tonight, tomorrow you will be put to death; and Michal let David down through the window",
+"claim": "Saul sends messengers to watch David's house and kill him in the morning; Michal warns David and lets him down through the window, and he escapes.",
+"speaker": {
+"type": "human",
+"name": "Michal",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with embedded speech",
+"criterion": "wayyiqtol chain"
+},
+"setting": "David's house at night",
+"keyTerms": [
+{
+"lemma": "מִלֵּט",
+"gloss": "save"
+},
+{
+"lemma": "חַלּוֹן",
+"gloss": "window"
+}
+]
+},
+{
+"id": "1Sam.19.13a",
+"ref": "1Sam.19.13",
+"end": "1Sam.19.17",
+"heb": "וַתִּקַּח מִיכַל אֶת־הַתְּרָפִים וַתָּשֶׂם אֶל־הַמִּטָּה … הוּא־אָמַר אֵלַי שַׁלְּחִנִי לָמָה אֲמִיתֵךְ",
+"gloss": "And Michal took the teraphim and put it on the bed … He said to me, Let me go; why should I kill you?",
+"claim": "Michal places the teraphim in the bed with goats' hair and tells Saul's messengers David is ill; when the ruse is discovered and Saul accuses her of deceiving him, she claims David threatened to kill her.",
+"speaker": {
+"type": "human",
+"name": "Michal",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "Michal",
+"ref": "1Sam.19.17",
+"note": "why have you deceived me (רִמִּיתִנִי)"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain with closing exchange"
+},
+"setting": "David's house",
+"metaCandidate": "Teraphim/household figurines in Iron Age domestic contexts",
+"flag": {
+"reason": "Meaning of כְּבִיר הָעִזִּים is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "תְּרָפִים",
+"gloss": "teraphim"
+},
+{
+"lemma": "רִמָּה",
+"gloss": "deceive"
+},
+{
+"lemma": "כְּבִיר",
+"gloss": "quilt/net"
+}
+]
+},
+{
+"id": "1Sam.19.18a",
+"ref": "1Sam.19.18",
+"end": "1Sam.19.21",
+"heb": "וַיַּרְא אֶת־לַהֲקַת הַנְּבִיאִים נִבְּאִים וּשְׁמוּאֵל עֹמֵד נִצָּב עֲלֵיהֶם וַתְּהִי עַל־מַלְאֲכֵי שָׁאוּל רוּחַ אֱלֹהִים וַיִּתְנַבְּאוּ גַּם־הֵמָּה",
+"gloss": "and he saw the company of the prophets prophesying and Samuel standing set over them, and the spirit of God came upon Saul's messengers and they also prophesied",
+"claim": "The narrator states that David fled to Samuel at Ramah and they stayed at Naioth; three sets of messengers sent by Saul to seize David met the prophets prophesying under Samuel and themselves prophesied by the spirit of God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Naioth in Ramah",
+"divergence": "Ketiv בנוית / qere בְּנָיוֹת (19:18-19); unverified",
+"flag": {
+"reason": "לַהֲקַת is a hapax (usually read as 'company')"
+},
+"keyTerms": [
+{
+"lemma": "לַהֲקָה",
+"gloss": "company"
+},
+{
+"lemma": "נִבָּא",
+"gloss": "prophesy"
+},
+{
+"lemma": "רוּחַ אֱלֹהִים",
+"gloss": "spirit of God"
+}
+]
+},
+{
+"id": "1Sam.19.22a",
+"ref": "1Sam.19.22",
+"end": "1Sam.19.24",
+"heb": "וַיִּפְשַׁט גַּם־הוּא בְּגָדָיו וַיִּתְנַבֵּא גַם־הוּא לִפְנֵי שְׁמוּאֵל וַיִּפֹּל עָרֹם … עַל־כֵּן יֹאמְרוּ הֲגַם שָׁאוּל בַּנְּבִיאִם",
+"gloss": "and he too stripped off his clothes and he too prophesied before Samuel and lay naked … therefore they say, Is Saul too among the prophets?",
+"claim": "The narrator states that Saul himself went to Naioth, the spirit of God came on him and he prophesied, stripped and lay naked before Samuel a day and a night, and that this is why the saying 'Is Saul also among the prophets?' arose.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with etiology",
+"criterion": "עַל־כֵּן יֹאמְרוּ formula explaining a saying"
+},
+"setting": "Naioth in Ramah",
+"links": [
+{
+"ref": "1Sam.10.12",
+"type": "repetition",
+"note": "עַל־כֵּן הָיְתָה לְמָשָׁל הֲגַם שָׁאוּל בַּנְּבִאִים",
+"to": [
+"1Sam.10.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עָרֹם",
+"gloss": "naked"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "מָשָׁל",
+"gloss": "saying"
+}
+]
+},
+{
+"id": "1Sam.20.1a",
+"ref": "1Sam.20.1",
+"end": "1Sam.20.3",
+"heb": "מֶה עָשִׂיתִי מֶה־עֲוֺנִי וּמֶה־חַטָּאתִי לִפְנֵי אָבִיךָ … וְאוּלָם חַי־יְהוָה וְחֵי נַפְשֶׁךָ כִּי כְפֶשַׂע בֵּינִי וּבֵין הַמָּוֶת",
+"gloss": "What have I done? What is my iniquity and what my sin before your father … But as YHWH lives and as your soul lives, there is but a step between me and death",
+"claim": "David asks Jonathan what his sin is that Saul seeks his life; Jonathan denies his father would hide this; David swears that Saul is concealing it because of Jonathan's favour, and that he is a step from death.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Jonathan",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "after flight from Naioth",
+"divergence": "Ketiv לו עשה / qere לֹא־יַעֲשֶׂה in 20:2; unverified",
+"keyTerms": [
+{
+"lemma": "עָוֹן",
+"gloss": "iniquity"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "פֶּשַׂע",
+"gloss": "step"
+}
+]
+},
+{
+"id": "1Sam.20.4a",
+"ref": "1Sam.20.4",
+"end": "1Sam.20.8",
+"heb": "וְעָשִׂיתָ חֶסֶד עַל־עַבְדֶּךָ כִּי בִּבְרִית יְהוָה הֵבֵאתָ אֶת־עַבְדְּךָ עִמָּךְ וְאִם־יֶשׁ־בִּי עָוֺן הֲמִיתֵנִי אַתָּה",
+"gloss": "and you shall do kindness to your servant, for into a covenant of YHWH you brought your servant with you; and if there is iniquity in me, kill me yourself",
+"claim": "David proposes to absent himself from the new-moon meal so Jonathan can test Saul's reaction by the excuse of a yearly family sacrifice in Bethlehem, appealing to the covenant of YHWH between them for kindness.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Jonathan",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by ויאמר"
+},
+"setting": "before the new moon",
+"links": [
+{
+"ref": "1Sam.18.3",
+"type": "back_reference",
+"note": "the covenant Jonathan cut with David: וַיִּכְרֹת יְהוֹנָתָן וְדָוִד בְּרִית",
+"to": [
+"1Sam.18.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness"
+},
+{
+"lemma": "בְּרִית יְהוָה",
+"gloss": "covenant of YHWH"
+},
+{
+"lemma": "חֹדֶשׁ",
+"gloss": "new moon"
+}
+]
+},
+{
+"id": "1Sam.20.9a",
+"ref": "1Sam.20.9",
+"end": "1Sam.20.11",
+"heb": "חָלִילָה לָּךְ כִּי אִם־יָדֹעַ אֵדַע כִּי־כָלְתָה הָרָעָה מֵעִם אָבִי לָבוֹא עָלֶיךָ וְלֹא אֹתָהּ אַגִּיד לָךְ",
+"gloss": "Far be it from you! For if I surely knew that evil was determined by my father to come upon you, would I not tell it to you?",
+"claim": "Jonathan assures David he would tell him if Saul had determined evil against him; David asks who will tell him if Saul answers harshly; they go out to the field.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "the field near Saul's residence, at the new moon",
+"keyTerms": [
+{
+"lemma": "כָּלָה",
+"gloss": "be determined"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "1Sam.20.12a",
+"ref": "1Sam.20.12",
+"end": "1Sam.20.17",
+"heb": "וִיהִי יְהוָה עִמָּךְ כַּאֲשֶׁר הָיָה עִם־אָבִי … וְלֹא־תַכְרִת אֶת־חַסְדְּךָ מֵעִם בֵּיתִי עַד־עוֹלָם … כִּי־אַהֲבַת נַפְשׁוֹ אֲהֵבוֹ",
+"gloss": "and may YHWH be with you as He was with my father … and do not cut off your kindness from my house forever … for with the love of his own soul he loved him",
+"claim": "Jonathan swears by YHWH to sound out Saul and inform David, wishes YHWH to be with David as with Saul, asks David to show YHWH's kindness to him and never cut it off from his house when YHWH cuts off David's enemies; he makes a covenant with David's house and has David swear again out of love.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "oath speech",
+"criterion": "self-imprecation כֹּה־יַעֲשֶׂה יְהוָה with conditional clauses"
+},
+"setting": "the field near Saul's residence, at the new moon",
+"links": [
+{
+"ref": "1Sam.18.1",
+"type": "repetition",
+"note": "loving him כְּנַפְשׁוֹ",
+"to": [
+"1Sam.18.1a"
+]
+}
+],
+"ambiguity": "Jonathan's words assume YHWH will cut off David's enemies without naming them",
+"flag": {
+"reason": "Syntax of 20:12 (oath without verb), 20:14-15 (וְלֹא אִם ... וְלֹא) and 20:16 (וּבִקֵּשׁ יְהוָה מִיַּד אֹיְבֵי דָוִד) is difficult; LXX differs; unverified"
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "kindness"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off/cut (covenant)"
+},
+{
+"lemma": "אַהֲבָה",
+"gloss": "love"
+}
+]
+},
+{
+"id": "1Sam.20.18a",
+"ref": "1Sam.20.18",
+"end": "1Sam.20.23",
+"heb": "וְהַדָּבָר אֲשֶׁר דִּבַּרְנוּ אֲנִי וָאָתָּה הִנֵּה יְהוָה בֵּינִי וּבֵינְךָ עַד־עוֹלָם",
+"gloss": "And the word which we have spoken, I and you, look, YHWH is between me and you forever",
+"claim": "Jonathan arranges an arrow signal for the third day at the stone Ezel: 'the arrows are this side' means safety, 'beyond you' means YHWH has sent David away; he declares YHWH witness between them forever.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "direct speech with conditional instructions",
+"criterion": "אִם ... וְאִם"
+},
+"setting": "the field near Saul's residence, at the new moon",
+"flag": {
+"reason": "הָאֶבֶן הָאָזֶל (the stone Ezel) is obscure; LXX reads 'that mound'"
+},
+"keyTerms": [
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+},
+{
+"lemma": "שִׁלַּח",
+"gloss": "send away"
+}
+]
+},
+{
+"id": "1Sam.20.24a",
+"ref": "1Sam.20.24",
+"end": "1Sam.20.26",
+"heb": "וְלֹא־דִבֶּר שָׁאוּל מְאוּמָה בַּיּוֹם הַהוּא כִּי אָמַר מִקְרֶה הוּא בִּלְתִּי טָהוֹר הוּא כִּי־לֹא טָהוֹר",
+"gloss": "And Saul said nothing that day, for he said, It is an occurrence; he is not clean, surely not clean",
+"claim": "The narrator states that at the new-moon meal David's seat was empty but Saul said nothing the first day, thinking something had happened to make David ritually unclean.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Saul's table at the new moon",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "בִּלְתִּי טָהוֹר הוּא",
+"gloss": "he is not clean",
+"class": "content",
+"who": "Saul (his supposition)"
+}
+],
+"flag": {
+"reason": "בִּלְתִּי here negates an adjective within reported thought and is not a purpose clause; class 'content' chosen for want of a negation class"
+},
+"keyTerms": [
+{
+"lemma": "טָהוֹר",
+"gloss": "clean"
+},
+{
+"lemma": "מִקְרֶה",
+"gloss": "occurrence"
+}
+]
+},
+{
+"id": "1Sam.20.27a",
+"ref": "1Sam.20.27",
+"end": "1Sam.20.29",
+"heb": "שַׁלְּחֵנִי נָא כִּי זֶבַח מִשְׁפָּחָה לָנוּ בָּעִיר וְהוּא צִוָּה־לִי אָחִי",
+"gloss": "Let me go, please, for we have a family sacrifice in the city, and my brother commanded me",
+"claim": "On the second day Saul asks why the son of Jesse is absent; Jonathan answers that David asked leave to attend a family sacrifice in Bethlehem at his brother's command.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Saul's table, second day",
+"links": [
+{
+"ref": "1Sam.20.6",
+"type": "repetition",
+"note": "נִשְׁאֹל נִשְׁאַל ... בֵּית לֶחֶם",
+"to": [
+"1Sam.20.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זֶבַח מִשְׁפָּחָה",
+"gloss": "family sacrifice"
+}
+]
+},
+{
+"id": "1Sam.20.30a",
+"ref": "1Sam.20.30",
+"end": "1Sam.20.34",
+"heb": "כִּי כָל־הַיָּמִים אֲשֶׁר בֶּן־יִשַׁי חַי עַל־הָאֲדָמָה לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ … כִּי בֶן־מָוֶת הוּא",
+"gloss": "For all the days that the son of Jesse lives on the ground, you and your kingdom will not be established … for he is a son of death",
+"claim": "Saul in rage insults Jonathan as son of a perverse rebellious woman, says neither he nor his kingdom will be established while David lives, and demands David as one doomed; when Jonathan asks what David has done, Saul hurls his spear at him and Jonathan leaves grieved.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "Jonathan",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "Jonathan",
+"ref": "1Sam.20.30",
+"note": "calls him son of a perverse rebellious woman, choosing David to his shame"
+},
+{
+"evaluator": "Saul",
+"of": "David",
+"ref": "1Sam.20.31",
+"note": "a son of death"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Saul's table, second day",
+"flag": {
+"reason": "בֶּן־נַעֲוַת הַמַּרְדּוּת is a difficult phrase"
+},
+"keyTerms": [
+{
+"lemma": "כּוּן",
+"gloss": "be established"
+},
+{
+"lemma": "בֶּן־מָוֶת",
+"gloss": "son of death"
+},
+{
+"lemma": "כָּלַם",
+"gloss": "humiliate"
+}
+]
+},
+{
+"id": "1Sam.20.35a",
+"ref": "1Sam.20.35",
+"end": "1Sam.20.40",
+"heb": "הֲלוֹא הַחֵצִי מִמְּךָ וָהָלְאָה … וְהַנַּעַר לֹא־יָדַע מְאוּמָה אַךְ יְהוֹנָתָן וְדָוִד יָדְעוּ אֶת־הַדָּבָר",
+"gloss": "Is not the arrow beyond you? … And the youth knew nothing; only Jonathan and David knew the matter",
+"claim": "The narrator states that Jonathan went to the field and shot arrows, called to his boy that the arrow was beyond him, and sent the boy back to the city with his weapons, the boy knowing nothing of the signal.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the field near Saul's residence, at the new moon",
+"links": [
+{
+"ref": "1Sam.20.22",
+"type": "repetition",
+"note": "הִנֵּה הַחִצִּים מִמְּךָ וָהָלְאָה",
+"to": [
+"1Sam.20.18a"
+]
+}
+],
+"divergence": "Ketiv החצי / qere הַחִצִּים in 20:38; unverified",
+"keyTerms": [
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+},
+{
+"lemma": "יָרָה",
+"gloss": "shoot"
+}
+]
+},
+{
+"id": "1Sam.20.41a",
+"ref": "1Sam.20.41",
+"end": "1Sam.21.1",
+"heb": "יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ וּבֵין זַרְעִי וּבֵין זַרְעֲךָ עַד־עוֹלָם",
+"gloss": "YHWH will be between me and you and between my seed and your seed forever",
+"claim": "David bows three times, they kiss and weep, David weeping more; Jonathan sends him off in peace recalling their oath in YHWH's name binding them and their descendants forever, and they part.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with farewell speech",
+"criterion": "wayyiqtol chain and closing oath recollection"
+},
+"setting": "the field near Saul's residence, at the new moon",
+"links": [
+{
+"ref": "1Sam.20.23",
+"type": "repetition",
+"note": "הִנֵּה יְהוָה בֵּינִי וּבֵינְךָ עַד־עוֹלָם",
+"to": [
+"1Sam.20.18a"
+]
+}
+],
+"flag": {
+"reason": "עַד־דָּוִד הִגְדִּיל (until David exceeded) is elliptical"
+},
+"keyTerms": [
+{
+"lemma": "נִשְׁבַּע",
+"gloss": "swear"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+}
+]
+},
+{
+"id": "1Sam.21.2a",
+"ref": "1Sam.21.2",
+"end": "1Sam.21.4",
+"heb": "הַמֶּלֶךְ צִוַּנִי דָבָר וַיֹּאמֶר אֵלַי אִישׁ אַל־יֵדַע מְאוּמָה אֶת־הַדָּבָר",
+"gloss": "The king commanded me a matter and said to me, Let no man know anything of the matter",
+"claim": "At Nob the priest Ahimelech meets David trembling and asks why he is alone; David says the king sent him on a secret mission and asks for five loaves.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Ahimelech the priest",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Nob",
+"ambiguity": "The narrator does not state whether David's claim of a royal commission is true",
+"keyTerms": [
+{
+"lemma": "צִוָּה",
+"gloss": "command"
+},
+{
+"lemma": "פְּלֹנִי אַלְמוֹנִי",
+"gloss": "such and such"
+}
+]
+},
+{
+"id": "1Sam.21.5a",
+"ref": "1Sam.21.5",
+"end": "1Sam.21.7",
+"heb": "אֵין־לֶחֶם חֹל אֶל־תַּחַת יָדִי כִּי־אִם־לֶחֶם קֹדֶשׁ יֵשׁ אִם־נִשְׁמְרוּ הַנְּעָרִים אַךְ מֵאִשָּׁה … כִּי־אִם־לֶחֶם הַפָּנִים הַמּוּסָרִים מִלִּפְנֵי יְהוָה",
+"gloss": "There is no common bread under my hand, but there is holy bread, if only the young men have kept themselves from a woman … but the bread of the Presence removed from before YHWH",
+"claim": "Ahimelech has only holy bread, available if the men have kept from women; David says they are kept as on every campaign and their vessels holy; the priest gives him the bread of the Presence removed from before YHWH to be replaced by hot bread.",
+"speaker": {
+"type": "human",
+"name": "Ahimelech",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "dialogue on a ritual question",
+"criterion": "condition אִם with priestly ruling"
+},
+"setting": "Nob",
+"flag": {
+"reason": "David's reply in 21:6 (וְהוּא דֶּרֶךְ חֹל וְאַף כִּי הַיּוֹם יִקְדַּשׁ בַּכֶּלִי) is syntactically obscure"
+},
+"keyTerms": [
+{
+"lemma": "לֶחֶם קֹדֶשׁ",
+"gloss": "holy bread"
+},
+{
+"lemma": "לֶחֶם הַפָּנִים",
+"gloss": "bread of the Presence"
+},
+{
+"lemma": "חֹל",
+"gloss": "common"
+}
+]
+},
+{
+"id": "1Sam.21.8a",
+"ref": "1Sam.21.8",
+"end": "1Sam.21.8",
+"heb": "וּשְׁמוֹ דֹּאֵג הָאֲדֹמִי אַבִּיר הָרֹעִים אֲשֶׁר לְשָׁאוּל",
+"gloss": "and his name was Doeg the Edomite, the chief of the shepherds who belonged to Saul",
+"claim": "The narrator states that one of Saul's servants, Doeg the Edomite, chief of Saul's herdsmen, was there that day detained before YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Nob",
+"divergence": "LXX reads that Doeg tended Saul's mules; unverified",
+"ambiguity": "Why Doeg was 'detained before YHWH' is not stated",
+"keyTerms": [
+{
+"lemma": "נֶעְצָר",
+"gloss": "detained"
+},
+{
+"lemma": "אַבִּיר",
+"gloss": "chief"
+}
+]
+},
+{
+"id": "1Sam.21.9a",
+"ref": "1Sam.21.9",
+"end": "1Sam.21.10",
+"heb": "חֶרֶב גָּלְיָת הַפְּלִשְׁתִּי אֲשֶׁר־הִכִּיתָ בְּעֵמֶק הָאֵלָה הִנֵּה־הִיא לוּטָה בַשִּׂמְלָה אַחֲרֵי הָאֵפוֹד … אֵין כָּמוֹהָ תְּנֶנָּה לִּי",
+"gloss": "The sword of Goliath the Philistine whom you struck in the Valley of Elah, look, it is wrapped in a cloth behind the ephod … There is none like it; give it to me",
+"claim": "David asks for a weapon, saying the king's business was urgent; the priest offers Goliath's sword, kept wrapped behind the ephod, and David takes it, saying there is none like it.",
+"speaker": {
+"type": "human",
+"name": "Ahimelech",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Nob",
+"priority": {
+"kind": "ranking",
+"heb": "אֵין כָּמוֹהָ",
+"note": "David ranks Goliath's sword as unmatched"
+},
+"links": [
+{
+"ref": "1Sam.17.51",
+"type": "back_reference",
+"note": "David took the Philistine's sword (וַיִּקַּח אֶת־חַרְבּוֹ); בְּעֵמֶק הָאֵלָה recalls 17:2",
+"to": [
+"1Sam.17.51a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.21.9a -> 1Sam.17.51: בְּעֵמֶק הָאֵלָה"
+]
+},
+{
+"id": "1Sam.21.11a",
+"ref": "1Sam.21.11",
+"end": "1Sam.21.13",
+"heb": "הֲלוֹא־זֶה דָוִד מֶלֶךְ הָאָרֶץ הֲלוֹא לָזֶה יַעֲנוּ בַמְּחֹלוֹת לֵאמֹר הִכָּה שָׁאוּל באלפו וְדָוִד ברבבתו",
+"gloss": "Is this not David the king of the land? Is it not of this one they sang in the dances, saying, Saul struck his thousands and David his ten thousands?",
+"claim": "David flees to Achish king of Gath; Achish's servants identify him as 'king of the land' celebrated in the song, and David, taking the words to heart, is greatly afraid.",
+"speaker": {
+"type": "collective",
+"name": "the servants of Achish",
+"mediator": null
+},
+"addressee": "Achish",
+"evaluations": [
+{
+"evaluator": "the servants of Achish",
+"of": "David",
+"ref": "1Sam.21.12",
+"note": "call him king of the land"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with quoted speech",
+"criterion": "wayyiqtol chain and quotation of the song"
+},
+"setting": "Gath",
+"links": [
+{
+"ref": "1Sam.18.7",
+"type": "repetition",
+"note": "הִכָּה שָׁאוּל באלפו וְדָוִד בְּרִבְבֹתָיו",
+"to": [
+"1Sam.18.6a"
+]
+}
+],
+"metaCandidate": "Achish king of Gath (cf. Ekron inscription naming Ikausu/Achish of Ekron, a later ruler)",
+"keyTerms": [
+{
+"lemma": "מֶלֶךְ הָאָרֶץ",
+"gloss": "king of the land"
+},
+{
+"lemma": "מְחֹלָה",
+"gloss": "dance"
+}
+]
+},
+{
+"id": "1Sam.21.14a",
+"ref": "1Sam.21.14",
+"end": "1Sam.21.16",
+"heb": "וַיְשַׁנּוֹ אֶת־טַעְמוֹ בְּעֵינֵיהֶם וַיִּתְהֹלֵל בְּיָדָם … חֲסַר מְשֻׁגָּעִים אָנִי",
+"gloss": "And he changed his sense before their eyes and feigned madness in their hand … Do I lack madmen?",
+"claim": "The narrator states that David feigned madness, scratching on the gate doors and drooling; Achish asks his servants whether he lacks madmen, that they bring this one into his house.",
+"speaker": {
+"type": "human",
+"name": "Achish",
+"mediator": null
+},
+"addressee": "his servants",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "wayyiqtol chain closing in rhetorical questions"
+},
+"setting": "Gath",
+"links": [
+{
+"ref": "Ps.34.1",
+"type": "back_reference",
+"note": "superscription: בְּשַׁנּוֹתוֹ אֶת־טַעְמוֹ לִפְנֵי אֲבִימֶלֶךְ",
+"to": [
+"Ps.34.1a"
+]
+}
+],
+"divergence": "Ketiv ויתו / qere וַיְתָיו in 21:14 (LXX 'drummed'); unverified",
+"keyTerms": [
+{
+"lemma": "טַעַם",
+"gloss": "sense"
+},
+{
+"lemma": "הִתְהֹלֵל",
+"gloss": "feign madness"
+},
+{
+"lemma": "מְשֻׁגָּע",
+"gloss": "madman"
+}
+]
+},
+{
+"id": "1Sam.22.1a",
+"ref": "1Sam.22.1",
+"end": "1Sam.22.2",
+"heb": "וַיִּתְקַבְּצוּ אֵלָיו כָּל־אִישׁ מָצוֹק וְכָל־אִישׁ אֲשֶׁר־לוֹ נֹשֶׁא וְכָל־אִישׁ מַר־נֶפֶשׁ וַיְהִי עֲלֵיהֶם לְשָׂר",
+"gloss": "and there gathered to him every man in distress and every man who had a creditor and every man bitter of soul, and he became commander over them",
+"claim": "The narrator states that David escaped to the cave of Adullam, his family joined him, and about four hundred distressed, indebted and embittered men gathered to him with him as their commander.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "cave of Adullam",
+"metaCandidate": "Adullam (Tel Adullam / Khirbet esh-Sheikh Madhkur)",
+"keyTerms": [
+{
+"lemma": "מָצוֹק",
+"gloss": "distress"
+},
+{
+"lemma": "נֹשֶׁא",
+"gloss": "creditor"
+},
+{
+"lemma": "מַר־נֶפֶשׁ",
+"gloss": "bitter of soul"
+}
+]
+},
+{
+"id": "1Sam.22.3a",
+"ref": "1Sam.22.3",
+"end": "1Sam.22.4",
+"heb": "יֵצֵא־נָא אָבִי וְאִמִּי אִתְּכֶם עַד אֲשֶׁר אֵדַע מַה־יַּעֲשֶׂה־לִּי אֱלֹהִים",
+"gloss": "Let my father and my mother come out with you until I know what God will do for me",
+"claim": "David asks the king of Moab at Mizpeh of Moab to shelter his parents until he knows what God will do for him; they stay with the king while David is in the stronghold.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "the king of Moab",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by ויאמר"
+},
+"setting": "Mizpeh of Moab",
+"metaCandidate": "Moabite kingship before Mesha (Mesha Stele context)",
+"keyTerms": [
+{
+"lemma": "מְצוּדָה",
+"gloss": "stronghold"
+}
+]
+},
+{
+"id": "1Sam.22.5a",
+"ref": "1Sam.22.5",
+"end": "1Sam.22.5",
+"heb": "לֹא תֵשֵׁב בַּמְּצוּדָה לֵךְ וּבָאתָ־לְּךָ אֶרֶץ יְהוּדָה",
+"gloss": "Do not stay in the stronghold; go and enter the land of Judah",
+"claim": "Gad the prophet tells David not to stay in the stronghold but to go into the land of Judah; David goes to the forest of Hereth.",
+"speaker": {
+"type": "prophet",
+"name": "Gad",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by ויאמר"
+},
+"setting": "the stronghold",
+"ambiguity": "The text does not say Gad's word came from YHWH, though it names him הַנָּבִיא",
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "מְצוּדָה",
+"gloss": "stronghold"
+}
+]
+},
+{
+"id": "1Sam.22.6a",
+"ref": "1Sam.22.6",
+"end": "1Sam.22.8",
+"heb": "גַּם־לְכֻלְּכֶם יִתֵּן בֶּן־יִשַׁי שָׂדוֹת וּכְרָמִים … כִּי קְשַׁרְתֶּם כֻּלְּכֶם עָלַי … כִּי הֵקִים בְּנִי אֶת־עַבְדִּי עָלַי לְאֹרֵב",
+"gloss": "Will the son of Jesse give all of you fields and vineyards … that all of you have conspired against me … that my son has raised up my servant against me to lie in wait",
+"claim": "Hearing of David, Saul, sitting spear in hand at Gibeah, asks his Benjaminite servants whether the son of Jesse will give them fields and commands, accusing them of conspiring and of hiding Jonathan's covenant with David.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "his Benjaminite servants",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "his servants",
+"ref": "1Sam.22.8",
+"note": "none of you is sick for me"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by ויאמר"
+},
+"setting": "Gibeah, under the tamarisk",
+"keyTerms": [
+{
+"lemma": "קָשַׁר",
+"gloss": "conspire"
+},
+{
+"lemma": "אֹרֵב",
+"gloss": "lie in wait"
+},
+{
+"lemma": "שָׂדֶה",
+"gloss": "field"
+}
+]
+},
+{
+"id": "1Sam.22.9a",
+"ref": "1Sam.22.9",
+"end": "1Sam.22.10",
+"heb": "רָאִיתִי אֶת־בֶּן־יִשַׁי בָּא נֹבֶה אֶל־אֲחִימֶלֶךְ בֶּן־אֲחִטוּב וַיִּשְׁאַל־לוֹ בַּיהוָה",
+"gloss": "I saw the son of Jesse coming to Nob to Ahimelech son of Ahitub, and he inquired of YHWH for him",
+"claim": "Doeg the Edomite reports that he saw David at Nob and that Ahimelech inquired of YHWH for him and gave him provisions and Goliath's sword.",
+"speaker": {
+"type": "human",
+"name": "Doeg",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by ויאמר"
+},
+"setting": "Gibeah",
+"links": [
+{
+"ref": "1Sam.21.10",
+"type": "back_reference",
+"note": "חֶרֶב גָּלְיָת הַפְּלִשְׁתִּי",
+"to": [
+"1Sam.21.9a"
+]
+}
+],
+"ambiguity": "The inquiry of YHWH is not narrated in 21:2-10",
+"keyTerms": [
+{
+"lemma": "שָׁאַל בַּיהוָה",
+"gloss": "inquire of YHWH"
+},
+{
+"lemma": "צֵידָה",
+"gloss": "provisions"
+}
+]
+},
+{
+"id": "1Sam.22.11a",
+"ref": "1Sam.22.11",
+"end": "1Sam.22.15",
+"heb": "וּמִי בְכָל־עֲבָדֶיךָ כְּדָוִד נֶאֱמָן וַחֲתַן הַמֶּלֶךְ … כִּי לֹא־יָדַע עַבְדְּךָ בְּכָל־זֹאת דָּבָר קָטֹן אוֹ גָדוֹל",
+"gloss": "And who among all your servants is as faithful as David, the king's son-in-law … for your servant knew nothing of all this, small or great",
+"claim": "Saul summons Ahimelech and the priests of Nob and accuses him of conspiring by giving David bread, sword and an inquiry of God; Ahimelech replies that none of Saul's servants is as faithful as David and that he knew nothing.",
+"speaker": {
+"type": "human",
+"name": "Ahimelech",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "Ahimelech",
+"of": "David",
+"ref": "1Sam.22.14",
+"note": "faithful, the king's son-in-law, honoured in your house"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Gibeah",
+"priority": {
+"kind": "ranking",
+"heb": "וּמִי בְכָל־עֲבָדֶיךָ כְּדָוִד נֶאֱמָן",
+"note": "David is ranked most faithful among all Saul's servants"
+},
+"flag": {
+"reason": "הַיּוֹם הַחִלֹּתִי לשאול־לוֹ בֵאלֹהִים may be a question ('did I begin today?') or a statement"
+},
+"keyTerms": [
+{
+"lemma": "נֶאֱמָן",
+"gloss": "faithful"
+},
+{
+"lemma": "קָשַׁר",
+"gloss": "conspire"
+}
+]
+},
+{
+"id": "1Sam.22.16a",
+"ref": "1Sam.22.16",
+"end": "1Sam.22.19",
+"heb": "וְלֹא־אָבוּ עַבְדֵי הַמֶּלֶךְ לִשְׁלֹחַ אֶת־יָדָם לִפְגֹעַ בְּכֹהֲנֵי יְהוָה … וַיָּמֶת בַּיּוֹם הַהוּא שְׁמֹנִים וַחֲמִשָּׁה אִישׁ נֹשֵׂא אֵפוֹד בָּד",
+"gloss": "and the servants of the king were not willing to put forth their hand to strike the priests of YHWH … and he killed that day eighty-five men bearing a linen ephod",
+"claim": "Saul sentences Ahimelech and his father's house to death; his runners refuse to strike YHWH's priests, so Doeg the Edomite kills eighty-five priests and puts Nob, city of the priests, to the sword, people and animals.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Saul's servants",
+"ref": "1Sam.22.17",
+"note": "they were not willing to strike the priests of YHWH"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Gibeah; Nob",
+"links": [
+{
+"ref": "1Sam.15.3",
+"type": "repetition",
+"note": "מֵאִישׁ עַד־אִשָּׁה מֵעֹלֵל וְעַד־יוֹנֵק ... שׁוֹר ... חֲמוֹר ... שֶׂה",
+"to": [
+"1Sam.15.2a"
+]
+}
+],
+"divergence": "LXX reads 305 men; ketiv דויג / qere דּוֹאֵג; ketiv אזנו / qere אָזְנִי in 22:17; unverified",
+"keyTerms": [
+{
+"lemma": "פָּגַע",
+"gloss": "strike"
+},
+{
+"lemma": "אֵפוֹד בָּד",
+"gloss": "linen ephod"
+},
+{
+"lemma": "כֹּהֲנֵי יְהוָה",
+"gloss": "priests of YHWH"
+}
+]
+},
+{
+"id": "1Sam.22.20a",
+"ref": "1Sam.22.20",
+"end": "1Sam.22.23",
+"heb": "יָדַעְתִּי בַּיּוֹם הַהוּא כִּי־שָׁם דויג הָאֲדֹמִי … אָנֹכִי סַבֹּתִי בְּכָל־נֶפֶשׁ בֵּית אָבִיךָ … כִּי־מִשְׁמֶרֶת אַתָּה עִמָּדִי",
+"gloss": "I knew that day, when Doeg the Edomite was there … I have occasioned (the death of) every soul of your father's house … for you are in safekeeping with me",
+"claim": "Abiathar son of Ahimelech escapes to David and reports the massacre; David says he knew Doeg would tell Saul, that he is responsible for the deaths of Abiathar's family, and offers him protection.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Abiathar",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "David",
+"ref": "1Sam.22.22",
+"note": "takes responsibility for the deaths of Abiathar's family"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "wayyiqtol report then first-person speech"
+},
+"setting": "David's hiding place",
+"divergence": "LXX implies חַבְתִּי ('I am guilty') for סַבֹּתִי; unverified",
+"flag": {
+"reason": "סַבֹּתִי בְּ is an unusual construction"
+},
+"keyTerms": [
+{
+"lemma": "סָבַב",
+"gloss": "occasion"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "safekeeping"
+}
+]
+},
+{
+"id": "1Sam.23.1a",
+"ref": "1Sam.23.1",
+"end": "1Sam.23.2",
+"heb": "הַאֵלֵךְ וְהִכֵּיתִי בַּפְּלִשְׁתִּים הָאֵלֶּה … לֵךְ וְהִכִּיתָ בַפְּלִשְׁתִּים וְהוֹשַׁעְתָּ אֶת־קְעִילָה",
+"gloss": "Shall I go and strike these Philistines? … Go and strike the Philistines and save Keilah",
+"claim": "Told that Philistines are raiding Keilah's threshing floors, David inquires of YHWH, who tells him to go, strike the Philistines and save Keilah.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "inquiry and oracular answer",
+"criterion": "question הַ... answered by וַיֹּאמֶר יְהוָה"
+},
+"setting": "Keilah",
+"metaCandidate": "Keilah (Khirbet Qila); Keilah (Qiltu) in the Amarna letters",
+"keyTerms": [
+{
+"lemma": "שָׁאַל בַּיהוָה",
+"gloss": "inquire of YHWH"
+},
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+}
+]
+},
+{
+"id": "1Sam.23.3a",
+"ref": "1Sam.23.3",
+"end": "1Sam.23.5",
+"heb": "קוּם רֵד קְעִילָה כִּי־אֲנִי נֹתֵן אֶת־פְּלִשְׁתִּים בְּיָדֶךָ",
+"gloss": "Arise, go down to Keilah, for I am giving the Philistines into your hand",
+"claim": "David's men are afraid; he inquires again and YHWH promises to give the Philistines into his hand; David strikes them, takes their livestock and saves Keilah.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "inquiry and oracular answer",
+"criterion": "repeated inquiry answered by וַיַּעֲנֵהוּ יְהוָה"
+},
+"setting": "Keilah",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־אֲנִי נֹתֵן אֶת־פְּלִשְׁתִּים בְּיָדֶךָ",
+"gloss": "for I am giving the Philistines into your hand",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"divergence": "Ketiv ואנשו / qere וַאֲנָשָׁיו in 23:5; unverified",
+"keyTerms": [
+{
+"lemma": "נָתַן בְּיָד",
+"gloss": "give into hand"
+}
+]
+},
+{
+"id": "1Sam.23.6a",
+"ref": "1Sam.23.6",
+"end": "1Sam.23.6",
+"heb": "וַיְהִי בִּבְרֹחַ אֶבְיָתָר בֶּן־אֲחִימֶלֶךְ אֶל־דָּוִד קְעִילָה אֵפוֹד יָרַד בְּיָדוֹ",
+"gloss": "And when Abiathar son of Ahimelech fled to David to Keilah, an ephod came down in his hand",
+"claim": "The narrator states that when Abiathar fled to David at Keilah he brought down an ephod with him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative aside",
+"criterion": "circumstantial וַיְהִי clause"
+},
+"setting": "Keilah",
+"divergence": "LXX differs in word order ('he went down with David to Keilah having an ephod'); unverified",
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+}
+]
+},
+{
+"id": "1Sam.23.7a",
+"ref": "1Sam.23.7",
+"end": "1Sam.23.8",
+"heb": "נִכַּר אֹתוֹ אֱלֹהִים בְּיָדִי כִּי נִסְגַּר לָבוֹא בְּעִיר דְּלָתַיִם וּבְרִיחַ",
+"gloss": "God has given him over into my hand, for he has shut himself in by entering a city of doors and bar",
+"claim": "Saul, told David is in Keilah, says God has delivered him into his hand by his entering a walled city, and summons all the people to besiege David.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "unspecified",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Gibeah; Keilah",
+"divergence": "LXX 'sold' suggests מָכַר for נִכַּר; unverified",
+"flag": {
+"reason": "נִכַּר in the sense 'deliver up' is unusual"
+},
+"keyTerms": [
+{
+"lemma": "נִכַּר",
+"gloss": "hand over (?)"
+},
+{
+"lemma": "בְּרִיחַ",
+"gloss": "bar"
+}
+]
+},
+{
+"id": "1Sam.23.9a",
+"ref": "1Sam.23.9",
+"end": "1Sam.23.12",
+"heb": "שָׁמֹעַ שָׁמַע עַבְדְּךָ כִּי־מְבַקֵּשׁ שָׁאוּל לָבוֹא אֶל־קְעִילָה לְשַׁחֵת לָעִיר בַּעֲבוּרִי … וַיֹּאמֶר יְהוָה יֵרֵד … וַיֹּאמֶר יְהוָה יַסְגִּירוּ",
+"gloss": "Your servant has surely heard that Saul seeks to come to Keilah to destroy the city on my account … And YHWH said, He will come down … And YHWH said, They will deliver (you) up",
+"claim": "Learning of Saul's plan, David has Abiathar bring the ephod and asks YHWH whether Saul will come to destroy Keilah on his account and whether its lords will surrender him; YHWH answers that Saul will come down and they will surrender him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "inquiry and oracular answer",
+"criterion": "paired questions answered by single-word divine replies"
+},
+"setting": "Keilah",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "לְשַׁחֵת לָעִיר בַּעֲבוּרִי",
+"gloss": "to destroy the city on my account",
+"class": "causal",
+"who": "Saul, as David reports"
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "הִסְגִּיר",
+"gloss": "deliver up"
+},
+{
+"lemma": "בַּעֲבוּר",
+"gloss": "on account of"
+}
+]
+},
+{
+"id": "1Sam.23.13a",
+"ref": "1Sam.23.13",
+"end": "1Sam.23.14",
+"heb": "וַיְבַקְשֵׁהוּ שָׁאוּל כָּל־הַיָּמִים וְלֹא־נְתָנוֹ אֱלֹהִים בְּיָדוֹ",
+"gloss": "and Saul sought him all the days, but God did not give him into his hand",
+"claim": "The narrator states that David and about six hundred men left Keilah, Saul gave up the expedition, David stayed in strongholds in the wilderness of Ziph, and though Saul sought him continually God did not give him into Saul's hand.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Ziph",
+"links": [
+{
+"ref": "1Sam.23.7",
+"type": "callback",
+"note": "contradicts Saul's claim נִכַּר אֹתוֹ אֱלֹהִים בְּיָדִי",
+"to": [
+"1Sam.23.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+},
+{
+"lemma": "נָתַן בְּיָד",
+"gloss": "give into hand"
+}
+]
+},
+{
+"id": "1Sam.23.15a",
+"ref": "1Sam.23.15",
+"end": "1Sam.23.18",
+"heb": "וַיְחַזֵּק אֶת־יָדוֹ בֵּאלֹהִים … וְאַתָּה תִּמְלֹךְ עַל־יִשְׂרָאֵל וְאָנֹכִי אֶהְיֶה־לְּךָ לְמִשְׁנֶה וְגַם־שָׁאוּל אָבִי יֹדֵעַ כֵּן",
+"gloss": "and he strengthened his hand in God … and you will reign over Israel and I will be second to you, and Saul my father also knows this",
+"claim": "Jonathan goes to David at Horesh, strengthens him in God, and tells him not to fear: Saul will not find him, David will be king over Israel with Jonathan second, and Saul knows it; they make a covenant before YHWH.",
+"speaker": {
+"type": "human",
+"name": "Jonathan",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with speech",
+"criterion": "wayyiqtol frame around predictive speech"
+},
+"setting": "Horesh, wilderness of Ziph",
+"links": [
+{
+"ref": "1Sam.20.16",
+"type": "back_reference",
+"note": "renewed covenant: וַיִּכְרֹת יְהוֹנָתָן עִם־בֵּית דָּוִד",
+"to": [
+"1Sam.20.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חִזֵּק יָד",
+"gloss": "strengthen the hand"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "מִשְׁנֶה",
+"gloss": "second"
+}
+]
+},
+{
+"id": "1Sam.23.19a",
+"ref": "1Sam.23.19",
+"end": "1Sam.23.23",
+"heb": "בְּרוּכִים אַתֶּם לַיהוָה כִּי חֲמַלְתֶּם עָלָי … כִּי אָמַר אֵלַי עָרוֹם יַעְרִם הוּא",
+"gloss": "Blessed are you to YHWH, for you have had compassion on me … for it has been told me that he is very cunning",
+"claim": "The Ziphites offer Saul to hand David over from his hiding place at Hachilah; Saul blesses them for their compassion and tells them to scout his exact location, since David is very cunning, and he will search him out among the clans of Judah.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "the Ziphites",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "the Ziphites",
+"ref": "1Sam.23.21",
+"note": "blessed for having compassion on him"
+},
+{
+"evaluator": "Saul",
+"of": "David",
+"ref": "1Sam.23.22",
+"note": "very cunning"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating speech units introduced by ויאמר"
+},
+"setting": "Gibeah; hill of Hachilah",
+"keyTerms": [
+{
+"lemma": "חָמַל",
+"gloss": "have compassion"
+},
+{
+"lemma": "עָרַם",
+"gloss": "be cunning"
+}
+]
+},
+{
+"id": "1Sam.23.24a",
+"ref": "1Sam.23.24",
+"end": "1Sam.23.26",
+"heb": "וַיְהִי דָוִד נֶחְפָּז לָלֶכֶת מִפְּנֵי שָׁאוּל וְשָׁאוּל וַאֲנָשָׁיו עֹטְרִים אֶל־דָּוִד וְאֶל־אֲנָשָׁיו לְתָפְשָׂם",
+"gloss": "and David was hurrying to get away from Saul, and Saul and his men were surrounding David and his men to seize them",
+"claim": "The narrator states that David moved to the wilderness of Maon; Saul pursued him there and was closing in on the opposite side of the mountain as David hurried to escape.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Maon",
+"purposes": [
+{
+"marker": "other",
+"heb": "לְתָפְשָׂם",
+"gloss": "to seize them",
+"class": "purpose",
+"who": "Saul and his men"
+}
+],
+"keyTerms": [
+{
+"lemma": "חָפַז",
+"gloss": "hurry"
+},
+{
+"lemma": "עָטַר",
+"gloss": "surround"
+}
+]
+},
+{
+"id": "1Sam.23.27a",
+"ref": "1Sam.23.27",
+"end": "1Sam.23.28",
+"heb": "מַהֲרָה וְלֵכָה כִּי־פָשְׁטוּ פְלִשְׁתִּים עַל־הָאָרֶץ … עַל־כֵּן קָרְאוּ לַמָּקוֹם הַהוּא סֶלַע הַמַּחְלְקוֹת",
+"gloss": "Hurry and come, for the Philistines have raided the land … therefore they called that place the Rock of Divisions",
+"claim": "A messenger tells Saul the Philistines have raided the land; Saul breaks off the pursuit, and the narrator explains that the place was therefore called Sela-hammahlekoth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with etiology",
+"criterion": "עַל־כֵּן קָרְאוּ naming formula"
+},
+"setting": "wilderness of Maon",
+"flag": {
+"reason": "Sense of הַמַּחְלְקוֹת (divisions or slipperiness) is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "סֶלַע",
+"gloss": "rock"
+},
+{
+"lemma": "מַחְלְקוֹת",
+"gloss": "divisions/slipperiness"
+}
+]
+},
+{
+"id": "1Sam.24.1a",
+"ref": "1Sam.24.1",
+"end": "1Sam.24.4",
+"heb": "וַיַּעַל דָּוִד מִשָּׁם וַיֵּשֶׁב בִּמְצָדוֹת עֵין־גֶּדִי … וַיִּקַּח שָׁאוּל שְׁלֹשֶׁת אֲלָפִים אִישׁ בָּחוּר מִכָּל־יִשְׂרָאֵל … וַיָּבֹא שָׁאוּל לְהָסֵךְ אֶת־רַגְלָיו",
+"gloss": "And David went up from there and stayed in the strongholds of En-gedi … And Saul took three thousand chosen men from all Israel … and Saul went in to cover his feet",
+"claim": "The narrator states that David settled in the strongholds of En-gedi; that Saul, returning from pursuing the Philistines, took three thousand chosen men to seek David by the Rocks of the Wild Goats, and entered a cave by the sheepfolds to relieve himself while David and his men sat in its recesses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "En-gedi wilderness, after Saul's return from the Philistines",
+"metaCandidate": "Geography of En-gedi and its caves (survey/archaeology of the En-gedi oasis)",
+"ambiguity": "להסך את רגליו 'to cover his feet' is a euphemism; the text does not specify further.",
+"keyTerms": [
+{
+"lemma": "מְצָד",
+"gloss": "stronghold"
+},
+{
+"lemma": "מְעָרָה",
+"gloss": "cave"
+}
+]
+},
+{
+"id": "1Sam.24.5a",
+"ref": "1Sam.24.5",
+"end": "1Sam.24.8",
+"heb": "הִנֵּה הַיּוֹם אֲשֶׁר־אָמַר יְהוָה אֵלֶיךָ הִנֵּה אָנֹכִי נֹתֵן אֶת־איביך בְּיָדֶךָ … חָלִילָה לִּי מֵיהוָה אִם־אֶעֱשֶׂה אֶת־הַדָּבָר הַזֶּה לַאדֹנִי לִמְשִׁיחַ יְהוָה … כִּי־מְשִׁיחַ יְהוָה הוּא",
+"gloss": "Behold the day of which YHWH said to you: Behold, I am giving your enemy into your hand … Far be it from me by YHWH that I should do this thing to my lord, to the anointed of YHWH … for he is the anointed of YHWH",
+"claim": "David's men claim YHWH had told David he would give his enemy into his hand; David cuts off the corner of Saul's robe, his heart strikes him for it, and he declares that it is unthinkable before YHWH to put forth his hand against YHWH's anointed, and restrains his men.",
+"speaker": {
+"type": "collective",
+"name": "David's men",
+"mediator": null
+},
+"addressee": "David",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "David",
+"ref": "1Sam.24.6",
+"note": "The narrator states that David's heart struck him after cutting Saul's robe (self-reproach of conscience)."
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "inside the cave at En-gedi",
+"links": [
+{
+"ref": "1Sam.26.9",
+"type": "repetition",
+"note": "shares שלח יד ב/ל־משיח יהוה (David refuses to put forth hand on YHWH's anointed)",
+"to": [
+"1Sam.26.6a"
+]
+},
+{
+"ref": "1Sam.26.11",
+"type": "repetition",
+"note": "shares חלילה לי מיהוה ... משיח יהוה",
+"to": [
+"1Sam.26.6a"
+]
+},
+{
+"ref": "1Sam.15.27",
+"type": "callback",
+"note": "כנף המעיל, the corner of the robe, torn at Saul's rejection",
+"to": [
+"1Sam.15.26a"
+]
+}
+],
+"divergence": "Ketiv איביך (plural 'your enemies') vs qere אֹיִבְךָ (singular 'your enemy'). Unverified.",
+"ambiguity": "The text records no prior utterance of YHWH with the wording the men quote; whether they cite an oracle or interpret events is left open.",
+"keyTerms": [
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed one"
+},
+{
+"lemma": "כָּנָף",
+"gloss": "corner, skirt"
+},
+{
+"lemma": "חָלִילָה",
+"gloss": "far be it"
+}
+]
+},
+{
+"id": "1Sam.24.9a",
+"ref": "1Sam.24.9",
+"end": "1Sam.24.16",
+"heb": "לָמָּה תִשְׁמַע אֶת־דִּבְרֵי אָדָם לֵאמֹר הִנֵּה דָוִד מְבַקֵּשׁ רָעָתֶךָ … אֲשֶׁר־נְתָנְךָ יְהוָה הַיּוֹם בְּיָדִי בַּמְּעָרָה … כַּאֲשֶׁר יֹאמַר מְשַׁל הַקַּדְמֹנִי מֵרְשָׁעִים יֵצֵא רֶשַׁע … וְהָיָה יְהוָה לְדַיָּן וְשָׁפַט בֵּינִי וּבֵינֶךָ",
+"gloss": "Why do you listen to the words of men saying, Behold David seeks your harm? … YHWH gave you today into my hand in the cave … As the proverb of the ancients says: From the wicked comes forth wickedness … May YHWH be judge and judge between me and you",
+"claim": "David, bowing to Saul, declares that YHWH gave Saul into his hand yet he spared him, shows the robe corner as proof that there is no evil or transgression in his hand, cites an ancient proverb, and appeals to YHWH to judge between them and avenge him, while himself not lifting his hand against Saul.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "Saul",
+"ref": "1Sam.24.15",
+"note": "David calls Saul's pursuit a chase after a dead dog, a single flea, i.e. of himself as insignificant."
+},
+{
+"evaluator": "David",
+"of": "David",
+"ref": "1Sam.24.12",
+"note": "David declares there is no evil or transgression in his hand and he has not sinned against Saul."
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with speech of self-defence",
+"criterion": "extended direct speech of David with legal appeal formula ישפט יהוה ביני ובינך"
+},
+"setting": "outside the cave at En-gedi, David calling after Saul",
+"links": [
+{
+"ref": "Gen.16.5",
+"type": "formula",
+"note": "shares ישפט יהוה ביני וביניך (appeal to YHWH as judge between two parties)",
+"to": [
+"Gen.16.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "מָשָׁל",
+"gloss": "proverb"
+},
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+},
+{
+"lemma": "רִיב",
+"gloss": "dispute, case"
+}
+]
+},
+{
+"id": "1Sam.24.17a",
+"ref": "1Sam.24.17",
+"end": "1Sam.24.23",
+"heb": "צַדִּיק אַתָּה מִמֶּנִּי כִּי אַתָּה גְּמַלְתַּנִי הַטּוֹבָה וַאֲנִי גְּמַלְתִּיךָ הָרָעָה … יָדַעְתִּי כִּי מָלֹךְ תִּמְלוֹךְ וְקָמָה בְּיָדְךָ מַמְלֶכֶת יִשְׂרָאֵל … הִשָּׁבְעָה לִּי בַּיהוָה אִם־תַּכְרִית אֶת־זַרְעִי אַחֲרָי",
+"gloss": "You are more righteous than I, for you have repaid me good and I have repaid you evil … I know that you will surely reign and the kingdom of Israel will be established in your hand … Swear to me by YHWH that you will not cut off my seed after me",
+"claim": "Saul weeps, declares David more righteous than himself, acknowledges that YHWH delivered him into David's hand, states he knows David will reign over Israel, and asks David to swear not to cut off his descendants or name; David swears and they part.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "David",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "David",
+"ref": "1Sam.24.18",
+"note": "Saul calls David more righteous than himself, having repaid good for evil."
+},
+{
+"evaluator": "Saul",
+"of": "Saul",
+"ref": "1Sam.24.18",
+"note": "Saul says he has repaid David with evil."
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "outside the cave at En-gedi; afterwards Saul goes home and David to the stronghold",
+"priority": {
+"kind": "ranking",
+"heb": "צדיק אתה ממני",
+"note": "Saul ranks David as more righteous than himself."
+},
+"links": [
+{
+"ref": "1Sam.20.15",
+"type": "callback",
+"note": "oath not to cut off (כרת) the house/seed; cf. Jonathan's request",
+"to": [
+"1Sam.20.12a"
+]
+}
+],
+"divergence": "24:19 ketiv ואת vs qere וְאַתְּ ('and you'). Unverified.",
+"keyTerms": [
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous"
+},
+{
+"lemma": "גָּמַל",
+"gloss": "repay"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "1Sam.25.1a",
+"ref": "1Sam.25.1",
+"end": "1Sam.25.1",
+"heb": "וַיָּמָת שְׁמוּאֵל וַיִּקָּבְצוּ כָל־יִשְׂרָאֵל וַיִּסְפְּדוּ־לוֹ וַיִּקְבְּרֻהוּ בְּבֵיתוֹ בָּרָמָה",
+"gloss": "And Samuel died, and all Israel gathered and lamented him and buried him at his house in Ramah",
+"claim": "The narrator states that Samuel died, that all Israel gathered to mourn him and buried him at his house in Ramah, and that David went down to the wilderness of Paran.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Ramah; wilderness of Paran",
+"links": [
+{
+"ref": "1Sam.28.3",
+"type": "repetition",
+"note": "ושמואל מת ... ויקברהו ברמה",
+"to": [
+"1Sam.28.3a"
+]
+}
+],
+"divergence": "LXX reads 'wilderness of Maon' for Paran. Unverified.",
+"keyTerms": [
+{
+"lemma": "סָפַד",
+"gloss": "lament"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+}
+]
+},
+{
+"id": "1Sam.25.2a",
+"ref": "1Sam.25.2",
+"end": "1Sam.25.3",
+"heb": "וְהָאִישׁ גָּדוֹל מְאֹד וְלוֹ צֹאן שְׁלֹשֶׁת־אֲלָפִים … וְשֵׁם הָאִישׁ נָבָל וְשֵׁם אִשְׁתּוֹ אֲבִגָיִל וְהָאִשָּׁה טוֹבַת־שֶׂכֶל וִיפַת תֹּאַר וְהָאִישׁ קָשֶׁה וְרַע מַעֲלָלִים",
+"gloss": "And the man was very great and had three thousand sheep … The man's name was Nabal and his wife's name Abigail; the woman was of good understanding and beautiful of form, but the man was harsh and evil in deeds",
+"claim": "The narrator introduces Nabal of Maon, whose holdings were at Carmel, as very wealthy (3000 sheep, 1000 goats), harsh and evil in deeds, and his wife Abigail as of good understanding and beautiful.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Abigail",
+"ref": "1Sam.25.3",
+"note": "of good understanding and beautiful of form"
+},
+{
+"evaluator": "narrator",
+"of": "Nabal",
+"ref": "1Sam.25.3",
+"note": "harsh and evil in deeds"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative introduction",
+"criterion": "nominal clauses introducing characters (ושם האיש ... ושם אשתו)"
+},
+"setting": "Maon and Carmel in Judah, at sheep-shearing",
+"divergence": "Ketiv כלבו vs qere כָלִבִּי ('a Calebite'); LXX reads κυνικός ('dog-like'). Unverified.",
+"keyTerms": [
+{
+"lemma": "שֶׂכֶל",
+"gloss": "understanding"
+},
+{
+"lemma": "קָשֶׁה",
+"gloss": "harsh"
+},
+{
+"lemma": "מַעֲלָל",
+"gloss": "deed"
+}
+]
+},
+{
+"id": "1Sam.25.4a",
+"ref": "1Sam.25.4",
+"end": "1Sam.25.9",
+"heb": "וּשְׁאֶלְתֶּם־לוֹ בִשְׁמִי לְשָׁלוֹם … וַאֲמַרְתֶּם כֹּה לֶחָי וְאַתָּה שָׁלוֹם וּבֵיתְךָ שָׁלוֹם … תְּנָה־נָּא אֵת אֲשֶׁר תִּמְצָא יָדְךָ לַעֲבָדֶיךָ וּלְבִנְךָ לְדָוִד",
+"gloss": "and ask him in my name for peace … and say thus: To life! Peace to you, peace to your house … Give, please, whatever your hand finds to your servants and to your son David",
+"claim": "David sends ten young men to Nabal at the shearing with a greeting of peace, reminding him that his shepherds were not harmed or robbed while with David's men in Carmel, and asking for a gift on the feast day.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Nabal, via ten young men",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Carmel at sheep-shearing; feast day (יום טוב)",
+"divergence": "לחי ('to life'?) is obscure; versions differ. Unverified.",
+"flag": {
+"reason": "The greeting כה לחי is lexically uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace, welfare"
+},
+{
+"lemma": "גָּזַז",
+"gloss": "shear"
+}
+]
+},
+{
+"id": "1Sam.25.10a",
+"ref": "1Sam.25.10",
+"end": "1Sam.25.13",
+"heb": "מִי דָוִד וּמִי בֶן־יִשָׁי הַיּוֹם רַבּוּ עֲבָדִים הַמִּתְפָּרְצִים אִישׁ מִפְּנֵי אֲדֹנָיו … חִגְרוּ אִישׁ אֶת־חַרְבּוֹ",
+"gloss": "Who is David and who is the son of Jesse? Today servants are many who break away each from his master … Gird each man his sword",
+"claim": "Nabal refuses David's request, disparaging David as a runaway servant; on hearing, David orders his men to gird swords, and about four hundred go up with him while two hundred stay with the baggage.",
+"speaker": {
+"type": "human",
+"name": "Nabal",
+"mediator": null
+},
+"addressee": "David's young men",
+"evaluations": [
+{
+"evaluator": "Nabal",
+"of": "David",
+"ref": "1Sam.25.10",
+"note": "Nabal implies David is a servant who has broken away from his master."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Carmel; David's camp in the wilderness",
+"keyTerms": [
+{
+"lemma": "פָּרַץ",
+"gloss": "break away"
+},
+{
+"lemma": "חָגַר",
+"gloss": "gird"
+}
+]
+},
+{
+"id": "1Sam.25.14a",
+"ref": "1Sam.25.14",
+"end": "1Sam.25.17",
+"heb": "וְהָאֲנָשִׁים טֹבִים לָנוּ מְאֹד … חוֹמָה הָיוּ עָלֵינוּ גַּם־לַיְלָה גַּם־יוֹמָם … וְהוּא בֶּן־בְּלִיַּעַל מִדַּבֵּר אֵלָיו",
+"gloss": "And the men were very good to us … they were a wall over us both night and day … and he is a son of worthlessness, one cannot speak to him",
+"claim": "One of Nabal's young men tells Abigail that David's messengers were rebuffed, that David's men were very good to them and a wall around them day and night, that disaster is determined against Nabal's house, and that Nabal is a worthless man one cannot speak to.",
+"speaker": {
+"type": "human",
+"name": "a young man of Nabal",
+"mediator": null
+},
+"addressee": "Abigail",
+"evaluations": [
+{
+"evaluator": "a young man of Nabal",
+"of": "Nabal",
+"ref": "1Sam.25.17",
+"note": "בן בליעל, a worthless man one cannot speak to"
+},
+{
+"evaluator": "a young man of Nabal",
+"of": "David's men",
+"ref": "1Sam.25.15",
+"note": "very good to us; a wall around us"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Nabal's household at Carmel",
+"keyTerms": [
+{
+"lemma": "בְּלִיַּעַל",
+"gloss": "worthlessness"
+},
+{
+"lemma": "חוֹמָה",
+"gloss": "wall"
+}
+]
+},
+{
+"id": "1Sam.25.18a",
+"ref": "1Sam.25.18",
+"end": "1Sam.25.22",
+"heb": "וַתְּמַהֵר אבוגיל וַתִּקַּח מָאתַיִם לֶחֶם … וּלְאִישָׁהּ נָבָל לֹא הִגִּידָה … אַךְ לַשֶּׁקֶר שָׁמַרְתִּי אֶת־כָּל־אֲשֶׁר לָזֶה בַּמִּדְבָּר … כֹּה־יַעֲשֶׂה אֱלֹהִים לְאֹיְבֵי דָוִד וְכֹה יֹסִיף",
+"gloss": "And Abigail hurried and took two hundred loaves … but to her husband Nabal she did not tell … Surely in vain I guarded all that belongs to this one in the wilderness … Thus may God do to the enemies of David and more",
+"claim": "The narrator states that Abigail loaded provisions on donkeys and went to meet David without telling Nabal; David meanwhile had said that he had guarded Nabal's property in vain, being repaid evil for good, and swore that nothing male of Nabal's would survive till morning.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "Nabal",
+"ref": "1Sam.25.21",
+"note": "David says Nabal returned him evil for good."
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "road down the mountain toward David's camp",
+"divergence": "18 ketiv אבוגיל, עשוות vs qere אֲבִיגַיִל, עֲשׂוּיוֹת. 22 'to the enemies of David': LXX lacks 'enemies of' (curse falls on David). Unverified.",
+"flag": {
+"reason": "The oath formula in 22 is self-imprecatory in form but names 'the enemies of David'; possibly a scribal euphemism, unverified."
+},
+"keyTerms": [
+{
+"lemma": "שֶׁקֶר",
+"gloss": "falsehood, in vain"
+},
+{
+"lemma": "רָעָה תַּחַת טוֹבָה",
+"gloss": "evil for good"
+}
+]
+},
+{
+"id": "1Sam.25.23a",
+"ref": "1Sam.25.23",
+"end": "1Sam.25.31",
+"heb": "בִּי־אֲנִי אֲדֹנִי הֶעָוֺן … כִּי כִשְׁמוֹ כֶּן־הוּא נָבָל שְׁמוֹ וּנְבָלָה עִמּוֹ … כִּי עָשֹׂה־יַעֲשֶׂה יְהוָה לַאדֹנִי בַּיִת נֶאֱמָן כִּי־מִלְחֲמוֹת יְהוָה אֲדֹנִי נִלְחָם … וְצִוְּךָ לְנָגִיד עַל־יִשְׂרָאֵל",
+"gloss": "On me, my lord, the guilt … for as his name is, so is he: Nabal is his name and folly is with him … for YHWH will surely make for my lord a sure house, because my lord fights the battles of YHWH … and appoints you as leader over Israel",
+"claim": "Abigail, prostrate, takes the guilt on herself, calls Nabal a fool according to his name, says YHWH has restrained David from bloodguilt, offers her gift, and declares that YHWH will make David a sure house, bind his life in the bundle of the living, sling away his enemies, and appoint him leader over Israel, so that he will have no stumbling of heart for shedding blood without cause.",
+"speaker": {
+"type": "human",
+"name": "Abigail",
+"mediator": null
+},
+"addressee": "David",
+"evaluations": [
+{
+"evaluator": "Abigail",
+"of": "Nabal",
+"ref": "1Sam.25.25",
+"note": "man of worthlessness; folly (נבלה) is with him, as his name"
+},
+{
+"evaluator": "Abigail",
+"of": "David",
+"ref": "1Sam.25.28",
+"note": "fights the battles of YHWH; evil will not be found in him all his days"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "speech of petition",
+"criterion": "extended direct speech with deferential forms (אמתך, אדני) and blessing/promise clauses"
+},
+"setting": "meeting on the mountain road",
+"links": [
+{
+"ref": "1Sam.2.35",
+"type": "callback",
+"note": "shares בית נאמן (sure house)",
+"to": [
+"1Sam.2.35a"
+]
+},
+{
+"ref": "1Sam.13.14",
+"type": "repetition",
+"note": "shares צוה ... לנגיד על ישראל/עמו",
+"to": [
+"1Sam.13.13a"
+]
+},
+{
+"ref": "1Sam.18.17",
+"type": "callback",
+"note": "shares מלחמות יהוה (battles of YHWH)",
+"to": [
+"1Sam.18.17a"
+]
+}
+],
+"ambiguity": "'כככל אשר דבר את הטובה עליך' refers to an unspecified word of YHWH about David.",
+"keyTerms": [
+{
+"lemma": "נָבָל",
+"gloss": "fool"
+},
+{
+"lemma": "בַּיִת נֶאֱמָן",
+"gloss": "sure house"
+},
+{
+"lemma": "נָגִיד",
+"gloss": "leader"
+},
+{
+"lemma": "צְרוֹר הַחַיִּים",
+"gloss": "bundle of the living"
+}
+]
+},
+{
+"id": "1Sam.25.32a",
+"ref": "1Sam.25.32",
+"end": "1Sam.25.35",
+"heb": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל אֲשֶׁר שְׁלָחֵךְ הַיּוֹם הַזֶּה לִקְרָאתִי … וּבָרוּךְ טַעְמֵךְ וּבְרוּכָה אָתְּ אֲשֶׁר כְּלִתִנִי הַיּוֹם הַזֶּה מִבּוֹא בְדָמִים",
+"gloss": "Blessed be YHWH God of Israel who sent you this day to meet me, and blessed be your discernment, and blessed be you, who have kept me this day from coming into bloodguilt",
+"claim": "David blesses YHWH for sending Abigail, blesses her discernment and her, swears that but for her haste nothing male of Nabal's would have survived, accepts her gift and sends her home in peace.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Abigail",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "Abigail",
+"ref": "1Sam.25.33",
+"note": "blessed be your discernment (טעם)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "meeting on the mountain road",
+"divergence": "34 ketiv ותבאתי (anomalous form) vs qere וַתָּבֹאת. Unverified.",
+"keyTerms": [
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "טַעַם",
+"gloss": "discernment"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "1Sam.25.36a",
+"ref": "1Sam.25.36",
+"end": "1Sam.25.38",
+"heb": "וְהוּא שִׁכֹּר עַד־מְאֹד … וַיָּמָת לִבּוֹ בְּקִרְבּוֹ וְהוּא הָיָה לְאָבֶן … וַיִּגֹּף יְהוָה אֶת־נָבָל וַיָּמֹת",
+"gloss": "and he was very drunk … and his heart died within him and he became a stone … and YHWH struck Nabal and he died",
+"claim": "The narrator states that Nabal held a king-like feast and was very drunk; next morning when Abigail told him, his heart died within him and he became like stone, and about ten days later YHWH struck him and he died.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Nabal's house",
+"keyTerms": [
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+},
+{
+"lemma": "שִׁכֹּר",
+"gloss": "drunk"
+}
+]
+},
+{
+"id": "1Sam.25.39a",
+"ref": "1Sam.25.39",
+"end": "1Sam.25.44",
+"heb": "בָּרוּךְ יְהוָה אֲשֶׁר רָב אֶת־רִיב חֶרְפָּתִי מִיַּד נָבָל … וְאֵת רָעַת נָבָל הֵשִׁיב יְהוָה בְּרֹאשׁוֹ … וַתְּהִי־לוֹ לְאִשָּׁה … וְשָׁאוּל נָתַן אֶת־מִיכַל בִּתּוֹ אֵשֶׁת דָּוִד לְפַלְטִי בֶן־לַיִשׁ",
+"gloss": "Blessed be YHWH who pleaded the case of my reproach from the hand of Nabal … and the evil of Nabal YHWH returned on his own head … and she became his wife … And Saul had given Michal his daughter, David's wife, to Palti son of Laish",
+"claim": "David blesses YHWH for pleading his case against Nabal and returning Nabal's evil on his head; he sends for Abigail, who consents and becomes his wife; the narrator adds that David also took Ahinoam of Jezreel, and that Saul had given Michal, David's wife, to Palti son of Laish of Gallim.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "his servants; Abigail",
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Carmel; David's camp",
+"links": [
+{
+"ref": "1Sam.24.16",
+"type": "repetition",
+"note": "shares רב את ריבי — YHWH pleading David's case",
+"to": [
+"1Sam.24.9a"
+]
+},
+{
+"ref": "1Sam.18.27",
+"type": "back_reference",
+"note": "Michal given to David as wife",
+"to": [
+"1Sam.18.25a"
+]
+},
+{
+"ref": "2Sam.3.15",
+"type": "callback",
+"note": "Paltiel son of Laish",
+"to": [
+"2Sam.3.12a"
+]
+}
+],
+"divergence": "Palti (פלטי) here; 2Sam.3.15 has פלטיאל. Unverified.",
+"keyTerms": [
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife, woman"
+},
+{
+"lemma": "רִיב",
+"gloss": "case"
+},
+{
+"lemma": "שִׁפְחָה",
+"gloss": "maidservant"
+}
+]
+},
+{
+"id": "1Sam.26.1a",
+"ref": "1Sam.26.1",
+"end": "1Sam.26.5",
+"heb": "הֲלוֹא דָוִד מִסְתַּתֵּר בְּגִבְעַת הַחֲכִילָה … וַיֵּרֶד אֶל־מִדְבַּר־זִיף וְאִתּוֹ שְׁלֹשֶׁת־אֲלָפִים אִישׁ בְּחוּרֵי יִשְׂרָאֵל לְבַקֵּשׁ אֶת־דָּוִד",
+"gloss": "Is not David hiding on the hill of Hachilah … and he went down to the wilderness of Ziph, and with him three thousand chosen men of Israel, to seek David",
+"claim": "The narrator states that the Ziphites informed Saul at Gibeah of David's hiding place; Saul went down with three thousand chosen men and camped on the hill of Hachilah, and David, learning by spies, came to see where Saul lay with Abner, commander of the army.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "wilderness of Ziph, hill of Hachilah",
+"links": [
+{
+"ref": "1Sam.23.19",
+"type": "repetition",
+"note": "הלוא דוד מסתתר ... בגבעת החכילה (earlier Ziphite report)",
+"to": [
+"1Sam.23.19a"
+]
+}
+],
+"divergence": "LXX lacks or alters some phrases in 26:4 (אל נכון). Unverified.",
+"keyTerms": [
+{
+"lemma": "מָחֲנֶה",
+"gloss": "camp"
+},
+{
+"lemma": "מְרַגֵּל",
+"gloss": "spy"
+}
+]
+},
+{
+"id": "1Sam.26.6a",
+"ref": "1Sam.26.6",
+"end": "1Sam.26.12",
+"heb": "סִגַּר אֱלֹהִים הַיּוֹם אֶת־אוֹיִבְךָ בְּיָדֶךָ … אַל־תַּשְׁחִיתֵהוּ כִּי מִי שָׁלַח יָדוֹ בִּמְשִׁיחַ יְהוָה וְנִקָּה … כִּי אִם־יְהוָה יִגָּפֶנּוּ אוֹ־יוֹמוֹ יָבוֹא וָמֵת … כִּי תַּרְדֵּמַת יְהוָה נָפְלָה עֲלֵיהֶם",
+"gloss": "God has shut up your enemy today into your hand … Do not destroy him, for who has put forth his hand against the anointed of YHWH and been guiltless? … rather YHWH will strike him, or his day will come and he will die … for a deep sleep of YHWH had fallen on them",
+"claim": "Abishai, entering the sleeping camp with David at night, says God has delivered Saul to David and offers to pin him with the spear; David forbids him, declaring that no one who puts his hand against YHWH's anointed is guiltless and that YHWH himself will strike Saul or his day will come; they take the spear and water jug unseen, and the narrator states a deep sleep from YHWH had fallen on the camp.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Abishai",
+"evaluations": [
+{
+"evaluator": "Abishai",
+"of": "Saul",
+"ref": "1Sam.26.8",
+"note": "Abishai calls Saul David's enemy"
+}
+],
+"subject": [
+"humanity",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Saul's camp at night, hill of Hachilah",
+"links": [
+{
+"ref": "1Sam.24.7",
+"type": "repetition",
+"note": "שלח יד במשיח יהוה; חלילה לי מיהוה",
+"to": [
+"1Sam.24.5a"
+]
+},
+{
+"ref": "Gen.2.21",
+"type": "callback",
+"note": "rare word תרדמה (deep sleep) sent by God",
+"to": [
+"Gen.2.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשִׁיחַ",
+"gloss": "anointed"
+},
+{
+"lemma": "נָקָה",
+"gloss": "be guiltless"
+},
+{
+"lemma": "תַּרְדֵּמָה",
+"gloss": "deep sleep"
+},
+{
+"lemma": "נָגַף",
+"gloss": "strike"
+}
+]
+},
+{
+"id": "1Sam.26.13a",
+"ref": "1Sam.26.13",
+"end": "1Sam.26.16",
+"heb": "הֲלוֹא־אִישׁ אַתָּה וּמִי כָמוֹךָ בְּיִשְׂרָאֵל … חַי־יְהוָה כִּי בְנֵי־מָוֶת אַתֶּם אֲשֶׁר לֹא־שְׁמַרְתֶּם עַל־אֲדֹנֵיכֶם עַל־מְשִׁיחַ יְהוָה",
+"gloss": "Are you not a man, and who is like you in Israel? … As YHWH lives, you are sons of death, who did not guard your lord, the anointed of YHWH",
+"claim": "From the hilltop David calls to Abner and the army, reproaching Abner for failing to guard the king, swearing by YHWH that they deserve death for not guarding YHWH's anointed, and showing the king's spear and water jug.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Abner and the army",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "Abner",
+"ref": "1Sam.26.16",
+"note": "David declares Abner and the men 'sons of death' for failing to guard the king; 'not good is this thing you did'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "hilltop across from Saul's camp",
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "guard"
+},
+{
+"lemma": "בֶּן־מָוֶת",
+"gloss": "son of death, deserving death"
+}
+]
+},
+{
+"id": "1Sam.26.17a",
+"ref": "1Sam.26.17",
+"end": "1Sam.26.20",
+"heb": "אִם־יְהוָה הֱסִיתְךָ בִי יָרַח מִנְחָה … וְאִם בְּנֵי הָאָדָם אֲרוּרִים הֵם לִפְנֵי יְהוָה כִּי־גֵרְשׁוּנִי הַיּוֹם מֵהִסְתַּפֵּחַ בְּנַחֲלַת יְהוָה לֵאמֹר לֵךְ עֲבֹד אֱלֹהִים אֲחֵרִים",
+"gloss": "If YHWH has incited you against me, let him smell an offering; but if the sons of men, cursed are they before YHWH, for they have driven me out today from attaching myself to the inheritance of YHWH, saying: Go, serve other gods",
+"claim": "David asks Saul why he pursues him, proposing that if YHWH has incited Saul an offering be accepted, but if men have, they are cursed before YHWH for driving him from YHWH's inheritance as if telling him to serve other gods; he asks that his blood not fall to the ground away from YHWH's presence.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "his accusers",
+"ref": "1Sam.26.19",
+"note": "cursed before YHWH"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "speech of self-defence",
+"criterion": "direct speech with conditional alternatives (אם ... ואם)"
+},
+"setting": "hilltop across from Saul's camp",
+"links": [
+{
+"ref": "1Sam.24.15",
+"type": "repetition",
+"note": "פרעש אחד (a single flea) of David pursued by the king of Israel",
+"to": [
+"1Sam.24.9a"
+]
+}
+],
+"ambiguity": "The text leaves open whether the incitement came from YHWH or from men.",
+"keyTerms": [
+{
+"lemma": "סוּת",
+"gloss": "incite"
+},
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "מִנְחָה",
+"gloss": "offering"
+},
+{
+"lemma": "אֱלֹהִים אֲחֵרִים",
+"gloss": "other gods"
+}
+]
+},
+{
+"id": "1Sam.26.21a",
+"ref": "1Sam.26.21",
+"end": "1Sam.26.25",
+"heb": "חָטָאתִי שׁוּב בְּנִי־דָוִד … הִנֵּה הִסְכַּלְתִּי וָאֶשְׁגֶּה הַרְבֵּה מְאֹד … וַיהוָה יָשִׁיב לָאִישׁ אֶת־צִדְקָתוֹ וְאֶת־אֱמֻנָתוֹ … בָּרוּךְ אַתָּה בְּנִי דָוִד גַּם עָשֹׂה תַעֲשֶׂה וְגַם יָכֹל תּוּכָל",
+"gloss": "I have sinned; return, my son David … behold, I have acted foolishly and erred very greatly … And YHWH will repay each man his righteousness and his faithfulness … Blessed are you, my son David; you will surely do and surely prevail",
+"claim": "Saul confesses that he has sinned and acted very foolishly and promises not to harm David; David returns the spear and declares that YHWH repays each his righteousness and faithfulness and asks that as he valued Saul's life, YHWH value his; Saul blesses David and predicts his success; they part.",
+"speaker": {
+"type": "human",
+"name": "Saul",
+"mediator": null
+},
+"addressee": "David",
+"evaluations": [
+{
+"evaluator": "Saul",
+"of": "Saul",
+"ref": "1Sam.26.21",
+"note": "Saul says of himself: I have sinned, I have acted foolishly and erred very greatly"
+},
+{
+"evaluator": "Saul",
+"of": "David",
+"ref": "1Sam.26.25",
+"note": "blessed are you; you will surely do and prevail"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "across from Saul's camp; afterwards each goes his way",
+"divergence": "26:22 ketiv החנית ('the spear') vs qere חֲנִית ('spear of'). Unverified.",
+"keyTerms": [
+{
+"lemma": "חָטָא",
+"gloss": "sin"
+},
+{
+"lemma": "סָכַל",
+"gloss": "act foolishly"
+},
+{
+"lemma": "צְדָקָה",
+"gloss": "righteousness"
+},
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+}
+]
+},
+{
+"id": "1Sam.27.1a",
+"ref": "1Sam.27.1",
+"end": "1Sam.27.4",
+"heb": "אֵין־לִי טוֹב כִּי הִמָּלֵט אִמָּלֵט אֶל־אֶרֶץ פְּלִשְׁתִּים … אֶל־אָכִישׁ בֶּן־מָעוֹךְ מֶלֶךְ גַּת … וְלֹא־יוסף עוֹד לְבַקְשׁוֹ",
+"gloss": "There is nothing better for me than that I surely escape to the land of the Philistines … to Achish son of Maoch king of Gath … and he did not seek him any more",
+"claim": "David reasons in his heart that he will perish by Saul's hand and must escape to Philistine territory; he goes with six hundred men and his two wives to Achish son of Maoch, king of Gath, and Saul, told of it, no longer seeks him.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "himself (interior speech)",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with interior speech",
+"criterion": "ויאמר ... אל לבו introducing interior monologue, then wayyiqtol chain"
+},
+"setting": "from Judah to Gath",
+"metaCandidate": "Philistine Gath (Tell es-Safi excavations); name Achish (cf. Ekron inscription 'Ikausu')",
+"keyTerms": [
+{
+"lemma": "מָלַט",
+"gloss": "escape"
+},
+{
+"lemma": "פְּלִשְׁתִּים",
+"gloss": "Philistines"
+}
+]
+},
+{
+"id": "1Sam.27.5a",
+"ref": "1Sam.27.5",
+"end": "1Sam.27.7",
+"heb": "וַיִּתֶּן־לוֹ אָכִישׁ בַּיּוֹם הַהוּא אֶת־צִקְלָג לָכֵן הָיְתָה צִקְלַג לְמַלְכֵי יְהוּדָה עַד הַיּוֹם הַזֶּה",
+"gloss": "And Achish gave him Ziklag on that day; therefore Ziklag has belonged to the kings of Judah to this day",
+"claim": "At David's request for a country town, Achish gives him Ziklag; the narrator states that therefore Ziklag belongs to the kings of Judah to this day, and that David lived in Philistine country a year and four months.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with aetiological note",
+"criterion": "לכן ... עד היום הזה aetiological formula"
+},
+"setting": "Gath and Ziklag; narrator's present ('to this day') under the kings of Judah",
+"metaCandidate": "Location of Ziklag (proposed sites, e.g. Khirbet al-Ra'i, Tel Sera')",
+"ambiguity": "ימים וארבעה חדשים: 'days' may denote a year; the length is not otherwise specified.",
+"flag": {
+"reason": "ימים ('days') in 27:7 is read as 'a year' by idiom; uncertain."
+},
+"keyTerms": [
+{
+"lemma": "צִקְלַג",
+"gloss": "Ziklag"
+},
+{
+"lemma": "עַד הַיּוֹם הַזֶּה",
+"gloss": "to this day"
+}
+]
+},
+{
+"id": "1Sam.27.8a",
+"ref": "1Sam.27.8",
+"end": "1Sam.27.12",
+"heb": "וְלֹא יְחַיֶּה אִישׁ וְאִשָּׁה … פֶּן־יַגִּדוּ עָלֵינוּ לֵאמֹר כֹּה־עָשָׂה דָוִד וְכֹה מִשְׁפָּטוֹ … וַיַּאֲמֵן אָכִישׁ בְּדָוִד לֵאמֹר הַבְאֵשׁ הִבְאִישׁ בְּעַמּוֹ בְיִשְׂרָאֵל וְהָיָה לִי לְעֶבֶד עוֹלָם",
+"gloss": "and he would not let man or woman live … lest they tell about us, saying: Thus David did, and thus was his practice … And Achish trusted David, saying: He has made himself utterly odious among his people Israel, and he will be my servant forever",
+"claim": "The narrator states that David raided the Geshurites, Girzites and Amalekites, leaving no man or woman alive so none could report to Gath, while telling Achish he had raided the Negev of Judah, the Jerahmeelites and the Kenites; Achish trusted him, thinking David had made himself odious in Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "Achish",
+"of": "David",
+"ref": "1Sam.27.12",
+"note": "Achish believes David has made himself odious to Israel and will be his servant forever"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Ziklag, raids into the Negev toward Shur and Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "פן יגדו עלינו",
+"gloss": "lest they report about us",
+"class": "negative_purpose",
+"who": "David"
+}
+],
+"divergence": "Ketiv והגרזי vs qere וְהַגִּזְרִי (Gizrites). Unverified.",
+"metaCandidate": "Peoples Geshurites, Girzites, Amalekites, Jerahmeelites, Kenites in the Negev",
+"keyTerms": [
+{
+"lemma": "פָּשַׁט",
+"gloss": "raid"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "practice, custom"
+},
+{
+"lemma": "בָּאַשׁ",
+"gloss": "be odious"
+}
+]
+},
+{
+"id": "1Sam.28.1a",
+"ref": "1Sam.28.1",
+"end": "1Sam.28.2",
+"heb": "יָדֹעַ תֵּדַע כִּי אִתִּי תֵּצֵא בַמַּחֲנֶה אַתָּה וַאֲנָשֶׁיךָ … לָכֵן אַתָּה תֵדַע אֵת אֲשֶׁר־יַעֲשֶׂה עַבְדֶּךָ … לָכֵן שֹׁמֵר לְרֹאשִׁי אֲשִׂימְךָ כָּל־הַיָּמִים",
+"gloss": "Know for certain that you will go out with me in the camp, you and your men … Therefore you shall know what your servant will do … Therefore I will make you keeper of my head all the days",
+"claim": "When the Philistines muster against Israel, Achish tells David he will march with him; David answers ambiguously that Achish will know what his servant will do, and Achish appoints him his bodyguard for life.",
+"speaker": {
+"type": "human",
+"name": "Achish",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Gath, Philistine mustering",
+"ambiguity": "David's reply 'you will know what your servant will do' is left open in meaning.",
+"keyTerms": [
+{
+"lemma": "שֹׁמֵר לְרֹאשׁ",
+"gloss": "keeper of the head, bodyguard"
+}
+]
+},
+{
+"id": "1Sam.28.3a",
+"ref": "1Sam.28.3",
+"end": "1Sam.28.7",
+"heb": "וְשָׁאוּל הֵסִיר הָאֹבוֹת וְאֶת־הַיִּדְּעֹנִים מֵהָאָרֶץ … וַיִּשְׁאַל שָׁאוּל בַּיהוָה וְלֹא עָנָהוּ יְהוָה גַּם בַּחֲלֹמוֹת גַּם בָּאוּרִים גַּם בַּנְּבִיאִם … בַּקְּשׁוּ־לִי אֵשֶׁת בַּעֲלַת־אוֹב",
+"gloss": "and Saul had removed the necromancers and the knowers from the land … And Saul inquired of YHWH, but YHWH did not answer him, either by dreams or by Urim or by the prophets … Seek for me a woman who is mistress of a ghost-pit",
+"claim": "The narrator recalls Samuel's death and burial and that Saul had removed necromancers and mediums; with the Philistines camped at Shunem and Israel at Gilboa, Saul is terrified, inquires of YHWH and receives no answer by dreams, Urim or prophets, and asks his servants for a woman who consults a ghost; they name one at En-dor.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"god_nature",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Shunem and Gilboa; Saul's camp",
+"links": [
+{
+"ref": "1Sam.25.1",
+"type": "repetition",
+"note": "ושמואל מת ... ויספדו לו כל ישראל ויקברהו ברמה",
+"to": [
+"1Sam.25.1a"
+]
+},
+{
+"ref": "Lev.19.31",
+"type": "callback",
+"note": "shares the pair אבות / ידענים",
+"to": [
+"Lev.19.30a"
+]
+},
+{
+"ref": "Deut.18.11",
+"type": "callback",
+"note": "shares אוב וידעני",
+"to": [
+"Deut.18.9a"
+]
+}
+],
+"metaCandidate": "Geography of Shunem, Gilboa, En-dor in the Jezreel valley",
+"keyTerms": [
+{
+"lemma": "אוֹב",
+"gloss": "ghost, necromancer"
+},
+{
+"lemma": "יִדְּעֹנִי",
+"gloss": "knower, medium"
+},
+{
+"lemma": "אוּרִים",
+"gloss": "Urim"
+},
+{
+"lemma": "חֲלוֹם",
+"gloss": "dream"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1Sam.28.3a -> 1Sam.25.1: ושמואל מת",
+"link_words_not_in_target: 1Sam.28.3a -> Lev.19.31: אבות"
+]
+},
+{
+"id": "1Sam.28.8a",
+"ref": "1Sam.28.8",
+"end": "1Sam.28.14",
+"heb": "קסומי־נָא לִי בָּאוֹב וְהַעֲלִי לִי אֵת אֲשֶׁר־אֹמַר אֵלָיִךְ … חַי־יְהוָה אִם־יִקְּרֵךְ עָוֺן בַּדָּבָר הַזֶּה … אֱלֹהִים רָאִיתִי עֹלִים מִן־הָאָרֶץ … אִישׁ זָקֵן עֹלֶה וְהוּא עֹטֶה מְעִיל",
+"gloss": "Divine for me, please, by the ghost and bring up for me whom I shall name to you … As YHWH lives, no guilt shall befall you for this thing … I see a god (or gods) coming up from the earth … An old man is coming up, and he is wrapped in a robe",
+"claim": "Disguised, Saul asks the woman at En-dor to divine by a ghost; she fears Saul's ban and he swears by YHWH she will incur no guilt; at his request for Samuel she sees Samuel, cries out, recognizes Saul, and describes an elohim coming up from the earth, an old man wrapped in a robe; Saul knows it is Samuel and bows down.",
+"speaker": {
+"type": "human",
+"name": "the woman of En-dor",
+"mediator": null
+},
+"addressee": "Saul",
+"subject": [
+"reality",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "En-dor, at night",
+"links": [
+{
+"ref": "1Sam.15.27",
+"type": "callback",
+"note": "מעיל, Samuel's robe",
+"to": [
+"1Sam.15.26a"
+]
+}
+],
+"divergence": "Ketiv קסומי vs qere קָסֳמִי. Unverified.",
+"ambiguity": "אלהים with plural participle עלים: whether one or several beings are seen is left open; how the woman recognizes Saul on seeing Samuel is not stated.",
+"keyTerms": [
+{
+"lemma": "קָסַם",
+"gloss": "divine"
+},
+{
+"lemma": "אוֹב",
+"gloss": "ghost-pit, necromancy"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "god(s), divine being"
+},
+{
+"lemma": "מְעִיל",
+"gloss": "robe"
+}
+]
+},
+{
+"id": "1Sam.28.15a",
+"ref": "1Sam.28.15",
+"end": "1Sam.28.19",
+"heb": "וַיהוָה סָר מֵעָלֶיךָ וַיְהִי עָרֶךָ … וַיַּעַשׂ יְהוָה לוֹ כַּאֲשֶׁר דִּבֶּר בְּיָדִי וַיִּקְרַע יְהוָה אֶת־הַמַּמְלָכָה מִיָּדֶךָ וַיִּתְּנָהּ לְרֵעֲךָ לְדָוִד … כַּאֲשֶׁר לֹא־שָׁמַעְתָּ בְּקוֹל יְהוָה וְלֹא־עָשִׂיתָ חֲרוֹן־אַפּוֹ בַּעֲמָלֵק … וּמָחָר אַתָּה וּבָנֶיךָ עִמִּי",
+"gloss": "And YHWH has turned from you and become your adversary … YHWH has done to him as he spoke by my hand: YHWH has torn the kingdom from your hand and given it to your neighbour, to David … because you did not listen to the voice of YHWH and did not carry out his burning anger on Amalek … and tomorrow you and your sons will be with me",
+"claim": "Samuel, brought up, asks why Saul disturbed him; Saul says God has turned from him and answers by neither prophets nor dreams; Samuel declares that YHWH has departed from Saul, has done as he spoke through Samuel in tearing the kingdom from him and giving it to David, because Saul did not obey YHWH concerning Amalek, and that tomorrow Saul and his sons will be with Samuel and Israel given into Philistine hands.",
+"speaker": {
+"type": "prophet",
+"name": "Samuel",
+"mediator": null
+},
+"addressee": "Saul",
+"evaluations": [
+{
+"evaluator": "Samuel",
+"of": "Saul",
+"ref": "1Sam.28.18",
+"note": "Saul did not listen to the voice of YHWH nor execute his wrath on Amalek"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "prophetic judgment speech",
+"criterion": "direct speech with accusation (כאשר לא שמעת) and announcement (על כן ... ומחר)"
+},
+"setting": "En-dor, night before the battle of Gilboa",
+"links": [
+{
+"ref": "1Sam.15.28",
+"type": "back_reference",
+"note": "קרע יהוה את ממלכות ישראל מעליך ... ונתנה לרעך",
+"to": [
+"1Sam.15.26a"
+]
+},
+{
+"ref": "1Sam.15.19",
+"type": "back_reference",
+"note": "לא שמעת בקול יהוה, concerning Amalek",
+"to": [
+"1Sam.15.16a"
+]
+},
+{
+"ref": "1Sam.31.6",
+"type": "fulfillment",
+"note": "Saul and his three sons die the next day",
+"to": [
+"1Sam.31.1a"
+]
+}
+],
+"divergence": "ערך 'your adversary' is unusual (Aramaism); LXX reads 'with your neighbour'. Unverified.",
+"ambiguity": "The text calls the figure Samuel throughout; it does not state the mode of his presence.",
+"flag": {
+"reason": "Meaning of ערך uncertain (rare form)."
+},
+"keyTerms": [
+{
+"lemma": "קָרַע",
+"gloss": "tear"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+},
+{
+"lemma": "עָר",
+"gloss": "adversary"
+},
+{
+"lemma": "חֲרוֹן אַף",
+"gloss": "burning anger"
+}
+]
+},
+{
+"id": "1Sam.28.20a",
+"ref": "1Sam.28.20",
+"end": "1Sam.28.25",
+"heb": "וַיִּפֹּל מְלֹא־קוֹמָתוֹ אַרְצָה וַיִּרָא מְאֹד מִדִּבְרֵי שְׁמוּאֵל … וְאָשִׂמָה לְפָנֶיךָ פַּת־לֶחֶם וֶאֱכוֹל וִיהִי בְךָ כֹּחַ … וַתִּזְבָּחֵהוּ וַתִּקַּח־קֶמַח וַתָּלָשׁ וַתֹּפֵהוּ מַצּוֹת",
+"gloss": "and he fell his full length to the ground and was very afraid because of the words of Samuel … let me set before you a morsel of bread, and eat, so that there may be strength in you … and she slaughtered it and took flour and kneaded and baked it as unleavened bread",
+"claim": "The narrator states that Saul fell full length, terrified and without strength since he had not eaten; the woman urges him to eat, he refuses then yields to her and his servants, and she slaughters a fattened calf and bakes unleavened bread; they eat and leave that night.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "En-dor, at night",
+"keyTerms": [
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "עֵגֶל־מַרְבֵּק",
+"gloss": "fattened calf"
+}
+]
+},
+{
+"id": "1Sam.29.1a",
+"ref": "1Sam.29.1",
+"end": "1Sam.29.5",
+"heb": "הֲלוֹא־זֶה דָוִד עֶבֶד שָׁאוּל מֶלֶךְ־יִשְׂרָאֵל … וְלֹא־יִהְיֶה־לָּנוּ לְשָׂטָן בַּמִּלְחָמָה … הִכָּה שָׁאוּל בַּאֲלָפָיו וְדָוִד ברבבתו",
+"gloss": "Is this not David, the servant of Saul king of Israel … lest he become to us an adversary in the battle … Saul struck his thousands, and David his ten thousands",
+"claim": "As the Philistines muster at Aphek and Israel camps by the spring in Jezreel, the Philistine commanders object to the Hebrews with Achish; Achish vouches for David, but the commanders demand his return lest he become an adversary in battle, citing the dance-song about David's ten thousands.",
+"speaker": {
+"type": "collective",
+"name": "commanders of the Philistines",
+"mediator": null
+},
+"addressee": "Achish",
+"evaluations": [
+{
+"evaluator": "Achish",
+"of": "David",
+"ref": "1Sam.29.3",
+"note": "I have found nothing in him since the day he fell to me"
+},
+{
+"evaluator": "commanders of the Philistines",
+"of": "David",
+"ref": "1Sam.29.4",
+"note": "a potential adversary (שטן) in battle"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Aphek; spring in Jezreel",
+"links": [
+{
+"ref": "1Sam.18.7",
+"type": "quotation",
+"note": "הכה שאול באלפיו ודוד ברבבתיו",
+"to": [
+"1Sam.18.6a"
+]
+},
+{
+"ref": "1Sam.21.12",
+"type": "repetition",
+"note": "same song cited at Gath",
+"to": [
+"1Sam.21.11a"
+]
+}
+],
+"divergence": "Ketiv ברבבתו vs qere בְּרִבְבֹתָיו. Unverified.",
+"metaCandidate": "Aphek (Tel Afek/Ras el-Ain); Philistine seranim (lords) system",
+"keyTerms": [
+{
+"lemma": "שָׂטָן",
+"gloss": "adversary"
+},
+{
+"lemma": "סֶרֶן",
+"gloss": "lord (Philistine ruler)"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+}
+]
+},
+{
+"id": "1Sam.29.6a",
+"ref": "1Sam.29.6",
+"end": "1Sam.29.11",
+"heb": "חַי־יְהוָה כִּי־יָשָׁר אַתָּה … יָדַעְתִּי כִּי טוֹב אַתָּה בְּעֵינַי כְּמַלְאַךְ אֱלֹהִים … וְלֹא־תַעֲשֶׂה רָע בְּעֵינֵי סַרְנֵי פְלִשְׁתִּים … וּפְלִשְׁתִּים עָלוּ יִזְרְעֶאל",
+"gloss": "As YHWH lives, you are upright … I know that you are good in my eyes like a messenger of God … and do not do evil in the eyes of the lords of the Philistines … and the Philistines went up to Jezreel",
+"claim": "Achish, swearing by YHWH, tells David he is upright and as good in his eyes as a messenger of God, but the lords do not approve him and he must return in the morning; David protests, but departs at dawn to the land of the Philistines while the Philistines go up to Jezreel.",
+"speaker": {
+"type": "human",
+"name": "Achish",
+"mediator": null
+},
+"addressee": "David",
+"evaluations": [
+{
+"evaluator": "Achish",
+"of": "David",
+"ref": "1Sam.29.6",
+"note": "upright (ישר); 1Sam.29.9: good in my eyes like a messenger of God"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Aphek",
+"divergence": "LXX has a longer text in 29:10. Unverified.",
+"keyTerms": [
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "מַלְאַךְ אֱלֹהִים",
+"gloss": "messenger of God"
+}
+]
+},
+{
+"id": "1Sam.30.1a",
+"ref": "1Sam.30.1",
+"end": "1Sam.30.6",
+"heb": "וַעֲמָלֵקִי פָשְׁטוּ אֶל־נֶגֶב וְאֶל־צִקְלַג וַיַּכּוּ אֶת־צִקְלַג וַיִּשְׂרְפוּ אֹתָהּ בָּאֵשׁ … כִּי־אָמְרוּ הָעָם לְסָקְלוֹ … וַיִּתְחַזֵּק דָּוִד בַּיהוָה אֱלֹהָיו",
+"gloss": "and the Amalekites had raided the Negev and Ziklag, and struck Ziklag and burned it with fire … for the people spoke of stoning him … and David strengthened himself in YHWH his God",
+"claim": "The narrator states that on the third day David found Ziklag burned by Amalekite raiders and all the women and children, including his two wives, taken captive without killing; the men wept until no strength remained and spoke of stoning David, and David strengthened himself in YHWH his God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Ziklag on the third day",
+"divergence": "Ketiv בנו vs qere בָּנָיו (30:6). Unverified.",
+"keyTerms": [
+{
+"lemma": "שָׁבָה",
+"gloss": "take captive"
+},
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen oneself"
+}
+]
+},
+{
+"id": "1Sam.30.7a",
+"ref": "1Sam.30.7",
+"end": "1Sam.30.10",
+"heb": "הַגִּישָׁה־נָּא לִי הָאֵפֹד … אֶרְדֹּף אַחֲרֵי הַגְּדוּד־הַזֶּה הַאַשִּׂגֶנּוּ וַיֹּאמֶר לוֹ רְדֹף כִּי־הַשֵּׂג תַּשִּׂיג וְהַצֵּל תַּצִּיל",
+"gloss": "Bring near to me the ephod … Shall I pursue this band? Will I overtake it? And he said to him: Pursue, for you will surely overtake and surely rescue",
+"claim": "David has Abiathar the priest bring the ephod and inquires of YHWH whether to pursue the band; YHWH answers that he will surely overtake and rescue; David pursues with six hundred men, two hundred of whom stop exhausted at the Wadi Besor.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Abiathar (ephod)"
+},
+"addressee": "David",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracular inquiry",
+"criterion": "question with ה interrogative and divine answer with infinitive absolute"
+},
+"setting": "Ziklag; Wadi Besor",
+"links": [
+{
+"ref": "1Sam.23.9",
+"type": "formula",
+"note": "הגישה האפוד ... inquiry by Abiathar's ephod",
+"to": [
+"1Sam.23.9a"
+]
+}
+],
+"ambiguity": "The mode of the answer (through the ephod) is implied, not stated.",
+"keyTerms": [
+{
+"lemma": "אֵפוֹד",
+"gloss": "ephod"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "inquire"
+},
+{
+"lemma": "נָצַל",
+"gloss": "rescue"
+}
+]
+},
+{
+"id": "1Sam.30.11a",
+"ref": "1Sam.30.11",
+"end": "1Sam.30.16",
+"heb": "נַעַר מִצְרִי אָנֹכִי עֶבֶד לְאִישׁ עֲמָלֵקִי וַיַּעַזְבֵנִי אֲדֹנִי כִּי חָלִיתִי הַיּוֹם שְׁלֹשָׁה … הִשָּׁבְעָה לִּי בֵאלֹהִים אִם־תְּמִיתֵנִי",
+"gloss": "I am an Egyptian young man, servant to an Amalekite man, and my master abandoned me because I fell sick three days ago … Swear to me by God that you will not kill me",
+"claim": "David's men find a starving Egyptian in the field, feed him, and he tells David that he is the slave of an Amalekite, abandoned when sick, that they raided the Negev of the Cherethites, Judah and Caleb and burned Ziklag; under oath he leads David to the raiders, who are feasting on their great spoil.",
+"speaker": {
+"type": "human",
+"name": "an Egyptian slave",
+"mediator": null
+},
+"addressee": "David",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "open country between Besor and the raiders' camp",
+"metaCandidate": "Cherethites in the Negev; Egyptian servants among desert peoples",
+"keyTerms": [
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "גְּדוּד",
+"gloss": "raiding band"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+}
+]
+},
+{
+"id": "1Sam.30.17a",
+"ref": "1Sam.30.17",
+"end": "1Sam.30.20",
+"heb": "וְלֹא־נִמְלַט מֵהֶם אִישׁ כִּי אִם־אַרְבַּע מֵאוֹת אִישׁ־נַעַר … וַיַּצֵּל דָּוִד אֵת כָּל־אֲשֶׁר לָקְחוּ עֲמָלֵק … הַכֹּל הֵשִׁיב דָּוִד … זֶה שְׁלַל דָּוִד",
+"gloss": "and not a man of them escaped except four hundred young men … And David rescued all that Amalek had taken … David brought back everything … This is David's spoil",
+"claim": "The narrator states that David struck the raiders from dusk to the next evening, only four hundred escaping on camels; he recovered everything including his two wives, nothing missing, and took the flocks, which the people called David's spoil.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "the raiders' camp",
+"links": [
+{
+"ref": "1Sam.30.8",
+"type": "fulfillment",
+"note": "הצל תציל / ויצל דוד",
+"to": [
+"1Sam.30.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָצַל",
+"gloss": "rescue"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+}
+]
+},
+{
+"id": "1Sam.30.21a",
+"ref": "1Sam.30.21",
+"end": "1Sam.30.25",
+"heb": "אֵת אֲשֶׁר־נָתַן יְהוָה לָנוּ … כִּי כְּחֵלֶק הַיֹּרֵד בַּמִּלְחָמָה וּכְחֵלֶק הַיֹּשֵׁב עַל־הַכֵּלִים יַחְדָּו יַחֲלֹקוּ … וַיְשִׂמֶהָ לְחֹק וּלְמִשְׁפָּט לְיִשְׂרָאֵל עַד הַיּוֹם הַזֶּה",
+"gloss": "what YHWH has given us … for as the share of the one who goes down into battle, so is the share of the one who stays by the baggage: they shall share alike … and he made it a statute and an ordinance for Israel to this day",
+"claim": "When wicked and worthless men among those who fought refuse to share spoil with the two hundred left at Besor, David replies that the spoil is what YHWH gave, who guarded them, and rules that those who stay with the baggage share equally with those who fight; the narrator states this became a statute and ordinance in Israel to this day.",
+"speaker": {
+"type": "human",
+"name": "David",
+"mediator": null
+},
+"addressee": "his men",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "some of David's men",
+"ref": "1Sam.30.22",
+"note": "every evil and worthless man (איש רע ובליעל)"
+}
+],
+"subject": [
+"law",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with legal ruling and aetiology",
+"criterion": "direct speech ruling followed by aetiological formula עד היום הזה"
+},
+"setting": "Wadi Besor; Israel 'to this day'",
+"links": [
+{
+"ref": "Num.31.27",
+"type": "callback",
+"note": "division of spoil between fighters and the congregation (חצה/חלק)",
+"to": [
+"Num.31.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵלֶק",
+"gloss": "share"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "ordinance"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 1Sam.30.21a -> Num.31.27: חצה",
+"link_words_not_in_target: 1Sam.30.21a -> Num.31.27: חלק"
+]
+},
+{
+"id": "1Sam.30.26a",
+"ref": "1Sam.30.26",
+"end": "1Sam.30.31",
+"heb": "הִנֵּה לָכֶם בְּרָכָה מִשְּׁלַל אֹיְבֵי יְהוָה … לַאֲשֶׁר בְּבֵית־אֵל וְלַאֲשֶׁר בְּרָמוֹת־נֶגֶב וְלַאֲשֶׁר בְּיַתִּר … וְלַאֲשֶׁר בְּחֶבְרוֹן וּלְכָל־הַמְּקֹמוֹת אֲשֶׁר־הִתְהַלֶּךְ־שָׁם דָּוִד הוּא וַאֲנָשָׁיו",
+"gloss": "Here is a gift (blessing) for you from the spoil of the enemies of YHWH … to those in Bethel, and to those in Ramoth-negeb, and to those in Jattir … and to those in Hebron and to all the places where David and his men had moved about",
+"claim": "The narrator states that David, returning to Ziklag, sent part of the spoil to the elders of Judah, calling it a gift from the spoil of YHWH's enemies, and lists the recipient towns: Bethel, Ramoth-negeb, Jattir, Aroer, Siphmoth, Eshtemoa, Racal, the Jerahmeelite and Kenite cities, Hormah, Bor-ashan, Athach, Hebron and all places David had frequented.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"evaluations": [
+{
+"evaluator": "David",
+"of": "the Amalekites",
+"ref": "1Sam.30.26",
+"note": "enemies of YHWH"
+}
+],
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with list",
+"criterion": "wayyiqtol followed by a list of towns introduced by repeated ולאשר ב-"
+},
+"setting": "Ziklag; towns of southern Judah",
+"divergence": "Bethel here may be Bethuel/Bethul of the Negev; LXX reads Βαιθσουρ. Racal: LXX reads Carmel. Unverified.",
+"metaCandidate": "Toponyms of the Judean Negev (Aroer, Eshtemoa, Jattir, Hormah, Hebron); Shishak list and Arad ostraca bear on some",
+"flag": {
+"reason": "Identity of 'Bethel' in a southern list is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בְּרָכָה",
+"gloss": "blessing, gift"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "spoil"
+},
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+}
+]
+},
+{
+"id": "1Sam.31.1a",
+"ref": "1Sam.31.1",
+"end": "1Sam.31.6",
+"heb": "וַיַּכּוּ פְלִשְׁתִּים אֶת־יְהוֹנָתָן וְאֶת־אֲבִינָדָב וְאֶת־מַלְכִּי־שׁוּעַ בְּנֵי שָׁאוּל … שְׁלֹף חַרְבְּךָ וְדָקְרֵנִי בָהּ פֶּן־יָבוֹאוּ הָעֲרֵלִים הָאֵלֶּה וּדְקָרֻנִי וְהִתְעַלְּלוּ־בִי … וַיִּקַּח שָׁאוּל אֶת־הַחֶרֶב וַיִּפֹּל עָלֶיהָ … וַיָּמָת שָׁאוּל וּשְׁלֹשֶׁת בָּנָיו וְנֹשֵׂא כֵלָיו גַּם כָּל־אֲנָשָׁיו בַּיּוֹם הַהוּא יַחְדָּו",
+"gloss": "and the Philistines struck Jonathan and Abinadab and Malchishua, the sons of Saul … Draw your sword and pierce me with it, lest these uncircumcised come and pierce me and make sport of me … and Saul took the sword and fell on it … And Saul died and his three sons and his armour-bearer, also all his men, on that day together",
+"claim": "The narrator states that Israel fled before the Philistines on Mount Gilboa, Saul's sons Jonathan, Abinadab and Malchishua were killed, Saul was badly wounded by archers, and when his armour-bearer refused to kill him Saul fell on his own sword; the armour-bearer did likewise, and Saul, his three sons, his armour-bearer and his men all died that day.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing quoted speech with ויאמר"
+},
+"setting": "Mount Gilboa",
+"purposes": [
+{
+"marker": "other",
+"heb": "פן יבואו הערלים האלה",
+"gloss": "lest these uncircumcised come",
+"class": "negative_purpose",
+"who": "Saul"
+}
+],
+"links": [
+{
+"ref": "1Sam.28.19",
+"type": "fulfillment",
+"note": "ומחר אתה ובניך עמי (Samuel's announcement)",
+"to": [
+"1Sam.28.15a"
+]
+},
+{
+"ref": "1Chr.10.1",
+"type": "repetition",
+"note": "parallel account with near-identical wording",
+"to": [
+"1Chr.10.1a"
+]
+}
+],
+"metaCandidate": "Philistine presence in the Jezreel valley and Beth-shean c. 1000 BCE",
+"keyTerms": [
+{
+"lemma": "חֶרֶב",
+"gloss": "sword"
+},
+{
+"lemma": "עָרֵל",
+"gloss": "uncircumcised"
+},
+{
+"lemma": "הִתְעַלֵּל",
+"gloss": "make sport of, abuse"
+}
+]
+},
+{
+"id": "1Sam.31.7a",
+"ref": "1Sam.31.7",
+"end": "1Sam.31.13",
+"heb": "וַיִּכְרְתוּ אֶת־רֹאשׁוֹ וַיַּפְשִׁיטוּ אֶת־כֵּלָיו … וַיָּשִׂמוּ אֶת־כֵּלָיו בֵּית עַשְׁתָּרוֹת וְאֶת־גְּוִיָּתוֹ תָּקְעוּ בְּחוֹמַת בֵּית שָׁן … וַיִּקְחוּ אֶת־עַצְמֹתֵיהֶם וַיִּקְבְּרוּ תַחַת־הָאֶשֶׁל בְּיָבֵשָׁה וַיָּצֻמוּ שִׁבְעַת יָמִים",
+"gloss": "and they cut off his head and stripped off his armour … and they put his armour in the house of the Ashtaroth and fastened his body to the wall of Beth-shean … and they took their bones and buried them under the tamarisk at Jabesh and fasted seven days",
+"claim": "The narrator states that Israelites across the valley and Jordan abandoned their cities to the Philistines; the next day the Philistines beheaded Saul, sent news to their idol-houses and people, put his armour in the house of the Ashtaroth and fastened his body to the wall of Beth-shean; the valiant men of Jabesh-gilead retrieved the bodies by night, burned them, buried the bones under the tamarisk and fasted seven days.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers of the narrative",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Beth-shean and Jabesh-gilead",
+"links": [
+{
+"ref": "1Sam.11.1",
+"type": "callback",
+"note": "Jabesh-gilead, whom Saul had rescued",
+"to": [
+"1Sam.11.1a"
+]
+},
+{
+"ref": "2Sam.2.4",
+"type": "back_reference",
+"note": "men of Jabesh-gilead who buried Saul",
+"to": [
+"2Sam.2.1a"
+]
+}
+],
+"metaCandidate": "Beth-shean excavations (Egyptian and Iron Age temples); Ashtart cult",
+"keyTerms": [
+{
+"lemma": "עַשְׁתָּרוֹת",
+"gloss": "Ashtaroth"
+},
+{
+"lemma": "עָצָב",
+"gloss": "idol"
+},
+{
+"lemma": "גְּוִיָּה",
+"gloss": "corpse"
+},
+{
+"lemma": "אֵשֶׁל",
+"gloss": "tamarisk"
+}
+]
+}
+]

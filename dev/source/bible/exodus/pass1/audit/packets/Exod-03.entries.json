@@ -1,0 +1,3942 @@
+[
+{
+"id": "Exod.12.43a",
+"ref": "Exod.12.43",
+"end": "Exod.12.45",
+"heb": "זֹאת חֻקַּת הַפָּסַח כָּל־בֶּן־נֵכָר לֹא־יֹאכַל בּוֹ … וְכָל־עֶבֶד אִישׁ מִקְנַת־כָּסֶף וּמַלְתָּה אֹתוֹ אָז יֹאכַל בּוֹ",
+"gloss": "This is the statute of the passover: no foreigner shall eat of it; and every man's slave bought with silver, when you have circumcised him, then he may eat of it",
+"claim": "YHWH ordains that no foreigner may eat the passover, a purchased slave may eat after circumcision, and a resident alien or hired worker may not.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic statute with casuistic exception",
+"criterion": "'zot chuqqat' heading followed by lo-yiqtol prohibitions"
+},
+"setting": "Egypt / departure",
+"keyTerms": [
+{
+"lemma": "פֶּסַח",
+"gloss": "passover"
+},
+{
+"lemma": "בֶּן־נֵכָר",
+"gloss": "foreigner"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+}
+]
+},
+{
+"id": "Exod.12.46a",
+"ref": "Exod.12.46",
+"end": "Exod.12.47",
+"heb": "בְּבַיִת אֶחָד יֵאָכֵל לֹא־תוֹצִיא מִן־הַבַּיִת מִן־הַבָּשָׂר חוּצָה וְעֶצֶם לֹא תִשְׁבְּרוּ־בוֹ",
+"gloss": "In one house it shall be eaten; you shall not take any of the flesh outside the house, and a bone you shall not break in it",
+"claim": "YHWH ordains that the passover be eaten in one house, no meat taken outside, no bone broken, and that the whole congregation of Israel perform it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law"
+],
+"form": {
+"label": "apodictic prohibition",
+"criterion": "lo/al + yiqtol prohibition, with karet penalty clause"
+},
+"setting": "Egypt / departure",
+"links": [
+{
+"ref": "Num.9.12",
+"type": "repetition",
+"note": "'ועצם לא ישברו בו'",
+"to": [
+"Num.9.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "בַּיִת",
+"gloss": "house"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "עֶצֶם",
+"gloss": "bone"
+}
+]
+},
+{
+"id": "Exod.12.48a",
+"ref": "Exod.12.48",
+"end": "Exod.12.49",
+"heb": "וְכִי־יָגוּר אִתְּךָ גֵּר וְעָשָׂה פֶסַח לַיהוָה הִמּוֹל לוֹ כָל־זָכָר וְאָז יִקְרַב לַעֲשֹׂתוֹ … תּוֹרָה אַחַת יִהְיֶה לָאֶזְרָח וְלַגֵּר הַגָּר בְּתוֹכְכֶם",
+"gloss": "And if a sojourner sojourns with you and would do the passover to YHWH, let every male of his be circumcised, and then he may come near to do it … One torah shall there be for the native and for the sojourner who sojourns in your midst",
+"claim": "YHWH ordains that a resident alien who wishes to keep the passover must circumcise his males and then be as a native, no uncircumcised person may eat it, and that one law applies to native and sojourner.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/im protasis followed by prescription"
+},
+"setting": "Egypt / departure",
+"links": [
+{
+"ref": "Num.15.16",
+"type": "repetition",
+"note": "'תורה אחת ... יהיה לכם ולגר הגר אתכם'",
+"to": [
+"Num.15.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "גֵּר",
+"gloss": "resident alien"
+},
+{
+"lemma": "מוּל",
+"gloss": "circumcise"
+},
+{
+"lemma": "פֶּסַח",
+"gloss": "passover"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Exod.12.50a",
+"ref": "Exod.12.50",
+"end": "Exod.12.51",
+"heb": "וַיְהִי בְּעֶצֶם הַיּוֹם הַזֶּה הוֹצִיא יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם עַל־צִבְאֹתָם",
+"gloss": "And it was on this very day that YHWH brought the sons of Israel out of the land of Egypt by their hosts",
+"claim": "The narrator states that Israel did as commanded and that on that very day YHWH brought Israel out of Egypt by their hosts.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"links": [
+{
+"ref": "Exod.12.41",
+"type": "repetition",
+"note": "'בעצם היום הזה ... מארץ מצרים'",
+"to": [
+"Exod.12.40a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָצָא",
+"gloss": "bring out"
+},
+{
+"lemma": "צָבָא",
+"gloss": "host"
+}
+]
+},
+{
+"id": "Exod.13.1a",
+"ref": "Exod.13.1",
+"end": "Exod.13.2",
+"heb": "קַדֶּשׁ־לִי כָל־בְּכוֹר פֶּטֶר כָּל־רֶחֶם בִּבְנֵי יִשְׂרָאֵל בָּאָדָם וּבַבְּהֵמָה לִי הוּא",
+"gloss": "Sanctify to me every firstborn, the opener of every womb among the sons of Israel, of man and of beast; it is mine",
+"claim": "YHWH commands Moses to consecrate to him every firstborn of Israel, human and animal, declaring that it belongs to him.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "apodictic command",
+"criterion": "imperative 'qaddesh-li' with verbless ownership clause 'li hu'"
+},
+"setting": "departure from Egypt",
+"keyTerms": [
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "פֶּטֶר",
+"gloss": "first issue"
+},
+{
+"lemma": "רֶחֶם",
+"gloss": "womb"
+}
+]
+},
+{
+"id": "Exod.13.3a",
+"ref": "Exod.13.3",
+"end": "Exod.13.4",
+"heb": "זָכוֹר אֶת־הַיּוֹם הַזֶּה אֲשֶׁר יְצָאתֶם מִמִּצְרַיִם מִבֵּית עֲבָדִים כִּי בְּחֹזֶק יָד הוֹצִיא יְהֹוָה אֶתְכֶם מִזֶּה וְלֹא יֵאָכֵל חָמֵץ",
+"gloss": "Remember this day on which you went out of Egypt, out of the house of slaves, for by strength of hand YHWH brought you out from here, and no leavened bread shall be eaten",
+"claim": "Moses tells the people to remember the day of going out from Egypt, the house of slaves, because YHWH brought them out by strength of hand, and that no leavened bread be eaten; they are leaving in the month of Abib.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law",
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "hortatory speech",
+"criterion": "imperative 'zakhor' with ki-motivation"
+},
+"setting": "departure from Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בְּחֹזֶק יָד הוֹצִיא יְהֹוָה אֶתְכֶם מִזֶּה",
+"gloss": "for by strength of hand YHWH brought you out from here",
+"class": "causal",
+"who": "Moses (motive for the command)"
+}
+],
+"links": [
+{
+"ref": "Exod.20.2",
+"type": "formula",
+"note": "'מבית עבדים'",
+"to": [
+"Exod.20.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָכַר",
+"gloss": "remember"
+},
+{
+"lemma": "בֵּית עֲבָדִים",
+"gloss": "house of slaves"
+},
+{
+"lemma": "חָמֵץ",
+"gloss": "leavened food"
+}
+]
+},
+{
+"id": "Exod.13.5a",
+"ref": "Exod.13.5",
+"end": "Exod.13.7",
+"heb": "וְהָיָה כִי־יְבִיאֲךָ יְהוָה אֶל־אֶרֶץ הַכְּנַעֲנִי … שִׁבְעַת יָמִים תֹּאכַל מַצֹּת וּבַיּוֹם הַשְּׁבִיעִי חַג לַיהוָה",
+"gloss": "And it shall be when YHWH brings you to the land of the Canaanite … seven days you shall eat unleavened bread, and on the seventh day a feast to YHWH",
+"claim": "Moses commands that when YHWH brings Israel into the land sworn to their fathers, flowing with milk and honey, they shall keep this service in this month: seven days of unleavened bread with a feast on the seventh, no leaven seen in all their territory.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "departure from Egypt",
+"links": [
+{
+"ref": "Exod.3.8",
+"type": "repetition",
+"note": "peoples list and 'ארץ זבת חלב ודבש'",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"divergence": "SP and LXX are known to give a fuller list of peoples in 13.5 (unverified)",
+"keyTerms": [
+{
+"lemma": "אֶרֶץ",
+"gloss": "land"
+},
+{
+"lemma": "מַצָּה",
+"gloss": "unleavened bread"
+},
+{
+"lemma": "חַג",
+"gloss": "feast"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+}
+]
+},
+{
+"id": "Exod.13.8a",
+"ref": "Exod.13.8",
+"end": "Exod.13.8",
+"heb": "וְהִגַּדְתָּ לְבִנְךָ בַּיּוֹם הַהוּא לֵאמֹר בַּעֲבוּר זֶה עָשָׂה יְהוָה לִי בְּצֵאתִי מִמִּצְרָיִם",
+"gloss": "And you shall tell your son on that day, saying: Because of this YHWH did for me when I went out of Egypt",
+"claim": "Moses commands that each Israelite tell his son on that day that it is because of this that YHWH acted for him when he came out of Egypt.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "catechetical instruction",
+"criterion": "'when your son asks ... you shall say' formula"
+},
+"setting": "departure from Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר זֶה עָשָׂה יְהוָה לִי",
+"gloss": "because of this YHWH did for me",
+"class": "causal",
+"who": "YHWH (as the father is to say)"
+}
+],
+"links": [
+{
+"ref": "Exod.10.2",
+"type": "callback",
+"note": "telling the son of YHWH's deeds",
+"to": [
+"Exod.10.2a"
+]
+}
+],
+"flag": {
+"reason": "'בַּעֲבוּר זֶה' may mean 'because of this (rite)' or 'for the sake of this (so that I keep it)'; referent of 'זֶה' not explicit"
+},
+"keyTerms": [
+{
+"lemma": "נָגַד",
+"gloss": "tell"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+},
+{
+"lemma": "יָצָא",
+"gloss": "go out"
+}
+]
+},
+{
+"id": "Exod.13.9a",
+"ref": "Exod.13.9",
+"end": "Exod.13.10",
+"heb": "וְהָיָה לְךָ לְאוֹת עַל־יָדְךָ וּלְזִכָּרוֹן בֵּין עֵינֶיךָ לְמַעַן תִּהְיֶה תּוֹרַת יְהוָה בְּפִיךָ כִּי בְּיָד חֲזָקָה הוֹצִאֲךָ יְהֹוָה מִמִּצְרָיִם",
+"gloss": "And it shall be for you a sign on your hand and a memorial between your eyes, in order that the torah of YHWH may be in your mouth, for with a strong hand YHWH brought you out of Egypt",
+"claim": "Moses commands that the observance be a sign on the hand and a memorial between the eyes so that the torah of YHWH may be in their mouth, because YHWH brought them out with a strong hand, and that the statute be kept at its time yearly.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal/yiqtol instructions for a rite with fixed dates and procedures"
+},
+"setting": "departure from Egypt",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן תִּהְיֶה תּוֹרַת יְהוָה בְּפִיךָ",
+"gloss": "in order that the torah of YHWH may be in your mouth",
+"class": "purpose",
+"who": "Moses (for Israel)"
+}
+],
+"links": [
+{
+"ref": "Deut.6.8",
+"type": "repetition",
+"note": "'לאות על ידך ... בין עיניך'",
+"to": [
+"Deut.6.6a"
+]
+},
+{
+"ref": "Exod.13.16",
+"type": "repetition",
+"note": "'לאות על ידכה ... בין עיניך'",
+"to": [
+"Exod.13.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אוֹת",
+"gloss": "sign"
+},
+{
+"lemma": "זִכָּרוֹן",
+"gloss": "memorial"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Exod.13.11a",
+"ref": "Exod.13.11",
+"end": "Exod.13.13",
+"heb": "וְהַעֲבַרְתָּ כָל־פֶּטֶר־רֶחֶם לַיהֹוָה … וְכָל־פֶּטֶר חֲמֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ וְכֹל בְּכוֹר אָדָם בְּבָנֶיךָ תִּפְדֶּה",
+"gloss": "And you shall cause to pass over every opener of the womb to YHWH … and every firstling of a donkey you shall redeem with a lamb, and if you do not redeem it you shall break its neck; and every firstborn of man among your sons you shall redeem",
+"claim": "Moses commands that in the land every male firstborn of womb and of cattle be given to YHWH, a donkey's firstling be redeemed with a lamb or have its neck broken, and every human firstborn son be redeemed.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law"
+],
+"form": {
+"label": "casuistic law",
+"criterion": "ki/im protasis followed by prescription"
+},
+"setting": "departure from Egypt",
+"links": [
+{
+"ref": "Exod.34.20",
+"type": "repetition",
+"note": "'ופטר חמור תפדה בשה ואם לא תפדה וערפתו'",
+"to": [
+"Exod.34.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "פֶּטֶר",
+"gloss": "first issue"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "חֲמוֹר",
+"gloss": "donkey"
+},
+{
+"lemma": "עָרַף",
+"gloss": "break the neck"
+}
+]
+},
+{
+"id": "Exod.13.14a",
+"ref": "Exod.13.14",
+"end": "Exod.13.16",
+"heb": "כִּי־יִשְׁאָלְךָ בִנְךָ מָחָר לֵאמֹר מַה־זֹּאת … בְּחֹזֶק יָד הוֹצִיאָנוּ יְהוָה מִמִּצְרַיִם … עַל־כֵּן אֲנִי זֹבֵחַ לַיהוָה כָּל־פֶּטֶר רֶחֶם הַזְּכָרִים וְכָל־בְּכוֹר בָּנַי אֶפְדֶּה",
+"gloss": "when your son asks you tomorrow, saying: What is this? … by strength of hand YHWH brought us out of Egypt … therefore I sacrifice to YHWH every opener of the womb, the males, and every firstborn of my sons I redeem",
+"claim": "Moses commands that when a son asks the meaning, the father answer that YHWH brought them out by strength of hand, killing every firstborn in Egypt when Pharaoh hardened himself, and therefore he sacrifices male firstlings and redeems firstborn sons; it shall be a sign on the hand and frontlets between the eyes.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "catechetical instruction",
+"criterion": "'when your son asks ... you shall say' formula"
+},
+"setting": "departure from Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן אֲנִי זֹבֵחַ",
+"gloss": "therefore I sacrifice",
+"class": "causal",
+"who": "Israel (the father's stated reason)"
+}
+],
+"links": [
+{
+"ref": "Exod.12.26",
+"type": "formula",
+"note": "son's question and prescribed answer",
+"to": [
+"Exod.12.24a"
+]
+},
+{
+"ref": "Deut.6.8",
+"type": "repetition",
+"note": "'ולטוטפת בין עיניך'",
+"to": [
+"Deut.6.6a"
+]
+}
+],
+"flag": {
+"reason": "'טוֹטָפֹת' is a rare word"
+},
+"keyTerms": [
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "פָּדָה",
+"gloss": "redeem"
+},
+{
+"lemma": "בֵּן",
+"gloss": "son"
+}
+]
+},
+{
+"id": "Exod.13.17a",
+"ref": "Exod.13.17",
+"end": "Exod.13.18",
+"heb": "וְלֹא־נָחָם אֱלֹהִים דֶּרֶךְ אֶרֶץ פְּלִשְׁתִּים כִּי קָרוֹב הוּא כִּי אָמַר אֱלֹהִים פֶּן־יִנָּחֵם הָעָם בִּרְאֹתָם מִלְחָמָה וְשָׁבוּ מִצְרָיְמָה",
+"gloss": "God did not lead them by the way of the land of the Philistines, though it was near, for God said: Lest the people repent when they see war and return to Egypt",
+"claim": "The narrator states that God did not lead the people by the nearer Philistine road, reasoning that they might regret it on seeing war and return to Egypt, but led them around by the wilderness road of the Sea of Reeds; Israel went up from Egypt 'chamushim'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "departure from Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "פֶּן־יִנָּחֵם הָעָם בִּרְאֹתָם מִלְחָמָה וְשָׁבוּ מִצְרָיְמָה",
+"gloss": "lest the people repent when they see war and return to Egypt",
+"class": "negative_purpose",
+"who": "God"
+}
+],
+"metaCandidate": "Egyptian military road across north Sinai ('Ways of Horus', Seti I Karnak reliefs); Philistine presence in Canaan from the 12th century BCE",
+"flag": {
+"reason": "'חֲמֻשִׁים' may mean 'armed', 'in battle array' or 'by fifties'"
+},
+"meta": [
+{
+"key": "philistines_caphtor",
+"relation": "complicates",
+"note": "The Philistines are attested in Canaan only from the early 12th century BCE, so a 'way of the land of the Philistines' would be anachronistic for an exodus before that date. The route matches the Egyptian 'Ways of Horus' military road, whose fortresses might explain avoidance.",
+"basis": "inference",
+"uncertain": true,
+"name": "Philistines, Caphtor and the Sea Peoples (incl. Medinet Habu reliefs)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "דֶּרֶךְ",
+"gloss": "road"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+},
+{
+"lemma": "נָחַם",
+"gloss": "regret"
+}
+]
+},
+{
+"id": "Exod.13.19a",
+"ref": "Exod.13.19",
+"end": "Exod.13.19",
+"heb": "וַיִּקַּח מֹשֶׁה אֶת־עַצְמוֹת יוֹסֵף עִמּוֹ כִּי הַשְׁבֵּעַ הִשְׁבִּיעַ אֶת־בְּנֵי יִשְׂרָאֵל לֵאמֹר פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם וְהַעֲלִיתֶם אֶת־עַצְמֹתַי מִזֶּה אִתְּכֶם",
+"gloss": "And Moses took the bones of Joseph with him, for he had made the sons of Israel swear, saying: God will surely visit you, and you shall bring up my bones from here with you",
+"claim": "The narrator states that Moses took Joseph's bones because Joseph had made Israel swear to carry them up when God visited them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "departure from Egypt",
+"links": [
+{
+"ref": "Gen.50.25",
+"type": "quotation",
+"note": "near-verbatim 'פקד יפקד אלהים אתכם והעלתם את עצמתי מזה'",
+"to": [
+"Gen.50.24a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "עֶצֶם",
+"gloss": "bone"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "visit"
+}
+]
+},
+{
+"id": "Exod.13.20a",
+"ref": "Exod.13.20",
+"end": "Exod.13.22",
+"heb": "וַיהוָה הֹלֵךְ לִפְנֵיהֶם יוֹמָם בְּעַמּוּד עָנָן לַנְחֹתָם הַדֶּרֶךְ וְלַיְלָה בְּעַמּוּד אֵשׁ לְהָאִיר לָהֶם",
+"gloss": "And YHWH was going before them by day in a pillar of cloud to lead them the way, and by night in a pillar of fire to give light to them",
+"claim": "The narrator states that Israel camped at Etham at the edge of the wilderness and that YHWH went before them in a pillar of cloud by day and of fire by night, never departing from before the people.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Etham, at the edge of the wilderness",
+"purposes": [
+{
+"marker": "other",
+"heb": "לַנְחֹתָם הַדֶּרֶךְ … לְהָאִיר לָהֶם",
+"gloss": "to lead them the way … to give light to them",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Location of Etham",
+"keyTerms": [
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+]
+},
+{
+"id": "Exod.14.1a",
+"ref": "Exod.14.1",
+"end": "Exod.14.4",
+"heb": "וְיַחֲנוּ לִפְנֵי פִּי הַחִירֹת בֵּין מִגְדֹּל וּבֵין הַיָּם לִפְנֵי בַּעַל צְפֹן … וְחִזַּקְתִּי אֶת־לֵב־פַּרְעֹה וְרָדַף אַחֲרֵיהֶם וְאִכָּבְדָה בְּפַרְעֹה וּבְכָל־חֵילוֹ וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה",
+"gloss": "and camp before Pi-hahiroth, between Migdol and the sea, before Baal-zephon … And I will strengthen the heart of Pharaoh and he will pursue after them, and I will be glorified in Pharaoh and in all his army, and Egypt shall know that I am YHWH",
+"claim": "YHWH tells Moses to have Israel turn back and camp before Pi-hahiroth between Migdol and the sea facing Baal-zephon, so that Pharaoh will think them trapped; YHWH will strengthen Pharaoh's heart to pursue, be glorified over Pharaoh and his army, and Egypt will know that he is YHWH; Israel does so.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְאִכָּבְדָה בְּפַרְעֹה … וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה",
+"gloss": "and I will be glorified in Pharaoh … and Egypt shall know that I am YHWH",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"metaCandidate": "Toponyms Pi-hahiroth, Migdol and Baal-zephon in the eastern Delta (Egyptian fortress names; Baal-zephon cult at Tahpanhes)",
+"keyTerms": [
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "gain glory"
+}
+]
+},
+{
+"id": "Exod.14.5a",
+"ref": "Exod.14.5",
+"end": "Exod.14.7",
+"heb": "וַיֻּגַּד לְמֶלֶךְ מִצְרַיִם כִּי בָרַח הָעָם וַיֵּהָפֵךְ לְבַב פַּרְעֹה וַעֲבָדָיו אֶל־הָעָם וַיֹּאמרוּ מַה־זֹּאת עָשִׂינוּ כִּי־שִׁלַּחְנוּ אֶת־יִשְׂרָאֵל מֵעָבְדֵנוּ",
+"gloss": "And it was told the king of Egypt that the people had fled, and the heart of Pharaoh and his servants was turned against the people, and they said: What is this we have done, that we have sent Israel from serving us?",
+"claim": "The narrator states that when told the people had fled, Pharaoh and his servants changed their minds and regretted sending Israel, and Pharaoh took six hundred chosen chariots and all the chariots of Egypt with officers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Egypt",
+"metaCandidate": "New Kingdom Egyptian chariotry (Kadesh inscriptions; chariot corps)",
+"flag": {
+"reason": "'שָׁלִשִׁם' (officers / third men in a chariot) is of uncertain meaning"
+},
+"meta": [
+{
+"key": "kadesh_reliefs_ramesses",
+"relation": "corroborates",
+"note": "The Qadesh reliefs and poem depict Egyptian chariotry as the elite arm of the 13th-century army, corroborating Pharaoh's use of chariots and officers. The pursuit is not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Kadesh (Qadesh) battle reliefs and inscriptions of Ramesses II",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+},
+{
+"lemma": "לֵבָב",
+"gloss": "heart"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+}
+]
+},
+{
+"id": "Exod.14.8a",
+"ref": "Exod.14.8",
+"end": "Exod.14.9",
+"heb": "וַיְחַזֵּק יְהֹוָה אֶת־לֵב פַּרְעֹה מֶלֶךְ מִצְרַיִם וַיִּרְדֹּף אַחֲרֵי בְּנֵי יִשְׂרָאֵל וּבְנֵי יִשְׂרָאֵל יֹצְאִים בְּיָד רָמָה",
+"gloss": "And YHWH strengthened the heart of Pharaoh king of Egypt, and he pursued after the sons of Israel, and the sons of Israel were going out with a high hand",
+"claim": "The narrator states that YHWH strengthened Pharaoh's heart and he pursued Israel, who were leaving boldly, and overtook them camped by the sea at Pi-hahiroth.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative (hardening notice)",
+"criterion": "wayyiqtol 'YHWH strengthened the heart of Pharaoh' clause"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"links": [
+{
+"ref": "Exod.14.4",
+"type": "fulfillment",
+"note": "'וחזקתי את לב פרעה ורדף אחריהם'",
+"to": [
+"Exod.14.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+},
+{
+"lemma": "רָדַף",
+"gloss": "pursue"
+}
+]
+},
+{
+"id": "Exod.14.10a",
+"ref": "Exod.14.10",
+"end": "Exod.14.12",
+"heb": "הַמִבְּלִי אֵין־קְבָרִים בְּמִצְרַיִם לְקַחְתָּנוּ לָמוּת בַּמִּדְבָּר … כִּי טוֹב לָנוּ עֲבֹד אֶת־מִצְרַיִם מִמֻּתֵנוּ בַּמִּדְבָּר",
+"gloss": "Is it because there are no graves in Egypt that you have taken us to die in the wilderness? … for it is better for us to serve Egypt than for us to die in the wilderness",
+"claim": "Seeing Egypt approaching, the Israelites, greatly afraid, cry to YHWH and reproach Moses for bringing them out to die, saying they had told him in Egypt to leave them alone because serving Egypt was better than dying in the wilderness.",
+"speaker": {
+"type": "human",
+"name": "the sons of Israel",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"priority": {
+"heb": "כִּי טוֹב לָנוּ עֲבֹד אֶת־מִצְרַיִם מִמֻּתֵנוּ בַּמִּדְבָּר",
+"note": "the people rank serving Egypt above dying in the wilderness",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.5.21",
+"type": "back_reference",
+"note": "'הלא זה הדבר אשר דברנו אליך במצרים' refers back to a complaint in Egypt; the quoted words are not recorded verbatim earlier",
+"to": [
+"Exod.5.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "קֶבֶר",
+"gloss": "grave"
+},
+{
+"lemma": "עָבַד",
+"gloss": "serve"
+}
+]
+},
+{
+"id": "Exod.14.13a",
+"ref": "Exod.14.13",
+"end": "Exod.14.14",
+"heb": "אַל־תִּירָאוּ הִתְיַצְבוּ וּרְאוּ אֶת־יְשׁוּעַת יְהוָה … יְהוָה יִלָּחֵם לָכֶם וְאַתֶּם תַּחֲרִישׁוּן",
+"gloss": "Do not fear; stand firm and see the salvation of YHWH … YHWH will fight for you, and you shall be silent",
+"claim": "Moses tells the people not to fear but to stand and see YHWH's salvation, declaring that they will never again see the Egyptians they see today and that YHWH will fight for them while they keep still.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"links": [
+{
+"ref": "Exod.14.25",
+"type": "fulfillment",
+"note": "'כי יהוה נלחם להם'",
+"to": [
+"Exod.14.23a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "לָחַם",
+"gloss": "fight"
+}
+]
+},
+{
+"id": "Exod.14.15a",
+"ref": "Exod.14.15",
+"end": "Exod.14.18",
+"heb": "מַה־תִּצְעַק אֵלָי … וַאֲנִי הִנְנִי מְחַזֵּק אֶת־לֵב מִצְרַיִם … וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה בְּהִכָּבְדִי בְּפַרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו",
+"gloss": "Why do you cry to me? … And I, behold, I am strengthening the heart of Egypt … and Egypt shall know that I am YHWH when I am glorified in Pharaoh, in his chariots and in his horsemen",
+"claim": "YHWH tells Moses to have Israel move on, to raise his staff and split the sea so Israel can cross on dry ground, and declares that he will strengthen the Egyptians' hearts to follow, so that he will be glorified over Pharaoh's army and Egypt will know that he is YHWH.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה בְּהִכָּבְדִי בְּפַרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו",
+"gloss": "and Egypt shall know that I am YHWH when I am glorified in Pharaoh",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.14.4",
+"type": "repetition",
+"note": "'ואכבדה בפרעה ובכל חילו ... וידעו מצרים כי אני יהוה'",
+"to": [
+"Exod.14.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "בָּקַע",
+"gloss": "split"
+},
+{
+"lemma": "חָזַק",
+"gloss": "strengthen"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "gain glory"
+}
+]
+},
+{
+"id": "Exod.14.19a",
+"ref": "Exod.14.19",
+"end": "Exod.14.20",
+"heb": "וַיִּסַּע מַלְאַךְ הָאֱלֹהִים הַהֹלֵךְ לִפְנֵי מַחֲנֵה יִשְׂרָאֵל וַיֵּלֶךְ מֵאַחֲרֵיהֶם … וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ וַיָּאֶר אֶת־הַלָּיְלָה",
+"gloss": "And the messenger of God who was going before the camp of Israel moved and went behind them … and there was the cloud and the darkness, and it lit up the night",
+"claim": "The narrator states that the messenger of God and the pillar of cloud moved from before Israel to behind them, coming between the camps of Egypt and Israel, so that neither came near the other all night.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"divergence": "LXX is known to differ in 14.20 ('and there was darkness and blackness, and the night passed') (unverified)",
+"flag": {
+"reason": "'וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ וַיָּאֶר אֶת־הַלָּיְלָה' is syntactically obscure (subject of 'lit up')"
+},
+"keyTerms": [
+{
+"lemma": "מַלְאָךְ",
+"gloss": "messenger"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "מַחֲנֶה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Exod.14.21a",
+"ref": "Exod.14.21",
+"end": "Exod.14.22",
+"heb": "וַיּוֹלֶךְ יְהוָה אֶת־הַיָּם בְּרוּחַ קָדִים עַזָּה כָּל־הַלַּיְלָה וַיָּשֶׂם אֶת־הַיָּם לֶחָרָבָה וַיִּבָּקְעוּ הַמָּיִם … וְהַמַּיִם לָהֶם חֹמָה מִימִינָם וּמִשְּׂמֹאלָם",
+"gloss": "and YHWH drove the sea with a strong east wind all the night and made the sea dry ground, and the waters were split … and the waters were to them a wall on their right and on their left",
+"claim": "The narrator states that when Moses stretched his hand over the sea YHWH drove it back with a strong east wind all night, the waters split, and Israel went through on dry ground with the waters as a wall on both sides.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"metaCandidate": "Location of the sea crossing (Lake Menzaleh, Bitter Lakes, Gulf of Suez/Aqaba); wind set-down phenomena",
+"keyTerms": [
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+},
+{
+"lemma": "חָרָבָה",
+"gloss": "dry ground"
+},
+{
+"lemma": "בָּקַע",
+"gloss": "split"
+}
+]
+},
+{
+"id": "Exod.14.23a",
+"ref": "Exod.14.23",
+"end": "Exod.14.25",
+"heb": "וַיָּסַר אֵת אֹפַן מַרְכְּבֹתָיו וַיְנַהֲגֵהוּ בִּכְבֵדֻת וַיֹּאמֶר מִצְרַיִם אָנוּסָה מִפְּנֵי יִשְׂרָאֵל כִּי יְהוָה נִלְחָם לָהֶם בְּמִצְרָיִם",
+"gloss": "And he removed the wheels of his chariots and made them drive heavily; and Egypt said: Let me flee from before Israel, for YHWH is fighting for them against Egypt",
+"claim": "The narrator states that the Egyptians pursued into the sea, that in the morning watch YHWH looked down through the pillar and threw their camp into panic, removing their chariot wheels, and that Egypt said they must flee because YHWH fights for Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"links": [
+{
+"ref": "Exod.14.14",
+"type": "fulfillment",
+"note": "'יהוה ילחם לכם' answered by 'יהוה נלחם להם'",
+"to": [
+"Exod.14.13a"
+]
+}
+],
+"divergence": "SP and LXX are known to read 'and he bound' (וַיֶּאְסֹר) for 'וַיָּסַר' (unverified)",
+"flag": {
+"reason": "known divergence 'removed' vs 'bound' the wheels"
+},
+"keyTerms": [
+{
+"lemma": "מַרְכָּבָה",
+"gloss": "chariot"
+},
+{
+"lemma": "הָמַם",
+"gloss": "throw into panic"
+},
+{
+"lemma": "נוּס",
+"gloss": "flee"
+}
+]
+},
+{
+"id": "Exod.14.26a",
+"ref": "Exod.14.26",
+"end": "Exod.14.28",
+"heb": "וַיָּשָׁב הַיָּם לִפְנוֹת בֹּקֶר לְאֵיתָנוֹ וּמִצְרַיִם נָסִים לִקְרָאתוֹ וַיְנַעֵר יְהוָה אֶת־מִצְרַיִם בְּתוֹךְ הַיָּם … לֹא־נִשְׁאַר בָּהֶם עַד־אֶחָד",
+"gloss": "and the sea returned toward morning to its strength, and Egypt was fleeing toward it, and YHWH shook off Egypt in the midst of the sea … not even one of them remained",
+"claim": "The narrator states that at YHWH's command Moses stretched his hand over the sea, the waters returned at morning and covered chariots and horsemen of all Pharaoh's army, and YHWH shook the Egyptians into the sea, so that not one remained.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"keyTerms": [
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "נָעַר",
+"gloss": "shake off"
+},
+{
+"lemma": "כָּסָה",
+"gloss": "cover"
+}
+]
+},
+{
+"id": "Exod.14.29a",
+"ref": "Exod.14.29",
+"end": "Exod.14.31",
+"heb": "וַיּוֹשַׁע יְהוָה בַּיּוֹם הַהוּא אֶת־יִשְׂרָאֵל מִיַּד מִצְרָיִם … וַיִּירְאוּ הָעָם אֶת־יְהוָה וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ",
+"gloss": "And YHWH saved on that day Israel from the hand of Egypt … and the people feared YHWH, and they believed in YHWH and in Moses his servant",
+"claim": "The narrator states that Israel walked on dry ground through the sea, that YHWH saved Israel that day from Egypt, that Israel saw the Egyptians dead on the shore and the great hand YHWH had worked, and that the people feared YHWH and believed in YHWH and in Moses his servant.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "by the sea (Pi-hahiroth), and in the midst of the sea",
+"links": [
+{
+"ref": "Exod.4.31",
+"type": "callback",
+"note": "'ויאמן העם' / 'ויאמינו'",
+"to": [
+"Exod.4.29a"
+]
+},
+{
+"ref": "Num.12.7",
+"type": "formula",
+"note": "Moses designated 'עבדי/עבדו' (his servant)",
+"to": [
+"Num.12.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָשַׁע",
+"gloss": "save"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.14.29a -> Exod.4.31: ויאמינו",
+"link_words_not_in_target: Exod.14.29a -> Num.12.7: עבדו"
+]
+},
+{
+"id": "Exod.15.1a",
+"ref": "Exod.15.1",
+"end": "Exod.15.1",
+"heb": "אָז יָשִׁיר־מֹשֶׁה וּבְנֵי יִשְׂרָאֵל אֶת־הַשִּׁירָה הַזֹּאת לַיהוָה וַיֹּאמְרוּ לֵאמֹר אָשִׁירָה לַיהוָה כִּי־גָאֹה גָּאָה סוּס וְרֹכְבוֹ רָמָה בַיָּם",
+"gloss": "Then Moses and the sons of Israel sang this song to YHWH, and they said, saying: I will sing to YHWH, for he is highly exalted; horse and its rider he has hurled into the sea",
+"claim": "The narrator introduces 'this song' sung by Moses and Israel to YHWH, which opens by declaring that YHWH is highly exalted for having hurled horse and rider into the sea.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"the_text",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.15.21",
+"type": "repetition",
+"note": "'כי גאה גאה סוס ורכבו רמה בים'",
+"to": [
+"Exod.15.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שִׁירָה",
+"gloss": "song"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "sing"
+},
+{
+"lemma": "גָּאָה",
+"gloss": "be exalted"
+},
+{
+"lemma": "סוּס",
+"gloss": "horse"
+}
+]
+},
+{
+"id": "Exod.15.2a",
+"ref": "Exod.15.2",
+"end": "Exod.15.3",
+"heb": "עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה זֶה אֵלִי וְאַנְוֵהוּ אֱלֹהֵי אָבִי וַאֲרֹמְמֶנְהוּ … יְהוָה אִישׁ מִלְחָמָה יְהוָה שְׁמוֹ",
+"gloss": "My strength and song is Yah, and he has become my salvation; this is my God and I will praise him, the God of my father and I will exalt him; YHWH is a man of war, YHWH is his name",
+"claim": "The singers declare that Yah is their strength and song and has become their salvation, that he is their God and their father's God, and that YHWH is a man of war whose name is YHWH.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Ps.118.14",
+"type": "repetition",
+"note": "verbatim 'עזי וזמרת יה ויהי לי לישועה'",
+"to": [
+"Ps.118.10a"
+]
+},
+{
+"ref": "Isa.12.2",
+"type": "repetition",
+"note": "'עזי וזמרת יה יהוה ויהי לי לישועה'",
+"to": [
+"Isa.12.1a"
+]
+}
+],
+"flag": {
+"reason": "'וְזִמְרָת' (song / strength / protection) and 'וְאַנְוֵהוּ' (I will praise / beautify him) are of uncertain meaning"
+},
+"keyTerms": [
+{
+"lemma": "עֹז",
+"gloss": "strength"
+},
+{
+"lemma": "זִמְרָה",
+"gloss": "song"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+},
+{
+"lemma": "אִישׁ מִלְחָמָה",
+"gloss": "man of war"
+}
+]
+},
+{
+"id": "Exod.15.4a",
+"ref": "Exod.15.4",
+"end": "Exod.15.5",
+"heb": "מַרְכְּבֹת פַּרְעֹה וְחֵילוֹ יָרָה בַיָּם וּמִבְחַר שָׁלִשָׁיו טֻבְּעוּ בְיַם־סוּף … תְּהֹמֹת יְכַסְיֻמוּ יָרְדוּ בִמְצוֹלֹת כְּמוֹ־אָבֶן",
+"gloss": "The chariots of Pharaoh and his army he cast into the sea, and the choice of his officers were sunk in the Sea of Reeds; the deeps cover them, they went down into the depths like a stone",
+"claim": "The singers declare that YHWH cast Pharaoh's chariots and army into the sea and his chosen officers sank in the Sea of Reeds like a stone.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.14.28",
+"type": "back_reference",
+"note": "drowning of 'הרכב ... חיל פרעה'",
+"to": [
+"Exod.14.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַרְכָּבָה",
+"gloss": "chariot"
+},
+{
+"lemma": "חַיִל",
+"gloss": "army"
+},
+{
+"lemma": "טָבַע",
+"gloss": "sink"
+}
+]
+},
+{
+"id": "Exod.15.6a",
+"ref": "Exod.15.6",
+"end": "Exod.15.8",
+"heb": "יְמִינְךָ יְהוָה נֶאְדָּרִי בַּכֹּחַ יְמִינְךָ יְהוָה תִּרְעַץ אוֹיֵב … וּבְרוּחַ אַפֶּיךָ נֶעֶרְמוּ מַיִם נִצְּבוּ כְמוֹ־נֵד נֹזְלִים קָפְאוּ תְהֹמֹת בְּלֶב־יָם",
+"gloss": "Your right hand, YHWH, glorious in power, your right hand, YHWH, shatters the enemy … and by the breath of your nostrils the waters were heaped up, the flowing waters stood like a heap, the deeps congealed in the heart of the sea",
+"claim": "The singers declare that YHWH's right hand is glorious in power and shatters the enemy, that his majesty overthrows his opponents and his wrath consumes them like stubble, and that by the breath of his nostrils the waters stood up like a heap.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.14.21",
+"type": "back_reference",
+"note": "the wind ('רוח') that divided the sea",
+"to": [
+"Exod.14.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָמִין",
+"gloss": "right hand"
+},
+{
+"lemma": "אוֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "חָרוֹן",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "Exod.15.9a",
+"ref": "Exod.15.9",
+"end": "Exod.15.10",
+"heb": "אָמַר אוֹיֵב אֶרְדֹּף אַשִּׂיג אֲחַלֵּק שָׁלָל … נָשַׁפְתָּ בְרוּחֲךָ כִּסָּמוֹ יָם צָלֲלוּ כַּעוֹפֶרֶת בְּמַיִם אַדִּירִים",
+"gloss": "The enemy said: I will pursue, I will overtake, I will divide the spoil … You blew with your wind, the sea covered them; they sank like lead in mighty waters",
+"claim": "The singers quote the enemy's boast of pursuit and plunder and declare that YHWH blew with his wind and the sea covered them so that they sank like lead.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"keyTerms": [
+{
+"lemma": "אוֹיֵב",
+"gloss": "enemy"
+},
+{
+"lemma": "שָׁלָל",
+"gloss": "plunder"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "wind"
+}
+]
+},
+{
+"id": "Exod.15.11a",
+"ref": "Exod.15.11",
+"end": "Exod.15.11",
+"heb": "מִי־כָמֹכָה בָּאֵלִם יְהוָה מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ נוֹרָא תְהִלֹּת עֹשֵׂה פֶלֶא",
+"gloss": "Who is like you among the gods, YHWH? Who is like you, majestic in holiness, fearsome in praises, doing wonder?",
+"claim": "The singers declare by rhetorical question that none among the gods is like YHWH, majestic in holiness, awesome in praises, doing wonders.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"priority": {
+"heb": "מִי־כָמֹכָה בָּאֵלִם יְהוָה",
+"note": "YHWH is ranked as incomparable among the gods",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.9.14",
+"type": "formula",
+"note": "incomparability 'אין כמני'",
+"to": [
+"Exod.9.13a"
+]
+},
+{
+"ref": "Ps.86.8",
+"type": "repetition",
+"note": "'אין כמוך באלהים'",
+"to": [
+"Ps.86.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֵל",
+"gloss": "god"
+},
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holiness"
+},
+{
+"lemma": "פֶּלֶא",
+"gloss": "wonder"
+}
+]
+},
+{
+"id": "Exod.15.12a",
+"ref": "Exod.15.12",
+"end": "Exod.15.13",
+"heb": "נָטִיתָ יְמִינְךָ תִּבְלָעֵמוֹ אָרֶץ … נָחִיתָ בְחַסְדְּךָ עַם־זוּ גָּאָלְתָּ נֵהַלְתָּ בְעָזְּךָ אֶל־נְוֵה קָדְשֶׁךָ",
+"gloss": "You stretched out your right hand, the earth swallowed them; you led in your steadfast love the people which you redeemed, you guided them in your strength to your holy abode",
+"claim": "The singers declare that the earth swallowed the enemy when YHWH stretched out his hand, and that in his steadfast love he led the people he redeemed to his holy dwelling.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.6.6",
+"type": "callback",
+"note": "'וגאלתי' / 'גאלת' (redeem)",
+"to": [
+"Exod.6.6a"
+]
+}
+],
+"flag": {
+"reason": "'נְוֵה קָדְשֶׁךָ' (your holy abode) is not identified; the perfects may be read as past or anticipatory"
+},
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "steadfast love"
+},
+{
+"lemma": "גָּאַל",
+"gloss": "redeem"
+},
+{
+"lemma": "נָהַל",
+"gloss": "lead"
+}
+]
+},
+{
+"id": "Exod.15.14a",
+"ref": "Exod.15.14",
+"end": "Exod.15.16",
+"heb": "שָׁמְעוּ עַמִּים יִרְגָּזוּן חִיל אָחַז יֹשְׁבֵי פְּלָשֶׁת … תִּפֹּל עֲלֵיהֶם אֵימָתָה וָפַחַד … עַד־יַעֲבֹר עַמְּךָ יְהוָה עַד־יַעֲבֹר עַם־זוּ קָנִיתָ",
+"gloss": "Peoples heard, they tremble; anguish seized the inhabitants of Philistia … terror and dread fall upon them … until your people pass over, YHWH, until the people whom you acquired pass over",
+"claim": "The singers declare that the peoples heard and trembled, that Philistia, the chiefs of Edom, the leaders of Moab and all the inhabitants of Canaan melted in terror, standing still as stone until YHWH's acquired people passed over.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Josh.2.9",
+"type": "repetition",
+"note": "'נמגו כל ישבי' and 'אימתכם'",
+"to": [
+"Josh.2.8a"
+]
+},
+{
+"ref": "Gen.36.15",
+"type": "callback",
+"note": "'אלופי' (chiefs) of Edom",
+"to": [
+"Gen.36.15a"
+]
+}
+],
+"metaCandidate": "Philistia, Edom, Moab and Canaan as polities (Medinet Habu Sea Peoples reliefs; Egyptian topographical lists of Edom/Seir and Moab)",
+"flag": {
+"reason": "tense of the verbs (past report or anticipation) is not determined by form"
+},
+"meta": [
+{
+"key": "philistines_caphtor",
+"relation": "complicates",
+"note": "The Philistines appear in Canaan from the early 12th century BCE, so Philistia among the terrified peoples implies a date of the song (or of the events) after that time. Early dating of the song (Cross and Freedman) and later dating are debated.",
+"basis": "inference",
+"uncertain": true,
+"name": "Philistines, Caphtor and the Sea Peoples (incl. Medinet Habu reliefs)",
+"tier": 2
+},
+{
+"key": "egyptian_topographical_lists",
+"relation": "corroborates",
+"note": "Ramesside topographical lists and reliefs name Moab and Dibon (Ramesses II at Luxor) and the Shasu of Seir and Edom, corroborating Edom and Moab as 13th-century toponyms. The reactions described in the song are not attested.",
+"basis": "direct",
+"uncertain": false,
+"name": "Egyptian topographical lists (Thutmose III, Ramesses II, Shoshenq I)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "עַם",
+"gloss": "people"
+},
+{
+"lemma": "רָגַז",
+"gloss": "tremble"
+},
+{
+"lemma": "אֵימָה",
+"gloss": "terror"
+},
+{
+"lemma": "פַּחַד",
+"gloss": "dread"
+}
+]
+},
+{
+"id": "Exod.15.17a",
+"ref": "Exod.15.17",
+"end": "Exod.15.18",
+"heb": "תְּבִאֵמוֹ וְתִטָּעֵמוֹ בְּהַר נַחֲלָתְךָ מָכוֹן לְשִׁבְתְּךָ פָּעַלְתָּ יְהוָה מִקְּדָשׁ אֲדֹנָי כּוֹנְנוּ יָדֶיךָ … יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד",
+"gloss": "You will bring them and plant them on the mountain of your inheritance, the place for your dwelling you made, YHWH, the sanctuary, Lord, your hands established; YHWH will reign forever and ever",
+"claim": "The singers declare that YHWH will bring and plant his people on the mountain of his inheritance, the place he made for his dwelling, the sanctuary his hands established, and that YHWH will reign forever.",
+"speaker": {
+"type": "human",
+"name": "Moses and the sons of Israel",
+"mediator": null
+},
+"addressee": "YHWH (sung by Moses and Israel)",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "song",
+"criterion": "poetic parallelism in bicola/tricola, second-person hymnic address to YHWH, introduced by 'az yashir ... et-hashirah hazzot'"
+},
+"setting": "beside the sea after the crossing",
+"flag": {
+"reason": "the mountain and sanctuary are not identified; tense of 'פָּעַלְתָּ' and 'כּוֹנְנוּ' (completed or anticipatory) is uncertain"
+},
+"keyTerms": [
+{
+"lemma": "נַחֲלָה",
+"gloss": "inheritance"
+},
+{
+"lemma": "מִקְדָּשׁ",
+"gloss": "sanctuary"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+}
+]
+},
+{
+"id": "Exod.15.19a",
+"ref": "Exod.15.19",
+"end": "Exod.15.19",
+"heb": "כִּי בָא סוּס פַּרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו בַּיָּם וַיָּשֶׁב יְהוָה עֲלֵהֶם אֶת־מֵי הַיָּם וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּם",
+"gloss": "For the horse of Pharaoh came with his chariots and his horsemen into the sea, and YHWH brought back on them the waters of the sea, and the sons of Israel walked on dry ground in the midst of the sea",
+"claim": "The narrator summarises that Pharaoh's horses, chariots and horsemen went into the sea and YHWH brought the waters back on them, while Israel walked on dry ground through the sea.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "ki-clause with qatal/wayyiqtol recapitulating the crossing after the song"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.14.29",
+"type": "repetition",
+"note": "'ובני ישראל הלכו ביבשה בתוך הים'",
+"to": [
+"Exod.14.29a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סוּס",
+"gloss": "horse"
+},
+{
+"lemma": "יָם",
+"gloss": "sea"
+},
+{
+"lemma": "יַבָּשָׁה",
+"gloss": "dry ground"
+}
+]
+},
+{
+"id": "Exod.15.20a",
+"ref": "Exod.15.20",
+"end": "Exod.15.21",
+"heb": "וַתִּקַּח מִרְיָם הַנְּבִיאָה אֲחוֹת אַהֲרֹן אֶת־הַתֹּף בְּיָדָהּ … וַתַּעַן לָהֶם מִרְיָם שִׁירוּ לַיהוָה כִּי־גָאֹה גָּאָה סוּס וְרֹכְבוֹ רָמָה בַיָּם",
+"gloss": "And Miriam the prophetess, the sister of Aaron, took the drum in her hand … and Miriam answered them: Sing to YHWH, for he is highly exalted; horse and its rider he has hurled into the sea",
+"claim": "The narrator states that Miriam the prophetess, Aaron's sister, led the women with drums and dances and sang to them: 'Sing to YHWH, for he is highly exalted; horse and rider he has hurled into the sea.'",
+"speaker": {
+"type": "prophet",
+"name": "Miriam",
+"mediator": null
+},
+"addressee": "the women of Israel",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "song",
+"criterion": "imperative hymnic call 'shiru la-YHWH' with ki-motive"
+},
+"setting": "beside the sea after the crossing",
+"links": [
+{
+"ref": "Exod.15.1",
+"type": "repetition",
+"note": "'כי גאה גאה סוס ורכבו רמה בים'",
+"to": [
+"Exod.15.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נְבִיאָה",
+"gloss": "prophetess"
+},
+{
+"lemma": "תֹּף",
+"gloss": "drum"
+},
+{
+"lemma": "מְחֹלָה",
+"gloss": "dance"
+},
+{
+"lemma": "שִׁיר",
+"gloss": "sing"
+}
+]
+},
+{
+"id": "Exod.15.22a",
+"ref": "Exod.15.22",
+"end": "Exod.15.24",
+"heb": "וַיַּסַּע מֹשֶׁה אֶת־יִשְׂרָאֵל מִיַּם־סוּף וַיֵּצְאוּ אֶל־מִדְבַּר־שׁוּר וַיֵּלְכוּ שְׁלֹשֶׁת־יָמִים בַּמִּדְבָּר וְלֹא־מָצְאוּ מָיִם … כִּי מָרִים הֵם עַל־כֵּן קָרָא־שְׁמָהּ מָרָה",
+"gloss": "And Moses made Israel journey from the Sea of Reeds, and they went out to the wilderness of Shur, and they went three days in the wilderness and found no water … for they were bitter; therefore its name was called Marah",
+"claim": "The narrator states that Israel went from the Sea of Reeds into the wilderness of Shur, found no water for three days, came to Marah whose water was bitter (hence its name), and grumbled against Moses asking what to drink.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyisu/wayyavo'u 'from X ... to Y' travel formula with camp notice"
+},
+"setting": "wilderness of Shur; Marah",
+"metaCandidate": "Location of the wilderness of Shur and Marah (western Sinai; 'Ayun Musa)",
+"keyTerms": [
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "מַר",
+"gloss": "bitter"
+},
+{
+"lemma": "לוּן",
+"gloss": "grumble"
+}
+]
+},
+{
+"id": "Exod.15.25a",
+"ref": "Exod.15.25",
+"end": "Exod.15.25",
+"heb": "וַיִּצְעַק אֶל־יְהוָה וַיּוֹרֵהוּ יְהוָה עֵץ וַיַּשְׁלֵךְ אֶל־הַמַּיִם וַיִּמְתְּקוּ הַמָּיִם שָׁם שָׂם לוֹ חֹק וּמִשְׁפָּט וְשָׁם נִסָּהוּ",
+"gloss": "And he cried to YHWH, and YHWH showed him a tree, and he threw it into the waters and the waters became sweet; there he set for him a statute and an ordinance, and there he tested him",
+"claim": "The narrator states that Moses cried to YHWH, who showed him a piece of wood that made the water sweet, and that there he set for them a statute and ordinance and tested them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"law",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Marah",
+"links": [
+{
+"ref": "Exod.16.4",
+"type": "callback",
+"note": "'נסה' (test)",
+"to": [
+"Exod.16.4a"
+]
+}
+],
+"flag": {
+"reason": "subjects of 'שָׂם' and 'נִסָּהוּ' (YHWH or Moses) and referent of 'לוֹ' (Israel) are not explicit"
+},
+"keyTerms": [
+{
+"lemma": "עֵץ",
+"gloss": "wood"
+},
+{
+"lemma": "מָתַק",
+"gloss": "be sweet"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.15.25a -> Exod.16.4: נסה"
+]
+},
+{
+"id": "Exod.15.26a",
+"ref": "Exod.15.26",
+"end": "Exod.15.26",
+"heb": "אִם־שָׁמוֹעַ תִּשְׁמַע לְקוֹל יְהוָה אֱלֹהֶיךָ … כָּל־הַמַּחֲלָה אֲשֶׁר־שַׂמְתִּי בְמִצְרַיִם לֹא־אָשִׂים עָלֶיךָ כִּי אֲנִי יְהוָה רֹפְאֶךָ",
+"gloss": "If you will surely listen to the voice of YHWH your God … all the sickness which I put on Egypt I will not put on you, for I am YHWH your healer",
+"claim": "YHWH declares that if Israel listens to his voice, does what is right in his eyes and keeps his commandments and statutes, he will not put on them the diseases he put on Egypt, because he is YHWH their healer.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Israel",
+"subject": [
+"god_nature",
+"law",
+"god_purposes"
+],
+"form": {
+"label": "conditional divine promise",
+"criterion": "im-protasis with first-person divine apodosis and ki-clause 'ani YHWH'"
+},
+"setting": "Marah",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי אֲנִי יְהוָה רֹפְאֶךָ",
+"gloss": "for I am YHWH your healer",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"flag": {
+"reason": "speaker is introduced only as 'and he said'; the speech begins with YHWH in the third person and shifts to first person"
+},
+"keyTerms": [
+{
+"lemma": "שָׁמַע",
+"gloss": "listen"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "מַחֲלָה",
+"gloss": "disease"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "Exod.15.27a",
+"ref": "Exod.15.27",
+"end": "Exod.15.27",
+"heb": "וַיָּבֹאוּ אֵילִמָה וְשָׁם שְׁתֵּים עֶשְׂרֵה עֵינֹת מַיִם וְשִׁבְעִים תְּמָרִים וַיַּחֲנוּ־שָׁם עַל־הַמָּיִם",
+"gloss": "And they came to Elim, and there were twelve springs of water and seventy palm trees, and they camped there by the waters",
+"claim": "The narrator states that Israel came to Elim, with twelve springs and seventy palm trees, and camped there by the water.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyisu/wayyavo'u 'from X ... to Y' travel formula with camp notice"
+},
+"setting": "Elim",
+"metaCandidate": "Location of Elim (Wadi Gharandel, western Sinai)",
+"keyTerms": [
+{
+"lemma": "עַיִן",
+"gloss": "spring"
+},
+{
+"lemma": "תָּמָר",
+"gloss": "palm tree"
+},
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+}
+]
+},
+{
+"id": "Exod.16.1a",
+"ref": "Exod.16.1",
+"end": "Exod.16.1",
+"heb": "וַיִּסְעוּ מֵאֵילִם וַיָּבֹאוּ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל אֶל־מִדְבַּר־סִין אֲשֶׁר בֵּין־אֵילִם וּבֵין סִינָי בַּחֲמִשָּׁה עָשָׂר יוֹם לַחֹדֶשׁ הַשֵּׁנִי לְצֵאתָם מֵאֶרֶץ מִצְרָיִם",
+"gloss": "And they journeyed from Elim, and all the congregation of the sons of Israel came to the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their going out from the land of Egypt",
+"claim": "The narrator states that the congregation came from Elim to the wilderness of Sin, between Elim and Sinai, on the fifteenth day of the second month after leaving Egypt.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "wayyisu/wayyavo'u 'from X ... to Y' travel formula with camp notice"
+},
+"setting": "wilderness of Sin",
+"metaCandidate": "Location of the wilderness of Sin (Debbet er-Ramleh or el-Markha plain)",
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "נָסַע",
+"gloss": "journey"
+}
+]
+},
+{
+"id": "Exod.16.2a",
+"ref": "Exod.16.2",
+"end": "Exod.16.3",
+"heb": "מִי־יִתֵּן מוּתֵנוּ בְיַד־יְהוָה בְּאֶרֶץ מִצְרַיִם בְּשִׁבְתֵּנוּ עַל־סִיר הַבָּשָׂר בְּאָכְלֵנוּ לֶחֶם לָשֹׂבַע כִּי־הוֹצֵאתֶם אֹתָנוּ אֶל־הַמִּדְבָּר הַזֶּה לְהָמִית אֶת־כָּל־הַקָּהָל הַזֶּה בָּרָעָב",
+"gloss": "Would that we had died by the hand of YHWH in the land of Egypt, when we sat by the pot of meat, when we ate bread to satisfaction; for you have brought us out to this wilderness to kill this whole assembly with hunger",
+"claim": "The congregation grumbles against Moses and Aaron, wishing they had died by YHWH's hand in Egypt where they had meat and bread, and accusing them of bringing the assembly out to die of hunger.",
+"speaker": {
+"type": "human",
+"name": "the congregation of the sons of Israel",
+"mediator": null
+},
+"addressee": "Moses and Aaron",
+"evaluations": [
+{
+"evaluator": "text",
+"of": "the congregation of the sons of Israel",
+"ref": "Exod.16.8",
+"note": "Moses declares that their grumblings are not against Moses and Aaron but against YHWH"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "wilderness of Sin",
+"keyTerms": [
+{
+"lemma": "לוּן",
+"gloss": "grumble"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "רָעָב",
+"gloss": "hunger"
+}
+]
+},
+{
+"id": "Exod.16.4a",
+"ref": "Exod.16.4",
+"end": "Exod.16.5",
+"heb": "הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם וְיָצָא הָעָם וְלָקְטוּ דְּבַר־יוֹם בְּיוֹמוֹ לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא",
+"gloss": "Behold, I am raining for you bread from the heavens, and the people shall go out and gather a day's portion in its day, in order that I may test it, whether it will walk in my torah or not",
+"claim": "YHWH tells Moses that he will rain bread from heaven, that the people are to gather each day's portion so that he may test whether they will walk in his torah, and that on the sixth day there will be double.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law",
+"the_text"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "wilderness of Sin",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא",
+"gloss": "in order that I may test it, whether it will walk in my torah or not",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.15.25",
+"type": "callback",
+"note": "'נסה' (test)",
+"to": [
+"Exod.15.25a"
+]
+},
+{
+"ref": "Deut.8.16",
+"type": "callback",
+"note": "'המאכלך מן במדבר ... למען נסתך'",
+"to": [
+"Deut.8.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+},
+{
+"lemma": "מָטַר",
+"gloss": "rain"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+}
+]
+},
+{
+"id": "Exod.16.6a",
+"ref": "Exod.16.6",
+"end": "Exod.16.8",
+"heb": "עֶרֶב וִידַעְתֶּם כִּי יְהוָה הוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרָיִם … וְנַחְנוּ מָה לֹא־עָלֵינוּ תְלֻנֹּתֵיכֶם כִּי עַל־יְהוָה",
+"gloss": "In the evening you shall know that YHWH brought you out of the land of Egypt … and what are we? Not against us are your grumblings, but against YHWH",
+"claim": "Moses and Aaron tell Israel that in the evening they will know YHWH brought them out, in the morning they will see YHWH's glory, YHWH will give meat at evening and bread in the morning, and their grumblings are against YHWH, not against Moses and Aaron.",
+"speaker": {
+"type": "prophet",
+"name": "Moses and Aaron",
+"mediator": null
+},
+"addressee": "all the sons of Israel",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "wilderness of Sin",
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "תְּלֻנָּה",
+"gloss": "grumbling"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+}
+]
+},
+{
+"id": "Exod.16.9a",
+"ref": "Exod.16.9",
+"end": "Exod.16.10",
+"heb": "וַיִּפְנוּ אֶל־הַמִּדְבָּר וְהִנֵּה כְּבוֹד יְהוָה נִרְאָה בֶּעָנָן",
+"gloss": "and they turned toward the wilderness, and behold, the glory of YHWH appeared in the cloud",
+"claim": "The narrator states that Moses had Aaron call the congregation to draw near before YHWH, who had heard their grumblings, and as Aaron spoke the glory of YHWH appeared in the cloud.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Sin",
+"links": [
+{
+"ref": "Exod.16.7",
+"type": "fulfillment",
+"note": "'וראיתם את כבוד יהוה'",
+"to": [
+"Exod.16.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "כָּבוֹד",
+"gloss": "glory"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+}
+]
+},
+{
+"id": "Exod.16.11a",
+"ref": "Exod.16.11",
+"end": "Exod.16.12",
+"heb": "שָׁמַעְתִּי אֶת־תְּלוּנֹּת בְּנֵי יִשְׂרָאֵל דַּבֵּר אֲלֵהֶם לֵאמֹר בֵּין הָעַרְבַּיִם תֹּאכְלוּ בָשָׂר וּבַבֹּקֶר תִּשְׂבְּעוּ־לָחֶם וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "I have heard the grumblings of the sons of Israel; speak to them, saying: Between the evenings you shall eat meat, and in the morning you shall be filled with bread, and you shall know that I am YHWH your God",
+"claim": "YHWH tells Moses that he has heard Israel's grumblings and that they will eat meat at twilight and bread in the morning and know that he is YHWH their God.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "wilderness of Sin",
+"purposes": [
+{
+"marker": "other",
+"heb": "וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"gloss": "and you shall know that I am YHWH your God",
+"class": "result",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.6.7",
+"type": "formula",
+"note": "'וידעתם כי אני יהוה אלהיכם'",
+"to": [
+"Exod.6.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "תְּלֻנָּה",
+"gloss": "grumbling"
+},
+{
+"lemma": "בָּשָׂר",
+"gloss": "meat"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Exod.16.13a",
+"ref": "Exod.16.13",
+"end": "Exod.16.15",
+"heb": "וַיְהִי בָעֶרֶב וַתַּעַל הַשְּׂלָו וַתְּכַס אֶת־הַמַּחֲנֶה … אִישׁ אֶל־אָחִיו מָן הוּא כִּי לֹא יָדְעוּ מַה־הוּא … הוּא הַלֶּחֶם אֲשֶׁר נָתַן יְהוָה לָכֶם לְאָכְלָה",
+"gloss": "And it was in the evening, and the quail came up and covered the camp … each to his brother: What is it? for they did not know what it was … It is the bread which YHWH has given you to eat",
+"claim": "The narrator states that quail covered the camp in the evening and in the morning a fine flaky substance lay on the ground; the Israelites asked 'man hu?' not knowing what it was, and Moses told them it was the bread YHWH had given them to eat.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Sin",
+"metaCandidate": "Quail migration over Sinai; tamarisk-scale insect honeydew ('manna') in Sinai",
+"flag": {
+"reason": "'מָן הוּא' is read as 'what is it?' with an unusual interrogative 'מָן'"
+},
+"keyTerms": [
+{
+"lemma": "שְׂלָו",
+"gloss": "quail"
+},
+{
+"lemma": "טַל",
+"gloss": "dew"
+},
+{
+"lemma": "מָן",
+"gloss": "manna"
+}
+]
+},
+{
+"id": "Exod.16.16a",
+"ref": "Exod.16.16",
+"end": "Exod.16.18",
+"heb": "זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהוָה לִקְטוּ מִמֶּנּוּ אִישׁ לְפִי אָכְלוֹ עֹמֶר לַגֻּלְגֹּלֶת … וַיָּמֹדּוּ בָעֹמֶר וְלֹא הֶעְדִּיף הַמַּרְבֶּה וְהַמַּמְעִיט לֹא הֶחְסִיר",
+"gloss": "This is the thing which YHWH has commanded: Gather of it each according to his eating, an omer per head … And they measured with the omer, and the one who gathered much had no excess, and the one who gathered little had no lack",
+"claim": "Moses conveys YHWH's command to gather an omer per person; the narrator states that when measured, those who gathered much had no surplus and those who gathered little had no shortage.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Sin",
+"links": [
+{
+"ref": "Exod.16.4",
+"type": "fulfillment",
+"note": "gathering 'דבר יום ביומו'",
+"to": [
+"Exod.16.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "לָקַט",
+"gloss": "gather"
+},
+{
+"lemma": "עֹמֶר",
+"gloss": "omer"
+},
+{
+"lemma": "אֹכֶל",
+"gloss": "food"
+}
+]
+},
+{
+"id": "Exod.16.19a",
+"ref": "Exod.16.19",
+"end": "Exod.16.21",
+"heb": "וְלֹא־שָׁמְעוּ אֶל־מֹשֶׁה וַיּוֹתִרוּ אֲנָשִׁים מִמֶּנּוּ עַד־בֹּקֶר וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ וַיִּקְצֹף עֲלֵהֶם מֹשֶׁה",
+"gloss": "And they did not listen to Moses, and men left some of it until morning, and it bred worms and stank, and Moses was angry with them",
+"claim": "The narrator states that Moses forbade leaving manna until morning, that some did not listen and it bred worms and stank, that Moses was angry, and that they gathered each morning and it melted in the sun.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "wilderness of Sin",
+"keyTerms": [
+{
+"lemma": "יָתַר",
+"gloss": "leave over"
+},
+{
+"lemma": "תּוֹלָע",
+"gloss": "worm"
+},
+{
+"lemma": "קָצַף",
+"gloss": "be angry"
+}
+]
+},
+{
+"id": "Exod.16.22a",
+"ref": "Exod.16.22",
+"end": "Exod.16.24",
+"heb": "הוּא אֲשֶׁר דִּבֶּר יְהוָה שַׁבָּתוֹן שַׁבַּת־קֹדֶשׁ לַיהוָה מָחָר",
+"gloss": "It is what YHWH has spoken: a solemn rest, a holy sabbath to YHWH, tomorrow",
+"claim": "The narrator states that on the sixth day they gathered a double portion, and Moses told the leaders that YHWH had said tomorrow is a solemn rest, a holy sabbath to YHWH, so they should bake and boil and keep the rest; it did not stink or breed worms.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the leaders of the congregation",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "wilderness of Sin",
+"links": [
+{
+"ref": "Exod.16.5",
+"type": "fulfillment",
+"note": "'משנה' on the sixth day",
+"to": [
+"Exod.16.4a"
+]
+},
+{
+"ref": "Gen.2.3",
+"type": "callback",
+"note": "seventh day set apart",
+"to": [
+"Gen.2.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּתוֹן",
+"gloss": "solemn rest"
+},
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Exod.16.25a",
+"ref": "Exod.16.25",
+"end": "Exod.16.26",
+"heb": "אִכְלֻהוּ הַיּוֹם כִּי־שַׁבָּת הַיּוֹם לַיהוָה … שֵׁשֶׁת יָמִים תִּלְקְטֻהוּ וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת לֹא יִהְיֶה־בּוֹ",
+"gloss": "Eat it today, for today is a sabbath to YHWH … Six days you shall gather it, and on the seventh day, a sabbath, there will be none in it",
+"claim": "Moses tells the people to eat the stored portion because the day is a sabbath to YHWH, on which nothing will be found in the field; six days they shall gather and on the seventh there will be none.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"law"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "wilderness of Sin",
+"links": [
+{
+"ref": "Exod.20.9",
+"type": "formula",
+"note": "'ששת ימים ... וביום השביעי שבת'",
+"to": [
+"Exod.20.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+},
+{
+"lemma": "לָקַט",
+"gloss": "gather"
+}
+]
+},
+{
+"id": "Exod.16.27a",
+"ref": "Exod.16.27",
+"end": "Exod.16.30",
+"heb": "עַד־אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֺתַי וְתוֹרֹתָי … רְאוּ כִּי־יְהוָה נָתַן לָכֶם הַשַּׁבָּת עַל־כֵּן הוּא נֹתֵן לָכֶם בַּיּוֹם הַשִּׁשִּׁי לֶחֶם יוֹמָיִם",
+"gloss": "How long do you refuse to keep my commandments and my torot? See, for YHWH has given you the sabbath; therefore he gives you on the sixth day bread for two days",
+"claim": "When some went out on the seventh day and found nothing, YHWH asks how long they will refuse to keep his commandments and teachings, declares that he has given them the sabbath and therefore gives two days' bread on the sixth, and orders each to stay in place; the people rested on the seventh day.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses (for the people)",
+"subject": [
+"god_nature",
+"law",
+"the_text"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "wilderness of Sin",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־כֵּן הוּא נֹתֵן לָכֶם בַּיּוֹם הַשִּׁשִּׁי לֶחֶם יוֹמָיִם",
+"gloss": "therefore he gives you on the sixth day bread for two days",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"keyTerms": [
+{
+"lemma": "מָאֵן",
+"gloss": "refuse"
+},
+{
+"lemma": "מִצְוָה",
+"gloss": "commandment"
+},
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "Exod.16.31a",
+"ref": "Exod.16.31",
+"end": "Exod.16.31",
+"heb": "וַיִּקְרְאוּ בֵית־יִשְׂרָאֵל אֶת־שְׁמוֹ מָן וְהוּא כְּזֶרַע גַּד לָבָן וְטַעְמוֹ כְּצַפִּיחִת בִּדְבָשׁ",
+"gloss": "And the house of Israel called its name manna, and it was like coriander seed, white, and its taste like wafers in honey",
+"claim": "The narrator states that Israel named it manna and describes it as like white coriander seed tasting like honey wafers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "descriptive notice",
+"criterion": "wayyiqtol naming followed by verbless descriptive clauses"
+},
+"setting": "wilderness of Sin",
+"links": [
+{
+"ref": "Num.11.7",
+"type": "repetition",
+"note": "'כזרע גד'",
+"to": [
+"Num.11.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָן",
+"gloss": "manna"
+},
+{
+"lemma": "זֶרַע",
+"gloss": "seed"
+},
+{
+"lemma": "דְּבַשׁ",
+"gloss": "honey"
+}
+]
+},
+{
+"id": "Exod.16.32a",
+"ref": "Exod.16.32",
+"end": "Exod.16.34",
+"heb": "זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהוָה מְלֹא הָעֹמֶר מִמֶּנּוּ לְמִשְׁמֶרֶת לְדֹרֹתֵיכֶם לְמַעַן יִרְאוּ אֶת־הַלֶּחֶם אֲשֶׁר הֶאֱכַלְתִּי אֶתְכֶם בַּמִּדְבָּר … וַיַּנִּיחֵהוּ אַהֲרֹן לִפְנֵי הָעֵדֻת לְמִשְׁמָרֶת",
+"gloss": "This is the thing which YHWH has commanded: A full omer of it for keeping for your generations, in order that they may see the bread which I fed you in the wilderness … and Aaron set it before the Testimony for keeping",
+"claim": "Moses conveys YHWH's command to keep an omer of manna for the generations so they may see the bread YHWH fed them in the wilderness; Aaron places it in a jar before YHWH, before the Testimony.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people and Aaron",
+"subject": [
+"law",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "wilderness of Sin",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן יִרְאוּ אֶת־הַלֶּחֶם אֲשֶׁר הֶאֱכַלְתִּי אֶתְכֶם בַּמִּדְבָּר",
+"gloss": "in order that they may see the bread which I fed you in the wilderness",
+"class": "purpose",
+"who": "YHWH (as quoted by Moses)"
+}
+],
+"links": [
+{
+"ref": "Exod.25.16",
+"type": "callback",
+"note": "'העדת' (the Testimony) placed in the ark",
+"to": [
+"Exod.25.10a"
+]
+}
+],
+"flag": {
+"reason": "'הָעֵדֻת' (the Testimony) is referred to before its giving is narrated; first-person 'הֶאֱכַלְתִּי' is YHWH's voice within Moses' speech"
+},
+"keyTerms": [
+{
+"lemma": "עֹמֶר",
+"gloss": "omer"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "keeping"
+},
+{
+"lemma": "דּוֹר",
+"gloss": "generation"
+}
+]
+},
+{
+"id": "Exod.16.35a",
+"ref": "Exod.16.35",
+"end": "Exod.16.36",
+"heb": "וּבְנֵי יִשְׂרָאֵל אָכְלוּ אֶת־הַמָּן אַרְבָּעִים שָׁנָה עַד־בֹּאָם אֶל־אֶרֶץ נוֹשָׁבֶת … וְהָעֹמֶר עֲשִׂרִית הָאֵיפָה הוּא",
+"gloss": "And the sons of Israel ate the manna forty years until they came to an inhabited land … and the omer is a tenth of the ephah",
+"claim": "The narrator states that Israel ate manna forty years until reaching inhabited land at the border of Canaan, and explains that an omer is a tenth of an ephah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrator's retrospective and explanatory gloss",
+"criterion": "qatal summary reaching beyond the story time plus verbless measure equation"
+},
+"setting": "wilderness of Sin (retrospective)",
+"links": [
+{
+"ref": "Josh.5.12",
+"type": "fulfillment",
+"note": "'וישבת המן' upon eating the produce of the land of Canaan",
+"to": [
+"Josh.5.10a"
+]
+}
+],
+"metaCandidate": "Egyptian dry measure oipe (ephah) and its fractions",
+"keyTerms": [
+{
+"lemma": "מָן",
+"gloss": "manna"
+},
+{
+"lemma": "אַרְבָּעִים",
+"gloss": "forty"
+},
+{
+"lemma": "עִשָּׂרוֹן",
+"gloss": "tenth"
+}
+]
+},
+{
+"id": "Exod.17.1a",
+"ref": "Exod.17.1",
+"end": "Exod.17.3",
+"heb": "וַיַּחֲנוּ בִּרְפִידִים וְאֵין מַיִם לִשְׁתֹּת הָעָם … וַיָּרֶב הָעָם עִם־מֹשֶׁה וַיֹּאמְרוּ תְּנוּ־לָנוּ מַיִם וְנִשְׁתֶּה וַיֹּאמֶר לָהֶם מֹשֶׁה מַה־תְּרִיבוּן עִמָּדִי מַה־תְּנַסּוּן אֶת־יְהוָה",
+"gloss": "and they camped at Rephidim, and there was no water for the people to drink; and the people quarreled with Moses and said: Give us water that we may drink; and Moses said to them: Why do you quarrel with me? Why do you test YHWH?",
+"claim": "The narrator states that Israel camped at Rephidim without water, the people quarreled with Moses demanding water and asking why he brought them up to die of thirst, and Moses asked why they tested YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Rephidim",
+"metaCandidate": "Location of Rephidim (Wadi Refayid / Feiran)",
+"keyTerms": [
+{
+"lemma": "מַיִם",
+"gloss": "water"
+},
+{
+"lemma": "רִיב",
+"gloss": "quarrel"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+}
+]
+},
+{
+"id": "Exod.17.4a",
+"ref": "Exod.17.4",
+"end": "Exod.17.6",
+"heb": "מָה אֶעֱשֶׂה לָעָם הַזֶּה עוֹד מְעַט וּסְקָלֻנִי … הִנְנִי עֹמֵד לְפָנֶיךָ שָּׁם עַל־הַצּוּר בְּחֹרֵב וְהִכִּיתָ בַצּוּר וְיָצְאוּ מִמֶּנּוּ מַיִם וְשָׁתָה הָעָם",
+"gloss": "What shall I do with this people? A little more and they will stone me … Behold, I am standing before you there on the rock at Horeb, and you shall strike the rock and water will come out of it and the people will drink",
+"claim": "After Moses cries that the people are about to stone him, YHWH tells him to take elders and the staff with which he struck the Nile, says he will stand before him on the rock at Horeb, and instructs him to strike it so water comes out; Moses does so before the elders.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "Rephidim / Horeb",
+"links": [
+{
+"ref": "Exod.7.20",
+"type": "back_reference",
+"note": "'מטך אשר הכית בו את היאר'",
+"to": [
+"Exod.7.20a"
+]
+},
+{
+"ref": "Num.20.8",
+"type": "callback",
+"note": "water from the rock with the staff",
+"to": [
+"Num.20.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "צוּר",
+"gloss": "rock"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+},
+{
+"lemma": "סָקַל",
+"gloss": "stone"
+}
+]
+},
+{
+"id": "Exod.17.7a",
+"ref": "Exod.17.7",
+"end": "Exod.17.7",
+"heb": "וַיִּקְרָא שֵׁם הַמָּקוֹם מַסָּה וּמְרִיבָה עַל־רִיב בְּנֵי יִשְׂרָאֵל וְעַל נַסֹּתָם אֶת־יְהוָה לֵאמֹר הֲיֵשׁ יְהוָה בְּקִרְבֵּנוּ אִם־אָיִן",
+"gloss": "And he called the name of the place Massah and Meribah, because of the quarreling of the sons of Israel and because of their testing YHWH, saying: Is YHWH in our midst or not?",
+"claim": "The narrator states that the place was named Massah and Meribah because Israel quarreled and tested YHWH by asking whether YHWH was among them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "naming etiology",
+"criterion": "wayyiqra shem with al-explanation"
+},
+"setting": "Rephidim",
+"purposes": [
+{
+"marker": "other",
+"heb": "עַל־רִיב בְּנֵי יִשְׂרָאֵל וְעַל נַסֹּתָם אֶת־יְהוָה",
+"gloss": "because of the quarreling of the sons of Israel and their testing YHWH",
+"class": "causal",
+"who": "the namer (Moses)"
+}
+],
+"links": [
+{
+"ref": "Deut.6.16",
+"type": "callback",
+"note": "'כאשר נסיתם במסה'",
+"to": [
+"Deut.6.16a"
+]
+},
+{
+"ref": "Ps.95.8",
+"type": "callback",
+"note": "'מריבה ... מסה'",
+"to": [
+"Ps.95.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַסָּה",
+"gloss": "testing"
+},
+{
+"lemma": "מְרִיבָה",
+"gloss": "quarrel"
+},
+{
+"lemma": "נָסָה",
+"gloss": "test"
+}
+]
+},
+{
+"id": "Exod.17.8a",
+"ref": "Exod.17.8",
+"end": "Exod.17.10",
+"heb": "וַיָּבֹא עֲמָלֵק וַיִּלָּחֶם עִם־יִשְׂרָאֵל בִּרְפִידִם … וַיֹּאמֶר מֹשֶׁה אֶל־יְהוֹשֻׁעַ בְּחַר־לָנוּ אֲנָשִׁים וְצֵא הִלָּחֵם בַּעֲמָלֵק",
+"gloss": "And Amalek came and fought with Israel at Rephidim; and Moses said to Joshua: Choose men for us and go out, fight against Amalek",
+"claim": "The narrator states that Amalek attacked Israel at Rephidim, and Moses had Joshua choose men to fight while he stood on the hill with the staff of God, with Aaron and Hur.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Rephidim",
+"metaCandidate": "Amalekites (no known extrabiblical attestation); Negev and Sinai pastoral groups",
+"keyTerms": [
+{
+"lemma": "לָחַם",
+"gloss": "fight"
+},
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "מַטֶּה",
+"gloss": "staff"
+}
+]
+},
+{
+"id": "Exod.17.11a",
+"ref": "Exod.17.11",
+"end": "Exod.17.13",
+"heb": "וְהָיָה כַּאֲשֶׁר יָרִים מֹשֶׁה יָדוֹ וְגָבַר יִשְׂרָאֵל וְכַאֲשֶׁר יָנִיחַ יָדוֹ וְגָבַר עֲמָלֵק … וַיַּחֲלֹשׁ יְהוֹשֻׁעַ אֶת־עֲמָלֵק וְאֶת־עַמּוֹ לְפִי־חָרֶב",
+"gloss": "And it was, when Moses raised his hand, Israel prevailed, and when he let his hand rest, Amalek prevailed … And Joshua weakened Amalek and his people with the edge of the sword",
+"claim": "The narrator states that Israel prevailed while Moses held up his hands and Amalek when he lowered them, that Aaron and Hur supported his hands until sunset, and that Joshua defeated Amalek with the sword.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "Rephidim",
+"keyTerms": [
+{
+"lemma": "יָד",
+"gloss": "hand"
+},
+{
+"lemma": "גָּבַר",
+"gloss": "prevail"
+},
+{
+"lemma": "חָלַשׁ",
+"gloss": "defeat"
+}
+]
+},
+{
+"id": "Exod.17.14a",
+"ref": "Exod.17.14",
+"end": "Exod.17.14",
+"heb": "כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר וְשִׂים בְּאָזְנֵי יְהוֹשֻׁעַ כִּי־מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם",
+"gloss": "Write this as a memorial in the book and put it in the ears of Joshua, that I will utterly blot out the remembrance of Amalek from under the heavens",
+"claim": "YHWH commands Moses to write this as a memorial in a book and recite it to Joshua, declaring that he will utterly blot out the memory of Amalek from under heaven.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "divine speech",
+"criterion": "first-person speech of God introduced by wayyomer/waydabber YHWH"
+},
+"setting": "Rephidim",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי־מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק",
+"gloss": "that/for I will utterly blot out the remembrance of Amalek",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Deut.25.19",
+"type": "repetition",
+"note": "'תמחה את זכר עמלק מתחת השמים'",
+"to": [
+"Deut.25.17a"
+]
+},
+{
+"ref": "Exod.24.4",
+"type": "callback",
+"note": "Moses writes ('ויכתב משה')",
+"to": [
+"Exod.24.4a"
+]
+}
+],
+"flag": {
+"reason": "'כִּי' may introduce the content of what is written ('that') or the reason ('for'); 'בַּסֵּפֶר' is definite ('the book') without identification"
+},
+"keyTerms": [
+{
+"lemma": "זִכָּרוֹן",
+"gloss": "memorial"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "מָחָה",
+"gloss": "blot out"
+}
+]
+},
+{
+"id": "Exod.17.15a",
+"ref": "Exod.17.15",
+"end": "Exod.17.16",
+"heb": "וַיִּבֶן מֹשֶׁה מִזְבֵּחַ וַיִּקְרָא שְׁמוֹ יְהוָה נִסִּי … וַיֹּאמֶר כִּי־יָד עַל־כֵּס יָהּ מִלְחָמָה לַיהוָה בַּעֲמָלֵק מִדֹּר דֹּר",
+"gloss": "And Moses built an altar and called its name YHWH-nissi; and he said: For a hand upon the throne of Yah: war for YHWH against Amalek from generation to generation",
+"claim": "The narrator states that Moses built an altar named 'YHWH is my banner', and Moses declares that YHWH will have war with Amalek from generation to generation.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "naming etiology with oracle",
+"criterion": "wayyiqra shemo followed by poetic ki-saying"
+},
+"setting": "Rephidim",
+"flag": {
+"reason": "'כֵּס יָהּ' (throne of Yah) is obscure; often read as 'נֵס' (banner)"
+},
+"keyTerms": [
+{
+"lemma": "מִזְבֵּחַ",
+"gloss": "altar"
+},
+{
+"lemma": "נֵס",
+"gloss": "banner"
+},
+{
+"lemma": "מִלְחָמָה",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Exod.18.1a",
+"ref": "Exod.18.1",
+"end": "Exod.18.4",
+"heb": "וַיִּשְׁמַע יִתְרוֹ כֹהֵן מִדְיָן חֹתֵן מֹשֶׁה אֵת כָּל־אֲשֶׁר עָשָׂה אֱלֹהִים … וְשֵׁם הָאֶחָד אֱלִיעֶזֶר כִּי־אֱלֹהֵי אָבִי בְּעֶזְרִי וַיַּצִּלֵנִי מֵחֶרֶב פַּרְעֹה",
+"gloss": "And Jethro the priest of Midian, father-in-law of Moses, heard all that God had done … and the name of the other was Eliezer, for the God of my father was my help and delivered me from the sword of Pharaoh",
+"claim": "The narrator states that Jethro, priest of Midian, heard all God had done for Moses and Israel in bringing them out of Egypt, and brought Zipporah, whom Moses had sent away, and her two sons Gershom and Eliezer, named for God's help and deliverance from Pharaoh's sword.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with naming etiologies",
+"criterion": "wayyiqtol chain with ki-amar name explanations"
+},
+"setting": "the wilderness",
+"links": [
+{
+"ref": "Exod.2.22",
+"type": "repetition",
+"note": "'גרשם כי אמר גר הייתי בארץ נכריה'",
+"to": [
+"Exod.2.21a"
+]
+}
+],
+"flag": {
+"reason": "'אַחַר שִׁלּוּחֶיהָ' (after her sending away) refers to an event not narrated earlier"
+},
+"keyTerms": [
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+},
+{
+"lemma": "כֹּהֵן",
+"gloss": "priest"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "wife"
+}
+]
+},
+{
+"id": "Exod.18.5a",
+"ref": "Exod.18.5",
+"end": "Exod.18.7",
+"heb": "אֶל־מֹשֶׁה אֶל־הַמִּדְבָּר אֲשֶׁר־הוּא חֹנֶה שָׁם הַר הָאֱלֹהִים … וַיֹּאמֶר אֶל־מֹשֶׁה אֲנִי חֹתֶנְךָ יִתְרוֹ בָּא אֵלֶיךָ וְאִשְׁתְּךָ וּשְׁנֵי בָנֶיהָ עִמָּהּ",
+"gloss": "to Moses, to the wilderness where he was camping, the mountain of God … I, your father-in-law Jethro, am coming to you, and your wife and her two sons with her",
+"claim": "The narrator states that Jethro came with Moses' wife and sons to the wilderness camp at the mountain of God, announced himself, and Moses went out, bowed, kissed him, and they asked after each other's welfare.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God in the wilderness",
+"divergence": "LXX and SP are known to read 'behold' (הנה) for 'אֲנִי' in 18.6 (unverified)",
+"flag": {
+"reason": "known divergence 'I' vs 'behold' in Jethro's message"
+},
+"keyTerms": [
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "נָשַׁק",
+"gloss": "kiss"
+}
+]
+},
+{
+"id": "Exod.18.8a",
+"ref": "Exod.18.8",
+"end": "Exod.18.9",
+"heb": "וַיְסַפֵּר מֹשֶׁה לְחֹתְנוֹ אֵת כָּל־אֲשֶׁר עָשָׂה יְהוָה לְפַרְעֹה וּלְמִצְרַיִם עַל אוֹדֹת יִשְׂרָאֵל … וַיִּחַדְּ יִתְרוֹ עַל כָּל־הַטּוֹבָה",
+"gloss": "And Moses recounted to his father-in-law all that YHWH had done to Pharaoh and to Egypt on account of Israel … and Jethro rejoiced over all the good",
+"claim": "The narrator states that Moses told Jethro all YHWH had done to Pharaoh and Egypt for Israel's sake and all the hardship on the way and how YHWH delivered them, and Jethro rejoiced over the good YHWH had done.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God in the wilderness",
+"links": [
+{
+"ref": "Exod.10.2",
+"type": "callback",
+"note": "'ספר' (recount) YHWH's deeds in Egypt",
+"to": [
+"Exod.10.2a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "סָפַר",
+"gloss": "recount"
+},
+{
+"lemma": "תְּלָאָה",
+"gloss": "hardship"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+}
+]
+},
+{
+"id": "Exod.18.10a",
+"ref": "Exod.18.10",
+"end": "Exod.18.11",
+"heb": "בָּרוּךְ יְהוָה אֲשֶׁר הִצִּיל אֶתְכֶם מִיַּד מִצְרַיִם … עַתָּה יָדַעְתִּי כִּי־גָדוֹל יְהוָה מִכָּל־הָאֱלֹהִים כִּי בַדָּבָר אֲשֶׁר זָדוּ עֲלֵיהֶם",
+"gloss": "Blessed be YHWH who delivered you from the hand of Egypt … Now I know that YHWH is greater than all the gods, for in the matter in which they acted presumptuously against them",
+"claim": "Jethro blesses YHWH for delivering Israel from Egypt and Pharaoh and declares that he now knows YHWH is greater than all the gods, because of what was done when they acted arrogantly against Israel.",
+"speaker": {
+"type": "human",
+"name": "Jethro",
+"mediator": null
+},
+"addressee": "Moses and Israel",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "blessing and confession",
+"criterion": "barukh-formula followed by 'attah yada'ti ki' confession"
+},
+"setting": "the mountain of God in the wilderness",
+"priority": {
+"heb": "כִּי־גָדוֹל יְהוָה מִכָּל־הָאֱלֹהִים",
+"note": "Jethro ranks YHWH as greater than all the gods",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Exod.15.11",
+"type": "callback",
+"note": "YHWH compared with the gods ('באלם' / 'מכל האלהים')",
+"to": [
+"Exod.15.11a"
+]
+}
+],
+"flag": {
+"reason": "18.11b 'כִּי בַדָּבָר אֲשֶׁר זָדוּ עֲלֵיהֶם' is elliptical; subject of 'זָדוּ' (the Egyptians) implied"
+},
+"keyTerms": [
+{
+"lemma": "בָּרוּךְ",
+"gloss": "blessed"
+},
+{
+"lemma": "נָצַל",
+"gloss": "deliver"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "gods"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.18.10a -> Exod.15.11: מכל האלהים"
+]
+},
+{
+"id": "Exod.18.12a",
+"ref": "Exod.18.12",
+"end": "Exod.18.12",
+"heb": "וַיִּקַּח יִתְרוֹ חֹתֵן מֹשֶׁה עֹלָה וּזְבָחִים לֵאלֹהִים וַיָּבֹא אַהֲרֹן וְכֹל זִקְנֵי יִשְׂרָאֵל לֶאֱכָל־לֶחֶם עִם־חֹתֵן מֹשֶׁה לִפְנֵי הָאֱלֹהִים",
+"gloss": "And Jethro the father-in-law of Moses took a burnt offering and sacrifices for God, and Aaron and all the elders of Israel came to eat bread with the father-in-law of Moses before God",
+"claim": "The narrator states that Jethro offered a burnt offering and sacrifices to God and that Aaron and the elders ate bread with him before God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God in the wilderness",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "זֶבַח",
+"gloss": "sacrifice"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "Exod.18.13a",
+"ref": "Exod.18.13",
+"end": "Exod.18.16",
+"heb": "כִּי־יָבֹא אֵלַי הָעָם לִדְרֹשׁ אֱלֹהִים … וְשָׁפַטְתִּי בֵּין אִישׁ וּבֵין רֵעֵהוּ וְהוֹדַעְתִּי אֶת־חֻקֵּי הָאֱלֹהִים וְאֶת־תּוֹרֹתָיו",
+"gloss": "for the people come to me to inquire of God … and I judge between a man and his fellow, and I make known the statutes of God and his torot",
+"claim": "When Jethro sees Moses judging the people alone from morning to evening and asks why, Moses explains that the people come to him to inquire of God and he judges between them and makes known God's statutes and teachings.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "Jethro",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "dialogue",
+"criterion": "alternating wayyomer speech turns in narrative"
+},
+"setting": "the mountain of God in the wilderness",
+"keyTerms": [
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "חֹק",
+"gloss": "statute"
+}
+]
+},
+{
+"id": "Exod.18.17a",
+"ref": "Exod.18.17",
+"end": "Exod.18.18",
+"heb": "לֹא־טוֹב הַדָּבָר אֲשֶׁר אַתָּה עֹשֶׂה … נָבֹל תִּבֹּל גַּם־אַתָּה גַּם־הָעָם הַזֶּה אֲשֶׁר עִמָּךְ כִּי־כָבֵד מִמְּךָ הַדָּבָר לֹא־תוּכַל עֲשֹׂהוּ לְבַדֶּךָ",
+"gloss": "Not good is the thing that you are doing; you will surely wear out, both you and this people that is with you, for the thing is too heavy for you; you cannot do it alone",
+"claim": "Jethro tells Moses that his practice is not good, that he and the people will wear out, and that the task is too heavy for him to do alone.",
+"speaker": {
+"type": "human",
+"name": "Jethro",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "the mountain of God in the wilderness",
+"links": [
+{
+"ref": "Gen.2.18",
+"type": "formula",
+"note": "'לא טוב ... לבדו/לבדך'",
+"to": [
+"Gen.2.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָבֵל",
+"gloss": "wear out"
+},
+{
+"lemma": "כָּבֵד",
+"gloss": "heavy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Exod.18.17a -> Gen.2.18: לבדך"
+]
+},
+{
+"id": "Exod.18.19a",
+"ref": "Exod.18.19",
+"end": "Exod.18.23",
+"heb": "וְאַתָּה תֶחֱזֶה מִכָּל־הָעָם אַנְשֵׁי־חַיִל יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע … כָּל־הַדָּבָר הַגָּדֹל יָבִיאוּ אֵלֶיךָ וְכָל־הַדָּבָר הַקָּטֹן יִשְׁפְּטוּ־הֵם",
+"gloss": "And you shall see out of all the people able men, fearers of God, men of truth, haters of unjust gain … and every great matter they shall bring to you, and every small matter they shall judge themselves",
+"claim": "Jethro counsels Moses to represent the people before God and teach them statutes and teachings, and to appoint capable, God-fearing, truthful men who hate bribes as chiefs of thousands, hundreds, fifties and tens to judge small matters, bringing great matters to Moses, if God so commands.",
+"speaker": {
+"type": "human",
+"name": "Jethro",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "direct speech",
+"criterion": "quoted speech introduced by wayyomer within narrative"
+},
+"setting": "the mountain of God in the wilderness",
+"flag": {
+"reason": "'וְצִוְּךָ אֱלֹהִים' (18.23) may be conditional ('and God so commands you') or consequent"
+},
+"keyTerms": [
+{
+"lemma": "יָעַץ",
+"gloss": "counsel"
+},
+{
+"lemma": "אַנְשֵׁי־חַיִל",
+"gloss": "able men"
+},
+{
+"lemma": "שָׂנֵא",
+"gloss": "hate"
+},
+{
+"lemma": "בֶּצַע",
+"gloss": "unjust gain"
+}
+]
+},
+{
+"id": "Exod.18.24a",
+"ref": "Exod.18.24",
+"end": "Exod.18.26",
+"heb": "וַיִּבְחַר מֹשֶׁה אַנְשֵׁי־חַיִל מִכָּל־יִשְׂרָאֵל וַיִּתֵּן אֹתָם רָאשִׁים עַל־הָעָם שָׂרֵי אֲלָפִים שָׂרֵי מֵאוֹת שָׂרֵי חֲמִשִּׁים וְשָׂרֵי עֲשָׂרֹת",
+"gloss": "And Moses chose able men out of all Israel and made them heads over the people, chiefs of thousands, chiefs of hundreds, chiefs of fifties and chiefs of tens",
+"claim": "The narrator states that Moses heeded his father-in-law, chose able men and appointed them chiefs of thousands, hundreds, fifties and tens, who judged the people at all times, bringing hard cases to Moses.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God in the wilderness",
+"links": [
+{
+"ref": "Exod.18.21",
+"type": "fulfillment",
+"note": "'שרי אלפים שרי מאות שרי חמשים ושרי עשרת'",
+"to": [
+"Exod.18.19a"
+]
+},
+{
+"ref": "Deut.1.15",
+"type": "repetition",
+"note": "'שרי אלפים ושרי מאות ושרי חמשים ושרי עשרת'",
+"to": [
+"Deut.1.13a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern judicial and military administration in decimal units",
+"keyTerms": [
+{
+"lemma": "בָּחַר",
+"gloss": "choose"
+},
+{
+"lemma": "שַׂר",
+"gloss": "chief"
+},
+{
+"lemma": "שָׁפַט",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Exod.18.27a",
+"ref": "Exod.18.27",
+"end": "Exod.18.27",
+"heb": "וַיְשַׁלַּח מֹשֶׁה אֶת־חֹתְנוֹ וַיֵּלֶךְ לוֹ אֶל־אַרְצוֹ",
+"gloss": "And Moses sent his father-in-law away, and he went to his own land",
+"claim": "The narrator states that Moses sent Jethro off and he returned to his own land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of narrated events"
+},
+"setting": "the mountain of God in the wilderness",
+"keyTerms": [
+{
+"lemma": "שָׁלַח",
+"gloss": "send off"
+},
+{
+"lemma": "חֹתֵן",
+"gloss": "father-in-law"
+}
+]
+},
+{
+"id": "Exod.19.1a",
+"ref": "Exod.19.1",
+"end": "Exod.19.2",
+"heb": "בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם בַּיּוֹם הַזֶּה בָּאוּ מִדְבַּר סִינָי … וַיִּסְעוּ מֵרְפִידִים … וַיִּחַן־שָׁם יִשְׂרָאֵל נֶגֶד הָהָר",
+"gloss": "In the third month of the going out of the sons of Israel from the land of Egypt, on this day they came to the wilderness of Sinai … they set out from Rephidim … and Israel encamped there opposite the mountain",
+"claim": "The narrator states that in the third month after leaving Egypt the Israelites set out from Rephidim, came to the wilderness of Sinai and encamped opposite the mountain.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "itinerary",
+"criterion": "verbs of setting out, arriving and encamping with place names (wayyisʿu ... wayyavoʾu ... wayyaḥanu)"
+},
+"setting": "wilderness of Sinai, arriving from Rephidim",
+"links": [
+{
+"ref": "Exod.17.1",
+"type": "back_reference",
+"note": "Rephidim (רְפִידִים) named as the previous camp",
+"to": [
+"Exod.17.1a"
+]
+},
+{
+"ref": "Num.33.15",
+"type": "repetition",
+"note": "itinerary: וַיִּסְעוּ מֵרְפִידִים וַיַּחֲנוּ בְּמִדְבַּר סִינָי",
+"to": [
+"Num.33.5a"
+]
+}
+],
+"metaCandidate": "Identification of Mount Sinai and Rephidim (proposed locations in southern Sinai, Midian/NW Arabia, Negev)",
+"flag": {
+"reason": "'בַּיּוֹם הַזֶּה' ('on this day') has no explicit antecedent day of the month; the precise date is unstated."
+},
+"keyTerms": [
+{
+"lemma": "מִדְבָּר",
+"gloss": "wilderness"
+},
+{
+"lemma": "חָנָה",
+"gloss": "camp"
+},
+{
+"lemma": "הַר",
+"gloss": "mountain"
+}
+]
+},
+{
+"id": "Exod.19.3a",
+"ref": "Exod.19.3",
+"end": "Exod.19.4",
+"heb": "וּמֹשֶׁה עָלָה אֶל־הָאֱלֹהִים וַיִּקְרָא אֵלָיו יְהוָה מִן־הָהָר … אַתֶּם רְאִיתֶם אֲשֶׁר עָשִׂיתִי לְמִצְרָיִם וָאֶשָּׂא אֶתְכֶם עַל־כַּנְפֵי נְשָׁרִים וָאָבִא אֶתְכֶם אֵלָי",
+"gloss": "And Moses went up to God, and YHWH called to him from the mountain … You yourselves saw what I did to Egypt, and I lifted you on wings of eagles and brought you to myself",
+"claim": "The narrator states that Moses went up to God and YHWH called from the mountain; YHWH tells Moses to say to the house of Jacob that they saw what He did to Egypt and that He carried them on eagles' wings and brought them to Himself.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, to relay to the house of Jacob / sons of Israel",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "direct speech (divine message)",
+"criterion": "koh toʾmar commissioning formula followed by first-person qatal/wayyiqtol retrospect"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"links": [
+{
+"ref": "Deut.32.11",
+"type": "callback",
+"note": "rare image: נֶשֶׁר … כְּנָפָיו … יִשָּׂאֵהוּ (eagle bearing on wings)",
+"to": [
+"Deut.32.10a"
+]
+}
+],
+"metaCandidate": "Ancient Near Eastern treaty historical prologues (Hittite vassal treaties) recounting the suzerain's past benefits",
+"meta": [
+{
+"key": "hittite_treaties",
+"relation": "corroborates",
+"note": "Hittite vassal treaties open with a historical prologue recounting the suzerain's past benefits to the vassal (e.g. Suppiluliuma I-Shattiwaza), corroborating the form of a covenant appeal to past deliverance; that is the extent of it. Whether the Sinai covenant follows Late Bronze Hittite rather than Neo-Assyrian treaty form is debated (Mendenhall, Kitchen versus Weinfeld).",
+"basis": "direct",
+"uncertain": true,
+"name": "Hittite and Syrian Late Bronze Age treaties (including Alalakh)",
+"tier": 2
+}
+],
+"keyTerms": [
+{
+"lemma": "הַר",
+"gloss": "mountain"
+},
+{
+"lemma": "נֶשֶׁר",
+"gloss": "eagle"
+},
+{
+"lemma": "כָּנָף",
+"gloss": "wing"
+}
+]
+},
+{
+"id": "Exod.19.5a",
+"ref": "Exod.19.5",
+"end": "Exod.19.6",
+"heb": "וְעַתָּה אִם־שָׁמוֹעַ תִּשְׁמְעוּ בְּקֹלִי … וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים כִּי־לִי כָּל־הָאָרֶץ וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ אֵלֶּה הַדְּבָרִים",
+"gloss": "And now, if you will indeed listen to my voice and keep my covenant, you will be to me a treasured possession out of all the peoples, for all the earth is mine; and you will be to me a kingdom of priests and a holy nation. These are the words",
+"claim": "YHWH declares that if Israel obeys His voice and keeps His covenant, they will be His treasured possession out of all peoples, a kingdom of priests and a holy nation, giving as ground that all the earth belongs to Him; He designates these as the words Moses is to speak.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses, to relay to the sons of Israel",
+"subject": [
+"god_nature",
+"god_purposes",
+"law",
+"the_text"
+],
+"form": {
+"label": "covenant formula (conditional)",
+"criterion": "ʾim + infinitive absolute protasis, weqatal apodosis 'you will be to me'"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"priority": {
+"heb": "סְגֻלָּה מִכָּל־הָעַמִּים",
+"note": "Israel is set apart as treasured possession 'out of all the peoples', conditioned on obedience; grounded in 'all the earth is mine'.",
+"kind": "ranking"
+},
+"links": [
+{
+"ref": "Deut.7.6",
+"type": "repetition",
+"note": "לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"to": [
+"Deut.7.6a"
+]
+},
+{
+"ref": "Deut.14.2",
+"type": "repetition",
+"note": "לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים",
+"to": [
+"Deut.14.1a"
+]
+}
+],
+"flag": {
+"reason": "'כִּי־לִי כָּל־הָאָרֶץ' may be read as the ground of the election ('for') or as a concessive ('although all the earth is mine')."
+},
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "סְגֻלָּה",
+"gloss": "treasured possession"
+},
+{
+"lemma": "מַמְלֶכֶת כֹּהֲנִים",
+"gloss": "kingdom of priests"
+},
+{
+"lemma": "גּוֹי קָדוֹשׁ",
+"gloss": "holy nation"
+}
+]
+},
+{
+"id": "Exod.19.7a",
+"ref": "Exod.19.7",
+"end": "Exod.19.8",
+"heb": "וַיַּעֲנוּ כָל־הָעָם יַחְדָּו וַיֹּאמְרוּ כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה וַיָּשֶׁב מֹשֶׁה אֶת־דִּבְרֵי הָעָם אֶל־יְהוָה",
+"gloss": "And all the people answered together and said: All that YHWH has spoken we will do; and Moses brought back the words of the people to YHWH",
+"claim": "The narrator states that Moses set YHWH's words before the elders, that all the people together undertook to do all YHWH had spoken, and that Moses reported their words to YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"links": [
+{
+"ref": "Exod.24.3",
+"type": "repetition",
+"note": "כָּל־הַדְּבָרִים אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה",
+"to": [
+"Exod.24.3a"
+]
+},
+{
+"ref": "Exod.24.7",
+"type": "repetition",
+"note": "כֹּל אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה",
+"to": [
+"Exod.24.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "זָקֵן",
+"gloss": "elder"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "עָשָׂה",
+"gloss": "do"
+}
+]
+},
+{
+"id": "Exod.19.9a",
+"ref": "Exod.19.9",
+"end": "Exod.19.9",
+"heb": "הִנֵּה אָנֹכִי בָּא אֵלֶיךָ בְּעַב הֶעָנָן בַּעֲבוּר יִשְׁמַע הָעָם בְּדַבְּרִי עִמָּךְ וְגַם־בְּךָ יַאֲמִינוּ לְעוֹלָם",
+"gloss": "Behold, I am coming to you in the thickness of the cloud, so that the people may hear when I speak with you, and also in you they will trust forever",
+"claim": "YHWH tells Moses that He will come to him in a thick cloud so that the people will hear Him speaking with Moses and will also trust in Moses forever.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "direct speech",
+"criterion": "speech introduced by wayyomer / leʾmor"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"purposes": [
+{
+"marker": "baavur",
+"heb": "בַּעֲבוּר יִשְׁמַע הָעָם בְּדַבְּרִי עִמָּךְ",
+"gloss": "so that the people may hear when I speak with you",
+"class": "purpose",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.14.31",
+"type": "callback",
+"note": "וַיַּאֲמִינוּ … וּבְמֹשֶׁה עַבְדּוֹ: trust (ʾmn hiphil) directed also at Moses",
+"to": [
+"Exod.14.29a"
+]
+}
+],
+"flag": {
+"reason": "The clause 'and Moses told the words of the people to YHWH' (19:9b) repeats 19:8b with a different verb (וַיַּגֵּד vs וַיָּשֶׁב); the sequence of reports is unclear."
+},
+"keyTerms": [
+{
+"lemma": "עָב",
+"gloss": "thick cloud"
+},
+{
+"lemma": "עָנָן",
+"gloss": "cloud"
+},
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+}
+]
+},
+{
+"id": "Exod.19.10a",
+"ref": "Exod.19.10",
+"end": "Exod.19.13",
+"heb": "לֵךְ אֶל־הָעָם וְקִדַּשְׁתָּם הַיּוֹם וּמָחָר … כִּי בַּיּוֹם הַשְּׁלִישִׁי יֵרֵד יְהוָה לְעֵינֵי כָל־הָעָם עַל־הַר סִינָי … כָּל־הַנֹּגֵעַ בָּהָר מוֹת יוּמָת",
+"gloss": "Go to the people and consecrate them today and tomorrow … for on the third day YHWH will come down before the eyes of all the people upon Mount Sinai … everyone who touches the mountain shall surely be put to death",
+"claim": "YHWH instructs Moses to consecrate the people for two days and have them wash garments, because on the third day YHWH will descend on Mount Sinai in sight of all; a boundary is to be set, and any person or beast touching the mountain is to be stoned or shot, not touched by hand; at the long blast of the ram's horn they may go up.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Moses",
+"subject": [
+"god_purposes",
+"law"
+],
+"form": {
+"label": "ritual prescription",
+"criterion": "second-person weqatal instruction chain addressed to Moses"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"purposes": [
+{
+"marker": "other",
+"heb": "כִּי בַּיּוֹם הַשְּׁלִישִׁי יֵרֵד יְהוָה",
+"gloss": "for on the third day YHWH will come down",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.19.16",
+"type": "fulfillment",
+"note": "בַּיּוֹם הַשְּׁלִישִׁי",
+"to": [
+"Exod.19.16a"
+]
+},
+{
+"ref": "Exod.19.20",
+"type": "fulfillment",
+"note": "וַיֵּרֶד יְהוָה עַל־הַר סִינַי",
+"to": [
+"Exod.19.20a"
+]
+}
+],
+"flag": {
+"reason": "'הֵמָּה יַעֲלוּ בָהָר' (19:13b): the referent of 'they' (all the people or designated persons) is not specified; 'הַיֹּבֵל' as ram's horn is a rare usage."
+},
+"keyTerms": [
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "כָּבַס",
+"gloss": "wash"
+},
+{
+"lemma": "שִׂמְלָה",
+"gloss": "garment"
+}
+]
+},
+{
+"id": "Exod.19.14a",
+"ref": "Exod.19.14",
+"end": "Exod.19.15",
+"heb": "וַיְקַדֵּשׁ אֶת־הָעָם וַיְכַבְּסוּ שִׂמְלֹתָם וַיֹּאמֶר אֶל־הָעָם הֱיוּ נְכֹנִים לִשְׁלֹשֶׁת יָמִים אַל־תִּגְּשׁוּ אֶל־אִשָּׁה",
+"gloss": "And he consecrated the people and they washed their garments; and he said to the people: Be ready for three days; do not approach a woman",
+"claim": "The narrator states that Moses consecrated the people and they washed their garments; Moses tells them to be ready for the third day and not to approach a woman, an instruction not contained in YHWH's preceding speech.",
+"speaker": {
+"type": "prophet",
+"name": "Moses",
+"mediator": null
+},
+"addressee": "the people",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain of past events"
+},
+"setting": "wilderness of Sinai, Israel encamped before the mountain, third month after leaving Egypt",
+"links": [
+{
+"ref": "Exod.19.10",
+"type": "fulfillment",
+"note": "וְכִבְּסוּ שִׂמְלֹתָם / וַיְכַבְּסוּ שִׂמְלֹתָם",
+"to": [
+"Exod.19.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קָדַשׁ",
+"gloss": "consecrate"
+},
+{
+"lemma": "שִׂמְלָה",
+"gloss": "garment"
+},
+{
+"lemma": "אִשָּׁה",
+"gloss": "woman"
+}
+]
+}
+]

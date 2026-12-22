@@ -1,0 +1,2194 @@
+[
+{
+"id": "1John.1.1a",
+"ref": "1John.1.1",
+"end": "1John.1.2",
+"heb": "Ὃ ἦν ἀπ’ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν … αἱ χεῖρες ἡμῶν ἐψηλάφησαν, περὶ τοῦ λόγου τῆς ζωῆς … ἡ ζωὴ ἐφανερώθη … τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα καὶ ἐφανερώθη ἡμῖν",
+"gloss": "What was from the beginning, what we have heard, what we have seen with our eyes … our hands touched, concerning the word of life … the life was manifested … the eternal life which was with the Father and was manifested to us",
+"claim": "The writer states that 'we' have heard, seen, looked upon and touched with their hands what was from the beginning, concerning the word of life, and that the eternal life which was with the Father was manifested to them, which they testify to and announce.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "letter prologue: testimony",
+"criterion": "series of relative clauses (Ὃ … ὃ … ὃ) with first-person plural perfects of perception, broken by parenthesis"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"ambiguity": "The referent of the neuter relative Ὃ and of 'the word of life' is not named in these verses; 'the beginning' is not specified.",
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "φανερόω",
+"gloss": "manifest"
+},
+{
+"lemma": "ψηλαφάω",
+"gloss": "touch"
+}
+]
+},
+{
+"id": "1John.1.3a",
+"ref": "1John.1.3",
+"end": "1John.1.4",
+"heb": "ὃ ἑωράκαμεν καὶ ἀκηκόαμεν ἀπαγγέλλομεν ⸀καὶ ὑμῖν, ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν … ἡ κοινωνία δὲ ἡ ἡμετέρα μετὰ τοῦ πατρὸς καὶ μετὰ τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ … ταῦτα γράφομεν ⸀ἡμεῖς ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη",
+"gloss": "what we have seen and heard we announce also to you, so that you too may have fellowship with us … and our fellowship is with the Father and with his son Jesus Christ … and these things we write, so that our joy may be made full",
+"claim": "The writer states that 'we' announce what they have seen and heard so that the readers may share fellowship with them, a fellowship which is with the Father and his son Jesus Christ, and that they write these things so that their joy may be complete.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "letter prologue: statement of purpose",
+"criterion": "ἵνα clauses after ἀπαγγέλλομεν and γράφομεν"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν",
+"gloss": "so that you too may have fellowship with us",
+"class": "purpose",
+"who": "the writer(s)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη",
+"gloss": "so that our joy may be made full",
+"class": "purpose",
+"who": "the writer(s)"
+}
+],
+"divergence": "ἡμεῖς in 1.4 carries the edition's variant siglum (some witnesses ὑμῖν); some witnesses read ὑμῶν for ἡμῶν ('your joy'). Unverified.",
+"flag": {
+"reason": "Variants ἡμεῖς/ὑμῖν and ἡμῶν/ὑμῶν in 1.4 unverified."
+},
+"keyTerms": [
+{
+"lemma": "κοινωνία",
+"gloss": "fellowship"
+},
+{
+"lemma": "ἀπαγγέλλω",
+"gloss": "announce"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "χαρά",
+"gloss": "joy"
+}
+]
+},
+{
+"id": "1John.1.5a",
+"ref": "1John.1.5",
+"end": "1John.1.5",
+"heb": "ἔστιν αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν ἀπ’ αὐτοῦ … ὁ θεὸς φῶς ἐστιν καὶ σκοτία ⸂ἐν αὐτῷ οὐκ ἔστιν⸃ οὐδεμία",
+"gloss": "this is the message which we have heard from him … God is light and darkness in him there is none at all",
+"claim": "The writer states that the message heard from him and announced to the readers is that God is light and there is no darkness in him at all.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "thesis statement",
+"criterion": "αὕτη ἐστίν … ὅτι definitional formula"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"ambiguity": "'From him' (ἀπ’ αὐτοῦ) is most nearly Jesus Christ (1.3) but is not named.",
+"keyTerms": [
+{
+"lemma": "ἀγγελία",
+"gloss": "message"
+},
+{
+"lemma": "φῶς",
+"gloss": "light"
+},
+{
+"lemma": "σκοτία",
+"gloss": "darkness"
+}
+]
+},
+{
+"id": "1John.1.6a",
+"ref": "1John.1.6",
+"end": "1John.1.7",
+"heb": "ἐὰν εἴπωμεν ὅτι κοινωνίαν ἔχομεν μετ’ αὐτοῦ καὶ ἐν τῷ σκότει περιπατῶμεν, ψευδόμεθα … τὸ αἷμα ⸀Ἰησοῦ τοῦ υἱοῦ αὐτοῦ καθαρίζει ἡμᾶς ἀπὸ πάσης ἁμαρτίας",
+"gloss": "if we say that we have fellowship with him and walk in the darkness, we lie … the blood of Jesus his son cleanses us from all sin",
+"claim": "The writer states that claiming fellowship with God while walking in darkness is lying, but walking in the light as he is in the light means fellowship with one another and cleansing from all sin by the blood of Jesus his son.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "those who claim fellowship and walk in darkness",
+"ref": "1John.1.6",
+"note": "they lie and do not do the truth"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "conditional antithesis",
+"criterion": "paired ἐὰν clauses with contrasting apodoses"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"divergence": "Ἰησοῦ carries the edition's variant siglum (some witnesses add Χριστοῦ). Unverified.",
+"keyTerms": [
+{
+"lemma": "περιπατέω",
+"gloss": "walk"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "καθαρίζω",
+"gloss": "cleanse"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+}
+]
+},
+{
+"id": "1John.1.8a",
+"ref": "1John.1.8",
+"end": "1John.1.10",
+"heb": "ἐὰν εἴπωμεν ὅτι ἁμαρτίαν οὐκ ἔχομεν, ἑαυτοὺς πλανῶμεν … ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας … ψεύστην ποιοῦμεν αὐτὸν καὶ ὁ λόγος αὐτοῦ οὐκ ἔστιν ἐν ἡμῖν",
+"gloss": "if we say that we have no sin, we deceive ourselves … if we confess our sins, he is faithful and righteous so that he forgives us the sins … we make him a liar and his word is not in us",
+"claim": "The writer states that claiming to have no sin is self-deception, that if 'we' confess sins he is faithful and righteous to forgive and cleanse from all unrighteousness, and that claiming not to have sinned makes him a liar and shows his word is not in 'us'.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "God",
+"ref": "1John.1.9",
+"note": "faithful and righteous (πιστός … καὶ δίκαιος)"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "conditional series",
+"criterion": "three ἐὰν clauses alternating denial and confession"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας καὶ καθαρίσῃ ἡμᾶς",
+"gloss": "so that he forgives us the sins and cleanses us",
+"class": "epexegetical",
+"who": "God (he who is faithful and righteous)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+},
+{
+"lemma": "ψεύστης",
+"gloss": "liar"
+}
+]
+},
+{
+"id": "1John.2.1a",
+"ref": "1John.2.1",
+"end": "1John.2.2",
+"heb": "Τεκνία μου, ταῦτα γράφω ὑμῖν ἵνα μὴ ἁμάρτητε … παράκλητον ἔχομεν πρὸς τὸν πατέρα Ἰησοῦν Χριστὸν δίκαιον … αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου",
+"gloss": "My little children, these things I write to you so that you may not sin … we have an advocate with the Father, Jesus Christ the righteous … he himself is an atoning sacrifice for our sins, and not for ours only but also for the whole world",
+"claim": "The writer says he writes so that the readers may not sin, and that if anyone sins 'we' have an advocate with the Father, Jesus Christ the righteous, who is the atoning sacrifice for 'our' sins and for those of the whole world.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "Jesus Christ",
+"ref": "1John.2.1",
+"note": "the righteous (δίκαιον); advocate with the Father"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "statement of purpose with assurance",
+"criterion": "γράφω … ἵνα μή and conditional ἐάν τις ἁμάρτῃ"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἁμάρτητε",
+"gloss": "so that you may not sin",
+"class": "negative_purpose",
+"who": "the writer"
+}
+],
+"keyTerms": [
+{
+"lemma": "παράκλητος",
+"gloss": "advocate"
+},
+{
+"lemma": "ἱλασμός",
+"gloss": "atoning sacrifice"
+},
+{
+"lemma": "δίκαιος",
+"gloss": "righteous"
+}
+]
+},
+{
+"id": "1John.2.3a",
+"ref": "1John.2.3",
+"end": "1John.2.6",
+"heb": "ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν, ἐὰν τὰς ἐντολὰς αὐτοῦ τηρῶμεν … ὁ λέγων ⸀ὅτι Ἔγνωκα αὐτὸν καὶ τὰς ἐντολὰς αὐτοῦ μὴ τηρῶν ψεύστης ἐστίν … ὀφείλει καθὼς ἐκεῖνος περιεπάτησεν καὶ ⸀αὐτὸς περιπατεῖν",
+"gloss": "by this we know that we have known him, if we keep his commandments … the one saying 'I have known him' and not keeping his commandments is a liar … ought, just as that one walked, himself also to walk",
+"claim": "The writer states that keeping his commandments is how 'we' know that they know him; whoever claims to know him without keeping them is a liar, whoever keeps his word has God's love perfected in him, and whoever claims to abide in him ought to walk as that one walked.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "one who claims to know him but does not keep his commandments",
+"ref": "1John.2.4",
+"note": "a liar; the truth is not in him"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "test formula",
+"criterion": "ἐν τούτῳ γινώσκομεν and participial ὁ λέγων … characterizations"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+},
+{
+"lemma": "τελειόω",
+"gloss": "perfect"
+}
+]
+},
+{
+"id": "1John.2.7a",
+"ref": "1John.2.7",
+"end": "1John.2.8",
+"heb": "οὐκ ἐντολὴν καινὴν γράφω ὑμῖν, ἀλλ’ ἐντολὴν παλαιὰν ἣν εἴχετε ἀπ’ ἀρχῆς … πάλιν ἐντολὴν καινὴν γράφω ὑμῖν … ἡ σκοτία παράγεται καὶ τὸ φῶς τὸ ἀληθινὸν ἤδη φαίνει",
+"gloss": "not a new commandment do I write to you, but an old commandment which you had from the beginning … again, a new commandment I write to you … the darkness is passing away and the true light already shines",
+"claim": "The writer says he writes no new commandment but the old one they had from the beginning, the word they heard, and yet a new commandment, true in him and in them, because the darkness is passing and the true light already shines.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"the_text",
+"law",
+"reality"
+],
+"form": {
+"label": "statement about the writing (paradox)",
+"criterion": "γράφω ὑμῖν with οὐκ … ἀλλά then πάλιν antithesis"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"links": [
+{
+"ref": "John.13.34",
+"type": "callback",
+"note": "ἐντολὴν καινὴν (δίδωμι ὑμῖν)",
+"to": [
+"John.13.34a"
+]
+},
+{
+"ref": "2John.1.5",
+"type": "repetition",
+"note": "οὐχ ὡς ἐντολὴν καινὴν γράφων … ἀλλὰ ἣν εἴχομεν ἀπ’ ἀρχῆς",
+"to": [
+"2John.1.4a"
+]
+}
+],
+"ambiguity": "The content of the commandment is not stated here (cf. 2.9-11); ἐν αὐτῷ may refer to Christ or God.",
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "καινός",
+"gloss": "new"
+},
+{
+"lemma": "παλαιός",
+"gloss": "old"
+},
+{
+"lemma": "φῶς",
+"gloss": "light"
+}
+]
+},
+{
+"id": "1John.2.9a",
+"ref": "1John.2.9",
+"end": "1John.2.11",
+"heb": "ὁ λέγων ἐν τῷ φωτὶ εἶναι καὶ τὸν ἀδελφὸν αὐτοῦ μισῶν ἐν τῇ σκοτίᾳ ἐστὶν ἕως ἄρτι … ὁ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῷ φωτὶ μένει … ἡ σκοτία ἐτύφλωσεν τοὺς ὀφθαλμοὺς αὐτοῦ",
+"gloss": "the one saying he is in the light and hating his brother is in the darkness until now … the one loving his brother abides in the light … the darkness has blinded his eyes",
+"claim": "The writer states that one who claims to be in the light but hates his brother is still in darkness, one who loves his brother abides in the light without stumbling, and one who hates is in darkness, not knowing where he goes, blinded by the darkness.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "one who hates his brother",
+"ref": "1John.2.9-11",
+"note": "in darkness, blinded"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "antithetic characterization",
+"criterion": "participial subjects ὁ λέγων / ὁ ἀγαπῶν / ὁ μισῶν with contrasting predicates"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "μισέω",
+"gloss": "hate"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "ἀδελφός",
+"gloss": "brother"
+},
+{
+"lemma": "σκάνδαλον",
+"gloss": "stumbling"
+}
+]
+},
+{
+"id": "1John.2.12a",
+"ref": "1John.2.12",
+"end": "1John.2.14",
+"heb": "Γράφω ὑμῖν, τεκνία, ὅτι ἀφέωνται ὑμῖν αἱ ἁμαρτίαι διὰ τὸ ὄνομα αὐτοῦ … γράφω ὑμῖν, νεανίσκοι, ὅτι νενικήκατε τὸν πονηρόν … ἔγραψα ὑμῖν, νεανίσκοι, ὅτι ἰσχυροί ἐστε καὶ ὁ λόγος τοῦ θεοῦ ἐν ὑμῖν μένει",
+"gloss": "I write to you, little children, because your sins have been forgiven on account of his name … I write to you, young men, because you have overcome the evil one … I wrote to you, young men, because you are strong and the word of God abides in you",
+"claim": "The writer addresses children, fathers and young men in two series (γράφω, ἔγραψα), stating that their sins are forgiven for his name's sake, that they have known the one from the beginning and the Father, that they are strong, that God's word abides in them, and that they have overcome the evil one.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "the young men",
+"ref": "1John.2.14",
+"note": "strong; the word of God abides in them; have overcome the evil one"
+}
+],
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "structured address (two triads)",
+"criterion": "repeated γράφω ὑμῖν / ἔγραψα ὑμῖν + vocative + ὅτι"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"divergence": "ἔγραψα at the start of 2.14 carries the edition's variant siglum (some witnesses γράφω). Unverified.",
+"ambiguity": "ὅτι may be causal ('because') or declarative ('that'); the change from γράφω to ἔγραψα is not explained.",
+"flag": {
+"reason": "Force of ὅτι (causal or content) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἀφίημι",
+"gloss": "forgive"
+},
+{
+"lemma": "νικάω",
+"gloss": "overcome"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil one"
+}
+]
+},
+{
+"id": "1John.2.15a",
+"ref": "1John.2.15",
+"end": "1John.2.17",
+"heb": "Μὴ ἀγαπᾶτε τὸν κόσμον μηδὲ τὰ ἐν τῷ κόσμῳ … ἡ ἐπιθυμία τῆς σαρκὸς καὶ ἡ ἐπιθυμία τῶν ὀφθαλμῶν καὶ ἡ ἀλαζονεία τοῦ βίου … ὁ κόσμος παράγεται καὶ ἡ ἐπιθυμία αὐτοῦ, ὁ δὲ ποιῶν τὸ θέλημα τοῦ θεοῦ μένει εἰς τὸν αἰῶνα",
+"gloss": "Do not love the world nor the things in the world … the desire of the flesh and the desire of the eyes and the pride of life … the world passes away and its desire, but the one doing the will of God abides forever",
+"claim": "The writer commands the readers not to love the world, since love of the world excludes the Father's love, everything in the world (desire of flesh, desire of eyes, pride of life) is not from the Father, and the world passes away while the doer of God's will abides forever.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "prohibition with grounds",
+"criterion": "negative imperative Μὴ ἀγαπᾶτε with ὅτι and καί grounds"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "κόσμος",
+"gloss": "world"
+},
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "ἀλαζονεία",
+"gloss": "pride"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "1John.2.18a",
+"ref": "1John.2.18",
+"end": "1John.2.19",
+"heb": "ἐσχάτη ὥρα ἐστίν, καὶ καθὼς ἠκούσατε ⸀ὅτι ἀντίχριστος ἔρχεται, καὶ νῦν ἀντίχριστοι πολλοὶ γεγόνασιν … ἐξ ἡμῶν ἐξῆλθαν, ἀλλ’ οὐκ ἦσαν ἐξ ἡμῶν … ἀλλ’ ἵνα φανερωθῶσιν ὅτι οὐκ εἰσὶν πάντες ἐξ ἡμῶν",
+"gloss": "it is the last hour, and just as you heard that antichrist is coming, even now many antichrists have arisen … they went out from us, but they were not from us … but so that it might be made manifest that they all are not from us",
+"claim": "The writer states that it is the last hour, as shown by the many antichrists who have arisen as the readers heard antichrist was coming, and that these went out from 'us' but were not of 'us', for otherwise they would have remained; their going out was so that it might be shown that not all are of 'us'.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "those who went out",
+"ref": "1John.2.19",
+"note": "they were not 'of us'; called antichrists"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "interpretation of present events",
+"criterion": "καθὼς ἠκούσατε back-reference, contrary-to-fact conditional, elliptical ἀλλ’ ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἀλλ’ ἵνα φανερωθῶσιν ὅτι οὐκ εἰσὶν πάντες ἐξ ἡμῶν",
+"gloss": "but so that it might be made manifest that not all are from us",
+"class": "purpose",
+"who": "unstated (elliptical clause; divine or providential purpose implied but not named)"
+}
+],
+"links": [
+{
+"ref": "1John.4.3",
+"type": "repetition",
+"note": "ἀκηκόατε ὅτι ἔρχεται … καὶ νῦν … ἤδη: the antichrist heard to be coming",
+"to": [
+"1John.4.1a"
+]
+},
+{
+"ref": "2John.1.7",
+"type": "repetition",
+"note": "ὁ ἀντίχριστος",
+"to": [
+"2John.1.7a"
+]
+}
+],
+"divergence": "ὅτι in 2.18 carries the edition's variant siglum (some witnesses add ὁ before ἀντίχριστος). Unverified.",
+"ambiguity": "The source of what the readers 'heard' about antichrist is not named; the subject of the purpose in the elliptical ἵνα is unstated.",
+"flag": {
+"reason": "Elliptical ἀλλ’ ἵνα: whose purpose is not stated; reading of οὐκ … πάντες ('not all' vs 'all not') uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀντίχριστος",
+"gloss": "antichrist"
+},
+{
+"lemma": "ὥρα",
+"gloss": "hour"
+},
+{
+"lemma": "φανερόω",
+"gloss": "manifest"
+}
+]
+},
+{
+"id": "1John.2.20a",
+"ref": "1John.2.20",
+"end": "1John.2.23",
+"heb": "ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ ἁγίου ⸀καὶ οἴδατε ⸀πάντες … οὐκ ἔγραψα ὑμῖν ὅτι οὐκ οἴδατε τὴν ἀλήθειαν, ἀλλ’ ὅτι οἴδατε αὐτήν … τίς ἐστιν ὁ ψεύστης εἰ μὴ ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός … πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει",
+"gloss": "you have an anointing from the Holy One and you all know … I did not write to you because you do not know the truth, but because you know it … who is the liar except the one denying that Jesus is the Christ? … everyone denying the Son does not have the Father either",
+"claim": "The writer states that the readers have an anointing from the Holy One and all know; he wrote not because they lack the truth but because they know it; the liar and antichrist is the one who denies that Jesus is the Christ, denying Father and Son; whoever denies the Son has not the Father, and whoever confesses the Son has the Father.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "the one who denies that Jesus is the Christ",
+"ref": "1John.2.22",
+"note": "the liar; the antichrist"
+}
+],
+"subject": [
+"the_text",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "doctrinal test with statement about the writing",
+"criterion": "ἔγραψα ὑμῖν ὅτι with οὐκ … ἀλλά; rhetorical question τίς ἐστιν … εἰ μή"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"divergence": "πάντες in 2.20 carries the edition's variant siglum (some witnesses πάντα, 'you know all things'); the final clause of 2.23 is bracketed as omitted in some witnesses. Unverified.",
+"ambiguity": "'The Holy One' (τοῦ ἁγίου) is not named.",
+"flag": {
+"reason": "Variant πάντες/πάντα unverified."
+},
+"keyTerms": [
+{
+"lemma": "χρῖσμα",
+"gloss": "anointing"
+},
+{
+"lemma": "ἀρνέομαι",
+"gloss": "deny"
+},
+{
+"lemma": "χριστός",
+"gloss": "Christ"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+}
+]
+},
+{
+"id": "1John.2.24a",
+"ref": "1John.2.24",
+"end": "1John.2.25",
+"heb": "ὑμεῖς ὃ ἠκούσατε ἀπ’ ἀρχῆς, ἐν ὑμῖν μενέτω … καὶ ὑμεῖς ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε … αὕτη ἐστὶν ἡ ἐπαγγελία ἣν αὐτὸς ἐπηγγείλατο ἡμῖν, τὴν ζωὴν τὴν αἰώνιον",
+"gloss": "you, what you heard from the beginning, let it abide in you … you too will abide in the Son and in the Father … this is the promise which he himself promised us, eternal life",
+"claim": "The writer commands that what the readers heard from the beginning abide in them, promising that then they will abide in the Son and the Father, and states that the promise he made is eternal life.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "exhortation with promise",
+"criterion": "third-person imperative μενέτω and conditional ἐάν with future μενεῖτε"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"ambiguity": "αὐτός ('he himself') who promised is not named.",
+"keyTerms": [
+{
+"lemma": "μένω",
+"gloss": "abide"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+}
+]
+},
+{
+"id": "1John.2.26a",
+"ref": "1John.2.26",
+"end": "1John.2.27",
+"heb": "Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς … οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς … τὸ ⸀αὐτοῦ χρῖσμα διδάσκει ὑμᾶς περὶ πάντων, καὶ ἀληθές ἐστιν καὶ οὐκ ἔστιν ψεῦδος",
+"gloss": "these things I wrote to you concerning those deceiving you … you have no need that anyone teach you … his anointing teaches you about all things, and it is true and is not a lie",
+"claim": "The writer states that he wrote these things about those leading the readers astray, and that the anointing they received abides in them so that they have no need for anyone to teach them, since his anointing teaches them about all things and is true; they are to abide in him.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "the anointing",
+"ref": "1John.2.27",
+"note": "true and not a lie"
+},
+{
+"evaluator": "the writer",
+"of": "those leading astray",
+"ref": "1John.2.26",
+"note": "deceivers"
+}
+],
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "statement about the writing with assurance",
+"criterion": "ἔγραψα ὑμῖν περί and ὡς … καθώς clauses"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τις διδάσκῃ ὑμᾶς",
+"gloss": "that anyone teach you",
+"class": "content",
+"who": "—"
+}
+],
+"divergence": "μένετε at the end of 2.27 carries the edition's variant siglum (some witnesses μενεῖτε, 'you will abide'); αὐτοῦ also marked (some witnesses αὐτό). Unverified.",
+"ambiguity": "μένετε may be imperative or indicative.",
+"keyTerms": [
+{
+"lemma": "πλανάω",
+"gloss": "lead astray"
+},
+{
+"lemma": "χρῖσμα",
+"gloss": "anointing"
+},
+{
+"lemma": "διδάσκω",
+"gloss": "teach"
+}
+]
+},
+{
+"id": "1John.2.28a",
+"ref": "1John.2.28",
+"end": "1John.2.29",
+"heb": "μένετε ἐν αὐτῷ, ἵνα ⸀ἐὰν φανερωθῇ ⸀σχῶμεν παρρησίαν καὶ μὴ αἰσχυνθῶμεν ἀπ’ αὐτοῦ ἐν τῇ παρουσίᾳ αὐτοῦ … πᾶς ὁ ποιῶν τὴν δικαιοσύνην ἐξ αὐτοῦ γεγέννηται",
+"gloss": "abide in him, so that if he is manifested we may have confidence and not be ashamed before him at his coming … everyone doing righteousness has been born of him",
+"claim": "The writer commands the readers to abide in him so that when he appears 'we' may have confidence and not be ashamed at his coming, and states that, since he is righteous, everyone who does righteousness has been born of him.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "exhortation with purpose",
+"criterion": "imperative μένετε + ἵνα; conditional ἐὰν εἰδῆτε"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀ἐὰν φανερωθῇ ⸀σχῶμεν παρρησίαν",
+"gloss": "so that if he is manifested we may have confidence",
+"class": "purpose",
+"who": "the readers and writer (as commanded)"
+}
+],
+"ambiguity": "The referent of αὐτός shifts (Christ who 'comes', and the one of whom believers are 'born') without being named.",
+"keyTerms": [
+{
+"lemma": "παρουσία",
+"gloss": "coming"
+},
+{
+"lemma": "παρρησία",
+"gloss": "confidence"
+},
+{
+"lemma": "γεννάω",
+"gloss": "beget"
+}
+]
+},
+{
+"id": "1John.3.1a",
+"ref": "1John.3.1",
+"end": "1John.3.3",
+"heb": "ἴδετε ποταπὴν ἀγάπην δέδωκεν ἡμῖν ὁ πατὴρ ἵνα τέκνα θεοῦ κληθῶμεν, ⸂καὶ ἐσμέν … νῦν τέκνα θεοῦ ἐσμεν, καὶ οὔπω ἐφανερώθη τί ἐσόμεθα … ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα, ὅτι ὀψόμεθα αὐτὸν καθώς ἐστιν",
+"gloss": "see what sort of love the Father has given us, that we should be called children of God, and we are … now we are children of God, and it has not yet been manifested what we will be … if he is manifested we will be like him, because we will see him as he is",
+"claim": "The writer states that the Father has given such love that 'we' are called and are children of God, that the world does not know them because it did not know him, that what they will be is not yet manifest but when he appears they will be like him because they will see him as he is, and that everyone with this hope purifies himself as he is pure.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "declaration",
+"criterion": "imperative ἴδετε with ἵνα clause; οἴδαμεν ὅτι assertion of future"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τέκνα θεοῦ κληθῶμεν",
+"gloss": "that we should be called children of God",
+"class": "epexegetical",
+"who": "the Father"
+}
+],
+"divergence": "καὶ ἐσμέν is bracketed as omitted in some witnesses; ἡμᾶς in 3.1 and οἴδαμεν in 3.2 carry variant sigla. Unverified.",
+"keyTerms": [
+{
+"lemma": "τέκνον",
+"gloss": "child"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "ὅμοιος",
+"gloss": "like"
+},
+{
+"lemma": "ἁγνίζω",
+"gloss": "purify"
+}
+]
+},
+{
+"id": "1John.3.4a",
+"ref": "1John.3.4",
+"end": "1John.3.6",
+"heb": "ἡ ἁμαρτία ἐστὶν ἡ ἀνομία … ἐκεῖνος ἐφανερώθη ἵνα τὰς ⸀ἁμαρτίας ἄρῃ, καὶ ἁμαρτία ἐν αὐτῷ οὐκ ἔστιν … πᾶς ὁ ἐν αὐτῷ μένων οὐχ ἁμαρτάνει",
+"gloss": "sin is lawlessness … that one was manifested so that he might take away sins, and sin in him there is not … everyone abiding in him does not sin",
+"claim": "The writer states that sin is lawlessness, that 'that one' was manifested in order to take away sins and has no sin in him, and that whoever abides in him does not sin while whoever sins has not seen or known him.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "ἐκεῖνος (the one manifested)",
+"ref": "1John.3.5",
+"note": "sin is not in him"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "doctrinal assertion",
+"criterion": "definitional ἡ ἁμαρτία ἐστὶν ἡ ἀνομία; οἴδατε ὅτι … ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὰς ⸀ἁμαρτίας ἄρῃ",
+"gloss": "so that he might take away the sins",
+"class": "purpose",
+"who": "the one manifested (ἐκεῖνος)"
+}
+],
+"links": [
+{
+"ref": "John.1.29",
+"type": "callback",
+"note": "ὁ αἴρων τὴν ἁμαρτίαν: taking away sin(s)",
+"to": [
+"John.1.29a"
+]
+}
+],
+"divergence": "ἁμαρτίας in 3.5 carries the edition's variant siglum (some witnesses add ἡμῶν). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀνομία",
+"gloss": "lawlessness"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "αἴρω",
+"gloss": "take away"
+}
+]
+},
+{
+"id": "1John.3.7a",
+"ref": "1John.3.7",
+"end": "1John.3.8",
+"heb": "ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν, καθὼς ἐκεῖνος δίκαιός ἐστιν … ὁ ποιῶν τὴν ἁμαρτίαν ἐκ τοῦ διαβόλου ἐστίν, ὅτι ἀπ’ ἀρχῆς ὁ διάβολος ἁμαρτάνει … εἰς τοῦτο ἐφανερώθη ὁ υἱὸς τοῦ θεοῦ ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου",
+"gloss": "the one doing righteousness is righteous, just as that one is righteous … the one doing sin is from the devil, because from the beginning the devil sins … for this the Son of God was manifested, that he might undo the works of the devil",
+"claim": "The writer warns against being led astray, states that the doer of righteousness is righteous as he is, that the doer of sin is of the devil who has sinned from the beginning, and that the Son of God was manifested to destroy the works of the devil.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "the devil",
+"ref": "1John.3.8",
+"note": "sins from the beginning"
+}
+],
+"subject": [
+"god_purposes",
+"humanity",
+"reality"
+],
+"form": {
+"label": "antithetic assertion with purpose statement",
+"criterion": "participial characterizations and εἰς τοῦτο … ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου",
+"gloss": "that he might undo the works of the devil",
+"class": "epexegetical",
+"who": "the Son of God"
+}
+],
+"keyTerms": [
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+},
+{
+"lemma": "λύω",
+"gloss": "undo"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+}
+]
+},
+{
+"id": "1John.3.9a",
+"ref": "1John.3.9",
+"end": "1John.3.10",
+"heb": "πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ, ὅτι σπέρμα αὐτοῦ ἐν αὐτῷ μένει … ἐν τούτῳ φανερά ἐστιν τὰ τέκνα τοῦ θεοῦ καὶ τὰ τέκνα τοῦ διαβόλου",
+"gloss": "everyone born of God does not do sin, because his seed abides in him … by this the children of God and the children of the devil are manifest",
+"claim": "The writer states that whoever is born of God does not do sin and cannot sin because God's seed abides in him, and that the children of God and of the devil are distinguished by this: whoever does not do righteousness or love his brother is not of God.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "doctrinal assertion",
+"criterion": "πᾶς ὁ + participle with ὅτι ground; ἐν τούτῳ φανερά"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"ambiguity": "Whose seed (σπέρμα αὐτοῦ) and in whom (ἐν αὐτῷ) are left open by the pronouns.",
+"keyTerms": [
+{
+"lemma": "γεννάω",
+"gloss": "beget"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "τέκνον",
+"gloss": "child"
+}
+]
+},
+{
+"id": "1John.3.11a",
+"ref": "1John.3.11",
+"end": "1John.3.12",
+"heb": "αὕτη ἐστὶν ἡ ἀγγελία ἣν ἠκούσατε ἀπ’ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους … οὐ καθὼς Κάϊν ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ … ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια",
+"gloss": "this is the message which you heard from the beginning, that we love one another … not as Cain was from the evil one and slaughtered his brother … because his works were evil, but those of his brother righteous",
+"claim": "The writer states that the message heard from the beginning is that 'we' love one another, not like Cain, who was of the evil one and slaughtered his brother because his own works were evil and his brother's righteous.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "Cain",
+"ref": "1John.3.12",
+"note": "from the evil one; his works evil"
+},
+{
+"evaluator": "the writer",
+"of": "Cain's brother",
+"ref": "1John.3.12",
+"note": "his works righteous"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"law"
+],
+"form": {
+"label": "definition of message with negative exemplum",
+"criterion": "αὕτη ἐστὶν … ἵνα and οὐ καθώς example with rhetorical question χάριν τίνος"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀγαπῶμεν ἀλλήλους",
+"gloss": "that we love one another",
+"class": "content",
+"who": "—"
+}
+],
+"links": [
+{
+"ref": "Gen.4.8",
+"type": "callback",
+"note": "Cain (קַיִן) killed his brother (וַיַּהַרְגֵהוּ); Κάϊν … ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ",
+"to": [
+"Gen.4.8a"
+]
+},
+{
+"ref": "1John.1.5",
+"type": "formula",
+"note": "αὕτη ἐστὶν ἡ ἀγγελία ἣν ἀκηκόαμεν / ἠκούσατε",
+"to": [
+"1John.1.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀγγελία",
+"gloss": "message"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "σφάζω",
+"gloss": "slaughter"
+},
+{
+"lemma": "Κάϊν",
+"gloss": "Cain"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 1John.3.11a -> Gen.4.8: Κάϊν",
+"link_words_not_in_target: 1John.3.11a -> Gen.4.8: ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ",
+"link_words_not_in_target: 1John.3.11a -> 1John.1.5: ἠκούσατε"
+]
+},
+{
+"id": "1John.3.13a",
+"ref": "1John.3.13",
+"end": "1John.3.15",
+"heb": "μὴ θαυμάζετε, ⸀ἀδελφοί, εἰ μισεῖ ὑμᾶς ὁ κόσμος … μεταβεβήκαμεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν, ὅτι ἀγαπῶμεν τοὺς ἀδελφούς … πᾶς ὁ μισῶν τὸν ἀδελφὸν αὐτοῦ ἀνθρωποκτόνος ἐστίν",
+"gloss": "do not marvel, brothers, if the world hates you … we have passed from death into life, because we love the brothers … everyone hating his brother is a murderer",
+"claim": "The writer tells the brothers not to marvel if the world hates them, states that 'we' know they have passed from death to life because they love the brothers, and that whoever hates his brother is a murderer and has no eternal life abiding in him.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "one who hates his brother",
+"ref": "1John.3.15",
+"note": "a murderer"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "exhortation and assertion",
+"criterion": "prohibition μὴ θαυμάζετε; οἴδαμεν ὅτι; πᾶς ὁ + participle"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "μισέω",
+"gloss": "hate"
+},
+{
+"lemma": "ἀνθρωποκτόνος",
+"gloss": "murderer"
+},
+{
+"lemma": "μεταβαίνω",
+"gloss": "pass over"
+}
+]
+},
+{
+"id": "1John.3.16a",
+"ref": "1John.3.16",
+"end": "1John.3.18",
+"heb": "ἐκεῖνος ὑπὲρ ἡμῶν τὴν ψυχὴν αὐτοῦ ἔθηκεν· καὶ ἡμεῖς ὀφείλομεν ὑπὲρ τῶν ἀδελφῶν τὰς ψυχὰς ⸀θεῖναι … πῶς ἡ ἀγάπη τοῦ θεοῦ μένει ἐν αὐτῷ … μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ",
+"gloss": "that one laid down his life for us; and we ought to lay down our lives for the brothers … how does the love of God abide in him? … let us not love in word nor with the tongue but in deed and truth",
+"claim": "The writer states that love is known in that he laid down his life for 'us', so 'we' ought to lay down lives for the brothers; one who has worldly goods and shuts his compassion from a brother in need does not have God's love abiding in him; love must be in deed and truth, not word.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "exhortation from example",
+"criterion": "ἐν τούτῳ ἐγνώκαμεν; ὀφείλομεν; rhetorical question; hortatory subjunctive"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "ψυχή",
+"gloss": "life"
+},
+{
+"lemma": "τίθημι",
+"gloss": "lay down"
+},
+{
+"lemma": "ὀφείλω",
+"gloss": "ought"
+},
+{
+"lemma": "σπλάγχνον",
+"gloss": "compassion"
+}
+]
+},
+{
+"id": "1John.3.19a",
+"ref": "1John.3.19",
+"end": "1John.3.22",
+"heb": "ὅτι μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν καὶ γινώσκει πάντα … παρρησίαν ἔχομεν πρὸς τὸν θεόν … ὃ ⸀ἐὰν αἰτῶμεν λαμβάνομεν ⸀ἀπ’ αὐτοῦ, ὅτι τὰς ἐντολὰς αὐτοῦ τηροῦμεν",
+"gloss": "that God is greater than our heart and knows all things … we have confidence toward God … whatever we ask we receive from him, because we keep his commandments",
+"claim": "The writer states that by this 'we' will know they are of the truth and will reassure their heart before him, since if the heart condemns, God is greater than the heart and knows all; if it does not condemn, they have confidence toward God and receive whatever they ask because they keep his commandments and do what pleases him.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "assurance statement",
+"criterion": "conditional pair ἐὰν καταγινώσκῃ / ἐὰν μὴ καταγινώσκῃ"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"priority": {
+"kind": "ranking",
+"heb": "μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν",
+"note": "comparative: God is greater than our heart"
+},
+"divergence": "Several words in 3.19-22 carry variant sigla (καὶ ἐν τούτῳ / γινωσκόμεθα; τὴν καρδίαν / τὰς καρδίας). Unverified.",
+"ambiguity": "The double ὅτι in 3.20 is syntactically difficult: it may be ὅτι (because) … ὅτι, or ὅ τι ἐάν ('whatever').",
+"flag": {
+"reason": "Syntax of 3.19-20 (ὅτι … ὅτι) uncertain."
+},
+"keyTerms": [
+{
+"lemma": "καρδία",
+"gloss": "heart"
+},
+{
+"lemma": "καταγινώσκω",
+"gloss": "condemn"
+},
+{
+"lemma": "παρρησία",
+"gloss": "confidence"
+},
+{
+"lemma": "αἰτέω",
+"gloss": "ask"
+}
+]
+},
+{
+"id": "1John.3.23a",
+"ref": "1John.3.23",
+"end": "1John.3.24",
+"heb": "αὕτη ἐστὶν ἡ ἐντολὴ αὐτοῦ, ἵνα ⸀πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ καὶ ἀγαπῶμεν ἀλλήλους … ἐν τούτῳ γινώσκομεν ὅτι μένει ἐν ἡμῖν, ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν",
+"gloss": "this is his commandment, that we believe in the name of his son Jesus Christ and love one another … by this we know that he abides in us, from the Spirit which he gave us",
+"claim": "The writer states that God's commandment is to believe in the name of his son Jesus Christ and to love one another, that whoever keeps his commandments abides in him and he in them, and that 'we' know he abides in them from the Spirit he gave.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"law",
+"god_nature"
+],
+"form": {
+"label": "definition of commandment",
+"criterion": "αὕτη ἐστὶν ἡ ἐντολή … ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ",
+"gloss": "that we believe in the name of his son",
+"class": "content",
+"who": "God (the commanding one)"
+}
+],
+"links": [
+{
+"ref": "John.13.34",
+"type": "callback",
+"note": "ἵνα ἀγαπᾶτε ἀλλήλους … ἐντολή: commandment to love one another",
+"to": [
+"John.13.34a"
+]
+}
+],
+"divergence": "πιστεύσωμεν carries the edition's variant siglum (some witnesses πιστεύωμεν). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+},
+{
+"lemma": "πνεῦμα",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "1John.4.1a",
+"ref": "1John.4.1",
+"end": "1John.4.3",
+"heb": "μὴ παντὶ πνεύματι πιστεύετε, ἀλλὰ δοκιμάζετε τὰ πνεύματα εἰ ἐκ τοῦ θεοῦ ἐστιν … πολλοὶ ψευδοπροφῆται ἐξεληλύθασιν εἰς τὸν κόσμον … πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ θεοῦ ἐστιν … τοῦτό ἐστιν τὸ τοῦ ἀντιχρίστου, ὃ ἀκηκόατε ὅτι ἔρχεται",
+"gloss": "do not believe every spirit, but test the spirits whether they are from God … many false prophets have gone out into the world … every spirit which confesses Jesus Christ having come in flesh is from God … this is the spirit of the antichrist, which you have heard is coming",
+"claim": "The writer commands the readers to test the spirits because many false prophets have gone out, states that every spirit confessing Jesus Christ come in flesh is from God and every spirit not confessing Jesus is not, and that this is the spirit of the antichrist, which they heard was coming and is already in the world.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "spirits not confessing Jesus",
+"ref": "1John.4.3",
+"note": "not from God; of the antichrist"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "test formula with command",
+"criterion": "imperatives μὴ πιστεύετε … δοκιμάζετε; ἐν τούτῳ γινώσκετε criterion"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"links": [
+{
+"ref": "1John.2.18",
+"type": "back_reference",
+"note": "ὃ ἀκηκόατε ὅτι ἔρχεται / ἠκούσατε ὅτι ἀντίχριστος ἔρχεται",
+"to": [
+"1John.2.18a"
+]
+},
+{
+"ref": "2John.1.7",
+"type": "repetition",
+"note": "Ἰησοῦν Χριστὸν … ἐν σαρκί; ὁ ἀντίχριστος",
+"to": [
+"2John.1.7a"
+]
+}
+],
+"divergence": "In 4.3 some witnesses read λύει τὸν Ἰησοῦν ('dissolves Jesus') for μὴ ὁμολογεῖ τὸν Ἰησοῦν; others add Χριστὸν ἐν σαρκὶ ἐληλυθότα. Unverified.",
+"flag": {
+"reason": "Variant μὴ ὁμολογεῖ / λύει in 4.3 unverified."
+},
+"keyTerms": [
+{
+"lemma": "δοκιμάζω",
+"gloss": "test"
+},
+{
+"lemma": "ψευδοπροφήτης",
+"gloss": "false prophet"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "σάρξ",
+"gloss": "flesh"
+}
+]
+},
+{
+"id": "1John.4.4a",
+"ref": "1John.4.4",
+"end": "1John.4.6",
+"heb": "ὑμεῖς ἐκ τοῦ θεοῦ ἐστε, τεκνία, καὶ νενικήκατε αὐτούς, ὅτι μείζων ἐστὶν ὁ ἐν ὑμῖν ἢ ὁ ἐν τῷ κόσμῳ … ὁ γινώσκων τὸν θεὸν ἀκούει ἡμῶν … ἐκ τούτου γινώσκομεν τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης",
+"gloss": "you are from God, little children, and have overcome them, because greater is the one in you than the one in the world … the one knowing God listens to us … from this we know the spirit of truth and the spirit of error",
+"claim": "The writer states that the readers are of God and have overcome the false prophets because the one in them is greater than the one in the world; the false prophets are of the world and the world hears them; 'we' are of God and whoever knows God hears 'us', which distinguishes the spirit of truth from the spirit of error.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "the false prophets",
+"ref": "1John.4.5",
+"note": "of the world; the world listens to them"
+},
+{
+"evaluator": "the writer",
+"of": "'we' (the writer and associates)",
+"ref": "1John.4.6",
+"note": "of God; whoever knows God listens to 'us'"
+}
+],
+"subject": [
+"humanity",
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "antithetic assertion",
+"criterion": "ὑμεῖς / αὐτοί / ἡμεῖς contrast with ἐκ τοῦ θεοῦ / ἐκ τοῦ κόσμου"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"priority": {
+"kind": "ranking",
+"heb": "μείζων ἐστὶν ὁ ἐν ὑμῖν ἢ ὁ ἐν τῷ κόσμῳ",
+"note": "comparative: the one in you is greater than the one in the world"
+},
+"ambiguity": "'The one in you' and 'the one in the world' are not named.",
+"keyTerms": [
+{
+"lemma": "νικάω",
+"gloss": "overcome"
+},
+{
+"lemma": "πλάνη",
+"gloss": "error"
+},
+{
+"lemma": "ἀκούω",
+"gloss": "listen"
+}
+]
+},
+{
+"id": "1John.4.7a",
+"ref": "1John.4.7",
+"end": "1John.4.8",
+"heb": "ἀγαπῶμεν ἀλλήλους, ὅτι ἡ ἀγάπη ἐκ τοῦ θεοῦ ἐστιν … ὁ μὴ ἀγαπῶν οὐκ ἔγνω τὸν θεόν, ὅτι ὁ θεὸς ἀγάπη ἐστίν",
+"gloss": "let us love one another, because love is from God … the one not loving has not known God, because God is love",
+"claim": "The writer exhorts mutual love because love is of God and everyone who loves is born of God and knows God, while the one who does not love has not known God, because God is love.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation with theological ground",
+"criterion": "hortatory subjunctive with ὅτι grounds; nominal predication ὁ θεὸς ἀγάπη ἐστίν"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+}
+]
+},
+{
+"id": "1John.4.9a",
+"ref": "1John.4.9",
+"end": "1John.4.10",
+"heb": "τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς εἰς τὸν κόσμον ἵνα ζήσωμεν δι’ αὐτοῦ … οὐχ ὅτι ἡμεῖς ⸀ἠγαπήκαμεν τὸν θεόν, ἀλλ’ ὅτι αὐτὸς ἠγάπησεν ἡμᾶς καὶ ἀπέστειλεν τὸν υἱὸν αὐτοῦ ἱλασμὸν περὶ τῶν ἁμαρτιῶν ἡμῶν",
+"gloss": "God has sent his only son into the world so that we may live through him … not that we have loved God, but that he loved us and sent his son as atoning sacrifice for our sins",
+"claim": "The writer states that God's love was manifested in that God sent his only son into the world so that 'we' might live through him, and that love consists not in 'our' loving God but in his loving 'us' and sending his son as atoning sacrifice for 'our' sins.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "doctrinal definition",
+"criterion": "ἐν τούτῳ … ὅτι … ἵνα and οὐχ ὅτι … ἀλλ’ ὅτι"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ζήσωμεν δι’ αὐτοῦ",
+"gloss": "so that we may live through him",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "1John.2.2",
+"type": "repetition",
+"note": "ἱλασμός … περὶ τῶν ἁμαρτιῶν ἡμῶν",
+"to": [
+"1John.2.1a"
+]
+},
+{
+"ref": "John.3.16",
+"type": "callback",
+"note": "τὸν υἱὸν τὸν μονογενῆ … εἰς τὸν κόσμον … ἵνα",
+"to": [
+"John.3.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μονογενής",
+"gloss": "only"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ἱλασμός",
+"gloss": "atoning sacrifice"
+}
+]
+},
+{
+"id": "1John.4.11a",
+"ref": "1John.4.11",
+"end": "1John.4.12",
+"heb": "εἰ οὕτως ὁ θεὸς ἠγάπησεν ἡμᾶς, καὶ ἡμεῖς ὀφείλομεν ἀλλήλους ἀγαπᾶν … θεὸν οὐδεὶς πώποτε τεθέαται … ὁ θεὸς ἐν ἡμῖν μένει καὶ ἡ ἀγάπη αὐτοῦ ⸂ἐν ἡμῖν τετελειωμένη ἐστιν",
+"gloss": "if God so loved us, we also ought to love one another … God no one has ever beheld … God abides in us and his love is perfected in us",
+"claim": "The writer states that since God so loved 'us', 'we' ought to love one another; no one has ever seen God, but if they love one another God abides in them and his love is perfected in them.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation from premise",
+"criterion": "conditional εἰ οὕτως with ὀφείλομεν; ἐάν clause"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"links": [
+{
+"ref": "John.1.18",
+"type": "repetition",
+"note": "θεὸν οὐδεὶς ἑώρακεν πώποτε / θεὸν οὐδεὶς πώποτε τεθέαται",
+"to": [
+"John.1.18a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὀφείλω",
+"gloss": "ought"
+},
+{
+"lemma": "θεάομαι",
+"gloss": "behold"
+},
+{
+"lemma": "τελειόω",
+"gloss": "perfect"
+}
+]
+},
+{
+"id": "1John.4.13a",
+"ref": "1John.4.13",
+"end": "1John.4.16",
+"heb": "ἐκ τοῦ πνεύματος αὐτοῦ δέδωκεν ἡμῖν … ἡμεῖς τεθεάμεθα καὶ μαρτυροῦμεν ὅτι ὁ πατὴρ ἀπέσταλκεν τὸν υἱὸν σωτῆρα τοῦ κόσμου … ὃς ⸀ἐὰν ὁμολογήσῃ ὅτι ⸀Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ … Ὁ θεὸς ἀγάπη ἐστίν, καὶ ὁ μένων ἐν τῇ ἀγάπῃ ἐν τῷ θεῷ μένει",
+"gloss": "he has given us from his Spirit … we have beheld and testify that the Father has sent the Son as saviour of the world … whoever confesses that Jesus is the Son of God … God is love, and the one abiding in love abides in God",
+"claim": "The writer states that 'we' know they abide in God because he has given them of his Spirit, that 'we' have seen and testify that the Father sent the Son as saviour of the world, that God abides in whoever confesses Jesus as Son of God, and that God is love and whoever abides in love abides in God.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "testimony and assurance",
+"criterion": "first-person plural perfects τεθεάμεθα, ἐγνώκαμεν, πεπιστεύκαμεν with predications"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"links": [
+{
+"ref": "1John.4.8",
+"type": "repetition",
+"note": "ὁ θεὸς ἀγάπη ἐστίν",
+"to": [
+"1John.4.7a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "σωτήρ",
+"gloss": "saviour"
+},
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+}
+]
+},
+{
+"id": "1John.4.17a",
+"ref": "1John.4.17",
+"end": "1John.4.18",
+"heb": "ἐν τούτῳ τετελείωται ἡ ἀγάπη μεθ’ ἡμῶν, ἵνα παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως … καθὼς ἐκεῖνός ἐστιν καὶ ἡμεῖς ἐσμεν ἐν τῷ κόσμῳ τούτῳ … ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον, ὅτι ὁ φόβος κόλασιν ἔχει",
+"gloss": "in this love has been perfected with us, so that we may have confidence in the day of judgment … as that one is, so also are we in this world … perfect love casts out fear, because fear has punishment",
+"claim": "The writer states that love is perfected with 'us' so that they may have confidence on the day of judgment, because as he is so are they in this world, and that there is no fear in love: perfect love casts out fear, since fear involves punishment, and the one who fears is not perfected in love.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "doctrinal assertion",
+"criterion": "ἐν τούτῳ … ἵνα … ὅτι; antithesis φόβος / ἀγάπη"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως",
+"gloss": "so that we may have confidence in the day of judgment",
+"class": "purpose",
+"who": "unstated (the perfecting of love; God implied)"
+}
+],
+"ambiguity": "Whether ἐν τούτῳ points back or forward, and the referent of ἐκεῖνος, are left open.",
+"flag": {
+"reason": "ἵνα may be epexegetical of ἐν τούτῳ rather than purpose; classification uncertain."
+},
+"keyTerms": [
+{
+"lemma": "τελειόω",
+"gloss": "perfect"
+},
+{
+"lemma": "παρρησία",
+"gloss": "confidence"
+},
+{
+"lemma": "φόβος",
+"gloss": "fear"
+},
+{
+"lemma": "κόλασις",
+"gloss": "punishment"
+}
+]
+},
+{
+"id": "1John.4.19a",
+"ref": "1John.4.19",
+"end": "1John.4.21",
+"heb": "ἡμεῖς ⸀ἀγαπῶμεν, ὅτι αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς … ἐάν τις εἴπῃ ὅτι Ἀγαπῶ τὸν θεόν, καὶ τὸν ἀδελφὸν αὐτοῦ μισῇ, ψεύστης ἐστίν … ταύτην τὴν ἐντολὴν ἔχομεν ἀπ’ αὐτοῦ, ἵνα ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τὸν ἀδελφὸν αὐτοῦ",
+"gloss": "we love, because he first loved us … if anyone says 'I love God' and hates his brother, he is a liar … this commandment we have from him, that the one loving God love also his brother",
+"claim": "The writer states that 'we' love because he first loved them, that whoever says he loves God while hating his brother is a liar, since one who does not love a brother he has seen cannot love God whom he has not seen, and that the commandment from him is that the lover of God also love his brother.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "one who says he loves God and hates his brother",
+"ref": "1John.4.20",
+"note": "a liar"
+}
+],
+"subject": [
+"humanity",
+"law",
+"god_nature"
+],
+"form": {
+"label": "assertion with test and commandment",
+"criterion": "ὅτι ground; conditional ἐάν τις εἴπῃ with direct speech; ταύτην τὴν ἐντολὴν … ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τὸν ἀδελφὸν αὐτοῦ",
+"gloss": "that the one loving God love also his brother",
+"class": "content",
+"who": "—"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς",
+"note": "'he first loved us': his love precedes ours"
+},
+"divergence": "ἀγαπῶμεν (4.19) and οὐ δύναται (4.20) carry variant sigla (some witnesses add τὸν θεόν; πῶς δύναται). Unverified.",
+"keyTerms": [
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "ψεύστης",
+"gloss": "liar"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+}
+]
+},
+{
+"id": "1John.5.1a",
+"ref": "1John.5.1",
+"end": "1John.5.3",
+"heb": "Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ἐκ τοῦ θεοῦ γεγέννηται … αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν, καὶ αἱ ἐντολαὶ αὐτοῦ βαρεῖαι οὐκ εἰσίν",
+"gloss": "everyone believing that Jesus is the Christ has been born of God … for this is the love of God, that we keep his commandments, and his commandments are not heavy",
+"claim": "The writer states that whoever believes that Jesus is the Christ is born of God, that whoever loves the begetter loves the begotten, that 'we' know they love God's children when they love God and do his commandments, and that love of God is keeping his commandments, which are not burdensome.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "doctrinal definition",
+"criterion": "πᾶς ὁ + participle; αὕτη ἐστίν … ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν",
+"gloss": "that we keep his commandments",
+"class": "epexegetical",
+"who": "—"
+}
+],
+"keyTerms": [
+{
+"lemma": "πιστεύω",
+"gloss": "believe"
+},
+{
+"lemma": "γεννάω",
+"gloss": "beget"
+},
+{
+"lemma": "ἐντολή",
+"gloss": "commandment"
+},
+{
+"lemma": "βαρύς",
+"gloss": "heavy"
+}
+]
+},
+{
+"id": "1John.5.4a",
+"ref": "1John.5.4",
+"end": "1John.5.5",
+"heb": "πᾶν τὸ γεγεννημένον ἐκ τοῦ θεοῦ νικᾷ τὸν κόσμον … αὕτη ἐστὶν ἡ νίκη ἡ νικήσασα τὸν κόσμον, ἡ πίστις ἡμῶν … τίς ⸂δέ ἐστιν⸃ ὁ νικῶν τὸν κόσμον εἰ μὴ ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ",
+"gloss": "everything born of God overcomes the world … this is the victory that has overcome the world, our faith … who is the one overcoming the world except the one believing that Jesus is the Son of God?",
+"claim": "The writer states that whatever is born of God overcomes the world, that the victory that has overcome the world is 'our' faith, and that only the one who believes Jesus is the Son of God overcomes the world.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "assertion with rhetorical question",
+"criterion": "αὕτη ἐστίν identification; τίς … εἰ μή"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "νικάω",
+"gloss": "overcome"
+},
+{
+"lemma": "νίκη",
+"gloss": "victory"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+}
+]
+},
+{
+"id": "1John.5.6a",
+"ref": "1John.5.6",
+"end": "1John.5.8",
+"heb": "Οὗτός ἐστιν ὁ ἐλθὼν δι’ ὕδατος καὶ αἵματος, Ἰησοῦς Χριστός … τὸ πνεῦμά ἐστιν τὸ μαρτυροῦν, ὅτι τὸ πνεῦμά ἐστιν ἡ ἀλήθεια … τρεῖς εἰσιν οἱ μαρτυροῦντες … τὸ πνεῦμα καὶ τὸ ὕδωρ καὶ τὸ αἷμα, καὶ οἱ τρεῖς εἰς τὸ ἕν εἰσιν",
+"gloss": "this is the one who came through water and blood, Jesus Christ … the Spirit is the one testifying, because the Spirit is the truth … three are the ones testifying … the Spirit and the water and the blood, and the three are for the one",
+"claim": "The writer states that Jesus Christ is the one who came through water and blood, not in water only but in water and blood, that the Spirit testifies because the Spirit is the truth, and that there are three witnesses, the Spirit, the water and the blood, which agree as one.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "doctrinal testimony",
+"criterion": "Οὗτός ἐστιν identification, οὐκ … μόνον ἀλλά, numbered list of witnesses"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"divergence": "Late Latin witnesses and a few late Greek manuscripts expand 5.7-8 with a reference to Father, Word and Holy Spirit in heaven (the 'Johannine comma'), absent from this edition; ἐν τῷ αἵματι in 5.6 also carries a variant siglum. Unverified.",
+"ambiguity": "What 'water' and 'blood' refer to is not stated.",
+"flag": {
+"reason": "Expanded text of 5.7-8 in some witnesses unverified; referents of water and blood not stated."
+},
+"keyTerms": [
+{
+"lemma": "ὕδωρ",
+"gloss": "water"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+},
+{
+"lemma": "ἀλήθεια",
+"gloss": "truth"
+}
+]
+},
+{
+"id": "1John.5.9a",
+"ref": "1John.5.9",
+"end": "1John.5.12",
+"heb": "ἡ μαρτυρία τοῦ θεοῦ μείζων ἐστίν … ὁ μὴ πιστεύων τῷ θεῷ ψεύστην πεποίηκεν αὐτόν … ζωὴν αἰώνιον ἔδωκεν ⸂ὁ θεὸς ἡμῖν⸃, καὶ αὕτη ἡ ζωὴ ἐν τῷ υἱῷ αὐτοῦ ἐστιν … ὁ ἔχων τὸν υἱὸν ἔχει τὴν ζωήν",
+"gloss": "the testimony of God is greater … the one not believing God has made him a liar … God gave us eternal life, and this life is in his son … the one having the Son has the life",
+"claim": "The writer states that if 'we' receive human testimony, God's testimony is greater, being his testimony about his son; whoever believes in the Son has the testimony, whoever does not believe God has made him a liar; the testimony is that God gave eternal life and this life is in his son, so that whoever has the Son has life and whoever lacks the Son lacks life.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"evaluations": [
+{
+"evaluator": "the writer",
+"of": "one who does not believe God",
+"ref": "1John.5.10",
+"note": "has made God a liar"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "argument from lesser to greater",
+"criterion": "conditional εἰ … μείζων ἐστίν and αὕτη ἐστὶν ἡ μαρτυρία definition"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"priority": {
+"kind": "ranking",
+"heb": "ἡ μαρτυρία τοῦ θεοῦ μείζων ἐστίν",
+"note": "comparative: the testimony of God is greater than the testimony of humans"
+},
+"keyTerms": [
+{
+"lemma": "μαρτυρία",
+"gloss": "testimony"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "υἱός",
+"gloss": "son"
+}
+]
+},
+{
+"id": "1John.5.13a",
+"ref": "1John.5.13",
+"end": "1John.5.13",
+"heb": "Ταῦτα ἔγραψα ⸀ὑμῖν ἵνα εἰδῆτε ὅτι ζωὴν ⸂ἔχετε αἰώνιον … τοῖς πιστεύουσιν⸃ εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ θεοῦ",
+"gloss": "these things I wrote to you so that you may know that you have eternal life … to those believing in the name of the Son of God",
+"claim": "The writer states that he wrote these things to those who believe in the name of the Son of God so that they may know that they have eternal life.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "statement of the letter's purpose",
+"criterion": "ἔγραψα ὑμῖν ἵνα"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα εἰδῆτε ὅτι ζωὴν ⸂ἔχετε αἰώνιον",
+"gloss": "so that you may know that you have eternal life",
+"class": "purpose",
+"who": "the writer"
+}
+],
+"links": [
+{
+"ref": "John.20.31",
+"type": "callback",
+"note": "ταῦτα δὲ γέγραπται ἵνα πιστεύ[σ]ητε … ζωὴν ἔχητε ἐν τῷ ὀνόματι αὐτοῦ / Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε ὅτι ζωὴν ἔχετε",
+"to": [
+"John.20.30a"
+]
+}
+],
+"divergence": "Word order and wording carry variant sigla (some witnesses add καὶ ἵνα πιστεύητε εἰς τὸ ὄνομα). Unverified.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "οἶδα",
+"gloss": "know"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+}
+]
+},
+{
+"id": "1John.5.14a",
+"ref": "1John.5.14",
+"end": "1John.5.15",
+"heb": "αὕτη ἐστὶν ἡ παρρησία ἣν ἔχομεν πρὸς αὐτόν, ὅτι ἐάν τι αἰτώμεθα κατὰ τὸ θέλημα αὐτοῦ ἀκούει ἡμῶν … οἴδαμεν ὅτι ἔχομεν τὰ αἰτήματα ἃ ᾐτήκαμεν ⸀ἀπ’ αὐτοῦ",
+"gloss": "this is the confidence which we have toward him, that if we ask anything according to his will he hears us … we know that we have the requests which we have asked from him",
+"claim": "The writer states that 'our' confidence toward him is that he hears whatever they ask according to his will, and that knowing he hears them they know they have what they asked.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "assurance statement",
+"criterion": "αὕτη ἐστίν … ὅτι definition with conditional"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"keyTerms": [
+{
+"lemma": "παρρησία",
+"gloss": "confidence"
+},
+{
+"lemma": "αἰτέω",
+"gloss": "ask"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "1John.5.16a",
+"ref": "1John.5.16",
+"end": "1John.5.17",
+"heb": "ἐάν τις ἴδῃ τὸν ἀδελφὸν αὐτοῦ ἁμαρτάνοντα ἁμαρτίαν μὴ πρὸς θάνατον, αἰτήσει, καὶ δώσει αὐτῷ ζωήν … ἔστιν ἁμαρτία πρὸς θάνατον· οὐ περὶ ἐκείνης λέγω ἵνα ἐρωτήσῃ … πᾶσα ἀδικία ἁμαρτία ἐστίν, καὶ ἔστιν ἁμαρτία οὐ πρὸς θάνατον",
+"gloss": "if anyone sees his brother sinning a sin not toward death, he shall ask, and he will give him life … there is sin toward death; not concerning that do I say that he should ask … all unrighteousness is sin, and there is sin not toward death",
+"claim": "The writer states that one who sees a brother committing a sin not leading to death should ask and life will be given him; there is sin leading to death, about which he does not say one should ask; all unrighteousness is sin, yet there is sin not leading to death.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "casuistic instruction",
+"criterion": "ἐάν τις protasis with future apodosis; distinction πρὸς θάνατον / μὴ πρὸς θάνατον"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "οὐ περὶ ἐκείνης λέγω ἵνα ἐρωτήσῃ",
+"gloss": "not concerning that do I say that he should ask",
+"class": "content",
+"who": "—"
+}
+],
+"ambiguity": "'Sin toward death' is not defined; the subject of δώσει (God or the one asking) is not named.",
+"flag": {
+"reason": "Subject of δώσει and meaning of ἁμαρτία πρὸς θάνατον uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "θάνατος",
+"gloss": "death"
+},
+{
+"lemma": "αἰτέω",
+"gloss": "ask"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "unrighteousness"
+}
+]
+},
+{
+"id": "1John.5.18a",
+"ref": "1John.5.18",
+"end": "1John.5.20",
+"heb": "πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ οὐχ ἁμαρτάνει, ἀλλ’ ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ ⸀αὐτόν … ὁ κόσμος ὅλος ἐν τῷ πονηρῷ κεῖται … ὁ υἱὸς τοῦ θεοῦ ἥκει, καὶ δέδωκεν ἡμῖν διάνοιαν ἵνα ⸀γινώσκωμεν τὸν ἀληθινόν … οὗτός ἐστιν ὁ ἀληθινὸς θεὸς καὶ ζωὴ αἰώνιος",
+"gloss": "everyone born of God does not sin, but the one born of God keeps him … the whole world lies in the evil one … the Son of God has come and has given us understanding so that we may know the true one … this one is the true God and eternal life",
+"claim": "The writer lists what 'we' know: that whoever is born of God does not sin and the one born of God keeps him so that the evil one does not touch him; that they are of God and the whole world lies in the evil one; that the Son of God has come and given understanding to know the true one, in whom they are, in his son Jesus Christ; 'this one' is the true God and eternal life.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"god_nature",
+"humanity",
+"reality"
+],
+"form": {
+"label": "concluding confession series",
+"criterion": "threefold οἴδαμεν ὅτι"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀γινώσκωμεν τὸν ἀληθινόν",
+"gloss": "so that we may know the true one",
+"class": "purpose",
+"who": "the Son of God"
+}
+],
+"divergence": "αὐτόν in 5.18 carries the edition's variant siglum (some witnesses ἑαυτόν, 'keeps himself'); γινώσκωμεν also marked. Unverified.",
+"ambiguity": "Whether οὗτος ('this one') refers to Jesus Christ or to 'the true one' (God) is left open; whether ὁ γεννηθεὶς refers to Christ or the believer depends on αὐτόν/ἑαυτόν.",
+"flag": {
+"reason": "Referent of οὗτος and of ὁ γεννηθείς, and the αὐτόν/ἑαυτόν variant, uncertain."
+},
+"keyTerms": [
+{
+"lemma": "ἀληθινός",
+"gloss": "true"
+},
+{
+"lemma": "διάνοια",
+"gloss": "understanding"
+},
+{
+"lemma": "πονηρός",
+"gloss": "evil one"
+},
+{
+"lemma": "ἥκω",
+"gloss": "have come"
+}
+]
+},
+{
+"id": "1John.5.21a",
+"ref": "1John.5.21",
+"end": "1John.5.21",
+"heb": "Τεκνία, φυλάξατε ἑαυτὰ ἀπὸ τῶν ⸀εἰδώλων",
+"gloss": "Little children, guard yourselves from the idols",
+"claim": "The writer closes by commanding the little children to guard themselves from idols.",
+"speaker": {
+"type": "apostle",
+"name": "the writer of 1 John (unnamed; speaks as 'we' who heard and saw)",
+"mediator": null
+},
+"addressee": "the recipients ('little children', 'beloved')",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "closing command",
+"criterion": "vocative with aorist imperative"
+},
+"setting": "Anonymous letter-discourse in which 'we' claim to have heard, seen and touched the word of life (1John.1.1-3), addressed to 'little children' and 'beloved' in view of those who went out from the community (1John.2.19) and of those deceiving them (1John.2.26)",
+"divergence": "εἰδώλων carries the edition's variant siglum (some witnesses add ἀμήν). Unverified.",
+"keyTerms": [
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "φυλάσσω",
+"gloss": "guard"
+}
+]
+}
+]

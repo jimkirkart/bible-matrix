@@ -1,0 +1,189 @@
+{
+ "unit": "Jer-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jer.9.19a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": "Jeremiah",
+    "mediator": null
+   },
+   "reason": "9:19-20 speak of YHWH in the third person ('דְּבַר־פִּיו') and lament in the first person plural ('בְּחַלּוֹנֵינוּ'), so the range is the prophet's voice; only 9:21 relays a divine word."
+  },
+  {
+   "op": "set",
+   "id": "Jer.9.19a",
+   "field": "ambiguity",
+   "value": "9:21 opens 'דַּבֵּר כֹּה נְאֻם־יְהוָה', relaying a divine word inside the prophet's summons; the speaker of the imperative 'דַּבֵּר' is not named.",
+   "reason": "With the speaker typed prophet, the relayed divine word in 9:21 needs disclosure."
+  },
+  {
+   "op": "renote",
+   "id": "Jer.9.6a",
+   "ref": "Jer.6.27",
+   "note": "shared root: 'וּבְחַנְתִּים' (Jer 9:6) / 'וּבָחַנְתָּ' (Jer 6:27), the testing of the people",
+   "reason": "The note cited the lemmas 'בָּחַן' and 'צָרַף', neither of which stands in that form, and 'צָרַף' is not in Jer 6:27 at all; the note now quotes the forms of the shared root."
+  },
+  {
+   "op": "set",
+   "id": "Jer.9.6a",
+   "field": "divergence",
+   "value": "9:7 ketiv שוחט vs qere שָׁחוּט.",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'Unverified' is removed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.10.1a",
+   "ref": "Isa.44.13",
+   "reason": "The link rests on the theme of idol manufacture; the quoted 'בְמַסְמְרִים' stands in Isa 41:7, not in Isa 44:13, and Jer 10:4 has 'בְּמַסְמְרוֹת'. The only shared word is the common noun for craftsman."
+  },
+  {
+   "op": "set",
+   "id": "Jer.10.6a",
+   "field": "priority",
+   "value": null,
+   "reason": "'מֵאֵין כָּמוֹךָ' (10:6, 7) states incomparability without comparative or superlative wording, and the note added 'alone', which does not stand in 10:10; the same incomparability formulas in Isaiah are not recorded as rankings."
+  },
+  {
+   "op": "set",
+   "id": "Jer.10.6a",
+   "field": "claim",
+   "value": "The speaker declares to YHWH that none is like him, great in name and might, King of the nations whom all should fear, with none like him among all the wise of the nations and their kingdoms; they are altogether brutish and foolish, the instruction of vanities is wood; silver from Tarshish and gold from Uphaz, blue and purple, are the work of craftsmen, but YHWH is the true God, the living God and everlasting King at whose wrath the earth quakes.",
+   "reason": "In 10:8 the subject of 'יִבְעֲרוּ וְיִכְסָלוּ' follows 'כָל־חַכְמֵי הַגּוֹיִם' (10:7); the former claim made the idols 'stupid' instead."
+  },
+  {
+   "op": "set",
+   "id": "Jer.10.6a",
+   "field": "flag",
+   "value": {
+    "reason": "The LXX minus at 10:6-8, 10 and the reported Qumran agreement are stated from memory and not checked against an edition."
+   },
+   "reason": "The divergence was marked unverified in its text but carried no flag."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.11.1a",
+   "ref": "Deut.4.20",
+   "type": "callback",
+   "reason": "'מִכּוּר הַבַּרְזֶל' is shared with Deut 4:20, but Jer 11:4 does not mark it as cited, so 'quotation' overstates the relation."
+  },
+  {
+   "op": "set",
+   "id": "Jer.12.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "The a fortiori questions of 12:5 ('וְאֵיךְ תְּתַחֲרֶה אֶת־הַסּוּסִים') contain no comparative or superlative wording, so they are not a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.15.1a",
+   "ref": "Exod.32.11",
+   "reason": "The link rests on the theme of intercession; Exod 32:11 shares only the name Moses with Jer 15:1 and none of its wording."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jer.15.1a",
+   "ref": "1Sam.12.23",
+   "reason": "The link rests on the theme of intercession; 1 Sam 12:23 does not name Samuel and shares no wording with Jer 15:1."
+  },
+  {
+   "op": "set",
+   "id": "Jer.15.1a",
+   "field": "divergence",
+   "value": "Masoretic ketiv לזועה, qere לְזַעֲוָה.",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.15.1a",
+   "finding": "Jer.15.2 (ENG) reads 'then thou shall tell them' for 'thou shalt'",
+   "reason": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.15.10a",
+   "ref": "Deut.32.22",
+   "type": "callback",
+   "reason": "'כִּי־אֵשׁ קָדְחָה בְאַפִּי' stands verbatim in Jer 15:14 and Deut 32:22, but Jeremiah does not mark it as cited, so 'quotation' overstates the relation."
+  },
+  {
+   "op": "set",
+   "id": "Jer.16.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'וְלֹא־יֵאָמֵר עוֹד ... כִּי אִם' (16:14-15) is a plain not-X-but-Y displacement, which the governing rule excludes from rankings; the same construction in 19:6 carries no priority."
+  },
+  {
+   "op": "set",
+   "id": "Jer.16.16a",
+   "field": "priority",
+   "value": null,
+   "reason": "'רִאשׁוֹנָה' (16:18) is a sequence word ('first'), which the governing rule excludes from rankings; the note also added 'before restoration', which the range does not say."
+  },
+  {
+   "op": "set",
+   "id": "Jer.16.16a",
+   "field": "divergence",
+   "value": "Masoretic ketiv לדוגים, qere לְדַיָּגִים.",
+   "reason": "The pair is confirmed by the OSHB WLC, so 'unverified' is removed."
+  },
+  {
+   "op": "set",
+   "id": "Jer.17.5a",
+   "field": "claim",
+   "value": "YHWH declares cursed the man who trusts in man, makes flesh his arm and turns his heart from YHWH; he will be like a shrub in the desert that does not see when good comes. Blessed is the man who trusts in YHWH; he will be like a tree planted by water that does not see when heat comes, its leaves green, not anxious in the year of drought, never ceasing to bear fruit.",
+   "reason": "The claim 'unafraid of heat' followed the ketiv 'ירא' (17:8) against the qere 'יִרְאֶה' ('see') without disclosure; it now follows the qere, which matches 'וְלֹא יִרְאֶה כִּי־יָבוֹא טוֹב' in 17:6."
+  },
+  {
+   "op": "set",
+   "id": "Jer.17.5a",
+   "field": "divergence",
+   "value": "17:8 ketiv ירא ('fear') vs qere יִרְאֶה ('see').",
+   "reason": "The pair was not recorded; it is confirmed by the OSHB WLC."
+  },
+  {
+   "op": "set",
+   "id": "Jer.20.14a",
+   "field": "claim",
+   "value": "Jeremiah curses the day of his birth and the man who announced it to his father, wishing that man to be like the cities YHWH overthrew without relenting, because he did not kill him from the womb ('לֹא־מוֹתְתַנִי מֵרָחֶם', whose subject is not named), and asks why he came out of the womb to see toil and sorrow and end his days in shame.",
+   "reason": "The third-person subject of 'לֹא־מוֹתְתַנִי' (20:17) was resolved to 'that man' without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.20.14a",
+   "field": "ambiguity",
+   "value": "The subject of 'לֹא־מוֹתְתַנִי' (20:17) is a third-person masculine singular not named in the text; it may be the man of 20:15-16 or another.",
+   "reason": "The open referent was not disclosed."
+  },
+  {
+   "op": "retype",
+   "id": "Jer.19.6a",
+   "ref": "Deut.28.53",
+   "type": "callback",
+   "reason": "'בְּמָצוֹר וּבְמָצוֹק' is shared with Deut 28:53, but Jer 19:9 does not mark it as cited and its verb forms differ, so 'quotation' overstates the relation."
+  },
+  {
+   "op": "set",
+   "id": "Jer.21.1a",
+   "field": "claim",
+   "value": "The narrator reports that Zedekiah sent Pashhur son of Malchiah and Zephaniah the priest to ask Jeremiah to inquire of YHWH, hoping for wonders against Nebuchadrezzar; Jeremiah answers that YHWH will turn back their weapons, gather them (the weapons or the Chaldeans) into the city, Himself fight against them with outstretched hand and strong arm, strike the city with pestilence, and then give Zedekiah, his servants and the survivors into Nebuchadrezzar's hand without pity.",
+   "reason": "The object of 'וְאָסַפְתִּי אוֹתָם' (21:4) may be the weapons or the Chaldeans; the claim resolved it to the Chaldeans without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "Jer.21.1a",
+   "field": "ambiguity",
+   "value": "'וְאָסַפְתִּי אוֹתָם' (21:4) does not state whether the weapons or the Chaldeans are gathered into the city.",
+   "reason": "The open referent was not disclosed."
+  },
+  {
+   "op": "nochange",
+   "id": "Jer.21.1a",
+   "finding": "metaCandidate cites the Babylonian Chronicle for 588-586, a period the extant chronicle does not cover",
+   "reason": "metaCandidate is not among the fields this correction pass may set, so no op can address it; the finding is reported for the maintainers of that field."
+  }
+ ],
+ "unitemised": []
+}

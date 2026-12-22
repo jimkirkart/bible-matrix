@@ -1,0 +1,140 @@
+{
+ "unit": "Bar-01",
+ "ops": [
+  {
+   "op": "renote",
+   "id": "Bar.1.5a",
+   "ref": "2Kgs.24.14",
+   "note": "'μετὰ τὸ ἀποικίσαι Ναβουχοδονοσὸρ … τὸν Ἰεχονίαν καὶ τοὺς ἄρχοντας … καὶ τὸν λαὸν τῆς γῆς ἀπὸ Ἰερουσαλήμ' recalls the deportation 'וְהִגְלָה אֶת־כָּל־יְרוּשָׁלִַם וְאֶת־כָּל־הַשָּׂרִים … דַּלַּת עַם־הָאָרֶץ'.",
+   "reason": "The note quoted 'ויגל', which stands in 2 Kgs 24:15; the cited verse 24:14 reads 'וְהִגְלָה' (same root). The note now quotes 24:14 as printed."
+  },
+  {
+   "op": "set",
+   "id": "Bar.1.10a",
+   "field": "ambiguity",
+   "value": "μάννα (1.10) stands in a list of offerings to be prepared for the altar; the text does not explain the word.",
+   "reason": "The former note stated from memory, without source or flag, that μάννα transliterates Hebrew minchah; that is a lexical claim outside the text."
+  },
+  {
+   "op": "set",
+   "id": "Bar.1.10a",
+   "field": "claim",
+   "value": "The exiles ask Jerusalem to buy with the silver burnt offerings, sin offerings and incense, to prepare manna and offer it on the altar of the Lord, and to pray for the life of Nebuchadnezzar and of Baltasar his son so that their days may be as the days of heaven on the earth; the Lord will then give strength and they will live and serve under their shadow and find favour.",
+   "reason": "1.10 reads 'ποιήσατε μάννα'; the claim had rendered it 'grain offering', adopting the unsourced lexical explanation."
+  },
+  {
+   "op": "renote",
+   "id": "Bar.1.19a",
+   "ref": "Dan.9.11",
+   "note": "'ἡ ἀρὰ ἣν συνέταξεν Κύριος τῷ Μωυσῆ' (1.20) recalls 'הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה'.",
+   "reason": "The note quoted 'הכתובה', which the target does not read; Dan 9:11 has 'אֲשֶׁר כְּתוּבָה'. The note now quotes the verse as printed."
+  },
+  {
+   "op": "set",
+   "id": "Bar.2.1a",
+   "field": "flag",
+   "value": {
+    "reason": "2.4 'εἰς ὀνειδισμὸν Κύριος ἐκεῖ' appears to have lost words (probably 'where the Lord scattered them'); OCR 'κόγον', 'τὺν', 'κιὶ'. The Greek line of 2.2 has also lost its opening words: it begins 'οὐκ ἐποιήθη', while Brenton's Septuagint prints before it 'καὶ ἐπὶ ἄνθρωπον Ἰσραὴλ καὶ Ἰούδα, τοῦ ἀγαγεῖν ἐφʼ ἡμᾶς κακὰ μεγάλα, ἃ', which the English ('To bring upon us great plagues') renders."
+   },
+   "reason": "The loss of the opening words of 2.2 was not flagged; the existing notes are kept."
+  },
+  {
+   "op": "set",
+   "id": "Bar.3.4a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The note imported a critical-scholarly explanation ('a misreading of a Hebrew men of Israel') that the text does not give and that is not a reading of any witness cited here."
+  },
+  {
+   "op": "set",
+   "id": "Bar.3.4a",
+   "field": "flag",
+   "value": {
+    "reason": "'the dead of Israel' (3.4) praying is unexpected, and the text gives no explanation; 3.7 'καὶ ἐπικαλεῖσθαι' syntax loose; OCR 'ΠΓαντοκράτωρ', 'δοὺ' for ἰδοὺ."
+   },
+   "reason": "The flag repeated the imported explanation ('may reflect a translation error'); it now records only what the text shows."
+  },
+  {
+   "op": "set",
+   "id": "Bar.3.14a",
+   "field": "claim",
+   "value": "The speaker urges Israel to learn where prudence, strength and understanding are, so as to know also where long life, light and peace are; asks who has found wisdom's place; and says the rulers of the nations, who played with the birds of heaven and hoarded the silver and the gold in which men trusted, vanished and went down to Hades, and others rose in their place.",
+   "reason": "3.17 says that men trusted in the gold ('τὸ χρυσίον ᾧ ἐπεποίθεισαν ἄνθρωποι'), not in the rulers."
+  },
+  {
+   "op": "set",
+   "id": "Bar.3.24a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the speaker",
+     "of": "the giants of old",
+     "ref": "Bar.3.28",
+     "note": "God did not choose them (3.27); 'ἀπώλοντο διὰ τὴν ἀβουλίαν αὐτῶν': they perished through their lack of counsel"
+    }
+   ],
+   "reason": "3.27-28 state that God did not choose the giants and that they perished through their lack of counsel, a verdict on them that was not entered in evaluations."
+  },
+  {
+   "op": "renote",
+   "id": "Bar.3.36a",
+   "ref": "Isa.46.9",
+   "note": "'οὐ λογισθήσεται ἕτερος πρὸς αὐτόν' ~ 'כִּי אָנֹכִי אֵל וְאֵין עוֹד אֱלֹהִים וְאֶפֶס כָּמוֹנִי' (incomparability).",
+   "reason": "The note quoted 'אני אל'; Isa 46:9 reads 'אָנֹכִי אֵל'. The note now quotes the verse as printed."
+  },
+  {
+   "op": "set",
+   "id": "Bar.4.1a",
+   "field": "claim",
+   "value": "The speaker identifies wisdom with the book of God's commandments and the law that endures for ever: all who hold to it will live and those who forsake it will die; Jacob is called to turn and take hold of it, not to give 'your glory' to another or what profits him to a foreign nation, and Israel is declared blessed because what pleases God is known to them.",
+   "reason": "4.3 reads 'μὴ δῷς ἑτέρῳ τὴν δόξαν σου' ('your glory'), not 'its glory'."
+  },
+  {
+   "op": "set",
+   "id": "Bar.4.5a",
+   "field": "speaker",
+   "value": {
+    "type": "prophet",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The unnamed voice that says 'λαός μου' in 4.5 is the same voice that speaks in 4.30-5.9, typed prophet in Bar.4.30a and the following entries; typing it human here made the poem inconsistent."
+  },
+  {
+   "op": "set",
+   "id": "Bar.4.30a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the speaker",
+     "of": "those who afflicted Jerusalem and rejoiced at her fall; the cities her children served; the city that received her sons",
+     "ref": "Bar.4.31",
+     "note": "'δείλαιοι … δείλαιαι … δειλαία': wretched"
+    }
+   ],
+   "reason": "4.31-32 pronounce 'δείλαιοι' ('wretched') those who afflicted Jerusalem, the cities her children served and the city that received her sons, a verdict that was not entered in evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Bar.5.1a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The asserted parallel with Psalms of Solomon 11 is not a textual divergence of Baruch's own text; it is a comparison from outside the text, made from memory, and the matrix records only what the text says."
+  },
+  {
+   "op": "settext",
+   "book": "Bar",
+   "key": "1.8",
+   "english": "At the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of the month Sivan, namely, silver vessels, which Sedecias the son of Josias king of Juda had made, [wording corrected; the digital source text reads \"king of Jada\"]",
+   "reason": "Digital slip 'Jada'; the printed KJV reads 'king of Juda', the spelling the same line uses for 'the land of Juda' (Greek βασιλεὺς Ἰούδα)."
+  },
+  {
+   "op": "settext",
+   "book": "Bar",
+   "key": "2.23",
+   "english": "I will cause to cease out of the cities of Judah, and from without Jerusalem, the voice of mirth, and the voice of joy, the voice of the bridegroom, and the voice of the bride: and the whole land shall be desolate of inhabitants. [wording corrected; the digital source text reads \"cites\"]",
+   "reason": "Digital slip 'cites'; the printed KJV wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'out of the cities of Judah' (Greek ἐκ πόλεων Ἰούδα)."
+  }
+ ],
+ "unitemised": []
+}

@@ -1,0 +1,202 @@
+{
+ "unit": "Num-04",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Num.26.28a",
+   "finding": "Num.26.34 (ENG): the JPS line ends with a stray closing quotation mark.",
+   "reason": "The English line for Num 26:34 in the current matrix text reads \"...fifty and two thousand and seven hundred.\" with no stray quotation mark, so the slip is already absent; no entry field is affected."
+  },
+  {
+   "op": "set",
+   "id": "Num.27.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "YHWH",
+     "of": "daughters of Zelophehad",
+     "ref": "Num.27.7",
+     "note": "YHWH says כן בנות צלפחד דברת: the daughters of Zelophehad speak rightly"
+    }
+   ],
+   "reason": "At Num 27:7 it is YHWH who says כֵּן בְּנוֹת צְלָפְחָד דֹּבְרֹת; the evaluator is therefore YHWH, not an unnamed 'text'."
+  },
+  {
+   "op": "set",
+   "id": "Num.32.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "sons of Gad and sons of Reuben",
+     "ref": "Num.32.14",
+     "note": "Moses calls them a brood of sinful men (תרבות אנשים חטאים) for this request; evaluation by Moses, modified once they pledge to fight (32.20-22)"
+    }
+   ],
+   "reason": "At Num 32:14 Moses calls the petitioners תַּרְבּוּת אֲנָשִׁים חַטָּאִים; the evaluator named in the note is Moses, not an unnamed 'text'."
+  },
+  {
+   "op": "set",
+   "id": "Num.36.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "heads of the clans of Gilead",
+     "ref": "Num.36.5",
+     "note": "Moses, at YHWH's word, says כן מטה בני יוסף דברים: the tribe of Joseph speaks rightly"
+    }
+   ],
+   "reason": "At Num 36:5 Moses, commanding עַל־פִּי יְהוָה, says כֵּן מַטֵּה בְנֵי־יוֹסֵף דֹּבְרִים; the speaker of the evaluation is Moses, not an unnamed 'text'."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.27.5a",
+   "ref": "Lev.24.12",
+   "reason": "Lev 24:12 (לִפְרֹשׁ לָהֶם עַל־פִּי יְהוָה) shares no wording with Num 27:5-7 (וַיַּקְרֵב מֹשֶׁה אֶת־מִשְׁפָּטָן לִפְנֵי יְהוָה), and neither passage refers to the other; the link rested on a theme only."
+  },
+  {
+   "op": "set",
+   "id": "Num.29.17a",
+   "field": "flag",
+   "value": {
+    "reason": "The divergence note (SP and LXX 'its libation' against 'their libations') rests on recollection and has not been checked against the witnesses. MT itself varies within the unit between וְנִסְכֵּיהֶם (29:19), וְנִסְכָּהּ (29:22, 25, 28, 34) and וּנְסָכֶיהָ (29:31)."
+   },
+   "reason": "The divergence is marked unverified but the entry carried no flag; a flag is required for an unchecked textual claim."
+  },
+  {
+   "op": "set",
+   "id": "Num.32.28a",
+   "field": "flag",
+   "value": {
+    "reason": "The divergence note (an LXX plus at 32:30 concerning children, wives and cattle brought into Canaan) has not been checked against an edition of the Greek text."
+   },
+   "reason": "The entry states a textual divergence marked unverified but carried no flag; a flag is required for an unchecked textual claim."
+  },
+  {
+   "op": "set",
+   "id": "Num.31.13a",
+   "field": "claim",
+   "value": "Moses, angry with the officers, asks whether they kept every female alive, states that these women, by Balaam's word, caused Israel to commit trespass against YHWH at Peor so that the plague came, and orders every male child and every woman who had known a man killed and the girls who have not known a man kept alive for themselves (הַחֲיוּ לָכֶם).",
+   "reason": "Num 31:18 reads הַחֲיוּ לָכֶם, 'keep alive for yourselves', of the girls who have not known a man; the former claim omitted both the qualification and לָכֶם."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.31.25a",
+   "ref": "1Sam.30.24",
+   "reason": "Num 31:27 uses וְחָצִיתָ (חצה, 'divide in half') and 1 Sam 30:24 uses יַחֲלֹקוּ (חלק, 'share'); the passages share no wording and neither refers to the other, so the link rested on the theme of dividing spoil."
+  },
+  {
+   "op": "renote",
+   "id": "Num.32.6a",
+   "ref": "Num.13.26",
+   "note": "מִקָּדֵשׁ בַּרְנֵעַ (Num 32:8) / קָדֵשָׁה (Num 13:26): the place name Kadesh; Moses refers back to the scouts' mission from there.",
+   "reason": "The former note described a theme only; Num 32:8 names Kadesh-barnea as the starting point of the mission Moses recalls, and Num 13:26 names Kadesh as the place of the scouts' report."
+  },
+  {
+   "op": "renote",
+   "id": "Num.32.6a",
+   "ref": "Num.14.36",
+   "note": "בְּשָׁלְחִי אֹתָם ... לִרְאוֹת אֶת־הָאָרֶץ (Num 32:8) / אֲשֶׁר־שָׁלַח מֹשֶׁה לָתוּר אֶת־הָאָרֶץ (Num 14:36): shared root שׁלח; Moses recalls the men he sent to see the land.",
+   "reason": "The former note described a theme only; the two verses share the verb root שׁלח with אֶת־הָאָרֶץ, and Num 32:8 explicitly recalls that sending."
+  },
+  {
+   "op": "retype",
+   "id": "Num.32.6a",
+   "ref": "Num.14.36",
+   "type": "back_reference",
+   "reason": "Num 32:8 refers explicitly to an earlier event (כֹּה עָשׂוּ אֲבֹתֵיכֶם בְּשָׁלְחִי אֹתָם), which is a back-reference, not a verbal callback."
+  },
+  {
+   "op": "rmlink",
+   "id": "Num.32.13a",
+   "ref": "Num.32.1",
+   "reason": "Num 32:13-15 shares no wording with Num 32:1 and does not refer to it; the note 'evaluation of the petitioners' described a theme only."
+  },
+  {
+   "op": "retarget",
+   "id": "Num.32.33a",
+   "ref": "Num.21.24",
+   "new": "Num.21.21",
+   "note": "סִיחֹן מֶלֶךְ הָאֱמֹרִי (Num 32:33) / סִיחֹן מֶלֶךְ־הָאֱמֹרִי (Num 21:21): the kingdom granted is that of the king Israel defeated in Num 21.",
+   "reason": "Num 21:24 shares no wording with Num 32:33; the title 'Sihon king of the Amorites' stands in Num 21:21, within the same target entry."
+  },
+  {
+   "op": "retarget",
+   "id": "Num.32.33a",
+   "ref": "Num.21.35",
+   "new": "Num.21.33",
+   "note": "עוֹג מֶלֶךְ הַבָּשָׁן (Num 32:33) / עוֹג מֶלֶךְ־הַבָּשָׁן (Num 21:33): the kingdom granted is that of the king Israel defeated in Num 21.",
+   "reason": "Num 21:35 shares no wording with Num 32:33; the title 'Og king of Bashan' stands in Num 21:33, within the same target entry."
+  },
+  {
+   "op": "retarget",
+   "id": "Num.32.33a",
+   "ref": "Deut.3.12",
+   "new": "Deut.3.13",
+   "note": "מַמְלֶכֶת עוֹג ... וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה (Num 32:33) / מַמְלֶכֶת עוֹג נָתַתִּי לַחֲצִי שֵׁבֶט הַמְנַשֶּׁה (Deut 3:13): the same grant of Og's kingdom to half-Manasseh.",
+   "reason": "Deut 3:12 shares only the tribal names; the shared wording מַמְלֶכֶת עוֹג and חֲצִי שֵׁבֶט stands in Deut 3:13, within the same target entry."
+  },
+  {
+   "op": "renote",
+   "id": "Num.33.16a",
+   "ref": "Deut.10.6",
+   "note": "בְּמֹסֵרוֹת ... בִּבְנֵי יַעֲקָן (Num 33:30-31) / בְּנֵי־יַעֲקָן מוֹסֵרָה (Deut 10:6): the same two stations in reverse order, the name spelled מֹסֵרוֹת / מוֹסֵרָה; Jotbathah (יָטְבָתָה) follows in Deut 10:7.",
+   "reason": "The former note quoted יטבתה as standing in Deut 10:6; it stands in Deut 10:7. The note is re-quoted with the forms as printed in Deut 10:6."
+  },
+  {
+   "op": "renote",
+   "id": "Num.34.7a",
+   "ref": "Ezek.47.15",
+   "note": "מִן־הַיָּם הַגָּדֹל (Num 34:7) / מִן־הַיָּם הַגָּדוֹל (Ezek 47:15), and צְדָדָה (Num 34:8; Ezek 47:15): the northern border runs from the Great Sea to Zedad.",
+   "reason": "The former note quoted לבוא חמת as standing in Ezek 47:15, which reads לְבוֹא צְדָדָה; לְבוֹא חֲמָת stands in Ezek 47:20 and 48:1. The note is re-quoted with wording found in Ezek 47:15."
+  },
+  {
+   "op": "set",
+   "id": "Num.35.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "הַכֹּהֵן הַגָּדֹל is a title, 'the high priest'; Num 35:25 compares him with no one, so no ranking is expressed."
+  },
+  {
+   "op": "set",
+   "id": "Num.29.39a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": null
+   },
+   "reason": "Num 29:39 (אֵלֶּה תַּעֲשׂוּ לַיהוָה בְּמוֹעֲדֵיכֶם) continues YHWH's speech that began at Num 28:1; only the execution notice at 30:1 is the narrator's, and the claim already distinguishes the two."
+  },
+  {
+   "op": "set",
+   "id": "Num.29.39a",
+   "field": "addressee",
+   "value": "sons of Israel through Moses",
+   "reason": "With the speaker corrected to YHWH, the addressee follows the divine speech of Num 28-29, which is addressed to the sons of Israel through Moses."
+  },
+  {
+   "op": "renote",
+   "id": "Num.33.50a",
+   "ref": "Deut.12.2",
+   "note": "וְאִבַּדְתֶּם ... תְּאַבֵּדוּ (Num 33:52) / אַבֵּד תְּאַבְּדוּן (Deut 12:2): shared root אבד, the command to destroy the cult sites of the nations Israel dispossesses.",
+   "reason": "The former note described a theme only; the two verses share the root אבד in the same command."
+  },
+  {
+   "op": "retype",
+   "id": "Num.33.50a",
+   "ref": "Deut.12.2",
+   "type": "repetition",
+   "reason": "The link rests on a shared root in a parallel command, not on an allusion back to an earlier passage; it is typed as a repetition."
+  },
+  {
+   "op": "renote",
+   "id": "Num.34.1a",
+   "ref": "Ezek.47.19",
+   "note": "פְּאַת־נֶגֶב (Num 34:3) / וּפְאַת נֶגֶב (Ezek 47:19): the south side; both borders pass Kadesh (לְקָדֵשׁ בַּרְנֵעַ, Num 34:4 / מְרִיבוֹת קָדֵשׁ, Ezek 47:19).",
+   "reason": "The former note ('southern border') quoted no wording; the two passages share the heading פְּאַת נֶגֶב and the place name Kadesh."
+  }
+ ],
+ "unitemised": []
+}

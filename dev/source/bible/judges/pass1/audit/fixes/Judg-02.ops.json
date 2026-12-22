@@ -1,0 +1,112 @@
+{
+ "unit": "Judg-02",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Judg.7.12a",
+   "finding": "EX0: Judg 7:13 ENG \"unto his follow\" for \"fellow\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "nochange",
+   "id": "Judg.7.22a",
+   "finding": "EX1: Judg 7:22 ENG stray \"a\" in \"sword a against his fellow\".",
+   "reason": "The slip is in the English base text of a non-deuterocanonical book, which settext does not cover; it is left for the matrix text thread."
+  },
+  {
+   "op": "renote",
+   "id": "Judg.8.1a",
+   "ref": "Judg.12.1",
+   "note": "לְבִלְתִּי קְרֹאות לָנוּ (Judg 8:1) / וְלָנוּ לֹא קָרָאתָ (Judg 12:1): shared root קרא with לָנוּ in Ephraim's complaint",
+   "reason": "The note quoted לֹא קָרָאתָ לָנוּ, which stands in neither verse in that order; the actual forms are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "Judg.7.12a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "אֵין זֹאת בִּלְתִּי אִם־חֶרֶב גִּדְעוֹן",
+     "gloss": "this is nothing except the sword of Gideon",
+     "class": "exceptive",
+     "who": "the Midianite interpreter"
+    }
+   ],
+   "reason": "בִּלְתִּי אִם has no lamed, so the marker is \"other\" rather than \"lebilti\"; the class \"exceptive\" stands."
+  },
+  {
+   "op": "set",
+   "id": "Judg.8.24a",
+   "field": "claim",
+   "value": "Gideon asks each man for a gold ring from his spoil, the enemy being Ishmaelites who wore gold rings; they answer that they will surely give and throw the rings on a spread garment, and the narrator states the weight was 1,700 gold apart from crescents, pendants, the kings' purple garments and the camels' collars.",
+   "reason": "נָתוֹן נִתֵּן is an emphatic \"we will surely give\" and states no gladness; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "Judg.8.28a",
+   "field": "form",
+   "value": {
+    "label": "narrative summary",
+    "criterion": "framework elements of subjugation (וַיִּכָּנַע מִדְיָן) and rest (וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה)"
+   },
+   "reason": "Judg 8:28 contains only the subjugation and rest elements of the framework, not the whole chain."
+  },
+  {
+   "op": "rmlink",
+   "id": "Judg.9.6a",
+   "ref": "Josh.24.26",
+   "reason": "אֵלוֹן מֻצָּב and הָאַלָּה are different words and the text draws no connection between the two scenes; the link rests on theme only."
+  },
+  {
+   "op": "retype",
+   "id": "Judg.9.46a",
+   "ref": "Judg.9.20",
+   "type": "callback",
+   "reason": "The burning of the Tower of Shechem shares words with Jotham's curse, but 9:46-49 does not cite it; the explicit connection is drawn only at 9:57."
+  },
+  {
+   "op": "renote",
+   "id": "Judg.9.46a",
+   "ref": "Judg.9.20",
+   "note": "כָּל־בַּעֲלֵי מִגְדַּל־שְׁכֶם ... וַיַּצִּיתוּ ... בָּאֵשׁ (Judg 9:46-49) / תֵּצֵא אֵשׁ מֵאֲבִימֶלֶךְ וְתֹאכַל אֶת־בַּעֲלֵי שְׁכֶם (Judg 9:20): shared אֵשׁ and בַּעֲלֵי ... שְׁכֶם; the narrator names the curse at 9:57 (קִלֲלַת יוֹתָם)",
+   "reason": "The note now quotes the shared wording and states where the text itself makes the connection."
+  },
+  {
+   "op": "set",
+   "id": "Judg.9.19a",
+   "field": "claim",
+   "value": "Jotham declares that if they acted in good faith they may rejoice in Abimelech, but if not, let fire come out from Abimelech and devour Shechem and Beth-millo, and from them to devour Abimelech.",
+   "reason": "תֵּצֵא אֵשׁ is a jussive wish in Jotham's curse, not a prediction."
+  },
+  {
+   "op": "set",
+   "id": "Judg.12.8a",
+   "field": "claim",
+   "value": "The narrator states that Ibzan of Bethlehem judged Israel seven years after Jephthah, had thirty sons and thirty daughters, sent the daughters outside and brought in thirty daughters from outside for his sons, and died and was buried in Bethlehem.",
+   "reason": "שִׁלַּח הַחוּצָה says \"sent outside\"; marriage is implied by the parallel with bringing daughters for his sons but is not stated."
+  },
+  {
+   "op": "set",
+   "id": "Judg.12.11a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The spelling difference אֵילוֹן / אֵלוֹן is internal to the Masoretic Text and is not a textual divergence."
+  },
+  {
+   "op": "set",
+   "id": "Judg.12.11a",
+   "field": "ambiguity",
+   "value": "The name is spelled אֵילוֹן in 12.11 and אֵלוֹן in 12.12, and the burial place אַיָּלוֹן shares its consonants.",
+   "reason": "The spelling note is kept as an observation on the text rather than as a divergence."
+  },
+  {
+   "op": "set",
+   "id": "Judg.10.1a",
+   "field": "claim",
+   "value": "The narrator states that after Abimelech, Tola son of Puah son of Dodo, a man of Issachar living at Shamir in the hill country of Ephraim, arose to save Israel, judged twenty-three years, died and was buried at Shamir.",
+   "reason": "The claim omitted בֶּן־דּוֹדוֹ from Tola's lineage."
+  }
+ ],
+ "unitemised": []
+}

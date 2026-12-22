@@ -1,0 +1,6746 @@
+{
+"batch": "k02",
+"complete": true,
+"new_kinds": [
+{
+"kind": "request",
+"definition": "Request or entreaty: a speaker asks a human hearer, over whom he holds no authority to command, to do or grant something (plea, petition, diplomatic request, invitation, proposal); distinct from command (authoritative) and from prayer (addressed to God).",
+"markers": "imperative, jussive or cohortative softened by נָא or אַל־נָא; \"let us pass\", \"let me pass\" (נַעְבְּרָה־נָּא, אֶעְבְּרָה); \"do not hold back\" (אַל־נָא תִמָּנַע); appeal formulas such as \"if I have found favour\""
+}
+],
+"claims": {
+"Lev.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקְרָא ... וַיְדַבֵּר wayyiqtol",
+"basis": "narrative report of YHWH speaking"
+},
+"Lev.1.2a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יַקְרִיב ... תַּקְרִיבוּ casuistic law",
+"basis": "casuistic law on the source of offerings"
+},
+"Lev.1.3a": {
+"kind": "command",
+"also": [],
+"marker": "אִם ... וְסָמַךְ weqatal of prescription",
+"basis": "casuistic ritual prescription"
+},
+"Lev.1.10a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... יַקְרִיבֶנּוּ וְשָׁחַט prescriptive yiqtol/weqatal",
+"basis": "casuistic ritual prescription"
+},
+"Lev.1.14a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... וּמָלַק weqatal of prescription",
+"basis": "casuistic ritual prescription"
+},
+"Lev.2.1a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־תַקְרִיב ... יִהְיֶה casuistic law",
+"basis": "casuistic ritual prescription"
+},
+"Lev.2.4a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי תַקְרִב casuistic law",
+"basis": "casuistic ritual prescription"
+},
+"Lev.2.11a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תֵעָשֶׂה ... לֹא־תַקְטִירוּ",
+"basis": "apodictic prohibition of leaven and honey"
+},
+"Lev.2.13a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תַּקְרִיב מֶלַח; וְלֹא תַשְׁבִּית",
+"basis": "positive requirement of salt with negative form attached"
+},
+"Lev.2.14a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם־תַּקְרִיב casuistic law",
+"basis": "casuistic ritual prescription"
+},
+"Lev.3.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם־זֶבַח שְׁלָמִים casuistic law",
+"basis": "casuistic ritual prescription"
+},
+"Lev.3.6a": {
+"kind": "command",
+"also": [],
+"marker": "יְסִירֶנָּה ... וְהִקְטִירוֹ prescriptive yiqtol/weqatal",
+"basis": "ritual prescription"
+},
+"Lev.3.12a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהִקְטִירָם weqatal; כָּל־חֵלֶב לַיהוָה nominal clause",
+"basis": "prescription with declaration that all fat is YHWH's"
+},
+"Lev.3.17a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תֹאכֵלוּ; חֻקַּת עוֹלָם",
+"basis": "perpetual prohibition of fat and blood"
+},
+"Lev.4.1a": {
+"kind": "command",
+"also": [],
+"marker": "נֶפֶשׁ כִּי־תֶחֱטָא casuistic protasis",
+"basis": "casuistic law opening the inadvertent-sin cases"
+},
+"Lev.4.3a": {
+"kind": "command",
+"also": [],
+"marker": "אִם ... וְהִקְרִיב casuistic law",
+"basis": "casuistic ritual prescription"
+},
+"Lev.4.13a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְאִם ... וְכִפֶּר ... וְנִסְלַח",
+"basis": "casuistic prescription; forgiveness assured"
+},
+"Lev.4.22a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "אֲשֶׁר נָשִׂיא יֶחֱטָא ... וְהֵבִיא",
+"basis": "casuistic prescription; forgiveness assured"
+},
+"Lev.4.27a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְאִם ... וְהֵבִיא",
+"basis": "casuistic prescription; forgiveness assured"
+},
+"Lev.4.32a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... יְבִיאֶנָּה",
+"basis": "casuistic ritual prescription"
+},
+"Lev.5.1a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "כִּי־תֶחֱטָא ... וְנָשָׂא עֲוֺנוֹ casuistic law",
+"basis": "casuistic law defining guilt"
+},
+"Lev.5.5a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִתְוַדָּה weqatal of prescription",
+"basis": "prescribed confession and offering"
+},
+"Lev.5.7a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... וְהֵבִיא",
+"basis": "casuistic ritual prescription"
+},
+"Lev.5.11a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... לֹא־יָשִׂים ... כִּי חַטָּאת הִיא",
+"basis": "casuistic ritual prescription"
+},
+"Lev.5.14a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־תִמְעֹל ... casuistic law",
+"basis": "casuistic prescription for trespass"
+},
+"Lev.5.17a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וְאָשֵׁם ... אָשֹׁם אָשַׁם לַיהוָה",
+"basis": "casuistic prescription with declaration of guilt"
+},
+"Lev.5.20a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "כִּי תֶחֱטָא ... וְשִׁלַּם casuistic law",
+"basis": "restitution law; deceit declared trespass against YHWH"
+},
+"Lev.6.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "צַו (6:2); לֹא תִכְבֶה",
+"basis": "instruction of the burnt offering"
+},
+"Lev.6.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "prescriptive yiqtol; נָתַתִּי",
+"basis": "grain-offering instruction with first-person declaration of gift"
+},
+"Lev.6.12a": {
+"kind": "command",
+"also": [],
+"marker": "prescriptive yiqtol (תֵּעָשֶׂה)",
+"basis": "ritual prescription for priestly grain offering"
+},
+"Lev.6.17a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "זֹאת תּוֹרַת; לֹא תֵאָכֵל",
+"basis": "instruction of the purification offering"
+},
+"Lev.7.1a": {
+"kind": "command",
+"also": [],
+"marker": "זֹאת תּוֹרַת; prescriptive yiqtol",
+"basis": "instruction of the guilt offering"
+},
+"Lev.7.8a": {
+"kind": "command",
+"also": [],
+"marker": "לוֹ יִהְיֶה prescriptive",
+"basis": "assignment of priestly portions"
+},
+"Lev.7.11a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יַקְרִיבֶנּוּ; לֹא־יַנִּיחַ",
+"basis": "instruction of the peace offering"
+},
+"Lev.7.16a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "הֵאָכֹל יֵאָכֵל; עֲוֺנָהּ תִּשָּׂא",
+"basis": "eating limits with consequence"
+},
+"Lev.7.19a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְנִכְרְתָה",
+"basis": "purity rule with karet penalty"
+},
+"Lev.7.22a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תֹאכֵלוּ; וְנִכְרְתָה",
+"basis": "prohibition of fat with karet"
+},
+"Lev.7.26a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תֹאכְלוּ",
+"basis": "prohibition of blood with karet"
+},
+"Lev.7.28a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "תְּבִיאֶינָה (7:30); לָקַחְתִּי ... וָאֶתֵּן",
+"basis": "prescription grounded in first-person declaration of gift"
+},
+"Lev.7.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת nominal clause",
+"basis": "subscription stating priestly portions"
+},
+"Lev.7.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת הַתּוֹרָה nominal clause",
+"basis": "subscription to the offering instructions"
+},
+"Lev.8.1a": {
+"kind": "command",
+"also": [],
+"marker": "קַח ... הַקְהֵל imperatives",
+"basis": "divine command to Moses"
+},
+"Lev.8.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ ... כַּאֲשֶׁר צִוָּה",
+"basis": "report of compliance"
+},
+"Lev.8.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֶה הַדָּבָר nominal clause",
+"basis": "Moses declares what YHWH commanded"
+},
+"Lev.8.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "report of investiture"
+},
+"Lev.8.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּמְשַׁח wayyiqtol",
+"basis": "report of anointing"
+},
+"Lev.8.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "report of purification offering"
+},
+"Lev.8.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּקְטֵר wayyiqtol",
+"basis": "report of burnt offering"
+},
+"Lev.8.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "wayyiqtol chain",
+"basis": "report of ordination rite"
+},
+"Lev.8.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּז ... וַיְקַדֵּשׁ",
+"basis": "report of consecration"
+},
+"Lev.8.31a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "imperatives בַּשְּׁלוּ; וְלֹא תָמוּתוּ",
+"basis": "Moses' instructions with mortal sanction"
+},
+"Lev.8.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ",
+"basis": "report of compliance"
+},
+"Lev.9.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "קַח imperative; הַיּוֹם יְהוָה נִרְאָה",
+"basis": "Moses' commands grounded in announced appearing"
+},
+"Lev.9.5a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "תַּעֲשׂוּ; וְיֵרָא ... כְּבוֹד יְהוָה",
+"basis": "Moses' instruction with announced appearing of the glory"
+},
+"Lev.9.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשְׁחַט wayyiqtol",
+"basis": "report of Aaron's offerings"
+},
+"Lev.9.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּקְרֵב wayyiqtol",
+"basis": "report of people's offerings"
+},
+"Lev.9.22a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "וַיְבָרְכֵם; וַיֵּרָא ... וַתֵּצֵא אֵשׁ",
+"basis": "report of blessing and theophany"
+},
+"Lev.10.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיַּקְרִבוּ ... אֲשֶׁר לֹא צִוָּה",
+"basis": "report of Nadab and Abihu's death; act judged unauthorised"
+},
+"Lev.10.3a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "הוּא אֲשֶׁר־דִּבֶּר; אֶקָּדֵשׁ ... אֶכָּבֵד",
+"basis": "Moses interprets event by YHWH's first-person declaration"
+},
+"Lev.10.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקְרָא ... וַיִּשָּׂאֻם",
+"basis": "report of removal of bodies"
+},
+"Lev.10.6a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "אַל־תִּפְרָעוּ ... לֹא־תִפְרֹמוּ; וְלֹא תָמֻתוּ",
+"basis": "Moses forbids mourning rites, lest they die"
+},
+"Lev.10.8a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "אַל־תֵּשְׁתְּ; וְלֹא תָמֻתוּ",
+"basis": "prohibition of wine for priests on duty"
+},
+"Lev.10.12a": {
+"kind": "command",
+"also": [],
+"marker": "קְחוּ ... וְאִכְלוּהָ imperatives",
+"basis": "Moses instructs eating of priestly portions"
+},
+"Lev.10.16a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "מַדּוּעַ לֹא־אֲכַלְתֶּם",
+"basis": "Moses' rebuking question"
+},
+"Lev.10.19a": {
+"kind": "question",
+"also": [],
+"marker": "הַיִּיטַב interrogative ה",
+"basis": "Aaron's rhetorical question in defence"
+},
+"Lev.10.20a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיִּשְׁמַע ... וַיִּיטַב בְּעֵינָיו",
+"basis": "report that Moses approved"
+},
+"Lev.11.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "אֹתָהּ תֹּאכֵלוּ; לֹא תֹאכֵלוּ",
+"basis": "dietary list law, permitted and forbidden"
+},
+"Lev.11.9a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "אֹתָם תֹּאכֵלוּ; שֶׁקֶץ הֵם",
+"basis": "water creatures permitted and forbidden"
+},
+"Lev.11.13a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יֵאָכְלוּ; תְּשַׁקְּצוּ",
+"basis": "forbidden birds"
+},
+"Lev.11.20a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "שֶׁקֶץ הוּא; אַךְ אֶת־זֶה תֹּאכֵלוּ",
+"basis": "forbidden swarming flyers with exceptions"
+},
+"Lev.11.24a": {
+"kind": "command",
+"also": [],
+"marker": "יִטְמָא ... יְכַבֵּס casuistic purity law",
+"basis": "purity law on carcasses"
+},
+"Lev.11.29a": {
+"kind": "command",
+"also": [],
+"marker": "וְזֶה לָכֶם הַטָּמֵא",
+"basis": "list law of unclean swarmers"
+},
+"Lev.11.32a": {
+"kind": "command",
+"also": [],
+"marker": "וְאֹתוֹ תִשְׁבֹּרוּ casuistic law",
+"basis": "purity law on vessels"
+},
+"Lev.11.39a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי יָמוּת ... יִטְמָא",
+"basis": "casuistic purity law"
+},
+"Lev.11.41a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יֵאָכֵל; אַל־תְּשַׁקְּצוּ",
+"basis": "prohibition of ground swarmers"
+},
+"Lev.11.44a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים; כִּי אֲנִי יְהוָה",
+"basis": "call to holiness grounded in divine self-identification"
+},
+"Lev.11.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת תּוֹרַת nominal clause",
+"basis": "subscription"
+},
+"Lev.12.1a": {
+"kind": "command",
+"also": [],
+"marker": "אִשָּׁה כִּי תַזְרִיעַ casuistic law",
+"basis": "childbirth purity law"
+},
+"Lev.12.6a": {
+"kind": "command",
+"also": [],
+"marker": "וְהֵבִיא ... וְכִפֶּר weqatal of prescription",
+"basis": "childbirth offering prescription"
+},
+"Lev.13.1a": {
+"kind": "command",
+"also": [],
+"marker": "אָדָם כִּי־יִהְיֶה ... וְהוּבָא casuistic law",
+"basis": "diagnostic procedure for skin disease"
+},
+"Lev.13.9a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "צָרַעַת נוֹשֶׁנֶת הִוא; טָהוֹר הוּא",
+"basis": "diagnostic law with declaratory formulas"
+},
+"Lev.13.18a": {
+"kind": "command",
+"also": [],
+"marker": "וּבָשָׂר כִּי־יִהְיֶה casuistic law",
+"basis": "diagnostic procedure"
+},
+"Lev.13.24a": {
+"kind": "command",
+"also": [],
+"marker": "אוֹ בָשָׂר כִּי־יִהְיֶה casuistic law",
+"basis": "diagnostic procedure"
+},
+"Lev.13.29a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִהְיֶה casuistic law",
+"basis": "diagnostic procedure for scalp lesions"
+},
+"Lev.13.38a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "בֹּהַק הוּא ... טָהוֹר הוּא",
+"basis": "casuistic law with declaratory formula"
+},
+"Lev.13.40a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "טָהוֹר הוּא; טָמֵא הוּא",
+"basis": "casuistic law with declaratory formulas"
+},
+"Lev.13.45a": {
+"kind": "command",
+"also": [],
+"marker": "יִהְיוּ ... יִקְרָא ... יֵשֵׁב jussive-prescriptive yiqtol",
+"basis": "regulation for the afflicted person"
+},
+"Lev.13.47a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִהְיֶה; בָּאֵשׁ תִּשָּׂרֵף",
+"basis": "diagnostic procedure for garments"
+},
+"Lev.13.53a": {
+"kind": "command",
+"also": [],
+"marker": "וְצִוָּה הַכֹּהֵן וְכִבְּסוּ",
+"basis": "procedure for garments"
+},
+"Lev.13.59a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת תּוֹרַת nominal clause",
+"basis": "subscription"
+},
+"Lev.14.1a": {
+"kind": "command",
+"also": [],
+"marker": "זֹאת תִּהְיֶה תּוֹרַת; weqatal chain",
+"basis": "cleansing ritual prescription"
+},
+"Lev.14.10a": {
+"kind": "command",
+"also": [],
+"marker": "יִקַּח prescriptive yiqtol",
+"basis": "eighth-day offering prescription"
+},
+"Lev.14.14a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָתַן הַכֹּהֵן weqatal",
+"basis": "blood and oil rite prescription"
+},
+"Lev.14.21a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם־דַּל ... וְלָקַח",
+"basis": "casuistic concession for the poor"
+},
+"Lev.14.30a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְעָשָׂה; זֹאת תּוֹרַת",
+"basis": "prescription with subscription"
+},
+"Lev.14.33a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "כִּי תָבֹאוּ; אֲנִי נֹתֵן ... וְנָתַתִּי",
+"basis": "casuistic law framed by YHWH's first-person giving of the land"
+},
+"Lev.14.35a": {
+"kind": "command",
+"also": [],
+"marker": "וּבָא ... וְהִגִּיד; וּפִנּוּ",
+"basis": "procedure for house lesions"
+},
+"Lev.14.43a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "טָמֵא הוּא; וְנָתַץ",
+"basis": "declaration and procedure for malignant house"
+},
+"Lev.14.48a": {
+"kind": "command",
+"also": [],
+"marker": "וְטִהַר הַכֹּהֵן weqatal",
+"basis": "house purification prescription"
+},
+"Lev.14.54a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת הַתּוֹרָה nominal clause",
+"basis": "subscription"
+},
+"Lev.15.1a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "אִישׁ כִּי יִהְיֶה זָב; טָמֵא הוּא",
+"basis": "casuistic purity law"
+},
+"Lev.15.4a": {
+"kind": "command",
+"also": [],
+"marker": "יִטְמָא; יִשָּׁבֵר casuistic law",
+"basis": "contagion rules"
+},
+"Lev.15.13a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יִטְהַר ... וְסָפַר",
+"basis": "cleansing prescription"
+},
+"Lev.15.16a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־תֵצֵא ... וְרָחַץ",
+"basis": "purity law on emission"
+},
+"Lev.15.19a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־תִהְיֶה זָבָה",
+"basis": "menstrual purity law"
+},
+"Lev.15.25a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יָזוּב",
+"basis": "purity law on irregular bleeding"
+},
+"Lev.15.31a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְהִזַּרְתֶּם weqatal; וְלֹא יָמֻתוּ",
+"basis": "charge to separate Israel, lest they die"
+},
+"Lev.15.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת תּוֹרַת nominal clause",
+"basis": "subscription"
+},
+"Lev.16.1a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "וְאַל־יָבֹא; וְלֹא יָמוּת",
+"basis": "prohibition of entry at any time"
+},
+"Lev.16.3a": {
+"kind": "command",
+"also": [],
+"marker": "בְּזֹאת יָבֹא; יִלְבָּשׁ",
+"basis": "Day of Atonement prescription"
+},
+"Lev.16.6a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִקְרִיב ... וְנָתַן weqatal",
+"basis": "lots and goats prescription"
+},
+"Lev.16.11a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְשָׁחַט ... וְלֹא יָמוּת",
+"basis": "incense rite with mortal sanction"
+},
+"Lev.16.15a": {
+"kind": "command",
+"also": [],
+"marker": "וְשָׁחַט ... וְכִפֶּר",
+"basis": "blood rite prescription"
+},
+"Lev.16.20a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִתְוַדָּה ... וְשִׁלַּח",
+"basis": "scapegoat rite prescription"
+},
+"Lev.16.23a": {
+"kind": "command",
+"also": [],
+"marker": "וּפָשַׁט ... יוֹצִיא",
+"basis": "concluding rites prescription"
+},
+"Lev.16.29a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תְּעַנּוּ; לְפְנֵי יְהוָה תִּטְהָרוּ",
+"basis": "annual statute with assurance of cleansing"
+},
+"Lev.16.32a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִפֶּר הַכֹּהֵן; לְחֻקַּת עוֹלָם",
+"basis": "perpetual statute of atonement"
+},
+"Lev.16.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ",
+"basis": "report of compliance"
+},
+"Lev.17.1a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "casuistic law; וְנִכְרַת",
+"basis": "slaughter law with karet"
+},
+"Lev.17.5a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "לְמַעַן אֲשֶׁר יָבִיאוּ; אֲשֶׁר הֵם זֹנִים",
+"basis": "purpose of statute; open-field sacrifice judged whoring"
+},
+"Lev.17.8a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "casuistic law; וְנִכְרַת",
+"basis": "altar law with karet"
+},
+"Lev.17.10a": {
+"kind": "prohibition",
+"also": [
+"warning",
+"assertion"
+],
+"marker": "לֹא־תֹאכַל דָּם; וְנָתַתִּי פָנַי; כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא",
+"basis": "blood prohibition with divine threat and stated rationale"
+},
+"Lev.17.13a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְשָׁפַךְ ... וְכִסָּהוּ; לֹא תֹאכֵלוּ",
+"basis": "hunting blood law"
+},
+"Lev.17.15a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְכִבֶּס ... וְרָחַץ; וְנָשָׂא עֲוֺנוֹ",
+"basis": "carcass purity law with sanction"
+},
+"Lev.18.1a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא תַעֲשׂוּ; וּשְׁמַרְתֶּם; וָחַי בָּהֶם",
+"basis": "forbids Egyptian and Canaanite ways; life promised for keeping statutes"
+},
+"Lev.18.6a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִקְרְבוּ",
+"basis": "incest prohibition"
+},
+"Lev.18.7a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תְגַלֵּה series",
+"basis": "list of forbidden unions"
+},
+"Lev.18.19a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִקְרַב; לֹא־תִתֵּן",
+"basis": "sexual prohibitions"
+},
+"Lev.18.21a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תִתֵּן; וְלֹא תְחַלֵּל",
+"basis": "Molek prohibition"
+},
+"Lev.18.22a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא תִשְׁכַּב; תּוֹעֵבָה הִוא; תֶּבֶל הוּא",
+"basis": "sexual prohibitions with evaluative predicate"
+},
+"Lev.18.24a": {
+"kind": "prohibition",
+"also": [
+"assertion",
+"warning"
+],
+"marker": "אַל־תִּטַּמְּאוּ; וַתָּקִא הָאָרֶץ; וְלֹא־תָקִיא",
+"basis": "prohibition grounded in history of nations, with threat"
+},
+"Lev.18.29a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "וְנִכְרְתוּ; וּשְׁמַרְתֶּם",
+"basis": "karet sanction and charge"
+},
+"Lev.19.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קְדֹשִׁים תִּהְיוּ; כִּי קָדוֹשׁ אֲנִי",
+"basis": "call to holiness grounded in God's holiness"
+},
+"Lev.19.3a": {
+"kind": "command",
+"also": [],
+"marker": "תִּירָאוּ ... תִּשְׁמֹרוּ",
+"basis": "reverence and sabbath commands"
+},
+"Lev.19.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "אַל־תִּפְנוּ; לֹא תַעֲשׂוּ",
+"basis": "idol prohibition"
+},
+"Lev.19.5a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "תִּזְבָּחֻהוּ; וְנִכְרְתָה",
+"basis": "peace-offering law with karet"
+},
+"Lev.19.9a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תְכַלֶּה ... לֹא תְלַקֵּט; תַּעֲזֹב",
+"basis": "harvest law for the poor"
+},
+"Lev.19.11a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִּגְנֹבוּ series",
+"basis": "prohibitions of theft and false oath"
+},
+"Lev.19.13a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַעֲשֹׁק series; וְיָרֵאתָ",
+"basis": "social prohibitions with command to fear God"
+},
+"Lev.19.15a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַעֲשׂוּ עָוֶל; בְּצֶדֶק תִּשְׁפֹּט",
+"basis": "justice prohibitions and command"
+},
+"Lev.19.17a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תִשְׂנָא; וְאָהַבְתָּ לְרֵעֲךָ",
+"basis": "prohibitions culminating in love command"
+},
+"Lev.19.19a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַרְבִּיעַ series; תִּשְׁמֹרוּ",
+"basis": "mixtures prohibitions"
+},
+"Lev.19.20a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִישׁ כִּי־יִשְׁכַּב casuistic law",
+"basis": "casuistic law on designated slave-woman"
+},
+"Lev.19.23a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְכִי־תָבֹאוּ; לְהוֹסִיף לָכֶם תְּבוּאָתוֹ",
+"basis": "orlah law with promised yield"
+},
+"Lev.19.26a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תֹאכְלוּ ... לֹא תְנַחֲשׁוּ series",
+"basis": "prohibitions of divination and mourning marks"
+},
+"Lev.19.29a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "אַל־תְּחַלֵּל; וְלֹא־תִזְנֶה הָאָרֶץ",
+"basis": "prohibition with consequence for the land"
+},
+"Lev.19.30a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תִּשְׁמֹרוּ ... תִּירָאוּ; אַל־תִּפְנוּ",
+"basis": "sabbath and sanctuary commands, necromancy prohibition"
+},
+"Lev.19.32a": {
+"kind": "command",
+"also": [],
+"marker": "תָּקוּם וְהָדַרְתָּ",
+"basis": "command to honour the aged"
+},
+"Lev.19.33a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תוֹנוּ; וְאָהַבְתָּ לוֹ",
+"basis": "sojourner law"
+},
+"Lev.19.35a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַעֲשׂוּ עָוֶל; יִהְיֶה לָכֶם",
+"basis": "just measures"
+},
+"Lev.19.37a": {
+"kind": "command",
+"also": [],
+"marker": "וּשְׁמַרְתֶּם ... וַעֲשִׂיתֶם",
+"basis": "general charge"
+},
+"Lev.20.1a": {
+"kind": "command",
+"also": [],
+"marker": "מוֹת יוּמָת; יִרְגְּמֻהוּ",
+"basis": "capital sanction for Molek worship"
+},
+"Lev.20.3a": {
+"kind": "warning",
+"also": [],
+"marker": "וַאֲנִי אֶתֵּן אֶת־פָּנַי ... וְהִכְרַתִּי",
+"basis": "divine first-person threat"
+},
+"Lev.20.4a": {
+"kind": "warning",
+"also": [],
+"marker": "וְשַׂמְתִּי אֲנִי אֶת־פָּנַי",
+"basis": "divine threat against the complicit"
+},
+"Lev.20.6a": {
+"kind": "warning",
+"also": [],
+"marker": "וְנָתַתִּי אֶת־פָּנַי ... וְהִכְרַתִּי",
+"basis": "divine threat against necromancy"
+},
+"Lev.20.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהִתְקַדִּשְׁתֶּם; אֲנִי יְהוָה מְקַדִּשְׁכֶם",
+"basis": "call to holiness with self-identification"
+},
+"Lev.20.9a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "מוֹת יוּמָת; דָּמָיו בּוֹ",
+"basis": "capital law"
+},
+"Lev.20.10a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "מוֹת־יוּמַת; תּוֹעֵבָה ... זִמָּה",
+"basis": "capital laws for sexual offences"
+},
+"Lev.20.17a": {
+"kind": "command",
+"also": [
+"warning",
+"verdict"
+],
+"marker": "וְנִכְרְתוּ; עֲרִירִים יָמֻתוּ; חֶסֶד הוּא",
+"basis": "sanctions for forbidden unions"
+},
+"Lev.20.22a": {
+"kind": "command",
+"also": [
+"assertion",
+"promise"
+],
+"marker": "וּשְׁמַרְתֶּם; וָאָקֻץ בָּם; וַאֲנִי אֶתְּנֶנָּה לָכֶם",
+"basis": "charge grounded in history and gift of land"
+},
+"Lev.20.25a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהִבְדַּלְתֶּם; כִּי קָדוֹשׁ אֲנִי ... וָאַבְדִּל",
+"basis": "command to distinguish, grounded in election"
+},
+"Lev.20.27a": {
+"kind": "command",
+"also": [],
+"marker": "מוֹת יוּמָתוּ ... יִרְגְּמוּ",
+"basis": "capital law on mediums"
+},
+"Lev.21.1a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לְנֶפֶשׁ לֹא־יִטַּמָּא",
+"basis": "priestly mourning restriction"
+},
+"Lev.21.5a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־יִקְרְחוּ ... לֹא יְגַלֵּחוּ; קְדֹשִׁים יִהְיוּ",
+"basis": "priestly prohibitions with call to holiness"
+},
+"Lev.21.7a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא יִקָּחוּ; וְקִדַּשְׁתּוֹ",
+"basis": "priestly marriage prohibitions with command to treat priest as holy"
+},
+"Lev.21.9a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "כִּי תֵחֵל; בָּאֵשׁ תִּשָּׂרֵף",
+"basis": "capital law; act judged profanation"
+},
+"Lev.21.10a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יִפְרָע ... לֹא יִטַּמָּא ... לֹא יֵצֵא",
+"basis": "high-priestly prohibitions"
+},
+"Lev.21.13a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יִקָּח; לֹא יִקָּח",
+"basis": "high-priestly marriage law"
+},
+"Lev.21.16a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יִקְרַב; לֹא יָבֹא",
+"basis": "blemished priests barred from offering"
+},
+"Lev.21.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְדַבֵּר",
+"basis": "report of Moses' speaking"
+},
+"Lev.22.1a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְיִנָּזְרוּ; וְנִכְרְתָה",
+"basis": "priestly separation with karet"
+},
+"Lev.22.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יֹאכַל עַד אֲשֶׁר יִטְהָר",
+"basis": "unclean priest barred from holy food"
+},
+"Lev.22.8a": {
+"kind": "prohibition",
+"also": [
+"command",
+"warning"
+],
+"marker": "לֹא יֹאכַל; וְשָׁמְרוּ; וּמֵתוּ בוֹ",
+"basis": "priestly food prohibition and charge with mortal sanction"
+},
+"Lev.22.10a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־יֹאכַל קֹדֶשׁ; casuistic exceptions",
+"basis": "rules on who may eat holy food"
+},
+"Lev.22.14a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יֹאכַל ... וְיָסַף ... וְנָתַן",
+"basis": "restitution law"
+},
+"Lev.22.17a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תָּמִים זָכָר; לֹא תַקְרִיבוּ",
+"basis": "unblemished offering requirement"
+},
+"Lev.22.21a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תָּמִים יִהְיֶה; לֹא־תַקְרִיבוּ",
+"basis": "defects list for peace offerings"
+},
+"Lev.22.26a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְהָיָה ... יֵרָצֶה; לֹא תִשְׁחֲטוּ",
+"basis": "newborn animal rule"
+},
+"Lev.22.29a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תִּזְבָּחוּ; לֹא־תוֹתִירוּ",
+"basis": "thanksgiving sacrifice rule"
+},
+"Lev.22.31a": {
+"kind": "command",
+"also": [
+"prohibition",
+"promise"
+],
+"marker": "וּשְׁמַרְתֶּם; וְלֹא תְחַלְּלוּ; וְנִקְדַּשְׁתִּי",
+"basis": "general charge with God's declared self-sanctification"
+},
+"Lev.23.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כָּל־מְלָאכָה לֹא תַעֲשׂוּ; אֵלֶּה הֵם מוֹעֲדָי",
+"basis": "festival calendar heading and sabbath"
+},
+"Lev.23.4a": {
+"kind": "command",
+"also": [],
+"marker": "מַצּוֹת תֹּאכֵלוּ; תִּקְרְאוּ",
+"basis": "Passover and unleavened bread statute"
+},
+"Lev.23.9a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וַהֲבֵאתֶם; לֹא תֹאכְלוּ",
+"basis": "first-sheaf statute"
+},
+"Lev.23.15a": {
+"kind": "command",
+"also": [],
+"marker": "וּסְפַרְתֶּם ... וְהִקְרַבְתֶּם",
+"basis": "Weeks statute"
+},
+"Lev.23.22a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תְכַלֶּה; תַּעֲזֹב",
+"basis": "harvest law repeated"
+},
+"Lev.23.23a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יִהְיֶה לָכֶם; לֹא תַעֲשׂוּ",
+"basis": "teru'ah day statute"
+},
+"Lev.23.26a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "תְּעַנּוּ; וְהַאֲבַדְתִּי",
+"basis": "day of atonement statute with divine threat"
+},
+"Lev.23.33a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִקְרַבְתֶּם; יִהְיֶה לָכֶם",
+"basis": "Booths statute"
+},
+"Lev.23.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה מוֹעֲדֵי יְהוָה nominal clause",
+"basis": "summary of festivals"
+},
+"Lev.23.39a": {
+"kind": "command",
+"also": [],
+"marker": "תָּחֹגּוּ ... וּלְקַחְתֶּם ... תֵּשְׁבוּ",
+"basis": "Booths observance"
+},
+"Lev.23.43a": {
+"kind": "assertion",
+"also": [],
+"marker": "לְמַעַן יֵדְעוּ; הוֹשַׁבְתִּי",
+"basis": "purpose clause stating historical act of God"
+},
+"Lev.23.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְדַבֵּר",
+"basis": "report"
+},
+"Lev.24.1a": {
+"kind": "command",
+"also": [],
+"marker": "צַו ... וְיִקְחוּ",
+"basis": "lamp oil command"
+},
+"Lev.24.5a": {
+"kind": "command",
+"also": [],
+"marker": "וְלָקַחְתָּ וְאָפִיתָ",
+"basis": "showbread prescription"
+},
+"Lev.24.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֵּצֵא ... וַיִּקֹּב ... וַיְקַלֵּל",
+"basis": "narrative of blasphemy"
+},
+"Lev.24.13a": {
+"kind": "command",
+"also": [],
+"marker": "הוֹצֵא; מוֹת יוּמָת",
+"basis": "ruling and general law on blasphemy"
+},
+"Lev.24.17a": {
+"kind": "command",
+"also": [],
+"marker": "מוֹת יוּמָת; עַיִן תַּחַת עַיִן",
+"basis": "talion law"
+},
+"Lev.24.22a": {
+"kind": "command",
+"also": [],
+"marker": "מִשְׁפַּט אֶחָד יִהְיֶה",
+"basis": "one law for native and sojourner"
+},
+"Lev.24.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיּוֹצִיאוּ ... וַיִּרְגְּמוּ",
+"basis": "report of execution"
+},
+"Lev.25.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְשָׁבְתָה הָאָרֶץ; לֹא תִזְרָע",
+"basis": "sabbatical year law"
+},
+"Lev.25.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְסָפַרְתָּ ... וְקִדַּשְׁתֶּם",
+"basis": "jubilee law"
+},
+"Lev.25.14a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "אַל־תּוֹנוּ; תַּרְבֶּה ... תַּמְעִיט",
+"basis": "fair sale law"
+},
+"Lev.25.18a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וִישַׁבְתֶּם לָבֶטַח; וְצִוִּיתִי אֶת־בִּרְכָתִי",
+"basis": "conditional promise of security and blessing"
+},
+"Lev.25.23a": {
+"kind": "prohibition",
+"also": [
+"assertion",
+"command"
+],
+"marker": "לֹא תִמָּכֵר; כִּי־לִי הָאָרֶץ; תִּתְּנוּ",
+"basis": "perpetual sale forbidden; land declared God's"
+},
+"Lev.25.25a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יָמוּךְ ... וְגָאַל casuistic law",
+"basis": "land redemption law"
+},
+"Lev.25.29a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִישׁ כִּי־יִמְכֹּר casuistic law",
+"basis": "walled-city house law"
+},
+"Lev.25.32a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "גְּאֻלַּת עוֹלָם תִּהְיֶה; לֹא יִמָּכֵר",
+"basis": "Levitical property law"
+},
+"Lev.25.35a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְהֶחֱזַקְתָּ בּוֹ; אַל־תִּקַּח ... נֶשֶׁךְ",
+"basis": "support of the poor, interest forbidden"
+},
+"Lev.25.39a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא־תַעֲבֹד בּוֹ; כִּי־עֲבָדַי הֵם",
+"basis": "Israelite debt-slave law grounded in God's ownership"
+},
+"Lev.25.44a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "מֵהֶם תִּקְנוּ; לֹא־תִרְדֶּה",
+"basis": "permission and prohibition on slaves"
+},
+"Lev.25.47a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "גְּאֻלָּה תִּהְיֶה־לּוֹ; כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים",
+"basis": "redemption law grounded in God's ownership"
+},
+"Lev.26.1a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַעֲשׂוּ ... לֹא־תָקִימוּ; תִּשְׁמֹרוּ",
+"basis": "idol prohibition and sabbath command"
+},
+"Lev.26.3a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "אִם־בְּחֻקֹּתַי תֵּלֵכוּ ... וְנָתַתִּי",
+"basis": "conditional covenant blessings in first person"
+},
+"Lev.26.9a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "וּפָנִיתִי ... וְהָיִיתִי לָכֶם לֵאלֹהִים",
+"basis": "first-person covenant promises"
+},
+"Lev.26.14a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְאִם־לֹא תִשְׁמְעוּ ... וְהִפְקַדְתִּי",
+"basis": "conditional covenant curses"
+},
+"Lev.26.18a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְאִם ... וְיָסַפְתִּי לְיַסְּרָה",
+"basis": "escalating conditional threat"
+},
+"Lev.26.21a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְאִם ... וְהִשְׁלַחְתִּי",
+"basis": "escalating conditional threat"
+},
+"Lev.26.23a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְאִם ... וְהֵבֵאתִי חֶרֶב",
+"basis": "escalating conditional threat"
+},
+"Lev.26.27a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְיִסַּרְתִּי ... וְהִשְׁמַדְתִּי",
+"basis": "culminating conditional threat of exile"
+},
+"Lev.26.34a": {
+"kind": "prediction",
+"also": [],
+"marker": "אָז תִּרְצֶה הָאָרֶץ",
+"basis": "announcement of the land's sabbath rest during exile"
+},
+"Lev.26.36a": {
+"kind": "warning",
+"also": [],
+"marker": "וְהֵבֵאתִי מֹרֶךְ",
+"basis": "threat against survivors"
+},
+"Lev.26.40a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "וְהִתְוַדּוּ; וְזָכַרְתִּי אֶת־בְּרִיתִי",
+"basis": "announced confession and divine remembrance of covenant"
+},
+"Lev.26.43a": {
+"kind": "prediction",
+"also": [
+"verdict"
+],
+"marker": "תֵּעָזֵב ... יַעַן וּבְיַעַן בְּמִשְׁפָּטַי מָאָסוּ",
+"basis": "announcement with stated guilt"
+},
+"Lev.26.44a": {
+"kind": "promise",
+"also": [
+"assertion"
+],
+"marker": "לֹא־מְאַסְתִּים; וְזָכַרְתִּי",
+"basis": "first-person commitment not to annul the covenant"
+},
+"Lev.26.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַחֻקִּים nominal clause",
+"basis": "colophon"
+},
+"Lev.27.1a": {
+"kind": "command",
+"also": [],
+"marker": "אִישׁ כִּי יַפְלִא נֶדֶר; וְהָיָה עֶרְכְּךָ",
+"basis": "vow valuation law"
+},
+"Lev.27.9a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יִהְיֶה־קֹּדֶשׁ; לֹא יַחֲלִיפֶנּוּ",
+"basis": "vowed animal law"
+},
+"Lev.27.14a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יַקְדִּישׁ ... וְהֶעֱרִיכוֹ",
+"basis": "consecrated house law"
+},
+"Lev.27.16a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... יַקְדִּישׁ ... וְהָיָה עֶרְכְּךָ",
+"basis": "consecrated field law"
+},
+"Lev.27.22a": {
+"kind": "command",
+"also": [],
+"marker": "וְאִם ... יַקְדִּישׁ ... וְחִשַּׁב",
+"basis": "purchased field law"
+},
+"Lev.27.25a": {
+"kind": "command",
+"also": [],
+"marker": "יִהְיֶה בְּשֶׁקֶל הַקֹּדֶשׁ",
+"basis": "standard of valuation"
+},
+"Lev.27.26a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־יַקְדִּישׁ; וּפָדָה",
+"basis": "firstborn may not be consecrated"
+},
+"Lev.27.28a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא יִמָּכֵר וְלֹא יִגָּאֵל; מוֹת יוּמָת",
+"basis": "herem law"
+},
+"Lev.27.30a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "קֹדֶשׁ לַיהוָה; לֹא יְבַקֵּר ... לֹא יִגָּאֵל",
+"basis": "tithe law"
+},
+"Lev.27.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַמִּצְוֺת nominal clause",
+"basis": "colophon"
+},
+"Num.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְדַבֵּר wayyiqtol",
+"basis": "dated narrative report"
+},
+"Num.1.2a": {
+"kind": "command",
+"also": [],
+"marker": "שְׂאוּ ... תִּפְקְדוּ imperatives",
+"basis": "census command"
+},
+"Num.1.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אֲשֶׁר יַעַמְדוּ אִתְּכֶם",
+"basis": "designation of tribal assistants"
+},
+"Num.1.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקַּח ... וַיִּפְקְדֵם",
+"basis": "report of census"
+},
+"Num.1.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ ... פְּקֻדֵיהֶם",
+"basis": "census figures"
+},
+"Num.1.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ כָּל־הַפְּקֻדִים",
+"basis": "census total"
+},
+"Num.1.47a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא הָתְפָּקְדוּ",
+"basis": "report of Levites not counted"
+},
+"Num.1.48a": {
+"kind": "command",
+"also": [
+"prohibition",
+"warning"
+],
+"marker": "הַפְקֵד; לֹא תִפְקֹד; וְהַזָּר הַקָּרֵב יוּמָת",
+"basis": "Levite appointment with death sanction"
+},
+"Num.1.52a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "יַחֲנוּ; וְלֹא־יִהְיֶה קֶצֶף",
+"basis": "camp order lest wrath come"
+},
+"Num.1.54a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲשׂוּ",
+"basis": "report of compliance"
+},
+"Num.2.1a": {
+"kind": "command",
+"also": [],
+"marker": "יַחֲנוּ prescriptive yiqtol",
+"basis": "camp order"
+},
+"Num.2.3a": {
+"kind": "command",
+"also": [],
+"marker": "וְהַחֹנִים; רִאשֹׁנָה יִסָּעוּ",
+"basis": "camp assignment"
+},
+"Num.2.10a": {
+"kind": "command",
+"also": [],
+"marker": "דֶּגֶל ... תֵּימָנָה; וּשְׁנִיִּם יִסָּעוּ",
+"basis": "camp assignment"
+},
+"Num.2.17a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָסַע ... כֵּן יִסָּעוּ",
+"basis": "marching order"
+},
+"Num.2.18a": {
+"kind": "command",
+"also": [],
+"marker": "וּשְׁלִשִׁים יִסָּעוּ",
+"basis": "camp assignment"
+},
+"Num.2.25a": {
+"kind": "command",
+"also": [],
+"marker": "לָאַחֲרֹנָה יִסְעוּ",
+"basis": "camp assignment"
+},
+"Num.2.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה פְּקוּדֵי nominal clause",
+"basis": "census total"
+},
+"Num.2.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲשׂוּ",
+"basis": "report of compliance"
+},
+"Num.3.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְאֵלֶּה תּוֹלְדֹת",
+"basis": "genealogy"
+},
+"Num.3.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּמָת",
+"basis": "report of deaths of Nadab and Abihu"
+},
+"Num.3.5a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "הַקְרֵב ... וְהַעֲמַדְתָּ; וְהַזָּר הַקָּרֵב יוּמָת",
+"basis": "appointment of Levites with death sanction"
+},
+"Num.3.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "הִנֵּה לָקַחְתִּי; כִּי לִי כָּל־בְּכוֹר",
+"basis": "divine declaration of claim on Levites"
+},
+"Num.3.14a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "פְּקֹד imperative; וַיִּפְקֹד",
+"basis": "census command and compliance"
+},
+"Num.3.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ־אֵלֶּה",
+"basis": "genealogy"
+},
+"Num.3.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "פְּקֻדֵיהֶם; יַחֲנוּ",
+"basis": "census and duty record"
+},
+"Num.3.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "שֹׁמְרֵי מִשְׁמֶרֶת",
+"basis": "census and duty record"
+},
+"Num.3.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "וּפְקֻדֵיהֶם",
+"basis": "census and duty record"
+},
+"Num.3.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהַחֹנִים ... שֹׁמְרִים; וְהַזָּר הַקָּרֵב יוּמָת",
+"basis": "camp record with standing sanction"
+},
+"Num.3.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "כָּל־פְּקוּדֵי",
+"basis": "census total"
+},
+"Num.3.40a": {
+"kind": "command",
+"also": [],
+"marker": "פְּקֹד ... וְלָקַחְתָּ",
+"basis": "firstborn census command"
+},
+"Num.3.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּפְקֹד",
+"basis": "report with census figure"
+},
+"Num.3.44a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קַח; וְהָיוּ־לִי הַלְוִיִּם",
+"basis": "substitution command with claim"
+},
+"Num.3.46a": {
+"kind": "command",
+"also": [],
+"marker": "וְלָקַחְתָּ ... חֲמֵשֶׁת שְׁקָלִים",
+"basis": "redemption prescription"
+},
+"Num.3.49a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקַּח",
+"basis": "report of redemption"
+},
+"Num.4.1a": {
+"kind": "command",
+"also": [],
+"marker": "נָשֹׂא infinitive absolute as command",
+"basis": "Kohathite census command"
+},
+"Num.4.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת עֲבֹדַת nominal clause",
+"basis": "heading of Kohathite duties"
+},
+"Num.4.5a": {
+"kind": "command",
+"also": [],
+"marker": "וּבָא ... וְהוֹרִדוּ וְכִסּוּ",
+"basis": "wrapping procedure"
+},
+"Num.4.15a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "וְלֹא־יִגְּעוּ ... וָמֵתוּ",
+"basis": "prohibition of touching the holy things"
+},
+"Num.4.16a": {
+"kind": "command",
+"also": [],
+"marker": "וּפְקֻדַּת אֶלְעָזָר",
+"basis": "assignment of oversight"
+},
+"Num.4.17a": {
+"kind": "prohibition",
+"also": [
+"command",
+"warning"
+],
+"marker": "אַל־תַּכְרִיתוּ; עֲשׂוּ; וָמֵתוּ",
+"basis": "protective prohibition and command lest they die"
+},
+"Num.4.21a": {
+"kind": "command",
+"also": [],
+"marker": "נָשֹׂא; זֹאת עֲבֹדַת",
+"basis": "Gershonite assignment"
+},
+"Num.4.29a": {
+"kind": "command",
+"also": [],
+"marker": "תִּפְקְדוּ",
+"basis": "Merarite assignment"
+},
+"Num.4.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ פְקֻדֵיהֶם",
+"basis": "census report"
+},
+"Num.4.38a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ פְּקֻדֵיהֶם",
+"basis": "census report"
+},
+"Num.4.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ פְקֻדֵיהֶם",
+"basis": "census report"
+},
+"Num.4.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ פְּקֻדֵיהֶם",
+"basis": "census total"
+},
+"Num.5.1a": {
+"kind": "command",
+"also": [],
+"marker": "וִישַׁלְּחוּ jussive",
+"basis": "exclusion of the unclean"
+},
+"Num.5.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲשׂוּ־כֵן",
+"basis": "report of compliance"
+},
+"Num.5.5a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי יַעֲשׂוּ ... וְהִתְוַדּוּ",
+"basis": "restitution law"
+},
+"Num.5.9a": {
+"kind": "command",
+"also": [],
+"marker": "לוֹ יִהְיֶה",
+"basis": "priestly gifts law"
+},
+"Num.5.11a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־תִשְׂטֶה ... וְהֵבִיא",
+"basis": "jealousy law protasis and offering"
+},
+"Num.5.16a": {
+"kind": "command",
+"also": [],
+"marker": "וְלָקַח הַכֹּהֵן",
+"basis": "ritual prescription"
+},
+"Num.5.19a": {
+"kind": "blessing_curse",
+"also": [
+"command"
+],
+"marker": "הִנָּקִי; יִתֵּן יְהוָה אוֹתָךְ לְאָלָה; אָמֵן אָמֵן",
+"basis": "prescribed curse-oath"
+},
+"Num.5.23a": {
+"kind": "command",
+"also": [],
+"marker": "וְכָתַב ... וּמָחָה",
+"basis": "ritual prescription"
+},
+"Num.5.25a": {
+"kind": "command",
+"also": [],
+"marker": "וְקָמַץ ... וְהִקְטִיר",
+"basis": "ritual prescription"
+},
+"Num.5.27a": {
+"kind": "prediction",
+"also": [
+"blessing_curse"
+],
+"marker": "וּבָאוּ בָהּ הַמַּיִם ... וְהָיְתָה ... לְאָלָה",
+"basis": "announced outcome of the ordeal"
+},
+"Num.5.29a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "זֹאת תּוֹרַת; וְנִקָּה הָאִישׁ ... תִּשָּׂא אֶת־עֲוֺנָהּ",
+"basis": "subscription with declaration of guilt and innocence"
+},
+"Num.6.1a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי יַפְלִא casuistic protasis",
+"basis": "Nazirite law heading"
+},
+"Num.6.3a": {
+"kind": "prohibition",
+"also": [],
+"marker": "יַזִּיר; לֹא יֹאכֵל",
+"basis": "abstention from vine products"
+},
+"Num.6.5a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "תַּעַר לֹא־יַעֲבֹר; גַּדֵּל",
+"basis": "no razor; grow hair"
+},
+"Num.6.6a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יָבֹא",
+"basis": "no corpse contact"
+},
+"Num.6.9a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יָמוּת ... וְגִלַּח",
+"basis": "defilement procedure"
+},
+"Num.6.13a": {
+"kind": "command",
+"also": [],
+"marker": "וְזֹאת תּוֹרַת; יָבִיא",
+"basis": "completion offerings"
+},
+"Num.6.18a": {
+"kind": "command",
+"also": [],
+"marker": "וְגִלַּח ... וְנָתַן",
+"basis": "completion rite"
+},
+"Num.6.21a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זֹאת תּוֹרַת; כֵּן יַעֲשֶׂה",
+"basis": "subscription with requirement to fulfil vow"
+},
+"Num.6.22a": {
+"kind": "command",
+"also": [],
+"marker": "כֹּה תְבָרֲכוּ; אָמוֹר infinitive absolute",
+"basis": "instruction to bless"
+},
+"Num.6.24a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "יְבָרֶכְךָ ... יָאֵר ... יִשָּׂא jussives",
+"basis": "priestly blessing"
+},
+"Num.6.27a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וַאֲנִי אֲבָרֲכֵם; וְשָׂמוּ",
+"basis": "God commits himself to bless"
+},
+"Num.7.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְהִי ... וַיַּקְרִיבוּ",
+"basis": "report of princes' gifts"
+},
+"Num.7.4a": {
+"kind": "command",
+"also": [],
+"marker": "קַח ... וְנָתַתָּה",
+"basis": "command to accept gifts"
+},
+"Num.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְלִבְנֵי קְהָת לֹא נָתָן",
+"basis": "report of distribution"
+},
+"Num.7.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיַּקְרִיבוּ; יַקְרִיבוּ",
+"basis": "report with embedded instruction"
+},
+"Num.7.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְקָרְבָּנוֹ; זֶה קָרְבַּן",
+"basis": "offering record"
+},
+"Num.7.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "הִקְרִיב",
+"basis": "offering record"
+},
+"Num.7.84a": {
+"kind": "assertion",
+"also": [],
+"marker": "זֹאת חֲנֻכַּת",
+"basis": "offering totals"
+},
+"Num.7.89a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשְׁמַע אֶת־הַקּוֹל",
+"basis": "report of divine voice"
+},
+"Num.8.1a": {
+"kind": "command",
+"also": [],
+"marker": "בְּהַעֲלֹתְךָ ... יָאִירוּ",
+"basis": "lamp instruction"
+},
+"Num.8.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ כֵּן; וְזֶה מַעֲשֵׂה הַמְּנֹרָה",
+"basis": "report of compliance and description of lampstand"
+},
+"Num.8.5a": {
+"kind": "command",
+"also": [],
+"marker": "קַח ... וְטִהַרְתָּ; הַזֵּה imperative",
+"basis": "Levite purification command"
+},
+"Num.8.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְהֵנִיף ... וְהָיוּ",
+"basis": "Levite presentation rite"
+},
+"Num.8.14a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהִבְדַּלְתָּ; וְהָיוּ לִי הַלְוִיִּם",
+"basis": "separation of Levites with divine claim"
+},
+"Num.8.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי נְתֻנִים נְתֻנִים הֵמָּה לִי; הִקְדַּשְׁתִּי",
+"basis": "divine declaration of claim on firstborn"
+},
+"Num.8.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאֶתְּנָה wayyiqtol 1st person; וְלֹא יִהְיֶה ... נֶגֶף",
+"basis": "divine statement of the Levites' gift and purpose"
+},
+"Num.8.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ",
+"basis": "report of compliance"
+},
+"Num.8.23a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יָבוֹא ... יָשׁוּב; וַעֲבֹדָה לֹא יַעֲבֹד",
+"basis": "Levite service age law"
+},
+"Num.9.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְיַעֲשׂוּ jussive",
+"basis": "Passover command"
+},
+"Num.9.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲשׂוּ",
+"basis": "report of Passover kept"
+},
+"Num.9.6a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "לָמָּה נִגָּרַע",
+"basis": "unclean men's question, framed by narration"
+},
+"Num.9.8a": {
+"kind": "command",
+"also": [],
+"marker": "עִמְדוּ imperative; וְאֶשְׁמְעָה",
+"basis": "Moses tells them to wait"
+},
+"Num.9.9a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "כִּי־יִהְיֶה־טָמֵא; יֹאכְלֻהוּ; וְעֶצֶם לֹא יִשְׁבְּרוּ",
+"basis": "second Passover law"
+},
+"Num.9.13a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְנִכְרְתָה; חֶטְאוֹ יִשָּׂא",
+"basis": "sanction for neglecting Passover"
+},
+"Num.9.14a": {
+"kind": "command",
+"also": [],
+"marker": "חֻקָּה אַחַת יִהְיֶה",
+"basis": "one statute for sojourner"
+},
+"Num.9.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּסָּה הֶעָנָן",
+"basis": "report of cloud"
+},
+"Num.9.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "יִסְעוּ iterative yiqtol",
+"basis": "iterative narrative of journeys"
+},
+"Num.9.19a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְשָׁמְרוּ iterative",
+"basis": "iterative narrative"
+},
+"Num.9.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "שָׁמָרוּ",
+"basis": "narrative summary"
+},
+"Num.10.1a": {
+"kind": "command",
+"also": [],
+"marker": "עֲשֵׂה imperative",
+"basis": "trumpet command"
+},
+"Num.10.3a": {
+"kind": "command",
+"also": [],
+"marker": "וְתָקְעוּ ... וְנוֹעֲדוּ",
+"basis": "signal rules"
+},
+"Num.10.5a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וּתְקַעְתֶּם; וְלֹא תָרִיעוּ",
+"basis": "signal rules"
+},
+"Num.10.8a": {
+"kind": "command",
+"also": [],
+"marker": "יִתְקְעוּ; לְחֻקַּת עוֹלָם",
+"basis": "priestly trumpet statute"
+},
+"Num.10.9a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "וַהֲרֵעֹתֶם; וְנוֹשַׁעְתֶּם",
+"basis": "alarm in war with assurance of deliverance"
+},
+"Num.10.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וּתְקַעְתֶּם; אֲנִי יְהוָה אֱלֹהֵיכֶם",
+"basis": "festival trumpet rule"
+},
+"Num.10.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְהִי ... נַעֲלָה הֶעָנָן",
+"basis": "dated narrative of departure"
+},
+"Num.10.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּסַּע",
+"basis": "order of march"
+},
+"Num.10.29a": {
+"kind": "request",
+"also": [
+"assertion",
+"promise"
+],
+"marker": "לְכָה אִתָּנוּ; וְהֵטַבְנוּ לָךְ; אַל־נָא תַּעֲזֹב",
+"basis": "Moses' invitation and plea to Hobab"
+},
+"Num.10.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּסְעוּ",
+"basis": "narrative of journey"
+},
+"Num.10.35a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "קוּמָה יְהוָה; שׁוּבָה יְהוָה vocative imperatives",
+"basis": "Song of the ark addressed to YHWH"
+},
+"Num.11.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיְהִי הָעָם כְּמִתְאֹנְנִים רַע בְּאָזְנֵי יְהוָה",
+"basis": "report of complaint and fire"
+},
+"Num.11.4a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "מִי יַאֲכִלֵנוּ; וְעַתָּה נַפְשֵׁנוּ יְבֵשָׁה",
+"basis": "people's complaint for meat"
+},
+"Num.11.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "nominal clause כִּזְרַע־גַּד הוּא",
+"basis": "description of manna"
+},
+"Num.11.10a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיִּחַר־אַף; וּבְעֵינֵי מֹשֶׁה רָע",
+"basis": "report of anger"
+},
+"Num.11.11a": {
+"kind": "lament",
+"also": [
+"question",
+"prayer_praise"
+],
+"marker": "לָמָה הֲרֵעֹתָ; הָרְגֵנִי נָא",
+"basis": "Moses' complaint to YHWH"
+},
+"Num.11.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "אֶסְפָה; וְאָצַלְתִּי ... וְשַׂמְתִּי",
+"basis": "command with divine commitment to share the spirit"
+},
+"Num.11.18a": {
+"kind": "warning",
+"also": [
+"command",
+"verdict"
+],
+"marker": "הִתְקַדְּשׁוּ; וַאֲכַלְתֶּם ... עַד ... לְזָרָא; יַעַן כִּי־מְאַסְתֶּם",
+"basis": "punitive announcement of meat"
+},
+"Num.11.21a": {
+"kind": "question",
+"also": [
+"prediction"
+],
+"marker": "הֲיַד יְהוָה תִּקְצָר; עַתָּה תִרְאֶה",
+"basis": "Moses' doubting question and YHWH's rhetorical reply"
+},
+"Num.11.24a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֵּצֵא ... וַיִּתְנַבְּאוּ",
+"basis": "report of elders prophesying"
+},
+"Num.11.26a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַיִּתְנַבְּאוּ; הַמְקַנֵּא אַתָּה לִי; מִי יִתֵּן",
+"basis": "narrative of Eldad and Medad with Moses' question and wish"
+},
+"Num.11.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְרוּחַ נָסַע ... וַיָּגָז",
+"basis": "report of quail"
+},
+"Num.11.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּךְ יְהוָה",
+"basis": "report of plague"
+},
+"Num.12.1a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַתְּדַבֵּר; הֲרַק אַךְ־בְּמֹשֶׁה",
+"basis": "report of Miriam and Aaron's challenge"
+},
+"Num.12.3a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "עָנָו מְאֹד evaluative predicate",
+"basis": "narrator's evaluation of Moses"
+},
+"Num.12.4a": {
+"kind": "assertion",
+"also": [
+"question",
+"verdict"
+],
+"marker": "פֶּה אֶל־פֶּה אֲדַבֶּר־בּוֹ; וּמַדּוּעַ לֹא יְרֵאתֶם",
+"basis": "divine declaration of Moses' unique status and rebuke"
+},
+"Num.12.9a": {
+"kind": "request",
+"also": [
+"assertion"
+],
+"marker": "אַל־נָא תָשֵׁת; חָטָאנוּ",
+"basis": "Aaron's plea to Moses with confession"
+},
+"Num.12.13a": {
+"kind": "command",
+"also": [
+"prayer_praise",
+"question"
+],
+"marker": "אֵל נָא רְפָא נָא; תִּסָּגֵר; הֲלֹא תִכָּלֵם",
+"basis": "Moses' prayer and YHWH's ruling"
+},
+"Num.13.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "שְׁלַח־לְךָ; וַיִּשְׁלַח",
+"basis": "command to send scouts and compliance"
+},
+"Num.13.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְאֵלֶּה שְׁמוֹתָם",
+"basis": "list of scouts"
+},
+"Num.13.17a": {
+"kind": "command",
+"also": [],
+"marker": "עֲלוּ ... וּרְאִיתֶם imperatives",
+"basis": "Moses' instructions to scouts"
+},
+"Num.13.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲלוּ ... וַיִּכְרְתוּ",
+"basis": "narrative of scouting"
+},
+"Num.13.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "זָבַת חָלָב וּדְבַשׁ הִוא; אֶפֶס כִּי־עַז הָעָם",
+"basis": "scouts' report"
+},
+"Num.13.30a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "עָלֹה נַעֲלֶה cohortative; כִּי־יָכוֹל נוּכַל",
+"basis": "Caleb's exhortation"
+},
+"Num.13.31a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "לֹא נוּכַל; וַיּוֹצִיאוּ דִּבַּת הָאָרֶץ",
+"basis": "scouts' bad report, narrator's evaluation"
+},
+"Num.14.1a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "לוּ־מַתְנוּ; וְלָמָה יְהוָה מֵבִיא",
+"basis": "congregation's complaint"
+},
+"Num.14.5a": {
+"kind": "prohibition",
+"also": [
+"assertion",
+"prediction"
+],
+"marker": "אַל־תִּמְרֹדוּ; טוֹבָה הָאָרֶץ; וְהֵבִיא אֹתָנוּ",
+"basis": "Joshua and Caleb's exhortation"
+},
+"Num.14.11a": {
+"kind": "question",
+"also": [
+"warning",
+"promise"
+],
+"marker": "עַד־אָנָה; אַכֶּנּוּ בַדֶּבֶר; וְאֶעֱשֶׂה אֹתְךָ",
+"basis": "divine rhetorical question with threat and offer to Moses"
+},
+"Num.14.13a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "וְשָׁמְעוּ מִצְרַיִם ... וְאָמְרוּ הַגּוֹיִם",
+"basis": "Moses' intercession"
+},
+"Num.14.17a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "יִגְדַּל־נָא; סְלַח־נָא; quoted creed",
+"basis": "intercession citing divine attributes"
+},
+"Num.14.20a": {
+"kind": "verdict",
+"also": [
+"promise",
+"assertion"
+],
+"marker": "חַי־אָנִי oath; סָלַחְתִּי; אִם־יִרְאוּ",
+"basis": "divine oath excluding the generation"
+},
+"Num.14.24a": {
+"kind": "promise",
+"also": [
+"verdict",
+"command"
+],
+"marker": "וַהֲבִיאֹתִיו; עֵקֶב ... וַיְמַלֵּא אַחֲרָי; פְּנוּ",
+"basis": "promise to Caleb with commendation and order to turn"
+},
+"Num.14.26a": {
+"kind": "verdict",
+"also": [
+"promise"
+],
+"marker": "חַי־אָנִי oath; יִפְּלוּ פִגְרֵיכֶם",
+"basis": "sworn judicial sentence on the generation"
+},
+"Num.14.31a": {
+"kind": "verdict",
+"also": [
+"promise"
+],
+"marker": "וְהֵבֵיאתִי אֹתָם; פִּגְרֵיכֶם יִפְּלוּ; אֲנִי יְהוָה דִּבַּרְתִּי",
+"basis": "sentence with promise for the children"
+},
+"Num.14.36a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּמֻתוּ",
+"basis": "report of scouts' death"
+},
+"Num.14.39a": {
+"kind": "warning",
+"also": [
+"question",
+"assertion"
+],
+"marker": "לָמָּה זֶּה אַתֶּם עֹבְרִים; וּנְפַלְתֶּם בֶּחָרֶב",
+"basis": "Moses warns against the presumptuous ascent"
+},
+"Num.14.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעְפִּלוּ ... וַיַּכּוּם",
+"basis": "report of defeat"
+},
+"Num.15.1a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי תָבֹאוּ; prescriptive amounts",
+"basis": "accompanying offerings law"
+},
+"Num.15.13a": {
+"kind": "command",
+"also": [],
+"marker": "חֻקָּה אַחַת ... יִהְיֶה",
+"basis": "one statute for native and sojourner"
+},
+"Num.15.17a": {
+"kind": "command",
+"also": [],
+"marker": "תָּרִימוּ",
+"basis": "dough offering"
+},
+"Num.15.22a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְכִי תִשְׁגּוּ; וְנִסְלַח לָהֶם",
+"basis": "communal inadvertent sin law with assurance"
+},
+"Num.15.27a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְהִקְרִיבָה; וְנִסְלַח לוֹ",
+"basis": "individual inadvertent sin law with assurance"
+},
+"Num.15.30a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "וְנִכְרְתָה; אֶת־יְהוָה הוּא מְגַדֵּף",
+"basis": "sanction for high-handed sin"
+},
+"Num.15.32a": {
+"kind": "assertion",
+"also": [
+"command",
+"verdict"
+],
+"marker": "וַיִּמְצְאוּ; מוֹת יוּמַת",
+"basis": "case narrative with divine ruling"
+},
+"Num.15.37a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְעָשׂוּ לָהֶם צִיצִת; וְלֹא־תָתֻרוּ",
+"basis": "tassels command"
+},
+"Num.15.40a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לְמַעַן תִּזְכְּרוּ; אֲנִי יְהוָה ... אֲשֶׁר הוֹצֵאתִי",
+"basis": "purpose and self-identification"
+},
+"Num.16.1a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "רַב־לָכֶם; וּמַדּוּעַ תִּתְנַשְּׂאוּ",
+"basis": "Korah's accusation against Moses and Aaron"
+},
+"Num.16.4a": {
+"kind": "prediction",
+"also": [
+"command",
+"verdict"
+],
+"marker": "בֹּקֶר וְיֹדַע יְהוָה; קְחוּ; רַב־לָכֶם",
+"basis": "Moses announces YHWH's choice and sets the test"
+},
+"Num.16.8a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "הַמְעַט מִכֶּם; וְאַהֲרֹן מַה־הוּא",
+"basis": "Moses' rhetorical rebuke of the Levites"
+},
+"Num.16.12a": {
+"kind": "question",
+"also": [
+"verdict",
+"prayer_praise"
+],
+"marker": "הַמְעַט כִּי הֶעֱלִיתָנוּ; אַל־תֵּפֶן אֶל־מִנְחָתָם",
+"basis": "Dathan and Abiram's accusing refusal and Moses' plea"
+},
+"Num.16.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיַּקְהֵל; וַיֵּרָא כְבוֹד־יְהוָה",
+"basis": "narrative with Moses' instruction"
+},
+"Num.16.20a": {
+"kind": "prayer_praise",
+"also": [
+"question",
+"command"
+],
+"marker": "אֵל אֱלֹהֵי הָרוּחֹת vocative; הִבָּדְלוּ",
+"basis": "intercession against YHWH's threatened destruction"
+},
+"Num.16.23a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "סוּרוּ נָא; פֶּן־תִּסָּפוּ",
+"basis": "command to withdraw from the tents"
+},
+"Num.16.28a": {
+"kind": "prediction",
+"also": [
+"assertion"
+],
+"marker": "בְּזֹאת תֵּדְעוּן; וְאִם־בְּרִיאָה יִבְרָא",
+"basis": "Moses' sign-announcement"
+},
+"Num.16.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתִּבָּקַע ... וַתִּבְלַע",
+"basis": "report of the earth swallowing"
+},
+"Num.17.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אֱמֹר ... וְיָרֵם; וְיִהְיוּ לְאוֹת",
+"basis": "censers command and compliance"
+},
+"Num.17.6a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "אַתֶּם הֲמִתֶּם",
+"basis": "congregation's accusation"
+},
+"Num.17.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "הֵרֹמּוּ; קַח; וַתֵּעָצַר הַמַּגֵּפָה",
+"basis": "narrative of plague and atonement"
+},
+"Num.17.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ הַמֵּתִים",
+"basis": "death toll"
+},
+"Num.17.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "קַח; מַטֵּהוּ יִפְרָח וַהֲשִׁכֹּתִי",
+"basis": "staff test command with divine commitment"
+},
+"Num.17.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהִנֵּה פָּרַח",
+"basis": "report of sprouting staff"
+},
+"Num.17.25a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הָשֵׁב; וַיַּעַשׂ",
+"basis": "command and compliance"
+},
+"Num.17.27a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "הֵן גָּוַעְנוּ אָבַדְנוּ; הַאִם תַּמְנוּ",
+"basis": "people's lament"
+},
+"Num.18.1a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "תִּשְׂאוּ; וְלֹא יָמֻתוּ",
+"basis": "priestly responsibility statute"
+},
+"Num.18.6a": {
+"kind": "assertion",
+"also": [
+"command",
+"warning"
+],
+"marker": "הִנֵּה לָקַחְתִּי; תִּשְׁמְרוּ; וְהַזָּר הַקָּרֵב יוּמָת",
+"basis": "divine gift of Levites and priesthood with sanction"
+},
+"Num.18.8a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הִנֵּה נָתַתִּי; תֹּאכֲלֶנּוּ",
+"basis": "grant of priestly dues"
+},
+"Num.18.11a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לְךָ נְתַתִּים; יֹאכֲלֶנּוּ",
+"basis": "grant of contributions"
+},
+"Num.18.14a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לְךָ יִהְיֶה; תִּפְדֶּה; לֹא תִפְדֶּה",
+"basis": "devoted things and firstborn"
+},
+"Num.18.19a": {
+"kind": "promise",
+"also": [
+"command",
+"assertion"
+],
+"marker": "בְּרִית מֶלַח עוֹלָם; לֹא תִנְחָל; אֲנִי חֶלְקְךָ",
+"basis": "perpetual covenant grant and YHWH as Aaron's portion"
+},
+"Num.18.21a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הִנֵּה נָתַתִּי; לֹא יִנְחֲלוּ",
+"basis": "tithe granted to Levites"
+},
+"Num.18.25a": {
+"kind": "command",
+"also": [],
+"marker": "וַהֲרֵמֹתֶם ... וּנְתַתֶּם",
+"basis": "tithe of the tithe"
+},
+"Num.18.30a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וַאֲכַלְתֶּם; וְלֹא תָמוּתוּ",
+"basis": "Levites' use of the remainder"
+},
+"Num.19.1a": {
+"kind": "command",
+"also": [],
+"marker": "זֹאת חֻקַּת הַתּוֹרָה; וְיִקְחוּ",
+"basis": "red cow rite"
+},
+"Num.19.7a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִבֶּס; לְחֻקַּת עוֹלָם",
+"basis": "red cow purity rules"
+},
+"Num.19.11a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "יִתְחַטָּא; וְנִכְרְתָה",
+"basis": "corpse impurity law with karet"
+},
+"Num.19.14a": {
+"kind": "command",
+"also": [],
+"marker": "זֹאת הַתּוֹרָה; יִטְמָא",
+"basis": "tent corpse law"
+},
+"Num.19.17a": {
+"kind": "command",
+"also": [],
+"marker": "וְלָקְחוּ ... וְהִזָּה",
+"basis": "purification procedure"
+},
+"Num.19.20a": {
+"kind": "command",
+"also": [
+"warning"
+],
+"marker": "וְנִכְרְתָה; יְכַבֵּס",
+"basis": "sanction and purity rules"
+},
+"Num.20.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּבֹאוּ ... וַתָּמָת",
+"basis": "report of Miriam's death"
+},
+"Num.20.2a": {
+"kind": "lament",
+"also": [
+"question"
+],
+"marker": "וְלוּ גָוַעְנוּ; וְלָמָה הֲבֵאתֶם",
+"basis": "people's complaint for water"
+},
+"Num.20.6a": {
+"kind": "command",
+"also": [],
+"marker": "קַח ... וְדִבַּרְתֶּם",
+"basis": "command to speak to the rock"
+},
+"Num.20.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַיִּקַּח; הֲמִן־הַסֶּלַע הַזֶּה נוֹצִיא; וַיַּךְ",
+"basis": "narrative of striking the rock"
+},
+"Num.20.12a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "יַעַן ... לָכֵן לֹא תָבִיאוּ",
+"basis": "judgment on Moses and Aaron"
+},
+"Num.20.14a": {
+"kind": "request",
+"also": [
+"assertion"
+],
+"marker": "נַעְבְּרָה־נָּא; וַיָּרֵעוּ לָנוּ ... וַנִּצְעַק",
+"basis": "request for passage grounded in historical recital"
+},
+"Num.20.18a": {
+"kind": "assertion",
+"also": [
+"warning"
+],
+"marker": "וַיְמָאֵן אֱדוֹם; פֶּן־בַּחֶרֶב אֵצֵא",
+"basis": "report of Edom's refusal with threat"
+},
+"Num.20.22a": {
+"kind": "prediction",
+"also": [
+"verdict",
+"command"
+],
+"marker": "יֵאָסֵף אַהֲרֹן; עַל אֲשֶׁר־מְרִיתֶם; קַח",
+"basis": "announced death of Aaron for rebellion"
+},
+"Num.20.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּמָת אַהֲרֹן",
+"basis": "report of Aaron's death"
+},
+"Num.21.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "וַיִּדַּר יִשְׂרָאֵל נֶדֶר; וַיִּשְׁמַע יְהוָה",
+"basis": "report of Arad battle and Israel's vow"
+},
+"Num.21.4a": {
+"kind": "assertion",
+"also": [
+"lament"
+],
+"marker": "וַתִּקְצַר נֶפֶשׁ־הָעָם; לָמָה הֶעֱלִיתֻנוּ",
+"basis": "report of complaint and serpents"
+},
+"Num.21.7a": {
+"kind": "command",
+"also": [
+"request",
+"assertion"
+],
+"marker": "חָטָאנוּ; הִתְפַּלֵּל; עֲשֵׂה לְךָ שָׂרָף",
+"basis": "confession, request for prayer, divine remedy"
+},
+"Num.21.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּחֲנוּ",
+"basis": "itinerary"
+},
+"Num.21.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "עַל־כֵּן יֵאָמַר בְּסֵפֶר",
+"basis": "citation of a source"
+},
+"Num.21.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אָז יָשִׁיר; עֲלִי בְאֵר עֱנוּ־לָהּ",
+"basis": "report of the well song with its imperatives"
+},
+"Num.21.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "itinerary",
+"basis": "itinerary"
+},
+"Num.21.21a": {
+"kind": "assertion",
+"also": [
+"request"
+],
+"marker": "וַיִּשְׁלַח; אֶעְבְּרָה בְאַרְצֶךָ; וַיַּכֵּהוּ",
+"basis": "report of request to Sihon and conquest"
+},
+"Num.21.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי חֶשְׁבּוֹן עִיר סִיחֹן הִוא",
+"basis": "explanatory note"
+},
+"Num.21.27a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "עַל־כֵּן יֹאמְרוּ הַמֹּשְׁלִים; אוֹי־לְךָ מוֹאָב אָבַדְתָּ",
+"basis": "cited taunt-song over Moab's defeat"
+},
+"Num.21.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֵּשֶׁב",
+"basis": "report"
+},
+"Num.21.33a": {
+"kind": "assertion",
+"also": [
+"prohibition",
+"promise"
+],
+"marker": "וַיַּכּוּ; אַל־תִּירָא כִּי בְיָדְךָ נָתַתִּי",
+"basis": "narrative with oracle of assurance"
+},
+"Num.22.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּסְעוּ",
+"basis": "itinerary"
+},
+"Num.22.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּרְא ... וַיָּגָר",
+"basis": "report of Moab's dread"
+},
+"Num.22.5a": {
+"kind": "assertion",
+"also": [
+"request"
+],
+"marker": "הִנֵּה עַם יָצָא; לְכָה־נָּא אָרָה־לִּי",
+"basis": "Balak's claims and request to Balaam"
+},
+"Num.22.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "לִינוּ; וַהֲשִׁבֹתִי אֶתְכֶם דָּבָר",
+"basis": "Balaam bids them lodge and undertakes to answer"
+},
+"Num.22.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַיָּבֹא אֱלֹהִים; מִי הָאֲנָשִׁים",
+"basis": "narrative with divine question"
+},
+"Num.22.12a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תֵלֵךְ ... לֹא תָאֹר; כִּי בָרוּךְ הוּא",
+"basis": "divine prohibition grounded in Israel's blessedness"
+},
+"Num.22.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "מֵאֵן יְהוָה; מֵאֵן בִּלְעָם",
+"basis": "report of refusal"
+},
+"Num.22.15a": {
+"kind": "promise",
+"also": [
+"request"
+],
+"marker": "כַּבֵּד אֲכַבֶּדְךָ; לְכָה־נָּא קָבָה־לִּי",
+"basis": "Balak's promise of honour and request"
+},
+"Num.22.18a": {
+"kind": "assertion",
+"also": [
+"request"
+],
+"marker": "לֹא אוּכַל לַעֲבֹר; שְׁבוּ נָא",
+"basis": "Balaam's declaration of constraint"
+},
+"Num.22.20a": {
+"kind": "command",
+"also": [],
+"marker": "קוּם לֵךְ; אֹתוֹ תַעֲשֶׂה",
+"basis": "conditional permission and restriction"
+},
+"Num.22.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּחַר־אַף; וַיִּתְיַצֵּב",
+"basis": "report of messenger as adversary"
+},
+"Num.22.23a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתֵּרֶא הָאָתוֹן",
+"basis": "report of the donkey"
+},
+"Num.22.28a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַיִּפְתַּח יְהוָה; מֶה־עָשִׂיתִי לְךָ",
+"basis": "report of the speaking donkey"
+},
+"Num.22.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְגַל יְהוָה",
+"basis": "report of Balaam's eyes opened"
+},
+"Num.22.32a": {
+"kind": "assertion",
+"also": [
+"verdict",
+"question"
+],
+"marker": "יָצָאתִי לְשָׂטָן; כִּי־יָרַט הַדֶּרֶךְ; עַל־מָה הִכִּיתָ",
+"basis": "messenger's declaration and judgement on Balaam's way"
+},
+"Num.22.34a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "חָטָאתִי; אָשׁוּבָה לִּי",
+"basis": "Balaam's confession and offer to return"
+},
+"Num.22.35a": {
+"kind": "command",
+"also": [],
+"marker": "לֵךְ; אֹתוֹ תְדַבֵּר",
+"basis": "command with restriction"
+},
+"Num.22.36a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "הֲלֹא שָׁלֹחַ שָׁלַחְתִּי; אֹתוֹ אֲדַבֵּר",
+"basis": "Balak's reproach and Balaam's declaration"
+},
+"Num.22.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעֲלֵהוּ",
+"basis": "report"
+},
+"Num.23.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "בְּנֵה־לִי; אוּלַי יִקָּרֵה",
+"basis": "narrative with Balaam's instruction"
+},
+"Num.23.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיָּשֶׂם יְהוָה דָּבָר; שׁוּב ... וְכֹה תְדַבֵּר",
+"basis": "report of word placed in Balaam's mouth"
+},
+"Num.23.7a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "מָה אֶקֹּב לֹא קַבֹּה אֵל",
+"basis": "rhetorical refusal to curse"
+},
+"Num.23.9a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "הֶן־עָם לְבָדָד יִשְׁכֹּן; מִי מָנָה",
+"basis": "oracle declaring Israel's separateness"
+},
+"Num.23.11a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "בֵּרַכְתָּ בָרֵךְ; הֲלֹא אֵת אֲשֶׁר יָשִׂים",
+"basis": "Balak's complaint and Balaam's reply"
+},
+"Num.23.13a": {
+"kind": "assertion",
+"also": [
+"question"
+],
+"marker": "וַיִּקָּר יְהוָה; מַה־דִּבֶּר יְהוָה",
+"basis": "report"
+},
+"Num.23.18a": {
+"kind": "assertion",
+"also": [
+"question",
+"blessing_curse"
+],
+"marker": "לֹא אִישׁ אֵל וִיכַזֵּב; הַהוּא אָמַר וְלֹא יַעֲשֶׂה",
+"basis": "oracle on God's constancy"
+},
+"Num.23.21a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "יְהוָה אֱלֹהָיו עִמּוֹ nominal clause",
+"basis": "oracle of God's presence with Israel"
+},
+"Num.23.23a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "כִּי לֹא־נַחַשׁ; הֶן־עָם כְּלָבִיא יָקוּם",
+"basis": "oracle on Israel's strength"
+},
+"Num.23.25a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "גַּם־קֹב לֹא תִקֳּבֶנּוּ; אֶעֱשֶׂה",
+"basis": "Balak's prohibition and Balaam's reply"
+},
+"Num.23.27a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקַּח בָּלָק",
+"basis": "report"
+},
+"Num.24.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "כִּי טוֹב בְּעֵינֵי יְהוָה לְבָרֵךְ",
+"basis": "report of Balaam's perception and the spirit"
+},
+"Num.24.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "נְאֻם בִּלְעָם",
+"basis": "oracle heading"
+},
+"Num.24.5a": {
+"kind": "blessing_curse",
+"also": [
+"prediction"
+],
+"marker": "מַה־טֹּבוּ; וְיָרֹם מֵאֲגַג מַלְכּוֹ",
+"basis": "oracle of blessing on Israel"
+},
+"Num.24.8a": {
+"kind": "blessing_curse",
+"also": [
+"prediction",
+"assertion"
+],
+"marker": "מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר",
+"basis": "blessing formula and future victory"
+},
+"Num.24.10a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "בְּרַח־לְךָ; בֵּרַכְתָּ בָרֵךְ",
+"basis": "Balak's dismissal and complaint"
+},
+"Num.24.12a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "לֹא אוּכַל לַעֲבֹר; לְכָה אִיעָצְךָ",
+"basis": "Balaam's declaration and offer to foretell"
+},
+"Num.24.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "נְאֻם ... וְיֹדֵעַ דַּעַת עֶלְיוֹן",
+"basis": "oracle heading"
+},
+"Num.24.17a": {
+"kind": "prediction",
+"also": [],
+"marker": "דָּרַךְ כּוֹכָב ... וּמָחַץ",
+"basis": "star and sceptre oracle"
+},
+"Num.24.18a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְהָיָה אֱדוֹם יְרֵשָׁה",
+"basis": "oracle against Edom"
+},
+"Num.24.20a": {
+"kind": "prediction",
+"also": [],
+"marker": "וְאַחֲרִיתוֹ עֲדֵי אֹבֵד",
+"basis": "oracle against Amalek"
+},
+"Num.24.21a": {
+"kind": "prediction",
+"also": [],
+"marker": "אַשּׁוּר תִּשְׁבֶּךָּ",
+"basis": "oracle against the Kenite"
+},
+"Num.24.23a": {
+"kind": "prediction",
+"also": [
+"question",
+"lament"
+],
+"marker": "אוֹי מִי יִחְיֶה; וְעִנּוּ אַשּׁוּר",
+"basis": "final oracle"
+},
+"Num.24.25a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּקָם ... וַיָּשָׁב",
+"basis": "report"
+},
+"Num.25.1a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיָּחֶל הָעָם לִזְנוֹת",
+"basis": "report of apostasy at Peor"
+},
+"Num.25.4a": {
+"kind": "command",
+"also": [],
+"marker": "קַח ... וְהוֹקַע",
+"basis": "command to execute leaders"
+},
+"Num.25.5a": {
+"kind": "command",
+"also": [],
+"marker": "הִרְגוּ",
+"basis": "Moses' command to the judges"
+},
+"Num.25.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּדְקֹר; וַתֵּעָצַר הַמַּגֵּפָה",
+"basis": "report of Phinehas' act"
+},
+"Num.25.10a": {
+"kind": "promise",
+"also": [
+"verdict"
+],
+"marker": "הִנְנִי נֹתֵן לוֹ אֶת־בְּרִיתִי שָׁלוֹם; הֵשִׁיב אֶת־חֲמָתִי",
+"basis": "covenant grant to Phinehas with divine commendation"
+},
+"Num.25.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְשֵׁם אִישׁ ... זִמְרִי",
+"basis": "naming of the slain"
+},
+"Num.25.16a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "צָרוֹר ... וְהִכִּיתֶם; כִּי צֹרְרִים הֵם",
+"basis": "command against Midian with stated guilt"
+},
+"Num.25.19a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיְהִי אַחֲרֵי הַמַּגֵּפָה; שְׂאוּ",
+"basis": "report of census order"
+},
+"Num.26.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּהְיוּ פְקֻדֵיהֶם",
+"basis": "census list"
+},
+"Num.26.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתִּפְתַּח הָאָרֶץ; וַיִּהְיוּ לְנֵס",
+"basis": "historical note"
+},
+"Num.26.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה מִשְׁפְּחֹת",
+"basis": "census list"
+},
+"Num.26.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "census list; לֹא־הָיוּ לוֹ בָּנִים",
+"basis": "census list"
+},
+"Num.26.51a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה פְּקוּדֵי",
+"basis": "census total"
+},
+"Num.26.52a": {
+"kind": "command",
+"also": [],
+"marker": "תֵּחָלֵק ... בְּגוֹרָל יֵחָלֵק",
+"basis": "land division law"
+},
+"Num.26.57a": {
+"kind": "assertion",
+"also": [],
+"marker": "census list; וַיָּמָת נָדָב",
+"basis": "Levite census and genealogy"
+},
+"Num.26.63a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא־הָיָה אִישׁ; כִּי־אָמַר יְהוָה",
+"basis": "fulfilment notice"
+},
+"Num.27.1a": {
+"kind": "request",
+"also": [
+"question"
+],
+"marker": "לָמָּה יִגָּרַע; תְּנָה־לָּנוּ אֲחֻזָּה",
+"basis": "daughters' petition"
+},
+"Num.27.5a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "כֵּן ... דֹּבְרֹת; נָתֹן תִּתֵּן",
+"basis": "divine ruling on the case"
+},
+"Num.27.8a": {
+"kind": "command",
+"also": [],
+"marker": "אִישׁ כִּי־יָמוּת ... וְהַעֲבַרְתֶּם",
+"basis": "inheritance law"
+},
+"Num.27.12a": {
+"kind": "command",
+"also": [
+"prediction",
+"verdict"
+],
+"marker": "עֲלֵה ... וּרְאֵה; וְנֶאֱסַפְתָּ; כַּאֲשֶׁר מְרִיתֶם",
+"basis": "command to view land, announced death and reason"
+},
+"Num.27.15a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "יִפְקֹד יְהוָה אֱלֹהֵי הָרוּחֹת jussive",
+"basis": "Moses' petition for a successor"
+},
+"Num.27.18a": {
+"kind": "command",
+"also": [],
+"marker": "קַח־לְךָ ... וְנָתַתָּה",
+"basis": "commissioning of Joshua"
+},
+"Num.27.21a": {
+"kind": "command",
+"also": [],
+"marker": "יַעֲמֹד ... וְשָׁאַל",
+"basis": "ordering of Joshua and Eleazar"
+},
+"Num.27.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַשׂ ... וַיִּסְמֹךְ",
+"basis": "report of commissioning"
+},
+"Num.28.1a": {
+"kind": "command",
+"also": [],
+"marker": "תִּשְׁמְרוּ לְהַקְרִיב",
+"basis": "command to offer at appointed time"
+},
+"Num.28.3a": {
+"kind": "command",
+"also": [],
+"marker": "עֹלָה תָמִיד prescriptive",
+"basis": "daily offering"
+},
+"Num.28.9a": {
+"kind": "command",
+"also": [],
+"marker": "prescriptive list",
+"basis": "sabbath offering"
+},
+"Num.28.11a": {
+"kind": "command",
+"also": [],
+"marker": "תַּקְרִיבוּ",
+"basis": "new moon offering"
+},
+"Num.28.16a": {
+"kind": "command",
+"also": [],
+"marker": "מַצּוֹת יֵאָכֵל",
+"basis": "Passover and unleavened bread"
+},
+"Num.28.19a": {
+"kind": "command",
+"also": [],
+"marker": "כָּאֵלֶּה תַּעֲשׂוּ",
+"basis": "festival offerings"
+},
+"Num.28.26a": {
+"kind": "command",
+"also": [],
+"marker": "prescriptive list",
+"basis": "weeks offerings"
+},
+"Num.29.1a": {
+"kind": "command",
+"also": [],
+"marker": "יִהְיֶה לָכֶם",
+"basis": "teru'ah day"
+},
+"Num.29.7a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְעִנִּיתֶם; לֹא תַעֲשׂוּ",
+"basis": "day of atonement offerings"
+},
+"Num.29.12a": {
+"kind": "command",
+"also": [],
+"marker": "וְחַגֹּתֶם",
+"basis": "Booths first day"
+},
+"Num.29.17a": {
+"kind": "command",
+"also": [],
+"marker": "prescriptive list",
+"basis": "Booths days two to seven"
+},
+"Num.29.35a": {
+"kind": "command",
+"also": [],
+"marker": "עֲצֶרֶת תִּהְיֶה",
+"basis": "eighth day"
+},
+"Num.29.39a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "אֵלֶּה תַּעֲשׂוּ; וַיֹּאמֶר מֹשֶׁה",
+"basis": "subscription and report"
+},
+"Num.30.2a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא יַחֵל דְּבָרוֹ ... יַעֲשֶׂה",
+"basis": "vow law"
+},
+"Num.30.4a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "לֹא יָקוּם; וַיהוָה יִסְלַח־לָהּ",
+"basis": "daughter's vow law with assurance"
+},
+"Num.30.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְהֵפֵר; וַיהוָה יִסְלַח־לָהּ",
+"basis": "wife's prior vow law with assurance"
+},
+"Num.30.10a": {
+"kind": "command",
+"also": [],
+"marker": "יָקוּם עָלֶיהָ",
+"basis": "widow's vow law"
+},
+"Num.30.11a": {
+"kind": "command",
+"also": [],
+"marker": "יְקִימֶנּוּ ... יְפֵרֶנּוּ; וְנָשָׂא אֶת־עֲוֺנָהּ",
+"basis": "wife's vow law"
+},
+"Num.30.17a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַחֻקִּים",
+"basis": "subscription"
+},
+"Num.31.1a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "נְקֹם; אַחַר תֵּאָסֵף",
+"basis": "command of vengeance and announced death"
+},
+"Num.31.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "הֵחָלְצוּ; וַיִּמָּסְרוּ",
+"basis": "Moses' muster command and report"
+},
+"Num.31.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּהַרְגוּ",
+"basis": "report of battle"
+},
+"Num.31.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשְׁבּוּ",
+"basis": "report of spoil"
+},
+"Num.31.13a": {
+"kind": "command",
+"also": [
+"question",
+"verdict"
+],
+"marker": "הַחִיִּיתֶם; הִרְגוּ",
+"basis": "Moses' rebuke and order"
+},
+"Num.31.19a": {
+"kind": "command",
+"also": [],
+"marker": "חֲנוּ ... תִּתְחַטְּאוּ",
+"basis": "purification command"
+},
+"Num.31.21a": {
+"kind": "command",
+"also": [],
+"marker": "זֹאת חֻקַּת הַתּוֹרָה; תַּעֲבִירוּ",
+"basis": "purification of metals"
+},
+"Num.31.25a": {
+"kind": "command",
+"also": [],
+"marker": "שָׂא ... וַהֲרֵמֹתָ",
+"basis": "division of booty"
+},
+"Num.31.31a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְהִי הַמַּלְקוֹחַ",
+"basis": "booty list and compliance"
+},
+"Num.31.42a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקַּח מֹשֶׁה",
+"basis": "levy and compliance"
+},
+"Num.31.48a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְלֹא־נִפְקַד מִמֶּנּוּ אִישׁ; וַנַּקְרֵב",
+"basis": "officers' report and offering"
+},
+"Num.31.51a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּקַּח מֹשֶׁה",
+"basis": "report of gold offering"
+},
+"Num.32.1a": {
+"kind": "request",
+"also": [],
+"marker": "יֻתַּן אֶת־הָאָרֶץ; אַל־תַּעֲבִרֵנוּ",
+"basis": "Reuben and Gad's petition"
+},
+"Num.32.6a": {
+"kind": "question",
+"also": [
+"verdict"
+],
+"marker": "הַאַחֵיכֶם יָבֹאוּ ... וְאַתֶּם תֵּשְׁבוּ",
+"basis": "Moses' rebuking question"
+},
+"Num.32.10a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וַיִּחַר־אַף; וַיִּשָּׁבַע; כִּי לֹא־מִלְאוּ אַחֲרָי",
+"basis": "recollection of divine oath"
+},
+"Num.32.13a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "תַּרְבּוּת אֲנָשִׁים חַטָּאִים; כִּי תְשׁוּבֻן ... וְיָסַף",
+"basis": "rebuke and conditional warning"
+},
+"Num.32.16a": {
+"kind": "promise",
+"also": [
+"request"
+],
+"marker": "וַאֲנַחְנוּ נֵחָלֵץ; לֹא נָשׁוּב",
+"basis": "pledge to fight"
+},
+"Num.32.20a": {
+"kind": "promise",
+"also": [
+"warning",
+"command"
+],
+"marker": "וִהְיִיתֶם נְקִיִּים; וּדְעוּ חַטַּאתְכֶם; בְּנוּ",
+"basis": "conditional agreement"
+},
+"Num.32.25a": {
+"kind": "promise",
+"also": [],
+"marker": "עֲבָדֶיךָ יַעֲשׂוּ",
+"basis": "acceptance pledge"
+},
+"Num.32.28a": {
+"kind": "command",
+"also": [],
+"marker": "וּנְתַתֶּם ... וְנֹאחֲזוּ",
+"basis": "conditional instruction"
+},
+"Num.32.31a": {
+"kind": "promise",
+"also": [],
+"marker": "כֵּן נַעֲשֶׂה",
+"basis": "acceptance pledge"
+},
+"Num.32.33a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּתֵּן לָהֶם מֹשֶׁה",
+"basis": "report of land grant"
+},
+"Num.32.34a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּבְנוּ",
+"basis": "list of towns built"
+},
+"Num.32.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּלְכֹּד ... וַיִּקְרָא",
+"basis": "report with naming"
+},
+"Num.33.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה מַסְעֵי; וַיִּכְתֹּב מֹשֶׁה",
+"basis": "itinerary heading"
+},
+"Num.33.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָצְאוּ ... בְּיָד רָמָה; עָשָׂה יְהוָה שְׁפָטִים",
+"basis": "itinerary with exodus narrative"
+},
+"Num.33.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּסְעוּ ... וַיַּחֲנוּ",
+"basis": "itinerary"
+},
+"Num.33.16a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּסְעוּ ... וַיַּחֲנוּ",
+"basis": "itinerary"
+},
+"Num.33.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּעַל ... וַיָּמָת",
+"basis": "dated death notice"
+},
+"Num.33.40a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשְׁמַע",
+"basis": "itinerary note"
+},
+"Num.33.41a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּחֲנוּ",
+"basis": "itinerary"
+},
+"Num.33.50a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְהוֹרַשְׁתֶּם ... וְאִבַּדְתֶּם; כִּי לָכֶם נָתַתִּי",
+"basis": "conquest command grounded in divine gift"
+},
+"Num.33.54a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִתְנַחַלְתֶּם בְּגוֹרָל",
+"basis": "allotment law"
+},
+"Num.33.55a": {
+"kind": "warning",
+"also": [],
+"marker": "וְהָיָה ... לְשִׂכִּים; אֶעֱשֶׂה לָכֶם",
+"basis": "conditional warning"
+},
+"Num.34.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זֹאת הָאָרֶץ; וְהָיָה לָכֶם",
+"basis": "definition of borders"
+},
+"Num.34.7a": {
+"kind": "command",
+"also": [],
+"marker": "תְּתָאוּ; זֹאת תִּהְיֶה לָכֶם",
+"basis": "definition of borders"
+},
+"Num.34.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זֹאת הָאָרֶץ אֲשֶׁר תִּתְנַחֲלוּ",
+"basis": "allocation to nine and a half tribes"
+},
+"Num.34.16a": {
+"kind": "command",
+"also": [],
+"marker": "אֲשֶׁר־יִנְחֲלוּ",
+"basis": "designation of land apportioners"
+},
+"Num.35.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָתְנוּ לַלְוִיִּם",
+"basis": "Levitical cities law"
+},
+"Num.35.6a": {
+"kind": "command",
+"also": [],
+"marker": "תִּתְּנוּ",
+"basis": "cities of refuge count"
+},
+"Num.35.9a": {
+"kind": "command",
+"also": [],
+"marker": "וְהִקְרִיתֶם; וְלֹא יָמוּת",
+"basis": "cities of refuge law"
+},
+"Num.35.16a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "מוֹת יוּמַת; רֹצֵחַ הוּא",
+"basis": "murder law"
+},
+"Num.35.22a": {
+"kind": "command",
+"also": [],
+"marker": "וְשָׁפְטוּ ... וְהִצִּילוּ",
+"basis": "manslaughter law"
+},
+"Num.35.26a": {
+"kind": "command",
+"also": [],
+"marker": "אֵין לוֹ דָּם; לְחֻקַּת מִשְׁפָּט",
+"basis": "refuge boundary law"
+},
+"Num.35.30a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־יַעֲנֶה; וְלֹא־תִקְחוּ כֹפֶר",
+"basis": "witness and ransom rules"
+},
+"Num.35.33a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "וְלֹא תְטַמֵּא; כִּי הַדָּם הוּא יַחֲנִיף; אֲנִי יְהוָה שֹׁכֵן",
+"basis": "prohibition of polluting the land with rationale"
+},
+"Num.36.1a": {
+"kind": "request",
+"also": [
+"assertion"
+],
+"marker": "לָתֵת ... וְנִגְרְעָה",
+"basis": "clan heads' petition"
+},
+"Num.36.5a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "כֵּן ... דֹּבְרִים; תִּהְיֶינָה לְנָשִׁים",
+"basis": "ruling on the case"
+},
+"Num.36.8a": {
+"kind": "command",
+"also": [],
+"marker": "תִּהְיֶה לְאִשָּׁה",
+"basis": "heiress law"
+},
+"Num.36.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "כֵּן עָשׂוּ",
+"basis": "report of compliance"
+},
+"Num.36.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַמִּצְוֺת",
+"basis": "subscription"
+},
+"Deut.1.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַדְּבָרִים",
+"basis": "superscription"
+},
+"Deut.1.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "דִּבֶּר מֹשֶׁה",
+"basis": "dated heading"
+},
+"Deut.1.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "הוֹאִיל מֹשֶׁה בֵּאֵר",
+"basis": "heading"
+},
+"Deut.1.6a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "רַב־לָכֶם; פְּנוּ וּסְעוּ; רְאֵה נָתַתִּי",
+"basis": "recalled divine command at Horeb"
+},
+"Deut.1.9a": {
+"kind": "assertion",
+"also": [
+"blessing_curse"
+],
+"marker": "לֹא־אוּכַל לְבַדִּי; יֹסֵף ... וִיבָרֵךְ jussive",
+"basis": "recollection with wish of blessing"
+},
+"Deut.1.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "הָבוּ; וַתֹּאמְרוּ; וָאֶקַּח",
+"basis": "recollection of appointing leaders"
+},
+"Deut.1.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וּשְׁפַטְתֶּם צֶדֶק; לֹא־תַכִּירוּ פָנִים",
+"basis": "recalled charge to judges"
+},
+"Deut.1.19a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַנֵּלֶךְ; עֲלֵה רֵשׁ אַל־תִּירָא",
+"basis": "recollection with exhortation"
+},
+"Deut.1.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתִּקְרְבוּן; וַיִּיטַב בְּעֵינַי",
+"basis": "recollection of scouting"
+},
+"Deut.1.26a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וְלֹא אֲבִיתֶם ... וַתַּמְרוּ",
+"basis": "recollection of rebellion"
+},
+"Deut.1.29a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "הוּא יִלָּחֵם לָכֶם; אֵינְכֶם מַאֲמִינִם",
+"basis": "recollection of exhortation and unbelief"
+},
+"Deut.1.34a": {
+"kind": "verdict",
+"also": [
+"promise"
+],
+"marker": "וַיִּשָּׁבַע; אִם־יִרְאֶה; יַעַן אֲשֶׁר מִלֵּא",
+"basis": "recalled divine oath of sentence"
+},
+"Deut.1.37a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "גַּם־בִּי הִתְאַנַּף; גַּם־אַתָּה לֹא־תָבֹא",
+"basis": "recollection of sentence on Moses"
+},
+"Deut.1.39a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "הֵמָּה יָבֹאוּ שָׁמָּה; פְּנוּ",
+"basis": "recalled promise to the children"
+},
+"Deut.1.41a": {
+"kind": "assertion",
+"also": [
+"prohibition"
+],
+"marker": "חָטָאנוּ; לֹא תַעֲלוּ; וַתָּזִדוּ",
+"basis": "recollection of presumptuous attack"
+},
+"Deut.1.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּרְדְּפוּ; וְלֹא־שָׁמַע יְהוָה",
+"basis": "recollection of defeat"
+},
+"Deut.2.1a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַנֵּפֶן; פְּנוּ לָכֶם צָפֹנָה",
+"basis": "itinerary with recalled command"
+},
+"Deut.2.4a": {
+"kind": "prohibition",
+"also": [
+"command",
+"assertion"
+],
+"marker": "אַל־תִּתְגָּרוּ; תִּשְׁבְּרוּ; כִּי־יְרֻשָּׁה לְעֵשָׂו נָתַתִּי",
+"basis": "recalled prohibition concerning Esau"
+},
+"Deut.2.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַנַּעֲבֹר",
+"basis": "itinerary"
+},
+"Deut.2.9a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "אַל־תָּצַר; כִּי לִבְנֵי־לוֹט נָתַתִּי",
+"basis": "recalled prohibition concerning Moab"
+},
+"Deut.2.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "יָשְׁבוּ ... לְפָנִים",
+"basis": "antiquarian note"
+},
+"Deut.2.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "קֻמוּ וְעִבְרוּ; וַנַּעֲבֹר",
+"basis": "recalled command and compliance"
+},
+"Deut.2.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְהַיָּמִים ... שְׁלֹשִׁים וּשְׁמֹנֶה; כַּאֲשֶׁר נִשְׁבַּע",
+"basis": "chronological summary"
+},
+"Deut.2.17a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "אַל־תְּצֻרֵם; כִּי ... נְתַתִּיהָ",
+"basis": "recalled prohibition concerning Ammon"
+},
+"Deut.2.20a": {
+"kind": "assertion",
+"also": [],
+"marker": "רְפָאִים יָשְׁבוּ",
+"basis": "antiquarian note"
+},
+"Deut.2.24a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "קוּמוּ ... עִבְרוּ; רְאֵה נָתַתִּי; אָחֵל תֵּת פַּחְדְּךָ",
+"basis": "recalled command with divine assurance"
+},
+"Deut.2.26a": {
+"kind": "assertion",
+"also": [
+"request"
+],
+"marker": "וָאֶשְׁלַח; אֶעְבְּרָה בְאַרְצֶךָ",
+"basis": "recollection of request to Sihon"
+},
+"Deut.2.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי־הִקְשָׁה יְהוָה",
+"basis": "explanation of Sihon's refusal"
+},
+"Deut.2.32a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּתְּנֵהוּ ... וַנַּךְ ... וַנַּחֲרֵם",
+"basis": "battle report"
+},
+"Deut.2.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא קָרָבְתָּ",
+"basis": "recollection of restraint"
+},
+"Deut.3.1a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "אַל־תִּירָא; כִּי בְיָדְךָ נָתַתִּי",
+"basis": "recalled oracle of assurance"
+},
+"Deut.3.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַנַּכֵּהוּ",
+"basis": "battle report"
+},
+"Deut.3.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַנִּקַּח",
+"basis": "territorial summary"
+},
+"Deut.3.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "רַק־עוֹג נִשְׁאַר; הִנֵּה עַרְשׂוֹ",
+"basis": "antiquarian note"
+},
+"Deut.3.12a": {
+"kind": "assertion",
+"also": [],
+"marker": "נָתַתִּי",
+"basis": "recollection of allotment"
+},
+"Deut.3.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "לָקַח ... וַיִּקְרָא; נָתַתִּי",
+"basis": "territorial notes"
+},
+"Deut.3.18a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וָאֲצַו; חֲלוּצִים תַּעַבְרוּ",
+"basis": "recalled charge to Transjordan tribes"
+},
+"Deut.3.21a": {
+"kind": "prohibition",
+"also": [
+"prediction",
+"assertion"
+],
+"marker": "לֹא תִּירָאוּם; כֵּן־יַעֲשֶׂה יְהוָה",
+"basis": "recalled charge to Joshua"
+},
+"Deut.3.23a": {
+"kind": "prayer_praise",
+"also": [
+"request"
+],
+"marker": "אֲדֹנָי יְהוִה vocative; אֶעְבְּרָה־נָּא",
+"basis": "Moses' plea to YHWH"
+},
+"Deut.3.26a": {
+"kind": "assertion",
+"also": [
+"prohibition",
+"command"
+],
+"marker": "וַיִּתְעַבֵּר; אַל־תּוֹסֶף; עֲלֵה",
+"basis": "recollection of divine refusal"
+},
+"Deut.4.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שְׁמַע; לְמַעַן תִּחְיוּ",
+"basis": "exhortation with motive"
+},
+"Deut.4.2a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תֹסִפוּ ... וְלֹא תִגְרְעוּ",
+"basis": "canon formula"
+},
+"Deut.4.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "עֵינֵיכֶם הָרֹאֹת",
+"basis": "appeal to witnessed history"
+},
+"Deut.4.5a": {
+"kind": "assertion",
+"also": [
+"prediction"
+],
+"marker": "לִמַּדְתִּי; וְאָמְרוּ",
+"basis": "teaching as Israel's wisdom"
+},
+"Deut.4.7a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "כִּי מִי־גוֹי גָּדוֹל",
+"basis": "rhetorical incomparability question"
+},
+"Deut.4.9a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "הִשָּׁמֶר לְךָ ... פֶּן־תִּשְׁכַּח; וְהוֹדַעְתָּם",
+"basis": "warning not to forget Horeb"
+},
+"Deut.4.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַתִּקְרְבוּן; וּתְמוּנָה אֵינְכֶם רֹאִים",
+"basis": "recollection of Horeb"
+},
+"Deut.4.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיַּגֵּד לָכֶם אֶת־בְּרִיתוֹ",
+"basis": "recollection of the covenant"
+},
+"Deut.4.15a": {
+"kind": "warning",
+"also": [
+"prohibition"
+],
+"marker": "וְנִשְׁמַרְתֶּם; פֶּן־תַּשְׁחִתוּן",
+"basis": "warning against images"
+},
+"Deut.4.19a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "וּפֶן־תִּשָּׂא; וְאֶתְכֶם לָקַח יְהוָה",
+"basis": "warning against astral worship"
+},
+"Deut.4.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּשָּׁבַע; כִּי אָנֹכִי מֵת",
+"basis": "recollection of oath on Moses"
+},
+"Deut.4.23a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "הִשָּׁמְרוּ ... פֶּן; אֵשׁ אֹכְלָה הוּא אֵל קַנָּא",
+"basis": "warning grounded in God's jealousy"
+},
+"Deut.4.25a": {
+"kind": "warning",
+"also": [
+"prediction"
+],
+"marker": "הַעִידֹתִי; אָבֹד תֹּאבֵדוּן",
+"basis": "covenant warning with witnesses"
+},
+"Deut.4.29a": {
+"kind": "prediction",
+"also": [
+"promise"
+],
+"marker": "וּבִקַּשְׁתֶּם ... וּמָצָאתָ; כִּי אֵל רַחוּם",
+"basis": "announced return and assurance of mercy"
+},
+"Deut.4.32a": {
+"kind": "question",
+"also": [
+"assertion"
+],
+"marker": "הֲנִהְיָה; הֲשָׁמַע עָם",
+"basis": "rhetorical questions on uniqueness"
+},
+"Deut.4.35a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד",
+"basis": "confession"
+},
+"Deut.4.37a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְתַחַת כִּי אָהַב ... וַיּוֹצִאֲךָ",
+"basis": "explanation of election"
+},
+"Deut.4.39a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְיָדַעְתָּ ... וַהֲשֵׁבֹתָ; אֵין עוֹד",
+"basis": "call to acknowledge YHWH alone"
+},
+"Deut.4.40a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְשָׁמַרְתָּ; אֲשֶׁר יִיטַב לְךָ",
+"basis": "command with promised well-being"
+},
+"Deut.4.41a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָז יַבְדִּיל מֹשֶׁה",
+"basis": "report of refuge cities"
+},
+"Deut.4.44a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְזֹאת הַתּוֹרָה",
+"basis": "superscription"
+},
+"Deut.4.46a": {
+"kind": "assertion",
+"also": [],
+"marker": "בְּעֵבֶר הַיַּרְדֵּן; וַיִּירְשׁוּ",
+"basis": "setting note"
+},
+"Deut.5.1a": {
+"kind": "command",
+"also": [],
+"marker": "שְׁמַע ... וּלְמַדְתֶּם וּשְׁמַרְתֶּם",
+"basis": "summons"
+},
+"Deut.5.2a": {
+"kind": "assertion",
+"also": [],
+"marker": "כָּרַת; פָּנִים בְּפָנִים דִּבֶּר",
+"basis": "covenant recital"
+},
+"Deut.5.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָנֹכִי יְהוָה אֱלֹהֶיךָ nominal clause",
+"basis": "divine self-introduction"
+},
+"Deut.5.7a": {
+"kind": "prohibition",
+"also": [
+"warning",
+"promise"
+],
+"marker": "לֹא־יִהְיֶה; לֹא תִשְׁתַּחֲוֶה; פֹּקֵד עָוֺן ... וְעֹשֶׂה חֶסֶד",
+"basis": "first and second words"
+},
+"Deut.5.11a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "לֹא תִשָּׂא; כִּי לֹא יְנַקֶּה",
+"basis": "name prohibition"
+},
+"Deut.5.12a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "שָׁמוֹר infinitive absolute; לֹא תַעֲשֶׂה",
+"basis": "sabbath command"
+},
+"Deut.5.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "כַּבֵּד; לְמַעַן יַאֲרִיכֻן",
+"basis": "honour parents with promise"
+},
+"Deut.5.17a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תִּרְצָח series",
+"basis": "prohibitions"
+},
+"Deut.5.21a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תַחְמֹד; לֹא תִתְאַוֶּה",
+"basis": "coveting prohibition"
+},
+"Deut.5.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "דִּבֶּר יְהוָה; וַיִּכְתְּבֵם",
+"basis": "recollection of the Decalogue's giving"
+},
+"Deut.5.23a": {
+"kind": "request",
+"also": [
+"assertion",
+"promise"
+],
+"marker": "קְרַב אַתָּה וּשֲׁמָע; רָאִינוּ; וְשָׁמַעְנוּ וְעָשִׂינוּ",
+"basis": "elders' petition and pledge"
+},
+"Deut.5.28a": {
+"kind": "verdict",
+"also": [
+"command"
+],
+"marker": "הֵיטִיבוּ כָּל־אֲשֶׁר דִּבֵּרוּ; מִי־יִתֵּן; לֵךְ",
+"basis": "divine approval, wish and instruction"
+},
+"Deut.5.32a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וּשְׁמַרְתֶּם; לֹא תָסֻרוּ; לְמַעַן תִּחְיוּן",
+"basis": "command with promised life"
+},
+"Deut.6.1a": {
+"kind": "assertion",
+"also": [
+"command",
+"promise"
+],
+"marker": "וְזֹאת הַמִּצְוָה; לְמַעַן תִּירָא; אֲשֶׁר יִיטַב",
+"basis": "heading with motive"
+},
+"Deut.6.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "שְׁמַע; יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד nominal clause",
+"basis": "Shema confession"
+},
+"Deut.6.5a": {
+"kind": "command",
+"also": [],
+"marker": "וְאָהַבְתָּ weqatal",
+"basis": "love command"
+},
+"Deut.6.6a": {
+"kind": "command",
+"also": [],
+"marker": "וְהָיוּ ... וְשִׁנַּנְתָּם ... וּקְשַׁרְתָּם",
+"basis": "commands concerning the words"
+},
+"Deut.6.10a": {
+"kind": "warning",
+"also": [],
+"marker": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח",
+"basis": "warning against forgetting in prosperity"
+},
+"Deut.6.13a": {
+"kind": "command",
+"also": [
+"prohibition",
+"warning"
+],
+"marker": "תִּירָא ... תַעֲבֹד; לֹא תֵלְכוּן; פֶּן־יֶחֱרֶה",
+"basis": "fear and serve YHWH alone"
+},
+"Deut.6.16a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא תְנַסּוּ; וְעָשִׂיתָ הַיָּשָׁר; לְמַעַן יִיטַב לָךְ",
+"basis": "prohibition of testing YHWH with motive"
+},
+"Deut.6.20a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כִּי־יִשְׁאָלְךָ ... וְאָמַרְתָּ; עֲבָדִים הָיִינוּ",
+"basis": "catechetical instruction with confessional history"
+},
+"Deut.6.24a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "וַיְצַוֵּנוּ; וּצְדָקָה תִּהְיֶה־לָּנוּ",
+"basis": "prescribed answer on the purpose of the statutes"
+},
+"Deut.7.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "הַחֲרֵם תַּחֲרִים; לֹא־תִכְרֹת לָהֶם בְּרִית",
+"basis": "herem prescription"
+},
+"Deut.7.3a": {
+"kind": "prohibition",
+"also": [
+"warning"
+],
+"marker": "וְלֹא תִתְחַתֵּן; כִּי־יָסִיר ... וְחָרָה",
+"basis": "intermarriage prohibition"
+},
+"Deut.7.5a": {
+"kind": "command",
+"also": [],
+"marker": "תִּתֹּצוּ ... תְּשַׁבֵּרוּ",
+"basis": "destruction of cult objects"
+},
+"Deut.7.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "כִּי עַם קָדוֹשׁ אַתָּה nominal clause; בְּךָ בָּחַר",
+"basis": "declaration of Israel's election"
+},
+"Deut.7.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא מֵרֻבְּכֶם ... כִּי מֵאַהֲבַת יְהוָה",
+"basis": "explanation of election by love"
+},
+"Deut.7.9a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְיָדַעְתָּ; הָאֵל הַנֶּאֱמָן; וְשָׁמַרְתָּ",
+"basis": "call to know the faithful God"
+},
+"Deut.7.12a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "וְהָיָה עֵקֶב תִּשְׁמְעוּן ... וְשָׁמַר יְהוָה; בָּרוּךְ תִּהְיֶה",
+"basis": "conditional covenant blessing"
+},
+"Deut.7.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְאָכַלְתָּ; לֹא־תָחֹס; כִּי־מוֹקֵשׁ הוּא",
+"basis": "command against the nations"
+},
+"Deut.7.17a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא תִירָא; זָכֹר תִּזְכֹּר; כֵּן־יַעֲשֶׂה יְהוָה",
+"basis": "exhortation not to fear"
+},
+"Deut.7.22a": {
+"kind": "promise",
+"also": [],
+"marker": "וְנָשַׁל יְהוָה ... מְעַט מְעָט",
+"basis": "assurance of gradual conquest"
+},
+"Deut.7.25a": {
+"kind": "prohibition",
+"also": [
+"command",
+"verdict"
+],
+"marker": "לֹא־תַחְמֹד; תִּשְׂרְפוּן; תוֹעֲבַת יְהוָה הוּא",
+"basis": "prohibition of idol metal"
+},
+"Deut.8.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תִּשְׁמְרוּן לַעֲשׂוֹת; לְמַעַן תִּחְיוּן",
+"basis": "command with motive"
+},
+"Deut.8.2a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְזָכַרְתָּ; לְמַעַן עַנֹּתְךָ",
+"basis": "call to remember the testing"
+},
+"Deut.8.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְעַנְּךָ ... וַיַּאֲכִלְךָ; לֹא עַל־הַלֶּחֶם לְבַדּוֹ",
+"basis": "explanation of manna"
+},
+"Deut.8.4a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "לֹא בָלְתָה; וְיָדַעְתָּ; וְשָׁמַרְתָּ",
+"basis": "recollection and exhortation"
+},
+"Deut.8.7a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "אֶרֶץ טוֹבָה; וּבֵרַכְתָּ",
+"basis": "description of the good land"
+},
+"Deut.8.11a": {
+"kind": "warning",
+"also": [],
+"marker": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח",
+"basis": "warning against forgetting"
+},
+"Deut.8.15a": {
+"kind": "assertion",
+"also": [],
+"marker": "הַמּוֹלִיכֲךָ participles",
+"basis": "description of YHWH's guidance"
+},
+"Deut.8.17a": {
+"kind": "warning",
+"also": [
+"command"
+],
+"marker": "וְאָמַרְתָּ בִּלְבָבֶךָ; וְזָכַרְתָּ",
+"basis": "warning against self-reliance"
+},
+"Deut.8.19a": {
+"kind": "warning",
+"also": [],
+"marker": "הַעִדֹתִי ... אָבֹד תֹּאבֵדוּן",
+"basis": "conditional warning with witness formula"
+},
+"Deut.9.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "אַתָּה עֹבֵר הַיּוֹם; הוּא־הָעֹבֵר לְפָנֶיךָ",
+"basis": "assurance of YHWH going before"
+},
+"Deut.9.4a": {
+"kind": "prohibition",
+"also": [
+"assertion",
+"verdict"
+],
+"marker": "אַל־תֹּאמַר בִּלְבָבְךָ; לֹא בְצִדְקָתְךָ; בְּרִשְׁעַת הַגּוֹיִם",
+"basis": "rebuttal of self-righteousness"
+},
+"Deut.9.7a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "זְכֹר אַל־תִּשְׁכַּח; מַמְרִים הֱיִיתֶם",
+"basis": "call to remember with indictment"
+},
+"Deut.9.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאֵשֵׁב בָּהָר",
+"basis": "recollection of Sinai"
+},
+"Deut.9.12a": {
+"kind": "command",
+"also": [
+"verdict",
+"request"
+],
+"marker": "קוּם רֵד; כִּי שִׁחֵת עַמְּךָ; הֶרֶף מִמֶּנִּי",
+"basis": "recalled divine command, verdict and proposal"
+},
+"Deut.9.15a": {
+"kind": "assertion",
+"also": [
+"verdict"
+],
+"marker": "וָאֵרֶא וְהִנֵּה חֲטָאתֶם; וָאֲשַׁבְּרֵם",
+"basis": "recollection of breaking tablets"
+},
+"Deut.9.18a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאֶתְנַפַּל; וַיִּשְׁמַע יְהוָה",
+"basis": "recollection of intercession"
+},
+"Deut.9.21a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאֶשְׂרֹף",
+"basis": "recollection of destroying the calf"
+},
+"Deut.9.22a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "מַקְצִפִים הֱיִיתֶם; מַמְרִים הֱיִיתֶם",
+"basis": "indictment"
+},
+"Deut.9.25a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "אֲדֹנָי יְהוִה אַל־תַּשְׁחֵת; זְכֹר",
+"basis": "recalled intercessory prayer"
+},
+"Deut.10.1a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "פְּסָל־לְךָ; וְאֶכְתֹּב",
+"basis": "recalled divine command"
+},
+"Deut.10.3a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאַעַשׂ; וַיִּכְתֹּב",
+"basis": "recollection of second tablets"
+},
+"Deut.10.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "נָסְעוּ; שָׁם מֵת אַהֲרֹן",
+"basis": "itinerary note"
+},
+"Deut.10.8a": {
+"kind": "assertion",
+"also": [],
+"marker": "הִבְדִּיל יְהוָה; יְהוָה הוּא נַחֲלָתוֹ",
+"basis": "aetiology of Levi's office"
+},
+"Deut.10.10a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיִּשְׁמַע יְהוָה; קוּם לֵךְ",
+"basis": "recollection with divine command"
+},
+"Deut.10.12a": {
+"kind": "question",
+"also": [
+"command"
+],
+"marker": "מָה יְהוָה אֱלֹהֶיךָ שֹׁאֵל",
+"basis": "rhetorical question summarising obligation"
+},
+"Deut.10.14a": {
+"kind": "assertion",
+"also": [],
+"marker": "הֵן לַיהוָה ... הַשָּׁמַיִם; רַק בַּאֲבֹתֶיךָ חָשַׁק",
+"basis": "hymnic assertion"
+},
+"Deut.10.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וּמַלְתֶּם; לֹא תַקְשׁוּ",
+"basis": "heart circumcision"
+},
+"Deut.10.17a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "הוּא אֱלֹהֵי הָאֱלֹהִים ... הָאֵל הַגָּדֹל",
+"basis": "hymnic description of God"
+},
+"Deut.10.19a": {
+"kind": "command",
+"also": [],
+"marker": "וַאֲהַבְתֶּם אֶת־הַגֵּר",
+"basis": "love the sojourner"
+},
+"Deut.10.20a": {
+"kind": "command",
+"also": [
+"assertion",
+"prayer_praise"
+],
+"marker": "תִּירָא ... תִּדְבָּק; הוּא תְהִלָּתְךָ",
+"basis": "commands with hymnic grounding"
+},
+"Deut.11.1a": {
+"kind": "command",
+"also": [],
+"marker": "וְאָהַבְתָּ ... וְשָׁמַרְתָּ",
+"basis": "love and obedience"
+},
+"Deut.11.2a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וִידַעְתֶּם הַיּוֹם; עֵינֵיכֶם הָרֹאֹת",
+"basis": "recital of witnessed acts"
+},
+"Deut.11.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וּשְׁמַרְתֶּם; לְמַעַן תֶּחֶזְקוּ",
+"basis": "command with motive"
+},
+"Deut.11.10a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא כְאֶרֶץ מִצְרַיִם הִוא",
+"basis": "description of the land"
+},
+"Deut.11.13a": {
+"kind": "promise",
+"also": [],
+"marker": "אִם־שָׁמֹעַ תִּשְׁמְעוּ ... וְנָתַתִּי",
+"basis": "first-person conditional promise of rain"
+},
+"Deut.11.16a": {
+"kind": "warning",
+"also": [],
+"marker": "הִשָּׁמְרוּ לָכֶם פֶּן",
+"basis": "warning of drought"
+},
+"Deut.11.18a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְשַׂמְתֶּם ... וּכְתַבְתָּם; לְמַעַן יִרְבּוּ",
+"basis": "commands with motive"
+},
+"Deut.11.22a": {
+"kind": "promise",
+"also": [],
+"marker": "כִּי אִם־שָׁמֹר תִּשְׁמְרוּן ... וְהוֹרִישׁ יְהוָה",
+"basis": "conditional promise of conquest"
+},
+"Deut.11.26a": {
+"kind": "blessing_curse",
+"also": [
+"assertion"
+],
+"marker": "רְאֵה אָנֹכִי נֹתֵן ... בְּרָכָה וּקְלָלָה",
+"basis": "setting blessing and curse before Israel"
+},
+"Deut.11.29a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָתַתָּה אֶת־הַבְּרָכָה עַל־הַר גְּרִזִים",
+"basis": "Gerizim and Ebal prescription"
+},
+"Deut.11.31a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "כִּי אַתֶּם עֹבְרִים; וּשְׁמַרְתֶּם",
+"basis": "summary command"
+},
+"Deut.12.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה הַחֻקִּים nominal clause",
+"basis": "heading of the law code"
+},
+"Deut.12.2a": {
+"kind": "command",
+"also": [],
+"marker": "אַבֵּד תְּאַבְּדוּן",
+"basis": "destruction of cult places"
+},
+"Deut.12.4a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תַעֲשׂוּן כֵּן; כִּי אִם־אֶל־הַמָּקוֹם ... תִּדְרְשׁוּ",
+"basis": "central sanctuary law"
+},
+"Deut.12.8a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תַעֲשׂוּן כְּכֹל; וַהֲבֵאתֶם",
+"basis": "no private worship after rest"
+},
+"Deut.12.13a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "הִשָּׁמֶר לְךָ פֶּן־תַּעֲלֶה; כִּי אִם־בַּמָּקוֹם",
+"basis": "burnt offerings only at the chosen place"
+},
+"Deut.12.15a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תִּזְבַּח וְאָכַלְתָּ; הַדָּם לֹא תֹאכֵלוּ",
+"basis": "profane slaughter permitted, blood forbidden"
+},
+"Deut.12.17a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תוּכַל לֶאֱכֹל; הִשָּׁמֶר ... פֶּן־תַּעֲזֹב",
+"basis": "sacred dues not eaten in towns"
+},
+"Deut.12.20a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יַרְחִיב ... וְזָבַחְתָּ",
+"basis": "casuistic permission of slaughter"
+},
+"Deut.12.23a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "חֲזַק לְבִלְתִּי אֲכֹל; כִּי הַדָּם הוּא הַנָּפֶשׁ",
+"basis": "blood prohibition with rationale"
+},
+"Deut.12.25a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "לֹא תֹּאכְלֶנּוּ; לְמַעַן יִיטַב לְךָ",
+"basis": "blood prohibition with motive"
+},
+"Deut.12.26a": {
+"kind": "command",
+"also": [],
+"marker": "וְעָשִׂיתָ עֹלֹתֶיךָ",
+"basis": "sacrificial procedure at the chosen place"
+},
+"Deut.12.28a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שְׁמֹר וְשָׁמַעְתָּ; לְמַעַן יִיטַב",
+"basis": "exhortation with motive"
+},
+"Deut.12.29a": {
+"kind": "warning",
+"also": [
+"prohibition",
+"verdict"
+],
+"marker": "הִשָּׁמֶר לְךָ פֶּן־תִּנָּקֵשׁ; כָּל־תּוֹעֲבַת יְהוָה",
+"basis": "warning against imitating the nations"
+},
+"Deut.13.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תִשְׁמְרוּ; לֹא־תֹסֵף ... וְלֹא תִגְרַע",
+"basis": "canon formula"
+},
+"Deut.13.2a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יָקוּם casuistic protasis",
+"basis": "case of the false prophet"
+},
+"Deut.13.4a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תִשְׁמַע; כִּי מְנַסֶּה יְהוָה",
+"basis": "do not heed; YHWH is testing"
+},
+"Deut.13.5a": {
+"kind": "command",
+"also": [],
+"marker": "תֵּלֵכוּ ... תִירָאוּ ... תִדְבָּקוּן",
+"basis": "walk after YHWH"
+},
+"Deut.13.6a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "יוּמָת; כִּי דִבֶּר־סָרָה",
+"basis": "death sentence for the false prophet"
+},
+"Deut.13.7a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא־תֹאבֶה; הָרֹג תַּהַרְגֶנּוּ",
+"basis": "enticer within the family"
+},
+"Deut.13.11a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וּסְקַלְתּוֹ; וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּן",
+"basis": "stoning with deterrent effect"
+},
+"Deut.13.13a": {
+"kind": "command",
+"also": [],
+"marker": "הַחֲרֵם אֹתָהּ",
+"basis": "apostate city law"
+},
+"Deut.13.18a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "וְלֹא־יִדְבַּק; לְמַעַן יָשׁוּב יְהוָה",
+"basis": "herem spoil prohibition with motive"
+},
+"Deut.14.1a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תִתְגֹּדְדוּ; בָּנִים אַתֶּם; עַם קָדוֹשׁ אַתָּה",
+"basis": "mourning prohibition grounded in sonship"
+},
+"Deut.14.3a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תֹאכַל כָּל־תּוֹעֵבָה; זֹאת ... תֹּאכֵלוּ",
+"basis": "land animals"
+},
+"Deut.14.9a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "אֶת־זֶה תֹּאכְלוּ; טָמֵא הוּא",
+"basis": "water creatures"
+},
+"Deut.14.11a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תֹּאכֵלוּ; אֲשֶׁר לֹא־תֹאכְלוּ",
+"basis": "birds"
+},
+"Deut.14.21a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא תֹאכְלוּ כָל־נְבֵלָה; כִּי עַם קָדוֹשׁ אַתָּה",
+"basis": "carcass prohibition"
+},
+"Deut.14.21b": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תְבַשֵּׁל",
+"basis": "kid in mother's milk"
+},
+"Deut.14.22a": {
+"kind": "command",
+"also": [],
+"marker": "עַשֵּׂר תְּעַשֵּׂר; לְמַעַן תִּלְמַד",
+"basis": "annual tithe"
+},
+"Deut.14.24a": {
+"kind": "command",
+"also": [],
+"marker": "וְנָתַתָּה בַּכָּסֶף",
+"basis": "tithe conversion"
+},
+"Deut.14.28a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תּוֹצִיא; לְמַעַן יְבָרֶכְךָ",
+"basis": "third-year tithe"
+},
+"Deut.15.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תַּעֲשֶׂה שְׁמִטָּה; לֹא־יִגֹּשׂ",
+"basis": "release of debts"
+},
+"Deut.15.4a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "לֹא יִהְיֶה־בְּךָ אֶבְיוֹן כִּי־בָרֵךְ יְבָרֶכְךָ; רַק אִם־שָׁמוֹעַ",
+"basis": "conditional promise of no poverty"
+},
+"Deut.15.7a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא תְאַמֵּץ ... וְלֹא תִקְפֹּץ; פָּתֹחַ תִּפְתַּח; יְבָרֶכְךָ",
+"basis": "generosity to the poor"
+},
+"Deut.15.11a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "פָּתֹחַ תִּפְתַּח; לֹא־יֶחְדַּל אֶבְיוֹן",
+"basis": "open hand; needy will not cease"
+},
+"Deut.15.12a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִמָּכֵר ... תְּשַׁלְּחֶנּוּ",
+"basis": "release of Hebrew slaves"
+},
+"Deut.15.16a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וְהָיָה לְךָ עֶבֶד עוֹלָם; וּבֵרַכְךָ",
+"basis": "perpetual servant law"
+},
+"Deut.15.19a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תַּקְדִּישׁ; לֹא תִזְבָּחֶנּוּ",
+"basis": "firstling law"
+},
+"Deut.16.1a": {
+"kind": "command",
+"also": [],
+"marker": "שָׁמוֹר ... וְעָשִׂיתָ פֶּסַח",
+"basis": "Passover"
+},
+"Deut.16.3a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא־תֹאכַל ... חָמֵץ; תֹּאכַל ... מַצּוֹת",
+"basis": "unleavened bread"
+},
+"Deut.16.5a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תוּכַל לִזְבֹּחַ; וּבִשַּׁלְתָּ וְאָכַלְתָּ",
+"basis": "Passover at the chosen place"
+},
+"Deut.16.9a": {
+"kind": "command",
+"also": [],
+"marker": "תִּסְפָּר; וְעָשִׂיתָ חַג",
+"basis": "Weeks"
+},
+"Deut.16.13a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "תַּעֲשֶׂה; כִּי יְבָרֶכְךָ",
+"basis": "Booths"
+},
+"Deut.16.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יֵרָאֶה; וְלֹא יֵרָאֶה ... רֵיקָם",
+"basis": "three pilgrimages"
+},
+"Deut.16.18a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תִּתֶּן־לְךָ; לֹא־תִקַּח שֹׁחַד",
+"basis": "appointment of judges"
+},
+"Deut.16.20a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "צֶדֶק צֶדֶק תִּרְדֹּף; לְמַעַן תִּחְיֶה",
+"basis": "pursue justice"
+},
+"Deut.16.21a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־תִטַּע; אֲשֶׁר שָׂנֵא יְהוָה",
+"basis": "Asherah and pillar prohibited"
+},
+"Deut.17.1a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־תִזְבַּח; תוֹעֲבַת יְהוָה הוּא",
+"basis": "blemished sacrifice prohibited"
+},
+"Deut.17.2a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וּסְקַלְתָּם; אֶת־הָרַע בְּעֵינֵי יְהוָה",
+"basis": "law against idolaters"
+},
+"Deut.17.6a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "עַל־פִּי שְׁנַיִם עֵדִים יוּמַת; לֹא יוּמַת עַל־פִּי עֵד אֶחָד",
+"basis": "witness rule"
+},
+"Deut.17.8a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וּבָאתָ; לֹא תָסוּר",
+"basis": "central court"
+},
+"Deut.17.12a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וּמֵת הָאִישׁ; וְכָל־הָעָם יִשְׁמְעוּ וְיִרָאוּ",
+"basis": "contempt of court"
+},
+"Deut.17.14a": {
+"kind": "command",
+"also": [],
+"marker": "שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ",
+"basis": "law of the king"
+},
+"Deut.17.16a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־יַרְבֶּה; לֹא תֹסִפוּן לָשׁוּב",
+"basis": "king not to multiply horses"
+},
+"Deut.17.17a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא יַרְבֶּה",
+"basis": "king not to multiply wives and wealth"
+},
+"Deut.17.18a": {
+"kind": "command",
+"also": [],
+"marker": "וְכָתַב ... וְקָרָא",
+"basis": "king's copy of the torah"
+},
+"Deut.17.20a": {
+"kind": "command",
+"also": [],
+"marker": "לְבִלְתִּי רוּם־לְבָבוֹ purpose infinitive",
+"basis": "purpose of the king's reading"
+},
+"Deut.17.20b": {
+"kind": "command",
+"also": [],
+"marker": "וּלְבִלְתִּי סוּר purpose infinitive",
+"basis": "purpose of the king's reading"
+},
+"Deut.17.20c": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "לְמַעַן יַאֲרִיךְ יָמִים",
+"basis": "promised long reign"
+},
+"Deut.18.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "לֹא־יִהְיֶה ... חֵלֶק; יְהוָה הוּא נַחֲלָתוֹ",
+"basis": "Levites' lack of inheritance"
+},
+"Deut.18.3a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְזֶה יִהְיֶה מִשְׁפַּט הַכֹּהֲנִים; כִּי בוֹ בָּחַר",
+"basis": "priestly dues"
+},
+"Deut.18.6a": {
+"kind": "command",
+"also": [],
+"marker": "וְכִי־יָבֹא הַלֵּוִי ... וְשֵׁרֵת",
+"basis": "rights of a Levite at the chosen place"
+},
+"Deut.18.9a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־תִלְמַד; לֹא־יִמָּצֵא; תוֹעֲבַת יְהוָה",
+"basis": "divination prohibition"
+},
+"Deut.18.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "תָּמִים תִּהְיֶה; לֹא כֵן נָתַן לְךָ",
+"basis": "be whole with YHWH"
+},
+"Deut.18.15a": {
+"kind": "promise",
+"also": [
+"command"
+],
+"marker": "נָבִיא ... יָקִים לְךָ יְהוָה; אֵלָיו תִּשְׁמָעוּן",
+"basis": "promise of a prophet like Moses"
+},
+"Deut.18.16a": {
+"kind": "request",
+"also": [
+"assertion"
+],
+"marker": "לֹא אֹסֵף לִשְׁמֹעַ ... וְלֹא אָמוּת",
+"basis": "recalled request of Israel at Horeb"
+},
+"Deut.18.17a": {
+"kind": "verdict",
+"also": [],
+"marker": "הֵיטִיבוּ אֲשֶׁר דִּבֵּרוּ",
+"basis": "divine approval of the people's request"
+},
+"Deut.18.18a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "נָבִיא אָקִים; וְנָתַתִּי דְבָרַי בְּפִיו; אָנֹכִי אֶדְרֹשׁ",
+"basis": "first-person promise of a prophet with sanction"
+},
+"Deut.18.20a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וּמֵת הַנָּבִיא הַהוּא",
+"basis": "death sentence for presumptuous prophet"
+},
+"Deut.18.21a": {
+"kind": "command",
+"also": [
+"question",
+"assertion"
+],
+"marker": "אֵיכָה נֵדַע; הוּא הַדָּבָר אֲשֶׁר לֹא־דִבְּרוֹ; לֹא תָגוּר",
+"basis": "test of a prophet"
+},
+"Deut.19.1a": {
+"kind": "command",
+"also": [],
+"marker": "תַּבְדִּיל; תָּכִין",
+"basis": "refuge cities in the land"
+},
+"Deut.19.4a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְזֶה דְּבַר הָרֹצֵחַ; יָנוּס",
+"basis": "definition of manslaughter"
+},
+"Deut.19.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְיָסַפְתָּ לְךָ עוֹד שָׁלֹשׁ עָרִים",
+"basis": "additional refuge cities"
+},
+"Deut.19.11a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְנָתְנוּ אֹתוֹ; לֹא־תָחוֹס",
+"basis": "murderer handed over"
+},
+"Deut.19.14a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא תַסִּיג",
+"basis": "boundary prohibition"
+},
+"Deut.19.15a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא־יָקוּם עֵד אֶחָד; עַל־פִּי שְׁנֵי עֵדִים יָקוּם",
+"basis": "witness rule"
+},
+"Deut.19.16a": {
+"kind": "command",
+"also": [],
+"marker": "וַעֲשִׂיתֶם לוֹ כַּאֲשֶׁר זָמַם",
+"basis": "false witness law"
+},
+"Deut.19.20a": {
+"kind": "prohibition",
+"also": [
+"prediction"
+],
+"marker": "וְלֹא תָחוֹס; וְהַנִּשְׁאָרִים יִשְׁמְעוּ וְיִרָאוּ",
+"basis": "talion, no pity"
+},
+"Deut.20.1a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "לֹא תִירָא; כִּי־יְהוָה אֱלֹהֶיךָ עִמָּךְ",
+"basis": "exhortation before war"
+},
+"Deut.20.2a": {
+"kind": "prohibition",
+"also": [
+"promise"
+],
+"marker": "אַל־יֵרַךְ לְבַבְכֶם אַל־תִּירְאוּ; הַהֹלֵךְ עִמָּכֶם ... לְהוֹשִׁיעַ",
+"basis": "priest's prescribed exhortation"
+},
+"Deut.20.5a": {
+"kind": "command",
+"also": [
+"question"
+],
+"marker": "מִי־הָאִישׁ ... יֵלֵךְ וְיָשֹׁב",
+"basis": "officers' prescribed exemptions"
+},
+"Deut.20.10a": {
+"kind": "command",
+"also": [],
+"marker": "וְקָרָאתָ אֵלֶיהָ לְשָׁלוֹם",
+"basis": "siege of distant cities"
+},
+"Deut.20.16a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא תְחַיֶּה; הַחֲרֵם תַּחֲרִימֵם",
+"basis": "herem of the nations"
+},
+"Deut.20.19a": {
+"kind": "prohibition",
+"also": [
+"question"
+],
+"marker": "לֹא־תַשְׁחִית אֶת־עֵצָהּ; הַאָדָם עֵץ הַשָּׂדֶה",
+"basis": "fruit trees spared in siege"
+},
+"Deut.21.1a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִמָּצֵא חָלָל ... וְלָקְחוּ",
+"basis": "unsolved homicide rite"
+},
+"Deut.21.5a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְנִגְּשׁוּ הַכֹּהֲנִים; כִּי בָם בָּחַר",
+"basis": "priests' role"
+},
+"Deut.21.6a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "יָדֵינוּ לֹא שָׁפְכוּ; כַּפֵּר לְעַמְּךָ ... יְהוָה",
+"basis": "elders' prescribed declaration and plea for atonement"
+},
+"Deut.21.10a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וּלְקַחְתָּ; לֹא־תִתְעַמֵּר בָּהּ",
+"basis": "captive woman law"
+},
+"Deut.21.15a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא יוּכַל לְבַכֵּר; יַכִּיר",
+"basis": "firstborn's right"
+},
+"Deut.21.18a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "וּרְגָמֻהוּ; וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ",
+"basis": "rebellious son"
+},
+"Deut.21.22a": {
+"kind": "prohibition",
+"also": [
+"command",
+"verdict"
+],
+"marker": "לֹא־תָלִין; קָבוֹר תִּקְבְּרֶנּוּ; קִלְלַת אֱלֹהִים תָּלוּי",
+"basis": "burial of the hanged"
+},
+"Deut.22.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "הָשֵׁב תְּשִׁיבֵם; לֹא תוּכַל לְהִתְעַלֵּם",
+"basis": "return lost property"
+},
+"Deut.22.4a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "הָקֵם תָּקִים; לֹא־תִרְאֶה ... וְהִתְעַלַּמְתָּ",
+"basis": "help with fallen animal"
+},
+"Deut.22.5a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־יִהְיֶה; לֹא־יִלְבַּשׁ; תוֹעֲבַת יְהוָה",
+"basis": "cross-dressing prohibition"
+},
+"Deut.22.6a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא־תִקַּח הָאֵם; שַׁלֵּחַ תְּשַׁלַּח; לְמַעַן יִיטַב",
+"basis": "mother bird law"
+},
+"Deut.22.8a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְעָשִׂיתָ מַעֲקֶה; וְלֹא־תָשִׂים דָּמִים",
+"basis": "parapet law"
+},
+"Deut.22.9a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תִזְרַע; לֹא־תַחֲרֹשׁ; לֹא תִלְבַּשׁ",
+"basis": "mixtures"
+},
+"Deut.22.12a": {
+"kind": "command",
+"also": [],
+"marker": "גְּדִלִים תַּעֲשֶׂה",
+"basis": "tassels"
+},
+"Deut.22.13a": {
+"kind": "command",
+"also": [],
+"marker": "כִּי־יִקַּח אִישׁ ... וְשָׂם לָהּ עֲלִילֹת casuistic protasis",
+"basis": "case of the slandered bride"
+},
+"Deut.22.15a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וְלָקַח; וְעָנְשׁוּ; כִּי הוֹצִיא שֵׁם רָע",
+"basis": "ruling against the false accuser"
+},
+"Deut.22.20a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וּסְקָלוּהָ; כִּי־עָשְׂתָה נְבָלָה",
+"basis": "ruling if charge is true"
+},
+"Deut.22.22a": {
+"kind": "command",
+"also": [],
+"marker": "וּמֵתוּ גַּם־שְׁנֵיהֶם",
+"basis": "adultery law"
+},
+"Deut.22.23a": {
+"kind": "command",
+"also": [],
+"marker": "וּסְקַלְתֶּם",
+"basis": "betrothed virgin in the city"
+},
+"Deut.22.25a": {
+"kind": "command",
+"also": [
+"verdict"
+],
+"marker": "וּמֵת הָאִישׁ ... לְבַדּוֹ; אֵין לַנַּעֲרָ חֵטְא",
+"basis": "betrothed virgin in the field"
+},
+"Deut.22.28a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְנָתַן; לֹא־יוּכַל שַׁלְּחָה",
+"basis": "unbetrothed virgin"
+},
+"Deut.23.1a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־יִקַּח",
+"basis": "father's wife"
+},
+"Deut.23.2a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־יָבֹא",
+"basis": "exclusion from the assembly"
+},
+"Deut.23.4a": {
+"kind": "prohibition",
+"also": [
+"assertion"
+],
+"marker": "לֹא־יָבֹא; וַיַּהֲפֹךְ ... הַקְּלָלָה לִבְרָכָה",
+"basis": "exclusion of Ammon and Moab with history"
+},
+"Deut.23.8a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־תְתַעֵב; יָבֹא",
+"basis": "Edomite and Egyptian"
+},
+"Deut.23.10a": {
+"kind": "command",
+"also": [],
+"marker": "וְנִשְׁמַרְתָּ; וְיָצָא",
+"basis": "camp purity"
+},
+"Deut.23.13a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְכִסִּיתָ; כִּי יְהוָה ... מִתְהַלֵּךְ",
+"basis": "camp sanitation grounded in YHWH's presence"
+},
+"Deut.23.16a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תַסְגִּיר; לֹא תּוֹנֶנּוּ",
+"basis": "escaped slave"
+},
+"Deut.23.18a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־תִהְיֶה; לֹא־תָבִיא; תוֹעֲבַת יְהוָה",
+"basis": "cult prostitution prohibition"
+},
+"Deut.23.20a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא־תַשִּׁיךְ; לַנָּכְרִי תַשִּׁיךְ; לְמַעַן יְבָרֶכְךָ",
+"basis": "interest law"
+},
+"Deut.23.22a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא תְאַחֵר; תִּשְׁמֹר וְעָשִׂיתָ",
+"basis": "vow payment"
+},
+"Deut.23.25a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְאָכַלְתָּ; לֹא תִתֵּן; לֹא תָנִיף",
+"basis": "eating in a neighbour's field"
+},
+"Deut.24.1a": {
+"kind": "prohibition",
+"also": [
+"verdict"
+],
+"marker": "לֹא־יוּכַל ... לָשׁוּב לְקַחְתָּהּ; תוֹעֵבָה הִוא",
+"basis": "remarriage law"
+},
+"Deut.24.5a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "לֹא יֵצֵא בַּצָּבָא; נָקִי יִהְיֶה",
+"basis": "newly married exemption"
+},
+"Deut.24.6a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־יַחֲבֹל",
+"basis": "millstone pledge"
+},
+"Deut.24.7a": {
+"kind": "command",
+"also": [],
+"marker": "וּמֵת הַגַּנָּב",
+"basis": "kidnapping law"
+},
+"Deut.24.8a": {
+"kind": "command",
+"also": [],
+"marker": "הִשָּׁמֶר ... לַעֲשׂוֹת; זָכוֹר",
+"basis": "skin disease and Miriam"
+},
+"Deut.24.10a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא־תָבֹא; הָשֵׁב תָּשִׁיב; וּלְךָ תִּהְיֶה צְדָקָה",
+"basis": "pledge law"
+},
+"Deut.24.14a": {
+"kind": "prohibition",
+"also": [
+"command",
+"warning"
+],
+"marker": "לֹא־תַעֲשֹׁק; בְּיוֹמוֹ תִתֵּן; וְהָיָה בְךָ חֵטְא",
+"basis": "wage law"
+},
+"Deut.24.16a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא־יוּמְתוּ; אִישׁ בְּחֶטְאוֹ יוּמָתוּ",
+"basis": "individual liability"
+},
+"Deut.24.17a": {
+"kind": "prohibition",
+"also": [
+"command"
+],
+"marker": "לֹא תַטֶּה; וְלֹא תַחֲבֹל; וְזָכַרְתָּ",
+"basis": "justice for the vulnerable"
+},
+"Deut.24.19a": {
+"kind": "prohibition",
+"also": [
+"command",
+"promise"
+],
+"marker": "לֹא תָשׁוּב לְקַחְתּוֹ; לַגֵּר ... יִהְיֶה; לְמַעַן יְבָרֶכְךָ",
+"basis": "gleanings law"
+},
+"Deut.25.1a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְהִצְדִּיקוּ ... וְהִרְשִׁיעוּ; לֹא יֹסִיף",
+"basis": "flogging law"
+},
+"Deut.25.4a": {
+"kind": "prohibition",
+"also": [],
+"marker": "לֹא־תַחְסֹם",
+"basis": "ox not muzzled"
+},
+"Deut.25.5a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "יְבָמָהּ יָבֹא עָלֶיהָ; לֹא־תִהְיֶה ... הַחוּצָה",
+"basis": "levirate law"
+},
+"Deut.25.7a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "וְעָלְתָה ... וְאָמְרָה; כָּכָה יֵעָשֶׂה לָאִישׁ",
+"basis": "halitsah procedure and declaration"
+},
+"Deut.25.11a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "וְקַצֹּתָה; לֹא תָחוֹס",
+"basis": "penalty law"
+},
+"Deut.25.13a": {
+"kind": "prohibition",
+"also": [
+"command",
+"verdict"
+],
+"marker": "לֹא־יִהְיֶה לְךָ ... אֶבֶן וָאָבֶן; יִהְיֶה־לָּךְ; תוֹעֲבַת יְהוָה",
+"basis": "just weights"
+},
+"Deut.25.17a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "זָכוֹר; תִּמְחֶה; לֹא תִּשְׁכָּח",
+"basis": "remember Amalek"
+},
+"Deut.26.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וְלָקַחְתָּ; הִגַּדְתִּי הַיּוֹם",
+"basis": "firstfruits rite and declaration"
+},
+"Deut.26.5a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "אֲרַמִּי אֹבֵד אָבִי וַיֵּרֶד",
+"basis": "prescribed historical confession"
+},
+"Deut.26.6a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "וַיָּרֵעוּ ... וַנִּצְעַק ... וַיּוֹצִאֵנוּ",
+"basis": "prescribed historical confession"
+},
+"Deut.26.10a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "הִנֵּה הֵבֵאתִי ... אֲשֶׁר־נָתַתָּה לִּי יְהוָה; וְשָׂמַחְתָּ",
+"basis": "offering declaration addressed to YHWH and command to rejoice"
+},
+"Deut.26.12a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "בִּעַרְתִּי ... לֹא־עָבַרְתִּי",
+"basis": "prescribed declaration of compliance before YHWH"
+},
+"Deut.26.15a": {
+"kind": "prayer_praise",
+"also": [],
+"marker": "הַשְׁקִיפָה ... וּבָרֵךְ imperatives to YHWH",
+"basis": "prescribed prayer for blessing"
+},
+"Deut.26.16a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "מְצַוְּךָ; הֶאֱמַרְתָּ",
+"basis": "covenant declaration"
+},
+"Deut.26.18a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "הֶאֱמִירְךָ הַיּוֹם; וּלְתִתְּךָ עֶלְיוֹן",
+"basis": "covenant declaration of Israel's status"
+},
+"Deut.27.1a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "וַיְצַו; שָׁמֹר infinitive absolute",
+"basis": "command to keep the commandment"
+},
+"Deut.27.2a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וַהֲקֵמֹתָ ... וְכָתַבְתָּ; לְמַעַן אֲשֶׁר תָּבֹא",
+"basis": "inscribed stones"
+},
+"Deut.27.4a": {
+"kind": "command",
+"also": [
+"prohibition"
+],
+"marker": "תָּקִימוּ; וּבָנִיתָ; לֹא־תָנִיף",
+"basis": "altar on Ebal"
+},
+"Deut.27.8a": {
+"kind": "command",
+"also": [],
+"marker": "וְכָתַבְתָּ",
+"basis": "writing the torah clearly"
+},
+"Deut.27.9a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "נִהְיֵיתָ לְעָם; הַסְכֵּת וּשְׁמַע; וְשָׁמַעְתָּ",
+"basis": "declaration of covenant status"
+},
+"Deut.27.11a": {
+"kind": "command",
+"also": [],
+"marker": "יַעַמְדוּ",
+"basis": "tribal arrangement"
+},
+"Deut.27.15a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "אָרוּר",
+"basis": "curse on secret idolatry"
+},
+"Deut.27.16a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "אָרוּר series",
+"basis": "curses"
+},
+"Deut.27.20a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "אָרוּר series",
+"basis": "curses"
+},
+"Deut.27.24a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "אָרוּר series",
+"basis": "curses"
+},
+"Deut.27.26a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "אָרוּר",
+"basis": "curse on non-observance"
+},
+"Deut.28.1a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "אִם־שָׁמוֹעַ תִּשְׁמַע ... וּנְתָנְךָ",
+"basis": "conditional covenant blessing"
+},
+"Deut.28.3a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "בָּרוּךְ אַתָּה series",
+"basis": "blessing formulas"
+},
+"Deut.28.7a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "יִתֵּן יְהוָה; יְצַו; יְקִימְךָ",
+"basis": "covenant blessings"
+},
+"Deut.28.12a": {
+"kind": "promise",
+"also": [
+"blessing_curse"
+],
+"marker": "יִפְתַּח יְהוָה; וּנְתָנְךָ לְרֹאשׁ",
+"basis": "covenant blessings"
+},
+"Deut.28.15a": {
+"kind": "blessing_curse",
+"also": [
+"warning"
+],
+"marker": "אִם־לֹא תִשְׁמַע; אָרוּר אַתָּה series",
+"basis": "curse formulas"
+},
+"Deut.28.20a": {
+"kind": "warning",
+"also": [
+"blessing_curse",
+"verdict"
+],
+"marker": "יְשַׁלַּח יְהוָה ... הַמְּאֵרָה; מִפְּנֵי רֹעַ מַעֲלָלֶיךָ",
+"basis": "covenant curses"
+},
+"Deut.28.25a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "יִתֶּנְךָ יְהוָה נִגָּף",
+"basis": "covenant curses"
+},
+"Deut.28.27a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "יַכְּכָה יְהוָה",
+"basis": "covenant curses"
+},
+"Deut.28.30a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "תְאָרֵשׂ ... וְאִישׁ אַחֵר; futility formula",
+"basis": "futility curses"
+},
+"Deut.28.35a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "יוֹלֵךְ יְהוָה אֹתְךָ",
+"basis": "exile curse"
+},
+"Deut.28.38a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "futility formula",
+"basis": "agricultural and social curses"
+},
+"Deut.28.45a": {
+"kind": "warning",
+"also": [
+"verdict",
+"blessing_curse"
+],
+"marker": "וּבָאוּ עָלֶיךָ; כִּי־לֹא שָׁמַעְתָּ",
+"basis": "curses with stated cause"
+},
+"Deut.28.49a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "יִשָּׂא יְהוָה עָלֶיךָ גּוֹי",
+"basis": "invasion curse"
+},
+"Deut.28.53a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְאָכַלְתָּ פְרִי־בִטְנְךָ",
+"basis": "siege curse"
+},
+"Deut.28.58a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "אִם־לֹא תִשְׁמֹר ... וְהִפְלָא",
+"basis": "plague curse"
+},
+"Deut.28.62a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וְנִשְׁאַרְתֶּם בִּמְתֵי מְעָט",
+"basis": "depopulation curse"
+},
+"Deut.28.64a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וֶהֱפִיצְךָ יְהוָה",
+"basis": "dispersion curse"
+},
+"Deut.28.68a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "וֶהֱשִׁיבְךָ יְהוָה מִצְרַיִם",
+"basis": "return to Egypt curse"
+},
+"Deut.28.69a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֵלֶּה דִבְרֵי הַבְּרִית",
+"basis": "colophon"
+},
+"Deut.29.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "אַתֶּם רְאִיתֶם; וְלֹא־נָתַן יְהוָה לָכֶם לֵב",
+"basis": "appeal to witnessed history"
+},
+"Deut.29.4a": {
+"kind": "assertion",
+"also": [],
+"marker": "וָאוֹלֵךְ 1st person; לְמַעַן תֵּדְעוּ",
+"basis": "first-person divine recollection"
+},
+"Deut.29.6a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיֵּצֵא ... וַנַּכֵּם",
+"basis": "historical retrospect"
+},
+"Deut.29.8a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "וּשְׁמַרְתֶּם; לְמַעַן תַּשְׂכִּילוּ",
+"basis": "command with motive"
+},
+"Deut.29.9a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "אַתֶּם נִצָּבִים הַיּוֹם; לְמַעַן הָקִים",
+"basis": "covenant assembly declaration"
+},
+"Deut.29.13a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָנֹכִי כֹּרֵת participle",
+"basis": "declaration of covenant scope"
+},
+"Deut.29.15a": {
+"kind": "warning",
+"also": [
+"assertion"
+],
+"marker": "פֶּן־יֵשׁ בָּכֶם; כִּי־אַתֶּם יְדַעְתֶּם",
+"basis": "warning against idolatry"
+},
+"Deut.29.18a": {
+"kind": "warning",
+"also": [
+"blessing_curse"
+],
+"marker": "לֹא־יֹאבֶה יְהוָה סְלֹחַ; כָּל־הָאָלָה",
+"basis": "warning to the self-blessing apostate"
+},
+"Deut.29.21a": {
+"kind": "prediction",
+"also": [
+"verdict",
+"question"
+],
+"marker": "וְאָמַר הַדּוֹר הָאַחֲרוֹן; עַל־מֶה עָשָׂה יְהוָה; עַל אֲשֶׁר עָזְבוּ",
+"basis": "foretold question and answer of the nations"
+},
+"Deut.29.28a": {
+"kind": "assertion",
+"also": [],
+"marker": "הַנִּסְתָּרֹת לַיהוָה ... וְהַנִּגְלֹת לָנוּ nominal clause",
+"basis": "aphorism on hidden and revealed things"
+},
+"Deut.30.1a": {
+"kind": "promise",
+"also": [
+"prediction"
+],
+"marker": "וַהֲשֵׁבֹתָ ... וְשָׁב יְהוָה אֶת־שְׁבוּתְךָ",
+"basis": "promise of restoration upon return"
+},
+"Deut.30.6a": {
+"kind": "promise",
+"also": [],
+"marker": "וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ",
+"basis": "promise of heart circumcision"
+},
+"Deut.30.7a": {
+"kind": "promise",
+"also": [],
+"marker": "וְנָתַן יְהוָה ... הָאָלוֹת עַל־אֹיְבֶיךָ; יָשׁוּב יְהוָה לָשׂוּשׂ",
+"basis": "promise of reversal of curses"
+},
+"Deut.30.11a": {
+"kind": "assertion",
+"also": [],
+"marker": "לֹא־נִפְלֵאת הִוא; כִּי־קָרוֹב אֵלֶיךָ הַדָּבָר",
+"basis": "the commandment is near"
+},
+"Deut.30.15a": {
+"kind": "blessing_curse",
+"also": [
+"promise",
+"warning"
+],
+"marker": "רְאֵה נָתַתִּי לְפָנֶיךָ ... הַחַיִּים ... וְהַמָּוֶת; אָבֹד תֹּאבֵדוּן",
+"basis": "the two ways set before Israel"
+},
+"Deut.30.19a": {
+"kind": "command",
+"also": [
+"blessing_curse"
+],
+"marker": "הַעִידֹתִי; וּבָחַרְתָּ בַּחַיִּים",
+"basis": "call to choose life"
+},
+"Deut.31.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה אָנֹכִי; לֹא תַעֲבֹר",
+"basis": "Moses' age and exclusion"
+},
+"Deut.31.3a": {
+"kind": "promise",
+"also": [
+"command",
+"prohibition"
+],
+"marker": "הוּא עֹבֵר לְפָנֶיךָ; חִזְקוּ וְאִמְצוּ; לֹא יַרְפְּךָ",
+"basis": "assurance and exhortation"
+},
+"Deut.31.7a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "חֲזַק וֶאֱמָץ; אַתָּה תָּבוֹא; הוּא יִהְיֶה עִמָּךְ",
+"basis": "commissioning of Joshua"
+},
+"Deut.31.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּכְתֹּב מֹשֶׁה",
+"basis": "report of writing the torah"
+},
+"Deut.31.10a": {
+"kind": "command",
+"also": [],
+"marker": "תִּקְרָא; הַקְהֵל",
+"basis": "septennial reading"
+},
+"Deut.31.14a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "קְרָא; הֵן קָרְבוּ יָמֶיךָ; וַיֵּרָא יְהוָה",
+"basis": "summons and announced death"
+},
+"Deut.31.16a": {
+"kind": "prediction",
+"also": [
+"warning",
+"verdict"
+],
+"marker": "וְקָם הָעָם הַזֶּה וְזָנָה; וְאָנֹכִי הַסְתֵּר אַסְתִּיר",
+"basis": "divine foretelling of apostasy and hiding of face"
+},
+"Deut.31.19a": {
+"kind": "command",
+"also": [
+"prediction"
+],
+"marker": "כִּתְבוּ; וְלַמְּדָהּ; כִּי לֹא תִשָּׁכַח",
+"basis": "command to write the song as witness"
+},
+"Deut.31.22a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיִּכְתֹּב",
+"basis": "report"
+},
+"Deut.31.23a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "חֲזַק וֶאֱמָץ; וְאָנֹכִי אֶהְיֶה עִמָּךְ",
+"basis": "divine commissioning of Joshua"
+},
+"Deut.31.24a": {
+"kind": "assertion",
+"also": [
+"command"
+],
+"marker": "וַיְצַו; לָקֹחַ ... וְשַׂמְתֶּם",
+"basis": "report with command to place the book"
+},
+"Deut.31.27a": {
+"kind": "prediction",
+"also": [
+"verdict",
+"command"
+],
+"marker": "כִּי־הַשְׁחֵת תַּשְׁחִתוּן; יָדַעְתִּי אֶת־מֶרְיְךָ; הַקְהִילוּ",
+"basis": "foretold corruption"
+},
+"Deut.31.30a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיְדַבֵּר",
+"basis": "report"
+},
+"Deut.32.1a": {
+"kind": "command",
+"also": [
+"prayer_praise"
+],
+"marker": "הַאֲזִינוּ; הָבוּ גֹדֶל לֵאלֹהֵינוּ",
+"basis": "summons and call to ascribe greatness"
+},
+"Deut.32.4a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "הַצּוּר תָּמִים פָּעֳלוֹ",
+"basis": "hymnic praise of YHWH's justice"
+},
+"Deut.32.5a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "שִׁחֵת לוֹ; עַם נָבָל; הֲלוֹא־הוּא אָבִיךָ",
+"basis": "indictment of Israel"
+},
+"Deut.32.7a": {
+"kind": "command",
+"also": [
+"assertion"
+],
+"marker": "זְכֹר ... שְׁאַל; כִּי חֵלֶק יְהוָה עַמּוֹ",
+"basis": "call to remember the allotment"
+},
+"Deut.32.10a": {
+"kind": "assertion",
+"also": [
+"prayer_praise"
+],
+"marker": "יִמְצָאֵהוּ; יְהוָה בָּדָד יַנְחֶנּוּ",
+"basis": "recital of YHWH's care"
+},
+"Deut.32.15a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וַיִּשְׁמַן יְשֻׁרוּן וַיִּבְעָט; וַיִּטֹּשׁ",
+"basis": "indictment of apostasy"
+},
+"Deut.32.19a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "אַסְתִּירָה פָנַי; וַאֲנִי אַקְנִיאֵם",
+"basis": "divine threat with verdict on the generation"
+},
+"Deut.32.22a": {
+"kind": "warning",
+"also": [],
+"marker": "אֵשׁ קָדְחָה בְאַפִּי; אַסְפֶּה עָלֵימוֹ",
+"basis": "divine threat of calamities"
+},
+"Deut.32.26a": {
+"kind": "assertion",
+"also": [],
+"marker": "אָמַרְתִּי אַפְאֵיהֶם; לוּלֵי כַּעַס אוֹיֵב",
+"basis": "divine statement of restraint"
+},
+"Deut.32.28a": {
+"kind": "verdict",
+"also": [
+"question"
+],
+"marker": "גּוֹי אֹבַד עֵצוֹת; אֵיכָה יִרְדֹּף אֶחָד אֶלֶף",
+"basis": "judgement on the nation's folly"
+},
+"Deut.32.32a": {
+"kind": "warning",
+"also": [
+"verdict"
+],
+"marker": "לִי נָקָם וְשִׁלֵּם; קָרוֹב יוֹם אֵידָם",
+"basis": "announced vengeance"
+},
+"Deut.32.36a": {
+"kind": "prediction",
+"also": [
+"question"
+],
+"marker": "כִּי־יָדִין יְהוָה עַמּוֹ; אֵי אֱלֹהֵימוֹ",
+"basis": "announced vindication and taunt to the gods"
+},
+"Deut.32.39a": {
+"kind": "assertion",
+"also": [],
+"marker": "אֲנִי אֲנִי הוּא וְאֵין אֱלֹהִים עִמָּדִי",
+"basis": "divine self-declaration"
+},
+"Deut.32.40a": {
+"kind": "promise",
+"also": [
+"warning"
+],
+"marker": "חַי אָנֹכִי לְעֹלָם oath; אָשִׁיב נָקָם",
+"basis": "divine oath of vengeance"
+},
+"Deut.32.43a": {
+"kind": "prayer_praise",
+"also": [
+"promise"
+],
+"marker": "הַרְנִינוּ גוֹיִם; כִּי דַם־עֲבָדָיו יִקּוֹם",
+"basis": "call to praise with promised vengeance and atonement"
+},
+"Deut.32.44a": {
+"kind": "command",
+"also": [
+"promise"
+],
+"marker": "שִׂימוּ לְבַבְכֶם; תַּאֲרִיכוּ יָמִים",
+"basis": "exhortation after the song"
+},
+"Deut.32.48a": {
+"kind": "command",
+"also": [
+"verdict",
+"prediction"
+],
+"marker": "עֲלֵה; וּמֻת; עַל אֲשֶׁר מְעַלְתֶּם",
+"basis": "command to ascend and die, with reason"
+},
+"Deut.33.1a": {
+"kind": "assertion",
+"also": [],
+"marker": "וְזֹאת הַבְּרָכָה",
+"basis": "heading"
+},
+"Deut.33.2a": {
+"kind": "prayer_praise",
+"also": [
+"assertion"
+],
+"marker": "יְהוָה מִסִּינַי בָּא",
+"basis": "hymnic theophany"
+},
+"Deut.33.6a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "יְחִי ... וְאַל־יָמֹת jussives",
+"basis": "blessing of Reuben"
+},
+"Deut.33.7a": {
+"kind": "prayer_praise",
+"also": [
+"blessing_curse"
+],
+"marker": "שְׁמַע יְהוָה",
+"basis": "blessing of Judah as petition"
+},
+"Deut.33.8a": {
+"kind": "blessing_curse",
+"also": [
+"prayer_praise"
+],
+"marker": "בָּרֵךְ יְהוָה חֵילוֹ; מְחַץ",
+"basis": "blessing of Levi"
+},
+"Deut.33.12a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "יְדִיד יְהוָה יִשְׁכֹּן לָבֶטַח",
+"basis": "blessing of Benjamin"
+},
+"Deut.33.13a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "מְבֹרֶכֶת יְהוָה אַרְצוֹ",
+"basis": "blessing of Joseph"
+},
+"Deut.33.18a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "שְׂמַח זְבוּלֻן",
+"basis": "blessing of Zebulun and Issachar"
+},
+"Deut.33.20a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "בָּרוּךְ מַרְחִיב גָּד",
+"basis": "blessing of Gad"
+},
+"Deut.33.22a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "דָּן גּוּר אַרְיֵה; מָלֵא בִּרְכַּת יְהוָה",
+"basis": "blessings of Dan and Naphtali"
+},
+"Deut.33.24a": {
+"kind": "blessing_curse",
+"also": [],
+"marker": "בָּרוּךְ מִבָּנִים אָשֵׁר",
+"basis": "blessing of Asher"
+},
+"Deut.33.26a": {
+"kind": "prayer_praise",
+"also": [
+"blessing_curse"
+],
+"marker": "אֵין כָּאֵל יְשֻׁרוּן; אַשְׁרֶיךָ יִשְׂרָאֵל",
+"basis": "hymnic conclusion"
+},
+"Deut.34.1a": {
+"kind": "assertion",
+"also": [
+"promise"
+],
+"marker": "וַיַּעַל; וַיַּרְאֵהוּ; זֹאת הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי",
+"basis": "narrative of the view of the land"
+},
+"Deut.34.5a": {
+"kind": "assertion",
+"also": [],
+"marker": "וַיָּמָת ... וַיִּקְבֹּר",
+"basis": "report of Moses' death"
+},
+"Deut.34.7a": {
+"kind": "assertion",
+"also": [],
+"marker": "בֶּן־מֵאָה וְעֶשְׂרִים; וַיִּבְכּוּ",
+"basis": "report of age and mourning"
+},
+"Deut.34.9a": {
+"kind": "assertion",
+"also": [],
+"marker": "מָלֵא רוּחַ חָכְמָה; וַיִּשְׁמְעוּ",
+"basis": "report of Joshua's succession"
+},
+"Deut.34.10a": {
+"kind": "verdict",
+"also": [
+"assertion"
+],
+"marker": "וְלֹא־קָם נָבִיא עוֹד ... כְּמֹשֶׁה",
+"basis": "epitaph evaluating Moses"
+}
+}
+}

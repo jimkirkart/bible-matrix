@@ -1,0 +1,3329 @@
+{
+ "batch": "r20",
+ "complete": true,
+ "passages": {
+  "1Esd.1.1a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.1-2 corresponds to 2 Chronicles 35:1-2 and agrees with it in substance (the Passover kept at Jerusalem on the fourteenth day of the first month, the priests set in their courses), but the wording differs in detail. The Greek has ἤγαγεν Ἰωσείας τὸ πάσχα … τῷ κυρίῳ αὐτοῦ ('Josiah held the Passover … to his Lord') where the Masoretic Text has וַיַּעַשׂ יֹאשִׁיָּהוּ … פֶּסַח לַיהוָה ('Josiah kept a Passover to the LORD'); and in 1.2 the Greek has the priests ἐστολισμένους ἐν τῷ ἱερῷ τοῦ κυρίου ('robed, in the temple of the Lord') where 2 Chronicles 35:2 has וַיְחַזְּקֵם לַעֲבוֹדַת בֵּית יְהוָה ('and he encouraged them for the service of the house of the LORD'). Swete's and Brenton's Greek agree here except for spelling (Ἰωσείας / Ἰωσίας) and ἔθυσαν / ἔθυσε.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἤγαγεν Ἰωσείας τὸ πάσχα … τῷ κυρίῳ αὐτοῦ … στήσας τοὺς ἱερεῖς κατʼ ἐφημερίας ἐστολισμένους ἐν τῷ ἱερῷ τοῦ κυρίου",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἤγαγεν Ἰωσίας τὸ πάσχα … τῷ Κυρίῳ αὐτοῦ … ἐστολισμένους ἐν τῷ ἱερῷ τοῦ Κυρίου (1 Esdras 1:1-2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיַּעַשׂ יֹאשִׁיָּהוּ בִירוּשָׁלִַם פֶּסַח לַיהוָה … וַיַּעֲמֵד הַכֹּהֲנִים עַל־מִשְׁמְרוֹתָם וַיְחַזְּקֵם לַעֲבוֹדַת בֵּית יְהוָה (2 Chronicles 35:1-2)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Greek of 1 Esdras 1.1-2 in Swete and Brenton was compared with the Masoretic Text of 2 Chronicles 35:1-2; the general note was confirmed and made specific by naming the two differing phrases."
+  },
+  "1Esd.1.3a": {
+   "status": "verified with sources",
+   "divergence": "At the parallel of 2 Chronicles 35:4 the Masoretic Text has וּבְמִכְתַּב שְׁלֹמֹה בְנוֹ ('and according to the writing of Solomon his son'), while 1 Esdras has κατὰ τὴν μεγαλειότητα Σαλωμὼν τοῦ υἱοῦ αὐτοῦ ('according to the magnificence of Solomon his son'); Swete and Brenton agree (Swete numbers the clause within 1.4, Brenton at 1:5). The Septuagint of 2 Chronicles 35:4 in Brenton has a third wording, διὰ χειρὸς Σαλωμὼν ('by the hand of Solomon'). In the first clause all three agree on 'the writing of David' (κατὰ τὴν γραφὴν Δαυείδ / בִּכְתָב דָּוִיד).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בִּכְתָב דָּוִיד מֶלֶךְ יִשְׂרָאֵל וּבְמִכְתַּב שְׁלֹמֹה בְנוֹ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "κατὰ τὴν γραφὴν Δαυεὶδ βασιλέως Ἰσραὴλ καὶ κατὰ τὴν μεγαλειότητα Σαλωμὼν τοῦ υἱοῦ αὐτοῦ (1.4)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "κατὰ τὴν γραφὴν Δαυὶδ βασιλέως Ἰσραὴλ, καὶ κατὰ τὴν μεγαλειότητα Σαλωμὼν τοῦ υἱοῦ αὐτοῦ (1 Esdras 1:5)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint of 2 Chronicles 35:4 (Brenton's Greek text)",
+     "reading": "κατὰ τὴν γραφὴν Δαυὶδ … καὶ διὰ χειρὸς Σαλωμὼν υἱοῦ αὐτοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of 2 Chronicles 35:4 and both Greek texts of 1 Esdras were checked; the note is confirmed, with the verse location made exact and the different Septuagint wording of Chronicles added."
+  },
+  "1Esd.1.7a": {
+   "status": "verified with sources",
+   "divergence": "2 Chronicles 35:9 (Masoretic Text) gives the Levites חֲמֵשֶׁת אֲלָפִים וּבָקָר חֲמֵשׁ מֵאוֹת ('five thousand small cattle and five hundred oxen'). At 1 Esdras 1.9 the two printed Greek witnesses differ from each other: Swete reads πρόβατα χίλια, μόσχους ἑπτακοσίους ('a thousand sheep, seven hundred calves'), while Brenton reads πρόβατα πεντακισχίλια, μόσχους ἑπτακοσίους ('five thousand sheep, seven hundred calves'). The figure of 700 calves against 500 oxen is common to both Greek texts; the figure of 1,000 against 5,000 is found only in Swete's text, Brenton agreeing with the Masoretic 5,000.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חֲמֵשֶׁת אֲלָפִים וּבָקָר חֲמֵשׁ מֵאוֹת (2 Chronicles 35:9)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "πρόβατα χίλια, μόσχους ἑπτακοσίους (1.9)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "πρόβατα πεντακισχίλια, μόσχους ἑπτακοσίους (1 Esdras 1:9)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text and both Greek texts were compared; the note was corrected to show that only Swete's text reads 1,000 while Brenton reads 5,000 with the Masoretic Text, the 700 calves being common to both Greek texts."
+  },
+  "1Esd.1.21a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.21-22 (Brenton 1:23-24), καὶ ὠρθώθη τὰ ἔργα Ἰωσείου ἐνώπιον τοῦ κυρίου αὐτοῦ ἐν καρδίᾳ πλήρει εὐσεβείας … καὶ οἱ λόγοι τοῦ κυρίου ἀνέστησαν ἐπὶ Ἰσραήλ ('the works of Josiah were upright before his Lord with a heart full of godliness … and the words of the Lord rose up against Israel'), has no counterpart in the Masoretic Text of 2 Chronicles 35, which passes directly from 35:19 (the date of the Passover) to 35:20 (אַחֲרֵי כָל־זֹאת, 'after all this', Necho's campaign). The theme is comparable to 2 Kings 23:25-27, which praises Josiah (וְכָמֹהוּ לֹא־הָיָה לְפָנָיו מֶלֶךְ, 'there was no king like him before him') and then states that the LORD did not turn from his anger against Judah; the wording is not a translation of that passage.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ ὠρθώθη τὰ ἔργα Ἰωσείου … καὶ οἱ λόγοι τοῦ κυρίου ἀνέστησαν ἐπὶ Ἰσραήλ (1.21-22)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "the same two verses at 1 Esdras 1:23-24",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "2 Chronicles 35:19-20: no corresponding text; 2 Kings 23:25-27 comparable in theme",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Greek of both editions and the Masoretic Text of 2 Chronicles 35:19-20 and 2 Kings 23:24-27 were checked; the note is confirmed, with the comparison to 2 Kings narrowed to 23:25-27 and described as thematic."
+  },
+  "1Esd.1.23a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.23 calls the Egyptian king Φαραὼ βασιλέα Αἰγύπτου ('Pharaoh, king of Egypt') without his personal name, where 2 Chronicles 35:20 (Masoretic Text) names him נְכוֹ מֶלֶךְ־מִצְרַיִם ('Necho king of Egypt'); the earlier note's statement that the Greek 'does not name Pharaoh' is inexact, since the title Pharaoh is present and only the name Necho is absent. In the king's message (1.25) the Greek has Κυρίου τοῦ θεοῦ … Κύριος μετʼ ἐμοῦ ('the Lord God … the Lord is with me') where 2 Chronicles 35:21 has וֵאלֹהִים אָמַר לְבַהֲלֵנִי חֲדַל־לְךָ מֵאֱלֹהִים אֲשֶׁר־עִמִּי ('God has commanded me to hasten; refrain from God who is with me'). Brenton's Greek agrees (1 Esdras 1:25-27, with Χαρκαμύς for Swete's Καρκαμύς). The Septuagint of 2 Chronicles 35:20-21 in Brenton has Φαραὼ Νεχαώ and ὁ Θεός.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Φαραὼ βασιλέα Αἰγύπτου … ὑπὸ Κυρίου τοῦ θεοῦ … Κύριος μετʼ ἐμοῦ ἐστιν (1.23-25)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Φαραὼ βασιλέα Αἰγύπτου … ἐν Χαρκαμύς … Κύριος μετʼ ἐμοῦ ἐστι (1 Esdras 1:25-27)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "נְכוֹ מֶלֶךְ־מִצְרַיִם … וֵאלֹהִים אָמַר לְבַהֲלֵנִי … מֵאֱלֹהִים אֲשֶׁר־עִמִּי (2 Chronicles 35:20-21)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint of 2 Chronicles 35:20-21 (Brenton's Greek text)",
+     "reading": "Φαραὼ Νεχαὼ βασιλεὺς Αἰγύπτου … ὁ Θεὸς εἶπε … ἀπὸ τοῦ Θεοῦ τοῦ μετʼ ἐμοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts of 1 Esdras and the Masoretic and Septuagint texts of 2 Chronicles 35:20-21 were checked; the note was corrected to say that the Greek omits the name Necho (not Pharaoh) and the Κύριος / אֱלֹהִים difference was confirmed."
+  },
+  "1Esd.1.26a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.26 says Josiah went to war οὐ προσέχων ῥήμασιν Ἰερεμίου προφήτου ἐκ στόματος Κυρίου ('not heeding the words of Jeremiah the prophet from the mouth of the Lord'), where 2 Chronicles 35:22 (Masoretic Text) has וְלֹא שָׁמַע אֶל־דִּבְרֵי נְכוֹ מִפִּי אֱלֹהִים ('he did not listen to the words of Necho from the mouth of God'). Brenton's Greek (1 Esdras 1:28) has the same reading, with ἐπεχείρει for Swete's ἐπιχειρεῖ; the Septuagint of 2 Chronicles 35:22 in Brenton follows the Hebrew (τῶν λόγων Νεχαὼ διὰ στόματος Θεοῦ).",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "οὐ προσέχων ῥήμασιν Ἰερεμίου προφήτου ἐκ στόματος Κυρίου",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οὐ προσέχων ῥήμασιν Ἰερεμίου προφήτου ἐκ στόματος Κυρίου (1 Esdras 1:28)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְלֹא שָׁמַע אֶל־דִּבְרֵי נְכוֹ מִפִּי אֱלֹהִים (2 Chronicles 35:22)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint of 2 Chronicles 35:22 (Brenton's Greek text)",
+     "reading": "οὐκ ἤκουσε τῶν λόγων Νεχαὼ διὰ στόματος Θεοῦ",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts of 1 Esdras and the Masoretic and Septuagint texts of 2 Chronicles 35:22 were checked; the note is confirmed."
+  },
+  "1Esd.1.28a": {
+   "status": "verified with sources",
+   "divergence": "2 Chronicles 35:23 (Masoretic Text) has וַיֹּרוּ הַיֹּרִים לַמֶּלֶךְ יֹאשִׁיָּהוּ ('the archers shot at King Josiah'); 1 Esdras has instead, at the end of the preceding verse (Swete 1.27, Brenton 1:29), καὶ κατέβησαν οἱ ἄρχοντες πρὸς βασιλέα Ἰωσείαν ('and the commanders came down against King Josiah'), and no mention of archers. The king's words that follow agree in substance (Ἀποστήσατέ με ἀπὸ τῆς μάχης· ἠσθένησα γὰρ λίαν / הַעֲבִירוּנִי כִּי הָחֳלֵיתִי מְאֹד, 'take me away, for I am badly wounded'). The two Greek witnesses also differ in the place-name of the battle: Swete Μετααδδοῦς, Brenton Μαγεδδώ (Hebrew מְגִדּוֹ, 35:22).",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ κατέβησαν οἱ ἄρχοντες πρὸς βασιλέα Ἰωσείαν (1.27) … ἐν τῷ πεδίῳ Μετααδδοῦς",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ κατέβησαν οἱ ἄρχοντες πρὸς τὸν βασιλέα Ἰωσίαν (1 Esdras 1:29) … ἐν τῷ πεδίῳ Μαγεδδώ",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֹּרוּ הַיֹּרִים לַמֶּלֶךְ יֹאשִׁיָּהוּ (2 Chronicles 35:23)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts and the Masoretic Text of 2 Chronicles 35:22-23 were checked; the note is confirmed, its location in the Greek made exact (1.27), and a difference between the two Greek editions in the battle-site name added."
+  },
+  "1Esd.1.30a": {
+   "status": "verified with sources",
+   "divergence": "2 Chronicles 35:25 (Masoretic Text) ends וְהִנָּם כְּתוּבִים עַל־הַקִּינוֹת ('and behold, they are written in the Laments'); 1 Esdras 1.30 (Brenton 1:32) has no equivalent clause, ending instead καὶ ἐξεδόθη τοῦτο γενέσθαι αἰεὶ εἰς πᾶν τὸ γένος Ἰσραήλ ('and this was given out to be done always in all the race of Israel'), which corresponds to the preceding Hebrew clause וַיִּתְּנוּם לְחֹק עַל־יִשְׂרָאֵל ('they made them an ordinance in Israel'). The two Greek editions agree.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּתְּנוּם לְחֹק עַל־יִשְׂרָאֵל וְהִנָּם כְּתוּבִים עַל־הַקִּינוֹת",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ ἐξεδόθη τοῦτο γενέσθαι αἰεὶ εἰς πᾶν τὸ γένος Ἰσραήλ (no reference to the Laments)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐξεδόθη τοῦτο γίνεσθαι ἀεὶ εἰς ἅπαν τὸ γένος Ἰσραήλ (1 Esdras 1:32)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of 2 Chronicles 35:25 and both Greek texts were checked; the absence of the reference to the written Laments in 1 Esdras is confirmed."
+  },
+  "1Esd.1.32a": {
+   "status": "verified with sources",
+   "divergence": "2 Chronicles 36:1-2 (Masoretic Text) names the son of Josiah made king by the people יְהוֹאָחָז / יוֹאָחָז ('Jehoahaz'); 1 Esdras 1.32 (Brenton 1:34) has τὸν Ἰεχονίαν υἱὸν Ἰωσείου ('Jechonias son of Josiah'). Age (23), reign (three months) and tribute (100 talents of silver, one of gold) agree. In the next verse the two Greek editions differ: Swete has ἀπεκατέστησεν αὐτὸν βασιλεὺς Αἰγύπτου βασιλεύειν ἐν Ἰερουσαλήμ ('the king of Egypt restored him to reign in Jerusalem'), Brenton ἀπέστησεν αὐτὸν … τοῦ μὴ βασιλεύειν ('removed him from reigning'), the latter agreeing with Hebrew וַיְסִירֵהוּ ('deposed him').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶת־יְהוֹאָחָז בֶּן־יֹאשִׁיָּהוּ … וַיְסִירֵהוּ מֶלֶךְ־מִצְרַיִם (2 Chronicles 36:1-3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "τὸν Ἰεχονίαν υἱὸν Ἰωσείου … ἀπεκατέστησεν αὐτὸν βασιλεὺς Αἰγύπτου βασιλεύειν (1.32-33)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸν Ἰεχονίαν υἱὸν Ἰωσίου … ἀπέστησεν αὐτὸν βασιλεὺς Αἰγύπτου τοῦ μὴ βασιλεύειν (1 Esdras 1:34-35)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of 2 Chronicles 36:1-3 and both Greek texts were checked; the name difference is confirmed and a difference between Swete and Brenton in the following verse is added."
+  },
+  "1Esd.1.35a": {
+   "status": "verified with sources",
+   "divergence": "In 2 Chronicles 36:4 (Masoretic Text) Necho takes the deposed king's brother: וְאֶת־יוֹאָחָז אָחִיו לָקַח נְכוֹ וַיְבִיאֵהוּ מִצְרָיְמָה ('and Necho took Joahaz his brother and brought him to Egypt'). 1 Esdras 1.36 has καὶ ἔδησεν Ἰωακεὶμ τοὺς μεγιστᾶνας, Ζάριον δὲ τὸν ἀδελφὸν αὐτοῦ συλλαβὼν ἀνήγαγεν ἐξ Αἰγύπτου ('and Joakim bound the nobles, and seizing Zarios his brother he brought him up out of Egypt'). Brenton's Greek (1 Esdras 1:38) has the same sentence but names the brother Ζαράκην ('Zarakes'). The passage begins at 1.35 with the Egyptian king appointing Joakim, in agreement with 36:4a.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאֶת־יוֹאָחָז אָחִיו לָקַח נְכוֹ וַיְבִיאֵהוּ מִצְרָיְמָה",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἔδησεν Ἰωακεὶμ τοὺς μεγιστᾶνας, Ζάριον δὲ τὸν ἀδελφὸν αὐτοῦ συλλαβὼν ἀνήγαγεν ἐξ Αἰγύπτου (1.36)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἔδησεν Ἰωακὶμ τοὺς μεγιστᾶνας, Ζαράκην δὲ τὸν ἀδελφὸν αὐτοῦ συλλαβὼν ἀνήγαγεν ἐξ Αἰγύπτου (1 Esdras 1:38)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of 2 Chronicles 36:4 and both Greek texts were checked; the note is confirmed and the brother's name is shown to differ between Swete (Ζάριον) and Brenton (Ζαράκην)."
+  },
+  "1Esd.1.41a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.41 calls the son and successor of Joakim Ἰωακεὶμ ὁ υἱὸς αὐτοῦ ('Joakim his son'), the same name as his father, where 2 Chronicles 36:8-9 (Masoretic Text) has יְהוֹיָכִין ('Jehoiachin'); Brenton's Greek (1 Esdras 1:43) also has Ἰωακίμ. The age in 1 Esdras, ἦν ἐτῶν ὀκτώ ('he was eight years old'), agrees with 2 Chronicles 36:9 בֶּן־שְׁמוֹנֶה שָׁנִים ('eight years old'), against 2 Kings 24:8 בֶּן־שְׁמֹנֶה עֶשְׂרֵה שָׁנָה ('eighteen years old'); the reign of three months and ten days agrees with 2 Chronicles 36:9.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἐβασίλευσεν ἀντʼ αὐτοῦ Ἰωακεὶμ ὁ υἱὸς αὐτοῦ· … ἦν ἐτῶν ὀκτώ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐβασίλευσεν ἀντʼ αὐτοῦ Ἰωακὶμ ὁ υἱὸς αὐτοῦ· … ἦν ἐτῶν ὀκτώ (1 Esdras 1:43)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֶּן־שְׁמוֹנֶה שָׁנִים יְהוֹיָכִין (2 Chronicles 36:9); בֶּן־שְׁמֹנֶה עֶשְׂרֵה שָׁנָה יְהוֹיָכִין (2 Kings 24:8)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of 2 Chronicles 36:9 and 2 Kings 24:8 and both Greek texts were checked; the note is confirmed and completed by stating that the Greek names the son Ἰωακείμ and agrees with Chronicles on the age of eight."
+  },
+  "1Esd.1.48a": {
+   "status": "verified with sources",
+   "divergence": "At 1 Esdras 1.48 Swete's Greek reads ἀπέστειλεν ὁ βασιλεὺς τῶν πατέρων αὐτῶν ('the king of their fathers sent'), but Brenton's Greek (1 Esdras 1:50) reads ἀπέστειλεν ὁ Θεὸς τῶν πατέρων αὐτῶν ('the God of their fathers sent'); the Masoretic Text of 2 Chronicles 36:15 has וַיִּשְׁלַח יְהוָה אֱלֹהֵי אֲבוֹתֵיהֶם ('the LORD the God of their fathers sent'). The title 'king' is therefore a reading of Swete's text only. Both Greek editions have the plural τοὺς βασιλεῖς τῶν Χαλδαίων ('the kings of the Chaldeans', Swete 1.49, Brenton 1:52) where 2 Chronicles 36:17 has the singular מֶלֶךְ כשדיים ('the king of the Chaldeans').",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ὁ βασιλεὺς τῶν πατέρων αὐτῶν … τοὺς βασιλεῖς τῶν Χαλδαίων",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ Θεὸς τῶν πατέρων αὐτῶν (1:50) … τοὺς βασιλεῖς τῶν Χαλδαίων (1:52)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יְהוָה אֱלֹהֵי אֲבוֹתֵיהֶם (36:15) … אֶת־מֶלֶךְ כשדיים (36:17)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts and the Masoretic Text of 2 Chronicles 36:15-17 were checked; the note was corrected to show that 'the king of their fathers' is Swete's reading while Brenton has 'the God of their fathers', and the plural 'kings' was confirmed with its Hebrew verse (36:17) made exact."
+  },
+  "1Esd.1.50a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 1.51 (Brenton 1:54) lists among the spoil καὶ τὰς κιβωτοὺς τοῦ κυρίου ('and the arks of the Lord'), where 2 Chronicles 36:18 (Masoretic Text) has וְאֹצְרוֹת בֵּית יְהוָה ('and the treasures of the house of the LORD'); the Septuagint of 2 Chronicles 36:18 in Brenton has τοὺς θησαυρούς ('the treasures'). The following item, τὰς βασιλικὰς ἀποθήκας ('the royal storehouses'), corresponds to וְאֹצְרוֹת הַמֶּלֶךְ ('the treasures of the king'). Swete and Brenton agree on κιβωτούς.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ τὰς κιβωτοὺς τοῦ κυρίου καὶ τὰς βασιλικὰς ἀποθήκας (1.51)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ τὰς κιβωτοὺς τοῦ Κυρίου, καὶ τὰς βασιλικὰς ἀποθήκας (1 Esdras 1:54)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאֹצְרוֹת בֵּית יְהוָה וְאֹצְרוֹת הַמֶּלֶךְ (2 Chronicles 36:18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint of 2 Chronicles 36:18 (Brenton's Greek text)",
+     "reading": "καὶ τοὺς θησαυροὺς … τοῦ βασιλέως",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts of 1 Esdras and the Masoretic and Septuagint texts of 2 Chronicles 36:18 were checked; the note is confirmed and restated as a correspondence ('arks' standing where Chronicles has 'treasures')."
+  },
+  "1Esd.2.3a": {
+   "status": "verified with sources",
+   "divergence": "In Cyrus's edict Ezra 1:2 (Masoretic Text) reads כֹּל מַמְלְכוֹת הָאָרֶץ נָתַן לִי יְהוָה אֱלֹהֵי הַשָּׁמָיִם ('all the kingdoms of the earth the LORD, the God of heaven, has given me'), while 1 Esdras 2.3 reads Ἐμὲ ἀνέδειξεν βασιλέα τῆς οἰκουμένης ὁ κύριος τοῦ Ἰσραήλ, Κύριος ὁ ὕψιστος ('the Lord of Israel, the Lord Most High, has appointed me king of the inhabited world'). The Greek thus has 'king of the inhabited world' for 'all the kingdoms of the earth' and 'the Lord of Israel, the Lord Most High' for 'the LORD, the God of heaven'. Swete and Brenton agree.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כֹּל מַמְלְכוֹת הָאָרֶץ נָתַן לִי יְהוָה אֱלֹהֵי הַשָּׁמָיִם (Ezra 1:2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ἐμὲ ἀνέδειξεν βασιλέα τῆς οἰκουμένης ὁ κύριος τοῦ Ἰσραήλ, Κύριος ὁ ὕψιστος (2.3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐμὲ ἀνέδειξε βασιλέα τῆς οἰκουμένης ὁ Κύριος τοῦ Ἰσραὴλ, Κύριος ὁ ὕψιστος (1 Esdras 2:3)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of Ezra 1:2 and both Greek texts were checked; the note is confirmed, with the Greek's additional title 'the Lord of Israel' added."
+  },
+  "1Esd.2.9a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 1:8 and 1:11 (Masoretic Text) name the recipient of the temple vessels שֵׁשְׁבַּצַּר הַנָּשִׂיא לִיהוּדָה ('Sheshbazzar the prince of Judah'). In 1 Esdras Swete's text has Σαναμασσάρῳ προστάτῃ τῆς Ἰουδαίας ('Sanamassar, governor of Judea') at 2.11 and Σαμανασσάρου ('Samanassar') at 2.14, so that it is inconsistent within itself; Brenton's text has Σαμανασσάρῳ at 2:12 and Σαμανασσάρον at 2:15. The treasurer is named in all three (Μιθριδάτῃ / Μιθραδάτῃ, Hebrew מִתְרְדָת).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְשֵׁשְׁבַּצַּר הַנָּשִׂיא לִיהוּדָה (Ezra 1:8); שֵׁשְׁבַּצַּר (1:11)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Σαναμασσάρῳ προστάτῃ τῆς Ἰουδαίας (2.11); ὑπὸ Σαμανασσάρου (2.14)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Σαμανασσάρῳ προστάτῃ τῆς Ἰουδαίας (1 Esdras 2:12); ὑπὸ Σαμανασσάρον (2:15)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of Ezra 1:8-11 and both Greek texts were checked; the name difference is confirmed and the note made exact by stating which spelling stands where in each edition."
+  },
+  "1Esd.2.12a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 1:9-11 (Masoretic Text) lists 30 gold basins, 1,000 silver basins, 29 knives, 30 gold bowls, 410 silver bowls of a second kind and 1,000 other vessels, and gives the total as חֲמֵשֶׁת אֲלָפִים וְאַרְבַּע מֵאוֹת ('five thousand four hundred'), although the items add up to 2,499. 1 Esdras 2.12-13 lists σπονδεῖα χρυσᾶ χίλια, σπονδεῖα ἀργυρᾶ χίλια ('a thousand gold cups, a thousand silver cups'), 29 silver censers, 30 gold bowls, 2,410 silver bowls and 1,000 other vessels, with the total πεντακισχίλια τετρακόσια ἑξήκοντα ἐννέα ('five thousand four hundred and sixty-nine'), which is the sum of its items. Swete's text writes the silver bowls as the numeral βυ΄ δέκα (2,410); Brenton writes δισχίλιαι τετρακόσιαι δέκα (2,410). The two Greek editions agree in every figure.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֲגַרְטְלֵי זָהָב שְׁלֹשִׁים אֲגַרְטְלֵי־כֶסֶף אָלֶף … כְּפוֹרֵי כֶסֶף מִשְׁנִים אַרְבַּע מֵאוֹת וַעֲשָׂרָה … חֲמֵשֶׁת אֲלָפִים וְאַרְבַּע מֵאוֹת (Ezra 1:9-11)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "σπονδεῖα χρυσᾶ χίλια … ἀργυραῖ βυ΄ δέκα … πεντακισχίλια τετρακόσια ἑξήκοντα ἐννέα (2.12-13)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "σπονδεῖα χρυσᾶ χίλια … ἀργυραῖ δισχίλιαι τετρακόσιαι δέκα … πεντακισχίλια τετρακόσια ἑξηκονταεννέα (1 Esdras 2:13-14)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The Masoretic Text of Ezra 1:9-11 and both Greek texts were checked; the note is confirmed and completed with the individual item counts, showing that the Greek total is the sum of its items while the Hebrew items do not add up to the Hebrew total."
+  },
+  "1Esd.2.15a": {
+   "status": "verified with sources",
+   "divergence": "In 1 Esdras the correspondence with Artaxerxes (2.15-25) follows immediately on the edict of Cyrus and the return of the vessels (2.1-14, parallel to Ezra 1) and precedes the list of returnees (5.7-45, parallel to Ezra 2) and the building of the altar and laying of the foundation (5.46-62, parallel to Ezra 3). In Ezra the same correspondence (4:7-23) comes after Ezra 2-3 and after the account of the adversaries in 4:1-5. Both books end the episode with the cessation of the work until the second year of Darius (1 Esdras 2.25 μέχρι τοῦ δευτέρου ἔτους τῆς βασιλείας Δαρείου; Ezra 4:24 עַד שְׁנַת תַּרְתֵּין לְמַלְכוּת דָּרְיָוֶשׁ). The earlier note's description that 1 Esdras places the correspondence 'before Darius and the temple's completion' does not distinguish the two books, since Ezra also places it before Darius's reign and the completion; the difference is its position relative to the list of returnees and the altar and foundation.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ἐν δὲ τοῖς ἐπὶ Ἀρταξέρξου τοῦ Περσῶν βασιλέως χρόνοις … (2.15), after 2.1-14 (Cyrus's edict and vessels)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "the same sequence (1 Esdras 2:16-30)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבִימֵי אַרְתַּחְשַׁשְׂתָּא כָּתַב … (Ezra 4:7), after Ezra 2-3 and 4:1-5",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The sequence of 1 Esdras 2-5 in both Greek texts was compared with Ezra 1-4 in the Masoretic Text; the note was corrected to state the actual difference of position (before the list and the altar in 1 Esdras, after them in Ezra)."
+  },
+  "1Esd.2.17a": {
+   "status": "verified with sources",
+   "divergence": "The letter to Artaxerxes in 1 Esdras speaks of the temple: the Jews καὶ ναὸν ὑποβάλλονται ('and are laying the foundation of a temple', 2.17) and καὶ ἐπεὶ ἐνεργεῖται τὰ κατὰ τὸν ναόν ('and since the work on the temple is in hand', Swete 2.18, Brenton 2:20). The Aramaic letter in Ezra 4:12-16 (Masoretic Text) speaks of the city, its walls and foundations (קִרְיְתָא מָרָדְתָּא … ושורי אשכללו וְאֻשַּׁיָּא יַחִיטוּ, 'the rebellious city … they are finishing the walls and repairing the foundations') and does not mention the temple; its only use of הֵיכְלָא (4:14, מְלַח הֵיכְלָא, 'the salt of the palace') refers to the king's palace. Swete and Brenton agree.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ ναὸν ὑποβάλλονται (2.17) … ἐπεὶ ἐνεργεῖται τὰ κατὰ τὸν ναόν (2.18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ναὸν ὑποβάλλονται (1 Esdras 2:18) … ἐπεὶ ἐνεργεῖται τὰ κατὰ τὸν ναόν (2:20)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "קִרְיְתָא מָרָדְתָּא ובאישתא בָּנַיִן ושורי אשכללו וְאֻשַּׁיָּא יַחִיטוּ (Ezra 4:12); no reference to the temple in 4:12-16",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts and the Aramaic of Ezra 4:12-16 in the Masoretic Text were checked; the note is confirmed, with the remark that הֵיכְלָא in Ezra 4:14 means the palace."
+  },
+  "1Esd.3.1a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 3.1-5.6, the banquet of Darius (Καὶ βασιλεὺς Δαρεῖος ἐποίησεν δοχὴν μεγάλην, 'King Darius made a great feast') and the contest of the three guards, has no counterpart in the Masoretic Text of Ezra-Nehemiah. The text on either side has parallels: 1 Esdras 2.25 (the work ceased until the second year of Darius) corresponds to Ezra 4:24, and 1 Esdras 5.7 (εἰσὶν δὲ οὗτοι οἱ ἐκ τῆς Ἰουδαίας οἱ ἀναβάντες ἐκ τῆς αἰχμαλωσίας, 'these are those of Judea who came up from the captivity') corresponds to Ezra 2:1; nothing in Ezra stands between those two points for 3.1-5.6. Swete and Brenton both contain the section.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Καὶ βασιλεὺς Δαρεῖος ἐποίησεν δοχὴν μεγάλην … (3.1-5.6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "the same section (1 Esdras 3:1-5:6)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Ezra 4:24 followed in 1 Esdras by 3.1-5.6, with Ezra 2:1 resuming at 1 Esdras 5.7; no Hebrew counterpart",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The boundaries of the section were checked against Ezra 2:1 and 4:24 in the Masoretic Text and in both Greek texts; the absence of any counterpart in Ezra-Nehemiah is confirmed."
+  },
+  "1Esd.4.43a": {
+   "status": "verified with sources",
+   "divergence": "At 1 Esdras 4.45 the two printed Greek witnesses differ: Swete's text, as held here, reads τὸν ναὸν ὃν ἐνεπύρισαν οἱ Ἰουδαῖοι ('the temple which the Jews burned'), while Brenton's Greek reads ὃν ἐνεπύρισαν οἱ Ἰδουμαῖοι ('which the Idumeans burned'). The English translation held with Swete's text also reads 'which the Edomites burned'. The reading Ἰουδαῖοι in the held Greek file is therefore isolated among the witnesses available here and is probably a transcription fault in that file; there is no Hebrew counterpart to this verse.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ὃν ἐνεπύρισαν οἱ Ἰουδαῖοι (4.45)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὃν ἐνεπύρισαν οἱ Ἰδουμαῖοι (1 Esdras 4:45)",
+     "checked": true
+    },
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "which the Edomites burned",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek and the held English were checked against the held Greek file; the reading 'Idumeans' reported for other witnesses is confirmed in Brenton, and the held file's 'Jews' is isolated."
+  },
+  "1Esd.4.49a": {
+   "status": "verified with sources",
+   "divergence": "At 1 Esdras 4.50 Swete's text, as held here, reads καὶ ἵνα οἱ Χαλδαῖοι ἀφίουσι τὰς κώμας ('and that the Chaldeans should give up the villages'), while Brenton's Greek reads καὶ ἵνα οἱ Ἰδουμαῖοι ἀφίωσι τὰς κώμας ('and that the Idumeans should give up the villages'); the English translation held with Swete's text reads 'that the Edomites should give over the villages'. The reading Χαλδαῖοι is therefore isolated among the witnesses available here; there is no Hebrew counterpart to this verse.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ ἵνα οἱ Χαλδαῖοι ἀφίουσι τὰς κώμας (4.50)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἵνα οἱ Ἰδουμαῖοι ἀφίωσι τὰς κώμας (1 Esdras 4:50)",
+     "checked": true
+    },
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "that the Edomites should give over the villages of the Jews",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Brenton's Greek and the held English were checked; the reading 'Idumeans' is confirmed in Brenton (and 'Edomites' in the English), against 'Chaldeans' in the held Greek file."
+  },
+  "1Esd.5.9a": {
+   "status": "verified with sources",
+   "divergence": "The list of returnees in 1 Esdras 5.9-23 differs from Ezra 2:3-35 (Masoretic Text) in many names and figures, and the two Greek editions also differ from each other. At 5.9 Swete's text, as held here, reads υἱοὶ Φορός, ἑβδομήκοντα δύο χιλιάδες ('sons of Phoros, seventy-two thousand') and has no entry for the sons of Saphat; Brenton's Greek reads υἱοὶ Φόρος, δύο χιλιάδες καὶ ἑκατὸν ἑβδομηκονταδύο· υἱοὶ Σαφὰτ, τετρακόσιοι ἑβδομηκονταδύο ('sons of Phoros 2,172; sons of Saphat 472'), agreeing with Ezra 2:3 בְּנֵי פַרְעֹשׁ אַלְפַּיִם מֵאָה שִׁבְעִים וּשְׁנָיִם (2,172) for Parosh but not with Ezra 2:4 for Shephatiah (372). The held file's 5.9 is therefore defective, as the earlier note suspected. Other differences that stand in both Greek editions include: sons of Ares 756 against Ezra 2:5 Arah 775; sons of Bebai 633 against Ezra 2:11 623; sons of Argai (Azgad) 1,322 against Ezra 2:12 1,222. Swete's file shows further defects (e.g. 5.12 υἱοὶ Ἰωλάμου, δύο where Brenton has υἱοὶ Ἠλὰμ, χίλιοι διακόσιοι πεντηκοντατέσσαρες, 1,254, agreeing with Ezra 2:7).",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "υἱοὶ Φορός, ἑβδομήκοντα δύο χιλιάδες (5.9); υἱοὶ Ἀρές, ἑπτακόσιοι πεντήκοντα ἕξ (5.10)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "υἱοὶ Φόρος, δύο χιλιάδες καὶ ἑκατὸν ἑβδομηκονταδύο· υἱοὶ Σαφὰτ, τετρακόσιοι ἑβδομηκονταδύο (5:9); υἱοὶ Ἀρὲς, ἑπτακόσιοι πεντηκονταέξ (5:10)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּנֵי פַרְעֹשׁ אַלְפַּיִם מֵאָה שִׁבְעִים וּשְׁנָיִם … בְּנֵי שְׁפַטְיָה שְׁלֹשׁ מֵאוֹת שִׁבְעִים וּשְׁנָיִם … בְּנֵי אָרַח שְׁבַע מֵאוֹת חֲמִשָּׁה וְשִׁבְעִים (Ezra 2:3-5)",
+     "checked": true
+    },
+    {
+     "witness": "Nehemiah 7 (Masoretic Text)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Both Greek texts were compared with Ezra 2:3-14 in the Masoretic Text; the general note is confirmed with examples, and the suspected defect in the held file's 5.9 is confirmed by Brenton's reading of 2,172; the Nehemiah 7 parallel was not compared item by item."
+  },
+  "1Esd.5.24a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 2:36 (Masoretic Text) gives הַכֹּהֲנִים בְּנֵי יְדַעְיָה לְבֵית יֵשׁוּעַ תְּשַׁע מֵאוֹת שִׁבְעִים וּשְׁלֹשָׁה ('the priests, the sons of Jedaiah of the house of Jeshua, 973'); 1 Esdras 5.24 has οἱ υἱοὶ Ἰέδδου τοῦ υἱοῦ Ἰησοῦ, εἰς τοὺς υἱοὺς Σαναβείς, ὀκτακόσιοι ἑβδομήκοντα δύο ('the sons of Jeddus son of Jesus, among the sons of Sanabis, 872'). Brenton has the same figure (Σανασίβ for Σαναβείς). In the same verse both Greek editions give the sons of Emmer as 252 against Ezra 2:37 Immer 1,052; at 5.25 Swete gives Phassurus 1,247 (as Ezra 2:38) and Brenton 1,047, and both give Charme 217 against Ezra 2:39 Harim 1,017.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בְּנֵי יְדַעְיָה לְבֵית יֵשׁוּעַ תְּשַׁע מֵאוֹת שִׁבְעִים וּשְׁלֹשָׁה (Ezra 2:36)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "οἱ υοὶ Ἰέδδου τοῦ υἱοῦ Ἰησοῦ, εἰς τοὺς υἱοὺς Σαναβείς, ὀκτακόσιοι ἑβδομήκοντα δύο (5.24)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "οἱ υἱοὶ Ἰεδδοὺ τοῦ Ἰησοῦ εἰς τοὺς υἱοὺς Σανασὶβ, ὀκτακόσιοι ἑβδομηκονταδύο (5:24)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 2:36-39 in the Masoretic Text and both Greek texts were checked; the figure 872 against 973 is confirmed and the neighbouring priestly figures are added, including one difference between Swete and Brenton."
+  },
+  "1Esd.5.29a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 2:58 (Masoretic Text) totals the temple servants and the sons of Solomon's servants as שְׁלֹשׁ מֵאוֹת תִּשְׁעִים וּשְׁנָיִם ('392'); 1 Esdras 5.35 has πάντες οἱ ἱερόδουλοι καὶ οἱ υἱοὶ τῶν παίδων Σαλωμὼν τριακόσιοι ἑβδομήκοντα δύο ('372'). Swete and Brenton agree on 372; the names in the list (5.29-34) also differ in form and number from Ezra 2:43-57.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כָּל־הַנְּתִינִים וּבְנֵי עַבְדֵי שְׁלֹמֹה שְׁלֹשׁ מֵאוֹת תִּשְׁעִים וּשְׁנָיִם (Ezra 2:58)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "πάντες οἱ ἱερόδουλοι καὶ οἱ υἱοὶ τῶν παίδων Σαλωμὼν τριακόσιοι ἑβδομήκοντα δύο (5.35)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τριακόσιοι ἑβδομηκονταδύο (5:35)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 2:58 in the Masoretic Text and both Greek texts were checked; the difference of 372 against 392 is confirmed."
+  },
+  "1Esd.5.36a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 2:63 (Masoretic Text) reads וַיֹּאמֶר הַתִּרְשָׁתָא לָהֶם … עַד עֲמֹד כֹּהֵן לְאוּרִים וּלְתֻמִּים ('the Tirshatha said to them … until a priest should arise with Urim and Thummim'). 1 Esdras 5.40 reads καὶ εἶπεν αὐτοῖς Ναιμίας καὶ Ἀτθαρίας … ἕως ἀναστῇ ἱερεὺς ἐνδεδυμένος τὴν δήλωσιν καὶ τὴν ἀλήθειαν ('and Naimias and Attharias said to them … until a priest should arise clothed with the Manifestation and the Truth'). Brenton's Greek spells the first name Νεεμίας and has ἀρχιερεύς ('high priest') where Swete has ἱερεύς ('priest'). The Greek thus has two personal names where the Hebrew has the single title הַתִּרְשָׁתָא.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֹּאמֶר הַתִּרְשָׁתָא לָהֶם … עַד עֲמֹד כֹּהֵן לְאוּרִים וּלְתֻמִּים",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ εἶπεν αὐτοῖς Ναιμίας καὶ Ἀτθαρίας … ἕως ἀναστῇ ἱερεὺς ἐνδεδυμένος τὴν δήλωσιν καὶ τὴν ἀλήθειαν (5.40)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ εἶπεν αὐτοῖς Νεεμίας καὶ Ἀτθαρίας … ἕως ἀναστῇ ἀρχιερεὺς ἐνδεδυμένος τὴν δήλωσιν καὶ τὴν ἀλήθειαν (5:40)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 2:63 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the spelling Ναιμίας / Νεεμίας and the ἱερεύς / ἀρχιερεύς difference between the editions added."
+  },
+  "1Esd.5.41a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 2:64 (Masoretic Text) reads כָּל־הַקָּהָל כְּאֶחָד אַרְבַּע רִבּוֹא אַלְפַּיִם שְׁלֹשׁ־מֵאוֹת שִׁשִּׁים ('the whole assembly together, 42,360'); 1 Esdras 5.41 has the same total but adds ἀπὸ δωδεκαετοῦς ('from twelve years old'; Brenton adds καὶ ἐπάνω, 'and upward'), which has no counterpart in the Hebrew. In the following figures the singers are 245 in 1 Esdras against מָאתָיִם ('200') in Ezra 2:65; Ezra 2:66-67 gives horses 736 (שְׁבַע מֵאוֹת שְׁלֹשִׁים וְשִׁשָּׁה), mules 245, camels 435 and donkeys 6,720, while 1 Esdras 5.42 gives camels 435, ἵπποι ἑπτακισχίλιοι τριάκοντα ἕξ ('horses 7,036'), mules 245 and ὑποζύγια πεντακισχίλια πεντακόσια εἴκοσι πέντε ('beasts of burden 5,525'). Swete and Brenton agree in these figures.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כָּל־הַקָּהָל כְּאֶחָד אַרְבַּע רִבּוֹא … סוּסֵיהֶם שְׁבַע מֵאוֹת שְׁלֹשִׁים וְשִׁשָּׁה … חֲמֹרִים שֵׁשֶׁת אֲלָפִים שְׁבַע מֵאוֹת וְעֶשְׂרִים (Ezra 2:64-67)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἀπὸ δωδεκαετοῦς … ἵπποι ἑπτακισχίλιοι τριάκοντα ἕξ … ὑποζύγια πεντακισχίλια πεντακόσια εἴκοσι πέντε (5.41-42)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπὸ δωδεκαετοῦς καὶ ἐπάνω … ἵπποι ἑπτακισχίλιοι τριακονταέξ … ὑποζύγια πεντακισχίλια πεντακόσια εἰκοσιπέντε (5:41-43)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 2:64-67 in the Masoretic Text and both Greek texts were checked; the note is confirmed and completed with the Greek figures (horses 7,036, beasts 5,525, singers 245)."
+  },
+  "1Esd.5.43a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 2:69 (Masoretic Text) records gifts of זָהָב דַּרְכְּמוֹנִים שֵׁשׁ־רִבֹּאות וָאֶלֶף וְכֶסֶף מָנִים חֲמֵשֶׁת אֲלָפִים וְכָתְנֹת כֹּהֲנִים מֵאָה ('61,000 darics of gold, 5,000 minas of silver and 100 priestly tunics'); 1 Esdras 5.44 has χρυσίου μνᾶς χιλίας καὶ ἀργυρίου μνᾶς πεντακισχιλίας καὶ στολὰς ἱερατικὰς ἑκατόν ('1,000 minas of gold, 5,000 minas of silver and 100 priestly robes'). The difference lies in the gold: 1,000 minas against 61,000 darics. Swete and Brenton agree.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "זָהָב דַּרְכְּמוֹנִים שֵׁשׁ־רִבֹּאות וָאֶלֶף וְכֶסֶף מָנִים חֲמֵשֶׁת אֲלָפִים וְכָתְנֹת כֹּהֲנִים מֵאָה (Ezra 2:69)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "χρυσίου μνᾶς χιλίας καὶ ἀργυρίου μνᾶς πεντακισχιλίας καὶ στολὰς ἱερατικὰς ἑκατόν (5.44)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "χρυσίου μνᾶς χιλίας καὶ ἀργυρίου μνᾶς πεντακισχιλίας, καὶ στολὰς ἱερατικὰς ἑκατόν (5:45)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 2:69 in the Masoretic Text and both Greek texts were checked; the note, which gave only the Hebrew figures, was completed with the Greek figures, showing that the difference is in the gold (1,000 minas against 61,000 darics)."
+  },
+  "1Esd.5.46a": {
+   "status": "verified with sources",
+   "divergence": "The held Greek file of 1 Esdras has no key 5.47; the verse that stands in that position is labelled 5.145 and reads καὶ καταστὰς Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ … ἡτοίμασαν τὸ θυσιαστήριον τοῦ θεοῦ Ἰσραήλ ('and Jesus son of Josedek … made ready the altar of the God of Israel'), the same text that Brenton prints as 1 Esdras 5:48; this is a fault of verse labelling, not a textual variant. In content the passage corresponds to Ezra 3:1-2, with one difference of place: Ezra 3:1 has וַיֵּאָסְפוּ הָעָם כְּאִישׁ אֶחָד אֶל־יְרוּשָׁלִָם ('the people gathered as one man to Jerusalem'), while 1 Esdras 5.46 has συνήχθησαν ὁμοθυμαδὸν εἰς τὸ εὐρύχωρον τοῦ πρώτου πυλῶνος τοῦ πρὸς τῇ ἀνατολῇ ('they gathered with one accord into the open space of the first gateway toward the east').",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "5.145 (in the position of 5.47): καὶ καταστὰς Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ … ἡτοίμασαν τὸ θυσιαστήριον; 5.46 … εἰς τὸ εὐρύχωρον τοῦ πρώτου πυλῶνος τοῦ πρὸς τῆ ἀνατολῇ",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ καταστὰς Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ … (5:48); εἰς τὸ εὐρύχωρον τοῦ πρώτου πυλῶνος τοῦ πρὸς τῇ ἀνατολῇ (5:47)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֵּאָסְפוּ הָעָם כְּאִישׁ אֶחָד אֶל־יְרוּשָׁלִָם … וַיִּבְנוּ אֶת־מִזְבַּח אֱלֹהֵי יִשְׂרָאֵל (Ezra 3:1-2)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The held file's verse keys were compared with Brenton's verse order and with Ezra 3:1-2; the labelling fault is confirmed and the one textual difference in the passage (the place of assembly) is added."
+  },
+  "1Esd.5.49a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 3:3 (Masoretic Text) reads וַיָּכִינוּ הַמִּזְבֵּחַ עַל־מְכוֹנֹתָיו כִּי בְּאֵימָה עֲלֵיהֶם מֵעַמֵּי הָאֲרָצוֹת ('they set the altar on its bases, for fear was upon them because of the peoples of the lands'). 1 Esdras 5.49 has καὶ ἐπισυνήχθησαν αὐτοῖς ἐκ τῶν ἄλλων ἐθνῶν τῆς γῆς … ὅτι ἐν ἔχθρᾳ ἦσαν αὐτοῖς· κατίσχυσαν αὐτοὺς πάντα τὰ ἔθνη τὰ ἐπὶ τῆς γῆς ('and some of the other nations of the land gathered to them … because they were at enmity with them; all the nations on the earth overpowered them'). Brenton's Greek (5:50) agrees, with κατώρθωσαν τὸ θυσιαστήριον ('they set up the altar') for Swete's κατωρθώθησαν ἐπὶ τὸ θυσιαστήριον. Both agree with the Hebrew on the morning and evening burnt offerings.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי בְּאֵימָה עֲלֵיהֶם מֵעַמֵּי הָאֲרָצוֹת (Ezra 3:3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ ἐπισυνήχθησαν αὐτοῖς ἐκ τῶν ἄλλων ἐθνῶν τῆς γῆς … ὅτι ἐν ἔχθρᾳ ἦσαν αὐτοῖς· κατίσχυσαν αὐτοὺς πάντα τὰ ἔθνη (5.49)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐπισυνήχθησαν αὐτοῖς ἐκ τῶν ἄλλων ἐθνῶν τῆς γῆς, καὶ κατώρθωσαν τὸ θυσιαστήριον … ὅτι ἐν ἔχθρᾳ ἦσαν αὐτοῖς (5:50)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 3:3 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with a small difference between the two Greek editions added."
+  },
+  "1Esd.5.50a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 3:6 (Masoretic Text) dates the first burnt offerings מִיּוֹם אֶחָד לַחֹדֶשׁ הַשְּׁבִיעִי ('from the first day of the seventh month'). At 1 Esdras 5.52 the two Greek editions differ: Swete's text, as held here, reads ἀπὸ τῆς νουμηνίας τοῦ πρώτου μηνός ('from the new moon of the first month'), while Brenton's Greek (5:53) reads ἀπὸ τῆς νουμηνίας τοῦ ἑβδόμου μηνός ('from the new moon of the seventh month'), in agreement with the Hebrew. The reading 'first month' is therefore confined to Swete's text among the witnesses available here.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִיּוֹם אֶחָד לַחֹדֶשׁ הַשְּׁבִיעִי (Ezra 3:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἀπὸ τῆς νουμηνίας τοῦ πρώτου μηνός (5.52)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπὸ τῆς νουμηνίας τοῦ ἑβδόμου μηνὸς (5:53)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 3:6 in the Masoretic Text and both Greek texts were checked; the note was corrected to show that only Swete's text reads 'first month', Brenton agreeing with the Hebrew 'seventh month'."
+  },
+  "1Esd.5.54a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 3:8 (Masoretic Text) dates the start of the work וּבַשָּׁנָה הַשֵּׁנִית … בַּחֹדֶשׁ הַשֵּׁנִי ('in the second year … in the second month') without a day; 1 Esdras 5.55 says ἐθεμελίωσαν τὸν ναὸν τοῦ θεοῦ τῇ νουμηνίᾳ τοῦ δευτέρου μηνὸς τοῦ δευτέρου ἔτους ('they laid the foundation of the temple of God on the new moon of the second month of the second year'). In the list of overseers Ezra 3:9 has יֵשׁוּעַ בָּנָיו וְאֶחָיו קַדְמִיאֵל וּבָנָיו בְּנֵי־יְהוּדָה … בְּנֵי חֵנָדָד ('Jeshua, his sons and brothers, Kadmiel and his sons, the sons of Judah … the sons of Henadad'); 1 Esdras 5.56 has in Swete's text ὁ Δαμαδιὴλ ὁ ἀδελφός … οἱ υἱοὶ Ἰησοῦ Ἠμαδαβούν, καὶ οἱ υἱοὶ Ἰούδα τοῦ Εἰλιαδούν, and in Brenton's (5:58) Καδμιὴλ ὁ ἀδελφός … οἱ υἱοὶ Ἠμαδαβούν, καὶ οἱ υἱοὶ Ἰωδὰ τοῦ Ἡλιαδούδ; Brenton's Καδμιήλ agrees with Hebrew קַדְמִיאֵל, Swete's Δαμαδιήλ does not.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בַּחֹדֶשׁ הַשֵּׁנִי (Ezra 3:8); יֵשׁוּעַ בָּנָיו וְאֶחָיו קַדְמִיאֵל וּבָנָיו בְּנֵי־יְהוּדָה … בְּנֵי חֵנָדָד (3:9)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "τῇ νουμηνίᾳ τοῦ δευτέρου μηνὸς (5.55); ὁ Δαμαδιὴλ ὁ ἀδελφός … Ἠμαδαβούν … Ἰούδα τοῦ Εἰλιαδοὺν (5.56)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῇ νουμηνίᾳ τοῦ δευτέρου μηνὸς (5:57); Καδμιὴλ ὁ ἀδελφὸς … Ἠμαδαβοὺν … Ἰωδὰ τοῦ Ἡλιαδοὺδ (5:58)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 3:8-9 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the verse location made exact (5.55) and the names given, including a difference between Swete (Δαμαδιήλ) and Brenton (Καδμιήλ)."
+  },
+  "1Esd.5.63a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 4:2 (Masoretic Text) has מִימֵי אֵסַר חַדֹּן מֶלֶךְ אַשּׁוּר הַמַּעֲלֶה אֹתָנוּ פֹּה ('since the days of Esarhaddon king of Assyria, who brought us here'); 1 Esdras 5.66 has ἀπὸ ἡμερῶν Ἀσβακαφὰθ βασιλέως Ἀσσυρίων, ὃς μετήγαγεν ἡμᾶς ἐνταῦθα ('since the days of Asbakaphath king of the Assyrians, who brought us here'). Brenton's Greek (5:69) spells the name Ἀσβακαφάς.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִימֵי אֵסַר חַדֹּן מֶלֶךְ אַשּׁוּר (Ezra 4:2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἀπὸ ἡμερῶν Ἀσβακαφὰθ βασιλέως Ἀσσυρίων (5.66)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀφʼ ἡμερῶν Ἀσβακαφὰς βασιλέως Ἀσσυρίων (5:69)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 4:2 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with Brenton's spelling Ἀσβακαφάς added."
+  },
+  "1Esd.6.1a": {
+   "status": "verified with sources",
+   "divergence": "1 Esdras 6.1 names the prophet Ζαχαρίας ὁ τοῦ Ἐδδείν ('Zacharias son of Eddein') in Swete's text, while Brenton's Greek has Ζαχαρίας ὁ τοῦ Ἀδδώ ('son of Addo'). The Aramaic of Ezra 5:1 (Masoretic Text) has זְכַרְיָה בַר־עִדּוֹא ('Zechariah son of Iddo'), and Zechariah 1:1 has זְכַרְיָה בֶּן־בֶּרֶכְיָה בֶּן־עִדּוֹ ('Zechariah son of Berechiah son of Iddo'). All forms derive from the same name Iddo; the difference is in the Greek spelling, and in the genealogy of Zechariah 1:1, which inserts Berechiah.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ζαχαρίας ὁ τοῦ Ἐδδεὶν (6.1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ζαχαρίας ὁ τοῦ Ἀδδὼ (6:1)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "זְכַרְיָה בַר־עִדּוֹא (Ezra 5:1); זְכַרְיָה בֶּן־בֶּרֶכְיָה בֶּן־עִדּוֹ (Zechariah 1:1)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 5:1 and Zechariah 1:1 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with Brenton's spelling Ἀδδώ added."
+  },
+  "1Esd.6.3a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 5:3 (Masoretic Text) names the officials תַּתְּנַי פַּחַת עֲבַר־נַהֲרָה וּשְׁתַר בּוֹזְנַי ('Tattenai, governor of Beyond-the-River, and Shethar-bozenai'); 1 Esdras 6.3 has Σισίννης ὁ ἔπαρχος Συρίας καὶ Φοινίκης καὶ Σαθραβουζάνης ('Sisinnes the governor of Syria and Phoenicia, and Sathrabouzanes'). Swete and Brenton agree. The Greek thus has a different name for the governor (Sisinnes for Tattenai), a recognisably related form of the second name, and 'Syria and Phoenicia' for the province 'Beyond the River'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "תַּתְּנַי פַּחַת עֲבַר־נַהֲרָה וּשְׁתַר בּוֹזְנַי (Ezra 5:3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Σισίννης ὁ ἔπαρχος Συρίας καὶ Φοινίκης καὶ Σαθραβουζάνης (6.3)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Σισίννης ὁ ἔπαρχος Συρίας καὶ Φοινίκης, καὶ Σαθραβουζάνης (6:3)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 5:3 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the differing name of the province added."
+  },
+  "1Esd.6.16a": {
+   "status": "verified with sources",
+   "divergence": "The Aramaic of Ezra 5:14 (Masoretic Text) says the vessels were given וִיהִיבוּ לְשֵׁשְׁבַּצַּר שְׁמֵהּ דִּי פֶחָה שָׂמֵהּ ('to one named Sheshbazzar, whom he had made governor'), naming no one else. At 1 Esdras 6.17 Swete's text reads παρεδόθη Ζοροβαβὲλ καὶ Σαβανασσάρῳ τῷ ἐπάρχῳ ('they were delivered to Zorobabel and to Sabanassar the governor'), naming two recipients; Brenton's Greek (6:18) reads παρεδόθη Σαβανασσάρῳ Ζοροβάβελ τῷ ἐπάρχῳ, without καί, which places the two names in apposition (Brenton's English: 'to Zerubbabel, that is, to Sheshbazzar the ruler'). Both Greek editions thus add Zerubbabel's name, but only Swete's makes him a second recipient. The name of the governor in the next verse also differs: Swete Σαναβάσσαρος (6.19), Brenton Σαβανάσσαρος (6:20).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וִיהִיבוּ לְשֵׁשְׁבַּצַּר שְׁמֵהּ דִּי פֶחָה שָׂמֵהּ (Ezra 5:14)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ παρεδόθη Ζοροβαβὲλ καὶ Σαβανασσάρῳ τῷ ἐπάρχῳ (6.17)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ παρεδόθη Σαβανασσάρῳ Ζοροβάβελ τῷ ἐπάρχῳ (6:18)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "Brenton's Septuagint, English translation (eBible eng-englxxup)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/eng-englxxup.txt"
+    }
+   ],
+   "resolution": "Ezra 5:14 in the Masoretic Text and both Greek texts were checked; the addition of Zerubbabel is confirmed, and the note is refined to show that Swete's text joins the names with καί while Brenton's sets them in apposition."
+  },
+  "1Esd.7.5a": {
+   "status": "verified with sources",
+   "divergence": "The Aramaic of Ezra 6:15 (Masoretic Text) dates the completion of the house עַד יוֹם תְּלָתָה לִירַח אֲדָר ('until the third day of the month Adar') in the sixth year of Darius; 1 Esdras 7.5 has ἕως τρίτης καὶ εἰκάδος μηνὸς Ἀδάρ ('until the twenty-third of the month Adar') in the sixth year of King Darius. Swete and Brenton agree on the twenty-third; Brenton adds ὁ ἅγιος ('the holy house').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עַד יוֹם תְּלָתָה לִירַח אֲדָר (Ezra 6:15)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἕως τρίτης καὶ εἰκάδος μηνὸς Ἄδὰρ (7.5)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ὁ οἶκος ὁ ἅγιος ἕως τρίτης καὶ εἰκάδος μηνὸς Ἄδαρ (7:5)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 6:15 in the Masoretic Text and both Greek texts were checked; the difference between the third and the twenty-third of Adar is confirmed."
+  },
+  "1Esd.8.1a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 7:5 (Masoretic Text) ends the genealogy בֶּן־אַהֲרֹן הַכֹּהֵן הָרֹאשׁ ('son of Aaron the chief priest'); 1 Esdras 8.2 ends τοῦ Ἀαρὼν τοῦ πρώτου ἱερέως ('of Aaron the first priest'; Brenton τοῦ ἱερέως τοῦ πρώτου). The genealogy is also shorter: Ezra 7:1-5 names sixteen ancestors (Seraiah, Azariah, Hilkiah, Shallum, Zadok, Ahitub, Amariah, Azariah, Meraioth, Zerahiah, Uzzi, Bukki, Abishua, Phinehas, Eleazar, Aaron), while 1 Esdras 8.1-2 names thirteen (Ἀζαραίου, Ζεχρίου, Χελκείου, Σαλήμου, Σαδδουλούκου, Ἀχειτώβ, Ἀμαρθείου, Ὀζείου, Βοκκά, Ἀβεισαί, Φεινεές, Ἐλεαζάρ, Ἀαρών), lacking the second Azariah, Meraioth and Zerahiah between Amariah and Uzzi, and giving Azaraios and Zechrios in the first two places where the Hebrew has Seraiah and Azariah. Brenton's Greek has the same thirteen names, with Σαδδούκου for Swete's Σαδδουλούκου.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עֶזְרָא בֶּן־שְׂרָיָה בֶּן־עֲזַרְיָה בֶּן־חִלְקִיָּה … בֶּן־אֲמַרְיָה בֶן־עֲזַרְיָה בֶּן־מְרָיוֹת בֶּן־זְרַחְיָה בֶן־עֻזִּי … בֶּן־אַהֲרֹן הַכֹּהֵן הָרֹאשׁ (Ezra 7:1-5)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ἔσρας Ἀζαραίου τοῦ Ζεχρίου τοῦ Χελκείου τοῦ Σαλήμου τοῦ Σαδδουλούκου … τοῦ Ἀμαρθείου τοῦ Ὀζείου … τοῦ Ἀαρὼν τοῦ πρώτου ἱερέως (8.1-2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἔσδρας Ἀζαραίου, τοῦ Ζεχρίου … τοῦ Σαδδούκου … τοῦ Ἀαρὼν, τοῦ ἱερέως τοῦ πρώτου (8:1-2)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 7:1-5 in the Masoretic Text and both Greek texts were checked; the note is confirmed and the difference in the genealogy (thirteen names against sixteen) is set out."
+  },
+  "1Esd.8.28a": {
+   "status": "verified with sources",
+   "divergence": "The list of family heads in 1 Esdras 8.29-40 differs from Ezra 8:2-14 (Masoretic Text), and the held Swete text is defective at its start. Ezra 8:2 reads מִבְּנֵי פִינְחָס גֵּרְשֹׁם מִבְּנֵי אִיתָמָר דָּנִיֵּאל ('of the sons of Phinehas, Gershom; of the sons of Ithamar, Daniel'); Brenton's Greek (8:29) reads Ἐκ τῶν υἱῶν Φινεὲς, Γηρσών· ἐκ τῶν υἱῶν Ἰαθαμάρου, Γαμαλιήλ, agreeing with the Hebrew on Phinehas and Gershom and differing on Daniel (Gamaliel); Swete's text, as held here, reads ἐκ τῶν υἱῶν Φορός, Γαροσότομος· ἐκ τῶν υἱῶν Ἰεταμάρου, Γάμηλος, which is a corrupted form of the same line. The note's pairing 'Gershom/Γαροσότομος' therefore describes a fault of the held file rather than a Greek reading shared by Brenton. Figures that differ from Ezra 8 in both Greek editions include the sons of Adin, 250 against Ezra 8:6 חֲמִשִּׁים (50); Shephatiah, 70 against Ezra 8:8 שְׁמֹנִים (80); and Adonikam, 70 against Ezra 8:13 שִׁשִּׁים (60). For the sons of Zattu/Shecaniah Swete gives 200 and Brenton 300 (Ezra 8:5, 300).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִבְּנֵי פִינְחָס גֵּרְשֹׁם מִבְּנֵי אִיתָמָר דָּנִיֵּאל (Ezra 8:2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἐκ τῶν υἱῶν Φορός, Γαροσότομος· ἐκ τῶν υἱῶν Ἰεταμάρου, Γάμηλος (8.29)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἐκ τῶν υἱῶν Φινεὲς, Γηρσών· ἐκ τῶν υἱῶν Ἰαθαμάρου, Γαμαλιήλ (8:29)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 8:2-14 in the Masoretic Text and both Greek texts were checked; the note was corrected to show that Γαροσότομος is a corruption in the held Swete file (Brenton has Γηρσών for Gershom), Daniel corresponding to Γαμαλιήλ / Γάμηλος, with several differing figures added."
+  },
+  "1Esd.8.41a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 8:15 (Masoretic Text) reads וָאֶקְבְּצֵם אֶל־הַנָּהָר הַבָּא אֶל־אַהֲוָא ('I gathered them at the river that runs to Ahava'). At 1 Esdras 8.41 Swete's text, as held here, reads συναγαγὼν αὐτοὺς ἐπὶ τὸν λεγόμενον Ποταμόν ('having gathered them at the place called River'), without a name; Brenton's Greek reads ἐπὶ τὸν λεγόμενον Θερὰν ποταμόν ('at the river called Theras'). Neither Greek edition has the name Ahava; Brenton names the river Thera, as both editions do at 8.60 (Θερά).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶל־הַנָּהָר הַבָּא אֶל־אַהֲוָא (Ezra 8:15)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἐπὶ τὸν λεγόμενον Ποταμόν (8.41)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπὶ τὸν λεγόμενον Θερὰν ποταμὸν (8:41)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 8:15 in the Masoretic Text and both Greek texts were checked; the note is confirmed for Swete's text and completed with Brenton's reading 'the river called Theras'."
+  },
+  "1Esd.8.60a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 8:31 (Masoretic Text) reads וַנִּסְעָה מִנְּהַר אַהֲוָא בִּשְׁנֵים עָשָׂר לַחֹדֶשׁ הָרִאשׁוֹן ('we set out from the river Ahava on the twelfth of the first month'); 1 Esdras 8.60 reads ἀναζεύξαντες ἀπὸ τοῦ τόπου Θερά τῇ δωδεκάτῃ τοῦ πρώτου μηνός ('setting out from the place Thera on the twelfth of the first month'), and Brenton's Greek (8:61) ἀπὸ τοῦ ποταμοῦ Θερά ('from the river Thera'). The date agrees; the name differs (Thera for Ahava), and Swete's text has 'place' where Brenton and the Hebrew have 'river'.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מִנְּהַר אַהֲוָא בִּשְׁנֵים עָשָׂר לַחֹדֶשׁ הָרִאשׁוֹן (Ezra 8:31)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἀπὸ τοῦ τόπου Θερὰ τῇ δωδεκάτῃ τοῦ πρώτου μηνὸς (8.60)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπὸ τοῦ ποταμοῦ Θερὰ τῇ δωδεκάτῃ τοῦ πρώτου μηνὸς (8:61)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 8:31 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the τόπου / ποταμοῦ difference between the editions added."
+  },
+  "1Esd.8.61a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 8:32-33 (Masoretic Text) says they stayed three days and וּבַיּוֹם הָרְבִיעִי נִשְׁקַל הַכֶּסֶף ('on the fourth day the silver was weighed'). At 1 Esdras 8.61 Swete's text, as held here, reads γενομένης αὐτόθι ἡμέρας τρίτης, σταθὲν τὸ ἀργύριον ('when the third day there had come, the silver having been weighed'), with no fourth day; Brenton's Greek (8:62) reads γενομένης αὐτόθι ἡμέρας τρίτης, τῇ ἡμέρᾳ τῇ τετάρτῃ σταθὲν τὸ ἀργύριον ('… on the fourth day the silver was weighed'), agreeing with the Hebrew. For the offerings, Ezra 8:35 gives bulls 12, rams 96, lambs שִׁבְעִים וְשִׁבְעָה (77) and goats 12; Brenton (8:65-66) gives bulls 12, rams 96, lambs ἑβδομηκονταδύο (72) and goats 12; Swete's held text (8.63) lacks the bulls and the word for rams, giving ἐνενήκοντα ἕξ, ἄρνας ἑβδομήκοντα ἕξ ('ninety-six, lambs seventy-six') and goats 12.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבַיּוֹם הָרְבִיעִי נִשְׁקַל (8:33); פָּרִים שְׁנֵים־עָשָׂר … אֵילִים תִּשְׁעִים וְשִׁשָּׁה כְּבָשִׂים שִׁבְעִים וְשִׁבְעָה צְפִירֵי חַטָּאת שְׁנֵים עָשָׂר (8:35)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "γενομένης αὐτόθι ἡμέρας τρίτης, σταθὲν τὸ ἀργύριον (8.61); … Κυρίῳ ἐνενήκοντα ἕξ, ἄρνας ἑβδομήκοντα ἕξ, τράγους … δέκα δύο (8.63)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τῇ ἡμέρᾳ τῇ τετάρτῃ σταθὲν τὸ ἀργύριον (8:62); ταύρους δώδεκα … κριοὺς ἐνενηκονταὲξ, ἄρνας ἑβδομηκονταδύο, τράγους … δώδεκα (8:65-66)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 8:32-35 in the Masoretic Text and both Greek texts were checked; the note was corrected to show that Brenton reads the fourth day with the Hebrew, and the offering figures of each witness (lambs 77, 72 and 76) are set out."
+  },
+  "1Esd.8.65a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 9:1 (Masoretic Text) lists eight peoples: לַכְּנַעֲנִי הַחִתִּי הַפְּרִזִּי הַיְבוּסִי הָעַמֹּנִי הַמֹּאָבִי הַמִּצְרִי וְהָאֱמֹרִי ('the Canaanites, Hittites, Perizzites, Jebusites, Ammonites, Moabites, Egyptians and Amorites'). 1 Esdras 8.66 (Brenton 8:69) lists seven: Χαναναίων καὶ Χετταίων καὶ Φερεζαίων καὶ Ἰεβουσαίων καὶ Μωαβειτῶν καὶ Αἰγυπτίων καὶ Ἰδουμαίων ('Canaanites, Hittites, Perizzites, Jebusites, Moabites, Egyptians and Idumeans'). The Greek thus lacks the Ammonites and the Amorites and adds the Idumeans (Edomites). Swete's held text of the verse is otherwise defective (it lacks the object and preposition before ἀκαθαρσίας), while Brenton's is complete.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לַכְּנַעֲנִי הַחִתִּי הַפְּרִזִּי הַיְבוּסִי הָעַמֹּנִי הַמֹּאָבִי הַמִּצְרִי וְהָאֱמֹרִי (Ezra 9:1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Χαναναίων καὶ Χετταίων καὶ Φερεζαίων καὶ Ἰεβουσαίων καὶ Μωαβειτῶν καὶ Αἰγυπτίων καὶ Ἰδουμαίων (8.66)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀπὸ τῶν ἐθνῶν τῶν Χαναναίων, καὶ Χετταίων, καὶ Φερεζαίων, καὶ Ἰεβουσαίων, καὶ Μωαβιτῶν, καὶ Αἰγυπτίων, καὶ Ἰδουμαίων (8:69)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 9:1 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the full lists set out and the verse location made exact (8.66)."
+  },
+  "1Esd.8.75a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 9:8 (Masoretic Text) reads לְהַשְׁאִיר לָנוּ פְּלֵיטָה וְלָתֶת־לָנוּ יָתֵד בִּמְקוֹם קָדְשׁוֹ לְהָאִיר עֵינֵינוּ אֱלֹהֵינוּ ('to leave us a remnant and to give us a peg in his holy place, that our God may brighten our eyes'). 1 Esdras 8.75-76 reads καταλειφθῆναι ἡμῖν ῥίζαν καὶ ὄνομα ἐν τῷ τόπῳ τούτῳ ἁγιάσματος, καὶ τοῦ ἀνακαλύψαι φωστῆρα ἡμῶν ἐν τῷ οἴκῳ τοῦ κυρίου ἡμῶν ('to leave us a root and a name in this place of the sanctuary, and to uncover our light in the house of our Lord'). Brenton's Greek (8:78-79) agrees in substance, with ἐν τῷ τόπῳ ἁγιάσματός σου ('in the place of your sanctuary') and φωστῆρα ἡμῖν.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "לְהַשְׁאִיר לָנוּ פְּלֵיטָה וְלָתֶת־לָנוּ יָתֵד בִּמְקוֹם קָדְשׁוֹ לְהָאִיר עֵינֵינוּ (Ezra 9:8)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καταλειφθῆναι ἡμῖν ῥίζαν καὶ ὄνομα ἐν τῷ τόπῳ τούτῳ ἁγιάσματος, καὶ τοῦ ἀνακαλύψαι φωστῆρα ἡμῶν (8.75-76)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καταλειφθῆναι ἡμῖν ῥίζαν καὶ ὄνομα ἐν τῷ τόπῳ ἁγιάσματός σου, καὶ τοῦ ἀνακαλύψαι φωστῆρα ἡμῖν (8:78-79)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 9:8 in the Masoretic Text and both Greek texts were checked; the note is confirmed."
+  },
+  "1Esd.8.83a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 9:15 (Masoretic Text) reads יְהוָה אֱלֹהֵי יִשְׂרָאֵל צַדִּיק אַתָּה ('LORD God of Israel, you are righteous'); 1 Esdras 8.86 (Brenton 8:89) reads κύριε τοῦ Ἰσραήλ, ἀληθινὸς εἶ ('Lord of Israel, you are true'). Both Greek editions agree. The following clause also differs: the Hebrew כִּי־נִשְׁאַרְנוּ פְלֵיטָה ('for we are left a remnant') against κατελείφθημεν γὰρ ῥίζα ('for we are left a root').",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "יְהוָה אֱלֹהֵי יִשְׂרָאֵל צַדִּיק אַתָּה כִּי־נִשְׁאַרְנוּ פְלֵיטָה (Ezra 9:15)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "κύριε τοῦ Ἰσραήλ, ἀληθινὸς εἶ· κατελείφθημεν γὰρ ῥίζα (8.86)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Κύριε τοῦ Ἰσραὴλ, ἀληθινὸς εἶ· κατελείφθημεν γὰρ ῥίζα (8:89)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 9:15 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the verse location made exact (8.86)."
+  },
+  "1Esd.8.88a": {
+   "status": "verified with sources",
+   "divergence": "In Ezra 10:2 (Masoretic Text) the speaker is שְׁכַנְיָה בֶן־יְחִיאֵל ('Shecaniah son of Jehiel'), who says וְעַתָּה יֵשׁ־מִקְוֶה לְיִשְׂרָאֵל עַל־זֹאת ('yet now there is hope for Israel concerning this'). In 1 Esdras 8.89 (Brenton 8:92) the speaker is Ἰεχονίας Ἰεήλου ('Jechonias son of Jeelos'), and the corresponding clause is καὶ νῦν ἐστιν ἐπάνω πᾶς Ἰσραήλ ('and now all Israel is above [this]'), which does not express 'hope'. Swete and Brenton agree, except that Brenton has the first person συνῳκίσαμεν ('we have taken to wife') for Swete's κατῴκησαν.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיַּעַן שְׁכַנְיָה בֶן־יְחִיאֵל … וְעַתָּה יֵשׁ־מִקְוֶה לְיִשְׂרָאֵל עַל־זֹאת (Ezra 10:2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ φωνήσας Ἰεχονίας Ἰεήλου … καὶ νῦν ἐστιν ἐπάνω πᾶς Ἰσραήλ (8.89)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ φωνήσας Ἰεχονίας Ἰεήλου … καὶ νῦν ἐστιν ἐπάνω πᾶς Ἰσραήλ (8:92)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 10:2 in the Masoretic Text and both Greek texts were checked; the note is confirmed and completed with the Greek name of the speaker (Jechonias son of Jeelos)."
+  },
+  "1Esd.9.1a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 10:6 (Masoretic Text) has אֶל־לִשְׁכַּת יְהוֹחָנָן בֶּן־אֶלְיָשִׁיב ('to the chamber of Jehohanan son of Eliashib'). 1 Esdras 9.1 has in Swete's text εἰς τὸ παστοφόριον Ἰωνᾶ τοῦ Νασείβου ('to the chamber of Jonas son of Naseibos') and in Brenton's εἰς τὸ παστοφόριον Ἰωνὰν τοῦ Ἐλιασίβου ('of Jonan son of Eliasibos'). Brenton's patronymic agrees with the Hebrew; Swete's held text has a shortened form of it.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶל־לִשְׁכַּת יְהוֹחָנָן בֶּן־אֶלְיָשִׁיב (Ezra 10:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "εἰς τὸ παστοφόριον Ἰωνᾶ τοῦ Νασείβου (9.1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "εἰς τὸ παστοφόριον Ἰωνὰν τοῦ Ἐλιασίβου (9:1)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 10:6 in the Masoretic Text and both Greek texts were checked; the note, which gave only the Hebrew names, was completed with the Greek forms of both editions."
+  },
+  "1Esd.9.14a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 10:15 (Masoretic Text) reads אַךְ יוֹנָתָן בֶּן־עֲשָׂהאֵל וְיַחְזְיָה בֶן־תִּקְוָה עָמְדוּ עַל־זֹאת וּמְשֻׁלָּם וְשַׁבְּתַי הַלֵּוִי עֲזָרֻם ('only Jonathan son of Asahel and Jahzeiah son of Tikvah stood against this, and Meshullam and Shabbethai the Levite helped them'); the opening אַךְ ('only') and the phrase עָמְדוּ עַל־זֹאת are usually taken to mean that they opposed the measure. 1 Esdras 9.14 reads Ἰνάθας Ἀζαήλου καὶ Ἑζείας Θοκάνου ἐπεδέξαντο κατὰ ταῦτα ('Inathas son of Azaelos and Ezeias son of Thokanos took the matter upon themselves accordingly'), with no word for 'only', so that the two men take charge of the measure rather than oppose it. Brenton's Greek agrees in sense, with the names Ἰωνάθας and Ἐζεκίας Θεωκανοῦ.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אַךְ יוֹנָתָן בֶּן־עֲשָׂהאֵל וְיַחְזְיָה בֶן־תִּקְוָה עָמְדוּ עַל־זֹאת (Ezra 10:15)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ἰνάθας Ἀζαήλου καὶ Ἑζείας Θοκάνου ἐπεδέξαντο κατὰ ταῦτα (9.14)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἰωνάθας Ἀζαήλου, καὶ Ἐζεκίας Θεωκανοῦ ἐπεδέξαντο κατὰ ταῦτα (9:14)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 10:15 in the Masoretic Text and both Greek texts were checked; the difference is confirmed, with the remark that 'opposed' is the usual interpretation of the Hebrew phrase rather than its only possible sense."
+  },
+  "1Esd.9.21a": {
+   "status": "verified with sources",
+   "divergence": "Ezra 10:44 (Masoretic Text) ends כָּל־אֵלֶּה נשאי נָשִׁים נָכְרִיּוֹת וְיֵשׁ מֵהֶם נָשִׁים וַיָּשִׂימוּ בָּנִים ('all these had married foreign women, and some of them had women by whom they had sons'), without saying that the women were sent away with the children. 1 Esdras 9.36 reads πάντες οὗτοι συνῴκησαν γυναιξὶν ἀλλογενέσιν, καὶ ἀπέλυσαν αὐτὰς σὺν τέκνοις ('all these had married foreign women, and they sent them away with their children'); Brenton's Greek agrees. The names also differ: for example, 1 Esdras 9.21 lists under the sons of Emmer Ἁνανίας καὶ Ζαβδαῖος καὶ Μάνης καὶ Θαμαῖος καὶ Ἰερεὴλ καὶ Ἀζαρίας, combining under one heading names that Ezra 10:20-21 divides between the sons of Immer (חֲנָנִי וּזְבַדְיָה) and the sons of Harim (מַעֲשֵׂיָה וְאֵלִיָּה וּשְׁמַעְיָה וִיחִיאֵל וְעֻזִיָּה).",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְיֵשׁ מֵהֶם נָשִׁים וַיָּשִׂימוּ בָּנִים (Ezra 10:44); מִבְּנֵי אִמֵּר חֲנָנִי וּזְבַדְיָה וּמִבְּנֵי חָרִם … (10:20-21)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "πάντες οὗτοι συνῷκησαν γυναιξὶν ἀλλογενέσιν, καὶ ἀπέλυσαν αὐτὰς σὺν τέκνοις (9.36)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Πάντες οὗτοι συνῴκισαν γυναῖκας ἀλλογενεῖς, καὶ ἀπέλυσαν αὐτὰς σὺν τέκνοις (9:36)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Ezra 10:20-22 and 10:44 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with an example of the differing names added."
+  },
+  "1Esd.9.38a": {
+   "status": "verified with sources",
+   "divergence": "Nehemiah 8:1-3 (Masoretic Text) places the assembly and the reading אֶל־הָרְחוֹב אֲשֶׁר לִפְנֵי שַׁעַר־הַמָּיִם ('in the square before the Water Gate') and calls Ezra עֶזְרָא הַסֹּפֵר ('Ezra the scribe', 8:1) and עֶזְרָא הַכֹּהֵן ('Ezra the priest', 8:2). 1 Esdras 9.38 places it ἐπὶ τὸ εὐρύχωρον τοῦ πρὸς ἀνατολὰς ἱεροῦ πυλῶνος ('in the open space of the temple gateway toward the east'), calls Ezra τῷ ἱερεῖ καὶ ἀναγνώστῃ ('the priest and reader', 9.39) and Ἔσρας ὁ ἀρχιερεύς ('Ezra the high priest', 9.40). Brenton's Greek agrees. The date (the new moon of the seventh month) and the time (from dawn to midday) agree with Nehemiah 8:2-3.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "אֶל־הָרְחוֹב אֲשֶׁר לִפְנֵי שַׁעַר־הַמָּיִם … לְעֶזְרָא הַסֹּפֵר … עֶזְרָא הַכֹּהֵן (Nehemiah 8:1-2)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἐπὶ τὸ εὐρύχωρον τοῦ πρὸς ἀνατολὰς ἱεροῦ πυλῶνος … Ἐσρᾳ τῷ ἱερεῖ καὶ ἀναγνώστῃ … Ἔσρας ὁ ἀρχιερεὺς (9.38-40)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐπὶ τὸ εὐρύχωρον τοῦ πρὸς ἀνατολὰς τοῦ ἱεροῦ πυλῶνος … Ἔσδρας ὁ ἀρχιερεὺς (9:38-40)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Nehemiah 8:1-3 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with the Greek titles given exactly ('priest and reader', 'high priest')."
+  },
+  "1Esd.9.42a": {
+   "status": "verified with sources",
+   "divergence": "Nehemiah 8:6 (Masoretic Text) reads וַיְבָרֶךְ עֶזְרָא אֶת־יְהוָה הָאֱלֹהִים הַגָּדוֹל ('and Ezra blessed the LORD, the great God'). At 1 Esdras 9.46 the two Greek editions differ: Swete's text, as held here, reads εὐλόγησεν Ἀζαρίας τῷ ὑψίστῳ θεῷ Παντοκράτορι ('Azarias blessed the Most High God, the Almighty'), while Brenton's Greek reads εὐλόγησεν Ἔσδρας τῷ Κυρίῳ Θεῷ ὑψίστῳ Θεῷ σαβαὼθ παντοκράτορι ('Esdras blessed the Lord God Most High, the God of hosts, the Almighty'), agreeing with the Hebrew on the person. The reading 'Azarias' is thus confined to Swete's text among the witnesses available here; Swete has ἀμήν, ἀμήν (with Nehemiah אָמֵן אָמֵן), Brenton a single ἀμήν.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיְבָרֶךְ עֶזְרָא אֶת־יְהוָה הָאֱלֹהִים הַגָּדוֹל … אָמֵן אָמֵן (Nehemiah 8:6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ εὐλόγησεν Ἀζαρίας τῷ ὑψίστῳ θεῷ Παντοκράτορι … Ἀμήν, ἀμήν (9.46-47)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ εὐλόγησεν Ἔσδρας τῷ Κυρίῳ Θεῷ ὑψίστῳ Θεῷ σαβαὼθ παντοκράτορι … ἀμήν (9:46-47)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Nehemiah 8:6 in the Masoretic Text and both Greek texts were checked; the note was corrected to show that only Swete's text has Azarias, Brenton reading Esdras with the Hebrew."
+  },
+  "1Esd.9.49a": {
+   "status": "verified with sources",
+   "divergence": "Nehemiah 8:9 (Masoretic Text) reads וַיֹּאמֶר נְחֶמְיָה הוּא הַתִּרְשָׁתָא וְעֶזְרָא הַכֹּהֵן הַסֹּפֵר ('and Nehemiah, that is the Tirshatha, and Ezra the priest and scribe said'). 1 Esdras 9.49 reads καὶ εἶπεν Ἀτταρατὴ Ἔσρᾳ τῷ ἀρχιερεῖ καὶ ἀναγνώστῃ ('and Attarates said to Esdras the high priest and reader'); Brenton's Greek has Ἀτθαράτης. The Greek has a personal name corresponding to the title הַתִּרְשָׁתָא and does not name Nehemiah. In 8:10 the Hebrew ends כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם ('for the joy of the LORD is your strength'), while 1 Esdras 9.52 ends ὁ γὰρ κύριος δοξάσει ὑμᾶς ('for the Lord will glorify you'). Brenton (9:51) also has καὶ πίετε γλυκάσματα ('and drink sweet things'), agreeing with Hebrew וּשְׁתוּ מַמְתַקִּים, which Swete's held text lacks.",
+   "witnesses": [
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיֹּאמֶר נְחֶמְיָה הוּא הַתִּרְשָׁתָא (Nehemiah 8:9) … וּשְׁתוּ מַמְתַקִּים … כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם (8:10)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "καὶ εἶπεν Ἀτταρατὴ Ἔσρᾳ τῷ ἀρχιερεῖ καὶ ἀναγνώστῃ (9.49) … ὁ γὰρ κύριος δοξάσει ὑμᾶς (9.52)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Καὶ εἶπεν Ἀτθαράτης Ἔσδρᾳ τῷ ἀρχιερεῖ … καὶ πίετε γλυκάσματα (9:51) … ὁ γὰρ Κύριος δοξάσει ὑμᾶς (9:52)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Nehemiah 8:9-10 in the Masoretic Text and both Greek texts were checked; the note is confirmed, with Brenton's spelling Ἀτθαράτης and the clause 'drink sweet things' absent from Swete's held text added."
+  },
+  "PrMan.1.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The note concerns the transmission of the Prayer of Manasseh rather than a reading: that it survives in Greek among the Odes appended to the Psalter (as in Codex Alexandrinus) and in the Didascalia, with no Semitic original extant. Neither Codex Alexandrinus nor the Didascalia is available here, so this cannot be checked. What can be checked is the Greek of the two printed editions held here, which agree closely in 1.1-4 but differ in the opening address: Swete's text reads Κύριε παντοκράτωρ ἐπουράνιε ('Lord Almighty, heavenly one'), Brenton's Κύριε παντοκράτωρ without ἐπουράνιε; in 1.3 Brenton adds αὐτήν after σφραγισάμενος ('and sealed it'), and in 1.4 has φρίσσει for Swete's φρίττει ('shudders'). That no Hebrew or Aramaic original survives is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Κύριε παντοκράτωρ ἐπουράνιε, ὁ θεὸς τῶν πατέρων ἡμῶν (1.1)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ΚΥΡΙΕ παντοκράτωρ, ὁ Θεὸς τῶν πατέρων ἡμῶν (1:1)",
+     "checked": true
+    },
+    {
+     "witness": "Codex Alexandrinus (Odes)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Didascalia Apostolorum",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Swete's and Brenton's Greek were compared and three small differences recorded; the claims about Codex Alexandrinus, the Didascalia and the absence of a Semitic original rest on witnesses not available here and remain unchecked."
+  },
+  "PrMan.1.5a": {
+   "status": "verified with sources",
+   "divergence": "Swete's text, as held here, reads at 1.6 ἀμέτρητόν τε καὶ ἀνεξιχνίαστον τὸ ἔλεος τῆς ἐπαγγελίας ('immeasurable and unsearchable is the mercy of the promise'), while Brenton's Greek reads τὸ ἔλεος τῆς ἐπαγγελίας σου ('the mercy of your promise'), as does the English held with Swete's text ('the mercy of thy promise'). The clause is a nominal sentence parallel to 1.5 (ἄστεκτος ἡ μεγαλοπρεπία τῆς δόξης σου, 'unendurable is the magnificence of your glory'), so the absence of a verb is not a defect; the only difference is the pronoun σου. In the next verse Swete's Greek (1.7) ends at μετανοῶν ἐπὶ κακίαις ἀνθρώπων, while Brenton's Greek (1:7) continues Σὺ, Κύριε, κατὰ τὸ πλῆθος τῆς χρηστότητός σου ἐπηγγείλω μετάνοιαν καὶ ἄφεσιν ('You, Lord, according to the abundance of your goodness, have promised repentance and forgiveness …'), a clause that the English held with Swete's text also contains.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἀμέτρητόν τε καὶ ἀνεξιχνίαστον τὸ ἔλεος τῆς ἐπαγγελίας (1.6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἀμέτρητόν τε καὶ ἀνεξιχνίαστον τὸ ἔλεος τῆς ἐπαγγελίας σου (1:6)",
+     "checked": true
+    },
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the mercy of thy promise is both immeasurable and inscrutable",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Swete's and Brenton's Greek and the held English were compared; the note was corrected to show that the clause is complete as a nominal sentence and differs only by the missing σου, and the longer text of 1:7 in Brenton was added."
+  },
+  "Ps151.1.6a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held Greek file of Psalm 151 places the superscription, Οὗτος ὁ ψαλμὸς ἰδιόγραφος εἰς Δαυεὶδ καὶ ἔξωθεν τοῦ ἀριθμοῦ, ὅτε ἐμονομάκησεν τῷ Γολιάδ ('This psalm is written by David himself, and is outside the number, when he fought Goliath in single combat'), under the key 1.6 together with the line of verse 6, and lists that key first; the English held with it does not translate the superscription. The note's claim, that a longer Hebrew form of the psalm (Psalms 151A and 151B) with different content and order is preserved in the Qumran Psalms Scroll 11QPs(a), cannot be checked here: neither the scroll nor any Hebrew text of the psalm is available, and Psalm 151 is not contained in the Brenton file held here. The claim is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Οὗτος ὁ ψαλμὸς ἰδιόγραφος εἰς Δαυεὶδ καὶ ἔξωθεν τοῦ ἀριθμοῦ, ὅτε ἐμονομάκησεν τῷ Γολιάδ (key 1.6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Psalm 151 not present in the held file",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (11QPs(a))",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The held Greek of Psalm 151 was read and Brenton's file searched without result; the note rests on the Qumran Psalms Scroll, which is not available here, and remains unchecked."
+  },
+  "Ps151.1.6b": {
+   "status": "unresolved, stated openly",
+   "divergence": "In the held Greek text the line ἐξῆλθον εἰς συνάντησιν τῷ ἀλλοφύλῳ, καὶ ἐπικατηράσατό με ἐν τοῖς εἰδώλοις αὐτοῦ ('I went out to meet the foreigner, and he cursed me by his idols') stands as verse 6, between verse 5 (the brothers rejected by the Lord) and verse 7 (the beheading of the foreigner with his own sword); this order is confirmed. The further claim, that the Qumran Hebrew form differs, cannot be checked here, since the Qumran Psalms Scroll is not available and Psalm 151 is absent from the Brenton file; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "ἐξῆλθον εἰς συνάντησιν τῷ ἀλλοφύλῳ, καὶ ἐπικατηράσατό με ἐν τοῖς εἰδώλοις αὐτοῦ (verse 6)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Psalm 151 not present in the held file",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (11QPs(a))",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The position of the line as verse 6 in the held Greek was confirmed; the comparison with the Qumran Hebrew form, on which the note mainly rests, could not be made here."
+  },
+  "4Macc.4.15a": {
+   "status": "verified with sources",
+   "divergence": "4 Maccabees 4.17 says Jason agreed to pay κατʼ ἐνιαυτὸν τρισχίλια ἑξακόσια ἑξήκοντα τάλαντα ('three thousand six hundred and sixty talents a year'); Swete and Brenton agree on this figure. 2 Maccabees 4:8-9 gives a different sum: ἀργυρίου τάλαντα ἑξήκοντα πρὸς τοῖς τριακοσίοις, καὶ προσόδου τινὸς ἄλλης τάλαντα ὀγδοήκοντα ('three hundred and sixty talents of silver, and eighty talents from another revenue'), with a further πεντήκοντα πρὸς τοῖς ἑκατόν ('one hundred and fifty') promised for the gymnasium; Swete and Brenton agree there as well. Whether manuscripts of 4 Maccabees vary in the figure cannot be checked here.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "κατʼ ἐνιαυτὸν τρισχίλια ἑξακόσια ἑξήκοντα τάλαντα (4 Maccabees 4.17); τάλαντα ἑξήκοντα πρὸς τοῖς τριακοσίοις … τάλαντα ὀγδοήκοντα (2 Maccabees 4.8)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "κατʼ ἐνιαυτὸν τρισχίλια ἐξακόσια ἑξήκοντα τάλαντα (4 Maccabees 4:17); τάλαντα ἑξήκοντα πρὸς τοῖς τριακοσίοις … τάλαντα ὀγδοήκοντα (2 Maccabees 4:8)",
+     "checked": true
+    },
+    {
+     "witness": "Manuscripts of 4 Maccabees",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "4 Maccabees 4.17 and 2 Maccabees 4.8-9 were checked in Swete and Brenton; the difference between 3,660 talents and 360 plus 80 talents is confirmed, while manuscript variation within 4 Maccabees remains unchecked."
+  },
+  "4Macc.15.1a": {
+   "status": "verified with sources",
+   "divergence": "Swete's text, as held here, has no key 15.2: its 15.1 contains both Ὦ λογισμὲ τέκνων παθῶν τύραννε, καὶ εὐσέβεια μητρὶ τέκνων ποθεινοτέρα ('O reason of the children, tyrant over the passions, and piety dearer to a mother than her children') and the following clause μήτηρ δυεῖν προκειμένων, εὐσεβείας, καὶ τῆς ἑπτὰ υἱῶν σωτηρίας προσκαίρου ('a mother, with two things set before her, piety and the temporary safety of her seven sons'). Brenton's Greek prints these as 15:1 and 15:2. The difference is one of verse division only; the wording is the same apart from spelling (δυεῖν / δυοῖν; Brenton προκαίρους, a misprint for προσκαίρου).",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "15.1 = Ὦ λογισμέ τέκνων παθῶν τύραννε … μήτηρ δυεῖν προκειμένων … κατὰ τὴν τοῦ τυράννου ὑπόσχεσιν",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "15:1 Ὦ λογίσμε τέκνων, παθῶν τύραννε … ; 15:2 Μήτηρ δυοῖν προκειμένων …",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The verse division of Swete's held text and Brenton's text was compared; the note is confirmed as a matter of numbering, with no difference of wording beyond spelling."
+  },
+  "4Macc.17.17a": {
+   "status": "verified with sources",
+   "divergence": "4 Maccabees 17.19 quotes Moses as Καὶ πάντες οἱ ἡγιασμένοι ὑπὸ τὰς χεῖράς σου ('and all the sanctified are under your hands'), which agrees word for word with the Septuagint of Deuteronomy 33:3 in Brenton (καὶ πάντες οἱ ἡγιασμένοι ὑπὸ τὰς χεῖράς σου). The Masoretic Text of Deuteronomy 33:3 reads כָּל־קְדֹשָׁיו בְּיָדֶךָ ('all his holy ones are in your hand'). The quotation therefore follows the Greek, with ὑπὸ τὰς χεῖρας ('under your hands') for Hebrew בְּיָדֶךָ ('in your hand') and a passive participle for 'his holy ones'. Swete and Brenton agree in 4 Maccabees 17.19.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Καὶ πάντες οἱ ἡγιασμένοι ὑπὸ τὰς χεῖράς σου (4 Maccabees 17.19)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ πάντες οἱ ἡγιασμένοι ὑπὸ τὰς χεῖράς σου (4 Maccabees 17:19; Deuteronomy 33:3)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כָּל־קְדֹשָׁיו בְּיָדֶךָ (Deuteronomy 33:3)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "4 Maccabees 17.19 in both Greek texts, Deuteronomy 33:3 in the Septuagint and the Masoretic Text were checked; the note is confirmed, with the location of the quotation made exact (17.19)."
+  },
+  "4Macc.18.14a": {
+   "status": "verified with sources",
+   "divergence": "The saying attributed to Solomon in 4 Maccabees 18.16, Ξύλον ζωῆς ἐστιν πᾶσιν τοῖς ποιοῦσιν αὐτοῦ τὸ θέλημα ('He is a tree of life to all who do his will'), does not reproduce Proverbs 3:18, which reads in Brenton's Septuagint Ξύλον ζωῆς ἐστι πᾶσι τοῖς ἀντεχομένοις αὐτῆς ('she is a tree of life to all who hold fast to her') and in the Masoretic Text עֵץ־חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ ('she is a tree of life to those who grasp her'); the first words agree, the rest differs. The other citations agree closely with the Septuagint: 18.14 with Isaiah 43:2 (ἐὰν διέλθῃς διὰ πυρὸς … φλὸξ οὐ κατακαύσει σε), 18.15 with Psalm 33:20 LXX (Πολλαὶ αἱ θλίψεις τῶν δικαίων), and 18.17 with Ezekiel 37:3, εἰ ζήσεται τὰ ὀστέα ταῦτα; ('shall these bones live?'), to which 4 Maccabees adds τὰ ξηρά ('dry'). The Ezekiel line is quoted as a question in 4 Maccabees as in Ezekiel; the verb ἐπιστοποιεῖτο ('he confirmed') describes the use of it, not a change of its form. Swete and Brenton agree in these verses apart from spelling.",
+   "witnesses": [
+    {
+     "witness": "Septuagint (Swete's Greek text, as held in data/text)",
+     "reading": "Ξύλον ζωῆς ἐστιν πᾶσιν τοῖς ποιοῦσιν αὐτοῦ τὸ θέλημα (18.16); Εἰ ζήσεται τὰ ὀστᾶ τὰ ξηρὰ ταῦτα; (18.17)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ξύλον ζωῆς ἐστιν πᾶσιν τοῖς ποιοῦσιν αὐτοῦ τὸ θέλημα (4 Maccabees 18:16); Ξύλον ζωῆς ἐστι πᾶσι τοῖς ἀντεχομένοις αὐτῆς (Proverbs 3:18); εἰ ζήσεται τὰ ὀστέα ταῦτα; (Ezekiel 37:3)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "עֵץ־חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ (Proverbs 3:18); הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה (Ezekiel 37:3)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The citations in 4 Maccabees 18.14-17 were compared with the Septuagint and Masoretic texts of Isaiah 43:2, Psalm 34(33):20, Proverbs 3:18 and Ezekiel 37:3; the Proverbs difference is confirmed and the remark on Ezekiel was restated to show that the question is quoted, with 'dry' added."
+  },
+  "2Esd.1.1a": {
+   "status": "verified with sources",
+   "divergence": "The genealogy of Esdras in the held English text of 2 Esdras 1.1-3 differs from Ezra 7:1-5 (Masoretic Text). Ezra 7:1-5 runs Seraiah, Azariah, Hilkiah, Shallum, Zadok, Ahitub, Amariah, Azariah, Meraioth, Zerahiah, Uzzi, Bukki, Abishua, Phinehas, Eleazar, Aaron (בֶּן־שְׂרָיָה בֶּן־עֲזַרְיָה בֶּן־חִלְקִיָּה בֶּן־שַׁלּוּם בֶּן־צָדוֹק בֶּן־אֲחִיטוּב …). The held text runs Saraias, Azarias, Helchias, Sadamias, Sadoc, Achitob, Achias, Phinees, Heli, Amarias, Aziei, Marimoth, … Borith, Abisei, Phinees, Eleazar, Aaron: it has Sadamias for Shallum, adds Achias, Phinees and Heli after Achitob, and has Aziei, Marimoth and Borith where the Hebrew has Azariah, Meraioth, Zerahiah, Uzzi and Bukki. The held English is also corrupted at 1.2, where the words 'And he spake unto the' stand inside the list ('the son of Marimoth, the son of And he spake unto the of Borith'). That the Latin manuscript traditions of this section (5 Ezra) vary in the list is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the son of Saraias, the son of Azarias, the son of Helchias, the son of Sadamias, the son of Sadoc, the son of Achitob, the son of Achias, the son of Phinees, the son of Heli, the son of Amarias, the son of Aziei, the son of Marimoth … of Borith, the son of Abisei, the son of Phinees, the son of Eleazar, the son of Aaron (1.1-3)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֶּן־שְׂרָיָה בֶּן־עֲזַרְיָה בֶּן־חִלְקִיָּה בֶּן־שַׁלּוּם בֶּן־צָדוֹק בֶּן־אֲחִיטוּב בֶּן־אֲמַרְיָה בֶן־עֲזַרְיָה בֶּן־מְרָיוֹת בֶּן־זְרַחְיָה בֶן־עֻזִּי בֶּן־בֻּקִּי בֶּן־אֲבִישׁוּעַ … (Ezra 7:1-5)",
+     "checked": true
+    },
+    {
+     "witness": "Latin manuscripts of 2 Esdras 1-2 (5 Ezra)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English genealogy was compared with Ezra 7:1-5 in the Masoretic Text and its differences set out, including a corruption in the held text at 1.2; the claim about variation among the Latin manuscripts remains unchecked."
+  },
+  "2Esd.2.18a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 2.18 reads 'For thy help will I send my servants Esau and Jeremy'. The note's claim that the Latin of this section (5 Ezra) names Isaiah ('Isaiam') with Jeremiah, so that 'Esau' would be an error in the English, cannot be checked here, since no Latin text of 2 Esdras is available; it is reported, not checked here. Nothing in the held text itself decides the question.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "my servants Esau and Jeremy (2.18)",
+     "checked": true
+    },
+    {
+     "witness": "Latin text of 2 Esdras (5 Ezra)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and its reading 'Esau' confirmed; the Latin reading on which the note rests is not available here and remains unchecked."
+  },
+  "2Esd.3.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 3.1 reads 'In the thirtieth year after the ruin of the city I was in Babylon, and lay troubled upon my bed', without any self-identification of the speaker; this absence is confirmed. The note's claim that the Latin and other versions of 4 Ezra read here 'I, Salathiel, who am also Ezra' cannot be checked, since none of the versions is available here; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "In the thirtieth year after the ruin of the city I was in Babylon (3.1)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the absence of the name confirmed; the readings of the versions on which the note rests remain unchecked."
+  },
+  "2Esd.5.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 5.13 reads 'and fast even days, thou shalt hear yet greater things'. The context in the same text supports the reading 'seven days': at 5.20 the seer says 'And so I fasted seven days … like as Uriel the angel commanded me', and the same instruction is repeated at 6.31 ('fast seven days again') and fulfilled at 6.35. 'even' is therefore probably a defective form of 'seven' in the held text. The note's statement that other editions read 'seven days' cannot be checked against another edition here and is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "and fast even days (5.13); And so I fasted seven days … like as Uriel the angel commanded me (5.20)",
+     "checked": true
+    },
+    {
+     "witness": "Other editions and the Latin of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the internal evidence of 5.20, 6.31 and 6.35 supports 'seven days'; no other edition is available here to confirm the reading directly."
+  },
+  "2Esd.5.16a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 5.16 reads 'Salathiel the captain of the people came unto me'. The note's claim that the Latin of 4 Ezra names this leader Phaltiel cannot be checked here, since no Latin or other version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Salathiel the captain of the people (5.16)",
+     "checked": true
+    },
+    {
+     "witness": "Latin text of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'Salathiel' was confirmed; the Latin reading on which the note rests remains unchecked."
+  },
+  "2Esd.6.49a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 6.49 and 6.51 names the first of the two creatures 'Enoch' ('the one thou calledst Enoch, and the other Leviathan'; 'Unto Enoch thou gavest one part'), consistently in both verses. The note's claim that the Latin and Syriac name it Behemoth, with Behemoth/Enoch variation in the Latin manuscripts, cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the one thou calledst Enoch, and the other Leviathan (6.49); Unto Enoch thou gavest one part (6.51)",
+     "checked": true
+    },
+    {
+     "witness": "Latin and Syriac versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'Enoch' was confirmed at 6.49 and 6.51; the readings of the Latin and Syriac versions remain unchecked."
+  },
+  "2Esd.7.28a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 7.28-29 reads 'For my son Jesus shall be revealed … within four hundred years. After these years shall my son Christ die'. The note's claims, that the Latin reads filius meus Iesus while the Syriac and other versions read 'my son the Messiah', and that some versions give other numbers of years, cannot be checked here, since no version is available; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "my son Jesus shall be revealed … within four hundred years (7.28); my son Christ (7.29)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English readings 'my son Jesus' and 'four hundred years' were confirmed; the readings of the versions remain unchecked."
+  },
+  "2Esd.7.36a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras chapter 7 has 70 verses. It passes directly from 7.35 ('And the work shall follow, and the reward shall be shewed …') to 7.36 ('Then said I, Abraham prayed first for the Sodomites, and Moses for the fathers that sinned in the wilderness'), so that no passage on the state of souls after death stands between the judgment scene and the question about intercession; this much is confirmed from the held text. The note's further claims, that a fragment of about seventy verses found in Latin manuscripts and modern editions is missing here and that the held 7.36 corresponds to 7.106 in modern numbering, cannot be checked, since no Latin text or modern edition is available here; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "7.35 And the work shall follow … ; 7.36 Then said I, Abraham prayed first for the Sodomites (chapter 7 has 70 verses)",
+     "checked": true
+    },
+    {
+     "witness": "Latin manuscripts and modern editions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the direct transition from 7.35 to 7.36, with a chapter of 70 verses, confirmed; the missing fragment and the modern verse numbering rest on witnesses not available here."
+  },
+  "2Esd.9.26a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 9.26 reads 'the field which is called Ardath'. The note's claim that the place-name varies in the versions (Ardat, Arphad and others) cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the field which is called Ardath (9.26)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'Ardath' was confirmed; the variation in the versions remains unchecked."
+  },
+  "2Esd.10.40a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 10.45-46 reads 'she hath been thirty years barren: those are the thirty years wherein there was no offering made in her. But after thirty years Solomon builded the city'. The note's claim that the figure differs in some versions and has been emended by editors (for example to 'three thousand years') cannot be checked here, since no version or critical edition is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "thirty years barren … the thirty years … after thirty years (10.45-46)",
+     "checked": true
+    },
+    {
+     "witness": "Versions and critical editions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'thirty years' was confirmed in 10.45-46; the readings of the versions and the editorial emendation remain unchecked."
+  },
+  "2Esd.12.31a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 12.32 reads 'This is the anointed, which the Highest hath kept for them and for their wickedness unto the end', with no statement that the anointed will arise from the posterity of David; that absence is confirmed. The note's claim that the Syriac and other Eastern versions add such a statement cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "This is the anointed, which the Highest hath kept for them and for their wickedness unto the end (12.32)",
+     "checked": true
+    },
+    {
+     "witness": "Syriac and other Eastern versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the absence of a Davidic statement confirmed; the readings of the Eastern versions remain unchecked."
+  },
+  "2Esd.13.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 13.2-3 reads 'And, lo, there arose a wind from the sea, that it moved all the waves thereof. And I beheld, and, lo, that man waxed strong with the thousands of heaven', so that 'that man' is referred to without having been introduced. The same text later speaks of 'the man that came out of the sea' (13.5) and 'a man coming up from the midst of the sea' (13.25), which shows that an account of his rising from the sea is presupposed but absent at 13.2-3. Whether other versions contain that account at this point cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "there arose a wind from the sea … that man waxed strong with the thousands of heaven (13.2-3); the man that came out of the sea (13.5); a man coming up from the midst of the sea (13.25)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the internal gap at 13.2-3 confirmed from 13.5 and 13.25; the readings of the versions remain unchecked."
+  },
+  "2Esd.13.32a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 13.32 reads 'and then shall my Son be declared, whom thou sawest as a man ascending'. The note's claims, that the Latin filius meus varies across the versions and that some scholars posit an underlying Greek pais ('servant' or 'child'), cannot be checked here, since no version is available; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "then shall my Son be declared (13.32)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'my Son' was confirmed; the variation across the versions remains unchecked."
+  },
+  "2Esd.14.7a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 14.9 reads 'from henceforth thou shalt remain with my Son, and with such as be like thee, until the times be ended'. The note's claim that the expression 'my Son' varies across the versions cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "thou shalt remain with my Son (14.9)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'my Son' was confirmed at 14.9; the variation across the versions remains unchecked."
+  },
+  "2Esd.14.10a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 14.11-12 reads 'For the world is divided into twelve parts, and the ten parts of it are gone already, and half of a tenth part: And there remaineth that which is after the half of the tenth part.' The note's claim that the fractions differ among the versions cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "twelve parts, and the ten parts of it are gone already, and half of a tenth part (14.11-12)",
+     "checked": true
+    },
+    {
+     "witness": "Latin, Syriac and other versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English fractions were confirmed; the readings of the versions remain unchecked."
+  },
+  "2Esd.14.42a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 14.44 reads 'In forty days they wrote two hundred and four books', and 14.46 'But keep the seventy last'. On this reading the books to be published openly would number 134, not 24. The note's claims, that the Latin manuscripts vary (94, 204, 904) and that the Syriac has 94, which with the seventy reserved books yields 24 public books, cannot be checked here, since no version is available; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "two hundred and four books (14.44); keep the seventy last (14.46)",
+     "checked": true
+    },
+    {
+     "witness": "Latin manuscripts and Syriac version of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English figure of 204 books was confirmed and its arithmetic consequence noted; the figures in the Latin manuscripts and the Syriac remain unchecked."
+  },
+  "2Esd.14.48a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras ends chapter 14 at 14.48 with 'And I did so.', and chapter 15 begins a new prophecy; this is confirmed. The note's claim that the Eastern versions continue with an account of Ezra's being taken up and a date formula cannot be checked here, since no version is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "And I did so. (14.48, last verse of chapter 14)",
+     "checked": true
+    },
+    {
+     "witness": "Syriac and other Eastern versions of 4 Ezra",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English ending of chapter 14 was confirmed; the longer ending of the Eastern versions remains unchecked."
+  },
+  "2Esd.15.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The note concerns the transmission of 2 Esdras 15-16: that these chapters survive only in Latin, apart from a Greek papyrus fragment from Oxyrhynchus containing 15.57-59. Only an English text of these chapters is held here (15.1 'Behold, speak thou in the ears of my people the words of prophecy …'), and neither the Latin nor the papyrus is available, so the claim cannot be checked; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth (15.1)",
+     "checked": true
+    },
+    {
+     "witness": "Latin text of 2 Esdras 15-16",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek papyrus fragment (Oxyrhynchus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the claims about the Latin tradition and the Greek papyrus rest on witnesses not available here and remain unchecked."
+  },
+  "2Esd.15.57a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English text of 2 Esdras 15.57-59 reads 'Thy children shall die of hunger, and thou shalt fall through the sword … They that be in the mountains shall die of hunger, and eat their own flesh, and drink their own blood … Thou as unhappy shalt come through the sea, and receive plagues again.' The note's claim that a Greek papyrus fragment (Oxyrhynchus 1010) preserves 15.57-59 with some differences from the Latin cannot be checked here, since neither the papyrus nor the Latin is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Thy children shall die of hunger … eat their own flesh, and drink their own blood … come through the sea, and receive plagues again (15.57-59)",
+     "checked": true
+    },
+    {
+     "witness": "Greek papyrus fragment (Oxyrhynchus 1010)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Latin text of 2 Esdras 15",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the comparison with the Greek papyrus and the Latin, on which the note rests, remains unchecked."
+  },
+  "1En.1.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "Only an English translation of 1 Enoch is held here (1.1: 'The words of the blessing of Enoch, wherewith he blessed the elect and righteous, who will be living in the day of tribulation …'). The note states that Aramaic fragments of chapters 1-5 survive from Qumran (4QEn a-c) and that the Greek is preserved in the Akhmim (Gizeh) codex; neither the Qumran fragments, nor the Greek, nor the Ge'ez text is available here, so the note cannot be checked and no difference between these witnesses at 1.1 can be stated. The existence of these witnesses is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "The words of the blessing of Enoch, wherewith he blessed the elect and righteous (1.1)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QEn a-c, Aramaic)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the Aramaic, Greek and Ge'ez witnesses named in the note are not available here and remain unchecked."
+  },
+  "1En.1.9a": {
+   "status": "verified with sources",
+   "divergence": "The held English of 1 Enoch 1.9, 'And behold! He cometh with ten thousands of His holy ones To execute judgement upon all, And to destroy all the ungodly: And to convict all flesh Of all the works of their ungodliness …', was compared with Jude 14-15 in the SBLGNT: Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ, ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πάντας τοὺς ἀσεβεῖς περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατʼ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς ('Behold, the Lord came with his holy myriads, to execute judgement on all and to convict all the ungodly of all their deeds of ungodliness …'). Jude has 'the Lord' (κύριος) and the aorist 'came' (ἦλθεν) where the held Enoch has 'He cometh', and lacks Enoch's clause 'to destroy all the ungodly'. Within Jude 15 the editions differ: WH, Treg and NIV read πάντας τοὺς ἀσεβεῖς ('all the ungodly'), NA28 reads πᾶσαν ψυχήν ('every soul'), which stands closer to Enoch's 'all flesh', and RP adds αὐτῶν. The Aramaic fragment (4QEn c) and the Greek Akhmim text named in the note are not available here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "He cometh with ten thousands of His holy ones … to destroy all the ungodly: And to convict all flesh (1.9)",
+     "checked": true
+    },
+    {
+     "witness": "SBLGNT text",
+     "reading": "Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ, ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πάντας τοὺς ἀσεβεῖς (Jude 14-15)",
+     "checked": true
+    },
+    {
+     "witness": "SBLGNT apparatus (WH, Treg, NA28, RP, NIV)",
+     "reading": "Jude 15: πάντας τοὺς ἀσεβεῖς WH Treg NIV ] + αὐτῶν RP; πᾶσαν ψυχὴν NA28",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4QEn c, Aramaic)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "SBLGNT apparatus, Jude",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Jude.txt"
+    }
+   ],
+   "resolution": "The held English of 1 Enoch 1.9 was compared with Jude 14-15 in the SBLGNT and its apparatus; the differences in detail are confirmed and specified, while the Aramaic and Greek witnesses of Enoch remain unchecked."
+  },
+  "1En.3.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 3.1 reads 'Observe and see how (in the winter) all the trees seem as though they had withered and shed all their leaves, except fourteen trees, which do not lose their foliage'; the words 'in the winter' are printed in parentheses, marking them as supplied by the translator. The note's claim that the Greek (Akhmim) text of 3.1 differs cannot be checked here, since the Greek is not available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Observe and see how (in the winter) all the trees seem as though they had withered … except fourteen trees (3.1)",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read; the Greek witness on which the note rests is not available here and remains unchecked."
+  },
+  "1En.5.5a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English file has no keys 5.6 and 5.7: its line 5.5 contains 5:5 followed by the lines of 5:6-7, introduced by Charles's interior markers in the order [5:6a] … b. … [5:7c] … [5:6d] … e. … i. … j … [5:7a] … b., so that part of 5:7 ('And for you the godless there shall be a curse') is placed before 5:6d and the rest of 5:7 at the end; this arrangement is confirmed from the file. The note's further claim, that the Greek and the Ethiopic order these lines differently, cannot be checked here, since neither text is available; the markers show Charles's rearrangement but not the readings of the witnesses. It is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "5.5 … [5:6a] In those days ye shall make your names an eternal execration … [5:7c] And for you the godless there shall be a curse. [5:6d] … [5:7a] But for the elect there shall be light and joy and peace",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The structure of the held file (5:6-7 within 5.5, with transposed markers) was confirmed; the differing order in the Greek and Ethiopic witnesses remains unchecked."
+  },
+  "1En.6.7a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 6.7 lists the leaders as Sêmîazâz, Arâkîba, Râmêêl, Kôkabîêl, Tâmîêl, Râmîêl, Dânêl, Êzêqêêl, Barâqîjâl, Asâêl, Armârôs, Batârêl, Anânêl, Zaqîêl, Samsâpêêl, Satarêl, Tûrêl, Jômjâêl, Sariêl. Even within the held translation the forms differ from those in 8.1-2 (the file's 8.2, which includes 8:3): Semjâzâ, Kôkabêl, Araqiêl, Shamsiêl against Sêmîazâz, Kôkabîêl, Arâkîba, Samsâpêêl. The note's claim that the names differ in form and order between the Ge'ez, the Greek (Akhmim and Syncellus) and the Qumran Aramaic cannot be checked here, since none of these witnesses is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Sêmîazâz … Arâkîba … Kôkabîêl … Samsâpêêl (6.7); Semjâzâ … Kôkabêl … Araqiêl … Shamsiêl (8.2)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim codex; Syncellus)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Dead Sea Scrolls (Aramaic Enoch)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English list was read and compared with 8.2, showing internal differences of form; the Ge'ez, Greek and Aramaic witnesses on which the note rests remain unchecked."
+  },
+  "1En.7.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 7.1-2 mentions only one generation of offspring: 'And they became pregnant, and they bare great giants, whose height was three thousand ells'. The note's claim that the Greek of Syncellus adds further generations (Nephilim, Elioud) cannot be checked here, since Syncellus's Greek is not available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "they bare great giants, whose height was three thousand ells (7.2)",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Syncellus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and found to mention only the giants; the Greek of Syncellus, on which the note rests, remains unchecked."
+  },
+  "1En.8.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 8.1-2 (the file's 8.2 contains 8:3) lists Azâzêl's teaching of weapons, metals, ornaments, antimony and dyes, then Semjâzâ (enchantments, root-cuttings), Armârôs, Barâqîjâl (astrology), Kôkabêl (constellations), Ezêqêêl (knowledge of the clouds), Araqiêl (signs of the earth), Shamsiêl (signs of the sun) and Sariêl (course of the moon). The note's claim that the Greek lists the teaching angels and arts in a different order and with different names cannot be checked here, since the Greek is not available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Semjâzâ taught enchantments … Armârôs … Barâqîjâl … Kôkabêl … Ezêqêêl … Araqiêl … Shamsiêl … Sariêl (8.2)",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Akhmim codex; Syncellus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English order of angels and arts was read; the Greek witness on which the note rests remains unchecked."
+  },
+  "1En.10.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 10.1 reads 'and sent Uriel to the son of Lamech'. The note's claims, that the Ge'ez names the messenger differently and that Charles reads 'Uriel' with a Greek witness, cannot be checked here, since neither the Ge'ez nor the Greek is available; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "and sent Uriel to the son of Lamech (10.1)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim codex; Syncellus)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'Uriel' was confirmed; the Ge'ez and Greek readings remain unchecked."
+  },
+  "1En.19.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 19.2 reads 'And the women also of the angels who went astray shall become sirens.' The note's claim that 'sirens' follows a Greek reading while the Ge'ez reads differently ('peaceful ones') cannot be checked here, since neither text is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "shall become sirens (19.2)",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading 'sirens' was confirmed at 19.2; the Greek and Ge'ez readings remain unchecked."
+  },
+  "1En.20.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 20.1-8 introduces 'the names of the holy angels who watch' and then lists seven: Uriel (20.2), Raphael (20.3), Raguel (20.4), Michael (20.5), Saraqâêl (20.6), Gabriel (20.7) and Remiel (20.8); it gives no number. The note's claims, that the Ge'ez lists six names and that Remiel and the count of seven come from a Greek witness, cannot be checked here, since neither text is available; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Uriel … Raphael … Raguel … Michael … Saraqâêl … Gabriel … Remiel (20.2-8)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English list of seven names was confirmed; the Ge'ez and Greek witnesses remain unchecked."
+  },
+  "1En.22.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 22 carries Charles's sigla in the text: '**E**' at the end of 22.1 and 22.3, '**Gg**' at the end of 22.2, and further sigla at 22.6, 22.7 and 22.14; the file has no key 22.4. These marks show where Charles's translation follows the Ethiopic (E) or the Gizeh Greek (Gg), but the readings of the other witness at those places are not given, so the extent of the difference cannot be stated from the held text. The note's claim that the Greek and Ge'ez differ in 22:1-4 is therefore reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "… another great and high mountain and of hard rock. **E** (22.1); … dark to look at. **Gg** (22.2); … till the great judgement (comes) upon them. **E** (22.3)",
+     "checked": true
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The presence of the sigla in the held file was confirmed; the Greek and Ge'ez readings themselves are not available here and remain unchecked."
+  },
+  "1En.27.1a": {
+   "status": "verified with sources",
+   "divergence": "The held English of 1 Enoch 27.2-3 prints two parallel renderings of the same sentence, each introduced by Charles's siglum: in 27.2, after '**E**', 'Here shall they be gathered together, and here shall be their place of judgement'; in 27.3, after '**Gg**', 'Here shall they be gathered together, and here shall be the place of their habitation'. As the held text shows, the Ethiopic (E) reads 'place of judgement' where the Gizeh Greek (Gg) reads 'place of habitation'. The Ethiopic and Greek texts themselves are not available here; the difference is shown only through Charles's translation.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "**E** Here shall they be gathered together, and here shall be their place of judgement (27.2); **Gg** Here shall they be gathered together, and here shall be the place of their habitation (27.3)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim/Gizeh codex)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The doublet in the held file was read and its content stated; the note is confirmed as a description of the file, with the Ethiopic and Greek originals themselves unchecked."
+  },
+  "1En.37.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 37.1 opens the Book of Parables: 'The second vision which he saw, the vision of wisdom'. The note's claim, that the Book of Parables (chapters 37-71) is not attested among the Qumran Aramaic fragments or in the Greek and is known only in Ge'ez, concerns witnesses none of which is available here; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "The second vision which he saw, the vision of wisdom (37.1)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (Aramaic Enoch)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Greek (Akhmim codex and other Greek witnesses)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the claim about the attestation of the Parables rests on witnesses not available here and remains unchecked."
+  },
+  "1En.39.3a": {
+   "status": "verified with sources",
+   "divergence": "The held English file has no keys 39.6 and 39.7: its line 39.5 contains 39:5 followed by the lines of 39:6-7 with Charles's interior markers in the order [39:6a], [39:7a], [39:6b], [39:7b], so that the half-verses of 39:6 and 39:7 alternate ('And in that place mine eyes saw the Elect One of righteousness and of faith, [39:7a] And I saw his dwelling-place under the wings of the Lord of Spirits. [39:6b] And righteousness shall prevail in his days …'). The note names no other witness; the arrangement is Charles's editorial transposition, as the markers show.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "39.5 … [39:6a] … the Elect One … [39:7a] … his dwelling-place under the wings of the Lord of Spirits. [39:6b] … [39:7b] …",
+     "checked": true
+    }
+   ],
+   "sources": [],
+   "resolution": "The held file was read and the inclusion of 39:6-7 in line 39.5 with transposed markers confirmed."
+  },
+  "1En.51.1a": {
+   "status": "verified with sources",
+   "divergence": "The held English file has no key 51.5: line 51.1 ends with the half-verse '[51:5a] For in those days the Elect One shall arise', placed after 51:1 ('… And hell shall give back that which it owes'), so that 51:5a stands before 51.2 ('And he shall choose the righteous and holy from among them'). The note names no other witness; the placement is Charles's transposition, as the marker shows.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "… And hell shall give back that which it owes. [51:5a] For in those days the Elect One shall arise, (51.1)",
+     "checked": true
+    }
+   ],
+   "sources": [],
+   "resolution": "The held file was read and the transposed half-verse 51:5a within line 51.1 confirmed."
+  },
+  "1En.51.4a": {
+   "status": "verified with sources",
+   "divergence": "The held English line 51.4 ends with the remaining half-verses of 51:5, '[51:5b] And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon', after 51:4 ('… the faces of all the angels in heaven shall be lighted up with joy'); the file has no key 51.5. The note names no other witness; the placement is Charles's transposition, as the markers show.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "… lighted up with joy. [51:5b] And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon. (51.4)",
+     "checked": true
+    }
+   ],
+   "sources": [],
+   "resolution": "The held file was read and the transposed half-verses 51:5b-d within line 51.4 confirmed."
+  },
+  "1En.71.13a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 71.14 reads 'This is the Son of Man who is born unto righteousness', and 71.13 ends with the bracketed note '[Lost passage wherein the Son of Man was described as accompanying the Head of Days, and Enoch asked one of the angels concerning the Son of Man as to who he was.]', which is an editorial conjecture printed in the text; both are confirmed from the file. The note's claim that the Ge'ez manuscripts read 'You are the son of man who is born unto righteousness', addressed to Enoch, and that Charles emended this, cannot be checked here, since the Ge'ez is not available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "This is the Son of Man who is born unto righteousness (71.14); [Lost passage wherein the Son of Man was described …] (71.13)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) manuscripts",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English reading and the bracketed editorial note were confirmed; the Ge'ez reading 'You are the son of man', on which the note rests, remains unchecked."
+  },
+  "1En.72.1a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 72.1 opens the Astronomical Book: 'The book of the courses of the luminaries of the heaven … which Uriel, the holy angel, who was with me, who is their guide, showed me'. The note's claims, that Qumran Aramaic fragments (4Q208-211) attest a longer and differently ordered Astronomical Book with synchronistic lunar tables and that the Ge'ez is an abridgement, concern witnesses not available here; they are reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "The book of the courses of the luminaries of the heaven (72.1)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4Q208-211, Aramaic)",
+     "reading": "",
+     "checked": false
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the Aramaic and Ge'ez witnesses on which the note rests remain unchecked."
+  },
+  "1En.85.3a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of 1 Enoch 85.3 reads 'Before I took thy mother Edna, I saw in a vision on my bed, and behold a bull came forth from the earth, and that bull was white; and after it came forth a heifer, and along with this (latter) came forth two bulls, one of them black and the other red.' The note states only that Aramaic fragments of the Animal Apocalypse survive at Qumran (4Q204-207) and that these verses are unchecked; the fragments are not available here, so no comparison can be made. It is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "a bull came forth from the earth, and that bull was white … two bulls, one of them black and the other red (85.3)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4Q204-207, Aramaic)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "Only the held English could be read; the Qumran Aramaic fragments named in the note are not available here and remain unchecked."
+  },
+  "Jub.6.17a": {
+   "status": "verified with sources",
+   "divergence": "The held English of Jubilees 6.18 contains the bracketed date '[1309-1659 A.M.]' after 'twenty-six jubilees and five weeks of years'. Like the other bracketed anno mundi dates in the held text (for example '[2073 A.M.]' at 24.1), it is set off by square brackets and is an editorial calculation inserted into the translation, not part of the narrative. The note names no witness to the text; the Ethiopic original is not available here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "till the days of Noah -twenty-six jubilees and five weeks of years [1309-1659 A.M.] (6.18)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the bracketed date in 6.18 confirmed as an editorial insertion marked by square brackets."
+  },
+  "Jub.8.1a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 8.1 names a son of Arpachshad, Kainam, between Arpachshad and Shelah. The Masoretic Text of Genesis has no such generation: Genesis 11:12 reads וְאַרְפַּכְשַׁד חַי חָמֵשׁ וּשְׁלֹשִׁים שָׁנָה וַיּוֹלֶד אֶת־שָׁלַח ('Arpachshad lived thirty-five years and fathered Shelah'), and Genesis 10:24 likewise. Brenton's Septuagint includes him at Genesis 10:24 (Ἀρφαξὰδ ἐγέννησε τὸν Καϊνᾶν, καὶ Καϊνᾶν ἐγέννησε τὸν Σαλά) and at 11:12-13 (ἐγέννησε τὸν Καϊνᾶν … Καὶ ἔζησε Καϊνᾶν ἑκατὸν καὶ τριάκοντα ἔτη, καὶ ἐγέννησε τὸν Σαλά). Luke 3:36 in the SBLGNT reads τοῦ Καϊνὰμ τοῦ Ἀρφαξάδ ('son of Kainam, son of Arphaxad'), and the SBLGNT apparatus has no unit at this verse, so WH, Treg, NA28, RP and the NIV text agree. The note's 'LXX of Gen 11.13' is made exact as Genesis 10:24 and 11:12-13.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "he called his name Kainam (8.1)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאַרְפַּכְשַׁד חַי חָמֵשׁ וּשְׁלֹשִׁים שָׁנָה וַיּוֹלֶד אֶת־שָׁלַח (Genesis 11:12)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Ἀρφαξὰδ ἐγέννησε τὸν Καϊνᾶν, καὶ Καϊνᾶν ἐγέννησε τὸν Σαλά (Genesis 10:24); ἐγέννησε τὸν Καϊνᾶν (11:12)",
+     "checked": true
+    },
+    {
+     "witness": "SBLGNT text",
+     "reading": "τοῦ Καϊνὰμ τοῦ Ἀρφαξὰδ (Luke 3:36)",
+     "checked": true
+    },
+    {
+     "witness": "SBLGNT apparatus (WH, Treg, NA28, RP, NIV)",
+     "reading": "no apparatus unit at Luke 3:36",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    },
+    {
+     "label": "SBLGNT apparatus, Luke",
+     "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/Luke.txt"
+    }
+   ],
+   "resolution": "Genesis 10:24 and 11:12-13 in the Masoretic Text and Brenton's Septuagint and Luke 3:36 in the SBLGNT and its apparatus were checked; the note is confirmed, with the Septuagint references made exact."
+  },
+  "Jub.10.18a": {
+   "status": "unresolved, stated openly",
+   "divergence": "The held English of Jubilees 10.21 gives the tower's measurements as 'its breadth was 203 bricks, and the height (of a brick) was the third of one; its height amounted to 5433 cubits and 2 palms, and (the extent of one wall was) thirteen stades (and of the other thirty stades)', with several words in parentheses supplied by the translator. The note's claim that the Ethiopic manuscripts and editions differ on these dimensions cannot be checked here, since no Ethiopic text is available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "its breadth was 203 bricks … its height amounted to 5433 cubits and 2 palms … thirteen stades (10.21)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) manuscripts and editions",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English figures were read; the variation among Ethiopic manuscripts and editions remains unchecked."
+  },
+  "Jub.13.22a": {
+   "status": "verified with sources",
+   "divergence": "The held English of Jubilees 13.24 breaks off with a row of points after '(Abram) armed his household servants . . .', and 13.25 begins with points ('. . . . for Abram, and for his seed, a tenth of the first fruits to the Lord'), marking a gap in the text. The narrative that would stand there corresponds to Genesis 14:14-20 (Abram's pursuit, the rescue of Lot, the meeting with Melchizedek and the tithe), of which Jubilees here preserves only the beginning and the end; what the lost Jubilees text contained cannot be known from the held text. The Ethiopic itself is not available here; the lacuna is shown by the translator's marks.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "and (Abram) armed his household servants . . . (13.24); . . . . for Abram, and for his seed, a tenth (13.25)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "Genesis 14:14-20 (the corresponding narrative)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English was read and the lacuna between 13.24 and 13.25 confirmed from the translator's marks; its position was located against Genesis 14:14-20."
+  },
+  "Jub.13.25a": {
+   "status": "verified with sources",
+   "divergence": "The held English of Jubilees 13.25 begins with a row of points, '. . . . for Abram, and for his seed, a tenth of the first fruits to the Lord', continuing a sentence whose beginning is lost; the preceding verse 13.24 also ends in points. The gap therefore lies before 13.25, as the note states. The Ethiopic itself is not available here; the lacuna is shown by the translator's marks.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": ". . . . for Abram, and for his seed, a tenth of the first fruits to the Lord (13.25)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the lacuna before 13.25 confirmed from the translator's marks."
+  },
+  "Jub.21.1a": {
+   "status": "verified with sources",
+   "divergence": "In Jubilees 21.2 Abraham says 'I am one hundred and seventy-five years old'. Genesis 25:7 (Masoretic Text) gives his whole lifespan as מְאַת שָׁנָה וְשִׁבְעִים שָׁנָה וְחָמֵשׁ שָׁנִים ('a hundred and seventy-five years'); the figure agrees, though in Jubilees it is his age at the time of this speech, not explicitly the length of his life. The note's further statement that Hebrew fragments of Jubilees from Qumran (4Q219, 4Q220) cover parts of chapter 21 cannot be checked here, since the fragments are not available; it is reported, not checked here.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "I am one hundred and seventy-five years old (21.2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מְאַת שָׁנָה וְשִׁבְעִים שָׁנָה וְחָמֵשׁ שָׁנִים (Genesis 25:7)",
+     "checked": true
+    },
+    {
+     "witness": "Dead Sea Scrolls (4Q219, 4Q220, Hebrew Jubilees)",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English and Genesis 25:7 in the Masoretic Text were checked and the agreement on 175 years confirmed; the Qumran fragments remain unchecked."
+  },
+  "Jub.24.1a": {
+   "status": "verified with sources",
+   "divergence": "The held English of Jubilees 24.1 contains the bracketed date '[2073 A.M.]' after 'in the first year of the third week'. It is set off by square brackets, like the other anno mundi dates in the held text, and is an editorial calculation inserted into the translation, not part of the narrative. The note names no witness to the text.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "in the first year of the third week [2073 A.M.] of this jubilee (24.1)",
+     "checked": true
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the bracketed date in 24.1 confirmed as an editorial insertion."
+  },
+  "Jub.32.8a": {
+   "status": "verified with sources",
+   "divergence": "The held English of Jubilees 32.8 reads 'but the unclean animals he gave (not) to Levi his son'; the word 'not' is in parentheses, marking it as supplied by the translator, so that the unparenthesised text says the opposite ('the unclean animals he gave to Levi his son'). The note's description of '(not)' as an editorial insertion is thus confirmed from the held text; the Ethiopic is not available here to show what it reads.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "but the unclean animals he gave (not) to Levi his son (32.8)",
+     "checked": true
+    },
+    {
+     "witness": "Ge'ez (Ethiopic) text",
+     "reading": "",
+     "checked": false
+    }
+   ],
+   "sources": [],
+   "resolution": "The held English was read and the parenthesised '(not)' confirmed as a translator's supplement."
+  },
+  "Jub.35.27a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 35.27 narrates Rebecca's death and her burial by Esau and Jacob 'in the double cave near Sarah'. Genesis records her burial place only in Jacob's words at Genesis 49:31 (Masoretic Text: שָׁמָּה קָבְרוּ אֶת־יִצְחָק וְאֵת רִבְקָה אִשְׁתּוֹ, 'there they buried Isaac and Rebekah his wife'), without an account of her death. 'Double cave' agrees with the Septuagint's rendering of the cave of Machpelah, τὸ σπήλαιον τὸ διπλοῦν (Genesis 23:9; ἐν τῷ σπηλαίῳ τῷ διπλῷ, 49:30), where the Masoretic Text has מְעָרַת הַמַּכְפֵּלָה ('the cave of Machpelah').",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "buried her in the double cave near Sarah (35.27)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שָׁמָּה קָבְרוּ אֶת־יִצְחָק וְאֵת רִבְקָה אִשְׁתּוֹ (Genesis 49:31); מְעָרַת הַמַּכְפֵּלָה (23:9)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸ σπήλαιον τὸ διπλοῦν (Genesis 23:9); ἐν τῷ σπηλαίῳ τῷ διπλῷ (49:30)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 23:9 and 49:30-31 in the Masoretic Text and Brenton's Septuagint were checked; the note is confirmed."
+  },
+  "Jub.38.1a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 38.1-3 narrates that Jacob shot and killed Esau with an arrow ('Then Jacob bent his bow and sent forth the arrow and struck Esau, his brother … and slew him'). Genesis contains no such account: the last joint act of the brothers in Genesis is the burial of Isaac (Genesis 35:29, וַיִּקְבְּרוּ אֹתוֹ עֵשָׂו וְיַעֲקֹב בָּנָיו, 'Esau and Jacob his sons buried him'), and Genesis 36 lists Esau's descendants without recording his death. This is a difference of narrative content, not a variant within the text of either book.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Jacob bent his bow and sent forth the arrow and struck Esau, his brother … and slew him (38.2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּקְבְּרוּ אֹתוֹ עֵשָׂו וְיַעֲקֹב בָּנָיו (Genesis 35:29); no account of Esau's death",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English and Genesis 35:29 and 36 in the Masoretic Text were checked; the absence of any account of Esau's death in Genesis is confirmed."
+  },
+  "Jub.38.15a": {
+   "status": "verified with sources",
+   "divergence": "The list of Edomite kings in Jubilees 38.15-24 differs in name forms from Genesis 36:31-39 (Masoretic Text) and in several places agrees with the Septuagint against it: Balaq son of Beor (MT בֶּלַע, Bela; Septuagint Βαλάκ), city Danaba (MT דִּנְהָבָה; Septuagint Δενναβά), 'Asam (MT חֻשָׁם, Husham; Septuagint Ἀσώμ), 'Adath son of Barad (MT הֲדַד בֶּן־בְּדַד, Hadad son of Bedad; Septuagint Ἀδὰδ υἱὸς Βαράδ), Salman (MT שַׂמְלָה, Samlah; Septuagint Σαμαδά), Ba'elunan son of Achbor (MT בַּעַל חָנָן, Baal-hanan; Septuagint Βαλλενών), and for the last king 'Adath (MT הֲדַר, Hadar; Septuagint Ἀράδ), whose wife is Maitabith daughter of Matarat daughter of Metabedza'ab (MT מְהֵיטַבְאֵל בַּת־מַטְרֵד בַּת מֵי זָהָב). Jubilees gives no city for the last king (MT פָּעוּ, Pau). The words '[until this day]' in 38.15 are in square brackets in the held text.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Balaq, the son of Beor … Danaba … 'Asam … 'Adath, the son of Barad … Salman … Ba'elunan … 'Adath … Maitabith, the daughter of Matarat, the daughter of Metabedza'ab (38.16-23)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "בֶּלַע בֶּן־בְּעוֹר … דִּנְהָבָה … חֻשָׁם … הֲדַד בֶּן־בְּדַד … שַׂמְלָה … בַּעַל חָנָן … הֲדַר … פָּעוּ … מְהֵיטַבְאֵל בַּת־מַטְרֵד בַּת מֵי זָהָב (Genesis 36:32-39)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Βαλὰκ υἱὸς Βεώρ … Δενναβά … Ἀσώμ … Ἀδὰδ υἱὸς Βαράδ … Σαμαδά … Βαλλενών … Ἀρὰδ υἱὸς Βαράδ … Μετεβεὴλ (Genesis 36:32-39)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "The held English list was compared with Genesis 36:31-39 in the Masoretic Text and Brenton's Septuagint; the note is confirmed and extended to show that several Jubilees forms (Balaq, Danaba, son of Barad) agree with the Septuagint."
+  },
+  "Jub.40.10a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 40.10 says Pharaoh 'gave Joseph to wife the daughter of Potiphar, the daughter of the priest of Heliopolis, the chief cook', identifying Joseph's father-in-law with his former master. In the Masoretic Text the two are distinct in name: Genesis 39:1 פּוֹטִיפַר סְרִיס פַּרְעֹה שַׂר הַטַּבָּחִים ('Potiphar, Pharaoh's officer, captain of the guard') and Genesis 41:45 אָסְנַת בַּת־פּוֹטִי פֶרַע כֹּהֵן אֹן ('Asenath daughter of Poti-phera, priest of On'). In Brenton's Septuagint the two names have the same form, Πετεφρής ὁ ἀρχιμάγειρος ('Petephres the chief cook', 39:1) and Πετεφρῆ ἱερέως Ἡλιουπόλεως ('Petephres, priest of Heliopolis', 41:45), and the titles 'chief cook' and 'Heliopolis' in Jubilees agree with the Septuagint. Joseph's new name is 'Sephantiphans' in Jubilees, צָפְנַת פַּעְנֵחַ in the Masoretic Text and Ψονθομφανήχ in the Septuagint.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "called Joseph's name Sephantiphans, and gave Joseph to wife the daughter of Potiphar, the daughter of the priest of Heliopolis, the chief cook (40.10)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "פּוֹטִיפַר … שַׂר הַטַּבָּחִים (Genesis 39:1); צָפְנַת פַּעְנֵחַ … בַּת־פּוֹטִי פֶרַע כֹּהֵן אֹן (41:45)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "Πετεφρὴς … ὁ ἀρχιμάγειρος (Genesis 39:1); Ψονθομφανήχ … Ἀσενὲθ θυγατέρα Πετεφρῆ ἱερέως Ἡλιουπόλεως (41:45)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 39:1 and 41:45 in the Masoretic Text and Brenton's Septuagint were checked; the note is confirmed and extended to show that the Septuagint uses one name form for both men and the titles that Jubilees combines."
+  },
+  "Jub.41.1a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 41.1-2 says that Tamar was 'from the daughters of Aram' and that Er 'hated, and did not lie with her, because his mother was of the daughters of Canaan, and he wished to take him a wife of the kinsfolk of his mother'. Genesis 38:6-7 (Masoretic Text) says only וַיִּקַּח יְהוּדָה אִשָּׁה לְעֵר בְּכוֹרוֹ וּשְׁמָהּ תָּמָר ('Judah took a wife for Er his firstborn, and her name was Tamar') and that Er was רַע בְּעֵינֵי יְהוָה ('evil in the sight of the LORD'), giving neither Tamar's origin nor a motive for Er's conduct.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "a wife from the daughters of Aram, named Tamar … because his mother was of the daughters of Canaan (41.1-2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּקַּח יְהוּדָה אִשָּׁה לְעֵר בְּכוֹרוֹ וּשְׁמָהּ תָּמָר וַיְהִי עֵר בְּכוֹר יְהוּדָה רַע בְּעֵינֵי יְהוָה (Genesis 38:6-7)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English and Genesis 38:6-7 in the Masoretic Text were checked; the note is confirmed."
+  },
+  "Jub.41.6a": {
+   "status": "verified with sources",
+   "divergence": "In Genesis 38:11 (Masoretic Text) Judah withholds Shelah for fear: כִּי אָמַר פֶּן־יָמוּת גַּם־הוּא כְּאֶחָיו ('for he thought, lest he too die like his brothers'), and Genesis 38:14 adds that Tamar saw כִּי־גָדַל שֵׁלָה וְהִוא לֹא־נִתְּנָה לוֹ לְאִשָּׁה ('that Shelah had grown up and she had not been given to him as wife'). Jubilees 41.7 instead says 'Bedsu'el, the wife of Judah, did not permit her son Shelah to marry', and records her death in the same verse, where Genesis 38:12 speaks of the death of בַּת־שׁוּעַ אֵשֶׁת־יְהוּדָה ('the daughter of Shua, Judah's wife').",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Bedsu'el, the wife of Judah, did not permit her son Shelah to marry (41.7)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "כִּי אָמַר פֶּן־יָמוּת גַּם־הוּא כְּאֶחָיו (Genesis 38:11); כִּי־גָדַל שֵׁלָה וְהִוא לֹא־נִתְּנָה לוֹ לְאִשָּׁה (38:14)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "The held English and Genesis 38:11-14 in the Masoretic Text were checked; the note is confirmed."
+  },
+  "Jub.41.8a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 38:18 (Masoretic Text) names the pledge חֹתָמְךָ וּפְתִילֶךָ וּמַטְּךָ ('your seal, your cord and your staff'). Jubilees 41.11 has Judah offer 'my ring that is on my finger, and my necklace, and my staff'. Brenton's Septuagint of Genesis 38:18 reads τὸν δακτύλιόν σου, καὶ τὸν ὁρμίσκον, καὶ τὴν ῥάβδον ('your ring, and the necklace, and the staff'), so that Jubilees agrees with the Septuagint in 'ring' and 'necklace'. The note's location is made exact: the pledge is in 41.11, within the passage 41.8-16.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "my ring that is on my finger, and my necklace, and my staff (41.11)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "חֹתָמְךָ וּפְתִילֶךָ וּמַטְּךָ (Genesis 38:18)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "τὸν δακτύλιόν σου, καὶ τὸν ὁρμίσκον, καὶ τὴν ῥάβδον (Genesis 38:18)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 38:18 in the Masoretic Text and Brenton's Septuagint were compared with the held English; the note is confirmed and the agreement of Jubilees with the Septuagint wording added."
+  },
+  "Jub.41.25a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 41.25-26 prescribes burning for a man who lies with his mother-in-law or his daughter-in-law ('with fire let them burn the man who has lain with her, and likewise the woman'). Leviticus 20:12 (Masoretic Text) prescribes death without naming burning for the daughter-in-law case: וְאִישׁ אֲשֶׁר יִשְׁכַּב אֶת־כַּלָּתוֹ מוֹת יוּמְתוּ שְׁנֵיהֶם ('a man who lies with his daughter-in-law, both shall surely be put to death'); burning is prescribed in Leviticus 20:14 for a man who takes a woman and her mother (בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן, 'they shall burn him and them with fire'). Within the Tamar story, Genesis 38:24 has Judah order הוֹצִיאוּהָ וְתִשָּׂרֵף ('bring her out and let her be burned').",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "every one who lies with his mother-in-law, let them burn him with fire (41.25); every one who lies with his daughter-in-law or with his mother-in-law … with fire let them burn the man (41.26)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "מוֹת יוּמְתוּ שְׁנֵיהֶם (Leviticus 20:12); בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן (20:14); וְתִשָּׂרֵף (Genesis 38:24)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Leviticus 20:12 and 20:14 and Genesis 38:24 in the Masoretic Text were checked against the held English; the note is confirmed, with the burning in Genesis 38:24 added."
+  },
+  "Jub.42.20a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 43:34 (Masoretic Text) says Benjamin's portion was larger חָמֵשׁ יָדוֹת ('five times'), and Brenton's Septuagint has πενταπλασίως ('fivefold'). Jubilees 42.23 says 'the portion of Benjamin was seven times larger than that of any of theirs'.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the portion of Benjamin was seven times larger than that of any of theirs (42.23)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַתֵּרֶב מַשְׂאַת בִּנְיָמִן מִמַּשְׂאֹת כֻּלָּם חָמֵשׁ יָדוֹת (Genesis 43:34)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ἐμεγαλύνθη δὲ ἡ μερὶς Βενιαμεὶν … πενταπλασίως (Genesis 43:34)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 43:34 in the Masoretic Text and Brenton's Septuagint were checked against the held English; the difference of seven against five is confirmed, with the verse location made exact (42.23)."
+  },
+  "Jub.42.25a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 42.25 introduces the planting of the cup with a motive: 'Joseph devised a plan whereby he might learn their thoughts as to whether thoughts of peace prevailed amongst them'. Genesis 44:1-2 (Masoretic Text) gives the instruction to the steward (וְאֶת־גְּבִיעִי גְּבִיעַ הַכֶּסֶף תָּשִׂים בְּפִי אַמְתַּחַת הַקָּטֹן, 'and put my cup, the silver cup, in the mouth of the youngest one's sack') without stating any motive.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Joseph devised a plan whereby he might learn their thoughts as to whether thoughts of peace prevailed amongst them (42.25)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיְצַו אֶת־אֲשֶׁר עַל־בֵּיתוֹ … וְאֶת־גְּבִיעִי גְּבִיעַ הַכֶּסֶף תָּשִׂים (Genesis 44:1-2)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Genesis 44:1-2 in the Masoretic Text and the held English were checked; the note is confirmed."
+  },
+  "Jub.44.5a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 46:4 (Masoretic Text) reads אָנֹכִי אֵרֵד עִמְּךָ מִצְרַיְמָה וְאָנֹכִי אַעַלְךָ גַם־עָלֹה וְיוֹסֵף יָשִׁית יָדוֹ עַל־עֵינֶיךָ ('I will go down with you to Egypt, and I will also surely bring you up, and Joseph shall put his hand on your eyes'). Jubilees 44.5 has 'I will go down with thee, and I will bring thee up (again), and in this land shalt thou be buried, and Joseph shall put his hands upon thy eyes', adding the promise of burial in the land. Brenton's Septuagint of 46:4 has no such addition (καὶ ἐγὼ ἀναβιβάσω σε εἰς τέλος, 'and I will bring you up at the end'). The note's phrasing that Genesis 46:4 'has I will surely bring you up' is accurate; the addition is the clause on burial.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "I will bring thee up (again), and in this land shalt thou be buried, and Joseph shall put his hands upon thy eyes (44.5)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְאָנֹכִי אַעַלְךָ גַם־עָלֹה וְיוֹסֵף יָשִׁית יָדוֹ עַל־עֵינֶיךָ (Genesis 46:4)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "καὶ ἐγὼ ἀναβιβάσω σε εἰς τέλος· καὶ Ἰωσὴφ ἐπιβαλεῖ τὰς χεῖρας ἐπὶ τοὺς ὀφθαλμούς σου (Genesis 46:4)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 46:4 in the Masoretic Text and Brenton's Septuagint were checked against the held English; the added clause on burial is confirmed."
+  },
+  "Jub.44.11a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 46:15 (Masoretic Text) totals Leah's line as כָּל־נֶפֶשׁ בָּנָיו וּבְנוֹתָיו שְׁלֹשִׁים וְשָׁלֹשׁ ('all the persons, his sons and daughters, thirty-three'); Genesis 46:12 states that Er and Onan died in Canaan and adds the sons of Perez, חֶצְרוֹן וְחָמוּל ('Hezron and Hamul'). Jubilees 44.18 gives 'twenty-nine, and Jacob their father being with them, they were thirty'. Its per-family figures (Reuben five, Simeon seven, Levi four, Judah four, Issachar five, Zebulon four, each counting the son himself) add up to 29; Judah's sons are given as Shela, Perez and Zerah only (44.15), without Hezron and Hamul; and Dinah is named (44.18) but not counted. The difference of three between the names in Genesis 46:8-15 (excluding Er and Onan) and the 29 of Jubilees is thus accounted for by Hezron, Hamul and Dinah.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Judah and his sons … Shela, and Perez, and Zerah-four (44.15); were twenty-nine, and Jacob their father being with them, they were thirty (44.18)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּהְיוּ בְנֵי־פֶרֶץ חֶצְרוֹן וְחָמוּל (Genesis 46:12); … שְׁלֹשִׁים וְשָׁלֹשׁ (46:15)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Genesis 46:8-15 in the Masoretic Text and the held English were checked; the totals are confirmed and the note is refined to show that Dinah, as well as Hezron and Hamul, is not counted in Jubilees' 29."
+  },
+  "Jub.44.19a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 46:18 (Masoretic Text) gives Zilpah's descendants as שֵׁשׁ עֶשְׂרֵה נָפֶשׁ ('sixteen persons'), including the sons of Beriah, חֶבֶר וּמַלְכִּיאֵל ('Heber and Malchiel', 46:17). Jubilees 44.20-22 lists Gad's sons ('-eight' with Gad) and Asher's ('-six' with Asher) without Heber and Malchiel, and gives the total as 'fourteen'; the names '<and Eri>' (44.20) and '<and Ishvi>' (44.21) are in angle brackets in the held text, marking them as editorial restorations, and both are present in Genesis 46:16-17 (עֵרִי, וְיִשְׁוִי). The difference of two is thus accounted for by Heber and Malchiel.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "Ziphion, and Haggi, and Shuni, and Ezbon, <and Eri>, and Areli, and Arodi-eight (44.20); Imnah, and Ishvah, <and Ishvi>, and Beriah, and Serah … -six (44.21); All the souls were fourteen (44.22)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבְנֵי בְרִיעָה חֶבֶר וּמַלְכִּיאֵל (Genesis 46:17); שֵׁשׁ עֶשְׂרֵה נָפֶשׁ (46:18)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Genesis 46:16-18 in the Masoretic Text and the held English were checked; the note is confirmed, and the difference is traced to the absence of Heber and Malchiel."
+  },
+  "Jub.44.27a": {
+   "status": "verified with sources",
+   "divergence": "Genesis 46:23 (Masoretic Text) reads וּבְנֵי־דָן חֻשִׁים ('the sons of Dan: Hushim'), naming one son. Jubilees 44.28 names five, 'Hushim, and Samon, and Asudi, and 'Ijaka, and Salomon', with the total 'six' (counting Dan), and 44.29 says 'they died the year in which they entered into Egypt, and there was left to Dan Hushim alone'. Jubilees 44.30-31 similarly adds that 'Iv, a son of Naphtali, died in Egypt.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "the sons of Dan were Hushim, and Samon, and Asudi. and 'Ijaka, and Salomon-six (44.28); there was left to Dan Hushim alone (44.29)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וּבְנֵי־דָן חֻשִׁים (Genesis 46:23)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Genesis 46:23 in the Masoretic Text and the held English were checked; the note is confirmed."
+  },
+  "Jub.44.33a": {
+   "status": "verified with sources",
+   "divergence": "Jubilees 44.33 gives 'all the souls of Jacob which went into Egypt were seventy souls', agreeing with the Masoretic Text of Genesis 46:27 (כָּל־הַנֶּפֶשׁ לְבֵית־יַעֲקֹב הַבָּאָה מִצְרַיְמָה שִׁבְעִים, 'seventy') and Exodus 1:5 (שִׁבְעִים נָפֶשׁ). Brenton's Septuagint reads ψυχαὶ ἑβδομηκονταπέντε ('seventy-five souls') at Genesis 46:27, where it also gives Joseph's sons in Egypt as ψυχαὶ ἐννέα ('nine'), and πέντε καὶ ἑβδομήκοντα ('seventy-five') at Exodus 1:5.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "were seventy souls (44.33)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "שִׁבְעִים (Genesis 46:27); שִׁבְעִים נָפֶשׁ (Exodus 1:5)",
+     "checked": true
+    },
+    {
+     "witness": "Septuagint (Brenton's Greek text)",
+     "reading": "ψυχαὶ ἑβδομηκονταπέντε (Genesis 46:27); πέντε καὶ ἑβδομήκοντα (Exodus 1:5)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    },
+    {
+     "label": "Brenton's Septuagint, Greek text (eBible grc-grcbrent)",
+     "url": "https://raw.githubusercontent.com/BibleNLP/ebible/main/corpus/grc-grcbrent.txt"
+    }
+   ],
+   "resolution": "Genesis 46:27 and Exodus 1:5 in the Masoretic Text and Brenton's Septuagint were checked; the note is confirmed and the agreement of Jubilees with the Masoretic seventy made explicit."
+  },
+  "Jub.48.2a": {
+   "status": "verified with sources",
+   "divergence": "Exodus 4:24 (Masoretic Text) reads וַיְהִי בַדֶּרֶךְ בַּמָּלוֹן וַיִּפְגְּשֵׁהוּ יְהוָה וַיְבַקֵּשׁ הֲמִיתוֹ ('on the way, at the lodging place, the LORD met him and sought to kill him'). Jubilees 48.2-3 ascribes the attack to 'prince Mastêmâ … <on the way when thou didst meet him at the lodging-place>. Did he not with all his power seek to slay thee', the clause on the lodging-place being in angle brackets in the held text, and in 48.4 the speaker says 'I delivered thee out of his hand'.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "what prince Mastêmâ desired to do with thee … <on the way when thou didst meet him at the lodging-place>. Did he not with all his power seek to slay thee (48.2-3)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיִּפְגְּשֵׁהוּ יְהוָה וַיְבַקֵּשׁ הֲמִיתוֹ (Exodus 4:24)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Exodus 4:24 in the Masoretic Text and the held English were checked; the note is confirmed."
+  },
+  "Jub.48.15a": {
+   "status": "verified with sources",
+   "divergence": "Exodus ascribes the hardening of the Egyptians to YHWH, for example Exodus 14:4 וְחִזַּקְתִּי אֶת־לֵב־פַּרְעֹה ('I will harden Pharaoh's heart') and 14:8 וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה ('the LORD hardened Pharaoh's heart'). Jubilees 48.15-17 says that prince Mastêmâ was bound from the fourteenth to the eighteenth day, that 'on the nineteenth we let them loose that they might help the Egyptians', and then 'he hardened their hearts and made them stubborn, and the device was devised by the Lord our God'. In the held English the subject of 'he hardened' is not named; the context allows Mastêmâ, and the following clause ascribes the plan to the Lord. Jubilees thus introduces Mastêmâ's powers into the hardening, while still referring the design to God.",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "on the nineteenth we let them loose … And he hardened their hearts and made them stubborn, and the device was devised by the Lord our God (48.16-17)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וְחִזַּקְתִּי אֶת־לֵב־פַּרְעֹה (Exodus 14:4); וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה (14:8)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Exodus 14:4 and 14:8 in the Masoretic Text and the held English were checked; the note is confirmed and refined to state that the subject of 'he hardened' in Jubilees 48.17 is not named and that the design is still ascribed to God."
+  },
+  "Jub.49.2a": {
+   "status": "verified with sources",
+   "divergence": "Exodus 12:29 (Masoretic Text) says וַיהוָה הִכָּה כָל־בְּכוֹר ('the LORD struck every firstborn'), and 12:23 speaks of הַמַּשְׁחִית ('the destroyer'), whom the LORD will not allow to enter. Jubilees 49.2 says 'all the powers of Mastêmâ had been let loose to slay all the first-born', and 49.4 has 'the powers of the Lord' pass by the Israelites. For the lowest rank of victim Jubilees has 'the captive maid-servant in the mill', which combines Exodus 12:29 עַד בְּכוֹר הַשְּׁבִי אֲשֶׁר בְּבֵית הַבּוֹר ('the firstborn of the captive in the dungeon') with Exodus 11:5 עַד בְּכוֹר הַשִּׁפְחָה אֲשֶׁר אַחַר הָרֵחָיִם ('the firstborn of the maidservant behind the millstones').",
+   "witnesses": [
+    {
+     "witness": "English text held in data/text (the file's translation)",
+     "reading": "all the powers of Mastêmâ had been let loose to slay all the first-born … to the first-born of the captive maid-servant in the mill (49.2)",
+     "checked": true
+    },
+    {
+     "witness": "Masoretic Text (Westminster Leningrad Codex)",
+     "reading": "וַיהוָה הִכָּה כָל־בְּכוֹר … עַד בְּכוֹר הַשְּׁבִי אֲשֶׁר בְּבֵית הַבּוֹר (Exodus 12:29); הַמַּשְׁחִית (12:23); בְּכוֹר הַשִּׁפְחָה אֲשֶׁר אַחַר הָרֵחָיִם (11:5)",
+     "checked": true
+    }
+   ],
+   "sources": [
+    {
+     "label": "Open Scriptures Hebrew Bible (WLC)",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/README.md"
+    }
+   ],
+   "resolution": "Exodus 11:5 and 12:23-29 in the Masoretic Text and the held English were checked; the note is confirmed."
+  }
+ }
+}

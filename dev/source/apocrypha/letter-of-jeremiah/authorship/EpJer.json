@@ -1,0 +1,636 @@
+{
+ "book": "EpJer",
+ "name": "Letter of Jeremiah",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "EpJer 1 (NRSV Bar 6:1; project EpJer 1.0)",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+6%3A1&version=NRSVUE",
+   "states": "'A copy of an epistle, which Jeremiah sent unto them which were to be led captives into Babylon by the king of the Babylonians, to certify them, as it was commanded him of God.' (project English text; the link uses the NRSV numbering as Baruch 6)",
+   "bearing": "Heading: claims authorship by Jeremiah, addressees (those about to be deported to Babylon) and divine commission; the heading is in the third person and calls the text a 'copy'."
+  },
+  {
+   "ref": "EpJer 2-3 (NRSV Bar 6:2-3; project EpJer 1.1-1.2)",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+6%3A3&version=NRSVUE",
+   "states": "'Ye shall be led away captives into Babylon by Nebuchadnezzar ... ye shall remain there many years, and for a long season, namely, seven generations: and after that I will bring you away peaceably from thence.'",
+   "bearing": "Names the setting (Nebuchadnezzar's deportation) and a duration of exile."
+  },
+  {
+   "ref": "EpJer 4-73 (NRSV Bar 6:4-73; project EpJer 1.3-1.72)",
+   "link": "https://www.biblegateway.com/passage/?search=Baruch+6%3A4&version=NRSVUE",
+   "states": "Repeated polemic against the gold, silver and wooden gods of Babylon, with the refrain that they are not gods and are not to be feared.",
+   "bearing": "Content and purpose of the letter."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "2 Macc 2:1-3",
+   "link": "https://www.biblegateway.com/passage/?search=2+Maccabees+2%3A1&version=NRSVUE",
+   "states": "'The records' show that the prophet Jeremiah instructed those being deported 'not to forget the commandments of the Lord, or to be led astray in their thoughts on seeing the gold and silver statues and their adornment'.",
+   "bearing": "Deuterocanonical testimony that Jeremiah warned the deportees against idols; it does not name a letter or quote EpJer. That it refers to this letter is inference (shared theme)."
+  },
+  {
+   "ref": "Jer 29:1-23",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+29%3A1&version=NASB",
+   "states": "Jeremiah sent a letter from Jerusalem to the exiles in Babylon.",
+   "bearing": "Canonical precedent for a letter of Jeremiah to exiles; its content (settle, seventy years) differs from EpJer."
+  },
+  {
+   "ref": "Jer 29:10; 25:11-12",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+29%3A10&version=NASB",
+   "states": "Seventy years for Babylon.",
+   "bearing": "Differs from EpJer 3 ('seven generations'). Recorded as a conflict."
+  },
+  {
+   "ref": "Jer 10:1-16",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+10%3A1&version=NASB",
+   "states": "Polemic against idols made by craftsmen and adorned with silver and gold; v. 11 is in Aramaic, addressed to the nations.",
+   "bearing": "Canonical idol polemic attributed to Jeremiah; EpJer develops the same theme (inference from content)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Qumran Cave 7, 7Q2 (pap7QEpJer gr)",
+   "tier": 2,
+   "date": "Hasmonean period (as given in the table; c. 100 BC in scholarship, unverified)",
+   "states": "A Greek papyrus fragment identified as the Letter of Jeremiah, verses 43-44, dated to the Hasmonean period.",
+   "direct_or_inference": "Direct (gives a latest possible date for the Greek text)",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether the Letter of Jeremiah falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Bearing: 'Jeremiah, with Lamentations and the epistle in one' (the NPNF footnote identifies the epistle as the apocryphal Epistle of Jeremiah).",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Bearing: Jeremiah is named; no epistle is named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, Scorpiace 8",
+   "tier": 4,
+   "date": "c. AD 203-213",
+   "states": "Reported by the auditor to quote the letter's charge to the captives under Jeremiah's name. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established",
+   "link": "https://www.newadvent.org/fathers/0318.htm",
+   "verified": "fetched; ANF translation of Tertullian, Scorpiace",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Pseudonymous; composed probably in Hebrew or Aramaic between the late 4th and 2nd centuries BC, developing Jer 10 and 29; the Greek existed by c. 100 BC (7Q2).",
+   "holders": "C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha",
+   "basis": "Idol polemic based on Jer 10; 'seven generations' (v. 3) read as extending the exile; Semitisms; the Qumran Greek fragment.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "Edition and description of the Cave 7 Greek fragments.",
+   "holders": "M. Baillet in DJD 3 (1962) (named in reference lists; not verified)",
+   "basis": "Papyrological identification of 7Q2.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+   "verified": "fetched; reference article (Wikipedia) citing Baillet, DJD 3; DJD 3 itself not consulted"
+  }
+ ],
+ "conflicts": [
+  "EpJer 3 announces an exile of 'seven generations'; Jer 25:11-12 and 29:10 say seventy years. Recorded, not harmonized.",
+  "The heading claims Jeremiah as sender; scholarship regards the letter as pseudonymous and later. Recorded.",
+  "2 Macc 2:1-3 attests a tradition that Jeremiah warned the deportees about gold and silver idols; whether this refers to EpJer is not stated by 2 Maccabees.",
+  "Placement: a separate book after Lamentations in the Greek manuscripts (prior knowledge), chapter 6 of Baruch in the Vulgate tradition (prior knowledge), one book with Jeremiah in Athanasius (sec. 4)."
+ ],
+ "author": {
+  "summary": "Heading: Jeremiah, sending a 'copy' of his letter (v. 1). Scholarship: anonymous, pseudonymous.",
+  "detail": "The heading, in the third person, presents the text as a copy of Jeremiah's letter to those about to be deported. 2 Macc 2:1-3 attests a tradition of Jeremiah's warning against idols to the deportees but does not name a letter. No canonical book attributes this letter to Jeremiah. Athanasius counts 'the epistle' with Jeremiah. Scholarship regards it as pseudonymous (prior knowledge, unverified)."
+ },
+ "composition_date": {
+  "summary": "Text: before the deportation to Babylon (c. 597/587 BC). Scholarship: late 4th-2nd c. BC. Latest: 7Q2 (Hasmonean).",
+  "detail": "The heading sets the letter before a deportation by Nebuchadnezzar (vv. 1-2), i.e. 597 or 587 BC on the canonical account. Scholarship proposes composition between the late fourth and second centuries BC (prior knowledge, unverified). The Qumran Greek fragment 7Q2, dated to the Hasmonean period, sets a latest date for the Greek."
+ },
+ "original_audience": {
+  "summary": "Direct: those about to be taken captive to Babylon by Nebuchadnezzar (v. 1).",
+  "detail": "The heading names the addressees as those to be led captive to Babylon; vv. 2-7 address them directly ('when ye be come unto Babylon'). Scholarship, dating the letter later, infers Jews living among idol cults in the Diaspora (inference).",
+  "basis": "direct (EpJer 1-3); later actual readers by inference"
+ },
+ "purpose_then": {
+  "summary": "Self-stated: to warn the exiles not to fear or worship the idols of Babylon (vv. 4-6, 16, 23, 29, 65, 69; project EpJer 1.3-1.5, 1.15, 1.22, 1.28, 1.64, 1.68).",
+  "detail": "The letter repeatedly states that the idols are not gods and must not be feared (e.g. vv. 16, 23, 29, 65, 69), and instructs the exiles to worship the Lord in their hearts (v. 6). Its heading frames it as a divine commission to Jeremiah. Verse numbers follow the NRSV (Bar 6); the project keys are one less (v. 16 = 1.15, v. 23 = 1.22, v. 29 = 1.28, v. 65 = 1.64, v. 69 = 1.68; v. 6 = 1.5)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; 2 Macc 2:1-3 attests the tradition without naming the letter.",
+  "detail": "No canonical book cites the letter. 2 Macc 2:1-3 records Jeremiah's warning against idols to the deportees, a theme matching the letter; the connection is inference. Reception joins it to Jeremiah (Athanasius) or prints it as Baruch 6 (Latin tradition, prior knowledge)."
+ },
+ "certainty": [
+  {
+   "claim": "The heading attributes the letter to Jeremiah, sent to deportees.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Jeremiah wrote it.",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Contested",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "A Greek text existed in the Hasmonean period (7Q2).",
+   "tiers": "material evidence",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Original language Hebrew or Aramaic.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify the palaeographic date of 7Q2 (c. 100 BC reported) and the DJD 3 edition.",
+  "Verify the Bible Gateway NRSVUE book name and numbering (links use Baruch 6).",
+  "Verify the scholarly date range attributed to Moore and deSilva.",
+  "Original language of the letter: not established.",
+  "Verify Tertullian, Scorpiace 8 (reported by the auditor as quoting the letter under Jeremiah's name) and find a link."
+ ],
+ "timeline": {
+  "then": {
+   "from": -597,
+   "to": -582,
+   "basis": "The text's setting: before a deportation to Babylon by Nebuchadnezzar (vv. 1-2). The canon records deportations in 597, 587/586 and 582 BC (Jer 52:28-30); the heading does not say which.",
+   "positions": [
+    {
+     "label": "deportations to Babylon (EpJer 1-2; Jer 52:28-30)",
+     "from": -597,
+     "to": -582,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": -37,
+   "basis": "Envelope of the text's frame, scholarly dating and the earliest attestation (7Q2); because the attestation position has no lower bound, the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "text: Jeremiah before the deportation (EpJer 1)",
+     "from": -597,
+     "to": -582,
+     "tiers": "scripture"
+    },
+    {
+     "label": "scholarship: late 4th-2nd c. BC (Moore; deSilva; prior knowledge, unverified)",
+     "from": -325,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest attestation, 7Q2 (Greek papyrus of vv. 43-44), Hasmonean period (ends 37 BC); no lower bound",
+     "from": null,
+     "to": -37,
+     "tiers": "material evidence"
+    }
+   ]
+  },
+  "read": {
+   "from": -597,
+   "to": -100,
+   "basis": "The text names its first audience; scholarship infers later actual readers.",
+   "positions": [
+    {
+     "label": "deportees to Babylon (EpJer 1-3)",
+     "from": -597,
+     "to": -582,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Diaspora Jews of the Hellenistic period (analyst's reckoning from the scholarly composition date of Moore and deSilva)",
+     "from": -325,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Heading: Jeremiah (v. 1, 'a copy of a letter'); scholarship: pseudonymous",
+  "certainty": "Attribution contested; Greek text attested by 7Q2 (Hasmonean)",
+  "basis": "EpJer 1-3 (Jeremiah to deportees; seven generations vs Jer 29:10 seventy years); 2 Macc 2:1-3 (Jeremiah warned deportees about idols; letter not named); 7Q2 Greek fragment (vv. 43-44); Origen EH 6.25 and Athanasius FL 39.4 (Jeremiah with the epistle).",
+  "audience": "Direct: those about to be deported to Babylon by Nebuchadnezzar (v. 1)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Cave 7, 7Q2 (pap7QEpJer gr) (Hasmonean period (as given in the table; c. 100 BC in scholarship, unverified)). Source type: material evidence. A Greek papyrus fragment identified as the Letter of Jeremiah, verses 43-44, dated to the Hasmonean period. Evidence: Direct (gives a latest possible date for the Greek text).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether the Letter of Jeremiah falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Tertullian, Scorpiace 8 (c. AD 203-213). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote the letter's charge to the captives under Jeremiah's name. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/0318.htm",
+    "verified": "fetched; ANF translation of Tertullian, Scorpiace"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous; composed probably in Hebrew or Aramaic between the late 4th and 2nd centuries BC, developing Jer 10 and 29; the Greek existed by c. 100 BC (7Q2). Held by: C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha. Basis: Idol polemic based on Jer 10; 'seven generations' (v. 3) read as extending the exile; Semitisms; the Qumran Greek fragment.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Edition and description of the Cave 7 Greek fragments. Held by: M. Baillet in DJD 3 (1962) (named in reference lists; not verified). Basis: Papyrological identification of 7Q2.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+    "verified": "fetched; reference article (Wikipedia) citing Baillet, DJD 3; DJD 3 itself not consulted"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "The heading attributes the letter to Jeremiah, sent to deportees.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Jeremiah wrote it.: confidence Contested; Contested; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "A Greek text existed in the Hasmonean period (7Q2).: confidence High; Direct; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Original language Hebrew or Aramaic.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The text's setting: before a deportation to Babylon by Nebuchadnezzar (vv. 1-2). The canon records deportations in 597, 587/586 and 582 BC (Jer 52:28-30); the heading does not say which. Positions: deportations to Babylon (EpJer 1-2; Jer 52:28-30) (597–582 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's frame, scholarly dating and the earliest attestation (7Q2); because the attestation position has no lower bound, the lane's lower bound is open. Positions: text: Jeremiah before the deportation (EpJer 1) (597–582 BC; scripture); scholarship: late 4th-2nd c. BC (Moore; deSilva; prior knowledge, unverified) (325–100 BC; modern critical scholarship); upper bound: earliest attestation, 7Q2 (Greek papyrus of vv. 43-44), Hasmonean period (ends 37 BC); no lower bound (by 37 BC (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: The text names its first audience; scholarship infers later actual readers. Positions: deportees to Babylon (EpJer 1-3) (597–582 BC; scripture); Diaspora Jews of the Hellenistic period (analyst's reckoning from the scholarly composition date of Moore and deSilva) (325–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (EpJer 1-3); later actual readers by inference",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 597–582 BC. Written: by 37 BC (earlier limit not established). First received: 597–100 BC."
+ },
+ "sources": [
+  {
+   "title": "Qumran Cave 7, 7Q2 (pap7QEpJer gr)",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (minor)",
+   "field": "internal_testimony[0-2].ref; purpose_then",
+   "change": "Added the project keys (heading 1.0; each following key one less than the NRSV verse) to every reference, including the refrain verses.",
+   "reason": "Cross-references built from NRSV numbering would be off by one in the project text."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor); analyst verification in this pass",
+   "field": "witnesses",
+   "change": "Origen's list opened (EH 6.25, NPNF): 'Jeremiah, with Lamentations and the epistle in one'; entry made Direct with link and the unresolved item removed. Added Melito (fetched; Jeremiah only) and Tertullian, Scorpiace 8 (unverified).",
+   "reason": "Pre-AD 300 witnesses were missing or unlinked."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "scholarship[1].verified; witnesses[5]",
+   "change": "Corrected the verification note for Baillet's DJD 3 (only a Wikipedia list was fetched); removed the Wikipedia article from witnesses and sources.",
+   "reason": "What was fetched was not DJD 3; Wikipedia is not an ancient witness."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lane lower bound set to null (the 7Q2 position is open below); 7Q2 labelled as the earliest attestation; holders named in the scholarly positions.",
+   "reason": "A one-sided figure may not serve as the other bound; every position must name its holders."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (10 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[1]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[4].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/0318.htm\"",
+   "reason": "Scorpiace 8 cites 'the words of Jeremias writing to those over whom that captivity was impending' (Letter of Jeremiah = Baruch 6:3): 'Beware, therefore, that you also do not be altogether like the foreigners'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[6].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Tertullian, Scorpiace\"",
+   "reason": "Scorpiace 8 cites 'the words of Jeremias writing to those over whom that captivity was impending' (Letter of Jeremiah = Baruch 6:3): 'Beware, therefore, that you also do not be altogether like the foreigners'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"Wikipedia list fetched; DJD 3 not consulted\" -> \"fetched; reference article (Wikipedia) citing Baillet, DJD 3; DJD 3 itself not consulted\"",
+   "reason": "The list identifies 7Q2 (7QpapEpJer) as the Letter of Jeremiah, verses 43-44, on papyrus, and cites M. Baillet, 'Les Petites Grottes de Qumrân' (DJD 3, 1962), pp. 144-45, for the Cave 7 Greek fragments."
+  }
+ ],
+ "display": {
+  "author": "Heading: Jeremiah, sending a 'copy' of his letter (v. 1). Scholarship: anonymous, pseudonymous.",
+  "audience": "Direct: those about to be taken captive to Babylon by Nebuchadnezzar (v. 1).",
+  "purpose": "Self-stated: to warn the exiles not to fear or worship the idols of Babylon (vv. 4-6, 16, 23, 29, 65, 69; project EpJer 1.3-1.5, 1.15, 1.22, 1.28, 1.64, 1.68).",
+  "function": "The canon gives no explicit indication; 2 Macc 2:1-3 attests the tradition without naming the letter.",
+  "dates": "Events: 597–582 BC. Written: by 37 BC (earlier limit not established). First received: 597–100 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Qumran Cave 7, 7Q2 (pap7QEpJer gr) (Hasmonean period (as given in the table; c. 100 BC in scholarship, unverified)). Source type: material evidence. A Greek papyrus fragment identified as the Letter of Jeremiah, verses 43-44, dated to the Hasmonean period. Evidence: Direct (gives a latest possible date for the Greek text).",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether the Letter of Jeremiah falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Tertullian, Scorpiace 8 (c. AD 203-213). Source type: early Christian writers to c. AD 300. Reported by the auditor to quote the letter's charge to the captives under Jeremiah's name. Not verified in this pass; no link established. Evidence: Not established.",
+    "link": "https://www.newadvent.org/fathers/0318.htm",
+    "verified": "fetched; ANF translation of Tertullian, Scorpiace"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Scholarly position: Pseudonymous; composed probably in Hebrew or Aramaic between the late 4th and 2nd centuries BC, developing Jer 10 and 29; the Greek existed by c. 100 BC (7Q2). Held by: C. A. Moore, Anchor Bible 44 (1977); deSilva, Introducing the Apocrypha. Basis: Idol polemic based on Jer 10; 'seven generations' (v. 3) read as extending the exile; Semitisms; the Qumran Greek fragment.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Scholarly position: Edition and description of the Cave 7 Greek fragments. Held by: M. Baillet in DJD 3 (1962) (named in reference lists; not verified). Basis: Papyrological identification of 7Q2.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_7",
+    "verified": "fetched; reference article (Wikipedia) citing Baillet, DJD 3; DJD 3 itself not consulted"
+   },
+   {
+    "n": 10,
+    "attach": "certainty",
+    "text": "The heading attributes the letter to Jeremiah, sent to deportees.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 11,
+    "attach": "certainty",
+    "text": "Jeremiah wrote it.: confidence Contested; Contested; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "A Greek text existed in the Hasmonean period (7Q2).: confidence High; Direct; supported by material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Original language Hebrew or Aramaic.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "date",
+    "text": "Dates of events: The text's setting: before a deportation to Babylon by Nebuchadnezzar (vv. 1-2). The canon records deportations in 597, 587/586 and 582 BC (Jer 52:28-30); the heading does not say which. Positions: deportations to Babylon (EpJer 1-2; Jer 52:28-30) (597–582 BC; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of the text's frame, scholarly dating and the earliest attestation (7Q2); because the attestation position has no lower bound, the lane's lower bound is open. Positions: text: Jeremiah before the deportation (EpJer 1) (597–582 BC; scripture); scholarship: late 4th-2nd c. BC (Moore; deSilva; prior knowledge, unverified) (325–100 BC; modern critical scholarship); upper bound: earliest attestation, 7Q2 (Greek papyrus of vv. 43-44), Hasmonean period (ends 37 BC); no lower bound (by 37 BC (earlier limit not established); material evidence)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of first reception: The text names its first audience; scholarship infers later actual readers. Positions: deportees to Babylon (EpJer 1-3) (597–582 BC; scripture); Diaspora Jews of the Hellenistic period (analyst's reckoning from the scholarly composition date of Moore and deSilva) (325–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (EpJer 1-3); later actual readers by inference",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

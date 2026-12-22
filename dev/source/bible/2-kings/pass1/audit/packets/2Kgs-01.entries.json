@@ -1,0 +1,4974 @@
+[
+{
+"id": "2Kgs.1.1a",
+"ref": "2Kgs.1.1",
+"end": "2Kgs.1.2",
+"heb": "וַיִּפְשַׁע מוֹאָב בְּיִשְׂרָאֵל אַחֲרֵי מוֹת אַחְאָב … לְכוּ דִרְשׁוּ בְּבַעַל זְבוּב אֱלֹהֵי עֶקְרוֹן אִם־אֶחְיֶה מֵחֳלִי זֶה",
+"gloss": "and Moab rebelled against Israel after the death of Ahab … go, inquire of Baal-zebub, god of Ekron, whether I will live from this sickness",
+"claim": "The narrator states that Moab rebelled after Ahab's death and that Ahaziah, injured by a fall through the lattice in Samaria, sent messengers to inquire of Baal-zebub god of Ekron whether he would recover.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Samaria, Ahaziah's upper room",
+"links": [
+{
+"ref": "2Kgs.3.5",
+"type": "repetition",
+"note": "וַיִּפְשַׁע מֶלֶךְ־מוֹאָב ... כְּמוֹת אַחְאָב",
+"to": [
+"2Kgs.3.4a"
+]
+}
+],
+"metaCandidate": "Mesha Stele (Moabite revolt); Ekron Royal Dedicatory Inscription (gods of Ekron)",
+"flag": {
+"reason": "זְבוּב ('flies') as the divine epithet is uncertain; the form may be a deliberate alteration."
+},
+"keyTerms": [
+{
+"lemma": "פָּשַׁע",
+"gloss": "rebel"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "חֳלִי",
+"gloss": "sickness"
+}
+]
+},
+{
+"id": "2Kgs.1.3a",
+"ref": "2Kgs.1.3",
+"end": "2Kgs.1.4",
+"heb": "הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל אַתֶּם הֹלְכִים לִדְרֹשׁ בְּבַעַל זְבוּב … כֹּה־אָמַר יְהוָה הַמִּטָּה אֲשֶׁר־עָלִיתָ שָּׁם לֹא־תֵרֵד מִמֶּנָּה כִּי מוֹת תָּמוּת",
+"gloss": "is it for lack of there being a God in Israel that you are going to inquire of Baal-zebub? … thus said YHWH: the bed on which you have gone up, you will not come down from it, for you will surely die",
+"claim": "The messenger of YHWH tells Elijah to meet the king's messengers and ask whether there is no God in Israel that they inquire of Baal-zebub, and declares in YHWH's name that therefore the king will not leave his bed but will die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "messenger of YHWH; Elijah"
+},
+"addressee": "messengers of the king of Samaria",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH introducing first-person divine speech"
+},
+"setting": "road from Samaria",
+"purposes": [
+{
+"marker": "other",
+"heb": "וְלָכֵן כֹּה־אָמַר יְהוָה",
+"gloss": "and therefore thus said YHWH",
+"class": "causal",
+"who": "YHWH's"
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "מִטָּה",
+"gloss": "bed"
+}
+]
+},
+{
+"id": "2Kgs.1.5a",
+"ref": "2Kgs.1.5",
+"end": "2Kgs.1.8",
+"heb": "אִישׁ בַּעַל שֵׂעָר וְאֵזוֹר עוֹר אָזוּר בְּמָתְנָיו וַיֹּאמַר אֵלִיָּה הַתִּשְׁבִּי הוּא",
+"gloss": "a man, a possessor of hair, and a belt of leather girded on his loins; and he said: it is Elijah the Tishbite",
+"claim": "The messengers return and repeat the oracle; asked the man's appearance, they describe a hairy man with a leather belt, and the king identifies him as Elijah the Tishbite.",
+"speaker": {
+"type": "human",
+"name": "messengers; Ahaziah",
+"mediator": null
+},
+"addressee": "Ahaziah",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Samaria",
+"links": [
+{
+"ref": "2Kgs.1.3",
+"type": "repetition",
+"note": "oracle repeated: הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל ... כִּי־מוֹת תָּמוּת",
+"to": [
+"2Kgs.1.3a"
+]
+}
+],
+"ambiguity": "אִישׁ בַּעַל שֵׂעָר may describe body hair or a hair garment.",
+"keyTerms": [
+{
+"lemma": "שֵׂעָר",
+"gloss": "hair"
+},
+{
+"lemma": "אֵזוֹר",
+"gloss": "belt"
+},
+{
+"lemma": "עוֹר",
+"gloss": "leather"
+}
+]
+},
+{
+"id": "2Kgs.1.9a",
+"ref": "2Kgs.1.9",
+"end": "2Kgs.1.12",
+"heb": "וְאִם־אִישׁ אֱלֹהִים אָנִי תֵּרֶד אֵשׁ מִן־הַשָּׁמַיִם וְתֹאכַל אֹתְךָ וְאֶת־חֲמִשֶּׁיךָ וַתֵּרֶד אֵשׁ מִן־הַשָּׁמַיִם",
+"gloss": "and if I am a man of God, let fire come down from heaven and consume you and your fifty; and fire came down from heaven",
+"claim": "Two captains of fifty, sent by the king, order 'the man of God' to come down; Elijah answers that if he is a man of God fire will come down from heaven, and the narrator states that fire (of God) came down and consumed each captain and his fifty.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "captains of fifty",
+"of": "Elijah",
+"ref": "2Kgs.1.9",
+"note": "addressed as man of God"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with repeated episode",
+"criterion": "parallel wayyiqtol episodes with identical conditional speech"
+},
+"setting": "a hilltop; messengers from Samaria",
+"links": [
+{
+"ref": "1Kgs.18.38",
+"type": "callback",
+"note": "fire falling and consuming (אֵשׁ ... וַתֹּאכַל)",
+"to": [
+"1Kgs.18.38a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אִישׁ הָאֱלֹהִים",
+"gloss": "man of God"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+},
+{
+"lemma": "שָׁמַיִם",
+"gloss": "heaven"
+}
+]
+},
+{
+"id": "2Kgs.1.13a",
+"ref": "2Kgs.1.13",
+"end": "2Kgs.1.16",
+"heb": "תִּיקַר־נָא נַפְשִׁי וְנֶפֶשׁ עֲבָדֶיךָ אֵלֶּה חֲמִשִּׁים בְּעֵינֶיךָ … רֵד אוֹתוֹ אַל־תִּירָא מִפָּנָיו … יַעַן אֲשֶׁר־שָׁלַחְתָּ מַלְאָכִים לִדְרֹשׁ בְּבַעַל זְבוּב",
+"gloss": "let my life and the life of these fifty servants of yours be precious in your eyes … go down with him, do not fear him … because you sent messengers to inquire of Baal-zebub",
+"claim": "The third captain kneels and pleads for his life; the messenger of YHWH tells Elijah to go down without fear; Elijah tells the king in YHWH's name that because he sent to inquire of Baal-zebub as if there were no God in Israel to inquire of his word, he will die.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Elijah"
+},
+"addressee": "Ahaziah",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH introducing first-person divine speech"
+},
+"setting": "Samaria, before the king",
+"purposes": [
+{
+"marker": "other",
+"heb": "יַעַן אֲשֶׁר־שָׁלַחְתָּ מַלְאָכִים לִדְרֹשׁ בְּבַעַל זְבוּב",
+"gloss": "because you sent messengers to inquire of Baal-zebub",
+"class": "causal",
+"who": "YHWH's"
+}
+],
+"links": [
+{
+"ref": "2Kgs.1.4",
+"type": "repetition",
+"note": "לֹא־תֵרֵד מִמֶּנָּה כִּי־מוֹת תָּמוּת",
+"to": [
+"2Kgs.1.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "יָקַר",
+"gloss": "be precious"
+},
+{
+"lemma": "יַעַן",
+"gloss": "because"
+},
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+}
+]
+},
+{
+"id": "2Kgs.1.17a",
+"ref": "2Kgs.1.17",
+"end": "2Kgs.1.18",
+"heb": "וַיָּמָת כִּדְבַר יְהוָה אֲשֶׁר־דִּבֶּר אֵלִיָּהוּ … הֲלוֹא־הֵמָּה כְתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל",
+"gloss": "and he died according to the word of YHWH which Elijah spoke … are they not written in the book of the matters of the days of the kings of Israel?",
+"claim": "The narrator states that Ahaziah died according to YHWH's word spoken by Elijah, that Jehoram reigned in his place in the second year of Jehoram son of Jehoshaphat since he had no son, and that the rest of his acts are written in the chronicles of the kings of Israel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/closing formulae of the kings' annals"
+},
+"setting": "closing notice of Ahaziah's reign",
+"links": [
+{
+"ref": "2Kgs.1.16",
+"type": "fulfillment",
+"note": "כִּי־מוֹת תָּמוּת",
+"to": [
+"2Kgs.1.13a"
+]
+},
+{
+"ref": "2Kgs.3.1",
+"type": "back_reference",
+"note": "conflicting synchronism: Jehoram of Israel in Jehoshaphat's 18th year",
+"to": [
+"2Kgs.3.1a"
+]
+}
+],
+"divergence": "LXX adds after 1:18 a regnal notice (1:18a-d) for Joram (unverified); the MT synchronism here ('second year of Jehoram son of Jehoshaphat') differs from 3:1.",
+"metaCandidate": "Divided-monarchy chronology (co-regencies)",
+"flag": {
+"reason": "Synchronism in 1:17 conflicts on its face with 3:1; recorded as text, not resolved."
+},
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+}
+]
+},
+{
+"id": "2Kgs.2.1a",
+"ref": "2Kgs.2.1",
+"end": "2Kgs.2.6",
+"heb": "בְּהַעֲלוֹת יְהוָה אֶת־אֵלִיָּהוּ בַּסְעָרָה הַשָּׁמָיִם … חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ … הֲיָדַעְתָּ כִּי הַיּוֹם יְהוָה לֹקֵחַ אֶת־אֲדֹנֶיךָ מֵעַל רֹאשֶׁךָ",
+"gloss": "when YHWH was taking Elijah up in the storm-wind to the heavens … as YHWH lives and as your soul lives, I will not leave you … do you know that today YHWH is taking your master from over your head?",
+"claim": "The narrator announces that YHWH was about to take Elijah up in a whirlwind; at Gilgal, Bethel and Jericho Elijah says YHWH has sent him on, Elisha swears thrice not to leave him, and the sons of the prophets at Bethel and Jericho say they know YHWH is taking his master today.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with threefold repetition",
+"criterion": "wayyiqtol chain with repeated dialogue at three stations"
+},
+"setting": "Gilgal, Bethel, Jericho, the Jordan",
+"links": [
+{
+"ref": "2Kgs.4.30",
+"type": "formula",
+"note": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ",
+"to": [
+"2Kgs.4.29a"
+]
+},
+{
+"ref": "Gen.5.24",
+"type": "callback",
+"note": "לָקַח of God taking a man",
+"to": [
+"Gen.5.21a"
+]
+}
+],
+"metaCandidate": "Bethel and Jericho (Tell es-Sultan) in Iron II",
+"keyTerms": [
+{
+"lemma": "סְעָרָה",
+"gloss": "storm-wind"
+},
+{
+"lemma": "עָלָה",
+"gloss": "go up"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+},
+{
+"lemma": "עָזַב",
+"gloss": "leave"
+}
+]
+},
+{
+"id": "2Kgs.2.7a",
+"ref": "2Kgs.2.7",
+"end": "2Kgs.2.10",
+"heb": "וַיַּכֶּה אֶת־הַמַּיִם וַיֵּחָצוּ הֵנָּה וָהֵנָּה … וִיהִי־נָא פִּי־שְׁנַיִם בְּרוּחֲךָ אֵלָי … אִם־תִּרְאֶה אֹתִי לֻקָּח מֵאִתָּךְ יְהִי־לְךָ כֵן",
+"gloss": "and he struck the waters and they were divided this way and that … let there be, please, a mouth of two (double portion) of your spirit to me … if you see me taken from you, it will be so for you",
+"claim": "The narrator states that Elijah struck the Jordan with his rolled mantle and it divided so both crossed on dry ground; Elisha asks for a double portion of Elijah's spirit, and Elijah says it is hard but will be granted if Elisha sees him taken.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Jordan, with fifty sons of the prophets watching from afar",
+"priority": {
+"kind": "ranking",
+"heb": "פִּי־שְׁנַיִם בְּרוּחֲךָ",
+"note": "Elisha asks for a double share of Elijah's spirit [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"links": [
+{
+"ref": "Deut.21.17",
+"type": "callback",
+"note": "פִּי שְׁנַיִם: the firstborn's double share",
+"to": [
+"Deut.21.15a"
+]
+},
+{
+"ref": "Josh.3.17",
+"type": "callback",
+"note": "crossing the Jordan בֶּחָרָבָה",
+"to": [
+"Josh.3.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אַדֶּרֶת",
+"gloss": "mantle"
+},
+{
+"lemma": "פִּי־שְׁנַיִם",
+"gloss": "double portion"
+},
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+}
+]
+},
+{
+"id": "2Kgs.2.11a",
+"ref": "2Kgs.2.11",
+"end": "2Kgs.2.14",
+"heb": "וְהִנֵּה רֶכֶב־אֵשׁ וְסוּסֵי אֵשׁ … וַיַּעַל אֵלִיָּהוּ בַּסְעָרָה הַשָּׁמָיִם … אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו … אַיֵּה יְהוָה אֱלֹהֵי אֵלִיָּהוּ",
+"gloss": "and behold a chariot of fire and horses of fire … and Elijah went up in the storm-wind to the heavens … my father, my father, chariot of Israel and its horsemen … where is YHWH, the God of Elijah?",
+"claim": "The narrator states that a chariot and horses of fire separated the two and Elijah went up by a whirlwind into heaven; Elisha cried 'my father, chariot of Israel and its horsemen', tore his clothes, took up Elijah's mantle, struck the Jordan asking 'where is YHWH the God of Elijah', and it divided.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "Elijah",
+"ref": "2Kgs.2.12",
+"note": "'my father', 'chariot of Israel and its horsemen'"
+}
+],
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with exclamation",
+"criterion": "hinneh-clause of vision within wayyiqtol chain"
+},
+"setting": "east of the Jordan; then the Jordan bank",
+"links": [
+{
+"ref": "2Kgs.13.14",
+"type": "repetition",
+"note": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו",
+"to": [
+"2Kgs.13.14a"
+]
+},
+{
+"ref": "2Kgs.2.8",
+"type": "repetition",
+"note": "וַיַּכֶּה אֶת־הַמַּיִם וַיֵּחָצוּ הֵנָּה וָהֵנָּה",
+"to": [
+"2Kgs.2.7a"
+]
+}
+],
+"flag": {
+"reason": "אַף־הוּא in 2:14 is syntactically unclear (end of question or start of next clause)."
+},
+"keyTerms": [
+{
+"lemma": "רֶכֶב",
+"gloss": "chariot"
+},
+{
+"lemma": "סְעָרָה",
+"gloss": "storm-wind"
+},
+{
+"lemma": "אַדֶּרֶת",
+"gloss": "mantle"
+}
+]
+},
+{
+"id": "2Kgs.2.15a",
+"ref": "2Kgs.2.15",
+"end": "2Kgs.2.18",
+"heb": "נָחָה רוּחַ אֵלִיָּהוּ עַל־אֱלִישָׁע … פֶּן־נְשָׂאוֹ רוּחַ יְהוָה וַיַּשְׁלִכֵהוּ בְּאַחַד הֶהָרִים … הֲלוֹא־אָמַרְתִּי אֲלֵיכֶם אַל־תֵּלֵכוּ",
+"gloss": "the spirit of Elijah has rested on Elisha … lest the spirit of YHWH has carried him and thrown him on one of the mountains … did I not say to you: do not go?",
+"claim": "The sons of the prophets at Jericho declare that Elijah's spirit rests on Elisha and bow to him; they press him to send fifty men to search lest YHWH's spirit had cast Elijah on a mountain or valley; after three days' fruitless search Elisha reminds them he told them not to go.",
+"speaker": {
+"type": "collective",
+"name": "sons of the prophets at Jericho",
+"mediator": null
+},
+"addressee": "Elisha",
+"evaluations": [
+{
+"evaluator": "sons of the prophets",
+"of": "Elisha",
+"ref": "2Kgs.2.15",
+"note": "the spirit of Elijah rests on him"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Jericho",
+"links": [
+{
+"ref": "1Kgs.18.12",
+"type": "repetition",
+"note": "רוּחַ יְהוָה with נשא carrying Elijah",
+"to": [
+"1Kgs.18.7a"
+]
+}
+],
+"divergence": "Ketiv הגיאות, qere הַגֵּאָיוֹת (the valleys).",
+"keyTerms": [
+{
+"lemma": "רוּחַ",
+"gloss": "spirit"
+},
+{
+"lemma": "נוּחַ",
+"gloss": "rest"
+},
+{
+"lemma": "בִּקֵּשׁ",
+"gloss": "seek"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Kgs.2.15a -> 1Kgs.18.12: נשא"
+]
+},
+{
+"id": "2Kgs.2.19a",
+"ref": "2Kgs.2.19",
+"end": "2Kgs.2.22",
+"heb": "כֹּה־אָמַר יְהוָה רִפִּאתִי לַמַּיִם הָאֵלֶּה לֹא־יִהְיֶה מִשָּׁם עוֹד מָוֶת וּמְשַׁכָּלֶת וַיֵּרָפוּ הַמַּיִם עַד הַיּוֹם הַזֶּה כִּדְבַר אֱלִישָׁע אֲשֶׁר דִּבֵּר",
+"gloss": "thus said YHWH: I have healed these waters; there shall not be from there any more death or miscarrying; and the waters were healed until this day according to the word of Elisha which he spoke",
+"claim": "The men of the city tell Elisha the water is bad and the land causes miscarriage; Elisha casts salt from a new bowl into the spring and declares in YHWH's name that YHWH has healed the waters; the narrator states they remain healed to this day according to Elisha's word.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Elisha"
+},
+"addressee": "men of Jericho",
+"subject": [
+"god_nature",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "miracle story with oracle and aetiological notice",
+"criterion": "messenger formula with first-person qatal and 'ad hayyom hazzeh' notice"
+},
+"setting": "Jericho",
+"links": [
+{
+"ref": "Exod.15.26",
+"type": "callback",
+"note": "YHWH as healer (רפא) of bitter waters",
+"to": [
+"Exod.15.26a"
+]
+}
+],
+"metaCandidate": "Jericho spring ('Ain es-Sultan)",
+"keyTerms": [
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+},
+{
+"lemma": "שָׁכַל",
+"gloss": "miscarry"
+},
+{
+"lemma": "מֶלַח",
+"gloss": "salt"
+}
+]
+},
+{
+"id": "2Kgs.2.23a",
+"ref": "2Kgs.2.23",
+"end": "2Kgs.2.25",
+"heb": "עֲלֵה קֵרֵחַ עֲלֵה קֵרֵחַ … וַיְקַלְלֵם בְּשֵׁם יְהוָה וַתֵּצֶאנָה שְׁתַּיִם דֻּבִּים מִן־הַיַּעַר וַתְּבַקַּעְנָה מֵהֶם אַרְבָּעִים וּשְׁנֵי יְלָדִים",
+"gloss": "go up, baldhead! go up, baldhead! … and he cursed them in the name of YHWH, and two she-bears came out of the forest and tore forty-two of the children",
+"claim": "The narrator states that small boys from Bethel mocked Elisha as 'baldhead', that he cursed them in YHWH's name, and two she-bears mauled forty-two of them; Elisha went to Mount Carmel and returned to Samaria.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "boys of Bethel",
+"of": "Elisha",
+"ref": "2Kgs.2.23",
+"note": "mocked as baldhead"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "road to Bethel; Carmel; Samaria",
+"keyTerms": [
+{
+"lemma": "קָלַס",
+"gloss": "mock"
+},
+{
+"lemma": "קִלֵּל",
+"gloss": "curse"
+},
+{
+"lemma": "קֵרֵחַ",
+"gloss": "bald"
+},
+{
+"lemma": "דֹּב",
+"gloss": "bear"
+}
+]
+},
+{
+"id": "2Kgs.3.1a",
+"ref": "2Kgs.3.1",
+"end": "2Kgs.3.3",
+"heb": "וַיַּעֲשֶׂה הָרַע בְּעֵינֵי יְהוָה רַק לֹא כְאָבִיו וּכְאִמּוֹ וַיָּסַר אֶת־מַצְּבַת הַבַּעַל אֲשֶׁר עָשָׂה אָבִיו רַק בְּחַטֹּאות יָרָבְעָם בֶּן־נְבָט … דָּבֵק לֹא־סָר מִמֶּנָּה",
+"gloss": "and he did the evil in the eyes of YHWH, only not like his father and his mother, and he removed the pillar of Baal which his father made; only to the sins of Jeroboam son of Nebat … he clung, he did not turn from it",
+"claim": "The narrator states that Jehoram son of Ahab reigned twelve years in Samaria from Jehoshaphat's eighteenth year, did evil but not like his father and mother, removed Baal's pillar, but clung to the sins of Jeroboam.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehoram son of Ahab",
+"ref": "2Kgs.3.2",
+"note": "did evil, but not like his parents; removed Baal's pillar; clung to Jeroboam's sins"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/closing formulae of the kings' annals"
+},
+"setting": "accession notice of Jehoram of Israel",
+"priority": {
+"kind": "ranking",
+"heb": "רַק לֹא כְאָבִיו וּכְאִמּוֹ",
+"note": "Jehoram's evil ranked less than his father's and mother's"
+},
+"links": [
+{
+"ref": "2Kgs.1.17",
+"type": "back_reference",
+"note": "differing synchronism for Jehoram's accession",
+"to": [
+"2Kgs.1.17a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מַצֵּבָה",
+"gloss": "pillar"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+}
+]
+},
+{
+"id": "2Kgs.3.4a",
+"ref": "2Kgs.3.4",
+"end": "2Kgs.3.8",
+"heb": "וּמֵישַׁע מֶלֶךְ־מוֹאָב הָיָה נֹקֵד וְהֵשִׁיב לְמֶלֶךְ־יִשְׂרָאֵל מֵאָה־אֶלֶף כָּרִים וּמֵאָה אֶלֶף אֵילִים צָמֶר",
+"gloss": "and Mesha king of Moab was a sheep-breeder, and he rendered to the king of Israel a hundred thousand lambs and a hundred thousand rams, wool",
+"claim": "The narrator states that Mesha king of Moab, a sheep-breeder, paid Israel tribute of 100,000 lambs and the wool of 100,000 rams, rebelled after Ahab's death, and that Jehoram mustered Israel and enlisted Jehoshaphat, choosing the route through the wilderness of Edom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Samaria; message to Jehoshaphat",
+"links": [
+{
+"ref": "1Kgs.22.4",
+"type": "repetition",
+"note": "כָּמוֹנִי כָמוֹךָ כְּעַמִּי כְעַמֶּךָ כְּסוּסַי כְּסוּסֶיךָ",
+"to": [
+"1Kgs.22.1a"
+]
+},
+{
+"ref": "2Kgs.1.1",
+"type": "repetition",
+"note": "Moab's rebellion (פשע) after Ahab's death",
+"to": [
+"2Kgs.1.1a"
+]
+}
+],
+"metaCandidate": "Mesha Stele (Mesha king of Moab, revolt from Israel, son of Omri)",
+"keyTerms": [
+{
+"lemma": "נֹקֵד",
+"gloss": "sheep-breeder"
+},
+{
+"lemma": "פָּשַׁע",
+"gloss": "rebel"
+},
+{
+"lemma": "צֶמֶר",
+"gloss": "wool"
+}
+]
+},
+{
+"id": "2Kgs.3.9a",
+"ref": "2Kgs.3.9",
+"end": "2Kgs.3.12",
+"heb": "אֲהָהּ כִּי־קָרָא יְהוָה לִשְׁלֹשֶׁת הַמְּלָכִים הָאֵלֶּה לָתֵת אוֹתָם בְּיַד־מוֹאָב … פֹּה אֱלִישָׁע בֶּן־שָׁפָט אֲשֶׁר־יָצַק מַיִם עַל־יְדֵי אֵלִיָּהוּ … יֵשׁ אוֹתוֹ דְּבַר־יְהוָה",
+"gloss": "alas, for YHWH has called these three kings to give them into the hand of Moab … here is Elisha son of Shaphat who poured water on the hands of Elijah … the word of YHWH is with him",
+"claim": "After seven days' march the three kings' armies lack water; the king of Israel laments that YHWH has called them to give them to Moab; Jehoshaphat asks for a prophet of YHWH, a servant names Elisha who poured water on Elijah's hands, and Jehoshaphat affirms that YHWH's word is with him.",
+"speaker": {
+"type": "human",
+"name": "king of Israel; Jehoshaphat",
+"mediator": null
+},
+"addressee": "one another",
+"evaluations": [
+{
+"evaluator": "Jehoshaphat",
+"of": "Elisha",
+"ref": "2Kgs.3.12",
+"note": "the word of YHWH is with him"
+},
+{
+"evaluator": "servant of the king of Israel",
+"of": "Elisha",
+"ref": "2Kgs.3.11",
+"note": "poured water on Elijah's hands"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "wilderness of Edom",
+"links": [
+{
+"ref": "1Kgs.22.7",
+"type": "repetition",
+"note": "הַאֵין פֹּה נָבִיא לַיהוָה ... וְנִדְרְשָׁה",
+"to": [
+"1Kgs.22.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "דְּבַר־יְהוָה",
+"gloss": "word of YHWH"
+}
+]
+},
+{
+"id": "2Kgs.3.13a",
+"ref": "2Kgs.3.13",
+"end": "2Kgs.3.15",
+"heb": "חַי־יְהוָה צְבָאוֹת אֲשֶׁר עָמַדְתִּי לְפָנָיו כִּי לוּלֵי פְּנֵי יְהוֹשָׁפָט מֶלֶךְ־יְהוּדָה אֲנִי נֹשֵׂא אִם־אַבִּיט אֵלֶיךָ … וַתְּהִי עָלָיו יַד־יְהוָה",
+"gloss": "as YHWH of hosts lives, before whom I stand, were it not that I lift the face of Jehoshaphat king of Judah, I would not look at you … and the hand of YHWH was upon him",
+"claim": "Elisha tells the king of Israel to go to his parents' prophets and swears by YHWH of hosts that only regard for Jehoshaphat makes him attend; he calls for a musician, and as the musician plays the hand of YHWH comes on him.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "king of Israel",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "king of Israel",
+"ref": "2Kgs.3.13",
+"note": "told to go to his father's and mother's prophets"
+},
+{
+"evaluator": "Elisha",
+"of": "Jehoshaphat",
+"ref": "2Kgs.3.14",
+"note": "regarded with favor"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "wilderness of Edom",
+"links": [
+{
+"ref": "1Kgs.18.15",
+"type": "formula",
+"note": "חַי יְהוָה צְבָאוֹת אֲשֶׁר עָמַדְתִּי לְפָנָיו",
+"to": [
+"1Kgs.18.15a"
+]
+},
+{
+"ref": "1Kgs.18.46",
+"type": "formula",
+"note": "יַד־יְהוָה upon a prophet",
+"to": [
+"1Kgs.18.41a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָשָׂא פָּנִים",
+"gloss": "show regard"
+},
+{
+"lemma": "מְנַגֵּן",
+"gloss": "musician"
+},
+{
+"lemma": "יָד",
+"gloss": "hand"
+}
+]
+},
+{
+"id": "2Kgs.3.16a",
+"ref": "2Kgs.3.16",
+"end": "2Kgs.3.19",
+"heb": "כִּי־כֹה אָמַר יְהוָה לֹא־תִרְאוּ רוּחַ וְלֹא־תִרְאוּ גֶשֶׁם וְהַנַּחַל הַהוּא יִמָּלֵא מָיִם … וְנָקַל זֹאת בְּעֵינֵי יְהוָה וְנָתַן אֶת־מוֹאָב בְּיֶדְכֶם",
+"gloss": "thus said YHWH: you will not see wind and you will not see rain, and that wadi will be filled with water … and this is a light thing in the eyes of YHWH, and he will give Moab into your hand",
+"claim": "Elisha declares in YHWH's name that they should dig pits in the wadi, which will fill with water without wind or rain, that this is a light thing to YHWH, who will give Moab into their hand, and that they will strike every fortified city, fell good trees, stop springs and ruin good fields with stones.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Elisha"
+},
+"addressee": "the three kings",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic oracle",
+"criterion": "messenger formula koh amar YHWH introducing first-person divine speech"
+},
+"setting": "wilderness of Edom",
+"links": [
+{
+"ref": "Deut.20.19",
+"type": "callback",
+"note": "felling good trees (עֵץ) in a siege, contrary to the Deuteronomic prohibition",
+"to": [
+"Deut.20.19a"
+]
+}
+],
+"flag": {
+"reason": "עָשֹׂה הַנַּחַל הַזֶּה גֵּבִים גֵּבִים: infinitive absolute with גֵּבִים (pits/pools) is uncertain in sense."
+},
+"keyTerms": [
+{
+"lemma": "נַחַל",
+"gloss": "wadi"
+},
+{
+"lemma": "קָלַל",
+"gloss": "be light"
+},
+{
+"lemma": "גֵּב",
+"gloss": "pit"
+}
+]
+},
+{
+"id": "2Kgs.3.20a",
+"ref": "2Kgs.3.20",
+"end": "2Kgs.3.25",
+"heb": "וְהִנֵּה־מַיִם בָּאִים מִדֶּרֶךְ אֱדוֹם … וַיִּרְאוּ מוֹאָב מִנֶּגֶד אֶת־הַמַּיִם אֲדֻמִּים כַּדָּם וַיֹּאמְרוּ דָּם זֶה … עַד־הִשְׁאִיר אֲבָנֶיהָ בַּקִּיר חֲרָשֶׂת",
+"gloss": "and behold water coming from the direction of Edom … and Moab saw the water opposite red as blood and said: this is blood … until there remained only its stones in Kir-hareseth",
+"claim": "The narrator states that at the morning offering water came from Edom and filled the land; Moab, seeing it red as blood, assumed the kings had slaughtered one another and attacked, but was routed; Israel destroyed the cities, fields, springs and trees until only Kir-hareseth remained, which slingers attacked.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Moab's border; Kir-hareseth",
+"links": [
+{
+"ref": "2Kgs.3.17",
+"type": "fulfillment",
+"note": "the wadi filled with water",
+"to": [
+"2Kgs.3.16a"
+]
+},
+{
+"ref": "2Kgs.3.19",
+"type": "fulfillment",
+"note": "cities, fields, springs, trees destroyed in the same terms",
+"to": [
+"2Kgs.3.16a"
+]
+}
+],
+"divergence": "Ketiv ויבו־בָהּ, qere וַיַּכּוּ־בָהּ.",
+"metaCandidate": "Kir-hareseth (Kerak); Mesha Stele account of the war",
+"keyTerms": [
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "אָדֹם",
+"gloss": "red"
+},
+{
+"lemma": "קִיר חֲרֶשֶׂת",
+"gloss": "Kir-hareseth"
+}
+]
+},
+{
+"id": "2Kgs.3.26a",
+"ref": "2Kgs.3.26",
+"end": "2Kgs.3.27",
+"heb": "וַיִּקַּח אֶת־בְּנוֹ הַבְּכוֹר אֲשֶׁר־יִמְלֹךְ תַּחְתָּיו וַיַּעֲלֵהוּ עֹלָה עַל־הַחֹמָה וַיְהִי קֶצֶף־גָּדוֹל עַל־יִשְׂרָאֵל",
+"gloss": "and he took his firstborn son who would reign in his place and offered him as a burnt offering on the wall, and there was great wrath upon Israel",
+"claim": "The narrator states that the king of Moab, failing to break through to the king of Edom with 700 swordsmen, offered his firstborn heir as a burnt offering on the wall, that great wrath came upon Israel, and that they withdrew to their land.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "wall of Kir-hareseth",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי־חָזַק מִמֶּנּוּ הַמִּלְחָמָה",
+"note": "the battle was stronger than the king of Moab"
+},
+"metaCandidate": "Moabite cult of Kemosh (Mesha Stele); Phoenician child sacrifice",
+"ambiguity": "Whose wrath (קֶצֶף) came upon Israel is not stated.",
+"keyTerms": [
+{
+"lemma": "עֹלָה",
+"gloss": "burnt offering"
+},
+{
+"lemma": "בְּכוֹר",
+"gloss": "firstborn"
+},
+{
+"lemma": "קֶצֶף",
+"gloss": "wrath"
+}
+]
+},
+{
+"id": "2Kgs.4.1a",
+"ref": "2Kgs.4.1",
+"end": "2Kgs.4.7",
+"heb": "עַבְדְּךָ אִישִׁי מֵת וְאַתָּה יָדַעְתָּ כִּי עַבְדְּךָ הָיָה יָרֵא אֶת־יְהוָה וְהַנֹּשֶׁה בָּא לָקַחַת אֶת־שְׁנֵי יְלָדַי לוֹ לַעֲבָדִים … וַיַּעֲמֹד הַשָּׁמֶן … מִכְרִי אֶת־הַשֶּׁמֶן וְשַׁלְּמִי אֶת־נשיכי",
+"gloss": "your servant my husband is dead, and you know that your servant feared YHWH, and the creditor has come to take my two children for himself as slaves … and the oil stopped … sell the oil and pay your debt",
+"claim": "A widow of one of the sons of the prophets cries to Elisha that her God-fearing husband died and a creditor will take her two sons as slaves; Elisha has her fill borrowed vessels from her one jar of oil behind a shut door until none remain, then sell the oil, pay the debt and live on the rest.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"evaluations": [
+{
+"evaluator": "the widow",
+"of": "her late husband",
+"ref": "2Kgs.4.1",
+"note": "feared YHWH"
+}
+],
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "miracle story",
+"criterion": "wayyiqtol chain with petition, instruction and execution"
+},
+"setting": "household of a prophet's widow",
+"links": [
+{
+"ref": "1Kgs.17.14",
+"type": "callback",
+"note": "jar of oil (שֶׁמֶן) not failing",
+"to": [
+"1Kgs.17.13a"
+]
+}
+],
+"divergence": "Ketiv/qere forms: לכי (qere לָךְ), שכנכי (qere שְׁכֵנָיִךְ), מיצקת (qere מוֹצֶקֶת), נשיכי (qere נִשְׁיֵךְ), בניכי (qere וּבָנַיִךְ).",
+"metaCandidate": "Debt-slavery in ancient Near Eastern law (Code of Hammurabi 117)",
+"keyTerms": [
+{
+"lemma": "נֹשֶׁה",
+"gloss": "creditor"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "slave"
+},
+{
+"lemma": "כְּלִי",
+"gloss": "vessel"
+}
+]
+},
+{
+"id": "2Kgs.4.8a",
+"ref": "2Kgs.4.8",
+"end": "2Kgs.4.10",
+"heb": "הִנֵּה־נָא יָדַעְתִּי כִּי אִישׁ אֱלֹהִים קָדוֹשׁ הוּא עֹבֵר עָלֵינוּ תָּמִיד נַעֲשֶׂה־נָּא עֲלִיַּת־קִיר קְטַנָּה",
+"gloss": "behold, I know that he is a holy man of God, passing by us continually; let us make a small walled upper room",
+"claim": "The narrator states that a great woman of Shunem pressed Elisha to eat whenever he passed; she tells her husband that he is a holy man of God and proposes building him a small upper room with bed, table, chair and lamp.",
+"speaker": {
+"type": "human",
+"name": "the Shunammite woman",
+"mediator": null
+},
+"addressee": "her husband",
+"evaluations": [
+{
+"evaluator": "the Shunammite",
+"of": "Elisha",
+"ref": "2Kgs.4.9",
+"note": "a holy man of God"
+},
+{
+"evaluator": "narrator",
+"of": "the Shunammite",
+"ref": "2Kgs.4.8",
+"note": "a great woman"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Shunem",
+"metaCandidate": "Shunem (Solem)",
+"keyTerms": [
+{
+"lemma": "קָדוֹשׁ",
+"gloss": "holy"
+},
+{
+"lemma": "עֲלִיָּה",
+"gloss": "upper room"
+}
+]
+},
+{
+"id": "2Kgs.4.11a",
+"ref": "2Kgs.4.11",
+"end": "2Kgs.4.17",
+"heb": "לַמּוֹעֵד הַזֶּה כָּעֵת חַיָּה אתי חֹבֶקֶת בֵּן … אַל־תְּכַזֵּב בְּשִׁפְחָתֶךָ וַתַּהַר הָאִשָּׁה וַתֵּלֶד בֵּן לַמּוֹעֵד הַזֶּה כָּעֵת חַיָּה",
+"gloss": "at this season, at the time of life, you will be embracing a son … do not lie to your maidservant; and the woman conceived and bore a son at this season, at the time of life",
+"claim": "Elisha, through Gehazi, offers to speak for the woman to the king or army commander, she says she dwells among her people; learning she has no son and her husband is old, Elisha announces she will embrace a son at this season next year; she pleads he not deceive her, and she bears a son as he said.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "the Shunammite",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "the upper room in Shunem",
+"links": [
+{
+"ref": "Gen.18.14",
+"type": "callback",
+"note": "לַמּוֹעֵד ... כָּעֵת חַיָּה ... בֵן",
+"to": [
+"Gen.18.9a"
+]
+},
+{
+"ref": "2Kgs.4.16",
+"type": "fulfillment",
+"note": "internal: verse 17 repeats לַמּוֹעֵד הַזֶּה כָּעֵת חַיָּה אֲשֶׁר־דִּבֶּר",
+"to": []
+}
+],
+"divergence": "Ketiv אתי, qere אַתְּ (4:16).",
+"keyTerms": [
+{
+"lemma": "חָבַק",
+"gloss": "embrace"
+},
+{
+"lemma": "מוֹעֵד",
+"gloss": "appointed time"
+},
+{
+"lemma": "כָּזַב",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "2Kgs.4.18a",
+"ref": "2Kgs.4.18",
+"end": "2Kgs.4.21",
+"heb": "רֹאשִׁי רֹאשִׁי … וַיֵּשֶׁב עַל־בִּרְכֶּיהָ עַד־הַצָּהֳרַיִם וַיָּמֹת וַתַּעַל וַתַּשְׁכִּבֵהוּ עַל־מִטַּת אִישׁ הָאֱלֹהִים",
+"gloss": "my head, my head … and he sat on her knees until noon and died; and she went up and laid him on the bed of the man of God",
+"claim": "The narrator states that the grown child, out with his father at harvest, cried of his head, was carried to his mother, died on her knees at noon, and she laid him on the bed of the man of God and shut the door.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "fields and house at Shunem",
+"keyTerms": [
+{
+"lemma": "מוּת",
+"gloss": "die"
+},
+{
+"lemma": "מִטָּה",
+"gloss": "bed"
+},
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+}
+]
+},
+{
+"id": "2Kgs.4.22a",
+"ref": "2Kgs.4.22",
+"end": "2Kgs.4.28",
+"heb": "לֹא־חֹדֶשׁ וְלֹא שַׁבָּת … כִּי־נַפְשָׁהּ מָרָה־לָהּ וַיהוָה הֶעְלִים מִמֶּנִּי וְלֹא הִגִּיד לִי … הֲשָׁאַלְתִּי בֵן מֵאֵת אֲדֹנִי הֲלֹא אָמַרְתִּי לֹא תַשְׁלֶה אֹתִי",
+"gloss": "it is not new moon and not sabbath … for her soul is bitter to her, and YHWH has hidden it from me and has not told me … did I ask a son from my lord? Did I not say: do not deceive me?",
+"claim": "The woman rides to Elisha at Carmel, telling her husband 'peace' though it is neither new moon nor sabbath; she grasps Elisha's feet, he tells Gehazi to leave her because her soul is bitter and YHWH has hidden the matter from him, and she reproaches him that she had not asked for a son.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Gehazi",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "the Shunammite",
+"ref": "2Kgs.4.27",
+"note": "her soul is bitter"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Shunem to Mount Carmel",
+"divergence": "Ketiv אתי הלכתי, qere אַתְּ הֹלֶכֶת (4:23).",
+"metaCandidate": "New moon and sabbath as days of visiting a prophet (Arad and Mesad Hashavyahu ostraca mention sabbath)",
+"keyTerms": [
+{
+"lemma": "מַר",
+"gloss": "bitter"
+},
+{
+"lemma": "עָלַם",
+"gloss": "hide"
+},
+{
+"lemma": "שָׁלָה",
+"gloss": "deceive"
+}
+]
+},
+{
+"id": "2Kgs.4.29a",
+"ref": "2Kgs.4.29",
+"end": "2Kgs.4.31",
+"heb": "וְשַׂמְתָּ מִשְׁעַנְתִּי עַל־פְּנֵי הַנָּעַר … חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ … וְאֵין קוֹל וְאֵין קָשֶׁב … לֹא הֵקִיץ הַנָּעַר",
+"gloss": "and put my staff on the face of the boy … as YHWH lives and as your soul lives, I will not leave you … and there was no voice and no attention … the boy has not awakened",
+"claim": "Elisha sends Gehazi ahead with his staff, without greeting anyone, to lay it on the boy's face; the mother swears she will not leave Elisha, who follows her; Gehazi reports the staff brought no voice or response and the boy has not awakened.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "road from Carmel to Shunem",
+"links": [
+{
+"ref": "2Kgs.2.2",
+"type": "formula",
+"note": "חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ",
+"to": [
+"2Kgs.2.1a"
+]
+},
+{
+"ref": "1Kgs.18.29",
+"type": "formula",
+"note": "וְאֵין קוֹל ... וְאֵין קָשֶׁב",
+"to": [
+"1Kgs.18.25a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מִשְׁעֶנֶת",
+"gloss": "staff"
+},
+{
+"lemma": "קָשֶׁב",
+"gloss": "attention"
+},
+{
+"lemma": "קִיץ",
+"gloss": "awake"
+}
+]
+},
+{
+"id": "2Kgs.4.32a",
+"ref": "2Kgs.4.32",
+"end": "2Kgs.4.37",
+"heb": "וַיִּסְגֹּר הַדֶּלֶת בְּעַד שְׁנֵיהֶם וַיִּתְפַּלֵּל אֶל־יְהוָה … וַיָּחָם בְּשַׂר הַיָּלֶד … וַיְזוֹרֵר הַנַּעַר עַד־שֶׁבַע פְּעָמִים וַיִּפְקַח הַנַּעַר אֶת־עֵינָיו",
+"gloss": "and he shut the door behind the two of them and prayed to YHWH … and the flesh of the child grew warm … and the boy sneezed seven times and the boy opened his eyes",
+"claim": "The narrator states that Elisha found the boy dead on his bed, shut the door, prayed to YHWH, lay on the child mouth to mouth, eyes to eyes, hands to hands until his flesh warmed, and after walking and stretching again the boy sneezed seven times and opened his eyes; Elisha gave the mother her son and she bowed at his feet.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "the upper room at Shunem",
+"links": [
+{
+"ref": "1Kgs.17.21",
+"type": "callback",
+"note": "prophet stretching on a dead child (וַיִּתְמֹדֵד / וַיִּגְהַר) and prayer to YHWH, child restored to the mother",
+"to": [
+"1Kgs.17.19a"
+]
+}
+],
+"divergence": "Ketiv כפו, qere כַּפָּיו (4:34).",
+"keyTerms": [
+{
+"lemma": "פָּלַל",
+"gloss": "pray"
+},
+{
+"lemma": "חָמַם",
+"gloss": "grow warm"
+},
+{
+"lemma": "זָרַר",
+"gloss": "sneeze"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Kgs.4.32a -> 1Kgs.17.21: וַיִּגְהַר"
+]
+},
+{
+"id": "2Kgs.4.38a",
+"ref": "2Kgs.4.38",
+"end": "2Kgs.4.41",
+"heb": "מָוֶת בַּסִּיר אִישׁ הָאֱלֹהִים … וּקְחוּ־קֶמַח וַיַּשְׁלֵךְ אֶל־הַסִּיר … וְלֹא הָיָה דָּבָר רָע בַּסִּיר",
+"gloss": "death is in the pot, man of God … and take flour; and he threw it into the pot … and there was no harmful thing in the pot",
+"claim": "The narrator states that during famine at Gilgal one of the sons of the prophets gathered wild gourds unknowingly into the stew; when they cried 'death in the pot', Elisha threw flour in and nothing harmful remained.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain introducing direct speech with wayyomer"
+},
+"setting": "Gilgal during famine",
+"flag": {
+"reason": "פַּקֻּעֹת שָׂדֶה and גֶּפֶן שָׂדֶה identify a plant uncertainly (wild gourd/colocynth)."
+},
+"keyTerms": [
+{
+"lemma": "סִיר",
+"gloss": "pot"
+},
+{
+"lemma": "פַּקֻּעֹת",
+"gloss": "gourds"
+},
+{
+"lemma": "קֶמַח",
+"gloss": "flour"
+}
+]
+},
+{
+"id": "2Kgs.4.42a",
+"ref": "2Kgs.4.42",
+"end": "2Kgs.4.44",
+"heb": "תֵּן לָעָם וְיֹאכֵלוּ כִּי כֹה אָמַר יְהוָה אָכֹל וְהוֹתֵר וַיִּתֵּן לִפְנֵיהֶם וַיֹּאכְלוּ וַיּוֹתִרוּ כִּדְבַר יְהוָה",
+"gloss": "give to the people and let them eat, for thus said YHWH: eating and leaving over; and he set before them and they ate and left over, according to the word of YHWH",
+"claim": "A man from Baal-shalishah brings Elisha twenty barley loaves of first fruits and fresh grain; to his servant's objection about a hundred men Elisha answers in YHWH's name that they will eat and have some left, and the narrator states that they ate and left over according to YHWH's word.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Elisha"
+},
+"addressee": "his servant",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "miracle story with oracle and fulfilment notice",
+"criterion": "messenger formula with infinitives absolute and kidvar YHWH notice"
+},
+"setting": "Gilgal region; Baal-shalishah",
+"links": [
+{
+"ref": "2Kgs.4.43",
+"type": "fulfillment",
+"note": "internal: אָכֹל וְהוֹתֵר / וַיֹּאכְלוּ וַיּוֹתִרוּ כִּדְבַר יְהוָה",
+"to": []
+}
+],
+"flag": {
+"reason": "כַּרְמֶל בְּצִקְלֹנוֹ: צִקְלוֹן is a hapax (sack?), uncertain."
+},
+"keyTerms": [
+{
+"lemma": "בִּכּוּרִים",
+"gloss": "first fruits"
+},
+{
+"lemma": "יָתַר",
+"gloss": "leave over"
+},
+{
+"lemma": "לֶחֶם",
+"gloss": "bread"
+}
+]
+},
+{
+"id": "2Kgs.5.1a",
+"ref": "2Kgs.5.1",
+"end": "2Kgs.5.1",
+"heb": "וְנַעֲמָן שַׂר־צְבָא מֶלֶךְ־אֲרָם הָיָה אִישׁ גָּדוֹל לִפְנֵי אֲדֹנָיו וּנְשֻׂא פָנִים … כִּי־בוֹ נָתַן־יְהוָה תְּשׁוּעָה לַאֲרָם וְהָאִישׁ הָיָה גִּבּוֹר חַיִל מְצֹרָע",
+"gloss": "And Naaman, commander of the army of the king of Aram, was a great man before his lord and lifted of face, for by him YHWH had given victory to Aram; and the man was a mighty warrior, leprous",
+"claim": "The narrator states that Naaman, Aram's army commander, was great and esteemed before his king because YHWH had given victory to Aram through him, and that he was a mighty warrior afflicted with skin disease.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Naaman",
+"ref": "2Kgs.5.1",
+"note": "a great man before his lord, highly regarded, a mighty warrior"
+}
+],
+"subject": [
+"history_geography",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative exposition",
+"criterion": "nominal and qatal clauses introducing a new figure before the wayyiqtol chain"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"ambiguity": "The text does not say over whom YHWH gave Aram victory.",
+"keyTerms": [
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "victory, deliverance"
+},
+{
+"lemma": "צָרַע",
+"gloss": "be leprous"
+}
+]
+},
+{
+"id": "2Kgs.5.2a",
+"ref": "2Kgs.5.2",
+"end": "2Kgs.5.4",
+"heb": "וַאֲרָם יָצְאוּ גְדוּדִים וַיִּשְׁבּוּ מֵאֶרֶץ יִשְׂרָאֵל נַעֲרָה קְטַנָּה וַתְּהִי לִפְנֵי אֵשֶׁת נַעֲמָן … וַתֹּאמֶר אֶל־גְּבִרְתָּהּ אַחֲלֵי אֲדֹנִי לִפְנֵי הַנָּבִיא אֲשֶׁר בְּשֹׁמְרוֹן אָז יֶאֱסֹף אֹתוֹ מִצָּרַעְתּוֹ",
+"gloss": "And Aram had gone out in raiding bands and captured from the land of Israel a little girl, and she was before the wife of Naaman … And she said to her mistress: Would that my lord were before the prophet who is in Samaria; then he would gather him from his leprosy",
+"claim": "The narrator states that an Israelite girl taken captive by Aramean raiders served Naaman's wife and told her that the prophet in Samaria would cure Naaman; Naaman reported this to his lord.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"keyTerms": [
+{
+"lemma": "נַעֲרָה",
+"gloss": "girl"
+},
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "אָסַף",
+"gloss": "gather, cure"
+}
+]
+},
+{
+"id": "2Kgs.5.5a",
+"ref": "2Kgs.5.5",
+"end": "2Kgs.5.7",
+"heb": "וַיָּבֵא הַסֵּפֶר אֶל־מֶלֶךְ יִשְׂרָאֵל לֵאמֹר וְעַתָּה כְּבוֹא הַסֵּפֶר הַזֶּה אֵלֶיךָ הִנֵּה שָׁלַחְתִּי אֵלֶיךָ אֶת־נַעֲמָן עַבְדִּי וַאֲסַפְתּוֹ מִצָּרַעְתּוֹ … וַיֹּאמֶר הַאֱלֹהִים אָנִי לְהָמִית וּלְהַחֲיוֹת",
+"gloss": "And he brought the letter to the king of Israel, saying: And now, when this letter comes to you, behold, I have sent to you Naaman my servant, and you shall gather him from his leprosy … And he said: Am I God, to put to death and to make alive?",
+"claim": "The narrator states that the king of Aram sent Naaman with silver, gold, garments and a letter asking the king of Israel to cure him; the king of Israel tore his garments, asking whether he is God to kill and make alive, and suspected a pretext for a quarrel.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"divergence": "Gold 'six thousand' with no unit named in MT; the letter text is cited only from 'and now', implying an omitted greeting.",
+"ambiguity": "The king of Israel is unnamed in this episode.",
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "letter"
+},
+{
+"lemma": "מוּת",
+"gloss": "put to death"
+},
+{
+"lemma": "חָיָה",
+"gloss": "make alive"
+}
+]
+},
+{
+"id": "2Kgs.5.8a",
+"ref": "2Kgs.5.8",
+"end": "2Kgs.5.10",
+"heb": "וַיְהִי כִּשְׁמֹעַ אֱלִישָׁע אִישׁ־הָאֱלֹהִים כִּי־קָרַע מֶלֶךְ־יִשְׂרָאֵל אֶת־בְּגָדָיו וַיִּשְׁלַח אֶל־הַמֶּלֶךְ לֵאמֹר לָמָּה קָרַעְתָּ … יָבֹא־נָא אֵלַי וְיֵדַע כִּי יֵשׁ נָבִיא בְּיִשְׂרָאֵל … וַיִּשְׁלַח אֵלָיו אֱלִישָׁע מַלְאָךְ לֵאמֹר הָלוֹךְ וְרָחַצְתָּ שֶׁבַע־פְּעָמִים בַּיַּרְדֵּן וְיָשֹׁב בְּשָׂרְךָ לְךָ וּטְהָר",
+"gloss": "And when Elisha the man of God heard … why have you torn your garments? Let him come to me, and he shall know that there is a prophet in Israel … And Elisha sent to him a messenger, saying: Go and wash seven times in the Jordan, and your flesh shall return to you and be clean",
+"claim": "The narrator states that Elisha asked the king to send Naaman to him so that he would know there is a prophet in Israel, and then through a messenger told Naaman to wash seven times in the Jordan to be cleansed.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"divergence": "Ketiv בסוסו (singular 'his horse') with qere בסוסיו ('his horses') in 5:9.",
+"keyTerms": [
+{
+"lemma": "נָבִיא",
+"gloss": "prophet"
+},
+{
+"lemma": "רָחַץ",
+"gloss": "wash"
+},
+{
+"lemma": "טָהֵר",
+"gloss": "be clean"
+}
+]
+},
+{
+"id": "2Kgs.5.11a",
+"ref": "2Kgs.5.11",
+"end": "2Kgs.5.13",
+"heb": "וַיִּקְצֹף נַעֲמָן וַיֵּלַךְ וַיֹּאמֶר הִנֵּה אָמַרְתִּי אֵלַי יֵצֵא יָצוֹא וְעָמַד וְקָרָא בְּשֵׁם־יְהוָה אֱלֹהָיו וְהֵנִיף יָדוֹ אֶל־הַמָּקוֹם וְאָסַף הַמְּצֹרָע … הֲלֹא טוֹב אבנה וּפַרְפַּר נַהֲרוֹת דַּמֶּשֶׂק מִכֹּל מֵימֵי יִשְׂרָאֵל הֲלֹא־אֶרְחַץ בָּהֶם וְטָהָרְתִּי וַיִּפֶן וַיֵּלֶךְ בְּחֵמָה … וַיִּגְּשׁוּ עֲבָדָיו וַיְדַבְּרוּ אֵלָיו וַיֹּאמְרוּ אָבִי דָּבָר גָּדוֹל הַנָּבִיא דִּבֶּר אֵלֶיךָ הֲלוֹא תַעֲשֶׂה וְאַף כִּי־אָמַר אֵלֶיךָ רְחַץ וּטְהָר",
+"gloss": "And Naaman was angry and went and said: Behold, I said to myself, he will surely come out and stand and call on the name of YHWH his God and wave his hand over the place and gather the leper … Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel? … his servants said: My father, had the prophet spoken a great thing to you, would you not do it? How much more when he said to you, Wash and be clean",
+"claim": "The narrator recounts that Naaman left in anger, having expected the prophet to call on YHWH and wave his hand, and claiming the rivers of Damascus better than all the waters of Israel; his servants argued that he should obey the simpler command.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"priority": {
+"kind": "ranking",
+"heb": "הֲלֹא טוֹב אבנה וּפַרְפַּר נַהֲרוֹת דַּמֶּשֶׂק מִכֹּל מֵימֵי יִשְׂרָאֵל",
+"note": "Naaman ranks the rivers of Damascus above all the waters of Israel; his servants argue a fortiori (וְאַף כִּי) from a great command to a small one."
+},
+"divergence": "Ketiv אבנה, qere אמנה (Amanah) for the river name in 5:12.",
+"keyTerms": [
+{
+"lemma": "קָצַף",
+"gloss": "be angry"
+},
+{
+"lemma": "נָהָר",
+"gloss": "river"
+},
+{
+"lemma": "טָהֵר",
+"gloss": "be clean"
+}
+]
+},
+{
+"id": "2Kgs.5.14a",
+"ref": "2Kgs.5.14",
+"end": "2Kgs.5.15",
+"heb": "וַיֵּרֶד וַיִּטְבֹּל בַּיַּרְדֵּן שֶׁבַע פְּעָמִים כִּדְבַר אִישׁ הָאֱלֹהִים וַיָּשָׁב בְּשָׂרוֹ כִּבְשַׂר נַעַר קָטֹן וַיִּטְהָר … וַיֹּאמֶר הִנֵּה־נָא יָדַעְתִּי כִּי אֵין אֱלֹהִים בְּכָל־הָאָרֶץ כִּי אִם־בְּיִשְׂרָאֵל",
+"gloss": "And he went down and dipped in the Jordan seven times according to the word of the man of God, and his flesh returned like the flesh of a little boy, and he was clean … and he said: Behold, now I know that there is no God in all the earth except in Israel",
+"claim": "The narrator states that Naaman dipped seven times as the man of God had said and was cleansed; Naaman then declares that there is no God in all the earth except in Israel, and offers a gift.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"links": [
+{
+"ref": "2Kgs.5.8",
+"type": "back_reference",
+"note": "fulfils Elisha's aim וְיֵדַע כִּי יֵשׁ נָבִיא בְּיִשְׂרָאֵל with יָדַעְתִּי כִּי אֵין אֱלֹהִים",
+"to": [
+"2Kgs.5.8a"
+]
+},
+{
+"ref": "2Kgs.5.10",
+"type": "fulfillment",
+"note": "washing seven times (שֶׁבַע פְּעָמִים) and return of flesh (וְיָשֹׁב בְּשָׂרְךָ / וַיָּשָׁב בְּשָׂרוֹ)",
+"to": [
+"2Kgs.5.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "טָבַל",
+"gloss": "dip"
+},
+{
+"lemma": "אֱלֹהִים",
+"gloss": "God"
+},
+{
+"lemma": "יָדַע",
+"gloss": "know"
+}
+]
+},
+{
+"id": "2Kgs.5.16a",
+"ref": "2Kgs.5.16",
+"end": "2Kgs.5.16",
+"heb": "וַיֹּאמֶר חַי־יְהוָה אֲשֶׁר־עָמַדְתִּי לְפָנָיו אִם־אֶקָּח וַיִּפְצַר־בּוֹ לָקַחַת וַיְמָאֵן",
+"gloss": "And he said: As YHWH lives, before whom I have stood, I will not take. And he urged him to take, and he refused",
+"claim": "Elisha swears by YHWH, before whom he stands, that he will not take Naaman's gift, and persists in refusing.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Naaman",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "oath formula",
+"criterion": "חַי־יְהוָה with conditional אִם expressing a negative oath"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"links": [
+{
+"ref": "1Kgs.17.1",
+"type": "formula",
+"note": "חַי־יְהוָה ... אֲשֶׁר עָמַדְתִּי לְפָנָיו, also used by Elijah",
+"to": [
+"1Kgs.17.1a"
+]
+},
+{
+"ref": "2Kgs.3.14",
+"type": "formula",
+"note": "same oath formula on Elisha's lips",
+"to": [
+"2Kgs.3.13a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חַי",
+"gloss": "living"
+},
+{
+"lemma": "לָקַח",
+"gloss": "take"
+}
+]
+},
+{
+"id": "2Kgs.5.17a",
+"ref": "2Kgs.5.17",
+"end": "2Kgs.5.19",
+"heb": "וַיֹּאמֶר נַעֲמָן וָלֹא יֻתַּן־נָא לְעַבְדְּךָ מַשָּׂא צֶמֶד־פְּרָדִים אֲדָמָה כִּי לוֹא־יַעֲשֶׂה עוֹד עַבְדְּךָ עֹלָה וָזֶבַח לֵאלֹהִים אֲחֵרִים כִּי אִם־לַיהוָה … לַדָּבָר הַזֶּה יִסְלַח יְהוָה לְעַבְדֶּךָ בְּבוֹא אֲדֹנִי בֵית־רִמּוֹן לְהִשְׁתַּחֲוֺת שָׁמָּה וְהוּא נִשְׁעָן עַל־יָדִי וְהִשְׁתַּחֲוֵיתִי בֵּית רִמֹּן … וַיֹּאמֶר לוֹ לֵךְ לְשָׁלוֹם",
+"gloss": "And Naaman said: If not, let there be given to your servant a load of a pair of mules of earth, for your servant will no longer make burnt offering and sacrifice to other gods, but only to YHWH … In this thing may YHWH pardon your servant: when my lord comes into the house of Rimmon to bow down there … And he said to him: Go in peace",
+"claim": "Naaman asks for two mule-loads of earth, declaring he will sacrifice to no god but YHWH, and asks YHWH's pardon for bowing in the house of Rimmon when attending his master; Elisha tells him to go in peace.",
+"speaker": {
+"type": "human",
+"name": "Naaman",
+"mediator": null
+},
+"addressee": "Elisha",
+"subject": [
+"god_nature",
+"humanity",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aram and Israel; Naaman's journey from Damascus to Samaria and the Jordan; reign of the king of Israel unnamed",
+"divergence": "5:18 has consonantal נא in יִסְלַח־נא without vowels in WLC.",
+"metaCandidate": "Hadad-Rimmon cult at Damascus (Rimmon as epithet of the storm god Hadad)",
+"ambiguity": "Whether 'go in peace' (5:19) grants the requested pardon is not stated.",
+"keyTerms": [
+{
+"lemma": "אֲדָמָה",
+"gloss": "earth, soil"
+},
+{
+"lemma": "סָלַח",
+"gloss": "pardon"
+},
+{
+"lemma": "חָוָה",
+"gloss": "bow down"
+}
+]
+},
+{
+"id": "2Kgs.5.20a",
+"ref": "2Kgs.5.20",
+"end": "2Kgs.5.24",
+"heb": "וַיֹּאמֶר גֵּיחֲזִי נַעַר אֱלִישָׁע אִישׁ־הָאֱלֹהִים הִנֵּה חָשַׂךְ אֲדֹנִי אֶת־נַעֲמָן הָאֲרַמִּי הַזֶּה מִקַּחַת מִיָּדוֹ אֵת אֲשֶׁר־הֵבִיא חַי־יְהוָה כִּי־אִם־רַצְתִּי אַחֲרָיו וְלָקַחְתִּי מֵאִתּוֹ מְאוּמָה … וַיֹּאמֶר שָׁלוֹם אֲדֹנִי שְׁלָחַנִי לֵאמֹר הִנֵּה עַתָּה זֶה בָּאוּ אֵלַי שְׁנֵי־נְעָרִים מֵהַר אֶפְרַיִם מִבְּנֵי הַנְּבִיאִים תְּנָה־נָּא לָהֶם כִּכַּר־כֶּסֶף וּשְׁתֵּי חֲלִפוֹת בְּגָדִים",
+"gloss": "And Gehazi the servant of Elisha the man of God said: Behold, my lord has spared Naaman this Aramean from taking from his hand what he brought; as YHWH lives, I will surely run after him and take something from him … And he said: All is well; my lord has sent me, saying: Behold, just now two young men from the hill country of Ephraim of the sons of the prophets have come to me; give them a talent of silver and two changes of garments",
+"claim": "The narrator states that Gehazi pursued Naaman, falsely claimed Elisha had sent him to request silver and garments for two sons of the prophets, received two talents and garments, and hid them in the house.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Gehazi",
+"of": "Elisha",
+"ref": "2Kgs.5.20",
+"note": "claims his master 'spared' the Aramean by not taking his gift"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "after Naaman's departure, near the hill (עֹפֶל) by Elisha's house",
+"divergence": "Hapax חֲרִטִים ('bags') in 5:23.",
+"keyTerms": [
+{
+"lemma": "חָשַׂךְ",
+"gloss": "spare, withhold"
+},
+{
+"lemma": "כִּכָּר",
+"gloss": "talent"
+},
+{
+"lemma": "פָּקַד",
+"gloss": "deposit"
+}
+]
+},
+{
+"id": "2Kgs.5.25a",
+"ref": "2Kgs.5.25",
+"end": "2Kgs.5.27",
+"heb": "וַיֹּאמֶר אֵלָיו לֹא־לִבִּי הָלַךְ כַּאֲשֶׁר הָפַךְ־אִישׁ מֵעַל מֶרְכַּבְתּוֹ לִקְרָאתֶךָ … הַעֵת לָקַחַת אֶת־הַכֶּסֶף וְלָקַחַת בְּגָדִים וְזֵיתִים וּכְרָמִים וְצֹאן וּבָקָר וַעֲבָדִים וּשְׁפָחוֹת … וְצָרַעַת נַעֲמָן תִּדְבַּק־בְּךָ וּבְזַרְעֲךָ לְעוֹלָם וַיֵּצֵא מִלְּפָנָיו מְצֹרָע כַּשָּׁלֶג",
+"gloss": "And he said to him: Did not my heart go when a man turned from upon his chariot to meet you? Is it a time to take the silver and to take garments and olive groves and vineyards and flocks and cattle and male and female servants? And the leprosy of Naaman shall cling to you and to your seed forever. And he went out from before him leprous like snow",
+"claim": "Elisha tells Gehazi that his heart was present when Naaman met him, rebukes the taking of silver, and pronounces that Naaman's leprosy will cling to Gehazi and his offspring forever; the narrator states Gehazi left leprous as snow.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Gehazi",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "Gehazi",
+"ref": "2Kgs.5.26",
+"note": "rebukes him for taking silver at such a time"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Elisha's house after Gehazi's return",
+"divergence": "Ketiv מאן, qere מֵאַיִן ('from where') in 5:25.",
+"flag": {
+"reason": "The syntax of לֹא־לִבִּי הָלַךְ (5:26) is elliptical: whether a question ('did not my heart go') or statement is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "צָרַעַת",
+"gloss": "leprosy"
+},
+{
+"lemma": "דָּבַק",
+"gloss": "cling"
+},
+{
+"lemma": "לֵב",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "2Kgs.6.1a",
+"ref": "2Kgs.6.1",
+"end": "2Kgs.6.7",
+"heb": "וַיֹּאמְרוּ בְנֵי־הַנְּבִיאִים אֶל־אֱלִישָׁע הִנֵּה־נָא הַמָּקוֹם אֲשֶׁר אֲנַחְנוּ יֹשְׁבִים שָׁם לְפָנֶיךָ צַר מִמֶּנּוּ … וַיְהִי הָאֶחָד מַפִּיל הַקּוֹרָה וְאֶת־הַבַּרְזֶל נָפַל אֶל־הַמָּיִם וַיִּצְעַק וַיֹּאמֶר אֲהָהּ אֲדֹנִי וְהוּא שָׁאוּל … וַיִּקְצָב־עֵץ וַיַּשְׁלֶךְ־שָׁמָּה וַיָּצֶף הַבַּרְזֶל",
+"gloss": "And the sons of the prophets said to Elisha: Behold now, the place where we dwell before you is too narrow for us … And as one was felling the beam, the iron fell into the water, and he cried out and said: Alas, my lord, and it was borrowed … and he cut a stick and threw it there, and the iron floated",
+"claim": "The narrator states that while the sons of the prophets cut timber at the Jordan to enlarge their dwelling, a borrowed axe-head fell into the water, and Elisha threw in a stick and made the iron float.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "the Jordan; the community of the sons of the prophets with Elisha",
+"keyTerms": [
+{
+"lemma": "בַּרְזֶל",
+"gloss": "iron"
+},
+{
+"lemma": "צוּף",
+"gloss": "float"
+},
+{
+"lemma": "שָׁאַל",
+"gloss": "borrow"
+}
+]
+},
+{
+"id": "2Kgs.6.8a",
+"ref": "2Kgs.6.8",
+"end": "2Kgs.6.12",
+"heb": "וַיִּשְׁלַח אִישׁ הָאֱלֹהִים אֶל־מֶלֶךְ יִשְׂרָאֵל לֵאמֹר הִשָּׁמֶר מֵעֲבֹר הַמָּקוֹם הַזֶּה כִּי־שָׁם אֲרָם נְחִתִּים … וַיֹּאמֶר אַחַד מֵעֲבָדָיו לוֹא אֲדֹנִי הַמֶּלֶךְ כִּי־אֱלִישָׁע הַנָּבִיא אֲשֶׁר בְּיִשְׂרָאֵל יַגִּיד לְמֶלֶךְ יִשְׂרָאֵל אֶת־הַדְּבָרִים אֲשֶׁר תְּדַבֵּר בַּחֲדַר מִשְׁכָּבֶךָ",
+"gloss": "And the man of God sent to the king of Israel, saying: Beware of passing this place, for there Aram are going down … And one of his servants said: No, my lord the king, but Elisha the prophet who is in Israel tells the king of Israel the words that you speak in your bedchamber",
+"claim": "The narrator states that Elisha repeatedly warned the king of Israel of Aramean camp positions; an Aramean servant tells his king that Elisha reports even the words spoken in his bedroom.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "servant of the king of Aram",
+"of": "Elisha",
+"ref": "2Kgs.6.12",
+"note": "Elisha the prophet tells the king of Israel words spoken in the Aramean king's bedchamber"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Aramean-Israelite war, unnamed kings",
+"divergence": "6:10 ketiv והזהירה, qere וְהִזְהִירוֹ; 6:8 תַּחֲנֹתִי is unusual (often emended to 'you shall hide/go down').",
+"flag": {
+"reason": "The form תַּחֲנֹתִי (6:8) is uncertain ('my encampment')."
+},
+"keyTerms": [
+{
+"lemma": "שָׁמַר",
+"gloss": "beware"
+},
+{
+"lemma": "נָגַד",
+"gloss": "tell"
+},
+{
+"lemma": "חֶדֶר",
+"gloss": "chamber"
+}
+]
+},
+{
+"id": "2Kgs.6.13a",
+"ref": "2Kgs.6.13",
+"end": "2Kgs.6.17",
+"heb": "וַיֹּאמֶר נַעֲרוֹ אֵלָיו אֲהָהּ אֲדֹנִי אֵיכָה נַעֲשֶׂה … וַיֹּאמֶר אַל־תִּירָא כִּי רַבִּים אֲשֶׁר אִתָּנוּ מֵאֲשֶׁר אוֹתָם … וַיִּתְפַּלֵּל אֱלִישָׁע וַיֹּאמַר יְהוָה פְּקַח־נָא אֶת־עֵינָיו וְיִרְאֶה וַיִּפְקַח יְהוָה אֶת־עֵינֵי הַנַּעַר וַיַּרְא וְהִנֵּה הָהָר מָלֵא סוּסִים וְרֶכֶב אֵשׁ סְבִיבֹת אֱלִישָׁע",
+"gloss": "And his servant said to him: Alas, my lord, what shall we do? And he said: Do not fear, for more are those who are with us than those with them. And Elisha prayed and said: YHWH, open his eyes that he may see. And YHWH opened the eyes of the young man, and he saw, and behold, the mountain was full of horses and chariots of fire around Elisha",
+"claim": "When the Aramean force surrounds Dothan, Elisha tells his servant that those with them outnumber the enemy, and prays; the narrator states YHWH opened the servant's eyes to see the mountain full of fiery horses and chariots around Elisha.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Dothan, surrounded by night",
+"priority": {
+"kind": "ranking",
+"heb": "רַבִּים אֲשֶׁר אִתָּנוּ מֵאֲשֶׁר אוֹתָם",
+"note": "Elisha states that those with them are more than those with the enemy."
+},
+"links": [
+{
+"ref": "2Kgs.2.11",
+"type": "callback",
+"note": "רֶכֶב־אֵשׁ וְסוּסֵי אֵשׁ at Elijah's taking up; here סוּסִים וְרֶכֶב אֵשׁ",
+"to": [
+"2Kgs.2.11a"
+]
+}
+],
+"metaCandidate": "Dothan (Tell Dothan) excavations",
+"keyTerms": [
+{
+"lemma": "פָּקַח",
+"gloss": "open (eyes)"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariotry"
+},
+{
+"lemma": "אֵשׁ",
+"gloss": "fire"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Kgs.6.13a -> 2Kgs.2.11: סוּסִים וְרֶכֶב אֵשׁ"
+]
+},
+{
+"id": "2Kgs.6.18a",
+"ref": "2Kgs.6.18",
+"end": "2Kgs.6.23",
+"heb": "וַיִּתְפַּלֵּל אֱלִישָׁע אֶל־יְהוָה וַיֹּאמַר הַךְ־נָא אֶת־הַגּוֹי־הַזֶּה בַּסַּנְוֵרִים וַיַּכֵּם בַּסַּנְוֵרִים כִּדְבַר אֱלִישָׁע … וַיִּפְקַח יְהוָה אֶת־עֵינֵיהֶם וַיִּרְאוּ וְהִנֵּה בְּתוֹךְ שֹׁמְרוֹן … וַיֹּאמֶר לֹא תַכֶּה הַאֲשֶׁר שָׁבִיתָ בְּחַרְבְּךָ וּבְקַשְׁתְּךָ אַתָּה מַכֶּה שִׂים לֶחֶם וָמַיִם לִפְנֵיהֶם וְיֹאכְלוּ וְיִשְׁתּוּ וְיֵלְכוּ אֶל־אֲדֹנֵיהֶם … וְלֹא־יָסְפוּ עוֹד גְּדוּדֵי אֲרָם לָבוֹא בְּאֶרֶץ יִשְׂרָאֵל",
+"gloss": "And Elisha prayed to YHWH and said: Strike this nation with blindness; and he struck them with blindness according to the word of Elisha … and YHWH opened their eyes and they saw, and behold, in the midst of Samaria … And he said: You shall not strike; set bread and water before them that they may eat and drink and go to their lord … And the raiding bands of Aram no longer came into the land of Israel",
+"claim": "The narrator states that YHWH struck the Aramean force with blindness at Elisha's prayer, Elisha led them into Samaria where their eyes were opened, forbade the king to kill them and had them fed and sent home; Aramean raids then ceased.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "king of Israel",
+"of": "Elisha",
+"ref": "2Kgs.6.21",
+"note": "addresses him as 'my father'"
+}
+],
+"subject": [
+"god_nature",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "from Dothan to Samaria",
+"links": [
+{
+"ref": "Gen.19.11",
+"type": "callback",
+"note": "rare word בַּסַּנְוֵרִים, striking a hostile crowd",
+"to": [
+"Gen.19.9a"
+]
+}
+],
+"flag": {
+"reason": "סַנְוֵרִים is a rare word (also Gen 19:11); its sense, blinding versus confusion of sight, is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "סַנְוֵרִים",
+"gloss": "blindness"
+},
+{
+"lemma": "כָּרָה",
+"gloss": "feast"
+},
+{
+"lemma": "גְּדוּד",
+"gloss": "raiding band"
+}
+]
+},
+{
+"id": "2Kgs.6.24a",
+"ref": "2Kgs.6.24",
+"end": "2Kgs.6.29",
+"heb": "וַיְהִי אַחֲרֵי־כֵן וַיִּקְבֹּץ בֶּן־הֲדַד מֶלֶךְ־אֲרָם אֶת־כָּל־מַחֲנֵהוּ וַיַּעַל וַיָּצַר עַל־שֹׁמְרוֹן … וַיְהִי רָעָב גָּדוֹל בְּשֹׁמְרוֹן וְהִנֵּה צָרִים עָלֶיהָ עַד הֱיוֹת רֹאשׁ־חֲמוֹר בִּשְׁמֹנִים כֶּסֶף וְרֹבַע הַקַּב חרי יונים בַּחֲמִשָּׁה־כָסֶף … וַתֹּאמֶר הָאִשָּׁה הַזֹּאת אָמְרָה אֵלַי תְּנִי אֶת־בְּנֵךְ וְנֹאכְלֶנּוּ הַיּוֹם וְאֶת־בְּנִי נֹאכַל מָחָר … וַנְּבַשֵּׁל אֶת־בְּנִי וַנֹּאכְלֵהוּ",
+"gloss": "And after this Ben-Hadad king of Aram gathered all his camp and went up and besieged Samaria. And there was a great famine in Samaria … until a donkey's head was at eighty of silver and a quarter of a qab of dove's dung at five of silver … This woman said to me: Give your son and let us eat him today, and my son we will eat tomorrow. And we boiled my son and ate him",
+"claim": "The narrator states that Ben-Hadad besieged Samaria, causing a famine with extreme prices; a woman tells the king that she and another woman boiled and ate her son and the other then hid hers.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria under siege by Ben-Hadad",
+"divergence": "Ketiv חרי יונים ('dove dung'), qere דִּבְיוֹנִים.",
+"metaCandidate": "Aramean kings named Ben-Hadad/Bar-Hadad (Zakkur stele; Melqart stele)",
+"flag": {
+"reason": "The ketiv/qere חרי יונים / דביונים may name a plant or food rather than literal dung."
+},
+"keyTerms": [
+{
+"lemma": "מָצוֹר",
+"gloss": "siege"
+},
+{
+"lemma": "רָעָב",
+"gloss": "famine"
+},
+{
+"lemma": "בָּשַׁל",
+"gloss": "boil"
+}
+]
+},
+{
+"id": "2Kgs.6.30a",
+"ref": "2Kgs.6.30",
+"end": "2Kgs.6.33",
+"heb": "וַיֹּאמֶר כֹּה־יַעֲשֶׂה־לִּי אֱלֹהִים וְכֹה יוֹסִף אִם־יַעֲמֹד רֹאשׁ אֱלִישָׁע בֶּן־שָׁפָט עָלָיו הַיּוֹם … וְהוּא אָמַר אֶל־הַזְּקֵנִים הַרְּאִיתֶם כִּי־שָׁלַח בֶּן־הַמְרַצֵּחַ הַזֶּה לְהָסִיר אֶת־רֹאשִׁי … וַיֹּאמֶר הִנֵּה־זֹאת הָרָעָה מֵאֵת יְהוָה מָה־אוֹחִיל לַיהוָה עוֹד",
+"gloss": "And he said: Thus may God do to me and more, if the head of Elisha son of Shaphat stays on him today … Have you seen that this son of a murderer has sent to remove my head? … And he said: Behold, this evil is from YHWH; why should I wait for YHWH any longer?",
+"claim": "The king, wearing sackcloth, swears to behead Elisha; Elisha tells the elders the 'son of a murderer' has sent to take his head and orders the door barred; the messenger (or king) declares the evil is from YHWH and asks why he should wait for YHWH further.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "king of Israel",
+"ref": "2Kgs.6.32",
+"note": "calls him בֶּן־הַמְרַצֵּחַ, son of a murderer"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria; Elisha in his house with the elders",
+"ambiguity": "The speaker of 6:33 is grammatically the messenger (הַמַּלְאָךְ), though 7:2 implies the king is present.",
+"flag": {
+"reason": "Many read הַמַּלְאָךְ in 6:33 as הַמֶּלֶךְ (the king); the speaker is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "שַׂק",
+"gloss": "sackcloth"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil, disaster"
+},
+{
+"lemma": "יָחַל",
+"gloss": "wait"
+}
+]
+},
+{
+"id": "2Kgs.7.1a",
+"ref": "2Kgs.7.1",
+"end": "2Kgs.7.2",
+"heb": "וַיֹּאמֶר אֱלִישָׁע שִׁמְעוּ דְּבַר־יְהוָה כֹּה אָמַר יְהוָה כָּעֵת מָחָר סְאָה־סֹלֶת בְּשֶׁקֶל וְסָאתַיִם שְׂעֹרִים בְּשֶׁקֶל בְּשַׁעַר שֹׁמְרוֹן … וַיַּעַן הַשָּׁלִישׁ אֲשֶׁר־לַמֶּלֶךְ נִשְׁעָן עַל־יָדוֹ אֶת־אִישׁ הָאֱלֹהִים וַיֹּאמַר הִנֵּה יְהוָה עֹשֶׂה אֲרֻבּוֹת בַּשָּׁמַיִם הֲיִהְיֶה הַדָּבָר הַזֶּה וַיֹּאמֶר הִנְּכָה רֹאֶה בְּעֵינֶיךָ וּמִשָּׁם לֹא תֹאכֵל",
+"gloss": "And Elisha said: Hear the word of YHWH. Thus says YHWH: About this time tomorrow a seah of fine flour for a shekel and two seahs of barley for a shekel in the gate of Samaria … Behold, YHWH is making windows in the heavens; could this thing be? And he said: Behold, you will see it with your eyes, but from there you will not eat",
+"claim": "YHWH declares through Elisha that by tomorrow flour and barley will sell cheaply in Samaria's gate; when the king's officer scoffs, Elisha tells him he will see it but not eat of it.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "Elisha"
+},
+"addressee": "the king and those present; the officer",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "the officer",
+"ref": "2Kgs.7.2",
+"note": "sentenced to see but not eat for doubting YHWH's word"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "כֹּה אָמַר יְהוָה introducing a dated prediction, followed by a personal sentence"
+},
+"setting": "besieged Samaria",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "סְאָה",
+"gloss": "seah"
+},
+{
+"lemma": "אֲרֻבָּה",
+"gloss": "window"
+}
+]
+},
+{
+"id": "2Kgs.7.3a",
+"ref": "2Kgs.7.3",
+"end": "2Kgs.7.8",
+"heb": "וְאַרְבָּעָה אֲנָשִׁים הָיוּ מְצֹרָעִים פֶּתַח הַשָּׁעַר וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ מָה אֲנַחְנוּ יֹשְׁבִים פֹּה עַד־מָתְנוּ … וַאדֹנָי הִשְׁמִיעַ אֶת־מַחֲנֵה אֲרָם קוֹל רֶכֶב קוֹל סוּס קוֹל חַיִל גָּדוֹל וַיֹּאמְרוּ אִישׁ אֶל־אָחִיו הִנֵּה שָׂכַר־עָלֵינוּ מֶלֶךְ יִשְׂרָאֵל אֶת־מַלְכֵי הַחִתִּים וְאֶת־מַלְכֵי מִצְרַיִם לָבוֹא עָלֵינוּ … וַיָּקוּמוּ וַיָּנוּסוּ בַנֶּשֶׁף",
+"gloss": "And four men were lepers at the entrance of the gate, and they said each to his neighbour: Why are we sitting here until we die? … And the Lord had made the camp of Aram hear a sound of chariotry, a sound of horses, a sound of a great army, and they said one to another: Behold, the king of Israel has hired against us the kings of the Hittites and the kings of Egypt to come against us. And they arose and fled at dusk",
+"claim": "The narrator states that four lepers went to the Aramean camp and found it empty, because the Lord had made the Arameans hear the sound of a great army, so that they fled believing Israel had hired Hittite and Egyptian kings; the lepers ate and hid plunder.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "outside the gate of Samaria and the Aramean camp at dusk",
+"metaCandidate": "Neo-Hittite (Syro-Hittite) kingdoms and Egypt in the 9th century BCE",
+"keyTerms": [
+{
+"lemma": "קוֹל",
+"gloss": "sound"
+},
+{
+"lemma": "שָׂכַר",
+"gloss": "hire"
+},
+{
+"lemma": "נוּס",
+"gloss": "flee"
+}
+]
+},
+{
+"id": "2Kgs.7.9a",
+"ref": "2Kgs.7.9",
+"end": "2Kgs.7.15",
+"heb": "וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ לֹא־כֵן אֲנַחְנוּ עֹשִׂים הַיּוֹם הַזֶּה יוֹם־בְּשֹׂרָה הוּא וַאֲנַחְנוּ מַחְשִׁים וְחִכִּינוּ עַד־אוֹר הַבֹּקֶר וּמְצָאָנוּ עָווֹן … וַיָּקָם הַמֶּלֶךְ לַיְלָה וַיֹּאמֶר אֶל־עֲבָדָיו אַגִּידָה־נָּא לָכֶם אֵת אֲשֶׁר־עָשׂוּ לָנוּ אֲרָם יָדְעוּ כִּי־רְעֵבִים אֲנַחְנוּ וַיֵּצְאוּ מִן־הַמַּחֲנֶה לְהֵחָבֵה בהשדה … וַיֵּלְכוּ אַחֲרֵיהֶם עַד־הַיַּרְדֵּן וְהִנֵּה כָל־הַדֶּרֶךְ מְלֵאָה בְגָדִים וְכֵלִים אֲשֶׁר־הִשְׁלִיכוּ אֲרָם בהחפזם וַיָּשֻׁבוּ הַמַּלְאָכִים וַיַּגִּדוּ לַמֶּלֶךְ",
+"gloss": "And they said each to his neighbour: We are not doing right; this day is a day of good news and we are silent; if we wait until morning light, guilt will find us … I will tell you what Aram has done to us; they know that we are hungry and have gone out from the camp to hide in the field … And they went after them to the Jordan, and behold, the whole way was full of garments and vessels which Aram had thrown away in their haste",
+"claim": "The lepers decide they would incur guilt by keeping silent and report to the gate; the king suspects an ambush, and scouts find the way to the Jordan strewn with discarded Aramean equipment.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria at night; road to the Jordan",
+"divergence": "7:12 בהשדה (qere הַשָּׂדֶה); 7:15 ketiv בהחפזם, qere בְּחָפְזָם; 7:13 MT repeats the clause אֲשֶׁר נִשְׁאֲרוּ־בָהּ הִנָּם כְּכָל־הֲמוֹן יִשְׂרָאֵל, apparently a dittography, absent in some versions.",
+"flag": {
+"reason": "7:13 contains a duplicated clause in MT (ketiv ההמון), making the officer's sentence syntactically difficult."
+},
+"keyTerms": [
+{
+"lemma": "בְּשׂוֹרָה",
+"gloss": "good news"
+},
+{
+"lemma": "עָוֹן",
+"gloss": "guilt"
+},
+{
+"lemma": "חָפַז",
+"gloss": "hurry"
+}
+]
+},
+{
+"id": "2Kgs.7.16a",
+"ref": "2Kgs.7.16",
+"end": "2Kgs.7.20",
+"heb": "וַיֵּצֵא הָעָם וַיָּבֹזּוּ אֵת מַחֲנֵה אֲרָם וַיְהִי סְאָה־סֹלֶת בְּשֶׁקֶל וְסָאתַיִם שְׂעֹרִים בְּשֶׁקֶל כִּדְבַר יְהוָה … וְהַמֶּלֶךְ הִפְקִיד אֶת־הַשָּׁלִישׁ אֲשֶׁר־נִשְׁעָן עַל־יָדוֹ עַל־הַשַּׁעַר וַיִּרְמְסֻהוּ הָעָם בַּשַּׁעַר וַיָּמֹת כַּאֲשֶׁר דִּבֶּר אִישׁ הָאֱלֹהִים אֲשֶׁר דִּבֶּר בְּרֶדֶת הַמֶּלֶךְ אֵלָיו … וַיְהִי־לוֹ כֵּן וַיִּרְמְסוּ אֹתוֹ הָעָם בַּשַּׁעַר וַיָּמֹת",
+"gloss": "And the people went out and plundered the camp of Aram, and a seah of fine flour was at a shekel and two seahs of barley at a shekel, according to the word of YHWH. And the king appointed the officer on whose hand he leaned over the gate, and the people trampled him in the gate and he died, as the man of God had spoken … And it was so to him; the people trampled him in the gate and he died",
+"claim": "The narrator states that the prices fell exactly according to the word of YHWH, and that the officer who doubted was trampled to death in the gate as the man of God had said, repeating both the prediction and the officer's objection.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "fulfilment notice",
+"criterion": "כִּדְבַר יְהוָה and כַּאֲשֶׁר דִּבֶּר with verbatim recapitulation of the oracle"
+},
+"setting": "gate of Samaria",
+"links": [
+{
+"ref": "2Kgs.7.1",
+"type": "fulfillment",
+"note": "סְאָה־סֹלֶת בְּשֶׁקֶל וְסָאתַיִם שְׂעֹרִים בְּשֶׁקֶל",
+"to": [
+"2Kgs.7.1a"
+]
+},
+{
+"ref": "2Kgs.7.2",
+"type": "fulfillment",
+"note": "הִנְּכָה רֹאֶה בְּעֵינֶיךָ וּמִשָּׁם לֹא תֹאכֵל repeated in 7:19",
+"to": [
+"2Kgs.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "רָמַס",
+"gloss": "trample"
+}
+]
+},
+{
+"id": "2Kgs.8.1a",
+"ref": "2Kgs.8.1",
+"end": "2Kgs.8.3",
+"heb": "וֶאֱלִישָׁע דִּבֶּר אֶל־הָאִשָּׁה אֲשֶׁר־הֶחֱיָה אֶת־בְּנָהּ לֵאמֹר קוּמִי וּלְכִי אתי וּבֵיתֵךְ וְגוּרִי בַּאֲשֶׁר תָּגוּרִי כִּי־קָרָא יְהוָה לָרָעָב וְגַם־בָּא אֶל־הָאָרֶץ שֶׁבַע שָׁנִים … וַתָּקָם הָאִשָּׁה וַתַּעַשׂ כִּדְבַר אִישׁ הָאֱלֹהִים וַתֵּלֶךְ הִיא וּבֵיתָהּ וַתָּגָר בְּאֶרֶץ־פְּלִשְׁתִּים שֶׁבַע שָׁנִים",
+"gloss": "And Elisha had spoken to the woman whose son he had revived, saying: Arise and go, you and your household, and sojourn wherever you can sojourn, for YHWH has called for the famine, and it will also come upon the land seven years. And the woman arose and did according to the word of the man of God … and sojourned in the land of the Philistines seven years",
+"claim": "The narrator states that Elisha told the woman whose son he had revived that YHWH had summoned a seven-year famine, and that she sojourned seven years in Philistia, returning afterward to appeal to the king for her house and field.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Israel and the land of the Philistines, seven years",
+"links": [
+{
+"ref": "2Kgs.4.35",
+"type": "back_reference",
+"note": "אֲשֶׁר־הֶחֱיָה אֶת־בְּנָהּ refers to the Shunammite's son revived in ch. 4",
+"to": [
+"2Kgs.4.32a"
+]
+}
+],
+"divergence": "Ketiv אתי, qere אַתְּ ('you', fem.) in 8:1.",
+"keyTerms": [
+{
+"lemma": "רָעָב",
+"gloss": "famine"
+},
+{
+"lemma": "גּוּר",
+"gloss": "sojourn"
+},
+{
+"lemma": "קָרָא",
+"gloss": "call"
+}
+]
+},
+{
+"id": "2Kgs.8.4a",
+"ref": "2Kgs.8.4",
+"end": "2Kgs.8.6",
+"heb": "וְהַמֶּלֶךְ מְדַבֵּר אֶל־גֵּחֲזִי נַעַר אִישׁ־הָאֱלֹהִים לֵאמֹר סַפְּרָה־נָּא לִי אֵת כָּל־הַגְּדֹלוֹת אֲשֶׁר־עָשָׂה אֱלִישָׁע … וַיְהִי הוּא מְסַפֵּר לַמֶּלֶךְ אֵת אֲשֶׁר־הֶחֱיָה אֶת־הַמֵּת וְהִנֵּה הָאִשָּׁה אֲשֶׁר־הֶחֱיָה אֶת־בְּנָהּ צֹעֶקֶת אֶל־הַמֶּלֶךְ עַל־בֵּיתָהּ וְעַל־שָׂדָהּ וַיֹּאמֶר גֵּחֲזִי אֲדֹנִי הַמֶּלֶךְ זֹאת הָאִשָּׁה וְזֶה־בְּנָהּ אֲשֶׁר־הֶחֱיָה אֱלִישָׁע … וַיִּתֶּן־לָהּ הַמֶּלֶךְ סָרִיס אֶחָד לֵאמֹר הָשֵׁיב אֶת־כָּל־אֲשֶׁר־לָהּ וְאֵת כָּל־תְּבוּאֹת הַשָּׂדֶה מִיּוֹם עָזְבָה אֶת־הָאָרֶץ וְעַד־עָתָּה",
+"gloss": "And the king was speaking to Gehazi the servant of the man of God, saying: Recount to me all the great things that Elisha has done … this is the woman and this is her son whom Elisha revived … and the king gave her an official, saying: Restore all that was hers and all the produce of the field from the day she left the land until now",
+"claim": "The narrator states that as Gehazi recounted Elisha's great deeds to the king, the woman whose son Elisha revived appeared; the king restored her property and the produce of her field.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "the king",
+"of": "Elisha",
+"ref": "2Kgs.8.4",
+"note": "asks to hear 'all the great things' Elisha did"
+}
+],
+"subject": [
+"humanity",
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "the king's court, after the famine",
+"keyTerms": [
+{
+"lemma": "גְּדֹלוֹת",
+"gloss": "great deeds"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "restore"
+},
+{
+"lemma": "תְּבוּאָה",
+"gloss": "produce"
+}
+]
+},
+{
+"id": "2Kgs.8.7a",
+"ref": "2Kgs.8.7",
+"end": "2Kgs.8.10",
+"heb": "וַיָּבֹא אֱלִישָׁע דַּמֶּשֶׂק וּבֶן־הֲדַד מֶלֶךְ־אֲרָם חֹלֶה … וַיֹּאמֶר הַמֶּלֶךְ אֶל־חֲזָהאֵל קַח בְּיָדְךָ מִנְחָה וְלֵךְ לִקְרַאת אִישׁ הָאֱלֹהִים וְדָרַשְׁתָּ אֶת־יְהוָה מֵאוֹתוֹ לֵאמֹר הַאֶחְיֶה מֵחֳלִי זֶה … וַיֹּאמֶר אֵלָיו אֱלִישָׁע לֵךְ אֱמָר־לא חָיֹה תִחְיֶה וְהִרְאַנִי יְהוָה כִּי־מוֹת יָמוּת",
+"gloss": "And Elisha came to Damascus, and Ben-Hadad king of Aram was sick … And the king said to Hazael: Take in your hand a gift and go to meet the man of God and inquire of YHWH through him, saying: Shall I live from this sickness? … And Elisha said to him: Go, say to him [not/to him]: You shall surely live; but YHWH has shown me that he shall surely die",
+"claim": "The narrator states that sick Ben-Hadad sent Hazael with forty camel-loads of gifts to inquire of YHWH through Elisha; Elisha replied with the words 'you shall surely live' while stating YHWH had shown him the king would surely die.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Damascus",
+"divergence": "Ketiv לא ('not'), qere לוֹ ('to him') in 8:10: ketiv reads 'say: you shall not live', qere 'say to him: you shall surely live'.",
+"metaCandidate": "Hazael of Damascus in Assyrian records (Shalmaneser III: 'Hazael son of nobody'); Tel Dan Stele",
+"flag": {
+"reason": "The ketiv/qere in 8:10 reverses the sense of Elisha's message to Ben-Hadad."
+},
+"keyTerms": [
+{
+"lemma": "דָּרַשׁ",
+"gloss": "inquire"
+},
+{
+"lemma": "רָאָה",
+"gloss": "show (hiphil)"
+},
+{
+"lemma": "חָלִי",
+"gloss": "sickness"
+}
+]
+},
+{
+"id": "2Kgs.8.11a",
+"ref": "2Kgs.8.11",
+"end": "2Kgs.8.13",
+"heb": "וַיַּעֲמֵד אֶת־פָּנָיו וַיָּשֶׂם עַד־בֹּשׁ וַיֵּבְךְּ אִישׁ הָאֱלֹהִים … וַיֹּאמֶר חֲזָאֵל מַדּוּעַ אֲדֹנִי בֹכֶה וַיֹּאמֶר כִּי־יָדַעְתִּי אֵת אֲשֶׁר־תַּעֲשֶׂה לִבְנֵי יִשְׂרָאֵל רָעָה מִבְצְרֵיהֶם תְּשַׁלַּח בָּאֵשׁ וּבַחֻרֵיהֶם בַּחֶרֶב תַּהֲרֹג וְעֹלְלֵיהֶם תְּרַטֵּשׁ וְהָרֹתֵיהֶם תְּבַקֵּעַ … וַיֹּאמֶר חֲזָהאֵל כִּי מָה עַבְדְּךָ הַכֶּלֶב כִּי יַעֲשֶׂה הַדָּבָר הַגָּדוֹל הַזֶּה וַיֹּאמֶר אֱלִישָׁע הִרְאַנִי יְהוָה אֹתְךָ מֶלֶךְ עַל־אֲרָם",
+"gloss": "And he fixed his face and set it until shame, and the man of God wept. And Hazael said: Why does my lord weep? And he said: Because I know the evil you will do to the sons of Israel: their fortresses you will send into fire, their young men you will kill with the sword, their infants you will dash to pieces, and their pregnant women you will rip open … YHWH has shown me you as king over Aram",
+"claim": "Elisha weeps and tells Hazael he knows the atrocities Hazael will commit against Israel; to Hazael's self-deprecating question he answers that YHWH has shown him Hazael as king over Aram.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Hazael",
+"evaluations": [
+{
+"evaluator": "Hazael",
+"of": "Hazael",
+"ref": "2Kgs.8.13",
+"note": "calls himself 'your servant the dog'"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Damascus",
+"links": [
+{
+"ref": "1Kgs.19.15",
+"type": "back_reference",
+"note": "Elijah commanded to anoint חֲזָאֵל לְמֶלֶךְ עַל־אֲרָם",
+"to": [
+"1Kgs.19.15a"
+]
+}
+],
+"ambiguity": "The subject of 'fixed his face' in 8:11 (Elisha or Hazael) is not specified.",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "בָּכָה",
+"gloss": "weep"
+},
+{
+"lemma": "רָאָה",
+"gloss": "show"
+}
+]
+},
+{
+"id": "2Kgs.8.14a",
+"ref": "2Kgs.8.14",
+"end": "2Kgs.8.15",
+"heb": "וַיֹּאמֶר לוֹ מָה־אָמַר לְךָ אֱלִישָׁע וַיֹּאמֶר אָמַר לִי חָיֹה תִחְיֶה … וַיְהִי מִמָּחֳרָת וַיִּקַּח הַמַּכְבֵּר וַיִּטְבֹּל בַּמַּיִם וַיִּפְרֹשׂ עַל־פָּנָיו וַיָּמֹת וַיִּמְלֹךְ חֲזָהאֵל תַּחְתָּיו",
+"gloss": "And he said: He said to me, You shall surely live. And on the next day he took the cloth and dipped it in water and spread it over his face, and he died, and Hazael reigned in his place",
+"claim": "The narrator states that Hazael reported to Ben-Hadad only 'you shall surely live', and the next day spread a soaked cloth over the king's face so that he died, and Hazael became king.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Damascus",
+"metaCandidate": "Assyrian annals of Shalmaneser III on Hazael's usurpation",
+"ambiguity": "The subject of 'took the cloth' is grammatically unstated; the succession implies Hazael.",
+"keyTerms": [
+{
+"lemma": "מַכְבֵּר",
+"gloss": "cloth"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+}
+]
+},
+{
+"id": "2Kgs.8.16a",
+"ref": "2Kgs.8.16",
+"end": "2Kgs.8.19",
+"heb": "וּבִשְׁנַת חָמֵשׁ לְיוֹרָם בֶּן־אַחְאָב מֶלֶךְ יִשְׂרָאֵל וִיהוֹשָׁפָט מֶלֶךְ יְהוּדָה מָלַךְ יְהוֹרָם בֶּן־יְהוֹשָׁפָט מֶלֶךְ יְהוּדָה … וַיֵּלֶךְ בְּדֶרֶךְ מַלְכֵי יִשְׂרָאֵל כַּאֲשֶׁר עָשׂוּ בֵּית אַחְאָב כִּי בַּת־אַחְאָב הָיְתָה־לּוֹ לְאִשָּׁה וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה … וְלֹא־אָבָה יְהוָה לְהַשְׁחִית אֶת־יְהוּדָה לְמַעַן דָּוִד עַבְדּוֹ כַּאֲשֶׁר אָמַר־לוֹ לָתֵת לוֹ נִיר לְבָנָיו כָּל־הַיָּמִים",
+"gloss": "And in the fifth year of Joram son of Ahab king of Israel, and Jehoshaphat king of Judah, Jehoram son of Jehoshaphat king of Judah began to reign … And he walked in the way of the kings of Israel as the house of Ahab did, for a daughter of Ahab was his wife, and he did evil in the eyes of YHWH. And YHWH was not willing to destroy Judah for the sake of David his servant, as he had said to him to give him a lamp for his sons all the days",
+"claim": "The narrator dates Jehoram of Judah's accession, gives his age and eight-year reign, judges him evil for following the house of Ahab through his marriage to Ahab's daughter, and states YHWH would not destroy Judah for David's sake, according to his promise of a lamp.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehoram of Judah",
+"ref": "2Kgs.8.18",
+"note": "did evil in the eyes of YHWH, walking in the way of the house of Ahab"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Judah, Jerusalem, mid-9th century",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן דָּוִד עַבְדּוֹ",
+"gloss": "for the sake of David his servant",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "1Kgs.11.36",
+"type": "back_reference",
+"note": "לְמַעַן הֱיוֹת־נִיר לְדָוִיד ... כָּל־הַיָּמִים",
+"to": [
+"1Kgs.11.34a"
+]
+},
+{
+"ref": "1Kgs.15.4",
+"type": "formula",
+"note": "נָתַן יְהוָה ... לוֹ נִיר",
+"to": [
+"1Kgs.15.3a"
+]
+},
+{
+"ref": "2Sam.7.15",
+"type": "back_reference",
+"note": "כַּאֲשֶׁר אָמַר־לוֹ points to YHWH's word to David",
+"to": [
+"2Sam.7.14a"
+]
+}
+],
+"divergence": "The words וִיהוֹשָׁפָט מֶלֶךְ יְהוּדָה in 8:16 are lacking in some LXX and Syriac witnesses.",
+"flag": {
+"reason": "8:16 names Jehoshaphat as king of Judah at Jehoram's accession; the syntax (possible coregency or dittography) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "נִיר",
+"gloss": "lamp"
+},
+{
+"lemma": "שָׁחַת",
+"gloss": "destroy"
+},
+{
+"lemma": "עֶבֶד",
+"gloss": "servant"
+}
+]
+},
+{
+"id": "2Kgs.8.20a",
+"ref": "2Kgs.8.20",
+"end": "2Kgs.8.22",
+"heb": "בְּיָמָיו פָּשַׁע אֱדוֹם מִתַּחַת יַד־יְהוּדָה וַיַּמְלִכוּ עֲלֵיהֶם מֶלֶךְ … וַיַּעֲבֹר יוֹרָם צָעִירָה וְכָל־הָרֶכֶב עִמּוֹ וַיְהִי־הוּא קָם לַיְלָה וַיַּכֶּה אֶת־אֱדוֹם הַסֹּבֵיב אֵלָיו וְאֵת שָׂרֵי הָרֶכֶב וַיָּנָס הָעָם לְאֹהָלָיו … וַיִּפְשַׁע אֱדוֹם מִתַּחַת יַד־יְהוּדָה עַד הַיּוֹם הַזֶּה אָז תִּפְשַׁע לִבְנָה בָּעֵת הַהִיא",
+"gloss": "In his days Edom rebelled from under the hand of Judah and made a king over themselves … And Joram crossed to Zair and all the chariotry with him, and he arose by night and struck Edom who surrounded him … and the people fled to their tents. And Edom rebelled from under the hand of Judah until this day; then Libnah rebelled at that time",
+"claim": "The narrator states that Edom revolted from Judah and set up its own king, that Joram's night action at Zair did not reverse this, and that Edom remains independent 'until this day'; Libnah also revolted.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Edom and the Judean border; narrator's present 'until this day'",
+"metaCandidate": "Edomite statehood and Iron Age Edom (Bozrah); location of Zair",
+"flag": {
+"reason": "8:21 is syntactically obscure: whether Joram broke out of encirclement or defeated Edom is unclear."
+},
+"keyTerms": [
+{
+"lemma": "פָּשַׁע",
+"gloss": "rebel"
+},
+{
+"lemma": "אֱדוֹם",
+"gloss": "Edom"
+}
+]
+},
+{
+"id": "2Kgs.8.23a",
+"ref": "2Kgs.8.23",
+"end": "2Kgs.8.24",
+"heb": "וְיֶתֶר דִּבְרֵי יוֹרָם וְכָל־אֲשֶׁר עָשָׂה הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יְהוּדָה … וַיִּשְׁכַּב יוֹרָם עִם־אֲבֹתָיו וַיִּקָּבֵר עִם־אֲבֹתָיו בְּעִיר דָּוִד וַיִּמְלֹךְ אֲחַזְיָהוּ בְנוֹ תַּחְתָּיו",
+"gloss": "And the rest of the words of Joram and all that he did, are they not written in the book of the words of the days of the kings of Judah? And Joram lay with his fathers and was buried with his fathers in the city of David, and Ahaziah his son reigned in his place",
+"claim": "The narrator refers the reader to the book of the chronicles of the kings of Judah for Joram's further acts and records his burial in the city of David and Ahaziah's succession.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Jerusalem",
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "דִּבְרֵי הַיָּמִים",
+"gloss": "annals"
+}
+]
+},
+{
+"id": "2Kgs.8.25a",
+"ref": "2Kgs.8.25",
+"end": "2Kgs.8.27",
+"heb": "בִּשְׁנַת שְׁתֵּים־עֶשְׂרֵה שָׁנָה לְיוֹרָם בֶּן־אַחְאָב מֶלֶךְ יִשְׂרָאֵל מָלַךְ אֲחַזְיָהוּ בֶן־יְהוֹרָם מֶלֶךְ יְהוּדָה … בֶּן־עֶשְׂרִים וּשְׁתַּיִם שָׁנָה אֲחַזְיָהוּ בְמָלְכוֹ וְשָׁנָה אַחַת מָלַךְ בִּירוּשָׁלִָם וְשֵׁם אִמּוֹ עֲתַלְיָהוּ בַּת־עָמְרִי מֶלֶךְ יִשְׂרָאֵל … וַיֵּלֶךְ בְּדֶרֶךְ בֵּית אַחְאָב וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה כְּבֵית אַחְאָב כִּי חֲתַן בֵּית־אַחְאָב הוּא",
+"gloss": "In the twelfth year of Joram son of Ahab king of Israel Ahaziah son of Jehoram king of Judah began to reign. Ahaziah was twenty-two years old when he began to reign, and he reigned one year in Jerusalem, and his mother's name was Athaliah daughter of Omri king of Israel. And he walked in the way of the house of Ahab and did evil in the eyes of YHWH like the house of Ahab, for he was son-in-law of the house of Ahab",
+"claim": "The narrator dates Ahaziah of Judah's accession, gives his age, one-year reign and mother Athaliah 'daughter of Omri', and judges him evil because he followed and was related by marriage to the house of Ahab.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Ahaziah of Judah",
+"ref": "2Kgs.8.27",
+"note": "did evil in the eyes of YHWH like the house of Ahab"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Jerusalem",
+"links": [
+{
+"ref": "2Kgs.9.29",
+"type": "repetition",
+"note": "alternative synchronism: 11th year of Joram (בִּשְׁנַת אַחַת עֶשְׂרֵה)",
+"to": [
+"2Kgs.9.27a"
+]
+}
+],
+"ambiguity": "בַּת־עָמְרִי may mean daughter or descendant of Omri (8:18 links Jehoram's wife to Ahab).",
+"keyTerms": [
+{
+"lemma": "מָלַךְ",
+"gloss": "reign"
+},
+{
+"lemma": "חָתָן",
+"gloss": "son-in-law"
+},
+{
+"lemma": "רַע",
+"gloss": "evil"
+}
+]
+},
+{
+"id": "2Kgs.8.28a",
+"ref": "2Kgs.8.28",
+"end": "2Kgs.8.29",
+"heb": "וַיֵּלֶךְ אֶת־יוֹרָם בֶּן־אַחְאָב לַמִּלְחָמָה עִם־חֲזָהאֵל מֶלֶךְ־אֲרָם בְּרָמֹת גִּלְעָד וַיַּכּוּ אֲרַמִּים אֶת־יוֹרָם … וַיָּשָׁב יוֹרָם הַמֶּלֶךְ לְהִתְרַפֵּא בְיִזְרְעֶאל מִן־הַמַּכִּים אֲשֶׁר יַכֻּהוּ אֲרַמִּים בָּרָמָה בְּהִלָּחֲמוֹ אֶת־חֲזָהאֵל מֶלֶךְ אֲרָם וַאֲחַזְיָהוּ בֶן־יְהוֹרָם מֶלֶךְ יְהוּדָה יָרַד לִרְאוֹת אֶת־יוֹרָם בֶּן־אַחְאָב בְּיִזְרְעֶאל כִּי־חֹלֶה הוּא",
+"gloss": "And he went with Joram son of Ahab to war against Hazael king of Aram at Ramoth-gilead, and the Arameans struck Joram. And Joram the king returned to be healed in Jezreel … and Ahaziah son of Jehoram king of Judah went down to see Joram son of Ahab in Jezreel, for he was sick",
+"claim": "The narrator states that Ahaziah joined Joram of Israel against Hazael at Ramoth-gilead, that Joram was wounded and withdrew to Jezreel to recover, and that Ahaziah went down to visit him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Ramoth-gilead and Jezreel",
+"links": [
+{
+"ref": "2Kgs.9.15",
+"type": "repetition",
+"note": "near-verbatim לְהִתְרַפֵּא בְיִזְרְעֶאל מִן־הַמַּכִּים אֲשֶׁר יַכֻּהוּ אֲרַמִּים",
+"to": [
+"2Kgs.9.14a"
+]
+}
+],
+"metaCandidate": "Tel Dan Stele (Aramean king claims to have killed [J]oram son of [Ahab] and [Ahaz]iah son of [Jehoram] of the house of David); Jezreel excavations",
+"keyTerms": [
+{
+"lemma": "מַכָּה",
+"gloss": "wound"
+},
+{
+"lemma": "רָפָא",
+"gloss": "heal"
+}
+]
+},
+{
+"id": "2Kgs.9.1a",
+"ref": "2Kgs.9.1",
+"end": "2Kgs.9.3",
+"heb": "וֶאֱלִישָׁע הַנָּבִיא קָרָא לְאַחַד מִבְּנֵי הַנְּבִיאִים וַיֹּאמֶר לוֹ חֲגֹר מָתְנֶיךָ וְקַח פַּךְ הַשֶּׁמֶן הַזֶּה בְּיָדֶךָ וְלֵךְ רָמֹת גִּלְעָד … וְלָקַחְתָּ פַךְ־הַשֶּׁמֶן וְיָצַקְתָּ עַל־רֹאשׁוֹ וְאָמַרְתָּ כֹּה־אָמַר יְהוָה מְשַׁחְתִּיךָ לְמֶלֶךְ אֶל־יִשְׂרָאֵל וּפָתַחְתָּ הַדֶּלֶת וְנַסְתָּה וְלֹא תְחַכֶּה",
+"gloss": "And Elisha the prophet called one of the sons of the prophets and said to him: Gird your loins and take this flask of oil in your hand and go to Ramoth-gilead … and take the flask of oil and pour it on his head and say: Thus says YHWH: I have anointed you king over Israel; and open the door and flee and do not wait",
+"claim": "Elisha commissions one of the sons of the prophets to go to Ramoth-gilead, anoint Jehu son of Jehoshaphat son of Nimshi privately with oil, declare YHWH's anointing of him as king over Israel, and flee.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "one of the sons of the prophets",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "commission with embedded oracle",
+"criterion": "imperative chain with weqatal, enclosing כֹּה־אָמַר יְהוָה"
+},
+"setting": "Ramoth-gilead and Jezreel; Jehu's coup in the reign of Joram",
+"links": [
+{
+"ref": "1Kgs.19.16",
+"type": "fulfillment",
+"note": "YHWH to Elijah: וְאֵת יֵהוּא בֶן־נִמְשִׁי תִּמְשַׁח לְמֶלֶךְ עַל־יִשְׂרָאֵל",
+"to": [
+"1Kgs.19.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "שֶׁמֶן",
+"gloss": "oil"
+},
+{
+"lemma": "פַּךְ",
+"gloss": "flask"
+}
+]
+},
+{
+"id": "2Kgs.9.4a",
+"ref": "2Kgs.9.4",
+"end": "2Kgs.9.6",
+"heb": "וַיָּבֹא וְהִנֵּה שָׂרֵי הַחַיִל יֹשְׁבִים וַיֹּאמֶר דָּבָר לִי אֵלֶיךָ הַשָּׂר … וַיָּקָם וַיָּבֹא הַבַּיְתָה וַיִּצֹק הַשֶּׁמֶן אֶל־רֹאשׁוֹ וַיֹּאמֶר לוֹ כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל מְשַׁחְתִּיךָ לְמֶלֶךְ אֶל־עַם יְהוָה אֶל־יִשְׂרָאֵל",
+"gloss": "And he came, and behold, the commanders of the army were sitting, and he said: I have a word for you, commander … and he poured the oil on his head and said to him: Thus says YHWH God of Israel: I have anointed you king over the people of YHWH, over Israel",
+"claim": "The narrator states that the young prophet found the army commanders, took Jehu inside, poured oil on his head, and declared in YHWH's name that YHWH had anointed him king over YHWH's people Israel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "the young prophet"
+},
+"addressee": "Jehu",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle with messenger formula",
+"criterion": "כֹּה־אָמַר יְהוָה followed by first-person divine qatal מְשַׁחְתִּיךָ"
+},
+"setting": "Ramoth-gilead and Jezreel; Jehu's coup in the reign of Joram",
+"divergence": "9:4 has הַנַּעַר הַנַּעַר הַנָּבִיא, with the doubled noun often read as dittography.",
+"keyTerms": [
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+},
+{
+"lemma": "עַם",
+"gloss": "people"
+}
+]
+},
+{
+"id": "2Kgs.9.7a",
+"ref": "2Kgs.9.7",
+"end": "2Kgs.9.10",
+"heb": "וְהִכִּיתָה אֶת־בֵּית אַחְאָב אֲדֹנֶיךָ וְנִקַּמְתִּי דְּמֵי עֲבָדַי הַנְּבִיאִים וּדְמֵי כָּל־עַבְדֵי יְהוָה מִיַּד אִיזָבֶל … וְאָבַד כָּל־בֵּית אַחְאָב וְהִכְרַתִּי לְאַחְאָב מַשְׁתִּין בְּקִיר וְעָצוּר וְעָזוּב בְּיִשְׂרָאֵל … וְנָתַתִּי אֶת־בֵּית אַחְאָב כְּבֵית יָרָבְעָם בֶּן־נְבָט וּכְבֵית בַּעְשָׁא בֶן־אֲחִיָּה … וְאֶת־אִיזֶבֶל יֹאכְלוּ הַכְּלָבִים בְּחֵלֶק יִזְרְעֶאל וְאֵין קֹבֵר",
+"gloss": "And you shall strike the house of Ahab your lord, and I will avenge the blood of my servants the prophets and the blood of all the servants of YHWH from the hand of Jezebel. And all the house of Ahab shall perish, and I will cut off from Ahab one who urinates against the wall, bond and free in Israel. And I will make the house of Ahab like the house of Jeroboam son of Nebat and like the house of Baasha son of Ahijah. And Jezebel the dogs shall eat in the portion of Jezreel, and none to bury",
+"claim": "YHWH declares through the young prophet that Jehu is to strike the house of Ahab, that YHWH will thereby avenge the blood of his servants the prophets on Jezebel, cut off every male of Ahab's house as he did Jeroboam's and Baasha's, and that dogs will eat Jezebel unburied in Jezreel.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": "the young prophet"
+},
+"addressee": "Jehu",
+"evaluations": [
+{
+"evaluator": "YHWH",
+"of": "Jezebel",
+"ref": "2Kgs.9.7",
+"note": "held responsible for the blood of the prophets and servants of YHWH"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "oracle of judgment",
+"criterion": "first-person divine weqatal chain (נִקַּמְתִּי, הִכְרַתִּי, נָתַתִּי)"
+},
+"setting": "Ramoth-gilead and Jezreel; Jehu's coup in the reign of Joram",
+"links": [
+{
+"ref": "1Kgs.21.21",
+"type": "repetition",
+"note": "וְהִכְרַתִּי לְאַחְאָב מַשְׁתִּין בְּקִיר וְעָצוּר וְעָזוּב בְּיִשְׂרָאֵל",
+"to": [
+"1Kgs.21.20a"
+]
+},
+{
+"ref": "1Kgs.21.22",
+"type": "repetition",
+"note": "כְּבֵית יָרָבְעָם בֶּן־נְבָט וּכְבֵית בַּעְשָׁא בֶן־אֲחִיָּה",
+"to": [
+"1Kgs.21.20a"
+]
+},
+{
+"ref": "1Kgs.21.23",
+"type": "repetition",
+"note": "הַכְּלָבִים יֹאכְלוּ אֶת־אִיזֶבֶל בְּחֵל יִזְרְעֶאל",
+"to": [
+"1Kgs.21.23a"
+]
+},
+{
+"ref": "1Kgs.18.4",
+"type": "back_reference",
+"note": "Jezebel's killing of the prophets of YHWH",
+"to": [
+"1Kgs.18.3a"
+]
+}
+],
+"ambiguity": "Whether the oracle beyond 9:6 (9:7-10a) was spoken by the young prophet only, or expands Elisha's shorter commission in 9:3, is not stated.",
+"keyTerms": [
+{
+"lemma": "נָקַם",
+"gloss": "avenge"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "כָּרַת",
+"gloss": "cut off"
+}
+]
+},
+{
+"id": "2Kgs.9.10a",
+"ref": "2Kgs.9.10",
+"end": "2Kgs.9.13",
+"heb": "וְיֵהוּא יָצָא אֶל־עַבְדֵי אֲדֹנָיו וַיֹּאמֶר לוֹ הֲשָׁלוֹם מַדּוּעַ בָּא־הַמְשֻׁגָּע הַזֶּה אֵלֶיךָ וַיֹּאמֶר אֲלֵיהֶם אַתֶּם יְדַעְתֶּם אֶת־הָאִישׁ וְאֶת־שִׂיחוֹ … וַיֹּאמְרוּ שֶׁקֶר הַגֶּד־נָא לָנוּ וַיֹּאמֶר כָּזֹאת וְכָזֹאת אָמַר אֵלַי לֵאמֹר כֹּה אָמַר יְהוָה מְשַׁחְתִּיךָ לְמֶלֶךְ אֶל־יִשְׂרָאֵל … וַיְמַהֲרוּ וַיִּקְחוּ אִישׁ בִּגְדוֹ וַיָּשִׂימוּ תַחְתָּיו אֶל־גֶּרֶם הַמַּעֲלוֹת וַיִּתְקְעוּ בַּשּׁוֹפָר וַיֹּאמְרוּ מָלַךְ יֵהוּא",
+"gloss": "And Jehu went out to the servants of his lord, and one said to him: Is it well? Why did this madman come to you? And he said to them: You know the man and his talk. And they said: A lie! Tell us now. And he said: Thus and thus he said to me, saying: Thus says YHWH: I have anointed you king over Israel. And they hurried and each took his garment and put it under him on the bare steps, and blew the shofar and said: Jehu is king",
+"claim": "The narrator states that the prophet fled, the officers called him a madman, and when Jehu reported the oracle they spread their garments beneath him, blew the shofar and proclaimed him king.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Jehu's fellow officers",
+"of": "the young prophet",
+"ref": "2Kgs.9.11",
+"note": "call him הַמְשֻׁגָּע הַזֶּה, this madman"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Ramoth-gilead and Jezreel; Jehu's coup in the reign of Joram",
+"flag": {
+"reason": "גֶּרֶם הַמַּעֲלוֹת (9:13) is obscure ('bone/bare of the steps')."
+},
+"keyTerms": [
+{
+"lemma": "מְשֻׁגָּע",
+"gloss": "madman"
+},
+{
+"lemma": "שׁוֹפָר",
+"gloss": "ram's horn"
+},
+{
+"lemma": "מָלַךְ",
+"gloss": "be king"
+}
+]
+},
+{
+"id": "2Kgs.9.14a",
+"ref": "2Kgs.9.14",
+"end": "2Kgs.9.20",
+"heb": "וַיִּתְקַשֵּׁר יֵהוּא בֶּן־יְהוֹשָׁפָט בֶּן־נִמְשִׁי אֶל־יוֹרָם … וַיֹּאמֶר יֵהוּא אִם־יֵשׁ נַפְשְׁכֶם אַל־יֵצֵא פָלִיט מִן־הָעִיר לָלֶכֶת לגיד בְּיִזְרְעֶאל … וַיֹּאמֶר כֹּה־אָמַר הַמֶּלֶךְ הֲשָׁלוֹם וַיֹּאמֶר יֵהוּא מַה־לְּךָ וּלְשָׁלוֹם סֹב אֶל־אַחֲרָי … וְהַמִּנְהָג כְּמִנְהַג יֵהוּא בֶן־נִמְשִׁי כִּי בְשִׁגָּעוֹן יִנְהָג",
+"gloss": "And Jehu son of Jehoshaphat son of Nimshi conspired against Joram … And Jehu said: If it is your will, let no fugitive go out from the city to go and tell in Jezreel … And Jehu said: What have you to do with peace? Turn behind me … and the driving is like the driving of Jehu son of Nimshi, for he drives in madness",
+"claim": "The narrator states that Jehu conspired against Joram, sealed off news, and rode to Jezreel; the two horsemen sent with 'is it peace?' were turned to follow him, and the watchman recognised Jehu by his mad driving.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "the watchman",
+"of": "Jehu",
+"ref": "2Kgs.9.20",
+"note": "drives בְשִׁגָּעוֹן, in madness"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "from Ramoth-gilead to Jezreel",
+"divergence": "9:15 ketiv לגיד, qere לְהַגִּיד.",
+"keyTerms": [
+{
+"lemma": "קָשַׁר",
+"gloss": "conspire"
+},
+{
+"lemma": "שָׁלוֹם",
+"gloss": "peace"
+},
+{
+"lemma": "שִׁגָּעוֹן",
+"gloss": "madness"
+}
+]
+},
+{
+"id": "2Kgs.9.21a",
+"ref": "2Kgs.9.21",
+"end": "2Kgs.9.26",
+"heb": "וַיֹּאמֶר הֲשָׁלוֹם יֵהוּא וַיֹּאמֶר מָה הַשָּׁלוֹם עַד־זְנוּנֵי אִיזֶבֶל אִמְּךָ וּכְשָׁפֶיהָ הָרַבִּים … וַיהוָה נָשָׂא עָלָיו אֶת־הַמַּשָּׂא הַזֶּה … אִם־לֹא אֶת־דְּמֵי נָבוֹת וְאֶת־דְּמֵי בָנָיו רָאִיתִי אֶמֶשׁ נְאֻם־יְהוָה וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה הַזֹּאת נְאֻם־יְהוָה וְעַתָּה שָׂא הַשְׁלִכֵהוּ בַּחֶלְקָה כִּדְבַר יְהוָה",
+"gloss": "And he said: What peace, while the harlotries of Jezebel your mother and her many sorceries? … and YHWH lifted against him this burden: Surely the blood of Naboth and the blood of his sons I saw yesterday, declares YHWH, and I will repay you in this plot, declares YHWH; and now lift, throw him in the plot according to the word of YHWH",
+"claim": "Jehu answers Joram that there is no peace while Jezebel's harlotries and sorceries continue, shoots Joram, and has his body thrown into Naboth's field, citing an oracle he and Bidkar heard against Ahab in which YHWH said he saw Naboth's and his sons' blood and would repay it in that plot.",
+"speaker": {
+"type": "human",
+"name": "Jehu",
+"mediator": null
+},
+"addressee": "Joram; Bidkar",
+"evaluations": [
+{
+"evaluator": "Jehu",
+"of": "Jezebel",
+"ref": "2Kgs.9.22",
+"note": "charges her with harlotries and many sorceries"
+},
+{
+"evaluator": "Joram",
+"of": "Jehu",
+"ref": "2Kgs.9.23",
+"note": "מִרְמָה, treachery"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "the plot of Naboth the Jezreelite",
+"links": [
+{
+"ref": "1Kgs.21.19",
+"type": "back_reference",
+"note": "YHWH's word against Ahab over Naboth's blood (דַּם־נָבוֹת)",
+"to": [
+"1Kgs.21.17a"
+]
+},
+{
+"ref": "1Kgs.21.29",
+"type": "back_reference",
+"note": "the evil brought in the days of Ahab's son",
+"to": [
+"1Kgs.21.27a"
+]
+}
+],
+"divergence": "9:25 שלשה with consonants only; qere שָׁלִשׁוֹ ('his officer').",
+"flag": {
+"reason": "The oracle quoted in 9:26 mentions Naboth's sons and 'yesterday', which is not in the 1Kgs 21 report; the text is recorded as Jehu's citation."
+},
+"keyTerms": [
+{
+"lemma": "מַשָּׂא",
+"gloss": "burden, oracle"
+},
+{
+"lemma": "דָּם",
+"gloss": "blood"
+},
+{
+"lemma": "שָׁלַם",
+"gloss": "repay"
+},
+{
+"lemma": "זְנוּנִים",
+"gloss": "harlotries"
+}
+]
+},
+{
+"id": "2Kgs.9.27a",
+"ref": "2Kgs.9.27",
+"end": "2Kgs.9.29",
+"heb": "וַאֲחַזְיָה מֶלֶךְ־יְהוּדָה רָאָה וַיָּנָס דֶּרֶךְ בֵּית הַגָּן וַיִּרְדֹּף אַחֲרָיו יֵהוּא וַיֹּאמֶר גַּם־אֹתוֹ הַכֻּהוּ אֶל־הַמֶּרְכָּבָה בְּמַעֲלֵה־גוּר אֲשֶׁר אֶת־יִבְלְעָם וַיָּנָס מְגִדּוֹ וַיָּמָת שָׁם … וַיַּרְכִּבוּ אֹתוֹ עֲבָדָיו יְרוּשָׁלְָמָה וַיִּקְבְּרוּ אֹתוֹ בִקְבֻרָתוֹ עִם־אֲבֹתָיו בְּעִיר דָּוִד … וּבִשְׁנַת אַחַת עֶשְׂרֵה שָׁנָה לְיוֹרָם בֶּן־אַחְאָב מָלַךְ אֲחַזְיָה עַל־יְהוּדָה",
+"gloss": "And Ahaziah king of Judah saw and fled by the way of Beth-haggan, and Jehu pursued him and said: Him also strike in the chariot, at the ascent of Gur which is by Ibleam; and he fled to Megiddo and died there … And in the eleventh year of Joram son of Ahab Ahaziah had become king over Judah",
+"claim": "The narrator states that Jehu had Ahaziah of Judah shot near Ibleam, that he died at Megiddo, was carried to Jerusalem and buried in the city of David, and dates his accession to Joram's eleventh year.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Ibleam, Megiddo, Jerusalem",
+"links": [
+{
+"ref": "2Kgs.8.25",
+"type": "repetition",
+"note": "synchronism differs: twelfth year (שְׁתֵּים־עֶשְׂרֵה) versus eleventh (אַחַת עֶשְׂרֵה)",
+"to": [
+"2Kgs.8.25a"
+]
+}
+],
+"metaCandidate": "Tel Dan Stele (death of Ahaziah); Megiddo stratigraphy",
+"flag": {
+"reason": "The two synchronisms for Ahaziah's accession (8:25, 9:29) differ by one year."
+},
+"keyTerms": [
+{
+"lemma": "נוּס",
+"gloss": "flee"
+},
+{
+"lemma": "קָבַר",
+"gloss": "bury"
+}
+]
+},
+{
+"id": "2Kgs.9.30a",
+"ref": "2Kgs.9.30",
+"end": "2Kgs.9.35",
+"heb": "וַיָּבוֹא יֵהוּא יִזְרְעֶאלָה וְאִיזֶבֶל שָׁמְעָה וַתָּשֶׂם בַּפּוּךְ עֵינֶיהָ וַתֵּיטֶב אֶת־רֹאשָׁהּ וַתַּשְׁקֵף בְּעַד הַחַלּוֹן … וְיֵהוּא בָּא בַשָּׁעַר וַתֹּאמֶר הֲשָׁלוֹם זִמְרִי הֹרֵג אֲדֹנָיו … וַיֹּאמֶר שמטהו וַיִּשְׁמְטוּהָ וַיִּז מִדָּמָהּ אֶל־הַקִּיר וְאֶל־הַסּוּסִים וַיִּרְמְסֶנָּה … וַיֹּאמֶר פִּקְדוּ־נָא אֶת־הָאֲרוּרָה הַזֹּאת וְקִבְרוּהָ כִּי בַת־מֶלֶךְ הִיא",
+"gloss": "And Jehu came to Jezreel, and Jezebel heard and put antimony on her eyes and adorned her head and looked out through the window. And Jehu came in the gate, and she said: Is it peace, Zimri, killer of his lord? … And he said: Throw her down; and they threw her down, and some of her blood spattered on the wall and on the horses, and he trampled her … And he said: Attend to this cursed woman and bury her, for she is a king's daughter",
+"claim": "The narrator states that Jezebel, painted and adorned, greeted Jehu as 'Zimri, murderer of his lord'; at Jehu's order eunuchs threw her down and she was trampled; Jehu ordered the 'cursed woman' buried as a king's daughter, but only her skull, feet and palms were found.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Jezebel",
+"of": "Jehu",
+"ref": "2Kgs.9.31",
+"note": "calls him Zimri, killer of his lord"
+},
+{
+"evaluator": "Jehu",
+"of": "Jezebel",
+"ref": "2Kgs.9.34",
+"note": "הָאֲרוּרָה הַזֹּאת, this cursed woman; yet a king's daughter"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Jezreel gate and palace",
+"links": [
+{
+"ref": "1Kgs.16.10",
+"type": "callback",
+"note": "Zimri who struck his lord Elah: name זִמְרִי",
+"to": [
+"1Kgs.16.8a"
+]
+},
+{
+"ref": "1Kgs.16.31",
+"type": "back_reference",
+"note": "Jezebel daughter of Ethbaal king of the Sidonians (בַּת־מֶלֶךְ)",
+"to": [
+"1Kgs.16.29a"
+]
+}
+],
+"divergence": "9:33 ketiv שמטהו, qere שִׁמְטוּהָ.",
+"keyTerms": [
+{
+"lemma": "פּוּךְ",
+"gloss": "eye-paint"
+},
+{
+"lemma": "אָרוּר",
+"gloss": "cursed"
+},
+{
+"lemma": "חַלּוֹן",
+"gloss": "window"
+}
+]
+},
+{
+"id": "2Kgs.9.36a",
+"ref": "2Kgs.9.36",
+"end": "2Kgs.9.37",
+"heb": "וַיֹּאמֶר דְּבַר־יְהוָה הוּא אֲשֶׁר דִּבֶּר בְּיַד־עַבְדּוֹ אֵלִיָּהוּ הַתִּשְׁבִּי לֵאמֹר בְּחֵלֶק יִזְרְעֶאל יֹאכְלוּ הַכְּלָבִים אֶת־בְּשַׂר אִיזָבֶל … והית נִבְלַת אִיזֶבֶל כְּדֹמֶן עַל־פְּנֵי הַשָּׂדֶה בְּחֵלֶק יִזְרְעֶאל אֲשֶׁר לֹא־יֹאמְרוּ זֹאת אִיזָבֶל",
+"gloss": "And he said: It is the word of YHWH which he spoke by the hand of his servant Elijah the Tishbite, saying: In the portion of Jezreel the dogs shall eat the flesh of Jezebel; and the corpse of Jezebel shall be like dung on the face of the field in the portion of Jezreel, so that they shall not say: This is Jezebel",
+"claim": "Jehu declares that the remains of Jezebel fulfil the word of YHWH spoken through Elijah that dogs would eat her flesh in Jezreel and her corpse would be like dung so that none could say 'this is Jezebel'.",
+"speaker": {
+"type": "human",
+"name": "Jehu",
+"mediator": null
+},
+"addressee": "his men",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "fulfilment citation",
+"criterion": "דְּבַר־יְהוָה הוּא אֲשֶׁר דִּבֶּר בְּיַד־עַבְדּוֹ with quoted oracle (לֵאמֹר)"
+},
+"setting": "Jezreel",
+"links": [
+{
+"ref": "1Kgs.21.23",
+"type": "fulfillment",
+"note": "הַכְּלָבִים יֹאכְלוּ אֶת־אִיזֶבֶל בְּחֵל יִזְרְעֶאל",
+"to": [
+"1Kgs.21.23a"
+]
+},
+{
+"ref": "2Kgs.9.10",
+"type": "fulfillment",
+"note": "וְאֶת־אִיזֶבֶל יֹאכְלוּ הַכְּלָבִים בְּחֵלֶק יִזְרְעֶאל",
+"to": [
+"2Kgs.9.7a",
+"2Kgs.9.10a"
+]
+}
+],
+"divergence": "9:37 ketiv והית, qere וְהָיְתָה; the 'dung' clause is not in the extant 1Kgs 21:23 wording.",
+"ambiguity": "Whether 9:37 continues the quoted oracle or is Jehu's own expansion is not marked.",
+"keyTerms": [
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "נְבֵלָה",
+"gloss": "corpse"
+},
+{
+"lemma": "דֹּמֶן",
+"gloss": "dung"
+}
+]
+},
+{
+"id": "2Kgs.10.1a",
+"ref": "2Kgs.10.1",
+"end": "2Kgs.10.5",
+"heb": "וּלְאַחְאָב שִׁבְעִים בָּנִים בְּשֹׁמְרוֹן וַיִּכְתֹּב יֵהוּא סְפָרִים וַיִּשְׁלַח שֹׁמְרוֹן אֶל־שָׂרֵי יִזְרְעֶאל הַזְּקֵנִים וְאֶל־הָאֹמְנִים אַחְאָב לֵאמֹר … וְעַתָּה כְּבֹא הַסֵּפֶר הַזֶּה אֲלֵיכֶם וְאִתְּכֶם בְּנֵי אֲדֹנֵיכֶם וְאִתְּכֶם הָרֶכֶב וְהַסּוּסִים וְעִיר מִבְצָר וְהַנָּשֶׁק … וּרְאִיתֶם הַטּוֹב וְהַיָּשָׁר מִבְּנֵי אֲדֹנֵיכֶם וְשַׂמְתֶּם עַל־כִּסֵּא אָבִיו וְהִלָּחֲמוּ עַל־בֵּית אֲדֹנֵיכֶם … וַיִּשְׁלַח אֲשֶׁר־עַל־הַבַּיִת וַאֲשֶׁר עַל־הָעִיר וְהַזְּקֵנִים וְהָאֹמְנִים אֶל־יֵהוּא לֵאמֹר עֲבָדֶיךָ אֲנַחְנוּ וְכֹל אֲשֶׁר־תֹּאמַר אֵלֵינוּ נַעֲשֶׂה לֹא־נַמְלִיךְ אִישׁ הַטּוֹב בְּעֵינֶיךָ עֲשֵׂה",
+"gloss": "And Ahab had seventy sons in Samaria, and Jehu wrote letters and sent to Samaria to the officials of Jezreel, the elders, and to the guardians of Ahab, saying: And now, when this letter comes to you … choose the best and most upright of your lord's sons and set him on his father's throne and fight for the house of your lord … and they sent to Jehu saying: We are your servants, and all that you say to us we will do; we will not make anyone king",
+"claim": "The narrator states that Jehu wrote letters challenging the leaders of Samaria to enthrone one of Ahab's seventy sons and fight; fearing him, they submitted as his servants.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria and Jezreel after Jehu's coup",
+"divergence": "10:1 'officials of Jezreel' is often thought corrupt (LXX: of Samaria/the city).",
+"flag": {
+"reason": "The phrase שָׂרֵי יִזְרְעֶאל addressed in Samaria (10:1) is textually difficult."
+},
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "letter"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "כִּסֵּא",
+"gloss": "throne"
+}
+]
+},
+{
+"id": "2Kgs.10.6a",
+"ref": "2Kgs.10.6",
+"end": "2Kgs.10.9",
+"heb": "וַיִּכְתֹּב אֲלֵיהֶם סֵפֶר שֵׁנִית לֵאמֹר אִם־לִי אַתֶּם וּלְקֹלִי אַתֶּם שֹׁמְעִים קְחוּ אֶת־רָאשֵׁי אַנְשֵׁי בְנֵי־אֲדֹנֵיכֶם וּבֹאוּ אֵלַי כָּעֵת מָחָר יִזְרְעֶאלָה … וַיְהִי כְּבֹא הַסֵּפֶר אֲלֵיהֶם וַיִּקְחוּ אֶת־בְּנֵי הַמֶּלֶךְ וַיִּשְׁחֲטוּ שִׁבְעִים אִישׁ וַיָּשִׂימוּ אֶת־רָאשֵׁיהֶם בַּדּוּדִים וַיִּשְׁלְחוּ אֵלָיו יִזְרְעֶאלָה … וַיֹּאמֶר אֶל־כָּל־הָעָם צַדִּקִים אַתֶּם הִנֵּה אֲנִי קָשַׁרְתִּי עַל־אֲדֹנִי וָאֶהְרְגֵהוּ וּמִי הִכָּה אֶת־כָּל־אֵלֶּה",
+"gloss": "And he wrote to them a second letter saying: If you are for me and you listen to my voice, take the heads of the men, the sons of your lord, and come to me at this time tomorrow at Jezreel … And when the letter came to them they took the sons of the king and slaughtered seventy men and put their heads in baskets and sent to him at Jezreel … And he said to all the people: You are righteous; behold, I conspired against my lord and killed him, but who struck all these?",
+"claim": "The narrator states that at Jehu's second letter the Samarian leaders slaughtered Ahab's seventy sons and sent their heads to Jezreel; Jehu displayed them and told the people they were innocent, admitting his conspiracy but asking who killed these.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Jehu",
+"of": "the people",
+"ref": "2Kgs.10.9",
+"note": "צַדִּקִים אַתֶּם, you are righteous/innocent"
+}
+],
+"subject": [
+"history_geography",
+"humanity",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria and the gate of Jezreel",
+"keyTerms": [
+{
+"lemma": "רֹאשׁ",
+"gloss": "head"
+},
+{
+"lemma": "שָׁחַט",
+"gloss": "slaughter"
+},
+{
+"lemma": "צַדִּיק",
+"gloss": "righteous, innocent"
+}
+]
+},
+{
+"id": "2Kgs.10.10a",
+"ref": "2Kgs.10.10",
+"end": "2Kgs.10.11",
+"heb": "דְּעוּ אֵפוֹא כִּי לֹא יִפֹּל מִדְּבַר יְהוָה אַרְצָה אֲשֶׁר־דִּבֶּר יְהוָה עַל־בֵּית אַחְאָב וַיהוָה עָשָׂה אֵת אֲשֶׁר דִּבֶּר בְּיַד עַבְדּוֹ אֵלִיָּהוּ … וַיַּךְ יֵהוּא אֵת כָּל־הַנִּשְׁאָרִים לְבֵית־אַחְאָב בְּיִזְרְעֶאל וְכָל־גְּדֹלָיו וּמְיֻדָּעָיו וְכֹהֲנָיו עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+"gloss": "Know then that nothing of the word of YHWH which YHWH spoke concerning the house of Ahab shall fall to the ground, and YHWH has done what he spoke by the hand of his servant Elijah. And Jehu struck all who remained of the house of Ahab in Jezreel and all his great men and his familiars and his priests, until he left him no survivor",
+"claim": "Jehu declares that no word of YHWH against Ahab's house will fall to the ground and that YHWH has done what he spoke through Elijah; the narrator states Jehu killed all who remained of Ahab's house in Jezreel, his officials, associates and priests, leaving no survivor.",
+"speaker": {
+"type": "human",
+"name": "Jehu",
+"mediator": null
+},
+"addressee": "the people at Jezreel",
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "declaration and narrative",
+"criterion": "imperative דְּעוּ with כִּי-clause, then wayyiqtol"
+},
+"setting": "Jezreel",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד",
+"gloss": "until not leaving him a survivor",
+"class": "result",
+"who": "Jehu"
+}
+],
+"links": [
+{
+"ref": "1Kgs.21.21",
+"type": "fulfillment",
+"note": "word of YHWH against the house of Ahab by Elijah",
+"to": [
+"1Kgs.21.20a"
+]
+},
+{
+"ref": "1Sam.3.19",
+"type": "formula",
+"note": "וְלֹא־הִפִּיל מִכָּל־דְּבָרָיו אָרְצָה, words not falling to the ground",
+"to": [
+"1Sam.3.19a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נָפַל",
+"gloss": "fall"
+},
+{
+"lemma": "דָּבָר",
+"gloss": "word"
+},
+{
+"lemma": "שָׂרִיד",
+"gloss": "survivor"
+}
+]
+},
+{
+"id": "2Kgs.10.12a",
+"ref": "2Kgs.10.12",
+"end": "2Kgs.10.14",
+"heb": "וְיֵהוּא מָצָא אֶת־אֲחֵי אֲחַזְיָהוּ מֶלֶךְ־יְהוּדָה וַיֹּאמֶר מִי אַתֶּם וַיֹּאמְרוּ אֲחֵי אֲחַזְיָהוּ אֲנַחְנוּ וַנֵּרֶד לִשְׁלוֹם בְּנֵי־הַמֶּלֶךְ וּבְנֵי הַגְּבִירָה … וַיֹּאמֶר תִּפְשׂוּם חַיִּים וַיִּתְפְּשׂוּם חַיִּים וַיִּשְׁחָטוּם אֶל־בּוֹר בֵּית־עֵקֶד אַרְבָּעִים וּשְׁנַיִם אִישׁ וְלֹא־הִשְׁאִיר אִישׁ מֵהֶם",
+"gloss": "And Jehu found the brothers of Ahaziah king of Judah and said: Who are you? And they said: We are the brothers of Ahaziah, and we have come down to greet the sons of the king and the sons of the queen mother. And he said: Seize them alive; and they seized them alive and slaughtered them at the pit of Beth-eked, forty-two men, and he did not leave one of them",
+"claim": "The narrator states that on the way to Samaria Jehu met forty-two kinsmen of Ahaziah of Judah coming to greet the royal family and had them slaughtered at the pit of Beth-eked.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Beth-eked of the shepherds, on the way to Samaria",
+"keyTerms": [
+{
+"lemma": "גְּבִירָה",
+"gloss": "queen mother"
+},
+{
+"lemma": "שָׁחַט",
+"gloss": "slaughter"
+},
+{
+"lemma": "בּוֹר",
+"gloss": "pit"
+}
+]
+},
+{
+"id": "2Kgs.10.15a",
+"ref": "2Kgs.10.15",
+"end": "2Kgs.10.17",
+"heb": "וַיִּמְצָא אֶת־יְהוֹנָדָב בֶּן־רֵכָב לִקְרָאתוֹ וַיְבָרְכֵהוּ וַיֹּאמֶר אֵלָיו הֲיֵשׁ אֶת־לְבָבְךָ יָשָׁר כַּאֲשֶׁר לְבָבִי עִם־לְבָבֶךָ וַיֹּאמֶר יְהוֹנָדָב יֵשׁ וָיֵשׁ תְּנָה אֶת־יָדֶךָ … וַיֹּאמֶר לְכָה אִתִּי וּרְאֵה בְּקִנְאָתִי לַיהוָה … וַיָּבֹא שֹׁמְרוֹן וַיַּךְ אֶת־כָּל־הַנִּשְׁאָרִים לְאַחְאָב בְּשֹׁמְרוֹן עַד־הִשְׁמִידוֹ כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר אֶל־אֵלִיָּהוּ",
+"gloss": "And he found Jehonadab son of Rechab coming to meet him, and he blessed him and said to him: Is your heart upright as my heart is with your heart? And Jehonadab said: It is. If it is, give your hand … And he said: Come with me and see my zeal for YHWH … And he came to Samaria and struck all who remained to Ahab in Samaria until he destroyed him, according to the word of YHWH which he spoke to Elijah",
+"claim": "The narrator states that Jehu took Jehonadab son of Rechab into his chariot to witness his 'zeal for YHWH' and in Samaria killed all who remained of Ahab's house, according to YHWH's word to Elijah.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "Jehu",
+"of": "Jehu",
+"ref": "2Kgs.10.16",
+"note": "claims קִנְאָתִי לַיהוָה, my zeal for YHWH"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "road to Samaria; Samaria",
+"links": [
+{
+"ref": "1Kgs.21.21",
+"type": "fulfillment",
+"note": "כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר אֶל־אֵלִיָּהוּ",
+"to": [
+"1Kgs.21.20a"
+]
+},
+{
+"ref": "Jer.35.6",
+"type": "callback",
+"note": "Jonadab son of Rechab (יוֹנָדָב בֶּן־רֵכָב) named as ancestor of the Rechabites",
+"to": [
+"Jer.35.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "קִנְאָה",
+"gloss": "zeal"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "upright"
+},
+{
+"lemma": "שָׁמַד",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "2Kgs.10.18a",
+"ref": "2Kgs.10.18",
+"end": "2Kgs.10.22",
+"heb": "וַיִּקְבֹּץ יֵהוּא אֶת־כָּל־הָעָם וַיֹּאמֶר אֲלֵהֶם אַחְאָב עָבַד אֶת־הַבַּעַל מְעָט יֵהוּא יַעַבְדֶנּוּ הַרְבֵּה … וְעַתָּה כָל־נְבִיאֵי הַבַּעַל כָּל־עֹבְדָיו וְכָל־כֹּהֲנָיו קִרְאוּ אֵלַי אִישׁ אַל־יִפָּקֵד כִּי זֶבַח גָּדוֹל לִי לַבַּעַל כֹּל אֲשֶׁר־יִפָּקֵד לֹא יִחְיֶה וְיֵהוּא עָשָׂה בְעָקְבָּה לְמַעַן הַאֲבִיד אֶת־עֹבְדֵי הַבָּעַל … וַיִּשְׁלַח יֵהוּא בְּכָל־יִשְׂרָאֵל וַיָּבֹאוּ כָּל־עֹבְדֵי הַבַּעַל וְלֹא־נִשְׁאַר אִישׁ אֲשֶׁר לֹא־בָא וַיָּבֹאוּ בֵּית הַבַּעַל וַיִּמָּלֵא בֵית־הַבַּעַל פֶּה לָפֶה",
+"gloss": "And Jehu gathered all the people and said to them: Ahab served Baal a little; Jehu will serve him much. And now call to me all the prophets of Baal, all his servants and all his priests; let no one be missing, for I have a great sacrifice for Baal … And Jehu acted with cunning in order to destroy the servants of Baal … and the house of Baal was filled from end to end",
+"claim": "The narrator states that Jehu falsely announced he would serve Baal more than Ahab and summoned all Baal's prophets, worshippers and priests to a great sacrifice, acting deceitfully in order to destroy them; the house of Baal was filled.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehu",
+"ref": "2Kgs.10.19",
+"note": "acted בְעָקְבָּה, with cunning"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Samaria, house of Baal",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן הַאֲבִיד אֶת־עֹבְדֵי הַבָּעַל",
+"gloss": "in order to destroy the servants of Baal",
+"class": "purpose",
+"who": "Jehu"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "אַחְאָב עָבַד אֶת־הַבַּעַל מְעָט יֵהוּא יַעַבְדֶנּוּ הַרְבֵּה",
+"note": "Jehu's feigned claim that he will serve Baal much more than Ahab did; the narrator marks it as cunning."
+},
+"keyTerms": [
+{
+"lemma": "בַּעַל",
+"gloss": "Baal"
+},
+{
+"lemma": "עָקְבָּה",
+"gloss": "cunning"
+},
+{
+"lemma": "אָבַד",
+"gloss": "destroy"
+}
+]
+},
+{
+"id": "2Kgs.10.23a",
+"ref": "2Kgs.10.23",
+"end": "2Kgs.10.27",
+"heb": "וַיָּבֹא יֵהוּא וִיהוֹנָדָב בֶּן־רֵכָב בֵּית הַבָּעַל וַיֹּאמֶר לְעֹבְדֵי הַבַּעַל חַפְּשׂוּ וּרְאוּ פֶּן־יֶשׁ־פֹּה עִמָּכֶם מֵעַבְדֵי יְהוָה כִּי אִם־עֹבְדֵי הַבַּעַל לְבַדָּם … וַיְהִי כְּכַלֹּתוֹ לַעֲשׂוֹת הָעֹלָה וַיֹּאמֶר יֵהוּא לָרָצִים וְלַשָּׁלִשִׁים בֹּאוּ הַכּוּם אִישׁ אַל־יֵצֵא וַיַּכּוּם לְפִי־חָרֶב וַיַּשְׁלִכוּ הָרָצִים וְהַשָּׁלִשִׁים וַיֵּלְכוּ עַד־עִיר בֵּית־הַבָּעַל … וַיִּתְּצוּ אֵת מַצְּבַת הַבָּעַל וַיִּתְּצוּ אֶת־בֵּית הַבַּעַל וַיְשִׂמֻהוּ למחראות עַד־הַיּוֹם",
+"gloss": "And Jehu and Jehonadab son of Rechab came into the house of Baal, and he said to the servants of Baal: Search and see that there is not here with you any of the servants of YHWH, but only servants of Baal … and when he finished making the burnt offering Jehu said to the runners and officers: Come in, strike them; let no one go out … and they tore down the pillar of Baal and tore down the house of Baal and made it latrines until this day",
+"claim": "The narrator states that Jehu excluded YHWH's servants, set eighty men outside under pain of death, and after the burnt offering had his guards kill all Baal's worshippers, burn the pillars, and demolish the house of Baal, which became latrines 'until this day'.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "house of Baal in Samaria; narrator's present",
+"divergence": "10:27 ketiv למחראות, qere לְמוֹצָאוֹת (euphemism); 10:26 singular suffix וַיִּשְׂרְפוּהָ with plural pillars.",
+"metaCandidate": "Samaria acropolis excavations (no Baal temple identified)",
+"flag": {
+"reason": "עִיר בֵּית־הַבָּעַל (10:25) is obscure ('city/citadel of the house of Baal')."
+},
+"keyTerms": [
+{
+"lemma": "מַצֵּבָה",
+"gloss": "pillar"
+},
+{
+"lemma": "נָתַץ",
+"gloss": "tear down"
+},
+{
+"lemma": "מַחֲרָאָה",
+"gloss": "latrine"
+}
+]
+},
+{
+"id": "2Kgs.10.28a",
+"ref": "2Kgs.10.28",
+"end": "2Kgs.10.31",
+"heb": "וַיַּשְׁמֵד יֵהוּא אֶת־הַבַּעַל מִיִּשְׂרָאֵל … רַק חֲטָאֵי יָרָבְעָם בֶּן־נְבָט אֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל לֹא־סָר יֵהוּא מֵאַחֲרֵיהֶם עֶגְלֵי הַזָּהָב אֲשֶׁר בֵּית־אֵל וַאֲשֶׁר בְּדָן … וַיֹּאמֶר יְהוָה אֶל־יֵהוּא יַעַן אֲשֶׁר־הֱטִיבֹתָ לַעֲשׂוֹת הַיָּשָׁר בְּעֵינַי כְּכֹל אֲשֶׁר בִּלְבָבִי עָשִׂיתָ לְבֵית אַחְאָב בְּנֵי רְבִעִים יֵשְׁבוּ לְךָ עַל־כִּסֵּא יִשְׂרָאֵל … וְיֵהוּא לֹא שָׁמַר לָלֶכֶת בְּתוֹרַת־יְהוָה אֱלֹהֵי־יִשְׂרָאֵל בְּכָל־לְבָבוֹ",
+"gloss": "And Jehu destroyed Baal from Israel. Only the sins of Jeroboam son of Nebat which he caused Israel to sin, Jehu did not turn from after them: the golden calves that were in Bethel and in Dan. And YHWH said to Jehu: Because you have done well in doing what is right in my eyes, according to all that was in my heart you have done to the house of Ahab, sons of the fourth generation shall sit for you on the throne of Israel. And Jehu did not take care to walk in the law of YHWH God of Israel with all his heart",
+"claim": "The narrator states that Jehu eradicated Baal from Israel but kept Jeroboam's golden calves at Bethel and Dan; YHWH tells Jehu that because he did what was right in YHWH's eyes against Ahab's house, his sons to the fourth generation will sit on Israel's throne; yet Jehu did not keep YHWH's law with all his heart.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers; Jehu",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehu",
+"ref": "2Kgs.10.29",
+"note": "did not turn from the sins of Jeroboam"
+},
+{
+"evaluator": "YHWH",
+"of": "Jehu",
+"ref": "2Kgs.10.30",
+"note": "did well in doing what is right in YHWH's eyes against the house of Ahab"
+},
+{
+"evaluator": "narrator",
+"of": "Jehu",
+"ref": "2Kgs.10.31",
+"note": "did not keep to walk in YHWH's law with all his heart"
+}
+],
+"subject": [
+"god_purposes",
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative evaluation with divine speech",
+"criterion": "רַק-restriction and יַעַן-clause giving YHWH's reason"
+},
+"setting": "Israel under Jehu",
+"links": [
+{
+"ref": "1Kgs.12.28",
+"type": "back_reference",
+"note": "עֶגְלֵי זָהָב of Jeroboam at בֵית־אֵל and דָן",
+"to": [
+"1Kgs.12.28a"
+]
+},
+{
+"ref": "2Kgs.15.12",
+"type": "fulfillment",
+"note": "בְּנֵי רְבִיעִים יֵשְׁבוּ לְךָ עַל־כִּסֵּא יִשְׂרָאֵל",
+"to": [
+"2Kgs.15.8a"
+]
+}
+],
+"ambiguity": "The text does not say through whom YHWH spoke to Jehu in 10:30.",
+"keyTerms": [
+{
+"lemma": "יַעַן",
+"gloss": "because"
+},
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "עֵגֶל",
+"gloss": "calf"
+}
+]
+},
+{
+"id": "2Kgs.10.32a",
+"ref": "2Kgs.10.32",
+"end": "2Kgs.10.33",
+"heb": "בַּיָּמִים הָהֵם הֵחֵל יְהוָה לְקַצּוֹת בְּיִשְׂרָאֵל וַיַּכֵּם חֲזָאֵל בְּכָל־גְּבוּל יִשְׂרָאֵל … מִן־הַיַּרְדֵּן מִזְרַח הַשֶּׁמֶשׁ אֵת כָּל־אֶרֶץ הַגִּלְעָד הַגָּדִי וְהָרֻאובֵנִי וְהַמְנַשִּׁי מֵעֲרֹעֵר אֲשֶׁר עַל־נַחַל אַרְנֹן וְהַגִּלְעָד וְהַבָּשָׁן",
+"gloss": "In those days YHWH began to cut off in Israel, and Hazael struck them in all the border of Israel, from the Jordan eastward, all the land of Gilead, the Gadite and the Reubenite and the Manassite, from Aroer which is on the wadi Arnon, and Gilead and Bashan",
+"claim": "The narrator states that YHWH began to reduce Israel, Hazael conquering all Transjordanian territory from Aroer on the Arnon through Gilead and Bashan.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Transjordan in Jehu's reign",
+"metaCandidate": "Tel Dan Stele and Aramean expansion; Mesha Stele (Aroer, Arnon); Shalmaneser III's campaigns against Hazael",
+"keyTerms": [
+{
+"lemma": "קָצָה",
+"gloss": "cut off"
+},
+{
+"lemma": "גְּבוּל",
+"gloss": "border"
+}
+]
+},
+{
+"id": "2Kgs.10.34a",
+"ref": "2Kgs.10.34",
+"end": "2Kgs.10.36",
+"heb": "וְיֶתֶר דִּבְרֵי יֵהוּא וְכָל־אֲשֶׁר עָשָׂה וְכָל־גְּבוּרָתוֹ הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל … וַיִּשְׁכַּב יֵהוּא עִם־אֲבֹתָיו וַיִּקְבְּרוּ אֹתוֹ בְּשֹׁמְרוֹן וַיִּמְלֹךְ יְהוֹאָחָז בְּנוֹ תַּחְתָּיו … וְהַיָּמִים אֲשֶׁר מָלַךְ יֵהוּא עַל־יִשְׂרָאֵל עֶשְׂרִים וּשְׁמֹנֶה־שָׁנָה בְּשֹׁמְרוֹן",
+"gloss": "And the rest of the words of Jehu and all that he did and all his might, are they not written in the book of the words of the days of the kings of Israel? And Jehu lay with his fathers and they buried him in Samaria, and Jehoahaz his son reigned in his place. And the days that Jehu reigned over Israel were twenty-eight years in Samaria",
+"claim": "The narrator cites the book of the chronicles of the kings of Israel for Jehu's acts, records his burial in Samaria and Jehoahaz's succession, and gives his reign as twenty-eight years.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Samaria",
+"metaCandidate": "Black Obelisk of Shalmaneser III (tribute of Jehu, 841 BCE)",
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+},
+{
+"lemma": "גְּבוּרָה",
+"gloss": "might"
+}
+]
+},
+{
+"id": "2Kgs.11.1a",
+"ref": "2Kgs.11.1",
+"end": "2Kgs.11.3",
+"heb": "וַעֲתַלְיָה אֵם אֲחַזְיָהוּ וראתה כִּי מֵת בְּנָהּ וַתָּקָם וַתְּאַבֵּד אֵת כָּל־זֶרַע הַמַּמְלָכָה … וַתִּקַּח יְהוֹשֶׁבַע בַּת־הַמֶּלֶךְ־יוֹרָם אֲחוֹת אֲחַזְיָהוּ אֶת־יוֹאָשׁ בֶּן־אֲחַזְיָה וַתִּגְנֹב אֹתוֹ מִתּוֹךְ בְּנֵי־הַמֶּלֶךְ הממותתים אֹתוֹ וְאֶת־מֵינִקְתּוֹ בַּחֲדַר הַמִּטּוֹת וַיַּסְתִּרוּ אֹתוֹ מִפְּנֵי עֲתַלְיָהוּ וְלֹא הוּמָת … וַיְהִי אִתָּהּ בֵּית יְהוָה מִתְחַבֵּא שֵׁשׁ שָׁנִים וַעֲתַלְיָה מֹלֶכֶת עַל־הָאָרֶץ",
+"gloss": "And Athaliah the mother of Ahaziah saw that her son was dead, and she arose and destroyed all the seed of the kingdom. And Jehosheba daughter of King Joram, sister of Ahaziah, took Joash son of Ahaziah and stole him from among the king's sons who were being put to death … and he was not put to death. And he was with her in the house of YHWH hiding six years, while Athaliah reigned over the land",
+"claim": "The narrator states that Athaliah destroyed the royal offspring after Ahaziah's death, but Jehosheba hid the infant Joash with his nurse, and he stayed hidden in the house of YHWH six years while Athaliah ruled.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jerusalem, house of YHWH and palace, reign of Athaliah",
+"divergence": "11:1 ketiv וראתה (qere רָאֲתָה); 11:2 ketiv הממותתים, qere הַמּוּמָתִים.",
+"keyTerms": [
+{
+"lemma": "זֶרַע",
+"gloss": "seed, offspring"
+},
+{
+"lemma": "מַמְלָכָה",
+"gloss": "kingdom"
+},
+{
+"lemma": "גָּנַב",
+"gloss": "steal"
+}
+]
+},
+{
+"id": "2Kgs.11.4a",
+"ref": "2Kgs.11.4",
+"end": "2Kgs.11.8",
+"heb": "וּבַשָּׁנָה הַשְּׁבִיעִית שָׁלַח יְהוֹיָדָע וַיִּקַּח אֶת־שָׂרֵי המאיות לַכָּרִי וְלָרָצִים וַיָּבֵא אֹתָם אֵלָיו בֵּית יְהוָה וַיִּכְרֹת לָהֶם בְּרִית וַיַּשְׁבַּע אֹתָם בְּבֵית יְהוָה וַיַּרְא אֹתָם אֶת־בֶּן־הַמֶּלֶךְ … וַיְצַוֵּם לֵאמֹר זֶה הַדָּבָר אֲשֶׁר תַּעֲשׂוּן … וְהִקַּפְתֶּם עַל־הַמֶּלֶךְ סָבִיב אִישׁ וְכֵלָיו בְּיָדוֹ וְהַבָּא אֶל־הַשְּׂדֵרוֹת יוּמָת וִהְיוּ אֶת־הַמֶּלֶךְ בְּצֵאתוֹ וּבְבֹאוֹ",
+"gloss": "And in the seventh year Jehoiada sent and took the commanders of hundreds of the Carites and the runners and brought them to him to the house of YHWH and made a covenant with them and made them swear in the house of YHWH and showed them the son of the king. And he commanded them saying: This is the thing that you shall do … And you shall surround the king all around, each with his weapons in his hand, and whoever comes into the ranks shall be put to death, and be with the king in his going out and his coming in",
+"claim": "The narrator states that Jehoiada made a sworn covenant with the guard commanders in the house of YHWH, showed them the king's son, and ordered the sabbath-shift divisions to guard the temple and surround the king, killing anyone who entered the ranks.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with instruction",
+"criterion": "wayyiqtol chain followed by commands in weqatal and yiqtol"
+},
+"setting": "Jerusalem, house of YHWH and palace, reign of Athaliah",
+"divergence": "Ketiv המאיות for הַמֵּאוֹת (11:4, 9, 10); מַסָּח (11:6) is a hapax.",
+"metaCandidate": "Carians (כָּרִי) as foreign royal guard",
+"flag": {
+"reason": "The disposition of the guard in thirds (11:5-7), 'gate Sur' and מַסָּח are obscure."
+},
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "שָׁבַע",
+"gloss": "swear"
+},
+{
+"lemma": "מִשְׁמֶרֶת",
+"gloss": "guard duty"
+},
+{
+"lemma": "שַׁבָּת",
+"gloss": "sabbath"
+}
+]
+},
+{
+"id": "2Kgs.11.9a",
+"ref": "2Kgs.11.9",
+"end": "2Kgs.11.12",
+"heb": "וַיַּעֲשׂוּ שָׂרֵי המאיות כְּכֹל אֲשֶׁר־צִוָּה יְהוֹיָדָע הַכֹּהֵן … וַיִּתֵּן הַכֹּהֵן לְשָׂרֵי המאיות אֶת־הַחֲנִית וְאֶת־הַשְּׁלָטִים אֲשֶׁר לַמֶּלֶךְ דָּוִד אֲשֶׁר בְּבֵית יְהוָה … וַיּוֹצִא אֶת־בֶּן־הַמֶּלֶךְ וַיִּתֵּן עָלָיו אֶת־הַנֵּזֶר וְאֶת־הָעֵדוּת וַיַּמְלִכוּ אֹתוֹ וַיִּמְשָׁחֻהוּ וַיַּכּוּ־כָף וַיֹּאמְרוּ יְחִי הַמֶּלֶךְ",
+"gloss": "And the commanders of hundreds did according to all that Jehoiada the priest commanded … And the priest gave to the commanders of hundreds the spear and the shields which belonged to King David, which were in the house of YHWH … And he brought out the son of the king and put on him the crown and the testimony, and they made him king and anointed him and clapped hands and said: Let the king live",
+"claim": "The narrator states that the commanders followed Jehoiada's orders, armed with King David's weapons from the temple, and that Jehoiada brought out Joash, gave him the crown and the testimony, and they made him king, anointed him and acclaimed him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Jerusalem, house of YHWH and palace, reign of Athaliah",
+"links": [
+{
+"ref": "Deut.17.18",
+"type": "callback",
+"note": "a written copy of the law given to the king; shared notion only via עֵדוּת is uncertain",
+"to": [
+"Deut.17.18a"
+]
+},
+{
+"ref": "1Sam.10.24",
+"type": "formula",
+"note": "acclamation יְחִי הַמֶּלֶךְ",
+"to": [
+"1Sam.10.20a"
+]
+}
+],
+"flag": {
+"reason": "The referent of הָעֵדוּת given to the king (11:12) is not explained (a document or insignia)."
+},
+"keyTerms": [
+{
+"lemma": "נֵזֶר",
+"gloss": "crown"
+},
+{
+"lemma": "עֵדוּת",
+"gloss": "testimony"
+},
+{
+"lemma": "מָשַׁח",
+"gloss": "anoint"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Kgs.11.9a -> Deut.17.18: עֵדוּת"
+]
+},
+{
+"id": "2Kgs.11.13a",
+"ref": "2Kgs.11.13",
+"end": "2Kgs.11.16",
+"heb": "וַתֵּרֶא וְהִנֵּה הַמֶּלֶךְ עֹמֵד עַל־הָעַמּוּד כַּמִּשְׁפָּט וְהַשָּׂרִים וְהַחֲצֹצְרוֹת אֶל־הַמֶּלֶךְ וְכָל־עַם הָאָרֶץ שָׂמֵחַ וְתֹקֵעַ בַּחֲצֹצְרוֹת וַתִּקְרַע עֲתַלְיָה אֶת־בְּגָדֶיהָ וַתִּקְרָא קֶשֶׁר … וַיְצַו יְהוֹיָדָע הַכֹּהֵן אֶת־שָׂרֵי המיאות פְּקֻדֵי הַחַיִל וַיֹּאמֶר אֲלֵיהֶם הוֹצִיאוּ אֹתָהּ אֶל־מִבֵּית לַשְּׂדֵרֹת וְהַבָּא אַחֲרֶיהָ הָמֵת בֶּחָרֶב כִּי אָמַר הַכֹּהֵן אַל־תּוּמַת בֵּית יְהוָה … וַיָּשִׂמוּ לָהּ יָדַיִם וַתָּבוֹא דֶּרֶךְ־מְבוֹא הַסּוּסִים בֵּית הַמֶּלֶךְ וַתּוּמַת שָׁם",
+"gloss": "And she looked, and behold, the king was standing by the pillar according to the custom, and the commanders and the trumpets by the king, and all the people of the land rejoicing and blowing trumpets; and Athaliah tore her garments and cried: Conspiracy, conspiracy! And Jehoiada the priest commanded the commanders … Bring her out between the ranks, and whoever follows her put to death with the sword, for the priest had said: Let her not be put to death in the house of YHWH … and she was put to death there",
+"claim": "The narrator states that Athaliah, seeing the crowned king by the pillar and the people rejoicing, cried 'conspiracy'; Jehoiada had her taken out, since she was not to be killed in the house of YHWH, and she was killed at the horses' entrance to the palace.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Jerusalem, house of YHWH and palace, reign of Athaliah",
+"divergence": "11:13 הָרָצִין (Aramaic-type plural); 11:15 ketiv המיאות.",
+"keyTerms": [
+{
+"lemma": "עַמּוּד",
+"gloss": "pillar"
+},
+{
+"lemma": "מִשְׁפָּט",
+"gloss": "custom"
+},
+{
+"lemma": "קֶשֶׁר",
+"gloss": "conspiracy"
+}
+]
+},
+{
+"id": "2Kgs.11.17a",
+"ref": "2Kgs.11.17",
+"end": "2Kgs.11.20",
+"heb": "וַיִּכְרֹת יְהוֹיָדָע אֶת־הַבְּרִית בֵּין יְהוָה וּבֵין הַמֶּלֶךְ וּבֵין הָעָם לִהְיוֹת לְעָם לַיהוָה וּבֵין הַמֶּלֶךְ וּבֵין הָעָם … וַיָּבֹאוּ כָל־עַם הָאָרֶץ בֵּית־הַבַּעַל וַיִּתְּצֻהוּ אֶת־מזבחתו וְאֶת־צְלָמָיו שִׁבְּרוּ הֵיטֵב וְאֵת מַתָּן כֹּהֵן הַבַּעַל הָרְגוּ לִפְנֵי הַמִּזְבְּחוֹת וַיָּשֶׂם הַכֹּהֵן פְּקֻדּוֹת עַל־בֵּית יְהוָה … וַיִּשְׂמַח כָּל־עַם־הָאָרֶץ וְהָעִיר שָׁקָטָה וְאֶת־עֲתַלְיָהוּ הֵמִיתוּ בַחֶרֶב בֵּית מלך",
+"gloss": "And Jehoiada made the covenant between YHWH and the king and the people, to be a people to YHWH, and between the king and the people. And all the people of the land came to the house of Baal and tore it down; its altars and its images they broke thoroughly, and Mattan the priest of Baal they killed before the altars … And all the people of the land rejoiced and the city was quiet, and Athaliah they had put to death with the sword at the king's house",
+"claim": "The narrator states that Jehoiada made a covenant between YHWH, the king and the people that they be YHWH's people, and between king and people; the people destroyed the house of Baal and killed its priest Mattan; the king was enthroned and the city was quiet.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law",
+"god_nature"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jerusalem, house of YHWH and palace, reign of Athaliah",
+"links": [
+{
+"ref": "Deut.26.17",
+"type": "formula",
+"note": "לִהְיוֹת לְעָם לַיהוָה / לִהְיוֹת לוֹ לְעַם",
+"to": [
+"Deut.26.16a"
+]
+}
+],
+"divergence": "11:18 ketiv מזבחתו, qere מִזְבְּחֹתָיו; 11:20 בֵּית מלך (qere הַמֶּלֶךְ).",
+"keyTerms": [
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+},
+{
+"lemma": "עַם",
+"gloss": "people"
+},
+{
+"lemma": "צֶלֶם",
+"gloss": "image"
+}
+]
+},
+{
+"id": "2Kgs.12.1a",
+"ref": "2Kgs.12.1",
+"end": "2Kgs.12.4",
+"heb": "בֶּן־שֶׁבַע שָׁנִים יְהוֹאָשׁ בְּמָלְכוֹ … בִּשְׁנַת־שֶׁבַע לְיֵהוּא מָלַךְ יְהוֹאָשׁ וְאַרְבָּעִים שָׁנָה מָלַךְ בִּירוּשָׁלִָם וְשֵׁם אִמּוֹ צִבְיָה מִבְּאֵר שָׁבַע … וַיַּעַשׂ יְהוֹאָשׁ הַיָּשָׁר בְּעֵינֵי יְהוָה כָּל־יָמָיו אֲשֶׁר הוֹרָהוּ יְהוֹיָדָע הַכֹּהֵן … רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת",
+"gloss": "Seven years old was Jehoash when he began to reign. In the seventh year of Jehu Jehoash began to reign, and forty years he reigned in Jerusalem, and his mother's name was Zibiah of Beersheba. And Jehoash did what was right in the eyes of YHWH all his days in which Jehoiada the priest instructed him. Only the high places were not removed; the people still sacrificed and burned incense on the high places",
+"claim": "The narrator records Jehoash's accession at seven in Jehu's seventh year, his forty-year reign and his mother Zibiah of Beersheba, and judges that he did right while Jehoiada instructed him, though the high places remained in use.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehoash of Judah",
+"ref": "2Kgs.12.3",
+"note": "did right in the eyes of YHWH all his days that Jehoiada instructed him"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Jerusalem",
+"links": [
+{
+"ref": "2Kgs.14.4",
+"type": "formula",
+"note": "רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת",
+"to": [
+"2Kgs.14.1a"
+]
+}
+],
+"ambiguity": "כָּל־יָמָיו אֲשֶׁר הוֹרָהוּ can mean 'all his days, because Jehoiada instructed him' or 'all the days in which Jehoiada instructed him'.",
+"keyTerms": [
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "יָרָה",
+"gloss": "instruct"
+},
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+}
+]
+},
+{
+"id": "2Kgs.12.5a",
+"ref": "2Kgs.12.5",
+"end": "2Kgs.12.9",
+"heb": "וַיֹּאמֶר יְהוֹאָשׁ אֶל־הַכֹּהֲנִים כֹּל כֶּסֶף הַקֳּדָשִׁים אֲשֶׁר־יוּבָא בֵית־יְהוָה כֶּסֶף עוֹבֵר אִישׁ כֶּסֶף נַפְשׁוֹת עֶרְכּוֹ כָּל־כֶּסֶף אֲשֶׁר יַעֲלֶה עַל לֶב־אִישׁ לְהָבִיא בֵּית יְהוָה … יִקְחוּ לָהֶם הַכֹּהֲנִים אִישׁ מֵאֵת מַכָּרוֹ וְהֵם יְחַזְּקוּ אֶת־בֶּדֶק הַבַּיִת לְכֹל אֲשֶׁר־יִמָּצֵא שָׁם בָּדֶק … וַיְהִי בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה לַמֶּלֶךְ יְהוֹאָשׁ לֹא־חִזְּקוּ הַכֹּהֲנִים אֶת־בֶּדֶק הַבָּיִת … וַיֵּאֹתוּ הַכֹּהֲנִים לְבִלְתִּי קְחַת־כֶּסֶף מֵאֵת הָעָם וּלְבִלְתִּי חַזֵּק אֶת־בֶּדֶק הַבָּיִת",
+"gloss": "And Jehoash said to the priests: All the silver of the holy things that is brought to the house of YHWH, silver of one passing over, silver of persons by his valuation, all silver which comes up on a man's heart to bring to the house of YHWH … let the priests take it each from his acquaintance, and they shall repair the breach of the house … And in the twenty-third year of King Jehoash the priests had not repaired the breach of the house … And the priests agreed not to take silver from the people and not to repair the breach of the house",
+"claim": "Jehoash orders the priests to use the temple's sacred and voluntary silver for repairs; the narrator states that by his twenty-third year no repairs had been made, and after his rebuke the priests agreed neither to take the silver nor to do the repairs themselves.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with direct speech",
+"criterion": "wayyiqtol chain framing quoted speech (wayyomer)"
+},
+"setting": "Jerusalem temple",
+"purposes": [
+{
+"marker": "lebilti",
+"heb": "לְבִלְתִּי קְחַת־כֶּסֶף מֵאֵת הָעָם",
+"gloss": "not to take silver from the people",
+"class": "content",
+"who": "the priests"
+},
+{
+"marker": "lebilti",
+"heb": "וּלְבִלְתִּי חַזֵּק אֶת־בֶּדֶק הַבָּיִת",
+"gloss": "and not to repair the breach of the house",
+"class": "content",
+"who": "the priests"
+}
+],
+"links": [
+{
+"ref": "Lev.27.2",
+"type": "callback",
+"note": "silver valuation of persons (עֶרְכְּךָ נְפָשֹׁת)",
+"to": [
+"Lev.27.1a"
+]
+},
+{
+"ref": "Exod.30.13",
+"type": "callback",
+"note": "silver of 'one passing over' (הָעֹבֵר עַל־הַפְּקֻדִים)",
+"to": [
+"Exod.30.11a"
+]
+}
+],
+"flag": {
+"reason": "מַכָּר (12:6, 8) is rare ('acquaintance' or 'assessor'); כֶּסֶף עוֹבֵר is elliptical."
+},
+"keyTerms": [
+{
+"lemma": "בֶּדֶק",
+"gloss": "breach, repair"
+},
+{
+"lemma": "כֶּסֶף",
+"gloss": "silver"
+},
+{
+"lemma": "עֵרֶךְ",
+"gloss": "valuation"
+},
+{
+"lemma": "מַכָּר",
+"gloss": "acquaintance"
+}
+]
+},
+{
+"id": "2Kgs.12.10a",
+"ref": "2Kgs.12.10",
+"end": "2Kgs.12.13",
+"heb": "וַיִּקַּח יְהוֹיָדָע הַכֹּהֵן אֲרוֹן אֶחָד וַיִּקֹּב חֹר בְּדַלְתּוֹ וַיִּתֵּן אֹתוֹ אֵצֶל הַמִּזְבֵּחַ בימין בְּבוֹא־אִישׁ בֵּית יְהוָה וְנָתְנוּ־שָׁמָּה הַכֹּהֲנִים שֹׁמְרֵי הַסַּף אֶת־כָּל־הַכֶּסֶף הַמּוּבָא בֵית־יְהוָה … וַיְהִי כִּרְאוֹתָם כִּי־רַב הַכֶּסֶף בָּאָרוֹן וַיַּעַל סֹפֵר הַמֶּלֶךְ וְהַכֹּהֵן הַגָּדוֹל וַיָּצֻרוּ וַיִּמְנוּ אֶת־הַכֶּסֶף הַנִּמְצָא בֵית־יְהוָה … וְנָתְנוּ אֶת־הַכֶּסֶף הַמְתֻכָּן עַל־יד עֹשֵׂי הַמְּלָאכָה הפקדים בֵּית יְהוָה",
+"gloss": "And Jehoiada the priest took a chest and bored a hole in its lid and set it beside the altar on the right as one comes into the house of YHWH, and the priests who kept the threshold put there all the silver brought to the house of YHWH. And when they saw that the silver in the chest was much, the king's scribe and the high priest came up and bound up and counted the silver found in the house of YHWH, and they gave the weighed silver into the hand of the doers of the work …",
+"claim": "The narrator states that Jehoiada set a collection chest by the altar, that the king's scribe and the high priest counted the silver and paid it to the overseers, who paid carpenters, builders, masons and stonecutters and bought materials for the repair of the house of YHWH.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jerusalem temple",
+"divergence": "12:10 ketiv בימין, qere מִיָּמִין; 12:12 ketiv יד, qere יְדֵי; ketiv הפקדים, qere הַמֻּפְקָדִים.",
+"metaCandidate": "Temple-repair collection practice; 'Jehoash inscription' (disputed authenticity)",
+"keyTerms": [
+{
+"lemma": "אָרוֹן",
+"gloss": "chest"
+},
+{
+"lemma": "סֹפֵר",
+"gloss": "scribe"
+},
+{
+"lemma": "כֹּהֵן גָּדוֹל",
+"gloss": "high priest"
+}
+]
+},
+{
+"id": "2Kgs.12.14a",
+"ref": "2Kgs.12.14",
+"end": "2Kgs.12.17",
+"heb": "אַךְ לֹא יֵעָשֶׂה בֵּית יְהוָה סִפּוֹת כֶּסֶף מְזַמְּרוֹת מִזְרָקוֹת חֲצֹצְרוֹת כָּל־כְּלִי זָהָב וּכְלִי־כָסֶף מִן־הַכֶּסֶף הַמּוּבָא בֵית־יְהוָה … וְלֹא יְחַשְּׁבוּ אֶת־הָאֲנָשִׁים אֲשֶׁר יִתְּנוּ אֶת־הַכֶּסֶף עַל־יָדָם לָתֵת לְעֹשֵׂי הַמְּלָאכָה כִּי בֶאֱמֻנָה הֵם עֹשִׂים … כֶּסֶף אָשָׁם וְכֶסֶף חַטָּאוֹת לֹא יוּבָא בֵּית יְהוָה לַכֹּהֲנִים יִהְיוּ",
+"gloss": "But there were not made for the house of YHWH basins of silver, snuffers, bowls, trumpets, any vessel of gold or vessel of silver from the silver brought to the house of YHWH … And they did not reckon with the men into whose hand they gave the silver to give to the doers of the work, for in faithfulness they were acting. Silver of guilt-offering and silver of sin-offerings was not brought to the house of YHWH; to the priests it belonged",
+"claim": "The narrator states that the collected silver went only to the workmen and not for temple vessels, that the overseers were not audited because they acted faithfully, and that guilt- and sin-offering silver belonged to the priests.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "the overseers of the work",
+"ref": "2Kgs.12.16",
+"note": "בֶאֱמֻנָה הֵם עֹשִׂים, they act in faithfulness"
+}
+],
+"subject": [
+"law",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Jerusalem temple",
+"links": [
+{
+"ref": "2Kgs.22.7",
+"type": "repetition",
+"note": "אַךְ לֹא־יֵחָשֵׁב אִתָּם ... כִּי בֶאֱמוּנָה הֵם עֹשִׂים",
+"to": [
+"2Kgs.22.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "אֱמוּנָה",
+"gloss": "faithfulness"
+},
+{
+"lemma": "אָשָׁם",
+"gloss": "guilt offering"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin offering"
+}
+]
+},
+{
+"id": "2Kgs.12.18a",
+"ref": "2Kgs.12.18",
+"end": "2Kgs.12.19",
+"heb": "אָז יַעֲלֶה חֲזָאֵל מֶלֶךְ אֲרָם וַיִּלָּחֶם עַל־גַּת וַיִּלְכְּדָהּ וַיָּשֶׂם חֲזָאֵל פָּנָיו לַעֲלוֹת עַל־יְרוּשָׁלִָם … וַיִּקַּח יְהוֹאָשׁ מֶלֶךְ־יְהוּדָה אֵת כָּל־הַקֳּדָשִׁים אֲשֶׁר־הִקְדִּישׁוּ יְהוֹשָׁפָט וִיהוֹרָם וַאֲחַזְיָהוּ אֲבֹתָיו מַלְכֵי יְהוּדָה וְאֶת־קֳדָשָׁיו וְאֵת כָּל־הַזָּהָב הַנִּמְצָא בְּאֹצְרוֹת בֵּית־יְהוָה וּבֵית הַמֶּלֶךְ וַיִּשְׁלַח לַחֲזָאֵל מֶלֶךְ אֲרָם וַיַּעַל מֵעַל יְרוּשָׁלִָם",
+"gloss": "Then Hazael king of Aram went up and fought against Gath and captured it, and Hazael set his face to go up against Jerusalem. And Jehoash king of Judah took all the holy things that Jehoshaphat and Jehoram and Ahaziah his fathers, kings of Judah, had consecrated, and his own holy things and all the gold found in the treasuries of the house of YHWH and the king's house, and sent to Hazael king of Aram, and he went up from Jerusalem",
+"claim": "The narrator states that after Hazael captured Gath and turned toward Jerusalem, Jehoash sent him the dedicated treasures of his predecessors and himself and the gold of the temple and palace treasuries, and Hazael withdrew.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Gath and Jerusalem",
+"metaCandidate": "Tell es-Safi/Gath siege system and 9th-century destruction layer attributed to Hazael",
+"keyTerms": [
+{
+"lemma": "קֹדֶשׁ",
+"gloss": "holy thing"
+},
+{
+"lemma": "אוֹצָר",
+"gloss": "treasury"
+}
+]
+},
+{
+"id": "2Kgs.12.20a",
+"ref": "2Kgs.12.20",
+"end": "2Kgs.12.22",
+"heb": "וְיֶתֶר דִּבְרֵי יוֹאָשׁ וְכָל־אֲשֶׁר עָשָׂה הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יְהוּדָה … וַיָּקֻמוּ עֲבָדָיו וַיִּקְשְׁרוּ־קָשֶׁר וַיַּכּוּ אֶת־יוֹאָשׁ בֵּית מִלֹּא הַיּוֹרֵד סִלָּא … וְיוֹזָבָד בֶּן־שִׁמְעָת וִיהוֹזָבָד בֶּן־שֹׁמֵר עֲבָדָיו הִכֻּהוּ וַיָּמֹת וַיִּקְבְּרוּ אֹתוֹ עִם־אֲבֹתָיו בְּעִיר דָּוִד וַיִּמְלֹךְ אֲמַצְיָה בְנוֹ תַּחְתָּיו",
+"gloss": "And the rest of the words of Joash and all that he did, are they not written in the book of the words of the days of the kings of Judah? And his servants arose and conspired a conspiracy and struck Joash at Beth-millo which goes down to Silla … and he died, and they buried him with his fathers in the city of David, and Amaziah his son reigned in his place",
+"claim": "The narrator cites the book of the chronicles of the kings of Judah for Joash's acts, and states that his servants Jozabad and Jehozabad conspired and killed him at Beth-millo; he was buried in the city of David and Amaziah succeeded him.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Jerusalem",
+"flag": {
+"reason": "בֵּית מִלֹּא הַיּוֹרֵד סִלָּא (12:21) is an obscure location."
+},
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "קֶשֶׁר",
+"gloss": "conspiracy"
+}
+]
+},
+{
+"id": "2Kgs.13.1a",
+"ref": "2Kgs.13.1",
+"end": "2Kgs.13.3",
+"heb": "בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה לְיוֹאָשׁ בֶּן־אֲחַזְיָהוּ מֶלֶךְ יְהוּדָה מָלַךְ יְהוֹאָחָז בֶּן־יֵהוּא עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן שְׁבַע עֶשְׂרֵה שָׁנָה … וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה וַיֵּלֶךְ אַחַר חַטֹּאת יָרָבְעָם בֶּן־נְבָט אֲשֶׁר־הֶחֱטִיא אֶת־יִשְׂרָאֵל לֹא־סָר מִמֶּנָּה … וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל וַיִּתְּנֵם בְּיַד חֲזָאֵל מֶלֶךְ־אֲרָם וּבְיַד בֶּן־הֲדַד בֶּן־חֲזָאֵל כָּל־הַיָּמִים",
+"gloss": "In the twenty-third year of Joash son of Ahaziah king of Judah Jehoahaz son of Jehu began to reign over Israel in Samaria seventeen years. And he did evil in the eyes of YHWH and walked after the sin of Jeroboam son of Nebat which he caused Israel to sin; he did not turn from it. And the anger of YHWH burned against Israel, and he gave them into the hand of Hazael king of Aram and into the hand of Ben-Hadad son of Hazael all the days",
+"claim": "The narrator dates Jehoahaz's seventeen-year reign, judges him evil for continuing Jeroboam's sin, and states that YHWH's anger burned against Israel so that he gave them into the hand of Hazael and Ben-Hadad son of Hazael.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehoahaz",
+"ref": "2Kgs.13.2",
+"note": "did evil in the eyes of YHWH, walking after the sin of Jeroboam"
+}
+],
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Samaria; reigns of Jehoahaz and Jehoash of Israel under Aramean pressure",
+"links": [
+{
+"ref": "Judg.2.14",
+"type": "formula",
+"note": "וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל וַיִּתְּנֵם בְּיַד",
+"to": [
+"Judg.2.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָרָה",
+"gloss": "burn (anger)"
+},
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "נָתַן בְּיַד",
+"gloss": "give into the hand"
+}
+]
+},
+{
+"id": "2Kgs.13.4a",
+"ref": "2Kgs.13.4",
+"end": "2Kgs.13.7",
+"heb": "וַיְחַל יְהוֹאָחָז אֶת־פְּנֵי יְהוָה וַיִּשְׁמַע אֵלָיו יְהוָה כִּי רָאָה אֶת־לַחַץ יִשְׂרָאֵל כִּי־לָחַץ אֹתָם מֶלֶךְ אֲרָם … וַיִּתֵּן יְהוָה לְיִשְׂרָאֵל מוֹשִׁיעַ וַיֵּצְאוּ מִתַּחַת יַד־אֲרָם וַיֵּשְׁבוּ בְנֵי־יִשְׂרָאֵל בְּאָהֳלֵיהֶם כִּתְמוֹל שִׁלְשׁוֹם … אַךְ לֹא־סָרוּ מֵחַטֹּאות בֵּית־יָרָבְעָם אֲשֶׁר־החטי אֶת־יִשְׂרָאֵל בָּהּ הָלָךְ וְגַם הָאֲשֵׁרָה עָמְדָה בְּשֹׁמְרוֹן … כִּי לֹא הִשְׁאִיר לִיהוֹאָחָז עָם כִּי אִם־חֲמִשִּׁים פָּרָשִׁים וַעֲשָׂרָה רֶכֶב וַעֲשֶׂרֶת אֲלָפִים רַגְלִי כִּי אִבְּדָם מֶלֶךְ אֲרָם וַיְשִׂמֵם כֶּעָפָר לָדֻשׁ",
+"gloss": "And Jehoahaz entreated the face of YHWH, and YHWH listened to him, for he saw the oppression of Israel, for the king of Aram oppressed them. And YHWH gave Israel a deliverer, and they went out from under the hand of Aram … Yet they did not turn from the sins of the house of Jeroboam … and also the Asherah stood in Samaria. For he had not left to Jehoahaz an army except fifty horsemen and ten chariots and ten thousand foot soldiers, for the king of Aram had destroyed them and made them like dust for threshing",
+"claim": "The narrator states that YHWH heard Jehoahaz's entreaty because he saw Israel's oppression by Aram and gave Israel a deliverer, yet Israel did not leave Jeroboam's sins and the Asherah remained in Samaria; Jehoahaz's army had been reduced to fifty horsemen, ten chariots and ten thousand infantry.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Samaria; reigns of Jehoahaz and Jehoash of Israel under Aramean pressure",
+"links": [
+{
+"ref": "Exod.3.9",
+"type": "formula",
+"note": "YHWH seeing לַחַץ of Israel (רָאִיתִי אֶת־הַלַּחַץ)",
+"to": [
+"Exod.3.7a"
+]
+}
+],
+"divergence": "13:6 ketiv החטי, qere הֶחֱטִיא; singular 'in it he walked' with plural 'sins'.",
+"metaCandidate": "Adad-nirari III's campaign against Damascus (Tell al-Rimah stele) as possible relief from Aram",
+"ambiguity": "The 'deliverer' (מוֹשִׁיעַ) of 13:5 is not named.",
+"keyTerms": [
+{
+"lemma": "מוֹשִׁיעַ",
+"gloss": "deliverer"
+},
+{
+"lemma": "לַחַץ",
+"gloss": "oppression"
+},
+{
+"lemma": "אֲשֵׁרָה",
+"gloss": "Asherah"
+}
+]
+},
+{
+"id": "2Kgs.13.8a",
+"ref": "2Kgs.13.8",
+"end": "2Kgs.13.9",
+"heb": "וְיֶתֶר דִּבְרֵי יְהוֹאָחָז וְכָל־אֲשֶׁר עָשָׂה וּגְבוּרָתוֹ הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל … וַיִּשְׁכַּב יְהוֹאָחָז עִם־אֲבֹתָיו וַיִּקְבְּרֻהוּ בְּשֹׁמְרוֹן וַיִּמְלֹךְ יוֹאָשׁ בְּנוֹ תַּחְתָּיו",
+"gloss": "And the rest of the words of Jehoahaz and all that he did and his might, are they not written in the book of the words of the days of the kings of Israel? And Jehoahaz lay with his fathers and they buried him in Samaria, and Joash his son reigned in his place",
+"claim": "The narrator cites the book of the chronicles of the kings of Israel for Jehoahaz's deeds and records his burial in Samaria and the succession of Joash.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Samaria",
+"keyTerms": [
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+},
+{
+"lemma": "כָּתַב",
+"gloss": "write"
+}
+]
+},
+{
+"id": "2Kgs.13.10a",
+"ref": "2Kgs.13.10",
+"end": "2Kgs.13.13",
+"heb": "בִּשְׁנַת שְׁלֹשִׁים וָשֶׁבַע שָׁנָה לְיוֹאָשׁ מֶלֶךְ יְהוּדָה מָלַךְ יְהוֹאָשׁ בֶּן־יְהוֹאָחָז עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן שֵׁשׁ עֶשְׂרֵה שָׁנָה … וַיַּעֲשֶׂה הָרַע בְּעֵינֵי יְהוָה לֹא סָר מִכָּל־חַטֹּאות יָרָבְעָם בֶּן־נְבָט אֲשֶׁר־הֶחֱטִיא אֶת־יִשְׂרָאֵל בָּהּ הָלָךְ … וְיֶתֶר דִּבְרֵי יוֹאָשׁ וְכָל־אֲשֶׁר עָשָׂה וּגְבוּרָתוֹ אֲשֶׁר נִלְחַם עִם אֲמַצְיָה מֶלֶךְ־יְהוּדָה הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל … וַיִּשְׁכַּב יוֹאָשׁ עִם־אֲבֹתָיו וְיָרָבְעָם יָשַׁב עַל־כִּסְאוֹ וַיִּקָּבֵר יוֹאָשׁ בְּשֹׁמְרוֹן עִם מַלְכֵי יִשְׂרָאֵל",
+"gloss": "In the thirty-seventh year of Joash king of Judah Jehoash son of Jehoahaz began to reign over Israel in Samaria sixteen years. And he did evil in the eyes of YHWH … And the rest of the words of Joash … are they not written in the book of the words of the days of the kings of Israel? And Joash lay with his fathers and Jeroboam sat on his throne, and Joash was buried in Samaria with the kings of Israel",
+"claim": "The narrator dates Jehoash of Israel's sixteen-year reign, judges him evil for not departing from Jeroboam's sins, cites the chronicles of the kings of Israel for his acts and his war with Amaziah, and records his burial and Jeroboam's accession.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Jehoash of Israel",
+"ref": "2Kgs.13.11",
+"note": "did evil in the eyes of YHWH, not departing from Jeroboam's sins"
+}
+],
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Samaria; reigns of Jehoahaz and Jehoash of Israel under Aramean pressure",
+"metaCandidate": "Tell al-Rimah stele of Adad-nirari III (tribute of 'Joash of Samaria')",
+"keyTerms": [
+{
+"lemma": "חַטָּאת",
+"gloss": "sin"
+},
+{
+"lemma": "סֵפֶר",
+"gloss": "book"
+}
+]
+},
+{
+"id": "2Kgs.13.14a",
+"ref": "2Kgs.13.14",
+"end": "2Kgs.13.17",
+"heb": "וֶאֱלִישָׁע חָלָה אֶת־חָלְיוֹ אֲשֶׁר יָמוּת בּוֹ וַיֵּרֶד אֵלָיו יוֹאָשׁ מֶלֶךְ־יִשְׂרָאֵל וַיֵּבְךְּ עַל־פָּנָיו וַיֹּאמַר אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו … וַיֹּאמֶר פְּתַח הַחַלּוֹן קֵדְמָה וַיִּפְתָּח וַיֹּאמֶר אֱלִישָׁע יְרֵה וַיּוֹר וַיֹּאמֶר חֵץ־תְּשׁוּעָה לַיהוָה וְחֵץ תְּשׁוּעָה בַאֲרָם וְהִכִּיתָ אֶת־אֲרָם בַּאֲפֵק עַד־כַּלֵּה",
+"gloss": "And Elisha fell sick with his sickness of which he would die, and Joash king of Israel went down to him and wept over his face and said: My father, my father, the chariotry of Israel and its horsemen … And he said: Open the window eastward; and he opened; and Elisha said: Shoot; and he shot. And he said: An arrow of victory for YHWH, and an arrow of victory over Aram, and you shall strike Aram in Aphek until finishing",
+"claim": "The narrator states that the king wept over the dying Elisha, calling him 'the chariotry of Israel and its horsemen'; Elisha had the king shoot an arrow eastward and declared it YHWH's arrow of victory over Aram, saying he would strike Aram at Aphek to completion.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Joash king of Israel",
+"evaluations": [
+{
+"evaluator": "Joash king of Israel",
+"of": "Elisha",
+"ref": "2Kgs.13.14",
+"note": "אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "symbolic act with interpretive word",
+"criterion": "commands followed by execution and a declarative interpretation"
+},
+"setting": "Elisha's deathbed",
+"links": [
+{
+"ref": "2Kgs.2.12",
+"type": "repetition",
+"note": "Elisha's cry over Elijah: אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו",
+"to": [
+"2Kgs.2.11a"
+]
+},
+{
+"ref": "1Kgs.20.26",
+"type": "callback",
+"note": "Aphek (אֲפֵק) as earlier site of victory over Aram",
+"to": [
+"1Kgs.20.26a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֵץ",
+"gloss": "arrow"
+},
+{
+"lemma": "תְּשׁוּעָה",
+"gloss": "victory"
+},
+{
+"lemma": "רֶכֶב",
+"gloss": "chariotry"
+}
+]
+},
+{
+"id": "2Kgs.13.18a",
+"ref": "2Kgs.13.18",
+"end": "2Kgs.13.19",
+"heb": "וַיֹּאמֶר קַח הַחִצִּים וַיִּקָּח וַיֹּאמֶר לְמֶלֶךְ־יִשְׂרָאֵל הַךְ־אַרְצָה וַיַּךְ שָׁלֹשׁ־פְּעָמִים וַיַּעֲמֹד … וַיִּקְצֹף עָלָיו אִישׁ הָאֱלֹהִים וַיֹּאמֶר לְהַכּוֹת חָמֵשׁ אוֹ־שֵׁשׁ פְּעָמִים אָז הִכִּיתָ אֶת־אֲרָם",
+"gloss": "And he said: Take the arrows; and he took. And he said to the king of Israel: Strike the ground; and he struck three times and stopped. And the man of God was angry with him and said: To strike five or six times! Then you would have struck Aram until finishing; but now three times you shall strike Aram",
+"claim": "Elisha has the king strike the ground with arrows; when he strikes three times, Elisha is angry and declares he will now defeat Aram only three times rather than completely.",
+"speaker": {
+"type": "prophet",
+"name": "Elisha",
+"mediator": null
+},
+"addressee": "Joash king of Israel",
+"evaluations": [
+{
+"evaluator": "Elisha",
+"of": "Joash king of Israel",
+"ref": "2Kgs.13.19",
+"note": "angry that he stopped after three strikes"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "symbolic act with interpretive word",
+"criterion": "commands, execution and conditional interpretation"
+},
+"setting": "Elisha's deathbed",
+"keyTerms": [
+{
+"lemma": "נָכָה",
+"gloss": "strike"
+},
+{
+"lemma": "פַּעַם",
+"gloss": "time"
+},
+{
+"lemma": "כָּלָה",
+"gloss": "finish"
+}
+]
+},
+{
+"id": "2Kgs.13.20a",
+"ref": "2Kgs.13.20",
+"end": "2Kgs.13.21",
+"heb": "וַיָּמָת אֱלִישָׁע וַיִּקְבְּרֻהוּ וּגְדוּדֵי מוֹאָב יָבֹאוּ בָאָרֶץ בָּא שָׁנָה … וַיְהִי הֵם קֹבְרִים אִישׁ וְהִנֵּה רָאוּ אֶת־הַגְּדוּד וַיַּשְׁלִיכוּ אֶת־הָאִישׁ בְּקֶבֶר אֱלִישָׁע וַיֵּלֶךְ וַיִּגַּע הָאִישׁ בְּעַצְמוֹת אֱלִישָׁע וַיְחִי וַיָּקָם עַל־רַגְלָיו",
+"gloss": "And Elisha died and they buried him, and bands of Moab used to come into the land at the coming of the year. And as they were burying a man, behold, they saw the band, and they threw the man into the tomb of Elisha, and the man went and touched the bones of Elisha, and he lived and stood on his feet",
+"claim": "The narrator states that after Elisha's death and burial, a dead man thrown hastily into his tomb when Moabite raiders appeared came to life on touching Elisha's bones.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"reality",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Israel, a year after Elisha's death; Moabite raids",
+"flag": {
+"reason": "בָּא שָׁנָה (13:20) is elliptical ('when the year came')."
+},
+"keyTerms": [
+{
+"lemma": "עֶצֶם",
+"gloss": "bone"
+},
+{
+"lemma": "חָיָה",
+"gloss": "live"
+},
+{
+"lemma": "קֶבֶר",
+"gloss": "tomb"
+}
+]
+},
+{
+"id": "2Kgs.13.22a",
+"ref": "2Kgs.13.22",
+"end": "2Kgs.13.23",
+"heb": "וַחֲזָאֵל מֶלֶךְ אֲרָם לָחַץ אֶת־יִשְׂרָאֵל כֹּל יְמֵי יְהוֹאָחָז … וַיָּחָן יְהוָה אֹתָם וַיְרַחֲמֵם וַיִּפֶן אֲלֵיהֶם לְמַעַן בְּרִיתוֹ אֶת־אַבְרָהָם יִצְחָק וְיַעֲקֹב וְלֹא אָבָה הַשְׁחִיתָם וְלֹא־הִשְׁלִיכָם מֵעַל־פָּנָיו עַד־עָתָּה",
+"gloss": "And Hazael king of Aram oppressed Israel all the days of Jehoahaz. And YHWH was gracious to them and had compassion on them and turned to them for the sake of his covenant with Abraham, Isaac and Jacob, and he was not willing to destroy them and did not cast them from before his face until now",
+"claim": "The narrator states that despite Hazael's oppression YHWH was gracious and compassionate to Israel for the sake of his covenant with Abraham, Isaac and Jacob, and had not destroyed them or cast them from his presence until now.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"god_purposes",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative comment",
+"criterion": "qatal/wayyiqtol summary with explicit motive clause"
+},
+"setting": "Israel under Jehoahaz; narrator's 'until now'",
+"purposes": [
+{
+"marker": "lemaan",
+"heb": "לְמַעַן בְּרִיתוֹ אֶת־אַבְרָהָם יִצְחָק וְיַעֲקֹב",
+"gloss": "for the sake of his covenant with Abraham, Isaac and Jacob",
+"class": "causal",
+"who": "YHWH"
+}
+],
+"links": [
+{
+"ref": "Exod.2.24",
+"type": "formula",
+"note": "וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ אֶת־אַבְרָהָם אֶת־יִצְחָק וְאֶת־יַעֲקֹב",
+"to": [
+"Exod.2.23a"
+]
+},
+{
+"ref": "2Kgs.8.19",
+"type": "formula",
+"note": "וְלֹא־אָבָה יְהוָה לְהַשְׁחִית ... לְמַעַן",
+"to": [
+"2Kgs.8.16a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חָנַן",
+"gloss": "be gracious"
+},
+{
+"lemma": "רָחַם",
+"gloss": "have compassion"
+},
+{
+"lemma": "בְּרִית",
+"gloss": "covenant"
+}
+]
+},
+{
+"id": "2Kgs.13.24a",
+"ref": "2Kgs.13.24",
+"end": "2Kgs.13.25",
+"heb": "וַיָּמָת חֲזָאֵל מֶלֶךְ־אֲרָם וַיִּמְלֹךְ בֶּן־הֲדַד בְּנוֹ תַּחְתָּיו … וַיָּשָׁב יְהוֹאָשׁ בֶּן־יְהוֹאָחָז וַיִּקַּח אֶת־הֶעָרִים מִיַּד בֶּן־הֲדַד בֶּן־חֲזָאֵל אֲשֶׁר לָקַח מִיַּד יְהוֹאָחָז אָבִיו בַּמִּלְחָמָה שָׁלֹשׁ פְּעָמִים הִכָּהוּ יוֹאָשׁ וַיָּשֶׁב אֶת־עָרֵי יִשְׂרָאֵל",
+"gloss": "And Hazael king of Aram died, and Ben-Hadad his son reigned in his place. And Jehoash son of Jehoahaz took back the cities from the hand of Ben-Hadad son of Hazael which he had taken from the hand of Jehoahaz his father in war; three times Joash struck him and recovered the cities of Israel",
+"claim": "The narrator states that after Hazael's death Jehoash defeated Ben-Hadad three times and recovered the cities Aram had taken from Jehoahaz.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol narrative chain"
+},
+"setting": "Israel and Aram",
+"links": [
+{
+"ref": "2Kgs.13.19",
+"type": "fulfillment",
+"note": "שָׁלֹשׁ פְּעָמִים תַּכֶּה / שָׁלֹשׁ פְּעָמִים הִכָּהוּ",
+"to": [
+"2Kgs.13.18a"
+]
+}
+],
+"metaCandidate": "Zakkur stele (Bar-Hadad son of Hazael)",
+"keyTerms": [
+{
+"lemma": "שׁוּב",
+"gloss": "recover"
+},
+{
+"lemma": "עִיר",
+"gloss": "city"
+}
+]
+},
+{
+"id": "2Kgs.14.1a",
+"ref": "2Kgs.14.1",
+"end": "2Kgs.14.4",
+"heb": "בִּשְׁנַת שְׁתַּיִם לְיוֹאָשׁ בֶּן־יוֹאָחָז מֶלֶךְ יִשְׂרָאֵל מָלַךְ אֲמַצְיָהוּ בֶן־יוֹאָשׁ מֶלֶךְ יְהוּדָה … בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה הָיָה בְמָלְכוֹ וְעֶשְׂרִים וָתֵשַׁע שָׁנָה מָלַךְ בִּירוּשָׁלִָם וְשֵׁם אִמּוֹ יהועדין מִן־יְרוּשָׁלִָם … וַיַּעַשׂ הַיָּשָׁר בְּעֵינֵי יְהוָה רַק לֹא כְּדָוִד אָבִיו כְּכֹל אֲשֶׁר־עָשָׂה יוֹאָשׁ אָבִיו עָשָׂה … רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת",
+"gloss": "In the second year of Joash son of Joahaz king of Israel Amaziah son of Joash king of Judah began to reign. He was twenty-five years old when he began to reign, and twenty-nine years he reigned in Jerusalem, and his mother's name was Jehoaddin of Jerusalem. And he did what was right in the eyes of YHWH, only not like David his father; according to all that Joash his father did he did. Only the high places were not removed …",
+"claim": "The narrator dates Amaziah's accession, gives his age, twenty-nine-year reign and mother, and judges that he did right in YHWH's eyes, though not like David, acting as his father Joash had; the high places remained.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"evaluations": [
+{
+"evaluator": "narrator",
+"of": "Amaziah",
+"ref": "2Kgs.14.3",
+"note": "did right in YHWH's eyes, but not like David his father"
+}
+],
+"subject": [
+"history_geography",
+"law"
+],
+"form": {
+"label": "regnal formula",
+"criterion": "fixed accession/evaluation/source-citation formulae of the regnal framework"
+},
+"setting": "Jerusalem",
+"priority": {
+"kind": "ranking",
+"heb": "רַק לֹא כְּדָוִד אָבִיו",
+"note": "Amaziah's conduct is rated below that of David."
+},
+"links": [
+{
+"ref": "2Kgs.12.4",
+"type": "formula",
+"note": "רַק הַבָּמוֹת לֹא־סָרוּ עוֹד הָעָם מְזַבְּחִים וּמְקַטְּרִים בַּבָּמוֹת",
+"to": [
+"2Kgs.12.1a"
+]
+}
+],
+"divergence": "14:2 ketiv יהועדין, qere יְהוֹעַדָּן.",
+"keyTerms": [
+{
+"lemma": "יָשָׁר",
+"gloss": "right"
+},
+{
+"lemma": "בָּמָה",
+"gloss": "high place"
+}
+]
+},
+{
+"id": "2Kgs.14.5a",
+"ref": "2Kgs.14.5",
+"end": "2Kgs.14.6",
+"heb": "וַיְהִי כַּאֲשֶׁר חָזְקָה הַמַּמְלָכָה בְּיָדוֹ וַיַּךְ אֶת־עֲבָדָיו הַמַּכִּים אֶת־הַמֶּלֶךְ אָבִיו … וְאֶת־בְּנֵי הַמַּכִּים לֹא הֵמִית כַּכָּתוּב בְּסֵפֶר תּוֹרַת־מֹשֶׁה אֲשֶׁר־צִוָּה יְהוָה לֵאמֹר לֹא־יוּמְתוּ אָבוֹת עַל־בָּנִים וּבָנִים לֹא־יוּמְתוּ עַל־אָבוֹת כִּי אִם־אִישׁ בְּחֶטְאוֹ ימות",
+"gloss": "And when the kingdom was strong in his hand, he struck his servants who had struck the king his father. But the sons of the strikers he did not put to death, as it is written in the book of the law of Moses which YHWH commanded, saying: Fathers shall not be put to death for sons, and sons shall not be put to death for fathers, but each in his own sin shall die",
+"claim": "The narrator states that Amaziah executed his father's assassins but not their sons, in accordance with what is written in the book of the law of Moses commanded by YHWH, which the narrator quotes: fathers and sons shall not die for one another, but each for his own sin.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "unspecified readers",
+"subject": [
+"the_text",
+"law",
+"history_geography"
+],
+"form": {
+"label": "narrative with scripture citation",
+"criterion": "כַּכָּתוּב בְּסֵפֶר תּוֹרַת־מֹשֶׁה introducing a quoted apodictic law"
+},
+"setting": "Jerusalem, early in Amaziah's reign",
+"links": [
+{
+"ref": "Deut.24.16",
+"type": "quotation",
+"note": "לֹא־יוּמְתוּ אָבוֹת עַל־בָּנִים וּבָנִים לֹא־יוּמְתוּ עַל־אָבוֹת אִישׁ בְּחֶטְאוֹ יוּמָתוּ",
+"to": [
+"Deut.24.16a"
+]
+}
+],
+"divergence": "14:6 ketiv ימות ('shall die'), qere יוּמָת ('shall be put to death'); Deut 24:16 reads יוּמָתוּ.",
+"keyTerms": [
+{
+"lemma": "כָּתוּב",
+"gloss": "written"
+},
+{
+"lemma": "תּוֹרָה",
+"gloss": "law"
+},
+{
+"lemma": "חֵטְא",
+"gloss": "sin"
+},
+{
+"lemma": "מוּת",
+"gloss": "put to death"
+}
+]
+}
+]

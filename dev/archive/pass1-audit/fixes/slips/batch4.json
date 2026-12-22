@@ -1,0 +1,164 @@
+[
+ {
+  "unit": "S082",
+  "entry": "Esth.2.12",
+  "finding": "The English reads 'six month with sweet odours' for 'months'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 2:12); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S083",
+  "entry": "Esth.8.15",
+  "finding": "The English reads 'a rob of fine linen' for 'robe'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, EST 8:15); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S084",
+  "entry": "Exod.6.2a",
+  "finding": "Exod.6.3 (verse): ENG shows 'by My name \"LORD\"' where JPS 1917 is believed to print YHWH; low confidence, from memory.",
+  "referral": "Already resolved: the displayed English of Exod 6:3 now prints יהוה, with the printed footnote."
+ },
+ {
+  "unit": "S085",
+  "entry": "Exod.16.27a",
+  "finding": "Exod.16.29 (ENG): English line reads 'on the seventh clay' for 'day' (changed word in the English column).",
+  "referral": "The displayed English of Exod 16:29 still reads 'on the seventh clay'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'on the seventh day'."
+ },
+ {
+  "unit": "S086",
+  "entry": "Ezek.21.13a",
+  "finding": "The English line of Ezek 21:14 reads 'Thus saith the LORD' where the Hebrew has 'כֹּה אָמַר אֲדֹנָי'.",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S087",
+  "entry": "Ezek.25.12a",
+  "finding": "The English line of Ezek 25:14 has 'my vengeance' with a lowercase divine pronoun.",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S088",
+  "entry": "Ezek.37.15a",
+  "finding": "The English line of Ezek 37:19 reads 'say into them' for 'דַּבֵּר אֲלֵהֶם'.",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S089",
+  "entry": "Ezek.40.44a",
+  "finding": "Ezek.40.44 (verse, ENG): the English reads 'chambers for the guard' for לִשְׁכוֹת שָׁרִים ('singers').",
+  "referral": "The entry's own gloss correctly renders 'chambers of singers'; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the wording of the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S090",
+  "entry": "Ezra.5.11a",
+  "finding": "metaCandidate says the Babylonian Chronicle covers 586 BC, but the surviving chronicle breaks off before then.",
+  "referral": "metaCandidate is outside the fields a correction op may set; the statement is referred to the matrix thread to be corrected or marked unverified."
+ },
+ {
+  "unit": "S091",
+  "entry": "Ezra.10.3",
+  "finding": "The English 'the counsel of the LORD' renders אֲדֹנָי with the form used for YHWH.",
+  "referral": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 10:3); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S092",
+  "entry": "Ezra.5.4",
+  "finding": "The English line has a missing space and an inserted gloss ('manner,wrote they').",
+  "referral": "The matrix line has the space ('manner, wrote they'), so that part of the finding is mistaken; the words 'wrote they' stand in the JPS source text (matrix/src/jps.tsv, EZR 5:4), and settext is confined to deuterocanonical typing slips, so the line is referred to the display layer."
+ },
+ {
+  "unit": "S093",
+  "entry": "Ezra.8.27",
+  "finding": "The English reads 'bowels of gold' for 'bowls'.",
+  "referral": "The reading stands in the JPS source text (matrix/src/jps.tsv, EZR 8:27); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S094",
+  "entry": "Gal.2.19a",
+  "finding": "Gal.2.19/2.20 (ENG): ENG 2.20 begins with 'I have been crucified with Christ', which ORIG places at the end of 2.19.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S095",
+  "entry": "Gen.12.11a",
+  "finding": "Gen.16.14 ENG has a stray opening quote mark ('Beer-lahai-roi).",
+  "referral": "The stray quotation mark is confirmed in the displayed English of Gen 16:14. The settext operation is confined to the deuterocanon, so the matrix thread must remove the mark from the Torah English display."
+ },
+ {
+  "unit": "S096",
+  "entry": "Gen.19.23a",
+  "finding": "Gen.19.25 (verse): ENG reads 'and He overthrow those cities' (JPS: 'overthrew').",
+  "referral": "The displayed English of Gen 19:25 still reads 'He overthrow', where JPS 1917 reads 'He overthrew'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display."
+ },
+ {
+  "unit": "S097",
+  "entry": "Gen.25.29a",
+  "finding": "Gen.25.31 (verse): ENG reads 'thy birth right' (JPS: 'birthright').",
+  "referral": "Already resolved: the displayed English of Gen 25:31 now reads 'thy birthright'."
+ },
+ {
+  "unit": "S098",
+  "entry": "Gen.17.19a",
+  "finding": "Gen.17.19 (verse): ENG opens with a doubled quotation mark (\"And God said: ''Nay\").",
+  "referral": "Already resolved: the displayed English of Gen 17:19 now opens with a single quotation mark ('Nay, but Sarah …')."
+ },
+ {
+  "unit": "S099",
+  "entry": "Gen.29.31a",
+  "finding": "Gen.29.35 (verse): ENG carries a stray footnote fragment 'Therefore she called his name Judah;Heb. and she left off bearing.'",
+  "referral": "The displayed English of Gen 29:35 still carries the footnote fragment 'Judah;Heb.' The settext operation is confined to the deuterocanon, so the matrix thread must remove the fragment from the Torah English display so that it reads 'Therefore she called his name Judah; and she left off bearing.'"
+ },
+ {
+  "unit": "S100",
+  "entry": "Gen.36.9a",
+  "finding": "Gen.36.9 (verse, ENG): 'the father of a the Edomites': a stray footnote letter 'a' remains in the displayed JPS text.",
+  "referral": "The displayed English of Gen 36:9 still reads 'the father of a the Edomites'. The settext operation is confined to the deuterocanon, so the matrix thread must remove the stray footnote letter from the Torah English display ('the father of the Edomites')."
+ },
+ {
+  "unit": "S101",
+  "entry": "Gen.42.1a",
+  "finding": "Gen.42.5 (verse, ENG): 'the land of Caanan' is misspelled; JPS reads 'Canaan'.",
+  "referral": "The displayed English of Gen 42:5 still reads 'Caanan'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'Canaan'."
+ },
+ {
+  "unit": "S102",
+  "entry": "Gen.49.29a",
+  "finding": "Gen.49.29 (verse): ENG reads 'And be charged them' (typo for 'he charged').",
+  "referral": "The displayed English of Gen 49:29 still reads 'And be charged them'. The settext operation is confined to the deuterocanon, so the matrix thread must correct the Torah English display to 'And he charged them'."
+ },
+ {
+  "unit": "S103",
+  "entry": "Hab.3.18a",
+  "finding": "Hab.3.19 (ENG): JPS 1917 prints 'GOD, the Lord'; the displayed line reads 'God, the Lord'.",
+  "referral": "The entry's own fields are unaffected (the excerpt keeps יְהוִהּ אֲדֹנָי and the gloss reads 'YHWH the Lord'); the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S104",
+  "entry": "Hag.2.14a",
+  "finding": "Hag.2.14 (ENG): 'before me' is lower-case where JPS 1917 capitalises divine pronouns.",
+  "referral": "The entry's own fields are unaffected; the verse's English display line belongs to the OT text layer, which the settext operation does not cover (deuterocanon only), and the JPS print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S105",
+  "entry": "Heb.7.20",
+  "finding": "ASV verse-boundary shift at 7:20-21.",
+  "referral": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+ },
+ {
+  "unit": "S106",
+  "entry": "Isa.12.1a",
+  "finding": "Isa.12.1 ENG reads 'though Thou was angry'",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ },
+ {
+  "unit": "S107",
+  "entry": "Isa.22.15a",
+  "finding": "Isa.22.18 (ENG): 'thou shame of the lord's house' for 'thy lord's house'",
+  "referral": "The English display line of a non-deuterocanonical book cannot be corrected by an ops file, since display corrections are confined to the deuterocanon. The entry's own fields do not repeat the wording. Because the build may have altered a word here, the line is reported for checking against the JPS 1917 source by the text maintainers."
+ },
+ {
+  "unit": "S108",
+  "entry": "Isa.47.8a",
+  "finding": "Isa.47.11 (ENG) reads 'Yet shall evil came upon thee'",
+  "referral": "The English display line belongs to the JPS 1917 source text of a non-deuterocanonical book, and correction of display wording is confined to the deuterocanon. The entry's own fields do not repeat the slip, so the entry needs no change."
+ }
+]

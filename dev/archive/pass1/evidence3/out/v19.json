@@ -1,0 +1,3195 @@
+{
+ "batch": "v19",
+ "complete": true,
+ "booksDone": [
+  "Acts"
+ ],
+ "passages": {
+  "Acts.1.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.1.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.12a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus, Jewish Antiquities 20.169, places the Mount of Olives five stadia from Jerusalem (Jewish War 5.70 gives six), a distance of roughly one kilometre, consistent with the text's description of the hill as a sabbath day's journey from the city.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "damascus_document",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Damascus Document (CD 10.21; cf. 11.5-6), a sectarian law text attested in copies from Qumran and the Cairo Genizah, limits walking outside the town on the sabbath to a thousand cubits (two thousand for pasturing animals), attesting that a fixed sabbath walking limit was observed in the period.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.1.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.1.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.1.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 17.254 (cf. Jewish War 2.42-43), describes tens of thousands of Jews gathered in Jerusalem for the feast of Pentecost in 4 BCE, coming from Galilee, Idumaea, Jericho and Peraea, attesting Pentecost as a pilgrimage feast that drew large crowds to the city.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.2.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philo_legatio",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Philo, Embassy to Gaius 281-282, a letter of Agrippa I as Philo reports it, calls Jerusalem the mother-city of Jewish colonies in Egypt, Phoenicia, Syria, Pamphylia, Cilicia, most of Asia as far as Bithynia and Pontus, Europe, Crete, Cyprus, and Babylon and other satrapies beyond the Euphrates; most regions of the list in Acts are named there.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 14.114-118, quotes Strabo for the presence of Jews in Cyrene, Egypt and 'every city' of the inhabited world in the first century BCE.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.2.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.29a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus, Jewish Antiquities 7.392-394 and 16.179-183 (cf. Jewish War 1.61), reports that the tomb of David in Jerusalem was opened by John Hyrcanus and later entered by Herod, showing that a monument held to be David's tomb was known in the city in the late Second Temple period. Its location has not been identified archaeologically; the traditional site on Mount Zion is medieval.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.2.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.37a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.40a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.42a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.2.44a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.3.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 14.65, states that the priests offered the daily sacrifice in the morning and at the ninth hour, which agrees with the text's 'hour of prayer, being the ninth hour'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus, Jewish War 5.201, describes one temple gate of Corinthian bronze that far exceeded the others in value. Many scholars identify it with the 'Beautiful' gate of Acts (later rabbinic sources call an eastern gate the Nicanor Gate), but no ancient source outside Acts uses the name 'Beautiful', and the identification is disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.3.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus, Jewish Antiquities 20.220-221 (cf. Jewish War 5.185), describes an eastern portico of the temple attributed to Solomon, which matches the 'porch that is called Solomon's'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.3.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pilate_stone",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Pilate inscription from Caesarea Maritima (Israel Museum; AE 1963, 104), a Latin building dedication, names [Ponti]us Pilatus as prefect of Judaea and confirms his office in the period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Annals 15.44, a Roman historian, states that Christus suffered the extreme penalty under Tiberius at the hands of the procurator Pontius Pilatus, which independently attests Pilate's role in the execution.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.3.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.3.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish War 2.409, names Eleazar son of Ananias as 'captain of the temple' (strategos) in 66 CE, and Jewish Antiquities 20.131 mentions Ananus the strategos; both attest the office of temple captain.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 18.16, states that the Sadducees hold that souls perish with bodies. This agrees with the text's report that they objected to preaching the resurrection from the dead.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.4.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 18.26, 18.34-35 and 18.95, records Ananus (Annas) son of Sethi as high priest from 6 CE and Joseph called Caiaphas as high priest from about 18 to 36/37 CE. In 20.198 he notes that five of Ananus' sons later held the office, which fits the text's grouping of 'the kindred of the high priest'. He also names a son Jonathan as high priest in 36/37; some manuscripts of Acts (notably Codex Bezae) read 'Jonathan' for 'John' here.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "caiaphas_ossuary",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "An ossuary found in 1990 in a burial cave in south Jerusalem (Israel Museum) is inscribed 'Yehosef bar Qayafa'. It is widely, though not universally, identified with the high priest Caiaphas.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The text calls Annas 'the high priest' when, according to Josephus (Jewish Antiquities 18.34-35), Annas had been removed in 15 CE and Caiaphas held the office. Scholars commonly explain this by the continued use of the title for former high priests, which Josephus also shows, and by Annas' standing as head of the high-priestly family.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.4.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.4.15a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.4.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.4.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pilate_stone",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Pilate inscription from Caesarea confirms Pontius Pilate as prefect of Judaea.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 18.27, 18.36-38 and 18.101-125, attests Herod Antipas as tetrarch of Galilee and Peraea during Pilate's prefecture. Antipas' part in Jesus' trial is not mentioned outside the New Testament.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.4.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.4.32a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.4.36a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.5.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.5.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.5.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.199, says the high priest Ananus the younger belonged to the sect of the Sadducees, and 18.17 says that Sadducees, though few, were men of the highest standing. Both fit the text's link between the high priest and the Sadducees.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.5.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.5.27a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.5.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.33a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_life",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Life 190-191, describes Simon son of Gamaliel as a Pharisee of a very illustrious Jerusalem family, which indirectly attests a prominent Pharisaic Gamaliel in the previous generation. Later rabbinic tradition (Mishnah Sotah 9.15) honours Rabban Gamaliel the Elder.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.5.36a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.97-98, describes a Theudas, a self-styled prophet, who led a great multitude to the Jordan under the procurator Cuspius Fadus (about 44-46 CE); cavalry killed many and Theudas was beheaded. That date falls about a decade after the dramatic setting of Gamaliel's speech. Acts also places Judas the Galilean after Theudas, whereas Josephus dates Judas to the census of 6 CE. The numbers also differ (about four hundred in Acts; a 'great part' of the people in Josephus). Proposed resolutions include an earlier, otherwise unknown Theudas; an error of chronology in Acts; or an error in Josephus. None has won general agreement.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 18.1-10 and 20.102 (cf. Jewish War 2.118), attests Judas the Galilean, who incited revolt against the census of Quirinius (6 CE). Josephus does not record how Judas died, but he reports that Judas' sons James and Simon were crucified under Tiberius Alexander.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.5.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.5.40a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.2a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.5a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.8a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "theodotos_inscription",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Theodotos inscription from the Ophel in Jerusalem (Rockefeller Museum, IAA S-842), usually dated before 70 CE, records a synagogue built 'for the reading of the Law and the teaching of the commandments', with a guest-house for those from abroad. The builder's father bears the Latin name Vettenos. Some scholars connect the building with the 'synagogue of the Libertines', but this is conjecture; the date is also disputed by a minority.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "philo_legatio",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Philo, Embassy to Gaius 155, states that most Jews in Rome were freedmen (emancipated captives), which makes a congregation of 'Libertines' with links to Rome plausible.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.6.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.6.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.11a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 2.199, says that the sons of Jacob were buried at Hebron, whereas the text says the fathers were carried to Shechem and laid in a tomb there.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.7.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.23a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.35a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.37a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.39a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.42a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.44a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.7.48a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.51a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.54a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.7.57a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.20a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.26a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "kandake_meroe",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Meroitic inscriptions use kdke (kandake) as a title of royal women of Kush (Meroë), and Strabo (17.1.54) describes a queen Candace who fought Roman forces in the 20s BCE. The text's 'Candace, queen of the Ethiopians' matches this usage, though it treats the title as a name.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "pliny_natural_history",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Pliny the Elder, Natural History 6.186, reports that Nero's explorers found Meroë ruled by a queen Candace, 'a name that has passed from queen to queen for many years'. This is a first-century witness to the queen's title in the reign of Nero.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.8.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.8.36a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.8.39a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "legal",
+     "note": "Josephus, Jewish Antiquities 14.192-195, cites a decree of Julius Caesar confirming the high priest Hyrcanus II in his rights over questions of Jewish custom. No source attests that the high priest in the 30s CE could authorise the arrest and extradition of Jews from Damascus, a city outside Judaea; scholars dispute whether such letters could have carried legal force or only moral authority in the synagogues.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.9.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.9.7a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.9.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.13a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.9.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.9.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.9.19b": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.23a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.31a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.32a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.36a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.9.40a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.10.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cohors_ii_italica_inscription",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "A Latin funerary inscription from Carnuntum (ILS 9168) attests a cohors II Italica civium Romanorum belonging to the army of Syria around 69 CE. No source places an Italian cohort at Caesarea before 69. Between 41 and 44 CE Caesarea belonged to Agrippa I, and Josephus (Jewish Antiquities 19.365) describes the troops there as Caesareans and Sebastenians. Scholars suggest the episode is earlier than 41, or that Cornelius was detached or retired; the question remains open.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.10.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.10.23b": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.10.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_histories",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Tacitus, Histories 5.5, a hostile Roman witness, says that the Jews 'sit apart at meals' and keep themselves separate from other peoples. This attests Jewish table separation from Gentiles, which the text presents as a restriction on associating with foreigners; the text's wording ('unlawful') is stronger than the practice attested elsewhere, and Jewish practice varied.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.10.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.36a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.39a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.42a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.10.44a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.11.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.11.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.11.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.11.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.11.18a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.11.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.11.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.11.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Annals 15.44, reports that in 64 CE the populace at Rome called the followers of Christus 'Chrestiani/Christiani'. This attests the name by the 60s CE; that it arose first at Antioch is not attested outside Acts.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "pliny_letters_10_96",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Pliny the Younger, Letters 10.96 (about 112 CE), uses the name 'Christiani' as an established designation.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.11.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.51-53 and 20.101, describes a great famine in Judaea under the procurators Fadus and Tiberius Alexander (about 44-48 CE), during which Queen Helena of Adiabene bought grain in Egypt and figs in Cyprus for Jerusalem. This matches a famine 'in the days of Claudius' that affected Judaea.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "suetonius_claudius",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Suetonius, Claudius 18.2, speaks of persistent shortages (assiduae sterilitates) in Claudius' reign, and Tacitus, Annals 12.43, records a grain shortage at Rome in 51 CE. These are regional shortages in different years; no source attests a single famine 'over all the world'. Scholars read the phrase as describing a series of shortages across the empire.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.12.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 19.274-275 and 19.292-299, records that Claudius gave Judaea to Agrippa I in 41 CE, making him king over the former kingdom of Herod, and that he cultivated Jewish favour in Jerusalem. This agrees with 'Herod the king' acting in Jerusalem at Passover. The execution of James is not mentioned outside Acts.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.12.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.12.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.12.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.12.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Roman legal texts collected in Digest 48.3 (on the custody of accused persons) treat guards whose prisoners escape as liable to punishment, in some cases the penalty the prisoner would have suffered. The compilation is later (sixth century, from second- and third-century jurists), but it attests the principle behind the execution of the guards.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.12.20a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 19.343-350, independently narrates Agrippa I's death at Caesarea in 44 CE: at a festival, in a robe of silver, he was hailed by flatterers as a god, did not rebuke them, was struck with violent abdominal pain and died.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Josephus' account differs in details: it sets the scene at games in honour of Caesar, adds an owl as an omen, says the king died after five days of pain, and does not mention the embassy of Tyre and Sidon, Blastus, an angel or worms. Josephus attributes the death to the king's failure to rebuke the impiety, which is close to the text's 'because he gave not God the glory'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.12.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.13.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.13.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cassius_dio",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Cassius Dio, Roman History 54.4.1, records that in 22 BCE Augustus returned Cyprus to the Senate, so the island was governed by a proconsul, as the text has it.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "sergius_paulus_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Roman inscription (CIL VI 31545) names a L. Sergius Paullus among the curators of the Tiber banks under Claudius, and inscriptions from Pisidian Antioch attest a family of Sergii Paulli with estates there. Whether either is the proconsul of the text is disputed.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.13.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "theodotos_inscription",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Theodotos inscription from Jerusalem describes a synagogue built 'for the reading of the Law' and names its builder and his forebears as archisynagogoi (rulers of the synagogue). This attests both the reading of scripture and the office mentioned in the text.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.13.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.13.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 6.378, gives Saul's reign as eighteen years in Samuel's lifetime and twenty-two after his death, a total of forty years; the manuscripts vary at this point.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Elsewhere Josephus (Jewish Antiquities 10.143) gives Saul a reign of twenty years, so his figures are not consistent. The Hebrew text of 1 Samuel 13.1 is defective and gives no reliable total.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.13.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.13.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.34a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.38a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.40a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.42a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.13.46a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.13.48a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.14.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "xenophon_anabasis",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Xenophon, Anabasis 1.2.19, calls Iconium the last city of Phrygia. This matches the text, which has Paul flee from Iconium into 'the cities of Lycaonia' and so treats Iconium as not Lycaonian.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "pliny_natural_history",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Pliny the Elder, Natural History 5.95, counts Iconium as part of Lycaonia, so ancient writers differed on the boundary. Inscriptions of the Roman period indicate that Iconians regarded themselves as Phrygian.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.14.8a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.14.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ovid_metamorphoses",
+     "relation": "cultural_parallel",
+     "claimKind": "customary",
+     "note": "Ovid, Metamorphoses 8.611-724, tells a Phrygian legend in which Jupiter and Mercury visit the hill country in human form and are received by the old couple Baucis and Philemon.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "A tale from the same interior region of Asia Minor pairs Jupiter (Zeus) and Mercury (Hermes) as gods visiting mortals in human likeness, the pairing the Lystrans apply to Barnabas and Paul.",
+     "differs": "In Ovid the visitors are gods and the hosts are rewarded; in Acts the apostles reject the identification and refuse the sacrifice.",
+     "polemic": "Acts 14.15 urges the Lystrans to turn 'from these vain things unto a living God'."
+    }
+   ]
+  },
+  "Acts.14.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.14.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.14.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.14.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.14.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.15.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.15.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.15.15a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.15.19a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "theodotos_inscription",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The Theodotos inscription from Jerusalem, which records a synagogue built 'for the reading of the Law', attests the regular synagogue reading of the Law referred to in the text.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.15.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.28a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.15.36a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.16.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philippi_colony_site",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Coins and inscriptions from Philippi attest its status as a Roman colony, founded after the battle of 42 BCE and refounded after Actium as Colonia Iulia Augusta Philippensis.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "livy_45",
+     "relation": "complicates",
+     "claimKind": "geographic",
+     "note": "Livy (45.29) records that when Rome divided Macedonia into four districts in 167 BCE, Amphipolis was made the capital of the first district. This does not sit easily with calling Philippi 'the first of the district'. Some read the phrase as an honorific ('a leading city'); others follow a textual emendation ('a city of the first district').",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.16.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.16.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.16.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.16.35a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.16.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cicero_verrines",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Cicero, Against Verres 2.5.162, presents the scourging of a Roman citizen in Sicily, who cried 'civis Romanus sum', as an outrage against citizen rights. This attests the protection of citizens from beating by magistrates.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Digest 48.6.7 records that the Julian law on public violence (lex Iulia de vi publica) penalised any magistrate who killed, scourged or tortured a Roman citizen in defiance of his appeal.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.17.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.17.5a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "politarch_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Inscriptions from Thessalonica, among them the Roman-period inscription from the Vardar Gate now in the British Museum, name the city's chief magistrates as politarchs, the title the text uses for 'the rulers of the city'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.17.10a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.17.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.17.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.17.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.17.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pausanias_description",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Pausanias, Description of Greece 1.1.4, reports altars at Phalerum near Athens 'of gods called Unknown', attesting dedications to unknown gods in Attica.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "pausanias_description",
+     "relation": "complicates",
+     "claimKind": "material",
+     "note": "Pausanias (1.1.4; cf. 5.14.8 at Olympia) and Diogenes Laertius (1.110, on anonymous altars at Athens) speak of unknown gods in the plural or of nameless altars. No altar inscribed to a single 'unknown god' has been found at Athens, and Jerome already claimed that the inscription read in the plural. Scholars variously treat the singular as Luke's adaptation or as an unattested but possible dedication.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.17.24a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.17.26a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.17.28a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "aratus_phaenomena",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Aratus, Phaenomena 5 (third century BCE), contains the half-line 'for we are also his offspring' (tou gar kai genos esmen), spoken of Zeus. This confirms that the words come from a Greek poet; a similar phrase occurs in Cleanthes' Hymn to Zeus.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.17.30a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.17.32a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "suetonius_claudius",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Suetonius, Claudius 25.4, reports that Claudius expelled from Rome the Jews who were constantly causing disturbances 'at the instigation of Chrestus'. This independently attests an expulsion of Jews from Rome under Claudius.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "cassius_dio",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Cassius Dio, Roman History 60.6.6, states that Claudius did not expel the Jews, because they were too numerous, but forbade their meetings; he places the measure at the start of the reign (41 CE). Orosius (7.6.15) dates an expulsion to Claudius' ninth year (49 CE), citing Josephus, but the passage is not found in Josephus. Scholars debate whether there was one measure or two, and the date.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.18.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.18.12a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "delphi_gallio_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "The Delphi inscription (Fouilles de Delphes III 4, 286; SIG3 801 D), a letter of Claudius dated by his 26th imperial acclamation to about 52 CE, names [Iu]nius Gallio as proconsul of Achaia. It confirms Gallio's office and places his proconsulship about 51-52 CE (some argue 50-51), a fixed point for Pauline chronology.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.18.14a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.18a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish War 2.313, describes the custom by which people afflicted by illness or distress vowed to abstain from wine and shave their heads before offering sacrifice, and reports that Bernice was fulfilling such a vow. This attests the practice of a temporary vow ending in the shaving of the head.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.18.19a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.18.27a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.19.1a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.19.5a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.19.8a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.19.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.19.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 8.45-49, describes a Jewish exorcist, Eleazar, driving out a demon before Vespasian by invoking Solomon's name and incantations. This attests Jewish exorcists who used powerful names.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "silent",
+     "claimKind": "historical",
+     "note": "No high priest named Sceva appears in Josephus' list of high priests (Jewish Antiquities 20.224-251) or elsewhere. Scholars suggest that 'chief priest' denotes a member of a high-priestly family or a self-styled title used by itinerant exorcists.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.19.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.19.21a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.19.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ephesus_site",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Excavations at Ephesus have uncovered the remains of the Artemision, the great temple of Artemis outside the city, one of the most renowned sanctuaries of the Greek world.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "ephesus_salutaris_foundation",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "The foundation inscription of C. Vibius Salutaris at Ephesus (104 CE) provides for gold and silver images, among them images of Artemis, to be carried in procession to the theatre. It attests the city's investment in silver cult images of Artemis. No silver miniature shrines (naoi) of the kind the text implies have been found, though terracotta shrine models of the goddess are known.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "pausanias_description",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Pausanias, Description of Greece 4.31.8, states that all cities worship the Ephesian Artemis and that individuals hold her in the highest honour, which agrees with 'whom all Asia and the world worshippeth'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.19.28a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ephesus_site",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "The Great Theatre of Ephesus, excavated and enlarged in the first century CE, held roughly twenty to twenty-five thousand people, and civic assemblies met there; this fits a mass assembly 'in the theatre'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "ephesus_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Inscriptions of Ephesus attest Asiarchs, holders of a prominent provincial office connected with the imperial cult, among the city's leading men. The exact function of the office is debated.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.19.32a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.19.35a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "ephesus_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Ephesian inscriptions frequently name the 'secretary of the people' (grammateus tou demou) as the chief civic official presiding over the assembly, and inscriptions and coins give Ephesus the title neokoros ('temple-warden'), later expressly of Artemis. This agrees with the town clerk and the city's title in the text.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.19.38a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Asia was a senatorial province under a proconsul. Tacitus, Annals 13.1, records that the proconsul of Asia, Junius Silanus, was murdered in 54 CE by the imperial agents Celer and Helius. Some scholars connect the plural 'there are proconsuls' with the interval that followed; most take it as a generic plural.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.20.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.20.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.20.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.20.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.13a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.20.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.20.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.29a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.32a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.20.36a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.4a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.21.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.10a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.21.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.21.15a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 19.294, reports that Agrippa I, on arriving in Jerusalem, arranged for very many Nazirites to be shaved. This attests the pious custom of meeting the costs of others' Nazirite offerings, which is what Paul is asked to do.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.21.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.21.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "temple_warning_inscription",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Greek warning inscriptions from the balustrade of Herod's temple (complete stone: Istanbul Archaeology Museums 2196 T; fragment: Israel Museum, IAA 1936-989) forbid any foreigner to pass the barrier into the sanctuary, on pain of death. This confirms the prohibition underlying the charge that Paul brought Greeks into the temple.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Josephus, Jewish War 5.193-194 (cf. Jewish Antiquities 15.417), describes the stone balustrade with pillars bearing warnings in Greek and Latin that no foreigner might enter the holy place.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.21.30a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish War 5.238-247, describes the Antonia fortress at the corner of the temple porticoes, where a Roman cohort was permanently stationed. At festivals its soldiers stood armed along the porticoes to watch the people for disturbances, and stairways led down from the fortress to the porticoes. This agrees with the rapid intervention of the tribune and soldiers.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.21.33a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "material",
+     "note": "Josephus, Jewish War 5.243, mentions the stairways (katabaseis) by which soldiers descended from the Antonia to the temple porticoes, which matches 'the stairs' on which Paul was carried into the castle.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.21.37a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish War 2.261-263 (cf. Jewish Antiquities 20.169-172), describes an Egyptian false prophet under Felix who led a following from the wilderness towards the Mount of Olives. Felix attacked and dispersed them, but the Egyptian escaped. This fits the tribune's supposition that the Egyptian was still at large.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "The numbers differ: Jewish War 2.261 gives about thirty thousand followers, Jewish Antiquities 20.171 says four hundred were killed and two hundred captured, and Acts has four thousand. Josephus also treats the sicarii (War 2.254-257) as a separate movement from the Egyptian's following.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.22.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.22.3a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_life",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Life 190-191, attests the prominence of the Pharisaic family of Gamaliel in Jerusalem through his son Simon.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish War 2.162 (cf. Life 191), describes the Pharisees as reputed to interpret the laws with the greatest exactness (akribeia), the term the text uses for Paul's training 'according to the strict manner of the law'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.22.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.22.9a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.22.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.22.17a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.22.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.22.22a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Roman legal texts collected in Digest 48.18 regulate interrogation under torture (quaestio) and restrict it for citizens. This attests examination by scourging as a procedure for non-citizens, which Paul's citizenship then forbids.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.22.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Digest 48.6.7 records that the Julian law on public violence forbade magistrates to scourge or torture a Roman citizen, which is the protection Paul invokes.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "cicero_verrines",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Cicero, Against Verres 2.5.162-170, treats the scourging of a man claiming Roman citizenship as a grave crime, attesting the force of the claim 'I am a Roman'.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "cassius_dio",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Cassius Dio, Roman History 60.17.5-6, reports that under Claudius citizenship was sold by Messalina and the imperial freedmen, at first for large sums and later cheaply. This fits the tribune's 'with a great sum obtained I this citizenship'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.22.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.103 and 20.131, records Ananias son of Nedebaeus as high priest from about 47 CE (sent to Rome in chains under Quadratus about 52); 20.205-207 describes his wealth and the violence of his servants; Jewish War 2.441 reports his murder in 66 CE. This confirms the high priest's name and office in the period.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.23.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.23.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish War 2.164-165 (cf. Jewish Antiquities 18.16), says the Sadducees reject the persistence of the soul and rewards and punishments after death, while the Pharisees affirm them. This confirms the division over resurrection.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_war",
+     "relation": "complicates",
+     "claimKind": "customary",
+     "note": "No source outside Acts says that the Sadducees denied angels and spirits, and they accepted the Torah, which speaks of angels. Scholars variously take the phrase to mean a denial of the developed angelology of the period, or of the survival of the dead as angel-like or spirit beings.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.23.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.11a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.23.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.16a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.20a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.23a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_histories",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Histories 5.9, and Annals 12.54, name Antonius Felix, the freedman brother of Pallas, as governor of Judaea under Claudius.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.137, records that Claudius sent Felix, the brother of Pallas, to govern Judaea (about 52 CE).",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.23.25a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "cassius_dio",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Cassius Dio, Roman History 60.17.5-7, describes the sale and grant of citizenship under Claudius; new citizens customarily took the nomen of the emperor under whom they were enfranchised. A tribune named Claudius Lysias, with a Greek cognomen, who had bought his citizenship, fits that practice.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.23.27a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.23.31a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus, Jewish Antiquities 16.142-143, records that Herod founded Antipatris in the plain of Kapharsaba, named after his father Antipater; it lay on the route from Jerusalem to Caesarea.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.23.34a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.24.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.24.2a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.160-161, reports that Felix captured the brigand chief Eleazar and put down many brigands, which corresponds to Tertullus' praise of the governor's measures.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tacitus_histories",
+     "relation": "complicates",
+     "claimKind": "historical",
+     "note": "Tacitus, Histories 5.9, says that Felix exercised royal power 'with the mind of a slave' with every kind of cruelty and lust, and Annals 12.54 says his impunity encouraged crime. Josephus (Jewish War 2.254-265) describes the rise of the sicarii and other disturbances under him. The claim of 'much peace' belongs to a flattering speech and is not borne out by these sources.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.24.5a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.24.10a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Annals 12.54, states that Felix had governed Samaria while Cumanus governed Galilee, implying an earlier tenure in the region, whereas Josephus (Jewish Antiquities 20.137) has Felix succeed Cumanus about 52 CE. On either account Felix had held office for several years by the time of Paul's hearing.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.24.14a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.24.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.24.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.24.24a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.141-144, records that Drusilla, daughter of Agrippa I, was married to Azizus king of Emesa and was persuaded by Felix, through a Cypriot Jewish magician named Simon, to leave her husband and marry him. This confirms that Felix's wife Drusilla was Jewish.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.24.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.182 (cf. Jewish War 2.271), records that Porcius Festus was sent by Nero to succeed Felix. The year of the succession is disputed in scholarship (proposals range from about 55 to 60 CE).",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.25.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.4a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.6a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_letters_10_96",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Pliny the Younger, Letters 10.96.4, reports that accused Christians who were Roman citizens were set aside 'to be sent to the city' (Rome), attesting the transfer of citizen defendants to Rome.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Digest 48.6.7 records that the Julian law on public violence protected a Roman citizen who appealed (to the people, later to the emperor) against execution, scourging or torture by a magistrate.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.25.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.13a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Josephus, Jewish Antiquities 20.145-147 and Jewish War 2.344 and 2.402, attests Agrippa II and his sister Bernice appearing together in public life in this period, confirming the pair's visit as plausible in persons and date.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "tacitus_histories",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Histories 2.2 (cf. 2.81), mentions Queen Berenice and her later association with Titus, attesting her standing.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Digest 48.17.1 cites a rescript of Trajan that absent persons should not be condemned, a later statement of the principle Festus invokes, that the accused must face his accusers and make his defence.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.25.17a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.22a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.23a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.25.26a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.26.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.26.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_war",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish War 2.162 and 1.110 and Life 191, describes the Pharisees as the party reputed to interpret the law with the greatest exactness, which agrees with 'the straitest sect of our religion'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.26.6a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.9a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.26.12a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.16a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.19a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.22a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.24a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.26.27a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.26.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.1a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "speira_augusta_inscription",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "A Greek inscription from Batanaea (OGIS 421) names an officer of a 'speira Augusta' (Augustan cohort) in the region under Agrippa II. Its identification with the cohort of the text is uncertain.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.3a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.4a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "lucian_navigium",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Lucian, The Ship 7-9, describes the great Alexandrian grain ship Isis bound for Italy, which was driven by contrary winds to Sidon and then along the coast of Asia Minor past Lycia. This attests a northern route for Alexandrian grain ships along the Lycian coast, where the text has Julius find an Alexandrian ship sailing for Italy at Myra.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.7a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.9a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_natural_history",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Pliny the Elder, Natural History 2.122, says that the spring west wind reopens the seas to navigation, reflecting the Roman practice of avoiding the open sea in winter. Later writers such as Vegetius (4.39) date the onset of danger to mid-September and the closing of the sea to November. This fits the text's statement that sailing had become dangerous after 'the Fast' (the Day of Atonement, in September or October).",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.12a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.14a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "pliny_natural_history",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Pliny the Elder, Natural History 5.26, describes the Syrtes off the Libyan coast as dangerous shallows feared by sailors, which explains the crew's fear of being driven onto the Syrtis.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.18a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.21a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.27.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.27.27a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_life",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus, Life 15, says that his own ship to Rome (about 63 CE) foundered 'in the midst of the Adria'. This attests the wide first-century use of 'Adria' for the open central Mediterranean, consistent with a ship drifting towards Malta 'in the sea of Adria'.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.30a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.33a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.27.35a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus_life",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Life 15, says that about six hundred people were aboard the ship that carried him towards Rome, showing that a merchant ship carrying 276 people, as in the text, was well within known capacities.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.27.39a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.27.42a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "digest_justinian",
+     "relation": "corroborates",
+     "claimKind": "legal",
+     "note": "Digest 48.3 treats guards who allow prisoners to escape as liable to punishment, which explains the soldiers' wish to kill the prisoners. The compilation is late but preserves earlier Roman law.",
+     "basis": "inference",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.1a": {
+   "historical": true,
+   "records": []
+  },
+  "Acts.28.3a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.28.7a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "malta_protos_inscriptions",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Inscriptions from Malta, one Greek (IG XIV 601) and one Latin (CIL X 7495), give a local dignitary the title 'first of the Maltese' (protos Melitaion / municipi Melitensium primus). This matches the text's 'chief man of the island'. Whether the phrase was a formal office or an honorific is debated.",
+     "basis": "direct",
+     "uncertain": true,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.11a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "seneca_epistle_77",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Seneca, Moral Letters 77.1, describes the arrival of the Alexandrian ships at Puteoli and the crowds gathering to greet them, attesting Puteoli as the Italian port of the Alexandrian grain fleet.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus_life",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Josephus, Life 16, says that he landed at Dicaearchia (Puteoli) on his voyage to Rome, confirming Puteoli as the usual landing for travellers from the east.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "lucian_navigium",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Lucian, The Ship 5, notes that the grain ship Isis carried the goddess whose name it bore on either side of the prow. This attests the custom of naming ships after deities and displaying their emblems, which the text's 'sign of the Twin Brothers' (the Dioscuri) reflects.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.15a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "horace_satires_1_5",
+     "relation": "corroborates",
+     "claimKind": "geographic",
+     "note": "Horace, Satires 1.5.3-6, describes Forum Appi on the Appian Way, crowded with boatmen and innkeepers, a day's stage from Rome on the road from the south. This confirms the location of 'the Market of Appius' on the route to Rome.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    },
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 18.203-204 and 18.235-237, describes Agrippa I held in Rome under military custody, guarded by soldiers, and later allowed to live in his own house under guard. This attests the form of custody in which Paul 'was suffered to abide by himself with the soldier that guarded him'.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.17a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "philo_legatio",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Philo, Embassy to Gaius 155-157, describes the large Jewish community of Rome living across the Tiber, with its own houses of prayer, attesting an organised community with leaders whom Paul could call together.",
+     "basis": "direct",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.21a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "tacitus_annals",
+     "relation": "corroborates",
+     "claimKind": "historical",
+     "note": "Tacitus, Annals 15.44, says that the Christians at Rome in 64 CE were hated for their alleged abominations and calls their belief a 'deadly superstition'. This attests the hostility towards the movement that the Roman Jewish leaders mention.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  },
+  "Acts.28.23a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.28.25a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.28.28a": {
+   "historical": false,
+   "records": []
+  },
+  "Acts.28.30a": {
+   "historical": true,
+   "records": [
+    {
+     "key": "josephus",
+     "relation": "corroborates",
+     "claimKind": "customary",
+     "note": "Josephus, Jewish Antiquities 18.235-237, reports that Agrippa I, while a prisoner at Rome, was moved to his own house under continuing guard. This is a parallel for a prisoner living in his own lodging under military custody.",
+     "basis": "inference",
+     "uncertain": false,
+     "similar": "",
+     "differs": "",
+     "polemic": ""
+    }
+   ]
+  }
+ },
+ "newSources": [
+  {
+   "key": "josephus_war",
+   "name": "Flavius Josephus, Jewish War",
+   "date": "c. 75-79 CE",
+   "what": "Josephus' history of the Jewish revolt against Rome, with a background survey from the Maccabees; a first-century Jewish witness to Judaea, its institutions and the temple.",
+   "urls": [
+    {
+     "url": "https://www.gutenberg.org/ebooks/2850",
+     "label": "Project Gutenberg: The Wars of the Jews (Whiston translation)"
+    }
+   ]
+  },
+  {
+   "key": "josephus_life",
+   "name": "Flavius Josephus, Life (Vita)",
+   "date": "c. 94-100 CE",
+   "what": "Josephus' autobiography, appended to the Jewish Antiquities, including his voyage to Rome and his account of Jerusalem's leading families.",
+   "urls": [
+    {
+     "url": "https://gutenberg.org/ebooks/2846",
+     "label": "Project Gutenberg: The Life of Flavius Josephus (Whiston translation)"
+    }
+   ]
+  },
+  {
+   "key": "pilate_stone",
+   "name": "Pilate inscription (Caesarea Maritima)",
+   "date": "c. 26-36 CE",
+   "what": "Limestone block found at Caesarea in 1961 bearing a Latin dedication of a Tiberieum by Pontius Pilatus, prefect of Judaea (AE 1963, 104); Israel Museum, Jerusalem.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+     "label": "Wikipedia (last-resort reference): Pilate stone"
+    },
+    {
+     "url": "https://artsandculture.google.com/asset/SgGV0ad7K8m3BQ",
+     "label": "Google Arts & Culture (Israel Museum): Latin dedicatory inscription mentioning Pontius Pilate"
+    }
+   ]
+  },
+  {
+   "key": "caiaphas_ossuary",
+   "name": "Caiaphas ossuary (Jerusalem)",
+   "date": "1st century CE",
+   "what": "Decorated limestone ossuary found in 1990 in a burial cave in south Jerusalem, inscribed 'Yehosef bar Qayafa'; Israel Museum. Its identification with the high priest Caiaphas is widely accepted but disputed.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+     "label": "Wikipedia (last-resort reference): Caiaphas ossuary"
+    },
+    {
+     "url": "https://cojs.org/ossuary_of_the_high_priest_caiaphas-_18-36_ce/",
+     "label": "Center for Online Judaic Studies: Ossuary of the high priest Caiaphas"
+    }
+   ]
+  },
+  {
+   "key": "delphi_gallio_inscription",
+   "name": "Delphi (Gallio) inscription",
+   "date": "c. 52 CE",
+   "what": "Fragments of a letter of Claudius to Delphi naming Junius Gallio as proconsul of Achaia (Fouilles de Delphes III 4, 286; SIG3 801 D); the fixed point for dating Paul's stay in Corinth.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+     "label": "Wikipedia (last-resort reference): Delphi Inscription"
+    }
+   ]
+  },
+  {
+   "key": "temple_warning_inscription",
+   "name": "Temple warning (balustrade) inscriptions, Jerusalem",
+   "date": "before 70 CE",
+   "what": "Greek inscriptions from the barrier of Herod's temple forbidding foreigners to enter on pain of death; complete stone in Istanbul Archaeology Museums (2196 T), fragment in the Israel Museum (IAA 1936-989).",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+     "label": "Wikipedia (last-resort reference): Temple Warning inscription"
+    },
+    {
+     "url": "https://livius.org/sources/content/the-temple-inscription",
+     "label": "Livius: The Temple inscription"
+    }
+   ]
+  },
+  {
+   "key": "theodotos_inscription",
+   "name": "Theodotos synagogue inscription (Jerusalem)",
+   "date": "1st century BCE - 70 CE (disputed)",
+   "what": "Greek building inscription from the Ophel recording a synagogue for the reading of the Law, with a guest-house for visitors from abroad, built by Theodotos son of Vettenos, priest and archisynagogos; Rockefeller Museum, IAA S-842.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Theodotos_inscription",
+     "label": "Wikipedia (last-resort reference): Theodotos inscription"
+    },
+    {
+     "url": "https://www.worldhistory.org/image/4031/theodotos-inscription/",
+     "label": "World History Encyclopedia: Theodotos inscription"
+    }
+   ]
+  },
+  {
+   "key": "politarch_inscriptions",
+   "name": "Politarch inscriptions of Thessalonica (incl. Vardar Gate inscription)",
+   "date": "Roman period",
+   "what": "Inscriptions from Thessalonica and other Macedonian cities naming the chief civic magistrates as politarchs; the Vardar Gate inscription is in the British Museum.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Politarch",
+     "label": "Wikipedia (last-resort reference): Politarch"
+    },
+    {
+     "url": "https://holylandphotos.org/photos/GNMTTHCT22",
+     "label": "HolyLandPhotos: Politarch inscription"
+    }
+   ]
+  },
+  {
+   "key": "suetonius_claudius",
+   "name": "Suetonius, Life of Claudius",
+   "date": "c. 121 CE",
+   "what": "Suetonius' biography of Claudius, including the expulsion of Jews 'impulsore Chresto' (25.4) and shortages in the reign (18.2).",
+   "urls": [
+    {
+     "url": "https://www.gutenberg.org/cache/epub/6390/pg6390.html",
+     "label": "Project Gutenberg: Lives of the Twelve Caesars, vol. 5, Claudius"
+    },
+    {
+     "url": "https://cts.perseids.org/read/latinLit/phi1348/abo015/perseus-eng2/24-25",
+     "label": "Perseus (Perseids): Divus Claudius 24-25"
+    }
+   ]
+  },
+  {
+   "key": "tacitus_annals",
+   "name": "Tacitus, Annals",
+   "date": "c. 116 CE",
+   "what": "Tacitus' history of the Julio-Claudian emperors; relevant passages include 12.43, 12.54, 13.1 and 15.44 (Nero and the Christians; Christus executed under Pilate).",
+   "urls": [
+    {
+     "url": "https://pages.uoregon.edu/sshoemak/321/texts/tacitus.htm",
+     "label": "University of Oregon: Tacitus, Annals 15.44 (translation)"
+    }
+   ]
+  },
+  {
+   "key": "tacitus_histories",
+   "name": "Tacitus, Histories",
+   "date": "c. 100-110 CE",
+   "what": "Tacitus' history of 69-70 CE; book 5 includes an ethnography of the Jews (5.5) and a sketch of Judaea's governors, including Felix (5.9).",
+   "urls": [
+    {
+     "url": "https://gutenberg.org/files/16927/16927-h/16927-h.htm",
+     "label": "Project Gutenberg: Tacitus, The Histories"
+    },
+    {
+     "url": "https://cojs.org/?p=15064",
+     "label": "Center for Online Judaic Studies: Tacitus, Histories 5.9"
+    }
+   ]
+  },
+  {
+   "key": "pliny_letters_10_96",
+   "name": "Pliny the Younger, Letters 10.96 (to Trajan, on the Christians)",
+   "date": "c. 112 CE",
+   "what": "Letter of the governor of Bithynia-Pontus describing his procedure against Christians, including sending citizen defendants to Rome.",
+   "urls": [
+    {
+     "url": "https://sourcebooks.web.fordham.edu/source/pliny1.asp",
+     "label": "Fordham Internet History Sourcebooks: Pliny on the Christians"
+    },
+    {
+     "url": "https://www.worldhistory.org/article/1846/pliny-the-younger-on-christianity/",
+     "label": "World History Encyclopedia: Pliny the Younger on Christianity"
+    }
+   ]
+  },
+  {
+   "key": "philo_legatio",
+   "name": "Philo of Alexandria, Embassy to Gaius (Legatio ad Gaium)",
+   "date": "c. 41 CE",
+   "what": "Philo's account of the Alexandrian Jewish embassy to Caligula, with information on the Jewish community of Rome (155-157) and the extent of the diaspora (281-282).",
+   "urls": [
+    {
+     "url": "https://en.wikisource.org/wiki/On_the_Embassy_to_Gaius",
+     "label": "Wikisource: On the Embassy to Gaius (Yonge translation)"
+    },
+    {
+     "url": "https://atlas.perseus.tufts.edu/library/urn:cts:greekLit:tlg0018.tlg031.1st1K-eng1",
+     "label": "Scaife/Perseus: Legatio ad Gaium (English)"
+    }
+   ]
+  },
+  {
+   "key": "cassius_dio",
+   "name": "Cassius Dio, Roman History",
+   "date": "early 3rd century CE",
+   "what": "Greek history of Rome by a senator, drawing on earlier sources; relevant passages include 54.4.1 (Cyprus returned to the Senate), 60.6.6 (Claudius and the Jews of Rome) and 60.17.5-7 (sale of citizenship).",
+   "urls": [
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/60*.html",
+     "label": "LacusCurtius: Cassius Dio, book 60 (Loeb translation)"
+    },
+    {
+     "url": "https://lexundria.com/dio/60.17/cy",
+     "label": "Lexundria: Cassius Dio 60.17"
+    }
+   ]
+  },
+  {
+   "key": "malta_protos_inscriptions",
+   "name": "Inscriptions of Roman Malta naming the 'first of the Maltese'",
+   "date": "1st-2nd century CE",
+   "what": "A Greek (IG XIV 601) and a Latin (CIL X 7495) inscription from Malta giving a local notable the title protos Melitaion / municipi Melitensium primus.",
+   "urls": [
+    {
+     "url": "https://revistas.ucm.es/index.php/GERI/it/article/view/96079",
+     "label": "Gerión: Documenti epigrafici sulle istituzioni di Melita (Malta) in età romana"
+    }
+   ]
+  },
+  {
+   "key": "kandake_meroe",
+   "name": "Kandake (Candace), queens and royal women of Kush (Meroë)",
+   "date": "3rd century BCE - 4th century CE",
+   "what": "Meroitic inscriptions and reliefs attest the title kdke for royal women of Kush; Greek and Roman writers (Strabo 17.1.54; Pliny, Natural History 6.186) treat 'Candace' as the queen's name.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kandake",
+     "label": "Wikipedia (last-resort reference): Kandake"
+    },
+    {
+     "url": "https://worldhistory.org/The_Candaces_of_Meroe",
+     "label": "World History Encyclopedia: The Candaces of Meroe"
+    }
+   ]
+  },
+  {
+   "key": "pliny_natural_history",
+   "name": "Pliny the Elder, Natural History",
+   "date": "c. 77 CE",
+   "what": "Encyclopaedic work of a first-century Roman official, including geography (books 3-6) and navigation (book 2).",
+   "urls": [
+    {
+     "url": "https://static.jatland.com/home/Natural_History_by_Pliny_Book_VI/Chapter_35",
+     "label": "Jatland wiki: Pliny, Natural History 6.35 (Bostock-Riley translation)"
+    }
+   ]
+  },
+  {
+   "key": "sergius_paulus_inscriptions",
+   "name": "Inscriptions naming members of the Sergii Paulli",
+   "date": "1st century CE",
+   "what": "Inscriptions from Rome (CIL VI 31545, curators of the Tiber under Claudius) and Pisidian Antioch naming Sergii Paulli; their link with the proconsul of Acts 13 is debated.",
+   "urls": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sergius_Paulus",
+     "label": "Wikipedia (last-resort reference): Sergius Paulus"
+    },
+    {
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/why-did-paul-go-to-pisidian-antioch/",
+     "label": "Biblical Archaeology Society: Why did Paul go to Pisidian Antioch?"
+    }
+   ]
+  },
+  {
+   "key": "ephesus_salutaris_foundation",
+   "name": "Foundation inscription of C. Vibius Salutaris (Ephesus)",
+   "date": "104 CE",
+   "what": "Long inscription from the theatre of Ephesus recording Salutaris' endowment of gold and silver images, including images of Artemis, carried in procession between the Artemision and the theatre.",
+   "urls": [
+    {
+     "url": "https://heurist.huma-num.fr/heurist/judaism_and_rome/view/242",
+     "label": "Judaism and Rome: The Salutaris foundation"
+    },
+    {
+     "url": "https://www.upo.es/investiga/processionsandempire/caius-vibius-salutaris-foundation-2-2/",
+     "label": "Processions and Empire (Universidad Pablo de Olavide): Caius Vibius Salutaris foundation"
+    }
+   ]
+  },
+  {
+   "key": "ephesus_site",
+   "name": "Ephesus archaeological site (Artemision and Great Theatre)",
+   "date": "Hellenistic and Roman periods",
+   "what": "Excavated city of Ephesus, including the remains of the temple of Artemis and the Great Theatre; a UNESCO World Heritage site.",
+   "urls": [
+    {
+     "url": "https://whc.unesco.org/en/list/1018",
+     "label": "UNESCO World Heritage: Ephesus"
+    }
+   ]
+  },
+  {
+   "key": "ephesus_inscriptions",
+   "name": "Inscriptions of Ephesus (Die Inschriften von Ephesos, IK 11-17)",
+   "date": "Hellenistic and Roman periods",
+   "what": "The corpus of Ephesian inscriptions, attesting civic offices (grammateus of the people), Asiarchs and the city's title neokoros.",
+   "urls": []
+  },
+  {
+   "key": "pausanias_description",
+   "name": "Pausanias, Description of Greece",
+   "date": "c. 160-180 CE",
+   "what": "Greek travel description of Greece; notes altars of 'gods called Unknown' at Phalerum (1.1.4) and the cult of Ephesian Artemis (4.31.8).",
+   "urls": [
+    {
+     "url": "https://fgh.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/1.1.4",
+     "label": "Perseus (Perseids): Pausanias 1.1.4"
+    },
+    {
+     "url": "https://theoi.com/Text/Pausanias1A.html",
+     "label": "Theoi: Pausanias book 1 (translation)"
+    }
+   ]
+  },
+  {
+   "key": "aratus_phaenomena",
+   "name": "Aratus, Phaenomena",
+   "date": "3rd century BCE",
+   "what": "Greek didactic poem on the constellations, opening with a hymn to Zeus containing 'for we are also his offspring' (line 5).",
+   "urls": [
+    {
+     "url": "https://www.theoi.com/Text/AratusPhaenomena.html",
+     "label": "Theoi: Aratus, Phaenomena (Mair translation)"
+    },
+    {
+     "url": "https://topostext.org/work/551",
+     "label": "ToposText: Aratus, Phaenomena"
+    }
+   ]
+  },
+  {
+   "key": "philippi_colony_site",
+   "name": "Philippi (Colonia Iulia Augusta Philippensis): site, coins and inscriptions",
+   "date": "from 42 BCE",
+   "what": "Archaeological site of the Roman colony of Philippi, a UNESCO World Heritage site; colonial coins and Latin inscriptions attest its status.",
+   "urls": [
+    {
+     "url": "https://www.worldheritagesite.org/list/id/1517",
+     "label": "World Heritage Site: Archaeological Site of Philippi"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Philippi",
+     "label": "Wikipedia (last-resort reference): Philippi"
+    }
+   ]
+  },
+  {
+   "key": "livy_45",
+   "name": "Livy, History of Rome, book 45",
+   "date": "c. 10 BCE",
+   "what": "Livy's account of the Roman settlement of Macedonia in 167 BCE into four districts (45.29).",
+   "urls": []
+  },
+  {
+   "key": "horace_satires_1_5",
+   "name": "Horace, Satires 1.5 (Journey to Brundisium)",
+   "date": "c. 35 BCE",
+   "what": "Horace's verse account of a journey along the Appian Way, including Forum Appi.",
+   "urls": [
+    {
+     "url": "https://cts.perseids.org/read/latinLit/phi0893/phi004/perseus-eng2/1.5.1-1.5.86",
+     "label": "Perseus (Perseids): Horace, Satires 1.5"
+    }
+   ]
+  },
+  {
+   "key": "seneca_epistle_77",
+   "name": "Seneca, Moral Letters to Lucilius 77",
+   "date": "c. 64 CE",
+   "what": "Letter describing the arrival of the Alexandrian mail ships at Puteoli.",
+   "urls": [
+    {
+     "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-77",
+     "label": "Standard Ebooks: Seneca, Letter 77 (Gummere translation)"
+    }
+   ]
+  },
+  {
+   "key": "lucian_navigium",
+   "name": "Lucian, The Ship (Navigium)",
+   "date": "2nd century CE",
+   "what": "Dialogue describing the Alexandrian grain ship Isis, its size, emblem and route to Italy.",
+   "urls": [
+    {
+     "url": "https://topostext.org/work/349",
+     "label": "ToposText: Lucian, The Ship"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Isis_(ship)",
+     "label": "Wikipedia (last-resort reference): Isis (ship)"
+    }
+   ]
+  },
+  {
+   "key": "xenophon_anabasis",
+   "name": "Xenophon, Anabasis",
+   "date": "c. 370 BCE",
+   "what": "Xenophon's account of Cyrus' march; 1.2.19 calls Iconium the last city of Phrygia.",
+   "urls": [
+    {
+     "url": "https://cts.perseids.org/read/greekLit/tlg0032/tlg006/perseus-eng2/1.2.12-1.2.22",
+     "label": "Perseus (Perseids): Xenophon, Anabasis 1.2.12-22"
+    }
+   ]
+  },
+  {
+   "key": "cicero_verrines",
+   "name": "Cicero, Against Verres (second action, book 5)",
+   "date": "70 BCE",
+   "what": "Cicero's prosecution speech; 2.5.158-170 on the scourging and crucifixion of Gavius, a Roman citizen.",
+   "urls": [
+    {
+     "url": "https://fgh.perseids.org/read/latinLit/phi0474/phi005/perseus-eng2/2.5.158-2.5.165",
+     "label": "Perseus (Perseids): Cicero, In Verrem 2.5.158-165"
+    }
+   ]
+  },
+  {
+   "key": "digest_justinian",
+   "name": "Digest of Justinian, book 48 (criminal law)",
+   "date": "compiled 533 CE from jurists of the 1st-3rd centuries",
+   "what": "Roman legal compilation; book 48 covers custody of accused persons (48.3), the Julian law on public violence (48.6), interrogation (48.18) and absent defendants (48.17).",
+   "urls": [
+    {
+     "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm",
+     "label": "Université Grenoble Alpes: Digest book 48 (Scott translation)"
+    }
+   ]
+  },
+  {
+   "key": "damascus_document",
+   "name": "Damascus Document (CD; Qumran copies)",
+   "date": "c. 100 BCE",
+   "what": "Sectarian Jewish law and admonition text known from the Cairo Genizah and Qumran, including a sabbath code with a walking limit (CD 10.21).",
+   "urls": [
+    {
+     "url": "https://ccat.sas.upenn.edu/rak/courses/225/CD1910.html",
+     "label": "University of Pennsylvania (R. Kraft): The Damascus Document, text"
+    }
+   ]
+  },
+  {
+   "key": "ovid_metamorphoses",
+   "name": "Ovid, Metamorphoses (Baucis and Philemon, 8.611-724)",
+   "date": "c. 8 CE",
+   "what": "Latin mythological poem; the episode of Jupiter and Mercury visiting Baucis and Philemon in Phrygia in human form.",
+   "urls": []
+  },
+  {
+   "key": "cohors_ii_italica_inscription",
+   "name": "Inscription of the cohors II Italica civium Romanorum (Carnuntum, ILS 9168)",
+   "date": "c. 69 CE",
+   "what": "Latin funerary inscription attesting a soldier of the cohors II Italica civium Romanorum attached to the army of Syria.",
+   "urls": []
+  },
+  {
+   "key": "speira_augusta_inscription",
+   "name": "Batanaea inscription naming a speira Augusta (OGIS 421)",
+   "date": "later 1st century CE",
+   "what": "Greek inscription from the territory of Agrippa II naming an officer of an Augustan cohort.",
+   "urls": []
+  }
+ ]
+}

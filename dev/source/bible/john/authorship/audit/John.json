@@ -1,0 +1,49 @@
+{
+ "book": "John",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.from",
+   "problem": "The lane's lower bound (69) is the upper figure of an early-date position whose own lower bound is null (Robinson, before 70: None..69). The lane therefore does not envelope that position and narrows the range by convention, not by evidence. The Pauline analyst (Eph, Col, 2Thess, Pastorals) and the Hebrews-Revelation analyst (Heb, Jas, 1-2Pet, Rev) set the lane bound to null whenever a position's bound is open; the Gospels/Acts analyst alone substitutes a number. Similar evidence therefore yields a numeric envelope here and null elsewhere.",
+   "evidence": "Computed the envelope of timeline.written.positions with a script: at least one position has from=null, yet the lane gives from=69. Compared with Eph.json, Col.json, 2Thess.json, 1Tim.json, Heb.json, Rev.json, whose lanes carry null where any position is open.",
+   "proposed_fix": "Set timeline.written.from to null and add to basis: 'Lower bound open: the early-date position (Robinson, before 70: None..69) gives only an upper figure.' Alternatively, record the holder's own lower figure once verified from the work, and use it."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read.from",
+   "problem": "The read lane's lower bound (69) excludes its own first position (None..69), the same convention defect as the written lane.",
+   "evidence": "timeline.read.positions[0] = None..69; lane from = 69.",
+   "proposed_fix": "Set timeline.read.from to null."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.read",
+   "problem": "The 'read' lane extends to c. 170-180 by adding attestation termini (Papias, Muratorian Fragment, Irenaeus) as positions. These are latest dates by which the book existed or was named, not the first audience's reception, which the brief defines as the 'read' lane. The Pauline and Hebrews-Revelation analysts set 'read' equal to the composition positions. Across the three analysts the same kind of evidence is placed in different lanes, so the three-time band is not comparable from book to book.",
+   "evidence": "John.json timeline.read.positions contain 'None..130' (Papias) and/or 'None..170'/'None..180' (Muratorian, Irenaeus); compare Rom.json, Phil.json, Heb.json, Rev.json, where read = written positions.",
+   "proposed_fix": "Make timeline.read follow the composition positions only (first audience on receipt, by inference), as in the other two corpora. Move the attestation termini into timeline.written as explicit 'terminus ante quem' positions (from null, to = year) or into the basis text, and apply the same rule in all 27 New Testament records."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Missing witnesses: Eusebius EH 3.24.7-13 (John wrote to supply the account of the early ministry omitted by the others), Jerome, De viris illustribus 9 (John wrote at the request of the bishops of Asia against Cerinthus and the Ebionites), and Irenaeus, Against Heresies 2.22.5 and 3.3.4 (John remained at Ephesus until Trajan), which bears on the date and is flagged unresolved.",
+   "evidence": "witnesses[] lacks these; unresolved[3].",
+   "proposed_fix": "Add them with tiers 4/5 and links; enter Irenaeus' Trajan statement in composition_date.detail as a tradition bearing on the date."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[2]",
+   "problem": "Polycrates' wording is search-only and 'to be checked', yet author.detail states that Polycrates 'places that John's tomb at Ephesus' as the beloved disciple. The content is broadly correct (EH 5.24.3), but the record should not rest the claim on an unopened database entry.",
+   "evidence": "witnesses[2].verified = search.",
+   "proposed_fix": "Open EH 5.24 (newadvent.org/fathers/250105.htm, already linked in the record) and quote Polycrates directly."
+  },
+  {
+   "severity": "minor",
+   "field": "scholarship[6].link; scholarship[7].link",
+   "problem": "Link host or path is malformed or non-canonical: https://www.wikipedia.com/wiki/Papyrus_52; https://wikipedia.com/wiki/Jesus_and_the_Eyewitnesses.",
+   "evidence": "Link list extracted from the record; host capitalisation, 'wikipedia.com' redirects, truncated paths or embedded spaces noted.",
+   "proposed_fix": "Replace with the canonical en.wikipedia.org (or primary-source) URL that appeared in a search result, or set link to null with a note."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

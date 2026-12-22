@@ -1,0 +1,161 @@
+{
+ "unit": "Exod-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Exod.20.5a",
+   "field": "priority",
+   "value": null,
+   "reason": "The text sets the visiting of iniquity to the third and fourth generation beside steadfast love to thousands without comparative or superlative wording; recording the contrast as a ranking imposed a hierarchy the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Exod.23.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "רֵאשִׁית בִּכּוּרֵי designates the first of the firstfruits; it is a 'first' designation, not comparative wording, and sets nothing over anything else in rank."
+  },
+  {
+   "op": "set",
+   "id": "Exod.22.19a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "בִּלְתִּי לַיהוָה לְבַדּוֹ",
+     "gloss": "except to YHWH alone",
+     "class": "exceptive",
+     "who": "YHWH (restriction of sacrifice)"
+    }
+   ],
+   "reason": "בִּלְתִּי (without lamed) here means 'except' and introduces an exception, not a purpose; the schema's exceptive class fits, and the marker lebilti does not apply to the form without lamed."
+  },
+  {
+   "op": "set",
+   "id": "Exod.22.19a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag stated that the schema offers no exceptive class, which is mistaken; with the class corrected, no uncertainty remains."
+  },
+  {
+   "op": "set",
+   "id": "Exod.22.19a",
+   "field": "form",
+   "value": {
+    "label": "apodictic law (participial)",
+    "criterion": "participle describing the offender + yiqtal penalty יָחֳרָם"
+   },
+   "reason": "The criterion cited mot yumat, but the verse's penalty is יָחֳרָם."
+  },
+  {
+   "op": "set",
+   "id": "Exod.20.18a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the people of Israel",
+    "mediator": null
+   },
+   "reason": "The speech is that of the people as a body (וַיֹּאמְרוּ אֶל־מֹשֶׁה, 20:19); the schema's type collective fits group speech better than human."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.20.18a",
+   "ref": "Deut.18.16",
+   "note": "shared root: וְנִשְׁמָעָה … פֶּן־נָמוּת (Exod 20:19) / לֹא אֹסֵף לִשְׁמֹעַ … וְלֹא אָמוּת (Deut 18:16)",
+   "reason": "The note paraphrased the request without quoting; Deut 18:16 itself refers back to that day at Horeb (בְּחֹרֵב בְּיוֹם הַקָּהָל) and shares the verbs שׁמע and מות, which the note now quotes."
+  },
+  {
+   "op": "set",
+   "id": "Exod.24.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry is the narrator's report of the ceremony, containing the people's pledge and Moses' declaration; its claim and form are narrative, so the prophet typing for Moses mis-attributed the whole."
+  },
+  {
+   "op": "set",
+   "id": "Exod.24.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry's claim and form are narrative ('The narrator states'), with Moses' instruction to the elders reported inside it; typing the whole as Moses' prophetic speech was inconsistent."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.21.12a",
+   "ref": "1Kgs.2.28",
+   "note": "shared root: אֲשֶׁר יָנוּס שָׁמָּה … מֵעִם מִזְבְּחִי (Exod 21:13-14) / וַיָּנָס יוֹאָב … בְּקַרְנוֹת הַמִּזְבֵּחַ (1Kgs 2:28)",
+   "reason": "The note described only the theme of fleeing to the altar; the passages share the verb נוס and the noun מִזְבֵּחַ, which the note now quotes."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.21.12a",
+   "ref": "Num.35.11",
+   "type": "repetition",
+   "reason": "Num 35:11 is further legislation on the places of refuge, not a fulfilment that the text marks; the link is a repetition of the provision."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.22.9a",
+   "ref": "Amos.3.12",
+   "reason": "Amos 3:12 (כַּאֲשֶׁר יַצִּיל הָרֹעֶה מִפִּי הָאֲרִי) shares no wording with Exod 22:9-12; the link rested on the theme of a shepherd and a torn animal."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.23.12a",
+   "ref": "Exod.20.9",
+   "note": "שֵׁשֶׁת יָמִים תַּעֲבֹד (20:9) / שֵׁשֶׁת יָמִים תַּעֲשֶׂה מַעֲשֶׂיךָ (23:12)",
+   "reason": "The note quoted וּבַיּוֹם הַשְּׁבִיעִי, which is not in 20:9; it now quotes only the wording 20:9 shares with 23:12."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.23.14a",
+   "ref": "Exod.34.18",
+   "note": "אֶת־חַג הַמַּצּוֹת תִּשְׁמֹר … אֲשֶׁר צִוִּיתִךָ לְמוֹעֵד חֹדֶשׁ הָאָבִיב",
+   "reason": "The note quoted כַּאֲשֶׁר צִוִּיתִךָ, but Exod 34:18 reads אֲשֶׁר צִוִּיתִךָ; the note now quotes the target verbatim."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.24.9a",
+   "ref": "Exod.33.20",
+   "reason": "Exod 24:10-11 (וַיִּרְאוּ אֵת אֱלֹהֵי יִשְׂרָאֵל) and Exod 33:20 (לֹא־יִרְאַנִי הָאָדָם וָחָי) share only the common root ראה; the text draws no connection between the two passages, so the link rested on the theme of seeing God and living."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.24.12a",
+   "ref": "Exod.32.16",
+   "type": "callback",
+   "reason": "Exod 32:16 does not repeat the wording of 24:12; it shares the noun לֻחֹת and the root כתב, which makes it a callback."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.24.12a",
+   "ref": "Exod.32.16",
+   "note": "shared root: אֶת־לֻחֹת הָאֶבֶן … אֲשֶׁר כָּתַבְתִּי (24:12) / וְהַלֻּחֹת … וְהַמִּכְתָּב מִכְתַּב אֱלֹהִים הוּא (32:16)",
+   "reason": "The note quoted only the target; it now quotes the forms of both passages."
+  },
+  {
+   "op": "set",
+   "id": "Exod.20.11a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "other",
+     "heb": "עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת",
+     "gloss": "therefore YHWH blessed the sabbath day",
+     "class": "result",
+     "who": "YHWH"
+    }
+   ],
+   "reason": "עַל־כֵּן ('therefore') introduces the consequence drawn from YHWH's resting on the seventh day; it marks a result, not a cause."
+  }
+ ],
+ "unitemised": []
+}

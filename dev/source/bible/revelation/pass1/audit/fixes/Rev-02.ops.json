@@ -1,0 +1,247 @@
+{
+ "unit": "Rev-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Rev.12.10a",
+   "field": "form",
+   "value": {
+    "label": "hymn",
+    "criterion": "heavenly acclamation in direct speech (Ἄρτι ἐγένετο …) with ὅτι grounds"
+   },
+   "reason": "12:10-12 contains no ἄξιος or ascription formula; the criterion now describes the acclamation as the text has it."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rev.12.10a",
+   "ref": "Job.1.9",
+   "reason": "The note quoted no shared wording, and the passages share none (ὁ κατήγωρ … ὁ κατηγορῶν / הַשָּׂטָן); Revelation draws no connection to Job, so the link rested on theme only."
+  },
+  {
+   "op": "set",
+   "id": "Rev.13.1a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The divergence says 'flagged as unverified', but the entry carried no flag."
+  },
+  {
+   "op": "set",
+   "id": "Rev.13.7a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The omission variant of 13:7a is recorded from memory without a flag."
+  },
+  {
+   "op": "set",
+   "id": "Rev.13.9a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The variant at 13:10 (ἀποκτενεῖ) is recorded from memory without a flag."
+  },
+  {
+   "op": "set",
+   "id": "Rev.13.18a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence (616) recorded from memory, unverified; metaCandidate imports a critical-scholarly name-number identification (Nero) that the text does not make."
+   },
+   "reason": "The 616 variant was unflagged, and the metaCandidate imports an identification not drawn from the text; the metaCandidate field cannot be set by this pass, so the flag records it."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.14.8a",
+   "ref": "Isa.21.9",
+   "note": "Ἔπεσεν, ἔπεσεν Βαβυλὼν ἡ μεγάλη (Rev 14:8) ~ נָפְלָה נָפְלָה בָּבֶל (Isa 21:9): the doubled verb of Babylon's fall agrees with the Hebrew; agreement with the Greek OT is not held in the matrix text and is unverified.",
+   "reason": "The note asserted agreement with the Greek OT, whose wording is reported to differ (only the doubling agrees); the note now states only what the printed texts show."
+  },
+  {
+   "op": "set",
+   "id": "Rev.15.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "μόνος ὅσιος states exclusivity ('alone holy') without comparative or superlative wording and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Rev.17.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "angel",
+     "of": "the great prostitute",
+     "ref": "Rev.17.1",
+     "note": "the great prostitute seated on many waters, with whom the kings of the earth committed fornication and by whose wine the earth-dwellers were made drunk"
+    }
+   ],
+   "reason": "The text says the kings fornicated with her and the earth-dwellers were made drunk by her wine (17:2); the note had her 'make' them commit fornication."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.17.7a",
+   "ref": "Rev.1.8",
+   "note": "ἦν καὶ οὐκ ἔστιν, καὶ μέλλει ἀναβαίνειν (Rev 17:8) ~ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (Rev 1:8): a three-tense description; shared ἦν.",
+   "reason": "The note labelled 17:8 a 'parody', an interpretive characterisation the text does not make; it now quotes the printed forms in both passages."
+  },
+  {
+   "op": "set",
+   "id": "Rev.18.9a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "another voice from heaven (18.4), foretelling the lament of the kings of the earth",
+    "mediator": null
+   },
+   "reason": "The entry's own claim says 'the voice foretells', and the parallel merchants' lament in Rev.18.11a is typed as the voice from heaven; the frame is typed consistently."
+  },
+  {
+   "op": "set",
+   "id": "Rev.18.15a",
+   "field": "speaker",
+   "value": {
+    "type": "other_being",
+    "name": "another voice from heaven (18.4), foretelling the lament of the merchants",
+    "mediator": null
+   },
+   "reason": "The same frame as Rev.18.9a and Rev.18.11a (the voice from heaven of 18:4 foretelling a lament) is typed consistently."
+  },
+  {
+   "op": "nochange",
+   "id": "Rev.18.11a",
+   "finding": "Speaker typed other_being (voice from heaven), inconsistent with 18.9a/18.15a (collective).",
+   "reason": "Rev.18.11a's typing (the voice from heaven of 18:4) matches the frame of the passage; the inconsistency is resolved by retyping Rev.18.9a and Rev.18.15a to the same voice."
+  },
+  {
+   "op": "rmlink",
+   "id": "Rev.18.9a",
+   "ref": "Ezek.26.16",
+   "reason": "The note quoted no shared wording, and the passages share none; Revelation draws no connection to Ezek 26:16, so the link rested on theme only."
+  },
+  {
+   "op": "set",
+   "id": "Rev.18.21a",
+   "field": "priority",
+   "value": null,
+   "reason": "μεγιστᾶνες is a noun ('magnates'), not a superlative adjective, and the text sets nothing over anything else."
+  },
+  {
+   "op": "retarget",
+   "id": "Rev.18.21a",
+   "ref": "Jer.51.63",
+   "new": "Jer.51.64",
+   "note": "Οὕτως ὁρμήματι βληθήσεται Βαβυλὼν ἡ μεγάλη πόλις, καὶ οὐ μὴ εὑρεθῇ ἔτι (Rev 18:21) ~ כָּכָה תִּשְׁקַע בָּבֶל וְלֹא־תָקוּם (Jer 51:64): thus shall Babylon sink and not rise, after a stone is cast (Jer 51:63).",
+   "reason": "The quoted words כָּכָה תִּשְׁקַע בָּבֶל stand in Jer 51:64, not the cited 51:63; the link is moved to the verse that holds them."
+  },
+  {
+   "op": "set",
+   "id": "Rev.19.11a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "The variant at 19:13 (ῥεραντισμένον) is recorded from memory without a flag."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.20.1a",
+   "ref": "Gen.3.1",
+   "note": "ὁ ὄφις ὁ ἀρχαῖος (Rev 20:2) ~ וְהַנָּחָשׁ (Gen 3:1): 'the ancient serpent', a designation that itself points back; the shared word is 'serpent'.",
+   "reason": "The note quoted the Greek ὄφις as if shared with the Hebrew target; it now quotes the printed forms in both passages and states that only 'serpent' is shared, with Revelation's own 'ancient' pointing back."
+  },
+  {
+   "op": "set",
+   "id": "Rev.21.5a",
+   "field": "ambiguity",
+   "value": "ὅτι after Γράψον (21:5) may be causal ('write, because these words …') or recitative/content ('write that these words …').",
+   "reason": "Γράψον, ὅτι was classed causal without disclosing the recitative reading."
+  },
+  {
+   "op": "set",
+   "id": "Rev.22.6a",
+   "field": "flag",
+   "value": {
+    "reason": "Speaker typed as the angel, but 22.7 ('I come quickly') is an unmarked first-person voice not identified in the entry's range."
+   },
+   "reason": "Re-examined (verdict minor without example): the entry types the whole range as the angel's speech while its own ambiguity notes an unmarked first-person voice in 22:7; the uncertainty is now flagged."
+  },
+  {
+   "op": "set",
+   "id": "Rev.22.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "John",
+    "mediator": null
+   },
+   "reason": "Re-examined (verdict minor without example): John's first-person report (Κἀγὼ Ἰωάννης … ἔπεσα προσκυνῆσαι) is typed 'narrator' in his other vision reports (e.g. Rev.1.9a); 'human' was inconsistent."
+  },
+  {
+   "op": "set",
+   "id": "Rev.22.14a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified; speaker not marked in the text (typed christ from context of 22.12-16)."
+   },
+   "reason": "Re-examined (verdict minor without example): the variant was recorded without a flag, and the speaker type rests on context the entry's own ambiguity calls unmarked."
+  },
+  {
+   "op": "set",
+   "id": "Rev.22.18a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified; the speaker 'I' is not named."
+   },
+   "reason": "Re-examined (verdict minor without example): the variant in 22:19 was recorded without a flag, and the unnamed speaker is left typed only as 'human'."
+  },
+  {
+   "op": "set",
+   "id": "Rev.22.21a",
+   "field": "flag",
+   "value": {
+    "reason": "textual divergence recorded from memory, unverified"
+   },
+   "reason": "Re-examined (verdict minor without example): the variants at 22:21 were recorded from memory without a flag."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.14.9a",
+   "ref": "Gen.19.24",
+   "note": "ἐν πυρὶ καὶ θείῳ (Rev 14:10) ~ גָּפְרִית וָאֵשׁ (Gen 19:24): sulphur and fire.",
+   "reason": "The note quoted the dictionary form θεῖον, which stands in neither passage; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.16.2a",
+   "ref": "Exod.9.10",
+   "note": "ἕλκος κακὸν καὶ πονηρόν (Rev 16:2) ~ שְׁחִין אֲבַעְבֻּעֹת (Exod 9:10): the plague of sores.",
+   "reason": "The note quoted the plural ἕλκη, which stands in neither passage; it now quotes the actual forms in both."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.18.6a",
+   "ref": "Isa.47.8",
+   "note": "Κάθημαι βασίλισσα, καὶ χήρα οὐκ εἰμί (Rev 18:7) ~ הַיּוֹשֶׁבֶת לָבֶטַח … לֹא אֵשֵׁב אַלְמָנָה (Isa 47:8): Babylon's boast that she sits secure and will not be a widow; the wording matches the Hebrew only in part; unverified.",
+   "reason": "The note quoted יֹשֶׁבֶת without the article, which does not stand in Isa 47:8 (הַיּוֹשֶׁבֶת); it now quotes the printed forms in both passages."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.18.17a",
+   "ref": "Ezek.27.29",
+   "note": "πᾶς κυβερνήτης … καὶ ναῦται καὶ ὅσοι τὴν θάλασσαν ἐργάζονται, ἀπὸ μακρόθεν ἔστησαν (Rev 18:17) ~ כֹּל תֹּפְשֵׂי מָשׁוֹט מַלָּחִים כֹּל חֹבְלֵי הַיָּם אֶל־הָאָרֶץ יַעֲמֹדוּ (Ezek 27:29): oarsmen, sailors and pilots standing off. The cry Τίς ὁμοία τῇ πόλει τῇ μεγάλῃ; (Rev 18:18) has its counterpart at Ezek 27:32.",
+   "reason": "The note quoted מִי כְצוֹר, which stands in Ezek 27:32, not the cited 27:29; it now quotes the wording that stands in 27:29."
+  },
+  {
+   "op": "renote",
+   "id": "Rev.19.14a",
+   "ref": "Ps.2.9",
+   "note": "αὐτὸς ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ (Rev 19:15) ~ תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל (Ps 2:9): rod of iron. ποιμανεῖ ('shepherd') differs from the MT pointing of תְּרֹעֵם ('break'); the reported agreement with the Greek OT is not held in the matrix text and is unverified.",
+   "reason": "The note quoted the Greek OT form ποιμανεῖς, which stands in neither passage as held in the matrix; it now quotes the printed forms in both."
+  }
+ ],
+ "unitemised": []
+}

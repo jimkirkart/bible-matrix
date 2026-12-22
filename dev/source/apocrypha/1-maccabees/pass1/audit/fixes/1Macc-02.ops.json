@@ -1,0 +1,187 @@
+{
+ "unit": "1Macc-02",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1Macc.6.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρῶτος' gives order in a sequence (Alexander as the first to reign over the Greeks), not a ranking expressed by comparative or superlative wording; the priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.7.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρῶτοι' gives order in a sequence (the Hasidaeans were the first to seek peace), not a ranking expressed by comparative or superlative wording; the priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.7.43a",
+   "field": "priority",
+   "value": null,
+   "reason": "'πρῶτος' gives order in a sequence (Nicanor fell first in the battle), not a ranking expressed by comparative or superlative wording; the priority entry is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.8.23a",
+   "field": "priority",
+   "value": null,
+   "reason": "'προτέρᾳ' gives order in a sequence (war coming first upon Rome), not a ranking expressed by comparative or superlative wording; the priority entry is removed."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.5.45a",
+   "ref": "Num.21.22",
+   "note": "'Διελεύσομαι εἰς τὴν γῆν σου' (5.48) ~ 'אֶעְבְּרָה בְאַרְצֶךָ' (LXX Num 21:21 'Παρελευσόμεθα διὰ τῆς γῆς σου', Brenton's Septuagint), shared root: a request for passage through the land, refused and followed by battle (Sihon). Compare Deut 2:27-28 'only on my feet'.",
+   "reason": "The note quoted 'διελεύσομαι διὰ τῆς γῆς σου', which stands neither in 1 Maccabees ('Διελεύσομαι εἰς τὴν γῆν σου') nor in the Septuagint ('Παρελευσόμεθα διὰ τῆς γῆς σου'); the note now quotes each text as printed and the MT."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.5.61a",
+   "field": "claim",
+   "value": "The narrator states that the great defeat came because Joseph and Azariah did not obey Judas and his brothers, thinking to do a brave deed, and that they were not of the seed of those men through whose hand the salvation of Israel was given.",
+   "reason": "5.62 reads 'οἷς ἐδόθη σωτηρία Ἰσραὴλ διὰ χειρὸς αὐτῶν': the men are the agents through whose hand salvation was given, not its recipients."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.7.25a",
+   "field": "flag",
+   "value": {
+    "reason": "The Greek line reads 'ἔγνω ὅτι δύναται ὑποστῆναι αὐτούς' without a negation; Brenton's Septuagint prints 'ὅτι οὐ δύναται', which the sense (Alcimus returns to the king) and the English ('was not able') require. The negation has probably been lost in the digital text."
+   },
+   "reason": "The probable loss of οὐ in 7.25 was not flagged; Brenton's printed text has 'ὅτι οὐ δύναται'."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.7.25a",
+   "field": "ambiguity",
+   "value": null,
+   "reason": "The ambiguity over the subject of δύναται arises only from the defective line without οὐ; with the printed 'οὐ δύναται' the subject is Alcimus, who could not withstand them. The point is now carried by the flag."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.6.48a",
+   "field": "claim",
+   "value": "The narrator states that the king's army went up to Jerusalem and Mount Zion, and the king dealt with the men of Beth-zur, who came out of the city because they had no food there to endure a siege, it being a sabbath for the land; the king took Beth-zur and set a garrison there.",
+   "reason": "6.49 in the file reads 'ἐποίησεν μετὰ τῶν ἐκ Βεθσούρων' with no object; 'made terms' supplied the absent εἰρήνην. The claim now follows the Greek as it stands, and the omission is flagged."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.6.48a",
+   "field": "flag",
+   "value": {
+    "reason": "6.49 reads 'ἐποίησεν μετὰ τῶν ἐκ Βεθσούρων' with no object; Brenton's Septuagint prints 'ἐποίησεν εἰρήνην μετὰ τῶν ἐκ Βαιθσούρων', and the English ('made peace') renders it. εἰρήνην has probably been lost in the digital text."
+   },
+   "reason": "The missing object in 6.49 was not flagged."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.6.48a",
+   "ref": "Lev.25.4",
+   "note": "'σάββατον ἦν τῇ γῆ' (6.49) ~ 'שַׁבַּת שַׁבָּתוֹן יִהְיֶה לָאָרֶץ' (LXX 'σάββατα· ἀνάπαυσις ἔσται τῇ γῇ', Brenton's Septuagint), shared root: the seventh-year sabbath of the land.",
+   "reason": "The note gave 'σάββατα … τῇ γῇ' as shared wording; 1 Maccabees reads the singular 'σάββατον ἦν τῇ γῆ', and the plural stands in the Septuagint only. The note now quotes each text as printed and the MT."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.5.52a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Judas",
+     "ref": "1Macc.5.53",
+     "note": "gathering the stragglers and encouraging the people all along the way (ἐπισυνάγων τοὺς ἐσχατίζοντας καὶ παρακαλῶν τὸν λαὸν)"
+    }
+   ],
+   "reason": "The shepherd metaphor is not in 5.53; the note now uses the text's own wording."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.5.35a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR ἐνέπρησει (5.35)."
+   },
+   "reason": "Maapha is simply not among the towns listed in 5.26; the comparison with Ἀλάμοις is baseless and the suggestion of corruption is removed."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.4.59a",
+   "field": "setting",
+   "value": "Jerusalem, Seleucid year 148 (4.52); instituting an annual observance",
+   "reason": "'164 BCE' is an outside date; the text dates the dedication to the 148th year (4.52)."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.6.17a",
+   "field": "setting",
+   "value": "place not stated in the text",
+   "reason": "6.17 names no place; 'Antioch' was supplied from outside the text."
+  },
+  {
+   "op": "set",
+   "id": "1Macc.7.1a",
+   "field": "setting",
+   "value": "Rome, a city on the coast, and the royal palace (7.1-4), Seleucid year 151",
+   "reason": "7.1-4 is set at Rome, a city by the sea and the king's palace, not in Judea and Jerusalem."
+  },
+  {
+   "op": "retarget",
+   "id": "1Macc.5.4a",
+   "ref": "Num.21.2",
+   "new": "Num.21.3",
+   "note": "'ἀνεθεμάτισεν αὐτούς' (1Macc 5.5) ~ 'וַיַּחֲרֵם אֶתְהֶם' (LXX 'ἀνεθεμάτισεν αὐτὸν', Brenton's Septuagint), shared root: devoting the enemy and its towns to destruction.",
+   "reason": "In Num 21:2 the ban is only vowed; the executed ban with the form 'ἀνεθεμάτισεν' shared with 1 Macc 5:5 stands in Num 21:3. The link moves there and quotes the texts as printed."
+  },
+  {
+   "op": "renote",
+   "id": "1Macc.6.51a",
+   "ref": "Lev.25.20",
+   "note": "'διὰ τὸ ἕβδομον ἔτος εἶναι' (6.53) ~ 'מַה־נֹּאכַל בַּשָּׁנָה הַשְּׁבִיעִת' (LXX 'τί φαγόμεθα ἐν τῷ ἔτει τῷ ἑβδόμῳ τούτῳ', Brenton's Septuagint), shared root: food in the seventh year.",
+   "reason": "The note quoted 'τῷ ἔτει τῷ ἑβδόμῳ', which stands in the Septuagint, not in 1 Maccabees ('τὸ ἕβδομον ἔτος'); the note now quotes each text as printed and the MT."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "5.35",
+   "english": "This done, Judas turned aside to Maspha; and after he had assaulted it he took and slew all the males therein, and received the spoils thereof and burnt it with fire. [wording corrected; the digital source text reads \"and and burnt\"]",
+   "reason": "Duplicated word; the KJV reads 'and burnt it with fire'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "5.64",
+   "english": "Insomuch as the people assembled unto them with joyful acclamations. [wording corrected; the digital source text reads \"the the people\"]",
+   "reason": "Duplicated article; the KJV reads 'the people assembled unto them'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "8.1",
+   "english": "Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them; [wording corrected; the digital source text reads \"heard of the the Romans\"]",
+   "reason": "A word has dropped out; the KJV reads 'heard of the fame of the Romans', rendering 'ἤκουσεν Ἰούδας τὸ ὄνομα τῶν Ῥωμαίων'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "6.14",
+   "english": "Then called he for Philip, one of his friends, whom he made ruler over all his realm, [wording corrected; the digital source text reads \"who he made\"]",
+   "reason": "Transcription slip; the KJV reads 'whom he made ruler'."
+  },
+  {
+   "op": "settext",
+   "book": "1Macc",
+   "key": "6.27",
+   "english": "Wherefore if thou dost not prevent them quickly, they will do greater things than these, neither shalt thou be able to rule them. [wording corrected; the digital source text reads \"do the greater things\"]",
+   "reason": "Transcription slip; the KJV reads 'they will do greater things than these'."
+  },
+  {
+   "op": "nochange",
+   "id": "1Macc.4.59a",
+   "finding": "OCR defects in the Greek of 4.57, 5.37, 5.40, 5.52, 5.65, 6.7, 6.31, 7.3, 8.14",
+   "reason": "These are faults of the digital source text, most already flagged by the entries and none built upon; the Greek text column is not settable here, so they are referred to the source-text layer."
+  }
+ ],
+ "unitemised": []
+}

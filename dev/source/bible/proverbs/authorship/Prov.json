@@ -1,0 +1,993 @@
+{
+ "book": "Prov",
+ "name": "Proverbs",
+ "corpus": "wr",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Prov 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A1&version=NASB",
+   "states": "'The proverbs of Solomon the son of David, king of Israel.'",
+   "bearing": "Heading of the book (or of chs. 1-9); names Solomon."
+  },
+  {
+   "ref": "Prov 1:2",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A2&version=NASB",
+   "states": "1:2-6: 'To know wisdom and instruction, To discern the sayings of understanding, To receive instruction in wise behavior, Righteousness, justice and equity; To give prudence to the naive, To the youth knowledge and discretion, A wise man will hear and increase in learning ... To understand a proverb and a figure, The words of the wise and their riddles.'",
+   "bearing": "The book's own purpose statement; names its intended learners: the naive, the youth, and the wise."
+  },
+  {
+   "ref": "Prov 1:7",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A7&version=NASB",
+   "states": "'The fear of the LORD is the beginning of knowledge.'",
+   "bearing": "Governing principle of the instruction."
+  },
+  {
+   "ref": "Prov 1:8",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A8&version=NASB",
+   "states": "'Hear, my son, your father's instruction And do not forsake your mother's teaching.' The address 'my son' recurs through chs. 1-7.",
+   "bearing": "Internal addressee: a son instructed by a father (and mother); cf. 4:3-4, the father's own father taught him."
+  },
+  {
+   "ref": "Prov 10:1",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A1&version=NASB",
+   "states": "'The proverbs of Solomon.'",
+   "bearing": "Second heading (10:1-22:16)."
+  },
+  {
+   "ref": "Prov 22:17",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A17&version=NASB",
+   "states": "'Incline your ear and hear the words of the wise'; 22:20 'Have I not written to you excellent things (Kethiv shilshom / Qere shalishim)'; 22:21 'to correctly answer him who sent you'.",
+   "bearing": "A section attributed to 'the wise', not to Solomon. The obscure word in 22:20 is emended by many to 'thirty (sayings)' (see scholarship on Amenemope). 22:21 implies a messenger or courtier as learner."
+  },
+  {
+   "ref": "Prov 24:23",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+24%3A23&version=NASB",
+   "states": "'These also are sayings of the wise.'",
+   "bearing": "A further short collection of 'the wise'."
+  },
+  {
+   "ref": "Prov 25:1",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+25%3A1&version=NASB",
+   "states": "'These also are proverbs of Solomon which the men of Hezekiah, king of Judah, transcribed.'",
+   "bearing": "Direct internal testimony of a second editorial stage under Hezekiah (late 8th-early 7th century BC by the canon's chronology): Solomonic material copied or transmitted by named royal scribes."
+  },
+  {
+   "ref": "Prov 30:1",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+30%3A1&version=NASB",
+   "states": "'The words of Agur the son of Jakeh, the oracle (ha-massa).'",
+   "bearing": "A non-Solomonic author; massa may be 'oracle' or the place/people Massa (Gen 25:14). Not otherwise known in the canon."
+  },
+  {
+   "ref": "Prov 31:1",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+31%3A1&version=NASB",
+   "states": "'The words of King Lemuel, the oracle (massa) which his mother taught him.'",
+   "bearing": "A non-Israelite (or unknown) king; the teaching is his mother's. Not otherwise known in the canon."
+  },
+  {
+   "ref": "Prov 31:10",
+   "link": "https://www.biblegateway.com/passage/?search=Proverbs+31%3A10&version=NASB",
+   "states": "31:10-31: an alphabetic acrostic on 'an excellent wife'.",
+   "bearing": "No heading of its own; whether it belongs to Lemuel's words is not stated."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "1Kgs 4:29-34 (MT 1 Kgs 5:9-14)",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A29&version=NASB",
+   "states": "4:29-34: God gave Solomon wisdom; 'he spoke 3,000 proverbs, and his songs were 1,005' (4:32); men came from all peoples to hear his wisdom.",
+   "bearing": "Narrative testimony that Solomon composed proverbs; it does not name the book of Proverbs."
+  },
+  {
+   "ref": "1Kgs 10:1",
+   "link": "https://www.biblegateway.com/passage/?search=1+Kings+10%3A1&version=NASB",
+   "states": "The queen of Sheba came 'to test him with difficult questions' (10:1-9).",
+   "bearing": "Solomon's wisdom known to foreign rulers; background, not a statement about the book."
+  },
+  {
+   "ref": "Sir 47:14",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+47%3A14&version=NRSVUE",
+   "states": "47:14-17: Solomon was 'filled like a river with understanding'; 'for your songs, proverbs, parables and the answers you gave, the countries marveled at you'.",
+   "bearing": "Ben Sira (early 2nd century BC) credits Solomon with proverbs."
+  },
+  {
+   "ref": "Sirach, Prologue (translator's preface, c. 132 BC)",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+1&version=NRSVUE",
+   "states": "The translator speaks of 'the Law and the Prophets and the others that followed them', and says that 'the Law itself, the Prophecies, and the rest of the books' differ not a little when read in the original.",
+   "bearing": "Attests a third group of books, and Greek translations of them, by c. 132 BC; does not name Proverbs. Link is to Sirach 1, where the prologue is printed before the chapter (not opened in Pass 1)."
+  },
+  {
+   "ref": "Rom 12:20",
+   "link": "https://www.biblegateway.com/passage/?search=Romans+12%3A20&version=NASB",
+   "states": "'But if your enemy is hungry, feed him ... for in so doing you will heap burning coals on his head' (Prov 25:21-22).",
+   "bearing": "Quotes a saying from the Hezekiah collection (Prov 25), without naming its source."
+  },
+  {
+   "ref": "Heb 12:5",
+   "link": "https://www.biblegateway.com/passage/?search=Hebrews+12%3A5&version=NASB",
+   "states": "'You have forgotten the exhortation which is addressed to you as sons, \"My son, do not regard lightly the discipline of the Lord\"' (Prov 3:11-12).",
+   "bearing": "Direct canonical statement that the address 'my son' of Proverbs is addressed to the letter's readers: the canon applies the book to later readers as its addressees."
+  },
+  {
+   "ref": "Jas 4:6",
+   "link": "https://www.biblegateway.com/passage/?search=James+4%3A6&version=NASB",
+   "states": "'Therefore it says, \"God is opposed to the proud, but gives grace to the humble\"' (Prov 3:34, Greek form); likewise 1 Pet 5:5.",
+   "bearing": "Cited as scripture's speech."
+  },
+  {
+   "ref": "1Pet 4:18",
+   "link": "https://www.biblegateway.com/passage/?search=1+Peter+4%3A18&version=NASB",
+   "states": "'And if it is with difficulty that the righteous is saved, what will become of the godless man and the sinner?' (Prov 11:31, Greek form).",
+   "bearing": "Quotation agreeing with the LXX against the MT wording."
+  },
+  {
+   "ref": "2Pet 2:22",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+2%3A22&version=NASB",
+   "states": "'It has happened to them according to the true proverb, \"A dog returns to its own vomit\"' (Prov 26:11).",
+   "bearing": "A Hezekiah-collection saying cited as a 'true proverb'."
+  },
+  {
+   "ref": "Eccl 12:9",
+   "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A9&version=NASB",
+   "states": "'And besides that the Preacher was wise, he also taught the people knowledge; yea, he pondered, and sought out, and set in order many proverbs.'",
+   "bearing": "A canonical statement that Qoheleth, presented as a son of David and king in Jerusalem (Eccl 1:1, 12), arranged many proverbs; it bears on the Solomonic heading and on compilation, but does not name the book of Proverbs."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 15a (baraita)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.'",
+   "direct_or_inference": "Direct",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote Psalms; Moses wrote his book, the portion of Balaam and Job; Samuel wrote his book, Judges and Ruth; Hezekiah and his colleagues wrote Isaiah, Proverbs, Song of Songs and Ecclesiastes; Jeremiah wrote his book, Kings and Lamentations.",
+   "direct_or_inference": "Direct",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 8.44",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Solomon 'also composed books of odes and songs a thousand and five, of parables and similitudes three thousand.'",
+   "direct_or_inference": "Direct (paraphrasing 1 Kgs 4:32; does not name the book of Proverbs)",
+   "link": "https://lexundria.com/j_aj/8.44-49/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Against Apion 1.38-41",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named.",
+   "direct_or_inference": "Direct as to a group of four books of hymns and precepts; which books are meant is an inference",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25",
+   "tier": 4,
+   "date": "Origen c. AD 230-250; Eusebius c. AD 325",
+   "states": "'The Proverbs of Solomon, Meloth' (Hebrew Mishle transliterated).",
+   "direct_or_inference": "Direct",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26",
+   "tier": 4,
+   "date": "c. AD 170",
+   "states": "Lists 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately.",
+   "direct_or_inference": "Direct",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Shabbath 30b",
+   "tier": 5,
+   "date": "compiled c. AD 500",
+   "states": "'The Book of Proverbs too they desired to hide, because its statements are self-contradictory': 'Answer not a fool according to his folly' against 'Answer a fool according to his folly' (Prov 26:4-5); resolved by applying the first to matters of learning and the second to general matters. The same folio reports that the Sages wished to hide Ecclesiastes for the same reason.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Septuagint Proverbs",
+   "tier": 5,
+   "date": "Greek translation, date not secured in Pass 1",
+   "states": "Reported to arrange the material of chs. 24-31 in a different order from the MT and not to render Agur (30:1) and Lemuel (31:1) as personal names.",
+   "direct_or_inference": "Direct (content of the version) as reported; LXX text not opened in Pass 1",
+   "link": "https://jbtc.org/v07/Cook2002.html",
+   "verified": "fetched; scholarly article in TC: A Journal of Biblical Textual Criticism 7 (2002), apparently by J. Cook (author inferred from self-citations, not stated on the page)"
+  },
+  {
+   "witness": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus)",
+   "tier": 5,
+   "date": "c. AD 398",
+   "states": "Names 'the three scrolls of Solomon': Masloth ('Parables' in Hebrew, Proverbs in the common edition), Coeleth (Ecclesiastes) and Sirassirim (Song of Songs). The Wisdom of Solomon is 'another falsely ascribed work' that 'was never among the Hebrews'; Ben Sira's book he found in Hebrew under the title 'Parables'. These two may be read 'for the strengthening of the people', not for 'confirming the authority of ecclesiastical dogmas'.",
+   "direct_or_inference": "Direct (attributes the three books to Solomon by title; distinguishes them from Wisdom and Sirach)",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Qumran copies of Proverbs (4QProv a-b)",
+   "tier": 2,
+   "date": "not secured",
+   "states": "Two Cave 4 copies of Proverbs: 4QProv-a (4Q102), Prov 1:27-33; 2:1, Herodian; 4QProv-b (4Q103), parts of Prov 13-15 (and 7:9, 11?), Herodian.",
+   "direct_or_inference": "Not yet assessed",
+   "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+   "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Prov 22:17-24:22 (concentrated in 22:17-23:11) closely parallels the Egyptian Instruction of Amenemope; Prov 22:20 is emended to 'thirty (sayings)', matching Amenemope's thirty chapters; the majority view since the 1920s-1960s holds that Proverbs depends on Amenemope.",
+   "holders": "E. A. Wallis Budge (1922, first noted); Adolf Erman (1924, list of correspondences, 'thirty' emendation); J. A. Wilson (1951); J. A. Emerton and Nili Shupak (against Whybray)",
+   "basis": "Verbal and structural correspondences; Amenemope composed in the Ramesside period (c. 1300-1075 BC), best copy BM Papyrus 10474 c. 600-500 BC.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+   "verified": "fetched"
+  },
+  {
+   "position": "Doubt about, or denial of, direct dependence on Amenemope; or dependence in the reverse direction or on a common source.",
+   "holders": "R. N. Whybray (1990s); John Ruffle ('not proven'); unnamed minority holders of reverse dependence",
+   "basis": "Differences in order and content; the extent of the parallels.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+   "verified": "fetched"
+  },
+  {
+   "position": "Egyptian scribal features in Proverbs (discussion articles returned by search).",
+   "holders": "Bernd U. Schipper (Humboldt University of Berlin), 'Proverbs in Egyptian Scribal Style', TheTorah.com",
+   "basis": "Comparison with Egyptian instruction literature.",
+   "tier": 6,
+   "link": "https://www.thetorah.com/article/proverbs-in-egyptian-scribal-style",
+   "verified": "fetched; TheTorah.com article"
+  },
+  {
+   "position": "Kitchen-type and other evangelical assessments of the Amenemope parallel (Tyndale Bulletin article).",
+   "holders": "John Ruffle, 'The Teaching of Amenemope and its Connection with the Book of Proverbs', Tyndale Bulletin (Tyndale Lecture delivered 19 June 1975)",
+   "basis": "Form of ancient Near Eastern instruction texts.",
+   "tier": 6,
+   "link": "https://tyndalebulletin.org/article/30616.pdf",
+   "verified": "fetched; full text of the Tyndale Bulletin lecture"
+  },
+  {
+   "position": "Dating of the final compilation (e.g. Persian-period dating of chs. 1-9) by named scholars.",
+   "holders": "W. G. Heidt, New Catholic Encyclopedia, art. \"Proverbs, Book of\": chs. 1-9 \"generally considered to be postexilic\", and the book given its final form in post-exilic times, before the end of the Persian period, with no Hellenistic influence demonstrable. Michael V. Fox, Proverbs 1-9 (Anchor Bible, 2000), calls chs. 1-9 \"probably the latest component of Proverbs\" without naming a period in the excerpt opened.",
+   "basis": "No named holder with a checkable link was obtained; nothing is attributed here.",
+   "tier": 6,
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/proverbs-book",
+   "verified": "fetched; reference article: W. G. Heidt, \"Proverbs, Book of\", New Catholic Encyclopedia (via encyclopedia.com)"
+  }
+ ],
+ "conflicts": [
+  "Prov 1:1 and 10:1 name Solomon; the book itself names other authors (Agur, 30:1; Lemuel, 31:1; 'the wise', 22:17 and 24:23) and an editorial stage under Hezekiah (25:1). Baba Bathra 15a says 'Hezekiah and his colleagues wrote' Proverbs. The heading, the internal sub-headings and the tradition are recorded side by side.",
+  "Prov 22:17-24:22 parallels the Egyptian Instruction of Amenemope; the section is headed 'words of the wise', not Solomon's. Direction of dependence is contested (Erman, Wilson vs Whybray, Ruffle).",
+  "1 Pet 4:18 and Jas 4:6 cite Proverbs in a Greek form that differs from the MT wording; the LXX of Proverbs is reported to differ in order (chs. 24-31) and in treating Agur and Lemuel. Which form was cited is recorded; neither is preferred.",
+  "Shabbath 30b records an attempt to withdraw Proverbs because of contradictions (26:4-5); no such doubt appears in the canonical citations."
+ ],
+ "author": {
+  "summary": "Headings: Solomon (1:1; 10:1; 25:1), 'the wise' (22:17; 24:23), Agur (30:1), Lemuel's mother (31:1); Hezekiah's men transcribed 25-29; Baba Bathra: Hezekiah and colleagues",
+  "detail": "The book attributes its parts to several authors: Solomon (1:1; 10:1; 25:1), unnamed 'wise' men (22:17; 24:23), Agur son of Jakeh (30:1) and King Lemuel, whose words his mother taught him (31:1); 31:10-31 has no heading. Prov 25:1 states that 'the men of Hezekiah, king of Judah' transcribed a further collection of Solomon's proverbs. 1 Kgs 4:32 (and Josephus, Ant. 8.44) credit Solomon with 3,000 proverbs without naming this book. Baba Bathra 15a says Hezekiah and his colleagues 'wrote' Proverbs, which matches 25:1 for the editorial stage. The final compiler of the whole is not named. Finding: a composite book by its own testimony; Solomon is the named principal author of chs. 1-29 by heading; the compiler is Not established."
+ },
+ "composition_date": {
+  "summary": "Solomonic material (10th c. BC by the canon's chronology); Hezekiah's transcription (late 8th-early 7th c. BC); final compilation Not established",
+  "detail": "By its headings the book contains material from Solomon's reign (c. 970-931 BC, conventional) and a collection transcribed under Hezekiah (c. 715-686 BC, conventional). Agur's and Lemuel's words are undated. The parallel with Amenemope (composed c. 1300-1075 BC; copies to c. 600-500 BC) places no fixed date on Proverbs. The final compilation is not dated by any witness secured in Pass 1. The Sirach prologue (c. 132 BC) attests Greek translations of 'the rest of the books' without naming Proverbs; Josephus' 'four books' of 'precepts for the conduct of human life' (Ap. 1.40, c. AD 94-100) is most naturally read as including Proverbs (inference)."
+ },
+ "original_audience": {
+  "summary": "Stated in the text: 'my son' (1:8 etc.), the naive, the youth and the wise (1:4-5); Lemuel instructed by his mother (31:1); a courtier sent on errands (22:21)",
+  "detail": "Proverbs names its learners: the naive and the youth, and also the wise who will 'increase in learning' (1:4-5). Chs. 1-9 are framed as a father's (and mother's) instruction to a son (1:8; 4:1-4). The 'words of the wise' address one who must 'correctly answer him who sent you' (22:21), which implies a messenger or official. Lemuel's words are his mother's teaching to a king (31:1-9). 25:1 places the transcription at Hezekiah's court. These are the audiences the text names; the wider first readership of the completed book is Not established. Hebrews 12:5 applies the address 'my son' (Prov 3:11) to its own readers: a canonical statement about later readers, recorded separately.",
+  "basis": "direct (1:2-6, 1:8, 22:21, 25:1, 31:1)"
+ },
+ "purpose_then": {
+  "summary": "Stated purpose (1:2-6): to impart wisdom, instruction, righteousness, justice and equity, and the ability to understand proverbs and riddles, grounded in the fear of the LORD (1:7)",
+  "detail": "The book declares its own purpose: 'To know wisdom and instruction ... To receive instruction in wise behavior, Righteousness, justice and equity; To give prudence to the naive, To the youth knowledge and discretion' and to enable the wise 'to understand a proverb and a figure, The words of the wise and their riddles' (1:2-6), with 'the fear of the LORD' as 'the beginning of knowledge' (1:7). The words of the wise state their aim 'that your trust may be in the LORD' and that the learner may answer truly the one who sent him (22:19-21). Lemuel's mother instructs a king in justice for the afflicted (31:8-9)."
+ },
+ "function_in_corpus": {
+  "summary": "Quoted in the NT as scripture's exhortation to believers 'as sons' (Heb 12:5), and for conduct (Rom 12:20; Jas 4:6; 1 Pet 5:5; 2 Pet 2:22)",
+  "detail": "The canon uses Proverbs as instruction for conduct and as scripture's own address to later readers: Hebrews says the exhortation of Prov 3:11-12 'is addressed to you as sons' (Heb 12:5-6); Jas 4:6 and 1 Pet 5:5 introduce Prov 3:34 with 'it says'; Rom 12:20 applies Prov 25:21-22 to the treatment of enemies; 1 Pet 4:18 uses Prov 11:31; 2 Pet 2:22 calls Prov 26:11 'the true proverb'. 1 Kgs 4:29-34 and Sir 47:14-17 present Solomon as the proverbial wise king. In Baba Bathra's order Proverbs follows Job and precedes Ecclesiastes and Song of Songs; Melito calls it 'Proverbs or Wisdom'."
+ },
+ "certainty": [
+  {
+   "claim": "The book attributes material to Solomon, 'the wise', Agur and Lemuel.",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Men of Hezekiah transcribed Prov 25-29.",
+   "tiers": "scripture; early versions and Jewish tradition",
+   "direct_or_inference": "Direct (25:1; Baba Bathra 15a for 'Hezekiah and his colleagues')",
+   "confidence": "High as testimony"
+  },
+  {
+   "claim": "Solomon personally composed the sections bearing his name.",
+   "tiers": "scripture; first-century writers",
+   "direct_or_inference": "Direct (headings), contested in scholarship",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "Prov 22:17-24:22 depends on Amenemope.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date of final compilation.",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Open the LXX of Proverbs (chs. 24-31 order; 30:1; 31:1) and record its differences from the MT with a link.",
+  "Shabbath 30b opened and quoted on 2026-12-11 (see witnesses); resolved.",
+  "Secure named scholarship on the date of chs. 1-9 and of the final compilation (mainstream and conservative), with links. (Still outstanding after the 2026-12-11 corrections: the search budget was exhausted.)",
+  "The meaning of massa in 30:1 and 31:1 (oracle or the people Massa, Gen 25:14): gather named lexical and commentary positions.",
+  "Prov 22:20 Kethiv/Qere and the 'thirty' emendation: textual evidence beyond Erman's proposal.",
+  "Whether 1 Pet 4:18 and Jas 4:6 depend on the LXX: confirm by opening the Greek texts.",
+  "Qumran copies of Proverbs (4QProv a-b, reported by the auditor): verify their existence, contents and palaeographic dates from DJD or a named reference work; if secured, they close the upper bound of the written lane."
+ ],
+ "timeline": {
+  "then": {
+   "from": null,
+   "to": null,
+   "basis": "Settings the text names: Solomon's reign (1:1; 10:1) and Hezekiah's court (25:1), conventional regnal dates (analyst's reckoning); Agur and Lemuel are undated, so the lane is open on both sides. The dated settings alone span c. 970 to 686 BC.",
+   "positions": [
+    {
+     "label": "Solomon's reign (1:1; 10:1; 25:1); years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates)",
+     "from": -715,
+     "to": -686,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Agur (30:1) and Lemuel (31:1): undated",
+     "from": null,
+     "to": null,
+     "tiers": "scripture"
+    }
+   ]
+  },
+  "written": {
+   "from": -970,
+   "to": null,
+   "basis": "Envelope of positions: from Solomon's reign (headings, conventional years) to a final compilation after Hezekiah whose upper bound is not established. The Sirach prologue (c. 132 BC) speaks of 'the rest of the books' without naming Proverbs; the NT quotes it (Rom 12:20; Heb 12:5; Jas 4:6) and Melito (c. AD 170) names it (see timeline.attested). Named scholarly dating of the final compilation not secured.",
+   "positions": [
+    {
+     "label": "Solomonic proverbs by heading (1:1; 10:1; 1 Kgs 4:32); years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture; first-century writers"
+    },
+    {
+     "label": "Transcription by Hezekiah's men (25:1); Baba Bathra 15a 'Hezekiah and his colleagues wrote'; years: analyst's reckoning (conventional regnal dates)",
+     "from": -715,
+     "to": -686,
+     "tiers": "scripture; early versions and Jewish tradition"
+    },
+    {
+     "label": "Final compilation after Hezekiah (position's own logic, 25:1); upper bound not established: the Sirach prologue (c. 132 BC) does not name Proverbs, and no dated copy or naming witness earlier than the NT quotations has been secured (analyst's reckoning from 25:1)",
+     "from": -686,
+     "to": null,
+     "tiers": "scripture (inference)"
+    }
+   ]
+  },
+  "read": {
+   "from": -970,
+   "to": null,
+   "basis": "First audiences named by the text: 'my son' (1:8), the naive and the youth (1:4), the wise (1:5), Lemuel (31:1); Hezekiah's court as the setting of the transcription (25:1). The completed book's first readers are Not established. The read lane mirrors the written positions.",
+   "positions": [
+    {
+     "label": "Instruction under the Solomonic heading, addressed to 'my son' (1:1, 8); setting at Solomon's court is inference; years: analyst's reckoning (conventional regnal dates)",
+     "from": -970,
+     "to": -931,
+     "tiers": "scripture (inference)"
+    },
+    {
+     "label": "Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates)",
+     "from": -715,
+     "to": -686,
+     "tiers": "scripture"
+    },
+    {
+     "label": "Readers of the completed book: Not established; mirrors the written position (after Hezekiah, upper bound not established)",
+     "from": -686,
+     "to": null,
+     "tiers": "scripture (inference)"
+    }
+   ]
+  },
+  "attested": {
+   "year": 170,
+   "witness": "Melito of Sardis (c. AD 170) names 'Solomon's Proverbs or Wisdom' (earliest secured naming outside scripture). The NT quotes Proverbs earlier (Rom 12:20; Heb 12:5; Jas 4:6), and Josephus' 'four books' (Ap. 1.40) probably include it (inference)."
+  }
+ },
+ "books_json": {
+  "author": "Solomon (1:1; 10:1; 25:1), 'the wise', Agur, Lemuel's mother; Hezekiah's men (25:1); compiler unnamed",
+  "certainty": "Composite by its own headings (High); Solomonic core Moderate; final compilation date Unknown",
+  "basis": "Prov 1:1, 1:2-6, 10:1, 22:17, 24:23, 25:1, 30:1, 31:1; 1 Kgs 4:32 (MT 5:12); Eccl 12:9; Sir 47:14-17; Heb 12:5; Baba Bathra 15a (Hezekiah and his colleagues wrote Proverbs); Josephus Ant. 8.44; Jerome, preface to the books of Solomon; Amenemope parallel to 22:17-24:22 (Erman 1924; contested).",
+  "audience": "Named in the text: 'my son', the naive, the youth and the wise (1:4-8); Lemuel (31:1); Hezekiah's men as transcribers (25:1)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.44 (c. AD 93-94). Source type: first-century writers. Solomon 'also composed books of odes and songs a thousand and five, of parables and similitudes three thousand.' Evidence: Direct (paraphrasing 1 Kgs 4:32; does not name the book of Proverbs).",
+    "link": "https://lexundria.com/j_aj/8.44-49/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'The Proverbs of Solomon, Meloth' (Hebrew Mishle transliterated). Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Babylonian Talmud, Shabbath 30b (compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Book of Proverbs too they desired to hide, because its statements are self-contradictory': 'Answer not a fool according to his folly' against 'Answer a fool according to his folly' (Prov 26:4-5); resolved by applying the first to matters of learning and … Evidence: Direct.",
+    "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Septuagint Proverbs (Greek translation, date not secured in Pass 1). Source type: early versions and Jewish tradition. Reported to arrange the material of chs. 24-31 in a different order from the MT and not to render Agur (30:1) and Lemuel (31:1) as personal names. Evidence: Direct (content of the version) as reported; LXX text not opened in Pass 1.",
+    "link": "https://jbtc.org/v07/Cook2002.html",
+    "verified": "fetched; scholarly article in TC: A Journal of Biblical Textual Criticism 7 (2002), apparently by J. Cook (author inferred from self-citations, not stated on the page)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus) (c. AD 398). Source type: early versions and Jewish tradition. Names 'the three scrolls of Solomon': Masloth ('Parables' in Hebrew, Proverbs in the common edition), Coeleth (Ecclesiastes) and Sirassirim (Song of Songs). The Wisdom of Solomon is 'another falsely ascribed work' that 'was never among the Hebrews'; Ben … Evidence: Direct (attributes the three books to Solomon by title; distinguishes them from Wisdom and Sirach).",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Qumran copies of Proverbs (4QProv a-b) (not secured). Source type: material evidence. Two Cave 4 copies of Proverbs: 4QProv-a (4Q102), Prov 1:27-33; 2:1, Herodian; 4QProv-b (4Q103), parts of Prov 13-15 (and 7:9, 11?), Herodian. Evidence: Not yet assessed.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Prov 22:17-24:22 (concentrated in 22:17-23:11) closely parallels the Egyptian Instruction of Amenemope; Prov 22:20 is emended to 'thirty (sayings)', matching Amenemope's thirty chapters; the majority … Held by: E. A. Wallis Budge (1922, first noted); Adolf Erman (1924, list of correspondences, 'thirty' emendation); J. A. Wilson (1951); J. A. Emerton and Nili …. Basis: Verbal and structural correspondences; Amenemope composed in the Ramesside period (c. 1300-1075 BC), best copy BM Papyrus 10474 c. 600-500 BC.",
+    "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Doubt about, or denial of, direct dependence on Amenemope; or dependence in the reverse direction or on a common source. Held by: R. N. Whybray (1990s); John Ruffle ('not proven'); unnamed minority holders of reverse dependence. Basis: Differences in order and content; the extent of the parallels.",
+    "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Egyptian scribal features in Proverbs (discussion articles returned by search). Held by: Bernd U. Schipper (Humboldt University of Berlin), 'Proverbs in Egyptian Scribal Style', TheTorah.com. Basis: Comparison with Egyptian instruction literature.",
+    "link": "https://www.thetorah.com/article/proverbs-in-egyptian-scribal-style",
+    "verified": "fetched; TheTorah.com article"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Kitchen-type and other evangelical assessments of the Amenemope parallel (Tyndale Bulletin article). Held by: John Ruffle, 'The Teaching of Amenemope and its Connection with the Book of Proverbs', Tyndale Bulletin (Tyndale Lecture delivered 19 June 1975). Basis: Form of ancient Near Eastern instruction texts.",
+    "link": "https://tyndalebulletin.org/article/30616.pdf",
+    "verified": "fetched; full text of the Tyndale Bulletin lecture"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Dating of the final compilation (e.g. Persian-period dating of chs. 1-9) by named scholars. Held by: W. G. Heidt, New Catholic Encyclopedia, art. \"Proverbs, Book of\": chs. 1-9 \"generally considered to be postexilic\", and the book given its final form …. Basis: No named holder with a checkable link was obtained; nothing is attributed here.",
+    "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/proverbs-book",
+    "verified": "fetched; reference article: W. G. Heidt, \"Proverbs, Book of\", New Catholic Encyclopedia (via encyclopedia.com)"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The book attributes material to Solomon, 'the wise', Agur and Lemuel.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Men of Hezekiah transcribed Prov 25-29.: confidence High as testimony; Direct (25:1; Baba Bathra 15a for 'Hezekiah and his colleagues'); supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Solomon personally composed the sections bearing his name.: confidence Moderate; Direct (headings), contested in scholarship; supported by scripture; first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Prov 22:17-24:22 depends on Amenemope.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Date of final compilation.: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: Settings the text names: Solomon's reign (1:1; 10:1) and Hezekiah's court (25:1), conventional regnal dates (analyst's reckoning); Agur and Lemuel are undated, so the lane is open on both sides. The dated settings alone span c. 970 to 686 BC. Positions: Solomon's reign (1:1; 10:1; 25:1); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture); Agur (30:1) and Lemuel (31:1): undated (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of positions: from Solomon's reign (headings, conventional years) to a final compilation after Hezekiah whose upper bound is not established. The Sirach prologue (c. 132 BC) speaks of 'the rest of the books' without naming Proverbs; the NT quotes it (Rom 12:20; Heb 12:5; Jas 4:6) and Melito (c. AD 170) names it (see timeline.attested). Named scholarly dating of the final compilation not secured. Positions: Solomonic proverbs by heading (1:1; 10:1; 1 Kgs 4:32); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture; first-century writers); Transcription by Hezekiah's men (25:1); Baba Bathra 15a 'Hezekiah and his colleagues wrote'; years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture; early versions and Jewish tradition); Final compilation after Hezekiah (position's own logic, 25:1); upper bound not established: the Sirach prologue (c. 132 BC) does not name Proverbs, and no dated copy or naming witness earlier than the NT quotations has been secured (analyst's reckoning from 25:1) (from 686 BC (later limit not established); scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: First audiences named by the text: 'my son' (1:8), the naive and the youth (1:4), the wise (1:5), Lemuel (31:1); Hezekiah's court as the setting of the transcription (25:1). The completed book's first readers are Not established. The read lane mirrors the written positions. Positions: Instruction under the Solomonic heading, addressed to 'my son' (1:1, 8); setting at Solomon's court is inference; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture (inference)); Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture); Readers of the completed book: Not established; mirrors the written position (after Hezekiah, upper bound not established) (from 686 BC (later limit not established); scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (1:2-6, 1:8, 22:21, 25:1, 31:1)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: not established. Written: from 970 BC (later limit not established). First received: from 970 BC (later limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Babylonian Talmud, Baba Bathra 15a (Soncino, halakhah.com)",
+   "link": "https://halakhah.com/bababathra/bababathra_15.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Baba Bathra 14b-15a, The Order of Scripture (COJS)",
+   "link": "https://cojs.org/?p=4832",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 8.44-49 (Whiston, Lexundria)",
+   "link": "https://lexundria.com/j_aj/8.44-49/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43 (Whiston, Lexundria)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.25 (Origen's list), NPNF",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito's list (Eusebius, EH 4.26), bible-researcher.com",
+   "link": "https://bible-researcher.com/melito.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Instruction of Amenemope (encyclopedia article)",
+   "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+   "verified": "fetched"
+  },
+  {
+   "title": "Proverbs in Egyptian scribal style (TheTorah.com)",
+   "link": "https://www.thetorah.com/article/proverbs-in-egyptian-scribal-style",
+   "verified": "search"
+  },
+  {
+   "title": "Tyndale Bulletin article on Proverbs and Amenemope",
+   "link": "https://tyndalebulletin.org/article/30616.pdf",
+   "verified": "search"
+  },
+  {
+   "title": "The Biblical Books Nearly Suppressed (Shabbat 30b), Ezra Brand",
+   "link": "https://www.ezrabrand.com/p/pt2-the-biblical-books-nearly-suppressed",
+   "verified": "search"
+  },
+  {
+   "title": "Jerome, Preface to the Books of Solomon, tertullian.org",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Shabbath 30 (Soncino, halakhah.com)",
+   "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "timeline.read.basis; timeline.read.positions[0]",
+   "change": "'Solomon's son' and 'at Solomon's court (1:1, 8)' -> \"'my son' (1:8)\"; court setting marked as inference.",
+   "reason": "Prov 1:8 says 'my son'; neither 1:1 nor 1:8 names Solomon's son or a court."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major)",
+   "field": "witnesses; timeline.written.positions[2]",
+   "change": "Added Jerome's preface to the books of Solomon (fetched) and the Qumran copies (verified 'none: reported by auditor, to be verified'). Written position [2] relabelled; its upper bound (-132, the Sirach prologue) set to null.",
+   "reason": "The upper bound rested on a prologue that does not name Proverbs; named dating scholarship could not be secured (shared search budget exhausted) and remains in unresolved."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[0].ref",
+   "change": "'1Kgs 4:29' -> '1Kgs 4:29-34 (MT 1 Kgs 5:9-14)'",
+   "reason": "English and Masoretic numbering differ."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "canonical_testimony",
+   "change": "Added Eccl 12:9 with link and bearing.",
+   "reason": "Canonical statement on a royal son of David arranging proverbs was missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor)",
+   "field": "witnesses[6]; conflicts[3]; unresolved[1]",
+   "change": "Shabbath 30b opened on the Soncino text and quoted; verified set to fetched; Pass 2 item marked resolved.",
+   "reason": "The auditor asked that it be opened and quoted; this was done."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3b, 3c, 3e",
+   "field": "timeline (then, written, read)",
+   "change": "Upper bound of the post-Hezekiah compilation left open (null) in written and read; attestation recorded under timeline.attested; labels mark conventional years as the analyst's reckoning.",
+   "reason": "An open position leaves the lane open; a prologue that does not name the book cannot close the bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief item 7 (tier names)",
+   "field": "tiers fields",
+   "change": "Bare tier numbers replaced by tier names in 14 tiers fields.",
+   "reason": "Bare tier numbers are opaque to the user."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.then.from/to",
+   "change": "-970..-686 -> None..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.written.from/to",
+   "change": "-970..-132 -> -970..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a",
+   "field": "timeline.read.from/to",
+   "change": "-970..-132 -> -970..None",
+   "reason": "Lane set to the envelope of its positions; an open bound on any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4\"",
+   "reason": "The list confirms two Herodian-period copies of Proverbs from Cave 4 and gives their contents."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none: reported by auditor, to be verified\" -> \"fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates\"",
+   "reason": "The list confirms two Herodian-period copies of Proverbs from Cave 4 and gives their contents."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].states",
+   "change": "\"Reported by the auditor as copies of Proverbs among the scrolls, which would give a material terminus for the book; contents and dates not yet checked.\" -> \"Two Cave 4 copies of Proverbs: 4QProv-a (4Q102), Prov 1:27-33; 2:1, Herodian; 4QProv-b (4Q103), parts of Prov 13-15 (and 7:9, 11?), Herodian.\"",
+   "reason": "The list gives these contents and the date 'Herodian' for both manuscripts."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].verified",
+   "change": "\"search\" -> \"fetched; TheTorah.com article\"",
+   "reason": "The article by Bernd U. Schipper argues that Prov 22:17-23:11 parallels Amenemope and reflects Egyptian school techniques of copying and transmission."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[2].holders",
+   "change": "\"Articles at TheTorah.com and Biblical Archaeology Society library\" -> \"Bernd U. Schipper (Humboldt University of Berlin), 'Proverbs in Egyptian Scribal Style', TheTorah.com\"",
+   "reason": "The page names its author as Prof. Bernd U. Schipper and argues that the Hebrew author of Prov 22:17-23:11 'adopted the very scribal techniques used in Egyptian schools to study and transmit such texts'; no Biblical Archaeology Society article was opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].verified",
+   "change": "\"search\" -> \"fetched; full text of the Tyndale Bulletin lecture\"",
+   "reason": "Ruffle's lecture judges direct dependence of Proverbs on Amenemope 'not proven' and proposes an Egyptian scribe at the Solomonic court as a possible channel."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[3].holders",
+   "change": "\"Tyndale Bulletin article (author not confirmed in Pass 1)\" -> \"John Ruffle, 'The Teaching of Amenemope and its Connection with the Book of Proverbs', Tyndale Bulletin (Tyndale Lecture delivered 19 June 1975)\"",
+   "reason": "The article is by John Ruffle; he concludes that a direct literary dependence 'can merit no more definite verdict than \"not proven\"' and suggests an Egyptian scribe at Solomon's court may have contributed the passage from memory. The position should be stated as Ruffle's sceptical assessment, not as a 'Kitchen-type' assessment."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://jbtc.org/v07/Cook2002.html\"",
+   "reason": "The article attributes the LXX's differences from the MT in the order of chs. 24-31 to the translator's interpretation of his parent text and states that, since the LXX presents all the proverbs as Solomon's, the references to Agur and Lemuel are simply erased, which supports the entry; it gives no date for the translation."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none: no link located in Pass 1 (search budget exhausted); statement from the analyst's prior knowledge, to be verified in Pass 2\" -> \"fetched; scholarly article in TC: A Journal of Biblical Textual Criticism 7 (2002), apparently by J. Cook (author inferred from self-citations, not stated on the page)\"",
+   "reason": "The article attributes the LXX's differences from the MT in the order of chs. 24-31 to the translator's interpretation of his parent text and states that, since the LXX presents all the proverbs as Solomon's, the references to Agur and Lemuel are simply erased, which supports the entry; it gives no date for the translation."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].link",
+   "change": "null -> \"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/proverbs-book\"",
+   "reason": "Heidt's New Catholic Encyclopedia article supplies a named holder for a post-exilic date of chs. 1-9 and completion of the book within the Persian period; Fox's Anchor Bible excerpt (https://bibleinterp.arizona.edu/articles/proverbs) supports only that chs. 1-9 are the latest part."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"none: not located in Pass 1\" -> \"fetched; reference article: W. G. Heidt, \\\"Proverbs, Book of\\\", New Catholic Encyclopedia (via encyclopedia.com)\"",
+   "reason": "Heidt's New Catholic Encyclopedia article supplies a named holder for a post-exilic date of chs. 1-9 and completion of the book within the Persian period; Fox's Anchor Bible excerpt (https://bibleinterp.arizona.edu/articles/proverbs) supports only that chs. 1-9 are the latest part."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].holders",
+   "change": "\"Not secured in Pass 1\" -> \"W. G. Heidt, New Catholic Encyclopedia, art. \\\"Proverbs, Book of\\\": chs. 1-9 \\\"generally considered to be postexilic\\\", and the book given its final form in post-exilic times, before the end of the Persian period, with no Hellenistic influence demonstrable. Michael V. Fox, Proverbs 1-9 (Anchor Bible, 2000), calls chs. 1-9 \\\"probably the latest component of Proverbs\\\" without naming a period in the excerpt opened.\"",
+   "reason": "The NCE article dates Collection I to the post-exilic period and the completed book to before the end of the Persian period; the Fox excerpt at bibleinterp.arizona.edu gives only relative dating."
+  }
+ ],
+ "display": {
+  "author": "Headings: Solomon (1:1; 10:1; 25:1), 'the wise' (22:17; 24:23), Agur (30:1), Lemuel's mother (31:1); Hezekiah's men transcribed 25-29; Baba Bathra: Hezekiah and colleagues",
+  "audience": "Stated in the text: 'my son' (1:8 etc.), the naive, the youth and the wise (1:4-5); Lemuel instructed by his mother (31:1); a courtier sent on errands (22:21)",
+  "purpose": "Stated purpose (1:2-6): to impart wisdom, instruction, righteousness, justice and equity, and the ability to understand proverbs and riddles, grounded in the fear of the LORD (1:7)",
+  "function": "Quoted in the NT as scripture's exhortation to believers 'as sons' (Heb 12:5), and for conduct (Rom 12:20; Jas 4:6; 1 Pet 5:5; 2 Pet 2:22)",
+  "dates": "Events: not established. Written: from 970 BC (later limit not established). First received: from 970 BC (later limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 15a (baraita) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. 'Hezekiah and his colleagues wrote (Mnemonic YMSHK) Isaiah, Proverbs, the Song of Songs and Ecclesiastes.' Evidence: Direct.",
+    "link": "https://halakhah.com/bababathra/bababathra_15.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b-15a (English rendering, Center for Online Judaic Studies) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. Order of the Writings: Ruth, Psalms, Job, Proverbs, Ecclesiastes, Song of Songs, Lamentations, Daniel, Esther, Ezra, Chronicles. Authorship: David with ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Yeduthun, Asaph and the three sons of Korah) wrote … Evidence: Direct.",
+    "link": "https://cojs.org/?p=4832",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Josephus, Antiquities 8.44 (c. AD 93-94). Source type: first-century writers. Solomon 'also composed books of odes and songs a thousand and five, of parables and similitudes three thousand.' Evidence: Direct (paraphrasing 1 Kgs 4:32; does not name the book of Proverbs).",
+    "link": "https://lexundria.com/j_aj/8.44-49/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.38-41 (c. AD 94-100). Source type: first-century writers. Twenty-two books in all: five of Moses; thirteen by the prophets from Moses to Artaxerxes; 'The remaining four books contain hymns to God, and precepts for the conduct of human life' (1.40). The four are not named. Evidence: Direct as to a group of four books of hymns and precepts; which books are meant is an inference.",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Origen, list of the 22 books of the Hebrews, quoted by Eusebius, Ecclesiastical History 6.25 (Origen c. AD 230-250; Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. 'The Proverbs of Solomon, Meloth' (Hebrew Mishle transliterated). Evidence: Direct.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26 (c. AD 170). Source type: early Christian writers to c. AD 300. Lists 'Solomon's Proverbs or Wisdom'. Melito states that he travelled to the East, 'to the place where these things were preached and done', to learn the books accurately. Evidence: Direct.",
+    "link": "https://bible-researcher.com/melito.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Babylonian Talmud, Shabbath 30b (compiled c. AD 500). Source type: early versions and Jewish tradition. 'The Book of Proverbs too they desired to hide, because its statements are self-contradictory': 'Answer not a fool according to his folly' against 'Answer a fool according to his folly' (Prov 26:4-5); resolved by applying the first to matters of learning and … Evidence: Direct.",
+    "link": "https://www.halakhah.com/shabbath/shabbath_30.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Septuagint Proverbs (Greek translation, date not secured in Pass 1). Source type: early versions and Jewish tradition. Reported to arrange the material of chs. 24-31 in a different order from the MT and not to render Agur (30:1) and Lemuel (31:1) as personal names. Evidence: Direct (content of the version) as reported; LXX text not opened in Pass 1.",
+    "link": "https://jbtc.org/v07/Cook2002.html",
+    "verified": "fetched; scholarly article in TC: A Journal of Biblical Textual Criticism 7 (2002), apparently by J. Cook (author inferred from self-citations, not stated on the page)"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Preface to the Books of Solomon (to Chromatius and Heliodorus) (c. AD 398). Source type: early versions and Jewish tradition. Names 'the three scrolls of Solomon': Masloth ('Parables' in Hebrew, Proverbs in the common edition), Coeleth (Ecclesiastes) and Sirassirim (Song of Songs). The Wisdom of Solomon is 'another falsely ascribed work' that 'was never among the Hebrews'; Ben … Evidence: Direct (attributes the three books to Solomon by title; distinguishes them from Wisdom and Sirach).",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Qumran copies of Proverbs (4QProv a-b) (not secured). Source type: material evidence. Two Cave 4 copies of Proverbs: 4QProv-a (4Q102), Prov 1:27-33; 2:1, Herodian; 4QProv-b (4Q103), parts of Prov 13-15 (and 7:9, 11?), Herodian. Evidence: Not yet assessed.",
+    "link": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4",
+    "verified": "fetched; reference article (Wikipedia list of Cave 4 manuscripts), giving contents and palaeographic dates"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Prov 22:17-24:22 (concentrated in 22:17-23:11) closely parallels the Egyptian Instruction of Amenemope; Prov 22:20 is emended to 'thirty (sayings)', matching Amenemope's thirty chapters; the majority … Held by: E. A. Wallis Budge (1922, first noted); Adolf Erman (1924, list of correspondences, 'thirty' emendation); J. A. Wilson (1951); J. A. Emerton and Nili …. Basis: Verbal and structural correspondences; Amenemope composed in the Ramesside period (c. 1300-1075 BC), best copy BM Papyrus 10474 c. 600-500 BC.",
+    "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Doubt about, or denial of, direct dependence on Amenemope; or dependence in the reverse direction or on a common source. Held by: R. N. Whybray (1990s); John Ruffle ('not proven'); unnamed minority holders of reverse dependence. Basis: Differences in order and content; the extent of the parallels.",
+    "link": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Egyptian scribal features in Proverbs (discussion articles returned by search). Held by: Bernd U. Schipper (Humboldt University of Berlin), 'Proverbs in Egyptian Scribal Style', TheTorah.com. Basis: Comparison with Egyptian instruction literature.",
+    "link": "https://www.thetorah.com/article/proverbs-in-egyptian-scribal-style",
+    "verified": "fetched; TheTorah.com article"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: Kitchen-type and other evangelical assessments of the Amenemope parallel (Tyndale Bulletin article). Held by: John Ruffle, 'The Teaching of Amenemope and its Connection with the Book of Proverbs', Tyndale Bulletin (Tyndale Lecture delivered 19 June 1975). Basis: Form of ancient Near Eastern instruction texts.",
+    "link": "https://tyndalebulletin.org/article/30616.pdf",
+    "verified": "fetched; full text of the Tyndale Bulletin lecture"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Dating of the final compilation (e.g. Persian-period dating of chs. 1-9) by named scholars. Held by: W. G. Heidt, New Catholic Encyclopedia, art. \"Proverbs, Book of\": chs. 1-9 \"generally considered to be postexilic\", and the book given its final form …. Basis: No named holder with a checkable link was obtained; nothing is attributed here.",
+    "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/proverbs-book",
+    "verified": "fetched; reference article: W. G. Heidt, \"Proverbs, Book of\", New Catholic Encyclopedia (via encyclopedia.com)"
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "The book attributes material to Solomon, 'the wise', Agur and Lemuel.: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Men of Hezekiah transcribed Prov 25-29.: confidence High as testimony; Direct (25:1; Baba Bathra 15a for 'Hezekiah and his colleagues'); supported by scripture; early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Solomon personally composed the sections bearing his name.: confidence Moderate; Direct (headings), contested in scholarship; supported by scripture; first-century writers.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Prov 22:17-24:22 depends on Amenemope.: confidence Contested; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Date of final compilation.: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of events: Settings the text names: Solomon's reign (1:1; 10:1) and Hezekiah's court (25:1), conventional regnal dates (analyst's reckoning); Agur and Lemuel are undated, so the lane is open on both sides. The dated settings alone span c. 970 to 686 BC. Positions: Solomon's reign (1:1; 10:1; 25:1); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture); Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture); Agur (30:1) and Lemuel (31:1): undated (not established; scripture)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "date",
+    "text": "Dates of composition: Envelope of positions: from Solomon's reign (headings, conventional years) to a final compilation after Hezekiah whose upper bound is not established. The Sirach prologue (c. 132 BC) speaks of 'the rest of the books' without naming Proverbs; the NT quotes it (Rom 12:20; Heb 12:5; Jas 4:6) and Melito (c. AD 170) names it (see timeline.attested). Named scholarly dating of the final compilation not secured. Positions: Solomonic proverbs by heading (1:1; 10:1; 1 Kgs 4:32); years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture; first-century writers); Transcription by Hezekiah's men (25:1); Baba Bathra 15a 'Hezekiah and his colleagues wrote'; years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture; early versions and Jewish tradition); Final compilation after Hezekiah (position's own logic, 25:1); upper bound not established: the Sirach prologue (c. 132 BC) does not name Proverbs, and no dated copy or naming witness earlier than the NT quotations has been secured (analyst's reckoning from 25:1) (from 686 BC (later limit not established); scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of first reception: First audiences named by the text: 'my son' (1:8), the naive and the youth (1:4), the wise (1:5), Lemuel (31:1); Hezekiah's court as the setting of the transcription (25:1). The completed book's first readers are Not established. The read lane mirrors the written positions. Positions: Instruction under the Solomonic heading, addressed to 'my son' (1:1, 8); setting at Solomon's court is inference; years: analyst's reckoning (conventional regnal dates) (970–931 BC; scripture (inference)); Hezekiah's court (25:1); years: analyst's reckoning (conventional regnal dates) (715–686 BC; scripture); Readers of the completed book: Not established; mirrors the written position (after Hezekiah, upper bound not established) (from 686 BC (later limit not established); scripture (inference))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (1:2-6, 1:8, 22:21, 25:1, 31:1)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

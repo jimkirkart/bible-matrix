@@ -1,0 +1,56 @@
+{
+ "unit": "2Thess-01",
+ "entries_examined": 22,
+ "verses_examined": 47,
+ "verdicts": {
+  "2Thess.1.3a": "ok",
+  "2Thess.2.1a": "ok",
+  "2Thess.2.8a": "ok",
+  "2Thess.2.11a": "ok",
+  "2Thess.2.13a": "ok",
+  "2Thess.2.15a": "ok",
+  "2Thess.2.16a": "ok",
+  "2Thess.3.1a": "ok",
+  "2Thess.3.3a": "ok",
+  "2Thess.3.10a": "ok",
+  "2Thess.3.16a": "ok",
+  "2Thess.1.1a": "minor",
+  "2Thess.1.5a": "minor",
+  "2Thess.1.7a": "minor",
+  "2Thess.1.11a": "minor",
+  "2Thess.2.3a": "minor",
+  "2Thess.3.6a": "minor",
+  "2Thess.3.7a": "minor",
+  "2Thess.3.11a": "minor",
+  "2Thess.3.14a": "minor",
+  "2Thess.3.17a": "minor",
+  "2Thess.2.5a": "major"
+ },
+ "issues": [
+  {
+   "id": "2Thess.2.5a",
+   "criterion": 3,
+   "severity": "major",
+   "what": "The claim misconstrues 2:7: it says the mystery of lawlessness is at work 'only until the restrainer is removed', which drops the statement that someone restrains now and makes the removal the end of lawlessness's working, whereas the text says the restrainer holds back now until he is out of the way, after which (2:8) the lawless one is revealed.",
+   "evidence": "ORIG 2:7 'τὸ γὰρ μυστήριον ἤδη ἐνεργεῖται τῆς ἀνομίας· μόνον ὁ κατέχων ἄρτι ἕως ἐκ μέσου γένηται' (MORPH κατέχων V--PAPNSM-); entry claim 'states that the mystery of lawlessness is already at work, only until the restrainer is removed'. The entry's flag concerns the sense of κατέχω and v.7 syntax generally, not this rendering; the entry's own gloss ('only the one restraining now, until he is out of the way') does not support the claim.",
+   "source": "audit/packets/2Thess-01.text.tsv line 2Thess.2.7 ORIG/MORPH; 2Thess-01.entries.json 2Thess.2.5a claim",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 11,
+ "minor_examples": [
+  "2Thess.1.1a: claim says the writers address the church 'again' and setting calls it the 'Second letter'; the text itself does not number the letter (inference from the book title).",
+  "2Thess.1.5a: claim resolves the referent of appositional ἔνδειγμα to 'the Thessalonians' endurance' without noting it is unstated; εἴπερ ('if indeed') rendered 'since' and classed causal without disclosure.",
+  "2Thess.1.7a: ἀπὸ προσώπου τοῦ κυρίου rendered 'away from' (separation) without disclosing the source/cause reading; Isa.2.10 typed 'quotation' though no citation formula (wording does overlap the LXX closely). All mechanical link candidates resolve as genuine LXX wording (Isa 66:15 ἐν φλογὶ πυρός; Jer 10:25 τὰ μὴ εἰδότα σε; Isa 2:10; Ps 88(89):8 ἐνδοξαζόμενος ἐν βουλῇ ἁγίων; Ps 67(68):36 θαυμαστὸς ὁ θεὸς ἐν τοῖς ἁγίοις αὐτοῦ), MT numbering correct.",
+  "2Thess.1.11a: ἀξιώσῃ glossed 'count worthy' but the claim says God 'make' them worthy.",
+  "2Thess.2.3a: priority kind 'ranking' assigned partly to πρῶτον, which is sequence, not ranking (calibration rule); evaluation adds 'opposing God' where ὁ ἀντικείμενος has no stated object; claim 'proclaiming himself' for ἀποδεικνύντα ἑαυτόν ('displaying/showing himself'). The Dan.11.36 link and the divergences (ἁμαρτίας; ὡς θεόν) are genuine.",
+  "2Thess.3.6a: ἀτάκτως περιπατοῦντος (glossed 'walking in a disorderly way') becomes 'lives in idleness' in the claim, a narrowing drawn from interpretation of 3:11.",
+  "2Thess.3.7a: οὐκ ἠτακτήσαμεν summarised as 'not idle'; ἐξουσίαν expanded to 'right to support' (object not in the text).",
+  "2Thess.3.11a: ἀτάκτως again rendered 'idly' in the claim against 'disorderly' in the gloss (inconsistent with the gloss and with 3.7a's 'not disorderly' evaluation).",
+  "2Thess.3.14a: διὰ τῆς ἐπιστολῆς resolved to 'in this letter' without disclosing the possible attachment to σημειοῦσθε ('mark him by letter').",
+  "2Thess.3.17a: back_reference link to 2Thess.2.2 rests on inference (the sign 'answers' a purported letter), not on visible shared wording beyond ἐπιστολή.",
+  "2Thess.1.7/1.8 ENG: ASV places 'in flaming fire' at the end of 1:7 while SBLGNT has ἐν φλογὶ πυρός in 1:8, so the 1:8 English lacks the phrase (ASV versification, not an entry error)."
+ ],
+ "unit_observations": "The unit is generally careful: glosses match MORPH, every heb excerpt is verbatim, the recorded NT variants (πατρὸς ἡμῶν, πυρὶ φλογός, Χριστοῦ, ἁμαρτίας, ὡς θεόν, ἀπ’ ἀρχῆς, παρελάβετε, συναναμίγνυσθε) are all genuine and flagged, and every OT link names the right Masoretic verse with real LXX wording. The recurring weakness is interpretive narrowing in claims (ἀτάκτως as 'idleness', ἀπό as separation, ἔνδειγμα's referent) and one garbled summary of the restrainer passage. English lines match their verses except the ASV versification shift of 'in flaming fire' at 1:7-8; the ASV 2:13 'from the beginning' reflects the known base-text gap and the entry correctly follows SBLGNT ἀπαρχήν.",
+ "auditor_uncertainty": "The severity of 2Thess.2.5a depends on how one reads the claim's compressed sentence; it could be judged minor if read charitably. LXX wordings were confirmed from memory rather than a displayed text; I am confident of them but did not fetch sources. Whether εἴπερ should be classed causal is a matter of grammatical judgement."
+}

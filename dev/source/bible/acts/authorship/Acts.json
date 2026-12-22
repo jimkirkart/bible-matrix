@@ -1,0 +1,1512 @@
+{
+ "book": "Acts",
+ "name": "Acts",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Acts 1:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+1%3A1-2&version=NASB",
+   "states": "'The first account I composed, Theophilus, about all that Jesus began to do and teach, until the day when He was taken up to heaven...'",
+   "bearing": "First-person singular writer; names the addressee; claims a prior volume. Most interpreters identify that volume with Luke (Luke 1:1-4 to Theophilus). No name of the writer."
+  },
+  {
+   "ref": "Acts 1:8",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+1%3A8&version=NASB",
+   "states": "'You will be My witnesses both in Jerusalem, and in all Judea and Samaria, and even to the remotest part of the earth.'",
+   "bearing": "Programmatic statement mirrored by the book's movement from Jerusalem to Rome; not a statement of why the book was written."
+  },
+  {
+   "ref": "Acts 16:10-17",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+16%3A10-17&version=NASB",
+   "states": "'When he had seen the vision, immediately we sought to go into Macedonia...'",
+   "bearing": "First 'we' passage (Troas to Philippi). Read as the writer's presence (tradition and many scholars), as a source (diary), or as a literary device (others)."
+  },
+  {
+   "ref": "Acts 20:5-21:18",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+20%3A5-21%3A18&version=NASB",
+   "states": "'We' passage from Philippi and Troas to Miletus and Jerusalem, ending at the meeting with James.",
+   "bearing": "As above."
+  },
+  {
+   "ref": "Acts 27:1-28:16",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+27%3A1-28%3A16&version=NASB",
+   "states": "'We' passage: the voyage and shipwreck, arrival at Rome.",
+   "bearing": "As above; V. K. Robbins argued the 'we' of sea voyages is a literary convention, a view disputed."
+  },
+  {
+   "ref": "Acts 28:30-31",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+28%3A30-31&version=NASB",
+   "states": "Paul stayed 'two full years in his own rented quarters' at Rome, preaching 'unhindered'.",
+   "bearing": "The book ends without Paul's trial or death. Read by early-date scholars as indicating composition at that point (c. 62); by others as a deliberate literary ending."
+  },
+  {
+   "ref": "Acts 5:36-37",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+5%3A36-37&version=NASB",
+   "states": "Gamaliel cites Theudas, then 'after this man, Judas of Galilee rose up in the days of the census'.",
+   "bearing": "Bears on a chronological conflict with Josephus (see conflicts)."
+  },
+  {
+   "ref": "Acts 12:20-23",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+12%3A20-23&version=NASB",
+   "states": "Herod (Agrippa I) addresses the people at Caesarea, is acclaimed as a god, and is struck down.",
+   "bearing": "Parallel event in Josephus (Antiquities 19.343-351); allows dating to AD 44 (scholarship)."
+  },
+  {
+   "ref": "Acts 18:2",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+18%3A2&version=NASB",
+   "states": "Aquila and Priscilla had come from Italy 'because Claudius had commanded all the Jews to leave Rome'.",
+   "bearing": "Event attested in Suetonius (Claudius 25; not opened); date debated (often AD 49)."
+  },
+  {
+   "ref": "Acts 18:12",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+18%3A12&version=NASB",
+   "states": "'While Gallio was proconsul of Achaia...'",
+   "bearing": "Anchors Paul's Corinthian stay to Gallio's proconsulship, dated by the Delphi inscription (letter of AD 52)."
+  },
+  {
+   "ref": "Acts 20:25",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+20%3A25&version=NASB",
+   "states": "'I know that all of you ... will no longer see my face.'",
+   "bearing": "Cited in arguments over whether the writer knew of Paul's death (inference; contested)."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Luke 1:1-4",
+   "link": "https://www.biblegateway.com/passage/?search=Luke+1%3A1-4&version=NASB",
+   "states": "Preface to Theophilus stating method and purpose.",
+   "bearing": "The prior volume implied by Acts 1:1; same addressee; read with Acts as a two-part work (inference, near-consensus)."
+  },
+  {
+   "ref": "Col 4:14",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A14&version=NASB",
+   "states": "'Luke, the beloved physician.'",
+   "bearing": "A Luke with Paul; relevant only if the 'we' passages indicate a companion who is the writer; Col 4:14 does not mention writing."
+  },
+  {
+   "ref": "Phlm 24",
+   "link": "https://www.biblegateway.com/passage/?search=Philemon+24&version=NASB",
+   "states": "'Luke, my fellow workers.'",
+   "bearing": "As above."
+  },
+  {
+   "ref": "2Tim 4:11",
+   "link": "https://www.biblegateway.com/passage/?search=2+Timothy+4%3A11&version=NASB",
+   "states": "'Only Luke is with me.'",
+   "bearing": "As above."
+  },
+  {
+   "ref": "Gal 1:18",
+   "link": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18&version=NASB",
+   "states": "Paul went up to Jerusalem 'after three years' to visit Cephas.",
+   "bearing": "Paul's own account of his Jerusalem visits (Gal 1-2) is set by scholars beside Acts 9, 11, 15; differences are part of the authorship debate."
+  },
+  {
+   "ref": "2Cor 11:32-33",
+   "link": "https://www.biblegateway.com/passage/?search=2+Corinthians+11%3A32-33&version=NASB",
+   "states": "Paul's escape from Damascus in a basket, under the ethnarch of King Aretas.",
+   "bearing": "Parallel to Acts 9:23-25 with different agents (Jews in Acts; the ethnarch in 2 Cor)."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Muratorian Fragment",
+   "tier": 4,
+   "date": "c. AD 170 or 4th century (contested)",
+   "states": "'The acts of all the apostles were written in one book. For most excellent Theophilus Luke compiled' what took place in his presence, 'as he plainly shows by omitting the martyrdom of Peter as well as the departure of Paul from the city [of Rome]' (to Spain).",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Anti-Marcionite Prologue to Luke",
+   "tier": 4,
+   "date": "Date contested",
+   "states": "'Afterwards the same Luke wrote the Acts of the Apostles.'",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/anti_marcionite_prologues.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Hypotyposes, in Eusebius, Ecclesiastical History 6.14",
+   "tier": 4,
+   "date": "c. AD 190-200",
+   "states": "Clement says Luke translated Hebrews, which accounts for its style matching Acts (presupposing Luke as the author of Acts).",
+   "direct_or_inference": "Direct as to the presupposition",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/159/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.1.1",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Luke, companion of Paul, recorded the Gospel Paul preached. (Irenaeus' use of the 'we' passages, Against Heresies 3.14.1, was not opened in this pass.)",
+   "direct_or_inference": "Direct as to Luke; Acts not named in the passage opened",
+   "link": "https://www.newadvent.org/fathers/0103301.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 20.97-102",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Under the procurator Fadus (c. AD 44-46) 'a certain magician, whose name was Theudas' led a crowd to the Jordan; he was beheaded. Under Tiberius Alexander, 'the sons of Judas of Galilee' were slain, 'that Judas who caused the people to revolt, when Cyrenius came to take an account of the estates of the Jews'.",
+   "direct_or_inference": "Direct",
+   "link": "https://lexundria.com/j_aj/20.97-20.102/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 19.343-351",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Death of Agrippa I at Caesarea after being hailed as a god.",
+   "direct_or_inference": "Direct as to an event parallel to Acts 12:20-23",
+   "link": "https://lexundria.com/j_aj/19.343-19.351/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Antiquities 20.200-203",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "Execution of 'James, the brother of Jesus who was called Christ' by the high priest Ananus, between the death of Festus and the arrival of Albinus. Josephus gives no year; c. AD 62 is a modern reckoning from that succession.",
+   "direct_or_inference": "Direct; Acts does not narrate James' death, which bears on Acts' terminus (inference)",
+   "link": "https://lexundria.com/j_aj/20.200-20.203/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Delphi (Gallio) Inscription",
+   "tier": 2,
+   "date": "letter of Claudius, AD 52",
+   "states": "Names Junius Gallio as proconsul; 'dated to 52 CE'. Used to anchor Acts 18:12-17.",
+   "direct_or_inference": "Direct as to Gallio's office; Gallio's year of office is inference from the letter's date",
+   "link": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tacitus, Annals 15.44",
+   "tier": 3,
+   "date": "c. AD 116",
+   "states": "Neronian punishment of Christians at Rome after the fire of 64; Acts' narrative ends before these events.",
+   "direct_or_inference": "Direct as to events",
+   "link": "https://penelope.uchicago.edu/Thayer/E/roman/Texts/Tacitus/Annals/15B*.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Josephus, Jewish War 6.249-270",
+   "tier": 3,
+   "date": "c. AD 75-79",
+   "states": "Burning of the Temple, AD 70; Acts does not mention it.",
+   "direct_or_inference": "Direct as to the event; its absence in Acts is used in dating arguments (inference)",
+   "link": "https://lexundria.com/j_bj/6.249-6.270/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 7",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Luke, a physician of Antioch and companion of Paul, wrote the Gospel and the Acts of the Apostles; Acts was composed at Rome, and its history reaches to the fourth year of Nero.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.4.7",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "Luke, 'of Antiochian parentage and a physician by profession', left two inspired books, the Gospel and Acts; Acts he composed 'from what he had seen himself', not from report.",
+   "direct_or_inference": "Direct (as Eusebius' report)",
+   "link": "https://www.newadvent.org/fathers/250103.htm",
+   "verified": "fetched",
+   "note": "The auditor cited 3.4.6; the statement stands at 3.4.7 in the New Advent numbering."
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 3.14.1 (and 3.15.1)",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus argues from the 'we' passages (e.g. 'we came to Troas') that Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', and that Luke 'carefully noted' these things 'down in writing'; he cites the Acts narrative as Luke's account, though without using the title 'Acts of the Apostles' in 3.14 (3.15.1 not opened).",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103314.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, citations of Acts (e.g. Against Marcion 5.1-5.2; Prescription 22-23)",
+   "tier": 4,
+   "date": "c. AD 200-210",
+   "states": "Tertullian defends the Acts of the Apostles as a genuine and authoritative document against Marcion (Against Marcion 5.1-2: \"The Acts of the Apostles Shown to Be Genuine\"); these chapters do not name Luke as its author.",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://www.newadvent.org/fathers/03125.htm",
+   "verified": "fetched; ANF translation of Against Marcion Book V (chapters 1-2 read; Prescription 22-23 not opened)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Acts is the second volume of Luke-Acts by the same author.",
+   "holders": "Near consensus since H. J. Cadbury (1927) (analyst's characterisation; the survey linked, opened, states that 'both works derive from the same author' without calling it a consensus or naming Cadbury).",
+   "basis": "Acts 1:1 with Luke 1:1-4; shared style and themes.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+   "verified": "fetched"
+  },
+  {
+   "position": "The author was Luke, Paul's companion; the 'we' passages mark his presence; written c. 62 or in the 60s.",
+   "holders": "A. Harnack (later work); F. F. Bruce; C. J. Hemer, The Book of Acts in the Setting of Hellenistic History (1989); J. A. T. Robinson (as summarized in the sources linked).",
+   "basis": "Ending at 28:30-31; silence on Paul's death, Nero's persecution, James' death (62), and the fall of Jerusalem; the 'we' passages; accurate local detail (Hemer).",
+   "tier": 6,
+   "link": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7",
+   "verified": "fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)"
+  },
+  {
+   "position": "Acts was written c. 80-90 by the author of Luke, possibly a companion of Paul or not.",
+   "holders": "Mainstream, e.g. R. E. Brown; J. A. Fitzmyer; the survey linked (opened): 'Most scholars date the composition of the combined work to around 80-90 AD', some 90-110.",
+   "basis": "Inference: Luke used Mark and reflects 70; Acts follows Luke.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+   "verified": "fetched"
+  },
+  {
+   "position": "Acts was written in the early second century (commonly reported as c. 110-120; the publisher's page, opened, says only that Pervo argues for 'a second-century date' against the usual 80-85).",
+   "holders": "R. I. Pervo, Dating Acts (2006).",
+   "basis": "Inference from alleged use of Josephus' Antiquities (c. 93-94) and of Paul's collected letters, and from affinities with 2nd-century apologists.",
+   "tier": 6,
+   "link": "https://www.westarinstitute.org/store/dating-acts/",
+   "verified": "fetched"
+  },
+  {
+   "position": "Discussion of when and why Acts was written.",
+   "holders": "Joseph B. Tyson, 'When and Why Was the Acts of the Apostles Written?', The Bible and Interpretation (April 2011)",
+   "basis": "Survey of dating arguments.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/opeds/actapo358006",
+   "verified": "fetched; Bible and Interpretation essay"
+  },
+  {
+   "position": "The author was not a companion of Paul; Acts' Paul differs from Paul's letters.",
+   "holders": "B. D. Ehrman (blog post 'So Was Luke Luke?'); Vielhauer and Haenchen are not named on the linked page",
+   "basis": "Comparison of Acts with Galatians and other letters on Jerusalem visits and theology.",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/so-was-luke-luke/",
+   "verified": "fetched; blog post"
+  },
+  {
+   "position": "Luke did not use Paul's letters and was not Paul's constant companion; he drew on eyewitnesses in Paul's circle (chiefly Barnabas and Silas, perhaps Timothy) and was himself an eyewitness only in Paul's later years. Holder: Nathan Nadeau, 'Luke Used Sources for His Story of Paul, but Not the Ones You Think' (The Bible and Interpretation).",
+   "holders": "Bible and Interpretation essay.",
+   "basis": "Inference from comparison with Paul's letters.",
+   "tier": 6,
+   "link": "https://bibleinterp.arizona.edu/comment/3505",
+   "verified": "fetched; Bible and Interpretation essay"
+  },
+  {
+   "position": "Gallio's proconsulship, c. AD 51-52 (as commonly derived from the Delphi letter).",
+   "holders": "Wikipedia article on Gallio (opened: tenure 'between AD 51-52', Delphi Inscription 'around 52') and Delphi Inscription article (fetched; gives 52 for the letter but not Gallio's dates).",
+   "basis": "Inference from the 26th imperial acclamation of Claudius and the term of proconsuls.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus",
+   "verified": "fetched"
+  },
+  {
+   "position": "Claudius' expulsion of Jews from Rome (Acts 18:2): date and extent debated.",
+   "holders": "As surveyed in the article linked.",
+   "basis": "Suetonius, Dio, Orosius compared.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Claudius%27_expulsion_of_Jews_from_Rome",
+   "verified": "fetched"
+  },
+  {
+   "position": "Agrippa I's death, AD 44.",
+   "holders": "As surveyed in the article linked.",
+   "basis": "Josephus, Antiquities 19.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Agrippa_I",
+   "verified": "fetched"
+  },
+  {
+   "position": "Muratorian Fragment's date: late 2nd century, c. 170-200 (consensus; B. M. Metzger, C. E. Hill) versus the 4th century or later (A. C. Sundberg, 1973; C. Rothschild).",
+   "holders": "As surveyed in the article linked.",
+   "basis": "Inference.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Muratorian_Canon",
+   "verified": "fetched"
+  },
+  {
+   "position": "Anti-Marcionite prologues' date: originally late 2nd century; now 'considered of uncertain date', no earlier than the 3rd century if dependent on Irenaeus and Hippolytus (E. E. Ellis).",
+   "holders": "As surveyed in the article linked.",
+   "basis": "Inference.",
+   "tier": 6,
+   "link": "https://en.wikipedia.org/wiki/Anti-Marcionite_prologues",
+   "verified": "fetched"
+  },
+  {
+   "position": "Contemporary reception of Robinson's redating.",
+   "holders": "Ministry (1978).",
+   "basis": "Review.",
+   "tier": 6,
+   "link": "https://www.ministrymagazine.org/archive/1978/06/redating-the-new-testament",
+   "verified": "fetched; magazine review"
+  }
+ ],
+ "conflicts": [
+  "Theudas: Acts 5:36-37 has Gamaliel (speaking c. AD 30s by the narrative) cite Theudas, and 'after this man' Judas of Galilee 'in the days of the census' (AD 6). Josephus (Antiquities 20.97-102) places Theudas under Fadus, c. AD 44-46, after the speech's setting and some four decades after Judas. Proposed explanations (a different Theudas; error in Acts; error or compression in Josephus; Acts' dependence on a misreading of Josephus, Pervo) are recorded, not adopted.",
+  "Acts and Paul's letters: number and purpose of Paul's Jerusalem visits (Acts 9, 11, 15 vs Gal 1-2) and the Damascus escape (Acts 9:23-25 vs 2 Cor 11:32-33) differ in details; scholarship divides on whether this tells against a companion-author.",
+  "Ending: the Muratorian Fragment explains the omission of Peter's death and Paul's journey to Spain by Luke's including only what he witnessed; early-date scholars explain it by date of composition; others by literary design.",
+  "Date: c. 62 (Acts-ending inference), c. 80-90 (mainstream), c. 110-120 (Pervo).",
+  "Herod's death: Acts 12:20-23 (struck by an angel, eaten by worms) and Josephus (Antiquities 19.343-351; an owl as omen, five days of pain) agree on place and acclamation and differ in detail.",
+  "Chronology of Acts 28:30: Jerome (De vir. ill. 5 and 7) places Paul's arrival at Rome in Nero's second year and the end of Acts' history in Nero's fourth year (AD 57/58); modern scholarship, reckoning from Festus' accession (Acts 24:27), places the two years c. 60-62. Not harmonized."
+ ],
+ "author": {
+  "summary": "Unnamed; writer of a 'first account' to Theophilus (Acts 1:1), with 'we' passages; Muratorian Fragment and anti-Marcionite prologue: Luke",
+  "detail": "The writer speaks in the first person in 1:1 and uses 'we' in 16:10-17, 20:5-21:18 and 27:1-28:16, but never names himself. The Muratorian Fragment and the anti-Marcionite prologue name Luke; Clement presupposes Luke's authorship. Common authorship with the Gospel of Luke is near-consensus; whether the writer was Paul's companion is contested, depending on the interpretation of the 'we' passages and on the comparison of Acts with Paul's letters."
+ },
+ "composition_date": {
+  "summary": "Not stated; c. 62 (inference from the ending; Robinson, Hemer) to c. 80-90 (mainstream) to c. 110-120 (Pervo)",
+  "detail": "The narrative ends c. AD 60-62 with Paul under house arrest for two years at Rome (28:30-31; date by scholarship from the Festus/Felix transition). The book is silent on the Neronian persecution (64; Tacitus), the deaths of James (62; Josephus) and of Peter and Paul, and the fall of Jerusalem (70; Josephus). Those silences ground the early date; mainstream scholarship explains them as literary choices and dates Acts after Luke. Pervo's late date rests on alleged literary dependence on Josephus."
+ },
+ "original_audience": {
+  "summary": "Direct: Theophilus (Acts 1:1); identity not established",
+  "detail": "As with Luke, the book names Theophilus and no one else. Wider intended readership is inference.",
+  "basis": "Direct (Acts 1:1; Luke 1:3); inference otherwise."
+ },
+ "purpose_then": {
+  "summary": "No separate purpose clause; Acts 1:1 presents it as continuing the account of what Jesus 'began to do and teach', under the purpose stated in Luke 1:4",
+  "detail": "Acts states its relation to the first volume (1:1-2) and its programme (1:8), not a separate purpose. If Luke 1:1-4 serves as preface to both volumes (inference), the stated purpose is Theophilus' certainty concerning what he had been taught. The Muratorian Fragment says Luke compiled what took place in his presence. Further purposes (apologetic toward Rome, defence of Paul, legitimation of the Gentile mission) are scholarly inference."
+ },
+ "function_in_corpus": {
+  "summary": "Positioned by its own opening as the sequel to the 'first account' (Acts 1:1); no other canonical book cites it",
+  "detail": "Acts links itself to a prior volume (1:1). It supplies the only canonical narrative setting for Paul's letters and for figures named in them (Mark, Luke, Silas, Timothy, Priscilla and Aquila), but the letters do not cite Acts. The canon gives no further explicit indication of its function; its position in collections is attested by witnesses, not by the canon."
+ },
+ "certainty": [
+  {
+   "claim": "Same writer as the 'first account' to Theophilus",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "That first account is the Gospel of Luke (basis: the shared address to Theophilus, Luke 1:3 and Acts 1:1, and the reference to a 'first account', Acts 1:1)",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "High"
+  },
+  {
+   "claim": "Attributed to Luke (Muratorian; prologue)",
+   "tiers": "early Christian writers to c. AD 300",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Writer was a companion of Paul ('we')",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date",
+   "tiers": "scripture; first-century writers; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Gallio's proconsulship c. 51-52 anchors Acts 18",
+   "tiers": "material evidence; modern critical scholarship",
+   "direct_or_inference": "Inference from inscription",
+   "confidence": "High"
+  }
+ ],
+ "unresolved": [
+  "The 'Western' text of Acts (Codex Bezae, considerably longer) and the early papyri of Acts (e.g. P45) were not examined; carry to the text-critical pass.",
+  "Irenaeus, Against Heresies 3.14.1 and 3.15.1 (Luke's presence in the 'we' passages), entered as a witness on the auditor's report, to be opened and confirmed.",
+  "Open Suetonius, Claudius 25.4, for Acts 18:2.",
+  "Robbins' sea-voyage convention and replies (e.g. Hemer, S. Porter) to be documented with links.",
+  "Pervo's argument for dependence on Josephus to be documented directly (book or essay).",
+  "Date of Festus' accession (Acts 24:27), which fixes the end of the narrative, to be sourced.",
+  "Verify the auditor's report of Irenaeus, Against Heresies 3.14.1 (and 3.15.1): Irenaeus argues from the 'we' passages that Luke was inseparable from Paul and cites Acts as Luke's",
+  "Verify the auditor's report of Tertullian, citations of Acts (e.g. Against Marcion 5.1-5.2; Prescription 22-23): Tertullian cites Acts as a work of scripture and as Luke's"
+ ],
+ "timeline": {
+  "then": {
+   "from": 30,
+   "to": 62,
+   "basis": "From the ascension (Acts 1) to the end of Paul's two years in Rome (Acts 28:30). Years by scholarship: crucifixion/ascension AD 30 or 33; Agrippa I's death AD 44 (Josephus); Gallio c. 51-52 (Delphi inscription); end of the narrative c. 60-62.",
+   "positions": [
+    {
+     "label": "ascension and Pentecost (Acts 1-2), AD 30 or 33; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 30,
+     "to": 33,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "death of Agrippa I (Acts 12:20-23; Josephus, Antiquities 19)",
+     "from": 44,
+     "to": 44,
+     "tiers": "scripture; first-century writers"
+    },
+    {
+     "label": "Paul before Gallio (Acts 18:12; Delphi inscription)",
+     "from": 51,
+     "to": 52,
+     "tiers": "scripture; material evidence"
+    },
+    {
+     "label": "Paul's two years in Rome (Acts 28:30), as dated in scholarship; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 60,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 57,
+   "to": 200,
+   "basis": "Not stated. Envelope of recorded positions; no position privileged. The upper end (200) is the earliest verified attestation naming Acts (Clement of Alexandria), used only to close Jerome's position, which gives no year of writing. The Muratorian Fragment (c. 170 if early; date contested) and Irenaeus (AH 3.14, c. 180, on the auditor's report) also attest the book. Jerome's reckoning places the end of the history (Paul's two years at Rome) in Nero's fourth year (AD 57/58), earlier than the c. 60-62 of modern scholarship; the lower figure 57 is Jerome's, not harmonized with the 'then' lane.",
+   "positions": [
+    {
+     "label": "Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson)",
+     "from": 62,
+     "to": 64,
+     "tiers": "scripture; first-century writers; modern critical scholarship"
+    },
+    {
+     "label": "Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90",
+     "from": 80,
+     "to": 90,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Pervo c. 110-120",
+     "from": 110,
+     "to": 120,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200",
+     "from": 57,
+     "to": 200,
+     "tiers": "early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "read": {
+   "from": 57,
+   "to": 200,
+   "basis": "Not stated. Addressed to Theophilus (Acts 1:1); his receipt is taken to follow composition (analyst's reckoning). The read lane follows the composition positions; attestation is recorded in timeline.attested.",
+   "positions": [
+    {
+     "label": "first audience on receipt, following the composition position: Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson); addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 62,
+     "to": 64,
+     "tiers": "scripture; first-century writers; modern critical scholarship"
+    },
+    {
+     "label": "first audience on receipt, following the composition position: Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 80,
+     "to": 90,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "first audience on receipt, following the composition position: Pervo c. 110-120; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 110,
+     "to": 120,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "first audience on receipt, following the composition position: Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 57,
+     "to": 200,
+     "tiers": "early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound)"
+    }
+   ]
+  },
+  "attested": {
+   "year": 200,
+   "witness": "Clement of Alexandria (EH 6.14), c. 190-200, names Acts; the Muratorian Fragment names it (c. 170 if early; contested); Irenaeus' use (AH 3.14, c. 180) is reported and to be verified"
+  }
+ },
+ "books_json": {
+  "author": "Unnamed writer of the 'first account' to Theophilus (Acts 1:1), with 'we' passages; Muratorian, Jerome: Luke",
+  "certainty": "Same author as Luke: high; companion of Paul: contested",
+  "basis": "Acts 1:1 links to a prior volume to Theophilus (Luke 1:1-4). 'We' passages: 16:10-17; 20:5-21:18; 27:1-28:16. Muratorian Fragment: Luke compiled for Theophilus; Eusebius, Jerome: Luke. Ends c. 62 with Paul alive. Date: c. 62 (Robinson, Hemer), 80-90 (mainstream), 110-120 (Pervo); Jerome: at Rome, no year. Theudas (5:36) conflicts with Josephus.",
+  "audience": "Direct: 'Theophilus' (Acts 1:1), identity not established",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Muratorian Fragment (c. AD 170 or 4th century (contested)). Source type: early Christian writers to c. AD 300. 'The acts of all the apostles were written in one book. For most excellent Theophilus Luke compiled' what took place in his presence, 'as he plainly shows by omitting the martyrdom of Peter as well as the departure of Paul from the city [of Rome]' (to Spain). Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Anti-Marcionite Prologue to Luke (Date contested). Source type: early Christian writers to c. AD 300. 'Afterwards the same Luke wrote the Acts of the Apostles.' Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/anti_marcionite_prologues.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Clement of Alexandria, Hypotyposes, in Eusebius, Ecclesiastical History 6.14 (c. AD 190-200). Source type: early Christian writers to c. AD 300. Clement says Luke translated Hebrews, which accounts for its style matching Acts (presupposing Luke as the author of Acts). Evidence: Direct as to the presupposition.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/159/",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.1.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Luke, companion of Paul, recorded the Gospel Paul preached. (Irenaeus' use of the 'we' passages, Against Heresies 3.14.1, was not opened in this pass.) Evidence: Direct as to Luke; Acts not named in the passage opened.",
+    "link": "https://www.newadvent.org/fathers/0103301.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 20.97-102 (c. AD 93-94). Source type: first-century writers. Under the procurator Fadus (c. AD 44-46) 'a certain magician, whose name was Theudas' led a crowd to the Jordan; he was beheaded. Under Tiberius Alexander, 'the sons of Judas of Galilee' were slain, 'that Judas who caused the people to revolt, when Cyrenius … Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/20.97-20.102/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Josephus, Antiquities 19.343-351 (c. AD 93-94). Source type: first-century writers. Death of Agrippa I at Caesarea after being hailed as a god. Evidence: Direct as to an event parallel to Acts 12:20-23.",
+    "link": "https://lexundria.com/j_aj/19.343-19.351/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 20.200-203 (c. AD 93-94). Source type: first-century writers. Execution of 'James, the brother of Jesus who was called Christ' by the high priest Ananus, between the death of Festus and the arrival of Albinus. Josephus gives no year; c. AD 62 is a modern reckoning from that succession. Evidence: Direct; Acts does not narrate James' death, which bears on Acts' terminus (inference).",
+    "link": "https://lexundria.com/j_aj/20.200-20.203/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Delphi (Gallio) Inscription (letter of Claudius, AD 52). Source type: material evidence. Names Junius Gallio as proconsul; 'dated to 52 CE'. Used to anchor Acts 18:12-17. Evidence: Direct as to Gallio's office; Gallio's year of office is inference from the letter's date.",
+    "link": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Tacitus, Annals 15.44 (c. AD 116). Source type: first-century writers. Neronian punishment of Christians at Rome after the fire of 64; Acts' narrative ends before these events. Evidence: Direct as to events.",
+    "link": "https://penelope.uchicago.edu/Thayer/E/roman/Texts/Tacitus/Annals/15B*.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Josephus, Jewish War 6.249-270 (c. AD 75-79). Source type: first-century writers. Burning of the Temple, AD 70; Acts does not mention it. Evidence: Direct as to the event; its absence in Acts is used in dating arguments (inference).",
+    "link": "https://lexundria.com/j_bj/6.249-6.270/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 7 (AD 392-393). Source type: early versions and Jewish tradition. Luke, a physician of Antioch and companion of Paul, wrote the Gospel and the Acts of the Apostles; Acts was composed at Rome, and its history reaches to the fourth year of Nero. Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.4.7 (c. AD 311-325). Source type: early Christian writers to c. AD 300. Luke, 'of Antiochian parentage and a physician by profession', left two inspired books, the Gospel and Acts; Acts he composed 'from what he had seen himself', not from report. Evidence: Direct (as Eusebius' report).",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.14.1 (and 3.15.1) (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus argues from the 'we' passages (e.g. 'we came to Troas') that Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', and that Luke 'carefully noted' these things 'down in writing'; he cites the Acts narrative as Luke's account, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103314.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Tertullian, citations of Acts (e.g. Against Marcion 5.1-5.2; Prescription 22-23) (c. AD 200-210). Source type: early Christian writers to c. AD 300. Tertullian defends the Acts of the Apostles as a genuine and authoritative document against Marcion (Against Marcion 5.1-2: \"The Acts of the Apostles Shown to Be Genuine\"); these chapters do not name Luke as its author. Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/03125.htm",
+    "verified": "fetched; ANF translation of Against Marcion Book V (chapters 1-2 read; Prescription 22-23 not opened)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Acts is the second volume of Luke-Acts by the same author. Held by: Near consensus since H. J. Cadbury (1927) (analyst's characterisation; the survey linked, opened, states that 'both works derive from the same …. Basis: Acts 1:1 with Luke 1:1-4; shared style and themes.",
+    "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+    "verified": "fetched"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The author was Luke, Paul's companion; the 'we' passages mark his presence; written c. 62 or in the 60s. Held by: A. Harnack (later work); F. F. Bruce; C. J. Hemer, The Book of Acts in the Setting of Hellenistic History (1989); J. A. T. Robinson (as summarized in …. Basis: Ending at 28:30-31; silence on Paul's death, Nero's persecution, James' death (62), and the fall of Jerusalem; the 'we' passages; accurate local detail (Hemer).",
+    "link": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7",
+    "verified": "fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Acts was written c. 80-90 by the author of Luke, possibly a companion of Paul or not. Held by: Mainstream, e.g. R. E. Brown; J. A. Fitzmyer; the survey linked (opened): 'Most scholars date the composition of the combined work to around 80-90 …. Basis: Inference: Luke used Mark and reflects 70; Acts follows Luke.",
+    "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+    "verified": "fetched"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Acts was written in the early second century (commonly reported as c. 110-120; the publisher's page, opened, says only that Pervo argues for 'a second-century date' against the usual 80-85). Held by: R. I. Pervo, Dating Acts (2006).. Basis: Inference from alleged use of Josephus' Antiquities (c. 93-94) and of Paul's collected letters, and from affinities with 2nd-century apologists.",
+    "link": "https://www.westarinstitute.org/store/dating-acts/",
+    "verified": "fetched"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Discussion of when and why Acts was written. Held by: Joseph B. Tyson, 'When and Why Was the Acts of the Apostles Written?', The Bible and Interpretation (April 2011). Basis: Survey of dating arguments.",
+    "link": "https://bibleinterp.arizona.edu/opeds/actapo358006",
+    "verified": "fetched; Bible and Interpretation essay"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: The author was not a companion of Paul; Acts' Paul differs from Paul's letters. Held by: B. D. Ehrman (blog post 'So Was Luke Luke?'); Vielhauer and Haenchen are not named on the linked page. Basis: Comparison of Acts with Galatians and other letters on Jerusalem visits and theology.",
+    "link": "https://ehrmanblog.org/so-was-luke-luke/",
+    "verified": "fetched; blog post"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: Luke did not use Paul's letters and was not Paul's constant companion; he drew on eyewitnesses in Paul's circle (chiefly Barnabas and Silas, perhaps Timothy) and was himself an eyewitness only in … Held by: Bible and Interpretation essay.. Basis: Inference from comparison with Paul's letters.",
+    "link": "https://bibleinterp.arizona.edu/comment/3505",
+    "verified": "fetched; Bible and Interpretation essay"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Gallio's proconsulship, c. AD 51-52 (as commonly derived from the Delphi letter). Held by: Wikipedia article on Gallio (opened: tenure 'between AD 51-52', Delphi Inscription 'around 52') and Delphi Inscription article (fetched; gives 52 for …. Basis: Inference from the 26th imperial acclamation of Claudius and the term of proconsuls.",
+    "link": "https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus",
+    "verified": "fetched"
+   },
+   {
+    "n": 23,
+    "attach": "author",
+    "text": "Scholarly position: Claudius' expulsion of Jews from Rome (Acts 18:2): date and extent debated. Held by: As surveyed in the article linked.. Basis: Suetonius, Dio, Orosius compared.",
+    "link": "https://en.wikipedia.org/wiki/Claudius%27_expulsion_of_Jews_from_Rome",
+    "verified": "fetched"
+   },
+   {
+    "n": 24,
+    "attach": "author",
+    "text": "Scholarly position: Agrippa I's death, AD 44. Held by: As surveyed in the article linked.. Basis: Josephus, Antiquities 19.",
+    "link": "https://en.wikipedia.org/wiki/Agrippa_I",
+    "verified": "fetched"
+   },
+   {
+    "n": 25,
+    "attach": "author",
+    "text": "Scholarly position: Muratorian Fragment's date: late 2nd century, c. 170-200 (consensus; B. M. Metzger, C. E. Hill) versus the 4th century or later (A. C. Sundberg, 1973; C. Rothschild). Held by: As surveyed in the article linked.. Basis: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Muratorian_Canon",
+    "verified": "fetched"
+   },
+   {
+    "n": 26,
+    "attach": "author",
+    "text": "Scholarly position: Anti-Marcionite prologues' date: originally late 2nd century; now 'considered of uncertain date', no earlier than the 3rd century if dependent on Irenaeus and Hippolytus (E. E. Ellis). Held by: As surveyed in the article linked.. Basis: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Anti-Marcionite_prologues",
+    "verified": "fetched"
+   },
+   {
+    "n": 27,
+    "attach": "author",
+    "text": "Scholarly position: Contemporary reception of Robinson's redating. Held by: Ministry (1978).. Basis: Review.",
+    "link": "https://www.ministrymagazine.org/archive/1978/06/redating-the-new-testament",
+    "verified": "fetched; magazine review"
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Same writer as the 'first account' to Theophilus: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "certainty",
+    "text": "That first account is the Gospel of Luke (basis: the shared address to Theophilus, Luke 1:3 and Acts 1:1, and the reference to a 'first account', Acts 1:1): confidence High; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "certainty",
+    "text": "Attributed to Luke (Muratorian; prologue): confidence High; Direct; supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "certainty",
+    "text": "Writer was a companion of Paul ('we'): confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by scripture; first-century writers; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 33,
+    "attach": "certainty",
+    "text": "Gallio's proconsulship c. 51-52 anchors Acts 18: confidence High; Inference from inscription; supported by material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 34,
+    "attach": "date",
+    "text": "Dates of events: From the ascension (Acts 1) to the end of Paul's two years in Rome (Acts 28:30). Years by scholarship: crucifixion/ascension AD 30 or 33; Agrippa I's death AD 44 (Josephus); Gallio c. 51-52 (Delphi inscription); end of the narrative c. 60-62. Positions: ascension and Pentecost (Acts 1-2), AD 30 or 33; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 30–33; scripture; modern critical scholarship); death of Agrippa I (Acts 12:20-23; Josephus, Antiquities 19) (c. AD 44; scripture; first-century writers); Paul before Gallio (Acts 18:12; Delphi inscription) (AD 51–52; scripture; material evidence); Paul's two years in Rome (Acts 28:30), as dated in scholarship; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 60–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 35,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of recorded positions; no position privileged. The upper end (200) is the earliest verified attestation naming Acts (Clement of Alexandria), used only to close Jerome's position, which gives no year of writing. The Muratorian Fragment (c. 170 if early; date contested) and Irenaeus (AH 3.14, c. 180, on the auditor's report) also attest the book. Jerome's reckoning places the end of the history (Paul's two years at Rome) in Nero's fourth year (AD 57/58), earlier than the c. 60-62 of modern scholarship; the lower figure 57 is Jerome's, not harmonized with the 'then' lane. Positions: Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson) (AD 62–64; scripture; first-century writers; modern critical scholarship); Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90 (AD 80–90; modern critical scholarship); Pervo c. 110-120 (AD 110–120; modern critical scholarship); Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200 (AD 57–200; early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 36,
+    "attach": "date",
+    "text": "Dates of first reception: Not stated. Addressed to Theophilus (Acts 1:1); his receipt is taken to follow composition (analyst's reckoning). The read lane follows the composition positions; attestation is recorded in timeline.attested. Positions: first audience on receipt, following the composition position: Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson); addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 62–64; scripture; first-century writers; modern critical scholarship); first audience on receipt, following the composition position: Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 80–90; modern critical scholarship); first audience on receipt, following the composition position: Pervo c. 110-120; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 110–120; modern critical scholarship); first audience on receipt, following the composition position: Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 57–200; early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 37,
+    "attach": "audience",
+    "text": "Basis for the first audience: Direct (Acts 1:1; Luke 1:3); inference otherwise.",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 30–62. Written: AD 57–200. First received: AD 57–200."
+ },
+ "sources": [
+  {
+   "title": "Muratorian Fragment, tr. B. M. Metzger, Early Christian Writings",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian fragment (dating debate), Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Muratorian_Canon",
+   "verified": "fetched"
+  },
+  {
+   "title": "Anti-Marcionite Prologues, tr. after De Bruyne, tertullian.org",
+   "link": "https://tertullian.org/fathers/anti_marcionite_prologues.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Anti-Marcionite prologues (dating debate), Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Anti-Marcionite_prologues",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 6.14 (Clement of Alexandria, Hypotyposes), BKV",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/159/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Irenaeus, Against Heresies 3.1, New Advent",
+   "link": "https://www.newadvent.org/fathers/0103301.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 20.97-102 (Theudas; sons of Judas), Lexundria",
+   "link": "https://lexundria.com/j_aj/20.97-20.102/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 19.343-351 (death of Agrippa I), Lexundria",
+   "link": "https://lexundria.com/j_aj/19.343-19.351/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Herod Agrippa I, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Agrippa_I",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Antiquities 20.200-203 (death of James), Lexundria",
+   "link": "https://lexundria.com/j_aj/20.200-20.203/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Delphi (Gallio) Inscription, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+   "verified": "fetched"
+  },
+  {
+   "title": "Lucius Junius Gallio Annaeanus, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus",
+   "verified": "fetched"
+  },
+  {
+   "title": "Claudius' expulsion of Jews from Rome, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Claudius%27_expulsion_of_Jews_from_Rome",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tacitus, Annals 15.44, LacusCurtius",
+   "link": "https://penelope.uchicago.edu/Thayer/E/roman/Texts/Tacitus/Annals/15B*.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Josephus, Jewish War 6.249-270 (burning of the Temple), Lexundria",
+   "link": "https://lexundria.com/j_bj/6.249-6.270/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Authorship of Luke-Acts, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+   "verified": "fetched"
+  },
+  {
+   "title": "Review of J. A. T. Robinson, Redating the New Testament (1976), Church History",
+   "link": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7",
+   "verified": "fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)"
+  },
+  {
+   "title": "'Redating the New Testament', Ministry (1978)",
+   "link": "https://www.ministrymagazine.org/archive/1978/06/redating-the-new-testament",
+   "verified": "search"
+  },
+  {
+   "title": "R. I. Pervo, Dating Acts: Between the Evangelists and the Apologists (2006), Westar",
+   "link": "https://www.westarinstitute.org/store/dating-acts/",
+   "verified": "fetched"
+  },
+  {
+   "title": "'When and Why Was the Acts of the Apostles Written?', Bible and Interpretation",
+   "link": "https://bibleinterp.arizona.edu/opeds/actapo358006",
+   "verified": "search"
+  },
+  {
+   "title": "B. D. Ehrman, 'So Was Luke Luke?', Ehrman Blog",
+   "link": "https://ehrmanblog.org/so-was-luke-luke/",
+   "verified": "search"
+  },
+  {
+   "title": "'Luke Used Sources for His Story of Paul, but Not the Ones You Think', Bible and Interpretation",
+   "link": "https://bibleinterp.arizona.edu/comment/3505",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[10]",
+   "change": "added witness: Jerome, De viris illustribus 7",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[11]",
+   "change": "added witness: Eusebius, Ecclesiastical History 3.4.7",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[12]",
+   "change": "added witness: Irenaeus, Against Heresies 3.14.1 (and 3.15.1)",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[13]",
+   "change": "added witness: Tertullian, citations of Acts (e.g. Against Marcion 5.1-5.2; Prescription 22-23)",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major); brief rule 3b",
+   "field": "timeline.written.positions[3]",
+   "change": "Jerome's position added: 57..200",
+   "reason": "The auditor asked for Jerome's date to be recorded as a position; its open upper side is closed by the earliest verified attestation, labelled as such."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major); brief rule 3c",
+   "field": "timeline.read.positions",
+   "change": "read lane rebuilt from the composition positions (was: [('Theophilus on composition (inference), across the compositio', 62, 120), ('Muratorian Fragment names Acts (if c. 170)', None, 170), ('Irenaeus (Against Heresies 3.14, not opened in this pass) us', None, 180)])",
+   "reason": "\"read\" is when the first audience received the book; attestation dates are not reception dates and are removed from the read lane (rule 3c); read cannot begin before written (rule 3d)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "62..120 -> 57..200",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "62..180 -> 57..200",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "certainty[1].claim",
+   "change": "basis of the identification added",
+   "reason": "The inference should state its basis."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "links",
+   "change": "scholarship[0]: https://wikipedia.com/wiki/Lukan_authorship -> https://en.wikipedia.org/wiki/Lukan_authorship; scholarship[2]: https://wikipedia.com/wiki/Lukan_authorship -> https://en.wikipedia.org/wiki/Lukan_authorship; scholarship[9]: https://www.Wikipedia.com/wiki/Agrippa_I -> https://en.wikipedia.org/wiki/Agrippa_I; scholarship[10]: https://www.wikipedia.org/wiki/Muratorian_Canon -> https://en.wikipedia.org/wiki/Muratorian_Canon; sources[1]: https://www.wikipedia.org/wiki/Muratorian_Canon -> https://en.wikipedia.org/wiki/Muratorian_Canon; sources[8]: https://www.Wikipedia.com/wiki/Agrippa_I -> https://en.wikipedia.org/wiki/Agrippa_I; sources[15]: https://wikipedia.com/wiki/Lukan_authorship -> https://en.wikipedia.org/wiki/Lukan_authorship",
+   "reason": "Non-canonical host or unencoded space; host normalised to en.wikipedia.org (same article path as returned by search) or space encoded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "16 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "books_json.author; books_json.basis",
+   "change": "Jerome and Eusebius added",
+   "reason": "Kept consistent with the added witnesses."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[5]; timeline.written.basis",
+   "change": "conflict on the chronology of Acts 28:30 (Jerome vs modern reckoning) recorded",
+   "reason": "Jerome's position introduces a lower figure earlier than the then lane's end; the conflict is stated, not harmonized."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "4 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[9]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Josephus, Jewish War 6.249-270, Whiston, Lexundria). 6.266: 'And thus was the holy house burnt down, without Caesar's approbation'; 6.250 dates it to 'the tenth day of the month Lous, [Ab,]'. The year AD 70 is the standard reckoning of the siege, not a figure printed in the passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[14]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Josephus, Jewish War 6.249-270, Whiston, Lexundria). 6.266: 'And thus was the holy house burnt down, without Caesar's approbation'; 6.250 dates it to 'the tenth day of the month Lous, [Ab,]'. The year AD 70 is the standard reckoning of the siege, not a figure printed in the passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Josephus, Antiquities 19.343-351, Whiston). At shows held at Caesarea flatterers cried that 'he was a god'; struck with pain, he was carried into the palace and 'departed this life, being in the fifty-fourth year of his age, and in the seventh year of his reign' (four under Gaius, three under Claudius)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[7]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Josephus, Antiquities 19.343-351, Whiston). At shows held at Caesarea flatterers cried that 'he was a god'; struck with pain, he was carried into the palace and 'departed this life, being in the fifty-fourth year of his age, and in the seventh year of his reign' (four under Gaius, three under Claudius)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6]",
+   "change": "verified 'search' -> 'fetched'; states corrected from the opened page",
+   "reason": "Opened (Josephus, Antiquities 20.200-203, Whiston). Ananus 'assembled the sanhedrim of judges' and brought 'the brother of Jesus, who was called Christ, whose name was James' and others and 'delivered them to be stoned'. No year is given in the passage; 'c. AD 62' is a modern reckoning from the Festus-Albinus succession, now so labelled."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[9]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Josephus, Antiquities 20.200-203, Whiston). Ananus 'assembled the sanhedrim of judges' and brought 'the brother of Jesus, who was called Christ, whose name was James' and others and 'delivered them to be stoned'. No year is given in the passage; 'c. AD 62' is a modern reckoning from the Festus-Albinus succession, now so labelled."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[12].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103314.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 3.14, ANF 1, New Advent; URL taken from the New Advent index of the work, also opened). Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', argued from the 'we' narratives (e.g. 'we came to Troas'), which Luke 'carefully noted ... down in writing'; 'in the Epistle to the Colossians: \"Luke, the beloved physician, greets you\"'. The chapter does not use the title 'Acts of the Apostles'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[1].verified",
+   "change": "'search' -> 'fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)'",
+   "reason": "Opened (Cambridge Core listing of E. R. Hardy's review of J. A. T. Robinson, Redating the New Testament, Westminster 1976, in Church History 47.2, June 1978, p. 215). No abstract; the review text is paywalled. The page confirms the book but states none of the dating positions attributed to Robinson."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[16].verified",
+   "change": "'search' -> 'fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)'",
+   "reason": "Opened (Cambridge Core listing of E. R. Hardy's review of J. A. T. Robinson, Redating the New Testament, Westminster 1976, in Church History 47.2, June 1978, p. 215). No abstract; the review text is paywalled. The page confirms the book but states none of the dating positions attributed to Robinson."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[10]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Muratorian fragment'). Consensus: late 2nd century (c. 170-200), held by B. M. Metzger and C. E. Hill, from the remark that Hermas wrote 'most recently in our time' while Pius (bishop c. 140-155) was bishop; later dating 'as late as the 4th century' by A. C. Sundberg (1973) and C. Rothschild (4th century or later, as a backdated work), 'not the consensus opinion'. Hahneman appears only in a footnote. Positions refined to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Muratorian fragment'). Consensus: late 2nd century (c. 170-200), held by B. M. Metzger and C. E. Hill, from the remark that Hermas wrote 'most recently in our time' while Pius (bishop c. 140-155) was bishop; later dating 'as late as the 4th century' by A. C. Sundberg (1973) and C. Rothschild (4th century or later, as a backdated work), 'not the consensus opinion'. Hahneman appears only in a footnote. Positions refined to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[11]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Anti-Marcionite prologues'). 'All three were originally dated to the late 2nd century AD, but are now considered of uncertain date'; if dependent on Irenaeus and Hippolytus 'they must be no earlier than the 3rd century' (E. E. Ellis); F. F. Bruce held the Luke prologue to be 2nd-century; De Bruyne and Harnack argued they were the earliest surviving gospel prologues, a view 'no longer widely held'. The page does not mention a 4th-century date; positions corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[3]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Anti-Marcionite prologues'). 'All three were originally dated to the late 2nd century AD, but are now considered of uncertain date'; if dependent on Irenaeus and Hippolytus 'they must be no earlier than the 3rd century' (E. E. Ellis); F. F. Bruce held the Luke prologue to be 2nd-century; De Bruyne and Harnack argued they were the earliest surviving gospel prologues, a view 'no longer widely held'. The page does not mention a 4th-century date; positions corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[7]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Lucius Junius Gallio Annaeanus'). Gallio's tenure 'can be fairly accurately dated to between AD 51-52', 'towards the close of the reign of Claudius'; Claudius calls him 'my friend and proconsul' in the Delphi Inscription, 'around 52'. Supports the position; holders note updated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[11]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Lucius Junius Gallio Annaeanus'). Gallio's tenure 'can be fairly accurately dated to between AD 51-52', 'towards the close of the reign of Claudius'; Claudius calls him 'my friend and proconsul' in the Delphi Inscription, 'around 52'. Supports the position; holders note updated."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[9]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Agrippa I'). 'Agrippa I died suddenly ... in 44'; he is 'traditionally identified as the king simply named Herod whose death is recounted in Acts 12'; Josephus' account of his death at the games in Caesarea is summarised."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[8]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Agrippa I'). 'Agrippa I died suddenly ... in 44'; he is 'traditionally identified as the king simply named Herod whose death is recounted in Acts 12'; Josephus' account of his death at the games in Caesarea is summarised."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[3]",
+   "change": "verified 'search' -> 'fetched'; position corrected from the opened page",
+   "reason": "Opened (Westar Institute store page for R. I. Pervo, Dating Acts: Between the Evangelists and the Apologists). Pervo 'challenges the usual 80-85 C.E. date' and argues for a second-century date, citing familiarity with Josephus (c. 100) and parallels with the Pastoral Epistles and Polycarp (c. 125-130). The page gives no narrower range and no publication year; 'c. 110-120' is marked as the commonly reported figure, not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[18]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Westar Institute store page for R. I. Pervo, Dating Acts: Between the Evangelists and the Apologists). Pervo 'challenges the usual 80-85 C.E. date' and argues for a second-century date, citing familiarity with Josephus (c. 100) and parallels with the Pastoral Epistles and Polycarp (c. 125-130). The page gives no narrower range and no publication year; 'c. 110-120' is marked as the commonly reported figure, not stated on the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[8]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Claudius' expulsion of Jews from Rome'). Window AD 41-53; Suetonius (Claudius 25.4) undated within the reign; Cassius Dio 60.6.6-7, c. AD 41, says 'he did not drive them out' (meetings banned), Slingerland treating it as a different event; Orosius gives AD 49 from a Josephus quotation not in extant manuscripts (doubted by Slingerland and Feldman); most scholars equate Acts 18:2 with Suetonius' expulsion; dating via Gallio (c. 51-52). Supports 'date and extent debated'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[12]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Claudius' expulsion of Jews from Rome'). Window AD 41-53; Suetonius (Claudius 25.4) undated within the reign; Cassius Dio 60.6.6-7, c. AD 41, says 'he did not drive them out' (meetings banned), Slingerland treating it as a different event; Orosius gives AD 49 from a Josephus quotation not in extant manuscripts (doubted by Slingerland and Feldman); most scholars equate Acts 18:2 with Suetonius' expulsion; dating via Gallio (c. 51-52). Supports 'date and extent debated'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Lukan authorship'). Luke and Acts are 'by the same author' ('both works derive from the same author'), though the page does not itself call this a consensus or name Cadbury; 'Most scholars date the composition of the combined work to around 80-90 AD', some 90-110; 'The traditional view is that the Gospel of Luke and Acts were written by the physician Luke', from Col 4:14; critical opinion 'roughly evenly divided' near the end of the 20th century. Holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[2]",
+   "change": "verified 'search' -> 'fetched'; holders corrected from the opened page",
+   "reason": "Opened (Wikipedia, 'Lukan authorship'). Luke and Acts are 'by the same author' ('both works derive from the same author'), though the page does not itself call this a consensus or name Cadbury; 'Most scholars date the composition of the combined work to around 80-90 AD', some 90-110; 'The traditional view is that the Gospel of Luke and Acts were written by the physician Luke', from Col 4:14; critical opinion 'roughly evenly divided' near the end of the 20th century. Holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[15]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Wikipedia, 'Lukan authorship'). Luke and Acts are 'by the same author' ('both works derive from the same author'), though the page does not itself call this a consensus or name Cadbury; 'Most scholars date the composition of the combined work to around 80-90 AD', some 90-110; 'The traditional view is that the Gospel of Luke and Acts were written by the physician Luke', from Col 4:14; critical opinion 'roughly evenly divided' near the end of the 20th century. Holders amended."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].verified",
+   "change": "\"search\" -> \"fetched; Bible and Interpretation essay\"",
+   "reason": "The author is identified; the essay argues for a later date and an anti-Marcionite purpose."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[4].holders",
+   "change": "\"Bible and Interpretation essay (author not confirmed in this pass).\" -> \"Joseph B. Tyson, 'When and Why Was the Acts of the Apostles Written?', The Bible and Interpretation (April 2011)\"",
+   "reason": "The page names Tyson (professor emeritus, SMU) as author; he surveys dates from c. 60 to 150, favours the intermediate or late dates, and reads Acts as a response to Marcion."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].verified",
+   "change": "\"search\" -> \"fetched; blog post\"",
+   "reason": "The page supports the position for Ehrman only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[5].holders",
+   "change": "\"P. Vielhauer; E. Haenchen; B. D. Ehrman (as summarized in the sources linked).\" -> \"B. D. Ehrman (blog post 'So Was Luke Luke?'); Vielhauer and Haenchen are not named on the linked page\"",
+   "reason": "Ehrman argues the author was probably not Paul's companion, citing differences from Paul's letters on atonement, the Law and pagans; the page does not mention Vielhauer, Haenchen or Galatians."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].verified",
+   "change": "\"search\" -> \"fetched; Bible and Interpretation essay\"",
+   "reason": "The author and specific position are now identified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[6].position",
+   "change": "\"Luke's sources for Paul.\" -> \"Luke did not use Paul's letters and was not Paul's constant companion; he drew on eyewitnesses in Paul's circle (chiefly Barnabas and Silas, perhaps Timothy) and was himself an eyewitness only in Paul's later years. Holder: Nathan Nadeau, 'Luke Used Sources for His Story of Paul, but Not the Ones You Think' (The Bible and Interpretation).\"",
+   "reason": "The page is Nadeau's essay and states these conclusions."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[12].verified",
+   "change": "\"search\" -> \"fetched; magazine review\"",
+   "reason": "Review by Walter R. L. Scragg, Ministry, June 1978, of J. A. T. Robinson, Redating the New Testament: it welcomes the early dates but says the book 'falls far short of what conservatives would wish'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/03125.htm\"",
+   "reason": "Against Marcion 5.1-2 treats the Acts of the Apostles as authoritative and genuine against Marcion, but the attribution to Luke reported by the auditor is not in these chapters and remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].verified",
+   "change": "\"none\" -> \"fetched; ANF translation of Against Marcion Book V (chapters 1-2 read; Prescription 22-23 not opened)\"",
+   "reason": "Against Marcion 5.1-2 treats the Acts of the Apostles as authoritative and genuine against Marcion, but the attribution to Luke reported by the auditor is not in these chapters and remains unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].states",
+   "change": "\"Tertullian cites Acts as a work of scripture and as Luke's [reported by auditor, to be verified]\" -> \"Tertullian defends the Acts of the Apostles as a genuine and authoritative document against Marcion (Against Marcion 5.1-2: \\\"The Acts of the Apostles Shown to Be Genuine\\\"); these chapters do not name Luke as its author.\"",
+   "reason": "Chapter 2 is headed \"The Acts of the Apostles Shown to Be Genuine Against Marcion\" and says \"since the Acts of the Apostles thus agree with Paul, it becomes apparent why you reject them\", but chapters 1-2 do not attribute Acts to Luke."
+  }
+ ],
+ "display": {
+  "author": "Unnamed; writer of a 'first account' to Theophilus (Acts 1:1), with 'we' passages; Muratorian Fragment and anti-Marcionite prologue: Luke",
+  "audience": "Direct: Theophilus (Acts 1:1); identity not established",
+  "purpose": "No separate purpose clause; Acts 1:1 presents it as continuing the account of what Jesus 'began to do and teach', under the purpose stated in Luke 1:4",
+  "function": "Positioned by its own opening as the sequel to the 'first account' (Acts 1:1); no other canonical book cites it",
+  "dates": "Events: AD 30–62. Written: AD 57–200. First received: AD 57–200.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Muratorian Fragment (c. AD 170 or 4th century (contested)). Source type: early Christian writers to c. AD 300. 'The acts of all the apostles were written in one book. For most excellent Theophilus Luke compiled' what took place in his presence, 'as he plainly shows by omitting the martyrdom of Peter as well as the departure of Paul from the city [of Rome]' (to Spain). Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Anti-Marcionite Prologue to Luke (Date contested). Source type: early Christian writers to c. AD 300. 'Afterwards the same Luke wrote the Acts of the Apostles.' Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/anti_marcionite_prologues.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Clement of Alexandria, Hypotyposes, in Eusebius, Ecclesiastical History 6.14 (c. AD 190-200). Source type: early Christian writers to c. AD 300. Clement says Luke translated Hebrews, which accounts for its style matching Acts (presupposing Luke as the author of Acts). Evidence: Direct as to the presupposition.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/159/",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.1.1 (c. AD 180). Source type: early Christian writers to c. AD 300. Luke, companion of Paul, recorded the Gospel Paul preached. (Irenaeus' use of the 'we' passages, Against Heresies 3.14.1, was not opened in this pass.) Evidence: Direct as to Luke; Acts not named in the passage opened.",
+    "link": "https://www.newadvent.org/fathers/0103301.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Josephus, Antiquities 20.97-102 (c. AD 93-94). Source type: first-century writers. Under the procurator Fadus (c. AD 44-46) 'a certain magician, whose name was Theudas' led a crowd to the Jordan; he was beheaded. Under Tiberius Alexander, 'the sons of Judas of Galilee' were slain, 'that Judas who caused the people to revolt, when Cyrenius … Evidence: Direct.",
+    "link": "https://lexundria.com/j_aj/20.97-20.102/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Josephus, Antiquities 19.343-351 (c. AD 93-94). Source type: first-century writers. Death of Agrippa I at Caesarea after being hailed as a god. Evidence: Direct as to an event parallel to Acts 12:20-23.",
+    "link": "https://lexundria.com/j_aj/19.343-19.351/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Josephus, Antiquities 20.200-203 (c. AD 93-94). Source type: first-century writers. Execution of 'James, the brother of Jesus who was called Christ' by the high priest Ananus, between the death of Festus and the arrival of Albinus. Josephus gives no year; c. AD 62 is a modern reckoning from that succession. Evidence: Direct; Acts does not narrate James' death, which bears on Acts' terminus (inference).",
+    "link": "https://lexundria.com/j_aj/20.200-20.203/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Delphi (Gallio) Inscription (letter of Claudius, AD 52). Source type: material evidence. Names Junius Gallio as proconsul; 'dated to 52 CE'. Used to anchor Acts 18:12-17. Evidence: Direct as to Gallio's office; Gallio's year of office is inference from the letter's date.",
+    "link": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Tacitus, Annals 15.44 (c. AD 116). Source type: first-century writers. Neronian punishment of Christians at Rome after the fire of 64; Acts' narrative ends before these events. Evidence: Direct as to events.",
+    "link": "https://penelope.uchicago.edu/Thayer/E/roman/Texts/Tacitus/Annals/15B*.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Josephus, Jewish War 6.249-270 (c. AD 75-79). Source type: first-century writers. Burning of the Temple, AD 70; Acts does not mention it. Evidence: Direct as to the event; its absence in Acts is used in dating arguments (inference).",
+    "link": "https://lexundria.com/j_bj/6.249-6.270/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 7 (AD 392-393). Source type: early versions and Jewish tradition. Luke, a physician of Antioch and companion of Paul, wrote the Gospel and the Acts of the Apostles; Acts was composed at Rome, and its history reaches to the fourth year of Nero. Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.4.7 (c. AD 311-325). Source type: early Christian writers to c. AD 300. Luke, 'of Antiochian parentage and a physician by profession', left two inspired books, the Gospel and Acts; Acts he composed 'from what he had seen himself', not from report. Evidence: Direct (as Eusebius' report).",
+    "link": "https://www.newadvent.org/fathers/250103.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 3.14.1 (and 3.15.1) (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus argues from the 'we' passages (e.g. 'we came to Troas') that Luke 'was inseparable from Paul, and his fellow-labourer in the Gospel', and that Luke 'carefully noted' these things 'down in writing'; he cites the Acts narrative as Luke's account, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103314.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Tertullian, citations of Acts (e.g. Against Marcion 5.1-5.2; Prescription 22-23) (c. AD 200-210). Source type: early Christian writers to c. AD 300. Tertullian defends the Acts of the Apostles as a genuine and authoritative document against Marcion (Against Marcion 5.1-2: \"The Acts of the Apostles Shown to Be Genuine\"); these chapters do not name Luke as its author. Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/03125.htm",
+    "verified": "fetched; ANF translation of Against Marcion Book V (chapters 1-2 read; Prescription 22-23 not opened)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Scholarly position: Acts is the second volume of Luke-Acts by the same author. Held by: Near consensus since H. J. Cadbury (1927) (analyst's characterisation; the survey linked, opened, states that 'both works derive from the same …. Basis: Acts 1:1 with Luke 1:1-4; shared style and themes.",
+    "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+    "verified": "fetched"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Scholarly position: The author was Luke, Paul's companion; the 'we' passages mark his presence; written c. 62 or in the 60s. Held by: A. Harnack (later work); F. F. Bruce; C. J. Hemer, The Book of Acts in the Setting of Hellenistic History (1989); J. A. T. Robinson (as summarized in …. Basis: Ending at 28:30-31; silence on Paul's death, Nero's persecution, James' death (62), and the fall of Jerusalem; the 'we' passages; accurate local detail (Hemer).",
+    "link": "https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7",
+    "verified": "fetched; review listing only (E. R. Hardy, Church History 47.2, 1978, p. 215): confirms Robinson, Redating the New Testament (1976); the position is not stated on the page (review behind paywall)"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Acts was written c. 80-90 by the author of Luke, possibly a companion of Paul or not. Held by: Mainstream, e.g. R. E. Brown; J. A. Fitzmyer; the survey linked (opened): 'Most scholars date the composition of the combined work to around 80-90 …. Basis: Inference: Luke used Mark and reflects 70; Acts follows Luke.",
+    "link": "https://en.wikipedia.org/wiki/Lukan_authorship",
+    "verified": "fetched"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: Acts was written in the early second century (commonly reported as c. 110-120; the publisher's page, opened, says only that Pervo argues for 'a second-century date' against the usual 80-85). Held by: R. I. Pervo, Dating Acts (2006).. Basis: Inference from alleged use of Josephus' Antiquities (c. 93-94) and of Paul's collected letters, and from affinities with 2nd-century apologists.",
+    "link": "https://www.westarinstitute.org/store/dating-acts/",
+    "verified": "fetched"
+   },
+   {
+    "n": 19,
+    "attach": "author",
+    "text": "Scholarly position: Discussion of when and why Acts was written. Held by: Joseph B. Tyson, 'When and Why Was the Acts of the Apostles Written?', The Bible and Interpretation (April 2011). Basis: Survey of dating arguments.",
+    "link": "https://bibleinterp.arizona.edu/opeds/actapo358006",
+    "verified": "fetched; Bible and Interpretation essay"
+   },
+   {
+    "n": 20,
+    "attach": "author",
+    "text": "Scholarly position: The author was not a companion of Paul; Acts' Paul differs from Paul's letters. Held by: B. D. Ehrman (blog post 'So Was Luke Luke?'); Vielhauer and Haenchen are not named on the linked page. Basis: Comparison of Acts with Galatians and other letters on Jerusalem visits and theology.",
+    "link": "https://ehrmanblog.org/so-was-luke-luke/",
+    "verified": "fetched; blog post"
+   },
+   {
+    "n": 21,
+    "attach": "author",
+    "text": "Scholarly position: Luke did not use Paul's letters and was not Paul's constant companion; he drew on eyewitnesses in Paul's circle (chiefly Barnabas and Silas, perhaps Timothy) and was himself an eyewitness only in … Held by: Bible and Interpretation essay.. Basis: Inference from comparison with Paul's letters.",
+    "link": "https://bibleinterp.arizona.edu/comment/3505",
+    "verified": "fetched; Bible and Interpretation essay"
+   },
+   {
+    "n": 22,
+    "attach": "author",
+    "text": "Scholarly position: Gallio's proconsulship, c. AD 51-52 (as commonly derived from the Delphi letter). Held by: Wikipedia article on Gallio (opened: tenure 'between AD 51-52', Delphi Inscription 'around 52') and Delphi Inscription article (fetched; gives 52 for …. Basis: Inference from the 26th imperial acclamation of Claudius and the term of proconsuls.",
+    "link": "https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus",
+    "verified": "fetched"
+   },
+   {
+    "n": 23,
+    "attach": "author",
+    "text": "Scholarly position: Claudius' expulsion of Jews from Rome (Acts 18:2): date and extent debated. Held by: As surveyed in the article linked.. Basis: Suetonius, Dio, Orosius compared.",
+    "link": "https://en.wikipedia.org/wiki/Claudius%27_expulsion_of_Jews_from_Rome",
+    "verified": "fetched"
+   },
+   {
+    "n": 24,
+    "attach": "author",
+    "text": "Scholarly position: Agrippa I's death, AD 44. Held by: As surveyed in the article linked.. Basis: Josephus, Antiquities 19.",
+    "link": "https://en.wikipedia.org/wiki/Agrippa_I",
+    "verified": "fetched"
+   },
+   {
+    "n": 25,
+    "attach": "author",
+    "text": "Scholarly position: Muratorian Fragment's date: late 2nd century, c. 170-200 (consensus; B. M. Metzger, C. E. Hill) versus the 4th century or later (A. C. Sundberg, 1973; C. Rothschild). Held by: As surveyed in the article linked.. Basis: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Muratorian_Canon",
+    "verified": "fetched"
+   },
+   {
+    "n": 26,
+    "attach": "author",
+    "text": "Scholarly position: Anti-Marcionite prologues' date: originally late 2nd century; now 'considered of uncertain date', no earlier than the 3rd century if dependent on Irenaeus and Hippolytus (E. E. Ellis). Held by: As surveyed in the article linked.. Basis: Inference.",
+    "link": "https://en.wikipedia.org/wiki/Anti-Marcionite_prologues",
+    "verified": "fetched"
+   },
+   {
+    "n": 27,
+    "attach": "author",
+    "text": "Scholarly position: Contemporary reception of Robinson's redating. Held by: Ministry (1978).. Basis: Review.",
+    "link": "https://www.ministrymagazine.org/archive/1978/06/redating-the-new-testament",
+    "verified": "fetched; magazine review"
+   },
+   {
+    "n": 28,
+    "attach": "certainty",
+    "text": "Same writer as the 'first account' to Theophilus: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 29,
+    "attach": "certainty",
+    "text": "That first account is the Gospel of Luke (basis: the shared address to Theophilus, Luke 1:3 and Acts 1:1, and the reference to a 'first account', Acts 1:1): confidence High; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 30,
+    "attach": "certainty",
+    "text": "Attributed to Luke (Muratorian; prologue): confidence High; Direct; supported by early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 31,
+    "attach": "certainty",
+    "text": "Writer was a companion of Paul ('we'): confidence Contested; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 32,
+    "attach": "certainty",
+    "text": "Date: confidence Contested; Inference; supported by scripture; first-century writers; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 33,
+    "attach": "certainty",
+    "text": "Gallio's proconsulship c. 51-52 anchors Acts 18: confidence High; Inference from inscription; supported by material evidence; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 34,
+    "attach": "date",
+    "text": "Dates of events: From the ascension (Acts 1) to the end of Paul's two years in Rome (Acts 28:30). Years by scholarship: crucifixion/ascension AD 30 or 33; Agrippa I's death AD 44 (Josephus); Gallio c. 51-52 (Delphi inscription); end of the narrative c. 60-62. Positions: ascension and Pentecost (Acts 1-2), AD 30 or 33; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 30–33; scripture; modern critical scholarship); death of Agrippa I (Acts 12:20-23; Josephus, Antiquities 19) (c. AD 44; scripture; first-century writers); Paul before Gallio (Acts 18:12; Delphi inscription) (AD 51–52; scripture; material evidence); Paul's two years in Rome (Acts 28:30), as dated in scholarship; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 60–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 35,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of recorded positions; no position privileged. The upper end (200) is the earliest verified attestation naming Acts (Clement of Alexandria), used only to close Jerome's position, which gives no year of writing. The Muratorian Fragment (c. 170 if early; date contested) and Irenaeus (AH 3.14, c. 180, on the auditor's report) also attest the book. Jerome's reckoning places the end of the history (Paul's two years at Rome) in Nero's fourth year (AD 57/58), earlier than the c. 60-62 of modern scholarship; the lower figure 57 is Jerome's, not harmonized with the 'then' lane. Positions: Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson) (AD 62–64; scripture; first-century writers; modern critical scholarship); Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90 (AD 80–90; modern critical scholarship); Pervo c. 110-120 (AD 110–120; modern critical scholarship); Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200 (AD 57–200; early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 36,
+    "attach": "date",
+    "text": "Dates of first reception: Not stated. Addressed to Theophilus (Acts 1:1); his receipt is taken to follow composition (analyst's reckoning). The read lane follows the composition positions; attestation is recorded in timeline.attested. Positions: first audience on receipt, following the composition position: Early date at the end of the narrative, before the Neronian persecution of 64 (Harnack in later work, Bruce, Hemer, Robinson); addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 62–64; scripture; first-century writers; modern critical scholarship); first audience on receipt, following the composition position: Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 80–90; modern critical scholarship); first audience on receipt, following the composition position: Pervo c. 110-120; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 110–120; modern critical scholarship); first audience on receipt, following the composition position: Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200; addressee Theophilus (Acts 1:1) (analyst's reckoning: receipt follows writing; no interval stated) (AD 57–200; early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 37,
+    "attach": "audience",
+    "text": "Basis for the first audience: Direct (Acts 1:1; Luke 1:3); inference otherwise.",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

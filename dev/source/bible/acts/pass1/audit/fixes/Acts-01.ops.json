@@ -1,0 +1,175 @@
+{
+ "unit": "Acts-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Acts.1.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "Τὸν μὲν πρῶτον λόγον designates the earlier account by sequence ('the first account'); the note itself speaks of sequence, which is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.1.1a",
+   "field": "gloss",
+   "value": "The first account I made concerning all things, O Theophilus, which Jesus began both to do and to teach … until the day on which, having given commands through the Holy Spirit to the apostles whom he had chosen, he was taken up",
+   "reason": "The relative οὓς is masculine plural and refers to the apostles, not to the Holy Spirit (neuter πνεύματος); the gloss now attaches 'whom he had chosen' to the apostles, as the claim does."
+  },
+  {
+   "op": "set",
+   "id": "Acts.3.24a",
+   "field": "priority",
+   "value": null,
+   "reason": "ὑμῖν πρῶτον states the order of God's sending ('to you first'), and the note itself speaks of sequence; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.3.24a",
+   "field": "claim",
+   "value": "Peter states that all the prophets from Samuel onward announced these days, that the hearers are the sons of the prophets and of God's covenant with Abraham that in his seed all families of the earth will be blessed, and that God raised up his servant and sent him to them first to bless them by turning each from wickedness.",
+   "reason": "The text reads ὑμεῖς ἐστε οἱ υἱοὶ τῶν προφητῶν; 'heirs' interprets the phrase, and the claim now gives the text's own wording."
+  },
+  {
+   "op": "set",
+   "id": "Acts.7.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον here marks the first of two journeys (πρῶτον … ἐν τῷ δευτέρῳ), as the entry's own note says; sequence is not a ranking under the project's rule."
+  },
+  {
+   "op": "set",
+   "id": "Acts.6.2a",
+   "field": "priority",
+   "value": null,
+   "reason": "Οὐκ ἀρεστόν ἐστιν states that a course of action is not fitting and has no comparative or superlative wording; the entry's own flag concedes that the ranking was a judgement."
+  },
+  {
+   "op": "set",
+   "id": "Acts.6.2a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the ranking recorded by judgement, which has been removed."
+  },
+  {
+   "op": "set",
+   "id": "Acts.6.5a",
+   "field": "claim",
+   "value": "The narrator states that the multitude approved, chose seven named men, including Stephen, full of faith and the Holy Spirit, and Nicolaus, a proselyte of Antioch, and set them before the apostles; having prayed, they laid their hands on them.",
+   "reason": "The text reads οὓς ἔστησαν ἐνώπιον τῶν ἀποστόλων, καὶ προσευξάμενοι ἐπέθηκαν αὐτοῖς τὰς χεῖρας without naming a new subject; the claim no longer assigns the act to the apostles, consistent with the entry's own ambiguity note."
+  },
+  {
+   "op": "set",
+   "id": "Acts.7.9a",
+   "field": "claim",
+   "value": "Stephen states that the patriarchs out of jealousy sold Joseph into Egypt, but God was with him, rescued him from all his troubles, gave him favour and wisdom before Pharaoh, and he made him ruler over Egypt and all his house.",
+   "reason": "The subject of κατέστησεν is not stated in the text; the preceding verbs (ἐξείλατο, ἔδωκεν) have God as subject, so naming Pharaoh supplied a subject the text does not give."
+  },
+  {
+   "op": "set",
+   "id": "Acts.7.9a",
+   "field": "ambiguity",
+   "value": "The subject of κατέστησεν αὐτὸν ἡγούμενον ἐπ’ Αἴγυπτον (7:10) is not stated: it may continue the series of verbs with God as subject (ἐξείλατο, ἔδωκεν), or refer to Pharaoh, named in the preceding phrase; αὐτοῦ in ὅλον τὸν οἶκον αὐτοῦ most naturally refers to Pharaoh.",
+   "reason": "The open subject of κατέστησεν was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.3.13a",
+   "ref": "Exod.3.6",
+   "note": "Acts 3:13 ὁ θεὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ; Exod 3:6 אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב. Exod 3:6 has אֱלֹהֵי אָבִיךָ ('God of your father', singular); the plural 'God of your fathers' of Acts' ὁ θεὸς τῶν πατέρων ἡμῶν stands at Exod 3:15, not in this verse.",
+   "reason": "The note quoted ὁ θεὸς τῶν πατέρων as shared with Exod 3:6, which has the singular אֱלֹהֵי אָבִיךָ; the note now quotes only the shared Abraham-Isaac-Jacob formula and states the difference."
+  },
+  {
+   "op": "retarget",
+   "id": "Acts.1.12a",
+   "ref": "Luke.6.14",
+   "new": "Luke.6.15",
+   "note": "Acts 1:13 Ἰάκωβος Ἁλφαίου καὶ Σίμων ὁ ζηλωτὴς; Luke 6:15 Ἰάκωβον Ἁλφαίου καὶ Σίμωνα τὸν καλούμενον Ζηλωτὴν, in the parallel list of the apostles",
+   "reason": "The quoted names stand in Luke 6:15 (and 6:16), not 6:14; the link is moved to Luke 6:15, within the same target entry, and the note quotes that verse only."
+  },
+  {
+   "op": "rmlink",
+   "id": "Acts.2.29a",
+   "ref": "1Kgs.2.10",
+   "reason": "Peter refers to David's death and burial as a present fact (τὸ μνῆμα αὐτοῦ ἔστιν ἐν ἡμῖν) without citing 1 Kgs 2:10; the link rested on the theme of David's burial and not on a connection the text draws."
+  },
+  {
+   "op": "rmlink",
+   "id": "Acts.3.19a",
+   "ref": "Acts.1.11",
+   "reason": "Acts 3:21 (ὃν δεῖ οὐρανὸν μὲν δέξασθαι) and Acts 1:11 share only the common noun οὐρανός; the link rested on theme."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.4.27a",
+   "ref": "Luke.23.12",
+   "note": "Acts 4:27 Ἡρῴδης τε καὶ Πόντιος Πιλᾶτος; Luke 23:12 ὅ τε Ἡρῴδης καὶ ὁ Πιλᾶτος, the same two rulers named together in the account of Jesus' trial",
+   "reason": "The audit judged the link thematic, but the prayer names the same two rulers, joined by τε … καί, in their action against Jesus that Luke 23 narrates; the link is kept, and the note now quotes the actual wording shared by both passages."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.2.9a",
+   "finding": "Acts.2.10-11 (ENG): the ASV puts 'both Jews and proselytes' at the end of v.10, while the SBLGNT has Ἰουδαῖοί τε καὶ προσήλυτοι in v.11.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.3.19a",
+   "finding": "Acts.3.19-20 (ENG): the ASV v.19 contains 'that so there may come seasons of refreshing', which in the SBLGNT is v.20.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.5.38a",
+   "finding": "Acts.5.39-40 (ENG): SBLGNT v.39 ends with ἐπείσθησαν δὲ αὐτῷ, but the ASV places 'And to him they agreed' at the start of v.40.",
+   "reason": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+  },
+  {
+   "op": "nochange",
+   "id": "Acts.4.27a",
+   "finding": "Acts.4.28 (ENG): 'thy council foreordained' should read 'counsel' (βουλή); probably a slip in the source digital ASV.",
+   "reason": "The settext operation is reserved for display slips in the deuterocanon, and the printed ASV cannot be checked here; the possible slip ('council' for 'counsel', rendering βουλή) is left for the matrix thread to verify against the printed edition."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.3.13a",
+   "ref": "Isa.52.13",
+   "note": "Acts 3:13 ἐδόξασεν τὸν παῖδα αὐτοῦ; Isa 52:13 הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם וְנִשָּׂא. τὸν παῖδα corresponds to עַבְדִּי, while the Hebrew has 'be exalted and lifted up' where Acts has ἐδόξασεν. The Greek Old Testament wording, on which the link mainly rests, has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament forms (ὁ παῖς μου, δοξασθήσεται) and lemmas (παῖς, δοξάζω) that stand in neither passage as held; the note now quotes the actual forms of Acts 3:13 and the Hebrew of Isa 52:13, and the existing flag records that the Greek agreement is unverified."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.3.24a",
+   "ref": "Gen.22.18",
+   "note": "Acts 3:25 Καὶ ἐν τῷ σπέρματί σου ἐνευλογηθήσονται πᾶσαι αἱ πατριαὶ τῆς γῆς; Gen 22:18 וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ. Acts has αἱ πατριαὶ ('families') where Gen 22:18 has גּוֹיֵי ('nations'); Gen 12:3, linked separately, has 'families'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (including αἱ φυλαί of Gen 12:3) that stands in neither passage as held and was not verified; the note now compares Acts 3:25 with the Hebrew of Gen 22:18, and Peter marks the citation himself (λέγων πρὸς Ἀβραάμ)."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.4.11a",
+   "ref": "Ps.118.22",
+   "note": "Acts 4:11 ὁ λίθος ὁ ἐξουθενηθεὶς ὑφ’ ὑμῶν τῶν οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας; Ps 118:22 אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה. Acts applies the verse to the hearers (ὑφ’ ὑμῶν) and has ἐξουθενηθεὶς where the Hebrew has מָאֲסוּ. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, which stands in neither passage as held and was not verified; the note now compares Acts 4:11 with the Hebrew of Ps 118:22."
+  },
+  {
+   "op": "rmlink",
+   "id": "Acts.5.1a",
+   "ref": "Josh.7.1",
+   "reason": "The link rested only on the verb ἐνοσφίσατο as it reportedly stands in the Greek Old Testament of Josh 7:1, which cannot be verified here; the Hebrew of Josh 7:1 (וַיִּמְעֲלוּ … מַעַל בַּחֵרֶם) shares no wording with Acts 5:1-2, and the text draws no connection to Achan. The link may be restored if the Greek Old Testament reading is verified."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.7.17a",
+   "ref": "Exod.1.10",
+   "note": "Acts 7:19 οὗτος κατασοφισάμενος τὸ γένος ἡμῶν; Exod 1:10 הָבָה נִתְחַכְּמָה לוֹ. κατασοφισάμενος corresponds in sense to נִתְחַכְּמָה ('let us deal shrewdly'), within Stephen's retelling of the Exodus account. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament κατασοφισώμεθα αὐτούς, which stands in neither passage as held and was not verified; the note now quotes the actual forms in Acts 7:19 and Exod 1:10."
+  },
+  {
+   "op": "renote",
+   "id": "Acts.7.30a",
+   "ref": "Exod.3.6",
+   "note": "Acts 7:32 Ἐγὼ ὁ θεὸς τῶν πατέρων σου, ὁ θεὸς Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ; Exod 3:6 אָנֹכִי אֱלֹהֵי אָבִיךָ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב. Acts has the plural τῶν πατέρων where the Hebrew has אָבִיךָ ('your father'). The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted Greek Old Testament wording (including εἰμι) that stands in neither passage as held and was not verified; the note now compares Acts 7:32 with the Hebrew of Exod 3:6."
+  }
+ ],
+ "unitemised": []
+}

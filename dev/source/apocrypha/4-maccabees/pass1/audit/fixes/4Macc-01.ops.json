@@ -1,0 +1,95 @@
+{
+ "unit": "4Macc-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "4Macc.2.13a",
+   "field": "claim",
+   "value": "The author argues that reason through the law masters even enmity, so that one does not cut down enemies' fruit trees, keeps enemies' property safe for its owners, and raises up what has fallen (τὰ πεπτωκότα).",
+   "reason": "2.14 has only 'τὰ πεπτωκότα συνεγείρων' ('raising up the fallen things'); 'animals' was imported from Exod 23:5."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.3.15a",
+   "ref": "2Sam.23.17",
+   "note": "the water reckoned as blood: 'הֲדַם הָאֲנָשִׁים' (2 Sam 23:17) ~ 'ἰσοδύναμον τὸ ποτὸν αἵματι' (4 Macc 3.15)",
+   "reason": "The note said David pours the water out in 2 Sam 23:17, but the pouring ('וַיַּסֵּךְ') stands in 23:16; the shared wording 'הֲדַם' is in 23:17 and the note now describes only what that verse says."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.3.19a",
+   "field": "claim",
+   "value": "The author turns to the narrative proof and states that the fathers enjoyed deep peace through their observance of the law, so that Seleucus Nicanor king of Asia allotted funds for their temple service and recognized their constitution, until certain men, rebelling against the common concord, 'πολυτρόπως ἐχρήσαντο συμφοραῖς' (brought on, or met with, manifold calamities).",
+   "reason": "The idiom 'χράομαι συμφορᾷ' can mean 'meet with misfortune' as well as 'bring on calamities'; the claim had chosen one sense without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.3.19a",
+   "field": "ambiguity",
+   "value": "'Seleucus Nicanor' is the epithet of Seleucus I; the narrative context (Onias, Simon) corresponds to Seleucus IV in 2Macc 3. 'πολυτρόπως ἐχρήσαντο συμφοραῖς' (3.21) may mean that the innovators brought on manifold calamities or that they met with them.",
+   "reason": "The double sense of the idiom in 3.21 was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.5.1a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field recorded a narrative difference from another book (2 Macc 6:18 'scribe' against 'τὸ γένος ἱερεύς' here), not a textual variant of 4 Maccabees."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.5.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἰσοδύναμόν ἐστιν' (5.20) declares small and great transgressions equal and so ranks nothing, as the note itself says."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.5.27a",
+   "field": "claim",
+   "value": "Eleazar accuses Antiochus of forcing Jews tyrannically to transgress and to eat so that he may mock them, and declares that Antiochus will not have this laugh against him.",
+   "reason": "5.28 'ἀλλʼ οὐ γελάσεις κατʼ ἐμοῦ τοῦτον τὸν γέλωτα' is second person: it is Antiochus who will not laugh at Eleazar; the claim obscured the subject."
+  },
+  {
+   "op": "rmlink",
+   "id": "4Macc.7.11a",
+   "ref": "Gen.22.9",
+   "reason": "The link rests only on the adjective 'τῷ Ἰσακείῳ λογισμῷ' (7.14); binding and sacrifice are not mentioned in the passage, and Gen 22:9 shares no wording with it."
+  },
+  {
+   "op": "set",
+   "id": "4Macc.8.4a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ὑπερτιμῶν' (8.5, 'highly honouring') expresses Antiochus' esteem for the brothers and compares nothing."
+  },
+  {
+   "op": "renote",
+   "id": "4Macc.4.24a",
+   "ref": "2Macc.2.21",
+   "note": "'τὸν Ἰουδαισμόν' (4 Macc 4.26) and 'τοῦ Ἰουδαισμοῦ' (2 Macc 2.21), shared word: Judaism as the name of the way of life",
+   "reason": "The note quoted the dictionary form 'Ἰουδαϊσμός', which stands in neither passage; it now quotes the inflected forms printed in both verses."
+  },
+  {
+   "op": "settext",
+   "book": "4Macc",
+   "key": "5.10",
+   "english": "And you will, moreover, be despising me to your own punishment. Will you not awake from your trifling philosophy? [wording corrected; the digital source text reads \"And you will, moreover, be despising me to your own punishment.\"]",
+   "reason": "The ORIG 5.10 line ends with 'οὐκ ἐξυπνώσεις ἀπὸ τῆς φλυάρου φιλοσοφίας ὑμῶν;', but its English stood on the 5.11 line (Brenton's verse division); the question is moved without change of wording."
+  },
+  {
+   "op": "settext",
+   "book": "4Macc",
+   "key": "5.11",
+   "english": "And give up the folly of your notions; and, regaining understanding worthy of your age, search into the truth of an expedient course? [wording corrected; the digital source text reads \"Will you not awake from your trifling philosophy? and give up the folly of your notions; and, regaining understanding worthy of your age, search into the truth of an expedient course?\"]",
+   "reason": "The opening question renders Greek printed on the 5.10 line and is moved there; the remaining wording is unchanged apart from the initial capital."
+  },
+  {
+   "op": "nochange",
+   "id": "4Macc.1.25a",
+   "finding": "The English of 1.26 adds 'faithlessness', which has no counterpart in the Greek list.",
+   "reason": "This is a base-text difference in Brenton's printed English, not a digital slip, and the entry builds on the Greek; the English column is corrected only to the printed edition's wording."
+  }
+ ],
+ "unitemised": []
+}

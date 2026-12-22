@@ -1,0 +1,98 @@
+{
+ "unit": "Ps-04",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "Ps.41.14a",
+   "finding": "Ps.41.14 (verse): the ENG line adds the book heading 'BOOK II' after 'Amen, and Amen.', which is not part of the verse; it probably comes from the source edition.",
+   "reason": "The finding is correct, but it concerns the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's own fields are unaffected, and the stray heading is referred to the matrix thread for correction of the text file."
+  },
+  {
+   "op": "set",
+   "id": "Ps.40.12a",
+   "field": "gloss",
+   "value": "You, YHWH, will not withhold your compassion from me; your steadfast love and your truth will continually guard me. For evils without number have surrounded me; my iniquities have overtaken me and I cannot see; they are more than the hairs of my head, and my heart has forsaken me.",
+   "reason": "לֹא־תִכְלָא and יִצְּרוּנִי are imperfects; the gloss rendered them as a negative command without disclosure, and now renders them indicatively, with the petition reading recorded under ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Ps.40.12a",
+   "field": "claim",
+   "value": "The psalmist says to YHWH that he will not withhold his compassion and that his steadfast love and truth will guard him (or, read as petition, asks this), for innumerable evils surround him and his iniquities, more than the hairs of his head, have overtaken him.",
+   "reason": "The claim stated a petition as the only reading of the indicative imperfect לֹא־תִכְלָא; both readings are now given."
+  },
+  {
+   "op": "set",
+   "id": "Ps.40.12a",
+   "field": "ambiguity",
+   "value": "לֹא־תִכְלָא and יִצְּרוּנִי (40.12) are imperfects that may be read as statements of confidence ('you will not withhold', 'will guard me') or as requests ('do not withhold', 'let them guard me').",
+   "reason": "Records the open mood of the imperfects, which the entry had not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.40.7a",
+   "ref": "1Sam.15.22",
+   "note": "1Sam 15.22 הַחֵפֶץ לַיהוָה בְּעֹלוֹת וּזְבָחִים … שְׁמֹעַ מִזֶּבַח טוֹב; Ps 40.7 זֶבַח וּמִנְחָה לֹא־חָפַצְתָּ … עוֹלָה (shared roots חפץ, זבח, עלה)",
+   "reason": "The verses share three roots in the same configuration (divine pleasure in sacrifice and burnt offering), not only זֶבַח, so the link is kept; the old note's paraphrase 'preference of obedience' is replaced by the forms that stand in both verses."
+  },
+  {
+   "op": "set",
+   "id": "Ps.45.11a",
+   "field": "claim",
+   "value": "The poet tells the bride ('daughter') to hear, incline her ear and forget her people and her father's house, so that the king will desire her beauty; since he is her lord, she is to bow down to him; and בַת־צֹר with a gift, the richest of the people, will seek her favour.",
+   "reason": "The old claim made the king's desire the reason for the command although וְיִתְאָו follows it as consequence, omitted וְהִשְׁתַּחֲוִי־לוֹ, and resolved 'daughter of Tyre' as a delegation although the entry's ambiguity leaves it open."
+  },
+  {
+   "op": "set",
+   "id": "Ps.48.5a",
+   "field": "claim",
+   "value": "The psalmist states that the kings assembled and passed on together, saw, were astounded, terrified and hurried away, seized by trembling like a woman in labour, and that God shatters the ships of Tarshish with an east wind.",
+   "reason": "The text says only that the kings assembled and passed by together (נוֹעֲדוּ עָבְרוּ יַחְדָּו); 'against the city' was an addition."
+  },
+  {
+   "op": "set",
+   "id": "Ps.48.10a",
+   "field": "claim",
+   "value": "The community says it has pondered God's steadfast love in His temple, that His praise reaches the ends of the earth and His right hand is full of righteousness, and calls Mount Zion to rejoice and the daughters of Judah (בְּנוֹת יְהוּדָה) to exult because of His judgments.",
+   "reason": "The claim rendered בְּנוֹת יְהוּדָה as 'Judah's towns', an interpretive substitution not matching the gloss; the text's wording is restored."
+  },
+  {
+   "op": "set",
+   "id": "Ps.48.13a",
+   "field": "claim",
+   "value": "The psalmist commands hearers to walk around Zion and note its towers, ramparts and citadels so that they may tell the next generation that this God is their God forever and ever, who will guide them עַל־מוּת ('unto death'; see divergence).",
+   "reason": "The claim dropped עַל־מוּת, which the gloss keeps; it is restored with reference to the recorded divergence."
+  },
+  {
+   "op": "rmlink",
+   "id": "Ps.49.16a",
+   "ref": "Gen.5.24",
+   "reason": "Gen 5.24 כִּי־לָקַח אֹתוֹ אֱלֹהִים and Ps 49.16 כִּי יִקָּחֵנִי share only the common verb לקח, and the psalm does not mention Enoch; the link imported an interpretation of 'take' that the text does not make."
+  },
+  {
+   "op": "set",
+   "id": "Ps.50.4a",
+   "field": "form",
+   "value": {
+    "label": "summons to judgment",
+    "criterion": "God calls to the heavens and the earth 'to judge his people' (לָדִין עַמּוֹ); quoted divine command to gather"
+   },
+   "reason": "The label 'covenant lawsuit' and the criterion 'as witnesses' imported a scholarly category and a role that 50.4 does not state; the text says heaven and earth are called לָדִין עַמּוֹ."
+  },
+  {
+   "op": "renote",
+   "id": "Ps.50.4a",
+   "ref": "Deut.32.1",
+   "note": "Deut 32.1 הַאֲזִינוּ הַשָּׁמַיִם … וְתִשְׁמַע הָאָרֶץ; Ps 50.4 יִקְרָא אֶל־הַשָּׁמַיִם מֵעָל וְאֶל־הָאָרֶץ (heavens and earth addressed together)",
+   "reason": "The shared address to הַשָּׁמַיִם and הָאָרֶץ stands in both verses, but 'as witnesses' is stated in neither; the note now quotes only the shared wording."
+  },
+  {
+   "op": "set",
+   "id": "Ps.50.8a",
+   "field": "claim",
+   "value": "God declares that He does not reprove Israel over sacrifices, that He will take no bull or goat because all animals and the world are His, that if He were hungry He would not tell Israel, and asks whether He eats the flesh of bulls or drinks the blood of goats.",
+   "reason": "The claim said God 'neither hungers', but 50.12 is conditional (אִם־אֶרְעַב) and 50.13 is a rhetorical question about eating; the claim now follows the text's forms."
+  }
+ ],
+ "unitemised": []
+}

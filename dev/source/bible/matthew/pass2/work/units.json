@@ -1,0 +1,4537 @@
+{
+ "book": "Matt",
+ "date": "2026-12-15",
+ "note": "Passage ids: an unchanged passage keeps its Pass 1 id. A passage made by a split or join takes Matt.c.v of its first verse plus a new letter (the first letter not used by a Pass 1 id at that verse), as Part 11 item 4 requires. Revised at the start of step 5 (2026-12-15): step 1 had kept the first Pass 1 id for joins; corrected to the brief's rule. Boundaries unchanged.",
+ "passages": [
+  {
+   "range": "1.1-1.1",
+   "point": "The book is headed as the record of the origin of Jesus Christ, son of David, son of Abraham.",
+   "boundaryWording": "1.2 Ἀβραὰμ ἐγέννησεν τὸν Ἰσαάκ, Ἰσαὰκ",
+   "pass1": [
+    "Matt.1.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.1.1a"
+  },
+  {
+   "range": "1.2-1.17",
+   "point": "The genealogy traces Jesus called Christ from Abraham through David and the exile, counted in three sets of fourteen generations.",
+   "boundaryWording": "1.18 Τοῦ δὲ Ἰησοῦ χριστοῦ ἡ γένεσις οὕτως ἦν",
+   "pass1": [
+    "Matt.1.2a",
+    "Matt.1.7a",
+    "Matt.1.12a",
+    "Matt.1.17a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 cut one list in three places and set its own summary (1.17) apart; the list and its count make one point, which 1.17 states ('Πᾶσαι οὖν αἱ γενεαὶ ... γενεαὶ δεκατέσσαρες').",
+   "id": "Matt.1.2b"
+  },
+  {
+   "range": "1.18-1.19",
+   "point": "Mary, betrothed to Joseph, is found with child from the Holy Spirit, and righteous Joseph resolves to divorce her quietly.",
+   "boundaryWording": "1.20 ταῦτα δὲ αὐτοῦ ἐνθυμηθέντος ἰδοὺ",
+   "pass1": [
+    "Matt.1.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.1.18a"
+  },
+  {
+   "range": "1.20-1.21",
+   "point": "An angel in a dream tells Joseph to take Mary, for the child is from the Holy Spirit, and to name him Jesus, for he will save his people from their sins.",
+   "boundaryWording": "1.22 τοῦτο δὲ ὅλον γέγονεν ἵνα",
+   "pass1": [
+    "Matt.1.20a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.1.20a"
+  },
+  {
+   "range": "1.22-1.23",
+   "point": "The narrator states that all this happened to fulfil the Lord's word through the prophet about the virgin's son called Emmanuel, God with us.",
+   "boundaryWording": "1.24 ⸀ἐγερθεὶς δὲ ὁ Ἰωσὴφ ἀπὸ",
+   "pass1": [
+    "Matt.1.22a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.1.22a"
+  },
+  {
+   "range": "1.24-1.25",
+   "point": "Joseph does as the angel commanded, takes his wife, does not know her until she bears a son, and names him Jesus.",
+   "boundaryWording": "2.1 Τοῦ δὲ Ἰησοῦ γεννηθέντος ἐν",
+   "pass1": [
+    "Matt.1.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.1.24a"
+  },
+  {
+   "range": "2.1-2.2",
+   "point": "Magi from the east come to Jerusalem seeking the one born king of the Jews, whose star they saw, to worship him.",
+   "boundaryWording": "2.3 ἀκούσας δὲ ⸂ὁ βασιλεὺς Ἡρῴδης⸃",
+   "pass1": [
+    "Matt.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.1a"
+  },
+  {
+   "range": "2.3-2.6",
+   "point": "Herod, troubled, learns from the chief priests and scribes that the Christ is to be born in Bethlehem, as written by the prophet.",
+   "boundaryWording": "2.7 Τότε Ἡρῴδης λάθρᾳ καλέσας τοὺς",
+   "pass1": [
+    "Matt.2.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.3a"
+  },
+  {
+   "range": "2.7-2.8",
+   "point": "Herod secretly learns the time of the star and sends the magi to Bethlehem, claiming he too wants to worship.",
+   "boundaryWording": "2.9 οἱ δὲ ἀκούσαντες τοῦ βασιλέως",
+   "pass1": [
+    "Matt.2.7a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.7a"
+  },
+  {
+   "range": "2.9-2.12",
+   "point": "The star leads the magi to the child; they rejoice, worship him, give gifts, and, warned in a dream, return home another way.",
+   "boundaryWording": "2.13 Ἀναχωρησάντων δὲ αὐτῶν ἰδοὺ ἄγγελος",
+   "pass1": [
+    "Matt.2.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.9a"
+  },
+  {
+   "range": "2.13-2.14",
+   "point": "An angel tells Joseph in a dream to flee to Egypt because Herod seeks to destroy the child, and Joseph obeys by night.",
+   "boundaryWording": "2.15 καὶ ἦν ἐκεῖ ἕως τῆς",
+   "pass1": [
+    "Matt.2.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.13a"
+  },
+  {
+   "range": "2.15-2.15",
+   "point": "The stay in Egypt until Herod's death fulfils the Lord's word 'Out of Egypt I called my son'.",
+   "boundaryWording": "2.16 Τότε Ἡρῴδης ἰδὼν ὅτι ἐνεπαίχθη",
+   "pass1": [
+    "Matt.2.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.15a"
+  },
+  {
+   "range": "2.16-2.18",
+   "point": "Herod kills the boys of Bethlehem, and the narrator declares Jeremiah's word of Rachel weeping fulfilled.",
+   "boundaryWording": "2.19 Τελευτήσαντος δὲ τοῦ Ἡρῴδου ἰδοὺ",
+   "pass1": [
+    "Matt.2.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.16a"
+  },
+  {
+   "range": "2.19-2.21",
+   "point": "After Herod's death an angel tells Joseph in Egypt to return to the land of Israel, and he does.",
+   "boundaryWording": "2.22 ἀκούσας δὲ ὅτι Ἀρχέλαος ⸀βασιλεύει",
+   "pass1": [
+    "Matt.2.19a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.19a"
+  },
+  {
+   "range": "2.22-2.23",
+   "point": "Fearing Archelaus and warned in a dream, Joseph settles in Nazareth, so that the prophets' word 'He will be called a Nazarene' is fulfilled.",
+   "boundaryWording": "3.1 Ἐν δὲ ταῖς ἡμέραις ἐκείναις",
+   "pass1": [
+    "Matt.2.22a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.2.22a"
+  },
+  {
+   "range": "3.1-3.2",
+   "point": "John the Baptist appears in the wilderness of Judea proclaiming 'Repent, for the kingdom of heaven has come near'.",
+   "boundaryWording": "3.3 οὗτος γάρ ἐστιν ὁ ῥηθεὶς",
+   "pass1": [
+    "Matt.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.1a"
+  },
+  {
+   "range": "3.3-3.3",
+   "point": "The narrator identifies John as the voice in the wilderness spoken of through Isaiah.",
+   "boundaryWording": "3.4 αὐτὸς δὲ ὁ Ἰωάννης εἶχεν",
+   "pass1": [
+    "Matt.3.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.3a"
+  },
+  {
+   "range": "3.4-3.6",
+   "point": "John, clothed in camel's hair with a leather belt, baptises crowds from Jerusalem, Judea and the Jordan region as they confess their sins.",
+   "boundaryWording": "3.7 Ἰδὼν δὲ πολλοὺς τῶν Φαρισαίων",
+   "pass1": [
+    "Matt.3.4a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.4a"
+  },
+  {
+   "range": "3.7-3.10",
+   "point": "John warns the Pharisees and Sadducees to bear fruit worthy of repentance and not rely on Abraham, for every fruitless tree will be cut down and burned.",
+   "boundaryWording": "3.11 Ἐγὼ μὲν ⸂ὑμᾶς βαπτίζω⸃ ἐν",
+   "pass1": [
+    "Matt.3.7a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.7a"
+  },
+  {
+   "range": "3.11-3.12",
+   "point": "John says the one coming after him is stronger, will baptise with the Holy Spirit and fire, and will gather the wheat and burn the chaff.",
+   "boundaryWording": "3.13 Τότε παραγίνεται ὁ Ἰησοῦς ἀπὸ",
+   "pass1": [
+    "Matt.3.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.11a"
+  },
+  {
+   "range": "3.13-3.15",
+   "point": "Jesus comes to be baptised; to John's objection he answers that it is fitting for them to fulfil all righteousness.",
+   "boundaryWording": "3.16 ⸂βαπτισθεὶς δὲ⸃ ὁ Ἰησοῦς ⸂εὐθὺς",
+   "pass1": [
+    "Matt.3.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.13a"
+  },
+  {
+   "range": "3.16-3.17",
+   "point": "At Jesus' baptism the heavens open, the Spirit of God descends on him, and a voice declares 'This is my beloved Son, in whom I am well pleased'.",
+   "boundaryWording": "4.1 Τότε ὁ Ἰησοῦς ἀνήχθη εἰς",
+   "pass1": [
+    "Matt.3.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.3.16a"
+  },
+  {
+   "range": "4.1-4.2",
+   "point": "The Spirit leads Jesus into the wilderness to be tested by the devil, and after fasting forty days and nights he is hungry.",
+   "boundaryWording": "4.3 καὶ προσελθὼν ⸂ὁ πειράζων εἶπεν",
+   "pass1": [
+    "Matt.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.1a"
+  },
+  {
+   "range": "4.3-4.4",
+   "point": "Tested to turn stones into bread, Jesus answers from Scripture that man lives by every word from God's mouth.",
+   "boundaryWording": "4.5 Τότε παραλαμβάνει αὐτὸν ὁ διάβολος",
+   "pass1": [
+    "Matt.4.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.3a"
+  },
+  {
+   "range": "4.5-4.7",
+   "point": "Set on the temple pinnacle and tempted with a psalm to throw himself down, Jesus answers 'You shall not test the Lord your God'.",
+   "boundaryWording": "4.8 Πάλιν παραλαμβάνει αὐτὸν ὁ διάβολος",
+   "pass1": [
+    "Matt.4.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.5a"
+  },
+  {
+   "range": "4.8-4.11",
+   "point": "Offered all kingdoms for worship, Jesus dismisses Satan with 'You shall worship the Lord your God and serve him only'; angels then serve him.",
+   "boundaryWording": "4.12 Ἀκούσας ⸀δὲ ὅτι Ἰωάννης παρεδόθη",
+   "pass1": [
+    "Matt.4.8a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.8a"
+  },
+  {
+   "range": "4.12-4.16",
+   "point": "When John is handed over, Jesus withdraws to Galilee and settles in Capernaum, fulfilling Isaiah's word of light for the people in darkness.",
+   "boundaryWording": "4.17 Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς",
+   "pass1": [
+    "Matt.4.12a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.12a"
+  },
+  {
+   "range": "4.17-4.17",
+   "point": "From then on Jesus begins to proclaim 'Repent, for the kingdom of heaven has come near'.",
+   "boundaryWording": "4.18 Περιπατῶν δὲ παρὰ τὴν θάλασσαν",
+   "pass1": [
+    "Matt.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.17a"
+  },
+  {
+   "range": "4.18-4.22",
+   "point": "Jesus calls two pairs of fishermen brothers, who at once leave nets, boat and father to follow him.",
+   "boundaryWording": "4.23 Καὶ περιῆγεν ⸂ἐν ὅλῃ τῇ",
+   "pass1": [
+    "Matt.4.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.18a"
+  },
+  {
+   "range": "4.23-4.25",
+   "point": "Jesus goes through Galilee teaching, proclaiming the good news of the kingdom and healing every disease, and great crowds follow him.",
+   "boundaryWording": "5.1 Ἰδὼν δὲ τοὺς ὄχλους ἀνέβη",
+   "pass1": [
+    "Matt.4.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.4.23a"
+  },
+  {
+   "range": "5.1-5.2",
+   "point": "Seeing the crowds, Jesus goes up the mountain, sits, and begins to teach his disciples.",
+   "boundaryWording": "5.3 Μακάριοι οἱ πτωχοὶ τῷ πνεύματι,",
+   "pass1": [
+    "Matt.5.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.1a"
+  },
+  {
+   "range": "5.3-5.10",
+   "point": "Jesus pronounces eight beatitudes on those whose is the kingdom of heaven.",
+   "boundaryWording": "5.11 μακάριοί ἐστε ὅταν ὀνειδίσωσιν ὑμᾶς (shift to second person)",
+   "pass1": [
+    "Matt.5.3a",
+    "Matt.5.7a"
+   ],
+   "change": "join",
+   "reason": "The eight third-person beatitudes are framed by the same clause 'ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν' (5.3, 5.10); Pass 1 cut the series between the fourth and fifth.",
+   "id": "Matt.5.3b"
+  },
+  {
+   "range": "5.11-5.12",
+   "point": "Those reviled and persecuted for Jesus' sake are blessed and should rejoice, for their reward in heaven is great, as with the prophets before them.",
+   "boundaryWording": "5.13 Ὑμεῖς ἐστε τὸ ἅλας τῆς",
+   "pass1": [
+    "Matt.5.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.11a"
+  },
+  {
+   "range": "5.13-5.16",
+   "point": "The disciples are the salt of the earth and the light of the world; their good works are to shine so that people glorify the Father.",
+   "boundaryWording": "5.17 Μὴ νομίσητε ὅτι ἦλθον καταλῦσαι",
+   "pass1": [
+    "Matt.5.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.13a"
+  },
+  {
+   "range": "5.17-5.18",
+   "point": "Jesus came not to abolish the Law or the Prophets but to fulfil them; not one iota will pass from the Law until all happens.",
+   "boundaryWording": "5.19 ὃς ἐὰν οὖν λύσῃ μίαν",
+   "pass1": [
+    "Matt.5.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.17a"
+  },
+  {
+   "range": "5.19-5.20",
+   "point": "Whoever relaxes or keeps and teaches the least commandments will be called least or great in the kingdom, and the disciples' righteousness must exceed that of scribes and Pharisees.",
+   "boundaryWording": "5.21 Ἠκούσατε ὅτι ἐρρέθη τοῖς ἀρχαίοις·",
+   "pass1": [
+    "Matt.5.19a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.19a"
+  },
+  {
+   "range": "5.21-5.22",
+   "point": "Against what was said about murder, Jesus says that anger and insult toward a brother already bring liability to judgement.",
+   "boundaryWording": "5.23 ἐὰν οὖν προσφέρῃς τὸ δῶρόν",
+   "pass1": [
+    "Matt.5.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.21a"
+  },
+  {
+   "range": "5.23-5.26",
+   "point": "Be reconciled with your brother before offering your gift, and settle with your opponent quickly before judgement.",
+   "boundaryWording": "5.27 Ἠκούσατε ὅτι ἐρρέθη· Οὐ μοιχεύσεις.",
+   "pass1": [
+    "Matt.5.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.23a"
+  },
+  {
+   "range": "5.27-5.30",
+   "point": "Against what was said about adultery, Jesus says that looking with desire is adultery in the heart; cut off what causes you to stumble.",
+   "boundaryWording": "5.31 Ἐρρέθη ⸀δέ· Ὃς ἂν ἀπολύσῃ",
+   "pass1": [
+    "Matt.5.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.27a"
+  },
+  {
+   "range": "5.31-5.32",
+   "point": "Against the saying on the certificate of divorce, Jesus says that divorce except for πορνεία makes a wife commit adultery.",
+   "boundaryWording": "5.33 Πάλιν ἠκούσατε ὅτι ἐρρέθη τοῖς",
+   "pass1": [
+    "Matt.5.31a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.31a"
+  },
+  {
+   "range": "5.33-5.37",
+   "point": "Against what was said about oaths, Jesus says not to swear at all, but to let yes be yes and no be no.",
+   "boundaryWording": "5.38 Ἠκούσατε ὅτι ἐρρέθη· Ὀφθαλμὸν ἀντὶ",
+   "pass1": [
+    "Matt.5.33a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.33a"
+  },
+  {
+   "range": "5.38-5.42",
+   "point": "Against 'eye for eye', Jesus says not to resist the evil person but to turn the other cheek and give more than is demanded.",
+   "boundaryWording": "5.43 Ἠκούσατε ὅτι ἐρρέθη· Ἀγαπήσεις τὸν",
+   "pass1": [
+    "Matt.5.38a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.38a"
+  },
+  {
+   "range": "5.43-5.45",
+   "point": "Against 'love your neighbour and hate your enemy', Jesus says to love enemies and pray for persecutors, so as to be sons of the Father who sends sun and rain on all.",
+   "boundaryWording": "5.46 ἐὰν γὰρ ἀγαπήσητε τοὺς ἀγαπῶντας",
+   "pass1": [
+    "Matt.5.43a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.43a"
+  },
+  {
+   "range": "5.46-5.48",
+   "point": "Loving only those who love you is no more than tax collectors and Gentiles do; be perfect as your heavenly Father is perfect.",
+   "boundaryWording": "6.1 Προσέχετε ⸀δὲ τὴν ⸀δικαιοσύνην ὑμῶν",
+   "pass1": [
+    "Matt.5.46a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.5.46a"
+  },
+  {
+   "range": "6.1-6.1",
+   "point": "Beware of practising your righteousness before people to be seen by them, or you have no reward from your Father.",
+   "boundaryWording": "6.2 Ὅταν οὖν ποιῇς ἐλεημοσύνην, μὴ",
+   "pass1": [
+    "Matt.6.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.1a"
+  },
+  {
+   "range": "6.2-6.4",
+   "point": "Give alms in secret, not as the hypocrites who are praised by people; the Father who sees in secret will repay.",
+   "boundaryWording": "6.5 Καὶ ὅταν ⸂προσεύχησθε, οὐκ ἔσεσθε",
+   "pass1": [
+    "Matt.6.2a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.2a"
+  },
+  {
+   "range": "6.5-6.6",
+   "point": "Pray in secret, not as the hypocrites who pray to be seen; the Father who sees in secret will repay.",
+   "boundaryWording": "6.7 Προσευχόμενοι δὲ μὴ βατταλογήσητε ὥσπερ",
+   "pass1": [
+    "Matt.6.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.5a"
+  },
+  {
+   "range": "6.7-6.8",
+   "point": "Do not heap up empty words like the Gentiles, for your Father knows what you need before you ask.",
+   "boundaryWording": "6.9 Οὕτως οὖν προσεύχεσθε ὑμεῖς· Πάτερ",
+   "pass1": [
+    "Matt.6.7a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.7a"
+  },
+  {
+   "range": "6.9-6.13",
+   "point": "Jesus gives the prayer to the Father: hallowed name, coming kingdom, done will, daily bread, forgiveness, and deliverance from evil.",
+   "boundaryWording": "6.14 ἐὰν γὰρ ἀφῆτε τοῖς ἀνθρώποις",
+   "pass1": [
+    "Matt.6.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.9a"
+  },
+  {
+   "range": "6.14-6.15",
+   "point": "If you forgive others their trespasses the Father will forgive you; if not, he will not forgive you.",
+   "boundaryWording": "6.16 Ὅταν δὲ νηστεύητε, μὴ γίνεσθε",
+   "pass1": [
+    "Matt.6.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.14a"
+  },
+  {
+   "range": "6.16-6.18",
+   "point": "Fast in secret, not with gloomy faces like the hypocrites; the Father who sees in secret will repay.",
+   "boundaryWording": "6.19 Μὴ θησαυρίζετε ὑμῖν θησαυροὺς ἐπὶ",
+   "pass1": [
+    "Matt.6.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.16a"
+  },
+  {
+   "range": "6.19-6.21",
+   "point": "Store up treasure in heaven, not on earth, for where your treasure is, there your heart will be.",
+   "boundaryWording": "6.22 Ὁ λύχνος τοῦ σώματός ἐστιν",
+   "pass1": [
+    "Matt.6.19a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.19a"
+  },
+  {
+   "range": "6.22-6.23",
+   "point": "The eye is the lamp of the body: a sound eye fills it with light, an evil eye with darkness.",
+   "boundaryWording": "6.24 Οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν·",
+   "pass1": [
+    "Matt.6.22a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.22a"
+  },
+  {
+   "range": "6.24-6.24",
+   "point": "No one can serve two masters; you cannot serve God and mammon.",
+   "boundaryWording": "6.25 Διὰ τοῦτο λέγω ὑμῖν· μὴ",
+   "pass1": [
+    "Matt.6.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.6.24a"
+  },
+  {
+   "range": "6.25-6.34",
+   "point": "Do not be anxious about food and clothing, because the Father knows and provides; seek first the kingdom and his righteousness.",
+   "boundaryWording": "7.1 Μὴ κρίνετε",
+   "pass1": [
+    "Matt.6.25a",
+    "Matt.6.28a",
+    "Matt.6.31a"
+   ],
+   "change": "join",
+   "reason": "One argument framed by 'μὴ μεριμνᾶτε' (6.25) and 'μὴ οὖν μεριμνήσητε' (6.31, 6.34); Pass 1 split its two illustrations from its conclusion.",
+   "id": "Matt.6.25b"
+  },
+  {
+   "range": "7.1-7.2",
+   "point": "Do not judge, so that you are not judged, for you will be judged by the measure you use.",
+   "boundaryWording": "7.3 τί δὲ βλέπεις τὸ κάρφος",
+   "pass1": [
+    "Matt.7.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.1a"
+  },
+  {
+   "range": "7.3-7.5",
+   "point": "Take the beam out of your own eye before removing the speck from your brother's.",
+   "boundaryWording": "7.6 Μὴ δῶτε τὸ ἅγιον τοῖς",
+   "pass1": [
+    "Matt.7.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.3a"
+  },
+  {
+   "range": "7.6-7.6",
+   "point": "Do not give what is holy to dogs or throw pearls before swine, lest they trample them and turn on you.",
+   "boundaryWording": "7.7 Αἰτεῖτε, καὶ δοθήσεται ὑμῖν· ζητεῖτε,",
+   "pass1": [
+    "Matt.7.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.6a"
+  },
+  {
+   "range": "7.7-7.11",
+   "point": "Ask, seek and knock, for the Father in heaven will give good things to those who ask him, much more than earthly fathers do.",
+   "boundaryWording": "7.12 Πάντα οὖν ὅσα ⸀ἐὰν θέλητε",
+   "pass1": [
+    "Matt.7.7a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.7a"
+  },
+  {
+   "range": "7.12-7.12",
+   "point": "Do to others whatever you want them to do to you, for this is the Law and the Prophets.",
+   "boundaryWording": "7.13 Εἰσέλθατε διὰ τῆς στενῆς πύλης·",
+   "pass1": [
+    "Matt.7.12a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.12a"
+  },
+  {
+   "range": "7.13-7.14",
+   "point": "Enter by the narrow gate, for the wide way leads to destruction and many take it, while the hard way leads to life and few find it.",
+   "boundaryWording": "7.15 ⸀Προσέχετε ἀπὸ τῶν ψευδοπροφητῶν, οἵτινες",
+   "pass1": [
+    "Matt.7.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.13a"
+  },
+  {
+   "range": "7.15-7.20",
+   "point": "Beware of false prophets in sheep's clothing; you will know them by their fruits.",
+   "boundaryWording": "7.21 Οὐ πᾶς ὁ λέγων μοι·",
+   "pass1": [
+    "Matt.7.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.15a"
+  },
+  {
+   "range": "7.21-7.23",
+   "point": "Not everyone who says 'Lord, Lord' will enter the kingdom, but the one who does the Father's will; to workers of lawlessness he will say 'I never knew you'.",
+   "boundaryWording": "7.24 Πᾶς οὖν ὅστις ἀκούει μου",
+   "pass1": [
+    "Matt.7.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.21a"
+  },
+  {
+   "range": "7.24-7.27",
+   "point": "Whoever hears and does these words is like the wise man who built on rock; whoever hears and does not do them, like the fool who built on sand.",
+   "boundaryWording": "7.28 Καὶ ἐγένετο ὅτε ⸀ἐτέλεσεν ὁ",
+   "pass1": [
+    "Matt.7.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.24a"
+  },
+  {
+   "range": "7.28-7.29",
+   "point": "When Jesus finished these words the crowds were astonished, for he taught as one having authority, not as their scribes.",
+   "boundaryWording": "8.1 ⸂Καταβάντος δὲ αὐτοῦ⸃ ἀπὸ τοῦ",
+   "pass1": [
+    "Matt.7.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.7.28a"
+  },
+  {
+   "range": "8.1-8.4",
+   "point": "Coming down from the mountain, Jesus touches and cleanses a leper and sends him to the priest with Moses' offering as a testimony.",
+   "boundaryWording": "8.5 ⸂Εἰσελθόντος δὲ αὐτοῦ⸃ εἰς Καφαρναοὺμ",
+   "pass1": [
+    "Matt.8.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.1a"
+  },
+  {
+   "range": "8.5-8.9",
+   "point": "A centurion asks Jesus to heal his paralysed servant, saying he is unworthy to receive him and that a word is enough, as with his own authority.",
+   "boundaryWording": "8.10 ἀκούσας δὲ ὁ Ἰησοῦς ἐθαύμασεν",
+   "pass1": [
+    "Matt.8.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.5a"
+  },
+  {
+   "range": "8.10-8.13",
+   "point": "Jesus marvels at the centurion's faith, greater than any in Israel, says many will come from east and west to the kingdom while its sons are cast out, and heals the servant.",
+   "boundaryWording": "8.14 Καὶ ἐλθὼν ὁ Ἰησοῦς εἰς",
+   "pass1": [
+    "Matt.8.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.10a"
+  },
+  {
+   "range": "8.14-8.15",
+   "point": "Jesus touches the hand of Peter's mother-in-law; the fever leaves and she serves him.",
+   "boundaryWording": "8.16 Ὀψίας δὲ γενομένης προσήνεγκαν αὐτῷ",
+   "pass1": [
+    "Matt.8.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.14a"
+  },
+  {
+   "range": "8.16-8.17",
+   "point": "In the evening Jesus casts out spirits by a word and heals all the sick, to fulfil Isaiah's word 'He took our weaknesses and bore our diseases'.",
+   "boundaryWording": "8.18 Ἰδὼν δὲ ὁ Ἰησοῦς ⸂πολλοὺς",
+   "pass1": [
+    "Matt.8.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.16a"
+  },
+  {
+   "range": "8.18-8.22",
+   "point": "To a scribe Jesus says the Son of Man has nowhere to lay his head; to a disciple who would first bury his father he says 'Follow me'.",
+   "boundaryWording": "8.23 Καὶ ἐμβάντι αὐτῷ ⸀εἰς πλοῖον",
+   "pass1": [
+    "Matt.8.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.18a"
+  },
+  {
+   "range": "8.23-8.27",
+   "point": "Jesus rebukes the winds and sea in a great storm, and the men marvel at what kind of man this is.",
+   "boundaryWording": "8.28 Καὶ ⸂ἐλθόντος αὐτοῦ⸃ εἰς τὸ",
+   "pass1": [
+    "Matt.8.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.23a"
+  },
+  {
+   "range": "8.28-8.32",
+   "point": "Two demon-possessed men call Jesus Son of God; he sends the demons into a herd of swine that rushes into the sea.",
+   "boundaryWording": "8.33 οἱ δὲ βόσκοντες ἔφυγον, καὶ",
+   "pass1": [
+    "Matt.8.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.28a"
+  },
+  {
+   "range": "8.33-8.34",
+   "point": "The herdsmen report everything in the city, and the whole city begs Jesus to leave their region.",
+   "boundaryWording": "9.1 Καὶ ⸀ἐμβὰς ⸀εἰς πλοῖον διεπέρασεν",
+   "pass1": [
+    "Matt.8.33a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.8.33a"
+  },
+  {
+   "range": "9.1-9.8",
+   "point": "Jesus forgives and heals a paralytic so that they may know the Son of Man has authority on earth to forgive sins.",
+   "boundaryWording": "9.9 Καὶ παράγων ὁ Ἰησοῦς ἐκεῖθεν",
+   "pass1": [
+    "Matt.9.1a",
+    "Matt.9.6a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 cut between the question 'τί γάρ ἐστιν εὐκοπώτερον' (9.5) and its answer 'ἵνα δὲ εἰδῆτε' (9.6), mid-argument.",
+   "id": "Matt.9.1b"
+  },
+  {
+   "range": "9.9-9.9",
+   "point": "Jesus calls Matthew from the tax booth, and he follows.",
+   "boundaryWording": "9.10 Καὶ ἐγένετο αὐτοῦ ἀνακειμένου ἐν",
+   "pass1": [
+    "Matt.9.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.9a"
+  },
+  {
+   "range": "9.10-9.13",
+   "point": "Questioned for eating with tax collectors and sinners, Jesus answers that the sick need a physician, God desires mercy not sacrifice, and he came to call sinners.",
+   "boundaryWording": "9.14 Τότε προσέρχονται αὐτῷ οἱ μαθηταὶ",
+   "pass1": [
+    "Matt.9.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.10a"
+  },
+  {
+   "range": "9.14-9.17",
+   "point": "Asked why his disciples do not fast, Jesus answers that wedding guests do not mourn while the bridegroom is with them, and new wine needs new wineskins.",
+   "boundaryWording": "9.18 Ταῦτα αὐτοῦ λαλοῦντος αὐτοῖς ἰδοὺ",
+   "pass1": [
+    "Matt.9.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.14a"
+  },
+  {
+   "range": "9.18-9.22",
+   "point": "A ruler asks Jesus to raise his daughter, and on the way a woman who touches his garment is healed by her faith.",
+   "boundaryWording": "9.23 καὶ ἐλθὼν ὁ Ἰησοῦς εἰς",
+   "pass1": [
+    "Matt.9.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.18a"
+  },
+  {
+   "range": "9.23-9.26",
+   "point": "Jesus says the girl is not dead but sleeping, takes her by the hand and raises her, and the report spreads.",
+   "boundaryWording": "9.27 Καὶ παράγοντι ἐκεῖθεν τῷ Ἰησοῦ",
+   "pass1": [
+    "Matt.9.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.23a"
+  },
+  {
+   "range": "9.27-9.31",
+   "point": "Two blind men cry to the son of David for mercy; according to their faith their eyes are opened, and they spread his fame despite his warning.",
+   "boundaryWording": "9.32 Αὐτῶν δὲ ἐξερχομένων ἰδοὺ προσήνεγκαν",
+   "pass1": [
+    "Matt.9.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.27a"
+  },
+  {
+   "range": "9.32-9.34",
+   "point": "Jesus casts out a demon from a mute man; the crowds marvel, but the Pharisees say he casts out demons by the prince of demons.",
+   "boundaryWording": "9.35 Καὶ περιῆγεν ὁ Ἰησοῦς τὰς",
+   "pass1": [
+    "Matt.9.32a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.32a"
+  },
+  {
+   "range": "9.35-9.36",
+   "point": "Jesus goes through all the towns teaching, proclaiming and healing, and has compassion on the crowds, harassed like sheep without a shepherd.",
+   "boundaryWording": "9.37 τότε λέγει τοῖς μαθηταῖς αὐτοῦ·",
+   "pass1": [
+    "Matt.9.35a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.35a"
+  },
+  {
+   "range": "9.37-9.38",
+   "point": "The harvest is plentiful but the workers few; pray the Lord of the harvest to send out workers.",
+   "boundaryWording": "10.1 Καὶ προσκαλεσάμενος τοὺς δώδεκα μαθητὰς",
+   "pass1": [
+    "Matt.9.37a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.9.37a"
+  },
+  {
+   "range": "10.1-10.4",
+   "point": "Jesus gives the twelve authority over unclean spirits and every disease; the narrator lists the twelve apostles by name.",
+   "boundaryWording": "10.5 Τούτους τοὺς δώδεκα ἀπέστειλεν ὁ",
+   "pass1": [
+    "Matt.10.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.1a"
+  },
+  {
+   "range": "10.5-10.8",
+   "point": "Jesus sends the twelve only to the lost sheep of the house of Israel to proclaim that the kingdom has come near and to heal freely.",
+   "boundaryWording": "10.9 μὴ κτήσησθε χρυσὸν μηδὲ ἄργυρον",
+   "pass1": [
+    "Matt.10.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.5a"
+  },
+  {
+   "range": "10.9-10.10",
+   "point": "The twelve are to take no money, bag or extra clothing, for the worker deserves his food.",
+   "boundaryWording": "10.11 εἰς ἣν δ’ ἂν πόλιν",
+   "pass1": [
+    "Matt.10.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.9a"
+  },
+  {
+   "range": "10.11-10.15",
+   "point": "In each town the twelve are to stay with the worthy, give their peace, and shake off the dust where they are not received; it will be worse for that town than for Sodom.",
+   "boundaryWording": "10.16 Ἰδοὺ ἐγὼ ἀποστέλλω ὑμᾶς ὡς",
+   "pass1": [
+    "Matt.10.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.11a"
+  },
+  {
+   "range": "10.16-10.20",
+   "point": "Jesus sends them as sheep among wolves; they will be handed over and brought before governors and kings, and the Spirit of the Father will speak in them.",
+   "boundaryWording": "10.21 παραδώσει δὲ ἀδελφὸς ἀδελφὸν εἰς",
+   "pass1": [
+    "Matt.10.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.16a"
+  },
+  {
+   "range": "10.21-10.23",
+   "point": "Families will hand one another over to death and all will hate them, but the one who endures to the end will be saved; they will not finish Israel's towns before the Son of Man comes.",
+   "boundaryWording": "10.24 Οὐκ ἔστιν μαθητὴς ὑπὲρ τὸν",
+   "pass1": [
+    "Matt.10.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.21a"
+  },
+  {
+   "range": "10.24-10.25",
+   "point": "A disciple is not above his teacher; if they called the master Beelzebul, how much more his household.",
+   "boundaryWording": "10.26 Μὴ οὖν φοβηθῆτε αὐτούς· οὐδὲν",
+   "pass1": [
+    "Matt.10.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.24a"
+  },
+  {
+   "range": "10.26-10.27",
+   "point": "Do not fear them, for what is covered will be revealed; proclaim openly what you hear in secret.",
+   "boundaryWording": "10.28 καὶ μὴ ⸀φοβεῖσθε ἀπὸ τῶν",
+   "pass1": [
+    "Matt.10.26a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.26a"
+  },
+  {
+   "range": "10.28-10.31",
+   "point": "Do not fear those who kill only the body, but the one who can destroy soul and body; you are worth more than many sparrows.",
+   "boundaryWording": "10.32 Πᾶς οὖν ὅστις ὁμολογήσει ἐν",
+   "pass1": [
+    "Matt.10.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.28a"
+  },
+  {
+   "range": "10.32-10.33",
+   "point": "Whoever confesses Jesus before people he will confess before his Father; whoever denies him he will deny.",
+   "boundaryWording": "10.34 Μὴ νομίσητε ὅτι ἦλθον βαλεῖν",
+   "pass1": [
+    "Matt.10.32a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.32a"
+  },
+  {
+   "range": "10.34-10.36",
+   "point": "Jesus came not to bring peace but a sword, setting family members against one another.",
+   "boundaryWording": "10.37 ὁ φιλῶν πατέρα ἢ μητέρα",
+   "pass1": [
+    "Matt.10.34a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.34a"
+  },
+  {
+   "range": "10.37-10.39",
+   "point": "Whoever loves family more than Jesus or does not take up his cross is not worthy of him; whoever loses his life for his sake will find it.",
+   "boundaryWording": "10.40 Ὁ δεχόμενος ὑμᾶς ἐμὲ δέχεται,",
+   "pass1": [
+    "Matt.10.37a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.37a"
+  },
+  {
+   "range": "10.40-10.42",
+   "point": "Whoever receives the disciples receives Jesus and the one who sent him, and even a cup of cold water given to a little one will not lose its reward.",
+   "boundaryWording": "11.1 Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ",
+   "pass1": [
+    "Matt.10.40a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.10.40a"
+  },
+  {
+   "range": "11.1-11.1",
+   "point": "When Jesus finished instructing the twelve he went on to teach and preach in their towns.",
+   "boundaryWording": "11.2 Ὁ δὲ Ἰωάννης ἀκούσας ἐν",
+   "pass1": [
+    "Matt.11.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.1a"
+  },
+  {
+   "range": "11.2-11.3",
+   "point": "John in prison hears of the works of the Christ and sends to ask whether Jesus is the one who is to come.",
+   "boundaryWording": "11.4 καὶ ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν",
+   "pass1": [
+    "Matt.11.2a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.2a"
+  },
+  {
+   "range": "11.4-11.6",
+   "point": "Jesus answers John with what is heard and seen: the blind see, the lame walk, the dead are raised, the poor hear good news; blessed is whoever is not offended in him.",
+   "boundaryWording": "11.7 Τούτων δὲ πορευομένων ἤρξατο ὁ",
+   "pass1": [
+    "Matt.11.4a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.4a"
+  },
+  {
+   "range": "11.7-11.10",
+   "point": "Jesus tells the crowds that John is more than a prophet, being the messenger of whom it is written.",
+   "boundaryWording": "11.11 ἀμὴν λέγω ὑμῖν, οὐκ ἐγήγερται",
+   "pass1": [
+    "Matt.11.7a",
+    "Matt.11.10a"
+   ],
+   "change": "join",
+   "reason": "11.10 'οὗτός ἐστιν περὶ οὗ γέγραπται' gives the ground of 11.9 'περισσότερον προφήτου'; one point.",
+   "id": "Matt.11.7b"
+  },
+  {
+   "range": "11.11-11.11",
+   "point": "None born of women is greater than John, yet the least in the kingdom of heaven is greater than he.",
+   "boundaryWording": "11.12 ἀπὸ δὲ τῶν ἡμερῶν Ἰωάννου",
+   "pass1": [
+    "Matt.11.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.11a"
+  },
+  {
+   "range": "11.12-11.13",
+   "point": "From John's days the kingdom of heaven suffers violence, for all the prophets and the Law prophesied until John.",
+   "boundaryWording": "11.14 καὶ εἰ θέλετε δέξασθαι, αὐτός",
+   "pass1": [
+    "Matt.11.12a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.12a"
+  },
+  {
+   "range": "11.14-11.15",
+   "point": "If they will receive it, John is the Elijah who is to come; let whoever has ears hear.",
+   "boundaryWording": "11.16 Τίνι δὲ ὁμοιώσω τὴν γενεὰν",
+   "pass1": [
+    "Matt.11.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.14a"
+  },
+  {
+   "range": "11.16-11.19",
+   "point": "This generation is like sulking children who rejected both John's fasting and the Son of Man's eating; yet wisdom is justified by her works.",
+   "boundaryWording": "11.20 Τότε ⸀ἤρξατο ὀνειδίζειν τὰς πόλεις",
+   "pass1": [
+    "Matt.11.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.16a"
+  },
+  {
+   "range": "11.20-11.22",
+   "point": "Jesus reproaches Chorazin and Bethsaida for not repenting at his mighty works; it will be more bearable for Tyre and Sidon at the judgement.",
+   "boundaryWording": "11.23 καὶ σύ, Καφαρναούμ, ⸂μὴ ἕως",
+   "pass1": [
+    "Matt.11.20a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.20a"
+  },
+  {
+   "range": "11.23-11.24",
+   "point": "Capernaum will go down to Hades; it will be more bearable for Sodom on the day of judgement.",
+   "boundaryWording": "11.25 Ἐν ἐκείνῳ τῷ καιρῷ ἀποκριθεὶς",
+   "pass1": [
+    "Matt.11.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.23a"
+  },
+  {
+   "range": "11.25-11.26",
+   "point": "Jesus thanks the Father, Lord of heaven and earth, for hiding these things from the wise and revealing them to infants.",
+   "boundaryWording": "11.27 Πάντα μοι παρεδόθη ὑπὸ τοῦ",
+   "pass1": [
+    "Matt.11.25a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.25a"
+  },
+  {
+   "range": "11.27-11.27",
+   "point": "All things have been handed to the Son by the Father; only the Father knows the Son, and only the Son and those to whom he reveals him know the Father.",
+   "boundaryWording": "11.28 Δεῦτε πρός με πάντες οἱ",
+   "pass1": [
+    "Matt.11.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.27a"
+  },
+  {
+   "range": "11.28-11.30",
+   "point": "Jesus invites the weary and burdened to come to him, take his yoke and learn from him, and find rest.",
+   "boundaryWording": "12.1 Ἐν ἐκείνῳ τῷ καιρῷ ἐπορεύθη",
+   "pass1": [
+    "Matt.11.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.11.28a"
+  },
+  {
+   "range": "12.1-12.8",
+   "point": "Answering the charge that his disciples break the sabbath, Jesus shows from Scripture that they are guiltless and that the Son of Man is lord of the sabbath.",
+   "boundaryWording": "12.9 Καὶ μεταβὰς ἐκεῖθεν",
+   "pass1": [
+    "Matt.12.1a",
+    "Matt.12.3a",
+    "Matt.12.5a",
+    "Matt.12.7a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 split the charge (12.1-2) from each step of the one answer; the answer ends with 'τοὺς ἀναιτίους' (12.7) and 'κύριος γάρ ἐστιν τοῦ σαββάτου' (12.8).",
+   "id": "Matt.12.1b"
+  },
+  {
+   "range": "12.9-12.13",
+   "point": "In the synagogue Jesus answers the sabbath-healing question and heals the withered hand: it is lawful to do good on the sabbath.",
+   "boundaryWording": "12.14 ἐξελθόντες δὲ οἱ Φαρισαῖοι συμβούλιον ἔλαβον",
+   "pass1": [
+    "Matt.12.9a",
+    "Matt.12.11a"
+   ],
+   "change": "join",
+   "reason": "The question 'Εἰ ἔξεστι τοῖς σάββασιν θεραπεύειν' (12.10) and the answer 'ὥστε ἔξεστιν τοῖς σάββασιν καλῶς ποιεῖν' (12.12) are one point.",
+   "id": "Matt.12.9b"
+  },
+  {
+   "range": "12.14-12.14",
+   "point": "The Pharisees go out and plot how to destroy Jesus.",
+   "boundaryWording": "12.15 Ὁ δὲ Ἰησοῦς γνοὺς ἀνεχώρησεν",
+   "pass1": [
+    "Matt.12.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.14a"
+  },
+  {
+   "range": "12.15-12.16",
+   "point": "Knowing this, Jesus withdraws, heals all who follow, and warns them not to make him known.",
+   "boundaryWording": "12.17 ⸀ἵνα πληρωθῇ τὸ ῥηθὲν διὰ",
+   "pass1": [
+    "Matt.12.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.15a"
+  },
+  {
+   "range": "12.17-12.21",
+   "point": "This fulfils Isaiah's word about God's chosen servant who will proclaim justice to the nations without quarrelling, in whose name the nations will hope.",
+   "boundaryWording": "12.22 Τότε ⸂προσηνέχθη αὐτῷ δαιμονιζόμενος τυφλὸς",
+   "pass1": [
+    "Matt.12.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.17a"
+  },
+  {
+   "range": "12.22-12.30",
+   "point": "Jesus refutes the charge that he casts out demons by Beelzebul: by the Spirit of God he does it, so the kingdom of God has come upon them.",
+   "boundaryWording": "12.31 διὰ τοῦτο λέγω ὑμῖν, πᾶσα ἁμαρτία",
+   "pass1": [
+    "Matt.12.22a",
+    "Matt.12.25a",
+    "Matt.12.27a",
+    "Matt.12.29a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 split the charge (12.24) from the steps of its refutation (12.25-30); the refutation answers 'Οὗτος οὐκ ἐκβάλλει τὰ δαιμόνια εἰ μὴ ἐν τῷ Βεελζεβοὺλ'.",
+   "id": "Matt.12.22b"
+  },
+  {
+   "range": "12.31-12.32",
+   "point": "Every sin and blasphemy will be forgiven, but blasphemy against the Spirit will not be forgiven in this age or the next.",
+   "boundaryWording": "12.33 Ἢ ποιήσατε τὸ δένδρον καλὸν",
+   "pass1": [
+    "Matt.12.31a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.31a"
+  },
+  {
+   "range": "12.33-12.35",
+   "point": "A tree is known by its fruit; out of the abundance of the heart the mouth speaks, good or evil.",
+   "boundaryWording": "12.36 λέγω δὲ ὑμῖν ὅτι πᾶν",
+   "pass1": [
+    "Matt.12.33a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.33a"
+  },
+  {
+   "range": "12.36-12.37",
+   "point": "People will give account for every careless word on the day of judgement, for by their words they will be justified or condemned.",
+   "boundaryWording": "12.38 Τότε ἀπεκρίθησαν ⸀αὐτῷ τινες τῶν",
+   "pass1": [
+    "Matt.12.36a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.36a"
+  },
+  {
+   "range": "12.38-12.40",
+   "point": "To those seeking a sign Jesus says that an evil generation will be given only the sign of Jonah: the Son of Man three days and nights in the heart of the earth.",
+   "boundaryWording": "12.41 ἄνδρες Νινευῖται ἀναστήσονται ἐν τῇ",
+   "pass1": [
+    "Matt.12.38a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.38a"
+  },
+  {
+   "range": "12.41-12.42",
+   "point": "The Ninevites and the queen of the south will condemn this generation, for something greater than Jonah and Solomon is here.",
+   "boundaryWording": "12.43 Ὅταν δὲ τὸ ἀκάθαρτον πνεῦμα",
+   "pass1": [
+    "Matt.12.41a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.41a"
+  },
+  {
+   "range": "12.43-12.45",
+   "point": "An unclean spirit that returns with seven worse makes the man's last state worse than the first; so it will be with this evil generation.",
+   "boundaryWording": "12.46 Ἔτι ⸀δὲ αὐτοῦ λαλοῦντος τοῖς",
+   "pass1": [
+    "Matt.12.43a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.43a"
+  },
+  {
+   "range": "12.46-12.50",
+   "point": "Pointing to his disciples, Jesus says that whoever does the will of his Father is his brother, sister and mother.",
+   "boundaryWording": "13.1 ⸀Ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐξελθὼν",
+   "pass1": [
+    "Matt.12.46a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.12.46a"
+  },
+  {
+   "range": "13.1-13.2",
+   "point": "Jesus sits by the sea and, because of the great crowds, teaches from a boat.",
+   "boundaryWording": "13.3 καὶ ἐλάλησεν αὐτοῖς πολλὰ ἐν",
+   "pass1": [
+    "Matt.13.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.1a"
+  },
+  {
+   "range": "13.3-13.9",
+   "point": "Jesus tells the parable of the sower whose seed falls on four kinds of ground; let whoever has ears hear.",
+   "boundaryWording": "13.10 Καὶ προσελθόντες οἱ μαθηταὶ εἶπαν",
+   "pass1": [
+    "Matt.13.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.3a"
+  },
+  {
+   "range": "13.10-13.12",
+   "point": "Asked why he speaks in parables, Jesus says it is given to the disciples to know the mysteries of the kingdom but not to the others.",
+   "boundaryWording": "13.13 διὰ τοῦτο ἐν παραβολαῖς αὐτοῖς",
+   "pass1": [
+    "Matt.13.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.10a"
+  },
+  {
+   "range": "13.13-13.15",
+   "point": "He speaks in parables because they see without seeing and hear without understanding, fulfilling Isaiah's prophecy.",
+   "boundaryWording": "13.16 ὑμῶν δὲ μακάριοι οἱ ὀφθαλμοὶ",
+   "pass1": [
+    "Matt.13.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.13a"
+  },
+  {
+   "range": "13.16-13.17",
+   "point": "The disciples' eyes and ears are blessed, for prophets and righteous people longed to see and hear what they see and hear.",
+   "boundaryWording": "13.18 Ὑμεῖς οὖν ἀκούσατε τὴν παραβολὴν",
+   "pass1": [
+    "Matt.13.16a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.16a"
+  },
+  {
+   "range": "13.18-13.23",
+   "point": "Jesus explains the parable of the sower: four kinds of hearers of the word of the kingdom.",
+   "boundaryWording": "13.24 Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς",
+   "pass1": [
+    "Matt.13.18a",
+    "Matt.13.22a"
+   ],
+   "change": "join",
+   "reason": "The four-part interpretation is one point; Pass 1 cut it after the second soil.",
+   "id": "Matt.13.18b"
+  },
+  {
+   "range": "13.24-13.30",
+   "point": "The kingdom is like a field where an enemy sowed weeds among wheat; both grow until the harvest separates them.",
+   "boundaryWording": "13.31 Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς",
+   "pass1": [
+    "Matt.13.24a",
+    "Matt.13.27a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 cut the parable in the middle of its story.",
+   "id": "Matt.13.24b"
+  },
+  {
+   "range": "13.31-13.32",
+   "point": "The kingdom of heaven is like a mustard seed, the smallest seed, that becomes a tree where birds nest.",
+   "boundaryWording": "13.33 Ἄλλην παραβολὴν ἐλάλησεν αὐτοῖς· Ὁμοία",
+   "pass1": [
+    "Matt.13.31a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.31a"
+  },
+  {
+   "range": "13.33-13.33",
+   "point": "The kingdom of heaven is like leaven hidden in three measures of flour until all is leavened.",
+   "boundaryWording": "13.34 Ταῦτα πάντα ἐλάλησεν ὁ Ἰησοῦς",
+   "pass1": [
+    "Matt.13.33a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.33a"
+  },
+  {
+   "range": "13.34-13.35",
+   "point": "Jesus speaks to the crowds only in parables, to fulfil the prophet's word 'I will open my mouth in parables'.",
+   "boundaryWording": "13.36 Τότε ἀφεὶς τοὺς ὄχλους ἦλθεν",
+   "pass1": [
+    "Matt.13.34a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.34a"
+  },
+  {
+   "range": "13.36-13.43",
+   "point": "Jesus explains the weeds: at the end of the age the Son of Man's angels will gather the lawless into the fire and the righteous will shine.",
+   "boundaryWording": "13.44 Ὁμοία ἐστὶν ἡ βασιλεία ... θησαυρῷ",
+   "pass1": [
+    "Matt.13.36a",
+    "Matt.13.40a"
+   ],
+   "change": "join",
+   "reason": "The key (13.37-39) and its application 'ὥσπερ οὖν ... οὕτως ἔσται' (13.40-43) make one interpretation.",
+   "id": "Matt.13.36b"
+  },
+  {
+   "range": "13.44-13.44",
+   "point": "The kingdom of heaven is like hidden treasure for which a man joyfully sells all he has to buy the field.",
+   "boundaryWording": "13.45 Πάλιν ὁμοία ἐστὶν ἡ βασιλεία",
+   "pass1": [
+    "Matt.13.44a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.44a"
+  },
+  {
+   "range": "13.45-13.46",
+   "point": "The kingdom of heaven is like a merchant who sells all he has to buy one pearl of great value.",
+   "boundaryWording": "13.47 Πάλιν ὁμοία ἐστὶν ἡ βασιλεία",
+   "pass1": [
+    "Matt.13.45a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.45a"
+  },
+  {
+   "range": "13.47-13.50",
+   "point": "The kingdom of heaven is like a net gathering every kind; at the end of the age angels will separate the evil from the righteous.",
+   "boundaryWording": "13.51 ⸀Συνήκατε ταῦτα πάντα; λέγουσιν αὐτῷ·",
+   "pass1": [
+    "Matt.13.47a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.47a"
+  },
+  {
+   "range": "13.51-13.52",
+   "point": "The disciples say they understand, and every scribe discipled for the kingdom is like a householder bringing out new and old.",
+   "boundaryWording": "13.53 καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ",
+   "pass1": [
+    "Matt.13.51a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.13.51a"
+  },
+  {
+   "range": "13.53-13.53",
+   "point": "The narrator closes the parable discourse with the formula 'ὅτε ἐτέλεσεν ὁ Ἰησοῦς τὰς παραβολὰς ταύτας' and Jesus moves on.",
+   "boundaryWording": "13.54 καὶ ἐλθὼν εἰς τὴν πατρίδα αὐτοῦ",
+   "pass1": [
+    "Matt.13.53a"
+   ],
+   "change": "split+join",
+   "reason": "Pass 1 joined the closing formula of the third discourse to the hometown episode and split that episode at 13.57; 13.53 is the formula (as 7.28, 11.1, 19.1, 26.1), and 13.54-58 is one point.",
+   "id": "Matt.13.53b"
+  },
+  {
+   "range": "13.54-13.58",
+   "point": "In his hometown the people take offence at Jesus, and he does few mighty works there because of their unbelief.",
+   "boundaryWording": "14.1 Ἐν ἐκείνῳ τῷ καιρῷ ἤκουσεν Ἡρῴδης",
+   "pass1": [
+    "Matt.13.53a",
+    "Matt.13.57a"
+   ],
+   "change": "split+join",
+   "reason": "One episode: the question 'Πόθεν τούτῳ' (13.54, 56) is answered by 'ἐσκανδαλίζοντο ἐν αὐτῷ' and the proverb (13.57); Pass 1 cut it at 13.57.",
+   "id": "Matt.13.54a"
+  },
+  {
+   "range": "14.1-14.2",
+   "point": "Herod the tetrarch, hearing of Jesus, says he is John the Baptist raised from the dead.",
+   "boundaryWording": "14.3 Ὁ γὰρ Ἡρῴδης κρατήσας τὸν",
+   "pass1": [
+    "Matt.14.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.1a"
+  },
+  {
+   "range": "14.3-14.5",
+   "point": "Herod had imprisoned John for saying his marriage to Herodias was unlawful, and wanted to kill him but feared the crowd.",
+   "boundaryWording": "14.6 ⸂γενεσίοις δὲ γενομένοις⸃ τοῦ Ἡρῴδου",
+   "pass1": [
+    "Matt.14.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.3a"
+  },
+  {
+   "range": "14.6-14.12",
+   "point": "At Herod's birthday, bound by his oath, Herod has John beheaded at the request of Herodias's daughter; John's disciples bury him and tell Jesus.",
+   "boundaryWording": "14.13 ⸂Ἀκούσας δὲ⸃ ὁ Ἰησοῦς ἀνεχώρησεν",
+   "pass1": [
+    "Matt.14.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.6a"
+  },
+  {
+   "range": "14.13-14.14",
+   "point": "Jesus withdraws to a desert place; the crowds follow and he has compassion and heals their sick.",
+   "boundaryWording": "14.15 ὀψίας δὲ γενομένης προσῆλθον αὐτῷ",
+   "pass1": [
+    "Matt.14.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.13a"
+  },
+  {
+   "range": "14.15-14.21",
+   "point": "Jesus feeds five thousand men from five loaves and two fish in a desert place.",
+   "boundaryWording": "14.22 Καὶ εὐθέως ἠνάγκασεν τοὺς μαθητὰς",
+   "pass1": [
+    "Matt.14.15a",
+    "Matt.14.19a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 cut the feeding between the command and the meal.",
+   "id": "Matt.14.15b"
+  },
+  {
+   "range": "14.22-14.27",
+   "point": "Jesus comes to the disciples walking on the sea and says 'Θαρσεῖτε, ἐγώ εἰμι'.",
+   "boundaryWording": "14.28 Ἀποκριθεὶς δὲ αὐτῷ ὁ Πέτρος",
+   "pass1": [
+    "Matt.14.22a",
+    "Matt.14.25a"
+   ],
+   "change": "join",
+   "reason": "14.22-24 is only the setting of 14.25-27.",
+   "id": "Matt.14.22b"
+  },
+  {
+   "range": "14.28-14.31",
+   "point": "Peter walks on the water at Jesus' word, sinks when he fears the wind, and is saved and rebuked for little faith.",
+   "boundaryWording": "14.32 καὶ ⸀ἀναβάντων αὐτῶν εἰς τὸ",
+   "pass1": [
+    "Matt.14.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.28a"
+  },
+  {
+   "range": "14.32-14.33",
+   "point": "When they enter the boat the wind ceases, and those in the boat worship him: 'Truly you are the Son of God'.",
+   "boundaryWording": "14.34 Καὶ διαπεράσαντες ἦλθον ⸂ἐπὶ τὴν",
+   "pass1": [
+    "Matt.14.32a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.32a"
+  },
+  {
+   "range": "14.34-14.36",
+   "point": "At Gennesaret all the sick are brought, and all who touch the fringe of his garment are healed.",
+   "boundaryWording": "15.1 Τότε προσέρχονται τῷ ⸀Ἰησοῦ ἀπὸ",
+   "pass1": [
+    "Matt.14.34a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.14.34a"
+  },
+  {
+   "range": "15.1-15.9",
+   "point": "Answering the charge about the tradition of the elders, Jesus shows they set aside God's command for their tradition, as Isaiah prophesied.",
+   "boundaryWording": "15.10 Καὶ προσκαλεσάμενος τὸν ὄχλον",
+   "pass1": [
+    "Matt.15.1a",
+    "Matt.15.3a",
+    "Matt.15.7a"
+   ],
+   "change": "join",
+   "reason": "The charge (15.2) and the answer (15.3-9) are one exchange; 15.7-9 is the end of the same answer.",
+   "id": "Matt.15.1b"
+  },
+  {
+   "range": "15.10-15.11",
+   "point": "Jesus tells the crowd that what goes into the mouth does not defile a person, but what comes out does.",
+   "boundaryWording": "15.12 Τότε προσελθόντες οἱ ⸀μαθηταὶ ⸀λέγουσιν",
+   "pass1": [
+    "Matt.15.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.15.10a"
+  },
+  {
+   "range": "15.12-15.14",
+   "point": "Told the Pharisees are offended, Jesus says every plant his Father did not plant will be uprooted; they are blind guides.",
+   "boundaryWording": "15.15 Ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν",
+   "pass1": [
+    "Matt.15.12a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.15.12a"
+  },
+  {
+   "range": "15.15-15.20",
+   "point": "Explaining to Peter, Jesus says the evils that come from the heart defile, not eating with unwashed hands.",
+   "boundaryWording": "15.21 Καὶ ἐξελθὼν ἐκεῖθεν ὁ Ἰησοῦς",
+   "pass1": [
+    "Matt.15.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.15.15a"
+  },
+  {
+   "range": "15.21-15.28",
+   "point": "A Canaanite woman's persistent plea is granted for her great faith.",
+   "boundaryWording": "15.29 Καὶ μεταβὰς ἐκεῖθεν",
+   "pass1": [
+    "Matt.15.21a",
+    "Matt.15.25a"
+   ],
+   "change": "join",
+   "reason": "One exchange cut in the middle; its point is stated at 15.28 'μεγάλη σου ἡ πίστις'.",
+   "id": "Matt.15.21b"
+  },
+  {
+   "range": "15.29-15.31",
+   "point": "On the mountain by the sea Jesus heals the mute, crippled, lame and blind, and the crowds glorify the God of Israel.",
+   "boundaryWording": "15.32 Ὁ δὲ Ἰησοῦς προσκαλεσάμενος τοὺς",
+   "pass1": [
+    "Matt.15.29a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.15.29a"
+  },
+  {
+   "range": "15.32-15.39",
+   "point": "Jesus feeds four thousand men from seven loaves and a few fish.",
+   "boundaryWording": "16.1 Καὶ προσελθόντες οἱ Φαρισαῖοι",
+   "pass1": [
+    "Matt.15.32a",
+    "Matt.15.35a"
+   ],
+   "change": "join",
+   "reason": "Pass 1 cut the second feeding between the dialogue and the meal.",
+   "id": "Matt.15.32b"
+  },
+  {
+   "range": "16.1-16.4",
+   "point": "To Pharisees and Sadducees testing him for a sign from heaven, Jesus says they cannot read the signs of the times and will get only the sign of Jonah.",
+   "boundaryWording": "16.5 Καὶ ἐλθόντες οἱ ⸀μαθηταὶ εἰς",
+   "pass1": [
+    "Matt.16.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.1a"
+  },
+  {
+   "range": "16.5-16.12",
+   "point": "Jesus warns against the leaven of the Pharisees and Sadducees, and the disciples come to understand it means their teaching.",
+   "boundaryWording": "16.13 Ἐλθὼν δὲ ὁ Ἰησοῦς εἰς τὰ μέρη Καισαρείας",
+   "pass1": [
+    "Matt.16.5a",
+    "Matt.16.9a"
+   ],
+   "change": "join",
+   "reason": "The warning (16.6) and its explanation (16.11-12) are one point; Pass 1 cut the rebuke in two.",
+   "id": "Matt.16.5b"
+  },
+  {
+   "range": "16.13-16.16",
+   "point": "Asked who people say the Son of Man is and who they say he is, Peter confesses 'You are the Christ, the Son of the living God'.",
+   "boundaryWording": "16.17 ⸂ἀποκριθεὶς δὲ⸃ ὁ Ἰησοῦς εἶπεν",
+   "pass1": [
+    "Matt.16.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.13a"
+  },
+  {
+   "range": "16.17-16.19",
+   "point": "Jesus blesses Peter, for the Father revealed this; on this rock he will build his church, and he will give Peter the keys of the kingdom.",
+   "boundaryWording": "16.20 τότε ⸀διεστείλατο τοῖς ⸀μαθηταῖς ἵνα",
+   "pass1": [
+    "Matt.16.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.17a"
+  },
+  {
+   "range": "16.20-16.20",
+   "point": "Jesus charges the disciples to tell no one that he is the Christ.",
+   "boundaryWording": "16.21 Ἀπὸ τότε ἤρξατο ⸂ὁ Ἰησοῦς⸃",
+   "pass1": [
+    "Matt.16.20a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.20a"
+  },
+  {
+   "range": "16.21-16.21",
+   "point": "From then on Jesus begins to show his disciples that he must suffer in Jerusalem, be killed, and be raised on the third day.",
+   "boundaryWording": "16.22 καὶ προσλαβόμενος αὐτὸν ὁ Πέτρος",
+   "pass1": [
+    "Matt.16.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.21a"
+  },
+  {
+   "range": "16.22-16.23",
+   "point": "Peter rebukes Jesus; Jesus calls him Satan and a stumbling block, for he sets his mind on human things, not God's.",
+   "boundaryWording": "16.24 Τότε ὁ Ἰησοῦς εἶπεν τοῖς",
+   "pass1": [
+    "Matt.16.22a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.22a"
+  },
+  {
+   "range": "16.24-16.26",
+   "point": "Whoever would follow Jesus must deny himself and take up his cross; losing life for his sake is finding it, and gaining the world is no gain if the soul is lost.",
+   "boundaryWording": "16.27 μέλλει γὰρ ὁ υἱὸς τοῦ",
+   "pass1": [
+    "Matt.16.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.24a"
+  },
+  {
+   "range": "16.27-16.28",
+   "point": "The Son of Man will come in his Father's glory and repay each according to his deeds; some standing there will see him coming in his kingdom.",
+   "boundaryWording": "17.1 Καὶ μεθ’ ἡμέρας ἓξ παραλαμβάνει",
+   "pass1": [
+    "Matt.16.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.16.27a"
+  },
+  {
+   "range": "17.1-17.8",
+   "point": "Jesus is transfigured before three disciples, and the voice from the cloud declares him the beloved Son to be heard.",
+   "boundaryWording": "17.9 Καὶ καταβαινόντων αὐτῶν",
+   "pass1": [
+    "Matt.17.1a",
+    "Matt.17.5a"
+   ],
+   "change": "join",
+   "reason": "'ἔτι αὐτοῦ λαλοῦντος' (17.5) joins the voice to Peter's words (17.4); one scene.",
+   "id": "Matt.17.1b"
+  },
+  {
+   "range": "17.9-17.9",
+   "point": "Coming down, Jesus commands them to tell the vision to no one until the Son of Man is raised from the dead.",
+   "boundaryWording": "17.10 καὶ ἐπηρώτησαν αὐτὸν οἱ ⸀μαθηταὶ",
+   "pass1": [
+    "Matt.17.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.9a"
+  },
+  {
+   "range": "17.10-17.13",
+   "point": "Elijah comes and restores all things, but Elijah has already come and was not recognised, as the Son of Man will suffer; they understood he meant John.",
+   "boundaryWording": "17.14 Καὶ ⸀ἐλθόντων πρὸς τὸν ὄχλον",
+   "pass1": [
+    "Matt.17.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.10a"
+  },
+  {
+   "range": "17.14-17.18",
+   "point": "Jesus heals an epileptic boy whom the disciples could not heal, rebuking a faithless and perverse generation.",
+   "boundaryWording": "17.19 Τότε προσελθόντες οἱ μαθηταὶ τῷ",
+   "pass1": [
+    "Matt.17.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.14a"
+  },
+  {
+   "range": "17.19-17.20",
+   "point": "The disciples could not cast it out because of little faith; faith like a mustard seed can move a mountain.",
+   "boundaryWording": "17.22 ⸀Συστρεφομένων δὲ αὐτῶν ἐν τῇ",
+   "pass1": [
+    "Matt.17.19a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.19a"
+  },
+  {
+   "range": "17.22-17.23",
+   "point": "In Galilee Jesus says the Son of Man will be handed over, killed, and raised on the third day, and the disciples are greatly grieved.",
+   "boundaryWording": "17.24 Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναοὺμ",
+   "pass1": [
+    "Matt.17.22a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.22a"
+  },
+  {
+   "range": "17.24-17.27",
+   "point": "Asked about the temple tax, Jesus says the sons are free, yet so as not to offend he provides a coin from a fish for himself and Peter.",
+   "boundaryWording": "18.1 Ἐν ἐκείνῃ τῇ ὥρᾳ προσῆλθον",
+   "pass1": [
+    "Matt.17.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.17.24a"
+  },
+  {
+   "range": "18.1-18.5",
+   "point": "Asked who is greatest in the kingdom, Jesus sets a child among them: whoever humbles himself like this child is greatest, and receiving such a child receives him.",
+   "boundaryWording": "18.6 Ὃς δ’ ἂν σκανδαλίσῃ ἕνα",
+   "pass1": [
+    "Matt.18.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.1a"
+  },
+  {
+   "range": "18.6-18.7",
+   "point": "Whoever causes one of these little ones who believe to stumble would be better drowned; woe to the one through whom stumbling comes.",
+   "boundaryWording": "18.8 Εἰ δὲ ἡ χείρ σου",
+   "pass1": [
+    "Matt.18.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.6a"
+  },
+  {
+   "range": "18.8-18.9",
+   "point": "Better to enter life maimed than to be thrown whole into the eternal fire; cut off what causes you to stumble.",
+   "boundaryWording": "18.10 Ὁρᾶτε μὴ καταφρονήσητε ἑνὸς τῶν",
+   "pass1": [
+    "Matt.18.8a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.8a"
+  },
+  {
+   "range": "18.10-18.14",
+   "point": "Do not despise one of these little ones: the Father does not will that one of them perish, as a man seeks the one straying sheep.",
+   "boundaryWording": "18.15 Ἐὰν δὲ ἁμαρτήσῃ",
+   "pass1": [
+    "Matt.18.10a",
+    "Matt.18.12a"
+   ],
+   "change": "join",
+   "reason": "Framed by 'ἑνὸς τῶν μικρῶν τούτων' (18.10) and 'ἓν τῶν μικρῶν τούτων' (18.14).",
+   "id": "Matt.18.10b"
+  },
+  {
+   "range": "18.15-18.17",
+   "point": "If a brother sins, reprove him alone, then with one or two witnesses, then tell the church; if he will not listen, treat him as a Gentile and tax collector.",
+   "boundaryWording": "18.18 ἀμὴν λέγω ὑμῖν, ὅσα ⸀ἐὰν",
+   "pass1": [
+    "Matt.18.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.15a"
+  },
+  {
+   "range": "18.18-18.20",
+   "point": "What the disciples bind or loose on earth is bound or loosed in heaven; where two or three gather in his name, he is among them.",
+   "boundaryWording": "18.21 Τότε προσελθὼν ⸂αὐτῷ ὁ Πέτρος",
+   "pass1": [
+    "Matt.18.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.18a"
+  },
+  {
+   "range": "18.21-18.22",
+   "point": "Asked how often to forgive a brother, Jesus says not seven times but seventy-seven times.",
+   "boundaryWording": "18.23 Διὰ τοῦτο ὡμοιώθη ἡ βασιλεία",
+   "pass1": [
+    "Matt.18.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.18.21a"
+  },
+  {
+   "range": "18.23-18.35",
+   "point": "The parable of the unforgiving servant: the Father will treat those who do not forgive from the heart as the master treated that servant.",
+   "boundaryWording": "19.1 Καὶ ἐγένετο ὅτε ἐτέλεσεν",
+   "pass1": [
+    "Matt.18.23a",
+    "Matt.18.28a",
+    "Matt.18.31a"
+   ],
+   "change": "join",
+   "reason": "One parable with its application (18.35 'Οὕτως καὶ ὁ πατήρ μου'), cut in three by Pass 1.",
+   "id": "Matt.18.23b"
+  },
+  {
+   "range": "19.1-19.2",
+   "point": "When Jesus finished these words he went from Galilee to Judea beyond the Jordan, and healed the crowds there.",
+   "boundaryWording": "19.3 Καὶ προσῆλθον ⸀αὐτῷ Φαρισαῖοι πειράζοντες",
+   "pass1": [
+    "Matt.19.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.1a"
+  },
+  {
+   "range": "19.3-19.9",
+   "point": "To the Pharisees' test on divorce Jesus answers from the beginning of creation that what God joined man must not separate, save for πορνεία.",
+   "boundaryWording": "19.10 Λέγουσιν αὐτῷ οἱ μαθηταί",
+   "pass1": [
+    "Matt.19.3a",
+    "Matt.19.7a"
+   ],
+   "change": "join",
+   "reason": "The objection 'Τί οὖν Μωϋσῆς ἐνετείλατο' (19.7) and answer belong to the one dispute.",
+   "id": "Matt.19.3b"
+  },
+  {
+   "range": "19.10-19.12",
+   "point": "To the disciples' objection that it is better not to marry, Jesus says not all can receive this word, but those to whom it is given, such as eunuchs for the kingdom.",
+   "boundaryWording": "19.13 Τότε ⸀προσηνέχθησαν αὐτῷ παιδία ἵνα",
+   "pass1": [
+    "Matt.19.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.10a"
+  },
+  {
+   "range": "19.13-19.15",
+   "point": "Jesus lets the children come to him, for to such belongs the kingdom of heaven, and lays hands on them.",
+   "boundaryWording": "19.16 Καὶ ἰδοὺ εἷς προσελθὼν ⸂αὐτῷ",
+   "pass1": [
+    "Matt.19.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.13a"
+  },
+  {
+   "range": "19.16-19.22",
+   "point": "A young man asks what good to do for eternal life; told to sell and follow, he goes away grieving.",
+   "boundaryWording": "19.23 Ὁ δὲ Ἰησοῦς εἶπεν τοῖς μαθηταῖς",
+   "pass1": [
+    "Matt.19.16a",
+    "Matt.19.20a"
+   ],
+   "change": "join",
+   "reason": "One exchange cut mid-dialogue.",
+   "id": "Matt.19.16b"
+  },
+  {
+   "range": "19.23-19.26",
+   "point": "It is hard for a rich man to enter the kingdom, but with God all things are possible.",
+   "boundaryWording": "19.27 Τότε ἀποκριθεὶς ὁ Πέτρος εἶπεν",
+   "pass1": [
+    "Matt.19.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.23a"
+  },
+  {
+   "range": "19.27-19.29",
+   "point": "To Peter's 'we have left everything', Jesus promises the twelve thrones in the renewal and to all who left everything a hundredfold and eternal life.",
+   "boundaryWording": "19.30 πολλοὶ δὲ ἔσονται πρῶτοι ἔσχατοι",
+   "pass1": [
+    "Matt.19.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.27a"
+  },
+  {
+   "range": "19.30-19.30",
+   "point": "Many who are first will be last, and the last first.",
+   "boundaryWording": "20.1 Ὁμοία γάρ ἐστιν ἡ βασιλεία",
+   "pass1": [
+    "Matt.19.30a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.19.30a"
+  },
+  {
+   "range": "20.1-20.16",
+   "point": "The parable of the vineyard labourers: the owner gives the last the same as the first, and the last will be first.",
+   "boundaryWording": "20.17 Καὶ ἀναβαίνων ὁ Ἰησοῦς",
+   "pass1": [
+    "Matt.20.1a",
+    "Matt.20.8a",
+    "Matt.20.13a"
+   ],
+   "change": "join",
+   "reason": "One parable with its conclusion 'οὕτως ἔσονται οἱ ἔσχατοι πρῶτοι' (20.16), cut in three.",
+   "id": "Matt.20.1b"
+  },
+  {
+   "range": "20.17-20.19",
+   "point": "Going up to Jerusalem, Jesus tells the twelve the Son of Man will be condemned, handed to the Gentiles, mocked, scourged, crucified, and raised on the third day.",
+   "boundaryWording": "20.20 Τότε προσῆλθεν αὐτῷ ἡ μήτηρ",
+   "pass1": [
+    "Matt.20.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.20.17a"
+  },
+  {
+   "range": "20.20-20.23",
+   "point": "The mother of Zebedee's sons asks for them the places at his right and left; they will drink his cup, but the places are for those prepared by the Father.",
+   "boundaryWording": "20.24 Καὶ ἀκούσαντες οἱ δέκα ἠγανάκτησαν",
+   "pass1": [
+    "Matt.20.20a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.20.20a"
+  },
+  {
+   "range": "20.24-20.28",
+   "point": "Among the disciples the great must be servant and the first slave, as the Son of Man came to serve and give his life a ransom for many.",
+   "boundaryWording": "20.29 Καὶ ἐκπορευομένων αὐτῶν ἀπὸ Ἰεριχὼ",
+   "pass1": [
+    "Matt.20.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.20.24a"
+  },
+  {
+   "range": "20.29-20.34",
+   "point": "Two blind men at Jericho cry to the son of David for mercy; moved with compassion Jesus touches their eyes, and they see and follow.",
+   "boundaryWording": "21.1 Καὶ ὅτε ἤγγισαν εἰς Ἱεροσόλυμα",
+   "pass1": [
+    "Matt.20.29a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.20.29a"
+  },
+  {
+   "range": "21.1-21.3",
+   "point": "Near Jerusalem Jesus sends two disciples to bring a donkey and a colt, saying 'The Lord has need of them'.",
+   "boundaryWording": "21.4 Τοῦτο ⸀δὲ γέγονεν ἵνα πληρωθῇ",
+   "pass1": [
+    "Matt.21.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.1a"
+  },
+  {
+   "range": "21.4-21.5",
+   "point": "This took place to fulfil the prophet's word: 'Say to the daughter of Zion: your king comes to you, gentle, mounted on a donkey'.",
+   "boundaryWording": "21.6 πορευθέντες δὲ οἱ μαθηταὶ καὶ",
+   "pass1": [
+    "Matt.21.4a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.4a"
+  },
+  {
+   "range": "21.6-21.9",
+   "point": "The disciples bring the animals; crowds spread garments and branches and cry 'Hosanna to the son of David; blessed is he who comes in the name of the Lord'.",
+   "boundaryWording": "21.10 καὶ εἰσελθόντος αὐτοῦ εἰς Ἱεροσόλυμα",
+   "pass1": [
+    "Matt.21.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.6a"
+  },
+  {
+   "range": "21.10-21.11",
+   "point": "The whole city is shaken and asks who this is; the crowds say he is the prophet Jesus from Nazareth of Galilee.",
+   "boundaryWording": "21.12 Καὶ εἰσῆλθεν ⸀Ἰησοῦς εἰς τὸ",
+   "pass1": [
+    "Matt.21.10a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.10a"
+  },
+  {
+   "range": "21.12-21.13",
+   "point": "Jesus drives the sellers from the temple: it is written that his house shall be a house of prayer, but they make it a den of robbers.",
+   "boundaryWording": "21.14 Καὶ προσῆλθον αὐτῷ ⸂τυφλοὶ καὶ",
+   "pass1": [
+    "Matt.21.12a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.12a"
+  },
+  {
+   "range": "21.14-21.17",
+   "point": "Jesus heals the blind and lame in the temple and, to the indignant chief priests, defends the children's Hosanna from Psalm 8.",
+   "boundaryWording": "21.18 ⸀Πρωῒ δὲ ⸀ἐπανάγων εἰς τὴν",
+   "pass1": [
+    "Matt.21.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.14a"
+  },
+  {
+   "range": "21.18-21.20",
+   "point": "Finding only leaves, Jesus curses a fig tree, which withers at once.",
+   "boundaryWording": "21.21 ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν",
+   "pass1": [
+    "Matt.21.18a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.18a"
+  },
+  {
+   "range": "21.21-21.22",
+   "point": "With faith and without doubting the disciples could do this and move a mountain; whatever they ask in prayer believing they will receive.",
+   "boundaryWording": "21.23 Καὶ ⸂ἐλθόντος αὐτοῦ⸃ εἰς τὸ",
+   "pass1": [
+    "Matt.21.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.21a"
+  },
+  {
+   "range": "21.23-21.27",
+   "point": "Asked by what authority he acts, Jesus asks whether John's baptism was from heaven or from men; they cannot answer, and he does not tell them.",
+   "boundaryWording": "21.28 Τί δὲ ὑμῖν δοκεῖ; ἄνθρωπος",
+   "pass1": [
+    "Matt.21.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.23a"
+  },
+  {
+   "range": "21.28-21.32",
+   "point": "The parable of two sons: tax collectors and prostitutes go into the kingdom before the leaders, for they believed John and the leaders did not repent.",
+   "boundaryWording": "21.33 Ἄλλην παραβολὴν ἀκούσατε. ⸀Ἄνθρωπος ἦν",
+   "pass1": [
+    "Matt.21.28a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.28a"
+  },
+  {
+   "range": "21.33-21.41",
+   "point": "The parable of the tenants who killed the servants and the son, and the hearers' own verdict.",
+   "boundaryWording": "21.42 Λέγει αὐτοῖς ὁ Ἰησοῦς· Οὐδέποτε ἀνέγνωτε",
+   "pass1": [
+    "Matt.21.33a",
+    "Matt.21.37a"
+   ],
+   "change": "join",
+   "reason": "The parable was cut before its climax (the son).",
+   "id": "Matt.21.33b"
+  },
+  {
+   "range": "21.42-21.44",
+   "point": "Jesus cites the stone the builders rejected and says the kingdom of God will be taken from them and given to a nation producing its fruits.",
+   "boundaryWording": "21.45 Καὶ ἀκούσαντες οἱ ἀρχιερεῖς καὶ",
+   "pass1": [
+    "Matt.21.42a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.42a"
+  },
+  {
+   "range": "21.45-21.46",
+   "point": "The chief priests and Pharisees perceive that the parables are about them, but fear to seize him because the crowds hold him a prophet.",
+   "boundaryWording": "22.1 Καὶ ἀποκριθεὶς ὁ Ἰησοῦς πάλιν",
+   "pass1": [
+    "Matt.21.45a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.21.45a"
+  },
+  {
+   "range": "22.1-22.10",
+   "point": "The kingdom is like a king's wedding feast: the invited refused and were destroyed, and others were gathered from the roads.",
+   "boundaryWording": "22.11 εἰσελθὼν δὲ ὁ βασιλεὺς θεάσασθαι",
+   "pass1": [
+    "Matt.22.1a",
+    "Matt.22.4a",
+    "Matt.22.8a"
+   ],
+   "change": "join",
+   "reason": "The invitation story was cut in three; the guest without a garment (22.11-14) makes a further point and stays apart.",
+   "id": "Matt.22.1b"
+  },
+  {
+   "range": "22.11-22.14",
+   "point": "A guest without a wedding garment is bound and cast into outer darkness, for many are called but few chosen.",
+   "boundaryWording": "22.15 Τότε πορευθέντες οἱ Φαρισαῖοι συμβούλιον",
+   "pass1": [
+    "Matt.22.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.22.11a"
+  },
+  {
+   "range": "22.15-22.22",
+   "point": "The Pharisees try to trap Jesus over tax to Caesar; he answers 'Ἀπόδοτε ... τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ'.",
+   "boundaryWording": "22.23 Ἐν ἐκείνῃ τῇ ἡμέρᾳ προσῆλθον αὐτῷ Σαδδουκαῖοι",
+   "pass1": [
+    "Matt.22.15a",
+    "Matt.22.18a"
+   ],
+   "change": "join",
+   "reason": "Question and answer of one exchange.",
+   "id": "Matt.22.15b"
+  },
+  {
+   "range": "22.23-22.33",
+   "point": "Jesus answers the Sadducees: they know neither the Scriptures nor God's power; God is God of the living.",
+   "boundaryWording": "22.34 Οἱ δὲ Φαρισαῖοι ἀκούσαντες",
+   "pass1": [
+    "Matt.22.23a",
+    "Matt.22.29a"
+   ],
+   "change": "join",
+   "reason": "Question and answer of one exchange.",
+   "id": "Matt.22.23b"
+  },
+  {
+   "range": "22.34-22.40",
+   "point": "Asked which is the great commandment, Jesus names love of God with all one's heart as first and love of neighbour as second; on these hang the Law and the Prophets.",
+   "boundaryWording": "22.41 Συνηγμένων δὲ τῶν Φαρισαίων ἐπηρώτησεν",
+   "pass1": [
+    "Matt.22.34a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.22.34a"
+  },
+  {
+   "range": "22.41-22.46",
+   "point": "Jesus asks whose son the Christ is; if David in the Spirit calls him Lord, how is he his son? No one dares question him further.",
+   "boundaryWording": "23.1 Τότε ὁ Ἰησοῦς ἐλάλησεν τοῖς",
+   "pass1": [
+    "Matt.22.41a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.22.41a"
+  },
+  {
+   "range": "23.1-23.7",
+   "point": "The scribes and Pharisees sit on Moses' seat: do what they say, not what they do, for they do their works to be seen.",
+   "boundaryWording": "23.8 ὑμεῖς δὲ μὴ κληθῆτε· Ῥαββί",
+   "pass1": [
+    "Matt.23.1a",
+    "Matt.23.4a"
+   ],
+   "change": "join",
+   "reason": "23.4-7 develops 23.3 'λέγουσιν γὰρ καὶ οὐ ποιοῦσιν'.",
+   "id": "Matt.23.1b"
+  },
+  {
+   "range": "23.8-23.12",
+   "point": "The disciples are not to be called Rabbi, father or instructor, for they have one teacher, one Father, one instructor, the Christ; the greatest must serve.",
+   "boundaryWording": "23.13 Οὐαὶ ⸀δὲ ὑμῖν, γραμματεῖς καὶ",
+   "pass1": [
+    "Matt.23.8a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.8a"
+  },
+  {
+   "range": "23.13-23.13",
+   "point": "Woe to scribes and Pharisees, hypocrites, who shut the kingdom of heaven against people.",
+   "boundaryWording": "23.15 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι",
+   "pass1": [
+    "Matt.23.13a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.13a"
+  },
+  {
+   "range": "23.15-23.15",
+   "point": "Woe to them who travel to make one proselyte and make him twice as much a son of Gehenna.",
+   "boundaryWording": "23.16 Οὐαὶ ὑμῖν, ὁδηγοὶ τυφλοὶ οἱ",
+   "pass1": [
+    "Matt.23.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.15a"
+  },
+  {
+   "range": "23.16-23.22",
+   "point": "Woe to the blind guides whose rules on oaths invert what is greater: one swearing by altar, temple or heaven swears by God.",
+   "boundaryWording": "23.23 Οὐαὶ ὑμῖν ... ὅτι ἀποδεκατοῦτε",
+   "pass1": [
+    "Matt.23.16a",
+    "Matt.23.20a"
+   ],
+   "change": "join",
+   "reason": "One woe; 23.20-22 is its conclusion ('ὁ οὖν ὀμόσας').",
+   "id": "Matt.23.16b"
+  },
+  {
+   "range": "23.23-23.24",
+   "point": "Woe to them who tithe herbs but neglect the weightier matters of the Law: justice, mercy and faithfulness.",
+   "boundaryWording": "23.25 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι",
+   "pass1": [
+    "Matt.23.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.23a"
+  },
+  {
+   "range": "23.25-23.26",
+   "point": "Woe to them who clean the outside of the cup while inside it is full of greed; clean the inside first.",
+   "boundaryWording": "23.27 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι",
+   "pass1": [
+    "Matt.23.25a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.25a"
+  },
+  {
+   "range": "23.27-23.28",
+   "point": "Woe to them who are like whitewashed tombs, outwardly righteous and inwardly full of hypocrisy and lawlessness.",
+   "boundaryWording": "23.29 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι",
+   "pass1": [
+    "Matt.23.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.27a"
+  },
+  {
+   "range": "23.29-23.33",
+   "point": "Woe to them who build the prophets' tombs while showing they are sons of the prophets' murderers; they will not escape the judgement of Gehenna.",
+   "boundaryWording": "23.34 διὰ τοῦτο ἰδοὺ ἐγὼ ἀποστέλλω",
+   "pass1": [
+    "Matt.23.29a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.29a"
+  },
+  {
+   "range": "23.34-23.36",
+   "point": "Jesus sends prophets, wise men and scribes whom they will kill, so that all righteous blood from Abel to Zechariah comes on this generation.",
+   "boundaryWording": "23.37 Ἰερουσαλὴμ Ἰερουσαλήμ, ἡ ⸀ἀποκτείνουσα τοὺς",
+   "pass1": [
+    "Matt.23.34a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.34a"
+  },
+  {
+   "range": "23.37-23.39",
+   "point": "Jesus laments over Jerusalem that killed the prophets and would not be gathered; their house is left desolate until they say 'Blessed is he who comes in the name of the Lord'.",
+   "boundaryWording": "24.1 Καὶ ἐξελθὼν ὁ Ἰησοῦς ⸂ἀπὸ",
+   "pass1": [
+    "Matt.23.37a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.23.37a"
+  },
+  {
+   "range": "24.1-24.2",
+   "point": "As the disciples point out the temple buildings, Jesus says not one stone will be left on another.",
+   "boundaryWording": "24.3 Καθημένου δὲ αὐτοῦ ἐπὶ τοῦ",
+   "pass1": [
+    "Matt.24.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.1a"
+  },
+  {
+   "range": "24.3-24.5",
+   "point": "Asked privately when these things will be and the sign of his coming and the end of the age, Jesus warns them not to be led astray by those claiming to be the Christ.",
+   "boundaryWording": "24.6 μελλήσετε δὲ ἀκούειν πολέμους καὶ",
+   "pass1": [
+    "Matt.24.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.3a"
+  },
+  {
+   "range": "24.6-24.8",
+   "point": "Wars, famines and earthquakes must happen but are not yet the end; they are the beginning of birth pains.",
+   "boundaryWording": "24.9 Τότε παραδώσουσιν ὑμᾶς εἰς θλῖψιν",
+   "pass1": [
+    "Matt.24.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.6a"
+  },
+  {
+   "range": "24.9-24.14",
+   "point": "Disciples will be handed over and hated by all nations, many will fall away and love grow cold, but whoever endures will be saved, and the gospel will be preached to all nations before the end.",
+   "boundaryWording": "24.15 Ὅταν οὖν ἴδητε τὸ βδέλυγμα",
+   "pass1": [
+    "Matt.24.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.9a"
+  },
+  {
+   "range": "24.15-24.20",
+   "point": "When they see the abomination of desolation spoken of by Daniel standing in the holy place, those in Judea must flee at once.",
+   "boundaryWording": "24.21 ἔσται γὰρ τότε θλῖψις μεγάλη",
+   "pass1": [
+    "Matt.24.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.15a"
+  },
+  {
+   "range": "24.21-24.22",
+   "point": "Then there will be great tribulation unequalled since the beginning, and the days will be cut short for the elect's sake.",
+   "boundaryWording": "24.23 τότε ἐάν τις ὑμῖν εἴπῃ·",
+   "pass1": [
+    "Matt.24.21a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.21a"
+  },
+  {
+   "range": "24.23-24.28",
+   "point": "Do not believe claims that the Christ is here or there, for false christs will show signs; the coming of the Son of Man will be like lightning.",
+   "boundaryWording": "24.29 Εὐθέως δὲ μετὰ τὴν θλῖψιν",
+   "pass1": [
+    "Matt.24.23a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.23a"
+  },
+  {
+   "range": "24.29-24.31",
+   "point": "After that tribulation the heavenly bodies will fail, all tribes will see the Son of Man coming on the clouds with power and glory, and his angels will gather his elect.",
+   "boundaryWording": "24.32 Ἀπὸ δὲ τῆς συκῆς μάθετε",
+   "pass1": [
+    "Matt.24.29a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.29a"
+  },
+  {
+   "range": "24.32-24.35",
+   "point": "Learn from the fig tree: when they see all these things he is near; this generation will not pass until all these things happen, and his words will not pass away.",
+   "boundaryWording": "24.36 Περὶ δὲ τῆς ἡμέρας ἐκείνης",
+   "pass1": [
+    "Matt.24.32a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.32a"
+  },
+  {
+   "range": "24.36-24.36",
+   "point": "No one knows that day and hour, not the angels nor the Son, but the Father only.",
+   "boundaryWording": "24.37 ὥσπερ ⸀γὰρ αἱ ἡμέραι τοῦ",
+   "pass1": [
+    "Matt.24.36a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.36a"
+  },
+  {
+   "range": "24.37-24.41",
+   "point": "The coming of the Son of Man will be like the days of Noah, when people did not know until the flood took them; one will be taken and one left.",
+   "boundaryWording": "24.42 γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε",
+   "pass1": [
+    "Matt.24.37a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.37a"
+  },
+  {
+   "range": "24.42-24.44",
+   "point": "Keep watch and be ready, for you do not know the day or hour of your Lord's coming, as a householder does not know when the thief comes.",
+   "boundaryWording": "24.45 Τίς ἄρα ἐστὶν ὁ πιστὸς",
+   "pass1": [
+    "Matt.24.42a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.24.42a"
+  },
+  {
+   "range": "24.45-24.51",
+   "point": "The faithful servant found doing his master's will is set over all; the wicked servant is cut off with the hypocrites.",
+   "boundaryWording": "25.1 Τότε ὁμοιωθήσεται ἡ βασιλεία",
+   "pass1": [
+    "Matt.24.45a",
+    "Matt.24.48a"
+   ],
+   "change": "join",
+   "reason": "One parable with two outcomes, cut in two by Pass 1.",
+   "id": "Matt.24.45b"
+  },
+  {
+   "range": "25.1-25.13",
+   "point": "The parable of the ten virgins: be ready, for you do not know the day or the hour.",
+   "boundaryWording": "25.14 Ὥσπερ γὰρ ἄνθρωπος ἀποδημῶν",
+   "pass1": [
+    "Matt.25.1a",
+    "Matt.25.6a",
+    "Matt.25.10a"
+   ],
+   "change": "join",
+   "reason": "One parable with its conclusion (25.13), cut in three.",
+   "id": "Matt.25.1b"
+  },
+  {
+   "range": "25.14-25.30",
+   "point": "The parable of the talents: faithful servants enter the master's joy; the worthless one is cast out.",
+   "boundaryWording": "25.31 Ὅταν δὲ ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου",
+   "pass1": [
+    "Matt.25.14a",
+    "Matt.25.19a",
+    "Matt.25.24a"
+   ],
+   "change": "join",
+   "reason": "One parable cut in three.",
+   "id": "Matt.25.14b"
+  },
+  {
+   "range": "25.31-25.46",
+   "point": "When the Son of Man comes in glory he will separate all nations; what was done or not done to the least of his brothers was done or not done to him.",
+   "boundaryWording": "26.1 Καὶ ἐγένετο ὅτε ἐτέλεσεν",
+   "pass1": [
+    "Matt.25.31a",
+    "Matt.25.34a",
+    "Matt.25.37a",
+    "Matt.25.41a",
+    "Matt.25.44a"
+   ],
+   "change": "join",
+   "reason": "One scene of judgement in matching halves, cut in five.",
+   "id": "Matt.25.31b"
+  },
+  {
+   "range": "26.1-26.2",
+   "point": "When Jesus finished all these words he told his disciples that in two days the Son of Man would be handed over to be crucified.",
+   "boundaryWording": "26.3 Τότε συνήχθησαν οἱ ⸀ἀρχιερεῖς καὶ",
+   "pass1": [
+    "Matt.26.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.1a"
+  },
+  {
+   "range": "26.3-26.5",
+   "point": "The chief priests and elders gathered in Caiaphas's court plot to seize Jesus by stealth and kill him, but not during the feast.",
+   "boundaryWording": "26.6 Τοῦ δὲ Ἰησοῦ γενομένου ἐν",
+   "pass1": [
+    "Matt.26.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.3a"
+  },
+  {
+   "range": "26.6-26.13",
+   "point": "At Bethany a woman anoints Jesus; against the disciples' objection he calls it a good work done for his burial.",
+   "boundaryWording": "26.14 Τότε πορευθεὶς εἷς τῶν δώδεκα",
+   "pass1": [
+    "Matt.26.6a",
+    "Matt.26.10a"
+   ],
+   "change": "join",
+   "reason": "Objection and answer of one scene.",
+   "id": "Matt.26.6b"
+  },
+  {
+   "range": "26.14-26.16",
+   "point": "Judas goes to the chief priests, is paid thirty pieces of silver, and seeks an opportunity to hand Jesus over.",
+   "boundaryWording": "26.17 Τῇ δὲ πρώτῃ τῶν ἀζύμων",
+   "pass1": [
+    "Matt.26.14a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.14a"
+  },
+  {
+   "range": "26.17-26.19",
+   "point": "The disciples prepare the Passover as Jesus directs, for he says 'My time is near'.",
+   "boundaryWording": "26.20 Ὀψίας δὲ γενομένης ἀνέκειτο μετὰ",
+   "pass1": [
+    "Matt.26.17a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.17a"
+  },
+  {
+   "range": "26.20-26.25",
+   "point": "At the meal Jesus announces that one of the twelve will hand him over, and Judas is answered 'Σὺ εἶπας'.",
+   "boundaryWording": "26.26 Ἐσθιόντων δὲ αὐτῶν",
+   "pass1": [
+    "Matt.26.20a",
+    "Matt.26.23a",
+    "Matt.26.25a"
+   ],
+   "change": "join",
+   "reason": "One exchange cut in three.",
+   "id": "Matt.26.20b"
+  },
+  {
+   "range": "26.26-26.30",
+   "point": "Jesus gives the bread as his body and the cup as his blood of the covenant poured out for many for forgiveness of sins.",
+   "boundaryWording": "26.31 Τότε λέγει αὐτοῖς ὁ Ἰησοῦς",
+   "pass1": [
+    "Matt.26.26a",
+    "Matt.26.27a",
+    "Matt.26.29a"
+   ],
+   "change": "join",
+   "reason": "Bread, cup and vow are one act at one meal; 26.30 (hymn and going out) closes it (boundary doubt recorded).",
+   "id": "Matt.26.26b"
+  },
+  {
+   "range": "26.31-26.35",
+   "point": "Jesus foretells from Scripture that all will fall away and that Peter will deny him three times; they protest.",
+   "boundaryWording": "26.36 Τότε ἔρχεται μετ’ αὐτῶν",
+   "pass1": [
+    "Matt.26.31a",
+    "Matt.26.33a"
+   ],
+   "change": "join",
+   "reason": "Prediction and protest are one exchange.",
+   "id": "Matt.26.31b"
+  },
+  {
+   "range": "26.36-26.46",
+   "point": "In Gethsemane Jesus prays three times that the Father's will be done, while the disciples sleep.",
+   "boundaryWording": "26.47 Καὶ ἔτι αὐτοῦ λαλοῦντος",
+   "pass1": [
+    "Matt.26.36a",
+    "Matt.26.39a",
+    "Matt.26.40a",
+    "Matt.26.42a",
+    "Matt.26.45a"
+   ],
+   "change": "join",
+   "reason": "One scene with a threefold prayer ('ἐκ τρίτου', 26.44), cut in five.",
+   "id": "Matt.26.36b"
+  },
+  {
+   "range": "26.47-26.50",
+   "point": "Judas comes with a crowd from the chief priests and elders, kisses Jesus as the sign, and they seize him.",
+   "boundaryWording": "26.51 καὶ ἰδοὺ εἷς τῶν μετὰ",
+   "pass1": [
+    "Matt.26.47a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.47a"
+  },
+  {
+   "range": "26.51-26.54",
+   "point": "When one of his followers strikes with a sword, Jesus forbids it: he could call twelve legions of angels, but the Scriptures must be fulfilled.",
+   "boundaryWording": "26.55 ἐν ἐκείνῃ τῇ ὥρᾳ εἶπεν",
+   "pass1": [
+    "Matt.26.51a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.51a"
+  },
+  {
+   "range": "26.55-26.56",
+   "point": "Jesus tells the crowds he taught daily in the temple unseized; all this happened to fulfil the writings of the prophets, and the disciples all flee.",
+   "boundaryWording": "26.57 Οἱ δὲ κρατήσαντες τὸν Ἰησοῦν",
+   "pass1": [
+    "Matt.26.55a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.55a"
+  },
+  {
+   "range": "26.57-26.58",
+   "point": "Jesus is led to Caiaphas where the scribes and elders gather, and Peter follows at a distance into the courtyard.",
+   "boundaryWording": "26.59 οἱ δὲ ἀρχιερεῖς ⸀καὶ τὸ",
+   "pass1": [
+    "Matt.26.57a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.57a"
+  },
+  {
+   "range": "26.59-26.61",
+   "point": "The council seeks false testimony to put Jesus to death; at last two report that he said he could destroy the temple and rebuild it in three days.",
+   "boundaryWording": "26.62 καὶ ἀναστὰς ὁ ἀρχιερεὺς εἶπεν",
+   "pass1": [
+    "Matt.26.59a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.59a"
+  },
+  {
+   "range": "26.62-26.64",
+   "point": "Put under oath by the high priest to say whether he is the Christ, the Son of God, Jesus answers 'You have said so' and that they will see the Son of Man seated at the right hand of power and coming on the clouds.",
+   "boundaryWording": "26.65 τότε ὁ ἀρχιερεὺς διέρρηξεν τὰ",
+   "pass1": [
+    "Matt.26.62a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.62a"
+  },
+  {
+   "range": "26.65-26.68",
+   "point": "The high priest calls it blasphemy, the council declares him deserving death, and they spit on and strike him, mocking 'Prophesy to us, Christ'.",
+   "boundaryWording": "26.69 Ὁ δὲ Πέτρος ⸂ἐκάθητο ἔξω⸃",
+   "pass1": [
+    "Matt.26.65a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.26.65a"
+  },
+  {
+   "range": "26.69-26.75",
+   "point": "Peter denies Jesus three times and weeps when the cock crows.",
+   "boundaryWording": "27.1 Πρωΐας δὲ γενομένης",
+   "pass1": [
+    "Matt.26.69a",
+    "Matt.26.73a"
+   ],
+   "change": "join",
+   "reason": "Three denials ('πάλιν', 26.72) are one point, completed by 26.75 'ἐμνήσθη ὁ Πέτρος'.",
+   "id": "Matt.26.69b"
+  },
+  {
+   "range": "27.1-27.2",
+   "point": "In the morning the chief priests and elders take counsel to put Jesus to death and hand him over bound to Pilate the governor.",
+   "boundaryWording": "27.3 Τότε ἰδὼν Ἰούδας ὁ ⸀παραδιδοὺς",
+   "pass1": [
+    "Matt.27.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.1a"
+  },
+  {
+   "range": "27.3-27.5",
+   "point": "Seeing Jesus condemned, Judas regrets, returns the silver confessing he betrayed innocent blood, throws it into the temple and hangs himself.",
+   "boundaryWording": "27.6 οἱ δὲ ἀρχιερεῖς λαβόντες τὰ",
+   "pass1": [
+    "Matt.27.3a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.3a"
+  },
+  {
+   "range": "27.6-27.8",
+   "point": "The chief priests use the blood money to buy the potter's field for burying strangers, called the Field of Blood to this day.",
+   "boundaryWording": "27.9 τότε ἐπληρώθη τὸ ῥηθὲν διὰ",
+   "pass1": [
+    "Matt.27.6a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.6a"
+  },
+  {
+   "range": "27.9-27.10",
+   "point": "This fulfilled what was spoken through Jeremiah the prophet about the thirty pieces of silver given for the potter's field.",
+   "boundaryWording": "27.11 Ὁ δὲ Ἰησοῦς ⸀ἐστάθη ἔμπροσθεν",
+   "pass1": [
+    "Matt.27.9a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.9a"
+  },
+  {
+   "range": "27.11-27.14",
+   "point": "Asked by Pilate whether he is king of the Jews, Jesus says 'You say so' and otherwise answers nothing, so that the governor marvels.",
+   "boundaryWording": "27.15 Κατὰ δὲ ἑορτὴν εἰώθει ὁ",
+   "pass1": [
+    "Matt.27.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.11a"
+  },
+  {
+   "range": "27.15-27.18",
+   "point": "Pilate offers to release Jesus Barabbas or Jesus called Christ, knowing the leaders handed Jesus over out of envy.",
+   "boundaryWording": "27.19 Καθημένου δὲ αὐτοῦ ἐπὶ τοῦ",
+   "pass1": [
+    "Matt.27.15a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.15a"
+  },
+  {
+   "range": "27.19-27.19",
+   "point": "Pilate's wife sends word to have nothing to do with that righteous man, for she suffered much in a dream because of him.",
+   "boundaryWording": "27.20 Οἱ δὲ ἀρχιερεῖς καὶ οἱ",
+   "pass1": [
+    "Matt.27.19a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.19a"
+  },
+  {
+   "range": "27.20-27.23",
+   "point": "Persuaded by the chief priests and elders, the crowds ask for Barabbas and cry for Jesus to be crucified.",
+   "boundaryWording": "27.24 ἰδὼν δὲ ὁ Πιλᾶτος ὅτι",
+   "pass1": [
+    "Matt.27.20a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.20a"
+  },
+  {
+   "range": "27.24-27.26",
+   "point": "Pilate washes his hands declaring himself innocent of this blood; all the people say 'His blood be on us and on our children', and Pilate hands Jesus over to be crucified.",
+   "boundaryWording": "27.27 Τότε οἱ στρατιῶται τοῦ ἡγεμόνος",
+   "pass1": [
+    "Matt.27.24a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.24a"
+  },
+  {
+   "range": "27.27-27.31",
+   "point": "The soldiers mock Jesus as king of the Jews with a scarlet robe, a crown of thorns and a reed, then lead him away to crucify him.",
+   "boundaryWording": "27.32 Ἐξερχόμενοι δὲ εὗρον ἄνθρωπον Κυρηναῖον",
+   "pass1": [
+    "Matt.27.27a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.27a"
+  },
+  {
+   "range": "27.32-27.34",
+   "point": "Simon of Cyrene is compelled to carry the cross to Golgotha, where Jesus tastes and refuses wine mixed with gall.",
+   "boundaryWording": "27.35 σταυρώσαντες δὲ αὐτὸν διεμερίσαντο τὰ",
+   "pass1": [
+    "Matt.27.32a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.32a"
+  },
+  {
+   "range": "27.35-27.38",
+   "point": "They crucify Jesus, divide his garments by lot, set over him the charge 'This is Jesus the King of the Jews', and crucify two robbers with him.",
+   "boundaryWording": "27.39 οἱ δὲ παραπορευόμενοι ἐβλασφήμουν αὐτὸν",
+   "pass1": [
+    "Matt.27.35a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.35a"
+  },
+  {
+   "range": "27.39-27.44",
+   "point": "Passers-by, chief priests and robbers mock him: if he is the Son of God let him save himself and come down; he trusted in God, let God deliver him.",
+   "boundaryWording": "27.45 Ἀπὸ δὲ ἕκτης ὥρας σκότος",
+   "pass1": [
+    "Matt.27.39a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.39a"
+  },
+  {
+   "range": "27.45-27.49",
+   "point": "After darkness from the sixth to the ninth hour Jesus cries 'Eli, Eli, lema sabachthani' and bystanders think he calls Elijah.",
+   "boundaryWording": "27.50 ὁ δὲ Ἰησοῦς πάλιν κράξας",
+   "pass1": [
+    "Matt.27.45a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.45a"
+  },
+  {
+   "range": "27.50-27.53",
+   "point": "Jesus cries out and yields his spirit; the temple curtain is torn, the earth shakes, and tombs open and saints are raised.",
+   "boundaryWording": "27.54 Ὁ δὲ ἑκατόνταρχος καὶ οἱ",
+   "pass1": [
+    "Matt.27.50a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.50a"
+  },
+  {
+   "range": "27.54-27.54",
+   "point": "The centurion and those with him, seeing the earthquake, fear greatly and say 'Truly this was the Son of God'.",
+   "boundaryWording": "27.55 Ἦσαν δὲ ἐκεῖ γυναῖκες πολλαὶ",
+   "pass1": [
+    "Matt.27.54a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.54a"
+  },
+  {
+   "range": "27.55-27.56",
+   "point": "Many women who followed and served Jesus from Galilee watch from afar, among them Mary Magdalene, Mary the mother of James and Joseph, and the mother of Zebedee's sons.",
+   "boundaryWording": "27.57 Ὀψίας δὲ γενομένης ἦλθεν ἄνθρωπος",
+   "pass1": [
+    "Matt.27.55a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.55a"
+  },
+  {
+   "range": "27.57-27.61",
+   "point": "Joseph of Arimathea, a rich disciple, obtains the body from Pilate and lays it in his new tomb with a great stone, while the two Marys sit opposite.",
+   "boundaryWording": "27.62 Τῇ δὲ ἐπαύριον, ἥτις ἐστὶν",
+   "pass1": [
+    "Matt.27.57a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.57a"
+  },
+  {
+   "range": "27.62-27.66",
+   "point": "The chief priests and Pharisees, recalling his words about rising after three days, have Pilate's guard seal the tomb.",
+   "boundaryWording": "28.1 Ὀψὲ δὲ σαββάτων, τῇ ἐπιφωσκούσῃ",
+   "pass1": [
+    "Matt.27.62a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.27.62a"
+  },
+  {
+   "range": "28.1-28.4",
+   "point": "At dawn after the sabbath the two Marys come to the tomb; an angel of the Lord descends in an earthquake, rolls back the stone, and the guards become as dead.",
+   "boundaryWording": "28.5 ἀποκριθεὶς δὲ ὁ ἄγγελος εἶπεν",
+   "pass1": [
+    "Matt.28.1a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.28.1a"
+  },
+  {
+   "range": "28.5-28.7",
+   "point": "The angel tells the women not to fear: Jesus is not here but has been raised as he said, and goes before the disciples to Galilee.",
+   "boundaryWording": "28.8 καὶ ⸀ἀπελθοῦσαι ταχὺ ἀπὸ τοῦ",
+   "pass1": [
+    "Matt.28.5a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.28.5a"
+  },
+  {
+   "range": "28.8-28.10",
+   "point": "The women run with fear and great joy; Jesus meets them, they worship him, and he sends them to tell his brothers to go to Galilee.",
+   "boundaryWording": "28.11 Πορευομένων δὲ αὐτῶν ἰδού τινες",
+   "pass1": [
+    "Matt.28.8a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.28.8a"
+  },
+  {
+   "range": "28.11-28.15",
+   "point": "The chief priests bribe the guards to say the disciples stole the body, and that story is spread among the Jews to this day.",
+   "boundaryWording": "28.16 Οἱ δὲ ἕνδεκα μαθηταὶ ἐπορεύθησαν",
+   "pass1": [
+    "Matt.28.11a"
+   ],
+   "change": "unchanged",
+   "reason": "",
+   "id": "Matt.28.11a"
+  },
+  {
+   "range": "28.16-28.20",
+   "point": "On the mountain in Galilee the risen Jesus, given all authority, sends the eleven to make disciples of all nations, and promises to be with them.",
+   "boundaryWording": "(end of book)",
+   "pass1": [
+    "Matt.28.16a",
+    "Matt.28.18a"
+   ],
+   "change": "join",
+   "reason": "28.16-17 is the setting of the commission 28.18-20.",
+   "id": "Matt.28.16b"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Matt.S1",
+   "range": "1.1-4.16",
+   "parent": null,
+   "boundaryWording": "4.17 Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς κηρύσσειν",
+   "speakers": "narrator; angel of the Lord; magi; Herod; chief priests and scribes; John; voice from heaven; the devil; Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To show who Jesus is before he begins to preach: son of David and Abraham, conceived from the Holy Spirit, named Saviour and Emmanuel, the Son declared from heaven, proved obedient under testing.",
+     "basis": "stated",
+     "evidence": "1.1 'υἱοῦ Δαυὶδ υἱοῦ Ἀβραάμ'; 1.21 'σώσει τὸν λαὸν αὐτοῦ'; 1.23; 3.17 'ὁ υἱός μου ὁ ἀγαπητός'; 4.3-10."
+    },
+    "towardFirstAudience": {
+     "statement": "To show readers who knew the Scriptures that the events of Jesus' origin happened as the prophets had spoken.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that. The five fulfilment and 'it is written' formulae of 1.22-2.23 and 4.14 carry the claim."
+    },
+    "withinWhole": {
+     "statement": "Opens the book with descent from Abraham and David and with fulfilment of Isaiah, Micah, Hosea and Jeremiah; ends (4.16) with light for 'Γαλιλαία τῶν ἐθνῶν'.",
+     "basis": "stated",
+     "evidence": "Formulae at 1.22; 2.5; 2.15; 2.17; 2.23; 3.3; 4.14."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S2",
+   "range": "1.1-1.17",
+   "parent": "Matt.S1",
+   "boundaryWording": "1.18 Τοῦ δὲ Ἰησοῦ χριστοῦ ἡ γένεσις οὕτως ἦν",
+   "speakers": "narrator to the reader",
+   "intent": {
+    "withinSection": {
+     "statement": "To set out Jesus' descent from Abraham through David and the exile in three fourteens, ending in 'Ἰησοῦς ὁ λεγόμενος χριστός'.",
+     "basis": "stated",
+     "evidence": "1.17 'Πᾶσαι οὖν αἱ γενεαὶ ... γενεαὶ δεκατέσσαρες'."
+    },
+    "towardFirstAudience": {
+     "statement": "To present Jesus to the first readers as son of David and son of Abraham by record of descent.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Retells the line of descent recorded in Genesis, Ruth 4.18-22 and 1 Chronicles 1-3.",
+     "basis": "inferred",
+     "evidence": "Same names in the same order; see passage links."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S3",
+   "range": "1.18-2.23",
+   "parent": "Matt.S1",
+   "boundaryWording": "3.1 Ἐν δὲ ταῖς ἡμέραις ἐκείναις",
+   "speakers": "narrator; angel of the Lord (in dreams); magi; Herod; chief priests and scribes",
+   "intent": {
+    "withinSection": {
+     "statement": "To tell how Jesus' birth, naming, homage by the magi, escape from Herod and settlement in Nazareth came about by God's direction in dreams and fulfilled what the prophets spoke.",
+     "basis": "stated",
+     "evidence": "Repeated pattern angel 'κατ’ ὄναρ' + command + compliance (1.20-24; 2.13-14; 2.19-21); formulae 1.22; 2.5; 2.15; 2.17; 2.23."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S1.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Cites Isa 7.14; Mic 5.1 with 2 Sam 5.2; Hos 11.1; Jer 31.15; and an unnamed prophetic word.",
+     "basis": "stated",
+     "evidence": "Citation formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S4",
+   "range": "3.1-4.11",
+   "parent": "Matt.S1",
+   "boundaryWording": "4.12 Ἀκούσας δὲ ὅτι Ἰωάννης παρεδόθη",
+   "speakers": "narrator; John; Jesus; voice from heaven; the devil",
+   "intent": {
+    "withinSection": {
+     "statement": "To present John as the voice of Isaiah 40 who prepares for the stronger one, and Jesus as the Son declared at baptism who, tested, keeps to every word from God's mouth.",
+     "basis": "stated",
+     "evidence": "3.3; 3.11; 3.17; 4.3-10 'Εἰ υἱὸς εἶ τοῦ θεοῦ' / 'Γέγραπται'."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S1.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Cites Isa 40.3; Deut 8.3; 6.16; 6.13 (and the devil Ps 91.11-12); the forty days in the wilderness answer Israel's testing in Deut 8.2-3 by the words quoted.",
+     "basis": "stated",
+     "evidence": "'Γέγραπται' at 4.4, 7, 10."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S5",
+   "range": "4.12-4.16",
+   "parent": "Matt.S1",
+   "boundaryWording": "4.17 Ἀπὸ τότε ἤρξατο",
+   "speakers": "narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "To place Jesus in Capernaum in fulfilment of Isa 8.23-9.1.",
+     "basis": "stated",
+     "evidence": "4.14 'ἵνα πληρωθῇ'."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S1.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Fulfilment of Isaiah.",
+     "basis": "stated",
+     "evidence": "4.14."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S6",
+   "range": "4.17-16.20",
+   "parent": null,
+   "boundaryWording": "16.21 Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς δεικνύειν",
+   "speakers": "Jesus; narrator; disciples; crowds; opponents",
+   "intent": {
+    "withinSection": {
+     "statement": "To show Jesus proclaiming the kingdom of heaven in word and deed in Galilee, the divided responses to him, and the disciples' arrival at the confession that he is the Christ, the Son of the living God.",
+     "basis": "stated",
+     "evidence": "4.17 'ἤρξατο ... κηρύσσειν'; 16.16 'Σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ τοῦ ζῶντος'."
+    },
+    "towardFirstAudience": {
+     "statement": "To set before the readers Jesus' teaching and deeds and the choice they demand.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Contains three of the five discourses and the fulfilment formulae of 8.17, 12.17-21, 13.14-15, 13.35.",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S7",
+   "range": "4.17-4.25",
+   "parent": "Matt.S6",
+   "boundaryWording": "5.1 Ἰδὼν δὲ τοὺς ὄχλους",
+   "speakers": "narrator; Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To begin Jesus' public work: proclamation, call of the first disciples, and a summary of teaching, preaching and healing.",
+     "basis": "stated",
+     "evidence": "4.17; 4.19; 4.23."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Repeats John's proclamation (3.2) word for word.",
+     "basis": "stated",
+     "evidence": "4.17 = 3.2."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S8",
+   "range": "5.1-7.29",
+   "parent": "Matt.S6",
+   "boundaryWording": "8.1 Καταβάντος δὲ αὐτοῦ ἀπὸ τοῦ ὄρους",
+   "speakers": "Jesus to the disciples, crowds listening (5.1-2; 7.28)",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach the disciples the righteousness of the kingdom that exceeds that of the scribes and Pharisees, rooted in the Law and the Prophets and done before the Father, and to warn that only the one who hears and does these words stands.",
+     "basis": "stated",
+     "evidence": "5.17-20; 7.12 'οὗτος γάρ ἐστιν ὁ νόμος καὶ οἱ προφῆται'; 7.24-27."
+    },
+    "towardFirstAudience": {
+     "statement": "To give the readers Jesus' commands as the teaching they are to keep (cf. 28.20 'τηρεῖν πάντα ὅσα ἐνετειλάμην').",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Interprets the Law (Exod 20; Lev 19; Deut 24; Exod 21) by 'ἐγὼ δὲ λέγω ὑμῖν'; ends like Ps 6.9.",
+     "basis": "stated",
+     "evidence": "Antitheses 5.21-48."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S9",
+   "range": "5.3-5.16",
+   "parent": "Matt.S8",
+   "boundaryWording": "5.17 Μὴ νομίσητε",
+   "speakers": "Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To declare who are blessed and who the disciples are (salt, light).",
+     "basis": "stated",
+     "evidence": "'Μακάριοι'; 'Ὑμεῖς ἐστε'."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Wording of Ps 36[37].11 in 5.5.",
+     "basis": "stated",
+     "evidence": "Shared words."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S10",
+   "range": "5.17-5.48",
+   "parent": "Matt.S8",
+   "boundaryWording": "6.1 Προσέχετε",
+   "speakers": "Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that Jesus fulfils and does not abolish the Law, and how the disciples' righteousness must exceed, culminating in 'Ἔσεσθε οὖν ὑμεῖς τέλειοι'.",
+     "basis": "stated",
+     "evidence": "5.17, 20, 48; six antitheses."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Quotes commands of Exodus, Leviticus, Deuteronomy.",
+     "basis": "stated",
+     "evidence": "'ἐρρέθη'."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S11",
+   "range": "6.1-6.18",
+   "parent": "Matt.S8",
+   "boundaryWording": "6.19 Μὴ θησαυρίζετε",
+   "speakers": "Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach that alms, prayer and fasting are to be done before the Father in secret, not to be seen by people.",
+     "basis": "stated",
+     "evidence": "6.1 heading; three panels."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "No relation shown by wording at section level."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S12",
+   "range": "6.19-6.34",
+   "parent": "Matt.S8",
+   "boundaryWording": "7.1 Μὴ κρίνετε",
+   "speakers": "Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To direct the disciples' treasure, eye and service to God alone and free them from anxiety by seeking first the kingdom.",
+     "basis": "stated",
+     "evidence": "6.21; 6.24; 6.33."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "None at section level."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S13",
+   "range": "7.1-7.12",
+   "parent": "Matt.S8",
+   "boundaryWording": "7.13 Εἰσέλθατε",
+   "speakers": "Jesus",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach right dealing with others and confident asking of the Father, summed up in the rule that is the Law and the Prophets.",
+     "basis": "stated",
+     "evidence": "7.12."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "inferred",
+     "evidence": "None at section level."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S14",
+   "range": "7.13-7.29",
+   "parent": "Matt.S8",
+   "boundaryWording": "8.1 Καταβάντος",
+   "speakers": "Jesus; narrator (7.28-29)",
+   "intent": {
+    "withinSection": {
+     "statement": "To warn that only the narrow way, good fruit, doing the Father's will and doing these words lead to life.",
+     "basis": "stated",
+     "evidence": "7.13-14; 7.21; 7.24-27."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S8.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "7.23 words of Ps 6.9.",
+     "basis": "stated",
+     "evidence": "Shared run."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S15",
+   "range": "8.1-9.34",
+   "parent": "Matt.S6",
+   "boundaryWording": "9.35 Καὶ περιῆγεν ὁ Ἰησοῦς",
+   "speakers": "narrator; Jesus; petitioners; disciples; demons; scribes; Pharisees; John's disciples; crowds",
+   "intent": {
+    "withinSection": {
+     "statement": "To show Jesus' authority in deed after word: over disease, wind and sea, demons, sin and death, with faith commended and following demanded, and the first rejection by the Pharisees.",
+     "basis": "stated",
+     "evidence": "7.29 'ὡς ἐξουσίαν ἔχων'; 8.9; 9.6 'ἐξουσίαν ἔχει'; 9.8; 9.33-34."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Fulfilment of Isa 53.4 (8.17); Hos 6.6 (9.13).",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S16",
+   "range": "9.35-11.1",
+   "parent": "Matt.S6",
+   "boundaryWording": "11.2 Ὁ δὲ Ἰωάννης ἀκούσας",
+   "speakers": "Jesus to the twelve; narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "To send the twelve with Jesus' own authority and message to the lost sheep of Israel, and to prepare them for rejection, persecution and reward.",
+     "basis": "stated",
+     "evidence": "10.1; 10.5-7; 10.16-42; closing 11.1."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6; the warnings of persecution before councils, governors and kings address readers who may face the same.",
+     "basis": "inferred",
+     "evidence": "10.17-18 with 24.9-14."
+    },
+    "withinWhole": {
+     "statement": "Mic 7.6 in 10.35-36.",
+     "basis": "stated",
+     "evidence": "Shared run."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S17",
+   "range": "11.2-12.50",
+   "parent": "Matt.S6",
+   "boundaryWording": "13.1 Ἐν τῇ ἡμέρᾳ ἐκείνῃ",
+   "speakers": "Jesus; John's disciples; Pharisees; crowds; narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "To set out the responses to Jesus' works: John's question, this generation's refusal, the unrepentant cities, the Pharisees' plot and charge, against the revelation to infants and the family of those who do the Father's will.",
+     "basis": "stated",
+     "evidence": "11.2 'τὰ ἔργα τοῦ χριστοῦ'; 11.20; 12.14; 12.24; 12.50."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Cites Mal 3.1; Hos 6.6; Isa 42.1-4; Jonah; 1 Kgs 10.",
+     "basis": "stated",
+     "evidence": "Formulae and named persons."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S18",
+   "range": "13.1-13.53",
+   "parent": "Matt.S6",
+   "boundaryWording": "13.54 καὶ ἐλθὼν εἰς τὴν πατρίδα αὐτοῦ",
+   "speakers": "Jesus to the crowds (13.3-9, 24-33) and to the disciples (13.10-23, 36-52); narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach in parables the mysteries of the kingdom: given to the disciples, hidden from those who see without seeing, growing from small beginnings, of surpassing worth, and ending in separation at the end of the age.",
+     "basis": "stated",
+     "evidence": "13.11; 13.13-15; 13.34-35; 13.39-43, 49-50."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Fulfils Isa 6.9-10 and Ps 78.2.",
+     "basis": "stated",
+     "evidence": "13.14; 13.35."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S19",
+   "range": "13.54-16.20",
+   "parent": "Matt.S6",
+   "boundaryWording": "16.21 Ἀπὸ τότε ἤρξατο",
+   "speakers": "narrator; Jesus; townspeople; Herod; disciples; Peter; Pharisees and scribes; Canaanite woman",
+   "intent": {
+    "withinSection": {
+     "statement": "To show rejection at home and John's death, Jesus' provision and power for the disciples, disputes over tradition and signs, and Peter's confession of Jesus as the Christ, the Son of the living God.",
+     "basis": "stated",
+     "evidence": "13.57; 14.33; 15.3; 16.16."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S6.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Isa 29.13 in 15.8-9; Exod 20.12; 21.17 in 15.4.",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S20",
+   "range": "16.21-28.20",
+   "parent": null,
+   "boundaryWording": "(end of book)",
+   "speakers": "Jesus; disciples; opponents; Pilate; narrator; angel",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that the Christ must suffer, be killed and be raised, and that he goes to Jerusalem, is condemned, crucified and raised as he said, receiving all authority and sending his disciples to all nations.",
+     "basis": "stated",
+     "evidence": "16.21 'δεῖ αὐτὸν ... πολλὰ παθεῖν ... ἐγερθῆναι'; 28.6 'ἠγέρθη γὰρ καθὼς εἶπεν'; 28.18-20."
+    },
+    "towardFirstAudience": {
+     "statement": "To ground the readers' discipleship in the suffering and raised Christ who is with them to the end of the age.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Fulfilment of the Scriptures named at 21.4-5; 26.24, 31, 54, 56; 27.9-10, and runs of Ps 22 in 27.35-46.",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S21",
+   "range": "16.21-17.27",
+   "parent": "Matt.S20",
+   "boundaryWording": "18.1 Ἐν ἐκείνῃ τῇ ὥρᾳ",
+   "speakers": "Jesus; Peter; disciples; voice from the cloud; collectors",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach that the Son of Man must suffer and that following him means the cross, while the transfiguration shows his glory and the voice commands 'ἀκούετε αὐτοῦ'.",
+     "basis": "stated",
+     "evidence": "16.21-28; 17.5; 17.22-23."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Deut 18.15 wording at 17.5; Mal 3.23 at 17.11.",
+     "basis": "stated",
+     "evidence": "Shared words."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S22",
+   "range": "18.1-19.1",
+   "parent": "Matt.S20",
+   "boundaryWording": "19.2 καὶ ἠκολούθησαν αὐτῷ ὄχλοι",
+   "speakers": "Jesus to the disciples",
+   "intent": {
+    "withinSection": {
+     "statement": "To teach how disciples live together: humility like a child, care for the little ones, correction of a brother, and unlimited forgiveness from the heart.",
+     "basis": "stated",
+     "evidence": "18.4; 18.10-14; 18.15-17; 18.21-35."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Deut 19.15 in 18.16; Gen 4.24 in 18.22.",
+     "basis": "stated",
+     "evidence": "Shared runs."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S23",
+   "range": "19.2-20.34",
+   "parent": "Matt.S20",
+   "boundaryWording": "21.1 Καὶ ὅτε ἤγγισαν εἰς Ἱεροσόλυμα",
+   "speakers": "Jesus; Pharisees; disciples; young man; Peter; mother of Zebedee's sons; blind men",
+   "intent": {
+    "withinSection": {
+     "statement": "On the way to Jerusalem, to teach the reversals of the kingdom (first and last, great and servant) and to announce the third time his handing over, crucifixion and raising.",
+     "basis": "stated",
+     "evidence": "19.30; 20.16; 20.18-19; 20.26-28."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Gen 1.27; 2.24 in 19.4-5; Deut 24.1 in 19.7.",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S24",
+   "range": "21.1-22.46",
+   "parent": "Matt.S20",
+   "boundaryWording": "23.1 Τότε ὁ Ἰησοῦς ἐλάλησεν",
+   "speakers": "Jesus; crowds; chief priests, elders, Pharisees, Sadducees, Herodians, a lawyer; narrator",
+   "intent": {
+    "withinSection": {
+     "statement": "To present the king's entry, the cleansing of the temple and the leaders' challenge, answered by three parables against them and four questions that end with no one daring to ask him more.",
+     "basis": "stated",
+     "evidence": "21.5; 21.23; 21.45; 22.46."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Fulfils Isa 62.11 + Zech 9.9; cites Ps 118; Isa 56.7; Jer 7.11; Ps 8.3; Exod 3.6; Deut 6.5; Lev 19.18; Ps 110.1.",
+     "basis": "stated",
+     "evidence": "Formulae."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S25",
+   "range": "23.1-23.39",
+   "parent": "Matt.S20",
+   "boundaryWording": "24.1 Καὶ ἐξελθὼν ὁ Ἰησοῦς ἀπὸ τοῦ ἱεροῦ",
+   "speakers": "Jesus to crowds and disciples, then to scribes and Pharisees, then to Jerusalem",
+   "intent": {
+    "withinSection": {
+     "statement": "To warn against the scribes and Pharisees who say and do not do, pronounce seven woes on them, and lament over Jerusalem whose house is left desolate.",
+     "basis": "stated",
+     "evidence": "23.3; 'Οὐαὶ ὑμῖν' refrain; 23.37-39."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Ps 118.26 at 23.39; Abel (Gen 4) and Zechariah (2 Chr 24) at 23.35.",
+     "basis": "stated",
+     "evidence": "Shared words; named persons."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S26",
+   "range": "24.1-25.46",
+   "parent": "Matt.S20",
+   "boundaryWording": "26.1 Καὶ ἐγένετο ὅτε ἐτέλεσεν",
+   "speakers": "Jesus to the disciples privately on the Mount of Olives",
+   "intent": {
+    "withinSection": {
+     "statement": "To answer the disciples' question about the temple's fall and the sign of his coming and the end of the age: not to be deceived, to endure, to flee when the abomination appears, and, since the day is unknown, to watch and be ready, for the Son of Man will judge all nations.",
+     "basis": "stated",
+     "evidence": "24.3-4; 24.13; 24.15-16; 24.36; 24.42; 25.13; 25.31-46."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20; 24.15 'ὁ ἀναγινώσκων νοείτω' addresses the reader directly.",
+     "basis": "stated",
+     "evidence": "24.15."
+    },
+    "withinWhole": {
+     "statement": "Daniel named at 24.15; Dan 7.13 wording at 24.30; Noah (Gen 6-7) at 24.37-39.",
+     "basis": "stated",
+     "evidence": "Formula and shared words."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S27",
+   "range": "26.1-27.66",
+   "parent": "Matt.S20",
+   "boundaryWording": "28.1 Ὀψὲ δὲ σαββάτων",
+   "speakers": "narrator; Jesus; disciples; Judas; Peter; chief priests and elders; high priest; Pilate; crowds; soldiers; centurion",
+   "intent": {
+    "withinSection": {
+     "statement": "To tell how the Son of Man was handed over, condemned, crucified and buried as he had said and as the Scriptures were fulfilled.",
+     "basis": "stated",
+     "evidence": "26.2; 26.24; 26.54-56; 27.9."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "Zech 13.7; Exod 24.8; Ps 22; Zech 11.12-13 (as 'Jeremiah').",
+     "basis": "stated",
+     "evidence": "Formulae and runs."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Matt.S28",
+   "range": "28.1-28.20",
+   "parent": "Matt.S20",
+   "boundaryWording": "(end of book)",
+   "speakers": "narrator; angel of the Lord; Jesus; chief priests; guards",
+   "intent": {
+    "withinSection": {
+     "statement": "To proclaim that Jesus was raised as he said, that the guards' story is false, and that the risen one with all authority sends the eleven to make disciples of all nations and is with them to the end of the age.",
+     "basis": "stated",
+     "evidence": "28.6; 28.11-15; 28.18-20."
+    },
+    "towardFirstAudience": {
+     "statement": "As for S20.",
+     "basis": "inferred",
+     "evidence": "The book names no addressee; the early Christian witnesses (Irenaeus AH 3.1.1; Origen in Eusebius EH 6.25; tier: early Christian reception) say it was written for Hebrews / converts from Judaism; the text's untranslated customs and fulfilment formulae fit that."
+    },
+    "withinWhole": {
+     "statement": "28.20 'μεθ’ ὑμῶν εἰμι' answers 1.23 'Μεθ’ ἡμῶν ὁ θεός'; 28.18 shares wording with Dan 7.14.",
+     "basis": "stated",
+     "evidence": "Shared words."
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.7.28a",
+    "Matt.11.1a",
+    "Matt.13.53b",
+    "Matt.19.1a",
+    "Matt.26.1a"
+   ],
+   "points": [
+    {
+     "ref": "7.28",
+     "wording": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους τούτους"
+    },
+    {
+     "ref": "11.1",
+     "wording": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς διατάσσων τοῖς δώδεκα μαθηταῖς αὐτοῦ"
+    },
+    {
+     "ref": "13.53",
+     "wording": "καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τὰς παραβολὰς ταύτας"
+    },
+    {
+     "ref": "19.1",
+     "wording": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους τούτους"
+    },
+    {
+     "ref": "26.1",
+     "wording": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς πάντας τοὺς λόγους τούτους"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.4.17a",
+    "Matt.16.21a"
+   ],
+   "points": [
+    {
+     "ref": "4.17",
+     "wording": "Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς κηρύσσειν"
+    },
+    {
+     "ref": "16.21",
+     "wording": "Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς δεικνύειν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.4.23a",
+    "Matt.9.35a"
+   ],
+   "points": [
+    {
+     "ref": "4.23",
+     "wording": "διδάσκων ἐν ταῖς συναγωγαῖς αὐτῶν καὶ κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας καὶ θεραπεύων πᾶσαν νόσον καὶ πᾶσαν μαλακίαν"
+    },
+    {
+     "ref": "9.35",
+     "wording": "διδάσκων ἐν ταῖς συναγωγαῖς αὐτῶν καὶ κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας καὶ θεραπεύων πᾶσαν νόσον καὶ πᾶσαν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.1.22a",
+    "Matt.28.16b"
+   ],
+   "points": [
+    {
+     "ref": "1.23",
+     "wording": "Μεθ’ ἡμῶν ὁ θεός"
+    },
+    {
+     "ref": "28.20",
+     "wording": "ἐγὼ μεθ’ ὑμῶν εἰμι"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.5.3b"
+   ],
+   "points": [
+    {
+     "ref": "5.3",
+     "wording": "ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "5.10",
+     "wording": "ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.5.17a",
+    "Matt.7.12a"
+   ],
+   "points": [
+    {
+     "ref": "5.17",
+     "wording": "τὸν νόμον ἢ τοὺς προφήτας"
+    },
+    {
+     "ref": "7.12",
+     "wording": "οὗτος γάρ ἐστιν ὁ νόμος καὶ οἱ προφῆται"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.5.21a",
+    "Matt.5.27a",
+    "Matt.5.31a",
+    "Matt.5.33a",
+    "Matt.5.38a",
+    "Matt.5.43a"
+   ],
+   "points": [
+    {
+     "ref": "5.21",
+     "wording": "Ἠκούσατε ὅτι ἐρρέθη"
+    },
+    {
+     "ref": "5.22",
+     "wording": "ἐγὼ δὲ λέγω ὑμῖν"
+    },
+    {
+     "ref": "5.27",
+     "wording": "Ἠκούσατε ὅτι ἐρρέθη"
+    },
+    {
+     "ref": "5.31",
+     "wording": "Ἐρρέθη"
+    },
+    {
+     "ref": "5.33",
+     "wording": "Πάλιν ἠκούσατε ὅτι ἐρρέθη"
+    },
+    {
+     "ref": "5.38",
+     "wording": "Ἠκούσατε ὅτι ἐρρέθη"
+    },
+    {
+     "ref": "5.43",
+     "wording": "Ἠκούσατε ὅτι ἐρρέθη"
+    },
+    {
+     "ref": "5.44",
+     "wording": "ἐγὼ δὲ λέγω ὑμῖν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Matt.6.2a",
+    "Matt.6.5a",
+    "Matt.6.16a"
+   ],
+   "points": [
+    {
+     "ref": "6.2",
+     "wording": "ἀμὴν λέγω ὑμῖν, ἀπέχουσιν τὸν μισθὸν αὐτῶν"
+    },
+    {
+     "ref": "6.4",
+     "wording": "ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι"
+    },
+    {
+     "ref": "6.5",
+     "wording": "ἀμὴν λέγω ὑμῖν, ἀπέχουσι τὸν μισθὸν αὐτῶν"
+    },
+    {
+     "ref": "6.6",
+     "wording": "ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι"
+    },
+    {
+     "ref": "6.16",
+     "wording": "ἀμὴν λέγω ὑμῖν, ἀπέχουσιν τὸν μισθὸν αὐτῶν"
+    },
+    {
+     "ref": "6.18",
+     "wording": "ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυφαίῳ ἀποδώσει σοι"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.7.15a"
+   ],
+   "points": [
+    {
+     "ref": "7.16",
+     "wording": "ἀπὸ τῶν καρπῶν αὐτῶν ἐπιγνώσεσθε αὐτούς"
+    },
+    {
+     "ref": "7.20",
+     "wording": "ἀπὸ τῶν καρπῶν αὐτῶν ἐπιγνώσεσθε αὐτούς"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Matt.7.24a"
+   ],
+   "points": [
+    {
+     "ref": "7.24",
+     "wording": "ὁμοιωθήσεται ἀνδρὶ φρονίμῳ, ὅστις ᾠκοδόμησεν αὐτοῦ τὴν οἰκίαν ἐπὶ τὴν πέτραν"
+    },
+    {
+     "ref": "7.25",
+     "wording": "καὶ κατέβη ἡ βροχὴ καὶ ἦλθον οἱ ποταμοὶ καὶ ἔπνευσαν οἱ ἄνεμοι"
+    },
+    {
+     "ref": "7.26",
+     "wording": "ὁμοιωθήσεται ἀνδρὶ μωρῷ, ὅστις ᾠκοδόμησεν αὐτοῦ τὴν οἰκίαν ἐπὶ τὴν ἄμμον"
+    },
+    {
+     "ref": "7.27",
+     "wording": "καὶ κατέβη ἡ βροχὴ καὶ ἦλθον οἱ ποταμοὶ καὶ ἔπνευσαν οἱ ἄνεμοι"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.8.10a",
+    "Matt.13.36b",
+    "Matt.13.47a",
+    "Matt.22.11a",
+    "Matt.24.45b",
+    "Matt.25.14b"
+   ],
+   "points": [
+    {
+     "ref": "8.12",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    },
+    {
+     "ref": "13.42",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    },
+    {
+     "ref": "13.50",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    },
+    {
+     "ref": "22.13",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    },
+    {
+     "ref": "24.51",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    },
+    {
+     "ref": "25.30",
+     "wording": "ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.11.14a",
+    "Matt.13.3a",
+    "Matt.13.36b"
+   ],
+   "points": [
+    {
+     "ref": "11.15",
+     "wording": "ὁ ἔχων ὦτα ἀκουέτω"
+    },
+    {
+     "ref": "13.9",
+     "wording": "ὁ ἔχων ὦτα ἀκουέτω"
+    },
+    {
+     "ref": "13.43",
+     "wording": "ὁ ἔχων ὦτα ἀκουέτω"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.10.37a"
+   ],
+   "points": [
+    {
+     "ref": "10.37",
+     "wording": "οὐκ ἔστιν μου ἄξιος"
+    },
+    {
+     "ref": "10.38",
+     "wording": "οὐκ ἔστιν μου ἄξιος"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.10.26a",
+    "Matt.10.28a"
+   ],
+   "points": [
+    {
+     "ref": "10.26",
+     "wording": "Μὴ οὖν φοβηθῆτε αὐτούς"
+    },
+    {
+     "ref": "10.28",
+     "wording": "μὴ φοβεῖσθε ἀπὸ τῶν ἀποκτεννόντων"
+    },
+    {
+     "ref": "10.31",
+     "wording": "μὴ οὖν φοβεῖσθε"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.11.2a",
+    "Matt.11.16a"
+   ],
+   "points": [
+    {
+     "ref": "11.2",
+     "wording": "τὰ ἔργα τοῦ χριστοῦ"
+    },
+    {
+     "ref": "11.19",
+     "wording": "ἐδικαιώθη ἡ σοφία ἀπὸ τῶν ἔργων αὐτῆς"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Matt.12.1b",
+    "Matt.12.41a"
+   ],
+   "points": [
+    {
+     "ref": "12.6",
+     "wording": "τοῦ ἱεροῦ μεῖζόν ἐστιν ὧδε"
+    },
+    {
+     "ref": "12.41",
+     "wording": "ἰδοὺ πλεῖον Ἰωνᾶ ὧδε"
+    },
+    {
+     "ref": "12.42",
+     "wording": "ἰδοὺ πλεῖον Σολομῶνος ὧδε"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.13.24b",
+    "Matt.13.31a",
+    "Matt.13.33a",
+    "Matt.13.44a",
+    "Matt.13.45a",
+    "Matt.13.47a"
+   ],
+   "points": [
+    {
+     "ref": "13.24",
+     "wording": "Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "13.31",
+     "wording": "Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "13.33",
+     "wording": "Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "13.44",
+     "wording": "Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "13.45",
+     "wording": "Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν"
+    },
+    {
+     "ref": "13.47",
+     "wording": "Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.18.10b"
+   ],
+   "points": [
+    {
+     "ref": "18.10",
+     "wording": "ἑνὸς τῶν μικρῶν τούτων"
+    },
+    {
+     "ref": "18.14",
+     "wording": "ἓν τῶν μικρῶν τούτων"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.19.30a",
+    "Matt.20.1b"
+   ],
+   "points": [
+    {
+     "ref": "19.30",
+     "wording": "πολλοὶ δὲ ἔσονται πρῶτοι ἔσχατοι καὶ ἔσχατοι πρῶτοι"
+    },
+    {
+     "ref": "20.16",
+     "wording": "οὕτως ἔσονται οἱ ἔσχατοι πρῶτοι καὶ οἱ πρῶτοι ἔσχατοι"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.16.21a",
+    "Matt.17.22a",
+    "Matt.20.17a",
+    "Matt.26.1a"
+   ],
+   "points": [
+    {
+     "ref": "16.21",
+     "wording": "ἀποκτανθῆναι καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθῆναι"
+    },
+    {
+     "ref": "17.23",
+     "wording": "ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται"
+    },
+    {
+     "ref": "20.19",
+     "wording": "τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται"
+    },
+    {
+     "ref": "26.2",
+     "wording": "ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς τὸ σταυρωθῆναι"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.23.13a",
+    "Matt.23.15a",
+    "Matt.23.16b",
+    "Matt.23.23a",
+    "Matt.23.25a",
+    "Matt.23.27a",
+    "Matt.23.29a"
+   ],
+   "points": [
+    {
+     "ref": "23.13",
+     "wording": "Οὐαὶ δὲ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    },
+    {
+     "ref": "23.15",
+     "wording": "Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    },
+    {
+     "ref": "23.16",
+     "wording": "Οὐαὶ ὑμῖν, ὁδηγοὶ τυφλοὶ"
+    },
+    {
+     "ref": "23.23",
+     "wording": "Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    },
+    {
+     "ref": "23.25",
+     "wording": "Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    },
+    {
+     "ref": "23.27",
+     "wording": "Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    },
+    {
+     "ref": "23.29",
+     "wording": "Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Matt.24.42a",
+    "Matt.25.1b"
+   ],
+   "points": [
+    {
+     "ref": "24.42",
+     "wording": "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε ποίᾳ ἡμέρᾳ"
+    },
+    {
+     "ref": "25.13",
+     "wording": "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν"
+    }
+   ],
+   "status": "observation"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Matt.25.31b"
+   ],
+   "points": [
+    {
+     "ref": "25.35",
+     "wording": "ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν, ἐδίψησα καὶ ἐποτίσατέ με, ξένος ἤμην καὶ συνηγάγετέ με"
+    },
+    {
+     "ref": "25.40",
+     "wording": "ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε"
+    },
+    {
+     "ref": "25.42",
+     "wording": "ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν"
+    },
+    {
+     "ref": "25.45",
+     "wording": "ἐφ’ ὅσον οὐκ ἐποιήσατε ἑνὶ τούτων τῶν ἐλαχίστων, οὐδὲ ἐμοὶ ἐποιήσατε"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Matt.1.20a",
+    "Matt.1.24a",
+    "Matt.2.13a",
+    "Matt.2.19a"
+   ],
+   "points": [
+    {
+     "ref": "1.20",
+     "wording": "ἰδοὺ ἄγγελος κυρίου κατ’ ὄναρ ἐφάνη αὐτῷ λέγων"
+    },
+    {
+     "ref": "1.24",
+     "wording": "ἐποίησεν ὡς προσέταξεν αὐτῷ ὁ ἄγγελος κυρίου καὶ παρέλαβεν"
+    },
+    {
+     "ref": "2.13",
+     "wording": "ἰδοὺ ἄγγελος κυρίου φαίνεται κατ’ ὄναρ τῷ Ἰωσὴφ λέγων· Ἐγερθεὶς παράλαβε τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ"
+    },
+    {
+     "ref": "2.14",
+     "wording": "ὁ δὲ ἐγερθεὶς παρέλαβε τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ"
+    },
+    {
+     "ref": "2.20",
+     "wording": "Ἐγερθεὶς παράλαβε τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ"
+    },
+    {
+     "ref": "2.21",
+     "wording": "ὁ δὲ ἐγερθεὶς παρέλαβε τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Matt.1.22a",
+    "Matt.2.15a",
+    "Matt.2.16a",
+    "Matt.2.22a",
+    "Matt.4.12a",
+    "Matt.8.16a",
+    "Matt.12.17a",
+    "Matt.13.34a",
+    "Matt.21.4a",
+    "Matt.27.9a"
+   ],
+   "points": [
+    {
+     "ref": "1.22",
+     "wording": "ἵνα πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "2.15",
+     "wording": "ἵνα πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "2.17",
+     "wording": "τότε ἐπληρώθη τὸ ῥηθὲν"
+    },
+    {
+     "ref": "2.23",
+     "wording": "ὅπως πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "4.14",
+     "wording": "ἵνα πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "8.17",
+     "wording": "ὅπως πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "12.17",
+     "wording": "ἵνα πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "13.35",
+     "wording": "ὅπως πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "21.4",
+     "wording": "ἵνα πληρωθῇ τὸ ῥηθὲν"
+    },
+    {
+     "ref": "27.9",
+     "wording": "τότε ἐπληρώθη τὸ ῥηθὲν"
+    }
+   ],
+   "status": "finding"
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Matt.14.32a",
+    "Matt.27.54a"
+   ],
+   "points": [
+    {
+     "ref": "14.33",
+     "wording": "Ἀληθῶς θεοῦ υἱὸς εἶ"
+    },
+    {
+     "ref": "27.54",
+     "wording": "Ἀληθῶς θεοῦ υἱὸς ἦν οὗτος"
+    }
+   ],
+   "status": "observation"
+  }
+ ]
+}

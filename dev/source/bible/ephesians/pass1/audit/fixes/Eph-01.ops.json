@@ -1,0 +1,117 @@
+{
+ "unit": "Eph-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Eph.1.11a",
+   "field": "claim",
+   "value": "Paul states that 'we' were allotted (ἐκληρώθημεν), predestined by the purpose of the one who works all things according to his will, and that 'you', having heard the word of truth and believed, were sealed with the promised Holy Spirit as a pledge of the inheritance.",
+   "reason": "The claim resolved ἐκληρώθημεν to 'allotted an inheritance' without disclosing the equally possible sense 'made a portion' or 'appointed by lot'; the claim now keeps the verb's ambiguity and the ambiguity field records it."
+  },
+  {
+   "op": "set",
+   "id": "Eph.1.11a",
+   "field": "ambiguity",
+   "value": "'We' (1:11-12, those who first hoped) and 'you' (1:13) are distinguished without the text naming the groups. ἐκληρώθημεν may mean 'we were allotted an inheritance' or 'we were made a portion, appointed by lot'; the text does not specify.",
+   "reason": "The sense of ἐκληρώθημεν was resolved silently in the claim; the open question is added to the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Eph.2.14a",
+   "field": "claim",
+   "value": "Paul states that Christ is their peace, who made both groups one, destroyed the dividing wall, and the hostility (τὴν ἔχθραν, whose construction is open) in his flesh, nullified the law of commandments in decrees in order to create one new man and reconcile both to God in one body through the cross; coming, he proclaimed peace to the far and the near, and through him both have access in one Spirit to the Father.",
+   "reason": "The claim took τὴν ἔχθραν silently as in apposition to the dividing wall; the construal with καταργήσας, in which the hostility is identified with the law, is equally open, and the claim no longer decides it."
+  },
+  {
+   "op": "set",
+   "id": "Eph.2.14a",
+   "field": "ambiguity",
+   "value": "The text does not specify what the μεσότοιχον τοῦ φραγμοῦ refers to beyond equating it with the enmity. Whether τὴν ἔχθραν is in apposition to the dividing wall (object of λύσας) or the object of καταργήσας, with the law in apposition, is not fixed by the text.",
+   "reason": "The construction of τὴν ἔχθραν in 2.14-15 was not disclosed; it is added to the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Eph.4.7a",
+   "field": "priority",
+   "value": null,
+   "reason": "ὑπεράνω πάντων τῶν οὐρανῶν states a spatial position (above the heavens, against the lower parts of the earth) and is not used to compare worth or priority; a spatial term is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Eph.4.20a",
+   "field": "form",
+   "value": {
+    "label": "epistolary exhortation",
+    "criterion": "indicative statement with dependent infinitives (ἀποθέσθαι, ἀνανεοῦσθαι, ἐνδύσασθαι) addressed to the letter's recipients"
+   },
+   "reason": "The criterion cited second-person imperatives, of which 4.20-24 has none; it now cites the indicatives and infinitives the text contains."
+  },
+  {
+   "op": "set",
+   "id": "Eph.5.28a",
+   "field": "form",
+   "value": {
+    "label": "epistolary exhortation",
+    "criterion": "third-person statement of obligation (ὀφείλουσιν) with explanatory clauses"
+   },
+   "reason": "The criterion cited second-person imperatives, of which 5.28-30 has none; it now cites the third-person ὀφείλουσιν statement the text contains."
+  },
+  {
+   "op": "set",
+   "id": "Eph.5.1a",
+   "field": "claim",
+   "value": "Paul commands them to be imitators of God as beloved children and to walk in love, as Christ loved 'us' and gave himself for 'us' as an offering and sacrifice to God, a fragrant aroma.",
+   "reason": "The text has the first-person plural (ἠγάπησεν ἡμᾶς … ὑπὲρ ἡμῶν), including the writer, as the entry's gloss does; the claim had shifted it to the third person."
+  },
+  {
+   "op": "set",
+   "id": "Eph.5.31a",
+   "field": "claim",
+   "value": "Paul cites the saying that a man leaves father and mother and is joined to his wife and the two become one flesh, declares this a great mystery which he applies to Christ and the church, and concludes that each husband should love his wife as himself and the wife should fear (φοβῆται) her husband.",
+   "reason": "The claim rendered φοβῆται as 'respect', a softer lexical choice than the gloss's 'fear' made without disclosure; the claim now follows the wording."
+  },
+  {
+   "op": "set",
+   "id": "Eph.6.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρώτη in ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ may denote order rather than importance, as the entry's ambiguity states, and the text sets this commandment over no other; under the project's rule an ordinal of possible sequence is not recorded as a ranking, and the ambiguity continues to record the question."
+  },
+  {
+   "op": "renote",
+   "id": "Eph.5.18a",
+   "ref": "Col.3.16",
+   "note": "Eph 5:19 ψαλμοῖς καὶ ὕμνοις καὶ ᾠδαῖς πνευματικαῖς, ᾄδοντες … τῇ καρδίᾳ ὑμῶν; Col 3:16 ψαλμοῖς, ὕμνοις, ᾠδαῖς πνευματικαῖς … ᾄδοντες ἐν ταῖς καρδίαις ὑμῶν.",
+   "reason": "The note presented τῇ καρδίᾳ as shared, but Col 3:16 reads ἐν ταῖς καρδίαις ὑμῶν; the note now quotes both passages as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Eph.6.21a",
+   "ref": "Col.4.7",
+   "note": "Eph 6:21 Τυχικὸς ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος ἐν κυρίῳ; Col 4:7 Τυχικὸς ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος καὶ σύνδουλος ἐν κυρίῳ. Eph 6:22 (ὃν ἔπεμψα πρὸς ὑμᾶς εἰς αὐτὸ τοῦτο ἵνα γνῶτε τὰ περὶ ἡμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν) agrees with Col 4:8.",
+   "reason": "The note presented πιστὸς διάκονος ἐν κυρίῳ as continuous wording of Col 4:7, which reads καὶ σύνδουλος between them; the note now quotes both verses as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Eph.6.14a",
+   "ref": "Isa.52.7",
+   "note": "Eph 6:15 ὑποδησάμενοι τοὺς πόδας ἐν ἑτοιμασίᾳ τοῦ εὐαγγελίου τῆς εἰρήνης; Isa 52:7 רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם, 'the feet of the one bringing good news, announcing peace'. The passages share feet, good news and peace.",
+   "reason": "The note quoted πόδες, εὐαγγελιζομένου and εἰρήνην, none of which stands in Eph 6:15 as printed; the note now quotes the actual forms and states the shared terms on which the link rests."
+  },
+  {
+   "op": "renote",
+   "id": "Eph.1.20a",
+   "ref": "Ps.110.1",
+   "note": "Eph 1:20 καθίσας ἐν δεξιᾷ αὐτοῦ; Ps 110:1 שֵׁב לִימִינִי, 'sit at my right hand'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the Greek Old Testament κάθου ἐκ δεξιῶν μου, which stands in neither passage as held and was not verified; the note now quotes Eph 1:20 and the Hebrew of Ps 110:1."
+  },
+  {
+   "op": "renote",
+   "id": "Eph.2.19a",
+   "ref": "Isa.28.16",
+   "note": "Eph 2:20 ὄντος ἀκρογωνιαίου αὐτοῦ Χριστοῦ Ἰησοῦ; Isa 28:16 אֶבֶן … פִּנַּת יִקְרַת, 'a stone … a precious corner'. The Greek Old Testament wording has not been checked against a source.",
+   "reason": "The note quoted the lemma ἀκρογωνιαῖος and Greek Old Testament forms (λίθον … ἀκρογωνιαῖον) that stand in neither passage as held; the note now quotes Eph 2:20 and the Hebrew of Isa 28:16."
+  }
+ ],
+ "unitemised": []
+}

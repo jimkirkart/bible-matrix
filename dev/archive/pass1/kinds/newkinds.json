@@ -1,0 +1,52 @@
+{
+ "resolve": {
+  "kind": "resolve",
+  "definition": "Declaration of intent or self-deliberation: the speaker announces or deliberates his own decision to act, spoken to himself or to his own party, not pledged to an addressee (hence not a promise).",
+  "markers": "cohortative of self-exhortation (נַעֲשֶׂה, הָבָה נֵרְדָה, אֵרֲדָה־נָּא); first-person yiqtol in soliloquy or 'said in his heart' (וַיֹּאמֶר … אֶל־לִבּוֹ)"
+ },
+ "grant": {
+  "kind": "grant",
+  "definition": "Performative grant, conveyance or appointment: the utterance itself confers a gift, possession, permission, office or name, rather than reporting or promising it.",
+  "markers": "performative qatal נָתַתִּי / הִנֵּה נָתַתִּי, רְאֵה נְתַתִּיךָ; renaming formulas (לֹא־יִקָּרֵא עוֹד שִׁמְךָ); transfer formulas in legal transactions"
+ },
+ "request": {
+  "kind": "request",
+  "definition": "Request or entreaty: a speaker asks a human hearer, over whom he holds no authority to command, to do or grant something (plea, petition, diplomatic request, invitation, proposal); distinct from command (authoritative) and from prayer (addressed to God).",
+  "markers": "imperative, jussive or cohortative softened by נָא or אַל־נָא; \"let us pass\", \"let me pass\" (נַעְבְּרָה־נָּא, אֶעְבְּרָה); \"do not hold back\" (אַל־נָא תִמָּנַע); appeal formulas such as \"if I have found favour\""
+ },
+ "parable": {
+  "kind": "parable",
+  "definition": "Fable, parable or feigned case told to make a point about a real situation; it neither asserts its events as fact nor commands, but invites the hearer to a judgement that is then applied to him or to others.",
+  "markers": "none formal; narrative of non-human actors (trees speaking) or a fictitious case presented to a judge, followed by an application (Judg 9:16; 2Sam 12:7 'you are the man'; 2Sam 14:13)"
+ },
+ "taunt": {
+  "kind": "taunt",
+  "definition": "Taunt or mock song: derisive speech that ridicules an enemy, oppressor or idol, often in the form of a mock lament (mashal) over its fall or a satirical description; not the speaker's own grief and not a sober judicial sentence.",
+  "markers": "וְנָשָׂאתָ הַמָּשָׁל; mock-dirge אֵיךְ over an enemy; ironic imperatives (רֹעוּ … עֻצוּ, יַעַמְדוּ־נָא וְיוֹשִׁיעֻךְ); בָּזָה … לָעֲגָה; satire of idol-making"
+ },
+ "wish": {
+  "kind": "wish",
+  "definition": "Optative expression of the speaker's desire or longing, not addressed to God as a prayer, not a blessing or curse pronounced on another, and not a command to the hearer",
+  "markers": "מִי יִתֵּן; לוּ; jussive or cohortative of desire without vocative address to God"
+ },
+ "oath_of_clearance": {
+  "kind": "oath_of_clearance",
+  "definition": "Sworn declaration of past innocence under conditional self-imprecation: the speaker invokes a penalty on himself if he has committed a named wrong",
+  "markers": "אִם + qatal/yiqtol of the offence followed by a jussive or yiqtol penalty on the speaker (Job 31)"
+ },
+ "greeting": {
+  "kind": "greeting",
+  "definition": "Epistolary or formal salutation: the text performs or conveys a greeting (opening salutation or closing greetings sent from or to named persons). It is neither a truth claim, nor a command in substance, nor a blessing invoking divine favour.",
+  "markers": "ἀσπάζομαι / ἀσπάζεται ὑμᾶς; ἀσπάσασθε (greeting conveyed through the addressees); infinitive χαίρειν in a letter prescript"
+ },
+ "title": {
+  "kind": "title",
+  "definition": "Title or section heading: a bare label naming the following unit, without predication, address or any other act.",
+  "markers": "verbless nominal phrase standing alone as heading (e.g. Ἐγκράτεια ψυχῆς, Λόγοι παραβολῶν, Παιδεία στόματος)"
+ },
+ "confession": {
+  "kind": "confession",
+  "definition": "Confession of sin: the speaker acknowledges his own, his people's or his fathers' sin or guilt, usually before God; distinct from a neutral narrative of the past because the utterance is itself an admission of guilt.",
+  "markers": "first-person ἡμάρτομεν / ἥμαρτον / ἡμάρτηκα; ᾔσχυμμαι; ἠπειθήσαμεν, οὐκ ἠκούσαμεν; Hebrew חטאנו"
+ }
+}

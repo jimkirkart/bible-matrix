@@ -1,0 +1,958 @@
+{
+ "passages": [
+  {
+   "range": "1.1-1.4",
+   "point": "The writers proclaim to the readers what they heard, saw and handled concerning the word of life, so that the readers share their fellowship with the Father and the Son and joy is made full.",
+   "boundaryWording": "Καὶ ἔστιν αὕτη ἡ ἀγγελία (1.5)",
+   "pass1": [
+    "1John.1.1a",
+    "1John.1.3a"
+   ],
+   "change": "join",
+   "reason": "1.1-3 is one sentence: the relative clauses of 1.1 (Ὃ ἦν ... ὃ ἀκηκόαμεν ...) have their main verb only in 1.3 (ἀπαγγέλλομεν), after the parenthesis of 1.2; 1.4 states the purpose of the same proclamation (ταῦτα γράφομεν ... ἵνα). The Pass 1 boundary at 1.3 splits the sentence."
+  },
+  {
+   "range": "1.5-1.10",
+   "point": "The message that God is light tests three claims (ἐὰν εἴπωμεν): fellowship with him while walking in darkness, having no sin, and not having sinned; walking in the light and confessing sins bring cleansing.",
+   "boundaryWording": "Τεκνία μου, ταῦτα γράφω ὑμῖν ἵνα μὴ ἁμάρτητε (2.1)",
+   "pass1": [
+    "1John.1.5a",
+    "1John.1.6a",
+    "1John.1.8a"
+   ],
+   "change": "join",
+   "reason": "1.5 states the message (ὁ θεὸς φῶς ἐστιν) and makes no point apart from its application in 1.6-10; the three conditional claims (ἐὰν εἴπωμεν, 1.6, 1.8, 1.10) with their answers form one series built on it. Pass 1 divided the premise and the series into three."
+  },
+  {
+   "range": "2.1-2.2",
+   "point": "The author writes so that the readers do not sin, and assures them that if anyone sins they have an advocate with the Father, Jesus Christ the righteous, who is the ἱλασμός for their sins and the whole world's.",
+   "boundaryWording": "Καὶ ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν (2.3)",
+   "pass1": [
+    "1John.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 2.1-2 answers 1.8-10 and may close that passage; it opens with fresh address and its own purpose statement, so it is left as Pass 1 has it."
+  },
+  {
+   "range": "2.3-2.6",
+   "point": "Knowing him is known by keeping his commands; the one who claims to know him or abide in him must keep his word and walk as that one walked.",
+   "boundaryWording": "Ἀγαπητοί, οὐκ ἐντολὴν καινὴν γράφω ὑμῖν (2.7)",
+   "pass1": [
+    "1John.2.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.7-2.11",
+   "point": "The command the readers had from the beginning is old and yet new because the true light already shines; the one who loves his brother abides in the light, the one who hates him is in darkness.",
+   "boundaryWording": "Γράφω ὑμῖν, τεκνία (2.12)",
+   "pass1": [
+    "1John.2.7a",
+    "1John.2.9a"
+   ],
+   "change": "join",
+   "reason": "The command of 2.7-8 is named only in 2.9-11 (love of the brother), and 2.9 (ὁ λέγων ἐν τῷ φωτὶ εἶναι) takes up 2.8 (τὸ φῶς τὸ ἀληθινὸν ἤδη φαίνει). Pass 1 separated the command from its content."
+  },
+  {
+   "range": "2.12-2.14",
+   "point": "The author states six reasons why he writes to the τεκνία/παιδία, πατέρες and νεανίσκοι: their sins are forgiven, they know the one from the beginning and the Father, they have overcome the evil one, and the word of God abides in them.",
+   "boundaryWording": "Μὴ ἀγαπᾶτε τὸν κόσμον (2.15)",
+   "pass1": [
+    "1John.2.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.15-2.17",
+   "point": "Do not love the world or what is in it, because it is not from the Father and is passing away, while the one who does the will of God abides for ever.",
+   "boundaryWording": "Παιδία, ἐσχάτη ὥρα ἐστίν (2.18)",
+   "pass1": [
+    "1John.2.15a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.18-2.19",
+   "point": "It is the last hour, known by the many antichrists who have come; they went out from us, which showed that they were not of us.",
+   "boundaryWording": "καὶ ὑμεῖς χρῖσμα ἔχετε (2.20)",
+   "pass1": [
+    "1John.2.18a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 2.18-27 may be one point (the antichrists and the readers' anointing); left as Pass 1 has it."
+  },
+  {
+   "range": "2.20-2.23",
+   "point": "The readers have an anointing and know the truth; the liar and antichrist is the one who denies that Jesus is the Christ, and denying the Son is not having the Father.",
+   "boundaryWording": "ὑμεῖς ὃ ἠκούσατε ἀπ’ ἀρχῆς, ἐν ὑμῖν μενέτω (2.24)",
+   "pass1": [
+    "1John.2.20a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.24-2.25",
+   "point": "What the readers heard from the beginning must abide in them, and then they will abide in the Son and the Father; the promise is eternal life.",
+   "boundaryWording": "Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς (2.26)",
+   "pass1": [
+    "1John.2.24a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: may be one point with 2.26-27 (abiding against deceivers); left as Pass 1 has it."
+  },
+  {
+   "range": "2.26-2.27",
+   "point": "Written concerning those who lead them astray: the anointing they received abides and teaches them about all things, so they need no one to teach them; they are to abide in him.",
+   "boundaryWording": "Καὶ νῦν, τεκνία, μένετε ἐν αὐτῷ (2.28)",
+   "pass1": [
+    "1John.2.26a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "2.28-3.3",
+   "point": "Abide in him so as to have boldness when he appears; the Father has given love so that we are called and are children of God, and when he appears we shall be like him, and the one with this hope purifies himself.",
+   "boundaryWording": "Πᾶς ὁ ποιῶν τὴν ἁμαρτίαν (3.4)",
+   "pass1": [
+    "1John.2.28a",
+    "1John.3.1a"
+   ],
+   "change": "join",
+   "reason": "2.28 (ἐὰν φανερωθῇ ... ἐν τῇ παρουσίᾳ αὐτοῦ) and 3.2 (ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα) speak of the same appearing, and 2.29 (ἐξ αὐτοῦ γεγέννηται) is taken up by 3.1 (τέκνα θεοῦ). The Pass 1 boundary at 3.1 divides one point."
+  },
+  {
+   "range": "3.4-3.6",
+   "point": "Doing sin is lawlessness; he appeared to take away sins and in him is no sin, so the one who abides in him does not sin.",
+   "boundaryWording": "τεκνία, μηδεὶς πλανάτω ὑμᾶς (3.7)",
+   "pass1": [
+    "1John.3.4a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 3.4-6 and 3.7-10 run in parallel and may be one point; left as two panels."
+  },
+  {
+   "range": "3.7-3.10",
+   "point": "The one who does righteousness is righteous, the one who does sin is of the devil; the Son of God appeared to undo the devil's works; the one born of God does not sin; so the children of God and of the devil are manifest.",
+   "boundaryWording": "Ὅτι αὕτη ἐστὶν ἡ ἀγγελία (3.11)",
+   "pass1": [
+    "1John.3.7a",
+    "1John.3.9a"
+   ],
+   "change": "join",
+   "reason": "3.9 (πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ) completes the contrast begun in 3.7-8 (ὁ ποιῶν τὴν δικαιοσύνην / ὁ ποιῶν τὴν ἁμαρτίαν ἐκ τοῦ διαβόλου), and 3.10 states its conclusion for both parties (τὰ τέκνα τοῦ θεοῦ καὶ τὰ τέκνα τοῦ διαβόλου). The Pass 1 boundary at 3.9 splits the contrast."
+  },
+  {
+   "range": "3.11-3.15",
+   "point": "The message heard from the beginning is to love one another, not as Cain who was of the evil one and slew his brother; the world's hatred is no surprise; love shows passage from death to life, and the one who hates his brother is a murderer.",
+   "boundaryWording": "ἐν τούτῳ ἐγνώκαμεν τὴν ἀγάπην (3.16)",
+   "pass1": [
+    "1John.3.11a",
+    "1John.3.13a"
+   ],
+   "change": "join",
+   "reason": "Cain's slaying of his brother (3.12, ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ) is the case that 3.13-15 draws out (μισεῖ; ὁ μισῶν τὸν ἀδελφὸν αὐτοῦ ἀνθρωποκτόνος ἐστίν). The Pass 1 boundary at 3.13 separates the example from its application."
+  },
+  {
+   "range": "3.16-3.18",
+   "point": "Love is known in that he laid down his life for us; we ought to lay down our lives for the brothers, and to love in deed and truth, not in word.",
+   "boundaryWording": "ἐν τούτῳ γνωσόμεθα ὅτι ἐκ τῆς ἀληθείας ἐσμέν (3.19)",
+   "pass1": [
+    "1John.3.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "3.19-3.22",
+   "point": "By loving in deed we shall know we are of the truth and reassure our hearts before God, who is greater than our heart; if the heart does not condemn, we have boldness and receive what we ask, because we keep his commands.",
+   "boundaryWording": "καὶ αὕτη ἐστὶν ἡ ἐντολὴ αὐτοῦ (3.23)",
+   "pass1": [
+    "1John.3.19a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 3.23-24 defines the commands named in 3.22 and may belong with it; left as Pass 1 has it."
+  },
+  {
+   "range": "3.23-3.24",
+   "point": "His command is to believe in the name of his Son Jesus Christ and love one another; whoever keeps his commands abides in him and he in him, known by the Spirit he gave.",
+   "boundaryWording": "Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε (4.1)",
+   "pass1": [
+    "1John.3.23a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "4.1-4.6",
+   "point": "Test the spirits, because many false prophets have gone out: the spirit that confesses Jesus Christ come in flesh is from God; the readers have overcome them; those of the world speak from the world, while whoever knows God hears us; so the spirit of truth and the spirit of error are known.",
+   "boundaryWording": "Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους (4.7)",
+   "pass1": [
+    "1John.4.1a",
+    "1John.4.4a"
+   ],
+   "change": "join",
+   "reason": "4.4 (νενικήκατε αὐτούς) and 4.5 (αὐτοὶ ἐκ τοῦ κόσμου εἰσίν) refer back to the false prophets and spirits of 4.1-3, and 4.6 closes the test opened in 4.1 (ἐκ τούτου γινώσκομεν τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης). The Pass 1 boundary at 4.4 separates the test from its outcome."
+  },
+  {
+   "range": "4.7-4.12",
+   "point": "Let us love one another because love is from God and God is love; God's love appeared in sending his only Son that we might live and as ἱλασμός for our sins; since God so loved us, we ought to love one another, and then God abides in us.",
+   "boundaryWording": "Ἐν τούτῳ γινώσκομεν ὅτι ἐν αὐτῷ μένομεν (4.13)",
+   "pass1": [
+    "1John.4.7a",
+    "1John.4.9a",
+    "1John.4.11a"
+   ],
+   "change": "join",
+   "reason": "4.9 (ἐν τούτῳ ἐφανερώθη ἡ ἀγάπη τοῦ θεοῦ) explains 4.8 (ὁ θεὸς ἀγάπη ἐστίν), and 4.11 (εἰ οὕτως ὁ θεὸς ἠγάπησεν ἡμᾶς) draws the conclusion from 4.9-10, returning to the exhortation of 4.7 (ἀγαπῶμεν ἀλλήλους; 4.11-12 ἀλλήλους ἀγαπᾶν, ἐὰν ἀγαπῶμεν ἀλλήλους). Pass 1 divided one argument into three."
+  },
+  {
+   "range": "4.13-4.16",
+   "point": "Mutual abiding with God is known by the Spirit he has given; the witnesses testify that the Father sent the Son as saviour of the world; whoever confesses that Jesus is the Son of God abides in God; God is love, and whoever abides in love abides in God.",
+   "boundaryWording": "ἐν τούτῳ τετελείωται ἡ ἀγάπη μεθ’ ἡμῶν (4.17)",
+   "pass1": [
+    "1John.4.13a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: the new point may begin at 4.16b (Ὁ θεὸς ἀγάπη ἐστίν); the format allows only whole verses, so the Pass 1 boundary is kept."
+  },
+  {
+   "range": "4.17-4.18",
+   "point": "Love is perfected with us so that we have boldness in the day of judgment; perfect love casts out fear, because fear has to do with punishment.",
+   "boundaryWording": "ἡμεῖς ἀγαπῶμεν, ὅτι αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς (4.19)",
+   "pass1": [
+    "1John.4.17a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 4.17-21 may be one point; left as Pass 1 has it."
+  },
+  {
+   "range": "4.19-4.21",
+   "point": "We love because he first loved us; whoever says he loves God and hates his brother is a liar, and the command is that the one who loves God love his brother also.",
+   "boundaryWording": "Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς (5.1)",
+   "pass1": [
+    "1John.4.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.1-5.5",
+   "point": "Whoever believes that Jesus is the Christ is born of God and loves the begotten; love of God is keeping his commands, which are not heavy, because what is born of God overcomes the world, and the victory is our faith that Jesus is the Son of God.",
+   "boundaryWording": "Οὗτός ἐστιν ὁ ἐλθὼν δι’ ὕδατος καὶ αἵματος (5.6)",
+   "pass1": [
+    "1John.5.1a",
+    "1John.5.4a"
+   ],
+   "change": "join",
+   "reason": "5.4 begins with ὅτι and gives the reason why his commands are not heavy (5.3, αἱ ἐντολαὶ αὐτοῦ βαρεῖαι οὐκ εἰσίν, ὅτι πᾶν τὸ γεγεννημένον ἐκ τοῦ θεοῦ νικᾷ τὸν κόσμον). The Pass 1 boundary at 5.4 splits a sentence."
+  },
+  {
+   "range": "5.6-5.12",
+   "point": "Jesus Christ came through water and blood; the Spirit, the water and the blood testify; God's testimony, greater than men's, is that he gave eternal life and this life is in his Son, so whoever has the Son has life.",
+   "boundaryWording": "Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε (5.13)",
+   "pass1": [
+    "1John.5.6a",
+    "1John.5.9a"
+   ],
+   "change": "join",
+   "reason": "5.9 (εἰ τὴν μαρτυρίαν τῶν ἀνθρώπων λαμβάνομεν, ἡ μαρτυρία τοῦ θεοῦ μείζων ἐστίν) reasons directly from the three who testify (5.7-8, τρεῖς εἰσιν οἱ μαρτυροῦντες), and μαρτυρ- runs through 5.6-11. Pass 1 divided the witnesses from the testimony they give."
+  },
+  {
+   "range": "5.13",
+   "point": "The author has written so that those who believe in the name of the Son of God may know that they have eternal life.",
+   "boundaryWording": "καὶ αὕτη ἐστὶν ἡ παρρησία (5.14)",
+   "pass1": [
+    "1John.5.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.14-5.15",
+   "point": "Our boldness toward him is that he hears whatever we ask according to his will, and so we have what we have asked.",
+   "boundaryWording": "ἐάν τις ἴδῃ τὸν ἀδελφὸν αὐτοῦ ἁμαρτάνοντα (5.16)",
+   "pass1": [
+    "1John.5.14a"
+   ],
+   "change": "unchanged",
+   "reason": "Doubt recorded: 5.16-17 applies this asking to a brother's sin and may be one point with it; left as Pass 1 has it."
+  },
+  {
+   "range": "5.16-5.17",
+   "point": "Whoever sees his brother sinning a sin not to death shall ask, and life will be given him; there is sin to death, for which the author does not say to ask; all unrighteousness is sin, and there is sin not to death.",
+   "boundaryWording": "Οἴδαμεν ὅτι πᾶς ὁ γεγεννημένος (5.18)",
+   "pass1": [
+    "1John.5.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.18-5.20",
+   "point": "We know that the one born of God does not sin and is kept, that we are of God while the whole world lies in the evil one, and that the Son of God has come and given understanding to know the true one, in whom we are.",
+   "boundaryWording": "Τεκνία, φυλάξατε ἑαυτὰ (5.21)",
+   "pass1": [
+    "1John.5.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "range": "5.21",
+   "point": "Little children, guard yourselves from idols.",
+   "boundaryWording": "end of the book",
+   "pass1": [
+    "1John.5.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "1John.S1",
+   "range": "1.1-1.4",
+   "parent": null,
+   "boundaryWording": "Opens with Ὃ ἦν ἀπ’ ἀρχῆς (1.1); ends before Καὶ ἔστιν αὕτη ἡ ἀγγελία (1.5).",
+   "speakers": "The writer, speaking as one of a 'we' of witnesses (ἀκηκόαμεν, ἑωράκαμεν), to 'you' (ἀπαγγέλλομεν ὑμῖν).",
+   "intent": {
+    "withinSection": {
+     "statement": "To announce the life that appeared, so that the readers share the witnesses' fellowship.",
+     "basis": "stated",
+     "evidence": "ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν (1.3); ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη (1.4)"
+    },
+    "towardFirstAudience": {
+     "statement": "To ground what follows in the testimony of those who heard, saw and handled.",
+     "basis": "stated",
+     "evidence": "ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν ... αἱ χεῖρες ἡμῶν ἐψηλάφησαν (1.1)"
+    },
+    "withinWhole": {
+     "statement": "Takes up the language of John 1.1-4, 1.14 (ἀρχή, λόγος, ζωή, ἐθεασάμεθα); see the passage links.",
+     "basis": "inferred",
+     "evidence": "shared words with John 1.1-14, recorded on 1John.1.1a."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S2",
+   "range": "1.5-2.11",
+   "parent": null,
+   "boundaryWording": "Opens with Καὶ ἔστιν αὕτη ἡ ἀγγελία ... ὅτι ὁ θεὸς φῶς ἐστιν (1.5); closes with ἐν τῇ σκοτίᾳ περιπατεῖ ... ἡ σκοτία ἐτύφλωσεν τοὺς ὀφθαλμοὺς αὐτοῦ (2.11), followed by Γράφω ὑμῖν, τεκνία (2.12).",
+   "speakers": "The writer to the readers (Τεκνία μου 2.1; Ἀγαπητοί 2.7); claims of others are cited as hypothetical speech (ἐὰν εἴπωμεν; ὁ λέγων).",
+   "intent": {
+    "withinSection": {
+     "statement": "To test claims of fellowship with and knowledge of God, who is light, by conduct: acknowledging sin, keeping his commands, loving the brother.",
+     "basis": "stated",
+     "evidence": "ὁ θεὸς φῶς ἐστιν (1.5); ταῦτα γράφω ὑμῖν ἵνα μὴ ἁμάρτητε (2.1); ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν, ἐὰν τὰς ἐντολὰς αὐτοῦ τηρῶμεν (2.3)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers not sin, and know where they stand.",
+     "basis": "stated",
+     "evidence": "ἵνα μὴ ἁμάρτητε (2.1)"
+    },
+    "withinWhole": {
+     "statement": "Light and darkness, and the walker who does not know where he goes, are shared with John 12.35; see 1John.2.7b.",
+     "basis": "inferred",
+     "evidence": "shared words recorded at passage level."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S2a",
+   "range": "1.5-2.2",
+   "parent": "1John.S2",
+   "boundaryWording": "Opens at 1.5; closes with περὶ ὅλου τοῦ κόσμου (2.2); 2.3 opens a new test (Καὶ ἐν τούτῳ γινώσκομεν).",
+   "speakers": "As S2.",
+   "intent": {
+    "withinSection": {
+     "statement": "To set the claims to fellowship and sinlessness against the message that God is light, and to provide for sin committed.",
+     "basis": "stated",
+     "evidence": "ἐὰν εἴπωμεν (1.6, 1.8, 1.10); καὶ ἐάν τις ἁμάρτῃ, παράκλητον ἔχομεν (2.1)"
+    },
+    "towardFirstAudience": {
+     "statement": "That they not sin, and that sin when committed be confessed and cleansed.",
+     "basis": "stated",
+     "evidence": "ἵνα μὴ ἁμάρτητε (2.1); ἐὰν ὁμολογῶμεν (1.9)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S2b",
+   "range": "2.3-2.11",
+   "parent": "1John.S2",
+   "boundaryWording": "Opens with Καὶ ἐν τούτῳ γινώσκομεν (2.3); closes at 2.11.",
+   "speakers": "As S2; the claims are put as ὁ λέγων (2.4, 2.6, 2.9).",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that knowing and abiding in him are known by keeping his commands, and that the command is love of the brother.",
+     "basis": "stated",
+     "evidence": "ἐν τούτῳ γινώσκομεν (2.3, 2.5); ὁ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῷ φωτὶ μένει (2.10)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers test the claim to know him.",
+     "basis": "stated",
+     "evidence": "ὁ λέγων ὅτι Ἔγνωκα αὐτὸν ... ψεύστης ἐστίν (2.4)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S3",
+   "range": "2.12-2.17",
+   "parent": null,
+   "boundaryWording": "Opens with Γράφω ὑμῖν, τεκνία (2.12); closes with μένει εἰς τὸν αἰῶνα (2.17), followed by Παιδία, ἐσχάτη ὥρα ἐστίν (2.18).",
+   "speakers": "The writer to the readers, named as τεκνία/παιδία, πατέρες, νεανίσκοι.",
+   "intent": {
+    "withinSection": {
+     "statement": "To assure the readers of what they have (forgiveness, knowledge, victory) and to warn them not to love the world, which is passing away.",
+     "basis": "stated",
+     "evidence": "ὅτι ἀφέωνται ὑμῖν αἱ ἁμαρτίαι (2.12); Μὴ ἀγαπᾶτε τὸν κόσμον (2.15); ὁ κόσμος παράγεται (2.17)"
+    },
+    "towardFirstAudience": {
+     "statement": "Encouragement and warning to a known community.",
+     "basis": "stated",
+     "evidence": "the six γράφω/ἔγραψα clauses (2.12-14)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S4",
+   "range": "2.18-2.27",
+   "parent": null,
+   "boundaryWording": "Opens with Παιδία, ἐσχάτη ὥρα ἐστίν (2.18); closes with Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς (2.26) and μένετε ἐν αὐτῷ (2.27).",
+   "speakers": "The writer to the readers (Παιδία); the antichrists are described, not quoted.",
+   "intent": {
+    "withinSection": {
+     "statement": "To expose those who went out and deny the Son, and to hold the readers to what they heard from the beginning and to the anointing that teaches them.",
+     "basis": "stated",
+     "evidence": "ἐξ ἡμῶν ἐξῆλθαν (2.19); ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός (2.22); ὃ ἠκούσατε ἀπ’ ἀρχῆς, ἐν ὑμῖν μενέτω (2.24)"
+    },
+    "towardFirstAudience": {
+     "statement": "Protection against those leading them astray.",
+     "basis": "stated",
+     "evidence": "Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς (2.26)"
+    },
+    "withinWhole": {
+     "statement": "The coming of ἀντίχριστος is presented as something the readers had heard (καθὼς ἠκούσατε, 2.18); the term recurs in 2 John 7.",
+     "basis": "inferred",
+     "evidence": "shared word; recorded at passage level."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S5",
+   "range": "2.28-3.10",
+   "parent": null,
+   "boundaryWording": "Opens with Καὶ νῦν, τεκνία, μένετε ἐν αὐτῷ (2.28); closes with ἐν τούτῳ φανερά ἐστιν τὰ τέκνα τοῦ θεοῦ καὶ τὰ τέκνα τοῦ διαβόλου (3.10), followed by Ὅτι αὕτη ἐστὶν ἡ ἀγγελία (3.11).",
+   "speakers": "The writer to the readers (τεκνία 2.28, 3.7; ἀγαπητοί 3.2).",
+   "intent": {
+    "withinSection": {
+     "statement": "To set the children of God, born of him and awaiting his appearing, against those who do sin and are of the devil.",
+     "basis": "stated",
+     "evidence": "πᾶς ὁ ποιῶν τὴν δικαιοσύνην ἐξ αὐτοῦ γεγέννηται (2.29); τέκνα θεοῦ (3.1-2, 3.10); ἐκ τοῦ διαβόλου (3.8)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers not be led astray about righteousness and sin.",
+     "basis": "stated",
+     "evidence": "τεκνία, μηδεὶς πλανάτω ὑμᾶς (3.7)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S6",
+   "range": "3.11-3.24",
+   "parent": null,
+   "boundaryWording": "Opens with Ὅτι αὕτη ἐστὶν ἡ ἀγγελία ἣν ἠκούσατε ἀπ’ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους (3.11); closes with ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν (3.24), followed by Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε (4.1).",
+   "speakers": "The writer to the readers (ἀδελφοί 3.13; τεκνία 3.18; ἀγαπητοί 3.21).",
+   "intent": {
+    "withinSection": {
+     "statement": "To set out the message of loving one another, its pattern in his laying down his life, and the assurance and boldness it gives.",
+     "basis": "stated",
+     "evidence": "ἵνα ἀγαπῶμεν ἀλλήλους (3.11, 3.23); ἐκεῖνος ὑπὲρ ἡμῶν τὴν ψυχὴν αὐτοῦ ἔθηκεν (3.16); παρρησίαν ἔχομεν πρὸς τὸν θεόν (3.21)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers love in deed and have confidence before God.",
+     "basis": "stated",
+     "evidence": "μὴ ἀγαπῶμεν λόγῳ ... ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ (3.18)"
+    },
+    "withinWhole": {
+     "statement": "The section names Cain (3.12), retelling Genesis 4.",
+     "basis": "inferred",
+     "evidence": "named person; recorded at 1John.3.11b."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S7",
+   "range": "4.1-4.6",
+   "parent": null,
+   "boundaryWording": "Opens with Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε (4.1); closes with τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης (4.6).",
+   "speakers": "The writer to the readers (Ἀγαπητοί; τεκνία 4.4).",
+   "intent": {
+    "withinSection": {
+     "statement": "To give the readers a test by which to tell the spirit of God from the spirit of error.",
+     "basis": "stated",
+     "evidence": "δοκιμάζετε τὰ πνεύματα εἰ ἐκ τοῦ θεοῦ ἐστιν (4.1); ἐκ τούτου γινώσκομεν τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης (4.6)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers not believe every spirit, because many false prophets have gone out.",
+     "basis": "stated",
+     "evidence": "ὅτι πολλοὶ ψευδοπροφῆται ἐξεληλύθασιν εἰς τὸν κόσμον (4.1)"
+    },
+    "withinWhole": {
+     "statement": "The confession of Jesus Christ ἐν σαρκὶ ἐληλυθότα is shared with 2 John 7.",
+     "basis": "inferred",
+     "evidence": "shared words; recorded at 1John.4.1b."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S8",
+   "range": "4.7-4.21",
+   "parent": null,
+   "boundaryWording": "Opens with Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους (4.7); closes with ἵνα ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τὸν ἀδελφὸν αὐτοῦ (4.21), followed by Πᾶς ὁ πιστεύων (5.1).",
+   "speakers": "The writer to the readers (Ἀγαπητοί 4.7, 4.11); the witness 'we' reappears (ἡμεῖς τεθεάμεθα καὶ μαρτυροῦμεν, 4.14).",
+   "intent": {
+    "withinSection": {
+     "statement": "To ground the command to love one another in God's being love and in his sending the Son, and to show that love perfected removes fear before the judgment.",
+     "basis": "stated",
+     "evidence": "ὅτι ἡ ἀγάπη ἐκ τοῦ θεοῦ ἐστιν (4.7); ὁ θεὸς ἀγάπη ἐστίν (4.8, 4.16); ἵνα παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως (4.17)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers love one another and the brother they see.",
+     "basis": "stated",
+     "evidence": "ὁ γὰρ μὴ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ὃν ἑώρακεν, τὸν θεὸν ὃν οὐχ ἑώρακεν οὐ δύναται ἀγαπᾶν (4.20)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S9",
+   "range": "5.1-5.12",
+   "parent": null,
+   "boundaryWording": "Opens with Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς (5.1); closes with ὁ μὴ ἔχων τὸν υἱὸν τοῦ θεοῦ τὴν ζωὴν οὐκ ἔχει (5.12), followed by Ταῦτα ἔγραψα ὑμῖν (5.13).",
+   "speakers": "The writer to the readers; inclusive 'we'.",
+   "intent": {
+    "withinSection": {
+     "statement": "To show that faith that Jesus is the Christ, the Son of God, is birth from God and victory over the world, and that God's testimony is that life is in his Son.",
+     "basis": "stated",
+     "evidence": "ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ (5.5); αὕτη ἐστὶν ἡ μαρτυρία, ὅτι ζωὴν αἰώνιον ἔδωκεν ὁ θεὸς ἡμῖν (5.11)"
+    },
+    "towardFirstAudience": {
+     "statement": "That the readers believe God's testimony concerning his Son.",
+     "basis": "stated",
+     "evidence": "ὁ μὴ πιστεύων τῷ θεῷ ψεύστην πεποίηκεν αὐτόν (5.10)"
+    },
+    "withinWhole": {
+     "statement": "None recorded at section level.",
+     "basis": "inferred",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "1John.S10",
+   "range": "5.13-5.21",
+   "parent": null,
+   "boundaryWording": "Opens with Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε (5.13); closes the book with Τεκνία, φυλάξατε ἑαυτὰ ἀπὸ τῶν εἰδώλων (5.21).",
+   "speakers": "The writer to the readers.",
+   "intent": {
+    "withinSection": {
+     "statement": "To state the purpose of the writing (that they know they have eternal life) and to close with what 'we know' and a final command.",
+     "basis": "stated",
+     "evidence": "ἵνα εἰδῆτε ὅτι ζωὴν ἔχετε αἰώνιον (5.13); Οἴδαμεν (5.18, 5.19, 5.20); φυλάξατε ἑαυτὰ ἀπὸ τῶν εἰδώλων (5.21)"
+    },
+    "towardFirstAudience": {
+     "statement": "Assurance and a closing warning.",
+     "basis": "stated",
+     "evidence": "5.13; 5.21"
+    },
+    "withinWhole": {
+     "statement": "5.13 states a purpose for writing in words close to John 20.31; recorded at 1John.5.13a.",
+     "basis": "inferred",
+     "evidence": "shared words; inferred relation."
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1John.1.5b",
+    "1John.2.1a",
+    "1John.2.3a",
+    "1John.2.7b"
+   ],
+   "points": [
+    {
+     "ref": "1.5",
+     "wording": "ὁ θεὸς φῶς ἐστιν καὶ σκοτία"
+    },
+    {
+     "ref": "1.6",
+     "wording": "ἐν τῷ σκότει περιπατῶμεν"
+    },
+    {
+     "ref": "2.11",
+     "wording": "ἐν τῇ σκοτίᾳ περιπατεῖ"
+    }
+   ],
+   "status": "finding",
+   "note": "Light and darkness (φῶς, σκοτία/σκότος) and walking in them occur in the book only in 1.5-7 and 2.8-11; they open and close section 1John.S2."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "1John.1.5b",
+    "1John.2.1a"
+   ],
+   "points": [
+    {
+     "ref": "1.6",
+     "wording": "ἐὰν εἴπωμεν ὅτι κοινωνίαν ἔχομεν"
+    },
+    {
+     "ref": "1.7",
+     "wording": "ἐὰν δὲ ἐν τῷ φωτὶ περιπατῶμεν"
+    },
+    {
+     "ref": "1.8",
+     "wording": "ἐὰν εἴπωμεν ὅτι ἁμαρτίαν οὐκ ἔχομεν"
+    },
+    {
+     "ref": "1.9",
+     "wording": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν"
+    },
+    {
+     "ref": "1.10",
+     "wording": "ἐὰν εἴπωμεν ὅτι οὐχ ἡμαρτήκαμεν"
+    },
+    {
+     "ref": "2.1",
+     "wording": "καὶ ἐάν τις ἁμάρτῃ"
+    }
+   ],
+   "status": "observation",
+   "note": "Three false claims introduced by ἐὰν εἴπωμεν, each followed by a conditional answer (1.7, 1.9, 2.1). The first two answers are certain; that 2.1 answers 1.10 is an inference."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "1John.2.3a",
+    "1John.2.7b"
+   ],
+   "points": [
+    {
+     "ref": "2.4",
+     "wording": "ὁ λέγων ὅτι Ἔγνωκα αὐτὸν"
+    },
+    {
+     "ref": "2.6",
+     "wording": "ὁ λέγων ἐν αὐτῷ μένειν"
+    },
+    {
+     "ref": "2.9",
+     "wording": "ὁ λέγων ἐν τῷ φωτὶ εἶναι"
+    }
+   ],
+   "status": "finding",
+   "note": "Three claims introduced by ὁ λέγων, each tested by conduct."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "1John.2.12a"
+   ],
+   "points": [
+    {
+     "ref": "2.12",
+     "wording": "Γράφω ὑμῖν, τεκνία, ὅτι"
+    },
+    {
+     "ref": "2.13",
+     "wording": "γράφω ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπ’ ἀρχῆς"
+    },
+    {
+     "ref": "2.13",
+     "wording": "γράφω ὑμῖν, νεανίσκοι, ὅτι νενικήκατε τὸν πονηρόν"
+    },
+    {
+     "ref": "2.14",
+     "wording": "ἔγραψα ὑμῖν, παιδία, ὅτι ἐγνώκατε τὸν πατέρα"
+    },
+    {
+     "ref": "2.14",
+     "wording": "ἔγραψα ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπ’ ἀρχῆς"
+    },
+    {
+     "ref": "2.14",
+     "wording": "ἔγραψα ὑμῖν, νεανίσκοι, ὅτι ἰσχυροί ἐστε"
+    }
+   ],
+   "status": "finding",
+   "note": "Two panels of three addresses in the same order (children, fathers, young men), the first with γράφω, the second with ἔγραψα; the clauses to the fathers are identical."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1John.2.28b"
+   ],
+   "points": [
+    {
+     "ref": "2.28",
+     "wording": "ἐὰν φανερωθῇ σχῶμεν παρρησίαν"
+    },
+    {
+     "ref": "3.2",
+     "wording": "ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα"
+    }
+   ],
+   "status": "finding",
+   "note": "The same conditional ἐὰν φανερωθῇ frames the passage on abiding until his appearing."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "1John.3.4a",
+    "1John.3.7b"
+   ],
+   "points": [
+    {
+     "ref": "3.4",
+     "wording": "Πᾶς ὁ ποιῶν τὴν ἁμαρτίαν"
+    },
+    {
+     "ref": "3.8",
+     "wording": "ὁ ποιῶν τὴν ἁμαρτίαν ἐκ τοῦ διαβόλου ἐστίν"
+    },
+    {
+     "ref": "3.5",
+     "wording": "ἐκεῖνος ἐφανερώθη ἵνα τὰς ἁμαρτίας ἄρῃ"
+    },
+    {
+     "ref": "3.8",
+     "wording": "ἐφανερώθη ὁ υἱὸς τοῦ θεοῦ ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου"
+    },
+    {
+     "ref": "3.6",
+     "wording": "πᾶς ὁ ἐν αὐτῷ μένων οὐχ ἁμαρτάνει"
+    },
+    {
+     "ref": "3.9",
+     "wording": "πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ"
+    }
+   ],
+   "status": "observation",
+   "note": "Each panel has: the one who does sin; he appeared in order to (ἐφανερώθη ἵνα); the one in him / born of God does not sin. Held as an observation for a second analyst."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "1John.1.5b",
+    "1John.3.11b"
+   ],
+   "points": [
+    {
+     "ref": "1.5",
+     "wording": "Καὶ ἔστιν αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν"
+    },
+    {
+     "ref": "3.11",
+     "wording": "Ὅτι αὕτη ἐστὶν ἡ ἀγγελία ἣν ἠκούσατε ἀπ’ ἀρχῆς"
+    }
+   ],
+   "status": "observation",
+   "note": "The noun ἀγγελία occurs in the book only at 1.5 and 3.11, each time introducing a message (God is light; love one another). Whether the author uses it to open two halves of the letter is not shown by the wording alone."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "1John.2.3a",
+    "1John.3.16a",
+    "1John.3.19a",
+    "1John.3.23a",
+    "1John.3.7b",
+    "1John.4.13a",
+    "1John.4.17a",
+    "1John.4.1b",
+    "1John.4.7b",
+    "1John.5.1b"
+   ],
+   "points": [
+    {
+     "ref": "2.3",
+     "wording": "ἐν τούτῳ γινώσκομεν"
+    },
+    {
+     "ref": "2.5",
+     "wording": "ἐν τούτῳ γινώσκομεν"
+    },
+    {
+     "ref": "3.10",
+     "wording": "ἐν τούτῳ φανερά ἐστιν"
+    },
+    {
+     "ref": "3.16",
+     "wording": "ἐν τούτῳ ἐγνώκαμεν"
+    },
+    {
+     "ref": "3.19",
+     "wording": "ἐν τούτῳ γνωσόμεθα"
+    },
+    {
+     "ref": "3.24",
+     "wording": "ἐν τούτῳ γινώσκομεν"
+    },
+    {
+     "ref": "4.2",
+     "wording": "ἐν τούτῳ γινώσκετε"
+    },
+    {
+     "ref": "4.9",
+     "wording": "ἐν τούτῳ ἐφανερώθη"
+    },
+    {
+     "ref": "4.10",
+     "wording": "ἐν τούτῳ ἐστὶν ἡ ἀγάπη"
+    },
+    {
+     "ref": "4.13",
+     "wording": "Ἐν τούτῳ γινώσκομεν"
+    },
+    {
+     "ref": "4.17",
+     "wording": "ἐν τούτῳ τετελείωται"
+    },
+    {
+     "ref": "5.2",
+     "wording": "ἐν τούτῳ γινώσκομεν"
+    }
+   ],
+   "status": "finding",
+   "note": "A repeated formula introducing the sign by which something is known or shown."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1John.4.1b"
+   ],
+   "points": [
+    {
+     "ref": "4.1",
+     "wording": "μὴ παντὶ πνεύματι πιστεύετε"
+    },
+    {
+     "ref": "4.6",
+     "wording": "ἐκ τούτου γινώσκομεν τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης"
+    }
+   ],
+   "status": "observation",
+   "note": "The test of spirits opened in 4.1 is closed in 4.6 by naming the two spirits."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1John.4.7b"
+   ],
+   "points": [
+    {
+     "ref": "4.7",
+     "wording": "Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους"
+    },
+    {
+     "ref": "4.11",
+     "wording": "ἀγαπητοί ... καὶ ἡμεῖς ὀφείλομεν ἀλλήλους ἀγαπᾶν"
+    },
+    {
+     "ref": "4.12",
+     "wording": "ἐὰν ἀγαπῶμεν ἀλλήλους"
+    }
+   ],
+   "status": "finding",
+   "note": "The exhortation to love one another opens and closes the passage."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "1John.5.18a"
+   ],
+   "points": [
+    {
+     "ref": "5.18",
+     "wording": "Οἴδαμεν ὅτι πᾶς ὁ γεγεννημένος"
+    },
+    {
+     "ref": "5.19",
+     "wording": "οἴδαμεν ὅτι ἐκ τοῦ θεοῦ ἐσμεν"
+    },
+    {
+     "ref": "5.20",
+     "wording": "οἴδαμεν δὲ ὅτι ὁ υἱὸς τοῦ θεοῦ ἥκει"
+    }
+   ],
+   "status": "finding",
+   "note": "Three closing statements introduced by οἴδαμεν."
+  },
+  {
+   "kind": "inclusio",
+   "passages": [
+    "1John.1.1b",
+    "1John.5.18a"
+   ],
+   "points": [
+    {
+     "ref": "1.2",
+     "wording": "τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα"
+    },
+    {
+     "ref": "5.20",
+     "wording": "οὗτός ἐστιν ὁ ἀληθινὸς θεὸς καὶ ζωὴ αἰώνιος"
+    }
+   ],
+   "status": "observation",
+   "note": "ζωὴ αἰώνιος in the first and last passages of substance; it also occurs at 2.25, 3.15, 5.11, 5.13, so the framing is not established."
+  }
+ ],
+ "date": "2026-12-16"
+}

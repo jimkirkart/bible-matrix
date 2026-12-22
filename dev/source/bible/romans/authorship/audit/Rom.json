@@ -1,0 +1,35 @@
+{
+ "book": "Rom",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "timeline.written.positions",
+   "problem": "Only one position (55..58) is recorded, described as a 'widely held reckoning' from the Acts sequence and the Gallio anchor, with no named holder. Alternative Pauline chronologies that set the letters' dates independently of, or against, the Acts sequence (e.g. J. Knox, Chapters in a Life of Paul; G. Lüdemann, Paul, Apostle to the Gentiles: Studies in Chronology, reported to date the founding visit to Corinth c. AD 41; to be verified) are not recorded. A single unattributed reckoning makes the envelope narrower than the scholarship and privileges one position, contrary to the timeline rule.",
+   "evidence": "Rom.json scholarship lists one dating position linked to a reference-work page; no alternative chronology appears in scholarship, conflicts or timeline.",
+   "proposed_fix": "Name the holders of the Acts-based reckoning; add the 'letters-first' chronologies (Knox, Lüdemann, Jewett or others) as separate positions with their own ranges once verified from the works, and widen the lane envelope accordingly; or state in basis that alternatives were not examined."
+  },
+  {
+   "severity": "major",
+   "field": "witnesses; conflicts[1]",
+   "problem": "Conflicts[1] records that the doxology's position differs and that the letter circulated in more than one form, but the principal ancient witness is missing: Origen (Commentary on Romans, on 16:25-27, in Rufinus' Latin) reports that Marcion removed the doxology and cut away everything after 14:23. This is the earliest testimony to a shorter form.",
+   "evidence": "witnesses[3] (Marcion) states only inclusion; no Origen entry.",
+   "proposed_fix": "Add Origen's report (tier 4, with a link found by search) and cite it in conflicts[1]."
+  },
+  {
+   "severity": "minor",
+   "field": "internal_testimony[12]",
+   "problem": "The cited verses Rom 16:25-27 are absent from the project's local text, and 16:24 carries the Greek with an English note that the ASV omits the verse. The record's reference is correct in standard numbering; the defect is in the local text, which prevents checking this entry.",
+   "evidence": "/mnt/project-files/matrix/v2/data/text/Rom.json: keys 16.25-16.27 missing; no 14.24; 16.24 = Greek + '[The ASV 1901 does not include this verse in its main text]'.",
+   "proposed_fix": "No change to the record; report the gap to the text-data maintainers and note in the entry that the doxology's placement varies (14:23, 15:33, 16:24 in some witnesses)."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses",
+   "problem": "Irenaeus' explicit citations of Romans by name (e.g. Against Heresies 3.16.3) are not recorded; the attestation chain begins with Marcion and the Muratorian Fragment.",
+   "evidence": "witnesses[].",
+   "proposed_fix": "Add Irenaeus as a tier-4 witness with link."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

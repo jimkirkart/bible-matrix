@@ -1,0 +1,765 @@
+[
+{
+"id": "Jonah.1.1a",
+"ref": "Jonah.1.1",
+"end": "Jonah.1.3",
+"heb": "וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה בֶן־אֲמִתַּי לֵאמֹר … קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי … וַיָּקָם יוֹנָה לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה וַיֵּרֶד יָפוֹ וַיִּמְצָא אָנִיָּה בָּאָה תַרְשִׁישׁ וַיִּתֵּן שְׂכָרָהּ וַיֵּרֶד בָּהּ לָבוֹא עִמָּהֶם תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה",
+"gloss": "And the word of YHWH came to Jonah son of Amittai, saying: arise, go to Nineveh the great city and call out against it, for their evil has come up before me; and Jonah arose to flee to Tarshish from before YHWH, and he went down to Joppa and found a ship going to Tarshish, and he paid its fare and went down into it to go with them to Tarshish from before YHWH",
+"claim": "The narrator states that the word of YHWH told Jonah son of Amittai to go and cry against Nineveh because its evil had come up before Him, but Jonah fled toward Tarshish from YHWH's presence, going down to Joppa and boarding a ship.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Nineveh",
+"ref": "Jonah.1.2",
+"note": "\"their evil has come up before me\""
+}
+],
+"subject": [
+"history_geography",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic narrative",
+"criterion": "word-event formula וַיְהִי דְּבַר־יְהוָה; wayyiqtol chain"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"links": [
+{
+"ref": "2Kgs.14.25",
+"type": "callback",
+"note": "יוֹנָה בֶן־אֲמִתַּי הַנָּבִיא in the reign of Jeroboam son of Joash",
+"to": [
+"2Kgs.14.25a"
+]
+},
+{
+"ref": "Jonah.3.1",
+"type": "repetition",
+"note": "וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה ... קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה",
+"to": [
+"Jonah.3.1a"
+]
+}
+],
+"metaCandidate": "Nineveh as Assyrian royal city; Joppa port; Tarshish (Phoenician trade)",
+"keyTerms": [
+{
+"lemma": "רָעָה",
+"gloss": "evil"
+},
+{
+"lemma": "בָּרַח",
+"gloss": "flee"
+},
+{
+"lemma": "תַּרְשִׁישׁ",
+"gloss": "Tarshish"
+},
+{
+"lemma": "קָרָא",
+"gloss": "call out"
+}
+]
+},
+{
+"id": "Jonah.1.4a",
+"ref": "Jonah.1.4",
+"end": "Jonah.1.6",
+"heb": "וַיהוָה הֵטִיל רוּחַ־גְּדוֹלָה אֶל־הַיָּם וַיְהִי סַעַר־גָּדוֹל בַּיָּם וְהָאֳנִיָּה חִשְּׁבָה לְהִשָּׁבֵר … וַיִּירְאוּ הַמַּלָּחִים וַיִּזְעֲקוּ אִישׁ אֶל־אֱלֹהָיו וַיָּטִלוּ אֶת־הַכֵּלִים אֲשֶׁר בָּאֳנִיָּה אֶל־הַיָּם לְהָקֵל מֵעֲלֵיהֶם וְיוֹנָה יָרַד אֶל־יַרְכְּתֵי הַסְּפִינָה וַיִּשְׁכַּב וַיֵּרָדַם … וַיִּקְרַב אֵלָיו רַב הַחֹבֵל וַיֹּאמֶר לוֹ מַה־לְּךָ נִרְדָּם קוּם קְרָא אֶל־אֱלֹהֶיךָ אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ וְלֹא נֹאבֵד",
+"gloss": "And YHWH hurled a great wind to the sea, and there was a great storm on the sea, and the ship thought to break up; and the sailors feared and cried each to his god … and Jonah had gone down to the recesses of the vessel and lay down and fell fast asleep; and the chief of the sailors came near to him and said: what is with you, sleeper? arise, call to your god; perhaps the god will give a thought to us and we will not perish",
+"claim": "The narrator states that YHWH hurled a great wind on the sea, the sailors feared and cried each to his god and lightened the ship, while Jonah slept in its hold; the captain urged him to call on his god, in case the god would spare them.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"history_geography",
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain with disjunctive clauses and direct speech"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"keyTerms": [
+{
+"lemma": "טוּל",
+"gloss": "hurl"
+},
+{
+"lemma": "סַעַר",
+"gloss": "storm"
+},
+{
+"lemma": "זָעַק",
+"gloss": "cry out"
+},
+{
+"lemma": "עָשַׁת",
+"gloss": "give thought"
+}
+]
+},
+{
+"id": "Jonah.1.7a",
+"ref": "Jonah.1.7",
+"end": "Jonah.1.10",
+"heb": "וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ לְכוּ וְנַפִּילָה גוֹרָלוֹת וְנֵדְעָה בְּשֶׁלְּמִי הָרָעָה הַזֹּאת לָנוּ וַיַּפִּלוּ גּוֹרָלוֹת וַיִּפֹּל הַגּוֹרָל עַל־יוֹנָה … וַיֹּאמֶר אֲלֵיהֶם עִבְרִי אָנֹכִי וְאֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲנִי יָרֵא אֲשֶׁר־עָשָׂה אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה … וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה וַיֹּאמְרוּ אֵלָיו מַה־זֹּאת עָשִׂיתָ כִּי־יָדְעוּ הָאֲנָשִׁים כִּי־מִלִּפְנֵי יְהוָה הוּא בֹרֵחַ כִּי הִגִּיד לָהֶם",
+"gloss": "And they said each to his fellow: come, let us cast lots and know on whose account this evil is ours; and they cast lots and the lot fell on Jonah … and he said to them: a Hebrew am I, and YHWH the God of the heavens I fear, who made the sea and the dry land; and the men feared a great fear and said to him: what is this you have done? for the men knew that from before YHWH he was fleeing, for he had told them",
+"claim": "The narrator states that the sailors cast lots, which fell on Jonah; questioned, Jonah said he was a Hebrew who feared YHWH the God of heaven who made the sea and the dry land, and the men, knowing he was fleeing from YHWH, were greatly afraid.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"evaluations": [
+{
+"evaluator": "Jonah",
+"of": "himself",
+"ref": "Jonah.1.9",
+"note": "\"a Hebrew am I, and YHWH God of heaven I fear\""
+}
+],
+"subject": [
+"god_nature",
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain, direct speech; Jonah's self-description in verbless clause"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"keyTerms": [
+{
+"lemma": "גּוֹרָל",
+"gloss": "lot"
+},
+{
+"lemma": "עִבְרִי",
+"gloss": "Hebrew"
+},
+{
+"lemma": "יָרֵא",
+"gloss": "fear"
+},
+{
+"lemma": "יַבָּשָׁה",
+"gloss": "dry land"
+}
+]
+},
+{
+"id": "Jonah.1.11a",
+"ref": "Jonah.1.11",
+"end": "Jonah.1.16",
+"heb": "וַיֹּאמֶר אֲלֵיהֶם שָׂאוּנִי וַהֲטִילֻנִי אֶל־הַיָּם וְיִשְׁתֹּק הַיָּם מֵעֲלֵיכֶם כִּי יוֹדֵעַ אָנִי כִּי בְשֶׁלִּי הַסַּעַר הַגָּדוֹל הַזֶּה עֲלֵיכֶם … וַיִּקְרְאוּ אֶל־יְהוָה וַיֹּאמְרוּ אָנָּה יְהוָה אַל־נָא נֹאבְדָה בְּנֶפֶשׁ הָאִישׁ הַזֶּה וְאַל־תִּתֵּן עָלֵינוּ דָּם נָקִיא כִּי־אַתָּה יְהוָה כַּאֲשֶׁר חָפַצְתָּ עָשִׂיתָ … וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים",
+"gloss": "And he said to them: lift me up and hurl me into the sea, and the sea will become quiet for you, for I know that on my account this great storm is upon you … and they called to YHWH and said: ah, YHWH, let us not perish for this man's life, and do not put on us innocent blood, for you, YHWH, as you pleased you have done … and the men feared a great fear of YHWH, and they sacrificed a sacrifice to YHWH and vowed vows",
+"claim": "The narrator states that Jonah told the sailors to throw him into the sea, since the storm was on his account; after failing to row to land they prayed to YHWH not to hold them guilty of innocent blood, threw Jonah overboard, the sea ceased raging, and they feared YHWH greatly, sacrificed and made vows.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"evaluations": [
+{
+"evaluator": "sailors",
+"of": "YHWH",
+"ref": "Jonah.1.14",
+"note": "\"you, YHWH, have done as you pleased\""
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain; prayer; resolution with sacrifices"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"keyTerms": [
+{
+"lemma": "דָּם נָקִי",
+"gloss": "innocent blood"
+},
+{
+"lemma": "חָפֵץ",
+"gloss": "please"
+},
+{
+"lemma": "נֶדֶר",
+"gloss": "vow"
+},
+{
+"lemma": "זַעַף",
+"gloss": "raging"
+}
+]
+},
+{
+"id": "Jonah.2.1a",
+"ref": "Jonah.2.1",
+"end": "Jonah.2.2",
+"heb": "וַיְמַן יְהוָה דָּג גָּדוֹל לִבְלֹעַ אֶת־יוֹנָה וַיְהִי יוֹנָה בִּמְעֵי הַדָּג שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת … וַיִּתְפַּלֵּל יוֹנָה אֶל־יְהוָה אֱלֹהָיו מִמְּעֵי הַדָּגָה",
+"gloss": "And YHWH appointed a great fish to swallow Jonah, and Jonah was in the belly of the fish three days and three nights; and Jonah prayed to YHWH his God from the belly of the fish",
+"claim": "The narrator states that YHWH appointed a great fish to swallow Jonah, that Jonah was in its belly three days and three nights, and that he prayed from there to YHWH his God.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"links": [
+{
+"ref": "Matt.12.40",
+"type": "quotation",
+"note": "Jesus cites ἦν Ἰωνᾶς ἐν τῇ κοιλίᾳ τοῦ κήτους τρεῖς ἡμέρας καὶ τρεῖς νύκτας (LXX of Jonah 2.1)",
+"to": [
+"Matt.12.38a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "מָנָה",
+"gloss": "appoint"
+},
+{
+"lemma": "דָּג",
+"gloss": "fish"
+},
+{
+"lemma": "בָּלַע",
+"gloss": "swallow"
+},
+{
+"lemma": "פָּלַל",
+"gloss": "pray"
+}
+]
+},
+{
+"id": "Jonah.2.3a",
+"ref": "Jonah.2.3",
+"end": "Jonah.2.7",
+"heb": "וַיֹּאמֶר קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי מִבֶּטֶן שְׁאוֹל שִׁוַּעְתִּי שָׁמַעְתָּ קוֹלִי … וַתַּשְׁלִיכֵנִי מְצוּלָה בִּלְבַב יַמִּים וְנָהָר יְסֹבְבֵנִי כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי … וַאֲנִי אָמַרְתִּי נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ אַךְ אוֹסִיף לְהַבִּיט אֶל־הֵיכַל … לְעוֹלָם וַתַּעַל מִשַּׁחַת חַיַּי יְהוָה",
+"gloss": "And he said: I called out of my distress to YHWH and he answered me; from the belly of Sheol I cried for help, you heard my voice; and you cast me into the deep, into the heart of the seas, and the river surrounds me; all your breakers and your waves passed over me; and I said: I am driven out from before your eyes; yet I will again look toward your holy temple … and you brought up my life from the pit, YHWH my God",
+"claim": "Jonah's psalm states that he called to YHWH from distress and the belly of Sheol and was answered; YHWH cast him into the deep, waters and weeds engulfed him, he went down to the roots of the mountains, yet YHWH brought his life up from the pit.",
+"speaker": {
+"type": "human",
+"name": "Jonah",
+"mediator": null
+},
+"addressee": "YHWH",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "psalm of thanksgiving",
+"criterion": "poetic parallelism; first-person report of distress and rescue addressed to God"
+},
+"setting": "Jonah in the belly of the fish.",
+"links": [
+{
+"ref": "Ps.42.8",
+"type": "repetition",
+"note": "כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ",
+"to": [
+"Ps.42.7a"
+]
+},
+{
+"ref": "Ps.120.1",
+"type": "repetition",
+"note": "אֶל־יְהוָה בַּצָּרָתָה לִּי קָרָאתִי וַיַּעֲנֵנִי",
+"to": [
+"Ps.120.1a",
+"Ps.120.1b"
+]
+},
+{
+"ref": "Ps.31.23",
+"type": "repetition",
+"note": "וַאֲנִי אָמַרְתִּי ... נִגְרַזְתִּי מִנֶּגֶד עֵינֶיךָ",
+"to": [
+"Ps.31.22a"
+]
+}
+],
+"divergence": "Theodotion and some read אֵיךְ ('how will I again look') for אַךְ in 2.5. Unverified.",
+"keyTerms": [
+{
+"lemma": "שְׁאוֹל",
+"gloss": "Sheol"
+},
+{
+"lemma": "מְצוּלָה",
+"gloss": "deep"
+},
+{
+"lemma": "הֵיכָל",
+"gloss": "temple"
+},
+{
+"lemma": "שַׁחַת",
+"gloss": "pit"
+}
+]
+},
+{
+"id": "Jonah.2.8a",
+"ref": "Jonah.2.8",
+"end": "Jonah.2.11",
+"heb": "בְּהִתְעַטֵּף עָלַי נַפְשִׁי אֶת־יְהוָה זָכָרְתִּי וַתָּבוֹא אֵלֶיךָ תְּפִלָּתִי אֶל־הֵיכַל … מְשַׁמְּרִים הַבְלֵי־שָׁוְא חַסְדָּם יַעֲזֹבוּ … וַאֲנִי בְּקוֹל תּוֹדָה אֶזְבְּחָה־לָּךְ אֲשֶׁר נָדַרְתִּי אֲשַׁלֵּמָה יְשׁוּעָתָה לַיהוָה … וַיֹּאמֶר יְהוָה לַדָּג וַיָּקֵא אֶת־יוֹנָה אֶל־הַיַּבָּשָׁה",
+"gloss": "When my soul fainted upon me, YHWH I remembered, and my prayer came to you, to your holy temple; those who keep vain idols forsake their loyalty; but I with a voice of thanksgiving will sacrifice to you; what I have vowed I will pay; salvation belongs to YHWH … and YHWH spoke to the fish, and it vomited Jonah onto the dry land",
+"claim": "Jonah's psalm declares that he remembered YHWH when fainting and his prayer reached the holy temple, that those who regard vain idols forsake their loyalty, and he vows thanksgiving sacrifice, saying salvation is YHWH's; the narrator states that YHWH spoke to the fish and it vomited Jonah onto dry land.",
+"speaker": {
+"type": "human",
+"name": "Jonah",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "Jonah",
+"of": "idol-keepers",
+"ref": "Jonah.2.9",
+"note": "\"those who keep vain idols forsake their loyalty\""
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "psalm conclusion + narrative",
+"criterion": "vow and confession formula; wayyiqtol resumption"
+},
+"setting": "Jonah in the belly of the fish.",
+"links": [
+{
+"ref": "Ps.31.7",
+"type": "repetition",
+"note": "הַשֹּׁמְרִים הַבְלֵי־שָׁוְא",
+"to": [
+"Ps.31.7a"
+]
+},
+{
+"ref": "Ps.3.9",
+"type": "repetition",
+"note": "לַיהוָה הַיְשׁוּעָה",
+"to": [
+"Ps.3.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "הֶבֶל",
+"gloss": "vanity/idol"
+},
+{
+"lemma": "תּוֹדָה",
+"gloss": "thanksgiving"
+},
+{
+"lemma": "יְשׁוּעָה",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "Jonah.3.1a",
+"ref": "Jonah.3.1",
+"end": "Jonah.3.4",
+"heb": "וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית לֵאמֹר … קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וִּקְרָא אֵלֶיהָ אֶת־הַקְּרִיאָה אֲשֶׁר אָנֹכִי דֹּבֵר אֵלֶיךָ … וַיָּקָם יוֹנָה וַיֵּלֶךְ אֶל־נִינְוֶה כִּדְבַר יְהוָה וְנִינְוֵה הָיְתָה עִיר־גְּדוֹלָה לֵאלֹהִים מַהֲלַךְ שְׁלֹשֶׁת יָמִים … וַיִּקְרָא וַיֹּאמַר עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת",
+"gloss": "And the word of YHWH came to Jonah a second time, saying: arise, go to Nineveh the great city and call to it the proclamation which I am speaking to you; and Jonah arose and went to Nineveh according to the word of YHWH; and Nineveh was a great city to God, a walk of three days … and he called out and said: yet forty days and Nineveh is overturned",
+"claim": "The narrator states that YHWH's word came to Jonah a second time, that Jonah went to Nineveh, a city 'great to God' of three days' walk, and after a day's walk proclaimed: forty more days and Nineveh is overturned.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"history_geography",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "prophetic narrative",
+"criterion": "word-event formula; wayyiqtol chain; quoted proclamation"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"links": [
+{
+"ref": "Jonah.1.1",
+"type": "repetition",
+"note": "וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה ... קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה",
+"to": [
+"Jonah.1.1a"
+]
+},
+{
+"ref": "Gen.19.25",
+"type": "callback",
+"note": "הפך overthrow (cf. Sodom)",
+"to": [
+"Gen.19.23a"
+]
+}
+],
+"metaCandidate": "Size of Nineveh (Sennacherib's enlargement, walls ~12 km)",
+"flag": {
+"reason": "עִיר־גְּדוֹלָה לֵאלֹהִים may be a superlative idiom ('an exceedingly great city') or 'great to/for God'; reading undecided."
+},
+"keyTerms": [
+{
+"lemma": "קְרִיאָה",
+"gloss": "proclamation"
+},
+{
+"lemma": "הָפַךְ",
+"gloss": "overturn"
+},
+{
+"lemma": "מַהֲלָךְ",
+"gloss": "walk/journey"
+}
+]
+},
+{
+"id": "Jonah.3.5a",
+"ref": "Jonah.3.5",
+"end": "Jonah.3.9",
+"heb": "וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים וַיִּקְרְאוּ־צוֹם וַיִּלְבְּשׁוּ שַׂקִּים מִגְּדוֹלָם וְעַד־קְטַנָּם … וַיִּגַּע הַדָּבָר אֶל־מֶלֶך נִינְוֵה וַיָּקָם מִכִּסְאוֹ וַיַּעֲבֵר אַדַּרְתּוֹ מֵעָלָיו וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר … וְיִתְכַּסּוּ שַׂקִּים הָאָדָם וְהַבְּהֵמָה וְיִקְרְאוּ אֶל־אֱלֹהִים בְּחָזְקָה וְיָשֻׁבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה וּמִן־הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם … מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים וְשָׁב מֵחֲרוֹן אַפּוֹ וְלֹא",
+"gloss": "And the men of Nineveh believed God, and they called a fast and put on sackcloth from their greatest to their least … and the word reached the king of Nineveh, and he arose from his throne and removed his robe from upon him and covered himself with sackcloth and sat on the ashes … and let them be covered with sackcloth, man and beast, and call to God with strength, and let them turn each from his evil way and from the violence that is in their hands; who knows, God may turn and relent and turn from the burning of his anger, and we will not perish",
+"claim": "The narrator states that the people of Nineveh believed God, fasted and wore sackcloth from greatest to least; the king left his throne, sat in ashes, and decreed that humans and animals fast, wear sackcloth, cry to God and turn from evil and violence, in hope that God might relent.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"humanity",
+"god_nature",
+"history_geography"
+],
+"form": {
+"label": "narrative with decree",
+"criterion": "wayyiqtol chain; royal decree introduced by מִטַּעַם הַמֶּלֶךְ with jussives"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"priority": {
+"kind": "ranking",
+"heb": "מִגְּדוֹלָם וְעַד־קְטַנָּם",
+"note": "Totality expressed by rank: \"from their greatest to their least\" (מִגְּדוֹלָם וְעַד־קְטַנָּם)."
+},
+"links": [
+{
+"ref": "Joel.2.14",
+"type": "repetition",
+"note": "מִי יוֹדֵעַ יָשׁוּב וְנִחָם",
+"to": [
+"Joel.2.12a"
+]
+},
+{
+"ref": "Jer.18.8",
+"type": "callback",
+"note": "וְשָׁב הַגּוֹי ... מֵרָעָתוֹ וְנִחַמְתִּי עַל־הָרָעָה",
+"to": [
+"Jer.18.5a"
+]
+}
+],
+"metaCandidate": "Assyrian royal decrees (ṭēmu, cf. טַעַם) issued by king and nobles; mourning rites in Assyria",
+"flag": {
+"reason": "Use of טַעַם (Akkadian ṭēmu) as decree term noted; also uncertain whether 'his nobles' co-issue the decree."
+},
+"keyTerms": [
+{
+"lemma": "אָמַן",
+"gloss": "believe"
+},
+{
+"lemma": "צוֹם",
+"gloss": "fast"
+},
+{
+"lemma": "שַׂק",
+"gloss": "sackcloth"
+},
+{
+"lemma": "שׁוּב",
+"gloss": "turn"
+}
+]
+},
+{
+"id": "Jonah.3.10a",
+"ref": "Jonah.3.10",
+"end": "Jonah.3.10",
+"heb": "וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה אֲשֶׁר־דִּבֶּר לַעֲשׂוֹת־לָהֶם וְלֹא עָשָׂה",
+"gloss": "And God saw their deeds, that they turned from their evil way, and God relented concerning the evil which he had spoken to do to them, and he did not do it",
+"claim": "The narrator states that God saw that Nineveh turned from its evil way and relented of the evil He had said He would do to them, and did not do it.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "narrative",
+"criterion": "wayyiqtol chain"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"links": [
+{
+"ref": "Exod.32.14",
+"type": "callback",
+"note": "וַיִּנָּחֶם יְהוָה עַל־הָרָעָה אֲשֶׁר דִּבֶּר לַעֲשׂוֹת לְעַמּוֹ",
+"to": [
+"Exod.32.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "נִחַם",
+"gloss": "relent"
+},
+{
+"lemma": "רָעָה",
+"gloss": "evil/disaster"
+},
+{
+"lemma": "מַעֲשֶׂה",
+"gloss": "deed"
+}
+]
+},
+{
+"id": "Jonah.4.1a",
+"ref": "Jonah.4.1",
+"end": "Jonah.4.4",
+"heb": "וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ … וַיִּתְפַּלֵּל אֶל־יְהוָה וַיֹּאמַר אָנָּה יְהוָה הֲלוֹא־זֶה דְבָרִי עַד־הֱיוֹתִי עַל־אַדְמָתִי עַל־כֵּן קִדַּמְתִּי לִבְרֹחַ תַּרְשִׁישָׁה כִּי יָדַעְתִּי כִּי אַתָּה אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה … וְעַתָּה יְהוָה קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי … וַיֹּאמֶר יְהוָה הַהֵיטֵב חָרָה לָךְ",
+"gloss": "And it was evil to Jonah, a great evil, and he was angry; and he prayed to YHWH and said: ah, YHWH, was this not my word while I was on my ground? therefore I hastened to flee to Tarshish, for I knew that you are a gracious and compassionate God, slow to anger and abundant in loyalty, and relenting concerning evil; and now, YHWH, take my life from me, for better my death than my life. And YHWH said: is it good that you are angry?",
+"claim": "The narrator states that Jonah was greatly displeased and angry; Jonah tells YHWH that he fled to Tarshish because he knew YHWH to be a gracious and compassionate God, slow to anger, abundant in loyalty and relenting of evil, and asks to die, saying death is better than life; YHWH asks whether his anger is good.",
+"speaker": {
+"type": "human",
+"name": "Jonah",
+"mediator": null
+},
+"addressee": "YHWH",
+"evaluations": [
+{
+"evaluator": "Jonah",
+"of": "YHWH",
+"ref": "Jonah.4.2",
+"note": "\"a gracious and compassionate God, slow to anger, abundant in loyalty, relenting of evil\""
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with prayer and dialogue",
+"criterion": "wayyiqtol; prayer with confessional formula; divine question"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"priority": {
+"kind": "ranking",
+"heb": "כִּי טוֹב מוֹתִי מֵחַיָּי",
+"note": "Jonah ranks death over life: טוֹב מוֹתִי מֵחַיָּי, \"better my death than my life\"."
+},
+"links": [
+{
+"ref": "Exod.34.6",
+"type": "formula",
+"note": "אֵל רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד",
+"to": [
+"Exod.34.6a"
+]
+},
+{
+"ref": "Joel.2.13",
+"type": "repetition",
+"note": "חַנּוּן וְרַחוּם הוּא אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה",
+"to": [
+"Joel.2.12a"
+]
+},
+{
+"ref": "1Kgs.19.4",
+"type": "callback",
+"note": "Elijah: קַח נַפְשִׁי ... כִּי־לֹא־טוֹב אָנֹכִי מֵאֲבֹתָי",
+"to": [
+"1Kgs.19.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "חַנּוּן",
+"gloss": "gracious"
+},
+{
+"lemma": "רַחוּם",
+"gloss": "compassionate"
+},
+{
+"lemma": "חֶסֶד",
+"gloss": "loyalty"
+},
+{
+"lemma": "חָרָה",
+"gloss": "be angry"
+}
+]
+},
+{
+"id": "Jonah.4.5a",
+"ref": "Jonah.4.5",
+"end": "Jonah.4.9",
+"heb": "וַיֵּצֵא יוֹנָה מִן־הָעִיר וַיֵּשֶׁב מִקֶּדֶם לָעִיר וַיַּעַשׂ לוֹ שָׁם סֻכָּה וַיֵּשֶׁב תַּחְתֶּיהָ בַּצֵּל עַד אֲשֶׁר יִרְאֶה מַה־יִּהְיֶה בָּעִיר … וַיְמַן יְהוָה־אֱלֹהִים קִיקָיוֹן וַיַּעַל מֵעַל לְיוֹנָה לִהְיוֹת צֵל עַל־רֹאשׁוֹ לְהַצִּיל לוֹ מֵרָעָתוֹ וַיִּשְׂמַח יוֹנָה עַל־הַקִּיקָיוֹן שִׂמְחָה גְדוֹלָה … וַיִּתְעַלָּף וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת וַיֹּאמֶר טוֹב מוֹתִי מֵחַיָּי … וַיֹּאמֶר אֱלֹהִים אֶל־יוֹנָה הַהֵיטֵב חָרָה־לְךָ עַל־הַקִּיקָיוֹן וַיֹּאמֶר הֵיטֵב חָרָה־לִי עַד־מָוֶת",
+"gloss": "And Jonah went out from the city and sat east of the city and made himself a booth there and sat under it in the shade until he should see what would be in the city … and YHWH God appointed a qiqayon, and it went up over Jonah to be a shade over his head, to deliver him from his evil, and Jonah rejoiced over the qiqayon a great joy … and he asked for himself to die and said: better my death than my life. And God said to Jonah: is it good that you are angry over the qiqayon? and he said: it is good that I am angry, to death",
+"claim": "The narrator states that Jonah waited east of Nineveh in a booth; God appointed a qiqayon plant to shade him, which pleased him greatly, then a worm to destroy it and a scorching east wind, so that Jonah fainted and asked to die; asked whether his anger over the plant was right, Jonah answered that he was angry enough to die.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "reader",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "narrative with dialogue",
+"criterion": "wayyiqtol chain with repeated וַיְמַן; divine question and reply"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"priority": {
+"kind": "ranking",
+"heb": "טוֹב מוֹתִי מֵחַיָּי",
+"note": "Jonah again: \"better my death than my life\" (טוֹב מוֹתִי מֵחַיָּי)."
+},
+"links": [
+{
+"ref": "Jonah.4.3",
+"type": "repetition",
+"note": "טוֹב מוֹתִי מֵחַיָּי",
+"to": [
+"Jonah.4.1a"
+]
+},
+{
+"ref": "Jonah.4.4",
+"type": "repetition",
+"note": "הַהֵיטֵב חָרָה לָךְ",
+"to": [
+"Jonah.4.1a"
+]
+}
+],
+"flag": {
+"reason": "Identity of the קִיקָיוֹן plant is uncertain (castor plant, gourd); חֲרִישִׁית (4.8) is a hapax ('scorching'/'silent')."
+},
+"keyTerms": [
+{
+"lemma": "קִיקָיוֹן",
+"gloss": "qiqayon (plant)"
+},
+{
+"lemma": "מָנָה",
+"gloss": "appoint"
+},
+{
+"lemma": "תּוֹלַעַת",
+"gloss": "worm"
+},
+{
+"lemma": "צֵל",
+"gloss": "shade"
+}
+]
+},
+{
+"id": "Jonah.4.10a",
+"ref": "Jonah.4.10",
+"end": "Jonah.4.11",
+"heb": "וַיֹּאמֶר יְהוָה אַתָּה חַסְתָּ עַל־הַקִּיקָיוֹן אֲשֶׁר לֹא־עָמַלְתָּ בּוֹ וְלֹא גִדַּלְתּוֹ שֶׁבִּן־לַיְלָה הָיָה וּבִן־לַיְלָה אָבָד … וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה אֲשֶׁר יֶשׁ־בָּהּ הַרְבֵּה מִשְׁתֵּים־עֶשְׂרֵה רִבּוֹ אָדָם אֲשֶׁר לֹא־יָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹ וּבְהֵמָה רַבָּה",
+"gloss": "And YHWH said: you had pity on the qiqayon, for which you did not labour and which you did not make grow, which came to be in a night and perished in a night; and I, shall I not have pity on Nineveh the great city, in which there are more than twelve myriads of humans who do not know between their right hand and their left, and much cattle?",
+"claim": "YHWH tells Jonah that if Jonah pitied a plant he neither laboured for nor grew, which lived and perished in a night, YHWH should pity Nineveh, the great city with more than 120,000 people who do not know their right hand from their left, and many animals.",
+"speaker": {
+"type": "god",
+"name": "YHWH",
+"mediator": null
+},
+"addressee": "Jonah",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "divine speech, a fortiori argument",
+"criterion": "contrast אַתָּה ... וַאֲנִי; closing rhetorical question"
+},
+"setting": "Narrative of Jonah son of Amittai, sent to Nineveh; Joppa, the sea, Nineveh.",
+"priority": {
+"kind": "ranking",
+"heb": "הַרְבֵּה מִשְׁתֵּים־עֶשְׂרֵה רִבּוֹ",
+"note": "A fortiori argument (plant vs great city) with comparative quantity: \"more than twelve myriads\" (הַרְבֵּה מִשְׁתֵּים־עֶשְׂרֵה רִבּוֹ)."
+},
+"ambiguity": "Whether those 'who do not know between their right and left' are children or the whole population is not stated.",
+"keyTerms": [
+{
+"lemma": "חוּס",
+"gloss": "pity"
+},
+{
+"lemma": "עָמַל",
+"gloss": "labour"
+},
+{
+"lemma": "בְּהֵמָה",
+"gloss": "cattle"
+}
+]
+}
+]

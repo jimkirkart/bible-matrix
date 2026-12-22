@@ -1,0 +1,1014 @@
+{
+ "book": "Sir",
+ "name": "Sirach (Wisdom of Jesus son of Sirach, Ecclesiasticus)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Sir Prologue (project Sir.0.1)",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+Prologue&version=NRSVUE",
+   "states": "The translator: 'my grandfather Jesus, when he had much given himself to the reading of the law, and the prophets, and other books of our fathers ... was drawn on also himself to write something pertaining to learning and wisdom'; things 'uttered in Hebrew, and translated into another tongue, have not the same force'; 'in the eight and thirtieth year coming into Egypt, when Euergetes was king, and continuing there some time, I found a book of no small learning' and translated it 'for them also, which in a strange country are willing to learn'. (Project English text; the prologue precedes chapter 1, and the link opens chapter 1.)",
+   "bearing": "Direct testimony to author (the translator's grandfather Jesus), original language (Hebrew), translator (the grandson), place and time of translation (Egypt, after Euergetes' 38th year) and audience of the translation.",
+   "link_note": "Bible Gateway search pattern for the prologue; not opened in this pass (if it does not resolve, Sirach 1:1 shows the start of the book)."
+  },
+  {
+   "ref": "Sir 50:27",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+50%3A27&version=NRSVUE",
+   "states": "'Jesus the son of Sirach of Jerusalem hath written in this book the instruction of understanding and knowledge' (project English text). NRSVUE: Jesus son of Eleazar son of Sirach; WEB: 'Jesus, the son of Sirach Eleazar'.",
+   "bearing": "The author signs the book; the form of his patronymic differs between witnesses."
+  },
+  {
+   "ref": "Sir 50:1-21",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+50%3A1&version=NRSVUE",
+   "states": "Praise of 'Simon the high priest, the son of Onias, who in his life repaired the house again'.",
+   "bearing": "Names a contemporary or recent high priest; scholarship uses it for dating."
+  },
+  {
+   "ref": "Sir 51:13-30",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+51%3A23&version=NRSVUE",
+   "states": "Autobiographical poem on seeking wisdom; 'Draw near unto me, ye unlearned, and dwell in the house of learning' (51:23).",
+   "bearing": "Names the audience the author invites: the uninstructed, in his 'house of learning'."
+  },
+  {
+   "ref": "Sir 24:23",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+24%3A23&version=NRSVUE",
+   "states": "'All these things are the book of the covenant of the most high God, even the law which Moses commanded.'",
+   "bearing": "Identifies wisdom with the law of Moses; part of the book's stated programme."
+  },
+  {
+   "ref": "Sir 33:16-18 (project keys 33.16a, 33.26-33.27 = KJV/NRSVUE 33:16-18; Rahlfs 30:25-27)",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+33%3A18&version=NRSVUE",
+   "states": "'I awaked up last of all, as one that gathereth after the grapegatherers ... Consider that I laboured not for myself only, but for all them that seek learning. Hear me, O ye great men of the people, and hearken with your ears, ye rulers of the congregation' (project English text; Greek ἀκούσατέ μου, μεγιστᾶνες λαοῦ, καὶ οἱ ἡγούμενοι ἐκκλησίας).",
+   "bearing": "Direct: the author's labour is for all who seek instruction; named addressees are the great of the people and the leaders of the congregation."
+  },
+  {
+   "ref": "Sir 44:1-49:16",
+   "link": "https://www.biblegateway.com/passage/?search=Sirach+44%3A1&version=NRSVUE",
+   "states": "'Praise of the fathers' from Enoch to Nehemiah, naming Isaiah (48:20-25), Jeremiah (49:6-7), Ezekiel (49:8) and 'the twelve prophets' (49:10).",
+   "bearing": "Sirach's own testimony to the earlier scriptural figures and to a collection of the Twelve; relevant to other books' files as scriptural evidence."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No other canonical book cites Sirach by name. Proposed New Testament parallels (e.g. Jas 1:19 with Sir 5:11) are scholarly inferences.",
+   "bearing": "No canonical testimony beyond the book's own prologue and signature."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Masada Ben Sira scroll (Hebrew)",
+   "tier": 2,
+   "date": "manuscript; the page dates it by the site's fall (73 CE); palaeographic date not given on the page",
+   "states": "A Hebrew fragment of Ben Sira was found in Yigael Yadin's excavations at Masada in the 1960s. The page does not state its contents or palaeographic date.",
+   "direct_or_inference": "Direct as to existence; contents (reported in scholarship as Sir 39-44) and date are the analyst's prior knowledge",
+   "link": "https://cojs.org/?p=4911",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Cairo Genizah Hebrew manuscripts of Ben Sira",
+   "tier": 2,
+   "date": "medieval copies (dates not verified in Pass 1)",
+   "states": "Cambridge University Library ('Discarded History' exhibition, opened) states that the Hebrew Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. The page does not give manuscript dates or mention T-S AS 118.78.",
+   "direct_or_inference": "Direct as to existence (from search results); contents unverified",
+   "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Cambridge fragment T-S AS 118.78",
+   "tier": 2,
+   "date": "medieval",
+   "states": "A newly identified Genizah fragment of Ben Sira (search result).",
+   "direct_or_inference": "Direct as to existence",
+   "link": "https://www.repository.cam.ac.uk/items/979f1599-6fa4-49b2-a0a9-b35c5a354d54",
+   "verified": "fetched; Cambridge University institutional repository (Apollo) record",
+   "link_note": "The former link (lib.cam.ac.uk/node/56552) was tried in the verification pass on 2026-12-11 and redirects to the Cambridge University Libraries home page; the page on fragment T-S AS 118.78 is no longer at that address. No replacement opened."
+  },
+  {
+   "witness": "Josephus, Against Apion 1.37-43",
+   "tier": 3,
+   "date": "c. AD 94-100",
+   "states": "Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of prophets failed.",
+   "direct_or_inference": "Direct as to Josephus' count and time-limit; whether Sirach falls outside his twenty-two is Inference (he names no titles)",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tosefta Yadayim 2:13 (2:14 in some numberings)",
+   "tier": 5,
+   "date": "compiled c. AD 250-300",
+   "states": "Reported (analyst's prior knowledge; page not opened) to state that the books of Ben Sira and later books 'do not defile the hands', i.e. are not Scripture in the rabbinic sense.",
+   "direct_or_inference": "Not established (no opened page; reported from the analyst's prior knowledge)",
+   "link": "https://jewishencyclopedia.com/articles/15048-yadayim",
+   "verified": "fetched; reference article (Jewish Encyclopedia, Yadayim) summarising the Tosefta",
+   "link_note": "The COJS page formerly linked (cojs.org/?p=8331) was opened in the verification pass on 2026-12-11: it presents Tosefta Yadayim 2:14 on the Song of Songs and Ecclesiastes and does not mention Ben Sira. No page supporting the Ben Sira statement has been opened; the statement remains unverified."
+  },
+  {
+   "witness": "Babylonian Talmud, Sanhedrin 100b",
+   "tier": 5,
+   "date": "compiled c. AD 500",
+   "states": "The Mishnah (R. Akiba) adds to those who have no portion in the world to come 'HE WHO READS UNCANONICAL BOOKS' (Soncino), glossed by a Tanna as 'the books of the Sadducees'; 'R. Joseph said: it is also forbidden to read the book of Ben Sira'; the Gemara then quotes and discusses Ben Sira's sayings (e.g. 'A daughter is a vain treasure to her father').",
+   "direct_or_inference": "Direct",
+   "link": "https://www.halakhah.com/sanhedrin/sanhedrin_100.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "tier": 5,
+   "date": "c. AD 391-392 (date not verified; post-AD 300 reception)",
+   "states": "Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not in the canon.' He adds: 'I have found the First Book of the Maccabees (is) Hebrew, the Second is Greek, which may also be proven by their styles.' Bearing: Jerome places 'the book of Jesus son of Sirach' outside the canon.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "tier": 4,
+   "date": "c. AD 170-180 (Melito); Eusebius c. AD 325",
+   "states": "Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of Prophets, Isaiah, Jeremiah; of the twelve prophets, one book; Daniel, Ezekiel, Esdras.' The page's editor glosses 'Wisdom also' as a second name of Proverbs. Sirach is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence (Inference as to its significance)",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "tier": 4,
+   "date": "c. AD 230-250 (Origen); Eusebius c. AD 325",
+   "states": "Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are the Maccabees, which are entitled Sarbeth Sabanaiel.' Neither Tobit, Judith, the Wisdom of Solomon, Sirach nor Baruch is named (the NPNF footnotes also note that the Twelve are omitted from the list as transmitted). Sirach is not named among the twenty-two.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is stated in the entry",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "tier": 5,
+   "date": "baraita, compiled c. AD 500",
+   "states": "The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, Song of Songs, Lamentations, Daniel, the Scroll of Esther, Ezra, Chronicles); no deuterocanonical book is named on the page. Bearing: Ben Sira is not named.",
+   "direct_or_inference": "Direct as to the list; the bearing on this book is an absence",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, preface to the books of Solomon",
+   "tier": 5,
+   "date": "c. AD 398 (post-AD 300 reception; date not verified)",
+   "states": "Jerome states that he found the book 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'.",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Didache 4:5; Epistle of Barnabas 19:9",
+   "tier": 4,
+   "date": "late 1st to early 2nd century AD (dates debated)",
+   "states": "Reported by the auditor to echo Sir 4:31 (the open hand in receiving, closed in giving); neither names Sirach. Not verified in this pass.",
+   "direct_or_inference": "Inference (verbal parallel without attribution)",
+   "link": "https://cts.perseids.org/read/greekLit/tlg1311/tlg001/perseus-eng1/4.5-4.11",
+   "verified": "fetched; Kirsopp Lake translation (1912) on cts.perseids.org, Didache 4.5-4.11 and Barnabas 19.9-19.10 (https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/19.9-19.10)",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Clement of Alexandria; Origen (citations of Sirach)",
+   "tier": 4,
+   "date": "c. AD 200-250",
+   "states": "Reported by the auditor to cite Sirach as Scripture. Passages, wording and links not established.",
+   "direct_or_inference": "Not established",
+   "link": "https://intertextual.bible/p/1494",
+   "verified": "fetched; reference page (Texts in Conversation) pairing Sirach 16:12 with Clement, Paedagogus 1.9",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Qumran 2Q18 (Hebrew Sir 6) and 11QPs-a (Sir 51:13-20/30)",
+   "tier": 2,
+   "date": "manuscripts; dates not verified",
+   "states": "Named in the record's scholarship (scholarship[1]) as Hebrew witnesses; entered here as material evidence. Contents and dates not verified in this pass.",
+   "direct_or_inference": "Direct as to existence if verified",
+   "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/67?page=1",
+   "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue term for 2QSir (2Q18)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Ben Sira wrote in Hebrew in Jerusalem c. 195-175 BC (after the death of Simon II, c. 196 BC, and before the Antiochene crisis); the grandson arrived in Egypt in 132 BC (38th year of Ptolemy VIII Euergetes II) and translated after that, perhaps after 117 BC.",
+   "holders": "P. W. Skehan and A. A. Di Lella, The Wisdom of Ben Sira (Anchor Bible 39, 1987); deSilva, Introducing the Apocrypha",
+   "basis": "Prologue; Sir 50:1-21 (Simon son of Onias); absence of the crisis of 175-164 BC; Ptolemaic regnal years.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "position": "About two-thirds of the Hebrew text has been recovered from the Cairo Genizah (MSS A-F), Masada and Qumran (2Q18; 11QPs-a for 51:13-20/30); the Hebrew shows its own textual development.",
+   "holders": "Cambridge University Library, 'Discarded History' online exhibition (supports only Solomon Schechter's identification of the Hebrew Ben Sira in the Cairo Genizah); the proportion recovered, MSS A-F, Masada and the Qumran manuscripts are not supported by this page (standard editions not verified)",
+   "basis": "Manuscript discoveries from 1896 onward.",
+   "tier": 6,
+   "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+   "verified": "fetched; Cambridge University Library online exhibition page ('Discarded History')"
+  }
+ ],
+ "conflicts": [
+  "The author's name: Greek (project text) 'Jesus the son of Sirach of Jerusalem'; NRSVUE 'Jesus son of Eleazar son of Sirach'; WEB 'Jesus, the son of Sirach Eleazar'; the Hebrew (Genizah MS B, prior knowledge) is reported to read 'Simeon son of Yeshua son of Eleazar ben Sira'. Recorded without harmonizing.",
+  "The prologue's 'the law, and the prophets, and other books of our fathers' attests a three-part collection by 132 BC; the extent of the third part is not stated.",
+  "Rabbinic sources are reported both to exclude Ben Sira from books that defile the hands (Tosefta Yadayim) and to quote it (Sanhedrin 100b); Athanasius lists it as read but not canonical; Carthage (397) appears to include it among Solomon's five books (by footnote). All recorded."
+ ],
+ "author": {
+  "summary": "Named: Jesus son of (Eleazar son of) Sirach of Jerusalem (Sir 50:27); the Greek by his grandson (prologue).",
+  "detail": "The book is signed at 50:27 and the prologue identifies the author as the translator's grandfather Jesus, a student of the law, the prophets and the other books. The form of the name differs between the Greek, modern translations and the Hebrew. The grandson, unnamed, states that he translated the work in Egypt after Euergetes' 38th year. This is direct testimony (scripture)."
+ },
+ "composition_date": {
+  "summary": "Hebrew: c. 200-175 BC (inference from 50:1 and the prologue). Greek: after 132 BC (prologue, Euergetes' 38th year).",
+  "detail": "The prologue dates the translator's arrival in Egypt to 'the eight and thirtieth year ... when Euergetes was king', which scholarship identifies as 132 BC (Ptolemy VIII Euergetes II); the translation followed 'some time' later. The grandfather wrote two generations earlier. Sir 50:1-21 praises Simon son of Onias, whom scholarship identifies as Simon II (high priest c. 219-196 BC). The resulting Hebrew date c. 200-175 BC is inference (Skehan-Di Lella; prior knowledge, unverified)."
+ },
+ "original_audience": {
+  "summary": "Hebrew: students invited to the author's 'house of learning' (51:23), 'all them that seek learning', the great of the people and the leaders of the congregation (33:17-18). Greek: Jews abroad 'willing to learn' (prologue).",
+  "detail": "The author invites 'the unlearned' to his house of instruction (51:23), states that he laboured 'for all them that seek learning' (33:17; project 33.26) and calls on 'the great men of the people' and 'the rulers of the congregation' to hear (33:18; project 33.27). The grandson states that he translated the book for those 'in a strange country' who wish to learn and to live by the law, i.e. Greek-speaking Jews outside the land, in his setting Egypt.",
+  "basis": "direct (Sir 33:17-18; 51:23; prologue)"
+ },
+ "purpose_then": {
+  "summary": "Self-stated: 'that those which are desirous to learn ... might profit much more in living according to the law' (prologue).",
+  "detail": "The prologue states that the grandfather wrote so that learners might progress in living according to the law, and that the grandson translated it for the same purpose for those abroad. The book identifies wisdom with the law of Moses (24:23), offers instruction for conduct, and praises God's works and the fathers (42:15-50:24)."
+ },
+ "function_in_corpus": {
+  "summary": "The book positions itself after 'the law, the prophets and the other books' (prologue); no other canonical book cites it.",
+  "detail": "The prologue places Ben Sira's work as instruction derived from the law, the prophets and the other books of the fathers, and Sir 44-49 surveys Israel's history and prophets (including the Twelve, 49:10). No canonical book cites Sirach. Its placement in the corpus is attested by reception (Athanasius: read; Carthage: canonical by inference)."
+ },
+ "certainty": [
+  {
+   "claim": "Author named Jesus son of Sirach of Jerusalem (with variant patronymics).",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Composed in Hebrew; translated into Greek by the author's grandson in Egypt after 132 BC.",
+   "tiers": "scripture, material evidence",
+   "direct_or_inference": "Direct (prologue); Hebrew manuscripts",
+   "confidence": "High"
+  },
+  {
+   "claim": "Hebrew composition c. 200-175 BC.",
+   "tiers": "scripture, modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Moderate"
+  },
+  {
+   "claim": "First audiences: Jerusalem students (Hebrew) and Diaspora Jews in Egypt (Greek).",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  }
+ ],
+ "unresolved": [
+  "Verify the Hebrew name forms at 50:27 and 51:30 (Genizah MS B).",
+  "Verify the Masada scroll's contents (reported Sir 39:27-44:17) and palaeographic date, and the Qumran witnesses 2Q18 and 11QPs-a.",
+  "Verify Tosefta Yadayim and Sanhedrin 100b wording.",
+  "Verify the identification of Euergetes' 38th year as 132 BC and of Simon son of Onias as Simon II (Skehan-Di Lella).",
+  "Jerome's report of a Hebrew Ecclesiasticus (preface to the books of Solomon) not fetched.",
+  "Verify the auditor-reported witnesses: Jerome's preface to the books of Solomon (Hebrew 'Parables'), the Didache 4:5 and Barnabas 19:9 parallels to Sir 4:31, Clement of Alexandria's and Origen's citations, and the Qumran manuscripts 2Q18 and 11QPs-a (contents, dates, links)."
+ ],
+ "timeline": {
+  "then": {
+   "from": -219,
+   "to": -196,
+   "basis": "No narrative. The setting the text names is the high priesthood of Simon son of Onias (Sir 50:1); years from scholarly identification with Simon II.",
+   "positions": [
+    {
+     "label": "Simon son of Onias, high priest (Sir 50:1), if Simon II",
+     "from": -219,
+     "to": -196,
+     "tiers": "scripture (identification and years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": -200,
+   "to": null,
+   "basis": "Hebrew composition two generations before the translator's arrival in Egypt (inference, Skehan-Di Lella); Greek translation begun after Euergetes' 38th year (132 BC by identification). No source in the record dates the completion of the translation, and no direct attestation of the Greek book is recorded, so the upper bound is open.",
+   "positions": [
+    {
+     "label": "Hebrew composition (inference from Sir 50:1 and prologue; Skehan-Di Lella)",
+     "from": -200,
+     "to": -175,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "Greek translation: after arrival in Egypt in Euergetes' 38th year (prologue; 132 BC by identification); completion not dated by the prologue ('continuing there some time'); scholarship reports completion perhaps after 117/116 BC (Skehan-Di Lella; unverified)",
+     "from": -132,
+     "to": null,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  },
+  "read": {
+   "from": -200,
+   "to": null,
+   "basis": "Two first audiences named by the book: the Hebrew readers of the author's teaching and the Greek readers in Egypt; the latter's reception follows the undated completion of the translation, so the upper bound is open.",
+   "positions": [
+    {
+     "label": "Hebrew: students of the author's house of learning in Jerusalem (Sir 51:23)",
+     "from": -200,
+     "to": -175,
+     "tiers": "scripture, modern critical scholarship"
+    },
+    {
+     "label": "Greek: Jews in Egypt 'willing to learn' (prologue); reception follows the translation, whose completion is not dated",
+     "from": -132,
+     "to": null,
+     "tiers": "scripture, modern critical scholarship"
+    }
+   ]
+  }
+ },
+ "books_json": {
+  "author": "Jesus son of (Eleazar son of) Sirach of Jerusalem (Sir 50:27); Greek by his grandson (prologue)",
+  "certainty": "Author named in the book; Hebrew c. 200-175 BC (inference); Greek after 132 BC (prologue)",
+  "basis": "Prologue (grandfather Jesus; Hebrew original; Egypt; 38th year of Euergetes = 132 BC; completion undated); Sir 50:27 signature; 50:1 Simon son of Onias; 33:17-18 addressees; Hebrew MSS (Genizah, Masada); not in Melito, Origen's 22, Baba Bathra; Jerome: not in canon; Athanasius FL 39 (to be read); Carthage 397.",
+  "audience": "Hebrew: learners in the author's house of instruction (51:23), 'all who seek learning', leaders of the congregation (33:17-18); Greek: Jews abroad 'willing to learn' (prologue)",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Masada Ben Sira scroll (Hebrew) (manuscript; the page dates it by the site's fall (73 CE); palaeographic date not given on the page). Source type: material evidence. A Hebrew fragment of Ben Sira was found in Yigael Yadin's excavations at Masada in the 1960s. The page does not state its contents or palaeographic date. Evidence: Direct as to existence; contents (reported in scholarship as Sir 39-44) and date are the analyst's prior knowledge.",
+    "link": "https://cojs.org/?p=4911",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Cairo Genizah Hebrew manuscripts of Ben Sira (medieval copies (dates not verified in Pass 1)). Source type: material evidence. Cambridge University Library ('Discarded History' exhibition, opened) states that the Hebrew Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. The page does not give … Evidence: Direct as to existence (from search results); contents unverified.",
+    "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Cambridge fragment T-S AS 118.78 (medieval). Source type: material evidence. A newly identified Genizah fragment of Ben Sira (search result). Evidence: Direct as to existence.",
+    "link": "https://www.repository.cam.ac.uk/items/979f1599-6fa4-49b2-a0a9-b35c5a354d54",
+    "verified": "fetched; Cambridge University institutional repository (Apollo) record"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Sirach falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:13 (2:14 in some numberings) (compiled c. AD 250-300). Source type: early versions and Jewish tradition. Reported (analyst's prior knowledge; page not opened) to state that the books of Ben Sira and later books 'do not defile the hands', i.e. are not Scripture in the rabbinic sense. Evidence: Not established (no opened page; reported from the analyst's prior knowledge).",
+    "link": "https://jewishencyclopedia.com/articles/15048-yadayim",
+    "verified": "fetched; reference article (Jewish Encyclopedia, Yadayim) summarising the Tosefta"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 100b (compiled c. AD 500). Source type: early versions and Jewish tradition. The Mishnah (R. Akiba) adds to those who have no portion in the world to come 'HE WHO READS UNCANONICAL BOOKS' (Soncino), glossed by a Tanna as 'the books of the Sadducees'; 'R. Joseph said: it is also forbidden to read the book of Ben Sira'; the Gemara then … Evidence: Direct.",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_100.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Jerome, preface to the books of Solomon (c. AD 398 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome states that he found the book 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Didache 4:5; Epistle of Barnabas 19:9 (late 1st to early 2nd century AD (dates debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor to echo Sir 4:31 (the open hand in receiving, closed in giving); neither names Sirach. Not verified in this pass. Evidence: Inference (verbal parallel without attribution).",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1311/tlg001/perseus-eng1/4.5-4.11",
+    "verified": "fetched; Kirsopp Lake translation (1912) on cts.perseids.org, Didache 4.5-4.11 and Barnabas 19.9-19.10 (https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/19.9-19.10)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Clement of Alexandria; Origen (citations of Sirach) (c. AD 200-250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Sirach as Scripture. Passages, wording and links not established. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1494",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Sirach 16:12 with Clement, Paedagogus 1.9"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Qumran 2Q18 (Hebrew Sir 6) and 11QPs-a (Sir 51:13-20/30) (manuscripts; dates not verified). Source type: material evidence. Named in the record's scholarship (scholarship[1]) as Hebrew witnesses; entered here as material evidence. Contents and dates not verified in this pass. Evidence: Direct as to existence if verified.",
+    "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/67?page=1",
+    "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue term for 2QSir (2Q18)"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Ben Sira wrote in Hebrew in Jerusalem c. 195-175 BC (after the death of Simon II, c. 196 BC, and before the Antiochene crisis); the grandson arrived in Egypt in 132 BC (38th year of Ptolemy VIII … Held by: P. W. Skehan and A. A. Di Lella, The Wisdom of Ben Sira (Anchor Bible 39, 1987); deSilva, Introducing the Apocrypha. Basis: Prologue; Sir 50:1-21 (Simon son of Onias); absence of the crisis of 175-164 BC; Ptolemaic regnal years.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: About two-thirds of the Hebrew text has been recovered from the Cairo Genizah (MSS A-F), Masada and Qumran (2Q18; 11QPs-a for 51:13-20/30); the Hebrew shows its own textual development. Held by: Cambridge University Library, 'Discarded History' online exhibition (supports only Solomon Schechter's identification of the Hebrew Ben Sira in the …. Basis: Manuscript discoveries from 1896 onward.",
+    "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+    "verified": "fetched; Cambridge University Library online exhibition page ('Discarded History')"
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Author named Jesus son of Sirach of Jerusalem (with variant patronymics).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Composed in Hebrew; translated into Greek by the author's grandson in Egypt after 132 BC.: confidence High; Direct (prologue); Hebrew manuscripts; supported by scripture, material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Hebrew composition c. 200-175 BC.: confidence Moderate; Inference; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "First audiences: Jerusalem students (Hebrew) and Diaspora Jews in Egypt (Greek).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of events: No narrative. The setting the text names is the high priesthood of Simon son of Onias (Sir 50:1); years from scholarly identification with Simon II. Positions: Simon son of Onias, high priest (Sir 50:1), if Simon II (219–196 BC; scripture (identification and years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of composition: Hebrew composition two generations before the translator's arrival in Egypt (inference, Skehan-Di Lella); Greek translation begun after Euergetes' 38th year (132 BC by identification). No source in the record dates the completion of the translation, and no direct attestation of the Greek book is recorded, so the upper bound is open. Positions: Hebrew composition (inference from Sir 50:1 and prologue; Skehan-Di Lella) (200–175 BC; scripture, modern critical scholarship); Greek translation: after arrival in Egypt in Euergetes' 38th year (prologue; 132 BC by identification); completion not dated by the prologue ('continuing there some time'); scholarship reports completion perhaps after 117/116 BC (Skehan-Di Lella; unverified) (from 132 BC (later limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of first reception: Two first audiences named by the book: the Hebrew readers of the author's teaching and the Greek readers in Egypt; the latter's reception follows the undated completion of the translation, so the upper bound is open. Positions: Hebrew: students of the author's house of learning in Jerusalem (Sir 51:23) (200–175 BC; scripture, modern critical scholarship); Greek: Jews in Egypt 'willing to learn' (prologue); reception follows the translation, whose completion is not dated (from 132 BC (later limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (Sir 33:17-18; 51:23; prologue)",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 219–196 BC. Written: from 200 BC (later limit not established). First received: from 200 BC (later limit not established)."
+ },
+ "sources": [
+  {
+   "title": "Masada Ben Sira scroll (Hebrew)",
+   "link": "https://cojs.org/?p=4911",
+   "verified": "fetched"
+  },
+  {
+   "title": "Cairo Genizah Hebrew manuscripts of Ben Sira",
+   "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+   "verified": "fetched"
+  },
+  {
+   "title": "Cambridge fragment T-S AS 118.78",
+   "link": null,
+   "verified": "none",
+   "link_note": "The former link (lib.cam.ac.uk/node/56552) was tried in the verification pass on 2026-12-11 and redirects to the Cambridge University Libraries home page; the page on fragment T-S AS 118.78 is no longer at that address. No replacement opened."
+  },
+  {
+   "title": "Josephus, Against Apion 1.37-43",
+   "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tosefta Yadayim 2:13 (2:14 in some numberings)",
+   "link": null,
+   "verified": "none",
+   "link_note": "The COJS page formerly linked (cojs.org/?p=8331) was opened in the verification pass on 2026-12-11: it presents Tosefta Yadayim 2:14 on the Song of Songs and Ecclesiastes and does not mention Ben Sira. No page supporting the Ben Sira statement has been opened; the statement remains unverified.",
+   "direct_or_inference": "Not established (no opened page; reported from the analyst's prior knowledge)"
+  },
+  {
+   "title": "Babylonian Talmud, Sanhedrin 100b",
+   "link": "https://www.halakhah.com/sanhedrin/sanhedrin_100.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "P. W. Skehan and A. A. Di Lella, The Wisdom of Ben Sira (Anchor Bible 39, 1987); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  },
+  {
+   "title": "Jerome, Prologus Galeatus (preface to Samuel and Kings)",
+   "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2",
+   "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books)",
+   "link": "https://halakhah.com/bababathra/bababathra_14.html",
+   "verified": "fetched"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "internal_testimony[5]; original_audience",
+   "change": "Quoted Sir 33:16-18 from the project text (keys 33.16a, 33.26-33.27); recorded 33:17 'all them that seek learning' as a direct audience statement; removed 'wording to be checked' and the unresolved item.",
+   "reason": "The verses are present in the project text under displaced keys; the former statement that they were lacking was false."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (major); corpus-wide dating rule 3a-3b",
+   "field": "timeline.written.positions[1]; timeline.read.positions[1]",
+   "change": "Upper bound of the Greek translation and its reception set to null (was -117); lanes recomputed (upper bound null).",
+   "reason": "The record's own scholarship reports completion perhaps after 117 BC; -117 excluded it. No direct attestation of the Greek book is recorded with which to close the bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (major)",
+   "field": "witnesses",
+   "change": "Added Jerome Prologus Galeatus (not in the canon), Melito, Origen's list and Baba Bathra 14b (absences), all fetched; added Jerome's preface to the books of Solomon, Didache/Barnabas parallels, Clement and Origen citations and 2Q18/11QPs-a as unverified entries.",
+   "reason": "Major witnesses were missing."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 4 (minor)",
+   "field": "internal_testimony[0].link",
+   "change": "Link changed to the prologue search, with a note that it was not tested.",
+   "reason": "The link opened Sirach 1:1, not the prologue."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 5 (minor)",
+   "field": "witnesses[0]",
+   "change": "No change: the Masada contents and date remain flagged as prior knowledge; verification (Yadin 1965) stays in unresolved.",
+   "reason": "Acceptable as flagged; noted because certainty[1] rests partly on it."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (10 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[3]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'; states corrected from the opened page",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[3]",
+   "change": "verified 'project-verified (listed in the brief); not reopened in this pass' -> 'fetched'",
+   "reason": "Page opened (Whiston translation). It confirms twenty-two books, five of Moses, thirteen of the prophets down to Artaxerxes, four of hymns and precepts, and 'because there hath not been an exact succession of prophets since that time'. It does not contain the words 'deemed worthy of equal credit'; the Whiston wording is 'hath not been esteemed of the like authority with the former by our forefathers'. Quotation corrected to the linked page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[5]",
+   "change": "verified 'search' -> 'fetched'; direct_or_inference, states corrected from the opened page",
+   "reason": "Opened (Soncino translation, halakhah.com). 'R. AKIBA SAID: ALSO HE WHO READS UNCANONICAL BOOKS etc. A Tanna taught: [This means], the books of the Sadducees.' 'R. Joseph said: it is also forbidden to read the book of Ben Sira.' The Gemara then quotes sayings such as 'A daughter is a vain treasure to her father'. Statement corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[5]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Soncino translation, halakhah.com). 'R. AKIBA SAID: ALSO HE WHO READS UNCANONICAL BOOKS etc. A Tanna taught: [This means], the books of the Sadducees.' 'R. Joseph said: it is also forbidden to read the book of Ben Sira.' The Gemara then quotes sayings such as 'A daughter is a vain treasure to her father'. Statement corrected to the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[4]",
+   "change": "link https://cojs.org/?p=8331 removed (set to null); direct_or_inference corrected from the opened page",
+   "reason": "Opened (COJS, 'Tosefta Yadayim 2:14: The Biblical Canon and Divine Inspiration', after L. H. Schiffman, Texts and Traditions). It gives R. Simeon b. Menasya's view that the Song of Songs defiles the hands because it was divinely inspired, while Ecclesiastes does not, being 'only the wisdom of Solomon'. It does not mention Ben Sira, so the link was removed from the Sirach record and attached to the Ecclesiastes and Song records, which it supports."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[4]",
+   "change": "link https://cojs.org/?p=8331 removed (set to null)",
+   "reason": "Opened (COJS, 'Tosefta Yadayim 2:14: The Biblical Canon and Divine Inspiration', after L. H. Schiffman, Texts and Traditions). It gives R. Simeon b. Menasya's view that the Song of Songs defiles the hands because it was divinely inspired, while Ecclesiastes does not, being 'only the wisdom of Solomon'. It does not mention Ben Sira, so the link was removed from the Sirach record and attached to the Ecclesiastes and Song records, which it supports."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[1]",
+   "change": "verified 'search' -> 'fetched'; states corrected from the opened page",
+   "reason": "Opened (Cambridge University Library exhibition 'Discarded History'). It says the Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. It does not mention fragment T-S AS 118.78 or the year 1896; statement corrected. The scholarship entry citing the same page (two-thirds of the Hebrew recovered) is not supported by it and stays unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[1]",
+   "change": "verified 'search' -> 'fetched'",
+   "reason": "Opened (Cambridge University Library exhibition 'Discarded History'). It says the Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. It does not mention fragment T-S AS 118.78 or the year 1896; statement corrected. The scholarship entry citing the same page (two-thirds of the Hebrew recovered) is not supported by it and stays unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[2]",
+   "change": "link https://www.lib.cam.ac.uk/node/56552 removed (set to null)",
+   "reason": "Redirects (302) to https://www.libraries.cam.ac.uk/ (home page); the cited page is gone. Link set to null; the fragment's existence remains as reported by search only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[2]",
+   "change": "link https://www.lib.cam.ac.uk/node/56552 removed (set to null)",
+   "reason": "Redirects (302) to https://www.libraries.cam.ac.uk/ (home page); the cited page is gone. Link set to null; the fragment's existence remains as reported by search only."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[12].link",
+   "change": "link attached: https://tertullian.org/fathers/jerome_preface_solomon.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Jerome, Preface to the Books of Solomon, tertullian.org; already cited and fetched in the Eccl and Prov records). Ben Sira found 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'. Wisdom 'was never among the Hebrews'; its style 'reeks of Greek eloquence' (not 'smells of'); 'some of the ancient scribes affirm this one is of Philo Judaeus'. Wording corrected."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; dates as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[8].verified",
+   "change": "\"search; record found by search; dates as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Cambridge University Library online exhibition page ('Discarded History')\"",
+   "reason": "The page supports the Genizah discovery of Hebrew Ben Sira by Schechter and nothing further in the stated position."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].holders",
+   "change": "\"Cambridge University Library (Genizah Research Unit); standard editions (not verified in Pass 1)\" -> \"Cambridge University Library, 'Discarded History' online exhibition (supports only Solomon Schechter's identification of the Hebrew Ben Sira in the Cairo Genizah); the proportion recovered, MSS A-F, Masada and the Qumran manuscripts are not supported by this page (standard editions not verified)\"",
+   "reason": "The page mentions only the Genizah: when Schechter saw that a manuscript 'preserved a copy of the original text, he made plans to track down its source in Cairo'; it does not mention Masada, Qumran, MSS A-F or the proportion recovered."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].link",
+   "change": "null -> \"https://cts.perseids.org/read/greekLit/tlg1311/tlg001/perseus-eng1/4.5-4.11\"",
+   "reason": "Didache 4:5 reads 'Be not one who stretches out his hands to receive, but shuts them when it comes to giving', and Barnabas 19:9 'Be not one who stretches out the hands to take, and shuts them when it comes to giving'; neither names Sirach (the parallel with Sir 4:31 is the entry's own comparison)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[13].verified",
+   "change": "\"none\" -> \"fetched; Kirsopp Lake translation (1912) on cts.perseids.org, Didache 4.5-4.11 and Barnabas 19.9-19.10 (https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/19.9-19.10)\"",
+   "reason": "Didache 4:5 reads 'Be not one who stretches out his hands to receive, but shuts them when it comes to giving', and Barnabas 19:9 'Be not one who stretches out the hands to take, and shuts them when it comes to giving'; neither names Sirach (the parallel with Sir 4:31 is the entry's own comparison)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].link",
+   "change": "null -> \"https://www.repository.cam.ac.uk/items/979f1599-6fa4-49b2-a0a9-b35c5a354d54\"",
+   "reason": "The Apollo record, published by the Taylor-Schechter Genizah Research Unit of Cambridge University Library, is titled A new fragment of the book of Ben Sira, T-S AS 118.78, which confirms the fragment's identification; the record's description fields are blank, so its verses and date are not stated there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[2].verified",
+   "change": "\"none\" -> \"fetched; Cambridge University institutional repository (Apollo) record\"",
+   "reason": "The Apollo record, published by the Taylor-Schechter Genizah Research Unit of Cambridge University Library, is titled A new fragment of the book of Ben Sira, T-S AS 118.78, which confirms the fragment's identification; the record's description fields are blank, so its verses and date are not stated there."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].link",
+   "change": "null -> \"https://jewishencyclopedia.com/articles/15048-yadayim\"",
+   "reason": "The Jewish Encyclopedia article on the tractate Yadayim summarises Tosefta Yadayim ii. 13 as stating that the book of Ben Sira and all books of later date are no longer canonical, which supports the entry, though in the article's paraphrase rather than the Tosefta's own wording."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[4].verified",
+   "change": "\"none\" -> \"fetched; reference article (Jewish Encyclopedia, Yadayim) summarising the Tosefta\"",
+   "reason": "The Jewish Encyclopedia article on the tractate Yadayim summarises Tosefta Yadayim ii. 13 as stating that the book of Ben Sira and all books of later date are no longer canonical, which supports the entry, though in the article's paraphrase rather than the Tosefta's own wording."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[15].link",
+   "change": "null -> \"https://orion-bibliography.huji.ac.il/taxonomy/term/67?page=1\"",
+   "reason": "The Orion Center bibliography term for Ben Sira, 2QSir, 2Q18 lists studies including 'Ben Sira Manuscripts from Qumran and Masada' and 'Canonization and Gender in Qumran: 4Q179, 4Q184, 2Q18 and 11QPsalms a', confirming 2Q18 as a Qumran Ben Sira manuscript and its scholarly linkage with 11QPsa; the page does not state that 2Q18 contains Sir 6 or give dates, and an Orion entry titled 'Sirach 51:13-30 and 11Q5 (=11QPs a) 21.11-22.1' (orion-bibliography.huji.ac.il/node/63508) appeared in search results but was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[15].verified",
+   "change": "\"none\" -> \"fetched; Orion Center (Hebrew University) bibliography catalogue term for 2QSir (2Q18)\"",
+   "reason": "The Orion Center bibliography term for Ben Sira, 2QSir, 2Q18 lists studies including 'Ben Sira Manuscripts from Qumran and Masada' and 'Canonization and Gender in Qumran: 4Q179, 4Q184, 2Q18 and 11QPsalms a', confirming 2Q18 as a Qumran Ben Sira manuscript and its scholarly linkage with 11QPsa; the page does not state that 2Q18 contains Sir 6 or give dates, and an Orion entry titled 'Sirach 51:13-30 and 11Q5 (=11QPs a) 21.11-22.1' (orion-bibliography.huji.ac.il/node/63508) appeared in search results but was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[14].link",
+   "change": "null -> \"https://intertextual.bible/p/1494\"",
+   "reason": "The page shows Clement, Paedagogus 1.9, quoting Sirach 16:12 ('For His rebuke matches the greatness of His mercy') and notes that Clement elsewhere in the Paedagogus calls Sirach divine Scripture, which supports the entry for Clement; the citations by Origen are not covered by this page and remain unverified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[14].verified",
+   "change": "\"none\" -> \"fetched; reference page (Texts in Conversation) pairing Sirach 16:12 with Clement, Paedagogus 1.9\"",
+   "reason": "The page shows Clement, Paedagogus 1.9, quoting Sirach 16:12 ('For His rebuke matches the greatness of His mercy') and notes that Clement elsewhere in the Paedagogus calls Sirach divine Scripture, which supports the entry for Clement; the citations by Origen are not covered by this page and remain unverified."
+  }
+ ],
+ "display": {
+  "author": "Named: Jesus son of (Eleazar son of) Sirach of Jerusalem (Sir 50:27); the Greek by his grandson (prologue).",
+  "audience": "Hebrew: students invited to the author's 'house of learning' (51:23), 'all them that seek learning', the great of the people and the leaders of the congregation (33:17-18). Greek: Jews abroad 'willing to learn' (prologue).",
+  "purpose": "Self-stated: 'that those which are desirous to learn ... might profit much more in living according to the law' (prologue).",
+  "function": "The book positions itself after 'the law, the prophets and the other books' (prologue); no other canonical book cites it.",
+  "dates": "Events: 219–196 BC. Written: from 200 BC (later limit not established). First received: from 200 BC (later limit not established).",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Masada Ben Sira scroll (Hebrew) (manuscript; the page dates it by the site's fall (73 CE); palaeographic date not given on the page). Source type: material evidence. A Hebrew fragment of Ben Sira was found in Yigael Yadin's excavations at Masada in the 1960s. The page does not state its contents or palaeographic date. Evidence: Direct as to existence; contents (reported in scholarship as Sir 39-44) and date are the analyst's prior knowledge.",
+    "link": "https://cojs.org/?p=4911",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Cairo Genizah Hebrew manuscripts of Ben Sira (medieval copies (dates not verified in Pass 1)). Source type: material evidence. Cambridge University Library ('Discarded History' exhibition, opened) states that the Hebrew Ben Sira manuscript 'changed the course of scholarship' and 'prompted Schechter to travel to Cairo and retrieve the contents of the Genizah'. The page does not give … Evidence: Direct as to existence (from search results); contents unverified.",
+    "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Cambridge fragment T-S AS 118.78 (medieval). Source type: material evidence. A newly identified Genizah fragment of Ben Sira (search result). Evidence: Direct as to existence.",
+    "link": "https://www.repository.cam.ac.uk/items/979f1599-6fa4-49b2-a0a9-b35c5a354d54",
+    "verified": "fetched; Cambridge University institutional repository (Apollo) record"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Josephus, Against Apion 1.37-43 (c. AD 94-100). Source type: first-century writers. Josephus states that the Jews have twenty-two books, written from Moses to Artaxerxes; books written after Artaxerxes 'hath not been esteemed of the like authority with the former by our forefathers' (Whiston, as linked) because the exact succession of … Evidence: Direct as to Josephus' count and time-limit; whether Sirach falls outside his twenty-two is Inference (he names no titles).",
+    "link": "https://lexundria.com/j_ap/1.37-1.43/wst",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Tosefta Yadayim 2:13 (2:14 in some numberings) (compiled c. AD 250-300). Source type: early versions and Jewish tradition. Reported (analyst's prior knowledge; page not opened) to state that the books of Ben Sira and later books 'do not defile the hands', i.e. are not Scripture in the rabbinic sense. Evidence: Not established (no opened page; reported from the analyst's prior knowledge).",
+    "link": "https://jewishencyclopedia.com/articles/15048-yadayim",
+    "verified": "fetched; reference article (Jewish Encyclopedia, Yadayim) summarising the Tosefta"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Babylonian Talmud, Sanhedrin 100b (compiled c. AD 500). Source type: early versions and Jewish tradition. The Mishnah (R. Akiba) adds to those who have no portion in the world to come 'HE WHO READS UNCANONICAL BOOKS' (Soncino), glossed by a Tanna as 'the books of the Sadducees'; 'R. Joseph said: it is also forbidden to read the book of Ben Sira'; the Gemara then … Evidence: Direct.",
+    "link": "https://www.halakhah.com/sanhedrin/sanhedrin_100.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Jerome, Prologus Galeatus (preface to Samuel and Kings) (c. AD 391-392 (date not verified; post-AD 300 reception)). Source type: early versions and Jewish tradition. Jerome, after listing the books of the Hebrew canon: 'whatever is outside of these is set aside among the apocrypha. Therefore, Wisdom, which is commonly ascribed to Solomon, and the book of Jesus son of Sirach, and Judith and Tobias, and The Shepherd are not … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_kings.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Melito of Sardis, list of Old Testament books, quoted by Eusebius, Ecclesiastical History 4.26.13-14 (c. AD 170-180 (Melito); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Melito's list of the Old Testament books (EH 4.26.14, NPNF): 'Of Moses, five books ... Jesus Nave, Judges, Ruth; of Kings, four books; of Chronicles, two; the Psalms of David, the Proverbs of Solomon, Wisdom also, Ecclesiastes, Song of Songs, Job; of … Evidence: Direct as to the list; the bearing on this book is an absence (Inference as to its significance).",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.ix.xxvi.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Origen, list of the twenty-two books, quoted by Eusebius, Ecclesiastical History 6.25.1-2 (c. AD 230-250 (Origen); Eusebius c. AD 325). Source type: early Christian writers to c. AD 300. Origen's list of 'the canonical books, as the Hebrews have handed them down', twenty-two in number (EH 6.25.1-2, NPNF), includes 'Esdras, First and Second in one' and 'Jeremiah, with Lamentations and the epistle in one', and adds: 'And besides these there are … Evidence: Direct as to the list; the bearing on this book is stated in the entry.",
+    "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.xi.xxv.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Babylonian Talmud, Baba Bathra 14b (baraita on the order of the books) (baraita, compiled c. AD 500). Source type: early versions and Jewish tradition. The baraita gives the order of the Prophets (Joshua, Judges, Samuel, Kings, Jeremiah, Ezekiel, Isaiah, the Twelve) and of the Hagiographa (Ruth, Psalms, Job, [Proverbs; the online Soncino text reads 'Prophets', evidently a transcription slip], Ecclesiastes, … Evidence: Direct as to the list; the bearing on this book is an absence.",
+    "link": "https://halakhah.com/bababathra/bababathra_14.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Jerome, preface to the books of Solomon (c. AD 398 (post-AD 300 reception; date not verified)). Source type: early versions and Jewish tradition. Jerome states that he found the book 'in Hebrew, titled not Ecclesiasticus as among the Latins, but Parables'. Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_solomon.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Didache 4:5; Epistle of Barnabas 19:9 (late 1st to early 2nd century AD (dates debated)). Source type: early Christian writers to c. AD 300. Reported by the auditor to echo Sir 4:31 (the open hand in receiving, closed in giving); neither names Sirach. Not verified in this pass. Evidence: Inference (verbal parallel without attribution).",
+    "link": "https://cts.perseids.org/read/greekLit/tlg1311/tlg001/perseus-eng1/4.5-4.11",
+    "verified": "fetched; Kirsopp Lake translation (1912) on cts.perseids.org, Didache 4.5-4.11 and Barnabas 19.9-19.10 (https://cts.perseids.org/read/greekLit/tlg1216/tlg001/perseus-eng1/19.9-19.10)"
+   },
+   {
+    "n": 15,
+    "attach": "author",
+    "text": "Clement of Alexandria; Origen (citations of Sirach) (c. AD 200-250). Source type: early Christian writers to c. AD 300. Reported by the auditor to cite Sirach as Scripture. Passages, wording and links not established. Evidence: Not established.",
+    "link": "https://intertextual.bible/p/1494",
+    "verified": "fetched; reference page (Texts in Conversation) pairing Sirach 16:12 with Clement, Paedagogus 1.9"
+   },
+   {
+    "n": 16,
+    "attach": "author",
+    "text": "Qumran 2Q18 (Hebrew Sir 6) and 11QPs-a (Sir 51:13-20/30) (manuscripts; dates not verified). Source type: material evidence. Named in the record's scholarship (scholarship[1]) as Hebrew witnesses; entered here as material evidence. Contents and dates not verified in this pass. Evidence: Direct as to existence if verified.",
+    "link": "https://orion-bibliography.huji.ac.il/taxonomy/term/67?page=1",
+    "verified": "fetched; Orion Center (Hebrew University) bibliography catalogue term for 2QSir (2Q18)"
+   },
+   {
+    "n": 17,
+    "attach": "author",
+    "text": "Scholarly position: Ben Sira wrote in Hebrew in Jerusalem c. 195-175 BC (after the death of Simon II, c. 196 BC, and before the Antiochene crisis); the grandson arrived in Egypt in 132 BC (38th year of Ptolemy VIII … Held by: P. W. Skehan and A. A. Di Lella, The Wisdom of Ben Sira (Anchor Bible 39, 1987); deSilva, Introducing the Apocrypha. Basis: Prologue; Sir 50:1-21 (Simon son of Onias); absence of the crisis of 175-164 BC; Ptolemaic regnal years.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 18,
+    "attach": "author",
+    "text": "Scholarly position: About two-thirds of the Hebrew text has been recovered from the Cairo Genizah (MSS A-F), Masada and Qumran (2Q18; 11QPs-a for 51:13-20/30); the Hebrew shows its own textual development. Held by: Cambridge University Library, 'Discarded History' online exhibition (supports only Solomon Schechter's identification of the Hebrew Ben Sira in the …. Basis: Manuscript discoveries from 1896 onward.",
+    "link": "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=21",
+    "verified": "fetched; Cambridge University Library online exhibition page ('Discarded History')"
+   },
+   {
+    "n": 19,
+    "attach": "certainty",
+    "text": "Author named Jesus son of Sirach of Jerusalem (with variant patronymics).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "certainty",
+    "text": "Composed in Hebrew; translated into Greek by the author's grandson in Egypt after 132 BC.: confidence High; Direct (prologue); Hebrew manuscripts; supported by scripture, material evidence.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "certainty",
+    "text": "Hebrew composition c. 200-175 BC.: confidence Moderate; Inference; supported by scripture, modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "certainty",
+    "text": "First audiences: Jerusalem students (Hebrew) and Diaspora Jews in Egypt (Greek).: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 23,
+    "attach": "date",
+    "text": "Dates of events: No narrative. The setting the text names is the high priesthood of Simon son of Onias (Sir 50:1); years from scholarly identification with Simon II. Positions: Simon son of Onias, high priest (Sir 50:1), if Simon II (219–196 BC; scripture (identification and years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 24,
+    "attach": "date",
+    "text": "Dates of composition: Hebrew composition two generations before the translator's arrival in Egypt (inference, Skehan-Di Lella); Greek translation begun after Euergetes' 38th year (132 BC by identification). No source in the record dates the completion of the translation, and no direct attestation of the Greek book is recorded, so the upper bound is open. Positions: Hebrew composition (inference from Sir 50:1 and prologue; Skehan-Di Lella) (200–175 BC; scripture, modern critical scholarship); Greek translation: after arrival in Egypt in Euergetes' 38th year (prologue; 132 BC by identification); completion not dated by the prologue ('continuing there some time'); scholarship reports completion perhaps after 117/116 BC (Skehan-Di Lella; unverified) (from 132 BC (later limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 25,
+    "attach": "date",
+    "text": "Dates of first reception: Two first audiences named by the book: the Hebrew readers of the author's teaching and the Greek readers in Egypt; the latter's reception follows the undated completion of the translation, so the upper bound is open. Positions: Hebrew: students of the author's house of learning in Jerusalem (Sir 51:23) (200–175 BC; scripture, modern critical scholarship); Greek: Jews in Egypt 'willing to learn' (prologue); reception follows the translation, whose completion is not dated (from 132 BC (later limit not established); scripture, modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 26,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct (Sir 33:17-18; 51:23; prologue)",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

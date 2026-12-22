@@ -1,0 +1,4896 @@
+[
+{
+"id": "Rev.1.1a",
+"ref": "Rev.1.1",
+"end": "Rev.1.2",
+"heb": "Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ θεὸς δεῖξαι τοῖς δούλοις αὐτοῦ, ἃ δεῖ γενέσθαι ἐν τάχει, καὶ ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ Ἰωάννῃ",
+"gloss": "Revelation of Jesus Christ, which God gave him to show his slaves the things that must happen quickly, and he signified it, sending through his angel to his slave John.",
+"claim": "The superscription states that this is a revelation of Jesus Christ given him by God to show his slaves what must soon happen, signified through his angel to John, who testified to the word of God and the testimony of Jesus Christ, all that he saw.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "God's slaves (readers)",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "superscription",
+"criterion": "third-person title clause describing the book's origin and chain of transmission"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Dan.2.28",
+"type": "callback",
+"note": "ἃ δεῖ γενέσθαι echoes Greek Dan 2.28 (Aramaic מָה דִּי לֶהֱוֵא); agreement with Greek rather than Aramaic, unverified",
+"to": [
+"Dan.2.27a"
+]
+}
+],
+"flag": {
+"reason": "Link wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀποκάλυψις",
+"gloss": "revelation"
+},
+{
+"lemma": "σημαίνω",
+"gloss": "signify"
+},
+{
+"lemma": "μαρτυρέω",
+"gloss": "testify"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.1.1a -> Dan.2.28: ἃ δεῖ γενέσθαι"
+]
+},
+{
+"id": "Rev.1.3a",
+"ref": "Rev.1.3",
+"end": "Rev.1.3",
+"heb": "μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες τοὺς λόγους τῆς προφητείας καὶ τηροῦντες τὰ ἐν αὐτῇ γεγραμμένα, ὁ γὰρ καιρὸς ἐγγύς",
+"gloss": "Blessed is the one who reads aloud and those who hear the words of the prophecy and keep the things written in it, for the time is near.",
+"claim": "The text pronounces blessed the one who reads and those who hear the words of this prophecy and keep what is written in it, because the time is near.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "readers and hearers",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "beatitude",
+"criterion": "μακάριος + articular participles + γάρ clause"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Rev.22.7",
+"type": "repetition",
+"note": "μακάριος ὁ τηρῶν τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου",
+"to": [
+"Rev.22.6a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μακάριος",
+"gloss": "blessed"
+},
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Rev.1.4a",
+"ref": "Rev.1.4",
+"end": "Rev.1.6",
+"heb": "Ἰωάννης ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ· χάρις ὑμῖν καὶ εἰρήνη ⸀ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος … ὁ μάρτυς ὁ πιστός, ὁ πρωτότοκος τῶν νεκρῶν καὶ ὁ ἄρχων τῶν βασιλέων τῆς γῆς",
+"gloss": "John to the seven churches in Asia: grace to you and peace from the One who is and who was and who is coming … the faithful witness, the firstborn of the dead and the ruler of the kings of the earth.",
+"claim": "John greets the seven churches in Asia with grace and peace from the one who is, was and is coming, from the seven spirits before his throne, and from Jesus Christ, the faithful witness, firstborn of the dead and ruler of earth's kings; he gives glory to the one who loves 'us', freed 'us' from sins by his blood and made 'us' a kingdom, priests to his God and Father.",
+"speaker": {
+"type": "apostle",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches in Asia",
+"evaluations": [
+{
+"evaluator": "John",
+"of": "Jesus Christ",
+"ref": "Rev.1.5",
+"note": "faithful witness, firstborn of the dead, ruler of the kings of the earth"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "letter opening with doxology",
+"criterion": "sender-addressee-greeting prescript followed by doxology ending ἀμήν"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Exod.19.6",
+"type": "callback",
+"note": "kingdom and priests: מַמְלֶכֶת כֹּהֲנִים (LXX βασίλειον ἱεράτευμα)",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Ps.89.28",
+"type": "callback",
+"note": "firstborn (בְּכוֹר) and highest of the kings of the earth (לְמַלְכֵי־אָרֶץ)",
+"to": [
+"Ps.89.25a"
+]
+},
+{
+"ref": "Rev.1.8",
+"type": "formula",
+"note": "ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος",
+"to": [
+"Rev.1.8a"
+]
+}
+],
+"divergence": "Rev.1.5: SBLGNT λύσαντι ('freed') against λούσαντι ('washed') in other manuscripts. Rev.1.4: ἀπὸ ὁ ὤν is followed by a nominative; later manuscripts add θεοῦ.",
+"metaCandidate": "Seven cities of Roman Asia (inscriptions, excavations)",
+"ambiguity": "The 'seven spirits' are not further identified here.",
+"flag": {
+"reason": "Variants recorded from memory, unverified; ἀπό with nominative is deliberate-looking syntax, rendered literally."
+},
+"keyTerms": [
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.1.4a -> Exod.19.6: βασίλειον ἱεράτευμα"
+]
+},
+{
+"id": "Rev.1.7a",
+"ref": "Rev.1.7",
+"end": "Rev.1.7",
+"heb": "Ἰδοὺ ἔρχεται μετὰ τῶν νεφελῶν, καὶ ὄψεται αὐτὸν πᾶς ὀφθαλμὸς καὶ οἵτινες αὐτὸν ἐξεκέντησαν, καὶ κόψονται ἐπ’ αὐτὸν πᾶσαι αἱ φυλαὶ τῆς γῆς. ναί, ἀμήν",
+"gloss": "Behold, he comes with the clouds, and every eye will see him, and those who pierced him, and all the tribes of the earth will mourn over him. Yes, amen.",
+"claim": "John proclaims that he is coming with the clouds, that every eye, including those who pierced him, will see him, and that all the earth's tribes will mourn over him.",
+"speaker": {
+"type": "prophet",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic proclamation",
+"criterion": "ἰδού + future verbs, closing affirmation"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Dan.7.13",
+"type": "quotation",
+"note": "coming with the clouds (עִם־עֲנָנֵי שְׁמַיָּא); wording closer to Theodotion μετὰ τῶν νεφελῶν, unverified",
+"to": [
+"Dan.7.13a"
+]
+},
+{
+"ref": "Zech.12.10",
+"type": "quotation",
+"note": "pierced (דָּקָרוּ) and mourning (וְסָפְדוּ); ἐξεκέντησαν agrees with the Hebrew rather than LXX κατωρχήσαντο, unverified",
+"to": [
+"Zech.12.10a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἔρχομαι",
+"gloss": "come"
+},
+{
+"lemma": "ἐκκεντέω",
+"gloss": "pierce"
+},
+{
+"lemma": "κόπτω",
+"gloss": "mourn"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.1.7a -> Zech.12.10: κατωρχήσαντο",
+"link_words_not_in_target: Rev.1.7a -> Dan.7.13: μετὰ τῶν νεφελῶν",
+"link_words_not_in_target: Rev.1.7a -> Zech.12.10: ἐξεκέντησαν"
+]
+},
+{
+"id": "Rev.1.8a",
+"ref": "Rev.1.8",
+"end": "Rev.1.8",
+"heb": "Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ, λέγει κύριος, ὁ θεός, ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, ὁ παντοκράτωρ",
+"gloss": "I am the Alpha and the Omega, says the Lord God, the one who is and who was and who is coming, the Almighty.",
+"claim": "The Lord God declares that he is the Alpha and the Omega, the one who is, was and is coming, the Almighty.",
+"speaker": {
+"type": "god",
+"name": "the Lord God",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "divine self-predication",
+"criterion": "ἐγώ εἰμι + predicate + λέγει κύριος"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Rev.21.6",
+"type": "repetition",
+"note": "ἐγώ … τὸ Ἄλφα καὶ τὸ Ὦ",
+"to": [
+"Rev.21.5a"
+]
+},
+{
+"ref": "Rev.22.13",
+"type": "repetition",
+"note": "ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ",
+"to": [
+"Rev.22.12a"
+]
+},
+{
+"ref": "Rev.1.4",
+"type": "formula",
+"note": "ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος",
+"to": [
+"Rev.1.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "παντοκράτωρ",
+"gloss": "almighty"
+},
+{
+"lemma": "Ἄλφα",
+"gloss": "Alpha"
+}
+]
+},
+{
+"id": "Rev.1.9a",
+"ref": "Rev.1.9",
+"end": "Rev.1.11",
+"heb": "Ἐγὼ Ἰωάννης … ἐγενόμην ἐν τῇ νήσῳ τῇ καλουμένῃ Πάτμῳ διὰ τὸν λόγον τοῦ θεοῦ … Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις",
+"gloss": "I John … was on the island called Patmos on account of the word of God … What you see, write in a book and send to the seven churches.",
+"claim": "John, a brother and sharer in tribulation, kingdom and endurance, states that he was on Patmos because of the word of God and the testimony of Jesus, was in the Spirit on the Lord's day, and heard a loud trumpet-like voice commanding him to write what he sees in a book and send it to the seven named churches.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "vision report introduction",
+"criterion": "first-person self-presentation with place, time and commission"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"metaCandidate": "Patmos (Roman island; place of relegation); cities Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, Laodicea (inscriptions, excavations)",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "βιβλίον",
+"gloss": "book"
+},
+{
+"lemma": "θλῖψις",
+"gloss": "tribulation"
+}
+]
+},
+{
+"id": "Rev.1.12a",
+"ref": "Rev.1.12",
+"end": "Rev.1.16",
+"heb": "εἶδον ἑπτὰ λυχνίας χρυσᾶς, καὶ ἐν μέσῳ ⸀τῶν λυχνιῶν ὅμοιον ⸀υἱὸν ἀνθρώπου … οἱ ὀφθαλμοὶ αὐτοῦ ὡς φλὸξ πυρός … ἐκ τοῦ στόματος αὐτοῦ ῥομφαία δίστομος ὀξεῖα ἐκπορευομένη",
+"gloss": "I saw seven golden lampstands, and in the middle of the lampstands one like a son of man … his eyes like a flame of fire … out of his mouth a sharp two-edged sword going out.",
+"claim": "John reports seeing seven golden lampstands and among them one like a son of man, in a long robe and golden sash, with white hair like wool and snow, eyes like fire, feet like burnished bronze, voice like many waters, seven stars in his right hand, a sharp two-edged sword from his mouth and a face shining like the sun.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Dan.7.13",
+"type": "callback",
+"note": "כְּבַר אֱנָשׁ 'like a son of man'",
+"to": [
+"Dan.7.13a"
+]
+},
+{
+"ref": "Dan.7.9",
+"type": "callback",
+"note": "hair like pure wool (כַּעֲמַר נְקֵא)",
+"to": [
+"Dan.7.9a"
+]
+},
+{
+"ref": "Dan.10.6",
+"type": "callback",
+"note": "eyes like torches of fire, feet like burnished bronze",
+"to": [
+"Dan.10.4a"
+]
+},
+{
+"ref": "Ezek.43.2",
+"type": "callback",
+"note": "voice like the sound of many waters (כְּקוֹל מַיִם רַבִּים)",
+"to": [
+"Ezek.43.1a"
+]
+},
+{
+"ref": "Isa.49.2",
+"type": "callback",
+"note": "mouth like a sharp sword (כְּחֶרֶב חַדָּה)",
+"to": [
+"Isa.49.1a"
+]
+}
+],
+"divergence": "Rev.1.13: υἱόν (accusative) in SBLGNT; many manuscripts υἱῷ (dative).",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "λυχνία",
+"gloss": "lampstand"
+},
+{
+"lemma": "υἱὸς ἀνθρώπου",
+"gloss": "son of man"
+},
+{
+"lemma": "ῥομφαία",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Rev.1.17a",
+"ref": "Rev.1.17",
+"end": "Rev.1.18",
+"heb": "Μὴ φοβοῦ· ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος, καὶ ὁ ζῶν— καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν ⸀αἰώνων— καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου",
+"gloss": "Do not fear; I am the first and the last, and the living one — and I became dead and behold I am living to the ages of the ages — and I have the keys of death and of Hades.",
+"claim": "When John falls as dead, the figure lays his right hand on him and declares that he is the first and the last and the living one, that he became dead and is alive forever, and that he holds the keys of death and Hades.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": null
+},
+"addressee": "John",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "self-revelation speech",
+"criterion": "ἐγώ εἰμι predicates in direct speech within vision"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"links": [
+{
+"ref": "Isa.44.6",
+"type": "callback",
+"note": "אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן; LXX reads ἐγὼ πρῶτος καὶ ἐγὼ μετὰ ταῦτα, so wording is nearer the Hebrew, unverified",
+"to": [
+"Isa.44.6a"
+]
+},
+{
+"ref": "Isa.48.12",
+"type": "callback",
+"note": "אֲנִי רִאשׁוֹן אַף אֲנִי אַחֲרוֹן",
+"to": [
+"Isa.48.12a"
+]
+},
+{
+"ref": "Rev.2.8",
+"type": "repetition",
+"note": "ὁ πρῶτος καὶ ὁ ἔσχατος, ὃς ἐγένετο νεκρὸς καὶ ἔζησεν",
+"to": [
+"Rev.2.8a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "πρῶτος",
+"gloss": "first"
+},
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+},
+{
+"lemma": "κλείς",
+"gloss": "key"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.1.17a -> Isa.44.6: ἐγὼ πρῶτος καὶ ἐγὼ μετὰ ταῦτα"
+]
+},
+{
+"id": "Rev.1.19a",
+"ref": "Rev.1.19",
+"end": "Rev.1.20",
+"heb": "γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει ⸀γίνεσθαι μετὰ ταῦτα. τὸ μυστήριον τῶν ἑπτὰ ἀστέρων … οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν",
+"gloss": "Write therefore what you saw and what are and what is about to happen after these things. The mystery of the seven stars … the seven stars are angels of the seven churches.",
+"claim": "The figure commands John to write what he saw, what is, and what is about to happen, and interprets the seven stars as the angels of the seven churches and the seven lampstands as the seven churches.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": null
+},
+"addressee": "John",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "commission with interpretation",
+"criterion": "imperative + allegorical identification 'X are Y'"
+},
+"setting": "John's account of what he saw on the island of Patmos 'in the Spirit on the Lord's day' (Rev 1.9-10), sent to the seven churches in Asia (Rev 1.4, 1.11).",
+"ambiguity": "Whether the 'angels' of the churches are heavenly beings or human messengers is not stated.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+}
+]
+},
+{
+"id": "Rev.2.1a",
+"ref": "Rev.2.1",
+"end": "Rev.2.3",
+"heb": "Τάδε λέγει ὁ κρατῶν τοὺς ἑπτὰ ἀστέρας … Οἶδα τὰ ἔργα σου … ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ⸀ἀποστόλους, καὶ οὐκ εἰσίν, καὶ εὗρες αὐτοὺς ψευδεῖς",
+"gloss": "These things says the one holding the seven stars … I know your works … you tested those who call themselves apostles and are not, and found them false.",
+"claim": "The one holding the seven stars and walking among the lampstands tells the church in Ephesus that he knows their labour and endurance, that they cannot bear evil people, tested self-styled apostles and found them false, and endured for his name without growing weary.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Ephesus",
+"evaluations": [
+{
+"evaluator": "the one holding the seven stars",
+"of": "church in Ephesus",
+"ref": "Rev.2.2",
+"note": "commended for works, labour, endurance, testing false apostles"
+},
+{
+"evaluator": "church in Ephesus",
+"of": "self-styled apostles",
+"ref": "Rev.2.2",
+"note": "found false"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Ephesus'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Rev.1.16",
+"type": "repetition",
+"note": "holding seven stars in his right hand",
+"to": [
+"Rev.1.12a"
+]
+},
+{
+"ref": "Rev.1.13",
+"type": "repetition",
+"note": "in the middle of the lampstands",
+"to": [
+"Rev.1.12a"
+]
+}
+],
+"metaCandidate": "Ephesus (excavations, inscriptions)",
+"keyTerms": [
+{
+"lemma": "ὑπομονή",
+"gloss": "endurance"
+},
+{
+"lemma": "πειράζω",
+"gloss": "test"
+},
+{
+"lemma": "ψευδής",
+"gloss": "false"
+}
+]
+},
+{
+"id": "Rev.2.4a",
+"ref": "Rev.2.4",
+"end": "Rev.2.5",
+"heb": "ἔχω κατὰ σοῦ ὅτι τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες … εἰ δὲ μή, ἔρχομαί ⸀σοι, καὶ κινήσω τὴν λυχνίαν σου ἐκ τοῦ τόπου αὐτῆς, ἐὰν μὴ μετανοήσῃς",
+"gloss": "I have against you that you left your first love … if not, I am coming to you and will move your lampstand from its place, unless you repent.",
+"claim": "He charges the Ephesian church with having left its first love, commands it to remember, repent and do the first works, and warns that otherwise he will come and remove its lampstand.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Ephesus",
+"evaluations": [
+{
+"evaluator": "the one holding the seven stars",
+"of": "church in Ephesus",
+"ref": "Rev.2.4",
+"note": "has left its first love"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Ephesus'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"keyTerms": [
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "λυχνία",
+"gloss": "lampstand"
+}
+]
+},
+{
+"id": "Rev.2.6a",
+"ref": "Rev.2.6",
+"end": "Rev.2.7",
+"heb": "μισεῖς τὰ ἔργα τῶν Νικολαϊτῶν, ἃ κἀγὼ μισῶ … τῷ νικῶντι δώσω αὐτῷ φαγεῖν ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ ⸀θεοῦ",
+"gloss": "You hate the works of the Nicolaitans, which I also hate … to the one who conquers I will give to eat from the tree of life, which is in the paradise of God.",
+"claim": "He commends Ephesus for hating the Nicolaitans' works, which he also hates, calls whoever has an ear to hear what the Spirit says to the churches, and promises the conqueror food from the tree of life in God's paradise.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Ephesus; all churches",
+"evaluations": [
+{
+"evaluator": "the one holding the seven stars",
+"of": "Nicolaitans",
+"ref": "Rev.2.6",
+"note": "their works are hated by him"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Ephesus'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Gen.2.9",
+"type": "callback",
+"note": "tree of life (עֵץ הַחַיִּים; LXX τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τῷ παραδείσῳ); wording nearer Greek, unverified",
+"to": [
+"Gen.2.8a"
+]
+}
+],
+"divergence": "Rev.2.7: some manuscripts read τοῦ θεοῦ μου.",
+"flag": {
+"reason": "Link agreement and variant unverified."
+},
+"keyTerms": [
+{
+"lemma": "νικάω",
+"gloss": "conquer"
+},
+{
+"lemma": "ξύλον",
+"gloss": "tree"
+},
+{
+"lemma": "παράδεισος",
+"gloss": "paradise"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.2.6a -> Gen.2.9: τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τῷ παραδείσῳ"
+]
+},
+{
+"id": "Rev.2.8a",
+"ref": "Rev.2.8",
+"end": "Rev.2.9",
+"heb": "Τάδε λέγει ὁ πρῶτος καὶ ὁ ἔσχατος, ὃς ἐγένετο νεκρὸς καὶ ἔζησεν· Οἶδά ⸀σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ … ἀλλὰ συναγωγὴ τοῦ Σατανᾶ",
+"gloss": "These things says the first and the last, who became dead and lived: I know your tribulation and poverty, but you are rich … but a synagogue of Satan.",
+"claim": "The first and the last, who died and lived, tells the church in Smyrna he knows its tribulation and poverty, that it is rich, and knows the slander of those who say they are Jews and are not but are a synagogue of Satan.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Smyrna",
+"evaluations": [
+{
+"evaluator": "the first and the last",
+"of": "church in Smyrna",
+"ref": "Rev.2.9",
+"note": "poor but rich"
+},
+{
+"evaluator": "the first and the last",
+"of": "slanderers who call themselves Jews",
+"ref": "Rev.2.9",
+"note": "'are not, but a synagogue of Satan'"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Smyrna'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Rev.1.17",
+"type": "repetition",
+"note": "ὁ πρῶτος καὶ ὁ ἔσχατος",
+"to": [
+"Rev.1.17a"
+]
+},
+{
+"ref": "Rev.3.9",
+"type": "repetition",
+"note": "συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσίν",
+"to": [
+"Rev.3.9a"
+]
+}
+],
+"metaCandidate": "Jewish community at Smyrna (inscriptions)",
+"keyTerms": [
+{
+"lemma": "θλῖψις",
+"gloss": "tribulation"
+},
+{
+"lemma": "πτωχεία",
+"gloss": "poverty"
+},
+{
+"lemma": "συναγωγή",
+"gloss": "synagogue"
+}
+]
+},
+{
+"id": "Rev.2.10a",
+"ref": "Rev.2.10",
+"end": "Rev.2.11",
+"heb": "⸀ἰδοὺ μέλλει ⸀βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε … γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς … ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου",
+"gloss": "Behold, the devil is about to throw some of you into prison that you may be tested … be faithful until death, and I will give you the crown of life … the one who conquers will not be harmed by the second death.",
+"claim": "He tells Smyrna not to fear coming suffering: the devil will throw some into prison to test them and they will have ten days' tribulation; he commands faithfulness to death and promises the crown of life, and that the conqueror will not be harmed by the second death.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Smyrna; all churches",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Smyrna'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πειρασθῆτε",
+"gloss": "that you be tested",
+"class": "purpose",
+"who": "the devil's action of imprisoning"
+}
+],
+"keyTerms": [
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+},
+{
+"lemma": "στέφανος",
+"gloss": "crown"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+}
+]
+},
+{
+"id": "Rev.2.12a",
+"ref": "Rev.2.12",
+"end": "Rev.2.13",
+"heb": "Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν … ὅπου ὁ θρόνος τοῦ Σατανᾶ … Ἀντιπᾶς, ὁ μάρτυς μου, ὁ πιστός ⸀μου, ὃς ἀπεκτάνθη παρ’ ὑμῖν",
+"gloss": "These things says the one having the sharp two-edged sword … where the throne of Satan is … Antipas, my witness, my faithful one, who was killed among you.",
+"claim": "The one with the sharp two-edged sword tells the church in Pergamum he knows they live where Satan's throne is, that they hold his name and did not deny his faith even in the days of Antipas, his faithful witness, killed among them where Satan dwells.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Pergamum",
+"evaluations": [
+{
+"evaluator": "the one having the sword",
+"of": "Antipas",
+"ref": "Rev.2.13",
+"note": "'my witness, my faithful one'"
+},
+{
+"evaluator": "the one having the sword",
+"of": "church in Pergamum",
+"ref": "Rev.2.13",
+"note": "holds his name, did not deny his faith"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Pergamum'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Rev.1.16",
+"type": "repetition",
+"note": "ῥομφαία δίστομος ὀξεῖα",
+"to": [
+"Rev.1.12a"
+]
+}
+],
+"divergence": "Rev.2.13: manuscripts vary on καὶ before ἐν ταῖς ἡμέραις, the form of ἡμέραις, and μου after πιστός.",
+"metaCandidate": "Pergamum (Great Altar of Zeus; imperial cult temple; excavations)",
+"flag": {
+"reason": "Variants recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+}
+]
+},
+{
+"id": "Rev.2.14a",
+"ref": "Rev.2.14",
+"end": "Rev.2.16",
+"heb": "ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ⸂ἐδίδασκεν τῷ⸃ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, ⸀φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι … πολεμήσω μετ’ αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου",
+"gloss": "You have there people holding the teaching of Balaam, who taught Balak to put a stumbling block before the sons of Israel, to eat idol-sacrifices and to fornicate … I will make war with them with the sword of my mouth.",
+"claim": "He charges Pergamum with tolerating those who hold Balaam's teaching, who taught Balak to make Israel stumble into eating idol-sacrifices and fornication, and those who hold the Nicolaitans' teaching; he commands repentance or he will come soon and fight them with the sword of his mouth.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Pergamum",
+"evaluations": [
+{
+"evaluator": "the one having the sword",
+"of": "Balaam",
+"ref": "Rev.2.14",
+"note": "taught Balak to cause Israel to stumble"
+},
+{
+"evaluator": "the one having the sword",
+"of": "church in Pergamum",
+"ref": "Rev.2.14",
+"note": "has people holding Balaam's and the Nicolaitans' teaching"
+}
+],
+"subject": [
+"humanity",
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Pergamum'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Num.31.16",
+"type": "callback",
+"note": "Balaam's counsel (בִּדְבַר בִּלְעָם) causing Israel to trespass",
+"to": [
+"Num.31.13a"
+]
+},
+{
+"ref": "Num.25.1",
+"type": "callback",
+"note": "Israel's fornication (לִזְנוֹת) and eating sacrifices of Moab's gods",
+"to": [
+"Num.25.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "διδαχή",
+"gloss": "teaching"
+},
+{
+"lemma": "εἰδωλόθυτος",
+"gloss": "idol-sacrifice"
+},
+{
+"lemma": "πορνεύω",
+"gloss": "fornicate"
+}
+]
+},
+{
+"id": "Rev.2.17a",
+"ref": "Rev.2.17",
+"end": "Rev.2.17",
+"heb": "τῷ νικῶντι δώσω ⸀αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων",
+"gloss": "To the one who conquers I will give of the hidden manna, and I will give him a white stone, and on the stone a new name written which no one knows except the one who receives it.",
+"claim": "He calls all to hear the Spirit and promises the conqueror hidden manna and a white stone inscribed with a new name known only to its recipient.",
+"speaker": {
+"type": "christ",
+"name": "the one like a son of man (Jesus)",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Pergamum; all churches",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Pergamum'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Exod.16.33",
+"type": "callback",
+"note": "manna (מָן) laid up and kept",
+"to": [
+"Exod.16.32a"
+]
+},
+{
+"ref": "Isa.62.2",
+"type": "callback",
+"note": "a new name (שֵׁם חָדָשׁ; LXX ὄνομα καινόν)",
+"to": [
+"Isa.62.1a"
+]
+}
+],
+"flag": {
+"reason": "Callback links unverified."
+},
+"keyTerms": [
+{
+"lemma": "μάννα",
+"gloss": "manna"
+},
+{
+"lemma": "ψῆφος",
+"gloss": "stone"
+},
+{
+"lemma": "ὄνομα",
+"gloss": "name"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.2.17a -> Isa.62.2: ὄνομα καινόν"
+]
+},
+{
+"id": "Rev.2.18a",
+"ref": "Rev.2.18",
+"end": "Rev.2.19",
+"heb": "Τάδε λέγει ὁ υἱὸς τοῦ θεοῦ … Οἶδά σου τὰ ἔργα … καὶ τὰ ἔργα σου τὰ ἔσχατα πλείονα τῶν πρώτων",
+"gloss": "These things says the Son of God … I know your works … and your last works are more than the first.",
+"claim": "The Son of God, with eyes like fire and feet like bronze, tells the church in Thyatira he knows its works, love, faith, service and endurance, and that its latest works exceed the first.",
+"speaker": {
+"type": "christ",
+"name": "the Son of God",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Thyatira",
+"evaluations": [
+{
+"evaluator": "the Son of God",
+"of": "church in Thyatira",
+"ref": "Rev.2.19",
+"note": "commended: latest works more than the first"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Thyatira'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"priority": {
+"kind": "ranking",
+"heb": "τὰ ἔργα σου τὰ ἔσχατα πλείονα τῶν πρώτων",
+"note": "the church's later works exceed its first works"
+},
+"links": [
+{
+"ref": "Rev.1.14",
+"type": "repetition",
+"note": "ὀφθαλμοὶ … ὡς φλὸξ πυρός; πόδες … χαλκολιβάνῳ",
+"to": [
+"Rev.1.12a"
+]
+}
+],
+"metaCandidate": "Thyatira trade guilds (inscriptions)",
+"keyTerms": [
+{
+"lemma": "υἱὸς τοῦ θεοῦ",
+"gloss": "Son of God"
+},
+{
+"lemma": "διακονία",
+"gloss": "service"
+},
+{
+"lemma": "ὑπομονή",
+"gloss": "endurance"
+}
+]
+},
+{
+"id": "Rev.2.20a",
+"ref": "Rev.2.20",
+"end": "Rev.2.21",
+"heb": "ἀφεῖς τὴν ⸀γυναῖκα Ἰεζάβελ, ἡ ⸀λέγουσα ἑαυτὴν προφῆτιν … καὶ ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ, καὶ οὐ θέλει μετανοῆσαι ἐκ τῆς πορνείας αὐτῆς",
+"gloss": "You tolerate the woman Jezebel, who calls herself a prophetess … and I gave her time that she might repent, and she does not want to repent of her fornication.",
+"claim": "He charges Thyatira with tolerating the woman Jezebel, who calls herself a prophetess and teaches and misleads his slaves to fornicate and eat idol-sacrifices; he states he gave her time to repent and she refuses.",
+"speaker": {
+"type": "christ",
+"name": "the Son of God",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Thyatira",
+"evaluations": [
+{
+"evaluator": "the Son of God",
+"of": "Jezebel",
+"ref": "Rev.2.20",
+"note": "self-styled prophetess who misleads his slaves; unwilling to repent"
+},
+{
+"evaluator": "the Son of God",
+"of": "church in Thyatira",
+"ref": "Rev.2.20",
+"note": "tolerates Jezebel"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Thyatira'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μετανοήσῃ",
+"gloss": "that she might repent",
+"class": "purpose",
+"who": "the Son of God, in granting time"
+}
+],
+"links": [
+{
+"ref": "1Kgs.16.31",
+"type": "callback",
+"note": "the name Jezebel (אִיזֶבֶל)",
+"to": [
+"1Kgs.16.29a"
+]
+}
+],
+"divergence": "Rev.2.20: many manuscripts read τὴν γυναῖκά σου ('your wife') Jezebel.",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "προφῆτις",
+"gloss": "prophetess"
+},
+{
+"lemma": "πλανάω",
+"gloss": "mislead"
+},
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+}
+]
+},
+{
+"id": "Rev.2.22a",
+"ref": "Rev.2.22",
+"end": "Rev.2.23",
+"heb": "γνώσονται πᾶσαι αἱ ἐκκλησίαι ὅτι ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας, καὶ δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν",
+"gloss": "All the churches will know that I am the one searching kidneys and hearts, and I will give to each of you according to your works.",
+"claim": "He declares he will throw Jezebel onto a bed and her adulterers into great tribulation unless they repent, and will kill her children, so that all the churches will know he is the one who searches kidneys and hearts and gives to each according to their works.",
+"speaker": {
+"type": "christ",
+"name": "the Son of God",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Thyatira; all churches",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter: judgment announcement with self-predication",
+"criterion": "ἰδού + future threats + γνώσονται ὅτι ἐγώ εἰμι recognition formula"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Thyatira'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Jer.17.10",
+"type": "callback",
+"note": "אֲנִי יְהוָה חֹקֵר לֵב בֹּחֵן כְּלָיוֹת … לְאִישׁ כִּדְרָכָו",
+"to": [
+"Jer.17.9a"
+]
+},
+{
+"ref": "Ps.7.10",
+"type": "callback",
+"note": "בֹּחֵן לִבּוֹת וּכְלָיוֹת",
+"to": [
+"Ps.7.10a"
+]
+},
+{
+"ref": "Ps.62.13",
+"type": "callback",
+"note": "תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ",
+"to": [
+"Ps.62.12a"
+]
+}
+],
+"divergence": "Rev.2.22: some manuscripts read μετανοήσουσιν or αὐτῶν for αὐτῆς.",
+"flag": {
+"reason": "Old Testament agreement and variant unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐραυνάω",
+"gloss": "search"
+},
+{
+"lemma": "νεφρός",
+"gloss": "kidney"
+},
+{
+"lemma": "καρδία",
+"gloss": "heart"
+}
+]
+},
+{
+"id": "Rev.2.24a",
+"ref": "Rev.2.24",
+"end": "Rev.2.25",
+"heb": "ὅσοι οὐκ ἔχουσιν τὴν διδαχὴν ταύτην, οἵτινες οὐκ ἔγνωσαν τὰ βαθέα τοῦ Σατανᾶ, ὡς λέγουσιν, οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος· πλὴν ὃ ἔχετε κρατήσατε ἄχρι οὗ ἂν ἥξω",
+"gloss": "As many as do not have this teaching, who have not known the deep things of Satan, as they say, I do not put on you another burden; only what you have, hold until I come.",
+"claim": "To the rest in Thyatira who do not hold this teaching or know 'the deep things of Satan', he lays no other burden but to hold what they have until he comes.",
+"speaker": {
+"type": "christ",
+"name": "the Son of God",
+"mediator": "John"
+},
+"addressee": "the rest in Thyatira",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Thyatira'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"ambiguity": "Whether 'as they say' attributes the phrase 'deep things of Satan' to the teachers or to their opponents is left open.",
+"keyTerms": [
+{
+"lemma": "βάρος",
+"gloss": "burden"
+},
+{
+"lemma": "κρατέω",
+"gloss": "hold fast"
+},
+{
+"lemma": "βαθύς",
+"gloss": "deep"
+}
+]
+},
+{
+"id": "Rev.2.26a",
+"ref": "Rev.2.26",
+"end": "Rev.2.29",
+"heb": "δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν, καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ ὡς τὰ σκεύη τὰ κεραμικὰ ⸀συντρίβεται, ὡς κἀγὼ εἴληφα παρὰ τοῦ πατρός μου",
+"gloss": "I will give him authority over the nations, and he will shepherd them with an iron rod as clay vessels are shattered, as I also have received from my Father.",
+"claim": "He promises the one who conquers and keeps his works to the end authority over the nations to shepherd them with an iron rod as he received from his Father, and the morning star; and calls all to hear the Spirit.",
+"speaker": {
+"type": "christ",
+"name": "the Son of God",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Thyatira; all churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Thyatira'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Ps.2.9",
+"type": "quotation",
+"note": "ποιμανεῖ … ἐν ῥάβδῳ σιδηρᾷ ὡς τὰ σκεύη κεραμέως συντρίβεται agrees with Greek Ps 2.9 (ποιμανεῖς) against Hebrew תְּרֹעֵם 'break'; unverified",
+"to": [
+"Ps.2.7a"
+]
+},
+{
+"ref": "Rev.22.16",
+"type": "repetition",
+"note": "ὁ ἀστὴρ ὁ λαμπρὸς ὁ πρωϊνός",
+"to": [
+"Rev.22.16a"
+]
+},
+{
+"ref": "Rev.12.5",
+"type": "repetition",
+"note": "ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ",
+"to": [
+"Rev.12.5a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement (Greek vs Hebrew) unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ποιμαίνω",
+"gloss": "shepherd"
+},
+{
+"lemma": "ῥάβδος",
+"gloss": "rod"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.2.26a -> Ps.2.9: ποιμανεῖς",
+"link_words_not_in_target: Rev.2.26a -> Ps.2.9: ποιμανεῖ",
+"link_words_not_in_target: Rev.2.26a -> Ps.2.9: ἐν ῥάβδῳ σιδηρᾷ ὡς τὰ σκεύη κεραμέως συν"
+]
+},
+{
+"id": "Rev.3.1a",
+"ref": "Rev.3.1",
+"end": "Rev.3.3",
+"heb": "Οἶδά σου τὰ ἔργα, ὅτι ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ … ἐὰν οὖν μὴ γρηγορήσῃς, ⸀ἥξω ὡς κλέπτης",
+"gloss": "I know your works, that you have a name that you live, and you are dead … if then you do not watch, I will come like a thief.",
+"claim": "The one having the seven spirits of God and the seven stars tells Sardis it has a name for being alive but is dead, commands it to wake and strengthen what remains because its works are not complete before his God, to remember, keep and repent, or he will come like a thief at an unknown hour.",
+"speaker": {
+"type": "christ",
+"name": "the one having the seven spirits of God and the seven stars",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Sardis",
+"evaluations": [
+{
+"evaluator": "the one having the seven spirits",
+"of": "church in Sardis",
+"ref": "Rev.3.1",
+"note": "has a name of living but is dead; works not fulfilled before God"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Sardis'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Rev.1.4",
+"type": "repetition",
+"note": "τῶν ἑπτὰ πνευμάτων",
+"to": [
+"Rev.1.4a"
+]
+},
+{
+"ref": "Rev.16.15",
+"type": "repetition",
+"note": "ἔρχομαι ὡς κλέπτης",
+"to": [
+"Rev.16.15a"
+]
+}
+],
+"metaCandidate": "Sardis (acropolis captured by surprise, Herodotus 1.84; excavations)",
+"keyTerms": [
+{
+"lemma": "γρηγορέω",
+"gloss": "watch"
+},
+{
+"lemma": "νεκρός",
+"gloss": "dead"
+},
+{
+"lemma": "κλέπτης",
+"gloss": "thief"
+}
+]
+},
+{
+"id": "Rev.3.4a",
+"ref": "Rev.3.4",
+"end": "Rev.3.6",
+"heb": "ἃ οὐκ ἐμόλυναν τὰ ἱμάτια αὐτῶν, καὶ περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς, ὅτι ἄξιοί εἰσιν … οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς",
+"gloss": "Who have not defiled their garments, and they will walk with me in white, because they are worthy … I will not erase his name from the book of life.",
+"claim": "He says a few in Sardis have not defiled their garments and will walk with him in white because they are worthy; the conqueror will be clothed in white, his name will not be erased from the book of life, and he will confess that name before his Father and the angels; all are called to hear.",
+"speaker": {
+"type": "christ",
+"name": "the one having the seven spirits of God and the seven stars",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Sardis; all churches",
+"evaluations": [
+{
+"evaluator": "the one having the seven spirits",
+"of": "the few in Sardis",
+"ref": "Rev.3.4",
+"note": "undefiled garments; 'they are worthy'"
+}
+],
+"subject": [
+"humanity",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Sardis'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἄξιοί εἰσιν",
+"gloss": "because they are worthy",
+"class": "causal",
+"who": "the speaker's reason for their walking with him in white"
+}
+],
+"links": [
+{
+"ref": "Exod.32.33",
+"type": "callback",
+"note": "erasing a name from the book: אֶמְחֶנּוּ מִסִּפְרִי (LXX ἐξαλείψω … ἐκ τῆς βίβλου μου)",
+"to": [
+"Exod.32.33a"
+]
+}
+],
+"flag": {
+"reason": "Callback wording agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "μολύνω",
+"gloss": "defile"
+},
+{
+"lemma": "βίβλος",
+"gloss": "book"
+},
+{
+"lemma": "ἐξαλείφω",
+"gloss": "erase"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.3.4a -> Exod.32.33: ἐξαλείψω",
+"link_words_not_in_target: Rev.3.4a -> Exod.32.33: ἐκ τῆς βίβλου μου"
+]
+},
+{
+"id": "Rev.3.7a",
+"ref": "Rev.3.7",
+"end": "Rev.3.8",
+"heb": "Τάδε λέγει ὁ ἅγιος, ὁ ἀληθινός, ὁ ἔχων τὴν κλεῖν ⸀Δαυίδ, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει … ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον",
+"gloss": "These things says the holy one, the true one, the one having the key of David, who opens and no one will shut … that you have little power, and you kept my word.",
+"claim": "The holy and true one with the key of David, who opens and none shuts, tells Philadelphia he has set before it an open door no one can shut, because it has little power yet kept his word and did not deny his name.",
+"speaker": {
+"type": "christ",
+"name": "the holy one, the true one",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Philadelphia",
+"evaluations": [
+{
+"evaluator": "the holy and true one",
+"of": "church in Philadelphia",
+"ref": "Rev.3.8",
+"note": "kept his word, did not deny his name, though of little power"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Philadelphia'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Isa.22.22",
+"type": "quotation",
+"note": "key of the house of David (מַפְתֵּחַ בֵּית־דָּוִד) … וּפָתַח וְאֵין סֹגֵר וְסָגַר וְאֵין פֹּתֵחַ; agrees with Hebrew more than LXX, unverified",
+"to": [
+"Isa.22.20a"
+]
+}
+],
+"metaCandidate": "Philadelphia (Lydia; inscriptions)",
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "κλείς",
+"gloss": "key"
+},
+{
+"lemma": "θύρα",
+"gloss": "door"
+},
+{
+"lemma": "τηρέω",
+"gloss": "keep"
+}
+]
+},
+{
+"id": "Rev.3.9a",
+"ref": "Rev.3.9",
+"end": "Rev.3.9",
+"heb": "ἰδοὺ ποιήσω αὐτοὺς ἵνα ⸂ἥξουσιν καὶ προσκυνήσουσιν⸃ ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ⸀ἐγὼ ἠγάπησά σε",
+"gloss": "Behold, I will make them come and bow down before your feet, and know that I have loved you.",
+"claim": "He declares he will make those of the synagogue of Satan, who say they are Jews and are not but lie, come and bow before the Philadelphians' feet and know that he has loved them.",
+"speaker": {
+"type": "christ",
+"name": "the holy one, the true one",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Philadelphia",
+"evaluations": [
+{
+"evaluator": "the holy and true one",
+"of": "those of the synagogue of Satan",
+"ref": "Rev.3.9",
+"note": "say they are Jews and are not, but lie"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Philadelphia'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ποιήσω αὐτοὺς ἵνα ⸂ἥξουσιν καὶ προσκυνήσουσιν⸃",
+"gloss": "I will make them come and bow down",
+"class": "result",
+"who": "the speaker: the effect he will bring about"
+}
+],
+"links": [
+{
+"ref": "Isa.60.14",
+"type": "callback",
+"note": "bowing at the soles of your feet (וְהִשְׁתַּחֲווּ עַל־כַּפּוֹת רַגְלַיִךְ)",
+"to": [
+"Isa.60.13a"
+]
+},
+{
+"ref": "Isa.43.4",
+"type": "callback",
+"note": "וַאֲנִי אֲהַבְתִּיךָ 'and I loved you'",
+"to": [
+"Isa.43.1a"
+]
+},
+{
+"ref": "Rev.2.9",
+"type": "repetition",
+"note": "τῶν λεγόντων … Ἰουδαίους εἶναι … καὶ οὐκ εἰσίν",
+"to": [
+"Rev.2.8a"
+]
+}
+],
+"flag": {
+"reason": "ποιέω + ἵνα + future indicative is causative; class 'result' chosen over 'content'. Link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "bow down"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "ψεύδομαι",
+"gloss": "lie"
+}
+]
+},
+{
+"id": "Rev.3.10a",
+"ref": "Rev.3.10",
+"end": "Rev.3.11",
+"heb": "ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου, κἀγώ σε τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ … ἔρχομαι ταχύ· κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου",
+"gloss": "Because you kept the word of my endurance, I also will keep you from the hour of testing … I am coming quickly; hold what you have, so that no one take your crown.",
+"claim": "He states that because Philadelphia kept the word of his endurance he will keep it from the hour of testing coming on the whole inhabited world to test earth's inhabitants; he says he comes quickly and commands them to hold fast so that no one takes their crown.",
+"speaker": {
+"type": "christ",
+"name": "the holy one, the true one",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Philadelphia",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Philadelphia'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου",
+"gloss": "because you kept the word of my endurance",
+"class": "causal",
+"who": "the speaker's stated reason for keeping them"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου",
+"gloss": "so that no one takes your crown",
+"class": "negative_purpose",
+"who": "the church, in holding fast"
+}
+],
+"keyTerms": [
+{
+"lemma": "πειρασμός",
+"gloss": "testing"
+},
+{
+"lemma": "οἰκουμένη",
+"gloss": "inhabited world"
+},
+{
+"lemma": "στέφανος",
+"gloss": "crown"
+}
+]
+},
+{
+"id": "Rev.3.12a",
+"ref": "Rev.3.12",
+"end": "Rev.3.13",
+"heb": "ὁ νικῶν ποιήσω αὐτὸν στῦλον ἐν τῷ ναῷ τοῦ θεοῦ μου … τῆς καινῆς Ἰερουσαλήμ, ἡ ⸀καταβαίνουσα ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ θεοῦ μου, καὶ τὸ ὄνομά μου τὸ καινόν",
+"gloss": "The one who conquers, I will make him a pillar in the temple of my God … of the new Jerusalem, which comes down out of heaven from my God, and my new name.",
+"claim": "He promises to make the conqueror a pillar in his God's temple who will never go out, and to write on him the name of his God, the name of the city of his God, the new Jerusalem descending from heaven, and his own new name; all are called to hear.",
+"speaker": {
+"type": "christ",
+"name": "the holy one, the true one",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Philadelphia; all churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Philadelphia'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Rev.21.2",
+"type": "repetition",
+"note": "τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ καινὴν … καταβαίνουσαν ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ θεοῦ",
+"to": [
+"Rev.21.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "στῦλος",
+"gloss": "pillar"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+},
+{
+"lemma": "Ἰερουσαλήμ",
+"gloss": "Jerusalem"
+}
+]
+},
+{
+"id": "Rev.3.14a",
+"ref": "Rev.3.14",
+"end": "Rev.3.16",
+"heb": "Τάδε λέγει ὁ Ἀμήν, ὁ μάρτυς ὁ πιστὸς ⸀καὶ ἀληθινός, ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ … ὅτι χλιαρὸς εἶ … μέλλω σε ἐμέσαι ἐκ τοῦ στόματός μου",
+"gloss": "These things says the Amen, the faithful and true witness, the beginning of the creation of God … because you are lukewarm … I am about to vomit you out of my mouth.",
+"claim": "The Amen, the faithful and true witness, the beginning of God's creation, tells Laodicea that it is neither cold nor hot, wishes it were one or the other, and says that because it is lukewarm he is about to spit it out of his mouth.",
+"speaker": {
+"type": "christ",
+"name": "the Amen, the faithful and true witness",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Laodicea",
+"evaluations": [
+{
+"evaluator": "the Amen",
+"of": "church in Laodicea",
+"ref": "Rev.3.15",
+"note": "neither cold nor hot; lukewarm"
+}
+],
+"subject": [
+"humanity",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Laodicea'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι χλιαρὸς εἶ",
+"gloss": "because you are lukewarm",
+"class": "causal",
+"who": "the speaker's reason for spitting them out"
+}
+],
+"links": [
+{
+"ref": "Rev.1.5",
+"type": "repetition",
+"note": "ὁ μάρτυς ὁ πιστός",
+"to": [
+"Rev.1.4a"
+]
+},
+{
+"ref": "Isa.65.16",
+"type": "callback",
+"note": "אֱלֹהֵי אָמֵן 'God of amen'",
+"to": [
+"Isa.65.13a"
+]
+}
+],
+"metaCandidate": "Laodicea water supply (aqueduct; hot springs of Hierapolis, cold water of Colossae)",
+"ambiguity": "ἀρχή may mean 'beginning', 'origin' or 'ruler' of God's creation; the text does not specify.",
+"flag": {
+"reason": "Isa 65.16 callback rests on the single word אָמֵן; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀμήν",
+"gloss": "amen"
+},
+{
+"lemma": "ἀρχή",
+"gloss": "beginning"
+},
+{
+"lemma": "χλιαρός",
+"gloss": "lukewarm"
+}
+]
+},
+{
+"id": "Rev.3.17a",
+"ref": "Rev.3.17",
+"end": "Rev.3.18",
+"heb": "ὅτι λέγεις ⸀ὅτι Πλούσιός εἰμι … καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος … συμβουλεύω σοι ἀγοράσαι ⸂παρ’ ἐμοῦ χρυσίον⸃ πεπυρωμένον ἐκ πυρὸς ἵνα πλουτήσῃς",
+"gloss": "Because you say, I am rich … and you do not know that you are the wretched one … I counsel you to buy from me gold refined by fire that you may become rich.",
+"claim": "He tells Laodicea that it claims to be rich and in need of nothing but does not know it is wretched, pitiable, poor, blind and naked, and counsels it to buy from him fire-refined gold to be rich, white garments to cover its shameful nakedness, and eye-salve to see.",
+"speaker": {
+"type": "christ",
+"name": "the Amen, the faithful and true witness",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Laodicea",
+"evaluations": [
+{
+"evaluator": "the Amen",
+"of": "church in Laodicea",
+"ref": "Rev.3.17",
+"note": "wretched, pitiable, poor, blind, naked"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Laodicea'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα πλουτήσῃς",
+"gloss": "that you become rich",
+"class": "purpose",
+"who": "the church, in buying"
+},
+{
+"marker": "hina",
+"heb": "ἵνα περιβάλῃ καὶ μὴ φανερωθῇ ἡ αἰσχύνη τῆς γυμνότητός σου",
+"gloss": "that you be clothed and the shame of your nakedness not be shown",
+"class": "purpose",
+"who": "the church, in buying"
+},
+{
+"marker": "hina",
+"heb": "ἵνα βλέπῃς",
+"gloss": "that you may see",
+"class": "purpose",
+"who": "the church, in anointing"
+}
+],
+"metaCandidate": "Laodicean banking wealth and self-funded rebuilding after the 60 CE earthquake (Tacitus, Annals 14.27); Phrygian eye-powder and black wool (Strabo)",
+"keyTerms": [
+{
+"lemma": "πλούσιος",
+"gloss": "rich"
+},
+{
+"lemma": "γυμνός",
+"gloss": "naked"
+},
+{
+"lemma": "κολλούριον",
+"gloss": "eye-salve"
+}
+]
+},
+{
+"id": "Rev.3.19a",
+"ref": "Rev.3.19",
+"end": "Rev.3.19",
+"heb": "ἐγὼ ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω· ⸀ζήλευε οὖν καὶ μετανόησον",
+"gloss": "As many as I love, I reprove and discipline; be zealous therefore and repent.",
+"claim": "He states that he reproves and disciplines all whom he loves, and commands Laodicea to be zealous and repent.",
+"speaker": {
+"type": "christ",
+"name": "the Amen, the faithful and true witness",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Laodicea",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "self-description with exhortation",
+"criterion": "first-person general statement + imperatives"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Laodicea'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"links": [
+{
+"ref": "Prov.3.12",
+"type": "callback",
+"note": "אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ; LXX ὃν γὰρ ἀγαπᾷ κύριος παιδεύει; Rev uses both ἐλέγχω and παιδεύω, agreement unclear",
+"to": [
+"Prov.3.11a"
+]
+}
+],
+"flag": {
+"reason": "Agreement with Hebrew/Greek Proverbs unverified."
+},
+"keyTerms": [
+{
+"lemma": "φιλέω",
+"gloss": "love"
+},
+{
+"lemma": "ἐλέγχω",
+"gloss": "reprove"
+},
+{
+"lemma": "παιδεύω",
+"gloss": "discipline"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.3.19a -> Prov.3.12: ὃν γὰρ ἀγαπᾷ κύριος παιδεύει",
+"link_words_not_in_target: Rev.3.19a -> Prov.3.12: ἐλέγχω",
+"link_words_not_in_target: Rev.3.19a -> Prov.3.12: παιδεύω"
+]
+},
+{
+"id": "Rev.3.20a",
+"ref": "Rev.3.20",
+"end": "Rev.3.22",
+"heb": "ἰδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις ἀκούσῃ τῆς φωνῆς μου … ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ πατρός μου",
+"gloss": "Behold, I stand at the door and knock; if anyone hears my voice … the one who conquers, I will give him to sit with me on my throne, as I also conquered and sat with my Father.",
+"claim": "He says he stands at the door and knocks, and will come in and dine with anyone who hears and opens; he promises the conqueror a seat with him on his throne, as he conquered and sat with his Father on his throne; all are called to hear.",
+"speaker": {
+"type": "christ",
+"name": "the Amen, the faithful and true witness",
+"mediator": "John"
+},
+"addressee": "the angel of the church in Laodicea; all churches",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "prophetic letter",
+"criterion": "commission γράψον + messenger formula Τάδε λέγει + 'I know your works' + call to hear + promise to the victor"
+},
+"setting": "Message the glorified figure of Rev 1 dictates to John for 'the angel of the church in Laodicea'; first hearers that congregation and all seven churches ('what the Spirit says to the churches').",
+"keyTerms": [
+{
+"lemma": "θύρα",
+"gloss": "door"
+},
+{
+"lemma": "δειπνέω",
+"gloss": "dine"
+},
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+}
+]
+},
+{
+"id": "Rev.4.1a",
+"ref": "Rev.4.1",
+"end": "Rev.4.1",
+"heb": "ἰδοὺ θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ, καὶ ἡ φωνὴ ἡ πρώτη … Ἀνάβα ὧδε, καὶ δείξω σοι ἃ δεῖ γενέσθαι",
+"gloss": "Behold a door opened in heaven, and the first voice … Come up here, and I will show you the things that must happen.",
+"claim": "John reports a door opened in heaven and the first trumpet-like voice telling him to come up to be shown what must happen after these things.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Rev.1.10",
+"type": "repetition",
+"note": "φωνὴν … ὡς σάλπιγγος",
+"to": [
+"Rev.1.9a"
+]
+},
+{
+"ref": "Rev.1.1",
+"type": "repetition",
+"note": "δεῖξαι … ἃ δεῖ γενέσθαι",
+"to": [
+"Rev.1.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θύρα",
+"gloss": "door"
+},
+{
+"lemma": "δείκνυμι",
+"gloss": "show"
+}
+]
+},
+{
+"id": "Rev.4.2a",
+"ref": "Rev.4.2",
+"end": "Rev.4.5",
+"heb": "ἰδοὺ θρόνος ἔκειτο ἐν τῷ οὐρανῷ, καὶ ἐπὶ τὸν θρόνον καθήμενος … ⸀θρόνοι εἴκοσι τέσσαρες … ἑπτὰ λαμπάδες πυρὸς καιόμεναι ἐνώπιον τοῦ θρόνου, ⸀ἅ εἰσιν ⸀τὰ ἑπτὰ πνεύματα τοῦ θεοῦ",
+"gloss": "Behold a throne stood in heaven, and on the throne one sitting … twenty-four thrones … seven torches of fire burning before the throne, which are the seven spirits of God.",
+"claim": "In the Spirit John sees a throne in heaven with one seated like jasper and carnelian, encircled by an emerald-like rainbow; around it twenty-four thrones with elders in white and gold crowns; lightnings, voices and thunders issue from the throne; seven fire torches before it are the seven spirits of God.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.1.26",
+"type": "callback",
+"note": "likeness of a throne with one seated on it (דְּמוּת כִּסֵּא … יוֹשֵׁב)",
+"to": [
+"Ezek.1.22a"
+]
+},
+{
+"ref": "Ezek.1.28",
+"type": "callback",
+"note": "appearance of the bow in the cloud (הַקֶּשֶׁת)",
+"to": [
+"Ezek.1.22a"
+]
+},
+{
+"ref": "Exod.19.16",
+"type": "callback",
+"note": "voices and lightnings (קֹלֹת וּבְרָקִים)",
+"to": [
+"Exod.19.16a"
+]
+},
+{
+"ref": "Rev.1.4",
+"type": "repetition",
+"note": "τῶν ἑπτὰ πνευμάτων … ἐνώπιον τοῦ θρόνου",
+"to": [
+"Rev.1.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θρόνος",
+"gloss": "throne"
+},
+{
+"lemma": "πρεσβύτερος",
+"gloss": "elder"
+},
+{
+"lemma": "λαμπάς",
+"gloss": "torch"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.4.2a -> Ezek.1.26: יוֹשֵׁב"
+]
+},
+{
+"id": "Rev.4.6a",
+"ref": "Rev.4.6",
+"end": "Rev.4.7",
+"heb": "ὡς θάλασσα ὑαλίνη ὁμοία κρυστάλλῳ … τέσσαρα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν",
+"gloss": "As it were a glassy sea like crystal … four living creatures full of eyes in front and behind.",
+"claim": "John sees before the throne a glassy sea like crystal and, around the throne, four living creatures full of eyes, the first like a lion, the second like a calf, the third with a human face, the fourth like a flying eagle.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.1.22",
+"type": "callback",
+"note": "expanse like crystal (כְּעֵין הַקֶּרַח)",
+"to": [
+"Ezek.1.22a"
+]
+},
+{
+"ref": "Ezek.1.10",
+"type": "callback",
+"note": "faces of man, lion, ox, eagle",
+"to": [
+"Ezek.1.4a"
+]
+},
+{
+"ref": "Ezek.1.18",
+"type": "callback",
+"note": "rims full of eyes (מְלֵאֹת עֵינַיִם)",
+"to": [
+"Ezek.1.15a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ζῷον",
+"gloss": "living creature"
+},
+{
+"lemma": "κρύσταλλος",
+"gloss": "crystal"
+}
+]
+},
+{
+"id": "Rev.4.8a",
+"ref": "Rev.4.8",
+"end": "Rev.4.8",
+"heb": "ἀνάπαυσιν οὐκ ἔχουσιν ἡμέρας καὶ νυκτὸς λέγοντες· Ἅγιος ἅγιος ἅγιος κύριος, ὁ θεός, ὁ παντοκράτωρ, ὁ ἦν καὶ ὁ ὢν καὶ ὁ ἐρχόμενος",
+"gloss": "They have no rest day and night, saying: Holy, holy, holy, Lord God the Almighty, who was and who is and who is coming.",
+"claim": "The four living creatures, each with six wings and full of eyes, say without rest day and night that the Lord God Almighty, who was, is and is coming, is holy, holy, holy.",
+"speaker": {
+"type": "other_being",
+"name": "the four living creatures",
+"mediator": null
+},
+"addressee": "the one seated on the throne",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Isa.6.3",
+"type": "quotation",
+"note": "קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת; παντοκράτωρ matches LXX rendering of צְבָאוֹת elsewhere (Isa 6.3 LXX has σαβαωθ); unverified",
+"to": [
+"Isa.6.1a"
+]
+},
+{
+"ref": "Isa.6.2",
+"type": "callback",
+"note": "six wings each (שֵׁשׁ כְּנָפַיִם)",
+"to": [
+"Isa.6.1a"
+]
+},
+{
+"ref": "Rev.1.8",
+"type": "formula",
+"note": "ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, ὁ παντοκράτωρ",
+"to": [
+"Rev.1.8a"
+]
+}
+],
+"flag": {
+"reason": "Quotation agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἅγιος",
+"gloss": "holy"
+},
+{
+"lemma": "παντοκράτωρ",
+"gloss": "almighty"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.4.8a -> Isa.6.3: σαβαωθ",
+"link_words_not_in_target: Rev.4.8a -> Isa.6.3: παντοκράτωρ"
+]
+},
+{
+"id": "Rev.4.9a",
+"ref": "Rev.4.9",
+"end": "Rev.4.11",
+"heb": "Ἄξιος εἶ, ὁ κύριος καὶ ὁ θεὸς ⸀ἡμῶν, λαβεῖν τὴν δόξαν καὶ τὴν τιμὴν καὶ τὴν δύναμιν, ὅτι σὺ ἔκτισας ⸀τὰ πάντα, καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν",
+"gloss": "Worthy are you, our Lord and God, to receive the glory and the honour and the power, because you created all things, and through your will they were and were created.",
+"claim": "Whenever the living creatures give glory to the one on the throne, the twenty-four elders fall down, worship and cast their crowns before him, declaring him worthy of glory, honour and power because he created all things and by his will they existed and were created.",
+"speaker": {
+"type": "collective",
+"name": "the twenty-four elders",
+"mediator": null
+},
+"addressee": "the one seated on the throne",
+"evaluations": [
+{
+"evaluator": "the twenty-four elders",
+"of": "the one seated on the throne",
+"ref": "Rev.4.11",
+"note": "'worthy' because he created all things"
+}
+],
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι σὺ ἔκτισας ⸀τὰ πάντα",
+"gloss": "because you created all things",
+"class": "causal",
+"who": "the elders' ground for his worthiness"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+},
+{
+"lemma": "κτίζω",
+"gloss": "create"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "Rev.5.1a",
+"ref": "Rev.5.1",
+"end": "Rev.5.4",
+"heb": "βιβλίον γεγραμμένον ἔσωθεν καὶ ⸀ὄπισθεν, κατεσφραγισμένον σφραγῖσιν ἑπτά … Τίς ⸀ἄξιος ἀνοῖξαι τὸ βιβλίον … ὅτι οὐδεὶς ἄξιος εὑρέθη",
+"gloss": "A scroll written inside and on the back, sealed with seven seals … Who is worthy to open the scroll … because no one was found worthy.",
+"claim": "John sees in the right hand of the one on the throne a scroll written inside and on the back, sealed with seven seals; a strong angel proclaims 'Who is worthy to open it?'; no one in heaven, on or under the earth can, and John weeps much because no one was found worthy.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.2.10",
+"type": "callback",
+"note": "scroll written front and back (כְתוּבָה פָנִים וְאָחוֹר)",
+"to": [
+"Ezek.2.8a"
+]
+}
+],
+"divergence": "Rev.5.1: SBLGNT ὄπισθεν; some manuscripts ἔξωθεν.",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "scroll"
+},
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+}
+]
+},
+{
+"id": "Rev.5.5a",
+"ref": "Rev.5.5",
+"end": "Rev.5.5",
+"heb": "Μὴ κλαῖε· ἰδοὺ ἐνίκησεν ὁ λέων ὁ ἐκ τῆς φυλῆς Ἰούδα, ἡ ῥίζα Δαυίδ, ⸀ἀνοῖξαι τὸ βιβλίον καὶ τὰς ἑπτὰ σφραγῖδας αὐτοῦ",
+"gloss": "Do not weep; behold, the lion from the tribe of Judah, the root of David, has conquered, to open the scroll and its seven seals.",
+"claim": "One of the elders tells John not to weep because the lion of the tribe of Judah, the root of David, has conquered so as to open the scroll and its seven seals.",
+"speaker": {
+"type": "other_being",
+"name": "one of the elders",
+"mediator": null
+},
+"addressee": "John",
+"evaluations": [
+{
+"evaluator": "one of the elders",
+"of": "the lion of Judah, root of David",
+"ref": "Rev.5.5",
+"note": "has conquered, able to open the scroll"
+}
+],
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "oracle of consolation",
+"criterion": "prohibition + ἰδού announcement in direct speech"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Gen.49.9",
+"type": "callback",
+"note": "Judah a lion (גּוּר אַרְיֵה יְהוּדָה)",
+"to": [
+"Gen.49.8a"
+]
+},
+{
+"ref": "Isa.11.10",
+"type": "callback",
+"note": "root of Jesse (שֹׁרֶשׁ יִשַׁי)",
+"to": [
+"Isa.11.10a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "λέων",
+"gloss": "lion"
+},
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "νικάω",
+"gloss": "conquer"
+}
+]
+},
+{
+"id": "Rev.5.6a",
+"ref": "Rev.5.6",
+"end": "Rev.5.7",
+"heb": "ἀρνίον ⸀ἑστηκὸς ὡς ἐσφαγμένον, ⸀ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά, ⸀οἵ εἰσιν τὰ ἑπτὰ πνεύματα τοῦ θεοῦ, ⸀ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν",
+"gloss": "A lamb standing as slaughtered, having seven horns and seven eyes, which are the seven spirits of God sent out into all the earth.",
+"claim": "John sees, between the throne, the creatures and the elders, a Lamb standing as though slaughtered, with seven horns and seven eyes that are God's seven spirits sent into all the earth; it comes and takes the scroll from the right hand of the one seated on the throne.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Zech.4.10",
+"type": "callback",
+"note": "seven eyes of YHWH ranging through all the earth (שִׁבְעָה … עֵינֵי יְהוָה … בְּכָל־הָאָרֶץ)",
+"to": [
+"Zech.4.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἀρνίον",
+"gloss": "lamb"
+},
+{
+"lemma": "σφάζω",
+"gloss": "slaughter"
+},
+{
+"lemma": "κέρας",
+"gloss": "horn"
+}
+]
+},
+{
+"id": "Rev.5.8a",
+"ref": "Rev.5.8",
+"end": "Rev.5.10",
+"heb": "Ἄξιος εἶ λαβεῖν τὸ βιβλίον … ὅτι ἐσφάγης καὶ ἠγόρασας τῷ ⸀θεῷ ἐν τῷ αἵματί σου ἐκ πάσης φυλῆς καὶ γλώσσης καὶ λαοῦ καὶ ἔθνους, καὶ ἐποίησας αὐτοὺς τῷ θεῷ ἡμῶν ⸀βασιλείαν καὶ ἱερεῖς",
+"gloss": "Worthy are you to take the scroll … because you were slaughtered and bought for God by your blood from every tribe and tongue and people and nation, and made them a kingdom and priests to our God.",
+"claim": "When the Lamb takes the scroll, the creatures and elders fall before it with harps and golden bowls of incense, which are the saints' prayers, and sing a new song declaring it worthy because it was slain and by its blood purchased people from every tribe, tongue, people and nation for God, made them a kingdom and priests, and they reign on the earth.",
+"speaker": {
+"type": "collective",
+"name": "the four living creatures and the twenty-four elders",
+"mediator": null
+},
+"addressee": "the Lamb",
+"evaluations": [
+{
+"evaluator": "the creatures and elders",
+"of": "the Lamb",
+"ref": "Rev.5.9",
+"note": "'worthy' because slaughtered and purchased people for God"
+}
+],
+"subject": [
+"god_nature",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐσφάγης",
+"gloss": "because you were slaughtered",
+"class": "causal",
+"who": "the singers' ground for the Lamb's worthiness"
+}
+],
+"links": [
+{
+"ref": "Exod.19.6",
+"type": "callback",
+"note": "kingdom and priests (מַמְלֶכֶת כֹּהֲנִים)",
+"to": [
+"Exod.19.5a"
+]
+},
+{
+"ref": "Rev.1.6",
+"type": "repetition",
+"note": "βασιλείαν, ἱερεῖς τῷ θεῷ",
+"to": [
+"Rev.1.4a"
+]
+},
+{
+"ref": "Ps.96.1",
+"type": "callback",
+"note": "new song (שִׁיר חָדָשׁ)",
+"to": [
+"Ps.96.1a"
+]
+}
+],
+"divergence": "Rev.5.9: many manuscripts add ἡμᾶς after ἠγόρασας. Rev.5.10: βασιλεύουσιν vs βασιλεύσουσιν; some later manuscripts read ἡμᾶς for αὐτούς.",
+"flag": {
+"reason": "Variants recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀγοράζω",
+"gloss": "buy"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+},
+{
+"lemma": "ᾠδή",
+"gloss": "song"
+}
+]
+},
+{
+"id": "Rev.5.11a",
+"ref": "Rev.5.11",
+"end": "Rev.5.12",
+"heb": "ἦν ὁ ἀριθμὸς αὐτῶν μυριάδες μυριάδων καὶ χιλιάδες χιλιάδων, λέγοντες φωνῇ μεγάλῃ· Ἄξιόν ἐστιν τὸ ἀρνίον τὸ ἐσφαγμένον λαβεῖν τὴν δύναμιν",
+"gloss": "Their number was myriads of myriads and thousands of thousands, saying with a loud voice: Worthy is the Lamb that was slaughtered to receive the power.",
+"claim": "John hears myriads of angels around the throne declaring the slaughtered Lamb worthy to receive power, wealth, wisdom, strength, honour, glory and blessing.",
+"speaker": {
+"type": "collective",
+"name": "myriads of angels",
+"mediator": null
+},
+"addressee": "the Lamb",
+"evaluations": [
+{
+"evaluator": "myriads of angels",
+"of": "the Lamb",
+"ref": "Rev.5.12",
+"note": "'worthy' to receive power, wealth, wisdom, strength, honour, glory, blessing"
+}
+],
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"links": [
+{
+"ref": "Dan.7.10",
+"type": "callback",
+"note": "thousand thousands … ten thousand times ten thousand (אֶלֶף אַלְפִין … וְרִבּוֹ רִבְבָן)",
+"to": [
+"Dan.7.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "μυριάς",
+"gloss": "myriad"
+},
+{
+"lemma": "ἄξιος",
+"gloss": "worthy"
+}
+]
+},
+{
+"id": "Rev.5.13a",
+"ref": "Rev.5.13",
+"end": "Rev.5.14",
+"heb": "πᾶν κτίσμα … ἤκουσα λέγοντας· Τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ καὶ τῷ ἀρνίῳ ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν ⸀αἰώνων",
+"gloss": "Every creature … I heard saying: To the one sitting on the throne and to the Lamb be the blessing and the honour and the glory and the might to the ages of the ages.",
+"claim": "John hears every creature in heaven, on and under the earth and in the sea ascribe blessing, honour, glory and might to the one on the throne and to the Lamb forever; the four creatures say Amen and the elders fall and worship.",
+"speaker": {
+"type": "collective",
+"name": "every creature",
+"mediator": null
+},
+"addressee": "the one on the throne and the Lamb",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Heavenly throne-room vision John sees after a door opens in heaven (Rev 4.1); report sent to the seven churches in Asia (Rev 1.11).",
+"keyTerms": [
+{
+"lemma": "κτίσμα",
+"gloss": "creature"
+},
+{
+"lemma": "εὐλογία",
+"gloss": "blessing"
+},
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "Rev.6.1a",
+"ref": "Rev.6.1",
+"end": "Rev.6.2",
+"heb": "ἤνοιξεν τὸ ἀρνίον μίαν ἐκ τῶν ἑπτὰ σφραγίδων … ἰδοὺ ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτὸν ἔχων τόξον, καὶ ἐδόθη αὐτῷ στέφανος, καὶ ἐξῆλθεν νικῶν καὶ ἵνα νικήσῃ",
+"gloss": "The Lamb opened one of the seven seals … behold a white horse, and the one sitting on it having a bow, and a crown was given to him, and he went out conquering and in order to conquer.",
+"claim": "At the first seal one living creature says 'Come', and John sees a white horse whose rider has a bow, is given a crown, and goes out conquering and to conquer.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα νικήσῃ",
+"gloss": "in order to conquer",
+"class": "purpose",
+"who": "the rider of the white horse"
+}
+],
+"links": [
+{
+"ref": "Zech.6.3",
+"type": "callback",
+"note": "white horses (סוּסִים לְבָנִים) among coloured horses",
+"to": [
+"Zech.6.1a"
+]
+}
+],
+"divergence": "Rev.6.1: many manuscripts add καὶ ἴδε ('and see') after Ἔρχου (also 6.3, 6.5, 6.7).",
+"ambiguity": "The rider is not identified.",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+},
+{
+"lemma": "ἵππος",
+"gloss": "horse"
+},
+{
+"lemma": "νικάω",
+"gloss": "conquer"
+}
+]
+},
+{
+"id": "Rev.6.3a",
+"ref": "Rev.6.3",
+"end": "Rev.6.4",
+"heb": "ἐξῆλθεν ἄλλος ἵππος πυρρός, καὶ τῷ καθημένῳ ἐπ’ αὐτὸν ἐδόθη αὐτῷ λαβεῖν τὴν εἰρήνην ἐκ τῆς γῆς ⸀καὶ ἵνα ἀλλήλους ⸀σφάξουσιν",
+"gloss": "Another horse went out, fiery red, and to the one sitting on it was given to take peace from the earth, and that they should slaughter one another.",
+"claim": "At the second seal a red horse goes out; its rider is permitted to take peace from the earth so that people slaughter one another, and is given a great sword.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀλλήλους ⸀σφάξουσιν",
+"gloss": "that they slaughter one another",
+"class": "content",
+"who": "what was granted to the rider (content of ἐδόθη)"
+}
+],
+"keyTerms": [
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "σφάζω",
+"gloss": "slaughter"
+},
+{
+"lemma": "μάχαιρα",
+"gloss": "sword"
+}
+]
+},
+{
+"id": "Rev.6.5a",
+"ref": "Rev.6.5",
+"end": "Rev.6.6",
+"heb": "ἰδοὺ ἵππος μέλας … ἔχων ζυγὸν ἐν τῇ χειρὶ αὐτοῦ … Χοῖνιξ σίτου δηναρίου, καὶ τρεῖς χοίνικες ⸀κριθῶν δηναρίου· καὶ τὸ ἔλαιον καὶ τὸν οἶνον μὴ ἀδικήσῃς",
+"gloss": "Behold a black horse … having a balance in his hand … A choinix of wheat for a denarius, and three choinikes of barley for a denarius; and do not harm the oil and the wine.",
+"claim": "At the third seal a black horse appears whose rider holds a balance, and a voice among the creatures sets a choinix of wheat or three of barley at a denarius and forbids harm to oil and wine.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"metaCandidate": "Roman grain prices and wages (papyri; Domitian's vine edict, Suetonius Domitian 7)",
+"ambiguity": "The voice 'in the middle of the four living creatures' is not identified.",
+"keyTerms": [
+{
+"lemma": "ζυγός",
+"gloss": "balance"
+},
+{
+"lemma": "χοῖνιξ",
+"gloss": "choinix"
+},
+{
+"lemma": "δηνάριον",
+"gloss": "denarius"
+}
+]
+},
+{
+"id": "Rev.6.7a",
+"ref": "Rev.6.7",
+"end": "Rev.6.8",
+"heb": "ἰδοὺ ἵππος χλωρός, καὶ ὁ καθήμενος ἐπάνω αὐτοῦ ὄνομα αὐτῷ ὁ Θάνατος, καὶ ὁ ᾅδης ἠκολούθει … ἀποκτεῖναι ἐν ῥομφαίᾳ καὶ ἐν λιμῷ καὶ ἐν θανάτῳ καὶ ὑπὸ τῶν θηρίων τῆς γῆς",
+"gloss": "Behold a pale-green horse, and the one sitting on it, his name was Death, and Hades followed … to kill with sword and with famine and with death and by the beasts of the earth.",
+"claim": "At the fourth seal a pale horse appears ridden by Death, followed by Hades; they are given authority over a fourth of the earth to kill by sword, famine, plague and wild beasts.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.14.21",
+"type": "callback",
+"note": "sword, famine, evil beast and pestilence (חֶרֶב וְרָעָב וְחַיָּה רָעָה וָדֶבֶר)",
+"to": [
+"Ezek.14.21a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θάνατος",
+"gloss": "death"
+},
+{
+"lemma": "ᾅδης",
+"gloss": "Hades"
+},
+{
+"lemma": "λιμός",
+"gloss": "famine"
+}
+]
+},
+{
+"id": "Rev.6.9a",
+"ref": "Rev.6.9",
+"end": "Rev.6.11",
+"heb": "τὰς ψυχὰς τῶν ἐσφαγμένων διὰ τὸν λόγον τοῦ θεοῦ … Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν … ἐρρέθη αὐτοῖς ἵνα ⸀ἀναπαύσονται ἔτι χρόνον ⸀μικρόν",
+"gloss": "The souls of those slaughtered because of the word of God … How long, holy and true Master, do you not judge and avenge our blood … it was said to them that they should rest yet a little time.",
+"claim": "At the fifth seal John sees under the altar the souls of those slain for God's word and their testimony; they cry asking how long the holy and true Master will not judge and avenge their blood; each is given a white robe and told to rest a little longer until their fellow slaves and brothers who are to be killed are complete.",
+"speaker": {
+"type": "collective",
+"name": "the souls under the altar",
+"mediator": null
+},
+"addressee": "the holy and true Master",
+"evaluations": [
+{
+"evaluator": "the souls",
+"of": "the Master",
+"ref": "Rev.6.10",
+"note": "'holy and true'"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "lament within vision report",
+"criterion": "ἕως πότε complaint in direct speech, followed by answer"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀ἀναπαύσονται ἔτι χρόνον ⸀μικρόν",
+"gloss": "that they should rest a little time longer",
+"class": "content",
+"who": "content of what was said to them"
+}
+],
+"keyTerms": [
+{
+"lemma": "ψυχή",
+"gloss": "soul"
+},
+{
+"lemma": "ἐκδικέω",
+"gloss": "avenge"
+},
+{
+"lemma": "δεσπότης",
+"gloss": "master"
+}
+]
+},
+{
+"id": "Rev.6.12a",
+"ref": "Rev.6.12",
+"end": "Rev.6.14",
+"heb": "σεισμὸς μέγας ἐγένετο, καὶ ὁ ἥλιος ⸂ἐγένετο μέλας⸃ ὡς σάκκος τρίχινος, καὶ ἡ σελήνη ὅλη ἐγένετο ὡς αἷμα … ὁ οὐρανὸς ἀπεχωρίσθη ὡς βιβλίον ἑλισσόμενον",
+"gloss": "A great earthquake happened, and the sun became black as sackcloth of hair, and the whole moon became as blood … the sky was split apart like a scroll being rolled up.",
+"claim": "At the sixth seal there is a great earthquake, the sun turns black and the moon like blood, the stars fall like unripe figs in a gale, the sky splits like a rolled scroll, and every mountain and island is moved.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Joel.3.4",
+"type": "callback",
+"note": "sun turned to darkness and moon to blood (וְהַיָּרֵחַ לְדָם)",
+"to": [
+"Joel.3.3a"
+]
+},
+{
+"ref": "Isa.34.4",
+"type": "callback",
+"note": "heavens rolled like a scroll (וְנָגֹלּוּ כַסֵּפֶר הַשָּׁמָיִם) and host falling as from a fig tree (וּכְנֹבֶלֶת מִתְּאֵנָה)",
+"to": [
+"Isa.34.1a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "σεισμός",
+"gloss": "earthquake"
+},
+{
+"lemma": "σελήνη",
+"gloss": "moon"
+},
+{
+"lemma": "βιβλίον",
+"gloss": "scroll"
+}
+]
+},
+{
+"id": "Rev.6.15a",
+"ref": "Rev.6.15",
+"end": "Rev.6.17",
+"heb": "Πέσετε ἐφ’ ἡμᾶς καὶ κρύψατε ἡμᾶς ἀπὸ προσώπου τοῦ καθημένου ἐπὶ τοῦ θρόνου καὶ ἀπὸ τῆς ὀργῆς τοῦ ἀρνίου, ὅτι ἦλθεν ἡ ἡμέρα ἡ μεγάλη τῆς ὀργῆς ⸀αὐτῶν, καὶ τίς δύναται σταθῆναι",
+"gloss": "Fall on us and hide us from the face of the one sitting on the throne and from the wrath of the Lamb, because the great day of their wrath has come, and who is able to stand?",
+"claim": "Kings, magnates, commanders, the rich, the strong, slave and free hide in caves and rocks and ask the mountains to fall on them and hide them from the one on the throne and the Lamb's wrath, saying the great day of their wrath has come and none can stand.",
+"speaker": {
+"type": "collective",
+"name": "kings of the earth and all ranks of people",
+"mediator": null
+},
+"addressee": "the mountains and rocks",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Hos.10.8",
+"type": "callback",
+"note": "say to the mountains 'cover us' and to the hills 'fall on us' (וְלַגְּבָעוֹת נִפְלוּ עָלֵינוּ)",
+"to": [
+"Hos.10.7a"
+]
+},
+{
+"ref": "Joel.2.11",
+"type": "callback",
+"note": "great day of YHWH … who can endure it (וּמִי יְכִילֶנּוּ)",
+"to": [
+"Joel.2.10a"
+]
+},
+{
+"ref": "Mal.3.2",
+"type": "callback",
+"note": "who can stand (וּמִי הָעֹמֵד)",
+"to": [
+"Mal.3.1a"
+]
+}
+],
+"divergence": "Rev.6.17: SBLGNT αὐτῶν ('their wrath'); many manuscripts αὐτοῦ ('his wrath').",
+"flag": {
+"reason": "Variant and link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "κρύπτω",
+"gloss": "hide"
+}
+]
+},
+{
+"id": "Rev.7.1a",
+"ref": "Rev.7.1",
+"end": "Rev.7.3",
+"heb": "κρατοῦντας τοὺς τέσσαρας ἀνέμους τῆς γῆς, ἵνα μὴ πνέῃ ἄνεμος … Μὴ ἀδικήσητε τὴν γῆν … ⸀ἄχρι σφραγίσωμεν τοὺς δούλους τοῦ θεοῦ ἡμῶν ἐπὶ τῶν μετώπων αὐτῶν",
+"gloss": "Holding the four winds of the earth, so that no wind should blow … Do not harm the earth … until we seal the slaves of our God on their foreheads.",
+"claim": "John sees four angels at the earth's four corners holding back the winds so none blows; another angel rising from the east with the seal of the living God cries to them not to harm earth, sea or trees until the slaves of God are sealed on their foreheads.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ πνέῃ ἄνεμος",
+"gloss": "so that no wind blow",
+"class": "negative_purpose",
+"who": "the four angels holding the winds"
+}
+],
+"links": [
+{
+"ref": "Ezek.9.4",
+"type": "callback",
+"note": "a mark on the foreheads (וְהִתְוִיתָ תָּו עַל־מִצְחוֹת) of those to be spared",
+"to": [
+"Ezek.9.4a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+},
+{
+"lemma": "ἄνεμος",
+"gloss": "wind"
+},
+{
+"lemma": "μέτωπον",
+"gloss": "forehead"
+}
+]
+},
+{
+"id": "Rev.7.4a",
+"ref": "Rev.7.4",
+"end": "Rev.7.8",
+"heb": "ἤκουσα τὸν ἀριθμὸν τῶν ἐσφραγισμένων, ⸀ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες, ⸀ἐσφραγισμένοι ἐκ πάσης φυλῆς υἱῶν Ἰσραήλ· ἐκ φυλῆς Ἰούδα δώδεκα χιλιάδες",
+"gloss": "I heard the number of those sealed, a hundred forty-four thousand, sealed out of every tribe of the sons of Israel: from the tribe of Judah twelve thousand.",
+"claim": "John hears that 144,000 are sealed from every tribe of Israel, twelve thousand each from Judah, Reuben, Gad, Asher, Naphtali, Manasseh, Simeon, Levi, Issachar, Zebulun, Joseph and Benjamin; Dan and Ephraim are not named.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "list",
+"criterion": "tribal enumeration with repeated formula ἐκ φυλῆς X δώδεκα χιλιάδες"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Gen.49.8",
+"type": "callback",
+"note": "Judah named first among the tribes (יְהוּדָה)",
+"to": [
+"Gen.49.8a"
+]
+}
+],
+"flag": {
+"reason": "Link is to tribal-list tradition by name only; the omission of Dan and Ephraim is noted, not explained by the text."
+},
+"keyTerms": [
+{
+"lemma": "φυλή",
+"gloss": "tribe"
+},
+{
+"lemma": "χιλιάς",
+"gloss": "thousand"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "Rev.7.9a",
+"ref": "Rev.7.9",
+"end": "Rev.7.10",
+"heb": "ὄχλος πολύς, ὃν ἀριθμῆσαι ⸀αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους … Ἡ σωτηρία τῷ θεῷ ἡμῶν τῷ καθημένῳ ἐπὶ τῷ θρόνῳ καὶ τῷ ἀρνίῳ",
+"gloss": "A great crowd which no one could number, out of every nation … Salvation to our God sitting on the throne and to the Lamb.",
+"claim": "John sees an innumerable crowd from every nation, tribe, people and tongue, standing before the throne and the Lamb in white robes with palm branches, crying that salvation belongs to God on the throne and to the Lamb.",
+"speaker": {
+"type": "collective",
+"name": "the great crowd",
+"mediator": null
+},
+"addressee": "God on the throne and the Lamb",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"keyTerms": [
+{
+"lemma": "ὄχλος",
+"gloss": "crowd"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+},
+{
+"lemma": "φοῖνιξ",
+"gloss": "palm"
+}
+]
+},
+{
+"id": "Rev.7.11a",
+"ref": "Rev.7.11",
+"end": "Rev.7.12",
+"heb": "προσεκύνησαν τῷ θεῷ, λέγοντες· Ἀμήν· ἡ εὐλογία καὶ ἡ δόξα καὶ ἡ σοφία καὶ ἡ εὐχαριστία καὶ ἡ τιμὴ καὶ ἡ δύναμις καὶ ἡ ἰσχὺς τῷ θεῷ ἡμῶν εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν",
+"gloss": "They worshipped God, saying: Amen; the blessing and the glory and the wisdom and the thanksgiving and the honour and the power and the strength be to our God to the ages of the ages; amen.",
+"claim": "All the angels around the throne fall on their faces and worship God, ascribing to him blessing, glory, wisdom, thanksgiving, honour, power and strength forever.",
+"speaker": {
+"type": "collective",
+"name": "all the angels",
+"mediator": null
+},
+"addressee": "God",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"keyTerms": [
+{
+"lemma": "προσκυνέω",
+"gloss": "worship"
+},
+{
+"lemma": "εὐχαριστία",
+"gloss": "thanksgiving"
+}
+]
+},
+{
+"id": "Rev.7.13a",
+"ref": "Rev.7.13",
+"end": "Rev.7.17",
+"heb": "Οὗτοί εἰσιν οἱ ἐρχόμενοι ἐκ τῆς θλίψεως τῆς μεγάλης, καὶ ἔπλυναν τὰς στολὰς αὐτῶν καὶ ἐλεύκαναν ⸀αὐτὰς ἐν τῷ αἵματι τοῦ ἀρνίου … καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν",
+"gloss": "These are the ones coming out of the great tribulation, and they washed their robes and whitened them in the blood of the Lamb … and God will wipe away every tear from their eyes.",
+"claim": "An elder asks John who the white-robed ones are; John defers to him; the elder says they come out of the great tribulation and washed their robes white in the Lamb's blood, therefore they serve before God's throne day and night, he will shelter them, they will not hunger, thirst or be scorched, the Lamb will shepherd them to springs of living water, and God will wipe away every tear.",
+"speaker": {
+"type": "other_being",
+"name": "one of the elders",
+"mediator": null
+},
+"addressee": "John",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "interpretive dialogue",
+"criterion": "question-answer between elder and seer with explanation"
+},
+"setting": "Opening of the seven seals of the scroll by the Lamb, in John's heavenly vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "other",
+"heb": "διὰ τοῦτό εἰσιν ἐνώπιον τοῦ θρόνου",
+"gloss": "therefore they are before the throne",
+"class": "causal",
+"who": "the elder's stated reason for their position"
+}
+],
+"links": [
+{
+"ref": "Isa.49.10",
+"type": "callback",
+"note": "not hunger or thirst, nor heat or sun strike them; led to springs of water (לֹא יִרְעָבוּ וְלֹא יִצְמָאוּ … עַל־מַבּוּעֵי מַיִם)",
+"to": [
+"Isa.49.8a"
+]
+},
+{
+"ref": "Isa.25.8",
+"type": "callback",
+"note": "wipe tears from all faces (וּמָחָה … דִּמְעָה מֵעַל כָּל־פָּנִים)",
+"to": [
+"Isa.25.6a"
+]
+},
+{
+"ref": "Dan.12.1",
+"type": "callback",
+"note": "a time of great distress (עֵת צָרָה)",
+"to": [
+"Dan.12.1a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "θλῖψις",
+"gloss": "tribulation"
+},
+{
+"lemma": "λευκαίνω",
+"gloss": "whiten"
+},
+{
+"lemma": "σκηνόω",
+"gloss": "shelter"
+}
+]
+},
+{
+"id": "Rev.8.1a",
+"ref": "Rev.8.1",
+"end": "Rev.8.2",
+"heb": "ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον. καὶ εἶδον τοὺς ἑπτὰ ἀγγέλους οἳ ἐνώπιον τοῦ θεοῦ ἑστήκασιν, καὶ ἐδόθησαν αὐτοῖς ἑπτὰ σάλπιγγες",
+"gloss": "There was silence in heaven about half an hour. And I saw the seven angels who stand before God, and seven trumpets were given to them.",
+"claim": "When the Lamb opens the seventh seal there is silence in heaven for about half an hour, and the seven angels who stand before God are given seven trumpets.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"keyTerms": [
+{
+"lemma": "σιγή",
+"gloss": "silence"
+},
+{
+"lemma": "σάλπιγξ",
+"gloss": "trumpet"
+}
+]
+},
+{
+"id": "Rev.8.3a",
+"ref": "Rev.8.3",
+"end": "Rev.8.5",
+"heb": "ἐδόθη αὐτῷ θυμιάματα πολλὰ ἵνα ⸀δώσει ταῖς προσευχαῖς τῶν ἁγίων πάντων … ἐγέμισεν αὐτὸν ἐκ τοῦ πυρὸς τοῦ θυσιαστηρίου, καὶ ἔβαλεν εἰς τὴν γῆν",
+"gloss": "Much incense was given to him so that he would give it with the prayers of all the saints … he filled it from the fire of the altar and threw it to the earth.",
+"claim": "Another angel with a golden censer at the altar is given much incense to offer with the prayers of all the saints on the golden altar before the throne; the smoke rises with the prayers before God; the angel then fills the censer with altar fire and throws it to the earth, followed by thunders, voices, lightnings and earthquake.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ⸀δώσει ταῖς προσευχαῖς τῶν ἁγίων πάντων",
+"gloss": "so that he give it with the prayers of all the saints",
+"class": "purpose",
+"who": "the angel, in being given incense"
+}
+],
+"links": [
+{
+"ref": "Ezek.10.2",
+"type": "callback",
+"note": "fill hands with coals of fire from between the cherubim and scatter them over the city (וּזְרֹק עַל־הָעִיר)",
+"to": [
+"Ezek.10.1a"
+]
+},
+{
+"ref": "Rev.5.8",
+"type": "repetition",
+"note": "incense which are the prayers of the saints",
+"to": [
+"Rev.5.8a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θυμίαμα",
+"gloss": "incense"
+},
+{
+"lemma": "προσευχή",
+"gloss": "prayer"
+},
+{
+"lemma": "θυσιαστήριον",
+"gloss": "altar"
+}
+]
+},
+{
+"id": "Rev.8.6a",
+"ref": "Rev.8.6",
+"end": "Rev.8.7",
+"heb": "ἡτοίμασαν ⸀αὑτοὺς ἵνα σαλπίσωσιν. Καὶ ὁ πρῶτος ἐσάλπισεν· καὶ ἐγένετο χάλαζα καὶ πῦρ μεμιγμένα ἐν αἵματι … τὸ τρίτον τῆς γῆς κατεκάη",
+"gloss": "They prepared themselves in order to sound. And the first sounded; and there came hail and fire mixed with blood … the third of the earth was burned up.",
+"claim": "The seven angels prepare to sound; at the first trumpet hail and fire mixed with blood are thrown to earth, burning a third of the earth, a third of the trees and all green grass.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα σαλπίσωσιν",
+"gloss": "in order to sound",
+"class": "purpose",
+"who": "the seven angels"
+}
+],
+"links": [
+{
+"ref": "Exod.9.24",
+"type": "callback",
+"note": "hail and fire mingled (בָּרָד וְאֵשׁ מִתְלַקַּחַת)",
+"to": [
+"Exod.9.22a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χάλαζα",
+"gloss": "hail"
+},
+{
+"lemma": "σαλπίζω",
+"gloss": "sound trumpet"
+}
+]
+},
+{
+"id": "Rev.8.8a",
+"ref": "Rev.8.8",
+"end": "Rev.8.9",
+"heb": "ὡς ὄρος μέγα ⸀πυρὶ καιόμενον ἐβλήθη εἰς τὴν θάλασσαν· καὶ ἐγένετο τὸ τρίτον τῆς θαλάσσης αἷμα",
+"gloss": "Something like a great mountain burning with fire was thrown into the sea; and the third of the sea became blood.",
+"claim": "At the second trumpet something like a great burning mountain is thrown into the sea; a third of the sea becomes blood, a third of sea creatures die and a third of ships are destroyed.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Exod.7.20",
+"type": "callback",
+"note": "waters turned to blood (וַיֵּהָפְכוּ … לְדָם)",
+"to": [
+"Exod.7.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "θάλασσα",
+"gloss": "sea"
+},
+{
+"lemma": "αἷμα",
+"gloss": "blood"
+}
+]
+},
+{
+"id": "Rev.8.10a",
+"ref": "Rev.8.10",
+"end": "Rev.8.11",
+"heb": "ἔπεσεν ἐκ τοῦ οὐρανοῦ ἀστὴρ μέγας καιόμενος ὡς λαμπάς … τὸ ὄνομα τοῦ ἀστέρος λέγεται· ⸀ὁ Ἄψινθος … πολλοὶ τῶν ἀνθρώπων ἀπέθανον ἐκ τῶν ὑδάτων, ὅτι ἐπικράνθησαν",
+"gloss": "A great star fell from heaven burning like a torch … the name of the star is called Wormwood … many of the people died from the waters, because they were made bitter.",
+"claim": "At the third trumpet a great star named Wormwood falls burning on a third of the rivers and springs; a third of the waters become wormwood and many people die because the waters were made bitter.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Jer.9.14",
+"type": "callback",
+"note": "I will feed them wormwood and give them poisoned water (לַעֲנָה … מֵי־רֹאשׁ)",
+"to": [
+"Jer.9.11a"
+]
+}
+],
+"flag": {
+"reason": "Callback link unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἄψινθος",
+"gloss": "wormwood"
+},
+{
+"lemma": "πικραίνω",
+"gloss": "make bitter"
+}
+]
+},
+{
+"id": "Rev.8.12a",
+"ref": "Rev.8.12",
+"end": "Rev.8.12",
+"heb": "ἐπλήγη τὸ τρίτον τοῦ ἡλίου καὶ τὸ τρίτον τῆς σελήνης καὶ τὸ τρίτον τῶν ἀστέρων, ἵνα σκοτισθῇ τὸ τρίτον αὐτῶν",
+"gloss": "The third of the sun was struck and the third of the moon and the third of the stars, so that the third of them was darkened.",
+"claim": "At the fourth trumpet a third of sun, moon and stars is struck so that a third of them is darkened and a third of day and night lack light.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα σκοτισθῇ τὸ τρίτον αὐτῶν",
+"gloss": "so that a third of them was darkened",
+"class": "result",
+"who": "the striking (agent unstated)"
+}
+],
+"links": [
+{
+"ref": "Exod.10.21",
+"type": "callback",
+"note": "darkness over the land (חֹשֶׁךְ)",
+"to": [
+"Exod.10.21a"
+]
+}
+],
+"flag": {
+"reason": "Classification result vs purpose uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πλήσσω",
+"gloss": "strike"
+},
+{
+"lemma": "σκοτίζω",
+"gloss": "darken"
+}
+]
+},
+{
+"id": "Rev.8.13a",
+"ref": "Rev.8.13",
+"end": "Rev.8.13",
+"heb": "ἤκουσα ἑνὸς ἀετοῦ πετομένου ἐν μεσουρανήματι λέγοντος φωνῇ μεγάλῃ· Οὐαὶ οὐαὶ οὐαὶ ⸂τοὺς κατοικοῦντας⸃ ἐπὶ τῆς γῆς",
+"gloss": "I heard an eagle flying in mid-heaven saying with a loud voice: Woe, woe, woe to those dwelling on the earth.",
+"claim": "John hears an eagle flying in mid-heaven pronounce three woes on earth's inhabitants because of the remaining three trumpet blasts.",
+"speaker": {
+"type": "other_being",
+"name": "an eagle",
+"mediator": null
+},
+"addressee": "those dwelling on the earth",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "woe announcement",
+"criterion": "threefold οὐαί in direct speech"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"divergence": "Rev.8.13: SBLGNT ἀετοῦ ('eagle'); later manuscripts ἀγγέλου ('angel').",
+"flag": {
+"reason": "Variant recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "οὐαί",
+"gloss": "woe"
+},
+{
+"lemma": "ἀετός",
+"gloss": "eagle"
+}
+]
+},
+{
+"id": "Rev.9.1a",
+"ref": "Rev.9.1",
+"end": "Rev.9.3",
+"heb": "εἶδον ἀστέρα ἐκ τοῦ οὐρανοῦ πεπτωκότα εἰς τὴν γῆν, καὶ ἐδόθη αὐτῷ ἡ κλεὶς τοῦ φρέατος τῆς ἀβύσσου … ἐξῆλθον ἀκρίδες εἰς τὴν γῆν",
+"gloss": "I saw a star fallen from heaven to the earth, and the key of the shaft of the abyss was given to him … locusts came out onto the earth.",
+"claim": "At the fifth trumpet a star fallen to earth is given the key to the shaft of the abyss, opens it, smoke darkens the sun and air, and locusts come out given authority like scorpions.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Exod.10.12",
+"type": "callback",
+"note": "locusts (אַרְבֶּה) come upon the land",
+"to": [
+"Exod.10.12a"
+]
+}
+],
+"ambiguity": "The fallen star is referred to as 'him' but not identified.",
+"keyTerms": [
+{
+"lemma": "ἄβυσσος",
+"gloss": "abyss"
+},
+{
+"lemma": "ἀκρίς",
+"gloss": "locust"
+},
+{
+"lemma": "κλείς",
+"gloss": "key"
+}
+]
+},
+{
+"id": "Rev.9.4a",
+"ref": "Rev.9.4",
+"end": "Rev.9.6",
+"heb": "ἐρρέθη αὐταῖς ἵνα μὴ ⸀ἀδικήσουσιν τὸν χόρτον τῆς γῆς … εἰ μὴ τοὺς ἀνθρώπους οἵτινες οὐκ ἔχουσι τὴν σφραγῖδα τοῦ θεοῦ … ἵνα μὴ ἀποκτείνωσιν αὐτούς, ἀλλ’ ἵνα ⸀βασανισθήσονται μῆνας πέντε",
+"gloss": "It was said to them that they should not harm the grass of the earth … except the people who do not have the seal of God … that they should not kill them, but that they be tormented five months.",
+"claim": "The locusts are told not to harm vegetation but only people without God's seal on their foreheads, and are allowed not to kill them but to torment them five months like a scorpion's sting; in those days people will seek death and not find it.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ⸀ἀδικήσουσιν τὸν χόρτον τῆς γῆς",
+"gloss": "that they not harm the grass",
+"class": "content",
+"who": "content of the command to the locusts"
+},
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἀποκτείνωσιν αὐτούς",
+"gloss": "that they not kill them",
+"class": "content",
+"who": "content of what was granted"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ⸀βασανισθήσονται μῆνας πέντε",
+"gloss": "that they be tormented five months",
+"class": "content",
+"who": "content of what was granted"
+}
+],
+"links": [
+{
+"ref": "Rev.7.3",
+"type": "repetition",
+"note": "τὴν σφραγῖδα … ἐπὶ τῶν μετώπων",
+"to": [
+"Rev.7.1a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βασανίζω",
+"gloss": "torment"
+},
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+}
+]
+},
+{
+"id": "Rev.9.7a",
+"ref": "Rev.9.7",
+"end": "Rev.9.11",
+"heb": "τὰ ὁμοιώματα τῶν ἀκρίδων ὅμοια ἵπποις ἡτοιμασμένοις εἰς πόλεμον … ὄνομα αὐτῷ Ἑβραϊστὶ Ἀβαδδών ⸂καὶ ἐν⸃ τῇ Ἑλληνικῇ ὄνομα ἔχει Ἀπολλύων",
+"gloss": "The likenesses of the locusts were like horses prepared for war … his name in Hebrew is Abaddon, and in Greek he has the name Apollyon.",
+"claim": "John describes the locusts as like war-horses with gold-like crowns, human faces, women's hair, lions' teeth, iron breastplates, wings sounding like chariots, and scorpion tails with power to harm for five months; their king is the angel of the abyss, named Abaddon in Hebrew and Apollyon in Greek.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Joel.2.4",
+"type": "callback",
+"note": "appearance like horses (כְּמַרְאֵה סוּסִים)",
+"to": [
+"Joel.2.3a"
+]
+},
+{
+"ref": "Joel.1.6",
+"type": "callback",
+"note": "teeth of a lion (שִׁנֵּי אַרְיֵה)",
+"to": [
+"Joel.1.5a"
+]
+},
+{
+"ref": "Joel.2.5",
+"type": "callback",
+"note": "sound like chariots (כְּקוֹל מַרְכָּבוֹת)",
+"to": [
+"Joel.2.3a"
+]
+},
+{
+"ref": "Job.26.6",
+"type": "callback",
+"note": "Abaddon (אֲבַדּוֹן) as a place name",
+"to": [
+"Job.26.5a"
+]
+}
+],
+"flag": {
+"reason": "Callback links unverified."
+},
+"keyTerms": [
+{
+"lemma": "Ἀβαδδών",
+"gloss": "Abaddon"
+},
+{
+"lemma": "Ἀπολλύων",
+"gloss": "Apollyon"
+},
+{
+"lemma": "πόλεμος",
+"gloss": "war"
+}
+]
+},
+{
+"id": "Rev.9.12a",
+"ref": "Rev.9.12",
+"end": "Rev.9.12",
+"heb": "Ἡ οὐαὶ ἡ μία ἀπῆλθεν· ἰδοὺ ἔρχεται ἔτι δύο οὐαὶ μετὰ ταῦτα",
+"gloss": "The first woe has passed; behold, two woes are still coming after these things.",
+"claim": "The text states that the first woe has passed and two more woes are coming.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "structural notice",
+"criterion": "counting formula marking sequence of woes"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Rev.8.13",
+"type": "repetition",
+"note": "Οὐαὶ οὐαὶ οὐαί",
+"to": [
+"Rev.8.13a"
+]
+},
+{
+"ref": "Rev.11.14",
+"type": "repetition",
+"note": "Ἡ οὐαὶ ἡ δευτέρα ἀπῆλθεν",
+"to": [
+"Rev.11.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "οὐαί",
+"gloss": "woe"
+}
+]
+},
+{
+"id": "Rev.9.13a",
+"ref": "Rev.9.13",
+"end": "Rev.9.16",
+"heb": "Λῦσον τοὺς τέσσαρας ἀγγέλους τοὺς δεδεμένους ἐπὶ τῷ ποταμῷ τῷ μεγάλῳ Εὐφράτῃ … ἡτοιμασμένοι εἰς τὴν ὥραν ⸀καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν, ἵνα ἀποκτείνωσιν τὸ τρίτον τῶν ἀνθρώπων",
+"gloss": "Release the four angels bound at the great river Euphrates … prepared for the hour and day and month and year, in order to kill the third of humanity.",
+"claim": "At the sixth trumpet a voice from the horns of the golden altar orders the release of four angels bound at the Euphrates, prepared for the exact hour, day, month and year to kill a third of humanity; the cavalry numbers two myriads of myriads.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἀποκτείνωσιν τὸ τρίτον τῶν ἀνθρώπων",
+"gloss": "in order to kill the third of humanity",
+"class": "purpose",
+"who": "the four angels' preparation"
+}
+],
+"metaCandidate": "Euphrates as Roman-Parthian frontier",
+"ambiguity": "The voice from the altar is not identified.",
+"keyTerms": [
+{
+"lemma": "Εὐφράτης",
+"gloss": "Euphrates"
+},
+{
+"lemma": "ἑτοιμάζω",
+"gloss": "prepare"
+},
+{
+"lemma": "ἱππικόν",
+"gloss": "cavalry"
+}
+]
+},
+{
+"id": "Rev.9.17a",
+"ref": "Rev.9.17",
+"end": "Rev.9.19",
+"heb": "αἱ κεφαλαὶ τῶν ἵππων ὡς κεφαλαὶ λεόντων, καὶ ἐκ τῶν στομάτων αὐτῶν ἐκπορεύεται πῦρ καὶ καπνὸς καὶ θεῖον … ἀπεκτάνθησαν τὸ τρίτον τῶν ἀνθρώπων",
+"gloss": "The heads of the horses were like heads of lions, and out of their mouths goes fire and smoke and sulphur … the third of humanity was killed.",
+"claim": "John describes the horses and riders with fire-red, hyacinth and sulphur breastplates, lion-headed horses breathing fire, smoke and sulphur, which kill a third of humanity; their power is in their mouths and serpent-like tails.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"keyTerms": [
+{
+"lemma": "πληγή",
+"gloss": "plague"
+},
+{
+"lemma": "θεῖον",
+"gloss": "sulphur"
+}
+]
+},
+{
+"id": "Rev.9.20a",
+"ref": "Rev.9.20",
+"end": "Rev.9.21",
+"heb": "⸀οὐδὲ μετενόησαν ἐκ τῶν ἔργων τῶν χειρῶν αὐτῶν, ἵνα μὴ ⸀προσκυνήσουσιν τὰ δαιμόνια καὶ τὰ εἴδωλα … ἃ οὔτε βλέπειν ⸀δύνανται οὔτε ἀκούειν οὔτε περιπατεῖν",
+"gloss": "They did not repent of the works of their hands, so as not to worship the demons and the idols … which can neither see nor hear nor walk.",
+"claim": "The text states that the survivors did not repent of the works of their hands so as to stop worshipping demons and idols of gold, silver, bronze, stone and wood that cannot see, hear or walk, nor of their murders, sorceries, fornication and thefts.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "narrative summary",
+"criterion": "negated aorist chain with relative clauses"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ⸀προσκυνήσουσιν τὰ δαιμόνια",
+"gloss": "so as not to worship the demons",
+"class": "result",
+"who": "the survivors (what repentance would have produced)"
+}
+],
+"links": [
+{
+"ref": "Dan.5.23",
+"type": "callback",
+"note": "gods of silver and gold, bronze, iron, wood and stone which do not see or hear (דִּי לָא־חָזַיִן וְלָא שָׁמְעִין)",
+"to": [
+"Dan.5.22a"
+]
+},
+{
+"ref": "Ps.115.4",
+"type": "callback",
+"note": "idols of silver and gold, work of human hands that do not see, hear or walk",
+"to": [
+"Ps.115.4a"
+]
+}
+],
+"flag": {
+"reason": "ἵνα clause after negated μετενόησαν: result vs purpose classification uncertain."
+},
+"keyTerms": [
+{
+"lemma": "μετανοέω",
+"gloss": "repent"
+},
+{
+"lemma": "εἴδωλον",
+"gloss": "idol"
+},
+{
+"lemma": "δαιμόνιον",
+"gloss": "demon"
+}
+]
+},
+{
+"id": "Rev.10.1a",
+"ref": "Rev.10.1",
+"end": "Rev.10.4",
+"heb": "ἤμελλον γράφειν· καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν· Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς",
+"gloss": "I was about to write; and I heard a voice from heaven saying: Seal up what the seven thunders spoke, and do not write them.",
+"claim": "John sees a strong angel come down clothed in cloud with a rainbow, face like the sun, legs like fire pillars, holding an open little scroll, standing on sea and land; he cries like a lion and the seven thunders speak; John is about to write but a heavenly voice tells him to seal up what the thunders said and not write it.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Dan.12.4",
+"type": "callback",
+"note": "seal the book (וַחֲתֹם הַסֵּפֶר)",
+"to": [
+"Dan.12.4a"
+]
+}
+],
+"divergence": "Rev.10.2 and 10.8-10: manuscripts vary among βιβλαρίδιον, βιβλίον and βιβλιδάριον.",
+"flag": {
+"reason": "Variants recorded from memory, unverified."
+},
+"keyTerms": [
+{
+"lemma": "βιβλαρίδιον",
+"gloss": "little scroll"
+},
+{
+"lemma": "σφραγίζω",
+"gloss": "seal"
+},
+{
+"lemma": "βροντή",
+"gloss": "thunder"
+}
+]
+},
+{
+"id": "Rev.10.5a",
+"ref": "Rev.10.5",
+"end": "Rev.10.7",
+"heb": "ἦρεν τὴν χεῖρα αὐτοῦ τὴν δεξιὰν εἰς τὸν οὐρανόν, καὶ ⸀ὤμοσεν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων … ὅτι χρόνος οὐκέτι ἔσται … καὶ ἐτελέσθη τὸ μυστήριον τοῦ θεοῦ, ὡς εὐηγγέλισεν τοὺς ⸂ἑαυτοῦ δούλους⸃ τοὺς προφήτας",
+"gloss": "He raised his right hand to heaven and swore by the one living to the ages of the ages … that there will be no more time … and the mystery of God is completed, as he announced to his own slaves the prophets.",
+"claim": "The angel raises his right hand and swears by the one who lives forever and created heaven, earth, sea and all in them that there will be no more delay, but in the days of the seventh angel's trumpet the mystery of God will be completed, as he announced to his slaves the prophets.",
+"speaker": {
+"type": "other_being",
+"name": "the strong angel",
+"mediator": null
+},
+"addressee": "John (and hearers)",
+"subject": [
+"god_purposes",
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "oath",
+"criterion": "raised hand + ὤμοσεν + ὅτι clause of content"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Dan.12.7",
+"type": "callback",
+"note": "raised his right hand to heaven and swore by the one living forever (וַיִּשָּׁבַע בְּחֵי הָעוֹלָם)",
+"to": [
+"Dan.12.5a"
+]
+},
+{
+"ref": "Exod.20.11",
+"type": "callback",
+"note": "made heaven, earth, sea and all in them (אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם)",
+"to": [
+"Exod.20.11a"
+]
+},
+{
+"ref": "Amos.3.7",
+"type": "callback",
+"note": "revealed his secret to his servants the prophets (סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים)",
+"to": [
+"Amos.3.3a",
+"Amos.3.7a"
+]
+}
+],
+"ambiguity": "χρόνος οὐκέτι ἔσται may mean 'no more delay' or 'time will be no more'.",
+"flag": {
+"reason": "Link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ὄμνυμι",
+"gloss": "swear"
+},
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "εὐαγγελίζω",
+"gloss": "announce"
+}
+]
+},
+{
+"id": "Rev.10.8a",
+"ref": "Rev.10.8",
+"end": "Rev.10.11",
+"heb": "Λάβε καὶ κατάφαγε αὐτό, καὶ πικρανεῖ σου τὴν κοιλίαν, ἀλλ’ ἐν τῷ στόματί σου ἔσται γλυκὺ ὡς μέλι … Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς ⸀καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς",
+"gloss": "Take and eat it, and it will make your stomach bitter, but in your mouth it will be sweet as honey … You must prophesy again about peoples and nations and tongues and many kings.",
+"claim": "The heavenly voice tells John to take the open scroll; the angel tells him to eat it, bitter in the stomach but sweet as honey in the mouth; John does so with that result, and is told he must prophesy again about many peoples, nations, tongues and kings.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "prophetic commission within vision",
+"criterion": "symbolic act of eating scroll + δεῖ commission"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.3.3",
+"type": "callback",
+"note": "eat this scroll … it was in my mouth as honey for sweetness (כִּדְבַשׁ לְמָתוֹק)",
+"to": [
+"Ezek.2.8a"
+]
+},
+{
+"ref": "Ezek.2.8",
+"type": "callback",
+"note": "open your mouth and eat (וֶאֱכֹל)",
+"to": [
+"Ezek.2.8a"
+]
+}
+],
+"ambiguity": "The plural 'they say' (λέγουσιν) in 10.11 is not identified.",
+"keyTerms": [
+{
+"lemma": "κατεσθίω",
+"gloss": "eat up"
+},
+{
+"lemma": "προφητεύω",
+"gloss": "prophesy"
+},
+{
+"lemma": "μέλι",
+"gloss": "honey"
+}
+]
+},
+{
+"id": "Rev.11.1a",
+"ref": "Rev.11.1",
+"end": "Rev.11.2",
+"heb": "⸀Ἔγειρε καὶ μέτρησον τὸν ναὸν τοῦ θεοῦ καὶ τὸ θυσιαστήριον … ὅτι ἐδόθη τοῖς ἔθνεσιν, καὶ τὴν πόλιν τὴν ἁγίαν πατήσουσιν μῆνας ⸀τεσσεράκοντα δύο",
+"gloss": "Rise and measure the temple of God and the altar … because it was given to the nations, and they will trample the holy city forty-two months.",
+"claim": "John is given a measuring reed and told to measure God's temple, the altar and the worshippers but to leave out the outer court, because it is given to the nations, who will trample the holy city forty-two months.",
+"speaker": {
+"type": "other_being",
+"name": "unidentified speaker ('saying')",
+"mediator": null
+},
+"addressee": "John",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "prophetic commission within vision",
+"criterion": "imperatives with ὅτι reason clause"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι ἐδόθη τοῖς ἔθνεσιν",
+"gloss": "because it was given to the nations",
+"class": "causal",
+"who": "the speaker's reason for excluding the outer court"
+}
+],
+"links": [
+{
+"ref": "Ezek.40.3",
+"type": "callback",
+"note": "man with measuring reed (וּקְנֵה הַמִּדָּה)",
+"to": [
+"Ezek.40.3a"
+]
+},
+{
+"ref": "Zech.2.5",
+"type": "callback",
+"note": "measuring line to measure Jerusalem (חֶבֶל מִדָּה)",
+"to": [
+"Zech.2.5a"
+]
+},
+{
+"ref": "Luke.21.24",
+"type": "callback",
+"note": "Ἰερουσαλὴμ ἔσται πατουμένη ὑπὸ ἐθνῶν",
+"to": [
+"Luke.21.23a"
+]
+}
+],
+"metaCandidate": "Jerusalem temple and its destruction in 70 CE (Josephus, Jewish War 6)",
+"ambiguity": "The speaker of λέγων is not identified.",
+"flag": {
+"reason": "Speaker unidentified; other_being used as a placeholder for an unnamed heavenly voice."
+},
+"keyTerms": [
+{
+"lemma": "μετρέω",
+"gloss": "measure"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+},
+{
+"lemma": "πατέω",
+"gloss": "trample"
+}
+]
+},
+{
+"id": "Rev.11.3a",
+"ref": "Rev.11.3",
+"end": "Rev.11.6",
+"heb": "δώσω τοῖς δυσὶν μάρτυσίν μου, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα … Οὗτοί εἰσιν αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι … ⸂τὴν ἐξουσίαν κλεῖσαι τὸν οὐρανόν⸃, ἵνα μὴ ὑετὸς βρέχῃ τὰς ἡμέρας τῆς προφητείας αὐτῶν",
+"gloss": "I will give to my two witnesses, and they will prophesy one thousand two hundred sixty days … These are the two olive trees and the two lampstands … the authority to shut the sky, so that rain may not fall during the days of their prophecy.",
+"claim": "The speaker says he will grant his two witnesses to prophesy 1260 days in sackcloth; they are the two olive trees and lampstands standing before the Lord of the earth; fire from their mouths destroys any who would harm them; they can shut the sky from rain, turn waters to blood and strike the earth with every plague at will.",
+"speaker": {
+"type": "god",
+"name": null,
+"mediator": null
+},
+"addressee": "John",
+"evaluations": [
+{
+"evaluator": "the speaker",
+"of": "the two witnesses",
+"ref": "Rev.11.3",
+"note": "'my two witnesses', prophets with authority over sky, waters and plagues"
+}
+],
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "prophetic announcement within vision",
+"criterion": "first-person future + identification formula Οὗτοί εἰσιν"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ὑετὸς βρέχῃ",
+"gloss": "so that rain not fall",
+"class": "negative_purpose",
+"who": "the two witnesses, in shutting the sky"
+}
+],
+"links": [
+{
+"ref": "Zech.4.3",
+"type": "callback",
+"note": "two olive trees (שְׁנַיִם זֵיתִים) beside the lampstand",
+"to": [
+"Zech.4.1a"
+]
+},
+{
+"ref": "Zech.4.14",
+"type": "callback",
+"note": "standing before the Lord of all the earth (עַל־אֲדוֹן כָּל־הָאָרֶץ)",
+"to": [
+"Zech.4.11a"
+]
+},
+{
+"ref": "1Kgs.17.1",
+"type": "callback",
+"note": "no dew or rain (טַל וּמָטָר) by Elijah's word",
+"to": [
+"1Kgs.17.1a"
+]
+},
+{
+"ref": "Exod.7.20",
+"type": "callback",
+"note": "waters turned to blood",
+"to": [
+"Exod.7.20a"
+]
+},
+{
+"ref": "2Kgs.1.10",
+"type": "callback",
+"note": "fire coming down to consume (וְתֹאכַל)",
+"to": [
+"2Kgs.1.9a"
+]
+}
+],
+"ambiguity": "The first-person speaker of 'my two witnesses' is not named; it continues the unidentified voice of 11.1.",
+"flag": {
+"reason": "Speaker type 'god' inferred from 'my witnesses' and authority to grant prophecy; text does not name the speaker."
+},
+"keyTerms": [
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ἐλαία",
+"gloss": "olive tree"
+},
+{
+"lemma": "ὑετός",
+"gloss": "rain"
+}
+]
+},
+{
+"id": "Rev.11.7a",
+"ref": "Rev.11.7",
+"end": "Rev.11.10",
+"heb": "τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ποιήσει μετ’ αὐτῶν πόλεμον … τῆς πόλεως τῆς μεγάλης, ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος, ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη",
+"gloss": "The beast coming up out of the abyss will make war with them … of the great city, which is called spiritually Sodom and Egypt, where also their Lord was crucified.",
+"claim": "When the witnesses finish their testimony, the beast from the abyss will war against them, conquer and kill them; their corpses lie in the street of the great city, spiritually called Sodom and Egypt, where their Lord was crucified; peoples gaze on them three and a half days and refuse burial, and earth's inhabitants rejoice and exchange gifts because these two prophets tormented them.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"evaluations": [
+{
+"evaluator": "the text",
+"of": "the two witnesses",
+"ref": "Rev.11.10",
+"note": "'these two prophets'"
+},
+{
+"evaluator": "the text",
+"of": "the great city",
+"ref": "Rev.11.8",
+"note": "'spiritually' called Sodom and Egypt"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "prophetic narrative",
+"criterion": "future and historic-present clauses continuing the announcement"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Dan.7.21",
+"type": "callback",
+"note": "the horn made war with the holy ones and prevailed (עָבְדָה קְרָב … וְיָכְלָה)",
+"to": [
+"Dan.7.19a"
+]
+}
+],
+"metaCandidate": "Crucifixion at Jerusalem (Roman practice; Josephus)",
+"ambiguity": "The great city is described but not named; the boundary between the speaker of 11.3 and John's narration is not marked.",
+"keyTerms": [
+{
+"lemma": "θηρίον",
+"gloss": "beast"
+},
+{
+"lemma": "πτῶμα",
+"gloss": "corpse"
+},
+{
+"lemma": "σταυρόω",
+"gloss": "crucify"
+}
+]
+},
+{
+"id": "Rev.11.11a",
+"ref": "Rev.11.11",
+"end": "Rev.11.13",
+"heb": "πνεῦμα ζωῆς ἐκ τοῦ θεοῦ εἰσῆλθεν ⸂ἐν αὐτοῖς⸃, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν … ⸀Ἀνάβατε ὧδε, καὶ ἀνέβησαν εἰς τὸν οὐρανὸν ἐν τῇ νεφέλῃ",
+"gloss": "A breath of life from God entered into them, and they stood on their feet … Come up here; and they went up into heaven in the cloud.",
+"claim": "After three and a half days a breath of life from God enters the witnesses, they stand, great fear falls on onlookers; a loud heavenly voice calls them up and they ascend in a cloud while enemies watch; an earthquake destroys a tenth of the city, killing seven thousand, and the rest, terrified, give glory to the God of heaven.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Ezek.37.10",
+"type": "callback",
+"note": "breath entered them and they lived and stood on their feet (וַתָּבוֹא בָהֶם הָרוּחַ … וַיַּעַמְדוּ עַל־רַגְלֵיהֶם)",
+"to": [
+"Ezek.37.9a"
+]
+},
+{
+"ref": "2Kgs.2.11",
+"type": "callback",
+"note": "Elijah went up into heaven (וַיַּעַל … הַשָּׁמָיִם)",
+"to": [
+"2Kgs.2.11a"
+]
+},
+{
+"ref": "Rev.4.1",
+"type": "repetition",
+"note": "Ἀνάβα ὧδε",
+"to": [
+"Rev.4.1a"
+]
+}
+],
+"divergence": "Rev.11.12: SBLGNT ἤκουσαν ('they heard'); other manuscripts ἤκουσα ('I heard').",
+"flag": {
+"reason": "Variant and link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "πνεῦμα",
+"gloss": "breath"
+},
+{
+"lemma": "ζωή",
+"gloss": "life"
+},
+{
+"lemma": "σεισμός",
+"gloss": "earthquake"
+}
+]
+},
+{
+"id": "Rev.11.14a",
+"ref": "Rev.11.14",
+"end": "Rev.11.14",
+"heb": "Ἡ οὐαὶ ἡ δευτέρα ἀπῆλθεν· ⸂ἰδοὺ ἡ οὐαὶ ἡ τρίτη⸃ ἔρχεται ταχύ",
+"gloss": "The second woe has passed; behold, the third woe is coming quickly.",
+"claim": "The text states that the second woe has passed and the third is coming soon.",
+"speaker": {
+"type": "narrator",
+"name": null,
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "structural notice",
+"criterion": "counting formula marking sequence of woes"
+},
+"setting": "Interlude between the sixth and seventh trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Rev.9.12",
+"type": "repetition",
+"note": "Ἡ οὐαὶ ἡ μία ἀπῆλθεν",
+"to": [
+"Rev.9.12a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "οὐαί",
+"gloss": "woe"
+}
+]
+},
+{
+"id": "Rev.11.15a",
+"ref": "Rev.11.15",
+"end": "Rev.11.15",
+"heb": "Ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ, καὶ βασιλεύσει εἰς τοὺς αἰῶνας τῶν αἰώνων",
+"gloss": "The kingdom of the world has become our Lord's and his Christ's, and he will reign to the ages of the ages.",
+"claim": "At the seventh trumpet loud voices in heaven declare that the kingdom of the world has become that of 'our Lord and his Christ', and he will reign forever.",
+"speaker": {
+"type": "collective",
+"name": "loud voices in heaven",
+"mediator": null
+},
+"addressee": "heaven and the hearers",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Ps.2.2",
+"type": "callback",
+"note": "against YHWH and against his anointed (עַל־יְהוָה וְעַל־מְשִׁיחוֹ; LXX τοῦ χριστοῦ αὐτοῦ)",
+"to": [
+"Ps.2.1a"
+]
+},
+{
+"ref": "Exod.15.18",
+"type": "callback",
+"note": "YHWH will reign forever and ever (יִמְלֹךְ לְעֹלָם וָעֶד)",
+"to": [
+"Exod.15.17a"
+]
+},
+{
+"ref": "Rev.10.7",
+"type": "back_reference",
+"note": "the days of the seventh angel's trumpet",
+"to": [
+"Rev.10.5a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "χριστός",
+"gloss": "anointed"
+},
+{
+"lemma": "βασιλεύω",
+"gloss": "reign"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.11.15a -> Ps.2.2: τοῦ χριστοῦ αὐτοῦ"
+]
+},
+{
+"id": "Rev.11.16a",
+"ref": "Rev.11.16",
+"end": "Rev.11.18",
+"heb": "Εὐχαριστοῦμέν σοι, κύριε, ὁ θεός, ὁ παντοκράτωρ, ὁ ὢν καὶ ὁ ἦν, ὅτι εἴληφας τὴν δύναμίν σου τὴν μεγάλην καὶ ἐβασίλευσας. καὶ τὰ ἔθνη ὠργίσθησαν, καὶ ἦλθεν ἡ ὀργή σου",
+"gloss": "We thank you, Lord God the Almighty, who is and who was, because you have taken your great power and reigned. And the nations raged, and your wrath came.",
+"claim": "The twenty-four elders worship and thank the Lord God Almighty, who is and was, because he has taken his great power and reigned; they say the nations raged, his wrath came, and the time came for the dead to be judged, for rewarding his slaves the prophets, the saints and those fearing his name, small and great, and for destroying those who destroy the earth.",
+"speaker": {
+"type": "collective",
+"name": "the twenty-four elders",
+"mediator": null
+},
+"addressee": "the Lord God Almighty",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "hymn",
+"criterion": "heavenly acclamation in direct speech with ἄξιος/ascription formula"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὅτι εἴληφας τὴν δύναμίν σου τὴν μεγάλην",
+"gloss": "because you have taken your great power",
+"class": "causal",
+"who": "the elders' ground for thanks"
+}
+],
+"links": [
+{
+"ref": "Rev.1.8",
+"type": "formula",
+"note": "ὁ ὢν καὶ ὁ ἦν (here without ὁ ἐρχόμενος)",
+"to": [
+"Rev.1.8a"
+]
+},
+{
+"ref": "Ps.99.1",
+"type": "callback",
+"note": "YHWH reigns, let peoples tremble (יְהוָה מָלָךְ יִרְגְּזוּ עַמִּים; LXX ὀργιζέσθωσαν)",
+"to": [
+"Ps.99.1a"
+]
+},
+{
+"ref": "Ps.115.13",
+"type": "callback",
+"note": "the small with the great (הַקְּטַנִּים עִם־הַגְּדֹלִים)",
+"to": [
+"Ps.115.12a"
+]
+}
+],
+"divergence": "Rev.11.17: later manuscripts add καὶ ὁ ἐρχόμενος.",
+"flag": {
+"reason": "Variant and link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "εὐχαριστέω",
+"gloss": "thank"
+},
+{
+"lemma": "ὀργή",
+"gloss": "wrath"
+},
+{
+"lemma": "μισθός",
+"gloss": "reward"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rev.11.16a -> Ps.99.1: ὀργιζέσθωσαν"
+]
+},
+{
+"id": "Rev.11.19a",
+"ref": "Rev.11.19",
+"end": "Rev.11.19",
+"heb": "ἠνοίγη ὁ ναὸς τοῦ θεοῦ ⸀ὁ ἐν τῷ οὐρανῷ, καὶ ὤφθη ἡ κιβωτὸς τῆς διαθήκης ⸀αὐτοῦ ἐν τῷ ναῷ αὐτοῦ",
+"gloss": "The temple of God in heaven was opened, and the ark of his covenant was seen in his temple.",
+"claim": "John reports that God's temple in heaven was opened and the ark of his covenant was seen in it, with lightnings, voices, thunders, earthquake and great hail.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Sounding of the seven trumpets in John's vision; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Num.10.33",
+"type": "callback",
+"note": "ark of the covenant of YHWH (אֲרוֹן בְּרִית־יְהוָה)",
+"to": [
+"Num.10.33a"
+]
+},
+{
+"ref": "Rev.8.5",
+"type": "repetition",
+"note": "βρονταὶ καὶ φωναὶ καὶ ἀστραπαὶ καὶ σεισμός",
+"to": [
+"Rev.8.3a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κιβωτός",
+"gloss": "ark"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "ναός",
+"gloss": "temple"
+}
+]
+},
+{
+"id": "Rev.12.1a",
+"ref": "Rev.12.1",
+"end": "Rev.12.2",
+"heb": "σημεῖον μέγα ὤφθη ἐν τῷ οὐρανῷ, γυνὴ περιβεβλημένη τὸν ἥλιον, καὶ ἡ σελήνη ὑποκάτω τῶν ποδῶν αὐτῆς, καὶ ἐπὶ τῆς κεφαλῆς αὐτῆς στέφανος ἀστέρων δώδεκα",
+"gloss": "A great sign appeared in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.",
+"claim": "John reports a great sign in heaven: a woman clothed with the sun, the moon under her feet and a crown of twelve stars, pregnant and crying out in labour pains.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Signs in heaven seen by John after the seventh trumpet; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Gen.37.9",
+"type": "callback",
+"note": "sun, moon and stars (הַשֶּׁמֶשׁ וְהַיָּרֵחַ … כּוֹכָבִים) bowing in Joseph's dream",
+"to": [
+"Gen.37.9a"
+]
+}
+],
+"ambiguity": "The woman is not identified.",
+"flag": {
+"reason": "Callback by shared imagery-words only; unverified."
+},
+"keyTerms": [
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "γυνή",
+"gloss": "woman"
+},
+{
+"lemma": "ὠδίνω",
+"gloss": "be in labour"
+}
+]
+},
+{
+"id": "Rev.12.3a",
+"ref": "Rev.12.3",
+"end": "Rev.12.4",
+"heb": "δράκων ⸂μέγας πυρρός⸃, ἔχων κεφαλὰς ἑπτὰ καὶ κέρατα δέκα … ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ",
+"gloss": "A great fiery-red dragon, having seven heads and ten horns … so that when she gave birth he might devour her child.",
+"claim": "Another sign appears: a great red dragon with seven heads, ten horns and seven diadems, whose tail sweeps a third of the stars to earth; it stands before the woman in order to devour her child at birth.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Signs in heaven seen by John after the seventh trumpet; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ",
+"gloss": "so that when she bore he might devour her child",
+"class": "purpose",
+"who": "the dragon"
+}
+],
+"links": [
+{
+"ref": "Dan.7.7",
+"type": "callback",
+"note": "ten horns (וְקַרְנַיִן עֲשַׂר)",
+"to": [
+"Dan.7.7a"
+]
+},
+{
+"ref": "Dan.8.10",
+"type": "callback",
+"note": "cast some of the host and stars to the ground (וּמִן־הַכּוֹכָבִים וַתַּפֵּל אָרְצָה)",
+"to": [
+"Dan.8.9a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "δράκων",
+"gloss": "dragon"
+},
+{
+"lemma": "διάδημα",
+"gloss": "diadem"
+},
+{
+"lemma": "καταφαγεῖν",
+"gloss": "devour"
+}
+]
+},
+{
+"id": "Rev.12.5a",
+"ref": "Rev.12.5",
+"end": "Rev.12.6",
+"heb": "ἔτεκεν υἱόν, ⸀ἄρσεν, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ … ἵνα ἐκεῖ ⸀τρέφωσιν αὐτὴν ἡμέρας χιλίας διακοσίας ἑξήκοντα",
+"gloss": "She bore a son, a male, who is about to shepherd all the nations with an iron rod … so that there they might nourish her one thousand two hundred sixty days.",
+"claim": "The woman bears a male son destined to shepherd all nations with an iron rod; the child is snatched up to God and his throne; the woman flees to the wilderness to a place prepared by God, to be nourished there 1260 days.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Signs in heaven seen by John after the seventh trumpet; report sent to the seven churches (Rev 1.11).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐκεῖ ⸀τρέφωσιν αὐτὴν",
+"gloss": "so that there they might nourish her",
+"class": "purpose",
+"who": "God, in preparing the place"
+}
+],
+"links": [
+{
+"ref": "Ps.2.9",
+"type": "callback",
+"note": "shepherd/break them with an iron rod (בְּשֵׁבֶט בַּרְזֶל); ποιμαίνειν agrees with Greek Ps 2.9",
+"to": [
+"Ps.2.7a"
+]
+},
+{
+"ref": "Isa.66.7",
+"type": "callback",
+"note": "delivered a male child (זָכָר) before her pains",
+"to": [
+"Isa.66.7a"
+]
+},
+{
+"ref": "Rev.2.27",
+"type": "repetition",
+"note": "ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ",
+"to": [
+"Rev.2.26a"
+]
+},
+{
+"ref": "Rev.11.3",
+"type": "repetition",
+"note": "ἡμέρας χιλίας διακοσίας ἑξήκοντα",
+"to": [
+"Rev.11.3a"
+]
+}
+],
+"ambiguity": "The plural subject of 'nourish' is unstated.",
+"flag": {
+"reason": "Link agreement unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἄρσην",
+"gloss": "male"
+},
+{
+"lemma": "ἁρπάζω",
+"gloss": "snatch"
+},
+{
+"lemma": "ἔρημος",
+"gloss": "wilderness"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rev.12.5a -> Ps.2.9: ποιμαίνειν"
+]
+},
+{
+"id": "Rev.12.7a",
+"ref": "Rev.12.7",
+"end": "Rev.12.9",
+"heb": "ὁ Μιχαὴλ καὶ οἱ ἄγγελοι αὐτοῦ ⸀τοῦ πολεμῆσαι μετὰ τοῦ δράκοντος … ὁ ὄφις ὁ ἀρχαῖος, ὁ καλούμενος Διάβολος καὶ ⸀ὁ Σατανᾶς, ὁ πλανῶν τὴν οἰκουμένην ὅλην",
+"gloss": "Michael and his angels to make war with the dragon … the ancient serpent, the one called Devil and Satan, who deceives the whole inhabited world.",
+"claim": "War breaks out in heaven: Michael and his angels fight the dragon and its angels; the dragon does not prevail and loses its place in heaven; the great dragon, the ancient serpent called Devil and Satan, the deceiver of the whole world, is thrown to earth with its angels.",
+"speaker": {
+"type": "narrator",
+"name": "John",
+"mediator": null
+},
+"addressee": "the seven churches",
+"evaluations": [
+{
+"evaluator": "the text",
+"of": "the dragon",
+"ref": "Rev.12.9",
+"note": "the ancient serpent, Devil and Satan, deceiver of the whole world"
+}
+],
+"subject": [
+"god_purposes",
+"reality"
+],
+"form": {
+"label": "apocalyptic vision report",
+"criterion": "first-person εἶδον/ἤκουσα report of heavenly sights and sounds"
+},
+"setting": "Signs in heaven seen by John after the seventh trumpet; report sent to the seven churches (Rev 1.11).",
+"links": [
+{
+"ref": "Dan.12.1",
+"type": "callback",
+"note": "Michael the great prince (מִיכָאֵל הַשַּׂר הַגָּדוֹל)",
+"to": [
+"Dan.12.1a"
+]
+},
+{
+"ref": "Gen.3.1",
+"type": "callback",
+"note": "the serpent (הַנָּחָשׁ)",
+"to": [
+"Gen.3.1a",
+"Gen.3.1b"
+]
+},
+{
+"ref": "Zech.3.1",
+"type": "callback",
+"note": "the satan (הַשָּׂטָן) as accuser",
+"to": [
+"Zech.3.1a"
+]
+}
+],
+"flag": {
+"reason": "Articular infinitive τοῦ πολεμῆσαι with nominative subject is irregular syntax; rendered as 'Michael and his angels [went] to make war'."
+},
+"keyTerms": [
+{
+"lemma": "Μιχαήλ",
+"gloss": "Michael"
+},
+{
+"lemma": "ὄφις",
+"gloss": "serpent"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+}
+]
+}
+]

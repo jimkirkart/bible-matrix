@@ -1,0 +1,43 @@
+{
+ "unit": "Jude-01",
+ "entries_examined": 13,
+ "verses_examined": 25,
+ "verdicts": {
+  "Jude.1.1a": "minor",
+  "Jude.1.3a": "ok",
+  "Jude.1.4a": "ok",
+  "Jude.1.5a": "major",
+  "Jude.1.8a": "ok",
+  "Jude.1.9a": "ok",
+  "Jude.1.11a": "minor",
+  "Jude.1.12a": "minor",
+  "Jude.1.14a": "minor",
+  "Jude.1.16a": "ok",
+  "Jude.1.17a": "ok",
+  "Jude.1.20a": "ok",
+  "Jude.1.24a": "ok"
+ },
+ "issues": [
+  {
+   "id": "Jude.1.5a",
+   "criterion": 3,
+   "severity": "major",
+   "what": "The claim replaces the explicit subject of the SBLGNT text, Jesus, with 'the one who saved a people', so the summary omits the verse's central assertion that Jesus saved the people out of Egypt and later destroyed the unbelievers, although the matrix text and the entry's own gloss read Ἰησοῦς; the variant is flagged, but the claim should state what the edition says and leave the variant to the divergence field.",
+   "evidence": "ORIG Jude.1.5: ὅτι ⸀Ἰησοῦς λαὸν ἐκ γῆς Αἰγύπτου σώσας; MORPH Ἰησοῦς|N-----NSM-; gloss: 'That Jesus, having saved a people'; claim: 'the one who saved a people out of Egypt afterwards destroyed those who did not believe'",
+   "source": "packet Jude-01.text.tsv Jude.1.5 ORIG/MORPH; Jude-01.entries.json Jude.1.5a",
+   "confidence": "medium"
+  }
+ ],
+ "minor_count": 7,
+ "minor_examples": [
+  "Jude.1.1a: dative τετηρημένοις with Ἰησοῦ Χριστῷ glossed 'kept for Jesus Christ' without noting the possible 'by'/'in' reading; the ambiguity is not disclosed.",
+  "Jude.1.5a: the claim drops 'in like manner to these' (τὸν ὅμοιον τρόπον τούτοις) in v.7, which ties Sodom's conduct to the angels of v.6.",
+  "Jude.1.5a: evaluations are empty although the passage gives a verdict on 'those who did not believe' (destroyed), the angels and Sodom and Gomorrah.",
+  "Jude.1.11a: ἀντιλογία glossed 'rebellion' (and in keyTerms); the lexical sense is 'dispute/contradiction', which is somewhat interpretive.",
+  "Jude.1.12a: σπιλάδες rendered 'reefs' without disclosing the alternative 'spots/blemishes'.",
+  "Jude.1.14a: the claim says the Lord 'comes', while the gloss correctly renders the aorist ἦλθεν 'came'; the shift to present is not noted.",
+  "Jude.1.14a: the variant at v.15 (πάντας τοὺς ἀσεβεῖς against πᾶσαν ψυχήν), marked in ORIG, is not recorded; this is a minor omission, given that other variants are recorded throughout the unit."
+ ],
+ "unit_observations": "The unit is accurate: every heb excerpt is verbatim, all 25 verses are covered, and the ENG lines are the right ASV verses (the 'Lord' for Ἰησοῦς at v.5 is the known ASV base-text gap). The recorded variants (vv.1, 5, 22-23, 25) are real and correctly described, and the OT links (Gen 19:24, Num 14:11, Zech 3:2 with its LXX wording, Gen 4:8, Num 22:7, Num 16:1, Ezek 34:2, Gen 5:18) and 2 Pet 3:3 genuinely share the cited names or wording. The one substantive weakness is the neutralised subject of v.5.",
+ "auditor_uncertainty": "Whether the Jude.1.5a claim's avoidance of 'Jesus' is a defensible caution, given the flagged variant, or a material omission is a judgement call; I rated it major because the matrix edition and the entry's own gloss read Ἰησοῦς. I checked the variant descriptions (ἡγιασμένοις; κύριος/ὁ κύριος/θεός; ἐλέγχετε; σοφῷ) and the LXX Zech 3:2 wording from my own knowledge, not from the web."
+}

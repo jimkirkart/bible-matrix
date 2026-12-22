@@ -1,0 +1,114 @@
+[
+ {
+  "id": "2Esd|witnesses|0",
+  "book": "2Esd",
+  "kind": "witnesses",
+  "index": 0,
+  "entry": {
+   "witness": "Clement of Alexandria, Stromata 3.16",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to quote 4 Ezra 5:35 as 'Esdras the prophet'. Not verified in this pass; no link established.",
+   "direct_or_inference": "Not established (Direct if verified)",
+   "link": null,
+   "verified": "none",
+   "note": "reported by auditor, to be verified"
+  },
+  "round1_note": " | batch02.json: Candidate page from search, not opened: https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362 (Stromata III-V, English). link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3; New Advent Stromata pages are truncated at about 120,000 characters, so a chapter-level page (or the EWTN Books III-V text) is needed for 3.16. link:None | r4_1.json: Round 4 searched for a chapter-level page; ellopos.net Stromata III page 70 (https://www.ellopos.net/Elpenor/greek-texts/fathers/clement-alexandria/stromata-3.asp?pg=70) was opened but does not contain the Esdras citation, and bkv.unifr.ch division 65 proved to be the 'Elucidations' notes rather than the text; the EWTN Books III-V text (https://www.ewtn.com/catholicism/library/stromata-or-miscellanies-books-iiiv-11362) remains unopened. link:None"
+ },
+ {
+  "id": "2Sam|witnesses|7",
+  "book": "2Sam",
+  "kind": "witnesses",
+  "index": 7,
+  "entry": {
+   "witness": "Septuagint (Old Greek) 1-2 Kingdoms (= 1-2 Samuel)",
+   "tier": 2,
+   "date": "translation, date not verified in this pass",
+   "states": "Titles the work as the first two books of 'Kingdoms' (Basileiōn), continuous with Kings. The Old Greek (Codex Vaticanus tradition) of 1 Sam 17-18 is considerably shorter than MT: Brenton's translation in the project (src/lxxup.tsv) has no text at 1 Sam 17:12 (the second introduction of David) and none at 13:1 (the defective regnal formula).",
+   "direct_or_inference": "Direct (different textual form)",
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch03.json: Not reached: the shared web-fetch budget was exhausted. link:None | r2_wit_a.json: Not checked in this round. link:None | r3_1.json: Not opened in round 3: this analyst's share of the hourly fetch limit was used on items that could be settled from fewer pages. link:None | r4_1.json: Not reached in round 4; a page on the shorter Old Greek of 1 Sam 17-18 and the Kingdoms titling is still needed (one page would serve 1Sam|witnesses|7 as well). link:None"
+ },
+ {
+  "id": "Col|scholarship|2",
+  "book": "Col",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "Colossians is by Paul.",
+   "holders": "Conservative scholarship; B. Reicke (his own publication not identified in this pass)",
+   "basis": "Self-claim; personal links with Philemon; early attestation.",
+   "tier": 6,
+   "link": null,
+   "verified": "search",
+   "note": "Previously sourced to a personal blog summary, removed as a scholarship source."
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_schol_a.json: Pending for a later round. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: No candidate URL is on record; a later round should search for a publisher or catalogue page for B. Reicke's work on Colossians or a named conservative commentary. link:None"
+ },
+ {
+  "id": "Esth|scholarship|1",
+  "book": "Esth",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "Ahasuerus is Xerxes I (486-465 BC); the account is historical and was written in the Persian period, possibly by a contemporary.",
+   "holders": "Conservative commentators (e.g. Joyce Baldwin, Tyndale OT Commentaries); no page opened in this pass",
+   "basis": "Equation of Hebrew 'Ahashwerosh' with Old Persian Khshayarsha (Xerxes); knowledge of Susa and Persian administration. Not linked in this pass.",
+   "tier": 6,
+   "link": null,
+   "verified": null
+  },
+  "round1_note": " | batch04.json: Not reached in this pass because the shared web-fetch budget ran out; the entry remains unverified. link:None | r2_schol_a.json: Pending for a later round. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_2.json: No candidate URL is on record; a later round should look for a publisher or catalogue page for Joyce Baldwin's Tyndale commentary on Esther. link:None"
+ },
+ {
+  "id": "Josh|scholarship|0",
+  "book": "Josh",
+  "kind": "scholarship",
+  "index": 0,
+  "entry": {
+   "position": "Joshua was written substantially by Joshua or an eyewitness contemporary, with completion after his death (agreeing in substance with Baba Bathra).",
+   "holders": "Gleason L. Archer, A Survey of Old Testament Introduction; C. F. Keil, Commentary on Joshua (Keil & Delitzsch)",
+   "basis": "Josh 24:26; the 'unto this day' notes read as early (6:25 Rahab alive; 15:63 Jebusites still in Jerusalem before David; 16:10 Canaanites in Gezer before Solomon); first-person forms reported in 5:1 (Ketiv) and 5:6 (see unresolved). INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_2.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_3.json: Not searched or opened in round 4; no candidate URL is known and none is guessed. link:None"
+ },
+ {
+  "id": "Judg|scholarship|1",
+  "book": "Judg",
+  "kind": "scholarship",
+  "index": 1,
+  "entry": {
+   "position": "Judges incorporates old hero stories and the Song of Deborah (Judg 5), which is among the oldest pieces of Hebrew poetry; the framework (2:6-3:6 and the cyclical formulas) is deuteronomistic.",
+   "holders": "Wolfgang Richter, Traditionsgeschichtliche Untersuchungen zum Richterbuch (1963) (a pre-deuteronomistic 'book of saviours'); Noth (1943)",
+   "basis": "Archaic language of Judg 5; difference between the hero tales and the framework formulas. INFERENCE.",
+   "tier": 6,
+   "link": null,
+   "verified": "none",
+   "link_note": "No link: the session's WebSearch and WebFetch budgets were exhausted before a page for this source could be located; not guessed. To be attached in Pass 2."
+  },
+  "round1_note": " | batch06.json: Not checked in this pass; no link was searched or attached, and none is guessed. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_3.json: Not checked in round 3; candidate notes from earlier rounds remain. link:None | r4_3.json: Not searched or opened in round 4; no candidate URL is known and none is guessed. link:None"
+ },
+ {
+  "id": "Ps|scholarship|2",
+  "book": "Ps",
+  "kind": "scholarship",
+  "index": 2,
+  "entry": {
+   "position": "11QPs-a represents a form of the Psalter in which Books IV-V were still fluid in the 1st century AD (the 'Qumran Psalms Hypothesis'); the opposing view holds it to be a liturgical anthology drawn from an already fixed Psalter.",
+   "holders": "J. A. Sanders and P. W. Flint (fluid Psalter); P. W. Skehan and S. Talmon (liturgical collection)",
+   "basis": "Order and contents of 11Q5 against the MT.",
+   "tier": 6,
+   "link": null,
+   "verified": "none: no link located in Pass 1 (search budget exhausted); statement from the analyst's prior knowledge, to be verified in Pass 2"
+  },
+  "round1_note": " | batch08.json: Not checked in this pass. link:None | r2_schol_b.json: Not checked in round 2; the existing entry is unchanged. link:None | r3_4.json: Not checked in round 3; the existing entry is unchanged. link:None | r4_4.json: Candidates from search not yet opened: orion-bibliography.huji.ac.il/node/62003 (Flint's book) and orion-bibliography.huji.ac.il/node/53363 (on the 11QPsa-Psalter); a page stating the Sanders and Flint position and the Skehan and Talmon opposing view is still needed. link:None"
+ }
+]

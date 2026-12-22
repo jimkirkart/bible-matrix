@@ -1,0 +1,230 @@
+{
+ "unit": "Hos-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Hos.1.6a",
+   "field": "claim",
+   "value": "YHWH commands Hosea to name the daughter Lo-Ruhamah ('not pitied'), because he will no longer have compassion on Israel; but he will have compassion on Judah and save it by YHWH its God, not by bow, sword, war, horses or horsemen.",
+   "reason": "The text has YHWH command Hosea קְרָא שְׁמָהּ ('call her name'); YHWH does not name the child himself."
+  },
+  {
+   "op": "set",
+   "id": "Hos.1.8a",
+   "field": "claim",
+   "value": "After weaning Lo-Ruhamah Gomer bears a son; YHWH commands Hosea to name him Lo-Ammi ('not my people'), because 'you are not my people, and I am לֹא־אֶהְיֶה to you', either 'I will not be yours' or 'I am not Ehyeh to you'.",
+   "reason": "The entry's ambiguity field leaves open whether אֶהְיֶה is a name or a verb, but the old claim adopted the name reading; the claim now keeps both readings, and also reflects that YHWH commands Hosea to name the child (קְרָא שְׁמוֹ)."
+  },
+  {
+   "op": "rmlink",
+   "id": "Hos.4.1a",
+   "ref": "Exod.20.1",
+   "reason": "Exod 20.1 (וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה) shares no wording with Hos 4.1-3; the link rested on theme only."
+  },
+  {
+   "op": "renote",
+   "id": "Hos.4.1a",
+   "ref": "Exod.20.13",
+   "note": "Exod 20.13 לֹא תִּרְצָח; Hos 4.2 וְרָצֹחַ (shared root רצח), followed in Hosea by stealing and adultery, which the Decalogue prohibits in the next verses",
+   "reason": "In this versification Exod 20.13 contains only לֹא תִּרְצָח; נאף and גנב stand in 20.14 and 20.15. The note now quotes only the cited verse and the Hosea form."
+  },
+  {
+   "op": "renote",
+   "id": "Hos.6.4a",
+   "ref": "1Sam.15.22",
+   "note": "1Sam 15.22 בְּעֹלוֹת וּזְבָחִים … שְׁמֹעַ מִזֶּבַח טוֹב; Hos 6.6 וְלֹא־זָבַח … מֵעֹלוֹת (shared nouns זֶבַח and עֹלָה, each set below another thing with מִן)",
+   "reason": "The two verses share the nouns זֶבַח and עֹלוֹת in a comparison with מִן, which is real wording, but not a repeated phrase; the note now quotes both forms."
+  },
+  {
+   "op": "retype",
+   "id": "Hos.6.4a",
+   "ref": "1Sam.15.22",
+   "type": "callback",
+   "reason": "The verses share two nouns and a comparative construction but no repeated phrase, so 'repetition' overstated the relation."
+  },
+  {
+   "op": "set",
+   "id": "Hos.7.13a",
+   "field": "ambiguity",
+   "value": "וְאָנֹכִי אֶפְדֵּם may be read as a statement ('I would redeem them') or as a question ('shall I redeem them?'); the text does not mark which.",
+   "reason": "The gloss and claim adopt the statement reading of וְאָנֹכִי אֶפְדֵּם without disclosing that the clause can be read as a question; the ambiguity is now recorded."
+  },
+  {
+   "op": "set",
+   "id": "Hos.8.4a",
+   "field": "claim",
+   "value": "YHWH declares that Israel made kings and princes without him and made idols of silver and gold, with the result that it will be cut off; Samaria's calf זָנַח ('has rejected' or 'is rejected', the subject not stated), his anger burns against them; a craftsman made it and it is not God, and it will be broken in pieces.",
+   "reason": "זָנַח in 8.5 is third person masculine singular perfect within first-person divine speech, so its subject is not stated; the old claim made YHWH the subject."
+  },
+  {
+   "op": "set",
+   "id": "Hos.8.4a",
+   "field": "ambiguity",
+   "value": "The subject of יִכָּרֵת (Israel, the silver and gold, or each idol) is not specified; the subject of זָנַח in 8.5 is also unstated.",
+   "reason": "Records the open subject of זָנַח alongside the existing ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Hos.9.17a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Hosea",
+     "of": "Israel",
+     "ref": "Hos.9.17",
+     "note": "כִּי לֹא שָׁמְעוּ לוֹ: they did not listen to him"
+    }
+   ],
+   "reason": "Hosea's motive clause כִּי לֹא שָׁמְעוּ לוֹ is a verdict on Israel's conduct and should be recorded as an evaluation."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.1a",
+   "field": "claim",
+   "value": "Hosea states that Israel is a בּוֹקֵק vine ('luxuriant' or 'emptying') whose altars and pillars increased with its fruit and the goodness of its land; their heart is חָלַק ('divided' or 'smooth, false'), now they will bear guilt, and 'he' will break their altars and destroy their pillars.",
+   "reason": "The gloss renders חָלַק 'divided' while the old claim said 'false', בּוֹקֵק was resolved silently, and the referent of הוּא in 10.2 was supplied as YHWH; the claim now follows the wording and leaves these open."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.1a",
+   "field": "ambiguity",
+   "value": "בּוֹקֵק may mean 'luxuriant' or 'emptying, laid waste'; חָלַק לִבָּם may mean 'their heart is divided' or 'their heart is smooth (false)'; the referent of הוּא in 10.2 is not named.",
+   "reason": "These readings were resolved without disclosure; they are now recorded as open."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.5a",
+   "field": "claim",
+   "value": "Hosea states that Samaria's inhabitants dread for the calves of Beth-Aven, for its people mourn over it and its idol-priests יָגִילוּ ('exult' or 'tremble') over it, over its glory, which has gone into exile from it; it will be carried to Assyria as tribute to King Yareb, and Ephraim will be ashamed of its counsel.",
+   "reason": "The text says only the people mourn (אָבַל עָלָיו עַמּוֹ); of the priests it says וּכְמָרָיו עָלָיו יָגִילוּ, a verb normally meaning 'exult', which the old claim turned into 'mourn'. The text also reads the plural לְעֶגְלוֹת, 'calves'."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.5a",
+   "field": "ambiguity",
+   "value": "יָגִילוּ said of the idol-priests normally means 'rejoice, exult'; in a context of mourning it may be ironic or mean 'tremble, writhe'.",
+   "reason": "Records the open sense of יָגִילוּ, which the claim now quotes."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.7a",
+   "field": "gloss",
+   "value": "Samaria's king is cut off like foam on the face of the waters ... and they will say to the mountains, Cover us, and to the hills, Fall on us",
+   "reason": "The gloss rendered קֶצֶף 'twig' while the claim said 'foam'; the entry is made consistent, and the alternative sense is recorded as an ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.7a",
+   "field": "ambiguity",
+   "value": "קֶצֶף may mean 'foam' or 'twig, splinter'; the text does not determine which.",
+   "reason": "The two senses of קֶצֶף underlay the inconsistency between gloss and claim and are now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.13a",
+   "field": "claim",
+   "value": "YHWH states that Israel has plowed wickedness and reaped injustice because it trusted in its way and its many warriors; tumult will rise and its fortresses be destroyed as Shalman destroyed Beth-Arbel, mothers dashed with children; so Bethel has done to them for their great evil, and at dawn Israel's king will be cut off.",
+   "reason": "כָּכָה עָשָׂה לָכֶם בֵּית־אֵל uses the perfect עָשָׂה, 'so Bethel has done to you'; the old claim rendered it as future."
+  },
+  {
+   "op": "set",
+   "id": "Hos.10.13a",
+   "field": "ambiguity",
+   "value": "Shalman and the destruction of Beth-Arbel are not otherwise identified in the text. Hos 10.13-15 contain no divine first person; the speaker is taken as YHWH because the second-person address continues the speech of 10.9-12, which has divine first person (10.10 בְּאַוָּתִי, 10.11 וַאֲנִי עָבַרְתִּי).",
+   "reason": "The speaker typing god is kept for consistency with the neighbouring entries of the same speech (10.9a, 10.11a), but the absence of divine first person in 10.13-15 is now disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Hos.11.10a",
+   "field": "claim",
+   "value": "It is declared that they will follow YHWH, who will roar like a lion; when he roars, children will come trembling from the west, like a bird from Egypt and a dove from the land of Assyria, and YHWH will settle them in their homes.",
+   "reason": "The text has bare בָנִים, 'children'; the old claim added 'his'."
+  },
+  {
+   "op": "rmlink",
+   "id": "Hos.12.10a",
+   "ref": "Lev.23.42",
+   "reason": "Lev 23.42 has בַּסֻּכֹּת תֵּשְׁבוּ, Hosea בָאֳהָלִים … כִּימֵי מוֹעֵד; the passages share only the common verb ישׁב and the theme of a festival, and Hosea does not name booths."
+  },
+  {
+   "op": "set",
+   "id": "Hos.12.10a",
+   "field": "claim",
+   "value": "YHWH identifies himself as Israel's God since the land of Egypt, says he will again make Israel dwell in tents as in the days of the appointed feast, and states that he spoke to the prophets, multiplied visions and gave likenesses by the hand of the prophets.",
+   "reason": "The text reads וְדִבַּרְתִּי עַל־הַנְּבִיאִים, which the entry's own gloss renders 'to the prophets'; 'through the prophets' belongs to the separate phrase וּבְיַד הַנְּבִיאִים."
+  },
+  {
+   "op": "set",
+   "id": "Hos.12.12a",
+   "field": "claim",
+   "value": "It is declared that if Gilead is iniquity, surely they have become worthless; in Gilgal they sacrifice bulls, and their altars too are like stone heaps on the furrows of the field.",
+   "reason": "The text opens with the conditional אִם־גִּלְעָד אָוֶן, as the entry's gloss and form record; the old claim stated it as an assertion and added a future 'will become' that the nominal clause does not have."
+  },
+  {
+   "op": "renote",
+   "id": "Hos.13.4a",
+   "ref": "Deut.8.14",
+   "note": "Deut 8.14 וְרָם לְבָבֶךָ וְשָׁכַחְתָּ; Hos 13.6 וַיָּרָם לִבָּם … שְׁכֵחוּנִי (shared roots רום and שׁכח, with לֵב/לֵבָב)",
+   "reason": "וְשָׂבָעְתָּ stands in Deut 8.12, not 8.14; the note now quotes only the cited verse and gives the Hosea forms."
+  },
+  {
+   "op": "set",
+   "id": "Hos.13.4a",
+   "field": "flag",
+   "value": {
+    "reason": "the Greek expansion of 13.4 with a creation clause (versional reading recalled, not checked against an edition of the Greek); unverified"
+   },
+   "reason": "The divergence field records versional readings reported from memory and marked unverified, but the flag was left null; an unverified textual claim must carry a flag."
+  },
+  {
+   "op": "set",
+   "id": "Hos.12.15a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Hosea",
+     "of": "Ephraim",
+     "ref": "Hos.12.15",
+     "note": "הִכְעִיס אֶפְרַיִם תַּמְרוּרִים: Ephraim has provoked bitterly"
+    }
+   ],
+   "reason": "Hosea's statement הִכְעִיס אֶפְרַיִם תַּמְרוּרִים is a verdict on Ephraim and was not recorded as an evaluation, unlike the parallel verdicts in the unit."
+  },
+  {
+   "op": "set",
+   "id": "Hos.13.1a",
+   "field": "claim",
+   "value": "It is declared that when Ephraim spoke there was trembling and he was exalted in Israel, but he incurred guilt through Baal and died; now they sin more, making molten images of their silver, all craftsmen's work, and of them it is said, 'sacrificers of men kiss calves'; therefore they will vanish like morning cloud, dew, chaff and smoke.",
+   "reason": "Hos 13.2 introduces זֹבְחֵי אָדָם עֲגָלִים יִשָּׁקוּן with הֵם אֹמְרִים, a reported saying, which the old claim stated as a direct assertion; 'feared' for רְתֵת is replaced by the text's 'trembling'."
+  },
+  {
+   "op": "set",
+   "id": "Hos.13.1a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Hosea",
+     "of": "Ephraim",
+     "ref": "Hos.13.2",
+     "note": "וְעַתָּה יוֹסִפוּ לַחֲטֹא: now they sin more and more"
+    }
+   ],
+   "reason": "The verdict וְעַתָּה יוֹסִפוּ לַחֲטֹא evaluates Ephraim's conduct and was not recorded."
+  },
+  {
+   "op": "renote",
+   "id": "Hos.5.10a",
+   "ref": "Deut.19.14",
+   "note": "Deut 19.14 לֹא תַסִּיג גְּבוּל רֵעֲךָ; Hos 5.10 כְּמַסִּיגֵי גְּבוּל (shared root נסג with the same object גְּבוּל)",
+   "reason": "The root string סוג stands in neither verse; the forms are תַסִּיג and מַסִּיגֵי, both of the root נסג with the object גְּבוּל. The link is kept with the actual forms quoted."
+  },
+  {
+   "op": "renote",
+   "id": "Hos.14.5a",
+   "ref": "Hos.11.7",
+   "note": "11.7 תְלוּאִים לִמְשׁוּבָתִי; 14.5 אֶרְפָּא מְשׁוּבָתָם (shared root, the noun מְשׁוּבָה)",
+   "reason": "The lexical form מְשׁוּבָה stands in neither verse; 11.7 reads לִמְשׁוּבָתִי and 14.5 מְשׁוּבָתָם. The link is kept with the actual forms quoted."
+  }
+ ],
+ "unitemised": []
+}

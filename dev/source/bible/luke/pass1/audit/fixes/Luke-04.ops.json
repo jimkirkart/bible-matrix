@@ -1,0 +1,189 @@
+{
+ "unit": "Luke-04",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Luke.16.10a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "Ὁ πιστὸς ἐν ἐλαχίστῳ καὶ ἐν πολλῷ πιστός ἐστιν,",
+    "note": "Superlative ἐλαχίστῳ: faithfulness in the very least is set against faithfulness in much."
+   },
+   "reason": "The superlative ἐλαχίστῳ stands, but the note also set 'the true' over unrighteous mammon, which 16:11 states as a conditional question without comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.16.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "The saying sets human esteem against God's judgement as a reversal without comparative or superlative wording; the ranking was the analyst's inference."
+  },
+  {
+   "op": "set",
+   "id": "Luke.16.29a",
+   "field": "priority",
+   "value": null,
+   "reason": "The verse is a conditional (Εἰ … οὐδ’ ἐάν) without comparative wording; 'decisive over' was the analyst's inference."
+  },
+  {
+   "op": "set",
+   "id": "Luke.17.22a",
+   "field": "priority",
+   "value": null,
+   "reason": "πρῶτον is a sequence word ('first'); it is not comparative wording and is not recorded as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Luke.17.22a",
+   "field": "divergence",
+   "value": "17.24: ἐν τῇ ἡμέρᾳ αὐτοῦ is absent from some early manuscripts; SBLGNT prints it and marks the variant in the apparatus.",
+   "reason": "The former wording ('includes it within brackets of the apparatus') described the edition inaccurately; the variant itself stands."
+  },
+  {
+   "op": "set",
+   "id": "Luke.17.22a",
+   "field": "flag",
+   "value": {
+    "reason": "Variant at 17.24 unverified."
+   },
+   "reason": "The flag now names the variant it concerns."
+  },
+  {
+   "op": "set",
+   "id": "Luke.18.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "οὐδεὶς ἀγαθὸς εἰ μὴ εἷς ὁ θεός is an exclusive statement with εἰ μή; it contains no comparative or superlative wording."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.18.18a",
+   "ref": "Exod.20.12",
+   "note": "Luke 'Τίμα τὸν πατέρα σου καὶ τὴν μητέρα' agrees verbatim with the Greek OT (Swete) 'Τίμα τὸν πατέρα σου καὶ τὴν μητέρα'; Hebrew 'כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.18.18a",
+   "ref": "Exod.20.13",
+   "note": "Luke 'Μὴ φονεύσῃς'; Hebrew 'לֹא תִּרְצָח'; Greek OT (Swete, Exod 20:15) 'Οὐ φονεύσεις'. Luke uses μή with the subjunctive, the Greek OT οὐ with the future. In Swete the Exodus order is adultery, theft, murder; Luke follows neither that order nor the Hebrew.",
+   "reason": "The former note quoted four Hebrew prohibitions under a link to Exod 20:13, which holds only the prohibition of murder; the note now quotes that verse, and the Greek, checked in the Septuagint of Swete (where it is numbered 20:15), is quoted as printed."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.18.18a",
+   "ref": "Deut.5.17",
+   "note": "Luke 'Μὴ μοιχεύσῃς, Μὴ φονεύσῃς, Μὴ κλέψῃς, Μὴ ψευδομαρτυρήσῃς'; Hebrew 'לֹא תִּרְצָח' (murder first); Greek OT (Swete) Deut 5:17-20 'Οὐ μοιχεύσεις', 'Οὐ φονεύσεις', 'Οὐ κλέψεις', 'Οὐ ψευδομαρτυρήσεις'. Luke's order agrees with the Greek OT of Deuteronomy, not with the Hebrew.",
+   "reason": "The former note referred to an order comparison recalled from memory; the order has now been checked in the Hebrew and in the Septuagint of Swete and is stated."
+  },
+  {
+   "op": "set",
+   "id": "Luke.18.18a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the quotation comparison with the Hebrew and the Greek OT, has now been checked."
+  },
+  {
+   "op": "set",
+   "id": "Luke.18.24a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "εὐκοπώτερον γάρ ἐστιν κάμηλον διὰ ⸂τρήματος βελόνης⸃ εἰσελθεῖν ἢ πλούσιον εἰς τὴν βασιλείαν τοῦ θεοῦ εἰσελθεῖν.",
+    "note": "Comparative: it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God."
+   },
+   "reason": "The comparative εὐκοπώτερον … ἤ stands; the note also ranked 18:27, which sets possible against impossible without comparative wording."
+  },
+  {
+   "op": "set",
+   "id": "Luke.18.35a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "πολλῷ μᾶλλον ἔκραζεν",
+    "note": "Comparative: rebuked, the blind man cried out all the more."
+   },
+   "reason": "πολλῷ μᾶλλον is comparative wording and is recorded as the unit records other comparatives."
+  },
+  {
+   "op": "set",
+   "id": "Luke.19.15a",
+   "field": "priority",
+   "value": null,
+   "reason": "Rewards graded by number (ten cities, five cities) involve no comparative or superlative wording; the note itself called this a gradation."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.20.13a",
+   "ref": "Luke.9.35",
+   "note": "Shared wording: 'τὸν υἱόν μου τὸν ἀγαπητόν' (20:13) and 'ὁ υἱός μου ὁ ἐκλελεγμένος' (9:35); the epithet differs.",
+   "reason": "The note stated only the common phrase; both forms are now quoted and the differing epithet is stated."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.20.17a",
+   "ref": "Ps.118.22",
+   "note": "Luke 'Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας' agrees verbatim with the Greek OT (Swete, Ps 117:22) 'λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας'; Hebrew 'אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there. The verse is numbered 117:22 in Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.20.17a",
+   "ref": "Isa.8.14",
+   "note": "Shared root and lemma: Luke 20:18 'πᾶς ὁ πεσὼν ἐπ’ ἐκεῖνον τὸν λίθον'; Greek OT (Swete) 'λίθου προσκόμματι' … 'πέτρας πτώματι', where the stone is denied ('οὐχ ὡς'); Hebrew 'וּלְאֶבֶן נֶגֶף'. Unmarked.",
+   "reason": "The note called the echo thematic-verbal without quoting the Greek; the forms are now quoted from the Septuagint of Swete, with the shared root of falling and the negation in the Greek OT stated."
+  },
+  {
+   "op": "retarget",
+   "id": "Luke.20.17a",
+   "ref": "Dan.2.34",
+   "new": "Dan.2.44",
+   "note": "Shared lemma: Luke 20:18 'λικμήσει αὐτόν'; Theodotion (Swete) Dan 2:44 'λεπτυνεῖ καὶ λικμήσει πάσας τὰς βασιλείας'; Aramaic 'תַּדִּק וְתָסֵיף'. The stone itself is described at 2:34 and 2:45, where Theodotion has 'ἐλέπτυνεν'. Unmarked.",
+   "reason": "The note grounded λικμήσει in Dan 2:44 while the link pointed to 2:34, which lacks the verb; the link is retargeted to the verse that holds the shared word, checked in Theodotion as printed by Swete."
+  },
+  {
+   "op": "set",
+   "id": "Luke.20.17a",
+   "field": "flag",
+   "value": {
+    "reason": "The 20:18 echoes of Isa 8:14 and Dan 2:44 rest on shared lemmas and are unmarked by a citation formula."
+   },
+   "reason": "The Psalm quotation and the Isaiah and Daniel wording have now been checked in the Septuagint of Swete and in Theodotion; the unmarked character of the echoes remains."
+  },
+  {
+   "op": "set",
+   "id": "Luke.21.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "πλεῖον πάντων ἔβαλεν",
+    "note": "Comparative: the widow put in more than all of them."
+   },
+   "reason": "The comparative πλεῖον πάντων stands; 'measured by what remained to each' was an interpretation beyond the stated ground."
+  },
+  {
+   "op": "retarget",
+   "id": "Luke.17.26a",
+   "ref": "Gen.7.23",
+   "new": "Gen.7.17",
+   "note": "Luke 'ἦλθεν ὁ κατακλυσμὸς'; Greek OT (Swete) 'Καὶ ἐγένετο ὁ κατακλυσμὸς ἐπὶ τῆς γῆς'; Hebrew 'וַיְהִי הַמַּבּוּל'.",
+   "reason": "Gen 7:23 holds neither the flood word nor wording shared with Luke 17:27 (its verb is ἐξήλειψεν, not ἀπώλεσεν); the link is moved to Gen 7:17, where the shared noun stands, checked in the Hebrew and in the Septuagint of Swete."
+  },
+  {
+   "op": "renote",
+   "id": "Luke.17.26a",
+   "ref": "Gen.7.7",
+   "note": "Luke 'εἰσῆλθεν Νῶε εἰς τὴν κιβωτόν'; Greek OT (Swete) 'εἰσῆλθεν δὲ Νῶε' … 'εἰς τὴν κιβωτὸν'; Hebrew 'וַיָּבֹא נֹחַ' … 'אֶל־הַתֵּבָה'.",
+   "reason": "The Greek wording, formerly marked unverified, has been checked in the Septuagint of Swete and is quoted as printed there."
+  },
+  {
+   "op": "set",
+   "id": "Luke.17.26a",
+   "field": "flag",
+   "value": null,
+   "reason": "The only flagged matter, the wording comparison with Genesis, has now been checked in the Hebrew and in the Septuagint of Swete."
+  }
+ ],
+ "unitemised": []
+}

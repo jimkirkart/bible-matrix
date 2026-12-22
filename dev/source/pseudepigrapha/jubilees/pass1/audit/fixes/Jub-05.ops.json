@@ -1,0 +1,537 @@
+{
+ "unit": "Jub-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Jub.40.1a",
+   "field": "priority",
+   "value": null,
+   "reason": "'such a famine as has not been in all the land' contains no comparative or superlative word; it states that the famine is unprecedented."
+  },
+  {
+   "op": "set",
+   "id": "Jub.40.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The claim is framed as the narrator's report and the range mixes narration with quoted speech; such entries are typed by the narrating voice elsewhere in Jubilees (e.g. Jub.38.1a), so the speaker is typed narrator, named 'angel of the presence', and the quoted speaker is named in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.40.5a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The claim is framed as the narrator's report and the range mixes narration with quoted speech; such entries are typed by the narrating voice elsewhere in Jubilees (e.g. Jub.38.1a), so the speaker is typed narrator, named 'angel of the presence', and the quoted speaker is named in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.9a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The claim is framed as the narrator's report and the range mixes narration with quoted speech; such entries are typed by the narrating voice elsewhere in Jubilees (e.g. Jub.38.1a), so the speaker is typed narrator, named 'angel of the presence', and the quoted speaker is named in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.43.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The claim is framed as the narrator's report and the range mixes narration with quoted speech; such entries are typed by the narrating voice elsewhere in Jubilees (e.g. Jub.38.1a), so the speaker is typed narrator, named 'angel of the presence', and the quoted speaker is named in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.45.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "The claim is framed as the narrator's report and the range mixes narration with quoted speech; such entries are typed by the narrating voice elsewhere in Jubilees (e.g. Jub.38.1a), so the speaker is typed narrator, named 'angel of the presence', and the quoted speaker is named in the claim."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.11a",
+   "field": "divergence",
+   "value": "Gen 46:15 totals Leah's line as thirty-three ('שְׁלֹשִׁים וְשָׁלֹשׁ'); Jubilees gives twenty-nine, or thirty with Jacob (44.18). Genesis also leaves Er and Onan, who died in Canaan, out of its count (46:12); the difference in the list is that Jubilees gives Judah's sons as Shela, Perez and Zerah only (44.15), without Perez's sons Hezron and Hamul ('חֶצְרוֹן וְחָמוּל', Gen 46:12).",
+   "reason": "The explanation by the omission of Er and Onan was wrong, since Gen 46:12 also excludes them; the actual difference, checked against both texts as printed, is the absence of Hezron and Hamul from Jub 44.15."
+  },
+  {
+   "op": "set",
+   "id": "Jub.43.17a",
+   "field": "divergence",
+   "value": null,
+   "reason": "The field recorded an agreement with Gen 45:6, not a divergence."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.5a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "he was stronger than he",
+    "note": "comparative: the new king of Egypt is said to be 'stronger than he' (46.7)."
+   },
+   "reason": "46.7 'he was stronger than he' is a comparative and was not recorded."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jub.48.5a",
+   "ref": "Ps.105.29",
+   "reason": "Ps 105:29 ('הָפַךְ אֶת־מֵימֵיהֶם לְדָם') shares no quoted wording with Jub 48.5; the 'plague sequence' link was thematic."
+  },
+  {
+   "op": "rmlink",
+   "id": "Jub.39.5a",
+   "ref": "Lev.20.10",
+   "reason": "Jub 39.5-8 shares the subject of adultery with Lev 20:10 but none of its wording ('מוֹת־יוּמַת הַנֹּאֵף וְהַנֹּאָפֶת'), and the text draws no connection to it."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.8a",
+   "field": "claim",
+   "value": "The narrator states that Tamar, veiled at the gate on the way to Timnah, was taken by Judah for a harlot, received his ring, necklace and staff as pledge, conceived, could not be found by his Adullamite shepherd, Judah saying 'Let her keep (them) lest we become a cause of derision'; after three months she was reported pregnant by whoredom.",
+   "reason": "The claim omitted Judah's words in 41.16."
+  },
+  {
+   "op": "set",
+   "id": "Jub.48.15a",
+   "field": "claim",
+   "value": "The angel states that Mastema was bound from the fourteenth to the eighteenth so he could not accuse Israel, loosed on the nineteenth to help the Egyptians pursue, and that 'he' (Mastema or the Lord; the subject is not explicit) hardened their hearts, and that this was the Lord's device to smite Egypt and cast them into the sea.",
+   "reason": "The entry's own ambiguity states that the subject of 'he hardened their hearts' (48.17) is not explicit; the claim had assigned it to Mastema."
+  },
+  {
+   "op": "set",
+   "id": "Jub.38.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.39.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.39.5a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.39.9a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.39.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.39.14a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.40.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.40.10a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.40.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.6a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.41.21a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.4a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.15a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.20a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.42.25a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.43.14a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.43.21a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.11a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.19a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.23a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.27a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.44.33a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.45.6a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.45.9a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.45.13a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.45.16a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.1a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.3a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.5a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.8a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  },
+  {
+   "op": "set",
+   "id": "Jub.46.12a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": "angel of the presence",
+    "mediator": null
+   },
+   "reason": "Narrative report by the book's narrating angel is typed narrator, named 'angel of the presence', as in Jub.10.1a-34.20a; it had been typed other_being 'angel of the presence (narrating voice)'. The angel's direct address to Moses (47.1a-50.13a) remains other_being."
+  }
+ ],
+ "unitemised": []
+}

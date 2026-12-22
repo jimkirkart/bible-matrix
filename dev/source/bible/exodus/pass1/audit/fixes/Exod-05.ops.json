@@ -1,0 +1,232 @@
+{
+ "unit": "Exod-05",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Exod.24.15a",
+   "field": "flag",
+   "value": {
+    "reason": "The object of וַיְכַסֵּהוּ (24:16, 'covered it' or 'covered him') is not stated, and the subject of וַיִּקְרָא in 24:16 is not named."
+   },
+   "reason": "The flag said the subject of וַיְכַסֵּהוּ is unnamed, but הֶעָנָן is its explicit subject; only the object is open."
+  },
+  {
+   "op": "set",
+   "id": "Exod.24.15a",
+   "field": "claim",
+   "value": "The narrator states that the cloud covered the mountain, the glory of YHWH dwelt on Mount Sinai and the cloud covered it six days; on the seventh day he (the subject of וַיִּקְרָא is not named) called to Moses from the midst of the cloud, and the glory of YHWH looked to Israel like consuming fire on the summit.",
+   "reason": "The claim supplied YHWH as the subject of וַיִּקְרָא, which the text leaves unnamed and the entry's own flag declares open."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.25.17a",
+   "ref": "Gen.3.24",
+   "reason": "Gen 3:24 and Exod 25:18-20 share only the common noun הַכְּרֻבִים, and the text draws no connection between the cherubim of Eden and those of the kapporet; the link rested on theme."
+  },
+  {
+   "op": "set",
+   "id": "Exod.25.21a",
+   "field": "purposes",
+   "value": [],
+   "reason": "וְנוֹעַדְתִּי לְךָ שָׁם וְדִבַּרְתִּי אִתְּךָ is a first-person promise in weqatal, not a purpose construction; nothing in 25:21-22 states a purpose."
+  },
+  {
+   "op": "set",
+   "id": "Exod.28.6a",
+   "field": "claim",
+   "value": "YHWH prescribes an ephod of gold and coloured linen with shoulder-pieces and band, and two onyx stones engraved like seals with the names of Israel's sons, six on each according to their births (כְּתוֹלְדֹתָם), set in gold on the shoulders as stones of remembrance which Aaron carries before YHWH; with gold settings and twisted chains.",
+   "reason": "The claim said 'in birth order', while כְּתוֹלְדֹתָם does not specify the order, as the entry's own flag states."
+  },
+  {
+   "op": "set",
+   "id": "Exod.28.15a",
+   "field": "form",
+   "value": {
+    "label": "construction prescription",
+    "criterion": "weʿasita / weqatal chain specifying materials and measurements, with a list of stones in 28:17-20"
+   },
+   "reason": "The unit is a weqatal construction prescription (וְעָשִׂיתָ … וּמִלֵּאתָ); only 28:17-20 is a list, so the label 'list' described a part as the whole."
+  },
+  {
+   "op": "set",
+   "id": "Exod.31.6a",
+   "field": "form",
+   "value": {
+    "label": "direct speech (divine announcement)",
+    "criterion": "first-person qatal נָתַתִּי with weqatal וְעָשׂוּ, followed by a list of items in 31:7-11"
+   },
+   "reason": "Exod 31:6 is a first-person divine statement with weqatal; the list is only 31:7-11, so the label 'list' described a part as the whole."
+  },
+  {
+   "op": "set",
+   "id": "Exod.30.11a",
+   "field": "priority",
+   "value": null,
+   "reason": "The note itself states that הֶעָשִׁיר לֹא־יַרְבֶּה וְהַדַּל לֹא יַמְעִיט excludes ranking: rich and poor pay the same. An equality is not a ranking."
+  },
+  {
+   "op": "rmlink",
+   "id": "Exod.30.11a",
+   "ref": "2Sam.24.15",
+   "reason": "2 Sam 24:15 (וַיִּתֵּן יְהוָה דֶּבֶר) shares no wording with Exod 30:12 (נֶגֶף), and the text draws no connection between the census law and David's census; the link rested on theme."
+  },
+  {
+   "op": "set",
+   "id": "Exod.30.22a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "וְהָיוּ קֹדֶשׁ קָדָשִׁים",
+    "note": "Superlative construct: the anointed items become 'most holy' (קֹדֶשׁ קָדָשִׁים)."
+   },
+   "reason": "בְּשָׂמִים רֹאשׁ ('choice spices') compares with nothing and is removed from the ranking; the superlative construct קֹדֶשׁ קָדָשִׁים is superlative wording and is kept, without the note's 'foremost'."
+  },
+  {
+   "op": "retype",
+   "id": "Exod.31.1a",
+   "ref": "Exod.35.30",
+   "type": "repetition",
+   "reason": "Exod 35:30 is Moses' near-verbatim repetition of YHWH's announcement to the people, not a fulfilment that the text marks."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.1a",
+   "field": "speaker",
+   "value": {
+    "type": "collective",
+    "name": "the people",
+    "mediator": null
+   },
+   "reason": "The speech is the people's voice as a body (וַיִּקָּהֵל הָעָם … וַיֹּאמְרוּ); the schema's type collective fits group speech better than human."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.32.4a",
+   "ref": "Exod.20.2",
+   "note": "אֱלֹהֶיךָ … אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם (20:2) / אֱלֹהֶיךָ יִשְׂרָאֵל אֲשֶׁר הֶעֱלוּךָ מֵאֶרֶץ מִצְרָיִם (32:4)",
+   "reason": "The note's 'transferred to the calf' was the analyst's interpretation and quoted only one side; the note now quotes the wording both verses share (אֱלֹהֶיךָ … אֲשֶׁר … מֵאֶרֶץ מִצְרַיִם)."
+  },
+  {
+   "op": "retarget",
+   "id": "Exod.32.4a",
+   "ref": "Exod.20.4",
+   "new": "Exod.20.23",
+   "note": "shared root: לֹא תַעֲשׂוּן אִתִּי אֱלֹהֵי כֶסֶף וֵאלֹהֵי זָהָב לֹא תַעֲשׂוּ לָכֶם (20:23) / וַיַּעֲשֵׂהוּ עֵגֶל מַסֵּכָה … אֵלֶּה אֱלֹהֶיךָ (32:4)",
+   "reason": "The quoted wording לֹא תַעֲשׂוּ stands in Exod 20:23, not 20:4 (which has לֹא תַעֲשֶׂה־לְךָ פֶסֶל), as the note itself conceded; the link is moved to 20:23 and quotes the forms that share עשׂה with אֱלֹהִים."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.11a",
+   "field": "purposes",
+   "value": [],
+   "reason": "לָמָּה יֹאמְרוּ מִצְרַיִם is a rhetorical question, not a purpose construction; nothing in the excerpt is a purpose clause."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.21a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "Aaron",
+     "ref": "Exod.32.21",
+     "note": "Moses charges Aaron: כִּי־הֵבֵאתָ עָלָיו חֲטָאָה גְדֹלָה."
+    },
+    {
+     "evaluator": "Aaron",
+     "of": "the people",
+     "ref": "Exod.32.22",
+     "note": "Aaron says of the people: כִּי בְרָע הוּא."
+    }
+   ],
+   "reason": "The passage contains two explicit verdicts, Moses' on Aaron and Aaron's on the people, which were not recorded; the recorded evaluation was inferred from narrator statements and conceded that it had no verdict word."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.21a",
+   "field": "flag",
+   "value": null,
+   "reason": "The flag concerned only the inferred evaluation, now replaced by the explicit verdicts of the passage."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.32.21a",
+   "ref": "Exod.32.4",
+   "note": "עֵגֶל מַסֵּכָה (32:4) / הָעֵגֶל הַזֶּה (32:24)",
+   "reason": "The note paired וַיָּצַר with וַיֵּצֵא, which are different words, and set the narrator against Aaron by the analyst's inference; it now quotes the noun both verses share."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.25a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "narrator",
+     "of": "Aaron",
+     "ref": "Exod.32.25",
+     "note": "The narrator states that Aaron had let the people loose (כִּי־פְרָעֹה אַהֲרֹן לְשִׁמְצָה בְּקָמֵיהֶם)."
+    }
+   ],
+   "reason": "The narrator explicitly assigns the people's unrestrained state to Aaron; the verdict was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.26a",
+   "field": "speaker",
+   "value": {
+    "type": "god",
+    "name": "YHWH",
+    "mediator": "Moses"
+   },
+   "reason": "The entry's command is relayed by Moses with the messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל (32:27); messenger-formula speech is typed god with the relaying prophet as mediator. The flag on the unnarrated command remains."
+  },
+  {
+   "op": "renote",
+   "id": "Exod.32.33a",
+   "ref": "Exod.32.32",
+   "note": "shared root: מְחֵנִי נָא מִסִּפְרְךָ (32:32) / אֶמְחֶנּוּ מִסִּפְרִי (32:33)",
+   "reason": "The note included the unpointed root מחה, which stands in neither verse; it now quotes the actual forms only."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.30a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "the people",
+     "ref": "Exod.32.30",
+     "note": "Moses tells the people: אַתֶּם חֲטָאתֶם חֲטָאָה גְדֹלָה."
+    }
+   ],
+   "reason": "Moses' explicit verdict on the people stands in the excerpt and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.31a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "Moses",
+     "of": "the people",
+     "ref": "Exod.32.31",
+     "note": "Moses confesses to YHWH: חָטָא הָעָם הַזֶּה חֲטָאָה גְדֹלָה וַיַּעֲשׂוּ לָהֶם אֱלֹהֵי זָהָב."
+    }
+   ],
+   "reason": "Moses' explicit verdict on the people stands in the excerpt and was not recorded in the evaluations."
+  },
+  {
+   "op": "set",
+   "id": "Exod.32.31a",
+   "field": "gloss",
+   "value": "Alas, this people has sinned a great sin … and now, if you will bear their sin — and if not, blot me, please, out of your book which you have written",
+   "reason": "The gloss translated 'and made for themselves gods of gold' (וַיַּעֲשׂוּ לָהֶם אֱלֹהֵי זָהָב), words that stand outside the recorded excerpt; the gloss now follows the excerpt, with the ellipsis the excerpt has."
+  }
+ ],
+ "unitemised": [
+  {
+   "id": "Exod.33.12a",
+   "reason": "Re-examined against 33:12-13: heb, gloss, claim, speaker, purposes (לְמַעַן אֶמְצָא־חֵן) and the link to 33:17 are accurate, and the flag discloses that the cited divine statement was not previously narrated. The setting is marked as inferred from context. No fault was found to correct."
+  }
+ ]
+}

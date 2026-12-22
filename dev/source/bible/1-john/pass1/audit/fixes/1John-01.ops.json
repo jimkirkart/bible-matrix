@@ -1,0 +1,106 @@
+{
+ "unit": "1John-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "1John.2.3a",
+   "field": "claim",
+   "value": "The writer states that keeping his commandments is how 'we' know that they know him; whoever claims to know him without keeping them is a liar, whoever keeps his word has the love of God perfected in him, and whoever claims to abide in him ought to walk as that one walked.",
+   "reason": "ἡ ἀγάπη τοῦ θεοῦ may be God's love or love for God; 'God's love' resolved the genitive."
+  },
+  {
+   "op": "set",
+   "id": "1John.2.3a",
+   "field": "ambiguity",
+   "value": "ἡ ἀγάπη τοῦ θεοῦ (2:5) may be subjective (God's love) or objective (love for God).",
+   "reason": "The subjective/objective genitive was resolved without disclosure."
+  },
+  {
+   "op": "set",
+   "id": "1John.2.18a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἀλλ’ ἵνα φανερωθῶσιν ὅτι οὐκ εἰσὶν πάντες ἐξ ἡμῶν",
+     "gloss": "but so that it might be made manifest that not all are from us",
+     "class": "purpose",
+     "who": "unstated (elliptical clause; no agent is named)"
+    }
+   ],
+   "reason": "The text names no agent of the elliptical ἵνα; 'divine or providential purpose implied' went beyond the text."
+  },
+  {
+   "op": "set",
+   "id": "1John.2.18a",
+   "field": "evaluations",
+   "value": [
+    {
+     "evaluator": "the writer",
+     "of": "those who went out",
+     "ref": "1John.2.19",
+     "note": "ἐξ ἡμῶν ἐξῆλθαν, ἀλλ’ οὐκ ἦσαν ἐξ ἡμῶν: they went out from 'us' but were not of 'us' (set beside the many antichrists of 2:18 without being explicitly so labelled)"
+    }
+   ],
+   "reason": "The text juxtaposes those who went out with the many antichrists but does not explicitly call them antichrists."
+  },
+  {
+   "op": "set",
+   "id": "1John.2.28a",
+   "field": "claim",
+   "value": "The writer commands the readers to abide in him so that, if he appears, 'we' may have confidence and not be ashamed before him at his coming, and states that if they know that he is righteous, they know that everyone who does righteousness has been born of him.",
+   "reason": "The text has conditionals, ἐὰν φανερωθῇ and ἐὰν εἰδῆτε ὅτι δίκαιός ἐστιν, as the gloss renders them; the claim had 'when he appears' and 'since he is righteous'."
+  },
+  {
+   "op": "set",
+   "id": "1John.3.9a",
+   "field": "claim",
+   "value": "The writer states that whoever is born of God does not do sin and cannot sin because his seed (σπέρμα αὐτοῦ) abides in him, and that the children of God and of the devil are distinguished by this: whoever does not do righteousness or love his brother is not of God.",
+   "reason": "The entry's own ambiguity field says whose seed is left open; the claim had resolved it to God's seed."
+  },
+  {
+   "op": "set",
+   "id": "1John.3.19a",
+   "field": "divergence",
+   "value": "Several words in 3.19-22 carry variant sigla (καὶ ἐν τούτῳ for ἐν τούτῳ; γνωσόμεθα vs γινώσκομεν; τὴν καρδίαν / τὰς καρδίας). Unverified.",
+   "reason": "The cited form 'γινωσκόμεθα' is not a known reading; the alternative to γνωσόμεθα is γινώσκομεν. The variant remains unverified."
+  },
+  {
+   "op": "renote",
+   "id": "1John.4.9a",
+   "ref": "John.3.16",
+   "note": "τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς … ἵνα ζήσωμεν (1 John 4:9) ~ τὸν υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων … ἔχῃ ζωὴν αἰώνιον (John 3:16): the only son given so that there be life. The sending εἰς τὸν κόσμον has its counterpart in John 3:17.",
+   "reason": "The note quoted εἰς τὸν κόσμον, which stands in John 3:17, not the cited John 3:16; it now quotes what stands in John 3:16."
+  },
+  {
+   "op": "set",
+   "id": "1John.4.19a",
+   "field": "priority",
+   "value": null,
+   "reason": "αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς uses 'first' of temporal sequence, not comparative wording, and does not qualify as a ranking."
+  },
+  {
+   "op": "set",
+   "id": "1John.5.1a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν",
+     "gloss": "that we keep his commandments",
+     "class": "content",
+     "who": "—"
+    }
+   ],
+   "reason": "The αὕτη ἐστίν … ἵνα formula giving what love of God consists in is classed 'content' in 1John.3.11a and 1John.3.23a; the class is aligned."
+  },
+  {
+   "op": "set",
+   "id": "1John.5.18a",
+   "field": "claim",
+   "value": "The writer lists what 'we' know: that whoever is born of God does not sin and the one born of God keeps him, and the evil one does not touch him; that they are of God and the whole world lies in the evil one; that the Son of God has come and given understanding to know the true one, in whom they are, in his son Jesus Christ; 'this one' is the true God and eternal life.",
+   "reason": "The Greek joins the clauses with coordinate καί (τηρεῖ αὐτόν, καὶ ὁ πονηρὸς οὐχ ἅπτεται αὐτοῦ); 'so that' added a purpose link the text does not state."
+  }
+ ],
+ "unitemised": []
+}

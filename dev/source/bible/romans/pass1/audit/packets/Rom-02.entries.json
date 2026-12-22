@@ -1,0 +1,4557 @@
+[
+{
+"id": "Rom.8.12a",
+"ref": "Rom.8.12",
+"end": "Rom.8.13",
+"heb": "ὀφειλέται ἐσμέν, οὐ τῇ σαρκὶ τοῦ κατὰ σάρκα ζῆν, εἰ γὰρ κατὰ σάρκα ζῆτε μέλλετε ἀποθνῄσκειν, εἰ δὲ πνεύματι τὰς πράξεις τοῦ σώματος θανατοῦτε, ζήσεσθε",
+"gloss": "we are debtors, not to the flesh, to live according to flesh; for if you live according to flesh you are about to die, but if by spirit you put to death the deeds of the body, you will live",
+"claim": "Paul states that the brothers are debtors, not to the flesh to live according to it; if they live according to the flesh they will die, but if by the spirit they put to death the deeds of the body they will live.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the brothers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "antithetic conditional sentences (εἰ … εἰ δέ)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"keyTerms": [
+{
+"lemma": "ὀφειλέτης",
+"gloss": "debtor"
+},
+{
+"lemma": "θανατόω",
+"gloss": "put to death"
+},
+{
+"lemma": "πρᾶξις",
+"gloss": "deed"
+}
+]
+},
+{
+"id": "Rom.8.14a",
+"ref": "Rom.8.14",
+"end": "Rom.8.17",
+"heb": "ὅσοι γὰρ πνεύματι θεοῦ ἄγονται, οὗτοι ⸂υἱοί εἰσιν θεοῦ … ἐλάβετε πνεῦμα υἱοθεσίας ἐν ᾧ κράζομεν· Αββα ὁ πατήρ … κληρονόμοι μὲν θεοῦ, συγκληρονόμοι δὲ Χριστοῦ, εἴπερ συμπάσχομεν ἵνα καὶ συνδοξασθῶμεν",
+"gloss": "for as many as are led by spirit of God, these are sons of God … you received a spirit of adoption in which we cry: Abba, Father … heirs of God, co-heirs with Christ, if indeed we suffer with him so that we may also be glorified with him",
+"claim": "Paul states that all led by God's spirit are sons of God; they did not receive a spirit of slavery leading again to fear but a spirit of adoption by which they cry 'Abba, Father'; the spirit itself witnesses with their spirit that they are God's children, and if children then heirs of God and co-heirs with Christ, if they suffer with him in order also to be glorified with him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature",
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "chain of γάρ statements ending in conditional and ἵνα clause"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ συνδοξασθῶμεν",
+"gloss": "so that we may also be glorified with him",
+"class": "purpose",
+"who": "the believers (in suffering with Christ)"
+}
+],
+"ambiguity": "Whether the ἵνα clause states the believers' purpose or God's intended outcome is left open.",
+"keyTerms": [
+{
+"lemma": "υἱοθεσία",
+"gloss": "adoption"
+},
+{
+"lemma": "Αββα",
+"gloss": "Abba (father)"
+},
+{
+"lemma": "κληρονόμος",
+"gloss": "heir"
+},
+{
+"lemma": "συνδοξάζω",
+"gloss": "glorify with"
+}
+]
+},
+{
+"id": "Rom.8.18a",
+"ref": "Rom.8.18",
+"end": "Rom.8.22",
+"heb": "Λογίζομαι γὰρ ὅτι οὐκ ἄξια τὰ παθήματα τοῦ νῦν καιροῦ πρὸς τὴν μέλλουσαν δόξαν ἀποκαλυφθῆναι εἰς ἡμᾶς … ὅτι καὶ αὐτὴ ἡ κτίσις ἐλευθερωθήσεται ἀπὸ τῆς δουλείας τῆς φθορᾶς … πᾶσα ἡ κτίσις συστενάζει καὶ συνωδίνει ἄχρι τοῦ νῦν",
+"gloss": "for I reckon that the sufferings of the present time are not worthy in comparison to the coming glory to be revealed to us … that the creation itself also will be freed from the slavery of corruption … all the creation groans together and travails together until now",
+"claim": "Paul reckons that present sufferings are not worth comparing with the coming glory to be revealed; the creation eagerly awaits the revealing of God's sons, having been subjected to futility not willingly but because of the one who subjected it, in hope that it will be freed from slavery to corruption into the freedom of the glory of God's children; the whole creation groans and is in labour until now.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"reality",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person judgment (λογίζομαι) with personified creation"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "οὐκ ἄξια τὰ παθήματα τοῦ νῦν καιροῦ πρὸς τὴν μέλλουσαν δόξαν",
+"note": "Present sufferings are judged not worthy of comparison with the coming glory."
+},
+"links": [
+{
+"ref": "Gen.3.17",
+"type": "callback",
+"note": "creation subjected (ὑπετάγη) recalls the cursed ground of Gen 3:17 (unverified)",
+"to": [
+"Gen.3.17a"
+]
+}
+],
+"ambiguity": "'The one who subjected' (τὸν ὑποτάξαντα) is not named.",
+"flag": {
+"reason": "Gen 3:17 link is not made by shared wording and may be thematic only; recorded for review."
+},
+"keyTerms": [
+{
+"lemma": "κτίσις",
+"gloss": "creation"
+},
+{
+"lemma": "ματαιότης",
+"gloss": "futility"
+},
+{
+"lemma": "φθορά",
+"gloss": "corruption"
+},
+{
+"lemma": "συνωδίνω",
+"gloss": "travail together"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.8.18a -> Gen.3.17: ὑπετάγη"
+]
+},
+{
+"id": "Rom.8.23a",
+"ref": "Rom.8.23",
+"end": "Rom.8.25",
+"heb": "καὶ αὐτοὶ⸃ τὴν ἀπαρχὴν τοῦ πνεύματος ἔχοντες … αὐτοὶ ἐν ἑαυτοῖς στενάζομεν, υἱοθεσίαν ἀπεκδεχόμενοι τὴν ἀπολύτρωσιν τοῦ σώματος ἡμῶν. τῇ γὰρ ἐλπίδι ἐσώθημεν",
+"gloss": "also ourselves having the firstfruit of the spirit … we ourselves groan in ourselves, eagerly awaiting adoption, the redemption of our body; for in hope we were saved",
+"claim": "Paul states that 'we' who have the firstfruits of the spirit also groan inwardly, awaiting adoption, the redemption of their body; they were saved in hope, and hope that is seen is not hope, so they await with endurance what they do not see.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person plural statement with aphoristic definition of hope"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"keyTerms": [
+{
+"lemma": "ἀπαρχή",
+"gloss": "firstfruit"
+},
+{
+"lemma": "στενάζω",
+"gloss": "groan"
+},
+{
+"lemma": "ἀπολύτρωσις",
+"gloss": "redemption"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Rom.8.26a",
+"ref": "Rom.8.26",
+"end": "Rom.8.27",
+"heb": "τὸ πνεῦμα συναντιλαμβάνεται ⸂τῇ ἀσθενείᾳ⸃ ἡμῶν· τὸ γὰρ τί ⸀προσευξώμεθα καθὸ δεῖ οὐκ οἴδαμεν, ἀλλὰ αὐτὸ τὸ πνεῦμα ⸀ὑπερεντυγχάνει στεναγμοῖς ἀλαλήτοις … ὅτι κατὰ θεὸν ἐντυγχάνει ὑπὲρ ἁγίων",
+"gloss": "the spirit helps our weakness; for what we should pray as is necessary we do not know, but the spirit itself intercedes with unspoken groanings … that according to God it intercedes for holy ones",
+"claim": "Paul states that the spirit helps 'our' weakness, for they do not know what to pray as they ought, but the spirit itself intercedes with wordless groans; and the one who searches hearts knows the spirit's mind, because it intercedes for the holy ones according to God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "γάρ explanation of the spirit's activity"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"ambiguity": "'The one who searches the hearts' is not named (God implied).",
+"keyTerms": [
+{
+"lemma": "συναντιλαμβάνομαι",
+"gloss": "help"
+},
+{
+"lemma": "ὑπερεντυγχάνω",
+"gloss": "intercede"
+},
+{
+"lemma": "στεναγμός",
+"gloss": "groaning"
+},
+{
+"lemma": "ἐραυνάω",
+"gloss": "search"
+}
+]
+},
+{
+"id": "Rom.8.28a",
+"ref": "Rom.8.28",
+"end": "Rom.8.30",
+"heb": "τοῖς ἀγαπῶσι τὸν θεὸν πάντα ⸀συνεργεῖ εἰς ἀγαθόν … ὅτι οὓς προέγνω, καὶ προώρισεν συμμόρφους τῆς εἰκόνος τοῦ υἱοῦ αὐτοῦ, εἰς τὸ εἶναι αὐτὸν πρωτότοκον ἐν πολλοῖς ἀδελφοῖς … οὓς δὲ ἐδικαίωσεν, τούτους καὶ ἐδόξασεν",
+"gloss": "for those who love God all things work together for good … because whom he foreknew, he also predestined conformed to the image of his son, so that he is firstborn among many brothers … and whom he justified, these he also glorified",
+"claim": "Paul states that for those who love God, called according to purpose, all things work together for good, because those God foreknew he predestined to be conformed to the image of his son, so that the son would be firstborn among many brothers; those he predestined he called, those he called he justified, and those he justified he glorified.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "chain (climax) of relative clauses οὓς … τούτους καί"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ εἶναι αὐτὸν πρωτότοκον ἐν πολλοῖς ἀδελφοῖς",
+"gloss": "so that he is firstborn among many brothers",
+"class": "purpose",
+"who": "God"
+}
+],
+"divergence": "8.28: ⸀συνεργεῖ; some early manuscripts add ὁ θεός as subject (unverified).",
+"ambiguity": "The subject of συνεργεῖ (πάντα, or God) is not fixed by the text as printed.",
+"flag": {
+"reason": "Variant adding ὁ θεός in 8.28 recalled from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "πρόθεσις",
+"gloss": "purpose"
+},
+{
+"lemma": "προγινώσκω",
+"gloss": "foreknow"
+},
+{
+"lemma": "προορίζω",
+"gloss": "predestine"
+},
+{
+"lemma": "πρωτότοκος",
+"gloss": "firstborn"
+}
+]
+},
+{
+"id": "Rom.8.31a",
+"ref": "Rom.8.31",
+"end": "Rom.8.34",
+"heb": "εἰ ὁ θεὸς ὑπὲρ ἡμῶν, τίς καθ’ ἡμῶν; ὅς γε τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο … θεὸς ὁ δικαιῶν· τίς ὁ ⸀κατακρινῶν; ⸀Χριστὸς ὁ ἀποθανών, μᾶλλον ⸀δὲ ⸀ἐγερθείς, ὅς ⸀καί ἐστιν ἐν δεξιᾷ τοῦ θεοῦ, ὃς καὶ ἐντυγχάνει ὑπὲρ ἡμῶν",
+"gloss": "if God is for us, who is against us? he who did not spare his own son … God is the one who justifies; who is the one who condemns? Christ is the one who died, rather was raised, who also is at the right hand of God, who also intercedes for us",
+"claim": "Paul asks who can be against 'us' if God is for us, since God did not spare his own son but handed him over for all, and will with him freely give all things; none can bring a charge against God's elect, since God justifies, and none can condemn, since Christ died, was raised, is at God's right hand and intercedes for them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "series of rhetorical questions with answers"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "μᾶλλον ⸀δὲ ⸀ἐγερθείς",
+"note": "Christ's being raised is set above ('rather') his having died."
+},
+"links": [
+{
+"ref": "Gen.22.12",
+"type": "callback",
+"note": "οὐκ ἐφείσω τοῦ υἱοῦ σου (Greek Gen 22:12, 16) shares οὐκ ἐφείσατο … υἱοῦ (unverified)",
+"to": [
+"Gen.22.11a"
+]
+},
+{
+"ref": "Ps.110.1",
+"type": "callback",
+"note": "ἐν δεξιᾷ (κάθου ἐκ δεξιῶν μου, Greek Ps 109:1) (unverified)",
+"to": [
+"Ps.110.1a",
+"Ps.110.1b"
+]
+},
+{
+"ref": "Isa.50.8",
+"type": "callback",
+"note": "Greek Isa 50:8-9 ὁ δικαιώσας … τίς ὁ κρινόμενός μοι … τίς κακώσει με (unverified)",
+"to": [
+"Isa.50.7a"
+]
+}
+],
+"ambiguity": "The punctuation of 8.33-34 (statements or questions) is not fixed by the text.",
+"flag": {
+"reason": "Allusive links (Gen 22, Ps 110, Isa 50) are recalled from memory; shared wording unverified."
+},
+"keyTerms": [
+{
+"lemma": "φείδομαι",
+"gloss": "spare"
+},
+{
+"lemma": "ἐγκαλέω",
+"gloss": "bring charge"
+},
+{
+"lemma": "ἐκλεκτός",
+"gloss": "elect"
+},
+{
+"lemma": "δεξιά",
+"gloss": "right hand"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.8.31a -> Ps.110.1: κάθου ἐκ δεξιῶν μου",
+"link_words_in_neither: Rom.8.31a -> Isa.50.8: ὁ δικαιώσας",
+"link_words_not_in_target: Rom.8.31a -> Gen.22.12: οὐκ ἐφείσω τοῦ υἱοῦ σου",
+"link_words_not_in_target: Rom.8.31a -> Gen.22.12: οὐκ ἐφείσατο",
+"link_words_not_in_target: Rom.8.31a -> Gen.22.12: υἱοῦ",
+"link_words_not_in_target: Rom.8.31a -> Ps.110.1: ἐν δεξιᾷ",
+"link_words_not_in_target: Rom.8.31a -> Isa.50.8: τίς ὁ κρινόμενός μοι",
+"link_words_not_in_target: Rom.8.31a -> Isa.50.8: τίς κακώσει με"
+]
+},
+{
+"id": "Rom.8.35a",
+"ref": "Rom.8.35",
+"end": "Rom.8.37",
+"heb": "τίς ἡμᾶς χωρίσει ἀπὸ τῆς ἀγάπης τοῦ Χριστοῦ; … καθὼς γέγραπται ὅτι Ἕνεκεν σοῦ θανατούμεθα ὅλην τὴν ἡμέραν … ἀλλ’ ἐν τούτοις πᾶσιν ὑπερνικῶμεν διὰ τοῦ ἀγαπήσαντος ἡμᾶς",
+"gloss": "who will separate us from the love of Christ? … as it is written: for your sake we are being put to death all the day … but in all these things we more than conquer through the one who loved us",
+"claim": "Paul asks who will separate 'us' from Christ's love, listing affliction, distress, persecution, famine, nakedness, danger and sword, cites scripture 'for your sake we are put to death all day long, counted as sheep for slaughter', and states that in all these they more than conquer through the one who loved them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "rhetorical question with list and citation formula"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "ὑπερνικῶμεν",
+"note": "Believers are said to 'more than conquer' (ὑπερ-) in these trials."
+},
+"links": [
+{
+"ref": "Ps.44.23",
+"type": "quotation",
+"note": "ἕνεκα σοῦ θανατούμεθα ὅλην τὴν ἡμέραν, ἐλογίσθημεν ὡς πρόβατα σφαγῆς: agrees with the Greek Old Testament (Ps 43:23) (unverified)",
+"to": [
+"Ps.44.18a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "χωρίζω",
+"gloss": "separate"
+},
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "ὑπερνικάω",
+"gloss": "more than conquer"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.8.35a -> Ps.44.23: ἕνεκα σοῦ θανατούμεθα ὅλην τὴν ἡμέραν",
+"link_words_not_in_target: Rom.8.35a -> Ps.44.23: ἐλογίσθημεν ὡς πρόβατα σφαγῆς"
+]
+},
+{
+"id": "Rom.8.38a",
+"ref": "Rom.8.38",
+"end": "Rom.8.39",
+"heb": "πέπεισμαι γὰρ ὅτι οὔτε θάνατος οὔτε ζωὴ οὔτε ἄγγελοι οὔτε ἀρχαὶ … οὔτε τις κτίσις ἑτέρα δυνήσεται ἡμᾶς χωρίσαι ἀπὸ τῆς ἀγάπης τοῦ θεοῦ τῆς ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν",
+"gloss": "for I am persuaded that neither death nor life nor angels nor rulers … nor any other created thing will be able to separate us from the love of God which is in Christ Jesus our Lord",
+"claim": "Paul declares his conviction that neither death nor life, angels, rulers, things present or to come, powers, height, depth nor any other created thing will be able to separate 'us' from God's love in Christ Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature",
+"reality"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "polysyndetic list of merisms (οὔτε … οὔτε) in first-person conviction"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"keyTerms": [
+{
+"lemma": "πείθω",
+"gloss": "persuade"
+},
+{
+"lemma": "ἄγγελος",
+"gloss": "angel"
+},
+{
+"lemma": "ἀρχή",
+"gloss": "ruler"
+},
+{
+"lemma": "κτίσις",
+"gloss": "created thing"
+}
+]
+},
+{
+"id": "Rom.9.1a",
+"ref": "Rom.9.1",
+"end": "Rom.9.3",
+"heb": "Ἀλήθειαν λέγω ἐν Χριστῷ, οὐ ψεύδομαι … ὅτι λύπη μοί ἐστιν μεγάλη καὶ ἀδιάλειπτος ὀδύνη τῇ καρδίᾳ μου· ηὐχόμην γὰρ ⸂ἀνάθεμα εἶναι αὐτὸς ἐγὼ⸃ ἀπὸ τοῦ Χριστοῦ ὑπὲρ τῶν ἀδελφῶν μου",
+"gloss": "I speak truth in Christ, I do not lie … that great grief is mine and unceasing pain in my heart; for I could wish myself to be accursed from Christ for the sake of my brothers",
+"claim": "Paul affirms in Christ, with his conscience witnessing in the holy spirit, that he is not lying in saying he has great grief and unceasing pain of heart, for he could wish himself accursed from Christ for the sake of his brothers, his kin according to the flesh.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Rom.9.1",
+"note": "he speaks truth and does not lie, with conscience as co-witness"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "oath-like affirmation (ἀλήθειαν λέγω … οὐ ψεύδομαι) with first-person lament"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"ambiguity": "The ego eimi marker here is λύπη μοί ἐστιν, an ordinary first-person statement of grief.",
+"keyTerms": [
+{
+"lemma": "λύπη",
+"gloss": "grief"
+},
+{
+"lemma": "ὀδύνη",
+"gloss": "pain"
+},
+{
+"lemma": "ἀνάθεμα",
+"gloss": "accursed"
+},
+{
+"lemma": "συγγενής",
+"gloss": "kinsman"
+}
+]
+},
+{
+"id": "Rom.9.4a",
+"ref": "Rom.9.4",
+"end": "Rom.9.5",
+"heb": "οἵτινές εἰσιν Ἰσραηλῖται, ὧν ἡ υἱοθεσία καὶ ἡ δόξα καὶ αἱ διαθῆκαι καὶ ἡ νομοθεσία καὶ ἡ λατρεία καὶ αἱ ἐπαγγελίαι, ὧν οἱ πατέρες, καὶ ἐξ ὧν ὁ χριστὸς τὸ κατὰ σάρκα, ὁ ὢν ἐπὶ πάντων, θεὸς εὐλογητὸς εἰς τοὺς αἰῶνας· ἀμήν",
+"gloss": "who are Israelites, whose are the adoption and the glory and the covenants and the lawgiving and the worship and the promises, whose are the fathers, and from whom is the Christ according to the flesh, the one being over all, God blessed forever; amen",
+"claim": "Paul states that his kin are Israelites, to whom belong the adoption, the glory, the covenants, the giving of the law, the worship, the promises and the fathers, and from whom is the Christ according to the flesh; the clause 'who is over all, God blessed forever, amen' follows.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "relative-clause list of privileges closed by doxology with ἀμήν"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"ambiguity": "Whether ὁ ὢν ἐπὶ πάντων θεὸς εὐλογητός refers to the Christ or is a separate doxology to God depends on punctuation the text does not fix.",
+"flag": {
+"reason": "Referent of θεὸς εὐλογητός is syntactically uncertain."
+},
+"keyTerms": [
+{
+"lemma": "Ἰσραηλίτης",
+"gloss": "Israelite"
+},
+{
+"lemma": "διαθήκη",
+"gloss": "covenant"
+},
+{
+"lemma": "νομοθεσία",
+"gloss": "lawgiving"
+},
+{
+"lemma": "λατρεία",
+"gloss": "worship"
+}
+]
+},
+{
+"id": "Rom.9.6a",
+"ref": "Rom.9.6",
+"end": "Rom.9.9",
+"heb": "Οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ. οὐ γὰρ πάντες οἱ ἐξ Ἰσραήλ, οὗτοι Ἰσραήλ … Ἐν Ἰσαὰκ κληθήσεταί σοι σπέρμα … Κατὰ τὸν καιρὸν τοῦτον ἐλεύσομαι καὶ ἔσται τῇ Σάρρᾳ υἱός",
+"gloss": "but it is not as though the word of God has failed. for not all who are from Israel, these are Israel … in Isaac shall seed be called for you … at this time I will come and Sarah shall have a son",
+"claim": "Paul states that God's word has not failed, for not all from Israel are Israel nor all Abraham's seed his children, but 'in Isaac your seed shall be called'; not the children of the flesh but the children of the promise are counted as seed, the word of promise being 'at this time I will come and Sarah will have a son'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "thesis with scriptural citations introduced by ἀλλά and ὁ λόγος οὗτος"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Gen.21.12",
+"type": "quotation",
+"note": "ἐν Ἰσαὰκ κληθήσεταί σοι σπέρμα: agrees with the Greek Old Testament (unverified)",
+"to": [
+"Gen.21.12a"
+]
+},
+{
+"ref": "Gen.18.10",
+"type": "quotation",
+"note": "κατὰ τὸν καιρὸν τοῦτον … ἔσται υἱὸς Σάρρᾳ; conflated with Gen 18:14, close to the Greek Old Testament (unverified)",
+"to": [
+"Gen.18.9a"
+]
+},
+{
+"ref": "Gen.18.14",
+"type": "quotation",
+"note": "εἰς τὸν καιρὸν τοῦτον … καὶ ἔσται τῇ Σάρρᾳ υἱός (unverified)",
+"to": [
+"Gen.18.9a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "λόγος",
+"gloss": "word"
+},
+{
+"lemma": "ἐκπίπτω",
+"gloss": "fail"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.9.6a -> Gen.21.12: ἐν Ἰσαὰκ κληθήσεταί σοι σπέρμα",
+"link_words_not_in_target: Rom.9.6a -> Gen.18.10: κατὰ τὸν καιρὸν τοῦτον",
+"link_words_not_in_target: Rom.9.6a -> Gen.18.10: ἔσται υἱὸς Σάρρᾳ",
+"link_words_not_in_target: Rom.9.6a -> Gen.18.14: εἰς τὸν καιρὸν τοῦτον",
+"link_words_not_in_target: Rom.9.6a -> Gen.18.14: καὶ ἔσται τῇ Σάρρᾳ υἱός"
+]
+},
+{
+"id": "Rom.9.10a",
+"ref": "Rom.9.10",
+"end": "Rom.9.13",
+"heb": "Ῥεβέκκα ἐξ ἑνὸς κοίτην ἔχουσα … ἵνα ἡ κατ’ ἐκλογὴν πρόθεσις τοῦ θεοῦ μένῃ, οὐκ ἐξ ἔργων ἀλλ’ ἐκ τοῦ καλοῦντος, ἐρρέθη αὐτῇ ὅτι Ὁ μείζων δουλεύσει τῷ ἐλάσσονι· ⸀καθὼς γέγραπται· Τὸν Ἰακὼβ ἠγάπησα, τὸν δὲ Ἠσαῦ ἐμίσησα",
+"gloss": "Rebekah having conceived from one … so that the purpose of God according to election might remain, not from works but from the one who calls, it was said to her: the greater will serve the lesser; as it is written: Jacob I loved, but Esau I hated",
+"claim": "Paul states that when Rebekah had conceived by one man, Isaac, before the children were born or had done good or bad, so that God's purpose according to election might stand, not from works but from the one who calls, it was said to her 'the elder will serve the younger', as it is written 'Jacob I loved, but Esau I hated'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "God",
+"of": "Jacob",
+"ref": "Rom.9.13",
+"note": "'Jacob I loved' (cited)"
+},
+{
+"evaluator": "God",
+"of": "Esau",
+"ref": "Rom.9.13",
+"note": "'Esau I hated' (cited)"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "narrative recollection with purpose clause and two citations"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἡ κατ’ ἐκλογὴν πρόθεσις τοῦ θεοῦ μένῃ",
+"gloss": "so that the purpose of God according to election might remain",
+"class": "purpose",
+"who": "God"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "Ὁ μείζων δουλεύσει τῷ ἐλάσσονι",
+"note": "The greater (elder) is to serve the lesser (younger), reversing the expected rank."
+},
+"links": [
+{
+"ref": "Gen.25.23",
+"type": "quotation",
+"note": "ὁ μείζων δουλεύσει τῷ ἐλάσσονι: agrees with the Greek Old Testament (unverified)",
+"to": [
+"Gen.25.22a"
+]
+},
+{
+"ref": "Mal.1.2",
+"type": "quotation",
+"note": "ἠγάπησα τὸν Ιακωβ (Greek Mal 1:2-3), word order changed by Paul (unverified)",
+"to": [
+"Mal.1.2a"
+]
+},
+{
+"ref": "Mal.1.3",
+"type": "quotation",
+"note": "τὸν δὲ Ησαυ ἐμίσησα (unverified)",
+"to": [
+"Mal.1.2a"
+]
+},
+{
+"ref": "Gen.25.21",
+"type": "callback",
+"note": "Rebekah's conception by Isaac named (unverified)",
+"to": [
+"Gen.25.21a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἐκλογή",
+"gloss": "election"
+},
+{
+"lemma": "πρόθεσις",
+"gloss": "purpose"
+},
+{
+"lemma": "καλέω",
+"gloss": "call"
+},
+{
+"lemma": "μισέω",
+"gloss": "hate"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.9.10a -> Gen.25.23: ὁ μείζων δουλεύσει τῷ ἐλάσσονι",
+"link_words_not_in_target: Rom.9.10a -> Mal.1.2: ἠγάπησα τὸν Ιακωβ",
+"link_words_not_in_target: Rom.9.10a -> Mal.1.3: τὸν δὲ Ησαυ ἐμίσησα"
+]
+},
+{
+"id": "Rom.9.14a",
+"ref": "Rom.9.14",
+"end": "Rom.9.16",
+"heb": "μὴ ἀδικία παρὰ τῷ θεῷ; μὴ γένοιτο· τῷ ⸂Μωϋσεῖ γὰρ⸃ λέγει· Ἐλεήσω ὃν ἂν ἐλεῶ, καὶ οἰκτιρήσω ὃν ἂν οἰκτίρω. ἄρα οὖν οὐ τοῦ θέλοντος οὐδὲ τοῦ τρέχοντος ἀλλὰ τοῦ ἐλεῶντος θεοῦ",
+"gloss": "is there injustice with God? may it not be; for he says to Moses: I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion. so then it is not of the one who wills nor of the one who runs but of God who has mercy",
+"claim": "Paul rejects the charge of injustice in God, citing God's word to Moses 'I will have mercy on whom I have mercy and compassion on whom I have compassion', and concludes that it depends not on the one who wills or runs but on God who has mercy.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Moses, as cited by Paul"
+},
+"addressee": "Moses (cited); the believers in Rome",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "diatribe",
+"criterion": "rhetorical question (Τί οὖν ἐροῦμεν;) answered with μὴ γένοιτο"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Exod.33.19",
+"type": "quotation",
+"note": "ἐλεήσω ὃν ἂν ἐλεῶ, καὶ οἰκτιρήσω ὃν ἂν οἰκτίρω: agrees verbatim with the Greek Old Testament (unverified)",
+"to": [
+"Exod.33.18a"
+]
+}
+],
+"ambiguity": "The entry combines Paul's question and conclusion with God's quoted first-person words; the divine speech is mediated through Moses' scripture as cited by Paul.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+},
+{
+"lemma": "οἰκτίρω",
+"gloss": "have compassion"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "injustice"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.9.14a -> Exod.33.19: ἐλεήσω ὃν ἂν ἐλεῶ",
+"link_words_not_in_target: Rom.9.14a -> Exod.33.19: καὶ οἰκτιρήσω ὃν ἂν οἰκτίρω"
+]
+},
+{
+"id": "Rom.9.17a",
+"ref": "Rom.9.17",
+"end": "Rom.9.18",
+"heb": "λέγει γὰρ ἡ γραφὴ τῷ Φαραὼ ὅτι Εἰς αὐτὸ τοῦτο ἐξήγειρά σε ὅπως ἐνδείξωμαι ἐν σοὶ τὴν δύναμίν μου, καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ. ἄρα οὖν ὃν θέλει ἐλεεῖ, ὃν δὲ θέλει σκληρύνει",
+"gloss": "for the scripture says to Pharaoh: for this very thing I raised you up, so that I might show in you my power, and so that my name might be proclaimed in all the earth. so then whom he wills he has mercy on, and whom he wills he hardens",
+"claim": "Paul cites scripture saying to Pharaoh, in God's first person, that God raised him up for this purpose: to show his power in him and that his name be proclaimed in all the earth; Paul concludes that God has mercy on whom he wills and hardens whom he wills.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "scripture, as cited by Paul"
+},
+"addressee": "Pharaoh (cited); the believers in Rome",
+"subject": [
+"god_purposes",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "citation formula (λέγει ἡ γραφή) with divine first-person speech and inference (ἄρα οὖν)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hopos",
+"heb": "ὅπως ἐνδείξωμαι ἐν σοὶ τὴν δύναμίν μου",
+"gloss": "so that I might show in you my power",
+"class": "purpose",
+"who": "God"
+},
+{
+"marker": "hopos",
+"heb": "ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ",
+"gloss": "so that my name might be proclaimed in all the earth",
+"class": "purpose",
+"who": "God"
+}
+],
+"links": [
+{
+"ref": "Exod.9.16",
+"type": "quotation",
+"note": "ὅπως ἐνδείξωμαι ἐν σοὶ τὴν … καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ; Paul's ἐξήγειρά σε and δύναμιν differ from the Greek Old Testament (διετηρήθης, ἰσχύν) and are nearer the Hebrew (העמדתיך, כחי) (unverified)",
+"to": [
+"Exod.9.15a",
+"Exod.9.16a",
+"Exod.9.16b"
+]
+},
+{
+"ref": "Exod.4.21",
+"type": "callback",
+"note": "God hardens Pharaoh's heart (Greek σκληρυνῶ) (unverified)",
+"to": [
+"Exod.4.21a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1. Scripture is personified as speaker (ἡ γραφὴ λέγει)."
+},
+"keyTerms": [
+{
+"lemma": "ἐξεγείρω",
+"gloss": "raise up"
+},
+{
+"lemma": "ἐνδείκνυμι",
+"gloss": "show"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+},
+{
+"lemma": "σκληρύνω",
+"gloss": "harden"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.9.17a -> Exod.9.16: διετηρήθης",
+"link_words_in_neither: Rom.9.17a -> Exod.9.16: ἰσχύν",
+"link_words_in_neither: Rom.9.17a -> Exod.4.21: σκληρυνῶ",
+"link_words_not_in_target: Rom.9.17a -> Exod.9.16: ὅπως ἐνδείξωμαι ἐν σοὶ τὴν",
+"link_words_not_in_target: Rom.9.17a -> Exod.9.16: καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τ",
+"link_words_not_in_target: Rom.9.17a -> Exod.9.16: ἐξήγειρά σε",
+"link_words_not_in_target: Rom.9.17a -> Exod.9.16: δύναμιν"
+]
+},
+{
+"id": "Rom.9.19a",
+"ref": "Rom.9.19",
+"end": "Rom.9.21",
+"heb": "Τί ⸀οὖν ἔτι μέμφεται; τῷ γὰρ βουλήματι αὐτοῦ τίς ἀνθέστηκεν; ⸂ὦ ἄνθρωπε, μενοῦνγε⸃ σὺ τίς εἶ ὁ ἀνταποκρινόμενος τῷ θεῷ; μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι Τί με ἐποίησας οὕτως; ἢ οὐκ ἔχει ἐξουσίαν ὁ κεραμεὺς τοῦ πηλοῦ",
+"gloss": "why then does he still find fault? for who has resisted his will? O man, rather, who are you who answer back to God? will the thing formed say to the one who formed it: why did you make me thus? or does the potter not have authority over the clay",
+"claim": "Paul anticipates the objection 'why does God still blame, since no one resists his will?' and answers by asking who a human is to answer back to God: the thing formed does not say to its former 'why did you make me so', and the potter has authority to make from the same lump one vessel for honour and another for dishonour.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "an imagined interlocutor (ὦ ἄνθρωπε)",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "diatribe",
+"criterion": "anticipated objection (ἐρεῖς μοι) with counter-questions and potter analogy"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "ὃ μὲν εἰς τιμὴν σκεῦος ὃ δὲ εἰς ἀτιμίαν",
+"note": "Vessels from one lump are made for honour and for dishonour."
+},
+"links": [
+{
+"ref": "Isa.29.16",
+"type": "callback",
+"note": "μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι (Greek Isa 29:16) (unverified)",
+"to": [
+"Isa.29.15a"
+]
+},
+{
+"ref": "Isa.45.9",
+"type": "callback",
+"note": "μὴ ἐρεῖ ὁ πηλὸς τῷ κεραμεῖ τί ποιεῖς (Greek) (unverified)",
+"to": [
+"Isa.45.9a"
+]
+},
+{
+"ref": "Jer.18.6",
+"type": "callback",
+"note": "potter and clay (κεραμεύς, πηλός) (unverified)",
+"to": [
+"Jer.18.5a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked scriptural wording (Isa 29:16; 45:9) recalled from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "μέμφομαι",
+"gloss": "find fault"
+},
+{
+"lemma": "πλάσμα",
+"gloss": "thing formed"
+},
+{
+"lemma": "κεραμεύς",
+"gloss": "potter"
+},
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.9.19a -> Jer.18.6: πηλός",
+"link_words_not_in_target: Rom.9.19a -> Isa.29.16: μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι",
+"link_words_not_in_target: Rom.9.19a -> Isa.45.9: μὴ ἐρεῖ ὁ πηλὸς τῷ κεραμεῖ τί ποιεῖς",
+"link_words_not_in_target: Rom.9.19a -> Jer.18.6: κεραμεύς"
+]
+},
+{
+"id": "Rom.9.22a",
+"ref": "Rom.9.22",
+"end": "Rom.9.24",
+"heb": "εἰ δὲ θέλων ὁ θεὸς ἐνδείξασθαι τὴν ὀργὴν καὶ γνωρίσαι τὸ δυνατὸν αὐτοῦ ἤνεγκεν ἐν πολλῇ μακροθυμίᾳ σκεύη ὀργῆς κατηρτισμένα εἰς ἀπώλειαν, ⸀καὶ ἵνα γνωρίσῃ τὸν πλοῦτον τῆς δόξης αὐτοῦ ἐπὶ σκεύη ἐλέους … οὓς καὶ ἐκάλεσεν ἡμᾶς οὐ μόνον ἐξ Ἰουδαίων ἀλλὰ καὶ ἐξ ἐθνῶν",
+"gloss": "and if God, wishing to show the wrath and make known his power, bore with much patience vessels of wrath prepared for destruction, and in order that he might make known the riches of his glory upon vessels of mercy … whom he also called, us, not only from Jews but also from nations",
+"claim": "Paul poses an unfinished conditional: if God, wishing to show his wrath and make known his power, endured with much patience vessels of wrath prepared for destruction, in order to make known the riches of his glory on vessels of mercy prepared beforehand for glory, namely 'us' whom he called not only from Jews but also from the nations.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "incomplete conditional (εἰ δὲ … without apodosis) with ἵνα clause"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "θέλων ὁ θεὸς ἐνδείξασθαι τὴν ὀργὴν καὶ γνωρίσαι τὸ δυνατὸν αὐτοῦ",
+"gloss": "God wishing to show the wrath and make known his power",
+"class": "causal",
+"who": "God"
+},
+{
+"marker": "hina",
+"heb": "ἵνα γνωρίσῃ τὸν πλοῦτον τῆς δόξης αὐτοῦ ἐπὶ σκεύη ἐλέους",
+"gloss": "in order that he might make known the riches of his glory upon vessels of mercy",
+"class": "purpose",
+"who": "God"
+}
+],
+"divergence": "9.23: ⸀καί omitted in some witnesses (unverified).",
+"ambiguity": "θέλων may be causal ('because he wished') or concessive ('although he wished'); the agent of κατηρτισμένα is not stated.",
+"flag": {
+"reason": "Anacoluthon and the force of θέλων make the syntax uncertain."
+},
+"keyTerms": [
+{
+"lemma": "σκεῦος",
+"gloss": "vessel"
+},
+{
+"lemma": "μακροθυμία",
+"gloss": "patience"
+},
+{
+"lemma": "ἀπώλεια",
+"gloss": "destruction"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+}
+]
+},
+{
+"id": "Rom.9.25a",
+"ref": "Rom.9.25",
+"end": "Rom.9.26",
+"heb": "ὡς καὶ ἐν τῷ Ὡσηὲ λέγει· Καλέσω τὸν οὐ λαόν μου λαόν μου καὶ τὴν οὐκ ἠγαπημένην ἠγαπημένην· … Οὐ λαός μου ὑμεῖς, ἐκεῖ κληθήσονται υἱοὶ θεοῦ ζῶντος",
+"gloss": "as also in Hosea he says: I will call the not-my-people my people and the not-beloved beloved … you are not my people, there they will be called sons of the living God",
+"claim": "Paul cites God speaking in Hosea: 'I will call not-my-people my people and the not-beloved beloved', and 'in the place where it was said to them \"you are not my people\", there they will be called sons of the living God'.",
+"speaker": {
+"type": "god",
+"name": "God",
+"mediator": "Hosea, as cited by Paul"
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "citation formula (ἐν τῷ Ὡσηὲ λέγει) introducing divine first-person speech"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Hos.2.25",
+"type": "quotation",
+"note": "καλέσω τὸν οὐ λαόν μου λαόν μου: adapted; the Greek Old Testament has ἐρῶ τῷ Οὐ λαῷ μου Λαός μου εἶ σύ and ἀγαπήσω τὴν οὐκ ἠγαπημένην in some forms; agrees with neither exactly (unverified)",
+"to": [
+"Hos.2.23a"
+]
+},
+{
+"ref": "Hos.2.1",
+"type": "quotation",
+"note": "ἐν τῷ τόπῳ οὗ ἐρρέθη αὐτοῖς Οὐ λαός μου ὑμεῖς, κληθήσονται … υἱοὶ θεοῦ ζῶντος: close to the Greek Old Testament (unverified)",
+"to": [
+"Hos.2.1a"
+]
+}
+],
+"ambiguity": "The application of Hosea's words (originally about Israel) to the called from the nations is made by Paul's ὡς; the referent is set by 9.24.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "λαός",
+"gloss": "people"
+},
+{
+"lemma": "καλέω",
+"gloss": "call"
+},
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.9.25a -> Hos.2.25: καλέσω τὸν οὐ λαόν μου λαόν μου",
+"link_words_not_in_target: Rom.9.25a -> Hos.2.25: ἐρῶ τῷ Οὐ λαῷ μου Λαός μου εἶ σύ",
+"link_words_not_in_target: Rom.9.25a -> Hos.2.25: ἀγαπήσω τὴν οὐκ ἠγαπημένην",
+"link_words_not_in_target: Rom.9.25a -> Hos.2.1: ἐν τῷ τόπῳ οὗ ἐρρέθη αὐτοῖς Οὐ λαός μου ",
+"link_words_not_in_target: Rom.9.25a -> Hos.2.1: κληθήσονται",
+"link_words_not_in_target: Rom.9.25a -> Hos.2.1: υἱοὶ θεοῦ ζῶντος"
+]
+},
+{
+"id": "Rom.9.27a",
+"ref": "Rom.9.27",
+"end": "Rom.9.29",
+"heb": "Ἠσαΐας δὲ κράζει ὑπὲρ τοῦ Ἰσραήλ· Ἐὰν ᾖ ὁ ἀριθμὸς τῶν υἱῶν Ἰσραὴλ ὡς ἡ ἄμμος τῆς θαλάσσης, τὸ ⸀ὑπόλειμμα σωθήσεται … Εἰ μὴ κύριος Σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σόδομα ἂν ἐγενήθημεν",
+"gloss": "and Isaiah cries out concerning Israel: if the number of the sons of Israel be as the sand of the sea, the remnant will be saved … unless the Lord of hosts had left us a seed, we would have become like Sodom",
+"claim": "Paul cites Isaiah crying out concerning Israel that though their number be as the sand of the sea only the remnant will be saved, for the Lord will carry out his word on the earth, completing and cutting short; and, as Isaiah foretold, unless the Lord of Sabaoth had left them a seed they would have become like Sodom and Gomorrah.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Isaiah",
+"ref": "Rom.9.27",
+"note": "presented as crying out on behalf of Israel and as having spoken beforehand"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "citation formulas naming the prophet (Ἠσαΐας κράζει; προείρηκεν Ἠσαΐας)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Isa.10.22",
+"type": "quotation",
+"note": "ἐὰν γένηται ὁ λαὸς Ισραηλ ὡς ἡ ἄμμος τῆς θαλάσσης, τὸ κατάλειμμα αὐτῶν σωθήσεται: Paul's ὁ ἀριθμὸς τῶν υἱῶν Ἰσραήλ conflates Hos 2:1; nearer the Greek Old Testament (unverified)",
+"to": [
+"Isa.10.20a"
+]
+},
+{
+"ref": "Isa.10.23",
+"type": "quotation",
+"note": "λόγον συντελῶν καὶ συντέμνων … ποιήσει κύριος: abridged from the Greek Old Testament (unverified)",
+"to": [
+"Isa.10.20a"
+]
+},
+{
+"ref": "Isa.1.9",
+"type": "quotation",
+"note": "εἰ μὴ κύριος σαβαωθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σοδομα ἂν ἐγενήθημεν: agrees verbatim with the Greek Old Testament; Hebrew has שריד ('survivor') for σπέρμα (unverified)",
+"to": [
+"Isa.1.5a"
+]
+},
+{
+"ref": "Hos.2.1",
+"type": "callback",
+"note": "ὁ ἀριθμὸς τῶν υἱῶν Ισραηλ ὡς ἡ ἄμμος τῆς θαλάσσης (unverified)",
+"to": [
+"Hos.2.1a"
+]
+},
+{
+"ref": "Gen.19.24",
+"type": "callback",
+"note": "Sodom and Gomorrah named (unverified)",
+"to": [
+"Gen.19.23a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ὑπόλειμμα",
+"gloss": "remnant"
+},
+{
+"lemma": "ἄμμος",
+"gloss": "sand"
+},
+{
+"lemma": "συντέμνω",
+"gloss": "cut short"
+},
+{
+"lemma": "Σαβαώθ",
+"gloss": "hosts"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.9.27a -> Isa.10.22: ἐὰν γένηται ὁ λαὸς Ισραηλ ὡς ἡ ἄμμος τῆς",
+"link_words_not_in_target: Rom.9.27a -> Isa.10.22: τὸ κατάλειμμα αὐτῶν σωθήσεται",
+"link_words_not_in_target: Rom.9.27a -> Isa.10.22: ὁ ἀριθμὸς τῶν υἱῶν Ἰσραήλ",
+"link_words_not_in_target: Rom.9.27a -> Isa.10.23: λόγον συντελῶν καὶ συντέμνων",
+"link_words_not_in_target: Rom.9.27a -> Isa.10.23: ποιήσει κύριος",
+"link_words_not_in_target: Rom.9.27a -> Isa.1.9: εἰ μὴ κύριος σαβαωθ ἐγκατέλιπεν ἡμῖν σπέ",
+"link_words_not_in_target: Rom.9.27a -> Isa.1.9: ὡς Σοδομα ἂν ἐγενήθημεν",
+"link_words_not_in_target: Rom.9.27a -> Isa.1.9: σπέρμα",
+"link_words_not_in_target: Rom.9.27a -> Hos.2.1: ὁ ἀριθμὸς τῶν υἱῶν Ισραηλ ὡς ἡ ἄμμος τῆς"
+]
+},
+{
+"id": "Rom.9.30a",
+"ref": "Rom.9.30",
+"end": "Rom.9.33",
+"heb": "ἔθνη τὰ μὴ διώκοντα δικαιοσύνην κατέλαβεν δικαιοσύνην … Ἰσραὴλ δὲ διώκων νόμον δικαιοσύνης εἰς ⸀νόμον οὐκ ἔφθασεν … προσέκοψαν τῷ λίθῳ τοῦ προσκόμματος, καθὼς γέγραπται· Ἰδοὺ τίθημι ἐν Σιὼν λίθον προσκόμματος καὶ πέτραν σκανδάλου, ⸀καὶ ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται",
+"gloss": "nations not pursuing righteousness obtained righteousness … but Israel pursuing a law of righteousness did not attain to law … they stumbled on the stone of stumbling, as it is written: behold I place in Zion a stone of stumbling and a rock of offence, and the one who believes on him will not be put to shame",
+"claim": "Paul states that nations not pursuing righteousness obtained the righteousness from faith, while Israel pursuing a law of righteousness did not attain it, because they pursued it not from faith but as from works; they stumbled over the stumbling stone, as written: 'behold I lay in Zion a stone of stumbling and rock of offence, and the one who believes on him will not be put to shame'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Israel",
+"ref": "Rom.9.31",
+"note": "pursued a law of righteousness not from faith but as from works"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "diatribe",
+"criterion": "rhetorical question (Τί οὖν ἐροῦμεν;) answered with μὴ γένοιτο with citation formula"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Isa.28.16",
+"type": "quotation",
+"note": "ἰδοὺ … τίθημι ἐν Σιών … ὁ πιστεύων ἐπ’ αὐτῷ οὐ μὴ καταισχυνθῇ: conflated; the 'believes … not put to shame' line agrees with the Greek Old Testament, not the Hebrew (לא יחיש) (unverified)",
+"to": [
+"Isa.28.16a"
+]
+},
+{
+"ref": "Isa.8.14",
+"type": "quotation",
+"note": "λίθου προσκόμματι … πέτρας πτώματι (Greek); Paul's πέτραν σκανδάλου is nearer the Hebrew (צור מכשול) (unverified)",
+"to": [
+"Isa.8.11a"
+]
+},
+{
+"ref": "Rom.10.11",
+"type": "repetition",
+"note": "ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται",
+"to": [
+"Rom.10.9a"
+]
+}
+],
+"ambiguity": "The one 'believing on him' (ἐπ’ αὐτῷ) has the stone as referent; its identity is not named here.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "διώκω",
+"gloss": "pursue"
+},
+{
+"lemma": "λίθος",
+"gloss": "stone"
+},
+{
+"lemma": "πρόσκομμα",
+"gloss": "stumbling"
+},
+{
+"lemma": "καταισχύνω",
+"gloss": "put to shame"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.9.30a -> Isa.8.14: λίθου προσκόμματι",
+"link_words_in_neither: Rom.9.30a -> Isa.8.14: πέτρας πτώματι",
+"link_words_not_in_target: Rom.9.30a -> Isa.28.16: ἰδοὺ",
+"link_words_not_in_target: Rom.9.30a -> Isa.28.16: τίθημι ἐν Σιών",
+"link_words_not_in_target: Rom.9.30a -> Isa.28.16: ὁ πιστεύων ἐπ",
+"link_words_not_in_target: Rom.9.30a -> Isa.28.16: αὐτῷ οὐ μὴ καταισχυνθῇ",
+"link_words_not_in_target: Rom.9.30a -> Isa.8.14: πέτραν σκανδάλου"
+]
+},
+{
+"id": "Rom.10.1a",
+"ref": "Rom.10.1",
+"end": "Rom.10.3",
+"heb": "ἡ μὲν εὐδοκία τῆς ἐμῆς καρδίας καὶ ἡ ⸀δέησις πρὸς τὸν θεὸν ὑπὲρ ⸀αὐτῶν εἰς σωτηρίαν. μαρτυρῶ γὰρ αὐτοῖς ὅτι ζῆλον θεοῦ ἔχουσιν· ἀλλ’ οὐ κατ’ ἐπίγνωσιν … τῇ δικαιοσύνῃ τοῦ θεοῦ οὐχ ὑπετάγησαν",
+"gloss": "the desire of my heart and the petition to God for them is for salvation. for I bear witness to them that they have zeal for God, but not according to knowledge … they did not submit to the righteousness of God",
+"claim": "Paul states that his heart's desire and prayer to God for Israel is for their salvation; he testifies that they have zeal for God but not according to knowledge, for, not knowing God's righteousness and seeking to establish their own, they did not submit to God's righteousness.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the brothers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Israel",
+"ref": "Rom.10.2",
+"note": "zeal for God, but not according to knowledge; did not submit to God's righteousness"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "first-person testimony (μαρτυρῶ) with γάρ explanation"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"keyTerms": [
+{
+"lemma": "δέησις",
+"gloss": "petition"
+},
+{
+"lemma": "ζῆλος",
+"gloss": "zeal"
+},
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "ὑποτάσσω",
+"gloss": "submit"
+}
+]
+},
+{
+"id": "Rom.10.4a",
+"ref": "Rom.10.4",
+"end": "Rom.10.5",
+"heb": "τέλος γὰρ νόμου Χριστὸς εἰς δικαιοσύνην παντὶ τῷ πιστεύοντι. Μωϋσῆς γὰρ γράφει ⸂ὅτι τὴν δικαιοσύνην τὴν ἐκ ⸀τοῦ νόμου⸃ ὁ ⸀ποιήσας ἄνθρωπος ζήσεται ἐν ⸀αὐτῇ",
+"gloss": "for end of law is Christ for righteousness to everyone who believes. for Moses writes of the righteousness which is from the law that the man who does it will live in it",
+"claim": "Paul states that Christ is the end of the law for righteousness to everyone who believes, and that Moses writes of the righteousness from the law that the person who does it will live by it.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"law",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "γάρ statement with attributed written citation (Μωϋσῆς γράφει)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Lev.18.5",
+"type": "quotation",
+"note": "ἃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς: agrees with the Greek Old Testament, adapted to singular αὐτῇ (unverified)",
+"to": [
+"Lev.18.1a"
+]
+}
+],
+"divergence": "10.5: several variants in word order and in αὐτῇ/αὐτοῖς (SBL ⸂ ⸃ and ⸀ marks) (unverified).",
+"ambiguity": "τέλος may mean goal, end or termination; the text does not specify.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1. τέλος is lexically ambiguous."
+},
+"keyTerms": [
+{
+"lemma": "τέλος",
+"gloss": "end"
+},
+{
+"lemma": "νόμος",
+"gloss": "law"
+},
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ποιέω",
+"gloss": "do"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.10.4a -> Lev.18.5: ἃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς",
+"link_words_not_in_target: Rom.10.4a -> Lev.18.5: αὐτῇ"
+]
+},
+{
+"id": "Rom.10.6a",
+"ref": "Rom.10.6",
+"end": "Rom.10.8",
+"heb": "ἡ δὲ ἐκ πίστεως δικαιοσύνη οὕτως λέγει· Μὴ εἴπῃς ἐν τῇ καρδίᾳ σου· Τίς ἀναβήσεται εἰς τὸν οὐρανόν; τοῦτ’ ἔστιν Χριστὸν καταγαγεῖν … Ἐγγύς σου τὸ ῥῆμά ἐστιν, ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου, τοῦτ’ ἔστιν τὸ ῥῆμα τῆς πίστεως ὃ κηρύσσομεν",
+"gloss": "but the righteousness from faith speaks thus: do not say in your heart, who will go up into heaven? that is, to bring Christ down … near you is the word, in your mouth and in your heart, that is, the word of faith which we preach",
+"claim": "Paul has the personified righteousness from faith speak in words of Deuteronomy: do not say in your heart 'who will ascend to heaven?' (that is, to bring Christ down) or 'who will descend into the abyss?' (that is, to bring Christ up from the dead); the word is near, in your mouth and heart, which Paul identifies as the word of faith that 'we' preach.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "pesher-style interpretation",
+"criterion": "citation segments each followed by τοῦτ’ ἔστιν explanation"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Deut.30.12",
+"type": "quotation",
+"note": "τίς ἀναβήσεται ἡμῖν εἰς τὸν οὐρανόν: adapted (unverified)",
+"to": [
+"Deut.30.11a"
+]
+},
+{
+"ref": "Deut.30.13",
+"type": "quotation",
+"note": "τίς διαπεράσει … εἰς τὸ πέραν τῆς θαλάσσης becomes τίς καταβήσεται εἰς τὴν ἄβυσσον: agrees with neither Hebrew nor Greek Old Testament (unverified)",
+"to": [
+"Deut.30.11a"
+]
+},
+{
+"ref": "Deut.30.14",
+"type": "quotation",
+"note": "ἐγγύς σου ἐστὶν τὸ ῥῆμα … ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου: close to the Greek Old Testament (unverified)",
+"to": [
+"Deut.30.11a"
+]
+},
+{
+"ref": "Deut.9.4",
+"type": "quotation",
+"note": "μὴ εἴπῃς ἐν τῇ καρδίᾳ σου (Greek) (unverified)",
+"to": [
+"Deut.9.4a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ῥῆμα",
+"gloss": "word"
+},
+{
+"lemma": "ἐγγύς",
+"gloss": "near"
+},
+{
+"lemma": "ἄβυσσος",
+"gloss": "abyss"
+},
+{
+"lemma": "κηρύσσω",
+"gloss": "preach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.10.6a -> Deut.30.12: τίς ἀναβήσεται ἡμῖν εἰς τὸν οὐρανόν",
+"link_words_not_in_target: Rom.10.6a -> Deut.30.13: τίς διαπεράσει",
+"link_words_not_in_target: Rom.10.6a -> Deut.30.13: εἰς τὸ πέραν τῆς θαλάσσης",
+"link_words_not_in_target: Rom.10.6a -> Deut.30.13: τίς καταβήσεται εἰς τὴν ἄβυσσον",
+"link_words_not_in_target: Rom.10.6a -> Deut.30.14: ἐγγύς σου ἐστὶν τὸ ῥῆμα",
+"link_words_not_in_target: Rom.10.6a -> Deut.30.14: ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου",
+"link_words_not_in_target: Rom.10.6a -> Deut.9.4: μὴ εἴπῃς ἐν τῇ καρδίᾳ σου"
+]
+},
+{
+"id": "Rom.10.9a",
+"ref": "Rom.10.9",
+"end": "Rom.10.13",
+"heb": "ἐὰν ⸀ὁμολογήσῃς ἐν τῷ στόματί ⸀σου κύριον Ἰησοῦν, καὶ πιστεύσῃς ἐν τῇ καρδίᾳ σου ὅτι ὁ θεὸς αὐτὸν ἤγειρεν ἐκ νεκρῶν, σωθήσῃ … λέγει γὰρ ἡ γραφή· Πᾶς ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται … Πᾶς γὰρ ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται",
+"gloss": "if you confess with your mouth Jesus as Lord, and believe in your heart that God raised him from dead ones, you will be saved … for the scripture says: everyone who believes on him will not be put to shame … for everyone who calls on the name of the Lord will be saved",
+"claim": "Paul states that if one confesses with the mouth Jesus as Lord and believes in the heart that God raised him from the dead, one will be saved; scripture says everyone believing on him will not be put to shame; there is no distinction between Jew and Greek, for the same Lord of all is rich toward all who call on him, since everyone who calls on the Lord's name will be saved.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "conditional promise with two citations (λέγει ἡ γραφή; unmarked)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Isa.28.16",
+"type": "quotation",
+"note": "ὁ πιστεύων ἐπ’ αὐτῷ οὐ μὴ καταισχυνθῇ with Paul's added πᾶς; Greek Old Testament wording, not the Hebrew (unverified)",
+"to": [
+"Isa.28.16a"
+]
+},
+{
+"ref": "Rom.9.33",
+"type": "repetition",
+"note": "ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται",
+"to": [
+"Rom.9.30a"
+]
+},
+{
+"ref": "Joel.3.5",
+"type": "quotation",
+"note": "πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται: agrees verbatim with the Greek Old Testament (Joel 2:32 English) (unverified)",
+"to": [
+"Joel.3.5a"
+]
+},
+{
+"ref": "Rom.3.22",
+"type": "repetition",
+"note": "οὐ γάρ ἐστιν διαστολή",
+"to": [
+"Rom.3.21a"
+]
+}
+],
+"ambiguity": "κύριος in the Joel citation (YHWH in the Hebrew) is applied in context to the Lord Jesus confessed in 10.9; the text does not state the identification explicitly.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ὁμολογέω",
+"gloss": "confess"
+},
+{
+"lemma": "κύριος",
+"gloss": "Lord"
+},
+{
+"lemma": "ἐπικαλέω",
+"gloss": "call upon"
+},
+{
+"lemma": "σῴζω",
+"gloss": "save"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.10.9a -> Isa.28.16: ὁ πιστεύων ἐπ",
+"link_words_not_in_target: Rom.10.9a -> Isa.28.16: αὐτῷ οὐ μὴ καταισχυνθῇ",
+"link_words_not_in_target: Rom.10.9a -> Isa.28.16: πᾶς",
+"link_words_not_in_target: Rom.10.9a -> Joel.3.5: πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σ"
+]
+},
+{
+"id": "Rom.10.14a",
+"ref": "Rom.10.14",
+"end": "Rom.10.17",
+"heb": "Πῶς οὖν ⸀ἐπικαλέσωνται εἰς ὃν οὐκ ἐπίστευσαν; … πῶς δὲ ⸀κηρύξωσιν ἐὰν μὴ ἀποσταλῶσιν; ⸀καθὼς γέγραπται· Ὡς ὡραῖοι οἱ πόδες τῶν ⸀εὐαγγελιζομένων ⸀τὰ ἀγαθά … Ἠσαΐας γὰρ λέγει· Κύριε, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν; ἄρα ἡ πίστις ἐξ ἀκοῆς, ἡ δὲ ἀκοὴ διὰ ῥήματος ⸀Χριστοῦ",
+"gloss": "how then will they call on one in whom they did not believe? … and how will they preach unless they are sent? as it is written: how beautiful are the feet of those who bring good news of good things … for Isaiah says: Lord, who believed our report? so faith is from hearing, and hearing through the word of Christ",
+"claim": "Paul asks how people can call on one they have not believed, believe one they have not heard, hear without a preacher, or preach unless sent, citing 'how beautiful the feet of those who announce good things'; not all obeyed the good news, as Isaiah says 'Lord, who believed our report?'; so faith comes from hearing and hearing through the word of Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text",
+"humanity"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "chain (climax) of rhetorical questions followed by citations"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Isa.52.7",
+"type": "quotation",
+"note": "ὡς ὡραῖοι … πόδες εὐαγγελιζομένου … ἀγαθά: plural and abridged; nearer the Hebrew than the Greek Old Testament (unverified)",
+"to": [
+"Isa.52.7a"
+]
+},
+{
+"ref": "Isa.53.1",
+"type": "quotation",
+"note": "κύριε, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν: agrees verbatim with the Greek Old Testament, which adds κύριε absent from the Hebrew (unverified)",
+"to": [
+"Isa.53.1a"
+]
+}
+],
+"divergence": "10.17: ⸀Χριστοῦ vs θεοῦ in manuscripts (unverified).",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἀκοή",
+"gloss": "hearing/report"
+},
+{
+"lemma": "κηρύσσω",
+"gloss": "preach"
+},
+{
+"lemma": "ἀποστέλλω",
+"gloss": "send"
+},
+{
+"lemma": "ὡραῖος",
+"gloss": "beautiful"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.10.14a -> Isa.52.7: ὡς ὡραῖοι",
+"link_words_not_in_target: Rom.10.14a -> Isa.52.7: πόδες εὐαγγελιζομένου",
+"link_words_not_in_target: Rom.10.14a -> Isa.52.7: ἀγαθά",
+"link_words_not_in_target: Rom.10.14a -> Isa.53.1: κύριε",
+"link_words_not_in_target: Rom.10.14a -> Isa.53.1: τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν",
+"link_words_not_in_target: Rom.10.14a -> Isa.53.1: κύριε"
+]
+},
+{
+"id": "Rom.10.18a",
+"ref": "Rom.10.18",
+"end": "Rom.10.21",
+"heb": "μὴ οὐκ ἤκουσαν; μενοῦνγε· Εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν … πρῶτος Μωϋσῆς λέγει· Ἐγὼ παραζηλώσω ὑμᾶς ἐπ’ οὐκ ἔθνει … Ἠσαΐας δὲ ἀποτολμᾷ καὶ λέγει· Εὑρέθην ⸀ἐν τοῖς ἐμὲ μὴ ζητοῦσιν … Ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα",
+"gloss": "did they not hear? indeed: into all the earth their sound went out … first Moses says: I will make you jealous over a not-nation … and Isaiah is very bold and says: I was found among those not seeking me … all the day I stretched out my hands to a people disobeying and contradicting",
+"claim": "Paul states that they did hear, citing 'their sound went out into all the earth'; and that Israel did know: first Moses has God say 'I will provoke you to jealousy by a non-nation, to anger by a senseless nation', and Isaiah boldly has God say 'I was found by those not seeking me, manifest to those not asking for me', while to Israel he says 'all day long I stretched out my hands to a disobedient and contrary people'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Isaiah",
+"ref": "Rom.10.20",
+"note": "speaks very boldly (ἀποτολμᾷ)"
+},
+{
+"evaluator": "God",
+"of": "Israel",
+"ref": "Rom.10.21",
+"note": "a disobedient and contrary people (cited)"
+}
+],
+"subject": [
+"the_text",
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "diatribe",
+"criterion": "rhetorical questions (λέγω οὖν, μή …) answered with μὴ γένοιτο or explanation; citations with named speakers (Μωϋσῆς λέγει, Ἠσαΐας … λέγει) and divine first person"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "πρῶτος Μωϋσῆς λέγει",
+"note": "Moses is named as speaking first, before Isaiah."
+},
+"links": [
+{
+"ref": "Ps.19.5",
+"type": "quotation",
+"note": "εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν … τὰ ῥήματα αὐτῶν: agrees verbatim with the Greek Old Testament (Ps 18:5); Hebrew has קוָּם ('their line') (unverified)",
+"to": [
+"Ps.19.2a",
+"Ps.19.5a"
+]
+},
+{
+"ref": "Deut.32.21",
+"type": "quotation",
+"note": "κἀγὼ παραζηλώσω αὐτοὺς ἐπ’ οὐκ ἔθνει, ἐπ’ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς: Paul has second person ὑμᾶς; otherwise the Greek Old Testament (unverified)",
+"to": [
+"Deut.32.19a"
+]
+},
+{
+"ref": "Isa.65.1",
+"type": "quotation",
+"note": "ἐμφανὴς ἐγενόμην τοῖς ἐμὲ μὴ ἐπερωτῶσιν, εὑρέθην τοῖς ἐμὲ μὴ ζητοῦσιν: clauses inverted; Greek Old Testament wording (unverified)",
+"to": [
+"Isa.65.1a"
+]
+},
+{
+"ref": "Isa.65.2",
+"type": "quotation",
+"note": "ἐξεπέτασα τὰς χεῖράς μου ὅλην τὴν ἡμέραν πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα: Greek Old Testament (unverified)",
+"to": [
+"Isa.65.1a"
+]
+},
+{
+"ref": "Rom.11.11",
+"type": "repetition",
+"note": "παραζηλόω (provoke to jealousy)",
+"to": [
+"Rom.11.11a"
+]
+}
+],
+"ambiguity": "'They' in 10.18 is not named; Israel is named only in 10.19. 'Their sound' refers in the psalm to the heavens.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "φθόγγος",
+"gloss": "sound"
+},
+{
+"lemma": "παραζηλόω",
+"gloss": "provoke to jealousy"
+},
+{
+"lemma": "ἀποτολμάω",
+"gloss": "be very bold"
+},
+{
+"lemma": "ἀπειθέω",
+"gloss": "disobey"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.10.18a -> Rom.11.11: παραζηλόω",
+"link_words_not_in_target: Rom.10.18a -> Ps.19.5: εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶ",
+"link_words_not_in_target: Rom.10.18a -> Ps.19.5: τὰ ῥήματα αὐτῶν",
+"link_words_not_in_target: Rom.10.18a -> Deut.32.21: κἀγὼ παραζηλώσω αὐτοὺς ἐπ",
+"link_words_not_in_target: Rom.10.18a -> Deut.32.21: οὐκ ἔθνει",
+"link_words_not_in_target: Rom.10.18a -> Deut.32.21: ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς",
+"link_words_not_in_target: Rom.10.18a -> Deut.32.21: ὑμᾶς",
+"link_words_not_in_target: Rom.10.18a -> Isa.65.1: ἐμφανὴς ἐγενόμην τοῖς ἐμὲ μὴ ἐπερωτῶσιν",
+"link_words_not_in_target: Rom.10.18a -> Isa.65.1: εὑρέθην τοῖς ἐμὲ μὴ ζητοῦσιν",
+"link_words_not_in_target: Rom.10.18a -> Isa.65.2: ἐξεπέτασα τὰς χεῖράς μου ὅλην τὴν ἡμέραν"
+]
+},
+{
+"id": "Rom.11.1a",
+"ref": "Rom.11.1",
+"end": "Rom.11.4",
+"heb": "μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; μὴ γένοιτο· καὶ γὰρ ἐγὼ Ἰσραηλίτης εἰμί, ἐκ σπέρματος Ἀβραάμ, φυλῆς Βενιαμίν … Κύριε, τοὺς προφήτας σου ἀπέκτειναν … Κατέλιπον ἐμαυτῷ ἑπτακισχιλίους ἄνδρας, οἵτινες οὐκ ἔκαμψαν γόνυ τῇ Βάαλ",
+"gloss": "did God reject his people? may it not be; for I also am an Israelite, from the seed of Abraham, of the tribe of Benjamin … Lord, they killed your prophets … I left for myself seven thousand men, who did not bend knee to Baal",
+"claim": "Paul denies that God has rejected his people, the people he foreknew, giving himself as an Israelite of Abraham's seed and the tribe of Benjamin; he recalls the scripture where Elijah pleads against Israel, 'Lord, they killed your prophets, tore down your altars, I alone am left and they seek my life', and the divine answer, 'I have kept for myself seven thousand men who did not bend the knee to Baal'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Rom.11.1",
+"note": "self-identification as Israelite, seed of Abraham, tribe of Benjamin"
+},
+{
+"evaluator": "God",
+"of": "the seven thousand",
+"ref": "Rom.11.4",
+"note": "did not bow the knee to Baal (cited)"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography",
+"the_text"
+],
+"form": {
+"label": "diatribe",
+"criterion": "rhetorical questions (λέγω οὖν, μή …) answered with μὴ γένοιτο or explanation with scriptural recollection (ἐν Ἠλίᾳ τί λέγει ἡ γραφή)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "1Kgs.19.10",
+"type": "quotation",
+"note": "τὰ θυσιαστήριά σου κατέσκαψαν καὶ τοὺς προφήτας σου ἀπέκτειναν … ὑπολέλειμμαι … μονώτατος: abridged and reordered; agrees with neither exactly (unverified)",
+"to": [
+"1Kgs.19.9a"
+]
+},
+{
+"ref": "1Kgs.19.14",
+"type": "quotation",
+"note": "same complaint repeated (unverified)",
+"to": [
+"1Kgs.19.11a"
+]
+},
+{
+"ref": "1Kgs.19.18",
+"type": "quotation",
+"note": "καταλείψεις ἐν Ισραηλ ἑπτὰ χιλιάδας … οὐκ ἔκαμψαν γόνυ τῷ Βααλ: Paul's κατέλιπον ἐμαυτῷ and feminine τῇ Βάαλ differ from the Greek Old Testament; first person nearer the Hebrew (והשארתי) (unverified)",
+"to": [
+"1Kgs.19.18a"
+]
+},
+{
+"ref": "1Sam.12.22",
+"type": "callback",
+"note": "οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ (Greek; also Ps 94:14) (unverified)",
+"to": [
+"1Sam.12.20a"
+]
+}
+],
+"ambiguity": "The self-identification 'I am an Israelite' is an ordinary first-person claim of Paul.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἀπωθέω",
+"gloss": "reject"
+},
+{
+"lemma": "προγινώσκω",
+"gloss": "foreknow"
+},
+{
+"lemma": "χρηματισμός",
+"gloss": "divine answer"
+},
+{
+"lemma": "καταλείπω",
+"gloss": "leave"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.11.1a -> 1Kgs.19.10: ὑπολέλειμμαι",
+"link_words_in_neither: Rom.11.1a -> 1Kgs.19.10: μονώτατος",
+"link_words_not_in_target: Rom.11.1a -> 1Kgs.19.10: τὰ θυσιαστήριά σου κατέσκαψαν καὶ τοὺς π",
+"link_words_not_in_target: Rom.11.1a -> 1Kgs.19.18: καταλείψεις ἐν Ισραηλ ἑπτὰ χιλιάδας",
+"link_words_not_in_target: Rom.11.1a -> 1Kgs.19.18: οὐκ ἔκαμψαν γόνυ τῷ Βααλ",
+"link_words_not_in_target: Rom.11.1a -> 1Kgs.19.18: κατέλιπον ἐμαυτῷ",
+"link_words_not_in_target: Rom.11.1a -> 1Kgs.19.18: τῇ Βάαλ",
+"link_words_not_in_target: Rom.11.1a -> 1Sam.12.22: οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ"
+]
+},
+{
+"id": "Rom.11.5a",
+"ref": "Rom.11.5",
+"end": "Rom.11.6",
+"heb": "οὕτως οὖν καὶ ἐν τῷ νῦν καιρῷ λεῖμμα κατ’ ἐκλογὴν χάριτος γέγονεν· εἰ δὲ χάριτι, οὐκέτι ἐξ ἔργων, ἐπεὶ ἡ χάρις οὐκέτι γίνεται ⸀χάρις",
+"gloss": "so then also in the present time a remnant according to election of grace has come to be; but if by grace, no longer from works, since grace would no longer become grace",
+"claim": "Paul states that likewise at the present time there is a remnant chosen by grace, and if by grace it is no longer from works, otherwise grace would no longer be grace.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "inference (οὕτως οὖν) with conditional definition"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"divergence": "11.6: some manuscripts add a further clause ('but if from works, it is no longer grace…') (unverified).",
+"keyTerms": [
+{
+"lemma": "λεῖμμα",
+"gloss": "remnant"
+},
+{
+"lemma": "ἐκλογή",
+"gloss": "election"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+},
+{
+"id": "Rom.11.7a",
+"ref": "Rom.11.7",
+"end": "Rom.11.10",
+"heb": "ὃ ἐπιζητεῖ Ἰσραήλ, τοῦτο οὐκ ἐπέτυχεν, ἡ δὲ ἐκλογὴ ἐπέτυχεν· οἱ δὲ λοιποὶ ἐπωρώθησαν, ⸀καθὼς γέγραπται· Ἔδωκεν αὐτοῖς ὁ θεὸς πνεῦμα κατανύξεως … καὶ Δαυὶδ λέγει· Γενηθήτω ἡ τράπεζα αὐτῶν εἰς παγίδα",
+"gloss": "what Israel seeks, this it did not obtain, but the election obtained it; and the rest were hardened, as it is written: God gave them a spirit of stupor … and David says: let their table become a snare",
+"claim": "Paul states that Israel did not obtain what it seeks, but the elect obtained it and the rest were hardened, as written: 'God gave them a spirit of stupor, eyes not to see and ears not to hear, to this day'; and David says: 'let their table become a snare and trap and stumbling-block and recompense for them; let their eyes be darkened so as not to see, and bend their back continually'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Israel (the rest)",
+"ref": "Rom.11.7",
+"note": "were hardened"
+}
+],
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "question and answer with two citation formulas"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "ὀφθαλμοὺς τοῦ μὴ βλέπειν",
+"gloss": "eyes so as not to see",
+"class": "negative_purpose",
+"who": "God (cited)"
+}
+],
+"links": [
+{
+"ref": "Deut.29.3",
+"type": "quotation",
+"note": "οὐκ ἔδωκεν κύριος ὁ θεὸς ὑμῖν … ὀφθαλμοὺς βλέπειν καὶ ὦτα ἀκούειν ἕως τῆς ἡμέρας ταύτης: reshaped; agrees with neither exactly (unverified)",
+"to": [
+"Deut.29.1a"
+]
+},
+{
+"ref": "Isa.29.10",
+"type": "quotation",
+"note": "πεπότικεν ὑμᾶς κύριος πνεύματι κατανύξεως (Greek) (unverified)",
+"to": [
+"Isa.29.9a"
+]
+},
+{
+"ref": "Ps.69.23",
+"type": "quotation",
+"note": "γενηθήτω ἡ τράπεζα αὐτῶν ἐνώπιον αὐτῶν εἰς παγίδα καὶ εἰς ἀνταπόδοσιν καὶ εἰς σκάνδαλον (Greek Ps 68:23): Paul adds εἰς θήραν and reorders (unverified)",
+"to": [
+"Ps.69.23a"
+]
+},
+{
+"ref": "Ps.69.24",
+"type": "quotation",
+"note": "σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον: agrees with the Greek Old Testament (unverified)",
+"to": [
+"Ps.69.23a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "πωρόω",
+"gloss": "harden"
+},
+{
+"lemma": "κατάνυξις",
+"gloss": "stupor"
+},
+{
+"lemma": "παγίς",
+"gloss": "snare"
+},
+{
+"lemma": "σκοτίζω",
+"gloss": "darken"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.11.7a -> Deut.29.3: οὐκ ἔδωκεν κύριος ὁ θεὸς ὑμῖν",
+"link_words_not_in_target: Rom.11.7a -> Deut.29.3: ὀφθαλμοὺς βλέπειν καὶ ὦτα ἀκούειν ἕως τῆ",
+"link_words_not_in_target: Rom.11.7a -> Isa.29.10: πεπότικεν ὑμᾶς κύριος πνεύματι κατανύξεω",
+"link_words_not_in_target: Rom.11.7a -> Ps.69.23: γενηθήτω ἡ τράπεζα αὐτῶν ἐνώπιον αὐτῶν ε",
+"link_words_not_in_target: Rom.11.7a -> Ps.69.23: εἰς θήραν",
+"link_words_not_in_target: Rom.11.7a -> Ps.69.24: σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ β",
+"link_words_not_in_target: Rom.11.7a -> Ps.69.24: καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον"
+]
+},
+{
+"id": "Rom.11.11a",
+"ref": "Rom.11.11",
+"end": "Rom.11.12",
+"heb": "μὴ ἔπταισαν ἵνα πέσωσιν; μὴ γένοιτο· ἀλλὰ τῷ αὐτῶν παραπτώματι ἡ σωτηρία τοῖς ἔθνεσιν, εἰς τὸ παραζηλῶσαι αὐτούς … πόσῳ μᾶλλον τὸ πλήρωμα αὐτῶν",
+"gloss": "did they stumble so that they might fall? may it not be; but by their trespass salvation came to the nations, to make them jealous … how much more their fullness",
+"claim": "Paul denies that Israel stumbled so as to fall; by their trespass salvation has come to the nations to provoke Israel to jealousy, and if their trespass means riches for the world and their defeat riches for the nations, how much more their full inclusion.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "diatribe",
+"criterion": "rhetorical questions (λέγω οὖν, μή …) answered with μὴ γένοιτο or explanation"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "μὴ ἔπταισαν ἵνα πέσωσιν",
+"gloss": "did they stumble so that they might fall",
+"class": "result",
+"who": "Israel's stumbling (rejected as its outcome)"
+},
+{
+"marker": "other",
+"heb": "εἰς τὸ παραζηλῶσαι αὐτούς",
+"gloss": "to make them jealous",
+"class": "purpose",
+"who": "God (implied)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "πόσῳ μᾶλλον τὸ πλήρωμα αὐτῶν",
+"note": "Israel's fullness is said to bring 'how much more' than their trespass brought to the world."
+},
+"links": [
+{
+"ref": "Rom.10.19",
+"type": "repetition",
+"note": "παραζηλόω from Deut 32:21",
+"to": [
+"Rom.10.18a"
+]
+},
+{
+"ref": "Deut.32.21",
+"type": "callback",
+"note": "παραζηλώσω (unverified)",
+"to": [
+"Deut.32.19a"
+]
+}
+],
+"ambiguity": "ἵνα in the rejected question may express purpose or result.",
+"flag": {
+"reason": "Classification of ἵνα in 11.11 (purpose or result) is uncertain."
+},
+"keyTerms": [
+{
+"lemma": "πταίω",
+"gloss": "stumble"
+},
+{
+"lemma": "παράπτωμα",
+"gloss": "trespass"
+},
+{
+"lemma": "παραζηλόω",
+"gloss": "provoke to jealousy"
+},
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.11.11a -> Rom.10.19: παραζηλόω",
+"link_words_in_neither: Rom.11.11a -> Deut.32.21: παραζηλώσω"
+]
+},
+{
+"id": "Rom.11.13a",
+"ref": "Rom.11.13",
+"end": "Rom.11.15",
+"heb": "Ὑμῖν ⸀δὲ λέγω τοῖς ἔθνεσιν. ἐφ’ ὅσον μὲν ⸀οὖν εἰμι ἐγὼ ἐθνῶν ἀπόστολος, τὴν διακονίαν μου δοξάζω, εἴ πως παραζηλώσω μου τὴν σάρκα καὶ σώσω τινὰς ἐξ αὐτῶν … τίς ἡ πρόσλημψις εἰ μὴ ζωὴ ἐκ νεκρῶν;",
+"gloss": "and to you I speak, the nations. inasmuch then as I am apostle of nations, I glorify my ministry, if somehow I may make my flesh jealous and save some of them … what is the acceptance but life from dead ones?",
+"claim": "Paul tells the readers from the nations that, as apostle to the nations, he magnifies his ministry in the hope of provoking his own kin to jealousy and saving some of them; if their rejection is reconciliation of the world, their acceptance will be life from the dead.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome from the nations",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "Rom.11.13",
+"note": "self-description as apostle of the nations"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "direct address to a subgroup (ὑμῖν … τοῖς ἔθνεσιν) with first-person self-description"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἴ πως παραζηλώσω μου τὴν σάρκα καὶ σώσω τινὰς ἐξ αὐτῶν",
+"gloss": "if somehow I may make my flesh jealous and save some of them",
+"class": "purpose",
+"who": "Paul"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "τίς ἡ πρόσλημψις εἰ μὴ ζωὴ ἐκ νεκρῶν",
+"note": "Their acceptance is set beyond their rejection (reconciliation of the world) as 'life from the dead'."
+},
+"ambiguity": "'Life from the dead' is not further explained.",
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "διακονία",
+"gloss": "ministry"
+},
+{
+"lemma": "ἀποβολή",
+"gloss": "rejection"
+},
+{
+"lemma": "πρόσλημψις",
+"gloss": "acceptance"
+}
+]
+},
+{
+"id": "Rom.11.16a",
+"ref": "Rom.11.16",
+"end": "Rom.11.18",
+"heb": "εἰ δὲ ἡ ἀπαρχὴ ἁγία, καὶ τὸ φύραμα· καὶ εἰ ἡ ῥίζα ἁγία, καὶ οἱ κλάδοι … σὺ δὲ ἀγριέλαιος ὢν ἐνεκεντρίσθης ἐν αὐτοῖς … οὐ σὺ τὴν ῥίζαν βαστάζεις ἀλλὰ ἡ ῥίζα σέ",
+"gloss": "and if the firstfruit is holy, so also the lump; and if the root is holy, so also the branches … and you, being a wild olive, were grafted in among them … you do not bear the root but the root bears you",
+"claim": "Paul states that if the firstfruit is holy so is the lump, and if the root is holy so are the branches; he tells the reader from the nations, a wild olive grafted in among the branches to share the root's richness after some branches were broken off, not to boast over the branches, since the root supports him, not he the root.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "a reader from the nations (second person singular)",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "allegory",
+"criterion": "extended metaphor (olive tree) with second-person singular address"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Num.15.20",
+"type": "callback",
+"note": "ἀπαρχὴν φυράματος (Greek Num 15:20-21), firstfruit of the dough (unverified)",
+"to": [
+"Num.15.17a"
+]
+}
+],
+"ambiguity": "The referents of firstfruit and root (patriarchs, Christ, or remnant) are not stated.",
+"flag": {
+"reason": "Num 15:20 link rests on shared ἀπαρχή/φύραμα vocabulary recalled from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀπαρχή",
+"gloss": "firstfruit"
+},
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "κλάδος",
+"gloss": "branch"
+},
+{
+"lemma": "ἐγκεντρίζω",
+"gloss": "graft in"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.11.16a -> Num.15.20: ἀπαρχὴν φυράματος"
+]
+},
+{
+"id": "Rom.11.19a",
+"ref": "Rom.11.19",
+"end": "Rom.11.21",
+"heb": "ἐρεῖς οὖν· Ἐξεκλάσθησαν κλάδοι ἵνα ἐγὼ ἐγκεντρισθῶ. καλῶς· τῇ ἀπιστίᾳ ἐξεκλάσθησαν, σὺ δὲ τῇ πίστει ἕστηκας. μὴ ⸂ὑψηλὰ φρόνει⸃, ἀλλὰ φοβοῦ",
+"gloss": "you will say then: branches were broken off so that I might be grafted in. well: by unbelief they were broken off, and you stand by faith. do not think high things, but fear",
+"claim": "Paul anticipates the reader's claim that branches were broken off so that he might be grafted in, grants it, states that they were broken off for unbelief and he stands by faith, and warns him not to be high-minded but to fear, for if God did not spare the natural branches he will not spare him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "a reader from the nations (second person singular)",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "diatribe",
+"criterion": "anticipated objection (ἐρεῖς οὖν) with concession and imperatives"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἐγὼ ἐγκεντρισθῶ",
+"gloss": "so that I might be grafted in",
+"class": "purpose",
+"who": "the interlocutor's claim about God's purpose"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "μὴ ⸂ὑψηλὰ φρόνει⸃, ἀλλὰ φοβοῦ",
+"note": "Fear is commanded over high-mindedness."
+},
+"keyTerms": [
+{
+"lemma": "ἀπιστία",
+"gloss": "unbelief"
+},
+{
+"lemma": "ὑψηλὸς φρονέω",
+"gloss": "be high-minded"
+},
+{
+"lemma": "φοβέομαι",
+"gloss": "fear"
+},
+{
+"lemma": "φείδομαι",
+"gloss": "spare"
+}
+]
+},
+{
+"id": "Rom.11.22a",
+"ref": "Rom.11.22",
+"end": "Rom.11.24",
+"heb": "ἴδε οὖν χρηστότητα καὶ ἀποτομίαν θεοῦ· ἐπὶ μὲν τοὺς πεσόντας ⸀ἀποτομία, ἐπὶ δὲ σὲ ⸂χρηστότης θεοῦ⸃, ἐὰν ⸀ἐπιμένῃς τῇ χρηστότητι … δυνατὸς γάρ ⸂ἐστιν ὁ θεὸς⸃ πάλιν ἐγκεντρίσαι αὐτούς … πόσῳ μᾶλλον οὗτοι οἱ κατὰ φύσιν ἐγκεντρισθήσονται",
+"gloss": "see then the kindness and severity of God: upon those who fell severity, but upon you kindness of God, if you remain in the kindness … for God is able to graft them in again … how much more will these natural ones be grafted in",
+"claim": "Paul tells the reader to note God's kindness and severity: severity toward those who fell, kindness toward him if he continues in it, otherwise he too will be cut off; the others, if they do not continue in unbelief, will be grafted in, for God is able to graft them in again; if he was grafted contrary to nature, how much more will the natural branches be grafted into their own olive tree.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "a reader from the nations (second person singular)",
+"subject": [
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "allegory",
+"criterion": "continued olive-tree metaphor with conditionals and a fortiori"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "πόσῳ μᾶλλον οὗτοι οἱ κατὰ φύσιν ἐγκεντρισθήσονται",
+"note": "Regrafting the natural branches is argued as 'how much more' possible than grafting the wild."
+},
+"keyTerms": [
+{
+"lemma": "χρηστότης",
+"gloss": "kindness"
+},
+{
+"lemma": "ἀποτομία",
+"gloss": "severity"
+},
+{
+"lemma": "ἐκκόπτω",
+"gloss": "cut off"
+},
+{
+"lemma": "δυνατός",
+"gloss": "able"
+}
+]
+},
+{
+"id": "Rom.11.25a",
+"ref": "Rom.11.25",
+"end": "Rom.11.27",
+"heb": "Οὐ γὰρ θέλω ὑμᾶς ἀγνοεῖν, ἀδελφοί, τὸ μυστήριον τοῦτο, ἵνα μὴ ⸀ἦτε ἑαυτοῖς φρόνιμοι, ὅτι πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ, καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται· καθὼς γέγραπται· Ἥξει ἐκ Σιὼν ὁ ⸀ῥυόμενος",
+"gloss": "for I do not want you to be ignorant, brothers, of this mystery, so that you may not be wise in yourselves, that a hardening in part has come to Israel until the fullness of the nations comes in, and so all Israel will be saved; as it is written: the deliverer will come from Zion",
+"claim": "Paul discloses to the brothers, so that they may not be wise in their own estimation, the mystery that a partial hardening has come upon Israel until the fullness of the nations comes in, and so all Israel will be saved, as written: 'the deliverer will come from Zion, he will turn ungodliness from Jacob; and this is my covenant with them when I take away their sins'.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "disclosure formula (οὐ θέλω ὑμᾶς ἀγνοεῖν) with citation formula"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ⸀ἦτε ἑαυτοῖς φρόνιμοι",
+"gloss": "so that you may not be wise in yourselves",
+"class": "negative_purpose",
+"who": "Paul"
+}
+],
+"links": [
+{
+"ref": "Isa.59.20",
+"type": "quotation",
+"note": "ἥξει ἕνεκεν Σιων ὁ ῥυόμενος καὶ ἀποστρέψει ἀσεβείας ἀπὸ Ιακωβ (Greek): Paul has ἐκ Σιών; Hebrew has 'to Zion' and 'to those who turn from transgression in Jacob'; agrees with neither exactly (unverified)",
+"to": [
+"Isa.59.18a"
+]
+},
+{
+"ref": "Isa.59.21",
+"type": "quotation",
+"note": "καὶ αὕτη αὐτοῖς ἡ παρ’ ἐμοῦ διαθήκη (unverified)",
+"to": [
+"Isa.59.18a"
+]
+},
+{
+"ref": "Isa.27.9",
+"type": "quotation",
+"note": "ὅταν ἀφέλωμαι αὐτοῦ τὴν ἁμαρτίαν (Greek) (unverified)",
+"to": [
+"Isa.27.7a"
+]
+}
+],
+"ambiguity": "οὕτως in 11.26 may mean 'in this manner' or 'then'; the deliverer is not named; the identity of 'all Israel' is not further defined.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "μυστήριον",
+"gloss": "mystery"
+},
+{
+"lemma": "πώρωσις",
+"gloss": "hardening"
+},
+{
+"lemma": "πλήρωμα",
+"gloss": "fullness"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "deliver"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.11.25a -> Isa.59.20: ἥξει ἕνεκεν Σιων ὁ ῥυόμενος καὶ ἀποστρέψ",
+"link_words_not_in_target: Rom.11.25a -> Isa.59.20: ἐκ Σιών",
+"link_words_not_in_target: Rom.11.25a -> Isa.59.21: καὶ αὕτη αὐτοῖς ἡ παρ",
+"link_words_not_in_target: Rom.11.25a -> Isa.59.21: ἐμοῦ διαθήκη",
+"link_words_not_in_target: Rom.11.25a -> Isa.27.9: ὅταν ἀφέλωμαι αὐτοῦ τὴν ἁμαρτίαν"
+]
+},
+{
+"id": "Rom.11.28a",
+"ref": "Rom.11.28",
+"end": "Rom.11.32",
+"heb": "κατὰ μὲν τὸ εὐαγγέλιον ἐχθροὶ δι’ ὑμᾶς, κατὰ δὲ τὴν ἐκλογὴν ἀγαπητοὶ διὰ τοὺς πατέρας· ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ … συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν ἵνα τοὺς πάντας ἐλεήσῃ",
+"gloss": "according to the good news enemies for your sake, but according to the election beloved for the sake of the fathers; for irrevocable are the gifts and the calling of God … for God shut up all into disobedience so that he might have mercy on all",
+"claim": "Paul states that as regards the good news Israel are enemies for the readers' sake, but as regards election beloved for the fathers' sake, because God's gifts and calling are irrevocable; as the readers once disobeyed God and now received mercy through their disobedience, so these now disobeyed so that they too may now receive mercy; for God shut up all in disobedience so that he may have mercy on all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Israel",
+"ref": "Rom.11.28",
+"note": "enemies as regards the good news; beloved as regards election"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "letter discourse",
+"criterion": "antithetic parallelism (κατὰ μὲν … κατὰ δέ; ὥσπερ … οὕτως)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ αὐτοὶ ⸀νῦν ἐλεηθῶσιν",
+"gloss": "so that they also may now receive mercy",
+"class": "purpose",
+"who": "God (implied)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα τοὺς πάντας ἐλεήσῃ",
+"gloss": "so that he might have mercy on all",
+"class": "purpose",
+"who": "God"
+}
+],
+"divergence": "11.31: the second ⸀νῦν is omitted or replaced by ὕστερον in some manuscripts (unverified).",
+"ambiguity": "Whether τῷ ὑμετέρῳ ἐλέει in 11.31 goes with ἠπείθησαν or with the ἵνα clause is left open; 'all' in 11.32 is not further defined.",
+"keyTerms": [
+{
+"lemma": "ἐχθρός",
+"gloss": "enemy"
+},
+{
+"lemma": "ἀμεταμέλητος",
+"gloss": "irrevocable"
+},
+{
+"lemma": "συγκλείω",
+"gloss": "shut up"
+},
+{
+"lemma": "ἐλεέω",
+"gloss": "have mercy"
+}
+]
+},
+{
+"id": "Rom.11.33a",
+"ref": "Rom.11.33",
+"end": "Rom.11.36",
+"heb": "Ὦ βάθος πλούτου καὶ σοφίας καὶ γνώσεως θεοῦ· ὡς ἀνεξεραύνητα τὰ κρίματα αὐτοῦ … Τίς γὰρ ἔγνω νοῦν κυρίου; … ὅτι ἐξ αὐτοῦ καὶ δι’ αὐτοῦ καὶ εἰς αὐτὸν τὰ πάντα· αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας, ἀμήν",
+"gloss": "O depth of riches and wisdom and knowledge of God; how unsearchable his judgments … for who knew the mind of the Lord? … because from him and through him and to him are all things; to him the glory forever, amen",
+"claim": "Paul exclaims at the depth of God's riches, wisdom and knowledge and the unsearchability of his judgments and ways, asks who has known the Lord's mind, been his counsellor, or given to him first to be repaid, and declares that all things are from, through and to him, to whom be glory forever.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "God (exclamation) and the readers",
+"subject": [
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "hymn/doxology",
+"criterion": "exclamation (ὦ), rhetorical questions, prepositional triad and doxology with ἀμήν"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Isa.40.13",
+"type": "quotation",
+"note": "τίς ἔγνω νοῦν κυρίου, καὶ τίς αὐτοῦ σύμβουλος ἐγένετο: agrees with the Greek Old Testament (unverified)",
+"to": [
+"Isa.40.12a"
+]
+},
+{
+"ref": "Job.41.3",
+"type": "quotation",
+"note": "ἢ τίς προέδωκεν αὐτῷ, καὶ ἀνταποδοθήσεται αὐτῷ: differs from the Greek Old Testament of Job 41:3; nearer the Hebrew מי הקדימני ואשלם (unverified)",
+"to": [
+"Job.41.1a"
+]
+}
+],
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "βάθος",
+"gloss": "depth"
+},
+{
+"lemma": "ἀνεξεραύνητος",
+"gloss": "unsearchable"
+},
+{
+"lemma": "σύμβουλος",
+"gloss": "counsellor"
+},
+{
+"lemma": "δόξα",
+"gloss": "glory"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.11.33a -> Isa.40.13: τίς ἔγνω νοῦν κυρίου",
+"link_words_not_in_target: Rom.11.33a -> Isa.40.13: καὶ τίς αὐτοῦ σύμβουλος ἐγένετο",
+"link_words_not_in_target: Rom.11.33a -> Job.41.3: ἢ τίς προέδωκεν αὐτῷ",
+"link_words_not_in_target: Rom.11.33a -> Job.41.3: καὶ ἀνταποδοθήσεται αὐτῷ"
+]
+},
+{
+"id": "Rom.12.1a",
+"ref": "Rom.12.1",
+"end": "Rom.12.2",
+"heb": "Παρακαλῶ οὖν ὑμᾶς, ἀδελφοί, διὰ τῶν οἰκτιρμῶν τοῦ θεοῦ παραστῆσαι τὰ σώματα ὑμῶν θυσίαν ζῶσαν ἁγίαν ⸂εὐάρεστον τῷ θεῷ⸃, τὴν λογικὴν λατρείαν ὑμῶν· καὶ μὴ ⸀συσχηματίζεσθε τῷ αἰῶνι τούτῳ, ἀλλὰ ⸀μεταμορφοῦσθε τῇ ἀνακαινώσει τοῦ ⸀νοός",
+"gloss": "I urge you therefore, brothers, through the compassions of God to present your bodies as a living sacrifice, holy, pleasing to God, your reasonable worship; and do not be conformed to this age, but be transformed by the renewal of the mind",
+"claim": "Paul urges the brothers by God's mercies to present their bodies as a living, holy sacrifice pleasing to God, their reasonable worship, and not to be conformed to this age but transformed by the renewal of the mind so as to discern God's will, what is good, pleasing and perfect.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the brothers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "exhortation formula παρακαλῶ … with imperatives"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ δοκιμάζειν ὑμᾶς τί τὸ θέλημα τοῦ θεοῦ",
+"gloss": "so that you may discern what the will of God is",
+"class": "purpose",
+"who": "Paul (for the readers)"
+}
+],
+"ambiguity": "λογικός may mean 'reasonable', 'rational' or 'spiritual'.",
+"keyTerms": [
+{
+"lemma": "θυσία",
+"gloss": "sacrifice"
+},
+{
+"lemma": "λατρεία",
+"gloss": "worship"
+},
+{
+"lemma": "μεταμορφόω",
+"gloss": "transform"
+},
+{
+"lemma": "ἀνακαίνωσις",
+"gloss": "renewal"
+}
+]
+},
+{
+"id": "Rom.12.3a",
+"ref": "Rom.12.3",
+"end": "Rom.12.3",
+"heb": "Λέγω γὰρ διὰ τῆς χάριτος τῆς δοθείσης μοι παντὶ τῷ ὄντι ἐν ὑμῖν μὴ ὑπερφρονεῖν παρ’ ὃ δεῖ φρονεῖν, ἀλλὰ φρονεῖν εἰς τὸ σωφρονεῖν, ἑκάστῳ ὡς ὁ θεὸς ἐμέρισεν μέτρον πίστεως",
+"gloss": "for I say through the grace given to me to everyone among you not to think more highly than one ought to think, but to think toward being sober-minded, to each as God apportioned a measure of faith",
+"claim": "Paul, by the grace given to him, tells each of the readers not to think of himself beyond what he ought but to think with sober judgment, according to the measure of faith God has apportioned to each.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "authority formula (λέγω διὰ τῆς χάριτος) with infinitive commands"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ ὑπερφρονεῖν παρ’ ὃ δεῖ φρονεῖν",
+"note": "Thinking 'beyond' (ὑπέρ, παρά) what one ought is forbidden; sober thinking is commanded."
+},
+"keyTerms": [
+{
+"lemma": "ὑπερφρονέω",
+"gloss": "think too highly"
+},
+{
+"lemma": "σωφρονέω",
+"gloss": "be sober-minded"
+},
+{
+"lemma": "μέτρον",
+"gloss": "measure"
+}
+]
+},
+{
+"id": "Rom.12.4a",
+"ref": "Rom.12.4",
+"end": "Rom.12.8",
+"heb": "καθάπερ γὰρ ἐν ἑνὶ σώματι ⸂πολλὰ μέλη⸃ ἔχομεν … οὕτως οἱ πολλοὶ ἓν σῶμά ἐσμεν ἐν Χριστῷ … ἔχοντες δὲ χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν ἡμῖν διάφορα, εἴτε προφητείαν κατὰ τὴν ἀναλογίαν τῆς πίστεως",
+"gloss": "for just as in one body we have many members … so we, the many, are one body in Christ … and having gifts differing according to the grace given to us, whether prophecy according to the proportion of faith",
+"claim": "Paul states that as one body has many members with different functions, so the many are one body in Christ and members of one another; having differing gifts by grace, they are to use them: prophecy according to the proportion of faith, service in serving, the teacher in teaching, the exhorter in exhortation, the giver in generosity, the leader with diligence, the one showing mercy with cheerfulness.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "list",
+"criterion": "body analogy (καθάπερ … οὕτως) followed by εἴτε list of gifts"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"keyTerms": [
+{
+"lemma": "σῶμα",
+"gloss": "body"
+},
+{
+"lemma": "μέλος",
+"gloss": "member"
+},
+{
+"lemma": "χάρισμα",
+"gloss": "gift"
+},
+{
+"lemma": "προφητεία",
+"gloss": "prophecy"
+}
+]
+},
+{
+"id": "Rom.12.9a",
+"ref": "Rom.12.9",
+"end": "Rom.12.13",
+"heb": "Ἡ ἀγάπη ἀνυπόκριτος. ἀποστυγοῦντες τὸ πονηρόν, κολλώμενοι τῷ ἀγαθῷ· τῇ φιλαδελφίᾳ εἰς ἀλλήλους φιλόστοργοι, τῇ τιμῇ ἀλλήλους προηγούμενοι … τὴν φιλοξενίαν διώκοντες",
+"gloss": "love unhypocritical. abhorring the evil, clinging to the good; in brotherly love devoted to one another, in honour preferring one another … pursuing hospitality",
+"claim": "Paul exhorts that love be unfeigned: abhor evil, cling to good, be devoted to one another in brotherly love, outdo one another in showing honour, be zealous, fervent in spirit, serving the Lord, rejoicing in hope, enduring affliction, persistent in prayer, sharing in the needs of the holy ones, pursuing hospitality.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "series of imperatival participles, adjectives and infinitives without finite verbs"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "τῇ τιμῇ ἀλλήλους προηγούμενοι",
+"note": "Each is to give precedence (προηγέομαι) to one another in honour."
+},
+"divergence": "12.11: τῷ κυρίῳ vs τῷ καιρῷ ('serving the time') in some manuscripts (unverified).",
+"keyTerms": [
+{
+"lemma": "ἀγάπη",
+"gloss": "love"
+},
+{
+"lemma": "φιλαδελφία",
+"gloss": "brotherly love"
+},
+{
+"lemma": "τιμή",
+"gloss": "honour"
+},
+{
+"lemma": "φιλοξενία",
+"gloss": "hospitality"
+}
+]
+},
+{
+"id": "Rom.12.14a",
+"ref": "Rom.12.14",
+"end": "Rom.12.16",
+"heb": "εὐλογεῖτε τοὺς ⸀διώκοντας, εὐλογεῖτε καὶ μὴ καταρᾶσθε. χαίρειν μετὰ ⸀χαιρόντων, κλαίειν μετὰ κλαιόντων … μὴ γίνεσθε φρόνιμοι παρ’ ἑαυτοῖς",
+"gloss": "bless those who persecute, bless and do not curse. rejoice with those who rejoice, weep with those who weep … do not become wise in your own estimation",
+"claim": "Paul commands the readers to bless persecutors and not curse, to rejoice with those who rejoice and weep with those who weep, to be of one mind, not to aim at lofty things but associate with the lowly, and not to be wise in their own estimation.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "series of imperatival participles, adjectives and infinitives without finite verbs mixed with imperatives"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "μὴ τὰ ὑψηλὰ φρονοῦντες ἀλλὰ τοῖς ταπεινοῖς συναπαγόμενοι",
+"note": "Association with the lowly is set over aiming at high things."
+},
+"links": [
+{
+"ref": "Prov.3.7",
+"type": "callback",
+"note": "μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ (Greek) (unverified)",
+"to": [
+"Prov.3.5a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked allusion to Prov 3:7 recalled from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "εὐλογέω",
+"gloss": "bless"
+},
+{
+"lemma": "καταράομαι",
+"gloss": "curse"
+},
+{
+"lemma": "ταπεινός",
+"gloss": "lowly"
+},
+{
+"lemma": "φρόνιμος",
+"gloss": "wise"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.12.14a -> Prov.3.7: μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ"
+]
+},
+{
+"id": "Rom.12.17a",
+"ref": "Rom.12.17",
+"end": "Rom.12.18",
+"heb": "μηδενὶ κακὸν ἀντὶ κακοῦ ἀποδιδόντες· προνοούμενοι καλὰ ἐνώπιον πάντων ἀνθρώπων· εἰ δυνατόν, τὸ ἐξ ὑμῶν μετὰ πάντων ἀνθρώπων εἰρηνεύοντες",
+"gloss": "repaying to no one evil for evil; taking thought for good things before all men; if possible, as far as it depends on you, being at peace with all men",
+"claim": "Paul commands that they repay no one evil for evil, take thought for what is good before all people, and, if possible, as far as it depends on them, live at peace with all people.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "series of imperatival participles, adjectives and infinitives without finite verbs"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Prov.3.4",
+"type": "callback",
+"note": "προνοοῦ καλὰ ἐνώπιον κυρίου καὶ ἀνθρώπων (Greek) (unverified)",
+"to": [
+"Prov.3.1a"
+]
+}
+],
+"flag": {
+"reason": "Unmarked allusion to Greek Prov 3:4 recalled from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἀποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "προνοέω",
+"gloss": "take thought"
+},
+{
+"lemma": "εἰρηνεύω",
+"gloss": "be at peace"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.12.17a -> Prov.3.4: προνοοῦ καλὰ ἐνώπιον κυρίου καὶ ἀνθρώπων"
+]
+},
+{
+"id": "Rom.12.19a",
+"ref": "Rom.12.19",
+"end": "Rom.12.21",
+"heb": "μὴ ἑαυτοὺς ἐκδικοῦντες, ἀγαπητοί, ἀλλὰ δότε τόπον τῇ ὀργῇ, γέγραπται γάρ· Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω, λέγει κύριος. ⸂ἀλλὰ ἐὰν⸃ πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν … μὴ νικῶ ὑπὸ τοῦ κακοῦ, ἀλλὰ νίκα ἐν τῷ ἀγαθῷ τὸ κακόν",
+"gloss": "not avenging yourselves, beloved, but give place to the wrath, for it is written: vengeance is mine, I will repay, says the Lord. but if your enemy hungers, feed him … do not be conquered by the evil, but conquer the evil with the good",
+"claim": "Paul commands the beloved not to avenge themselves but to leave room for the wrath, citing the Lord's first-person word 'vengeance is mine, I will repay'; instead, if the enemy is hungry they are to feed him, if thirsty give him drink, for so they will heap coals of fire on his head; they are not to be overcome by evil but overcome evil with good.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the beloved in Rome",
+"subject": [
+"humanity",
+"god_nature",
+"the_text"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "prohibition grounded by citation formula (γέγραπται γάρ … λέγει κύριος) with divine first person"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"links": [
+{
+"ref": "Deut.32.35",
+"type": "quotation",
+"note": "ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω (Greek); Paul's ἐμοὶ ἐκδίκησις is nearer the Hebrew לי נקם ושלם; agrees with neither exactly (unverified)",
+"to": [
+"Deut.32.32a"
+]
+},
+{
+"ref": "Prov.25.21",
+"type": "quotation",
+"note": "ἐὰν πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν, ἐὰν διψᾷ, πότιζε αὐτόν: Greek Old Testament wording (unverified)",
+"to": [
+"Prov.25.21a"
+]
+},
+{
+"ref": "Prov.25.22",
+"type": "quotation",
+"note": "τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ: agrees with the Greek Old Testament (unverified)",
+"to": [
+"Prov.25.21a"
+]
+}
+],
+"ambiguity": "Whose wrath (τῇ ὀργῇ) is to be given place is not stated (God's implied by the citation); the sense of 'coals of fire' is not explained.",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἐκδικέω",
+"gloss": "avenge"
+},
+{
+"lemma": "ἐκδίκησις",
+"gloss": "vengeance"
+},
+{
+"lemma": "ἀνταποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "ἐχθρός",
+"gloss": "enemy"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.12.19a -> Deut.32.35: ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω",
+"link_words_not_in_target: Rom.12.19a -> Deut.32.35: ἐμοὶ ἐκδίκησις",
+"link_words_not_in_target: Rom.12.19a -> Prov.25.21: ἐὰν πεινᾷ ὁ ἐχθρός σου",
+"link_words_not_in_target: Rom.12.19a -> Prov.25.21: ψώμιζε αὐτόν",
+"link_words_not_in_target: Rom.12.19a -> Prov.25.21: ἐὰν διψᾷ",
+"link_words_not_in_target: Rom.12.19a -> Prov.25.21: πότιζε αὐτόν",
+"link_words_not_in_target: Rom.12.19a -> Prov.25.22: τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις"
+]
+},
+{
+"id": "Rom.13.1a",
+"ref": "Rom.13.1",
+"end": "Rom.13.2",
+"heb": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω, οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ, αἱ δὲ ⸀οὖσαι ⸀ὑπὸ θεοῦ τεταγμέναι εἰσίν. ὥστε ὁ ἀντιτασσόμενος τῇ ἐξουσίᾳ τῇ τοῦ θεοῦ διαταγῇ ἀνθέστηκεν",
+"gloss": "let every soul be subject to governing authorities, for there is no authority except under God, and those that exist have been appointed by God; so the one who opposes the authority has resisted the ordinance of God",
+"claim": "Paul commands every person to be subject to the governing authorities, because there is no authority except from God and those that exist are appointed by God; whoever resists the authority resists God's ordinance and will receive judgment.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature",
+"law",
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "third-person imperative grounded by γάρ and inference (ὥστε)"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω",
+"note": "Governing authorities are described as 'superior' (ὑπερέχω), to whom subjection is owed."
+},
+"metaCandidate": "Roman imperial and civic authority in Rome in the mid-1st century",
+"keyTerms": [
+{
+"lemma": "ἐξουσία",
+"gloss": "authority"
+},
+{
+"lemma": "ὑποτάσσω",
+"gloss": "subject"
+},
+{
+"lemma": "τάσσω",
+"gloss": "appoint"
+},
+{
+"lemma": "διαταγή",
+"gloss": "ordinance"
+}
+]
+},
+{
+"id": "Rom.13.3a",
+"ref": "Rom.13.3",
+"end": "Rom.13.4",
+"heb": "οἱ γὰρ ἄρχοντες οὐκ εἰσὶν φόβος ⸂τῷ ἀγαθῷ ἔργῳ⸃ ἀλλὰ ⸂τῷ κακῷ … θεοῦ γὰρ διάκονός ἐστιν σοὶ εἰς τὸ ἀγαθόν … οὐ γὰρ εἰκῇ τὴν μάχαιραν φορεῖ· θεοῦ γὰρ διάκονός ἐστιν, ἔκδικος εἰς ὀργὴν τῷ τὸ κακὸν πράσσοντι",
+"gloss": "for rulers are not a terror to the good work but to the evil … for it is God's servant to you for the good … for it does not bear the sword in vain; for it is God's servant, an avenger for wrath to the one who practises evil",
+"claim": "Paul states that rulers are a terror not to good conduct but to bad; one who does good will have praise from the authority, which is God's servant for one's good; one who does evil should fear, for it does not bear the sword in vain but is God's servant, an avenger for wrath on the evildoer.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "each reader (second person singular)",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the governing authority",
+"ref": "Rom.13.4",
+"note": "God's servant for good and avenger for wrath on evildoers"
+}
+],
+"subject": [
+"god_nature",
+"law"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "second-person singular conditional instruction with γάρ grounds"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ ἀγαθόν",
+"gloss": "for the good",
+"class": "purpose",
+"who": "God (in appointing the authority)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ἄρχων",
+"gloss": "ruler"
+},
+{
+"lemma": "διάκονος",
+"gloss": "servant"
+},
+{
+"lemma": "μάχαιρα",
+"gloss": "sword"
+},
+{
+"lemma": "ἔκδικος",
+"gloss": "avenger"
+}
+]
+},
+{
+"id": "Rom.13.5a",
+"ref": "Rom.13.5",
+"end": "Rom.13.7",
+"heb": "διὸ ἀνάγκη ὑποτάσσεσθαι, οὐ μόνον διὰ τὴν ὀργὴν ἀλλὰ καὶ διὰ τὴν συνείδησιν, διὰ τοῦτο γὰρ καὶ φόρους τελεῖτε, λειτουργοὶ γὰρ θεοῦ εἰσιν … ἀπόδοτε πᾶσι τὰς ὀφειλάς, τῷ τὸν φόρον τὸν φόρον, τῷ τὸ τέλος τὸ τέλος",
+"gloss": "therefore it is necessary to be subject, not only because of the wrath but also because of the conscience, for because of this you also pay tributes, for they are ministers of God … render to all their dues, tribute to whom tribute, toll to whom toll",
+"claim": "Paul states that it is necessary to be subject not only because of wrath but also because of conscience, which is also why the readers pay tribute, since the authorities are God's ministers attending to this; they are to render to all what is owed: tribute, toll, fear and honour to whom each is due.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "inference (διό) and imperative with distributive list"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ μόνον διὰ τὴν ὀργὴν ἀλλὰ καὶ διὰ τὴν συνείδησιν",
+"note": "Conscience is added beyond (οὐ μόνον … ἀλλὰ καί) fear of wrath as a reason for submission."
+},
+"metaCandidate": "Roman taxation (φόρος tribute and τέλος indirect taxes) and tax unrest under Nero (Tacitus, Annals 13.50-51)",
+"keyTerms": [
+{
+"lemma": "φόρος",
+"gloss": "tribute"
+},
+{
+"lemma": "τέλος",
+"gloss": "toll"
+},
+{
+"lemma": "συνείδησις",
+"gloss": "conscience"
+},
+{
+"lemma": "λειτουργός",
+"gloss": "minister"
+}
+]
+},
+{
+"id": "Rom.13.8a",
+"ref": "Rom.13.8",
+"end": "Rom.13.10",
+"heb": "Μηδενὶ μηδὲν ὀφείλετε, εἰ μὴ τὸ ⸂ἀλλήλους ἀγαπᾶν⸃· ὁ γὰρ ἀγαπῶν τὸν ἕτερον νόμον πεπλήρωκεν … ἐν ⸂τῷ λόγῳ τούτῳ⸃ ἀνακεφαλαιοῦται, ⸂ἐν τῷ⸃· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν … πλήρωμα οὖν νόμου ἡ ἀγάπη",
+"gloss": "owe no one anything, except to love one another; for the one who loves the other has fulfilled law … is summed up in this word, in: you shall love your neighbour as yourself … love therefore is fulfilment of law",
+"claim": "Paul commands the readers to owe no one anything except to love one another, because the one who loves the other has fulfilled the law: the commandments 'you shall not commit adultery, not murder, not steal, not covet' and any other are summed up in 'you shall love your neighbour as yourself'; love does no wrong to the neighbour and so is the fulfilment of the law.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "prohibition with exception (εἰ μή) and citation of commandments"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "ἐν ⸂τῷ λόγῳ τούτῳ⸃ ἀνακεφαλαιοῦται",
+"note": "The love commandment is said to sum up every other commandment; love is the law's fulfilment."
+},
+"links": [
+{
+"ref": "Exod.20.13",
+"type": "quotation",
+"note": "οὐ μοιχεύσεις, οὐ φονεύσεις, οὐ κλέψεις: order (adultery before murder) agrees with the Greek Old Testament of Exod 20 / Deut 5, not the Hebrew (unverified)",
+"to": [
+"Exod.20.13a"
+]
+},
+{
+"ref": "Deut.5.17",
+"type": "quotation",
+"note": "Decalogue prohibitions (unverified)",
+"to": [
+"Deut.5.17a"
+]
+},
+{
+"ref": "Exod.20.17",
+"type": "quotation",
+"note": "οὐκ ἐπιθυμήσεις (unverified)",
+"to": [
+"Exod.20.17a"
+]
+},
+{
+"ref": "Lev.19.18",
+"type": "quotation",
+"note": "ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν: agrees verbatim with the Greek Old Testament and the Hebrew (unverified)",
+"to": [
+"Lev.19.17a"
+]
+},
+{
+"ref": "Rom.7.7",
+"type": "repetition",
+"note": "οὐκ ἐπιθυμήσεις",
+"to": [
+"Rom.7.7a"
+]
+}
+],
+"divergence": "13.9: some manuscripts add οὐ ψευδομαρτυρήσεις (unverified).",
+"flag": {
+"reason": "Old Testament quotation: comparison of wording with Hebrew and Greek Old Testament is from memory and unverified at Pass 1."
+},
+"keyTerms": [
+{
+"lemma": "ἀγαπάω",
+"gloss": "love"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fulfil"
+},
+{
+"lemma": "ἀνακεφαλαιόω",
+"gloss": "sum up"
+},
+{
+"lemma": "πλησίον",
+"gloss": "neighbour"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.13.8a -> Exod.20.13: οὐ μοιχεύσεις",
+"link_words_not_in_target: Rom.13.8a -> Exod.20.13: οὐ φονεύσεις",
+"link_words_not_in_target: Rom.13.8a -> Exod.20.13: οὐ κλέψεις",
+"link_words_not_in_target: Rom.13.8a -> Exod.20.17: οὐκ ἐπιθυμήσεις",
+"link_words_not_in_target: Rom.13.8a -> Lev.19.18: ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν"
+]
+},
+{
+"id": "Rom.13.11a",
+"ref": "Rom.13.11",
+"end": "Rom.13.14",
+"heb": "ὥρα ⸂ἤδη ὑμᾶς⸃ ἐξ ὕπνου ἐγερθῆναι, νῦν γὰρ ἐγγύτερον ἡμῶν ἡ σωτηρία ἢ ὅτε ἐπιστεύσαμεν. ἡ νὺξ προέκοψεν, ἡ δὲ ἡμέρα ἤγγικεν … ἀλλὰ ἐνδύσασθε τὸν κύριον Ἰησοῦν Χριστόν, καὶ τῆς σαρκὸς πρόνοιαν μὴ ποιεῖσθε εἰς ἐπιθυμίας",
+"gloss": "it is already the hour for you to rise from sleep, for now salvation is nearer to us than when we believed. the night is far advanced, and the day has drawn near … but put on the Lord Jesus Christ, and make no provision for the flesh for desires",
+"claim": "Paul states that, knowing the time, it is already the hour to wake from sleep, for salvation is nearer now than when 'we' first believed; the night is far gone and the day near, so they are to put off the works of darkness and put on the weapons of light, walk decently as in the day, not in revelry, drunkenness, debauchery, licentiousness, strife or jealousy, but put on the Lord Jesus Christ and make no provision for the flesh.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "paraenesis",
+"criterion": "eschatological motivation followed by hortatory subjunctives and imperatives"
+},
+"setting": "Letter to all the beloved of God in Rome (Rom.1.7), whom Paul has not yet visited (Rom.1.10-13).",
+"priority": {
+"kind": "ranking",
+"heb": "ἐγγύτερον ἡμῶν ἡ σωτηρία ἢ ὅτε ἐπιστεύσαμεν",
+"note": "Salvation is said to be nearer now than at the time of first believing."
+},
+"keyTerms": [
+{
+"lemma": "ὕπνος",
+"gloss": "sleep"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+},
+{
+"lemma": "ἐνδύω",
+"gloss": "put on"
+},
+{
+"lemma": "πρόνοια",
+"gloss": "provision"
+}
+]
+},
+{
+"id": "Rom.14.1a",
+"ref": "Rom.14.1",
+"end": "Rom.14.4",
+"heb": "Τὸν δὲ ἀσθενοῦντα τῇ πίστει προσλαμβάνεσθε … ὁ θεὸς γὰρ αὐτὸν προσελάβετο … δυνατεῖ γὰρ⸃ ὁ ⸀κύριος στῆσαι αὐτόν",
+"gloss": "Now the one being weak in the faith, receive … for God has received him … for the Lord is able to make him stand",
+"claim": "Paul instructs the Roman believers to receive the one weak in faith without disputes over opinions; the one who eats all things is not to despise the one who eats vegetables, nor the latter judge the former, because God has received him; Paul states that each servant stands or falls to his own master and the Lord is able to make him stand.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the one who eats only vegetables",
+"ref": "Rom.14.2",
+"note": "called 'the one being weak' (ὁ ἀσθενῶν)"
+}
+],
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "epistolary exhortation",
+"criterion": "second-person imperatives with grounding γάρ clauses in a letter body"
+},
+"setting": "Letter to the believers in Rome; the community includes those who eat all things and those who eat only vegetables.",
+"divergence": "SBLGNT sigla at 14.3 (ὁ δέ) and 14.4 (δυνατεῖ γάρ; κύριος, some manuscripts θεός); unverified.",
+"flag": {
+"reason": "Manuscript variant at 14.4 (κύριος/θεός) noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "προσλαμβάνω",
+"gloss": "receive, welcome"
+},
+{
+"lemma": "ἀσθενέω",
+"gloss": "be weak"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+}
+]
+},
+{
+"id": "Rom.14.5a",
+"ref": "Rom.14.5",
+"end": "Rom.14.6",
+"heb": "Ὃς ⸀μὲν κρίνει ἡμέραν παρ’ ἡμέραν … ἕκαστος ἐν τῷ ἰδίῳ νοῒ πληροφορείσθω … ὁ φρονῶν τὴν ἡμέραν κυρίῳ ⸀φρονεῖ",
+"gloss": "One judges a day above a day … let each be fully convinced in his own mind … the one who regards the day regards it to the Lord",
+"claim": "Paul writes that one person esteems one day above another while another esteems every day alike, that each should be fully convinced in his own mind, and that the one who observes the day, the one who eats and the one who abstains each do so to the Lord and give thanks to God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "epistolary exhortation",
+"criterion": "second-person imperatives with grounding γάρ clauses in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"keyTerms": [
+{
+"lemma": "ἡμέρα",
+"gloss": "day"
+},
+{
+"lemma": "πληροφορέω",
+"gloss": "be fully convinced"
+},
+{
+"lemma": "εὐχαριστέω",
+"gloss": "give thanks"
+}
+]
+},
+{
+"id": "Rom.14.7a",
+"ref": "Rom.14.7",
+"end": "Rom.14.9",
+"heb": "Οὐδεὶς γὰρ ἡμῶν ἑαυτῷ ζῇ … τοῦ κυρίου ἐσμέν. εἰς τοῦτο γὰρ ⸀Χριστὸς ⸀ἀπέθανεν καὶ ἔζησεν ἵνα καὶ νεκρῶν καὶ ζώντων κυριεύσῃ",
+"gloss": "For none of us lives to himself … we are the Lord's. For to this end Christ died and lived, that he might be Lord of both dead and living",
+"claim": "Paul writes that none of the believers lives or dies to himself, that living or dying they belong to the Lord, and that Christ died and lived for this purpose: to be Lord of both the dead and the living.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"humanity"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ νεκρῶν καὶ ζώντων κυριεύσῃ",
+"gloss": "that he might be Lord of both dead and living",
+"class": "purpose",
+"who": "Christ (purpose of his dying and living)"
+}
+],
+"keyTerms": [
+{
+"lemma": "κυριεύω",
+"gloss": "be lord, rule"
+},
+{
+"lemma": "ἀποθνῄσκω",
+"gloss": "die"
+},
+{
+"lemma": "ζάω",
+"gloss": "live"
+}
+]
+},
+{
+"id": "Rom.14.10a",
+"ref": "Rom.14.10",
+"end": "Rom.14.12",
+"heb": "πάντες γὰρ παραστησόμεθα τῷ βήματι τοῦ ⸀θεοῦ, γέγραπται γάρ· Ζῶ ἐγώ, λέγει κύριος, ὅτι ἐμοὶ κάμψει πᾶν γόνυ, καὶ ⸂πᾶσα γλῶσσα ἐξομολογήσεται⸃ τῷ θεῷ … ἕκαστος ἡμῶν περὶ ἑαυτοῦ λόγον ⸀δώσει",
+"gloss": "for we all shall stand before the judgment seat of God, for it is written: 'I live, says the Lord, that to me every knee shall bend, and every tongue shall confess to God' … each of us shall give account concerning himself",
+"claim": "Paul asks why the addressee judges or despises his brother, states that all will stand before the judgment seat of God, cites a written oath of the Lord that every knee will bow to him and every tongue confess to God, and concludes that each will give an account of himself.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome (singular 'you' addressed rhetorically)",
+"subject": [
+"god_nature",
+"the_text",
+"humanity"
+],
+"form": {
+"label": "scriptural citation in argument",
+"criterion": "introductory formula (γέγραπται, λέγει) followed by quoted wording"
+},
+"setting": "Letter to the believers in Rome.",
+"links": [
+{
+"ref": "Isa.45.23",
+"type": "quotation",
+"note": "κάμψει πᾶν γόνυ … πᾶσα γλῶσσα; Hebrew כִּי־לִי תִּכְרַע כָּל־בֶּרֶךְ תִּשָּׁבַע כָּל־לָשׁוֹן ('swear'); ἐξομολογήσεται agrees with some Greek OT manuscripts rather than the Hebrew 'swear'; unverified",
+"to": [
+"Isa.45.22a"
+]
+},
+{
+"ref": "Isa.49.18",
+"type": "formula",
+"note": "Ζῶ ἐγώ, λέγει κύριος matches the oath formula חַי־אָנִי נְאֻם־יְהוָה (Greek OT ζῶ ἐγώ λέγει κύριος); unverified",
+"to": [
+"Isa.49.17a"
+]
+},
+{
+"ref": "Phil.2.10",
+"type": "repetition",
+"note": "πᾶν γόνυ κάμψῃ … πᾶσα γλῶσσα ἐξομολογήσηται",
+"to": [
+"Phil.2.9a"
+]
+}
+],
+"divergence": "14.10 θεοῦ (siglum; many manuscripts Χριστοῦ). Quotation in 14.11 combines an oath formula with Isa 45:23 in a wording close to the Greek OT. Unverified.",
+"flag": {
+"reason": "Source-text agreement of the quotation and the θεοῦ/Χριστοῦ variant are stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βῆμα",
+"gloss": "judgment seat"
+},
+{
+"lemma": "γόνυ",
+"gloss": "knee"
+},
+{
+"lemma": "ἐξομολογέω",
+"gloss": "confess, acknowledge"
+},
+{
+"lemma": "λόγος",
+"gloss": "account"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.14.10a -> Isa.45.23: κάμψει πᾶν γόνυ",
+"link_words_not_in_target: Rom.14.10a -> Isa.45.23: πᾶσα γλῶσσα",
+"link_words_not_in_target: Rom.14.10a -> Isa.45.23: ἐξομολογήσεται",
+"link_words_not_in_target: Rom.14.10a -> Isa.49.18: Ζῶ ἐγώ",
+"link_words_not_in_target: Rom.14.10a -> Isa.49.18: λέγει κύριος",
+"link_words_not_in_target: Rom.14.10a -> Isa.49.18: ζῶ ἐγώ λέγει κύριος"
+]
+},
+{
+"id": "Rom.14.13a",
+"ref": "Rom.14.13",
+"end": "Rom.14.16",
+"heb": "μὴ τιθέναι πρόσκομμα τῷ ἀδελφῷ ἢ σκάνδαλον. οἶδα καὶ πέπεισμαι ἐν κυρίῳ Ἰησοῦ ὅτι οὐδὲν κοινὸν δι’ ⸀ἑαυτοῦ … μὴ τῷ βρώματί σου ἐκεῖνον ἀπόλλυε ὑπὲρ οὗ Χριστὸς ἀπέθανεν",
+"gloss": "not to put a stumbling-block before the brother or a snare. I know and am persuaded in the Lord Jesus that nothing is common in itself … do not by your food destroy that one for whom Christ died",
+"claim": "Paul tells the believers to stop judging one another and instead resolve not to put a stumbling block before a brother; he states that he knows and is persuaded in the Lord Jesus that nothing is unclean in itself, except to the one who reckons it unclean, and that grieving a brother over food is not walking in love, since Christ died for that brother.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "epistolary exhortation",
+"criterion": "second-person imperatives with grounding γάρ clauses in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"keyTerms": [
+{
+"lemma": "κοινός",
+"gloss": "common, unclean"
+},
+{
+"lemma": "πρόσκομμα",
+"gloss": "stumbling-block"
+},
+{
+"lemma": "σκάνδαλον",
+"gloss": "snare, cause of offence"
+}
+]
+},
+{
+"id": "Rom.14.17a",
+"ref": "Rom.14.17",
+"end": "Rom.14.19",
+"heb": "οὐ γάρ ἐστιν ἡ βασιλεία τοῦ θεοῦ βρῶσις καὶ πόσις, ἀλλὰ δικαιοσύνη καὶ εἰρήνη καὶ χαρὰ ἐν πνεύματι ἁγίῳ",
+"gloss": "For the kingdom of God is not eating and drinking, but righteousness and peace and joy in the Holy Spirit",
+"claim": "Paul states that the kingdom of God is not eating and drinking but righteousness, peace and joy in the Holy Spirit; the one serving Christ in this is well-pleasing to God and approved by people, so the believers are to pursue the things of peace and mutual building up.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the one serving Christ in this",
+"ref": "Rom.14.18",
+"note": "'well-pleasing to God and approved by people' (εὐάρεστος τῷ θεῷ καὶ δόκιμος τοῖς ἀνθρώποις)"
+}
+],
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"keyTerms": [
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+},
+{
+"lemma": "δικαιοσύνη",
+"gloss": "righteousness"
+},
+{
+"lemma": "εἰρήνη",
+"gloss": "peace"
+},
+{
+"lemma": "οἰκοδομή",
+"gloss": "building up"
+}
+]
+},
+{
+"id": "Rom.14.20a",
+"ref": "Rom.14.20",
+"end": "Rom.14.23",
+"heb": "μὴ ἕνεκεν βρώματος κατάλυε τὸ ἔργον τοῦ θεοῦ. πάντα μὲν καθαρά … πᾶν δὲ ὃ οὐκ ἐκ πίστεως ἁμαρτία ⸀ἐστίν",
+"gloss": "Do not for the sake of food tear down the work of God. All things indeed are clean … and everything that is not from faith is sin",
+"claim": "Paul writes that the work of God is not to be destroyed for food; all things are clean, but it is evil for the one who eats with offence; it is good not to eat meat or drink wine if a brother stumbles; the faith one has is to be kept before God; the one who doubts and eats is condemned, because whatever is not from faith is sin.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the one who does not judge himself in what he approves",
+"ref": "Rom.14.22",
+"note": "pronounced 'blessed' (μακάριος)"
+}
+],
+"subject": [
+"law",
+"humanity"
+],
+"form": {
+"label": "epistolary exhortation",
+"criterion": "second-person imperatives with grounding γάρ clauses in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"divergence": "Some manuscripts place the doxology (16:25-27 in other editions) after 14:23; it does not appear in this unit's text. Unverified.",
+"flag": {
+"reason": "Placement of the doxology in manuscripts is noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "καθαρός",
+"gloss": "clean"
+},
+{
+"lemma": "πίστις",
+"gloss": "faith"
+},
+{
+"lemma": "ἁμαρτία",
+"gloss": "sin"
+},
+{
+"lemma": "κατακρίνω",
+"gloss": "condemn"
+}
+]
+},
+{
+"id": "Rom.15.1a",
+"ref": "Rom.15.1",
+"end": "Rom.15.3",
+"heb": "Ὀφείλομεν δὲ ἡμεῖς οἱ δυνατοὶ τὰ ἀσθενήματα τῶν ἀδυνάτων βαστάζειν … καὶ γὰρ ὁ Χριστὸς οὐχ ἑαυτῷ ἤρεσεν· ἀλλὰ καθὼς γέγραπται· Οἱ ὀνειδισμοὶ τῶν ὀνειδιζόντων σε ἐπέπεσαν ἐπ’ ἐμέ",
+"gloss": "We the strong ought to bear the weaknesses of the powerless … for Christ too did not please himself, but as it is written: 'The reproaches of those reproaching you fell on me'",
+"claim": "Paul writes that the strong ought to bear the weaknesses of the powerless and not please themselves, each pleasing his neighbour for good, because Christ did not please himself; he cites a written word, 'the reproaches of those reproaching you fell on me', as describing this.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "himself and those with him",
+"ref": "Rom.15.1",
+"note": "called 'the strong' (οἱ δυνατοί)"
+}
+],
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "scriptural citation in argument",
+"criterion": "introductory formula (γέγραπται, λέγει) followed by quoted wording"
+},
+"setting": "Letter to the believers in Rome.",
+"links": [
+{
+"ref": "Ps.69.10",
+"type": "quotation",
+"note": "οἱ ὀνειδισμοὶ τῶν ὀνειδιζόντων σε ἐπέπεσαν ἐπ’ ἐμέ = Hebrew וְחֶרְפּוֹת חוֹרְפֶיךָ נָפְלוּ עָלָי; wording agrees with the Greek OT (Ps 68:10) and corresponds to the Hebrew; unverified",
+"to": [
+"Ps.69.6a"
+]
+}
+],
+"flag": {
+"reason": "Agreement of the quotation with the Greek OT is stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "βαστάζω",
+"gloss": "bear"
+},
+{
+"lemma": "ἀρέσκω",
+"gloss": "please"
+},
+{
+"lemma": "ὀνειδισμός",
+"gloss": "reproach"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.15.1a -> Ps.69.10: οἱ ὀνειδισμοὶ τῶν ὀνειδιζόντων σε ἐπέπεσ",
+"link_words_not_in_target: Rom.15.1a -> Ps.69.10: ἐμέ"
+]
+},
+{
+"id": "Rom.15.4a",
+"ref": "Rom.15.4",
+"end": "Rom.15.4",
+"heb": "ὅσα γὰρ προεγράφη, ⸀εἰς τὴν ἡμετέραν διδασκαλίαν ⸀ἐγράφη, ἵνα διὰ τῆς ὑπομονῆς καὶ διὰ τῆς παρακλήσεως τῶν γραφῶν τὴν ἐλπίδα ἔχωμεν",
+"gloss": "For whatever was written beforehand was written for our instruction, that through endurance and through the encouragement of the writings we might have hope",
+"claim": "Paul states that whatever was written beforehand was written for the instruction of himself and his readers, so that through endurance and the encouragement of the writings they might have hope.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα … τὴν ἐλπίδα ἔχωμεν",
+"gloss": "that … we might have hope",
+"class": "purpose",
+"who": "purpose of what was written (agent of writing not named)"
+}
+],
+"links": [
+{
+"ref": "1Cor.10.11",
+"type": "repetition",
+"note": "ἐγράφη … πρὸς νουθεσίαν ἡμῶν / εἰς τὴν ἡμετέραν διδασκαλίαν ἐγράφη",
+"to": [
+"1Cor.10.11a"
+]
+}
+],
+"ambiguity": "Who wrote, or purposed the writing, is not named (passive ἐγράφη).",
+"keyTerms": [
+{
+"lemma": "προγράφω",
+"gloss": "write beforehand"
+},
+{
+"lemma": "διδασκαλία",
+"gloss": "instruction"
+},
+{
+"lemma": "γραφή",
+"gloss": "writing, scripture"
+},
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+}
+]
+},
+{
+"id": "Rom.15.5a",
+"ref": "Rom.15.5",
+"end": "Rom.15.6",
+"heb": "ὁ δὲ θεὸς τῆς ὑπομονῆς καὶ τῆς παρακλήσεως δῴη ὑμῖν τὸ αὐτὸ φρονεῖν … ἵνα ὁμοθυμαδὸν ἐν ἑνὶ στόματι δοξάζητε τὸν θεὸν καὶ πατέρα τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+"gloss": "Now may the God of endurance and encouragement give you to think the same … that with one accord, with one mouth, you may glorify the God and Father of our Lord Jesus Christ",
+"claim": "Paul prays that the God of endurance and encouragement grant the believers to be like-minded according to Christ Jesus, so that together with one mouth they glorify the God and Father of their Lord Jesus Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "prayer-wish",
+"criterion": "optative δῴη with divine subject, followed by ἵνα clause"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ὁμοθυμαδὸν ἐν ἑνὶ στόματι δοξάζητε τὸν θεὸν",
+"gloss": "that with one accord … you may glorify God",
+"class": "purpose",
+"who": "Paul (purpose of the prayer)"
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑπομονή",
+"gloss": "endurance"
+},
+{
+"lemma": "ὁμοθυμαδόν",
+"gloss": "with one accord"
+},
+{
+"lemma": "δοξάζω",
+"gloss": "glorify"
+}
+]
+},
+{
+"id": "Rom.15.7a",
+"ref": "Rom.15.7",
+"end": "Rom.15.9",
+"heb": "καθὼς καὶ ὁ Χριστὸς προσελάβετο ⸀ὑμᾶς, εἰς δόξαν ⸀τοῦ θεοῦ. λέγω ⸀γὰρ ⸀Χριστὸν διάκονον ⸀γεγενῆσθαι περιτομῆς ὑπὲρ ἀληθείας θεοῦ, εἰς τὸ βεβαιῶσαι τὰς ἐπαγγελίας τῶν πατέρων, τὰ δὲ ἔθνη ὑπὲρ ἐλέους δοξάσαι τὸν θεόν",
+"gloss": "as also Christ received you, to the glory of God. For I say Christ has become a servant of circumcision for the truth of God, to confirm the promises of the fathers, and the nations to glorify God for mercy",
+"claim": "Paul tells the believers to receive one another as Christ received them, and states that Christ became a servant of the circumcision on behalf of God's truth, to confirm the promises made to the fathers, and so that the nations glorify God for mercy.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "other",
+"heb": "εἰς τὸ βεβαιῶσαι τὰς ἐπαγγελίας τῶν πατέρων",
+"gloss": "to confirm the promises of the fathers",
+"class": "purpose",
+"who": "Christ's servanthood (God's truth)"
+}
+],
+"divergence": "15.7 ὑμᾶς (some manuscripts ἡμᾶς) and τοῦ θεοῦ marked by sigla; unverified.",
+"ambiguity": "The construction of τὰ δὲ ἔθνη … δοξάσαι (whether dependent on εἰς τό or on λέγω) is open.",
+"keyTerms": [
+{
+"lemma": "διάκονος",
+"gloss": "servant"
+},
+{
+"lemma": "περιτομή",
+"gloss": "circumcision"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+}
+]
+},
+{
+"id": "Rom.15.9a",
+"ref": "Rom.15.9",
+"end": "Rom.15.12",
+"heb": "καθὼς γέγραπται· Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσι … Εὐφράνθητε, ἔθνη, μετὰ τοῦ λαοῦ αὐτοῦ … Αἰνεῖτε, ⸂πάντα τὰ ἔθνη, τὸν κύριον … Ἔσται ἡ ῥίζα τοῦ Ἰεσσαί, καὶ ὁ ἀνιστάμενος ἄρχειν ἐθνῶν· ἐπ’ αὐτῷ ἔθνη ἐλπιοῦσιν",
+"gloss": "as it is written: 'Therefore I will confess you among nations' … 'Rejoice, nations, with his people' … 'Praise the Lord, all the nations' … 'There shall be the root of Jesse, and the one rising to rule nations; on him nations shall hope'",
+"claim": "Paul cites four written passages, the last named as said by Isaiah, in which nations confess, rejoice with God's people, praise the Lord, and hope in the root of Jesse who rises to rule the nations, as support for the nations glorifying God.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "scriptural citation in argument",
+"criterion": "introductory formula (γέγραπται, λέγει) followed by quoted wording"
+},
+"setting": "Letter to the believers in Rome.",
+"links": [
+{
+"ref": "Ps.18.50",
+"type": "quotation",
+"note": "διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν … καὶ τῷ ὀνόματί σου ψαλῶ = עַל־כֵּן אוֹדְךָ בַגּוֹיִם … וּלְשִׁמְךָ אֲזַמֵּרָה; agrees with the Greek OT minus the vocative κύριε; unverified",
+"to": [
+"Ps.18.47a"
+]
+},
+{
+"ref": "2Sam.22.50",
+"type": "quotation",
+"note": "same wording as Ps.18.50",
+"to": [
+"2Sam.22.47a"
+]
+},
+{
+"ref": "Deut.32.43",
+"type": "quotation",
+"note": "εὐφράνθητε, ἔθνη, μετὰ τοῦ λαοῦ αὐτοῦ agrees with the Greek OT; Hebrew הַרְנִינוּ גוֹיִם עַמּוֹ lacks 'with'; unverified",
+"to": [
+"Deut.32.43a"
+]
+},
+{
+"ref": "Ps.117.1",
+"type": "quotation",
+"note": "αἰνεῖτε … πάντα τὰ ἔθνη = הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם; agrees with Hebrew and Greek OT; unverified",
+"to": [
+"Ps.117.1a"
+]
+},
+{
+"ref": "Isa.11.10",
+"type": "quotation",
+"note": "ἡ ῥίζα τοῦ Ἰεσσαί … ἄρχειν ἐθνῶν … ἔθνη ἐλπιοῦσιν agrees with the Greek OT; Hebrew שֹׁרֶשׁ יִשַׁי … לְנֵס עַמִּים … גּוֹיִם יִדְרֹשׁוּ differs; unverified",
+"to": [
+"Isa.11.10a"
+]
+}
+],
+"flag": {
+"reason": "Source agreement of four quotations stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἔθνος",
+"gloss": "nation, Gentile"
+},
+{
+"lemma": "ῥίζα",
+"gloss": "root"
+},
+{
+"lemma": "ἐλπίζω",
+"gloss": "hope"
+},
+{
+"lemma": "αἰνέω",
+"gloss": "praise"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: Rom.15.9a -> Ps.18.50: κύριε",
+"link_words_not_in_target: Rom.15.9a -> Ps.18.50: διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν",
+"link_words_not_in_target: Rom.15.9a -> Ps.18.50: καὶ τῷ ὀνόματί σου ψαλῶ",
+"link_words_not_in_target: Rom.15.9a -> Deut.32.43: εὐφράνθητε",
+"link_words_not_in_target: Rom.15.9a -> Deut.32.43: ἔθνη",
+"link_words_not_in_target: Rom.15.9a -> Deut.32.43: μετὰ τοῦ λαοῦ αὐτοῦ",
+"link_words_not_in_target: Rom.15.9a -> Ps.117.1: αἰνεῖτε",
+"link_words_not_in_target: Rom.15.9a -> Ps.117.1: πάντα τὰ ἔθνη",
+"link_words_not_in_target: Rom.15.9a -> Isa.11.10: ἡ ῥίζα τοῦ Ἰεσσαί",
+"link_words_not_in_target: Rom.15.9a -> Isa.11.10: ἄρχειν ἐθνῶν",
+"link_words_not_in_target: Rom.15.9a -> Isa.11.10: ἔθνη ἐλπιοῦσιν"
+]
+},
+{
+"id": "Rom.15.13a",
+"ref": "Rom.15.13",
+"end": "Rom.15.13",
+"heb": "ὁ δὲ θεὸς τῆς ἐλπίδος πληρώσαι ὑμᾶς πάσης χαρᾶς καὶ εἰρήνης ἐν τῷ πιστεύειν",
+"gloss": "Now may the God of hope fill you with all joy and peace in believing",
+"claim": "Paul prays that the God of hope fill the believers with all joy and peace in believing, so that they abound in hope by the power of the Holy Spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"god_nature"
+],
+"form": {
+"label": "prayer-wish",
+"criterion": "optative πληρώσαι with divine subject"
+},
+"setting": "Letter to the believers in Rome.",
+"keyTerms": [
+{
+"lemma": "ἐλπίς",
+"gloss": "hope"
+},
+{
+"lemma": "πληρόω",
+"gloss": "fill"
+},
+{
+"lemma": "δύναμις",
+"gloss": "power"
+}
+]
+},
+{
+"id": "Rom.15.14a",
+"ref": "Rom.15.14",
+"end": "Rom.15.16",
+"heb": "τολμηρότερον δὲ ἔγραψα ⸀ὑμῖν … διὰ τὴν χάριν τὴν δοθεῖσάν μοι ⸀ὑπὸ τοῦ θεοῦ εἰς τὸ εἶναί με λειτουργὸν ⸂Χριστοῦ Ἰησοῦ⸃ εἰς τὰ ἔθνη … ἵνα γένηται ἡ προσφορὰ τῶν ἐθνῶν εὐπρόσδεκτος",
+"gloss": "but I wrote to you more boldly … because of the grace given to me by God, that I be a minister of Christ Jesus to the nations … that the offering of the nations might become acceptable",
+"claim": "Paul states that he is persuaded the Roman believers are full of goodness and knowledge, yet he has written to them boldly in part as a reminder, because of the grace given him by God to be a minister of Christ Jesus to the nations, serving the gospel as a priest so that the offering of the nations be acceptable, sanctified by the Holy Spirit.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the believers in Rome",
+"ref": "Rom.15.14",
+"note": "'full of goodness, filled with all knowledge, able to admonish one another'"
+}
+],
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα γένηται ἡ προσφορὰ τῶν ἐθνῶν εὐπρόσδεκτος",
+"gloss": "that the offering of the nations might become acceptable",
+"class": "purpose",
+"who": "Paul's ministry, given by God"
+}
+],
+"keyTerms": [
+{
+"lemma": "λειτουργός",
+"gloss": "minister"
+},
+{
+"lemma": "ἱερουργέω",
+"gloss": "serve as priest"
+},
+{
+"lemma": "προσφορά",
+"gloss": "offering"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+},
+{
+"id": "Rom.15.17a",
+"ref": "Rom.15.17",
+"end": "Rom.15.21",
+"heb": "οὐ γὰρ τολμήσω ⸂τι λαλεῖν⸃ ὧν οὐ κατειργάσατο Χριστὸς δι’ ἐμοῦ … ὥστε με ἀπὸ Ἰερουσαλὴμ καὶ κύκλῳ μέχρι τοῦ Ἰλλυρικοῦ πεπληρωκέναι τὸ εὐαγγέλιον τοῦ Χριστοῦ … ἵνα μὴ ἐπ’ ἀλλότριον θεμέλιον οἰκοδομῶ … Οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ ὄψονται",
+"gloss": "for I will not dare to speak of anything except what Christ worked through me … so that from Jerusalem and around as far as Illyricum I have fulfilled the gospel of Christ … that I might not build on another's foundation … 'Those to whom it was not announced concerning him shall see'",
+"claim": "Paul states that he will speak only of what Christ worked through him for the obedience of the nations, by word and deed, by signs and wonders, by the power of the Spirit, so that he has fully preached the gospel from Jerusalem around to Illyricum; his ambition has been to preach where Christ was not named, so as not to build on another's foundation, as it is written in a passage he cites.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography",
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome; Paul describes the extent of his travels.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα μὴ ἐπ’ ἀλλότριον θεμέλιον οἰκοδομῶ",
+"gloss": "that I might not build on another's foundation",
+"class": "negative_purpose",
+"who": "Paul"
+}
+],
+"links": [
+{
+"ref": "Isa.52.15",
+"type": "quotation",
+"note": "οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ ὄψονται, καὶ οἳ οὐκ ἀκηκόασιν συνήσουσιν agrees with the Greek OT; Hebrew אֲשֶׁר לֹא־סֻפַּר לָהֶם רָאוּ lacks 'concerning him'; unverified",
+"to": [
+"Isa.52.13a"
+]
+}
+],
+"divergence": "15.19 πνεύματος marked by siglum (manuscripts add θεοῦ or ἁγίου); unverified.",
+"metaCandidate": "Roman province of Illyricum; extent of Paul's travels",
+"flag": {
+"reason": "Quotation agreement and variant at 15.19 stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "εὐαγγέλιον",
+"gloss": "gospel"
+},
+{
+"lemma": "σημεῖον",
+"gloss": "sign"
+},
+{
+"lemma": "τέρας",
+"gloss": "wonder"
+},
+{
+"lemma": "θεμέλιος",
+"gloss": "foundation"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: Rom.15.17a -> Isa.52.15: οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ ὄψονται",
+"link_words_not_in_target: Rom.15.17a -> Isa.52.15: καὶ οἳ οὐκ ἀκηκόασιν συνήσουσιν"
+]
+},
+{
+"id": "Rom.15.22a",
+"ref": "Rom.15.22",
+"end": "Rom.15.24",
+"heb": "ἐνεκοπτόμην τὰ πολλὰ τοῦ ἐλθεῖν πρὸς ὑμᾶς … ὡς ⸀ἂν πορεύωμαι εἰς τὴν ⸀Σπανίαν",
+"gloss": "I was hindered many times from coming to you … whenever I travel to Spain",
+"claim": "Paul writes that he has often been hindered from coming to Rome, that he no longer has place in these regions, and that he hopes to see them while passing through to Spain and be sent on by them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "epistolary travel plan",
+"criterion": "first-person statements of intention in a letter"
+},
+"setting": "Letter to the believers in Rome; Paul has longed for many years to come to Rome.",
+"metaCandidate": "Paul's intended journey to Spain; Roman travel routes",
+"keyTerms": [
+{
+"lemma": "ἐγκόπτω",
+"gloss": "hinder"
+},
+{
+"lemma": "Σπανία",
+"gloss": "Spain"
+}
+]
+},
+{
+"id": "Rom.15.25a",
+"ref": "Rom.15.25",
+"end": "Rom.15.29",
+"heb": "νυνὶ δὲ πορεύομαι εἰς Ἰερουσαλὴμ διακονῶν τοῖς ἁγίοις. εὐδόκησαν γὰρ Μακεδονία καὶ Ἀχαΐα κοινωνίαν τινὰ ποιήσασθαι εἰς τοὺς πτωχοὺς τῶν ἁγίων … ὀφειλέται ⸂εἰσὶν αὐτῶν",
+"gloss": "But now I am travelling to Jerusalem serving the saints. For Macedonia and Achaia were pleased to make a certain contribution for the poor of the saints … they are their debtors",
+"claim": "Paul states that he is going to Jerusalem to serve the saints because Macedonia and Achaia resolved to make a contribution for the poor among the saints there; he says the nations are debtors, since having shared in their spiritual things they ought to serve them in material things; after delivering it he will come by Rome to Spain, and he knows he will come in the fullness of Christ's blessing.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "epistolary argument",
+"criterion": "first-person/third-person assertions linked by γάρ, ὥστε, οὖν in a letter body"
+},
+"setting": "Letter to the believers in Rome; Paul is about to carry a collection to Jerusalem.",
+"metaCandidate": "Collection for Jerusalem from Macedonia and Achaia; Roman provinces",
+"keyTerms": [
+{
+"lemma": "κοινωνία",
+"gloss": "fellowship, contribution"
+},
+{
+"lemma": "πτωχός",
+"gloss": "poor"
+},
+{
+"lemma": "ὀφειλέτης",
+"gloss": "debtor"
+}
+]
+},
+{
+"id": "Rom.15.30a",
+"ref": "Rom.15.30",
+"end": "Rom.15.33",
+"heb": "συναγωνίσασθαί μοι ἐν ταῖς προσευχαῖς ὑπὲρ ἐμοῦ πρὸς τὸν θεόν, ἵνα ῥυσθῶ ἀπὸ τῶν ἀπειθούντων ἐν τῇ Ἰουδαίᾳ … ἵνα ἐν χαρᾷ ⸀ἐλθὼν πρὸς ὑμᾶς διὰ θελήματος ⸀θεοῦ συναναπαύσωμαι ὑμῖν",
+"gloss": "to strive together with me in prayers for me to God, that I may be rescued from those disobeying in Judea … that coming to you in joy through the will of God I may rest together with you",
+"claim": "Paul urges the believers through the Lord Jesus Christ and the love of the Spirit to strive with him in prayer that he be rescued from the disobedient in Judea, that his service for Jerusalem be acceptable to the saints, and that by God's will he come to them with joy; he closes with a wish that the God of peace be with them all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those in Judea",
+"ref": "Rom.15.31",
+"note": "called 'those disobeying' (τῶν ἀπειθούντων)"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "epistolary request and benediction",
+"criterion": "παρακαλῶ request with ἵνα clauses, closing peace wish"
+},
+"setting": "Letter to the believers in Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ῥυσθῶ ἀπὸ τῶν ἀπειθούντων ἐν τῇ Ἰουδαίᾳ",
+"gloss": "that I may be rescued from those disobeying in Judea",
+"class": "content",
+"who": "content of the requested prayer (Paul)"
+},
+{
+"marker": "hina",
+"heb": "ἵνα ἐν χαρᾷ ἐλθὼν πρὸς ὑμᾶς … συναναπαύσωμαι ὑμῖν",
+"gloss": "that coming to you in joy … I may rest with you",
+"class": "purpose",
+"who": "Paul"
+}
+],
+"keyTerms": [
+{
+"lemma": "συναγωνίζομαι",
+"gloss": "strive together"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "ἀπειθέω",
+"gloss": "disobey"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+}
+]
+},
+{
+"id": "Rom.16.1a",
+"ref": "Rom.16.1",
+"end": "Rom.16.2",
+"heb": "Συνίστημι δὲ ὑμῖν Φοίβην τὴν ἀδελφὴν ἡμῶν, οὖσαν ⸀καὶ διάκονον τῆς ἐκκλησίας τῆς ἐν Κεγχρεαῖς, ἵνα ⸂αὐτὴν προσδέξησθε⸃ ἐν κυρίῳ … καὶ γὰρ αὐτὴ προστάτις πολλῶν ἐγενήθη καὶ ⸂ἐμοῦ αὐτοῦ",
+"gloss": "I commend to you Phoebe our sister, being also servant of the church in Cenchreae, that you receive her in the Lord … for she too has been a patron of many and of me myself",
+"claim": "Paul commends Phoebe, a sister and servant of the church at Cenchreae, asking the Romans to receive her in the Lord worthily of the saints and assist her in any matter, because she has been a patron of many and of Paul himself.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Phoebe",
+"ref": "Rom.16.1",
+"note": "'our sister', 'servant of the church in Cenchreae', 'patron of many and of me' "
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter of commendation",
+"criterion": "συνίστημι formula with ἵνα request, typical of ancient commendation letters"
+},
+"setting": "Letter to the believers in Rome; Phoebe is apparently the bearer or a traveller to Rome.",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα αὐτὴν προσδέξησθε ἐν κυρίῳ",
+"gloss": "that you receive her in the Lord",
+"class": "content",
+"who": "content of Paul's commendation request"
+}
+],
+"metaCandidate": "Cenchreae, eastern port of Corinth",
+"ambiguity": "Whether Phoebe carries the letter is not stated.",
+"keyTerms": [
+{
+"lemma": "διάκονος",
+"gloss": "servant, minister"
+},
+{
+"lemma": "προστάτις",
+"gloss": "patron, helper"
+},
+{
+"lemma": "συνίστημι",
+"gloss": "commend"
+}
+]
+},
+{
+"id": "Rom.16.3a",
+"ref": "Rom.16.3",
+"end": "Rom.16.5",
+"heb": "Ἀσπάσασθε Πρίσκαν καὶ Ἀκύλαν τοὺς συνεργούς μου ἐν Χριστῷ Ἰησοῦ, οἵτινες ὑπὲρ τῆς ψυχῆς μου τὸν ἑαυτῶν τράχηλον ὑπέθηκαν … ἀσπάσασθε Ἐπαίνετον τὸν ἀγαπητόν μου, ὅς ἐστιν ἀπαρχὴ τῆς ⸀Ἀσίας εἰς Χριστόν",
+"gloss": "Greet Prisca and Aquila my co-workers in Christ Jesus, who laid down their own necks for my life … greet Epaenetus my beloved, who is firstfruits of Asia for Christ",
+"claim": "Paul sends greetings to Prisca and Aquila, his co-workers, who risked their necks for his life and to whom he and all the churches of the nations give thanks, to the church in their house, and to Epaenetus, the firstfruits of Asia for Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Prisca and Aquila",
+"ref": "Rom.16.4",
+"note": "risked their necks for Paul; thanked by all the churches of the nations"
+},
+{
+"evaluator": "Paul",
+"of": "Epaenetus",
+"ref": "Rom.16.5",
+"note": "'firstfruits of Asia for Christ'"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: greetings",
+"criterion": "series of ἀσπάσασθε imperatives with named persons"
+},
+"setting": "Letter to the believers in Rome; a house-church meets in Prisca and Aquila's house.",
+"links": [
+{
+"ref": "1Cor.16.19",
+"type": "repetition",
+"note": "Ἀκύλας καὶ Πρίσκα σὺν τῇ κατ’ οἶκον αὐτῶν ἐκκλησίᾳ",
+"to": [
+"1Cor.16.19a"
+]
+}
+],
+"metaCandidate": "Roman province of Asia; Jewish expulsion from Rome under Claudius (Suetonius) bearing on Prisca and Aquila",
+"keyTerms": [
+{
+"lemma": "συνεργός",
+"gloss": "co-worker"
+},
+{
+"lemma": "τράχηλος",
+"gloss": "neck"
+},
+{
+"lemma": "ἀπαρχή",
+"gloss": "firstfruits"
+}
+]
+},
+{
+"id": "Rom.16.6a",
+"ref": "Rom.16.6",
+"end": "Rom.16.16",
+"heb": "ἀσπάσασθε Ἀνδρόνικον καὶ ⸀Ἰουνίαν τοὺς συγγενεῖς μου καὶ συναιχμαλώτους μου, οἵτινές εἰσιν ἐπίσημοι ἐν τοῖς ἀποστόλοις, οἳ καὶ πρὸ ἐμοῦ ⸀γέγοναν ἐν Χριστῷ … Ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἁγίῳ. Ἀσπάζονται ὑμᾶς αἱ ἐκκλησίαι ⸀πᾶσαι τοῦ Χριστοῦ",
+"gloss": "greet Andronicus and Junia my kinsmen and my fellow-prisoners, who are notable among the apostles, who also were in Christ before me … Greet one another with a holy kiss. All the churches of Christ greet you",
+"claim": "Paul sends greetings to a list of named persons and households in Rome (Mary, Andronicus and Junia, Ampliatus, Urbanus, Stachys, Apelles, those of Aristobulus, Herodion, those of Narcissus in the Lord, Tryphaena, Tryphosa, Persis, Rufus and his mother, Asyncritus, Phlegon, Hermes, Patrobas, Hermas, Philologus, Julia, Nereus and his sister, Olympas and the saints with them), tells them to greet one another with a holy kiss, and conveys the greeting of all the churches of Christ.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Mary",
+"ref": "Rom.16.6",
+"note": "laboured much for you"
+},
+{
+"evaluator": "Paul",
+"of": "Andronicus and Junia",
+"ref": "Rom.16.7",
+"note": "'notable among the apostles', in Christ before Paul, his fellow-prisoners"
+},
+{
+"evaluator": "Paul",
+"of": "Apelles",
+"ref": "Rom.16.10",
+"note": "'approved in Christ' (τὸν δόκιμον ἐν Χριστῷ)"
+},
+{
+"evaluator": "Paul",
+"of": "Tryphaena, Tryphosa and Persis",
+"ref": "Rom.16.12",
+"note": "labouring in the Lord"
+},
+{
+"evaluator": "Paul",
+"of": "Rufus",
+"ref": "Rom.16.13",
+"note": "'chosen in the Lord' (τὸν ἐκλεκτὸν ἐν κυρίῳ); his mother also Paul's"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter closing: greeting list",
+"criterion": "repeated ἀσπάσασθε with names and appositional descriptions"
+},
+"setting": "Letter to the believers in Rome.",
+"metaCandidate": "Roman household names (Aristobulus, Narcissus) possibly attested in inscriptions",
+"ambiguity": "Whether ἐπίσημοι ἐν τοῖς ἀποστόλοις means notable as apostles or esteemed by the apostles is left open by the syntax; the gender of Ἰουνίαν depends on accentuation.",
+"keyTerms": [
+{
+"lemma": "ἀσπάζομαι",
+"gloss": "greet"
+},
+{
+"lemma": "συγγενής",
+"gloss": "kinsman"
+},
+{
+"lemma": "ἐπίσημος",
+"gloss": "notable"
+},
+{
+"lemma": "φίλημα",
+"gloss": "kiss"
+}
+]
+},
+{
+"id": "Rom.16.17a",
+"ref": "Rom.16.17",
+"end": "Rom.16.20",
+"heb": "σκοπεῖν τοὺς τὰς διχοστασίας καὶ τὰ σκάνδαλα παρὰ τὴν διδαχὴν ἣν ὑμεῖς ἐμάθετε ποιοῦντας … οἱ γὰρ τοιοῦτοι τῷ κυρίῳ ⸀ἡμῶν Χριστῷ οὐ δουλεύουσιν ἀλλὰ τῇ ἑαυτῶν κοιλίᾳ … ὁ δὲ θεὸς τῆς εἰρήνης συντρίψει τὸν Σατανᾶν ὑπὸ τοὺς πόδας ὑμῶν ἐν τάχει",
+"gloss": "to watch those causing divisions and snares contrary to the teaching which you learned … for such do not serve our Lord Christ but their own belly … and the God of peace will crush Satan under your feet soon",
+"claim": "Paul urges the believers to watch for and avoid those causing divisions and offences contrary to the teaching they learned, stating that such persons serve their own belly, not Christ, and deceive the innocent by smooth speech; he rejoices over their obedience, wants them wise toward good and innocent toward evil, declares that the God of peace will soon crush Satan under their feet, and wishes them the grace of the Lord Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "those causing divisions",
+"ref": "Rom.16.18",
+"note": "serve their own belly, not Christ; deceive the hearts of the innocent"
+},
+{
+"evaluator": "Paul",
+"of": "the believers in Rome",
+"ref": "Rom.16.19",
+"note": "their obedience has reached all"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "epistolary exhortation",
+"criterion": "second-person imperatives with grounding γάρ clauses in a letter body"
+},
+"setting": "Letter to the believers in Rome.",
+"keyTerms": [
+{
+"lemma": "διχοστασία",
+"gloss": "division"
+},
+{
+"lemma": "κοιλία",
+"gloss": "belly"
+},
+{
+"lemma": "συντρίβω",
+"gloss": "crush"
+},
+{
+"lemma": "Σατανᾶς",
+"gloss": "Satan"
+}
+]
+},
+{
+"id": "Rom.16.21a",
+"ref": "Rom.16.21",
+"end": "Rom.16.21",
+"heb": "Ἀσπάζεται ὑμᾶς Τιμόθεος ὁ συνεργός μου, καὶ Λούκιος καὶ Ἰάσων καὶ Σωσίπατρος οἱ συγγενεῖς μου",
+"gloss": "Timothy my co-worker greets you, and Lucius and Jason and Sosipater my kinsmen",
+"claim": "Paul conveys greetings from Timothy his co-worker and from Lucius, Jason and Sosipater his kinsmen.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing: greetings from companions",
+"criterion": "ἀσπάζεται with named senders"
+},
+"setting": "Letter to the believers in Rome; written where Paul's companions are with him.",
+"keyTerms": [
+{
+"lemma": "συνεργός",
+"gloss": "co-worker"
+},
+{
+"lemma": "συγγενής",
+"gloss": "kinsman"
+}
+]
+},
+{
+"id": "Rom.16.22a",
+"ref": "Rom.16.22",
+"end": "Rom.16.22",
+"heb": "ἀσπάζομαι ὑμᾶς ἐγὼ Τέρτιος ὁ γράψας τὴν ἐπιστολὴν ἐν κυρίῳ",
+"gloss": "I Tertius, the one who wrote the letter, greet you in the Lord",
+"claim": "Tertius, who identifies himself as the one who wrote the letter, greets the Roman believers in the Lord.",
+"speaker": {
+"type": "human",
+"name": "Tertius",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "scribal greeting",
+"criterion": "first-person greeting by the writer inserted in the letter closing"
+},
+"setting": "Letter to the believers in Rome.",
+"metaCandidate": "Ancient letter-writing practice with scribes (secretaries)",
+"ambiguity": "Whether ἐν κυρίῳ goes with ἀσπάζομαι or with ὁ γράψας is open.",
+"keyTerms": [
+{
+"lemma": "γράφω",
+"gloss": "write"
+},
+{
+"lemma": "ἐπιστολή",
+"gloss": "letter"
+}
+]
+},
+{
+"id": "Rom.16.23a",
+"ref": "Rom.16.23",
+"end": "Rom.16.24",
+"heb": "ἀσπάζεται ὑμᾶς Γάϊος ὁ ξένος μου καὶ ⸂ὅλης τῆς ἐκκλησίας⸃. ἀσπάζεται ὑμᾶς Ἔραστος ὁ οἰκονόμος τῆς πόλεως καὶ Κούαρτος ὁ ἀδελφός. ⸂Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ πάντων ὑμῶν.",
+"gloss": "Gaius, host of me and of the whole church, greets you. Erastus the steward of the city greets you, and Quartus the brother. The grace of our Lord Jesus Christ be with you all.",
+"claim": "Paul conveys greetings from Gaius, host to him and the whole church, from Erastus the city's steward, and from Quartus the brother, and closes with a wish of the grace of the Lord Jesus Christ for all.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "the believers in Rome",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing: greetings and grace wish",
+"criterion": "ἀσπάζεται formulae and closing benediction"
+},
+"setting": "Letter to the believers in Rome.",
+"divergence": "Rom 16.24 is marked by sigla in SBLGNT; it is absent from many manuscripts, and the doxology found as 16:25-27 in other editions is not present in this unit's text. Unverified.",
+"metaCandidate": "Erastus inscription at Corinth naming an aedile Erastus",
+"flag": {
+"reason": "Textual status of 16.24 and of the doxology stated from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ξένος",
+"gloss": "host"
+},
+{
+"lemma": "οἰκονόμος",
+"gloss": "steward, treasurer"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+}
+]

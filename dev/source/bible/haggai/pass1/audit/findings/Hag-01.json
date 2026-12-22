@@ -1,0 +1,46 @@
+{
+ "unit": "Hag-01",
+ "entries_examined": 15,
+ "verses_examined": 38,
+ "verdicts": {
+  "Hag.1.1a": "ok",
+  "Hag.1.3a": "ok",
+  "Hag.1.7a": "minor",
+  "Hag.1.12a": "ok",
+  "Hag.1.14a": "ok",
+  "Hag.2.1a": "ok",
+  "Hag.2.4a": "major",
+  "Hag.2.6a": "ok",
+  "Hag.2.8a": "ok",
+  "Hag.2.10a": "minor",
+  "Hag.2.14a": "ok",
+  "Hag.2.15a": "minor",
+  "Hag.2.18a": "minor",
+  "Hag.2.20a": "minor",
+  "Hag.2.23a": "minor"
+ },
+ "issues": [
+  {
+   "id": "Hag.2.4a",
+   "criterion": 4,
+   "severity": "major",
+   "what": "The callback link to Exod.29.45 quotes the phrase בְּצֵאתְכֶם מִמִּצְרַיִם as shared wording, but that phrase is not in Exod 29:45 (or 29:46, which has a different form, אֲשֶׁר הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרַיִם), so the link asserts wording that is not shared and amounts to a thematic link (God dwelling among the people).",
+   "evidence": "links: {ref: Exod.29.45, type: callback, note: \"word given at the going out from Egypt (בְּצֵאתְכֶם מִמִּצְרַיִם)\"}; mechanical candidate link_words_not_in_target confirmed; Exod 29:45 reads וְשָׁכַנְתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל וְהָיִיתִי לָהֶם לֵאלֹהִים. The entry's flag ('the Exod link is by phrase only') still says a phrase is shared, which is untrue.",
+   "source": "Hag-01.entries.json Hag.2.4a; Hag-01.text.tsv Hag.2.5 ORIG; Exod 29:45 WLC (from the auditor's knowledge, not checked against a packet)",
+   "confidence": "high"
+  }
+ ],
+ "minor_count": 8,
+ "minor_examples": [
+  "Hag.1.7a: a ketiv/qere divergence (ואכבד / וְאִכָּבְדָה) is recorded without a flag, which the brief requires for divergences. The divergence itself is real.",
+  "Hag.2.10a: the speaker is typed god/mediator Haggai for the whole span, but 2.13 is Haggai's own question and the priests answer in their own voices. The setting boilerplate names Zerubbabel/Joshua/people while the addressee is the priests.",
+  "Hag.2.15a: the claim says 'harvests yielded half', but the second figure is 50 down to 20, not half.",
+  "Hag.2.15a: there is no evaluation for YHWH's reproach וְאֵין־אֶתְכֶם אֵלַי ('you were not toward me'). This omission is minor.",
+  "Hag.2.18a: the setting says 'temple of YHWH lying in ruins', but the entry itself records the day the temple was founded (and 1.14 records work begun). The setting is copied uniformly across all entries.",
+  "Hag.2.20a: the claim says 'thrones of kingdoms', but כִּסֵּא is singular ('throne of kingdoms'). The gloss has it right.",
+  "Hag.2.23a: the Jer.22.24 callback shares only the common noun חוֹתָם, with no explicit callback in Haggai. The note's label 'a Davidide' brings in genealogical knowledge that Haggai does not state.",
+  "Hag.2.14 (ENG): 'before me' is lower-case where JPS 1917 capitalises divine pronouns ('before Me'). This may come from the source edition; low confidence."
+ ],
+ "unit_observations": "Every heb excerpt is verbatim after NFC, every verse is covered, and all 38 English lines align with their verses. Divergences are sound: the 1.8 ketiv/qere is real, and the LXX minus at 2.5a is real and flagged. Ambiguities (חֶמְדַּת with a plural verb, the scope of הָאַחֲרוֹן, the ellipsis in 2.17, the syntax of אֶת־הַדָּבָר) are disclosed well. The main weakness is in the links (one with non-shared wording, one with only a single common word) and a `setting` string copied unchanged into all 15 entries.",
+ "auditor_uncertainty": "The Exod 29:45 wording comes from my own knowledge of the WLC, not from a packet, though I hold it with high confidence. The capitalisation of 'Me' in JPS 1917 at Hag 2:14 is from memory. The English line at 2.10 renders אֶל־חַגַּי as 'by Haggai'. I believe this is JPS 1917's own wording, so I did not report it."
+}

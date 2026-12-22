@@ -1,0 +1,164 @@
+{
+ "unit": "Job-02",
+ "ops": [
+  {
+   "op": "rmlink",
+   "id": "Job.15.17a",
+   "ref": "Job.8.8",
+   "reason": "The link rests only on the common word אֲבוֹתָם and the theme of ancestral tradition; the text draws no connection to Bildad's words, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.16.18a",
+   "field": "claim",
+   "value": "Job calls on the earth not to cover his blood or give his cry a resting place, declares that even now his witness is in heaven and the one who testifies for him on high, and, while his eye drips tears to God, wishes that he would argue the case of a man with God as a son of man does for his neighbour, for his few years are coming and he goes the way of no return.",
+   "reason": "וְיוֹכַח is a jussive with a third-person subject ('that he would argue'), as the gloss has it; the claim had turned it into a general 'one should argue'."
+  },
+  {
+   "op": "set",
+   "id": "Job.17.6a",
+   "field": "claim",
+   "value": "Job says that he (the subject is not named) has made him a byword of peoples and one in whose face they spit, that his eye is dim with grief, that the upright are appalled and the innocent stirred against the godless, yet the righteous holds to his way and the clean of hands grows stronger.",
+   "reason": "The 3ms subject of וְהִצִּגַנִי is unnamed in 17.6; the claim had supplied 'God'."
+  },
+  {
+   "op": "set",
+   "id": "Job.17.6a",
+   "field": "ambiguity",
+   "value": "The subject of וְהִצִּגַנִי ('he has made me', 17.6) is not named; God, addressed in 17.3-4, is the likeliest referent.",
+   "reason": "The identification of the unnamed subject was not disclosed."
+  },
+  {
+   "op": "set",
+   "id": "Job.19.28a",
+   "field": "claim",
+   "value": "Job warns the friends, who say 'How shall we pursue him?' and 'the root of the matter is found in me' (MT בִי; other witnesses read בּוֹ, 'in him'), to fear the sword, for wrath brings the punishments of the sword, so that they may know there is judgment.",
+   "reason": "The claim silently followed the reading בּוֹ ('in him'); the MT (OSHB WLC) reads בִי ('in me'), and the claim now follows the MT and names the variant."
+  },
+  {
+   "op": "set",
+   "id": "Job.19.28a",
+   "field": "flag",
+   "value": {
+    "reason": "19.29 שדין: 'that there is a judgment' or a reference to Shaddai uncertain. The reading בּוֹ for בִי at 19.28 is stated from recall and has not been checked against an edition of the versions."
+   },
+   "reason": "The existing flag is kept, and the unverified status of the versional reading named in the divergence field is added."
+  },
+  {
+   "op": "set",
+   "id": "Job.21.1a",
+   "field": "claim",
+   "value": "Job asks the friends to listen carefully to his words and let that be their consolation, to bear with him while he speaks and then mock; he asks whether his complaint is to a man and why he should not be impatient, tells them to look at him and be appalled, and says that when he remembers he is dismayed and horror seizes his flesh.",
+   "reason": "21.6 says only 'when I remember' (וְאִם־זָכַרְתִּי); the claim had added 'what he will say'."
+  },
+  {
+   "op": "nochange",
+   "id": "Job.21.6",
+   "finding": "The English reads 'hath taketh hold' for JPS 'hath taken hold'.",
+   "reason": "The slip stands in the JPS source text (matrix/src/jps.tsv, JOB 21:6); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+  },
+  {
+   "op": "set",
+   "id": "Job.21.7a",
+   "field": "claim",
+   "value": "Job asks why the wicked live, grow old and become mighty in power, with offspring established, houses safe from fear, no rod of God on them, cattle fertile, children dancing to music, and why they spend their days in prosperity and in a moment go down to Sheol.",
+   "reason": "The claim said 'in peace' while the gloss renders וּבְרֶגַע 'in a moment'; the claim now follows the gloss and the other sense is disclosed under ambiguity."
+  },
+  {
+   "op": "set",
+   "id": "Job.21.7a",
+   "field": "ambiguity",
+   "value": "וּבְרֶגַע (21.13) may mean 'in a moment' or, from the sense 'be at rest', 'in peace' (JPS 'peacefully').",
+   "reason": "The two senses of וּבְרֶגַע were not reconciled or disclosed."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.22.1a",
+   "ref": "Job.1.9",
+   "reason": "The link is thematic: בֶּצַע does not stand in Job 1.9 and חִנָּם does not stand in Job 22.1-5, so the passages share no wording."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.22.6a",
+   "ref": "Job.1.9",
+   "reason": "The link rests on the common adverb חִנָּם only; the text draws no connection to the satan's question, so the link is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.22.15a",
+   "field": "claim",
+   "value": "Eliphaz asks whether Job will keep the ancient path trodden by men of iniquity, who were snatched away before their time, their foundation poured out as a river, who said to God 'Depart from us' and 'what can Shaddai do to us', though he filled their houses with good; he says the counsel of the wicked is far from him, and that the righteous see and rejoice and the innocent mock them.",
+   "reason": "The claim said the righteous see 'their fall', which 22.19 does not say, and omitted Eliphaz's disavowal in 22.18b (עֲצַת רְשָׁעִים רָחֲקָה מֶנִּי), which carries the Job 21.16 link."
+  },
+  {
+   "op": "set",
+   "id": "Job.24.1a",
+   "field": "claim",
+   "value": "Job asks why times are not stored up by Shaddai and why those who know him do not see his days, and lists the oppressors who move boundary markers, seize flocks, drive off the orphans' donkey, take the widow's ox in pledge and thrust the needy off the road.",
+   "reason": "The text has only עִתִּים ('times'); the claim had added 'of judgment'."
+  },
+  {
+   "op": "set",
+   "id": "Job.24.18a",
+   "field": "claim",
+   "value": "Job states, in lines whose attribution within his speech is not marked, that the wicked man is swift on the face of the waters, his portion cursed in the land, that as drought and heat snatch snow-water so Sheol snatches those who have sinned, the womb forgets him, the worm feeds on him and injustice is broken like a tree.",
+   "reason": "The speaker field is Job, but the claim opened 'The text states'; the attribution stays with Job, with the uncertainty disclosed as in the ambiguity note."
+  },
+  {
+   "op": "set",
+   "id": "Job.24.21a",
+   "field": "claim",
+   "value": "Job states that the oppressor preys on the barren woman and does no good to the widow; that he (the subject is not named: God or the oppressor) draws away the mighty by his power and rises up when none trusts in life, is given security on which he leans, yet his eyes are on their ways; they are exalted a little and are gone, cut off like heads of grain; and he challenges anyone to prove him a liar.",
+   "reason": "The claim resolved the unnamed subject of 24.22-23 as God and said he 'prolongs' the mighty, while the gloss renders וּמָשַׁךְ 'draws away' and the ambiguity note leaves the subject open."
+  },
+  {
+   "op": "set",
+   "id": "Job.26.11a",
+   "field": "ambiguity",
+   "value": "The contrast of 'edges' and 'whisper' with the full 'thunder of his might' states the limits of human knowledge; it is not a ranking of one thing over another. רָגַע הַיָּם (26.12) may mean 'he stilled the sea' or 'he stirred up the sea' (JPS 'stirreth up').",
+   "reason": "The gloss and claim render רָגַע 'stilled' without disclosing the opposite standard sense 'stirred up'."
+  },
+  {
+   "op": "rmlink",
+   "id": "Job.27.13a",
+   "ref": "Prov.13.22",
+   "reason": "Prov 13.22 shares only the common word צַדִּיק with Job 27.13-17; the quoted wording וְצָפוּן לַצַּדִּיק חֵיל חוֹטֵא does not stand in Job, so the link is thematic and is removed."
+  },
+  {
+   "op": "set",
+   "id": "Job.28.12a",
+   "field": "claim",
+   "value": "The poem asks where wisdom is found and states that man does not know its value (עֶרְכָּהּ), it is not found in the land of the living, the deep and the sea say it is not in them, and it cannot be bought with gold, silver, Ophir gold, onyx, sapphire, glass, coral, crystal or Cushite topaz, its acquisition being above pearls.",
+   "reason": "28.13 has עֶרְכָּהּ ('its value, its price'; OSHB WLC), not 'the way'; the claim had adopted a reading not in the Hebrew text."
+  },
+  {
+   "op": "set",
+   "id": "Job.30.1a",
+   "field": "priority",
+   "value": {
+    "kind": "ranking",
+    "heb": "צְעִירִים מִמֶּנִּי לְיָמִים",
+    "note": "Comparative of age: Job's mockers are younger in days than he (צְעִירִים מִמֶּנִּי)."
+   },
+   "reason": "The comparative wording is kept, but the note added 'heightening the reversal of honour', an interpretive hierarchy the text does not state."
+  },
+  {
+   "op": "set",
+   "id": "Job.31.13a",
+   "field": "claim",
+   "value": "Job declares that if he rejected the cause of his manservant or maidservant when they contended with him, he would have nothing to do when God rises up and nothing to answer when he calls to account, for the one who made him in the womb made his servant, and one fashioned them in the womb.",
+   "reason": "The claim said God would rise up 'to judge him', which 31.14 does not say (it has וְכִי־יִפְקֹד, 'when he calls to account'), and turned the conditional into a sworn denial."
+  },
+  {
+   "op": "set",
+   "id": "Job.31.13a",
+   "field": "form",
+   "value": {
+    "label": "oath of clearance",
+    "criterion": "conditional clause ('im) followed by rhetorical questions"
+   },
+   "reason": "The criterion named a curse apodosis, but 31.13-15 has no curse: the protasis is followed by rhetorical questions."
+  }
+ ],
+ "unitemised": []
+}

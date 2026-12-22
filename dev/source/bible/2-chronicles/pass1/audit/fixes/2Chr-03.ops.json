@@ -1,0 +1,203 @@
+{
+ "unit": "2Chr-03",
+ "ops": [
+  {
+   "op": "nochange",
+   "id": "2Chr.26.9a",
+   "finding": "ENG 26.10 reads 'And be built towers' for 'he built'",
+   "reason": "Verse-level English display slip in the JPS 1917 column of a Hebrew Bible book, probably present in the source edition; the settext operation is reserved for the deuterocanon, so no entry correction applies."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.26.11a",
+   "field": "gloss",
+   "value": "the whole number of the heads of fathers for the mighty men of valour, two thousand six hundred … and under their hand an army of three hundred thousand and seven thousand five hundred … and he made in Jerusalem devices, the design of a designer … and his name went out far, for he was marvellously helped until he was strong",
+   "reason": "2Chr 26:13 reads שְׁלֹשׁ מֵאוֹת אֶלֶף וְשִׁבְעַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת; the gloss dropped 'thousand' after 'three hundred'."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.26.16a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The excerpt opens with the narrator's verdict (גָּבַהּ לִבּוֹ … וַיִּמְעַל בַּיהוָה) and frames the priests' words, and the claim opens 'The narrator states'; the unit's other mixed narration-and-speech entries are typed narrator, and this one is aligned with them."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.26.16a",
+   "field": "addressee",
+   "value": "readers of the narrative",
+   "reason": "With the entry typed narrator, the addressee follows the unit's narrator entries."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.26.16a",
+   "ref": "Num.17.5",
+   "note": "Only Aaron's descendants burn incense: 'מִזֶּרַע אַהֲרֹן הוּא לְהַקְטִיר קְטֹרֶת' (Num 17:5) and 'לַכֹּהֲנִים בְּנֵי־אַהֲרֹן הַמְקֻדָּשִׁים לְהַקְטִיר' (2Chr 26:18).",
+   "reason": "The note quoted 'זֶרַע אַהֲרֹן', which is not the printed form (Num 17:5 has מִזֶּרַע אַהֲרֹן); both passages are now quoted verbatim."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.26.22a",
+   "field": "claim",
+   "value": "The narrator states that Isaiah son of Amoz the prophet wrote the rest of Uzziah's acts, and that Uzziah was buried with his fathers in the field of burial that belonged to the kings, because they said he was a leper; Jotham reigned in his place.",
+   "reason": "2Chr 26:23 says only בִּשְׂדֵה הַקְּבוּרָה אֲשֶׁר לַמְּלָכִים; 'not in the tombs' is not in the text."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.29.20a",
+   "field": "claim",
+   "value": "The narrator states that Hezekiah rose early, went up with the city officials, and brought seven bulls, rams, lambs and he-goats as a sin offering for kingdom, sanctuary and Judah; the priests slaughtered and dashed the blood, the he-goats were brought before the king and the assembly and hands were laid on them, and the priests made atonement for all Israel, since the king had ordered the offerings for all Israel.",
+   "reason": "2Chr 29:23 reads וַיַּגִּישׁוּ … לִפְנֵי הַמֶּלֶךְ וְהַקָּהָל וַיִּסְמְכוּ יְדֵיהֶם עֲלֵיהֶם without naming the subject of the laying on of hands."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.29.20a",
+   "field": "ambiguity",
+   "value": "The subject of וַיִּסְמְכוּ יְדֵיהֶם (29:23) is not marked: the king and the assembly, before whom the goats were brought, or those who brought them.",
+   "reason": "The ambiguity was not disclosed."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.30.25a",
+   "ref": "2Chr.7.10",
+   "note": "Shared root: 'שְׂמֵחִים' at the close of Solomon's feast (7:10) and 'וַתְּהִי שִׂמְחָה־גְדוֹלָה' (30:26), where Chronicles itself compares the joy with 'מִימֵי שְׁלֹמֹה בֶן־דָּוִיד'.",
+   "reason": "The note did not state the basis of the link; it rests on the shared root and on the text's own reference to Solomon's days, and both forms are now quoted."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.31.2a",
+   "ref": "Num.28.3",
+   "reason": "2Chr 31:3 cites 'the Torah of YHWH' without naming a passage and shares with Num 28:3 only the common noun עֹלָה; the link is thematic."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.32.9a",
+   "ref": "2Kgs.18.19",
+   "note": "Shares 'כֹּה־אָמַר' with the king of Assyria ('מֶלֶךְ אַשּׁוּר') and the root of trust: Kings 'מָה הַבִּטָּחוֹן הַזֶּה אֲשֶׁר בָּטָחְתָּ', Chronicles 'עַל־מָה אַתֶּם בֹּטְחִים' (32:10); shared root.",
+   "reason": "The note presented מָה הַבִּטָּחוֹן הַזֶּה as shared, but Chronicles has עַל־מָה אַתֶּם בֹּטְחִים; the passages share the root, and both forms are now quoted."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.32.22a",
+   "field": "claim",
+   "value": "The narrator states that YHWH saved Hezekiah and Jerusalem from Sennacherib and from all others and guided them on every side, and that many brought offerings to YHWH and gifts to Hezekiah, who was exalted before all nations thereafter.",
+   "reason": "The Hebrew reads וַיְנַהֲלֵם מִסָּבִיב ('he guided them on every side'), as the entry's own gloss renders it; 'gave them rest' follows the Septuagint."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.32.22a",
+   "field": "divergence",
+   "value": "The Septuagint (Swete) reads 'κατέπαυσεν αὐτοὺς κυκλόθεν' ('gave them rest round about') for the Hebrew וַיְנַהֲלֵם מִסָּבִיב ('guided them on every side').",
+   "reason": "The Septuagint wording was checked in Swete's edition, so the reading is now quoted and no longer marked unverified; the Hebrew retroversion the former note supplied is not attested in the text and is dropped."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.32.30a",
+   "ref": "2Kgs.20.20",
+   "reason": "2Kgs 20:20 (הַבְּרֵכָה, הַתְּעָלָה, וַיָּבֵא אֶת־הַמַּיִם) and 2Chr 32:30 (סָתַם אֶת־מוֹצָא מֵימֵי גִיחוֹן) share no wording; the link is thematic."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.33.3a",
+   "ref": "Deut.18.10",
+   "note": "Shared roots in the list of forbidden practices: 'מַעֲבִיר בְּנוֹ־וּבִתּוֹ בָּאֵשׁ' and 'מְעוֹנֵן וּמְנַחֵשׁ וּמְכַשֵּׁף' (Deut 18:10), 'הֶעֱבִיר אֶת־בָּנָיו בָּאֵשׁ' and 'וְעוֹנֵן וְנִחֵשׁ וְכִשֵּׁף' (2Chr 33:6); the ghost and familiar spirit follow at Deut 18:11.",
+   "reason": "The note quoted אוֹב וְיִדְּעֹנִי, which stands in Deut 18:11, not the cited 18:10, and presented differing forms as shared; the note now quotes the forms in both passages and describes 18:11."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.33.7a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry is the narrator's report of Manasseh's act, within which God's earlier word to David and Solomon is cited (אֲשֶׁר אָמַר אֱלֹהִים); the narrator is not a mediator of divine speech, and embedded divine words in the unit's narrator entries stay typed narrator."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.33.7a",
+   "field": "addressee",
+   "value": "readers of the narrative",
+   "reason": "With the entry typed narrator, the addressee follows the unit's narrator entries."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.35.23a",
+   "ref": "2Kgs.23.30",
+   "note": "Kings: 'וַיַּרְכִּבֻהוּ עֲבָדָיו מֵת מִמְּגִדּוֹ וַיְבִאֻהוּ יְרוּשָׁלִַם וַיִּקְבְּרֻהוּ'; Chronicles: 'וַיַּרְכִּיבֻהוּ … וַיּוֹלִיכֻהוּ יְרוּשָׁלִַם וַיָּמָת וַיִּקָּבֵר' (35:24).",
+   "reason": "The note quoted Kings' וַיְבִאֻהוּ … וַיִּקְבְּרֻהוּ as shared wording, but Chronicles has וַיּוֹלִיכֻהוּ … וַיִּקָּבֵר; each passage is now quoted as printed."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.35.23a",
+   "field": "divergence",
+   "value": "2Kgs 23:30 has Josiah carried dead from Megiddo (מֵת מִמְּגִדּוֹ); 2Chr 35:24 has him brought to Jerusalem and die there (וַיּוֹלִיכֻהוּ יְרוּשָׁלִַם וַיָּמָת).",
+   "reason": "The difference between the two accounts of where Josiah died was not recorded."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.36.17a",
+   "ref": "2Kgs.25.9",
+   "note": "Shares the burning of the temple: 'וַיִּשְׂרֹף אֶת־בֵּית־יְהוָה' (2Kgs 25:9), Chronicles 'וַיִּשְׂרְפוּ אֶת־בֵּית הָאֱלֹהִים' (36:19); the breaking down of Jerusalem's walls follows at 2Kgs 25:10.",
+   "reason": "The note quoted the wall clause (וְאֶת־חוֹמֹת יְרוּשָׁלִַם … נָתְצוּ), which stands in 2Kgs 25:10, not the cited 25:9; the note now quotes 25:9 and describes 25:10."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.36.17a",
+   "field": "claim",
+   "value": "The narrator states that YHWH brought the king of the Chaldeans against them, who killed their young men in the sanctuary and spared neither young nor old, YHWH giving all into his hand; he brought to Babylon all the vessels of God's house, great and small, the treasures of YHWH's house and the treasures of the king and of his officials, and they burned God's house, broke down Jerusalem's wall and burned its palaces and precious things.",
+   "reason": "2Chr 36:18 reads וְאֹצְרוֹת בֵּית יְהוָה וְאֹצְרוֹת הַמֶּלֶךְ וְשָׂרָיו: the treasures of the king and his officials, not the king and officials themselves."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.36.22a",
+   "ref": "Ezra.1.1",
+   "note": "Near-verbatim: Ezra 'וּבִשְׁנַת אַחַת לְכוֹרֶשׁ מֶלֶךְ פָּרַס לִכְלוֹת דְּבַר־יְהוָה מִפִּי יִרְמְיָה הֵעִיר יְהוָה אֶת־רוּחַ כֹּרֶשׁ', where Chronicles has 'בְּפִי יִרְמְיָהוּ' and 'כּוֹרֶשׁ'.",
+   "reason": "The note called the wording verbatim while quoting מִפִּי, which Chronicles does not have; the note now quotes Ezra 1:1 as printed and states the differences."
+  },
+  {
+   "op": "renote",
+   "id": "2Chr.36.22a",
+   "ref": "Ezra.1.2",
+   "note": "Near-verbatim: Ezra 'כֹּה אָמַר כֹּרֶשׁ מֶלֶךְ פָּרַס כֹּל מַמְלְכוֹת הָאָרֶץ נָתַן לִי יְהוָה אֱלֹהֵי הַשָּׁמָיִם', where Chronicles writes 'כֹּה־אָמַר כּוֹרֶשׁ' and 'כָּל־מַמְלְכוֹת'.",
+   "reason": "The note called the wording verbatim, but the passages differ in spelling (כֹּרֶשׁ/כּוֹרֶשׁ, כֹּל/כָּל־); the differences are now stated."
+  },
+  {
+   "op": "rmlink",
+   "id": "2Chr.36.22a",
+   "ref": "Isa.44.28",
+   "reason": "2Chr 36:22-23 ties Cyrus's decree to the word through Jeremiah, not Isaiah; Isa 44:28 shares only the name כּוֹרֶשׁ and the theme of rebuilding, so the link is thematic."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.36.22a",
+   "field": "speaker",
+   "value": {
+    "type": "narrator",
+    "name": null,
+    "mediator": null
+   },
+   "reason": "The entry is the narrator's report that YHWH stirred Cyrus's spirit, with Cyrus's decree quoted within it; the claim opens 'The narrator states', and the unit's mixed entries are typed narrator."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.36.22a",
+   "field": "addressee",
+   "value": "readers of the narrative",
+   "reason": "With the entry typed narrator, the addressee follows the unit's narrator entries; the decree's own addressees remain described in the claim."
+  },
+  {
+   "op": "set",
+   "id": "2Chr.35.7a",
+   "field": "claim",
+   "value": "The narrator states that Josiah gave the people 30,000 lambs and kids for the Passover offerings and 3,000 cattle from the king's possessions; his officials contributed willingly to the people, the priests and the Levites; Hilkiah, Zechariah and Jehiel, chiefs of God's house, gave the priests 2,600 Passover offerings and 300 cattle; and the chiefs of the Levites gave the Levites 5,000 and 500 cattle.",
+   "reason": "2Chr 35:8 distinguishes the officials' freewill contribution to the people, priests and Levites (וְשָׂרָיו לִנְדָבָה … הֵרִימוּ) from the gift of Hilkiah, Zechariah and Jehiel to the priests; the former claim merged the two."
+  }
+ ],
+ "unitemised": []
+}

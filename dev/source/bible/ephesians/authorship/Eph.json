@@ -1,0 +1,865 @@
+{
+ "book": "Eph",
+ "name": "Ephesians",
+ "corpus": "nt",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Eph 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A1&version=NASB",
+   "states": "'Paul, an apostle of Christ Jesus by the will of God, to the saints who are at Ephesus and who are faithful in Christ Jesus'",
+   "bearing": "Sole named sender. The words 'at Ephesus' are absent from P46, the original hands of Sinaiticus and Vaticanus, and were unknown to Origen's text (Black, fetched); the addressee is therefore textually uncertain."
+  },
+  {
+   "ref": "Eph 1:15",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A15&version=NASB",
+   "states": "'having heard of the faith in the Lord Jesus which exists among you'",
+   "bearing": "Speaks of the addressees' faith as known by report."
+  },
+  {
+   "ref": "Eph 2:11",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+2%3A11&version=NASB",
+   "states": "'remember that formerly you, the Gentiles in the flesh'",
+   "bearing": "Addressees are Gentile believers."
+  },
+  {
+   "ref": "Eph 3:1-2",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+3%3A1-2&version=NASB",
+   "states": "'I, Paul, the prisoner of Christ Jesus for the sake of you Gentiles- if indeed you have heard of the stewardship of God's grace'",
+   "bearing": "Self-identification as Paul in prison; 'if indeed you have heard' implies addressees who may not know Paul personally (inference)."
+  },
+  {
+   "ref": "Eph 4:1",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A1&version=NASB",
+   "states": "'I, the prisoner of the Lord'",
+   "bearing": "Imprisonment setting."
+  },
+  {
+   "ref": "Eph 6:20",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+6%3A20&version=NASB",
+   "states": "'for which I am an ambassador in chains'",
+   "bearing": "Imprisonment setting."
+  },
+  {
+   "ref": "Eph 6:21-22",
+   "link": "https://www.biblegateway.com/passage/?search=Ephesians+6%3A21-22&version=NASB",
+   "states": "Tychicus, the beloved brother and faithful minister, will make everything known to you; 'I have sent him to you for this very purpose'",
+   "bearing": "Courier named; wording closely parallels Col 4:7-8."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "Acts 19:8-10",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+19%3A8-10&version=NASB",
+   "states": "Paul taught at Ephesus for two years and three months",
+   "bearing": "Paul's long residence at Ephesus; contrast with the impersonal tone of Eph 1:15 and 3:2."
+  },
+  {
+   "ref": "Acts 20:17-38",
+   "link": "https://www.biblegateway.com/passage/?search=Acts+20%3A17-38&version=NASB",
+   "states": "Paul's farewell address to the Ephesian elders at Miletus",
+   "bearing": "Paul's personal bond with the Ephesian church as narrated in Acts."
+  },
+  {
+   "ref": "Col 4:7-8",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A7-8&version=NASB",
+   "states": "Tychicus will bring information; 'I have sent him to you for this very purpose'",
+   "bearing": "Verbal parallel with Eph 6:21-22; bearing on the relation of the two letters."
+  },
+  {
+   "ref": "Col 4:16",
+   "link": "https://www.biblegateway.com/passage/?search=Colossians+4%3A16&version=NASB",
+   "states": "'when this letter is read among you, have it also read in the church of the Laodiceans; and you, for your part read my letter that is coming from Laodicea'",
+   "bearing": "Attests exchange of letters between churches; a 'letter from Laodicea' is mentioned. Marcion's title 'to the Laodiceans' for Ephesians is one proposed identification."
+  },
+  {
+   "ref": "2 Tim 4:12",
+   "link": "https://www.biblegateway.com/passage/?search=2+Timothy+4%3A12&version=NASB",
+   "states": "'But Tychicus I have sent to Ephesus'",
+   "bearing": "Tychicus associated with Ephesus."
+  },
+  {
+   "ref": "Rev 2:1-7",
+   "link": "https://www.biblegateway.com/passage/?search=Revelation+2%3A1-7&version=NASB",
+   "states": "The message to the church in Ephesus",
+   "bearing": "Another canonical address to the Ephesian church; no reference to a letter of Paul."
+  },
+  {
+   "ref": "2 Pet 3:15-16",
+   "link": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15-16&version=NASB",
+   "states": "'just as also our beloved brother Paul, according to the wisdom given him, wrote to you, as also in all his letters ... in which are some things hard to understand, which the untaught and unstable distort, as they do also the rest of the Scriptures'",
+   "bearing": "The canon's only explicit reference to Paul's letters as a group, set beside 'the rest of the Scriptures'. Which letters are meant, and which letter 'wrote to you' denotes, is not stated."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Ignatius, To the Ephesians 12",
+   "tier": 4,
+   "date": "traditionally under Trajan (c. AD 105-117); date discussed in scholarship",
+   "states": "Calls the Ephesians fellow-initiates of Paul, 'who in all his Epistles makes mention of you in Christ Jesus'.",
+   "direct_or_inference": "Direct (Paul's association with Ephesus); inference (whether a letter to the Ephesians is meant)",
+   "link": "https://www.newadvent.org/fathers/0104.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Polycarp, To the Philippians 12 and 1",
+   "tier": 4,
+   "date": "first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship",
+   "states": "Quotes 'Be angry, and sin not' and 'Let not the sun go down upon your wrath' (Eph 4:26), and 'by grace you are saved, not of works' (Eph 2:8-9).",
+   "direct_or_inference": "Direct (citation)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, Against Marcion 5.17",
+   "tier": 4,
+   "date": "c. AD 207-208",
+   "states": "'We have it on the true tradition of the Church, that this epistle was sent to the Ephesians, not to the Laodiceans'; Marcion 'was very desirous of giving it the new title (of Laodicean)'; 'of what consequence are the titles, since in writing to a certain church the apostle did in fact write to all?'",
+   "direct_or_inference": "Direct",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xvii.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters",
+   "tier": 2,
+   "date": "dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)",
+   "states": "Contains Ephesians, placed after 2 Corinthians and before Galatians, and lacks 'in Ephesus' at 1:1 (Black).",
+   "direct_or_inference": "Direct (contents); inference (lost ending)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Textual witnesses to Eph 1:1 as reported by D. A. Black",
+   "tier": 2,
+   "date": "P46 (c. AD 200); Sinaiticus and Vaticanus (4th century); Origen (3rd century); Basil (4th century)",
+   "states": "P46, Sinaiticus and Vaticanus lack 'in Ephesus'; Origen did not know the words; Basil knew old manuscripts lacking them.",
+   "direct_or_inference": "Direct (as reported in a secondary study)",
+   "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Muratorian Fragment (Latin canon list), Metzger translation",
+   "tier": 4,
+   "date": "commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)",
+   "states": "Names the Ephesians second in its seven-church sequence.",
+   "direct_or_inference": "Direct",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Eusebius, Ecclesiastical History 3.3.5",
+   "tier": 4,
+   "date": "c. AD 311-325",
+   "states": "'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5).",
+   "direct_or_inference": "Direct",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, De viris illustribus 5",
+   "tier": 5,
+   "date": "AD 392-393",
+   "states": "Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, two to Timothy, one to Titus and one to Philemon; Hebrews is not considered his because of its style and language; a letter to the Laodiceans is rejected by all.",
+   "direct_or_inference": "Direct (as to Jerome's report)",
+   "link": "https://www.newadvent.org/fathers/2708.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 5.2.3 (also 5.8.1, 5.14.3)",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Irenaeus quotes the letter by name as Paul's: 'even as the blessed Paul declares in his Epistle to the Ephesians, that \"we are members of His body, of His flesh, and of His bones\"' (5.2.3; Eph 5:30). 5.8.1 and 5.14.3 were not opened.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0103502.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Clement of Alexandria, Stromata 4.8",
+   "tier": 4,
+   "date": "c. AD 200",
+   "states": "Clement cites the letter as written to the Ephesians [reported by auditor, to be verified]",
+   "direct_or_inference": "Not established (unverified report)",
+   "link": "https://www.newadvent.org/fathers/02104.htm",
+   "verified": "fetched",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Ephesians is pseudonymous, written after Paul's death by a follower, drawing on Colossians.",
+   "holders": "A. T. Lincoln, Ephesians (WBC 42); B. D. Ehrman, Forged and Forgery and Counterforgery (counts it among six forged Pauline letters).",
+   "basis": "Style (long sentences), vocabulary, developed ecclesiology, dependence on Colossians, impersonal address.",
+   "tier": 6,
+   "link": "https://thegospelcoalition.org/themelios/review/ephesians-word-biblical-commentary-42",
+   "verified": "fetched; Themelios 17.2 review by C. E. Arnold confirming Lincoln's position; Ehrman not checked"
+  },
+  {
+   "position": "Ephesians is by Paul, written during an imprisonment.",
+   "holders": "H. W. Hoehner, Ephesians: An Exegetical Commentary.",
+   "basis": "Self-claim (1:1; 3:1); early and uniform attestation; arguments that stylistic differences fall within Paul's range or reflect an amanuensis.",
+   "tier": 6,
+   "link": "https://www.thegospelcoalition.org/themelios/review/ephesians-an-exegetical-commentary/",
+   "verified": "fetched; Themelios review confirming Hoehner's defence of Pauline authorship; the imprisonment setting is not stated there"
+  },
+  {
+   "position": "Ehrman: six of the thirteen letters, including Ephesians, are forgeries.",
+   "holders": "B. D. Ehrman.",
+   "basis": "A letter naming Paul is not itself evidence of Paul's authorship; detailed arguments in Forged (2011) and Forgery and Counterforgery (2013).",
+   "tier": 6,
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "position": "The omission of 'in Ephesus' reflects a circular letter with a blank for the destination (Ussher), a Marcionite 'Laodiceans', or a catholicizing scribal removal of a specific address (Black's preference).",
+   "holders": "D. A. Black (reviewing these options).",
+   "basis": "Manuscript evidence of P46, Sinaiticus, Vaticanus; Origen and Basil; Marcion's title.",
+   "tier": 6,
+   "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+   "verified": "fetched"
+  }
+ ],
+ "conflicts": [
+  "Textual: the earliest manuscripts (P46, Sinaiticus, Vaticanus) lack 'in Ephesus' at 1:1, while the later majority of manuscripts and the title tradition read it. Marcion called the letter 'to the Laodiceans'; Tertullian says the Church's tradition names the Ephesians. Irenaeus (AH 5.2.3) and Clement of Alexandria (Stromata 4.8) are reported by the auditor to name the letter 'to the Ephesians' (entered as witnesses, to be verified); if confirmed, the title tradition is attested from c. 180.",
+  "Internal vs Acts: Acts narrates Paul's long residence and close relations at Ephesus (19:8-10; 20:17-38), while Eph 1:15 and 3:2 speak as to readers known by report. Recorded without harmonization.",
+  "Authorship: self-claim (1:1; 3:1) and uniform early attestation (Ignatius' association of Paul with Ephesus, Polycarp's citations, Muratorian Fragment, Eusebius) versus the scholarly judgement of many critical scholars that the letter is pseudonymous.",
+  "Ignatius' 'in all his Epistles makes mention of you' does not explicitly cite a letter to the Ephesians; its bearing on Ephesians is inference."
+ ],
+ "author": {
+  "summary": "Claims Paul, a prisoner (1:1; 3:1); attributed to Paul by all early witnesses consulted; authorship contested in modern scholarship.",
+  "detail": "The letter names Paul alone as sender and twice calls him a prisoner. No co-sender is named, unlike the parallel Colossians. Early witnesses consulted (Polycarp's citations, Marcion's 'Laodiceans' via Tertullian, the Muratorian Fragment, P46, Eusebius) treat it as Paul's. A large body of critical scholarship (e.g. Lincoln, Ehrman) regards it as written after Paul's death; others (e.g. Hoehner) defend Pauline authorship. The question is recorded as contested."
+ },
+ "composition_date": {
+  "summary": "Not dated. If Pauline, during an imprisonment (Rome c. AD 60-62 most commonly; Caesarea or Ephesus proposed). If pseudonymous, after Paul's death and before Polycarp's citation. Envelope not closed.",
+  "detail": "The letter does not name the place of Paul's imprisonment. Three scholarly positions: Rome (Acts 28:16, 30-31; traditional), Caesarea (Acts 23:33-26:32), and Ephesus (an imprisonment not narrated in Acts, inferred from 1 Cor 15:32, 2 Cor 1:8-10, 2 Cor 11:23). If the letter is pseudonymous, its lower bound is Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68), and its upper bound is the citation by Polycarp (whose letter is itself dated c. AD 110-140 in scholarship). No stated date exists in the text."
+ },
+ "original_audience": {
+  "summary": "'The saints ... [at Ephesus] ... faithful in Christ Jesus' (1:1); Gentile believers (2:11; 3:1). The specific destination is textually uncertain.",
+  "detail": "The addressees are Gentile believers (2:11-13; 3:1; 4:17). The place name 'at Ephesus' is absent from the earliest manuscripts; proposals include Ephesus, a circular letter to churches of Asia, and Laodicea (Marcion). The text's own indications of a readership known by report (1:15; 3:2) are consistent with a wider or non-Ephesian destination, but this is inference.",
+  "basis": "direct: Eph 2:11, 3:1; textual: P46, Sinaiticus, Vaticanus (via Black); inference: destination"
+ },
+ "purpose_then": {
+  "summary": "From its own statements: that the readers may know the hope of God's calling and the power toward believers (1:17-19), may be strengthened and know Christ's love (3:14-19), and may walk worthily in unity (4:1-3); Tychicus sent to inform and comfort them (6:21-22).",
+  "detail": "The letter's prayers (1:15-23; 3:14-21) and exhortations (4:1-6:20) state its aims. Paul's imprisonment is presented as on behalf of the Gentiles (3:1, 13). Tychicus is sent 'so that you may know about us, and that he may comfort your hearts' (6:22)."
+ },
+ "function_in_corpus": {
+  "summary": "Not cited by name elsewhere in the canon; Col 4:16 attests the circulation of Paul's letters among churches; 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "detail": "The canon does not refer to a letter to the Ephesians. Colossians 4:16 attests the reading of Paul's letters in more than one church and mentions a letter 'from Laodicea', which some identify with Ephesians (Marcion's title). Tertullian remarks that in writing to one church the apostle wrote to all. The canon gives no explicit indication of Ephesians' function within the whole."
+ },
+ "certainty": [
+  {
+   "claim": "The letter names Paul as sender, a prisoner",
+   "tiers": "scripture",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Pauline authorship",
+   "tiers": "scripture; early Christian writers to c. AD 300; modern critical scholarship",
+   "direct_or_inference": "Direct (self-claim, witnesses) vs inference (style)",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Addressed to Ephesus",
+   "tiers": "scripture; material evidence; early Christian writers to c. AD 300",
+   "direct_or_inference": "Textual variant",
+   "confidence": "Contested"
+  },
+  {
+   "claim": "Date",
+   "tiers": "scripture; modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Unknown"
+  }
+ ],
+ "unresolved": [
+  "Verify the Eph 1:1 apparatus directly (NA28/ECM), including corrections in Sinaiticus and Vaticanus and minuscule 1739.",
+  "Is the 'letter from Laodicea' (Col 4:16) Ephesians, a lost letter, or neither? The later Latin 'Epistle to the Laodiceans' is to be recorded separately.",
+  "Verify how Polycarp 12.1 introduces the quotation of Eph 4:26 (Latin text) and its bearing on the letter's status.",
+  "Date of Paul's death (tradition under Nero; 1 Clement 5; Eusebius EH 2.22, 2.25) to bound the pseudonymous position.",
+  "Read Lincoln and Hoehner directly; the links in this pass are reviews.",
+  "Name the holders of the Ephesian, Caesarean and Roman imprisonment positions from the commentaries themselves.",
+  "Verify the auditor's report of Irenaeus, Against Heresies 5.2.3 (also 5.8.1, 5.14.3): Irenaeus quotes the letter as Paul's 'Epistle to the Ephesians'",
+  "Verify the auditor's report of Clement of Alexandria, Stromata 4.8: Clement cites the letter as written to the Ephesians"
+ ],
+ "books_json": {
+  "author": "Claims Paul, a prisoner (1:1; 3:1); early witnesses: Paul; modern scholarship divided",
+  "certainty": "Contested (authorship and destination)",
+  "basis": "Self-claim 1:1, 3:1; courier Tychicus 6:21. 'In Ephesus' absent in P46, Sinaiticus, Vaticanus (Black). Marcion: 'to the Laodiceans'; Tertullian AM 5.17: Ephesians. Polycarp quotes 4:26. Lincoln, Ehrman: pseudonymous; Hoehner: Pauline.",
+  "audience": "Gentile believers (2:11; 3:1); destination 'at Ephesus' textually uncertain; circular letter or Laodicea proposed",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Ignatius, To the Ephesians 12 (traditionally under Trajan (c. AD 105-117); date discussed in scholarship). Source type: early Christian writers to c. AD 300. Calls the Ephesians fellow-initiates of Paul, 'who in all his Epistles makes mention of you in Christ Jesus'. Evidence: Direct (Paul's association with Ephesus); inference (whether a letter to the Ephesians is meant).",
+    "link": "https://www.newadvent.org/fathers/0104.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 12 and 1 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Quotes 'Be angry, and sin not' and 'Let not the sun go down upon your wrath' (Eph 4:26), and 'by grace you are saved, not of works' (Eph 2:8-9). Evidence: Direct (citation).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.17 (c. AD 207-208). Source type: early Christian writers to c. AD 300. 'We have it on the true tradition of the Church, that this epistle was sent to the Ephesians, not to the Laodiceans'; Marcion 'was very desirous of giving it the new title (of Laodicean)'; 'of what consequence are the titles, since in writing to a certain … Evidence: Direct.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xvii.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains Ephesians, placed after 2 Corinthians and before Galatians, and lacks 'in Ephesus' at 1:1 (Black). Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Textual witnesses to Eph 1:1 as reported by D. A. Black (P46 (c. AD 200); Sinaiticus and Vaticanus (4th century); Origen (3rd century); Basil (4th century)). Source type: material evidence. P46, Sinaiticus and Vaticanus lack 'in Ephesus'; Origen did not know the words; Basil knew old manuscripts lacking them. Evidence: Direct (as reported in a secondary study).",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Ephesians second in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.2.3 (also 5.8.1, 5.14.3) (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes the letter by name as Paul's: 'even as the blessed Paul declares in his Epistle to the Ephesians, that \"we are members of His body, of His flesh, and of His bones\"' (5.2.3; Eph 5:30). 5.8.1 and 5.14.3 were not opened. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103502.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 4.8 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement cites the letter as written to the Ephesians [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/02104.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Ephesians is pseudonymous, written after Paul's death by a follower, drawing on Colossians. Held by: A. T. Lincoln, Ephesians (WBC 42); B. D. Ehrman, Forged and Forgery and Counterforgery (counts it among six forged Pauline letters).. Basis: Style (long sentences), vocabulary, developed ecclesiology, dependence on Colossians, impersonal address.",
+    "link": "https://thegospelcoalition.org/themelios/review/ephesians-word-biblical-commentary-42",
+    "verified": "fetched; Themelios 17.2 review by C. E. Arnold confirming Lincoln's position; Ehrman not checked"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Ephesians is by Paul, written during an imprisonment. Held by: H. W. Hoehner, Ephesians: An Exegetical Commentary.. Basis: Self-claim (1:1; 3:1); early and uniform attestation; arguments that stylistic differences fall within Paul's range or reflect an amanuensis.",
+    "link": "https://www.thegospelcoalition.org/themelios/review/ephesians-an-exegetical-commentary/",
+    "verified": "fetched; Themelios review confirming Hoehner's defence of Pauline authorship; the imprisonment setting is not stated there"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Ehrman: six of the thirteen letters, including Ephesians, are forgeries. Held by: B. D. Ehrman.. Basis: A letter naming Paul is not itself evidence of Paul's authorship; detailed arguments in Forged (2011) and Forgery and Counterforgery (2013).",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: The omission of 'in Ephesus' reflects a circular letter with a blank for the destination (Ussher), a Marcionite 'Laodiceans', or a catholicizing scribal removal of a specific address (Black's … Held by: D. A. Black (reviewing these options).. Basis: Manuscript evidence of P46, Sinaiticus, Vaticanus; Origen and Basil; Marcion's title.",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "The letter names Paul as sender, a prisoner: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim, witnesses) vs inference (style); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Addressed to Ephesus: confidence Contested; Textual variant; supported by scripture; material evidence; early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter names is Paul's imprisonment; its place and date are not stated. Positions: Paul's imprisonment named in the letter (3:1; 4:1; 6:20), on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not stated in the text. Envelope of the Pauline imprisonment positions and the pseudonymous position. The pseudonymous position's lower bound is Paul's death as dated by Jerome (De vir. ill. 5); its upper bound is Polycarp's citation. Positions: Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship); pseudonymous (A. T. Lincoln; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140 (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; delivery by Tychicus (6:21-22) under the Pauline positions. Positions: received by the addressees via Tychicus (6:21-22), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Eph 2:11, 3:1; textual: P46, Sinaiticus, Vaticanus (via Black); inference: destination",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: AD 53–62. Written: AD 53–140. First received: AD 53–140."
+ },
+ "timeline": {
+  "then": {
+   "from": 53,
+   "to": 62,
+   "basis": "The setting the letter names is Paul's imprisonment; its place and date are not stated.",
+   "positions": [
+    {
+     "label": "Paul's imprisonment named in the letter (3:1; 4:1; 6:20), on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    }
+   ]
+  },
+  "written": {
+   "from": 53,
+   "to": 140,
+   "basis": "Not stated in the text. Envelope of the Pauline imprisonment positions and the pseudonymous position. The pseudonymous position's lower bound is Paul's death as dated by Jerome (De vir. ill. 5); its upper bound is Polycarp's citation.",
+   "positions": [
+    {
+     "label": "Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor",
+     "from": 53,
+     "to": 55,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass",
+     "from": 57,
+     "to": 59,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass",
+     "from": 60,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous (A. T. Lincoln; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  },
+  "read": {
+   "from": 53,
+   "to": 140,
+   "basis": "Follows the composition positions; delivery by Tychicus (6:21-22) under the Pauline positions.",
+   "positions": [
+    {
+     "label": "received by the addressees via Tychicus (6:21-22), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated)",
+     "from": 53,
+     "to": 62,
+     "tiers": "scripture; modern critical scholarship"
+    },
+    {
+     "label": "pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140); analyst's reckoning, no interval stated",
+     "from": 67,
+     "to": 140,
+     "tiers": "early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders)"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Ignatius, Epistle to the Ephesians (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0104.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Polycarp, Epistle to the Philippians (ANF 1, New Advent)",
+   "link": "https://www.newadvent.org/fathers/0136.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Tertullian, Against Marcion 5.17 (ANF 3, CCEL)",
+   "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xvii.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Papyrus 46' (summary of datings by Sanders, Kenyon, Kim, Griffin, Comfort and Barrett, Orsini and Clarysse; Duff; Nongbri)",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+   "verified": "fetched"
+  },
+  {
+   "title": "D. A. Black, 'The Peculiarities of Ephesians and the Ephesian Address', Grace Theological Journal 2.1, pp. 59-73",
+   "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+   "verified": "fetched"
+  },
+  {
+   "title": "Muratorian Fragment, Metzger's English translation (Early Christian Writings)",
+   "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "Eusebius, Ecclesiastical History 3.3 (BKV / NPNF English)",
+   "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Review of A. T. Lincoln, Ephesians (Word Biblical Commentary 42, 1990), Themelios",
+   "link": "https://thegospelcoalition.org/themelios/review/ephesians-word-biblical-commentary-42",
+   "verified": "search"
+  },
+  {
+   "title": "Review of H. W. Hoehner, Ephesians: An Exegetical Commentary (2002), Themelios",
+   "link": "https://www.thegospelcoalition.org/themelios/review/ephesians-an-exegetical-commentary/",
+   "verified": "search"
+  },
+  {
+   "title": "B. D. Ehrman, 'Forgeries in the Name of Paul' (Ehrman Blog), referring to Forged (2011) and Forgery and Counterforgery (2013)",
+   "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+   "verified": "fetched"
+  },
+  {
+   "title": "Wikipedia, 'Forged (book)' (B. D. Ehrman, 2011)",
+   "link": "https://en.wikipedia.org/wiki/Forged_(book)",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, 'Epistle to the Laodiceans'",
+   "link": "https://en.wikipedia.org/wiki/Epistle_to_the_Laodiceans",
+   "verified": "search"
+  },
+  {
+   "title": "Wikipedia, 'Authorship of the Pauline epistles'",
+   "link": "https://en.wikipedia.org/wiki/Deutero-Pauline",
+   "verified": "search"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "witnesses[7]",
+   "change": "added witness: Jerome, De viris illustribus 5",
+   "reason": "Missing witness reported by the auditor; content checked against the linked text (fetched 2026-12-11)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline.written.positions (imprisonment positions)",
+   "change": "3 labels rewritten to mark the years as the analyst's reckoning and the holders as not named",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning (rule 3e)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor); brief rule 3b; coordinator's instruction on pseudonymity bounds",
+   "field": "timeline.written/read pseudonymous positions",
+   "change": "lower bound null -> 67 (Paul's death, Jerome, De vir. ill. 5, fetched); upper bound 140 (earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140)",
+   "reason": "The position's own logic (written after Paul's death) fixes a lower bound once a source for the date of Paul's death is cited; the upper bound is the earliest direct attestation recorded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "composition_date.detail",
+   "change": "Paul's death now dated by Jerome, De vir. ill. 5",
+   "reason": "Kept consistent with the timeline."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[8]",
+   "change": "added witness: Irenaeus, Against Heresies 5.2.3 (also 5.8.1, 5.14.3)",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses[9]",
+   "change": "added witness: Clement of Alexandria, Stromata 4.8",
+   "reason": "Missing witness reported by the auditor; reported by auditor, to be verified; entered as an open item."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "conflicts[0]",
+   "change": "Irenaeus and Clement cited (to be verified)",
+   "reason": "Central to the title-versus-text conflict."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "links",
+   "change": "sources[10]: https://wikipedia.com/wiki/Forged_(book) -> https://en.wikipedia.org/wiki/Forged_(book); sources[12]: https://Www.Wikipedia.org/wiki/Deutero-Pauline -> https://en.wikipedia.org/wiki/Deutero-Pauline",
+   "reason": "Non-canonical host or unencoded space; host normalised to en.wikipedia.org (same article path as returned by search) or space encoded."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 7 (tier names)",
+   "field": "certainty[].tiers; timeline positions[].tiers",
+   "change": "9 bare tier-number strings replaced by tier names",
+   "reason": "Bare tier numbers are opaque to the user of the record."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.written.from/to",
+   "change": "None..140 -> 53..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3a (corpus-wide dating rule)",
+   "field": "timeline.read.from/to",
+   "change": "None..140 -> 53..140",
+   "reason": "Lane set to the envelope of its positions; a side open (null) in any position leaves the lane open on that side."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "brief rule 3e",
+   "field": "timeline positions labels",
+   "change": "2 labels now name holders or are marked as the analyst's reckoning",
+   "reason": "Every position must name its holders or be marked as the analyst's reckoning."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[8].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103502.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 5.2, New Advent): 'even as the blessed Paul declares in his Epistle to the Ephesians, that \"we are members of His body, of His flesh, and of His bones\"' (Eph 5:30). 5.8.1 and 5.14.3 not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search\" -> \"fetched; Themelios 17.2 review by C. E. Arnold confirming Lincoln's position; Ehrman not checked\"",
+   "reason": "Arnold quotes Lincoln: 'the pseudonymous authorship of Ephesians is betrayed by its heavy borrowing from Colossians as its primary literary source', with a post-apostolic perspective."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "scholarship[1].verified",
+   "change": "\"search\" -> \"fetched; Themelios review confirming Hoehner's defence of Pauline authorship; the imprisonment setting is not stated there\"",
+   "reason": "The review calls the introduction 'a resounding defence of the traditional view' of Pauline authorship."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://www.newadvent.org/fathers/02104.htm\"",
+   "reason": "Stromata 4.8 (ANF translation) reads: 'Wherefore also in the Epistle to the Ephesians it is written, \"Subjecting yourselves one to another in the fear of God.\"' (Eph 5:21)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched\"",
+   "reason": "Stromata 4.8 (ANF translation) reads: 'Wherefore also in the Epistle to the Ephesians it is written, \"Subjecting yourselves one to another in the fear of God.\"' (Eph 5:21)."
+  }
+ ],
+ "display": {
+  "author": "Claims Paul, a prisoner (1:1; 3:1); attributed to Paul by all early witnesses consulted; authorship contested in modern scholarship.",
+  "audience": "'The saints ... [at Ephesus] ... faithful in Christ Jesus' (1:1); Gentile believers (2:11; 3:1). The specific destination is textually uncertain.",
+  "purpose": "From its own statements: that the readers may know the hope of God's calling and the power toward believers (1:17-19), may be strengthened and know Christ's love (3:14-19), and may walk worthily in unity (4:1-3); Tychicus sent to inform and comfort them (6:21-22).",
+  "function": "Not cited by name elsewhere in the canon; Col 4:16 attests the circulation of Paul's letters among churches; 2 Pet 3:15-16 refers to Paul's letters as a group.",
+  "dates": "Events: AD 53–62. Written: AD 53–140. First received: AD 53–140.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Ignatius, To the Ephesians 12 (traditionally under Trajan (c. AD 105-117); date discussed in scholarship). Source type: early Christian writers to c. AD 300. Calls the Ephesians fellow-initiates of Paul, 'who in all his Epistles makes mention of you in Christ Jesus'. Evidence: Direct (Paul's association with Ephesus); inference (whether a letter to the Ephesians is meant).",
+    "link": "https://www.newadvent.org/fathers/0104.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Polycarp, To the Philippians 12 and 1 (first half of 2nd century; the date (c. AD 110-140) and the unity of the letter are discussed in scholarship). Source type: early Christian writers to c. AD 300. Quotes 'Be angry, and sin not' and 'Let not the sun go down upon your wrath' (Eph 4:26), and 'by grace you are saved, not of works' (Eph 2:8-9). Evidence: Direct (citation).",
+    "link": "https://www.newadvent.org/fathers/0136.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Tertullian, Against Marcion 5.17 (c. AD 207-208). Source type: early Christian writers to c. AD 300. 'We have it on the true tradition of the Church, that this epistle was sent to the Ephesians, not to the Laodiceans'; Marcion 'was very desirous of giving it the new title (of Laodicean)'; 'of what consequence are the titles, since in writing to a certain … Evidence: Direct.",
+    "link": "https://ccel.org/ccel/schaff/anf03.v.iv.vi.xvii.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Papyrus 46 (Chester Beatty II / P.Mich. inv. 6238), codex of Paul's letters (dated variously: c. AD 200 in much current literature; Griffin 'most probable' 175-225; Kenyon first half of 3rd century; Comfort and Barrett mid-2nd century; Kim c. AD 80 (widely rejected)). Source type: material evidence. Contains Ephesians, placed after 2 Corinthians and before Galatians, and lacks 'in Ephesus' at 1:1 (Black). Evidence: Direct (contents); inference (lost ending).",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Textual witnesses to Eph 1:1 as reported by D. A. Black (P46 (c. AD 200); Sinaiticus and Vaticanus (4th century); Origen (3rd century); Basil (4th century)). Source type: material evidence. P46, Sinaiticus and Vaticanus lack 'in Ephesus'; Origen did not know the words; Basil knew old manuscripts lacking them. Evidence: Direct (as reported in a secondary study).",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Muratorian Fragment (Latin canon list), Metzger translation (commonly c. AD 170-200 from its reference to Hermas writing 'while bishop Pius ... was occupying the chair'; a fourth-century date has also been argued by some scholars (not verified in this pass)). Source type: early Christian writers to c. AD 300. Names the Ephesians second in its seven-church sequence. Evidence: Direct.",
+    "link": "https://earlychristianwritings.com/text/muratorian-metzger.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Eusebius, Ecclesiastical History 3.3.5 (c. AD 311-325). Source type: early Christian writers to c. AD 300. 'Paul's fourteen epistles are well known and undisputed', adding that some have rejected Hebrews, saying it is disputed by the church of Rome as not written by Paul (EH 3.3.5). Evidence: Direct.",
+    "link": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/47/",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Jerome, De viris illustribus 5 (AD 392-393). Source type: early versions and Jewish tradition. Paul was sent to Rome in the second year of Nero, was dismissed (released), and was beheaded at Rome in the fourteenth year of Nero (AD 67/68 by the usual reckoning of Nero's regnal years), on the same day as Peter; he wrote nine epistles to seven churches, … Evidence: Direct (as to Jerome's report).",
+    "link": "https://www.newadvent.org/fathers/2708.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 5.2.3 (also 5.8.1, 5.14.3) (c. AD 180). Source type: early Christian writers to c. AD 300. Irenaeus quotes the letter by name as Paul's: 'even as the blessed Paul declares in his Epistle to the Ephesians, that \"we are members of His body, of His flesh, and of His bones\"' (5.2.3; Eph 5:30). 5.8.1 and 5.14.3 were not opened. Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0103502.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Clement of Alexandria, Stromata 4.8 (c. AD 200). Source type: early Christian writers to c. AD 300. Clement cites the letter as written to the Ephesians [reported by auditor, to be verified] Evidence: Not established (unverified report).",
+    "link": "https://www.newadvent.org/fathers/02104.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Ephesians is pseudonymous, written after Paul's death by a follower, drawing on Colossians. Held by: A. T. Lincoln, Ephesians (WBC 42); B. D. Ehrman, Forged and Forgery and Counterforgery (counts it among six forged Pauline letters).. Basis: Style (long sentences), vocabulary, developed ecclesiology, dependence on Colossians, impersonal address.",
+    "link": "https://thegospelcoalition.org/themelios/review/ephesians-word-biblical-commentary-42",
+    "verified": "fetched; Themelios 17.2 review by C. E. Arnold confirming Lincoln's position; Ehrman not checked"
+   },
+   {
+    "n": 12,
+    "attach": "author",
+    "text": "Scholarly position: Ephesians is by Paul, written during an imprisonment. Held by: H. W. Hoehner, Ephesians: An Exegetical Commentary.. Basis: Self-claim (1:1; 3:1); early and uniform attestation; arguments that stylistic differences fall within Paul's range or reflect an amanuensis.",
+    "link": "https://www.thegospelcoalition.org/themelios/review/ephesians-an-exegetical-commentary/",
+    "verified": "fetched; Themelios review confirming Hoehner's defence of Pauline authorship; the imprisonment setting is not stated there"
+   },
+   {
+    "n": 13,
+    "attach": "author",
+    "text": "Scholarly position: Ehrman: six of the thirteen letters, including Ephesians, are forgeries. Held by: B. D. Ehrman.. Basis: A letter naming Paul is not itself evidence of Paul's authorship; detailed arguments in Forged (2011) and Forgery and Counterforgery (2013).",
+    "link": "https://ehrmanblog.org/forgeries-in-the-name-of-paul/",
+    "verified": "fetched"
+   },
+   {
+    "n": 14,
+    "attach": "author",
+    "text": "Scholarly position: The omission of 'in Ephesus' reflects a circular letter with a blank for the destination (Ussher), a Marcionite 'Laodiceans', or a catholicizing scribal removal of a specific address (Black's … Held by: D. A. Black (reviewing these options).. Basis: Manuscript evidence of P46, Sinaiticus, Vaticanus; Origen and Basil; Marcion's title.",
+    "link": "https://mail.biblicalstudies.org.uk/pdf/gtj/02-1_059.pdf",
+    "verified": "fetched"
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "The letter names Paul as sender, a prisoner: confidence High; Direct; supported by scripture.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "certainty",
+    "text": "Pauline authorship: confidence Contested; Direct (self-claim, witnesses) vs inference (style); supported by scripture; early Christian writers to c. AD 300; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "certainty",
+    "text": "Addressed to Ephesus: confidence Contested; Textual variant; supported by scripture; material evidence; early Christian writers to c. AD 300.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "certainty",
+    "text": "Date: confidence Unknown; Inference; supported by scripture; modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "date",
+    "text": "Dates of events: The setting the letter names is Paul's imprisonment; its place and date are not stated. Positions: Paul's imprisonment named in the letter (3:1; 4:1; 6:20), on the Pauline positions; years: analyst's reckoning from the cited passages and the scholarship summarized in the record (holders not named in this pass) (AD 53–62; scripture; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 20,
+    "attach": "date",
+    "text": "Dates of composition: Not stated in the text. Envelope of the Pauline imprisonment positions and the pseudonymous position. The pseudonymous position's lower bound is Paul's death as dated by Jerome (De vir. ill. 5); its upper bound is Polycarp's citation. Positions: Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor (AD 53–55; modern critical scholarship); Pauline: Caesarean imprisonment (Acts 23:33-26:32; 24:27); years: analyst's reckoning on the Acts sequence (Felix-Festus transition); holders not named in this pass (AD 57–59; scripture; modern critical scholarship); Pauline: Roman imprisonment (Acts 28:16, 30-31; the traditional position); years: analyst's reckoning on the Acts sequence; holders not named in this pass (AD 60–62; scripture; modern critical scholarship); pseudonymous (A. T. Lincoln; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140 (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 21,
+    "attach": "date",
+    "text": "Dates of first reception: Follows the composition positions; delivery by Tychicus (6:21-22) under the Pauline positions. Positions: received by the addressees via Tychicus (6:21-22), Pauline positions; years follow the composition positions (analyst's reckoning: receipt follows writing; no interval stated) (AD 53–62; scripture; modern critical scholarship); pseudonymous position: first audience on circulation, following the composition position (after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140); analyst's reckoning, no interval stated (AD 67–140; early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 22,
+    "attach": "audience",
+    "text": "Basis for the first audience: direct: Eph 2:11, 3:1; textual: P46, Sinaiticus, Vaticanus (via Black); inference: destination",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

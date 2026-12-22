@@ -1,0 +1,21 @@
+{
+ "book": "3John",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "minor",
+   "field": "timeline.written.to",
+   "problem": "No upper terminus is entered although Origen (EH 6.25; W3) attests the letter; the other analysts would enter such a terminus. Consistency only.",
+   "evidence": "witnesses[3]; Matt.json, 1Tim.json timelines.",
+   "proposed_fix": "Apply the corpus-wide rule chosen for attestation termini."
+  },
+  {
+   "severity": "minor",
+   "field": "witnesses[0]",
+   "problem": "The Papias entry concerns 1 John and the presbyter; its bearing on 3 John (the 'elder' title) is inference and should be marked so.",
+   "evidence": "witnesses[0].direct_or_inference.",
+   "proposed_fix": "Add 'bearing on 3 John: inference from the title \"the elder\"'."
+  }
+ ],
+ "verdict": "sound"
+}

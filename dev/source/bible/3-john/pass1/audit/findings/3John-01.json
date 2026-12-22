@@ -1,0 +1,22 @@
+{
+ "unit": "3John-01",
+ "entries_examined": 7,
+ "verses_examined": 15,
+ "verdicts": {
+  "3John.1.1a": "ok",
+  "3John.1.2a": "minor",
+  "3John.1.5a": "ok",
+  "3John.1.9a": "minor",
+  "3John.1.11a": "ok",
+  "3John.1.12a": "ok",
+  "3John.1.13a": "ok"
+ },
+ "issues": [],
+ "minor_count": 2,
+ "minor_examples": [
+  "3John.1.9a: claim says Diotrephes 'does not receive him' and 'slanders him', but the text has the plural ἡμᾶς ('us') in both 1.9 and 1.10 (MORPH RP----AP--); the gloss correctly has 'us', the claim narrows it to the elder alone.",
+  "3John.1.2a: form label 'letter body' while its own criterion calls the health wish 'typical of letter openings'; and 'travelling brothers' adds a qualifier to ἐρχομένων ἀδελφῶν ('brothers coming'), defensible from 1.5-7 context but not stated in 1.3."
+ ],
+ "unit_observations": "All heb excerpts are verbatim (NFC-checked), glosses agree with MorphGNT parsing, and the comparative μειζοτέραν is correctly recorded as a ranking. Both divergence notes (χαράν/χάριν and article before ἀληθείᾳ at 1.4; omission of τι / ἔγραψα ἄν at 1.9) correspond to known variants, consistent with the SBLGNT variant markers in ORIG, and are properly flagged as from memory. The sole link (2John.1.12) exists and the quoted wording (πολλὰ ἔχων ὑμῖν γράφειν, διὰ χάρτου καὶ μέλανος, στόμα πρὸς στόμα λαλῆσαι) is present verbatim in the target; the English shift at 1.14/1.15 is the already-reported 3 John defect and is not counted.",
+ "auditor_uncertainty": "The textual variants at 1.4 and 1.9 were confirmed from my own knowledge of the critical apparatus and the SBLGNT variant signs, not by a web check; I am confident but not certain of the exact witnesses. Rendering καλῶς ποιήσεις (future indicative) as 'urges' in 3John.1.5a was judged acceptable as the standard polite-request idiom."
+}

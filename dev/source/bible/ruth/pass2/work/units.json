@@ -1,0 +1,776 @@
+{
+ "passages": [
+  {
+   "id": "Ruth.1.1b",
+   "range": "1.1-1.5",
+   "point": "In the days of the judges famine drives Elimelech's family from Bethlehem to Moab, where husband and both sons die and Naomi is left bereft of both.",
+   "boundaryWording": "Ruth 1.6 «וַתָּקָם הִיא וְכַלֹּתֶיהָ וַתָּשָׁב מִשְּׂדֵי מוֹאָב»",
+   "pass1": [
+    "Ruth.1.1a",
+    "Ruth.1.3a"
+   ],
+   "change": "join",
+   "reason": "1.1-2 only introduces the family and its move; the point is completed in 1.3-5, where Ruth 1.3 «וַתִּשָּׁאֵר הִיא» is taken up by Ruth 1.5 «וַתִּשָּׁאֵר הָאִשָּׁה מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָׁהּ». The author moves to a new point (the return) only at 1.6."
+  },
+  {
+   "id": "Ruth.1.6a",
+   "range": "1.6-1.7",
+   "point": "Naomi sets out with both daughters-in-law to return to Judah because she heard that the LORD had visited his people to give them bread.",
+   "boundaryWording": "Ruth 1.8 «וַתֹּאמֶר נָעֳמִי לִשְׁתֵּי כַלֹּתֶיהָ»",
+   "pass1": [
+    "Ruth.1.6a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept. Doubt recorded: it could be joined to 1.8-14 as the opening of the road scene, but it makes its own point (the departure and its reason)."
+  },
+  {
+   "id": "Ruth.1.8b",
+   "range": "1.8-1.14",
+   "point": "On the road Naomi twice urges her daughters-in-law to go back, wishing them the LORD's kindness and rest and giving her reasons (age, no sons to come, the LORD's hand against her); Orpah kisses her and goes, Ruth clings.",
+   "boundaryWording": "Ruth 1.15 «וַתֹּאמֶר הִנֵּה שָׁבָה יְבִמְתֵּךְ»",
+   "pass1": [
+    "Ruth.1.8a",
+    "Ruth.1.11a",
+    "Ruth.1.14a"
+   ],
+   "change": "split+join",
+   "reason": "Ruth.1.8a (1.8-10) and Ruth.1.11a (1.11-13) divide one point: Naomi's single plea, renewed with «שֹׁבְנָה בְנֹתַי» after the refusal of 1.10. Ruth 1.14 is its outcome. Ruth.1.14a (1.14-15) is split: 1.15 opens the new exchange with Ruth alone."
+  },
+  {
+   "id": "Ruth.1.15b",
+   "range": "1.15-1.18",
+   "point": "Urged to follow Orpah back to her people and her gods, Ruth binds herself under oath to Naomi's people, God, place and grave, and Naomi stops urging her.",
+   "boundaryWording": "Ruth 1.19 «וַתֵּלַכְנָה שְׁתֵּיהֶם עַד־בֹּאָנָה בֵּית לָחֶם»",
+   "pass1": [
+    "Ruth.1.14a",
+    "Ruth.1.16a"
+   ],
+   "change": "split+join",
+   "reason": "1.15 (from Ruth.1.14a) is Naomi's plea to which 1.16-17 is the answer: «שׁוּבִי אַחֲרֵי יְבִמְתֵּךְ» is answered by «לָשׁוּב מֵאַחֲרָיִךְ». They make one point and are joined with Ruth.1.16a."
+  },
+  {
+   "id": "Ruth.1.19a",
+   "range": "1.19-1.21",
+   "point": "At Bethlehem the women ask whether this is Naomi, and she tells them to call her Mara because Shaddai has made her bitter: she went out full and the LORD brought her back empty.",
+   "boundaryWording": "Ruth 1.22 «וַתָּשָׁב נָעֳמִי וְרוּת הַמּוֹאֲבִיָּה»",
+   "pass1": [
+    "Ruth.1.19a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.1.22a",
+   "range": "1.22-1.22",
+   "point": "The narrator closes the return: Naomi came back with Ruth the Moabitess, at the beginning of the barley harvest.",
+   "boundaryWording": "Ruth 2.1 «וּלְנָעֳמִי מידע ⟨qere: מוֹדַע⟩ לְאִישָׁהּ»",
+   "pass1": [
+    "Ruth.1.22a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept. Doubt recorded: a closing summary that could be joined to 1.19-21; kept because it adds Ruth and the harvest time that opens chapter 2."
+  },
+  {
+   "id": "Ruth.2.1a",
+   "range": "2.1-2.3",
+   "point": "Boaz, a man of standing of Elimelech's clan, is introduced, and Ruth, sent by Naomi, goes to glean and happens on his portion of the field.",
+   "boundaryWording": "Ruth 2.4 «וְהִנֵּה־בֹעַז בָּא מִבֵּית לֶחֶם»",
+   "pass1": [
+    "Ruth.2.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.2.4a",
+   "range": "2.4-2.7",
+   "point": "Boaz comes, exchanges blessings in the LORD's name with the reapers and learns from his overseer that the young woman is the Moabitess who returned with Naomi and has gleaned diligently.",
+   "boundaryWording": "Ruth 2.8 «וַיֹּאמֶר בֹּעַז אֶל־רוּת»",
+   "pass1": [
+    "Ruth.2.4a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.2.8b",
+   "range": "2.8-2.13",
+   "point": "Boaz grants Ruth protection and provision in his field; when she asks why a foreigner finds favour, he answers that it is for what she did for her mother-in-law and wishes that the LORD, under whose wings she came to take refuge, repay her in full; she answers with thanks.",
+   "boundaryWording": "Ruth 2.14 «וַיֹּאמֶר לָה בֹעַז לְעֵת הָאֹכֶל»",
+   "pass1": [
+    "Ruth.2.8a",
+    "Ruth.2.10a"
+   ],
+   "change": "join",
+   "reason": "Ruth 2.10 «מַדּוּעַ מָצָאתִי חֵן בְּעֵינֶיךָ» asks the reason for the favour granted in 2.8-9, and 2.11-12 gives it; Ruth.2.8a and Ruth.2.10a divide one point (the favour and its ground)."
+  },
+  {
+   "id": "Ruth.2.14b",
+   "range": "2.14-2.17",
+   "point": "At mealtime Boaz feeds Ruth till she is satisfied with some left over and commands his young men to let her glean even among the sheaves and to drop grain for her; she gleans till evening, about an ephah of barley.",
+   "boundaryWording": "Ruth 2.18 «וַתִּשָּׂא וַתָּבוֹא הָעִיר»",
+   "pass1": [
+    "Ruth.2.14a",
+    "Ruth.2.17a"
+   ],
+   "change": "split+join",
+   "reason": "Ruth 2.17 is the outcome of Boaz's provision in 2.14-16 (the day's gleaning closed «עַד־הָעָרֶב»); 2.18 moves to the town. Ruth.2.17a (2.17-19) is split and 2.17 joined to Ruth.2.14a."
+  },
+  {
+   "id": "Ruth.2.18b",
+   "range": "2.18-2.19",
+   "point": "Ruth brings the grain and the leftovers to Naomi, who asks where she gleaned and blesses the one who noticed her; Ruth names Boaz.",
+   "boundaryWording": "Ruth 2.20 «וַתֹּאמֶר נָעֳמִי לְכַלָּתָהּ בָּרוּךְ הוּא לַיהוָה»",
+   "pass1": [
+    "Ruth.2.17a"
+   ],
+   "change": "split",
+   "reason": "Split from Ruth.2.17a (see 2.14-17). 2.18-19 makes its own point: the report that brings the name of Boaz to Naomi."
+  },
+  {
+   "id": "Ruth.2.20a",
+   "range": "2.20-2.20",
+   "point": "Naomi blesses Boaz by the LORD, who has not forsaken his kindness to the living and the dead, and tells Ruth that the man is near to them, one of their redeemers.",
+   "boundaryWording": "Ruth 2.21 «וַתֹּאמֶר רוּת הַמּוֹאֲבִיָּה גַּם כִּי־אָמַר אֵלַי»",
+   "pass1": [
+    "Ruth.2.20a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept as a saying that makes its own point. Doubt recorded: it could be read with 2.18-19 or 2.21-23 as one home scene."
+  },
+  {
+   "id": "Ruth.2.21a",
+   "range": "2.21-2.23",
+   "point": "Ruth reports Boaz's word to keep close to his young men until the harvest ends; Naomi approves, and Ruth keeps close to Boaz's young women through the barley and wheat harvests, living with her mother-in-law.",
+   "boundaryWording": "Ruth 3.1 «וַתֹּאמֶר לָהּ נָעֳמִי חֲמוֹתָהּ בִּתִּי הֲלֹא אֲבַקֶּשׁ־לָךְ מָנוֹחַ»",
+   "pass1": [
+    "Ruth.2.21a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.3.1a",
+   "range": "3.1-3.5",
+   "point": "Naomi, seeking rest for Ruth, instructs her to prepare herself, go down to Boaz's threshing floor, uncover his feet and lie down, and he will tell her what to do; Ruth agrees.",
+   "boundaryWording": "Ruth 3.6 «וַתֵּרֶד הַגֹּרֶן»",
+   "pass1": [
+    "Ruth.3.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.3.6a",
+   "range": "3.6-3.9",
+   "point": "Ruth does as instructed; at midnight Boaz wakes startled to find her, and she names herself his handmaid and asks him to spread his wing over her because he is a redeemer.",
+   "boundaryWording": "Ruth 3.10 «וַיֹּאמֶר בְּרוּכָה אַתְּ לַיהוָה בִּתִּי»",
+   "pass1": [
+    "Ruth.3.6a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.3.10a",
+   "range": "3.10-3.11",
+   "point": "Boaz blesses Ruth, ranks this kindness above the first because she did not go after young men, and promises to do all she says, since all the gate of his people knows she is a woman of worth.",
+   "boundaryWording": "Ruth 3.12 «וְעַתָּה כִּי אָמְנָם כִּי אם גֹאֵל אָנֹכִי»",
+   "pass1": [
+    "Ruth.3.10a"
+   ],
+   "change": "unchanged",
+   "reason": "Kept. Doubt recorded: 3.10-13 is one speech; the two parts are kept apart because 3.12 introduces a new point (a nearer redeemer)."
+  },
+  {
+   "id": "Ruth.3.12a",
+   "range": "3.12-3.13",
+   "point": "Boaz discloses that there is a redeemer nearer than he, and swears by the LORD that if that man will not redeem her, he will.",
+   "boundaryWording": "Ruth 3.14 «וַתִּשְׁכַּב מרגלתו ⟨qere: מַרְגְּלוֹתָיוֹ⟩ עַד־הַבֹּקֶר»",
+   "pass1": [
+    "Ruth.3.12a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.3.14a",
+   "range": "3.14-3.15",
+   "point": "Ruth lies till morning and rises before anyone can be recognised; Boaz keeps her coming secret and gives her six measures of barley in her shawl.",
+   "boundaryWording": "Ruth 3.16 «וַתָּבוֹא אֶל־חֲמוֹתָהּ»",
+   "pass1": [
+    "Ruth.3.14a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.3.16a",
+   "range": "3.16-3.18",
+   "point": "Ruth tells Naomi all the man did and gives the barley, given so she would not come empty to her mother-in-law; Naomi bids her wait, for the man will not rest until he has settled the matter today.",
+   "boundaryWording": "Ruth 4.1 «וּבֹעַז עָלָה הַשַּׁעַר»",
+   "pass1": [
+    "Ruth.3.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.1a",
+   "range": "4.1-4.2",
+   "point": "Boaz goes up to the gate, sits the passing redeemer down and seats ten elders of the city.",
+   "boundaryWording": "Ruth 4.3 «וַיֹּאמֶר לַגֹּאֵל»",
+   "pass1": [
+    "Ruth.4.1a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.3a",
+   "range": "4.3-4.4",
+   "point": "Boaz tells the redeemer that Naomi is selling Elimelech's portion of field and invites him to acquire it before the elders, if he will redeem; the redeemer says he will.",
+   "boundaryWording": "Ruth 4.5 «וַיֹּאמֶר בֹּעַז בְּיוֹם־קְנוֹתְךָ הַשָּׂדֶה»",
+   "pass1": [
+    "Ruth.4.3a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.5a",
+   "range": "4.5-4.6",
+   "point": "Boaz adds that with the field goes Ruth the Moabitess, wife of the dead, to raise the dead man's name on his inheritance; the redeemer declines lest he ruin his own inheritance and yields his right to Boaz.",
+   "boundaryWording": "Ruth 4.7 «וְזֹאת לְפָנִים בְּיִשְׂרָאֵל»",
+   "pass1": [
+    "Ruth.4.5a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.7a",
+   "range": "4.7-4.8",
+   "point": "The narrator explains the former custom of confirming redemption and exchange by drawing off a sandal; the redeemer tells Boaz to acquire it and draws off his sandal.",
+   "boundaryWording": "Ruth 4.9 «וַיֹּאמֶר בֹּעַז לַזְּקֵנִים וְכָל־הָעָם»",
+   "pass1": [
+    "Ruth.4.7a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.9a",
+   "range": "4.9-4.10",
+   "point": "Boaz declares before the elders and all the people that he has acquired all that was Elimelech's, Chilion's and Mahlon's, and Ruth as his wife, to raise up the name of the dead so that it is not cut off.",
+   "boundaryWording": "Ruth 4.11 «וַיֹּאמְרוּ כָּל־הָעָם אֲשֶׁר־בַּשַּׁעַר»",
+   "pass1": [
+    "Ruth.4.9a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.11a",
+   "range": "4.11-4.12",
+   "point": "The people and the elders answer Ruth 4.11 «עֵדִים» and bless: may the LORD make the woman like Rachel and Leah who built Israel's house, and Boaz's house like the house of Perez, from the offspring the LORD gives him by this young woman.",
+   "boundaryWording": "Ruth 4.13 «וַיִּקַּח בֹּעַז אֶת־רוּת»",
+   "pass1": [
+    "Ruth.4.11a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.13a",
+   "range": "4.13-4.15",
+   "point": "Boaz takes Ruth, the LORD gives her conception and she bears a son; the women bless the LORD for not leaving Naomi without a redeemer and say the child will restore her life, born of the daughter-in-law who loves her and is better to her than seven sons.",
+   "boundaryWording": "Ruth 4.16 «וַתִּקַּח נָעֳמִי אֶת־הַיֶּלֶד»",
+   "pass1": [
+    "Ruth.4.13a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.16a",
+   "range": "4.16-4.17",
+   "point": "Naomi takes the child to her bosom and becomes his nurse; the neighbour women name him Obed, saying a son is born to Naomi; he is the father of Jesse, the father of David.",
+   "boundaryWording": "Ruth 4.18 «וְאֵלֶּה תּוֹלְדוֹת פָּרֶץ» (after the paragraph mark {פ})",
+   "pass1": [
+    "Ruth.4.16a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  },
+  {
+   "id": "Ruth.4.18a",
+   "range": "4.18-4.22",
+   "point": "The generations of Perez, ten names from Perez to David, through Boaz and Obed.",
+   "boundaryWording": "(end of book)",
+   "pass1": [
+    "Ruth.4.18a"
+   ],
+   "change": "unchanged",
+   "reason": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "Ruth.S1",
+   "range": "1.1-1.22",
+   "parent": null,
+   "boundaryWording": "Opens Ruth 1.1 «וַיְהִי בִּימֵי שְׁפֹט הַשֹּׁפְטִים»; closes Ruth 1.22 «וְהֵמָּה בָּאוּ בֵּית לֶחֶם בִּתְחִלַּת קְצִיר שְׂעֹרִים»; the next unit opens with a new figure, Ruth 2.1 «וּלְנָעֳמִי מידע ⟨qere: מוֹדַע⟩ לְאִישָׁהּ».",
+   "speakers": "Narrator; Naomi to her daughters-in-law, to Ruth, and to the women of Bethlehem; the daughters-in-law and Ruth to Naomi; the women of the town.",
+   "intent": {
+    "withinSection": {
+     "statement": "The section tells how Naomi went out full and was brought back empty, and how Ruth the Moabitess bound herself to Naomi, her people and her God and came back with her.",
+     "basis": "stated",
+     "evidence": "Ruth 1.21 «אֲנִי מְלֵאָה הָלַכְתִּי וְרֵיקָם הֱשִׁיבַנִי יְהוָה»; Ruth 1.16 «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי»; Ruth 1.22 «וְרוּת הַמּוֹאֲבִיָּה כַלָּתָהּ עִמָּהּ»."
+    },
+    "towardFirstAudience": {
+     "statement": "The text does not disclose its first audience; it presents to Israelite readers a Moabite woman joining Israel's God and a widow who ascribes her loss to the LORD.",
+     "basis": "inferred",
+     "evidence": "No addressee; Ruth 4.7 shows readers distant from the events. Inference from the repeated gentilic and from Naomi's speech."
+    },
+    "withinWhole": {
+     "statement": "Opens the book by setting it in the period of the judges.",
+     "basis": "stated",
+     "evidence": "Ruth 1.1 «בִּימֵי שְׁפֹט הַשֹּׁפְטִים»"
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S2",
+   "range": "1.6-1.18",
+   "parent": "Ruth.S1",
+   "boundaryWording": "Opens Ruth 1.6 «וַתָּקָם הִיא וְכַלֹּתֶיהָ»; closes Ruth 1.18 «וַתֶּחְדַּל לְדַבֵּר אֵלֶיהָ»; the next unit changes place: Ruth 1.19 «עַד־בֹּאָנָה בֵּית לָחֶם».",
+   "speakers": "Narrator; Naomi; Orpah and Ruth together (1.10); Ruth (1.16-17).",
+   "intent": {
+    "withinSection": {
+     "statement": "On the way back, the call to return (שׁוב) divides the two daughters-in-law: one returns to her people and her gods, the other binds herself to Naomi.",
+     "basis": "stated",
+     "evidence": "Ruth 1.15 «הִנֵּה שָׁבָה יְבִמְתֵּךְ אֶל־עַמָּהּ וְאֶל־אֱלֹהֶיהָ»; Ruth 1.14 «וְרוּת דָּבְקָה בָּהּ»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed by the text beyond the narrative itself.",
+     "basis": "inferred",
+     "evidence": "No addressee is named."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S3",
+   "range": "1.19-1.22",
+   "parent": "Ruth.S1",
+   "boundaryWording": "Opens Ruth 1.19 «וַתֵּלַכְנָה שְׁתֵּיהֶם עַד־בֹּאָנָה בֵּית לָחֶם»; closes Ruth 1.22 «בִּתְחִלַּת קְצִיר שְׂעֹרִים».",
+   "speakers": "Women of the town; Naomi to them; narrator.",
+   "intent": {
+    "withinSection": {
+     "statement": "Arrival: Naomi interprets her return as the LORD's emptying of her, while the narrator notes that she came back with Ruth at the start of harvest.",
+     "basis": "stated",
+     "evidence": "Ruth 1.21 «וְרֵיקָם הֱשִׁיבַנִי יְהוָה»; Ruth 1.22 «וְרוּת הַמּוֹאֲבִיָּה כַלָּתָהּ עִמָּהּ»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S4",
+   "range": "2.1-2.23",
+   "parent": null,
+   "boundaryWording": "Opens Ruth 2.1 «וּלְנָעֳמִי מידע ⟨qere: מוֹדַע⟩ לְאִישָׁהּ»; closes Ruth 2.23 «עַד־כְּלוֹת קְצִיר־הַשְּׂעֹרִים וּקְצִיר הַחִטִּים וַתֵּשֶׁב אֶת־חֲמוֹתָהּ»; the next unit begins a new plan, Ruth 3.1 «הֲלֹא אֲבַקֶּשׁ־לָךְ מָנוֹחַ».",
+   "speakers": "Narrator; Ruth and Naomi; Boaz, the reapers, the overseer; Boaz and Ruth.",
+   "intent": {
+    "withinSection": {
+     "statement": "In the field of Boaz, kinsman of Elimelech, Ruth the foreigner is protected and fed, and Naomi recognises in this the LORD's unforsaken kindness and a redeemer of the family.",
+     "basis": "stated",
+     "evidence": "Ruth 2.12 «יְשַׁלֵּם יְהוָה פָּעֳלֵךְ»; Ruth 2.20 «אֲשֶׁר לֹא־עָזַב חַסְדּוֹ אֶת־הַחַיִּים וְאֶת־הַמֵּתִים ... מִגֹּאֲלֵנוּ הוּא»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the narrative.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "The gleaning follows the practice the Torah commands for the poor, the sojourner and the widow (see passage links).",
+     "basis": "inferred",
+     "evidence": "Shared terms לקט, עֹמֶר, עזב with Leviticus 19.9-10 and Deuteronomy 24.19; see entries."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S5",
+   "range": "2.4-2.17",
+   "parent": "Ruth.S4",
+   "boundaryWording": "Opens Ruth 2.4 «וְהִנֵּה־בֹעַז בָּא»; closes Ruth 2.17 «וַיְהִי כְּאֵיפָה שְׂעֹרִים»; next Ruth 2.18 «וַתָּבוֹא הָעִיר».",
+   "speakers": "Boaz; reapers; overseer; Ruth; Boaz to his young men; narrator.",
+   "intent": {
+    "withinSection": {
+     "statement": "Boaz's dealing with Ruth in the field: he learns who she is, grants her favour for her loyalty to Naomi, and provides beyond the custom of gleaning.",
+     "basis": "stated",
+     "evidence": "Ruth 2.11 «הֻגֵּד הֻגַּד לִי כֹּל אֲשֶׁר־עָשִׂית אֶת־חֲמוֹתֵךְ»; Ruth 2.15 «גַּם בֵּין הָעֳמָרִים תְּלַקֵּט»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S6",
+   "range": "2.18-2.23",
+   "parent": "Ruth.S4",
+   "boundaryWording": "Opens Ruth 2.18 «וַתָּבוֹא הָעִיר»; closes Ruth 2.23 «וַתֵּשֶׁב אֶת־חֲמוֹתָהּ».",
+   "speakers": "Naomi and Ruth; narrator.",
+   "intent": {
+    "withinSection": {
+     "statement": "At home Naomi learns the name of Boaz, blesses him by the LORD and names him a redeemer, and Ruth keeps to his field through the harvests.",
+     "basis": "stated",
+     "evidence": "Ruth 2.20 «קָרוֹב לָנוּ הָאִישׁ מִגֹּאֲלֵנוּ הוּא»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S7",
+   "range": "3.1-3.18",
+   "parent": null,
+   "boundaryWording": "Opens Ruth 3.1 «בִּתִּי הֲלֹא אֲבַקֶּשׁ־לָךְ מָנוֹחַ»; closes Ruth 3.18 «כִּי־אִם־כִּלָּה הַדָּבָר הַיּוֹם»; next unit changes place, Ruth 4.1 «וּבֹעַז עָלָה הַשַּׁעַר».",
+   "speakers": "Naomi and Ruth (3.1-5, 3.16-18); Boaz and Ruth (3.9-15); narrator.",
+   "intent": {
+    "withinSection": {
+     "statement": "Naomi seeks rest for Ruth; Ruth asks Boaz, as redeemer, to spread his wing over her; Boaz binds himself by oath to see her redeemed, by the nearer redeemer or by himself.",
+     "basis": "stated",
+     "evidence": "Ruth 3.1 «אֲבַקֶּשׁ־לָךְ מָנוֹחַ»; Ruth 3.9 «וּפָרַשְׂתָּ כְנָפֶךָ עַל־אֲמָתְךָ כִּי גֹאֵל אָתָּה»; Ruth 3.13 «וּגְאַלְתִּיךְ אָנֹכִי חַי־יְהוָה»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S8",
+   "range": "3.6-3.15",
+   "parent": "Ruth.S7",
+   "boundaryWording": "Opens Ruth 3.6 «וַתֵּרֶד הַגֹּרֶן»; closes Ruth 3.15 «וַיָּבֹא הָעִיר»; next Ruth 3.16 «וַתָּבוֹא אֶל־חֲמוֹתָהּ».",
+   "speakers": "Narrator; Boaz and Ruth.",
+   "intent": {
+    "withinSection": {
+     "statement": "The night at the threshing floor: Ruth's request and Boaz's sworn answer.",
+     "basis": "stated",
+     "evidence": "Ruth 3.9; Ruth 3.13 «חַי־יְהוָה»."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed.",
+     "basis": "inferred",
+     "evidence": "No addressee."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S9",
+   "range": "4.1-4.17",
+   "parent": null,
+   "boundaryWording": "Opens Ruth 4.1 «וּבֹעַז עָלָה הַשַּׁעַר»; closes with the paragraph mark after Ruth 4.17 «אֲבִי־יִשַׁי אֲבִי דָוִד»; next unit is the genealogy, Ruth 4.18 «וְאֵלֶּה תּוֹלְדוֹת פָּרֶץ».",
+   "speakers": "Boaz, the nearer redeemer, the elders and the people at the gate; narrator; the women; the neighbour women.",
+   "intent": {
+    "withinSection": {
+     "statement": "The redemption is settled publicly at the gate, Boaz takes Ruth, the LORD gives her a son, and the women bless the LORD for not leaving Naomi without a redeemer; the son is the grandfather of David.",
+     "basis": "stated",
+     "evidence": "Ruth 4.10 «לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ»; Ruth 4.13 «וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן»; Ruth 4.14 «בָּרוּךְ יְהוָה אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם»; Ruth 4.17 «אֲבִי־יִשַׁי אֲבִי דָוִד»."
+    },
+    "towardFirstAudience": {
+     "statement": "The narrator explains a custom of former times (4.7), so the first readers stood at a distance from it; the ending at David presumes readers who knew David.",
+     "basis": "stated",
+     "evidence": "Ruth 4.7 «וְזֹאת לְפָנִים בְּיִשְׂרָאֵל»; Ruth 4.17."
+    },
+    "withinWhole": {
+     "statement": "Ends by tying the family of Elimelech to the line of David.",
+     "basis": "stated",
+     "evidence": "Ruth 4.17 «הוּא אֲבִי־יִשַׁי אֲבִי דָוִד»."
+    }
+   },
+   "relations": []
+  },
+  {
+   "id": "Ruth.S10",
+   "range": "4.1-4.12",
+   "parent": "Ruth.S9",
+   "boundaryWording": "Opens Ruth 4.1 «וּבֹעַז עָלָה הַשַּׁעַר»; closes Ruth 4.12 «מִן־הַנַּעֲרָה הַזֹּאת»; next Ruth 4.13 «וַיִּקַּח בֹּעַז אֶת־רוּת».",
+   "speakers": "Boaz; the nearer redeemer; the elders and all the people at the gate.",
+   "intent": {
+    "withinSection": {
+     "statement": "At the gate, before witnesses, the right of redemption passes to Boaz, who acquires Elimelech's property and Ruth to raise up the name of the dead, and the people bless the marriage.",
+     "basis": "stated",
+     "evidence": "Ruth 4.9 «עֵדִים אַתֶּם הַיּוֹם»; Ruth 4.10 «לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת»."
+    },
+    "towardFirstAudience": {
+     "statement": "The explanation of the sandal custom shows the narrator writing for readers to whom it had to be explained.",
+     "basis": "stated",
+     "evidence": "Ruth 4.7 «וְזֹאת לְפָנִים בְּיִשְׂרָאֵל»."
+    },
+    "withinWhole": {
+     "statement": "The unit shares the phrase of raising a name for the dead, the setting at the gate before the elders and the sandal with the law of the husband's brother; whether the unit applies that law, or a related custom, is not stated by the text.",
+     "basis": "inferred",
+     "evidence": "Ruth 4.5 «לְהָקִים שֵׁם־הַמֵּת» with Deuteronomy 25.7 «לְהָקִים לְאָחִיו שֵׁם בְּיִשְׂרָאֵל»; see entries Ruth.4.5a, Ruth.4.7a, Ruth.4.9a."
+    }
+   },
+   "relations": [
+    {
+     "to": "Deut.25.5b",
+     "type": "allusion",
+     "quotes": {
+      "here": "Ruth 4.10 «לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ»",
+      "there": "Deuteronomy 25.7 «לְהָקִים לְאָחִיו שֵׁם בְּיִשְׂרָאֵל»"
+     },
+     "status": "observation",
+     "note": "Unit-level relation; the passage-level links are recorded on the entries. Target id to be confirmed against the Deuteronomy passage ids."
+    }
+   ]
+  },
+  {
+   "id": "Ruth.S11",
+   "range": "4.13-4.17",
+   "parent": "Ruth.S9",
+   "boundaryWording": "Opens Ruth 4.13 «וַיִּקַּח בֹּעַז אֶת־רוּת»; closes at the paragraph mark after Ruth 4.17.",
+   "speakers": "Narrator; the women; the neighbour women.",
+   "intent": {
+    "withinSection": {
+     "statement": "The LORD gives Ruth a son; the women bless the LORD for Naomi's redeemer; the child is named and placed in David's line.",
+     "basis": "stated",
+     "evidence": "Ruth 4.13; Ruth 4.14; Ruth 4.17."
+    },
+    "towardFirstAudience": {
+     "statement": "Not disclosed beyond the ending at David.",
+     "basis": "inferred",
+     "evidence": "Ruth 4.17."
+    },
+    "withinWhole": {
+     "statement": "",
+     "basis": "",
+     "evidence": ""
+    }
+   },
+   "relations": []
+  }
+ ],
+ "structures": [
+  {
+   "kind": "inclusio",
+   "passages": [
+    "Ruth.1.22a",
+    "Ruth.2.21a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 1.22",
+     "wording": "בִּתְחִלַּת קְצִיר שְׂעֹרִים"
+    },
+    {
+     "ref": "Ruth 2.23",
+     "wording": "עַד־כְּלוֹת קְצִיר־הַשְּׂעֹרִים וּקְצִיר הַחִטִּים"
+    }
+   ],
+   "status": "finding",
+   "note": "The beginning and the end of the harvest frame the gleaning of chapter 2."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Ruth.1.1b",
+    "Ruth.4.16a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 1.5",
+     "wording": "וַתִּשָּׁאֵר הָאִשָּׁה מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָׁהּ"
+    },
+    {
+     "ref": "Ruth 4.16",
+     "wording": "וַתִּקַּח נָעֳמִי אֶת־הַיֶּלֶד"
+    }
+   ],
+   "status": "observation",
+   "note": "The noun יֶלֶד (lemma 3206) occurs in Ruth only at 1.5 and 4.16: Naomi bereft of her children at the start, taking the child to her bosom at the end. The recurrence is a fact of the wording; that the author designed it as a frame is an observation."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Ruth.1.19a",
+    "Ruth.3.16a",
+    "Ruth.4.13a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 1.21",
+     "wording": "וְרֵיקָם הֱשִׁיבַנִי יְהוָה"
+    },
+    {
+     "ref": "Ruth 3.17",
+     "wording": "אַל־תָּבוֹאִי רֵיקָם אֶל־חֲמוֹתֵךְ"
+    },
+    {
+     "ref": "Ruth 4.15",
+     "wording": "וְהָיָה לָךְ לְמֵשִׁיב נֶפֶשׁ"
+    }
+   ],
+   "status": "observation",
+   "note": "רֵיקָם (lemma 7387) occurs in Ruth only at 1.21 and 3.17; the Hiphil of שׁוב of the LORD bringing Naomi back empty (1.21) is answered by the child as «מֵשִׁיב נֶפֶשׁ» (4.15). Recurrence is fact; the reversal as authorial design is an observation."
+  },
+  {
+   "kind": "other",
+   "passages": [
+    "Ruth.2.8b",
+    "Ruth.3.6a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 2.12",
+     "wording": "לַחֲסוֹת תַּחַת־כְּנָפָיו"
+    },
+    {
+     "ref": "Ruth 3.9",
+     "wording": "וּפָרַשְׂתָּ כְנָפֶךָ עַל־אֲמָתְךָ"
+    }
+   ],
+   "status": "finding",
+   "note": "כָּנָף (lemma 3671) occurs in Ruth only at 2.12 (the LORD's wings, in Boaz's wish) and 3.9 (Boaz's wing, in Ruth's request). The repetition is in the wording; what Ruth means by taking up Boaz's word is recorded as an observation on Ruth.3.6a."
+  },
+  {
+   "kind": "refrain",
+   "passages": [
+    "Ruth.2.20a",
+    "Ruth.3.6a",
+    "Ruth.3.12a",
+    "Ruth.4.1a",
+    "Ruth.4.3a",
+    "Ruth.4.5a",
+    "Ruth.4.7a",
+    "Ruth.4.13a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 2.20",
+     "wording": "מִגֹּאֲלֵנוּ הוּא"
+    },
+    {
+     "ref": "Ruth 3.9",
+     "wording": "כִּי גֹאֵל אָתָּה"
+    },
+    {
+     "ref": "Ruth 3.13",
+     "wording": "וּגְאַלְתִּיךְ אָנֹכִי"
+    },
+    {
+     "ref": "Ruth 4.6",
+     "wording": "לֹא־אוּכַל לִגְאֹל"
+    },
+    {
+     "ref": "Ruth 4.14",
+     "wording": "אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם"
+    }
+   ],
+   "status": "finding",
+   "note": "Key word: the root גאל (lemma 1350) occurs 22 times from 2.20 to 4.14 and nowhere before 2.20. Recorded as a key-word chain, not a refrain in the strict sense."
+  },
+  {
+   "kind": "parallel panels",
+   "passages": [
+    "Ruth.2.1a",
+    "Ruth.2.14b",
+    "Ruth.2.18b",
+    "Ruth.2.20a",
+    "Ruth.2.21a",
+    "Ruth.3.1a",
+    "Ruth.3.14a",
+    "Ruth.3.16a"
+   ],
+   "points": [
+    {
+     "ref": "Ruth 2.2",
+     "wording": "אֵלְכָה־נָּא הַשָּׂדֶה"
+    },
+    {
+     "ref": "Ruth 3.1",
+     "wording": "הֲלֹא אֲבַקֶּשׁ־לָךְ מָנוֹחַ"
+    },
+    {
+     "ref": "Ruth 2.17",
+     "wording": "וַיְהִי כְּאֵיפָה שְׂעֹרִים"
+    },
+    {
+     "ref": "Ruth 3.15",
+     "wording": "וַיָּמָד שֵׁשׁ־שְׂעֹרִים"
+    },
+    {
+     "ref": "Ruth 2.19",
+     "wording": "אֵיפֹה לִקַּטְתְּ הַיּוֹם"
+    },
+    {
+     "ref": "Ruth 3.16",
+     "wording": "מִי־אַתְּ בִּתִּי"
+    },
+    {
+     "ref": "Ruth 2.20",
+     "wording": "קָרוֹב לָנוּ הָאִישׁ"
+    },
+    {
+     "ref": "Ruth 3.18",
+     "wording": "כִּי לֹא יִשְׁקֹט הָאִישׁ"
+    }
+   ],
+   "status": "observation",
+   "note": "Chapters 2 and 3 run in the same order: a Ruth-Naomi exchange that sends Ruth out; the encounter with Boaz; barley given or gathered; return to Naomi, who questions her; Naomi's verdict on «הָאִישׁ» (Ruth 2.20; Ruth 3.18). The shared order is visible, but the wording at each point differs, so it is held as an observation."
+  }
+ ],
+ "note": "Written at the end of step 1 (2026-12-16). Passage ids for the joined or split units: Ruth.1.1b (1.1-5), Ruth.1.8b (1.8-14), Ruth.1.15b (1.15-18), Ruth.2.8b (2.8-13), Ruth.2.14b (2.14-17), Ruth.2.18b (2.18-19). The step-1 list in notes.md proposed 15 larger units; on reflection under the brief's definition (a passage makes one point; where unsure, leave the Pass 1 passage as it is) most of those 15 are sections, and they are recorded here as sections Ruth.S1-S11 and the genealogy passage."
+}

@@ -1,0 +1,1012 @@
+[
+{
+"unit": "1Kgs-01",
+"id": "1Kgs.2.26a",
+"criterion": 4,
+"severity": "major",
+"what": "A second link typed 'fulfillment' points to 1Sam.2.35 (the promise of a faithful priest), sharing no wording with 1Kgs 2.26-27; the text names fulfilment only of the word against Eli's house, and the link implicitly makes Zadok's installation the fulfilment of 1Sam 2.35, which the text does not say.",
+"evidence": "link {ref:1Sam.2.35, type:fulfillment, note:'faithful priest replacing Eli's line'}; 1Sam.2.35 ORIG: וַהֲקִימֹתִי לִי כֹּהֵן נֶאֱמָן ...; 1Kgs.2.27 ORIG: לְמַלֵּא אֶת־דְּבַר יְהוָה אֲשֶׁר דִּבֶּר עַל־בֵּית עֵלִי בְּשִׁלֹה",
+"source": "1Kgs-01.entries.json 1Kgs.2.26a; matrix/chunks text of 1Sam.2.35",
+"confidence": "medium"
+},
+{
+"unit": "1Kgs-03",
+"id": "1Kgs.11.32a",
+"criterion": 3,
+"severity": "major",
+"what": "The claim attaches the causal clause of 11.33 (they forsook YHWH and worshipped other gods) to the retention of one tribe, whereas in the oracle that clause gives the reason for tearing the kingdom away (11.31); the entry never mentions the tearing, so the summary reverses the causal logic.",
+"evidence": "claim: 'declares that one tribe will remain to Solomon for the sake of David and Jerusalem, because they forsook YHWH, worshipped Ashtoreth...'; ORIG 11.31 'הִנְנִי קֹרֵעַ אֶת־הַמַּמְלָכָה' ... 11.33 'יַעַן אֲשֶׁר עֲזָבוּנִי'",
+"source": "1Kgs-03.text.tsv 1Kgs.11.31-33; entries 1Kgs.11.32a",
+"confidence": "medium"
+},
+{
+"unit": "1Kgs-03",
+"id": "1Kgs.12.12a",
+"criterion": 4,
+"severity": "major",
+"what": "The repetition link to 1Kgs.12.5 quotes 'בַּיּוֹם הַשְּׁלִישִׁי' as shared wording, but 12.5 reads 'עֹד שְׁלֹשָׁה יָמִים'; only 'שׁוּבוּ אֵלַי' is actually shared (the link itself is a genuine explicit back-reference via 'כַּאֲשֶׁר דִּבֶּר הַמֶּלֶךְ').",
+"evidence": "link note: \"'שׁוּבוּ אֵלַי' / 'בַּיּוֹם הַשְּׁלִישִׁי'\"; ORIG 12.5 'לְכוּ עֹד שְׁלֹשָׁה יָמִים וְשׁוּבוּ אֵלָי'",
+"source": "1Kgs-03.text.tsv 1Kgs.12.5; mechanical candidate on 1Kgs.12.12a",
+"confidence": "medium"
+},
+{
+"unit": "1Kgs-04",
+"id": "1Kgs.20.38a",
+"criterion": 4,
+"severity": "major",
+"what": "Link typed 'fulfillment' to 1Kgs 22:35 shares no wording with 20:42; the note reads Ahab's later death into the oracle, which the text of 22 never ties to 20:42 (22:38 cites only the word about the dogs).",
+"evidence": "links: {ref 1Kgs.22.35, type fulfillment, note 'Ahab dies in battle against Aram'}; 20:42 'וְהָיְתָה נַפְשְׁךָ תַּחַת נַפְשׁוֹ'; 22:35 'וַיָּמָת בָּעֶרֶב וַיִּצֶק דַּם־הַמַּכָּה'",
+"source": "1Kgs-04.entries.json 1Kgs.20.38a; text.tsv 1Kgs.20.42, 1Kgs.22.35",
+"confidence": "medium"
+},
+{
+"unit": "1Kgs-04",
+"id": "1Kgs.22.29a",
+"criterion": 4,
+"severity": "major",
+"what": "Reverse link typed 'fulfillment' to 1Kgs 20:42 ('Ahab's life for Ben-hadad's') is thematic only and imposes a fulfilment the narrator does not state.",
+"evidence": "links: {ref 1Kgs.20.42, type fulfillment, note \"Ahab's life for Ben-hadad's\"}; no shared wording between 22:29-36 and 20:42",
+"source": "1Kgs-04.entries.json 1Kgs.22.29a",
+"confidence": "medium"
+},
+{
+"unit": "1Kgs-04",
+"id": "1Kgs.22.19a",
+"criterion": 4,
+"severity": "major",
+"what": "Link note to Isa 6:1 presents 'רָאִיתִי אֶת־יְהוָה יֹשֵׁב עַל־כִּסֵּא' as shared wording, but Isa 6:1 reads 'וָאֶרְאֶה אֶת־אֲדֹנָי יֹשֵׁב עַל־כִּסֵּא'; only 'יֹשֵׁב עַל־כִּסֵּא' (and the root ראה) is shared.",
+"evidence": "note: 'prophet seeing YHWH seated on a throne (רָאִיתִי אֶת־יְהוָה יֹשֵׁב עַל־כִּסֵּא)'; source 22:19 'רָאִיתִי אֶת־יְהוָה יֹשֵׁב עַל־כִּסְאוֹ'",
+"source": "1Kgs-04.entries.json 1Kgs.22.19a; Isa 6:1 MT (from knowledge of the Leningrad text, not in packet)",
+"confidence": "medium"
+},
+{
+"unit": "1Sam-01",
+"id": "1Sam.3.2a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback to Exod 27:21 quotes 'נֵר ... מֵעֶרֶב עַד־בֹּקֶר' as the shared wording, but מֵעֶרֶב עַד־בֹּקֶר does not occur in 1 Sam 3:2-3 and נֵר does not occur in Exod 27:21 (it is in 27:20). The only shared word is נֵר, and the link reads the Exodus lamp ordinance into the narrative.",
+"evidence": "Source 1Sam.3.3: וְנֵר אֱלֹהִים טֶרֶם יִכְבֶּה; target Exod.27.21: ...יַעֲרֹךְ אֹתוֹ אַהֲרֹן וּבָנָיו מֵעֶרֶב עַד־בֹּקֶר לִפְנֵי יְהוָה (no נֵר); link note: 'the lamp burning from evening to morning before YHWH (נֵר ... מֵעֶרֶב עַד־בֹּקֶר)'",
+"source": "1Sam-01.entries.json links of 1Sam.3.2a; 1Sam-01.text.tsv 1Sam.3.3 ORIG; matrix/chunks Exod.27.21",
+"confidence": "medium"
+},
+{
+"unit": "1Sam-03",
+"id": "1Sam.28.15a",
+"criterion": 4,
+"severity": "major",
+"what": "Link to 1Sam.31.6 is typed 'fulfillment' although the text names no fulfilment and the two verses share no wording beyond the common noun for sons; the note also asserts 'the next day', a chronology the text does not establish (chs. 29-30 intervene and 31:1 gives no date relative to the seance).",
+"evidence": "entry link: {\"ref\":\"1Sam.31.6\",\"type\":\"fulfillment\",\"note\":\"Saul and his three sons die the next day\"}; ORIG 28:19 וּמָחָר אַתָּה וּבָנֶיךָ עִמִּי vs 31:6 וַיָּמָת שָׁאוּל וּשְׁלֹשֶׁת בָּנָיו ... בַּיּוֹם הַהוּא",
+"source": "1Sam-03.entries.json 1Sam.28.15a; 1Sam-03.text.tsv 1Sam.28.19, 1Sam.31.6",
+"confidence": "medium"
+},
+{
+"unit": "1Sam-03",
+"id": "1Sam.31.1a",
+"criterion": 4,
+"severity": "major",
+"what": "Reciprocal link to 1Sam.28.19 typed 'fulfillment' on thematic grounds only: 31:1-6 does not cite or name Samuel's announcement and does not share its wording.",
+"evidence": "entry link: {\"ref\":\"1Sam.28.19\",\"type\":\"fulfillment\",\"note\":\"ומחר אתה ובניך עמי (Samuel's announcement)\"}; none of מחר / עמי / אתה ובניך occurs in ORIG 31:1-6",
+"source": "1Sam-03.entries.json 1Sam.31.1a; 1Sam-03.text.tsv 1Sam.31.1-6",
+"confidence": "medium"
+},
+{
+"unit": "1Sam-03",
+"id": "1Sam.30.21a",
+"criterion": 4,
+"severity": "major",
+"what": "Link to Num.31.27 presents shared vocabulary that is not shared: חצה occurs only in Num 31:27 and חלק only in 1 Sam 30:24, so the link is thematic only and imports a Torah spoil law into a passage that itself presents David's ruling as originating 'from that day'.",
+"evidence": "entry link note: \"division of spoil between fighters and the congregation (חצה/חלק)\"; ORIG 30:24 כְּחֵלֶק ... יַחְדָּו יַחֲלֹקוּ; 30:25 וַיְהִי מֵהַיּוֹם הַהוּא וָמַעְלָה וַיְשִׂמֶהָ לְחֹק; Num 31:27 וְחָצִיתָ אֶת־הַמַּלְקוֹחַ (no חלק); mechanical candidates confirm both words missing on one side",
+"source": "1Sam-03.entries.json 1Sam.30.21a (_mechanical_candidates)",
+"confidence": "medium"
+},
+{
+"unit": "2Kgs-01",
+"id": "2Kgs.11.17a",
+"criterion": 4,
+"severity": "major",
+"what": "The formula link to Deut.26.17 quotes the wording 'לִהְיוֹת לוֹ לְעַם', which does not occur in Deut 26:17; it is in Deut 26:18, so the link asserts shared wording that the stated target does not contain.",
+"evidence": "Link note: 'לִהְיוֹת לְעָם לַיהוָה / לִהְיוֹת לוֹ לְעַם'. Deut.26.17 ORIG: 'אֶת־יְהוָה הֶאֱמַרְתָּ הַיּוֹם לִהְיוֹת לְךָ לֵאלֹהִים ...'. Deut.26.18 ORIG: 'וַיהוָה הֶאֱמִירְךָ הַיּוֹם לִהְיוֹת לוֹ לְעַם סְגֻלָּה'",
+"source": "2Kgs-01.entries.json; Deut-04.text.tsv lines Deut.26.17/26.18 ORIG",
+"confidence": "high"
+},
+{
+"unit": "2Kgs-01",
+"id": "2Kgs.11.9a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback link to Deut.17.18 shares no wording: the note offers עֵדוּת as the connecting term, but Deut 17:18 lacks it, and the note reads 'a written copy of the law given to the king' into the undefined הָעֵדוּת of 2Kgs 11:12.",
+"evidence": "Link note: 'a written copy of the law given to the king; shared notion only via עֵדוּת is uncertain'. Deut.17.18 ORIG: 'וְכָתַב לוֹ אֶת־מִשְׁנֵה הַתּוֹרָה הַזֹּאת עַל־סֵפֶר' (no עֵדוּת). The mechanical candidate also reports that עֵדוּת is missing from the target.",
+"source": "2Kgs-01.entries.json; Deut-03.text.tsv Deut.17.18 ORIG",
+"confidence": "medium"
+},
+{
+"unit": "2Kgs-01",
+"id": "2Kgs.3.16a",
+"criterion": 3,
+"severity": "major",
+"what": "The link note brings in a legal verdict that the text does not make: it says the ordered tree-felling is 'contrary to the Deuteronomic prohibition', but 2 Kgs 3 makes no such evaluation, and the only shared word is עֵץ.",
+"evidence": "Link note: 'felling good trees (עֵץ) in a siege, contrary to the Deuteronomic prohibition'. 2Kgs.3.19 ORIG: 'וְכָל־עֵץ טוֹב תַּפִּילוּ'. Deut.20.19 ORIG: 'לֹא־תַשְׁחִית אֶת־עֵצָהּ'",
+"source": "2Kgs-01.entries.json; 2Kgs-01.text.tsv 2Kgs.3.19; Deut-03.text.tsv Deut.20.19",
+"confidence": "medium"
+},
+{
+"unit": "2Kgs-02",
+"id": "2Kgs.14.8a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback link to Judg.9.8 claims shared wording that is not shared: the thorn word אָטָד occurs in neither the source nor Judg 9:8 (2 Kgs 14:9 has הַחוֹחַ), and בַּלְּבָנוֹן is not in Judg 9:8 (Judg 9:15 has הַלְּבָנוֹן).",
+"evidence": "link note: 'plant fable form with בַּלְּבָנוֹן cedars and a thorn (אָטָד)'; ORIG 14:9: הַחוֹחַ אֲשֶׁר בַּלְּבָנוֹן שָׁלַח אֶל־הָאֶרֶז",
+"source": "2Kgs-02.entries.json 2Kgs.14.8a links; text.tsv 2Kgs.14.9 ORIG",
+"confidence": "high"
+},
+{
+"unit": "2Kgs-02",
+"id": "2Kgs.17.21a",
+"criterion": 2,
+"severity": "major",
+"what": "The gloss 'Israel tore away from the house of David' silently settles who the subject of קָרַע is. The MORPH line allows YHWH (the subject of 17:20) as subject with Israel as object ('He tore Israel from the house of David', as the JPS beside it reads), and that changes who acted. The entry's own 1Kgs.11.31 link, where YHWH does the tearing, points the same way. No ambiguity or flag is recorded.",
+"evidence": "MORPH: קָרַע[7167|HVqp3ms] יִשְׂרָאֵל[3478|HNp] מֵ/עַל ...; ENG: 'For He rent Israel from the house of David'; entry gloss: 'For Israel tore away from the house of David'",
+"source": "2Kgs-02.text.tsv 2Kgs.17.21 MORPH/ENG; entries 2Kgs.17.21a",
+"confidence": "medium"
+},
+{
+"unit": "2Kgs-02",
+"id": "2Kgs.22.14a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to 2Kgs.25.9 is typed 'fulfillment' on theme alone ('burning of Jerusalem'). The oracle in 22:16-17 and 25:9 share no wording, and 25:9 names no fulfilment.",
+"evidence": "link: {\"ref\":\"2Kgs.25.9\",\"type\":\"fulfillment\",\"note\":\"burning of Jerusalem\"}; ORIG 22:17 וְנִצְּתָה חֲמָתִי בַּמָּקוֹם הַזֶּה vs 25:9 וַיִּשְׂרֹף אֶת־בֵּית־יְהוָה",
+"source": "2Kgs-02.entries.json 2Kgs.22.14a links",
+"confidence": "medium"
+},
+{
+"unit": "2Sam-02",
+"id": "2Sam.15.19a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback link to Ruth.1.16 quotes shared wording 'בַּאֲשֶׁר … שָׁם' that is not shared: 2Sam 15:21 has בִּמְקוֹם אֲשֶׁר … שָׁם (no בַּאֲשֶׁר), and Ruth 1:16 has וּבַאֲשֶׁר but not שָׁם (שָׁם is in Ruth 1:17); the link is thematic (oath of loyal attachment).",
+"evidence": "link note: \"oath of attachment 'where you … there I' (בַּאֲשֶׁר … שָׁם)\"; ORIG 2Sam.15.21: כִּי אִם־בִּמְקוֹם אֲשֶׁר יִהְיֶה־שָּׁם אֲדֹנִי הַמֶּלֶךְ … כִּי־שָׁם יִהְיֶה עַבְדֶּךָ",
+"source": "2Sam-02.entries.json 2Sam.15.19a links[0]; 2Sam-02.text.tsv 2Sam.15.21 ORIG; Ruth 1:16-17 (WLC, from knowledge)",
+"confidence": "medium"
+},
+{
+"unit": "Deut-01",
+"id": "Deut.1.16a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Exod.18.22 quotes הַדָּבָר הַקָּשֶׁה as shared wording, but Exod 18:22 reads הַדָּבָר הַגָּדֹל; הַקָּשֶׁה stands only in Exod 18:26 (source has יִקְשֶׁה), so the quoted wording is not in the target verse (the connection itself is real but mis-cited).",
+"evidence": "Entry link: {\"ref\":\"Exod.18.22\",\"note\":\"הַדָּבָר הַקָּשֶׁה / יִקְשֶׁה brought to Moses\"}; Exod 18:22 = 'וְהָיָה כָּל־הַדָּבָר הַגָּדֹל יָבִיאוּ אֵלֶיךָ וְכָל־הַדָּבָר הַקָּטֹן יִשְׁפְּטוּ־הֵם'; Exod 18:26 = 'אֶת־הַדָּבָר הַקָּשֶׁה יְבִיאוּן אֶל־מֹשֶׁה'",
+"source": "/mnt/project-files/audit/packets/Deut-01.entries.json (Deut.1.16a links); /mnt/project-files/matrix/chunks/T05.txt lines Exod.18.22 and Exod.18.26",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.7.17a",
+"criterion": 3,
+"severity": "major",
+"what": "The evaluation is recorded as being of Moses, but the inner speech the text rebuts ('These nations are more than I') is put in Israel's mouth, not Moses'.",
+"evidence": "ORIG 7.17 כִּי תֹאמַר בִּלְבָבְךָ רַבִּים הַגּוֹיִם הָאֵלֶּה מִמֶּנִּי; entry evaluations: {\"evaluator\":\"text\",\"of\":\"Moses\",\"note\":\"the anticipated inner speech is answered with 'do not fear them'\"}",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.8.17a",
+"criterion": 3,
+"severity": "major",
+"what": "The evaluated figure is again given as Moses, though the rebutted boast 'my strength ... made me this wealth' is Israel's anticipated speech.",
+"evidence": "ORIG 8.17 וְאָמַרְתָּ בִּלְבָבֶךָ כֹּחִי וְעֹצֶם יָדִי; entry evaluations: {\"evaluator\":\"text\",\"of\":\"Moses\",\"note\":\"the anticipated inner speech 'my strength … made me this wealth' is countered\"}",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.9.4a",
+"criterion": 3,
+"severity": "major",
+"what": "The evaluation 'declared false' is recorded as being of Moses, but the forbidden claim 'because of my righteousness' is Israel's; Moses' own explicit evaluation of Israel as stiff-necked (9:6) is not recorded.",
+"evidence": "ORIG 9.4 אַל־תֹּאמַר בִּלְבָבְךָ ... בְּצִדְקָתִי הֱבִיאַנִי יְהוָה; 9.6 כִּי עַם־קְשֵׁה־עֹרֶף אָתָּה; entry evaluations: {\"of\":\"Moses\",\"note\":\"the anticipated speech 'because of my righteousness' is declared false\"}",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.9.25a",
+"criterion": 3,
+"severity": "major",
+"what": "The evaluation is recorded as being of Moses, though its note concerns the hypothetical speech of 'the land' (Egypt) that Moses' prayer cites as something to avoid.",
+"evidence": "ORIG 9.28 פֶּן־יֹאמְרוּ הָאָרֶץ ... מִבְּלִי יְכֹלֶת יְהוָה; entry evaluations: {\"of\":\"Moses (in prayer, quoted by himself)\",\"note\":\"the hypothetical speech of Egypt is presented ... as a false judgment\"}",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.9.12a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's explicit verdict on the people (they have acted corruptly and are a stiff-necked people) is central to the passage, yet the entry records no evaluation.",
+"evidence": "ORIG 9.12 כִּי שִׁחֵת עַמְּךָ; 9.13 רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא; entry has no evaluations field",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "high"
+},
+{
+"unit": "Deut-02",
+"id": "Deut.12.8a",
+"criterion": 3,
+"severity": "major",
+"what": "The claim omits the verse's prohibition ('you shall not do as we are doing here today'). It recasts that prohibition as a description of present practice, which softens the legal content of 12:8.",
+"evidence": "ORIG 12.8 לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם; claim: 'Moses states that at present Israel (including himself, 'we') does each what is right in his own eyes, because they have not yet reached the rest...'",
+"source": "/mnt/project-files/audit/packets/Deut-02.entries.json",
+"confidence": "medium"
+},
+{
+"unit": "Deut-03",
+"id": "Deut.19.20a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Exod.21.23 (typed repetition) quotes the talion wording 'eye for eye, tooth for tooth', which is not in Exod 21:23 (it stands in Exod 21:24); the target verse shares only נֶפֶשׁ, and the quoted preposition תַּחַת is not in the source either (Deut 19:21 uses בְּ).",
+"evidence": "note: 'נֶפֶשׁ תַּחַת נָפֶשׁ עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן'; target Exod.21.23 ORIG: 'וְאִם־אָסוֹן יִהְיֶה וְנָתַתָּה נֶפֶשׁ תַּחַת נָפֶשׁ'; source Deut.19.21: 'נֶפֶשׁ בְּנֶפֶשׁ עַיִן בְּעַיִן שֵׁן בְּשֵׁן'",
+"source": "Deut-03.entries.json Deut.19.20a links; Exod.21.23 ORIG from Exod packet text.tsv",
+"confidence": "high"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.31.10a",
+"criterion": 4,
+"severity": "major",
+"what": "Link to Neh.8.18 is typed 'fulfillment' although the target neither cites Deut 31 nor shares the stated wording (no סֻכּוֹת in Neh 8.18) and is not set in a release year; the connection is thematic and reads later history as fulfilment of the command.",
+"evidence": "link {ref: Neh.8.18, type: fulfillment, note: 'reading the torah during סֻכּוֹת'}; Neh.8.18 text: וַיִּקְרָא בְּסֵפֶר תּוֹרַת הָאֱלֹהִים יוֹם בְּיוֹם ... וַיַּעֲשׂוּ־חָג שִׁבְעַת יָמִים",
+"source": "entries.json Deut.31.10a links; matrix/chunks Neh.8.18",
+"confidence": "medium"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.33.22a",
+"criterion": 4,
+"severity": "major",
+"what": "Callback to Judg.18.29 ('Dan's northern location') shares only the name Dan and reads the later Danite migration narrative into the blessing, which speaks only of a lion's whelp leaping from Bashan.",
+"evidence": "link {ref: Judg.18.29, type: callback, note: \"Dan's northern location\"}; Deut.33.22 דָּן גּוּר אַרְיֵה יְזַנֵּק מִן־הַבָּשָׁן; Judg.18.29 וַיִּקְרְאוּ שֵׁם־הָעִיר דָּן ... וְאוּלָם לַיִשׁ שֵׁם־הָעִיר לָרִאשֹׁנָה",
+"source": "entries.json Deut.33.22a links; matrix/chunks Judg.18.29",
+"confidence": "medium"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.31.16a",
+"criterion": 5,
+"severity": "major",
+"what": "Evaluations field is empty although YHWH here pronounces a verdict on the people (they will whore after foreign gods, forsake him, break his covenant, and do evil), a divine verdict on a people that rule 5e requires.",
+"evidence": "וְזָנָה אַחֲרֵי אֱלֹהֵי נֵכַר־הָאָרֶץ ... וַעֲזָבַנִי וְהֵפֵר אֶת־בְּרִיתִי ... עַל כָּל־הָרָעָה אֲשֶׁר עָשָׂה; entry has no evaluations key",
+"source": "text.tsv Deut.31.16-18 ORIG; entries.json Deut.31.16a",
+"confidence": "high"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.31.19a",
+"criterion": 5,
+"severity": "major",
+"what": "Evaluations field is empty although YHWH evaluates Israel's inclination and predicts apostasy (despising him, breaking his covenant).",
+"evidence": "וְנִאֲצוּנִי וְהֵפֵר אֶת־בְּרִיתִי ... כִּי יָדַעְתִּי אֶת־יִצְרוֹ אֲשֶׁר הוּא עֹשֶׂה הַיּוֹם; entry has no evaluations key",
+"source": "text.tsv Deut.31.20-21 ORIG; entries.json Deut.31.19a",
+"confidence": "high"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.32.19a",
+"criterion": 5,
+"severity": "major",
+"what": "Evaluations field is empty although YHWH, in quoted speech, judges Israel a perverse generation, children without faithfulness, who provoked him with a no-god.",
+"evidence": "כִּי דוֹר תַּהְפֻּכֹת הֵמָּה בָּנִים לֹא־אֵמֻן בָּם הֵם קִנְאוּנִי בְלֹא־אֵל; entry has no evaluations key",
+"source": "text.tsv Deut.32.20-21 ORIG; entries.json Deut.32.19a",
+"confidence": "high"
+},
+{
+"unit": "Deut-05",
+"id": "Deut.32.48a",
+"criterion": 5,
+"severity": "major",
+"what": "Evaluations field is empty although YHWH's verdict on Moses and Aaron (they broke faith and did not sanctify him) is the stated ground of Moses' death outside the land; the claim even says 'YHWH evaluates Moses and Aaron', and other entries cite this verse as an evaluation.",
+"evidence": "עַל אֲשֶׁר מְעַלְתֶּם בִּי ... עַל אֲשֶׁר לֹא־קִדַּשְׁתֶּם אוֹתִי; entry has no evaluations key",
+"source": "text.tsv Deut.32.51 ORIG; entries.json Deut.32.48a",
+"confidence": "high"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.4.18",
+"criterion": 1,
+"severity": "major",
+"what": "The ENG line has lost the verb 'return': JPS 1917 reads 'Let me go, I pray thee, and return unto my brethren', but the line shows 'Let me go, I pray thee, and unto my brethren', which no longer renders וְאָשׁוּבָה.",
+"evidence": "ORIG: אֵלֲכָה נָּא וְאָשׁוּבָה אֶל־אַחַי ; ENG: \"Let me go, I pray thee, and unto my brethren that are in Egypt\"",
+"source": "Exod-01.text.tsv, Exod.4.18 ENG line",
+"confidence": "high"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.4.1",
+"criterion": 1,
+"severity": "major",
+"what": "The ENG line renders the divine name in lower case as 'The lord'. JPS 1917 has 'The LORD', and the ORIG has יְהוָה.",
+"evidence": "ORIG: לֹא־נִרְאָה אֵלֶיךָ יְהוָה ; ENG: \"The lord hath not appeared unto thee.\"",
+"source": "Exod-01.text.tsv, Exod.4.1 ENG line",
+"confidence": "high"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.3.2-Exod.7.6 (41 verses)",
+"criterion": 1,
+"severity": "major",
+"what": "Throughout the unit the ENG text drops the article before LORD ('the angel of LORD', 'And LORD said', 'I am LORD'), so the displayed JPS 1917 text is altered. The only article left is in the sentence-initial 'The LORD' of 5.21.",
+"evidence": "Exod.3.2 ENG \"And the angel of LORD appeared\"; Exod.6.2 ENG \"I am LORD\"; affected verses: Exod.3.2, Exod.3.4, Exod.3.7, Exod.3.15, Exod.3.16, Exod.3.18, Exod.4.2, Exod.4.4, Exod.4.5, Exod.4.6, Exod.4.10, Exod.4.11, Exod.4.14, Exod.4.19, Exod.4.21, Exod.4.22, Exod.4.24, Exod.4.27, Exod.4.28, Exod.4.30, Exod.4.31, Exod.5.1, Exod.5.2, Exod.5.3, Exod.5.17, Exod.5.22, Exod.6.1, Exod.6.2, Exod.6.6, Exod.6.7, Exod.6.8, Exod.6.10, Exod.6.12, Exod.6.13, Exod.6.26, Exod.6.28, Exod.6.29, Exod.6.30, Exod.7.1, Exod.7.5, Exod.7.6",
+"source": "Exod-01.text.tsv ENG lines",
+"confidence": "high"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.6.20a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Lev.18.12 shares no wording. Lev.18.12 has עֶרְוַת אֲחוֹת־אָבִיךָ, not דֹּדָתוֹ (the entry's own note concedes the difference with 'דודתו/אחות אביך'). The note ('later prohibited') makes a thematic, evaluative connection the text does not draw.",
+"evidence": "link note: \"the relation 'דודתו/אחות אביך' later prohibited\"; mechanical candidate: link_words_in_neither ... דודתו",
+"source": "Exod-01.entries.json Exod.6.20a links; Lev.18.12 (WLC)",
+"confidence": "high"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.1.11a",
+"criterion": 4,
+"severity": "major",
+"what": "The meta item says Papyrus Leiden I 348 mentions 'apiru hauling stone for the construction of Pi-Ramesses. The papyrus speaks of 'apiru dragging stone for a great pylon of a Ramesses II building, which is usually located at Memphis, not Pi-Ramesses. This is stated as fact and is not marked uncertain.",
+"evidence": "meta.note: \"Papyrus Leiden I 348 mentions 'apiru hauling stone for its construction\" (its = Pi-Ramesses); uncertain:false",
+"source": "Exod-01.entries.json Exod.1.11a meta; auditor knowledge (a web search, https://library.biblicalarchaeology.org/?p=56027, did not resolve it)",
+"confidence": "medium"
+},
+{
+"unit": "Exod-01",
+"id": "Exod.2.3a",
+"criterion": 4,
+"severity": "major",
+"what": "The meta relation is 'corroborates', but the Sargon Birth Legend is a literary parallel (a legend with the same motif) and gives no evidence for the event. The note itself says the parallel shows only the motif, so 'corroborates' does not follow; 'silent' or 'complicates' would.",
+"evidence": "relation: \"corroborates\"; note: \"corroborating this literary motif; that is the extent of it\"",
+"source": "Exod-01.entries.json Exod.2.3a meta",
+"confidence": "medium"
+},
+{
+"unit": "Exod-02",
+"id": "Exod.7.8-Exod.12.42 (ENG lines, 85 verses)",
+"criterion": 1,
+"severity": "major",
+"what": "The ENG text shown beside the Hebrew drops the article before LORD in every one of the 85 verses where LORD occurs (JPS 1917 reads 'the LORD'); no ENG line in the packet contains 'the LORD'.",
+"evidence": "Exod.7.8 ENG 'And LORD spoke unto Moses'; Exod.9.29 ENG 'the earth is LORD'S'; Exod.9.30 ENG 'fear LORD God'; Exod.12.11 ENG 'it is LORD'S passover'",
+"source": "Exod-02.text.tsv ENG lines (grep: 85 lines with LORD, 0 with 'the LORD')",
+"confidence": "high"
+},
+{
+"unit": "Exod-02",
+"id": "Exod.11.3a",
+"criterion": 5,
+"severity": "major",
+"what": "A 'ranking' priority is recorded for 'the man Moses was very great', which compares Moses with no one, and the narrator's evaluation of Moses is not recorded in evaluations as rule 5e requires.",
+"evidence": "priority {\"heb\":\"הָאִישׁ מֹשֶׁה גָּדוֹל מְאֹד\",\"note\":\"the narrator ranks Moses as very great in Egypt\",\"kind\":\"ranking\"}; no evaluations field",
+"source": "Exod-02.entries.json; ORIG Exod.11.3",
+"confidence": "high"
+},
+{
+"unit": "Exod-02",
+"id": "Exod.7.20a",
+"criterion": 4,
+"severity": "major",
+"what": "The meta relation for the Admonitions of Ipuwer is 'corroborates' although the entry's own note says the text is a literary lament not accepted as an account of the plague, so the relation does not follow from the evidence described.",
+"evidence": "meta: relation 'corroborates'; note 'The text is a literary lament about social disorder and is not generally accepted as an account of the plague.'",
+"source": "Exod-02.entries.json",
+"confidence": "medium"
+},
+{
+"unit": "Exod-02",
+"id": "Exod.10.2a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Exod.12.26 is thematic only ('transmission to sons') and quotes no shared wording, and the Exod.13.8 link quotes 'והגדת לבנך', of which only בנך appears in 10.2.",
+"evidence": "links: {\"ref\":\"Exod.12.26\",\"note\":\"transmission to sons\"}, {\"ref\":\"Exod.13.8\",\"note\":\"'והגדת לבנך'\"}; ORIG 10.2 'וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ'",
+"source": "Exod-02.entries.json; ORIG Exod.10.2",
+"confidence": "medium"
+},
+{
+"unit": "Exod-02",
+"id": "Exod.12.31a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback link to Exod.10.29 rests on narrative irony, not on shared wording; the quoted phrase does not occur in 12.31-32.",
+"evidence": "links: {\"ref\":\"Exod.10.29\",\"type\":\"callback\",\"note\":\"Pharaoh summons Moses after 'לא אסף עוד ראות פניך'\"}",
+"source": "Exod-02.entries.json; ORIG Exod.12.31-32",
+"confidence": "medium"
+},
+{
+"unit": "Exod-03",
+"id": "Exod.16.27a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's direct rebuke of the people for refusing to keep his commandments (a divine verdict on the people) is left out of evaluations; the claim mentions it only as a question, and the whole unit carries a single evaluation entry.",
+"evidence": "ORIG 16:28 'עַד־אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֺתַי וְתוֹרֹתָי'; entry has no evaluations field",
+"source": "Exod-03.entries.json Exod.16.27a; Exod-03.text.tsv Exod.16.28",
+"confidence": "medium"
+},
+{
+"unit": "Exod-04",
+"id": "Exod.21.28a",
+"criterion": 6,
+"severity": "major",
+"what": "metaCandidate states that Laws of Hammurabi 252 sets 30 shekels for a gored slave; LH 252 sets one-third mina (20 shekels), so the figure is a false memory-derived claim presented as fact (and inconsistent with the entry's own meta note, which says one-third mina).",
+"evidence": "metaCandidate: \"Laws of Hammurabi 250-252; Laws of Eshnunna 54-55 (goring ox; 30 shekels for a slave in LH 252)\"; meta note: \"a fixed value for a slave (one-third mina)\"",
+"source": "Exod-04.entries.json Exod.21.28a; https://avalon.law.yale.edu/ancient/hamcode.asp (LH 252: 'one-third of a mina')",
+"confidence": "high"
+},
+{
+"unit": "Exod-04",
+"id": "Exod.24.3",
+"criterion": 1,
+"severity": "major",
+"what": "The English line renders the divine name in Moses' report of the people's answer as 'the Lord' instead of 'LORD' (JPS 1917: 'which the LORD hath spoken'), a wrong divine-name form not covered by the already-reported article-dropping defect.",
+"evidence": "ORIG: כָּל־הַדְּבָרִים אֲשֶׁר־דִּבֶּר יְהוָה נַעֲשֶׂה; ENG: \"All the words which the Lord hath spoken will we do.\"",
+"source": "Exod-04.text.tsv line Exod.24.3 ENG",
+"confidence": "medium"
+},
+{
+"unit": "Exod-05",
+"id": "Exod.32.7a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's verdict on the people (they have acted corruptly and turned aside quickly from the commanded way) is central to the entry, but evaluations is empty.",
+"evidence": "כִּי שִׁחֵת עַמְּךָ … סָרוּ מַהֵר מִן־הַדֶּרֶךְ אֲשֶׁר צִוִּיתִם; entry has no evaluations field",
+"source": "Exod-05.entries.json Exod.32.7a; text.tsv Exod.32.7-8 ORIG",
+"confidence": "high"
+},
+{
+"unit": "Exod-05",
+"id": "Exod.32.9a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's verdict that Israel is a stiff-necked people is the core of the entry, yet no evaluation is recorded.",
+"evidence": "רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא; evaluations absent",
+"source": "Exod-05.entries.json Exod.32.9a; text.tsv Exod.32.9 ORIG",
+"confidence": "high"
+},
+{
+"unit": "Exod-05",
+"id": "Exod.33.1a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's verdict 'you are a stiff-necked people', given as His reason for not going up among them, is not recorded as an evaluation.",
+"evidence": "כִּי עַם־קְשֵׁה־עֹרֶף אַתָּה פֶּן־אֲכֶלְךָ בַּדָּרֶךְ; evaluations absent",
+"source": "Exod-05.entries.json Exod.33.1a; text.tsv Exod.33.3 ORIG",
+"confidence": "high"
+},
+{
+"unit": "Exod-05",
+"id": "Exod.33.5a",
+"criterion": 3,
+"severity": "major",
+"what": "YHWH's verdict on Israel, which Moses is to relay, is not recorded as an evaluation.",
+"evidence": "אַתֶּם עַם־קְשֵׁה־עֹרֶף; evaluations absent",
+"source": "Exod-05.entries.json Exod.33.5a; text.tsv Exod.33.5 ORIG",
+"confidence": "high"
+},
+{
+"unit": "Exod-06",
+"id": "Exod.33.17a",
+"criterion": 3,
+"severity": "major",
+"what": "The divine verdict on Moses (he has found favour in YHWH's eyes and YHWH knows him by name), which is the stated ground of YHWH's action, is not recorded in evaluations, and no entry in the unit records any evaluation at all.",
+"evidence": "ORIG: כִּי־מָצָאתָ חֵן בְּעֵינַי וָאֵדָעֲךָ בְּשֵׁם; entry has no evaluations field (empty)",
+"source": "Exod-06.text.tsv Exod.33.17 ORIG; Exod-06.entries.json Exod.33.17a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-01",
+"id": "Gen.1.6a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Gen.7.11 is thematic only: the note itself concedes that the cited wording (מֵעַל לָרָקִיעַ) does not recur and is replaced by different words (אֲרֻבֹּת הַשָּׁמַיִם).",
+"evidence": "links: {\"ref\":\"Gen.7.11\",\"type\":\"callback\",\"note\":\"the waters above (מֵעַל לָרָקִיעַ) recur as אֲרֻבֹּת הַשָּׁמַיִם opening\"}; mechanical candidate link_words_not_in_target confirms.",
+"source": "packets/Gen-01.entries.json Gen.1.6a",
+"confidence": "high"
+},
+{
+"unit": "Gen-01",
+"id": "Gen.1.26a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Gen.11.7, typed 'formula', rests only on a shared grammatical feature (a divine first-person plural cohortative), not on any shared word, and so falls outside the brief's visible-wording rule.",
+"evidence": "1:26 נַעֲשֶׂה … בְּצַלְמֵנוּ כִּדְמוּתֵנוּ; link note 'first person plural divine cohortative (נֵרְדָה)'; Gen.11.7 הָבָה נֵרְדָה וְנָבְלָה shares no word with 1:26.",
+"source": "packets/Gen-01.entries.json Gen.1.26a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-01",
+"id": "Gen.4.26a",
+"criterion": 5,
+"severity": "major",
+"what": "Recorded as a 'ranking' priority although the text gives only a temporal notice (then it was begun to call on the name of YHWH): it ranks nothing over anything else. The divergence also retroverts the LXX οὗτος ἤλπισεν 'as if זֶה הֵחֵל', a form meaning 'began', which cannot yield 'hoped' (a form from יחל would).",
+"evidence": "priority: {\"heb\":\"אָז הוּחַל לִקְרֹא בְּשֵׁם יְהוָה\",\"note\":\"The text marks this as the beginning (first time)...\",\"kind\":\"ranking\"}; divergence 'LXX reads ... (οὗτος ἤλπισεν, as if זֶה הֵחֵל)'.",
+"source": "packets/Gen-01.entries.json Gen.4.26a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-01",
+"id": "Gen.1.31a",
+"criterion": 5,
+"severity": "major",
+"what": "A 'ranking' is imposed: the text intensifies (טוֹב מְאֹד), but the analyst's note ranks the whole 'a grade above the preceding single good formulae', a comparison the text does not state. At most this is a gradation of degree.",
+"evidence": "priority: {\"heb\":\"וְהִנֵּה־טוֹב מְאֹד\",\"note\":\"... a grade above the preceding single 'good' formulae.\",\"kind\":\"ranking\"}; brief: gradation = 'formal gradings of degree that do not state importance'.",
+"source": "packets/Gen-01.entries.json Gen.1.31a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-02",
+"id": "Gen.7.16 (and 32 further verses)",
+"criterion": 1,
+"severity": "major",
+"what": "The displayed JPS 1917 English systematically drops the article before LORD in every verse of the unit where the Tetragrammaton occurs (33 verses; zero ENG lines contain 'the LORD'), so the English shown is an altered form of JPS 1917, although each verse is otherwise the correct verse.",
+"evidence": "ENG 7.16 'and LORD shut him in'; 9.26 'Blessed be LORD, the God of Shem'; 15.6 'And he believed in LORD'; 16.7 'the angel of LORD' (JPS 1917 reads 'the LORD' throughout). Affected verses: Gen.7.16 Gen.8.20 Gen.8.21 Gen.9.26 Gen.10.9 Gen.11.5 Gen.11.6 Gen.11.8 Gen.11.9 Gen.12.1 Gen.12.4 Gen.12.7 Gen.12.8 Gen.12.17 Gen.13.4 Gen.13.10 Gen.13.13 Gen.13.14 Gen.13.18 Gen.14.22 Gen.15.1 Gen.15.4 Gen.15.6 Gen.15.7 Gen.15.18 Gen.16.2 Gen.16.5 Gen.16.7 Gen.16.9 Gen.16.10 Gen.16.11 Gen.16.13 Gen.17.1",
+"source": "Gen-02.text.tsv ENG lines for the listed verses",
+"confidence": "high"
+},
+{
+"unit": "Gen-02",
+"id": "Gen.12.11a",
+"criterion": 4,
+"severity": "major",
+"what": "The link note to Gen.26.7 asserts the shared wording 'יְפַת מַרְאֶה', but Gen 26:7 says Rebekah is טוֹבַת מַרְאֶה; only אֲחֹתִי הִוא is actually shared, so the link itself is legitimate but its quoted shared wording is partly invented.",
+"evidence": "links: {\"ref\":\"Gen.26.7\",\"note\":\"אֲחֹתִי הִוא … יְפַת מַרְאֶה\"}; Gen 26:7 MT: כִּי־טוֹבַת מַרְאֶה הִיא",
+"source": "Gen-02.entries.json Gen.12.11a links; Gen 26:7 (WLC) from the auditor's knowledge, not in packet",
+"confidence": "high"
+},
+{
+"unit": "Gen-02",
+"id": "Gen.16.10a",
+"criterion": 3,
+"severity": "major",
+"what": "The messenger's promise 'I will greatly multiply your seed' is in the divine first person, which the brief requires to be recorded as type god with mediator 'messenger of YHWH'; the entry instead attributes the words to the messenger in his own voice (other_being), although the flag discloses the tension.",
+"evidence": "ORIG 16.10 הַרְבָּה אַרְבֶּה אֶת־זַרְעֵךְ (MORPH אַרְבֶּה Vhi1cs); entry speaker {\"type\":\"other_being\",\"name\":\"messenger of YHWH\",\"mediator\":null}; brief: 'a messenger speaking in God's first person: type \"god\", mediator \"messenger of YHWH\"'",
+"source": "Gen-02.text.tsv Gen.16.10; BRIEF-pass1-v2.md speaker schema",
+"confidence": "medium"
+},
+{
+"unit": "Gen-02",
+"id": "Gen.10.8a",
+"criterion": 5,
+"severity": "major",
+"what": "`priority` (kind ranking) is recorded for wording that does not rank: הִוא הָעִיר הַגְּדֹלָה is a descriptive epithet ('the great city') with no comparison, and הֵחֵל לִהְיוֹת ('began to be') is turned into 'the first mighty one on earth', which the claim then repeats as 'the first to be a mighty man'.",
+"evidence": "priority {\"heb\":\"הוּא הֵחֵל לִהְיוֹת גִּבֹּר בָּאָרֶץ … הִוא הָעִיר הַגְּדֹלָה\",\"note\":\"Nimrod is marked as the first mighty one on earth; one city … is called 'the great city'\",\"kind\":\"ranking\"}; ENG 10.8 'he began to be a mighty one'",
+"source": "Gen-02.entries.json Gen.10.8a; Gen-02.text.tsv Gen.10.8, 10.12",
+"confidence": "medium"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.18.1-Gen.25.23 (39 verses)",
+"criterion": 1,
+"severity": "major",
+"what": "The ENG line systematically drops the article before LORD, so the displayed JPS 1917 text is altered in every verse of the unit where 'the LORD' occurs (vocative 'O LORD' in 24.12 and 24.42 is correctly bare).",
+"evidence": "Gen.18.1 ENG 'And LORD appeared unto him'; Gen.19.24 'Then LORD caused to rain ... from LORD out of heaven'; Gen.22.16 'saith LORD'; Gen.24.31 'thou blessed of LORD'. Affected verses: Gen.18.1 Gen.18.13 Gen.18.14 Gen.18.17 Gen.18.19 Gen.18.20 Gen.18.22 Gen.18.26 Gen.18.33 Gen.19.13 Gen.19.14 Gen.19.16 Gen.19.24 Gen.19.27 Gen.20.18 Gen.21.1 Gen.21.33 Gen.22.11 Gen.22.14 Gen.22.15 Gen.22.16 Gen.24.1 Gen.24.3 Gen.24.7 Gen.24.21 Gen.24.26 Gen.24.27 Gen.24.31 Gen.24.35 Gen.24.40 Gen.24.44 Gen.24.48 Gen.24.50 Gen.24.51 Gen.24.52 Gen.24.56 Gen.25.21 Gen.25.22 Gen.25.23. No ENG line in the unit contains 'the LORD'.",
+"source": "Gen-03.text.tsv ENG lines",
+"confidence": "high"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.22.15a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Gen.15.5 quotes the phrase כּוֹכְבֵי הַשָּׁמַיִם as shared wording, but Gen.15.5 does not contain it; it has only הַשָּׁמַיְמָה and הַכּוֹכָבִים.",
+"evidence": "link note 'כּוֹכְבֵי הַשָּׁמַיִם'; Gen.15.5 ORIG 'הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים אִם־תּוּכַל לִסְפֹּר אֹתָם'. The construct phrase does occur in Gen.26.4 and Exod.32.13, which are linked separately.",
+"source": "Gen-02.text.tsv line Gen.15.5 ORIG; Gen-03.entries.json Gen.22.15a links",
+"confidence": "medium"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.21.25a",
+"criterion": 5,
+"severity": "major",
+"what": "The exceptive preposition בִּלְתִּי ('except today') is entered in purposes with class 'negative_purpose', and the flag justifies this by saying the schema allows only four classes, which is false: the schema has an 'exceptive' class.",
+"evidence": "purposes: {'marker':'lebilti','heb':'בִּלְתִּי הַיּוֹם','gloss':'except today','class':'negative_purpose'}; flag: 'the schema forces one of four classes, and negative_purpose is entered only as a placeholder'; brief schema classes: purpose|result|causal|negative_purpose|exceptive|content|condition|epexegetical",
+"source": "Gen-03.entries.json Gen.21.25a; matrix/BRIEF-pass1-v2.md schema",
+"confidence": "high"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.25.5a",
+"criterion": 5,
+"severity": "major",
+"what": "The priority field records a 'ranking' that the analyst constructed by contrasting two clauses; the text states no ranking (no comparative or 'more than' wording), it only reports two separate gifts.",
+"evidence": "priority: {'heb':'אֶת־כָּל־אֲשֶׁר־לוֹ לְיִצְחָק … מַתָּנֹת','note':'the text distinguishes Isaac's receipt of all Abraham's property from the gifts...','kind':'ranking'}; ORIG 25.5-6 'וַיִּתֵּן אַבְרָהָם אֶת־כָּל־אֲשֶׁר־לוֹ לְיִצְחָק וְלִבְנֵי הַפִּילַגְשִׁים ... נָתַן אַבְרָהָם מַתָּנֹת'",
+"source": "Gen-03.entries.json Gen.25.5a",
+"confidence": "high"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.22.1a",
+"criterion": 5,
+"severity": "major",
+"what": "The epithets 'your son, your only one, whom you love' are recorded as a priority ranking, though they rank nothing over anything else; the purposes field also classes the narrator's heading 'God tested Abraham' as a purpose clause, but there is no purpose syntax.",
+"evidence": "priority: {'heb':'אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ','note':'the text singles out Isaac as Abraham's only and beloved son','kind':'ranking'}; purposes class 'purpose' for 'וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם'",
+"source": "Gen-03.entries.json Gen.22.1a",
+"confidence": "high"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.19.30a",
+"criterion": 5,
+"severity": "major",
+"what": "The priority 'ranking' comes from the labels firstborn/younger plus the analyst's observation that the firstborn 'initiates and acts first'; the text states no ranking.",
+"evidence": "priority: {'heb':'הַבְּכִירָה … הַצְּעִירָה','note':'the text designates the firstborn and the younger daughter, and the firstborn initiates and acts first','kind':'ranking'}",
+"source": "Gen-03.entries.json Gen.19.30a",
+"confidence": "high"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.22.20a",
+"criterion": 5,
+"severity": "major",
+"what": "A birth-order label (בְּכֹרוֹ) in a genealogy is recorded as a priority ranking, although it is not a statement that one thing outweighs or surpasses another; comparable birth-order wording elsewhere in the unit (הָרִאשׁוֹן, Gen.25.25) is not recorded this way.",
+"evidence": "priority: {'heb':'עוּץ בְּכֹרוֹ','note':'the list names Uz as Nahor's firstborn','kind':'ranking'}",
+"source": "Gen-03.entries.json Gen.22.20a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-03",
+"id": "Gen.25.12a",
+"criterion": 5,
+"severity": "major",
+"what": "As in Gen.22.20a, the birth-order label 'firstborn of Ishmael' is recorded as a priority ranking without any ranking statement in the text.",
+"evidence": "priority: {'heb':'בְּכֹר יִשְׁמָעֵאל נְבָיֹת','note':'the list names Nebaioth as Ishmael's firstborn','kind':'ranking'}",
+"source": "Gen-03.entries.json Gen.25.12a",
+"confidence": "medium"
+},
+{
+"unit": "Gen-04",
+"id": "Gen.26.2 (and 20 further verses)",
+"criterion": 1,
+"severity": "major",
+"what": "The ENG line systematically drops the definite article before LORD, so the displayed JPS 1917 text is altered in 21 verses (JPS reads 'the LORD'); verses affected: Gen.26.2, 26.12, 26.22, 26.24, 26.25, 26.28, 26.29, 27.7, 27.20, 27.27, 28.13 (twice), 28.16, 28.21, 29.31, 29.32, 29.33, 29.35, 30.27, 30.30, 31.3.",
+"evidence": "Gen.26.2 ENG 'And LORD appeared unto him'; Gen.28.13 ENG 'behold, LORD stood beside him ... I am LORD, the God of Abraham'; Gen.29.35 'This time will I praise LORD.' Contrast intact Gen.30.24 'The LORD add to me' and Gen.31.49 'The LORD watch'.",
+"source": "Gen-04.text.tsv ENG lines for the listed verses",
+"confidence": "high"
+},
+{
+"unit": "Gen-04",
+"id": "Gen.27.37a",
+"criterion": 4,
+"severity": "major",
+"what": "Link to 2Kgs.8.20 is admitted by the entry itself to be thematic with no shared wording, and it reads a later historical event (Edom's revolt from Judah) into an oracle that does not name Edom; this violates the link rule and rule 1.",
+"evidence": "links: {\"ref\":\"2Kgs.8.20\",\"type\":\"callback\",\"note\":\"... (shared theme of breaking subjection; no verbal overlap beyond Edom)\"}; ORIG Gen.27.39-40 contains no אֱדוֹם; flag: 'The 2Kgs link is thematic and weak.'",
+"source": "Gen-04.entries.json Gen.27.37a; Gen-04.text.tsv Gen.27.39-40 ORIG",
+"confidence": "high"
+},
+{
+"unit": "Gen-04",
+"id": "Gen.31.10a",
+"criterion": 3,
+"severity": "major",
+"what": "The speaker who says 'I am the God of Bethel' is classed as other_being speaking in its own voice, whereas the brief requires a messenger speaking in God's first person to be type god with the messenger as mediator; this is inconsistent with the unit's other divine self-identifications (26.23a, 28.13a, 35.11a, all type god).",
+"evidence": "speaker {\"type\":\"other_being\",\"name\":\"messenger of God (as reported by Jacob)\",\"mediator\":null}; ORIG 31.13 'אָנֹכִי הָאֵל בֵּית־אֵל אֲשֶׁר ... נָדַרְתָּ לִּי שָׁם נֶדֶר'. The same entry also links Exod.3.7 on the formula 'רָאֹה רָאִיתִי', which does not occur in Gen.31.12 (only the common verb 'רָאִיתִי'), and its claim calls the עַתֻּדִים 'rams' (MORPH 6260, he-goats).",
+"source": "Gen-04.entries.json Gen.31.10a; Gen-04.text.tsv Gen.31.12-13 ORIG/MORPH; BRIEF-pass1-v2.md speaker schema",
+"confidence": "medium"
+},
+{
+"unit": "Gen-05",
+"id": "Gen.38.7, Gen.38.10, Gen.39.2, Gen.39.3, Gen.39.5, Gen.39.21, Gen.39.23",
+"criterion": 1,
+"severity": "major",
+"what": "In every ENG line of the unit that renders the Tetragrammaton (7 of 7), the article of JPS 1917 'the LORD' has been dropped, so the displayed English is an altered form of the stated edition.",
+"evidence": "Gen.38.7 ENG 'was wicked in the sight of LORD; and LORD slew him'; Gen.39.2 ENG 'And LORD was with Joseph'; Gen.39.23 ENG 'because LORD was with him; and that which he did, LORD made it to prosper'",
+"source": "/mnt/project-files/audit/packets/Gen-05.text.tsv (ENG lines for the listed verses)",
+"confidence": "high"
+},
+{
+"unit": "Gen-05",
+"id": "Gen.35.21a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Lev.18.8 is thematic only: Gen 35.21-22 shares no wording with Lev 18.8, and the note itself quotes only the Leviticus phrase.",
+"evidence": "Link note: \"'עֶרְוַת אֵשֶׁת־אָבִיךָ' prohibition\"; Gen.35.22 ORIG has 'וַיִּשְׁכַּב אֶת־בִּלְהָה פִּילֶגֶשׁ אָבִיו' (neither ערוה nor אשת)",
+"source": "/mnt/project-files/audit/packets/Gen-05.entries.json (Gen.35.21a links); /mnt/project-files/audit/packets/Gen-05.text.tsv Gen.35.22 ORIG",
+"confidence": "medium"
+},
+{
+"unit": "Gen-05",
+"id": "Gen.37.9a",
+"criterion": 4,
+"severity": "major",
+"what": "The 'callback' link to Gen.50.18 is thematic only: the note quotes 'הִנֶּנּוּ לְךָ לַעֲבָדִים' and 50.18 has 'וַיִּפְּלוּ לְפָנָיו', and neither shares wording with 37.9-11, whose key verb is השתחוה.",
+"evidence": "Link note: 'brothers fall before him: הִנֶּנּוּ לְךָ לַעֲבָדִים'; Gen.37.9-10 ORIG 'מִשְׁתַּחֲוִים לִי … לְהִשְׁתַּחֲוֺת לְךָ אָרְצָה'",
+"source": "/mnt/project-files/audit/packets/Gen-05.entries.json (Gen.37.9a links); /mnt/project-files/audit/packets/Gen-05.text.tsv Gen.37.9-10 ORIG",
+"confidence": "medium"
+},
+{
+"unit": "Gen-05",
+"id": "Gen.41.28a",
+"criterion": 5,
+"severity": "major",
+"what": "The analyst invented a ranking: 'כִּי־כָבֵד הוּא מְאֹד' is an intensive ('very heavy') with no comparison, yet it is recorded as kind 'ranking' with a note that the famine 'will outweigh the plenty'.",
+"evidence": "priority: {heb:'כִּי־כָבֵד הוּא מְאֹד', note:'the famine will outweigh the plenty so that the plenty is forgotten', kind:'ranking'}",
+"source": "/mnt/project-files/audit/packets/Gen-05.entries.json (Gen.41.28a priority); /mnt/project-files/audit/packets/Gen-05.text.tsv Gen.41.31 ORIG",
+"confidence": "medium"
+},
+{
+"unit": "Gen-05",
+"id": "Gen.43.3a",
+"criterion": 5,
+"severity": "major",
+"what": "An exceptive בִּלְתִּי ('unless your brother is with you') is classed 'negative_purpose', and the flag wrongly says no schema class fits, although the schema provides 'exceptive'. 'the_text' is also assigned as a subject on the strength of the man's warning (העיד), which is not a statement about scripture or writing.",
+"evidence": "purposes class 'negative_purpose' for 'לֹא־תִרְאוּ פָנַי בִּלְתִּי אֲחִיכֶם אִתְּכֶם'; flag: 'none of the four schema classes fits; negative_purpose is used only because the schema requires a value'; brief schema lists 'exceptive'",
+"source": "/mnt/project-files/audit/packets/Gen-05.entries.json (Gen.43.3a); /mnt/project-files/matrix/BRIEF-pass1-v2.md (purposes class list)",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.44.14a",
+"criterion": 4,
+"severity": "major",
+"what": "The callback link to Gen.42.21 shares no wording; it pairs two different words (אֲשֵׁמִים / עֲוֺן) by theme of guilt.",
+"evidence": "note 'confession of guilt (אֲשֵׁמִים / עֲוֺן)'; Gen.42.21 has אֲשֵׁמִים אֲנַחְנוּ, Gen.44.16 has עֲוֺן עֲבָדֶיךָ; no common lexeme",
+"source": "Gen-06.entries.json Gen.44.14a links; matrix/chunks Gen.42.21",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.45.21a",
+"criterion": 5,
+"severity": "major",
+"what": "The priority field imposes a ranking the text does not state, and its note misreads the text as giving one garment to each brother.",
+"evidence": "priority note 'Benjamin receives more than the others (five changes against one)'; ORIG 45.22 לְכֻלָּם נָתַן לָאִישׁ חֲלִפוֹת שְׂמָלֹת (plural 'changes'); no comparative wording quoted. Claim also says 'a change of clothes to each'",
+"source": "Gen-06.text.tsv Gen.45.22 ORIG",
+"confidence": "medium"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.47.18a",
+"criterion": 5,
+"severity": "major",
+"what": "בִּלְתִּי אִם ('except') is classed as negative_purpose, and the flag wrongly says no schema class fits, although the schema has 'exceptive'.",
+"evidence": "purposes: {'marker':'lebilti','heb':'בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ','gloss':'except our bodies and our land','class':'negative_purpose'}; flag 'none of the schema's four classes fits'; brief schema lists class 'exceptive'",
+"source": "Gen-06.entries.json Gen.47.18a; matrix/BRIEF-pass1-v2.md purposes schema",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.48.17a",
+"criterion": 4,
+"severity": "major",
+"what": "The formula link targets Num.6.23, which does not contain the wording the note quotes; וְיָשֵׂם לְךָ is in Num.6.26.",
+"evidence": "note 'blessing formula ... יְשִׂמְךָ / וְיָשֵׂם לְךָ'; Num.6.23 = 'דַּבֵּר אֶל־אַהֲרֹן וְאֶל־בָּנָיו לֵאמֹר כֹּה תְבָרֲכוּ אֶת־בְּנֵי יִשְׂרָאֵל אָמוֹר לָהֶם'",
+"source": "matrix/chunks Num.6.23; mechanical candidate link_words_not_in_target",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.49.5a",
+"criterion": 4,
+"severity": "major",
+"what": "The links to Josh.19.1 and Josh.21.41 are typed 'fulfillment' but share no wording with 49.5-7 and the text names no fulfilment; this is a thematic and historical-reading link.",
+"evidence": "49.7 אֲחַלְּקֵם בְּיַעֲקֹב וַאֲפִיצֵם בְּיִשְׂרָאֵל vs Josh.19.1 'בְּתוֹךְ נַחֲלַת בְּנֵי־יְהוּדָה' and Josh.21.41 'כֹּל עָרֵי הַלְוִיִּם בְּתוֹךְ אֲחֻזַּת'; no shared lexeme",
+"source": "Gen-06.entries.json Gen.49.5a links; matrix/chunks Josh.19.1, Josh.21.41",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.49.13a",
+"criterion": 4,
+"severity": "major",
+"what": "The link note claims Deut.33.18 shares the wording שֶׁפַע יַמִּים, but that verse does not contain it (it is in Deut.33.19), and the only shared element is the name Zebulun.",
+"evidence": "note 'Zebulun's saying with seas (שֶׁפַע יַמִּים)'; Deut.33.18 = 'וְלִזְבוּלֻן אָמַר שְׂמַח זְבוּלֻן בְּצֵאתֶךָ וְיִשָּׂשכָר בְּאֹהָלֶיךָ'",
+"source": "matrix/chunks Deut.33.18",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.49.16a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Judg.18.27 (Dan's attack on Laish) shares no wording with 49.16-17 and reads a later historical event into the saying.",
+"evidence": "note 'Dan's attack on Laish'; Judg.18.27 contains neither דָּן nor נָחָשׁ/שְׁפִיפֹן/דין",
+"source": "matrix/chunks Judg.18.27",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.49.27a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Judg.20.16 is purely thematic ('Benjamin's martial prowess'); the target verse shares no word with 49.27 and does not even name Benjamin.",
+"evidence": "Judg.20.16 'מִכֹּל הָעָם הַזֶּה שְׁבַע מֵאוֹת אִישׁ בָּחוּר אִטֵּר יַד־יְמִינוֹ ...' vs 49.27 בִּנְיָמִין זְאֵב יִטְרָף",
+"source": "matrix/chunks Judg.20.16",
+"confidence": "high"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.50.15a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Gen.37.7 is typed 'fulfillment' though no wording is shared (וַיִּפְּלוּ vs תִּשְׁתַּחֲוֶיןָ) and the text names no fulfilment; the note itself says only 'cf.'.",
+"evidence": "note 'brothers fall before Joseph (cf. bowing dreams)'; 50.18 וַיִּפְּלוּ לְפָנָיו; Gen.37.7 וַתִּשְׁתַּחֲוֶיןָ לַאֲלֻמָּתִי",
+"source": "Gen-06.entries.json Gen.50.15a links; matrix/chunks Gen.37.7",
+"confidence": "medium"
+},
+{
+"unit": "Gen-06",
+"id": "Gen.49.18",
+"criterion": 1,
+"severity": "major",
+"what": "The English shown beside the divine name is altered: JPS 1917 prints 'O LORD' for YHWH, but the packet gives 'O Lord', which erases the YHWH marker.",
+"evidence": "ORIG לִישׁוּעָתְךָ קִוִּיתִי יְהוָה; ENG 'I wait for Thy salvation, O Lord.'",
+"source": "Gen-06.text.tsv Gen.49.18 ENG",
+"confidence": "medium"
+},
+{
+"unit": "Josh-02",
+"id": "Josh.15.16a",
+"criterion": 4,
+"severity": "major",
+"what": "The divergence and ambiguity fields state that the LXX at Josh 15:18 has Othniel urging Achsah (subject reversed); the LXX of Josh 15:18 has Achsah counselling Othniel ('she counselled him, saying, I will ask my father for a field'); the reversal belongs to LXX Judg 1:14, so the variant is misattributed, and the ambiguity field asserts it as fact.",
+"evidence": "divergence: 'LXX at 15:18 has Othniel urging Achsah (subject reversed). Unverified.'; ambiguity: '... LXX reads that Othniel urged her.'",
+"source": "Josh-02.entries.json Josh.15.16a; https://biblehub.com/sep/joshua/15.htm (Brenton LXX Josh 15:18)",
+"confidence": "high"
+},
+{
+"unit": "Judg-01",
+"id": "Judg.1.14a",
+"criterion": 4,
+"severity": "major",
+"what": "The link note to Josh.15.19 quotes as shared wording הָבָה־לִּי בְרָכָה ... גֻּלֹּת עִלִּית ... גֻּלֹּת תַּחְתִּית, but the target reads תְּנָה־לִּי בְרָכָה and the plurals עִלִּיּוֹת / תַּחְתִּיּוֹת. The quoted verb הָבָה is not in the target, although the passages are genuinely parallel.",
+"evidence": "Note: 'הָבָה־לִּי בְרָכָה ... גֻּלֹּת עִלִּית ... גֻּלֹּת תַּחְתִּית'; Josh.15.19 ORIG: 'וַתֹּאמֶר תְּנָה־לִּי בְרָכָה ... אֵת גֻּלֹּת עִלִּיּוֹת וְאֵת גֻּלֹּת תַּחְתִּיּוֹת'",
+"source": "/mnt/project-files/audit/packets/Josh-02.text.tsv ORIG line Josh.15.19; Judg-01.entries.json Judg.1.14a links",
+"confidence": "high"
+},
+{
+"unit": "Judg-02",
+"id": "Judg.9.28a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Gen.34.2 claims the shared name pair 'חֲמוֹר ... אֲבִי שְׁכֶם', but Gen.34.2 contains only 'שְׁכֶם בֶּן־חֲמוֹר'; the phrase 'אֲבִי שְׁכֶם' is not in the target verse (it occurs at Gen.34.6, and correctly at Gen.33.19, the entry's other link).",
+"evidence": "Link note: 'חֲמוֹר ... אֲבִי שְׁכֶם, the name pair'; Gen.34.2 ORIG: 'וַיַּרְא אֹתָהּ שְׁכֶם בֶּן־חֲמוֹר הַחִוִּי נְשִׂיא הָאָרֶץ ...'",
+"source": "Judg-02.entries.json (Judg.9.28a links[0]); Gen.34.2 ORIG line in /mnt/project-files/audit/packets Genesis text packet",
+"confidence": "high"
+},
+{
+"unit": "Judg-02",
+"id": "Judg.11.19a",
+"criterion": 4,
+"severity": "major",
+"what": "The link note to Num.21.23 says the passage 'shares וְלֹא־נָתַן סִיחֹן אֶת־יִשְׂרָאֵל עֲבֹר בִּגְבֻלוֹ', but the Judges verse has a different verb (הֶאֱמִין, not נָתַן). The link itself is valid because the rest of the wording is near-verbatim, but the quoted 'shared' wording is not in the source.",
+"evidence": "Judg.11.20 ORIG: 'וְלֹא־הֶאֱמִין סִיחוֹן אֶת־יִשְׂרָאֵל עֲבֹר בִּגְבֻלוֹ'; link note: 'shares וְלֹא־נָתַן סִיחֹן אֶת־יִשְׂרָאֵל עֲבֹר בִּגְבֻלוֹ and יָהְצָה'",
+"source": "Judg-02.text.tsv Judg.11.20 ORIG; Judg-02.entries.json Judg.11.19a links[1]",
+"confidence": "medium"
+},
+{
+"unit": "Lev-01",
+"id": "Lev.6.21-Lev.6.22",
+"criterion": 1,
+"severity": "major",
+"what": "The English for Lev 6.22 is appended to the Lev 6.21 line (with an inline '22') and the Lev 6.22 line shows no English at all; this is a merge within an otherwise aligned chapter, not the whole-chapter shift already reported for Lev 6.",
+"evidence": "Lev.6.21 ENG '...rinsed in water. 22 Every male among the priests may eat thereof; it is most holy.'; Lev.6.22 ENG '[no English shown in matrix]'; Lev.6.22 ORIG 'כָּל־זָכָר בַּכֹּהֲנִים יֹאכַל אֹתָהּ קֹדֶשׁ קָדָשִׁים הִוא'",
+"source": "Lev-01.text.tsv lines Lev.6.21 ENG, Lev.6.22 ENG",
+"confidence": "high"
+},
+{
+"unit": "Lev-01",
+"id": "Lev.10.6",
+"criterion": 1,
+"severity": "major",
+"what": "The English line reads 'tend' where JPS 1917 has 'rend', so the displayed English no longer matches the Hebrew prohibition on tearing garments.",
+"evidence": "ORIG 'וּבִגְדֵיכֶם לֹא־תִפְרֹמוּ'; ENG 'neither tend your clothes'",
+"source": "Lev-01.text.tsv Lev.10.6 ENG",
+"confidence": "medium"
+},
+{
+"unit": "Lev-01",
+"id": "Lev.10.1a",
+"criterion": 5,
+"severity": "major",
+"what": "The entry has no evaluations, although the narrator evaluates Nadab and Abihu's act as fire 'which he had not commanded them' and records that YHWH's fire killed them; this divine verdict is the centre of the episode, and the entry's own flag calls the clause 'the text's own evaluation'.",
+"evidence": "ORIG 'אֵשׁ זָרָה אֲשֶׁר לֹא צִוָּה אֹתָם וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל אוֹתָם'; entry has no evaluations field; flag: 'the narrator's clause is the text's own evaluation of the act'",
+"source": "Lev-01.entries.json Lev.10.1a",
+"confidence": "medium"
+},
+{
+"unit": "Lev-01",
+"id": "Lev.9.15a",
+"criterion": 4,
+"severity": "major",
+"what": "The link to Exod 29.38 is anchored on the phrase עֹלַת הַבֹּקֶר, which does not occur in Exod 29.38 (that passage has הַכֶּבֶשׂ ... בַבֹּקֶר and עֹלַת תָּמִיד), so the stated shared wording is not shared; the exact phrase מִלְּבַד עֹלַת הַבֹּקֶר occurs in Num 28.23.",
+"evidence": "link note 'עֹלַת הַבֹּקֶר: the morning lamb of the תָּמִיד' -> Exod.29.38; mechanical candidate 'link_words_not_in_target: Lev.9.15a -> Exod.29.38: עֹלַת הַבֹּקֶר'",
+"source": "Lev-01.entries.json Lev.9.15a",
+"confidence": "medium"
+},
+{
+"unit": "Lev-02",
+"id": "Lev.19.35a",
+"criterion": 4,
+"severity": "major",
+"what": "The formula link to Exod.20.2 quotes as Exod 20.2's wording a form found in neither verse: Exod 20.2 has אָנֹכִי (not אֲנִי), and Lev 19.36 has אֱלֹהֵיכֶם … הוֹצֵאתִי אֶתְכֶם (not אֱלֹהֶיךָ … הוֹצֵאתִיךָ).",
+"evidence": "link note: \"self-identification 'אֲנִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם'\"; ORIG Lev.19.36: אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר־הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם; WLC Exod 20.2: אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם",
+"source": "Lev-02.entries.json Lev.19.35a links; Lev-02.text.tsv Lev.19.36 ORIG; Exod 20.2 from knowledge of WLC (not in packet)",
+"confidence": "high"
+},
+{
+"unit": "Lev-02",
+"id": "Lev.18.24a",
+"criterion": 3,
+"severity": "major",
+"what": "evaluations is empty, although the paragraph's centre is a divine verdict on a people: the nations defiled themselves, YHWH punished the land's iniquity, and the land vomited them out. The calibration counts such a central verdict on a people as major.",
+"evidence": "ORIG Lev.18.24-25: כִּי בְכָל־אֵלֶּה נִטְמְאוּ הַגּוֹיִם אֲשֶׁר־אֲנִי מְשַׁלֵּחַ מִפְּנֵיכֶם וַתִּטְמָא הָאָרֶץ וָאֶפְקֹד עֲוֺנָהּ עָלֶיהָ; 18.27 אֶת־כָּל־הַתּוֹעֵבֹת הָאֵל עָשׂוּ אַנְשֵׁי־הָאָרֶץ; entry has no evaluations field",
+"source": "Lev-02.text.tsv Lev.18.24-27; Lev-02.entries.json Lev.18.24a",
+"confidence": "medium"
+},
+{
+"unit": "Num-02",
+"id": "Num.12.4a",
+"criterion": 5,
+"severity": "major",
+"what": "YHWH's explicit verdict on Moses (trustworthy in all my house, my servant, spoken to mouth to mouth) is the centre of the oracle but the entry's evaluations field is empty; and the entry's only evaluation-like content is pushed into a 'ranking' priority on לֹא־כֵן, which is a contrast, not a comparative.",
+"evidence": "ORIG 12.7 לֹא־כֵן עַבְדִּי מֹשֶׁה בְּכָל־בֵּיתִי נֶאֱמָן הוּא; entry has no 'evaluations' key; priority {kind:'ranking', heb:'לֹא־כֵן עַבְדִּי מֹשֶׁה'}",
+"source": "Num-02.text.tsv Num.12.7; Num-02.entries.json Num.12.4a",
+"confidence": "medium"
+},
+{
+"unit": "Num-02",
+"id": "Num.11.11a",
+"criterion": 4,
+"severity": "major",
+"what": "Link note presents 'הָאֲדָמָה/הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתָּ לַאֲבֹתָיו' as shared formula with Exod.33.1, but Exod.33.1 reads אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב; the element לַאֲבֹתָיו ('to their fathers') is not in the target, so only the bare 'land which I/you swore' is shared (Num.14.23 would be a target that actually has לַאֲבֹתָם).",
+"evidence": "entry link note: 'shares the oath formula הָאֲדָמָה/הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתָּ לַאֲבֹתָיו'; mechanical candidate: link_words_not_in_target הָאֲדָמָה",
+"source": "Num-02.entries.json Num.11.11a; Exod.33.1 (MT, from memory)",
+"confidence": "medium"
+},
+{
+"unit": "Num-02",
+"id": "Num.15.30a",
+"criterion": 5,
+"severity": "major",
+"what": "Priority recorded as kind 'ranking' where the text makes no comparison: 15.27-31 only contrasts unwitting and high-handed sin; the priority heb cites בִשְׁגָגָה from outside the entry range (15.29), and the note adds an inference ('no offering') that the text does not state.",
+"evidence": "priority {kind:'ranking', heb:'בְּיָד רָמָה ... בִשְׁגָגָה', note:'... high-handed sin (no offering, cutting off) from error ...'}; ORIG 15.30-31 contains no comparative and no statement about offerings",
+"source": "Num-02.entries.json Num.15.30a; Num-02.text.tsv Num.15.30-31",
+"confidence": "medium"
+},
+{
+"unit": "Num-03",
+"id": "Num.18.21a",
+"criterion": 2,
+"severity": "major",
+"what": "The claim states that the Levites bear 'the people's iniquity', silently resolving the referent of the suffix in עֲוֺנָם (their own iniquity or the Israelites') on a point that changes meaning (vicarious bearing), with no ambiguity or flag recorded.",
+"evidence": "ORIG 18.23: וְהֵם יִשְׂאוּ עֲוֺנָם; claim: 'the Levites do the service and bear the people's iniquity'",
+"source": "Num-03.text.tsv Num.18.23; Num-03.entries.json Num.18.21a",
+"confidence": "medium"
+},
+{
+"unit": "Num-03",
+"id": "Num.24.12a",
+"criterion": 4,
+"severity": "major",
+"what": "Callback link from Balaam's 'I will advise you' (24.14) to Num.31.16 shares no wording and implicitly reads the later attribution of the Peor apostasy to Balaam's counsel back into 24.14, a traditional (rabbinic/NT Rev 2.14-type) reading not made by the text here.",
+"evidence": "ORIG 24.14: לְכָה אִיעָצְךָ אֲשֶׁר יַעֲשֶׂה הָעָם הַזֶּה לְעַמְּךָ; link note: 'Moses later attributes the Peor trespass to the word of Balaam (בדבר בלעם)'",
+"source": "Num-03.entries.json Num.24.12a links[2]",
+"confidence": "medium"
+},
+{
+"unit": "Num-03",
+"id": "Num.25.16a",
+"criterion": 4,
+"severity": "major",
+"what": "Link to Num.31.2 is typed 'fulfillment' but shares no wording with 25.17 (31.2 is itself a new command, נְקֹם נִקְמַת ... מֵאֵת הַמִּדְיָנִים, not the execution of צָרוֹר ... וְהִכִּיתֶם); a thematic link typed as fulfillment.",
+"evidence": "ORIG 25.17: צָרוֹר אֶת־הַמִּדְיָנִים וְהִכִּיתֶם אוֹתָם; link note: 'command to take vengeance on Midian carried out in ch. 31'",
+"source": "Num-03.entries.json Num.25.16a links[1]",
+"confidence": "medium"
+},
+{
+"unit": "Num-04",
+"id": "Num.31.1a",
+"criterion": 4,
+"severity": "major",
+"what": "A link to Num 25.17 is typed 'fulfillment' but its note cites no shared wording, only a theme; the only common word is the name 'Midianites'.",
+"evidence": "link {ref: Num.25.17, type: fulfillment, note: 'the command to harass and strike the Midianites is taken up'}; Num 31.2 נְקֹם נִקְמַת בְּנֵי יִשְׂרָאֵל מֵאֵת הַמִּדְיָנִים vs Num 25.17 צָרוֹר אֶת־הַמִּדְיָנִים (different verbs: נקם vs צרר)",
+"source": "Num-04.entries.json Num.31.1a; Num-04.text.tsv Num.31.2",
+"confidence": "medium"
+}
+]

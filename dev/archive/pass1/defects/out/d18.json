@@ -1,0 +1,199 @@
+{
+ "batch": "d18",
+ "complete": true,
+ "booksDone": [
+  "1En"
+ ],
+ "versesRead": {
+  "1En": 585
+ },
+ "ops": [
+  {
+   "book": "1En",
+   "key": "69.12",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And the fifth was named Kâsdejâ: this is he who showed the children of men all the wicked smitings of spirits and demons, and the smitings of the embryo in the womb, that it may pass away, and the smitings of the soul the bites of the serpent, and the smitings which befall through the noontide heat, the son of the serpent named Tabââĕt.",
+   "corrected": "And the fifth was named Kâsdejâ: this is he who showed the children of men all the wicked smitings of spirits and demons, and the smitings of the embryo in the womb, that it may pass away, and the smitings of the soul the bites of the serpent, and the smitings which befall through the noontide heat, the son of the serpent named Tabââ'ĕt. [Stray control character (U+0091, a mis-decoded quotation mark) in the digitized Charles text corrected to an apostrophe in the name Tabââ'ĕt]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the held text itself shows a non-printing control character inside the transliterated name, where Charles's transliterations elsewhere mark the guttural with an apostrophe.",
+   "resolution": "The stray control character in the name Tabââĕt has been replaced by the apostrophe that the edition uses for the guttural."
+  },
+  {
+   "book": "1En",
+   "key": "72.6",
+   "slot": 0,
+   "kind": "english corrupt",
+   "current": "In this way he rises in the first month in the great portal, which is the fourth those six portals in the east.",
+   "corrected": "In this way he rises in the first month in the great portal, which is the fourth those six portals in the east.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for 1 Enoch; the phrase 'which is the fourth those six portals in the east' is defective in syntax, but the defect probably reflects Charles's own bracketed gloss whose brackets were lost in digitization, and no witness is held to supply the lost brackets or word.",
+   "resolution": "The defective phrase is recorded but left unchanged, because the original bracketing of Charles's gloss cannot be recovered from any held witness."
+  },
+  {
+   "book": "1En",
+   "key": "76.12",
+   "slot": 0,
+   "kind": "joined",
+   "current": "And after these four are the west winds: through the first portal adjoining the north come forth dew and hoar-frost, and cold and snow and frost. And from the middle portal come forth dew and rain, and prosperity and blessing; and through the last portal which adjoins the south come forth drought and desolation, and burning and destruction.",
+   "corrected": "And after these four are the west winds: through the first portal adjoining the north come forth dew and hoar-frost, and cold and snow and frost. [Verse division restored: the digitized text ran 76:13 into 76:12]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the held text shows that key 76.13 is absent, while 76.12 carries a second sentence on the middle and last western portals, which completes Charles's account of the west winds and precedes 76.14.",
+   "resolution": "The second sentence of 76.12 has been separated and assigned to its own verse 76.13."
+  },
+  {
+   "book": "1En",
+   "key": "76.13",
+   "slot": 0,
+   "kind": "missing",
+   "current": "",
+   "corrected": "And from the middle portal come forth dew and rain, and prosperity and blessing; and through the last portal which adjoins the south come forth drought and desolation, and burning and destruction. [Verse 76:13 restored from the text that the digitized edition had joined to 76:12]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the text of 76:13 stands at the end of the held 76.12, where key 76.13 is otherwise missing from the matrix.",
+   "resolution": "Verse 76.13 has been created with the sentence detached from 76.12."
+  },
+  {
+   "book": "1En",
+   "key": "82.20",
+   "slot": 0,
+   "kind": "other",
+   "current": "These are the names, and the orders, and the leaders of those heads of thousands: Gîdâ'îjal, Kê'êl, and Hê'êl, and the name of the head of a thousand which is added to them, Asfâ'êl': and the days of his dominion are at an end.",
+   "corrected": "These are the names, and the orders, and the leaders of those heads of thousands: Gîdâ'îjal, Kê'êl, and Hê'êl, and the name of the head of a thousand which is added to them, Asfâ'êl': and the days of his dominion are at an end.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for 1 Enoch; the name 'Asfâ'êl'' ends with an apostrophe that is not opened by any quotation mark and may be a stray character, but Charles uses the apostrophe as a transliteration sign, so the form cannot be shown to be corrupt without a witness.",
+   "resolution": "The final apostrophe of the name is recorded as a possible stray character and left unchanged."
+  },
+  {
+   "book": "1En",
+   "key": "89.49",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And those sheep grew and multiplied; but all the dogs, and foxes, and wild boars feared and fled before it, and that ram butted and kiled the wild beasts, and those wild beasts had no longer any power among the sheep and robbed them no more of aught. [89:48b] And that ram begat many sheep and fell asleep; and a little sheep became ram in its stead, and became prince and leader of those sheep.",
+   "corrected": "And those sheep grew and multiplied; but all the dogs, and foxes, and wild boars feared and fled before it, and that ram butted and killed the wild beasts, and those wild beasts had no longer any power among the sheep and robbed them no more of aught. [89:48b] And that ram begat many sheep and fell asleep; and a little sheep became ram in its stead, and became prince and leader of those sheep. [Misprint in the digitized Charles text (kiled) corrected to killed]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; 'kiled' is not an English word form and the sentence requires 'killed'; the bracketed label [89:48b] in the same slot is the source's own marker of Charles's transposition of 89:48b after 89:49, used likewise in 5.5, 39.5 and 51.1, and is left in place.",
+   "resolution": "The misprint kiled has been corrected to killed, and the transposition label of the edition has been retained."
+  },
+  {
+   "book": "1En",
+   "key": "90.29",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And I saw till the Lord of the sheep brought a new house greater and loftier than that first, and set it up in the place of the first which had beer folded up: all its pillars were new, and its ornaments were new and larger than those of the first, the old one which He had taken away, and all the sheep were within it.",
+   "corrected": "And I saw till the Lord of the sheep brought a new house greater and loftier than that first, and set it up in the place of the first which had been folded up: all its pillars were new, and its ornaments were new and larger than those of the first, the old one which He had taken away, and all the sheep were within it. [Misprint in the digitized Charles text (beer) corrected to been]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the phrase 'which had beer folded up' is impossible and the parallel 90.28 ('they folded up that old house') requires 'had been folded up'.",
+   "resolution": "The misprint beer has been corrected to been."
+  },
+  {
+   "book": "1En",
+   "key": "93.1",
+   "slot": 0,
+   "kind": "joined",
+   "current": "And after that Enoch both gave and began to recount from the books. And Enoch said: 'Concerning the children of righteousness and concerning the elect of the world, And concerning the plant of uprightness, I will speak these things, Yea, I Enoch will declare (them) unto you, my sons: According to that which appeared to me in the heavenly vision, And which I have known through the word of the holy angels, And have learnt from the heavenly tablets.'",
+   "corrected": "And after that Enoch both gave and began to recount from the books. [Verse division restored: the digitized text ran 93:2 into 93:1]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; key 93.2 is absent from the held text while 93.1 contains a second, self-contained speech introduced by 'And Enoch said', which is Charles's 93:2.",
+   "resolution": "The speech beginning 'And Enoch said' has been separated from 93.1 and assigned to its own verse 93.2."
+  },
+  {
+   "book": "1En",
+   "key": "93.2",
+   "slot": 0,
+   "kind": "missing",
+   "current": "",
+   "corrected": "And Enoch said: 'Concerning the children of righteousness and concerning the elect of the world, And concerning the plant of uprightness, I will speak these things, Yea, I Enoch will declare (them) unto you, my sons: According to that which appeared to me in the heavenly vision, And which I have known through the word of the holy angels, And have learnt from the heavenly tablets.' [Verse 93:2 restored from the text that the digitized edition had joined to 93:1]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the text of 93:2 stands at the end of the held 93.1, where key 93.2 is otherwise missing from the matrix.",
+   "resolution": "Verse 93.2 has been created with the speech detached from 93.1."
+  },
+  {
+   "book": "1En",
+   "key": "91.13",
+   "slot": 0,
+   "kind": "joined",
+   "current": "And at its close they shall acquire houses through their righteousness, And a house shall be built for the Great King in glory for evermore, [91:14d] And all mankind shall look to the path of uprightness. [91:14a] And after that, in the ninth week, the righteous judgement shall be revealed to the whole world, b. And all the works of the godless shall vanish from all the earth, c. And the world shall be written down for destruction.",
+   "corrected": "And at its close they shall acquire houses through their righteousness, And a house shall be built for the Great King in glory for evermore. [Verse division restored: the digitized text ran 91:14 into 91:13]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; key 91.14 is absent from the held text while 91.13 carries the lines that the source itself labels [91:14d] and [91:14a], followed by the bare line letters 'b.' and 'c.' of the same verse.",
+   "resolution": "The lines labelled as verse 14 have been separated from 91.13 and assigned to their own verse 91.14."
+  },
+  {
+   "book": "1En",
+   "key": "91.14",
+   "slot": 0,
+   "kind": "missing",
+   "current": "",
+   "corrected": "[91:14d] And all mankind shall look to the path of uprightness. [91:14a] And after that, in the ninth week, the righteous judgement shall be revealed to the whole world, And all the works of the godless shall vanish from all the earth, And the world shall be written down for destruction. [Verse 91:14 restored from the text that the digitized edition had joined to 91:13; the stray line letters 'b.' and 'c.' removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the text of 91:14 stands at the end of the held 91.13 under the source's own labels [91:14d] and [91:14a]; the bracketed transposition labels follow the source's convention and are retained, while the unbracketed line letters 'b.' and 'c.' are labelling residue.",
+   "resolution": "Verse 91.14 has been created with the lines detached from 91.13, retaining the source's transposition labels and removing the stray line letters."
+  },
+  {
+   "book": "1En",
+   "key": "97.9",
+   "slot": 0,
+   "kind": "labelling",
+   "current": "And now let us do what we purposed: For we have gathered silver, [97:9d] And many are the husbandmen in our houses.\" [97:9e] And our granaries are (brim) full as with water,",
+   "corrected": "And now let us do what we purposed: For we have gathered silver, [97:9d] And many are the husbandmen in our houses.\" [97:9e] And our granaries are (brim) full as with water,",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for 1 Enoch; the labels [97:9d] and [97:9e] and the order of the lines reflect Charles's own rearrangement of the verse, marked in the source's established bracket convention, and the line ending with a comma cannot be shown to be truncated without a witness.",
+   "resolution": "The transposition labels and line order of 97.9 are recorded and left unchanged as the edition's own arrangement."
+  },
+  {
+   "book": "1En",
+   "key": "100.9",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "Woe to you, ye sinners, on account of the words of your mouth, And on account of the deeds of your hands which your godlessness as wrought, In blazing flames burning worse than fire shall ye burn.",
+   "corrected": "Woe to you, ye sinners, on account of the words of your mouth, And on account of the deeds of your hands which your godlessness has wrought, In blazing flames burning worse than fire shall ye burn. [Misprint in the digitized Charles text (as) corrected to has]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; the clause 'which your godlessness as wrought' lacks its verb, and the sense and grammar require 'has wrought'.",
+   "resolution": "The misprint as has been corrected to has."
+  },
+  {
+   "book": "1En",
+   "key": "103.5",
+   "slot": 0,
+   "kind": "other",
+   "current": "Woe to you, ye sinners, when ye have died, If ye die in the wealth of your sins, And those who are like you say regarding you: 'Blessed are the sinners: they have seen all their days.",
+   "corrected": "Woe to you, ye sinners, when ye have died, If ye die in the wealth of your sins, And those who are like you say regarding you: 'Blessed are the sinners: they have seen all their days.",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for 1 Enoch; the speech of the sinners opens in 103.5 with a single quotation mark and closes in 103.6 with a double quotation mark, but the inconsistency may stand in the printed edition and does not affect the words.",
+   "resolution": "The mismatched quotation marks of 103.5 and 103.6 are recorded and left unchanged."
+  },
+  {
+   "book": "1En",
+   "key": "103.14",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And are complained to the rulers in our tribulation, And cried out against those who devoured us, But they did not attend to our cries And would not hearken to our voice.",
+   "corrected": "And we complained to the rulers in our tribulation, And cried out against those who devoured us, But they did not attend to our cries And would not hearken to our voice. [Misprint in the digitized Charles text (are) corrected to we, as the first-person speech of 103.9-15 requires]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; 'And are complained to the rulers' is ungrammatical, and the surrounding lament (103.9-15) is spoken throughout in the first person plural, so the subject 'we' is required.",
+   "resolution": "The impossible 'are complained' has been corrected to 'we complained'."
+  },
+  {
+   "book": "1En",
+   "key": "106.8",
+   "slot": 0,
+   "kind": "english corrupt",
+   "current": "And when Methuselah heard the words of his son, he came to me to the ends of the earth; for he had heard that I was there, and he cried aloud, and I heard his voice and I came to him. And",
+   "corrected": "And when Methuselah heard the words of his son, he came to me to the ends of the earth; for he had heard that I was there, and he cried aloud, and I heard his voice and I came to him. And",
+   "status": "left uncertain, reason stated",
+   "basis": "No second witness is held for 1 Enoch; the verse ends with a dangling 'And', which shows that the following clause, in which Enoch addresses Methuselah before Methuselah answers in 106.9, has been lost in digitization; the lost words cannot be supplied from any held witness.",
+   "resolution": "The truncation of 106.8 is recorded and the text is left unchanged, because the lost clause cannot be supplied from a held witness."
+  },
+  {
+   "book": "1En",
+   "key": "108.14",
+   "slot": 0,
+   "kind": "misprint",
+   "current": "And they shall see those who were, born in darkness led into darkness, while the righteous shall be resplendent.",
+   "corrected": "And they shall see those who were born in darkness led into darkness, while the righteous shall be resplendent. [Stray comma in the digitized Charles text (were, born) removed]",
+   "status": "resolved",
+   "basis": "No second witness is held for 1 Enoch; a comma divides the verb phrase 'were born', which is impossible in the sentence, and the same phrase stands without a comma in 108.11.",
+   "resolution": "The stray comma inside 'were born' has been removed."
+  }
+ ]
+}

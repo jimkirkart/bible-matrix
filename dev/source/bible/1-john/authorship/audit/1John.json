@@ -1,0 +1,21 @@
+{
+ "book": "1John",
+ "auditor_date": "2026-12-11",
+ "findings": [
+  {
+   "severity": "major",
+   "field": "witnesses",
+   "problem": "Missing major witnesses: Polycarp, To the Philippians 7.1 (close parallel to 1 John 4:2-3), Irenaeus, Against Heresies 3.16.5 and 3.16.8 (quoting the letter as John's), and Clement of Alexandria, Stromata 2.15.66 ('the larger epistle', implying more than one). These are the earliest explicit attributions after Papias' reported use.",
+   "evidence": "witnesses[]; unresolved[0] and [1].",
+   "proposed_fix": "Add them with links and tiers."
+  },
+  {
+   "severity": "major",
+   "field": "timeline.written; timeline.read",
+   "problem": "An upper terminus available in the record's own witnesses is not applied, so the late (pseudonymous or undated) position is left open-ended: the record cites Papias' use as 'a terminus in the early second century' (composition_date.detail) but enters no numeric upper bound; the traditional position is None..None and the lanes are null. The other analysts apply comparable termini numerically: the Gospels records use Papias (to 130), the Muratorian Fragment (to 170) and Irenaeus (to 180); the Pauline records use Polycarp or Marcion (to 140) for Eph and 2Thess and Irenaeus (to 180) for the Pastorals; the Hebrews record itself uses 1 Clement (to 96). Similar evidence yields a number in those records and null here.",
+   "evidence": "Compared timeline.written.positions across Matt, Mark, Luke, Eph, 2Thess, 1Tim, Heb and this record.",
+   "proposed_fix": "Give the late position a 'to' equal to the earliest secure attestation recorded in the witnesses (stating its own date uncertainty in the label), and recompute the lane envelope; or, if the analyst holds that such termini should not be used, apply that rule to all NT records and say so in the basis."
+  }
+ ],
+ "verdict": "sound with corrections"
+}

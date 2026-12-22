@@ -1,0 +1,1718 @@
+[
+{
+"id": "2Tim.1.1a",
+"ref": "2Tim.1.1",
+"end": "2Tim.1.2",
+"heb": "Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ κατ’ ἐπαγγελίαν ζωῆς τῆς ἐν Χριστῷ Ἰησοῦ Τιμοθέῳ ἀγαπητῷ τέκνῳ",
+"gloss": "Paul, apostle of Christ Jesus through the will of God according to the promise of life which is in Christ Jesus, to Timothy beloved child",
+"claim": "Paul identifies himself as an apostle of Christ Jesus by God's will, in keeping with the promise of life in Christ Jesus, and greets Timothy, his beloved child, with grace, mercy and peace from God the Father and Christ Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Timothy",
+"ref": "2Tim.1.2",
+"note": "ἀγαπητὸν τέκνον, beloved child"
+}
+],
+"subject": [
+"god_purposes",
+"history_geography"
+],
+"form": {
+"label": "letter opening",
+"criterion": "sender-addressee-greeting formula"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"keyTerms": [
+{
+"lemma": "ἀπόστολος",
+"gloss": "apostle"
+},
+{
+"lemma": "θέλημα",
+"gloss": "will"
+},
+{
+"lemma": "ἐπαγγελία",
+"gloss": "promise"
+}
+]
+},
+{
+"id": "2Tim.1.3a",
+"ref": "2Tim.1.3",
+"end": "2Tim.1.5",
+"heb": "Χάριν ἔχω τῷ θεῷ, ᾧ λατρεύω ἀπὸ προγόνων ἐν καθαρᾷ συνειδήσει … ἵνα χαρᾶς πληρωθῶ … ἐν τῇ μάμμῃ σου Λωΐδι καὶ τῇ μητρί σου Εὐνίκῃ",
+"gloss": "I have thanks to God, whom I serve from my forebears in a clean conscience ... so that I may be filled with joy ... in your grandmother Lois and your mother Eunice",
+"claim": "Paul thanks God, whom he serves from his ancestors with a clean conscience, as he remembers Timothy constantly in prayer, longing to see him to be filled with joy, recalling his tears and his sincere faith, which dwelt first in his grandmother Lois and mother Eunice and, Paul is persuaded, in him.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Lois and Eunice",
+"ref": "2Tim.1.5",
+"note": "unhypocritical faith dwelt in them"
+},
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "2Tim.1.3",
+"note": "serves God with clean conscience"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "thanksgiving",
+"criterion": "χάριν ἔχω formula with participial clauses"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα χαρᾶς πληρωθῶ",
+"gloss": "so that I may be filled with joy",
+"class": "purpose",
+"who": "Paul (aim of longing to see Timothy)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "ἐνῴκησεν πρῶτον ἐν τῇ μάμμῃ σου Λωΐδι",
+"note": "faith dwelt first in Lois and Eunice, then in Timothy (temporal precedence)"
+},
+"links": [
+{
+"ref": "Acts.16.1",
+"type": "callback",
+"note": "Timothy's mother is mentioned (γυναικὸς Ἰουδαίας πιστῆς) though not named",
+"to": [
+"Acts.16.1a"
+]
+}
+],
+"flag": {
+"reason": "Acts 16.1 link rests on identity of Timothy's mother, not shared wording; provisional."
+},
+"keyTerms": [
+{
+"lemma": "λατρεύω",
+"gloss": "serve"
+},
+{
+"lemma": "πρόγονος",
+"gloss": "forebear"
+},
+{
+"lemma": "ἀνυπόκριτος",
+"gloss": "unhypocritical"
+},
+{
+"lemma": "μνεία",
+"gloss": "remembrance"
+}
+]
+},
+{
+"id": "2Tim.1.6a",
+"ref": "2Tim.1.6",
+"end": "2Tim.1.7",
+"heb": "ἀναμιμνῄσκω σε ἀναζωπυρεῖν τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοὶ διὰ τῆς ἐπιθέσεως τῶν χειρῶν μου· οὐ γὰρ ἔδωκεν ἡμῖν ὁ θεὸς πνεῦμα δειλίας",
+"gloss": "I remind you to rekindle the gift of God which is in you through the laying on of my hands; for God did not give us a spirit of cowardice",
+"claim": "Paul reminds Timothy to rekindle God's gift in him through the laying on of Paul's hands, for God did not give a spirit of cowardice but of power, love and self-discipline.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"humanity"
+],
+"form": {
+"label": "exhortation",
+"criterion": "first-person reminder with γάρ-ground"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.4.14",
+"type": "callback",
+"note": "χάρισμα ... ἐπιθέσεως τῶν χειρῶν (there of the eldership, here of Paul)",
+"to": [
+"1Tim.4.14a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "χάρισμα",
+"gloss": "gift"
+},
+{
+"lemma": "ἀναζωπυρέω",
+"gloss": "rekindle"
+},
+{
+"lemma": "δειλία",
+"gloss": "cowardice"
+},
+{
+"lemma": "σωφρονισμός",
+"gloss": "self-discipline"
+}
+]
+},
+{
+"id": "2Tim.1.8a",
+"ref": "2Tim.1.8",
+"end": "2Tim.1.10",
+"heb": "Μὴ οὖν ἐπαισχυνθῇς τὸ μαρτύριον τοῦ κυρίου ἡμῶν … τοῦ σώσαντος ἡμᾶς καὶ καλέσαντος κλήσει ἁγίᾳ, οὐ κατὰ τὰ ἔργα ἡμῶν ἀλλὰ κατὰ ἰδίαν πρόθεσιν καὶ χάριν",
+"gloss": "do not then be ashamed of the testimony of our Lord ... who saved us and called with a holy calling, not according to our works but according to his own purpose and grace",
+"claim": "Paul urges Timothy not to be ashamed of the Lord's testimony or of Paul his prisoner but to share suffering for the gospel by God's power; God saved and called them not by their works but by his own purpose and grace given in Christ Jesus before eternal times and now revealed through the appearing of the saviour Christ Jesus, who abolished death and brought life and incorruption to light through the gospel.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "2Tim.1.8",
+"note": "calls himself τὸν δέσμιον αὐτοῦ, his prisoner"
+}
+],
+"subject": [
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative followed by extended participial confession about God"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ κατὰ τὰ ἔργα ἡμῶν ἀλλὰ κατὰ ἰδίαν πρόθεσιν καὶ χάριν",
+"note": "God's own purpose and grace, not human works, stated as the basis of salvation"
+},
+"keyTerms": [
+{
+"lemma": "πρόθεσις",
+"gloss": "purpose"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+},
+{
+"lemma": "ἐπιφάνεια",
+"gloss": "appearing"
+},
+{
+"lemma": "ἀφθαρσία",
+"gloss": "incorruption"
+}
+]
+},
+{
+"id": "2Tim.1.11a",
+"ref": "2Tim.1.11",
+"end": "2Tim.1.12",
+"heb": "εἰς ὃ ἐτέθην ἐγὼ κῆρυξ καὶ ἀπόστολος καὶ ⸀διδάσκαλος … οἶδα γὰρ ᾧ πεπίστευκα, καὶ πέπεισμαι ὅτι δυνατός ἐστιν τὴν παραθήκην μου φυλάξαι εἰς ἐκείνην τὴν ἡμέραν",
+"gloss": "for which I was appointed herald and apostle and teacher ... for I know whom I have believed, and I am persuaded that he is able to guard my deposit until that day",
+"claim": "Paul states that he was appointed herald, apostle and teacher of the gospel, that for this reason he suffers, yet is not ashamed, because he knows whom he has trusted and is persuaded that he is able to guard what was entrusted until that day.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "letter body: self-attestation",
+"criterion": "first-person statements with δι’ ἣν αἰτίαν and γάρ"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.2.7",
+"type": "repetition",
+"note": "εἰς ὃ ἐτέθην ἐγὼ κῆρυξ καὶ ἀπόστολος",
+"to": [
+"1Tim.2.7a"
+]
+}
+],
+"divergence": "SBL marks a variant at διδάσκαλος (some manuscripts add ἐθνῶν). Unverified.",
+"ambiguity": "τὴν παραθήκην μου may be what Paul entrusted to God or what God entrusted to Paul.",
+"keyTerms": [
+{
+"lemma": "κῆρυξ",
+"gloss": "herald"
+},
+{
+"lemma": "πάσχω",
+"gloss": "suffer"
+},
+{
+"lemma": "παραθήκη",
+"gloss": "deposit"
+},
+{
+"lemma": "πείθω",
+"gloss": "persuade"
+}
+]
+},
+{
+"id": "2Tim.1.13a",
+"ref": "2Tim.1.13",
+"end": "2Tim.1.14",
+"heb": "ὑποτύπωσιν ἔχε ὑγιαινόντων λόγων ὧν παρ’ ἐμοῦ ἤκουσας … τὴν καλὴν παραθήκην φύλαξον διὰ πνεύματος ἁγίου τοῦ ἐνοικοῦντος ἐν ἡμῖν",
+"gloss": "hold a pattern of sound words which you heard from me ... guard the good deposit through the Holy Spirit who dwells in us",
+"claim": "Paul tells Timothy to hold the pattern of sound words heard from him in faith and love in Christ Jesus, and to guard the good deposit through the Holy Spirit dwelling in them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.6.20",
+"type": "repetition",
+"note": "τὴν παραθήκην φύλαξον",
+"to": [
+"1Tim.6.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ὑποτύπωσις",
+"gloss": "pattern"
+},
+{
+"lemma": "παραθήκη",
+"gloss": "deposit"
+},
+{
+"lemma": "ἐνοικέω",
+"gloss": "dwell in"
+}
+]
+},
+{
+"id": "2Tim.1.15a",
+"ref": "2Tim.1.15",
+"end": "2Tim.1.18",
+"heb": "ἀπεστράφησάν με πάντες οἱ ἐν τῇ Ἀσίᾳ, ὧν ἐστιν Φύγελος καὶ Ἑρμογένης. δῴη ἔλεος ὁ κύριος τῷ Ὀνησιφόρου οἴκῳ",
+"gloss": "all those in Asia turned away from me, of whom are Phygelus and Hermogenes. May the Lord grant mercy to the household of Onesiphorus",
+"claim": "Paul reminds Timothy that all in Asia, including Phygelus and Hermogenes, turned away from him; he prays that the Lord grant mercy to Onesiphorus's household, because Onesiphorus often refreshed him, was not ashamed of his chain, sought him diligently in Rome and found him, and served in Ephesus, and that he find mercy on that day.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Phygelus and Hermogenes",
+"ref": "2Tim.1.15",
+"note": "among all in Asia who turned away from Paul"
+},
+{
+"evaluator": "Paul",
+"of": "Onesiphorus",
+"ref": "2Tim.1.16",
+"note": "often refreshed Paul, not ashamed of his chain, sought him diligently"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "personal report with wish-prayer",
+"criterion": "second-person 'you know' report and optative δῴη wishes"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "βέλτιον σὺ γινώσκεις",
+"note": "Timothy said to know 'better' (than Paul could tell) Onesiphorus' service in Ephesus"
+},
+"metaCandidate": "Paul's Roman imprisonment; Roman province of Asia",
+"ambiguity": "ὁ κύριος ... παρὰ κυρίου in 1.18: whether both refer to the same figure is left open.",
+"keyTerms": [
+{
+"lemma": "ἀποστρέφω",
+"gloss": "turn away"
+},
+{
+"lemma": "ἔλεος",
+"gloss": "mercy"
+},
+{
+"lemma": "ἀναψύχω",
+"gloss": "refresh"
+},
+{
+"lemma": "ἅλυσις",
+"gloss": "chain"
+}
+]
+},
+{
+"id": "2Tim.2.1a",
+"ref": "2Tim.2.1",
+"end": "2Tim.2.2",
+"heb": "ἃ ἤκουσας παρ’ ἐμοῦ διὰ πολλῶν μαρτύρων, ταῦτα παράθου πιστοῖς ἀνθρώποις, οἵτινες ἱκανοὶ ἔσονται καὶ ἑτέρους διδάξαι",
+"gloss": "what you heard from me through many witnesses, these things entrust to faithful people, who will be competent to teach others also",
+"claim": "Paul tells Timothy to be strengthened in the grace in Christ Jesus and to entrust what he heard from Paul before many witnesses to faithful people able to teach others.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"keyTerms": [
+{
+"lemma": "παρατίθημι",
+"gloss": "entrust"
+},
+{
+"lemma": "μάρτυς",
+"gloss": "witness"
+},
+{
+"lemma": "ἱκανός",
+"gloss": "competent"
+}
+]
+},
+{
+"id": "2Tim.2.3a",
+"ref": "2Tim.2.3",
+"end": "2Tim.2.7",
+"heb": "συγκακοπάθησον ὡς καλὸς στρατιώτης ⸂Χριστοῦ Ἰησοῦ … ἵνα τῷ στρατολογήσαντι ἀρέσῃ … τὸν κοπιῶντα γεωργὸν δεῖ πρῶτον τῶν καρπῶν μεταλαμβάνειν",
+"gloss": "share in suffering as a good soldier of Christ Jesus ... so that he may please the one who enlisted him ... the labouring farmer must be first to partake of the fruits",
+"claim": "Paul tells Timothy to share suffering as a good soldier of Christ Jesus, using three images: a soldier avoids civilian affairs to please his commander, an athlete is crowned only if he competes lawfully, and the labouring farmer should first share in the crops; he tells Timothy to consider this, for the Lord will give understanding.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"god_nature"
+],
+"form": {
+"label": "exhortation with analogies",
+"criterion": "imperative followed by three gnomic comparisons and a promise"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα τῷ στρατολογήσαντι ἀρέσῃ",
+"gloss": "so that he may please the one who enlisted him",
+"class": "purpose",
+"who": "the soldier (in the analogy)"
+}
+],
+"priority": {
+"kind": "ranking",
+"heb": "δεῖ πρῶτον τῶν καρπῶν μεταλαμβάνειν",
+"note": "the labouring farmer has first share in the fruits"
+},
+"divergence": "SBL marks variants at 2.3 (σύ οὖν κακοπάθησον in some) and 2.7 (ὅ / ἅ; δώσει / δῴη). Unverified.",
+"keyTerms": [
+{
+"lemma": "στρατιώτης",
+"gloss": "soldier"
+},
+{
+"lemma": "ἀθλέω",
+"gloss": "compete"
+},
+{
+"lemma": "γεωργός",
+"gloss": "farmer"
+},
+{
+"lemma": "σύνεσις",
+"gloss": "understanding"
+}
+]
+},
+{
+"id": "2Tim.2.8a",
+"ref": "2Tim.2.8",
+"end": "2Tim.2.10",
+"heb": "Μνημόνευε Ἰησοῦν Χριστὸν ἐγηγερμένον ἐκ νεκρῶν, ἐκ σπέρματος Δαυίδ, κατὰ τὸ εὐαγγέλιόν μου … ἀλλὰ ὁ λόγος τοῦ θεοῦ οὐ δέδεται",
+"gloss": "remember Jesus Christ raised from the dead, from the seed of David, according to my gospel ... but the word of God is not bound",
+"claim": "Paul tells Timothy to remember Jesus Christ raised from the dead, of David's seed, according to his gospel, for which he suffers to the point of chains as a criminal, though the word of God is not bound; therefore he endures all things for the elect so that they too may obtain salvation in Christ Jesus with eternal glory.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"god_purposes"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative with relative and διὰ τοῦτο clauses"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα καὶ αὐτοὶ σωτηρίας τύχωσιν τῆς ἐν Χριστῷ Ἰησοῦ",
+"gloss": "so that they too may obtain the salvation in Christ Jesus",
+"class": "purpose",
+"who": "Paul (aim of his endurance)"
+}
+],
+"links": [
+{
+"ref": "Rom.1.3",
+"type": "formula",
+"note": "ἐκ σπέρματος Δαυίδ ... κατὰ ... (gospel summary)",
+"to": [
+"Rom.1.3a"
+]
+}
+],
+"metaCandidate": "Paul's imprisonment 'as a criminal' (κακοῦργος) under Roman custody",
+"keyTerms": [
+{
+"lemma": "ἐγείρω",
+"gloss": "raise"
+},
+{
+"lemma": "σπέρμα",
+"gloss": "seed"
+},
+{
+"lemma": "δεσμός",
+"gloss": "chain"
+},
+{
+"lemma": "ἐκλεκτός",
+"gloss": "elect"
+}
+]
+},
+{
+"id": "2Tim.2.11a",
+"ref": "2Tim.2.11",
+"end": "2Tim.2.13",
+"heb": "πιστὸς ὁ λόγος· εἰ γὰρ συναπεθάνομεν, καὶ συζήσομεν … εἰ ἀπιστοῦμεν, ἐκεῖνος πιστὸς μένει· ⸀ἀρνήσασθαι ἑαυτὸν οὐ δύναται",
+"gloss": "faithful is the word: for if we died with him, we will also live with him ... if we are faithless, that one remains faithful; he cannot deny himself",
+"claim": "Paul cites a trustworthy saying of four conditions: dying with him brings living with him, enduring brings reigning, denying him brings being denied by him, and if they are faithless he remains faithful, for he cannot deny himself.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_nature",
+"god_purposes",
+"the_text"
+],
+"form": {
+"label": "faithful saying",
+"criterion": "Faithful-saying formula πιστὸς ὁ λόγος introducing four parallel εἰ-clauses"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.1.15",
+"type": "formula",
+"note": "πιστὸς ὁ λόγος",
+"to": [
+"1Tim.1.15a"
+]
+},
+{
+"ref": "Matt.10.33",
+"type": "callback",
+"note": "ἀρνήσομαι κἀγὼ αὐτόν / κἀκεῖνος ἀρνήσεται ἡμᾶς; near-verbal, unverified",
+"to": [
+"Matt.10.32a"
+]
+}
+],
+"ambiguity": "The referent of ἐκεῖνος and the implied 'with' (συν-) is unnamed; context points to Christ Jesus (2.8, 2.10).",
+"keyTerms": [
+{
+"lemma": "συζάω",
+"gloss": "live with"
+},
+{
+"lemma": "συμβασιλεύω",
+"gloss": "reign with"
+},
+{
+"lemma": "ἀρνέομαι",
+"gloss": "deny"
+},
+{
+"lemma": "πιστός",
+"gloss": "faithful"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Tim.2.11a -> Matt.10.33: κἀκεῖνος ἀρνήσεται ἡμᾶς"
+]
+},
+{
+"id": "2Tim.2.14a",
+"ref": "2Tim.2.14",
+"end": "2Tim.2.15",
+"heb": "διαμαρτυρόμενος ἐνώπιον τοῦ ⸀κυρίου, μὴ λογομαχεῖν … σπούδασον σεαυτὸν δόκιμον παραστῆσαι τῷ θεῷ, ἐργάτην ἀνεπαίσχυντον, ὀρθοτομοῦντα τὸν λόγον τῆς ἀληθείας",
+"gloss": "solemnly charging before the Lord not to fight about words ... be diligent to present yourself approved to God, a worker unashamed, cutting straight the word of truth",
+"claim": "Paul tells Timothy to remind people of these things, charging them before the Lord not to quarrel over words, which is useless and ruins hearers, and to strive to present himself approved to God, an unashamed worker rightly handling the word of truth.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with oath-like διαμαρτυρόμενος ἐνώπιον"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"divergence": "SBL marks variants at κυρίου (others θεοῦ) and ἐπ’ οὐδέν (others εἰς οὐδέν). Unverified.",
+"flag": {
+"reason": "ὀρθοτομέω is rare; exact sense of 'cutting straight' uncertain."
+},
+"keyTerms": [
+{
+"lemma": "λογομαχέω",
+"gloss": "fight about words"
+},
+{
+"lemma": "δόκιμος",
+"gloss": "approved"
+},
+{
+"lemma": "ὀρθοτομέω",
+"gloss": "cut straight"
+},
+{
+"lemma": "λόγος",
+"gloss": "word"
+}
+]
+},
+{
+"id": "2Tim.2.16a",
+"ref": "2Tim.2.16",
+"end": "2Tim.2.18",
+"heb": "ὧν ἐστιν Ὑμέναιος καὶ Φίλητος, οἵτινες περὶ τὴν ἀλήθειαν ἠστόχησαν, ⸀λέγοντες ἀνάστασιν ἤδη γεγονέναι",
+"gloss": "of whom are Hymenaeus and Philetus, who missed the mark concerning the truth, saying that resurrection has already happened",
+"claim": "Paul tells Timothy to avoid profane empty talk, which will advance to more ungodliness and spread like gangrene; among its proponents are Hymenaeus and Philetus, who erred about the truth by saying the resurrection has already occurred and overturn some people's faith.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Hymenaeus and Philetus",
+"ref": "2Tim.2.18",
+"note": "missed the mark concerning the truth, overturn faith"
+}
+],
+"subject": [
+"humanity",
+"history_geography"
+],
+"form": {
+"label": "exhortation",
+"criterion": "imperative with γάρ-ground and naming of opponents"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας",
+"note": "comparative: they will advance further in ungodliness"
+},
+"links": [
+{
+"ref": "1Tim.1.20",
+"type": "callback",
+"note": "Ὑμέναιος named again",
+"to": [
+"1Tim.1.18a"
+]
+},
+{
+"ref": "1Tim.6.20",
+"type": "repetition",
+"note": "τὰς βεβήλους κενοφωνίας",
+"to": [
+"1Tim.6.20a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "κενοφωνία",
+"gloss": "empty talk"
+},
+{
+"lemma": "γάγγραινα",
+"gloss": "gangrene"
+},
+{
+"lemma": "ἀστοχέω",
+"gloss": "miss the mark"
+},
+{
+"lemma": "ἀνάστασις",
+"gloss": "resurrection"
+}
+]
+},
+{
+"id": "2Tim.2.19a",
+"ref": "2Tim.2.19",
+"end": "2Tim.2.19",
+"heb": "ὁ μέντοι στερεὸς θεμέλιος τοῦ θεοῦ ἕστηκεν, ἔχων τὴν σφραγῖδα ταύτην· Ἔγνω κύριος τοὺς ὄντας αὐτοῦ, καί· Ἀποστήτω ἀπὸ ἀδικίας πᾶς ὁ ὀνομάζων τὸ ὄνομα κυρίου",
+"gloss": "nevertheless the firm foundation of God stands, having this seal: the Lord knew those who are his, and: let everyone who names the name of the Lord depart from unrighteousness",
+"claim": "Paul states that God's firm foundation stands, bearing a seal with two inscriptions: that the Lord knows those who are his, and that everyone naming the Lord's name must turn away from wrongdoing.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"god_nature"
+],
+"form": {
+"label": "assertion with quoted inscriptions",
+"criterion": "declarative with two quoted sayings introduced by καί"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "Num.16.5",
+"type": "quotation",
+"note": "וְיֹדַע יְהוָה אֶת־אֲשֶׁר־לוֹ; Greek wording agrees closely with the Greek OT (ἔγνω ὁ θεὸς τοὺς ὄντας αὐτοῦ) except κύριος; unverified",
+"to": [
+"Num.16.4a"
+]
+},
+{
+"ref": "Isa.52.11",
+"type": "callback",
+"note": "ἀπόστητε / Ἀποστήτω; second saying not a verbatim OT text; neither Hebrew nor Greek OT exactly; unverified",
+"to": [
+"Isa.52.11a"
+]
+}
+],
+"flag": {
+"reason": "Sources of both sayings identified from memory; second saying has no exact OT match; unverified."
+},
+"keyTerms": [
+{
+"lemma": "θεμέλιος",
+"gloss": "foundation"
+},
+{
+"lemma": "σφραγίς",
+"gloss": "seal"
+},
+{
+"lemma": "γινώσκω",
+"gloss": "know"
+},
+{
+"lemma": "ἀδικία",
+"gloss": "unrighteousness"
+}
+],
+"_mechanical_candidates": [
+"link_words_in_neither: 2Tim.2.19a -> Isa.52.11: ἀπόστητε",
+"link_words_not_in_target: 2Tim.2.19a -> Num.16.5: ἔγνω ὁ θεὸς τοὺς ὄντας αὐτοῦ",
+"link_words_not_in_target: 2Tim.2.19a -> Num.16.5: κύριος",
+"link_words_not_in_target: 2Tim.2.19a -> Isa.52.11: Ἀποστήτω"
+]
+},
+{
+"id": "2Tim.2.20a",
+"ref": "2Tim.2.20",
+"end": "2Tim.2.21",
+"heb": "Ἐν μεγάλῃ δὲ οἰκίᾳ οὐκ ἔστιν μόνον σκεύη χρυσᾶ καὶ ἀργυρᾶ ἀλλὰ καὶ ξύλινα καὶ ὀστράκινα, καὶ ἃ μὲν εἰς τιμὴν ἃ δὲ εἰς ἀτιμίαν",
+"gloss": "in a great house there are not only vessels of gold and silver but also of wood and clay, and some for honour, some for dishonour",
+"claim": "Paul uses the image of a great house with vessels of gold, silver, wood and clay, some for honourable and some for dishonourable use, and states that one who cleanses himself from these will be a vessel for honour, sanctified, useful to the master, prepared for every good work.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity"
+],
+"form": {
+"label": "analogy",
+"criterion": "image of household vessels followed by conditional application"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "ἃ μὲν εἰς τιμὴν ἃ δὲ εἰς ἀτιμίαν",
+"note": "vessels graded for honour and dishonour [Recorded by the reader as a gradation; normalized to the text's own ranking.]"
+},
+"ambiguity": "ἀπὸ τούτων ('from these') does not name its referent: the dishonourable vessels or the false teachers.",
+"keyTerms": [
+{
+"lemma": "σκεῦος",
+"gloss": "vessel"
+},
+{
+"lemma": "τιμή",
+"gloss": "honour"
+},
+{
+"lemma": "ἐκκαθαίρω",
+"gloss": "cleanse"
+},
+{
+"lemma": "εὔχρηστος",
+"gloss": "useful"
+}
+]
+},
+{
+"id": "2Tim.2.22a",
+"ref": "2Tim.2.22",
+"end": "2Tim.2.23",
+"heb": "τὰς δὲ νεωτερικὰς ἐπιθυμίας φεῦγε, δίωκε δὲ δικαιοσύνην, πίστιν, ἀγάπην, εἰρήνην",
+"gloss": "flee youthful desires, pursue righteousness, faith, love, peace",
+"claim": "Paul tells Timothy to flee youthful desires and pursue righteousness, faith, love and peace with those who call on the Lord from a pure heart, and to refuse foolish, ignorant disputes, knowing they breed quarrels.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"law"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.6.11",
+"type": "repetition",
+"note": "φεῦγε· δίωκε δὲ δικαιοσύνην",
+"to": [
+"1Tim.6.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "ἐπιθυμία",
+"gloss": "desire"
+},
+{
+"lemma": "φεύγω",
+"gloss": "flee"
+},
+{
+"lemma": "διώκω",
+"gloss": "pursue"
+},
+{
+"lemma": "ζήτησις",
+"gloss": "dispute"
+}
+]
+},
+{
+"id": "2Tim.2.24a",
+"ref": "2Tim.2.24",
+"end": "2Tim.2.26",
+"heb": "δοῦλον δὲ κυρίου οὐ δεῖ μάχεσθαι … μήποτε ⸀δώῃ αὐτοῖς ὁ θεὸς μετάνοιαν εἰς ἐπίγνωσιν ἀληθείας, καὶ ἀνανήψωσιν ἐκ τῆς τοῦ διαβόλου παγίδος",
+"gloss": "the Lord's slave must not fight ... perhaps God may give them repentance unto knowledge of truth, and they may come to their senses from the devil's snare",
+"claim": "Paul states that the Lord's servant must not quarrel but be kind to all, able to teach, patient, correcting opponents with gentleness, in case God grants them repentance leading to knowledge of the truth and they recover from the devil's snare, having been captured by him for his will.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_purposes",
+"reality",
+"humanity"
+],
+"form": {
+"label": "letter body: instruction",
+"criterion": "δεῖ statement with μήποτε clause"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "other",
+"heb": "μήποτε ⸀δώῃ αὐτοῖς ὁ θεὸς μετάνοιαν",
+"gloss": "in case God may give them repentance",
+"class": "purpose",
+"who": "the Lord's servant (hoped outcome of gentle correction)"
+}
+],
+"divergence": "SBL marks a variant δώῃ (others δῷ). Unverified.",
+"ambiguity": "In 2.26 αὐτοῦ and ἐκείνου may both refer to the devil, or one to God (or the servant).",
+"keyTerms": [
+{
+"lemma": "δοῦλος",
+"gloss": "slave"
+},
+{
+"lemma": "μετάνοια",
+"gloss": "repentance"
+},
+{
+"lemma": "παγίς",
+"gloss": "snare"
+},
+{
+"lemma": "διάβολος",
+"gloss": "devil"
+}
+]
+},
+{
+"id": "2Tim.3.1a",
+"ref": "2Tim.3.1",
+"end": "2Tim.3.5",
+"heb": "ἐν ἐσχάταις ἡμέραις ἐνστήσονται καιροὶ χαλεποί· ἔσονται γὰρ οἱ ἄνθρωποι φίλαυτοι, φιλάργυροι … φιλήδονοι μᾶλλον ἢ φιλόθεοι, ἔχοντες μόρφωσιν εὐσεβείας τὴν δὲ δύναμιν αὐτῆς ἠρνημένοι",
+"gloss": "in last days difficult times will come; for people will be self-loving, money-loving ... pleasure-loving rather than God-loving, having a form of godliness but having denied its power",
+"claim": "Paul tells Timothy that in the last days difficult times will come, when people will be marked by a long list of vices, lovers of pleasure rather than lovers of God, having a form of godliness but denying its power; Timothy is to turn away from such people.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "predictive vice list",
+"criterion": "future indicatives with an extended asyndetic catalogue of adjectives"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "φιλήδονοι μᾶλλον ἢ φιλόθεοι",
+"note": "pleasure loved more than God"
+},
+"keyTerms": [
+{
+"lemma": "ἔσχατος",
+"gloss": "last"
+},
+{
+"lemma": "φίλαυτος",
+"gloss": "self-loving"
+},
+{
+"lemma": "φιλήδονος",
+"gloss": "pleasure-loving"
+},
+{
+"lemma": "μόρφωσις",
+"gloss": "form"
+}
+]
+},
+{
+"id": "2Tim.3.6a",
+"ref": "2Tim.3.6",
+"end": "2Tim.3.9",
+"heb": "ὃν τρόπον δὲ Ἰάννης καὶ Ἰαμβρῆς ἀντέστησαν Μωϋσεῖ, οὕτως καὶ οὗτοι ἀνθίστανται τῇ ἀληθείᾳ",
+"gloss": "just as Jannes and Jambres opposed Moses, so these also oppose the truth",
+"claim": "Paul states that some of these creep into households and capture weak women burdened with sins, always learning but never able to reach knowledge of truth; as Jannes and Jambres opposed Moses, so these oppose the truth, corrupt in mind and disqualified in faith, but they will not advance further, for their folly will become plain as theirs did.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "the opponents",
+"ref": "2Tim.3.8",
+"note": "men corrupted in mind, disqualified concerning the faith"
+},
+{
+"evaluator": "Paul",
+"of": "Jannes and Jambres",
+"ref": "2Tim.3.8",
+"note": "opposed Moses; their folly became evident"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "letter body: assertion with historical comparison",
+"criterion": "ὃν τρόπον ... οὕτως comparison with prediction"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "οὐ προκόψουσιν ἐπὶ πλεῖον",
+"note": "comparative: they will not advance further"
+},
+"links": [
+{
+"ref": "Exod.7.11",
+"type": "back_reference",
+"note": "opposition to Moses by Egyptian magicians (חַרְטֻמֵּי מִצְרַיִם); the names Jannes and Jambres do not occur in Exodus",
+"to": [
+"Exod.7.10a"
+]
+}
+],
+"metaCandidate": "Jannes and Jambres tradition outside the OT (Damascus Document CD 5.18-19; Pliny, Natural History 30.11)",
+"flag": {
+"reason": "Identification of the Exodus episode is inferred; names come from extra-biblical tradition not in the Hebrew text."
+},
+"keyTerms": [
+{
+"lemma": "ἀνθίστημι",
+"gloss": "oppose"
+},
+{
+"lemma": "ἐπίγνωσις",
+"gloss": "knowledge"
+},
+{
+"lemma": "ἄνοια",
+"gloss": "folly"
+},
+{
+"lemma": "ἀδόκιμος",
+"gloss": "disqualified"
+}
+]
+},
+{
+"id": "2Tim.3.10a",
+"ref": "2Tim.3.10",
+"end": "2Tim.3.11",
+"heb": "οἷά μοι ἐγένετο ἐν Ἀντιοχείᾳ, ἐν Ἰκονίῳ, ἐν Λύστροις, οἵους διωγμοὺς ὑπήνεγκα· καὶ ἐκ πάντων με ἐρρύσατο ὁ κύριος",
+"gloss": "such things as happened to me in Antioch, in Iconium, in Lystra, what persecutions I endured; and out of all the Lord rescued me",
+"claim": "Paul reminds Timothy that he has followed Paul's teaching, conduct, purpose, faith, patience, love, endurance, persecutions and sufferings at Antioch, Iconium and Lystra, which Paul endured, and that the Lord rescued him from all of them.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"god_nature"
+],
+"form": {
+"label": "personal reminder",
+"criterion": "second-person aorist with catalogue of datives and toponyms"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "Acts.14.19",
+"type": "callback",
+"note": "Ἀντιοχείας καὶ Ἰκονίου ... Λύστροις: same three place names in the persecution narrative",
+"to": [
+"Acts.14.19a"
+]
+}
+],
+"metaCandidate": "Antioch (Pisidia), Iconium, Lystra: cities of Roman Galatia",
+"keyTerms": [
+{
+"lemma": "διωγμός",
+"gloss": "persecution"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+},
+{
+"lemma": "παρακολουθέω",
+"gloss": "follow closely"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Tim.3.10a -> Acts.14.19: Λύστροις"
+]
+},
+{
+"id": "2Tim.3.12a",
+"ref": "2Tim.3.12",
+"end": "2Tim.3.13",
+"heb": "πάντες δὲ οἱ θέλοντες ⸂ζῆν εὐσεβῶς⸃ ἐν Χριστῷ Ἰησοῦ διωχθήσονται· πονηροὶ δὲ ἄνθρωποι καὶ γόητες προκόψουσιν ἐπὶ τὸ χεῖρον",
+"gloss": "all who wish to live godly in Christ Jesus will be persecuted; but evil people and impostors will advance to the worse",
+"claim": "Paul states that all who want to live godly in Christ Jesus will be persecuted, while evil people and impostors will go from bad to worse, deceiving and being deceived.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "evil people and impostors",
+"ref": "2Tim.3.13",
+"note": "deceiving and deceived"
+}
+],
+"subject": [
+"humanity"
+],
+"form": {
+"label": "letter body: general assertion",
+"criterion": "future indicatives with universal subjects"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "προκόψουσιν ἐπὶ τὸ χεῖρον",
+"note": "comparative: advance to the worse"
+},
+"keyTerms": [
+{
+"lemma": "διώκω",
+"gloss": "persecute"
+},
+{
+"lemma": "γόης",
+"gloss": "impostor"
+},
+{
+"lemma": "πλανάω",
+"gloss": "deceive"
+}
+]
+},
+{
+"id": "2Tim.3.14a",
+"ref": "2Tim.3.14",
+"end": "2Tim.3.15",
+"heb": "ὅτι ἀπὸ βρέφους ⸀ἱερὰ γράμματα οἶδας, τὰ δυνάμενά σε σοφίσαι εἰς σωτηρίαν διὰ πίστεως τῆς ἐν Χριστῷ Ἰησοῦ",
+"gloss": "that from infancy you have known sacred writings, which are able to make you wise for salvation through faith in Christ Jesus",
+"claim": "Paul tells Timothy to remain in what he learned and was convinced of, knowing from whom he learned it and that from infancy he has known the sacred writings, which can make him wise for salvation through faith in Christ Jesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text"
+],
+"form": {
+"label": "exhortation",
+"criterion": "second-person imperatives addressed to the letter recipient with ὅτι content clause"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"divergence": "SBL marks variants at τίνων (others τίνος, singular) and ἱερά (others τὰ ἱερά). Unverified.",
+"ambiguity": "The 'sacred writings' are not enumerated.",
+"keyTerms": [
+{
+"lemma": "ἱερός",
+"gloss": "sacred"
+},
+{
+"lemma": "γράμμα",
+"gloss": "writing"
+},
+{
+"lemma": "σοφίζω",
+"gloss": "make wise"
+},
+{
+"lemma": "σωτηρία",
+"gloss": "salvation"
+}
+]
+},
+{
+"id": "2Tim.3.16a",
+"ref": "2Tim.3.16",
+"end": "2Tim.3.17",
+"heb": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν, πρὸς ⸀ἐλεγμόν, πρὸς ἐπανόρθωσιν, πρὸς παιδείαν τὴν ἐν δικαιοσύνῃ, ἵνα ἄρτιος ᾖ ὁ τοῦ θεοῦ ἄνθρωπος",
+"gloss": "every scripture is God-breathed and profitable for teaching, for reproof, for correction, for training in righteousness, so that the man of God may be complete",
+"claim": "Paul states that all scripture is God-breathed and useful for teaching, reproof, correction and training in righteousness, so that the person of God may be complete, equipped for every good work.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"god_purposes"
+],
+"form": {
+"label": "letter body: assertion about scripture",
+"criterion": "verbless predication with πρός-series and ἵνα clause"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα ἄρτιος ᾖ ὁ τοῦ θεοῦ ἄνθρωπος",
+"gloss": "so that the man of God may be complete",
+"class": "purpose",
+"who": "scripture's function (as Paul states it)"
+}
+],
+"ambiguity": "Whether θεόπνευστος is attributive ('every God-breathed scripture is also profitable') or predicative is not marked; πᾶσα may mean 'every' or 'all'.",
+"flag": {
+"reason": "θεόπνευστος is a rare compound (NT hapax); syntactic construal uncertain."
+},
+"keyTerms": [
+{
+"lemma": "γραφή",
+"gloss": "scripture"
+},
+{
+"lemma": "θεόπνευστος",
+"gloss": "God-breathed"
+},
+{
+"lemma": "ὠφέλιμος",
+"gloss": "profitable"
+},
+{
+"lemma": "ἐξαρτίζω",
+"gloss": "equip"
+}
+]
+},
+{
+"id": "2Tim.4.1a",
+"ref": "2Tim.4.1",
+"end": "2Tim.4.2",
+"heb": "Διαμαρτύρομαι ἐνώπιον τοῦ θεοῦ καὶ ⸂Χριστοῦ Ἰησοῦ⸃, τοῦ μέλλοντος κρίνειν ζῶντας καὶ νεκρούς … κήρυξον τὸν λόγον",
+"gloss": "I solemnly charge before God and Christ Jesus, who is about to judge living and dead ... proclaim the word",
+"claim": "Paul solemnly charges Timothy before God and Christ Jesus, who is to judge the living and the dead, by his appearing and kingdom, to proclaim the word, be ready in season and out of season, reprove, rebuke and exhort with all patience and teaching.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"god_purposes",
+"the_text",
+"law"
+],
+"form": {
+"label": "solemn charge",
+"criterion": "διαμαρτύρομαι ἐνώπιον oath-formula with aorist imperatives"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"divergence": "SBL marks variants: some manuscripts add οὖν ἐγώ and read κατά for καί before τὴν ἐπιφάνειαν. Unverified.",
+"keyTerms": [
+{
+"lemma": "διαμαρτύρομαι",
+"gloss": "solemnly charge"
+},
+{
+"lemma": "κρίνω",
+"gloss": "judge"
+},
+{
+"lemma": "κηρύσσω",
+"gloss": "proclaim"
+},
+{
+"lemma": "βασιλεία",
+"gloss": "kingdom"
+}
+]
+},
+{
+"id": "2Tim.4.3a",
+"ref": "2Tim.4.3",
+"end": "2Tim.4.5",
+"heb": "ἔσται γὰρ καιρὸς ὅτε τῆς ὑγιαινούσης διδασκαλίας οὐκ ἀνέξονται … ἐπὶ δὲ τοὺς μύθους ἐκτραπήσονται",
+"gloss": "for there will be a time when they will not endure sound teaching ... and will turn aside to myths",
+"claim": "Paul tells Timothy that a time will come when people will not tolerate sound teaching but, itching to hear, will gather teachers to suit their desires and turn from the truth to myths; Timothy is to be sober, endure hardship, do the work of an evangelist and fulfil his ministry.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"humanity",
+"the_text"
+],
+"form": {
+"label": "prediction with exhortation",
+"criterion": "future indicatives followed by second-person imperatives"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"keyTerms": [
+{
+"lemma": "ὑγιαίνω",
+"gloss": "be sound"
+},
+{
+"lemma": "μῦθος",
+"gloss": "myth"
+},
+{
+"lemma": "εὐαγγελιστής",
+"gloss": "evangelist"
+},
+{
+"lemma": "διακονία",
+"gloss": "ministry"
+}
+]
+},
+{
+"id": "2Tim.4.6a",
+"ref": "2Tim.4.6",
+"end": "2Tim.4.8",
+"heb": "Ἐγὼ γὰρ ἤδη σπένδομαι … τὸν ⸂καλὸν ἀγῶνα⸃ ἠγώνισμαι, τὸν δρόμον τετέλεκα, τὴν πίστιν τετήρηκα· λοιπὸν ἀπόκειταί μοι ὁ τῆς δικαιοσύνης στέφανος",
+"gloss": "for I am already being poured out ... I have fought the good fight, I have finished the course, I have kept the faith; henceforth there is laid up for me the crown of righteousness",
+"claim": "Paul states that he is already being poured out as an offering and his departure is near; he has fought the good fight, finished the race and kept the faith, and the crown of righteousness is laid up for him, which the Lord, the righteous judge, will give him on that day, and to all who have loved his appearing.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Paul",
+"ref": "2Tim.4.7",
+"note": "has fought the good fight, finished the course, kept the faith"
+},
+{
+"evaluator": "Paul",
+"of": "the Lord",
+"ref": "2Tim.4.8",
+"note": "ὁ δίκαιος κριτής, the righteous judge"
+}
+],
+"subject": [
+"history_geography",
+"god_nature",
+"god_purposes"
+],
+"form": {
+"label": "personal testimony",
+"criterion": "first-person perfects with future promise"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "1Tim.6.12",
+"type": "repetition",
+"note": "τὸν καλὸν ἀγῶνα (ἀγωνίζου / ἠγώνισμαι)",
+"to": [
+"1Tim.6.11a"
+]
+}
+],
+"keyTerms": [
+{
+"lemma": "σπένδω",
+"gloss": "pour out as libation"
+},
+{
+"lemma": "ἀνάλυσις",
+"gloss": "departure"
+},
+{
+"lemma": "στέφανος",
+"gloss": "crown"
+},
+{
+"lemma": "κριτής",
+"gloss": "judge"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Tim.4.6a -> 1Tim.6.12: ἠγώνισμαι"
+]
+},
+{
+"id": "2Tim.4.9a",
+"ref": "2Tim.4.9",
+"end": "2Tim.4.12",
+"heb": "Δημᾶς γάρ με ⸀ἐγκατέλιπεν ἀγαπήσας τὸν νῦν αἰῶνα … Λουκᾶς ἐστιν μόνος μετ’ ἐμοῦ. Μᾶρκον ἀναλαβὼν ἄγε μετὰ σεαυτοῦ",
+"gloss": "for Demas forsook me, having loved the present age ... Luke alone is with me. Taking Mark, bring him with you",
+"claim": "Paul asks Timothy to come quickly, because Demas has deserted him for love of the present age and gone to Thessalonica, Crescens to Galatia, Titus to Dalmatia; only Luke is with him; Timothy should bring Mark, who is useful for service; Paul has sent Tychicus to Ephesus.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Demas",
+"ref": "2Tim.4.10",
+"note": "forsook Paul, having loved the present age"
+},
+{
+"evaluator": "Paul",
+"of": "Mark",
+"ref": "2Tim.4.11",
+"note": "useful to Paul for service"
+}
+],
+"subject": [
+"history_geography",
+"humanity"
+],
+"form": {
+"label": "personal notes",
+"criterion": "imperative with γάρ-grounds and itinerary of named persons"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "Col.4.14",
+"type": "callback",
+"note": "Λουκᾶς ... καὶ Δημᾶς named together",
+"to": [
+"Col.4.14a"
+]
+},
+{
+"ref": "Titus.3.12",
+"type": "callback",
+"note": "Τυχικόν named as envoy",
+"to": [
+"Titus.3.12a"
+]
+}
+],
+"divergence": "SBL marks a variant at ἐγκατέλιπεν; some manuscripts read Γαλλίαν (Gaul) for Γαλατίαν. Unverified.",
+"metaCandidate": "Thessalonica, Galatia, Dalmatia, Ephesus: Roman provinces/cities",
+"flag": {
+"reason": "Γαλλίαν variant noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "ἐγκαταλείπω",
+"gloss": "forsake"
+},
+{
+"lemma": "αἰών",
+"gloss": "age"
+},
+{
+"lemma": "εὔχρηστος",
+"gloss": "useful"
+}
+]
+},
+{
+"id": "2Tim.4.13a",
+"ref": "2Tim.4.13",
+"end": "2Tim.4.13",
+"heb": "τὸν φαιλόνην, ὃν ⸀ἀπέλιπον ἐν Τρῳάδι παρὰ Κάρπῳ, ἐρχόμενος φέρε, καὶ τὰ βιβλία, μάλιστα τὰς μεμβράνας",
+"gloss": "the cloak, which I left in Troas with Carpus, bring when you come, and the books, especially the parchments",
+"claim": "Paul asks Timothy to bring the cloak he left with Carpus at Troas, and the books, especially the parchments.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"the_text",
+"history_geography"
+],
+"form": {
+"label": "personal request",
+"criterion": "imperative with object list"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"priority": {
+"kind": "ranking",
+"heb": "μάλιστα τὰς μεμβράνας",
+"note": "the parchments singled out 'especially' among the books"
+},
+"metaCandidate": "Troas; 1st-century parchment notebooks (membranae) and book culture",
+"ambiguity": "The contents of the books and parchments are not stated.",
+"keyTerms": [
+{
+"lemma": "βιβλίον",
+"gloss": "book, scroll"
+},
+{
+"lemma": "μεμβράνα",
+"gloss": "parchment"
+},
+{
+"lemma": "φαιλόνης",
+"gloss": "cloak"
+}
+]
+},
+{
+"id": "2Tim.4.14a",
+"ref": "2Tim.4.14",
+"end": "2Tim.4.15",
+"heb": "Ἀλέξανδρος ὁ χαλκεὺς πολλά μοι κακὰ ἐνεδείξατο— ⸀ἀποδώσει αὐτῷ ὁ κύριος κατὰ τὰ ἔργα αὐτοῦ",
+"gloss": "Alexander the coppersmith showed me many evils — the Lord will repay him according to his works",
+"claim": "Paul states that Alexander the coppersmith did him much harm, that the Lord will repay him according to his deeds, and warns Timothy to guard against him because he strongly opposed their words.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"evaluations": [
+{
+"evaluator": "Paul",
+"of": "Alexander the coppersmith",
+"ref": "2Tim.4.14",
+"note": "did Paul many evils; greatly opposed our words"
+}
+],
+"subject": [
+"humanity",
+"god_purposes"
+],
+"form": {
+"label": "personal warning",
+"criterion": "report with parenthetical future and imperative"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "Ps.62.13",
+"type": "formula",
+"note": "ἀποδώσει ... κατὰ τὰ ἔργα αὐτοῦ recalls תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ (Greek OT ἀποδώσεις ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ); closer to the Greek OT; unverified",
+"to": [
+"Ps.62.12a"
+]
+},
+{
+"ref": "1Tim.1.20",
+"type": "callback",
+"note": "the name Ἀλέξανδρος; identity not stated",
+"to": [
+"1Tim.1.18a"
+]
+}
+],
+"divergence": "SBL marks variant ἀποδώσει (future); others read ἀποδῴη (optative wish). Unverified.",
+"flag": {
+"reason": "Formula link and variant noted from memory; unverified."
+},
+"keyTerms": [
+{
+"lemma": "χαλκεύς",
+"gloss": "coppersmith"
+},
+{
+"lemma": "ἀποδίδωμι",
+"gloss": "repay"
+},
+{
+"lemma": "ἔργον",
+"gloss": "work"
+}
+],
+"_mechanical_candidates": [
+"link_words_not_in_target: 2Tim.4.14a -> Ps.62.13: ἀποδώσει",
+"link_words_not_in_target: 2Tim.4.14a -> Ps.62.13: κατὰ τὰ ἔργα αὐτοῦ",
+"link_words_not_in_target: 2Tim.4.14a -> Ps.62.13: ἀποδώσεις ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ"
+]
+},
+{
+"id": "2Tim.4.16a",
+"ref": "2Tim.4.16",
+"end": "2Tim.4.18",
+"heb": "ὁ δὲ κύριός μοι παρέστη καὶ ἐνεδυνάμωσέν με, ἵνα δι’ ἐμοῦ τὸ κήρυγμα πληροφορηθῇ καὶ ⸀ἀκούσωσιν πάντα τὰ ἔθνη, καὶ ἐρρύσθην ἐκ στόματος λέοντος",
+"gloss": "but the Lord stood by me and strengthened me, so that through me the proclamation might be fully accomplished and all the nations might hear, and I was rescued out of a lion's mouth",
+"claim": "Paul reports that at his first defence no one stood with him but all deserted him (may it not be counted against them), but the Lord stood by and strengthened him so that the proclamation might be fulfilled through him and all nations hear, and he was rescued from the lion's mouth; the Lord will rescue him from every evil deed and save him into his heavenly kingdom, to whom be glory forever.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography",
+"god_purposes",
+"god_nature"
+],
+"form": {
+"label": "personal report with doxology",
+"criterion": "first-person aorist narration, future confidence and doxology"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"purposes": [
+{
+"marker": "hina",
+"heb": "ἵνα δι’ ἐμοῦ τὸ κήρυγμα πληροφορηθῇ καὶ ⸀ἀκούσωσιν πάντα τὰ ἔθνη",
+"gloss": "so that through me the proclamation might be fulfilled and all the nations might hear",
+"class": "purpose",
+"who": "the Lord (why he stood by Paul)"
+}
+],
+"metaCandidate": "Paul's 'first defence' (πρώτη ἀπολογία) before a Roman court",
+"ambiguity": "'The lion's mouth' is not explained; it may be figurative.",
+"keyTerms": [
+{
+"lemma": "ἀπολογία",
+"gloss": "defence"
+},
+{
+"lemma": "παρίστημι",
+"gloss": "stand by"
+},
+{
+"lemma": "κήρυγμα",
+"gloss": "proclamation"
+},
+{
+"lemma": "ῥύομαι",
+"gloss": "rescue"
+}
+]
+},
+{
+"id": "2Tim.4.19a",
+"ref": "2Tim.4.19",
+"end": "2Tim.4.22",
+"heb": "Ἄσπασαι Πρίσκαν καὶ Ἀκύλαν καὶ τὸν Ὀνησιφόρου οἶκον. Ἔραστος ἔμεινεν ἐν Κορίνθῳ, Τρόφιμον δὲ ⸀ἀπέλιπον ἐν Μιλήτῳ ἀσθενοῦντα",
+"gloss": "greet Prisca and Aquila and the household of Onesiphorus. Erastus remained in Corinth, but Trophimus I left in Miletus sick",
+"claim": "Paul sends greetings to Prisca, Aquila and Onesiphorus's household, reports that Erastus stayed in Corinth and Trophimus was left ill at Miletus, urges Timothy to come before winter, conveys greetings from Eubulus, Pudens, Linus, Claudia and all the brothers, and closes with a blessing and grace wish.",
+"speaker": {
+"type": "apostle",
+"name": "Paul",
+"mediator": null
+},
+"addressee": "Timothy",
+"subject": [
+"history_geography"
+],
+"form": {
+"label": "letter closing",
+"criterion": "greetings formula ἄσπασαι / ἀσπάζεται and closing grace"
+},
+"setting": "Letter of Paul, a prisoner in chains (2Tim.1.8, 1.16, 2.9) who expects his departure (4.6), to Timothy; Onesiphorus sought him out in Rome (1.17).",
+"links": [
+{
+"ref": "Acts.18.2",
+"type": "callback",
+"note": "Ἀκύλαν ... Πρίσκιλλαν named together",
+"to": [
+"Acts.18.1a"
+]
+},
+{
+"ref": "2Tim.1.16",
+"type": "repetition",
+"note": "τῷ Ὀνησιφόρου οἴκῳ",
+"to": [
+"2Tim.1.15a"
+]
+}
+],
+"divergence": "SBL marks variants at 4.22 (Ἰησοῦς Χριστός added; ὑμῶν vs σοῦ; ἀμήν). Unverified.",
+"metaCandidate": "Erastus inscription at Corinth (aedile); Corinth and Miletus",
+"keyTerms": [
+{
+"lemma": "ἀσπάζομαι",
+"gloss": "greet"
+},
+{
+"lemma": "χειμών",
+"gloss": "winter"
+},
+{
+"lemma": "χάρις",
+"gloss": "grace"
+}
+]
+}
+]

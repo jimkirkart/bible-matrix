@@ -1,0 +1,179 @@
+{
+ "unit": "Sir-01",
+ "ops": [
+  {
+   "op": "set",
+   "id": "Sir.2.18a",
+   "field": "priority",
+   "value": null,
+   "reason": "'εἰς χεῖρας Κυρίου καὶ οὐκ εἰς χεῖρας ἀνθρώπων' is a plain 'not X but Y' contrast with no comparative or superlative wording, so it is not a ranking."
+  },
+  {
+   "op": "set",
+   "id": "Sir.2.18a",
+   "field": "ambiguity",
+   "value": "The first-person plural 'ἐμπεσούμεθα' is not assigned to a speaker by the text: it may be the teacher speaking with his hearers or the words of 'οἱ φοβούμενοι Κύριον' of 2.17.",
+   "reason": "The entry assigned the 'we' of 2.18 to the teacher without disclosing that the text may give these words to the God-fearers of 2.17."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.2.18a",
+   "ref": "2Sam.24.14",
+   "note": "'ἐμπεσούμεθα εἰς χεῖρας Κυρίου καὶ οὐκ εἰς χεῖρας ἀνθρώπων' ~ LXX 2 Kgdms 24:14 'ἐμπεσοῦμαι δὴ εἰς χεῖρας Κυρίου … εἰς δὲ χεῖρας ἀνθρώπου οὐ μὴ ἐμπέσω' (Brenton's Septuagint), David's choice; shared root. MT reads 'נִפְּלָה־נָּא בְיַד־יְהוָה … וּבְיַד־אָדָם אַל־אֶפֹּלָה'.",
+   "reason": "The note's Greek stands in the Septuagint, not in the Hebrew verse the matrix displays, and it gave the forms loosely; the note now quotes Brenton's printed text (which reads 'εἰς χεῖρας Κυρίου', not 'ἐν χειρὶ') and the MT."
+  },
+  {
+   "op": "set",
+   "id": "Sir.1.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν' states the origin of wisdom; 'beginning' is not a comparative or superlative and sets nothing above anything else."
+  },
+  {
+   "op": "set",
+   "id": "Sir.10.12a",
+   "field": "priority",
+   "value": null,
+   "reason": "'ἀρχὴ ὑπερηφανίας' states the origin of pride; 'beginning' is not a comparative or superlative and ranks nothing."
+  },
+  {
+   "op": "set",
+   "id": "Sir.6.14a",
+   "field": "priority",
+   "value": null,
+   "reason": "'φίλου πιστοῦ οὐκ ἔστιν ἀντάλλαγμα' says nothing can be exchanged for a faithful friend; it has no comparative or superlative, and the note's 'exceeds any weight' was the analyst's addition."
+  },
+  {
+   "op": "set",
+   "id": "Sir.3.8a",
+   "field": "purposes",
+   "value": [
+    {
+     "marker": "hina",
+     "heb": "ἵνα ἐπέλθῃ σοι εὐλογία παρʼ αὐτοῦ",
+     "gloss": "so that blessing may come upon you from him",
+     "class": "purpose",
+     "who": "the pupil's"
+    }
+   ],
+   "reason": "3.8 has a regular 'ἵνα ἐπέλθῃ σοι εὐλογία'; the marker is 'hina', as at 1.30, 2.3 and 7.32."
+  },
+  {
+   "op": "set",
+   "id": "Sir.3.8a",
+   "field": "flag",
+   "value": {
+    "reason": "Internal '(10)' in 3.8."
+   },
+   "reason": "The statement that this ἵνα is not in the markers file was wrong for a regular ἵνα and is removed; the OCR note is kept."
+  },
+  {
+   "op": "set",
+   "id": "Sir.6.18a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: παιδίαν (6.18) for παιδείαν, broken words 'πο λιῶν εὑρ ήσεις σος φίαν', σπείρφφν (6.19); internal '(20)'. In 6.20 the file reads 'ταχεῖά' ('swift'); the claim follows 'τραχεῖά' ('harsh'), the reading of Brenton's Septuagint, taking the file's form as an OCR fault."
+   },
+   "reason": "The claim's 'very harsh' depends on reading τραχεῖά where the file prints ταχεῖά, and that dependence was not flagged."
+  },
+  {
+   "op": "set",
+   "id": "Sir.6.23a",
+   "field": "claim",
+   "value": "The teacher urges the pupil to accept his counsel, put his feet in wisdom's fetters and his neck in her collar, carry her and keep her ways, for at the end he will find her rest; her fetters will become a strong shelter for him and her collars a robe of glory, for a golden ornament is upon her and her bonds are a blue cord; he will put her on as a robe of glory and set her on himself as a crown of rejoicing.",
+   "reason": "6.29 makes the collars (the file's 'κλάδοι') a robe of glory and 6.30 says the golden ornament is upon her; the claim had made her yoke a golden ornament and her a robe of glory."
+  },
+  {
+   "op": "set",
+   "id": "Sir.6.23a",
+   "field": "flag",
+   "value": {
+    "reason": "OCR: ὖμόν (6.25); εὑρήκεις (6.28) is a perfect form, read as future sense; 'κλάδοι' ('branches', 6.29) for κλοιοί ('collars'), which Brenton's Septuagint reads."
+   },
+   "reason": "The OCR form κλάδοι in 6.29, on which the claim's reading depends, was not flagged; the existing notes are kept."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.10.14a",
+   "ref": "1Sam.2.8",
+   "note": "'θρόνους ἀρχόντων καθεῖλεν … καὶ ἐκάθισεν πρᾳεῖς' shares roots with LXX 1 Kgdms 2:8 'καθίσαι μετὰ δυναστῶν λαοῦ, καὶ θρόνον δόξης' (Brenton's Septuagint), shared root (καθίζω, θρόνος); MT reads 'לְהוֹשִׁיב עִם־נְדִיבִים וְכִסֵּא כָבוֹד'.",
+   "reason": "Brenton's printed LXX has no 'αὐτὸν' ('καθίσαι μετὰ δυναστῶν λαοῦ'), and the Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes the printed forms and states the shared roots."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.6.32a",
+   "ref": "Ps.1.2",
+   "note": "'ἐν ταῖς ἐντολαῖς αὐτοῦ μελέτα διὰ παντός' (6.37) shares the verb of LXX Ps 1:2 'ἐν τῷ νόμῳ αὐτοῦ μελετήσει ἡμέρας καὶ νυκτός' (Brenton's Septuagint), shared root; MT reads 'וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה'. The time phrases differ.",
+   "reason": "The note quoted the lexical form 'μελετάω', which stands in neither passage, and paired διὰ παντός with 'day and night' as if shared; the note now quotes the printed forms and limits the shared wording to the verb."
+  },
+  {
+   "op": "set",
+   "id": "Sir.1.6a",
+   "field": "divergence",
+   "value": "The file has no lines 1.5 and 1.8: its 1.7 carries the verse that Brenton's Septuagint and the KJV number 1:8 ('εἷς ἐστὶν σοφός'), and the verses usually numbered 1:5 and 1:7 have no Greek here (Brenton's Greek also lacks them). This is a numbering offset, not a missing 1:8.",
+   "reason": "The file's 1.7 carries the text usually numbered 1:8, so 1:8 is not absent; the verses without Greek are those usually numbered 1:5 and 1:7."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.5.1a",
+   "finding": "Sir.5.1 ENG 'Set thy heart upon thy goods' reverses the prohibition μὴ ἔπεχε.",
+   "reason": "Already resolved: the English line of 5.1 now reads 'Set not thy heart upon thy goods', the printed KJV wording, with a note recording the digital reading."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "1.12",
+   "english": "The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life. Whoso feareth the Lord, it shall go well with him at the last, and he shall find favour in the day of his death. [English 1:12, 1:13] [wording corrected; the digital source text reads \"The fear of the Lord maketh a merry heart, and giveth joy, and gladness, and a long life.\" and gives KJV 1:13 on no line]",
+   "reason": "The Greek line 1.12 contains the saying the KJV numbers 1:13 ('τῷ φοβουμένῳ τὸν κύριον εὖ ἔσται ἐπʼ ἐσχάτων'), and the file has no line 1.13; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'Whoso feareth the Lord, it shall go well with him at the last, and he shall find favour in the day of his death.'"
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "7.6",
+   "english": "Seek not to be judge, being not able to take away iniquity; lest at any time thou fear the person of the mighty, and lay a stumblingblock in the way of thy uprightness. [wording corrected; the digital source text reads \"an stumblingblock\"]",
+   "reason": "Words dropped in the digital text; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'And lay a stumbling block in the way of thy uprightness' (Greek καὶ θήσεις σκάνδαλον)."
+  },
+  {
+   "op": "settext",
+   "book": "Sir",
+   "key": "6.37",
+   "english": "Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire. [wording corrected; the digital source text reads \"thine owns desire\"]",
+   "reason": "Digital slip 'owns'; The printed KJV Apocrypha wording, as reproduced in Brenton's edition (matrix/src/lxxup.tsv), reads 'give thee wisdom at thine own desire'."
+  },
+  {
+   "op": "nochange",
+   "id": "Sir.3.3a",
+   "finding": "Sir.3.5 ORIG repeats the 3.4 line (source/OCR doublet).",
+   "reason": "The doublet is a defect of the digital source text, and entry Sir.3.3a already flags it; no entry field needs correction."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.2.10a",
+   "ref": "Ps.22.6",
+   "note": "'τίς ἐνεπίστευσεν Κυρίῳ καὶ κατῃσχύνθη' ~ LXX Ps 21:6 (MT 22:6) 'ἐπὶ σοὶ ἤλπισαν καὶ οὐ κατῃσχύνθησαν' (Brenton's Septuagint), shared root; MT reads 'בְּךָ בָטְחוּ וְלֹא־בוֹשׁוּ'.",
+   "reason": "The quoted Greek stands in the Septuagint, not in the Hebrew verse the matrix displays; the note now quotes the Sirach form, Brenton's printed LXX and the MT, and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.7.29a",
+   "ref": "Deut.6.5",
+   "note": "'ἐν ὅλῃ ψυχῇ σου … ἐν ὅλῃ δυνάμει ἀγάπησον' ~ LXX Deut 6:5 'ἀγαπήσεις … ἐξ ὅλης τῆς ψυχῆς σου, καὶ ἐξ ὅλης τῆς δυνάμεώς σου' (Brenton's Septuagint), shared root; MT reads 'וְאָהַבְתָּ … וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ'.",
+   "reason": "The quoted Greek ('ἐξ ὅλης τῆς ψυχῆς', 'δυνάμεως') stands in the Septuagint, not in the Hebrew verse or in Sirach; the note now quotes both printed forms and the MT and states the shared-root basis."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.7.29a",
+   "ref": "Lev.7.32",
+   "note": "'δόσιν βραχιόνων' (7.31) ~ LXX Lev 7:32 'τὸν βραχίονα τὸν δεξιὸν δώσετε … τῷ ἱερεῖ' (Brenton's Septuagint), shared root; MT reads 'שׁוֹק הַיָּמִין תִּתְּנוּ תְרוּמָה לַכֹּהֵן'.",
+   "reason": "The quoted 'βραχίονα' stands in the Septuagint, not in the Hebrew verse, and Sirach reads 'βραχιόνων'; the note now quotes both printed forms and the MT."
+  },
+  {
+   "op": "renote",
+   "id": "Sir.10.26a",
+   "ref": "Prov.12.9",
+   "note": "'κρείσσων … ἢ δοξαζόμενος καὶ ἀπορῶν ἄρτων' (10.27) ~ LXX Prov 12:9 'Κρείσσων ἀνὴρ … ἢ τιμὴν ἑαυτῷ περιτιθεὶς καὶ προσδεόμενος ἄρτου' (Brenton's Septuagint), shared root; MT reads 'טוֹב … מִמְּתַכַּבֵּד וַחֲסַר־לָחֶם'.",
+   "reason": "The quoted 'προσδεόμενος ἄρτου' stands in the Septuagint, not in the Hebrew verse, and Sirach reads 'ἀπορῶν ἄρτων'; the note now quotes both printed forms and the MT and states the shared-root basis."
+  }
+ ],
+ "unitemised": []
+}

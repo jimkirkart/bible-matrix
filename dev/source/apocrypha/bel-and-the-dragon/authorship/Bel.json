@@ -1,0 +1,724 @@
+{
+ "book": "Bel",
+ "name": "Bel and the Dragon (Greek Daniel 14 in the Latin numbering)",
+ "corpus": "dc",
+ "researched": "2026-12-11",
+ "pass": 1,
+ "internal_testimony": [
+  {
+   "ref": "Bel 1-2 (Theodotion)",
+   "link": "https://www.biblegateway.com/passage/?search=Bel+and+the+Dragon+1%3A1&version=NRSVUE",
+   "states": "'And King Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom. And Daniel conversed with the king, and was honored above all his friends.'",
+   "bearing": "Setting: Daniel at the court of Cyrus. According to the analyst's prior knowledge the Old Greek instead opens with a heading 'From the prophecy of Habakkuk son of Joshua of the tribe of Levi' and calls Daniel a priest, son of Abal; not verified in Pass 1."
+  },
+  {
+   "ref": "Bel 3-22",
+   "link": "https://www.biblegateway.com/passage/?search=Bel+and+the+Dragon+1%3A3&version=NRSVUE",
+   "states": "The idol Bel and its daily provisions; Daniel says he worships 'the living God, who hath created the heaven and the earth' (5); the priests' deceit is exposed and Bel and its temple destroyed (22).",
+   "bearing": "First episode: polemic against idols."
+  },
+  {
+   "ref": "Bel 23-27",
+   "link": "https://www.biblegateway.com/passage/?search=Bel+and+the+Dragon+1%3A23&version=NRSVUE",
+   "states": "The great dragon worshipped in Babylon; Daniel kills it with cakes of pitch, fat and hair: 'Lo, these are the gods ye worship' (27).",
+   "bearing": "Second episode: polemic against animal worship."
+  },
+  {
+   "ref": "Bel 28-42",
+   "link": "https://www.biblegateway.com/passage/?search=Bel+and+the+Dragon+1%3A33&version=NRSVUE",
+   "states": "The Babylonians say 'The king is become a Jew' (28); Daniel is cast into the lions' den for six days (31); the angel carries the prophet Habakkuk from Judea with food (33-39); the king confesses 'Great art thou, O Lord God of Daniel, and there is none other beside thee' (41).",
+   "bearing": "Third episode, paralleling Dan 6 and naming the canonical prophet Habakkuk."
+  }
+ ],
+ "canonical_testimony": [
+  {
+   "ref": "(whole canon)",
+   "link": null,
+   "states": "No canonical book cites Bel and the Dragon or refers to its events.",
+   "bearing": "No canonical testimony."
+  },
+  {
+   "ref": "Dan 5:31-6:28 (MT 6:1-29)",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+6%3A16&version=NASB",
+   "states": "Daniel cast into the lions' den under Darius the Mede, delivered by God's angel; the accusers thrown in.",
+   "bearing": "Canonical parallel to Bel 28-42 under a different king; the relation between the two accounts is not stated by either."
+  },
+  {
+   "ref": "Dan 1:21; 6:28 (MT 6:29); 10:1",
+   "link": "https://www.biblegateway.com/passage/?search=Daniel+6%3A28&version=NASB",
+   "states": "Daniel continued until the first year of Cyrus and prospered in his reign; a vision in Cyrus' third year.",
+   "bearing": "Canonical frame for Daniel at Cyrus' court, agreeing with Bel 1-2 (Theodotion)."
+  },
+  {
+   "ref": "Hab 1:1",
+   "link": "https://www.biblegateway.com/passage/?search=Habakkuk+1%3A1&version=NASB",
+   "states": "'The oracle which Habakkuk the prophet saw.'",
+   "bearing": "The canonical prophet whom Bel 33-39 transports; the canon gives no date or genealogy for him. The Old Greek heading's 'son of Joshua of the tribe of Levi' (unverified) has no canonical basis."
+  },
+  {
+   "ref": "Isa 46:1; Jer 50:2; 51:44",
+   "link": "https://www.biblegateway.com/passage/?search=Jeremiah+51%3A44&version=NASB",
+   "states": "'Bel is put to shame'; 'I will punish Bel in Babylon, and I will make what he has swallowed come out of his mouth.'",
+   "bearing": "Canonical oracles against Bel. Scholarship has suggested that the Bel and dragon stories develop Jer 51:34, 44 (inference; to be argued in Pass 2)."
+  },
+  {
+   "ref": "1 Macc 2:60",
+   "link": "https://www.biblegateway.com/passage/?search=1+Maccabees+2%3A60&version=NRSVUE",
+   "states": "Daniel was delivered from the mouth of the lions.",
+   "bearing": "Recalls a lions' den deliverance; does not indicate which account."
+  }
+ ],
+ "witnesses": [
+  {
+   "witness": "Josephus, Antiquities 10.186-281 (Daniel narrative)",
+   "tier": 3,
+   "date": "c. AD 93-94",
+   "states": "According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's lexundria host (j_aj/<book>.<section>) should be used to verify.",
+   "direct_or_inference": "Argument from silence; Inference until verified",
+   "link": "https://lexundria.com/j_aj/10.219-11.0/wst",
+   "verified": "fetched; Whiston translation on lexundria, Ant. 10.219-281 (opened in this round); Ant. 10.186-218 (https://lexundria.com/j_aj/10.186-10.218/wst) was opened by an analyst in round 3 for Sus|witnesses|0"
+  },
+  {
+   "witness": "Origen, Letter to Africanus 2",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, the prayer and song of 'Ananias, and Azarias, and Misael' being in the Greek copies.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Julius Africanus, Letter to Origen",
+   "tier": 4,
+   "date": "c. AD 240",
+   "states": "Africanus states that the Susanna section, 'with two others at its end', is not in the Daniel received among the Jews.",
+   "direct_or_inference": "Direct as to absence; the 'two others' are taken to be the additions including Bel (inference)",
+   "link": "https://www.newadvent.org/fathers/0413.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Jerome, Preface to Daniel",
+   "tier": 5,
+   "date": "c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)",
+   "states": "The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. He reports a Jewish teacher's mockery of Susanna's Greek tree-puns and answers with Latin puns; much of Daniel is in Chaldee (Aramaic).",
+   "direct_or_inference": "Direct",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Athanasius, Festal Letter 39",
+   "tier": 5,
+   "date": "AD 367 (reception; post-AD 300)",
+   "states": "Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed included in the Canon, but appointed by the Fathers to be read' by catechumens.",
+   "direct_or_inference": "Direct",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Council of Carthage (397), list of canonical Scriptures",
+   "tier": 5,
+   "date": "AD 397 (reception; post-AD 300)",
+   "states": "Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the Daniel additions are not named separately.",
+   "direct_or_inference": "Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Irenaeus, Against Heresies 4.5.2",
+   "tier": 4,
+   "date": "c. AD 180",
+   "states": "Quotes Daniel's answers to the king from Bel 4-5 and 24-25 as the words of 'Daniel the prophet, when Cyrus king of the Persians said to him, \"Why do you not worship Bel?\"'; 'Again did he say, \"I will adore the Lord my God, because He is the living God\"' (ANF translation).",
+   "direct_or_inference": "Direct (quotation attributed to Daniel the prophet)",
+   "link": "https://www.newadvent.org/fathers/0103405.htm",
+   "verified": "fetched"
+  },
+  {
+   "witness": "Tertullian, De Idololatria 18; De Jejunio 7, 9",
+   "tier": 4,
+   "date": "c. AD 200-220",
+   "states": "Reported by the auditor to use the Bel and Habakkuk episodes. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": "https://logoslibrary.org/tertullian/idolatry/18.html",
+   "verified": "fetched; Thelwall translation (ANF) of De Idololatria 18; De Jejunio 7 and 9 confirmed through Daubney, The Three Additions to Daniel (ccel.org/ccel/daubney/additions.ix.xii.html), a reference work",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Hippolytus, Commentary on Daniel",
+   "tier": 4,
+   "date": "c. AD 204 (date not verified)",
+   "states": "Reported (by the analyst in Pass 1 and by the auditor) to use the Bel episodes. Not verified in this pass.",
+   "direct_or_inference": "Not established",
+   "link": null,
+   "verified": "none: no page with Hippolytus' own comment on Bel could be found or opened",
+   "note": "reported by auditor, to be verified"
+  },
+  {
+   "witness": "Papyrus 967 (Old Greek Daniel)",
+   "tier": 2,
+   "date": "late 2nd or early 3rd century AD by common dating (not verified)",
+   "states": "Papyrus 967, 'a 3rd-century CE' manuscript, contains the Old Greek (pre-Hexaplaric) Daniel including Bel and the Dragon and Susanna, in the order in which 'the story of Susanna in the bath (Dan 13) follows the story of Bel and the dragon (Dan 14)'; Ezekiel precedes Daniel in the codex. Date: 3rd century AD.",
+   "direct_or_inference": "Not established",
+   "link": "https://en.wikipedia.org/wiki/Papyrus_967",
+   "verified": "fetched; reference article (Wikipedia, Papyrus 967)",
+   "note": "reported by auditor, to be verified"
+  }
+ ],
+ "scholarship": [
+  {
+   "position": "Bel and the Dragon are anonymous court legends added to Greek Daniel, composed probably in the 2nd c. BC (possibly earlier), perhaps from a Semitic original; the Old Greek and Theodotion differ substantially, including the Habakkuk heading and Daniel's priestly identity in the Old Greek.",
+   "holders": "C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "basis": "Comparison of the Greek forms; idol polemic paralleling Isa 44, Jer 10, Jer 51; Semitisms.",
+   "tier": 6,
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "conflicts": [
+  "Bel 1 (Theodotion) sets the story under Cyrus, successor of Astyages; Dan 6 places the lions' den under Darius the Mede. Two accounts of a lions' den, under different kings, recorded without harmonizing.",
+  "The Old Greek is reported (prior knowledge, unverified) to call Daniel a priest, son of Abal; Dan 1:6 counts him among the sons of Judah.",
+  "Absent from the Hebrew-Aramaic Daniel (Origen 2; Africanus; Jerome); present in Greek Daniel. Recorded.",
+  "Bel 33-39 brings Habakkuk to Babylon in Cyrus' reign; the canon gives no date for Habakkuk, whose oracle (Hab 1:6) anticipates the rise of the Chaldeans. Recorded as a tension, not resolved."
+ ],
+ "author": {
+  "summary": "Not named in the text or in any witness consulted; the Old Greek heading (unverified) cites 'the prophecy of Habakkuk'.",
+  "detail": "The Theodotion text is an anonymous third-person narrative. According to the analyst's prior knowledge, the Old Greek bears the heading 'From the prophecy of Habakkuk son of Joshua of the tribe of Levi', which would ascribe the source to Habakkuk; this needs verification. No witness before AD 300 consulted names an author. Origen and Jerome treat it as part of Greek Daniel not found in the Hebrew."
+ },
+ "composition_date": {
+  "summary": "Not stated. Scholarship: 2nd c. BC (possibly earlier). Latest verified attestation: Origen (c. AD 240).",
+  "detail": "No date is given. The setting is Cyrus' reign in Babylon. Scholarship places composition in the second century BC or earlier (prior knowledge, unverified). Origen (c. 240) and Africanus attest its presence in the Greek Daniel of the churches."
+ },
+ "original_audience": {
+  "summary": "Not named; actual first readers not established.",
+  "detail": "No addressee is named. Within the story the audience is the king of Babylon and the Babylonians, before whom the idols are exposed (Bel 7, 27, 41). Scholarship infers Jewish readers living among Gentile cults (inference).",
+  "basis": "inference; internal audience at Bel 27, 41"
+ },
+ "purpose_then": {
+  "summary": "Not stated; the narrative exposes idols as made by hands (5, 7, 27) and ends with the king's confession of Daniel's God (41).",
+  "detail": "Daniel refuses to worship 'idols made with hands' and confesses 'the living God, who hath created the heaven and the earth' (5); the stories show Bel's priests' deceit and the dragon's mortality (22, 27) and conclude with the king's confession that there is no other God (41)."
+ },
+ "function_in_corpus": {
+  "summary": "The canon gives no explicit indication; no canonical book cites Bel and the Dragon.",
+  "detail": "The canon does not cite it. It shares the canonical oracles against Bel (Isa 46:1; Jer 50:2; 51:44) and the lions' den pattern of Dan 6, but these are thematic links, not citations. Placement at the end of Greek Daniel is attested by Origen and Jerome."
+ },
+ "certainty": [
+  {
+   "claim": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.",
+   "tiers": "early Christian writers to c. AD 300, early versions and Jewish tradition",
+   "direct_or_inference": "Direct",
+   "confidence": "High"
+  },
+  {
+   "claim": "Author identity.",
+   "tiers": "-",
+   "direct_or_inference": "-",
+   "confidence": "Unknown"
+  },
+  {
+   "claim": "Composed in the 2nd c. BC or earlier.",
+   "tiers": "modern critical scholarship",
+   "direct_or_inference": "Inference",
+   "confidence": "Low"
+  },
+  {
+   "claim": "Old Greek heading ascribes it to Habakkuk's prophecy.",
+   "tiers": "early versions and Jewish tradition",
+   "direct_or_inference": "Unverified",
+   "confidence": "Low"
+  }
+ ],
+ "unresolved": [
+  "Verify the Old Greek heading (Habakkuk son of Joshua, of Levi) and the description of Daniel as a priest, son of Abal (Swete prints both Greek texts).",
+  "Verify the scholarly dating and the proposed link with Jer 51:34, 44.",
+  "Verify Josephus' silence and that no Qumran manuscript contains Bel.",
+  "Verify Bible Gateway NRSVUE book name 'Bel and the Dragon' and numbering.",
+  "Verify the auditor-reported pre-240 witnesses: Irenaeus AH 4.5.2 (Bel 4-5, 24-25), Tertullian De Idololatria 18 and De Jejunio 7, 9, Hippolytus' Commentary on Daniel, Papyrus 967. If Irenaeus is confirmed, close the written lane's upper bound at c. AD 180 instead of 240."
+ ],
+ "timeline": {
+  "then": {
+   "from": -550,
+   "to": -530,
+   "basis": "Setting named by the text (Theodotion): Cyrus receives Astyages' kingdom (Bel 1; c. 550 BC on the conventional chronology), with Daniel at court; the Babylonian setting of the episodes implies a date after Cyrus' capture of Babylon (539 BC; inference). Envelope to Cyrus' death on the conventional chronology.",
+   "positions": [
+    {
+     "label": "Cyrus receives Astyages' kingdom (Bel 1: 'king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom'); year from the conventional chronology of Cyrus' conquest of Media",
+     "from": -550,
+     "to": -550,
+     "tiers": "scripture (years, modern critical scholarship)"
+    },
+    {
+     "label": "Cyrus king, Daniel at his court in Babylon (Bel 1-2)",
+     "from": -539,
+     "to": -530,
+     "tiers": "scripture (years, modern critical scholarship)"
+    }
+   ]
+  },
+  "written": {
+   "from": null,
+   "to": 240,
+   "basis": "Not stated. Envelope of scholarly dating and the earliest verified attestation; the latter has no lower bound, so the lane's lower bound is open.",
+   "positions": [
+    {
+     "label": "scholarship: 2nd c. BC or earlier (Moore; Collins; deSilva; prior knowledge, unverified)",
+     "from": -200,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    },
+    {
+     "label": "upper bound: earliest verified attestation, Origen and Africanus attest it in Greek Daniel, c. AD 240 (no lower bound)",
+     "from": null,
+     "to": 240,
+     "tiers": "early Christian writers to c. AD 300"
+    }
+   ]
+  },
+  "read": {
+   "from": -200,
+   "to": -100,
+   "basis": "No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested.",
+   "positions": [
+    {
+     "label": "Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date)",
+     "from": -200,
+     "to": -100,
+     "tiers": "modern critical scholarship"
+    }
+   ]
+  },
+  "attested": {
+   "year": 240,
+   "witness": "Origen, Letter to Africanus 2; Julius Africanus, Letter to Origen"
+  }
+ },
+ "books_json": {
+  "author": "Not named; Old Greek heading cites 'the prophecy of Habakkuk' (unverified)",
+  "certainty": "Author unknown; absent from Hebrew Daniel; 2nd c. BC by inference",
+  "basis": "Bel 1-2 (Cyrus after Astyages), 33-39 (Habakkuk), 41 (king's confession); parallels Dan 6 under another king; Origen to Africanus 2 (not in the Hebrew); Africanus; Jerome's preface (obelus); Athanasius FL 39 and Carthage name only 'Daniel'.",
+  "audience": "Not named; internal audience the king and Babylonians (Bel 27, 41); actual first readers not established",
+  "status": "Studied (Pass 1): see the authorship and audience document",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.219-11.0/wst",
+    "verified": "fetched; Whiston translation on lexundria, Ant. 10.219-281 (opened in this round); Ant. 10.186-218 (https://lexundria.com/j_aj/10.186-10.218/wst) was opened by an analyst in round 3 for Sus|witnesses|0"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Julius Africanus, Letter to Origen (c. AD 240). Source type: early Christian writers to c. AD 300. Africanus states that the Susanna section, 'with two others at its end', is not in the Daniel received among the Jews. Evidence: Direct as to absence; the 'two others' are taken to be the additions including Bel (inference).",
+    "link": "https://www.newadvent.org/fathers/0413.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.5.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Quotes Daniel's answers to the king from Bel 4-5 and 24-25 as the words of 'Daniel the prophet, when Cyrus king of the Persians said to him, \"Why do you not worship Bel?\"'; 'Again did he say, \"I will adore the Lord my God, because He is the living God\"' (ANF … Evidence: Direct (quotation attributed to Daniel the prophet).",
+    "link": "https://www.newadvent.org/fathers/0103405.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, De Idololatria 18; De Jejunio 7, 9 (c. AD 200-220). Source type: early Christian writers to c. AD 300. Reported by the auditor to use the Bel and Habakkuk episodes. Not verified in this pass. Evidence: Not established.",
+    "link": "https://logoslibrary.org/tertullian/idolatry/18.html",
+    "verified": "fetched; Thelwall translation (ANF) of De Idololatria 18; De Jejunio 7 and 9 confirmed through Daubney, The Three Additions to Daniel (ccel.org/ccel/daubney/additions.ix.xii.html), a reference work"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. Reported (by the analyst in Pass 1 and by the auditor) to use the Bel episodes. Not verified in this pass. Evidence: Not established.",
+    "link": null,
+    "verified": "none: no page with Hippolytus' own comment on Bel could be found or opened"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. Papyrus 967, 'a 3rd-century CE' manuscript, contains the Old Greek (pre-Hexaplaric) Daniel including Bel and the Dragon and Susanna, in the order in which 'the story of Susanna in the bath (Dan 13) follows the story of Bel and the dragon (Dan 14)'; Ezekiel … Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_967",
+    "verified": "fetched; reference article (Wikipedia, Papyrus 967)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Bel and the Dragon are anonymous court legends added to Greek Daniel, composed probably in the 2nd c. BC (possibly earlier), perhaps from a Semitic original; the Old Greek and Theodotion differ … Held by: C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha. Basis: Comparison of the Greek forms; idol polemic paralleling Isa 44, Jer 10, Jer 51; Semitisms.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.: confidence High; Direct; supported by early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Composed in the 2nd c. BC or earlier.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Old Greek heading ascribes it to Habakkuk's prophecy.: confidence Low; Unverified; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text (Theodotion): Cyrus receives Astyages' kingdom (Bel 1; c. 550 BC on the conventional chronology), with Daniel at court; the Babylonian setting of the episodes implies a date after Cyrus' capture of Babylon (539 BC; inference). Envelope to Cyrus' death on the conventional chronology. Positions: Cyrus receives Astyages' kingdom (Bel 1: 'king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom'); year from the conventional chronology of Cyrus' conquest of Media (c. 550 BC; scripture (years, modern critical scholarship)); Cyrus king, Daniel at his court in Babylon (Bel 1-2) (539–530 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of scholarly dating and the earliest verified attestation; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarship: 2nd c. BC or earlier (Moore; Collins; deSilva; prior knowledge, unverified) (200–100 BC; modern critical scholarship); upper bound: earliest verified attestation, Origen and Africanus attest it in Greek Daniel, c. AD 240 (no lower bound) (by AD 240 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal audience at Bel 27, 41",
+    "link": null,
+    "verified": null
+   }
+  ],
+  "dates": "Events: 550–530 BC. Written: by AD 240 (earlier limit not established). First received: 200–100 BC."
+ },
+ "sources": [
+  {
+   "title": "Origen, Letter to Africanus 2",
+   "link": "https://www.newadvent.org/fathers/0414.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Julius Africanus, Letter to Origen",
+   "link": "https://www.newadvent.org/fathers/0413.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Jerome, Preface to Daniel",
+   "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Athanasius, Festal Letter 39",
+   "link": "https://www.newadvent.org/fathers/2806039.htm",
+   "verified": "fetched"
+  },
+  {
+   "title": "Council of Carthage (397), list of canonical Scriptures",
+   "link": "https://bible-researcher.com/carthage.html",
+   "verified": "fetched"
+  },
+  {
+   "title": "C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha",
+   "link": "https://orion-bibliography.huji.ac.il/node/52592",
+   "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 1 (major)",
+   "field": "witnesses; unresolved",
+   "change": "Added Irenaeus AH 4.5.2, Tertullian, Hippolytus and Papyrus 967 as unverified entries; the latest-possible bound stays at the verified c. 240 until they are confirmed.",
+   "reason": "Pre-240 witnesses are reported; their content rests on the auditor's memory and was not verified."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 2 (minor)",
+   "field": "timeline.then",
+   "change": "Added the text's own anchor (Cyrus receives Astyages' kingdom, c. 550 BC) as a position; lane widened to -550; basis states that the Babylonian setting implies a date after 539 (inference).",
+   "reason": "The record quoted the earlier anchor without recording it."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "auditor finding 3 (minor)",
+   "field": "canonical_testimony[1-2].ref",
+   "change": "Added Masoretic numbering (English Dan 5:31 = MT 6:1; 6:28 = MT 6:29).",
+   "reason": "English and Hebrew numbering differ."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "corpus-wide dating rule 3a, 3c, 3e",
+   "field": "timeline.written; timeline.read",
+   "change": "Written lower bound set to null; Origen removed from the read lane and recorded under timeline.attested; holders named.",
+   "reason": "Attestation is not reception; a one-sided figure may not serve as the other bound."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "fix brief item 7",
+   "field": "tiers and prose",
+   "change": "Replaced bare tier numbers with tier names (8 strings).",
+   "reason": "Bare tier numbers are opaque."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "witnesses[6].link",
+   "change": "link attached: https://www.newadvent.org/fathers/0103405.htm; verified 'none' -> 'fetched'",
+   "reason": "Opened (Irenaeus, Against Heresies 4.5, New Advent): 'Daniel the prophet, when Cyrus king of the Persians said to him, \"Why do you not worship Bel?\" did proclaim, saying ...'; 'Again did he say, \"I will adore the Lord my God, because He is the living God.\"' The wording of the quotation is corrected to the page (ANF translation)."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "scholarship[0].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "verification pass",
+   "field": "sources[5].verified",
+   "change": "\"search; record found by search; positions as attributed are the analyst's prior knowledge\" -> 'fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book'",
+   "reason": "Opened (Orion bibliography: D. A. deSilva, Introducing the Apocrypha: Message, Context, and Significance, Grand Rapids: Baker, 2002, 428 pp.). No abstract; the record confirms the book only. The positions attributed to deSilva, Moore, Tov, Collins, Skehan-Di Lella and Fitzmyer in the deuterocanonical records remain the analyst's prior knowledge."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].link",
+   "change": "null -> \"https://logoslibrary.org/tertullian/idolatry/18.html\"",
+   "reason": "De Idololatria 18 says that Daniel had not \"worshipped Bel, nor the dragon\", and Daubney cites De Jejunio 7 (end) for Bel 35-39, the Habakkuk episode, and De Jejunio 9 for a second mention; the De Jejunio text itself was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[7].verified",
+   "change": "\"none\" -> \"fetched; Thelwall translation (ANF) of De Idololatria 18; De Jejunio 7 and 9 confirmed through Daubney, The Three Additions to Daniel (ccel.org/ccel/daubney/additions.ix.xii.html), a reference work\"",
+   "reason": "De Idololatria 18 says that Daniel had not \"worshipped Bel, nor the dragon\", and Daubney cites De Jejunio 7 (end) for Bel 35-39, the Habakkuk episode, and De Jejunio 9 for a second mention; the De Jejunio text itself was not opened."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].link",
+   "change": "null -> \"https://en.wikipedia.org/wiki/Papyrus_967\"",
+   "reason": "The report that P967 contains Bel is confirmed; the date and the order of the additions are now stated from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].verified",
+   "change": "\"none\" -> \"fetched; reference article (Wikipedia, Papyrus 967)\"",
+   "reason": "The report that P967 contains Bel is confirmed; the date and the order of the additions are now stated from the page."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[9].states",
+   "change": "\"Reported by the auditor to contain Bel. Not verified in this pass.\" -> \"Papyrus 967, 'a 3rd-century CE' manuscript, contains the Old Greek (pre-Hexaplaric) Daniel including Bel and the Dragon and Susanna, in the order in which 'the story of Susanna in the bath (Dan 13) follows the story of Bel and the dragon (Dan 14)'; Ezekiel precedes Daniel in the codex. Date: 3rd century AD.\"",
+   "reason": "The article gives the date as '3rd-century CE' and states that Susanna follows Bel and the Dragon; a cited scholar calls it 'the only pre-Hexaplaric witness to the OG version of Daniel'."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].link",
+   "change": "null -> \"https://lexundria.com/j_aj/10.219-11.0/wst\"",
+   "reason": "Ant. 10.219-281 narrates Belshazzar's feast, the fall of Babylon, Daniel in the lions' den and Daniel's visions, and mentions 'the temple of Belus' only in passing (10.224) as adorned by Nebuchadnezzar; neither Bel and the Dragon, Susanna nor a prayer or song in the furnace appears, so the argument from silence is confirmed for this passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[0].verified",
+   "change": "\"none: not opened in Pass 1\" -> \"fetched; Whiston translation on lexundria, Ant. 10.219-281 (opened in this round); Ant. 10.186-218 (https://lexundria.com/j_aj/10.186-10.218/wst) was opened by an analyst in round 3 for Sus|witnesses|0\"",
+   "reason": "Ant. 10.219-281 narrates Belshazzar's feast, the fall of Babylon, Daniel in the lions' den and Daniel's visions, and mentions 'the temple of Belus' only in passing (10.224) as adorned by Nebuchadnezzar; neither Bel and the Dragon, Susanna nor a prayer or song in the furnace appears, so the argument from silence is confirmed for this passage."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "link completion pass",
+   "field": "witnesses[8].verified",
+   "change": "\"none\" -> \"none: no page with Hippolytus' own comment on Bel could be found or opened\"",
+   "reason": "Tried over three rounds: the BKV On Daniel divisions index, divisions 4 and 35 (ANF fragments on Dan 7 and 11), New Advent fathers/0502.htm (ANF Exegetical Fragments, read in full: no Bel, dragon, lions-den or Habakkuk passage), and the archive.org 1888 Dublin edition of the Georgiades text (partofcommentary00hipp), whose translated Book IV has no Bel material and whose editor states only in the Introduction, p. 7, that Book II of the reconstructed commentary covered the story of Bel and the Dragon; that editorial statement is not a primary witness, so the entry remains unverified."
+  }
+ ],
+ "display": {
+  "author": "Not named in the text or in any witness consulted; the Old Greek heading (unverified) cites 'the prophecy of Habakkuk'.",
+  "audience": "Not named; actual first readers not established.",
+  "purpose": "Not stated; the narrative exposes idols as made by hands (5, 7, 27) and ends with the king's confession of Daniel's God (41).",
+  "function": "The canon gives no explicit indication; no canonical book cites Bel and the Dragon.",
+  "dates": "Events: 550–530 BC. Written: by AD 240 (earlier limit not established). First received: 200–100 BC.",
+  "notes": [
+   {
+    "n": 1,
+    "attach": "author",
+    "text": "Josephus, Antiquities 10.186-281 (Daniel narrative) (c. AD 93-94). Source type: first-century writers. According to the analyst's prior knowledge Josephus retells Daniel 1-6 and the visions but includes neither the Prayer of Azariah and Song, nor Susanna, nor Bel and the Dragon. The text was not opened in Pass 1 (fetch budget exhausted); the project's … Evidence: Argument from silence; Inference until verified.",
+    "link": "https://lexundria.com/j_aj/10.219-11.0/wst",
+    "verified": "fetched; Whiston translation on lexundria, Ant. 10.219-281 (opened in this round); Ant. 10.186-218 (https://lexundria.com/j_aj/10.186-10.218/wst) was opened by an analyst in round 3 for Sus|witnesses|0"
+   },
+   {
+    "n": 2,
+    "attach": "author",
+    "text": "Origen, Letter to Africanus 2 (c. AD 240). Source type: early Christian writers to c. AD 300. Susanna is 'found in every Church of Christ in that Greek copy which the Greeks use'; Bel and the Dragon 'likewise are not in the Hebrew copy of Daniel'; in the Hebrew, the three men falling bound into the fire are followed directly by the king's reaction, … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/0414.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 3,
+    "attach": "author",
+    "text": "Julius Africanus, Letter to Origen (c. AD 240). Source type: early Christian writers to c. AD 300. Africanus states that the Susanna section, 'with two others at its end', is not in the Daniel received among the Jews. Evidence: Direct as to absence; the 'two others' are taken to be the additions including Bel (inference).",
+    "link": "https://www.newadvent.org/fathers/0413.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 4,
+    "attach": "author",
+    "text": "Jerome, Preface to Daniel (c. AD 392-393 (fourthcentury.com dates it c. 393; not verified)). Source type: early versions and Jewish tradition. The churches read Daniel in Theodotion's version rather than the Septuagint's; Susanna, the hymn of the three youths and Bel and the Dragon are not in the Hebrew, but because they are spread throughout the world he appended them 'after the spit (or obelus)'. … Evidence: Direct.",
+    "link": "https://tertullian.org/fathers/jerome_preface_daniel.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 5,
+    "attach": "author",
+    "text": "Athanasius, Festal Letter 39 (AD 367 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists twenty-two Old Testament books; joins 'Jeremiah with Baruch, Lamentations, and the epistle' as one book (sec. 4). Sec. 7 names the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith and Tobit, with the Didache and the Shepherd, as books 'not indeed … Evidence: Direct.",
+    "link": "https://www.newadvent.org/fathers/2806039.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 6,
+    "attach": "author",
+    "text": "Council of Carthage (397), list of canonical Scriptures (AD 397 (reception; post-AD 300)). Source type: early versions and Jewish tradition. Lists, among the canonical books, 'Salomonis libri quinque' (five books of Solomon), 'Jeremias', 'Daniel', 'Tobias, Judith, Esther'. The page's footnote reads the five books of Solomon as including Wisdom and Ecclesiasticus (citing Augustine); Baruch and the … Evidence: Direct as to the list; the content of 'five books of Solomon', of 'Jeremias' and of 'Daniel' is Inference.",
+    "link": "https://bible-researcher.com/carthage.html",
+    "verified": "fetched"
+   },
+   {
+    "n": 7,
+    "attach": "author",
+    "text": "Irenaeus, Against Heresies 4.5.2 (c. AD 180). Source type: early Christian writers to c. AD 300. Quotes Daniel's answers to the king from Bel 4-5 and 24-25 as the words of 'Daniel the prophet, when Cyrus king of the Persians said to him, \"Why do you not worship Bel?\"'; 'Again did he say, \"I will adore the Lord my God, because He is the living God\"' (ANF … Evidence: Direct (quotation attributed to Daniel the prophet).",
+    "link": "https://www.newadvent.org/fathers/0103405.htm",
+    "verified": "fetched"
+   },
+   {
+    "n": 8,
+    "attach": "author",
+    "text": "Tertullian, De Idololatria 18; De Jejunio 7, 9 (c. AD 200-220). Source type: early Christian writers to c. AD 300. Reported by the auditor to use the Bel and Habakkuk episodes. Not verified in this pass. Evidence: Not established.",
+    "link": "https://logoslibrary.org/tertullian/idolatry/18.html",
+    "verified": "fetched; Thelwall translation (ANF) of De Idololatria 18; De Jejunio 7 and 9 confirmed through Daubney, The Three Additions to Daniel (ccel.org/ccel/daubney/additions.ix.xii.html), a reference work"
+   },
+   {
+    "n": 9,
+    "attach": "author",
+    "text": "Hippolytus, Commentary on Daniel (c. AD 204 (date not verified)). Source type: early Christian writers to c. AD 300. Reported (by the analyst in Pass 1 and by the auditor) to use the Bel episodes. Not verified in this pass. Evidence: Not established.",
+    "link": null,
+    "verified": "none: no page with Hippolytus' own comment on Bel could be found or opened"
+   },
+   {
+    "n": 10,
+    "attach": "author",
+    "text": "Papyrus 967 (Old Greek Daniel) (late 2nd or early 3rd century AD by common dating (not verified)). Source type: material evidence. Papyrus 967, 'a 3rd-century CE' manuscript, contains the Old Greek (pre-Hexaplaric) Daniel including Bel and the Dragon and Susanna, in the order in which 'the story of Susanna in the bath (Dan 13) follows the story of Bel and the dragon (Dan 14)'; Ezekiel … Evidence: Not established.",
+    "link": "https://en.wikipedia.org/wiki/Papyrus_967",
+    "verified": "fetched; reference article (Wikipedia, Papyrus 967)"
+   },
+   {
+    "n": 11,
+    "attach": "author",
+    "text": "Scholarly position: Bel and the Dragon are anonymous court legends added to Greek Daniel, composed probably in the 2nd c. BC (possibly earlier), perhaps from a Semitic original; the Old Greek and Theodotion differ … Held by: C. A. Moore, Anchor Bible 44 (1977); J. J. Collins, Daniel (Hermeneia, 1993); deSilva, Introducing the Apocrypha. Basis: Comparison of the Greek forms; idol polemic paralleling Isa 44, Jer 10, Jer 51; Semitisms.",
+    "link": "https://orion-bibliography.huji.ac.il/node/52592",
+    "verified": "fetched; bibliographic record only (D. A. deSilva, Introducing the Apocrypha, Baker 2002, 428 pp.); no abstract; the positions attributed were not checked in the book"
+   },
+   {
+    "n": 12,
+    "attach": "certainty",
+    "text": "Absent from the Hebrew-Aramaic Daniel; present in Greek Daniel.: confidence High; Direct; supported by early Christian writers to c. AD 300, early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 13,
+    "attach": "certainty",
+    "text": "Author identity.: confidence Unknown; -; supported by -.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 14,
+    "attach": "certainty",
+    "text": "Composed in the 2nd c. BC or earlier.: confidence Low; Inference; supported by modern critical scholarship.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 15,
+    "attach": "certainty",
+    "text": "Old Greek heading ascribes it to Habakkuk's prophecy.: confidence Low; Unverified; supported by early versions and Jewish tradition.",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 16,
+    "attach": "date",
+    "text": "Dates of events: Setting named by the text (Theodotion): Cyrus receives Astyages' kingdom (Bel 1; c. 550 BC on the conventional chronology), with Daniel at court; the Babylonian setting of the episodes implies a date after Cyrus' capture of Babylon (539 BC; inference). Envelope to Cyrus' death on the conventional chronology. Positions: Cyrus receives Astyages' kingdom (Bel 1: 'king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom'); year from the conventional chronology of Cyrus' conquest of Media (c. 550 BC; scripture (years, modern critical scholarship)); Cyrus king, Daniel at his court in Babylon (Bel 1-2) (539–530 BC; scripture (years, modern critical scholarship))",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 17,
+    "attach": "date",
+    "text": "Dates of composition: Not stated. Envelope of scholarly dating and the earliest verified attestation; the latter has no lower bound, so the lane's lower bound is open. Positions: scholarship: 2nd c. BC or earlier (Moore; Collins; deSilva; prior knowledge, unverified) (200–100 BC; modern critical scholarship); upper bound: earliest verified attestation, Origen and Africanus attest it in Greek Daniel, c. AD 240 (no lower bound) (by AD 240 (earlier limit not established); early Christian writers to c. AD 300)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 18,
+    "attach": "date",
+    "text": "Dates of first reception: No first reception is stated; the position mirrors the scholarly composition date. Church use attested by Origen is attestation, not reception, and is recorded under timeline.attested. Positions: Jewish readers of Greek Daniel (analyst's reckoning from the scholarly composition date) (200–100 BC; modern critical scholarship)",
+    "link": null,
+    "verified": null
+   },
+   {
+    "n": 19,
+    "attach": "audience",
+    "text": "Basis for the first audience: inference; internal audience at Bel 27, 41",
+    "link": null,
+    "verified": null
+   }
+  ]
+ }
+}

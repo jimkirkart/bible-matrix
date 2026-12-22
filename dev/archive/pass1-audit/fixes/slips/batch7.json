@@ -1,0 +1,164 @@
+[
+ {
+  "unit": "S163",
+  "entry": "Prov.17.11",
+  "finding": "The English reads 'An rebellious man' for 'A rebellious man'.",
+  "referral": "The matrix display line reads 'An rebellious man' while the JPS source text (matrix/src/jps.tsv, PRO 17:11) reads 'A rebellious man', so the slip arises in the build, not the source; settext is confined to the deuterocanonical books, so it is referred to the display layer for correction there."
+ },
+ {
+  "unit": "S164",
+  "entry": "Prov.18.1",
+  "finding": "The English reads 'snarlest' for 'snarleth'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, PRO 18:1); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S165",
+  "entry": "Ps.8.7a",
+  "finding": "Ps.8.7 (ENG): 'under His feet' is capitalised, making God the referent, while רַגְלָיו refers to man.",
+  "referral": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S166",
+  "entry": "Ps.9.10a",
+  "finding": "Ps.9.11 (ENG): the divine pronoun is lowercase ('for thou, LORD').",
+  "referral": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S167",
+  "entry": "Ps.11.1a",
+  "finding": "Ps.11.1 and Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+  "referral": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S168",
+  "entry": "Ps.14.1a",
+  "finding": "Ps.14.1 (ENG): the English reads 'A Psalm of David' where the Hebrew has only לְדָוִד; the JPS brackets are lost.",
+  "referral": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the JPS 1917 print could not be checked here, so the display line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S169",
+  "entry": "Ps.25.8a",
+  "finding": "Ps.25.9 (verse): the English line reads 'He guideth The humble in justice', with a stray capital 'The'.",
+  "referral": "The entry's own fields are unaffected; the slip lies in the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), so it is referred to the matrix thread for correction of the display text."
+ },
+ {
+  "unit": "S170",
+  "entry": "Ps.37.23a",
+  "finding": "Ps.37.23 (ENG): 'He delighted in his way' renders an imperfect (יֶחְפָּץ).",
+  "referral": "The entry's own fields are unaffected; the point concerns the verse's English display line of an OT book, which the settext operation does not cover (deuterocanon only), and the audit's own mechanical check found no deviation from the digital JPS; the JPS 1917 print could not be checked here, so the line is referred to the matrix thread as unverified."
+ },
+ {
+  "unit": "S171",
+  "entry": "Ps.41.14a",
+  "finding": "Ps.41.14 (verse): the ENG line adds the book heading 'BOOK II' after 'Amen, and Amen.', which is not part of the verse; it probably comes from the source edition.",
+  "referral": "The finding is correct, but it concerns the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's own fields are unaffected, and the stray heading is referred to the matrix thread for correction of the text file."
+ },
+ {
+  "unit": "S172",
+  "entry": "Ps.56.9a",
+  "finding": "Ps.56.9 (ENG): 'Thou has counted my wanderings' (for 'hast'); likely a slip in the source JPS 1917 digital edition.",
+  "referral": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread for correction of the text file."
+ },
+ {
+  "unit": "S173",
+  "entry": "Ps.72.20a",
+  "finding": "Ps.72.20 (ENG): the English line appends the edition's section heading 'BOOK III' to the verse ('...are ended. BOOK III'); not part of the verse.",
+  "referral": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S174",
+  "entry": "Ps.77.2a",
+  "finding": "Ps.77.2 (ENG): 'an cry' for 'and cry'; transcription slip, possibly in the source edition.",
+  "referral": "The slip is real but lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); it is referred to the matrix thread."
+ },
+ {
+  "unit": "S175",
+  "entry": "Ps.78.30a",
+  "finding": "Ps.78.31 (ENG): 'lustieth' for JPS 'lustiest'; probably a slip in the source edition.",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S176",
+  "entry": "Ps.78.70a",
+  "finding": "Ps.78.72 (ENG): 'and lead them' for JPS 'and led them'; may come from the source edition.",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the JPS 1917 print could not be checked here, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S177",
+  "entry": "Ps.89.10a",
+  "finding": "Ps.89.11 (ENG): 'Thou didst scattered' for 'Thou didst scatter'; may come from the source edition.",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); it is referred to the matrix thread."
+ },
+ {
+  "unit": "S178",
+  "entry": "Ps.89.53a",
+  "finding": "Ps.89.53: ENG line appends 'BOOK IV' (book heading) to the verse text.",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S179",
+  "entry": "Ps.100.1b",
+  "finding": "Ps.100.3: ENG reads 'we our His' for JPS 'we are His' (transcription slip, likely source edition).",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S180",
+  "entry": "Ps.91.3a",
+  "finding": "Ps.91.7: ENG 'at Thy side' capitalised as if divine; addressee is the human hearer (likely source edition).",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S181",
+  "entry": "Ps.91.14a",
+  "finding": "Ps.91.16: ENG 'make Him to behold' capitalises the human devotee (likely source edition).",
+  "referral": "The slip lies in the English display line of an OT book, which the settext operation does not cover (deuterocanon only); the entry's fields are unaffected, and the line is referred to the matrix thread."
+ },
+ {
+  "unit": "S182",
+  "entry": "Ps.106.48",
+  "finding": "English line ends with the heading 'BOOK V'; Ps 119.1/9/17 English lines begin with the acrostic headings 'ALEPH.', 'BETH.', 'GIMEL.'.",
+  "referral": "The headings come from the JPS source edition; English display corrections (settext) are confined to deuterocanonical typing slips, so the line is left as printed and the point is referred to the display layer."
+ },
+ {
+  "unit": "S183",
+  "entry": "Ps.116.7",
+  "finding": "Pronoun capitalisation in Ps 116.7, 116.8 and 116.17 is wrong.",
+  "referral": "The capitalisation matches the JPS source text (matrix/src/jps.tsv); settext is confined to deuterocanonical typing slips, so the source wording is left unchanged."
+ },
+ {
+  "unit": "S184",
+  "entry": "Ps.119.100",
+  "finding": "English reads 'because I have keep Thy precepts' for 'have kept'.",
+  "referral": "The slip stands in the JPS source text (matrix/src/jps.tsv, PSA 119:100); settext is confined to deuterocanonical typing slips, so it is referred to the display layer rather than corrected here."
+ },
+ {
+  "unit": "S185",
+  "entry": "Ps151.1.6a",
+  "finding": "The packet places verse 6 before verse 1 and the English column was absent.",
+  "referral": "The entry already flags the irregular order, which belongs to the source file; the English column now carries a public-domain English line for every verse, so the absence reported no longer holds."
+ },
+ {
+  "unit": "S186",
+  "entry": "Rev.2.27",
+  "finding": "ASV places 'as I also have received of my Father' in 2:27 while SBLGNT has it in 2:28.",
+  "referral": "The finding concerns the English display base (ASV versification), not an entry; no entry misstates the text, and display-text corrections are confined to the deuterocanon."
+ },
+ {
+  "unit": "S187",
+  "entry": "Rom.9.10a",
+  "finding": "Rom.9.11/9.12 (ENG): ENG 9.11 includes 'not of works, but of him that calleth', which ORIG places in 9.12.",
+  "referral": "The English column follows the ASV's verse division, which places the clause in the neighbouring verse; this is a display alignment of the source edition, not an entry fault, and the settext operation is reserved for the deuterocanon. The matter is left for the matrix thread's text alignment."
+ },
+ {
+  "unit": "S188",
+  "entry": "Sir.5.1a",
+  "finding": "Sir.5.1 ENG 'Set thy heart upon thy goods' reverses the prohibition μὴ ἔπεχε.",
+  "referral": "Already resolved: the English line of 5.1 now reads 'Set not thy heart upon thy goods', the printed KJV wording, with a note recording the digital reading."
+ },
+ {
+  "unit": "S189",
+  "entry": "Sir.3.3a",
+  "finding": "Sir.3.5 ORIG repeats the 3.4 line (source/OCR doublet).",
+  "referral": "The doublet is a defect of the digital source text, and entry Sir.3.3a already flags it; no entry field needs correction."
+ }
+]
